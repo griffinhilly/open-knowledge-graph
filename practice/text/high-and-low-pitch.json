@@ -1,0 +1,148 @@
+{
+ "title": "High and low sounds",
+ "intro": "Pitch is how high or low a sound is, like a squeak or a deep hum. High does not mean loud: a high sound can be quiet and a low one loud. Nothing goes up or down in the ear, so your child needs to be shown what these two words mean.",
+ "errors": {
+  "picks-higher-always": {
+   "means": "Your child may not know the word lower yet. It does not show that your child cannot hear a difference.",
+   "next": "Hum down low together in play and say low."
+  },
+  "picks-lower-always": {
+   "means": "Your child may not know the word higher yet. It does not show that your child cannot hear a difference.",
+   "next": "Squeak up high together in play and say high."
+  },
+  "mixed-up": {
+   "means": "Your child may hear the two sounds well and have the words higher and lower the wrong way around.",
+   "next": "Slide your voice up and down together and name each end."
+  },
+  "follows-the-loudness": {
+   "means": "Your child may be mixing up pitch and loudness.",
+   "next": "Hum one high note quietly, then loudly. It is still high."
+  }
+ },
+ "tasks": {
+  "voice-slide": {
+   "title": "Slide your voice",
+   "materials": "Your voices. You will show the slide {draw}.",
+   "setup": "Sit or stand together. Take a breath first.",
+   "say": "Slide your voice on \"oo\": {start}. At the same time, show it {draw}. Your child copies. Then your child leads the movement and your voice follows. Last, your child does voice and movement together.",
+   "watch": [
+    {
+     "see": "Voice goes up and down with the movement.",
+     "means": "Your child may be steering their voice higher and lower.",
+     "next": "Try smaller slides, or a zigzag."
+    },
+    {
+     "see": "Voice gets louder but no higher.",
+     "means": "Loud and high may go together for now.",
+     "next": "Slide up in a voice as quiet as a whisper."
+    },
+    {
+     "see": "Movement goes up but the voice stays on one note.",
+     "means": "Your child may still be finding the high voice.",
+     "next": "Squeak like a tiny toy, then slide down from there."
+    },
+    {
+     "see": "Moves but makes no sound.",
+     "means": "Your child may be listening, or shy with their voice.",
+     "next": "Sing while your child keeps leading the movement."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "listen-and-show": {
+   "title": "Hear it and move",
+   "materials": "Your voice.",
+   "setup": "Practice face to face first. For a high sound, {hi}. For a low sound, {lo}. Then stand behind your child and keep still, so ears do the work.",
+   "say": "Sing {sound} with a big jump between high and low, both equally loud. Mix the order, such as high, high, low, high, low. Your child is to {hi} for high and {lo} for low. Do about six sounds, because one right answer can be luck. Then swap: your child sings and you move.",
+   "watch": [
+    {
+     "see": "Is right with you out of sight, most times.",
+     "means": "Your child may be hearing high and low.",
+     "next": "Make the jump between the notes smaller."
+    },
+    {
+     "see": "Is right face to face but unsure when you are hidden.",
+     "means": "Your child may have been copying your body.",
+     "next": "Sing one sound, wait, then do the movement together."
+    },
+    {
+     "see": "Does the same movement every time, or takes turns between them.",
+     "means": "Your child may be playing a pattern of their own.",
+     "next": "Use only two sounds, a very high one and a very low one."
+    },
+    {
+     "see": "Wanders off or gets silly.",
+     "means": "The listening part may be too long.",
+     "next": "Let your child be the singer."
+    }
+   ],
+   "safety": "Clear the floor space. Sing at talking loudness and never into an ear."
+  },
+  "which-sings-higher": {
+   "title": "Which one sounds higher?",
+   "materials": "Find {pair}. You also need a teaspoon.",
+   "setup": "Try both yourself first, where your child cannot hear, to be sure the difference is easy to hear. What to expect: {answer}. For the game, {hold}. Tap both the same way and equally softly.",
+   "say": "Tap each one twice, slowly. Ask, \"Can you point to {order}?\" Your child taps both again to check. Then mix them up. With your child's eyes closed, tap each one once and ask, \"Was {order} first or second?\"",
+   "watch": [
+    {
+     "see": "Points to the right one, and again with eyes closed.",
+     "means": "Your child may be comparing by ear.",
+     "next": "Make the two more alike."
+    },
+    {
+     "see": "Picks the big one or the full one as high.",
+     "means": "Your child may be judging by looks, or may hear high as big or full.",
+     "next": "Close eyes and hum each sound together."
+    },
+    {
+     "see": "Picks the one tapped harder.",
+     "means": "Loud and high may go together for now.",
+     "next": "Tap both very softly."
+    },
+    {
+     "see": "Wants to tap and not to choose.",
+     "means": "Exploring the sound comes first.",
+     "next": "Let your child tap for a while and name what you hear."
+    }
+   ],
+   "safety": "With glass and mugs, you hold and tap them, or keep your hand over your child's hand. Tap softly, away from ears. Use cold water only and wipe up spills. Pot lids must be cool."
+  },
+  "quiet-high-loud-low": {
+   "title": "Quiet high, loud low",
+   "materials": "Your voices.",
+   "setup": "Sit close, facing each other. Loud means a strong singing voice and never a shout.",
+   "say": "Sing {sound} {a}, wait, then sing {sound} {b}. Ask, \"Can you copy just the {ask} one?\" The high one was the quiet one. Then turn it around, high and loud against low and quiet, and ask the same question.",
+   "watch": [
+    {
+     "see": "Copies the right one both ways around.",
+     "means": "Your child may be keeping high and loud apart.",
+     "next": "Let your child make the pair while you choose."
+    },
+    {
+     "see": "Takes the loud one as the high one.",
+     "means": "High and loud may go together for now.",
+     "next": "Sing one high note quietly then loudly, and say \"high\" both times."
+    },
+    {
+     "see": "Copies both.",
+     "means": "The question may be too long, or copying is the fun.",
+     "next": "Make one sound at a time and ask, \"Was that your high voice or your low voice?\""
+    },
+    {
+     "see": "Copies the loudness and misses the pitch.",
+     "means": "Loudness is often easier to notice.",
+     "next": "Sing both at the same loudness, then try again."
+    }
+   ],
+   "safety": "No shouting near ears."
+  },
+  "two-tones-far": {
+   "title": "Which note is higher",
+   "about": "Your child hears two sounds, one after the other, on a phone or tablet, and taps one. Play the card games first, keep the volume low and do not use earbuds. Loudness changes a little by chance and is not the clue. A wrong answer may come from the words, the tapping or a tired moment, and does not show what your child can hear. The two notes are far apart here."
+  },
+  "two-tones-closer": {
+   "title": "Closer notes",
+   "about": "Your child hears two sounds, one after the other, on a phone or tablet, and taps one. Play the card games first, keep the volume low and do not use earbuds. Loudness changes a little by chance and is not the clue. A wrong answer may come from the words, the tapping or a tired moment, and does not show what your child can hear. The two notes are closer here, so this is harder."
+  }
+ }
+}

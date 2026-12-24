@@ -22,58 +22,80 @@ status: validated
 # Carroll Diagrams
 
 ## Core Idea
-A Carroll diagram (named after Lewis Carroll, author of Alice in Wonderland and a mathematician) is a grid that sorts objects by two yes/no attributes. One attribute defines the rows (e.g., "red" vs. "not red") and the other defines the columns (e.g., "circle" vs. "not circle"), creating four cells. Each object goes in exactly one cell based on whether it has or lacks each attribute. Carroll diagrams make the "not" concept explicit: instead of just grouping things that share an attribute, you also classify things that lack it. This is a concrete introduction to negation and binary classification.
+A Carroll diagram (named after Lewis Carroll, author of Alice in Wonderland and a mathematician) is a grid of four boxes that sorts things by two yes-or-no questions. The rows ask one question: red or not red? The columns ask the other: round or not round? Each thing goes in the one box that fits both answers. The second label is always the "not" of the first. So nothing is left out: everything has exactly one box.
 
 ## How It's Best Learned
-Draw a 2x2 grid on paper or the board. Label the rows with one attribute and its opposite (e.g., "Even" / "Not Even") and the columns with another attribute and its opposite (e.g., "Greater than 10" / "Not Greater than 10"). Give students a set of numbers to place in the correct cells. Compare with a Venn diagram of the same data to see that both show the same information differently. Include examples with physical objects: sort buttons by "has 2 holes vs. does not have 2 holes" and "is round vs. is not round."
+1. Draw a cross on a large sheet, so that there are four boxes.
+2. Label the rows: even, not even.
+3. Label the columns: more than 10, not more than 10.
+4. Take the number 14. Slide one finger along its row and one down its column. Where they meet is the box.
+5. Place 7, 23, 6 and then 10. Since 10 is not more than 10, it goes with "not more than 10".
+6. Say what a box tells you: this number is not even, and it is more than 10.
+7. Do the same with clean clothes or books: comes in a pair or not, has more than one color or not. Small things are a choking risk for a child under 3 or one who mouths things.
+8. Test your labels. "Red" and "blue" leave out a green cup. "Red" and "not red" leave out nothing.
+9. Draw two circles that overlap for the same rules. The middle is the box "yes and yes". Outside both is the box "not and not".
+
+Stuck? Sort everything by the rows first. Then sort each row by the columns.
 
 ## Common Misconceptions
-- Confusing the Carroll diagram with a regular table or chart — a Carroll diagram specifically uses an attribute and its negation (yes/no for each property).
-- Placing objects in the wrong cell by forgetting to check both attributes.
-- Thinking the "not" categories are less important — in logic, knowing what something is NOT is just as informative as knowing what it IS.
+- You read only one label. Read both labels of the box aloud, with your number.
+- You take "not red" to mean blue. Ask where a green one goes.
+- You say 10 is more than 10. It is just as much as 10, so it is not more.
+- You put a red, round button in two boxes. Look for the one box that says both.
+- You think the "not" boxes are for leftovers. Turn it around and look for something that is not red and not round.
+- You think an empty box is a mistake. There is no square without four sides, so that box has to stay empty.
 
 ## Questions
 
 ```yaml
-- question: "In a Carroll diagram sorting numbers by 'Even / Not Even' and 'Less than 20 / Not Less than 20,' where does the number 15 go?"
+- question: "Rows: even, not even. Columns: more than 10, not more than 10. Where does the number 10 go?"
   type: multiple-choice
   options:
-    - "Even, Less than 20"
-    - "Not Even, Less than 20"
-    - "Even, Not Less than 20"
-    - "Not Even, Not Less than 20"
+    - "Even, more than 10"
+    - "Even, not more than 10"
+    - "Not even, more than 10"
+    - "Not even, not more than 10"
   answer: 1
-  explanation: "15 is odd (Not Even) and 15 < 20 (Less than 20), so it goes in the 'Not Even, Less than 20' cell. You must check both attributes independently — being not even and being less than 20 are separate properties that together determine the correct cell."
+  explanation: "10 is even. It is exactly 10, so it is not more than 10."
 
-- question: "A Carroll diagram always has exactly how many cells?"
+- question: "One row is for red things. What must the other row be for?"
   type: multiple-choice
   options:
-    - "Two cells — one for each attribute"
-    - "Three cells — yes, no, and maybe"
-    - "Four cells — each attribute has two options (yes/no), and 2 x 2 = 4"
-    - "It depends on how many objects you are sorting"
+    - "Blue things"
+    - "Round things"
+    - "Things that are not red"
+    - "Things with no color"
   answer: 2
-  explanation: "A standard Carroll diagram uses two yes/no attributes, creating a 2x2 grid with exactly four cells. Each cell represents one combination: yes-yes, yes-no, no-yes, no-no. The number of objects does not change the number of cells — cells can have many objects, one object, or be empty."
+  explanation: "'Not red' takes in blue, green, white and all the rest, so everything has a row."
 
-- question: "A Carroll diagram and a two-circle Venn diagram can display the same information."
+- question: "In two circles that overlap, a thing in the middle belongs in the box yes and yes."
   type: true-false
   answer: true
-  explanation: "Both organize objects by two attributes. The four regions of a Venn diagram (left only, right only, overlap, outside) correspond to the four cells of a Carroll diagram. The formats are different — circles vs. grid — but the logical structure is identical. Some people find Carroll diagrams easier because the cells are clearly separated and labeled, while Venn diagrams better show the overlap visually."
+  explanation: "The middle is in both circles, so both rules fit. What lies outside both circles is in the box not and not."
 
-- question: "Why does a Carroll diagram label rows with both an attribute and its opposite (e.g., 'Red' and 'Not Red') instead of just listing 'Red'?"
+- question: "Somebody labels the two rows cats and dogs. What goes wrong, and how can you mend it?"
   type: short-answer
-  answer: "Including the opposite makes the classification exhaustive — every object has a place. If you only listed 'Red,' you would have no designated place for non-red objects, and your sort would be incomplete. By explicitly including 'Not Red,' the Carroll diagram forces you to account for everything, including objects that lack the attribute. This is also an introduction to negation in logic: 'not red' is a meaningful category, not just the absence of a category."
-  explanation: "The explicit negation is what makes Carroll diagrams a logic tool rather than just a sorting tool. In formal logic, negation (NOT) is a fundamental operation. Carroll diagrams train students to think in terms of 'has property X' and 'does not have property X' — which is exactly how propositions and their negations work."
+  answer: "A rabbit has no row. Change the labels to cats and not cats, or to dogs and not dogs."
+  explanation: "A label and its not leave nothing out."
 ```
 
 ## Explainer
 
-You have used Venn diagrams to sort objects by two attributes, with overlapping circles showing what belongs to both groups, one group, or neither. A **Carroll diagram** does the same job with a different format: a 2x2 grid. Each attribute gets a row pair (yes and no) and a column pair (yes and no), creating four cells.
+Two circles can sort things by two rules. A grid with four boxes does the same job. It is called a Carroll diagram.
 
-Here is an example. Suppose you are sorting numbers by two questions: "Is it even?" and "Is it greater than 10?" Your Carroll diagram looks like this: the rows are "Even" and "Not Even," the columns are "Greater than 10" and "Not Greater than 10." The number 14 is even AND greater than 10, so it goes in the top-left cell. The number 7 is not even AND not greater than 10, so it goes in the bottom-right cell. Every number has exactly one correct cell.
+Try numbers. The rows say "even" and "not even". The columns say "more than 10" and "not more than 10".
 
-What makes Carroll diagrams special is that they force you to think about **negation** — the "not" version of every attribute. In a Venn diagram, the space outside both circles is easy to overlook. In a Carroll diagram, the "not" rows and columns are just as prominent as the "yes" rows and columns. This trains an important logical habit: when you classify something, you should be equally clear about what it IS and what it IS NOT.
+- 14 is even and more than 10.
+- 6 is even and not more than 10.
+- 23 is not even and more than 10.
+- 7 is not even and not more than 10.
 
-Carroll diagrams and Venn diagrams display the same information in different formats. The four cells of a Carroll diagram correspond to the four regions of a two-circle Venn diagram. Some people find the grid format clearer because there is no ambiguity about where the boundaries are — each cell is a separate box. Others prefer the visual overlap of Venn diagrams. Being able to use both formats and translate between them is a sign of flexible logical thinking.
+Each number has just one box, because each question has just two answers: yes or no. Look out for 10. "Not more than 10" lets 10 in.
 
-The Carroll diagram is named after Lewis Carroll — the pen name of Charles Dodgson, who wrote *Alice in Wonderland* and was also a mathematics lecturer at Oxford. He invented this diagram as a tool for teaching logic, believing that clear visual organization helps people reason more carefully. He was right.
+The second label is always the "not" of the first. If your rows said "red" and "blue", a green cup would have no place. With "red" and "not red", nothing is left out. "Not red" does not tell you the color. It only tells you what the color is not.
+
+The same four groups are in two circles. The middle means yes and yes. The left part alone is yes and no. The right part alone is no and yes. Outside is no and no. Circles show at a glance what both share. Boxes give the outside a place of its own.
+
+The diagram is named after Lewis Carroll, who wrote *Alice's Adventures in Wonderland*. His real name was Charles Dodgson, and he taught mathematics at Oxford. His book *The Game of Logic* has a square board with four parts: new and not-new, nice and not-nice. It is played with counters.
+
+Try it: make a grid with secret labels and put in eight numbers. Can somebody find your labels?

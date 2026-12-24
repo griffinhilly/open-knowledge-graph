@@ -1,0 +1,510 @@
+{
+ "topic": "listening-to-music-actively",
+ "understand": {
+  "what": "active listening = choosing one thing and following it; hearing in the background is fine too, but it is something else",
+  "one": "one thing at a time: who plays, how loud, how fast, which parts come back",
+  "again": "a second hearing shows more; missing something is no sign of bad ears",
+  "any": "it works with every kind of music",
+  "own": "two people can notice different things and both be right; whether you like it is another matter",
+  "ears": "louder does not help; ringing in the ears means it was too loud"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells which side of the music a remark is about"
+  },
+  "how": {
+   "claim": "explain",
+   "does": "chooses a good way to find out something about a piece"
+  },
+  "map": {
+   "claim": "produce",
+   "does": "draws the parts of a piece while listening"
+  },
+  "pair": {
+   "claim": "produce",
+   "does": "follows one thing while somebody else follows another"
+  },
+  "self": {
+   "claim": "transfer",
+   "does": "listens to own singing or playing and changes one thing"
+  }
+ },
+ "errors": {
+  "follows-the-name": {
+   "looks": "goes by an instrument that is named",
+   "suggests": "a name is easier to catch than what is said about it",
+   "next": "ask: what about the drums? how loud, or how fast?"
+  },
+  "mixes-loud-and-fast": {
+   "looks": "takes loud for fast or the other way round",
+   "suggests": "the two often come together in music",
+   "next": "clap slow and loud, then fast and soft"
+  },
+  "misses-what-comes-back": {
+   "looks": "does not see that a part returns",
+   "suggests": "the order of parts is the hardest to follow",
+   "next": "give each part a letter or a color"
+  },
+  "louder-is-better": {
+   "looks": "turns it up in order to hear more",
+   "suggests": "loud feels close",
+   "next": "play it softly and listen for one thing"
+  },
+  "bad-ears": {
+   "looks": "blames the ears or the person",
+   "suggests": "may think that good listeners hear all at once",
+   "next": "play it again and look for just that thing"
+  },
+  "only-some-music": {
+   "looks": "thinks it works with one kind of music only",
+   "suggests": "may know it from one kind of lesson",
+   "next": "try it with the next song on the radio"
+  },
+  "liking-is-not-hearing": {
+   "looks": "answers with a liking",
+   "suggests": "most talk about music is about taste",
+   "next": "ask: which sound makes you say so?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer the clue does not fit",
+   "suggests": "may be new, or a guess",
+   "next": "read the clue again and say in own words what it tells"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-was-noticed",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "note",
+    "groups": {
+     "i": "who plays or sings",
+     "l": "how loud or soft",
+     "s": "how fast or slow",
+     "f": "which parts come back"
+    },
+    "items": [
+     {
+      "t": "A flute has the tune now.",
+      "g": "i"
+     },
+     {
+      "t": "Now it is only a guitar.",
+      "g": "i"
+     },
+     {
+      "t": "The violins stop, and the trumpets go on.",
+      "g": "i",
+      "e": {
+       "f": "wrong-group"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "That is a piano, not a harp.",
+      "g": "i"
+     },
+     {
+      "t": "I hear two singers.",
+      "g": "i"
+     },
+     {
+      "t": "A second drum joins in.",
+      "g": "i",
+      "e": {
+       "l": "follows-the-name"
+      }
+     },
+     {
+      "t": "It starts like a whisper.",
+      "g": "l",
+      "e": {
+       "s": "mixes-loud-and-fast"
+      }
+     },
+     {
+      "t": "The end is much softer.",
+      "g": "l"
+     },
+     {
+      "t": "The drums nearly cover the singer.",
+      "g": "l",
+      "e": {
+       "i": "follows-the-name"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The sound swells bit by bit, like a wave.",
+      "g": "l"
+     },
+     {
+      "t": "You can hardly hear the guitar now.",
+      "g": "l",
+      "e": {
+       "i": "follows-the-name"
+      }
+     },
+     {
+      "t": "One great bang wakes me up.",
+      "g": "l",
+      "e": {
+       "s": "mixes-loud-and-fast"
+      }
+     },
+     {
+      "t": "It slows down near the end.",
+      "g": "s"
+     },
+     {
+      "t": "The drummer is rushing now.",
+      "g": "s",
+      "e": {
+       "i": "follows-the-name",
+       "l": "mixes-loud-and-fast"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "I would have to run to keep up with this.",
+      "g": "s"
+     },
+     {
+      "t": "This part drags like tired feet.",
+      "g": "s"
+     },
+     {
+      "t": "The beat goes twice as quickly here.",
+      "g": "s",
+      "e": {
+       "l": "mixes-loud-and-fast"
+      }
+     },
+     {
+      "t": "The singer takes it more slowly than on the record.",
+      "g": "s",
+      "e": {
+       "i": "follows-the-name"
+      }
+     },
+     {
+      "t": "The chorus comes again.",
+      "g": "f"
+     },
+     {
+      "t": "The first tune returns at the end.",
+      "g": "f"
+     },
+     {
+      "t": "You hear the same part three times.",
+      "g": "f"
+     },
+     {
+      "t": "After the new part, the old one is back.",
+      "g": "f"
+     },
+     {
+      "t": "All the verses have the same tune.",
+      "g": "f"
+     },
+     {
+      "t": "The guitar opens the song, and the same bit ends it.",
+      "g": "f",
+      "e": {
+       "i": "follows-the-name",
+       "l": "misses-what-comes-back"
+      },
+      "w": "r4"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-good-way-to-listen",
+   "can": "how",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "way",
+    "items": [
+     {
+      "id": "drums",
+      "show": "Zoe heard a song once while she was drawing. Now she is asked what the drums did, and she does not know.",
+      "a": "Play it again and follow the drums.",
+      "no": {
+       "Play it again, as loud as it goes.": "louder-is-better",
+       "Play it again and catch everything.": "bad-ears"
+      }
+     },
+     {
+      "id": "bass",
+      "show": "Sam says there is no bass guitar in the song. Lena plays it again and hums the low notes. Now Sam hears it.",
+      "a": "A sound can be there and go unnoticed.",
+      "no": {
+       "Sam has bad ears for music.": "bad-ears",
+       "The song was louder this time.": "louder-is-better"
+      }
+     },
+     {
+      "id": "two",
+      "show": "Two friends hear one song. One can tell you the words, the other the rhythm of the drums.",
+      "a": "both of them",
+      "no": {
+       "the one with the words": "bad-ears",
+       "neither, both missed something": "bad-ears"
+      }
+     },
+     {
+      "id": "boring",
+      "show": "Kai says: “That piece is boring.” His sister asks: “What did you hear in it?”",
+      "a": "The same four notes, over and over.",
+      "no": {
+       "It is the worst piece I know.": "liking-is-not-hearing",
+       "I like the other one better.": "liking-is-not-hearing"
+      }
+     },
+     {
+      "id": "hiphop",
+      "show": "Ivy listens to hip-hop and draws a mark each time the chorus comes. Her friend says: “That is for classical music.”",
+      "a": "It works with any music.",
+      "no": {
+       "It works only with old music.": "only-some-music",
+       "It works only without words.": "only-some-music"
+      }
+     },
+     {
+      "id": "ring",
+      "show": "Omar listened with headphones, very loud. Now his ears ring.",
+      "a": "It was too loud for his ears.",
+      "no": {
+       "He listened with great care.": "louder-is-better",
+       "His ears are getting stronger.": "louder-is-better"
+      }
+     },
+     {
+      "id": "band",
+      "show": "The band gets out of time. The drummer looks up and listens to the bass player.",
+      "a": "to find one beat together",
+      "no": {
+       "to see who is louder": "louder-is-better",
+       "to learn who made the mistake": "bad-ears"
+      }
+     },
+     {
+      "id": "second",
+      "show": "On the first hearing Mei notices a trumpet. On the second she finds that there are two.",
+      "a": "A second hearing can add something.",
+      "no": {
+       "Her first hearing was useless.": "bad-ears",
+       "The players changed the piece.": "bad-ears"
+      }
+     },
+     {
+      "id": "question",
+      "show": "A song you do not know is on the radio.",
+      "a": "When does the singer stop?",
+      "no": {
+       "How long did they practice?": "does-not-know-it-yet",
+       "Do most people like it?": "liking-is-not-hearing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "map-of-a-song",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "piece": [
+      "a song with a verse and a chorus",
+      "a short piece with no words",
+      "a song that an older person loved when young",
+      "a song from a film you both know"
+     ]
+    }
+   },
+   "materials": "paper | colored pencils | {piece}",
+   "setup": "an adult plays it first and knows where the parts begin",
+   "ask": "first time: only listen | second time: child draws a new box for each new part; a part that comes back gets the same color | third time: put one word or sign into each box, such as an instrument or loud and soft | ask: where are we now? let child point while it plays | then: what would happen if the last part were left out?",
+   "watch": [
+    {
+     "see": "same color for parts that return",
+     "means": "hears how the piece is built",
+     "next": "ask: is it quite the same the second time?"
+    },
+    {
+     "see": "a new box for every line of the words",
+     "means": "goes by the words",
+     "next": "hum it with no words and listen for the tune that returns"
+    },
+    {
+     "see": "boxes and music do not match",
+     "means": "it goes by fast",
+     "next": "stop after each part"
+    },
+    {
+     "see": "your maps differ",
+     "means": "both can be sound",
+     "next": "tell each other what made you draw a new box"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  },
+  {
+   "id": "two-listeners",
+   "can": "pair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "me": "the loudest and the softest place",
+      "you": "who has the tune"
+     },
+     {
+      "me": "who has the tune",
+      "you": "the drums, or whatever keeps the beat"
+     },
+     {
+      "me": "what comes back",
+      "you": "the lowest sound you can find"
+     },
+     {
+      "me": "the lowest sound I can find",
+      "you": "the moments with no singing"
+     }
+    ]
+   },
+   "materials": "one piece of music, two or three minutes | paper and pencil for both",
+   "setup": "say: I follow {me}; you follow {you}",
+   "ask": "listen, no talking | then tell each other what you found; the other may ask questions | play it again and check what the other one said | then change jobs",
+   "watch": [
+    {
+     "see": "tells more than you expected",
+     "means": "can follow one thing for a while",
+     "next": "ask: when did it change?"
+    },
+    {
+     "see": "jumps to another thing",
+     "means": "something else was stronger",
+     "next": "fine; ask what pulled them away"
+    },
+    {
+     "see": "says: nothing happened",
+     "means": "it may have stayed the same",
+     "next": "that is a finding too; ask: was it so to the very end?"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  },
+  {
+   "id": "listen-to-yourself",
+   "can": "self",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "goal": [
+      "a steady speed",
+      "words one can understand",
+      "a clear start and a clear end",
+      "loud and soft places"
+     ]
+    }
+   },
+   "materials": "a phone that records | a song or a piece child can sing or play",
+   "setup": "record one short part",
+   "ask": "before you play it back choose one thing to listen for: {goal} | listen | child says what was there, first something that worked | choose one thing to change and record again | compare: can you hear the change? | delete both if child wants",
+   "watch": [
+    {
+     "see": "hears a difference",
+     "means": "can use the ear to practice",
+     "next": "ask: what next?"
+    },
+    {
+     "see": "says: my voice sounds strange",
+     "means": "everybody finds that at first",
+     "next": "say: so do I, with mine; we listen for {goal} only"
+    },
+    {
+     "see": "finds only faults",
+     "means": "may be hard on themselves",
+     "next": "ask for one good spot before anything else"
+    },
+    {
+     "see": "does not want to hear it",
+     "means": "allowed",
+     "next": "clap or tap something and record that"
+    }
+   ],
+   "safety": "the recording stays with you; send it to nobody | sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  }
+ ],
+ "left_out": {
+  "recordings on the page to be judged": "the page has none yet",
+  "how the music makes you feel, as a task with an answer": "music-and-feelings has it, with no marks",
+  "one song, a third time, for little ones": "listening-for-sounds has it"
+ },
+ "sources": [
+  "https://www.nidcd.nih.gov/health/noise-induced-hearing-loss",
+  "https://dspace.library.uvic.ca/bitstreams/c702cb2f-f428-4c8e-9f6a-3094ee54dad5/download (summary only)"
+ ],
+ "lines": {
+  "note": "what is this listener noticing?",
+  "note.i": "it names who makes the sound",
+  "note.l": "it tells how strong the sound is",
+  "note.s": "it tells how quickly the beat goes",
+  "note.f": "it tells how the parts of the piece follow each other",
+  "note.r1": "it tells who plays now, not whether a part returns",
+  "note.r2": "drums and singer are named, but the remark is about how strong they sound",
+  "note.r3": "it is about the speed; the drummer is only the one who does it",
+  "note.r4": "the guitar is named, but the remark is that the opening comes back",
+  "way.drums": "what helps most?",
+  "way.drums.why": "one thing at a time; louder is not clearer",
+  "way.bass": "what does this show?",
+  "way.bass.why": "once you know what to follow, you can find it",
+  "way.two": "who listened well?",
+  "way.two.why": "nobody follows everything at once; together they know more",
+  "way.boring": "which answer fits her question?",
+  "way.boring.why": "she asks for something you can hear; liking or not is his own matter",
+  "way.hiphop": "what is true?",
+  "way.hiphop.why": "every kind of music has something to follow",
+  "way.ring": "what does the ringing tell?",
+  "way.ring.why": "ringing is a warning sign; loud sound can harm hearing for good: turn it down, take breaks, and tell a grown-up",
+  "way.band": "why?",
+  "way.band.why": "people who play together listen all the time",
+  "way.second": "what does this show?",
+  "way.second.why": "the recording is the same; she could go further, because she knew the first part",
+  "way.question": "which question can you answer by listening?",
+  "way.question.why": "the answer must be in the sound"
+ }
+}

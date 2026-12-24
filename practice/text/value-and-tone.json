@@ -1,0 +1,162 @@
+{
+ "title": "Value: light and dark",
+ "intro": "Your child is learning that value, which many call tone, is how light or dark something is, whatever its color. Two colors can have the same value and fade into each other in a gray copy. A tone looks lighter beside dark and darker beside light. The eye is drawn to places where light meets dark, but contrast everywhere leaves nothing special.",
+ "errors": {
+  "goes-by-the-hue": {
+   "means": "Color is loud, so your child may take a difference in color for a difference in light and dark.",
+   "next": "Take a black-and-white photo of the two side by side."
+  },
+  "fooled-by-the-neighbor": {
+   "means": "The eye always compares, so the patch may seem to have changed.",
+   "next": "Cut two patches from one sheet and slide them together."
+  },
+  "more-is-better": {
+   "means": "More color or more of everything helps sometimes, but not here.",
+   "next": "Ask, \"What would still be there in a gray copy?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way round.",
+   "next": "Ask, \"Which one is at the very start?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the two ends but not the middle.",
+   "next": "Ask, \"Which two are hardest to tell apart? What is different about them?\""
+  },
+  "forgets-what-is-around-it": {
+   "means": "Your child may be looking only at the egg, not at what lies around it.",
+   "next": "Lay a scrap of white paper on a white sheet, then on a dark one. Ask, \"Where does it look whiter?\""
+  },
+  "expects-the-small-things": {
+   "means": "Your child may be thinking of what one sees with open eyes.",
+   "next": "Look at a picture together with nearly shut eyes. Ask, \"What is gone now, and what is still there?\""
+  }
+ },
+ "tasks": {
+  "light-to-dark": {
+   "title": "Light to dark",
+   "about": "This checks whether your child can put tones in order."
+  },
+  "what-the-gray-copy-shows": {
+   "title": "The gray copy",
+   "about": "This checks whether your child can work out what is left when color is taken away."
+  },
+  "bet-on-the-gray-photo": {
+   "title": "Bet on the gray photo",
+   "materials": "Things to compare ({set}), and a phone or camera with a black-and-white setting, held by you.",
+   "setup": "Work in even daylight, with no lamp on one side. Leave out things that shine.",
+   "say": "\"Forget the color names. Lay them from the lightest to the darkest. A trick is to look with nearly shut eyes.\" Your child marks the two that are hardest to tell apart. Then take a black-and-white photo of the whole row and ask, \"Where were we right? Which one fooled us?\" Often strong reds and blues turn out darker than people think, and yellow lighter. Phones differ a little.",
+   "watch": [
+    {
+     "see": "Changes the order after the photo and says why.",
+     "means": "Your child is learning to see value under color.",
+     "next": "Ask your child to find two colors that turn into the same gray."
+    },
+    {
+     "see": "Sorts by rainbow order.",
+     "means": "Your child is going by hue, which color it is.",
+     "next": "Ask of two, \"Which would be harder to find in the dark?\""
+    },
+    {
+     "see": "Sees two trade places in the photo.",
+     "means": "They are near neighbors. Cameras also turn color to gray in their own way.",
+     "next": "Call them equal."
+    },
+    {
+     "see": "Says the photo is wrong.",
+     "means": "The eye and the camera are not the same.",
+     "next": "Look at both with nearly shut eyes and decide together."
+    },
+    {
+     "see": "Mixes up the same colors again and again, such as red and green.",
+     "means": "Some people see these colors differently. That is not a mistake.",
+     "next": "Name the colors aloud and go by lighter and darker. Ask about an eye check at the next visit."
+    }
+   ],
+   "safety": "A grown-up takes down glass and cans. Use only the camera on the phone."
+  },
+  "a-ruler-for-light-and-dark": {
+   "title": "A ruler for dark",
+   "materials": "A strip of stiff paper with five boxes in a row, a soft pencil and scissors.",
+   "setup": "Leave box one white and make box five as dark as you can. Then find the middle for box three, then two and four. Punch or cut a small hole near each box, or use the edge of the strip.",
+   "say": "\"This is a ruler, not for length but for dark.\" Hold it close and measure {where}. Ask, \"Which step fits here? And there? Find the lightest and the darkest place.\" Guess first, then measure. For you: {hint}. Ask, \"Did you think it was all white?\"",
+   "watch": [
+    {
+     "see": "Finds that white things are not white everywhere.",
+     "means": "Your child sees value and not what is known about the thing.",
+     "next": "Draw it with those steps only."
+    },
+    {
+     "see": "Makes boxes two, three and four look alike.",
+     "means": "The pencil steps are hard to hit.",
+     "next": "Put more on box four and take some off box two with an eraser."
+    },
+    {
+     "see": "Says it is white, that is all.",
+     "means": "Your child knows that the thing is white.",
+     "next": "Cover everything but two spots with your hands and ask, \"Which spot is darker?\""
+    },
+    {
+     "see": "Holds the strip in other light than the thing.",
+     "means": "Then it cannot fit.",
+     "next": "Hold it right beside the spot."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Stay sitting, with no climbing to reach a corner. Small pieces are a choking risk for a child under 3 or one who mouths things."
+  },
+  "only-three-tones": {
+   "title": "Only three tones",
+   "materials": "Black, white and gray paper (or newspaper for the gray), a {base} sheet to glue on, scissors and a glue stick.",
+   "setup": "Make {pic}. Use no lines and no color.",
+   "say": "\"Before you glue, choose the one place people should see first. Put the strongest light against dark there, and keep the rest closer together.\" Lay it, step back, look with nearly shut eyes, change one thing, then glue. Ask somebody, \"What do you see first?\" Ask your child, \"Was that your place? If not, what pulled more?\"",
+   "watch": [
+    {
+     "see": "Keeps the strongest contrast for one place.",
+     "means": "Your child is planning light and dark.",
+     "next": "Ask your child to move that place by changing two pieces."
+    },
+    {
+     "see": "Puts strong contrast everywhere.",
+     "means": "Each piece looks good alone.",
+     "next": "Turn half of the white pieces into gray and ask, \"What happens?\""
+    },
+    {
+     "see": "Lets the thing melt into the background.",
+     "means": "Two tones are too close, or that was the plan.",
+     "next": "Ask, \"Do you want it hidden or seen?\""
+    },
+    {
+     "see": "Wants color.",
+     "means": "Color is fun, and it hides light and dark.",
+     "next": "Do a second one in color with the same light and dark."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Small pieces are a choking risk for a child under 3 or one who mouths things. Newsprint rubs off, so wash hands after."
+  }
+ },
+ "lines": {
+  "gray-steps": "Go from the lightest to the darkest. Tap them in order. Then tap the check mark.",
+  "gray-steps.why": "More black in the mix makes it darker.",
+  "pencil-steps": "This is black pencil on white paper. Go from the lightest to the darkest patch. Tap them in order. Then tap the check mark.",
+  "pencil-steps.why": "The more of the white paper is covered, the darker the patch looks from afar.",
+  "gray-copy.vanish": "Why? Tap one. Then tap the check mark.",
+  "gray-copy.vanish.why": "Without color only light and dark are left. If both are equally dark, nothing shows.",
+  "gray-copy.yellow": "Why is it hard to read? Tap one. Then tap the check mark.",
+  "gray-copy.yellow.why": "Both are very light, so there is hardly any contrast, or difference in light and dark.",
+  "gray-copy.navy": "Which patch is darker in the copy? Tap one. Then tap the check mark.",
+  "gray-copy.navy.why": "A full yellow is always light, and a navy blue is always dark.",
+  "gray-copy.twins": "Which gray is lighter? Tap one. Then tap the check mark.",
+  "gray-copy.twins.why": "They come from one sheet. Only the neighbors differ.",
+  "gray-copy.paper": "How can you make the egg look whiter? Tap one. Then tap the check mark.",
+  "gray-copy.paper.why": "Paper cannot get whiter, but it looks whiter beside something dark.",
+  "gray-copy.squint": "What do you still see best? Tap one. Then tap the check mark.",
+  "gray-copy.squint.why": "The small things blur, and the big light and dark parts stay.",
+  "gray-copy.sign": "What helps most? Tap one. Then tap the check mark.",
+  "gray-copy.sign.why": "Letters show when they are much lighter or much darker than what is behind them.",
+  "gray-copy.pink": "How do the two look in the copy? Tap one. Then tap the check mark.",
+  "gray-copy.pink.why": "Pink is much lighter than dark red, though both belong to red.",
+  "gray-copy.hidden": "What do you see in the copy? Tap one. Then tap the check mark.",
+  "gray-copy.hidden.why": "Color is taken away, and light and dark stay.",
+  "gray-copy.coat": "Which will be hardest to see on a dark road at night? Tap one. Then tap the check mark.",
+  "gray-copy.coat.why": "A dark thing in front of a dark place has nothing to stand out from. Reflectors help most of all."
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "title": "Using a keyboard",
+ "intro": "Learning to type with short taps, to make capitals and upper signs with Shift, and to mend mistakes.",
+ "errors": {
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Do two together, and say the reason aloud each time."
+  },
+  "mixes-shift-and-caps": {
+   "means": "Shift and Caps Lock both make capitals, so they may be mixed up.",
+   "next": "Type 1 with each and compare."
+  },
+  "other-slip": {
+   "means": "The learner may not have tried this slip.",
+   "next": "Make that slip on purpose together and look at the screen."
+  },
+  "upper-sign-without-shift": {
+   "means": "The learner may not know the key well yet.",
+   "next": "Look at the key together: \"Is the sign above or below?\""
+  },
+  "shift-for-a-lower-sign": {
+   "means": "The learner may think every sign needs Shift.",
+   "next": "Press the key alone and look."
+  }
+ },
+ "lines": {
+  "shift": "With Caps Lock off on a US keyboard, do you need Shift? Tap one. Then tap the check mark.",
+  "shift.yes": "It is an upper sign or a capital letter. So hold Shift.",
+  "shift.no": "It is a lower sign or a small letter. Press it alone.",
+  "slip.caps": "What happened at the keys? Tap one. Then tap the check mark.",
+  "slip.caps.why": "On Windows, Shift with Caps Lock on gives small letters. A Mac gives capitals.",
+  "slip.long": "What happened at the keys? Tap one. Then tap the check mark.",
+  "slip.long.why": "Let go of Shift as soon as the first letter is there.",
+  "slip.noshift": "What happened at the keys? Tap one. Then tap the check mark.",
+  "slip.noshift.why": "The percent sign is the upper sign on the key for 5.",
+  "slip.repeat": "What happened at the keys? Tap one. Then tap the check mark.",
+  "slip.repeat.why": "On Windows, a key that stays down types again and again. Tap shortly.",
+  "slip.space": "What happened at the keys? Tap one. Then tap the check mark.",
+  "slip.space.why": "The space bar makes the empty place between two words.",
+  "slip.next": "What happened at the keys? Tap one. Then tap the check mark.",
+  "slip.next.why": "W is right beside E.",
+  "slip.order": "What happened at the keys? Tap one. Then tap the check mark.",
+  "slip.order.why": "All the letters are right. One came too early.",
+  "slip.room": "What happened at the keys? Tap one. Then tap the check mark.",
+  "slip.room.why": "Shift was down for the second 1. That gives ! on a US keyboard.",
+  "slip.capsnum": "What happened at the keys? Tap one. Then tap the check mark.",
+  "slip.capsnum.why": "Caps Lock leaves number keys alone. Only Shift turns 5 into %."
+ },
+ "tasks": {
+  "with-or-without-shift": {
+   "title": "Shift or no Shift",
+   "about": "This checks whether the learner knows which signs need Shift on a US keyboard."
+  },
+  "read-the-slip": {
+   "title": "Read the slip",
+   "about": "This checks whether the learner can work out from the screen what the fingers did."
+  },
+  "type-it-and-mend-it": {
+   "title": "Type and mend",
+   "materials": "A computer with a keyboard, an empty practice page and paper.",
+   "setup": "Write this line on paper, then click on the page so the thin line blinks there: {line}",
+   "say": "The learner copies it, one short tap for each sign. Ask: \"Is it the same?\" To mend: click behind the slip, press Backspace, type it again. On a US keyboard this line has {has}. Then the learner types one own sentence. Ask: \"Which key did you look for the longest?\"",
+   "watch": [
+    {
+     "see": "Mends only the slip and leaves the rest.",
+     "means": "May steer the blinking line well.",
+     "next": "Use the arrow keys to get to the slip."
+    },
+    {
+     "see": "Erases everything back to the slip.",
+     "means": "It works, but costs a lot.",
+     "next": "Say: \"Click right behind the slip, then press Backspace once.\""
+    },
+    {
+     "see": "Uses Caps Lock for every capital.",
+     "means": "It works for letters.",
+     "next": "Show Shift: one hand holds it, the other taps."
+    },
+    {
+     "see": "Presses Enter at the end of every line.",
+     "means": "A typewriter needed that.",
+     "next": "Say: \"The line breaks by itself. Enter is for a new paragraph.\""
+    },
+    {
+     "see": "Letters appear in the wrong place, or not at all.",
+     "means": "The line is blinking somewhere else.",
+     "next": "Click where the text should go."
+    },
+    {
+     "see": "Cannot hold two keys at once.",
+     "means": "This can be hard for one hand.",
+     "next": "Turn on Sticky Keys in the accessibility settings. Then one key after the other works."
+    }
+   ],
+   "safety": "Use made-up text, with no real address and no password. Keep a loose hand, a straight wrist and the elbow close to the body. Stop and rest if a hand, wrist or arm hurts."
+  },
+  "the-same-on-glass": {
+   "title": "Keys on glass",
+   "materials": "A phone or a tablet, and a page for notes.",
+   "setup": "Tap on the page, and the keyboard appears.",
+   "say": "Ask: \"Where would you look?\" The learner looks for: {find}. If stuck, help: {tip}. Then ask: \"Which signs were on top on the real keyboard? Where are they hidden here? Why does the glass keyboard hide them?\"",
+   "watch": [
+    {
+     "see": "Looks behind another key without help.",
+     "means": "May know that one key can hold many signs.",
+     "next": "Find a sign that neither of you has used."
+    },
+    {
+     "see": "The phone changes the word by itself.",
+     "means": "It guesses words.",
+     "next": "Look before you go on. The guessing can be turned off."
+    },
+    {
+     "see": "Misses the small keys.",
+     "means": "Fingers are wider than keys.",
+     "next": "Turn the phone on its side, or make the text larger in the settings."
+    },
+    {
+     "see": "Taps twice on the arrow and gets only capitals.",
+     "means": "That is the Caps Lock of the glass keyboard.",
+     "next": "Tap the arrow once more."
+    }
+   ],
+   "safety": "Write in notes, not in a message. A child uses only a machine and an account that a grown-up has allowed.",
+   "values": {
+    "the arrow pointing up gives capitals; the key 123 or ?123 shows numbers and signs": "the arrow pointing up gives capitals. The key 123 or ?123 shows numbers and signs",
+    "the key 123 or ?123 shows them; ABC brings the letters back": "the key 123 or ?123 shows them, and ABC brings the letters back",
+    "hold a letter down for a moment: its accents appear; the key with an x takes away": "hold a letter down for a moment and its accents appear. The key with an x takes a letter away"
+   }
+  }
+ }
+}

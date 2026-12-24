@@ -1,0 +1,416 @@
+{
+ "topic": "telling-time-5-minute-intervals-2nd",
+ "understand": {
+  "five": "the long hand takes 5 minutes from one number to the next",
+  "zero": "the count begins with 0 at the 12, so the 1 stands for 5",
+  "short": "the short hand creeps on all the time; between two numbers the hour is the one it has passed",
+  "to": "after half past, people often say how many minutes are left to the next hour",
+  "both": "both hands must fit together"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads a clock to 5 minutes"
+  },
+  "say": {
+   "claim": "recognize",
+   "does": "finds the time that belongs to words such as ten to four"
+  },
+  "short": {
+   "claim": "explain",
+   "does": "tells the hour from the short hand alone, and about how late in the hour it is"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "says why 7 on the clock means 35 minutes"
+  },
+  "feel": {
+   "claim": "transfer",
+   "does": "knows about how long 5 minutes are"
+  }
+ },
+ "errors": {
+  "takes-the-next-hour": {
+   "looks": "says the hour that is still to come",
+   "suggests": "the short hand is close to that number; that fools many",
+   "next": "ask: has it reached the number yet?"
+  },
+  "mixes-full-and-half": {
+   "looks": "mixes up o’clock and half past",
+   "suggests": "may not look at the long hand",
+   "next": "ask: is the long hand at the top or at the bottom?"
+  },
+  "reads-the-number-as-minutes": {
+   "looks": "reads 7 as 7 minutes",
+   "suggests": "may read the number that is printed there",
+   "next": "count by fives from the 12: touch each number"
+  },
+  "swaps-the-hands": {
+   "looks": "reads the short hand as minutes and the long one as hours",
+   "suggests": "may not know yet which hand is which",
+   "next": "cover the long hand: which hour are we in?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks an answer that is close to the right one",
+   "suggests": "may have the idea, with a slip on the way",
+   "next": "work it out again and say each step"
+  }
+ },
+ "lines": {
+  "say": "What does the clock show?",
+  "say.why": "past counts from the hour that has begun; to counts what is left until the next hour"
+ },
+ "tasks": [
+  {
+   "id": "every-five-minutes",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "readClock",
+   "params": {
+    "step": 5
+   },
+   "items": 8
+  },
+  {
+   "id": "ten-to-ten-past",
+   "can": "say",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "matchUp",
+   "params": {
+    "ask": "say",
+    "pairs": [
+     {
+      "q": "Ten to four",
+      "a": "3:50",
+      "near": [
+       "4:50",
+       "3:10",
+       "4:10"
+      ]
+     },
+     {
+      "q": "Ten past four",
+      "a": "4:10",
+      "near": [
+       "3:10",
+       "4:50",
+       "3:50"
+      ]
+     },
+     {
+      "q": "Ten to five",
+      "a": "4:50",
+      "near": [
+       "3:50",
+       "4:10",
+       "3:10"
+      ]
+     },
+     {
+      "q": "Twenty to six",
+      "a": "5:40",
+      "near": [
+       "6:40",
+       "5:20",
+       "6:20"
+      ]
+     },
+     {
+      "q": "Twenty past six",
+      "a": "6:20",
+      "near": [
+       "5:20",
+       "6:40",
+       "5:40"
+      ]
+     },
+     {
+      "q": "Twenty past five",
+      "a": "5:20",
+      "near": [
+       "6:20",
+       "5:40",
+       "6:40"
+      ]
+     },
+     {
+      "q": "Five to nine",
+      "a": "8:55",
+      "near": [
+       "8:05",
+       "9:05"
+      ]
+     },
+     {
+      "q": "Five past nine",
+      "a": "9:05",
+      "near": [
+       "8:05",
+       "8:55"
+      ]
+     },
+     {
+      "q": "Five past eight",
+      "a": "8:05",
+      "near": [
+       "9:05",
+       "8:55"
+      ]
+     },
+     {
+      "q": "Quarter past two",
+      "a": "2:15",
+      "near": [
+       "3:15",
+       "2:45",
+       "1:45"
+      ]
+     },
+     {
+      "q": "Quarter to three",
+      "a": "2:45",
+      "near": [
+       "1:45",
+       "2:15",
+       "3:15"
+      ]
+     },
+     {
+      "q": "Quarter to two",
+      "a": "1:45",
+      "near": [
+       "2:45",
+       "2:15"
+      ]
+     },
+     {
+      "q": "Quarter past three",
+      "a": "3:15",
+      "near": [
+       "2:15",
+       "2:45"
+      ]
+     },
+     {
+      "q": "Twenty-five past seven",
+      "a": "7:25",
+      "near": [
+       "8:25",
+       "7:35"
+      ]
+     },
+     {
+      "q": "Twenty-five to eight",
+      "a": "7:35",
+      "near": [
+       "7:25",
+       "8:25"
+      ]
+     },
+     {
+      "q": "Twenty-five past eight",
+      "a": "8:25",
+      "near": [
+       "7:25",
+       "7:35"
+      ]
+     },
+     {
+      "q": "Ten past three",
+      "a": "3:10",
+      "near": [
+       "4:10",
+       "3:50",
+       "4:50"
+      ]
+     },
+     {
+      "q": "Twenty to seven",
+      "a": "6:40",
+      "near": [
+       "5:40",
+       "6:20",
+       "5:20"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "only-the-short-hand",
+   "can": "short",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "just before the 3",
+      "a": "nearly 3, such as 2:50 or 2:55"
+     },
+     {
+      "s": "a little past the 6",
+      "a": "a bit after 6, such as 6:10"
+     },
+     {
+      "s": "halfway between the 9 and the 10",
+      "a": "about half past 9"
+     },
+     {
+      "s": "three quarters of the way from the 11 to the 12",
+      "a": "about 11:45"
+     }
+    ]
+   },
+   "materials": "paper | pencil | a real clock with hands, if you have one",
+   "setup": "draw a clock with all twelve numbers and only a short hand: {s}",
+   "ask": "say: the long hand has fallen off | ask: which hour are we in? early or late in that hour? | then: about where must the long hand have been? child draws it | ask: what would the short hand do in the next 20 minutes? | answer: {a}",
+   "watch": [
+    {
+     "see": "names the hour that was passed, and says early or late",
+     "means": "reads the short hand as moving all the time",
+     "next": "ask: could the long hand be at the 12 here? why not?"
+    },
+    {
+     "see": "names the number that is closest, though it is not reached yet",
+     "means": "very common with ten to an hour",
+     "next": "ask: has it got there yet?"
+    },
+    {
+     "see": "puts the long hand where it cannot be",
+     "means": "may see the two hands as strangers",
+     "next": "on a real clock turn the long hand slowly round once and watch the short one"
+    },
+    {
+     "see": "says that nobody can tell without the long hand",
+     "means": "right for the exact minute",
+     "next": "ask: is it nearer to this hour or to the next one?"
+    }
+   ],
+   "safety": "a real clock: a grown-up takes it down and keeps the battery door closed"
+  },
+  {
+   "id": "straighten-the-clock",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "7",
+      "a": "35"
+     },
+     {
+      "n": "4",
+      "a": "20"
+     },
+     {
+      "n": "9",
+      "a": "45"
+     },
+     {
+      "n": "11",
+      "a": "55"
+     }
+    ]
+   },
+   "materials": "a long strip of paper, or sheets taped end to end | pencil | ruler",
+   "setup": "draw a line with 60 small steps, all alike, and write 0 at the start; it may go round a corner",
+   "ask": "say: this is one trip of the long hand, laid out straight | child writes 12 at the 0, then a 1 where 5 minutes are over, a 2 at the next five, and so on | ask: at which minute does the {n} stand? why is it not {n} minutes? | ask: what stands at the 60? | answer: {n} stands at {a}; the numbers on a clock count hours, and the long hand uses them as marks for fives; at 60 stands the 12 again",
+   "watch": [
+    {
+     "see": "says each number is five small steps on",
+     "means": "has the reason, not only the rhyme",
+     "next": "ask: what stands at 5 minutes before the end?"
+    },
+    {
+     "see": "writes the 1 at the start",
+     "means": "may begin to count with the first mark",
+     "next": "ask: how many minutes are over when the trip begins?"
+    },
+    {
+     "see": "counts all the small steps",
+     "means": "safe, and slow",
+     "next": "ask: could you go in jumps?"
+    },
+    {
+     "see": "says it is so because of the five times table",
+     "means": "true, but ask on",
+     "next": "ask: what are there five of between two numbers?"
+    }
+   ],
+   "safety": "paper strip never around a neck"
+  },
+  {
+   "id": "how-long-is-five-minutes",
+   "can": "feel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "sit and look out of the window"
+     },
+     {
+      "x": "draw anything you like"
+     },
+     {
+      "x": "tidy a drawer or a shelf"
+     }
+    ]
+   },
+   "materials": "a clock with hands",
+   "setup": "the clock hangs or stands where you see it all the time, and child sees it only when turning round",
+   "ask": "child looks at the clock, says where the long hand is and where it will be in 5 minutes | then turns away and does this: {x} | child calls out when 5 minutes seem to be over | ask: where is the long hand now? how many minutes was it really? | do the same on another day with something else to do | ask: when did it feel long, when short?",
+   "watch": [
+    {
+     "see": "says: one number further",
+     "means": "knows how far the long hand goes",
+     "next": "ask: and the short hand: how far has it gone?"
+    },
+    {
+     "see": "calls much too early or late",
+     "means": "usual, for grown-ups too",
+     "next": "you try it as well: how near do you get?"
+    },
+    {
+     "see": "moves the hand by five numbers",
+     "means": "may take five minutes for five numbers",
+     "next": "count the small steps from one number to the next"
+    },
+    {
+     "see": "counts in the head to 60, five times",
+     "means": "a way to measure without a clock",
+     "next": "ask: is your counting as fast as a second?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "hours and half hours": "telling-time-to-hour-half-hour-2nd",
+  "times between two numbers": "telling-time-to-5-minutes",
+  "how long between two times": "elapsed-time"
+ },
+ "sources": [
+  "https://jnc.psychopen.eu/index.php/jnc/article/view/5793"
+ ]
+}

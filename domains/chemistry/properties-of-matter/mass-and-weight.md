@@ -20,16 +20,26 @@ status: validated
 # Mass and Weight: What's the Difference?
 
 ## Core Idea
-Mass is the amount of matter in an object — how much "stuff" it is made of. Weight is the pull of gravity on that mass. On Earth, objects with more mass weigh more. The difference matters because mass stays the same no matter where you go, but weight changes depending on gravity. An astronaut on the Moon has the same mass as on Earth, but weighs much less because the Moon's gravity is weaker. We measure mass in grams and kilograms using a balance.
+**Mass** is how much stuff is in a thing. **Weight** is how hard gravity pulls on that stuff. Take a thing to another place, and its mass stays the same, but its weight can change. The Moon pulls about one sixth as hard as the Earth. There you could lift a full school bag with one finger or two, though nothing is missing from it. On Earth, more mass always means more weight, so in daily life people use one word for both. Mass is measured in grams and kilograms, and a balance compares masses.
 
 ## How It's Best Learned
-Have students hold objects of different masses and compare. Use a balance to measure mass in grams. Discuss what would happen to their weight on the Moon vs. Earth using a scale (weight changes) vs. a balance (mass stays the same). Compare a bag of feathers and a bag of rocks that are the same size but different masses.
+1. Lift a bag with six cans, then one can. On the Moon the six would feel about like the one does here. The cans are all still there.
+2. Press a ball of modeling clay flat. Weigh it before and after on a kitchen scale. No bit is lost, so nothing changes.
+3. Hang a small bag on a strong rubber band. Put in one, two, three apples and mark how far it stretches. That is a scale that feels weight.
+4. Make a balance from a ruler on a pencil. Its two sides compare mass.
+5. Write a letter from the Moon with one mistake, and let somebody find it.
+
+If you are stuck, ask two things. Has any stuff been added or taken away? Is it in a place that pulls less hard?
+
+Weigh things, not people. Lift with both hands, and no more than is easy. Keep your feet clear. A grown-up ties the rubber band, and faces stay away from it.
 
 ## Common Misconceptions
-- Using "mass" and "weight" as if they mean the same thing.
-- Thinking bigger objects always have more mass (a small rock can have more mass than a big balloon).
-- Believing mass changes when you go to a different planet.
-- Assuming a balance and a scale measure the same thing (a balance compares masses; a scale measures the pull of gravity).
+- Mass and weight are the same. (Mass is how much stuff there is. Weight is how hard gravity pulls on it.)
+- Bigger things have more mass. (A beach ball is bigger than a brick and has much less.)
+- Things lose mass on the Moon. (Only the pull is less. Nothing is missing.)
+- There is no gravity on the Moon. (It pulls about one sixth as hard as the Earth, so a jumper comes down slowly.)
+- A scale and a balance do the same. (A scale feels the push down, and on the Moon it shows less. A balance compares two sides, and on the Moon it still agrees.)
+- A kilogram of nails has more mass than a kilogram of feathers. (Both are a kilogram. The feathers need a bigger bag.)
 
 ## Questions
 
@@ -37,7 +47,7 @@ Have students hold objects of different masses and compare. Use a balance to mea
 - question: "An astronaut has a mass of 70 kilograms on Earth. What is the astronaut's mass on the Moon?"
   type: multiple-choice
   options:
-    - "About 12 kilograms — the Moon has less gravity"
+    - "About 12 kilograms — the Moon has less gravity than Earth"
     - "70 kilograms — mass does not change based on location"
     - "0 kilograms — there is no gravity on the Moon"
     - "140 kilograms — the Moon doubles your mass"
@@ -52,17 +62,15 @@ Have students hold objects of different masses and compare. Use a balance to mea
 - question: "What is the difference between mass and weight?"
   type: short-answer
   answer: "Mass is the amount of matter in an object and stays the same everywhere. Weight is the force of gravity pulling on that mass and changes depending on the strength of gravity (for example, you weigh less on the Moon than on Earth, but your mass stays the same)."
-  explanation: "Mass is an intrinsic property of matter — it belongs to the object itself. Weight is a force that depends on the environment. On Earth, we often use the words interchangeably in casual conversation, but in science they have precise, different meanings."
+  explanation: "Mass belongs to the thing itself and stays the same everywhere. Weight is a pull, and it depends on the place. In daily life people use both words for the same thing, but in science they mean two things."
 ```
 
 ## Explainer
 
-You already know how to measure mass using grams and kilograms. Now it is time to understand what mass really means and how it is different from weight — because in everyday conversation, people mix these up all the time, and in science, they mean two very different things.
+Only adding or taking away stuff changes the mass. Eating half an apple, drying a towel and sharpening a pencil all take stuff away. A candle burns down into gases. Air pumped into a ball adds a few grams. Bending, folding or flattening a thing changes neither its mass nor its weight. Melting it in a closed jar changes neither one.
 
-**Mass** is the amount of matter in an object — how much "stuff" it contains. A bowling ball has a lot of mass because it is packed full of heavy material. A balloon has very little mass because it contains mostly air. Mass is measured in **grams (g)** and **kilograms (kg)** using a **balance**, which compares your object against objects of known mass. The critical thing about mass is that it **never changes** based on where you are. Your mass is the same whether you are standing in your kitchen, climbing a mountain, or floating in space. You are always made of the same amount of stuff.
+On the Moon a rock of 6 kilograms is still 6 kilograms. A toolbox that weighs 60 pounds here weighs about 10 pounds there. Mars pulls less than half as hard as the Earth.
 
-**Weight** is different. Weight is the **pull of gravity** on your mass. On Earth, gravity pulls on you with a certain force, and that is what a bathroom scale measures — the gravitational pull on your body. But gravity is not the same everywhere. The Moon's gravity is about one-sixth as strong as Earth's. So an astronaut who weighs 150 pounds on Earth would weigh only about 25 pounds on the Moon. The astronaut did not lose any mass — they are still made of the same amount of matter. They just feel lighter because the Moon does not pull as hard.
+A kitchen scale feels how hard a thing presses, so it would show less on the Moon. A balance compares two sides. Both are pulled less, so it stays level.
 
-Here is an analogy that might help. Imagine you have a backpack full of books. The **mass** is the books themselves — how many books are in the bag. The **weight** is how heavy the bag feels pulling on your shoulders. On Earth, a backpack full of books feels heavy. On the Moon, the same backpack with the same books (same mass) would feel much lighter because the Moon's gravity is pulling on it with less force. On a space station with almost no gravity, the backpack would float — nearly zero weight — but the mass has not changed at all. The books are still there.
-
-In everyday life on Earth, mass and weight seem like the same thing because gravity here is constant. If something has more mass, it also weighs more — always. That is why people use the words interchangeably at the grocery store. But in science, the distinction matters because it reveals something fundamental about matter: the amount of stuff in an object is a property of the object itself, while weight is just a measure of how the environment (gravity) acts on that stuff.
+In the space station, gravity is nearly as strong as on the ground. Things float because the station and the things in it fall round the Earth together all the time. Mass still counts there. A full box is harder to start and to stop than an empty one.

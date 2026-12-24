@@ -1,0 +1,17 @@
+{
+ "id": "adding-tens",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"No — the rule only works when the ones digit is 4\"",
+   "new": "    - \"No — that rule only works when the ones digit is 4, as in 54\"",
+   "why": "Question 2: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"Yes — when you add 20, only the tens digit increases by 2, regardless of the ones digit\"",
+   "new": "    - \"Yes — adding 20 adds 2 tens and leaves the ones digit alone\"",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

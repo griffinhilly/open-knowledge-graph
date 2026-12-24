@@ -18,39 +18,60 @@ status: validated
 # Basic Computer Troubleshooting
 
 ## Core Idea
-Most common computer problems — crashes, slowness, connectivity issues, software errors — can be resolved with a systematic diagnostic process. The standard sequence is: restart first (resolves ~50% of issues), check for updates, search the exact error message, isolate the problem by testing components independently, and escalate only after basic steps fail. Describing problems precisely (what you did, what you expected, what actually happened) is a critical skill for getting effective help.
+Most common computer problems — crashes, slowness, connectivity issues, software errors — can be resolved with a systematic diagnostic process. A good order is this. Save your work and restart. Check the simple things: power, cables, switches, sound and Wi-Fi. Test one thing at a time to see where the fault is. Search for the exact words of the message. Install waiting updates from the settings of the device. Then ask for help. Stop at once and get help for smoke, a burning smell, great heat, a swollen battery, liquid in the machine or bare wire. Describe the problem precisely: what you did, what you expected, what happened and the exact message.
 
 ## How It's Best Learned
-Walk through a structured troubleshooting decision tree on a real or simulated problem. Practice writing a precise bug report: steps to reproduce, expected behavior, actual behavior, error message.
+Practice on a harmless fault. Save all work first. Ask somebody who knows how to undo it to mute the sound, dim the screen or turn airplane mode on while you look away. Then say what you expected and what happens instead.
+
+Start with what is quick and can be undone: signs on the screen, switches, cables, and a restart after saving. Before each try, say what it will show. Change one thing and look. Put it back if it did not help.
+
+Write four lines for a helper: what I did, what I expected, what happened, and the exact words on the screen. Let the helper read only the note.
+
+When you look up a message on the web, add the name of the program. Take advice from the maker first. Download nothing from sites you do not know, and call no number from a pop-up or an advertisement.
+
+Never open a case, a plug, a charger or a battery. With smoke, flames or hissing, everybody gets out, and somebody calls the emergency number from outside. Do not use, charge, press or pierce a swollen battery. With heat, a swollen battery or liquid, keep your hands off and tell a grown-up or get a repair person. A child leaves settings to a grown-up.
+
+If you are stuck, ask what still works and cross it off. Then sleep on it or ask somebody.
 
 ## Common Misconceptions
-- Restarting is not a lazy fix — it clears memory, resets network connections, and applies pending updates, solving a huge range of issues.
-- Searching for an error message is not 'cheating' — it is the fastest and most effective first step.
-- Running multiple antivirus programs simultaneously causes more problems than it solves.
+- Restarting is a lazy fix. It clears the working memory and reloads the system, which cures many faults. Save first. If the fault comes back, look for the cause.
+- Shut down and Restart are the same. On Windows they are not: with Fast Startup on, only Restart reloads everything.
+- Searching for a message is cheating. Experts do it all the time. Copy the words exactly, and judge who gives the advice.
+- A warning that fills the screen with a phone number comes from the computer. Real security warnings do not ask you to call. Close it. If it does not close, turn the computer off with the power button and tell a grown-up. If somebody already called or paid, tell at once; nobody is to blame.
+- Two antivirus programs protect twice. They can get in the way of each other. One that is up to date is enough.
+- Many changes at once are faster. Then nobody knows what helped.
 
 ## Explainer
 
-Troubleshooting is systematic diagnostic reasoning: given symptoms, hypothesize causes, test cheapest hypotheses first, and narrow toward the root cause. This same pattern applies to any complex system — a car that won't start, a recipe that failed, a process at work. What makes computer troubleshooting learnable is that computers are rule-governed machines with predictable failure modes, and millions of people have encountered most common problems before you. Your job is usually not to figure out something genuinely new, but to efficiently navigate toward a known solution.
+Finding a fault is like being a detective. Every test gives you a clue. Ask: is the fault here, or there?
 
-The most powerful first step — **restart the computer** — seems anticlimactic, but its effectiveness is grounded in how operating systems work. Modern computers run dozens of background processes simultaneously. Over time, some accumulate corrupted state in memory: a process hangs, a network socket gets stuck in an inconsistent state, a driver stops responding. A restart clears all of RAM, terminates every running process, and reloads the entire operating system from a known-good state on disk. It also applies any pending software updates that were waiting for a restart. None of these benefits require you to diagnose anything — the restart addresses a huge class of "accumulated state" problems automatically. Skipping it to jump straight to advanced diagnostics is analogous to refusing to check whether a device is plugged in because the question feels too simple.
+Say a page does not load. Try another website. If that one loads, your computer and its connection work. Then the trouble is most likely with the first website. If no website loads, try a phone on the same Wi-Fi. Does the phone work? Then look at your computer. Does it fail too? Then look at what both share. That is the Wi-Fi, the router that makes it, or the line outside.
 
-After restarting, the core skill is **isolation** — separating what is broken from what is working. If a website won't load, the problem could be: the website itself, your browser, your network connection, your DNS settings, or something on your computer. Each of these hypotheses has a cheap, fast test: try a different website (rules in/out your network), try a different browser (rules in/out the specific browser), try from your phone on the same Wi-Fi (rules in/out your computer). You change one variable at a time and observe the result. The sequence of tests should start with the cheapest (require least effort) and most likely, working toward more expensive and less likely. When you **search an exact error message** verbatim in quotes, you are doing something similar: using the specific error string as a lookup key into a vast collective knowledge base of everyone who has encountered that message before. The results tell you which hypothesis has already been confirmed by others. Treating this as "cheating" misunderstands what expertise looks like — experienced technicians search error messages immediately, because it is the fastest route to a solution.
+A part that a test shows working is cleared. Cross it off. A test only clears what it used. A phone on mobile data gets its internet from the phone network. So it tells you nothing about your Wi-Fi.
+
+You can also swap one thing. Try another keyboard, or another cable of the same kind in the same place. If the new one works, the old one was most likely the trouble. Change only one thing at a time. If you change two, you cannot tell which one helped.
+
+Why does a restart help? Programs keep notes in the working memory, and the notes can get mixed up. A restart clears them and starts fresh. What you did not save is lost, so save first. If the fault comes back, its cause is still there. Go on testing.
+
+Give helpers good clues: the exact words, such as Camera not found. Say when it began, and whether it happens in every program. It is broken is no clue.
+
+Some things are not for testing. Think of a bulging battery, a hot charger, a burning smell, spilled juice or bare wire. Or a pop-up with a phone number, or a caller wanting into your computer. Keep your hands off and tell a grown-up. With smoke or hissing, get out first. Real security warnings never ask you to call a number. So call nobody and pay nothing. You are not to blame.
 
 ## Questions
 
 ```yaml
 - question: "A friend's computer is running very slowly. They haven't restarted in three weeks. What should your first recommendation be, and why?"
   type: short-answer
-  answer: "Restart the computer. After three weeks of continuous use, memory may be fragmented or leaked by long-running processes, background tasks may have accumulated, and pending updates may be waiting. A restart clears RAM, reloads the OS from a clean state, and applies updates — resolving a large category of slowness causes at zero cost."
-  explanation: "Slowness from accumulated memory use is extremely common and is immediately addressed by a restart. Before diagnosing hardware issues, software conflicts, or malware, the restart baseline must be established. Skipping this step wastes time on more complex diagnoses."
+  answer: "Save your work, then choose Restart. In three weeks programs can have filled the working memory or got stuck, and updates may be waiting. A restart clears that and costs a few minutes."
+  explanation: "A restart is quick, anybody can do it, and it helps often. If the computer is slow again soon, look for the cause: too many programs that start by themselves, a nearly full drive, or a program that takes all the power."
 
 - question: "A user sees an error message: 'VCRUNTIME140.dll was not found.' What is the most effective immediate step?"
   type: short-answer
-  answer: "Search the exact error message — 'VCRUNTIME140.dll was not found' — in a web browser, ideally in quotes. This error has a well-known cause (missing Visual C++ Redistributable) and a standard solution. Searching the precise text surfaces that solution immediately without needing to diagnose from first principles."
-  explanation: "Error messages contain specific, searchable text that has almost certainly been encountered and documented by others. Searching verbatim saves significant time. The next step after finding the solution (download the Visual C++ Redistributable) is standard and safe."
+  answer: "Search for the exact words of the message together with the name of the program that shows them, and take the solution from the maker of the program or from Microsoft."
+  explanation: "The exact words lead to the known cause: a Microsoft part that the program needs is missing (Visual C++ Redistributable). Repairing or reinstalling the program often brings it along. Never download a single file that ends in .dll from an unknown site, since it can carry malware. Microsoft offers the whole package on its own site and tells users of a program to ask its maker."
 
-- question: "You can load websites on your phone (cellular data), but no websites load on your laptop when connected to the same home Wi-Fi. What does this tell you about where the problem is?"
+- question: "Your laptop loads no website on the home Wi-Fi. Your phone loads websites, but it is using mobile data. What does this tell you, and what should you test next?"
   type: short-answer
-  answer: "The internet connection itself works (phone loads sites fine), so the problem is not the ISP or modem. The fact that your laptop fails on Wi-Fi but your phone succeeds on Wi-Fi narrows the problem to your laptop's Wi-Fi connection or network configuration specifically. Next steps: restart the laptop, forget and rejoin the Wi-Fi network, or check for driver issues."
-  explanation: "Isolation by substitution: testing the same network with a different device rules out the network itself and points to the device. This is systematic elimination — each test removes a layer of the stack from suspicion."
+  answer: "It only shows that the websites work. The phone went another way, so the home Wi-Fi, the router and the provider are not cleared. Turn mobile data off on the phone, join the home Wi-Fi and try again. If the phone works now, the fault is in the laptop. If it fails too, look at the router or the provider."
+  explanation: "A test only clears what it uses. For a fair test both devices must use the same connection."
 ```

@@ -1,0 +1,17 @@
+{
+ "id": "sound-and-silence",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"A type of loud sound\", \"The absence of sound; when there is nothing to hear\", \"A sad mood\", \"A long song\"]",
+   "new": "  options: [\"A very loud kind of sound\", \"When there is no sound to hear\", \"A sad mood\", \"A long song\"]",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"It is not important at all\", \"It gives listeners a break and makes the sounds that come after stand out more\", \"It makes music boring\", \"It is a mistake\"]",
+   "new": "  options: [\"It is not important in music at all\", \"It gives a rest before the next sound\", \"It makes music boring\", \"It is a mistake\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

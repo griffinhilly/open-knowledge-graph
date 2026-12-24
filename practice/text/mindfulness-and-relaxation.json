@@ -1,0 +1,197 @@
+{
+ "title": "Noticing and relaxing",
+ "intro": "Mindfulness means noticing what is here now, and coming back when you have drifted off. Relaxing means letting the body settle, and neither one mends a real problem around you.",
+ "errors": {
+  "takes-a-verdict-for-news": {
+   "means": "Good or bad comes so fast that it may feel like a fact.",
+   "next": "Ask, \"What do you hear or feel, with no good or bad?\""
+  },
+  "takes-a-signal-for-a-verdict": {
+   "means": "A plain signal of the body may sound like complaining.",
+   "next": "Ask, \"Does it say good or bad?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "here-verdict-or-away": {
+   "title": "Here, good or bad, or away",
+   "about": "Checks whether the child can tell noticing from saying good or bad and from thinking of another time."
+  },
+  "how-many-times-back": {
+   "title": "How many times back?",
+   "materials": "{thing}",
+   "setup": "Sit, stand or lie as you like, with eyes open or closed. You do it too, for about one minute.",
+   "say": "Say, \"Let us {do}. When you notice that you are thinking of something else, put out one finger and come back.\" Afterward each may say how many fingers, or not. Say, \"Many fingers mean that you noticed many times. That is not worse than few.\"",
+   "watch": [
+    {
+     "see": "Drifted off often.",
+     "means": "Minds do that.",
+     "next": "Say, \"And each time you came back.\""
+    },
+    {
+     "see": "Says it was boring.",
+     "means": "That says good or bad, and it is allowed.",
+     "next": "Say, \"OK. Enough, or another one?\""
+    },
+    {
+     "see": "Noticed something new.",
+     "means": "The child was all ears, or all eyes.",
+     "next": "Ask what it was."
+    },
+    {
+     "see": "Giggles or fidgets.",
+     "means": "Being quiet together is odd.",
+     "next": "Walk slowly instead, feeling your feet."
+    },
+    {
+     "see": "Gets uneasy, sad or frightened.",
+     "means": "Quiet can bring that up.",
+     "next": "Stop at once. Open eyes, move, talk and do something else. If it happens often, ask the child's doctor."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Keep no score and hold no contest for sitting longest. Stop when the child wants to.",
+   "values": {
+    "none": "Nothing",
+    "a leaf, a stone or a shell too big to swallow": "A leaf, a stone or a shell too big to swallow",
+    "a cup of cool water": "A cup of cool water",
+    "none, on a clear floor": "Nothing but a clear floor"
+   }
+  },
+  "squeeze-and-let-go": {
+   "title": "Squeeze and let go",
+   "materials": "{need}",
+   "setup": "Do this {place}, in loose clothes, with eyes open or closed as the child likes.",
+   "say": "\"One part at a time, tighten it a little, not as hard as you can. Keep breathing while I count slowly to three. Then let go and wait two breaths.\" Go through these: {parts}. Ask, \"What feels different?\" \"Nothing\" is an answer too.",
+   "watch": [
+    {
+     "see": "Notices a difference.",
+     "means": "The child feels tight against loose.",
+     "next": "Ask, \"Is there a part that is often tight?\""
+    },
+    {
+     "see": "Feels nothing special.",
+     "means": "The difference is small, or it is new.",
+     "next": "That is fine. Try another day."
+    },
+    {
+     "see": "Holds their breath while squeezing.",
+     "means": "This comes by itself.",
+     "next": "Say, \"Breathe on, or hum.\""
+    },
+    {
+     "see": "It hurts or cramps.",
+     "means": "The squeeze was too hard, or it is a sore part.",
+     "next": "Stop with that part. Go softer, and leave out hurt parts."
+    },
+    {
+     "see": "Falls asleep.",
+     "means": "The child was tired.",
+     "next": "Let the child sleep."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Squeeze softly, and never where something is hurt or after an operation. For a child who has seizures, pain or a muscle illness, ask their doctor first.",
+   "values": {
+    "a bed or a mat": "A bed or a mat",
+    "a chair": "A chair",
+    "none": "Nothing"
+   }
+  },
+  "does-it-slow-down": {
+   "title": "Does it slow down?",
+   "materials": "A clock with a second hand or a timer, paper and a pencil",
+   "setup": "Sit. Find the beat softly at one side of the neck, or use a hand on the chest. Then {first}.",
+   "say": "\"Count beats for 30 seconds and write it down. After a minute of {quiet}, will it be fewer, more or the same?\" Do it, breathing as slowly as is pleasant, out a bit longer than in, with no holding. Count again. Ask, \"Does one try prove it? What else could be the reason? How could we test it better?\" One way: do it on three days, and once with just sitting.",
+   "watch": [
+    {
+     "see": "Counts fewer beats.",
+     "means": "It may be the slow breath, or it may be the sitting.",
+     "next": "Ask, \"How could we tell the two apart?\""
+    },
+    {
+     "see": "Counts the same or more.",
+     "means": "That happens. Counting is not exact, and betting is exciting.",
+     "next": "Write it down as it is."
+    },
+    {
+     "see": "Cannot find the beat.",
+     "means": "It is hard to find.",
+     "next": "Use the hand on the chest after ten jumps."
+    },
+    {
+     "see": "Says it is proved.",
+     "means": "One try can mislead.",
+     "next": "Do it again tomorrow."
+    },
+    {
+     "see": "Gets dizzy or tingly.",
+     "means": "The child breathed too deep or too fast.",
+     "next": "Stop. Breathe as usual, and sit until it is over."
+    }
+   ],
+   "safety": "Press only one side of the neck, softly. Take ordinary slow breaths, never hold them and never make it a contest. If the heart races at rest, call the child's doctor now. A child whose doctor limits activity skips the walking and jumping. Clear the floor first, and stop if the child is dizzy, unwell, very short of breath or anything hurts.",
+   "values": {
+    "walk briskly round the room for a minute": "walk briskly around the room for a minute"
+   }
+  },
+  "breathe-or-do": {
+   "title": "Breathe, or do something?",
+   "materials": "Nothing",
+   "setup": "Say: {story} Then say that someone tells {who}, \"Just take a deep breath!\"",
+   "say": "Ask, \"Would that help? What else does {who} need?\" Our idea: {idea}. Then ask, \"Is there a story where a quiet minute would be just the thing? Tell one.\"",
+   "watch": [
+    {
+     "see": "Sees that something has to be done as well.",
+     "means": "The child knows that calm does not mend everything.",
+     "next": "Ask, \"What first, the breath or the doing?\""
+    },
+    {
+     "see": "Says the breath is enough.",
+     "means": "The child may have heard that it always helps.",
+     "next": "Ask, \"What will be there when {who} opens their eyes again?\""
+    },
+    {
+     "see": "Says a breath is useless.",
+     "means": "The child may have been told to calm down once too often.",
+     "next": "Say, \"It is one tool, and nobody must use it.\""
+    },
+    {
+     "see": "Finds a use for both.",
+     "means": "The child sees an order.",
+     "next": "Ask, \"What comes first here, and why?\""
+    },
+    {
+     "see": "Says that something like this happens to them.",
+     "means": "The child needs help, and not only calm.",
+     "next": "Listen, and do not press for details. Say, \"It is not your fault. I will help.\" Talk to the teacher or principal. For threats or violence, call the police. If the child is often hungry, find out why, and ask the school about meals."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "values": {
+    "grown-ups who stop it; a breath can help him to go and tell": "grown-ups have to stop it, and a breath can help him go and tell a grown-up he trusts"
+   }
+  }
+ },
+ "lines": {
+  "mind": "What is this thought doing? Tap one. Then tap the check mark.",
+  "mind.notice": "It tells what is here right now, with no good or bad.",
+  "mind.judge": "It says good or bad, right or wrong, better or worse.",
+  "mind.away": "It is about yesterday, tonight or some other day."
+ }
+}

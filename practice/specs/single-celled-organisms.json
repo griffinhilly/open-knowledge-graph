@@ -1,0 +1,524 @@
+{
+ "topic": "single-celled-organisms",
+ "understand": {
+  "what": "some living things are one single cell that does everything: feeds, gets oxygen, reacts, grows, divides",
+  "who": "bacteria, amoebas, paramecia, euglenas, diatoms and yeast",
+  "small": "tiny does not mean one cell: a flea, a mite and a water flea have many cells",
+  "harm": "most bacteria do no harm and many are useful; a few make us ill, so we wash our hands",
+  "double": "dividing doubles the number each time",
+  "notall": "a cell from a large body cannot usually live alone"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "tells one-celled from many-celled"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains how one cell can manage alone"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "tests whether yeast is alive and what it needs"
+  },
+  "double": {
+   "claim": "produce",
+   "does": "works out growth by doubling"
+  },
+  "compare": {
+   "claim": "transfer",
+   "does": "compares who does the jobs in a dog and in one cell"
+  }
+ },
+ "errors": {
+  "adds-in-place-of-doubling": {
+   "looks": "counts on or stops a step early",
+   "suggests": "may add in place of doubling",
+   "next": "draw it: each dot becomes two"
+  },
+  "expects-a-parent-that-stays": {
+   "looks": "looks for a mother beside the two new ones",
+   "suggests": "may think of animals and their young",
+   "next": "draw the split: is anything left over?"
+  },
+  "thinks-all-germs-harm": {
+   "looks": "sees only the harm",
+   "suggests": "may know germs only from being ill",
+   "next": "say: yogurt, cheese and good soil need them"
+  },
+  "thinks-any-cell-can-live-alone": {
+   "looks": "says a body cell can live alone",
+   "suggests": "may not see that body cells depend on each other",
+   "next": "ask: who brings food to a skin cell?"
+  },
+  "thinks-one-cell-is-not-enough": {
+   "looks": "thinks one cell cannot do it, or adds organs",
+   "suggests": "may think that life needs a mouth, lungs or a brain",
+   "next": "ask: how far must food travel inside something so small?"
+  },
+  "thinks-tiny-means-one-cell": {
+   "looks": "takes small animals for one cell",
+   "suggests": "may go by size",
+   "next": "ask: does it have legs and eyes? they are built of cells"
+  },
+  "trusts-the-bare-eye": {
+   "looks": "thinks what cannot be seen is not there",
+   "suggests": "natural",
+   "next": "ask: what did people think before there were microscopes?"
+  }
+ },
+ "lines": {
+  "how-many-cells": "is it one single cell, or many cells?",
+  "how-many-cells.one": "one cell does everything: it feeds, grows, reacts and divides",
+  "how-many-cells.many": "it may be small, but it has different parts built of many cells",
+  "one-cell-why.split": "where is the old one?",
+  "one-cell-why.split.why": "no part is left over: the one cell became two",
+  "one-cell-why.doubling": "how many are there after one hour?",
+  "one-cell-why.doubling.why": "1, 2, 4, 8: three doublings in one hour",
+  "one-cell-why.yogurt": "what does this show?",
+  "one-cell-why.yogurt.why": "people have used them for thousands of years to make food",
+  "one-cell-why.washing": "so why do we wash our hands?",
+  "one-cell-why.washing.why": "nobody can see which ones are there, so we wash before eating and after the toilet",
+  "one-cell-why.bubble-alga": "what does this show?",
+  "one-cell-why.bubble-alga.why": "most single cells are too small to see, but there are giants",
+  "one-cell-why.bump": "what does this show?",
+  "one-cell-why.bump.why": "the cell itself notices the bump and beats its hairs the other way",
+  "one-cell-why.no-lungs": "how does it get oxygen?",
+  "one-cell-why.no-lungs.why": "it is so small that oxygen from the water seeps in through the membrane fast enough",
+  "one-cell-why.skin-cell": "who can go on living there?",
+  "one-cell-why.skin-cell.why": "a skin cell has one job and needs the rest of the body; an amoeba does all the jobs",
+  "one-cell-why.clear-drop": "what can you say about it?",
+  "one-cell-why.clear-drop.why": "most single cells cannot be seen without a microscope; never drink pond water"
+ },
+ "tasks": [
+  {
+   "id": "one-cell-or-many",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "how-many-cells",
+    "groups": {
+     "one": "one single cell",
+     "many": "many cells"
+    },
+    "items": [
+     {
+      "t": "an amoeba",
+      "g": "one",
+      "e": {
+       "many": "thinks-one-cell-is-not-enough"
+      }
+     },
+     {
+      "t": "a paramecium",
+      "g": "one",
+      "e": {
+       "many": "thinks-one-cell-is-not-enough"
+      }
+     },
+     {
+      "t": "a euglena",
+      "g": "one",
+      "e": {
+       "many": "thinks-one-cell-is-not-enough"
+      }
+     },
+     {
+      "t": "a diatom, an alga in a glassy shell",
+      "g": "one",
+      "e": {
+       "many": "thinks-one-cell-is-not-enough"
+      }
+     },
+     {
+      "t": "baker's yeast",
+      "g": "one",
+      "e": {
+       "many": "thinks-one-cell-is-not-enough"
+      }
+     },
+     {
+      "t": "a bacterium that makes yogurt",
+      "g": "one",
+      "e": {
+       "many": "thinks-one-cell-is-not-enough"
+      }
+     },
+     {
+      "t": "the germ of strep throat",
+      "g": "one",
+      "e": {
+       "many": "thinks-one-cell-is-not-enough"
+      }
+     },
+     {
+      "t": "Salmonella",
+      "g": "one",
+      "e": {
+       "many": "thinks-one-cell-is-not-enough"
+      }
+     },
+     {
+      "t": "the parasite that causes malaria",
+      "g": "one",
+      "e": {
+       "many": "thinks-one-cell-is-not-enough"
+      }
+     },
+     {
+      "t": "an E. coli bacterium",
+      "g": "one",
+      "e": {
+       "many": "thinks-one-cell-is-not-enough"
+      }
+     },
+     {
+      "t": "a flea",
+      "g": "many",
+      "e": {
+       "one": "thinks-tiny-means-one-cell"
+      }
+     },
+     {
+      "t": "a dust mite",
+      "g": "many",
+      "e": {
+       "one": "thinks-tiny-means-one-cell"
+      }
+     },
+     {
+      "t": "a water flea",
+      "g": "many",
+      "e": {
+       "one": "thinks-tiny-means-one-cell"
+      }
+     },
+     {
+      "t": "a head louse",
+      "g": "many",
+      "e": {
+       "one": "thinks-tiny-means-one-cell"
+      }
+     },
+     {
+      "t": "a newly hatched ant",
+      "g": "many",
+      "e": {
+       "one": "thinks-tiny-means-one-cell"
+      }
+     },
+     {
+      "t": "moss",
+      "g": "many",
+      "e": {
+       "one": "thinks-tiny-means-one-cell"
+      }
+     },
+     {
+      "t": "a mushroom",
+      "g": "many",
+      "e": {
+       "one": "thinks-tiny-means-one-cell"
+      }
+     },
+     {
+      "t": "the fuzz of bread mold",
+      "g": "many",
+      "e": {
+       "one": "thinks-tiny-means-one-cell"
+      }
+     },
+     {
+      "t": "a worm as thin as a hair",
+      "g": "many",
+      "e": {
+       "one": "thinks-tiny-means-one-cell"
+      }
+     },
+     {
+      "t": "a mosquito",
+      "g": "many",
+      "e": {
+       "one": "thinks-tiny-means-one-cell"
+      }
+     }
+    ]
+   },
+   "items": 12
+  },
+  {
+   "id": "one-cell-does-it-all",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "one-cell-why",
+    "items": [
+     {
+      "id": "split",
+      "a": "It lives on as the two.",
+      "no": {
+       "It died, and the two are its children.": "expects-a-parent-that-stays",
+       "It swam away.": "expects-a-parent-that-stays"
+      },
+      "show": "An amoeba divides. Now there are two."
+     },
+     {
+      "id": "doubling",
+      "a": "8",
+      "no": {
+       "4": "adds-in-place-of-doubling",
+       "3": "adds-in-place-of-doubling"
+      },
+      "show": "A bacterium in warm soup divides every 20 minutes. Now there is one."
+     },
+     {
+      "id": "yogurt",
+      "a": "Some bacteria are useful.",
+      "no": {
+       "The milk has gone bad.": "thinks-all-germs-harm",
+       "Bacteria are a kind of milk.": "thinks-all-germs-harm"
+      },
+      "show": "Warm milk with the right bacteria turns into yogurt."
+     },
+     {
+      "id": "washing",
+      "a": "A few can make us ill.",
+      "no": {
+       "All that sit on our hands are dangerous.": "thinks-all-germs-harm",
+       "To give the good ones a drink": "thinks-all-germs-harm"
+      },
+      "show": "Most bacteria do no harm."
+     },
+     {
+      "id": "bubble-alga",
+      "a": "Not every cell is tiny.",
+      "no": {
+       "It must have many cells after all.": "thinks-tiny-means-one-cell",
+       "It is not alive.": "thinks-one-cell-is-not-enough"
+      },
+      "show": "A bubble alga in the sea can be as big as a marble. It is one single cell."
+     },
+     {
+      "id": "bump",
+      "a": "It reacts without a brain.",
+      "no": {
+       "There must be a tiny brain in it.": "thinks-one-cell-is-not-enough",
+       "It has thought about the way.": "thinks-one-cell-is-not-enough"
+      },
+      "show": "A paramecium swims against a grain of sand. It backs off, turns, and swims on."
+     },
+     {
+      "id": "no-lungs",
+      "a": "Through its thin membrane",
+      "no": {
+       "It does not need any.": "thinks-one-cell-is-not-enough",
+       "It comes up to the air to breathe.": "thinks-one-cell-is-not-enough"
+      },
+      "show": "An amoeba has no lungs and no mouth."
+     },
+     {
+      "id": "skin-cell",
+      "a": "Only the amoeba",
+      "no": {
+       "Both, since each is one cell": "thinks-any-cell-can-live-alone",
+       "Neither, since one cell is too little": "thinks-one-cell-is-not-enough"
+      },
+      "show": "A skin cell from a frog and an amoeba lie in pond water, each one alone."
+     },
+     {
+      "id": "clear-drop",
+      "a": "It may be full of life.",
+      "no": {
+       "Nothing lives in it, or we would see it.": "trusts-the-bare-eye",
+       "It is clean enough to drink.": "trusts-the-bare-eye"
+      },
+      "show": "A drop of pond water looks clear and empty."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "wake-the-yeast",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "no sugar",
+      "res": "with sugar a thick foam rises; without it there is little or none",
+      "mean": "yeast uses the sugar and lets out gas"
+     },
+     {
+      "b": "two teaspoons of salt added",
+      "res": "without salt a foam rises; with so much salt there is less, or it comes later",
+      "mean": "a lot of salt draws water out of the yeast cells and slows them down"
+     },
+     {
+      "b": "water from the refrigerator",
+      "res": "in the warm cup foam comes first; the cold one is slow",
+      "mean": "yeast works faster when it is warm"
+     }
+    ]
+   },
+   "materials": "dry baker's yeast, two teaspoons | sugar | salt | two tall plastic cups | water that feels lukewarm on your wrist | a spoon",
+   "setup": "cup one: half a cup of lukewarm water, one teaspoon of sugar, one teaspoon of yeast | cup two: the same, but with {b} | stir both, stand them on a tray | leave both open",
+   "ask": "say: each grain of yeast is a very great number of sleeping cells | ask: how could we find out whether they are alive? what would they do? | look after 10, 15 and 20 minutes | usual result: {res} | answer: {mean} | ask: what shows that something alive is at work here? what else could make bubbles? how could you check? | one more cup with sugar and no yeast",
+   "watch": [
+    {
+     "see": "asks for a cup without yeast to compare",
+     "means": "thinks like a scientist",
+     "next": "make it: warm water and sugar only; nothing rises"
+    },
+    {
+     "see": "says it is alive because it bubbles",
+     "means": "a clue, not a proof: soda bubbles too",
+     "next": "ask: what does it need so that it goes on? | food and warmth"
+    },
+    {
+     "see": "nothing rises in any cup",
+     "means": "old yeast, or the water was too hot or too cold",
+     "next": "try a fresh packet and lukewarm water"
+    },
+    {
+     "see": "thinks the foam is the yeast itself, growing",
+     "means": "partly: it is gas in bubbles, and the cells between them are too small to see",
+     "next": "say: the same gas makes bread rise"
+    }
+   ],
+   "safety": "water lukewarm, never hot | never close the cup, a jar or a bottle with working yeast in it: gas can burst it | do not drink it | wheat or yeast allergy: skip this one | wipe up spills, wash hands after"
+  },
+  {
+   "id": "two-four-eight",
+   "can": "double",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "min": "20 minutes",
+      "ten": "3 hours and 20 minutes"
+     },
+     {
+      "min": "30 minutes",
+      "ten": "5 hours"
+     },
+     {
+      "min": "1 hour",
+      "ten": "10 hours"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw one dot: one bacterium, in warm food with plenty to eat | it divides every {min}",
+   "ask": "ask: how many are there after one step? after two? after three? | go on in a table: 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024 | ask before you go on: after how many steps are there more than a thousand? make a guess | answer: ten steps, so {ten} | then ask: why is the world not full of them? | answer: food runs out, waste builds up, others eat them, cold slows them | ask: so what does a refrigerator do?",
+   "watch": [
+    {
+     "see": "sees that it doubles each time",
+     "means": "may understand why food left in the warm goes bad so fast",
+     "next": "ask: how many after 20 steps? | about a million"
+    },
+    {
+     "see": "adds one or two each time",
+     "means": "takes it for counting on",
+     "next": "draw every dot splitting: each one becomes two"
+    },
+    {
+     "see": "is worried about germs",
+     "means": "some children are",
+     "next": "say: most do no harm, and cold, heat and soap work well"
+    },
+    {
+     "see": "makes a slip in the numbers",
+     "means": "big numbers are hard",
+     "next": "fine: check with a calculator"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-worker-many-jobs",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "an amoeba",
+      "eat": "flows round a bit of food and closes over it",
+      "move": "stretches out a part of itself and flows after it"
+     },
+     {
+      "who": "a paramecium",
+      "eat": "sweeps food into a groove with its tiny hairs",
+      "move": "swims by beating thousands of tiny hairs"
+     },
+     {
+      "who": "a euglena",
+      "eat": "makes sugar from light, and can also take in food from the water",
+      "move": "pulls itself along with one long whip"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "make a table with three columns: job, a dog, {who} | jobs down the side: get food, get oxygen, move, get rid of waste, make more of its kind",
+   "ask": "ask: who does this job in a dog? fill in the dog first: mouth and stomach, lungs, legs, kidneys, a pair of dogs | then: who does it in {who}? | answer: one cell does them all | how: food: it {eat} | moving: it {move} | oxygen and waste pass through the membrane | more: it divides in two | ask: what is good about being one cell? what is good about being many?",
+   "watch": [
+    {
+     "see": "says one cell does everything, many cells can share the work",
+     "means": "may have the main idea",
+     "next": "ask: what happens to a dog's heart cell that is left alone? | it dies; it is made for one job"
+    },
+    {
+     "see": "gives the cell a tiny mouth and tiny lungs",
+     "means": "may think that each job needs an organ",
+     "next": "ask: how thick is it? how far must oxygen go?"
+    },
+    {
+     "see": "says simple means worse",
+     "means": "a common idea",
+     "next": "say: single cells were here first, and they live nearly everywhere"
+    },
+    {
+     "see": "draws a face on it",
+     "means": "fun",
+     "next": "then ask: which part of your drawing is real?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "viruses": "not cells; experts differ on whether they are alive",
+  "collecting pond water": "in the lesson, with the water rules",
+  "how many bacteria live in a body": "estimates differ widely"
+ },
+ "sources": [
+  "https://www.cdc.gov/harmful-algal-blooms/prevention/index.html",
+  "https://ucmp.berkeley.edu/protista/ciliata/ciliatalh.html",
+  "https://eprints.soton.ac.uk/466291/ (summary only)",
+  "https://bio.libretexts.org/Bookshelves/Botany/Inanimate_Life_(Briggs)/02%3A_Organisms/2.06%3A_Calupera_a_large_coenocytic_green_algae. (summary only)",
+  "https://cfaes.osu.edu/fact-sheet/role-soil-bacteria"
+ ]
+}

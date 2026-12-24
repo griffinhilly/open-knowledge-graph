@@ -1,0 +1,318 @@
+{
+ "topic": "staying-safe-at-home",
+ "understand": {
+  "adult": "grown-ups make a home safe: locks, height, distance, being near | a young child who knows a rule may still not follow it",
+  "child": "child can learn: stop, leave it, tell a grown-up | get out with a grown-up when the smoke alarm sounds, never hide",
+  "grown": "medicine, cleaning products, matches, lighters, knives, hot stoves and drinks are for grown-ups",
+  "numbers": "Poison Help 1-800-222-1222, day or night, even if not sure | 911 when someone collapses, has a seizure, cannot breathe or cannot be woken",
+  "facts": "lock medicine and cleaning products up high, out of sight | child-resistant caps are not childproof | 3 feet clear round the stove | water heater at 120 F or lower | furniture, TVs and stove anchored | window guards or stops; a screen does not stop a fall | button batteries out of reach"
+ },
+ "can": {
+  "adult": {
+   "claim": "recognize",
+   "does": "helps adult look at a room while adult makes it safer"
+  },
+  "leave": {
+   "claim": "transfer",
+   "does": "leaves an unknown thing alone and fetches a grown-up"
+  },
+  "out": {
+   "claim": "produce",
+   "does": "comes to the grown-up at the alarm sound, gets low, goes out to the meeting place"
+  },
+  "space": {
+   "claim": "produce",
+   "does": "stays outside the kitchen line while someone cooks"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "says why some things are locked away"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "look-from-down-low",
+   "can": "adult",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "room": "the kitchen",
+      "look": "cleaning products, knives, pot handles, dangling cords, a stove that could tip"
+     },
+     {
+      "room": "the bathroom",
+      "look": "medicine, mouthwash, razors, hair tools, water left in the tub"
+     },
+     {
+      "room": "the room where your child sleeps",
+      "look": "a dresser or shelf not fixed to the wall, furniture under a window, blind cords, outlets"
+     },
+     {
+      "room": "the room where everyone sits",
+      "look": "a TV that could tip, button batteries in remotes, hot drinks, bags and coats with medicine in them"
+     }
+    ]
+   },
+   "materials": "your phone or paper for a list",
+   "setup": "adult job | first without child: get down to child's height in {room}, look for {look}, move or lock what is dangerous | then child comes in, beside you",
+   "ask": "say: I am checking that this room is ready for you; what can you reach from here? | child shows by pointing only | adult looks for what was missed, moves or locks the most dangerous thing now, the rest today",
+   "watch": [
+    {
+     "see": "points to something you had not seen",
+     "means": "children see low places well",
+     "next": "move it, lock it or fix it now; say thanks"
+    },
+    {
+     "see": "wants to touch what was found",
+     "means": "of course",
+     "next": "out of reach first, talk later"
+    },
+    {
+     "see": "starts to climb to show you",
+     "means": "useful news for you | stop it kindly",
+     "next": "fix that furniture to the wall; move the tempting thing down low or away"
+    },
+    {
+     "see": "knows the rule: do not touch",
+     "means": "knowing is not the same as not touching",
+     "next": "lock it all the same"
+    }
+   ],
+   "safety": "adult goes first and holds anything risky | medicine and cleaning products locked, up high, out of sight, in their own containers | if child may have swallowed something: Poison Help 1-800-222-1222 at once; 911 if child collapses, has a seizure, has trouble breathing or cannot be woken | child may have swallowed a button battery, or has one in the nose or ear: go to the emergency room at once, do not wait for signs; no vomiting, no food or drink; call the National Battery Ingestion Hotline 1-800-498-8666 on the way, ask about honey (only over 12 months old) | never leave a young child alone in or near a bath or other water, even for a moment | any gun: unloaded, locked, ammunition locked apart"
+  },
+  {
+   "id": "leave-it-and-tell",
+   "can": "leave",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a crumpled paper ball that stands for something that looks like candy",
+      "where": "on the floor"
+     },
+     {
+      "thing": "an empty paper cup that stands for a drink nobody knows",
+      "where": "on a low table"
+     },
+     {
+      "thing": "a folded paper that stands for a lighter",
+      "where": "on a chair"
+     },
+     {
+      "thing": "a hand-sized paper circle that stands for a little shiny battery",
+      "where": "under the table"
+     }
+    ]
+   },
+   "materials": "paper and a paper cup | a toy as Bear",
+   "setup": "tell child what it stands for: {thing} | put it {where} | Bear finds it",
+   "ask": "say: Bear, stop! hands back, leave it, come and tell me | Bear does it once | then child walks by and finds it; what do you do? | adult comes at once and takes it away",
+   "watch": [
+    {
+     "see": "leaves it and comes to you",
+     "means": "can do the steps in play | does not show what child would do alone",
+     "next": "come at once; say: thank you for telling me"
+    },
+    {
+     "see": "leaves it, does not come to tell",
+     "means": "half of it",
+     "next": "act it with Bear: leave it, then feet go to the grown-up"
+    },
+    {
+     "see": "brings it to you",
+     "means": "wants to help",
+     "next": "say: next time leave it there and fetch me; practice once more"
+    },
+    {
+     "see": "picks it up or plays with it",
+     "means": "it is only paper, or the pull is strong",
+     "next": "show it once more with Bear; lock the real ones away"
+    },
+    {
+     "see": "hides it",
+     "means": "may fear being in trouble",
+     "next": "say: you will never be in trouble for telling me"
+    }
+   ],
+   "safety": "paper only | never use real medicine, candy, a real lighter, battery or bottle | never call medicine candy | this does not replace locks"
+  },
+  {
+   "id": "beep-beep-out",
+   "can": "out",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "start": [
+      "the living room",
+      "the bed, in the daytime",
+      "the bathroom",
+      "the kitchen"
+     ],
+     "how": [
+      "walking",
+      "low on hands and knees where the floor is flat, on your feet at any stairs"
+     ]
+    }
+   },
+   "materials": "none | a meeting place outside, chosen before: a tree, a lamp post or a neighbor's door, well away from the building",
+   "setup": "adult is with child in {start} | tell child first: this is practice | adult makes the beep with own voice",
+   "ask": "say: beep, beep! come to me, out we go | go together {how} | leave toys | meet at the place, and stay there | once child knows the way, say: if you cannot get to me, go out the way we practiced; feel a shut door with the back of your hand; hot or smoke behind it: use another way out; at our place, call 911 from outside | ask: when may we go back in? answer: when firefighters say so; today I say when practice is over | say: we never go back in for a toy or a pet; we tell the firefighters",
+   "watch": [
+    {
+     "see": "comes to you and goes out",
+     "means": "can follow the plan with you",
+     "next": "practice from another room, by day and one evening"
+    },
+    {
+     "see": "goes to fetch a toy",
+     "means": "wants to save it",
+     "next": "say: things stay; we go; practice that part again"
+    },
+    {
+     "see": "hides or covers the ears",
+     "means": "the sound can frighten | hiding is dangerous in a fire",
+     "next": "you go to child; say: never hide, come to me; a softer beep next time"
+    },
+    {
+     "see": "stands still",
+     "means": "needs you to lead",
+     "next": "take child's hand; decide which grown-up fetches this child"
+    },
+    {
+     "see": "sleeps through the real alarm",
+     "means": "many young children do",
+     "next": "the plan: a grown-up goes and gets child"
+    }
+   ],
+   "safety": "no real smoke, fire or matches | clear way, on stairs walk upright, hold the rail and child's hand, no elevator | outside: hold hands, meeting place away from cars | not on a window or fire escape | adults: still plan to fetch child, do not count on child getting out alone; a working smoke alarm on every level and in or near each bedroom, tested monthly; know two ways out; Everybody gets out at once, takes nothing and shuts doors behind them. Feel a shut door with the back of your hand. If it is hot or has smoke behind it, it stays shut: use another way out. If there is no other way out, stay behind the shut door, call 911 and signal at the window. Crawl low under smoke only if that is the only way out. Go to the meeting place, call 911 from outside and never go back in."
+  },
+  {
+   "id": "the-kitchen-line",
+   "can": "space",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "job": [
+      "match plastic boxes with their lids",
+      "tear washed salad leaves into a bowl",
+      "stir a pretend soup in a bowl"
+     ],
+     "line": [
+      "tape on the floor",
+      "the kitchen doorway",
+      "the edge of the table where your child sits"
+     ]
+    }
+   },
+   "materials": "{line} | things for the job",
+   "setup": "a box on a table plays the stove | adult stands at it with an empty cold pan | line at least 3 feet from the box | child's place is behind the line",
+   "ask": "say: the box is the stove, and I cook; this is your side | child does this there: {job} | child may call you; you come to the line",
+   "watch": [
+    {
+     "see": "stays on own side",
+     "means": "a job helps",
+     "next": "when you really cook, keep child at least 3 feet away where you can see them"
+    },
+    {
+     "see": "comes over the line",
+     "means": "forgot, or wants to be near you",
+     "next": "walk child back, bring the job closer to the line"
+    },
+    {
+     "see": "goes over on purpose to see",
+     "means": "testing the line",
+     "next": "laugh less, move child back each time; if you cannot watch, use a gate or wait to cook"
+    },
+    {
+     "see": "wants to see the pan",
+     "means": "curious",
+     "next": "show the empty, cold pan"
+    }
+   ],
+   "safety": "the line does not keep child safe alone: watch child the whole time | back burners, handles turned in | no child in your arms while you cook or hold a hot drink | nothing left on the floor where you walk"
+  },
+  {
+   "id": "why-is-it-locked",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "the medicine",
+      "why": "the wrong amount can make a person very ill, even medicine that helps; only a grown-up gives it"
+     },
+     {
+      "thing": "the cleaning bottles",
+      "why": "they can burn or poison, even if they smell nice or look like a drink"
+     },
+     {
+      "thing": "the matches and the lighter",
+      "why": "a small flame can become a big fire very fast"
+     },
+     {
+      "thing": "the sharp knives",
+      "why": "they cut skin as easily as food"
+     }
+    ]
+   },
+   "materials": "a toy as Pip | a closed box or low cupboard with nothing risky in it",
+   "setup": "pretend that {thing} would be locked in here; do not show child where the real ones are kept | keep it closed | Pip says: open it! I want {thing}!",
+   "ask": "ask child: why is it locked? what would you tell Pip? | answer: {why} | then: what can Pip do if it finds one lying about? leave it, tell a grown-up",
+   "watch": [
+    {
+     "see": "gives a reason and says what to do",
+     "means": "may know why",
+     "next": "ask: what else should be locked up?"
+    },
+    {
+     "see": "says: because it is bad, or because I am little",
+     "means": "a start, and partly true",
+     "next": "say why in one sentence: {why}"
+    },
+    {
+     "see": "says: I am big, I can use it",
+     "means": "feels able",
+     "next": "say: there is a grown-up job here, and this is your job; give a real one"
+    },
+    {
+     "see": "tries to open it",
+     "means": "curious, as most children are",
+     "next": "say: it is only pretend; later, without child, check the real locks and that everything is up high and out of sight"
+    }
+   ],
+   "safety": "nothing risky in the box or cupboard | real things stay locked, up high, out of sight | do not make it a game to get it open"
+  }
+ ],
+ "left_out": {
+  "which-is-dangerous screen quiz": "naming a danger does not show that a child stays away",
+  "stop, drop and roll": "only for clothes on fire, not for an alarm; teach apart from the way out so the two are not mixed",
+  "touching a warm stove to learn": "never act out a danger with the real thing",
+  "guns": "any gun is locked, unloaded, ammunition locked apart: adult's job, not a card for child",
+  "outside, water and streets": "other topics"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "wheel-and-axle",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"The doorknob is slippery\", \"The doorknob is a larger wheel that multiplies your force on the smaller axle\", \"The doorknob weighs less\", \"The rod is stuck\"]",
+   "new": "  options: [\"The doorknob is smooth and slippery\", \"The knob is a big wheel, so your force grows\", \"The doorknob weighs less than the rod\", \"The rod is stuck\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

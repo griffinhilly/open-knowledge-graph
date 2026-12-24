@@ -1,0 +1,169 @@
+{
+ "title": "Shapes in art",
+ "intro": "Your child is learning that a shape can stand for part of a thing, such as a triangle for a roof, and that pictures and real things have shapes inside them. Two shapes put together make a new one, and a wobbly drawn circle still works as a wheel or a sun.",
+ "errors": {},
+ "tasks": {
+  "what-could-it-turn-into": {
+   "title": "What could it be",
+   "materials": "You need one {shape} cut from colored or brown paper, a big sheet of white paper, glue or tape, and crayons.",
+   "setup": "Stick the shape down {turn}.",
+   "say": "\"Here is a {shape}. What could it turn into?\" Wait while your child draws around it, on it, or adds more. Do one of your own beside it, a different way.",
+   "watch": [
+    {
+     "see": "Adds to it and gives it a name.",
+     "means": "Your child sees a part of something in a plain shape.",
+     "next": "Offer a new sheet with the same shape in another place. Ask, \"What now?\""
+    },
+    {
+     "see": "Covers it all with color.",
+     "means": "Your child has their own use for it.",
+     "next": "Say what you see."
+    },
+    {
+     "see": "Asks what it is meant to be.",
+     "means": "Your child may be looking for a right answer.",
+     "next": "Say, \"Nobody knows yet.\""
+    },
+    {
+     "see": "Wants another shape.",
+     "means": "Your child has a plan.",
+     "next": "Give as many as you have."
+    }
+   ],
+   "safety": "You do the cutting, and keep the scissors out of reach. Crayon and paper bits are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "near the top, one point down": "near the top, with one point down",
+    "at the bottom, flat side down": "at the bottom, with the flat side down",
+    "near the bottom, flat side down": "near the bottom, with the flat side down"
+   }
+  },
+  "shape-in-the-picture": {
+   "title": "Hidden shapes",
+   "materials": "You need {picture}.",
+   "setup": "Sit side by side. Check first that there is a {shape} inside the picture, as well as any edge of a page or box. If there is none, choose another picture or another shape.",
+   "say": "\"Can you find a {shape} hiding in here?\" Then: \"Trace it with your finger.\" Ask, \"What is it in this picture?\" Nearly the shape is good enough, because drawn shapes are often wobbly. If you asked for a rectangle, a square is right too.",
+   "watch": [
+    {
+     "see": "Traces it and says what it is there.",
+     "means": "Your child sees the shape and the thing at once.",
+     "next": "Ask for another one, much smaller."
+    },
+    {
+     "see": "Points to a thing of that shape and names the thing, such as the wheel.",
+     "means": "A right find. The shape name can come later.",
+     "next": "Say, \"Yes, the wheel is a circle,\" using the thing and shape your child found. Trace it together."
+    },
+    {
+     "see": "Traces the edge of the page or the box.",
+     "means": "A true find, if it is that shape.",
+     "next": "Say, \"Yes, and there is one inside the picture as well.\""
+    },
+    {
+     "see": "Traces a shape with another name.",
+     "means": "The two names may be mixed up.",
+     "next": "Trace both and look at the sides and corners."
+    },
+    {
+     "see": "Finds none.",
+     "means": "It is hard to see a shape inside a busy picture.",
+     "next": "Cover most of the page and look at one corner."
+    }
+   ]
+  },
+  "build-what-you-see": {
+   "title": "Build what you see",
+   "materials": "You need {thing} to look at, and paper shapes in several sizes: circles, triangles, squares and rectangles.",
+   "setup": "Sit where your child can see the whole of what you chose. Spread the shapes out.",
+   "say": "\"What shapes can you see in this?\" Then: \"Can you put it together from these?\" and \"Which part is this one?\" It does not have to look like it.",
+   "watch": [
+    {
+     "see": "Looks back at the thing while choosing.",
+     "means": "Your child is using their eyes to pick a shape.",
+     "next": "Look from further away or from another side. Ask, \"Any new shapes?\""
+    },
+    {
+     "see": "Makes it from memory without looking.",
+     "means": "Your child has a picture in mind already.",
+     "next": "Point to one real part and ask which shape is close to that."
+    },
+    {
+     "see": "Picks shapes for their colors and makes a pattern.",
+     "means": "A different good idea.",
+     "next": "Enjoy it."
+    },
+    {
+     "see": "Says none of these fit.",
+     "means": "Real things are seldom exact.",
+     "next": "Bend, overlap or tear one until it suits."
+    }
+   ],
+   "safety": "You do the cutting, and keep the scissors out of reach. Keep a window closed, with no climbing and blind cords out of reach. At a door, mind fingers."
+  },
+  "what-will-it-leave": {
+   "title": "What shape is left",
+   "materials": "You need {object}, paper and a crayon.",
+   "setup": "Let your child turn it around and look at all sides. Then hold it just above the paper, {way}.",
+   "say": "\"We put it down like this. What shape will we draw?\" Your child draws a guess in the air or points to one like it. Then trace around it together. The answer is {leaves}. A wobbly line is fine. Ask, \"What could we make out of that?\"",
+   "watch": [
+    {
+     "see": "Guesses right before tracing.",
+     "means": "Your child can picture one side of a solid thing.",
+     "next": "Put it down another way and ask, \"Same shape or not?\""
+    },
+    {
+     "see": "Names the object instead of a shape.",
+     "means": "Your child is thinking of the whole thing.",
+     "next": "Rub a finger around the side that will touch the paper."
+    },
+    {
+     "see": "Guesses another shape.",
+     "means": "A guess is for checking.",
+     "next": "Trace it, then hold the object beside the line."
+    },
+    {
+     "see": "Goes on tracing everything.",
+     "means": "A good way to collect shapes.",
+     "next": "Make the pile of outlines into a picture."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Use plastic cups, not glass ones.",
+   "values": {
+    "open end down": "with the open end down",
+    "biggest side down": "with the biggest side down",
+    "lying down, held still": "lying down and held still",
+    "a rectangle; a square if the sides are equal": "a rectangle, or a square if the sides are equal",
+    "a circle; round or a ring counts too": "a circle, and \"round\" or \"a ring\" counts too",
+    "a long rectangle, or close to it; the crayon has to stand straight up": "a long rectangle, or close to it, with the crayon held straight up"
+   }
+  },
+  "two-into-one": {
+   "title": "Two into one",
+   "materials": "You need {pieces}.",
+   "setup": "Cut them out beforehand, from paper that is the same on both sides. Set the two pieces apart on the table.",
+   "say": "\"Make these two touch along one side.\" \"What shape did you make?\" Then: \"Can you make a different one?\" Sliding, turning and flipping are all allowed. Some that work: {makes}.",
+   "watch": [
+    {
+     "see": "Turns and flips the pieces and finds two or more.",
+     "means": "Your child is looking for new ways to fit them.",
+     "next": "Add two more pieces the same."
+    },
+    {
+     "see": "Makes one and stops.",
+     "means": "One answer may feel like the answer.",
+     "next": "Turn one piece slowly and wait."
+    },
+    {
+     "see": "Puts them corner to corner or overlaps them.",
+     "means": "That is your child's own design.",
+     "next": "Ask what it could be, then try edge to edge."
+    },
+    {
+     "see": "Makes a shape but has no name for it.",
+     "means": "Some shapes have no easy name.",
+     "next": "Count the sides and corners, and make up a name."
+    }
+   ],
+   "safety": "You do the cutting, and keep the scissors out of reach."
+  }
+ }
+}

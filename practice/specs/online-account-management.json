@@ -1,0 +1,574 @@
+{
+ "topic": "online-account-management",
+ "understand": {
+  "owner": "an account belongs to somebody; for a child a grown-up sets it up and looks after it",
+  "two": "two steps are strong when they are of two kinds: something you know and something you have",
+  "email": "the email account comes first, since other accounts can be opened again through it",
+  "old": "an account that nobody uses still holds facts about you",
+  "ask": "a sign-in question that you did not start is a no"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "sorts proofs by kind"
+  },
+  "act": {
+   "claim": "transfer",
+   "does": "chooses what a careful owner does"
+  },
+  "box": {
+   "claim": "produce",
+   "does": "builds a lock with two kinds of proof and tests it"
+  },
+  "list": {
+   "claim": "produce",
+   "does": "helps to tidy a list of accounts"
+  },
+  "oops": {
+   "claim": "explain",
+   "does": "plans what to do after a slip with an account"
+  }
+ },
+ "errors": {
+  "mixes-the-kinds": {
+   "looks": "puts the proof into another group",
+   "suggests": "a code or a card can look like something you know",
+   "next": "ask: could somebody far away use it, only by hearing it?"
+  },
+  "one-step-is-all": {
+   "looks": "thinks that the password alone opens it",
+   "suggests": "with one step that is so",
+   "next": "ask: what is asked after the password?"
+  },
+  "gives-the-code": {
+   "looks": "would hand over a code or tap yes",
+   "suggests": "the caller sounds helpful, or the question is a nuisance",
+   "next": "say: I did not start this, so the answer is no"
+  },
+  "closing-is-signing-out": {
+   "looks": "thinks that closing or going away is enough",
+   "suggests": "at home that often does no harm",
+   "next": "ask: what does the next person see?"
+  },
+  "old-means-harmless": {
+   "looks": "thinks that an old account does not matter",
+   "suggests": "nobody looks at it any more",
+   "next": "ask: what is still written in it?"
+  },
+  "keeps-it-secret": {
+   "looks": "would say nothing",
+   "suggests": "may fear trouble",
+   "next": "say: telling helps, today or later; you are not in trouble"
+  },
+  "another-guess": {
+   "looks": "picks something that does not fit",
+   "suggests": "may be a guess",
+   "next": "ask: who could get in after that?"
+  }
+ },
+ "lines": {
+  "proof": "a proof that it is you: do you know it, have it, or is it a part of you?",
+  "proof.know": "it is in your head; somebody who hears it can use it too",
+  "proof.have": "it is a thing you hold; somebody far away does not have it",
+  "proof.are": "it is a part of your body or of how you do things",
+  "proof.shown": "the code is new each time and appears on a thing you have: so the thing is the proof",
+  "care.thief": "what does the thief still need?",
+  "care.thief.why": "the second step stops most thieves; a trick can still get the code, so it is never read to anybody",
+  "care.caller": "what is the right answer?",
+  "care.caller.why": "whoever has the code can get in; nobody honest asks for it",
+  "care.tap": "what does she do?",
+  "care.tap.why": "somebody else is trying, and may know the password; the change is made on the real site",
+  "care.library": "what does he do first?",
+  "care.library.why": "a dark screen does not close the account; the next person could open it",
+  "care.stolen": "which of her accounts are in danger?",
+  "care.stolen.why": "thieves try a stolen password in other places too; so each account gets its own",
+  "care.guard": "which one should get the second step first?",
+  "care.guard.why": "with the email somebody could ask for new passwords for the others",
+  "care.age": "what does Lee do?",
+  "care.age.why": "the site may not be made for children, or must first ask a parent; whoever has already done it is not in trouble and tells a grown-up",
+  "care.phone": "what comes first?",
+  "care.phone.why": "without the codes she could lock herself out; after that the old phone is cleared",
+  "care.unused": "what is a good plan?",
+  "care.unused.why": "it still holds his address and perhaps more; closing it leaves less that can be stolen",
+  "care.shared": "what is right?",
+  "care.shared.why": "it is the account of Max; the owner of the tablet can help to switch"
+ },
+ "tasks": [
+  {
+   "id": "know-have-or-are",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "proof",
+    "groups": {
+     "know": "you know it",
+     "have": "you have it",
+     "are": "you are it"
+    },
+    "items": [
+     {
+      "t": "A password",
+      "g": "know",
+      "e": {
+       "have": "mixes-the-kinds",
+       "are": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "A four-digit number in your head",
+      "g": "know",
+      "e": {
+       "have": "mixes-the-kinds",
+       "are": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The name of your first pet",
+      "g": "know",
+      "e": {
+       "have": "mixes-the-kinds",
+       "are": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "A secret sentence",
+      "g": "know",
+      "e": {
+       "have": "mixes-the-kinds",
+       "are": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "A pattern you draw from memory",
+      "g": "know",
+      "e": {
+       "have": "mixes-the-kinds",
+       "are": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The answer to a riddle only you were told",
+      "g": "know",
+      "e": {
+       "have": "mixes-the-kinds",
+       "are": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "A knock that your club agreed on",
+      "g": "know",
+      "e": {
+       "have": "mixes-the-kinds",
+       "are": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "A house key",
+      "g": "have",
+      "e": {
+       "know": "mixes-the-kinds",
+       "are": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "A library card",
+      "g": "have",
+      "e": {
+       "know": "mixes-the-kinds",
+       "are": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "A phone that shows a new code",
+      "g": "have",
+      "e": {
+       "know": "mixes-the-kinds",
+       "are": "mixes-the-kinds"
+      },
+      "w": "shown"
+     },
+     {
+      "t": "A ticket on paper",
+      "g": "have",
+      "e": {
+       "know": "mixes-the-kinds",
+       "are": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "A small stick you plug in to sign in",
+      "g": "have",
+      "e": {
+       "know": "mixes-the-kinds",
+       "are": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "A bank card",
+      "g": "have",
+      "e": {
+       "know": "mixes-the-kinds",
+       "are": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "A wristband from the pool",
+      "g": "have",
+      "e": {
+       "know": "mixes-the-kinds",
+       "are": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "A badge with a chip",
+      "g": "have",
+      "e": {
+       "know": "mixes-the-kinds",
+       "are": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "Your fingerprint",
+      "g": "are",
+      "e": {
+       "know": "mixes-the-kinds",
+       "have": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "Your face",
+      "g": "are",
+      "e": {
+       "know": "mixes-the-kinds",
+       "have": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "Your voice",
+      "g": "are",
+      "e": {
+       "know": "mixes-the-kinds",
+       "have": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The pattern in your eye",
+      "g": "are",
+      "e": {
+       "know": "mixes-the-kinds",
+       "have": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The way you walk",
+      "g": "are",
+      "e": {
+       "know": "mixes-the-kinds",
+       "have": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The shape of your hand",
+      "g": "are",
+      "e": {
+       "know": "mixes-the-kinds",
+       "have": "mixes-the-kinds"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-would-a-careful-owner-do",
+   "can": "act",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "care",
+    "items": [
+     {
+      "id": "thief",
+      "show": "A thief has found out the password of Mom’s email. Her account also asks for a code from her phone.",
+      "a": "the code from her phone",
+      "no": {
+       "nothing more": "one-step-is-all",
+       "her birthday and her full name": "another-guess"
+      }
+     },
+     {
+      "id": "caller",
+      "show": "Dad gets a code on his phone. A minute later somebody calls: please read me the code.",
+      "a": "none; Dad hangs up",
+      "no": {
+       "the code, since they know of it already": "gives-the-code",
+       "only the first three numbers of the code": "gives-the-code"
+      }
+     },
+     {
+      "id": "tap",
+      "show": "Mom is cooking. Her phone asks: is it you who is signing in? She is not signing in anywhere.",
+      "a": "tap no, then change the password",
+      "no": {
+       "tap yes, so that the question goes away": "gives-the-code",
+       "leave it; such questions come by chance": "gives-the-code"
+      }
+     },
+     {
+      "id": "library",
+      "show": "Grandpa has read his email on a computer at the library. He wants to go home.",
+      "a": "sign out, and look whether it worked",
+      "no": {
+       "switch the screen off": "closing-is-signing-out",
+       "put the chair back in its place": "closing-is-signing-out"
+      }
+     },
+     {
+      "id": "stolen",
+      "show": "An old game site was robbed. Aunt Lin used the same password there and for her email.",
+      "a": "both of them",
+      "no": {
+       "only the one at the old game site": "old-means-harmless",
+       "none, since the game is old": "old-means-harmless"
+      }
+     },
+     {
+      "id": "guard",
+      "show": "Dad has an email account, an account for recipes and one for a quiz. He has time for one of them today.",
+      "a": "email",
+      "no": {
+       "recipes, he uses it each day": "another-guess",
+       "the quiz, it is the newest one": "another-guess"
+      }
+     },
+     {
+      "id": "age",
+      "show": "A site says: from thirteen years on. Lee is nine. A friend says: just type another year.",
+      "a": "ask a grown-up and leave the year as it is",
+      "no": {
+       "type another year, all do it": "another-guess",
+       "type a year only a little wrong": "another-guess"
+      }
+     },
+     {
+      "id": "phone",
+      "show": "Mom gets her sign-in codes on her phone. She buys a new phone and wants to give the old one away.",
+      "a": "moving the codes to the new phone",
+      "no": {
+       "wiping the old phone, then looking for the codes": "another-guess",
+       "telling all friends her password": "another-guess"
+      }
+     },
+     {
+      "id": "unused",
+      "show": "Dad finds an account of a shop where he has bought nothing for six years.",
+      "a": "close it, after saving what he needs",
+      "no": {
+       "leave it, nobody looks at it": "old-means-harmless",
+       "use the password again elsewhere": "old-means-harmless"
+      }
+     },
+     {
+      "id": "shared",
+      "show": "Two brothers use one tablet. Each has his own game account. Sam opens the game and sees the account of Max.",
+      "a": "stop, and ask how to open his own account",
+      "no": {
+       "play on, it is only a game": "another-guess",
+       "spend the coins that Max has saved": "another-guess"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-box-with-two-locks",
+   "can": "box",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "first": "a word",
+      "second": "another word",
+      "view": "both can be overheard: two of the same kind is weaker"
+     },
+     {
+      "first": "a word",
+      "second": "a certain button that you must show",
+      "view": "the thief has heard the word but does not have the button: two kinds are stronger"
+     },
+     {
+      "first": "a certain button",
+      "second": "a certain ribbon, kept in the same pocket",
+      "view": "whoever finds the pocket has both: two kinds, or two places, are better"
+     },
+     {
+      "first": "a word",
+      "second": "a new number that you write each time on a slip in your own pocket",
+      "view": "an old number does not help the thief: this is how a code on a phone works"
+     }
+    ]
+   },
+   "materials": "a box with a lid, paper slips, a button, a ribbon; keep the button away from anybody who puts things in the mouth",
+   "setup": "the box is the account; you guard it | it opens only with: {first} and {second} | a thief has been listening the whole time and hears every word, but is not in the room",
+   "ask": "learner is the owner and opens the box | then learner plays the thief: what do I know? what do I not have? can I get in? | what comes out: {view} | ask: how would a thief try to get the rest? | say: by asking for it in a friendly way; so we never read a code to anybody | learner invents a better pair",
+   "watch": [
+    {
+     "see": "uses two words and is content",
+     "means": "two sounds like more",
+     "next": "say both aloud, then ask: what does the listener have now?"
+    },
+    {
+     "see": "says: the thief could trick me",
+     "means": "has seen the weak point",
+     "next": "play it: ask for the slip politely"
+    },
+    {
+     "see": "makes a lock that the owner cannot open either",
+     "means": "that happens to real people",
+     "next": "ask: who helps if the owner loses the button?"
+    }
+   ],
+   "safety": "made-up words only, never a real password | button and ribbon: choking risk for a child under 3 or one who mouths things; nothing goes around a neck; put them away after"
+  },
+  {
+   "id": "tidy-the-account-list",
+   "can": "list",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "acc": "an email address used every day",
+      "care": "keep; the strongest protection goes here first; a way back in if the phone is lost"
+     },
+     {
+      "acc": "a game that nobody has played for two years",
+      "care": "save what matters, then the owner closes it"
+     },
+     {
+      "acc": "the learning site of a school",
+      "care": "keep; the school looks after it; ask the school if something is odd"
+     },
+     {
+      "acc": "a shop used once, with a street address in it",
+      "care": "close it, or at least take the address out"
+     },
+     {
+      "acc": "a video service that the whole family shares",
+      "care": "keep; decide who may buy or change something"
+     }
+    ]
+   },
+   "materials": "paper and a pencil; made-up list, or the kinds of accounts of a grown-up who agrees",
+   "setup": "write a list of kinds of accounts, no sign-in names and no passwords | take this one: {acc}",
+   "ask": "learner asks four things: who looks after it? is it still used? what is written in it? what would be bad if it were lost? | then: keep, close, or ask | one view: {care} | ask: which three accounts should be cared for first? why?",
+   "watch": [
+    {
+     "see": "wants to close everything",
+     "means": "tidy, but some are needed",
+     "next": "ask: what would stop working tomorrow?"
+    },
+    {
+     "see": "puts the email first",
+     "means": "may see that the others hang on it",
+     "next": "ask: what could somebody do with only that one?"
+    },
+    {
+     "see": "asks how somebody would get back in",
+     "means": "a very good question",
+     "next": "the grown-up looks for the page about getting back in, and writes down where the spare codes are kept"
+    }
+   ],
+   "safety": "no password is written on the list or said aloud | only the owner closes or changes an account"
+  },
+  {
+   "id": "after-a-slip",
+   "can": "oops",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "told a friend the sign-in word of a game",
+      "plan": "tell a grown-up; the grown-up changes it together with Kim; the friend is not the enemy"
+     },
+     {
+      "case": "made an account with a wrong birth year",
+      "plan": "tell a grown-up; together look at what the site is and who can write to Kim; the grown-up closes it or asks the site"
+     },
+     {
+      "case": "bought something in a game with one tap",
+      "plan": "tell the owner of the device now; the owner looks for the receipt, asks the shop for a refund, and turns on a question before each purchase"
+     },
+     {
+      "case": "read a code to somebody on the phone",
+      "plan": "tell the owner of the account at once; the owner signs in on the real site, changes the password, signs everybody else out and looks at what was changed; if a bank or card belongs to it, the owner calls the number on the card"
+     },
+     {
+      "case": "left an account open on the tablet of a cousin",
+      "plan": "tell a grown-up; many accounts can be signed out from afar in their settings, or one calls the cousin"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "a made-up person: Kim has {case} | Kim is afraid to say it",
+   "ask": "learner plays the friend of Kim: what do you say to Kim first? | then: who helps, what comes first, what can wait? | one good plan: {plan} | ask: what would make it easier for Kim to tell? | say to learner: if that ever happens to you, come to me; I will help, and you are not in trouble",
+   "watch": [
+    {
+     "see": "says: Kim should have known better",
+     "means": "many people think so, and then nobody tells",
+     "next": "say: the trick or the button was made to work on people"
+    },
+    {
+     "see": "starts with telling somebody",
+     "means": "the step that matters most",
+     "next": "ask: and if that person has no time?"
+    },
+    {
+     "see": "wants to mend it all alone",
+     "means": "may want to avoid talk",
+     "next": "say: some steps only the owner can do"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "made-up cases, no real accounts | it has really happened to learner: stop the game, no blame, do the plan together now | if somebody online threatens, asks for secrets or pictures, or wants to meet: send nothing, pay nothing, do not go, keep the messages; a grown-up they trust is told at once; if the first one does not help, another"
+  }
+ ],
+ "left_out": {
+  "good passwords": "password-security",
+  "setting up the second step": "two-factor-authentication",
+  "getting back into an account": "account-login-and-password-recovery"
+ },
+ "sources": [
+  "https://www.cisa.gov/MFA",
+  "https://consumer.ftc.gov/articles/protect-your-personal-information-hackers-and-scammers",
+  "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed",
+  "https://consumer.ftc.gov/articles/protecting-your-childs-privacy-online",
+  "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions"
+ ]
+}

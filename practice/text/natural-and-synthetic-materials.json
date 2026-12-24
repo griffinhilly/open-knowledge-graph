@@ -1,0 +1,207 @@
+{
+ "title": "Natural and synthetic materials",
+ "intro": "Your child is learning that plants, animals and the earth make natural materials, and people make synthetic ones with chemistry. Natural does not mean safe or better; the best one depends on the job.",
+ "errors": {
+  "plant-or-animal": {
+   "means": "Your child may not know yet where it comes from.",
+   "next": "Ask, \"Did it grow on a plant, or did an animal make it?\""
+  },
+  "looks-synthetic": {
+   "means": "Many smooth and shiny things are plastic, so your child may go by the look.",
+   "next": "Ask, \"Did a plant or an animal make the stuff itself?\""
+  },
+  "feels-like-wool": {
+   "means": "It may feel to your child like wool or cotton.",
+   "next": "Read the label inside together. The feel cannot tell you."
+  },
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Ask, \"What made you choose that one?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may know the group and not yet the difference.",
+   "next": "Say one thing that is true of only one of the two."
+  },
+  "does-not-know-it-yet": {
+   "means": "The name or the clue may be new.",
+   "next": "Look at the clue again together. Ask, \"Which word in it helps most?\""
+  },
+  "natural-means-good": {
+   "means": "Ads use the word natural to mean safe or better, so your child may too.",
+   "next": "Ask, \"Would you eat any mushroom you find?\""
+  },
+  "job-and-material": {
+   "means": "Your child may choose by name or feel.",
+   "next": "Ask, \"What does the job need most?\""
+  },
+  "shaped-means-synthetic": {
+   "means": "A factory made the thing, though not the wood, so your child may mix the two up.",
+   "next": "Ask, \"Is it still wood inside?\""
+  },
+  "not-real": {
+   "means": "People say a plastic flower is not real, so your child may take that to mean it is not matter.",
+   "next": "Ask, \"Does it weigh something? Does it take up room?\""
+  },
+  "one-plastic": {
+   "means": "One word is used for all plastics, so your child may think they are one stuff.",
+   "next": "Bend a bag, a bottle and a bucket. Ask, \"Are they alike?\""
+  },
+  "one-answer-for-rubber": {
+   "means": "Many materials do have one answer, so your child may be sure without a clue.",
+   "next": "Ask, \"What would you need to read to know?\""
+  },
+  "all-one-kind": {
+   "means": "Your child may think a thing must be one or the other.",
+   "next": "Read the numbers on the label together."
+  },
+  "both-last": {
+   "means": "A cotton rag and a plastic bag look the same for the first weeks.",
+   "next": "Ask, \"What happens to old leaves? And to an old bag by the road?\""
+  }
+ },
+ "tasks": {
+  "plant-animal-or-synthetic": {
+   "title": "Where it comes from",
+   "about": "Your child says whether a material came from a plant or an animal, or is synthetic."
+  },
+  "which-material": {
+   "title": "Which material",
+   "about": "Your child knows a material from how it is made."
+  },
+  "is-the-claim-right": {
+   "title": "Is that right",
+   "about": "Your child judges claims about natural and synthetic things."
+  },
+  "feel-guess-read": {
+   "title": "Feel, then read",
+   "materials": "Four or five clothes from {place}, with their labels still in.",
+   "setup": "Turn the labels in so nobody can read them. This time, {guess}.",
+   "say": "For each one: \"Feel, stretch, look close. Natural, synthetic or a mix?\" Then read the label. Natural: cotton, linen, wool, silk, cashmere. Synthetic: polyester, nylon, acrylic, elastane (spandex). In between, wood changed with chemistry: viscose, rayon, modal. Count the good guesses. \"What fooled us? Can fingers tell?\"",
+   "watch": [
+    {
+     "see": "Finds that soft cloth can be either kind.",
+     "means": "Your child sees that feel is a weak clue.",
+     "next": "Ask, \"Why would a maker mix two kinds in one sock?\""
+    },
+    {
+     "see": "Says it is natural because it is soft or warm.",
+     "means": "That fits wool, and fits fleece as well.",
+     "next": "Feel a fleece and read its label."
+    },
+    {
+     "see": "Stops at rayon or viscose.",
+     "means": "That is good. It does not fit either group well.",
+     "next": "Ask, \"What would you call the group between?\""
+    },
+    {
+     "see": "There is no label, or it is too worn to read.",
+     "means": "This happens often.",
+     "next": "Put it in a group called \"we do not know\"."
+    }
+   ],
+   "safety": "Keep long cords and belts out of reach of small children."
+  },
+  "which-cloth-dries-first": {
+   "title": "Which dries first",
+   "materials": "You need {what}, a bowl of cool water and a place to hang them.",
+   "setup": "Your child reads the labels and plans what must be the same for both: same water, same wringing, same place, hung the same way.",
+   "say": "\"Which will be dry first? Why?\" Dip, wring, hang, and feel both every half hour. Often the synthetic one is dry sooner, as its threads soak up less water. The thicker one takes longer, whatever it is made of. \"Which would you take on a rainy hike? On a hot day? Does everybody have to agree?\"",
+   "watch": [
+    {
+     "see": "Keeps water, wringing and place the same.",
+     "means": "Your child knows what makes a test fair.",
+     "next": "Ask, \"What did we not keep the same?\" The thickness, perhaps."
+    },
+    {
+     "see": "Says one test is enough to know it of all cloth.",
+     "means": "One pair tells about that pair.",
+     "next": "Ask, \"What would you test next?\""
+    },
+    {
+     "see": "The cotton one dries first.",
+     "means": "That can happen if it is thinner or was wrung harder.",
+     "next": "Ask, \"What else was different?\" Try again."
+    },
+    {
+     "see": "Says wool or cotton must win because natural is better.",
+     "means": "The word sounds like praise.",
+     "next": "Ask, \"Better at what?\""
+    }
+   ],
+   "safety": "Empty the bowl at once after, and wipe up drips. Hang them on a rack or chair, with no loose cord."
+  },
+  "argue-for-the-other-one": {
+   "title": "Argue both sides",
+   "materials": "Nothing needed.",
+   "setup": "Say the job: {job}. One kind is natural and one synthetic.",
+   "say": "\"Which would you choose, and for whom?\" Then change sides: your child makes the best case for the other one. Points that may come up: {a}. And {b}. \"What would you have to know about the person who will use it?\" There is no one right choice.",
+   "watch": [
+    {
+     "see": "Gives a real plus for each kind.",
+     "means": "Your child weighs the job, not the word.",
+     "next": "Ask, \"Could you mix the two?\""
+    },
+    {
+     "see": "Says natural is always better, or plastic is always bad.",
+     "means": "This is heard often.",
+     "next": "Ask, \"Is there a job where the other one wins?\" A bike helmet or a raincoat may help."
+    },
+    {
+     "see": "Thinks about what happens when it is thrown away.",
+     "means": "Your child looks at the whole life of a thing.",
+     "next": "Ask, \"How could it be used longer?\""
+    },
+    {
+     "see": "Cannot argue for the side they do not like.",
+     "means": "That is hard at any age.",
+     "next": "Start for them: \"Well, it does not break ...\""
+    }
+   ],
+   "safety": "Talk only. Do not hang up a swing or test a rope with a person."
+  }
+ },
+ "lines": {
+  "made-from": "Where does this material come from? Tap one. Then tap the check mark.",
+  "made-from.p": "A plant grew it. People only cleaned, cut, spun or pressed it.",
+  "made-from.a": "An animal made it, or it was part of an animal.",
+  "made-from.s": "No plant or animal made this stuff. People used chemistry to make it.",
+  "made-from.cork": "Cork is the bark of a tree, the cork oak.",
+  "made-from.linen": "Linen is spun from the stems of flax, a plant.",
+  "made-from.silk": "Silkworms, which are caterpillars, spin the silk.",
+  "made-from.leather": "Leather is the skin of an animal, treated so that it lasts.",
+  "made-from.down": "Down is the soft under-feathers of ducks and geese.",
+  "made-from.wax": "Bees make the wax for their combs.",
+  "which-material": "Which material is this? Tap one. Then tap the check mark.",
+  "which-material.why": "The clue tells what it started as and what was done to it.",
+  "material-claim.ad": "What is wrong with this ad? Tap one. Then tap the check mark.",
+  "material-claim.ad.why": "Poison ivy and many mushrooms are natural. The word does not tell if something is safe.",
+  "material-claim.tent": "Which cloth would you take? Tap one. Then tap the check mark.",
+  "material-claim.tent.why": "Coated nylon is thin, light and lets no rain through. Plain cotton and wool soak water up.",
+  "material-claim.chair": "What is the wood in the chair? Tap one. Then tap the check mark.",
+  "material-claim.chair.why": "Sawing and painting change the shape and the outside. A tree made the wood itself.",
+  "material-claim.matter": "What do you answer? Tap one. Then tap the check mark.",
+  "material-claim.matter.why": "Matter is anything that has weight and takes up room, whoever made it.",
+  "material-claim.plastics": "What does this show? Tap one. Then tap the check mark.",
+  "material-claim.plastics.why": "Plastic is a family name. Each kind has its own strengths.",
+  "material-claim.eraser": "Is its rubber natural or synthetic? Tap one. Then tap the check mark.",
+  "material-claim.eraser.why": "There are both kinds, and both bounce. You need to know how this rubber was made.",
+  "material-claim.shirt": "What is the cloth? Tap one. Then tap the check mark.",
+  "material-claim.shirt.why": "Cotton threads are natural and polyester threads are synthetic. This shirt has both.",
+  "material-claim.soil": "What will you find? Tap one. Then tap the check mark.",
+  "material-claim.soil.why": "Tiny living things in soil can feed on cotton. They can do hardly anything with a plastic bag.",
+  "material-claim.mushroom": "Does that make it safe to eat? Tap one. Then tap the check mark.",
+  "material-claim.mushroom.why": "Natural only tells where it comes from. Never eat a mushroom you found.",
+  "material-claim.raincoat": "What would you make it of? Tap one. Then tap the check mark.",
+  "material-claim.raincoat.why": "The plastic coat keeps the rain out. Paper and plain cotton soak it up.",
+  "material-claim.spun": "What is the cloth? Tap one. Then tap the check mark.",
+  "material-claim.spun.why": "The machines gave it a shape. The cotton plant made the stuff.",
+  "material-claim.two-cups": "Which of the two is matter? Tap one. Then tap the check mark.",
+  "material-claim.two-cups.why": "Both have weight and take up room.",
+  "material-claim.fleece": "What is it made of? Tap one. Then tap the check mark.",
+  "material-claim.fleece.why": "Polyester is synthetic. Soft and warm does not tell you where a thread comes from.",
+  "material-claim.helmet": "How can that be? Tap one. Then tap the check mark.",
+  "material-claim.helmet.why": "Plastics are a big family, and helmets are made thick, too.",
+  "material-claim.leaf-cup": "What is most likely left? Tap one. Then tap the check mark.",
+  "material-claim.leaf-cup.why": "Tiny living things in the soil eat the leaf. Most plastic lasts for a very long time."
+ }
+}

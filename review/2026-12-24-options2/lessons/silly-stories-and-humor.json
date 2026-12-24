@@ -1,0 +1,17 @@
+{
+ "id": "silly-stories-and-humor",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"A character being mean\", \"Characters doing ridiculous things, funny words, or impossible situations\", \"A story with no pictures\", \"A very long story\"]",
+   "new": "  options: [\"A character being mean to another one\", \"Funny words and things that could not happen\", \"A story with no pictures\", \"A very long story\"]",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"No, funny stories cannot teach anything\", \"Yes, many funny stories teach important lessons while making you laugh\", \"Only sad stories teach lessons\", \"Only grown-up stories teach lessons\"]",
+   "new": "  options: [\"No, funny stories cannot teach anything\", \"Yes, you can laugh and learn at once\", \"Only sad stories teach lessons\", \"Only grown-up stories teach lessons\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

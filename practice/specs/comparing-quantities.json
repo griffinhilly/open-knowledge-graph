@@ -1,0 +1,448 @@
+{
+ "topic": "comparing-quantities",
+ "understand": {
+  "enough": "one for each and some left over: more; not one for each: fewer; one for each and none left over: the same",
+  "marks": "groups that cannot be brought together can be compared through marks, fingers or numbers",
+  "change": "when something is added or taken away, the answer can change, stay, or become the same",
+  "exact": "the same is neither more nor fewer",
+  "size": "the group that takes up most room need not have the most things"
+ },
+ "can": {
+  "serve": {
+   "claim": "transfer",
+   "does": "finds out if there is one for each, and makes it so"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "checks an amount against an order with more, fewer or the same"
+  },
+  "carry": {
+   "claim": "transfer",
+   "does": "compares two groups that stay where they are"
+  },
+  "three": {
+   "claim": "explain",
+   "does": "orders three groups of things of different sizes"
+  },
+  "change": {
+   "claim": "explain",
+   "does": "tells who has more after a change"
+  },
+  "dots": {
+   "claim": "recognize",
+   "does": "tells which group has more or fewer when the size of the dots misleads"
+  }
+ },
+ "errors": {
+  "goes-by-size": {
+   "looks": "picks the group whose dots take up more room",
+   "suggests": "may go by the size of the dots, or have mixed up more and fewer",
+   "next": "make both groups with large blocks, one for each dot, all the same size | pair them one to one"
+  },
+  "mixes-more-and-fewer": {
+   "looks": "picks the group with fewer for more, or the other way round",
+   "suggests": "may have mixed up more and fewer, miscounted, or gone by the size of the dots",
+   "next": "say: fewer means not as many; then ask again with two small piles"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-for-each",
+   "can": "serve",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "7 spoons",
+      "b": "6 cups",
+      "res": "there are more spoons: one is left over",
+      "mend": "bring one more cup, or put one spoon back"
+     },
+     {
+      "a": "5 socks",
+      "b": "7 large blocks",
+      "res": "there are more blocks and fewer socks: two blocks go without",
+      "mend": "bring two more socks, or put two blocks back"
+     },
+     {
+      "a": "6 big books",
+      "b": "6 soft toys",
+      "res": "it is the same: one for each, none left over",
+      "mend": "nothing needs mending"
+     },
+     {
+      "a": "8 spoons",
+      "b": "5 socks",
+      "res": "there are more spoons: three are left over",
+      "mend": "bring three more socks, or put three spoons back"
+     },
+     {
+      "a": "4 cups",
+      "b": "5 soft toys",
+      "res": "there are more toys and fewer cups: one toy goes without",
+      "mend": "bring one more cup, or put one toy back"
+     }
+    ]
+   },
+   "materials": "{a} | {b} | a few spares of each | cups of plastic",
+   "setup": "two loose groups, a little apart | do not say how many there are",
+   "ask": "ask: without counting, how can we find out if there is just one of these for each of those? | child tries it out | ask: which are there more of, or is it the same? | then: what could we do so that it comes out even? | answer: {res}; {mend}",
+   "watch": [
+    {
+     "see": "gives one to each, tells the answer from what is left",
+     "means": "may know what matching shows",
+     "next": "ask: how many must we bring to make it even, or none at all?"
+    },
+    {
+     "see": "counts both groups",
+     "means": "just as good",
+     "next": "say: yes; now show me the same thing by matching"
+    },
+    {
+     "see": "puts two with one, or skips one",
+     "means": "matching is a skill of its own",
+     "next": "lay the first group in a row, then one in front of each"
+    },
+    {
+     "see": "matches well, but answers with the other group",
+     "means": "the words more and fewer may be the hard part",
+     "next": "if something is left over, touch it: which kind is this? so which are there more of?"
+    },
+    {
+     "see": "makes it even in another way, such as moving things out of sight",
+     "means": "a true way to even it out",
+     "next": "ask: is there also a way by bringing some?"
+    }
+   ],
+   "safety": "small objects | choking risk for a child under 3 or one who mouths things | use large blocks, socks or spoons | soft toys: no loose buttons or eyes for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "does-it-fit-the-order",
+   "can": "judge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "things": [
+      "large blocks",
+      "socks",
+      "spoons"
+     ]
+    },
+    "rows": [
+     {
+      "mine": "5",
+      "o": "fewer than I have",
+      "g": "5",
+      "ans": "it does not fit: 5 and 5 is the same, not fewer; 4 or less would fit"
+     },
+     {
+      "mine": "4",
+      "o": "more than I have",
+      "g": "6",
+      "ans": "it fits: 6 is more than 4"
+     },
+     {
+      "mine": "6",
+      "o": "just as many as I have",
+      "g": "7",
+      "ans": "it does not fit: one too many"
+     },
+     {
+      "mine": "5",
+      "o": "more than I have",
+      "g": "5",
+      "ans": "it does not fit: 5 and 5 is the same, not more; 6 or any bigger number would fit"
+     },
+     {
+      "mine": "7",
+      "o": "fewer than I have",
+      "g": "3",
+      "ans": "it fits: 3 is fewer than 7"
+     }
+    ]
+   },
+   "materials": "15 {things}, all of one kind",
+   "setup": "child counts out {mine} {things} | you are the cook at a counter; sometimes the cook gets it wrong",
+   "ask": "child says the order aloud, and I means child: I want {o} | adult puts out {g}, says: here you are | ask: what do you tell the cook? how do you know? | if it does not fit: tell the cook how to mend it | answer: {ans}",
+   "watch": [
+    {
+     "see": "says if it fits, and why",
+     "means": "may use more, fewer and the same exactly",
+     "next": "child is the cook, you give the order"
+    },
+    {
+     "see": "takes whatever comes, also when it does not fit",
+     "means": "may trust the cook",
+     "next": "ask: what did you order? put yours beside mine, one to one"
+    },
+    {
+     "see": "is content with nearly right",
+     "means": "close can feel good enough",
+     "next": "ask: is there one without a partner? what does that tell us?"
+    },
+    {
+     "see": "hears fewer as more",
+     "means": "fewer is often learned later than more",
+     "next": "one block and five blocks: which has fewer?"
+    },
+    {
+     "see": "wants the cook to go wrong again",
+     "means": "being the one who checks is fun",
+     "next": "give a silly amount"
+    }
+   ],
+   "safety": "small objects | choking risk for a child under 3 or one who mouths things | use large blocks, socks or spoons"
+  },
+  {
+   "id": "they-cannot-come-together",
+   "can": "carry",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "chairs",
+      "b": "lamps"
+     },
+     {
+      "a": "doors",
+      "b": "beds"
+     },
+     {
+      "a": "pillows",
+      "b": "pairs of shoes"
+     },
+     {
+      "a": "cups on one shelf",
+      "b": "towels"
+     }
+    ]
+   },
+   "materials": "a sheet of paper on something hard, a crayon",
+   "setup": "you count both without telling; if there are more than 12 of one, look in one room only, or leave some out | if you have none of one, choose another thing",
+   "ask": "say: I wonder which we have more of here: {a} or {b}, or the same? We cannot put them side by side | ask: how could we find out? make a bet first | one way: walk round, one mark on the paper for each; one row for {a}, one row right under it for {b} | then: what do your marks tell you? | answer: it depends on your home",
+   "watch": [
+    {
+     "see": "makes marks or counts, compares them, answers",
+     "means": "may know that marks or numbers can stand for things",
+     "next": "ask: who could we ask how many they have in their home?"
+    },
+    {
+     "see": "answers from memory or by a feeling",
+     "means": "a bet, not yet a check",
+     "next": "say: good bet; how can we make sure?"
+    },
+    {
+     "see": "makes one mark for many things, or many for one",
+     "means": "one mark for each is a skill of its own",
+     "next": "touch, mark, go on; do the first three together"
+    },
+    {
+     "see": "goes by which row of marks is longer, though the marks are spaced differently",
+     "means": "length can mislead",
+     "next": "join the marks of the two rows with lines, one to one"
+    },
+    {
+     "see": "comes back with a number and has lost the other",
+     "means": "two numbers are a lot to carry",
+     "next": "write the first one down before you go on"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things | stay with child; no climbing to look; adult lifts things down | a crayon stays on the paper when walking, no running with it"
+  },
+  {
+   "id": "three-heaps",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "3 pillows",
+      "b": "5 big books",
+      "c": "7 spoons",
+      "ans": "most: the spoons, fewest: the pillows"
+     },
+     {
+      "a": "6 big books",
+      "b": "4 socks",
+      "c": "5 spoons",
+      "ans": "most: the books, fewest: the socks"
+     },
+     {
+      "a": "4 big books",
+      "b": "6 socks",
+      "c": "5 spoons",
+      "ans": "most: the socks, fewest: the books"
+     },
+     {
+      "a": "2 pillows",
+      "b": "6 socks",
+      "c": "6 spoons",
+      "ans": "fewest: the pillows; the socks and the spoons are the same, and both are the most"
+     },
+     {
+      "a": "5 big books",
+      "b": "7 socks",
+      "c": "5 spoons",
+      "ans": "most: the socks; the books and the spoons are the same, and both are the fewest"
+     }
+    ]
+   },
+   "materials": "{a} | {b} | {c}",
+   "setup": "three heaps on the floor, not in order",
+   "ask": "ask: where are the most things? where are the fewest? how can we be sure? | child finds out in any way | then: put the heaps in order, fewest first | answer: {ans}",
+   "watch": [
+    {
+     "see": "counts or matches, orders the heaps",
+     "means": "may know that the number of things decides",
+     "next": "ask: how many must I bring so that the heap with the fewest things catches up?"
+    },
+    {
+     "see": "says: that one, it is the biggest heap",
+     "means": "goes by the room it takes; it can be right by luck",
+     "next": "say: count things, not space; lay them out in three rows, one to one"
+    },
+    {
+     "see": "finds the most, not the fewest",
+     "means": "fewest may be a newer word",
+     "next": "say: which heap would run out first if we took one from each?"
+    },
+    {
+     "see": "two heaps are the same and one is put first",
+     "means": "no harm; either way round is right",
+     "next": "ask: which of these two has more? so where could they stand?"
+    },
+    {
+     "see": "counts well, is unsure which number is more",
+     "means": "the order of numbers may be there, its meaning not yet",
+     "next": "match two of the heaps one to one"
+    }
+   ],
+   "safety": "things too big to swallow: small objects are a choking risk for a child under 3 or one who mouths things | pillows on the floor: not in a bed or cot with a baby"
+  },
+  {
+   "id": "who-has-more-now",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "things": [
+      "large blocks",
+      "socks",
+      "spoons"
+     ]
+    },
+    "rows": [
+     {
+      "k": "5",
+      "m": "7",
+      "ch": "take one more for each of you, in full view",
+      "ans": "you still have more than your child: 8 and 6"
+     },
+     {
+      "k": "7",
+      "m": "5",
+      "ch": "let your child put three of theirs back",
+      "ans": "now you have more: 5 and 4"
+     },
+     {
+      "k": "4",
+      "m": "5",
+      "ch": "let your child take two more",
+      "ans": "now your child has more: 6 and 5"
+     },
+     {
+      "k": "6",
+      "m": "8",
+      "ch": "put two of yours back",
+      "ans": "now it is the same: 6 and 6"
+     },
+     {
+      "k": "6",
+      "m": "6",
+      "ch": "give your child one of yours",
+      "ans": "now your child has more: 7 and 5"
+     }
+    ]
+   },
+   "materials": "16 {things} | two cloths | paper and a pencil, in case the numbers are forgotten",
+   "setup": "child counts out {k} for child and {m} for you | both see who has more, or that it is the same | then a cloth over each group",
+   "ask": "now this change: {ch}; what comes goes under the cloth, what leaves is laid far away | ask before anybody looks: who has more now, or is it the same? what makes you think so? | lift the cloths, match them one to one | answer: {ans}",
+   "watch": [
+    {
+     "see": "answers before looking, tells why",
+     "means": "may follow a change in thought",
+     "next": "child thinks up a change for you"
+    },
+    {
+     "see": "answers as if nothing had changed",
+     "means": "may hold on to the start; for one of the changes that happens to be right",
+     "next": "ask: what did we just do? did both groups change?"
+    },
+    {
+     "see": "says the one who got something has more, without thinking of the other group",
+     "means": "getting some can feel like having more; it can be right by luck",
+     "next": "ask: and how many did the other one have?"
+    },
+    {
+     "see": "wants to look first",
+     "means": "seeing is surer",
+     "next": "a guess first, then look"
+    },
+    {
+     "see": "has forgotten the numbers",
+     "means": "two numbers and a change are a lot to keep",
+     "next": "look again; draw a line on paper for each thing; lay the paper on the cloth"
+    }
+   ],
+   "safety": "small objects | choking risk for a child under 3 or one who mouths things | use large blocks, socks or spoons | cloth stays on the floor or table: nothing over a face, never around a neck"
+  },
+  {
+   "id": "big-dots-small-dots",
+   "gen": "moreDots",
+   "params": {
+    "min": 3,
+    "max": 8,
+    "asks": [
+     "more",
+     "fewer"
+    ]
+   },
+   "can": "dots",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "two full hands, the longer row that has fewer, claps, two cloths with nothing changing": "comparing-quantities-more-less",
+  "big things and small things in rows": "counting-to-10",
+  "written numbers": "comparing-and-ordering-numbers-to-20",
+  "sharing out until all have the same": "equal-groups",
+  "how many more, as a sum": "later"
+ }
+}

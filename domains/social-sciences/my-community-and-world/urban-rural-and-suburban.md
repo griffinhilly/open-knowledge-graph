@@ -22,63 +22,78 @@ status: draft
 # Urban, Rural, and Suburban
 
 ## Core Idea
-Communities can be described by how many people live close together and how the land is used. Urban areas (cities) have many people, tall buildings, and busy streets. Rural areas (the countryside) have fewer people, open land, and farms. Suburban areas are in between — neighborhoods outside cities with houses, schools, and some shops. Each type of community has its own advantages and challenges.
+Urban means many people and buildings close together. Rural means few people, with much space between. Suburban means at the edge of a city and tied to it, with mostly homes. There are no sharp lines, and countries count differently. Not everybody can choose where to live, and no kind is better.
 
 ## How It's Best Learned
-Show photographs of urban, rural, and suburban areas and have children identify what they see. Create a three-column chart comparing the three types. Take a virtual field trip to each type of community. Have children sort images into urban, rural, or suburban categories. Discuss where the students live and what type of community it might be.
+1. Lay twelve paper dots close together on one sheet and twelve spread out on another. Each dot is a home.
+2. Put one store on each sheet. Measure the longest way to it with a strip of paper.
+3. Ask: where can everybody walk? Where is there room for a field?
+4. Plan one need in a city, a suburb and the country: a doctor for an earache, without a car and with one.
+5. Draw a line from few people to many people and put a place on it. Give three reasons.
+6. Find one sign that speaks against you.
+
+Stuck? Ask: how far is it to the next house?
+
+If you use beans or coins as dots, they are a choking risk for a child under 3 or one who mouths things. Put them away after. Speak of the place, not of your address.
 
 ## Common Misconceptions
-- Children may think cities are better than rural areas or the other way around, rather than understanding each has different strengths.
-- Some children believe nobody lives in rural areas because they seem empty compared to cities.
-- Children may think suburban areas are either cities or countryside, not recognizing them as a distinct type.
+- You may think people in the country are farmers. (About 6 in 100 rural jobs in the United States were on farms in 2015. Others are in schools, clinics, stores and factories.)
+- You may think the country is like long ago. (People learn by computer there and look after horses.)
+- You may think nobody lives there. (About one person in five in the United States does.)
+- You may think suburbs have only houses with yards. (There are apartments, too.)
+- You may think everybody lives where they want. (Work, money, family and the land of their people decide as well. Until 1968 many builders and sellers of homes in the United States kept Black families out of suburbs by written rules. A law now forbids that.)
+- You may think each place is clearly one of the three. (Many are in between. Sweden calls 200 people close together urban, and Japan needs 50,000.)
+- You may think one sign is enough. (A tree can stand in a city park, and a tall building in a small town.)
 
 ## Questions
 
 ```yaml
-- question: "What is an urban area?"
+- question: "Which clue points to an urban place?"
   type: multiple-choice
-  options:
-    - "An area with mostly farms and open land"
-    - "A city with many people, tall buildings, and busy streets"
-    - "A neighborhood outside of a city"
-    - "An area with no people at all"
+  options: ["One store sells everything for a whole valley.", "A subway station lies under a house.", "A nurse drives 150 miles to ten homes."]
   answer: 1
-  explanation: "An urban area is a city — a place with many people living close together, tall buildings, lots of stores and restaurants, and busy streets. Cities like New York, Chicago, and Los Angeles are examples of urban areas."
+  explanation: "So many people live close together that trains run under the streets."
 
-- question: "Suburban areas are neighborhoods located between cities and the countryside."
+- question: "A suburb can have apartment houses."
   type: true-false
   answer: true
-  explanation: "Suburban areas (suburbs) are neighborhoods that are near a city but not in the city center. They typically have houses with yards, schools, parks, and some shops. Many families live in suburbs because they are close enough to the city for work but have more space than the city itself."
+  explanation: "What counts is that it lies at the edge of a city and is tied to it."
 
-- question: "Describe one advantage and one challenge of living in a rural area."
+- question: "A family lives far from the next town. Name one thing that may be easier for them and one that may be harder."
   type: short-answer
-  answer: "An advantage is having lots of open space for playing, farming, and enjoying nature. A challenge is that stores, hospitals, and schools might be far away, so you may need to drive a long distance to get to them."
-  explanation: "A good answer identifies a real benefit (space, quiet, nature, clean air) and a real challenge (distance to services, fewer entertainment options, fewer neighbors). This shows understanding that every type of community has tradeoffs."
+  answer: "They can see the stars and have much room. The doctor is far away."
+  explanation: "Good answers are about distance and space. Not all people in the country are farmers."
 
-- question: "Which type of community would most likely have the most farms?"
+- question: "Ray lives in the country. What work do the people there do?"
   type: multiple-choice
-  options:
-    - "Urban"
-    - "Suburban"
-    - "Rural"
-    - "All communities have the same number of farms"
+  options: ["farm work only", "no work, for it is empty", "all kinds of work"]
   answer: 2
-  explanation: "Rural areas would most likely have the most farms. Rural communities have lots of open land that is used for growing crops and raising animals. Cities (urban areas) and suburbs (suburban areas) have less open land because it is used for buildings, roads, and neighborhoods."
+  explanation: "In the United States about 6 in 100 rural jobs were on farms in 2015. Others are in schools, clinics, stores and factories."
 
 - question: "One type of community is better than all the others."
   type: true-false
   answer: false
-  explanation: "No type of community is better than the others. Urban areas have lots of activity and services but less space. Rural areas have space and nature but fewer nearby services. Suburban areas are in between. Each type works well for different people depending on what they need and enjoy."
+  explanation: "Each kind has something easy and something hard. A city has much close by and little quiet, the country has room and long ways, and a suburb lies between. People need and like different things."
 ```
 
 ## Explainer
 
-Not all communities look the same. Some are packed with tall buildings and bustling streets. Others are spread across wide-open farmland. And some are somewhere in between. These three types of communities are called **urban**, **rural**, and **suburban**.
+How far is it to the next house: three miles, three steps, or one wall?
 
-An **urban** area is a city — a place where many people live and work close together. Think of a big city like New York or Chicago. Cities have tall buildings, apartments, lots of stores and restaurants, public buses and trains, and busy sidewalks full of people. One advantage of living in a city is that everything is nearby — schools, hospitals, shops, and entertainment. But cities can also be crowded and noisy, and there is usually less green space.
+An urban place has many people and buildings close together. Think of 30 floors, a subway, eight bus lines at one corner, shops open at midnight, tomatoes on a roof and a park between towers.
 
-A **rural** area is the countryside — a place with wide-open land, farms, forests, and few people. In a rural community, houses might be far apart, and you might need to drive a long way to get to a store or school. The advantages of rural life include lots of space, fresh air, quiet surroundings, and being close to nature. The challenge is that services like hospitals and libraries might not be nearby.
+In a rural place the next house may be miles away. A school bus drives an hour to collect 20 children. There are stars and no lamps. The hospital is two hours away. A nurse drives 150 miles to visit ten homes. One store serves a whole valley.
 
-A **suburban** area (or suburb) is a neighborhood that sits between the city and the countryside. Suburbs usually have rows of houses with yards, schools, parks, and shopping centers. Many families choose to live in suburbs because they offer more space than the city but are still close enough to drive into the city for work or entertainment. You might live in a suburb if your neighborhood has houses, a nearby school, and you drive to the closest city for special events.
+Downtown is the middle of a city, with offices, shops and theaters.
 
-The important thing to remember is that **no type of community is better than another**. Each one has its own strengths and challenges, and people choose where to live based on what matters most to them. Some people love the energy of a city. Others love the peace of the countryside. And many enjoy the balance of a suburb.
+A suburb is at the edge of a city and tied to it. It has rows of homes, people who take the train to the city in the morning, towns in a ring around a city, a mall for many towns, quiet streets where the city ends and low apartment houses.
+
+There is no sharp line. The United States Census only knows urban and rural, and about 80 in 100 people live in urban places. Each country counts in its own way.
+
+Most people in the country are not farmers. On a ranch today, you can have a class by computer and look after horses on the same day.
+
+People live where they do for work, family, rent, love of a place, or because it is the land of their people, as for many Navajo families. More Navajo people live outside the Navajo Nation than on it, many of them in cities, and that is a way to be Navajo too.
+
+Each kind has something easy and something hard: no doctor near, or no quiet, or no bus. People can change things. A town may pay for a home for a new doctor.
+
+No kind is better. Ask: for whom, and for what?

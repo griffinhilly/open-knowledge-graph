@@ -1,0 +1,196 @@
+{
+ "title": "Writing numbers 0 to 10",
+ "intro": "Your child is learning that we write numbers so that someone can read them later, and that the hand goes the same way whether a number is big or tiny. A number is good when it can be read, and writing some back to front is common while learning.",
+ "errors": {},
+ "tasks": {
+  "drive-my-pencil": {
+   "title": "Drive my pencil",
+   "materials": "Paper, a crayon, and a card with a big {n}.",
+   "setup": "Sit side by side, facing the same way. Your child holds the card. Look only at your own paper.",
+   "say": "Say, \"My pencil is a car. You are the driver.\" Ask, \"Where does it start? Which way? When stop?\" Do exactly what your child says, and no more. Then put your number beside the card and ask, \"Is it {n}?\" For you, one way that works: {path}. Your child's school may teach another path, and that is fine.",
+   "watch": [
+    {
+     "see": "Tells the start and the way, and it comes out.",
+     "means": "Your child may know the path as well as the look.",
+     "next": "Swap. You drive, and your child draws with eyes on the paper."
+    },
+    {
+     "see": "Says, \"Make a {n}.\"",
+     "means": "Your child knows the name.",
+     "next": "Say, \"My car does not know that word. Where do I start?\""
+    },
+    {
+     "see": "Draws it with a finger instead of telling.",
+     "means": "The hand knows more than the words.",
+     "next": "Follow the finger and say the path aloud for your child."
+    },
+    {
+     "see": "It comes out strange, and your child laughs.",
+     "means": "Telling is hard, for adults too.",
+     "next": "Ask, \"Which turn went wrong? Try again.\""
+    },
+    {
+     "see": "Mixes left and right.",
+     "means": "That is very common.",
+     "next": "Say \"toward the window\" and \"toward the door\" instead."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "start at the top on the left, go down, then across to the right; lift; start at the top again, farther to the right, and go straight down through the line": "start at the top on the left, go down, then across to the right, lift, start at the top again, farther to the right, and go straight down through the line"
+   }
+  },
+  "finish-the-number": {
+   "title": "Finish the number",
+   "materials": "Big paper, a thick crayon, and a card with a whole {n}, face down.",
+   "setup": "Draw this much, as big as a hand, the right way up for your child: {given}.",
+   "say": "Say, \"I wanted to write {n}. I stopped too soon.\" Ask, \"What is missing? Put it in.\" Then turn the card over and compare. For you, the missing part is {part}. It could also become {also}.",
+   "watch": [
+    {
+     "see": "Adds the part in the right place.",
+     "means": "Your child may have a clear picture of this number.",
+     "next": "Leave out another part, or let your child leave one out for you."
+    },
+    {
+     "see": "Adds it on the other side.",
+     "means": "Your child knows the part. Which side comes later.",
+     "next": "Trace your card with a finger, then try on fresh paper."
+    },
+    {
+     "see": "Makes another number out of it.",
+     "means": "It is good thinking.",
+     "next": "Name it, then draw the start again for {n}."
+    },
+    {
+     "see": "Starts afresh and writes the whole number.",
+     "means": "Your child can do more than was asked.",
+     "next": "Read it aloud and ask which bit was missing in yours."
+    },
+    {
+     "see": "Adds eyes or a hat.",
+     "means": "Now it is a person.",
+     "next": "Enjoy it, and draw a new one if your child likes."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "a 6, if the line goes up on the left; or it is a 0 already": "a 6 if the line goes up on the left, or it is a 0 already"
+   }
+  },
+  "giant-and-tiny": {
+   "title": "Giant and tiny",
+   "materials": "For the big one: {big}. For the small one: {small}.",
+   "setup": "Set up {where}. You put a dot where the big one starts: {dot}.",
+   "say": "Say, \"Write a giant {n}.\" Then, \"Now a tiny {n}, for a mouse.\" Add, \"Go the same way.\" For you, one way that works: {path}. Your child's school may teach another path, and that is fine. Ask, \"What is the same? What was harder?\" The second time, leave out your dot and let your child put it.",
+   "watch": [
+    {
+     "see": "Goes the same way, big and small.",
+     "means": "Your child may be learning one path for this number.",
+     "next": "Try a line of three: giant, middle and tiny."
+    },
+    {
+     "see": "The big one is easy and the small one shaky.",
+     "means": "Small moves are harder for the hand.",
+     "next": "Stay big for now."
+    },
+    {
+     "see": "Goes another way each time.",
+     "means": "There is no fixed path yet.",
+     "next": "Say the path aloud together while you both do it: {path}."
+    },
+    {
+     "see": "One of them is back to front.",
+     "means": "That is common while learning. The number is still known.",
+     "next": "Read it with thanks and put the dot in again."
+    },
+    {
+     "see": "Paints or draws something else.",
+     "means": "That is fine.",
+     "next": "Join in, and hide the number {n} in the picture."
+    }
+   ],
+   "safety": "On paving, test with the back of your hand, because the sun can make it hot enough to burn. Stay away from cars and driveways. Use a little water in a plastic cup, empty it after and wipe wet floors. With a steamy mirror, you run and turn off the hot water first, with your child away from the tap. Leave no water in the tub, and wipe the wet floor before you start. At the mirror or window, keep the window closed and feet on the floor, with no climbing on sills or tubs. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Use paper bags, never plastic.",
+   "values": {
+    "start at the top, go down a little, then a big curve round to the right and back to the left; lift; go back to the top, straight across to the right": "start at the top, go down a little, then make a big curve round to the right and back to the left, lift, go back to the top and go straight across to the right"
+   }
+  },
+  "best-of-three": {
+   "title": "Best of three",
+   "materials": "Paper and a crayon.",
+   "setup": "Say, \"We need {job}.\" Write the number {n} yourself once, then cover it.",
+   "say": "Your child writes three of them, with a rest between. Ask, \"Which would a stranger read most easily?\" Then, \"What did your hand do well there?\" Your child puts a star on it and copies it for {job}. Your child decides. You do not choose or correct.",
+   "watch": [
+    {
+     "see": "Chooses one and says something about its shape.",
+     "means": "Your child is looking at their own work with a clear eye.",
+     "next": "Ask, \"What will you tell your hand next time?\""
+    },
+    {
+     "see": "Says all are good.",
+     "means": "They may well be.",
+     "next": "Say, \"Which one shall I use? Close your eyes. Point.\""
+    },
+    {
+     "see": "Chooses the back-to-front one.",
+     "means": "Your child may not see it yet. It is common while learning.",
+     "next": "Use it. Uncover yours and see whether your child notices anything."
+    },
+    {
+     "see": "Says all are bad.",
+     "means": "Your child feels the gap between hand and wish.",
+     "next": "Point to one true thing, such as \"This one starts right at the top.\""
+    },
+    {
+     "see": "Wants to do ten more, or none.",
+     "means": "Both are fine.",
+     "next": "Stop when your child wants."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "keep-the-score": {
+   "title": "Keep the score",
+   "materials": "Paper, a crayon, and for the game: {things}.",
+   "setup": "Draw a sheet with three boxes, one for each round. Your child is the scorekeeper.",
+   "say": "Play this game: {game}. After each round ask, \"How many? Write it in the box.\" Count the {count}, a number from 0 to {most}. After three rounds say, \"Read me the whole sheet.\" Later, show it to somebody who was not there. Nobody has to win.",
+   "watch": [
+    {
+     "see": "Writes each number and reads them back.",
+     "means": "Your child may be using numbers as a note for later.",
+     "next": "Ask, \"Which round had the most? How can you tell?\""
+    },
+    {
+     "see": "Leaves the box empty for none.",
+     "means": "Nothing there looks like nothing.",
+     "next": "Say, \"Did you forget? What number means none?\""
+    },
+    {
+     "see": "Makes marks instead of a number.",
+     "means": "That is a true way to keep score.",
+     "next": "Say, \"That works. Write the number beside it.\""
+    },
+    {
+     "see": "Writes one back to front.",
+     "means": "It can still be read.",
+     "next": "Read it aloud and go on."
+    },
+    {
+     "see": "Asks what a number looks like.",
+     "means": "Your child knows that it has a certain shape.",
+     "next": "Find it on a clock, a calendar or a ruler, and copy it."
+    },
+    {
+     "see": "Only wants to play.",
+     "means": "The game is good too.",
+     "next": "You keep the score and your child reads it out."
+    }
+   ],
+   "safety": "Clear the floor and throw only soft things. Use blocks too big to swallow. On one leg, hold on to a wall if wobbly. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "nothing more": "nothing else",
+    "stand on one leg while you count slowly to ten": "your child stands on one leg while you count slowly to ten",
+    "blocks that stood just before it fell, or 10": "blocks that stood just before it fell (or 10)"
+   }
+  }
+ }
+}

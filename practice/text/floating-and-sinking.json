@@ -1,0 +1,177 @@
+{
+ "title": "Floating and sinking",
+ "intro": "Your child is learning why things float or sink: weight pulls down and water pushes up. Water pushes on everything in it, also on things that sink.",
+ "errors": {
+  "turns-the-forces-round": {
+   "means": "Your child may be mixing up which one pulls down.",
+   "next": "Show with a hand: which way does the weight pull? Which way does the water push?"
+  },
+  "other-guess": {
+   "means": "This may be a guess, or a word may be new.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "goes-by-weight-alone": {
+   "means": "Your child may be using the best-known rule, that heavy things sink.",
+   "next": "Ask, \"Which of the two numbers is bigger?\""
+  },
+  "equal-means-sinks": {
+   "means": "\"Equal\" may sound as if nothing holds the thing up.",
+   "next": "Ask, \"Who wins a tug of war between equal teams?\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Ask, \"What made you choose that one?\""
+  },
+  "deep-water-decides": {
+   "means": "More water may seem to do more.",
+   "next": "Float one cup in a bowl and then in a full bucket, and compare the water line."
+  },
+  "no-gravity-in-water": {
+   "means": "Things feel lighter in water, so gravity may seem to stop there.",
+   "next": "Lift the floating thing out and ask, \"Who pulls it down now?\""
+  },
+  "thing-changed": {
+   "means": "Your child may be looking for the change in the wrong place.",
+   "next": "Ask, \"What was added, taken away or changed?\""
+  },
+  "load-changes-nothing": {
+   "means": "The thing still floats, so nothing may seem to happen.",
+   "next": "Put coins into a floating cup and watch the water line."
+  },
+  "big-means-sinks": {
+   "means": "Your child may be going by size.",
+   "next": "Cut a small piece off and ask, \"Does it do the same?\""
+  },
+  "holes-decide": {
+   "means": "A boat with a hole does sink, so a hole may seem to decide.",
+   "next": "Ask, \"What is the thing itself made of?\""
+  }
+ },
+ "tasks": {
+  "rise-sink-or-hang": {
+   "title": "Rise, sink or hang?",
+   "about": "This checks whether your child can compare weight and push and say what happens."
+  },
+  "why-does-it-stay-up": {
+   "title": "Why does it stay up?",
+   "about": "This checks whether your child can explain floating with weight, push and the water around."
+  },
+  "trim-the-bottle": {
+   "title": "Trim the bottle",
+   "materials": "A small plastic bottle with a tight lid, dry sand or salt, a spoon, and a bucket or tub of water deeper than the bottle is tall.",
+   "setup": "The empty, closed bottle floats high.",
+   "say": "\"Make it {goal}.\" Before each test ask, \"Higher or lower than last time?\" One way: {way}. Ask, \"What changes when you add sand: the weight, the push or both?\" The weight grows. Under water the push stays the same, as the bottle is no bigger. Ask, \"How does a submarine do this?\"",
+   "watch": [
+    {
+     "see": "Changes a little at a time and tests again.",
+     "means": "Your child works the way an engineer does.",
+     "next": "Ask, \"Could you have known the amount before?\""
+    },
+    {
+     "see": "Fills it to the top at once.",
+     "means": "Your child wants to see it sink.",
+     "next": "Ask, \"What is the smallest amount that sinks it?\""
+    },
+    {
+     "see": "Says the sand pulls it down.",
+     "means": "That is right: more weight.",
+     "next": "Ask, \"And who pushes against it?\""
+    },
+    {
+     "see": "Has a bottle that floats lying on its side.",
+     "means": "The weight is not at the bottom.",
+     "next": "Shake the sand down and set it in upright."
+    }
+   ],
+   "safety": "Stay beside your child at the water. Empty every tub, bowl and cup at once after. Never leave the water standing alone: a small child can drown even in a little water. Wipe the wet floor. Small lids and sand: choking risk for a child under 3 or one who mouths things. Use sand not from near old painted walls, busy roads or places cats use, and wash hands. Salt: nobody eats it, keep it from small children and pets."
+  },
+  "feel-the-push": {
+   "title": "Feel the push",
+   "materials": "Two empty plastic bottles with tight lids, one small and one large, and a bucket or tub of water deep enough for both.",
+   "setup": "Fill the bucket only half full, since the water climbs. Use a big bottle no larger than 1 liter. Close the lids tightly. Mark the water level on the outside with tape.",
+   "say": "\"Push it straight down until it is all under water: {order}. Which will push back harder?\" Your child guesses, then pushes each one slowly with a flat hand. Ask, \"What did the water level do? Which one moved more water?\" Usual result: the big one pushes back much harder, and the water rises more. Ask, \"A friend says only things that float get a push. How could you check with a stone on a string?\"",
+   "watch": [
+    {
+     "see": "Says the big one takes up more room, so it pushes aside more water.",
+     "means": "Your child has the reason for the push.",
+     "next": "Ask, \"Would the big bottle full of sand get the same push?\" It would, since it takes up the same room."
+    },
+    {
+     "see": "Says the air wants to go up.",
+     "means": "Your child is giving air a wish.",
+     "next": "Ask, \"What is under the bottle, and what does it do?\""
+    },
+    {
+     "see": "Says the big one is stronger.",
+     "means": "Your child feels it well.",
+     "next": "Ask, \"Who pushes, the bottle or the water?\""
+    },
+    {
+     "see": "Cannot get the big one under.",
+     "means": "That is the result.",
+     "next": "Use a smaller one, or push only until half is under."
+    }
+   ],
+   "safety": "Stay beside your child at the water. Empty every tub, bowl and cup at once after. Never leave the water standing alone: a small child can drown even in a little water. Wipe the wet floor. The big bottle can jump up: faces back. String never around a neck. Put it away after. You tie the stone on, and it is lowered and not dropped."
+  },
+  "test-what-they-say": {
+   "title": "Test what they say",
+   "materials": "A tub or bucket of water, and what this test needs: {plan}.",
+   "setup": "Read it out as if a friend had said it: \"{claim}\"",
+   "say": "Ask, \"Do you believe it? How could we find out?\" Your child plans first. One good plan: {plan}. Ask, \"What must stay the same?\" Then test. Usual result: {r}. Ask, \"What do you tell the friend?\" Answer: {ans}.",
+   "watch": [
+    {
+     "see": "Keeps everything the same but one thing.",
+     "means": "Your child plans a fair test.",
+     "next": "Ask, \"Should we do it twice?\""
+    },
+    {
+     "see": "Has another plan that would work.",
+     "means": "It is as good as this one.",
+     "next": "Do your child's plan."
+    },
+    {
+     "see": "Agrees with the friend and wants no test.",
+     "means": "It sounds true.",
+     "next": "Say, \"Then the test should come out like this. What would we see?\""
+    },
+    {
+     "see": "Gets the opposite result from the test.",
+     "means": "Something was not the same: the bottom was touched, or water got in.",
+     "next": "Look for it together and do it again."
+    }
+   ],
+   "safety": "Stay beside your child at the water. Empty every tub, bowl and cup at once after. Never leave the water standing alone: a small child can drown even in a little water. Wipe the wet floor. Coins and grapes: choking risk for a child under 3 or one who mouths things. A coin swallowed, or maybe swallowed: call a doctor at once, also when your child seems fine. If it could have been a button battery: emergency room at once. Trouble breathing, cannot cough or talk: 911 at once. Grapes and apple pieces are not for children under 4 as they are. String never around a neck. Put it away after."
+  }
+ },
+ "lines": {
+  "let-go": "You hold it right under the water and let go. What does it do? Tap one. Then tap the check mark.",
+  "let-go.u": "The push up is bigger than the weight.",
+  "let-go.d": "The weight is bigger than the push up.",
+  "let-go.s": "Weight and push are equal, so neither wins.",
+  "swim.deep": "How deep does it sit in the lake? Tap one. Then tap the check mark.",
+  "swim.deep.why": "The push depends on the water right around the boat. How much water is below does not matter.",
+  "swim.stone": "Why? Tap one. Then tap the check mark.",
+  "swim.stone.why": "The water pushes on sinking things too. For a stone the push is smaller than the weight.",
+  "swim.cargo": "What is different? Tap one. Then tap the check mark.",
+  "swim.cargo.why": "With more weight it goes down until it pushes aside enough water to hold it.",
+  "swim.log": "What pulls or pushes on it? Tap one. Then tap the check mark.",
+  "swim.log.why": "Gravity pulls all the time. The water pushes back just as hard.",
+  "swim.orange": "Why? Tap one. Then tap the check mark.",
+  "swim.orange.why": "The peel is light for its size and works like a life jacket.",
+  "swim.wax": "What does the big one do? Tap one. Then tap the check mark.",
+  "swim.wax.why": "It has more weight, and it pushes aside just as much more water.",
+  "swim.oil": "What do you see? Tap one. Then tap the check mark.",
+  "swim.oil.why": "Oil is lighter than the same amount of water, so it floats on it.",
+  "swim.jacket": "How does it hold you up? Tap one. Then tap the check mark.",
+  "swim.jacket.why": "Much push and little weight: that is what holds you up.",
+  "swim.ring": "What does the ring do? Tap one. Then tap the check mark.",
+  "swim.ring.why": "The wood is still light for its size. A hole matters only where it lets air out and water in.",
+  "swim.sub": "What happens? Tap one. Then tap the check mark.",
+  "swim.sub.why": "Its size is the same and its weight is bigger. To come up it blows the water out with air.",
+  "swim.ball": "Why? Tap one. Then tap the check mark.",
+  "swim.ball.why": "A big ball pushes aside much water and weighs very little.",
+  "swim.coin": "Why does the coin stay up? Tap one. Then tap the check mark.",
+  "swim.coin.why": "Lay the same coin on the water next to it, and it sinks."
+ }
+}

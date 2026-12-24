@@ -1,0 +1,505 @@
+{
+ "topic": "music-from-different-places",
+ "understand": {
+  "many": "people in many places make music, each with its own sounds, instruments and uses; one country holds many kinds",
+  "one": "one song does not stand for a country, and less still for a continent",
+  "new": "what sounds new to you is home to somebody else; your music may sound new to them",
+  "travel": "music travels with people and mixes: samba grew in Brazil out of music of Africans who were brought there as slaves, with Portuguese parts",
+  "learn": "some learn from paper, many by ear from a teacher or in the family; both are real learning",
+  "now": "old and new are heard side by side everywhere"
+ },
+ "can": {
+  "know": {
+   "claim": "recognize",
+   "does": "knows some instruments and traditions by how they are played and where they come from"
+  },
+  "fair": {
+   "claim": "explain",
+   "does": "draws only what an example allows"
+  },
+  "listen": {
+   "claim": "produce",
+   "does": "listens to music new to them and describes it"
+  },
+  "lock": {
+   "claim": "produce",
+   "does": "plays one of two parts that fit into each other"
+  },
+  "show": {
+   "claim": "transfer",
+   "does": "chooses pieces that show more than one side of a place"
+  }
+ },
+ "errors": {
+  "one-for-all": {
+   "looks": "takes one song for a whole country or continent",
+   "suggests": "it is the only one they have met",
+   "next": "look for a second song from the same place that sounds quite different"
+  },
+  "mine-is-normal": {
+   "looks": "takes own music for the usual one",
+   "suggests": "what we hear every day feels like the rule",
+   "next": "ask: how may our music sound to them?"
+  },
+  "other-way-is-less": {
+   "looks": "takes another way of learning or playing for a poorer one",
+   "suggests": "may know only one way",
+   "next": "ask: what must this player be able to do?"
+  },
+  "places-never-mix": {
+   "looks": "thinks music stays where it began",
+   "suggests": "maps look like that",
+   "next": "ask: who took it along, and where to?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a close neighbor of the right answer",
+   "suggests": "may be settling on the first one that seems to fit",
+   "next": "read all three, then try each one before choosing"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer the clue does not fit",
+   "suggests": "may be new, or a guess",
+   "next": "read the clue again and say in own words what it tells"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-plays-what",
+   "can": "know",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "world",
+    "pairs": [
+     {
+      "q": "Japan: thirteen strings on a long wooden body, plucked with picks on three fingers",
+      "a": "koto",
+      "near": [
+       "morin khuur"
+      ]
+     },
+     {
+      "q": "Zimbabwe and Malawi: metal keys on a wooden board, plucked with thumbs and fingers",
+      "a": "mbira",
+      "near": [
+       "steelpan"
+      ]
+     },
+     {
+      "q": "Mongolia: two strings and a bow of horsehair; a carved horse head on top",
+      "a": "morin khuur",
+      "near": [
+       "koto"
+      ]
+     },
+     {
+      "q": "Guinea and Mali: a wooden drum like a goblet, played with bare hands",
+      "a": "djembe",
+      "near": [
+       "steelpan"
+      ]
+     },
+     {
+      "q": "Indonesia: many players together, with gongs and metal bars",
+      "a": "gamelan",
+      "near": [
+       "steelpan",
+       "mariachi"
+      ]
+     },
+     {
+      "q": "Mexico: a band with violins, trumpets and guitars, for feasts",
+      "a": "mariachi",
+      "near": [
+       "waila",
+       "flamenco"
+      ]
+     },
+     {
+      "q": "Ireland: bagpipes, often heard at weddings and funerals",
+      "a": "uilleann pipes",
+      "near": [
+       "didgeridoo"
+      ]
+     },
+     {
+      "q": "India: notes and rules for a mood, from which a player makes up long parts",
+      "a": "raga",
+      "near": [
+       "flamenco"
+      ]
+     },
+     {
+      "q": "Southern Spain: song, dance and guitar, with the Roma people playing a great part",
+      "a": "flamenco",
+      "near": [
+       "mariachi",
+       "raga"
+      ]
+     },
+     {
+      "q": "Trinidad and Tobago: made from oil drums, with a dent for each note",
+      "a": "steelpan",
+      "near": [
+       "djembe",
+       "gamelan"
+      ]
+     },
+     {
+      "q": "Northern Australia, from Aboriginal peoples: a long wooden tube, blown with loose, buzzing lips",
+      "a": "didgeridoo",
+      "near": [
+       "uilleann pipes"
+      ]
+     },
+     {
+      "q": "the Tohono O’odham Nation in Arizona: dance music with accordion, saxophone, guitar and drums",
+      "a": "waila",
+      "near": [
+       "mariachi",
+       "flamenco"
+      ]
+     },
+     {
+      "q": "Inuit in northern Canada: two women face to face, a game of voices until one laughs",
+      "a": "katajjaq",
+      "near": [
+       "raga",
+       "uilleann pipes"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-may-we-say",
+   "can": "fair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "say",
+    "items": [
+     {
+      "id": "one",
+      "show": "Nina hears one song from Nigeria. “So that is how African music sounds,” she says.",
+      "a": "That is how one song from Nigeria sounds.",
+      "no": {
+       "All songs in Nigeria sound like that.": "one-for-all",
+       "Africa has only one kind of music.": "one-for-all"
+      }
+     },
+     {
+      "id": "home",
+      "show": "Aiko grew up with the koto. Tom hears one today for the first time.",
+      "a": "for Tom, who grew up with other music",
+      "no": {
+       "for everybody, it is unusual music": "mine-is-normal",
+       "for nobody, music is the same everywhere": "one-for-all"
+      }
+     },
+     {
+      "id": "slow",
+      "show": "A raga begins. A player lets single notes sound, slowly, with no drum. The drum joins much later.",
+      "a": "The piece is meant to begin so.",
+      "no": {
+       "The drummer has come late.": "mine-is-normal",
+       "They are still only tuning up.": "mine-is-normal"
+      }
+     },
+     {
+      "id": "gaps",
+      "show": "In a gamelan one part often plays between the notes of another. Alone it sounds full of holes.",
+      "a": "They make one quick line.",
+      "no": {
+       "One of them is always late.": "other-way-is-less",
+       "You hear two songs at once.": "other-way-is-less"
+      }
+     },
+     {
+      "id": "ear",
+      "show": "Many mariachi players learn by ear, from older players, with no written notes.",
+      "a": "They learn in another way.",
+      "no": {
+       "They cannot really play.": "other-way-is-less",
+       "Their songs must be easy.": "other-way-is-less"
+      }
+     },
+     {
+      "id": "phone",
+      "show": "In the morning a girl in Mali practices the djembe. In the afternoon she listens to hip-hop on her phone.",
+      "a": "She likes old and new.",
+      "no": {
+       "She has given up her own music.": "places-never-mix",
+       "Mali has only drum music.": "one-for-all"
+      }
+     },
+     {
+      "id": "samba",
+      "show": "Africans were taken to Brazil by force and enslaved. Their songs and dances met Portuguese words and small guitars. Samba grew out of it.",
+      "a": "Music travels with people and changes.",
+      "no": {
+       "Each music belongs to one place only.": "places-never-mix",
+       "Samba came from Portugal as it is.": "places-never-mix"
+      }
+     },
+     {
+      "id": "berlin",
+      "show": "A band in Berlin plays the Irish pipes very well. Two of the players were born in Turkey.",
+      "a": "Music can be learned by all.",
+      "no": {
+       "They must be Irish after all.": "places-never-mix",
+       "It is no real pipe music.": "places-never-mix"
+      }
+     },
+     {
+      "id": "letter",
+      "show": "A child in Bali plays in a gamelan. She hears a symphony orchestra for the first time.",
+      "a": "That sounds new to me.",
+      "no": {
+       "At last, normal music.": "mine-is-normal",
+       "Now I know all music of Europe.": "one-for-all"
+      }
+     },
+     {
+      "id": "waila",
+      "show": "At a fair of the Tohono O’odham Nation in Arizona a band plays waila, dance music with accordion, saxophone and electric guitar. The polka is one of its roots.",
+      "a": "People make a music their own.",
+      "no": {
+       "Native people play only drums and flutes.": "one-for-all",
+       "It cannot be O’odham, since polka is from Europe.": "places-never-mix"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-listens",
+   "can": "listen",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "an mbira",
+      "place": "Zimbabwe",
+      "notice": "a pattern that goes round and round, a little different each time"
+     },
+     {
+      "what": "a morin khuur",
+      "place": "Mongolia",
+      "notice": "how the bow makes long notes"
+     },
+     {
+      "what": "a gamelan",
+      "place": "Java or Bali, islands in Indonesia",
+      "notice": "how often the biggest, lowest gong sounds"
+     },
+     {
+      "what": "a raga on the sitar with tabla drums",
+      "place": "India",
+      "notice": "the moment when the drums come in"
+     },
+     {
+      "what": "the uilleann pipes",
+      "place": "Ireland",
+      "notice": "whether a long note goes on under the tune"
+     },
+     {
+      "what": "a mariachi band",
+      "place": "Mexico",
+      "notice": "when the trumpets play and when the violins do"
+     },
+     {
+      "what": "a waila band",
+      "place": "the Tohono O’odham Nation, in Arizona",
+      "notice": "when the accordion has the tune and when the saxophone has it"
+     },
+     {
+      "what": "Inuit throat singing, a game for two called katajjaq",
+      "place": "Nunavik, in northern Quebec, Canada",
+      "notice": "how one voice fills the gaps of the other, and who laughs first"
+     }
+    ]
+   },
+   "materials": "a map or globe | a recording or film from a library or online; an adult finds and checks it first",
+   "setup": "today: {what}, from {place} | find the place on the map | an adult says who is playing, if the page tells it",
+   "ask": "first listen: nothing to do | second listen: {notice} | ask: what is new to you? what do you know already? | look at a film of the players: what do hands and mouth do? | then find a second piece of music from the same place that sounds quite different",
+   "watch": [
+    {
+     "see": "says: that sounds weird",
+     "means": "it is new to the ear",
+     "next": "say: new to us; somebody else was sung to sleep with it; what makes it sound new?"
+    },
+    {
+     "see": "hears something you missed",
+     "means": "listens well",
+     "next": "play it again and look for it together"
+    },
+    {
+     "see": "does not like it",
+     "means": "allowed",
+     "next": "ask for one thing they heard, and stop there"
+    },
+    {
+     "see": "says: so that is what they all listen to",
+     "means": "one example feels like all",
+     "next": "look for the second piece now"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  },
+  {
+   "id": "two-parts-one-pattern",
+   "can": "lock",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "1, 3, 5, 7",
+      "b": "2, 4, 6, 8"
+     },
+     {
+      "a": "1, 2, 4, 5, 7, 8",
+      "b": "3 and 6"
+     },
+     {
+      "a": "1, 4, 7",
+      "b": "2, 3, 5, 6, 8"
+     },
+     {
+      "a": "1, 2, 5, 6",
+      "b": "3, 4, 7, 8"
+     }
+    ]
+   },
+   "materials": "none, or two boxes that sound different",
+   "setup": "count together, slowly and evenly: one to eight, again and again",
+   "ask": "first both count and one claps on {a} | then the other claps on {b} | now both at the same time, still counting | ask: what does it sound like together? | swap parts | then count in a whisper, then not at all | many kinds of music are built from parts like this; ours is a made-up one",
+   "watch": [
+    {
+     "see": "holds own part against yours",
+     "means": "can listen and keep to it",
+     "next": "drop the counting"
+    },
+    {
+     "see": "slips into your part",
+     "means": "yours pulls",
+     "next": "go slower, or turn back to back"
+    },
+    {
+     "see": "loses count",
+     "means": "two jobs at once",
+     "next": "one counts, the other claps"
+    }
+   ],
+   "safety": "clap softly, not close to an ear"
+  },
+  {
+   "id": "three-songs-for-a-visitor",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "a girl on a farm in Mongolia",
+      "a boy in a big city in Brazil",
+      "a class on an island in Indonesia",
+      "a musician from Mali"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "say: {who} has never heard any music from where we live, and will hear only three pieces",
+   "ask": "child chooses three, from any time, in any language | ask: what does each one show? | what would the visitor get wrong if they heard only the first? | which people who live here are still missing? | write one sentence for each piece | then ask: what would you like to hear from them?",
+   "watch": [
+    {
+     "see": "chooses three very different ones",
+     "means": "shows that a place has many sides",
+     "next": "ask: which one would a neighbor have chosen?"
+    },
+    {
+     "see": "chooses three favorites that sound alike",
+     "means": "starts from own taste",
+     "next": "ask: what would the visitor think of us then?"
+    },
+    {
+     "see": "takes a song from another country",
+     "means": "it may be what people here listen to",
+     "next": "fine; ask how it came here"
+    }
+   ],
+   "safety": "no real messages to people you do not know; the visitor is made up"
+  }
+ ],
+ "left_out": {
+  "where does your family come from": "private; nobody has to stand for a country",
+  "which music sounds happy or strange": "taste and habit",
+  "sacred music, such as chants for worship, as something to copy": "belongs to those who practice it",
+  "the didgeridoo as something to try": "some communities have rules about who plays it",
+  "clap along with the rhythms of a tradition, as a task": "some rhythms are hard to find from outside; the two-part card does it with plain numbers"
+ },
+ "sources": [
+  "https://ich.unesco.org/en/RL/gamelan-01607",
+  "https://ich.unesco.org/en/RL/mariachi-string-music-song-and-trumpet-00575",
+  "https://ich.unesco.org/en/RL/art-of-crafting-and-playing-mbira-sansi-the-finger-plucking-traditional-musical-instrument-in-malawi-and-zimbabwe-01541",
+  "https://ich.unesco.org/en/RL/traditional-music-of-the-morin-khuur-00068",
+  "https://ich.unesco.org/en/RL/uilleann-piping-01264",
+  "https://ich.unesco.org/en/RL/flamenco-00363",
+  "https://ich.unesco.org/en/RL/samba-de-roda-of-the-reconcavo-of-bahia-00101",
+  "https://en.wikipedia.org/wiki/Koto_(instrument)",
+  "https://en.wikipedia.org/wiki/Djembe",
+  "https://en.wikipedia.org/wiki/Didgeridoo",
+  "https://darbar.org/new-to-indian-classical-music",
+  "https://www.un.org/ungifts/content/steel-pans (summary only)",
+  "https://gricnews.org/index.php/grin-articles/2017-articles/march-3-2017-articles/aaga-something-to-be-told-waila",
+  "https://www.nps.gov/articles/oodham.htm",
+  "https://www.ualberta.ca/en/museums/news/2023/november/lucassie-echalook.html",
+  "https://en.wikipedia.org/wiki/Inuit_throat_singing",
+  "https://arts.gov/honors/heritage/elliott-ellie-mannette"
+ ],
+ "lines": {
+  "world": "which one is it?",
+  "world.why": "the clue tells where it comes from and how it is played",
+  "say.one": "what is a fairer thing to say?",
+  "say.one.why": "Africa has more than fifty countries, and each has many kinds of music",
+  "say.home": "for whom does it sound new?",
+  "say.home.why": "new or usual depends on what you grew up with",
+  "say.slow": "what is going on?",
+  "say.slow.why": "many performances in northern India open with a slow part without a beat, to show the notes of the raga",
+  "say.gaps": "what happens when both play?",
+  "say.gaps.why": "the parts are made to fit into each other, like the teeth of a zipper",
+  "say.ear": "what is true?",
+  "say.ear.why": "to keep hundreds of songs in your head takes a good ear and much practice",
+  "say.phone": "what does this show?",
+  "say.phone.why": "people everywhere listen to more than one kind",
+  "say.samba": "what does this show?",
+  "say.samba.why": "people keep music through terrible times too, and new music can grow from it",
+  "say.berlin": "what does this show?",
+  "say.berlin.why": "they learned it from people who know it, and they say where it comes from",
+  "say.letter": "what might she think?",
+  "say.letter.why": "the orchestra is just as new to her as the gamelan may be to you",
+  "say.waila": "what does this show?",
+  "say.waila.why": "O’odham musicians took up new instruments and dances and played them in their own way; families dance to it today"
+ }
+}

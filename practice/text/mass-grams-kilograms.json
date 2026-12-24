@@ -1,0 +1,144 @@
+{
+ "title": "Grams and kilograms",
+ "intro": "Your child is learning about mass, which tells how much stuff is in a thing. In everyday talk people say weight. 1 kilogram is 1,000 grams.",
+ "errors": {
+  "goes-the-wrong-way": {
+   "means": "Your child may not picture which unit is larger.",
+   "next": "Ask, \"Which unit is smaller?\" Of the smaller one it takes more."
+  },
+  "keeps-the-number": {
+   "means": "Your child may think that only the word changes.",
+   "next": "Lift a nickel, 5 grams, and a liter of water, 1 kilogram. Ask, \"Can 3 grams be the same as 3 kilograms?\""
+  },
+  "adds-or-takes-instead": {
+   "means": "Your child may know the number, but not what to do with it.",
+   "next": "Draw a box for each kilogram and write 1,000 grams in each. Then count up."
+  },
+  "one-place-off": {
+   "means": "Your child may be thinking of 100, or may slip with the zeros.",
+   "next": "Write one large unit and its 1,000 small ones, then count up by thousands."
+  },
+  "mixes-grams-and-kilograms": {
+   "means": "Your child may not have a picture of the two units yet.",
+   "next": "A nickel is 5 grams and a liter of water a kilogram. Ask, \"Which is this more like?\""
+  },
+  "thinks-a-kilogram-is-100-grams": {
+   "means": "Your child may not know yet that it takes 1,000 grams, or may be thinking of 100, as with centimeters in a meter.",
+   "next": "20 nickels are 100 grams. It takes ten such piles, 200 nickels, to make a kilogram."
+  },
+  "adds-the-parts-wrong": {
+   "means": "Your child may have added wrong, or looked at one part only.",
+   "next": "Write the parts in grams below each other and add."
+  }
+ },
+ "tasks": {
+  "grams-or-kilograms": {
+   "title": "Grams or kilograms?",
+   "about": "This checks whether your child can choose grams or kilograms for a real thing."
+  },
+  "less-or-more-than-a-kilogram": {
+   "title": "Compare with a kilogram",
+   "about": "This checks whether your child can compare amounts with 1 kilogram, also when they come in parts."
+  },
+  "kilograms-into-grams": {
+   "title": "Change the unit",
+   "about": "This checks whether your child can change kilograms into grams and back."
+  },
+  "weigh-it-in-nickels": {
+   "title": "Weigh it in nickels",
+   "materials": "A clothes hanger with a small bag hung from each end, both bags alike, 40 nickels, and {x}. A kitchen scale to check, if you have one. Outside the US, use any coins whose mass you can look up.",
+   "setup": "Hang the hanger where it can swing. The empty bags must hang level. If not, tape a scrap of paper to the lighter side.",
+   "say": "Say, \"A nickel is 5 grams.\" Your child holds {x} in one hand and nickels in the other, and guesses how many will balance it. Put the thing in one bag and add nickels to the other, a few at a time, until it hangs about level. Ask, \"How many grams is that?\" Answer: 5 times the number of nickels. Count by fives. A home-made balance is only roughly right.",
+   "watch": [
+    {
+     "see": "Counts by fives, or counts 20 nickels as 100.",
+     "means": "Your child may link counting and grams.",
+     "next": "Ask, \"How many nickels for a kilogram?\" It is 200."
+    },
+    {
+     "see": "Gives the number of nickels as grams.",
+     "means": "The unit got lost.",
+     "next": "Ask, \"How much is one nickel? And two?\""
+    },
+    {
+     "see": "Sees the hanger tip to one side at once.",
+     "means": "There are too many or too few at a time.",
+     "next": "Add or take away one or two and wait until it is still."
+    },
+    {
+     "see": "Gets a number that differs from the kitchen scale.",
+     "means": "The hook may rub, or the bags may not be alike.",
+     "next": "Ask, \"Which one would you trust for a letter? For a recipe?\""
+    }
+   ],
+   "safety": "Coins are a choking risk for a child under 3 or one who mouths things. Wash coins and hands. Count them out and back in. If a coin is swallowed, or may have been, call a doctor at once, even if your child seems fine. If it could have been a button battery, go to the emergency room at once. If there is trouble breathing, or your child cannot cough or talk, call 911 at once. Keep thin plastic bags away from faces and put them away after. Keep the hanger hook away from eyes."
+  },
+  "pack-exactly": {
+   "title": "Pack exactly",
+   "materials": "Eight or more closed food packages with grams printed on the front, paper, and a kitchen scale if you have one.",
+   "setup": "Put the packages on the table. Show where the grams stand, often behind the ounces or pounds.",
+   "say": "Say, \"Pack food that comes as close as you can to {goal}.\" Your child reads labels, adds and tries again. Ask, \"How many grams are you off? Can you get closer by changing one package?\" Then weigh one full package. Ask, \"Why is the scale a little higher than the label?\" Answer: {goal} is {g}. The label tells the food only, without the box or can.",
+   "watch": [
+    {
+     "see": "Adds in grams and swaps one package to get closer.",
+     "means": "Your child may add and compare at the same time.",
+     "next": "Ask, \"Can you do it with three packages? With five?\""
+    },
+    {
+     "see": "Takes 100 grams for a kilogram.",
+     "means": "This is common.",
+     "next": "Say, \"1 kilogram is 1,000 grams.\" Lift a liter of water, or find a package marked 1 kg."
+    },
+    {
+     "see": "Adds ounces and grams together.",
+     "means": "The label shows two units.",
+     "next": "Have your child put a finger on the letter g."
+    },
+    {
+     "see": "Gets a long sum.",
+     "means": "That is normal.",
+     "next": "Round each to the nearest ten or hundred."
+    }
+   ],
+   "safety": "Use food only, no cleaning products or medicines. You lift glass and heavy cans, since cans can fall on toes. Weigh things, not people or pets."
+  },
+  "break-it-bend-it": {
+   "title": "Break it, bend it",
+   "materials": "A kitchen scale that shows grams, and {x}.",
+   "setup": "Your child weighs {x} and writes the number.",
+   "say": "Say, \"Now we {do}.\" Before you do it, ask, \"Will the number go up, go down or stay? Why?\" Do it and weigh again. Answer: it stays, or is off by a gram because small scales round. Nothing was added or taken away.",
+   "watch": [
+    {
+     "see": "Says it stays, because it is all still there.",
+     "means": "Your child may see that shape and mass are two things.",
+     "next": "Ask, \"What would make the number go down?\""
+    },
+    {
+     "see": "Says small and tight is heavier, or flat is lighter.",
+     "means": "This is very common, since it looks like more or less.",
+     "next": "Ask, \"Where should the extra grams come from?\""
+    },
+    {
+     "see": "Sees the number change by a gram or two.",
+     "means": "The scale may be rounding, or a crumb got lost.",
+     "next": "Weigh it three times and ask, \"Does it always agree with itself?\""
+    },
+    {
+     "see": "Sees 0 for very light things.",
+     "means": "The scale cannot feel so little.",
+     "next": "Use more of it, such as several sheets or several crackers."
+    }
+   ],
+   "safety": "Keep the kitchen scale on a flat, dry table. Weigh things, not people or pets. Small things are a choking risk for a child under 3 or one who mouths things. Use playdough from a shop or cooked, never made with raw flour. Many contain wheat, so check for allergy. Check food allergies."
+  }
+ },
+ "lines": {
+  "unit": "Which unit is missing after the number? Tap one. Then tap the check mark.",
+  "unit.g": "In kilograms it would be far too heavy for that.",
+  "unit.kg": "In grams it would be far too light for that.",
+  "kilo": "Compare with 1 kilogram. What is right? Tap one. Then tap the check mark.",
+  "kilo.less": "All together it is under 1,000 grams.",
+  "kilo.one": "All together it is 1,000 grams, and that is 1 kilogram.",
+  "kilo.more": "All together it is over 1,000 grams."
+ }
+}

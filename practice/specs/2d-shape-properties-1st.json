@@ -1,0 +1,352 @@
+{
+ "topic": "2d-shape-properties-1st",
+ "understand": {
+  "use": "sides and corners tell what a shape can be and what it cannot be, even before all of it is seen",
+  "must": "some things must be so for a shape to have its name; others, such as size, color and turn, may change",
+  "close": "straight sides make a shape only if they can reach round and close; two straight sides never can",
+  "pairs": "in a closed shape with only straight sides, one more corner means one more side"
+ },
+ "can": {
+  "rule-out": {
+   "claim": "explain",
+   "does": "uses the part that shows to say what a hidden shape cannot be"
+  },
+  "predict": {
+   "claim": "explain",
+   "does": "tells what one more or one fewer corner does to the number of sides"
+  },
+  "close": {
+   "claim": "explain",
+   "does": "guesses and tests whether given sides can close into a shape"
+  },
+  "keep-break": {
+   "claim": "transfer",
+   "does": "changes a shape a lot but keeps its name, then breaks the name with one change"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "yarn-in-our-hands",
+   "can": "predict",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "4",
+      "who": "both of your hands and both of child's",
+      "change": "one hand lets go",
+      "after": "3 corners, 3 sides: a triangle",
+      "also": "says triangle, without counting",
+      "alsom": "right: may know it by name",
+      "alson": "ask: how do you know? count to show me"
+     },
+     {
+      "n": "3",
+      "who": "both of your hands and one of child's",
+      "change": "child's other hand joins, from inside the loop, and pulls one side outward",
+      "after": "4 corners, 4 sides",
+      "also": "says square",
+      "alsom": "may be right: it is a square if all four sides are the same length and all corners are square; if not, four corners and four sides is right",
+      "alson": "ask: are all the sides the same? are the corners square? if not: how could we pull it into a square?"
+     },
+     {
+      "n": "3",
+      "who": "one of your hands and both of child's",
+      "change": "one hand lets go",
+      "after": "no shape any more: the yarn lies double, in one line, with no space inside",
+      "also": "says two corners, or two sides",
+      "alsom": "sensible: the yarn does turn at two fingers",
+      "alson": "ask: is there any space inside for a toy to sit?"
+     }
+    ]
+   },
+   "materials": "a loop of yarn about 6 feet round, ends knotted",
+   "setup": "you and child sit on the floor, facing | loop held by one finger of each of {n} hands, fingers inside the loop, all pulling gently outward so the yarn is straight between them | {who}",
+   "ask": "ask: how many corners has our shape? how many sides? | answer: {n} corners, {n} sides; each finger is a corner | then: {change}. guess first: what will we have? | do it, pull snug, count | answer: {after}",
+   "watch": [
+    {
+     "see": "guesses right and says why",
+     "means": "may see that corners and sides come and go together",
+     "next": "ask: what could we do to get the first shape back?"
+    },
+    {
+     "see": "guesses one number right and not the other",
+     "means": "may be thinking of corners only, or sides only",
+     "next": "slide a free finger along each side while counting"
+    },
+    {
+     "see": "guesses that the count stays the same",
+     "means": "may be thinking of the yarn, which is the same yarn",
+     "next": "touch each finger that holds the yarn and count again"
+    },
+    {
+     "see": "{also}",
+     "means": "{alsom}",
+     "next": "{alson}"
+    },
+    {
+     "see": "pulls hard, or plays with the loop",
+     "means": "the yarn is the fun part",
+     "next": "play a minute, then make one shape together and count it"
+    }
+   ],
+   "safety": "yarn: never around a neck, put away after | knot must hold, no hard pulling | keep fingers from being wound in yarn"
+  },
+  {
+   "id": "a-little-bit-shows",
+   "can": "rule-out",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "shape": "square",
+      "bit": "one corner",
+      "out": "the circle, the oval or the triangle",
+      "still": "the square or the long rectangle",
+      "like": "a square corner",
+      "clear": "circle",
+      "sure": "ask: what would you need to see next to be sure?",
+      "oncem": "a guess from the look; it may even be right",
+      "oncen": "ask: could it be any other one too? hold the sheet of drawings beside the hole"
+     },
+     {
+      "shape": "long rectangle",
+      "bit": "the middle of one long side, no corner,",
+      "out": "the circle or the oval",
+      "still": "the triangle, the square or the long rectangle",
+      "like": "straight",
+      "clear": "circle",
+      "sure": "ask: what would you need to see next to be sure?",
+      "oncem": "a guess from the look; it may even be right",
+      "oncen": "ask: could it be any other one too? hold the sheet of drawings beside the hole"
+     },
+     {
+      "shape": "circle",
+      "bit": "a part of the edge",
+      "out": "the triangle, the square or the long rectangle",
+      "still": "the circle or the oval",
+      "like": "curved",
+      "clear": "square",
+      "sure": "ask: what would you need to see next to be sure?",
+      "oncem": "a guess from the look; it may even be right",
+      "oncen": "ask: could it be any other one too? hold the sheet of drawings beside the hole"
+     },
+     {
+      "shape": "triangle",
+      "bit": "one sharp corner",
+      "out": "any of the other four",
+      "still": "only the triangle",
+      "like": "a sharp corner",
+      "clear": "circle",
+      "sure": "ask: how can you be sure already?",
+      "oncem": "if it is the triangle: right, only that one is left; may have used the sharp corner",
+      "oncen": "ask: how do you know? hold the sheet of drawings beside the hole"
+     }
+    ]
+   },
+   "materials": "five paper shapes in one color: circle, square and triangle with equal sides, each 4 inches across; oval and long rectangle, each 5 inches long | the same five drawn on another sheet, smaller if need be | 5 scraps of paper | a sheet of dark paper with a round hole 2 inches across in the middle",
+   "setup": "child looks away while you lay the {shape} on the table and the dark sheet over it, so that only {bit} shows in the hole | other four paper shapes out of sight | the sheet with the five drawings in front of child",
+   "ask": "ask: which ones can it not be? cover those with a scrap | ask: how do you know? | answer now: cannot be {out}; can still be {still} | then slide the hole along the edge, a little at a time; ask again at each stop | last: lift the sheet and see",
+   "watch": [
+    {
+     "see": "covers the ones that do not fit and leaves all that do",
+     "means": "may use the parts to rule out",
+     "next": "{sure}"
+    },
+    {
+     "see": "names one shape at once",
+     "means": "{oncem}",
+     "next": "{oncen}"
+    },
+    {
+     "see": "covers one that could still be right",
+     "means": "may have settled on a favorite",
+     "next": "trace the part that shows with a finger, then the same part of that drawing"
+    },
+    {
+     "see": "covers nothing, or waits",
+     "means": "ruling out may be new",
+     "next": "do one together: this bit is {like}; does the {clear} have a part like that?"
+    }
+   ],
+   "safety": "adult does the cutting, scissors out of reach after | small paper pieces: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "will-it-close",
+   "can": "close",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "set": "three, each 6 inches long",
+      "spare": "nothing else",
+      "ans": "yes, a triangle",
+      "tricky": "closes it and stops",
+      "why": "may think there is no more to find",
+      "then": "ask: can these same three make a triangle that looks different? no: only turned"
+     },
+     {
+      "set": "two, each 6 inches long",
+      "spare": "a third the same length, out of sight",
+      "ans": "no; two straight sides only make one corner, or lie on top of each other",
+      "tricky": "wants another piece",
+      "why": "a good answer: may see that two are too few",
+      "then": "bring out the third and let child close it"
+     },
+     {
+      "set": "one 6 inches long, one 3 inches, one 2 inches",
+      "spare": "one more 6 inches long, out of sight",
+      "ans": "no; the two short ones together are shorter than the long one, so they cannot reach",
+      "tricky": "says three sides must make a triangle",
+      "why": "sensible: three is the right number, but the lengths matter too",
+      "then": "lay the two short ones end to end beside the long one, then swap one short for the long spare"
+     },
+     {
+      "set": "two 6 inches long, one 3 inches",
+      "spare": "nothing else",
+      "ans": "yes, a tall thin triangle",
+      "tricky": "says it is too thin to be a triangle",
+      "why": "may expect all sides the same length",
+      "then": "count sides and corners together: three and three"
+     },
+     {
+      "set": "two 6 inches long, two 3 inches",
+      "spare": "nothing else",
+      "ans": "yes; a long rectangle, one that leans over, or a kite, all with four sides",
+      "tricky": "makes a leaning shape or a kite",
+      "why": "right: it closes, with four sides",
+      "then": "ask: can you make the corners square with the same four?"
+     }
+    ]
+   },
+   "materials": "straw pieces: {set} | {spare}",
+   "setup": "pieces side by side on the table, so child sees how long each is",
+   "ask": "say: every piece is one side, tip to tip, no gap, no crossing, all pieces used | ask: can these close into a shape with space inside? bet first: thumb up or down | then try | ask: what did you find out? | answer: {ans}",
+   "watch": [
+    {
+     "see": "bets, tries, and tells what happened",
+     "means": "may link the sides to the shape they make",
+     "next": "ask: what would you add, take away or swap to make it come out the other way?"
+    },
+    {
+     "see": "{tricky}",
+     "means": "{why}",
+     "next": "{then}"
+    },
+    {
+     "see": "overlaps tips or leaves a gap to make it work",
+     "means": "wants it to close",
+     "next": "run a finger round the edge: does the line go on all the way?"
+    },
+    {
+     "see": "bets the wrong way and changes their mind after trying",
+     "means": "learning from the test",
+     "next": "try another set and bet again"
+    }
+   ],
+   "safety": "straw pieces: choking risk under 3 or if child mouths things | adult does the cutting, scissors out of reach after"
+  },
+  {
+   "id": "keep-it-then-break-it",
+   "can": "keep-break",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "name": "triangle",
+      "keep": "thin, wide, tiny, upside down, leaning",
+      "brk": "a gap, a curved side, a fourth side",
+      "more": "make it thin, or turn it",
+      "rule": "three straight sides, no gap"
+     },
+     {
+      "name": "rectangle",
+      "keep": "long and thin, standing tall, tilted, or with all sides the same: a square is one kind of rectangle",
+      "brk": "pushed over so that the corners are not square any more, a gap, a round corner",
+      "more": "make it thin, or stand it up",
+      "rule": "four straight sides, four square corners, no gap"
+     },
+     {
+      "name": "square",
+      "keep": "bigger, smaller, standing on one corner",
+      "brk": "two sides longer than the other two, pushed over so that the corners are not square any more, a round corner, a gap",
+      "more": "turn it so that it stands on one corner",
+      "rule": "four sides the same length, four square corners, no gap"
+     },
+     {
+      "name": "circle",
+      "keep": "only size, color or what is drawn inside it can change",
+      "brk": "stretched into an oval, a corner, a flat side, a gap",
+      "more": "only what is drawn inside it: the circle itself must be the same all round",
+      "rule": "one curved line, the same all round, no gap"
+     }
+    ]
+   },
+   "materials": "paper | crayon",
+   "setup": "adult draws a {name} as big as a hand",
+   "ask": "say: draw one that looks very different from mine but is still a {name} | ask: how do you know that it still is? | then: now draw it with one thing changed so that it is not a {name} any more | ask: what did you change? | still a {name}: {keep} | not any more: {brk}",
+   "watch": [
+    {
+     "see": "does both and names what must be so",
+     "means": "may know which parts carry the name",
+     "next": "ask child to set the same puzzle for you"
+    },
+    {
+     "see": "changes only color or size, says it is different",
+     "means": "true, and still a {name}",
+     "next": "ask: what else can change? {more}"
+    },
+    {
+     "see": "breaks it when asked to keep it",
+     "means": "may not have the rule yet, or the drawing slipped",
+     "next": "ask: is it meant to be so? check the rule together: {rule}"
+    },
+    {
+     "see": "lines wobble or do not quite meet",
+     "means": "drawing is hard",
+     "next": "ask what child meant and count that"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  }
+ ],
+ "left_out": {
+  "counting sides and corners one by one": "shape-attributes-2d",
+  "sorting by edges, and the tapping games by clue": "2d-shapes-attributes, describing-2d-shapes",
+  "telling a hidden shape's parts to someone": "shape-attributes-2d, describing-2d-shapes",
+  "names of five- and six-sided shapes": "not needed to use the parts; the lesson gives them"
+ },
+ "wanted_games": [
+  {
+   "name": "peekShape",
+   "shown": "a card slides off to uncover one part of a shape (square corner, sharp corner, straight piece, curved piece); below it three shapes to tap: which could it NOT be?",
+   "right": "square corner showing: triangle with equal sides or circle; curve showing: square; straight piece showing: circle",
+   "wrong": {
+    "a shape that could still fit and looks like the usual one": "settles on one shape too early or heard could",
+    "a shape that could still fit but is unusual (long rectangle for a square corner)": "expects only the usual look"
+   },
+   "note": "ask for could and could not in equal shares, or one habit wins"
+  }
+ ]
+}

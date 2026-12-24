@@ -1,0 +1,451 @@
+{
+ "topic": "expressing-feelings",
+ "understand": {
+  "what": "expressing = letting a feeling show in a way that hurts nobody: words, drawing, writing, moving, music, crying",
+  "cry": "crying is a fine way",
+  "keep": "you may keep a feeling to yourself, or wait for a better moment; carrying something heavy all alone is another matter: tell someone",
+  "calm": "breathing and counting are for settling down; they do not tell anybody anything",
+  "limit": "all feelings are allowed, not all acts",
+  "after": "saying it well does not mean that you get what you want"
+ },
+ "can": {
+  "sentence": {
+   "claim": "recognize",
+   "does": "finds the sentence that tells a feeling and its reason"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "turns an attack into a sentence the other can hear"
+  },
+  "after": {
+   "claim": "transfer",
+   "does": "goes on when the first try is not heard"
+  },
+  "ways": {
+   "claim": "produce",
+   "does": "tries out ways of letting a feeling out"
+  },
+  "when": {
+   "claim": "explain",
+   "does": "chooses when, where and whom to tell, with a reason"
+  }
+ },
+ "errors": {
+  "names-the-person": {
+   "looks": "picks a sentence about what the other person is",
+   "suggests": "may be thinking of the other person, not yet of the feeling",
+   "next": "ask: which word in it is a feeling?"
+  },
+  "opinion-dressed-as-feeling": {
+   "looks": "picks I feel that ...",
+   "suggests": "may take any sentence with I feel for a feeling",
+   "next": "after I feel, put in cross or sad; does it still work?"
+  },
+  "leaves-out-the-reason": {
+   "looks": "picks a sentence with a feeling and no reason",
+   "suggests": "may have stopped at the feeling word",
+   "next": "ask: does the other person know now what it was about?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "feeling-and-reason",
+   "can": "sentence",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "about": "story",
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "tell",
+    "items": [
+     {
+      "id": "turn",
+      "show": "Kim took Ben's turn on the swing.",
+      "a": "I am cross because you took my turn.",
+      "no": {
+       "You are mean because you took my turn.": "names-the-person",
+       "I feel that you are always unfair to me.": "opinion-dressed-as-feeling"
+      }
+     },
+     {
+      "id": "late",
+      "show": "Dad came an hour late to the show.",
+      "a": "I was sad that you missed my song.",
+      "no": {
+       "I feel that you do not care about my songs.": "opinion-dressed-as-feeling",
+       "You always come late to everything I do.": "names-the-person"
+      }
+     },
+     {
+      "id": "paint",
+      "show": "Leo's brother spilled paint on his map.",
+      "a": "I am upset, because that map took me hours.",
+      "no": {
+       "I feel like you did it on purpose, as always.": "opinion-dressed-as-feeling",
+       "I am upset, and that is all I will say.": "leaves-out-the-reason"
+      }
+     },
+     {
+      "id": "help",
+      "show": "A neighbor carried Ana's heavy box.",
+      "a": "I am glad you came, it was heavy.",
+      "no": {
+       "You are the best neighbor in the whole street.": "names-the-person",
+       "I am so very glad today, thank you.": "leaves-out-the-reason"
+      }
+     },
+     {
+      "id": "dark",
+      "show": "The hall light is off and Mia must go upstairs.",
+      "a": "I am scared, because I cannot see the stairs.",
+      "no": {
+       "I am scared, and I do not want to talk.": "leaves-out-the-reason",
+       "I feel that somebody should have fixed this light by now.": "opinion-dressed-as-feeling"
+      }
+     },
+     {
+      "id": "team",
+      "show": "Sam was not picked for the team.",
+      "a": "I am disappointed, I wanted to play.",
+      "no": {
+       "You only ever pick your own friends.": "names-the-person",
+       "I feel that this was a silly way to choose.": "opinion-dressed-as-feeling"
+      }
+     },
+     {
+      "id": "joke",
+      "show": "Eva's cousin joked about her haircut.",
+      "a": "That joke hurt, because I like my hair.",
+      "no": {
+       "You are not funny, and you never were.": "names-the-person",
+       "I am hurt, and now I am going to my room.": "leaves-out-the-reason"
+      }
+     },
+     {
+      "id": "trip",
+      "show": "Tomorrow is the trip to the lake.",
+      "a": "I am excited, I have never seen a lake.",
+      "no": {
+       "I am excited, excited, excited, and I cannot sit still!": "leaves-out-the-reason",
+       "I feel that the lake is better than the sea.": "opinion-dressed-as-feeling"
+      }
+     },
+     {
+      "id": "noise",
+      "show": "The room is very loud and Raj wants to read.",
+      "a": "I am getting annoyed, I cannot read in this noise.",
+      "no": {
+       "You are the loudest people I have ever met.": "names-the-person",
+       "I am getting annoyed, and you had better know it, all of you.": "leaves-out-the-reason"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-the-sentence",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "Ivo finds his sister reading his notebook",
+      "who": "Ivo",
+      "shout": "You are the worst sister ever!",
+      "one": "I am really angry. That is private. Please give it back and ask next time."
+     },
+     {
+      "story": "Nora has set the table alone for the third time",
+      "who": "Nora",
+      "shout": "Nobody in this house does anything!",
+      "one": "I am fed up, because I did it three times. Can somebody else do it tomorrow?"
+     },
+     {
+      "story": "Finn waited for a friend who did not come",
+      "who": "Finn",
+      "shout": "You are not my friend!",
+      "one": "I was sad, I waited for an hour. Please tell me when you cannot come."
+     },
+     {
+      "story": "The baby pulled down the tower Zoe was building",
+      "who": "Zoe",
+      "shout": "I hate this baby!",
+      "one": "I am so cross, I was nearly done! Can I build where the baby cannot reach?"
+     }
+    ]
+   },
+   "materials": "paper and pencil if child likes to write",
+   "setup": "say: {story} | {who} shouts: {shout}",
+   "ask": "ask: what does the other one hear? | then: help {who} say it so that the other knows the feeling, the reason and what {who} would like | one way: {one} | strong voice and strong words are fine; it need not sound like a book",
+   "watch": [
+    {
+     "see": "says feeling, reason and wish in own words",
+     "means": "can turn a shout into news",
+     "next": "ask: how could the other one answer?"
+    },
+    {
+     "see": "says only the wish, such as: give it back",
+     "means": "clear, and often enough",
+     "next": "ask: would it help to say why?"
+    },
+    {
+     "see": "says: I feel that you are stupid",
+     "means": "a judgment with I feel in front",
+     "next": "ask: what is the feeling word in there?"
+    },
+    {
+     "see": "says {who} should hit back or break something",
+     "means": "the feeling is that big",
+     "next": "say: the feeling is allowed, hurting is not; what else can be just as strong?"
+    },
+    {
+     "see": "says {who} should say nothing",
+     "means": "sometimes wise for a while",
+     "next": "ask: and whom could {who} tell later?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "said-it-and-then",
+   "can": "after",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Ana",
+      "said": "I am sad that I cannot come along.",
+      "back": "Do not make such a fuss."
+     },
+     {
+      "who": "Omar",
+      "said": "I am annoyed, that was my seat.",
+      "back": "So what?"
+     },
+     {
+      "who": "Mia",
+      "said": "I am nervous about tomorrow.",
+      "back": "Not now, I am on the phone."
+     },
+     {
+      "who": "Ben",
+      "said": "It hurt when you laughed at me.",
+      "back": "It was only a joke!"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: {who} said it calmly: {said} | the other one answers: {back}",
+   "ask": "ask: what can {who} do now? | find at least two ways | could be: say it once more, wait and try later, walk away, ask someone to help | say: {who} did it well; how the other one answers is not in our hands",
+   "watch": [
+    {
+     "see": "finds another try or another person",
+     "means": "does not give up on telling",
+     "next": "act one of them out"
+    },
+    {
+     "see": "makes {who} shout",
+     "means": "not being heard is hard",
+     "next": "ask: what would happen then? and after that?"
+    },
+    {
+     "see": "says it was no use",
+     "means": "may expect that the right words always work",
+     "next": "say: it can still be good to have said it; who else would listen?"
+    },
+    {
+     "see": "says nobody listens to them either, or that somebody hurts them",
+     "means": "may need help now, not a better sentence",
+     "next": "listen, do not press for details | say: it is not your fault; I will help | talk to the teacher or principal; threats or violence: call the police"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "if the story is like something that goes on at home or school, stop the game and listen"
+  },
+  {
+   "id": "let-it-out-shop",
+   "can": "ways",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "scribble it in lines and colors",
+      "two": "write it in one sentence and fold the paper"
+     },
+     {
+      "one": "tap or drum it on the table",
+      "two": "say it aloud to a pillow or a pet"
+     },
+     {
+      "one": "write a letter that you will not send",
+      "two": "find a song that sounds like it"
+     },
+     {
+      "one": "show it with your whole body, on a clear floor",
+      "two": "make up a color and a weather for it"
+     }
+    ]
+   },
+   "materials": "paper, pencil, something to make sounds with",
+   "setup": "a calm moment | you join in | feeling to try: one that you or child choose, small and not from today",
+   "ask": "try two ways of showing it, one after the other: {one}, and {two} | nobody guesses or explains unless you want to | ask: would you use one of these? both, neither or your own way are fine",
+   "watch": [
+    {
+     "see": "takes to one way",
+     "means": "has something to use",
+     "next": "keep the things where they are easy to reach"
+    },
+    {
+     "see": "does not want to show anything",
+     "means": "allowed",
+     "next": "you do yours; leave it there"
+    },
+    {
+     "see": "draws or writes something dark",
+     "means": "drawing holds such things too",
+     "next": "say: thank you for showing me; do you want to tell me about it?"
+    },
+    {
+     "see": "gets wound up",
+     "means": "loud ways can stir up a feeling as well as let it out",
+     "next": "end with something slow"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no score, no prize | a private page stays private, unless somebody is in danger"
+  },
+  {
+   "id": "now-later-who",
+   "can": "when",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "Leo is angry with his teacher, in the middle of a lesson",
+      "who": "Leo",
+      "idea": "take a breath now, talk to the teacher after class",
+      "other": "other answers with a good reason are fine"
+     },
+     {
+      "story": "Kim is hurt by what a friend wrote to the whole group",
+      "who": "Kim",
+      "idea": "tell the friend alone, not in the group, or show it to a grown-up first",
+      "other": "other answers with a good reason are fine"
+     },
+     {
+      "story": "Raj feels sick with fear because bigger children wait for him on the way home",
+      "who": "Raj",
+      "idea": "tell a grown-up today; this one does not wait",
+      "other": "here waiting is not a good answer: it is about safety, so today, to a grown-up who can act; if that one does not help, another"
+     },
+     {
+      "story": "Eva is a bit cross with Grandma, who is leaving for the train",
+      "who": "Eva",
+      "idea": "say good trip now, talk on the phone tomorrow",
+      "other": "other answers with a good reason are fine"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: {story}",
+   "ask": "ask: should {who} say it now or later? to whom? why? | think about: is anyone in danger? who is listening? is it private? | our idea: {idea} | {other}",
+   "watch": [
+    {
+     "see": "gives a reason from the story",
+     "means": "weighs the moment and the person",
+     "next": "ask: what could go wrong with that plan?"
+    },
+    {
+     "see": "says always at once",
+     "means": "honest and quick",
+     "next": "ask: who would hear it there?"
+    },
+    {
+     "see": "says keep it in for good",
+     "means": "may have learned that feelings bother others",
+     "next": "say: later is fine; never and all alone is too heavy"
+    },
+    {
+     "see": "chooses a different person than ours",
+     "means": "may know better who listens",
+     "next": "ask what makes that person good for it"
+    },
+    {
+     "see": "says it is like that for them",
+     "means": "may be bullied or afraid",
+     "next": "listen, do not press for details | say: it is not your fault; I will help | talk to the teacher or principal; threats or violence: call the police"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how to calm down": "calming-down-strategies and mindfulness-and-relaxation have it",
+  "scoring how well child tells own feelings": "never marked",
+  "punching a pillow to get anger out": "studies, mostly with older people, found that letting anger out like this does not lower it"
+ },
+ "sources": [
+  "https://news.osu.edu/breathe-dont-vent-turning-down-the-heat-is-key-to-managing-anger/",
+  "https://www.healthychildren.org/English/family-life/power-of-play/Pages/what-parents-can-do-to-support-friendships.aspx"
+ ],
+ "lines": {
+  "tell.turn": "which one tells a feeling and the reason for it?",
+  "tell.turn.why": "cross is the feeling, the lost turn is the reason",
+  "tell.late": "which one tells a feeling and the reason for it?",
+  "tell.late.why": "sad is the feeling, the missed song is the reason",
+  "tell.paint": "which one tells a feeling and the reason for it?",
+  "tell.paint.why": "upset is the feeling, the hours of work are the reason",
+  "tell.help": "which one tells a feeling and the reason for it?",
+  "tell.help.why": "glad is the feeling, the heavy box is the reason",
+  "tell.dark": "which one tells a feeling and the reason for it?",
+  "tell.dark.why": "scared is the feeling, not seeing the stairs is the reason",
+  "tell.team": "which one tells a feeling and the reason for it?",
+  "tell.team.why": "disappointed is the feeling, wanting to play is the reason",
+  "tell.joke": "which one tells a feeling and the reason for it?",
+  "tell.joke.why": "hurt is the feeling, liking the hair is the reason",
+  "tell.trip": "which one tells a feeling and the reason for it?",
+  "tell.trip.why": "excited is the feeling, the first lake ever is the reason",
+  "tell.noise": "which one tells a feeling and the reason for it?",
+  "tell.noise.why": "annoyed is the feeling, not being able to read is the reason"
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "title": "Parts of a computer",
+ "intro": "Learning what each part of a computer is called and what its one main job is, such as typing, pointing, showing, sound or power.",
+ "errors": {
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Do two together, and say the reason aloud each time."
+  },
+  "misses-the-second-way": {
+   "means": "The learner may be thinking of only one of this part's two jobs.",
+   "next": "Ask: \"Does anything also go the other way?\""
+  },
+  "screen-does-both": {
+   "means": "The learner may be thinking of a phone.",
+   "next": "Ask: \"Does this one feel your finger, or hear you?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Two parts that sit close, or do similar jobs, may be mixed up.",
+   "next": "Ask: \"Is the sound going to the other person, or coming to you?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "This part may be new.",
+   "next": "Name the parts on your own machine one by one, with the job of each."
+  }
+ },
+ "lines": {
+  "inout": "Does it send something into the computer, bring something out, or both? Tap one. Then tap the check mark.",
+  "inout.in": "It sends something into the computer: letters, movement, sound or a picture.",
+  "inout.out": "It brings something out of the computer: a picture, sound or paper.",
+  "inout.both": "It works both ways. It takes something in and gives something out.",
+  "check": "Which part would you check first? Tap one. Then tap the check mark.",
+  "check.why": "Ask which job is not being done. First check the part with that job."
+ },
+ "words": {
+  "You choose Print and no paper comes out": "You send a page to paper. Nothing comes out."
+ },
+ "tasks": {
+  "in-out-or-both": {
+   "title": "In, out or both",
+   "about": "This checks whether the learner can tell which parts send things into the computer, bring them out, or do both."
+  },
+  "which-part-to-check": {
+   "title": "Which part to check",
+   "about": "This checks whether the learner can go from something missing to the part to look at."
+  },
+  "find-them-on-yours": {
+   "title": "Find the parts",
+   "materials": "You need {dev}, and paper and a pencil or sticky notes.",
+   "setup": "Open the lid of a laptop, but take nothing apart. Look only at the outside. Find these: {look}. Not every machine has them all.",
+   "say": "For each part, ask: \"What is it called? What does it do? Does something go in, come out, or both?\" Then ask: \"Which piece is the computer itself?\" Then say: \"One thing to know: {tricky}.\" Let the learner draw the machine and label it.",
+   "watch": [
+    {
+     "see": "Points to a part and says its job.",
+     "means": "May know the part and what it is for.",
+     "next": "Ask: \"What would you notice if it stopped working?\""
+    },
+    {
+     "see": "Says the screen is the computer.",
+     "means": "A common idea, since everything happens there. On a phone or a laptop it is nearly true.",
+     "next": "On a desktop computer, follow the cable from the screen together and ask: \"Where does it go?\" On a laptop, tablet or phone, say: \"Here all the parts are in one body, so you are nearly right.\""
+    },
+    {
+     "see": "Knows the job but not the name.",
+     "means": "The job matters more.",
+     "next": "Say the name once, and use it again later."
+    },
+    {
+     "see": "Says the name but not the job.",
+     "means": "May have learned the word alone.",
+     "next": "Ask: \"When did you last use it?\""
+    },
+    {
+     "see": "Calls the case the hard drive or the modem.",
+     "means": "Many people say this.",
+     "next": "Say: \"The hard drive is one part inside it.\""
+    }
+   ],
+   "safety": "Keep cords away from feet, and keep drinks away from the machine. Do not take apart the case, a laptop, a phone or a plug. Keep fingers and metal out of the holes.",
+   "values": {
+    "the screen is not the computer; the case is. In some models all of it sits behind the screen": "the screen is not the computer, the case is. In some models all of it sits behind the screen"
+   }
+  },
+  "what-could-stand-in": {
+   "title": "What could stand in",
+   "materials": "Nothing is needed. You can also use your own machine to try things.",
+   "setup": "Say: \"Imagine that this stops working today: {gone}.\"",
+   "say": "Ask: \"What can you no longer do? What still works? What could do the same job?\" Some answers: {answer}. Ask: \"How could you check that yourself?\" Say: \"Some people work this way every day, and well.\"",
+   "watch": [
+    {
+     "see": "Names another part with the same job.",
+     "means": "May see that the job counts, not the part.",
+     "next": "Ask: \"Which way would be quicker? Which would be easier for you?\""
+    },
+    {
+     "see": "Says to buy a new one.",
+     "means": "A fair answer.",
+     "next": "Ask: \"And until it comes?\""
+    },
+    {
+     "see": "Says the whole computer is broken.",
+     "means": "May see the computer as one single thing.",
+     "next": "Ask: \"Is there still sound? Is a light still on?\""
+    },
+    {
+     "see": "Names a way you did not think of.",
+     "means": "There are more ways than the ones listed here.",
+     "next": "Try it, if it is easy to try."
+    }
+   ],
+   "safety": "Only try things that need no tools and no opening."
+  }
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "title": "Pure substances and mixtures",
+ "intro": "Your child is learning that a pure substance is one single stuff all through, while a mixture holds two or more stuffs that are each still there.",
+ "errors": {
+  "made-means-mixed": {
+   "means": "Many things from a shop are mixtures, so a powder or a factory thing may seem mixed.",
+   "next": "Ask, \"Is it one stuff all through?\""
+  },
+  "other-guess": {
+   "means": "This may be a guess, or a word may be new.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "looks-like-one": {
+   "means": "Nothing shows that there is more in it.",
+   "next": "Ask, \"What is left when the water dries up?\""
+  },
+  "pure-means-natural": {
+   "means": "Food packages use \"pure\" for something like natural or good.",
+   "next": "Ask, \"How many different stuffs are in it?\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Ask, \"What made you choose that one?\""
+  },
+  "gone-when-dissolved": {
+   "means": "It cannot be seen any more, so it may seem gone.",
+   "next": "Let a spoonful of the water dry on a dark plate."
+  },
+  "tastes-to-find-out": {
+   "means": "Food is tasted all the time, so tasting may seem a fair way to check.",
+   "next": "Say, \"In science nobody tastes. An unknown stuff can poison.\""
+  },
+  "wrong-way-apart": {
+   "means": "The ways of parting things are new.",
+   "next": "Ask, \"In what do the two differ: size, floating, dissolving?\""
+  },
+  "mixing-makes-new": {
+   "means": "Both things can happen when stuffs meet.",
+   "next": "Ask, \"Can you get the first things back? Did something new come, such as bubbles?\""
+  }
+ },
+ "tasks": {
+  "one-stuff-or-more": {
+   "title": "One stuff or more?",
+   "about": "This checks whether your child can tell pure substances from mixtures, also hidden ones."
+  },
+  "mix-and-unmix": {
+   "title": "Mix and unmix",
+   "about": "This checks whether your child can explain dissolving, taking apart and safe tests."
+  },
+  "take-it-apart": {
+   "title": "Take it apart",
+   "materials": "{mix}, a cup, a spoon, a sieve, a coffee filter, water, plates and whatever your child asks for.",
+   "setup": "Mix them well in a cup.",
+   "say": "\"I want both back, each one alone. How? In what do the two differ?\" Your child makes a plan and does it. One way: {way}. Answer: {ans}. Ask, \"Did either of them change when it was in the mixture? Is there a mixture that you could not take apart like this?\"",
+   "watch": [
+    {
+     "see": "Starts from a difference between the two.",
+     "means": "This is the way a chemist plans.",
+     "next": "Mix three things and ask for all of them back."
+    },
+    {
+     "see": "Starts to pick the grains out one by one.",
+     "means": "It does work.",
+     "next": "Ask, \"And if it were a whole bucket?\""
+    },
+    {
+     "see": "Pours the salty water away.",
+     "means": "The salt seems to be gone.",
+     "next": "Ask, \"Where did the salt go? How could we show it?\""
+    },
+    {
+     "see": "Gets some of it, not all.",
+     "means": "That happens in every lab.",
+     "next": "Ask, \"How clean is it? What would you do next?\""
+    }
+   ],
+   "safety": "Stay beside your child at the water. Empty every tub, bowl and cup at once after. Never leave the water standing alone: a small child can drown even in a little water. Wipe the wet floor. Use no stove or other heat: the water dries up by itself. Nobody tastes, also not the salt that comes out: it has been in sand and filters. Beans and rice are a choking risk for a child under 3 or one who mouths things. No bean goes in a nose or ear, because it swells. If one does, do not poke at it. Get medical help at once. Do not use sand from near old painted walls, busy roads or places cats use. Wash hands. Keep salt from small children and pets. Blow away from faces."
+  },
+  "what-the-drop-leaves": {
+   "title": "What the drop leaves",
+   "materials": "A dark plate or a dark plastic lid, {a}, distilled water from a bottle and two clean spoons. If the other cup holds salt or sugar, tap water will do instead of distilled water.",
+   "setup": "Make the water ready so that your child does not see which cup is which. Mark the empty cups A and B underneath, then fill them.",
+   "say": "\"They look alike, and nobody tastes. What will be left of each?\" Put one teaspoon of each on the plate, far apart, draw which is which, and leave it by a warm window until it is dry, which takes one to three days. When it is dry, look with a flashlight from the side. Usual result with {a}: {r}. With distilled water you see nothing. Ask, \"Which one was the mixture? Where was it before?\"",
+   "watch": [
+    {
+     "see": "Says it was in there all the time.",
+     "means": "Your child has the idea of dissolved.",
+     "next": "Ask, \"Would the cup with it have been heavier?\""
+    },
+    {
+     "see": "Wants to taste to be sure.",
+     "means": "It would be quick.",
+     "next": "Say, \"Here we know what is in it, and still nobody tastes. The next jar could be anything.\""
+    },
+    {
+     "see": "Sees a ring from the plain water too.",
+     "means": "Tap water has minerals in it.",
+     "next": "Ask, \"What does that tell you about tap water?\""
+    },
+    {
+     "see": "Says the water turned into salt.",
+     "means": "The salt came as the water went.",
+     "next": "Ask, \"Why did the other spoonful leave none?\""
+    }
+   ],
+   "safety": "Nobody tastes or drinks from the cups, and you pour them away after. Keep salt water from small children and pets. Keep the plate away from the edge. Wash the plate well before food goes on it."
+  },
+  "label-detective": {
+   "title": "Label detective",
+   "materials": "{food}, paper and pencil.",
+   "setup": "Read the front first and ask, \"Which words are there to make you like it?\"",
+   "say": "Ask, \"Would a scientist call this one pure stuff?\" Look at the back together: list of ingredients, sugars, fat, protein, water. Ask, \"How many different stuffs can you count?\" Nearly all food is a mixture. White sugar is one of the few single stuffs in the kitchen. Ask, \"What does the shop mean by pure? What does a scientist mean?\" Your child writes a label that both could sign.",
+   "watch": [
+    {
+     "see": "Says the shop is not lying, it only means something else.",
+     "means": "Your child sees that a word has two uses.",
+     "next": "Ask for another word like that, such as weight or work."
+    },
+    {
+     "see": "Says pure means healthy.",
+     "means": "That is how it is used in ads.",
+     "next": "Ask, \"Is pure copper healthy to eat?\""
+    },
+    {
+     "see": "Says there is one ingredient, so it is pure.",
+     "means": "This is a sharp reading: one plant or animal, and still many stuffs.",
+     "next": "Ask, \"What is left when milk or juice dries up?\""
+    },
+    {
+     "see": "Cannot read the small print.",
+     "means": "It is tiny.",
+     "next": "You read and your child counts."
+    }
+   ],
+   "safety": "Use food packages only, no cleaners or medicines. Never mix cleaning products, not even two of them for a test: bleach with an acid such as vinegar, with ammonia or with another cleaner makes poison gas. Fumes, stinging eyes or a cough: everyone out to fresh air at once, then Poison Help 1-800-222-1222, or 911 if breathing is hard."
+  }
+ },
+ "lines": {
+  "pure": "In science, is it one pure stuff or a mixture? Tap one. Then tap the check mark.",
+  "pure.p": "It is one single stuff all through.",
+  "pure.m": "There are two or more stuffs in it, even if you cannot see them.",
+  "pure.r1": "All else has been taken out of it. Only water is left.",
+  "pure.r2": "Every grain is the same stuff.",
+  "pure.r3": "It is one white powder, one stuff. Baking powder is a mixture.",
+  "pure.r10": "Ice is water that is frozen, and nothing else is in it.",
+  "pure.r12": "It is mostly nitrogen and oxygen, with a few other gases.",
+  "pure.r13": "There are salts in it.",
+  "pure.r14": "Nothing was added, but juice holds water, sugar, acids and more.",
+  "pure.r15": "It holds water, fat, sugar, protein and more.",
+  "pure.r16": "It holds several sugars, some water and more.",
+  "pure.r17": "A little of the minerals from the ground is in it. That is fine to drink.",
+  "pure.r18": "Two metals mixed while melted make what is called an alloy.",
+  "pure.r20": "It is mostly water with an acid in it.",
+  "pure.r21": "It holds water, sugars and more.",
+  "mix.salt": "Where is the salt? Tap one. Then tap the check mark.",
+  "mix.salt.why": "Let the water dry up, and the salt is there again.",
+  "mix.weigh": "What does it weigh now? Tap one. Then tap the check mark.",
+  "mix.weigh.why": "Nothing has left the cup.",
+  "mix.label": "What does the word tell you here? Tap one. Then tap the check mark.",
+  "mix.label.why": "The shop and the science book use the word in two ways.",
+  "mix.jar": "How can you find out safely? Tap one. Then tap the check mark.",
+  "mix.jar.why": "A clear liquid can be a poison. A grown-up gets rid of a jar that nobody knows.",
+  "mix.cleaners": "What is right? Tap one. Then tap the check mark.",
+  "mix.cleaners.why": "Some cleaners make a poison gas together.",
+  "mix.sand": "How do you get the sand out? Tap one. Then tap the check mark.",
+  "mix.sand.why": "Water runs through the paper, and the grains are too big.",
+  "mix.sea": "What works? Tap one. Then tap the check mark.",
+  "mix.sea.why": "Dissolved salt slips through paper with the water. When the water leaves, the salt stays.",
+  "mix.fizz": "What has happened? Tap one. Then tap the check mark.",
+  "mix.fizz.why": "The bubbles are a gas that was in neither cup before. That is more than mixing.",
+  "mix.trail": "What has happened to the nuts? Tap one. Then tap the check mark.",
+  "mix.trail.why": "In a mixture each part stays what it is, and you can pick it out.",
+  "mix.strong": "How can both be lemonade? Tap one. Then tap the check mark.",
+  "mix.strong.why": "That is why mixtures taste strong or weak. A pure stuff is always the same.",
+  "mix.ice": "Is there more than one stuff now? Tap one. Then tap the check mark.",
+  "mix.ice.why": "It melts, and it is water again.",
+  "mix.rice": "What is the quickest way to part them? Tap one. Then tap the check mark.",
+  "mix.rice.why": "They differ in size, so use the size."
+ }
+}

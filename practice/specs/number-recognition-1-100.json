@@ -1,0 +1,497 @@
+{
+ "topic": "number-recognition-1-100",
+ "understand": {
+  "two": "from 21 to 99 the digit on the left gives the tens word, the digit on the right gives the rest",
+  "round": "in 20, 30 ... 90 the 0 is not spoken: only the tens word is said",
+  "place": "47, 74 and 407 are three different numbers",
+  "use": "being able to read a number is one thing; knowing how much it is takes longer"
+ },
+ "can": {
+  "read": {
+   "claim": "recognize",
+   "does": "reads a two-digit number aloud so that somebody else can write it"
+  },
+  "page": {
+   "claim": "transfer",
+   "does": "finds a page by its number, and knows which way to turn"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "mends a number that was written the way it sounds"
+  },
+  "chart": {
+   "claim": "explain",
+   "does": "uses the pattern of a number chart to place numbers"
+  },
+  "world": {
+   "claim": "transfer",
+   "does": "finds and reads two-digit numbers on real things"
+  },
+  "hear": {
+   "claim": "recognize",
+   "does": "hears a number and finds it among others"
+  },
+  "row": {
+   "claim": "recognize",
+   "does": "finds the number missing from a row that counts back"
+  }
+ },
+ "errors": {
+  "number-not-known": {
+   "looks": "picks a number more than two away from the one named",
+   "suggests": "may be listening to one part of the name only, mixing up the order of the digits, or guessing",
+   "next": "say the tens word first and find the numbers that begin with it; then listen for the rest"
+  },
+  "next-door-number": {
+   "looks": "picks a number one or two away from the one named",
+   "suggests": "may hear only a part of the name, or be guessing",
+   "next": "write the two numbers one below the other; read both aloud: which part sounds different?"
+  },
+  "far-off": {
+   "looks": "picks a number from before the start of the row",
+   "suggests": "may be going the wrong way: counting up where the row goes down",
+   "next": "read the row aloud: are the numbers getting bigger or smaller?"
+  },
+  "skips-the-gap": {
+   "looks": "picks the number past the end of the row",
+   "suggests": "may be reading on from the end, not looking at the gap",
+   "next": "read the row aloud, clap once at the gap"
+  },
+  "repeats-a-neighbor": {
+   "looks": "picks a number that is already beside the gap",
+   "suggests": "may take a number that looks right there",
+   "next": "read the number before the gap; this row counts back, so what is one less?"
+  },
+  "swaps-the-digits": {
+   "looks": "picks 74 for 47",
+   "suggests": "may not yet read the left digit as the tens",
+   "next": "write the number, and say the tens while you touch the left digit"
+  },
+  "hears-only-the-tens": {
+   "looks": "picks a number with the right tens and the wrong ones",
+   "suggests": "may hold on to the first part of the word only",
+   "next": "say the number again slowly, and ask for the last part"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-it-i-write",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "set": "47, 62, 85 and 30",
+      "n": "47",
+      "name": "forty-seven",
+      "apart": "four, seven",
+      "part": "forty",
+      "other": "seventy-four"
+     },
+     {
+      "set": "26, 53, 91 and 70",
+      "n": "53",
+      "name": "fifty-three",
+      "apart": "five, three",
+      "part": "fifty",
+      "other": "thirty-five"
+     },
+     {
+      "set": "38, 64, 79 and 100",
+      "n": "64",
+      "name": "sixty-four",
+      "apart": "six, four",
+      "part": "sixty",
+      "other": "forty-six"
+     },
+     {
+      "set": "29, 45, 82 and 60",
+      "n": "82",
+      "name": "eighty-two",
+      "apart": "eight, two",
+      "part": "eighty",
+      "other": "twenty-eight"
+     }
+    ]
+   },
+   "materials": "four folded papers, one big dark number on each, a line under it to show which way up: {set} | blank paper and a crayon for you",
+   "setup": "mix the papers | sit so that you cannot see what child sees",
+   "ask": "child opens one paper and reads it to you, without showing it | adult writes only what is said: two separate words, such as {apart}, become two separate numbers, far apart | then lay the two papers side by side: what is the same, what is not? | do all four | the notes below use one of them: {n} is read {name}",
+   "watch": [
+    {
+     "see": "reads each one as a single name, and the two papers match",
+     "means": "may read the tens word and the rest together",
+     "next": "swap: you read one aloud, child writes it"
+    },
+    {
+     "see": "reads {n} as {apart}",
+     "means": "knows both signs, may not know yet that together they have one name | common",
+     "next": "say: standing here, this one is called {part}; together it is {name}"
+    },
+    {
+     "see": "reads {n} as {other}",
+     "means": "may start with the digit on the right",
+     "next": "put a finger on the left digit: this one is said first"
+    },
+    {
+     "see": "says {part} and stops",
+     "means": "knows the tens word",
+     "next": "say: {part} and how many more?"
+    },
+    {
+     "see": "shows the paper and does not read it",
+     "means": "may not know this one, or not feel sure",
+     "next": "swap: you read a number aloud, child finds it among the papers"
+    }
+   ],
+   "safety": "paper cards: not for a child who mouths things | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "find-the-page",
+   "can": "page",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "34",
+      "name": "thirty-four",
+      "past": "41",
+      "before": "27",
+      "tens": "thirties"
+     },
+     {
+      "n": "57",
+      "name": "fifty-seven",
+      "past": "63",
+      "before": "48",
+      "tens": "fifties"
+     },
+     {
+      "n": "72",
+      "name": "seventy-two",
+      "past": "81",
+      "before": "65",
+      "tens": "seventies"
+     },
+     {
+      "n": "86",
+      "name": "eighty-six",
+      "past": "93",
+      "before": "78",
+      "tens": "eighties"
+     },
+     {
+      "n": "45",
+      "name": "forty-five",
+      "past": "52",
+      "before": "39",
+      "tens": "forties"
+     }
+    ]
+   },
+   "materials": "a book with more than 100 numbered pages | a slip of paper",
+   "setup": "look together where the page numbers are | then shut the book",
+   "ask": "say: please open it at page {name} | child opens it anywhere, reads the page number there, decides which way to turn | on the way ask: which page are we on? which way now? | for the adult to know: the page says {n}; from page {past} go back, from page {before} go on",
+   "watch": [
+    {
+     "see": "turns a thick piece at once, then slows down near the page",
+     "means": "may use the tens first, then the rest",
+     "next": "ask for page 100"
+    },
+    {
+     "see": "turns one page after another",
+     "means": "a sure way that uses the order",
+     "next": "say: turn a thick piece this time; are we in the {tens} yet?"
+    },
+    {
+     "see": "turns the wrong way",
+     "means": "may not know yet which number comes later, or may be new to turning so many pages",
+     "next": "say both numbers: which one do we reach first when we count?"
+    },
+    {
+     "see": "stops at a page that has only one digit in common with {n}",
+     "means": "may be looking at one digit",
+     "next": "write {n} on the slip, hold it beside the page number"
+    },
+    {
+     "see": "stops to look at a page",
+     "means": "books are for that",
+     "next": "leave the slip at that page, go on later"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "letter-came-back",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "name": "forty-seven",
+      "wrote": "407",
+      "right": "47",
+      "why": "Toy wrote forty and then seven; the 4 on the left already says forty"
+     },
+     {
+      "name": "sixty-two",
+      "wrote": "602",
+      "right": "62",
+      "why": "Toy wrote sixty and then two; the 6 on the left already says sixty"
+     },
+     {
+      "name": "thirty-five",
+      "wrote": "53",
+      "right": "35",
+      "why": "Toy took the right digits and changed their places; the tens go on the left"
+     },
+     {
+      "name": "eighty-one",
+      "wrote": "18",
+      "right": "81",
+      "why": "Toy took the right digits and changed their places; the tens go on the left"
+     }
+    ]
+   },
+   "materials": "a folded paper as a letter | dark crayon | a soft toy",
+   "setup": "write on the letter, big, for Toy: {wrote} | leave room beside it",
+   "ask": "say: Toy sent this to house number {name}, and it came back: it never reached that house | ask: what went wrong with the number? can you mend it? | adult may do the writing | then: how did Toy come to write it like that? | answer: {right}; {why}",
+   "watch": [
+    {
+     "see": "mends it, and tells how Toy got there",
+     "means": "may know that the place of a digit does the work",
+     "next": "child writes another letter with a muddle for you to mend"
+    },
+    {
+     "see": "mends it, cannot say how it happened",
+     "means": "may know how the number should look",
+     "next": "say {name} slowly: which part do we hear first? where is it written?"
+    },
+    {
+     "see": "thinks Toy wrote it right",
+     "means": "may write it like that too | a common step on the way",
+     "next": "find {right} on a page of a thick book, put it beside the letter"
+    },
+    {
+     "see": "changes it into another wrong number",
+     "means": "sees that something is off",
+     "next": "say only the tens word: which digit tells us that?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | paper: not for a child who mouths things"
+  },
+  {
+   "id": "torn-out-of-the-chart",
+   "can": "chart",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mid": "45",
+      "cards": "35, 44, 46, 55, 54 and 40",
+      "l": "44",
+      "r": "46",
+      "up": "35",
+      "down": "55",
+      "sp": "54 and 40"
+     },
+     {
+      "mid": "72",
+      "cards": "62, 71, 73, 82, 27 and 70",
+      "l": "71",
+      "r": "73",
+      "up": "62",
+      "down": "82",
+      "sp": "27 and 70"
+     },
+     {
+      "mid": "38",
+      "cards": "28, 37, 39, 48, 83 and 40",
+      "l": "37",
+      "r": "39",
+      "up": "28",
+      "down": "48",
+      "sp": "83 and 40"
+     },
+     {
+      "mid": "64",
+      "cards": "54, 63, 65, 74, 46 and 60",
+      "l": "63",
+      "r": "65",
+      "up": "54",
+      "down": "74",
+      "sp": "46 and 60"
+     }
+    ]
+   },
+   "materials": "seven paper cards, a line under each number to show which way up: {mid}, and {cards} | a sheet with five boxes in the shape of a plus sign | another sheet with three rows: 1 2 3, below it 11 12 13, below it 21 22 23",
+   "setup": "look at the three rows together: this is a corner of a big number chart | what happens going across? what happens going down? | then put {mid} in the middle box, the other cards mixed beside it",
+   "ask": "say: this piece was torn out of the same big chart. Which cards go round {mid}? Two are left over | then: how did you know? | answer: left {l}, right {r}, above {up}, below {down}; left over: {sp}",
+   "watch": [
+    {
+     "see": "places all four, tells what changes across and down",
+     "means": "may see the pattern: one more across, ten more down",
+     "next": "ask: what would stand below {down}?"
+    },
+    {
+     "see": "gets left and right, not above and below",
+     "means": "may know the count | the jump of ten is newer",
+     "next": "look at the three rows again: 2, below it 12, below that 22"
+    },
+    {
+     "see": "puts the bigger one above",
+     "means": "up often means more | in this chart numbers grow going down, as we read a page",
+     "next": "point to 1 at the top: where does the chart begin?"
+    },
+    {
+     "see": "uses one of the cards that should be left over",
+     "means": "may be going by one digit only",
+     "next": "read that card and {mid} aloud, one after the other"
+    },
+    {
+     "see": "counts on or back in a whisper",
+     "means": "a good way to find them",
+     "next": "ask: how many steps from {mid} to {down}?"
+    }
+   ],
+   "safety": "paper cards: not for a child who mouths things"
+  },
+  {
+   "id": "biggest-with-two-digits",
+   "can": "world",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "a supermarket flyer",
+      "the packets in one kitchen cupboard",
+      "a newspaper or magazine"
+     ]
+    }
+   },
+   "materials": "{place} | paper and a crayon for you",
+   "setup": "look at {place} together | show one number made of just two digits",
+   "ask": "ask child to find five numbers with just two digits and read each one to you | adult writes them down | then: which of our five is the biggest? what does it tell people? | the 49 in a price such as 3.49 may count as a find",
+   "watch": [
+    {
+     "see": "reads them as whole names, picks out the biggest",
+     "means": "may read two-digit numbers and compare them",
+     "next": "ask: what is the biggest number with two digits there could be? (99)"
+    },
+    {
+     "see": "reads the digits one by one",
+     "means": "knows the signs | the joined name is newer",
+     "next": "say the joined name, let child find that number again"
+    },
+    {
+     "see": "takes two digits out of a longer number, such as 25 out of 250",
+     "means": "right to see a 25 there | it is part of a longer number",
+     "next": "ask: how many digits stand close together here?"
+    },
+    {
+     "see": "reads them well, picks another one as the biggest",
+     "means": "reading and comparing are two skills",
+     "next": "look at the left digits: which has the most tens? if two are the same, look at the right digits"
+    },
+    {
+     "see": "finds few, looks at the pictures",
+     "means": "a busy page is hard to search",
+     "next": "you point to a number, child reads it"
+    }
+   ],
+   "safety": "glass jars and heavy cans stay in the cupboard | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "hear-a-big-number",
+   "can": "hear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "numeralPick",
+   "params": {
+    "min": 21,
+    "max": 99,
+    "foils": "far"
+   },
+   "items": 6
+  },
+  {
+   "id": "hear-it-among-near-ones",
+   "can": "hear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "numeralPick",
+   "params": {
+    "min": 21,
+    "max": 99,
+    "foils": "near"
+   },
+   "items": 6
+  },
+  {
+   "id": "gap-counting-back",
+   "can": "row",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "gapNumber",
+   "params": {
+    "step": 1,
+    "min": 30,
+    "max": 90,
+    "back": true
+   },
+   "items": 8
+  },
+  {
+   "id": "hear-it-among-look-alikes",
+   "gen": "numeralPick",
+   "params": {
+    "min": 21,
+    "max": 99,
+    "foils": "tens"
+   },
+   "can": "hear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "11 to 20": "numeral-recognition-11-20 and number-recognition-11-20",
+  "saying the count to 100, rows of ten in order": "counting-to-100",
+  "what each digit is worth, tens and ones": "tens-and-ones-place-value",
+  "which of two numbers is more": "comparing-two-digit-numbers",
+  "a game with 52 and 502 beside 25": "no such choices on the screen yet; the letter card covers it"
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "title": "Animals in stories",
+ "intro": "Your child is learning that an animal in a story can do some things a real one does and some things only people do. What this one does in the story tells you what it is like. Real animals have their own needs.",
+ "errors": {},
+ "tasks": {
+  "two-ways-to-be": {
+   "title": "Two ways to be",
+   "materials": "Nothing needed.",
+   "setup": "Clear some floor. You go first.",
+   "say": "Say, \"Watch. This is a real {animal}.\" Act it out: {real}. Say, \"And this is a {animal} in a story.\" Act it out: {story}. Your child tries both, any way they like. Then your child does one, and you guess which: real or story.",
+   "watch": [
+    {
+     "see": "Does the two in different ways.",
+     "means": "Your child may be keeping the animal and the character apart.",
+     "next": "Let your child pick the next animal."
+    },
+    {
+     "see": "Makes only the animal's sound.",
+     "means": "A sound is part of the real animal.",
+     "next": "Ask, \"How does it move?\""
+    },
+    {
+     "see": "Does the same thing both times.",
+     "means": "One of the two may be more fun.",
+     "next": "Join in. Then add one thing only people do, such as reading a letter."
+    },
+    {
+     "see": "Watches and does not join.",
+     "means": "Watching is a way in.",
+     "next": "Do one more and let your child tell you what to do."
+    }
+   ],
+   "safety": "Clear the floor. No climbing and no jumping off things."
+  },
+  "which-part-is-real": {
+   "title": "Real part, people part",
+   "materials": "Nothing needed. Use a toy for {who} if you have one.",
+   "setup": "Tell it once, in one even voice: \"{story}\"",
+   "say": "Ask, \"What did {who} do that a real {animal} does?\" Then ask, \"What did {who} do that only people do?\" Like a real {animal}: {who} {real}. Like a person: {who} {person}. Tell it again if your child asks.",
+   "watch": [
+    {
+     "see": "Tells one of each.",
+     "means": "Your child may be keeping the animal parts and the person parts apart.",
+     "next": "Ask your child to add one more thing of each kind."
+    },
+    {
+     "see": "Tells what happened but does not split it.",
+     "means": "Your child remembers the story. Splitting it is harder.",
+     "next": "Take one thing at a time. Act it out as a real {animal}. Does it fit?"
+    },
+    {
+     "see": "Says real ones do the people part too.",
+     "means": "Your child may be joking, or may be taking the story as fact.",
+     "next": "Ask, \"How would it hold it?\" Then say plainly what real ones do."
+    },
+    {
+     "see": "Says a real {animal} does not do the animal part.",
+     "means": "Your child may not have seen one do it.",
+     "next": "Say that they do. Look for one outdoors, in a book of facts or in a video."
+    }
+   ]
+  },
+  "not-all-the-same": {
+   "title": "Same animal, different ways",
+   "materials": "Two cups or socks, one to be {one} and one to be {two}.",
+   "setup": "Say each name as you touch its cup. Tell the story: \"{story}\"",
+   "say": "Say, \"Now {next}.\" Ask, \"What might {one} do?\" Then ask, \"What might {two} do?\" Then ask, \"What in the story makes you think so?\" One idea: {fits}. Anything that fits how each one acted is right.",
+   "watch": [
+    {
+     "see": "Gives each one something that fits.",
+     "means": "Your child may be going by what each one did.",
+     "next": "Ask, \"Would you like to play with one of them? Which?\""
+    },
+    {
+     "see": "Has both do the same.",
+     "means": "Your child may be thinking of the animal in general.",
+     "next": "Tell the part about one of them again, then ask again."
+    },
+    {
+     "see": "Tells the second as the opposite of the first.",
+     "means": "It can fit. It may also be just the opposite word.",
+     "next": "Ask, \"What did that one do in the story?\""
+    },
+    {
+     "see": "Says what they would do.",
+     "means": "Your child is thinking as themselves.",
+     "next": "Say, \"That is you. And {one}?\""
+    }
+   ]
+  },
+  "two-visitors": {
+   "title": "Two visitors",
+   "materials": "Nothing needed. Have paper to draw on if wanted.",
+   "setup": "Say, \"Two visitors are coming to our home. One is a {animal} from a story. One is a real {animal}.\"",
+   "say": "Ask, \"What should we get ready for the story {animal}?\" Then ask, \"What would the real {animal} need?\" For the story one, any idea works. For a real one, here is an example: {need}.",
+   "watch": [
+    {
+     "see": "Gives the real one something it truly needs.",
+     "means": "Your child may be thinking about the living animal.",
+     "next": "Ask, \"What would it not like about our home?\""
+    },
+    {
+     "see": "Gives both the same, such as a chair and a cookie.",
+     "means": "Your child may be lending the story to the real one.",
+     "next": "Say, \"That suits the one from the story. What do real ones eat? Where do they sleep?\""
+    },
+    {
+     "see": "Does not know what a real one needs.",
+     "means": "The gap is in animal facts, and the idea may still be there.",
+     "next": "Tell one thing from the example, or look it up together."
+    },
+    {
+     "see": "Wants to get one.",
+     "means": "Your child may take the game as a plan.",
+     "next": "Say, \"This is only pretend. No {animal} is coming.\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "make-one-up": {
+   "title": "Make up an animal",
+   "materials": "You need {stuff}.",
+   "setup": "Make one too, next to your child.",
+   "say": "Say, \"Let us make up an animal for a story.\" Your child chooses the animal. Then ask, \"{question}\" Leave the rest to your child. Ask to meet it and say hello.",
+   "watch": [
+    {
+     "see": "Tells you a lot about it.",
+     "means": "A character is growing.",
+     "next": "Ask, \"What happened to it this morning?\""
+    },
+    {
+     "see": "Makes the animal and says little.",
+     "means": "Making can be the whole of it.",
+     "next": "Say hello to it in a small voice, and wait."
+    },
+    {
+     "see": "Makes a character from a book.",
+     "means": "Borrowing is how many stories start.",
+     "next": "Ask, \"What will it do that it never did in the book?\""
+    },
+    {
+     "see": "Changes it to another animal.",
+     "means": "It is your child's own idea.",
+     "next": "Go along with it."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Anything added to the animal must be too big to fit in a mouth.",
+   "values": {
+    "what does it love to do?": "What does it love to do?",
+    "what is it a bit afraid of?": "What is it a bit afraid of?",
+    "what does it always carry?": "What does it always carry?",
+    "what makes it laugh?": "What makes it laugh?"
+   }
+  }
+ }
+}

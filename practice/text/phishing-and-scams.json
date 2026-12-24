@@ -1,0 +1,174 @@
+{
+ "title": "Spotting tricks and scams",
+ "intro": "Your child is learning that a scam pulls at a feeling: joy, fear, trust, or the wish to keep a promise. Your child can check by their own way: the number you always use, or the person face to face.",
+ "errors": {
+  "mixes-the-pulls": {
+   "means": "Your child may name another pull. A real message can use two at once.",
+   "next": "Ask, \"What do I feel when I read it: joy, fear, trust, or that I must be silent?\""
+  },
+  "uses-their-way": {
+   "means": "Your child may want to answer, or use the link or number in the message, since it is right there.",
+   "next": "Ask, \"How would you reach this person without the message?\""
+  },
+  "looks-prove-it": {
+   "means": "Your child may trust the logo, the name or the good spelling. In the past false ones often looked bad.",
+   "next": "Say, \"A picture of a badge is not a badge.\""
+  },
+  "keeps-it-secret": {
+   "means": "Your child may want to say nothing, perhaps from shame or fear of trouble.",
+   "next": "Say, \"Telling helps, today or later. You are not in trouble.\""
+  },
+  "pays-to-end-it": {
+   "means": "Your child may want to pay or do it once more, since it feels like the quickest way out.",
+   "next": "Say, \"It rarely ends there. A grown-up helps to stop it.\""
+  },
+  "sees-traps-everywhere": {
+   "means": "Your child may take an ordinary message for a scam. Caution is good.",
+   "next": "Ask, \"Does it want a secret, money, hurry or silence?\""
+  },
+  "another-guess": {
+   "means": "This may be a guess.",
+   "next": "Read it again together."
+  }
+ },
+ "lines": {
+  "pull": "How does this message pull at you? Tap one. Then tap the check mark.",
+  "pull.gift": "It holds out something nice, so that you do not ask what it costs.",
+  "pull.fright": "It frightens you, so that you act before you think.",
+  "pull.hush": "It keeps you away from the people who would help you. Tell a grown-up at once.",
+  "pull.mask": "It pretends to be somebody you trust. Ask this person in another way.",
+  "next.number": "How do you find out whether it is Grandpa? Tap one. Then tap the check mark.",
+  "next.number.why": "The old number is one you know. Whoever wrote can answer anything.",
+  "next.perfect": "What do logo and spelling prove? Tap one. Then tap the check mark.",
+  "next.perfect.why": "A logo can be copied, and good spelling is easy. Do not use the link; ask a grown-up.",
+  "next.pressed": "What now? Tap one. Then tap the check mark.",
+  "next.pressed.why": "You did well to stop. A grown-up looks whether something was loaded onto the device.",
+  "next.typed": "What helps most? Tap one. Then tap the check mark.",
+  "next.typed.why": "The sooner it is changed on the real site, and everywhere else it was used, the less can happen. Lee is not in trouble.",
+  "next.card": "What is the best next step? Tap one. Then tap the check mark.",
+  "next.card.why": "Sometimes the money can be stopped. Keep card and receipt. The one who tricked Sam did wrong, not Sam.",
+  "next.refund": "What is this? Tap one. Then tap the check mark.",
+  "next.refund.why": "Cheats write again to people who have paid once. Nobody honest wants money first.",
+  "next.mia": "What do you do? Tap one. Then tap the check mark.",
+  "next.mia.why": "Somebody else may be using her account. She will be glad that you told her.",
+  "next.homework": "What do you do? Tap one. Then tap the check mark.",
+  "next.homework.why": "It comes the usual way, and wants no secret, no money and no silence.",
+  "next.threat": "What does Kim do? Tap one. Then tap the check mark.",
+  "next.threat.why": "It is not the fault of Kim. Keep the messages. If the first grown-up does not help, tell another. Paying rarely ends it.",
+  "next.picture": "What does Kim do? Tap one. Then tap the check mark.",
+  "next.picture.why": "Nobody may ask a child for that, not even somebody Kim knows. Kim has done nothing wrong, also if one was already sent. Keep the messages. If the first grown-up does not help, tell another."
+ },
+ "tasks": {
+  "which-pull": {
+   "title": "Which pull is it?",
+   "about": "This checks whether your child can name the feeling that a message pulls at."
+  },
+  "what-is-the-next-step": {
+   "title": "The next step",
+   "about": "This checks whether your child can choose a safe next step."
+  },
+  "raise-your-hand-at-the-pull": {
+   "title": "Hands up",
+   "materials": "Nothing.",
+   "setup": "Read a made-up message aloud, slowly. Your child raises a hand at the word where it begins to pull.",
+   "say": "Read, \"{text}\" Ask, \"What did you feel there?\" What pulls: {pull}. Ask, \"How could we check that without answering and without its link?\" A good way: {way}. Then read it once more and leave the pull out. Ask, \"What is left?\"",
+   "watch": [
+    {
+     "see": "Raises the hand at the first word.",
+     "means": "Your child may expect a trap each time.",
+     "next": "Read the ordinary one next."
+    },
+    {
+     "see": "Says, \"I would call back the number in it.\"",
+     "means": "That is very natural.",
+     "next": "Ask, \"Who would pick up?\""
+    },
+    {
+     "see": "Finds the reason for not calling.",
+     "means": "Your child sees how the way out is blocked.",
+     "next": "Ask, \"Which other people could we ask?\""
+    },
+    {
+     "see": "Gets worried.",
+     "means": "It can remind somebody of a real message.",
+     "next": "Stop, and ask kindly whether something like this has come, with no blame."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use made-up messages without names of real companies. Nothing is typed, sent or opened. With a real message like this, do not answer it and do not erase it; show it to a grown-up. If that grown-up does not listen, tell another."
+  },
+  "when-it-has-happened": {
+   "title": "When it has happened",
+   "materials": "Nothing.",
+   "setup": "Grown-up, read this card alone first. The last two cases are for you, and for a talk only if you think it fits. Tell about a made-up person: Kim has {case}. In other countries, turn to the police, or the child helpline there.",
+   "say": "Say, \"Kim is afraid to tell. What would you say to Kim?\" Ask, \"Whom could Kim tell? And if this person does not help?\" The plan for the grown-up: {plan}. End with, \"If something like that ever happens to you, come to me, also if you clicked, paid or sent something. You will not be in trouble, and I will help.\"",
+   "values": {
+    "the owner of the account changes it on the real site, and everywhere else it was used; second step on; look whether anything was changed": "the owner of the account changes it on the real site, and everywhere else it was used; turn the second step on; look whether anything was changed",
+    "the parent calls the bank with the number on the card at once and reports it; looks at the last payments": "the parent calls the bank with the number on the card at once and reports it, and looks at the last payments",
+    "the grown-up calls the company of the card at once, with card and receipt; reports it in the US at ReportFraud.ftc.gov": "the grown-up calls the company of the card at once, with card and receipt, and reports it in the US at ReportFraud.ftc.gov",
+    "no more pictures, no money, no more answers; keep account and messages; do not leave Kim alone with it; nobody copies the picture or sends it on; the grown-up reports the person to the site, then blocks them; in the US report.cybertip.org or 1-800-843-5678, day and night, and 911 if there is danger now; free help to take pictures down without uploading them: takeitdown.ncmec.org": "no more pictures, no money, no more answers; keep the account and the messages; do not leave Kim alone with it; nobody copies the picture or sends it on; the grown-up reports the person to the site, then blocks them; in the US use report.cybertip.org or 1-800-843-5678, day and night, and call 911 if there is danger now; free help to take pictures down without uploading them is at takeitdown.ncmec.org",
+    "nobody goes; no more answers; keep the chat; the grown-up reports the person to the site and the police, then blocks them, and tells the school; 911 if there is danger now; in the US also report.cybertip.org or 1-800-843-5678, day and night": "nobody goes; give no more answers; keep the chat; the grown-up reports the person to the site and the police, then blocks them, and tells the school; call 911 if there is danger now; in the US also report.cybertip.org or 1-800-843-5678, day and night"
+   },
+   "watch": [
+    {
+     "see": "Says, \"Kim did something stupid.\"",
+     "means": "Many people think so, and that keeps others silent.",
+     "next": "Say, \"Somebody tricked Kim. The one who tricks does wrong.\""
+    },
+    {
+     "see": "Names two people Kim could tell.",
+     "means": "Your child knows a second door if the first is shut.",
+     "next": "Ask, \"How could Kim begin the talk?\""
+    },
+    {
+     "see": "Asks many exact questions.",
+     "means": "Your child may be curious, or it has come close.",
+     "next": "Answer briefly, and ask, \"Did something make you think of this?\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "Says they want to die, or want to hurt themselves.",
+     "means": "Some young children do say this. It does not always mean what an adult would mean. Always take it seriously, also when it seems a joke.",
+     "next": "If your child has hurt themselves or is in danger now, call 911 or go to the emergency room now. If your child may have swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if your child is hard to wake, has a seizure or struggles to breathe. Then stay calm and keep your child with you. Do not leave your child alone. Say, \"I am glad you told me. I will help you.\" Ask once, calmly, in plain words: \"What do you mean? What made you feel like that?\" Do not say, \"You do not mean that.\" In the US, call or text 988, day or night, for advice as a parent or carer. Call your child's doctor today. With your child beside you, or with another grown-up's help, put out of reach all medicines, cleaning products, sharp things, cords, ropes and belts. Guns: keep them out of the home if possible. If not, keep them unloaded and locked, with the bullets locked apart."
+    }
+   ],
+   "safety": "Use made-up cases, and do not press for a story. If it has really happened to your child, stop the game, stay calm, thank them for telling, with no blame, and do the plan now. Do not take the device away as a punishment: children who fear that say nothing."
+  },
+  "who-can-be-fooled": {
+   "title": "Who can be fooled?",
+   "materials": "Nothing.",
+   "setup": "You play somebody who says, \"{says}\"",
+   "say": "Your child answers with a reason and a small example. One view: {view}. Ask, \"Which feeling would work best on you: a gift, fear, trust, or a promise?\" Tell yours first. Ask, \"What is our rule at home when a message wants something quickly?\"",
+   "watch": [
+    {
+     "see": "Agrees that only others are fooled.",
+     "means": "It feels safe to think so.",
+     "next": "Tell of a time when you were nearly fooled."
+    },
+    {
+     "see": "Names a feeling of their own.",
+     "means": "That is an honest answer that helps.",
+     "next": "Make a rule for just that feeling."
+    },
+    {
+     "see": "Wants to test others with false messages.",
+     "means": "A joke can frighten or cost trust.",
+     "next": "Say, \"We do that only with made-up ones, at this table.\""
+    }
+   ],
+   "safety": "Nobody has to tell a story of their own. If one comes, listen and do not blame."
+  }
+ },
+ "words": {
+  "nothing": "nothing at all about who sent it",
+  "bring the book": "put the book in your bag"
+ }
+}

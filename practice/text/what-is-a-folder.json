@@ -1,0 +1,164 @@
+{
+ "title": "What a folder is",
+ "intro": "A folder holds files and other folders. The learner is practicing to find the way through folders inside folders and to give them names that help.",
+ "errors": {
+  "looks-one-deep": {
+   "means": "Inner folders are closed boxes, so the learner may see only what lies on top.",
+   "next": "Ask, \"What is in the box in the box?\""
+  },
+  "mixes-the-levels": {
+   "means": "A list looks flat, so inside and beside can blur.",
+   "next": "Draw it as boxes."
+  },
+  "folder-is-a-file": {
+   "means": "Both have a name and a sign.",
+   "next": "Ask, \"Does it open to a list, or to a thing?\""
+  },
+  "things-stay-behind": {
+   "means": "The learner may think of the folder as a label only.",
+   "next": "Carry a box and ask, \"What comes along?\""
+  },
+  "empty-name": {
+   "means": "Today you still know what is in it.",
+   "next": "Ask, \"What would you expect in it next year?\""
+  },
+  "good-name-refused": {
+   "means": "The learner may expect more words.",
+   "next": "Ask, \"What would you put in it?\""
+  }
+ },
+ "tasks": {
+  "read-the-tree": {
+   "title": "Read the folders",
+   "about": "This checks whether the learner can read a small tree of folders."
+  },
+  "does-the-name-help": {
+   "title": "Does the name help?",
+   "about": "This checks whether the learner can tell a useful folder name from an empty one."
+  },
+  "a-folder-of-your-own": {
+   "title": "A folder of your own",
+   "materials": "A computer, and two practice files. The system on it: {sys}.",
+   "setup": "Open a place where the learner may work, such as Documents or Downloads.",
+   "say": "Say, \"Make a folder, and a second one inside it.\" The way: {way}. The learner drags one practice file into the outer and one into the inner folder, then goes back up: {up}. Ask, \"What do you see in each? Where is each file, from the outside in?\"",
+   "watch": [
+    {
+     "see": "Looks into both folders to check.",
+     "means": "The learner checks what cannot be seen from outside.",
+     "next": "Ask, \"How could you see it without opening?\""
+    },
+    {
+     "see": "Lands the file beside the folder.",
+     "means": "The drop was a little off.",
+     "next": "Drag until the folder changes color, then let go. Undo if it went wrong."
+    },
+    {
+     "see": "Gets lost inside.",
+     "means": "One sees only one step at a time.",
+     "next": "Read the row of names above the files."
+    },
+    {
+     "see": "Leaves the name New folder.",
+     "means": "That is quick now and slow later.",
+     "next": "Ask, \"Which one is it, when there are nine?\""
+    }
+   ],
+   "safety": "Use practice files only. No folder of the system or of somebody else is moved or erased. A child uses only a machine and an account that a grown-up has allowed. A grown-up decides about settings.",
+   "values": {
+    "a Mac": "macOS",
+    "a Chromebook": "ChromeOS"
+   }
+  },
+  "two-ways-to-sort": {
+   "title": "Two ways to sort",
+   "materials": "Twelve paper slips, a pencil, and sheets of paper as folders.",
+   "setup": "Write names of made-up files on the slips, each with a person and a year, such as Mia-party-photo-2024.jpg, Tom-trip-song-2025.mp3 or Mia-school-letter-2025.docx. Some should fit in two places.",
+   "say": "Say, \"Sort them {first}.\" Somebody asks for three files. Count how many folders you open. Say, \"Now sort them {second}.\" Ask for the same three and count again. Ask, \"Which way was better, and for whom? Where did you put the slip that fits in two places?\"",
+   "watch": [
+    {
+     "see": "Says that it depends on what one looks for.",
+     "means": "The learner may see that order serves a purpose.",
+     "next": "Ask, \"Which way for photos? Which for bills?\""
+    },
+    {
+     "see": "Makes a folder for each slip.",
+     "means": "Then one searches in folders.",
+     "next": "Ask, \"How many would a hundred slips need?\""
+    },
+    {
+     "see": "Puts one slip in two folders.",
+     "means": "On a computer that needs a copy.",
+     "next": "Ask, \"And if you change one of them?\""
+    },
+    {
+     "see": "Has a folder for the rest.",
+     "means": "That is useful, if it stays small.",
+     "next": "Ask, \"When would you tidy it?\""
+    }
+   ],
+   "safety": "Keep paper slips away from a child under 3 or one who puts things in the mouth.",
+   "values": {
+    "by kind: photos, letters, songs": "by kind, such as photos, letters and songs",
+    "by event: party, trip, school": "by event, such as party, trip and school",
+    "by person: whose is it?": "by the person who owns them",
+    "by year": "by year",
+    "five big folders": "into five big folders",
+    "two big folders with smaller ones inside": "into two big folders with smaller ones inside",
+    "your own way": "your own way",
+    "the way of the other person": "the way of the other person"
+   }
+  },
+  "do-exactly-what-i-say": {
+   "title": "Do exactly what I say",
+   "materials": "A computer with practice folders, or boxes in boxes with slips.",
+   "setup": "The learner looks away from the screen or sits with the back to it, and has a drawing of the folders. To find: {find}.",
+   "say": "Say, \"Tell me every step. I will do exactly that, no more.\" If the words leave room for it, {slip}. The learner may ask what you see. At the end ask, \"Which words left no doubt?\"",
+   "watch": [
+    {
+     "see": "Uses the names of the folders and says in, up, beside.",
+     "means": "The learner may have the tree in the head.",
+     "next": "Ask, \"Can you say the whole way in one line?\""
+    },
+    {
+     "see": "Says: there, no, the other one.",
+     "means": "That is clear only with a finger.",
+     "next": "Say, \"I see four of them.\""
+    },
+    {
+     "see": "Asks: where are you now?",
+     "means": "That is a good question in every kind of help.",
+     "next": "Ask, \"How could I tell you?\""
+    },
+    {
+     "see": "Gets annoyed with you.",
+     "means": "Exact orders are hard.",
+     "next": "Change parts."
+    }
+   ],
+   "safety": "Use practice folders only. Keep small boxes and slips away from a child under 3 or one who puts things in the mouth."
+  }
+ },
+ "lines": {
+  "tree.bee": "You are in Home. Which folders do you open to get to bee.jpg? Tap one. Then tap the check mark.",
+  "tree.bee.why": "Go in from the outside.",
+  "tree.up": "You are in Bugs. You go one folder up. Where are you? Tap one. Then tap the check mark.",
+  "tree.up.why": "Up leads to the folder around it.",
+  "tree.count": "How many files are in Garden, with everything deeper inside? Tap one. Then tap the check mark.",
+  "tree.count.why": "The files are plan.pdf, ant.jpg and bee.jpg. Bugs is a folder, not a file.",
+  "tree.erase": "You erase the folder Garden. What goes with it? Tap one. Then tap the check mark.",
+  "tree.erase.why": "Everything inside goes, also what lies deeper.",
+  "tree.move": "You move Bugs into Songs. Where is ant.jpg now? Tap one. Then tap the check mark.",
+  "tree.move.why": "A folder takes its things along.",
+  "tree.beside": "Which one lies right beside Bugs? Tap one. Then tap the check mark.",
+  "tree.beside.why": "Both lie in Garden, one step in.",
+  "tree.empty": "You erase ant.jpg and bee.jpg. What about Bugs? Tap one. Then tap the check mark.",
+  "tree.empty.why": "A folder may be empty. It stays until you erase it.",
+  "tree.rename": "From now on you call Songs Music. Where is rain.mp3? Tap one. Then tap the check mark.",
+  "tree.rename.why": "The box has a new name and the same things inside.",
+  "tree.open": "You double-click Garden. What do you see? Tap one. Then tap the check mark.",
+  "tree.open.why": "A folder opens to a list of what lies in it.",
+  "fname": "Will you know next year what is in this folder? Tap one. Then tap the check mark.",
+  "fname.yes": "It says what is inside, sometimes with a year.",
+  "fname.no": "It fits any folder, or it is only true today."
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "title": "Copy, paste, undo and save",
+ "intro": "Learning the few key pairs that carry most daily work: copy, cut, paste, undo, save and mark all.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Two key pairs that sit close, or do similar jobs, may be mixed up.",
+   "next": "Ask: \"Which English word does the letter stand for?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "This pair may be new.",
+   "next": "Open a menu together. The keys are written beside many lines."
+  },
+  "copy-taken-for-cut": {
+   "means": "Copy and cut both go before paste, so they may be mixed up.",
+   "next": "Ask: \"Is the first one still there?\""
+  },
+  "copy-shows-nothing-yet": {
+   "means": "Copying gives no sign, so the learner may forget to paste.",
+   "next": "Copy a word and wait. Ask: \"What do you see?\""
+  },
+  "typing-over-is-new": {
+   "means": "The learner may not know that typing replaces marked words.",
+   "next": "Try it with one marked word, then undo."
+  },
+  "undo-is-new": {
+   "means": "The learner may not trust Undo yet.",
+   "next": "Erase a word on purpose and bring it back."
+  },
+  "save-taken-for-ongoing": {
+   "means": "Some programs do save all the time, so saving may seem to go on by itself.",
+   "next": "Look together for the word Saved in the program."
+  },
+  "loses-track": {
+   "means": "There are many steps to keep in mind.",
+   "next": "Play the steps with two paper slips."
+  }
+ },
+ "lines": {
+  "want": "Which keys do this? On a Mac, read Command for Ctrl. Tap one. Then tap the check mark.",
+  "want.why": "C copy, S save, P print, F find, A all go with the word. X cuts, V pastes, Z undoes.",
+  "page.copy": "What is on the page now? Tap one. Then tap the check mark.",
+  "page.copy.why": "Copy leaves the word in place. Paste puts one more where you click.",
+  "page.cut": "What is on the page now? Tap one. Then tap the check mark.",
+  "page.cut.why": "Cut takes the word away. Paste sets it down at the new place.",
+  "page.nopaste": "What is on the page now? Tap one. Then tap the check mark.",
+  "page.nopaste.why": "Copying shows nothing on the page. Only pasting does.",
+  "page.over": "What is on the page now? Tap one. Then tap the check mark.",
+  "page.over.why": "What is marked is replaced by what you type.",
+  "page.all": "What is on the page now? Tap one. Then tap the check mark.",
+  "page.all.why": "Ctrl+A marks all of it. Typing replaces what is marked.",
+  "page.undo": "What is on the page now? Tap one. Then tap the check mark.",
+  "page.undo.why": "Ctrl+Z takes back the last step, even a mistake.",
+  "page.saved": "What is there when you open the file again? Tap one. Then tap the check mark.",
+  "page.saved.why": "Saving keeps the page as it is then. Later changes need saving again.",
+  "page.cutundo": "What is on the page now? Tap one. Then tap the check mark.",
+  "page.cutundo.why": "Undo brings the cut word back to its place."
+ },
+ "tasks": {
+  "which-keys": {
+   "title": "Which keys",
+   "about": "This checks whether the learner can choose the keys for a job."
+  },
+  "what-is-on-the-page": {
+   "title": "What is on the page",
+   "about": "This checks whether the learner can follow key steps in their head and say what is left on the page."
+  },
+  "mend-the-list": {
+   "title": "Mend the list",
+   "materials": "A computer or a tablet with a keyboard, and an empty practice page.",
+   "setup": "Type this line first: {bad}. On Windows and a Chromebook the key is Ctrl. On a Mac or an iPad with a keyboard it is Command.",
+   "say": "The goal: {good}. The learner types only new words, and moves or removes the rest. Before each step ask: \"What is marked? What will happen?\" Save it at the end and say where. Ask: \"Which pair of keys did you use most?\"",
+   "watch": [
+    {
+     "see": "Marks, checks, then acts.",
+     "means": "May see the three parts: mark, act, place.",
+     "next": "Mend a longer text."
+    },
+    {
+     "see": "Types it all again.",
+     "means": "It is quicker for a short line, true.",
+     "next": "Ask: \"And with a page of forty lines?\""
+    },
+    {
+     "see": "A letter c or v appears.",
+     "means": "Ctrl was let go too early.",
+     "next": "Say: \"Hold Ctrl first, keep it down, then tap the letter.\""
+    },
+    {
+     "see": "The text is suddenly gone.",
+     "means": "It was marked and then typed over.",
+     "next": "Undo at once. This is the best moment to learn it."
+    },
+    {
+     "see": "Spaces and commas are left over.",
+     "means": "This is normal.",
+     "next": "Mend them at the end."
+    }
+   ],
+   "safety": "Use a file made for practice, with made-up text: no real names, addresses or passwords. Keep a loose hand, a straight wrist and the elbow close to the body. Stop and rest if a hand, wrist or arm hurts."
+  },
+  "gone-and-back": {
+   "title": "Gone and back",
+   "materials": "A computer, and a practice page with three short lines.",
+   "setup": "Save the practice page. Say: \"We lose it on purpose.\"",
+   "say": "The learner does this: {do}. Ask: \"What happened to the text, and why? How do we get it back?\" The answer: {back}. Undo is Ctrl and Z, on a Mac Command and Z. Ask: \"What if you had closed the program first?\"",
+   "watch": [
+    {
+     "see": "Uses Undo and says why the text went.",
+     "means": "May stay calm when it happens for real.",
+     "next": "Let the learner invent a loss for you to repair."
+    },
+    {
+     "see": "Types it again.",
+     "means": "That is a way too, if it is short.",
+     "next": "Say: \"There is a key that remembers it for you.\""
+    },
+    {
+     "see": "Presses Undo too often.",
+     "means": "Easy to do.",
+     "next": "Redo: Ctrl and Y on Windows, Shift, Command and Z on a Mac, Ctrl, Shift and Z on a Chromebook."
+    },
+    {
+     "see": "Is frightened though it is practice.",
+     "means": "It has happened before, perhaps.",
+     "next": "Say: \"This is why Undo exists.\""
+    }
+   ],
+   "safety": "Use a file made for practice, with made-up text: no real names, addresses or passwords."
+  }
+ }
+}

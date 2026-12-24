@@ -1,0 +1,167 @@
+{
+ "title": "Writing numbers 1 to 10",
+ "intro": "Your child is learning that a written number keeps an amount for later or tells it to somebody else. It has done its job when somebody can read it, even if it is not neat.",
+ "errors": {},
+ "tasks": {
+  "the-waiter": {
+   "title": "The waiter",
+   "materials": "The things in the order, and a few more of each: {order}. Use plastic cups. Also paper, a crayon, and a tray or box.",
+   "setup": "On the paper draw {pics}, one below the other, with room for a number beside each. Put the things in another corner.",
+   "say": "\"You are the waiter.\" Say the order slowly, one kind at a time, and wait while your child writes each number: {order}. Your child puts the crayon down, takes the note along and brings the order. Then ask, \"Read me my order.\" The note should show {nums}.",
+   "watch": [
+    {
+     "see": "Writes the numbers, and brings what the note says.",
+     "means": "Your child may use a written number to remember.",
+     "next": "Swap: your child orders, and you write and bring."
+    },
+    {
+     "see": "Writes one back to front, and brings the right amount.",
+     "means": "Your child knows the number. Which way it faces comes later.",
+     "next": "Read it, say thank you and go on."
+    },
+    {
+     "see": "Makes strokes or dots.",
+     "means": "It is a true way to write how many.",
+     "next": "Say, \"That works.\" Put the number beside it."
+    },
+    {
+     "see": "Never looks at the note.",
+     "means": "Your child may have a good memory.",
+     "next": "Say, \"Now Toy brings the order, and Toy was not here. What does the note say?\""
+    },
+    {
+     "see": "Asks what a number looks like.",
+     "means": "Your child knows that it has a certain look.",
+     "next": "Write it on a scrap and let your child copy it."
+    }
+   ],
+   "safety": "Use things too big to swallow. Small objects are a choking risk for a child under 3 or one who mouths things. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Your child puts the crayon down before walking."
+  },
+  "how-many-ropes": {
+   "title": "Numbers from ropes",
+   "materials": "Playdough from a shop, or from a recipe that cooks the dough. A card with a big {n} and a line under it to show which way up. Paper and a crayon.",
+   "setup": "Put the card in front of your child, the right way up.",
+   "say": "Ask for a guess: \"How many ropes will {n} need?\" Your child rolls ropes and builds {n} beside the card, then runs a finger along it, starting near the top. Turn the card over and say, \"Now write {n} with the crayon.\" One way to build it is {how}.",
+   "watch": [
+    {
+     "see": "Builds it, then writes it without the card.",
+     "means": "Your child may hold the shape in mind.",
+     "next": "Ask, \"Which other number needs the same number of ropes?\""
+    },
+    {
+     "see": "Uses more pieces than needed.",
+     "means": "Your child sees the parts and puts them together.",
+     "next": "Ask, \"Could you do it with fewer?\""
+    },
+    {
+     "see": "It faces the other way.",
+     "means": "This is common while learning.",
+     "next": "Lay a finger on the card and one on the rope at the same time, and start near the top."
+    },
+    {
+     "see": "Builds it well, and the crayon one is shaky.",
+     "means": "Small moves are harder for the hand.",
+     "next": "Use bigger paper and a thick crayon."
+    },
+    {
+     "see": "Makes snakes or cakes.",
+     "means": "Rolling is good work for the hands.",
+     "next": "Join in, and look for a number hidden among the snakes."
+    }
+   ],
+   "safety": "Never use dough made with raw flour, which can carry germs. The dough is not for eating. Many kinds contain wheat, so check for allergy. Keep it from pets. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "numbers-fell-off": {
+   "title": "The numbers fell off",
+   "materials": "Long paper with ten boxes in a row, each as big as a hand. A crayon, and two spoons as playing pieces.",
+   "setup": "Write these in their right boxes, counting from the left: {given}. Leave the other boxes empty.",
+   "say": "\"Some numbers fell off our game. Which ones?\" Your child writes them in. Then play. Both spoons start in front of box 1. One of you shows one, two or three fingers, and the other moves that many boxes and reads the number there. Take turns. Past 10 is home. The missing numbers are {miss}. Good to know: {tip}.",
+   "watch": [
+    {
+     "see": "Knows which are missing, and writes them so that they can be read.",
+     "means": "Your child may bring up the look of a number from memory.",
+     "next": "Next game, your child makes the whole row."
+    },
+    {
+     "see": "Knows the name, but not how it looks.",
+     "means": "Knowing a number and writing it are two skills.",
+     "next": "Write it on a scrap. Your child looks, you turn it over, and your child writes."
+    },
+    {
+     "see": "Says the row from one to find each.",
+     "means": "It is a good way.",
+     "next": "Ask, \"Could you start at the box just before?\""
+    },
+    {
+     "see": "Writes one back to front.",
+     "means": "It can still be read.",
+     "next": "Go on with the game."
+    },
+    {
+     "see": "Wants to play, not write.",
+     "means": "The game is good too.",
+     "next": "Share the job: your child writes one and you write the rest."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "hard-to-read": {
+   "title": "Which number is it",
+   "materials": "Paper, a dark crayon and a soft toy.",
+   "setup": "Draw this, as big as a hand and the right way up for your child: {draw}. Draw a line under it.",
+   "say": "\"Toy was in a hurry. What number could this be? Could it be another one as well?\" Then ask, \"How would you write it, so that nobody gets it wrong?\" Your child chooses one of the two and writes it clearly. It could be {two}. To make it clear, {fix}.",
+   "watch": [
+    {
+     "see": "Sees both, and writes a clear one.",
+     "means": "Your child may know which part makes the number.",
+     "next": "Let your child draw a puzzling one for you."
+    },
+    {
+     "see": "Sees only one of them.",
+     "means": "It is a fair way to read it.",
+     "next": "Say, \"I read the other one.\" Ask your child to point to the part that made them think so."
+    },
+    {
+     "see": "Makes it neater, and it is still hard to tell.",
+     "means": "Your child may not see which part matters.",
+     "next": "Write both numbers clearly, side by side, and ask, \"Where do they differ?\""
+    },
+    {
+     "see": "Says it is not a number at all.",
+     "means": "Your child sees that it does not fit.",
+     "next": "Ask, \"What would you change to make it one?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "a-page-of-numbers": {
+   "title": "A page of numbers",
+   "materials": "Paper and a crayon.",
+   "setup": "Draw {who} together in the middle of the page.",
+   "say": "\"What numbers could go on a page about {who}?\" Ideas are {qs}. Your child writes each number beside a small drawing. Show the page to somebody, who reads it aloud. None is an answer too: write 0.",
+   "watch": [
+    {
+     "see": "Writes numbers and enjoys it.",
+     "means": "Numbers can tell about real things.",
+     "next": "Start another page on another day."
+    },
+    {
+     "see": "Draws, and asks you to write.",
+     "means": "The ideas are your child's own.",
+     "next": "Write small. Your child may go over one."
+    },
+    {
+     "see": "Makes up other questions.",
+     "means": "That is just right.",
+     "next": "Use those instead."
+    },
+    {
+     "see": "A number is over ten.",
+     "means": "It uses the same signs, two side by side.",
+     "next": "Say it aloud and write it together."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

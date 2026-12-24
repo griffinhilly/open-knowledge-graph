@@ -1,0 +1,201 @@
+{
+ "title": "Reading numbers 0 to 10",
+ "intro": "Your child is learning the name of each written number from 0 to 10, and that it stands for an amount: 4 means four of something. Size, color and printing style can change without changing the number, but which way up matters for some, such as 6 and 9.",
+ "errors": {
+  "missed-one": {
+   "means": "Your child may have missed a dot, or not know this written number yet.",
+   "next": "Ask how many aloud first, then find that number."
+  },
+  "counted-one-twice": {
+   "means": "Your child may have counted a dot twice, or not know this written number yet.",
+   "next": "Ask how many aloud first, then find that number."
+  },
+  "far-off": {
+   "means": "Your child may be guessing, or not know these written numbers yet.",
+   "next": "Use two number cards only and say each name."
+  },
+  "number-not-known": {
+   "means": "Your child may not know this number name yet, or may be guessing.",
+   "next": "Use three numbers only, with very different shapes, and name each while your child touches it."
+  },
+  "look-alike": {
+   "means": "Your child knows the general shape and may miss which way up it is, or one small part.",
+   "next": "Work on one of the two alone for some days. Trace it with a finger while saying its name."
+  }
+ },
+ "tasks": {
+  "find-and-name": {
+   "title": "Find it, name it",
+   "materials": "Four number cards, big and dark, with a line under each number to show which way up: {n}, {like}, {x} and {y}.",
+   "setup": "Put the cards in front of your child, the right way up for them. Mix them so they are not in counting order.",
+   "say": "\"Find {n}.\" Mix again. Hold up {x}. \"What is this one called?\" Keep your eyes on your child and off the card.",
+   "watch": [
+    {
+     "see": "Finds {n} and names {x}.",
+     "means": "Your child may know both.",
+     "next": "Ask for {like}, then use a new set of cards."
+    },
+    {
+     "see": "Finds {n} and cannot name {x}.",
+     "means": "Finding often comes before naming.",
+     "next": "Say its name together, and ask again later with two cards."
+    },
+    {
+     "see": "Points to {like}.",
+     "means": "Your child may be mixing two that look alike, or guessing.",
+     "next": "Lay {n} and {like} side by side, trace each with a finger and ask what is different."
+    },
+    {
+     "see": "Counts up in a whisper to find it.",
+     "means": "Your child may know the numbers by their place in the count.",
+     "next": "It is a good way. Start from other numbers another day."
+    }
+   ]
+  },
+  "silent-orders": {
+   "title": "The silent robot boss",
+   "materials": "Number cards 0 to 10, with a line under each to show which way up.",
+   "setup": "Face each other on a clear floor. You are a robot boss who cannot speak.",
+   "say": "Hold up {n} and say nothing. Your child does that many {act}. Then ask, \"What did the card say?\" The answer is {right}.",
+   "watch": [
+    {
+     "see": "Does it right and names the number.",
+     "means": "Your child may link the look, the name and the amount.",
+     "next": "Let your child hold up a card for you."
+    },
+    {
+     "see": "Names it and does another amount.",
+     "means": "The name is known. The amount may not be linked yet, or the count slipped.",
+     "next": "Say the number together, then do it together and count as you go, or stand still for zero."
+    },
+    {
+     "see": "Looks unsure, or asks.",
+     "means": "Your child may not know this one yet.",
+     "next": "Say its name and let your child do that many."
+    },
+    {
+     "see": "Does it over and over.",
+     "means": "The moving is the fun part.",
+     "next": "Hold up a flat hand for stop, then show the card again."
+    }
+   ],
+   "safety": "Clear the floor and check that feet will not slip.",
+   "values": {
+    "jumps on the spot": "jumps in place",
+    "zero: none at all, stand still": "zero, so none at all and your child stands still"
+   }
+  },
+  "which-label": {
+   "title": "A number for each plate",
+   "materials": "Three plates or tubs, {total} {things} and four number cards with a line under each: {a}, {b}, {c} and {spare}.",
+   "setup": "Make groups of {a}, {b} and {c} from the {things}, one group on each plate, in any order. Mix the cards beside them. One card is extra.",
+   "say": "\"Put the right card by each plate.\" Then, \"How do you know?\" Then, \"What would we need for the card that is left?\" The answer is {spare} {things}.",
+   "watch": [
+    {
+     "see": "Counts, then takes the card.",
+     "means": "Your child may link the amount and the written number.",
+     "next": "Take one off the plate with {b} and ask which card goes there now. The answer is {spare}."
+    },
+    {
+     "see": "Counts right and takes a wrong card.",
+     "means": "The count is fine. This written number may be new.",
+     "next": "Say the number and find it together on a row from 0 to 10."
+    },
+    {
+     "see": "Puts cards down without counting.",
+     "means": "Your child may think any card will do.",
+     "next": "Do one plate together: count, say, find."
+    },
+    {
+     "see": "Swaps two cards.",
+     "means": "It may be a slip, or two numbers mixed up.",
+     "next": "Count those two again, holding up each card."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use big blocks, socks or spoons."
+  },
+  "number-hunt": {
+   "title": "Number hunt",
+   "materials": "You need {place}, and a number card with {n} on it.",
+   "setup": "Look at the card together, then put it face down.",
+   "say": "\"Find the number {n} on {place}.\" Then, \"What is different from the one on our card? What is the same?\"",
+   "watch": [
+    {
+     "see": "Finds it and says what is different, or that nothing is.",
+     "means": "Your child may know the number in more than one look, or the two may really look the same.",
+     "next": "Look for the fanciest one."
+    },
+    {
+     "see": "Finds one inside a longer number, such as 1{n}.",
+     "means": "It is right: that is the number {n} too. The two together make another number.",
+     "next": "Say the name of the longer number."
+    },
+    {
+     "see": "Takes a look-alike.",
+     "means": "Your child may be going by part of the shape.",
+     "next": "Put the card beside it and trace both."
+    },
+    {
+     "see": "Says that one is wrong because ours looks different.",
+     "means": "It is careful looking. Some numbers are printed in more than one way.",
+     "next": "Say that people make it both ways, and look for more."
+    }
+   ],
+   "safety": "Hold the phone yourself. Your child looks and points, and does not press. Flight mode may not stop an emergency call."
+  },
+  "upside-down": {
+   "title": "Turn it upside down",
+   "materials": "A number card with {n} in thick print and no line under it.",
+   "setup": "Hold the card the right way up for your child, and let them say its name.",
+   "say": "\"What will it look like when I turn it upside down? Guess.\" Turn it halfway around. \"What is it now?\" Then, \"Which number cards need a mark to show which way up? What mark?\" 6 and 9 need it most, and 0 and 8 do not. The answer for this card: {turned}.",
+   "watch": [
+    {
+     "see": "Guesses it right, or sees it after the turn, and says why.",
+     "means": "Your child may look closely at which part is on top.",
+     "next": "Let your child test other cards and sort them."
+    },
+    {
+     "see": "Says it is still {n}.",
+     "means": "{still}",
+     "next": "{stillnext}"
+    },
+    {
+     "see": "Cannot guess and is surprised by the turn.",
+     "means": "Turning a shape in the mind is hard.",
+     "next": "Draw it on see-through paper and turn it slowly."
+    },
+    {
+     "see": "Has an idea for a mark, such as a line, a dot or a color at the bottom.",
+     "means": "Your child knows why the mark helps.",
+     "next": "Mark the cards together."
+    }
+   ],
+   "values": {
+    "true, if your child means the same card; may not see that it now reads as another number": "It is true if your child means the same card. They may not see that it now reads as another number.",
+    "right: both parts are round": "That is right: both parts are round.",
+    "right: it is the same all round": "That is right: it is the same all around.",
+    "right: it is only the wrong way up": "That is right: it is only the wrong way up.",
+    "put a real 9 beside it": "Put a real 9 beside it.",
+    "put a real 6 beside it": "Put a real 6 beside it.",
+    "try a 6 next": "Try a 6 next.",
+    "try a 9 next": "Try a 9 next."
+   }
+  },
+  "dots-to-number": {
+   "title": "Dots up to five",
+   "about": "Your child counts 1 to 5 dots and, once they are hidden, taps the written number for how many there were."
+  },
+  "more-dots-to-number": {
+   "title": "Six to nine dots",
+   "about": "With 6 to 9 dots, can your child count them and then pick the written number?"
+  },
+  "hear-and-tap": {
+   "title": "Hear it, tap it",
+   "about": "Your child hears a number from 0 to 10 and taps it among numbers of quite different shapes."
+  },
+  "hear-and-tap-look-alikes": {
+   "title": "Tell look-alikes apart",
+   "about": "The choices have nearly the same shape, such as 6 and 9, so this checks whether your child can pick the one they hear."
+  }
+ }
+}

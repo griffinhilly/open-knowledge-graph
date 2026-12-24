@@ -26,14 +26,28 @@ status: validated
 # Consonant Blends - Reading
 
 ## Core Idea
-Consonant blends occur when two or three consonants appear together at the beginning or end of a word, and each consonant sound is pronounced. In "blend," the initial "bl" is a blend: you hear both /b/ and /l/. In "jump," the final "mp" is a blend. Blends are different from digraphs (like "ch" or "sh") where two letters make one sound. Blends require a reader to recognize that multiple consonants can appear adjacent and that each contributes its own sound. This is the first major departure from the simple CVC pattern and opens up many more decodable words.
+Consonant blends occur when two or three consonants appear together at the beginning or end of a word, and each consonant sound is pronounced. In "blend," the initial "bl" is a blend: you hear both /b/ and /l/. In "jump," the final "mp" is a blend. Blends are different from digraphs (like "ch" or "sh") where two letters make one sound. Blends require a reader to recognize that multiple consonants can appear adjacent and that each contributes its own sound. Blends are an early step beyond three-letter words such as cat, and they open up many more words a child can sound out.
 
 ## How It's Best Learned
-Start with initial blends that are most common: "bl," "br," "st," "cr," "gr," "tr." Contrast a simple CVC word with its blended version: "at" vs. "flat," "it" vs. "split." Have children sound out the blended consonants slowly, then blend all the sounds together. Use word families to practice multiple words with the same blend: "black," "blot," "blow." Avoid teaching too many blends at once — focus on a few until they're automatic.
+Start from a word your child reads well and add one letter: lap, slap; nap, snap; top, stop. Ask, "What did the new letter add?" Your child says each sound in order, voice running on. Teach each sound and then join them, instead of teaching blends as lumps. Keep letter sounds short, so black does not start with buh-lack.
+
+Go in this order:
+
+1. Blends of two sounds you can hold, such as sl, sn and fl.
+2. Blends with a short sound, such as st, pl and gr.
+3. Blends at the end: ten, tent; lap, lamp.
+4. Three together: strip, split.
+
+Mix in words with sh, ch and th: two sounds or one? Ph in phone, kn in knot, ss in moss and ck also give one sound. Then use the words in sentences and ask if they make sense.
+
+If your child loses a sound and reads fog for frog, cover the word and uncover one letter at a time. You can also build the word from slips of paper, take the r out and put it back. If your child guesses from the first letter, have them slide a finger to the last letter.
 
 ## Common Misconceptions
-- Confusing consonant blends with consonant digraphs — a blend is two consonant sounds pronounced separately but closely together (/t/ /r/), while a digraph is two letters making one sound (ch = /tʃ/).
-- Trying to teach all blends at once — this overloads working memory. Teach high-frequency blends first and gradually add others.
+- Loses the inside sound, and reads or writes sop for stop, fog for frog or had for hand. Say the word slowly together, with one finger for each sound.
+- Treats every pair of consonants as a blend, and reads ship as s-hip. Point out that sh, ch, th and ck are teams with one sound, while each letter of a blend keeps its own.
+- Adds a small uh, as in buh-lue for blue. Say the first sound short and go straight on.
+- Writes chree for tree or jrive for drive. That is close to how many people say it, so show the spelling with tr and dr.
+- Blends are not one sound, and your child need not learn them as a long list. A child who can say both sounds can join them.
 
 ## Questions
 
@@ -42,46 +56,46 @@ Start with initial blends that are most common: "bl," "br," "st," "cr," "gr," "t
   type: multiple-choice
   options:
     - "Two letters that together make one sound, like 'ch' in 'chair'"
-    - "Two consonant sounds pronounced closely together, each consonant making its own sound"
+    - "Two consonants side by side, and you hear the sound of each one"
     - "A pattern where a short vowel follows two consonants"
     - "A silent consonant followed by a consonant that is pronounced"
   answer: 1
   explanation: "A consonant blend is two (or sometimes three) consonants that appear together, and each one makes its own sound. In 'stop,' you hear /s/ and /t/ as separate sounds, pronounced quickly together. This is different from a digraph like 'ch,' where the two letters together make a single new sound (/tʃ/). In a blend, the sounds are both present; in a digraph, one new sound replaces the two separate sounds."
 
-- question: "Which word contains a consonant blend?"
+- question: "Which word begins with a consonant blend?"
   type: multiple-choice
   options:
-    - "'chip' — the 'ch' makes one sound"
-    - "'tree' — the 'tr' makes two sounds, each consonant pronounced"
-    - "'shop' — the 'sh' makes one sound"
-    - "'think' — the 'th' makes one sound"
+    - "chip"
+    - "sled"
+    - "shop"
+    - "thin"
   answer: 1
-  explanation: "'Tree' has the blend 'tr': /t/ and /r/ are both pronounced, making two sounds. 'Chip' has the digraph 'ch' (one sound), 'shop' has 'sh' (one sound), and 'think' has 'th' (one sound). These are digraphs, not blends. Blends are combinations where you hear both consonant sounds."
+  explanation: "Sled begins with two consonant sounds, s and l. Chip, shop and thin each begin with two letters that make one sound: ch, sh and th."
 
-- question: "A child who can decode CVC words perfectly but has never studied consonant blends will be able to read the word 'sled' by sounding it out."
+- question: "Every child who can read three-letter words such as cat and sit will be able to read 'sled' without any help."
   type: true-false
   answer: false
-  explanation: "CVC words have one consonant, one vowel, one consonant. 'Sled' has a different pattern: two consonants at the beginning (a blend) followed by a vowel and consonant. A child who only knows CVC patterns has not learned what to do with consonant blends. They might try to force 'sled' into the CVC pattern or struggle to blend the 'sl' sounds. Consonant blends are a necessary next step after CVC mastery."
+  explanation: "Some will, since the letters keep the sounds they already know. Many lose the l or stop between the sounds. So check, and if needed, practice joining two consonants."
 
 - question: "Consonant blends appear at the beginning of words, so readers only need to learn blends in the initial position of words."
   type: true-false
   answer: false
-  explanation: "While initial blends are more common and are typically taught first, consonant blends also appear at the end of words: 'jump' (mp), 'find' (nd), 'rest' (st), 'plant' (nt). Readers need to learn to decode blends in both positions. Final blends are usually taught after initial blends are automatic."
+  explanation: "Blends also stand at the end of words: 'jump' (mp), 'hand' (nd), 'rest' (st), 'plant' (nt). Readers need both places. Many teachers begin with blends at the start of words and go on to the end."
 
 - question: "Why is it important to explicitly teach consonant blends rather than assuming children will figure them out once they can decode CVC words?"
   type: short-answer
-  answer: "Consonant blends represent a departure from the simple one-letter-one-sound pattern of CVC words. A child must understand that multiple consonants can appear adjacent and that each makes its own sound. Without this insight, a child might try to apply CVC pattern-matching to 'sled' and fail. Explicit instruction makes the pattern clear and helps children understand the systematic nature of English phonics."
-  explanation: "Phonics instruction is about teaching patterns explicitly so children can apply them broadly. Consonant blends are a learnable pattern, but they're not obvious from CVC instruction alone. Once explicitly taught, children can decode hundreds of new words with blends. Explicit instruction in the pattern (here are the common initial blends; here are the common final blends) is far more efficient than leaving children to discover the pattern on their own."
+  answer: "In a blend, two consonants stand side by side with no vowel between them. Each letter keeps its sound, and the new part is joining them. Without practice, a child may lose the l in sled, or stop between s and l."
+  explanation: "Showing how blends work helps children use what they know in new words. Show a few examples, then practice joining any two consonants. There is no need to learn a long list."
 ```
 
 ## Explainer
 
-You've mastered CVC words — words with a simple consonant-vowel-consonant pattern where each letter represents a single sound. Now you're ready to expand that pattern. **Consonant blends** are the next level of complexity. A consonant blend is a sequence of two or three consonants at the beginning or end of a syllable where each consonant makes its own sound, pronounced closely together. In "stop," the "st" is a blend: /s/ followed immediately by /t/, two distinct sounds blended together. In "blend," the "bl" is a blend: /b/ followed by /l/. In the word "plant," the "pl" is an initial blend, and the "nt" is a final blend.
+You've mastered CVC words. These are words such as "cat," with a consonant, a vowel and a consonant, and each letter has one sound. Now you're ready for **consonant blends**. A blend is two or three consonants side by side, at the start or end of a word part. Each one keeps its own sound, and you say them closely together. In "stop," you hear /s/ and then /t/. In "blend," you hear /b/ and then /l/. The word "plant" has a blend at each end: "pl" and "nt."
 
-Consonant blends are distinct from **consonant digraphs**, which are worth mentioning to avoid confusion. A digraph is two consonant letters that together represent **one sound**. The "ch" in "chip" makes the single sound /tʃ/. The "sh" in "shop" makes the single sound /ʃ/. The "th" in "think" makes the single sound /θ/. In a digraph, the two letters don't make their individual sounds; they make one new sound. In a blend, both letters make their individual sounds, just very quickly in sequence. This distinction matters for decoding: when you see "ch," you produce one sound; when you see "st," you produce two sounds blended together.
+A blend is different from a **consonant digraph**. A digraph is two consonant letters that make **one sound**. The "ch" in "chip" makes the sound /tʃ/. The "sh" in "shop" makes /ʃ/, and the "th" in "think" makes /θ/. The two letters do not make their own sounds. In a blend, both letters do, very quickly one after the other. So when you see "ch," you say one sound. When you see "st," you say two sounds and join them.
 
-The most common initial consonant blends in English are: bl, br, cl, cr, dr, fr, gr, pl, pr, sk, sl, sm, sn, sp, st, sw, tr, tw. Many of these share a pattern: a single consonant (like "b," "c," "d," "f," "g," "p," "s," "t," "w") followed by "l" or "r." Final blends are less diverse but still significant: nd, ng, nk, nt, st, mp, ld, lk, rd. A child who learns to recognize these patterns can decode hundreds of additional words beyond CVC: "black," "frog," "split," "string," "jump," "find," "best."
+Common blends at the start use l (bl, cl, fl, gl, pl, sl), r (br, cr, dr, fr, gr, pr, tr) or s (sc, sk, sm, sn, sp, st, sw), and there is also tw. Common blends at the end are ft, ld, lk, lp, lt, mp, nd, nk, nt, sk and st. The ng in "sing" is usually one sound, so it is a team and not a blend. The nk in "pink" is that sound and a k. Here are some words to read: "black," "frog," "split," "jump," "hand," "best."
 
-Why teach blends as an explicit pattern? Because they're a step beyond CVC, and children who have only studied CVC words might struggle. If you see "sled," you can't apply pure CVC logic — the beginning doesn't fit the "consonant" slot if you think of "consonant" as one letter. You must understand that "s" and "l" are both consonants and that they make two separate sounds. This insight requires explicit teaching. Teachers introduce blends systematically, usually starting with the most frequent initial blends, contrasting them with CVC words (e.g., "at" vs. "flat"), and practicing multiple words with the same blend. Children gradually internalize the pattern and can apply it to unfamiliar words.
+Why give blends some practice? In "sled" two consonants stand side by side, and some children lose one or stop between them. There is nothing new to learn about the letters, since "s" and "l" keep their sounds. The new part is joining them. It helps to compare words that are one letter apart, such as "led" and "sled" or "lap" and "slap." With practice, children use this in words they have never seen.
 
-The payoff is significant. With CVC words alone, a child can read "cat," "sit," "run." With consonant blends, they can read "black," "frog," "split," "stand." The number of decodable words expands dramatically. And with continued practice, blending consonants becomes automatic — the child doesn't consciously think about the "st" in "stop," they just recognize and pronounce it. This automaticity is the goal: blends should be decoded so quickly and effortlessly that they feel like single units, freeing cognitive attention for comprehension.
+Blends let you read many more words. With CVC words alone, a child can read "cat," "sit" and "run." With blends, they can read "black," "frog," "split" and "stand." With practice, joining consonants becomes automatic, and a child reads the "st" in "stop" without stopping to think. The aim is for joining the sounds to become so quick that the reader can think about the meaning. The letters still keep their own sounds.

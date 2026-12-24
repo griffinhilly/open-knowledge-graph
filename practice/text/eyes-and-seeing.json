@@ -1,0 +1,196 @@
+{
+ "title": "Eyes and seeing",
+ "intro": "We see when light comes into the eye, through the black middle, and the brain works out what is there; with no light at all, nobody sees. Eyes need care, and some people see little or not at all and find out by touch, sound, a cane or a guide dog, while glasses make things clearer.",
+ "errors": {},
+ "tasks": {
+  "eyes-in-the-mirror": {
+   "title": "Eyes in the mirror",
+   "materials": "A mirror that stands or hangs safely.",
+   "setup": "Sit side by side near a window, with the sun not in your eyes. In very dark brown eyes the black middle is hard to see, so come closer to the light.",
+   "say": "\"Show me {part} on your own eye. Point in the mirror, and do not touch.\" Ask, \"What do you think it does?\" For you, about {part}: {job}. Then try this. {test}",
+   "watch": [
+    {
+     "see": "Points to that part.",
+     "means": "Your child may know this part.",
+     "next": "Ask for one more part, in another person's eye."
+    },
+    {
+     "see": "Points to the whole eye.",
+     "means": "The parts may have no names yet.",
+     "next": "Say the name while you point to it in the mirror."
+    },
+    {
+     "see": "Reaches to touch an eye.",
+     "means": "It is so close.",
+     "next": "Say, \"Eyes are for looking. Point in the glass.\""
+    },
+    {
+     "see": "Pulls faces.",
+     "means": "That is what mirrors are for.",
+     "next": "Pull faces too, then ask, \"What do your lids do when you laugh?\""
+    }
+   ],
+   "safety": "No fingers or things near eyes. Use no loose glass, and hold a small mirror yourself. Do not look at the sun, in the mirror either."
+  },
+  "dark-box": {
+   "title": "The dark box",
+   "materials": "A box with a lid that shuts tight, {toy}, tape, and a small flashlight if you use one.",
+   "setup": "Cut a peephole as big as a coin in one end yourself. If you use a flashlight, cut a second hole in the lid and cover it. Put {toy} inside and shut the lid, out of your child's sight. Look first yourself, and tape over gaps until it is black inside.",
+   "say": "\"Look in with one eye. What do you see? Something is in there. What do we need so we can see it?\" Then {light}, and ask, \"What changed?\" For you: light came in. Without light nobody can see it, not even with very good eyes.",
+   "watch": [
+    {
+     "see": "Says it is black or dark, or \"I see nothing\".",
+     "means": "That is right: no light gets in.",
+     "next": "Say, \"Yes. Something is in there all the same. What do we need?\""
+    },
+    {
+     "see": "Says you need light, or to open it.",
+     "means": "Your child may know that seeing needs light.",
+     "next": "Ask, \"Where does our light come from at night?\""
+    },
+    {
+     "see": "Still says the box is empty, after you said something is in there.",
+     "means": "What is not seen seems not to be there.",
+     "next": "Let light in, shut it again and ask, \"Did it go away?\""
+    },
+    {
+     "see": "Says \"my eyes will get used to it\".",
+     "means": "That works in a dim room, where there is still some light.",
+     "next": "Wait a minute together, then look again."
+    },
+    {
+     "see": "Wants to put a hand in.",
+     "means": "That is another good way to find out.",
+     "next": "Let them, because feeling works in the dark."
+    }
+   ],
+   "safety": "You do the cutting. Never shine the flashlight into eyes. Smooth the edge of the peephole. The box stays on the table, never over a head. Keep the flashlight battery cover screwed shut. If a button battery is swallowed, or is in an ear or nose, go to the emergency room at once. Do not wait for signs. Hotline: 1-800-498-8666."
+  },
+  "the-black-middle": {
+   "title": "The black middle",
+   "materials": "A room with good light, and a mirror if you use one.",
+   "setup": "Look {whose}. Find the black middle of the eye first. Next, {way}.",
+   "say": "\"Watch the black middle {change}. What does it do?\" Do it three times. Then ask, \"Why might it do that?\" For you: it gets smaller when more light comes and bigger when there is less, and it does this by itself. It is quick, so look at once.",
+   "watch": [
+    {
+     "see": "Says it got smaller, or shows it with fingers.",
+     "means": "Your child has seen the change.",
+     "next": "Ask, \"What will it do if we make it darker?\""
+    },
+    {
+     "see": "Sees no change.",
+     "means": "It is quick, and hard to see in dark brown eyes.",
+     "next": "Stand nearer the window, look at a lighter eye, or watch a short video you take."
+    },
+    {
+     "see": "Says the color changed.",
+     "means": "The ring looks wider when the middle shrinks.",
+     "next": "Look at the black part only."
+    },
+    {
+     "see": "Blinks a lot or turns away.",
+     "means": "The light may be too strong.",
+     "next": "Stop, or use a softer lamp."
+    }
+   ],
+   "safety": "Never shine a light into eyes. Never use the sun. Make the room dim, not dark, so nobody falls."
+  },
+  "what-can-bear-see": {
+   "title": "What can they see",
+   "materials": "You need {toy} and {need}.",
+   "setup": "Your child sits beside you, where they can see you place the cup. Set it up like this: {start}.",
+   "say": "\"We play that {toy} can really see. What can {toy} see from there? What about the cup? How do you know?\" Then say, \"Make it so {toy} can see the cup.\" One way that works: {fix}.",
+   "watch": [
+    {
+     "see": "Works out what the toy sees, and changes it.",
+     "means": "Your child may know that others see from their own place.",
+     "next": "Sit across from your child and ask, \"What can I see that you cannot?\""
+    },
+    {
+     "see": "Says the toy sees it, because {slip}.",
+     "means": "What they see or know themselves is strong.",
+     "next": "Put your heads down beside the toy and look from there."
+    },
+    {
+     "see": "Says the toy cannot see at all, because it is a toy.",
+     "means": "That is quite right.",
+     "next": "Play it with you instead of the toy."
+    },
+    {
+     "see": "Covers the toy's eyes or their own eyes to hide.",
+     "means": "Many young children feel hidden when their eyes are covered.",
+     "next": "Ask, \"I can see your feet. What would hide all of you?\""
+    }
+   ],
+   "safety": "Use a box that is big enough to open easily, and never put it over a head.",
+   "values": {
+    "child can see it": "they can see it themselves",
+    "child knows it is in there": "they know it is in there",
+    "a toy bear": "your toy bear",
+    "a doll": "the doll"
+   }
+  },
+  "i-see-something": {
+   "title": "I see something",
+   "materials": "Nothing to gather.",
+   "setup": "Play {place}. This time {turn}. Look first yourself for something {clue}. If there is nothing, take another clue.",
+   "say": "\"I see something {clue}.\" The other one looks and points, with up to five guesses, and you give more clues if needed. Anything that fits the clue is a right guess, even if it is not the one you meant.",
+   "watch": [
+    {
+     "see": "Looks round and points to things that fit.",
+     "means": "Your child may be searching with the clue in mind.",
+     "next": "Give two clues at once."
+    },
+    {
+     "see": "Points to things that do not fit.",
+     "means": "Your child may be guessing, or the word is new.",
+     "next": "Name three things that fit it, then play again."
+    },
+    {
+     "see": "Tells you the answer at once when it is their turn.",
+     "means": "Keeping a secret is hard.",
+     "next": "Let them, and guess in great surprise."
+    },
+    {
+     "see": "Comes very close to see, screws up their eyes, or misses things far off.",
+     "means": "It may be play. This game is not an eye test.",
+     "next": "Ask a doctor about an eye check if you see it at other times too."
+    }
+   ],
+   "safety": "At a window, keep it closed or guarded, with no climbing. Never look at the sun, even with sunglasses. With a child who sees little, play it with things to touch."
+  },
+  "bears-eyes": {
+   "title": "Safe eyes",
+   "materials": "You need {who}.",
+   "setup": "Act this out: {who} is there, and {what}.",
+   "say": "\"What would you tell {who}? Why?\" Then {who} does as your child says. For you: {help}.",
+   "watch": [
+    {
+     "see": "Tells a safer way, with or without a reason.",
+     "means": "Your child may know this rule.",
+     "next": "Ask, \"What else keeps eyes safe?\""
+    },
+    {
+     "see": "Says stop, and nothing more.",
+     "means": "Your child has seen that it is wrong.",
+     "next": "Ask, \"What could {who} do instead?\""
+    },
+    {
+     "see": "Wants to do what {who} does.",
+     "means": "It looks like fun.",
+     "next": "Let {who} show the better way, and your child joins in."
+    },
+    {
+     "see": "Sees nothing wrong.",
+     "means": "Your child may not have met this yet.",
+     "next": "Say it in one sentence, then play it once more."
+    }
+   ],
+   "safety": "This is pretend only, with no real sand and no stick near faces. If a thing is stuck in an eye, or pain stays after rinsing, get medical help.",
+   "values": {
+    "a toy bear": "your toy bear",
+    "a sock puppet": "your sock puppet"
+   }
+  }
+ }
+}

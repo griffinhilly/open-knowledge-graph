@@ -1,0 +1,163 @@
+{
+ "title": "Story sums: what happens in the story",
+ "intro": "A story tells of joining, taking away, putting together or comparing, and the sum comes from what happens. The number you do not know can be at the start, in the middle or at the end.",
+ "errors": {
+  "follows-the-word": {
+   "means": "Your child may go by one word and not by the story.",
+   "next": "Play the story with blocks and ask, \"What do we not know yet?\""
+  },
+  "other-way-round": {
+   "means": "Your child may not have followed what happens in the story, or may just have picked a sum.",
+   "next": "Tell the story again slowly. Ask, \"Do we want all of them, only a part, or how many more or fewer one has?\""
+  },
+  "repeats-a-number": {
+   "means": "Your child may not have caught the question.",
+   "next": "Ask only the question again, and let your child say it back."
+  },
+  "one-off": {
+   "means": "Your child may have the right sum and a slip in counting.",
+   "next": "Count it again with blocks, touching each one once."
+  }
+ },
+ "tasks": {
+  "play-the-story": {
+   "title": "Play the story",
+   "materials": "12 large blocks, paper and a crayon.",
+   "setup": "Put the blocks in a pile. Say, \"These can be anything we want.\"",
+   "say": "Tell this slowly, twice: \"{story}\" Your child plays it with the blocks and says the answer, then says it as a sum. The answer is {t}. One sum that fits is {sum}. Another sum that uses the same numbers and the answer can be right too.",
+   "watch": [
+    {
+     "see": "Plays the story as it is told and finds {t}.",
+     "means": "Your child may follow what happens.",
+     "next": "Ask, \"Which of the numbers did we not know at first?\""
+    },
+    {
+     "see": "Finds {t} without the blocks.",
+     "means": "Your child may see it in their head, or know the sum.",
+     "next": "Ask your child to tell the story in their own words."
+    },
+    {
+     "see": "Says {w}.",
+     "means": "Your child may have {did}, without looking at what happens.",
+     "next": "Tell it once more and stop after each sentence. Then {tip}"
+    },
+    {
+     "see": "Says a number that was in the story.",
+     "means": "Your child may not have caught the question.",
+     "next": "Say only the question again. Then {tip}"
+    },
+    {
+     "see": "Lays out the first number and does not know how to go on.",
+     "means": "Some stories do not tell the first number, or ask for the middle.",
+     "next": "Help like this: {tip}"
+    },
+    {
+     "see": "Finds {t}, but says a sum other than {sum}.",
+     "means": "Your child may think of it another way. Adding up to a number is right too.",
+     "next": "Ask, \"Where is each number of your sum in the story?\""
+    }
+   ],
+   "safety": "Use large blocks, too big to swallow. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "lay out 5, add blocks one by one until there are 9; how many came?": "lay out 5 and add blocks one by one until there are 9. Ask how many came.",
+    "lay out all 11, let the 4 that came fly off again": "lay out all 11 and let the 4 that came fly off again.",
+    "lay out 10, drive 3 away, count the rest": "lay out 10, drive 3 away and count the rest.",
+    "lay out 12, take some away until 8 are left; how many went?": "lay out 12 and take some away until 8 are left. Ask how many went.",
+    "lay out the 3 that stayed, let the 5 come back": "lay out the 3 that stayed and let the 5 come back.",
+    "lay out 4 and 7, push them together, count all": "lay out 4 and 7, push them together and count them all.",
+    "lay out 9, move the 2 red ones aside; which are the blue ones?": "lay out 9 and move the 2 red ones aside. Ask which are the blue ones.",
+    "lay out 7, push 2 more to them, count all": "lay out 7, push 2 more to them and count them all."
+   }
+  },
+  "one-spoon-for-each-cup": {
+   "title": "Cups and spoons",
+   "materials": "{m}. If you do not have enough cups, paper circles do as well.",
+   "setup": "Set out {put}.",
+   "say": "Say, \"{say}\" Your child moves the real things, one spoon beside each cup. Ask, \"How can you see it?\" The answer is {ans}.",
+   "watch": [
+    {
+     "see": "Says or lays out {ans}, and shows the pairs and the ones without a partner.",
+     "means": "Your child may see a comparison as pairs and a rest.",
+     "next": "Ask it the other way: how many fewer, or how many more."
+    },
+    {
+     "see": "Says or lays out {w}.",
+     "means": "This may be the reason: {why}.",
+     "next": "Make the pairs together and ask, \"Which ones have no partner?\""
+    },
+    {
+     "see": "Counts one of the groups and stops.",
+     "means": "Your child may not have caught that two groups are compared.",
+     "next": "Hold up one cup and one spoon. Say, \"These two are a pair. Who has no partner?\""
+    },
+    {
+     "see": "Does it right with the things, but does not understand the words more than or fewer than.",
+     "means": "Words for comparing are often harder than the comparing.",
+     "next": "Ask, \"Which ones have no partner?\""
+    },
+    {
+     "see": "Starts to set the table or to play.",
+     "means": "That is a fine use of cups.",
+     "next": "Ask it as part of the game."
+    }
+   ],
+   "safety": "Use plastic cups, not glass. Use teaspoons and nothing sharp. Your child sits or stands still with a spoon, and does not walk with it in the mouth.",
+   "values": {
+    "8 plastic cups | 5 spoons": "8 plastic cups and 5 spoons",
+    "4 plastic cups | 9 spoons": "4 plastic cups and 9 spoons",
+    "10 plastic cups | 5 spoons": "10 plastic cups and 5 spoons",
+    "4 plastic cups | 10 spoons": "4 plastic cups and 10 spoons",
+    "10 plastic cups | 8 spoons": "10 plastic cups and 8 spoons",
+    "9 plastic cups | 12 spoons": "9 plastic cups and 12 spoons",
+    "10 is all the cups in the heap, or comes from adding 2; the cups are the fewer ones": "10 is all the cups in the heap, or comes from adding 2, but the cups are the fewer ones",
+    "12 is all the spoons in the heap, or comes from adding 3; the cups are the ones with more": "12 is all the spoons in the heap, or comes from adding 3, but the cups are the ones with more"
+   }
+  },
+  "a-story-with-no-numbers": {
+   "title": "No numbers yet",
+   "materials": "Nothing to get ready.",
+   "setup": "Play while cooking, walking or riding the bus. Say, \"This story has no numbers yet.\"",
+   "say": "Say, \"{blank}\" Ask, \"What is happening?\" Then say, \"I would like to know {what}.\" Ask, \"Will that be all of them, or only a part? Or what one has more than the other? How do you know?\" A good answer is {like}. Then tell it with numbers: \"{full}\" The answer is {ans}.",
+   "watch": [
+    {
+     "see": "Tells what happens and what the answer has to be like.",
+     "means": "Your child may have the story in mind before any sum.",
+     "next": "Let your child tell a story with no numbers, and you say what the answer is like."
+    },
+    {
+     "see": "Says, \"You cannot know that without numbers.\"",
+     "means": "That is right about the number.",
+     "next": "Say, \"True. What can we say about it all the same?\""
+    },
+    {
+     "see": "Makes up numbers.",
+     "means": "This is a good way to think.",
+     "next": "Ask, \"Would it also be so with other numbers?\""
+    },
+    {
+     "see": "Tells what happens, but cannot say what the answer is like.",
+     "means": "This may be a new sort of question.",
+     "next": "Show with your hands and ask, \"All of this, or just this bit?\""
+    },
+    {
+     "see": "Is right without numbers and wrong with them.",
+     "means": "The story is clear, and the sum is still hard.",
+     "next": "Use small numbers, or fingers."
+    }
+   ],
+   "safety": "While cooking, keep your child away from the stove and knives. While walking, stop at every street.",
+   "values": {
+    "all of them together: more than at the start": "that it is all of them together, so more than at the start",
+    "a part: fewer than at the start": "that it is a part, so fewer than at the start",
+    "a part: fewer than Mia has now, since Mia had some before": "that it is a part, so fewer than Mia has now, since Mia had some before",
+    "all of them together: more than are still there": "that it is all of them together, so more than are still there",
+    "a part: fewer than all the animals": "that it is a part, so fewer than all the animals",
+    "the piece that sticks out: fewer than all of the cars Ben has, since Ana has some too": "that it is the piece that sticks out, so fewer than all of the cars Ben has, since Ana has some too"
+   }
+  },
+  "hear-a-story-pick-the-number": {
+   "title": "Hear a story",
+   "about": "This checks whether your child can hear a short story and pick the missing number. A wrong answer does not tell whether the words or the sum caused the trouble."
+  }
+ }
+}

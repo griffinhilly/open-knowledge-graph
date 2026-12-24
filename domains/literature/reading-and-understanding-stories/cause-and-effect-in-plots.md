@@ -24,51 +24,61 @@ status: draft
 In stories, things happen for reasons. A cause is what makes something happen, and an effect is what happens as a result. When a character leaves the gate open (cause), the dog runs away (effect). Understanding cause and effect helps you see why the plot unfolds the way it does and makes the story feel logical instead of random.
 
 ## How It's Best Learned
-Pick an event from a story and ask two questions: "What caused this to happen?" and "What happened because of this?" Draw cause-and-effect chains linking several events together. Practice with familiar stories where the connections are clear, then try with stories where the causes are more subtle.
+Take a story you know: one you have read, heard or seen.
+
+1. Choose one event in the middle.
+2. Ask, what made that happen? Look for things people did, felt, wanted or believed, and for weather and chance.
+3. Test it. Take the cause away in your mind. Would it still have happened? If yes, it was not the cause, or not the only one.
+4. Ask, what came of it? Find two effects.
+5. Join four events with "so." Where "so" does not fit, write "then."
+6. Look for a cause that the story tells late, or never says.
+
+If you find no cause, read the page before it again, and look at what people feel. If you find three causes, keep them, because an event can have more than one. If it was only chance, say so, and ask what came of it.
 
 ## Common Misconceptions
-- Thinking cause and effect only applies to science; it is one of the most important tools for understanding stories.
-- Believing events in stories happen randomly; most events are connected by cause and effect even if the author does not spell it out.
-- Confusing the order of events with cause and effect; just because one event comes after another does not always mean the first caused the second.
+- You think it came after, so it came because of. Take the first thing away and ask if the second still happens.
+- You think what is told first is the cause. Ask which had to be there first. "Ben's feet were wet. His boot had a hole." tells the effect first.
+- You think there is one cause. Ask what else helped.
+- You think only things people do are causes. Look for a feeling, a belief, the weather, or something nobody did.
 
 ## Questions
 
 ```yaml
-- question: "What is a **cause** in a story?"
+- question: "In a story, what is a cause?"
   type: multiple-choice
-  options: ["The ending of the story", "Why something happens", "A character's favorite food", "The title of the book"]
+  options: ["Whatever is told first", "What makes something happen", "What happens at the very end", "Whatever happens just before"]
   answer: 1
-  explanation: "A cause is the reason something happens. The effect is what happens as a result."
+  explanation: "A cause makes something else happen. Being told first or coming just before is not enough."
 
-- question: "Every event in a story has a cause that made it happen."
-  type: true-false
-  answer: true
-  explanation: "True. In well-told stories, things happen because of other things. Characters' actions lead to results."
-
-- question: "If a character is lost in the woods, what might be the cause?"
-  type: multiple-choice
-  options: ["The author wanted to write something", "The character wandered off the path without paying attention", "The book is too long", "Nothing causes it—it just happens"]
-  answer: 1
-  explanation: "Characters usually get lost because they made a choice (wandered off, weren't paying attention, etc.). That choice is the cause."
-
-- question: "Effects are always good things for the character."
+- question: "If one thing happens right after another, the first one caused it."
   type: true-false
   answer: false
-  explanation: "False. Effects can be good or bad. A character's action might have a positive effect or a negative effect."
+  explanation: "The rooster crows and the sun comes up, but the sun would come up without him. Ask if the second would have happened anyway."
 
-- question: "Tell a cause-and-effect chain from a story: What happened first, and what did it cause to happen next?"
+- question: "'The bus was late. A cow stood on the road.' What is the cause?"
+  type: multiple-choice
+  options: ["The late bus", "The people waiting", "There is no cause", "The cow on the road"]
+  answer: 3
+  explanation: "The cow made the bus late, though the story tells it last."
+
+- question: "One event in a story can have more than one cause."
+  type: true-false
+  answer: true
+  explanation: "A tower can fall because of the wind, a shaky table and a missing block together."
+
+- question: "Tell a chain of three or more events from a story, or make one up. Join them with 'so'."
   type: short-answer
-  answer: "Example: Cause: The main character didn't listen to a warning. Effect: They walked into danger. That caused another character to have to rescue them."
-  explanation: "Good responses show understanding that events connect—one thing causes the next, creating the plot."
+  answer: "Example: Mr. Wu forgot the salt, so the bread tasted of nothing, so he gave it to the ducks, so more ducks came."
+  explanation: "At each 'so' ask: would the next thing have happened without it? If yes, use 'then'."
 
 ```
 
 ## Explainer
 
-**Cause and effect** is the glue that holds stories together. A cause is why something happens. An effect is what happens as a result. In *Little Red Riding Hood*, the cause is that Little Red Riding Hood talks to a stranger (the wolf) in the forest. The effect is that she gives away information about where her grandmother lives. That effect becomes a new cause, which leads to danger. One event causes the next, and the next, making the story move forward.
+**Cause and effect**: a cause makes something happen, and an effect is what happens because of it. In the old tale of *Little Red Riding Hood*, the wolf learns from the girl how to find her grandmother. Because of that, he gets there before her. An effect can be the cause of the next thing. To test a cause, take it away. If he had not learned it, would he have found the house so easily?
 
-Understanding cause and effect helps you see why characters make choices and what happens because of those choices. Maybe a character is mean to their friend (cause), and the friend won't play with them anymore (effect). Maybe it rains (cause), so a birthday party moves inside (effect). Sometimes causes are actions: "She threw the ball" (cause), "It broke the vase" (effect). Sometimes causes are emotions: "He was angry" (cause), "He yelled at everyone" (effect).
+Causes can be things people do: she threw the ball, and the vase broke. They can be weather or chance: it rained, so the party moved inside. They can be feelings or beliefs: he was angry, so he shouted. Something nobody did can be a cause: nobody shut the gate, so the goat walked out. Often there is more than one: the wind blew, the table shook and a block was missing, so the tower fell. A story can also tell the effect first: Ben's feet were wet. His boot had a hole.
 
-As you read, ask yourself: **Why did that happen? What caused it? What happened because of it?** These questions help you understand the plot deeply. You start to see that characters are not just doing random things—their choices lead to consequences. The character who tells a lie (cause) might lose their best friend's trust (effect). The character who practices hard (cause) might win the game (effect). This connection between cause and effect makes stories feel **real and believable**.
+As you read, ask: **Why did that happen? What came of it?** Be careful, because after is not the same as because. A runner wears lucky socks and wins. She also trained all winter. Which one helped? The rooster crows and the sun comes up. One day he is silent, and it comes up all the same. So test it: would it have happened anyway?
 
-In complex stories, causes and effects can chain together. One character's action causes something, which makes another character do something, which causes yet another thing to happen. By the end, one small cause at the beginning has created a whole series of effects that changed everything. When you understand cause and effect, you understand not just what happened, but *why* it mattered.
+Causes and effects can make a chain: no salt, dull bread, bread for the ducks, more ducks, visitors who come to see them. If you take one link out, some things fall away and others stay. Some things happen by chance, and then a good question is what people do about it. So you learn not only what happened, but why.

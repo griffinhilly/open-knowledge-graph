@@ -1,0 +1,163 @@
+{
+ "title": "Why we drink water",
+ "intro": "Water leaves the body all day in pee, sweat, breath and tears, and drinking puts it back. It is part of blood, helps carry food round the body, helps cool us with sweat and carries waste out as pee, and more than half of the body is water. Water is the best everyday drink and plain milk is good too, while sweet drinks hold water with a lot of sugar.",
+ "errors": {},
+ "tasks": {
+  "water-going-out": {
+   "title": "Where water goes",
+   "materials": "You need {things}.",
+   "setup": "{do}.",
+   "say": "\"Where did that water come from?\" Then ask, \"If water keeps going out, how do we put it back?\" For you: it came from inside the body, as {sign}. We drink, and there is water in food too.",
+   "watch": [
+    {
+     "see": "Says it came from inside.",
+     "means": "Your child may know the body holds water.",
+     "next": "Ask, \"How else does water get out?\" Pee and tears are good answers."
+    },
+    {
+     "see": "Says it came from the tap or the air.",
+     "means": "That is fair, since water often does.",
+     "next": "Dry it, try again and ask, \"What did you do just before it came?\""
+    },
+    {
+     "see": "Laughs about pee.",
+     "means": "It is a true answer and a funny one.",
+     "next": "Say yes, that is one of the ways."
+    },
+    {
+     "see": "Says to drink to put it back.",
+     "means": "Your child may see why we drink.",
+     "next": "Ask, \"When do you think more goes out?\""
+    }
+   ],
+   "safety": "Hold a mirror yourself. Wash hands before and after touching the mouth. Clear floor space. Stop if your child is dizzy, hot or unwell. Have a drink after moving.",
+   "values": {
+    "wipe it dry, breathe on it slowly, then touch it": "wipe it dry, let your child breathe on it slowly, then have them touch it",
+    "dance or march hard to two songs on a warm day, then pat the forehead and neck": "dance or march hard together to two songs on a warm day, then pat your child's forehead and neck with the tissue",
+    "touch your tongue with one finger": "have your child touch their tongue with one finger",
+    "sweat; if there is none, that happens, so try the mirror": "sweat (if there is none, that happens, so try the mirror)"
+   }
+  },
+  "wet-arm-dry-arm": {
+   "title": "Wet arm, dry arm",
+   "materials": "You need {wet} and {fan}.",
+   "setup": "Use lukewarm water, so the cooling comes from drying and not from cold water. Wipe one of your child's forearms with {wet} and leave the other dry. Make a little wind on both with {fan}.",
+   "say": "\"Which arm feels cooler?\" Then ask, \"When you run and get hot, what makes your skin wet? What might that do?\" For you: the wet arm feels cooler. Sweat wets the skin and cools us as it dries, and sweat is water we have drunk.",
+   "watch": [
+    {
+     "see": "Says the wet one, and links it to sweat.",
+     "means": "Your child may see one job of water in the body.",
+     "next": "Ask, \"So what does the body want after a lot of sweating?\""
+    },
+    {
+     "see": "Says the wet one only.",
+     "means": "Your child has felt it, and the link comes later.",
+     "next": "Say it next time you are both hot."
+    },
+    {
+     "see": "Says they feel the same.",
+     "means": "Your child may need more wind.",
+     "next": "Wet it again and fan longer."
+    },
+    {
+     "see": "Wants the whole arm wet.",
+     "means": "It feels good.",
+     "next": "Let your child do it, then ask."
+    }
+   ],
+   "safety": "Use lukewarm water, never hot. Fan away from faces. Wipe up spills."
+  },
+  "toys-hot-day": {
+   "title": "The toy's hot day",
+   "materials": "You need {toy}, and two cups, empty or with water.",
+   "setup": "Act out two parts of the day. In one, {toy} is {a}. In the other, {toy} is {b}. Either can come first.",
+   "say": "\"When does the toy want more water? Why?\" For you: {more}. A drink is fine at the other time too.",
+   "watch": [
+    {
+     "see": "Picks it and gives a reason such as hot, running or dry food.",
+     "means": "Your child may link water with what the body is doing.",
+     "next": "Ask, \"Can you think of a time the toy would want even more?\""
+    },
+    {
+     "see": "Gives a drink both times.",
+     "means": "That is kind, and sensible.",
+     "next": "Ask, \"Which time would the toy drink the whole cup?\""
+    },
+    {
+     "see": "Picks by the story they like.",
+     "means": "Your child is playing.",
+     "next": "Act out only the two moments again, side by side."
+    },
+    {
+     "see": "Gives the toy juice or soda.",
+     "means": "That is the drink your child thinks of.",
+     "next": "Say it is a drink too, with a lot of sugar. Water does the job for every day."
+    }
+   ],
+   "safety": "This is pretend only: your child's own drinks are never held back. Wipe up spills.",
+   "values": {
+    "playing ball, because it is hot, moving and sweating": "it wants more when playing ball, because it is hot, moving and sweating",
+    "with the crackers; melon already holds a lot of water": "it wants more with the crackers, since melon already holds a lot of water",
+    "dancing, because it is moving and getting warm": "it wants more when dancing, because it is moving and getting warm"
+   }
+  },
+  "toy-cannot-talk": {
+   "title": "A thirsty toy",
+   "materials": "You need {toy}.",
+   "setup": "{turn}. The toy needs a drink and cannot say so.",
+   "say": "Act it without words. Then ask, \"What does your body do to tell you that you need water?\" Possible answers: dry mouth, thinking of a drink, tired, hot, dark yellow pee.",
+   "watch": [
+    {
+     "see": "Names a sign from their own body.",
+     "means": "Your child may notice thirst.",
+     "next": "Ask, \"What could you do then? Who could you tell?\""
+    },
+    {
+     "see": "Says you just drink.",
+     "means": "A drink may come before your child notices thirst.",
+     "next": "Next time they gulp a cup, ask, \"What did your mouth feel like before?\""
+    },
+    {
+     "see": "Mixes it up with hunger.",
+     "means": "The two feel close.",
+     "next": "Try a drink first and see."
+    },
+    {
+     "see": "Says they are never thirsty.",
+     "means": "Busy children can miss it.",
+     "next": "Offer water with meals and in play breaks, with no pressure."
+    }
+   ],
+   "safety": "A child who is very sleepy, hardly pees, or cannot keep drinks down needs medical advice."
+  },
+  "my-own-cup": {
+   "title": "My own cup",
+   "materials": "You need {jug} with a little water, a cup and a towel.",
+   "setup": "{when}, put them where your child can reach.",
+   "say": "\"There is water when you want some.\" Let your child pour and drink as much or as little as they like. How much is up to your child.",
+   "watch": [
+    {
+     "see": "Pours and stops before the top.",
+     "means": "Your child is judging how full it is.",
+     "next": "Use a smaller cup or a fuller jug."
+    },
+    {
+     "see": "Pours too much.",
+     "means": "Stopping is the hard part.",
+     "next": "Hold the towel ready and mark a line on the cup."
+    },
+    {
+     "see": "Pours and does not drink.",
+     "means": "Pouring is the fun, or your child is not thirsty.",
+     "next": "Leave the cup there."
+    },
+    {
+     "see": "Asks for another drink.",
+     "means": "It is fine to ask.",
+     "next": "Say what there is today, and that there is always water."
+    }
+   ],
+   "safety": "Stay near while there is water. Wipe up spills. Use cool water only. Babies under about 6 months get no water unless a doctor says so. If a doctor has set how much your child drinks, follow that."
+  }
+ }
+}

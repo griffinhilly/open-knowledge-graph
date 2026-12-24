@@ -1,0 +1,169 @@
+{
+ "title": "Moving things and living things",
+ "intro": "Living and nonliving things can both move. A nonliving thing moves because of something, such as a push, a slope, wind, water, a spring or an engine, and a living thing can be still and alive. Better signs of life are that it grows, needs water and food, and its kind can have young.",
+ "errors": {
+  "machine-seems-alive": {
+   "means": "Your child may use moving as the sign of life, or may think of fuel as food.",
+   "next": "Roll a toy car. Ask who made it go, and whether it was ever a baby car."
+  },
+  "wind-mover-seems-alive": {
+   "means": "Your child may think a thing in the sky goes by itself.",
+   "next": "Blow a scrap of paper and ask what is pushing it. Then look at a flag or a cloud."
+  },
+  "missed-the-question": {
+   "means": "Your child may be going by the pictures, or may not have caught the question.",
+   "next": "Play the question again and ask your child to tell you what it asked."
+  }
+ },
+ "tasks": {
+  "movers-only": {
+   "title": "Which mover is alive",
+   "about": "This checks whether your child can pick, from things that all move, the one the question describes: hungry, has young, made by people, on wheels or pushed by the wind."
+  },
+  "why-did-it-stop": {
+   "title": "Why did it stop",
+   "materials": "What you need: {thing}.",
+   "setup": "{start}. Watch until it stops.",
+   "say": "\"What made it go? Why did it stop?\" Then ask, \"If we go away and nobody touches it, will it go again?\" For you: {why}. It does not start by itself. \"Yes, if the wind or a bump moves it\" is right too.",
+   "watch": [
+    {
+     "see": "Names what made it go.",
+     "means": "Your child may see that the movement came from outside, or from a spring somebody wound.",
+     "next": "Ask, \"What makes a bird go?\""
+    },
+    {
+     "see": "Says it got tired.",
+     "means": "It may be a joke, or your child may give things feelings.",
+     "next": "Ask, \"What would a tired cat do next? Will this do that?\""
+    },
+    {
+     "see": "Says it wanted to.",
+     "means": "Your child may be playing, or may give things wishes.",
+     "next": "Leave it alone together and wait."
+    },
+    {
+     "see": "Only wants to do it again.",
+     "means": "Trying again is how children find out.",
+     "next": "Let your child do it, then ask what they changed."
+    }
+   ],
+   "safety": "Small things are a choking risk for a child under 3 or one who mouths things. With water, stay beside the bowl and empty it after."
+  },
+  "not-moving-now": {
+   "title": "Still, but alive",
+   "materials": "Nothing to gather.",
+   "setup": "Show {who}: {show}, and stay quite still. {way}.",
+   "say": "\"Think of a real one, not me pretending. It is not moving at all. Is a real one alive, or not? What makes you think so?\" For you: it is alive, because {reasons}.",
+   "watch": [
+    {
+     "see": "Says yes, with a reason such as breathing, eating or growing.",
+     "means": "Your child may go by what living things do, and not only by moving.",
+     "next": "Ask about {other}: \"It is still too. Alive or not?\""
+    },
+    {
+     "see": "Says it is alive because it will wake up or move later.",
+     "means": "That is a sound start for animals.",
+     "next": "Ask, \"What about something alive that never walks, such as grass?\""
+    },
+    {
+     "see": "Says a real one is not alive.",
+     "means": "Your child may use moving as the sign of life.",
+     "next": "{look}"
+    },
+    {
+     "see": "Says no, you are only pretending.",
+     "means": "Your child is right about you.",
+     "next": "Say, \"Yes, I am playing. And a real one?\""
+    },
+    {
+     "see": "Talks about an animal or person who died.",
+     "means": "This is a real and serious thought.",
+     "next": "Leave the game. Listen, and answer simply and truly."
+    }
+   ],
+   "safety": "Watch real animals from a distance. Do not wake or touch them.",
+   "values": {
+    "watch a resting pet or bird, or your own chest: what is still going on?": "Watch a resting pet or bird, or your own chest, and ask, \"What is still going on?\"",
+    "find a resting snail or bug, wait and watch": "Find a resting snail or bug, then wait and watch.",
+    "look on a tree for buds, new leaves or fallen seeds": "Look on a tree for buds, new leaves or fallen seeds."
+   }
+  },
+  "toy-says-it-is-alive": {
+   "title": "A toy gets it wrong",
+   "materials": "You need {toy}.",
+   "setup": "Look at {mover} outside or in a book, or only talk about it.",
+   "say": "Speak for the toy: \"Look, {mover} is moving, so it must be alive.\" Then ask your child, \"What would you tell the toy?\" For you: it is not alive; {cause}.",
+   "watch": [
+    {
+     "see": "Says what makes it move.",
+     "means": "Your child may know that things can be moved from outside.",
+     "next": "Have the toy ask, \"Then how can I tell if something is alive?\""
+    },
+    {
+     "see": "Says it does not eat, grow or have babies.",
+     "means": "Your child may have better signs than moving.",
+     "next": "Have the toy ask about a tree: \"It does not walk. Is that alive?\""
+    },
+    {
+     "see": "Agrees with the toy.",
+     "means": "Moving may be the sign of life for now, or your child is being nice to the toy.",
+     "next": "Ask, \"What does it eat? Was it ever little, with a mother?\""
+    },
+    {
+     "see": "Says no, but gives no reason.",
+     "means": "The knowing often comes before the words.",
+     "next": "Offer two reasons: it eats lunch, or something pushes it."
+    }
+   ],
+   "safety": "Outdoors, hold hands near streets and stay back from water."
+  },
+  "be-the-real-one": {
+   "title": "Toy and real one",
+   "materials": "Nothing to gather.",
+   "setup": "Clear a space.",
+   "say": "\"Be {thing}.\" Then say, \"Now be {animal}.\" Ask, \"What can {animal} do that {thing} can never do? Show me.\" Possible answers: eat, sleep, breathe, grow, have young, get sick, heal, feel pain.",
+   "watch": [
+    {
+     "see": "Shows or says eating, growing, having young, healing or feeling pain.",
+     "means": "Your child may know what sets a living thing apart.",
+     "next": "Let your child give you a pair to act."
+    },
+    {
+     "see": "Shows only two ways of moving.",
+     "means": "Moving is what children notice first.",
+     "next": "Ask, \"Is {animal} hungry? Is {thing}?\""
+    },
+    {
+     "see": "Names a sound or a move, such as bark, sing, fly or swim.",
+     "means": "That is true of {animal}. Some toys and machines do such things too, so it does not settle it.",
+     "next": "Ask, \"Could a toy be made that does that? What could it still never do?\""
+    },
+    {
+     "see": "Gives the toy or machine feelings or food.",
+     "means": "Pretending is fine in play.",
+     "next": "Ask, \"And in real life?\""
+    },
+    {
+     "see": "Likes one part and stays with it.",
+     "means": "The acting is the fun.",
+     "next": "Join in, and ask one question at the end."
+    }
+   ],
+   "safety": "Clear floor space. No climbing on furniture or jumping off it."
+  }
+ },
+ "lines": {
+  "all-move-hungry": "All of these can move. Which one gets hungry? Tap it.",
+  "all-move-hungry.why": "An animal needs food. Wind, a machine or a person moves the others. They are never hungry.",
+  "all-move-babies": "All of these can move. Which kind can have babies? Tap it.",
+  "all-move-babies.why": "Animals can have young that grow up. Things people made cannot. Clouds cannot.",
+  "all-move-made": "All of these can move. Which one was made by people? Tap it.",
+  "all-move-made.why": "People made cars, buses, bicycles and kites. Nobody built a cloud or an animal.",
+  "all-move-wheels": "All of these can move. Which one rolls on wheels? Tap it.",
+  "all-move-wheels.why": "Cars, buses and bicycles roll on wheels. Something has to make the wheels turn.",
+  "all-move-ride": "All of these can move. Which one do people ride on the road? Tap it.",
+  "all-move-ride.why": "People ride buses and bicycles. A driver or a rider makes them go.",
+  "all-move-wind": "All of these can move. Which one does the wind push in the sky? Tap it.",
+  "all-move-wind.why": "The wind pushes kites and clouds. They do not go by themselves."
+ }
+}

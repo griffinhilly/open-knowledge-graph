@@ -1,0 +1,565 @@
+{
+ "topic": "area-of-irregular-shapes-3rd",
+ "understand": {
+  "any": "every flat shape has an area, also one with curves",
+  "between": "the squares wholly inside are the least it can be, all squares it touches the most; the area lies between",
+  "halves": "two half squares make one whole; other bits can be paired too",
+  "cut": "a shape made of rectangles can be cut into them, or filled up to one and the extra part taken away",
+  "about": "with curves the answer is about so many, and that is fine"
+ },
+ "can": {
+  "halves": {
+   "claim": "produce",
+   "does": "adds whole and half squares"
+  },
+  "parts": {
+   "claim": "produce",
+   "does": "finds the area of a shape made of two rectangles or with a corner cut off"
+  },
+  "estimate": {
+   "claim": "transfer",
+   "does": "estimates the area of a real thing between a least and a most"
+  },
+  "two-ways": {
+   "claim": "explain",
+   "does": "finds the area of an L in two ways and compares"
+  },
+  "design": {
+   "claim": "produce",
+   "does": "draws a shape with a given area"
+  }
+ },
+ "errors": {
+  "counts-halves-as-wholes": {
+   "looks": "counts each half square as a whole one",
+   "suggests": "may count pieces, not how much they cover",
+   "next": "color two halves: how many whole squares is that?"
+  },
+  "leaves-the-halves-out": {
+   "looks": "counts only the whole squares",
+   "suggests": "may think that a half does not count",
+   "next": "ask: is this bit inside the shape?"
+  },
+  "slips-in-the-count": {
+   "looks": "close, but not the right number",
+   "suggests": "may slip while adding",
+   "next": "write down each part, then add"
+  },
+  "adds-the-sides": {
+   "looks": "adds the lengths of the sides",
+   "suggests": "may mix up area and the way around",
+   "next": "draw one of the rectangles and count its squares"
+  },
+  "leaves-a-part-out": {
+   "looks": "gives the first rectangle only",
+   "suggests": "may stop after the first step",
+   "next": "ask: which part of the shape is not counted yet?"
+  },
+  "forgets-the-cut": {
+   "looks": "gives the full rectangle",
+   "suggests": "may forget the part that is gone",
+   "next": "draw it and cross out the corner"
+  },
+  "adds-the-cut": {
+   "looks": "adds the corner, though it is cut off",
+   "suggests": "may add because there are two parts",
+   "next": "ask: is the shape larger or smaller after the cut?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "wholes-and-halves",
+   "can": "halves",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "halves",
+    "items": [
+     {
+      "id": "w9h6",
+      "show": "9 whole squares and 6 half squares",
+      "a": "12 squares",
+      "no": {
+       "15 squares": "counts-halves-as-wholes",
+       "9 squares": "leaves-the-halves-out"
+      }
+     },
+     {
+      "id": "w7h4",
+      "show": "7 whole squares and 4 half squares",
+      "a": "9 squares",
+      "no": {
+       "11 squares": "counts-halves-as-wholes",
+       "10 squares": "slips-in-the-count"
+      }
+     },
+     {
+      "id": "w12h8",
+      "show": "12 whole squares and 8 half squares",
+      "a": "16 squares",
+      "no": {
+       "12 squares": "leaves-the-halves-out",
+       "15 squares": "slips-in-the-count"
+      }
+     },
+     {
+      "id": "w5h6",
+      "show": "5 whole squares and 6 half squares",
+      "a": "8 squares",
+      "no": {
+       "11 squares": "counts-halves-as-wholes",
+       "5 squares": "leaves-the-halves-out"
+      }
+     },
+     {
+      "id": "w10h2",
+      "show": "10 whole squares and 2 half squares",
+      "a": "11 squares",
+      "no": {
+       "12 squares": "counts-halves-as-wholes",
+       "13 squares": "slips-in-the-count"
+      }
+     },
+     {
+      "id": "w8h8",
+      "show": "8 whole squares and 8 half squares",
+      "a": "12 squares",
+      "no": {
+       "8 squares": "leaves-the-halves-out",
+       "11 squares": "slips-in-the-count"
+      }
+     },
+     {
+      "id": "w6h4",
+      "show": "6 whole squares and 4 half squares",
+      "a": "8 squares",
+      "no": {
+       "10 squares": "counts-halves-as-wholes",
+       "6 squares": "leaves-the-halves-out"
+      }
+     },
+     {
+      "id": "w11h6",
+      "show": "11 whole squares and 6 half squares",
+      "a": "14 squares",
+      "no": {
+       "17 squares": "counts-halves-as-wholes",
+       "15 squares": "slips-in-the-count"
+      }
+     },
+     {
+      "id": "w14h4",
+      "show": "14 whole squares and 4 half squares",
+      "a": "16 squares",
+      "no": {
+       "14 squares": "leaves-the-halves-out",
+       "15 squares": "slips-in-the-count"
+      }
+     },
+     {
+      "id": "w4h10",
+      "show": "4 whole squares and 10 half squares",
+      "a": "9 squares",
+      "no": {
+       "14 squares": "counts-halves-as-wholes",
+       "4 squares": "leaves-the-halves-out"
+      }
+     },
+     {
+      "id": "w15h6",
+      "show": "15 whole squares and 6 half squares",
+      "a": "18 squares",
+      "no": {
+       "21 squares": "counts-halves-as-wholes",
+       "19 squares": "slips-in-the-count"
+      }
+     },
+     {
+      "id": "w3h8",
+      "show": "3 whole squares and 8 half squares",
+      "a": "7 squares",
+      "no": {
+       "3 squares": "leaves-the-halves-out",
+       "6 squares": "slips-in-the-count"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "put-on-and-cut-off",
+   "can": "parts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "parts",
+    "items": [
+     {
+      "id": "join-4325",
+      "show": "Two rectangles are put side by side: 4 by 3 squares and 2 by 5 squares.",
+      "a": "22 squares",
+      "no": {
+       "14 squares": "adds-the-sides",
+       "12 squares": "leaves-a-part-out",
+       "20 squares": "slips-in-the-count"
+      }
+     },
+     {
+      "id": "join-6233",
+      "show": "Two rectangles are put side by side: 6 by 2 squares and 3 by 3 squares.",
+      "a": "21 squares",
+      "no": {
+       "14 squares": "adds-the-sides",
+       "12 squares": "leaves-a-part-out",
+       "24 squares": "slips-in-the-count"
+      }
+     },
+     {
+      "id": "join-5423",
+      "show": "Two rectangles are put side by side: 5 by 4 squares and 2 by 3 squares.",
+      "a": "26 squares",
+      "no": {
+       "14 squares": "adds-the-sides",
+       "20 squares": "leaves-a-part-out",
+       "24 squares": "slips-in-the-count"
+      }
+     },
+     {
+      "id": "join-7243",
+      "show": "Two rectangles are put side by side: 7 by 2 squares and 4 by 3 squares.",
+      "a": "26 squares",
+      "no": {
+       "16 squares": "adds-the-sides",
+       "14 squares": "leaves-a-part-out",
+       "30 squares": "slips-in-the-count"
+      }
+     },
+     {
+      "id": "join-3316",
+      "show": "Two rectangles are put side by side: 3 by 3 squares and 1 by 6 squares.",
+      "a": "15 squares",
+      "no": {
+       "13 squares": "adds-the-sides",
+       "9 squares": "leaves-a-part-out",
+       "14 squares": "slips-in-the-count"
+      }
+     },
+     {
+      "id": "cut-6523",
+      "show": "A rectangle of 6 by 5 squares. A corner of 2 by 3 squares is cut off.",
+      "a": "24 squares",
+      "no": {
+       "30 squares": "forgets-the-cut",
+       "36 squares": "adds-the-cut",
+       "26 squares": "slips-in-the-count"
+      }
+     },
+     {
+      "id": "cut-8432",
+      "show": "A rectangle of 8 by 4 squares. A corner of 3 by 2 squares is cut off.",
+      "a": "26 squares",
+      "no": {
+       "32 squares": "forgets-the-cut",
+       "38 squares": "adds-the-cut",
+       "24 squares": "slips-in-the-count"
+      }
+     },
+     {
+      "id": "cut-5513",
+      "show": "A rectangle of 5 by 5 squares. A corner of 1 by 3 squares is cut off.",
+      "a": "22 squares",
+      "no": {
+       "25 squares": "forgets-the-cut",
+       "28 squares": "adds-the-cut",
+       "23 squares": "slips-in-the-count"
+      }
+     },
+     {
+      "id": "cut-7642",
+      "show": "A rectangle of 7 by 6 squares. A corner of 4 by 2 squares is cut off.",
+      "a": "34 squares",
+      "no": {
+       "42 squares": "forgets-the-cut",
+       "50 squares": "adds-the-cut",
+       "32 squares": "slips-in-the-count"
+      }
+     },
+     {
+      "id": "cut-10321",
+      "show": "A rectangle of 10 by 3 squares. A corner of 2 by 1 squares is cut off.",
+      "a": "28 squares",
+      "no": {
+       "30 squares": "forgets-the-cut",
+       "32 squares": "adds-the-cut",
+       "29 squares": "slips-in-the-count"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "least-and-most",
+   "can": "estimate",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "th": "the bottom of a cup",
+      "x": "all curves",
+      "s": "a plastic cup or a mug that is empty and cool"
+     },
+     {
+      "th": "a mitten or a sock",
+      "x": "a mix of long bits and bends",
+      "s": "hold it still with one hand"
+     },
+     {
+      "th": "a leaf",
+      "x": "a mix of points and curves",
+      "s": "only from a plant you know is safe; wash hands after"
+     },
+     {
+      "th": "a toy car or another small toy",
+      "x": "a mix of straight and curved parts",
+      "s": "nothing with a sharp edge"
+     }
+    ]
+   },
+   "materials": "squared paper with small squares | pencil and two colors | {th}",
+   "setup": "put it flat on squared paper and trace around it; its outline is {x} | it should cover at least 10 squares; if not, take something larger | {s}",
+   "ask": "ask first: about how many squares does it cover? write the guess down | then: count the squares that are wholly inside: that is the least | add all squares that the line cuts through: that is the most | ask: where between the two do you think it is? how can you get closer? | answer: the least plus about half of the cut squares, or pair a large bit with a small one",
+   "watch": [
+    {
+     "see": "pairs bits to make whole squares, says about",
+     "means": "may see that an estimate can be a good answer",
+     "next": "ask: would smaller squares bring you closer? why?"
+    },
+    {
+     "see": "counts every cut square as a whole",
+     "means": "that is the most, more than the real area",
+     "next": "ask: how much of this square is inside?"
+    },
+    {
+     "see": "wants one exact number",
+     "means": "normal | a curve does not give one here",
+     "next": "say: tell me a number that is surely too small, and one that is surely too large"
+    },
+    {
+     "see": "counts along the line, not inside",
+     "means": "may look for the way around",
+     "next": "color the inside, then count what is colored"
+    }
+   ],
+   "safety": "pencil points away from faces | leaf: nothing in the mouth, no berries, nothing from beside a busy road"
+  },
+  {
+   "id": "two-ways-for-an-l",
+   "can": "two-ways",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "W": 6,
+      "H": 5,
+      "mw": 3,
+      "mh": 2,
+      "s": "3 rows of 6 and 2 rows of 3: 18 + 6",
+      "f": "the full rectangle less the missing corner: 30 − 6",
+      "t": 24,
+      "full": 30
+     },
+     {
+      "W": 7,
+      "H": 4,
+      "mw": 2,
+      "mh": 3,
+      "s": "1 row of 7 and 3 rows of 5: 7 + 15",
+      "f": "the full rectangle less the missing corner: 28 − 6",
+      "t": 22,
+      "full": 28
+     },
+     {
+      "W": 5,
+      "H": 6,
+      "mw": 3,
+      "mh": 4,
+      "s": "2 rows of 5 and 4 rows of 2: 10 + 8",
+      "f": "the full rectangle less the missing corner: 30 − 12",
+      "t": 18,
+      "full": 30
+     },
+     {
+      "W": 8,
+      "H": 5,
+      "mw": 5,
+      "mh": 3,
+      "s": "2 rows of 8 and 3 rows of 3: 16 + 9",
+      "f": "the full rectangle less the missing corner: 40 − 15",
+      "t": 25,
+      "full": 40
+     }
+    ]
+   },
+   "materials": "squared paper | pencil",
+   "setup": "draw a shape like an L: {W} squares wide and {H} high, with a corner {mw} wide and {mh} high missing at the top right",
+   "ask": "say: find its area without counting every square | then: find it in another way and compare | ask: which way did you like better? why must both give the same? | answer: {t} squares | {s} | or {f}",
+   "watch": [
+    {
+     "see": "cuts it into two rectangles",
+     "means": "may use what is known for a new shape",
+     "next": "ask: can you cut it in another direction?"
+    },
+    {
+     "see": "fills it up to a full rectangle, takes the corner away",
+     "means": "a clever way",
+     "next": "ask: when is that quicker than cutting?"
+    },
+    {
+     "see": "says {full}",
+     "means": "may multiply the longest sides",
+     "next": "ask: is there anything in this corner?"
+    },
+    {
+     "see": "counts every square",
+     "means": "right | good for checking",
+     "next": "ask: how many are in this row? which other rows are like it?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "make-me-one",
+   "can": "design",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 8,
+      "h": 4,
+      "w": 6
+     },
+     {
+      "n": 10,
+      "h": 2,
+      "w": 9
+     },
+     {
+      "n": 7,
+      "h": 6,
+      "w": 4
+     },
+     {
+      "n": 12,
+      "h": 8,
+      "w": 8
+     }
+    ]
+   },
+   "materials": "squared paper | pencil | ruler, if wanted",
+   "setup": "show how a slanted line from corner to corner cuts a square in half",
+   "ask": "say: draw a shape in one piece that covers {n} squares, with {h} half squares in it | then: check it by counting | ask: could someone else draw a very different one? | answer: {w} whole squares and {h} halves; many shapes are right",
+   "watch": [
+    {
+     "see": "plans the whole squares first, then adds halves",
+     "means": "may know that {h} halves are worth less than {h} squares",
+     "next": "say: now the same area with no halves"
+    },
+    {
+     "see": "draws {n} whole squares and {h} halves on top",
+     "means": "may count the halves as extra",
+     "next": "ask: how much is it now, with the halves?"
+    },
+    {
+     "see": "has a different number after checking",
+     "means": "normal in designing",
+     "next": "ask: what could you add or take away?"
+    },
+    {
+     "see": "draws two shapes that touch only at a corner",
+     "means": "worth talking about",
+     "next": "agree that sides must touch, or allow it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the way around the shape": "perimeter-finding-3rd",
+  "rows and columns in a rectangle": "area-by-unit-squares-3rd",
+  "formulas for triangles": "later pages"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/MS/teachers/1/1/3/index.html",
+  "https://par.nsf.gov/servlets/purl/10134270",
+  "https://www.doe.virginia.gov/home/showpublisheddocument/63603/638893727171700000 (summary only)"
+ ],
+ "lines": {
+  "halves.w9h6": "How much is that altogether?",
+  "halves.w9h6.why": "two halves make one whole, so 6 halves are 3 wholes; 9 + 3 = 12",
+  "halves.w7h4": "How much is that altogether?",
+  "halves.w7h4.why": "two halves make one whole, so 4 halves are 2 wholes; 7 + 2 = 9",
+  "halves.w12h8": "How much is that altogether?",
+  "halves.w12h8.why": "two halves make one whole, so 8 halves are 4 wholes; 12 + 4 = 16",
+  "halves.w5h6": "How much is that altogether?",
+  "halves.w5h6.why": "two halves make one whole, so 6 halves are 3 wholes; 5 + 3 = 8",
+  "halves.w10h2": "How much is that altogether?",
+  "halves.w10h2.why": "two halves make one whole, so 2 halves are 1 wholes; 10 + 1 = 11",
+  "halves.w8h8": "How much is that altogether?",
+  "halves.w8h8.why": "two halves make one whole, so 8 halves are 4 wholes; 8 + 4 = 12",
+  "halves.w6h4": "How much is that altogether?",
+  "halves.w6h4.why": "two halves make one whole, so 4 halves are 2 wholes; 6 + 2 = 8",
+  "halves.w11h6": "How much is that altogether?",
+  "halves.w11h6.why": "two halves make one whole, so 6 halves are 3 wholes; 11 + 3 = 14",
+  "halves.w14h4": "How much is that altogether?",
+  "halves.w14h4.why": "two halves make one whole, so 4 halves are 2 wholes; 14 + 2 = 16",
+  "halves.w4h10": "How much is that altogether?",
+  "halves.w4h10.why": "two halves make one whole, so 10 halves are 5 wholes; 4 + 5 = 9",
+  "halves.w15h6": "How much is that altogether?",
+  "halves.w15h6.why": "two halves make one whole, so 6 halves are 3 wholes; 15 + 3 = 18",
+  "halves.w3h8": "How much is that altogether?",
+  "halves.w3h8.why": "two halves make one whole, so 8 halves are 4 wholes; 3 + 4 = 7",
+  "parts.join-4325": "How large is the whole shape?",
+  "parts.join-4325.why": "4 × 3 = 12 and 2 × 5 = 10; together 22",
+  "parts.join-6233": "How large is the whole shape?",
+  "parts.join-6233.why": "6 × 2 = 12 and 3 × 3 = 9; together 21",
+  "parts.join-7243": "How large is the whole shape?",
+  "parts.join-7243.why": "7 × 2 = 14 and 4 × 3 = 12; together 26",
+  "parts.join-3316": "How large is the whole shape?",
+  "parts.join-3316.why": "3 × 3 = 9 and 1 × 6 = 6; together 15",
+  "parts.cut-8432": "How large is the shape now?",
+  "parts.cut-8432.why": "8 × 4 = 32, less 3 × 2 = 6; 26 are left",
+  "parts.cut-5513": "How large is the shape now?",
+  "parts.cut-5513.why": "5 × 5 = 25, less 1 × 3 = 3; 22 are left",
+  "parts.cut-7642": "How large is the shape now?",
+  "parts.cut-7642.why": "7 × 6 = 42, less 4 × 2 = 8; 34 are left",
+  "parts.cut-10321": "How large is the shape now?",
+  "parts.cut-10321.why": "10 × 3 = 30, less 2 × 1 = 2; 28 are left",
+  "parts.join-5423": "How large is the whole shape?",
+  "parts.join-5423.why": "5 × 4 = 20 and 2 × 3 = 6; together 26",
+  "parts.cut-6523": "How large is the shape now?",
+  "parts.cut-6523.why": "6 × 5 = 30, less 2 × 3 = 6; 24 are left"
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "title": "Reading body language",
+ "intro": "People also send news with posture, hands, face, distance and voice. Each sign can come from many things, so your learner practices saying what they see and then asking.",
+ "errors": {
+  "takes-a-guess-for-a-sight": {
+   "means": "Guesses come so fast that they may look like sights.",
+   "next": "Ask, \"What would a camera show?\""
+  },
+  "does-not-trust-a-sight": {
+   "means": "The child may be thinking of what it means.",
+   "next": "Ask, \"Could you point to it, or hear it on a recording?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "camera-or-guess": {
+   "title": "Camera or guess",
+   "about": "Checks whether the child can tell what can be seen or heard from a guess."
+  },
+  "five-reasons": {
+   "title": "Five reasons",
+   "materials": "Nothing",
+   "setup": "You do this and hold it for a few breaths: {does}.",
+   "say": "Ask, \"What do you see? Say only what a camera would see.\" Then ask, \"How many reasons can you find? Try for five.\" They could be: {why}. Ask, \"What would you need to know to choose between them?\" Then swap. The child takes a posture, you find reasons, and the child tells which was right or makes one up.",
+   "watch": [
+    {
+     "see": "Finds reasons in the body, in the place and in feelings.",
+     "means": "The child sees that one sign can have many causes.",
+     "next": "Ask, \"Which are we most likely to forget?\""
+    },
+    {
+     "see": "Finds only feelings.",
+     "means": "Feelings come to mind first.",
+     "next": "Ask, \"What if it is about the weather, or a shoe?\""
+    },
+    {
+     "see": "Is sure of one.",
+     "means": "The first idea sticks.",
+     "next": "Say, \"It could be. Now find one that is quite different.\""
+    },
+    {
+     "see": "Sees nothing special.",
+     "means": "That is fine. Not everyone goes by such signs.",
+     "next": "Say what you see yourself, and go on together."
+    }
+   ],
+   "safety": "Do not guess about a real person who is in the room.",
+   "values": {
+    "a song in the head, waiting, cold feet, nervous, always does it": "a song in the head, waiting, cold feet, feeling nervous or simply a habit"
+   }
+  },
+  "sound-off": {
+   "title": "Sound off",
+   "materials": "A film or show that is fit for the child and new to them, paper and a pencil",
+   "setup": "Choose a scene of about a minute where two people talk. Turn the sound off.",
+   "say": "Ask the child to bet on paper: \"What are they talking about? How is it for each of them? Are you a little sure, or quite sure?\" Then watch it again, sound {how}. Compare. Ask, \"What fooled us? What did the words tell that the bodies did not?\"",
+   "watch": [
+    {
+     "see": "The bet was far off.",
+     "means": "That is usual. It shows how much words carry.",
+     "next": "Ask, \"What did you go by?\""
+    },
+    {
+     "see": "The bet was close.",
+     "means": "Actors show more than people do.",
+     "next": "Say, \"These are actors. At school it is harder.\""
+    },
+    {
+     "see": "Does not know and makes no bet.",
+     "means": "That is fair.",
+     "next": "Ask only, \"Who talks more? Who comes closer?\""
+    },
+    {
+     "see": "Finds the acting odd.",
+     "means": "The child sees that it is made for viewers.",
+     "next": "Ask, \"How would you do it for real?\""
+    }
+   ]
+  },
+  "see-say-ask": {
+   "title": "See, say, ask",
+   "materials": "Nothing",
+   "setup": "You are {who} and you {does}. What is really the matter, and you do not tell it at first: {truth}.",
+   "say": "The child is a friend. Ask them to say what they can see, then to ask one question, such as \"{such}\" You answer, \"{says}\" The child finds something fitting to do. Say, \"Asking once is kind. Asking five times is not.\"",
+   "watch": [
+    {
+     "see": "Says what they see and asks.",
+     "means": "The child checks the guess.",
+     "next": "Ask, \"What did you think at first?\""
+    },
+    {
+     "see": "Tells you how you feel, such as \"You are angry.\"",
+     "means": "The child is sure of the guess.",
+     "next": "Say, as {who}, \"Am I? Ask me.\""
+    },
+    {
+     "see": "Leaves you in peace.",
+     "means": "That can be right too.",
+     "next": "Say, as {who}, \"Thanks. I will come when I am ready.\""
+    },
+    {
+     "see": "Asks again and again.",
+     "means": "The child wants to help.",
+     "next": "Say, as {who}, \"I said not now.\" Then ask what that could mean."
+    },
+    {
+     "see": "Does nothing.",
+     "means": "The child may not have seen it, or may not know what to do.",
+     "next": "Say, \"You can always ask: do you want company, or quiet?\""
+    }
+   ],
+   "values": {
+    "say I am fine in a flat voice": "say \"I am fine\" in a flat voice"
+   },
+   "safety": "If you fear that someone is hurt or in danger, \"I do not want to talk about it\" is not the end. Tell a grown-up you trust. Say to the child, \"If someone scares you, you need not ask. Go away and tell me.\""
+  },
+  "how-to-read-me": {
+   "title": "How to read me",
+   "materials": "Paper and a pencil",
+   "setup": "Choose a time {when}. You write yours first, something true and small.",
+   "say": "\"Write or draw: When I {sign}, it often means ... It does not mean ...\" You may show it to people who should know. The child may write one, several or none. Then read each other's and say, \"Good to know.\"",
+   "watch": [
+    {
+     "see": "Writes one that surprises you.",
+     "means": "You had read it in another way.",
+     "next": "Say, \"Thank you. I had thought something else.\""
+    },
+    {
+     "see": "Does not know.",
+     "means": "It is hard to see from inside.",
+     "next": "Ask if you may say what you have seen. The child decides if it is right."
+    },
+    {
+     "see": "Writes \"Leave me alone when ...\"",
+     "means": "That is clear and useful.",
+     "next": "Do it."
+    },
+    {
+     "see": "Has been told off for looking away or moving.",
+     "means": "Others took it for rudeness.",
+     "next": "Offer to tell the teacher what it means, if the child wants."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Nobody has to change how they look, move or smile.",
+   "values": {
+    "a quiet evening": "on a quiet evening"
+   }
+  }
+ },
+ "lines": {
+  "cam": "Could a camera or a recorder catch this, or is it a guess? Tap one. Then tap the check mark.",
+  "cam.see": "You could point to it, or hear it on a recording.",
+  "cam.guess": "It is about what goes on inside a person. Many things can look just like it, so you would have to ask."
+ }
+}

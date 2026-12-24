@@ -1,0 +1,554 @@
+{
+ "topic": "trees-vs-herbs",
+ "understand": {
+  "key": "look at the stem first: wood or no wood; then one main trunk or many stems; height comes last",
+  "tree": "tree: wood, usually one main trunk, tall when grown (one guide: more than about 13 feet, 4 meters)",
+  "shrub": "shrub: wood, usually several stems from near the ground, lower than a tree",
+  "herb": "herb, for a plant scientist: no wood above the ground; soft stem; may live one summer or many years; the kitchen word means something else",
+  "young": "a tree seedling is a tree, though it is small and still soft",
+  "fuzzy": "there is no sharp line; the groups are useful, not a law; bamboo, palms and bananas do not fit well"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "sorts plants by their stem and way of growing, not by height"
+  },
+  "clue": {
+   "claim": "explain",
+   "does": "decides from a description and gives the reason"
+  },
+  "touch": {
+   "claim": "transfer",
+   "does": "finds out about real plants by looking and feeling"
+  },
+  "stiff": {
+   "claim": "explain",
+   "does": "finds out that a soft stem is held up by water, a twig by wood"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "argues both sides of a hard case"
+  }
+ },
+ "errors": {
+  "does-not-see-what-wood-does": {
+   "looks": "names water, leaves or bark, not wood",
+   "suggests": "may not know that wood is added layer by layer and carries the weight",
+   "next": "look at the end of a cut log or a wooden board together: where are the rings?"
+  },
+  "goes-by-flowers": {
+   "looks": "calls a woody plant with flowers a herb",
+   "suggests": "may think of flowers as soft garden plants",
+   "next": "ask: does it lose its stems in winter, or do they stay?"
+  },
+  "goes-by-height": {
+   "looks": "calls a tall plant a tree, or a low one a herb",
+   "suggests": "may go by height, the most common way to sort plants",
+   "next": "ask: is there wood in the stem? what is left of it in winter?"
+  },
+  "mixes-tree-and-shrub": {
+   "looks": "knows that there is wood, but mixes up tree and shrub",
+   "suggests": "may not look at the number of stems",
+   "next": "ask: is there one main trunk, or are there many stems from the ground?"
+  },
+  "takes-the-kitchen-meaning": {
+   "looks": "goes by the kitchen word herb",
+   "suggests": "may know herb only as something for cooking",
+   "next": "say: the same word has two meanings; here we ask about wood"
+  },
+  "thinks-it-is-dead-in-winter": {
+   "looks": "says a plant without green is dead",
+   "suggests": "may not think of the roots",
+   "next": "ask: what is still under the ground?"
+  },
+  "thinks-wood-is-for-the-old": {
+   "looks": "thinks the difference is age or thirst",
+   "suggests": "may think that herbs turn into trees",
+   "next": "ask: could an old daisy become a tree?"
+  },
+  "wrong-group": {
+   "looks": "chooses another group",
+   "suggests": "may not know this plant",
+   "next": "look at a photo of the whole plant: how many stems, and is there bark?"
+  }
+ },
+ "lines": {
+  "plant-kind": "go by the stem of the plant. is it a tree, a shrub or an herb?",
+  "plant-kind.tree": "this kind has wood and usually one main trunk, and grows tall; a young one is still a tree",
+  "plant-kind.shrub": "it has wood, usually several stems from near the ground, and stays lower than a tree",
+  "plant-kind.herb": "there is no wood in its stem above the ground, no matter how tall it gets",
+  "plant-clue.sunflower": "why is it not a tree?",
+  "plant-clue.sunflower.why": "wood stays and grows on year after year; this stem lasts one summer",
+  "plant-clue.small-oak": "what is it?",
+  "plant-clue.small-oak.why": "the kind counts; a small oak will not stay small",
+  "plant-clue.banana": "what is the plant?",
+  "plant-clue.banana.why": "its trunk is made of the lower ends of leaves; it dies down after fruiting, and new shoots come up",
+  "plant-clue.rosemary": "what would a plant scientist call it?",
+  "plant-clue.rosemary.why": "the kitchen word is about flavor; the plant word is about wood",
+  "plant-clue.winter-herb": "what does this tell you?",
+  "plant-clue.winter-herb.why": "many herbs die down to the roots and come back; only some live for one summer",
+  "plant-clue.hedge": "what is it?",
+  "plant-clue.hedge.why": "wood says tree or shrub; many stems and a low height say shrub",
+  "plant-clue.stump": "what made the rings?",
+  "plant-clue.stump.why": "where there are seasons, a tree or shrub adds a layer of wood each year; an herb does not",
+  "plant-clue.old-daisy": "what is right?",
+  "plant-clue.old-daisy.why": "what kind of stem a plant can make belongs to its kind",
+  "plant-clue.why-tall": "what lets them stand so high?",
+  "plant-clue.why-tall.why": "wood holds the weight and grows thicker each year"
+ },
+ "tasks": [
+  {
+   "id": "tree-shrub-or-herb",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "plant-kind",
+    "groups": {
+     "tree": "tree",
+     "shrub": "shrub",
+     "herb": "herb: a plant without wood"
+    },
+    "items": [
+     {
+      "t": "an oak",
+      "g": "tree",
+      "e": {
+       "shrub": "mixes-tree-and-shrub",
+       "herb": "wrong-group"
+      }
+     },
+     {
+      "t": "a tall pine",
+      "g": "tree",
+      "e": {
+       "shrub": "mixes-tree-and-shrub",
+       "herb": "wrong-group"
+      }
+     },
+     {
+      "t": "a sequoia",
+      "g": "tree",
+      "e": {
+       "shrub": "mixes-tree-and-shrub",
+       "herb": "wrong-group"
+      }
+     },
+     {
+      "t": "a sugar maple, two years old and knee high",
+      "g": "tree",
+      "e": {
+       "shrub": "goes-by-height",
+       "herb": "goes-by-height"
+      }
+     },
+     {
+      "t": "a birch",
+      "g": "tree",
+      "e": {
+       "shrub": "mixes-tree-and-shrub",
+       "herb": "wrong-group"
+      }
+     },
+     {
+      "t": "a rose with many thorny stems",
+      "g": "shrub",
+      "e": {
+       "tree": "mixes-tree-and-shrub",
+       "herb": "goes-by-flowers"
+      }
+     },
+     {
+      "t": "a blueberry plant",
+      "g": "shrub",
+      "e": {
+       "tree": "mixes-tree-and-shrub",
+       "herb": "goes-by-flowers"
+      }
+     },
+     {
+      "t": "a common lilac",
+      "g": "shrub",
+      "e": {
+       "tree": "mixes-tree-and-shrub",
+       "herb": "goes-by-flowers"
+      }
+     },
+     {
+      "t": "a forsythia, all yellow in spring",
+      "g": "shrub",
+      "e": {
+       "tree": "mixes-tree-and-shrub",
+       "herb": "goes-by-flowers"
+      }
+     },
+     {
+      "t": "an azalea",
+      "g": "shrub",
+      "e": {
+       "tree": "mixes-tree-and-shrub",
+       "herb": "goes-by-flowers"
+      }
+     },
+     {
+      "t": "a sunflower, taller than a door",
+      "g": "herb",
+      "e": {
+       "tree": "goes-by-height",
+       "shrub": "goes-by-height"
+      }
+     },
+     {
+      "t": "a banana plant, as high as a house",
+      "g": "herb",
+      "e": {
+       "tree": "goes-by-height",
+       "shrub": "goes-by-height"
+      }
+     },
+     {
+      "t": "a dandelion",
+      "g": "herb"
+     },
+     {
+      "t": "lawn grass",
+      "g": "herb"
+     },
+     {
+      "t": "a tomato plant tied to a pole",
+      "g": "herb",
+      "e": {
+       "tree": "goes-by-height",
+       "shrub": "goes-by-height"
+      }
+     },
+     {
+      "t": "a spruce",
+      "g": "tree",
+      "e": {
+       "shrub": "mixes-tree-and-shrub",
+       "herb": "wrong-group"
+      }
+     },
+     {
+      "t": "an apple tree seedling, as small as your hand",
+      "g": "tree",
+      "e": {
+       "shrub": "goes-by-height",
+       "herb": "goes-by-height"
+      }
+     },
+     {
+      "t": "a hydrangea with many stems",
+      "g": "shrub",
+      "e": {
+       "tree": "mixes-tree-and-shrub",
+       "herb": "goes-by-flowers"
+      }
+     },
+     {
+      "t": "an old rosemary plant",
+      "g": "shrub",
+      "e": {
+       "tree": "mixes-tree-and-shrub",
+       "herb": "takes-the-kitchen-meaning"
+      }
+     },
+     {
+      "t": "a corn plant, taller than you",
+      "g": "herb",
+      "e": {
+       "tree": "goes-by-height",
+       "shrub": "goes-by-height"
+      }
+     },
+     {
+      "t": "a daisy",
+      "g": "herb"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "decide-from-the-clue",
+   "can": "clue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "plant-clue",
+    "items": [
+     {
+      "id": "sunflower",
+      "a": "It has no wood in its stem.",
+      "no": {
+       "It has a flower.": "goes-by-flowers",
+       "It is not yet as tall as a house.": "goes-by-height"
+      },
+      "show": "It grew higher than the garden door in one summer. The first frost killed all of it."
+     },
+     {
+      "id": "small-oak",
+      "a": "A tree that is still young",
+      "no": {
+       "An herb": "goes-by-height",
+       "A shrub, until it gets a thick trunk": "goes-by-height"
+      },
+      "show": "An acorn sprouted. Now the little oak is as high as your knee."
+     },
+     {
+      "id": "banana",
+      "a": "A giant herb",
+      "no": {
+       "A tree": "goes-by-height",
+       "A shrub with one stem": "goes-by-height"
+      },
+      "show": "You cut through a banana trunk. There are only rolled leaves, packed tightly, and no wood."
+     },
+     {
+      "id": "rosemary",
+      "a": "A small shrub",
+      "no": {
+       "An herb, since we cook with it": "takes-the-kitchen-meaning",
+       "A tree": "mixes-tree-and-shrub"
+      },
+      "show": "Rosemary is called an herb in the kitchen. On an old plant the lower stems are hard and have bark."
+     },
+     {
+      "id": "winter-herb",
+      "a": "An herb can live for many years.",
+      "no": {
+       "The old one died, and a seed grew there.": "thinks-it-is-dead-in-winter",
+       "It is a shrub.": "mixes-tree-and-shrub"
+      },
+      "show": "A daisy turns brown in winter. In spring green shoots come from the same roots."
+     },
+     {
+      "id": "hedge",
+      "a": "A shrub",
+      "no": {
+       "An herb, since it is so low": "goes-by-height",
+       "A young tree": "mixes-tree-and-shrub"
+      },
+      "show": "It is as high as your chest. Many hard stems with bark come out of the ground."
+     },
+     {
+      "id": "stump",
+      "a": "New wood, year after year",
+      "no": {
+       "Rain running down": "does-not-see-what-wood-does",
+       "The bark, which was rolled up tightly": "does-not-see-what-wood-does"
+      },
+      "show": "A stump shows ring after ring, from the middle to the bark."
+     },
+     {
+      "id": "old-daisy",
+      "a": "It never makes wood.",
+      "no": {
+       "After a hundred years it will be one.": "thinks-wood-is-for-the-old",
+       "With a great deal of water and sun it can.": "thinks-wood-is-for-the-old"
+      },
+      "show": "A child says: if a daisy gets old enough, it turns into a tree."
+     },
+     {
+      "id": "why-tall",
+      "a": "Stiff wood that gets thicker",
+      "no": {
+       "More water than other plants get": "does-not-see-what-wood-does",
+       "Many leaves": "does-not-see-what-wood-does"
+      },
+      "show": "Trees are the tallest living things on land."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "feel-the-stem",
+   "can": "touch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "in a park or a garden",
+      "find": "a tree, a hedge and a flower bed",
+      "hard": "an old lavender or a rose: green at the tip and woody at the foot"
+     },
+     {
+      "where": "along a street or a schoolyard fence",
+      "find": "a street tree, a bush and a weed in a crack",
+      "hard": "a tall weed with a tough stem: tough, but it has no bark, and it dies back"
+     },
+     {
+      "where": "at a garden shop, or among plants at home",
+      "find": "something with bark, something with several stems, something soft",
+      "hard": "a rubber plant or fig: a tree where it grows wild, small in a pot"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "go and look {where} | find {find} | make three columns: wood or not, how many main stems, how high",
+   "ask": "ask: is there wood? look for bark, then press the stem gently with a fingertip | ask: one main trunk, or many stems? | then: so what do you call it? | then look for a hard case, for example {hard} | ask: how could you find out what it will be like next winter? | come back and look",
+   "watch": [
+    {
+     "see": "goes by stem and number of trunks, and height last",
+     "means": "uses the clues in a useful order",
+     "next": "ask: is a tree seedling an herb? what would you say to somebody who thinks so?"
+    },
+    {
+     "see": "goes by height alone",
+     "means": "the usual way",
+     "next": "find a tall soft plant, or a tiny tree, and compare"
+    },
+    {
+     "see": "cannot decide",
+     "means": "often right: there is no sharp line",
+     "next": "say: experts argue about some of them too | write what speaks for each"
+    },
+    {
+     "see": "wants to break a twig to see",
+     "means": "a good test, but it harms the plant",
+     "next": "look at a fallen twig instead"
+    }
+   ],
+   "safety": "only plants you know are safe; no climbing plants on trunks (poison ivy, bare ones too); no berries, no mushrooms, nothing in the mouth | mind thorns | do not break or cut living plants | away from cars | wash hands after"
+  },
+  {
+   "id": "limp-and-stiff",
+   "can": "stiff",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "soft": "two stalks of celery with leaves",
+      "wait": "after a night in the air it bends; after some hours in water it is stiffer again"
+     },
+     {
+      "soft": "two stems of parsley",
+      "wait": "it droops within a few hours in a warm room; in cool water it stands up again, unless it got too dry"
+     },
+     {
+      "soft": "two lettuce leaves",
+      "wait": "it goes limp within hours; in a bowl of cool water it gets crisp again, unless it got too dry"
+     }
+    ]
+   },
+   "materials": "{soft} | a fallen twig, as long as a pencil | a plastic cup of cool water",
+   "setup": "put one of the two in the water, leave the other on a plate, and lay the twig beside it | look again in the evening and the next day",
+   "ask": "ask before: which of the three will bend tomorrow? | then compare | usual result: the one on the plate went limp: {wait} | the twig stays stiff, wet or dry | ask: what holds the soft one up? and the twig? | answer: water that presses from inside its tiny cells; wood | then ask: so why can a tree stand through a dry winter, and a daisy cannot?",
+   "watch": [
+    {
+     "see": "says water holds the soft one up, wood holds the twig",
+     "means": "may know what wood is good for",
+     "next": "ask: what will a big tomato plant do on a hot day without water?"
+    },
+    {
+     "see": "says the limp one is dead",
+     "means": "sometimes true, often not",
+     "next": "put it in cool water and look again in a few hours"
+    },
+    {
+     "see": "the twig snaps",
+     "means": "it is dry and dead",
+     "next": "ask: did it bend first? wood breaks, a limp stem folds"
+    },
+    {
+     "see": "nothing went limp",
+     "means": "a cool or damp room, or a thick stalk",
+     "next": "wait another day"
+    }
+   ],
+   "safety": "a twig from a tree you know is safe, away from eyes | an adult does any cutting | plastic cup, not glass; wipe up spills, stay near water with a small child about | do not eat what was in the test | wash hands after"
+  },
+  {
+   "id": "judge-the-hard-case",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "a bamboo as high as a house",
+      "pro": "it is tall, hard and lasts for years",
+      "con": "it belongs to the grasses, is hollow, and a stem never gets thicker after it has come up",
+      "real": "a grass with a hard, wood-like stem; most experts do not call it a tree"
+     },
+     {
+      "case": "a coconut palm",
+      "pro": "it has one tall trunk that lives for many years",
+      "con": "it has no bark or year rings, and does not add new wood around the trunk as an oak does",
+      "real": "most people and many books say tree; experts who go by the wood say it is only like a tree"
+     },
+     {
+      "case": "a lilac that a gardener has cut to one trunk",
+      "pro": "it has wood and now one trunk",
+      "con": "without the gardener it would send up many stems",
+      "real": "a shrub, grown in the shape of a small tree; both words get used"
+     },
+     {
+      "case": "a grapevine, thick and old",
+      "pro": "it has real wood and bark",
+      "con": "it cannot stand alone; it holds on to something and climbs",
+      "real": "a woody vine: a group of its own"
+     }
+    ]
+   },
+   "materials": "nothing, or a photo of the plant",
+   "setup": "tell your child about the case: {case} | one of you speaks for tree, the other against | then change sides",
+   "ask": "ask: is it a tree? give the best reason you can | for: {pro} | against: {con} | when both have spoken ask: what would you write on the sign in the garden? | what is said about it: {real} | then ask: why do people make such groups at all, if some plants do not fit?",
+   "watch": [
+    {
+     "see": "finds a reason for both sides",
+     "means": "may see that groups are made by people, to be useful",
+     "next": "ask: who would care about the wood? who about the height? | a builder; a gardener"
+    },
+    {
+     "see": "wants to know the one right answer",
+     "means": "that is how most school questions work",
+     "next": "say: here it depends on which rule you choose; tell me your rule"
+    },
+    {
+     "see": "changes the rule in the middle",
+     "means": "easy to do",
+     "next": "write the rule down, then test an oak and a daisy with it"
+    },
+    {
+     "see": "says the group does not matter to the plant",
+     "means": "quite right",
+     "next": "ask: whom does it help, then?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "names of many plants": "differs by place",
+  "bamboo and palm in the sorting game": "experts sort them in different ways; they are on a card",
+  "classes of flowering plants": "a later topic"
+ },
+ "sources": [
+  "https://mdc.mo.gov/trees-plants/tree-and-plant-facts/tree-shrub-and-vine-facts",
+  "https://opentextbc.ca/plantidentification/chapter/plant-growth/ (summary only)",
+  "https://botanicalgarden.ubc.ca/our-collections/bamboos/ (summary only)"
+ ]
+}

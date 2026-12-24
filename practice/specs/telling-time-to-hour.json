@@ -1,0 +1,34 @@
+{
+ "topic": "telling-time-to-hour",
+ "understand": {
+  "jobs": "short hand names the hour; long hand at 12 means exactly on the hour",
+  "routine": "check the long hand is at 12, then read the short hand",
+  "match": "4 o'clock on a round clock and 4:00 are the same time"
+ },
+ "can": {
+  "read": {"claim":"recognize","does":"reads o'clock times from a clock with two hands"},
+  "hand": {"claim":"explain","does":"says which hand names the hour, even on a new clock"},
+  "exact": {"claim":"explain","does":"tells an exact hour from a time in between, says what shows it"},
+  "match": {"claim":"transfer","does":"matches a round clock to the same time in digits"}
+ },
+ "errors": {
+  "reads-the-long-hand": {"looks":"says 12 o'clock when the short hand shows another hour","suggests":"may be reading the long hand","next":"take the long hand off, read the short hand alone"},
+  "one-hour-off": {"looks":"says the hour before or after","suggests":"may have misread the number, or looked quickly","next":"run a finger along the short hand to its number"},
+  "another-hour": {"looks":"says an hour far from the one shown","suggests":"may be guessing, or not know the clock numbers yet","next":"name the numbers 1 to 12 round the circle, then one hand only"}
+ },
+ "tasks": [
+  {"id":"one-hand-then-two","can":"read","mode":"DO","judge":"adult","medium":"adult","level":1,"gen":"adultCard","params":{"slots":{"h":[2,3,4,5,7,8,9,10,11]}},"materials":"paper plate or paper circle with 1 to 12 | a clearly long hand and a clearly short hand cut from paper","setup":"short hand only, pointing at {h} | long hand kept back","ask":"ask: what hour does it point to? | then add the long hand at 12: now what time is it? | answer both times: {h}, {h} o'clock","watch":[{"see":"says {h} both times","means":"may be reading the short hand and leaving the long one alone","next":"new hour with both hands on from the start"},{"see":"says {h}, then changes to 12","means":"the long hand may pull the eye","next":"say what each hand is for; put the long hand on again"},{"see":"reads a number next to {h}","means":"may be a slip in looking or in reading numbers","next":"make the short hand touch its number"},{"see":"does not know the number {h}","means":"reading numbers comes first","next":"practice 1 to 12 around the circle, no hands"}],"safety":""},
+  {"id":"clock-hunt","can":"hand","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard","params":{"slots":{"place":["at home","in picture books","in a shop, station or library"]},"rows":[
+     {"job": "which hand tells the hour", "answer": "the short hand", "other": "picks the long hand", "othermeans": "may think bigger hand, bigger job", "othernext": "say: short hand, hour; look at one more clock"},
+     {"job": "which hand to look at to find out if it is exactly on the hour, and where it must point", "answer": "the long hand, and it must point to 12; it is also right to say that it is not on the hour now", "other": "picks the short hand", "othermeans": "may know the short hand best, because it names the hour", "othernext": "say: long hand at 12, exactly on the hour; look at one more clock"}]},"materials":"clocks with hands | paper, pencil, a strip of paper | none nearby: draw two, one big and one small, with different hands","setup":"look for a clock {place}","ask":"ask child to show {job}, and to say how they know | then try another clock that looks different | answer: {answer}","watch":[{"see":"picks the right hand on both clocks","means":"may know the hands by length, not by one clock","next":"ask what the other hand does"},{"see":"{other}","means":"{othermeans}","next":"{othernext}"},{"see":"goes by color or shape","means":"may have learned one clock only","next":"lay a strip of paper along each hand on a drawn clock to compare lengths"},{"see":"chooses a thin hand that ticks or sweeps","means":"found the seconds hand | a fair puzzle","next":"say it counts seconds; leave it for now"}],"safety":"near streets or in shops, hold hands | do not climb to reach a clock"},
+  {"id":"exact-or-between","can":"exact","mode":"DO","judge":"adult","medium":"adult","level":3,"gen":"adultCard","params":{"slots":{"side":["left","right"]},"rows":[{"h":2,"k":3},{"h":3,"k":4},{"h":4,"k":5},{"h":7,"k":8},{"h":8,"k":9},{"h":9,"k":10}]},"materials":"two clocks drawn on paper, 1 to 12, no hands yet","setup":"clock on the {side}: short hand on {h}, long hand on 12 | other clock: short hand halfway between {h} and {k}, long hand on 6","ask":"ask: which clock shows exactly {h} o'clock? what tells you? | answer: the one on the {side}, because its long hand is at 12 and its short hand is right on {h}","watch":[{"see":"picks the {side} one and points to the long hand","means":"may be checking both hands","next":"ask what the other clock could be telling us: past {h}, not yet {k}"},{"see":"picks the {side} one because the short hand is right on {h}","means":"a good reason too","next":"ask where the long hand is when that happens"},{"see":"picks the other clock","means":"may look only for a hand near {h}","next":"say the routine: long hand at 12? then read the short hand"},{"see":"picks without a reason","means":"one of two, so may be a guess","next":"swap the papers round, ask again"}],"safety":""},
+  {"id":"same-time-cards","can":"match","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard","params":{"slots":{},"rows":[{"h":3,"x":4},{"h":4,"x":5},{"h":7,"x":6},{"h":8,"x":9},{"h":10,"x":11},{"h":2,"x":1},{"h":5,"x":6}]},"materials":"paper plate or paper circle with 1 to 12 | a clearly long hand and a clearly short hand cut from paper | three paper cards","setup":"paper clock set to {h} o'clock | cards in mixed order: {h}:00, 12:00, {x}:00","ask":"ask: which card shows the same time? how do you know? | then find a phone or oven clock and see how it shows the time | answer: {h}:00","watch":[{"see":"picks {h}:00 and links it to the short hand","means":"may see two ways to show one time","next":"swap jobs: child picks a card, adult sets the clock, child checks it"},{"see":"picks 12:00","means":"may be matching the long hand","next":"cover the long hand, ask again"},{"see":"picks {x}:00","means":"may have misread the number","next":"trace the short hand to its number"},{"see":"puzzled by the two zeros","means":"new way of writing | may read the round clock well","next":"say: two zeros mean o'clock, no minutes past"}],"safety":""},
+  {"id":"read-the-clock","can":"read","mode":"CHECK","judge":"screen","medium":"screen","level":2,"gen":"clockHour","params":{"as":"read"},"items":6}
+ ],
+ "left_out": {
+  "setting the clock and how the hands move": "telling-time-to-hour-1st",
+  "half past": "telling-time-to-half-hour",
+  "12 o'clock on the screen": "both hands overlap, hard to see",
+  "fixed times for meals, school or bed": "differ from home to home"
+ }
+}

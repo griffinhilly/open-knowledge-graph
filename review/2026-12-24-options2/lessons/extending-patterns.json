@@ -1,0 +1,11 @@
+{
+ "id": "extending-patterns",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"She found the repeating unit (blue, blue, red) and used it to predict the next element\"",
+   "new": "    - \"She found the part that repeats: blue, blue, red\"",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "title": "Animal coverings",
+ "intro": "Your child is learning that an animal's outside, such as fur, feathers, scales, bare skin or a shell, does jobs like keeping warm, keeping water out or letting it in, protecting, hiding or showing off. People have hair too, which is the same stuff as fur.",
+ "errors": {
+  "flies-so-feathers": {
+   "means": "Your child may think that everything that flies has feathers.",
+   "next": "Look at a photo of a bee's wing and a feather side by side."
+  },
+  "water-so-scales": {
+   "means": "Your child may think that everything in water has scales.",
+   "next": "Play Bet on the coat with a whale and a frog."
+  },
+  "soft-so-shell": {
+   "means": "Your child may see a worm and a snail as nearly the same.",
+   "next": "Ask, \"Which of the two could pull itself inside something?\""
+  },
+  "other-covering": {
+   "means": "It may be a guess, or the word for the covering may be new.",
+   "next": "Name the covering on photos: fur, feathers, scales, shell."
+  }
+ },
+ "tasks": {
+  "coat-on-coat-off": {
+   "title": "Coat on, coat off",
+   "materials": "A cold can or closed plastic bottle from the refrigerator. Also {cover}.",
+   "setup": "Put one of your child's hands in {cover} and leave the other bare.",
+   "say": "Ask, \"Which hand will feel the cold first?\" Your child holds the can between both hands while you count slowly to ten. Ask, \"What did each hand feel?\" Then, \"Which animal wears something like that? How does it help?\" Usually the bare hand feels cold at once and the covered one hardly at all. It is like {like}. The cover is not warm by itself. It keeps the hand's own warmth in.",
+   "watch": [
+    {
+     "see": "Says the covered hand stayed warm and names an animal.",
+     "means": "Your child may link a covering with its job.",
+     "next": "Ask, \"What would that animal do on a very hot day?\" It may rest in the shade, drink, get wet or pant, and many lose part of their thick winter coat."
+    },
+    {
+     "see": "Says the cover is hot, or makes heat.",
+     "means": "It does feel that way to all of us.",
+     "next": "Lay the cover on the table for a while, then touch it. Ask, \"Is it warm by itself?\""
+    },
+    {
+     "see": "Says both hands are cold.",
+     "means": "Held long enough the cold comes through, or the cover is thin.",
+     "next": "Use a thicker cover and a shorter count."
+    },
+    {
+     "see": "Names an animal and gives no reason.",
+     "means": "The matching often comes before the words.",
+     "next": "Ask, \"Where does that animal live? Is it cold there?\""
+    }
+   ],
+   "safety": "Use things from the refrigerator only, nothing from the freezer. Stop when your child wants.",
+   "values": {
+    "the soft down of a goose or duck; some jackets are filled with it": "the soft down of a goose or duck (some jackets are filled with it)"
+   }
+  },
+  "drop-on-the-coat": {
+   "title": "A drop on the coat",
+   "materials": "A paper towel, a little water in a plastic cup, a spoon and a tray. Also {coat}.",
+   "setup": "Lay the paper towel and the other sheet flat on the tray. If you use the crayon sheet, color it before you start.",
+   "say": "Say, \"A drop of water is coming. What will it do?\" Point to each sheet and ask, \"What will it do here?\" Then, \"Where will the drop stay on top? Point.\" Your child lets one drop fall on each from the spoon. Tip the tray. Ask, \"Which coat would a duck want? Why?\" Usually the paper towel soaks the water up. On the other sheet it stays in a drop and rolls, {why}. A duck's feathers hook together tightly, and the duck combs them and spreads oil on them to keep them in good shape, so most water rolls off.",
+   "watch": [
+    {
+     "see": "Bets, looks, and links it to staying dry or warm.",
+     "means": "Your child may see that a covering can keep water out.",
+     "next": "Ask, \"Which animal needs water to come in?\" A frog drinks through its skin."
+    },
+    {
+     "see": "Bets that the drop will stay on the paper towel, then changes.",
+     "means": "Your child found out by testing, which is the point.",
+     "next": "Ask, \"What else could we test?\""
+    },
+    {
+     "see": "Pours a lot of water.",
+     "means": "The pouring is the fun part.",
+     "next": "Let it be, wipe up, then try one drop each."
+    },
+    {
+     "see": "Likes the soft one better for a duck.",
+     "means": "Soft is a good thing in a coat too.",
+     "next": "Say, \"A duck has soft down under the smooth outside. It has both.\""
+    }
+   ],
+   "safety": "Stay beside your child, empty the cup after, and wipe wet floors. Foil can have sharp edges, so you cut it. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "wax keeps water off": "because wax keeps water off",
+    "its coating keeps water off": "because its coating keeps water off",
+    "water cannot get through metal": "because water cannot get through metal"
+   }
+  },
+  "mixed-up-coats": {
+   "title": "Mixed-up coats",
+   "materials": "Nothing is needed. A toy can be the tailor if you like.",
+   "setup": "Say, \"Toy makes coats for animals. Toy mixed them up!\"",
+   "say": "In the toy's voice say, \"Here you are! I made {wrong} for {animal}.\" Ask, \"What will go wrong? Show me.\" Then, \"What should Toy make?\" For you: {trouble}. The right coat is {right}. Then your child gives you a wrong coat for some animal, and you say what goes wrong.",
+   "watch": [
+    {
+     "see": "Says what goes wrong and what would be better.",
+     "means": "Your child may be thinking about what the covering does.",
+     "next": "Ask, \"Is there an animal that would like Toy's coat?\" One possible answer is {likes}. Other answers with a reason count."
+    },
+    {
+     "see": "Says what it should have, with no reason.",
+     "means": "Your child knows the animal.",
+     "next": "Ask, \"What if it had to wear Toy's coat for a day?\""
+    },
+    {
+     "see": "Says it looks funny.",
+     "means": "It does.",
+     "next": "Ask, \"Could it still swim, keep warm or hide?\""
+    },
+    {
+     "see": "Finds something good about the wrong coat.",
+     "means": "It is good thinking. Every coat has a good side.",
+     "next": "Say, \"True. And what else would happen?\""
+    },
+    {
+     "see": "Does not know what this animal is like.",
+     "means": "It is a fact to learn, not to guess.",
+     "next": "Tell it, then ask again tomorrow."
+    }
+   ],
+   "safety": "Do this only in words and play. Never put clothes, water or anything else on a real animal.",
+   "values": {
+    "scales and a slippery outside; most fish have scales": "scales and a slippery outside (most fish have scales)",
+    "it would freeze on the ice": "the bear would freeze on the ice",
+    "the sponges fill with water, so it gets cold and heavy": "the sponges fill with water, so the duck gets cold and heavy",
+    "it has nothing hard to pull back into, and it dries out more easily": "the snail has nothing hard to pull back into, and it dries out more easily",
+    "perhaps a frog: it likes to stay damp": "perhaps a frog, which likes to stay damp"
+   }
+  },
+  "bet-on-the-coat": {
+   "title": "Bet on the coat",
+   "materials": "A clear, close photo of {animal}, from a library book or found by you beforehand, face down. Four quick drawings on paper: fur, a feather, scales, bare skin. A big block to bet with.",
+   "setup": "Name the four drawings together.",
+   "say": "Say, \"Under here is {animal}.\" Ask, \"What covers it? Put the block on your bet.\" Then, \"What made you think so?\" Turn the photo over and look closely together. Ask, \"What do you see? Do you want to move the block?\" For you, it has {truth}.",
+   "watch": [
+    {
+     "see": "Bets right and gives a reason about the body.",
+     "means": "Your child may know the animal by its covering.",
+     "next": "Ask, \"What does that covering do for it?\""
+    },
+    {
+     "see": "Bets on {tempt}.",
+     "means": "It is a sensible bet. Your child may be going by this: {because}.",
+     "next": "Look at the photo together. Say, \"Good reason. This animal is a surprise.\""
+    },
+    {
+     "see": "Puts the block between two drawings.",
+     "means": "Some animals do have two kinds.",
+     "next": "Ask, \"Which part has which?\" Then turn the photo over and see whether it really has two."
+    },
+    {
+     "see": "Changes the bet after looking.",
+     "means": "Your child learns from what is there.",
+     "next": "Say, \"Looking closely helps.\" Do another one."
+    },
+    {
+     "see": "Is afraid of the photo.",
+     "means": "Some animals feel scary.",
+     "next": "Choose another one."
+    }
+   ],
+   "safety": "Use paper and a block too big to swallow. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. For bats, use photos only. Never touch a real bat, alive or dead. It can carry rabies, and its bite can be too small to see. If a child touched one or was alone in a room with one, call a doctor straight away.",
+   "values": {
+    "feathers: short, stiff and very close together": "feathers that are short, stiff and very close together",
+    "smooth bare skin; some kinds have a few hairs": "smooth bare skin (some kinds have a few hairs)",
+    "fur on its body, and thin bare skin on its wings": "fur on its body and thin bare skin on its wings"
+   }
+  },
+  "your-own-fur": {
+   "title": "Your own fur",
+   "materials": "Your own arm and your child's arm.",
+   "setup": "Sit {where}. Look at your own arm first.",
+   "say": "Ask, \"Can you find any fur on me? On you?\" Look at arms, legs, eyebrows and head. Then ask, \"Where is there none at all?\" For you: there are tiny hairs nearly everywhere, and none on the palms, the soles of the feet and the lips. Say, \"Hair and fur are the same stuff. People have less than a dog.\" Then ask, \"What do we use when hair is not enough?\"",
+   "watch": [
+    {
+     "see": "Finds the small hairs and says it is like fur.",
+     "means": "Your child may see that people belong with the furry animals.",
+     "next": "Ask, \"What do your eyebrows do when it rains?\""
+    },
+    {
+     "see": "Says people have no fur, only hair.",
+     "means": "Those are the usual words, and both are right.",
+     "next": "Say, \"Two words, same stuff. On a dog we say fur.\""
+    },
+    {
+     "see": "Says, \"Clothes.\"",
+     "means": "Yes, clothes are our extra coat.",
+     "next": "Ask, \"Which animals cannot take their coat off?\""
+    },
+    {
+     "see": "Asks why somebody has little hair, or none.",
+     "means": "It is a fair question.",
+     "next": "Say, \"People are different. Some have a lot, some none. That is fine.\""
+    }
+   ],
+   "safety": "No pulling hair. Keep hands off anyone who does not want it."
+  },
+  "who-has-this-coat": {
+   "title": "Who has this coat?",
+   "about": "Your child picks the animal that has the covering you hear named."
+  }
+ },
+ "lines": {
+  "feathers": "Which one has feathers? Tap it.",
+  "feathers.why": "Only birds have feathers. A bee flies with thin wings that have none.",
+  "fur": "Which one is covered with fur or hair? Tap it.",
+  "fur.why": "Dogs, cats, cows and camels are covered with hair.",
+  "scales": "Which one is covered with scales? Tap it.",
+  "scales.why": "This fish has scales. A whale has smooth skin. A frog has bare, damp skin.",
+  "shell": "Which one has a hard shell on its back? Tap it.",
+  "shell.why": "A snail has a shell and can pull itself inside."
+ }
+}

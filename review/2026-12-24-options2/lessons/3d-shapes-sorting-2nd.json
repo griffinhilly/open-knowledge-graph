@@ -1,0 +1,11 @@
+{
+ "id": "3d-shapes-sorting-2nd",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Cube — it has flat faces on all sides giving it stability\"",
+   "new": "    - \"Cube — it has flat faces on every side, so it is steady enough to roll well\"",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "title": "Goods and services",
+ "intro": "Your child is learning to tell a thing one can get from work that somebody does for you, and to see the work behind things. Not every service is paid for by the person who gets it.",
+ "errors": {
+  "you-get-it-so-good": {
+   "means": "Your child may be calling a service a good because one gets something, as with a haircut.",
+   "next": "Ask, \"Can you put it on the table?\""
+  },
+  "goes-by-the-word": {
+   "means": "Your child may be going by a word in the clue, since \"bus\" or \"piano\" sounds like a thing.",
+   "next": "Ask, \"What is paid for: the thing, or what somebody does?\""
+  },
+  "only-from-shops": {
+   "means": "Your child may think goods come only from shops, because that is where we buy.",
+   "next": "Ask, \"Is it a thing?\" Then it does not matter who made it."
+  },
+  "only-one-kind": {
+   "means": "Your child may think a business sells only one kind, since one part is easier to see.",
+   "next": "Ask, \"What work do they do for you there?\""
+  },
+  "free-means-no-cost": {
+   "means": "Your child may think that what is free for us costs nobody anything, because nobody pays at the door.",
+   "next": "Ask, \"Who pays the person who works there?\""
+  },
+  "wrong-group": {
+   "means": "Your child picked another group, with no clear pattern. The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "not-in-the-story": {
+   "means": "Your child picked something that the little story does not say. They may have read fast, or may be guessing.",
+   "next": "Read the story again together and put a finger on the words that show it."
+  }
+ },
+ "tasks": {
+  "thing-or-work": {
+   "title": "Thing or work?",
+   "about": "This checks whether your child can tell goods from services when the words sound alike."
+  },
+  "who-does-what-for-whom": {
+   "title": "Who does what for whom?",
+   "about": "This checks whether your child can find both goods and services in one business, and knows who pays."
+  },
+  "what-stands-behind-it": {
+   "title": "What stands behind it?",
+   "materials": "You need {thing}, paper and a pencil.",
+   "setup": "Put it in the middle of the table.",
+   "say": "Say, \"Draw it in the middle. Around it, draw everybody who did something so that it could get here.\" It may be somebody who made it, grew it, drove it, cleaned the store, sold it or repaired the truck. Find at least five. Say, \"Mark who made a thing and who did a service.\" Ask, \"What happens if one of them is missing? Which of these people did we pay when we bought it?\" All of them get a part of the price.",
+   "watch": [
+    {
+     "see": "Finds services such as driving and selling.",
+     "means": "Your child sees what is hidden.",
+     "next": "Ask, \"Who helps the driver?\""
+    },
+    {
+     "see": "Names only the maker.",
+     "means": "This is the usual start.",
+     "next": "Ask, \"How did it get from there to here?\""
+    },
+    {
+     "see": "Says that a machine made it.",
+     "means": "That is partly so.",
+     "next": "Ask, \"Who looks after the machine?\""
+    },
+    {
+     "see": "Argues about one person: good or service?",
+     "means": "That is good thinking.",
+     "next": "Let both reasons stand. The baker makes a thing, and selling it is a service."
+    }
+   ],
+   "safety": "If you eat the food, check for allergies.",
+   "values": {
+    "a pencil": "a pencil",
+    "a slice of bread": "a slice of bread"
+   }
+  },
+  "plan-a-small-stand": {
+   "title": "Plan a small stand",
+   "materials": "Paper, pencils, and twenty dry beans or paper slips as play money.",
+   "setup": "Set up a stand at home, with you as the customer. It offers one good and one service, for example {good}, and {serve}.",
+   "say": "Say, \"Write a sign: what costs how many beans?\" Then say, \"I have twenty beans and one wish that is not on your sign.\" Trade. Ask, \"Which one cost you more time? Which one could you sell to ten people at once? What did I pay for with the service? If you change one price, what may happen?\" Use no real money, unless you want it so.",
+   "watch": [
+    {
+     "see": "Sets a price for their own time.",
+     "means": "Your child sees that work has a price.",
+     "next": "Ask, \"How much for double the time?\""
+    },
+    {
+     "see": "Gives everything away.",
+     "means": "That is kind.",
+     "next": "Say, \"Some services are gifts. Whoever does the work still needs lunch.\""
+    },
+    {
+     "see": "Mixes up the two.",
+     "means": "That happens.",
+     "next": "Ask, \"What do I have in my hand afterward?\""
+    },
+    {
+     "see": "Asks far too much.",
+     "means": "Your child is trying it out.",
+     "next": "Say, \"Then I will keep my beans. What now?\""
+    }
+   ],
+   "safety": "Beans are a choking risk for a child under 3 or one who mouths things. Take paper slips then, and put them away after. Keep the stand indoors, only for people you know."
+  },
+  "count-one-day": {
+   "title": "Count one day",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw two columns: \"things we got or used up\" and \"work that somebody did for us\". Watch only {part}.",
+   "say": "Say, \"Make a mark or write a word each time.\" In the evening ask, \"Which column is longer? Which services did you not notice at first?\" Think of water, power, trash, a bus or a teacher. Ask, \"Who was paid by us, who from taxes, who by nobody?\" Then say, \"Find one that was hard to place, and say why.\"",
+   "watch": [
+    {
+     "see": "Finds services one does not see.",
+     "means": "Your child looks closely.",
+     "next": "Ask, \"Who works for us at night?\""
+    },
+    {
+     "see": "Writes only shopping.",
+     "means": "Goods are easy to see.",
+     "next": "Ask, \"Who did something for you today?\""
+    },
+    {
+     "see": "Writes down who earns what.",
+     "means": "That is not needed.",
+     "next": "Say, \"Today it is only about what, not how much.\""
+    },
+    {
+     "see": "Counts their own help in the house.",
+     "means": "That is right.",
+     "next": "Ask, \"Is that a service? Who pays for it?\""
+    }
+   ],
+   "safety": "Leave out what your family can or cannot pay for."
+  }
+ },
+ "lines": {
+  "gs": "What does the customer pay for here? Tap one. Then tap the check mark.",
+  "gs.r1": "The customer takes home a toy.",
+  "gs.r2": "Used or new, it is a thing.",
+  "gs.r3": "It is a thing. Lessons on it would be a service.",
+  "gs.r4": "The scissors are a thing, whoever sells them.",
+  "gs.r5": "Goods need not come from a store.",
+  "gs.r6": "Homemade things are goods too.",
+  "gs.r7": "It is a thing. Walking the dog would be a service.",
+  "gs.r8": "It is a thing, sold without a store.",
+  "gs.r9": "The book is a thing.",
+  "gs.r10": "The tire is a thing. Putting it on is a service.",
+  "gs.r11": "It is a thing that gets used up.",
+  "gs.r12": "You get somewhere. Afterward you have no thing in your hand.",
+  "gs.r13": "Somebody teaches. The piano stays where it is.",
+  "gs.r14": "Somebody cuts your hair. You leave with less hair, not with a thing.",
+  "gs.r15": "Somebody looks after your teeth.",
+  "gs.r16": "Somebody walks your dog for you.",
+  "gs.r17": "You bring your own coat and get the same coat back, clean.",
+  "gs.r18": "Somebody looks after the children.",
+  "gs.r19": "You pay for the plumber's work.",
+  "gs.r20": "A guide leads you and explains.",
+  "gs.r21": "Somebody works on your form with you.",
+  "gs.r22": "Somebody does the work. The lawn was yours before.",
+  "biz.rest": "What is sold here? Tap one. Then tap the check mark.",
+  "biz.rest.why": "The noodles are a good. Cooking, bringing and clearing up are services.",
+  "biz.bike": "Which one is the service? Tap one. Then tap the check mark.",
+  "biz.bike.why": "The bell is a thing. Fixing is work.",
+  "biz.lib": "Who pays the librarian? Tap one. Then tap the check mark.",
+  "biz.lib.why": "Many people each pay a little, and all may use the library.",
+  "biz.fire": "What is right? Tap one. Then tap the check mark.",
+  "biz.fire.why": "Fire departments are mostly paid from taxes, and many firefighters are volunteers.",
+  "biz.bread": "What does this show? Tap one. Then tap the check mark.",
+  "biz.bread.why": "The loaf is a good. The driving and the selling are services.",
+  "biz.snow": "What does Ella sell? Tap one. Then tap the check mark.",
+  "biz.snow.why": "Ella sells work. The snow is only what gets moved.",
+  "biz.trade": "What was traded? Tap one. Then tap the check mark.",
+  "biz.trade.why": "People can trade without money. The repair is work, and the honey is a thing.",
+  "biz.gran": "What is Grandpa doing? Tap one. Then tap the check mark.",
+  "biz.gran.why": "A good part of all work is done at home, without pay.",
+  "biz.same": "What do you say? Tap one. Then tap the check mark.",
+  "biz.same.why": "What one learns stays, though one cannot put it on the table.",
+  "biz.cut": "What does Ada carry home as a good? Tap one. Then tap the check mark.",
+  "biz.cut.why": "The haircut is a service. It was done for Ada."
+ }
+}

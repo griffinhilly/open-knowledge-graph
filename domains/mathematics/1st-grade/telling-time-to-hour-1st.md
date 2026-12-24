@@ -25,7 +25,13 @@ status: validated
 Students learn to read analog clock faces and identify the time when the minute hand points to 12. Understanding that the hour hand indicates which hour and that it moves continuously helps develop time sense. This is a practical skill used daily.
 
 ## How It's Best Learned
-Use a geared practice clock, where turning the long hand also moves the short hand. Start at 12:00 and have the learner turn the long hand one full lap while watching the short hand creep from 12 to 1. Stop at 1:00 and say "one o'clock." Repeat lap by lap, then reverse roles: you name an hour and the learner sets the clock.
+Use a paper plate numbered 1 to 12 with a long and a short paper hand. A geared practice clock works too, as does a wall clock whose back knob moves both hands.
+
+The child sets 3 o'clock (short hand on 3, long hand on 12), then other hours. Then show one hour passing. The long hand goes once around while the short hand creeps to the next number. With paper hands, move both yourself, roughly in step. Stop halfway, with the short hand between two numbers, and ask which hour has gone by and which is coming.
+
+Next, act it out with numbers 1 to 12 taped in a circle on clear floor. One person is the long hand and one the short hand. Then swap jobs: the child names an hour, you set the clock, sometimes wrongly, and the child fixes it. Look at a real clock twice in one afternoon.
+
+If the child swaps the hands, lay them side by side: short hand, hour. For 3:12, explain that the long hand at 12 means no minutes past, and show 3:00 on a phone. If they think the short hand waits and jumps, walk one lap slowly together and stop halfway.
 
 ## Common Misconceptions
 - The long hand tells the hour because it is the bigger hand. (The short hand tells the hour. The long hand tells the minutes, and at the start of each hour it points to 12.)
@@ -39,7 +45,7 @@ Use a geared practice clock, where turning the long hand also moves the short ha
   type: multiple-choice
   options:
     - "3:12 — you read the number each hand points to"
-    - "3:00 — the long hand at 12 means exactly the hour, and the short hand names which hour"
+    - "3:00 — the long hand at 12 means exactly on the hour"
     - "12:03 — the 12 is the most important number to read"
     - "12:00 — both hands near 12 always means noon"
   answer: 1
@@ -49,7 +55,7 @@ Use a geared practice clock, where turning the long hand also moves the short ha
   type: multiple-choice
   options:
     - "The hour hand moves faster than the minute hand and snaps to the nearest number"
-    - "The hour hand takes one full trip of the minute hand around the clock to move from one number to the next"
+    - "It reaches the 5 just as the long hand finishes a full trip"
     - "Both hands always point to the same number when the time is on the hour"
     - "The hour hand points to 12 at every full hour and resets"
   answer: 1

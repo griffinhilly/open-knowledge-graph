@@ -1,0 +1,62 @@
+{
+ "topic": "triangle-identification",
+ "understand": {
+  "three-straight-closed": "triangle = three straight sides that join and close",
+  "any-way-up": "turning a triangle does not change what it is",
+  "any-proportion": "sides may be different lengths"
+ },
+ "can": {
+  "find": {"claim": "recognize", "does": "finds every triangle among near-misses"},
+  "make": {"claim": "produce", "does": "builds triangles that look different from each other"},
+  "why": {"claim": "explain", "does": "gives sides or corners as the reason"},
+  "spot": {"claim": "transfer", "does": "finds triangles in real places"}
+ },
+ "errors": {
+  "missed-a-plain-one": {"looks": "leaves out an ordinary triangle", "suggests": "stopped early, or name not known", "next": "name three triangles together, try again"},
+  "only-point-up": {"looks": "leaves out a tilted or upside-down one", "suggests": "thinks triangles must point up", "next": "turn a paper triangle slowly, ask at each stop"},
+  "only-equal-sides": {"looks": "leaves out a lopsided or thin one", "suggests": "expects equal sides", "next": "count the sides together: still three"},
+  "pointy-is-enough": {"looks": "picks a shape with a curved side", "suggests": "goes by general look", "next": "run a finger along each side: straight or curved?"},
+  "ignores-gap": {"looks": "picks a shape that does not close", "suggests": "has not noticed the gap | common in young children", "next": "could an ant walk out?"},
+  "ignores-corner-count": {"looks": "picks one with a corner cut off", "suggests": "goes by general look", "next": "count corners together"},
+  "any-shape": {"looks": "picks a four-sided shape", "suggests": "name not known, or picking everything", "next": "two shapes only: one triangle, one square"}
+ },
+ "tasks": [
+  {"id": "find-easy", "can": "find", "mode": "CHECK", "judge": "screen", "medium": "screen", "level": 1, "gen": "findTriangles", "params": {"yes": ["equal", "lopsided"], "no": ["four-sides"], "count": 5, "turnRate": 0.4}, "items": 6},
+  {"id": "find-near-misses", "can": "find", "mode": "CHECK", "judge": "screen", "medium": "screen", "level": 3, "gen": "findTriangles", "params": {"yes": ["equal", "lopsided", "thin"], "no": ["curved-side", "open", "snipped", "four-sides"]}, "items": 6},
+  {"id": "build-two", "can": "make", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"slots": {"stuff": ["straws", "strips of stiff paper", "pipe cleaners"]}},
+   "materials": "{stuff} cut to 4, 5 and 6 inches, three of each (any three of these can close into a triangle)", "setup": "{stuff} on the table",
+   "ask": "ask child to make a triangle | then: make one that looks really different",
+   "watch": [
+    {"see": "second one has different side lengths", "means": "knows sides can differ", "next": "are both triangles? how do you know?"},
+    {"see": "makes the same one again", "means": "has one picture in mind", "next": "swap one side for a longer one, ask if it is still a triangle"},
+    {"see": "leaves a gap", "means": "closing not noticed yet, or hands still learning, or the pieces slid | small gaps are fine", "next": "ask: could an ant get out? | if the pieces slid, help hold them"}],
+   "safety": "cut pieces | choking and poking risk under 3 | stay close"},
+  {"id": "why-that-one", "can": "why", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"slots": {}, "rows": [
+     {"odd": "a long thin triangle", "fact": "It is a triangle: three straight sides that close.", "reason": "three straight sides that close", "miss": "leaves out the thin one, or says it is too thin", "why": "side lengths may count for this child", "check": "count its three straight sides beside the ordinary triangle"},
+     {"odd": "a triangle turned upside down", "fact": "It is a triangle: turning a shape does not change what it is.", "reason": "three straight sides that close", "miss": "leaves out the upside-down one, or says it is the wrong way up", "why": "pointing up may count for this child", "check": "turn it slowly, stop, ask again at each stop"},
+     {"odd": "a triangle with one corner snipped off", "fact": "It is not a triangle: the snip gives it four sides.", "reason": "four sides, or four corners", "miss": "picks the snipped one, or counts three corners on it", "why": "may not have noticed the small extra side", "check": "touch each corner and count together: four"},
+     {"odd": "a three-sided shape with one curved side", "fact": "It is not a triangle: all three sides must be straight.", "reason": "one side is bent", "miss": "picks the one with the curved side, perhaps because it has three corners", "why": "may count corners, not yet check that every side is straight", "check": "run a finger along each side: straight or curved?"}]},
+   "materials": "paper cut-outs: an ordinary triangle, a square, a circle, {odd}", "setup": "sit side by side | shapes spread out on the table, {odd} kept the way it is described | for the adult to know, not to read out: {fact}",
+   "ask": "ask for all the triangles | then point to {odd}: why did you pick it, or leave it?",
+   "watch": [
+    {"see": "gives a reason that fits: {reason}", "means": "uses what makes a triangle a triangle", "next": "try a different extra shape"},
+    {"see": "says it looks like a roof, or looks wrong", "means": "goes by general look", "next": "count its sides and corners together"},
+    {"see": "{miss}", "means": "{why}", "next": "{check}"}],
+   "safety": "adult does the cutting | keep scissors out of reach"},
+  {"id": "hunt", "can": "spot", "mode": "DO", "judge": "adult", "medium": "adult", "level": 1, "gen": "adultCard",
+   "params": {"slots": {"place": ["in the kitchen", "on a walk outside", "in a picture book", "at a playground"]}},
+   "materials": "none", "setup": "{place}",
+   "ask": "ask child to find triangles {place} | for each: how do you know?",
+   "watch": [
+    {"see": "finds some and counts sides", "means": "uses the rule in real places", "next": "find one that is upside down"},
+    {"see": "picks anything pointy", "means": "a point is enough for this child", "next": "trace it with a finger: three straight sides?"},
+    {"see": "finds none", "means": "triangles hard to see inside bigger things", "next": "point to one, look for another like it"}],
+   "safety": "outdoors: hold hands, stay away from traffic | kitchen: look and point only, away from the stove, hot things and knives"}
+ ],
+ "left_out": {
+  "yes/no: is this a triangle?": "young children lean to one answer whatever the question",
+  "is a square a rectangle?": "different topic; needs teaching first"
+ }
+}

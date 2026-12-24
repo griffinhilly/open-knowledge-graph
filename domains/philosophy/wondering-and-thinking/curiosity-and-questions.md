@@ -22,7 +22,16 @@ status: draft
 Curiosity is the feeling of wanting to know more about something. It is what makes you wonder how things work, what things mean, and what else is out there to discover. Curious people ask lots of questions -- not because they are supposed to, but because they genuinely want to understand. Curiosity is the engine that drives all learning and discovery.
 
 ## How It's Best Learned
-Create a "Wonder Wall" in the classroom where students post questions they are curious about. Spend time each week exploring one question together. Celebrate questions that have no easy answer.
+1. Take a plain thing, such as a spoon. Ask as many questions as you can in five minutes, with no answers yet.
+2. Pick one. Which way fits: try it, look it up or ask a person?
+3. Is it too big? Cut out a part you could look at today.
+4. Write down your guess, then find out in two ways.
+5. How sure are you now? What is your next question?
+6. Ask somebody about something they do well. Let each question grow out of the last answer.
+
+Ask a grown-up before you try things, and when you search online.
+
+If you are stuck, start with "What if", "How come" or "Who first". You can also leave the question on a list for another day.
 
 ## Common Misconceptions
 - That some people are naturally curious and others are not -- everyone can practice and grow their curiosity.
@@ -38,24 +47,24 @@ Create a "Wonder Wall" in the classroom where students post questions they are c
     - "The feeling of being bored"
     - "The feeling of wanting to know more about something"
     - "The feeling of being scared of something new"
-    - "The feeling of already knowing everything"
+    - "The feeling of already knowing all about everything"
   answer: 1
   explanation: "Curiosity is the desire to learn, explore, and understand more. It is what drives us to ask questions and seek answers."
 
-- question: "Only scientists need to be curious."
+- question: "You can be curious about a song, a word or a friend, not just about science."
   type: true-false
-  answer: false
-  explanation: "Everyone benefits from curiosity. Artists, writers, friends, parents, and kids all use curiosity to understand the world, other people, and themselves."
+  answer: true
+  explanation: "Curiosity is wanting to know, whatever it is about. With a friend you ask kindly, and they may keep something to themselves."
 
-- question: "Which of these is the best example of curiosity in action?"
+- question: "Mia sees birds flying south. What would help Mia find out where they go?"
   type: multiple-choice
   options:
-    - "Copying answers from a friend's worksheet"
-    - "Wondering how birds know where to fly in winter and looking it up"
-    - "Saying 'I already know that' when someone tries to explain something"
-    - "Refusing to try a new food because it looks different"
+    - "Waiting for somebody to mention it"
+    - "Asking which kind they are and looking that kind up"
+    - "Guessing a country and never checking the guess"
+    - "Counting them once"
   answer: 1
-  explanation: "Curiosity means actively wondering about something and then trying to find out more. Looking something up because you genuinely want to know is a perfect example."
+  explanation: "Curiosity goes further when you make the question smaller and choose a way to find out."
 
 - question: "Curiosity is a skill that anyone can practice and grow."
   type: true-false
@@ -72,8 +81,8 @@ Create a "Wonder Wall" in the classroom where students post questions they are c
 
 Have you ever seen something strange or surprising and felt a little spark inside you -- a feeling that made you want to know more? That spark is called **curiosity**, and it is one of the most wonderful things about being human. Curiosity is what makes you stop and watch ants carrying food, or wonder what the moon is made of, or ask your grandparent what life was like when they were your age.
 
-The amazing thing about curiosity is that it does not just help you learn facts. It helps you **think better**. When you are curious, your brain pays more attention, remembers more, and makes more connections between ideas. Scientists have actually studied this: when people are curious about something, they learn faster and enjoy the learning more. Curiosity is like a superpower for your mind.
+Curiosity can help you remember. In one study, 19 grown-ups remembered answers better when they had been curious about the question, and a day later too. Even faces they saw while they waited for the answer stayed in mind better. It was a small study. It does not show that you learn everything faster.
 
-Some people think that asking questions means you do not know things, and that not knowing things is bad. But the opposite is true. **The smartest people in the world are the ones who ask the most questions.** Albert Einstein once said that he had no special talents -- he was just passionately curious. Every invention, every discovery, every beautiful piece of art started with someone asking a question.
+Asking shows that you want to know, and not knowing is where everybody begins. Albert Einstein wrote in a letter in 1952 that he had no special talents, he was only passionately curious. Many inventions and discoveries began with a question. Some began with an accident that somebody looked at closely.
 
-Here is something to try: the next time you notice something that makes you go "huh, that's interesting," follow that feeling. Ask a question about it. Then see where the question takes you. You might be surprised how far one little question can lead. Curiosity is not something you use up -- the more you use it, the stronger it gets.
+Next time you think, "Huh, that is odd," stop and make a question out of it. Choose how to find out: try, look it up or ask. One small question often brings the next. It need not lead anywhere big.

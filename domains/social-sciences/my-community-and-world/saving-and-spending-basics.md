@@ -21,63 +21,78 @@ status: draft
 # Saving and Spending Basics
 
 ## Core Idea
-When you have money, you can spend it now or save it for later. Spending means using money to buy something right away. Saving means setting money aside so you can buy something bigger or more important in the future. Learning to balance saving and spending helps you make smart choices with your money and reach your goals.
+Spending is using money now, and saving is keeping it for later. Both are fine. Small steps add up: weeks times amount, plus what you had. A goal may change, and savings may be spent when something comes up. Sales and "only today" want you to hurry. How much people can save differs, and some need all they have for food and rent.
 
 ## How It's Best Learned
-Give children play money and let them choose between buying small items now or saving up for a bigger prize. Use a clear jar as a class savings jar and watch it fill up over weeks. Create simple budgets for pretend shopping trips. Read stories about characters who save for something they want. Have children set a savings goal and track their progress on a chart.
+1. Take 32 paper slips as play money, eight for each of four weeks. The goal costs twenty.
+2. Each week put some into a cup for now and some into a cup for later. Small things cost three.
+3. In week three something happens: a lost shoe costs four.
+4. Was it enough? Play again with six a week. What is no longer possible? Is it anybody's fault?
+5. Draw a table: week 1, week 2 and so on. Start with what is already in the jar.
+6. Make a waiting list. Write down a wish and how much you want it from 1 to 10. Look again after a week.
+7. Compare a small and a big pack in a flyer. What does one piece cost?
+
+Stuck? Draw the jar as it is today, then add week by week.
+
+Never pay in a game or send card or gift-card numbers. Ask your grown-up. If it has happened, tell a grown-up you trust. It is not your fault. Beans or coins are a choking risk for a child under 3 or one who mouths things, so put them away after. You never have to say how much money your family has.
 
 ## Common Misconceptions
-- Children may think saving means you can never spend your money — that it is locked away forever.
-- Some children believe they should spend all their money right away because they might lose it.
-- Children may not understand that saving a little bit regularly adds up over time.
+- You may think saved money must not be spent. (It is for spending, later.)
+- You may think buying at a sale is saving. (If you did not want it, you have spent 20 dollars.)
+- You may think the big pack is always cheaper. (Work out what one piece costs.)
+- You may think people without savings are careless. (After rent and food nothing may be left.)
+- You may think changing the goal wastes the saving. (The money is still there.)
+- You may think a clock on the screen means that I must hurry. (It is there so that you do not think.)
 
 ## Questions
 
 ```yaml
-- question: "What does it mean to save money?"
+- question: "Ana has $6 and saves $3 each week. A kite costs $18. How many weeks does she need?"
   type: multiple-choice
-  options:
-    - "Throwing money away"
-    - "Setting money aside to use later for something important"
-    - "Spending all your money as fast as you can"
-    - "Giving all your money to someone else"
-  answer: 1
-  explanation: "Saving money means setting it aside instead of spending it right away. You save so that over time, your money adds up and you can afford something bigger or more important — like a special toy, a bike, or a trip."
+  options: ["6 weeks", "3 weeks", "4 weeks"]
+  answer: 2
+  explanation: "18 − 6 = 12, and 12 ÷ 3 = 4. The 6 dollars in the jar count as well."
 
 - question: "If you save a little bit of money each week, it can add up to a lot over time."
   type: true-false
   answer: true
-  explanation: "Saving works because small amounts add up. If you save one dollar every week, after ten weeks you have ten dollars. After a year, you have fifty-two dollars. Patience and consistency are the keys to saving."
+  explanation: "One dollar a week is ten dollars after ten weeks and fifty-two after a year. Not everybody has a dollar left over each week, and that is not a mistake of theirs."
 
 - question: "Imagine you have ten dollars. You want a small toy that costs three dollars and a bigger toy that costs twelve dollars. What could you do?"
   type: short-answer
-  answer: "You could buy the small toy now for three dollars and save the remaining seven dollars toward the bigger toy. Or you could save all ten dollars and wait until you have enough to buy the bigger toy. The choice depends on which toy you want more."
-  explanation: "A good answer shows the child thinking through the tradeoff between spending now and saving for later. There is no single right answer — the point is making a thoughtful choice rather than spending without thinking."
+  answer: "Buy the small toy now and keep seven dollars, since ten minus three is seven. Or keep all ten and wait. Twelve minus ten is two, so two dollars are still missing for the bigger toy."
+  explanation: "There is no single right answer. A good answer says what you get now and what you wait for, and why you choose it."
 
-- question: "Why is it important to learn about saving and spending?"
+- question: "A game costs $30. Today it is $20. Jay did not want it and buys it. What is true?"
   type: multiple-choice
-  options:
-    - "So you can buy everything you see"
-    - "So you can make smart choices with your money and reach your goals"
-    - "Because money is the most important thing in the world"
-    - "So you never have to spend money on anything"
-  answer: 1
-  explanation: "Learning about saving and spending helps you make smart choices with your money. When you understand the difference, you can plan ahead, set goals, and make sure your money goes toward things that really matter to you."
+  options: ["He spent 20 dollars.", "He saved 10 dollars.", "He earned 10 dollars."]
+  answer: 0
+  explanation: "A sale saves money only on something you would have bought anyway."
 
 - question: "Saving means you can never spend your money."
   type: true-false
   answer: false
-  explanation: "Saving does not mean you can never spend your money. It means you wait to spend it at a better time — usually on something bigger or more important. Saving is about being patient and planful, not about keeping your money forever."
+  explanation: "Saved money is for spending later. You may use it for the thing you waited for, or when something breaks."
 ```
 
 ## Explainer
 
-Have you ever wanted something that cost more money than you had? Maybe it was a special toy, a video game, or a ticket to a fun event. When that happens, you have an important choice to make: you can **spend** the money you have now on something smaller, or you can **save** it until you have enough for the thing you really want.
+Ana has 6 dollars and saves 3 each week. A kite costs 18. How many weeks? 18 minus 6 is 12, and 12 shared by 3 is 4. Do not forget what is in the jar already.
 
-**Spending** means using your money to buy something right away. There is nothing wrong with spending — that is what money is for. But if you spend every dollar the moment you get it, you will never be able to afford anything that costs more than what you earn at one time. This is where **saving** comes in.
+How much is there? Start with 5 dollars and save 4 a week for 6 weeks. 24 and 5 make 29. Take away what was spent.
 
-**Saving** means putting money aside instead of spending it right away. You might keep it in a piggy bank, a jar, or a savings account at a bank. The amazing thing about saving is that small amounts add up over time. If you save just two dollars every week, after one month you have eight dollars. After three months you have twenty-four dollars. After six months you have more than fifty dollars. Patience is the secret ingredient of saving.
+Spending can be a good choice, like a ride on a merry-go-round with a cousin. Savings help when something breaks, such as a bicycle tire. Goals may change.
 
-The smartest approach is to find a **balance** between saving and spending. Here is a simple idea: when you get money (from allowance, a birthday, or doing a chore), divide it into three parts. One part is for **spending** on small things you enjoy right now. One part is for **saving** toward a bigger goal. And one part — if you choose — can be for **giving** to help someone else. This way, you get to enjoy some of your money now while also building toward something bigger in the future.
+A game costs 30 dollars, and today it is 20. Whoever did not want it has spent 20.
 
-The real skill is making **thoughtful choices**. Before you spend money, ask yourself: "Do I really want this, or do I just want it right now?" Sometimes waiting a day or two helps you figure out if something is worth buying. The more you practice making these choices, the better you get at it — and the more your savings will grow.
+A clock in a game wants you to hurry. Wait, and ask.
+
+One soap costs 1 dollar, and four in a pack cost 5. Here the single ones are cheaper. Work it out.
+
+You borrow 10 dollars and pay 13 back. Waiting would have saved 3.
+
+A jar can be lost. You can take your money out of a bank again. Most banks in the United States are insured. If such a bank fails, the government pays back up to 250,000 dollars for one person. Not every app or shop that takes money is insured.
+
+People have different amounts. After rent, food and the bus there may be nothing left. That is not a mistake.
+
+Gift-card numbers are money. Never send them. Tell a grown-up you trust, also afterward.

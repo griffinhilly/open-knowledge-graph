@@ -1,0 +1,560 @@
+{
+ "topic": "goods-and-services",
+ "understand": {
+  "two": "a good is a thing one can get and keep or use up; a service is work that somebody does for you",
+  "test": "the test: what do you have afterward, a thing, or something that was done?",
+  "both": "many businesses sell both, and nearly every good has services behind it: growing, driving, selling",
+  "pay": "not every service is paid for by the person who gets it: libraries, public schools and fire departments are paid from taxes; some are gifts",
+  "worth": "both cost work; neither is worth more"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells goods from services when the words sound alike"
+  },
+  "think": {
+   "claim": "recognize",
+   "does": "finds both in one business and knows who pays"
+  },
+  "behind": {
+   "claim": "explain",
+   "does": "finds the services behind one good"
+  },
+  "stand": {
+   "claim": "produce",
+   "does": "plans a small stand with one good and one service"
+  },
+  "day": {
+   "claim": "transfer",
+   "does": "keeps count of goods and services for one day"
+  }
+ },
+ "errors": {
+  "you-get-it-so-good": {
+   "looks": "calls a service a good because one gets something",
+   "suggests": "one does get a haircut",
+   "next": "ask: can you put it on the table?"
+  },
+  "goes-by-the-word": {
+   "looks": "goes by a word in the clue",
+   "suggests": "bus or piano sounds like a thing",
+   "next": "ask: what is paid for: the thing, or what somebody does?"
+  },
+  "only-from-shops": {
+   "looks": "thinks that goods come only from shops",
+   "suggests": "that is where we buy",
+   "next": "ask: is it a thing? then who made it does not matter"
+  },
+  "only-one-kind": {
+   "looks": "thinks that a business sells only one kind",
+   "suggests": "one part is easier to see",
+   "next": "ask: what work do they do for you there?"
+  },
+  "free-means-no-cost": {
+   "looks": "thinks that what is free for us costs nobody anything",
+   "suggests": "nobody pays at the door",
+   "next": "ask: who pays the person who works there?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the little story does not say",
+   "suggests": "may have read fast, or may be guessing",
+   "next": "read the story again together and put a finger on the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "thing-or-work",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "gs",
+    "groups": {
+     "g": "a thing: a good",
+     "s": "work: a service"
+    },
+    "items": [
+     {
+      "t": "a toy bus",
+      "g": "g",
+      "e": {
+       "s": "goes-by-the-word"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "a used bicycle",
+      "g": "g",
+      "e": {
+       "s": "goes-by-the-word"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "a keyboard for making music",
+      "g": "g",
+      "e": {
+       "s": "goes-by-the-word"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "a pair of scissors from a barber shop",
+      "g": "g",
+      "e": {
+       "s": "goes-by-the-word"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "eggs from a neighbor’s hens",
+      "g": "g",
+      "e": {
+       "s": "only-from-shops"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "a scarf that Aunt Jo knitted for the fair",
+      "g": "g",
+      "e": {
+       "s": "only-from-shops"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "a leash for a dog",
+      "g": "g",
+      "e": {
+       "s": "goes-by-the-word"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "a sack of potatoes at the farm gate",
+      "g": "g",
+      "e": {
+       "s": "only-from-shops"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "a book about cooking",
+      "g": "g",
+      "e": {
+       "s": "goes-by-the-word"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "getting a spare tire to take home",
+      "g": "g",
+      "e": {
+       "s": "goes-by-the-word"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "getting a new bar of soap",
+      "g": "g",
+      "w": "r11"
+     },
+     {
+      "t": "a ride on a bus",
+      "g": "s",
+      "e": {
+       "g": "goes-by-the-word"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "a piano lesson",
+      "g": "s",
+      "e": {
+       "g": "goes-by-the-word"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "a haircut",
+      "g": "s",
+      "e": {
+       "g": "you-get-it-so-good"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "a checkup at the dentist",
+      "g": "s",
+      "e": {
+       "g": "you-get-it-so-good"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "a walk for your dog while you work",
+      "g": "s",
+      "e": {
+       "g": "goes-by-the-word"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "getting a coat cleaned",
+      "g": "s",
+      "e": {
+       "g": "you-get-it-so-good"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "an evening with a babysitter",
+      "g": "s",
+      "w": "r18"
+     },
+     {
+      "t": "getting a leaky pipe mended",
+      "g": "s",
+      "e": {
+       "g": "you-get-it-so-good"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "a tour of a cave",
+      "g": "s",
+      "w": "r20"
+     },
+     {
+      "t": "help with a tax form",
+      "g": "s",
+      "e": {
+       "g": "you-get-it-so-good"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "getting the lawn mowed",
+      "g": "s",
+      "e": {
+       "g": "you-get-it-so-good"
+      },
+      "w": "r22"
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-does-what-for-whom",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "biz",
+    "items": [
+     {
+      "id": "rest",
+      "show": "At Rosa’s place you sit down. Somebody cooks noodles, brings them and clears the table.",
+      "a": "both, noodles and work",
+      "no": {
+       "only a good, the noodles": "only-one-kind",
+       "only a service, the cooking": "only-one-kind"
+      }
+     },
+     {
+      "id": "bike",
+      "show": "At a bike shop Ali buys a bell. Then the mechanic fixes his brakes.",
+      "a": "fixing the brakes",
+      "no": {
+       "the bell": "goes-by-the-word",
+       "both of them": "only-one-kind"
+      }
+     },
+     {
+      "id": "lib",
+      "show": "Jin borrows three books from the public library. Jin pays nothing.",
+      "a": "people of the town, through taxes",
+      "no": {
+       "nobody, for the library is free": "free-means-no-cost",
+       "Jin will pay when she is older": "free-means-no-cost"
+      }
+     },
+     {
+      "id": "fire",
+      "show": "The fire is out. The Shahs get no bill for the trucks.",
+      "a": "It is a service that many pay for together.",
+      "no": {
+       "It cost nothing, for nobody ever paid for it.": "free-means-no-cost",
+       "It is a good, for they got help.": "you-get-it-so-good"
+      }
+     },
+     {
+      "id": "bread",
+      "show": "Farmer, miller, truck driver, baker, cashier: all have to do with one loaf of bread.",
+      "a": "Much work stands behind one good.",
+      "no": {
+       "Bread is a service, not a good.": "goes-by-the-word",
+       "Only the work of the baker counts here.": "only-one-kind"
+      }
+     },
+     {
+      "id": "snow",
+      "show": "Ella shovels snow for five neighbors and gets three dollars from each.",
+      "a": "a service",
+      "no": {
+       "a good, the snow": "goes-by-the-word",
+       "nothing, for she has no shop": "only-from-shops"
+      }
+     },
+     {
+      "id": "trade",
+      "show": "Mr. Oz repairs Mrs. Kay’s roof. She gives him forty jars of honey.",
+      "a": "a service for a good",
+      "no": {
+       "a good for a good": "you-get-it-so-good",
+       "nothing, for no money was paid": "free-means-no-cost"
+      }
+     },
+     {
+      "id": "gran",
+      "show": "Grandpa cooks for Mia every day. No money changes hands.",
+      "a": "work for her that is not paid",
+      "no": {
+       "nothing, for work is only for pay": "free-means-no-cost",
+       "he is selling her a good": "you-get-it-so-good"
+      }
+     },
+     {
+      "id": "same",
+      "show": "Lu says: “A teacher makes nothing. A baker makes bread. So bakers count for more.”",
+      "a": "Teaching is work that people need, too.",
+      "no": {
+       "Right, only things are worth something.": "only-one-kind",
+       "Then teachers should bake as well.": "not-in-the-story"
+      }
+     },
+     {
+      "id": "cut",
+      "show": "At the salon Ada gets her hair cut and buys a comb.",
+      "a": "the comb",
+      "no": {
+       "the haircut": "you-get-it-so-good",
+       "the scissors": "goes-by-the-word"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-stands-behind-it",
+   "can": "behind",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "a pencil",
+      "a slice of bread",
+      "a sock",
+      "a library book"
+     ]
+    }
+   },
+   "materials": "{thing} | paper and pencil",
+   "setup": "put it in the middle of the table",
+   "ask": "child draws the thing in the middle and around it everybody who did something so that it could get here: made it, grew it, drove it, cleaned the store, sold it, repaired the truck | find at least five | mark: who made a thing? who did a service? | ask: what happens if one of them is missing? | then: which of these people did we pay when we bought it? (all of them get a part of the price)",
+   "watch": [
+    {
+     "see": "finds services such as driving and selling",
+     "means": "sees what is hidden",
+     "next": "ask: who helps the driver?"
+    },
+    {
+     "see": "names only the maker",
+     "means": "the usual start",
+     "next": "ask: how did it get from there to here?"
+    },
+    {
+     "see": "says that a machine made it",
+     "means": "partly",
+     "next": "ask: who looks after the machine?"
+    },
+    {
+     "see": "argues about one person: good or service?",
+     "means": "good thinking",
+     "next": "let both reasons stand; the baker makes a thing, and selling it is a service"
+    }
+   ],
+   "safety": "food: check for allergies if you eat it"
+  },
+  {
+   "id": "plan-a-small-stand",
+   "can": "stand",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "good": "a drawing",
+      "serve": "sharpening three pencils"
+     },
+     {
+      "good": "a folded paper boat",
+      "serve": "reading a page aloud"
+     },
+     {
+      "good": "a bookmark",
+      "serve": "pairing ten socks"
+     },
+     {
+      "good": "a paper flower",
+      "serve": "a song on request"
+     }
+    ]
+   },
+   "materials": "paper, pencils | twenty dry beans or paper slips as play money",
+   "setup": "a stand at home, for you as the customer | it offers one good and one service, for example: {good}, and {serve}",
+   "ask": "child writes a sign: what costs how many beans? | you have twenty beans and one wish that is not on the sign | trade | then ask: which one cost you more time? which one could you sell to ten people at once? | what did you pay for with the service? | change one price: what may happen? | no real money, unless you want it so",
+   "watch": [
+    {
+     "see": "sets a price for own time",
+     "means": "sees that work has a price",
+     "next": "ask: how much for double the time?"
+    },
+    {
+     "see": "gives everything away",
+     "means": "kind",
+     "next": "say: some services are gifts; who does the work still needs lunch"
+    },
+    {
+     "see": "mixes up the two",
+     "means": "happens",
+     "next": "ask: what do I have in my hand afterward?"
+    },
+    {
+     "see": "asks far too much",
+     "means": "tries it out",
+     "next": "say: then I will keep my beans; what now?"
+    }
+   ],
+   "safety": "beans: choking risk for a child under 3 or one who mouths things; take paper slips then, and put them away after | the stand is indoors, only for people you know"
+  },
+  {
+   "id": "count-one-day",
+   "can": "day",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "part": [
+      "the time until noon",
+      "the time after school",
+      "one trip to the store or the library"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "draw two columns: things we got or used up, work that somebody did for us | watch only {part}",
+   "ask": "child makes a mark or writes a word each time | in the evening look: which column is longer? | ask: which services did you not notice at first? (water, power, trash, a bus, a teacher) | who was paid by us, who from taxes, who by nobody? | find one that was hard to place, and say why",
+   "watch": [
+    {
+     "see": "finds services one does not see",
+     "means": "looks closely",
+     "next": "ask: who works for us at night?"
+    },
+    {
+     "see": "writes only shopping",
+     "means": "goods are easy to see",
+     "next": "ask: who did something for you today?"
+    },
+    {
+     "see": "writes down who earns what",
+     "means": "not needed",
+     "next": "say: today it is only about what, not how much"
+    },
+    {
+     "see": "counts own help in the house",
+     "means": "right",
+     "next": "ask: is that a service? who pays for it?"
+    }
+   ],
+   "safety": "nothing about what the family can or cannot pay for"
+  }
+ ],
+ "left_out": {
+  "what the family can pay for": "private",
+  "which jobs are worth more": "not the point",
+  "apps, films and other things without a body": "people argue whether they are goods or services; on no card and in no game"
+ },
+ "sources": [
+  "https://www.consumerfinance.gov/consumer-tools/money-as-you-grow/school-age-children-preteens/"
+ ],
+ "lines": {
+  "gs": "what does the customer pay for here?",
+  "gs.r1": "the customer takes home a toy",
+  "gs.r2": "used or new, it is a thing",
+  "gs.r3": "it is a thing; lessons on it would be a service",
+  "gs.r4": "the scissors are a thing, whoever sells them",
+  "gs.r5": "goods need not come from a store",
+  "gs.r6": "homemade things are goods too",
+  "gs.r7": "it is a thing; walking the dog would be a service",
+  "gs.r8": "it is a thing, sold without a store",
+  "gs.r9": "the book is a thing",
+  "gs.r10": "the tire is a thing; putting it on is a service",
+  "gs.r11": "it is a thing that gets used up",
+  "gs.r12": "you get somewhere; afterward you have no thing in your hand",
+  "gs.r13": "somebody teaches; the piano stays where it is",
+  "gs.r14": "somebody cuts; you leave with less hair, not with a thing",
+  "gs.r15": "somebody looks after your teeth",
+  "gs.r16": "somebody walks for you",
+  "gs.r17": "you bring your own coat and get the same coat back, clean",
+  "gs.r18": "somebody looks after the children",
+  "gs.r19": "you pay for the plumber’s work",
+  "gs.r20": "a guide leads you and explains",
+  "gs.r21": "somebody works on your form",
+  "gs.r22": "somebody does the work; the lawn was yours before",
+  "biz.rest": "what is sold here?",
+  "biz.rest.why": "the noodles are a good; cooking, bringing and clearing up are services",
+  "biz.bike": "which one is the service?",
+  "biz.bike.why": "the bell is a thing; fixing is work",
+  "biz.lib": "who pays the librarian?",
+  "biz.lib.why": "many people pay a little, and all may use it",
+  "biz.fire": "what is right?",
+  "biz.fire.why": "fire departments are mostly paid from taxes, and many firefighters are volunteers",
+  "biz.bread": "what does this show?",
+  "biz.bread.why": "the loaf is a good; the driving and the selling are services",
+  "biz.snow": "what does Ella sell?",
+  "biz.snow.why": "she sells her work; the snow is only what she moves",
+  "biz.trade": "what was traded?",
+  "biz.trade.why": "one can trade without money; the repair is work, the honey is a thing",
+  "biz.gran": "what is he doing?",
+  "biz.gran.why": "a good part of all work is done at home, without pay",
+  "biz.same": "what do you say?",
+  "biz.same.why": "what one learns stays, though one cannot put it on the table",
+  "biz.cut": "what does she carry home as a good?",
+  "biz.cut.why": "the haircut is a service; it was done for her"
+ }
+}

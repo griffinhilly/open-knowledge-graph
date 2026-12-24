@@ -1,0 +1,130 @@
+{
+ "title": "The water cycle",
+ "intro": "Your child is learning that water moves round and round between sea, air and land, by evaporation, condensation and precipitation, with no beginning and no end.",
+ "errors": {
+  "mixes-up-and-drops": {
+   "means": "The two are opposites and the words are long, so your child may mix them up.",
+   "next": "Ask, \"Is water turning into a gas we cannot see, or are drops appearing?\""
+  },
+  "mixes-drops-and-falling": {
+   "means": "Both bring water back into sight, so your child may mix them up.",
+   "next": "Ask, \"Is it falling from a cloud, or forming right there?\""
+  },
+  "mixes-drying-and-falling": {
+   "means": "Your child may not know the words yet.",
+   "next": "Ask, \"Is the water going up into the air, or coming down?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have started from the end, or read the task the other way.",
+   "next": "Ask, \"Which of these comes before the others? Put a finger on it.\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may not be sure of this part yet, or may have tapped too fast.",
+   "next": "Tell the whole line in your own words, then have your child place these three."
+  }
+ },
+ "tasks": {
+  "what-is-the-water-doing": {
+   "title": "What is the water doing",
+   "about": "This checks whether your child can tell evaporation, condensation and precipitation apart in everyday events."
+  },
+  "from-sea-to-river": {
+   "title": "From sea to river",
+   "about": "This checks whether your child can put one trip of water in order."
+  },
+  "a-water-cycle-in-a-box": {
+   "title": "Water cycle in a box",
+   "materials": "A clear plastic box with a clear lid that closes well, a few spoonfuls of lukewarm water, and {extra}.",
+   "setup": "Wipe the inside of the lid dry, put the water in the box and close it. Then {place}. Take care: {hot}.",
+   "say": "Ask, \"What will we see on the lid {wait}? Why?\" Look without opening. Small drops usually form underneath. Ask, \"Which part is the sea? Where is evaporation, condensation, rain? How is the real sky different?\" The sky has no lid, but has wind and hills. Clouds form on tiny dust bits.",
+   "watch": [
+    {
+     "see": "Names what each part stands for, and one thing that does not fit.",
+     "means": "Your child can use a model and see its limits.",
+     "next": "Ask, \"Is there still as much water in the box? How could we find out?\" Weigh it with the lid on, before and after."
+    },
+    {
+     "see": "Says the drops splashed or leaked up there.",
+     "means": "That is a sensible guess.",
+     "next": "Wipe the lid, close it, and do not move the box this time."
+    },
+    {
+     "see": "Says the water is gone or used up.",
+     "means": "It may look like less.",
+     "next": "Ask, \"Did anything leave the box?\""
+    },
+    {
+     "see": "Finds no drops yet.",
+     "means": "The lid is as warm as the water.",
+     "next": "Put something cold on the lid, or wait until evening."
+    }
+   ],
+   "safety": "Use plastic, not glass, and water that is lukewarm, never hot. A box in strong sun can get warm, so an adult feels it before anyone else. Ice cubes are a choking risk for a child under 3 or one who mouths things. Stay near water with a young child about. Empty and dry the box after, and do not drink the water. At a sill, keep the window closed or guarded, allow no climbing and keep blind cords out of reach."
+  },
+  "how-did-it-get-here": {
+   "title": "How did it get here",
+   "materials": "A glass of water, and paper and pencil if you like.",
+   "setup": "Pour a glass of water and look at it together.",
+   "say": "\"Some of this water was once {start}. How could it have got into this glass? Tell or draw the whole trip.\" One way: {way}. Many ways are right. Then ask, \"Can you find a different second way?\"",
+   "watch": [
+    {
+     "see": "Each step can really happen, and one leads to the next.",
+     "means": "Your child can use the cycle to explain something new.",
+     "next": "Ask, \"Where may this water be in a hundred years?\""
+    },
+    {
+     "see": "Goes straight from there to the glass.",
+     "means": "Your child may be leaving out the part in the air, or thinking of a pipe.",
+     "next": "Ask, \"Did it change on the way? Was it ever a gas?\""
+    },
+    {
+     "see": "Gets stuck in a cloud.",
+     "means": "This step is the hardest to picture.",
+     "next": "Ask, \"What do small drops do when they join?\""
+    },
+    {
+     "see": "Uses rivers, soil or wells and no cloud.",
+     "means": "This can be right, since melted snow and ground water do reach a tap that way.",
+     "next": "Ask, \"How did it get up the hill to begin with?\""
+    }
+   ]
+  },
+  "mend-the-water-story": {
+   "title": "Mend the water story",
+   "materials": "Nothing.",
+   "setup": "Read the sentence as if it came from a book.",
+   "say": "\"A book says: {claim} Is that right? What would you write instead?\" An answer: {answer}. Then ask, \"What at home shows it?\" Something that shows it: {show}.",
+   "watch": [
+    {
+     "see": "Mends it and names something that shows it.",
+     "means": "Your child may understand it, and not only know the words.",
+     "next": "Ask your child to make a wrong sentence for you to mend."
+    },
+    {
+     "see": "Says it is right.",
+     "means": "It is a common idea, and it sounds right.",
+     "next": "Look at the thing that shows it, then read the sentence again."
+    },
+    {
+     "see": "Says it is wrong, but gives no better one.",
+     "means": "Your child feels that something is off.",
+     "next": "Ask, \"Which word would you change?\""
+    },
+    {
+     "see": "Uses their own words and not the long ones.",
+     "means": "That is fine, because the idea counts.",
+     "next": "Say the long word once, and go on."
+    }
+   ],
+   "safety": "Use no boiling water, kettle or steam, because they burn."
+  }
+ },
+ "lines": {
+  "water-steps": "What is the water doing here? Tap one. Then tap the check mark.",
+  "water-steps.up": "Evaporation: water turns into a gas we cannot see, in the air.",
+  "water-steps.drops": "Condensation: water gas in the air cools into tiny drops.",
+  "water-steps.down": "Precipitation: water falls from a cloud.",
+  "sea-to-river": "Follow some water from the sea to a river. Tap them in order. Then tap the check mark.",
+  "sea-to-river.why": "The sun warms the sea, and water goes up as gas. It cools into cloud drops, which fall. Then it runs downhill."
+ }
+}

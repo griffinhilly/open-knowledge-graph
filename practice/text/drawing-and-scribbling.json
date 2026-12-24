@@ -1,0 +1,134 @@
+{
+ "title": "Drawing and scribbling",
+ "intro": "Any mark your child makes is drawing, and scribbles count. Your child is learning that marks can be big or tiny, slow or fast, round or broken, and that a drawing can carry a story or just be marks.",
+ "errors": {},
+ "tasks": {
+  "draw-the-way-it-moves": {
+   "title": "Draw how it moves",
+   "materials": "Something to draw on: {surface}. You also need crayons, or chalk if you draw on pavement.",
+   "setup": "Leave plenty of room for a whole arm to move.",
+   "say": "\"Let your hand draw the way {mover} moves.\" You can make the movement in the air first: {way}. Then wait.",
+   "watch": [
+    {
+     "see": "Changes the speed or size of the marks.",
+     "means": "Your child's hand is playing with the idea.",
+     "next": "Let your child pick what moves next."
+    },
+    {
+     "see": "Draws a picture of {mover}.",
+     "means": "That is another good way to take it.",
+     "next": "Watch, and ask nothing."
+    },
+    {
+     "see": "Goes their own way.",
+     "means": "The drawing belongs to your child.",
+     "next": "Say what you see, such as long loops or tiny dots."
+    },
+    {
+     "see": "Watches.",
+     "means": "Watching is a start.",
+     "next": "Draw beside your child without saying anything."
+    }
+   ],
+   "safety": "Use washable tools. Marker caps and bits of chalk or crayon are a choking risk for a child under 3 or one who mouths things. On pavement, stay away from cars. Hot sun can make pavement burn: test it with the back of your hand, and use shade or a cool time.",
+   "values": {
+    "round and round, then stop": "around and around, then stop"
+   }
+  },
+  "what-could-this-be": {
+   "title": "What could this be",
+   "materials": "You need paper and two crayons.",
+   "setup": "Draw {start} on the paper.",
+   "say": "\"This one is not finished. What does it need?\" How to play: {turn}.",
+   "watch": [
+    {
+     "see": "Adds to the mark.",
+     "means": "Your child takes up someone else's idea and changes it.",
+     "next": "Let your child start the next one."
+    },
+    {
+     "see": "Says what it is now.",
+     "means": "Your child sees something in the marks.",
+     "next": "Ask, \"What else is there?\""
+    },
+    {
+     "see": "Covers it with scribble.",
+     "means": "That is a fine way to finish it.",
+     "next": "Say what happened: \"You covered it all.\""
+    },
+    {
+     "see": "Wants their own sheet.",
+     "means": "Your child wants to begin from nothing.",
+     "next": "Hand one over and draw side by side."
+    }
+   ],
+   "safety": "Use washable tools. Marker caps and bits of chalk or crayon are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "child adds, then adult adds something small, then child": "your child adds, then you add something small, then your child again",
+    "child adds all the rest": "your child adds all the rest",
+    "both draw at the same time, adult only small marks": "you both draw at the same time, and you make only small marks"
+   }
+  },
+  "tell-if-you-like": {
+   "title": "Tell if you like",
+   "materials": "A drawing your child has just made.",
+   "setup": "Sit beside your child. Something to look for: {notice}. Whatever is really there will do.",
+   "say": "Say what you see, in plain words. \"Do you want to tell me about it?\" Wait. It is fine if your child says no. \"Shall we keep it {keep}?\"",
+   "watch": [
+    {
+     "see": "Tells a story, long or short.",
+     "means": "Marks and words are working together.",
+     "next": "Offer to write your child's words on the back."
+    },
+    {
+     "see": "The story changes each time.",
+     "means": "This is usual. A drawing can be many things.",
+     "next": "Enjoy the new one."
+    },
+    {
+     "see": "Says it is nothing, or just lines.",
+     "means": "Marks do not have to be something.",
+     "next": "Say you like looking at the lines."
+    },
+    {
+     "see": "Says nothing.",
+     "means": "Your child may be done, or still in it.",
+     "next": "Leave it there."
+    }
+   ],
+   "values": {
+    "where the lines go round": "where the lines go around",
+    "where child pressed hard": "where your child pressed hard"
+   }
+  },
+  "draw-while-telling": {
+   "title": "Draw and tell",
+   "materials": "For drawing: {where}.",
+   "setup": "Make a drawing of your own too, with quick, simple lines.",
+   "say": "\"I am going to draw about {about}. I will tell you while I draw. Your turn, if you like.\" Any marks will do.",
+   "watch": [
+    {
+     "see": "Draws and talks at the same time.",
+     "means": "The telling and the marks help each other.",
+     "next": "Ask, \"And then what?\""
+    },
+    {
+     "see": "Talks a lot and draws little.",
+     "means": "The story is ahead of the hand.",
+     "next": "Listen. That is enough."
+    },
+    {
+     "see": "Says \"I can't draw it.\"",
+     "means": "Your child may be comparing with other pictures.",
+     "next": "Show your own wobbly lines, and leave the drawing to your child."
+    },
+    {
+     "see": "Asks you to draw it.",
+     "means": "Your child wants to share the work.",
+     "next": "Ask, \"Which bit do you want to do?\""
+    }
+   ],
+   "safety": "Use washable tools. Marker caps and bits of chalk or crayon are a choking risk for a child under 3 or one who mouths things. With a stick, stay in one place and keep it away from eyes. Use soil and sand damp, not dusty. Keep them away from mouths and wash hands after. Avoid places used by cats or dogs, and ground beside old painted walls or busy roads, because of lead. On pavement, stay away from cars. Hot sun can make pavement burn: test it with the back of your hand, and use shade or a cool time. Stay close to the cup of water, and empty it after."
+  }
+ }
+}

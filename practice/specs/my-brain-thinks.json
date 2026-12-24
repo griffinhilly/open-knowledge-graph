@@ -1,0 +1,383 @@
+{
+ "topic": "my-brain-thinks",
+ "understand": {
+  "all": "the brain does far more than schoolwork: it senses, moves, remembers, chooses, feels and dreams",
+  "learn": "the brain changes when we practise; that is what learning is",
+  "memory": "how we try to remember makes a difference: groups and stories help many people",
+  "feel": "feelings are made in the brain, though we notice them in the chest or the belly",
+  "safe": "the skull guards the brain; a helmet helps to protect it from a bad injury, and no helmet stops every injury"
+ },
+ "can": {
+  "jobs": {
+   "claim": "recognize",
+   "does": "tells which jobs belong to the brain, feelings too"
+  },
+  "busy": {
+   "claim": "explain",
+   "does": "finds several jobs the brain did in one small everyday act"
+  },
+  "memory": {
+   "claim": "transfer",
+   "does": "tests two ways of remembering in a fair way"
+  },
+  "practice": {
+   "claim": "explain",
+   "does": "shows from own tries that practice changes what one can do"
+  },
+  "helmet": {
+   "claim": "transfer",
+   "does": "answers a weak argument about helmets"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "say what each part does in one sentence, then try the thing again"
+  },
+  "feelings-in-the-heart": {
+   "looks": "gives a feeling, such as fear or love, to the heart",
+   "suggests": "songs and hearts on cards say so, and a scared heart does beat fast",
+   "next": "say: the brain makes the feeling, and it tells the heart to speed up"
+  },
+  "body-news-not-brain": {
+   "looks": "gives seeing, dreaming or a feeling to another part",
+   "suggests": "may think the brain is only for thinking and school",
+   "next": "ask: who makes sense of what the eyes send?"
+  }
+ },
+ "lines": {
+  "whose-job": "which part of the body does this job?",
+  "whose-job.brain": "the brain does this | it senses, feels, moves, remembers and dreams",
+  "whose-job.heart": "the heart does this | it is a pump for blood",
+  "whose-job.lungs": "the lungs do this | they bring oxygen in and let waste gas out",
+  "whose-job.stomach": "the stomach does this | it holds food, squeezes it and mixes it with juices"
+ },
+ "tasks": [
+  {
+   "id": "whose-job-is-it",
+   "can": "jobs",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 8,
+   "gen": "sortInto",
+   "params": {
+    "ask": "whose-job",
+    "groups": {
+     "brain": "brain",
+     "heart": "heart",
+     "lungs": "lungs",
+     "stomach": "stomach"
+    },
+    "items": [
+     {
+      "t": "remembering the way home",
+      "g": "brain"
+     },
+     {
+      "t": "feeling scared of the dark",
+      "g": "brain",
+      "e": {
+       "heart": "feelings-in-the-heart",
+       "stomach": "body-news-not-brain"
+      }
+     },
+     {
+      "t": "feeling love for someone",
+      "g": "brain",
+      "e": {
+       "heart": "feelings-in-the-heart"
+      }
+     },
+     {
+      "t": "making sense of what your eyes see",
+      "g": "brain",
+      "e": {
+       "heart": "body-news-not-brain",
+       "lungs": "body-news-not-brain",
+       "stomach": "body-news-not-brain"
+      }
+     },
+     {
+      "t": "making your dreams",
+      "g": "brain",
+      "e": {
+       "heart": "body-news-not-brain",
+       "lungs": "body-news-not-brain",
+       "stomach": "body-news-not-brain"
+      }
+     },
+     {
+      "t": "pushing blood down to your toes",
+      "g": "heart"
+     },
+     {
+      "t": "sending blood out to pick up oxygen",
+      "g": "heart"
+     },
+     {
+      "t": "making the beat you feel at your wrist",
+      "g": "heart"
+     },
+     {
+      "t": "pumping blood while you sleep",
+      "g": "heart"
+     },
+     {
+      "t": "taking oxygen out of the air",
+      "g": "lungs"
+     },
+     {
+      "t": "filling up with air",
+      "g": "lungs"
+     },
+     {
+      "t": "letting waste gas out of the blood",
+      "g": "lungs"
+     },
+     {
+      "t": "getting bigger when you breathe in",
+      "g": "lungs"
+     },
+     {
+      "t": "mixing a meal with acid",
+      "g": "stomach"
+     },
+     {
+      "t": "squeezing food into a thick soup",
+      "g": "stomach"
+     },
+     {
+      "t": "holding on to lunch for a while",
+      "g": "stomach"
+     },
+     {
+      "t": "passing food on to the small intestine",
+      "g": "stomach"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-was-your-brain-up-to",
+   "can": "busy",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "did": "poured a drink of water",
+      "ideas": "sense: saw the water rise; move: tipped the jug; remember: where the cups are; choose: when to stop; feel: thirsty, or proud"
+     },
+     {
+      "did": "played a card or board game",
+      "ideas": "sense: read the cards; move: put one down; remember: the rules; choose: which card; feel: excited or cross"
+     },
+     {
+      "did": "told someone about the day",
+      "ideas": "sense: saw the listener's face; move: lips and tongue; remember: what happened; choose: what to leave out; feel: funny or tired"
+     },
+     {
+      "did": "got dressed to go out",
+      "ideas": "sense: felt which way round the sleeve was; move: buttons; remember: where the shoes are; choose: which jacket; feel: hurried or glad"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "right after child has {did}",
+   "ask": "say: your brain was busy just then. find a job it did for each word: sense, move, remember, choose, feel | write one line for each | possible answers: {ideas} | then: which of these did you not notice at the time?",
+   "watch": [
+    {
+     "see": "fills most of the five words",
+     "means": "may see the brain as more than thinking",
+     "next": "ask: which one could a robot do?"
+    },
+    {
+     "see": "writes only thinking",
+     "means": "thinking is the job we notice",
+     "next": "ask: how did your hand know where to go?"
+    },
+    {
+     "see": "puts a feeling in the heart or the belly",
+     "means": "that is where feelings are often noticed",
+     "next": "say: the brain makes the feeling, and the body joins in"
+    },
+    {
+     "see": "cannot find a feeling",
+     "means": "it may have been a calm moment",
+     "next": "say: calm or bored is a feeling too"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-ways-to-remember",
+   "can": "memory",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "way": [
+      "sort the things into groups in your head",
+      "make up a silly story with all the things in it",
+      "picture each thing in a different place in your home"
+     ]
+    }
+   },
+   "materials": "paper and pencil | a clock | a helper",
+   "setup": "helper writes two lists of ten things, just as hard as each other, and keeps them hidden | list one: look for one minute, only read it over and over | list two: look for one minute and {way} | after each: cover it, wait one minute while you talk about something else, then write down all you can",
+   "ask": "before: which way will work better for you? | after: compare your two results, only with each other | then: was it a fair test? what was different besides the way? how could you check again? | usual result: many people remember more with the second way, but not every time",
+   "watch": [
+    {
+     "see": "says one try is not enough, or that one list was easier",
+     "means": "may think like a tester",
+     "next": "swap: new lists, the other way first"
+    },
+    {
+     "see": "second list does no better",
+     "means": "happens: tired by then, or the way was new",
+     "next": "try again tomorrow with the order changed"
+    },
+    {
+     "see": "wants to beat the helper",
+     "means": "turns it into a contest",
+     "next": "say: we test two ways, not two people"
+    },
+    {
+     "see": "is upset about forgetting",
+     "means": "forgetting is usual, for everyone",
+     "next": "say: ten is a lot; try six"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "ten-tries",
+   "can": "practice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "paper and pencil",
+      "do": "write your name with the hand you do not write with"
+     },
+     {
+      "need": "a rolled-up sock and a bowl",
+      "do": "toss a rolled-up sock into a bowl three steps away, with the hand you use less"
+     },
+     {
+      "need": "paper and pencil",
+      "do": "draw a star while looking only at its reflection in a mirror"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "{do} | one try, look at it, keep it or note how it went | then four more tries today, and five on another day | keep them in order",
+   "ask": "before the first try: how will the tenth look? | after ten: put first and last side by side: what changed? | what changed inside your head? | answer: the brain makes links between its cells stronger when we do a thing again and again | compare only with your own first try",
+   "watch": [
+    {
+     "see": "points to a real change and says practice did it",
+     "means": "may see learning as something the brain does",
+     "next": "ask: what else did your brain learn like this?"
+    },
+    {
+     "see": "says: I am just bad at it",
+     "means": "takes the first try for the final word",
+     "next": "look at try one and try ten together; or give it two more days"
+    },
+    {
+     "see": "sees no change",
+     "means": "ten can be too few",
+     "next": "look for something small: faster, smoother, less thinking"
+    },
+    {
+     "see": "gives up after three",
+     "means": "it is odd and tiring",
+     "next": "stop, go on tomorrow; a rest between is good for learning"
+    }
+   ],
+   "safety": "soft things only for tossing, away from lamps and glass"
+  },
+  {
+   "id": "helmet-argument",
+   "can": "helmet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "My skull is hard, so I do not need a helmet",
+      "answer": "the brain is soft and can be hurt inside a skull that is not broken; the foam in a helmet takes up part of the hit",
+      "hint": "what is inside the hard skull?"
+     },
+     {
+      "claim": "I have a helmet on, so nothing can happen to my head",
+      "answer": "a helmet makes a bad head injury less likely; no helmet stops every injury, so ride carefully too",
+      "hint": "is any helmet perfect?"
+     },
+     {
+      "claim": "This helmet was in a crash, but it looks fine",
+      "answer": "bike helmets are made for one serious hit; the foam may be crushed where you cannot see it; get another one",
+      "hint": "what happened to the foam in that crash?"
+     }
+    ]
+   },
+   "materials": "none | a bike helmet to look at, if you have one",
+   "setup": "say: someone at the park says: \"{claim}\"",
+   "ask": "ask: is that true? what would you say back? | answer: {answer} | then: write one line for a poster at the park",
+   "watch": [
+    {
+     "see": "gives a reason with the brain in it",
+     "means": "may link soft brain, hard skull and helmet",
+     "next": "ask: for what else do people wear helmets?"
+    },
+    {
+     "see": "says only: it is a rule",
+     "means": "knows the rule, not yet the reason",
+     "next": "ask: what is the rule for?"
+    },
+    {
+     "see": "agrees with the speaker",
+     "means": "the argument sounds sensible",
+     "next": "ask: {hint}"
+    },
+    {
+     "see": "says a helmet is not cool or not comfortable",
+     "means": "an honest reason people have",
+     "next": "look at the fit together: level, snug, strap closed"
+    }
+   ],
+   "safety": "after a hard knock to the head, stop playing and tell an adult at once | any of these: 911 or the emergency room now: headache that gets worse and does not go away, vomiting again and again, a seizure, does not know people or places, confusion or odd behavior, slurred speech, weakness, numbness or poor coordination, one pupil larger or double vision, passed out, very sleepy or hard to wake"
+  }
+ ],
+ "left_out": {
+  "does a bigger brain mean a smarter person": "there is a weak link in studies and it says very little about one person; corrected in the lesson, not a quiz",
+  "nerves and message routes": "brain-and-nerves",
+  "testing how clever child is": "never"
+ },
+ "sources": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9513669/ and https://eric.ed.gov/?id=EJ953766 (search summaries: children name thinking first, senses later)",
+  "https://my.clevelandclinic.org/health/body/21704-heart",
+  "https://www.cdc.gov/heads-up/prevention/ (search summary)",
+  "https://www.cdc.gov/heads-up/signs-symptoms/index.html",
+  "https://www.psych.uni-goettingen.de/de/biopers/publications_department/pietschnigetal2015 (search summary)"
+ ]
+}

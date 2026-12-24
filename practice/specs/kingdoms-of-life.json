@@ -1,0 +1,570 @@
+{
+ "topic": "kingdoms-of-life",
+ "understand": {
+  "what": "a kingdom is one of the widest groups of living things",
+  "marks": "how many cells, with or without a nucleus, and how it gets its food",
+  "fungi": "fungi soak up food from what they grow on; they are not plants",
+  "one": "one cell does not mean bacterium: yeast and amoebas have a nucleus",
+  "still": "staying in one place does not make a plant: corals and sponges are animals",
+  "count": "books count five, six or seven kingdoms, since scientists draw the borders differently; three domains stand above them: bacteria, archaea, and all with a nucleus"
+ },
+ "can": {
+  "place": {
+   "claim": "recognize",
+   "does": "puts living things in a kingdom"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "gives cells and food as reasons"
+  },
+  "questions": {
+   "claim": "produce",
+   "does": "asks questions that lead to the kingdom"
+  },
+  "find": {
+   "claim": "transfer",
+   "does": "finds members of several kingdoms nearby"
+  }
+ },
+ "errors": {
+  "counts-fungi-as-plants": {
+   "looks": "puts fungi with the plants",
+   "suggests": "may go by growing out of the ground",
+   "next": "ask: where is its green? what does it live on?"
+  },
+  "goes-by-looks": {
+   "looks": "goes by size or looks",
+   "suggests": "may sort by what is seen first",
+   "next": "ask: how does it feed? what are its cells like?"
+  },
+  "thinks-catching-means-animal": {
+   "looks": "calls a flytrap an animal",
+   "suggests": "may go by catching",
+   "next": "ask: what is its green for?"
+  },
+  "thinks-germs-are-tiny-animals": {
+   "looks": "puts bacteria with the animals",
+   "suggests": "may picture germs as little bugs",
+   "next": "say: a germ is one single cell without a nucleus"
+  },
+  "thinks-groups-are-fixed": {
+   "looks": "thinks there is one true list",
+   "suggests": "may think of science as finished",
+   "next": "say: the living things stay the same; people try to group them better"
+  },
+  "thinks-still-means-plant": {
+   "looks": "says that what does not walk is a plant",
+   "suggests": "may go by moving",
+   "next": "ask: how does it get its food?"
+  },
+  "thinks-tiny-means-bacteria": {
+   "looks": "calls all tiny things bacteria",
+   "suggests": "may take small for a group",
+   "next": "ask: does it have a nucleus? how many cells?"
+  },
+  "thinks-water-is-food": {
+   "looks": "says water is its food",
+   "suggests": "may call everything food that is taken in",
+   "next": "say: water gives no energy; sugar or wood does"
+  },
+  "wrong-kingdom": {
+   "looks": "chooses another kingdom",
+   "suggests": "may not know this one yet",
+   "next": "ask: how does it get its food?"
+  }
+ },
+ "lines": {
+  "kingdom": "in which kingdom does it belong?",
+  "kingdom.animal": "it has many cells and must eat other living things, also if it never walks",
+  "kingdom.plant": "it has many cells and makes its own food from light",
+  "kingdom.fungus": "it soaks up food from what it grows on; it makes no food from light",
+  "kingdom.bacteria": "each one is a single tiny cell without a nucleus",
+  "kingdom.yeast": "yeast is one cell, but it has a nucleus and is close kin to the mushrooms",
+  "kingdom.flytrap": "it makes its food from light like other plants; the insects only give it minerals that its poor soil lacks",
+  "king-why.log-food": "where does it get its food?",
+  "king-why.log-food.why": "fungi let juices out, break down dead wood and soak up what they can use",
+  "king-why.pond-hunter": "is it a bacterium?",
+  "king-why.pond-hunter.why": "bacteria have no nucleus; single cells with a nucleus, such as amoebas, are often called protists",
+  "king-why.flytrap-kind": "what is it?",
+  "king-why.flytrap-kind.why": "it lives on food that it makes from light; the fly gives minerals",
+  "king-why.coral-kind": "what is it?",
+  "king-why.coral-kind.why": "it must catch and eat its food; many corals also get sugar from algae that live in them",
+  "king-why.two-books": "how can that be?",
+  "king-why.two-books.why": "above all the single cells with a nucleus are hard to group; six is a common number in schools",
+  "king-why.archaea": "one group or two?",
+  "king-why.archaea.why": "their outer layers and their working parts differ; that tells more than looks",
+  "king-why.new-thing": "where would you put it?",
+  "king-why.new-thing.why": "threads that soak up food from outside are the mark of fungi; an animal takes food into its body first",
+  "king-why.whale-ant": "what do the two share?",
+  "king-why.whale-ant.why": "a kingdom is a very wide group; only a few basic things are shared",
+  "king-why.yeast-kind": "where does it belong?",
+  "king-why.yeast-kind.why": "most fungi have many cells; yeast is one that has only one"
+ },
+ "tasks": [
+  {
+   "id": "which-kingdom",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "kingdom",
+    "groups": {
+     "animal": "animals",
+     "plant": "plants",
+     "fungus": "fungi",
+     "bacteria": "bacteria"
+    },
+    "items": [
+     {
+      "t": "a coral",
+      "g": "animal",
+      "e": {
+       "plant": "thinks-still-means-plant",
+       "fungus": "wrong-kingdom",
+       "bacteria": "wrong-kingdom"
+      }
+     },
+     {
+      "t": "a sponge on the sea floor",
+      "g": "animal",
+      "e": {
+       "plant": "thinks-still-means-plant",
+       "fungus": "wrong-kingdom",
+       "bacteria": "wrong-kingdom"
+      }
+     },
+     {
+      "t": "a sea anemone",
+      "g": "animal",
+      "e": {
+       "plant": "thinks-still-means-plant",
+       "fungus": "wrong-kingdom",
+       "bacteria": "wrong-kingdom"
+      }
+     },
+     {
+      "t": "a flea",
+      "g": "animal",
+      "e": {
+       "plant": "wrong-kingdom",
+       "fungus": "wrong-kingdom",
+       "bacteria": "thinks-tiny-means-bacteria"
+      }
+     },
+     {
+      "t": "an earthworm",
+      "g": "animal",
+      "e": {
+       "plant": "wrong-kingdom",
+       "fungus": "wrong-kingdom",
+       "bacteria": "wrong-kingdom"
+      }
+     },
+     {
+      "t": "a barnacle on a rock",
+      "g": "animal",
+      "e": {
+       "plant": "thinks-still-means-plant",
+       "fungus": "wrong-kingdom",
+       "bacteria": "wrong-kingdom"
+      }
+     },
+     {
+      "t": "moss",
+      "g": "plant",
+      "e": {
+       "animal": "wrong-kingdom",
+       "fungus": "wrong-kingdom",
+       "bacteria": "wrong-kingdom"
+      }
+     },
+     {
+      "t": "a Venus flytrap",
+      "g": "plant",
+      "e": {
+       "animal": "thinks-catching-means-animal",
+       "fungus": "wrong-kingdom",
+       "bacteria": "wrong-kingdom"
+      },
+      "w": "flytrap"
+     },
+     {
+      "t": "grass",
+      "g": "plant",
+      "e": {
+       "animal": "wrong-kingdom",
+       "fungus": "wrong-kingdom",
+       "bacteria": "wrong-kingdom"
+      }
+     },
+     {
+      "t": "a cactus",
+      "g": "plant",
+      "e": {
+       "animal": "wrong-kingdom",
+       "fungus": "wrong-kingdom",
+       "bacteria": "wrong-kingdom"
+      }
+     },
+     {
+      "t": "a fern",
+      "g": "plant",
+      "e": {
+       "animal": "wrong-kingdom",
+       "fungus": "wrong-kingdom",
+       "bacteria": "wrong-kingdom"
+      }
+     },
+     {
+      "t": "an oak",
+      "g": "plant",
+      "e": {
+       "animal": "wrong-kingdom",
+       "fungus": "wrong-kingdom",
+       "bacteria": "wrong-kingdom"
+      }
+     },
+     {
+      "t": "a toadstool",
+      "g": "fungus",
+      "e": {
+       "plant": "counts-fungi-as-plants",
+       "animal": "wrong-kingdom",
+       "bacteria": "thinks-tiny-means-bacteria"
+      }
+     },
+     {
+      "t": "baker's yeast",
+      "g": "fungus",
+      "e": {
+       "plant": "counts-fungi-as-plants",
+       "animal": "wrong-kingdom",
+       "bacteria": "thinks-tiny-means-bacteria"
+      },
+      "w": "yeast"
+     },
+     {
+      "t": "the green fuzz on old bread",
+      "g": "fungus",
+      "e": {
+       "plant": "counts-fungi-as-plants",
+       "animal": "wrong-kingdom",
+       "bacteria": "thinks-tiny-means-bacteria"
+      }
+     },
+     {
+      "t": "a truffle",
+      "g": "fungus",
+      "e": {
+       "plant": "counts-fungi-as-plants",
+       "animal": "wrong-kingdom",
+       "bacteria": "thinks-tiny-means-bacteria"
+      }
+     },
+     {
+      "t": "the hard shelf on a dead trunk",
+      "g": "fungus",
+      "e": {
+       "plant": "counts-fungi-as-plants",
+       "animal": "wrong-kingdom",
+       "bacteria": "thinks-tiny-means-bacteria"
+      }
+     },
+     {
+      "t": "the blue in blue cheese",
+      "g": "fungus",
+      "e": {
+       "plant": "counts-fungi-as-plants",
+       "animal": "wrong-kingdom",
+       "bacteria": "thinks-tiny-means-bacteria"
+      }
+     },
+     {
+      "t": "the makers of yogurt",
+      "g": "bacteria",
+      "e": {
+       "animal": "thinks-germs-are-tiny-animals",
+       "plant": "wrong-kingdom",
+       "fungus": "wrong-kingdom"
+      }
+     },
+     {
+      "t": "the germ of strep throat",
+      "g": "bacteria",
+      "e": {
+       "animal": "thinks-germs-are-tiny-animals",
+       "plant": "wrong-kingdom",
+       "fungus": "wrong-kingdom"
+      }
+     },
+     {
+      "t": "Salmonella",
+      "g": "bacteria",
+      "e": {
+       "animal": "thinks-germs-are-tiny-animals",
+       "plant": "wrong-kingdom",
+       "fungus": "wrong-kingdom"
+      }
+     },
+     {
+      "t": "the germ of cholera",
+      "g": "bacteria",
+      "e": {
+       "animal": "thinks-germs-are-tiny-animals",
+       "plant": "wrong-kingdom",
+       "fungus": "wrong-kingdom"
+      }
+     },
+     {
+      "t": "E. coli in the gut",
+      "g": "bacteria",
+      "e": {
+       "animal": "thinks-germs-are-tiny-animals",
+       "plant": "wrong-kingdom",
+       "fungus": "wrong-kingdom"
+      }
+     },
+     {
+      "t": "most of the sticky film on teeth",
+      "g": "bacteria",
+      "e": {
+       "animal": "thinks-germs-are-tiny-animals",
+       "plant": "wrong-kingdom",
+       "fungus": "wrong-kingdom"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "reasons-for-a-kingdom",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "king-why",
+    "items": [
+     {
+      "id": "log-food",
+      "a": "From the log",
+      "no": {
+       "From sunlight": "counts-fungi-as-plants",
+       "From rain water only": "thinks-water-is-food"
+      },
+      "show": "A mushroom grows on a dead log. It has nothing green."
+     },
+     {
+      "id": "pond-hunter",
+      "a": "No, because it has a nucleus.",
+      "no": {
+       "Yes, everything with one cell is one.": "thinks-tiny-means-bacteria",
+       "Yes, it is so small.": "thinks-tiny-means-bacteria"
+      },
+      "show": "A creature in pond water is one single cell. It has a nucleus, and it hunts."
+     },
+     {
+      "id": "flytrap-kind",
+      "a": "A plant that catches flies",
+      "no": {
+       "An animal": "thinks-catching-means-animal",
+       "Half plant, half animal": "thinks-catching-means-animal"
+      },
+      "show": "A Venus flytrap is green. It snaps shut and digests a fly."
+     },
+     {
+      "id": "coral-kind",
+      "a": "An animal",
+      "no": {
+       "A plant, since it never walks": "thinks-still-means-plant",
+       "A stone that grows": "thinks-still-means-plant"
+      },
+      "show": "A coral stays on its rock for life. Its tiny arms catch what swims by."
+     },
+     {
+      "id": "two-books",
+      "a": "People draw the borders differently.",
+      "no": {
+       "One of the two authors must be lying.": "thinks-groups-are-fixed",
+       "New kinds of life came up in between.": "thinks-groups-are-fixed"
+      },
+      "show": "One book lists five kingdoms. Another lists seven. Both are good books."
+     },
+     {
+      "id": "archaea",
+      "a": "Two, because the inside counts",
+      "no": {
+       "One, since both have a single cell and no nucleus": "goes-by-looks",
+       "One, since both are tiny": "goes-by-looks"
+      },
+      "show": "Archaea and bacteria are both single cells without a nucleus. Inside they work in very different ways."
+     },
+     {
+      "id": "new-thing",
+      "a": "With the fungi",
+      "no": {
+       "With the plants": "thinks-still-means-plant",
+       "With the animals": "goes-by-looks"
+      },
+      "show": "Something new is found. It has many cells and nothing green. Its threads grow through dead wood and soak up food."
+     },
+     {
+      "id": "whale-ant",
+      "a": "Many cells, and they must eat.",
+      "no": {
+       "Both have bones.": "goes-by-looks",
+       "Both have hair and feed their young with milk.": "goes-by-looks"
+      },
+      "show": "The animal kingdom holds the blue whale and the ant."
+     },
+     {
+      "id": "yeast-kind",
+      "a": "With the mushrooms",
+      "no": {
+       "With the bacteria, because it has one cell": "thinks-tiny-means-bacteria",
+       "With the plants": "counts-fungi-as-plants"
+      },
+      "show": "Baker's yeast is a single cell with a nucleus. It feeds on sugar. Its DNA is much like that of a mushroom."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "three-questions-only",
+   "can": "questions",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "secret": "bread mold",
+      "c": "many cells",
+      "f": "it soaks up food from the bread",
+      "n": "yes, it has nuclei",
+      "k": "the fungi"
+     },
+     {
+      "secret": "a sea anemone",
+      "c": "many cells",
+      "f": "it catches small animals and swallows them",
+      "n": "yes, it has nuclei",
+      "k": "the animals"
+     },
+     {
+      "secret": "moss",
+      "c": "many cells",
+      "f": "it makes its food from light",
+      "n": "yes, it has nuclei",
+      "k": "the plants"
+     },
+     {
+      "secret": "the living things that turn milk into yogurt",
+      "c": "each is one single cell",
+      "f": "they feed on the sugar in milk",
+      "n": "no nucleus",
+      "k": "the bacteria"
+     }
+    ]
+   },
+   "materials": "nothing",
+   "setup": "you think of {secret} and do not say it",
+   "ask": "say: I am thinking of something alive. you may ask me three questions, and then tell me its kingdom. do not ask for its name or its kingdom | your answers: how many cells: {c} | how it gets food: {f} | nucleus: {n} | anything else: answer as well as you can, or say I do not know | it belongs to {k} | then ask: which of your questions helped most? which one was wasted?",
+   "watch": [
+    {
+     "see": "asks how it feeds or how many cells it has",
+     "means": "may know what kingdoms are built on",
+     "next": "change places: your child thinks of something, you ask"
+    },
+    {
+     "see": "asks about color, size or where it lives",
+     "means": "these help to guess the name, not the kingdom",
+     "next": "say: a green thing can be a frog. what does every plant do?"
+    },
+    {
+     "see": "asks whether it moves",
+     "means": "a clue, not a proof: corals stay put, and some bacteria swim",
+     "next": "ask: can you think of an animal that stays in one place?"
+    },
+    {
+     "see": "runs out of questions",
+     "means": "three is hard",
+     "next": "give two more, then play again with another one"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "kingdoms-at-home",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "in the kitchen",
+      "hint": "lettuce and flour come from plants, eggs and milk from animals, mushrooms and yeast are fungi, live yogurt holds bacteria"
+     },
+     {
+      "where": "on a short walk",
+      "hint": "trees and grass, ants and birds, shelf fungi on a trunk; bacteria are in every pinch of soil, too small to see"
+     },
+     {
+      "where": "in a book, a magazine or a film about nature",
+      "hint": "look for the ones that are hard to place: corals, sponges, slime molds, seaweed"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "make four columns: animals, plants, fungi, bacteria; and a fifth: hard to place",
+   "ask": "say: find at least one for each column {where} | help if needed: {hint} | ask for each: how do you know? how does it get its food? | then ask: which column was hardest to fill? why? | answer: often bacteria, because nobody sees them, though they are everywhere",
+   "watch": [
+    {
+     "see": "puts something into hard to place and says why",
+     "means": "just what scientists do with many single cells",
+     "next": "look it up together"
+    },
+    {
+     "see": "puts mushrooms with the plants",
+     "means": "the most common mix-up",
+     "next": "ask: is there anything green on it? where does its food come from?"
+    },
+    {
+     "see": "puts bacteria with the animals",
+     "means": "may think of germs as tiny bugs",
+     "next": "say: a flea has many thousands of cells, a bacterium only one, and without a nucleus"
+    },
+    {
+     "see": "says there are none in our house",
+     "means": "may think only of dirt",
+     "next": "say: they are on every table and on all of us; most do no harm"
+    }
+   ],
+   "safety": "mold: look with the bag or box closed, do not open, sniff or taste; then a grown-up throws it away | only plants you know are safe; no climbing plants on trunks (poison ivy, bare ones too); no berries, no mushrooms, nothing in the mouth | wash hands after"
+  }
+ ],
+ "left_out": {
+  "seaweed and slime molds in a game": "experts place them differently; good for the hard-to-place column",
+  "viruses": "experts differ on whether they are alive",
+  "exact numbers of species": "change every year"
+ },
+ "sources": [
+  "https://ucmp.berkeley.edu/alllife/threedomains.html",
+  "https://gbif.org/dataset/8067e0a2-a26d-4831-8a1e-21b9118a299c (summary only)",
+  "https://www.nsta.org/lesson-plan/it-plant"
+ ]
+}

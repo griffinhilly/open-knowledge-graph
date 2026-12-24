@@ -1,0 +1,83 @@
+{
+ "topic": "feeling-surprised",
+ "understand": {
+  "what": "surprised = the quick feeling when something happens that was not expected",
+  "good-or-bad": "a surprise can be nice, not nice, or a bit of both",
+  "quick": "it passes quickly, then another feeling comes",
+  "not-scared": "surprise is about not expecting | scared is about danger | they can come together",
+  "differs": "the same surprise can please one person and upset another",
+  "not-chosen": "nobody chooses to be surprised | what comes next can be helped"
+ },
+ "can": {
+  "expected": {"claim":"explain","does":"says what a character thought would happen and what happened instead"},
+  "next-feeling": {"claim":"explain","does":"says what feeling might come after the surprise, good or bad"},
+  "gentle": {"claim":"transfer","does":"changes a surprise so that a character who disliked it can enjoy it"},
+  "plan": {"claim":"produce","does":"sets up a small surprise for someone else"},
+  "share": {"claim":"produce","does":"talks about a real surprise if child wants to"}
+ },
+ "errors": {},
+ "tasks": [
+  {"id":"not-what-pip-thought","can":"expected","mode":"DO","judge":"adult","medium":"adult","level":3,"about":"story","gen":"adultCard",
+   "params": {"slots":{},"rows":[{"place":"a shoe","thing":"a banana","usual":"an empty shoe"},{"place":"an egg carton","thing":"a rolled-up sock","usual":"eggs"},{"place":"a toothbrush cup","thing":"a wooden spoon","usual":"a toothbrush"},{"place":"a book bag","thing":"a potato","usual":"books"}]},
+   "materials": "{place} | {thing} | a toy as Pip",
+   "setup": "put {thing} in {place} together with child | Pip was away and did not see | Pip comes back and looks inside | Pip says: oh!",
+   "ask": "ask: what did Pip think would be in there? | then: how might Pip feel? | likely: Pip expected {usual}, so Pip may be surprised",
+   "watch": [
+    {"see":"says what Pip expected, or that Pip did not know","means":"sees why it is a surprise","next":"child hides the next one for Pip"},
+    {"see":"says Pip thought {thing} was there","means":"very common at a young age | hard to set aside what one knows","next":"no correcting; let child be the one who finds something odd"},
+    {"see":"says Pip is happy, or Pip is scared","means":"could be, just after","next":"say: first surprised, oh!, then maybe that"},
+    {"see":"laughs","means":"sees that it is odd","next":"ask: what is funny about it?"}],
+   "safety": ""},
+  {"id":"and-then","can":"next-feeling","mode":"DO","judge":"adult","medium":"adult","level":2,"about":"story","gen":"adultCard",
+   "params": {"slots":{},"rows":[{"event":"a balloon pops right beside Mo","after":"scared, sad about the balloon, or laughing"},{"event":"Mo opens the door and a much-loved friend is there","after":"happy, excited or shy"},{"event":"the tap sprays water all over Mo","after":"cross, or laughing"},{"event":"Mo bites a cookie and it is salty","after":"disappointed, cross or amused"}]},
+   "materials": "a toy as Mo",
+   "setup": "act out slowly, then fast: {event} | Mo jumps: oh! | then hold Mo still for a moment",
+   "ask": "ask: how might Mo feel right then? | and a little later, how might Mo feel? | first surprised; later any of these: {after}",
+   "watch": [
+    {"see":"gives one feeling for the start and one for later","means":"sees that surprise is quick and something follows","next":"ask: a nice surprise, not nice, or both?"},
+    {"see":"says only the later feeling","means":"may jump past the quick part | fine","next":"play the oh! moment again, give it the word: surprised"},
+    {"see":"says all surprises are nice","means":"the word is often used for presents","next":"act out one Mo did not like; say: that is a surprise too"},
+    {"see":"says scared","means":"fits when there is a bang | the two can come together","next":"ask: was there danger, or was it just sudden?"}],
+   "safety": ""},
+  {"id":"same-surprise","can":"gentle","mode":"DO","judge":"adult","medium":"adult","level":2,"about":"story","gen":"adultCard",
+   "params": {"slots":{},"rows":[{"surprise":"someone jumps out and shouts boo","softer":"a soft voice, a peep round the door"},{"surprise":"everyone suddenly sings very loudly","softer":"sing quietly, or tell Lulu first"},{"surprise":"a toy pops up right in front of the nose","softer":"farther away, slowly"}]},
+   "materials": "two soft toys | a cloth or box for the story",
+   "setup": "act out with the toys, gently: {surprise} | Mo laughs and says: again! | Lulu cries",
+   "ask": "ask: how might Mo feel? how might Lulu feel? | then: how could we make it nice for Lulu too? show me | one way: {softer} | or no surprise at all",
+   "watch": [
+    {"see":"makes it softer, slower, warns Lulu, or asks Lulu","means":"sees that a surprise has to suit the person","next":"try it; Lulu says yes or no"},
+    {"see":"says Lulu is a baby or is wrong","means":"may expect all to feel the same","next":"say: same surprise, two feelings; both are fine"},
+    {"see":"does it again to Lulu, louder","means":"fun to be the one who surprises","next":"Lulu says: stop, please; then stop at once"},
+    {"see":"comforts Lulu","means":"sees what is needed first","next":"then ask what to do next time"}],
+   "safety": ""},
+  {"id":"surprise-maker","can":"plan","mode":"DO","judge":"nobody","medium":"adult","level":1,"about":"child","gen":"adultCard",
+   "params": {"slots":{},"rows":[{"plan":"hide a toy under one of three cups, someone lifts a cup","again":"lift the same cup again"},{"plan":"hide behind a cloth and peep out","again":"peep out in the same way"},{"plan":"draw something on folded paper, someone opens it","again":"fold and open the same paper"}]},
+   "materials": "three plastic cups and a toy, or a cloth, or paper and a crayon",
+   "setup": "child is the surprise maker | you or another person is surprised",
+   "ask": "{plan} | say: oh! I did not expect that | then {again} | ask: how surprised was I this time? why?",
+   "watch": [
+    {"see":"says you knew already","means":"notices that knowing takes the surprise away","next":"child changes it to surprise you again"},
+    {"see":"tells you what it is before you look","means":"wants to share it | keeping quiet is hard","next":"be glad anyway; ask for another"},
+    {"see":"does it the same way many times","means":"likes knowing what will come","next":"enjoy it; repeating is play too"},
+    {"see":"wants you to surprise child","means":"trusts you","next":"keep it small and soft; ask if child wants another"}],
+   "safety": "gentle only, no jump scares | toy too big to swallow | cloth, never a plastic bag, on or near the face | crayon bits and marker caps: choking risk under 3 or if child mouths things"},
+  {"id":"oh-that-was-new","can":"share","mode":"DO","judge":"nobody","medium":"adult","level":1,"about":"child","gen":"adultCard",
+   "params": {"slots":{"time":["at supper","at bedtime","on the way home"],"kind":["a nice one","one you did not like much","a tiny one"]}},
+   "materials": "none",
+   "setup": "together {time}",
+   "ask": "adult tells about a surprise from today or long ago, {kind}, and what feeling came next | then: did anything surprise you? | child may say nothing",
+   "watch": [
+    {"see": "tells about one", "means": "likes to share it", "next": "ask: what came after the oh!?"},
+    {"see": "tells about something not unexpected", "means": "the word is still growing", "next": "enjoy the story; use the word again when something sudden happens"},
+    {"see": "says no", "means": "fine", "next": "notice the next real surprise together"},
+    {"see": "is often very upset by sudden sounds or changes", "means": "some children feel these strongly", "next": "warn before loud things and changes; if it makes days hard, talk to child's doctor"},
+    {"see": "says something that worries you", "means": "needs a calm listener", "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"}],
+   "safety": "a talk, not a test | no score | stop when child wants"}
+ ],
+ "left_out": {
+  "any screen task": "marking a feeling right or wrong can teach hiding it",
+  "point to the surprised face": "wide eyes can also be fear or interest; people show surprise in different ways",
+  "startling child to see what happens": "can frighten and harm trust",
+  "surprises and secrets with other people": "part of safety teaching, needs its own adult-led talk"
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "title": "Growth and change",
+ "intro": "A living thing grows by itself, using food, water and air (plants use light too), while a tower or a pile gets bigger only when somebody or something adds more. Growing can change shape and what a body can do: some animals change form, many stop getting taller when grown, and trees go on adding growth as long as they live.",
+ "errors": {
+  "backwards": {
+   "means": "Your child may know the order and have begun at the wrong end, or may have missed the word \"first\".",
+   "next": "Use two pictures and ask which one came first."
+  },
+  "mixed-order": {
+   "means": "Your child may not have met this animal changing, or three pictures may be a lot to hold.",
+   "next": "Act it out: an egg, then creeping or peeping, then wings."
+  }
+ },
+ "tasks": {
+  "did-it-grow": {
+   "title": "Did it grow",
+   "materials": "You need {need}.",
+   "setup": "Start with {thing}, still small. Then {more} while your child watches.",
+   "say": "\"It got bigger. What made it bigger?\" Then ask, \"What about {living}? It gets bigger too. Does somebody stick more on? How does it happen?\" For you: here {how}, and {living} grows by itself, with what it takes in.",
+   "watch": [
+    {
+     "see": "Says you did it, or somebody put more on.",
+     "means": "Your child may see where the extra came from.",
+     "next": "Ask, \"And who makes {living} bigger?\""
+    },
+    {
+     "see": "Says {living} eats, drinks or just grows.",
+     "means": "Your child may link growing with being alive.",
+     "next": "Ask, \"What does {living} take in to grow?\" A puppy or kitten takes in milk, food and water. A tree takes in water, air and light."
+    },
+    {
+     "see": "Says both of them grew.",
+     "means": "\"Grow\" is also an everyday word for getting bigger.",
+     "next": "Say, \"This one got bigger because we added some.\" Then ask, \"Will it get bigger tonight, with nobody here?\""
+    },
+    {
+     "see": "Would rather build.",
+     "means": "That is fine.",
+     "next": "Build together, and ask once, \"Who is making it bigger?\""
+    }
+   ],
+   "safety": "Small things are a choking risk for a child under 3 or one who mouths things. Use bought dough, or homemade dough from a recipe that cooks it. Dough is not for eating. Many doughs contain wheat, so check for allergy. Keep dough from pets, because of the salt."
+  },
+  "it-grew-back": {
+   "title": "It grew back",
+   "materials": "You need a green onion (scallion) with its little roots still on, a small clear plastic cup, water and {mark}.",
+   "setup": "Cut off the green tops yourself, leaving the white part and the roots. Stand it in the cup with the water just over the roots. Keep your mark, {mark}. Put the cup in a light place and change the water every day. Look again {look}.",
+   "say": "At the start ask, \"What do you think it will do?\" When you look again ask, \"Which part is new? Did anybody put it there?\" For you: new green usually comes up out of the cut middle in a few days, and more slowly in a cool room.",
+   "watch": [
+    {
+     "see": "Finds the new part and says it grew.",
+     "means": "Your child may see that growing comes from the plant itself.",
+     "next": "Ask, \"What did we give it? What did it do with that?\""
+    },
+    {
+     "see": "Says somebody put it there.",
+     "means": "Your child is looking for a person who did it.",
+     "next": "Mark it again tonight, and look together in the morning."
+    },
+    {
+     "see": "Sees no change.",
+     "means": "That may be true so far.",
+     "next": "Hold the mark beside it, and wait two more days."
+    },
+    {
+     "see": "Says it is broken or dead, because it was cut.",
+     "means": "That is a sensible guess.",
+     "next": "Leave it and see. If it turns soft or smells, start again with a fresh one."
+    }
+   ],
+   "safety": "You use the knife or scissors. Keep the cup where a pet cannot reach, because onion is bad for cats and dogs. Wash hands after. Nobody eats this one."
+  },
+  "what-will-it-be": {
+   "title": "What will it be",
+   "materials": "Use a picture of {young} if you have one. Get paper and a crayon if your child will draw.",
+   "setup": "Look at the picture, or describe {young}.",
+   "say": "\"What will {young} be when it is all grown up? {way}.\" Then ask, \"Is it still the same animal?\" For you: it will be {grown}. On the way {steps}. It is the same animal all the way. Then act it out together: {show}.",
+   "watch": [
+    {
+     "see": "Gives a grown animal that looks different.",
+     "means": "Your child may know that growing can change the shape.",
+     "next": "Ask, \"What happened to its body on the way?\""
+    },
+    {
+     "see": "Says a bigger one that looks the same.",
+     "means": "This is a common idea, and it is right for many animals.",
+     "next": "Tell or act the steps: {steps}."
+    },
+    {
+     "see": "Says it turns into another animal.",
+     "means": "It does look like another one.",
+     "next": "Tell it as one story, with one name from start to end."
+    },
+    {
+     "see": "Has never met {young}.",
+     "means": "Then this shows nothing about growing.",
+     "next": "Look at a book first, or begin with a puppy."
+    }
+   ],
+   "safety": "Look at real animals, but do not catch or handle them. At a pond or any water, stay within arm's reach the whole time. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Clear a space for moving.",
+   "values": {
+    "swim with no arms and legs, then hop or bounce": "swim without using arms or legs, then hop or bounce"
+   }
+  },
+  "now-it-can": {
+   "title": "Now it can",
+   "materials": "Nothing to gather.",
+   "setup": "Clear a space, or sit and use only hands and faces. You are {who}. This time {first}. Begin as {then}.",
+   "say": "\"Time goes by, and it grows.\" Then be {now}. Ask, \"What can it do now that it could not do before?\"",
+   "watch": [
+    {
+     "see": "Shows or tells something new it can do.",
+     "means": "Your child may see that growing is more than size.",
+     "next": "Ask, \"What else changed? Its size? Its look?\""
+    },
+    {
+     "see": "Says only that it is bigger.",
+     "means": "That is true, and size is the easy part to see.",
+     "next": "Ask, \"Could the little one do this? Show me.\""
+    },
+    {
+     "see": "Stays the little one.",
+     "means": "Being small is fun.",
+     "next": "Join in, then say, \"One year later...\""
+    },
+    {
+     "see": "Turns into something else.",
+     "means": "Your child is playing.",
+     "next": "Follow the play, and ask what that one was like when it was new."
+    }
+   ],
+   "safety": "Clear the floor. No climbing on furniture. While your child's eyes are shut, keep your own eyes open. Stop when your child wants."
+  },
+  "bigger-for-ever": {
+   "title": "Bigger for ever?",
+   "materials": "Use a picture of {who} if you like. Get paper and a crayon if your child will draw.",
+   "setup": "Talk about {who} you know, or look at the picture.",
+   "say": "\"Think of the next birthday, and the one after, and many more. What will {who} look like then? {way}.\" Then ask, \"Does {who} get bigger and bigger for ever?\" For you: {truth}. What still changes: {still}.",
+   "watch": [
+    {
+     "see": "Answers and gives a reason from one they know.",
+     "means": "Your child is using what they have seen.",
+     "next": "Ask, \"So what does still change?\""
+    },
+    {
+     "see": "Makes it {huge}.",
+     "means": "That is a fair guess from a child who is still growing, or a joke.",
+     "next": "Ask, \"Have you seen one that big?\""
+    },
+    {
+     "see": "Says it goes back to being small.",
+     "means": "This is a common playful idea, or your child has seen that an old person got shorter.",
+     "next": "Say, \"{small}.\""
+    },
+    {
+     "see": "Talks about dying.",
+     "means": "That is an honest thought.",
+     "next": "Answer simply and truly, and stay with it as long as your child wants."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Make no remarks about the size of anybody you know.",
+   "values": {
+    "it stays grown; puppies are the small ones": "It stays grown. Puppies are the small ones",
+    "it stays grown, though very old people can get a little shorter; babies are the small ones": "It stays grown, though very old people can get a little shorter. Babies are the small ones",
+    "it stays big; new small trees come from seeds": "It stays big. New small trees come from seeds"
+   }
+  },
+  "changes-form-order": {
+   "title": "Which came first",
+   "about": "This checks whether your child can put three pictures of an animal's life in order; a wrong order does not show that they know nothing about growing, since three pictures in a row are hard at three and the butterfly set leaves out the resting case."
+  }
+ }
+}

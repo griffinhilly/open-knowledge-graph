@@ -1,0 +1,126 @@
+{
+ "title": "Shape and form",
+ "intro": "Your child is learning that a shape is flat, with height and width, and a form is solid, with height, width and depth, so you can go around it. A drawing on paper stays flat, and light and dark can make it look solid. One solid thing has many outlines, depending on where you stand.",
+ "errors": {
+  "takes-the-picture-for-the-thing": {
+   "means": "The shading does its work, so a picture of a solid thing may seem solid to your child.",
+   "next": "Run a hand over the page and ask, \"Could you pick it up?\""
+  },
+  "overlooks-the-shading": {
+   "means": "Your child may be going by the paper only.",
+   "next": "Ask, \"Does it look as if you could roll it or put something in it?\""
+  },
+  "calls-a-solid-flat": {
+   "means": "In talk, the word shape is used for both flat and solid things.",
+   "next": "Ask, \"Could you walk around it?\""
+  },
+  "sees-depth-in-a-plain-shape": {
+   "means": "Nothing makes this one look solid. Your child may be thinking of the real thing, or may be guessing.",
+   "next": "Draw a plain circle and a shaded one. Ask, \"Which one looks as if it could roll?\""
+  }
+ },
+ "tasks": {
+  "flat-solid-or-a-trick": {
+   "title": "Flat, solid or a trick?",
+   "about": "This checks whether your child can tell flat, solid, and flat that looks solid apart."
+  },
+  "follow-the-light": {
+   "title": "Follow the light",
+   "materials": "The thing to light ({thing}), one color and not shiny, one lamp or flashlight, white paper to put under it and a pencil.",
+   "setup": "Make the room dim. Let the light come from one side only, a bit from above.",
+   "say": "Ask, \"Where is the lightest place? The darkest? Where does the shadow on the table begin?\" Run a finger over it from light to dark and ask, \"Does it change slowly or suddenly?\" Usually {how}. Draw only the light and the dark, with no outline. Then move the lamp to the other side and ask, \"What moves with it?\"",
+   "watch": [
+    {
+     "see": "Says \"slowly\" or \"suddenly,\" and points.",
+     "means": "Your child is reading the form from the light.",
+     "next": "Ask, \"What would an egg, or a pyramid, look like?\""
+    },
+    {
+     "see": "Sees a paler strip inside the dark side.",
+     "means": "That is a good eye: light comes back from the white paper.",
+     "next": "Put dark cloth under it and ask, \"Is the strip still there?\""
+    },
+    {
+     "see": "Draws a hard line around it first.",
+     "means": "That is the outline habit.",
+     "next": "Ask, \"Is there a line there, or does light meet dark?\""
+    },
+    {
+     "see": "Sees only one tone.",
+     "means": "Too much light comes from everywhere.",
+     "next": "Turn off other lamps and bring the light closer."
+    }
+   ],
+   "safety": "Use a flashlight or a cool LED lamp, never into eyes. An ordinary bulb gets hot, so a grown-up moves the lamp. Put the cord where nobody trips. Clear the floor in a dim room, and use no candles."
+  },
+  "where-is-my-lamp": {
+   "title": "Where is my lamp?",
+   "materials": "Two circles traced around a cup, a soft pencil and an eraser.",
+   "setup": "Whisper to your child, \"The lamp shines {from}.\" The person who will guess must not hear it.",
+   "say": "\"Shade one circle so that it looks like a ball under that lamp, and leave the other one plain. Then add a shadow on the ground, on the side away from the lamp.\" Somebody else guesses where the lamp is. For you: here the darkest part should lie toward {dark}. Ask, \"Is it a ball now? What did you do to the paper?\" It is as flat as before. Only light and dark were added.",
+   "watch": [
+    {
+     "see": "Gets another person to find the lamp.",
+     "means": "The light and dark tell the form.",
+     "next": "Try two forms in one picture under the same lamp."
+    },
+    {
+     "see": "Makes it dark all the way round the edge.",
+     "means": "It is a common way to make it look round. The lamp could then be where the viewer stands.",
+     "next": "Ask, \"Where does your lamp stand?\" Leave that side white."
+    },
+    {
+     "see": "Draws a ball and shadow that do not fit the same lamp.",
+     "means": "Two places are hard to keep in mind.",
+     "next": "Put a coin where the lamp is and point from it across the ball."
+    },
+    {
+     "see": "Makes dark stripes that follow the lamp in straight bands.",
+     "means": "Your child is shading the paper and not the ball.",
+     "next": "Let the bands bend with the edge of the circle."
+    }
+   ],
+   "safety": "Small pieces are a choking risk for a child under 3 or one who mouths things. Sit down while drawing with a pencil."
+  },
+  "one-thing-many-outlines": {
+   "title": "One thing, many outlines",
+   "materials": "The thing to draw ({thing}), and paper and pencil.",
+   "setup": "Nobody turns it yet.",
+   "say": "\"Draw the outline you would see from right above, then from the side, level with your eyes. Guess first.\" Then look, with one eye shut. Usually you see {top} from above and {side} from the side. Ask, \"How can one thing have two outlines?\" Then a riddle: \"This is {riddle}. What could it be?\" One answer: {ans}. Your child makes the next riddle.",
+   "watch": [
+    {
+     "see": "Makes a riddle that works.",
+     "means": "Your child goes from flat outlines to a solid in the mind.",
+     "next": "Ask for three outlines of one thing."
+    },
+    {
+     "see": "Draws top and side in one picture.",
+     "means": "It shows what is known about the thing, not one view.",
+     "next": "Ask, \"Could you see both from there?\" Stand there."
+    },
+    {
+     "see": "Gives another answer to the riddle that fits.",
+     "means": "That is right, since outlines leave things open.",
+     "next": "Ask, \"Which third view would settle it?\""
+    },
+    {
+     "see": "Sees an oval, not a circle.",
+     "means": "Your child is looking from a slant, and sees well.",
+     "next": "Go right above it."
+    }
+   ],
+   "safety": "A can is closed, with no sharp lid. A cup is plastic or a sturdy one. No climbing on chairs to look from above: put the thing on the floor.",
+   "values": {
+    "from the side a triangle, from above a circle": "a triangle from the side and a circle from above",
+    "from every side a circle": "a circle from every side",
+    "from every side a square, when you look straight at it": "a square from every side, when you look straight at it"
+   }
+  }
+ },
+ "lines": {
+  "flat-or-solid": "Which one is it? Tap one. Then tap the check mark.",
+  "flat-or-solid.flat": "It has height and width only, and nothing makes it look solid.",
+  "flat-or-solid.solid": "It has depth. You could hold it or go around it.",
+  "flat-or-solid.trick": "The picture is flat, but light, dark or slanted lines make it look solid."
+ }
+}

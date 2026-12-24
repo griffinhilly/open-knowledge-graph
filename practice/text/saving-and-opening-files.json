@@ -1,0 +1,69 @@
+{
+ "title": "Saving and opening files",
+ "intro": "Your child is learning that saving writes their work into a file that stays when the program is closed. To find it again you need both its name and its place.",
+ "errors": {
+  "mixes-up-near-ones": {"means": "Your child may pick a neighbor of the right one, since the two may do nearly the same job.", "next": "Ask, \"What does this one do that the other does not?\""},
+  "does-not-know-it-yet": {"means": "Your child may not have met this word yet, and may pick one that does something else.", "next": "Look for it together, on a screen or on a drawing."},
+  "starts-at-the-end": {"means": "Your child may begin with the goal and put the steps the wrong way round.", "next": "Ask, \"What must be there before this can happen?\""},
+  "swaps-two-steps": {"means": "Your child may know the steps and not what each one needs.", "next": "Act it out with a finger, one step at a time."},
+  "save-makes-a-copy": {"means": "Your child may think that the old one is still there after Save, since each saving feels like a new thing.", "next": "Ask, \"How many files are in the folder?\""},
+  "copy-changes-both": {"means": "Your child may think that both files change, since they look the same at first.", "next": "Open both side by side."},
+  "closing-saves": {"means": "Your child may trust that closing keeps the work. Some programs do that, others do not.", "next": "Ask, \"How can you see whether this one has saved?\""},
+  "any-place-will-do": {"means": "Your child may not look where the file goes, since the window shows a place already.", "next": "Read the name of the folder aloud before you press."},
+  "nothing-can-be-done": {"means": "Your child may think that the work is lost, since it feels like that.", "next": "Ask, \"Is there an older version, or Undo?\""},
+  "another-guess": {"means": "This may be a guess.", "next": "Try it with a practice file."}
+ },
+ "lines": {
+  "way": "A new drawing, saved and opened again: what comes first? Tap them in order. Then tap the check mark.",
+  "way.why": "The name and the place are asked for while you save. You can only find the file after that.",
+  "cmd": "Which command do you need? Tap one. Then tap the check mark.",
+  "cmd.why": "The names can differ a little between programs. The job is the same.",
+  "file.as": "What is in cake.txt now? Tap one. Then tap the check mark.",
+  "file.as.why": "The first file stays as it was. The change is only in the second.",
+  "file.same": "What does cake.txt say about eggs? Tap one. Then tap the check mark.",
+  "file.same.why": "Save writes over the same file. If you want both, make a copy before you change it.",
+  "file.power": "What do you still have? Tap one. Then tap the check mark.",
+  "file.power.why": "The file keeps what was saved. What came after was only in memory.",
+  "file.auto": "What helps? Tap one. Then tap the check mark.",
+  "file.auto.why": "It has saved the mistake already. Many such programs keep older versions.",
+  "file.place": "What do you do first? Tap one. Then tap the check mark.",
+  "file.place.why": "The file goes to the folder that is shown. The name of a file does not choose the folder.",
+  "file.ask": "What do you choose? Tap one. Then tap the check mark.",
+  "file.ask.why": "Here you do not want the changes. The letter stays as it was saved last.",
+  "file.unsure": "What is the safest answer? Tap one. Then tap the check mark.",
+  "file.unsure.why": "Cancel takes you back to the drawing. Then you can decide, or save it under a second name.",
+  "file.newest": "Which one do you open? Tap one. Then tap the check mark.",
+  "file.newest.why": "Look at the day, not only at the name. Then give them names that say what they are.",
+  "file.wrong": "What do you do? Tap one. Then tap the check mark.",
+  "file.wrong.why": "A double-click opens the usual program. With Open, or Open with, you choose another."
+ },
+ "tasks": {
+  "draw-save-find-open": {"title": "Save and find it", "about": "This checks whether your child can put the steps of saving and opening in order."},
+  "which-command": {"title": "Which command?", "about": "This checks whether your child can choose the command for a job."},
+  "what-is-in-which-file": {"title": "What is in it?", "about": "This checks whether your child can say what each file holds after saving or closing."},
+  "two-versions-of-one-story": {
+   "title": "Two story endings",
+   "materials": "You need {sys}, and a practice story of two sentences.",
+   "setup": "With a device, a grown-up has agreed to its use and is near. The first version ends well, such as: the owl finds its glasses. Its name says so: owl-happy-end.",
+   "say": "Say, \"Now a second version with a funny end. The first must stay.\" Make the copy before you change anything: {way}. Your child changes the end in the copy. Ask, \"What does the first one say now?\" Close both, open both, read both. Ask, \"What would have happened with only Save?\"",
+   "watch": [
+    {"see": "Changes the text first, then thinks of the copy.", "means": "That is the common order. In a program that saves by itself the first one is changed.", "next": "Use Undo, then make the copy first."},
+    {"see": "Opens the wrong one of the two.", "means": "The names are too much alike.", "next": "Ask, \"Which name would tell you more?\""},
+    {"see": "Calls them last, last2 and really-last.", "means": "Everybody has done that.", "next": "Try a date or a word that says what is special."},
+    {"see": "Asks which one is the real one.", "means": "Both are.", "next": "Say, \"The computer makes no difference. The names do.\""}
+   ],
+   "safety": "Use practice files only, nothing that somebody needs."
+  },
+  "save-it-as-i-say": {
+   "title": "Save it as I say",
+   "materials": "A computer with a practice file, or a drawing of the save window with a line for the name and a line for the folder.",
+   "setup": "Your child gives the orders, and you do exactly what is said and no more. The goal: {goal}. If the orders leave room for it, {slip}.",
+   "say": "Your child says every step until the window is closed. Then change places: your child looks for the file with only a note of one line. Ask, \"What should stand in the note: name, folder, program? Which of your orders was missing the first time?\"",
+   "watch": [
+    {"see": "Says only, \"Save it.\"", "means": "The rest feels obvious.", "next": "Do just that, then ask, \"Where is it now?\""},
+    {"see": "Reads the folder aloud before pressing.", "means": "That habit saves the search later.", "next": "Ask, \"And the name?\""},
+    {"see": "Gets impatient when you take the words too exactly.", "means": "A computer does that too.", "next": "Let your child play the computer once."}
+   ]
+  }
+ }
+}

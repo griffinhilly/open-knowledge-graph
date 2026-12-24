@@ -1,0 +1,180 @@
+{
+ "title": "Seeing it from another side",
+ "intro": "Your child is learning that somebody else can see, know or feel something different. Imagining how it is for them is a guess, and asking and looking tell more. Understanding somebody is not the same as agreeing.",
+ "errors": {
+  "gives-own-view": {
+   "means": "Your child's own knowledge may be pushing in front.",
+   "next": "Ask, \"Was that person there? Where are they standing?\""
+  },
+  "says-something-random": {
+   "means": "Your child is guessing.",
+   "next": "Act it out. Go and stand where the other one is."
+  }
+ },
+ "tasks": {
+  "what-do-they-see-or-know": {
+   "title": "What do they know?",
+   "about": "This checks whether your child can work out what somebody else can see or know."
+  },
+  "tell-it-so-i-can-draw-it": {
+   "title": "Tell it, I draw",
+   "materials": "Two sheets of paper and two pencils.",
+   "setup": "Sit back to back. Your child draws this, without you seeing it: {pic}.",
+   "say": "Your child tells you what to draw, without saying what it is. You draw just what you hear, and ask nothing. Lay the two side by side and ask, \"Which words did I take in another way?\" Do a second round with {two}, and now you may ask. Ask, \"What was better?\" Another way to play: {tell}.",
+   "watch": [
+    {
+     "see": "Says where, how big and which way round.",
+     "means": "Your child may be thinking of what you cannot see.",
+     "next": "Ask, \"How would you tell it to somebody who does not know the word 'circle'?\""
+    },
+    {
+     "see": "Says, \"Then like this.\"",
+     "means": "Your child forgets that you cannot see their hand.",
+     "next": "Say truthfully, \"I do not see your hand. What does it do?\""
+    },
+    {
+     "see": "Gets cross because you do it wrong.",
+     "means": "Your child thinks it was clear.",
+     "next": "Say, \"I drew what I heard. That is why the game is hard.\" Then swap."
+    },
+    {
+     "see": "Asks after each step whether you have got it.",
+     "means": "Your child is checking what the other one knows.",
+     "next": "Say, \"That question helped me most.\""
+    }
+   ],
+   "safety": "Give no marks for drawing."
+  },
+  "two-true-reports": {
+   "title": "Two true reports",
+   "materials": "Nothing.",
+   "setup": "Two people tell of the same thing, and neither is lying. One: {one} Two: {two}",
+   "say": "Ask, \"What is the same in both? What did one of them see or know that the other did not? What could we ask to find out more?\" What may have happened: {what}. Ask, \"Is there something here that is simply so, whoever tells it?\"",
+   "watch": [
+    {
+     "see": "Finds what each one could not know.",
+     "means": "Your child may see how honest reports come to differ.",
+     "next": "Make up a report of supper together, one from you and one from your child."
+    },
+    {
+     "see": "Asks which one lies.",
+     "means": "Your child thinks that only one can be honest.",
+     "next": "Say, \"Both tell what they saw.\" Ask where each one stood."
+    },
+    {
+     "see": "Says both are right, whatever they say.",
+     "means": "Your child goes too far the other way.",
+     "next": "Ask, \"Did the glass break or not?\" Some things one can find out."
+    },
+    {
+     "see": "Takes sides at once.",
+     "means": "Your child may know the feeling.",
+     "next": "Say, \"Now be the lawyer of the other one for one minute.\""
+    }
+   ],
+   "safety": "Use no story from a real quarrel of your child.",
+   "values": {
+    "Kim says: Tom ran right into me and did not even say sorry!": "Kim says, 'Tom ran right into me and did not even say sorry!'",
+    "Tom says: I was chasing the ball; somebody was in the way, and I did not stop": "Tom says, 'I was chasing the ball. Somebody was in the way, and I did not stop.'",
+    "Raj says: Ida ate the last pancake, though she knew that I wanted it!": "Raj says, 'Ida ate the last pancake, though she knew that I wanted it!'",
+    "Ida says: there was one left, and nobody said anything": "Ida says, 'There was one left, and nobody said anything.'",
+    "Ana says: the teacher never calls on me!": "Ana says, 'The teacher never calls on me!'",
+    "The teacher says: Ana hardly ever puts up her hand so that I can see it": "The teacher says, 'Ana hardly ever puts up her hand so that I can see it.'",
+    "the hand is up, but behind the tall boy; one of them can move": "the hand is up, but behind the tall boy, so one of them can move"
+   }
+  },
+  "how-did-you-get-there": {
+   "title": "How did they think?",
+   "materials": "Paper and a pencil.",
+   "setup": "Here is a puzzle: {task} There are two answers: {a} and {b}.",
+   "say": "Ask, \"Which one is right? Work it out or draw it.\" The answer is {right}. Then ask, \"What might the other one have thought?\" One way: {path}. Ask, \"How would you show it to them without saying 'Wrong!'?\"",
+   "watch": [
+    {
+     "see": "Finds the thought behind the wrong answer.",
+     "means": "Your child may be looking at thinking, not only at answers.",
+     "next": "Make a mistake on purpose and let your child find how you got there."
+    },
+    {
+     "see": "Says it is just wrong.",
+     "means": "Your child stops at the answer.",
+     "next": "Say, \"People seldom just guess. What did they do with the numbers?\""
+    },
+    {
+     "see": "Says each may have their own answer.",
+     "means": "Your child is mixing feeling and fact.",
+     "next": "Say, \"About taste, yes. Here we can count.\""
+    }
+   ],
+   "values": {
+    "3 bags with 4 apples each, and 3 loose apples; how many?": "3 bags with 4 apples each, and 3 loose apples. How many apples?",
+    "a fence is 10 meters long, with a post at each meter, also at both ends; how many posts?": "A fence is 10 meters long, with a post at each meter, and also at both ends. How many posts?",
+    "which is more, half of a small pizza or a quarter of one four times as big?": "Which is more, half of a small pizza or a quarter of one four times as big?",
+    "school begins at 8:15, and the walk takes 20 minutes; when do we have to go at the latest?": "School begins at 8:15, and the walk takes 20 minutes. When do we have to go at the latest?",
+    "the quarter: a quarter of four small ones is a whole small one": "the quarter, because a quarter of four small ones is a whole small one",
+    "12 has forgotten the loose ones": "whoever said 12 forgot the loose ones",
+    "10 has counted the gaps, not the posts": "whoever said 10 counted the gaps, not the posts",
+    "has looked only at the words half and quarter": "whoever said the half looked only at the words half and quarter",
+    "7:95 reckons as if an hour had 100 minutes": "whoever said 7:95 reckoned as if an hour had 100 minutes"
+   }
+  },
+  "a-reason-is-not-an-excuse": {
+   "title": "A reason, no excuse",
+   "materials": "Nothing.",
+   "setup": "Say, \"{story}\"",
+   "say": "Ask, \"What reason might there be?\" Say, \"Maybe we find one, maybe not.\" Ask, \"Does that make it all right?\" No, {no}. Ask, \"Who has to do what now?\" {who} need not understand it first. {help}",
+   "watch": [
+    {
+     "see": "Sees a reason and still says that it was wrong.",
+     "means": "Your child may keep the two apart.",
+     "next": "Ask, \"What good is it then to know the reason?\" It can help the grown-ups to stop it."
+    },
+    {
+     "see": "Says then it was not so bad.",
+     "means": "Your child takes a reason for an excuse.",
+     "next": "Ask, \"How is it for {who}?\""
+    },
+    {
+     "see": "Says there is no reason, that one is just bad.",
+     "means": "Your child is angry for {who}.",
+     "next": "Say, \"Being angry fits. The reason is for the grown-ups to find.\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Never say to a child who was hurt, \"See it from the other side.\"",
+   "values": {
+    "Sam has pushed Kim down the steps. Later we hear that Sam had been laughed at that morning.": "Sam has pushed Kim down the steps. Later we hear that Sam had been laughed at that morning.",
+    "An uncle shouts at Leo and hits him. Somebody says: he has a lot of worries.": "An uncle shouts at Leo and hits him. Somebody says, 'He has a lot of worries.'",
+    "Kim could have been badly hurt, and Kim had done nothing": "Kim could have been badly hurt, and Kim had done nothing",
+    "Kim tells a grown-up, who sees to it that it does not happen again; if that one does not listen, the next one": "Kim tells a grown-up, who sees to it that it does not happen again. If that one does not listen, Kim tells the next one.",
+    "Leo tells a grown-up he trusts, such as a teacher, and tells the next one if nobody listens; 911 if there is danger; it is not his fault": "Leo tells a grown-up he trusts, such as a teacher, and tells the next one if nobody listens. Call 911 if there is danger. It is not Leo's fault.",
+    "Mia may be angry; a grown-up helps so that it stops, and if that one does not, another one; whether she wants to hear a sorry is up to her": "Mia may be angry. A grown-up helps so that it stops, and if that one does not, Mia tells another one. Whether Mia wants to hear a sorry is up to her."
+   }
+  }
+ },
+ "lines": {
+  "other.six": "What does Mia see? Tap one. Then tap the check mark.",
+  "other.six.why": "From the other side it is upside down, and a 6 turned around looks like a 9.",
+  "other.cup": "Where does it point for Raj? Tap one. Then tap the check mark.",
+  "other.cup.why": "He looks from the other side, so left and right are swapped.",
+  "other.key": "Where will Kim look first? Tap one. Then tap the check mark.",
+  "other.key.why": "She did not see you move it.",
+  "other.phone": "What does she not know? Tap one. Then tap the check mark.",
+  "other.phone.why": "She cannot see your finger. You have to say the place.",
+  "other.book": "What does Ben not know yet? Tap one. Then tap the check mark.",
+  "other.book.why": "He knows only the first ten pages. So ask before you talk about the end.",
+  "other.crayon": "What does Ida think is in it? Tap one. Then tap the check mark.",
+  "other.crayon.why": "She can only go by the picture on the box.",
+  "other.parade": "What does Finn see of the parade? Tap one. Then tap the check mark.",
+  "other.parade.why": "Stand where he stands. Perhaps he can go in front of you.",
+  "other.usual": "What does Omar not know? Tap one. Then tap the check mark.",
+  "other.usual.why": "For him nothing is usual here yet.",
+  "other.joke": "What can Eva not see? Tap one. Then tap the check mark.",
+  "other.joke.why": "She has only the words. She may think that you are cross.",
+  "other.party": "What is Zoe most likely to think? Tap one. Then tap the check mark.",
+  "other.party.why": "She sees the whispering but does not know what it is about. So watch that she does not feel left out."
+ }
+}

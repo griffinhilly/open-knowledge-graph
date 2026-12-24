@@ -1,0 +1,122 @@
+{
+ "title": "Seasons around the world",
+ "intro": "Your child is learning that some places have four seasons, some a wet and a dry one, and some months of light and dark. The two halves of the world have opposite seasons on the same day.",
+ "errors": {
+  "everyone-has-four": {
+   "means": "Books often show four trees for four seasons, so your child may expect four everywhere.",
+   "next": "Ask, \"What would a year be like where it is always warm?\""
+  },
+  "same-everywhere": {
+   "means": "What we see out of the window may feel like the rule.",
+   "next": "Ask, \"Who on the globe has the sun high in the sky when we have it low?\""
+  },
+  "equator-means-no-change": {
+   "means": "It stays warm near the equator, so it may seem that there are no seasons.",
+   "next": "Ask, \"What else but warmth can change? Think of rain.\""
+  },
+  "pole-is-always-dark": {
+   "means": "It is always cold there, and cold may go with dark in your child's mind.",
+   "next": "Ask, \"Which way does the pole lean in summer?\""
+  },
+  "near-means-hot": {
+   "means": "A fire is hotter close by, so your child may think warm places are closer to the sun.",
+   "next": "Ask, \"How far is the sun, and how much closer is the equator?\" Hardly at all."
+  },
+  "misses-the-clue": {
+   "means": "Your child may have read past the word that tells: cold, rain or light.",
+   "next": "Ask, \"Does this sentence tell about cold and warm, about rain, or about light and dark?\""
+  }
+ },
+ "tasks": {
+  "what-kind-of-year": {
+   "title": "What kind of year?",
+   "about": "This checks whether your child can tell three kinds of year by what happens in them."
+  },
+  "plan-by-the-seasons": {
+   "title": "Plan by the seasons",
+   "about": "This checks whether your child can use what is known about a place to plan or explain."
+  },
+  "a-letter-from-far-away": {
+   "title": "A letter from away",
+   "materials": "A globe or a world map, paper and a pencil.",
+   "setup": "Find the place: {place}. Find your home, too.",
+   "say": "Say, \"You live there. Write me a letter, or tell it on a pretend phone. What is it like outside? What did you wear and do today?\" Before you help, ask, \"Is it nearer the equator or nearer a pole? North or south?\" Useful facts: {facts}. Then ask, \"{ask2}\"",
+   "values": {
+    "what are you doing at home on that same day?": "What are you doing at home on that same day?",
+    "what would you miss most? what might be fun?": "What would you miss most? what might be fun?",
+    "what would you pack that you do not need in the dry months?": "What would you pack that you do not need in the dry months?",
+    "how would you know that it is bedtime?": "How would you know that it is bedtime?"
+   },
+   "watch": [
+    {
+     "see": "Uses the place on the globe to work out the season.",
+     "means": "Your child can carry the idea to new places.",
+     "next": "Let your child choose the next place for you."
+    },
+    {
+     "see": "Writes about home weather.",
+     "means": "It is the only one your child knows well.",
+     "next": "Put a finger on home and one on the place. Ask, \"Which half is each in?\""
+    },
+    {
+     "see": "Describes people as strange or poor.",
+     "means": "There may be few pictures to go by.",
+     "next": "Look together at photos of ordinary streets there: schools, buses, shops."
+    }
+   ],
+   "safety": "On a computer: a grown-up helps with the search. No real address, no letters to strangers."
+  },
+  "hours-of-light": {
+   "title": "Hours of light",
+   "materials": "A globe, or a ball with a line drawn round its middle and a sticker at the top, a lamp without a shade or a flashlight standing on books, and a dim room.",
+   "setup": "Stand the lamp level with the middle of the ball. Hold the ball so that {lean}, and keep that lean the whole time. Put a finger on a place.",
+   "say": "Say, \"This is {date}. Now turn the ball once, slowly. That is one day.\" Ask, \"Is your place longer in the light or in the dark?\" Try a place in the north, one in the south, one on the middle line, and the very top. Answer: {ans}. Then ask, \"Where on this ball would you like to live today, and why?\"",
+   "watch": [
+    {
+     "see": "Compares how long each place stays in the light.",
+     "means": "Your child sees how one lean gives many kinds of day.",
+     "next": "Ask, \"And half a year later?\""
+    },
+    {
+     "see": "Tips the ball back and forth while turning.",
+     "means": "The lean is easy to lose.",
+     "next": "Rest the ball on a cup so that it keeps its lean."
+    },
+    {
+     "see": "Says the top is always dark.",
+     "means": "It is always cold there, but not always dark.",
+     "next": "Turn the ball with the top leaning toward the lamp."
+    }
+   ],
+   "safety": "A bare lamp is hot and bright: do not touch it, do not stare into it. Keep paper and cloth away, and the cord out of the way. Clear the floor in a dim room."
+  }
+ },
+ "lines": {
+  "kind-of-year": "What kind of year does this place have? Tap one. Then tap the check mark.",
+  "kind-of-year.four": "The year turns from warm to cold and back. These are four seasons.",
+  "kind-of-year.wet": "It stays warm all year. What changes is the rain.",
+  "kind-of-year.pole": "Close to a pole the sun stays up for weeks in summer and stays down for weeks in winter.",
+  "kind-of-year.r5": "Days get longer and shorter, but the sun still rises and sets each day.",
+  "kind-of-year.r10": "Warmth is there all year. The rain decides when seeds can grow.",
+  "kind-of-year.r13": "Heat all year and grass that waits for rain mean a wet and a dry season.",
+  "kind-of-year.r20": "The sun goes round the whole sky without setting.",
+  "season-plan.newyear": "Why? Tap one. Then tap the check mark.",
+  "season-plan.newyear.why": "When the north has winter, the south has summer.",
+  "season-plan.ski": "Is that a good plan? Tap one. Then tap the check mark.",
+  "season-plan.ski.why": "The south of Chile is far from the equator, in the southern half of the world.",
+  "season-plan.school": "Why might that be? Tap one. Then tap the check mark.",
+  "season-plan.school.why": "Where rain makes the seasons, people plan by the rain.",
+  "season-plan.graph": "Which town is close to the equator? Tap one. Then tap the check mark.",
+  "season-plan.graph.why": "Near the equator the temperature hardly changes through the year.",
+  "season-plan.light": "What would a child from there find odd in Norway? Tap one. Then tap the check mark.",
+  "season-plan.light.why": "Far from the equator the length of the day changes a lot.",
+  "season-plan.fruit": "How can that be? Tap one. Then tap the check mark.",
+  "season-plan.fruit.why": "The harvest in the south falls in our winter months, if we live in the north.",
+  "season-plan.mountain": "What does that show? Tap one. Then tap the check mark.",
+  "season-plan.mountain.why": "The air is colder high up. The land below is warm.",
+  "season-plan.move": "What are the days doing in New Zealand? Tap one. Then tap the check mark.",
+  "season-plan.move.why": "As the north goes toward summer, the south goes toward winter.",
+  "season-plan.near": "What would you answer? Tap one. Then tap the check mark.",
+  "season-plan.near.why": "A high sun gives strong light on a small patch of ground. The distance hardly differs."
+ }
+}

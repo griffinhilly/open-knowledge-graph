@@ -1,0 +1,315 @@
+{
+ "topic": "my-lungs-breathe",
+ "understand": {
+  "how": "lungs have no muscle to fill themselves: a muscle under them, the diaphragm, moves down, the chest gets bigger, and air flows in",
+  "out": "when the muscle relaxes, the chest gets smaller and air flows out",
+  "where": "nose, windpipe, two lungs with very many tiny air sacs",
+  "self": "breathing runs by itself, and we can also change it for a while",
+  "two": "two lungs, the left one a little smaller to leave room for the heart"
+ },
+ "can": {
+  "parts": {
+   "claim": "recognize",
+   "does": "links each part of the way of air to its job"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts one breath in order, starting with the muscle"
+  },
+  "model": {
+   "claim": "explain",
+   "does": "shows with a bottle that getting bigger pulls air in"
+  },
+  "see": {
+   "claim": "explain",
+   "does": "measures how the chest changes in one breath"
+  },
+  "notice": {
+   "claim": "transfer",
+   "does": "finds a fair way to count breaths that run by themselves"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close in place or job",
+   "suggests": "may mix up two neighbors",
+   "next": "trace the way of air with a finger from nose to chest, and name each part"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this one yet",
+   "next": "find it in a picture of the chest, then show the place on yourself"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps in exactly the opposite order",
+   "suggests": "may be starting from the end, or may have read the question the other way round",
+   "next": "say: we start with a breath in; what moves first?"
+  },
+  "swaps-two-steps": {
+   "looks": "puts the steps in a mixed order, for example air before the chest gets bigger",
+   "suggests": "may think that air blows the chest up; it can also be a guess",
+   "next": "use the squeeze bottle: does it get big first, or does the air come first?"
+  }
+ },
+ "lines": {
+  "air-part": "which part is it?",
+  "air-part.why": "each part has its own place and its own job | find it in a picture of the chest",
+  "breath": "one breath, in and out again. tap the steps in order, beginning with the breath in",
+  "breath.why": "the muscle moves first, the chest gets bigger, then air flows in | after that the muscle relaxes, the chest gets smaller, and air flows out"
+ },
+ "tasks": [
+  {
+   "id": "parts-for-breathing",
+   "can": "parts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "matchUp",
+   "params": {
+    "ask": "air-part",
+    "pairs": [
+     {
+      "q": "A big flat muscle under the lungs",
+      "a": "diaphragm",
+      "near": [
+       "windpipe",
+       "voice box"
+      ]
+     },
+     {
+      "q": "Bones around the lungs that guard them",
+      "a": "ribs",
+      "near": [
+       "lungs",
+       "air sacs"
+      ]
+     },
+     {
+      "q": "A tube from the throat down to the lungs",
+      "a": "windpipe",
+      "near": [
+       "food pipe",
+       "voice box"
+      ]
+     },
+     {
+      "q": "Two spongy organs that fill with air",
+      "a": "lungs",
+      "near": [
+       "air sacs",
+       "ribs"
+      ]
+     },
+     {
+      "q": "You smell with it, and it warms the air",
+      "a": "nose",
+      "near": [
+       "windpipe"
+      ]
+     },
+     {
+      "q": "Tiny bubbles where oxygen passes into the blood",
+      "a": "air sacs",
+      "near": [
+       "lungs",
+       "ribs"
+      ]
+     },
+     {
+      "q": "Two folds in it buzz when you talk",
+      "a": "voice box",
+      "near": [
+       "windpipe"
+      ]
+     },
+     {
+      "q": "It carries what you swallow to the stomach",
+      "a": "food pipe",
+      "near": [
+       "windpipe"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-breath",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "breath",
+      "steps": [
+       "The muscle under the lungs pulls down",
+       "The chest gets bigger",
+       "Air flows in",
+       "The muscle under the lungs relaxes",
+       "The chest gets smaller",
+       "Air flows out"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bottle-that-breathes",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "your child squeezes, you hold the tissue",
+      "you squeeze, your child holds the tissue"
+     ]
+    }
+   },
+   "materials": "a clean, dry, empty squeeze bottle with a hole in its cap | a thin strip of tissue",
+   "setup": "{who} | squeeze the bottle flat, hold the tissue strip just in front of the hole, then let the bottle get round again",
+   "ask": "ask before: which way will the tissue move? | try it three times | ask: did the air make the bottle big, or did getting big pull the air in? | so what happens first when you breathe in? | now squeeze the round bottle: which way does the tissue go? | answer: when the bottle gets bigger, air goes in and the tissue is pulled toward the hole; when it is squeezed, air goes out and the tissue is blown away | in a body, muscles make the chest bigger, and air flows in",
+   "watch": [
+    {
+     "see": "says getting bigger pulls the air in",
+     "means": "may have the idea most people miss",
+     "next": "ask: what makes your chest bigger? | answer: the muscle under the lungs moves down, and muscles between the ribs help"
+    },
+    {
+     "see": "says the air blows the bottle up",
+     "means": "it is what happens with a balloon",
+     "next": "ask: who was blowing?"
+    },
+    {
+     "see": "tissue does not move",
+     "means": "strip too heavy or too far away, bottle too stiff",
+     "next": "use one layer of tissue, close to the hole; try a softer bottle"
+    },
+    {
+     "see": "asks if lungs are empty bags like this",
+     "means": "a good question",
+     "next": "say: no, they are more like a sponge with very many tiny air sacs"
+    }
+   ],
+   "safety": "bottle that held only food, drink or water; never one from a cleaning product | nobody blows into it or sucks on it, no squirting at a face | tissue and cap: not for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "paper-belt",
+   "can": "see",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "round the lower ribs",
+      "answer": "the marks move apart on the way in; muscles make the chest wider, then air fills it"
+     },
+     {
+      "where": "round the belly",
+      "answer": "the marks move apart on the way in; the muscle under the lungs moves down and pushes the belly out; no air goes into the belly"
+     }
+    ]
+   },
+   "materials": "a long strip of paper, or several taped together | a pencil",
+   "setup": "wrap the strip {where}, over a thin shirt, snug, not tight: it touches all round and the ends are free to slide | child holds the ends, nothing is taped or tied | child breathes out normally, you mark where the ends meet; child breathes in slowly, you mark again",
+   "ask": "ask before: will the belt need to be longer, shorter or the same? | how far apart are the marks? | what moved them apart? | then do the same with one quiet breath and compare the two gaps | answer: {answer}",
+   "watch": [
+    {
+     "see": "says the belt slides because the chest or belly gets bigger",
+     "means": "may link breath and room inside",
+     "next": "ask: where does the belly go when you breathe in, if no air goes there? | answer: the muscle under the lungs moves down and pushes it out"
+    },
+    {
+     "see": "marks go the other way",
+     "means": "some people pull the belly in when they take a big breath",
+     "next": "sit, let the shoulders drop, breathe quietly"
+    },
+    {
+     "see": "says air goes into the belly",
+     "means": "it does look like that",
+     "next": "say: the air stays in the chest; the belly makes room"
+    },
+    {
+     "see": "wants to know how big the belt is round",
+     "means": "a measuring question",
+     "next": "say: we only look at the gap between two marks, not at anybody's size"
+    }
+   ],
+   "safety": "a few breaths at a time, ordinary size | stop if dizzy or tingly | never hold the breath as a contest or for as long as you can, above all not in or near water: a person can pass out without warning | nothing tight, nothing round the neck | mark only the gap; do not measure or compare bodies"
+  },
+  {
+   "id": "secret-breath-count",
+   "can": "notice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "how": [
+      "you count your child's breaths for 30 seconds while your child reads; you agree on it before, but do not say when",
+      "your child counts your breaths for 30 seconds while you read; you agree on it before, but your child does not say when"
+     ]
+    }
+   },
+   "materials": "a clock or timer | a book",
+   "setup": "breathing is odd: when you think about it, it changes | first: child counts own breaths for 30 seconds | then: {how}",
+   "ask": "ask before: will the two counts be the same? | after: which count is closer to how you breathe when nobody is looking? why? | what does that say about who is in charge of your breathing? | answer: it runs by itself, from the brain, and you can take over for a while",
+   "watch": [
+    {
+     "see": "says that counting your own breath changes it",
+     "means": "may see that breathing is both by itself and on purpose",
+     "next": "ask: what else is like that? | blinking, for example"
+    },
+    {
+     "see": "both counts are the same",
+     "means": "can happen",
+     "next": "ask: did you try to breathe as usual? try again another time"
+    },
+    {
+     "see": "counts in and out as two",
+     "means": "a fair way to count, but then all counts must do it",
+     "next": "say: in and out together make one"
+    },
+    {
+     "see": "asks if the number is good",
+     "means": "breathing rates differ and change all day",
+     "next": "say: this is about how to count, not about what is right"
+    },
+    {
+     "see": "wheezes or struggles for air, or lips look blue or gray with no crying fit just before",
+     "means": "an illness, not a feeling",
+     "next": "call 911 or your emergency number now if any of these: struggles for each breath | very tight wheeze | can barely speak or cry | blue or gray lips or face | hard to wake, passed out or stopped breathing | may have choked on something | began suddenly after a sting, a medicine or a food | go to the emergency room now if the wheeze is loud, the ribs pull in with each breath, or it gets worse | any other wheeze: call child's doctor now | use the medicine plan if child has one"
+    }
+   ],
+   "safety": "a few breaths at a time, ordinary size | stop if dizzy or tingly | never hold the breath as a contest or for as long as you can, above all not in or near water: a person can pass out without warning"
+  }
+ ],
+ "left_out": {
+  "which gases, and how much": "lungs-and-breathing",
+  "holding the breath": "not a game: see safety",
+  "balloon lungs": "uninflated and broken balloons are a choking danger under 8; the bottle shows more",
+  "slow breathing to feel calmer": "calming-down-with-deep-breaths"
+ },
+ "sources": [
+  "https://www.nhlbi.nih.gov/health/lungs/breathing-benefits",
+  "https://www.nhlbi.nih.gov/health/lungs/body-controls-breathing",
+  "https://my.clevelandclinic.org/health/body/21704-heart",
+  "https://www.cpsc.gov/Newsroom/News-Releases/2023/CPSC-Reminds-Early-Holiday-Shoppers-to-Follow-These-Top-Safety-Tips (search summary)",
+  "https://redcross.org/take-a-class/resources/articles/shallow-water-hypoxic-blackout (search summary)"
+ ]
+}

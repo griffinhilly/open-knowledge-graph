@@ -1,0 +1,416 @@
+{
+ "topic": "counting-to-five",
+ "understand": {
+  "words": "one, two, three, four, five, always in that order",
+  "total": "the last number said tells how many there are",
+  "stop": "to get a number, count out and stop there"
+ },
+ "can": {
+  "do": {
+   "claim": "produce",
+   "does": "does an action a given number of times and stops"
+  },
+  "fetch": {
+   "claim": "produce",
+   "does": "keeps a number in mind and brings that many"
+  },
+  "hear": {
+   "claim": "transfer",
+   "does": "counts things that can only be heard"
+  },
+  "total": {
+   "claim": "explain",
+   "does": "says that the last number of the count is the total"
+  },
+  "more": {
+   "claim": "transfer",
+   "does": "says the new total when one is added"
+  },
+  "give": {
+   "claim": "produce",
+   "does": "puts out one to five from a bigger pile"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "picks how many after counting"
+  }
+ },
+ "errors": {
+  "gave-all": {
+   "looks": "puts out the whole pile",
+   "suggests": "may not know to stop at the number",
+   "next": "count together aloud, stop, hands off"
+  },
+  "small-number-loose": {
+   "looks": "wrong amount for one, two or three",
+   "suggests": "this small number may not be exact yet",
+   "next": "show two of many different things, say two each time"
+  },
+  "off-by-one": {
+   "looks": "one too many or one too few",
+   "suggests": "may have lost the count on the way",
+   "next": "count the finished group together"
+  },
+  "gave-a-handful": {
+   "looks": "puts out some other amount",
+   "suggests": "number may not have an exact meaning yet",
+   "next": "try a smaller number"
+  },
+  "missed-one": {
+   "looks": "answer one too few",
+   "suggests": "may have missed one",
+   "next": "move or touch each thing while counting"
+  },
+  "counted-one-twice": {
+   "looks": "answer one too many",
+   "suggests": "may have counted one twice",
+   "next": "put things in a row, start at one end"
+  },
+  "far-off": {
+   "looks": "answer off by two or more",
+   "suggests": "may be guessing, or the words are not matched to things yet",
+   "next": "two or three things only"
+  }
+ },
+ "tasks": [
+  {
+   "id": "do-it-and-stop",
+   "can": "do",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "n": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    },
+    "rows": [
+     {
+      "move": "a hop",
+      "moves": "hops"
+     },
+     {
+      "move": "a clap",
+      "moves": "claps"
+     },
+     {
+      "move": "a stamp",
+      "moves": "stamps"
+     },
+     {
+      "move": "a touch of the toes",
+      "moves": "toe touches"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "stand facing each other, clear floor | agree what {move} is by doing it once",
+   "ask": "ask child to do {n} {moves}, counting aloud, then stop | then ask: how many was that?",
+   "watch": [
+    {
+     "see": "does {n}, stops, says {n}",
+     "means": "may know the number as an amount",
+     "next": "child gives adult a number"
+    },
+    {
+     "see": "goes on past {n}",
+     "means": "may know the words, not when to stop | or enjoys moving",
+     "next": "whisper {n} together first; adult says freeze at {n}"
+    },
+    {
+     "see": "stops at {n} in words, but did more or fewer",
+     "means": "voice and body out of step",
+     "next": "slower: do one, say one"
+    },
+    {
+     "see": "does it well without speaking",
+     "means": "may count silently",
+     "next": "fine; ask how many it was"
+    }
+   ],
+   "safety": "clear floor, non-slip feet"
+  },
+  {
+   "id": "fetch-me",
+   "can": "fetch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "n": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    },
+    "rows": [
+     {
+      "things": "socks",
+      "place": "the laundry basket"
+     },
+     {
+      "things": "blocks",
+      "place": "the toy box"
+     },
+     {
+      "things": "spoons",
+      "place": "a basket on the floor in the next room"
+     }
+    ]
+   },
+   "materials": "at least 8 {things} in {place}",
+   "setup": "{things} out of sight of adult, where child can reach them | adult stays put, near enough to hear",
+   "ask": "ask child to bring {n} {things} from {place} | say it once | when child is back: how can we check?",
+   "watch": [
+    {
+     "see": "brings {n}, counts to check",
+     "means": "may hold the number and use it",
+     "next": "ask for one more than that next time"
+    },
+    {
+     "see": "brings a handful, or as many as fit",
+     "means": "number may not be exact yet, or carrying took over",
+     "next": "ask for two; count them into adult hands"
+    },
+    {
+     "see": "comes back to ask how many",
+     "means": "remembering may be the hard part, not counting",
+     "next": "child says the number aloud all the way there"
+    },
+    {
+     "see": "one too many or too few",
+     "means": "may have lost the count while picking up",
+     "next": "lay them in a row, count, ask what to fix"
+    }
+   ],
+   "safety": "low shelf or basket child can reach | clear path | blocks too big to swallow"
+  },
+  {
+   "id": "listen-and-count",
+   "can": "hear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "n": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "pot": [
+      "a cooking pot",
+      "a metal bowl",
+      "a cardboard box"
+     ]
+    }
+   },
+   "materials": "{n} big blocks | {pot} | a cloth or a big book to hide it",
+   "setup": "{pot} behind the cloth, so child hears but does not see",
+   "ask": "say: listen, how many go in? | adult drops the blocks one at a time, a slow breath between | ask: how many are in there? | then tip out and count | answer: {n}",
+   "watch": [
+    {
+     "see": "says {n}",
+     "means": "may count things that are gone as soon as they are heard",
+     "next": "a little faster, or child drops and adult listens"
+    },
+    {
+     "see": "one off",
+     "means": "may have missed a sound, or started late",
+     "next": "again, with a nod for each sound"
+    },
+    {
+     "see": "says some other number, or many",
+     "means": "sounds may be harder than things",
+     "next": "two or three only; put up a finger for each"
+    },
+    {
+     "see": "wants to look",
+     "means": "hearing without seeing may be odd",
+     "next": "let child look once, then hide it again"
+    }
+   ],
+   "safety": "blocks too big to swallow | not close to ears | pot empty and cool"
+  },
+  {
+   "id": "toy-gets-it-wrong",
+   "can": "total",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "things": [
+      "blocks",
+      "socks",
+      "spoons"
+     ]
+    },
+    "rows": [
+     {
+      "n": "3",
+      "count": "one, two, three",
+      "says": "Four! Four comes next"
+     },
+     {
+      "n": "4",
+      "count": "one, two, three, four",
+      "says": "One! I started with one"
+     },
+     {
+      "n": "5",
+      "count": "one, two, three, four, five",
+      "says": "I do not know, I have to count again"
+     },
+     {
+      "n": "3",
+      "count": "one, two, three",
+      "says": "Lots!"
+     }
+    ]
+   },
+   "materials": "{n} {things} | a soft toy",
+   "setup": "{things} in a row | toy touches each one and counts: {count}",
+   "ask": "adult asks the toy: so how many are there? | toy says: {says} | ask child: what would you tell the toy? how many are there? | answer: {n}, the last number of the count",
+   "watch": [
+    {
+     "see": "says {n}, because the count ended there",
+     "means": "may know what the last number tells",
+     "next": "toy counts another set, child gives the total"
+    },
+    {
+     "see": "counts again, says {n}",
+     "means": "gets there | may not use the count just heard yet",
+     "next": "count once, cover with a cloth, ask how many"
+    },
+    {
+     "see": "agrees with the toy",
+     "means": "may not link the count and the total yet",
+     "next": "use two things: one, two; two blocks"
+    },
+    {
+     "see": "says the toy is silly, no number",
+     "means": "may know something is off",
+     "next": "ask: what number should it say?"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use big blocks or socks"
+  },
+  {
+   "id": "one-more-goes-in",
+   "can": "more",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "things": [
+      "blocks",
+      "socks",
+      "spoons"
+     ]
+    },
+    "rows": [
+     {
+      "n": "2",
+      "m": "3"
+     },
+     {
+      "n": "3",
+      "m": "4"
+     },
+     {
+      "n": "4",
+      "m": "5"
+     }
+    ]
+   },
+   "materials": "{m} {things} | a cloth",
+   "setup": "child counts {n} {things} | adult covers them with the cloth",
+   "ask": "adult shows one more, slides it under while child watches | ask: how many are under there now? | then look and count | answer: {m}",
+   "watch": [
+    {
+     "see": "says {m} at once",
+     "means": "may know that the next number is one more",
+     "next": "add another; or take one out"
+    },
+    {
+     "see": "puts up fingers or counts from one, gets {m}",
+     "means": "working it out | a good way",
+     "next": "ask: it was {n}; what comes after {n}?"
+    },
+    {
+     "see": "says {n} again",
+     "means": "may hold on to the first count",
+     "next": "lift, look, add one in plain sight"
+    },
+    {
+     "see": "says one",
+     "means": "may be telling what went in just now",
+     "next": "ask about all of them, sweep a hand over the cloth"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use big blocks or socks"
+  },
+  {
+   "id": "put-out-to-five",
+   "can": "give",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "giveN",
+   "params": {
+    "min": 1,
+    "max": 5,
+    "things": [
+     "cookie",
+     "star",
+     "shell"
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "count-then-tell",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "howMany",
+   "params": {
+    "min": 1,
+    "max": 5,
+    "layouts": [
+     "scatter"
+    ],
+    "answerAs": "spoken"
+   },
+   "items": 6
+  }
+ ],
+ "left_out": {
+  "the word list alone, slips in the list": "counting-sequence-to-five",
+  "seeing how many without counting": "subitizing-to-five",
+  "keeping track in messy layouts": "one-to-one-counting-correspondence and counting-objects-to-20",
+  "written numbers": "numeral-recognition-and-matching-0-10"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "clay-and-playdough",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Only look at it\", \"Roll it, squish it, pinch it, and shape it\", \"Only cut it with scissors\", \"Only paint on it\"]",
+   "new": "  options: [\"Only look at it\", \"Roll, squish and shape it\", \"Only cut it with scissors\", \"Only paint on it\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "stories-about-nature",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Only cities and buildings\", \"Animals, trees, seasons, weather, and the outdoors\", \"Only toys and games\", \"Only people indoors\"]",
+   "new": "  options: [\"Only cities, streets and buildings\", \"Animals, trees, weather and the outdoors\", \"Only toys and games\", \"Only people indoors\"]",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"Yes, only country kids enjoy them\", \"No, nature is everywhere including in cities and backyards\", \"Only in summer\", \"Only people with pets can enjoy them\"]",
+   "new": "  options: [\"Yes, only country kids enjoy them\", \"No, nature is in cities and yards too\", \"Only in summer\", \"Only people with pets can enjoy them\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

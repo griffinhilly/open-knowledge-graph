@@ -1,0 +1,173 @@
+{
+ "title": "Schools long ago and today",
+ "intro": "Your child is learning what school was like around 1880, what has stayed the same and who was kept out. Families and pupils fought for school, and some children in the world still have none.",
+ "errors": {
+  "always-been-there": {
+   "means": "Your child may be putting a new thing into the old school, since it seems to belong to school.",
+   "next": "Ask, \"What does it need to work?\""
+  },
+  "older-than-you-think": {
+   "means": "Your child may think an old thing is only of today, and that old schools had nothing.",
+   "next": "Ask, \"Does it need electricity? Could a person of 1880 make it?\""
+  },
+  "did-not-want-to": {
+   "means": "Your child may think children who were not in school did not want to be, because the text does not name who decided.",
+   "next": "Ask, \"Who kept them out?\""
+  },
+  "over-and-done": {
+   "means": "Your child may think all of this is long past, because it was called long ago.",
+   "next": "Ask, \"Which year? Is somebody alive who remembers it?\""
+  },
+  "everybody-went": {
+   "means": "Your child may think all children went to the same school, as it looks in stories.",
+   "next": "Ask, \"Who is not in the picture?\""
+  },
+  "wrong-group": {
+   "means": "Your child picked another group, with no clear pattern. The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "not-in-the-story": {
+   "means": "Your child picked something that the little story does not say. They may have read fast, or may be guessing.",
+   "next": "Read the story again together and put a finger on the words that show it."
+  }
+ },
+ "tasks": {
+  "in-which-school": {
+   "title": "In which school?",
+   "about": "This checks whether your child can tell what belongs to a school of 1880, of today or of both."
+  },
+  "who-could-go": {
+   "title": "Who could go?",
+   "about": "This checks whether your child can say who was kept out, why it was wrong and what people did about it."
+  },
+  "a-lesson-on-a-slate": {
+   "title": "A lesson on a slate",
+   "materials": "A small chalkboard with chalk, or a whiteboard with a dry marker, and a cloth.",
+   "setup": "Use no paper today and have nothing to look up. The lesson: {lesson}.",
+   "say": "You say it, your child writes it on the board, you both check and your child wipes it off. Do four rounds. When the board is empty, ask your child to say or write all of it from memory. Ask, \"What is different when everything is wiped away? What must your head do? What is good about a slate, and what about a notebook? Why may schools have used slates for so long?\"",
+   "watch": [
+    {
+     "see": "Remembers much of it.",
+     "means": "Wiping makes the head work.",
+     "next": "Ask, \"How did you do it?\""
+    },
+    {
+     "see": "Is annoyed that the work is gone.",
+     "means": "That is understandable.",
+     "next": "Say, \"That is what every pupil saw each day. What would you want to keep?\""
+    },
+    {
+     "see": "Forgets most of it.",
+     "means": "This is quite usual.",
+     "next": "Do it again tomorrow and compare."
+    },
+    {
+     "see": "Says slates are for poor people.",
+     "means": "Your child thinks new means better.",
+     "next": "Ask, \"What do we use today that can be wiped?\" Whiteboards and tablets are two."
+    }
+   ],
+   "safety": "Wipe chalk dust with a damp cloth and do not blow it. Marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "two-ages-one-teacher": {
+   "title": "Two ages, one teacher",
+   "materials": "Paper, pencils and what the lesson needs.",
+   "setup": "Your child is the teacher of a one-room school with two pupils. You are {young} and later {old}. The subject: {what}.",
+   "say": "First say, \"Plan what the little one does while you explain something to the big one.\" Your child gives a lesson of ten minutes to both pupils. You play both, or somebody else joins. Then ask, \"What was hard? What could the big one do for the little one? What is good about one room for all ages, and what is hard? Would you like to be six, or fourteen, in such a school?\"",
+   "watch": [
+    {
+     "see": "Gives the older one a job as a helper.",
+     "means": "That is just what teachers did.",
+     "next": "Say, \"That is how it worked.\""
+    },
+    {
+     "see": "Explains the same to both.",
+     "means": "This is the usual start.",
+     "next": "Play the little one who does not understand it."
+    },
+    {
+     "see": "Runs out of ideas.",
+     "means": "Teaching is work.",
+     "next": "Ask, \"What could they do without you for five minutes?\""
+    },
+    {
+     "see": "Is strict, as in a film.",
+     "means": "Your child has seen it so.",
+     "next": "Ask, \"Does it help anybody learn?\""
+    }
+   ]
+  },
+  "keep-it-or-change-it": {
+   "title": "Keep it or change it",
+   "materials": "Six slips of paper and a pencil.",
+   "setup": "Say that your child may plan a school for all children of a town. Think of {start}.",
+   "say": "Say, \"Write on six slips what schools have or do: three old things and three new. Sort them into keep, change and drop.\" Then name children who want to come: one who uses a wheelchair, one who speaks another language, one who has to look after a baby brother in the morning. Ask, \"Can they all come to your school? What would you change? Who decides about a real school? How could one tell them?\"",
+   "watch": [
+    {
+     "see": "Changes the school, not the children.",
+     "means": "Your child has the main idea.",
+     "next": "Ask, \"Who would have needed that in 1900?\""
+    },
+    {
+     "see": "Drops all lessons.",
+     "means": "Of course.",
+     "next": "Ask, \"How do they learn to read then?\""
+    },
+    {
+     "see": "Talks about their own school and is unhappy.",
+     "means": "It may be more than a game.",
+     "next": "Listen and ask, \"What would help you there?\" Go to the school yourself if it is needed."
+    },
+    {
+     "see": "Keeps something very old.",
+     "means": "That is good.",
+     "next": "Ask, \"Why has it lasted?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "sch": "Think of a one-room school of 1880 and a large school of today. Where do you find this? Tap one. Then tap the check mark.",
+  "sch.r1": "Today heat comes from a furnace or a heater that grown-ups look after.",
+  "sch.r2": "Today there are taps and our own bottles. We know that a shared dipper spreads germs.",
+  "sch.r3": "A slate could be wiped and used again, and paper cost money.",
+  "sch.r4": "One teacher taught everybody in one room. Large schools today have a class for each age.",
+  "sch.r5": "Schools in the country mostly had no electricity then.",
+  "sch.r6": "Ballpoint pens came later, in the 1940s.",
+  "sch.r7": "Country schools had no pipes in the house then.",
+  "sch.r8": "It needs electricity and a projector or screen.",
+  "sch.r9": "Office copiers came about 1960.",
+  "sch.r10": "It needs electricity and wires.",
+  "sch.r11": "Motor buses came after 1900. Before that, some pupils rode in horse wagons.",
+  "sch.r12": "A law of 1975 opened the schools. Ramps and elevators came with such laws.",
+  "sch.r13": "Laptops came about 1980.",
+  "sch.r14": "Such alarms came in the 1900s and need a battery or power.",
+  "sch.r15": "Recess and running games are old.",
+  "sch.r16": "Reading aloud was a daily lesson then, too.",
+  "sch.r17": "Spelling contests were a favorite in the 1800s.",
+  "sch.r18": "Printed wall maps are older than 1880.",
+  "sch.r19": "Some things stay.",
+  "sch.r20": "In one room this happened every day, and it still does.",
+  "sch.r21": "Then the lunch was often in a tin pail, and now it is in a box or bag.",
+  "who.fred": "Why was he stopped? Tap one. Then tap the check mark.",
+  "who.fred.why": "Frederick said so himself later. He became a famous writer and speaker and fought against slavery.",
+  "who.law": "What does this show? Tap one. Then tap the check mark.",
+  "who.law.why": "Nobody makes such a law against something without power.",
+  "who.board": "What was wrong with these schools? Tap one. Then tap the check mark.",
+  "who.board.why": "The aim was to make the children give up being Native. That was a great wrong, and it was never the children's fault. Native nations live today, and many families still feel it.",
+  "who.navajo": "What does this show? Tap one. Then tap the check mark.",
+  "who.navajo.why": "Families and teachers there want the language to live on. Many children learn English as well.",
+  "who.linda": "What changed the rule? Tap one. Then tap the check mark.",
+  "who.linda.why": "The case is called Brown v. Board of Education. It took many more years until schools were really open to all.",
+  "who.chair": "Why had they been at home? Tap one. Then tap the check mark.",
+  "who.chair.why": "The law says that every child has a right to school.",
+  "who.farm": "Why only then? Tap one. Then tap the check mark.",
+  "who.farm.why": "Without the harvest there was nothing to eat. Many children went only part of the year.",
+  "who.photo": "What should we ask? Tap one. Then tap the check mark.",
+  "who.photo.why": "Some children were at work, and some were not let in.",
+  "who.now": "What is right? Tap one. Then tap the check mark.",
+  "who.now.why": "Millions of children have no school. Many people work to change that.",
+  "who.slate": "Why did schools like slates? Tap one. Then tap the check mark.",
+  "who.slate.why": "Paper was well known, and a slate saved it."
+ }
+}

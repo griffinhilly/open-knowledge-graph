@@ -1,0 +1,66 @@
+{
+ "title": "Putting groups together",
+ "intro": "Your child is learning that two small groups can be put together and counted as one, even when the things are different kinds. Each thing gets one number word, and the count does not start again at the second group.",
+ "errors": {
+  "one-off": {"means": "Your child may have lost one in mind, or miscounted the dots.", "next": "Cover two real blocks, slide one more under, and count aloud together as you lift."},
+  "shows-the-start": {"means": "Your child may not have followed the ones that slid under.", "next": "Slide one more under and say, \"And one more goes in.\""},
+  "shows-what-moved": {"means": "Your child may be showing the ones seen last.", "next": "Lift the cover and say, \"These were in there too.\" Cover them and try again."}
+ },
+ "tasks": {
+  "sock-and-spoon-soup": {"title": "Sock and spoon soup",
+   "materials": "{x}, {y}, a few more socks and spoons, and a big empty pot or bowl.",
+   "setup": "Put the pot on the floor, never on the stove, with the pile beside it. Your child is the cook.",
+   "say": "\"I would like a soup with {x} and {y} in it, please.\" When they are in, ask, \"How many things are in the soup?\" The answer is {t}. Then your child orders a soup from you, up to five things, and tells you how many things it will be before you fill the pot.",
+   "watch": [
+    {"see": "Counts every thing and says {t}.", "means": "Your child may count both kinds as one group.", "next": "Ask, \"What if one more spoon falls in?\""},
+    {"see": "Says, \"{x} and {y}.\"", "means": "That is true. These are the two parts.", "next": "Ask, \"And if we count everything in the pot, whatever it is?\""},
+    {"see": "Counts only the socks, or only the spoons.", "means": "Your child may take \"how many\" to be about one kind.", "next": "Say, \"A sock is one thing. A spoon is one thing.\" Touch each thing in the pot."},
+    {"see": "Puts in a different number of socks or spoons.", "means": "Your child may have lost the order while picking.", "next": "Say the order again, one kind at a time."},
+    {"see": "Goes on cooking and does not answer.", "means": "Pretending is the fun part.", "next": "Be the taster and say, \"I taste many things in here. How many?\""}
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use things too big to swallow. The pot stays off the stove."},
+  "two-hands-then-one": {"title": "Two hands, then one",
+   "materials": "Just your hands.",
+   "setup": "Sit together at a table with your hands on it. A thumb counts as a finger here.",
+   "say": "\"Show {a} on one hand and {b} on the other.\" Ask, \"How many fingers are up altogether?\" Then say, \"Now show me just as many with one hand.\" The answer is {t}, with {t} up on the one hand. If a finger will not stay up, your child can press the others on the table.",
+   "watch": [
+    {"see": "Says {t}, then shows {t} on one hand.", "means": "Your child may know that the number stays when the fingers change.", "next": "Ask, \"Can you show {t} with two hands another way?\""},
+    {"see": "Counts all the raised fingers from one.", "means": "It is the usual first way, and a right one.", "next": "Ask for the one hand before counting again."},
+    {"see": "Shows {a} or {b} on the one hand.", "means": "Your child may be keeping just one of the two groups.", "next": "For each raised finger on your child's hands, touch it and put up one of yours."},
+    {"see": "Puts up five fingers for any number.", "means": "Your child may show a whole hand to mean many.", "next": "Count the raised fingers on that hand together and fold down the extra ones."},
+    {"see": "Cannot get the fingers to do what is wanted.", "means": "Fingers are hard to steer.", "next": "Use your hands and let your child lift and fold your fingers."}
+   ]},
+  "toy-starts-again": {"title": "Toy starts again",
+   "materials": "A soft toy and {t} large blocks.",
+   "setup": "Make two groups of blocks a little apart, {a} on the left and {b} on the right. Tell your child, \"Toy wants to know how many there are altogether.\"",
+   "say": "Make the toy touch one block for each word and count {seq}. Then the toy says, \"That makes {bw} blocks altogether.\" Ask, \"Is Toy done, or is there something to put right? Show Toy how you would count them.\" The answer is {t}. One way is to count {right}. Starting with the right-hand group is right too.",
+   "watch": [
+    {"see": "Counts on without starting again.", "means": "Your child may know that both groups belong to one count.", "next": "Ask, \"What did Toy do that made it go wrong?\""},
+    {"see": "Pushes the blocks together and counts.", "means": "It is a sure way.", "next": "Ask, \"Did pushing them together change how many there are?\""},
+    {"see": "Says {a}, then goes on with the others.", "means": "It is a short way, and right too.", "next": "Ask, \"How did you know the first group already?\""},
+    {"see": "Agrees with Toy.", "means": "Your child may trust Toy, or have watched the finger and not heard the words.", "next": "Push the blocks together and ask, \"Is {bw} enough words for all of these?\""},
+    {"see": "Counts the way Toy did.", "means": "Your child may be copying what was just heard.", "next": "Count together, and use a loud voice when you cross to the second group."}
+   ],
+   "safety": "Use large blocks, too big to swallow.",
+   "values": {
+    "one, two; then: one, two, three": "\"one, two\" and then \"one, two, three\"",
+    "one, two, three; then: one, two": "\"one, two, three\" and then \"one, two\"",
+    "one, two; then: one, two": "\"one, two\" and then \"one, two\"",
+    "one; then: one, two, three": "\"one\" and then \"one, two, three\"",
+    "one; then: one, two, three, four": "\"one\" and then \"one, two, three, four\""
+   }},
+  "knock-knock-more": {"title": "Knock knock, more people",
+   "materials": "Eight large blocks and a table to knock on.",
+   "setup": "Give your child the blocks. Your child needs to hear you and does not need to see your hand. Knock slowly, about once a second.",
+   "say": "\"Put out one block for each person who knocks, but wait until all have knocked.\" Knock this many times: {a}. Say, \"And now some more.\" Knock this many times: {b}. Say, \"Ready.\" Ask, \"How many people knocked altogether?\" The answer is {t}.",
+   "watch": [
+    {"see": "Puts out {t}.", "means": "Your child may join things that cannot be seen or pushed together.", "next": "Let your child knock for you. Put out one too few and see if your child notices."},
+    {"see": "Puts out {b}.", "means": "Your child may be keeping only the knocks heard last.", "next": "Knock again and let your child put out a block at every knock."},
+    {"see": "Puts out two groups, {a} and {b}.", "means": "Both parts are right.", "next": "Ask, \"And all the people at the door together?\""},
+    {"see": "Puts out a block at each knock and does not wait.", "means": "It is a good way of keeping track.", "next": "Let it be. Next time your child can try holding them on fingers."},
+    {"see": "Puts out some other number.", "means": "Your child may have missed a knock, or heard one twice.", "next": "Knock fewer times, more slowly, with a little pause."}
+   ],
+   "safety": "Use large blocks, too big to swallow. Knock on the table, not close to an ear."},
+  "more-under-the-cover": {"title": "More under the cover", "about": "This checks whether your child can tell how many are under a cover after more went in."}
+ }
+}

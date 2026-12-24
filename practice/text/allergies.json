@@ -1,0 +1,168 @@
+{
+ "title": "Allergies",
+ "intro": "Your child is learning that an allergy is a false alarm: the body's defenses fight something that harms most people not at all. Some reactions stay small and some become dangerous within minutes, so a grown-up has to know at once.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two neighbors, or may be guessing.",
+   "next": "Say the two side by side and ask what differs."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this word yet, or may be guessing.",
+   "next": "Look the word up together and use it in a sentence today."
+  },
+  "tries-a-little": {
+   "means": "Your child may think a little cannot do harm, or may be guessing.",
+   "next": "Say, \"With an allergy even a small amount can be enough. Nobody tests it at home or at school.\""
+  },
+  "waits-and-sees": {
+   "means": "Your child may not know that a reaction can grow in minutes.",
+   "next": "Say, \"Telling a grown-up is the first thing, not the last.\""
+  },
+  "judges-by-look": {
+   "means": "Your child may think a danger can be seen.",
+   "next": "Read a package together and find an ingredient nobody can see."
+  },
+  "thinks-it-spreads": {
+   "means": "Your child may mix up allergies and colds, since both make people sneeze.",
+   "next": "Say, \"No germ is needed. It is that person's own body reacting.\""
+  },
+  "thinks-it-is-weakness": {
+   "means": "Your child may think every illness is a lost fight against germs.",
+   "next": "Say, \"Here the body fights hard, against the wrong thing.\""
+  },
+  "plays-with-medicine": {
+   "means": "Your child may not know what the medicine is for.",
+   "next": "Say, \"It can save a life and has a needle in it. It goes to a grown-up at once.\""
+  }
+ },
+ "lines": {
+  "trigger": "Some bodies react to this. What is it? Tap one. Then tap the check mark.",
+  "trigger.why": "With this allergy, the body fights it far harder than it needs to.",
+  "what-now.swap": "What is the safe thing to do? Tap one. Then tap the check mark.",
+  "what-now.swap.why": "With a food allergy, you eat only what your own grown-ups have checked. No swapping, no tasting.",
+  "what-now.throat": "What comes first? Tap one. Then tap the check mark.",
+  "what-now.throat.why": "A tight throat after eating can become dangerous within minutes. A grown-up has to know now. If none is near, call the emergency number. Nobody leaves him alone.",
+  "what-now.alone": "What do you do? Tap one. Then tap the check mark.",
+  "what-now.alone.why": "A swelling face and hard breathing after a sting are an emergency. With no grown-up near, you make the call yourself. If she carries an injector or emergency nose spray for this, she uses it right away.",
+  "what-now.catch": "Can Sam catch her allergy? Tap one. Then tap the check mark.",
+  "what-now.catch.why": "An allergy is not a germ. It is Zoe's own body reacting to pollen.",
+  "what-now.sip": "What is the safe answer? Tap one. Then tap the check mark.",
+  "what-now.sip.why": "Nobody can tell from the last reaction how strong the next one will be.",
+  "what-now.list": "What is the safe thing to do? Tap one. Then tap the check mark.",
+  "what-now.list.why": "Nuts can be ground so fine that nobody sees them. No list means nobody knows.",
+  "what-now.joke": "What do you do? Tap one. Then tap the check mark.",
+  "what-now.joke.why": "It could put Tom in real danger. That is never a joke.",
+  "what-now.spring": "What is going on in Kim's body? Tap one. Then tap the check mark.",
+  "what-now.spring.why": "Pollen is not a germ. Her body treats it as a danger and fights it. The fight makes her eyes itch.",
+  "what-now.pen": "What do you do with it? Tap one. Then tap the check mark.",
+  "what-now.pen.why": "Ben may need it within minutes. It has a needle inside, so only bring it. Never press or open it."
+ },
+ "tasks": {
+  "what-sets-it-off": {
+   "title": "What sets it off",
+   "about": "Your child names a common trigger from where it comes from."
+  },
+  "what-now": {
+   "title": "What now",
+   "about": "Your child picks the safe thing to do around an allergy."
+  },
+  "false-alarm": {
+   "title": "The false alarm",
+   "materials": "None. Paper and a pencil if your child likes to draw.",
+   "setup": "Tell this: \"A smoke alarm is meant for fire. One day it screams because of toast.\" Then say, \"Someone says: {claim}.\"",
+   "say": "Ask, \"What would you answer? Can you use the alarm and the toast to explain it?\" A possible answer: {answer}. Then ask, \"Where does the picture stop fitting?\" One answer: a toast alarm only makes noise, but an allergy can really hurt a person.",
+   "watch": [
+    {
+     "see": "Explains that the body fights something harmless.",
+     "means": "Your child may have the main idea.",
+     "next": "Ask, \"Why is it still dangerous, if the food is harmless?\""
+    },
+    {
+     "see": "Agrees with the speaker.",
+     "means": "Many people think so.",
+     "next": "Go back to the alarm and ask, \"Is it broken and weak, or too eager?\""
+    },
+    {
+     "see": "Says it is the food that is bad.",
+     "means": "It is bad for that person.",
+     "next": "Ask, \"Does it hurt you? So where is the difference, in the food or in the body?\""
+    },
+    {
+     "see": "Talks about their own allergy or a friend's.",
+     "means": "Your child knows it from life.",
+     "next": "Listen. Ask what helps, and keep to the plan their doctor made."
+    }
+   ],
+   "safety": "Talk only: no food and no tasting. If your child has an allergy, their own plan from the doctor comes before this card.",
+   "values": {
+    "no: the body's defenses work hard, against the wrong thing": "No. The body's defenses work hard, against the wrong thing",
+    "no: there is no germ, so nobody can catch it": "No. There is no germ, so nobody can catch it",
+    "no: picky means she does not like it; an allergy can make her very ill, even from a small amount": "No. Picky means she does not like it. An allergy can make her very ill, even from a small amount",
+    "not sure to be true: an allergy can begin at any age; some children also lose one, and only a doctor can find out": "Not sure to be true. An allergy can begin at any age. Some children also lose one, and only a doctor can find out"
+   }
+  },
+  "read-the-package": {
+   "title": "Read the package",
+   "materials": "Three closed packages from your kitchen that list their ingredients, such as crackers, soup, sauce or cookies. Paper to write on.",
+   "setup": "Make up a guest who is allergic to {food}. The packages stay closed.",
+   "say": "Say, \"Our guest is coming at four. Which of these could we offer, which not, and which would we ask about? Show me the words that tell you.\" Words to look for: {words}. The list decides, not the picture on the front. \"May contain\" and no list both mean no. Ask, \"What else keeps the guest safe?\" One answer: ask the guest's grown-up, and use a clean table, clean spoons and washed hands.",
+   "watch": [
+    {
+     "see": "Finds the word in the list and says no to that package.",
+     "means": "Your child may be able to use a label.",
+     "next": "Ask, \"Would a new pack of the same thing need reading again?\" It would, since recipes change."
+    },
+    {
+     "see": "Goes by the picture or the name.",
+     "means": "That is how most people shop.",
+     "next": "Cover the front with a hand and read only the list."
+    },
+    {
+     "see": "Says a tiny amount will not matter.",
+     "means": "It sounds sensible, but is wrong here.",
+     "next": "Say, \"With an allergy even a little can be enough.\""
+    },
+    {
+     "see": "Finds none of the words, and the package is truly free of them.",
+     "means": "A right answer.",
+     "next": "Ask, \"Is there a may contain line as well?\""
+    }
+   ],
+   "safety": "Closed packages: nothing is opened or tasted. Leave out any food that somebody at home is allergic to. This is practice in reading. For a real guest, ask their grown-ups."
+  },
+  "say-it-fast": {
+   "title": "Say it fast",
+   "materials": "A toy or a picture of a made-up friend. No real food and no real medicine.",
+   "setup": "You play a busy grown-up in the next room, talking to someone. The made-up friend {what} and says, \"{says}.\"",
+   "say": "Say, \"Get me, and make me understand quickly.\" Listen for who, what happened just before, and what is wrong now. Then ask, \"What if no grown-up is there?\" Call the emergency number and stay with the friend. Ask, \"Who gives the medicine?\" A grown-up or someone trained for it, at once, and then the emergency call.",
+   "watch": [
+    {
+     "see": "Interrupts you and says who, what happened and what is wrong.",
+     "means": "Your child may be able to do it when it counts.",
+     "next": "Act busier the next time."
+    },
+    {
+     "see": "Waits politely until you have finished.",
+     "means": "Good manners, but not now.",
+     "next": "Say, \"This is a time to interrupt.\" Practice a loud \"Help, now.\""
+    },
+    {
+     "see": "Wants to give water or medicine.",
+     "means": "Your child wants to help.",
+     "next": "Say, \"Your job is to bring help, and to stay with your friend.\""
+    },
+    {
+     "see": "Gets frightened.",
+     "means": "It is a big topic.",
+     "next": "Say, \"Most children with allergies are well every day, because people know what to do.\" Stop here if your child wants."
+    },
+    {
+     "see": "Wheezes or struggles for air, or has lips that look blue or gray with no crying fit just before.",
+     "means": "This is an illness rather than a feeling.",
+     "next": "Call 911 or your emergency number now for any of these: struggling for each breath; a very tight wheeze; barely able to speak or cry; blue or gray lips or face; hard to wake, passed out or stopped breathing; may have choked on something; or it began suddenly after a sting, a medicine or a food. Go to the emergency room now if the wheeze is loud, the ribs pull in with each breath, or it gets worse. For any other wheeze, call your child's doctor now. Use the medicine plan if your child has one."
+    }
+   ],
+   "safety": "Pretend only: never eat, touch or sniff something to see what happens. No real call for practice. The emergency number is 911 in the US, 112 across the EU and 999 in the UK; elsewhere look it up and write it down. In a real reaction, a grown-up or a person trained for it gives epinephrine at once if it is there, as the person's plan says, then calls the emergency number. The person lies down, or sits up if breathing is hard, and does not stand or walk. Allergy pills do not replace it."
+  }
+ }
+}

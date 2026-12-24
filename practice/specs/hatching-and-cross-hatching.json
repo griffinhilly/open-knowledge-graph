@@ -1,0 +1,229 @@
+{
+ "topic": "hatching-and-cross-hatching",
+ "understand": {
+  "mix": "hatching is lines side by side; your eye mixes the lines and the white between them into a gray",
+  "close": "closer or thicker lines look darker, wider gaps look lighter; another layer across makes it darker again",
+  "round": "lines can also show the form: bent ones on round things, straight ones on flat sides; that helps, it is no law",
+  "where": "it works with every tool that makes lines, also a pen that cannot be smudged"
+ },
+ "can": {
+  "space": {
+   "claim": "produce",
+   "does": "makes gray lighter and darker by spacing alone"
+  },
+  "form": {
+   "claim": "explain",
+   "does": "finds which line direction makes a thing look round"
+  },
+  "layers": {
+   "claim": "transfer",
+   "does": "counts how many layers do a job"
+  },
+  "find": {
+   "claim": "recognize",
+   "does": "finds hatching in printed things"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "one-pen-three-animals",
+   "can": "space",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a pale sheep",
+      "b": "a gray mouse",
+      "c": "a black cat"
+     },
+     {
+      "a": "a pale moon",
+      "b": "a gray cloud",
+      "c": "a black chimney"
+     },
+     {
+      "a": "a white mug",
+      "b": "a gray stone",
+      "c": "a black boot"
+     }
+    ]
+   },
+   "materials": "a ballpoint pen or a thin felt-tip pen | paper",
+   "setup": "your child draws three simple outlines: {a}, {b}, {c}",
+   "ask": "say: make one light, one gray, one dark. only straight lines side by side, all with the same pressure, no scribbling, no filling in | then hold it at the end of your arm, and then walk back until the lines vanish | ask: what makes the dark one dark? how much white is left between the lines? | say: now make one of them slowly change from light to dark",
+   "watch": [
+    {
+     "see": "changes only the gaps",
+     "means": "has the idea",
+     "next": "ask: what if the lines were thicker?"
+    },
+    {
+     "see": "presses harder instead",
+     "means": "a pencil habit; a pen hardly gets darker",
+     "next": "say: same soft hand, only move closer"
+    },
+    {
+     "see": "lines cross or curve by accident",
+     "means": "the wrist swings",
+     "next": "turn the paper, short strokes, pull toward you"
+    },
+    {
+     "see": "gets bored with many lines",
+     "means": "it takes time",
+     "next": "make the drawing as small as a stamp"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "which-way-do-the-lines-run",
+   "can": "form",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a can or a cup",
+      "how": "wind a strip of paper around it: seen from a little above, the strip bends"
+     },
+     {
+      "thing": "an orange or a ball",
+      "how": "lay a soft rubber band or a paper strip around it: seen from a little above, it bends like a smile"
+     },
+     {
+      "thing": "a box",
+      "how": "lay a paper strip along each side: it stays straight and turns at the edge"
+     }
+    ]
+   },
+   "materials": "{thing} | a strip of paper | a pen | two sheets",
+   "setup": "your child draws the same outline of {thing} twice",
+   "ask": "say: hatch the first one with straight lines, all in one direction. for the second one let the lines run along the thing | find out how they run: {how} | show both to somebody: which one looks more solid? | ask: what do the lines tell besides dark and light? | for you: most people choose the second one, not all",
+   "watch": [
+    {
+     "see": "the lines follow the thing",
+     "means": "lets lines show the form",
+     "next": "ask: how would they run on your arm, or on a cone?"
+    },
+    {
+     "see": "the bends go the wrong way",
+     "means": "seen from above and from below they differ",
+     "next": "hold the thing up above the eyes: now which way?"
+    },
+    {
+     "see": "the other person sees no difference",
+     "means": "may happen with few lines",
+     "next": "add more lines on the dark side"
+    }
+   ],
+   "safety": "can: closed, no sharp lid | rubber band: near no face or eye, a grown-up puts it on | scissors blunt, sitting down"
+  },
+  {
+   "id": "hide-the-letter",
+   "can": "layers",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pen": "a pencil"
+     },
+     {
+      "pen": "a ballpoint pen"
+     },
+     {
+      "pen": "a thin felt-tip pen"
+     }
+    ]
+   },
+   "materials": "{pen} for the letter and for the hatching | paper",
+   "setup": "you write one big letter with {pen}, lines not too thick",
+   "ask": "say: hide it under hatching. one layer goes one way, the next one crosses it, the third one slants. how many layers until nobody can read it? | your child bets, then adds layer by layer | after each layer hold it up for somebody across the room | count | ask: what happens to the white with each layer? why is the letter still there at first? | then try the reverse: can you make a letter appear by hatching only around it?",
+   "watch": [
+    {
+     "see": "says that each layer covers some of the white that was left",
+     "means": "sees why crossing makes dark",
+     "next": "ask: will the tenth layer change as much as the second?"
+    },
+    {
+     "see": "scribbles over it",
+     "means": "fast, but not hatching",
+     "next": "say: lines side by side, please; then we can count"
+    },
+    {
+     "see": "the letter still shows after five",
+     "means": "its line is thicker or shinier",
+     "next": "tilt the paper: it is the shine; write the next one thinner"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "lines-in-your-pocket",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "a paper bill, lent by a grown-up"
+     },
+     {
+      "where": "postage stamps, or an old book with engraved pictures that a grown-up has looked through"
+     },
+     {
+      "where": "comics or a newspaper with drawn pictures"
+     }
+    ]
+   },
+   "materials": "{where} | a magnifying glass, or a phone camera held by you | paper and a pen",
+   "setup": "sit indoors at a table with good light, out of the sun",
+   "ask": "say: from far away it is gray. go close: what is it made of? | your child finds one place with lines side by side, one where they cross, and one where they bend with the form | copy one place, as big as a stamp, much enlarged | ask: how did they make the darkest place? is there a gray that is not made of lines? dots perhaps?",
+   "watch": [
+    {
+     "see": "finds all three",
+     "means": "knows hatching when it is tiny",
+     "next": "ask: why might a bill be drawn like that? fine lines are hard to copy"
+    },
+    {
+     "see": "finds only dots",
+     "means": "many prints are made of dots",
+     "next": "say: also a way to make gray; look at another thing"
+    },
+    {
+     "see": "copies the picture, not the lines",
+     "means": "sees the thing first",
+     "next": "cover all but a small window"
+    }
+   ],
+   "safety": "magnifying glass: only indoors, out of the sun, put away after; never look at the sun | stamps are small pieces: choking risk for a child under 3 or one who mouths things | wash hands after"
+  }
+ ],
+ "left_out": {
+  "gray made of dots": "stippling-and-pointillism",
+  "smooth blending": "pencil-shading",
+  "names of famous engravers": "a search for them also shows unclothed figures; a grown-up looks first"
+ },
+ "sources": [
+  "https://www.nga.gov/learn/teachers/lessons-activities/process-and-product/drawing/drawing-basics.html (summary only)",
+  "https://test.mfah.org/downloads/6ad72396-c673-ea11-8102-005056bbc3d7/view (summary only)"
+ ]
+}

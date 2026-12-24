@@ -1,0 +1,320 @@
+{
+ "topic": "musical-moods",
+ "understand": {
+  "what": "people often hear a mood in music: lively, calm, sad, spooky, silly",
+  "how": "speed and loudness do much of it; high or low, and the instruments, help too",
+  "differ": "two people can feel different things from one song, and one person can feel different on another day",
+  "own": "what child feels has no wrong answer; what changed in the music can be checked"
+ },
+ "can": {
+  "feel": {
+   "claim": "produce",
+   "does": "says or shows what music brings to mind, if child wants"
+  },
+  "changed": {
+   "claim": "recognize",
+   "does": "tells or shows what changed when a song is sung another way"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "sings a known song in a new mood"
+  },
+  "differ": {
+   "claim": "explain",
+   "does": "accepts that two listeners feel different things"
+  },
+  "story": {
+   "claim": "transfer",
+   "does": "chooses sounds to go with a moment in a story"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "what-does-it-bring",
+   "can": "feel",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "music": [
+      "a slow tune without words",
+      "a lively tune without words",
+      "a song in a language you do not speak",
+      "a tune with very low sounds"
+     ],
+     "tell": [
+      "you can tell me",
+      "you can show me with your hands",
+      "you can draw it"
+     ]
+    }
+   },
+   "materials": "a phone or radio | {music}",
+   "setup": "lie or sit together | low light is fine | play a minute or so",
+   "ask": "ask: what do you see or think of when you hear this? {tell} | child goes first, adult after, so yours does not lead | say: mine is different, or: mine is like yours",
+   "watch": [
+    {
+     "see": "gives a feeling, a story, a color or a move",
+     "means": "found something in the music",
+     "next": "ask: which bit of the music did that?"
+    },
+    {
+     "see": "says: nothing, or: I do not know",
+     "means": "may need longer, or just listens",
+     "next": "listen again or stop; no asking twice"
+    },
+    {
+     "see": "says the same as you",
+     "means": "shares yours, or has no own word yet",
+     "next": "another day let child tell and keep yours back"
+    },
+    {
+     "see": "says stop, covers ears or gets sad",
+     "means": "music can be too much",
+     "next": "turn it off at once; stay close"
+    }
+   ],
+   "safety": "low volume | no score | stop when child wants"
+  },
+  {
+   "id": "what-did-i-change",
+   "can": "changed",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "way": "much slower, equally loud",
+      "answer": "slower"
+     },
+     {
+      "way": "much faster, equally loud",
+      "answer": "faster"
+     },
+     {
+      "way": "almost in a whisper, at the usual speed",
+      "answer": "quieter"
+     },
+     {
+      "way": "slower and quieter",
+      "answer": "slower and quieter, two changes; naming one of them is right too, then ask what else"
+     },
+     {
+      "way": "with a stop after every word",
+      "answer": "stops in between"
+     }
+    ]
+   },
+   "materials": "your voice",
+   "setup": "choose a song child knows very well | adult practises both ways",
+   "ask": "sing two lines the usual way | then the same two lines {way} | ask: what did I do to the song? show me by singing it | answer: {answer} | then: did it feel different to you? any answer is fine",
+   "watch": [
+    {
+     "see": "tells or sings the change",
+     "means": "hears what was done to the music",
+     "next": "child changes it and adult guesses"
+    },
+    {
+     "see": "says a feeling, such as sleepy or cross",
+     "means": "heard the change as a mood | a good start",
+     "next": "ask: what made it sound that way? was it fast, slow, loud, quiet?"
+    },
+    {
+     "see": "says it is another song",
+     "means": "the change was big",
+     "next": "sing the usual way again, then change it a little"
+    },
+    {
+     "see": "wants the usual song",
+     "means": "the real way matters to child",
+     "next": "sing it properly; try another day with a made-up tune"
+    }
+   ],
+   "safety": "no shouting near ears"
+  },
+  {
+   "id": "sing-it-for-teddy",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "state": "is almost asleep",
+      "next": "wakes up and wants to play"
+     },
+     {
+      "state": "is marching in a parade",
+      "next": "is tired from marching"
+     },
+     {
+      "state": "is creeping up on a friend for fun",
+      "next": "jumps out and says hello"
+     },
+     {
+      "state": "misses someone",
+      "next": "sees that person come in at the door"
+     }
+    ]
+   },
+   "materials": "a soft toy",
+   "setup": "choose a song child knows well",
+   "ask": "say: Teddy {state} | ask: how shall we sing it for Teddy now? | child decides, both sing it so | then ask: and how do we sing it when Teddy {next}?",
+   "watch": [
+    {
+     "see": "changes speed, loudness or voice",
+     "means": "uses the music to make a mood",
+     "next": "say what you heard: you made it slow"
+    },
+    {
+     "see": "sings it the usual way",
+     "means": "that is fine for Teddy too",
+     "next": "adult tries one change and asks Teddy"
+    },
+    {
+     "see": "changes the words",
+     "means": "makes a mood with words",
+     "next": "sing child's words"
+    },
+    {
+     "see": "makes Teddy dance or hug instead",
+     "means": "shows it with the body",
+     "next": "hum along to the move"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-listeners",
+   "can": "differ",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "song": "a slow, quiet song",
+      "one": "cuddles up and closes its eyes",
+      "two": "gets a little sad"
+     },
+     {
+      "song": "a loud, quick song",
+      "one": "jumps up and dances",
+      "two": "covers its ears and moves away"
+     },
+     {
+      "song": "a silly song",
+      "one": "laughs and laughs",
+      "two": "sits still and frowns"
+     },
+     {
+      "song": "a song from long ago",
+      "one": "wants to hear it again",
+      "two": "wants another song"
+     }
+    ],
+    "swap": [
+     "one",
+     "two"
+    ]
+   },
+   "materials": "three toys: Mo, Lulu and one more | a song you sing or play",
+   "setup": "sing or play {song} | Mo {one} | Lulu {two} | the third toy says: one of you is wrong!",
+   "ask": "ask: who is right? | then: what would you tell the one who said that? | answer: both; the same song can feel different to different people",
+   "watch": [
+    {
+     "see": "says both",
+     "means": "accepts that listeners differ",
+     "next": "ask: and what is it like for you today? any answer or none"
+    },
+    {
+     "see": "chooses one",
+     "means": "may hear it that way too, or look for one right answer",
+     "next": "let the other toy say: but that is how it is for me"
+    },
+    {
+     "see": "says neither, and gives an own idea",
+     "means": "a third true answer",
+     "next": "say: so that makes three"
+    },
+    {
+     "see": "plays with the toys",
+     "means": "the talk can wait",
+     "next": "sing the song again and let the toys move"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "sounds-for-the-story",
+   "can": "story",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "moment": [
+      "somebody tiptoes through the dark house to find a snack",
+      "the sun comes up and everyone is still in bed",
+      "the boat rocks on big waves",
+      "everybody runs to the bus"
+     ],
+     "try": [
+      "one slow and one quick",
+      "one quiet and one strong",
+      "one with your voices and one with your hands"
+     ]
+    }
+   },
+   "materials": "your voices, hands, a box to tap, paper to rustle",
+   "setup": "sit on the floor",
+   "ask": "say: in our story, {moment} | ask: what music or sounds could go with that? | try two different ones and listen: {try} | child chooses which to keep | then tell the bit of story with the sounds",
+   "watch": [
+    {
+     "see": "tries and chooses",
+     "means": "listens for what fits own story",
+     "next": "ask: what comes next, and how does it sound?"
+    },
+    {
+     "see": "chooses something you did not expect",
+     "means": "may hear it another way",
+     "next": "ask child to tell the story with it"
+    },
+    {
+     "see": "wants every sound at once",
+     "means": "enjoys making noise",
+     "next": "one big noisy bit, then a quiet one"
+    },
+    {
+     "see": "tells the story and forgets the sounds",
+     "means": "is in the story",
+     "next": "add a soft sound yourself behind the words"
+    }
+   ],
+   "safety": "sounds soft, not near ears"
+  }
+ ],
+ "left_out": {
+  "match music to a happy or sad face": "studies with threes and fours disagree, and one face does not mean one feeling",
+  "major is happy, minor is sad": "mostly learned later, and not true of all music",
+  "music to make child calm or happy": "a feeling is not a result to reach",
+  "screen task": "what a child feels has no key"
+ }
+}

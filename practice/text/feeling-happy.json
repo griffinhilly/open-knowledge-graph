@@ -1,0 +1,173 @@
+{
+ "title": "Feeling happy",
+ "intro": "Happy is a good feeling that can come with something a person likes, big or small. Your child is learning that different things make different people happy. It can be loud or quiet, even with no smile. Nobody is happy all the time or has to be, and asking helps, because a smile alone does not show how someone feels.",
+ "errors": {},
+ "tasks": {
+  "a-treat-for-each": {
+   "title": "Something for each friend",
+   "materials": "Two toys, plus these things: {things}.",
+   "setup": "Tell your child that Mo loves {one} and does not like {two}. Lulu loves {two} and does not like {one}. Say it once and act it out once.",
+   "say": "\"What would make Mo happy? What would make Lulu happy?\" Let your child give each toy a thing. Then ask, \"Which would you choose?\"",
+   "watch": [
+    {
+     "see": "Gives each one what that one likes.",
+     "means": "Your child sees that others can like other things.",
+     "next": "Make up a third friend with a new taste."
+    },
+    {
+     "see": "Gives both the thing your child likes best.",
+     "means": "It is a kind thought, from your child's own side.",
+     "next": "Have Lulu say, \"I like something else. Can you guess?\""
+    },
+    {
+     "see": "Mixes up who likes what.",
+     "means": "It is a lot to remember.",
+     "next": "Say it again while each toy sits by its thing."
+    },
+    {
+     "see": "Starts to play with the things.",
+     "means": "The things are fun.",
+     "next": "Play first and ask later."
+    }
+   ],
+   "values": {
+    "a pan with a wooden spoon | a book": "a pan with a wooden spoon, and a book",
+    "a ball | paper with a crayon": "a ball, and paper with a crayon",
+    "large blocks | a small blanket": "large blocks, and a small blanket"
+   },
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "quiet-happy": {
+   "title": "A quiet kind of happy",
+   "materials": "A toy to be Pip.",
+   "setup": "Act out that Pip {scene}. Pip does not smile or laugh. Someone asks, \"Are you okay, Pip?\" Pip says softly: {says}",
+   "say": "\"How might Pip feel? What tells you?\" Happy, calm and cozy all fit. The clue is what Pip says.",
+   "watch": [
+    {
+     "see": "Says happy, calm or a near word, and uses what Pip said.",
+     "means": "Your child sees that happy can be quiet.",
+     "next": "Ask, \"What might loud happy look like?\""
+    },
+    {
+     "see": "Says sad or tired.",
+     "means": "That is a fair guess from how Pip looks.",
+     "next": "Say again what Pip said, then ask, \"Does that change your idea?\""
+    },
+    {
+     "see": "Says Pip is not happy without a smile.",
+     "means": "Your child may be reading only the face.",
+     "next": "Say, \"Some happy is on the inside. How could we find out?\" Then ask Pip."
+    },
+    {
+     "see": "Wants to cheer Pip up.",
+     "means": "That is kind.",
+     "next": "Have Pip say, \"I like it here. Sit with me.\""
+    }
+   ],
+   "values": {
+    "I love watching the rain": "\"I love watching the rain.\"",
+    "I like it here, please do not call me in yet": "\"I like it here. Please do not call me in yet.\"",
+    "this is just what I wanted": "\"This is just what I wanted.\""
+   }
+  },
+  "no-need-to-smile": {
+   "title": "No need to smile",
+   "materials": "Three or four toys, spoons or blocks to be people.",
+   "setup": "Set the scene: Pip is {place}. Around Pip, {others}. Pip does not feel happy today. Then someone says: {call}",
+   "say": "\"What else could they say or do for Pip? Show me.\"",
+   "watch": [
+    {
+     "see": "Asks Pip what is wrong, or sits with Pip.",
+     "means": "Your child lets Pip feel what Pip feels.",
+     "next": "Let Pip answer. Ask what happens next."
+    },
+    {
+     "see": "Tries to make Pip laugh.",
+     "means": "It is kind, and sometimes it helps.",
+     "next": "Ask Pip first, \"Do you want a joke or some quiet?\""
+    },
+    {
+     "see": "Says Pip must smile.",
+     "means": "Your child may think happy is the only right feeling.",
+     "next": "Say, \"Nobody is happy all the time. Pip can just be here.\""
+    },
+    {
+     "see": "Makes Pip leave.",
+     "means": "A quiet place can be a good idea.",
+     "next": "Ask, \"Does Pip want to be alone or with someone?\""
+    }
+   ],
+   "values": {
+    "come on, Pip, smile!": "\"Come on, Pip, smile!\"",
+    "you should be happy, Pip!": "\"You should be happy, Pip!\"",
+    "do not spoil it, Pip!": "\"Do not spoil it, Pip!\""
+   }
+  },
+  "small-good-things": {
+   "title": "Small good things",
+   "materials": "Nothing to gather.",
+   "setup": "Choose a time with no hurry, {place}.",
+   "say": "Find one first: {sense}. Say why it is nice for you. Then ask, \"Is there one for you?\" Your child does not need to answer.",
+   "watch": [
+    {
+     "see": "Finds one.",
+     "means": "Your child enjoys noticing.",
+     "next": "Enjoy it together for a moment. There is no need to say more."
+    },
+    {
+     "see": "Likes something you do not.",
+     "means": "People like different things.",
+     "next": "Say, \"Tell me what you like about it.\""
+    },
+    {
+     "see": "Says nothing is nice.",
+     "means": "Your child may be having a hard moment, and that is allowed.",
+     "next": "Say, \"Some days are like that,\" and stay close."
+    },
+    {
+     "see": "Seems to enjoy almost nothing for many days.",
+     "means": "It is worth a word with someone who knows children's health.",
+     "next": "Talk to your child's doctor."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Keep this as a relaxed talk with no testing and no score. Stop when your child wants to. Outside, look, and touch only things that are safe. Wash hands after soil, plants or animals.",
+   "values": {
+    "while tidying up": "while cleaning up"
+   }
+  },
+  "make-a-happy-thing": {
+   "title": "Make a happy thing",
+   "materials": "Paper and crayons, or blocks and boxes, or nothing at all.",
+   "setup": "You and your child each think of one thing you like.",
+   "say": "\"Let's {how}.\" Take a turn too, with your own thing. Then say, \"Tell me about yours.\" Do not guess what it is, and do not ask for a happy face.",
+   "watch": [
+    {
+     "see": "Tells about it.",
+     "means": "Your child is sharing what matters to them.",
+     "next": "Ask one question. Then {keep}."
+    },
+    {
+     "see": "Makes something with no link to happy.",
+     "means": "It is your child's own idea, and that is fine.",
+     "next": "Enjoy it as it is."
+    },
+    {
+     "see": "Copies yours.",
+     "means": "Your child likes doing it together.",
+     "next": "That is fine. Another day, let your child choose first."
+    },
+    {
+     "see": "Does not want to tell.",
+     "means": "The making was enough.",
+     "next": "Say, \"Thank you for making it with me.\""
+    }
+   ],
+   "safety": "Small blocks and crayon bits are a choking risk for a child under 3, or one who mouths things."
+  }
+ }
+}

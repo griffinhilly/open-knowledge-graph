@@ -1,0 +1,691 @@
+{
+ "topic": "measuring-with-standard-units-length",
+ "understand": {
+  "same": "an inch is the same length on every correct ruler; so is a centimeter",
+  "share": "that is why a number of inches can be sent to somebody far away; a number of hands cannot",
+  "word": "a number without its unit does not tell a length",
+  "two": "an inch is longer than a centimeter: about 2 and a half centimeters",
+  "edge": "if two rulers disagree, look at the 0: on many rulers it is not the edge"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells which notes give a length that means the same to everybody"
+  },
+  "longer": {
+   "claim": "recognize",
+   "does": "compares two lengths by number and unit"
+  },
+  "send": {
+   "claim": "explain",
+   "does": "finds out why hands do not work for a message and inches do"
+  },
+  "trust": {
+   "claim": "explain",
+   "does": "says why two rulers agree, and what to look at when they do not"
+  },
+  "word": {
+   "claim": "transfer",
+   "does": "notices a missing unit and says what could go wrong"
+  }
+ },
+ "errors": {
+  "trusts-a-thing-as-a-unit": {
+   "looks": "says everyone knows how long that is",
+   "suggests": "may not think of hands, steps or crayons of other sizes",
+   "next": "ask: is my hand as long as yours? would the number come out the same?"
+  },
+  "overlooks-the-missing-unit": {
+   "looks": "takes a bare number for a length",
+   "suggests": "may think that the number says it all",
+   "next": "ask: 6 what? 6 steps, or 6 inches?"
+  },
+  "doubts-a-standard-unit": {
+   "looks": "says it depends on whose inch or centimeter",
+   "suggests": "may take the unit for a thing that comes in many sizes",
+   "next": "lay the inches of two rulers side by side"
+  },
+  "counts-wrong": {
+   "looks": "chooses the shorter one",
+   "suggests": "may have read too fast, or may think a centimeter is longer than an inch",
+   "next": "read both aloud, with the unit | show one inch and one centimeter side by side"
+  },
+  "thinks-they-match": {
+   "looks": "says about the same when one is clearly longer",
+   "suggests": "may be a guess; may not know yet how the units compare",
+   "next": "4 inches are about 10 centimeters: go on from there"
+  },
+  "thinks-rulers-differ": {
+   "looks": "thinks that two rulers give two lengths",
+   "suggests": "may think each ruler has its own inch",
+   "next": "lay two rulers together, 0 on 0"
+  },
+  "goes-by-the-number": {
+   "looks": "takes the larger number for the larger thing",
+   "suggests": "may not look at the unit",
+   "next": "show one of each unit, then look again"
+  },
+  "goes-by-the-unit": {
+   "looks": "chooses the inches, though that one is shorter",
+   "suggests": "may think that inches always win, because an inch is longer",
+   "next": "change the inches to centimeters first, then compare the numbers"
+  }
+ },
+ "lines": {
+  "note": "You read this in a letter. Do you know how long it is?",
+  "note.yes": "inches, centimeters, feet and meters are the same length for everybody",
+  "note.dep": "these come in different sizes, so you would have to ask whose or which",
+  "note.miss": "there is a number, but not what was counted",
+  "two": "Which one is longer?",
+  "two.red": "look at number and unit together: an inch is longer than a centimeter, about two and a half times",
+  "two.blue": "look at number and unit together: an inch is longer than a centimeter, about two and a half times",
+  "two.same": "the same number of the same unit is the same length, whoever measures and with whatever ruler"
+ },
+ "tasks": [
+  {
+   "id": "do-you-know-how-long",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "note",
+    "groups": {
+     "yes": "yes, exactly",
+     "dep": "no, it depends whose or which",
+     "miss": "no, a word is missing"
+    },
+    "items": [
+     {
+      "t": "6 inches",
+      "g": "yes",
+      "e": {
+       "dep": "doubts-a-standard-unit",
+       "miss": "doubts-a-standard-unit"
+      }
+     },
+     {
+      "t": "9 centimeters",
+      "g": "yes",
+      "e": {
+       "dep": "doubts-a-standard-unit",
+       "miss": "doubts-a-standard-unit"
+      }
+     },
+     {
+      "t": "1 inch",
+      "g": "yes",
+      "e": {
+       "dep": "doubts-a-standard-unit",
+       "miss": "doubts-a-standard-unit"
+      }
+     },
+     {
+      "t": "12 centimeters",
+      "g": "yes",
+      "e": {
+       "dep": "doubts-a-standard-unit",
+       "miss": "doubts-a-standard-unit"
+      }
+     },
+     {
+      "t": "3 feet",
+      "g": "yes",
+      "e": {
+       "dep": "doubts-a-standard-unit",
+       "miss": "doubts-a-standard-unit"
+      }
+     },
+     {
+      "t": "2 meters",
+      "g": "yes",
+      "e": {
+       "dep": "doubts-a-standard-unit",
+       "miss": "doubts-a-standard-unit"
+      }
+     },
+     {
+      "t": "half an inch",
+      "g": "yes",
+      "e": {
+       "dep": "doubts-a-standard-unit",
+       "miss": "doubts-a-standard-unit"
+      }
+     },
+     {
+      "t": "20 inches",
+      "g": "yes",
+      "e": {
+       "dep": "doubts-a-standard-unit",
+       "miss": "doubts-a-standard-unit"
+      }
+     },
+     {
+      "t": "6 hands",
+      "g": "dep",
+      "e": {
+       "yes": "trusts-a-thing-as-a-unit",
+       "miss": "trusts-a-thing-as-a-unit"
+      }
+     },
+     {
+      "t": "9 of my feet",
+      "g": "dep",
+      "e": {
+       "yes": "trusts-a-thing-as-a-unit",
+       "miss": "trusts-a-thing-as-a-unit"
+      }
+     },
+     {
+      "t": "4 old crayons",
+      "g": "dep",
+      "e": {
+       "yes": "trusts-a-thing-as-a-unit",
+       "miss": "trusts-a-thing-as-a-unit"
+      }
+     },
+     {
+      "t": "2 big steps",
+      "g": "dep",
+      "e": {
+       "yes": "trusts-a-thing-as-a-unit",
+       "miss": "trusts-a-thing-as-a-unit"
+      }
+     },
+     {
+      "t": "5 spoons",
+      "g": "dep",
+      "e": {
+       "yes": "trusts-a-thing-as-a-unit",
+       "miss": "trusts-a-thing-as-a-unit"
+      }
+     },
+     {
+      "t": "3 thumbs",
+      "g": "dep",
+      "e": {
+       "yes": "trusts-a-thing-as-a-unit",
+       "miss": "trusts-a-thing-as-a-unit"
+      }
+     },
+     {
+      "t": "1 arm",
+      "g": "dep",
+      "e": {
+       "yes": "trusts-a-thing-as-a-unit",
+       "miss": "trusts-a-thing-as-a-unit"
+      }
+     },
+     {
+      "t": "8 shoes",
+      "g": "dep",
+      "e": {
+       "yes": "trusts-a-thing-as-a-unit",
+       "miss": "trusts-a-thing-as-a-unit"
+      }
+     },
+     {
+      "t": "6",
+      "g": "miss",
+      "e": {
+       "yes": "overlooks-the-missing-unit",
+       "dep": "overlooks-the-missing-unit"
+      }
+     },
+     {
+      "t": "about 12",
+      "g": "miss",
+      "e": {
+       "yes": "overlooks-the-missing-unit",
+       "dep": "overlooks-the-missing-unit"
+      }
+     },
+     {
+      "t": "longer than 3",
+      "g": "miss",
+      "e": {
+       "yes": "overlooks-the-missing-unit",
+       "dep": "overlooks-the-missing-unit"
+      }
+     },
+     {
+      "t": "between 4 and 5",
+      "g": "miss",
+      "e": {
+       "yes": "overlooks-the-missing-unit",
+       "dep": "overlooks-the-missing-unit"
+      }
+     },
+     {
+      "t": "20 long",
+      "g": "miss",
+      "e": {
+       "yes": "overlooks-the-missing-unit",
+       "dep": "overlooks-the-missing-unit"
+      }
+     },
+     {
+      "t": "almost 8",
+      "g": "miss",
+      "e": {
+       "yes": "overlooks-the-missing-unit",
+       "dep": "overlooks-the-missing-unit"
+      }
+     },
+     {
+      "t": "5 and a half",
+      "g": "miss",
+      "e": {
+       "yes": "overlooks-the-missing-unit",
+       "dep": "overlooks-the-missing-unit"
+      }
+     },
+     {
+      "t": "more than 10",
+      "g": "miss",
+      "e": {
+       "yes": "overlooks-the-missing-unit",
+       "dep": "overlooks-the-missing-unit"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "red-or-blue",
+   "can": "longer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "two",
+    "groups": {
+     "red": "red",
+     "blue": "blue",
+     "same": "the same length"
+    },
+    "items": [
+     {
+      "t": "Red: 5 inches. Blue: 5 centimeters.",
+      "g": "red",
+      "e": {
+       "blue": "counts-wrong",
+       "same": "goes-by-the-number"
+      }
+     },
+     {
+      "t": "Red: 15 centimeters. Blue: 4 inches.",
+      "g": "red",
+      "e": {
+       "blue": "goes-by-the-unit",
+       "same": "thinks-they-match"
+      }
+     },
+     {
+      "t": "Red: 3 inches. Blue: 3 centimeters.",
+      "g": "red",
+      "e": {
+       "blue": "counts-wrong",
+       "same": "goes-by-the-number"
+      }
+     },
+     {
+      "t": "Red: 9 centimeters. Blue: 6 centimeters.",
+      "g": "red",
+      "e": {
+       "blue": "counts-wrong",
+       "same": "thinks-they-match"
+      }
+     },
+     {
+      "t": "Red: 7 inches. Blue: 4 inches.",
+      "g": "red",
+      "e": {
+       "blue": "counts-wrong",
+       "same": "thinks-they-match"
+      }
+     },
+     {
+      "t": "Red: 6 inches. Blue: 7 centimeters.",
+      "g": "red",
+      "e": {
+       "blue": "goes-by-the-number",
+       "same": "thinks-they-match"
+      }
+     },
+     {
+      "t": "Red: 9 inches. Blue: 10 centimeters.",
+      "g": "red",
+      "e": {
+       "blue": "goes-by-the-number",
+       "same": "thinks-they-match"
+      }
+     },
+     {
+      "t": "Red: 4 centimeters. Blue: 4 inches.",
+      "g": "blue",
+      "e": {
+       "red": "counts-wrong",
+       "same": "goes-by-the-number"
+      }
+     },
+     {
+      "t": "Red: 3 inches. Blue: 18 centimeters.",
+      "g": "blue",
+      "e": {
+       "red": "goes-by-the-unit",
+       "same": "thinks-they-match"
+      }
+     },
+     {
+      "t": "Red: 2 centimeters. Blue: 2 inches.",
+      "g": "blue",
+      "e": {
+       "red": "counts-wrong",
+       "same": "goes-by-the-number"
+      }
+     },
+     {
+      "t": "Red: 5 inches. Blue: 8 inches.",
+      "g": "blue",
+      "e": {
+       "red": "counts-wrong",
+       "same": "thinks-they-match"
+      }
+     },
+     {
+      "t": "Red: 3 centimeters. Blue: 7 centimeters.",
+      "g": "blue",
+      "e": {
+       "red": "counts-wrong",
+       "same": "thinks-they-match"
+      }
+     },
+     {
+      "t": "Red: 8 centimeters. Blue: 7 inches.",
+      "g": "blue",
+      "e": {
+       "red": "goes-by-the-number",
+       "same": "thinks-they-match"
+      }
+     },
+     {
+      "t": "Red: 6 centimeters. Blue: 5 inches.",
+      "g": "blue",
+      "e": {
+       "red": "goes-by-the-number",
+       "same": "thinks-they-match"
+      }
+     },
+     {
+      "t": "Red: 4 inches on my ruler. Blue: 4 inches on yours.",
+      "g": "same",
+      "e": {
+       "red": "thinks-rulers-differ",
+       "blue": "thinks-rulers-differ"
+      }
+     },
+     {
+      "t": "Red: 6 inches on a wooden ruler. Blue: 6 inches on a tape measure.",
+      "g": "same",
+      "e": {
+       "red": "thinks-rulers-differ",
+       "blue": "thinks-rulers-differ"
+      }
+     },
+     {
+      "t": "Red: 9 centimeters, measured by you. Blue: 9 centimeters, measured by me.",
+      "g": "same",
+      "e": {
+       "red": "thinks-rulers-differ",
+       "blue": "thinks-rulers-differ"
+      }
+     },
+     {
+      "t": "Red: 3 inches, measured at home. Blue: 3 inches, measured at school.",
+      "g": "same",
+      "e": {
+       "red": "thinks-rulers-differ",
+       "blue": "thinks-rulers-differ"
+      }
+     },
+     {
+      "t": "Red: 7 centimeters on a long ruler. Blue: 7 centimeters on a short one.",
+      "g": "same",
+      "e": {
+       "red": "thinks-rulers-differ",
+       "blue": "thinks-rulers-differ"
+      }
+     },
+     {
+      "t": "Red: 10 inches, measured by a carpenter. Blue: 10 inches, measured by you.",
+      "g": "same",
+      "e": {
+       "red": "thinks-rulers-differ",
+       "blue": "thinks-rulers-differ"
+      }
+     },
+     {
+      "t": "Red: 5 centimeters today. Blue: 5 centimeters last year.",
+      "g": "same",
+      "e": {
+       "red": "thinks-rulers-differ",
+       "blue": "thinks-rulers-differ"
+      }
+     },
+     {
+      "t": "Red: 20 centimeters. Blue: 3 inches.",
+      "g": "red",
+      "e": {
+       "blue": "goes-by-the-unit",
+       "same": "thinks-they-match"
+      }
+     },
+     {
+      "t": "Red: 9 centimeters. Blue: 1 inch.",
+      "g": "red",
+      "e": {
+       "blue": "goes-by-the-unit",
+       "same": "thinks-they-match"
+      }
+     },
+     {
+      "t": "Red: 1 inch. Blue: 8 centimeters.",
+      "g": "blue",
+      "e": {
+       "red": "goes-by-the-unit",
+       "same": "thinks-they-match"
+      }
+     },
+     {
+      "t": "Red: 2 inches. Blue: 12 centimeters.",
+      "g": "blue",
+      "e": {
+       "red": "goes-by-the-unit",
+       "same": "thinks-they-match"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-strip-by-telephone",
+   "can": "send",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "2 of your own hands, from the wrist to the fingertips",
+      "two": "8 inches",
+      "o": "hands"
+     },
+     {
+      "one": "5 of your own thumbs, side by side",
+      "two": "4 inches",
+      "o": "thumbs"
+     },
+     {
+      "one": "1 of your own feet, from heel to toe",
+      "two": "20 centimeters",
+      "o": "feet"
+     }
+    ]
+   },
+   "materials": "long strips of paper | two pencils | blunt scissors | a ruler with inches and centimeters; two are better",
+   "setup": "sit back to back, each with paper and pencil; play that you talk on the telephone | rulers stay hidden at first",
+   "ask": "say: cut a strip as long as {one}; I do the same with mine | lay the two strips together: are they alike? | then take a ruler, one after the other if you have only one: cut a strip {two} long | compare again | ask: why did the second message work better? | answer: {o} differ from person to person, the ruler’s units do not",
+   "watch": [
+    {
+     "see": "says that {o} are not all the same, but the ruler’s units are",
+     "means": "may see what a standard unit is for",
+     "next": "ask: what could you tell a shop, so that they cut it right?"
+    },
+    {
+     "see": "says one of you cut badly the first time",
+     "means": "may not think of the size of the unit",
+     "next": "lay the two {o} side by side"
+    },
+    {
+     "see": "the first two strips come out nearly alike",
+     "means": "can happen when the sizes are close",
+     "next": "ask: would it work with a baby, or with a giant?"
+    },
+    {
+     "see": "the ruler strips differ a little",
+     "means": "cutting is never exact; the start may not have been at 0",
+     "next": "look together where the 0 is on the ruler"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down | paper strips never around a neck; put them away after"
+  },
+  {
+   "id": "do-two-rulers-agree",
+   "can": "trust",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a spoon"
+     },
+     {
+      "x": "an envelope"
+     },
+     {
+      "x": "a clean toothbrush"
+     }
+    ]
+   },
+   "materials": "{x} | two different rulers, or a ruler and a tape measure, both with inches | paper and pencil",
+   "setup": "{x} lies on the table | the rulers look as different as possible",
+   "ask": "ask first: if I measure with this one and you with that one, will we get the same number? why? | each measures in inches and writes the number down before looking at the other | then do it again with the edge of one ruler, not its 0, at the end | ask: what happens to the number now? | answer: the same number, or very nearly; if there is a gap before the 0, the edge makes the number a little too small, because the bit in the gap is not counted",
+   "watch": [
+    {
+     "see": "says the number will be the same, since an inch is an inch",
+     "means": "may know what makes a unit a standard",
+     "next": "ask: and with your thumb and my thumb?"
+    },
+    {
+     "see": "thinks the longer ruler gives a larger number",
+     "means": "may mix up the ruler with the inches on it",
+     "next": "lay both rulers together, 0 on 0: do the inches match?"
+    },
+    {
+     "see": "the numbers differ by an inch or more",
+     "means": "one may have started at the 1, or read the other side",
+     "next": "look together: where is the 0? which side has inches?"
+    },
+    {
+     "see": "sees no change with the edge at the end",
+     "means": "on some rulers the 0 is right at the edge",
+     "next": "find a ruler with a gap, or draw one on paper"
+    }
+   ],
+   "safety": "no ruler with sharp or broken edges | pencil points away from faces | ruler and tape put away after"
+  },
+  {
+   "id": "a-word-is-missing",
+   "can": "word",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Please buy me a ribbon. It must be 30 long.",
+      "a": "30 centimeters",
+      "b": "30 inches",
+      "w": "30 centimeters is about as long as a school ruler; 30 inches is as high as many tables"
+     },
+     {
+      "s": "I saw a worm in the garden. It was 6 long.",
+      "a": "6 centimeters",
+      "b": "6 inches",
+      "w": "6 centimeters is about as long as a finger; 6 inches is about as long as a dollar bill"
+     },
+     {
+      "s": "The gap beside the shelf is 10 wide.",
+      "a": "10 centimeters",
+      "b": "10 inches",
+      "w": "10 centimeters is about as wide as a hand; 10 inches is nearly as long as a sheet of letter paper"
+     }
+    ]
+   },
+   "materials": "a ruler or tape measure with inches and centimeters | a strip of paper, a yard long, or some sheets taped end to end",
+   "setup": "you read a message aloud, just as it stands: {s}",
+   "ask": "ask: can we use this message? what would you ask back? | then draw {a} and {b} on the strip | ask: what could go wrong if we guess? | answer: the unit is missing; {w}",
+   "watch": [
+    {
+     "see": "asks: which unit?",
+     "means": "may see that a number alone is not a length",
+     "next": "let your child write a message with a number and a unit for you"
+    },
+    {
+     "see": "picks one unit because it makes sense here",
+     "means": "good thinking; the sender may still have meant the other",
+     "next": "ask: how sure are you? what would you do before cutting or buying?"
+    },
+    {
+     "see": "says the message is fine",
+     "means": "may hear the number as the whole answer",
+     "next": "show both lengths on the strip: which one is it?"
+    },
+    {
+     "see": "mixes up which length is longer",
+     "means": "the two units are still new",
+     "next": "lay one inch and one centimeter side by side"
+    }
+   ],
+   "safety": "paper strips never around a neck; put them away after"
+  }
+ ],
+ "left_out": {
+  "reading a ruler, starting at another mark": "measuring-length-with-ruler",
+  "one thing in both units": "measuring-length-with-ruler-2nd-grade",
+  "units of different size, larger number for a shorter thing": "measuring-length-standard-units-2nd"
+ },
+ "sources": [
+  "https://files.eric.ed.gov/fulltext/EJ1093323.pdf",
+  "https://www.nist.gov/pml/owm/si-units-length",
+  "https://files.eric.ed.gov/fulltext/EJ885813.pdf",
+  "https://archive.org/download/ERIC_EJ747865/ERIC_EJ747865.pdf"
+ ]
+}

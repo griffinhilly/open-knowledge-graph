@@ -1,0 +1,11 @@
+{
+ "id": "lawn-care-basics",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Short grass needs more fuel to mow\"",
+   "new": "    - \"Short grass needs much more fuel to mow\"",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

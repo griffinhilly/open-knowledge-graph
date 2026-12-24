@@ -1,0 +1,184 @@
+{
+ "title": "Sides and corners of flat shapes",
+ "intro": "Your child is learning that sides and corners tell what a shape can be and what it cannot be, even before all of it is seen. Some things must be so for a shape to have its name, while size, color and turn may change.",
+ "errors": {},
+ "tasks": {
+  "yarn-in-our-hands": {
+   "title": "Shapes made of yarn",
+   "materials": "A loop of yarn about 6 feet around, with the ends knotted.",
+   "setup": "Sit on the floor facing your child. Each finger that holds the loop goes inside it, one finger from each of {n} hands. Use {who}. All pull gently outward so the yarn is straight between the fingers.",
+   "say": "\"How many corners has our shape? How many sides?\" The answer: {n} corners and {n} sides, because each finger is a corner. The change to make next: {change}. Before it happens, ask, \"Guess first. What will we have?\" Then do it, pull snug and count. The answer: {after}.",
+   "watch": [
+    {
+     "see": "Guesses right and says why.",
+     "means": "Your child may see that corners and sides come and go together.",
+     "next": "Ask, \"What could we do to get the first shape back?\""
+    },
+    {
+     "see": "Guesses one number right and not the other.",
+     "means": "Your child may be thinking of corners only, or sides only.",
+     "next": "Slide a free finger along each side while counting."
+    },
+    {
+     "see": "Guesses that the count stays the same.",
+     "means": "Your child may be thinking of the yarn, which is the same yarn.",
+     "next": "Touch each finger that holds the yarn and count again."
+    },
+    {
+     "see": "{also}.",
+     "means": "{alsom}.",
+     "next": "{alson}"
+    },
+    {
+     "see": "Pulls hard, or plays with the loop.",
+     "means": "The yarn is the fun part.",
+     "next": "Play a minute, then make one shape together and count it."
+    }
+   ],
+   "safety": "Never put the yarn around a neck, and put it away after. The knot must hold, and there should be no hard pulling. Keep fingers from being wound in the yarn.",
+   "values": {
+    "both of your hands and both of child's": "both of your hands and both of your child's",
+    "both of your hands and one of child's": "both of your hands and one of your child's",
+    "one of your hands and both of child's": "one of your hands and both of your child's",
+    "child's other hand joins, from inside the loop, and pulls one side outward": "your child's other hand joins from inside the loop and pulls one side outward",
+    "3 corners, 3 sides: a triangle": "3 corners and 3 sides, a triangle",
+    "4 corners, 4 sides": "4 corners and 4 sides",
+    "no shape any more: the yarn lies double, in one line, with no space inside": "no shape anymore. The yarn lies double, in one line, with no space inside",
+    "says triangle, without counting": "Says triangle without counting",
+    "says square": "Says square",
+    "says two corners, or two sides": "Says two corners, or two sides",
+    "right: may know it by name": "That is right. Your child may know it by name",
+    "sensible: the yarn does turn at two fingers": "A sensible answer, since the yarn does turn at two fingers",
+    "ask: how do you know? count to show me": "Ask, \"How do you know? Count to show me.\"",
+    "ask: is there any space inside for a toy to sit?": "Ask, \"Is there any space inside for a toy to sit?\"",
+    "may be right: it is a square if all four sides are the same length and all corners are square; if not, four corners and four sides is right": "That may be right. It is a square if all four sides are the same length and all corners are square. If not, four corners and four sides is right",
+    "ask: are all the sides the same? are the corners square? if not: how could we pull it into a square?": "Ask, \"Are all the sides the same? Are the corners square?\" If not, ask, \"How could we pull it into a square?\""
+   }
+  },
+  "a-little-bit-shows": {
+   "title": "A little bit shows",
+   "materials": "Five paper shapes in one color: a circle, a square and a triangle with equal sides, each 4 inches across, plus an oval and a long rectangle, each 5 inches long. The same five drawn on another sheet, smaller if need be. 5 scraps of paper. A sheet of dark paper with a round hole 2 inches across in the middle.",
+   "setup": "While your child looks away, lay the {shape} on the table and put the dark sheet over it so that only {bit} shows in the hole. Keep the other four paper shapes out of sight. Put the sheet with the five drawings in front of your child.",
+   "say": "\"Which ones can it not be? Cover those with a scrap.\" Then ask, \"How do you know?\" The answer for now: it cannot be {out}, and it can still be {still}. Slide the hole along the edge a little at a time and ask again at each stop. Last, lift the sheet and see.",
+   "watch": [
+    {
+     "see": "Covers the ones that do not fit and leaves all that do.",
+     "means": "Your child may be using the parts to rule shapes out.",
+     "next": "{sure}"
+    },
+    {
+     "see": "Names one shape at once.",
+     "means": "{oncem}.",
+     "next": "{oncen}"
+    },
+    {
+     "see": "Covers one that could still be right.",
+     "means": "Your child may have settled on a favorite.",
+     "next": "Trace the part that shows with a finger, then the same part of that drawing."
+    },
+    {
+     "see": "Covers nothing, or waits.",
+     "means": "Ruling out may be new.",
+     "next": "Do one together. Say, \"This bit is {like}. Does the {clear} have a part like that?\""
+    }
+   ],
+   "safety": "You do the cutting and put the scissors out of reach after. Small paper pieces are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "the middle of one long side, no corner,": "the middle of one long side, with no corner,",
+    "ask: what would you need to see next to be sure?": "Ask, \"What would you need to see next to be sure?\"",
+    "ask: how can you be sure already?": "Ask, \"How can you be sure already?\"",
+    "a guess from the look; it may even be right": "This is a guess from the look, and it may even be right",
+    "if it is the triangle: right, only that one is left; may have used the sharp corner": "If it is the triangle, that is right, since only that one is left. Your child may have used the sharp corner",
+    "ask: could it be any other one too? hold the sheet of drawings beside the hole": "Ask, \"Could it be any other one too?\" Hold the sheet of drawings beside the hole.",
+    "ask: how do you know? hold the sheet of drawings beside the hole": "Ask, \"How do you know?\" Hold the sheet of drawings beside the hole."
+   }
+  },
+  "will-it-close": {
+   "title": "Will it close",
+   "materials": "Straw pieces: {set}. Spare piece: {spare}.",
+   "setup": "Lay the pieces side by side on the table so your child can see how long each one is.",
+   "say": "\"Every piece is one side. Tip to tip. No gap, no crossing. Use them all.\" Ask, \"Can these close into a shape with space inside?\" Your child bets first, thumb up or down, then tries. Ask, \"What did you find out?\" The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Bets, tries and tells what happened.",
+     "means": "Your child may link the sides to the shape they make.",
+     "next": "Ask, \"What would you add, take away or swap to make it come out the other way?\""
+    },
+    {
+     "see": "{tricky}.",
+     "means": "{why}.",
+     "next": "{then}"
+    },
+    {
+     "see": "Overlaps tips or leaves a gap to make it work.",
+     "means": "Your child wants it to close.",
+     "next": "Run a finger around the edge and ask, \"Does the line go on all the way?\""
+    },
+    {
+     "see": "Bets the wrong way and changes their mind after trying.",
+     "means": "Your child is learning from the test.",
+     "next": "Try another set and bet again."
+    }
+   ],
+   "safety": "Straw pieces are a choking risk for a child under 3 or one who mouths things. You do the cutting and put the scissors out of reach after.",
+   "values": {
+    "nothing else": "none",
+    "a third the same length, out of sight": "a third the same length, kept out of sight",
+    "one more 6 inches long, out of sight": "one more 6 inches long, kept out of sight",
+    "no; two straight sides only make one corner, or lie on top of each other": "no, because two straight sides only make one corner, or lie on top of each other",
+    "no; the two short ones together are shorter than the long one, so they cannot reach": "no, because the two short ones together are shorter than the long one, so they cannot reach",
+    "yes; a long rectangle, one that leans over, or a kite, all with four sides": "yes: a long rectangle, one that leans over, or a kite, all with four sides",
+    "closes it and stops": "Closes it and stops",
+    "wants another piece": "Wants another piece",
+    "says three sides must make a triangle": "Says three sides must make a triangle",
+    "says it is too thin to be a triangle": "Says it is too thin to be a triangle",
+    "makes a leaning shape or a kite": "Makes a leaning shape or a kite",
+    "may think there is no more to find": "Your child may think there is no more to find",
+    "a good answer: may see that two are too few": "A good answer. Your child may see that two are too few",
+    "sensible: three is the right number, but the lengths matter too": "A sensible idea. Three is the right number, but the lengths matter too",
+    "may expect all sides the same length": "Your child may expect all sides to be the same length",
+    "right: it closes, with four sides": "That is right. It closes, with four sides",
+    "ask: can these same three make a triangle that looks different? no: only turned": "Ask, \"Can these same three make a triangle that looks different?\" They cannot. The triangle can only be turned.",
+    "bring out the third and let child close it": "Bring out the third and let your child close it.",
+    "lay the two short ones end to end beside the long one, then swap one short for the long spare": "Lay the two short ones end to end beside the long one, then swap one short one for the long spare.",
+    "count sides and corners together: three and three": "Count sides and corners together: three and three.",
+    "ask: can you make the corners square with the same four?": "Ask, \"Can you make the corners square with the same four?\""
+   }
+  },
+  "keep-it-then-break-it": {
+   "title": "Keep it, then break it",
+   "materials": "Paper and a crayon.",
+   "setup": "Draw a {name} as big as a hand.",
+   "say": "\"Draw one that looks very different from mine but is still a {name}.\" Ask, \"How do you know that it still is?\" Then say, \"Now draw it with one thing changed so that it is not a {name} anymore.\" Ask, \"What did you change?\" Still a {name}: {keep}. Not anymore: {brk}.",
+   "watch": [
+    {
+     "see": "Does both and names what must be so.",
+     "means": "Your child may know which parts carry the name.",
+     "next": "Ask your child to set the same puzzle for you."
+    },
+    {
+     "see": "Changes only color or size and says it is different.",
+     "means": "It does look different, and it is still a {name}.",
+     "next": "Ask, \"What else can change?\" For a {name}: {more}."
+    },
+    {
+     "see": "Breaks it when asked to keep it.",
+     "means": "Your child may not have the rule yet, or the drawing slipped.",
+     "next": "Ask, \"Is it meant to be so?\" Check the rule together: {rule}."
+    },
+    {
+     "see": "Lines wobble or do not quite meet.",
+     "means": "Drawing is hard.",
+     "next": "Ask what your child meant and count that."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "only what is drawn inside it: the circle itself must be the same all round": "only what is drawn inside it, because the circle itself must be the same all around",
+    "one curved line, the same all round, no gap": "one curved line, the same all around, no gap",
+    "pushed over so that the corners are not square any more, a gap, a round corner": "pushed over so that the corners are not square anymore, a gap, a round corner",
+    "two sides longer than the other two, pushed over so that the corners are not square any more, a round corner, a gap": "two sides longer than the other two, pushed over so that the corners are not square anymore, a round corner, a gap"
+   }
+  }
+ }
+}

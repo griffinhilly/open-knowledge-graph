@@ -27,10 +27,24 @@ status: validated
 Once children recognize patterns, they can continue them and even create their own. This builds predictive reasoning and shows that patterns have rules that can be followed or created.
 
 ## How It's Best Learned
-Start a pattern and have children complete it. Use incomplete patterns (A-B-A-B-?). Have children create their own patterns and show them to friends. Use manipulatives and physical demonstrations.
+1. Start with a row that takes turns: spoon, sock, spoon, sock. Show at least three rounds and say it aloud as your child goes on with it.
+2. Try rows with a double (spoon, spoon, sock), then three kinds (spoon, sock, block). Sometimes stop partway through a round, so your child cannot just start from the beginning.
+3. Let your child make one. Ask which part comes again, go on with it and make one mistake for them to catch.
+4. Use the same rule in another form. The round is clap, stamp, stamp. Do the whole round three times, and your child builds it with things.
+5. Mend a row where one thing is missing or two have changed places.
+6. Last, use a pattern in a dance, a border or a song. There is nothing to mark. Clear the floor for a dance and stamp softly. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.
+
+Use things that differ in shape or kind, because some children see colors differently. Small objects are a choking risk for a child under 3 or one who mouths things, so use large ones.
+
+If your child is stuck or lines up all of one kind, say one round aloud with a pause after it, and build one round at a time.
 
 ## Common Misconceptions
-Children may not recognize the rule and add random items. They may confuse pattern extension with pattern copying. They may only think of patterns in one medium (like only with blocks).
+- Makes every pattern take turns and loses the double: spoon, sock, spoon, sock for spoon, spoon, sock. Say it with a beat, spoon-spoon-sock, and clap it.
+- Puts all of one kind together. That is sorting. Build one round, then the same round again.
+- Copies the row when asked to go on with it. Point to the empty place after the last thing and ask what goes here.
+- Starts a new round though the last one is not finished. Read the row from the start up to the gap.
+- Makes a pretty row with no part that comes again. There is nothing wrong with it. Ask if there is a part that comes again.
+- Thinks patterns live only in blocks or beads. Do the same rule in claps or steps.
 
 ## Questions
 
@@ -39,7 +53,7 @@ Children may not recognize the rule and add random items. They may confuse patte
   type: multiple-choice
   options:
     - "Blue — because there are more blues than reds"
-    - "Red — because the pattern restarts with red after every two blues"
+    - "Red — because the pattern starts over"
     - "Blue — to continue randomly"
     - "Red — because red always goes first"
   answer: 1
@@ -55,10 +69,10 @@ Children may not recognize the rule and add random items. They may confuse patte
   answer: 1
   explanation: "The ABB rule exists independently of the specific things following it — this is abstraction. Clap-stomp-stomp and red-blue-blue are the same pattern at the structural level; only the medium differs. Recognizing that patterns have rules that transcend their materials is one of the earliest and most important forms of mathematical thinking."
 
-- question: "Extending a pattern means copying the same group of items over and over from the beginning."
+- question: "To go on with a pattern, you always start again with the first thing in the row."
   type: true-false
   answer: false
-  explanation: "Extending a pattern means identifying the rule and applying it forward from where the pattern currently ends — not restarting from the beginning. Copying from the beginning would always produce the same sequence; extending adds new items that follow the same rule. The difference matters: extension shows you've understood the rule, while copying only shows you can reproduce what you've seen."
+  explanation: "It depends on where the row stopped. After red, blue, blue, red the round is not finished, so blue comes next. Only when a round is finished does the first thing come again."
 
 - question: "The same repeating rule — for example, ABB — can appear in colors, shapes, sounds, or movements."
   type: true-false
@@ -77,6 +91,6 @@ You have already learned to recognize AB repeating patterns — sequences that g
 
 Think of a pattern like a recipe for a machine. The machine takes one thing and follows a rule to produce what comes next. When you extend a pattern, you are running the machine forward. The rule might be "alternate between two things" (AB pattern), or "repeat in groups of three" (AAB or ABC pattern). Each pattern has its own rule, and part of the learning is figuring out the rule before you extend — which means you have to notice what is the same about each cycle.
 
-Creating your own pattern is even more powerful. You get to invent the rule. Maybe you decide: triangle-circle-circle-triangle-circle-circle. You made an ABB pattern. Maybe you clap twice and stomp once and repeat: that's another ABB pattern in a different medium. The exciting discovery is that the *same rule* can appear in colors, shapes, sounds, movements, or anything else. This is what mathematicians call **abstraction**: the rule exists separately from the specific things following it.
+Creating your own pattern is even more powerful. You get to invent the rule. Maybe you decide: triangle-circle-circle-triangle-circle-circle. You made an ABB pattern. Maybe you clap once and stomp twice, and repeat: that is ABB too, made with sounds. Clapping twice and stomping once would be another rule, AAB. The exciting discovery is that the *same rule* can appear in colors, shapes, sounds, movements, or anything else. This is what mathematicians call **abstraction**: the rule exists separately from the specific things following it.
 
 Patterns appear everywhere in daily life — the stripes on a shirt, the days of the week, the way traffic lights cycle. Recognizing and extending patterns is one of the earliest and most important forms of mathematical thinking: the idea that the world follows rules, and that if you can discover a rule, you can predict what will happen next. This is the seed of algebra, science, and every field that depends on finding structure in the world.

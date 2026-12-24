@@ -1,0 +1,422 @@
+{
+ "topic": "personal-boundaries",
+ "understand": {
+  "what": "a boundary is a limit: what is all right for you and what is not, about your body, things, space, time and name",
+  "say": "you may say it kindly, firmly or loudly; you need not give a reason or say sorry",
+  "fault": "if somebody crosses a limit, that is never the fault of the one who did not say it, said it late or could not say it",
+  "grown": "it is not a child's job to make people respect it; if a no is not heard, go and tell a grown-up, and tell until someone helps",
+  "family": "it holds for family and friends too, also people you like",
+  "others": "other people's no counts just as much",
+  "must": "some things a grown-up has to do to keep you safe or healthy, such as a seat belt or a wound; you can still say how it feels and choose how it is done",
+  "body": "you may say no to touch from anyone; the parts under underwear are private; a surprise ends and makes people glad, a don't-tell secret gets told"
+ },
+ "can": {
+  "words": {
+   "claim": "recognize",
+   "does": "finds the words that tell a limit; things, names, space and time only"
+  },
+  "keep": {
+   "claim": "transfer",
+   "does": "goes on after a no that was not heard: again, go, tell"
+  },
+  "hear": {
+   "claim": "produce",
+   "does": "takes a no from somebody else"
+  },
+  "mine": {
+   "claim": "produce",
+   "does": "says what is fine, sometimes fine and not fine, and is listened to"
+  },
+  "body": {
+   "claim": "produce",
+   "does": "hears the body rules and the rule on secrets from a grown-up"
+  }
+ },
+ "errors": {
+  "attacks-the-person": {
+   "looks": "picks words that hit back",
+   "suggests": "may feel strong; the limit is not in them",
+   "next": "ask: what should the other one do from now on?"
+  },
+  "hides-the-wish": {
+   "looks": "picks words that give in",
+   "suggests": "may be used to being nice first",
+   "next": "ask: is that what this person wants? how could it be said?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "say-the-limit",
+   "can": "words",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "about": "story",
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "limit",
+    "items": [
+     {
+      "id": "pencils",
+      "show": "Nia does not want her pencils taken without asking.",
+      "a": "Please ask me before you take a pencil.",
+      "no": {
+       "You are a thief, and everybody knows it.": "attacks-the-person",
+       "Oh well, take whatever you like, I suppose.": "hides-the-wish"
+      }
+     },
+     {
+      "id": "nick",
+      "show": "Tom does not like being called Shorty.",
+      "a": "Do not call me Shorty. My name is Tom.",
+      "no": {
+       "You have a stupid name yourself, you know.": "attacks-the-person",
+       "Ha ha, good one, call me what you like.": "hides-the-wish"
+      }
+     },
+     {
+      "id": "door",
+      "show": "Ana wants people to knock before they come in.",
+      "a": "Knock first, and wait until I say yes.",
+      "no": {
+       "Nobody in this family has any manners.": "attacks-the-person",
+       "It is fine, my door is always open to all.": "hides-the-wish"
+      }
+     },
+     {
+      "id": "diary",
+      "show": "Leo does not want his notebook read.",
+      "a": "That is private. Do not read it.",
+      "no": {
+       "You are the nosiest person in the world.": "attacks-the-person",
+       "There is something interesting on page four.": "hides-the-wish"
+      }
+     },
+     {
+      "id": "space",
+      "show": "Kim needs more room at the table.",
+      "a": "Move over a bit, I need room to write.",
+      "no": {
+       "You are as big as an elephant today.": "attacks-the-person",
+       "I can write on my knees, it is quite fine.": "hides-the-wish"
+      }
+     },
+     {
+      "id": "photo",
+      "show": "Omar does not want his photo sent around.",
+      "a": "Do not send that photo to anyone.",
+      "no": {
+       "You take the worst photos of all of us.": "attacks-the-person",
+       "Send it if you like, I do not mind.": "hides-the-wish"
+      }
+     },
+     {
+      "id": "quiet",
+      "show": "Eva wants to be left in peace after school.",
+      "a": "I want half an hour alone, then I will come.",
+      "no": {
+       "You talk and talk and talk, it is simply terrible.": "attacks-the-person",
+       "Yes, yes, tell me everything right now.": "hides-the-wish"
+      }
+     },
+     {
+      "id": "bike",
+      "show": "Raj does not lend his bike.",
+      "a": "No, I do not lend my bike.",
+      "no": {
+       "You would only break it, like everything.": "attacks-the-person",
+       "Maybe, if you really want it that much.": "hides-the-wish"
+      }
+     },
+     {
+      "id": "joke",
+      "show": "Mia wants the jokes about her brother to stop.",
+      "a": "Stop the jokes about my brother.",
+      "no": {
+       "You are the last one who should joke.": "attacks-the-person",
+       "They are quite funny, tell me another one.": "hides-the-wish"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "again-go-tell",
+   "can": "keep",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Ben",
+      "story": "a cousin takes things from Ben's shelf",
+      "no": "Ask me first.",
+      "goes": "takes the next thing"
+     },
+     {
+      "who": "Mia",
+      "story": "a girl keeps calling Mia by a name she hates",
+      "no": "Stop calling me that.",
+      "goes": "says it was only a joke, and does it again"
+     },
+     {
+      "who": "Sam",
+      "story": "a friend reads over Sam's shoulder",
+      "no": "That is private.",
+      "goes": "goes on reading"
+     },
+     {
+      "who": "Zoe",
+      "story": "a big boy wants Zoe's place on the bench every day",
+      "no": "I am sitting here.",
+      "goes": "does not move away"
+     }
+    ]
+   },
+   "materials": "two toys or drawn figures, and a third as the grown-up",
+   "setup": "act out: {story} | {who} says: {no} | the other one {goes}",
+   "ask": "ask: what can {who} do now? | let child act it | ways: say it again, louder; go away; tell a grown-up | the grown-up in the story always listens and stops it | say: {who} did nothing wrong; when a no is not heard, grown-ups have to help",
+   "watch": [
+    {
+     "see": "says it again or goes to the grown-up",
+     "means": "has a way to go on",
+     "next": "ask: and if that grown-up is busy? whom next?"
+    },
+    {
+     "see": "makes {who} give in",
+     "means": "it can seem easier",
+     "next": "say: that can happen, and it is not the fault of {who}; {who} can still tell a grown-up; what else is there?"
+    },
+    {
+     "see": "makes {who} hit",
+     "means": "is angry with reason",
+     "next": "ask: what works and hurts nobody?"
+    },
+    {
+     "see": "says it is telling tales",
+     "means": "may have been told so",
+     "next": "say: telling to get help is never telling tales"
+    },
+    {
+     "see": "tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that",
+     "means": "needs you to stay calm, believe and act",
+     "next": "in this order: 1 stay calm, keep your voice low | 2 listen, let child use own words, do not press for details or fill in | 3 say: I believe you; it is not your fault; thank you for telling me | 4 do not promise to keep it secret; say: I will do all I can to keep you safe | 5 keep child away from the person who may have done it | 6 report it at once: 911 if there is danger now; if not, report it to local or state child-protection services or the police; to find the number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof | 7 write down child's own words as soon as you can, away from child | 8 ask child's doctor or a children's advocacy center for care, and get support for yourself"
+    }
+   ],
+   "safety": "small troubles about things, names and space; no story about touch | always end with help coming"
+  },
+  {
+   "id": "when-the-no-is-for-me",
+   "can": "hear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "ask": "Can I use your good pen?",
+      "no": "No, that one I keep for myself.",
+      "ok": "Ok. Which one may I use?"
+     },
+     {
+      "ask": "Can I sit next to you?",
+      "no": "Not now, I would like some room.",
+      "ok": "All right, I will sit over there."
+     },
+     {
+      "ask": "Can I read the letter on your desk?",
+      "no": "No, that one is private.",
+      "ok": "Ok, I will leave it."
+     },
+     {
+      "ask": "Shall we play another round?",
+      "no": "No, I have had enough.",
+      "ok": "Ok. That was fun. Maybe tomorrow."
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "child asks you: {ask} | you say: {no}",
+   "ask": "child answers | ask: what makes a no easier to hear? | one way to answer: {ok} | then swap: you ask, child says no, and you take it well: ok, thanks for telling me | say: a no is not about whether I like you",
+   "watch": [
+    {
+     "see": "takes it and finds something else",
+     "means": "can hear a no",
+     "next": "say: that made it easy for me"
+    },
+    {
+     "see": "asks why",
+     "means": "curious, or hoping",
+     "next": "say: you may ask once; the other need not explain"
+    },
+    {
+     "see": "asks again and again",
+     "means": "wants it very much",
+     "next": "ask: how is it when someone does that to you?"
+    },
+    {
+     "see": "is hurt",
+     "means": "a no can sting, even in play",
+     "next": "say: yes, it stings; and I still like you"
+    },
+    {
+     "see": "tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that",
+     "means": "needs you to stay calm, believe and act",
+     "next": "in this order: 1 stay calm, keep your voice low | 2 listen, let child use own words, do not press for details or fill in | 3 say: I believe you; it is not your fault; thank you for telling me | 4 do not promise to keep it secret; say: I will do all I can to keep you safe | 5 keep child away from the person who may have done it | 6 report it at once: 911 if there is danger now; if not, report it to local or state child-protection services or the police; to find the number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof | 7 write down child's own words as soon as you can, away from child | 8 ask child's doctor or a children's advocacy center for care, and get support for yourself"
+    }
+   ],
+   "safety": "say no to small things only, and let child's no in the game stand"
+  },
+  {
+   "id": "yes-sometimes-no",
+   "can": "mine",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "area": "things and space",
+      "such": "borrow my books, come in without knocking, sit on my bed"
+     },
+     {
+      "area": "saying hello and goodbye",
+      "such": "a hug, a wave, a high five, only words"
+     },
+     {
+      "area": "what others may tell",
+      "such": "my marks, a funny story about me, a photo of me"
+     },
+     {
+      "area": "play",
+      "such": "tickling, wrestling, being chased, being splashed"
+     }
+    ]
+   },
+   "materials": "three sheets of paper: yes, sometimes, no | slips | pencil",
+   "setup": "a calm moment | you do your own beside child | the slips are about {area}",
+   "ask": "write small things on slips, such as: {such} | child puts own slips where child wants them today, or leaves them out | for sometimes ask: when is it fine, and when not? | then ask: is there one I should do in another way? | do it from now on | child may move a slip any day",
+   "watch": [
+    {
+     "see": "puts something you do under no",
+     "means": "trusts you with it",
+     "next": "say: thank you, I did not know; I will ask from now on"
+    },
+    {
+     "see": "puts everything under yes",
+     "means": "may be so, or may want to please you",
+     "next": "put one of yours under no, so child sees it is allowed"
+    },
+    {
+     "see": "puts something under no that has to be, such as a seat belt or medicine",
+     "means": "would like a say in it",
+     "next": "say why it has to be; let child choose how"
+    },
+    {
+     "see": "wants no slips at all",
+     "means": "today that is the limit",
+     "next": "stop; well said"
+    },
+    {
+     "see": "tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that",
+     "means": "needs you to stay calm, believe and act",
+     "next": "in this order: 1 stay calm, keep your voice low | 2 listen, let child use own words, do not press for details or fill in | 3 say: I believe you; it is not your fault; thank you for telling me | 4 do not promise to keep it secret; say: I will do all I can to keep you safe | 5 keep child away from the person who may have done it | 6 report it at once: 911 if there is danger now; if not, report it to local or state child-protection services or the police; to find the number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof | 7 write down child's own words as soon as you can, away from child | 8 ask child's doctor or a children's advocacy center for care, and get support for yourself"
+    }
+   ],
+   "safety": "child's answer is never argued with | nobody has to hug or kiss anyone, family too"
+  },
+  {
+   "id": "body-and-secrets",
+   "can": "body",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "time": [
+      "while getting dressed",
+      "while looking at a book about bodies",
+      "before a visit to the doctor"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "{time} | short, calm, in the same voice as for elbow or knee",
+   "ask": "adult says one or two things, not all, and always ends with the telling line: every part has a real name: elbow, knee, penis, vulva, bottom | the parts under underwear are private | someone may help you wash or a doctor may look, to keep you clean and healthy, with me there | you may say no to anyone | a surprise ends, and people are glad | telling line: if someone touches your private parts, asks you to touch theirs, or says never tell, tell me or another grown-up you trust, until someone helps; it is never your fault",
+   "watch": [
+    {
+     "see": "asks a question",
+     "means": "wants to know",
+     "next": "answer in one true sentence"
+    },
+    {
+     "see": "laughs or uses a funny word",
+     "means": "usual",
+     "next": "say the real name once and go on"
+    },
+    {
+     "see": "is not interested",
+     "means": "heard enough",
+     "next": "one sentence another day"
+    },
+    {
+     "see": "says: I know all that",
+     "means": "may well know it",
+     "next": "say: good; and you can always tell me, also much later"
+    },
+    {
+     "see": "tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that",
+     "means": "needs you to stay calm, believe and act",
+     "next": "in this order: 1 stay calm, keep your voice low | 2 listen, let child use own words, do not press for details or fill in | 3 say: I believe you; it is not your fault; thank you for telling me | 4 do not promise to keep it secret; say: I will do all I can to keep you safe | 5 keep child away from the person who may have done it | 6 report it at once: 911 if there is danger now; if not, report it to local or state child-protection services or the police; to find the number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof | 7 write down child's own words as soon as you can, away from child | 8 ask child's doctor or a children's advocacy center for care, and get support for yourself"
+    }
+   ],
+   "safety": "adult teaches; no questions to test what child remembers | no story about touch or a real person | stop when child wants"
+  }
+ ],
+ "left_out": {
+  "any screen task on touch, secrets or who is safe": "no tablet quiz on these; the screen game is only about things, names, space and time",
+  "what would you do if a stranger ...": "frightening, and misses the usual danger",
+  "lists of good and bad touch to sort": "child is not asked to judge; the body rules are told by a grown-up"
+ },
+ "sources": [
+  "https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Sexual-Abuse.aspx"
+ ],
+ "lines": {
+  "limit.pencils": "which one tells the limit clearly?",
+  "limit.pencils.why": "it says what Nia wants: ask first",
+  "limit.nick": "which one tells the limit clearly?",
+  "limit.nick.why": "it says what Tom wants to be called",
+  "limit.door": "which one tells the limit clearly?",
+  "limit.door.why": "it says what to do: knock and wait",
+  "limit.diary": "which one tells the limit clearly?",
+  "limit.diary.why": "it says that it is private and what not to do",
+  "limit.space": "which one tells the limit clearly?",
+  "limit.space.why": "it says what Kim needs and what to do",
+  "limit.photo": "which one tells the limit clearly?",
+  "limit.photo.why": "it says plainly what must not happen",
+  "limit.quiet": "which one tells the limit clearly?",
+  "limit.quiet.why": "it says how long and what comes after",
+  "limit.bike": "which one tells the limit clearly?",
+  "limit.bike.why": "it is a plain no; no reason is needed",
+  "limit.joke": "which one tells the limit clearly?",
+  "limit.joke.why": "it says what has to stop"
+ }
+}

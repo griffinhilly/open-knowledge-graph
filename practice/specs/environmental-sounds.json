@@ -1,0 +1,256 @@
+{
+ "topic": "environmental-sounds",
+ "understand": {
+  "what": "everyday sounds = sounds from things, animals, people, weather and machines around us",
+  "source": "every sound has something that makes it | ears can find it when eyes cannot",
+  "listen": "everyday sounds can be high or low, loud or quiet, long or short, and some repeat",
+  "use": "people can copy these sounds and put them in songs and stories"
+ },
+ "can": {
+  "point": {
+   "claim": "recognize",
+   "does": "hears a sound around them and points to or tells what may be making it"
+  },
+  "hidden": {
+   "claim": "recognize",
+   "does": "finds which known thing made a hidden sound"
+  },
+  "copy": {
+   "claim": "produce",
+   "does": "copies a real sound with voice, hands or feet and keeps something of how it sounds"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "chooses sounds for a story"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "sound-hunt",
+   "can": "point",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "at home",
+      "on a walk",
+      "in a park or a yard",
+      "at an open door or by a window"
+     ],
+     "find": [
+      "one sound close by and one far away",
+      "one sound from a person or an animal and one from a machine",
+      "one sound that stops and one that goes on",
+      "three sounds of any kind"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "place: {place} | stand still together to listen, then go on",
+   "ask": "say: let us hunt for {find} | child points to where each comes from, tells what it may be, or copies it | adult finds one too | when it can be done safely, go and see what made it",
+   "watch": [
+    {
+     "see": "points toward a sound and has an idea of what made it",
+     "means": "may be linking a sound to its source",
+     "next": "a sound you cannot see: what could it be?"
+    },
+    {
+     "see": "names things in sight that make no sound now",
+     "means": "may be telling what is there, not what is heard",
+     "next": "cup hands behind ears, wait, whisper: what is that one?"
+    },
+    {
+     "see": "hears it, does not know what it is",
+     "means": "a sound can be new",
+     "next": "go and look, or tell child"
+    },
+    {
+     "see": "walks on",
+     "means": "standing still is a lot to ask",
+     "next": "one sound only, then walk"
+    },
+    {
+     "see": "often misses everyday sounds, at other times too",
+     "means": "can have many causes, such as being busy or having a cold",
+     "next": "if it keeps happening, mention it to child doctor and ask about a hearing check"
+    }
+   ],
+   "safety": "stop only well away from traffic and hold hands near a street | keep eyes open outdoors | open window or door: adult beside, no climbing | do not go up to animals you do not know"
+  },
+  {
+   "id": "what-made-that",
+   "can": "hidden",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "hide": [
+      "while your child looks the other way",
+      "behind a big cushion",
+      "behind a towel hung over a chair"
+     ],
+     "answer": [
+      "point to the thing",
+      "make the same sound with the thing",
+      "tell you what it was"
+     ]
+    },
+    "rows": [
+     {
+      "things": "a bunch of keys, a sheet of paper and a wooden spoon with a pot",
+      "how": "jingle the keys, shake the paper, tap the pot with the spoon"
+     },
+     {
+      "things": "a zipper on a bag, a plastic or metal cup with a teaspoon, and a book to shut",
+      "how": "run the zipper up and down, stir the spoon in the empty cup, shut the book"
+     },
+     {
+      "things": "a hairbrush, two blocks and a closed box of crayons",
+      "how": "run a thumb along the bristles, knock the blocks together, shake the box"
+     }
+    ]
+   },
+   "materials": "{things}",
+   "setup": "show each thing and let child hear it first: {how} | keep all three things together, out of sight or all behind the same cover | adult makes one sound {hide} | put it down, then bring all three into view in a new order before child answers",
+   "ask": "say: which one was that? | ways to answer: {answer} | play that thing again in sight and check together | five or six turns, not in a fixed order | then child hides and adult guesses",
+   "watch": [
+    {
+     "see": "finds the right thing most times",
+     "means": "may know the thing by its sound",
+     "next": "two sounds, one after the other"
+    },
+    {
+     "see": "picks the thing used last, or the favorite one",
+     "means": "may be guessing or choosing what they like",
+     "next": "only two things, very different sounds"
+    },
+    {
+     "see": "mixes up the same two each time",
+     "means": "those two may sound alike",
+     "next": "play them one after the other, in sight"
+    },
+    {
+     "see": "peeks",
+     "means": "wants to be sure, or the wait is hard",
+     "next": "let child cover own eyes, or be the one who hides"
+    }
+   ],
+   "safety": "keep sounds soft, not near ears | wash hands after keys | crayon box stays shut, and is left out for a child who mouths things"
+  },
+  {
+   "id": "copy-a-real-sound",
+   "can": "copy",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sound": [
+      "water dripping or running from a tap",
+      "a door closing",
+      "rain or wind, on a day when you can hear it",
+      "a car or bus going past, heard from indoors",
+      "a clock, a fridge or another machine at home"
+     ],
+     "with": [
+      "with your voice",
+      "with your hands on the table",
+      "any way you like"
+     ]
+    }
+   },
+   "materials": "a real sound you can hear now: {sound}",
+   "setup": "listen to the real sound first, two or three times if it comes back",
+   "ask": "say: make it {with} | then listen to the real one again if you can | ask: what could we change so it is more like it? | adult copies it too, in another way",
+   "watch": [
+    {
+     "see": "copy has something of the real one, such as its length, its beat or how it fades",
+     "means": "may be listening to how it sounds",
+     "next": "another sound that is nearly the same"
+    },
+    {
+     "see": "says a word for it, such as drip or vroom",
+     "means": "knows the word people use | that is a start",
+     "next": "listen again: is it long or short?"
+    },
+    {
+     "see": "makes the same noise for every sound",
+     "means": "making noise may be the fun",
+     "next": "two very different sounds, one after the other"
+    },
+    {
+     "see": "changes the copy after listening again",
+     "means": "may be comparing own sound with the real one",
+     "next": "child teaches adult the copy"
+    },
+    {
+     "see": "will not make a sound",
+     "means": "may be shy or want to listen",
+     "next": "adult copies badly, child helps to fix it"
+    }
+   ],
+   "safety": "tap water cold | listen to traffic from indoors or well away from the street | keep fingers away from doors and machines"
+  },
+  {
+   "id": "story-with-sounds",
+   "can": "use",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "story": [
+      "a walk in the rain",
+      "breakfast time",
+      "a bus ride",
+      "a windy night"
+     ],
+     "makers": [
+      "mouths and hands only",
+      "two things from the kitchen that you choose together",
+      "paper, a box and your feet"
+     ]
+    }
+   },
+   "materials": "{makers}",
+   "setup": "sit on the floor with room for the sounds",
+   "ask": "adult tells a very short story about {story}, three or four sentences | stop after each and wait for child to add a sound | use {makers} | next time child tells it, or changes the ending | nothing here is right or wrong",
+   "watch": [
+    {
+     "see": "picks a sound and has a reason for it",
+     "means": "has an idea of what the story needs",
+     "next": "ask what comes next in the story"
+    },
+    {
+     "see": "makes sounds all the way through",
+     "means": "the sound making is the story for now",
+     "next": "follow the sounds and tell what you hear"
+    },
+    {
+     "see": "listens, adds nothing",
+     "means": "may be enjoying the story",
+     "next": "ask child to choose which sound adult makes"
+    }
+   ],
+   "safety": "soft sounds near ears | no glass, knives or small things among the sound makers"
+  }
+ ],
+ "left_out": {
+  "silent listening for its own sake": "covered by sound and silence",
+  "are everyday sounds music": "a matter of taste, no right answer",
+  "sorting sounds into fixed groups on paper": "a sound can fit two groups | the hunt uses the groups in play",
+  "screen task": "needs good recordings, which the page does not have yet"
+ }
+}

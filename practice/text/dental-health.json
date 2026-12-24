@@ -1,0 +1,171 @@
+{
+ "title": "Dental health",
+ "intro": "Your child is learning how a hole in a tooth begins: germs on the tooth make acid from sugar or starch, and the acid eats into the tooth. Cleaning twice a day, cleaning the gaps and giving teeth a rest between snacks all help.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two neighbors, or may be guessing.",
+   "next": "Say the two side by side and ask what differs."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this word yet, or may be guessing.",
+   "next": "Look the word up together and use it in a sentence today."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have begun from the end, or read the question the other way round.",
+   "next": "Ask, \"What has to be there before anything else can happen?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the steps and not yet what leads to what. With three steps it can also be a guess.",
+   "next": "Tell it as a story: this happens, and because of that the next thing happens."
+  },
+  "counts-only-how-much": {
+   "means": "Your child may think only the total sugar matters.",
+   "next": "Draw a line for the day and mark every sip."
+  },
+  "thinks-harder-is-better": {
+   "means": "Your child may think of scrubbing a pan.",
+   "next": "Have your child brush the back of a hand lightly, then hard, and ask which one hurts."
+  },
+  "rinses-it-away": {
+   "means": "Your child may have learned to rinse.",
+   "next": "Say, \"Spit, and let the rest stay on and work.\""
+  },
+  "waits-with-a-tooth": {
+   "means": "Your child may think a tooth heals by itself or does not matter.",
+   "next": "Say, \"A dentist can stop it while it is small.\""
+  },
+  "uses-something-sharp": {
+   "means": "Your child may not know what floss is for.",
+   "next": "Look at floss together and have your child try it with a grown-up."
+  },
+  "thinks-only-sweets-count": {
+   "means": "Your child may think a sweet taste is the sign.",
+   "next": "Say, \"Crackers and juice feed the germs as well. Plain water does not.\""
+  }
+ },
+ "lines": {
+  "cavity": "How does a hole in a tooth begin? Start with the food. Tap them in order. Then tap the check mark.",
+  "cavity.why": "Food feeds the germs, the germs make acid, and the acid eats into the tooth.",
+  "mouth-word": "What is this called? Tap one. Then tap the check mark.",
+  "mouth-word.why": "Each of these words names a part of the mouth, something found there, or a helper in toothpaste.",
+  "teeth.sip": "Whose teeth meet acid for longer? Tap one. Then tap the check mark.",
+  "teeth.sip.why": "Every sip gives the germs something to make acid from. With many sips, the teeth get no rest.",
+  "teeth.press": "What would clean better? Tap one. Then tap the check mark.",
+  "teeth.press.why": "The sticky film is soft and comes off with a light push. Hard brushing can hurt gums.",
+  "teeth.spit": "What now? Tap one. Then tap the check mark.",
+  "teeth.spit.why": "A little fluoride stays on the teeth and goes on helping. Rinsing washes it off.",
+  "teeth.baby": "What should happen? Tap one. Then tap the check mark.",
+  "teeth.baby.why": "A hole can hurt and get infected, in a baby tooth too.",
+  "teeth.gums": "What helps? Tap one. Then tap the check mark.",
+  "teeth.gums.why": "Sticky film at the edge can make gums sore, so clean there gently. A dentist can find out why they bleed.",
+  "teeth.gap": "What is made for this? Tap one. Then tap the check mark.",
+  "teeth.gap.why": "Floss is made to slide gently into the gap. Sharp things can hurt the gums.",
+  "teeth.short": "What is missing? Tap one. Then tap the check mark.",
+  "teeth.short.why": "Two minutes give you time to reach every side of every tooth.",
+  "teeth.cracker": "Can germs in the mouth use the crumbs? Tap one. Then tap the check mark.",
+  "teeth.cracker.why": "Crackers are full of starch, and the germs make acid from it as well.",
+  "teeth.drink": "Which drink gives the germs nothing to use? Tap one. Then tap the check mark.",
+  "teeth.drink.why": "There is sugar in juice and in sports drinks. There is none in plain water."
+ },
+ "tasks": {
+  "how-a-hole-begins": {
+   "title": "How a hole begins",
+   "about": "Your child puts the steps from food to hole in order."
+  },
+  "tooth-words": {
+   "title": "Tooth words",
+   "about": "Your child names the parts and the troubles of a tooth."
+  },
+  "which-is-better": {
+   "title": "Which is better",
+   "about": "Your child picks the better way in a small everyday scene."
+  },
+  "acid-on-a-shell": {
+   "title": "Acid on a shell",
+   "materials": "Two small plastic cups, plain water, white vinegar, the shell of one hard-boiled egg in large pieces, a spoon, paper and a pencil.",
+   "setup": "First your child can {before}. You pour water in one cup, vinegar in the other, and add half the shell to each. Mark them W and V. Leave them overnight, out of reach.",
+   "say": "Ask, \"What will be different tomorrow?\" Next day, spoon the pieces out yourself and rinse them. Then your child can {before} again. Ask, \"What changed? What does it tell us about teeth? What does it not tell us?\" The vinegar piece goes soft or thin, or is gone, and the water piece stays hard. Acid takes minerals from hard things. A shell is not a tooth, germs make a different acid, and saliva helps a mouth.",
+   "watch": [
+    {
+     "see": "Links the soft shell with acid from germs.",
+     "means": "Your child may see the step in the middle of the story.",
+     "next": "Ask, \"Where does the acid in a mouth come from, if nobody drinks vinegar?\""
+    },
+    {
+     "see": "Says sugar did it.",
+     "means": "Your child has heard that sugar makes holes.",
+     "next": "Ask, \"Was there sugar in the cup?\""
+    },
+    {
+     "see": "Sees no difference yet.",
+     "means": "The shell may need longer, or fresh vinegar.",
+     "next": "Give it another night."
+    },
+    {
+     "see": "Says teeth go soft overnight too.",
+     "means": "It is a fair worry.",
+     "next": "Say, \"No. A tooth is stronger, and saliva and fluoride keep mending it.\""
+    }
+   ],
+   "safety": "Use eggshell from a hard-boiled egg only, since raw egg can carry germs. Leave this out if anyone is allergic to egg. A grown-up pours the vinegar: it stings in eyes and cuts. In an eye: rinse at once with lukewarm running water for at least 20 minutes, and call Poison Help at 1-800-222-1222 meanwhile. Nothing is tasted. Wash hands and throw the shell away."
+  },
+  "what-the-brush-missed": {
+   "title": "What the brush missed",
+   "materials": "Your child's own toothbrush, fluoride toothpaste, a clock or timer, a mirror, and paper with two curved rows drawn on it for the upper and lower teeth.",
+   "setup": "Your child brushes in the usual way for two minutes while you say nothing. Then, with clean hands, your child {test}.",
+   "say": "Ask, \"Where does it still feel rough or look dull? Color those places on the paper.\" Then, \"Brush only those places again, with a light push.\" Ask, \"Which places does your brush always forget, and what could you change?\" Often missed are the backs near the tongue, the last teeth and the edge at the gums. The gaps need floss or another tool for between teeth.",
+   "watch": [
+    {
+     "see": "Finds a place and changes the way of brushing.",
+     "means": "Your child may be able to check their own work.",
+     "next": "Look at the same places again in a week."
+    },
+    {
+     "see": "Says everything is clean.",
+     "means": "It may be so, or the front was the only place looked at.",
+     "next": "Ask about the backs, the last teeth and the gum edge one by one."
+    },
+    {
+     "see": "Pushes hard to get it off.",
+     "means": "Your child wants it clean.",
+     "next": "Say, \"Small circles and a light push. Time does the work.\""
+    },
+    {
+     "see": "A gum bleeds a little.",
+     "means": "It can happen where film has built up.",
+     "next": "Go on gently. If it comes back, ask the dentist."
+    }
+   ],
+   "safety": "Stand or sit still with a brush in the mouth. Use a pea-sized amount of toothpaste, spit it out and do not rinse. A grown-up goes on helping or watching until brushing goes well, often until about 8 to 10. With floss, a grown-up helps at first. Each person has their own brush."
+  },
+  "move-the-snacks": {
+   "title": "Move the snacks",
+   "materials": "A strip of paper with a line for the day, from waking up to bedtime, and about ten slips of paper or crayons for marking.",
+   "setup": "Make up a person, not anybody you know. On this day they have breakfast, lunch and supper, and also {day}. Your child marks every time something sweet or starchy meets the teeth.",
+   "say": "Ask, \"When do the teeth get a rest? Change the day so that they rest longer, without taking all the treats away.\" Then, \"Why does your new day help?\" One answer: {fix}. What counts is how many times, and brushing at the end of the day.",
+   "watch": [
+    {
+     "see": "Moves things together, or puts water in between.",
+     "means": "Your child may see that the number of times counts.",
+     "next": "Ask, \"What if nothing could be moved? What else helps?\""
+    },
+    {
+     "see": "Takes everything sweet away.",
+     "means": "It helps teeth, and is hard to live with.",
+     "next": "Say, \"This person wants to keep one treat. Where does it do least harm?\""
+    },
+    {
+     "see": "Adds brushing after every bite.",
+     "means": "It is a caring idea.",
+     "next": "Say, \"Twice a day is the plan. Which other way is there?\""
+    },
+    {
+     "see": "Talks about what they or others eat.",
+     "means": "Your child sees their own life in it.",
+     "next": "Stay with the made-up person, with no remarks about anyone's food."
+    }
+   ],
+   "safety": "No food is called bad, and nobody's real eating is counted."
+  }
+ }
+}

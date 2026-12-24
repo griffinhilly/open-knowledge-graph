@@ -1,0 +1,188 @@
+{
+ "title": "Sharing and taking turns",
+ "intro": "Sharing can mean taking turns, lending, giving away or dividing up. Some things need not be shared, and no is an allowed answer.",
+ "errors": {
+  "takes-lending-for-giving": {
+   "means": "This may be a reason the child does not dare to lend.",
+   "next": "Ask, \"Whose is it tomorrow?\""
+  },
+  "takes-giving-for-lending": {
+   "means": "The child may expect it back.",
+   "next": "Ask, \"Does it come back?\""
+  },
+  "takes-turns-for-lending": {
+   "means": "The two are near to each other.",
+   "next": "Ask, \"Does each one get it, again and again?\""
+  },
+  "takes-giving-for-dividing": {
+   "means": "There are two, one for each, so it may look like halves.",
+   "next": "Ask, \"Who owned both before?\""
+  },
+  "takes-dividing-for-giving": {
+   "means": "The child may go by the fact that someone does get something.",
+   "next": "Ask, \"Does everyone have a part?\""
+  },
+  "takes-dividing-for-turns": {
+   "means": "Both have a go, which may be why.",
+   "next": "Ask, \"At the same time, or one after the other?\""
+  },
+  "starts-again-too-soon": {
+   "means": "The child may expect the start of the list.",
+   "next": "Point along the names, one by one."
+  },
+  "gives-the-same-one-again": {
+   "means": "The child may have read only who was named last.",
+   "next": "Ask, \"Who has just finished?\""
+  },
+  "goes-by-the-loudest": {
+   "means": "Loud wishes are easy to hear.",
+   "next": "Ask, \"What did they agree?\""
+  },
+  "goes-by-the-newest": {
+   "means": "The child may want to be friendly to the newcomer.",
+   "next": "Ask, \"Where is the new one in the list?\""
+  },
+  "forgets-who-is-there": {
+   "means": "The child may follow the list and not the story.",
+   "next": "Read it again and ask, \"Who is still playing?\""
+  },
+  "goes-backward": {
+   "means": "The child may have started at the other end.",
+   "next": "Write the names and draw arrows."
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "four-ways-to-share": {
+   "title": "Four ways to share",
+   "about": "Checks whether the child can tell taking turns, lending, giving away and dividing up apart."
+  },
+  "who-is-next": {
+   "title": "Who is next?",
+   "about": "Checks whether the child can tell whose turn comes next by what was agreed."
+  },
+  "one-thing-two-people": {
+   "title": "One thing, two people",
+   "materials": "Paper and a pencil",
+   "setup": "Say: {story}.",
+   "say": "Ask, \"Can you find at least three plans that both could say yes to?\" They could be: {plans}. Act out the one you like: you are one and the child is the other. Ask, \"What if one breaks the plan? What if one does not want to share it at all?\" To the last, the answer is: then it is no, and they need another idea.",
+   "watch": [
+    {
+     "see": "Finds plans that differ.",
+     "means": "The child has more than taking turns.",
+     "next": "Ask, \"Which would you choose if you were the other one?\""
+    },
+    {
+     "see": "Says the owner decides.",
+     "means": "The child has a point.",
+     "next": "Ask, \"How could the owner say no in a kind way?\""
+    },
+    {
+     "see": "Says who was first keeps it.",
+     "means": "That is one kind of rule.",
+     "next": "Ask, \"For how long?\""
+    },
+    {
+     "see": "Finds a plan that gives one of them nothing.",
+     "means": "The child may side with one.",
+     "next": "Swap parts and ask again."
+    }
+   ],
+   "safety": "If someone takes things by force or makes a child hand them over, that is not sharing. A grown-up steps in."
+  },
+  "is-that-fair": {
+   "title": "Is that fair?",
+   "materials": "{need}",
+   "setup": "Say: {story}",
+   "say": "\"One of us speaks for the same for each, the other for {second}. Then we swap.\" Ask, \"What does each one think is fair? Is there a plan they could both live with?\" There is more than one fair answer here.",
+   "watch": [
+    {
+     "see": "Gives a reason for both.",
+     "means": "The child sees more than one kind of fair.",
+     "next": "Ask, \"What if they had agreed before?\""
+    },
+    {
+     "see": "Says fair is always the same for all.",
+     "means": "That is a good rule, and not the only one.",
+     "next": "Ask, \"How would it be with glasses, or shoes?\""
+    },
+    {
+     "see": "Takes the part of one only.",
+     "means": "The child feels with that one.",
+     "next": "Say, \"Now be the lawyer of the other one.\""
+    },
+    {
+     "see": "Says to let them fight it out.",
+     "means": "The child sees that it is hard.",
+     "next": "Ask, \"Who would win? Is that fair?\""
+    }
+   ],
+   "safety": "Counters: choking risk for a child under 3 or one who mouths things. No real food is needed.",
+   "values": {
+    "eight counters or slips of paper as pancakes": "Eight counters or slips of paper as pancakes",
+    "ten counters or slips of paper as coins": "Ten counters or slips of paper as coins",
+    "none": "Nothing"
+   }
+  },
+  "the-not-today-shelf": {
+   "title": "The not-today shelf",
+   "materials": "A box or a shelf",
+   "setup": "Do this {when}. Do it before anyone comes.",
+   "say": "Ask, \"Is there anything you do not want to share? It can go on this shelf, and nobody has to explain.\" The rest may be played with, by turns. Later, if someone asks for a thing on the shelf, you or the child may say, \"That one is not for sharing. You can have this one.\"",
+   "watch": [
+    {
+     "see": "Puts away a few things.",
+     "means": "The child knows what is dear.",
+     "next": "Put them where nobody sees them."
+    },
+    {
+     "see": "Puts away everything.",
+     "means": "A visit may feel like a lot.",
+     "next": "Ask, \"What could we do that needs no toys? A ball in the park, or cooking?\""
+    },
+    {
+     "see": "Puts away nothing and then cries over one thing.",
+     "means": "The child did not see it coming.",
+     "next": "Say, \"You can still put it away now.\""
+    },
+    {
+     "see": "Gives away something dear.",
+     "means": "The child wants to please, or was pressed.",
+     "next": "Ask, \"Did you want that?\" Check with the other family if need be."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Do not say \"Be nice and give it to them.\" Brothers and sisters each have such a shelf."
+  }
+ },
+ "lines": {
+  "way": "Which way of sharing is this? Tap one. Then tap the check mark.",
+  "way.turn": "The same thing goes from one to the other and back again.",
+  "way.lend": "The other one uses it, and it comes back.",
+  "way.give": "It belongs to the other one from now on.",
+  "way.part": "Everyone has a part at the same time.",
+  "next.abc": "Who is next, by what they agreed? Tap one. Then tap the check mark.",
+  "next.abc.why": "After Ben comes Kim. Then it starts again with Ana.",
+  "next.loud": "Who is next, by what they agreed? Tap one. Then tap the check mark.",
+  "next.loud.why": "The list says Mia comes after Leo. Shouting does not change the list.",
+  "next.new": "Who is next, by what they agreed? Tap one. Then tap the check mark.",
+  "next.new.why": "Sam comes after Eva, and Zoe after Sam.",
+  "next.gone": "Who is next, by what they agreed? Tap one. Then tap the check mark.",
+  "next.gone.why": "Nora is not there, so it goes on to the next on the list, Finn.",
+  "next.round": "Who is next, by what they agreed? Tap one. Then tap the check mark.",
+  "next.round.why": "After the last one it starts again with the first, Ivo.",
+  "next.pass": "Who is next, by what they agreed? Tap one. Then tap the check mark.",
+  "next.pass.why": "Ben gives up his turn, so the next on the list is Ana.",
+  "next.late": "Who is next, by what they agreed? Tap one. Then tap the check mark.",
+  "next.late.why": "The line has not changed. Raj is in front.",
+  "next.back": "Who is next, by what they agreed? Tap one. Then tap the check mark.",
+  "next.back.why": "Going backward, Nora comes before Omar in the list, so she is next."
+ }
+}

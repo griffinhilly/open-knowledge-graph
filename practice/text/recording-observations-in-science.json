@@ -1,0 +1,168 @@
+{
+ "title": "Writing down what you see",
+ "intro": "Your child is learning to make notes at once and clearly, so that somebody else could use them. Memory changes, and notes do not.",
+ "errors": {
+  "counts-need-units-too": {
+   "means": "Your child has learned that every number needs a unit.",
+   "next": "Ask, \"What was counted?\" That word is enough."
+  },
+  "other-guess": {
+   "means": "This may be a guess, or a word may be new.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "no-unit-seen": {
+   "means": "The one who wrote it knows what it meant, so a bare number may seem fine.",
+   "next": "Ask, \"25 what? Could it be spoons or meters?\""
+  },
+  "vague-is-fine": {
+   "means": "Words such as \"a bit\" or \"a while\" are how we tell things.",
+   "next": "Ask, \"Could two people think of different amounts?\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Ask, \"What made you choose that one?\""
+  },
+  "misreads-the-table": {
+   "means": "The eye may slip to another row or column.",
+   "next": "Lay a ruler under the row."
+  },
+  "wants-it-to-fit": {
+   "means": "Odd numbers can look like mistakes.",
+   "next": "Say, \"Write it down, mark it, and measure again.\""
+  },
+  "memory-will-do": {
+   "means": "Right after looking, all seems clear.",
+   "next": "Ask, \"What did you have for dinner eight days ago?\""
+  }
+ },
+ "tasks": {
+  "could-a-stranger-use-it": {
+   "title": "Could a stranger use it?",
+   "about": "This checks whether your child can find what a note lacks."
+  },
+  "read-and-mend-the-notes": {
+   "title": "Read and mend the notes",
+   "about": "This checks whether your child can read small tables and decide how to write things down."
+  },
+  "table-from-a-muddle": {
+   "title": "A table from a muddle",
+   "materials": "Paper, a ruler and a pencil.",
+   "setup": "Read the story aloud slowly, twice: \"{story}\"",
+   "say": "\"Make a table, so that anyone sees at a glance what happened.\" Your child decides on headings, units and order. Good headings: {heads}. Ask, \"What pattern do you see?\" Answer: {pat}. Then ask, \"What did you leave out, and why? What does the table show that the story hid?\"",
+   "watch": [
+    {
+     "see": "Writes the unit once, in the heading.",
+     "means": "This is how scientists do it.",
+     "next": "Ask, \"Where would you put a new kind of note?\""
+    },
+    {
+     "see": "Leaves a gap empty.",
+     "means": "That is honest: nobody measured then.",
+     "next": "Ask, \"What could you write beside it?\""
+    },
+    {
+     "see": "Puts in all the words of the story.",
+     "means": "Your child does not want to lose anything.",
+     "next": "Ask, \"Which words would help somebody who does it again?\""
+    },
+    {
+     "see": "Draws lines first and then does not know what goes in.",
+     "means": "The boxes are not the hard part.",
+     "next": "Ask, \"What did they change or wait for?\" That is the first column."
+    }
+   ]
+  },
+  "the-melting-log": {
+   "title": "The melting log",
+   "materials": "One ice cube, a plate, a plastic cup or a cloth as the test needs, a clock or timer, a ruler, paper and pencil.",
+   "setup": "Before the ice comes out, your child makes an empty table: time, what I measure, what I see.",
+   "say": "Start with the ice cube {place}. If it is wrapped, open the cloth only for each look. Look every five minutes, or every minute if it goes fast, and write at once. Six looks are enough. Ask, \"What can you measure?\" The length of one side, and on a plate also the width of the puddle. After the last look, put the table away and ask, \"What was it like at the second look?\" Then check. Ask, \"How good was your memory? What would you change in the table next time?\"",
+   "watch": [
+    {
+     "see": "Adds a column on the way because something was forgotten.",
+     "means": "This is how good tables come about.",
+     "next": "Ask, \"How will you show that it starts only here?\""
+    },
+    {
+     "see": "Writes \"smaller, smaller, smaller\".",
+     "means": "Your child sees the change, not yet how much.",
+     "next": "Ask, \"Smaller than what?\" Use the ruler."
+    },
+    {
+     "see": "Forgets to look on time.",
+     "means": "Everyone does.",
+     "next": "Write the real time, not the planned one."
+    },
+    {
+     "see": "Writes what ought to be there.",
+     "means": "Your child is thinking of the result.",
+     "next": "Ask, \"What did you see just now?\""
+    }
+   ],
+   "safety": "Ice cubes: choking risk for a child under 3 or one who mouths things. Nobody eats this one. Take ice straight from the freezer with a dry cloth or a spoon, not with a wet hand: it can stick to skin. If it sticks, do not pull. Pour lukewarm water over it. Do not hold ice for long. Wipe the wet floor."
+  },
+  "draw-it-so-i-can-find-it": {
+   "title": "Draw it so I can find it",
+   "materials": "{thing}, paper, pencil, a ruler, and a magnifying glass if you have one, used indoors in good light.",
+   "setup": "Your child picks one in secret and draws it alone.",
+   "say": "\"Draw what you see, not what such a thing usually looks like. Add at least four labels, each with a line to its place. Add one size with its unit.\" Mix the things up again. You find the right one from the drawing. Ask, \"Which label helped me most?\" Then ask, \"Which mark does only this one have?\"",
+   "watch": [
+    {
+     "see": "Draws the hole, the crooked vein or the worn spot.",
+     "means": "Your child looks closely and puts nothing pretty in its place.",
+     "next": "Ask, \"How big is it?\" Put the number beside it."
+    },
+    {
+     "see": "Draws a leaf as in a picture book.",
+     "means": "Your child draws what is known, not what is there.",
+     "next": "Lay a finger on the edge, follow it and ask, \"Smooth or toothed?\""
+    },
+    {
+     "see": "Writes \"beautiful leaf\".",
+     "means": "That tells what your child likes, and is not yet a label.",
+     "next": "Ask, \"Which word would help me find it?\""
+    },
+    {
+     "see": "Says, \"I cannot draw.\"",
+     "means": "This drawing is a map, not a work of art.",
+     "next": "Begin with the outline: lay it on the paper and draw round it."
+    }
+   ],
+   "safety": "Use only leaves from a plant you know is safe. Nothing in the mouth, and wash hands after. You cut the fruit, and check food allergies. Keep the magnifying glass out of the sunshine, also when put away: it can start a fire. Never look at the sun with it."
+  }
+ },
+ "lines": {
+  "note": "Could someone else use this note? Tap one. Then tap the check mark.",
+  "note.o": "It says what, and how much, so that anyone would understand the same.",
+  "note.u": "A measured number without a unit could mean many things.",
+  "note.v": "Two people would think of different amounts.",
+  "note.r3": "Petals were counted, and the note says so. No measuring unit is needed.",
+  "note.r4": "It says what was counted and for how long.",
+  "note.r6": "It says when and what. No number is needed.",
+  "note.r7": "It says what changed and after how many drops.",
+  "notes.cool": "By how much did it cool in the first 5 minutes? Tap one. Then tap the check mark.",
+  "notes.cool.why": "40 − 34 = 6.",
+  "notes.pattern": "What is the pattern? Tap one. Then tap the check mark.",
+  "notes.pattern.why": "6 degrees, then 4, then 3.",
+  "notes.odd": "What do you do with the 5? Tap one. Then tap the check mark.",
+  "notes.odd.why": "It may be a slip, or something may have happened to the plant. The note must stay true.",
+  "notes.heading": "What must be added first? Tap one. Then tap the check mark.",
+  "notes.heading.why": "Time (minutes) or temperature (degrees Celsius): without it nobody knows what the numbers are.",
+  "notes.switch": "What is wrong with the notes? Tap one. Then tap the check mark.",
+  "notes.switch.why": "70 degrees Fahrenheit is about 21 degrees Celsius. Stay with one unit.",
+  "notes.when": "When do you write? Tap one. Then tap the check mark.",
+  "notes.when.why": "After an hour one no longer knows what was when.",
+  "notes.words": "Which notes count as data? Tap one. Then tap the check mark.",
+  "notes.words.why": "Write or draw the same things each day: which color, where on the leaf.",
+  "notes.slip": "What do you do? Tap one. Then tap the check mark.",
+  "notes.slip.why": "Then everyone can see what was changed.",
+  "notes.guess": "Which line is a guess? Tap one. Then tap the check mark.",
+  "notes.guess.why": "Nobody can see that. One could write: it sits still, feathers puffed up.",
+  "notes.repeat": "What does the friend need most? Tap one. Then tap the check mark.",
+  "notes.repeat.why": "How much, how long, with what: then the two results can be compared.",
+  "notes.missing": "What do you write for it? Tap one. Then tap the check mark.",
+  "notes.missing.why": "A made-up number is not an observation.",
+  "notes.rows": "How many measurements will it hold? Tap one. Then tap the check mark.",
+  "notes.rows.why": "3 plants on each of 5 days: 3 × 5 = 15."
+ }
+}

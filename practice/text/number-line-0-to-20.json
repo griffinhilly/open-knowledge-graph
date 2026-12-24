@@ -1,0 +1,200 @@
+{
+ "title": "Number line 0 to 20",
+ "intro": "Your child is learning that the steps on a number line are all the same size and that each number has its own spot. You count the hops, not the marks, going toward the greater numbers to add and toward 0 to take away.",
+ "errors": {
+  "counts-the-start": {
+   "means": "Your child may count the starting mark as the first hop.",
+   "next": "Put a finger on the start and say nothing. Count one only when the finger lands on the next mark."
+  },
+  "one-hop-too-many": {
+   "means": "Your child may have gone on after the last hop.",
+   "next": "Say the number of hops first, then count them aloud and stop."
+  },
+  "hops-the-wrong-way": {
+   "means": "Your child may not know yet which side holds the bigger numbers, or may have missed the way.",
+   "next": "Ask first, \"Will the number get bigger or smaller?\""
+  },
+  "repeats-a-number": {
+   "means": "Your child may give the number heard last and not the place.",
+   "next": "Ask where the finger stands now."
+  }
+ },
+ "tasks": {
+  "toy-drew-a-line": {
+   "title": "Toy's number line",
+   "materials": "Long paper, a pencil, a crayon and a slip of paper as wide as one step.",
+   "setup": "Before your child looks, draw a straight line with a mark for each number, the first number at the left. Write the numbers like this: {how}.",
+   "say": "\"Toy made a number line. Something went wrong.\" Ask, \"What is it? How can you check?\" The paper slip is there to measure the steps. Then draw a better line together below. The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Finds it, and says or shows why it matters.",
+     "means": "Your child may know that a line needs both order and even steps.",
+     "next": "Your child draws a line with a mistake for you."
+    },
+    {
+     "see": "Reads the numbers and says all is well.",
+     "means": "Your child may look at the names only, not at the spaces or at each number.",
+     "next": "Hop a finger along and ask, \"Same size hops? Any number missing? Each in its turn?\""
+    },
+    {
+     "see": "Finds something else, such as a wobbly line.",
+     "means": "It is a fair remark, though the order and the steps matter more.",
+     "next": "Say, \"True. Now look at the numbers and the steps.\""
+    },
+    {
+     "see": "Draws new marks as they come, not evenly.",
+     "means": "Even steps are hard to make by eye.",
+     "next": "Use the paper slip for each step."
+    },
+    {
+     "see": "Says that the line should go on past 10.",
+     "means": "That is true: lines can go on.",
+     "next": "Say, \"Yes, it could. Now look between 0 and 10.\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "where-will-you-land": {
+   "title": "Bet, then hop",
+   "materials": "Paper tape or a long strip of paper with the numbers 0 to 20, all steps the same size, and a small sock for the bet.",
+   "setup": "With room, make a line on the floor, each step as long as your child's foot or a little more, and your child hops or steps. With little room, use a strip on the table, and hop with a finger or a toy too big to swallow, each step two fingers wide. There your finger marks the bet, since a sock would hide the numbers. Start on {s}.",
+   "say": "\"{h}.\" Ask first, \"Where will you land? Put the sock there.\" Then your child hops, counting each hop aloud, and says the number landed on. Ask, \"Did your bet hold?\" The answer is {e}.",
+   "watch": [
+    {
+     "see": "The bet is right, and your child tells how.",
+     "means": "Your child may see the hops before making them.",
+     "next": "Your child picks the start and which way to hop."
+    },
+    {
+     "see": "Lands on {off}.",
+     "means": "Your child may have counted the start as one.",
+     "next": "Say, \"Stand on {s}, feet still. No hops yet. The first hop is one.\""
+    },
+    {
+     "see": "Goes toward the wrong end.",
+     "means": "Your child may not know yet which way is which.",
+     "next": "Walk the whole line once, saying the numbers. Say, \"Getting more. Getting less.\""
+    },
+    {
+     "see": "Says the numbers on the line instead of one, two, three.",
+     "means": "Your child keeps the place and loses the number of hops.",
+     "next": "Count the hops on your fingers while your child hops."
+    },
+    {
+     "see": "The bet is wrong, but the hops are right.",
+     "means": "The hopping is there. Picturing it beforehand comes later.",
+     "next": "Say, \"Now you know.\" Bet once more from another start."
+    },
+    {
+     "see": "Wants to hop up and down the line.",
+     "means": "Moving is the fun part.",
+     "next": "Let it be, and call out a number to land on."
+    }
+   ],
+   "safety": "Keep the tape flat with loose ends stuck down. Clear the floor, use bare feet or non-slip socks, and stay away from stairs. Small objects are a choking risk for a child under 3 or one who mouths things."
+  },
+  "how-far-from-here-to-there": {
+   "title": "How many hops?",
+   "materials": "A strip of paper with the numbers 0 to 20, all steps the same size, and two spoons.",
+   "setup": "Point one spoon at {a} and one at {b}.",
+   "say": "\"How many hops from {a} to {b}?\" Say, \"Bet first, then find out.\" Then ask, \"Is it as far on the way back?\" Then, \"Find two other numbers just as far apart.\" It is {d} hops, there and back. One of many such pairs is {pair}.",
+   "watch": [
+    {
+     "see": "Says {d} and finds another pair.",
+     "means": "Your child may see that a distance can be moved along the line.",
+     "next": "Ask, \"Could one of the two numbers be 0?\""
+    },
+    {
+     "see": "Says {w}.",
+     "means": "Your child may count both numbers and all the marks between.",
+     "next": "Draw each hop as a little bow and count the bows."
+    },
+    {
+     "see": "Says {b}.",
+     "means": "Your child may tell where the second spoon points, not how far it is.",
+     "next": "Say, \"That is where you land. How many hops did it take?\""
+    },
+    {
+     "see": "Finds {d}, but not another pair.",
+     "means": "It is a new, harder question.",
+     "next": "Move both spoons one step the same way. Ask, \"What happened to the space?\""
+    },
+    {
+     "see": "Thinks the way back is longer or shorter.",
+     "means": "Going down can feel different.",
+     "next": "Hop it back together and count."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use spoons, not small toys."
+  },
+  "only-two-ends": {
+   "title": "Only two ends",
+   "materials": "A paper strip 20 inches or 40 centimeters long (tape two sheets together), a pencil, and a ruler for you.",
+   "setup": "Write 0 at the left end and 20 at the right end, with nothing between.",
+   "say": "\"All the other numbers are hiding on this strip.\" Ask, \"Where does {n} live? Put a mark.\" Then, \"What helped you?\" Check by folding the strip end to end: the fold is 10. Fold again for 5 and 15. The spot is {hint}. That is {inch} inches from 0 on a 20-inch strip, or {cm} centimeters on a 40-centimeter one. {tol}.",
+   "watch": [
+    {
+     "see": "Marks close by, and talks about the middle or an end.",
+     "means": "Your child may see how big a number is as a place.",
+     "next": "Ask for a number next to it, then one far away."
+    },
+    {
+     "see": "Starts at 0 and makes tiny steps up to {n}.",
+     "means": "Your child may think of the count, not of the whole space to 20.",
+     "next": "Ask, \"If {n} is here, is there just enough room up to 20?\""
+    },
+    {
+     "see": "Marks somewhere far off.",
+     "means": "A line with only two ends is hard, and this is common.",
+     "next": "Fold first, write 10 on the fold, then try another number, such as 11."
+    },
+    {
+     "see": "Asks for the other numbers.",
+     "means": "Your child knows that they would help.",
+     "next": "Ask, \"Which one number would help you most?\" Write that one in. If it is {n} itself, ask for a different helper."
+    }
+   ],
+   "values": {
+    "two fingers to one side is close enough": "Two fingers to one side is close enough",
+    "one finger to one side is close enough, but not on the end itself": "One finger to one side is close enough, but not on the end itself"
+   }
+  },
+  "nearer-to-ten": {
+   "title": "Who is nearer home?",
+   "materials": "A strip of paper with the numbers 0 to 20, all steps the same size, rolled up at first.",
+   "setup": "Say, \"10 is home. Two friends live at {a} and {b}.\"",
+   "say": "With the strip still rolled up, ask, \"Who has the shorter way home? Or the same?\" Then, \"Why do you think so?\" Unroll it and count the hops for each. The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Tells it before looking and gives the hops.",
+     "means": "Your child may hold the line in mind.",
+     "next": "Move home to 12."
+    },
+    {
+     "see": "Says the smaller number is nearer, every time.",
+     "means": "Your child may take small to mean near.",
+     "next": "Ask, \"Near to what?\" Put a finger on 10, then hop to each."
+    },
+    {
+     "see": "Forgets that one friend comes from the other side.",
+     "means": "Your child may count on from 10 in one direction only.",
+     "next": "Walk both ways home with two fingers."
+    },
+    {
+     "see": "Counts the start as a hop.",
+     "means": "This is common. Both ways come out one too many, so the answer can still be right.",
+     "next": "Say, \"The first hop lands on the next number.\""
+    },
+    {
+     "see": "Wants the strip first.",
+     "means": "Seeing is surer.",
+     "next": "Make a bet, then unroll it."
+    }
+   ]
+  },
+  "where-do-the-hops-end": {
+   "title": "Where do hops end?",
+   "about": "Your child picks where two to five hops along a drawn number line end, going either way."
+  }
+ }
+}

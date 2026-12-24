@@ -1,0 +1,386 @@
+{
+ "topic": "being-kind-when-someone-is-upset",
+ "understand": {
+  "small": "kind = a small thing: ask, listen, sit near, fetch something, fetch a grown-up, or give some room",
+  "not_fix": "nobody has to make the other person feel better | they may go on crying, and the kindness was still kind",
+  "ask": "ask before touching: do you want a hug? | no, a shake of the head or turning away means no",
+  "grown": "somebody hurt, in danger, or being hurt by someone: fetch a grown-up at once | a grown-up who is upset is looked after by other grown-ups, not by a child",
+  "own": "child may feel upset too, or not at all; both are fine | child may stop helping and go and play",
+  "adult": "say what the kindness did; no jar, sticker or points: rewards made toddlers help less later in one study"
+ },
+ "can": {
+  "enough": {
+   "claim": "explain",
+   "does": "sees that a kind act is still kind when the other goes on crying"
+  },
+  "fetch": {
+   "claim": "produce",
+   "does": "fetches a grown-up and says in a few words who and what"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "hears what does not help in a well-meant line, and tries another"
+  },
+  "silent": {
+   "claim": "transfer",
+   "does": "finds a way to be kind with no words and no touching"
+  },
+  "mine": {
+   "claim": "produce",
+   "does": "says or shows what child would like when child is upset, if child wants to"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "mo-is-still-crying",
+   "can": "enough",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "Mo's drawing got wet and tore",
+      "did": "Pip asked: are you all right?",
+      "later": "I am still sad about my drawing. It was nice that you asked.",
+      "need": "a torn piece of scrap paper"
+     },
+     {
+      "event": "Mo's friend has moved away",
+      "did": "Pip sat down next to Mo",
+      "later": "I still miss my friend. I liked it that you sat here.",
+      "need": "nothing else"
+     },
+     {
+      "event": "Mo wanted to go to the park, and it is raining hard",
+      "did": "Pip brought Mo a book",
+      "later": "I am still cross about the rain. Thank you for the book.",
+      "need": "a book"
+     },
+     {
+      "event": "Mo's cookie broke and fell in the dirt",
+      "did": "Pip said: oh no, your cookie!",
+      "later": "I am still sad about my cookie. You saw it too, and that was good.",
+      "need": "nothing else"
+     }
+    ]
+   },
+   "materials": "two toys, Mo and Pip | {need}",
+   "setup": "act out: {event} | Mo cries, quietly | Pip has already done something kind: {did} | Mo is still crying",
+   "ask": "say: Pip is worried: I was kind, and it did not work! | ask: what would you tell Pip? | then: what could Pip do now? show me | all of these are fine: stay near, ask Mo, fetch a grown-up, go and play | end the story so: Mo says: {later}",
+   "watch": [
+    {
+     "see": "says Pip was kind anyway, or that Mo needs time",
+     "means": "may see that being kind and making it better are two things",
+     "next": "ask: how will Mo know that Pip cares?"
+    },
+    {
+     "see": "gives Pip more and more things to do",
+     "means": "wants Mo to be all right",
+     "next": "let Mo say: thank you, I just need to cry a bit"
+    },
+    {
+     "see": "says Mo should stop, or is a baby",
+     "means": "may have heard it said, or crying may be hard to listen to",
+     "next": "say: Mo may cry as long as Mo needs; Pip may go and play"
+    },
+    {
+     "see": "sends Pip off to play",
+     "means": "fine: Pip has done enough",
+     "next": "say: yes, and a grown-up can stay with Mo"
+    },
+    {
+     "see": "gets sad or uneasy",
+     "means": "the story may be near to something real",
+     "next": "stop; let Mo feel better now; do something nice together"
+    }
+   ],
+   "safety": "tell child first that it is a story | never say that a real person's tears are child's job"
+  },
+  {
+   "id": "run-and-tell",
+   "can": "fetch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "Mo fell off the couch and holds one arm",
+      "tell": "Mo fell, and the arm hurts",
+      "after": "you told me, and now it is my job"
+     },
+     {
+      "event": "a big toy keeps hitting Mo, and Mo cries",
+      "tell": "somebody is hitting Mo",
+      "after": "you told me, and now it is my job"
+     },
+     {
+      "event": "Mo cannot find Mo's grown-up and is crying",
+      "tell": "Mo is lost",
+      "after": "you told me, and now it is my job"
+     },
+     {
+      "event": "Mo has a tummy ache, lies down and cries",
+      "tell": "Mo's tummy hurts",
+      "after": "you told me, and now it is my job"
+     },
+     {
+      "event": "Mo's mom is sitting on the floor and crying",
+      "tell": "Mo's mom is crying",
+      "after": "I will look after her, or call another grown-up; that is not Mo's job and not yours"
+     }
+    ]
+   },
+   "materials": "two or three toys",
+   "setup": "adult sits a few steps away and is the grown-up in the story | put the toys near child | tell child what has happened: {event}",
+   "ask": "say: come and get me, and tell me what I need to know | child comes, or calls | adult asks nothing for about five seconds, then only: who? what happened? | needed: {tell} | then go together, and the grown-up looks after it | say: {after}",
+   "watch": [
+    {
+     "see": "comes and says who and what",
+     "means": "may know how to bring help",
+     "next": "swap: child is the grown-up and you run and tell that Mo has bumped a knee"
+    },
+    {
+     "see": "comes and pulls you, or points",
+     "means": "that brings help too",
+     "next": "go along at once; say the words on the way: {tell}"
+    },
+    {
+     "see": "tries to put it right alone",
+     "means": "wants to help",
+     "next": "say: that is a job for a grown-up; your job is to fetch one"
+    },
+    {
+     "see": "says: telling is mean, or tattling",
+     "means": "may have been told so",
+     "next": "say: when somebody is hurt or not safe, telling is always right"
+    },
+    {
+     "see": "does nothing",
+     "means": "may be thinking, or the story was too quick",
+     "next": "play it slower; you go and fetch together"
+    }
+   ],
+   "safety": "pretend only | clear floor for running, or walk | real life: child does not step between people who hit, or follow someone into water or a street"
+  },
+  {
+   "id": "pip-means-well",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "a balloon has flown off",
+      "says": "Stop crying. It is only a balloon.",
+      "why": "it sounds as if being sad were wrong",
+      "other": "I saw it fly off. You liked that balloon."
+     },
+     {
+      "event": "a sandcastle got stepped on",
+      "says": "That happened to me too, and mine was much bigger!",
+      "why": "now it is all about Pip",
+      "other": "Oh no, your castle. Do you want to tell me?"
+     },
+     {
+      "event": "Grandpa went home",
+      "says": "Why are you sad? Why? Is it because of Grandpa? Why?",
+      "why": "so many questions are hard when you are crying",
+      "other": "Do you miss Grandpa?"
+     },
+     {
+      "event": "a favorite cup broke",
+      "says": "Be happy! Come on, dance with me!",
+      "why": "Mo may not be ready to be cheerful",
+      "other": "I will sit here. We can play later if you like."
+     }
+    ]
+   },
+   "materials": "two toys, Mo and Pip",
+   "setup": "say: Mo is sad, because {event} | Pip wants to be kind and says: {says} | Mo turns away",
+   "ask": "ask: Pip meant well; what do you think Mo heard? | then: what could Pip say or do in its place? child is Pip and tries it | why Pip's words may not help: {why} | one other way, in Pip's words, then Pip waits: {other} | Mo answers child's idea in a friendly way, also with: not now, thank you",
+   "watch": [
+    {
+     "see": "finds something else for Pip",
+     "means": "may hear the words from Mo's side",
+     "next": "swap: you try to help, and child is Mo"
+    },
+    {
+     "see": "says Pip was nice",
+     "means": "true, Pip meant well",
+     "next": "say: yes; let us ask Mo; Mo says: I know, but it did not help just then"
+    },
+    {
+     "see": "lets Pip hug Mo at once",
+     "means": "a warm idea",
+     "next": "Mo says: ask me first, please; try: do you want a hug?"
+    },
+    {
+     "see": "makes Pip say sorry",
+     "means": "may think that sorry goes with every upset",
+     "next": "say: Pip did nothing wrong; Pip could say: I am sorry you are sad"
+    },
+    {
+     "see": "shrugs",
+     "means": "words for this are hard, also for grown-ups",
+     "next": "offer the other way as an idea and let child act it"
+    }
+   ],
+   "safety": "a story; do not bring up a time when child said such a thing"
+  },
+  {
+   "id": "kind-with-no-words",
+   "can": "silent",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a new child at the playground is crying and speaks another language",
+      "idea": "sit down a little way off and roll a ball over",
+      "need": "a soft ball"
+     },
+     {
+      "who": "someone holds their hands over their ears, because it was all too loud",
+      "idea": "be quiet, make some room, turn the music off",
+      "need": "nothing else"
+     },
+     {
+      "who": "a friend who does not hear is sad",
+      "idea": "go where they can see you, wave, hold out a tissue",
+      "need": "a tissue"
+     },
+     {
+      "who": "a friend hides under a blanket up to the chin",
+      "idea": "put a favorite toy close by and go a few steps back",
+      "need": "a blanket and a soft toy"
+     }
+    ]
+   },
+   "materials": "two toys, or you and your child | {need}",
+   "setup": "say: this time it goes with no words | {who} | a toy is the upset one, in a small, calm way, and you speak for it; if you play it yourself, say first that it is acting, and at the end that you are fine",
+   "ask": "say: you want to be kind, you may not talk, and you may not touch. What could you do? show me | wait | one idea: {idea} | then the toy says what it was like: I saw you there, and I did not have to talk | then swap",
+   "watch": [
+    {
+     "see": "sits near, waves, brings something or just waits",
+     "means": "may know that being there can be enough",
+     "next": "ask: how could you tell if I want more, or less?"
+    },
+    {
+     "see": "comes very close or touches",
+     "means": "touch is how many people show it",
+     "next": "move the toy back a little; it says: I like it when you hold out a hand and let me choose"
+    },
+    {
+     "see": "talks",
+     "means": "it is hard to leave out",
+     "next": "whisper: with no words; or let words in"
+    },
+    {
+     "see": "makes funny faces",
+     "means": "tries to cheer the toy up",
+     "next": "the toy says: that can be nice a bit later; first let me be sad a moment"
+    },
+    {
+     "see": "walks away",
+     "means": "may think the toy wants to be alone, or does not like the game",
+     "next": "say: giving somebody room can be kind too; stop if child has had enough"
+    }
+   ],
+   "safety": "tell child first that it is a story | no real or loud crying | nothing over a face"
+  },
+  {
+   "id": "when-it-is-me",
+   "can": "mine",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "when": [
+      "on the way home",
+      "while you fold laundry together",
+      "at bedtime"
+     ],
+     "mine": [
+      "someone to sit next to me",
+      "a bit of quiet",
+      "someone to listen"
+     ],
+     "not": [
+      "a lot of questions",
+      "to be tickled",
+      "to be told to smile"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "{when}, when nobody is upset | side by side is easier than face to face",
+   "ask": "tell yours first: when I am sad, I like {mine}, and I do not like {not}; other grown-ups help me with that, it is not your job | then: and you? what should I do, and what should I leave out? | child may say it, show it, or say nothing | say: thank you, I will try to remember; you can change your mind any time",
+   "watch": [
+    {
+     "see": "tells or shows something",
+     "means": "lets you know what helps",
+     "next": "do it that way next time, and ask first all the same"
+    },
+    {
+     "see": "says: a hug, or: no hug",
+     "means": "both are good to know",
+     "next": "say: I will ask you every time"
+    },
+    {
+     "see": "says: I am never sad",
+     "means": "may not want to talk about it",
+     "next": "say: all right; leave it"
+    },
+    {
+     "see": "says what you should have, not what child likes",
+     "means": "thinks of you",
+     "next": "say: thank you; other grown-ups help me with that; you can tell me yours any time"
+    },
+    {
+     "see": "feels child has to look after you",
+     "means": "may be worried about you",
+     "next": "say: grown-up feelings are my job and other grown-ups help me"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "a talk, not a test | your example is small and fit for child to hear | stop when child wants"
+  }
+ ],
+ "left_out": {
+  "what might the matter be, ask and go by the answer": "recognizing-feelings-in-others has it",
+  "what does this person like, someone left out": "being-kind-to-others has it",
+  "a kindness jar, stickers, a helper of the day": "rewards can lower the wish to help",
+  "how kind child is": "never marked",
+  "pretending for real that you are crying": "frightens some children, and trust suffers",
+  "any screen task": "choosing the kind picture shows that the rule is known"
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "title": "Bones and joints",
+ "intro": "Your child is learning that bones hold the body up, guard soft parts and let muscles move us, and that bone is alive. Joints are where bones meet, and their shape decides how they move. Bodies differ, and some people have a brace, a wheelchair or a new joint.",
+ "errors": {
+  "mixes-hinge-and-ball": {
+   "means": "Your child may look at how far it moves, not in which directions.",
+   "next": "Ask, \"Can the end draw a circle in the air while the other part stays still?\""
+  },
+  "thinks-every-joint-moves": {
+   "means": "Your child may have learned that joints are for moving.",
+   "next": "Say, \"A joint is where parts meet. Some must not move.\""
+  },
+  "thinks-bone-is-dead": {
+   "means": "Your child has seen skeletons and dog bones.",
+   "next": "Ask, \"Could a dead stick mend itself?\""
+  },
+  "picks-an-odd-reason": {
+   "means": "Your child may not link bone, joint and job yet.",
+   "next": "Ask, \"What would go wrong without it?\""
+  },
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and say what makes it belong there."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two neighbors.",
+   "next": "Say in one sentence what each of the two does."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet.",
+   "next": "Find it in a picture or a book and say its job aloud."
+  }
+ },
+ "tasks": {
+  "hinge-ball-or-fixed": {
+   "title": "Hinge, ball or fixed?",
+   "about": "This checks whether your child can tell three kinds of joint by how they move."
+  },
+  "which-bone-does-it": {
+   "title": "Which bone does it?",
+   "about": "This checks whether your child can link a bone and its job or place."
+  },
+  "is-it-alive": {
+   "title": "Is it alive?",
+   "about": "This checks whether your child can give reasons that show bone is living."
+  },
+  "joints-around-the-house": {
+   "title": "Joints around you",
+   "materials": "Paper and a pencil.",
+   "setup": "Look for something in {place} that has a place where two parts meet: {look}. Your child draws it and marks that place.",
+   "say": "Ask, \"How can it move: one way and back, every way, turning round, or not at all? Which joint in your body is like it? Why did somebody build it so? What would go wrong if it could move in another way?\" Examples: {answer}.",
+   "watch": [
+    {
+     "see": "Names the match and the reason.",
+     "means": "Your child may see that shape decides movement.",
+     "next": "Ask, \"What joint would you give a robot's neck? Why?\""
+    },
+    {
+     "see": "Finds only hinges.",
+     "means": "They are everywhere.",
+     "next": "Look for something that must point in all directions, or for something that turns, such as a doorknob."
+    },
+    {
+     "see": "Calls something that slides a hinge.",
+     "means": "There are more ways than ours.",
+     "next": "Say, \"Well seen. A drawer slides, and few places in the body do that. Bones in the wrist slide a little.\""
+    },
+    {
+     "see": "Says a wall has no joints.",
+     "means": "Your child thinks a joint has to move.",
+     "next": "Ask, \"Where do the bricks meet?\""
+    }
+   ],
+   "safety": "Stay beside your child in the kitchen and near a street. Try nothing hot, and no knives or scissors. Keep fingers away from closing doors and lids."
+  },
+  "one-joint-on-strike": {
+   "title": "One joint on strike",
+   "materials": "You need {need}.",
+   "setup": "The joint on strike: {joint}. Your child keeps it still by their own will. Nothing is tied, taped or held by somebody.",
+   "say": "Say, \"Now {task}, without using that joint.\" Ask, \"What is hard now? Which other joints help out?\" One answer: {answer}. Then your child does it as usual and watches the joint. Ask, \"How might somebody with a cast or a stiff joint do this?\" Some answers: another way, a tool, a bit of help, more time.",
+   "watch": [
+    {
+     "see": "Says which movement is missing.",
+     "means": "Your child may see what this kind of joint is for.",
+     "next": "Choose another joint and guess first."
+    },
+    {
+     "see": "Uses the joint without noticing.",
+     "means": "Bodies do that by themselves.",
+     "next": "Say, \"Do it again very slowly. When does it want to move?\""
+    },
+    {
+     "see": "Finds a clever way round.",
+     "means": "That is just what people do who live with a stiff joint.",
+     "next": "Say, \"Write that trick down for somebody with a cast.\""
+    },
+    {
+     "see": "Laughs about people who move differently.",
+     "means": "Your child may be unsure.",
+     "next": "Say, \"Many people live with a stiff or a missing joint, and are good at it.\""
+    },
+    {
+     "see": "Says something hurts.",
+     "means": "It was too much effort.",
+     "next": "Stop and rest. If the pain stays, or the place swells or cannot be used, call your child's doctor the same day. If it is bent, numb or tingling, go to the emergency room now."
+    }
+   ],
+   "safety": "Be gentle, and sit or stand still. Do not do this on stairs, or with hot, sharp or glass things. Put no knees or hips on strike, because that is how people fall. Stop if anything hurts."
+  }
+ },
+ "lines": {
+  "joint": "How does this joint work, in a body or in a thing? Tap one. Then tap the check mark.",
+  "joint.hinge": "It bends and straightens in about one line, like a door.",
+  "joint.ball": "It can tip to all sides, so the end can draw a circle.",
+  "joint.fixed": "The parts meet, and they hold tight. That guards or carries best.",
+  "whichb": "Which bone or bones? Tap one. Then tap the check mark.",
+  "whichb.why": "Find the place on your own body. Say what is under it that needs holding or guarding.",
+  "alive.mend": "What has mended it? Tap one. Then tap the check mark.",
+  "alive.mend.why": "Living bone grows across the gap. The cast only keeps it still.",
+  "alive.baby": "Where have the others gone? Tap one. Then tap the check mark.",
+  "alive.baby.why": "Many bones begin as several pieces, such as in the skull, and later become one.",
+  "alive.blood": "What does it do? Tap one. Then tap the check mark.",
+  "alive.blood.why": "Red cells, white cells and platelets are made there day and night.",
+  "alive.move": "What happens to the bones? Tap one. Then tap the check mark.",
+  "alive.move.why": "Bone answers to use. With pushes and jumps it is built up, and without them it gets weaker.",
+  "alive.calcium": "Where does the body keep a store of it? Tap one. Then tap the check mark.",
+  "alive.calcium.why": "Bones store calcium and give some to the blood when it is needed. Food fills the store again.",
+  "alive.slip": "What keeps them from grinding? Tap one. Then tap the check mark.",
+  "alive.slip.why": "Cartilage covers the ends like a smooth cushion, and the fluid makes it slide.",
+  "alive.skull": "Why is that good? Tap one. Then tap the check mark.",
+  "alive.skull.why": "A case with no moving parts is a strong one. A hard knock can still hurt the brain, so wear a helmet.",
+  "alive.trade": "How do the two go together? Tap one. Then tap the check mark.",
+  "alive.trade.why": "The cup of the shoulder is shallow. So the arm can go everywhere and is held less tightly.",
+  "alive.old": "What is different in Lena? Tap one. Then tap the check mark.",
+  "alive.old.why": "Living bone is damp, has blood vessels and nerves, and is built anew all the time."
+ },
+ "words": {
+  "swinging your straight arm round in a circle": "swinging your straight arm around in a circle"
+ }
+}

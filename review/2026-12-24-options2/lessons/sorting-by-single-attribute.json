@@ -1,0 +1,11 @@
+{
+ "id": "sorting-by-single-attribute",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"She changed her sorting rule in the middle, so the group no longer follows one consistent attribute\"",
+   "new": "    - \"She changed her sorting rule from color to size in the middle\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

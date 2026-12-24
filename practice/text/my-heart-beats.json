@@ -1,0 +1,168 @@
+{
+ "title": "My heart beats",
+ "intro": "Your child is learning that the heart is a muscle that pumps day and night. It speeds up when the body needs more, or with a fright or a fever, and slows again with rest.",
+ "errors": {
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Ask, \"Does the body need more blood now, or less than a moment ago?\""
+  },
+  "only-moving-speeds-it-up": {
+   "means": "Your child may link a fast heart only with running.",
+   "next": "Ask, \"Have you ever felt your heart after a fright?\""
+  },
+  "rest-speeds-it-up": {
+   "means": "Your child may still feel the heart pounding and go by that.",
+   "next": "Count right after moving, then again after two minutes of rest."
+  }
+ },
+ "tasks": {
+  "faster-or-slower": {
+   "title": "Faster or slower",
+   "about": "Your child tells what usually makes a heart speed up and what lets it slow down."
+  },
+  "find-the-beat": {
+   "title": "Find the beat",
+   "materials": "A clock or timer that shows seconds.",
+   "setup": "Sit quietly for some minutes. Then say, \"{where}.\" Use the pads of two fingers, not the thumb, and press lightly.",
+   "say": "\"Count the beats for 15 seconds, then work out one minute. How do you do that?\" It is four times the count, since four times 15 seconds is 60. \"Count again. Is it the same? Why not quite?\" Then check it with {check}.",
+   "watch": [
+    {
+     "see": "Counts and gets to a minute.",
+     "means": "Your child may be able to measure a pulse.",
+     "next": "Ask, \"Why is the pulse the same thing as the heartbeat?\""
+    },
+    {
+     "see": "Feels nothing.",
+     "means": "Pressing too hard or in the wrong place is common.",
+     "next": "Press more lightly and move a little toward the thumb side, or let your child feel your pulse or put an ear on your chest."
+    },
+    {
+     "see": "Two counts differ by a few beats.",
+     "means": "That is usual. One more beat in 15 seconds is four more in a minute, and hearts change all the time.",
+     "next": "Count for a whole minute."
+    },
+    {
+     "see": "Worries that the number is wrong.",
+     "means": "Numbers differ a lot from person to person.",
+     "next": "Say, \"This is counting practice, not a test of health.\""
+    }
+   ],
+   "safety": "Feel the wrist only and leave the neck alone. If the heart races while your child is resting, or your child feels faint, call your child's doctor now.",
+   "values": {
+    "find the pulse on your own wrist, on the inside, below the thumb": "Find the pulse on the inside of your wrist, below the thumb",
+    "find the pulse on a grown-up's wrist, on the inside, below the thumb, if they say yes": "Ask a grown-up if you may find the pulse inside their wrist, below the thumb"
+   }
+  },
+  "heart-line": {
+   "title": "Draw a heart line",
+   "materials": "A clock or timer, paper and pencil, and squared paper if you have it.",
+   "setup": "Count the pulse for 15 seconds while sitting. Then your child can {move} for one minute at an easy pace. Count at once, then after 1, 2 and 3 minutes of sitting. Make a dot for each count and join the dots.",
+   "say": "First, \"Draw lightly how you think the line will go.\" After, ask, \"Where does it go up and down? Why does it not drop at once?\" Muscles that work need more oxygen, brought by blood, and after moving the body still has catching up to do. \"What would make the test fairer?\"",
+   "watch": [
+    {
+     "see": "Reads the line and links it with muscles and oxygen.",
+     "means": "Your child may see the heart as a pump that adjusts.",
+     "next": "Ask, \"How might the line look for a slower move?\""
+    },
+    {
+     "see": "The line hardly changes.",
+     "means": "An easy move can be too easy, or the count came late.",
+     "next": "Count straight away next time, or march with arms too."
+    },
+    {
+     "see": "Wants to go harder and harder.",
+     "means": "Your child likes to see it climb.",
+     "next": "Say, \"Easy pace is the test.\" Try another easy move."
+    },
+    {
+     "see": "Compares with someone else's numbers.",
+     "means": "Every heart has its own speed.",
+     "next": "Compare only the dots on one line."
+    },
+    {
+     "see": "Is out of breath for a while after moving, but can still talk.",
+     "means": "That is usual. The body is catching up.",
+     "next": "Sit and rest together, with no more counting until it eases. Next time choose a slower move or the sitting one. If it is not easier after some minutes of rest, call your child's doctor now. If your child struggles for air, follow the row about wheezing."
+    },
+    {
+     "see": "Wheezes or struggles for air, or has lips that look blue or gray with no crying fit just before.",
+     "means": "This is an illness rather than a feeling.",
+     "next": "Call 911 or your emergency number now for any of these: struggling for each breath; a very tight wheeze; barely able to speak or cry; blue or gray lips or face; hard to wake, passed out or stopped breathing; may have choked on something; or it began suddenly after a sting, a medicine or a food. Go to the emergency room now if the wheeze is loud, the ribs pull in with each breath, or it gets worse. For any other wheeze, call your child's doctor now. Use the medicine plan if your child has one."
+    }
+   ],
+   "safety": "Clear the floor, with no socks on a slippery floor. Keep an easy pace, so your child can still talk in sentences. A sitting version counts just as much. Stop if your child is dizzy, unwell or very short of breath, or if anything hurts. If a doctor limits your child's activity, follow the doctor's plan. For chest pain while moving, or a heart racing at rest, stop and call your child's doctor now. If your child passes out while moving or struggles for breath, call 911."
+  },
+  "fist-as-a-heart": {
+   "title": "Fist as a heart",
+   "materials": "A clock or timer.",
+   "setup": "Your child opens and closes one hand gently, about once a second. Say, \"{how}.\"",
+   "say": "\"How long until the hand gets tired?\" Stop as soon as it does. \"Your heart has done this since before you were born. How can it go on?\" It is a special muscle that hardly tires, and it relaxes for a moment between beats. {extra}",
+   "watch": [
+    {
+     "see": "Says the heart rests between beats, or is a special muscle.",
+     "means": "Your child may have a reason for how it goes on.",
+     "next": "Ask, \"What might happen if it did not relax in between?\""
+    },
+    {
+     "see": "Says the heart never rests.",
+     "means": "Nearly. It never stops for long, and it relaxes between squeezes.",
+     "next": "Open your hand slowly and say, \"This is when it fills up.\""
+    },
+    {
+     "see": "Squeezes as hard as possible.",
+     "means": "Your child takes it for a contest.",
+     "next": "Say, \"Soft and steady.\""
+    },
+    {
+     "see": "Asks, \"What if it stops?\"",
+     "means": "It is a real worry.",
+     "next": "Say calmly, \"Hearts keep going by themselves, also when you sleep. You do not have to think about it.\""
+    }
+   ],
+   "safety": "Stop when the hand feels tired or sore. Do not use a hand that is hurt.",
+   "values": {
+    "use the hand you write with": "Use the hand you write with",
+    "use the other hand and listen to someone read aloud": "Use the hand you do not write with, and listen to someone read aloud",
+    "then: about how many squeezes in one minute? 60": "Then ask, \"About how many squeezes in one minute?\" (About 60.)",
+    "then: did you forget to squeeze? the heart does not need reminding": "Then ask, \"Did you forget to squeeze?\" The heart does not need reminding."
+   }
+  },
+  "what-people-say-about-hearts": {
+   "title": "Heart sayings",
+   "materials": "Nothing needed.",
+   "setup": "Say, \"People often say: {say}.\"",
+   "say": "\"What is true in it, and what is not? How could you find out?\" One answer: {answer}.",
+   "watch": [
+    {
+     "see": "Finds what is true and what is not.",
+     "means": "Your child may be able to weigh a saying.",
+     "next": "Ask your child for another saying about the body."
+    },
+    {
+     "see": "Says it is all wrong.",
+     "means": "Your child hears only the mistake.",
+     "next": "Ask, \"Why might people say it, though?\""
+    },
+    {
+     "see": "Says it is all true.",
+     "means": "It is a common way of speaking.",
+     "next": "Ask, \"{check}\""
+    }
+   ],
+   "values": {
+    "it lies about in the middle, a little to the left; the beat is often felt best on the left": "it lies about in the middle, a little to the left, and the beat is often felt best on the left",
+    "the card heart is a sign; a real heart is about as big as its owner's fist and looks more like a lumpy cone": "the card heart is a sign, and a real heart is about as big as its owner's fist and more like a lumpy cone",
+    "a way to say very sad; feelings are made in the brain, and the heart goes on pumping": "it means very sad, but feelings are made in the brain, and the heart goes on pumping",
+    "it did not stop; a fright makes it beat faster and harder, so we notice it": "it did not stop, and a fright makes it beat faster and harder, so we notice it",
+    "what does a picture in a body book show?": "What does a picture in a body book show?",
+    "did the pumping stop?": "Did the pumping stop?",
+    "what would you feel at your wrist after a fright?": "What would you feel at your wrist after a fright?"
+   }
+  }
+ },
+ "lines": {
+  "speed": "What does the heart usually do now? Tap one. Then tap the check mark.",
+  "speed.up": "The body or brain asks for more blood, so the heart speeds up.",
+  "speed.down": "Your body needs less blood now, so the heart slows down."
+ }
+}

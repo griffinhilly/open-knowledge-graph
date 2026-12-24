@@ -1,0 +1,509 @@
+{
+ "topic": "what-makes-a-strong-structure",
+ "understand": {
+  "three": "shape, material and joins decide together; the weakest one gives way first",
+  "shape": "the same paper can be weak when flat and strong when folded or rolled, because it bends less easily",
+  "triangle": "a frame with loose corners leans over when it has four sides; one bar from corner to corner makes triangles and holds it still",
+  "forces": "some parts are squeezed, some are stretched; a rope can only be stretched",
+  "tip": "a wide foot and heavy things low down keep it from tipping",
+  "enough": "not falling down is not enough: it must not sag, sway or crack either",
+  "size": "bigger is not stronger: a bigger thing also has more weight of its own to carry"
+ },
+ "can": {
+  "forces": {
+   "claim": "recognize",
+   "does": "tells squeezed parts from stretched ones"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "finds the cause and the best single change"
+  },
+  "sheet": {
+   "claim": "produce",
+   "does": "tests what shape does to one sheet of paper"
+  },
+  "brace": {
+   "claim": "produce",
+   "does": "stops a frame from leaning with few bars"
+  },
+  "home": {
+   "claim": "transfer",
+   "does": "reads a piece of furniture as a structure"
+  }
+ },
+ "errors": {
+  "squeeze-or-stretch": {
+   "looks": "mixes up squeezing and stretching",
+   "suggests": "you cannot see it, only think it",
+   "next": "be the part: put your hands together, or pull them apart. what do you feel?"
+  },
+  "only-the-material": {
+   "looks": "wants a stronger material, though the shape or the join is to blame",
+   "suggests": "the most common idea",
+   "next": "ask: could the same stuff do it in another shape?"
+  },
+  "bigger-is-stronger": {
+   "looks": "makes it bigger or adds more",
+   "suggests": "may think of size as strength",
+   "next": "ask: and who carries the extra weight?"
+  },
+  "standing-is-enough": {
+   "looks": "takes it as good because it stands",
+   "suggests": "may not look for bending",
+   "next": "ask: would you put your best cup on it?"
+  },
+  "top-heavy": {
+   "looks": "puts weight or height on top",
+   "suggests": "may not think of tipping",
+   "next": "try it with a paper cup: heavy above, heavy below"
+  }
+ },
+ "lines": {
+  "force": "what happens to this part?",
+  "force.s": "something presses on it from both ends or both sides",
+  "force.p": "something pulls at both ends",
+  "str.frame": "which change helps most?",
+  "str.frame.why": "the corners can turn, so thick strips lean over just as well | the slanting strip makes two triangles, and a triangle cannot lean",
+  "str.tube": "what changed?",
+  "str.tube.why": "the same sheet, the same weight; in the tube the paper stands all around, far from the middle, and so it is hard to bend",
+  "str.joins": "what do you make better?",
+  "str.joins.why": "the weakest part gives way first, and here it was the tape",
+  "str.sag": "is it a good shelf?",
+  "str.sag.why": "things slide to the middle and the board may crack later | move the supports closer or take a stiffer board",
+  "str.tip": "what helps most?",
+  "str.tip.why": "it does not break, it tips | wide below and light above makes it stand better",
+  "str.books": "where do the heaviest books go?",
+  "str.books.why": "low weight makes it harder to tip | a tall case can still fall on a climbing child, so a grown-up fastens it to the wall",
+  "str.twice": "why?",
+  "str.twice.why": "twice as long, wide and thick makes it eight times as heavy | it did not get eight times as strong",
+  "str.rope": "could the same rope stand under a roof and hold that up?",
+  "str.rope.why": "push on a rope and it folds | a post under a roof gets squeezed, so it must be stiff",
+  "str.plank": "how could the same ruler sag less?",
+  "str.plank.why": "higher from top to bottom means harder to bend | that is why beams in floors stand on their narrow side"
+ },
+ "tasks": [
+  {
+   "id": "squeezed-or-stretched",
+   "can": "forces",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "force",
+    "groups": {
+     "s": "It gets squeezed",
+     "p": "It gets stretched"
+    },
+    "items": [
+     {
+      "t": "The leg of a chair while you sit on it",
+      "g": "s",
+      "e": {
+       "p": "squeeze-or-stretch"
+      }
+     },
+     {
+      "t": "The bottom block of a tower",
+      "g": "s",
+      "e": {
+       "p": "squeeze-or-stretch"
+      }
+     },
+     {
+      "t": "A stone pillar under a bridge",
+      "g": "s",
+      "e": {
+       "p": "squeeze-or-stretch"
+      }
+     },
+     {
+      "t": "A crutch while somebody leans on it",
+      "g": "s",
+      "e": {
+       "p": "squeeze-or-stretch"
+      }
+     },
+     {
+      "t": "The sole of your shoe while you stand",
+      "g": "s",
+      "e": {
+       "p": "squeeze-or-stretch"
+      }
+     },
+     {
+      "t": "The leg of a table full of books",
+      "g": "s",
+      "e": {
+       "p": "squeeze-or-stretch"
+      }
+     },
+     {
+      "t": "The stones at the foot of an old wall",
+      "g": "s",
+      "e": {
+       "p": "squeeze-or-stretch"
+      }
+     },
+     {
+      "t": "A pillow under your head",
+      "g": "s",
+      "e": {
+       "p": "squeeze-or-stretch"
+      }
+     },
+     {
+      "t": "An egg carton at the bottom of a stack",
+      "g": "s",
+      "e": {
+       "p": "squeeze-or-stretch"
+      }
+     },
+     {
+      "t": "The post in the middle of a tent, under the cloth",
+      "g": "s",
+      "e": {
+       "p": "squeeze-or-stretch"
+      }
+     },
+     {
+      "t": "The ropes of a swing with somebody on it",
+      "g": "p",
+      "e": {
+       "s": "squeeze-or-stretch"
+      }
+     },
+     {
+      "t": "A leash when the dog runs ahead",
+      "g": "p",
+      "e": {
+       "s": "squeeze-or-stretch"
+      }
+     },
+     {
+      "t": "The chain of a hanging lamp",
+      "g": "p",
+      "e": {
+       "s": "squeeze-or-stretch"
+      }
+     },
+     {
+      "t": "The strap of a full shoulder bag",
+      "g": "p",
+      "e": {
+       "s": "squeeze-or-stretch"
+      }
+     },
+     {
+      "t": "The cables from which a bridge hangs",
+      "g": "p",
+      "e": {
+       "s": "squeeze-or-stretch"
+      }
+     },
+     {
+      "t": "A fishing line with a fish on it",
+      "g": "p",
+      "e": {
+       "s": "squeeze-or-stretch"
+      }
+     },
+     {
+      "t": "The string of a kite in the wind",
+      "g": "p",
+      "e": {
+       "s": "squeeze-or-stretch"
+      }
+     },
+     {
+      "t": "A clothesline full of wet towels",
+      "g": "p",
+      "e": {
+       "s": "squeeze-or-stretch"
+      }
+     },
+     {
+      "t": "The rope in a tug-of-war",
+      "g": "p",
+      "e": {
+       "s": "squeeze-or-stretch"
+      }
+     },
+     {
+      "t": "The wire that holds a picture on its nail",
+      "g": "p",
+      "e": {
+       "s": "squeeze-or-stretch"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-change",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "str",
+    "items": [
+     {
+      "id": "frame",
+      "show": "Four strips of cardboard are pinned into a square, with one pin at each corner. It leans over flat.",
+      "a": "One more strip from corner to corner",
+      "no": {
+       "Four strips that are twice as thick": "only-the-material",
+       "A bigger square": "bigger-is-stronger"
+      }
+     },
+     {
+      "id": "tube",
+      "show": "A flat sheet of paper cannot stand and carry a book. Rolled into a tube it can.",
+      "a": "The rolled shape bends less easily",
+      "no": {
+       "Rolled paper is made of stronger stuff than flat paper": "only-the-material",
+       "There is more paper now": "only-the-material"
+      }
+     },
+     {
+      "id": "joins",
+      "show": "The sticks of a bridge are all whole. The tape between them tore.",
+      "a": "The joins",
+      "no": {
+       "The sticks: use thicker ones, of a much harder wood": "only-the-material",
+       "The length": "bigger-is-stronger"
+      }
+     },
+     {
+      "id": "sag",
+      "show": "A shelf holds all the books and does not fall. In the middle it hangs down like a smile.",
+      "a": "Not yet, because it bends too much",
+      "no": {
+       "Yes, since it did not fall down": "standing-is-enough",
+       "Yes, and it can take even more books in the middle": "standing-is-enough"
+      }
+     },
+     {
+      "id": "tip",
+      "show": "A tall, narrow tower of cans tips over at every bump of the table.",
+      "a": "A wider foot",
+      "no": {
+       "A heavy can right on top, to press it all down": "top-heavy",
+       "One can more": "bigger-is-stronger"
+      }
+     },
+     {
+      "id": "books",
+      "show": "You fill a bookcase that is fastened to the wall.",
+      "a": "On the lowest shelf",
+      "no": {
+       "On the top shelf, where they press everything down": "top-heavy",
+       "All of them on one side": "top-heavy"
+      }
+     },
+     {
+      "id": "twice",
+      "show": "You build a cardboard bridge again, twice as long, wide and thick. The new one sags more under its own weight.",
+      "a": "It got much heavier, and that weight counts too",
+      "no": {
+       "The cardboard was worse this time": "only-the-material",
+       "That cannot be, because big things are strong": "bigger-is-stronger"
+      }
+     },
+     {
+      "id": "rope",
+      "show": "A rope holds up a swing very well.",
+      "a": "No, a rope can pull but not push",
+      "no": {
+       "Yes, if you take one that is thick enough": "only-the-material",
+       "Yes, if it is long": "bigger-is-stronger"
+      }
+     },
+     {
+      "id": "plank",
+      "show": "A long, flat ruler lies across a gap. A small bag hangs from its middle and makes it sag.",
+      "a": "Turned so that it stands on its narrow edge",
+      "no": {
+       "It cannot, because the material stays the same": "only-the-material",
+       "Turned upside down": "only-the-material"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-sheet-many-shapes",
+   "can": "sheet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a round tube of half a sheet, as high as a hand",
+      "b": "a tube with four corners, of the other half and just as high",
+      "usual": "the round one often carries more; the other folds at a flat side first"
+     },
+     {
+      "a": "a wide tube of half a sheet, the paper round only once",
+      "b": "a narrow tube of the other half, just as high, the paper round twice",
+      "usual": "the narrow one often carries more, since its wall is two layers thick; it tips sooner, so load the middle"
+     },
+     {
+      "a": "one round tube of half a sheet, as high as a hand",
+      "b": "two round tubes, each made of half of the other half, just as high",
+      "usual": "with the same amount of paper, the two often carry more and stand more safely"
+     }
+    ]
+   },
+   "materials": "sheets of the same thin paper, each cut in half across | some pages of newspaper cut to the same size, for new tubes if all the books stay up | tape | a ruler | a square of stiff cardboard as a roof | about ten thin paperback books or magazines, alike",
+   "setup": "your child makes A, {a}, and B, {b}; tape the whole seam | both stand on a firm table, away from the edge",
+   "ask": "bet: which one carries more? | lay the cardboard on top, then one book at a time, flat and in the middle; let go slowly, count to five | write how many it carried before it gave way; the stack stays lower than a hand is long | where did it fold first? | build each one again and test again | usual result: {usual} | ask: same paper: so what made the difference?",
+   "watch": [
+    {
+     "see": "points at the fold where it began",
+     "means": "looks for the cause",
+     "next": "ask: how could you help just that place?"
+    },
+    {
+     "see": "the stack slides off before the tube fails",
+     "means": "the load stood crooked",
+     "next": "that test does not count; middle, slowly"
+    },
+    {
+     "see": "another result than ours",
+     "means": "seams, dents and crooked edges matter",
+     "next": "test each once more; do they agree?"
+    },
+    {
+     "see": "wants thicker paper",
+     "means": "thinks of the material",
+     "next": "say: same paper is the rule; what else can you change?"
+    }
+   ],
+   "safety": "loads low over a table, never over feet; hands and faces to the side, nobody leans over it; stop when it starts to bend | thin paperbacks or magazines, no heavy or hard-edged books | scissors with round tips: sitting down, blades closed in the palm when carried, a grown-up in the room | small brothers and sisters not at the table"
+  },
+  {
+   "id": "stop-the-leaning",
+   "can": "brace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "frame": "a square of four strips",
+      "few": "one slanting strip is enough"
+     },
+     {
+      "frame": "a house shape: a square of four strips, and two more for a roof on top",
+      "few": "one slanting strip in the square is enough; the roof is a triangle already"
+     },
+     {
+      "frame": "a ladder of two squares side by side, made of seven strips",
+      "few": "two slanting strips, one for each square"
+     }
+    ]
+   },
+   "materials": "strips of stiff cardboard, one finger wide, some longer ones for the slants | paper fasteners | a sheet of paper to bet on",
+   "setup": "you make a hole near each end of the strips | your child joins {frame} with one fastener at each corner, not too tight | the frame stays flat on the table",
+   "ask": "push gently at a corner: do the strips bend, or do the corners turn? | ask: how few strips would stop the leaning, and where? bet and draw it | lay a longer strip from corner to corner, mark where the two fasteners are, you make the holes there, open the two fasteners and put them through; push again | for you: {few} | ask: where have you seen slanting bars? gates, cranes, shelves, bicycles",
+   "watch": [
+    {
+     "see": "adds one slant and it is stiff",
+     "means": "has found the triangle",
+     "next": "ask: does it matter which of the two corners you join?"
+    },
+    {
+     "see": "adds strips that lie level or upright",
+     "means": "more, but no triangle",
+     "next": "push again: which shapes are still four-sided?"
+    },
+    {
+     "see": "tightens the fasteners",
+     "means": "clever: stiff corners help as well",
+     "next": "say: that is another way, as in a door frame; now with loose ones"
+    },
+    {
+     "see": "the cardboard bends",
+     "means": "too soft",
+     "next": "double the strips"
+    }
+   ],
+   "safety": "paper fasteners: choking risk for a child under 3 or one who mouths things; sharp ends: a grown-up makes the holes, fasteners put away after | scissors with round tips: sitting down, blades closed in the palm when carried, a grown-up in the room"
+  },
+  {
+   "id": "read-the-furniture",
+   "can": "home",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a kitchen chair",
+      "look": "legs squeezed; seat bends a little; bars between the legs keep them from spreading; joins with glue or screws"
+     },
+     {
+      "thing": "a shelf on the wall",
+      "look": "board bends; the wall brackets make a triangle: the slanting part gets squeezed, the top screws are pulled"
+     },
+     {
+      "thing": "a drying rack or an ironing board, already set up by you",
+      "look": "crossed legs squeezed, a strap or a catch keeps them from sliding apart"
+     }
+    ]
+   },
+   "materials": "{thing} | paper and pencil",
+   "setup": "nobody sits, leans or climbs on it now | your child sits in front of it with paper",
+   "ask": "draw {thing} with few lines | color: one color for parts that get squeezed, another for parts that get stretched | mark the joins with dots | for you: {look} | ask: where would it give way first if it were made of cardboard? how would you help that place? | ask: what must it do besides not falling?",
+   "watch": [
+    {
+     "see": "finds the place and says why",
+     "means": "thinks of shape, stuff and joins together",
+     "next": "ask: which of the three would you change first?"
+    },
+    {
+     "see": "says a part does nothing",
+     "means": "good question",
+     "next": "ask: what would happen without it? only think"
+    },
+    {
+     "see": "colors everything as squeezed",
+     "means": "stretching is hard to see",
+     "next": "be the part: arms out, somebody pulls gently at your hands"
+    },
+    {
+     "see": "wants to test it",
+     "means": "wants to know",
+     "next": "say: we test models of cardboard, never furniture"
+    }
+   ],
+   "safety": "look only: no climbing, hanging, rocking or loading | tall shelves and chests: a grown-up fastens them to the wall | folding things pinch: a grown-up opens and closes them | pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "more shapes, arches and domes": "shapes-in-structures",
+  "bridges and towers as projects": "building-bridges, building-towers"
+ },
+ "sources": [
+  "https://www.teachengineering.org/lessons/view/cub_trusses_lesson01",
+  "https://letstalkscience.ca/volunteer-hands-on-activities/cylinders-and-shapes-grade-3 (summary only)",
+  "https://science.anu.edu.au/columns-experiment-science-strong-shapes (summary only)"
+ ]
+}

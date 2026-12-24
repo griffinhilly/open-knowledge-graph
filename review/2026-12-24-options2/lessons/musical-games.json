@@ -1,0 +1,17 @@
+{
+ "id": "musical-games",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"A game where nobody may make a sound\", \"A game that uses music, singing, or sounds\", \"A game that needs a ball\", \"A game that is only for adults\"]",
+   "new": "  options: [\"A game where nobody may make a sound\", \"A game that uses music, singing, or sounds\", \"A game that needs a ball\", \"A game that is only for grown-ups to play\"]",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"Nothing at all\", \"Listening for a signal, keeping a beat, and taking turns\", \"Only how to be loud\", \"Only how to run fast\"]",
+   "new": "  options: [\"Nothing at all\", \"Listening for a signal, keeping a beat, and taking turns\", \"Only how to be as loud as you can, all of the time\", \"Only how to run fast\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "title": "Keeping friends",
+ "intro": "Your child is learning that friendships are kept by small things done again, such as asking, remembering, making time and listening. Friends need room too, and somebody who hurts or scares your child again and again is something to tell a grown-up about, not something for your child to mend.",
+ "errors": {
+  "leaves-it-to-the-friend": {
+   "means": "Your child may fear a no.",
+   "next": "Ask, \"What if the friend is waiting too?\""
+  },
+  "keeps-score": {
+   "means": "Your child may have felt used.",
+   "next": "Ask, \"Did it feel good while you did it?\""
+  },
+  "holds-on-too-tight": {
+   "means": "Your child may be afraid of losing the friend.",
+   "next": "Ask, \"How would that be for the friend?\""
+  }
+ },
+ "tasks": {
+  "the-small-thing": {
+   "title": "The small thing",
+   "about": "This checks whether your child can find the small thing that keeps a friendship going."
+  },
+  "the-first-words": {
+   "title": "The first words",
+   "materials": "Nothing.",
+   "setup": "Say, \"{story} Now it is quiet between them.\" Your child is {who}, and you are the friend.",
+   "say": "Ask, \"Who should speak first?\" Anybody may. It need not be the one who was wrong. Your child tries the first sentence, spoken, written or drawn. You answer twice: first {a}, then {b}. One way to begin: {way} Ask, \"What if the friend does not want to yet?\" Your child can say, \"All right, I am here when you want to.\" Then they wait and do something else.",
+   "watch": [
+    {
+     "see": "Begins with something small and true.",
+     "means": "Your child may know how to open a door.",
+     "next": "Ask, \"What comes after hello?\""
+    },
+    {
+     "see": "Explains at once who was right.",
+     "means": "Your child is still in the quarrel.",
+     "next": "Say, \"That can come later. What could be the very first sentence?\""
+    },
+    {
+     "see": "Says sorry for everything, also for what the friend did.",
+     "means": "Your child may be afraid to lose the friend.",
+     "next": "Ask, \"Which part was yours?\" Only that one."
+    },
+    {
+     "see": "Says, \"I will never be the first.\"",
+     "means": "Your child may be hurt.",
+     "next": "Say, \"You need not be.\" Ask, \"How would you notice that the friend wants to?\""
+    },
+    {
+     "see": "Speaks of a friend who hurts them again and again.",
+     "means": "This is not a quarrel.",
+     "next": "Stop the game. Say, \"That is not yours to mend.\" Listen. If it happens at school, talk to the school."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use this only for everyday quarrels. Nobody is made to say sorry, to forgive or to be friends again. If somebody hurts or scares a child, a grown-up steps in.",
+   "values": {
+    "I laughed at your song; that was mean, and I am sorry": "\"I laughed at your song. That was mean, and I am sorry.\"",
+    "I do not want to go on like this; shall we take turns?": "\"I do not want to go on like this. Shall we take turns?\"",
+    "I heard about the pool, and I was sad; can you tell me how it was?": "\"I heard about the pool, and I was sad. Can you tell me how it was?\""
+   }
+  },
+  "keep-it-or-tell-it": {
+   "title": "Keep it or tell it?",
+   "materials": "Nothing.",
+   "setup": "You do the talking, and this is no quiz. Say, \"Friends tell each other things. Most of them stay between you. Some are too heavy for a child, and then a promise does not count.\"",
+   "say": "Say, \"Here is one: {thing}.\" Ask, \"Keep it, or tell a grown-up? What makes you think so?\" One answer: {answer}. Then ask, \"What could you say to the friend?\" One way: {say} Say, \"Telling to get help is not telling tales. If the first grown-up does not help, tell the next one.\"",
+   "watch": [
+    {
+     "see": "Asks, \"Is somebody hurt or in danger?\"",
+     "means": "Your child has the right question.",
+     "next": "Ask, \"Whom would you go to, at school and at home?\""
+    },
+    {
+     "see": "Wants to keep every promise.",
+     "means": "Your child keeps faith with friends.",
+     "next": "Say, \"That is a good thing in you. With danger, the friend matters more than the promise.\""
+    },
+    {
+     "see": "Would tell everything.",
+     "means": "Your child wants to be on the safe side.",
+     "next": "Say, \"A crush or a bad mark belongs to the friend. Ask first, 'May I tell somebody?'\""
+    },
+    {
+     "see": "Becomes quiet, or asks, \"What if it is true?\"",
+     "means": "Your child may know something.",
+     "next": "Stay calm. Say, \"You can tell me. I will not be angry, and I will help.\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "Says they want to die, or want to hurt themselves.",
+     "means": "Some young children do say this. It does not always mean what an adult would mean. Always take it seriously, also when it seems a joke.",
+     "next": "If your child has hurt themselves or is in danger now, call 911 or go to the emergency room now. If your child may have swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if your child is hard to wake, has a seizure or struggles to breathe. Then stay calm and keep your child with you. Do not leave your child alone. Say, \"I am glad you told me. I will help you.\" Ask once, calmly, in plain words: \"What do you mean? What made you feel like that?\" Do not say, \"You do not mean that.\" In the US, call or text 988, day or night, for advice as a parent or carer. Call your child's doctor today. With your child beside you, or with another grown-up's help, put out of reach all medicines, cleaning products, sharp things, cords, ropes and belts. Guns: keep them out of the home if possible. If not, keep them unloaded and locked, with the bullets locked apart."
+    }
+   ],
+   "safety": "Use made-up friends. Your child is never blamed for having kept something.",
+   "values": {
+    "I will not tell; good that you told me": "\"I will not tell. It is good that you told me.\"",
+    "that is too big for the two of us; I am going to get help, come with me; it is not your fault": "\"That is too big for the two of us. I am going to get help. Come with me. It is not your fault.\"",
+    "I like it; I will not show it to anyone unless you say so": "\"I like it. I will not show it to anyone unless you say so.\"",
+    "I am glad that you told me; I will get somebody who can help": "\"I am glad that you told me. I will get somebody who can help.\"",
+    "nothing to Finn; and to the others: I can keep it until Friday": "Say nothing to Finn. To the others say, \"I can keep it until Friday.\"",
+    "tell a grown-up at once, today, also if you promised not to; stay with her if you can; the grown-up, or you, can call or text 988 day and night; 911 if it is happening now": "tell a grown-up at once, today, also if you promised not to. Stay with her if you can. The grown-up, or you, can call or text 988, day or night. Call 911 if it is happening now"
+   }
+  },
+  "it-is-different-now": {
+   "title": "It is different now",
+   "materials": "Nothing.",
+   "setup": "Say, \"{story}\"",
+   "say": "Ask, \"What could be the reasons?\" Find three in which nobody is bad. Some: {why}. Ask, \"What can {who} do, and what can {who} not change?\" Say, \"{who} may be sad about it, also if nobody did anything wrong.\" Ask, \"Is there a way of being friends that is smaller than before?\" Some answers: a wave, a card, one game a month.",
+   "watch": [
+    {
+     "see": "Finds reasons that blame nobody.",
+     "means": "Your child may see that friendships move.",
+     "next": "Ask, \"Have you ever had more or less time for somebody?\" No names are needed."
+    },
+    {
+     "see": "Says the friend does not like {who} anymore.",
+     "means": "That is how it can feel.",
+     "next": "Say, \"That is one possible reason.\" Ask, \"Which others are there? How could {who} find out?\""
+    },
+    {
+     "see": "Says {who} must try harder.",
+     "means": "Your child thinks it can be earned.",
+     "next": "Say, \"You can offer, and the other one may choose.\""
+    },
+    {
+     "see": "Tells of a friend who is gone.",
+     "means": "It may still hurt.",
+     "next": "Listen and do not promise a new friend. Ask, \"What do you miss most?\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Do not say, \"You will soon find a better one.\""
+  },
+  "one-small-thing": {
+   "title": "One small thing",
+   "materials": "Nothing, or paper and a pencil.",
+   "setup": "Do this only if your child would like to do something for a friend. A time could be {when}.",
+   "say": "Ask, \"Is there somebody you would like to do a small thing for?\" Let your child find it. If your child wants an idea: {idea}. It need not cost anything. Afterward ask only, \"How was it for you?\" Do not ask, \"And what did you get back?\"",
+   "watch": [
+    {
+     "see": "Finds something that fits the friend.",
+     "means": "Your child is thinking of what the other one likes.",
+     "next": "Let your child do it in their own way."
+    },
+    {
+     "see": "Thinks of something big.",
+     "means": "Your child wants to be sure that it counts.",
+     "next": "Say, \"Small is fine. It can be done again.\""
+    },
+    {
+     "see": "Has nobody in mind.",
+     "means": "It may be so today.",
+     "next": "Leave it for now. Making friends has small first steps on its own page. If your child is often alone, or says that nobody wants to play, listen, and ask the teacher what they see at recess."
+    },
+    {
+     "see": "Is let down because nothing came back.",
+     "means": "Your child had hoped for something.",
+     "next": "Say, \"That stings. It was kind all the same.\" Watch whether it is always one side."
+    }
+   ],
+   "safety": "Your child gives no home address, photo or phone number to people they know only online.",
+   "values": {
+    "at the weekend": "on the weekend"
+   }
+  }
+ },
+ "lines": {
+  "small.moved": "What helps the friendship to go on? Tap one. Then tap the check mark.",
+  "small.moved.why": "A small sign says, \"I think of you.\" He can answer when he has time.",
+  "small.choir": "What helps the friendship to go on? Tap one. Then tap the check mark.",
+  "small.choir.why": "She keeps the choir, and you keep each other.",
+  "small.visits": "What helps the friendship to go on? Tap one. Then tap the check mark.",
+  "small.visits.why": "Maybe he only needs to be asked. Maybe he is not allowed to. Asking finds out.",
+  "small.again": "What helps the friendship to go on? Tap one. Then tap the check mark.",
+  "small.again.why": "Some things need to be told more than once.",
+  "small.sam": "What helps the friendship to go on? Tap one. Then tap the check mark.",
+  "small.sam.why": "A friend may have other friends. That by itself takes nothing from you.",
+  "small.bday": "What helps the friendship to go on? Tap one. Then tap the check mark.",
+  "small.bday.why": "Late and honest is better than a silence that she has to guess about.",
+  "small.chess": "What helps the friendship to go on? Tap one. Then tap the check mark.",
+  "small.chess.why": "You need not like it as much. Asking shows that you care about what he does.",
+  "small.ill": "What helps the friendship to go on? Tap one. Then tap the check mark.",
+  "small.ill.why": "Somebody who is ill is easily forgotten. A small sign helps.",
+  "small.pen": "What helps the friendship to go on? Tap one. Then tap the check mark.",
+  "small.pen.why": "He has put it right. Now it can be over."
+ }
+}

@@ -1,0 +1,436 @@
+{
+ "topic": "basic-hand-tools",
+ "understand": {
+  "fit": "each tool does one thing: drive, turn, grip, measure, check | the tip or the jaws must fit",
+  "force": "slipping means the fit is wrong, not that you need more force",
+  "level": "a level shows whether something is level or plumb; the bubble goes to the high side",
+  "safe": "safety glasses; scrap first; no nail straight above or below an outlet or switch"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "picks the tool for a job"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "finds why a job went wrong"
+  },
+  "use": {
+   "claim": "produce",
+   "does": "shows on a model why the tool must fit"
+  },
+  "level": {
+   "claim": "transfer",
+   "does": "reads a level and checks the level itself"
+  }
+ },
+ "errors": {
+  "more-is-better": {
+   "looks": "chooses more force, more product or more water",
+   "suggests": "may think more always works better",
+   "next": "ask: what does the extra push do to the nail, the screw or the nut?"
+  },
+  "wrong-tool": {
+   "looks": "picks a tool that slips or crushes",
+   "suggests": "may only look at whether it touches",
+   "next": "ask: does the tool fill the slot or hold two flat sides?"
+  },
+  "skips-a-step": {
+   "looks": "starts before finding out what is there",
+   "suggests": "may be in a hurry to see a result",
+   "next": "ask: what should you find out before you start?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "chooses a thing that is close to the right one",
+   "suggests": "may mix up two names",
+   "next": "look at pictures of both, side by side"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look at a picture together and ask what it does"
+  }
+ },
+ "lines": {
+  "tool": "which tool does this job?",
+  "tool.why": "each tool is shaped for one kind of push, turn, grip or reading | pick the one made for this job",
+  "wrong.slip": "what is the likely cause?",
+  "wrong.slip.why": "a tip that is too small, or of the other kind, cannot fill the slot | it slips and chews the metal",
+  "wrong.nut": "what should have been used?",
+  "wrong.nut.why": "pliers touch only small parts of the nut and slide over its corners | a wrench holds two flat sides",
+  "wrong.split": "what would help most?",
+  "wrong.split.why": "a thick nail near an end pushes the wood apart | thinner, and farther in, puts less strain on it",
+  "wrong.bent": "what is the better next step?",
+  "wrong.bent.why": "blows on a bent nail bend it further | a grown-up pulls it and starts straight with light taps",
+  "wrong.knife": "what is the main danger?",
+  "wrong.knife.why": "a blade is not made to be twisted | it can slip or snap close to the other hand",
+  "wrong.bubble": "which end should go up?",
+  "wrong.bubble.why": "the bubble is lighter than the liquid and goes to the higher end | so the other end is low",
+  "wrong.wall": "what should the grown-up do?",
+  "wrong.wall.why": "wires often run up or down from an outlet, and a nail can hit one | choose another place",
+  "wrong.chip": "what was missing?",
+  "wrong.chip.why": "chips fly from nails, screws and wood, and an eye has no second chance",
+  "tool.hammer": "a hammer has a heavy head to drive nails and a claw to pull them out",
+  "tool.flat": "one straight slot needs one flat blade that fills it",
+  "tool.cross": "a cross in the screw needs a cross-shaped tip: a Phillips screwdriver",
+  "tool.wrench": "a nut or a hex bolt has flat sides | the jaws of the wrench hold two of them",
+  "tool.pliers": "long thin jaws reach into narrow places and hold or bend small things",
+  "tool.tape": "this asks how long or how wide | a tape measure gives the number",
+  "tool.level": "this asks whether something is straight | the bubble in a level shows it"
+ },
+ "tasks": [
+  {
+   "id": "which-tool",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "matchUp",
+   "params": {
+    "ask": "tool",
+    "pairs": [
+     {
+      "q": "drive a nail into wood",
+      "a": "hammer",
+      "near": [
+       "adjustable wrench"
+      ],
+      "w": "hammer"
+     },
+     {
+      "q": "pull out a bent nail with the claw",
+      "a": "hammer",
+      "near": [
+       "adjustable wrench"
+      ],
+      "w": "hammer"
+     },
+     {
+      "q": "turn a screw with one straight slot",
+      "a": "flathead screwdriver",
+      "near": [
+       "Phillips screwdriver"
+      ],
+      "w": "flat"
+     },
+     {
+      "q": "drive the screw whose head has a single line across it",
+      "a": "flathead screwdriver",
+      "near": [
+       "Phillips screwdriver"
+      ],
+      "w": "flat"
+     },
+     {
+      "q": "turn a screw with a cross in its head",
+      "a": "Phillips screwdriver",
+      "near": [
+       "flathead screwdriver"
+      ],
+      "w": "cross"
+     },
+     {
+      "q": "fit a tip shaped like a plus sign into a screw",
+      "a": "Phillips screwdriver",
+      "near": [
+       "flathead screwdriver"
+      ],
+      "w": "cross"
+     },
+     {
+      "q": "tighten a six-sided nut",
+      "a": "adjustable wrench",
+      "near": [
+       "needle-nose pliers"
+      ],
+      "w": "wrench"
+     },
+     {
+      "q": "loosen a large hex bolt",
+      "a": "adjustable wrench",
+      "near": [
+       "needle-nose pliers"
+      ],
+      "w": "wrench"
+     },
+     {
+      "q": "bend a loop in a thin wire",
+      "a": "needle-nose pliers",
+      "near": [
+       "adjustable wrench"
+      ],
+      "w": "pliers"
+     },
+     {
+      "q": "hold a tiny part in a narrow gap",
+      "a": "needle-nose pliers",
+      "near": [
+       "adjustable wrench"
+      ],
+      "w": "pliers"
+     },
+     {
+      "q": "find out whether a new shelf will fit the wall",
+      "a": "tape measure",
+      "near": [
+       "level"
+      ],
+      "w": "tape"
+     },
+     {
+      "q": "mark a board at 24 inches",
+      "a": "tape measure",
+      "near": [
+       "level"
+      ],
+      "w": "tape"
+     },
+     {
+      "q": "see whether a shelf slopes",
+      "a": "level",
+      "near": [
+       "tape measure"
+      ],
+      "w": "level"
+     },
+     {
+      "q": "check that a door frame stands straight up",
+      "a": "level",
+      "near": [
+       "tape measure"
+      ],
+      "w": "level"
+     },
+     {
+      "q": "find out whether a couch fits through a door",
+      "a": "tape measure",
+      "near": [
+       "level"
+      ],
+      "w": "tape"
+     },
+     {
+      "q": "show whether a picture hangs crooked",
+      "a": "level",
+      "near": [
+       "tape measure"
+      ],
+      "w": "level"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-went-wrong",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "wrong",
+    "items": [
+     {
+      "id": "slip",
+      "show": "A screwdriver keeps jumping out of the screw. The slot is getting ragged.",
+      "a": "The tip does not fit the screw",
+      "no": {
+       "The screw has to be hammered in": "wrong-tool",
+       "The arm is too weak": "more-is-better"
+      }
+     },
+     {
+      "id": "nut",
+      "show": "Someone turned a nut with pliers. Now its corners are round.",
+      "a": "A wrench closed snugly on the flat sides",
+      "no": {
+       "The same pliers, squeezed much harder than before": "more-is-better",
+       "A flathead screwdriver": "wrong-tool"
+      }
+     },
+     {
+      "id": "split",
+      "show": "A thick nail near the end of a thin board split the wood.",
+      "a": "A thinner nail, farther from the end",
+      "no": {
+       "A heavier hammer": "more-is-better",
+       "Faster blows with the same hammer and nail": "more-is-better"
+      }
+     },
+     {
+      "id": "bent",
+      "show": "A nail bends halfway in.",
+      "a": "A grown-up pulls it out and starts a new one",
+      "no": {
+       "Hit it harder until the rest goes in": "more-is-better",
+       "Push it straight with a screwdriver": "wrong-tool"
+      }
+     },
+     {
+      "id": "knife",
+      "show": "Someone turns a screw with a kitchen knife.",
+      "a": "The blade slips into a hand",
+      "no": {
+       "The screw turns too fast": "does-not-know-it-yet",
+       "The knife gets a little warm from it": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "bubble",
+      "show": "On a shelf, the bubble in the level sits to the right of the lines.",
+      "a": "The left end",
+      "no": {
+       "The right end": "does-not-know-it-yet",
+       "Neither end, it is level already": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "wall",
+      "show": "A grown-up wants to hang a picture. The spot is right above an outlet.",
+      "a": "Choose a spot off to the side",
+      "no": {
+       "Use a longer nail": "more-is-better",
+       "Tap gently and see what happens": "skips-a-step"
+      }
+     },
+     {
+      "id": "chip",
+      "show": "A chip of metal flies past a grown-up's face during hammering.",
+      "a": "Safety glasses",
+      "no": {
+       "A heavier hammer": "more-is-better",
+       "A tighter grip on the handle": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-tries-on-scrap",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "playdough, stiff cardboard and scissors with blunt tips",
+      "model": "a thick round of dough is the screw head, and strips of cardboard are the screwdrivers",
+      "steps": "press a slot across the dough, cut one strip as wide as the slot and one half as wide, then turn the dough with each",
+      "look": "the wide strip fills the slot and turns it, and the narrow one chews the edges"
+     },
+     {
+      "things": "playdough and two flat pieces of stiff cardboard",
+      "model": "dough shaped with six flat sides is the nut, and the two pieces are the jaws of a wrench",
+      "steps": "hold two flat sides snugly between the pieces and turn, then pinch two corners with your fingertips and turn",
+      "look": "the flat sides hold, and the corners go round"
+     },
+     {
+      "things": "playdough and a paper drinking straw",
+      "model": "a flat bar of dough is the board, and the straw is a thick nail",
+      "steps": "push the straw straight down in the middle, then push it down close to the end",
+      "look": "near the end the dough splits, and in the middle it holds"
+     }
+    ]
+   },
+   "materials": "You need {things}. The dough is shop-bought or made from a recipe that cooks it.",
+   "setup": "This is a model on a table: {model}.",
+   "ask": "Do it slowly: {steps}. Then look. Ask, \"What happened, and why?\" The answer: {look}. Then ask, \"Which real tool is this about, and what would a grown-up do when it slips?\" Stop and change the size or the angle, not push harder.",
+   "watch": [
+    {
+     "see": "Says that the one that fits does the job.",
+     "means": "Your child may see that fit matters more than force.",
+     "next": "Ask, \"Which other tool has to fit?\""
+    },
+    {
+     "see": "Pushes harder when it slips.",
+     "means": "Most people do that.",
+     "next": "Ask, \"What did the extra push do to the dough?\""
+    },
+    {
+     "see": "The piece is spoiled.",
+     "means": "This is what a model is for.",
+     "next": "Smooth the dough and start again."
+    }
+   ],
+   "safety": "Use child-safe scissors with blunt tips, sitting down. The dough is not for eating. Never use dough made with raw flour, because it can carry germs. Check for wheat allergy, keep the dough from pets, because of the salt, and wash hands after. Small pieces are a choking risk for a child under 3 or one who mouths things. Real tools are for a grown-up."
+  },
+  {
+   "id": "read-the-bubble",
+   "can": "level",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "a table top",
+      "how": "lying along the table",
+      "judge": "if it slopes, a grown-up puts folded paper under the low legs until the bubble is centered"
+     },
+     {
+      "place": "an empty shelf at chest height",
+      "how": "lying along the shelf",
+      "judge": "if it slopes, write down which end is low; take nothing apart today"
+     },
+     {
+      "place": "the side of a door frame",
+      "how": "standing upright, using the bubble tube that lies across",
+      "judge": "if it leans, say which way the top leans; many old frames do"
+     },
+     {
+      "place": "the floor in the middle of a room",
+      "how": "lying flat, first along the room and then across",
+      "judge": "if it slopes a little, that is common in an old house; mark the direction on a sketch"
+     }
+    ]
+   },
+   "materials": "a level; a phone app will do for a first look, less exactly | a paper and pencil",
+   "setup": "guess first by eye: is it straight? which end is high? | then set the level on {place}, {how}",
+   "ask": "read the bubble | turn the level end for end in the same place and read again: a good level says the same both times | {judge} | say: the bubble goes to the high side; how do you know? answer: it is lighter than the liquid around it",
+   "watch": [
+    {
+     "see": "reads the same after turning it round",
+     "means": "may be able to trust the reading and the tool",
+     "next": "use it before the next shelf or picture goes up"
+    },
+    {
+     "see": "the two readings differ",
+     "means": "the level itself is off, or it moved",
+     "next": "wipe both faces, try again; still different: use another level"
+    },
+    {
+     "see": "says the low side is where the bubble is",
+     "means": "very common",
+     "next": "tilt the level in your hand and watch which way the bubble runs"
+    },
+    {
+     "see": "the eye and the bubble disagree",
+     "means": "walls and floors nearby can fool the eye",
+     "next": "trust the bubble, and look at what the eye compared it with"
+    }
+   ],
+   "safety": "feet on the floor, no ladder and no chair for this | take loose things off a shelf before you measure it"
+  }
+ ],
+ "left_out": {
+  "power tools": "own topic",
+  "hanging things on a wall": "needs a way to find studs, wires and pipes"
+ },
+ "sources": [
+  "https://www.homedepot.com/c/ah/how-to-find-a-wall-stud/9ba683603be9fa5395fab90171005dfa (summary only)",
+  "https://www.lowes.com/n/how-to/wall-hanging-tips-whats-inside-my-wall (summary only)",
+  "https://www.osha.gov/sites/default/files/publications/portable_ladder_qc.pdf",
+  "https://4h.extension.wisc.edu/files/2021/06/Wisconsin-4-H-Woodworking-Risk-Management-Tip-Sheet.pdf"
+ ]
+}

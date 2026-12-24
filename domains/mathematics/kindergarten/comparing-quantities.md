@@ -36,11 +36,23 @@ status: validated
 Comparing quantities means determining whether one group has more, fewer, or the same number of objects as another. Children can compare by matching (one-to-one) or by counting both groups and comparing the numbers. The vocabulary 'more,' 'fewer,' and 'equal' describes these relationships.
 
 ## How It's Best Learned
-Use physical matching: line up objects from each group in pairs and see if any are left over. Later compare by counting: 'I counted 5 red and 8 blue; 8 is more than 5.' Use the language consistently in daily contexts.
+Small objects, crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Use large blocks, socks or spoons, and plastic cups, not glass.
+
+1. Give one spoon for each cup. Spoons left over means more spoons. A cup without a spoon means fewer spoons. None left over means the same.
+2. Start with big differences, such as 2 and 6, then closer ones, such as 5 and 6. Say more, fewer and the same in daily life. Many people say less for things we count, too.
+3. Set 3 pillows beside 5 socks. Count things, not space. Keep pillows out of a bed or crib with a baby.
+4. Count both groups and compare: 5 red and 8 blue. 8 is more, because we reach it later in the count.
+5. Compare things that stay put, such as chairs and lamps. Make one mark on paper for each, in two rows, then compare. Stay with your child, lift things down yourself, and do not let your child climb or run with the crayon.
+6. Change something, such as one more for each of you. Ask, "Who has more now?"
+
+If your child is stuck, go back to one and four. Put each thing right on top of its partner and look at what is left.
 
 ## Common Misconceptions
-- Judging by physical size of objects rather than quantity (e.g., 3 large blocks seems like 'more' than 5 small ones).
-- Confusing 'more' and 'less' — these require explicit vocabulary practice.
+- Chooses the bigger things or the heap that takes more room, such as 3 large blocks over 5 small ones. Match them one to one and ask, "Which has some left over?"
+- Hears fewer or less as more. These words are often learned later. Show one thing and five things and say both words in one turn.
+- Calls nearly the same "the same." Ask, "Is there one without a partner?"
+- Thinks whoever just got one has more. Ask how many the other one has, then match.
+- Counts both but is not sure which number is more. Count on together and ask, "Which one do we reach later?"
 
 ## Questions
 
@@ -59,11 +71,11 @@ Use physical matching: line up objects from each group in pairs and see if any a
   type: multiple-choice
   options:
     - "Pick the heavier bag — it must have more marbles"
-    - "Line up one marble from each bag in pairs and see which bag has marbles left over"
+    - "Pair them up one by one and see which bag has some left"
     - "Look at which bag is bigger and guess"
     - "Spread both bags out and pick the one that covers more space"
   answer: 1
-  explanation: "One-to-one matching is the fundamental comparison strategy: pair up one object from each group, and whichever group has objects left over is the larger group. This works without any counting and is how mathematicians define 'more' — by the existence of a one-to-one correspondence. Weight and size are unreliable because objects vary in ways unrelated to quantity."
+  explanation: "Pair up one marble from each bag; the bag with some left over had more. If none is left over, both bags had the same number. This works without any counting. Weight and space can mislead: a few big marbles can weigh more than many small ones. To try it at home, use large blocks or socks, because marbles are a choking risk for a child under 3 or one who mouths things."
 
 - question: "If you count 6 red apples and 6 green apples, the two groups are equal."
   type: true-false
@@ -73,19 +85,19 @@ Use physical matching: line up objects from each group in pairs and see if any a
 - question: "A group of 3 large blocks has more than a group of 5 small blocks."
   type: true-false
   answer: false
-  explanation: "This is the central misconception in comparing quantities: large objects are not 'more.' More, fewer, and equal refer only to the count of objects in each group. There are 3 large blocks and 5 small blocks. 5 is greater than 3, so the small-blocks group has more — regardless of the size of individual objects."
+  explanation: "This is the central misconception in comparing quantities: large objects are not 'more.' When we compare groups of things, more, fewer and equal are about the count of objects in each group. There are 3 large blocks and 5 small blocks. 5 is greater than 3, so the small-blocks group has more — regardless of the size of individual objects."
 
 - question: "Why doesn't the physical size of objects matter when comparing which group has more?"
   type: short-answer
-  answer: "'More' refers to how many objects are in a group, not how big each object is. Comparing quantities means counting, not measuring. A group of 10 tiny beads has more than a group of 3 large balls because there are 10 in one group and only 3 in the other."
-  explanation: "The entire meaning of 'more' in mathematics is about count — the number of things — not size, weight, or volume. When we compare quantities, we ask 'how many?' about each group and then compare those numbers. This is why one-to-one matching works even without number names: leftover objects reveal which group has a higher count, independently of any physical property of the objects themselves."
+  answer: "When we ask which group has more things, more is about how many there are, not how big each one is. We compare how many, by matching or by counting; we do not measure size. A group of 10 tiny beads has more than a group of 3 large balls because there are 10 in one group and only 3 in the other."
+  explanation: "For things we can count, more is about the number of things. For water, sand or weight, more is about an amount we measure, and that is another question. When we compare groups of things, we ask 'how many?' about each group and then compare those numbers. This is why one-to-one matching works even without number names: leftover objects reveal which group has a higher count, independently of any physical property of the objects themselves."
 ```
 
 ## Explainer
 
 You already know how to count objects and how counting a group tells you how many are in it. Comparing quantities is the next step: instead of asking "how many?" about one group, you ask "which has more?" about two groups. This is one of the most fundamental ideas in mathematics — the ability to compare sizes is what turns counting from a memorization exercise into a reasoning tool.
 
-The most natural way to compare is by **one-to-one matching**: line up objects from each group in pairs and see which group runs out first. If you have 4 apples and 7 oranges, match each apple to one orange — after pairing up 4 of each, you have 3 oranges with no apples left to match them. Those leftover oranges tell you: there are **more** oranges. This matching strategy works even before you know any number names, which is why it's so foundational. Mathematicians call this a **bijection** — a perfect pairing between two sets.
+The most natural way to compare is by **one-to-one matching**: line up objects from each group in pairs and see which group runs out first. If you have 4 apples and 7 oranges, match each apple to one orange — after pairing up 4 of each, you have 3 oranges with no apples left to match them. Those leftover oranges tell you: there are **more** oranges. This matching strategy works even before you know any number names, which is why it's so foundational. When nothing is left over on either side, the two groups are the same size. Mathematicians call such a perfect pairing a **bijection**.
 
 Once you can count reliably (your hard prerequisite), you can compare by counting both groups and then comparing the numbers. Count the red crayons: 5. Count the blue crayons: 8. Now the question "which group has more?" becomes "which number is bigger: 5 or 8?" Counting bridges physical objects to numbers, and comparing bridges numbers to the physical question of "more" and "less."
 

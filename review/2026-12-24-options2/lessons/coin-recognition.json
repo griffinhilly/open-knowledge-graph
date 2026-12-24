@@ -1,0 +1,17 @@
+{
+ "id": "coin-recognition",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Coin size and coin value are not the same thing — the dime is worth 10¢ while the nickel is worth only 5¢, even though the dime is smaller\"",
+   "new": "    - \"Size does not set value: a dime is worth 10¢ and a nickel 5¢\"",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"Dime — the smallest coin, worth more than the nickel despite being smaller\"",
+   "new": "    - \"Dime — the smallest of these coins\"",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

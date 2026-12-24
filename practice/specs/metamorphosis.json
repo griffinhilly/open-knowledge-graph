@@ -1,0 +1,617 @@
+{
+ "topic": "metamorphosis",
+ "understand": {
+  "what": "metamorphosis: the body is rebuilt while the animal grows up",
+  "same": "young and grown are one and the same animal",
+  "two": "with a pupa (butterflies, beetles, flies, bees, ants, fleas) or without one (frogs, dragonflies, crabs, starfish, eels, flounders)",
+  "case": "a chrysalis is the insect's own skin; many moths spin a silk cocoon around the pupa",
+  "inside": "much of the body is taken apart and rebuilt, some parts stay",
+  "common": "about half of all known animal kinds go through a pupa",
+  "why": "young and grown can use different places and food; so they also need both"
+ },
+ "can": {
+  "pairs": {
+   "claim": "recognize",
+   "does": "links young and grown"
+  },
+  "ways": {
+   "claim": "recognize",
+   "does": "tells three ways of growing up"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "reasons about what happens and why"
+  },
+  "compare": {
+   "claim": "transfer",
+   "does": "compares two lives and judges a change"
+  },
+  "act": {
+   "claim": "produce",
+   "does": "shows the steps without words"
+  }
+ },
+ "errors": {
+  "does-not-know-it-yet": {
+   "looks": "picks a name that does not fit the clue",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "read the clue again | look the word up in the lesson together"
+  },
+  "expects-a-cocoon-everywhere": {
+   "looks": "puts a pupa into every life",
+   "suggests": "may take the butterfly for the pattern",
+   "next": "ask: does a tadpole ever stop swimming for weeks?"
+  },
+  "expects-a-small-copy": {
+   "looks": "thinks its young are small copies",
+   "suggests": "may take cats and dogs for the pattern",
+   "next": "ask: have you ever seen a tiny fly with wings grow?"
+  },
+  "misses-the-pupa": {
+   "looks": "forgets the resting stage",
+   "suggests": "may know the start and the end",
+   "next": "ask: when does it get its wings?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two names that belong together",
+   "next": "say both names and what is different about them | then play again"
+  },
+  "thinks-a-new-animal-comes-out": {
+   "looks": "thinks another animal takes its place",
+   "suggests": "they look so different",
+   "next": "ask: who went into the case?"
+  },
+  "thinks-all-animals-transform": {
+   "looks": "calls any change metamorphosis",
+   "suggests": "may use the word for growing",
+   "next": "ask: is it built in another way, or only bigger?"
+  },
+  "thinks-animals-plan-the-change": {
+   "looks": "gives the animal a plan, or wants to help it along",
+   "suggests": "may think of people",
+   "next": "ask: could it decide to wait a year?"
+  },
+  "thinks-the-case-is-a-house": {
+   "looks": "thinks the case was found or built from outside",
+   "suggests": "cartoons show it so",
+   "next": "say: it is its last skin"
+  },
+  "thinks-the-pupa-is-dead": {
+   "looks": "thinks nothing happens in the pupa",
+   "suggests": "it lies still",
+   "next": "ask: where do the wings come from?"
+  },
+  "wants-to-help-it-out": {
+   "looks": "wants to pull the butterfly out or cut the case",
+   "suggests": "may mean it kindly and not know that the wings are still soft",
+   "next": "ask: what happens to wet paper when you pull it?"
+  }
+ },
+ "lines": {
+  "young-of": "which animal does this young one become?",
+  "young-of.flip": "what was this animal like when it was young?",
+  "young-of.why": "young and grown animal have quite different bodies, but it is the same animal all the time",
+  "how-it-grows": "how does it grow up?",
+  "how-it-grows.pupa": "first it is a larva; then it rests as a pupa while its body is rebuilt; then the grown insect comes out",
+  "how-it-grows.change": "its body changes a great deal, but there is no resting pupa",
+  "how-it-grows.same": "it keeps the same kind of body and gets bigger",
+  "how-it-grows.flounder": "young flounders swim upright with one eye on each side; then one eye moves over, and they lie flat on the sea floor",
+  "meta-why.training": "what does this show?",
+  "meta-why.training.why": "scientists found this in a real test; some nerves last through the change",
+  "meta-why.other-food": "what good can that do?",
+  "meta-why.other-food.why": "young and grown live like two different animals; this may be one reason why it works so well",
+  "meta-why.still-pupa": "what is going on?",
+  "meta-why.still-pupa.why": "much of the old body is taken apart and used for wings, long legs and new eyes; some parts stay",
+  "meta-why.own-shell": "where does the case come from?",
+  "meta-why.own-shell.why": "this is a chrysalis; many moths also spin a cocoon of silk around it",
+  "meta-why.help-out": "what is best?",
+  "meta-why.help-out.why": "its wings are soft and wet; pulling can harm them for good",
+  "meta-why.mostly": "is this kind of change rare?",
+  "meta-why.mostly.why": "beetles, flies, bees, ants, moths and butterflies all do; there are very many kinds of them",
+  "meta-why.no-water": "what will happen to them?",
+  "meta-why.no-water.why": "with gills and without legs they cannot leave; in some kinds of toads the change is quick, but not at will",
+  "meta-why.puppy": "is this metamorphosis?",
+  "meta-why.puppy.why": "four legs, fur and tail are there from the start; metamorphosis builds another kind of body"
+ },
+ "tasks": [
+  {
+   "id": "who-was-this-once",
+   "can": "pairs",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "young-of",
+    "pairs": [
+     {
+      "q": "a caterpillar that chews leaves",
+      "a": "butterfly",
+      "near": [
+       "housefly",
+       "beetle"
+      ]
+     },
+     {
+      "q": "a white maggot without legs, in garbage",
+      "a": "housefly",
+      "near": [
+       "beetle",
+       "mosquito"
+      ]
+     },
+     {
+      "q": "a fat white grub under the bark, with six short legs",
+      "a": "beetle",
+      "near": [
+       "housefly"
+      ]
+     },
+     {
+      "q": "a wriggler that hangs under the water surface and breathes through a tube",
+      "a": "mosquito",
+      "near": [
+       "dragonfly"
+      ]
+     },
+     {
+      "q": "a hunter on the pond floor that shoots out its lower jaw",
+      "a": "dragonfly",
+      "near": [
+       "mosquito",
+       "frog"
+      ]
+     },
+     {
+      "q": "a swimmer with gills and a tail, that scrapes algae",
+      "a": "frog",
+      "near": [
+       "dragonfly",
+       "eel"
+      ]
+     },
+     {
+      "q": "a helpless white larva in a wax cell",
+      "a": "honeybee",
+      "near": [
+       "housefly"
+      ]
+     },
+     {
+      "q": "a fish that swims upright, with one eye on each side",
+      "a": "flounder",
+      "near": [
+       "eel"
+      ]
+     },
+     {
+      "q": "a clear, flat swimmer shaped like a willow leaf",
+      "a": "eel",
+      "near": [
+       "flounder"
+      ]
+     },
+     {
+      "q": "a tiny drifter in the sea, with spines and big eyes",
+      "a": "crab",
+      "near": [
+       "eel"
+      ]
+     }
+    ],
+    "flip": true
+   },
+   "items": 10
+  },
+  {
+   "id": "three-ways-to-grow-up",
+   "can": "ways",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "how-it-grows",
+    "groups": {
+     "pupa": "with a resting pupa",
+     "change": "big change, no pupa",
+     "same": "the same body, only bigger"
+    },
+    "items": [
+     {
+      "t": "a butterfly",
+      "g": "pupa",
+      "e": {
+       "change": "misses-the-pupa",
+       "same": "expects-a-small-copy"
+      }
+     },
+     {
+      "t": "a ladybug",
+      "g": "pupa",
+      "e": {
+       "change": "misses-the-pupa",
+       "same": "expects-a-small-copy"
+      }
+     },
+     {
+      "t": "a housefly",
+      "g": "pupa",
+      "e": {
+       "change": "misses-the-pupa",
+       "same": "expects-a-small-copy"
+      }
+     },
+     {
+      "t": "an ant",
+      "g": "pupa",
+      "e": {
+       "change": "misses-the-pupa",
+       "same": "expects-a-small-copy"
+      }
+     },
+     {
+      "t": "a honeybee",
+      "g": "pupa",
+      "e": {
+       "change": "misses-the-pupa",
+       "same": "expects-a-small-copy"
+      }
+     },
+     {
+      "t": "a flea",
+      "g": "pupa",
+      "e": {
+       "change": "misses-the-pupa",
+       "same": "expects-a-small-copy"
+      }
+     },
+     {
+      "t": "a moth",
+      "g": "pupa",
+      "e": {
+       "change": "misses-the-pupa",
+       "same": "expects-a-small-copy"
+      }
+     },
+     {
+      "t": "a frog",
+      "g": "change",
+      "e": {
+       "pupa": "expects-a-cocoon-everywhere",
+       "same": "expects-a-small-copy"
+      }
+     },
+     {
+      "t": "a toad",
+      "g": "change",
+      "e": {
+       "pupa": "expects-a-cocoon-everywhere",
+       "same": "expects-a-small-copy"
+      }
+     },
+     {
+      "t": "a dragonfly",
+      "g": "change",
+      "e": {
+       "pupa": "expects-a-cocoon-everywhere",
+       "same": "expects-a-small-copy"
+      }
+     },
+     {
+      "t": "a flounder",
+      "g": "change",
+      "e": {
+       "pupa": "expects-a-cocoon-everywhere",
+       "same": "expects-a-small-copy"
+      },
+      "w": "flounder"
+     },
+     {
+      "t": "a crab",
+      "g": "change",
+      "e": {
+       "pupa": "expects-a-cocoon-everywhere",
+       "same": "expects-a-small-copy"
+      }
+     },
+     {
+      "t": "a starfish",
+      "g": "change",
+      "e": {
+       "pupa": "expects-a-cocoon-everywhere",
+       "same": "expects-a-small-copy"
+      }
+     },
+     {
+      "t": "an eel",
+      "g": "change",
+      "e": {
+       "pupa": "expects-a-cocoon-everywhere",
+       "same": "expects-a-small-copy"
+      }
+     },
+     {
+      "t": "a cat",
+      "g": "same",
+      "e": {
+       "pupa": "expects-a-cocoon-everywhere",
+       "change": "thinks-all-animals-transform"
+      }
+     },
+     {
+      "t": "a lizard",
+      "g": "same",
+      "e": {
+       "pupa": "expects-a-cocoon-everywhere",
+       "change": "thinks-all-animals-transform"
+      }
+     },
+     {
+      "t": "a snake",
+      "g": "same",
+      "e": {
+       "pupa": "expects-a-cocoon-everywhere",
+       "change": "thinks-all-animals-transform"
+      }
+     },
+     {
+      "t": "a spider",
+      "g": "same",
+      "e": {
+       "pupa": "expects-a-cocoon-everywhere",
+       "change": "thinks-all-animals-transform"
+      }
+     },
+     {
+      "t": "an elephant",
+      "g": "same",
+      "e": {
+       "pupa": "expects-a-cocoon-everywhere",
+       "change": "thinks-all-animals-transform"
+      }
+     },
+     {
+      "t": "a chicken",
+      "g": "same",
+      "e": {
+       "pupa": "expects-a-cocoon-everywhere",
+       "change": "thinks-all-animals-transform"
+      }
+     },
+     {
+      "t": "a crocodile",
+      "g": "same",
+      "e": {
+       "pupa": "expects-a-cocoon-everywhere",
+       "change": "thinks-all-animals-transform"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "inside-the-change",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "meta-why",
+    "items": [
+     {
+      "id": "training",
+      "a": "It is still the same animal.",
+      "no": {
+       "The moths were told by other moths.": "thinks-a-new-animal-comes-out",
+       "Moths and caterpillars live together.": "thinks-a-new-animal-comes-out"
+      },
+      "show": "Caterpillars of a moth learned to avoid a smell. Later, as moths, most still avoided it."
+     },
+     {
+      "id": "other-food",
+      "a": "They do not take each other's food.",
+      "no": {
+       "The butterfly can teach the caterpillar.": "thinks-animals-plan-the-change",
+       "The leaves can rest.": "thinks-animals-plan-the-change"
+      },
+      "show": "A caterpillar eats leaves. The butterfly drinks nectar."
+     },
+     {
+      "id": "still-pupa",
+      "a": "Its body is being rebuilt.",
+      "no": {
+       "It is dead.": "thinks-the-pupa-is-dead",
+       "It sleeps until it is warm, and nothing changes.": "thinks-the-pupa-is-dead"
+      },
+      "show": "A pupa hangs on a twig. It does not eat. Now and then it twitches."
+     },
+     {
+      "id": "own-shell",
+      "a": "It is the caterpillar's own skin.",
+      "no": {
+       "The caterpillar found it and crept in.": "thinks-the-case-is-a-house",
+       "It built it from leaves.": "thinks-the-case-is-a-house"
+      },
+      "show": "A caterpillar sheds its skin for the last time. Under it is a smooth case."
+     },
+     {
+      "id": "help-out",
+      "a": "Leave it alone.",
+      "no": {
+       "Pull gently at the wings.": "wants-to-help-it-out",
+       "Cut the case open.": "wants-to-help-it-out"
+      },
+      "show": "A butterfly struggles to get out of its case. Somebody wants to pull it out."
+     },
+     {
+      "id": "mostly",
+      "a": "No, it is very common.",
+      "no": {
+       "Yes, only butterflies do it.": "expects-a-small-copy",
+       "Yes, since cats and dogs do not do it.": "expects-a-small-copy"
+      },
+      "show": "Of all known kinds of animals, about half are insects that go through a pupa."
+     },
+     {
+      "id": "no-water",
+      "a": "They die, unless rain comes soon.",
+      "no": {
+       "They turn into frogs at once, because they must.": "thinks-animals-plan-the-change",
+       "They become fish.": "thinks-a-new-animal-comes-out"
+      },
+      "show": "A pond dries out before the tadpoles have legs."
+     },
+     {
+      "id": "puppy",
+      "a": "No, its body plan stays.",
+      "no": {
+       "Yes, since something changed.": "thinks-all-animals-transform",
+       "Yes, but a slow one.": "thinks-all-animals-transform"
+      },
+      "show": "A puppy becomes a dog. Its ears get longer, its teeth change."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "two-lives-one-animal",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a butterfly",
+      "young": "lives on a plant, crawls, chews leaves, has six short true legs and some soft extra ones, tiny simple eyes",
+      "old": "lives in the air and on flowers, flies, drinks through a tube, has six long legs, big eyes",
+      "one": "somebody sprays all the leaves with poison"
+     },
+     {
+      "who": "a pond frog",
+      "young": "lives in water, swims with a tail, mostly scrapes algae, breathes with gills",
+      "old": "lives on land and in water, jumps, catches insects, breathes with lungs and through its skin",
+      "one": "the pond is filled in to build a road"
+     },
+     {
+      "who": "a mosquito",
+      "young": "hangs under the surface of still water, wriggles, strains tiny food, breathes through a tube",
+      "old": "flies, drinks nectar; the females of most kinds also drink blood",
+      "one": "somebody empties every bucket and old tire once a week"
+     },
+     {
+      "who": "a dragonfly",
+      "young": "hunts under water for up to several years, breathes with gills, has no wings",
+      "old": "hunts in the air for some weeks, breathes air, has four wings",
+      "one": "the pond stays, but all the reeds at its edge are cut"
+     }
+    ]
+   },
+   "materials": "a sheet of paper, folded down the middle | pencil",
+   "setup": "left side: young; right side: grown | animal: {who}",
+   "ask": "ask for each side: where does it live? how does it move? what does it eat? how does it breathe? | answer, young: {young} | grown: {old} | ask: which parts had to be built new? which ones went away? | then ask: what is good about two such different lives? what is risky? | then: {one}. who is hit, the young, the grown or both? what does that mean for the kind next year?",
+   "watch": [
+    {
+     "see": "says it needs two good places, not one",
+     "means": "may see the price of this way of living",
+     "next": "ask: how would you protect such an animal?"
+    },
+    {
+     "see": "says young and grown do not fight over food",
+     "means": "a reason that scientists give too",
+     "next": "ask: is that so for grasshoppers? | no, young and grown eat the same"
+    },
+    {
+     "see": "treats them as two animals",
+     "means": "natural, they look it",
+     "next": "ask: how many hearts have ever beaten here? one or two?"
+    },
+    {
+     "see": "knows only the picture book story",
+     "means": "a fine start",
+     "next": "look up one side in a book or a film"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "act-the-change",
+   "can": "act",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a ladybug",
+      "acts": "lie curled as an egg; crawl and hunt with six quick legs; hold on and keep quite still; creep out, spread the wings slowly, wait until they are dry; fly",
+      "other": "a grasshopper: hop from the first moment; there is no still part"
+     },
+     {
+      "who": "a frog",
+      "acts": "lie curled as an egg; swim with a tail, legs together; push out the back legs, then the front legs; sit up, no tail; jump",
+      "other": "a lizard: come out of the egg as a small lizard and only get bigger"
+     },
+     {
+      "who": "a flounder",
+      "acts": "drift as an egg; swim upright, one eye on each side; tip over to one side while one eye moves over; lie flat on the floor, both eyes up; bury yourself in sand",
+      "other": "a goldfish: swim upright all your life"
+     }
+    ]
+   },
+   "materials": "nothing, or a blanket",
+   "setup": "clear the floor",
+   "ask": "say: act the life of {who} without words; I guess what is happening | the parts: {acts} | then change places: I do it, and I make one mistake. find it | then ask: how is this one different: {other}? show it | ask: at which moment is this animal in most danger? why?",
+   "watch": [
+    {
+     "see": "shows a change of body, not only of size",
+     "means": "may have the idea",
+     "next": "ask: was it you all the time, or did somebody take your place?"
+    },
+    {
+     "see": "skips the still part",
+     "means": "waiting is dull to act",
+     "next": "ask: what is being built now?"
+    },
+    {
+     "see": "does not like to act",
+     "means": "fine",
+     "next": "draw it as a strip with five pictures"
+    },
+    {
+     "see": "acts a cocoon for the frog",
+     "means": "may think all of them have one",
+     "next": "ask: what did the tadpole do while its legs grew? | it went on swimming"
+    }
+   ],
+   "safety": "clear the floor, no socks on a slippery floor, no jumping from furniture | blanket not over the face"
+  }
+ ],
+ "left_out": {
+  "steps of ladybug and frog in order": "covered by animal-life-cycles",
+  "raising caterpillars or tadpoles": "in the lesson, with rules",
+  "salamanders in the game": "some kinds keep their gills all their life"
+ },
+ "sources": [
+  "https://www.scientificamerican.com/article/caterpillar-butterfly-metamorphosis-explainer/",
+  "https://pubmed.ncbi.nlm.nih.gov/18320055/ (summary only)",
+  "https://biology.byu.edu/phylogeny-of-holometabolous-insect-orders",
+  "https://www.pbs.org/wgbh/nova/article/flatfish-evolution/ (summary only)",
+  "https://xerces.org/blog/keep-monarchs-wild (summary only)",
+  "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0001736"
+ ]
+}

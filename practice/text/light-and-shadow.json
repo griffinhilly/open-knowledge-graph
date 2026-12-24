@@ -1,0 +1,147 @@
+{
+ "title": "Light and shadow",
+ "intro": "Your child is learning the parts of light and shadow on a solid thing. There are two shadows: one on the thing itself and one that it throws.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may not yet see what sets the two apart.",
+   "next": "Ask, \"What is the same about the two, and what is different?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know the word yet, or may be guessing.",
+   "next": "Show the thing itself and say its name."
+  },
+  "toward-the-lamp": {
+   "means": "Your child may not think of the thing as standing in the way.",
+   "next": "Lay a pencil from the lamp to the thing and ask, \"Where does it go on?\""
+  },
+  "forgets-the-bounce": {
+   "means": "Your child may think that light comes only straight from the lamp.",
+   "next": "Hold white paper near the dark side."
+  },
+  "glues-the-shadow-on": {
+   "means": "Your child may think a shadow always touches its thing.",
+   "next": "Lift a ball off the table under a lamp."
+  },
+  "turns-the-length-round": {
+   "means": "Your child may not have tried high and low light.",
+   "next": "Move a lamp up and down over a cup."
+  }
+ },
+ "tasks": {
+  "name-that-part": {
+   "title": "Name that part",
+   "about": "Your child matches a description of light or shadow with its name."
+  },
+  "move-the-lamp": {
+   "title": "Move the lamp",
+   "about": "Your child foresees what changes when the lamp, the thing or the paper changes."
+  },
+  "a-map-of-the-shadows": {
+   "title": "A map of the shadows",
+   "materials": "You need {thing}, one lamp at the side, white paper under it, a pencil and more paper.",
+   "setup": "Dim the room. The lamp is higher than the thing.",
+   "say": "Say, \"Point, without touching, to the light side, the dark side, the shadow on the table, the darkest line where it touches the table, and a glow low on the dark side. Which one is darkest of all?\" Then say, \"Draw a map: the outline and a line around each part. Write numbers and names, with no shading.\" For you: {find}. Darkest is most often the line where thing and table touch. Move the lamp to the other side and ask, \"Which lines must be drawn anew?\"",
+   "watch": [
+    {
+     "see": "Sees that the dark side is not all one dark.",
+     "means": "Your child sees light come back from the paper.",
+     "next": "Ask, \"What would black paper do?\""
+    },
+    {
+     "see": "Calls both shadows by one name.",
+     "means": "Most people do.",
+     "next": "Ask, \"Which one could you wipe off the table by moving the thing?\""
+    },
+    {
+     "see": "Cannot find the glow.",
+     "means": "The table is dark or the room too light.",
+     "next": "Push white paper right up to the thing."
+    },
+    {
+     "see": "Wants to shade at once.",
+     "means": "Your child likes drawing.",
+     "next": "Draw the map first, then use it to shade."
+    }
+   ],
+   "safety": "A flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles. Clear the floor in a dim room. Pencils and pens: point down when walking about."
+  },
+  "stand-jump-fly": {
+   "title": "Stand, hop, fly",
+   "materials": "You need paper, a pencil, a small ball and a lamp for trying.",
+   "setup": "Fold the paper in three. Your child draws {thing} three times at one height.",
+   "say": "Say, \"The lamp is {lamp}. Draw only shadows and change nothing else. In the first box it stands on the ground, in the second it hops just above it, in the third it flies high. Try it first with the ball under the lamp.\" Ask, \"Where does the shadow go when the ball goes up?\" Show the three to somebody and ask, \"Which one flies? What tells you?\" For you: standing means the shadow touches, hopping a small gap, flying a big gap.",
+   "watch": [
+    {
+     "see": "Only the gap tells the story.",
+     "means": "Your child uses the cast shadow as a clue.",
+     "next": "Ask, \"What if the ground goes downhill?\""
+    },
+    {
+     "see": "Draws the shadow stuck to the thing each time.",
+     "means": "Your child may think a shadow always touches.",
+     "next": "Lift the real ball and look at the table."
+    },
+    {
+     "see": "Moves the thing instead.",
+     "means": "That is another good clue.",
+     "next": "Now leave the thing in place and move only the shadow."
+    },
+    {
+     "see": "Makes the flying shadow softer and paler.",
+     "means": "Your child has looked well. With a big lamp it is so.",
+     "next": "Ask, \"When is a shadow sharp?\""
+    }
+   ],
+   "safety": "A flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles. Pencils and pens: point down when walking about."
+  },
+  "something-is-wrong-here": {
+   "title": "Something is wrong here",
+   "materials": "You need paper, a pencil and an eraser.",
+   "setup": "Draw quickly, rough is fine: {mistake}.",
+   "say": "Say, \"Something does not fit. What?\" Then say, \"Show where the lamp or the Sun must be for each part. Then mend it.\" For you: {mend}. There is more than one way. If you do not agree, test it with a cup and a lamp. Then say, \"Draw one with a mistake for me.\"",
+   "watch": [
+    {
+     "see": "Asks first where the light comes from.",
+     "means": "Your child has the right first question.",
+     "next": "Ask, \"How many lamps could make the first drawing right?\""
+    },
+    {
+     "see": "Says that there are two lamps.",
+     "means": "That is clever, and possible.",
+     "next": "Ask, \"Then how many shadows would each thing have?\""
+    },
+    {
+     "see": "Mends something else.",
+     "means": "The slip may be small.",
+     "next": "Say, \"Point with a pencil from the lamp through the thing. Where does it land?\""
+    }
+   ],
+   "safety": "Pencils and pens: point down when walking about. A flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles. Never look at the sun."
+  }
+ },
+ "lines": {
+  "part": "A ball lies on a table and one lamp shines on it. Which part is meant? Tap one. Then tap the check mark.",
+  "part.light": "This is the lamp itself, or a place on the ball that its light reaches directly.",
+  "part.on": "This lies on the ball itself, on the side turned away from the lamp.",
+  "part.off": "This lies on the table, where the ball is in the way of the light.",
+  "part.back": "This light comes back from the table or from something near by.",
+  "move.left": "Where does the ball throw its shadow? Tap one. Then tap the check mark.",
+  "move.left.why": "The ball is in the way of the light, so the dark place is on the far side.",
+  "move.high": "What happens to the shadow on the table? Tap one. Then tap the check mark.",
+  "move.high.why": "Light from high up is blocked only close to the cup.",
+  "move.low": "What happens to the shadow of the cup? Tap one. Then tap the check mark.",
+  "move.low.why": "Low light is blocked far across the table, like evening sun outside.",
+  "move.lift": "What does the shadow on the table do? Tap one. Then tap the check mark.",
+  "move.lift.why": "The ball and its shadow no longer touch, so the eye sees that the ball is in the air.",
+  "move.black": "What happens on the dark side of the ball? Tap one. Then tap the check mark.",
+  "move.black.why": "Black paper sends back hardly any light, so less gets into the shadow.",
+  "move.white": "What happens to the dark side? Tap one. Then tap the check mark.",
+  "move.white.why": "The paper sends lamp light back into the shadow.",
+  "move.wrong": "What does not fit in this drawing? Tap one. Then tap the check mark.",
+  "move.wrong.why": "The bright spot says the lamp is on the left. Then the shadow has to fall to the right.",
+  "move.float": "What does the ball seem to do? Tap one. Then tap the check mark.",
+  "move.float.why": "When the ball and its shadow do not touch, the ball seems to be in the air.",
+  "move.turn": "Where is the dark side of the cup now? Tap one. Then tap the check mark.",
+  "move.turn.why": "The dark side is always the one turned away from the lamp."
+ }
+}

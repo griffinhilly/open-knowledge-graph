@@ -1,0 +1,154 @@
+{
+ "title": "Same and different sounds",
+ "intro": "Two sounds can be the same, nearly the same or different, and can match in one way only, such as one tune sung loud and then quiet. Your child is learning to hear this, and copying can show it before the words come.",
+ "errors": {},
+ "tasks": {
+  "same-as-mine": {
+   "title": "Copy my sound",
+   "materials": "Nothing but you.",
+   "setup": "Face each other.",
+   "say": "Make this sound: {sound}. Say, \"Now you make the same.\" Then say, \"Now make one that is different.\" Next, your child starts, you make the same or a different one, and your child says which.",
+   "watch": [
+    {
+     "see": "Copies, then changes something.",
+     "means": "Your child is showing what same and different mean.",
+     "next": "Ask, \"What did you change?\""
+    },
+    {
+     "see": "Copies both times.",
+     "means": "The word different may be new.",
+     "next": "Make a wildly different one and say, \"That is different. Your turn.\""
+    },
+    {
+     "see": "Makes a different one both times.",
+     "means": "Your child is having fun, or same is not clear.",
+     "next": "Do it together at the same moment and say, \"Same.\""
+    },
+    {
+     "see": "Copies a little unlike yours.",
+     "means": "A mouth or hands are still learning. It counts as same.",
+     "next": "Go on."
+    }
+   ]
+  },
+  "hands-tell": {
+   "title": "Show with hands",
+   "materials": "{things}.",
+   "setup": "First teach the sign where your child can see: hands together means same, and hands wide apart means different. Then sit behind your child.",
+   "say": "Make two sounds, one after the other, equally loud. Sometimes make the same one twice, and sometimes {a} and {b}. Ask, \"Same or different? Show me with your hands.\" Do eight pairs, about half of them the same, mixed. One right answer can be luck, so look at the whole run.",
+   "watch": [
+    {
+     "see": "Gets nearly all right.",
+     "means": "Your child hears the difference and knows the words.",
+     "next": "Choose two sounds that are closer."
+    },
+    {
+     "see": "Always shows different.",
+     "means": "Your child may think that two sounds must be two different things.",
+     "next": "Say, \"The same sound can come twice.\" Do one where your child can see."
+    },
+    {
+     "see": "Always shows same.",
+     "means": "Your child may be noticing only that there was a sound, or may like the sign.",
+     "next": "Use two sounds that are far apart."
+    },
+    {
+     "see": "Gets some right and some wrong.",
+     "means": "The pair may be close, or attention went.",
+     "next": "Stop at four pairs and go back to copying."
+    }
+   ],
+   "safety": "Keep sounds soft, not near ears.",
+   "values": {
+    "none": "nothing but you",
+    "a wooden board or table | a metal pot": "a wooden board or table, and a metal pot"
+   }
+  },
+  "three-toys-sing": {
+   "title": "Which toy differs",
+   "materials": "Three toys.",
+   "setup": "Put the toys in a row, facing your child. Touch each toy in turn and give it a voice, all equally loud. Hold a book in front of your mouth, so ears do the work.",
+   "say": "Have two toys sing {two} and one toy sing {one}. Ask, \"One toy sang something different. Which one?\" Your child touches the toy. Sing them again to check. Move the odd one to another place each time, for about six turns. Then your child gives the voices.",
+   "watch": [
+    {
+     "see": "Finds it most times.",
+     "means": "Your child can hold three sounds in mind and compare.",
+     "next": "Make the three closer."
+    },
+    {
+     "see": "Chooses the last one each time.",
+     "means": "Your child remembers the last sound best.",
+     "next": "Sing the row twice before asking."
+    },
+    {
+     "see": "Chooses a favorite toy.",
+     "means": "The toys are more interesting than the sounds.",
+     "next": "Use three cups instead."
+    },
+    {
+     "see": "Sings the odd sound but does not touch a toy.",
+     "means": "Your child heard it and lost the place.",
+     "next": "Sing it back and let your child touch each toy as you go."
+    }
+   ]
+  },
+  "what-stayed-the-same": {
+   "title": "What stayed the same",
+   "materials": "Nothing but you.",
+   "setup": "Sit close, facing each other.",
+   "say": "First, {first}. Then, {second}. Ask, \"What was the same? What was different? Tell me or do it.\" Same: {same}. Different: {changed}.",
+   "watch": [
+    {
+     "see": "Tells or does both.",
+     "means": "Your child knows that sounds can match in one way only.",
+     "next": "Let your child make a pair for you."
+    },
+    {
+     "see": "Says only what changed.",
+     "means": "The change stands out.",
+     "next": "Say, \"Yes. And what did I keep?\""
+    },
+    {
+     "see": "Says \"the same\" or \"different\" and stops.",
+     "means": "That is also true in one way.",
+     "next": "Say, \"In one way, yes. Listen for another way.\""
+    },
+    {
+     "see": "Does it back without words.",
+     "means": "Your child is showing it well.",
+     "next": "Put words to it, such as, \"Same words, new voice.\""
+    }
+   ],
+   "safety": "No shouting near ears."
+  },
+  "two-of-a-kind": {
+   "title": "Two of a kind",
+   "materials": "Only what is there.",
+   "setup": "Choose something really there: {two}. Listen to one, then the other, two times each.",
+   "say": "Ask, \"Do they sound the same? What is alike? What is not?\" Your child may copy them or show with hands. Then, with your child's eyes closed, ask, \"Which one was that?\" You move any doors and faucets yourself.",
+   "watch": [
+    {
+     "see": "Finds something alike and something different.",
+     "means": "Your child is listening closely to real sounds.",
+     "next": "Look for a third of the same kind."
+    },
+    {
+     "see": "Says they are the same, and they are nearly so.",
+     "means": "Your child may be right. Some pairs are very alike.",
+     "next": "Ask, \"Any tiny difference?\""
+    },
+    {
+     "see": "Tells how they look.",
+     "means": "Eyes came first.",
+     "next": "Close eyes and listen again."
+    },
+    {
+     "see": "Tells whose it is or which one it is.",
+     "means": "Your child knows it by its sound.",
+     "next": "Ask, \"How did you know?\""
+    }
+   ],
+   "safety": "You move the doors, with fingers clear. Use cold water only, and wipe spills. Stay indoors or in a yard, not at a street."
+  }
+ }
+}

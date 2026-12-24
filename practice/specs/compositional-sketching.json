@@ -1,0 +1,241 @@
+{
+ "topic": "compositional-sketching",
+ "understand": {
+  "plan": "a thumbnail is a small, quick plan: where the big shapes sit, what is dark, what is light",
+  "several": "its use lies in comparing: make several that really differ, then choose",
+  "choice": "no rule says which plan is best; you can say what each one does",
+  "small": "small and fast on purpose, so that details cannot creep in"
+ },
+ "can": {
+  "crop": {
+   "claim": "produce",
+   "does": "finds different frames for one view and notes them quickly"
+  },
+  "masses": {
+   "claim": "produce",
+   "does": "puts down big shapes and leaves out details"
+  },
+  "arrange": {
+   "claim": "explain",
+   "does": "arranges the same things in several ways and says what each does"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "changes a plan for a purpose"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "a-window-to-choose-with",
+   "can": "crop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "view": "a corner of the kitchen, nothing cooking"
+     },
+     {
+      "view": "the view from a closed window"
+     },
+     {
+      "view": "shoes and coats by the door"
+     }
+    ]
+   },
+   "materials": "stiff paper | scissors | a pencil | a sheet with four boxes, each as big as a matchbox",
+   "setup": "cut a window as big as a matchbox into the stiff paper",
+   "ask": "your child looks at {view} through the window: near the eye, then far from it, upright, sideways | choose four frames that are as different as can be | one minute for each box: only the big shapes | ask: what did you cut off? what became important? | then: which one would you make big, and why? any choice is right",
+   "watch": [
+    {
+     "see": "the four are really different",
+     "means": "uses the frame to choose",
+     "next": "ask: what is in the middle of each?"
+    },
+    {
+     "see": "all four show the same thing in the middle",
+     "means": "a common habit",
+     "next": "say: now one where it touches the edge"
+    },
+    {
+     "see": "draws small things in detail",
+     "means": "the box is a plan, not the picture",
+     "next": "use a thick, blunt pencil and a clock"
+    },
+    {
+     "see": "cannot choose",
+     "means": "they may all do something",
+     "next": "ask: which one would make somebody ask a question?"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | small pieces: choking risk for a child under 3 or one who mouths things | window closed or guarded, no climbing; never look at the sun"
+  },
+  {
+   "id": "three-kinds-of-gray",
+   "can": "masses",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "a mug, a banana and a box"
+     },
+     {
+      "things": "a dark shoe, a white sock and a ball"
+     },
+     {
+      "things": "a teddy bear, a book and an apple"
+     }
+    ]
+   },
+   "materials": "{things} | a lamp or a window at the side | a soft pencil | small boxes on paper, as big as a matchbox",
+   "setup": "set up {things} close together with light from one side",
+   "ask": "say: nearly shut your eyes until the small things vanish. what is left? big dark, big light, something in between | one minute: fill the box with only these three. no outlines, no patterns | then two more, each from another seat | you look at the boxes: from which seat was each one drawn? | ask: which box can be read from across the room?",
+   "watch": [
+    {
+     "see": "three clear zones, no details",
+     "means": "sees big shapes",
+     "next": "ask: where do the lightest and the darkest touch?"
+    },
+    {
+     "see": "begins with an outline and a handle",
+     "means": "draws things, not light and dark",
+     "next": "turn the pencil on its side; lines are hard then"
+    },
+    {
+     "see": "everything turns the same gray",
+     "means": "the ends are missing",
+     "next": "leave one zone paper-white and make one as dark as it goes"
+    },
+    {
+     "see": "says it does not look like the things",
+     "means": "it need not",
+     "next": "say: it is a map, not a portrait"
+    }
+   ],
+   "safety": "a flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles | pencils and pens: point down when walking about | small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "move-the-same-three",
+   "can": "arrange",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "a tall bottle, a bowl and a spoon"
+     },
+     {
+      "things": "a big book, a cup and a key"
+     },
+     {
+      "things": "a long loaf or a long box, an apple and a cloth"
+     }
+    ]
+   },
+   "materials": "{things} | paper with four small boxes | a pencil",
+   "setup": "plastic or sturdy things on the table; the paper is the frame",
+   "ask": "your child arranges {things} in four ways and makes a one-minute plan of each | try: all in a row; one alone, two together; one in front of another; far over to one side | ask for each: calm or lively? crowded or empty? what do you look at first? | show the four to somebody and ask: what do you look at first? | your child picks one and says what it does",
+   "watch": [
+    {
+     "see": "says what a plan does, not only that it is nice",
+     "means": "reads an arrangement",
+     "next": "ask: what would happen if you turned the paper?"
+    },
+    {
+     "see": "the other person looks somewhere else first",
+     "means": "people differ",
+     "next": "ask: what pulled them? size, dark, or being alone?"
+    },
+    {
+     "see": "all four are rows",
+     "means": "a tidy habit",
+     "next": "say: now one where they hide each other"
+    },
+    {
+     "see": "says the one in the middle is wrong",
+     "means": "has heard a rule",
+     "next": "say: many good pictures have it in the middle; what does it do here?"
+    }
+   ],
+   "safety": "heavy and breakable things: a grown-up sets them down | pencils and pens: point down when walking about | small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "change-the-plan",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "plan": "a tiny boat in the middle of a big, empty sheet",
+      "wish": "the boat should feel close and big",
+      "way": "draw it so big that it runs out of the frame"
+     },
+     {
+      "plan": "a house that fills the whole sheet up to every edge",
+      "wish": "the house should feel lonely",
+      "way": "make it small and leave much empty ground"
+     },
+     {
+      "plan": "five trees in a row, all the same size",
+      "wish": "one tree should be the hero",
+      "way": "make it bigger, darker, or set it apart"
+     }
+    ]
+   },
+   "materials": "paper with small boxes | a pencil",
+   "setup": "you draw a quick plan: {plan}. rough is fine",
+   "ask": "say: there is nothing wrong with it. but now we want something else: {wish} | your child makes three small plans that try it, in three different ways | one way, if needed: {way} | show all to somebody without a word of help: in which one does it work? | ask: what did you change, and what did that do?",
+   "watch": [
+    {
+     "see": "three different ideas",
+     "means": "uses size, place, dark and empty space",
+     "next": "ask: which change was the smallest one that worked?"
+    },
+    {
+     "see": "changes the story and adds things",
+     "means": "also an answer",
+     "next": "ask: can you do it with only what was there?"
+    },
+    {
+     "see": "stays with the first idea",
+     "means": "it may be a good one",
+     "next": "say: keep it, and now the opposite of it"
+    },
+    {
+     "see": "asks what is right",
+     "means": "may expect a rule",
+     "next": "say: test it on somebody"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "where the eye goes first": "value-and-tone and texture-in-art",
+  "rules of thirds and the like": "habits, not facts",
+  "color notes": "not needed in a first plan"
+ },
+ "sources": [
+  "https://royaldrawingschool.org/living-library/teaching-resource-thumbnailing",
+  "https://whitney.org/education/schools-educators/k-12/teaching-materials/activities/121"
+ ]
+}

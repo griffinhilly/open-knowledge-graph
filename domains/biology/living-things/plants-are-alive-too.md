@@ -24,24 +24,36 @@ status: validated
 # Plants Are Alive Too
 
 ## Core Idea
-Plants are living things even though they do not walk, talk, or eat like animals. Plants grow, need water and sunlight, respond to their surroundings, and make new plants through seeds. They are alive in their own quiet way.
+Plants are living things, though they do not walk, talk or eat as animals do. Plants grow, need water and light, respond to what is around them and make new plants. Many make seeds. Trees, grass and moss are plants too.
 
 ## How It's Best Learned
-Plant a seed in a cup and watch it grow over several days. Compare it to a plastic flower that never changes. Draw the real plant at different stages and talk about what makes it alive.
+Talk about growing first and say alive after. In one study, English-speaking 4-year-olds put about half the plants in an "alive" pile, but about 8 in 10 in a "can grow" pile.
+
+1. Set a real plant beside a paper or plastic one. How can we find out which is alive? What might each have done in two weeks?
+2. Keep a record. Draw around one small new leaf, or cut a strip of paper as tall as a seedling. Look again after one and two weeks.
+3. Go and find plants: a tree, grass, moss, a weed in a crack. All are plants and alive.
+4. Cut a ripe tomato, red bell pepper or pumpkin yourself and look for seeds. Plant a few. Seeds from store food do not always sprout.
+5. Turn a pot of seedlings that leans to the window. Guess which way it will lean in some days. It usually bends back to the light.
+
+If your child says plants are not alive, say they grow and need water, then look at the record together. If nothing changes in a week, especially in cold weather, wait longer or try seedlings.
+
+Seeds are a choking risk under 3. No tasting of plants, since some are poisonous. Use bagged potting mix, or soil away from busy roads and old painted walls, and wash hands after touching it.
 
 ## Common Misconceptions
-- Many children think only animals are alive because plants do not move around.
-- Children may think a cut flower in a vase is not alive (it is dying but was alive).
-- Some children think plants do not eat, so they cannot be alive.
+- A child says a plant is not alive because it does not move. This is very common, since alive often means only animals and people at first. Ask whether it can grow.
+- A child says a tree is a tree and not a plant, or leaves out grass. Say it is both, as a dog is a dog and an animal.
+- A child says plants never eat, so they are not alive. Explain that plants make their own food with light, water and air.
+- A child says a tree with no leaves in winter is dead. Say it is usually alive, look for buds and come back in spring.
+- A child asks about cut flowers, picked carrots or fallen leaves, which were once part of a growing plant. Talk about them without marking any answer right or wrong.
 
 ## Questions
 
 ```yaml
 - question: "Why are plants considered living things?"
   type: multiple-choice
-  options: ["Because they are green", "Because they grow, need water, and can make new plants", "Because they are found outside", "Because people plant them"]
+  options: ["Because they are green", "Because they grow, need water, and can make new plants", "Because they are found outside in the sun and rain", "Because people plant them"]
   answer: 1
-  explanation: "Plants are alive because they do the things all living things do: they grow, they need water and nutrients, and they can reproduce by making seeds. Being green or being outside does not make something alive."
+  explanation: "Plants are alive because they do the things all living things do: they grow, they need water and nutrients, and they can make more of their kind, which many plants do with seeds. Being green or being outside does not make something alive."
 
 - question: "Plants are not alive because they cannot walk or talk."
   type: true-false
@@ -58,7 +70,7 @@ Plant a seed in a cup and watch it grow over several days. Compare it to a plast
 
 When you think of living things, you probably picture animals first — dogs running, birds flying, fish swimming. But look at the tree outside your window. Look at the grass in your yard. Those are alive too! Plants are living things, just like animals.
 
-Plants do not move from place to place, and they do not make sounds. That can make them seem more like rocks or chairs than like cats or dogs. But watch a plant closely over a few days or weeks, and you will see it **grow**. A tiny seed sprouts into a stem. Leaves unfold. A flower blooms. That kind of change is something only living things do.
+Plants stay in one place and are quiet, so they can seem more like rocks or chairs than like cats or dogs. But watch a plant over days or weeks, and you will see it **grow**. A seed sprouts, leaves unfold and a flower may bloom. A rock or a chair does not do that.
 
 Plants also have **needs**, just like you do. They need water, which they soak up through their roots. They need sunlight, which they catch with their leaves. They even need air. If you stop watering a plant, it wilts and dies — just like an animal that does not get food and water. Having needs and being able to die are signs that something is alive.
 

@@ -21,48 +21,63 @@ status: validated
 # Verb Phrases and Helping Verbs
 
 ## Core Idea
-A verb phrase consists of a main verb and one or more auxiliary (helping) verbs such as is, have, will, could, and should. Helping verbs convey tense, aspect, mood, and voice (She has been running; He might leave). Recognizing the complete verb phrase prevents misidentification of the sentence's predicate.
+A main verb can have one or more helping verbs: has been waiting, will stay, might leave. The main verb comes last and tells what is done. The most common helpers are am, is, are, was, were, have, has, had, do, does, did, will, would, can, could, may, might, must, shall and should. They tell when, whether it is done, and how sure or needed it is. Be, have and do can also be the only verb: she has a kite. Grammar books for older people use verb phrase in a wider sense too.
 
 ## How It's Best Learned
-Identify the full verb phrase in sentences with compound or progressive forms. Practice distinguishing helping verbs from main verbs by replacing the auxiliary with 'do/does' to test if meaning changes.
+Take a short sentence: Ola eats soup. Add helpers: is eating, has eaten, will eat, might eat. Draw the bowl each time.
+
+The main verb is the last one, and the rest help. Find all of them, also when a word stands between, as in should always lock or did Femi call.
+
+Now ask a yes or no question: Can Zoe whistle? The word that goes to the front is a helper. If there is none, do comes in: Do they play? Be is special: it goes to the front also when it is the only verb, as in Is he a singer? So for be, look for a second verb.
+
+Then look at has, is and do again. If another verb works together with it, it is a helper, as in has lost. If none does, it is the only verb. In she has a kite that flies, flies belongs to the kite.
+
+If you are stuck, ask of each word: is it a verb? Not, always and names are not.
 
 ## Common Misconceptions
-- Identifying only the main verb and ignoring auxiliaries, which loses information about tense or modality.
-- Confusing adjectives derived from past participles (the broken window) with passive verb phrases.
+- You take only the last verb. Has been waiting tells more than waiting, so take them all.
+- You take not or always in. In will not stay, the verbs are will and stay.
+- You call has a helper each time. In she has a kite, it is the only verb.
+- You take broken in the broken chair for the verb. It tells which chair. In the chair was broken by a giant, it is part of the verb.
+- You miss the helper in a question. In Did Femi call? the verbs are did and call.
 
 ## Questions
 
 ```yaml
-- question: "In the sentence 'She has been waiting for three hours,' what is the complete verb phrase?"
+- question: "The soup will not stay hot. Which words are the verbs?"
   type: multiple-choice
   options:
-    - "waiting"
-    - "has been waiting"
-    - "has been"
-    - "been waiting"
-  answer: 1
-  explanation: "'Has' and 'been' are both auxiliary verbs supporting the main verb 'waiting.' The complete verb phrase is 'has been waiting' — this combination expresses the present perfect progressive aspect, showing an ongoing action that started in the past. Identifying only 'waiting' loses the information that the action is ongoing and has lasted to the present."
+    - "will not"
+    - "stay hot"
+    - "will stay"
+    - "not stay hot"
+  answer: 2
+  explanation: "Will helps stay. Not stands in between and is no verb. Hot tells about the soup."
 
-- question: "In the sentence 'The locked door blocked the exit,' 'locked' is part of a passive verb phrase."
+- question: "In The broken chair fell, the word broken tells which chair."
   type: true-false
-  answer: false
-  explanation: "This is a key misconception. In 'The locked door,' 'locked' is a participial adjective modifying the noun 'door' — it describes what kind of door it is, not what is being done to it. A passive verb phrase requires an auxiliary: 'The door was locked by the security guard.' Without an auxiliary verb, a past participle is functioning as an adjective, not as part of a verb phrase."
+  answer: true
+  explanation: "The verb is fell. In The chair was broken by a giant, was broken is the verb."
 
-- question: "What information do auxiliary verbs add that the main verb alone cannot express?"
+- question: "Compare: It rains. It might rain. What does might add?"
   type: short-answer
-  answer: "Auxiliary verbs signal tense (will run = future), aspect (has run = perfect; is running = progressive), mood (might run = possibility; should run = obligation), and voice (was run = passive). Without auxiliaries, a verb alone cannot distinguish between these meanings."
-  explanation: "The main verb carries the core meaning of the action, but auxiliary verbs are the grammatical machinery that locates the action in time, frames its completion status, expresses the speaker's attitude toward it, and determines whether the subject is acting or being acted upon. Recognizing the full verb phrase is therefore essential for accurate interpretation of a sentence's meaning."
+  answer: "That it is possible and not sure. Helpers can tell how sure somebody is."
+  explanation: "Others tell the time (it will rain), that it is going on (it is raining) or done (it has rained)."
 ```
 
 ## Explainer
 
-You already know that a verb is the word in a sentence that describes an action or state. But in many sentences, a single word is not enough to express when something happened, whether it is finished, or how certain the speaker is. That is the job of the **verb phrase**: the main verb plus one or more **auxiliary (helping) verbs** that work together to carry the full meaning.
+Ola eats. Ola is eating. Ola has eaten. Ola will eat. Ola might eat. The main verb is the same, yet you get five stories. The small verbs in front are helping verbs. The main verb is the last one, as in has been waiting.
 
-Consider the difference between "She runs," "She is running," "She has been running," and "She might have been running." In each case, "running" or "runs" is the main verb — it names the action. But the auxiliaries transform the meaning entirely: ongoing right now, completed recently, ongoing over a past period, possible in some unspecified past. Identifying the verb phrase means capturing all of these elements, not just the main verb at the end.
+One group of helpers is be, have and do, in all their shapes. Another is will, would, can, could, may, might, must, shall and should. These tell how sure, how free or how needed: it might rain; you must stop.
 
-English uses two types of auxiliaries. **Primary auxiliaries** — *be*, *have*, and *do* — combine with main verbs to form tenses and aspects: "is writing" (progressive), "has written" (perfect), "did write" (emphatic past). **Modal auxiliaries** — *will, would, can, could, may, might, shall, should, must, ought to* — express mood: certainty, possibility, obligation, permission, or ability. "She will finish" (future certainty), "She might finish" (possibility), "She should finish" (obligation). Both types are part of the verb phrase.
+Other words can slip in between, such as not, always and already. So can the name in a question: did Femi call?
 
-A crucial distinction to develop is between a **past participle used in a verb phrase** and one used as an **adjective**. In "The window was broken by the storm," "was broken" is a passive verb phrase — "was" is the auxiliary and "broken" is the main verb. The sentence describes an action (something broke the window). But in "The broken window let in the cold," "broken" is an adjective modifying "window" — it describes the window's condition, not an ongoing action. The test: if you can remove the word and still have a complete predicate, it is likely an adjective, not part of the verb phrase.
+Be, have and do have a second life as the only verb. She has a kite. They did the dishes. Look to see whether another verb works with it.
 
-Recognizing the full verb phrase prepares you for verb tense (where you will study how different auxiliary combinations express different time relationships), passive voice (where the subject receives the action via a *be* + past-participle construction), and clause analysis (where correctly identifying the predicate depends on finding the complete verb phrase, not just the main verb).
+Watch out. In the broken chair fell, broken tells which chair, and fell is the verb. In the chair was broken by a giant, was broken is the verb.
+
+Here is a question trick. Zoe can whistle. Can Zoe whistle? They play. Do they play? When there is no helper, do comes in, except with be: Is she cold?
+
+Some ways of speaking leave a helper out, as in he eating. Some use two, as in might could. They have their own rules. School writing uses one set.
 

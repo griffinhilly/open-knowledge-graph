@@ -1,0 +1,186 @@
+{
+ "title": "Noticing and describing",
+ "intro": "Your child is learning to tell what their senses or a tool noticed apart from a guess or a like. They are also learning to describe a thing so someone else can pick it out.",
+ "errors": {
+  "guess-or-noticed": {
+   "means": "A guess may feel so sure to your child that it seems to be seen.",
+   "next": "Ask, \"Which sense told you that?\" If none did, it is a guess."
+  },
+  "mixes-noticing-and-liking": {
+   "means": "Words such as lovely or boring can sound like facts.",
+   "next": "Ask, \"Would everybody who looks have to agree?\""
+  },
+  "guess-or-liking": {
+   "means": "Both come from the speaker, so your child may mix them.",
+   "next": "Ask, \"Could we check it?\" A guess can be right or wrong. A like cannot."
+  },
+  "says-what-it-likes": {
+   "means": "Your child may see a description as praise.",
+   "next": "Ask, \"Could a stranger use this word to find it?\""
+  },
+  "fits-more-than-one": {
+   "means": "The words are true, so they may seem good enough.",
+   "next": "Point to each thing in turn and ask, \"Do the words fit this one too?\""
+  },
+  "sense-does-not-fit": {
+   "means": "Your child may not have thought about which sense is in use.",
+   "next": "Have your child close their eyes, hold a thing and tell what they can still find out."
+  },
+  "no-measure": {
+   "means": "Words like big or long may feel exact to the speaker.",
+   "next": "Ask, \"How long is long?\" Look for a number and a unit."
+  },
+  "tastes-unknown": {
+   "means": "Tasting is how we learn about food, so your child may try it here.",
+   "next": "Say, \"Never taste or sniff something unknown.\" Look, and ask a grown-up."
+  }
+ },
+ "tasks": {
+  "noticed-guessed-or-liked": {
+   "title": "Noticed, guessed or liked",
+   "about": "Your child tells something noticed from a guess and from a like or dislike."
+  },
+  "words-that-find-it": {
+   "title": "Words that find it",
+   "about": "Your child finds the words that fit only one of several things."
+  },
+  "pick-the-one-i-mean": {
+   "title": "Pick mine out",
+   "materials": "You need {things}, and a ruler or a strip of paper.",
+   "setup": "Lay them in a row where you both can see. Your child chooses one in secret. Nobody points.",
+   "say": "\"Tell me about yours, so I can pick it out. Do not say where it lies.\" Take the words exactly. If they fit two, hold up both: \"These both fit. Tell me more.\" Then: \"Which word helped me most? Which did not?\" Now you describe one, with one useless word such as nice. Your child says which.",
+   "watch": [
+    {
+     "see": "Gives what only this one has, such as a scratch, a length or a material.",
+     "means": "Your child may choose words by what the other person needs.",
+     "next": "Next, your child describes it with one word only. Ask, \"Which word would do?\""
+    },
+    {
+     "see": "Says nice, normal or funny.",
+     "means": "Your child tells what they think of it.",
+     "next": "Ask, \"Could someone who has never seen it use that word?\""
+    },
+    {
+     "see": "Gives many true words that fit all of them.",
+     "means": "Your child describes well, but does not compare yet.",
+     "next": "Put two side by side and ask, \"What is different?\""
+    },
+    {
+     "see": "Holds a finger or the ruler to it and gives a size.",
+     "means": "Measuring is a strong clue.",
+     "next": "Ask, \"Would a friend on the phone know how long that is?\""
+    },
+    {
+     "see": "Says, \"Mine.\"",
+     "means": "Your child knows which one, and forgets that you do not.",
+     "next": "Say, \"I do not know whose is whose. What can I look for?\""
+    }
+   ],
+   "safety": "Use clean, whole things with no sharp edge. Pen caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "what-can-the-box-tell": {
+   "title": "What the box tells",
+   "materials": "A box with a lid, such as a shoebox, and {thing}, put in without your child seeing.",
+   "setup": "Close the lid. Your child may lift, tip and listen, and not open or smash it.",
+   "say": "\"Tell me three things you notice. No guess yet.\" Write them down. Then: \"What do you think it is? What else would do just the same?\" What your child may notice: {clue}. Your child opens the box. \"Which of your three were right, whatever was in it?\"",
+   "watch": [
+    {
+     "see": "Names a sound or a movement, and only later a thing.",
+     "means": "Your child keeps noticing and guessing apart.",
+     "next": "Ask, \"What could you put in to fool me?\""
+    },
+    {
+     "see": "Says at once what it is.",
+     "means": "The guess comes before the noticing. Most people do that.",
+     "next": "Say, \"That may be right. What did you hear or feel that told you?\""
+    },
+    {
+     "see": "Guesses wrong.",
+     "means": "This is no miss at all. A guess can fit everything noticed and still be wrong.",
+     "next": "Go back to the list and ask, \"Do the notes still hold?\""
+    },
+    {
+     "see": "Says nothing can be known without looking.",
+     "means": "Your child sees looking as the only way.",
+     "next": "Tip the box slowly and ask, \"Does it slide or roll?\""
+    },
+    {
+     "see": "Finds a second thing that would act the same.",
+     "means": "This is strong. Your child knows that one clue can have two reasons.",
+     "next": "Ask, \"What test would tell the two apart?\""
+    }
+   ],
+   "safety": "Put in nothing sharp, breakable, alive or small enough to choke on."
+  },
+  "a-note-for-a-lost-thing": {
+   "title": "A lost-thing note",
+   "materials": "Paper and pencil, and {thing} from your home, or one you both know well.",
+   "setup": "Tell the story: this thing was left on a bus, and the bus office has a whole shelf of them.",
+   "say": "\"Write or tell a note, so they can find ours and not somebody else's.\" Then read it as the clerk and ask only about what is missing. \"Which word could we take out? What would you measure?\" Many notes are right: color, size, material, and one mark that others do not have.",
+   "watch": [
+    {
+     "see": "Gives a mark that others would not have, such as a scratch or a sticker.",
+     "means": "Your child thinks about the whole shelf, not only about this thing.",
+     "next": "Ask, \"What if two people lost the same kind?\""
+    },
+    {
+     "see": "Writes \"my favorite\".",
+     "means": "That is true, and no help to a clerk.",
+     "next": "Ask, \"How would the clerk see that?\""
+    },
+    {
+     "see": "Gives only the color.",
+     "means": "This is one clue, and it may fit many.",
+     "next": "Ask, \"How many on the shelf could be that color?\""
+    },
+    {
+     "see": "Puts a name, address or phone number on the note.",
+     "means": "Your child wants it back, which is fair.",
+     "next": "Say, \"A grown-up adds that part. What tells how it looks?\""
+    },
+    {
+     "see": "Tells it and does not write.",
+     "means": "That is fine. The words count, not the spelling.",
+     "next": "Write it down as told, and read it back."
+    }
+   ],
+   "safety": "This is an exercise. Put no real name, address or phone number on the note."
+  }
+ },
+ "lines": {
+  "kind-of-sentence": "Someone looks at a thing and says this. What kind of sentence is it? Tap one. Then tap the check mark.",
+  "kind-of-sentence.seen": "This can be seen, felt, heard, smelled or measured on the thing itself.",
+  "kind-of-sentence.guess": "Nobody noticed this on the thing itself. It is an idea about it, and it needs a check.",
+  "kind-of-sentence.like": "This tells how the speaker feels about the thing. Somebody else may feel another way.",
+  "find-words.red-cup": "Which words fit the red cup and nothing else here? Tap one. Then tap the check mark.",
+  "find-words.red-cup.why": "Red fits the hat too, and plastic fits the blue cup too. Only both together fit one thing.",
+  "find-words.wood-spoon": "Which words fit the wooden spoon and nothing else here? Tap one. Then tap the check mark.",
+  "find-words.wood-spoon.why": "Two spoons are long, and only one is made of wood.",
+  "find-words.glass-ball": "Which words help a hand find the glass ball? Tap one. Then tap the check mark.",
+  "find-words.glass-ball.why": "A hand feels hard and round, and cannot see a blue line. The wool ball is round too, but soft.",
+  "find-words.metal-key": "Which words help a hand find the metal key? Tap one. Then tap the check mark.",
+  "find-words.metal-key.why": "Both are key shaped, and a hand cannot see shine. Metal is heavier than plastic the same size.",
+  "find-words.leaf-phone": "Which words tell him best how long the leaf is? Tap one. Then tap the check mark.",
+  "find-words.leaf-phone.why": "He cannot see either leaf. A number with a unit means the same to both of them.",
+  "find-words.two-drinks": "How can you find the warm one without drinking? Tap one. Then tap the check mark.",
+  "find-words.two-drinks.why": "Touch tells warm from cold. Warm and cold water have the same color and no smell.",
+  "find-words.sam-stone": "Which word does not tell what Sam noticed on the stone? Tap one. Then tap the check mark.",
+  "find-words.sam-stone.why": "Speckled can be seen and rough can be felt. Nice tells how Sam feels about it.",
+  "find-words.ana-box": "Which part is a guess? Tap one. Then tap the check mark.",
+  "find-words.ana-box.why": "Ana felt that the box is light and heard it rattle. Ana has not looked inside.",
+  "find-words.white-powder": "What is a safe way to find out more? Tap one. Then tap the check mark.",
+  "find-words.white-powder.why": "White powder can be a poison. Never taste or sniff something unknown. Look, and ask a grown-up.",
+  "find-words.three-hats": "Which words fit the first hat and nothing else here? Tap one. Then tap the check mark.",
+  "find-words.three-hats.why": "Two hats are blue and two have a hole. Only one has both.",
+  "find-words.plant": "Which words tell best how tall it is? Tap one. Then tap the check mark.",
+  "find-words.plant.why": "A number with a unit means the same to both of them.",
+  "find-words.bell-box": "What is the best way to find the bell, lids shut? Tap one. Then tap the check mark.",
+  "find-words.bell-box.why": "A bell rings and a sock does not. From outside the boxes look the same.",
+  "find-words.mud": "Which part is a guess? Tap one. Then tap the check mark.",
+  "find-words.mud.why": "Nia saw and measured the marks. Nia did not see who made them.",
+  "find-words.bag": "Which sentence tells how Omar feels about it? Tap one. Then tap the check mark.",
+  "find-words.bag.why": "Torn can be seen and heavy can be felt. Ugly is what Omar thinks of it.",
+  "find-words.green": "What can you write down for sure, only by looking? Tap one. Then tap the check mark.",
+  "find-words.green.why": "Color can be seen. Taste cannot, and clear things can be poison."
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "id": "what-is-a-folder",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Perhaps in another folder, which lies inside Photos or beside it\"",
+   "new": "    - \"In another folder, maybe inside Photos or beside it\"",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"'Essay.docx' is inside a folder called 'History,' which is inside 'School,' which is inside 'Documents'\"",
+   "new": "    - \"It is in History, inside School, inside Documents\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

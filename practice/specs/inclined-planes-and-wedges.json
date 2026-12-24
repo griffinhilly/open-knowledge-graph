@@ -1,0 +1,602 @@
+{
+ "topic": "inclined-planes-and-wedges",
+ "understand": {
+  "ramp": "a ramp lets you raise a thing with less force, over a longer way",
+  "trade": "half the force needs at least twice the way; nothing is saved: rubbing even adds a little work",
+  "steep": "the gentler the slope, the less force and the longer the way",
+  "wedge": "a wedge is a ramp that moves: pushed in, it pushes things apart to the sides",
+  "thin": "a thin, sharp wedge needs less push and opens a narrower gap; a thick one opens more and needs more push",
+  "hold": "a doorstop holds by friction",
+  "weight": "the thing weighs the same on the ramp; the ramp carries part of it"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells ramps, wedges and other things apart"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "weighs force against distance"
+  },
+  "pull": {
+   "claim": "explain",
+   "does": "measures the pull on ramps of different slope"
+  },
+  "cut": {
+   "claim": "explain",
+   "does": "compares thin and thick wedges"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "chooses a ramp for a job"
+  }
+ },
+ "errors": {
+  "ramp-or-wedge": {
+   "looks": "mixes up a ramp and a wedge",
+   "suggests": "they have the same shape",
+   "next": "ask: does it stay put while things move over it, or does it get pushed in?"
+  },
+  "sees-no-slope": {
+   "looks": "misses the slope in a thing people use every day",
+   "suggests": "such things are used so often that nobody notices them; found in studies",
+   "next": "run a finger along it: is one end thinner or lower?"
+  },
+  "every-tool-is-one": {
+   "looks": "takes any handy tool for a ramp or a wedge",
+   "suggests": "both make work easier",
+   "next": "ask: where is the slope?"
+  },
+  "machine-saves-work": {
+   "looks": "says the ramp saves work or takes weight away",
+   "suggests": "it feels easier",
+   "next": "ask: how far did you push this time?"
+  },
+  "steep-is-better": {
+   "looks": "says short and steep is easier",
+   "suggests": "short sounds like less work",
+   "next": "try both with a rubber band"
+  },
+  "friction-is-forgotten": {
+   "looks": "leaves out rubbing",
+   "suggests": "clean sums leave it out",
+   "next": "ask: what would a rough board change?"
+  },
+  "thick-goes-easier": {
+   "looks": "says a thick or blunt wedge goes in more easily",
+   "suggests": "thick looks strong",
+   "next": "press the edge and then the broad side of a ruler into dough"
+  },
+  "divides-or-not": {
+   "looks": "does not share the force over the longer way, or goes the wrong way",
+   "suggests": "the step from longer way to smaller force is new",
+   "next": "ask: three times as far: is the push bigger or smaller?"
+  }
+ },
+ "lines": {
+  "inc": "what does it work as?",
+  "inc.r": "it is a slope that stays put while something moves up or down on it",
+  "inc.w": "it is pushed in, and its slanted sides push things apart or hold them",
+  "inc.n": "it has no slope that does the job",
+  "ramp.three": "how much force does the ramp need?",
+  "ramp.three.why": "3 times as far, a third of the force: 60 ÷ 3",
+  "ramp.two": "which one needs less force?",
+  "ramp.two.why": "the same lift is spread over a longer way",
+  "ramp.work": "who does more work on the box?",
+  "ramp.work.why": "less force times more distance comes to the same",
+  "ramp.rough": "what does that do to the work, compared with lifting straight up?",
+  "ramp.rough.why": "you raise the box, and you also rub against the ramp",
+  "ramp.weigh": "how heavy is it there?",
+  "ramp.weigh.why": "gravity pulls on it just as hard; the ramp holds up part of it for you",
+  "ramp.road": "why?",
+  "ramp.road.why": "a longer, gentler slope; straight up would be too steep for engines and tires",
+  "ramp.axe": "which way does the blade push the wood?",
+  "ramp.axe.why": "the slanted sides turn a push down into pushes to the sides",
+  "ramp.thin": "which one needs less push?",
+  "ramp.thin.why": "the thin one moves the clay less far apart",
+  "ramp.stop": "what is missing now?",
+  "ramp.stop.why": "the slope presses the stop down hard, and friction does the holding",
+  "ramp.higher": "what happens to the push you need?",
+  "ramp.higher.why": "the same length for more height makes a steeper slope",
+  "ramp.stairs": "which ramp is best to use?",
+  "ramp.stairs.why": "12 feet for each foot of height is the usual rule for wheelchair ramps in the US; shorter ones are too steep and unsafe",
+  "ramp.dull": "why is it harder to cut with?",
+  "ramp.dull.why": "a broad edge must push more food aside at once"
+ },
+ "tasks": [
+  {
+   "id": "ramp-wedge-or-neither",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "inc",
+    "groups": {
+     "r": "a ramp",
+     "w": "a wedge",
+     "n": "neither one"
+    },
+    "items": [
+     {
+      "t": "The smooth way up for wheelchairs beside the steps",
+      "g": "r",
+      "e": {
+       "w": "ramp-or-wedge",
+       "n": "sees-no-slope"
+      }
+     },
+     {
+      "t": "A playground slide",
+      "g": "r",
+      "e": {
+       "w": "ramp-or-wedge",
+       "n": "sees-no-slope"
+      }
+     },
+     {
+      "t": "A long board from the ground up to a truck",
+      "g": "r",
+      "e": {
+       "w": "ramp-or-wedge",
+       "n": "sees-no-slope"
+      }
+     },
+     {
+      "t": "A road that winds up a mountain",
+      "g": "r",
+      "e": {
+       "w": "ramp-or-wedge",
+       "n": "sees-no-slope"
+      }
+     },
+     {
+      "t": "A boat launch that runs down into a lake",
+      "g": "r",
+      "e": {
+       "w": "ramp-or-wedge",
+       "n": "sees-no-slope"
+      }
+     },
+     {
+      "t": "The way for cars from floor to floor in a garage",
+      "g": "r",
+      "e": {
+       "w": "ramp-or-wedge",
+       "n": "sees-no-slope"
+      }
+     },
+     {
+      "t": "The cut-down curb at a street corner",
+      "g": "r",
+      "e": {
+       "w": "ramp-or-wedge",
+       "n": "sees-no-slope"
+      }
+     },
+     {
+      "t": "A smooth plank that leads up to a hen house",
+      "g": "r",
+      "e": {
+       "w": "ramp-or-wedge",
+       "n": "sees-no-slope"
+      }
+     },
+     {
+      "t": "The blade of an axe",
+      "g": "w",
+      "e": {
+       "r": "ramp-or-wedge",
+       "n": "sees-no-slope"
+      }
+     },
+     {
+      "t": "A chisel in a block of wood",
+      "g": "w",
+      "e": {
+       "r": "ramp-or-wedge",
+       "n": "sees-no-slope"
+      }
+     },
+     {
+      "t": "A knife that goes through an apple",
+      "g": "w",
+      "e": {
+       "r": "ramp-or-wedge",
+       "n": "sees-no-slope"
+      }
+     },
+     {
+      "t": "A doorstop shoved under a door",
+      "g": "w",
+      "e": {
+       "r": "ramp-or-wedge",
+       "n": "sees-no-slope"
+      }
+     },
+     {
+      "t": "Your front teeth in a carrot",
+      "g": "w",
+      "e": {
+       "r": "ramp-or-wedge",
+       "n": "sees-no-slope"
+      }
+     },
+     {
+      "t": "The point of a nail on its way into wood",
+      "g": "w",
+      "e": {
+       "r": "ramp-or-wedge",
+       "n": "sees-no-slope"
+      }
+     },
+     {
+      "t": "A plow that opens the soil",
+      "g": "w",
+      "e": {
+       "r": "ramp-or-wedge",
+       "n": "sees-no-slope"
+      }
+     },
+     {
+      "t": "A splitting tool for logs",
+      "g": "w",
+      "e": {
+       "r": "ramp-or-wedge",
+       "n": "sees-no-slope"
+      }
+     },
+     {
+      "t": "A round doorknob",
+      "g": "n",
+      "e": {
+       "r": "every-tool-is-one",
+       "w": "every-tool-is-one"
+      }
+     },
+     {
+      "t": "A nutcracker",
+      "g": "n",
+      "e": {
+       "r": "every-tool-is-one",
+       "w": "every-tool-is-one"
+      }
+     },
+     {
+      "t": "A flat table top",
+      "g": "n",
+      "e": {
+       "r": "every-tool-is-one",
+       "w": "every-tool-is-one"
+      }
+     },
+     {
+      "t": "A seesaw",
+      "g": "n",
+      "e": {
+       "r": "every-tool-is-one",
+       "w": "every-tool-is-one"
+      }
+     },
+     {
+      "t": "The wheel at the top of a flagpole",
+      "g": "n",
+      "e": {
+       "r": "every-tool-is-one",
+       "w": "every-tool-is-one"
+      }
+     },
+     {
+      "t": "A pair of tweezers",
+      "g": "n",
+      "e": {
+       "r": "every-tool-is-one",
+       "w": "every-tool-is-one"
+      }
+     },
+     {
+      "t": "A steering wheel",
+      "g": "n",
+      "e": {
+       "r": "every-tool-is-one",
+       "w": "every-tool-is-one"
+      }
+     },
+     {
+      "t": "A rope",
+      "g": "n",
+      "e": {
+       "r": "every-tool-is-one",
+       "w": "every-tool-is-one"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "force-or-distance",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "ramp",
+    "items": [
+     {
+      "id": "three",
+      "show": "Lifting a crate straight up takes a force of 60. A smooth ramp to the same height is 3 times as long as the lift. Leave out rubbing.",
+      "a": "20",
+      "no": {
+       "60": "divides-or-not",
+       "180": "divides-or-not"
+      }
+     },
+     {
+      "id": "two",
+      "show": "Two ramps lead to the same loading dock. One is short and steep, the other long and gentle.",
+      "a": "The long, gentle one",
+      "no": {
+       "The short, steep one": "steep-is-better",
+       "Both the same, as the dock is one height": "divides-or-not"
+      }
+     },
+     {
+      "id": "work",
+      "show": "Force times distance is called work. Sam pushes a box up a ramp that has no rubbing. Kim lifts the same box straight up.",
+      "a": "Both do the same: less force, but a longer way.",
+      "no": {
+       "Kim, since lifting takes more force.": "machine-saves-work",
+       "Sam, since the way is longer.": "divides-or-not"
+      }
+     },
+     {
+      "id": "rough",
+      "show": "A real ramp is a bit rough.",
+      "a": "You do more work in all.",
+      "no": {
+       "You do less work in all.": "machine-saves-work",
+       "Nothing.": "friction-is-forgotten"
+      }
+     },
+     {
+      "id": "weigh",
+      "show": "A box stands on a ramp.",
+      "a": "As heavy as before",
+      "no": {
+       "Lighter": "machine-saves-work",
+       "It weighs nothing as long as it rests": "machine-saves-work"
+      }
+     },
+     {
+      "id": "road",
+      "show": "A road winds round and round a mountain and does not go straight up.",
+      "a": "Cars need less force that way.",
+      "no": {
+       "The way to the top gets shorter.": "steep-is-better",
+       "The car weighs less in the bends.": "machine-saves-work"
+      }
+     },
+     {
+      "id": "axe",
+      "show": "A grown-up swings an axe straight down into a log.",
+      "a": "Apart, to the left and to the right",
+      "no": {
+       "Straight down and nowhere else": "sees-no-slope",
+       "Back up toward the handle": "sees-no-slope"
+      }
+     },
+     {
+      "id": "thin",
+      "show": "A thin wedge and a thick wedge go equally deep into clay.",
+      "a": "The thin one, as it moves less clay aside",
+      "no": {
+       "The thick one": "thick-goes-easier",
+       "Both the same": "thick-goes-easier"
+      }
+     },
+     {
+      "id": "stop",
+      "show": "A doorstop holds a heavy door. The floor gets wet and slippery, and the door moves.",
+      "a": "Friction between stop and floor",
+      "no": {
+       "The weight of the door": "friction-is-forgotten",
+       "The slope of the stop": "friction-is-forgotten"
+      }
+     },
+     {
+      "id": "higher",
+      "show": "A ramp stays as long as it is, but its top is set on a higher step.",
+      "a": "It gets bigger, as the slope is steeper.",
+      "no": {
+       "It gets smaller.": "steep-is-better",
+       "It stays the same, as the ramp is no longer.": "divides-or-not"
+      }
+     },
+     {
+      "id": "stairs",
+      "show": "A new door needs a ramp for wheelchairs. The step is 1 foot high.",
+      "a": "One that is 12 feet long",
+      "no": {
+       "One that is 2 feet long, to save space": "steep-is-better",
+       "One that is 3 feet long and very smooth": "steep-is-better"
+      }
+     },
+     {
+      "id": "dull",
+      "show": "A kitchen knife has become dull. Its edge is now a bit round.",
+      "a": "Its edge is no longer thin.",
+      "no": {
+       "Its edge is not thick enough any more.": "thick-goes-easier",
+       "It has lost its friction.": "friction-is-forgotten"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "how-hard-is-the-pull",
+   "can": "pull",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "will the band be longer or shorter than when we lifted?",
+      "r": "shorter: the ramp carries part of the load"
+     },
+     {
+      "q": "first with the stack as it is, then with a stack half as high: what will change?",
+      "r": "shorter still: a flatter slope needs less pull"
+     },
+     {
+      "q": "first on the bare board, then with a towel on it: what will change?",
+      "r": "longer again: now you also pull against rubbing"
+     }
+    ]
+   },
+   "materials": "a stiff board at least three times as long as the stack is high | a stack of books | a toy truck that rolls easily, with a load taped in: heavy enough to stretch the band clearly | one thick rubber band | a ruler",
+   "setup": "you hook the band to the front of the load | make a stack; lay the board on it",
+   "ask": "first hang the load from the band and measure the band: that is lifting | now the board. ask before: {q} | child pulls the load slowly up; measure the band while it moves | usual result: {r} | ask: what did we pay for the easier pull? measure both ways to the same height",
+   "watch": [
+    {
+     "see": "says less pull, but farther",
+     "means": "has the trade",
+     "next": "ask: what if the board were ten times as long?"
+    },
+    {
+     "see": "says the load got lighter",
+     "means": "it feels like that",
+     "next": "hang it from the band again: did it change?"
+    },
+    {
+     "see": "hardly any difference between two slopes",
+     "means": "slopes too alike, or much rubbing",
+     "next": "use a much flatter and a much steeper one"
+    },
+    {
+     "see": "band jumps about",
+     "means": "pulled in jerks",
+     "next": "slowly, straight along the board; read it in the middle of the pull"
+    }
+   ],
+   "safety": "rubber bands near no face or eye; you put them on and take them off; put them away after | a load the band can hold without stretching to more than twice its length; keep it low over the table, and feet away | small things: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "thin-edge-thick-edge",
+   "can": "cut",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tools": "a plastic picnic knife and a ruler with a thick edge",
+      "r": "the knife goes through with less push, and the ruler shoves the dough wider apart"
+     },
+     {
+      "tools": "an old plastic card and a toy block with a corner edge",
+      "r": "the card goes in easily and leaves a slit; the block needs more push and opens a wide gap"
+     },
+     {
+      "tools": "a craft stick, once with its edge down and once with its flat side down",
+      "r": "the edge goes in; the flat side only squashes"
+     }
+    ]
+   },
+   "materials": "playdough from a shop, or dough that was cooked | {tools} | a plastic board",
+   "setup": "roll a log as thick as two thumbs",
+   "ask": "ask before: which one goes through more easily? which one pushes the dough farther apart? | press each straight down, slowly, no sawing | usual result: {r} | ask: which way did you push? which way did the dough go? | ask: where are the wedges in your mouth?",
+   "watch": [
+    {
+     "see": "says the push went down and the dough went sideways",
+     "means": "sees what a wedge does",
+     "next": "ask: what would a log do that cannot squash? | it splits"
+    },
+    {
+     "see": "says the thin one is sharper",
+     "means": "right",
+     "next": "ask: what does sharp mean? look at the edge from the side"
+    },
+    {
+     "see": "the dough only squashes",
+     "means": "too soft or too thick a log",
+     "next": "cool the dough a little or roll it thinner"
+    }
+   ],
+   "safety": "nothing sharp: no real knife | dough: never made with raw flour; not for eating; many kinds contain wheat: check for allergy; keep from pets"
+  },
+  {
+   "id": "plan-the-ramp",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "a person in a wheelchair wants to get in at a door that is one step up",
+      "think": "a gentle slope, about 12 long for 1 high; not slippery; edges; a flat place at the top to open the door"
+     },
+     {
+      "job": "a piano has to go into a truck",
+      "think": "smooth boards or wheels; strong enough; ropes and people below are in danger if it slips"
+     },
+     {
+      "job": "a marble should roll as slowly as it can from a table to the floor",
+      "think": "a very long, gentle way, perhaps in zigzags; a rough path"
+     },
+     {
+      "job": "a small, old dog wants to get onto a bed",
+      "think": "gentle; not slippery for paws; short enough for the room"
+     }
+    ]
+   },
+   "materials": "paper and pencil | a ruler | books and a board to try it small, if you want",
+   "setup": "the job: {job}",
+   "ask": "say: draw a ramp for it from the side. how long, how steep, what is it made of? | ask: what is good about yours, and what does it cost? | things to think of: {think} | then: make it twice as long. what gets better, what gets worse?",
+   "watch": [
+    {
+     "see": "weighs less force against more room or more way",
+     "means": "has the trade in a real use",
+     "next": "ask: when would you choose the steep one?"
+    },
+    {
+     "see": "makes it as short as it can be",
+     "means": "saves room and forgets the push",
+     "next": "ask: would you like to be the one who pushes?"
+    },
+    {
+     "see": "thinks of rain, brakes or edges",
+     "means": "thinks like a builder",
+     "next": "ask: who might use it whom you have not thought of?"
+    }
+   ],
+   "safety": "draw and build it small; do not load or ride a real ramp for this"
+  }
+ ],
+ "left_out": {
+  "screws": "not in this page",
+  "sums with force units": "later"
+ },
+ "sources": [
+  "https://teachersinstitute.yale.edu/curriculum/units/2012/4/12.04.02.x.html",
+  "https://www.monash.edu/__data/assets/pdf_file/0012/3399690/Simple-Machines.pdf (summary only)",
+  "https://www.history.com/articles/ancient-egypt-pyramid-ramp-discovery (summary only)"
+ ]
+}

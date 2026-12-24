@@ -1,0 +1,11 @@
+{
+ "id": "what-is-friction",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Ice is colder\", \"Ice has less friction than carpet\", \"The puck is lighter on ice\", \"Carpet has more gravity\"]",
+   "new": "  options: [\"Ice is colder\", \"Ice has less friction than carpet\", \"The puck is lighter on ice\", \"Carpet has more gravity than ice\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

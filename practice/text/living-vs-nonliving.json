@@ -1,0 +1,183 @@
+{
+ "title": "Living and nonliving things",
+ "intro": "Living things grow, need water and food, and can make more of their own kind. Plants are alive even though they stay in one place, and moving does not make a toy car or a ball alive.",
+ "errors": {
+  "moves-so-alive": {
+   "means": "Your child may be using moving as the sign of life.",
+   "next": "Roll a ball and ask what made it go. Then look at a plant that has grown."
+  },
+  "rock-can-grow": {
+   "means": "Your child may think things found outdoors all grow, or may be guessing.",
+   "next": "Keep a stone beside a growing plant and look at both each week."
+  },
+  "object-can-grow": {
+   "means": "Your child may be guessing, or may hear \"bigger\" as \"big.\"",
+   "next": "Look at your child's old small shoes. Their feet grew, and the shoes did not."
+  }
+ },
+ "tasks": {
+  "animal-grows": {
+   "title": "Which animal grows",
+   "about": "This checks whether your child can pick an animal that grows by itself from among things that move or lie still."
+  },
+  "plant-grows": {
+   "title": "Which plant grows",
+   "about": "A plant stays in one place. Can your child still pick it as something that grows?"
+  },
+  "two-trays": {
+   "title": "Grows and alive",
+   "materials": "You need {plant}, {mover}, {still}, two trays or sheets of paper, and a photo of a baby or a young animal such as a puppy. Do not use a grown pet.",
+   "setup": "First, show {mover} moving. If something cannot be moved, your child can point to it and then to a tray.",
+   "say": "\"Which can grow bigger all by themselves? Put those here.\" Then mix them again. \"Which ones are alive?\" The plant and the baby or young animal belong both times, and {mover} and {still} do not.",
+   "watch": [
+    {
+     "see": "Puts the plant with things that grow, but leaves it out of alive.",
+     "means": "Your child may have the idea, and for now the word alive may mean only animals and people. This is common.",
+     "next": "Say that plants are alive too: they grow and need water."
+    },
+    {
+     "see": "Puts {mover} with the alive things.",
+     "means": "Moving may be your child's sign of life.",
+     "next": "Ask, \"What does it eat? How did it get this big?\""
+    },
+    {
+     "see": "Leaves the plant out both times.",
+     "means": "Your child may not have seen a plant grow.",
+     "next": "Mark a plant's height on a stick and look again in a few days."
+    },
+    {
+     "see": "Chooses the plant and the baby or young animal both times, and leaves out {mover} and {still}.",
+     "means": "Your child may hold the idea across animals and plants.",
+     "next": "Talk about a harder one, such as a mushroom (alive, because it grows) or a cloud (not alive, though it moves and changes)."
+    },
+    {
+     "see": "Puts everything on the tray.",
+     "means": "Your child may enjoy filling the tray, or may not have followed the question.",
+     "next": "Hold up one thing at a time and ask, \"Can this one grow bigger by itself?\""
+    }
+   ],
+   "safety": "Wash hands after touching plants and soil. Small toys, stones and seeds are a choking risk for a child under 3 or one who mouths things."
+  },
+  "what-made-it-go": {
+   "title": "What made it go",
+   "materials": "You need {mover}.",
+   "setup": "Push or blow {mover} so it moves across the floor.",
+   "say": "\"What made it go?\" Then ask, \"Think of {animal}. It moves too. What can it do that this cannot?\" Possible answers: eat, drink, grow, have babies, go by itself, {does}.",
+   "watch": [
+    {
+     "see": "Says a push or a blow made it go.",
+     "means": "Your child sees that the movement came from outside.",
+     "next": "Ask what makes {animal} go."
+    },
+    {
+     "see": "Names eating, growing or having babies.",
+     "means": "Your child may have a reason that goes beyond moving.",
+     "next": "Ask the same about a tree, which does not walk."
+    },
+    {
+     "see": "Says it wanted to go.",
+     "means": "Your child may be playing, or may give objects wishes.",
+     "next": "Leave it alone and wait together. Does it go again?"
+    },
+    {
+     "see": "Names only legs, eyes or a face.",
+     "means": "Your child is comparing looks. That is true of many animals, but plants have none of these and are alive.",
+     "next": "Look at a plant together and ask what it does."
+    },
+    {
+     "see": "Names what {animal} does, such as {does}.",
+     "means": "That is true and a good answer. It tells what this animal does by itself.",
+     "next": "Ask, \"What does it need so it can keep doing that?\""
+    }
+   ],
+   "safety": "Small toys are a choking risk for a child under 3 or one who mouths things."
+  },
+  "where-new-ones-come-from": {
+   "title": "Where new ones come from",
+   "materials": "Nothing to gather.",
+   "setup": "Sit together, or talk while you walk.",
+   "say": "\"Where does a brand new {living} come from? Show me or tell me.\" Then ask, \"Where does a brand new {object} come from?\" For you: the living one comes from {from}. Objects are made by people.",
+   "watch": [
+    {
+     "see": "For the living one, tells of {from}.",
+     "means": "Your child may know that living things make more of their own kind.",
+     "next": "Ask what the new one needs so it can grow."
+    },
+    {
+     "see": "Names a living start of the wrong kind, such as a seed for a cat or an egg for a tree.",
+     "means": "Your child may have part of the idea: it comes from something living.",
+     "next": "Say it comes from {from}. Then, together, {look}."
+    },
+    {
+     "see": "Says the store for both.",
+     "means": "That is a fair answer, since many things come from a store.",
+     "next": "Ask, \"And before the store?\""
+    },
+    {
+     "see": "Gives the object a baby or a parent.",
+     "means": "Your child may be joking, or may think all things have babies.",
+     "next": "Enjoy it, then ask who made the object."
+    },
+    {
+     "see": "Has no idea.",
+     "means": "Your child may not have met this yet.",
+     "next": "Together, {look}."
+    }
+   ],
+   "safety": "If you cut fruit, you use the knife. The seeds are not for eating, and they are a choking risk for a child under 3. On a walk, hold hands near streets and stop away from traffic to talk or play.",
+   "values": {
+    "cut an apple open, look for the seeds": "cut an apple open and look for the seeds"
+   }
+  },
+  "odd-finds": {
+   "title": "Hunt for odd ones",
+   "materials": "Nothing to gather.",
+   "setup": "Look around together {place}.",
+   "say": "\"Can you find {find}?\" Then ask, \"How do you know?\" Possible finds: {answers}.",
+   "watch": [
+    {
+     "see": "Finds one and gives a reason about growing, eating or drinking, or about not doing these.",
+     "means": "Your child may be going by what living things do rather than how they look.",
+     "next": "Swap, and let your child set a hunt for you."
+    },
+    {
+     "see": "Finds one but cannot say why.",
+     "means": "Knowing often comes before the words.",
+     "next": "Offer two reasons to choose from: {reasons}."
+    },
+    {
+     "see": "Chooses something that does not fit.",
+     "means": "{slip}.",
+     "next": "Say, \"Let us check.\" {check}"
+    },
+    {
+     "see": "Wants to look at something else.",
+     "means": "The walk is more interesting than the hunt, and that is fine.",
+     "next": "Follow your child and talk about that thing."
+    }
+   ],
+   "safety": "Hold hands near streets, and do not run after things that blow. Look at plants and insects, but do not taste or pick them. Wash hands after. At a window, keep it closed or guarded, with no climbing.",
+   "values": {
+    "a car, a flag, water in the gutter, a blown bag": "a car, a flag, water in the gutter, a bag blown by the wind",
+    "it grows, or it is big": "\"It grows\" or \"It is big\"",
+    "it does not eat or grow, or it is fast": "\"It does not eat or grow\" or \"It is fast\"",
+    "it grows, or it is little": "\"It grows\" or \"It is little\"",
+    "it never grew, or it is hard": "\"It never grew\" or \"It is hard\"",
+    "does it stay in one place? does it grow and need water?": "Ask, \"Does it stay in one place? Does it grow and need water?\"",
+    "does it move? does it eat or grow?": "Ask, \"Does it move? Does it eat or grow?\"",
+    "is it smaller than your thumb? does it eat, drink or grow?": "Ask, \"Is it smaller than your thumb? Does it eat, drink or grow?\"",
+    "did it ever grow? was it once part of a plant or an animal? wood, dry leaves, paper and shells were": "Ask, \"Did it ever grow? Was it once part of a plant or an animal?\" For you: wood, dry leaves, paper and shells were once part of one.",
+    "may think a still thing such as a rock is alive, or may have kept only one part of the hunt in mind": "Your child may think a still thing such as a rock is alive, or may have kept only one part of the hunt in mind",
+    "may use moving as the sign of life, or may have kept only one part of the hunt in mind": "Your child may be using moving as the sign of life, or may have kept only one part of the hunt in mind",
+    "may be going by size alone": "Your child may be going by size alone",
+    "may take never alive to mean not moving now": "Your child may take \"never alive\" to mean not moving now"
+   }
+  }
+ },
+ "lines": {
+  "grow-animal": "Which one can grow bigger all by itself? Tap it.",
+  "grow-animal.why": "Animals start small and grow. Rocks do not grow by themselves. Things people make do not grow by themselves.",
+  "grow-plant": "Which one can grow bigger all by itself? Tap it.",
+  "grow-plant.why": "Plants stay in one place, but they grow. Rocks do not grow by themselves. Things people make do not grow by themselves."
+ }
+}

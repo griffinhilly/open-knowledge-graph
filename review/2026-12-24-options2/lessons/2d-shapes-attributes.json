@@ -1,0 +1,23 @@
+{
+ "id": "2d-shapes-attributes",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"She is correct; orientation is part of what makes a shape a triangle\"",
+   "new": "    - \"She is correct; a shape is only a triangle when one of its corners points straight up\"",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"She is wrong; a triangle is defined by having 3 straight sides and 3 vertices, regardless of how it is positioned\"",
+   "new": "    - \"She is wrong; 3 straight sides and 3 vertices make a triangle, whichever way it is turned\"",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"She is wrong; triangles don't need to have straight sides\"",
+   "new": "    - \"She is wrong; a triangle does not need to have straight sides or any vertices at all\"",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

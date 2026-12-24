@@ -1,0 +1,185 @@
+{
+ "title": "Making up stories",
+ "intro": "Your child is learning that someone, something that happens and how it turns out are enough to start a story. It can be short, silly or impossible, it needs no writing, and the teller can change it as often as they like.",
+ "errors": {},
+ "tasks": {
+  "oh-no-but-luckily": {
+   "title": "Oh no, but luckily",
+   "materials": "Nothing needed.",
+   "setup": "This is good for a wait, a walk or a long ride. You say every \"oh no,\" and your child says every \"but luckily.\"",
+   "say": "Say, \"Once {start}. Oh no, and then …\" Add one small trouble. Your child goes on with \"But luckily …\" Go back and forth four or five times, then ask, \"And how does it end?\"",
+   "watch": [
+    {
+     "see": "Adds something that goes on from yours.",
+     "means": "Your child is building on what was said.",
+     "next": "Swap, so your child says the \"oh no.\""
+    },
+    {
+     "see": "Adds something from nowhere.",
+     "means": "Stories jump, and that is allowed.",
+     "next": "Use it in your next bit so that it fits."
+    },
+    {
+     "see": "Fixes it all at once.",
+     "means": "A quick end can be fun.",
+     "next": "Say, \"That was quick. What about tomorrow?\""
+    },
+    {
+     "see": "Makes it worse and worse.",
+     "means": "Trouble may be the fun part.",
+     "next": "Swap jobs, so you do the \"but luckily.\""
+    },
+    {
+     "see": "Laughs and says nothing.",
+     "means": "Your child may be enjoying yours.",
+     "next": "Offer two \"but luckily\" ideas to choose from."
+    }
+   ],
+   "safety": "Near a road, hold hands."
+  },
+  "someone-who-wants": {
+   "title": "Someone who wants something",
+   "materials": "Nothing needed.",
+   "setup": "Your child can choose someone and a wish of their own, or use this one: {who} who wants {want}.",
+   "say": "Ask one at a time, and wait after each: \"What is their name? Why is it hard for them? What do they try? Does it work?\" Then your child tells it all, or you tell it back to your child. Not getting the wish is a fine end too.",
+   "watch": [
+    {
+     "see": "Makes something get in the way, and gives an end.",
+     "means": "Your child has a story with a pull in it.",
+     "next": "Ask who else would like to hear it."
+    },
+    {
+     "see": "Gives them what they want at once.",
+     "means": "It is a happy short story.",
+     "next": "Ask, \"And if it had not been so easy?\""
+    },
+    {
+     "see": "Answers each question but does not tell the whole story.",
+     "means": "The bits are there.",
+     "next": "Tell it back in your child's words."
+    },
+    {
+     "see": "Tells about a known character from a book or show.",
+     "means": "Borrowing is how many stories start.",
+     "next": "Ask, \"What do they do that they never did before?\""
+    },
+    {
+     "see": "Goes for fights and crashes.",
+     "means": "Many children like big action.",
+     "next": "Go along, and ask what the other one wanted."
+    }
+   ]
+  },
+  "three-things-one-story": {
+   "title": "Three things, one story",
+   "materials": "{things}, or any three things your child picks.",
+   "setup": "Put the three things out in front of your child.",
+   "say": "\"These three are all in one story. Who is it about?\" Wait. The things can be what they are or something else. If your child is stuck, offer this: {use}. Your child moves them and tells.",
+   "watch": [
+    {
+     "see": "Makes one story with all three.",
+     "means": "Your child is finding links between unlike things.",
+     "next": "Add one more thing in the middle of the story."
+    },
+    {
+     "see": "Tells about one thing only.",
+     "means": "One may be enough.",
+     "next": "Ask, \"Does the next one know about this?\""
+    },
+    {
+     "see": "Says what each thing is for.",
+     "means": "Your child is seeing the things as they are.",
+     "next": "Pick one up and give it a voice."
+    },
+    {
+     "see": "Plays without telling.",
+     "means": "The story may be in your child's hands.",
+     "next": "Say aloud what you see happening, then wait."
+    },
+    {
+     "see": "Wants other things.",
+     "means": "Choosing is a good start.",
+     "next": "Let your child fetch three."
+    }
+   ],
+   "safety": "Use things too big to fit in a mouth. No loose scarf or bag over the head or around the neck."
+  },
+  "who-lives-here": {
+   "title": "Who lives here?",
+   "materials": "Nothing needed.",
+   "setup": "Find a place like this, outdoors or at home: {place}. Crouch down and look, and do not reach in.",
+   "say": "Whisper, \"Who could live here?\" Wait. Then ask, \"{ask1}\" Then, \"One day something happened to them. What?\" Later, your child can tell it to someone at home.",
+   "watch": [
+    {
+     "see": "Makes up somebody and something that happens.",
+     "means": "A place has set off a story.",
+     "next": "Come back another day and ask, \"What happened next?\""
+    },
+    {
+     "see": "Says who, but nothing happens.",
+     "means": "A character is a good start.",
+     "next": "Say, \"One day there was a knock.\""
+    },
+    {
+     "see": "Names a real animal, such as an ant or a spider.",
+     "means": "That may be true.",
+     "next": "Ask, \"What would that one tell us?\""
+    },
+    {
+     "see": "Says \"nobody.\"",
+     "means": "Your child sees it as it is.",
+     "next": "Ask, \"Who used to?\" Or say who you think."
+    },
+    {
+     "see": "Is a little scared.",
+     "means": "Thinking of someone hidden can be scary.",
+     "next": "Make them tiny and friendly, or go on to something else."
+    }
+   ],
+   "safety": "Keep hands out of holes and cracks, where there may be animals or glass. Stay away from the road. Near water, even a puddle, stay right beside your child.",
+   "values": {
+    "what do they have for breakfast?": "What do they have for breakfast?",
+    "what are they afraid of?": "What are they afraid of?",
+    "who comes to visit them?": "Who comes to visit them?"
+   }
+  },
+  "i-write-you-say": {
+   "title": "You tell, I write",
+   "materials": "{paper}. If you use paper, you also need something to write with.",
+   "setup": "Say, \"You tell a story, and I put down just what you say.\"",
+   "say": "Write it word for word, without mending it. Read it back slowly, just as told. Ask, \"Is that how you want it? Do you want to change or add something?\" Change it as your child says. Then {after}.",
+   "watch": [
+    {
+     "see": "Changes or adds something.",
+     "means": "Your child may be hearing their own story as a listener does.",
+     "next": "Read the new one."
+    },
+    {
+     "see": "Keeps it just as it is.",
+     "means": "It may be finished.",
+     "next": "Read it again tomorrow."
+    },
+    {
+     "see": "Talks too fast for you to write.",
+     "means": "The story runs ahead of the pen.",
+     "next": "Say, \"Wait, I want to get it all,\" or record the voice."
+    },
+    {
+     "see": "Tells one sentence.",
+     "means": "One sentence can be a story.",
+     "next": "Read it with feeling and ask, \"Is there more?\""
+    },
+    {
+     "see": "Wants to write it too.",
+     "means": "Marks and scribbles are your child's writing.",
+     "next": "Let your child write under yours and read it to you."
+    }
+   ],
+   "values": {
+    "act it out together, with child as the boss": "act it out together, with your child as the boss",
+    "child draws one part of it": "your child draws one part of it"
+   },
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

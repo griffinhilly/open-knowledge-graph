@@ -22,55 +22,78 @@ status: draft
 # Transportation Then and Now
 
 ## Core Idea
-Transportation is how people and goods move from one place to another. Long ago, people walked, rode horses, sailed on boats, or traveled in horse-drawn carriages. Over time, new inventions like trains, cars, and airplanes made travel faster and easier. By comparing transportation then and now, we can see how inventions have changed the way people live, work, and connect with each other.
+Each new way to travel built on older ones. Old ways stay in use, such as walking, boats, bicycles and animals. Some new things are old: in 1900 about a third of the cars in the United States were electric. New ways helped many and harmed some. Who may ride, and who can, was and is not the same for all.
 
 ## How It's Best Learned
-Create a transportation timeline showing how travel has changed: walking, horses, boats, steam trains, cars, airplanes, rockets. Sort pictures of old and new vehicles and discuss which came first. Discuss how long a trip would take by different methods (walking vs car vs airplane). Read stories about the first train rides or the Wright Brothers' first flight.
+1. Choose a place 12 miles away. How long would it take on foot at 3 miles an hour? By bicycle at 10? By car at 30?
+2. Push a box with a few books in it over the floor. Then lay eight round pencils under it and push again. The box is no heavier than you can lift.
+3. Stand at a window or on the sidewalk with a grown-up for ten minutes. Make a mark for each way somebody goes by.
+4. Ask: which of them would have been there 150 years ago?
+5. Ask of a bus or a train: who cannot get on? What would help?
+
+Stuck? Ask: who or what makes it go? Feet, animals, wind, steam, gasoline or electricity?
+
+A grown-up stands with you, well back from the road. At a window, keep it closed or guarded and do not climb on the sill. Pencils roll, so pick them up at once. Keep fingers and toes out from under the box.
 
 ## Common Misconceptions
-- Children may think cars and airplanes have always existed (both were invented in the late 1800s and early 1900s).
-- Some children believe older forms of transportation are completely gone (horses, bicycles, and boats are still used today).
-- Children may not realize how much transportation changed daily life (faster travel meant people could live farther from work and visit distant family).
+- You may think electric cars are a new idea. (They were common in 1900.)
+- You may think trains always had engines. (The first ran on rails behind horses.)
+- You may think subways are modern. (In 1863 a steam engine pulled a train under London. The tunnels were full of smoke.)
+- You may think donkeys and horses are only for long ago. (On a steep path a donkey may be the best way today.)
+- You may think faster is always better. (In a full city half a mile can be quicker on foot.)
+- You may think railroads were good for all. (They crossed the land of Native nations, who had no fair say. Many Chinese workers who built them were paid less than white workers, and hardly anybody wrote down their names.)
 
 ## Questions
 
 ```yaml
-- question: "Before cars were invented, how did most people travel long distances?"
+- question: "In 1900 about a third of the cars in the United States ran on something that many think is new. On what?"
   type: multiple-choice
-  options: ["By airplane", "By horse, horse-drawn carriage, boat, or on foot", "By subway", "By helicopter"]
-  answer: 1
-  explanation: "Before cars, people traveled by horse, horse-drawn carriage, boat, or simply by walking. These were the main ways people got around for thousands of years. Cars were not invented until the late 1800s."
+  options: ["on solar power", "on wood gas", "on electricity"]
+  answer: 2
+  explanation: "Later nearly all ran on gasoline. Now electric cars are back."
 
 - question: "The airplane was invented before the horse-drawn carriage."
   type: true-false
   answer: false
-  explanation: "Horse-drawn carriages were used for hundreds of years before the airplane was invented. The Wright Brothers flew the first successful airplane in 1903, while horse-drawn carriages were common as far back as ancient times."
+  explanation: "Horses pulled carriages for hundreds of years before anybody flew. The Wright brothers flew their airplane in 1903."
 
-- question: "How did the invention of cars change people's daily lives?"
+- question: "Name one thing that got better with cars and one thing that got worse."
   type: short-answer
-  answer: "Cars let people travel farther and faster, so they could live farther from where they worked, shop in other towns, and visit family and friends more easily."
-  explanation: "A good answer explains that cars made travel faster and more convenient, which changed where people lived, worked, and spent their time. Cars also led to the building of roads, highways, and suburbs."
+  answer: "The doctor reached sick people faster. The streets got loud, and children could no longer play there."
+  explanation: "A good answer names both sides and says for whom."
 
-- question: "Which of these types of transportation was invented most recently?"
+- question: "What came first?"
   type: multiple-choice
-  options: ["A sailboat", "A horse-drawn wagon", "A bicycle", "A jet airplane"]
-  answer: 3
-  explanation: "Jet airplanes were developed in the mid-1900s, making them the most recent invention on this list. Sailboats and horse-drawn wagons have been around for thousands of years, and bicycles were invented in the 1800s."
+  options: ["a train under London, pulled by steam", "an airplane with an engine", "a huge ship full of steel containers"]
+  answer: 0
+  explanation: "That was in 1863. The Wright brothers flew in 1903, and container ships came in the 1950s."
 
 - question: "Since we have cars and airplanes, nobody uses horses or boats for transportation anymore."
   type: true-false
   answer: false
-  explanation: "People still use horses for transportation in some parts of the world, and boats remain essential for crossing water, shipping goods, and fishing. Older forms of transportation did not disappear — they just became less common for everyday travel in many places."
+  explanation: "In some places a horse or a donkey is still the best way. Big ships carry most of the goods that go between countries."
 ```
 
 ## Explainer
 
-How did you get to school today? Maybe you rode a **bus**, or someone drove you in a **car**, or maybe you walked or rode a **bicycle**. Now imagine living 200 years ago. There were no cars, no buses, and no paved roads in most places. If you needed to go somewhere, you would **walk**, ride a **horse**, or travel in a **horse-drawn carriage** that bounced over bumpy dirt roads.
+How did your shoes get here? Maybe in a steel box on a huge ship.
 
-For thousands of years, the fastest way to travel on land was on horseback. Boats and ships were the main way to cross water, and a journey that takes a few hours today by car might have taken **days or even weeks** on foot or by horse. Long-distance travel was a rare and difficult adventure, not something people did every day.
+On rails, horses first pulled coaches. Steam engines pulled passenger trains from the 1820s. In 1863 steam trains ran under London, full of smoke, and from 1890 electric ones ran there. In 1964 a high-speed train ran from Tokyo to Osaka.
 
-Then came a series of amazing inventions that changed everything. In the early 1800s, the **steam engine** was used to power trains, which could carry people and goods much faster than horses. By the late 1800s, the first **automobiles** (cars) were invented. In 1903, the **Wright Brothers** flew the first successful airplane. Suddenly, people could travel faster and farther than ever before.
+In the air, people rose in a hot-air balloon in 1783. Gliders of cloth and willow followed in the 1890s. The Wright brothers flew an airplane with an engine in 1903. Jets full of passengers came in the 1950s, and rockets fly to the space station.
 
-Each new form of transportation changed how people lived. **Trains** allowed people to move to new cities and ship goods across the country. **Cars** let people live farther from their workplaces and created the need for roads and highways. **Airplanes** made it possible to cross entire oceans in just a few hours, connecting people around the world.
+On water came hollowed-out logs with paddles, ships with sails, steamboats with paddle wheels and container ships.
 
-Today, we have **electric cars**, **high-speed trains**, and rockets that can carry people into **space**. Transportation keeps changing and improving. But the basic idea has stayed the same throughout all of history: people need ways to get from one place to another, and they have always been creative about finding ways to do it.
+The first bicycles had no pedals, and you pushed with your feet. Then came pedals on the front wheel, then a chain to the back wheel. Now some have a battery.
+
+Electric cars were common in 1900, nearly gone later and are back today.
+
+In 1869 a railroad crossed the United States, and months became about a week. Thousands of Chinese workers built much of it and were left out of the famous photo. The builders laid it through the land of Native nations and gave them no fair say. It brought settlers, soldiers and hunters. Soldiers and settlers forced many nations off their land. Hunters killed nearly all the buffalo that Native people of the Plains lived from. These nations live today.
+
+Not everybody may ride. In Montgomery in 1955, a rule made Black riders give up seats to white riders. Black riders stayed off the buses for over a year and went to court, and the rule fell.
+
+Not everybody can ride. A ramp helps people with wheelchairs, strollers and heavy bags.
+
+Cars let people live far from work. Homes, shops and roads spread out, bakeries got too far to walk to and the air got dirtier.
+
+Old ways work today too: a donkey with the mail on a steep path, feet in a full city.

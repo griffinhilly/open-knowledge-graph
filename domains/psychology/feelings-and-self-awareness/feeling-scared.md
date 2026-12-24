@@ -28,12 +28,25 @@ status: draft
 Scared is the jumpy, shaky feeling you get when something seems dangerous or unknown — like a loud noise, a dark room, or being away from your family. Fear is your body's way of trying to protect you, and everyone feels scared sometimes.
 
 ## How It's Best Learned
-Read stories about characters who feel scared and discuss what helped them feel better. Have children draw or describe something that scares them. Practice saying 'I feel scared' and talk about who they can go to for help when they are afraid.
+Pick a fear your child does not have, and stop when they want.
+
+1. A toy is scared of the bath drain or a dark corner. Ask what we could do for the toy.
+2. Ask how the toy can let a grown-up know: words, calling or a hand squeeze.
+3. The toy climbs two steps of the slide and comes down. It was scared and brave together. A small step counts, and 'not today' is also ok.
+4. Later, ask what the scared feeling might help the toy do: stop, step back or get help. Sometimes there is no danger, such as a coat in the dark.
+
+Try shadow play with a flashlight in a slightly dim room. Your child holds the light and says when to stop. Tell a small true thing that scared you and what helped.
+
+When your child really is scared, stay close, believe it and do not laugh. Light, company, knowing what will happen and small steps your child chooses can help. Never force them toward what they fear, or shut them in the dark.
+
+Let your child's feeling stand, without calling it right or wrong. If fear often stops sleep, play, eating or leaving home, talk to their doctor.
 
 ## Common Misconceptions
-- Thinking that being scared means you are not brave; bravery means doing something even when you feel scared.
-- Believing that only little kids feel scared; grown-ups feel scared too.
-- Assuming that what scares one person should scare everyone; people are afraid of different things.
+- Your child says a scared toy is not brave. Say it was scared and did a little anyway, and that is brave.
+- Your child says 'I am never scared', or that grown-ups are not. Tell a small true time you were scared.
+- Your child laughs at someone's fear, or says there is nothing to be scared of. Say it feels scary to that person, and we can stay with them.
+- Your child thinks a scared feeling always means real danger. Stop and look together. Sometimes it is a coat in the dark.
+- Your child calls scared 'sad' or 'mad'. The word 'scared' often comes later, so use it in a story.
 
 ## Questions
 
@@ -51,7 +64,7 @@ Read stories about characters who feel scared and discuss what helped them feel 
 
 - question: "Who feels scared?"
   type: multiple-choice
-  options: ["Only little kids", "Only grown-ups", "Only very nervous people", "Everyone feels scared sometimes"]
+  options: ["Only little kids", "Only grown-ups", "Only people who are very nervous", "Everyone feels scared sometimes"]
   answer: 3
   explanation: "Everyone feels scared sometimes — kids and grown-ups alike. Feeling scared is a normal part of being alive and does not mean there is anything wrong with you."
 
@@ -63,7 +76,7 @@ Read stories about characters who feel scared and discuss what helped them feel 
 - question: "What is something that scares you, and who could help you feel braver?"
   type: short-answer
   answer: "I am scared of storms. My mom could help me feel braver by holding my hand"
-  explanation: "A good answer tells about something real that scares you and names someone safe you could go to. Grown-ups who love you can help when you feel scared."
+  explanation: "Any answer is fine, and so is 'I do not want to say' or a story about a toy. It helps to know someone safe you could go to. Grown-ups who love you can help when you feel scared."
 ```
 
 ## Explainer
@@ -76,4 +89,4 @@ Something special to remember is that different people are afraid of different t
 
 When you feel scared, it helps to go to someone you trust — like a mom, dad, teacher, or grandparent. You can say "I feel scared" and they can help you feel safer. Sometimes they hold your hand, sometimes they stay nearby, or sometimes they help you understand that you are actually safe.
 
-Remember, **scared feelings come and go, just like all other feelings.** You can learn to be brave with your fear, and grown-ups are there to help you every step of the way.
+Remember, **scared feelings come and go, just like all other feelings.** You can tell a grown-up you trust when you are scared. If the first grown-up does not help, tell another one. Small steps count, and 'not today' is okay.

@@ -1,0 +1,376 @@
+{
+ "topic": "simple-songs-and-singing",
+ "understand": {
+  "ear": "you can learn a song by ear: listen, sing one line back, add the next",
+  "more": "a song is words, tune, rhythm, form and the way you sing it",
+  "start": "a song may begin on any note; choose one that feels easy for you",
+  "mend": "practice the place that goes wrong, not the whole song",
+  "own": "the songs you know are your repertoire (say REP-er-twar)",
+  "from": "every song came from somebody: ask who made it and who taught it to you",
+  "all": "everybody may sing; voices differ and change"
+ },
+ "can": {
+  "help": {
+   "claim": "recognize",
+   "does": "chooses what helps a singer in trouble"
+  },
+  "learn": {
+   "claim": "produce",
+   "does": "learns a new short song by ear"
+  },
+  "start": {
+   "claim": "transfer",
+   "does": "finds a good starting note"
+  },
+  "look": {
+   "claim": "explain",
+   "does": "finds the parts of music in a song"
+  },
+  "collect": {
+   "claim": "transfer",
+   "does": "learns a song from another person and keeps a list"
+  }
+ },
+ "errors": {
+  "force-helps": {
+   "looks": "wants to push, whisper or go on",
+   "suggests": "trying harder helps with many things; a voice is different",
+   "next": "ask: how could it be made easier?"
+  },
+  "more-of-the-same": {
+   "looks": "repeats it all, or goes around the trouble",
+   "suggests": "may not look for the one hard spot",
+   "next": "ask: where exactly does it go wrong?"
+  },
+  "words-are-the-song": {
+   "looks": "thinks of the words only",
+   "suggests": "the words are what one can see on paper",
+   "next": "hum it: do you still know which song it is?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "help-the-singer",
+   "can": "help",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "help",
+    "items": [
+     {
+      "id": "high",
+      "show": "Ana reaches the top of the song, and her voice cracks.",
+      "a": "start the song on a lower note",
+      "no": {
+       "push harder at the top": "force-helps",
+       "whisper the high notes": "force-helps"
+      }
+     },
+     {
+      "id": "spot",
+      "show": "Leo sings the song well, but in line three he is always wrong at the same place.",
+      "a": "sing just that place, slowly",
+      "no": {
+       "sing the whole song faster": "more-of-the-same",
+       "start from the top each time": "more-of-the-same"
+      }
+     },
+     {
+      "id": "words",
+      "show": "The words come so fast that Mia trips over them.",
+      "a": "speak them in rhythm, slowly",
+      "no": {
+       "sing them louder": "force-helps",
+       "leave the hard words out for good": "more-of-the-same"
+      }
+     },
+     {
+      "id": "sore",
+      "show": "Sam’s throat hurts and his voice is hoarse. The song is not perfect yet.",
+      "a": "stop and rest the voice",
+      "no": {
+       "sing on until it is right": "force-helps",
+       "whisper the song instead": "force-helps"
+      }
+     },
+     {
+      "id": "long",
+      "show": "A song has four verses. Rosa tries to learn them all in one evening and mixes them up.",
+      "a": "learn one verse, then add the next",
+      "no": {
+       "read all four again and again": "more-of-the-same",
+       "learn only the last one": "more-of-the-same"
+      }
+     },
+     {
+      "id": "air",
+      "show": "Omar runs out of air in the middle of a word.",
+      "a": "breathe where the line ends",
+      "no": {
+       "hold his breath longer each time": "force-helps",
+       "sing as softly as he can": "more-of-the-same"
+      }
+     },
+     {
+      "id": "start",
+      "show": "Two friends begin the song on different notes, and it sounds muddled.",
+      "a": "hum the first note together",
+      "no": {
+       "let the louder one win": "force-helps",
+       "begin faster": "more-of-the-same"
+      }
+     },
+     {
+      "id": "tune",
+      "show": "Nina knows the words, but she is not sure how the tune goes.",
+      "a": "listen, then hum it with no words",
+      "no": {
+       "say the words once more": "words-are-the-song",
+       "sing the words on one note": "words-are-the-song"
+      }
+     },
+     {
+      "id": "old",
+      "show": "Ben learned a song in summer. In winter half of it is gone.",
+      "a": "sing it now and then",
+      "no": {
+       "learn it only one more time": "more-of-the-same",
+       "keep the words in a drawer": "words-are-the-song"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-song-nobody-knows",
+   "can": "learn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "words": "Snail on the wall, / slow as can be, / up by the window, / looking at me.",
+      "tune": "line 1 climbs, line 2 comes down, line 3 climbs, line 4 comes home"
+     },
+     {
+      "words": "Wind in the trees, / wind in my hair, / who shut the door / when nobody’s there?",
+      "tune": "lines 1 and 2 are the same, line 3 climbs, line 4 comes home"
+     },
+     {
+      "words": "One little spoon / fell on the floor; / down went the fork / to look for some more.",
+      "tune": "line 1 stays on one note, line 2 steps down, line 3 climbs, line 4 comes home"
+     }
+    ]
+   },
+   "materials": "",
+   "setup": "this is new to everybody, made up for this page: {words} | find a tune for it before you begin, for example: {tune} | sing it to yourself until it stays the same",
+   "ask": "sing it all once, child only listens | sing line 1, child sings it back | line 2 | then 1 and 2 together | go on so to the end | then child sings it alone, you hum along if asked | next day: how much is still there? | ask: what helped you to keep it: the rhyme, the tune, the picture?",
+   "watch": [
+    {
+     "see": "sings a line back with a change",
+     "means": "songs change when they are passed on",
+     "next": "decide together which way you like"
+    },
+    {
+     "see": "has the words and not the tune",
+     "means": "one thing at a time",
+     "next": "hum it together, no words"
+    },
+    {
+     "see": "waits long before singing",
+     "means": "may be hearing it inside first",
+     "next": "give time; sing it again"
+    },
+    {
+     "see": "sings on one or two notes",
+     "means": "finding notes is learned over years",
+     "next": "sing it lower, near the speaking voice, and never say: you cannot sing"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  },
+  {
+   "id": "three-starts",
+   "can": "start",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "song": [
+      "a song you both know",
+      "the song from the card before",
+      "Happy Birthday",
+      "Twinkle, Twinkle, Little Star"
+     ]
+    }
+   },
+   "materials": "",
+   "setup": "choose {song}",
+   "ask": "sing the first line, starting on a low note | then on a note in the middle | then on a high one | ask: where was the hardest place each time? how did it feel in your throat? | child picks the best start for own voice, you for yours | is it the same one? | find a start that both can live with | ask: is it still the same song? | yes: the tune has moved, its shape is the same",
+   "watch": [
+    {
+     "see": "picks a start that feels easy",
+     "means": "listens to the own body",
+     "next": "remember it by a word: like when I say hello"
+    },
+    {
+     "see": "picks the highest to win",
+     "means": "high is no prize",
+     "next": "ask: could you sing three verses like that?"
+    },
+    {
+     "see": "starts on the same note each time",
+     "means": "the known start is strong",
+     "next": "hum a new note, count to three, begin"
+    },
+    {
+     "see": "your voices need different starts",
+     "means": "usual for a grown-up and a child",
+     "next": "sing an octave apart, or take turns"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over | hurts or gets hoarse: stop and rest the voice; still hoarse after some days, a grown-up asks a doctor"
+  },
+  {
+   "id": "song-detective",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "where is the highest note? on which word?",
+      "how": "move a hand up and down while you sing"
+     },
+     {
+      "q": "which lines have the same tune?",
+      "how": "hum line after line and give the same letter to lines that match"
+     },
+     {
+      "q": "which word is held the longest?",
+      "how": "tap the beat and count"
+     },
+     {
+      "q": "where would you sing softly, where strongly, and why?",
+      "how": "try it both ways"
+     }
+    ]
+   },
+   "materials": "a song child knows by heart | paper and pencil",
+   "setup": "choose the song | today’s question: {q}",
+   "ask": "bet first, without singing | then find out: {how} | ask: what did you find out? | child writes a line about it: in my song ... | then ask the same thing of a second song | what is alike?",
+   "watch": [
+    {
+     "see": "finds it by singing, not by guessing",
+     "means": "uses the song as a source",
+     "next": "let child ask the next question"
+    },
+    {
+     "see": "picks the loudest note as the highest",
+     "means": "loud and high are mixed",
+     "next": "sing that note softly: does it stay where it is?"
+    },
+    {
+     "see": "wants to look it up",
+     "means": "fine too, and the ear is quicker",
+     "next": "sing first, look afterwards"
+    },
+    {
+     "see": "has several answers",
+     "means": "can be right: the highest note may come twice",
+     "next": "mark each place"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  },
+  {
+   "id": "a-song-from-somebody",
+   "can": "collect",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "an older person in your family or next door",
+      "a friend who speaks another language at home",
+      "somebody who sings in a choir or a band",
+      "the grown-up beside you"
+     ]
+    }
+   },
+   "materials": "paper and pencil | a grown-up arranges it",
+   "setup": "ask {who}: will you teach me a song that somebody once taught you?",
+   "ask": "child learns a line or more by ear | asks: who taught it to you? where did you sing it? what does it tell? | writes it on a list: song, from whom, when | adds the songs they know already: that is the repertoire | then sings one of them to somebody who does not know it",
+   "watch": [
+    {
+     "see": "asks a question of their own",
+     "means": "takes an interest in the person",
+     "next": "write the answer down too"
+    },
+    {
+     "see": "the song has words you do not want to pass on",
+     "means": "some old songs mock people",
+     "next": "say so plainly, and why; ask for another one"
+    },
+    {
+     "see": "nobody has a song",
+     "means": "or they are shy",
+     "next": "hum a tune they remember, or teach them yours"
+    },
+    {
+     "see": "the list is short",
+     "means": "every list begins short",
+     "next": "one line of a song counts"
+    }
+   ],
+   "safety": "only people the family knows; a grown-up is there | sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  }
+ ],
+ "left_out": {
+  "marks for singing in tune": "it grows for years; a mark can silence a child",
+  "a list of songs one must know": "there is none",
+  "the words of songs that belong to somebody": "sing them at home, do not print them here"
+ },
+ "sources": [
+  "https://www.nidcd.nih.gov/health/taking-care-your-voice",
+  "https://discovery-pp.ucl.ac.uk/1476725/1/WELCH%202016%20McPherson_ChildAsMusician_24.pdf (summary only)"
+ ],
+ "lines": {
+  "help.high": "what helps most?",
+  "help.high.why": "a song can begin on any note; choose one that makes the top easy",
+  "help.spot": "what helps most?",
+  "help.spot.why": "the rest is fine; the time goes to the one place that needs it",
+  "help.words": "what helps most?",
+  "help.words.why": "first the mouth learns the words, then the tune comes back",
+  "help.sore": "what helps most?",
+  "help.sore.why": "a hoarse voice needs rest; whispering strains it too; if it stays, a grown-up asks a doctor",
+  "help.long": "what helps most?",
+  "help.long.why": "small pieces stay in mind better, and each one leads to the next",
+  "help.air": "what helps most?",
+  "help.air.why": "if he plans his breaths at the ends of lines, he has enough for each one",
+  "help.start": "what helps most?",
+  "help.start.why": "a note that both have heard gives them the same start",
+  "help.tune": "what helps most?",
+  "help.tune.why": "with no words the ear can follow the tune",
+  "help.old": "what helps most?",
+  "help.old.why": "songs stay when you come back to them"
+ }
+}

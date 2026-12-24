@@ -1,0 +1,545 @@
+{
+ "topic": "seasons-and-animal-behavior",
+ "understand": {
+  "why": "the hard season brings little food, or little water; that matters more than cold",
+  "ways": "travel, hibernate, store food, grow a thicker coat, change color",
+  "sleep": "hibernation is not sleep: in small animals the body gets nearly as cold as the burrow, heart and breath very slow; it saves energy",
+  "bear": "bears have a slow heart too, but stay much warmer",
+  "cue": "shorter and longer days are the main signal, with warmth and food; no animal plans with a calendar",
+  "cost": "waking up costs much fat, so nobody should disturb them",
+  "where": "in the south it is winter in June to August; near the equator it is often the dry season that is hard"
+ },
+ "can": {
+  "sleep": {
+   "claim": "recognize",
+   "does": "tells hibernation from sleep"
+  },
+  "year": {
+   "claim": "produce",
+   "does": "orders one animal's year"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "finds signals and reasons"
+  },
+  "fat": {
+   "claim": "explain",
+   "does": "works out what hibernation saves"
+  },
+  "note": {
+   "claim": "transfer",
+   "does": "keeps notes and asks what goes with what"
+  }
+ },
+ "errors": {
+  "forgets-the-other-half": {
+   "looks": "thinks July is summer everywhere",
+   "suggests": "may know one half of Earth only",
+   "next": "find Australia on a globe"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the question the other way round, or started from the end",
+   "next": "ask: which one is at the very start?"
+  },
+  "swaps-two-steps": {
+   "looks": "has one or two steps out of place",
+   "suggests": "may know the start and the end but not the middle",
+   "next": "ask: could this step happen if that one had not happened yet?"
+  },
+  "thinks-animals-plan-like-people": {
+   "looks": "gives the animal a calendar, a memory of frost or a plan",
+   "suggests": "natural in stories",
+   "next": "ask: what could it notice today?"
+  },
+  "thinks-birds-flee-the-cold": {
+   "looks": "explains it by the cold only",
+   "suggests": "people leave the cold too",
+   "next": "ask: what does a swallow eat? where is it in January?"
+  },
+  "thinks-hibernation-is-near-death": {
+   "looks": "thinks heart and breath stop",
+   "suggests": "it looks like that",
+   "next": "say: slow, but going all winter"
+  },
+  "thinks-hibernation-is-sleep": {
+   "looks": "treats hibernation as a long sleep",
+   "suggests": "books often call it that",
+   "next": "ask: how cold does your body get at night?"
+  },
+  "thinks-only-cold-is-hard": {
+   "looks": "thinks that warm places have no hard season",
+   "suggests": "may know cold winters",
+   "next": "ask: what happens to grass without rain?"
+  },
+  "thinks-the-same-one-returns": {
+   "looks": "thinks the same butterfly comes back",
+   "suggests": "birds do",
+   "next": "ask: how long does a butterfly live?"
+  }
+ },
+ "lines": {
+  "sleep-or-more": "a ground squirrel is deep in hibernation. a dog sleeps on its rug. who is this about?",
+  "sleep-or-more.hib": "in deep hibernation the body cools down to nearly the warmth of the burrow, and heart and breath get very slow",
+  "sleep-or-more.sleep": "in ordinary sleep the body stays warm, and the animal wakes up quickly",
+  "sleep-or-more.both": "hibernating and sleeping animals are both alive and resting",
+  "groundhog-year": "the year of a groundhog. start when it wakes up",
+  "groundhog-year.why": "it wakes in late winter, has young in spring, gets fat in late summer and hibernates from fall on",
+  "swallow-year": "the year of a barn swallow in the north. start in spring",
+  "swallow-year.why": "it nests where the summer brings many insects and leaves before they are gone",
+  "squirrel-year": "a gray squirrel and its acorns. start on the oak",
+  "squirrel-year.why": "it stores food in the fall and lives on it in winter; it does not hibernate",
+  "season-why.cue": "what tells them the season?",
+  "season-why.cue.why": "day length is the same every year on the same date; weather and food decide the exact day",
+  "season-why.feeder": "what does this show?",
+  "season-why.feeder.why": "puffed-up feathers keep it warm as long as it finds enough to eat",
+  "season-why.woken": "why is that bad for them?",
+  "season-why.woken.why": "warming up costs a great deal; if it happens too often, the fat does not last until spring. nobody should enter such caves",
+  "season-why.bear": "how is it different from a ground squirrel?",
+  "season-why.bear.why": "the squirrel cools down almost to freezing; a bear only by a few degrees and can wake up faster",
+  "season-why.early-spring": "what may go wrong?",
+  "season-why.early-spring.why": "birds that go by day length do not notice the early warmth; scientists have seen this in some places",
+  "season-why.south": "what do animals there do in July?",
+  "season-why.south.why": "seasons are the other way round south of the equator",
+  "season-why.dry-season": "what is the hard time there?",
+  "season-why.dry-season.why": "food and water run short; some animals walk to where it rains, some rest in the mud",
+  "season-why.fawn": "what is good about that time?",
+  "season-why.fawn.why": "nobody plans it: fawns born at that time lived more often and had young of their own",
+  "season-why.monarch": "who comes back to Canada the next summer?",
+  "season-why.monarch.why": "the butterfly starts back north in spring, lays eggs on the way and dies; its children and grandchildren fly on to Canada; about the fourth generation flies to Mexico in the fall"
+ },
+ "tasks": [
+  {
+   "id": "hibernating-or-sleeping",
+   "can": "sleep",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "sleep-or-more",
+    "groups": {
+     "hib": "the hibernating squirrel",
+     "sleep": "the sleeping dog",
+     "both": "both"
+    },
+    "items": [
+     {
+      "t": "Its body is almost as cold as the soil.",
+      "g": "hib",
+      "e": {
+       "sleep": "thinks-hibernation-is-sleep",
+       "both": "thinks-hibernation-is-sleep"
+      }
+     },
+     {
+      "t": "Its heart beats only a few times a minute.",
+      "g": "hib",
+      "e": {
+       "sleep": "thinks-hibernation-is-sleep",
+       "both": "thinks-hibernation-is-sleep"
+      }
+     },
+     {
+      "t": "It has not eaten for weeks.",
+      "g": "hib",
+      "e": {
+       "sleep": "thinks-hibernation-is-sleep",
+       "both": "thinks-hibernation-is-sleep"
+      }
+     },
+     {
+      "t": "Waking up fully takes it a long time.",
+      "g": "hib",
+      "e": {
+       "sleep": "thinks-hibernation-is-sleep",
+       "both": "thinks-hibernation-is-sleep"
+      }
+     },
+     {
+      "t": "You could think it was dead.",
+      "g": "hib",
+      "e": {
+       "sleep": "thinks-hibernation-is-sleep",
+       "both": "thinks-hibernation-is-sleep"
+      }
+     },
+     {
+      "t": "One winter of this uses up much of its fat.",
+      "g": "hib",
+      "e": {
+       "sleep": "thinks-hibernation-is-sleep",
+       "both": "thinks-hibernation-is-sleep"
+      }
+     },
+     {
+      "t": "It is up at once when the doorbell rings.",
+      "g": "sleep",
+      "e": {
+       "hib": "thinks-hibernation-is-sleep",
+       "both": "thinks-hibernation-is-sleep"
+      }
+     },
+     {
+      "t": "Its body stays warm all the time.",
+      "g": "sleep",
+      "e": {
+       "hib": "thinks-hibernation-is-sleep",
+       "both": "thinks-hibernation-is-sleep"
+      }
+     },
+     {
+      "t": "It does this every single day.",
+      "g": "sleep",
+      "e": {
+       "hib": "thinks-hibernation-is-sleep",
+       "both": "thinks-hibernation-is-sleep"
+      }
+     },
+     {
+      "t": "It will eat again today.",
+      "g": "sleep",
+      "e": {
+       "hib": "thinks-hibernation-is-sleep",
+       "both": "thinks-hibernation-is-sleep"
+      }
+     },
+     {
+      "t": "Its heart slows down only a little.",
+      "g": "sleep",
+      "e": {
+       "hib": "thinks-hibernation-is-sleep",
+       "both": "thinks-hibernation-is-sleep"
+      }
+     },
+     {
+      "t": "It has slept since lunch.",
+      "g": "sleep",
+      "e": {
+       "hib": "thinks-hibernation-is-sleep",
+       "both": "thinks-hibernation-is-sleep"
+      }
+     },
+     {
+      "t": "It is alive.",
+      "g": "both",
+      "e": {
+       "hib": "thinks-hibernation-is-near-death",
+       "sleep": "thinks-hibernation-is-near-death"
+      }
+     },
+     {
+      "t": "Its heart is beating.",
+      "g": "both",
+      "e": {
+       "hib": "thinks-hibernation-is-near-death",
+       "sleep": "thinks-hibernation-is-near-death"
+      }
+     },
+     {
+      "t": "It breathes.",
+      "g": "both",
+      "e": {
+       "hib": "thinks-hibernation-is-near-death",
+       "sleep": "thinks-hibernation-is-near-death"
+      }
+     },
+     {
+      "t": "It uses some energy.",
+      "g": "both",
+      "e": {
+       "hib": "thinks-hibernation-is-near-death",
+       "sleep": "thinks-hibernation-is-near-death"
+      }
+     },
+     {
+      "t": "It lies in a safe place.",
+      "g": "both",
+      "e": {
+       "hib": "thinks-hibernation-is-near-death",
+       "sleep": "thinks-hibernation-is-near-death"
+      }
+     },
+     {
+      "t": "It will wake up again.",
+      "g": "both",
+      "e": {
+       "hib": "thinks-hibernation-is-near-death",
+       "sleep": "thinks-hibernation-is-near-death"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "one-animal-one-year",
+   "can": "year",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "groundhog-year",
+      "steps": [
+       "It comes out of its burrow, thin.",
+       "Young are born in the burrow.",
+       "The young come out and eat plants.",
+       "It eats all day and gets fat.",
+       "It curls up in its winter burrow.",
+       "Its heart beats only a few times a minute."
+      ]
+     },
+     {
+      "id": "swallow-year",
+      "steps": [
+       "Insects fill the air again, and it arrives.",
+       "It builds a nest of mud.",
+       "Chicks in the nest call for insects.",
+       "The young learn to hunt in the air.",
+       "Many gather on the wires.",
+       "It flies to the far south."
+      ]
+     },
+     {
+      "id": "squirrel-year",
+      "steps": [
+       "Acorns ripen on the oak.",
+       "It buries them one by one.",
+       "Snow covers the ground.",
+       "It sniffs them out and digs.",
+       "A green shoot comes up from a forgotten acorn."
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-tells-them",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "season-why",
+    "items": [
+     {
+      "id": "cue",
+      "a": "The days get shorter.",
+      "no": {
+       "They look at a calendar.": "thinks-animals-plan-like-people",
+       "They feel the frost that is coming in December.": "thinks-animals-plan-like-people"
+      },
+      "show": "In September it is still warm and there is food. Many birds already get restless and fat."
+     },
+     {
+      "id": "feeder",
+      "a": "Food is what counts.",
+      "no": {
+       "Birds do not feel cold.": "thinks-birds-flee-the-cold",
+       "It forgot to leave.": "thinks-animals-plan-like-people"
+      },
+      "show": "A small bird stays all winter near a house with seeds in a feeder. It is freezing."
+     },
+     {
+      "id": "woken",
+      "a": "They burn fat they need.",
+      "no": {
+       "They get bored.": "thinks-hibernation-is-sleep",
+       "They cannot fall asleep in the light.": "thinks-hibernation-is-sleep"
+      },
+      "show": "A person shines a light into a cave and wakes bats that hibernate."
+     },
+     {
+      "id": "bear",
+      "a": "Its body stays much warmer.",
+      "no": {
+       "It wakes up to eat each day.": "thinks-hibernation-is-sleep",
+       "Its heart stops.": "thinks-hibernation-is-near-death"
+      },
+      "show": "A black bear lies in its den for months. Its heart is slow. Its body stays nearly as warm as in summer."
+     },
+     {
+      "id": "early-spring",
+      "a": "The best food is over.",
+      "no": {
+       "Nothing, birds know it in advance.": "thinks-animals-plan-like-people",
+       "The birds must hibernate.": "thinks-hibernation-is-sleep"
+      },
+      "show": "Spring comes three weeks early. Caterpillars hatch early too. Some birds come back at the usual time."
+     },
+     {
+      "id": "south",
+      "a": "Get through winter",
+      "no": {
+       "Raise their summer young": "forgets-the-other-half",
+       "Fly north to the snow": "forgets-the-other-half"
+      },
+      "show": "It is July. In southern Australia it is cold."
+     },
+     {
+      "id": "dry-season",
+      "a": "The dry season",
+      "no": {
+       "There is none, for it is warm.": "thinks-only-cold-is-hard",
+       "The winter with snow": "thinks-only-cold-is-hard"
+      },
+      "show": "In a grassland near the equator it is warm all year. For months it does not rain."
+     },
+     {
+      "id": "fawn",
+      "a": "There is much fresh green to eat.",
+      "no": {
+       "The mother has picked a warm month.": "thinks-animals-plan-like-people",
+       "Fawns like flowers.": "thinks-animals-plan-like-people"
+      },
+      "show": "Deer mate in the fall. The fawns are born in late spring."
+     },
+     {
+      "id": "monarch",
+      "a": "Its children and grandchildren",
+      "no": {
+       "The same butterfly, a year older": "thinks-the-same-one-returns",
+       "Nobody": "thinks-the-same-one-returns"
+      },
+      "show": "A monarch butterfly flies from Canada to Mexico in the fall."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "will-the-fat-last",
+   "can": "fat",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "days": "90",
+      "asleep": "90 divided by 3 is 30",
+      "left": "30",
+      "wake": "6 times",
+      "awake": "180"
+     },
+     {
+      "days": "120",
+      "asleep": "120 divided by 3 is 40",
+      "left": "20",
+      "wake": "4 times",
+      "awake": "240"
+     },
+     {
+      "days": "150",
+      "asleep": "150 divided by 3 is 50",
+      "left": "10",
+      "wake": "2 times",
+      "awake": "300"
+     }
+    ]
+   },
+   "materials": "paper and pencil | sixty strokes on paper, or sixty paper clips",
+   "setup": "a made-up animal goes into winter with sixty spoons of fat | hibernating it uses one spoon in three days | each time it wakes up costs five spoons more | awake and running about it would use two spoons a day | the winter lasts {days} days",
+   "ask": "ask first: will sixty spoons be enough? guess | work it out: fat for hibernating: {asleep} | left over: {left} | so it can wake up {wake} | awake all winter it would need {awake} | ask: so what does hibernation save? what happens if people keep disturbing it? | ask: what must it do before winter? | then ask: what would you change to help it through a winter ten days longer?",
+   "watch": [
+    {
+     "see": "compares the two ways of spending the winter",
+     "means": "may see that it is about energy, not about being tired",
+     "next": "ask: why does a squirrel with a big store not need this?"
+    },
+    {
+     "see": "divides or multiplies the wrong way",
+     "means": "three days for one spoon is tricky",
+     "next": "draw three days and one spoon, again and again"
+    },
+    {
+     "see": "says it could just eat something",
+     "means": "right, if there were food",
+     "next": "ask: what does a groundhog eat? where is that in January?"
+    },
+    {
+     "see": "says it sleeps because it is tired",
+     "means": "the usual idea",
+     "next": "ask: how tired must one be to sleep for four months?"
+    }
+   ],
+   "safety": "paper clips: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "a-season-notebook",
+   "can": "note",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "birds: which ones, how many, what they do",
+      "when": "spring and fall, when many come and go"
+     },
+     {
+      "what": "small animals: the first or last bee, ant, butterfly or moth at a lamp",
+      "when": "early spring and late fall"
+     },
+     {
+      "what": "signs: tracks, nests in bare trees, gnawed cones, frogs calling",
+      "when": "any time; winter shows tracks and nests best"
+     }
+    ]
+   },
+   "materials": "a notebook | pencil | a window or a short walk",
+   "setup": "choose one place and one time of day | best time of year: {when} | write the date, the weather and the time of sunset each time",
+   "ask": "say: for ten minutes, once a week, for at least six weeks, write down {what} | ask before you begin: what do you think will change? | after six weeks ask: what changed? did it go with the warmth, with the length of the day or with the food? how could you find out? | one way: keep the notebook for a second year and compare | ask: who is here all year?",
+   "watch": [
+    {
+     "see": "compares notes instead of guessing",
+     "means": "works as people do who study the seasons",
+     "next": "ask: which surprise would you tell others about?"
+    },
+    {
+     "see": "writes only what is new or rare",
+     "means": "these are more fun",
+     "next": "say: zero is a result too; write it down"
+    },
+    {
+     "see": "stops after two weeks",
+     "means": "six weeks are long",
+     "next": "take two days a season, always the same ones"
+    },
+    {
+     "see": "says they left because they were cold",
+     "means": "the usual idea",
+     "next": "ask: what did they eat here? is it still there?"
+    }
+   ],
+   "safety": "wild animals: look, never touch, chase, feed or pick up; a bat above all, alive or dead: a bat bite may not show and can give rabies, so call a doctor or health department after any contact | an animal bite: wash at once with soap and running water for 15 minutes, then call a doctor straight away | droppings, nests and feathers: do not touch | only plants you know are safe; no climbing plants on trunks (poison ivy, bare ones too); no berries, no mushrooms, nothing in the mouth | at a window: keep it closed, no climbing on the sill | outdoors with a grown-up, away from cars and water"
+  }
+ ],
+ "left_out": {
+  "who migrates, hibernates or stays": "covered by how-seasons-affect-animals",
+  "is a bear a true hibernator": "experts use the word in different ways",
+  "feeding wild animals": "not asked for; a feeder needs care and local rules"
+ },
+ "sources": [
+  "https://www.nps.gov/katm/blogs/bear-hibernation.htm",
+  "https://pubmed.ncbi.nlm.nih.gov/21330544/ (summary only)",
+  "https://www.open.edu/openlearn/nature-environment/natural-history/animals-the-extremes-hibernation-and-torpor/content-section-3.5.2 (summary only)",
+  "https://portal.ct.gov/deep/wildlife/fact-sheets/woodchuck",
+  "https://rspb.org.uk/birds-and-wildlife/swallow",
+  "https://monarchjointventure.org/monarch-biology/monarch-migration"
+ ]
+}

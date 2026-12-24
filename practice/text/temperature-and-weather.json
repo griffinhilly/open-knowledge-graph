@@ -1,0 +1,181 @@
+{
+ "title": "Hot, cold and weather",
+ "intro": "Temperature is how hot or cold something is. Sunshine warms the ground and the ground warms the air, shade and night are usually cooler, and places and times of day can differ. Skin compares and does not measure, and on many thermometers the line goes up when it is warmer.",
+ "errors": {},
+ "tasks": {
+  "sun-stone-shade-stone": {
+   "title": "Sun or shade",
+   "materials": "You need {pair}.",
+   "setup": "Start with both the same. Put one in sun and one in shade for about an hour.",
+   "say": "Before, ask, \"Which will be warmer? Why?\" After, feel them yourself first, then let your child feel both. For you: usually the one in the sun is warmer, because sunlight warms it. Clear winter sun may do very little.",
+   "watch": [
+    {
+     "see": "Guesses the sunny one and says why.",
+     "means": "Your child may know that sunshine warms things.",
+     "next": "Ask, \"What will happen if we swap them?\""
+    },
+    {
+     "see": "Guesses one because of its look or size.",
+     "means": "Your child has another idea.",
+     "next": "Test it, and let the feel decide."
+    },
+    {
+     "see": "Says they feel the same.",
+     "means": "That may be true on a cool day.",
+     "next": "Hold each to a cheek, or leave them longer."
+    },
+    {
+     "see": "Guesses wrong, then feels it.",
+     "means": "Your child is learning from the test.",
+     "next": "Ask, \"What did the sun do?\""
+    }
+   ],
+   "safety": "Check the heat yourself first, because dark things in strong sun can burn. Never look at the sun, even with sunglasses or through cloud. On a hot day use shade and keep it short. With water, empty the cups after. Small stones are a choking risk for a child under 3."
+  },
+  "cold-to-warm": {
+   "title": "Cold to warm cups",
+   "materials": "Three cups that look the same, with fridge water in one, water that has stood in the room in another and warm water in the third. Also a towel.",
+   "setup": "Make the warm cup no warmer than a comfortable bath, and test it. Wipe the outsides dry, and mark each cup on the side turned away from your child. Mix them up.",
+   "say": "\"Feel each with {touch}. Put them in a row, {start}.\" Then turn the cups round and look at the marks together. A row that runs the other way is in order too. Ask which end is the coldest.",
+   "watch": [
+    {
+     "see": "Puts all three in order, in either direction.",
+     "means": "Your child may compare each one with the others.",
+     "next": "Add a fourth, in between."
+    },
+    {
+     "see": "Finds one end, but mixes up the other two.",
+     "means": "Two that are close are harder to tell apart.",
+     "next": "Take the middle one away, then bring it back."
+    },
+    {
+     "see": "Changes their mind after touching another.",
+     "means": "A finger that was just in cold water feels warm water as warmer.",
+     "next": "Dry hands, wait a little and try again."
+    },
+    {
+     "see": "Pours and mixes.",
+     "means": "Your child has found how to make a new temperature.",
+     "next": "Ask, \"Is it warmer or cooler than this one?\""
+    }
+   ],
+   "safety": "No hot water, and no kettle nearby. You draw the water and test it. Wipe up spills."
+  },
+  "long-strip-warm-day": {
+   "title": "A strip for warmth",
+   "materials": "A long strip of paper, and a pencil or tape.",
+   "setup": "Feel the air at an open door or window {first} and again {second}. Tell your child that the bottom of the strip means very cold and the top means very hot.",
+   "say": "Each time, ask, \"How warm is the air? How high shall we mark it?\" Then ask, \"Which time was warmer? How can you tell from the strip?\" Usually the afternoon is higher, but weather can turn it round. If you have a thermometer, look at its line or number too.",
+   "watch": [
+    {
+     "see": "Marks the warmer time higher.",
+     "means": "Your child may use height to stand for warmth, as many thermometers do.",
+     "next": "Ask, \"Where would the inside of the fridge go?\""
+    },
+    {
+     "see": "Marks anywhere.",
+     "means": "The strip may be a drawing for now, and not a measure.",
+     "next": "Agree on two places first: ice down here, bath up here."
+    },
+    {
+     "see": "Says it was warm both times.",
+     "means": "That may be so.",
+     "next": "Ask, \"Which time would you want a sweater?\""
+    },
+    {
+     "see": "Tells it in words, not on the strip.",
+     "means": "Your child knows the difference, and the strip is the new part.",
+     "next": "Mark the strip yourself while your child says up or down."
+    }
+   ],
+   "safety": "At an open door, stay beside your child. At an open window, hold your child, with no climbing. Hold a glass thermometer yourself, and use none with mercury."
+  },
+  "warmest-spot-hunt": {
+   "title": "Warm spot, cool spot",
+   "materials": "Nothing to gather.",
+   "setup": "Walk around {place}. Feel the air and the things with the back of a hand.",
+   "say": "\"Can you find {find}?\" Then ask, \"What makes it so?\" Useful to know: sun, shade, wind, a heater or an outside wall change it. Metal and tile feel colder than wood even in the same room. Indoors, the fridge is a fair answer too; then ask for a spot outside it.",
+   "watch": [
+    {
+     "see": "Compares places before choosing.",
+     "means": "Your child may know that one place can hold many temperatures.",
+     "next": "Find the opposite spot too."
+    },
+    {
+     "see": "Gives a cause such as sun, shade or wind.",
+     "means": "Your child is looking for a reason.",
+     "next": "Ask, \"Will it be the same spot tonight?\""
+    },
+    {
+     "see": "Picks the metal or tile as the coldest.",
+     "means": "It does feel so, because it pulls warmth from the hand.",
+     "next": "Feel wood and metal from the same room, one after the other."
+    },
+    {
+     "see": "Picks a favorite place, such as the bed or your lap.",
+     "means": "For the warmest spot it may well be right, since a body warms the place it rests on. Or it may only feel good there.",
+     "next": "Feel it together and ask, \"Is it warm or cool? What made it so?\""
+    }
+   ],
+   "safety": "Check each thing yourself first. No stoves, heaters, hot metal, hot cars or sun-heated slides. Hold hands near streets."
+  },
+  "ice-race": {
+   "title": "Ice cube race",
+   "materials": "Two ice cubes about the same size, and two saucers.",
+   "setup": "Put one on {warm} and one on {cool}.",
+   "say": "\"Which will turn to water first? Why?\" Look again when the first one has a puddle. Then ask, \"How could we get ice back?\" For you: the warmer place, {warm}, melts it first. Ice comes back in the freezer.",
+   "watch": [
+    {
+     "see": "Chooses the warm place and says it is warm.",
+     "means": "Your child may link warmth and melting.",
+     "next": "Ask, \"Where would ice last longest here?\""
+    },
+    {
+     "see": "Chooses by which cube looks bigger.",
+     "means": "Size does matter too, so it is a fair idea.",
+     "next": "Use two that match and try again."
+    },
+    {
+     "see": "Says the ice has gone or is broken.",
+     "means": "The water may not seem to your child to be the same stuff.",
+     "next": "Pour the water into a cup, freeze it and look tomorrow."
+    },
+    {
+     "see": "Would rather hold the ice.",
+     "means": "Holding it melts it too.",
+     "next": "Ask, \"What is your hand doing to it?\""
+    }
+   ],
+   "safety": "Ice cubes are a choking risk, so stay with your child. Do not hold ice for long. Wipe up water. At a window, keep it closed or guarded, with no climbing. At the doorstep, stay beside your child."
+  },
+  "help-the-toy-feel-better": {
+   "title": "Help the toy",
+   "materials": "You need {toy}, some clothes, a cloth and a cup.",
+   "setup": "Tell the story: {toy} is {where} and feels {feels}.",
+   "say": "\"We cannot change the weather. What could the toy do? Show me two ways.\" Then ask, \"Why does that help?\" Possible ways: {ways}.",
+   "watch": [
+    {
+     "see": "Finds two ways, one with a reason.",
+     "means": "Your child may know that people can act on warm and cold.",
+     "next": "Ask, \"What if there were no {gone}?\""
+    },
+    {
+     "see": "Changes clothes only.",
+     "means": "That is the way your child knows best.",
+     "next": "Ask, \"Could the toy go somewhere else?\""
+    },
+    {
+     "see": "Gives the opposite, such as a coat when hot.",
+     "means": "Your child may have missed the word, or is joking.",
+     "next": "Feel it in pretend: \"Phew\" or \"Brrr.\""
+    },
+    {
+     "see": "Says turn on the heater or the fan.",
+     "means": "That is a good answer at home.",
+     "next": "Ask, \"And out there, with no switch?\""
+    }
+   ],
+   "safety": "Never put the cloth around the neck or over a face."
+  }
+ }
+}

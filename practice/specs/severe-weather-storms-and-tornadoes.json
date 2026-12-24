@@ -1,0 +1,442 @@
+{
+ "topic": "severe-weather-storms-and-tornadoes",
+ "understand": {
+  "thunder": "thunder heard means lightning is near enough to strike | go into a real building or a closed car with a hard roof | wait 30 minutes after the last thunder",
+  "tornado": "spinning column of air from a storm cloud to the ground | lowest floor, a small inside room, away from windows, cover head and neck",
+  "hurricane": "the same kind of storm is called hurricane, typhoon or cyclone, depending on the place | known days ahead: follow the official advice, leave early if told",
+  "flood": "never walk, swim or drive through flood water",
+  "calm": "most storms pass without harm; knowing what to do helps"
+ },
+ "can": {
+  "safe": {
+   "claim": "recognize",
+   "does": "tells safe places in a thunderstorm from places that are not"
+  },
+  "names": {
+   "claim": "recognize",
+   "does": "links kinds of severe weather to what they are"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "walks to the right place at home for a given danger and says why"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "tells a friend why a common tip is wrong"
+  },
+  "alert": {
+   "claim": "transfer",
+   "does": "works out what an alert asks people to do"
+  }
+ },
+ "errors": {
+  "roof-is-not-enough": {
+   "looks": "takes a tent, porch, shed or shelter with a roof for a safe place",
+   "suggests": "may think that keeping dry is keeping safe",
+   "next": "say: a safe place has real walls, wires and pipes, or is a closed car with a metal roof"
+  },
+  "open-is-not-safe": {
+   "looks": "takes an open place or a tree for a safe place",
+   "suggests": "may not know how lightning strikes",
+   "next": "read the reason aloud | say: when thunder roars, go indoors"
+  },
+  "doubts-a-safe-place": {
+   "looks": "says that a safe place is not safe",
+   "suggests": "may be worried, or may know that lightning can hit houses too",
+   "next": "say: lightning can hit a house, but wires and pipes lead it to the ground; stay off taps, plugs and windows"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two names that belong together",
+   "next": "say both names and what is different about them | then play again"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name that does not fit the clue",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "read the clue again | look the word up in the lesson together"
+  }
+ },
+ "lines": {
+  "thunder-place": "you hear thunder. is this a safe place to wait?",
+  "thunder-place.safe": "safe: a real building with wires and pipes in its walls, or a car or bus with a hard metal roof and closed windows",
+  "thunder-place.not": "not safe: outdoors, and in sheds, tents and under open roofs, nothing leads lightning safely to the ground",
+  "storm-words": "which word fits the clue?",
+  "storm-words.why": "each kind of severe weather has its own signs, and its own way to stay safe"
+ },
+ "tasks": [
+  {
+   "id": "where-to-wait",
+   "can": "safe",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "thunder-place",
+    "groups": {
+     "safe": "safe place",
+     "not": "not safe"
+    },
+    "items": [
+     {
+      "t": "a house, away from the windows",
+      "g": "safe",
+      "e": {
+       "not": "doubts-a-safe-place"
+      }
+     },
+     {
+      "t": "a school building",
+      "g": "safe",
+      "e": {
+       "not": "doubts-a-safe-place"
+      }
+     },
+     {
+      "t": "a library",
+      "g": "safe",
+      "e": {
+       "not": "doubts-a-safe-place"
+      }
+     },
+     {
+      "t": "a big shop",
+      "g": "safe",
+      "e": {
+       "not": "doubts-a-safe-place"
+      }
+     },
+     {
+      "t": "a metal car, doors and windows closed",
+      "g": "safe",
+      "e": {
+       "not": "doubts-a-safe-place"
+      }
+     },
+     {
+      "t": "the hallway of an apartment building",
+      "g": "safe",
+      "e": {
+       "not": "doubts-a-safe-place"
+      }
+     },
+     {
+      "t": "a closed bus with a metal roof",
+      "g": "safe",
+      "e": {
+       "not": "doubts-a-safe-place"
+      }
+     },
+     {
+      "t": "the dry spot under a tall tree",
+      "g": "not",
+      "e": {
+       "safe": "open-is-not-safe"
+      }
+     },
+     {
+      "t": "a tent, zipped shut",
+      "g": "not",
+      "e": {
+       "safe": "roof-is-not-enough"
+      }
+     },
+     {
+      "t": "a picnic roof with no walls",
+      "g": "not",
+      "e": {
+       "safe": "roof-is-not-enough"
+      }
+     },
+     {
+      "t": "a small garden shed, door closed",
+      "g": "not",
+      "e": {
+       "safe": "roof-is-not-enough"
+      }
+     },
+     {
+      "t": "an outdoor swimming pool",
+      "g": "not",
+      "e": {
+       "safe": "open-is-not-safe"
+      }
+     },
+     {
+      "t": "the middle of a soccer field",
+      "g": "not",
+      "e": {
+       "safe": "open-is-not-safe"
+      }
+     },
+     {
+      "t": "an open porch",
+      "g": "not",
+      "e": {
+       "safe": "roof-is-not-enough"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "storm-words",
+   "can": "names",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "storm-words",
+    "pairs": [
+     {
+      "q": "a giant electric spark in or from a cloud",
+      "a": "lightning",
+      "near": [
+       "thunder"
+      ]
+     },
+     {
+      "q": "the sound that lightning makes",
+      "a": "thunder",
+      "near": [
+       "lightning"
+      ]
+     },
+     {
+      "q": "balls of ice that fall from a storm cloud",
+      "a": "hail",
+      "near": [
+       "blizzard"
+      ]
+     },
+     {
+      "q": "spinning air that reaches from cloud to ground",
+      "a": "tornado",
+      "near": [
+       "hurricane"
+      ]
+     },
+     {
+      "q": "a huge spinning storm that forms over warm sea",
+      "a": "hurricane",
+      "near": [
+       "tornado"
+      ]
+     },
+     {
+      "q": "water that rises very fast after heavy rain",
+      "a": "flash flood",
+      "near": [
+       "hurricane"
+      ]
+     },
+     {
+      "q": "strong wind and snow that hides everything",
+      "a": "blizzard",
+      "near": [
+       "hail"
+      ]
+     },
+     {
+      "q": "a long time with much less rain than usual",
+      "a": "drought",
+      "near": [
+       "flash flood"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "walk-to-the-safe-place",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "alert": "we are in the yard and we hear thunder",
+      "answer": "indoors at once, or into a closed car with a metal roof; then away from windows, taps, bath, corded phones and plugged-in things until 30 minutes after the last thunder"
+     },
+     {
+      "alert": "a warning says that a tornado is coming here now",
+      "answer": "the lowest floor, a small room or hallway in the middle, no windows; crouch down and cover head and neck; a mobile home is not safe: go to a strong building at once, or better, before the storm"
+     },
+     {
+      "alert": "the street is filling with water after heavy rain",
+      "answer": "stay out of the water; leave at once if you are told to; if you are trapped inside, go to the highest floor, not down to a cellar and not into a closed attic; never walk, swim or drive through it; phone for help if you cannot get away from it"
+     },
+     {
+      "alert": "a hurricane, also called a typhoon or cyclone, is expected in two days",
+      "answer": "there is time: listen to the official advice, get water, food, a flashlight and medicine ready; leave early if you are told to; if you stay, an inside room away from windows"
+     }
+    ]
+   },
+   "materials": "your own home",
+   "setup": "choose a calm day with no storm about | tell child: most storms pass and do no harm; a plan makes it easier to stay calm",
+   "ask": "say: let us pretend: {alert} | ask: where do we go? take me there, then tell me why | answer: {answer} | then ask: what do we bring? who do we tell? what if I am not at home? | write down who your child calls or goes to",
+   "watch": [
+    {
+     "see": "goes to a fitting place and gives a reason",
+     "means": "may be able to do it when it counts",
+     "next": "try it again from another room, or as if you were at school or at the shops"
+    },
+    {
+     "see": "goes to a place that feels safe, such as a bed or a cupboard by the window",
+     "means": "wants shelter, which is right",
+     "next": "ask: how far is it to the nearest window? is there a lower place?"
+    },
+    {
+     "see": "knows the place, not the reason",
+     "means": "good enough to begin",
+     "next": "tell the reason in one sentence and let your child say it back"
+    },
+    {
+     "see": "gets worried",
+     "means": "storms can be frightening to think about",
+     "next": "stop the pretend game | say: grown-ups watch the weather for us, and we know what to do | do something else, come back another day"
+    }
+   ],
+   "safety": "pretend only: no real alarm calls | do not run on stairs | in a real storm, the official advice for your place comes before this card"
+  },
+  {
+   "id": "a-friend-got-it-wrong",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tip": "Wait under a tree until the thunder stops, then you stay dry.",
+      "answer": "no: lightning often strikes tall things, and jumps from a tree to people near it; go into a building or a closed car"
+     },
+     {
+      "tip": "In a tornado, open the windows so the house does not burst.",
+      "answer": "no: that is an old story; it wastes time and brings you near glass; go straight to the lowest inside room"
+     },
+     {
+      "tip": "It is not raining yet, so the lightning cannot reach us.",
+      "answer": "no: lightning can strike far from the rain; if you hear thunder, go in"
+     },
+     {
+      "tip": "The water on the path is only up to your ankles, we can walk through.",
+      "answer": "no: about 15 centimeters (6 inches) of fast water can knock over a grown-up, and you cannot see holes or wires in it; turn round"
+     },
+     {
+      "tip": "You are indoors, so you can take a shower while it thunders.",
+      "answer": "no: lightning can travel through water pipes and wires; wait until 30 minutes after the last thunder"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "read the tip aloud as if a friend had said it",
+   "ask": "say: a friend tells you: {tip} | ask: what would you answer, so that your friend is safe and does not feel silly? | answer: {answer}",
+   "watch": [
+    {
+     "see": "says it is wrong, why, and what to do instead",
+     "means": "may be able to help others too",
+     "next": "ask your child to think of another tip that sounds right and is not"
+    },
+    {
+     "see": "says it is wrong and gives no better plan",
+     "means": "half the help",
+     "next": "ask: so where should your friend go?"
+    },
+    {
+     "see": "agrees with the tip",
+     "means": "many adults have heard it too",
+     "next": "give the reason, then let your child explain it to someone else"
+    },
+    {
+     "see": "tells of a time when it went well",
+     "means": "luck is real",
+     "next": "say: it went well then; it can also go badly, and going inside costs nothing"
+    }
+   ],
+   "safety": "talk only: nothing of this is tried out"
+  },
+  {
+   "id": "what-does-the-alert-want",
+   "can": "alert",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "Tornado watch until 9 this evening: tornadoes are possible in this area.",
+      "answer": "it could come (US words): stay near a strong building, keep a phone or radio on, check that the safe room is free; no need to hide yet, but people in a mobile home go to a strong building now"
+     },
+     {
+      "text": "Tornado warning for this town: a tornado has been seen.",
+      "answer": "it is here or very close (US words): go to the safe room at once, leave things behind"
+     },
+     {
+      "text": "Thunderstorm with hail and strong gusts, arriving in about one hour.",
+      "answer": "it is coming soon: come home or stay inside; a grown-up ties down or brings in loose things; pets in"
+     },
+     {
+      "text": "The river may flood tonight. People in Mill Street should get ready to leave.",
+      "answer": "it could come: pack a bag with medicine and papers, charge the phone, move up what you can; leave as soon as you are told"
+     }
+    ]
+   },
+   "materials": "the website or app of the weather service of your own country | paper and pencil",
+   "setup": "look up together which words or colors your country uses for its alerts | do it on a calm day",
+   "ask": "read this made-up alert aloud: {text} | ask: is the danger here now, or could it come? what should we do in the next ten minutes? what can wait? | answer: {answer} | then find the real words or colors for the same thing where you live, and write them on a card for the fridge",
+   "watch": [
+    {
+     "see": "tells apart what may come and what is here, and acts on it",
+     "means": "reads for what to do, not only for the scary word",
+     "next": "ask your child to write an alert for tomorrow's real weather"
+    },
+    {
+     "see": "treats every alert as if it were here now",
+     "means": "careful, but tiring",
+     "next": "ask: which word tells you when?"
+    },
+    {
+     "see": "says it is only a test or never happens",
+     "means": "many alerts do pass without harm",
+     "next": "ask: what does it cost us to go to the inside room for half an hour?"
+    },
+    {
+     "see": "gets worried",
+     "means": "the words are strong",
+     "next": "say: this one is made up | end with the plan: what we would do, together"
+    }
+   ],
+   "safety": "made-up alerts only; do not send them to anyone | in real danger call your local emergency number (911 in the US) and follow the official advice"
+  }
+ ],
+ "left_out": {
+  "how storms form": "later topic",
+  "counting between flash and bang": "tells how far away it is, but any thunder heard means go in, so it is no test of safety",
+  "videos of damage": "can frighten; not needed",
+  "tornado in a bottle": "shows a whirl of water, not how a tornado forms"
+ },
+ "sources": [
+  "https://www.weather.gov/safety/lightning-safety-overview",
+  "https://www.weather.gov/safety/lightning-indoors",
+  "https://www.weather.gov/safety/tornado-during",
+  "https://www.weather.gov/safety/tornado-ww",
+  "https://www.weather.gov/safety/flood-turn-around-dont-drown",
+  "https://oceanservice.noaa.gov/facts/cyclone.html"
+ ]
+}

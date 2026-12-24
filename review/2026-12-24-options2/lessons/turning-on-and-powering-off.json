@@ -1,0 +1,11 @@
+{
+ "id": "turning-on-and-powering-off",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"The screen is dark, but the computer is still running — programs and processes continue normally\"",
+   "new": "    - \"The screen is dark, but the computer is still running\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

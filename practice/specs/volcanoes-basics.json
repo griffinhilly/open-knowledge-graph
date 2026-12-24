@@ -1,0 +1,461 @@
+{
+ "topic": "volcanoes-basics",
+ "understand": {
+  "what": "a place where melted rock, ash and gas come out of the Earth",
+  "below": "most of the rock below our feet is solid, though hot; it melts only in certain places, tens of miles down, where water gets in or where it rises; it does not come from the Earth's core",
+  "names": "magma below ground, lava above",
+  "gas": "gas in the magma drives it: runny magma lets the gas out and flows; sticky magma holds it and bursts",
+  "shape": "runny lava makes wide, gentle mountains; sticky lava and ash make steep ones; some volcanoes are only cracks; most eruptions happen under the sea",
+  "where": "mostly along plate edges, some far from them (Hawaii)",
+  "danger": "fast hot clouds of ash and gas, mudflows, ash and gas do more harm than slow lava",
+  "notfire": "nothing burns inside; the glow is heat, and the dark cloud is ash, tiny bits of rock and glass"
+ },
+ "can": {
+  "words": {
+   "claim": "recognize",
+   "does": "knows the words for what is in, on and around a volcano"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "gives reasons about heat, gas, shape and place"
+  },
+  "sticky": {
+   "claim": "explain",
+   "does": "compares runny and sticky stuff for shape and for trapped gas"
+  },
+  "gas": {
+   "claim": "explain",
+   "does": "sees that gas hides in a closed bottle and comes out when it is opened"
+  },
+  "model": {
+   "claim": "transfer",
+   "does": "says what is right and what is wrong in a model or a picture"
+  }
+ },
+ "errors": {
+  "does-not-know-it-yet": {
+   "looks": "picks a name that does not fit the clue",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "read the clue again | look the word up in the lesson together"
+  },
+  "mixes-sticky-and-runny": {
+   "looks": "expects the runny kind to burst",
+   "suggests": "may think that thin stuff splashes more",
+   "next": "ask: out of which can a bubble get more easily?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two names that belong together",
+   "next": "say both names and what is different about them | then play again"
+  },
+  "thinks-all-volcanoes-are-steep-cones": {
+   "looks": "expects a steep cone with a hole on top",
+   "suggests": "the picture in most books",
+   "next": "look at a photo of Mauna Loa in Hawaii: wide and flat"
+  },
+  "thinks-every-mountain-can-erupt": {
+   "looks": "takes any mountain for a volcano",
+   "suggests": "both are high",
+   "next": "say: most mountains are pushed and folded up; no melted rock comes out"
+  },
+  "thinks-it-burns": {
+   "looks": "speaks of fire and smoke",
+   "suggests": "the glow and the dark cloud look like fire",
+   "next": "say: the glow is very hot rock; the cloud is rock dust"
+  },
+  "thinks-it-comes-from-the-core": {
+   "looks": "says magma comes from the core, or that all is liquid below",
+   "suggests": "many drawings show it like that",
+   "next": "say: the rock below is mostly solid; it melts only in some places, not very deep"
+  },
+  "thinks-lava-is-the-only-danger": {
+   "looks": "thinks only of lava",
+   "suggests": "lava is what films show",
+   "next": "ask: which is faster, a person or lava? and a cloud of hot ash?"
+  },
+  "thinks-quiet-means-over": {
+   "looks": "thinks a quiet volcano is dead",
+   "suggests": "hundreds of years feel like for ever",
+   "next": "say: some sleep for many hundreds of years, and then wake"
+  }
+ },
+ "lines": {
+  "volcano-word": "which word fits?",
+  "volcano-word.why": "some of these are the same stuff in another place, or cooled in another way",
+  "volcano-word.flip": "which clue fits this word?",
+  "volcano-why.smoke": "what is the dust?",
+  "volcano-why.smoke.why": "nothing is burning in there; the eruption breaks rock into dust",
+  "volcano-why.sticky": "which one is more likely to explode?",
+  "volcano-why.sticky.why": "in runny magma the bubbles get out easily; in sticky magma the pressure grows",
+  "volcano-why.wide": "what shape will the mountain get?",
+  "volcano-why.wide.why": "runny lava spreads far; it builds a shape like a shield lying on the ground",
+  "volcano-why.depth": "where was the rock melted?",
+  "volcano-why.depth.why": "rock melts in certain places, often tens of miles down; the core is about 1,800 miles down",
+  "volcano-why.mountain": "are they a row of volcanoes?",
+  "volcano-why.mountain.why": "most mountains are not volcanoes; here the crust was squeezed and piled up",
+  "volcano-why.run": "which is the greater danger to people?",
+  "volcano-why.run.why": "lava burns what is in its way, but people can mostly walk away; hot ash clouds can go faster than a car",
+  "volcano-why.sea": "where does most of it come out?",
+  "volcano-why.sea.why": "about three quarters of it happens deep under water, where plates move apart",
+  "volcano-why.sleeping": "can it erupt again?",
+  "volcano-why.sleeping.why": "many volcanoes rest for hundreds of years; scientists watch them for small earthquakes, gas and swelling",
+  "volcano-why.glow": "why does it shine?",
+  "volcano-why.glow.why": "very hot things give off light, like the wire in a toaster; no flame is needed"
+ },
+ "tasks": [
+  {
+   "id": "words-of-the-volcano",
+   "can": "words",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "params": {
+    "ask": "volcano-word",
+    "pairs": [
+     {
+      "q": "Melted rock that is still under the ground.",
+      "a": "magma",
+      "near": [
+       "lava"
+      ]
+     },
+     {
+      "q": "Melted rock that has come out onto the land.",
+      "a": "lava",
+      "near": [
+       "magma"
+      ]
+     },
+     {
+      "q": "Tiny sharp bits of rock and glass in the air.",
+      "a": "volcanic ash",
+      "near": [
+       "pumice"
+      ]
+     },
+     {
+      "q": "Gray stone full of holes; many pieces float.",
+      "a": "pumice",
+      "near": [
+       "obsidian"
+      ]
+     },
+     {
+      "q": "Black, shiny glass made by a volcano.",
+      "a": "obsidian",
+      "near": [
+       "pumice"
+      ]
+     },
+     {
+      "q": "The bowl at the top.",
+      "a": "crater",
+      "near": [
+       "magma chamber",
+       "vent"
+      ]
+     },
+     {
+      "q": "The opening where things come out.",
+      "a": "vent",
+      "near": [
+       "crater"
+      ]
+     },
+     {
+      "q": "The place deep down where melted rock gathers.",
+      "a": "magma chamber",
+      "near": [
+       "crater"
+      ]
+     },
+     {
+      "q": "Ash and water racing down a valley like wet cement.",
+      "a": "mudflow",
+      "near": [
+       "lava"
+      ]
+     }
+    ],
+    "flip": true
+   },
+   "items": 9
+  },
+  {
+   "id": "how-does-a-volcano-work",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "volcano-why",
+    "items": [
+     {
+      "id": "smoke",
+      "a": "Tiny bits of rock and glass",
+      "no": {
+       "Soot from the big fire inside the mountain": "thinks-it-burns",
+       "Burned wood": "thinks-it-burns"
+      },
+      "show": "A dark cloud rises from a volcano. The next day gray dust lies on the cars. It scratches the paint."
+     },
+     {
+      "id": "sticky",
+      "a": "B, since gas gets stuck",
+      "no": {
+       "A, since thin magma splashes more than thick": "mixes-sticky-and-runny",
+       "Both the same": "mixes-sticky-and-runny"
+      },
+      "show": "Volcano A has runny magma. Volcano B has thick, sticky magma. Both are full of gas."
+     },
+     {
+      "id": "wide",
+      "a": "Wide, with gentle slopes",
+      "no": {
+       "Steep and pointed, like every other volcano": "thinks-all-volcanoes-are-steep-cones",
+       "A tall tower": "thinks-all-volcanoes-are-steep-cones"
+      },
+      "show": "The lava of a volcano is runny and flows for miles before it hardens."
+     },
+     {
+      "id": "depth",
+      "a": "Some way below the crust",
+      "no": {
+       "In the core, at the center of the Earth": "thinks-it-comes-from-the-core",
+       "In a sea of lava under all lands": "thinks-it-comes-from-the-core"
+      },
+      "show": "Magma comes up under a volcano."
+     },
+     {
+      "id": "mountain",
+      "a": "They were folded up.",
+      "no": {
+       "All high mountains began as volcanoes.": "thinks-every-mountain-can-erupt",
+       "They are sleeping volcanoes.": "thinks-every-mountain-can-erupt"
+      },
+      "show": "The Himalayas are the highest mountains of all. Two plates push against each other there."
+     },
+     {
+      "id": "run",
+      "a": "The hot ash cloud",
+      "no": {
+       "The lava, because it glows and is much hotter": "thinks-lava-is-the-only-danger",
+       "Neither one": "thinks-lava-is-the-only-danger"
+      },
+      "show": "Lava creeps down a slope, slower than you walk. Far above, a gray cloud of hot ash races down."
+     },
+     {
+      "id": "sea",
+      "a": "At the bottom of the sea",
+      "no": {
+       "On tall cones in hot countries near the equator": "thinks-all-volcanoes-are-steep-cones",
+       "In Hawaii": "thinks-all-volcanoes-are-steep-cones"
+      },
+      "show": "Scientists counted where melted rock comes out."
+     },
+     {
+      "id": "sleeping",
+      "a": "It can, even after so long.",
+      "no": {
+       "After 400 years the fire has gone out.": "thinks-quiet-means-over",
+       "It would have done so long ago.": "thinks-quiet-means-over"
+      },
+      "show": "A volcano has been quiet for 400 years. People have built a town beside it."
+     },
+     {
+      "id": "glow",
+      "a": "It is so hot that it glows.",
+      "no": {
+       "It burns, as wood burns in a campfire.": "thinks-it-burns",
+       "It is lit by flames below.": "thinks-it-burns"
+      },
+      "show": "Lava shines red and orange at night."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "runny-or-sticky",
+   "can": "sticky",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thin": "syrup, not chilled",
+      "thick": "thick yogurt or mashed potato",
+      "shape": "the thin one spreads into a wide, flat cake; the thick one stays as a heap"
+     },
+     {
+      "thin": "plain cream or milk",
+      "thick": "soft cream cheese",
+      "shape": "the thin one runs out flat; the thick one stands"
+     },
+     {
+      "thin": "tomato juice",
+      "thick": "ketchup",
+      "shape": "the juice runs off to the edges; the thick one stays in a lump"
+     }
+    ]
+   },
+   "materials": "{thin} | {thick} | a plate or a tray | two spoons | two plastic cups, one drinking straw for each",
+   "setup": "put some of each into its own cup for the bubble test, and keep the rest for the plate",
+   "ask": "ask: if these were lava, which volcano would be wide and which would be steep? | drop five spoons of each on the plate, one on top of the other | usual result: {shape} | then the bubbles: blow very gently through a straw into each cup | ask: where does the air get out easily? where does it push and then spit? | answer: the thick one holds the air until it bursts | ask: so which volcano explodes?",
+   "watch": [
+    {
+     "see": "links sticky with steep and with bursting",
+     "means": "may see how one cause gives two effects",
+     "next": "ask: what could make magma stickier? | cooler, or another mix of minerals"
+    },
+    {
+     "see": "says runny is more dangerous because it is faster",
+     "means": "a fair thought",
+     "next": "say: runny lava can cross a road, but it seldom explodes"
+    },
+    {
+     "see": "the thick one does not bubble at all",
+     "means": "too thick, or the straw is blocked",
+     "next": "stir in a spoon of water"
+    },
+    {
+     "see": "sucks at the straw",
+     "means": "a habit",
+     "next": "put it away and pop the bubbles with a spoon: stir air in instead"
+    }
+   ],
+   "safety": "blow only, never suck; food only, nobody shares a straw | no raw flour, no raw egg | check for food allergy | things spit: wear old clothes, keep eyes away from the cup | wipe the floor"
+  },
+  {
+   "id": "where-is-the-gas",
+   "can": "gas",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "way": "leave the bottle standing quite still for an hour before",
+      "see": "almost no bubbles while it is closed; many as soon as it is opened",
+      "more": "which magma is like the opened bottle? (magma on its way up, where less weight presses on it)"
+     },
+     {
+      "way": "drop one raisin into the glass after you have poured",
+      "see": "bubbles gather on the raisin, lift it, let go at the top, and it sinks again",
+      "more": "what would a lot of bubbles do to heavy melted rock? (lift it)"
+     },
+     {
+      "way": "pour one glass now and one after the open bottle has stood for a day",
+      "see": "the fresh glass is full of bubbles; the old one has hardly any",
+      "more": "which magma would flow out gently? (the one that has lost its gas on the way)"
+     }
+    ]
+   },
+   "materials": "a clear plastic bottle of plain fizzy water, never opened, not shaken | a clear plastic glass",
+   "setup": "{way} | look closely at the closed bottle",
+   "ask": "ask: there is gas in here. can you see it? where is it? | you open it slowly, child watches from a step away | usual result: {see} | ask: why did the bubbles come only now? | answer: under pressure the gas stays hidden in the water; when it is opened, the pressure drops and the gas comes out | say: magma has gas hidden in it too | ask: {more}",
+   "watch": [
+    {
+     "see": "says the gas was there before, but squeezed in",
+     "means": "may understand what drives an eruption",
+     "next": "ask: what would happen if the opening were blocked? | the pressure would grow"
+    },
+    {
+     "see": "says opening it lets air in, and that makes bubbles",
+     "means": "many people think so",
+     "next": "ask: does a bottle of still water bubble when you open it?"
+    },
+    {
+     "see": "wants to shake it",
+     "means": "the best part, for many",
+     "next": "say: one gentle roll shows it too; outdoors, cap pointing away from faces, opened by a grown-up, very slowly"
+    },
+    {
+     "see": "asks if there is a fire below",
+     "means": "common",
+     "next": "say: no flame at all is needed; heat, gas and pressure do it"
+    }
+   ],
+   "safety": "never point the cap at a face; an adult opens the bottle | do not shake it, do not heat or freeze it | nothing is dropped into a closed bottle | raisins: choking risk for a child under 3 or one who mouths things | wipe up spills"
+  },
+  {
+   "id": "what-is-wrong-with-the-model",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "model": "a volcano of baking soda and vinegar",
+      "right": "something with gas in it foams up and runs down a slope",
+      "wrong": "it is cold; it is two things reacting, not melted rock; it is over in a minute; nothing new is built up"
+     },
+     {
+      "model": "a drawing with a fire burning inside the mountain",
+      "right": "it is very hot in there, and something comes out at the top",
+      "wrong": "there is no fire; there is melted rock below, and most of the mountain is solid old lava and ash"
+     },
+     {
+      "model": "a drawing in which a pipe goes from the volcano to the center of the Earth",
+      "right": "the melted rock does come from below, through a kind of pipe",
+      "wrong": "it comes from some way below the crust, not from the core; the rock in between is mostly solid"
+     }
+    ]
+   },
+   "materials": "paper and pencils | the model itself if you have one; talking about it is enough",
+   "setup": "look at, or make, or draw together: {model}",
+   "ask": "ask: every model gets something right and something wrong. what is right here? | answer: {right} | ask: and what is wrong? find at least two things | answer: {wrong} | then ask: how would you change it, to make it better? draw it",
+   "watch": [
+    {
+     "see": "finds something right and something wrong",
+     "means": "can use a model without believing all of it",
+     "next": "ask: what does a globe get wrong? | size, and it is not hollow"
+    },
+    {
+     "see": "says it is all wrong",
+     "means": "strict",
+     "next": "ask: what would somebody learn from it who knew nothing?"
+    },
+    {
+     "see": "says it is all right",
+     "means": "a good model is convincing",
+     "next": "ask: how hot is it? how long does it last?"
+    },
+    {
+     "see": "wants to make the soda volcano",
+     "means": "good fun",
+     "next": "make it, then come back to the two lists"
+    }
+   ],
+   "safety": "if you make it: outdoors or in the sink, in an open dish, never in a closed bottle or jar, which can burst | vinegar stings: keep it out of the eyes, rinse with a lot of water if it gets in | do not eat it | no fire and no fireworks in a model"
+  }
+ ],
+ "left_out": {
+  "steps for making the soda volcano": "known to most; the card looks at what it shows and what not",
+  "names and dates of eruptions": "facts to look up",
+  "plate edges in detail": "covered by tectonic-boundaries",
+  "what to do in an eruption": "follow official advice; differs by place"
+ },
+ "sources": [
+  "https://www.usgs.gov/faqs/how-do-volcanoes-erupt",
+  "https://www.usgs.gov/faqs/what-difference-between-magma-and-lava",
+  "https://oceanexplorer.noaa.gov/ocean-fact/volcanoes/",
+  "https://serc.carleton.edu/NAGTWorkshops/intro/misconception_list.html",
+  "https://pubs.usgs.gov/fs/2018/3075/fs2018-3075.pdf (summary only)"
+ ]
+}

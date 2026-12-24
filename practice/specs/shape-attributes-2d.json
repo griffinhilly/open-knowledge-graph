@@ -1,0 +1,318 @@
+{
+ "topic": "shape-attributes-2d",
+ "understand": {
+  "side": "side = one straight edge",
+  "corner": "corner = where two sides meet, also at the bottom",
+  "same-number": "a closed shape with only straight sides has as many corners as sides",
+  "what-does-not": "size, turning and color do not change the count",
+  "round": "a circle has no straight sides and no corners"
+ },
+ "can": {
+  "count": {
+   "claim": "recognize",
+   "does": "counts sides and corners of a flat shape, each one once"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds a closed shape, guesses how many corners it needs"
+  },
+  "sort": {
+   "claim": "explain",
+   "does": "puts together shapes with the same count that look different"
+  },
+  "snip": {
+   "claim": "explain",
+   "does": "guesses and checks what cutting off a corner does to the count"
+  },
+  "describe": {
+   "claim": "transfer",
+   "does": "describes a hidden shape by its parts so another person can tell what fits"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "run-round-the-edge",
+   "can": "count",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "ask1": [
+      "corners",
+      "straight sides"
+     ]
+    },
+    "rows": [
+     {
+      "shape": "a paper triangle, long and thin",
+      "n": "3"
+     },
+     {
+      "shape": "a paper square, set on one corner",
+      "n": "4"
+     },
+     {
+      "shape": "a long paper rectangle",
+      "n": "4"
+     },
+     {
+      "shape": "a paper shape with six straight sides",
+      "n": "6"
+     }
+    ]
+   },
+   "materials": "{shape}, bigger than a hand | crayon",
+   "setup": "adult draws a small crayon dot just inside one corner: the start",
+   "ask": "ask child to run a finger all the way round, back to the dot | then: how many {ask1}? count them, one touch each | then ask for the other: corners or sides | answer: {n} corners, {n} straight sides",
+   "watch": [
+    {
+     "see": "counts each once, stops at the dot",
+     "means": "may have a way to keep track",
+     "next": "turn the shape, ask how many now: does it change?"
+    },
+    {
+     "see": "goes past the dot, one too many",
+     "means": "may have lost where it began",
+     "next": "put a dot by each corner while counting"
+    },
+    {
+     "see": "counts only the top or the sharpest corner",
+     "means": "may think a corner is a point on top",
+     "next": "turn the shape so another corner is on top"
+    },
+    {
+     "see": "says the same number for the second question without counting",
+     "means": "may see that they go together, or be repeating",
+     "next": "ask how they know, then count to check"
+    }
+   ],
+   "safety": "adult does the cutting | keep scissors out of reach | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "how-many-joints",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "n": [
+      3,
+      4,
+      5,
+      6
+     ],
+     "sticks": [
+      "all the same length",
+      "of slightly different lengths"
+     ]
+    }
+   },
+   "materials": "{n} paper straws, {sticks} | one spare straw, kept out of sight | play dough",
+   "setup": "sticks on the table, dough in one lump | shape lies flat on the table",
+   "ask": "ask: we want a closed shape, and these sticks are the sides. How many balls of dough do we need for the corners? guess first | then build and count | answer: {n}",
+   "watch": [
+    {
+     "see": "guesses {n} and builds it",
+     "means": "may see that sides and corners go together",
+     "next": "one more stick: how many balls now?"
+    },
+    {
+     "see": "guesses another number, finds {n} while building",
+     "means": "learning from the build",
+     "next": "ask what the balls are for: each one joins two sticks"
+    },
+    {
+     "see": "leaves a gap",
+     "means": "closing the shape may be new",
+     "next": "ask: could an ant get out? where?"
+    },
+    {
+     "see": "joins the sticks in a line or a star",
+     "means": "good building | not a closed shape yet",
+     "next": "tip to tip, then back to the first one"
+    }
+   ],
+   "safety": "dough and straws: choking risk under 3 or if child mouths things | allergies: many play doughs contain wheat | dough from a shop, or a recipe that cooks it; never dough made with raw flour: it can carry germs and hands go to mouths"
+  },
+  {
+   "id": "same-count",
+   "can": "sort",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "start": [
+      "circle",
+      "tall thin triangle",
+      "square"
+     ]
+    }
+   },
+   "materials": "paper cut-outs, all one color: circle, oval, tall thin triangle, short wide triangle, big square, small long rectangle, lopsided shape with four straight sides",
+   "setup": "all seven mixed up, turned all ways",
+   "ask": "pick out the {start} | ask: which others have the same number of corners as this? | then do the rest | ask: how can they look so different and still go together? | groups: no corners: circle, oval; three: both triangles; four: square, rectangle, lopsided one",
+   "watch": [
+    {
+     "see": "counts, then groups by the number",
+     "means": "may use the parts, not the whole look",
+     "next": "ask child to draw a new one for a group"
+    },
+    {
+     "see": "groups by big and small, or by general look",
+     "means": "a fair sort | not by number of corners",
+     "next": "put a dot by every corner, look again"
+    },
+    {
+     "see": "leaves the lopsided one out",
+     "means": "may think four corners must be square ones",
+     "next": "count its corners aloud together"
+    },
+    {
+     "see": "puts the circle and oval aside: they have none",
+     "means": "right | none is what those two share",
+     "next": "ask how many corners that group has"
+    }
+   ],
+   "safety": "adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "snip-a-corner",
+   "can": "snip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "shape": "a paper triangle",
+      "b": "3",
+      "a": "4"
+     },
+     {
+      "shape": "a paper square",
+      "b": "4",
+      "a": "5"
+     },
+     {
+      "shape": "a long paper rectangle",
+      "b": "4",
+      "a": "5"
+     },
+     {
+      "shape": "a paper shape with five straight sides",
+      "b": "5",
+      "a": "6"
+     }
+    ]
+   },
+   "materials": "{shape}, bigger than a hand | scissors, for the adult",
+   "setup": "count the corners together: {b} | adult shows with a finger where the straight snip will go: across one corner only, about as long as a finger",
+   "ask": "ask: when this corner is cut off, how many corners will the big piece have? | adult snips, puts the small piece away | count again | ask: how did that happen? | answer: {a}; one corner goes, two new ones come",
+   "watch": [
+    {
+     "see": "says {a}, or explains it after counting",
+     "means": "may see what the cut does",
+     "next": "ask: and the sides? count them: {a} too"
+    },
+    {
+     "see": "says one fewer",
+     "means": "sensible guess | taking off sounds like fewer",
+     "next": "touch the two ends of the new edge"
+    },
+    {
+     "see": "still counts {b} after the snip",
+     "means": "may not see the two new, wider corners",
+     "next": "run a finger along the cut: a corner at each end"
+    },
+    {
+     "see": "wants to snip again",
+     "means": "a good question to try",
+     "next": "guess first each time: one more every snip"
+    }
+   ],
+   "safety": "scissors: adult only, out of reach after"
+  },
+  {
+   "id": "tell-me-the-parts",
+   "can": "describe",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "shape": "a triangle",
+      "parts": "3 straight sides, 3 corners",
+      "fits": "any other triangle, thin or wide",
+      "more": "is one side longer?"
+     },
+     {
+      "shape": "a long rectangle",
+      "parts": "4 straight sides, 4 corners",
+      "fits": "a square, until child tells about long and short sides",
+      "more": "are the sides all the same length?"
+     },
+     {
+      "shape": "a square",
+      "parts": "4 straight sides, 4 corners",
+      "fits": "a long rectangle, until child tells that the sides are the same",
+      "more": "are the sides all the same length?"
+     },
+     {
+      "shape": "a circle",
+      "parts": "no corners, no straight sides",
+      "fits": "an oval, until child tells it is the same all round",
+      "more": "is it longer one way?"
+     }
+    ]
+   },
+   "materials": "{shape} cut from a cereal box | cloth bag | paper and pencil for the adult",
+   "setup": "adult puts the shape in the bag without saying what it is",
+   "ask": "child feels it, tells only about sides and corners, not the name | adult draws something else that fits the words | take it out and compare | ask: what else could you have told me? | parts: {parts} | these words also fit: {fits}",
+   "watch": [
+    {
+     "see": "tells how many sides or corners, or that there are none",
+     "means": "may know shapes by their parts",
+     "next": "ask: {more}"
+    },
+    {
+     "see": "says the name straight away",
+     "means": "may know it by feel",
+     "next": "ask: how did your fingers know?"
+    },
+    {
+     "see": "says pointy, or round",
+     "means": "a start | tells about the parts",
+     "next": "ask for a number: how many corners?"
+    },
+    {
+     "see": "counts wrong by feel",
+     "means": "hard to keep track without looking",
+     "next": "take it out, count together, put it back and feel again"
+    }
+   ],
+   "safety": "adult does the cutting | keep scissors out of reach | cardboard corners can scratch: use thin card | cloth bag only, never plastic | no bag over a head"
+  }
+ ],
+ "left_out": {
+  "finding shapes by name": "recognizing-2d-shapes and the topics on each shape",
+  "any screen task": "counting needs each side and corner touched once; no generator for that yet",
+  "square corners against slanted ones": "square-identification, rectangle-identification"
+ }
+}

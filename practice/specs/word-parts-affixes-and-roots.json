@@ -1,0 +1,669 @@
+{
+ "topic": "word-parts-affixes-and-roots",
+ "understand": {
+  "parts": "many words are built from parts that mean something: un + kind; help + ful; re + build",
+  "base": "the base carries the main meaning; what comes before or after it changes it",
+  "more": "one part can mean two things: un- is not in unkind and undo in unlock; -er is a person in builder and more in taller",
+  "trap": "the same letters are not always the part: uncle has no un-, missing has no mis-",
+  "old": "in some words the parts tell only old history: understand",
+  "test": "three steps: look for the base, add the parts, check with the line",
+  "spell": "at the border letters may change: happy, happily; run, runner"
+ },
+ "can": {
+  "real": {
+   "claim": "recognize",
+   "does": "tells a real part from the same letters by chance"
+  },
+  "fit": {
+   "claim": "recognize",
+   "does": "picks the word whose parts fit the meaning"
+  },
+  "check": {
+   "claim": "transfer",
+   "does": "checks the sum of the parts against the line"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds words from a base and parts"
+  },
+  "root": {
+   "claim": "explain",
+   "does": "finds what a family of words has in common, and where the link is hard to see"
+  }
+ },
+ "errors": {
+  "same-letters-same-part": {
+   "looks": "sees un- in uncle",
+   "suggests": "may look at the first letters only",
+   "next": "cover them: is what is left a word that has to do with it?"
+  },
+  "misses-the-part": {
+   "looks": "says there is no part in unkind",
+   "suggests": "may be thinking of the word as one thing",
+   "next": "cover the first letters: do you know the rest?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a word from the same family with another part",
+   "suggests": "has the base right, and the part not yet",
+   "next": "ask: what does the part before or after it do?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "may be new, or a guess",
+   "next": "find the base first and say what it means"
+  },
+  "adds-up-blindly": {
+   "looks": "adds the parts and does not look at the line",
+   "suggests": "the sum often works, so it is tempting",
+   "next": "put your meaning into the line: does it make sense?"
+  },
+  "one-meaning-only": {
+   "looks": "uses the best-known meaning of the part",
+   "suggests": "may not know yet that a part can mean two things",
+   "next": "ask: is the base a doing word or a word for what it is like?"
+  },
+  "mixes-up-two-parts": {
+   "looks": "takes one part for another, such as un- for re-",
+   "suggests": "both stand at the front and are short",
+   "next": "make both words: retie, untie; act them out"
+  },
+  "does-not-use-the-line": {
+   "looks": "picks something the line does not support",
+   "suggests": "may not have read to the end",
+   "next": "read the whole line aloud once more"
+  }
+ },
+ "tasks": [
+  {
+   "id": "real-part-or-just-letters",
+   "can": "real",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "part",
+    "groups": {
+     "y": "a part with a meaning",
+     "n": "just letters"
+    },
+    "items": [
+     {
+      "t": "unkind",
+      "g": "y",
+      "e": {
+       "n": "misses-the-part"
+      }
+     },
+     {
+      "t": "untie",
+      "g": "y",
+      "e": {
+       "n": "misses-the-part"
+      }
+     },
+     {
+      "t": "unlock",
+      "g": "y",
+      "e": {
+       "n": "misses-the-part"
+      }
+     },
+     {
+      "t": "reread",
+      "g": "y",
+      "e": {
+       "n": "misses-the-part"
+      }
+     },
+     {
+      "t": "rebuild",
+      "g": "y",
+      "e": {
+       "n": "misses-the-part"
+      }
+     },
+     {
+      "t": "refill",
+      "g": "y",
+      "e": {
+       "n": "misses-the-part"
+      }
+     },
+     {
+      "t": "dislike",
+      "g": "y",
+      "e": {
+       "n": "misses-the-part"
+      }
+     },
+     {
+      "t": "disagree",
+      "g": "y",
+      "e": {
+       "n": "misses-the-part"
+      }
+     },
+     {
+      "t": "misspell",
+      "g": "y",
+      "e": {
+       "n": "misses-the-part"
+      }
+     },
+     {
+      "t": "misread",
+      "g": "y",
+      "e": {
+       "n": "misses-the-part"
+      }
+     },
+     {
+      "t": "preheat",
+      "g": "y",
+      "e": {
+       "n": "misses-the-part"
+      }
+     },
+     {
+      "t": "unfair",
+      "g": "y",
+      "e": {
+       "n": "misses-the-part"
+      }
+     },
+     {
+      "t": "uncle",
+      "g": "n",
+      "e": {
+       "y": "same-letters-same-part"
+      }
+     },
+     {
+      "t": "under",
+      "g": "n",
+      "e": {
+       "y": "same-letters-same-part"
+      }
+     },
+     {
+      "t": "mister",
+      "g": "n",
+      "e": {
+       "y": "same-letters-same-part"
+      }
+     },
+     {
+      "t": "reach",
+      "g": "n",
+      "e": {
+       "y": "same-letters-same-part"
+      }
+     },
+     {
+      "t": "ready",
+      "g": "n",
+      "e": {
+       "y": "same-letters-same-part"
+      }
+     },
+     {
+      "t": "reef",
+      "g": "n",
+      "e": {
+       "y": "same-letters-same-part"
+      }
+     },
+     {
+      "t": "dish",
+      "g": "n",
+      "e": {
+       "y": "same-letters-same-part"
+      }
+     },
+     {
+      "t": "disk",
+      "g": "n",
+      "e": {
+       "y": "same-letters-same-part"
+      }
+     },
+     {
+      "t": "mist",
+      "g": "n",
+      "e": {
+       "y": "same-letters-same-part"
+      }
+     },
+     {
+      "t": "pretty",
+      "g": "n",
+      "e": {
+       "y": "same-letters-same-part"
+      }
+     },
+     {
+      "t": "press",
+      "g": "n",
+      "e": {
+       "y": "same-letters-same-part"
+      }
+     },
+     {
+      "t": "missing",
+      "g": "n",
+      "e": {
+       "y": "same-letters-same-part"
+      },
+      "w": "missing"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-word-is-built-so",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "fit",
+    "pairs": [
+     {
+      "q": "taking care so that nothing breaks",
+      "a": "careful",
+      "near": [
+       "careless"
+      ]
+     },
+     {
+      "q": "not watching out, so that things break",
+      "a": "careless",
+      "near": [
+       "careful"
+      ]
+     },
+     {
+      "q": "giving help",
+      "a": "helpful",
+      "near": [
+       "helpless",
+       "helper"
+      ]
+     },
+     {
+      "q": "not able to do anything about it",
+      "a": "helpless",
+      "near": [
+       "helpful",
+       "helper"
+      ]
+     },
+     {
+      "q": "a person who gives help",
+      "a": "helper",
+      "near": [
+       "helpful",
+       "helpless"
+      ]
+     },
+     {
+      "q": "to take the things out of a suitcase",
+      "a": "unpack",
+      "near": [
+       "repack"
+      ]
+     },
+     {
+      "q": "to put the things into a suitcase once more",
+      "a": "repack",
+      "near": [
+       "unpack"
+      ]
+     },
+     {
+      "q": "to read it wrongly",
+      "a": "misread",
+      "near": [
+       "reread",
+       "unread"
+      ]
+     },
+     {
+      "q": "to read it once more",
+      "a": "reread",
+      "near": [
+       "misread",
+       "unread"
+      ]
+     },
+     {
+      "q": "not looked at by any reader yet",
+      "a": "unread",
+      "near": [
+       "misread",
+       "reread"
+      ]
+     },
+     {
+      "q": "to make the oven hot before the bread goes in",
+      "a": "preheat",
+      "near": [
+       "reheat",
+       "heater"
+      ]
+     },
+     {
+      "q": "to make cold soup hot once more",
+      "a": "reheat",
+      "near": [
+       "preheat",
+       "heater"
+      ]
+     },
+     {
+      "q": "a thing that makes a room warm",
+      "a": "heater",
+      "near": [
+       "preheat",
+       "reheat"
+      ]
+     },
+     {
+      "q": "hurting",
+      "a": "painful",
+      "near": [
+       "painless"
+      ]
+     },
+     {
+      "q": "not hurting",
+      "a": "painless",
+      "near": [
+       "painful"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-the-sum-work",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "sum",
+    "items": [
+     {
+      "id": "priceless",
+      "show": "The old crown is priceless. Guards stand beside it day and night.",
+      "a": "worth more than anyone can pay",
+      "no": {
+       "worth nothing at all": "adds-up-blindly",
+       "with the price tag torn off": "adds-up-blindly"
+      }
+     },
+     {
+      "id": "unlock",
+      "show": "Ada turns the handle, but it is shut. She unlocks the door and goes in.",
+      "a": "opens the lock",
+      "no": {
+       "does not lock it": "one-meaning-only",
+       "locks it once more": "mixes-up-two-parts"
+      }
+     },
+     {
+      "id": "untie",
+      "show": "Ben sat down and untied his boots.",
+      "a": "loosened the knots",
+      "no": {
+       "left the knots alone": "one-meaning-only",
+       "tied them once more": "mixes-up-two-parts"
+      }
+     },
+     {
+      "id": "inflammable",
+      "show": "The can says: inflammable. It must stay away from the stove.",
+      "a": "can catch fire easily",
+      "no": {
+       "cannot burn": "adds-up-blindly",
+       "can put out a fire": "does-not-use-the-line"
+      }
+     },
+     {
+      "id": "taller",
+      "show": "Mia is taller than the fence.",
+      "a": "more tall",
+      "no": {
+       "a person who talls": "one-meaning-only",
+       "a thing for measuring": "does-not-use-the-line"
+      }
+     },
+     {
+      "id": "builder",
+      "show": "The builder came with her tools.",
+      "a": "a person who builds",
+      "no": {
+       "more built than others": "one-meaning-only",
+       "a thing that was built": "does-not-use-the-line"
+      }
+     },
+     {
+      "id": "handful",
+      "show": "He gave each goat a handful of oats.",
+      "a": "as much as a hand holds",
+      "no": {
+       "with very kind hands": "adds-up-blindly",
+       "without any hands": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "understand",
+      "show": "Now I understand the rule.",
+      "a": "know what it means",
+      "no": {
+       "stand below it": "adds-up-blindly",
+       "stand too little": "adds-up-blindly"
+      }
+     },
+     {
+      "id": "recover",
+      "show": "Leo was ill for a week. Now he has recovered.",
+      "a": "got well again",
+      "no": {
+       "put his blanket back on": "does-not-use-the-line",
+       "found a new cover": "adds-up-blindly"
+      }
+     },
+     {
+      "id": "disappear",
+      "show": "The rabbit went into the bushes and disappeared.",
+      "a": "could not be seen anymore",
+      "no": {
+       "looked bad": "adds-up-blindly",
+       "came into sight again": "mixes-up-two-parts"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "build-on-a-base",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "base": "play",
+      "real": "replay, player, playful, playable"
+     },
+     {
+      "base": "use",
+      "real": "reuse, user, useful, useless, misuse, reusable"
+     },
+     {
+      "base": "spell",
+      "real": "respell, misspell, speller"
+     },
+     {
+      "base": "read",
+      "real": "reread, misread, reader, readable, unreadable"
+     },
+     {
+      "base": "break",
+      "real": "breaker, breakable, unbreakable"
+     }
+    ]
+   },
+   "materials": "slips of paper: un-, re-, mis-, -er, -ful, -less, -able | one slip for the base | a dictionary, or a grown-up with one",
+   "setup": "write the base on a slip: {base}",
+   "ask": "child puts parts before and after it, one or two at a time | says each new word and what it would mean | sorts: a real word, or one we made up? | not sure: look it up | some real ones: {real} | then take one made-up word, give it a meaning and use it in a line",
+   "watch": [
+    {
+     "see": "can say what a made-up word would mean",
+     "means": "may be using the parts, not only memory",
+     "next": "ask: when would somebody need that word?"
+    },
+    {
+     "see": "calls a made-up word real",
+     "means": "it follows the pattern, so it sounds right",
+     "next": "look it up; new words are made in just this way"
+    },
+    {
+     "see": "puts the parts on the wrong side",
+     "means": "may not feel yet which ones go first",
+     "next": "point to the little line on the slip: it shows where the base goes"
+    },
+    {
+     "see": "wonders about a letter that changes",
+     "means": "right: usable loses the e of use",
+     "next": "write both under each other and look"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-family-of-words",
+   "can": "root",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "root": "port",
+      "mean": "carry",
+      "words": "transport, portable, import",
+      "link": "you carry something across, you can carry it, you carry it into a country",
+      "far": "important: it once had to do with bringing in, and today nobody thinks of that"
+     },
+     {
+      "root": "rupt",
+      "mean": "break",
+      "words": "erupt, interrupt, rupture",
+      "link": "a volcano breaks out, you break into somebody’s talk, a pipe breaks",
+      "far": "bankrupt: out of money; the word goes back to a broken bench"
+     },
+     {
+      "root": "tele",
+      "mean": "far",
+      "words": "telephone, telescope, television",
+      "link": "a voice from far, looking far, pictures from far",
+      "far": "television: we think of the box in the room, not of far"
+     },
+     {
+      "root": "graph",
+      "mean": "write or draw",
+      "words": "autograph, photograph, graph",
+      "link": "you write your own name, you draw with light, you draw numbers",
+      "far": "paragraph: a part of a text; the parts of the word do not help much"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write these in a column: {words}",
+   "ask": "ask: which letters do they share? circle them | what could that part mean? think of what the things do | the part is {root}, and it means {mean} | child says for each word where the meaning hides | for example: {link} | then one where it is hard to see: {far} | ask: would the part help you there? | look for one more word of the family",
+   "watch": [
+    {
+     "see": "finds the link in own words",
+     "means": "may use it for the next new word",
+     "next": "keep a family tree on the wall and add to it"
+    },
+    {
+     "see": "guesses the meaning wrong at first",
+     "means": "three words are few clues",
+     "next": "use each one in a line and guess again"
+    },
+    {
+     "see": "adds a word that only looks alike, such as porch",
+     "means": "a good test",
+     "next": "ask: is anything carried? then look it up"
+    },
+    {
+     "see": "does not know the words",
+     "means": "they come from Latin and Greek and are used in books more than at home",
+     "next": "show the thing or a picture first"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "words such as discover, report and reply": "they have old parts from Latin, but no base that helps today; too open for a right or wrong",
+  "names such as affix and morpheme": "the idea works without them",
+  "long lists of roots": "a few used often are worth more"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Prefix",
+  "https://en.wiktionary.org/wiki/inflammable",
+  "https://en.wiktionary.org/wiki/understand",
+  "https://en.wiktionary.org/wiki/bankrupt",
+  "https://en.wiktionary.org/wiki/important",
+  "https://www.gse.harvard.edu/news/uk/10/07/making-words-add (summary only)"
+ ],
+ "lines": {
+  "part": "look at the first letters: are they a part with a meaning, or just letters?",
+  "part.y": "take the first part off, and a base is left that belongs to the meaning",
+  "part.n": "take the first letters off, and no word is left that has to do with it",
+  "part.missing": "take mis off and sing is left, but something that is missing does not sing; the base here is miss",
+  "fit": "which word fits?",
+  "fit.why": "find the base first; then see what the part before or after it does",
+  "sum.priceless": "what does priceless mean here?",
+  "sum.priceless.why": "it says without a price, and people use it for things so valuable that no price would do; the guards are the clue",
+  "sum.unlock": "what does unlocks mean here?",
+  "sum.unlock.why": "with a doing word un- can mean: undo it",
+  "sum.untie": "what does untied mean here?",
+  "sum.untie.why": "un- here means: undo what was done",
+  "sum.inflammable": "what does inflammable mean here?",
+  "sum.inflammable.why": "here in- does not mean not; it comes from inflame, to set on fire; because people mix it up, flammable is the clearer word",
+  "sum.taller": "what does taller mean here?",
+  "sum.taller.why": "-er can mean more, as in taller, or a person who does it, as in teacher",
+  "sum.builder": "what does builder mean here?",
+  "sum.builder.why": "-er after a doing word often means the person who does it",
+  "sum.handful": "what does handful mean here?",
+  "sum.handful.why": "here -ful tells how much: a hand full, a spoon full",
+  "sum.understand": "what does understand mean here?",
+  "sum.understand.why": "the word is very old, and its two parts no longer tell you what it means",
+  "sum.recover": "what does recovered mean here?",
+  "sum.recover.why": "to re-cover a chair is to put new cloth on it, but here the line speaks of being ill",
+  "sum.disappear": "what does disappeared mean here?",
+  "sum.disappear.why": "dis- turns appear into its opposite"
+ }
+}

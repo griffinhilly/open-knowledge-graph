@@ -1,0 +1,165 @@
+{
+ "title": "Healthy foods and nutrition",
+ "intro": "Your child is learning that different foods bring different things the body needs, so a mix over days matters more than any one meal. No food is good or bad.",
+ "errors": {
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and ask what it does or where it belongs."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two neighbors, or may be guessing.",
+   "next": "Say the two side by side and ask what differs."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this word yet, or may be guessing.",
+   "next": "Look the word up together and use it in a sentence today."
+  },
+  "goes-by-the-shelf": {
+   "means": "Your child may think of the shop: eggs lie by the milk, popcorn by the chips.",
+   "next": "Ask, \"What is it made from? A plant, an animal or milk?\""
+  },
+  "does-not-know-the-source": {
+   "means": "Your child may never have seen it made.",
+   "next": "Look at the first word in the list on the package."
+  },
+  "picks-another-helper": {
+   "means": "Your child may think all healthy foods do the same.",
+   "next": "Ask, \"What job did the missing food do?\""
+  }
+ },
+ "lines": {
+  "food-group": "Which group is this food put in? Tap one. Then tap the check mark.",
+  "food-group.fv": "It is a part of a plant, such as a fruit, leaf or root. So it goes with fruits and vegetables.",
+  "food-group.gr": "It is made from the seeds of a grass, such as wheat, rice or corn. So it is a grain food.",
+  "food-group.pr": "It brings a lot of protein and is not made from milk. So it goes with the protein foods.",
+  "food-group.da": "It is made from milk, so it is a dairy food.",
+  "does-what": "What in food does this job? Tap one. Then tap the check mark.",
+  "does-what.why": "Foods hold different helpers, and each has its own jobs. No single food holds all of them in the right amount.",
+  "swap-food.milk": "Which can bring calcium instead? Tap one. Then tap the check mark.",
+  "swap-food.milk.why": "Calcium makes bones hard, and the soft bones of canned sardines are eaten too. Soy drinks with added calcium are another way.",
+  "swap-food.meat": "Which brings plenty of protein? Tap one. Then tap the check mark.",
+  "swap-food.meat.why": "Lentils, beans and peas are full of protein. The other two are mostly water.",
+  "swap-food.bread": "Which can be the main fuel instead? Tap one. Then tap the check mark.",
+  "swap-food.bread.why": "Potatoes are full of starch, as bread is.",
+  "swap-food.orange": "Which brings plenty of vitamin C too? Tap one. Then tap the check mark.",
+  "swap-food.orange.why": "Red pepper has a lot of vitamin C.",
+  "swap-food.nuts": "Which brings protein without any nuts? Tap one. Then tap the check mark.",
+  "swap-food.nuts.why": "Chicken is full of protein. Almonds are nuts, also when ground, and melon has little protein.",
+  "swap-food.fiber": "Which brings fiber too? Tap one. Then tap the check mark.",
+  "swap-food.fiber.why": "Fiber comes from plants. Milk and eggs have none.",
+  "swap-food.fish": "Which brings plenty of protein too? Tap one. Then tap the check mark.",
+  "swap-food.fish.why": "Eggs are full of protein. The other two have very little.",
+  "swap-food.spinach": "Which is a good choice? Tap one. Then tap the check mark.",
+  "swap-food.spinach.why": "The orange color shows the stuff from which the body makes vitamin A.",
+  "food-group.raisins": "Raisins are dried grapes, so they go with fruits.",
+  "food-group.onions": "An onion is a part of a plant that grows in the soil. It goes with vegetables.",
+  "food-group.popcorn": "Popcorn is whole seeds of corn. Dried corn seeds count as a grain.",
+  "food-group.eggs": "Eggs come from hens, not from milk, and bring a lot of protein.",
+  "food-group.almonds": "Almonds are nuts, and nuts bring protein. So they go with protein foods.",
+  "food-group.tofu": "Tofu is made from soybeans and brings a lot of protein."
+ },
+ "tasks": {
+  "which-group": {
+   "title": "Which group",
+   "about": "Your child puts foods in common groups, tricky ones too."
+  },
+  "what-does-the-job": {
+   "title": "What does the job",
+   "about": "Your child links a helper in food with its job."
+  },
+  "another-way": {
+   "title": "Another way",
+   "about": "Your child finds another food for the same job."
+  },
+  "take-the-dish-apart": {
+   "title": "Take the dish apart",
+   "materials": "Paper and a pencil, or the real dish at mealtime.",
+   "setup": "Choose {dish}, real or just in talk.",
+   "say": "Say, \"This is many foods in one. Take it apart: what is in it, and which group does each part go in?\" A possible answer: {parts}. Then ask, \"What could you add or change so that another group joins in?\" An odd answer can be right, since recipes differ.",
+   "watch": [
+    {
+     "see": "Finds the hidden parts, such as flour in a crust.",
+     "means": "Your child may think about what food is made of.",
+     "next": "Ask, \"Which part would you not have found by looking?\""
+    },
+    {
+     "see": "Names the dish as one thing.",
+     "means": "It does come as one thing.",
+     "next": "Ask, \"How would you cook it? What goes in first?\""
+    },
+    {
+     "see": "Puts beans with vegetables, or with protein foods.",
+     "means": "Both are used.",
+     "next": "Say, \"Beans can sit in both. Groups are made by people.\""
+    },
+    {
+     "see": "Puts potatoes with grains.",
+     "means": "Some countries do that.",
+     "next": "Say, \"Right there. In the US they count as a vegetable.\""
+    }
+   ],
+   "safety": "If it is real food, wash hands and check allergies, and a grown-up handles hot dishes and knives. Make no remarks about how much or how little anyone eats."
+  },
+  "a-meal-for-somebody": {
+   "title": "A meal for somebody",
+   "materials": "Paper and a pencil, and cooking magazines or shop leaflets if you have them.",
+   "setup": "Make up a guest: {guest}.",
+   "say": "Say, \"Plan one meal that this guest can eat and would enjoy.\" Ask, \"What does each food do for the body? What is still missing, and could it come at another meal?\" One answer: {idea}. One meal need not have everything.",
+   "watch": [
+    {
+     "see": "Fits the guest and mixes the groups.",
+     "means": "Your child may be able to use what they know.",
+     "next": "Change the guest a little: now there is no stove."
+    },
+    {
+     "see": "Plans their own favorite.",
+     "means": "That is to be expected.",
+     "next": "Ask, \"Can the guest eat it? Which part has to change?\""
+    },
+    {
+     "see": "Says the guest cannot be healthy without milk, meat or bread.",
+     "means": "Your child has heard a rule.",
+     "next": "Ask, \"What is in there that the body wants? Where else is it?\""
+    },
+    {
+     "see": "Talks about being fat, thin or on a diet.",
+     "means": "Your child picks it up from others.",
+     "next": "Say, \"Food is for growing, playing and thinking, and bodies come in many sizes.\" Do not go into anybody's weight."
+    }
+   ],
+   "safety": "Use a made-up guest. Do no counting, do not talk of good or bad foods, and judge nobody's own plate. A child who worries a lot about eating, or stops eating many foods: talk with their doctor."
+  },
+  "is-that-so": {
+   "title": "Is that so",
+   "materials": "None.",
+   "setup": "Say, \"Someone tells you: {claim}.\"",
+   "say": "Ask, \"What would you answer, kindly? Why?\" A possible answer: {answer}.",
+   "watch": [
+    {
+     "see": "Explains with what foods do for the body.",
+     "means": "Your child may see why a mix matters.",
+     "next": "Ask, \"What would you tell a small brother or sister?\""
+    },
+    {
+     "see": "Says which foods are bad.",
+     "means": "Your child hears it often.",
+     "next": "Say, \"No food is bad. We eat some on most days and some now and then.\""
+    },
+    {
+     "see": "Agrees, it sounds healthy.",
+     "means": "It is a clever-sounding claim.",
+     "next": "Ask, \"What would be missing after a week?\""
+    },
+    {
+     "see": "Asks why people say such things.",
+     "means": "It is a good question.",
+     "next": "Ask, \"Does somebody want to sell something?\""
+    }
+   ],
+   "safety": "Talk only, with no trying out of diets. Vitamins and pills only from a grown-up.",
+   "values": {
+    "no: taste is no sign either way; many foods that bring a lot taste great to someone": "No. Taste is no sign either way. Many foods that bring a lot taste great to someone"
+   }
+  }
+ }
+}

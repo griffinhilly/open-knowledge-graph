@@ -1,0 +1,11 @@
+{
+ "id": "happy-sad-angry-scared",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Yes — feeling angry is normal, but what you do when you are angry matters\"",
+   "new": "    - \"Yes — it is normal, but how you act on it matters\"",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

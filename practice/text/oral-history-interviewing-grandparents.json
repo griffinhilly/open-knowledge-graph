@@ -1,0 +1,203 @@
+{
+ "title": "Oral history interviews",
+ "intro": "Your child is learning to ask an older person about times they lived through, and to listen. The story belongs to the one who tells it, and any older person can be asked.",
+ "errors": {
+  "wants-a-story-gets-a-word": {
+   "means": "Your child may be taking a short question for an open one, since it starts with what or who.",
+   "next": "Try it out together: could one word answer it?"
+  },
+  "open-looks-short": {
+   "means": "Your child may be taking an open question for a short one, since it may begin with can you or do you.",
+   "next": "Try it out together: would you answer this with yes only?"
+  },
+  "next-on-the-list": {
+   "means": "Your child went on with the list, whatever was said. The list may feel safe.",
+   "next": "Ask, \"What did the person just say that you would like to know more about?\""
+  },
+  "pushes": {
+   "means": "Your child may press for more when the person does not want to, out of curiosity or fear of an empty page.",
+   "next": "Say, \"Their story, their choice.\""
+  },
+  "puts-words-in": {
+   "means": "Your child may want to help, and asks so that the answer is already in the question.",
+   "next": "Ask, \"Which answer does this question hope for?\""
+  },
+  "memory-is-proof": {
+   "means": "Your child may take every detail for certain, since an eyewitness sounds sure.",
+   "next": "Ask, \"How could we check the year?\""
+  },
+  "memory-is-worthless": {
+   "means": "Your child may throw the story out because of one mistake, as if one slip spoiled all.",
+   "next": "Ask, \"What can this person know that no paper tells?\""
+  },
+  "wrong-group": {
+   "means": "Your child picked another group, with no clear pattern. The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "starts-at-the-end": {
+   "means": "Your child gave the order back to front, and may have mixed up which end to start from.",
+   "next": "Read the question again together. Ask, \"What comes first?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child has three of them in a mixed order. They may not have compared each pair, or may be guessing.",
+   "next": "Take two at a time and ask, \"Which of these comes first?\""
+  },
+  "only-a-grandparent": {
+   "means": "Your child may think that only a grandparent will do, since the page has grandparents in its name.",
+   "next": "Say, \"Think of a neighbor, a teacher, somebody at the library.\" Nobody has to say why."
+  }
+ },
+ "tasks": {
+  "one-word-or-a-story": {
+   "title": "One word or a story?",
+   "about": "This checks whether your child can tell questions that open a story from questions that get a word or two."
+  },
+  "what-do-you-do-now": {
+   "title": "What do you do now?",
+   "about": "This checks whether your child can choose what to do next in an interview: follow up, respect or check."
+  },
+  "steps-of-an-interview": {
+   "title": "Steps of an interview",
+   "about": "This checks whether your child can put the steps of an interview in order."
+  },
+  "grow-the-question": {
+   "title": "Grow the question",
+   "materials": "None, or paper for a list.",
+   "setup": "Two people, and each will be asked once. You answer first. The subject: {about}.",
+   "say": "Say, \"Ask me one opening question about it.\" Answer in three or four sentences, with one odd detail in it. Say, \"Now you may ask only something that grows out of my answer.\" Do this three times. Then swap: you ask, your child answers what they like, and may say pass. Ask, \"Which question brought out the most? What did you want to know and did not ask?\"",
+   "watch": [
+    {
+     "see": "Picks up the odd detail.",
+     "means": "Your child listens well.",
+     "next": "Say, \"I would not have told that if you had not asked.\""
+    },
+    {
+     "see": "Goes on to a new subject each time.",
+     "means": "Your child is thinking of the next question while you talk.",
+     "next": "Say, \"First repeat one word I said, then ask about it.\""
+    },
+    {
+     "see": "Asks yes or no questions.",
+     "means": "These are the easiest kind.",
+     "next": "Ask, \"How could you ask so that I have to tell something?\""
+    },
+    {
+     "see": "Says pass.",
+     "means": "That is their right.",
+     "next": "Go on with another subject."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Keep to light subjects. Nobody has to tell anything private."
+  },
+  "interview-someone-older": {
+   "title": "Interview someone older",
+   "materials": "Paper, a pencil and, if the person agrees, something that records.",
+   "setup": "Choose an older person you both know: a relative, neighbor, teacher or somebody from your club or place of worship. Ask them first. Be there, or on the phone with your child. The subject: {about}.",
+   "say": "Your child writes five questions, four of them open. Your child begins with, \"May I write this down? You can skip any question.\" Then your child asks, waits, lets the person finish and asks one thing more, and also asks, \"About which year was that, and where?\" Your child says thank you. Afterward your child writes half a page, shows or reads it to the person and asks, \"Is it right so? May I show it to others?\"",
+   "watch": [
+    {
+     "see": "Waits through a silence.",
+     "means": "That is good. Stories often come after it.",
+     "next": "Tell your child that you noticed."
+    },
+    {
+     "see": "The person gets sad or tired.",
+     "means": "That happens.",
+     "next": "Stop, say thank you and have a drink together. The interview may be over."
+    },
+    {
+     "see": "The person says things about a group of people that hurt.",
+     "means": "Some do.",
+     "next": "Afterward say, \"That was not fair, and this is why.\""
+    },
+    {
+     "see": "Your child finds out that it was not so different.",
+     "means": "That is a finding too.",
+     "next": "Write it down."
+    }
+   ],
+   "safety": "Ask only people you know, with you there. No visits alone and no strangers. Nothing goes online."
+  },
+  "check-a-memory": {
+   "title": "Check a memory",
+   "materials": "Your notes from an interview, or your own memory of something at least ten years old, and a library or a computer you use together.",
+   "setup": "Choose one thing from it that somebody else must have known too: {kind}.",
+   "say": "Ask first, \"How sure are we, from one to five?\" Then ask, \"Where could it be written down: a newspaper, photo, calendar, map? Could a second person know?\" Look together. Say, \"Now write it under remembered, found or still open.\" Ask, \"Does a wrong year make the story worthless? What do we have from the story that no paper tells?\"",
+   "watch": [
+    {
+     "see": "Finds that the memory was a little wrong.",
+     "means": "This is the usual result.",
+     "next": "Say, \"Memories slide.\" Ask, \"Which part was right?\""
+    },
+    {
+     "see": "Finds nothing.",
+     "means": "Many things were never written down.",
+     "next": "Write \"only told\". That is worth keeping too."
+    },
+    {
+     "see": "Wants to tell the person that they were wrong.",
+     "means": "Your child is pleased with the find.",
+     "next": "Ask, \"How could we say it kindly, as something we found?\""
+    },
+    {
+     "see": "Finds that it was right.",
+     "means": "That is nice.",
+     "next": "Ask, \"Are we now sure about the rest as well?\""
+    }
+   ],
+   "safety": "Use the internet together. Pick something small and light, nothing painful."
+  }
+ },
+ "lines": {
+  "open": "What does this question ask for? Tap one. Then tap the check mark.",
+  "open.r1": "One word cannot answer it.",
+  "open.r2": "It could be answered with yes, but it asks for a story.",
+  "open.r3": "\"Like\" asks for a picture in words.",
+  "open.r4": "There is much to tell.",
+  "open.r5": "It asks what happened, so a story follows.",
+  "open.r6": "The second part opens it up.",
+  "open.r7": "It asks how, and that needs examples.",
+  "open.r8": "It asks for a picture in words.",
+  "open.r9": "It asks how, and that needs a story.",
+  "open.r10": "The \"why\" brings out the story.",
+  "open.r11": "A number answers it.",
+  "open.r12": "A name answers it.",
+  "open.r13": "Yes or no answers it.",
+  "open.r14": "A number answers it.",
+  "open.r15": "A name answers it.",
+  "open.r16": "A number answers it.",
+  "open.r17": "Yes or no answers it.",
+  "open.r18": "One word answers it.",
+  "open.r19": "A distance answers it.",
+  "open.r20": "A place answers it.",
+  "oral.dog": "What do you do? Tap one. Then tap the check mark.",
+  "oral.dog.why": "The best question grows out of the answer, and the list can wait.",
+  "oral.night": "What is kind to say? Tap one. Then tap the check mark.",
+  "oral.night.why": "She decides how far to go, and both answers are fine.",
+  "oral.record": "What comes first? Tap one. Then tap the check mark.",
+  "oral.record.why": "It is his voice and his story.",
+  "oral.lead": "Which question is best? Tap one. Then tap the check mark.",
+  "oral.lead.why": "The other two already tell her what to answer.",
+  "oral.year": "What do you write? Tap one. Then tap the check mark.",
+  "oral.year.why": "The paper is better for the date, and Uncle Ray is better for how it was.",
+  "oral.sis": "What is right? Tap one. Then tap the check mark.",
+  "oral.sis.why": "Each sister noticed something else.",
+  "oral.no": "What do you do? Tap one. Then tap the check mark.",
+  "oral.no.why": "He does not have to say why.",
+  "oral.grand": "What can Sam do? Tap one. Then tap the check mark.",
+  "oral.grand.why": "Oral history is about people who remember, not about relatives.",
+  "oral.lake": "What does this show? Tap one. Then tap the check mark.",
+  "oral.lake.why": "It is Crater Lake in Oregon. The story also tells of spirits, which matter to the Klamath in another way.",
+  "oral.after": "What do you do? Tap one. Then tap the check mark.",
+  "oral.after.why": "She told it to you, not to everybody.",
+  "plan": "Here is an interview. Put the steps in order, from first to last. Tap them in order. Then tap the check mark.",
+  "plan.why": "Without a yes there is no interview. Questions are ready before you sit down. The page is made from what you heard.",
+  "rec": "Here is how to record a talk. Put the steps in order, from first to last. Tap them in order. Then tap the check mark.",
+  "rec.why": "A test shows whether it works before the talk begins. You can only write out what you have heard."
+ }
+}

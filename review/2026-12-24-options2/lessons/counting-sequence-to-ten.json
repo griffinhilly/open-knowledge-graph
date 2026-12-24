@@ -1,0 +1,11 @@
+{
+ "id": "counting-sequence-to-ten",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Six, because six words were said, one for each block, and five was left out\"",
+   "new": "    - \"Six, because six words were said and five was left out\"",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

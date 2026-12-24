@@ -1,0 +1,425 @@
+{
+ "topic": "wet-on-wet-watercolor-technique",
+ "understand": {
+  "what": "color goes onto paper that is already wet, spreads by itself, and gets soft edges",
+  "shine": "the shine tells the time: a mirror with puddles is too wet, a soft shine is right, no shine is too late",
+  "strong": "mix the color stronger than you want it: the water on the paper thins it, and it dries paler",
+  "meet": "two colors that touch on wet paper mix by themselves; too many stirred together turn brown or gray",
+  "late": "extra water dropped into half-dry paint pushes the color aside and leaves a rough edge: a bloom",
+  "order": "soft things first while it is wet, sharp things later when it is dry",
+  "chance": "no two come out alike; you steer it, you do not command it"
+ },
+ "can": {
+  "shine": {
+   "claim": "explain",
+   "does": "reads the wetness and knows what to do"
+  },
+  "order": {
+   "claim": "recognize",
+   "does": "knows the order of a wet picture"
+  },
+  "spread": {
+   "claim": "produce",
+   "does": "tests how time and paper change the spread"
+  },
+  "meet": {
+   "claim": "produce",
+   "does": "lets two colors meet and steers them"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "plans what is soft and what is sharp"
+  }
+ },
+ "errors": {
+  "paints-into-a-puddle": {
+   "looks": "paints on paper with standing water, or adds more water",
+   "suggests": "may think the wetter the better",
+   "next": "look from the side against the light: is it a mirror?"
+  },
+  "too-late": {
+   "looks": "goes on though the paper is half dry",
+   "suggests": "may not look for the shine",
+   "next": "touch a corner with the back of a finger: cold means still wet"
+  },
+  "thinks-it-dries-the-same": {
+   "looks": "forgets that color dries paler",
+   "suggests": "it looks strong while it is wet",
+   "next": "paint a dot, look now and in one hour"
+  },
+  "stirs-it-dead": {
+   "looks": "brushes and stirs too much",
+   "suggests": "wants to help",
+   "next": "say: touch it once, then hands off"
+  },
+  "white-comes-last": {
+   "looks": "wants to paint white at the end",
+   "suggests": "does so with other paints",
+   "next": "here white is the paper; keep the spot dry or dab it"
+  },
+  "expects-sharp-on-wet": {
+   "looks": "wants sharp things on wet paper, or soft ones on dry paper",
+   "suggests": "may not have both in mind yet",
+   "next": "one line on wet, one on dry paper"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps from last to first",
+   "suggests": "may have read the question the other way round",
+   "next": "ask: what must be done before anything else?"
+  },
+  "swaps-two-steps": {
+   "looks": "changes two steps round",
+   "suggests": "may not see what each step needs",
+   "next": "ask: what would happen to the color if you did it this way?"
+  }
+ },
+ "lines": {
+  "shine.mirror": "what do you do?",
+  "shine.mirror.why": "in a puddle the color floats off and turns pale | a paper towel at the edge takes the extra water",
+  "shine.satin": "what now?",
+  "shine.satin.why": "this is the right moment | it does not last long, so have the color ready before",
+  "shine.matte": "what is best?",
+  "shine.matte.why": "it is half dry now: wet strokes push the color aside and leave rough edges",
+  "shine.pale": "how will it look tomorrow, when it is dry?",
+  "shine.pale.why": "watercolor dries paler | so take it a little stronger than you like",
+  "shine.drip": "what do you get?",
+  "shine.drip.why": "the drop pushes the color out to its rim | this is called a bloom, and some painters make it on purpose",
+  "shine.moon": "how do you get it?",
+  "shine.moon.why": "color runs only where the paper is wet | the white of the paper is the moon",
+  "shine.meet": "what happens where they meet?",
+  "shine.meet.why": "the water carries both colors | you need not stir",
+  "shine.mud": "what do you get?",
+  "shine.mud.why": "stirred together, the three dull each other | let them touch and leave them alone",
+  "shine.mast": "when do you paint the mast?",
+  "shine.mast.why": "on wet paper the mast would spread into a gray cloud",
+  "shine.tilt": "where does the color go?",
+  "shine.tilt.why": "water runs downhill and takes the color along | lay the board flat to stop it",
+  "sky": "you paint a soft evening sky with birds. put these steps in order, from start to finish",
+  "sky.why": "soft things need wet paper, sharp things need dry paper | so water comes before the blue, the cloud is dabbed out while the blue is wet, and the birds wait",
+  "lake": "you paint a misty lake with reeds. put these steps in order, from start to finish",
+  "lake.why": "the colors are mixed before the paper gets wet, because the paper does not wait | the two colors meet while it is wet; the thin reeds need dry paper"
+ },
+ "tasks": [
+  {
+   "id": "read-the-shine",
+   "can": "shine",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "shine",
+    "items": [
+     {
+      "id": "mirror",
+      "show": "Your paper shines like a mirror, and a puddle stands in the middle.",
+      "a": "Soak up the puddle and wait a little",
+      "no": {
+       "Paint at once, since wet paper makes the color run": "paints-into-a-puddle",
+       "Add more water": "paints-into-a-puddle"
+      }
+     },
+     {
+      "id": "satin",
+      "show": "The paper has a soft, even shine and no puddles.",
+      "a": "Touch the color in",
+      "no": {
+       "Wait until the shine has gone and it feels dry": "too-late",
+       "Pour on more water, to be on the safe side": "paints-into-a-puddle"
+      }
+     },
+     {
+      "id": "matte",
+      "show": "The shine is gone, but the paper still feels cool. Your sky is not finished.",
+      "a": "Let it dry, then wet it again",
+      "no": {
+       "Go on with a wet brush, but work twice as fast": "too-late",
+       "Rub it with the brush": "stirs-it-dead"
+      }
+     },
+     {
+      "id": "pale",
+      "show": "The wet sky has just the blue that you want.",
+      "a": "Paler than now",
+      "no": {
+       "Just as now": "thinks-it-dries-the-same",
+       "Darker": "thinks-it-dries-the-same"
+      }
+     },
+     {
+      "id": "drip",
+      "show": "The paint is half dry. A big drop of clean water falls into it.",
+      "a": "A pale spot with a rough edge",
+      "no": {
+       "A dark, smooth spot": "too-late",
+       "Nothing, because the paint is no longer wet": "too-late"
+      }
+     },
+     {
+      "id": "moon",
+      "show": "You want a white moon in a wet, dark blue sky.",
+      "a": "Leave that spot dry",
+      "no": {
+       "Paint it white when all the rest is done": "white-comes-last",
+       "Make the blue around it wetter and wetter": "paints-into-a-puddle"
+      }
+     },
+     {
+      "id": "meet",
+      "show": "A wet yellow patch and a wet blue patch touch.",
+      "a": "They run together and turn green",
+      "no": {
+       "A sharp line stays between": "expects-sharp-on-wet",
+       "Both of them vanish": "stirs-it-dead"
+      }
+     },
+     {
+      "id": "mud",
+      "show": "Red, yellow and blue are on the wet paper. You stir all three with the brush for a long time.",
+      "a": "Brown or gray",
+      "no": {
+       "A rainbow with all three colors in clear stripes": "stirs-it-dead",
+       "A brighter color than each one was before": "stirs-it-dead"
+      }
+     },
+     {
+      "id": "mast",
+      "show": "A thin, sharp mast must stand before your soft, foggy sky.",
+      "a": "When the sky is dry",
+      "no": {
+       "At once, while the paper still shines": "expects-sharp-on-wet",
+       "Before the fog, with a lot of water": "expects-sharp-on-wet"
+      }
+     },
+     {
+      "id": "tilt",
+      "show": "The color is wet and still moving. You lift the left side of the board a little.",
+      "a": "Slowly to the right",
+      "no": {
+       "To the left, since that side is higher now": "paints-into-a-puddle",
+       "Nowhere": "expects-sharp-on-wet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-step-comes-first",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "sky",
+      "steps": [
+       "Tape the paper to a board",
+       "Brush clean water over the whole paper",
+       "Wait until the puddles are gone",
+       "Sweep strong blue across the shiny paper",
+       "Dab a cloud out of the wet blue with a paper towel",
+       "Paint sharp birds onto the dry sky"
+      ]
+     },
+     {
+      "id": "lake",
+      "steps": [
+       "Mix two strong colors in the box",
+       "Wet the paper with clean water",
+       "Touch yellow into the wet paper",
+       "Let blue run into the wet yellow",
+       "Lay the board flat until all of it is dry",
+       "Paint thin reeds on top"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-dot-every-minute",
+   "can": "spread",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "paper": "thick watercolor paper",
+      "usual": "the first dots run far and pale, the later ones less and less; the last ones keep an edge",
+      "next": "the same again on thin paper: which gives you more time?"
+     },
+     {
+      "paper": "ordinary printer paper",
+      "usual": "it dries quickly and gets wavy; the color runs into the valleys",
+      "next": "the same again on thicker paper: what is different?"
+     },
+     {
+      "paper": "thick paper, wetted on both sides",
+      "usual": "it stays wet longer, so there is more time",
+      "next": "the same again wetted on one side only"
+     }
+    ]
+   },
+   "materials": "{paper} | watercolor, one strong color, mixed before you begin | a soft brush, clean water, a paper towel | a clock, a ruler, a pencil, a dry sheet for notes",
+   "setup": "on a whole sheet write 0, 1, 2, 4, 8 and 12 small in pencil, in two rows of three, far apart | tape the edges down",
+   "ask": "your child bets: which dot will be the widest? | wet the whole paper evenly | one dot over the 0 at once, one over the 1 after one minute, and so on; the same amount of color each time | for each, look from the side and note on the dry sheet: puddles, soft shine or no shine | when dry, measure each dot across | usual result: {usual} | ask: what did the paper look like for the best dot? | then: {next}",
+   "watch": [
+    {
+     "see": "links the shine with the width of the dot",
+     "means": "can read the paper",
+     "next": "ask: how will you know the moment without a clock?"
+    },
+    {
+     "see": "all dots look alike",
+     "means": "dries slowly today, or was dry at once",
+     "next": "longer pauses, or more water at the start"
+    },
+    {
+     "see": "takes more color for each dot",
+     "means": "then two things change",
+     "next": "say: same brush, dipped the same way"
+    },
+    {
+     "see": "likes the pale, wild dot best",
+     "means": "why not",
+     "next": "ask: which picture could use it?"
+    }
+   ],
+   "safety": "paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands after | wipe wet floors"
+  },
+  {
+   "id": "let-them-meet",
+   "can": "meet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "yellow",
+      "b": "blue",
+      "see": "green in between, and it goes on changing",
+      "idea": "a meadow, a pond, a parrot"
+     },
+     {
+      "a": "yellow",
+      "b": "red",
+      "see": "orange in between",
+      "idea": "fire, a peach, autumn leaves"
+     },
+     {
+      "a": "blue",
+      "b": "a little red",
+      "see": "violet, sometimes rather brown",
+      "idea": "a storm, plums, evening hills"
+     }
+    ]
+   },
+   "materials": "watercolor: {a}, {b}, both mixed strong | thick paper, taped to a board | a brush, clean water, a paper towel",
+   "setup": "your child wets the paper and waits for the soft shine",
+   "ask": "touch {a} in on the left and {b} on the right, a finger’s width apart | brush down, hands off: watch for one minute | then steer it: tilt the board to one side, then to the other; lay it flat to stop | usual result: {see} | second sheet: do the same and stir the middle with the brush ten times | compare when dry | ask: which one looks alive? what could it become? | ideas: {idea}",
+   "watch": [
+    {
+     "see": "tilts and waits",
+     "means": "lets the water work",
+     "next": "ask: how do you stop it just where you want?"
+    },
+    {
+     "see": "goes in with the brush again and again",
+     "means": "hard to resist",
+     "next": "hold the brush behind your back and count to sixty"
+    },
+    {
+     "see": "nothing runs",
+     "means": "the paper was too dry or the paint too thick",
+     "next": "wet it again when it is dry; a wetter brush"
+    },
+    {
+     "see": "the two colors stay pale",
+     "means": "too much water",
+     "next": "soak up the puddle; take more color"
+    }
+   ],
+   "safety": "paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands after | wipe wet floors"
+  },
+  {
+   "id": "weather-on-purpose",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "weather": "fog over a harbor",
+      "soft": "sky, water, far ships",
+      "sharp": "one mast and its ropes close by"
+     },
+     {
+      "weather": "a thunderstorm far away over fields",
+      "soft": "clouds, gray streaks of rain",
+      "sharp": "a fence and grass in front"
+     },
+     {
+      "weather": "the evening sky after sunset",
+      "soft": "the colors of the sky, a glow",
+      "sharp": "black roofs and an antenna"
+     }
+    ]
+   },
+   "materials": "watercolor, three colors at most, mixed before you begin | thick paper, taped to a board | a wide and a thin brush, clean water, a paper towel | a pencil",
+   "setup": "your child first makes a tiny plan and writes S for soft, H for sharp, W for paper that stays white",
+   "ask": "the weather: {weather} | ask: what will you paint while it shines? what must wait until it is dry? | for you: soft {soft}; sharp {sharp} | paint the soft things; dab out light with the paper towel; then leave it alone | when it is quite dry, not cool to the touch, the sharp things | show it to somebody: what is the weather like? | ask: what did the water do that was not in your plan? do you keep it?",
+   "watch": [
+    {
+     "see": "waits for the paper to dry",
+     "means": "has time in the plan",
+     "next": "ask: how did you know that it was dry?"
+    },
+    {
+     "see": "the sharp things run",
+     "means": "too early",
+     "next": "let it dry; turn it into a shadow and paint it once more on top"
+    },
+    {
+     "see": "uses an accident",
+     "means": "works with the water",
+     "next": "ask: could you do it again on purpose?"
+    },
+    {
+     "see": "is sad that it is not like the plan",
+     "means": "it never quite is",
+     "next": "look again tomorrow, from across the room"
+    }
+   ],
+   "safety": "paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands after | wipe wet floors | pencils and pens: point down when walking about | watch weather from indoors; never look at the sun; go inside when you hear thunder | no hair dryer near the water jar: let it dry by itself"
+  }
+ ],
+ "left_out": {
+  "choosing wet or dry paper for an effect": "watercolor-techniques",
+  "clean water dropped in at three moments": "watercolor-techniques",
+  "names of paints that stain or leave grains": "for later; hard words and paints for grown-ups"
+ },
+ "sources": [
+  "https://dltk-kids.com/crafts/watercolour/wet-on-wet.htm",
+  "https://getty.edu/art/exhibitions/prismatic/watercolor_techniques.html",
+  "https://eu.winsornewton.com/blogs/how-tos/how-to-master-wet-on-wet-with-a-mop-brush",
+  "https://www.jacksonsart.com/blog/?p=1568259 (summary only)",
+  "https://www.cpsc.gov/s3fs-public/5015.pdf (opened for practice/SAFETY-FACTS.md, not again here)"
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "title": "Adventure stories",
+ "intro": "An adventure takes somebody out of ordinary days, into danger or the unknown. Your child is learning to look for three things: somebody wants something, something stands in the way, and they have to act.",
+ "errors": {
+  "far-is-enough": {
+   "means": "Your child may be going by the distance.",
+   "next": "Ask, \"Does anything go wrong there? What does somebody have to do about it?\""
+  },
+  "creature-is-enough": {
+   "means": "Your child may be going by who is in it.",
+   "next": "Ask, \"What trouble is he in?\""
+  },
+  "adventure-word": {
+   "means": "Your child may be picking on one word.",
+   "next": "Ask, \"Is anybody in danger, or does anybody have to act?\""
+  },
+  "misses-the-danger": {
+   "means": "Your child may have read past what could happen.",
+   "next": "Ask, \"What could go wrong here in the next minute?\""
+  },
+  "takes-what-happened-for-the-goal": {
+   "means": "Your child may be mixing up what they wanted and what they got.",
+   "next": "Ask, \"What did they want on the first line?\""
+  },
+  "takes-the-first-step": {
+   "means": "Your child may not have compared the hard moments.",
+   "next": "Ask, \"Where did they have to give something up?\""
+  },
+  "takes-the-failed-try": {
+   "means": "Your child may stop at the first try.",
+   "next": "Ask, \"Did that work?\""
+  },
+  "misses-the-change": {
+   "means": "Your child may think that brave people feel no fear.",
+   "next": "Read the first line again and ask, \"What does it say about her?\""
+  },
+  "thinks-the-hero-must-win": {
+   "means": "Your child may be telling how such stories often go.",
+   "next": "Read the last line again and ask, \"Where are they?\""
+  },
+  "mixes-up-the-people": {
+   "means": "Your child may have lost track of who is who.",
+   "next": "Say each name or number and what that one wants."
+  },
+  "takes-a-small-trouble": {
+   "means": "Your child may take the loudest thing for the danger.",
+   "next": "Ask, \"Which one cannot wait?\""
+  },
+  "not-in-the-text": {
+   "means": "Your child may be filling a gap with their own ideas.",
+   "next": "Ask, \"Which words say so?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "adventure-or-calm": {
+   "title": "Adventure or calm?",
+   "about": "This checks whether your child can tell the start of an adventure from a calm trip or a calm day in a strange place."
+  },
+  "on-the-quest": {
+   "title": "On the quest",
+   "about": "This checks whether your child can find the goal, the obstacle, the choice and the way a story ends."
+  },
+  "draw-the-way": {
+   "title": "Draw the way",
+   "materials": "Paper and a pencil, and a story you both know, or the one printed here.",
+   "setup": "Choose a story you both know from a book, a film or somebody's telling. Or read this one aloud: \"{story}\"",
+   "say": "Your child draws the way as a line, from start to end, and marks where they set out, each place where something stopped them, and the hardest moment. In the story printed here, they were stopped by {stops}. Then your child puts a second line where somebody could have chosen something else. Ask, \"What would have happened on that way?\" Last, ask, \"Is anybody different at the end?\" It is fine if nobody is.",
+   "watch": [
+    {
+     "see": "Marks the obstacles and gives the other way its own trouble.",
+     "means": "Your child may see that choices make an adventure.",
+     "next": "Ask, \"Which choice cost the most?\""
+    },
+    {
+     "see": "Draws only the places.",
+     "means": "Your child has the journey and not yet the trouble.",
+     "next": "Point to one place and ask, \"What stopped them here?\""
+    },
+    {
+     "see": "Says the hero learned nothing.",
+     "means": "Your child may be right. Not every adventure changes somebody.",
+     "next": "Ask, \"Would they go again?\""
+    },
+    {
+     "see": "Does not like to draw.",
+     "means": "The way can also be laid out with spoons and cups.",
+     "next": "Your child lays it and tells it."
+    }
+   ]
+  },
+  "no-easy-way": {
+   "title": "No easy way",
+   "materials": "Paper and a pencil.",
+   "setup": "This is a story only, told or drawn, and nobody goes anywhere. The hero is {who}. The goal is {goal}.",
+   "say": "Your child decides two things that stand in the way, one thing the hero is afraid of, and one thing it costs to get there. The rule is that no luck and no spell may solve it. Your child tells it, with the hardest moment in the middle. Then ask, \"What if the hero turned back? Would that be a bad ending?\"",
+   "watch": [
+    {
+     "see": "Makes the obstacles grow, and the hero has to choose.",
+     "means": "Your child may know how an adventure is built.",
+     "next": "Your child writes it down, or tells it to somebody new."
+    },
+    {
+     "see": "Tells one fight after another.",
+     "means": "Action is fun. The reason may be missing.",
+     "next": "Ask, \"Why does it matter so much to this hero?\""
+    },
+    {
+     "see": "Gets the hero there at once.",
+     "means": "Your child may be in a hurry to win.",
+     "next": "Say, \"And just then ...\" and let your child go on."
+    },
+    {
+     "see": "Wants to try it outside.",
+     "means": "That is a wish to move, which is good.",
+     "next": "Say what is only for stories. Plan a walk that you come on."
+    }
+   ],
+   "safety": "Cliffs, caves, deep water, flood water, ice and going off alone belong in the story only. On real trips, a grown-up comes along."
+  },
+  "test-the-rule": {
+   "title": "Test the rule",
+   "materials": "Nothing is needed. A book or a film helps if you have one.",
+   "setup": "Say, \"Somebody told me: {claim}\"",
+   "say": "Ask, \"Is that so? Can you think of a story that breaks the rule?\" Any story counts: a book, a film, one that somebody told you, or one that you make up now. One that breaks it: {breaks}. One view: {view}. Then your child makes a better rule that begins, \"A story is an adventure when ...\"",
+   "watch": [
+    {
+     "see": "Finds a story that breaks the rule.",
+     "means": "Your child may be testing a rule the right way.",
+     "next": "Ask, \"Does your own rule hold for that story too?\""
+    },
+    {
+     "see": "Agrees with the claim.",
+     "means": "It fits many well-known stories.",
+     "next": "Tell the one printed here and ask, \"Adventure or not?\""
+    },
+    {
+     "see": "Makes a rule with danger, a wish or something in the way.",
+     "means": "That is close to what readers mean by the word.",
+     "next": "Try the rule on a calm trip to the shop."
+    },
+    {
+     "see": "Says it depends.",
+     "means": "That is fair. Kinds of story overlap.",
+     "next": "Ask, \"On what does it depend?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "Could this be the heart of an adventure story, or is it calm all the way? Tap one. Then tap the check mark.",
+  "kind.a": "There is danger or something unknown, and somebody has to do something about it.",
+  "kind.n": "Nobody is in trouble and nothing stands in the way; far places and strange creatures do not make an adventure by themselves.",
+  "kind.near": "The way is short, but it is dangerous and it matters; an adventure does not have to go far.",
+  "kind.far": "It is a long way off, but nothing goes wrong and nobody has to be brave or clever.",
+  "kind.odd": "A dragon, knight or wizard can have a quiet day; here nobody is in trouble.",
+  "kind.word": "It has a ship, pirates or a jungle in it, but nobody is in danger or has to act.",
+  "quest.goat": "What did Tam set out to do? Tap one. Then tap the check mark.",
+  "quest.goat.why": "He climbed for his goat; the new path was a surprise on the way.",
+  "quest.island": "What was the hardest thing Ruth had to do? Tap one. Then tap the check mark.",
+  "quest.island.why": "The rowing is told in a few words; at the choice she has to give something up.",
+  "quest.door": "What got the guard through the door? Tap one. Then tap the check mark.",
+  "quest.door.why": "He pushed all night and failed; it opened when he said please.",
+  "quest.snow": "What does this show about Ila? Tap one. Then tap the check mark.",
+  "quest.snow.why": "She shakes and still pulls; being brave does not mean having no fear.",
+  "quest.letter": "What made Finn hurry? Tap one. Then tap the check mark.",
+  "quest.letter.why": "The letter had to be there before noon; many adventures have a clock in them.",
+  "quest.mountain": "How does this adventure end? Tap one. Then tap the check mark.",
+  "quest.mountain.why": "They turned around and slept at home; an adventure can end without the prize.",
+  "quest.attic": "Where is the unknown place in this story? Tap one. Then tap the check mark.",
+  "quest.attic.why": "He does not leave the house, but he goes up into a place where he does not know what waits.",
+  "quest.three": "What kept the third sister going? Tap one. Then tap the check mark.",
+  "quest.three.why": "Fame and a crown were what the others wanted; her question was about their mother.",
+  "quest.raft": "What was the danger right then? Tap one. Then tap the check mark.",
+  "quest.raft.why": "They argued about the way, but the rising water could not wait."
+ }
+}

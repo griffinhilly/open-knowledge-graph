@@ -1,0 +1,373 @@
+{
+ "topic": "the-five-senses",
+ "understand": {
+  "five": "seeing: eyes | hearing: ears | smelling: nose | tasting: tongue | touching: skin, all over the body",
+  "choose": "different questions need different senses",
+  "together": "senses often work together",
+  "people": "some people see, hear, smell, taste or feel little or not at all, and find out in other ways",
+  "safe": "tasting only what the adult gives"
+ },
+ "can": {
+  "choose": {
+   "claim": "transfer",
+   "does": "chooses a sense that can find out something hidden"
+  },
+  "organ": {
+   "claim": "recognize",
+   "does": "shows the body part that found it out"
+  },
+  "each": {
+   "claim": "produce",
+   "does": "tells what several senses notice about one food"
+  },
+  "another": {
+   "claim": "explain",
+   "does": "finds another sense to answer the same question"
+  },
+  "notice": {
+   "claim": "produce",
+   "does": "stays with one sense and tells what it notices"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "how-can-we-find-out",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "two closed boxes or tins, one with a little dry rice, one with cotton",
+      "question": "Which one has the rice?",
+      "way": "shake and listen, or feel it rattle"
+     },
+     {
+      "things": "two tied socks, one with a stone inside, one with a piece of sponge about the same size",
+      "question": "Which sock has the sponge?",
+      "way": "feel from the outside, or lift"
+     },
+     {
+      "things": "two cups covered with cloth, one with lemon peel, one with mint",
+      "question": "Which cup has the lemon?",
+      "way": "smell through the cloth"
+     },
+     {
+      "things": "two half-full cups of water that look the same, one with a full teaspoon of sugar stirred in until it is clear",
+      "question": "Which water is sweet?",
+      "way": "taste a sip"
+     }
+    ]
+   },
+   "materials": "{things}",
+   "setup": "adult gets it ready out of sight | put them in front of child | use only senses that work for this child",
+   "ask": "ask: {question} how could we find out? nothing may be opened or uncovered | let child try first, wait | way that works: {way}",
+   "watch": [
+    {
+     "see": "goes straight to a sense that works",
+     "means": "may match the sense to the question",
+     "next": "ask: how did you find out? then try another pair"
+    },
+    {
+     "see": "only looks",
+     "means": "looking is what we do first",
+     "next": "say: looking did not tell us. what else could you try?"
+    },
+    {
+     "see": "does it, cannot say how",
+     "means": "the doing often comes before the words",
+     "next": "give the word: you listened, you smelled"
+    },
+    {
+     "see": "guesses with no try",
+     "means": "may like guessing",
+     "next": "ask: how could we be sure?"
+    }
+   ],
+   "safety": "closed things stay closed: rice, cotton and small stones are a choking risk under 3 | check allergies to all foods and smells | tasting only what the adult gives"
+  },
+  {
+   "id": "who-told-you",
+   "can": "organ",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "how": [
+      "touch it on yourself",
+      "point to it on a doll or toy"
+     ]
+    },
+    "rows": [
+     {
+      "things": "a spoon and a cup",
+      "do": "tap the cup with the spoon behind a door",
+      "part": "ears"
+     },
+     {
+      "things": "a piece of orange peel",
+      "do": "hold the peel near your child's nose, eyes closed if they like",
+      "part": "nose"
+     },
+     {
+      "things": "a spoon cooled in cold water",
+      "do": "lay the spoon on your child's arm",
+      "part": "skin, here on the arm"
+     },
+     {
+      "things": "a little plain yogurt or another food your child eats",
+      "do": "let your child taste it",
+      "part": "tongue"
+     },
+     {
+      "things": "a picture book",
+      "do": "hold up a picture in silence",
+      "part": "eyes"
+     }
+    ]
+   },
+   "materials": "{things}",
+   "setup": "{do} | leave out any sense this child does not use",
+   "ask": "ask: which part of you told you that? {how} | answer: {part} | a doll may have no tongue or nose: ask where it would be",
+   "watch": [
+    {
+     "see": "shows the right part",
+     "means": "may link that sense with its body part",
+     "next": "ask: what else did it tell you today?"
+    },
+    {
+     "see": "says mouth for tongue, or arm for skin",
+     "means": "right enough",
+     "next": "say yes, and the tongue in it, or the skin on it"
+    },
+    {
+     "see": "shows a part that did not do it",
+     "means": "may be new, or the question was unclear",
+     "next": "do it again: let that part rest, and see if they still notice"
+    },
+    {
+     "see": "shows it, does not say it",
+     "means": "showing is enough",
+     "next": "say the word: it was {part}"
+    },
+    {
+     "see": "names two parts",
+     "means": "may well be right, senses work together",
+     "next": "ask: which one could do it alone?"
+    }
+   ],
+   "safety": "check allergies | tasting only what the adult gives | soft sounds near ears | taste a bit that suits how your child chews"
+  },
+  {
+   "id": "slow-snack",
+   "can": "each",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "food": [
+      "a thin slice of apple",
+      "a strip of toast",
+      "a slice of cucumber",
+      "a piece of soft banana"
+     ],
+     "start": [
+      "fingers",
+      "nose",
+      "eyes"
+     ]
+    }
+   },
+   "materials": "{food}, or another food your child eats",
+   "setup": "sit down together, one piece each | begin with {start}",
+   "ask": "ask: what does each part of you tell you about it? go round: eyes, nose, fingers, ears when you bite, tongue | soft food may make no sound, so nothing for the ears is a true answer | child leads the order after the first",
+   "watch": [
+    {
+     "see": "tells something for three or more",
+     "means": "may see that senses give different news",
+     "next": "ask: which told you most?"
+    },
+    {
+     "see": "says only yummy or yucky",
+     "means": "tells what they like",
+     "next": "ask: is it crunchy or soft? sweet or sour?"
+    },
+    {
+     "see": "eats it at once",
+     "means": "it is food, after all",
+     "next": "take another piece, start again"
+    },
+    {
+     "see": "does not want to taste",
+     "means": "their choice",
+     "next": "use eyes, nose and fingers only"
+    }
+   ],
+   "safety": "sit to eat, adult stays | cut food to suit your child: hard raw apple is a choking risk for young children | check allergies"
+  },
+  {
+   "id": "another-sense",
+   "can": "another",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "your child tries it",
+      "you try it, and your child tells you how"
+     ]
+    },
+    "rows": [
+     {
+      "things": "a cup of cold water and a cup of water from the tap",
+      "question": "Which drink is colder?",
+      "rest": "tasting",
+      "ways": "touch the outside of each cup, look for mist on the cold one",
+      "prep": "put the cups side by side"
+     },
+     {
+      "things": "a ripe banana and a green one",
+      "question": "Which banana is ready to eat?",
+      "rest": "looking",
+      "ways": "feel which is softer, smell which is sweeter",
+      "prep": "eyes closed first, then mix the two up"
+     },
+     {
+      "things": "your own front door, and somebody to knock, or you knocking from inside",
+      "question": "Is somebody at the door?",
+      "rest": "looking",
+      "ways": "listen for a knock or bell, feel the door shake",
+      "prep": "stand inside with the door shut, eyes closed"
+     },
+     {
+      "things": "a towel just wetted and wrung out, and a dry one",
+      "question": "Which towel is wet?",
+      "rest": "looking",
+      "ways": "feel them, or feel which is heavier",
+      "prep": "eyes closed first, then mix the two up"
+     }
+    ]
+   },
+   "materials": "{things}",
+   "setup": "the resting sense: {rest} | {who} | {prep} | use a sense that works for whoever tries",
+   "ask": "ask: {question} how could you find out without {rest}? | possible ways: {ways}",
+   "watch": [
+    {
+     "see": "finds a way",
+     "means": "may know that one question can have several senses",
+     "next": "ask: is there one more way?"
+    },
+    {
+     "see": "uses the resting sense",
+     "means": "habit is strong",
+     "next": "laugh, begin again"
+    },
+    {
+     "see": "says you cannot",
+     "means": "it may be the only way they have used",
+     "next": "give a start: what if you touched it?"
+    },
+    {
+     "see": "asks about people who cannot see or hear",
+     "means": "a good question",
+     "next": "answer simply: they find out in other ways, by touch, sound, signs or a cane"
+    }
+   ],
+   "safety": "no blindfold: child closes eyes and can open them | check that the drink is not hot | check allergies | front door: only an adult opens it"
+  },
+  {
+   "id": "three-with-one",
+   "can": "notice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "first": [
+      "your child",
+      "you"
+     ]
+    },
+    "rows": [
+     {
+      "sense": "listening",
+      "place": "by an open window"
+     },
+     {
+      "sense": "listening",
+      "place": "in bed before sleep"
+     },
+     {
+      "sense": "smelling",
+      "place": "in the kitchen"
+     },
+     {
+      "sense": "smelling",
+      "place": "outdoors after rain"
+     },
+     {
+      "sense": "feeling with your skin",
+      "place": "in bed before sleep"
+     },
+     {
+      "sense": "feeling with your skin",
+      "place": "outdoors"
+     },
+     {
+      "sense": "looking",
+      "place": "in a room you know well"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "settle {place} | choose a sense this child uses; now it is {sense}",
+   "ask": "say: let us find three things just by {sense} | take turns, {first} first | any true thing counts",
+   "watch": [
+    {
+     "see": "finds three and names them",
+     "means": "may be able to stay with one sense",
+     "next": "ask: which was hardest to notice?"
+    },
+    {
+     "see": "mixes in other senses",
+     "means": "senses do work together",
+     "next": "say: true, and which part told you?"
+    },
+    {
+     "see": "stops after one",
+     "means": "staying with it is hard",
+     "next": "give one yourself, then ask for one more"
+    },
+    {
+     "see": "finds it too loud, smelly or scratchy",
+     "means": "some children feel things strongly",
+     "next": "stop, choose another sense or place"
+    }
+   ],
+   "safety": "open window: adult holds child, no climbing | outdoors: hold hands near streets | kitchen: away from the stove | never look at the sun, even with sunglasses or through cloud"
+  }
+ ],
+ "left_out": {
+  "tap the eye, ear or nose on screen": "no pictures of these parts yet | it would test the word only",
+  "screen sounds and pictures": "a screen has no smell, taste, touch or weight",
+  "more than five senses": "balance, hunger and others are real | later",
+  "guess the smell by name": "smells are hard to name even when known well",
+  "strong tastes as a test": "no child should be made to taste"
+ }
+}

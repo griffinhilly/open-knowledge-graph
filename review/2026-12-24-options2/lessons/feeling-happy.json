@@ -1,0 +1,11 @@
+{
+ "id": "feeling-happy",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"No, you should like the same things\", \"Yes, different people enjoy different things\", \"Only if you like both\", \"You should like what they like\"]",
+   "new": "  options: [\"No, you should like the same things\", \"Yes, people enjoy different things\", \"Only if you like both\", \"You should like what they like\"]",
+   "why": "Question 3: the right option was clearly the longest."
+  }
+ ]
+}

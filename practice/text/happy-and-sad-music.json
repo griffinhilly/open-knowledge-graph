@@ -1,0 +1,167 @@
+{
+ "title": "Happy and sad music",
+ "intro": "Many people hear quick, bouncy music as happy, and slow, quiet, low music as sad. These are clues rather than rules, and what your child hears has no wrong answer.",
+ "errors": {},
+ "tasks": {
+  "who-hums-this": {
+   "title": "Who hums this",
+   "materials": "Two toys, Mo and Lulu.",
+   "setup": "Mo {glad}. Lulu {down}. Act out both, briefly.",
+   "say": "\"Someone is humming. Who might it be?\" Hum or sing {tune}, with no words, {a}. Your child touches or moves a toy. Hum the same tune {b}, and let your child choose again. Mix them, about four hums. Then your child hums for one toy and you choose. Many people give the quick one to Mo and the slow one to Lulu. Another choice is not a mistake.",
+   "watch": [
+    {
+     "see": "Picks Mo for the quick hum and Lulu for the slow one.",
+     "means": "Your child hears it as many people do.",
+     "next": "Ask, \"What did my hum do? Why Lulu?\""
+    },
+    {
+     "see": "Picks them the other way round.",
+     "means": "Your child may hear it so, or have a story for it.",
+     "next": "Ask, \"What is Lulu doing while humming that?\""
+    },
+    {
+     "see": "Picks the same toy each time.",
+     "means": "Your child may like that toy, or may not be listening for speed yet.",
+     "next": "Walk both toys with the hum and ask, \"How fast do the feet go?\""
+    },
+    {
+     "see": "Watches your face.",
+     "means": "A face tells a lot.",
+     "next": "Hum with your back turned."
+    },
+    {
+     "see": "Makes the toys dance.",
+     "means": "Your child is answering the music with a move.",
+     "next": "Hum on and let the toys go."
+    }
+   ],
+   "safety": "This is a game. Keep no score.",
+   "values": {
+    "only the tune of a song your child knows": "the tune of a song your child knows, on \"la\" only"
+   }
+  },
+  "mo-has-a-rule": {
+   "title": "Mo has a rule",
+   "materials": "A toy to be Mo, and your voice.",
+   "setup": "Mo says, \"I have a rule: {rule}.\" Then sing or hum {song}.",
+   "say": "\"What does this one sound like to you?\" Then ask, \"What shall we tell Mo?\" Many people would say it sounds {other}, so the rule fits some songs and not all. Then your child makes a song that breaks the rule.",
+   "watch": [
+    {
+     "see": "Says it sounds like something other than what the rule says.",
+     "means": "Your child hears that one clue does not settle it.",
+     "next": "Ask, \"What else could we sing to show Mo?\""
+    },
+    {
+     "see": "Agrees with Mo.",
+     "means": "Your child may hear this song so, and that is true for your child.",
+     "next": "Say, \"For you this one fits.\" Then try another song."
+    },
+    {
+     "see": "Makes their own song that breaks the rule.",
+     "means": "Your child is using the idea.",
+     "next": "Have Mo say, \"Oh! I need a new rule.\""
+    },
+    {
+     "see": "Says, \"I don't know.\"",
+     "means": "The word may be missing.",
+     "next": "Show it with a toy and ask, \"How would it walk to this?\""
+    }
+   ],
+   "safety": "Loud means loud without shouting. Do not sing near ears."
+  },
+  "words-and-tune": {
+   "title": "Words and tune",
+   "materials": "Your voice.",
+   "setup": "Make up a tiny tune. Practice once: sing {words}, {way}, with a plain face.",
+   "say": "Sing it twice. Ask, \"What do the words tell us?\" The answer is that {news}. Then hum it with no words. Ask, \"What does the tune sound like to you?\" To many people it sounds {tune}. Then ask, \"Do they go together? How would you sing it?\"",
+   "watch": [
+    {
+     "see": "Says the words and the tune do not match, or laughs.",
+     "means": "Your child hears two things at once.",
+     "next": "Let your child sing it so that they match, or make an even odder one."
+    },
+    {
+     "see": "Tells only what the words say.",
+     "means": "Words are easy to follow. This is common.",
+     "next": "Hum the tune alone again, then hum it the other way."
+    },
+    {
+     "see": "Says they go together.",
+     "means": "Your child may hear it so.",
+     "next": "Ask, \"What in the tune goes with it?\" Then sing it another way and compare."
+    },
+    {
+     "see": "Sings it another way.",
+     "means": "Your child is showing the answer in place of telling it.",
+     "next": "Say what you heard, such as, \"You made it slower.\""
+    }
+   ]
+  },
+  "hum-me-a-secret": {
+   "title": "Hum me a secret",
+   "materials": "Nothing.",
+   "setup": "Tell your child two little stories: {one}; or {two}. Your child picks one and keeps it secret.",
+   "say": "\"Hum one of them for me. No words.\" Listen with your eyes closed. Say what you heard and what came to mind, such as, \"It was slow. I thought of the sad one.\" Your child tells which it was. Then you hum and your child listens. If you do not guess it, the hum has not failed.",
+   "watch": [
+    {
+     "see": "Hums quicker, slower, louder or softer for one of them.",
+     "means": "Your child is using the music to tell.",
+     "next": "Say what you heard. Leave out how good it was."
+    },
+    {
+     "see": "Hums both alike.",
+     "means": "A feeling can be clear to your child and hard to hear.",
+     "next": "Let a toy walk to the hum, or hum along."
+    },
+    {
+     "see": "Shows it with their face, or tells the secret.",
+     "means": "The face and words help out. This is usual.",
+     "next": "Laugh, and try one with your back turned."
+    },
+    {
+     "see": "Wants to hum a third story.",
+     "means": "Your child has ideas.",
+     "next": "Listen to that one."
+    }
+   ],
+   "safety": "Keep no score. There is no need to guess right."
+  },
+  "a-sad-one-too": {
+   "title": "A sad one too",
+   "materials": "Your voice.",
+   "setup": "Sing {when}. The song is {song}. Do not do this when your child has just lost someone or is missing someone, unless your child asks for it.",
+   "say": "After the song, say what it is like for you, such as, \"It sounds a bit sad. I like it.\" Ask, \"Again, another one, or enough?\" Do what your child says. No cheering up is needed.",
+   "watch": [
+    {
+     "see": "Wants it again.",
+     "means": "Your child can enjoy a song that sounds sad.",
+     "next": "Sing it again. There is no need to ask why."
+    },
+    {
+     "see": "Says it is not sad.",
+     "means": "Your child hears it another way.",
+     "next": "Say, \"Tell me how it is for you, if you like.\""
+    },
+    {
+     "see": "Gets sad or quiet.",
+     "means": "Songs can touch something.",
+     "next": "Stop and stay close. Ask, \"A hug, or shall I just sit here?\""
+    },
+    {
+     "see": "Says \"enough\", or walks off.",
+     "means": "Your child has had enough.",
+     "next": "Stop at once."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Keep no score. Stop when your child wants to.",
+   "values": {
+    "a slow, low tune you make up, with no words": "a slow, low tune you make up, with no words"
+   }
+  }
+ }
+}

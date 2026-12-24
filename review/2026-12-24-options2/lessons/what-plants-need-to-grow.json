@@ -1,0 +1,11 @@
+{
+ "id": "what-plants-need-to-grow",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"It will grow normally\", \"It will grow but look pale and weak because it needs sunlight\", \"Nothing will change\", \"It will grow faster in the dark\"]",
+   "new": "  options: [\"It will grow normally\", \"It will turn pale and weak without sunlight\", \"Nothing will change\", \"It will grow even faster in the dark\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

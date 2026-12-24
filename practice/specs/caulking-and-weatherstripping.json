@@ -1,0 +1,406 @@
+{
+ "topic": "caulking-and-weatherstripping",
+ "understand": {
+  "move": "still gap: caulk | moving part: weatherstripping",
+  "leave": "some openings must stay open: vents, drain holes, flues",
+  "type": "label decides: wet place, outside, paintable",
+  "order": "clean, dry joint; old caulk out first",
+  "safe": "a tighter house needs checked heaters and carbon monoxide alarms"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells still gaps, moving parts and openings that must stay"
+  },
+  "find": {
+   "claim": "produce",
+   "does": "reads the signs of a draft and tells a fair test from an unfair one"
+  },
+  "bead": {
+   "claim": "produce",
+   "does": "lays and smooths an even bead of playdough"
+  },
+  "choose": {
+   "claim": "explain",
+   "does": "chooses a tube by its pretend label and says why"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud and ask what it does or what could go wrong"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that needs a trained person",
+   "suggests": "may want to help or to save money, or may not know the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "look at the label or the page for this very case"
+  },
+  "mixes-up-near-ones": {
+   "looks": "chooses a thing that is close to the right one",
+   "suggests": "may mix up two names",
+   "next": "look at both things in the house, side by side"
+  }
+ },
+ "lines": {
+  "seal": "what belongs in this gap?",
+  "seal.caulk": "nothing moves here, so a sealant can stick to both sides and stay",
+  "seal.strip": "this part opens and closes | a strip can be squeezed again and again",
+  "seal.leave": "this opening has a job, or it gets hot or carries gas | closing it can do harm",
+  "seal.flue": "it carries hot, poisonous gas out | only a trained person seals around it, with material made for heat",
+  "seal.drain": "water that gets in must get out here",
+  "seal.fresh": "the gas flame needs this air | closed off, it can make carbon monoxide, a poison gas with no smell",
+  "seal.out": "damp air is blown out of the home here | closed off, the damp stays in, and lint from a dryer can pile up and burn",
+  "seal.roof": "air moves through here and helps to keep the space under the roof dry"
+ },
+ "tasks": [
+  {
+   "id": "caulk-strip-or-leave",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "seal",
+    "groups": {
+     "caulk": "caulk",
+     "strip": "weatherstripping",
+     "leave": "leave it open"
+    },
+    "items": [
+     {
+      "t": "gap between window trim and wall",
+      "g": "caulk",
+      "e": {
+       "strip": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "crack where a baseboard meets the wall",
+      "g": "caulk",
+      "e": {
+       "strip": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "edge where a bathtub meets the tile",
+      "g": "caulk",
+      "e": {
+       "strip": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "joint where a sink rim meets the counter",
+      "g": "caulk",
+      "e": {
+       "strip": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "thin gap around a water pipe through an outside wall",
+      "g": "caulk",
+      "e": {
+       "strip": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "crack between a door's trim and the wall",
+      "g": "caulk",
+      "e": {
+       "strip": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "seam where the shower wall meets the tub",
+      "g": "caulk",
+      "e": {
+       "strip": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "top edge of a front door",
+      "g": "strip",
+      "e": {
+       "caulk": "old-rule"
+      }
+     },
+     {
+      "t": "bottom of a door to the porch",
+      "g": "strip",
+      "e": {
+       "caulk": "old-rule"
+      }
+     },
+     {
+      "t": "side of a window that slides up",
+      "g": "strip",
+      "e": {
+       "caulk": "old-rule"
+      }
+     },
+     {
+      "t": "edge of an attic hatch you lift",
+      "g": "strip",
+      "e": {
+       "caulk": "old-rule"
+      }
+     },
+     {
+      "t": "side of a door to a cold garage",
+      "g": "strip",
+      "e": {
+       "caulk": "old-rule"
+      }
+     },
+     {
+      "t": "rim of a window that swings open",
+      "g": "strip",
+      "e": {
+       "caulk": "old-rule"
+      }
+     },
+     {
+      "t": "gap between two sliding window halves",
+      "g": "strip",
+      "e": {
+       "caulk": "old-rule"
+      }
+     },
+     {
+      "t": "small drain hole at the bottom of a window frame",
+      "g": "leave",
+      "e": {
+       "caulk": "does-too-much",
+       "strip": "does-too-much"
+      },
+      "w": "drain"
+     },
+     {
+      "t": "metal pipe that carries furnace smoke out",
+      "g": "leave",
+      "e": {
+       "caulk": "does-too-much",
+       "strip": "does-too-much"
+      },
+      "w": "flue"
+     },
+     {
+      "t": "vent hood where the dryer blows out",
+      "g": "leave",
+      "e": {
+       "caulk": "does-too-much",
+       "strip": "does-too-much"
+      },
+      "w": "out"
+     },
+     {
+      "t": "grille that lets air reach a gas water heater",
+      "g": "leave",
+      "e": {
+       "caulk": "does-too-much",
+       "strip": "does-too-much"
+      },
+      "w": "fresh"
+     },
+     {
+      "t": "bathroom fan outlet on the outside wall",
+      "g": "leave",
+      "e": {
+       "caulk": "does-too-much",
+       "strip": "does-too-much"
+      },
+      "w": "out"
+     },
+     {
+      "t": "vents under the edge of the roof",
+      "g": "leave",
+      "e": {
+       "caulk": "does-too-much",
+       "strip": "does-too-much"
+      },
+      "w": "roof"
+     },
+     {
+      "t": "chimney of a gas fireplace",
+      "g": "leave",
+      "e": {
+       "caulk": "does-too-much",
+       "strip": "does-too-much"
+      },
+      "w": "flue"
+     }
+    ]
+   }
+  },
+  {
+   "id": "draft-hunt-no-flame",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "note": "I shut the front door on a strip of paper. The paper slid out with no pull",
+      "answer": "air gets through. A door moves, so it gets weatherstripping"
+     },
+     {
+      "note": "Windy day. I held a tissue near the still trim round a window. It fluttered in one spot, twice",
+      "answer": "there is a leak in that spot. Trim stays still, so it gets caulk"
+     },
+     {
+      "note": "After dark a helper shone a flashlight round the shut porch door. I saw a line of light at the bottom",
+      "answer": "light gets through, so air does too. The bottom of a door gets weatherstripping"
+     },
+     {
+      "note": "The tissue fluttered by the window. The heating fan was blowing",
+      "answer": "nobody can tell, because the fan may have moved it. The grown-up turns the fan off and tries again"
+     }
+    ]
+   },
+   "materials": "Paper and a pencil.",
+   "setup": "A grown-up tested a house for drafts and wrote this note: {note}. Read it aloud, or write it down.",
+   "ask": "Ask, \"Is there a leak? Was it a fair test? Does this part move, or stay still? What belongs there?\" Answer: {answer}. Then ask, \"Why did nobody use a candle?\" Curtains catch fire, and paper and tissue show the same thing.",
+   "watch": [
+    {
+     "see": "Asks whether the part moves.",
+     "means": "Your child may have the question that decides.",
+     "next": "Ask, \"What if caulk went on a part that moves?\""
+    },
+    {
+     "see": "Finds the test that was not fair.",
+     "means": "Your child may be looking for another cause.",
+     "next": "Ask, \"What else could make a tissue flutter?\""
+    },
+    {
+     "see": "Would seal everything.",
+     "means": "Your child may think that every gap is a fault.",
+     "next": "Ask, \"What about a vent that blows damp air out?\" It stays open."
+    }
+   ],
+   "safety": "Paper only. A grown-up does the tests at real doors and windows."
+  },
+  {
+   "id": "a-bead-on-cardboard",
+   "can": "bead",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "joint": "two pieces of cardboard taped into an inside corner, like a tub and a wall",
+      "look": "the rope touches both sides all the way"
+     },
+     {
+      "joint": "two strips of cardboard side by side with a gap as wide as a coin is thick",
+      "look": "the gap is filled and the top is flat"
+     },
+     {
+      "joint": "a sheet of paper with a long, straight pencil line",
+      "look": "the rope stays on the line from end to end"
+     }
+    ]
+   },
+   "materials": "Playdough from a shop, and {joint}.",
+   "setup": "Say, \"The playdough is our caulk.\" Roll a long, thin rope of it and a thick one.",
+   "ask": "Say, \"Lay the thin rope along the joint in one go, and smooth it once with a finger.\" Look: {look}. Then do the same with the thick rope. Ask, \"Which one touches both sides better? What would you change next time?\"",
+   "watch": [
+    {
+     "see": "The rope breaks or goes lumpy.",
+     "means": "It was rolled unevenly, or the dough is dry.",
+     "next": "Roll a new one slowly."
+    },
+    {
+     "see": "Smooths it five times.",
+     "means": "This is common, and it gets rougher.",
+     "next": "Make one pass, then leave it alone."
+    },
+    {
+     "see": "Says that thick is better.",
+     "means": "Your child may think more is stronger.",
+     "next": "Bend the cardboard a little. Ask, \"Which rope lets go?\""
+    }
+   ],
+   "safety": "Playdough is not for eating, and many kinds hold wheat, so check for an allergy. Bits are a choking risk for a child under 3 or one who mouths things. Keep it from pets. A grown-up uses real caulk."
+  },
+  {
+   "id": "read-the-tube",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "the edge of a bathtub",
+      "need": "A, because water stands there"
+     },
+     {
+      "job": "a crack beside a baseboard that will be painted",
+      "need": "B, because it takes paint"
+     },
+     {
+      "job": "the outside of a window frame",
+      "need": "C, because it stands sun, rain and movement"
+     },
+     {
+      "job": "around a hot metal pipe from a furnace",
+      "need": "none. This is a job for a heating professional, with material made for heat"
+     }
+    ]
+   },
+   "materials": "Paper and a pencil. No real tube.",
+   "setup": "Write three pretend labels. A: For baths. Silicone, waterproof, resists mold. Paint does not stick. B: For inside trim. Acrylic latex, paintable, cleans up with water. C: For outside. Stands sun, rain and movement.",
+   "ask": "Say, \"A grown-up has this job: {job}. Which tube fits, or does none?\" Answer: {need}. Then ask, \"What would go wrong with another one?\"",
+   "watch": [
+    {
+     "see": "Chooses by the words for this place.",
+     "means": "Your child may be reading the label for the job.",
+     "next": "Ask for a second reason."
+    },
+    {
+     "see": "Takes silicone for everything.",
+     "means": "People often hear that it lasts longest.",
+     "next": "Say, \"Most paint does not stick to it.\""
+    },
+    {
+     "see": "Sees that one job is not for a tube at all.",
+     "means": "Your child may know the limit.",
+     "next": "Ask, \"Who does it?\" Answer: a heating professional."
+    }
+   ],
+   "safety": "Paper only. On a real tube, the label wins over any general rule."
+  }
+ ],
+ "left_out": {
+  "sealing around flues, attics": "professional",
+  "removing old caulk": "in the lesson; needs a blade and a check for old paint"
+ },
+ "sources": [
+  "https://www.energy.gov/sites/default/files/2021-08/ES-Air%20Sealing_080421.pdf",
+  "https://gesealants.com/?p=15580",
+  "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers",
+  "https://www.epa.gov/lead/lead-safe-renovations-diyers",
+  "https://www.energy.gov/energysaver/detecting-air-leaks (summary only)",
+  "https://energy.ces.ncsu.edu/wp-content/uploads/2014/03/DIY-Detecting-Air-Leaks.pdf (summary only)",
+  "https://www.energystar.gov/saveathome/seal_insulate/methodology"
+ ]
+}

@@ -1,0 +1,387 @@
+{
+ "topic": "3d-shape-properties-1st",
+ "understand": {
+  "job": "the parts of a solid decide what it can do: stand, stack, roll, fill a space",
+  "flat-curved": "a flat face lets it stand and carry; a curved side lets it roll; a point carries nothing",
+  "way-up": "the same solid can do different things when turned: a can stands on its end and rolls on its side",
+  "twins": "the faces of a box come in matching pairs; on a cube all six match"
+ },
+ "can": {
+  "stack": {
+   "claim": "transfer",
+   "does": "works out which solid has to be on top, and says which part decides it"
+  },
+  "stay": {
+   "claim": "explain",
+   "does": "turns a solid, or props it, so that it stays on a slope"
+  },
+  "twins": {
+   "claim": "recognize",
+   "does": "finds the other face of a box that has the same shape and size"
+  },
+  "rule": {
+   "claim": "explain",
+   "does": "finds a solid that breaks a rule that is too big"
+  },
+  "gaps": {
+   "claim": "explain",
+   "does": "tells which solids push together with no gap, and why"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "tower-of-three",
+   "can": "stack",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "three": "a cereal box, closed, lying flat | a full can | a closed paper cone",
+      "ready": "adult makes the cone: roll stiff paper to a point, tape the seam flat, cut the wide end level so it stands, tape a paper circle over it",
+      "top": "the cone",
+      "why": "it can stand on its flat end, and nothing can stand on its point",
+      "order": "the box and the can can go either way; the box at the bottom is steadier"
+     },
+     {
+      "three": "two full cans that stack | a closed paper cone",
+      "ready": "adult makes the cone: roll stiff paper to a point, tape the seam flat, cut the wide end level so it stands, tape a paper circle over it",
+      "top": "the cone",
+      "why": "it can stand on its flat end, and nothing can stand on its point",
+      "order": "the two cans can change places"
+     },
+     {
+      "three": "a cube-shaped block or box, at least as wide as the can | a full can | a ball about the size of a tennis ball",
+      "ready": "try it first: the ball should rest on the raised rim of the can without rolling off; if not, try another ball or can",
+      "top": "the ball",
+      "why": "it has no flat face to carry anything",
+      "order": "the ball rests best on the rim of the can; on the block it soon rolls off"
+     }
+    ]
+   },
+   "materials": "{three}",
+   "setup": "on a level floor, the three side by side, not stacked | {ready}",
+   "ask": "ask child to build one tower with all three, standing by itself | then: why is that one on top? could it go at the bottom? | answer: {top} on top, because {why} | {order}",
+   "watch": [
+    {
+     "see": "puts {top} on top and tells about its flat, round or pointed part",
+     "means": "may link the parts with what a solid can carry",
+     "next": "ask: which of the others could change places?"
+    },
+    {
+     "see": "tries another order, it falls, then finds one that stands",
+     "means": "learning from the try",
+     "next": "ask: what does the top one not have?"
+    },
+    {
+     "see": "holds the tower up with a hand",
+     "means": "may want it finished | may not see yet which one gives way",
+     "next": "let go together, slowly: which one moves first?"
+    },
+    {
+     "see": "leaves one out",
+     "means": "may have seen that nothing will stand on it",
+     "next": "ask: is there any place in the tower where it could go?"
+    }
+   ],
+   "safety": "can: full, unopened, no sharp edges, mind toes | short tower, gentle hands | cone point: away from eyes | adult does the cutting, scissors out of reach | ball and block too big to swallow"
+  },
+  {
+   "id": "make-it-stay",
+   "can": "stay",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "solid": "a full can",
+      "ready": "adult tries first: standing up, the can should stay; if it slides, use a thinner book | can: full, unopened, no sharp edges, mind toes",
+      "start": "lying on its side, so that it can roll down",
+      "fix": "stand it up on a flat end | also right: lay it so that one flat end points down the slope; it may stay",
+      "turn": "turns it onto a flat end",
+      "turnm": "may know that a can has two ways to rest",
+      "turnn": "ask: which part is touching the tray now?",
+      "blk": "it works | does not show yet what the flat end can do",
+      "blkn": "ask: can it stay with nothing in the way?",
+      "flat": "put the slope back; ask what could be done with the can"
+     },
+     {
+      "solid": "a closed paper cone",
+      "ready": "adult makes it: roll stiff paper to a point, tape the seam flat, cut the wide end level so it stands, tape a paper circle over it; standing on its wide end, it should stay; if it slides, use a thinner book | adult does the cutting, scissors out of reach; point away from eyes",
+      "start": "lying on its side, across the slope; it may swing round and then stop",
+      "fix": "stand it on its wide flat end | also right: lay it with the wide end pointing down the slope; it often stays there",
+      "turn": "turns it onto its flat end",
+      "turnm": "may know that a cone can stand on one end only",
+      "turnn": "ask: could it stand on the other end?",
+      "blk": "it works | does not show yet what the flat end can do",
+      "blkn": "ask: can it stay with nothing in the way?",
+      "flat": "put the slope back; ask what could be done with the cone"
+     },
+     {
+      "solid": "a ball",
+      "ready": "adult tries first: with a rolled sock just below it, the ball should stay",
+      "start": "at the high end",
+      "fix": "put something just below it, such as a rolled sock; turning does not help, since it has no flat face",
+      "turn": "turns the ball round and tries again",
+      "turnm": "a sensible test | finds out that every side is the same",
+      "turnn": "ask: did your hand find any flat place on it?",
+      "blk": "the way that works for a ball",
+      "blkn": "ask: why did it need help, when a box would not?",
+      "flat": "put the slope back; ask what else could hold the ball"
+     }
+    ]
+   },
+   "materials": "{solid} | a tray or big flat board | one thick book",
+   "setup": "book under one end of the tray, for a gentle slope | {ready} | then put it back: {start}",
+   "ask": "ask: what will it do when I let go? | let go | then: what could you change so that it stays where you put it? | child tries | one way: {fix}",
+   "watch": [
+    {
+     "see": "{turn}",
+     "means": "{turnm}",
+     "next": "{turnn}"
+    },
+    {
+     "see": "puts a hand or a thing in the way",
+     "means": "{blk}",
+     "next": "{blkn}"
+    },
+    {
+     "see": "makes the slope flatter",
+     "means": "a clever way: changed the slope, not the solid",
+     "next": "{flat}"
+    },
+    {
+     "see": "lets it roll again and again",
+     "means": "the rolling may be the fun part",
+     "next": "roll a few times together, then ask how to stop it"
+    }
+   ],
+   "safety": "keep fingers and feet clear of the low end | slope on the floor, not on a table | things too big to swallow"
+  },
+  {
+   "id": "twin-faces",
+   "can": "twins",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "box": "a closed cereal box",
+      "face": "its big front",
+      "twin": "the back",
+      "all": "three pairs: front and back, the two narrow sides, top and bottom",
+      "odd": "tries the face next to it",
+      "oddm": "trying is a good way to find out",
+      "oddn": "ask: what is on the far side of the box?"
+     },
+     {
+      "box": "a closed cereal box",
+      "face": "one narrow side",
+      "twin": "the other narrow side",
+      "all": "three pairs: front and back, the two narrow sides, top and bottom",
+      "odd": "tries the face next to it",
+      "oddm": "trying is a good way to find out",
+      "oddn": "ask: what is on the far side of the box?"
+     },
+     {
+      "box": "a closed toothpaste box",
+      "face": "one small end",
+      "twin": "the other small end",
+      "all": "the two ends match; the long sides match in pairs, or all four match",
+      "odd": "tries a long side",
+      "oddm": "trying is a good way to find out",
+      "oddn": "ask: what is at the other end of the box?"
+     },
+     {
+      "box": "a cube-shaped block or box",
+      "face": "any face",
+      "twin": "every other face",
+      "all": "all six fit the same outline; that is what makes it a cube",
+      "odd": "says only the opposite face fits",
+      "oddm": "right about that one | may not have tried the others",
+      "oddn": "try the face next to it on the same outline"
+     }
+    ]
+   },
+   "materials": "{box} | paper | thick crayon",
+   "setup": "stand the box on the paper on {face} | adult or child draws round it | lift the box off",
+   "ask": "ask: which other face of the box would fit this outline just the same? guess first | then stand the box on that face and see | answer: {twin} | all round the box: {all}",
+   "watch": [
+    {
+     "see": "finds a face that fits and says how it matches",
+     "means": "may compare shape and size, not only look at the box",
+     "next": "draw round another face: which one goes with it?"
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "{oddn}"
+    },
+    {
+     "see": "chooses by the picture or the color on the box",
+     "means": "may be looking at the printing",
+     "next": "turn the box, trace the edges of that face with a finger"
+    },
+    {
+     "see": "says it does not fit, because it lies crossways",
+     "means": "the face may be right, only turned",
+     "next": "turn the box slowly on the paper: does it fit now?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | cardboard edges can scratch"
+  },
+  {
+   "id": "any-gaps",
+   "can": "gaps",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "four": "four full cans, all the same",
+      "ready": "cans standing up",
+      "ans": "a hole stays in the middle",
+      "why": "round sides touch at one line only",
+      "odd": "lays the cans on their sides",
+      "oddm": "a good test | from the top no hole shows now",
+      "oddn": "look from the ends of the cans: where is there still a space?",
+      "then": "can you move them so that there is no hole between them at all?",
+      "also": "in a straight row, or one on top of another, no hole is closed in; pushed two by two, some hole always stays"
+     },
+     {
+      "four": "four box-shaped blocks or small closed boxes, all the same",
+      "ready": "boxes standing the same way up",
+      "ans": "no hole, when flat face is pushed to flat face",
+      "why": "flat faces touch all over",
+      "odd": "leaves small cracks between them",
+      "oddm": "may be pushing at a corner, or not hard enough",
+      "oddn": "slide them with a flat hand until the faces touch",
+      "then": "can you make a hole in the middle, with the four still touching in a ring?",
+      "also": "yes, when each box touches the next only at a corner or with part of a side"
+     },
+     {
+      "four": "four empty toilet paper rolls",
+      "ready": "rolls standing up",
+      "ans": "a hole stays in the middle",
+      "why": "round sides touch at one line only",
+      "odd": "points to the hole inside a roll",
+      "oddm": "right, that is a hole too | the question is about the places between the rolls",
+      "oddn": "put a finger in the place between the rolls",
+      "then": "can you move them so that there is no hole between them at all?",
+      "also": "in a straight row, or one on top of another, no hole is closed in; pushed two by two, some hole always stays"
+     }
+    ]
+   },
+   "materials": "{four}",
+   "setup": "{ready} | the four a hand apart, two by two, child looks from above",
+   "ask": "ask: if we push these four together, two by two, will there be any hole between them when we look from the top? where? | child guesses, then pushes and looks | answer: {ans}, because {why} | then: {then} | right: {also}",
+   "watch": [
+    {
+     "see": "guess fits, reason is about flat or round sides",
+     "means": "may link the sides with how solids fit together",
+     "next": "ask what else at home would fit together like this"
+    },
+    {
+     "see": "guess does not fit, then sees it from the top",
+     "means": "learning from the try",
+     "next": "ask: what shape is the hole, or where did it go?"
+    },
+    {
+     "see": "moves them about for a long time",
+     "means": "testing every way | a good way to find out",
+     "next": "ask: what have you found out so far?"
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "{oddn}"
+    }
+   ],
+   "safety": "can: full, unopened, no sharp edges, mind toes | blocks and boxes too big to swallow | press rolls gently: they squash"
+  },
+  {
+   "id": "toys-big-rule",
+   "can": "rule",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rule": "If it has a flat face, it cannot roll",
+      "ans": "the can, or the cone",
+      "show": "lay it on its side and push gently: it rolls, though it has a flat face"
+     },
+     {
+      "rule": "If it rolls, it must be a ball",
+      "ans": "the can, or the cone",
+      "show": "lay it on its side and push gently"
+     },
+     {
+      "rule": "If it has a curved side, nothing can stand on it",
+      "ans": "the can",
+      "show": "stand it on its end and put the box on top"
+     },
+     {
+      "rule": "Every solid has a point or a corner somewhere",
+      "ans": "the ball, or the can",
+      "show": "run a hand all over it: no point, no corner"
+     }
+    ]
+   },
+   "materials": "a ball | a full can | a closed cereal box | a closed paper cone | a soft toy",
+   "setup": "all four on a level floor | adult makes the cone: roll stiff paper to a point, tape the seam flat, cut the wide end level so it stands, tape a paper circle over it",
+   "ask": "Toy says: I know a rule! {rule} | ask: can you find one that breaks the rule of Toy? show Toy | answer: {ans}: {show}",
+   "watch": [
+    {
+     "see": "finds one that breaks it, and shows it",
+     "means": "may know that one solid can be enough to break a rule",
+     "next": "ask: how could we mend the rule so that it is true?"
+    },
+    {
+     "see": "agrees with Toy",
+     "means": "the rule sounds right | true for some of the four",
+     "next": "try it on all four, one after the other"
+    },
+    {
+     "see": "says Toy is wrong, does not show why",
+     "means": "may see it before having the words",
+     "next": "say: show Toy with one of these"
+    },
+    {
+     "see": "finds something else at home that breaks it",
+     "means": "right, if it really does",
+     "next": "test it together on the floor"
+    }
+   ],
+   "safety": "can: full, unopened, no sharp edges, mind toes | cone point: away from eyes | adult does the cutting, scissors out of reach"
+  }
+ ],
+ "left_out": {
+  "any screen task": "a still picture hides some faces, and nothing can be stacked or rolled for real",
+  "counting faces, edges and corners; riddles about parts": "3d-shapes-attributes",
+  "names, feeling in a bag, pushing to see if it rolls or slides": "recognizing-3d-shapes",
+  "sorting by flat and curved, cube or other box": "identifying-three-dimensional-shapes",
+  "pyramids and other prisms": "later"
+ }
+}

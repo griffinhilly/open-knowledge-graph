@@ -1,0 +1,322 @@
+{
+ "topic": "listening-for-sounds",
+ "understand": {
+  "what": "listening = turning attention to a sound on purpose; hearing goes on without trying",
+  "how": "it helps to know what to listen for, to be still, and to hear the thing again",
+  "many": "more than one sound can go on at once, and you can choose which one to follow",
+  "learn": "a second hearing often shows something the first did not"
+ },
+ "can": {
+  "where": {
+   "claim": "recognize",
+   "does": "finds a hidden sound by ear"
+  },
+  "pick": {
+   "claim": "recognize",
+   "does": "answers one chosen sound and lets another go by"
+  },
+  "again": {
+   "claim": "produce",
+   "does": "hears a song again and tells or shows one thing in it"
+  },
+  "two": {
+   "claim": "recognize",
+   "does": "tells two sounds that go on together, and which one stops"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "turns a sound into marks, own way"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "follow-your-ears",
+   "can": "where",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "maker": "a phone playing one quiet song over and over",
+      "hide": "under a cushion",
+      "go": "go and find it together; stop and listen again on the way; adult does not look at the place; then child hides it",
+      "near": "just loud enough to hear from the middle of the room"
+     },
+     {
+      "maker": "a phone playing one quiet song over and over",
+      "hide": "behind a chair",
+      "go": "go and find it together; stop and listen again on the way; adult does not look at the place; then child hides it",
+      "near": "just loud enough to hear from the middle of the room"
+     },
+     {
+      "maker": "a kitchen timer that ticks, or a clock that ticks",
+      "hide": "in a low open box",
+      "go": "go and find it together; stop and listen again on the way; adult does not look at the place; then child hides it",
+      "near": "a tick is faint: start one or two steps away, and try it yourself first"
+     },
+     {
+      "maker": "your own humming voice",
+      "hide": "you behind a sofa or a half-open door, humming, with short stops to breathe",
+      "go": "child comes to find you; stops and listens again on the way; then child hides and hums",
+      "near": "just loud enough to hear from the middle of the room"
+     }
+    ]
+   },
+   "materials": "{maker}",
+   "setup": "adult hides the sound while child is out of the room or covers eyes: {hide} | keep it soft; {near} | no other noise",
+   "ask": "say: stand still first; where is it? point | {go}",
+   "watch": [
+    {
+     "see": "points, walks, stops, turns the head",
+     "means": "uses ears to steer",
+     "next": "hide it farther off or make it softer"
+    },
+    {
+     "see": "runs to the usual hiding places",
+     "means": "looks first, listens later",
+     "next": "say: stop, be still, point again"
+    },
+    {
+     "see": "follows your eyes",
+     "means": "reads your face",
+     "next": "turn away or close your eyes while child looks"
+    },
+    {
+     "see": "cannot find it, also when it is close",
+     "means": "may be too soft, or the room too noisy | hearing can be worse with a cold",
+     "next": "make it louder; if child often misses soft sounds or voices, talk to child's doctor"
+    }
+   ],
+   "safety": "phone at low volume, not held to an ear | timer set so that it does not ring during the game | no timer or clock with a button battery unless its cover is screwed shut | nothing hidden high up, near a stove, a cord or a window | clear floor"
+  },
+  {
+   "id": "only-that-one",
+   "can": "pick",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sign": [
+      "put a hand up",
+      "hold both arms out wide",
+      "stand up and sit down again"
+     ]
+    },
+    "rows": [
+     {
+      "target": "a spoon on a cup",
+      "other": "a clap",
+      "things": "a plastic or metal cup | a spoon"
+     },
+     {
+      "target": "paper being crumpled",
+      "other": "a knock on the floor",
+      "things": "a sheet of paper"
+     },
+     {
+      "target": "a hum",
+      "other": "a \"shh\"",
+      "things": "none"
+     },
+     {
+      "target": "two quick taps",
+      "other": "one tap",
+      "things": "none"
+     }
+    ]
+   },
+   "materials": "{things}",
+   "setup": "practise each sound once in sight | then adult sits behind child, so ears do the work",
+   "ask": "say: when you hear {target}, {sign}; when you hear {other}, do nothing | about ten sounds, slowly, mixed, both equally loud | then child makes the sounds and adult answers",
+   "watch": [
+    {
+     "see": "answers the one and lets the other go by",
+     "means": "holds one sound in mind",
+     "next": "swap the two sounds, or go a little faster"
+    },
+    {
+     "see": "answers every sound",
+     "means": "holding back is hard, the ears may be fine",
+     "next": "slow down; say the rule again; try only four"
+    },
+    {
+     "see": "answers late",
+     "means": "is still deciding",
+     "next": "leave longer gaps"
+    },
+    {
+     "see": "stops after a few",
+     "means": "the game may be long or dull",
+     "next": "swap: child makes the sounds"
+    }
+   ],
+   "safety": "sounds soft, not near ears | clear floor if child gets up"
+  },
+  {
+   "id": "same-song-again",
+   "can": "again",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "what": [
+      "a drum or anything that keeps the beat",
+      "a word that comes again and again",
+      "a moment when nobody is singing"
+     ],
+     "show": [
+      "put a hand up while you hear it",
+      "tap your own knee while you hear it"
+     ]
+    }
+   },
+   "materials": "a phone or radio | one short song with a singer and something playing",
+   "setup": "adult listens to the song beforehand and knows if it has the thing in it | sit where nothing else is on",
+   "ask": "play it once, only to enjoy it | then say: this time let us listen for {what} | child shows it: {show} | play it a third time and let child choose what to listen for",
+   "watch": [
+    {
+     "see": "shows it at the right moment",
+     "means": "can follow one part of the music",
+     "next": "listen for something smaller"
+    },
+    {
+     "see": "says it is not there, and it is not",
+     "means": "right | that is good listening",
+     "next": "choose something that is there"
+    },
+    {
+     "see": "tells about something else in the song",
+     "means": "listened to that",
+     "next": "go with it: play it again for child's own find"
+    },
+    {
+     "see": "dances or sings instead",
+     "means": "is with the music in another way",
+     "next": "dance; try listening another time"
+    },
+    {
+     "see": "does not hear it",
+     "means": "it may be hard to pick out",
+     "next": "adult points at the moment it comes, then play it again"
+    }
+   ],
+   "safety": "low volume"
+  },
+  {
+   "id": "two-at-once",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "both": "hum one long note and pat your knee"
+     },
+     {
+      "both": "rub your hands together and say \"la, la, la\""
+     },
+     {
+      "both": "tap one foot on the floor and hiss like a snake"
+     },
+     {
+      "both": "click your tongue and pat your tummy"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "adult sits behind child, or child covers eyes | try each of the two sounds alone first",
+   "ask": "adult does both together: {both} | ask: what two things can you hear? copy them | then start both again and stop one; the other goes on | ask: which one stopped? | turn it round next time | then child tries doing two at once",
+   "watch": [
+    {
+     "see": "copies both",
+     "means": "hears two things in one sound",
+     "next": "stop one more slyly, after a longer time"
+    },
+    {
+     "see": "copies one",
+     "means": "one sound took all the attention | common",
+     "next": "do the other one alone, then both again"
+    },
+    {
+     "see": "names the one that goes on",
+     "means": "may have heard what is left, not what went",
+     "next": "say: that one is still here; so which one went away?"
+    },
+    {
+     "see": "turns round to see",
+     "means": "wants to check",
+     "next": "show it in sight, then behind again"
+    }
+   ],
+   "safety": "sounds soft, not near ears"
+  },
+  {
+   "id": "draw-what-you-hear",
+   "can": "draw",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sound": [
+      "one long hum",
+      "five quick little taps on the table",
+      "a hum that slides up and comes down again",
+      "one strong clap, then three soft ones",
+      "a long \"shh\" that stops suddenly"
+     ]
+    }
+   },
+   "materials": "paper | crayons",
+   "setup": "sit at a table or on the floor",
+   "ask": "adult makes the sound twice: {sound} | say: make some marks for that | no right way | then child points along the marks and sings or taps them | then child makes a sound and adult draws it",
+   "watch": [
+    {
+     "see": "marks change with the sound",
+     "means": "turns what is heard into something to see",
+     "next": "say what you see: a long line, then dots"
+    },
+    {
+     "see": "draws the thing that might make it",
+     "means": "thought about where it came from",
+     "next": "ask what it sounds like when it goes"
+    },
+    {
+     "see": "draws something else",
+     "means": "drawing is fun",
+     "next": "fine; make another sound while child draws"
+    },
+    {
+     "see": "does not want to draw",
+     "means": "may like moving more",
+     "next": "show the sound with a finger in the air"
+    }
+   ],
+   "safety": "washable crayons, away from the mouth | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  }
+ ],
+ "left_out": {
+  "what made that sound": "environmental-sounds covers guessing the source",
+  "sitting silent for long": "measures patience, not listening; see sound-and-silence",
+  "listening as obeying": "doing what one is told is another matter and not a listening skill",
+  "loud or quiet, high or low as a quiz": "each has its own topic",
+  "screen task": "needs good recordings and a quiet room"
+ }
+}

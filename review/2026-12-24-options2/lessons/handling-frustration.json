@@ -1,0 +1,17 @@
+{
+ "id": "handling-frustration",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"A happy feeling\", \"The feeling when you want to do something and it will not work\", \"A boring feeling\", \"Something only bad kids feel\"]",
+   "new": "  options: [\"A happy feeling\", \"When something will not work\", \"A boring feeling\", \"Something only bad kids feel\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"Only little kids\", \"Only grown-ups\", \"Everyone — kids, grown-ups, and even experts\", \"Nobody really feels frustrated\"]",
+   "new": "  options: [\"Only little kids\", \"Only grown-ups\", \"Everyone, even grown-ups\", \"Nobody really feels frustrated\"]",
+   "why": "Question 3: the right option was clearly the longest."
+  }
+ ]
+}

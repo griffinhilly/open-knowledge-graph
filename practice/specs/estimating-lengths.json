@@ -1,0 +1,600 @@
+{
+ "topic": "estimating-lengths",
+ "understand": {
+  "known": "estimating is comparing with a length you know, then counting how often it fits",
+  "near": "an estimate is good when it is near enough for its use and you can say how you got it",
+  "luck": "a wild guess that hits the number is luck; a thoughtful one that is a bit off is still an estimate",
+  "own": "a length on your own hand or a thing in your pocket goes with you everywhere; people differ, so measure your own",
+  "check": "an estimate also catches wrong numbers"
+ },
+ "can": {
+  "sense": {
+   "claim": "recognize",
+   "does": "tells whether a length makes sense"
+  },
+  "scale": {
+   "claim": "produce",
+   "does": "works from a known length to an unknown one"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "finds a known length to carry along, uses it, and gets closer"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "tells a guess from an estimate"
+  },
+  "far": {
+   "claim": "transfer",
+   "does": "estimates something too high or too long to measure"
+  }
+ },
+ "errors": {
+  "rejects-a-fair-guess": {
+   "looks": "calls a sensible length far off",
+   "suggests": "may expect the exact number, or may not know the thing well",
+   "next": "near enough is fine; compare it with a length child knows, such as a door of about 7 feet"
+  },
+  "mixes-too-big-and-too-small": {
+   "looks": "sees the slip but turns it round",
+   "suggests": "may know that something is wrong, not which way it goes",
+   "next": "ask: did I count a bit where nothing lies, or leave a bit out?"
+  },
+  "does-not-see-it-is-too-large": {
+   "looks": "lets a far too large length pass",
+   "suggests": "may not have a picture of the unit",
+   "next": "ask: how many of them would reach across this room?"
+  },
+  "does-not-see-it-is-too-small": {
+   "looks": "lets a far too small length pass",
+   "suggests": "may not have a picture of the unit",
+   "next": "show the length with your hands or on the floor"
+  },
+  "counts-one-too-many": {
+   "looks": "lays the known length down once too often",
+   "suggests": "may start counting at the wrong place",
+   "next": "count aloud each time it is laid down"
+  },
+  "adds-instead": {
+   "looks": "adds two numbers where that is not asked",
+   "suggests": "may take the numbers and add them",
+   "next": "ask: what happens here? act it out or draw it"
+  },
+  "gives-how-many-times": {
+   "looks": "says how many times it fits, not how long",
+   "suggests": "may stop after the first step",
+   "next": "ask: 4 what? and how long is one of them?"
+  },
+  "one-place-off": {
+   "looks": "gives ten times too much",
+   "suggests": "may slip while multiplying",
+   "next": "do the easy one first: 10 times the length; does it fit as often as 10 times?"
+  }
+ },
+ "lines": {
+  "sense": "Somebody says how long this is. What do you think?",
+  "sense.low": "picture that length: the real thing is much longer",
+  "sense.ok": "picture that length: the real thing is about so long",
+  "sense.high": "picture that length: the real thing is much shorter",
+  "fit.shelf": "About how long is the whole thing it was laid along?",
+  "fit.shelf.why": "4 times 6: say the length once for each time it fits",
+  "fit.table": "About how long is the whole thing it was laid along?",
+  "fit.table.why": "5 times 11: say the length once for each time it fits",
+  "fit.bench": "About how long is the whole thing it was laid along?",
+  "fit.bench.why": "7 times 8: say the length once for each time it fits",
+  "fit.desk": "About how long is the whole thing it was laid along?",
+  "fit.desk.why": "6 times 7: say the length once for each time it fits",
+  "fit.wall": "About how long is the whole thing it was laid along?",
+  "fit.wall.why": "3 times 6: say the length once for each time it fits",
+  "fit.fence": "About how long is the whole thing it was laid along?",
+  "fit.fence.why": "4 times 15: say the length once for each time it fits",
+  "fit.hall": "About how long is the whole thing it was laid along?",
+  "fit.hall.why": "9 times 2: say the length once for each time it fits",
+  "fit.street": "About how long is the whole thing it was laid along?",
+  "fit.street.why": "5 times 12: say the length once for each time it fits",
+  "fit.window": "About how long is the whole thing it was laid along?",
+  "fit.window.why": "8 times 5: say the length once for each time it fits",
+  "fit.path": "About how long is the whole thing it was laid along?",
+  "fit.path.why": "6 times 2: say the length once for each time it fits"
+ },
+ "tasks": [
+  {
+   "id": "can-that-be",
+   "can": "sense",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "sense",
+    "groups": {
+     "low": "far too short",
+     "ok": "that makes sense",
+     "high": "far too long"
+    },
+    "items": [
+     {
+      "t": "A room door, from floor to top: 2 feet",
+      "g": "low",
+      "e": {
+       "ok": "does-not-see-it-is-too-small",
+       "high": "mixes-too-big-and-too-small"
+      }
+     },
+     {
+      "t": "A room door, from floor to top: 7 feet",
+      "g": "ok",
+      "e": {
+       "low": "rejects-a-fair-guess",
+       "high": "rejects-a-fair-guess"
+      }
+     },
+     {
+      "t": "A room door, from floor to top: 30 feet",
+      "g": "high",
+      "e": {
+       "ok": "does-not-see-it-is-too-large",
+       "low": "mixes-too-big-and-too-small"
+      }
+     },
+     {
+      "t": "A city bus, from front to back: 4 feet",
+      "g": "low",
+      "e": {
+       "ok": "does-not-see-it-is-too-small",
+       "high": "mixes-too-big-and-too-small"
+      }
+     },
+     {
+      "t": "A city bus, from front to back: 40 feet",
+      "g": "ok",
+      "e": {
+       "low": "rejects-a-fair-guess",
+       "high": "rejects-a-fair-guess"
+      }
+     },
+     {
+      "t": "A city bus, from front to back: 400 feet",
+      "g": "high",
+      "e": {
+       "ok": "does-not-see-it-is-too-large",
+       "low": "mixes-too-big-and-too-small"
+      }
+     },
+     {
+      "t": "A banana: 1 inch",
+      "g": "low",
+      "e": {
+       "ok": "does-not-see-it-is-too-small",
+       "high": "mixes-too-big-and-too-small"
+      }
+     },
+     {
+      "t": "A banana: 7 inches",
+      "g": "ok",
+      "e": {
+       "low": "rejects-a-fair-guess",
+       "high": "rejects-a-fair-guess"
+      }
+     },
+     {
+      "t": "A banana: 3 feet",
+      "g": "high",
+      "e": {
+       "ok": "does-not-see-it-is-too-large",
+       "low": "mixes-too-big-and-too-small"
+      }
+     },
+     {
+      "t": "A car, from front to back: 1 meter",
+      "g": "low",
+      "e": {
+       "ok": "does-not-see-it-is-too-small",
+       "high": "mixes-too-big-and-too-small"
+      }
+     },
+     {
+      "t": "A car, from front to back: 5 meters",
+      "g": "ok",
+      "e": {
+       "low": "rejects-a-fair-guess",
+       "high": "rejects-a-fair-guess"
+      }
+     },
+     {
+      "t": "A car, from front to back: 40 meters",
+      "g": "high",
+      "e": {
+       "ok": "does-not-see-it-is-too-large",
+       "low": "mixes-too-big-and-too-small"
+      }
+     },
+     {
+      "t": "A new pencil: 2 centimeters",
+      "g": "low",
+      "e": {
+       "ok": "does-not-see-it-is-too-small",
+       "high": "mixes-too-big-and-too-small"
+      }
+     },
+     {
+      "t": "A new pencil: 19 centimeters",
+      "g": "ok",
+      "e": {
+       "low": "rejects-a-fair-guess",
+       "high": "rejects-a-fair-guess"
+      }
+     },
+     {
+      "t": "A new pencil: 1 meter",
+      "g": "high",
+      "e": {
+       "ok": "does-not-see-it-is-too-large",
+       "low": "mixes-too-big-and-too-small"
+      }
+     },
+     {
+      "t": "A bed for one person: 2 feet",
+      "g": "low",
+      "e": {
+       "ok": "does-not-see-it-is-too-small",
+       "high": "mixes-too-big-and-too-small"
+      }
+     },
+     {
+      "t": "A bed for one person: 6 feet",
+      "g": "ok",
+      "e": {
+       "low": "rejects-a-fair-guess",
+       "high": "rejects-a-fair-guess"
+      }
+     },
+     {
+      "t": "A bed for one person: 20 feet",
+      "g": "high",
+      "e": {
+       "ok": "does-not-see-it-is-too-large",
+       "low": "mixes-too-big-and-too-small"
+      }
+     },
+     {
+      "t": "A dollar bill: 1 inch",
+      "g": "low",
+      "e": {
+       "ok": "does-not-see-it-is-too-small",
+       "high": "mixes-too-big-and-too-small"
+      }
+     },
+     {
+      "t": "A dollar bill: 6 inches",
+      "g": "ok",
+      "e": {
+       "low": "rejects-a-fair-guess",
+       "high": "rejects-a-fair-guess"
+      }
+     },
+     {
+      "t": "A dollar bill: 2 feet",
+      "g": "high",
+      "e": {
+       "ok": "does-not-see-it-is-too-large",
+       "low": "mixes-too-big-and-too-small"
+      }
+     },
+     {
+      "t": "A two-story house, from ground to roof: 4 feet",
+      "g": "low",
+      "e": {
+       "ok": "does-not-see-it-is-too-small",
+       "high": "mixes-too-big-and-too-small"
+      }
+     },
+     {
+      "t": "A two-story house, from ground to roof: 25 feet",
+      "g": "ok",
+      "e": {
+       "low": "rejects-a-fair-guess",
+       "high": "rejects-a-fair-guess"
+      }
+     },
+     {
+      "t": "A two-story house, from ground to roof: 300 feet",
+      "g": "high",
+      "e": {
+       "ok": "does-not-see-it-is-too-large",
+       "low": "mixes-too-big-and-too-small"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-often-does-it-fit",
+   "can": "scale",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "fit",
+    "items": [
+     {
+      "id": "shelf",
+      "show": "A spoon is about 6 inches long. It fits 4 times along a shelf.",
+      "a": "about 24 inches",
+      "no": {
+       "about 10 inches": "adds-instead",
+       "about 4 inches": "gives-how-many-times"
+      }
+     },
+     {
+      "id": "table",
+      "show": "A sheet of paper is about 11 inches long. It fits 5 times along a table.",
+      "a": "about 55 inches",
+      "no": {
+       "about 16 inches": "adds-instead",
+       "about 66 inches": "counts-one-too-many"
+      }
+     },
+     {
+      "id": "bench",
+      "show": "Your shoe is about 8 inches long. It fits 7 times along a bench.",
+      "a": "about 56 inches",
+      "no": {
+       "about 64 inches": "counts-one-too-many",
+       "about 560 inches": "one-place-off"
+      }
+     },
+     {
+      "id": "desk",
+      "show": "A pencil is about 7 inches long. It fits 6 times along a desk.",
+      "a": "about 42 inches",
+      "no": {
+       "about 13 inches": "adds-instead",
+       "about 6 inches": "gives-how-many-times"
+      }
+     },
+     {
+      "id": "wall",
+      "show": "A bed is about 6 feet long. It fits 3 times along a wall.",
+      "a": "about 18 feet",
+      "no": {
+       "about 9 feet": "adds-instead",
+       "about 24 feet": "counts-one-too-many"
+      }
+     },
+     {
+      "id": "fence",
+      "show": "A car is about 15 feet long. It fits 4 times along a fence.",
+      "a": "about 60 feet",
+      "no": {
+       "about 75 feet": "counts-one-too-many",
+       "about 600 feet": "one-place-off"
+      }
+     },
+     {
+      "id": "hall",
+      "show": "Your big step is about 2 feet long. It fits 9 times along a hallway.",
+      "a": "about 18 feet",
+      "no": {
+       "about 11 feet": "adds-instead",
+       "about 9 feet": "gives-how-many-times"
+      }
+     },
+     {
+      "id": "street",
+      "show": "A bus is about 12 meters long. It fits 5 times along a building.",
+      "a": "about 60 meters",
+      "no": {
+       "about 17 meters": "adds-instead",
+       "about 72 meters": "counts-one-too-many"
+      }
+     },
+     {
+      "id": "window",
+      "show": "A hand is about 5 inches long. It fits 8 times along a window sill.",
+      "a": "about 40 inches",
+      "no": {
+       "about 45 inches": "counts-one-too-many",
+       "about 400 inches": "one-place-off"
+      }
+     },
+     {
+      "id": "path",
+      "show": "A rug is about 2 meters long. It fits 6 times along a hall.",
+      "a": "about 12 meters",
+      "no": {
+       "about 8 meters": "adds-instead",
+       "about 6 meters": "gives-how-many-times"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-ruler-you-always-carry",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "u": "1 inch",
+      "x": "a book, a spoon and a plate",
+      "e": "a thumb, a part of a finger, or a quarter, which is just under an inch across"
+     },
+     {
+      "u": "1 centimeter",
+      "x": "an eraser, a key and an envelope",
+      "e": "a fingernail or the width of a pencil and a bit"
+     },
+     {
+      "u": "1 foot",
+      "x": "a table, a door from side to side, and a rug",
+      "e": "the way from elbow to wrist and some way on, or a long sheet of paper"
+     }
+    ]
+   },
+   "materials": "a ruler or tape measure | {x} | paper with three columns: thing, estimate, measured",
+   "setup": "child first looks for something about {u} long, on hand or arm or in the house, and checks it with the ruler | ideas: {e}",
+   "ask": "say: this is your own measure for {u} | child estimates {x}, one after another: steps the own measure along, writes the estimate, then measures at once before the next | ask after three: are you getting closer? are you mostly too long or too short? what will you change?",
+   "watch": [
+    {
+     "see": "steps the known length along the thing and counts",
+     "means": "estimates by comparing",
+     "next": "ask: can you do it now with your eyes only?"
+    },
+    {
+     "see": "writes a number at once and cannot say why",
+     "means": "may be guessing",
+     "next": "ask: how many times would your own measure fit on it?"
+    },
+    {
+     "see": "does not want to write before measuring",
+     "means": "may be afraid of being wrong",
+     "next": "say your own estimate first, and make it a bad one; say: off is fine, we want to get closer"
+    },
+    {
+     "see": "changes the estimate after measuring",
+     "means": "wants it to look right",
+     "next": "say: the wrong ones tell us most; leave it there"
+    }
+   ],
+   "safety": "only hand and arm as rulers, and no comparing of bodies: hands differ | coins, keys and erasers: choking risk for a child under 3 or one who mouths things | a swallowed coin, or maybe swallowed: call a doctor at once, also when child seems fine | it could have been a button battery: emergency room at once | trouble breathing, or cannot cough or talk: call 911 at once"
+  },
+  {
+   "id": "lucky-or-thoughtful",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "Ana looks at a table and says 50 inches, because 50 is her favorite number",
+      "two": "Ben thinks: my notebook is 11 inches and fits about 4 times, so about 44 inches",
+      "r": "50 inches",
+      "t": "Ben estimated; Ana was lucky"
+     },
+     {
+      "one": "Ana thinks: a door is about 7 feet, and the tree is about 3 doors high, so about 21 feet",
+      "two": "Ben says 25 feet, because that is his answer for everything",
+      "r": "25 feet",
+      "t": "Ana estimated; Ben was lucky"
+     },
+     {
+      "one": "Ana thinks: my big step is about 2 feet, and I took 10, so about 20 feet",
+      "two": "Ben thinks: the car is about 15 feet, and the drive is a bit longer than the car, so about 18 feet",
+      "r": "19 feet",
+      "t": "both estimated, in two ways"
+     }
+    ]
+   },
+   "materials": "nothing",
+   "setup": "read both slowly: {one} | {two} | then say what the tape measure shows: {r}",
+   "ask": "ask: who made an estimate? who just guessed? how do you know? | ask: next time, with a new thing, whom would you ask? why? | answer: {t}; what counts is how they got it",
+   "watch": [
+    {
+     "see": "looks at how each one got the number",
+     "means": "may see that an estimate has a reason",
+     "next": "ask: how could the estimate get even closer?"
+    },
+    {
+     "see": "chooses the one whose number is nearest, whatever the reason",
+     "means": "may judge by the result only",
+     "next": "ask: would favorite numbers work for the next thing too?"
+    },
+    {
+     "see": "says an estimate must be exact",
+     "means": "mixes up estimating and measuring",
+     "next": "ask: if you buy a rug, how near is near enough? and a windowpane?"
+    },
+    {
+     "see": "has a better way than both",
+     "means": "that is what we want",
+     "next": "try it on something in the room"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "too-big-to-measure",
+   "can": "far",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a building or a tall tree, by its height",
+      "k": "a door in the building, about 7 feet, or a person or fence beside the tree",
+      "b": "count how many of them would stand on top of each other"
+     },
+     {
+      "x": "the length of your street, or of one block",
+      "k": "one of your big steps, measured at home",
+      "b": "count the steps along a part of it, then ask how many such parts there are"
+     },
+     {
+      "x": "the length of your home from end to end",
+      "k": "a door from side to side, about 3 feet, or a floorboard or tile you can measure",
+      "b": "go room by room and add up"
+     }
+    ]
+   },
+   "materials": "paper | pencil | tape measure for the small part",
+   "setup": "choose: {x} | stay where you can see it well",
+   "ask": "ask: about how high or how long is it? what do you know that helps? | something to compare with: {k} | {b} | child writes the estimate and how it was found | then find another way and compare the two | ask: are they near each other? which one do you trust more? | answer: your own; within a few doors or steps is good",
+   "watch": [
+    {
+     "see": "finds something of known size next to it and counts up",
+     "means": "carries a known length to something large",
+     "next": "ask: what would make your number too large? what too small?"
+    },
+    {
+     "see": "gives a number in the thousands, or a very small one",
+     "means": "may have no picture of such lengths yet",
+     "next": "ask: how many doors, one above the other, would that be?"
+    },
+    {
+     "see": "two ways give two numbers",
+     "means": "always happens; close is good",
+     "next": "ask: what lies between the two?"
+    },
+    {
+     "see": "gives up because it cannot be measured",
+     "means": "may think only a tape measure can tell",
+     "next": "start with the smallest part you can measure"
+    }
+   ],
+   "safety": "outdoors: a grown-up comes along; stay on the sidewalk, away from cars | no climbing | do not look into the sun when you look up"
+  }
+ ],
+ "left_out": {
+  "drawing a length from memory": "measuring-length-standard-units-2nd",
+  "marking feet and meters on the floor": "measuring-in-feet-and-meters",
+  "measuring exactly": "the ruler topics"
+ },
+ "sources": [
+  "https://www.leibniz-ipn.de/en/research/publications/which-estimation-situations-are-relevant-for-a-valid-assessment-of-measurement-estimation-skills/@@download/file",
+  "https://www.nist.gov/pml/owm/metric-si/everyday-estimation",
+  "https://archive.org/download/ERIC_EJ747865/ERIC_EJ747865.pdf",
+  "https://www.dimensions.com/element/city-transit-buses",
+  "https://www.sleepfoundation.org/mattress-sizes/twin-size-bed",
+  "https://www.poison.org/battery/guideline"
+ ]
+}

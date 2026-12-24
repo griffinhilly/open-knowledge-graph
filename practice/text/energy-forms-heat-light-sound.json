@@ -1,0 +1,182 @@
+{
+ "title": "Forms of energy: warmth, light and sound",
+ "intro": "Your child is learning how light, sound and warmth travel and change into one another. Nothing is used up: in the end nearly all of it is a little warmth, spread out.",
+ "errors": {
+  "light-and-warmth-one": {
+   "means": "The Sun, fire and old bulbs give light and warmth at once, so the two may seem the same.",
+   "next": "Ask, \"Would this still work in the dark? Would it still work if everything were equally warm?\""
+  },
+  "sound-is-no-energy": {
+   "means": "Sound may seem to be only something for the ears.",
+   "next": "Lay paper bits on a box and tap beside them. Ask, \"What made them jump?\""
+  },
+  "other-guess": {
+   "means": "This may be a guess, or a word may be new.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Ask, \"What made you choose that one?\""
+  },
+  "sound-crosses-nothing": {
+   "means": "Your child may have seen films where sound crosses empty space.",
+   "next": "Ask, \"What would pass the shaking on out there?\""
+  },
+  "used-up": {
+   "means": "Everyday talk says that energy is gone, so your child may say it too.",
+   "next": "Ask, \"Where could it be now? What got a little warmer?\""
+  },
+  "same-temperature-same-warmth": {
+   "means": "One word may be doing two jobs for your child.",
+   "next": "Ask, \"Which would melt more ice, a cup or a tub?\""
+  },
+  "cold-is-a-thing": {
+   "means": "People talk every day as if cold moves, and your child may too.",
+   "next": "Ask, \"Which of the two gets warmer? Which gets cooler? So what moved?\""
+  },
+  "light-needs-heat": {
+   "means": "Fire and old bulbs are hot, so your child may think all light comes from hot things.",
+   "next": "Ask, \"Does a glow stick burn your hand?\""
+  },
+  "one-form-only": {
+   "means": "The main job of a thing may hide the other forms.",
+   "next": "Ask, \"What would you notice with your eyes shut? And on your skin, from a step away?\""
+  },
+  "makes-warmth-itself": {
+   "means": "It may feel as if a coat, a hat or a color makes warmth.",
+   "next": "Ask, \"Would the hat warm a stone that lies in it all night?\""
+  }
+ },
+ "tasks": {
+  "which-form-is-at-work": {
+   "title": "Which form is at work?",
+   "about": "This checks whether your child can tell whether light, sound or warmth does the work in a scene."
+  },
+  "where-does-the-energy-go": {
+   "title": "Where does the energy go?",
+   "about": "This checks whether your child can follow light, sound and warmth as they travel and change."
+  },
+  "what-gets-through": {
+   "title": "What gets through the lid?",
+   "materials": "A phone with a light and quiet music, a deep box that is deeper than the phone is long, and {lid}, big enough to cover the box.",
+   "setup": "Put the phone at the bottom with its light on and pointing up. Play quiet music and dim the room.",
+   "say": "\"Two forms of energy come out of this box. Which will get through: light, sound, both or none?\" Your child bets, then lays {lid} on top. Look and listen from the side. Usual result: {r}. Ask, \"How did the sound get out? What became of the light that did not get out?\" The lid and the sides of the box are made to shake and pass sound on. Light that is stopped bounces back or turns into a little warmth.",
+   "watch": [
+    {
+     "see": "Says the lid shakes and passes the sound on.",
+     "means": "Your child sees sound as a shaking that is handed on.",
+     "next": "Ask, \"What lid would stop the sound best?\" Try it."
+    },
+    {
+     "see": "Sees a thin line of light at the edge.",
+     "means": "There is a gap. That light did not go through the lid.",
+     "next": "Press the edge down and look again."
+    },
+    {
+     "see": "Says sound comes only through gaps.",
+     "means": "This is a common idea.",
+     "next": "Press the lid down all round and ask, \"Is the music gone?\""
+    },
+    {
+     "see": "Says the stopped light is gone.",
+     "means": "It cannot be seen any more, so that is fair to say.",
+     "next": "Ask, \"What does a dark seat feel like after an hour in the sunshine?\""
+    }
+   ],
+   "safety": "No light into eyes: look from the side, not straight into the box. Keep the music low. Cover the phone for only a few minutes: it gets warm."
+  },
+  "turn-one-into-another": {
+   "title": "Turn one into another",
+   "materials": "Your hands. For light into warmth: black paper, white paper and a sunny place.",
+   "setup": "Say the job and no more: \"Turn {from} into {to}.\"",
+   "say": "Let your child find a way. One way: {way}. Ask, \"What did you have first? What did you have after? How do you know?\" Then ask, \"Is it still there a minute later? Where did it go?\" Answer: {cool}. Then your child sets you a job: turn one form into another.",
+   "watch": [
+    {
+     "see": "Finds a way that is not named here.",
+     "means": "It is as good as the one on the card.",
+     "next": "Ask, \"Which form was first, and which came out?\""
+    },
+    {
+     "see": "Names three forms in a row, such as food, motion, warmth.",
+     "means": "Your child follows the energy further than you asked.",
+     "next": "Ask, \"And what comes after the last one?\""
+    },
+    {
+     "see": "Says, \"I made energy.\"",
+     "means": "It feels like that.",
+     "next": "Ask, \"What did your arms need so that they could move?\""
+    },
+    {
+     "see": "Says it is used up when it is over.",
+     "means": "That is the everyday way of saying it.",
+     "next": "Rub, then hold a palm on your cheek straight after. Ask, \"Where did the warmth go now?\""
+    }
+   ],
+   "safety": "You set up any lamp and move it. Nobody touches a lamp or a bulb: some get hot enough to burn. Never look at the sun. No magnifying glass in the sunshine: it can start a fire. No rubber band near a face."
+  },
+  "mend-the-everyday-sentence": {
+   "title": "Mend the everyday sentence",
+   "materials": "You may need nothing. The test to try is this: {test}",
+   "setup": "Read it out, just as people say it: \"{claim}\"",
+   "say": "\"Everybody talks like that, and we all know what is meant. How would a scientist say it?\" One good answer: {good}. Another true way is just as good. Then ask, \"When does the difference matter?\"",
+   "watch": [
+    {
+     "see": "Says which way the energy goes.",
+     "means": "Your child has the idea behind the words.",
+     "next": "Ask for one more everyday sentence that could be mended."
+    },
+    {
+     "see": "Says the sentence is fine.",
+     "means": "It is fine in everyday talk.",
+     "next": "Ask, \"What really moves, and which way?\""
+    },
+    {
+     "see": "Mends only a word and keeps the idea.",
+     "means": "The picture behind it is still there.",
+     "next": "Ask for a drawing with arrows: from where to where?"
+    },
+    {
+     "see": "Wants to correct everyone at home now.",
+     "means": "Your child has seen something new.",
+     "next": "Say, \"Keep the everyday words for every day. Know what is behind them.\""
+    }
+   ],
+   "safety": "No thermometer with silver liquid. Nobody leans out of a window."
+  }
+ },
+ "lines": {
+  "at-work": "Which form of energy does this? Tap one. Then tap the check mark.",
+  "at-work.l": "Light does this. In the dark it would not happen.",
+  "at-work.s": "Something shakes, and the shaking is passed on.",
+  "at-work.w": "Energy passes from something warmer to something cooler.",
+  "at-work.r3": "A plant uses light to make its food. Warmth alone, in the dark, would not do.",
+  "at-work.r4": "The little dark strip turns light into electrical energy.",
+  "at-work.r6": "Light changes the dye bit by bit. In a dark closet the cloth keeps its color.",
+  "at-work.r9": "The bat calls and listens for the echo.",
+  "at-work.r18": "Warmth passes from your hand into the ice.",
+  "energy-form.sun": "What reaches us from the Sun? Tap one. Then tap the check mark.",
+  "energy-form.sun.why": "Light can cross empty space. Sound needs something that passes the shaking on.",
+  "energy-form.hands": "What does the motion turn into? Tap one. Then tap the check mark.",
+  "energy-form.hands.why": "Rubbing turns motion into warmth. You can feel it.",
+  "energy-form.cup-tub": "Which holds more warmth energy? Tap one. Then tap the check mark.",
+  "energy-form.cup-tub.why": "Both are equally hot, but there is far more water in the tub.",
+  "energy-form.ice": "What moves? Tap one. Then tap the check mark.",
+  "energy-form.ice.why": "Cold is not a stuff. Your hand loses warmth, and that is what you feel.",
+  "energy-form.firefly": "What does this show? Tap one. Then tap the check mark.",
+  "energy-form.firefly.why": "A firefly, a glow stick and an LED give light without being hot like fire.",
+  "energy-form.tv": "Which forms of energy come out of it? Tap one. Then tap the check mark.",
+  "energy-form.tv.why": "The back of a TV gets warm. Most devices give off some warmth that nobody asked for.",
+  "energy-form.string": "Where is the energy now? Tap one. Then tap the check mark.",
+  "energy-form.string.why": "The shaking is passed to the air and walls. It warms them by a tiny bit.",
+  "energy-form.alarm": "How does its energy reach you? Tap one. Then tap the check mark.",
+  "energy-form.alarm.why": "The shaking goes through air, door and wall to your ear. When a real alarm beeps again and again, everybody gets out at once.",
+  "energy-form.shirts": "Why? Tap one. Then tap the check mark.",
+  "energy-form.shirts.why": "The black shirt takes in more of the light. The white one sends more of it back.",
+  "energy-form.hat": "What does the hat do? Tap one. Then tap the check mark.",
+  "energy-form.hat.why": "The warmth comes from your body. The hat keeps it from leaving fast.",
+  "energy-form.lake": "Does the lake have any warmth energy? Tap one. Then tap the check mark.",
+  "energy-form.lake.why": "It could get colder still, and then it would give some away.",
+  "energy-form.thunder": "Why later? Tap one. Then tap the check mark.",
+  "energy-form.thunder.why": "Both start together. Light is here at once, and sound takes about 5 seconds for a mile. When you hear thunder, go inside."
+ }
+}

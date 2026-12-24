@@ -1,0 +1,220 @@
+{
+ "title": "Getting help when needed",
+ "intro": "Your child is learning that no problem is too small to ask about, and that more than one person can help. If the first one does not help, your child can tell another, and go on until somebody does.",
+ "errors": {
+  "too-vague": {
+   "means": "Your child may pick words that do not tell what is needed, hoping the other will guess.",
+   "next": "Ask, \"Would I know now what to do?\""
+  },
+  "hides-it": {
+   "means": "Your child may pick words that make the trouble small or hide it, and may not want to be a bother.",
+   "next": "Say, \"You are no bother. Say it as big as it is.\""
+  },
+  "blames-instead": {
+   "means": "Your child may pick words that blame somebody. Your child is upset, and that is fair.",
+   "next": "Ask, \"What do you need from the person now?\""
+  }
+ },
+ "tasks": {
+  "words-that-bring-help": {
+   "title": "Words that bring help",
+   "about": "This checks whether your child can find words that let somebody help."
+  },
+  "my-people": {
+   "title": "My people",
+   "materials": "Paper and a pencil. You make one of your own beside your child.",
+   "setup": "\"Draw yourself in the middle, or write your name.\"",
+   "say": "Ask, \"Whom could you go to {when}?\" Say, \"Put them around you, near or far, as you like. Places may stay empty.\" Try to have {try}. Ask, \"If that one is away, or does not help, or is the trouble, whom then?\" Add two numbers: 988, when it is too much to bear, and Childhelp, 1-800-422-4453, call or text GO, when somebody hurts you. Show your own map, because grown-ups ask for help too. The map belongs to your child, and nobody marks it.",
+   "watch": [
+    {
+     "see": "Has people in several places.",
+     "means": "Your child has more than one way.",
+     "next": "Ask, \"Does this person know that they are on your map? Would you like to tell them?\""
+    },
+    {
+     "see": "Leaves you out, or somebody you expected.",
+     "means": "By itself this tells you nothing certain.",
+     "next": "Do not ask why. Say, \"Thank you for showing me.\" If your child is also afraid of that person or avoids them, take it seriously and talk to your child's doctor."
+    },
+    {
+     "see": "Has nobody.",
+     "means": "Your child may not feel like it, or may feel alone.",
+     "next": "Say, \"I would like to be one.\" This week, talk to the school counselor or to your child's doctor about who else could be there."
+    },
+    {
+     "see": "Tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that.",
+     "means": "Your child needs you to stay calm, believe and act.",
+     "next": "Do these in this order. 1. Stay calm and keep your voice low. 2. Listen and let your child use their own words. Do not press for details or fill in gaps. 3. Say, \"I believe you. It is not your fault. Thank you for telling me.\" 4. Do not promise to keep it secret. Say, \"I will do all I can to keep you safe.\" 5. Keep your child away from the person who may have done it. 6. Report it at once. Call 911 if there is danger now. If not, report it to local or state child-protection services or police. For their number or advice, call Childhelp at 1-800-422-4453, day or night, or text GO to it. Childhelp gives advice but takes no reports. You do not need proof. 7. Write down your child's own words as soon as you can, away from your child. 8. Ask your child's doctor or a children's advocacy center for care, and get support for yourself."
+    }
+   ],
+   "safety": "Do not show the map to others without your child's yes. If your child tells of harm, follow the steps on this card for that instead. Stop when your child wants."
+  },
+  "three-ways-to-begin": {
+   "title": "Three ways to begin",
+   "materials": "Paper and a pencil.",
+   "setup": "\"In our game, {trouble}. The first sentence is the hardest. There is more than one way.\"",
+   "say": "\"Try two of these on me.\" One: say, \"Can I tell you something? I need help with {short}.\" Two: write a note and hand it over. Three: show it with a drawing, or with one word on a slip. Answer each time, \"I am glad you told me. What would help?\" Ask, \"Which way would be yours when it is hard?\" Agree on a sign or a word between you that means: I need to talk to you alone.",
+   "watch": [
+    {
+     "see": "Finds a way that suits.",
+     "means": "Your child has a door to go through.",
+     "next": "Use it yourself once this week."
+    },
+    {
+     "see": "Begins, then says, \"Never mind.\"",
+     "means": "This is the hardest spot.",
+     "next": "Say, \"I have time. You can also write it.\""
+    },
+    {
+     "see": "Waits for you to ask.",
+     "means": "Some children do.",
+     "next": "Say, \"I will ask. And you can also just stand next to me.\""
+    },
+    {
+     "see": "Tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that.",
+     "means": "Your child needs you to stay calm, believe and act.",
+     "next": "Do these in this order. 1. Stay calm and keep your voice low. 2. Listen and let your child use their own words. Do not press for details or fill in gaps. 3. Say, \"I believe you. It is not your fault. Thank you for telling me.\" 4. Do not promise to keep it secret. Say, \"I will do all I can to keep you safe.\" 5. Keep your child away from the person who may have done it. 6. Report it at once. Call 911 if there is danger now. If not, report it to local or state child-protection services or police. For their number or advice, call Childhelp at 1-800-422-4453, day or night, or text GO to it. Childhelp gives advice but takes no reports. You do not need proof. 7. Write down your child's own words as soon as you can, away from your child. 8. Ask your child's doctor or a children's advocacy center for care, and get support for yourself."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Keep the game troubles small. When your child uses the sign for real, stop what you are doing."
+  },
+  "the-first-one-did-not-help": {
+   "title": "The first one did not help",
+   "materials": "Three toys, cups or drawn figures as grown-ups.",
+   "setup": "\"In our story, {event}.\"",
+   "say": "Pat tells the first grown-up, who {busy} Ask, \"What can Pat do now?\" Let your child try it for Pat: say it again, more clearly, choose a better moment or go to the next one. The last grown-up in the game always listens and helps. Say, \"Pat was right to go on. A grown-up should have listened the first time.\" Say, \"When somebody hurts you, or you are in danger, you need not wait for a better moment. Tell the next one at once.\" Ask, \"Whom would you try next, if it were you?\" Your child need not answer.",
+   "watch": [
+    {
+     "see": "Goes on to another one.",
+     "means": "Your child has a way to go on.",
+     "next": "Ask, \"What did Pat say this time that was clearer?\""
+    },
+    {
+     "see": "Lets Pat give up.",
+     "means": "Your child may think that one try is all.",
+     "next": "Say, \"That happens, and it is not Pat's fault. There is always another one to tell. And me, again.\""
+    },
+    {
+     "see": "Lets Pat solve it alone.",
+     "means": "Your child wants Pat to be strong.",
+     "next": "Say, \"Pat may. And some things are too big for one person.\""
+    },
+    {
+     "see": "Tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that.",
+     "means": "Your child needs you to stay calm, believe and act.",
+     "next": "Do these in this order. 1. Stay calm and keep your voice low. 2. Listen and let your child use their own words. Do not press for details or fill in gaps. 3. Say, \"I believe you. It is not your fault. Thank you for telling me.\" 4. Do not promise to keep it secret. Say, \"I will do all I can to keep you safe.\" 5. Keep your child away from the person who may have done it. 6. Report it at once. Call 911 if there is danger now. If not, report it to local or state child-protection services or police. For their number or advice, call Childhelp at 1-800-422-4453, day or night, or text GO to it. Childhelp gives advice but takes no reports. You do not need proof. 7. Write down your child's own words as soon as you can, away from your child. 8. Ask your child's doctor or a children's advocacy center for care, and get support for yourself."
+    }
+   ],
+   "safety": "Keep to small troubles. Always end with help coming.",
+   "values": {
+    "says: later, I am on the phone": "says, \"Later, I am on the phone.\"",
+    "says: just take no notice": "says, \"Just take no notice.\"",
+    "says: you have to listen better": "says, \"You have to listen better.\"",
+    "says: you look fine to me": "says, \"You look fine to me.\""
+   }
+  },
+  "when-a-friend-tells-you": {
+   "title": "When a friend tells you",
+   "materials": "Nothing is needed.",
+   "setup": "Pick a calm moment and use no story about a real person. You are teaching this; your child is not being tested.",
+   "say": "\"Friends tell each other secrets. Most of them you can keep. Some you must not keep alone: when somebody is hurt, is in danger, or wants to hurt themselves. Then you tell a grown-up at once, even if you promised. It is not telling tales. It can save a life. You can say: I care about you. I cannot keep this to myself. Come with me, we will tell someone. If it is happening now, do not leave your friend alone if you can help it. Shout for a grown-up and call 911. If the first grown-up does not act, tell the next. It is not your job to save your friend. Your job is to bring help.\" Then ask, \"And this secret: {small}. Would you keep that one? Why?\" Ask, \"What else would you like to know?\"",
+   "watch": [
+    {
+     "see": "Says, \"But I promised.\"",
+     "means": "Your child is loyal.",
+     "next": "Say, \"Yes. A promise that keeps somebody in danger does not count. Your friend may be angry for a while, and safer.\""
+    },
+    {
+     "see": "Asks, \"What if I am wrong?\"",
+     "means": "Your child is afraid of making trouble.",
+     "next": "Say, \"Then we are glad. You can tell me when you are not sure.\""
+    },
+    {
+     "see": "Knows such a friend.",
+     "means": "Your child needs you now.",
+     "next": "Say, \"Thank you for telling me.\" Get the name. Call the friend's parents or carer today, unless they may be the danger. Then call the school counselor or child-protection services. Call 911 if there is danger now, and 988 for advice."
+    },
+    {
+     "see": "Asks, \"What if my friend writes it to me?\"",
+     "means": "It often comes in a message, also at night.",
+     "next": "Say, \"Wake me or another grown-up at once and show it. Do not wait for an answer.\" The grown-up calls 911 if there is danger now, and 988 for advice."
+    },
+    {
+     "see": "Says they want to die, or want to hurt themselves.",
+     "means": "Some young children do say this. It does not always mean what an adult would mean. Always take it seriously, also when it seems a joke.",
+     "next": "If your child has hurt themselves or is in danger now, call 911 or go to the emergency room now. If your child may have swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if your child is hard to wake, has a seizure or struggles to breathe. Then stay calm and keep your child with you. Do not leave your child alone. Say, \"I am glad you told me. I will help you.\" Ask once, calmly, in plain words: \"What do you mean? What made you feel like that?\" Do not say, \"You do not mean that.\" In the US, call or text 988, day or night, for advice as a parent or carer. Call your child's doctor today. With your child beside you, or with another grown-up's help, put out of reach all medicines, cleaning products, sharp things, cords, ropes and belts. Guns: keep them out of the home if possible. If not, keep them unloaded and locked, with the bullets locked apart."
+    },
+    {
+     "see": "Tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that.",
+     "means": "Your child needs you to stay calm, believe and act.",
+     "next": "Do these in this order. 1. Stay calm and keep your voice low. 2. Listen and let your child use their own words. Do not press for details or fill in gaps. 3. Say, \"I believe you. It is not your fault. Thank you for telling me.\" 4. Do not promise to keep it secret. Say, \"I will do all I can to keep you safe.\" 5. Keep your child away from the person who may have done it. 6. Report it at once. Call 911 if there is danger now. If not, report it to local or state child-protection services or police. For their number or advice, call Childhelp at 1-800-422-4453, day or night, or text GO to it. Childhelp gives advice but takes no reports. You do not need proof. 7. Write down your child's own words as soon as you can, away from your child. 8. Ask your child's doctor or a children's advocacy center for care, and get support for yourself."
+    }
+   ],
+   "safety": "Say it calmly, in a few minutes. Do not describe ways in which people hurt themselves."
+  },
+  "our-help-sheet": {
+   "title": "Our help sheet",
+   "materials": "Paper, a pencil and tape.",
+   "setup": "Write it together. Say, \"It is good to have this and seldom need it.\"",
+   "say": "Write and talk about each one. 911: somebody is in danger now, there is a fire, or somebody will not wake up. 988: call or text, day or night, when somebody thinks of ending their life or cannot bear it any more, and also when you are worried about somebody. Childhelp, 1-800-422-4453: call day or night, or text GO, when somebody hurts you or another child, at home or anywhere, or you are worried that somebody does. No name is needed. It takes no reports, so if it is happening now, call 911. Crisis Text Line: text HOME to 741741, day or night, for the same kind of trouble when writing is easier. National Center for Missing & Exploited Children, 1-800-843-5678, day or night: somebody has a picture of your body, asks for one or threatens to show it. Poison Help, 1-800-222-1222: somebody swallowed or breathed in something harmful. Our own people with their numbers: {own}. Our address. Ask, \"Which one if you are not sure?\" Answer: a grown-up near you. If nobody is there and it is urgent, 911. Hang the sheet {place}.",
+   "watch": [
+    {
+     "see": "Knows which number is for what.",
+     "means": "Your child can use the sheet.",
+     "next": "Ask, \"What would the person on the phone want to know?\" Answer: where you are and what has happened."
+    },
+    {
+     "see": "Is worried by it.",
+     "means": "It sounds like danger.",
+     "next": "Say, \"These are people whose job is to help. Most families hardly ever need them.\""
+    },
+    {
+     "see": "Asks whether they tell the parents.",
+     "means": "It is a fair question.",
+     "next": "Say, \"As a rule they keep it to themselves. If somebody is in great danger, they may send help. If somebody is hurting a child, they may have to tell the people whose job is to protect children. You need not give your name.\""
+    },
+    {
+     "see": "Wants to try it out.",
+     "means": "Your child is curious.",
+     "next": "Say, \"We do not call for practice, so that the line is free. We play it with a switched-off phone.\""
+    },
+    {
+     "see": "Says they want to die, or want to hurt themselves.",
+     "means": "Some young children do say this. It does not always mean what an adult would mean. Always take it seriously, also when it seems a joke.",
+     "next": "If your child has hurt themselves or is in danger now, call 911 or go to the emergency room now. If your child may have swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if your child is hard to wake, has a seizure or struggles to breathe. Then stay calm and keep your child with you. Do not leave your child alone. Say, \"I am glad you told me. I will help you.\" Ask once, calmly, in plain words: \"What do you mean? What made you feel like that?\" Do not say, \"You do not mean that.\" In the US, call or text 988, day or night, for advice as a parent or carer. Call your child's doctor today. With your child beside you, or with another grown-up's help, put out of reach all medicines, cleaning products, sharp things, cords, ropes and belts. Guns: keep them out of the home if possible. If not, keep them unloaded and locked, with the bullets locked apart."
+    },
+    {
+     "see": "Tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that.",
+     "means": "Your child needs you to stay calm, believe and act.",
+     "next": "Do these in this order. 1. Stay calm and keep your voice low. 2. Listen and let your child use their own words. Do not press for details or fill in gaps. 3. Say, \"I believe you. It is not your fault. Thank you for telling me.\" 4. Do not promise to keep it secret. Say, \"I will do all I can to keep you safe.\" 5. Keep your child away from the person who may have done it. 6. Report it at once. Call 911 if there is danger now. If not, report it to local or state child-protection services or police. For their number or advice, call Childhelp at 1-800-422-4453, day or night, or text GO to it. Childhelp gives advice but takes no reports. You do not need proof. 7. Write down your child's own words as soon as you can, away from your child. 8. Ask your child's doctor or a children's advocacy center for care, and get support for yourself."
+    }
+   ],
+   "safety": "These numbers are for the United States. Elsewhere, look up your own. No practice calls or texts."
+  }
+ },
+ "lines": {
+  "help.math": "Which words help the other person to help? Tap one. Then tap the check mark.",
+  "help.math.why": "It says what is the matter and what you need.",
+  "help.jacket": "Which words help the other person to help? Tap one. Then tap the check mark.",
+  "help.jacket.why": "It says what is the matter and what you need.",
+  "help.tummy": "Which words help the other person to help? Tap one. Then tap the check mark.",
+  "help.tummy.why": "It says what is the matter and what you need.",
+  "help.bus": "Which words help the other person to help? Tap one. Then tap the check mark.",
+  "help.bus.why": "It says what is the matter and what you need.",
+  "help.shelf": "Which words help the other person to help? Tap one. Then tap the check mark.",
+  "help.shelf.why": "It says what is the matter and what you need.",
+  "help.noise": "Which words help the other person to help? Tap one. Then tap the check mark.",
+  "help.noise.why": "It says what is the matter and what you need.",
+  "help.left": "Which words help the other person to help? Tap one. Then tap the check mark.",
+  "help.left.why": "It says what is the matter and what you need.",
+  "help.glasses": "Which words help the other person to help? Tap one. Then tap the check mark.",
+  "help.glasses.why": "It says what is the matter and what you need.",
+  "help.too": "Which words help the other person to help? Tap one. Then tap the check mark.",
+  "help.too.why": "It says what is the matter and what you need."
+ }
+}

@@ -1,0 +1,466 @@
+{
+ "topic": "sound-and-vibrations",
+ "understand": {
+  "start": "every sound starts with something that shakes to and fro very fast: it vibrates",
+  "travel": "the shaking is passed on through air, water, wood or metal, in all directions; the stuff itself stays about where it is",
+  "ear": "it sets the eardrum shaking, and the brain hears",
+  "none": "where there is nothing, as in space, no sound can travel",
+  "loud": "bigger shakes: louder; faster shakes: higher; these are two different things",
+  "stop": "hold the thing still and the sound stops"
+ },
+ "can": {
+  "why": {
+   "claim": "explain",
+   "does": "says what a sound does and why"
+  },
+  "path": {
+   "claim": "recognize",
+   "does": "puts the way of a sound in order"
+  },
+  "string": {
+   "claim": "explain",
+   "does": "tests what a string must be like to carry a voice"
+  },
+  "hush": {
+   "claim": "transfer",
+   "does": "tests what makes a sound quieter"
+  },
+  "place": {
+   "claim": "transfer",
+   "does": "works out whether a sound would arrive in an unusual place"
+  }
+ },
+ "errors": {
+  "sound-needs-nothing": {
+   "looks": "says sound crosses empty space",
+   "suggests": "films have loud battles in space",
+   "next": "ask: what could pass on the shaking there?"
+  },
+  "sound-is-stuff": {
+   "looks": "sees sound as a thing that flies out, or as air that flies to us",
+   "suggests": "sound does go from there to here",
+   "next": "ask: does wind come out of the drum? hold a strip of paper near"
+  },
+  "loud-is-high": {
+   "looks": "mixes up louder with higher or faster",
+   "suggests": "we say up and down for both",
+   "next": "hum one note softly, then loudly: did the note change?"
+  },
+  "no-shake-no-link": {
+   "looks": "does not link the sound with something shaking",
+   "suggests": "small fast shakes cannot be seen",
+   "next": "touch a humming throat with two fingers"
+  },
+  "only-air-carries": {
+   "looks": "says sound cannot go through walls, water or string",
+   "suggests": "we live in air",
+   "next": "put an ear to a table and tap softly on it"
+  },
+  "only-one-hears": {
+   "looks": "thinks sound goes in one direction only",
+   "suggests": "the listener is the one we think of",
+   "next": "ask: who else in the room heard it?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the three steps in backward order",
+   "suggests": "may have started from the end, or read the task the other way",
+   "next": "ask: which of these comes before the others? put a finger on it"
+  },
+  "swaps-two-steps": {
+   "looks": "two of the three steps have changed places",
+   "suggests": "may not be sure of this part yet, or tapped too fast",
+   "next": "tell the whole line in your own words, then place these three"
+  }
+ },
+ "lines": {
+  "sound.moon": "what does the astronaut hear through the space around?",
+  "sound.moon.why": "with no air there is nothing to carry the shaking to the ear",
+  "sound.cymbal": "why?",
+  "sound.cymbal.why": "no shaking, no new sound; your hand stops the shaking",
+  "sound.harder": "what is different the second time?",
+  "sound.harder.why": "a harder pluck makes bigger shakes: louder, with about the same note",
+  "sound.shorter": "what is different?",
+  "sound.shorter.why": "a shorter part of the string shakes faster, and faster shaking sounds higher",
+  "sound.drum-air": "what has come across the hall?",
+  "sound.drum-air.why": "each bit of air only shakes to and fro and passes the push on to the next bit",
+  "sound.whale": "can another whale hear it under water?",
+  "sound.whale.why": "water passes the shaking on, even faster than air does",
+  "sound.wall": "how does the sound get in?",
+  "sound.wall.why": "the shaking air sets wall and door shaking a little, and they shake the air on your side; gaps help, too",
+  "sound.circle": "who hears it?",
+  "sound.circle.why": "sound spreads out in all directions",
+  "sound.tent": "what makes the paper tremble?",
+  "sound.tent.why": "the drum shakes the air and the air shakes the paper, as it shakes your eardrum",
+  "sound.humming": "what is it?",
+  "sound.humming.why": "two folds in the throat shake very fast when you hum, talk or sing",
+  "sound.bee": "what shakes?",
+  "sound.bee.why": "the wings beat to and fro very fast and shake the air",
+  "sound.la": "what has changed in the shaking?",
+  "sound.la.why": "louder means bigger shakes; the same note means they are just as fast",
+  "sound.jar": "what do you hear?",
+  "sound.jar.why": "with less and less air there is less to carry the shaking",
+  "sound.table": "what carried the sound?",
+  "sound.table.why": "wood passes the shaking on, right to your ear",
+  "sound.behind": "can you hear it?",
+  "sound.behind.why": "sound spreads out from the caller in all directions",
+  "bell-to-brain": "a sound goes from a bell to somebody who hears it. put these in order",
+  "bell-to-brain.why": "the bell must shake before it can shake the air, and the air must reach the ear before the eardrum can shake",
+  "drill-next-door": "a drill is at work next door. put the way of its sound in order",
+  "drill-next-door.why": "the shaking goes from one thing to the next: drill, wall, air in your room, ear"
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-sound-do",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "sound",
+    "items": [
+     {
+      "id": "moon",
+      "show": "There is no air on the Moon. A hammer falls on a rock there. An astronaut stands nearby.",
+      "a": "Nothing",
+      "no": {
+       "A very loud bang": "sound-needs-nothing",
+       "A slow, deep sound": "sound-needs-nothing"
+      }
+     },
+     {
+      "id": "cymbal",
+      "show": "A cymbal rings. You take hold of it with your hand, and it goes quiet.",
+      "a": "It cannot shake any more.",
+      "no": {
+       "The sound goes into your hand and stays.": "sound-is-stuff",
+       "Its sound is used up.": "sound-is-stuff"
+      }
+     },
+     {
+      "id": "harder",
+      "show": "You pluck one guitar string softly, then the same string harder.",
+      "a": "It is louder.",
+      "no": {
+       "It is a much higher note.": "loud-is-high",
+       "It is a much lower note.": "loud-is-high"
+      }
+     },
+     {
+      "id": "shorter",
+      "show": "You press a guitar string down, so that only a short part can shake. Then you pluck it.",
+      "a": "The note is higher.",
+      "no": {
+       "It is louder.": "loud-is-high",
+       "Nothing at all is different.": "no-shake-no-link"
+      }
+     },
+     {
+      "id": "drum-air",
+      "show": "A drum is hit at one end of a hall. You hear it at the other end.",
+      "a": "The shaking, passed on by the air.",
+      "no": {
+       "Air that flew from the drum to your ear.": "sound-is-stuff",
+       "Tiny bits of the drum that came loose.": "sound-is-stuff"
+      }
+     },
+     {
+      "id": "whale",
+      "show": "A whale calls under water.",
+      "a": "Yes, water carries sound.",
+      "no": {
+       "No, it cannot.": "only-air-carries",
+       "Only if both come up for air.": "only-air-carries"
+      }
+     },
+     {
+      "id": "wall",
+      "show": "Your neighbor practices the trumpet. The door is shut, and you still hear it.",
+      "a": "It makes the wall and door shake.",
+      "no": {
+       "It can only come in through the keyhole.": "only-air-carries",
+       "Sound needs nothing to travel through.": "sound-needs-nothing"
+      }
+     },
+     {
+      "id": "circle",
+      "show": "You clap in the middle of a circle of friends. Everyone has their eyes shut.",
+      "a": "Everyone in the circle",
+      "no": {
+       "Only the ones you look at": "only-one-hears",
+       "Only you": "only-one-hears"
+      }
+     },
+     {
+      "id": "tent",
+      "show": "A loud drum stands near a sheet of thin paper. When the drum sounds, the paper trembles.",
+      "a": "The shaking air",
+      "no": {
+       "A wind from the drum": "sound-is-stuff",
+       "Only chance": "no-shake-no-link"
+      }
+     },
+     {
+      "id": "humming",
+      "show": "You hum with two fingers on the front of your throat. You feel a tingle.",
+      "a": "Your voice shaking",
+      "no": {
+       "Your heart beating": "no-shake-no-link",
+       "Air blowing on your fingers": "sound-is-stuff"
+      }
+     },
+     {
+      "id": "bee",
+      "show": "A bee flies past, and you hear it hum.",
+      "a": "Its wings, very fast.",
+      "no": {
+       "Nothing.": "no-shake-no-link",
+       "The air that the bee breathes out.": "sound-is-stuff"
+      }
+     },
+     {
+      "id": "la",
+      "show": "You sing la softly. Then you sing the same note loudly.",
+      "a": "It has become bigger.",
+      "no": {
+       "Nothing.": "no-shake-no-link",
+       "It has become a great deal faster.": "loud-is-high"
+      }
+     },
+     {
+      "id": "jar",
+      "show": "An alarm clock rings in a glass jar. A pump takes nearly all the air out.",
+      "a": "It gets quieter and quieter.",
+      "no": {
+       "No change.": "sound-needs-nothing",
+       "It gets louder, as the sound has more room.": "sound-needs-nothing"
+      }
+     },
+     {
+      "id": "table",
+      "show": "You lay an ear on a wooden table. Somebody scratches softly at the far end, and you hear it well.",
+      "a": "The wood of the table did.",
+      "no": {
+       "Nothing.": "sound-needs-nothing",
+       "Only the air in the room can have done it.": "only-air-carries"
+      }
+     },
+     {
+      "id": "behind",
+      "show": "Somebody calls your name from behind your back.",
+      "a": "Yes, sound goes all ways.",
+      "no": {
+       "No.": "only-one-hears",
+       "Only if you turn round quickly enough.": "only-one-hears"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "the-way-of-a-sound",
+   "can": "path",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "bell-to-brain",
+      "steps": [
+       "The clapper hits the bell.",
+       "The metal of the bell shakes.",
+       "The air right beside the bell shakes.",
+       "Air halfway across the yard shakes.",
+       "The eardrum shakes.",
+       "A message runs to the brain."
+      ]
+     },
+     {
+      "id": "drill-next-door",
+      "steps": [
+       "The motor of the drill turns on.",
+       "The drill shakes against the neighbor's wall.",
+       "The shared wall carries the shaking through.",
+       "The air inside your room shakes.",
+       "Your eardrum shakes."
+      ]
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "cup-phone-trouble",
+   "can": "string",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "change": "let the string hang loose",
+      "result": "hardly anything comes through: a slack string does not pass the shaking on well"
+     },
+     {
+      "change": "keep it tight, and pinch it in the middle with two fingers",
+      "result": "the voice nearly stops: your fingers stop the shaking"
+     },
+     {
+      "change": "keep it tight, and lead it round the edge of a door frame so that it touches",
+      "result": "much gets lost where the string touches the wood"
+     }
+    ]
+   },
+   "materials": "two paper or plastic cups | thin string, about as long as a big room | tape",
+   "setup": "you make a small hole in the bottom of each cup; string through, a big knot inside, tape over it | one person at each end, string tight and straight, touching nothing",
+   "ask": "one speaks softly into the cup, the other holds the cup over an ear | when it works say: now we will {change} | ask before: what will you hear? | try it with the same words, just as softly | what often happens: {result} | ask: what shakes, one thing after the other, from mouth to ear?",
+   "watch": [
+    {
+     "see": "tells the chain: voice, air, cup, string, cup, air, ear",
+     "means": "can follow the shaking all the way",
+     "next": "ask: which would you change to make it work better?"
+    },
+    {
+     "see": "says the voice runs through a hole in the string",
+     "means": "a common picture; string has no hole",
+     "next": "lay a finger on the tight string while the other speaks: feel it tremble"
+    },
+    {
+     "see": "hears it all the time, through the room",
+     "means": "too close, or too loud",
+     "next": "whisper, go farther apart with a longer string, and cover the other ear"
+    },
+    {
+     "see": "hears nothing even when tight",
+     "means": "the knot is loose or somebody holds the string",
+     "next": "hold only the cups, and pull a little more"
+    }
+   ],
+   "safety": "string never around a neck; nobody runs with it or steps over it; put it away after | no shouting into the cup | you make the holes"
+  },
+  {
+   "id": "hush-the-alarm",
+   "can": "hush",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "an empty box",
+      "b": "the same box stuffed with a towel"
+     },
+     {
+      "a": "a box stuffed with crumpled paper",
+      "b": "the same box stuffed with a towel"
+     },
+     {
+      "a": "the hard table",
+      "b": "a folded towel on the table, no box"
+     }
+    ]
+   },
+   "materials": "a phone or kitchen timer with a sound that stays the same | {a} | {b}",
+   "setup": "sound on, turned down so low that it fades within your home | first place: {a}; second place: {b}",
+   "ask": "ask before: where will it sound quieter? why? | how can we compare in a fair way? | one way: walk backward until you cannot hear it any more, and count the steps, once for each place | ask: which was quieter? where did the shaking go? | what often happens: the towel wins, as soft stuff takes up shaking and passes little on; if yours does not, the count decides | ask: where at home would this help?",
+   "watch": [
+    {
+     "see": "keeps the sound, the way and the listener the same",
+     "means": "plans a fair test",
+     "next": "ask: should we test twice?"
+    },
+    {
+     "see": "says the sound is caught in the towel",
+     "means": "close, if it means the shaking",
+     "next": "ask: what happens to the shaking in there?"
+    },
+    {
+     "see": "counts fewer steps for the one that seems louder",
+     "means": "walked another way, or talked meanwhile",
+     "next": "do both once more in a quiet room"
+    },
+    {
+     "see": "wants to know why it can be heard at all",
+     "means": "a strong question",
+     "next": "touch what it lies in or on: what do you feel?"
+    }
+   ],
+   "safety": "sound not loud, not close to an ear | clear the floor behind the one who walks backward; you watch the way | phone not buried for long: it can get warm"
+  },
+  {
+   "id": "would-you-hear-it",
+   "can": "place",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "you dive in a pool, and somebody taps two stones together under water",
+      "answer": "yes, and clearly: water carries sound well"
+     },
+     {
+      "place": "two astronauts float in space, not touching, radios off; one shouts",
+      "answer": "no: between them there is nothing that could pass on the shaking"
+     },
+     {
+      "place": "two astronauts in space touch helmets, radios off; one shouts",
+      "answer": "yes, a little: the shaking goes from helmet to helmet"
+     },
+     {
+      "place": "your ear is on one end of a long wooden bench, and somebody scratches the other end softly",
+      "answer": "yes: wood passes the shaking on, often better than the air does"
+     }
+    ]
+   },
+   "materials": "paper and pencil | a table to try things on",
+   "setup": "picture it together: {place}",
+   "ask": "ask: would you hear it? draw how the sound gets there, one thing after the other | ask: what would have to change for the opposite? | answer: {answer} | then explain it to somebody who says: sound only goes through air",
+   "watch": [
+    {
+     "see": "names what carries the shaking at each step",
+     "means": "uses the idea in a new place",
+     "next": "ask for a place where nobody could hear a drum"
+    },
+    {
+     "see": "says yes or no without a reason",
+     "means": "may be a guess",
+     "next": "ask: what shakes first? and then?"
+    },
+    {
+     "see": "says sound in space comes from films",
+     "means": "a good doubt",
+     "next": "ask: why do film makers put it in?"
+    },
+    {
+     "see": "thinks of the radio",
+     "means": "true: radio does work in space; it is not sound on the way",
+     "next": "say: the radio makes sound again inside the helmet"
+    }
+   ],
+   "safety": "talk and draw only: no diving test, no head under water for this"
+  }
+ ],
+ "left_out": {
+  "seeing and feeling shaking, short and long rulers": "covered by how-instruments-make-sound",
+  "wave drawings, numbers for pitch": "later"
+ },
+ "sources": [
+  "https://www.cpp.edu/respect/resources/documents_1st/sound/gr1.sound_common_student_ideas.pdf",
+  "https://link.springer.com/article/10.1007/s11165-023-10108-7 (summary only)"
+ ]
+}

@@ -1,0 +1,511 @@
+{
+ "topic": "sharing-and-turn-taking",
+ "understand": {
+  "ways": "sharing can mean taking turns, lending, giving away or dividing up",
+  "own": "some things need not be shared; no is an allowed answer",
+  "hard": "waiting is hard; it helps to see when the turn comes and to have something to do",
+  "fair": "same for all is one kind of fair; more for the one who needs more, or keeping to what was agreed, are others",
+  "force": "when children are made to give something up, they do not learn generosity from it, say child psychologists; choosing it may teach more; this is mostly advice, with little study behind it",
+  "back": "sharing does not always come back",
+  "never": "not shared: medicine, food with a child who may be allergic, drinks and spoons when someone is ill, helmets that do not fit"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells turns, lending, giving and dividing apart"
+  },
+  "order": {
+   "claim": "recognize",
+   "does": "finds who is next by the agreed order"
+  },
+  "deal": {
+   "claim": "transfer",
+   "does": "makes a plan with somebody for one thing and two people"
+  },
+  "fair": {
+   "claim": "explain",
+   "does": "gives reasons for two kinds of fair"
+  },
+  "keep": {
+   "claim": "produce",
+   "does": "chooses what is not for sharing, before a visit"
+  }
+ },
+ "errors": {
+  "takes-lending-for-giving": {
+   "looks": "says giving away when it comes back",
+   "suggests": "may be a reason not to dare lending",
+   "next": "ask: whose is it tomorrow?"
+  },
+  "takes-giving-for-lending": {
+   "looks": "says lending when it is for good",
+   "suggests": "may expect it back",
+   "next": "ask: does it come back?"
+  },
+  "takes-turns-for-lending": {
+   "looks": "says lending when they swap back and forth",
+   "suggests": "near to each other",
+   "next": "ask: does each one get it, again and again?"
+  },
+  "takes-giving-for-dividing": {
+   "looks": "says dividing for a present",
+   "suggests": "there are two, one for each, so it looks like halves",
+   "next": "ask: who owned both before?"
+  },
+  "takes-dividing-for-giving": {
+   "looks": "says giving for dividing",
+   "suggests": "someone does get something",
+   "next": "ask: does everyone have a part?"
+  },
+  "takes-dividing-for-turns": {
+   "looks": "says turns for dividing",
+   "suggests": "both have a go",
+   "next": "ask: at the same time, or one after the other?"
+  },
+  "starts-again-too-soon": {
+   "looks": "goes back to the first before all had a turn",
+   "suggests": "may expect the start of the list",
+   "next": "point along the names, one by one"
+  },
+  "gives-the-same-one-again": {
+   "looks": "gives the turn to the one who just had it",
+   "suggests": "may have read only who was named last",
+   "next": "ask: who has just finished?"
+  },
+  "goes-by-the-loudest": {
+   "looks": "gives the turn to the one who calls or hurries",
+   "suggests": "loud wishes are easy to hear",
+   "next": "ask: what did they agree?"
+  },
+  "goes-by-the-newest": {
+   "looks": "gives the turn to the one who came last",
+   "suggests": "may want to be friendly to a new child",
+   "next": "ask: where did they put her in the list?"
+  },
+  "forgets-who-is-there": {
+   "looks": "gives the turn to one who has left or passed",
+   "suggests": "follows the list and not the story",
+   "next": "read it again: who is still playing?"
+  },
+  "goes-backward": {
+   "looks": "goes the wrong way along the list",
+   "suggests": "may have started at the other end",
+   "next": "write the names and draw arrows"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "four-ways-to-share",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "about": "story",
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "ask": "way",
+    "groups": {
+     "turn": "taking turns",
+     "lend": "lending",
+     "give": "giving away",
+     "part": "dividing up"
+    },
+    "items": [
+     {
+      "t": "You swing ten times, then I do.",
+      "g": "turn"
+     },
+     {
+      "t": "First you wear the crown, tomorrow I do.",
+      "g": "turn",
+      "e": {
+       "lend": "takes-turns-for-lending"
+      }
+     },
+     {
+      "t": "You play one game, then I play one.",
+      "g": "turn"
+     },
+     {
+      "t": "You stir until the bell, and after that me.",
+      "g": "turn"
+     },
+     {
+      "t": "Take my umbrella and bring it back on Monday.",
+      "g": "lend",
+      "e": {
+       "give": "takes-lending-for-giving"
+      }
+     },
+     {
+      "t": "You can have my book until you finish it.",
+      "g": "lend",
+      "e": {
+       "give": "takes-lending-for-giving"
+      }
+     },
+     {
+      "t": "Use my pen for the test. I need it afterward.",
+      "g": "lend",
+      "e": {
+       "give": "takes-lending-for-giving"
+      }
+     },
+     {
+      "t": "Ride my scooter to the store and back.",
+      "g": "lend",
+      "e": {
+       "give": "takes-lending-for-giving"
+      }
+     },
+     {
+      "t": "This coat is too small for me. Keep it.",
+      "g": "give",
+      "e": {
+       "lend": "takes-giving-for-lending"
+      }
+     },
+     {
+      "t": "I made this card for you.",
+      "g": "give",
+      "e": {
+       "lend": "takes-giving-for-lending"
+      }
+     },
+     {
+      "t": "I have two of these stickers. One is yours for good.",
+      "g": "give",
+      "e": {
+       "part": "takes-giving-for-dividing"
+      }
+     },
+     {
+      "t": "You need not bring the marble back.",
+      "g": "give",
+      "e": {
+       "lend": "takes-giving-for-lending"
+      }
+     },
+     {
+      "t": "Six plums, three of us: two for each.",
+      "g": "part",
+      "e": {
+       "give": "takes-dividing-for-giving"
+      }
+     },
+     {
+      "t": "Let us cut the apple in half.",
+      "g": "part",
+      "e": {
+       "give": "takes-dividing-for-giving"
+      }
+     },
+     {
+      "t": "You take the red bricks, and I take the blue.",
+      "g": "part",
+      "e": {
+       "turn": "takes-dividing-for-turns"
+      }
+     },
+     {
+      "t": "Half of the bench for you, half for me.",
+      "g": "part",
+      "e": {
+       "turn": "takes-dividing-for-turns"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-is-next",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "about": "story",
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "next",
+    "items": [
+     {
+      "id": "abc",
+      "show": "The order is Ana, Ben, Kim, then Ana again. Ben has just finished.",
+      "a": "Kim",
+      "no": {
+       "Ana": "starts-again-too-soon",
+       "Ben": "gives-the-same-one-again"
+      }
+     },
+     {
+      "id": "loud",
+      "show": "The list says Leo, Mia, Raj. Leo is done. Raj shouts: me, me, me!",
+      "a": "Mia",
+      "no": {
+       "Raj": "goes-by-the-loudest",
+       "Leo": "gives-the-same-one-again"
+      }
+     },
+     {
+      "id": "new",
+      "show": "Eva and Sam take turns. Zoe comes, and they put her after Sam. Eva has just finished.",
+      "a": "Sam",
+      "no": {
+       "Zoe": "goes-by-the-newest",
+       "Eva": "gives-the-same-one-again"
+      }
+     },
+     {
+      "id": "gone",
+      "show": "The order is Omar, Nora, Finn. Omar is done. Nora has gone home.",
+      "a": "Finn",
+      "no": {
+       "Omar": "gives-the-same-one-again",
+       "Nora": "forgets-who-is-there"
+      }
+     },
+     {
+      "id": "round",
+      "show": "Four children go round: Ivo, Jo, Kim, Leo, and again. Leo has just finished.",
+      "a": "Ivo",
+      "no": {
+       "Kim": "goes-backward",
+       "Leo": "gives-the-same-one-again"
+      }
+     },
+     {
+      "id": "pass",
+      "show": "The order is Mia, Ben, Ana. Mia is done. Ben says: I do not want my turn.",
+      "a": "Ana",
+      "no": {
+       "Ben": "forgets-who-is-there",
+       "Mia": "gives-the-same-one-again"
+      }
+     },
+     {
+      "id": "late",
+      "show": "Raj, Eva and Sam wait in line, Raj in front. Zoe comes and says: I am in a hurry! Nobody lets her in.",
+      "a": "Raj",
+      "no": {
+       "Zoe": "goes-by-the-loudest",
+       "Sam": "goes-backward"
+      }
+     },
+     {
+      "id": "back",
+      "show": "The order is Finn, Nora, Omar. They have agreed to go backward this time. Omar is done.",
+      "a": "Nora",
+      "no": {
+       "Finn": "starts-again-too-soon",
+       "Omar": "gives-the-same-one-again"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-thing-two-people",
+   "can": "deal",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "Two children, one swing, ten minutes until they must go home",
+      "plans": "five minutes each; ten swings each; one pushes, one swings, then swap"
+     },
+     {
+      "story": "Mia wants to hear music and Leo wants quiet, in the same room",
+      "plans": "headphones; music for half an hour, then quiet; one of them goes to another room"
+     },
+     {
+      "story": "One big sheet of paper, and Ana and Sam both want to draw",
+      "plans": "a line down the middle; one picture together; cut it in two"
+     },
+     {
+      "story": "Kim has a new kite from her aunt, and Ben wants to fly it at once",
+      "plans": "Kim first and Ben after; Ben holds the string while Kim runs; not today, and Ben may ask next week"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: {story}",
+   "ask": "child finds at least three plans that both could say yes to | could be: {plans} | then act out the one you like: you are one, child is the other | ask: what if one breaks the plan? what if one does not want to share it at all? | answer to the last: then it is no, and they need another idea",
+   "watch": [
+    {
+     "see": "finds plans that differ",
+     "means": "has more than taking turns",
+     "next": "ask: which would you choose if you were the other one?"
+    },
+    {
+     "see": "says the owner decides",
+     "means": "has a point",
+     "next": "ask: how could the owner say no in a kind way?"
+    },
+    {
+     "see": "says who was first keeps it",
+     "means": "one kind of rule",
+     "next": "ask: for how long?"
+    },
+    {
+     "see": "finds a plan that gives one of them nothing",
+     "means": "may side with one",
+     "next": "swap parts and ask again"
+    }
+   ],
+   "safety": "someone takes things by force or makes a child hand them over: that is not sharing; a grown-up steps in"
+  },
+  {
+   "id": "is-that-fair",
+   "can": "fair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "eight counters or slips of paper as pancakes",
+      "story": "Eight pancakes. Raj has walked all day and is very hungry. Eva had lunch an hour ago.",
+      "second": "more for the one who is hungrier"
+     },
+     {
+      "need": "ten counters or slips of paper as coins",
+      "story": "Ten coins for washing a car. Finn worked for an hour, Nora for ten minutes.",
+      "second": "more for the one who worked more"
+     },
+     {
+      "need": "none",
+      "story": "One seat by the window, a long trip, two children. Ivo gets sick when he cannot look out.",
+      "second": "the seat for the one who needs it"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "say: {story}",
+   "ask": "one of you speaks for the same for each, the other for {second} | then swap | ask: what does each one think is fair? is there a plan they could both live with? | there is more than one fair answer here",
+   "watch": [
+    {
+     "see": "gives a reason for both",
+     "means": "sees more than one kind of fair",
+     "next": "ask: what if they had agreed before?"
+    },
+    {
+     "see": "says fair is always the same for all",
+     "means": "a good rule, not the only one",
+     "next": "ask: how would it be with glasses, or shoes?"
+    },
+    {
+     "see": "takes the part of one only",
+     "means": "feels with that one",
+     "next": "say: now be the lawyer of the other"
+    },
+    {
+     "see": "says let them fight it out",
+     "means": "sees that it is hard",
+     "next": "ask: who would win? is that fair?"
+    }
+   ],
+   "safety": "counters: choking risk for a child under 3 or one who mouths things; no real food needed"
+  },
+  {
+   "id": "the-not-today-shelf",
+   "can": "keep",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "when": [
+      "on the morning of a visit",
+      "before a cousin stays the night",
+      "when a new baby starts to crawl"
+     ]
+    }
+   },
+   "materials": "a box or a shelf",
+   "setup": "{when}, before anyone comes",
+   "ask": "ask: is there anything you do not want to share? it can go on this shelf, and nobody has to explain | the rest may be played with, by turns | later, if someone asks for a thing on the shelf, child or you may say: that one is not for sharing; you can have this one",
+   "watch": [
+    {
+     "see": "puts away a few things",
+     "means": "knows what is dear",
+     "next": "put them where nobody sees them"
+    },
+    {
+     "see": "puts away everything",
+     "means": "a visit may feel like a lot",
+     "next": "ask: what could we do that needs no toys? a ball in the park, or cooking?"
+    },
+    {
+     "see": "puts away nothing and then cries over one thing",
+     "means": "did not see it coming",
+     "next": "say: you can still put it away now"
+    },
+    {
+     "see": "gives away something dear",
+     "means": "wants to please, or was pressed",
+     "next": "ask: did you want that? check with the other family if need be"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no: be nice and give it to them | brothers and sisters each have such a shelf"
+  }
+ ],
+ "left_out": {
+  "did child share enough?": "never scored",
+  "waiting quietly as a test": "waiting is not marked",
+  "equal shares with numbers": "division-as-equal-sharing has it"
+ },
+ "sources": [
+  "https://health.clevelandclinic.org/how-to-teach-sharing",
+  "https://www.healthychildren.org/English/family-life/power-of-play/Pages/what-parents-can-do-to-support-friendships.aspx"
+ ],
+ "lines": {
+  "way": "which way of sharing is this?",
+  "way.turn": "the same thing goes from one to the other and round again",
+  "way.lend": "the other one uses it, and it comes back",
+  "way.give": "it belongs to the other one from now on",
+  "way.part": "everyone has a part at the same time",
+  "next.abc": "who is next, by what they agreed?",
+  "next.abc.why": "after Ben comes Kim; then it starts again with Ana",
+  "next.loud": "who is next, by what they agreed?",
+  "next.loud.why": "the list says Mia comes after Leo; shouting does not change the list",
+  "next.new": "who is next, by what they agreed?",
+  "next.new.why": "Sam comes after Eva, and Zoe after Sam",
+  "next.gone": "who is next, by what they agreed?",
+  "next.gone.why": "Nora is not there, so it goes on to the next on the list, Finn",
+  "next.round": "who is next, by what they agreed?",
+  "next.round.why": "after the last one it starts again with the first, Ivo",
+  "next.pass": "who is next, by what they agreed?",
+  "next.pass.why": "Ben gives up his turn, so the next on the list is Ana",
+  "next.late": "who is next, by what they agreed?",
+  "next.late.why": "the line has not changed; Raj is in front",
+  "next.back": "who is next, by what they agreed?",
+  "next.back.why": "going backward, Nora comes before Omar in the list, so she is next"
+ }
+}

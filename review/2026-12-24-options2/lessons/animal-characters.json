@@ -1,0 +1,17 @@
+{
+ "id": "animal-characters",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Yes, all bears do this\", \"No, real bears do not wear clothes or go to school\", \"Only some bears do this\", \"Only in winter\"]",
+   "new": "  options: [\"Yes, all bears do this\", \"No, real bears do not do that\", \"Only the smartest bears do this\", \"Only in winter\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"Reading the newspaper\", \"Scratching in the dirt and finding a worm\", \"All of it\", \"None of it\"]",
+   "new": "  options: [\"Reading the newspaper to find out the news\", \"Scratching in the dirt and finding a worm\", \"All of it\", \"None of it\"]",
+   "why": "Question 4: the right option was clearly the longest."
+  }
+ ]
+}

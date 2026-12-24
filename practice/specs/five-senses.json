@@ -1,0 +1,336 @@
+{
+ "topic": "five-senses",
+ "understand": {
+  "news": "each sense brings its own kind of news to the brain",
+  "together": "what we call the taste of food is partly its smell",
+  "check": "one sense can give a wrong idea, and another can check it",
+  "more": "there are more than five: some tell about tipping over, where your arms are, or being thirsty",
+  "people": "some people do not see, hear, smell, taste or feel something, or only a little; they find out in other ways"
+ },
+ "can": {
+  "check": {
+   "claim": "transfer",
+   "does": "uses a second sense to check what the eyes say"
+  },
+  "blend": {
+   "claim": "explain",
+   "does": "finds out that smell is part of the taste of food"
+  },
+  "tell": {
+   "claim": "produce",
+   "does": "describes a hidden thing by what the senses notice, so that someone else can find it"
+  },
+  "inner": {
+   "claim": "explain",
+   "does": "notices news from the body that is not seeing, hearing, smelling, tasting or touching"
+  },
+  "people": {
+   "claim": "explain",
+   "does": "thinks of ways to find something out without one of the senses"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "eyes-can-be-wrong",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "a clear plastic cup half full of water and a straight spoon or stick",
+      "prep": "stand the spoon or stick in the water, leaning, and look from the side",
+      "q": "is it still straight?",
+      "ans": "it looks bent or broken at the water, and a finger run along it says straight",
+      "part": "fingers"
+     },
+     {
+      "things": "two closed cartons or boxes that look just the same, one empty, one with a book in it",
+      "prep": "get them ready out of sight, side by side",
+      "q": "which one is full?",
+      "ans": "eyes cannot tell; lifting or shaking can",
+      "part": "arms and ears"
+     },
+     {
+      "things": "a big paper bag full of crumpled paper, and a small bag with a full, unopened packet of rice or flour in it",
+      "prep": "fold both bags shut, side by side on the floor",
+      "q": "which one is heavier?",
+      "ans": "the small one, once you lift them a little way off the floor",
+      "part": "arms"
+     }
+    ]
+   },
+   "materials": "{things}",
+   "setup": "{prep} | if child does not see well, let the hands go first and leave out the question about looking",
+   "ask": "ask: just by looking: {q} | then: how could we check with another sense? | child tries | what comes out: {ans} | ask: what did your {part} tell you that your eyes could not?",
+   "watch": [
+    {
+     "see": "thinks of a way and tries it",
+     "means": "may know that one sense can check another",
+     "next": "ask: where else could eyes be wrong?"
+    },
+    {
+     "see": "looks harder or longer",
+     "means": "looking is what most of us do first",
+     "next": "say: eyes have told us all they can. who else could help?"
+    },
+    {
+     "see": "knew it before checking",
+     "means": "may have met this before",
+     "next": "ask: how did you know? then let child set up a trick for you"
+    },
+    {
+     "see": "holds on to what the eyes said",
+     "means": "eyes are very convincing",
+     "next": "do it once more, slowly, eyes closed"
+    }
+   ],
+   "safety": "plastic, not glass | wipe up spills, empty the cup after | nothing heavy enough to hurt a foot"
+  },
+  {
+   "id": "taste-with-the-nose-shut",
+   "can": "blend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "two": "two kinds of smooth fruit yogurt"
+     },
+     {
+      "two": "vanilla yogurt and fruit yogurt, both smooth"
+     },
+     {
+      "two": "smooth applesauce and pureed pear"
+     }
+    ]
+   },
+   "materials": "a spoonful each of two soft foods child already eats: {two}",
+   "setup": "sitting at the table | child pinches own nose shut and breathes through the mouth; you never hold it | try the nose-pinch first with nothing in the mouth",
+   "ask": "say: close your eyes, nose shut. here is a small spoonful. swallow it first | when the mouth is empty ask: which one was it? | then: let go of your nose and breathe. what is it now? | taste of it stays in the mouth, so the change can still be noticed; if not, one more small spoonful with the nose open | usual result: hard to tell with the nose shut, easier when it opens; sweet or sour can still be tasted | ask: so what does your nose do when you eat? | answer: much of what we call taste is smell | then swap: child gives you a spoonful",
+   "watch": [
+    {
+     "see": "is not sure, then knows when the nose opens",
+     "means": "has felt that smell is part of it",
+     "next": "ask: what is food like when you have a cold?"
+    },
+    {
+     "see": "knows it at once with the nose shut",
+     "means": "one may be sweeter or smoother, or the nose was not quite shut",
+     "next": "say: something told you. was it sweet, sour, thick?"
+    },
+    {
+     "see": "does not like the nose shut, or cannot do it",
+     "means": "it feels odd",
+     "next": "stop; you do it, and child gives you the spoonful"
+    },
+    {
+     "see": "does not want to taste",
+     "means": "their choice",
+     "next": "child only smells the two, eyes closed"
+    }
+   ],
+   "safety": "soft, smooth food only, one small spoonful, sitting up: nothing to chew while the nose is shut | swallow before talking or laughing | child lets go of the nose at any time | stop if child coughs | not with a cold or a blocked nose | not for a child who has trouble with swallowing or breathing; not for one who does not yet eat smooth food easily or cannot yet breathe through the mouth when asked: let them smell the two foods instead | check allergies | taste only what the adult gives, never an unknown thing"
+  },
+  {
+   "id": "tell-me-so-i-can-find-it",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sense": [
+      "hands",
+      "hands and ears"
+     ]
+    },
+    "rows": [
+     {
+      "four": "a wooden spoon, a sock, an orange, a small empty box"
+     },
+     {
+      "four": "a sponge, a metal spoon, a plastic cup, a mitten"
+     },
+     {
+      "four": "an empty plastic bottle without its cap, a towel, a brush, a crumpled sheet of paper"
+     }
+    ]
+   },
+   "materials": "{four} | a bag or a box with a hole for a hand",
+   "setup": "show all four and name them | child picks one with a hand in the bag, while you look away | then child tells and you find",
+   "ask": "say: do not say its name or what it is for. tell me what your {sense} can tell you | you guess from the words alone; if two would fit, say so: it could be this or this, tell me more | then swap",
+   "watch": [
+    {
+     "see": "gives words that fit only one",
+     "means": "is thinking of what the listener needs",
+     "next": "use things that are more alike"
+    },
+    {
+     "see": "says: it is nice, or: I like it, or a word that fits two of the things",
+     "means": "a start",
+     "next": "say which two it could be, if two fit; ask for one more thing the hand notices"
+    },
+    {
+     "see": "says the name",
+     "means": "hard to keep back",
+     "next": "laugh; take another one"
+    },
+    {
+     "see": "shows with hands or makes the noise",
+     "means": "that tells too",
+     "next": "find it, and give the word: smooth, crinkly"
+    },
+    {
+     "see": "pulls it out to look",
+     "means": "wants to be sure",
+     "next": "fine; then hide it again and tell"
+    }
+   ],
+   "safety": "nothing small, sharp or breakable in the bag | paper or cloth bag, no plastic bags, not over the head"
+  },
+  {
+   "id": "news-from-inside",
+   "can": "inner",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "ready": "child stands near a wall",
+      "do": "stand on one foot, first with eyes open, then with eyes closed",
+      "q": "what tells you that you are tipping?",
+      "ans": "parts deep inside the ears notice tipping; eyes, feet and muscles help",
+      "five": "ears is a good answer: a part deep inside them notices tipping; eyes and feet help too | ask: what else tells you?"
+     },
+     {
+      "ready": "sit or stand with room for the arms",
+      "do": "close your eyes, stretch out one arm, then slowly touch your own nose",
+      "q": "how do you know where your hand is when you cannot see it?",
+      "ans": "muscles and joints tell the brain where the arm is",
+      "five": "say: your eyes were shut. what does your arm tell you?"
+     },
+     {
+      "ready": "sit together before a drink or a snack",
+      "do": "sit still and find out if you are thirsty or hungry",
+      "q": "how do you know?",
+      "ans": "the inside of the body tells the brain that it needs water or food",
+      "five": "a dry mouth is a good clue | ask: what does your belly tell you?"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "clear the floor | {ready}",
+   "ask": "do this: {do} | ask: {q} was it eyes, ears, nose, tongue or skin? | wait; any idea is good | answer: {ans} | say: people often count five senses; the body has more",
+   "watch": [
+    {
+     "see": "says one of the five",
+     "means": "it can be part of the answer, and it is the list child knows",
+     "next": "{five}"
+    },
+    {
+     "see": "says: I just know, or: my body",
+     "means": "that is close",
+     "next": "say: yes, something inside you tells your brain"
+    },
+    {
+     "see": "finds another one, such as needing the toilet or being tired",
+     "means": "has the idea",
+     "next": "start a list together"
+    },
+    {
+     "see": "wobbles, misses the nose, or is not thirsty at all",
+     "means": "all fine; nobody is testing that",
+     "next": "laugh, and go back to the question: what told you?"
+    }
+   ],
+   "safety": "stand close beside child, near a wall | clear floor, no socks on a smooth floor | child may open eyes at any time | food and drinks are never held back"
+  },
+  {
+   "id": "another-way-to-know",
+   "can": "people",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Ana does not see.",
+      "q": "how can Ana tell which of two shirts is the one she wants?",
+      "ways": "feel the cloth, the buttons or a sewn mark; ask a phone app",
+      "try": "close your eyes, sitting, and tell two shirts apart by feel"
+     },
+     {
+      "who": "Sam does not hear.",
+      "q": "how can Sam know that somebody is at the door?",
+      "ways": "a light that flashes, a phone that buzzes, a dog that comes to fetch him",
+      "try": "let a phone buzz in child's hand, or switch a lamp on and off as the doorbell"
+     },
+     {
+      "who": "Lee cannot smell.",
+      "q": "how can Lee find out if the milk is still good?",
+      "ways": "read the date, look for lumps, ask someone else to smell it; not by tasting: it can make you sick",
+      "try": "look at the milk and read the date together; nobody tastes it"
+     },
+     {
+      "who": "Mina does not see.",
+      "q": "how can Mina know that the cup is nearly full?",
+      "ways": "listen to the sound change, feel the weight, use a small beeper on the rim",
+      "try": "you pour cold water into a plastic cup; child listens, eyes closed, and says stop"
+     }
+    ]
+   },
+   "materials": "none | a toy, if child likes to act it out",
+   "setup": "tell it in an everyday voice: {who} | if child or someone at home lives like this, ask them first: they know best",
+   "ask": "ask: {q} | then: is there another way? | some ways people use: {ways} | say: not everyone does it the same way",
+   "watch": [
+    {
+     "see": "finds a way with another sense",
+     "means": "may see that there are many ways to find out",
+     "next": "try it out together for a minute: {try}"
+    },
+    {
+     "see": "says: somebody has to help",
+     "means": "help is one way, and people do much on their own",
+     "next": "ask: and when nobody is there?"
+    },
+    {
+     "see": "says they cannot know",
+     "means": "may never have met it",
+     "next": "tell one way, then ask for one more"
+    },
+    {
+     "see": "is sad for the person",
+     "means": "kind, and there is more to it",
+     "next": "say: it is one part of life; the person knows many ways and likes many things"
+    }
+   ],
+   "safety": "no blindfold; if child wants to try, eyes closed, sitting down | never taste food to find out if it is still good | cold water only"
+  }
+ ],
+ "left_out": {
+  "which body part goes with which sense, finding hidden things by a chosen sense, a slow snack": "covered by the-five-senses, a near copy of this topic: possible merge",
+  "touch all over the skin": "covered by skin-and-touch",
+  "smelling jars of unknown things": "smells are hard to name, and nobody should learn to sniff unknown things",
+  "a table of sweet, sour, salty and bitter tastes": "no child should be made to taste; five or so tastes are named in the lesson",
+  "screen task": "a screen has no smell, taste, touch or weight"
+ }
+}

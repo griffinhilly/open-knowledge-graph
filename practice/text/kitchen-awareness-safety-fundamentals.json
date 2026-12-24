@@ -1,0 +1,167 @@
+{
+ "title": "Spotting kitchen dangers",
+ "intro": "Your cook is learning to look before moving: what is hot, what is sharp and what is on the floor. Some dangers do not show, such as heat without a glow.",
+ "errors": {
+  "misses-the-hidden-one": {
+   "means": "Your cook may see a different danger, which can be there too, or may not see the hidden one.",
+   "next": "Ask, \"What would hurt first, and how?\""
+  },
+  "cool-by-look": {
+   "means": "Your cook may think hot things look hot.",
+   "next": "Say, \"A grown-up uses a dry mitt every time.\""
+  },
+  "grabs-first": {
+   "means": "Your cook may reach for the thing at once. Many people have that reflex.",
+   "next": "Practice with a wooden spoon: hands up, step back, let it fall."
+  },
+  "forgets-the-steam": {
+   "means": "Your cook may want to see what is inside.",
+   "next": "Practice with a cold pot."
+  },
+  "later-is-fine": {
+   "means": "Your cook may want to finish first.",
+   "next": "Ask, \"Who walks here next?\""
+  }
+ },
+ "tasks": {
+  "what-is-the-danger": {
+   "title": "What is the danger?",
+   "about": "This checks whether your cook can name the main danger of a thing in the kitchen, hidden ones too."
+  },
+  "the-safe-move": {
+   "title": "The safe move",
+   "about": "This checks whether your cook can pick the safe thing to do in a kitchen scene."
+  },
+  "five-second-look": {
+   "title": "The five-second look",
+   "materials": "Paper, a pencil and a clock.",
+   "setup": "Draw a simple kitchen: stove, sink, counter, a cabinet and the floor. Put in one thing that is wrong: {thing}. Lay the sheet face down.",
+   "say": "Say, \"Turn it over. Five seconds: hot, sharp, floor, overhead.\" Turn it back and ask, \"What is not right? What could happen?\" The answer is: {thing}. In a real kitchen a grown-up puts it right: {fix}. Then change places, and the cook draws one for you.",
+   "watch": [
+    {
+     "see": "Looks at stove, counter and floor in turn.",
+     "means": "Your cook may have a way of looking.",
+     "next": "Draw a fuller kitchen next time."
+    },
+    {
+     "see": "Finds something else that is wrong.",
+     "means": "Good: real kitchens have more than one.",
+     "next": "Ask, \"Whom would you tell?\""
+    },
+    {
+     "see": "Finds nothing.",
+     "means": "Your cook may be looking only at the middle.",
+     "next": "Go round the edge of the drawing with your eyes together."
+    }
+   ],
+   "safety": "This is paper only. In a real kitchen a child touches nothing that is wrong and tells a grown-up."
+  },
+  "open-it-away-from-you": {
+   "title": "Open it away from you",
+   "materials": "You need {pot}, empty and cold, and dry oven mitts.",
+   "setup": "Everything is cold. We pretend it is hot.",
+   "say": "Say, \"Show me how you open it, so that no steam gets to your face or arms.\" One good way: mitts on, face back, lift {edge} first, wait until the steam has gone, then take it off. Ask, \"Where do you put a hot, wet lid down?\" Then say, \"Now show it to me as if I were new here.\"",
+   "watch": [
+    {
+     "see": "Lifts the far side first, head back.",
+     "means": "Your cook may see where the steam goes.",
+     "next": "Ask, \"On which side must your other hand not be?\""
+    },
+    {
+     "see": "Lifts the near side.",
+     "means": "Your cook wants to see in.",
+     "next": "Put a hand where the steam would come and ask, \"Whose hand is that?\""
+    },
+    {
+     "see": "Leaves the mitts out, since it is cold.",
+     "means": "That is true today.",
+     "next": "Say, \"Hands learn what they do. Mitts every time.\""
+    }
+   ],
+   "safety": "Use cold things only for practice. With real steam, a grown-up opens the lid and a child stands back. Wet mitts let heat through, so use dry ones only. For a burn, get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in."
+  },
+  "the-claw": {
+   "title": "The claw",
+   "materials": "A cutting board on a damp cloth so that it does not slide, {food}, and a table knife with no teeth.",
+   "setup": "A grown-up is beside the cook and stays. The food lies on its flat side. If it has no flat side, a grown-up cuts one.",
+   "say": "Say, \"Make a claw: fingertips tucked under, thumb behind them. The flat of the knife leans on your knuckles. Cut slowly, slice by slice, and move the claw back.\" Ask, \"Where are your fingertips now?\" At the end: knife down, flat, blade away from you.",
+   "watch": [
+    {
+     "see": "The fingertips stay tucked in until the end.",
+     "means": "The hand may be learning it.",
+     "next": "Next time try another soft food."
+    },
+    {
+     "see": "The claw opens when the piece gets short.",
+     "means": "That happens to everyone.",
+     "next": "Stop there. Eat the short end."
+    },
+    {
+     "see": "Presses hard and saws.",
+     "means": "The food may be too firm.",
+     "next": "Choose a softer food."
+    },
+    {
+     "see": "Looks up while cutting.",
+     "means": "Someone spoke, perhaps.",
+     "next": "Say, \"Knife down first, then talk.\""
+    }
+   ],
+   "safety": "Use a table knife with no teeth and soft food only. A grown-up does all cutting with sharp knives. Check allergies. For a child under 4, serve food in small, soft pieces, sitting down. For a cut, put down what you hold, press a clean cloth on the cut and shout for a grown-up. If it bleeds heavily, call 911 at once, keep pressing, do not lift the cloth to look, and put more cloth on top."
+  },
+  "knife-on-the-move": {
+   "title": "Knife on the move",
+   "materials": "A wooden spoon and a clear floor.",
+   "setup": "The spoon plays the knife. The way is {job}.",
+   "say": "Say, \"Show me how a cook does it.\" Good ways: stop talking, tip down, arm close to the side, walk, and say \"knife behind you\". If someone else needs it, put it down flat, step back, and they pick it up. At the sink, set it beside the sink, never under the foam.",
+   "watch": [
+    {
+     "see": "Puts it down instead of handing it on.",
+     "means": "Your cook may see why two hands on one knife is a risk.",
+     "next": "Ask, \"What would you say to someone who grabs for it?\""
+    },
+    {
+     "see": "Holds it out by the handle or by the blade.",
+     "means": "Many people learned to do it that way.",
+     "next": "Say, \"On the table is safer.\""
+    },
+    {
+     "see": "Runs, or swings the arm.",
+     "means": "It is only a spoon, after all.",
+     "next": "Say, \"Your hand learns now what it will do when you are grown up.\""
+    },
+    {
+     "see": "Forgets to call out.",
+     "means": "Kitchens at home are quiet.",
+     "next": "Play it with three people passing each other."
+    }
+   ],
+   "safety": "Use a wooden spoon only. A grown-up carries real knives."
+  }
+ },
+ "lines": {
+  "hazard": "What is the main danger here? Tap one. Then tap the check mark.",
+  "hazard.burn": "It is hot, or hot steam comes out of it, even when it does not look hot.",
+  "hazard.cut": "It has a sharp edge, seen or unseen.",
+  "hazard.fall": "A foot can slide on it or catch on it, or the body can tip over.",
+  "hazard.wet": "Water carries heat fast, so a wet cloth lets the heat through to the hand.",
+  "safe-move.knife": "What do you do? Tap one. Then tap the check mark.",
+  "safe-move.knife.why": "Nobody can catch a falling knife safely. A floor can be mended.",
+  "safe-move.pot": "How should it be moved? Tap one. Then tap the check mark.",
+  "safe-move.pot.why": "Metal and stoneware can hold heat for a long time, and mitts cost nothing.",
+  "safe-move.sink": "What do you do? Tap one. Then tap the check mark.",
+  "safe-move.sink.why": "Foam hides sharp blades. A grown-up lets the water out first and keeps hands away from the blades.",
+  "safe-move.lid": "How should the lid come off? Tap one. Then tap the check mark.",
+  "safe-move.lid.why": "Steam rushes out on the open side, and it burns skin.",
+  "safe-move.spill": "What first? Tap one. Then tap the check mark.",
+  "safe-move.spill.why": "Someone may step on the oil while holding a hot pan. The burner goes off first, then the floor is wiped.",
+  "safe-move.sleeve": "What first? Tap one. Then tap the check mark.",
+  "safe-move.sleeve.why": "Loose cloth can catch fire or pull a pan down.",
+  "safe-move.handle": "What should happen? Tap one. Then tap the check mark.",
+  "safe-move.handle.why": "Somebody can bump it, and a small child can pull it down. A child does not reach over a hot stove, but tells a grown-up.",
+  "safe-move.high": "How do you get it? Tap one. Then tap the check mark.",
+  "safe-move.high.why": "A chair, a counter and a pull over the edge can all end in a fall or a bowl on the head.",
+  "safe-move.mitt": "What should the grown-up do? Tap one. Then tap the check mark.",
+  "safe-move.mitt.why": "Heat goes through wet cloth fast and makes steam in it."
+ }
+}

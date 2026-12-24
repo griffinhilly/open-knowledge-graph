@@ -27,59 +27,82 @@ status: validated
 Decimals extend the place value system to represent quantities less than one. Just as moving left multiplies by 10, moving right of the ones place divides by 10: the tenths place is 1/10, the hundredths place is 1/100. The decimal point separates the whole-number part from the fractional part. So 3.47 means 3 ones + 4 tenths + 7 hundredths. Decimals are fractions written in place-value notation -- 0.25 is simply 25/100 or 1/4. Students encounter decimals primarily through money (dollars and cents) and measurement.
 
 ## How It's Best Learned
-Start with money: $0.50 is 50 cents, half a dollar. Use base-ten blocks where the flat represents 1 whole, the rod represents 1 tenth, and the small cube represents 1 hundredth. Practice reading decimals aloud correctly ("three and forty-seven hundredths" not "three point four seven"), as proper reading reinforces place-value understanding.
+You need squared paper, a pencil and a measuring tape with centimeters.
+
+Draw a big square of 10 by 10 little squares and call it 1. One row is one tenth, 0.1, and one little square is one hundredth, 0.01. Shade four rows for 0.4. On another square, shade three rows and 7 little squares for 0.37. 0.4 is more, though it has fewer digits.
+
+While you learn, say decimals in tenths and hundredths. 0.47 is forty-seven hundredths, or 4 tenths and 7 hundredths. Zero point four seven is right too, but it hides the size.
+
+On the tape, find 1 meter 5 centimeters. It is 1.05 meters, not 1.5. Let the tape slide back slowly, away from faces.
+
+Money is a good example too: 3.47 dollars is 3 dollars, 4 dimes and 7 pennies. Prices always have two places, so also practice numbers of different length, such as 0.6 and 0.47.
+
+Write a number between 0.4 and 0.5, then one between that and 0.4. There is always one more.
+
+If you are stuck comparing, write a zero in the empty place. 0.6 is 0.60, and 60 hundredths are more than 47 hundredths.
 
 ## Common Misconceptions
-- Reading 0.47 as "point forty-seven" and treating it like the whole number 47 (thinking 0.47 > 0.6 because 47 > 6).
-- Thinking longer decimals are always larger (0.125 > 0.5 because 125 > 5).
-- Not connecting decimals to fractions.
+- You think the longer decimal is larger, so 0.47 beats 0.6 because 47 is more than 6. 0.6 is 60 hundredths. Young learners often start with this.
+- You think the shorter decimal is larger, so 0.3 beats 0.47 because tenths are larger than hundredths. 0.3 is 30 hundredths. A large Australian study found this one up to grade 10.
+- You read 0.3 and 0.03 as the same. They are 3 tenths and 3 hundredths, while 0.3 and 0.30 are the same.
+- You think nothing lies between 0.4 and 0.5. 0.45 does, and there are more.
+- You write 1 meter 5 centimeters as 1.5 meters. 5 centimeters are 5 hundredths, so it is 1.05.
+- You see decimals and fractions as different numbers. 0.25 and 1/4 are the same number.
 
 ## Questions
 
 ```yaml
-- question: "A student compares 0.47 and 0.6 and concludes that 0.47 is larger because 47 is greater than 6. What error is the student making?"
+- question: "Someone says 6.68 is more than 6.9, because 68 is more than 9. What went wrong?"
   type: multiple-choice
   options:
-    - "The student should add a zero to get 0.60 first, then compare"
-    - "The student is treating the decimal digits as whole numbers instead of reading them by place value (0.47 = 47/100; 0.6 = 60/100)"
-    - "The student needs to convert both to percentages before comparing"
-    - "The student forgot that numbers after the decimal point count in reverse order"
+    - "They compared the tenths and forgot the hundredths"
+    - "They read the digits after the point as whole numbers"
+    - "They forgot to write a zero in front of the point"
+    - "They read the digits after the point from right to left"
   answer: 1
-  explanation: "0.47 means 47 hundredths (47/100), and 0.6 means 6 tenths (60/100). Written with a common denominator, 47/100 < 60/100, so 0.6 is greater. The student's error is treating '.47' and '.6' as bare whole numbers (47 vs 6) rather than reading them by their place values. Reading decimals correctly — 'forty-seven hundredths' vs 'six tenths' — immediately reveals that 60 hundredths beats 47 hundredths."
+  explanation: "6.68 is 6 and 68 hundredths. 6.9 is 6 and 9 tenths, the same as 6 and 90 hundredths. 90 hundredths are more than 68 hundredths, so 6.9 is more. The number of digits does not tell the size."
 
-- question: "Which of the following correctly expresses the value of the decimal 0.3?"
+- question: "What does the 6 mean in 2.6?"
   type: multiple-choice
   options:
-    - "3 hundredths, or 3/100"
-    - "30 tenths, or 30/10"
-    - "3 tenths, or 3/10"
-    - "0.3 is a unique type of number that cannot be written as a fraction"
+    - "6 hundredths, or 6/100"
+    - "60 tenths, or 60/10"
+    - "6 tenths, or 6/10"
+    - "6 ones, or 6/1"
   answer: 2
-  explanation: "The first digit after the decimal point is the tenths place — it represents how many tenths you have. So 0.3 = 3/10, three tenths. Students who say '3 hundredths' are confusing the tenths place (first after the decimal) with the hundredths place (second after the decimal). Reading the decimal aloud correctly — 'three tenths' — forces you to say the denominator, which builds accurate place value understanding."
+  explanation: "The first place after the point is for tenths, so the 6 means 6 tenths. 6 hundredths is 0.06, 60 tenths is 6, and 6 ones is 6 as well."
 
-- question: "The decimal 0.25 and the fraction 1/4 represent exactly the same quantity."
+- question: "0.25 and 1/4 are the same number."
   type: true-false
   answer: true
-  explanation: "True. 0.25 = 25/100. Simplifying: 25/100 ÷ 25/25 = 1/4. Decimals and fractions are not two different types of numbers — they are two different notations for the same quantities. Every terminating decimal can be written as a fraction with a power-of-ten denominator. Recognizing this connection is essential for comparing, adding, and making sense of decimal arithmetic."
+  explanation: "True. 0.25 is 25 hundredths, or 25/100. Divide the top and the bottom by 25 and you get 1/4. With money, 4 quarters make 1 dollar, and one quarter is 0.25 dollars. A decimal and a fraction can be two ways to write one number."
 
 - question: "A decimal with more digits after the decimal point always represents a larger number than one with fewer digits."
   type: true-false
   answer: false
-  explanation: "False. 0.125 has three decimal places, but it equals 125/1000 = 1/8, which is less than 0.5 (= 1/2). More digits do not mean a larger value — place value determines size. This is exactly the misconception the Explainer warns about: treating 0.125 as 'bigger' because 125 > 5 ignores what those digits actually represent (125 thousandths vs 500 thousandths)."
+  explanation: "False. 0.125 has three decimal places, but it equals 125/1000 = 1/8, which is less than 0.5 (= 1/2). More digits do not mean a larger value — place value determines size. As whole numbers, 125 is more than 5, but here the digits stand for 125 thousandths and 500 thousandths."
 
-- question: "Explain why reading '0.47' as 'forty-seven hundredths' rather than 'point four seven' helps you correctly compare it to 0.6."
+- question: "Which helps you more to compare 6.68 and 6.9: saying 'six point six eight' or saying 'six and sixty-eight hundredths'? Why?"
   type: short-answer
-  answer: "Reading '0.47' as 'forty-seven hundredths' tells you the denominator is 100, giving you 47/100. Reading '0.6' as 'six tenths' gives you 6/10 = 60/100. Now both fractions share the same denominator, and it's obvious that 47/100 < 60/100. The verbal reading forces you to name the place value, which is all the information you need to compare accurately."
-  explanation: "This is the deepest practical implication of decimals-as-fractions. When you read decimals as bare digits ('point four seven'), you lose the denominator information. When you read them as fractions out loud, you immediately see that the comparison is 47 hundredths vs 60 hundredths — and 47 < 60 is obvious. The verbal habit encodes the mathematical relationship. This same habit prevents errors in ordering decimals, adding and subtracting them, and later in understanding decimal multiplication."
+  answer: "Six and sixty-eight hundredths, because it names the size of the parts. 6.9 is six and nine tenths, or six and ninety hundredths. 68 hundredths are less than 90 hundredths, so 6.9 is more."
+  explanation: "'Six point six eight' is a right way to say it, but it gives only the digits. With the name of the place, you can turn both into hundredths and compare."
 ```
 
 ## Explainer
 
-You already understand **place value** for whole numbers: each position in a number is worth ten times more than the position to its right. Ones, tens, hundreds, thousands — each step left multiplies by 10. The **decimal point** simply extends that pattern in the other direction. Each step right of the decimal point *divides* by 10: tenths (1/10), hundredths (1/100), thousandths (1/1000), and so on. The system is symmetric around the ones place. There is nothing new to memorize — the same base-ten logic you already know keeps on going past the point.
+You know places in whole numbers. In 222, the left 2 is worth 200, the middle one 20 and the last one 2. Each step to the right makes a digit worth ten times less.
 
-This means decimals are fractions in disguise — and you already know fractions too. The number 0.3 is not some mysterious new object; it is 3/10, three tenths. The number 0.47 is 47/100, forty-seven hundredths. Reading a decimal correctly forces you to say the denominator: "three tenths," "forty-seven hundredths." This is not just formality — it is exactly why 0.47 is *less* than 0.6. Written as fractions: 47/100 vs 6/10 = 60/100. Now it is obvious that 47/100 < 60/100. Students who read "point six" and "point forty-seven" as bare digits get confused; students who read "six tenths" and "forty-seven hundredths" almost never do.
+The point marks where the ones end. The steps go on after it: tenths, hundredths, thousandths. In 2.222, the digits are worth 2, 2 tenths, 2 hundredths and 2 thousandths. Ten tenths make 1. Ten hundredths make 1 tenth, and 10 thousandths make 1 hundredth.
 
-Money gives you the most familiar example. You have been reading dollars and cents for years. $3.47 means 3 whole dollars, 4 dimes (tenths of a dollar), and 7 pennies (hundredths of a dollar). You already knew that 47 cents is less than 50 cents, which is half a dollar — you were reasoning about decimal place value without realizing it. Now you are just learning the formal notation that describes what you intuitively understand about coins.
+The place gives you the fraction. In 2.6 the 6 means 6/10. In 2.06 it means 6/100, and in 2.006 it means 6/1000.
 
-The deepest idea here is that decimals and fractions are not two different kinds of numbers — they are two different notations for the same quantities. Every terminating decimal can be written as a fraction with a power-of-ten denominator, and vice versa. 0.25 = 25/100 = 1/4. This connection will be central when you start comparing, adding, and multiplying decimals. When in doubt about whether a decimal relationship makes sense, convert to a fraction and check your intuition against what you already know.
+When you say a decimal, the word 'and' stands for the point. 6.8 is six and eight tenths. 6.08 is six and eight hundredths. 0.68 is sixty-eight hundredths. It is also 6 tenths and 8 hundredths, because 6 tenths are 60 hundredths.
+
+The 0 in 6.08 holds the empty tenths place. Without it, the 8 would slide into the tenths and you would have 6.8. A zero at the very end, after the point, changes nothing: 9.0 is 9, and 6.80 is 6.8. Without a point it does: 9 and 90 differ.
+
+To compare, go place by place from the left. Stop at the first place that differs. In 6.18 and 6.5 the ones match, and 1 tenth is less than 5 tenths, so 6.5 is more. In 0.86 and 0.864, the empty thousandths place counts as 0. 4 is more than 0, so 0.864 is more. 6.9 is more than 6.168, though it has fewer digits.
+
+You can write a fraction with a point. 1/4 is 25/100, so it is 0.25. 3/4 is 75/100, so it is 0.75. Same number, two ways to write it.
+
+Try it: put 6.8, 6.79 and 6.805 in order. Answer: 6.79, 6.8, 6.805.
 

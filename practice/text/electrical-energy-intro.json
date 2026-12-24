@@ -1,0 +1,160 @@
+{
+ "title": "Electrical energy",
+ "intro": "Your child is learning that an electric current carries energy from a source to a device. The energy always comes from another form first, and the device turns it into light, motion, sound or warmth.",
+ "errors": {
+  "mixes-the-forms": {
+   "means": "Your child may be naming another form, since many devices give more than one.",
+   "next": "Ask, \"What did people buy it for?\""
+  },
+  "made-from-nothing": {
+   "means": "Your child may think the energy comes from the outlet or battery itself, because the source is out of sight.",
+   "next": "Ask, \"And where did that get it?\""
+  },
+  "energy-is-gone": {
+   "means": "Your child may think the energy is used up and gone. People say so every day.",
+   "next": "Ask, \"Is the lamp warm? Where does the light end up?\""
+  },
+  "current-is-energy": {
+   "means": "Your child may take current, charge and energy for one thing, since one word, electricity, is used for all.",
+   "next": "Ask, \"What comes back to the battery, and what does not?\""
+  },
+  "only-the-wanted-form": {
+   "means": "Your child may be forgetting the warmth nobody asked for, because we look at what a device is for.",
+   "next": "Ask, \"What does a computer have a fan for?\""
+  },
+  "off-still-flows": {
+   "means": "Your child may think a switched-off device goes on using as much, since the plug is still in.",
+   "next": "Ask, \"Is the loop whole?\""
+  },
+  "not-so-dangerous": {
+   "means": "Your child may take outlets, cords or power lines for harmless, since nothing can be seen.",
+   "next": "Say, \"Never test it. Ask a grown-up.\""
+  }
+ },
+ "lines": {
+  "dev": "What is it mainly made to turn electrical energy into? Tap one. Then tap the check mark.",
+  "dev.w": "People use it because it gets hot or warm.",
+  "dev.l": "People use it because it shines.",
+  "dev.m": "A motor turns or moves something.",
+  "dev.s": "People use it because you can hear it.",
+  "dev.lamp": "It shines too, but people hang it up to keep the chicks warm.",
+  "ee.battery": "Where did the electrical energy come from? Tap one. Then tap the check mark.",
+  "ee.battery.why": "Chemical energy is changed into electrical energy while the light is on.",
+  "ee.outlet": "Where was the energy before that? Tap one. Then tap the check mark.",
+  "ee.outlet.why": "Power plants change other energy into electrical energy, and wires bring it.",
+  "ee.order": "What is in between? Tap one. Then tap the check mark.",
+  "ee.order.why": "Moving water turns the wheel. The wheel drives the generator, and wires carry the energy.",
+  "ee.fan": "What happens to the room? Tap one. Then tap the check mark.",
+  "ee.fan.why": "All the energy ends up as warmth. A fan cools people because moving air dries and cools skin.",
+  "ee.phone": "What does that show? Tap one. Then tap the check mark.",
+  "ee.phone.why": "Most goes into the battery as chemical energy, and some becomes warmth. If it gets hot, a grown-up unplugs it.",
+  "ee.back": "What does not come back? Tap one. Then tap the check mark.",
+  "ee.back.why": "The charges go round. The energy goes one way.",
+  "ee.off": "How much energy does the lamp turn into light? Tap one. Then tap the check mark.",
+  "ee.off.why": "A switch opens the loop. Some other devices do take a little while they wait.",
+  "ee.solar": "Why does the pump stand still? Tap one. Then tap the check mark.",
+  "ee.solar.why": "A panel stores nothing. For the night you need a battery or another source.",
+  "ee.line": "What do you do? Tap one. Then tap the check mark.",
+  "ee.line.why": "Electricity in a power line can kill, also through a string or a stick. The grown-up calls the power company.",
+  "ee.sock": "Why is that so dangerous? Tap one. Then tap the check mark.",
+  "ee.sock.why": "Metal and the body both carry current. Call a grown-up at once. Never touch a person who is touching electricity: stay back, shout for a grown-up and call 911.",
+  "ee.bulbs": "Which bulb needs less energy? Tap one. Then tap the check mark.",
+  "ee.bulbs.why": "The old bulb turns most of its energy into warmth nobody wants.",
+  "ee.dead": "What happened to the battery's energy? Tap one. Then tap the check mark.",
+  "ee.dead.why": "The chemicals in the battery changed. Their energy became motion, sound or light, and warmth in the end."
+ },
+ "tasks": {
+  "what-is-it-made-for": {
+   "title": "What is it for?",
+   "about": "This checks whether your child can say what a device is made to turn electrical energy into."
+  },
+  "where-from-where-to": {
+   "title": "Where from, where to?",
+   "about": "This checks whether your child can follow energy from its source to a device and beyond."
+  },
+  "energy-walk": {
+   "title": "Energy walk",
+   "materials": "Paper and a pencil.",
+   "setup": "Together, go round {room}, or remember it. Only look and listen. Your child touches, plugs in and switches nothing for this.",
+   "say": "Say, \"Find five things that run on electrical energy. What is each one for: light, warmth, motion, sound? What else comes out that nobody wanted?\" Ask, \"Now, {q}\" Some answers: {ans}. Ask, \"Which one could you do without for a week?\"",
+   "watch": [
+    {
+     "see": "Names the warmth from a screen or a motor.",
+     "means": "Your child looks past what the thing is for.",
+     "next": "Ask, \"Where does that warmth go?\""
+    },
+    {
+     "see": "Names things with a battery too, such as a clock or a remote.",
+     "means": "That is electrical energy without a cord.",
+     "next": "Ask, \"Where does the battery get its energy?\""
+    },
+    {
+     "see": "Says a stove or water heater that runs on gas.",
+     "means": "These are easy to mix up.",
+     "next": "Ask, \"Where does its warmth come from?\" It comes from burning gas. It may have an electric clock or lighter."
+    },
+    {
+     "see": "Says nothing else comes out.",
+     "means": "The unwanted warmth is hard to see.",
+     "next": "Hold your own hand near the back of a TV or a charger that has been on for an hour, and tell your child what you feel."
+    }
+   ],
+   "safety": "No hands on outlets, plugs, cords, bulbs or hot devices, and no wet hands near anything electric: electricity from an outlet can kill. If a cord is broken or gets hot, your child tells you and does not touch it.",
+   "values": {
+    "the street outside, from the sidewalk": "the street outside, staying on the sidewalk"
+   }
+  },
+  "the-long-way-to-the-lamp": {
+   "title": "The long way round",
+   "materials": "Slips of paper and a pen.",
+   "setup": "Write one step on each slip and shuffle them. This is the right order: {steps}.",
+   "say": "Say, \"Lay them in order, from where the energy starts to where it ends.\" Then say, \"Read them to me as a story.\" Ask, \"Which form of energy is at each step: light, motion, stored, electrical or warmth?\" Answer: {ans}. Ask, \"What could go before the first slip? What comes after the last?\"",
+   "watch": [
+    {
+     "see": "Says it ends as warmth in the room.",
+     "means": "Your child follows it to the end.",
+     "next": "Ask, \"Can we get it back?\" Hardly, since it is spread too thin."
+    },
+    {
+     "see": "Begins at the outlet.",
+     "means": "That is the part of the way one can see.",
+     "next": "Ask, \"What is behind the wall, and behind the town?\""
+    },
+    {
+     "see": "Changes two slips round and gives a reason.",
+     "means": "There is something here to talk through.",
+     "next": "Ask, \"What must be there before this can happen?\""
+    }
+   ]
+  },
+  "an-evening-without-power": {
+   "title": "An evening without power",
+   "materials": "Paper and a pencil.",
+   "setup": "Pretend that the power goes out at {time} and stays off until morning.",
+   "say": "Ask, \"What stops working? What still works, and where does its energy come from?\" Say, \"Make a plan for {need} without an outlet.\" Some ideas: {ans}. Ask, \"Which energy did we use in place of electrical energy?\" Then ask, \"What will you miss most? What would you not miss?\"",
+   "watch": [
+    {
+     "see": "Names the source for each thing that still works.",
+     "means": "Your child sees that energy must come from somewhere.",
+     "next": "Ask, \"How long will that last?\""
+    },
+    {
+     "see": "Says the phone still works.",
+     "means": "That is right, until its battery is empty.",
+     "next": "Ask, \"What is it storing? Would you use it for games or keep it for calls?\""
+    },
+    {
+     "see": "Wants candles or a camp stove.",
+     "means": "Many families think of that.",
+     "next": "Say, \"Fire is for grown-ups only. What gives light without fire?\""
+    },
+    {
+     "see": "Is afraid of the dark or of a power cut.",
+     "means": "That can be so.",
+     "next": "Stop pretending, and look together at where the flashlight is."
+    }
+   ],
+   "safety": "This is thinking and planning only, and nobody switches off the power. No candles or fire by a child. Never use a grill, camp stove or generator inside a home, a garage or on a porch. A generator goes outdoors, 20 feet or more from the house. All of these give off a gas that has no smell and can kill."
+  }
+ }
+}

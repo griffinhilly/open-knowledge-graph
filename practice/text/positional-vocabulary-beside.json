@@ -1,0 +1,180 @@
+{
+ "title": "Beside and next to",
+ "intro": "Your child is learning that beside, or next to, means close by at the side of something, on the left or the right. On, in and under are other places, even when the two things touch.",
+ "errors": {
+  "opposite-place": {
+   "means": "Your child may know up and down but not which word is which.",
+   "next": "Say both words in one turn, with a hand above and then below your chin."
+  },
+  "another-place": {
+   "means": "The word may be new, or may only mean \"near\" to your child.",
+   "next": "Stand beside something, then hold a hand above and below it, naming each."
+  }
+ },
+ "tasks": {
+  "both-sides": {
+   "title": "Two sides to stand",
+   "materials": "You need {anchor}.",
+   "setup": "Clear the floor all around {anchor}. Keep your hands and eyes still so they give no hints.",
+   "say": "\"Go and {how} {word} it.\" Then, \"Show me another place {word} it.\" Right places are {right}.",
+   "watch": [
+    {
+     "see": "Goes to one side, then to another.",
+     "means": "Your child may know that more than one side counts.",
+     "next": "Let your child send you beside it, then to a new place."
+    },
+    {
+     "see": "Comes back to the same side.",
+     "means": "Your child may think only one side is right.",
+     "next": "Take that side yourself and ask, \"Where else could you go?\""
+    },
+    {
+     "see": "{ms}",
+     "means": "{mm}",
+     "next": "{mn}"
+    },
+    {
+     "see": "Gets on it or in it.",
+     "means": "Your child may be doing the usual thing with it.",
+     "next": "Say the word for that place, then \"beside,\" moving each time."
+    }
+   ],
+   "safety": "Use a sturdy chair, and no standing on it.",
+   "values": {
+    "a big cushion on the floor": "a big floor cushion",
+    "to the left or the right of it, close by": "close by, to its left or its right",
+    "any side of it, close by: it has no front or back": "close by on any side, since it has no front or back",
+    "goes in front of it or behind it": "Goes in front of it or behind it.",
+    "stands far away from it": "Stands far away from it.",
+    "may hear the word as near | many people would call this next to": "Your child may hear the word as \"near.\" Many people would call this next to.",
+    "may hear the word as somewhere over there": "Your child may hear the word as \"somewhere over there.\"",
+    "stand shoulder to shoulder: this is beside; the chair has two sides like you": "Stand shoulder to shoulder and say, \"This is beside.\" The chair has two sides, like you.",
+    "close enough to touch: now you are beside it": "Say, \"Close enough to touch. Now you are beside it.\""
+   }
+  },
+  "still-touching": {
+   "title": "Touching but moved",
+   "materials": "These two things: {thing} and {anchor}.",
+   "setup": "Put the {anchor} on the table or floor and give your child the {thing}. Keep your hands and eyes still.",
+   "say": "\"Put the {thing} beside the {anchor}, touching it.\" Then, \"Keep them touching. Make it not beside.\" Then, \"Where is it now?\" There are many answers, such as {eg}.",
+   "watch": [
+    {
+     "see": "Does both and names the new place.",
+     "means": "Your child may tell beside apart from other places that touch.",
+     "next": "Ask for one more place that is not beside."
+    },
+    {
+     "see": "Puts it in the {anchor} for beside.",
+     "means": "Your child may be doing the usual thing.",
+     "next": "Say \"in,\" then \"beside,\" moving it each time."
+    },
+    {
+     "see": "Slides it around to another side of the {anchor}.",
+     "means": "It is still side by side. Your child may know that every side counts.",
+     "next": "Ask for a place higher up or lower down."
+    },
+    {
+     "see": "Moves it away from the {anchor}.",
+     "means": "It is right that it is not beside now. The part about touching was missed.",
+     "next": "Try again and ask for them to stay touching."
+    }
+   ],
+   "safety": "Use a block too big to swallow. The cup and bowl should be empty and unbreakable."
+  },
+  "build-what-i-say": {
+   "title": "Tell me where",
+   "materials": "Two of each of these: {a}, {b}, {c}. A big cardboard box to stand up as a wall.",
+   "setup": "Sit on either side of the wall, each with one {a}, one {b} and one {c}. The wall should be high enough that neither of you sees the other's things.",
+   "say": "\"Put your three things down. Put one {word} another. Now tell me where each one goes.\" Do just what you are told, then lift the wall and compare. You can ask, \"Where does the {b} go?\"",
+   "watch": [
+    {
+     "see": "Uses \"beside\" or \"next to,\" and other place words.",
+     "means": "Your child may be able to put places into words.",
+     "next": "Swap, so you tell and your child builds."
+    },
+    {
+     "see": "Says \"here\" or \"there,\" or points.",
+     "means": "Your child may know the place and not have the words yet.",
+     "next": "Say, \"I can't see your finger. Is it on, in or beside?\""
+    },
+    {
+     "see": "Names the things only.",
+     "means": "Your child may be halfway there.",
+     "next": "Ask, \"Where is it, compared with the {a}?\""
+    },
+    {
+     "see": "Tells it well, but your copy has it on the other side.",
+     "means": "This is not a mistake, because beside can be either side.",
+     "next": "Ask what you could say to make them match."
+    }
+   ],
+   "safety": "Use a block too big to swallow, a cup and bowl that will not break, and a light wall that hurts nobody if it falls."
+  },
+  "who-is-beside": {
+   "title": "Neighbors in a row",
+   "materials": "These three things: {l}, {m} and {r}.",
+   "setup": "Make a row with a hand's width between things. From left to right as your child sees it: {l}, {m}, {r}.",
+   "say": "\"What is beside the {m}?\" Wait, then ask, \"Anything else?\" Then, \"What is beside the {l}?\" Wait, then ask, \"Anything else?\" Only if your child named just the {m}, ask, \"How do you know the {r} is not beside it?\" The {m} has two neighbors, the {l} and the {r}. The {l} has only the {m}, because the {m} is in between.",
+   "watch": [
+    {
+     "see": "Names two for the middle and only one for the end.",
+     "means": "Your child may know a thing can have two neighbors, with no jumping over.",
+     "next": "Ask your child to move one so the {r} is beside the {l}."
+    },
+    {
+     "see": "Names one for the middle and stops.",
+     "means": "Your child may think a thing has one neighbor.",
+     "next": "Touch its other side and ask, \"And what is here?\""
+    },
+    {
+     "see": "Says the {r} is beside the {l}.",
+     "means": "Your child may hear \"beside\" as \"in the same row.\"",
+     "next": "Put a finger between them and ask, \"What is in the way?\""
+    },
+    {
+     "see": "Points without words.",
+     "means": "Your child may know it.",
+     "next": "Say it in words and let your child fix any mistake."
+    }
+   ]
+  },
+  "neighbor-hunt": {
+   "title": "Neighbor hunt",
+   "materials": "Nothing to gather.",
+   "setup": "Go where you can both see {ref}. Check first that something is beside it. Many answers are right.",
+   "say": "\"What can you find {word} {ref}?\" Then let your child ask you. After that, \"What else could we put {word} it?\"",
+   "watch": [
+    {
+     "see": "Names things at the side of it, also higher up, such as a picture or a window.",
+     "means": "Your child may be using the word in new places.",
+     "next": "Ask what is beside that, and beside that, to make a chain."
+    },
+    {
+     "see": "Names things on it, under it or far from it.",
+     "means": "Your child may hear the word as \"near\" or \"in the same place.\"",
+     "next": "Ask, \"Is it at the side, or somewhere else?\""
+    },
+    {
+     "see": "Names something in front of it or behind it.",
+     "means": "That is not wrong, since many people call it next to.",
+     "next": "Stand shoulder to shoulder and say this is the clearest beside. Ask, \"What is at its side like that?\""
+    },
+    {
+     "see": "Names things on one side only.",
+     "means": "Your child may be looking from one spot.",
+     "next": "Walk to the other side together."
+    },
+    {
+     "see": "Goes and stands beside it.",
+     "means": "That is a good answer with the body.",
+     "next": "Say, \"You are beside {ref}.\""
+    }
+   ],
+   "safety": "Outside, stay away from traffic. Watch fingers near doors. No climbing."
+  },
+  "pick-the-place": {
+   "title": "Pick the picture",
+   "about": "This checks whether your child can hear \"beside,\" \"above\" or \"below\" and pick the picture that fits."
+  }
+ }
+}

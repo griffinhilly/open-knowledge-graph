@@ -1,0 +1,205 @@
+{
+ "topic": "long-and-short-sounds",
+ "understand": {
+  "length": "long and short = how much time a sound lasts",
+  "separate": "long does not mean loud or slow | a quiet sound can last a long time",
+  "control": "a player or singer can choose when a sound stops",
+  "body": "some things ring on after one tap, some stop at once"
+ },
+ "can": {
+  "trace": {"claim": "recognize", "does": "shows how long a sound lasts while hearing it"},
+  "hold": {"claim": "produce", "does": "makes a sound long or short on purpose"},
+  "find": {"claim": "transfer", "does": "gets a long and a short sound out of one thing"},
+  "pattern": {"claim": "produce", "does": "copies the order of long and short sounds"},
+  "tell": {"claim": "recognize", "does": "tells which of two sounds lasts longer or shorter"}
+ },
+ "errors": {
+  "picks-longer-always": {"looks": "picks the longer sound even when asked for the shorter", "suggests": "may not know the word shorter yet | does not show that your child cannot hear a difference", "next": "make tiny short sounds together: beep, pop, and say short"},
+  "picks-shorter-always": {"looks": "picks the shorter sound even when asked for the longer", "suggests": "may not know the word longer yet | does not show that your child cannot hear a difference", "next": "hold a hum together and say long while it lasts"},
+  "mixed-up": {"looks": "picks the opposite of what was asked, again and again", "suggests": "may hear the two sounds well and have the words longer and shorter the wrong way round", "next": "one long hum, one short hum, name each"},
+  "follows-the-loudness": {"looks": "picks by loudness and not by length", "suggests": "may be mixing up length and loudness", "next": "hum long and quiet, then short and loud"}
+ },
+ "tasks": [
+  {
+   "id": "line-while-it-lasts",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sound": [
+      "a hum",
+      "\"shhh\"",
+      "\"oooo\""
+     ],
+     "trace": [
+      "draw a line on paper",
+      "walk a toy along the table",
+      "move a finger along your arm"
+     ],
+     "loud": [
+      "all equally loud",
+      "the long ones quiet and the short ones louder"
+     ]
+    }
+   },
+   "materials": "for showing the length: {trace}",
+   "setup": "child gets ready to start | adult hides mouth behind a hand or a book, so ears do the work",
+   "ask": "say: go while you hear it, stop when it stops | adult makes {sound} four times, such as long, short, short, long | loudness: {loud} | the task for child: {trace} | look at when child stops, not at how far the line went",
+   "watch": [
+    {"see": "starts and stops with the sound, long or short", "means": "may be following the length", "next": "child makes the sounds, adult draws"},
+    {"see": "same length every time", "means": "may be enjoying the movement, or copying the first one", "next": "one very long sound, then one tiny one"},
+    {"see": "goes on after the sound has stopped", "means": "stopping is often harder than starting", "next": "lift the hand together at the end"},
+    {"see": "stops early in a quiet long sound", "means": "quiet may count as finished for now", "next": "same loudness for all, then try quiet again"}
+   ],
+   "safety": "crayon on paper; no small toys for a child who mouths things"
+  },
+  {
+   "id": "open-and-shut",
+   "can": "hold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sound": [
+      "\"moo\"",
+      "\"beep\"",
+      "\"la\"",
+      "a hum"
+     ],
+     "sign": [
+      "open your arms wide and then shut them",
+      "hold a hand up and then drop it",
+      "open a book and then close it"
+     ]
+    }
+   },
+   "materials": "voices | something for the signal: {sign}",
+   "setup": "the sound lasts from the first part of the signal to the last",
+   "ask": "the signal is to {sign} | adult makes {sound} from the first part of the signal to the last | child gives the signals first and adult makes the sound | then swap: child makes the sound | mix long and very short | ask child for a long one with no signal, then a short one",
+   "watch": [
+    {"see": "makes a long one and a short one with no signal", "means": "may be choosing the length", "next": "try a middle one"},
+    {"see": "louder, not longer", "means": "long and loud may go together for now", "next": "long and very quiet, like a sleepy sound"},
+    {"see": "many short sounds in a row for a long one", "means": "may mean a lot of sound, or be short of breath", "next": "breathe in together, then one sound only"},
+    {"see": "gives signals, does not want to sing", "means": "leading can show the idea too", "next": "keep child as leader: do the signals make long and short?"}
+   ],
+   "safety": "a few long sounds, then a rest | stop if child feels dizzy"
+  },
+  {
+   "id": "one-thing-two-lengths",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a table top",
+      "tip": "one tap is short, and rubbing with a flat hand can go on and on"
+     },
+     {
+      "thing": "a metal pot lid held by its knob",
+      "tip": "one tap may ring on, and a hand laid on the metal stops it"
+     },
+     {
+      "thing": "a zipper on a coat or bag",
+      "tip": "a tiny tug is short, and a slow pull is longer"
+     },
+     {
+      "thing": "a sheet of paper",
+      "tip": "one flick is short, and slow crumpling is longer"
+     }
+    ]
+   },
+   "materials": "{thing} | for the lid, a wooden spoon",
+   "setup": "put {thing} where child can try it | adult knows one way: {tip} | do not show it yet",
+   "ask": "say: can you find a short sound in this? now a long one | child tries things out | if stuck, adult shows one way and child finds another | then ask: how did you make it stop?",
+   "watch": [
+    {"see": "finds a short one and a long one, and shows which is which", "means": "may be using length on purpose", "next": "try another thing in the room"},
+    {"see": "makes many quick sounds and calls it long", "means": "a long time of sounds is a fair idea of long", "next": "ask for one sound that does not stop"},
+    {"see": "makes loud and quiet ones", "means": "may be mixing up long and loud, or just exploring", "next": "adult copies one softly: is it long now?"},
+    {"see": "plays, does not answer", "means": "the hands are busy, which is fine", "next": "adult says long or short as each sound comes"}
+   ],
+   "safety": "tap softly, not near ears | mind fingers and skin in the zipper"
+  },
+  {
+   "id": "long-short-pattern",
+   "can": "pattern",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sound": [
+      "\"la\"",
+      "\"doo\"",
+      "a hum"
+     ],
+     "pattern": [
+      "long, short, short",
+      "short, short, long",
+      "long, short, long",
+      "short, long, short"
+     ]
+    }
+   },
+   "materials": "voices",
+   "setup": "sit facing each other",
+   "ask": "adult sings {sound} in this order: {pattern} | twice, with a small gap between sounds | child sings it back | the order counts, not the speed or the tune | then child makes one for adult to copy",
+   "watch": [
+    {"see": "same order of long and short", "means": "may be holding the pattern in mind", "next": "add one more sound"},
+    {"see": "right number of sounds, all the same length", "means": "may have heard how many, not yet how long", "next": "draw it: a line for long, a dot for short"},
+    {"see": "sings on and on", "means": "the stop may be hard", "next": "two sounds only: long, short"},
+    {"see": "own pattern has long and short, copying does not", "means": "can make the lengths | remembering a pattern is a separate skill", "next": "copy the child patterns for a while"}
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-lengths-far",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "soundPair",
+   "params": {
+    "by": "length",
+    "ratio": 3
+   },
+   "items": 8,
+   "note": "two sounds, one after the other, on a phone or tablet | loudness changes a little by chance and is not the clue | wrong answers may come from the words, the tapping or a tired moment | they do not show what your child can hear | play the card games first | keep the volume low, no earbuds | one sound lasts three times as long as the other"
+  },
+  {
+   "id": "two-lengths-closer",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "soundPair",
+   "params": {
+    "by": "length",
+    "ratio": 2
+   },
+   "items": 10,
+   "note": "two sounds, one after the other, on a phone or tablet | loudness changes a little by chance and is not the clue | wrong answers may come from the words, the tapping or a tired moment | they do not show what your child can hear | play the card games first | keep the volume low, no earbuds | one sound lasts twice as long as the other, so this is harder"
+  }
+ ],
+ "left_out": {
+  "when has a ringing sound gone": "covered by sound and silence",
+  "long and quiet against short and loud, by voice": "covered by loud and quiet",
+  "long lines and bars on a screen": "a picture of length lets child answer by eye",
+  "note names": "belongs with later music topics"
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "title": "Instrument families",
+ "intro": "Your child is learning to sort instruments into strings, woodwinds, brass and percussion. The family tells how the sound is made, not what the instrument is made of.",
+ "errors": {
+  "goes-by-the-metal": {
+   "means": "Your child may put a metal instrument with the brass. The name brass sounds like a material.",
+   "next": "Ask, \"What shakes first, the lips or something else?\""
+  },
+  "goes-by-the-wood": {
+   "means": "Your child may put a wooden instrument with the woodwinds. The name woodwind sounds like a material.",
+   "next": "Ask, \"Do you blow it?\""
+  },
+  "blown-is-blown": {
+   "means": "Your child may be mixing the two families you blow. Both need breath.",
+   "next": "Ask, \"Do the lips buzz, or does a reed or an edge do it?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear to your child yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be settling on the first answer that seems to fit.",
+   "next": "Read all three together, then try each one before choosing."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Read the clue again and ask your child to say what it tells."
+  }
+ },
+ "tasks": {
+  "which-family": {
+   "title": "Which family?",
+   "about": "This checks whether your child can put an instrument in its family by how it sounds, not by its material."
+  },
+  "how-is-it-played": {
+   "title": "How is it played?",
+   "about": "This checks whether your child knows an instrument from how it is played."
+  },
+  "build-one-of-each": {
+   "title": "Make a sound maker",
+   "materials": "You need {mat}.",
+   "setup": "Try it yourself first. Build it: {build}.",
+   "say": "Let your child make it sound. Ask, \"What shakes here? Which family is it like, and why?\" Answer: {fam}. Then ask, \"How can you make it sound higher? Guess, then try.\" What often works: {high}.",
+   "watch": [
+    {
+     "see": "Says what shakes.",
+     "means": "Your child goes by how the sound is made.",
+     "next": "Ask, \"Which real instrument works in the same way?\""
+    },
+    {
+     "see": "Goes by the material, such as \"it is plastic\".",
+     "means": "The names wood and brass mislead.",
+     "next": "Ask, \"What if it were made of gold, with the same way of playing?\""
+    },
+    {
+     "see": "Gets no sound.",
+     "means": "That is usual with lips and reeds.",
+     "next": "Try a few times, rest, then try another version."
+    },
+    {
+     "see": "Gets dizzy from blowing.",
+     "means": "It is too much breath.",
+     "next": "Stop, sit and breathe as usual. Try another day."
+    }
+   ],
+   "safety": "Before you start: {safe}."
+  },
+  "where-would-you-put-it": {
+   "title": "Where would you put it?",
+   "materials": "A picture or a recording of the instrument, if you can find one.",
+   "setup": "The instrument is {thing}. How it works: {works}.",
+   "say": "Ask, \"Which family would you put it in, and why? Could somebody else be right too?\" What people say: {say}. Then ask, \"Which new family would you make, and what else would go in it?\"",
+   "watch": [
+    {
+     "see": "Gives a reason from how it sounds.",
+     "means": "Your child is using the rule.",
+     "next": "Ask for an instrument that breaks that rule."
+    },
+    {
+     "see": "Goes by the look, such as \"it has strings\".",
+     "means": "That is one clue out of two.",
+     "next": "Ask, \"And what makes them move?\""
+    },
+    {
+     "see": "Wants the one right answer.",
+     "means": "School lists look like that.",
+     "next": "Say, \"People made the families. Players and scientists sort in different ways.\""
+    }
+   ],
+   "values": {
+    "your singing voice": "the singing voice"
+   }
+  },
+  "eyes-closed": {
+   "title": "Eyes closed",
+   "materials": "Recordings of single instruments, from a library or online.",
+   "setup": "Find the recordings first. Play a short bit of {pair}, one after the other, while your child's eyes are closed.",
+   "say": "Ask, \"What does the player do: bow, pluck, blow or hit? How can you tell? Which family?\" Then look at a picture or a film of it. Answer: first {a}, then {b}. Another day let your child find a pair for you.",
+   "watch": [
+    {
+     "see": "Names the way it is played.",
+     "means": "Your child hears how the sound starts.",
+     "next": "Ask, \"What happens at the very start of the note?\""
+    },
+    {
+     "see": "Mixes the two you blow.",
+     "means": "That is very common.",
+     "next": "Play both again and listen for the soft hiss or the buzz."
+    },
+    {
+     "see": "Names the instrument straight away.",
+     "means": "Your child may know it from somewhere.",
+     "next": "Ask, \"What gave it away?\""
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  }
+ },
+ "lines": {
+  "fam": "Which family does it belong to? Tap one. Then tap the check mark.",
+  "fam.s": "A string shakes: you bow, pluck or strum it.",
+  "fam.w": "Air shakes in a tube, started by a reed or by an edge you blow on.",
+  "fam.b": "The lips buzz in a cup, and the air in the tube takes it up.",
+  "fam.p": "You hit it, shake it or scrape it.",
+  "fam.r1": "Nothing buzzes in a cup. You blow across a hole, and the air inside shakes. The metal does not matter.",
+  "fam.r2": "Its body is brass, but the sound starts with a reed, as in a clarinet.",
+  "fam.r3": "You blow against an edge inside. Plastic, wood or metal, it stays in this family.",
+  "fam.r4": "You hit the bars. Nobody blows it.",
+  "fam.r5": "You hit it. Steel does not make it brass.",
+  "fam.r6": "They are metal, but you strike them. No lips buzz.",
+  "play": "Which instrument is it? Tap one. Then tap the check mark.",
+  "play.why": "The clue tells what the player does, and what shakes."
+ }
+}

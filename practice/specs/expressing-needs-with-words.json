@@ -1,0 +1,340 @@
+{
+ "topic": "expressing-needs-with-words",
+ "understand": {
+  "what": "telling someone what you need or do not want: with words, signs, pointing or a picture",
+  "helps": "it helps others know what to do; they may still say no or not now",
+  "upset": "words are hard to find when upset; crying is a message too",
+  "body-needs": "food, drink, toilet, comfort and stopping a touch never depend on the right words"
+ },
+ "can": {
+  "say": {
+   "claim": "produce",
+   "does": "gives a toy words for what it needs"
+  },
+  "ask-turn": {
+   "claim": "produce",
+   "does": "asks another toy for a turn or a thing"
+  },
+  "no-answer": {
+   "claim": "transfer",
+   "does": "finds a next step when the answer is no or not now"
+  },
+  "stop": {
+   "claim": "produce",
+   "does": "says or signs stop and sees it work"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "asks for something in daily life, any way"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "pip-needs-something",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sign": "holds an empty cup and looks up",
+      "words": "\"I am thirsty. Water, please.\"",
+      "wrong": "this hat?"
+     },
+     {
+      "sign": "hops from one foot to the other",
+      "words": "\"I need the toilet. Now!\"",
+      "wrong": "a dance?"
+     },
+     {
+      "sign": "covers both ears near a noisy toy",
+      "words": "\"It is too loud. Please turn it down.\"",
+      "wrong": "shall I turn it up?"
+     },
+     {
+      "sign": "holds up two arms after a long walk",
+      "words": "\"I am tired. Carry me, please.\"",
+      "wrong": "shall we walk some more?"
+     },
+     {
+      "sign": "sits all alone with a book",
+      "words": "\"Read with me, please.\"",
+      "wrong": "a blanket?"
+     }
+    ]
+   },
+   "materials": "a toy as Pip | a second toy as the grown-up",
+   "setup": "act out: Pip {sign} | the grown-up toy says: I can see something is up; what is it?",
+   "ask": "ask: what does Pip need? you be Pip's voice | the grown-up toy does just what the words say | words that would work: {words}",
+   "watch": [
+    {
+     "see": "gives words that tell the need",
+     "means": "turns a need into words",
+     "next": "ask: what if the grown-up is in the next room?"
+    },
+    {
+     "see": "says only: help, or: Pip wants",
+     "means": "a good start | the grown-up cannot tell what for",
+     "next": "grown-up toy kindly guesses wrong: {wrong} | if child is stuck, give the words"
+    },
+    {
+     "see": "moves Pip to get it without talking",
+     "means": "knows the need",
+     "next": "say: yes; and how does the grown-up know?"
+    },
+    {
+     "see": "points or makes a sign",
+     "means": "a true way of telling",
+     "next": "say the word while the toy does it"
+    }
+   ],
+   "safety": "pretend food and drink"
+  },
+  {
+   "id": "two-want-it",
+   "can": "ask-turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a big spoon",
+      "reply": "yes, when I have finished stirring"
+     },
+     {
+      "thing": "a toy car",
+      "reply": "no, I just got it"
+     },
+     {
+      "thing": "a picture book",
+      "reply": "come and look with me"
+     },
+     {
+      "thing": "a cushion",
+      "reply": "yes, here you are"
+     }
+    ]
+   },
+   "materials": "two toys, Pip and Lulu | {thing}",
+   "setup": "Lulu is busy with {thing} | Pip wants it too and reaches out a hand",
+   "ask": "ask: what could Pip say? | let child say it for Pip | then Lulu answers: {reply} | ask: and now? | words that fit: can I have it when you are done?",
+   "watch": [
+    {
+     "see": "asks for a turn",
+     "means": "uses words before hands",
+     "next": "play it on: what happens next?"
+    },
+    {
+     "see": "says: give it to me",
+     "means": "says what Pip wants | a start",
+     "next": "Lulu says: I am still using it; what else could Pip say?"
+    },
+    {
+     "see": "lets Pip grab it",
+     "means": "common in play and in life",
+     "next": "Lulu says: hey, I had that; try once more with words"
+    },
+    {
+     "see": "finds Pip something else to play with",
+     "means": "a good way out",
+     "next": "ask: does Pip still want a turn later?"
+    }
+   ],
+   "safety": "thing without small loose parts"
+  },
+  {
+   "id": "sorry-not-now",
+   "can": "no-answer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "ask": "\"Can we go to the park, please?\"",
+      "answer": "not now, it is nearly dark; tomorrow"
+     },
+     {
+      "ask": "\"Can I have a cookie, please?\"",
+      "answer": "no, supper is ready in a minute"
+     },
+     {
+      "ask": "\"Can you play with me?\"",
+      "answer": "I have to finish washing the dishes; then I will come"
+     },
+     {
+      "ask": "\"Can I hold the scissors?\"",
+      "answer": "no, those are too sharp; you can have the small ones with me"
+     }
+    ]
+   },
+   "materials": "a toy as Pip | a second toy as the grown-up",
+   "setup": "Pip asks nicely: {ask} | the grown-up toy answers: {answer}",
+   "ask": "say: Pip used good words, and the answer is no for now | ask: how might Pip feel? what can Pip say or do now? | could be: say I am sad about that, ask when, ask for something else, do something while waiting",
+   "watch": [
+    {
+     "see": "finds a next thing to say or do",
+     "means": "knows that a no is not the end",
+     "next": "play it on"
+    },
+    {
+     "see": "lets Pip ask again and again",
+     "means": "hopes for a yes | common",
+     "next": "grown-up toy says kindly the same again; ask: what else?"
+    },
+    {
+     "see": "lets Pip shout or cry",
+     "means": "a no is hard",
+     "next": "say: Pip can be cross about it; what helps Pip now?"
+    },
+    {
+     "see": "changes the answer to yes",
+     "means": "would like it to be so",
+     "next": "play the yes once, then the no again"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "stop-and-go",
+   "can": "stop",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "a blanket, a smooth clear floor",
+      "game": "pull your child slowly along on the blanket"
+     },
+     {
+      "need": "a soft ball or a rolled-up sock",
+      "game": "roll it to your child's feet again and again"
+     },
+     {
+      "need": "your voice",
+      "game": "make a silly noise that goes on and on"
+     },
+     {
+      "need": "none",
+      "game": "walk toward your child like a slow robot"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "child is the boss of the game | agree on words first: go and stop | a raised hand is as good as the word",
+   "ask": "game: {game} | start only at child's go | stop at once at every stop, also when child laughs | say: you said stop, so I stopped | then swap: child moves about in any way, and adult says go and stop",
+   "watch": [
+    {
+     "see": "says or signs stop and grins",
+     "means": "sees that stop works",
+     "next": "let it work many times"
+    },
+    {
+     "see": "does not say stop but pulls back or goes stiff",
+     "means": "body says it",
+     "next": "stop; say: that looked like stop"
+    },
+    {
+     "see": "does not stop when it is your turn",
+     "means": "stopping a fun thing is hard",
+     "next": "say stop with a raised hand too; make the moves slower"
+    },
+    {
+     "see": "only says go",
+     "means": "fun",
+     "next": "fine; ask now and then: more, or stop?"
+    }
+   ],
+   "safety": "clear floor | blanket on a smooth floor, child sitting, pull slowly, away from stairs | never pull or swing by the arms | no tickling as a test | silly noise soft, not near ears"
+  },
+  {
+   "id": "room-to-ask",
+   "can": "own",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "moment": "you blow bubbles or roll a ball, then stop",
+      "words": "more, please"
+     },
+     {
+      "moment": "you read a story and stop before turning the page",
+      "words": "turn it, please"
+     },
+     {
+      "moment": "you put on one of your child's socks and hold the other",
+      "words": "the other one, please"
+     },
+     {
+      "moment": "you sing a song with your child and stop",
+      "words": "again, please"
+     }
+    ]
+   },
+   "materials": "what the moment needs",
+   "setup": "a relaxed moment: {moment}",
+   "ask": "do the thing, then pause for a few seconds with a friendly face | if child looks, points, signs or speaks, give it at once | say the words for child, once: {words} | no: say please first, no: use your words",
+   "watch": [
+    {
+     "see": "asks with words or a sign",
+     "means": "tells what is wanted",
+     "next": "give it and go on"
+    },
+    {
+     "see": "looks at you or holds something out",
+     "means": "is asking",
+     "next": "give it, and say the words for it"
+    },
+    {
+     "see": "takes it without asking",
+     "means": "can get it alone | fine",
+     "next": "leave it; try where your hands are really needed"
+    },
+    {
+     "see": "gets upset",
+     "means": "the pause was too long",
+     "next": "give it now; leave out the pause next time"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "never hold back food, drink, the toilet, comfort or help to get words out of child | a child may use another language, signs or pictures"
+  }
+ ],
+ "left_out": {
+  "feel it and say it": "naming-your-feelings has it",
+  "angry words": "feeling-angry has them",
+  "asking for help with a stuck thing": "asking-for-help has it",
+  "telling about touch, secrets or harm": "feeling-safe-and-trust, with an adult only",
+  "any screen task": "choosing a sentence shows that the rule is known, not that child tells"
+ }
+}

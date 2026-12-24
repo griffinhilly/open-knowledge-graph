@@ -1,0 +1,542 @@
+{
+ "topic": "recycling-and-sustainability",
+ "understand": {
+  "order": "reduce first, then reuse, then recycle: what is never made needs no stuff, no energy and no bin",
+  "cycle": "recycling turns old stuff into new stuff; it still takes energy, and not everything can be recycled",
+  "local": "what may go in the bin differs from town to town; wrong things spoil the load or start fires",
+  "future": "sustainable means: use things so that enough is left for the people who come later"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells reducing, reusing and recycling apart"
+  },
+  "bin": {
+   "claim": "explain",
+   "does": "chooses what to do with a thing and says why"
+  },
+  "count": {
+   "claim": "explain",
+   "does": "looks at the wrapping of one day and finds a way to have less"
+  },
+  "rules": {
+   "claim": "produce",
+   "does": "finds out the local rules and makes a sign from them"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "finds a way to reduce, one to reuse and one to recycle for one thing"
+  }
+ },
+ "errors": {
+  "mixes-reuse-and-recycle": {
+   "looks": "takes reuse for recycling, or the other way",
+   "suggests": "both keep a thing out of the trash",
+   "next": "ask: is it still the same thing, or was it melted or mashed into new stuff?"
+  },
+  "forgets-to-use-less": {
+   "looks": "overlooks that not using a thing also counts",
+   "suggests": "one cannot see a thing that was never bought",
+   "next": "ask: what would be in the bin if we had not bought it?"
+  },
+  "bin-solves-all": {
+   "looks": "thinks that anything in the bin gets recycled and all is well",
+   "suggests": "the bin has a friendly sign",
+   "next": "ask: what happens to it next, and what does that cost?"
+  },
+  "wishes-it-in": {
+   "looks": "puts things in the bin and hopes for the best",
+   "suggests": "it is well meant",
+   "next": "ask: what do our town's rules say? what if a machine gets caught?"
+  },
+  "mixes-less-and-again": {
+   "looks": "mixes up using less with the other two",
+   "suggests": "all three save stuff, so they feel like one",
+   "next": "ask: was less used from the start, or is something used that was there already?"
+  },
+  "touches-sharp-things": {
+   "looks": "wants to pick up broken glass",
+   "suggests": "may want to help and not see the danger",
+   "next": "practice it with a plastic cup on the floor: stop, step back, call a grown-up"
+  }
+ },
+ "lines": {
+  "which-r": "is this reducing, reusing or recycling?",
+  "which-r.red": "reduce: less is bought, used or thrown away in the first place",
+  "which-r.reu": "reuse: the same thing is used again, by you or by someone else",
+  "which-r.rec": "recycle: the old thing is taken apart, melted or mashed, and something new is made",
+  "which-r.r2": "ten tiny bags need more wrapping than one big one",
+  "which-r.r13": "the cloth is still the same cloth, only with a new job",
+  "which-r.r16": "the paper is mashed with water and pressed into a new shape",
+  "which-r.r18": "factories can melt it; at home broken glass does not belong in the bin",
+  "bin-why.battery": "where does the battery go?",
+  "bin-why.battery.why": "batteries can start a fire when a truck or machine crushes them",
+  "bin-why.glass": "what do you do?",
+  "bin-why.glass.why": "it cuts, also the people who sort the bin; most towns do not take broken glass",
+  "bin-why.number": "what does it tell you?",
+  "bin-why.number.why": "whether your town takes it stands in the town's rules",
+  "bin-why.jar": "what is the trouble?",
+  "bin-why.jar.why": "empty and rinse it first",
+  "bin-why.bag": "what is wrong?",
+  "bin-why.bag.why": "put things in loose; some stores collect the bags",
+  "bin-why.wish": "what is best?",
+  "bin-why.wish.why": "one wrong thing can spoil much of the good stuff",
+  "bin-why.can": "which takes far less energy?",
+  "bin-why.can.why": "melting old aluminum takes about 95 percent less energy than making it new",
+  "bin-why.bottle": "who uses up less?",
+  "bin-why.bottle.why": "no new bottle has to be made, carried and collected for him",
+  "bin-why.shirts": "what would save the most?",
+  "bin-why.shirts.why": "a thing that is not made needs no cotton, no water and no truck"
+ },
+ "tasks": [
+  {
+   "id": "which-r",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "which-r",
+    "groups": {
+     "red": "reduce: use less",
+     "reu": "reuse: use it again",
+     "rec": "recycle: turn it into other stuff"
+    },
+    "items": [
+     {
+      "t": "You turn off the light when you leave.",
+      "g": "red",
+      "e": {
+       "reu": "mixes-less-and-again",
+       "rec": "mixes-less-and-again"
+      }
+     },
+     {
+      "t": "You buy one big bag and not ten tiny ones.",
+      "g": "red",
+      "e": {
+       "reu": "mixes-less-and-again",
+       "rec": "mixes-less-and-again"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "You say no to a straw.",
+      "g": "red",
+      "e": {
+       "reu": "mixes-less-and-again",
+       "rec": "mixes-less-and-again"
+      }
+     },
+     {
+      "t": "You take only as much food as you will eat.",
+      "g": "red",
+      "e": {
+       "reu": "mixes-less-and-again",
+       "rec": "mixes-less-and-again"
+      }
+     },
+     {
+      "t": "You walk to school; the car stays home.",
+      "g": "red",
+      "e": {
+       "reu": "mixes-less-and-again",
+       "rec": "mixes-less-and-again"
+      }
+     },
+     {
+      "t": "You think it over and do not buy the toy.",
+      "g": "red",
+      "e": {
+       "reu": "mixes-less-and-again",
+       "rec": "mixes-less-and-again"
+      }
+     },
+     {
+      "t": "You skip the paper bag for one apple.",
+      "g": "red",
+      "e": {
+       "reu": "mixes-less-and-again",
+       "rec": "mixes-less-and-again"
+      }
+     },
+     {
+      "t": "Your cousin wears the coat that is too small for you.",
+      "g": "reu",
+      "e": {
+       "red": "mixes-less-and-again",
+       "rec": "mixes-reuse-and-recycle"
+      }
+     },
+     {
+      "t": "A jam jar now holds pencils.",
+      "g": "reu",
+      "e": {
+       "red": "mixes-less-and-again",
+       "rec": "mixes-reuse-and-recycle"
+      }
+     },
+     {
+      "t": "You borrow a book that many have read before.",
+      "g": "reu",
+      "e": {
+       "red": "mixes-less-and-again",
+       "rec": "mixes-reuse-and-recycle"
+      }
+     },
+     {
+      "t": "You fill the same bottle every day.",
+      "g": "reu",
+      "e": {
+       "red": "mixes-less-and-again",
+       "rec": "mixes-reuse-and-recycle"
+      }
+     },
+     {
+      "t": "A sold bike gets a second owner.",
+      "g": "reu",
+      "e": {
+       "red": "mixes-less-and-again",
+       "rec": "mixes-reuse-and-recycle"
+      }
+     },
+     {
+      "t": "An old shirt is cut up for cleaning rags.",
+      "g": "reu",
+      "e": {
+       "red": "mixes-less-and-again",
+       "rec": "mixes-reuse-and-recycle"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A mended chair goes back to the table.",
+      "g": "reu",
+      "e": {
+       "red": "mixes-less-and-again",
+       "rec": "mixes-reuse-and-recycle"
+      }
+     },
+     {
+      "t": "Cans are melted and rolled into cans again.",
+      "g": "rec",
+      "e": {
+       "red": "mixes-less-and-again",
+       "reu": "mixes-reuse-and-recycle"
+      }
+     },
+     {
+      "t": "Old newspapers become egg cartons.",
+      "g": "rec",
+      "e": {
+       "red": "mixes-less-and-again",
+       "reu": "mixes-reuse-and-recycle"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Bottles are shredded and spun into carpet.",
+      "g": "rec",
+      "e": {
+       "red": "mixes-less-and-again",
+       "reu": "mixes-reuse-and-recycle"
+      }
+     },
+     {
+      "t": "Broken window panes are melted in a glass factory.",
+      "g": "rec",
+      "e": {
+       "red": "mixes-less-and-again",
+       "reu": "mixes-reuse-and-recycle"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A wrecked car is shredded for its steel.",
+      "g": "rec",
+      "e": {
+       "red": "mixes-less-and-again",
+       "reu": "mixes-reuse-and-recycle"
+      }
+     },
+     {
+      "t": "Cardboard is mashed to pulp and pressed into boxes.",
+      "g": "rec",
+      "e": {
+       "red": "mixes-less-and-again",
+       "reu": "mixes-reuse-and-recycle"
+      }
+     },
+     {
+      "t": "Metal from old phones ends up in wires.",
+      "g": "rec",
+      "e": {
+       "red": "mixes-less-and-again",
+       "reu": "mixes-reuse-and-recycle"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-to-do-with-it",
+   "can": "bin",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "bin-why",
+    "items": [
+     {
+      "id": "battery",
+      "show": "A toy has a flat battery inside.",
+      "a": "To a grown-up, for a battery drop-off",
+      "no": {
+       "Into the bin with the metal cans": "wishes-it-in",
+       "Deep under the paper in the trash": "wishes-it-in"
+      }
+     },
+     {
+      "id": "glass",
+      "show": "A glass has fallen and broken.",
+      "a": "Step back and call a grown-up.",
+      "no": {
+       "Put it in the bin; glass is recycled.": "wishes-it-in",
+       "Pick up the big pieces yourself.": "touches-sharp-things"
+      }
+     },
+     {
+      "id": "number",
+      "show": "A plastic cup has a small number in a triangle of arrows.",
+      "a": "Which kind of plastic it is",
+      "no": {
+       "That every town recycles it": "bin-solves-all",
+       "How often it was recycled": "bin-solves-all"
+      }
+     },
+     {
+      "id": "jar",
+      "show": "A peanut butter jar goes into the bin, half full.",
+      "a": "Food can spoil the paper around it.",
+      "no": {
+       "None; machines wash everything.": "bin-solves-all",
+       "The jar is too small to count.": "wishes-it-in"
+      }
+     },
+     {
+      "id": "bag",
+      "show": "Empty bottles are put into the bin inside a tied plastic bag.",
+      "a": "Bags wrap round the machines.",
+      "no": {
+       "The bottles get too warm in it.": "wishes-it-in",
+       "Nothing; it keeps things neat.": "wishes-it-in"
+      }
+     },
+     {
+      "id": "wish",
+      "show": "You are not sure if a thing may go in the bin.",
+      "a": "Look up the rules of your town.",
+      "no": {
+       "Put it in, just in case.": "wishes-it-in",
+       "Hide it under the cans.": "wishes-it-in"
+      }
+     },
+     {
+      "id": "can",
+      "show": "An aluminum drink can may be made of metal from the ground or from old cans.",
+      "a": "Making it from old cans",
+      "no": {
+       "Making it from the ground": "bin-solves-all",
+       "Both take just the same": "bin-solves-all"
+      }
+     },
+     {
+      "id": "bottle",
+      "show": "Ann recycles a plastic bottle each day. Ben fills the same bottle each day.",
+      "a": "Ben",
+      "no": {
+       "Ann": "bin-solves-all",
+       "Both the same": "bin-solves-all"
+      }
+     },
+     {
+      "id": "shirts",
+      "show": "A shop says: buy three shirts, we recycle your old ones!",
+      "a": "Wearing the old shirts longer",
+      "no": {
+       "Buying three, as the shop recycles": "bin-solves-all",
+       "Putting the old shirts in the bin": "wishes-it-in"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-day-of-wrapping",
+   "can": "count",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rule": "by stuff: paper, metal, plastic, glass",
+      "q": "which pile is the biggest? where did it come from?"
+     },
+     {
+      "rule": "by R: could we have done without it, can it be used again, can it only go in the bin",
+      "q": "which one thing could be missing next week?"
+     },
+     {
+      "rule": "by how long it was of use: minutes, days, years",
+      "q": "which thing was made for only a few minutes of use?"
+     }
+    ]
+   },
+   "materials": "a clean box | clean, dry, empty wrapping from one day | paper and pencil",
+   "setup": "for one day everyone puts clean, empty wrapping in the box and not in the trash | in the evening lay it on newspaper",
+   "ask": "ask before: how much will it be? | sort {rule} | ask: {q} | choose together one thing to change, small enough to do | do it for a week, then collect for a day again and compare | say: nobody has to be perfect; and some wrapping keeps food safe",
+   "watch": [
+    {
+     "see": "finds something that was not needed at all",
+     "means": "sees the first R",
+     "next": "ask: how would we do it next time?"
+    },
+    {
+     "see": "thinks only of the bin",
+     "means": "the bin is the best known R",
+     "next": "ask: what if this had never come into the house?"
+    },
+    {
+     "see": "is worried or feels guilty",
+     "means": "big problems can weigh on a child",
+     "next": "say: one family does its share, and towns and factories have theirs"
+    }
+   ],
+   "safety": "only clean, dry things that you have looked through first; no digging in trash cans | broken glass, cans with sharp edges, needles: child does not touch; a grown-up clears them away | batteries: never in the trash or the recycling bin, never crushed or opened: some can catch fire; a grown-up tapes the ends and takes them to a battery drop-off; a swollen, hot or leaking one: nobody touches it, call a grown-up | a button battery swallowed, or maybe swallowed: emergency room at once, do not wait for signs; National Battery Ingestion Hotline 1-800-498-8666 | plastic bags: danger of choking for small children; not over a head; put them away"
+  },
+  {
+   "id": "rules-of-our-town",
+   "can": "rules",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a drink can, a pizza box, a yogurt cup, a plastic bag"
+     },
+     {
+      "thing": "a glass jar, a milk carton, a paper cup, foil"
+     },
+     {
+      "thing": "a cereal box, a plastic bottle with its cap, a receipt, a foam tray"
+     }
+    ]
+   },
+   "materials": "the website or leaflet of your town or trash company | paper and pens",
+   "setup": "you find the page, your child reads along",
+   "ask": "ask before: which of these may go in our bin? {thing} | write down your guesses, then look each up | ask: which rule surprised you? why might they have it? | make a sign for the bin: yes, no, ask first | the rules differ from town to town: a rule from a friend or a film may be wrong here | ask: where do batteries go in our town? add it to the sign",
+   "watch": [
+    {
+     "see": "checks and does not guess",
+     "means": "has the habit that counts",
+     "next": "ask: who else in the house needs to know?"
+    },
+    {
+     "see": "wants to put in everything",
+     "means": "it is well meant",
+     "next": "ask: what happens at the sorting plant with a wrong thing?"
+    },
+    {
+     "see": "no rule can be found",
+     "means": "some places have no recycling",
+     "next": "then make a sign for the first two Rs: use less, use again"
+    }
+   ],
+   "safety": "broken glass, cans with sharp edges, needles: child does not touch; a grown-up clears them away | batteries: never in the trash or the recycling bin, never crushed or opened: some can catch fire; a grown-up tapes the ends and takes them to a battery drop-off; a swollen, hot or leaking one: nobody touches it, call a grown-up | a button battery swallowed, or maybe swallowed: emergency room at once, do not wait for signs; National Battery Ingestion Hotline 1-800-498-8666"
+  },
+  {
+   "id": "three-ways-out",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a birthday party for eight children",
+      "r1": "fewer small gifts and bags",
+      "r2": "real plates, ribbons from last year",
+      "r3": "rinsed drink cans, if the town takes them"
+     },
+     {
+      "thing": "a lunch box for school",
+      "r1": "only what gets eaten",
+      "r2": "a box and bottle that are washed each day",
+      "r3": "a rinsed yogurt cup, if the town takes it"
+     },
+     {
+      "thing": "clothes that are too small",
+      "r1": "buy fewer, and good ones",
+      "r2": "give away, swap, mend",
+      "r3": "a drop-off for old cloth, for what is worn out"
+     },
+     {
+      "thing": "a school project made of cardboard",
+      "r1": "plan first, cut once",
+      "r2": "boxes from a store",
+      "r3": "the clean scraps go in with the cardboard"
+     }
+    ]
+   },
+   "materials": "paper with three boxes: reduce, reuse, recycle | pencil",
+   "setup": "take this: {thing}",
+   "ask": "say: find at least one idea for each box | possible ideas: reduce: {r1}; reuse: {r2}; recycle: {r3} | many other answers are right | ask: which of your ideas saves the most, and why? | ask: which one will we really do?",
+   "watch": [
+    {
+     "see": "says that reduce or reuse saves the most",
+     "means": "knows why the order matters",
+     "next": "ask: when is recycling the best we can do?"
+    },
+    {
+     "see": "fills only the recycle box",
+     "means": "the best known R",
+     "next": "ask: what if there were no bins at all?"
+    },
+    {
+     "see": "has ideas that cost a lot of money",
+     "means": "new green things also must be made",
+     "next": "ask: could something we already have do the job?"
+    }
+   ],
+   "safety": "balloon pieces: choking risk for every young child; clear them away | an idea with heat, scissors or tools: you do that part"
+  }
+ ],
+ "left_out": {
+  "going through a trash can": "sharp things, germs, batteries",
+  "kinds of resources": "covered by renewable-vs-nonrenewable-resources",
+  "sorting game for the bin": "the rules differ from town to town; a card looks up the local ones"
+ },
+ "sources": [
+  "https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables",
+  "https://www.epa.gov/recycle/used-lithium-ion-batteries",
+  "https://www.epa.gov/recycle/recycling-basics-and-benefits",
+  "https://www.eia.gov/energyexplained/energy-and-the-environment/recycling-and-energy.php"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "decomposing-shapes",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"No — the same rectangle can also be cut diagonally to make two triangles\"",
+   "new": "    - \"No — it can also be cut corner to corner into two triangles\"",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

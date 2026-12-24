@@ -1,0 +1,194 @@
+{
+ "title": "First, second, third",
+ "intro": "A place word tells which one in an order: in a line, up a tower or in time. It needs a start, such as the front, the top or the first time.",
+ "errors": {},
+ "tasks": {
+  "listen-for-the-order": {
+   "title": "Listen for the order",
+   "materials": "You need: {need}.",
+   "setup": "Stand up, with some room. Say the orders calmly, twice, before your child begins, and again as often as your child asks.",
+   "say": "Say, \"Do these in the right order, not in the order I say them: {said}.\" Your child does them. The right order is: {right}. Then your child gives you mixed-up orders and you do them.",
+   "watch": [
+    {
+     "see": "Does them in the order of the place words.",
+     "means": "Your child may use the words and not only the order heard.",
+     "next": "Try four jobs next time."
+    },
+    {
+     "see": "Does them in the order you said them.",
+     "means": "This is common. Your child may go by what was heard first.",
+     "next": "Ask, \"Which one is first?\" Do only that. Then ask, \"Which is second?\""
+    },
+    {
+     "see": "Leaves one out.",
+     "means": "Three jobs are a lot to remember.",
+     "next": "Give two jobs only: first and second."
+    },
+    {
+     "see": "Starts before you have finished.",
+     "means": "Your child is eager.",
+     "next": "Say, \"Hands on your head until I say go.\""
+    }
+   ],
+   "safety": "Clear the floor.",
+   "values": {
+    "nothing": "nothing"
+   }
+  },
+  "stop-on-the-sixth": {
+   "title": "Stop on the mark",
+   "materials": "Ten marks on the floor: crosses of masking tape, or chalk outdoors.",
+   "setup": "Make the marks in a line, one step apart. Your child stands before the first one. The mark next to your child is first.",
+   "say": "Say, \"Go to the {nth} one and stop there.\" Then ask, \"How many marks did you pass before this one?\" The answer is {before}, not counting the one your child stands on. Then let your child choose a place for you to go to.",
+   "watch": [
+    {
+     "see": "Stops on the right one and tells how many came before.",
+     "means": "Your child may link the place with the amount before it.",
+     "next": "Ask, \"How many are still in front of you?\""
+    },
+    {
+     "see": "Counts one, two, three on the way.",
+     "means": "This is a good way to get there.",
+     "next": "At the stop say, \"Number {num}, so this is the {nth} one.\""
+    },
+    {
+     "see": "Stops one off.",
+     "means": "Your child may have counted the starting place, or skipped a mark.",
+     "next": "Walk it together, saying one word on each mark."
+    },
+    {
+     "see": "Says {num} when asked how many came before.",
+     "means": "This is common. Your child may be counting the one underfoot too.",
+     "next": "Look back together and count only the ones behind."
+    },
+    {
+     "see": "Runs to the end.",
+     "means": "Running is more fun.",
+     "next": "Run once, then play again with slow giant steps."
+    }
+   ],
+   "safety": "Leave no loose paper to step on, because it slips. Take the tape off the floor afterward and keep it out of mouths. Use chalk outdoors away from cars."
+  },
+  "jump-on-the-third-clap": {
+   "title": "Wait for the clap",
+   "materials": "Nothing.",
+   "setup": "Stand facing each other, with some room. Clap slowly, about once a second, with every clap alike.",
+   "say": "Say, \"I will clap some times. You {do} on the {nth} clap, and on no other.\" Clap {total} times, without stopping at the {nth}. Then swap: your child claps and you do it, and once you do it on the wrong clap.",
+   "watch": [
+    {
+     "see": "Does it on the right clap.",
+     "means": "Your child may know that a time can have a place too.",
+     "next": "Ask for two claps: the second and the fourth."
+    },
+    {
+     "see": "Does it on every clap, or on the first.",
+     "means": "Your child may find it hard to wait, or the word may be new.",
+     "next": "Say the words with the claps: first, second, third."
+    },
+    {
+     "see": "Does it one clap late.",
+     "means": "Your child had to hear the clap before moving. That is near enough.",
+     "next": "Clap more slowly."
+    },
+    {
+     "see": "Counts aloud or on fingers.",
+     "means": "This is a good way.",
+     "next": "Let your child do it."
+    },
+    {
+     "see": "Watches your face for a sign.",
+     "means": "Your child may be looking for help.",
+     "next": "Turn your back and clap."
+    }
+   ],
+   "safety": "Clear the floor. Do not clap close to an ear."
+  },
+  "from-the-top-from-the-bottom": {
+   "title": "Top or bottom",
+   "materials": "Six blocks or boxes, all different.",
+   "setup": "Build a tower of six together, low enough for your child to see the top.",
+   "say": "Ask, \"Which one is the {nth} from the {one}? Touch it.\" Then ask, \"And the {nth} from the {two}?\" Then ask, \"Why is it not the same one?\" The count starts at another end. From either end, say where first is: first at the {one}, first at the {two}.",
+   "watch": [
+    {
+     "see": "Touches two different ones and says why.",
+     "means": "Your child may know that a place needs a start.",
+     "next": "Ask, \"What place does this block have from the other end?\""
+    },
+    {
+     "see": "Touches the same one twice.",
+     "means": "Your child may think that a block keeps its place word.",
+     "next": "Point and say, \"From the {two}, this one is first.\" Then go on."
+    },
+    {
+     "see": "Starts at the bottom both times.",
+     "means": "Towers get built from the bottom.",
+     "next": "Ask, \"Where is the top? Start there.\""
+    },
+    {
+     "see": "Knocks it down.",
+     "means": "Falling is the best part.",
+     "next": "Build it again and ask, \"Which block goes first?\""
+    }
+   ],
+   "safety": "Use light blocks that are too big to swallow."
+  },
+  "which-toy-do-i-mean": {
+   "title": "Which toy is it",
+   "materials": "Six toys, all different, and a cup to mark the front.",
+   "setup": "Put the toys in a line, side by side in front of your child, with the cup at one end. Say, \"The one next to the cup is first.\"",
+   "say": "Say, \"I am thinking of one of them. Here is a clue: {clue}.\" Ask, \"Which one is it? What place does it have?\" It is the {ans} one. Then your child thinks of one and gives a clue.",
+   "watch": [
+    {
+     "see": "Finds it and names the place.",
+     "means": "Your child may use one place to work out another.",
+     "next": "Give a clue from the back: \"It is second from the end.\""
+    },
+    {
+     "see": "Finds it but does not say the place.",
+     "means": "Your child has the idea, and the word may be new.",
+     "next": "Say, \"Yes, that is the {ans} one.\" Count along."
+    },
+    {
+     "see": "Chooses the one named in the clue, or one next to it on the wrong side.",
+     "means": "Your child may have caught only part of the clue, or may mix up before and after.",
+     "next": "Put a finger on the one named in the clue. Then step toward the cup or away from it."
+    },
+    {
+     "see": "Points at one and gives no reason.",
+     "means": "Your child may be guessing.",
+     "next": "Say the clue again and start from the cup together."
+    }
+   ],
+   "safety": "Use things too big to swallow."
+  },
+  "toy-makes-up-a-word": {
+   "title": "Toy gets a word wrong",
+   "materials": "A sock as Toy, five toys or spoons in a line, and a cup to mark the front.",
+   "setup": "Toy walks along the line from the cup, touches each one and says, \"{says}.\" Say every word slowly and clearly, with {odd} no louder or slower than the rest.",
+   "say": "Ask, \"Did you hear a funny one? How do most people say it?\" Most people say {right}, not {odd}. Then ask, \"Why might Toy have said {odd}?\" Many place words are the number with th at the end, such as fourth and sixth. Here, {why}.",
+   "watch": [
+    {
+     "see": "Hears it and gives the usual word.",
+     "means": "Your child may know this one by heart.",
+     "next": "Your child does the line and hides a funny word for you."
+    },
+    {
+     "see": "Hears it but does not know the usual word.",
+     "means": "Your child may know that it sounds off.",
+     "next": "Say the word, then go along the line together."
+    },
+    {
+     "see": "Hears nothing odd, or says {odd} too.",
+     "means": "This is common, and it is a sensible way to build a word.",
+     "next": "Say, \"That is a clever guess. People say {right}.\""
+    },
+    {
+     "see": "Laughs and makes up more.",
+     "means": "Your child is playing with words.",
+     "next": "Make some up together, then say the usual ones once."
+    }
+   ],
+   "safety": "Use things too big to swallow."
+  }
+ }
+}

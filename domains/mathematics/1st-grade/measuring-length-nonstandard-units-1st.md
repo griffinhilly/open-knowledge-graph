@@ -24,7 +24,13 @@ status: validated
 Before using rulers, students measure with blocks, paper clips, hand spans, or footsteps: 'My desk is 8 blocks long.' This develops an understanding of measurement as repeated units and comparisons, and makes the shift to standard units meaningful.
 
 ## How It's Best Learned
-Have the learner measure one desk twice, first with paper clips and then with linking cubes, and record both counts with their units ("14 paper clips," "24 cubes"). Ask why the numbers differ when the desk did not change. Then hand them a mix of long and short clips and let them discover that the count stops making sense.
+1. Choose one unit you have many of, all the same length: paper strips, spoons of one kind or paper clips. Use no knives or forks. Small units such as clips are a choking risk for a child under 3 or one who mouths things.
+2. Lay them along the edge of a table from one end to the other. They touch, do not overlap and lie straight. Count them.
+3. Say the number with its unit, such as "9 spoons."
+4. Measure the same edge with a shorter unit. First ask, "Will we need more of them, or fewer?" Then compare. The table did not change.
+5. Mix long and short units on purpose and ask, "What does this number tell us?"
+
+If your child is stuck, or the count comes out different each time, draw a line for the start and one for the end. Lay the units between them one by one. If the last unit sticks out, say, "8 and a bit more."
 
 ## Common Misconceptions
 - A bigger number always means a longer object. (That holds only when both objects were measured with the same unit. A desk can be 14 paper clips and also 24 cubes.)
@@ -40,7 +46,7 @@ Have the learner measure one desk twice, first with paper clips and then with li
   options:
     - "Student B made an error because 9 is half of 18 and the numbers should match"
     - "Student A made an error by using the wrong kind of unit"
-    - "Both measurements can be correct if the paper clips are about half the length of the blocks"
+    - "Both can be right if a paper clip is about half as long as a block"
     - "Neither measurement is valid because they should use a ruler"
   answer: 2
   explanation: "Both measurements can be accurate. If each wooden block is about twice as long as a paper clip, then the same shelf measures 18 paper clips and 9 blocks — different numbers, both correct. The number alone doesn't tell you the length; you must know the unit. This is exactly why standard units were invented: so that everyone uses the same-sized unit and comparisons are meaningful."
@@ -75,7 +81,7 @@ Have the learner measure one desk twice, first with paper clips and then with li
 
 You've already learned what it means to compare lengths — to say that this pencil is longer than that crayon, or that the book is shorter than the notebook. Measuring with non-standard units takes that one big step further: instead of just saying "longer" or "shorter," you find out *how much* longer. You count.
 
-Here's how it works. Pick something to measure with — let's say small blocks that are all the same size. Line them up end-to-end along the side of your desk without leaving any gaps. Now count the blocks: one, two, three... eight! Your desk is 8 blocks long. That number — 8 — tells you something real. If someone else's desk is 5 blocks long, you know your desk is longer, and you know it's 3 blocks longer. You went from "longer" to "how much longer." That's what **measuring** does.
+Here's how it works. Pick something to measure with — let's say small blocks that are all the same size. Line them up end-to-end along the side of your desk without leaving any gaps. Now count the blocks: one, two, three... eight! Your desk is 8 blocks long. That number — 8 — tells you something real. If someone else measures a desk with blocks of the same size and gets 5, you know yours is longer, by 3 blocks. You went from "longer" to "how much longer." That's what **measuring** does.
 
 The most important rule in measuring is to use the **same size unit** every time, with **no gaps and no overlaps**. If you use big blocks for some of the desk and small blocks for the rest, your count won't mean anything. If you leave a space between blocks, you'll get a number that's too small. If you overlap them, the number will be too big. The whole point is that each unit stands for an equal piece of the length — so the count is fair and true.
 

@@ -1,0 +1,537 @@
+{
+ "topic": "food-and-farming-then-and-now",
+ "understand": {
+  "roots": "tomatoes, potatoes, corn, chocolate and peanuts were first grown by Native peoples of the Americas; wheat, rice, apples, onions and oranges came from Europe, Asia and Africa; they crossed the ocean only after 1492",
+  "keep": "food spoils because tiny living things grow in it; drying, salting, cooling and closing in cans slow them down; people used this long before refrigerators",
+  "hands": "in 1870 about half of the workers in the United States farmed; today fewer than 2 in 100 do, with big machines; but much fruit is still picked by hand",
+  "who": "farmers were also Native women and men, enslaved people, and workers who followed the harvest; their knowledge fed others",
+  "now": "in many places people plow with animals or grow their own food today; that is today, not long ago"
+ },
+ "can": {
+  "roots": {
+   "claim": "recognize",
+   "does": "tells which foods were first grown in the Americas"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "gives the reason behind an old or new way of growing and keeping food"
+  },
+  "chain": {
+   "claim": "transfer",
+   "does": "follows one food back to the people who grew it"
+  },
+  "keep": {
+   "claim": "explain",
+   "does": "tests what makes food keep longer"
+  },
+  "menu": {
+   "claim": "transfer",
+   "does": "plans a meal with the foods that one place had long ago"
+  }
+ },
+ "errors": {
+  "goes-by-where-it-is-famous": {
+   "looks": "goes by the country a dish is famous in",
+   "suggests": "tomatoes make us think of Italy, potatoes of Ireland",
+   "next": "say: ask where the plant grew first, not where the dish is from"
+  },
+  "nobody-works-there": {
+   "looks": "thinks that machines or shops do it all",
+   "suggests": "the workers are out of sight",
+   "next": "ask: who put it into the box?"
+  },
+  "did-not-know-better": {
+   "looks": "thinks that people did not know what they did",
+   "suggests": "may take no refrigerator for no knowledge",
+   "next": "ask: what does the salt do? what does the cold do?"
+  },
+  "only-long-ago": {
+   "looks": "takes a way without machines for the past",
+   "suggests": "may have seen it only in old pictures",
+   "next": "ask: does the text say which year?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the little story does not say",
+   "suggests": "may have read fast, or may be guessing",
+   "next": "read the story again together and put a finger on the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-side-of-the-ocean",
+   "can": "roots",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "root",
+    "groups": {
+     "a": "in the Americas",
+     "o": "in Europe, Asia or Africa"
+    },
+    "items": [
+     {
+      "t": "tomatoes",
+      "g": "a",
+      "e": {
+       "o": "goes-by-where-it-is-famous"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "potatoes",
+      "g": "a",
+      "e": {
+       "o": "goes-by-where-it-is-famous"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "corn",
+      "g": "a",
+      "w": "r3"
+     },
+     {
+      "t": "cacao beans for chocolate",
+      "g": "a",
+      "e": {
+       "o": "goes-by-where-it-is-famous"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "peanuts",
+      "g": "a",
+      "w": "r5"
+     },
+     {
+      "t": "pumpkins",
+      "g": "a",
+      "w": "r6"
+     },
+     {
+      "t": "chili peppers",
+      "g": "a",
+      "e": {
+       "o": "goes-by-where-it-is-famous"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "sunflowers",
+      "g": "a",
+      "e": {
+       "o": "goes-by-where-it-is-famous"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "avocados",
+      "g": "a",
+      "w": "r9"
+     },
+     {
+      "t": "pineapples",
+      "g": "a",
+      "e": {
+       "o": "goes-by-where-it-is-famous"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "wheat",
+      "g": "o",
+      "w": "r11"
+     },
+     {
+      "t": "rice for sushi",
+      "g": "o",
+      "w": "r12"
+     },
+     {
+      "t": "apples",
+      "g": "o",
+      "e": {
+       "a": "goes-by-where-it-is-famous"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "onions",
+      "g": "o",
+      "w": "r14"
+     },
+     {
+      "t": "oranges",
+      "g": "o",
+      "e": {
+       "a": "goes-by-where-it-is-famous"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "bananas",
+      "g": "o",
+      "e": {
+       "a": "goes-by-where-it-is-famous"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "coffee",
+      "g": "o",
+      "e": {
+       "a": "goes-by-where-it-is-famous"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "peaches",
+      "g": "o",
+      "e": {
+       "a": "goes-by-where-it-is-famous"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "sugar cane",
+      "g": "o",
+      "e": {
+       "a": "goes-by-where-it-is-famous"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "lettuce",
+      "g": "o",
+      "w": "r20"
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-did-they-do-that",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "food",
+    "items": [
+     {
+      "id": "dry",
+      "show": "In the fall people cut apples into rings and hung them up until they were dry. They ate them in winter.",
+      "a": "Germs need water to grow.",
+      "no": {
+       "Germs cannot climb a string.": "did-not-know-better",
+       "Apples never spoil in winter.": "did-not-know-better"
+      }
+     },
+     {
+      "id": "sisters",
+      "show": "Native farmers planted corn, beans and squash together. Beans climb the corn and feed the soil. Squash leaves shade the ground.",
+      "a": "Each plant helps the others.",
+      "no": {
+       "They had only one small field each.": "not-in-the-story",
+       "The seeds had got mixed up.": "did-not-know-better"
+      }
+     },
+     {
+      "id": "rice",
+      "show": "Rice farms in South Carolina made their owners rich. The owners came from England and had never grown rice. Many of the people they enslaved had been taken by force from rice lands in West Africa.",
+      "a": "that of the enslaved Africans",
+      "no": {
+       "that of the English owners": "nobody-works-there",
+       "nobody’s, rice grows by itself": "nobody-works-there"
+      }
+     },
+     {
+      "id": "half",
+      "show": "In 1870 about half of the workers in the United States farmed. Today fewer than 2 in 100 do, and there is far more food.",
+      "a": "Machines and new methods do much of the work.",
+      "no": {
+       "People today eat far less than they did then.": "not-in-the-story",
+       "Shops make most of the food themselves.": "nobody-works-there"
+      }
+     },
+     {
+      "id": "berry",
+      "show": "A box of strawberries lies in the store in January. It is snowing outside.",
+      "a": "People picked them in a warmer place.",
+      "no": {
+       "Machines in the store grew them last night.": "nobody-works-there",
+       "They were picked nearby last June.": "not-in-the-story"
+      }
+     },
+     {
+      "id": "ox",
+      "show": "Abel plows with two oxen this morning. Then he checks the weather on his phone.",
+      "a": "today, on a small or steep field",
+      "no": {
+       "long before there were tractors": "only-long-ago",
+       "in two times that got mixed up": "only-long-ago"
+      }
+     },
+     {
+      "id": "store",
+      "show": "Before 1916 a clerk stood behind the counter and fetched what you asked for. Then a store in Memphis let people take things from the shelves.",
+      "a": "The customers did part of the work.",
+      "no": {
+       "Food could be bought for the first time.": "not-in-the-story",
+       "Stores had no more workers.": "nobody-works-there"
+      }
+     },
+     {
+      "id": "ice",
+      "show": "In winter men sawed blocks of ice from a lake and packed them in sawdust in a thick-walled house. In July there was still ice.",
+      "a": "how to keep the heat out",
+      "no": {
+       "how to make ice in July": "did-not-know-better",
+       "that July is a cold month": "did-not-know-better"
+      }
+     },
+     {
+      "id": "sausage",
+      "show": "Families smoked and salted meat in the fall. They had no refrigerator.",
+      "a": "They knew how to slow down spoiling.",
+      "no": {
+       "They did not know that meat can spoil.": "did-not-know-better",
+       "They had to eat it all that day.": "did-not-know-better"
+      }
+     },
+     {
+      "id": "corn",
+      "show": "Haudenosaunee people have grown white corn for many hundreds of years. At a husking bee in New York State, volunteers still husk and braid it each fall.",
+      "a": "An old crop can be part of today.",
+      "no": {
+       "The volunteers are acting in a play.": "only-long-ago",
+       "Nobody has told them about machines.": "only-long-ago"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "back-to-the-field",
+   "can": "chain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "food": [
+      "a slice of bread",
+      "a banana",
+      "a carton of milk or a soy or oat drink",
+      "a can of tomatoes",
+      "an egg"
+     ]
+    }
+   },
+   "materials": "the food or its package | paper and pencil",
+   "setup": "put it on the table: {food}",
+   "ask": "draw a line of boxes from your table back to the field | in each box write who does something there, and with what: a driver, a cook, a picker, a farmer, a machine | the package may tell where it comes from | ask: at which step do the most people work? where does a machine help? | how might this line have looked 150 years ago? shorter or longer? | which box would you like to visit? how could you check one of your boxes?",
+   "watch": [
+    {
+     "see": "puts people into the boxes, not only trucks",
+     "means": "sees the work",
+     "next": "ask: what does this person need to know?"
+    },
+    {
+     "see": "stops at the store",
+     "means": "that is where we meet food",
+     "next": "ask: and who brought it to the store?"
+    },
+    {
+     "see": "says 150 years ago all grew it at home",
+     "means": "many did, not all",
+     "next": "say: towns had bakers and markets, and sailors brought tea and sugar"
+    },
+    {
+     "see": "knows somebody who does such work",
+     "means": "a good source",
+     "next": "ask them, if they like to tell"
+    }
+   ],
+   "safety": "nothing to eat for this, or check for allergies"
+  },
+  {
+   "id": "keep-a-slice",
+   "can": "keep",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "food": [
+      "a cucumber",
+      "an apple",
+      "a zucchini"
+     ]
+    }
+   },
+   "materials": "{food}, cut by you | three small clear plastic boxes with lids, no glass | paper towel, salt, tape, pen",
+   "setup": "you cut three slices, equally thick | box 1: one slice, lid on, on the counter | box 2: one slice, lid on, in the refrigerator | box 3: rub one slice with two spoons of salt, lay it on paper towel and leave the lid off, on the counter | label each",
+   "ask": "child bets first: which will look best after three days, and why? | look once a day and draw what you see; the lids stay closed on boxes 1 and 2 | after three days compare | what to expect: the salty one shrinks and gets leathery, since the salt pulls the water out; the cold one changes least; the one on the counter gets soft or brown, or grows fuzz | ask: which of these ways could people use 300 years ago? what would they do before eating the salty one? (soak it in water)",
+   "watch": [
+    {
+     "see": "explains with water or cold",
+     "means": "has the idea",
+     "next": "ask: what does a can do? it shuts new germs out after heat has killed those inside"
+    },
+    {
+     "see": "says the salty one is spoiled because it looks bad",
+     "means": "it looks odd",
+     "next": "ask: is it wet or dry? germs need water"
+    },
+    {
+     "see": "the slices hardly differ after three days",
+     "means": "cool room or dry food",
+     "next": "wait two more days, then look again"
+    },
+    {
+     "see": "wants to taste",
+     "means": "curious",
+     "next": "say: this is an experiment, not food"
+    }
+   ],
+   "safety": "you do the cutting | nobody eats the slices | boxes with fuzz stay shut and go into the trash as they are, on day five at the latest | wash hands after"
+  },
+  {
+   "id": "a-meal-from-before",
+   "can": "menu",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "Italy, 1400",
+      "had": "wheat bread, olive oil, onions, cabbage, cheese, eggs, fish, grapes, apples",
+      "not": "tomatoes, potatoes, corn, chocolate, chili"
+     },
+     {
+      "where": "what is now Mexico, 1400",
+      "had": "corn, beans, squash, tomatoes, chili, avocados, turkey, cacao",
+      "not": "wheat, rice, cheese, beef, pork, chicken, onions"
+     },
+     {
+      "where": "the Andes mountains in South America, 1400",
+      "had": "potatoes, quinoa, beans, corn, squash, dried meat of llamas",
+      "not": "wheat, rice, cheese, beef, chicken, apples"
+     },
+     {
+      "where": "Ireland, 1400",
+      "had": "oats, milk, butter, cabbage, onions, apples, fish",
+      "not": "potatoes, tomatoes, corn, chocolate"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the place and time: {where} | what people had there: {had} | what had not come yet: {not}",
+   "ask": "child plans a dinner with three things on the plate, only from what was there | then ask: which dish you know could not be made? what is missing? | how would you keep food for winter there? | then the other way round: what did the ocean ships bring in both directions after 1492? | ships also brought sicknesses that killed very many Native people, and enslaved Africans: say it in one plain sentence | ask: how could you check one of the foods?",
+   "watch": [
+    {
+     "see": "finds a good meal with what there is",
+     "means": "sees that people ate well without our foods",
+     "next": "ask: what would you drink?"
+    },
+    {
+     "see": "uses a tomato in Italy or cheese in Mexico",
+     "means": "the commonest slip",
+     "next": "say: that came by ship later"
+    },
+    {
+     "see": "says: poor people, no pizza",
+     "means": "misses what is missing",
+     "next": "ask: what did they have that you like too?"
+    },
+    {
+     "see": "asks what was good and bad about the ships",
+     "means": "thinks hard",
+     "next": "say: both; new food for many, and terrible loss for Native peoples"
+    }
+   ],
+   "safety": "paper only; if you cook it, check for allergies, and you handle knives and heat"
+  }
+ ],
+ "left_out": {
+  "what is healthy": "another topic; and no food is called bad here",
+  "butchering": "can upset; a family’s own matter",
+  "tasting old recipes": "allergies; families can add it"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Columbian_exchange",
+  "https://en.wikipedia.org/wiki/Three_Sisters_(agriculture)",
+  "https://en.wikipedia.org/wiki/Agriculture_in_the_United_States",
+  "https://en.wikipedia.org/wiki/Supermarket",
+  "https://www.scseagrant.org/gullahs-radiant-light/",
+  "https://en.wikipedia.org/wiki/Butter",
+  "https://en.wikipedia.org/wiki/Peach",
+  "https://en.wikipedia.org/wiki/Apple",
+  "https://en.wikipedia.org/wiki/Lettuce",
+  "https://ganondagan.org/whitecorn/about",
+  "https://extension.umn.edu/strawberry-farming/harvesting-strawberries"
+ ],
+ "lines": {
+  "root": "before 1492: where did people grow it?",
+  "root.r1": "tomatoes come from the Americas; Italy got them only after 1492",
+  "root.r2": "potatoes were first grown in the Andes mountains of South America",
+  "root.r3": "corn was bred from a wild grass by farmers in what is now Mexico",
+  "root.r4": "people in the Americas made drinks from cacao long before there were candy bars",
+  "root.r5": "peanuts were first grown in South America",
+  "root.r6": "pumpkins are squash, one of the oldest crops of the Americas",
+  "root.r7": "chili peppers come from the Americas; India and Thailand got them after 1492",
+  "root.r8": "Native farmers in North America grew sunflowers for their seeds",
+  "root.r9": "avocados come from Mexico and Central America",
+  "root.r10": "pineapples come from South America; they came to Hawaii much later",
+  "root.r11": "wheat was first grown in western Asia",
+  "root.r12": "this kind of rice was first grown in China",
+  "root.r13": "the apples we eat come from central Asia; settlers brought them to America",
+  "root.r14": "onions were first grown in Asia",
+  "root.r15": "oranges come from Asia; Florida got them after 1492",
+  "root.r16": "bananas were first grown in southeast Asia",
+  "root.r17": "coffee comes from Africa; Brazil got it much later",
+  "root.r18": "peaches were first grown in China; Georgia got them much later",
+  "root.r19": "sugar cane was first grown in Asia and on islands near it",
+  "root.r20": "lettuce was already grown in ancient Egypt, more than 4,000 years ago",
+  "food.dry": "why did the rings keep?",
+  "food.dry.why": "without water the tiny things that spoil food cannot grow",
+  "food.sisters": "why together?",
+  "food.sisters.why": "the beans need a pole, the corn needs rich soil, and shade keeps weeds down; many Native farmers still plant this way",
+  "food.rice": "whose knowledge was at work?",
+  "food.rice.why": "they knew the plant, the water and the tools; they were forced to work and others got the money",
+  "food.half": "how can that be?",
+  "food.half.why": "one farmer with a big machine can harvest in an hour what took many people days",
+  "food.berry": "what is most likely?",
+  "food.berry.why": "cold trucks bring them from warm places within days; on many farms people pick strawberries by hand",
+  "food.ox": "when does this take place?",
+  "food.ox.why": "he has a phone, so it is now; on small or steep fields oxen can be the better choice",
+  "food.store": "what changed?",
+  "food.store.why": "in a self-service store you walk and carry; stores and markets are much older",
+  "food.ice": "what did they know?",
+  "food.ice.why": "thick walls and sawdust slow the heat; the ice melts very slowly",
+  "food.sausage": "what is right?",
+  "food.sausage.why": "salt and smoke dry the meat and hold germs back",
+  "food.corn": "what does this show?",
+  "food.corn.why": "they keep the seed and the knowledge alive on purpose"
+ }
+}

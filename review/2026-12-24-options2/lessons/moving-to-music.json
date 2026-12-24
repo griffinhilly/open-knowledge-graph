@@ -1,0 +1,11 @@
+{
+ "id": "moving-to-music",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Move however you want, ignoring the music\", \"Listen to how fast or slow the music is, and move at the same speed\", \"Only move your hands\", \"Never move your whole body\"]",
+   "new": "  options: [\"Move however you want, and do not listen to the music\", \"Listen first, then move as fast or slow as the music\", \"Only move your hands\", \"Never move your whole body\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

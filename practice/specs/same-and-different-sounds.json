@@ -1,0 +1,321 @@
+{
+ "topic": "same-and-different-sounds",
+ "understand": {
+  "what": "two sounds can be the same, nearly the same or different",
+  "ways": "sounds can be the same in one way and different in another: same tune, one loud and one quiet",
+  "words": "same and different are words to learn too; copying shows it without words",
+  "real": "two sounds from the same kind of thing are often alike, not exactly equal"
+ },
+ "can": {
+  "copy": {
+   "claim": "produce",
+   "does": "makes a sound that is the same, then one that is different"
+  },
+  "pair": {
+   "claim": "recognize",
+   "does": "tells if two sounds are the same or different, over a run"
+  },
+  "odd": {
+   "claim": "recognize",
+   "does": "finds the one of three that sounded different"
+  },
+  "way": {
+   "claim": "explain",
+   "does": "tells what stayed the same and what changed"
+  },
+  "real": {
+   "claim": "transfer",
+   "does": "compares two everyday sounds of the same kind"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "same-as-mine",
+   "can": "copy",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sound": [
+      "\"moo\"",
+      "a long \"shh\"",
+      "two pats on the knee",
+      "a hum",
+      "a tongue click"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "face each other",
+   "ask": "adult makes {sound} | say: now you make the same | then: now make one that is different | then child starts and adult does same or different: child says which",
+   "watch": [
+    {
+     "see": "copies, then changes something",
+     "means": "shows what same and different mean",
+     "next": "ask: what did you change?"
+    },
+    {
+     "see": "copies both times",
+     "means": "the word different may be new",
+     "next": "adult makes a wildly different one and says: that is different; your turn"
+    },
+    {
+     "see": "makes a different one both times",
+     "means": "having fun, or same is not clear",
+     "next": "do it together at the same moment: same"
+    },
+    {
+     "see": "copies a little unlike yours",
+     "means": "a mouth or hands still learning | counts as same",
+     "next": "go on"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "hands-tell",
+   "can": "pair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a clap",
+      "b": "a \"shh\"",
+      "things": "none"
+     },
+     {
+      "a": "a knock on wood",
+      "b": "a tap on a metal pot",
+      "things": "a wooden board or table | a metal pot"
+     },
+     {
+      "a": "a high \"la\"",
+      "b": "a low \"la\"",
+      "things": "none"
+     },
+     {
+      "a": "a knock with a knuckle",
+      "b": "a tap with a fingernail",
+      "things": "a table or a box"
+     }
+    ]
+   },
+   "materials": "{things}",
+   "setup": "teach the sign first, in sight: hands together = same, hands wide apart = different | then adult sits behind child",
+   "ask": "adult makes two sounds, one after the other, equally loud | sometimes the same twice, sometimes {a} and {b} | child shows with hands | eight pairs, about half of them same, mixed | one right answer can be luck, look at the whole run",
+   "watch": [
+    {
+     "see": "nearly all right",
+     "means": "hears the difference and knows the words",
+     "next": "choose two sounds that are closer"
+    },
+    {
+     "see": "always shows different",
+     "means": "may think: two sounds, so two different things",
+     "next": "say: the same sound can come twice; do one in sight"
+    },
+    {
+     "see": "always shows same",
+     "means": "may be listening to that there was a sound, or likes the sign",
+     "next": "use two sounds that are far apart"
+    },
+    {
+     "see": "some right, some wrong",
+     "means": "the pair may be close, or attention went",
+     "next": "stop at four pairs; go back to copying"
+    }
+   ],
+   "safety": "sounds soft, not near ears"
+  },
+  {
+   "id": "three-toys-sing",
+   "can": "odd",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "two": "\"moo\"",
+      "one": "\"mee\""
+     },
+     {
+      "two": "a low \"la\"",
+      "one": "a high \"la\""
+     },
+     {
+      "two": "a long \"oo\"",
+      "one": "a short \"oo\""
+     },
+     {
+      "two": "\"ta, ta\"",
+      "one": "\"ta, ta, ta\""
+     },
+     {
+      "two": "a hum",
+      "one": "a hiss"
+     }
+    ]
+   },
+   "materials": "three toys",
+   "setup": "toys in a row, facing child | adult touches each toy in turn and gives it a voice, all equally loud | hold a book in front of your mouth, so ears do the work",
+   "ask": "two toys sing {two}, one toy sings {one} | say: one toy sang something different; which one? | child touches the toy | sing them again to check | move the odd one to another place each time, about six turns | then child gives the voices",
+   "watch": [
+    {
+     "see": "finds it most times",
+     "means": "can hold three sounds in mind and compare",
+     "next": "make the three closer"
+    },
+    {
+     "see": "chooses the last one each time",
+     "means": "remembers the last sound best",
+     "next": "sing the row twice before asking"
+    },
+    {
+     "see": "chooses a favorite toy",
+     "means": "the toys are more interesting than the sounds",
+     "next": "use three cups instead"
+    },
+    {
+     "see": "sings the odd sound but does not touch a toy",
+     "means": "heard it, lost the place",
+     "next": "sing back and let child touch the toy as you go"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-stayed-the-same",
+   "can": "way",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "first": "sing one line of a song loudly",
+      "second": "sing that line quietly",
+      "same": "the tune and the words",
+      "changed": "how loud it was"
+     },
+     {
+      "first": "clap a pattern of four claps",
+      "second": "pat the same pattern on your knees",
+      "same": "the pattern",
+      "changed": "what made the sound"
+     },
+     {
+      "first": "say \"good morning\" in your own voice",
+      "second": "say \"good morning\" in a squeaky voice",
+      "same": "the words",
+      "changed": "the voice"
+     },
+     {
+      "first": "sing one line of a song with its words",
+      "second": "hum that line",
+      "same": "the tune",
+      "changed": "the words were gone"
+     },
+     {
+      "first": "say \"up, up, up\" slowly",
+      "second": "say \"up, up, up\" fast",
+      "same": "the words",
+      "changed": "the speed"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "sit close, facing each other",
+   "ask": "adult: {first} | then: {second} | ask: what was the same? what was different? tell me or do it | same: {same} | different: {changed}",
+   "watch": [
+    {
+     "see": "tells or does both",
+     "means": "knows that sounds can match in one way only",
+     "next": "child makes a pair for adult"
+    },
+    {
+     "see": "says only what changed",
+     "means": "the change stands out",
+     "next": "say: yes; and what did I keep?"
+    },
+    {
+     "see": "says: the same, or: different, and stops",
+     "means": "also true in one way",
+     "next": "say: in one way, yes; listen for another way"
+    },
+    {
+     "see": "does it back without words",
+     "means": "shows it well",
+     "next": "put words to it: same words, new voice"
+    }
+   ],
+   "safety": "no shouting near ears"
+  },
+  {
+   "id": "two-of-a-kind",
+   "can": "real",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "two": [
+      "two doors in your home",
+      "two faucets, or one faucet running fast and slow",
+      "the footsteps of two people",
+      "two people saying \"hello\"",
+      "two plastic or metal cups tapped with a spoon"
+     ]
+    }
+   },
+   "materials": "none, only what is there",
+   "setup": "choose something really there: {two} | listen to one, then the other, two times each",
+   "ask": "ask: do they sound the same? what is alike? what is not? | child may copy them or show with hands | then with eyes closed: which one was that? | adult moves doors and faucets",
+   "watch": [
+    {
+     "see": "finds something alike and something different",
+     "means": "listens closely to real sounds",
+     "next": "look for a third of the same kind"
+    },
+    {
+     "see": "says the same, and they are nearly so",
+     "means": "may be right | some pairs are very alike",
+     "next": "ask: any tiny difference?"
+    },
+    {
+     "see": "tells how they look",
+     "means": "eyes came first",
+     "next": "close eyes and listen again"
+    },
+    {
+     "see": "tells whose it is or which one it is",
+     "means": "knows it by its sound",
+     "next": "ask: how did you know?"
+    }
+   ],
+   "safety": "adult moves doors, fingers clear | cold water only, wipe spills | indoors or in a yard, not at a street"
+  }
+ ],
+ "left_out": {
+  "twin shakers": "instruments-you-shake has them",
+  "bells or notes that must match exactly": "few homes have two that do",
+  "screen task": "a same-or-different game with whole runs would suit a screen, but no generator exists yet"
+ }
+}

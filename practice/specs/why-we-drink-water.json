@@ -1,0 +1,301 @@
+{
+ "topic": "why-we-drink-water",
+ "understand": {
+  "in-out": "water leaves the body all day: pee, sweat, breath, tears | drinking puts it back",
+  "jobs": "water is part of blood, helps carry food round the body, helps cool us with sweat, helps carry waste out as pee",
+  "when": "drink with meals, between meals, more when hot or active, and whenever thirsty",
+  "which": "water is the best everyday drink, plain milk is good too | sweet drinks hold water, with a lot of sugar",
+  "much": "more than half of the body is water"
+ },
+ "can": {
+  "leaves": {
+   "claim": "recognize",
+   "does": "finds signs that water leaves the body"
+  },
+  "cool": {
+   "claim": "explain",
+   "does": "feels that wet skin cools, and links it with sweat"
+  },
+  "more": {
+   "claim": "transfer",
+   "does": "picks the moment in a toy's day that calls for more water, with a reason"
+  },
+  "signs": {
+   "claim": "explain",
+   "does": "tells what a body feels like when it needs a drink"
+  },
+  "pour": {
+   "claim": "produce",
+   "does": "gets a drink of water for self"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "water-going-out",
+   "can": "leaves",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "a cool mirror or a cool spoon",
+      "do": "wipe it dry, breathe on it slowly, then touch it",
+      "sign": "breath"
+     },
+     {
+      "things": "a tissue",
+      "do": "dance or march hard to two songs on a warm day, then pat the forehead and neck",
+      "sign": "sweat; if there is none, that happens, so try the mirror"
+     },
+     {
+      "things": "clean hands",
+      "do": "touch your tongue with one finger",
+      "sign": "spit, which is mostly water"
+     }
+    ]
+   },
+   "materials": "{things}",
+   "setup": "{do}",
+   "ask": "ask: where did that water come from? | then: if water keeps going out, how do we put it back? | answer: from inside the body, as {sign}; we drink, and there is water in food too",
+   "watch": [
+    {
+     "see": "says it came from inside",
+     "means": "may know the body holds water",
+     "next": "ask: how else does water get out? pee and tears are good answers"
+    },
+    {
+     "see": "says it came from the tap or the air",
+     "means": "fair, water often does",
+     "next": "dry it, try again: what did you do just before it came?"
+    },
+    {
+     "see": "laughs about pee",
+     "means": "a true answer and a funny one",
+     "next": "say yes, that is one of the ways"
+    },
+    {
+     "see": "says drink to put it back",
+     "means": "may see why we drink",
+     "next": "ask: when do you think more goes out?"
+    }
+   ],
+   "safety": "mirror: adult holds it | wash hands before and after touching the mouth | clear floor space | stop if dizzy, hot or unwell | drink after moving"
+  },
+  {
+   "id": "wet-arm-dry-arm",
+   "can": "cool",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "wet": [
+      "a wet cloth",
+      "a wet hand"
+     ],
+     "fan": [
+      "a piece of cardboard",
+      "a thin book"
+     ]
+    }
+   },
+   "materials": "{wet} | {fan}",
+   "setup": "use lukewarm water, so the cooling comes from drying and not from cold water | wipe one forearm with {wet}, leave the other dry | make a little wind on both with {fan}",
+   "ask": "ask: which arm feels cooler? | then: when you run and get hot, what makes your skin wet? what might that do? | answer: the wet arm; sweat wets the skin and cools us as it dries | sweat is water we have drunk",
+   "watch": [
+    {
+     "see": "says the wet one, and links it to sweat",
+     "means": "may see one job of water in the body",
+     "next": "ask: so what does the body want after a lot of sweating?"
+    },
+    {
+     "see": "says the wet one only",
+     "means": "has felt it; the link comes later",
+     "next": "say it next time you are both hot"
+    },
+    {
+     "see": "says they feel the same",
+     "means": "may need more wind",
+     "next": "wet it again, fan longer"
+    },
+    {
+     "see": "wants the whole arm wet",
+     "means": "it feels good",
+     "next": "let them, then ask"
+    }
+   ],
+   "safety": "lukewarm water, never hot | fan away from faces | wipe up spills"
+  },
+  {
+   "id": "toys-hot-day",
+   "can": "more",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "toy": [
+      "a toy dog",
+      "a doll",
+      "a soft toy"
+     ]
+    },
+    "rows": [
+     {
+      "a": "playing ball in hot sun",
+      "b": "looking at a book in the shade",
+      "more": "playing ball, because it is hot, moving and sweating"
+     },
+     {
+      "a": "eating dry, salty crackers",
+      "b": "eating a juicy melon",
+      "more": "with the crackers; melon already holds a lot of water"
+     },
+     {
+      "a": "dancing for a long time",
+      "b": "taking a nap in a cool room",
+      "more": "dancing, because it is moving and getting warm"
+     }
+    ]
+   },
+   "materials": "{toy} | two cups, empty or with water",
+   "setup": "act out two parts of the day: {toy} is {a}; {toy} is {b} | which comes first does not matter",
+   "ask": "ask: when does {toy} want more water? why? | answer: {more} | a drink is fine at the other time too",
+   "watch": [
+    {
+     "see": "picks it and gives a reason such as hot, running or dry food",
+     "means": "may link water with what the body is doing",
+     "next": "ask: can you think of a time {toy} would want even more?"
+    },
+    {
+     "see": "gives a drink both times",
+     "means": "kind, and sensible",
+     "next": "ask: which time would {toy} drink the whole cup?"
+    },
+    {
+     "see": "picks by the story they like",
+     "means": "is playing",
+     "next": "act out only the two moments again, side by side"
+    },
+    {
+     "see": "gives {toy} juice or soda",
+     "means": "the drink they think of",
+     "next": "say: it is a drink too, with a lot of sugar; water does the job for every day"
+    }
+   ],
+   "safety": "pretend only: a child's own drinks are never held back | wipe up spills"
+  },
+  {
+   "id": "toy-cannot-talk",
+   "can": "signs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "toy": [
+      "a toy cat",
+      "a doll",
+      "a sock puppet"
+     ],
+     "turn": [
+      "you act it, your child guesses",
+      "your child acts it, you guess"
+     ]
+    }
+   },
+   "materials": "{toy}",
+   "setup": "{turn} | {toy} needs a drink and cannot say so",
+   "ask": "act it without words | then ask: what does your body do to tell you that you need water? | possible answers: dry mouth, thinking of a drink, tired, hot, dark yellow pee",
+   "watch": [
+    {
+     "see": "names a sign from their own body",
+     "means": "may notice thirst",
+     "next": "ask: what could you do then? who could you tell?"
+    },
+    {
+     "see": "says you just drink",
+     "means": "it may come before they notice",
+     "next": "ask next time they gulp a cup: what did your mouth feel like before?"
+    },
+    {
+     "see": "mixes it up with hunger",
+     "means": "the two feel close",
+     "next": "try a drink first and see"
+    },
+    {
+     "see": "says they are never thirsty",
+     "means": "busy children can miss it",
+     "next": "offer water with meals and in play breaks, no pressure"
+    }
+   ],
+   "safety": "a child who is very sleepy, hardly pees, or cannot keep drinks down needs medical advice"
+  },
+  {
+   "id": "my-own-cup",
+   "can": "pour",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "jug": [
+      "a small jug",
+      "a small plastic bottle"
+     ],
+     "when": [
+      "at snack time",
+      "after playing",
+      "at a meal"
+     ]
+    }
+   },
+   "materials": "{jug} with a little water | a cup | a towel",
+   "setup": "{when} | put them where child can reach",
+   "ask": "say: there is water when you want some | child pours and drinks as much or as little as they like | how much is up to child",
+   "watch": [
+    {
+     "see": "pours and stops before the top",
+     "means": "is judging how full",
+     "next": "use a smaller cup or a fuller jug"
+    },
+    {
+     "see": "pours too much",
+     "means": "stopping is the hard part",
+     "next": "hold the towel ready, mark a line on the cup"
+    },
+    {
+     "see": "pours and does not drink",
+     "means": "pouring is the fun, or not thirsty",
+     "next": "leave the cup there"
+    },
+    {
+     "see": "asks for another drink",
+     "means": "fine to ask",
+     "next": "say what there is today, water always"
+    }
+   ],
+   "safety": "adult stays near water | wipe up spills | cool water only | babies under about 6 months: no water unless a doctor says so | if a doctor has set how much a child drinks, follow that"
+  }
+ ],
+ "left_out": {
+  "which one needs water, on screen": "covered by why water is important",
+  "counting cups, reward charts": "needs differ by child, weather and food | pressure can spoil listening to thirst",
+  "good drinks and bad drinks sort": "families differ | say what is for every day",
+  "going without water to feel the difference": "unsafe",
+  "percent of the body": "a fact to hear, not to test"
+ }
+}

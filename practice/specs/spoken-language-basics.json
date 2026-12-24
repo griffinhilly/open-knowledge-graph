@@ -1,0 +1,85 @@
+{
+ "topic": "spoken-language-basics",
+ "understand": {
+  "both-ways": "talking goes two ways | one tells, the other listens and answers",
+  "answers-fit": "an answer goes with what the other person said",
+  "carries": "words can tell someone a thing they cannot see",
+  "any-form": "any language counts | signs, gestures and pictures count too"
+ },
+ "can": {
+  "turns": {"claim":"produce","does":"goes back and forth with a partner, with sounds, moves or words"},
+  "follow": {"claim":"recognize","does":"does what an unusual spoken request says, without pointing or other clues"},
+  "reply": {"claim":"produce","does":"answers or asks something that fits what was just said"},
+  "tell": {"claim":"transfer","does":"uses words to tell someone about a thing that person cannot see"}
+ },
+ "errors": {},
+ "tasks": [
+  {"id":"sound-swap","can":"turns","mode":"DO","judge":"nobody","medium":"adult","level":1,"gen":"adultCard",
+   "params": {"slots":{"how":["tap a pattern on your knees","make a silly sound","make a face or a slow wave"],"place":["in the bath","waiting for a bus","on the floor together"]}},
+   "materials": "none",
+   "setup": "face each other {place}",
+   "ask": "{how} | stop and look at child with interest | wait about five seconds | whatever child does, copy it, then add a little",
+   "watch": [
+    {"see":"answers with a sound, a move or a look","means":"taking turns, even without words","next":"keep going; let child lead"},
+    {"see":"copies you exactly","means":"a real turn","next":"change one small thing, see what child does"},
+    {"see":"goes on without stopping","means":"enjoying it; turns can come later","next":"join in, then stop together and laugh"},
+    {"see":"looks away or watches","means":"may need more time, or a rest","next":"wait longer; follow what child is looking at"}],
+   "safety": "in the bath: stay within reach the whole time | waiting for a bus: stand well back from the curb, child on the side away from the road, within reach"},
+  {"id":"odd-jobs","can":"follow","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard",
+   "params": {"slots": {}, "rows": [
+     {"job": "put the spoon under the book", "more": "put the sock on your head"},
+     {"job": "put the sock under the cup", "more": "give me the book"},
+     {"job": "put the book on the cup", "more": "hide the spoon behind you"},
+     {"job": "put the cup on the book", "more": "drop the sock on the floor"}]},
+   "materials": "a spoon | a sock | a plastic cup | a light book",
+   "setup": "all four things in front of child",
+   "ask": "say once, in the language child knows best: {job} | keep eyes and hands still | if that is easy, put things back and say both at once: {job}, and then {more}",
+   "watch": [
+    {"see": "does just what the words say", "means": "may understand the words without other clues | one job can be a lucky guess", "next": "try one more job; then let child give you an odd job"},
+    {"see": "uses the right things in a different place, such as side by side", "means": "may know the names, not yet the place word", "next": "show it while saying the place word; try with another thing"},
+    {"see": "uses the right things the other way round: the wrong one on top", "means": "may know the names, not yet which thing goes where; on and under may also be mixed", "next": "do both ways together, saying each one; then ask again"},
+    {"see": "does only the last part of two", "means": "may be a lot to hold in mind", "next": "one job at a time"},
+    {"see": "does something else, or plays", "means": "may not have heard, or has a better idea", "next": "join the play; say one short job later"}],
+   "safety": ""},
+  {"id":"puppet-news","can":"reply","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard",
+   "params": {"slots":{"news":["I found something in my shoe this morning","I made soup and it went wrong","I heard a funny noise under the bed","I got lost on the way to the kitchen"],"puppet":["a sock on your hand","a spoon with a face drawn on paper","a soft toy"]}},
+   "materials": "{puppet}",
+   "setup": "make the puppet talk to child",
+   "ask": "puppet says: {news} | then puppet stops and waits about ten seconds | if child asks, make up an answer and go on",
+   "watch": [
+    {"see":"asks about it, or says something that fits","means":"listened and answered","next":"puppet answers, tells one more bit, waits again"},
+    {"see":"tells own news that is linked","means":"links it to own life | a good turn","next":"puppet asks one question about child's news"},
+    {"see":"talks about something quite different","means":"may have own idea to share, or did not follow","next":"listen first; then puppet says its news again, shorter"},
+    {"see":"says nothing","means":"may be shy, or enjoying the show","next":"puppet whispers to you; you ask the first question aloud"}],
+   "safety": ""},
+  {"id":"what-is-in-the-bag","can":"tell","mode":"DO","judge":"adult","medium":"adult","level":3,"gen":"adultCard",
+   "params": {"slots": {"things": ["a sock, a wooden spoon and a hairbrush", "a banana, a toy with wheels and a plastic cup", "a hat, a towel and a book"], "who": ["you", "another person in the room", "someone on the phone"]}},
+   "materials": "a bag that cannot be seen through | {things}",
+   "setup": "set out {things} | guesser is {who} | anyone in the room who guesses looks away, you too if you are the guesser | child picks one in secret and hides it in the bag",
+   "ask": "when it is hidden, ask child to tell the guesser about it without saying its name | guesser makes a guess, or asks one question | then look in the bag together",
+   "watch": [
+    {"see": "tells what it looks like, feels like or is for", "means": "uses words to help someone who cannot see", "next": "swap: child looks away, you hide one and tell"},
+    {"see": "says the name at once", "means": "wants to tell | the no-name rule is hard", "next": "laugh, choose a new thing; or drop the rule and ask what it is for"},
+    {"see": "says: it is this, or shows it", "means": "may not yet think of what the other person cannot see", "next": "guesser says: I cannot see it; what do you do with it?"},
+    {"see": "uses gestures", "means": "telling in another way | counts if the guesser can see", "next": "put words to the gesture"}],
+   "safety": "cloth or paper bag, never plastic | nothing small, sharp or breakable"},
+  {"id":"real-question","can":"reply","mode":"DO","judge":"nobody","medium":"adult","level":1,"gen":"adultCard",
+   "params": {"slots":{"when":["while you cook or lay the table","while you walk","while you fold clothes"],"ask":["what do you think will happen next?","what was the funniest thing today?","what do you see that I have not seen?"]}},
+   "materials": "whatever is in your hands or around you",
+   "setup": "{when}, close enough to hear each other, no phone or TV on",
+   "ask": "say what you are doing in one full sentence | ask: {ask} | wait about ten seconds | answer what child says and add a little",
+   "watch": [
+    {"see":"answers in one word","means":"a full turn","next":"say it back a little longer: dog! | yes, a big wet dog"},
+    {"see":"says a word in own way, such as goed","means":"has worked out a rule of the language","next":"do not correct; answer with the usual word: yes, you went there"},
+    {"see":"asks you something else","means":"wants to lead","next":"follow child's question"},
+    {"see":"does not answer","means":"may be busy or thinking","next":"tell your own answer; ask again another day"},
+    {"see":"often does not react to voices or sounds, or you are worried about talking","means":"cannot be judged from a game","next":"ask child's doctor about a hearing check"}],
+   "safety": "while cooking: child away from the stove, hot pans and knives"}
+ ],
+ "left_out": {
+  "any screen task": "a screen cannot answer what a child says; back-and-forth with a person is the skill",
+  "whether child waited nicely": "waiting is not scored",
+  "long directions": "following-multi-step-directions covers three steps and more",
+  "saying sounds clearly": "speech sounds are for a specialist to check, not a game"
+ }
+}

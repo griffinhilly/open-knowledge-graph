@@ -1,0 +1,185 @@
+{
+ "title": "Halves and quarters",
+ "intro": "Your child is learning that two pieces are halves, and four pieces are quarters, only if they are the same size and together make the whole. Parts can look different from one way of cutting to another.",
+ "errors": {},
+ "tasks": {
+  "fair-for-two-toys": {
+   "title": "Fair for two toys",
+   "materials": "Two soft toys, {tool} and {thing}.",
+   "setup": "Sit the toys side by side. Put {thing} in front of your child, in one piece.",
+   "say": "\"Both toys want the same amount. Show me where to {verb}.\" Your child puts a finger there, and you {verb} just there. Ask, \"Is it fair? How can we find out?\" To test, {test}. If the parts are not equal, ask, \"What could we do now?\"",
+   "watch": [
+    {
+     "see": "Shows a place, then tests the parts.",
+     "means": "Your child may know that equal has to be checked.",
+     "next": "Ask, \"Are these two halves? How do you know?\""
+    },
+    {
+     "see": "Finds a way to measure first, by folding or by using a hand or a paper strip.",
+     "means": "This is careful planning.",
+     "next": "Ask, \"How does that help you find the middle?\""
+    },
+    {
+     "see": "Gives the smaller part away and says it is fine.",
+     "means": "Your child may be sharing by number of parts, one each.",
+     "next": "Ask, \"Would the other toy want to swap?\""
+    },
+    {
+     "see": "Wants to trim the bigger part when the parts are not equal.",
+     "means": "A good idea: it makes the two equal, with a bit left over.",
+     "next": "Ask, \"Is the bit part of the whole too?\" Then try once more with a new piece."
+    },
+    {
+     "see": "Says it is not fair, though the parts are equal.",
+     "means": "Your child may be looking at how they lie.",
+     "next": "Lay them level at one end and look at the other end."
+    }
+   ],
+   "safety": "You do the cutting and put the scissors out of reach after. Only an adult uses the table knife. Small pieces are a choking risk for a child under 3 or one who mouths things. Never put the yarn around a neck, and put it away after. With food, check for allergy, have your child sit down to eat and give small bites. Use playdough from a shop, or a recipe that cooks the dough. Never use dough made with raw flour: it can carry germs, and hands go to mouths. Playdough is not for eating. Many kinds contain wheat, so check for allergy. Keep it away from pets because of the salt.",
+   "values": {
+    "scissors, for the adult, and a few more strips the same": "scissors for you, a few more strips the same",
+    "a table knife, for the adult": "a table knife for you",
+    "scissors, for the adult, and more yarn": "scissors for you, more yarn"
+   }
+  },
+  "do-the-edges-have-to-meet": {
+   "title": "Do the edges meet",
+   "materials": "A pencil, scissors for you and {shape}. One more the same, for a second try.",
+   "setup": "Fold it once: {fold}. Open it and draw along the fold.",
+   "say": "\"Are these two halves? What do you think?\" Fold it again and ask, \"Do the edges meet?\" Then cut along the line. Your child lays one part on the other, turning or flipping it. The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Tests by laying one part on the other, turned if need be.",
+     "means": "Your child may know that equal size is what counts.",
+     "next": "Ask, \"Can you find a way to make halves of a new one, not the way we just did?\""
+    },
+    {
+     "see": "Says they are halves because there are two.",
+     "means": "That is a start, since there are two. To be halves they must also be the same size.",
+     "next": "Lay one on the other and ask, \"Does anything stick out all the time, whichever way you turn it?\""
+    },
+    {
+     "see": "Says no because of the fold or the look.",
+     "means": "It is sensible to look at that.",
+     "next": "Cut, turn and try every way. If one never covers the other, your child was right."
+    },
+    {
+     "see": "Tries one way only, then stops.",
+     "means": "Your child may not think of turning the piece.",
+     "next": "Ask, \"Could it lie another way?\""
+    }
+   ],
+   "safety": "You do the cutting and put the scissors out of reach after. Small paper pieces are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "halves; the edges meet": "halves, and the edges meet",
+    "halves, though the edges do not meet when it is folded; cut, turn one part half round, and it covers the other": "halves, though the edges do not meet when it is folded. Cut, turn one part halfway around, and it covers the other",
+    "not halves; one part is bigger whichever way you turn it": "not halves, because one part is bigger whichever way you turn it"
+   }
+  },
+  "guess-before-you-open": {
+   "title": "Guess before you open",
+   "materials": "A pencil, scissors for you and {shape}.",
+   "setup": "Your child watches while you fold it: {folds}. Keep it folded.",
+   "say": "\"When we open it, how many parts will the lines make? Bet with your fingers.\" Open it, draw along the lines and count. Ask, \"Are they quarters? How can we find out?\" Then cut along the lines and let your child lay the parts on each other. The answer: 4 parts, {ans}.",
+   "watch": [
+    {
+     "see": "Says four, tests, and tells whether they are quarters.",
+     "means": "Your child may be using both rules: four parts, and all equal.",
+     "next": "Ask, \"Which is bigger, one of these or half of the same sheet? Why?\""
+    },
+    {
+     "see": "Says two or three.",
+     "means": "Your child may be counting folds, or adding one for each.",
+     "next": "Open one fold at a time and ask, \"What did the second fold do to each part?\""
+    },
+    {
+     "see": "Says they are quarters because there are four.",
+     "means": "{fourm}.",
+     "next": "{fourn}"
+    },
+    {
+     "see": "Says four, and has seen it before.",
+     "means": "Your child may remember it.",
+     "next": "Before opening, fold the whole packet in half once more and ask, \"How many now?\" Count them after opening. The answer: {more}."
+    }
+   ],
+   "safety": "You do the cutting and put the scissors out of reach after. Small paper pieces are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "quarters: four small rectangles": "which are quarters: four small rectangles",
+    "quarters: four long strips": "which are quarters: four long strips",
+    "quarters: four triangles": "which are quarters: four triangles",
+    "not quarters: two thin strips and two big parts": "which are not quarters: two thin strips and two big parts",
+    "right here, and it still needs a test": "That is right here, and it still needs a test",
+    "counts the parts, not yet the size": "Your child is counting the parts, not yet looking at the size",
+    "lay them on each other to be sure": "Lay them on each other to be sure.",
+    "lay a thin one on a big one: would you swap?": "Lay a thin one on a big one and ask, \"Would you swap?\""
+   }
+  },
+  "different-but-the-same": {
+   "title": "Different but the same",
+   "materials": "2 paper squares with 8-inch sides in different colors, a pencil, a ruler, scissors for you and a soft toy.",
+   "setup": "Your child lays one square on the other: they are just the same size. Cut {a} from one and {b} from the other.",
+   "say": "In a toy voice, say, \"{says}\" Ask, \"Is Toy right? How could we find out? Show me where to cut one of them. Then you move the bits.\" The answer: it is the same amount. To show it, {how}. Play it again on another turn. Now Toy says, \"They are the same amount.\" Toy is right this time. Ask the same questions.",
+   "watch": [
+    {
+     "see": "Shows where to cut and moves the bits until one covers the other.",
+     "means": "Your child may see that the amount stays when the shape changes.",
+     "next": "Ask, \"Can you find one more way to make {part} of a square?\""
+    },
+    {
+     "see": "Says they are the same because each is {part} of the same square.",
+     "means": "That is a strong reason.",
+     "next": "Ask, \"Would it still be so if one square was bigger?\""
+    },
+    {
+     "see": "Agrees with Toy that one is more.",
+     "means": "This is natural, since your child is going by the look.",
+     "next": "Lay one on the other and say, \"This bit sticks out, that bit is empty. Could the bit go there?\""
+    },
+    {
+     "see": "Does not know what to cut.",
+     "means": "It is hard to see.",
+     "next": "Show the first cut and let your child move the bits."
+    }
+   ],
+   "safety": "You do the cutting and put the scissors out of reach after. Small paper pieces are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "the long one is more!": "The long one is more.",
+    "the triangle is more, it is so wide!": "The triangle is more. It is so wide.",
+    "the triangle is more, it is so big!": "The triangle is more. It is so big.",
+    "cut the strip straight across the middle, lay the two short bits side by side: they cover the small square": "cut the strip straight across the middle and lay the two short bits side by side. They cover the small square",
+    "cut the triangle from its square corner to the middle of its long side; long edges together, the two bits cover the small square, one of them turned": "cut the triangle from its square corner to the middle of its long side. With long edges together and one of them turned, the two bits cover the small square",
+    "lay the triangle with its square corner on a corner of the rectangle; cut off the point that sticks out past the long side, turn it half round: it fills the empty corner": "lay the triangle with its square corner on a corner of the rectangle. Cut off the point that sticks out past the long side and turn it halfway around. It fills the empty corner"
+   }
+  },
+  "pour-it-fair": {
+   "title": "Pour it fair",
+   "materials": "{k} clear plastic cups, all the same size and shape, water, a tray and a towel.",
+   "setup": "Put the cups on the tray on a level table, one cup nearly full and the rest empty.",
+   "say": "\"We have {k} thirsty toys. They want the same amount.\" Ask your child to pour until it is fair. Then ask, \"How do you know?\" The answer: the water stands equally high in every cup, so each holds {part} of the water. A hint if needed: {hint}.",
+   "watch": [
+    {
+     "see": "Pours a little, puts the cups side by side, looks and pours back.",
+     "means": "Your child is testing and correcting.",
+     "next": "Ask, \"What part of the water is in each cup?\""
+    },
+    {
+     "see": "Pours once and says done.",
+     "means": "Your child may be happy with some for each.",
+     "next": "Put two cups side by side, eyes level with the water, and ask, \"Would you swap?\""
+    },
+    {
+     "see": "Looks from above only.",
+     "means": "The height is hard to see from there.",
+     "next": "Crouch so that eyes are level with the water."
+    },
+    {
+     "see": "Says each cup is {part} full.",
+     "means": "Your child is nearly right about the cup, since the first one was nearly full. The question is what part of the water it holds.",
+     "next": "Ask, \"Where was all this water before?\""
+    }
+   ],
+   "safety": "Stay beside your child. Use plastic cups, not glass, and lukewarm or cool water, never hot. Empty all cups at once after and wipe wet floors."
+  }
+ }
+}

@@ -1,0 +1,462 @@
+{
+ "topic": "my-bones-hold-me-up",
+ "understand": {
+  "frame": "bones are the hard frame inside; without them a body could not stand or keep its shape",
+  "guard": "some bones sit round soft parts and guard them: skull, ribs, spine",
+  "alive": "bones in a living body are alive: they have blood, they feel pain, they grow and they mend",
+  "count": "a newborn has about 275 to 300 pieces of bone; many join while a child grows; most grown-ups have 206",
+  "others": "not every animal is held up by bones: some have a hard cover outside, some have neither"
+ },
+ "can": {
+  "frame": {
+   "claim": "transfer",
+   "does": "tells how an animal is held up, also when its look misleads"
+  },
+  "names": {
+   "claim": "recognize",
+   "does": "links a bone to its place or its job"
+  },
+  "shape": {
+   "claim": "explain",
+   "does": "finds that the shape of a support matters, not only its stuff"
+  },
+  "alive": {
+   "claim": "explain",
+   "does": "gives a reason why a bone in a body is not a dead stick"
+  },
+  "map": {
+   "claim": "produce",
+   "does": "draws the bones of a hand from feeling them, then checks the drawing"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "ask: if you pressed it gently, where would the hard part be?"
+  },
+  "soft-looking-no-bones": {
+   "looks": "says that a bendy animal, such as a snake, has no bones",
+   "suggests": "may think that what bends has no bones",
+   "next": "look up a picture of a snake's skeleton: very many short bones, with a bend between each two"
+  },
+  "every-animal-has-bones": {
+   "looks": "gives bones to a crab, an insect or a worm",
+   "suggests": "may think every animal is built like us",
+   "next": "ask: where is the hard part of a crab, inside or outside?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close in place or job",
+   "suggests": "may mix up two neighbors",
+   "next": "touch both places on your own body and say what each one does"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this one yet",
+   "next": "find that bone on your own body, then in a picture of a skeleton"
+  }
+ },
+ "lines": {
+  "held-up": "what holds this animal up, or gives it its shape?",
+  "held-up.in": "it has a skeleton of bones inside its body",
+  "held-up.out": "its hard part is on the outside, and it has no bones inside",
+  "held-up.none": "it has no bones and no hard outer cover | it is soft",
+  "which-bone": "which bone fits this clue?",
+  "which-bone.why": "each bone has its own place and shape | find it on yourself, or in a picture of a skeleton"
+ },
+ "tasks": [
+  {
+   "id": "what-holds-it-up",
+   "can": "frame",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "held-up",
+    "groups": {
+     "in": "bones inside",
+     "out": "a hard cover outside",
+     "none": "neither of these"
+    },
+    "items": [
+     {
+      "t": "a snake",
+      "g": "in",
+      "e": {
+       "none": "soft-looking-no-bones"
+      }
+     },
+     {
+      "t": "a frog",
+      "g": "in",
+      "e": {
+       "none": "soft-looking-no-bones"
+      }
+     },
+     {
+      "t": "a goldfish",
+      "g": "in",
+      "e": {
+       "none": "soft-looking-no-bones"
+      }
+     },
+     {
+      "t": "a bat",
+      "g": "in"
+     },
+     {
+      "t": "a whale",
+      "g": "in",
+      "e": {
+       "none": "soft-looking-no-bones"
+      }
+     },
+     {
+      "t": "an owl",
+      "g": "in"
+     },
+     {
+      "t": "a crab",
+      "g": "out",
+      "e": {
+       "in": "every-animal-has-bones"
+      }
+     },
+     {
+      "t": "a beetle",
+      "g": "out",
+      "e": {
+       "in": "every-animal-has-bones"
+      }
+     },
+     {
+      "t": "an ant",
+      "g": "out",
+      "e": {
+       "in": "every-animal-has-bones"
+      }
+     },
+     {
+      "t": "a grasshopper",
+      "g": "out",
+      "e": {
+       "in": "every-animal-has-bones"
+      }
+     },
+     {
+      "t": "a lobster",
+      "g": "out",
+      "e": {
+       "in": "every-animal-has-bones"
+      }
+     },
+     {
+      "t": "an earthworm",
+      "g": "none",
+      "e": {
+       "in": "every-animal-has-bones"
+      }
+     },
+     {
+      "t": "a jellyfish",
+      "g": "none",
+      "e": {
+       "in": "every-animal-has-bones"
+      }
+     },
+     {
+      "t": "an octopus",
+      "g": "none",
+      "e": {
+       "in": "every-animal-has-bones"
+      }
+     },
+     {
+      "t": "a sea anemone",
+      "g": "none",
+      "e": {
+       "in": "every-animal-has-bones"
+      }
+     },
+     {
+      "t": "a leech",
+      "g": "none",
+      "e": {
+       "in": "every-animal-has-bones"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-bone",
+   "can": "names",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "matchUp",
+   "params": {
+    "ask": "which-bone",
+    "pairs": [
+     {
+      "q": "It is a hard case around the brain",
+      "a": "skull",
+      "near": [
+       "jawbone"
+      ]
+     },
+     {
+      "q": "One of the curved bones around the heart and lungs",
+      "a": "rib",
+      "near": [
+       "spine",
+       "breastbone"
+      ]
+     },
+     {
+      "q": "A chain of small bones down the back",
+      "a": "spine",
+      "near": [
+       "rib",
+       "shoulder blade"
+      ]
+     },
+     {
+      "q": "It moves down when you open your mouth",
+      "a": "jawbone",
+      "near": [
+       "skull"
+      ]
+     },
+     {
+      "q": "A small bone at the front of the knee",
+      "a": "kneecap",
+      "near": [
+       "shin bone",
+       "thigh bone"
+      ]
+     },
+     {
+      "q": "The longest bone in the body",
+      "a": "thigh bone",
+      "near": [
+       "shin bone"
+      ]
+     },
+     {
+      "q": "The bone down the front of the lower leg",
+      "a": "shin bone",
+      "near": [
+       "thigh bone",
+       "kneecap"
+      ]
+     },
+     {
+      "q": "A flat bone at the back of the shoulder",
+      "a": "shoulder blade",
+      "near": [
+       "collarbone",
+       "spine"
+      ]
+     },
+     {
+      "q": "It runs from the breastbone to the shoulder",
+      "a": "collarbone",
+      "near": [
+       "shoulder blade",
+       "breastbone"
+      ]
+     },
+     {
+      "q": "A flat bone down the middle of the chest",
+      "a": "breastbone",
+      "near": [
+       "rib",
+       "collarbone"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "paper-leg",
+   "can": "shape",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "shape": "roll one sheet into a tube, about as wide as a cup",
+      "short": "round tube"
+     },
+     {
+      "shape": "fold one sheet into a tube with three flat sides",
+      "short": "three-sided tube"
+     },
+     {
+      "shape": "fold one sheet into a tube with four flat sides",
+      "short": "four-sided tube"
+     }
+    ]
+   },
+   "materials": "three sheets of the same paper | tape | a light paperback",
+   "setup": "make one paper leg: {shape}, taped, open ends top and bottom | the second sheet stays flat | the third is for the child's own idea",
+   "ask": "ask before testing: will the flat sheet stand on its edge? will the taped one? will it hold the book, laid flat on top? write the guess | test each | then: make a third leg that stands better | what did you change? | usual result: the flat sheet falls; the {short} stands and holds a light book when it is upright and the book is centered | same paper, other shape | say: the long bones in your legs are shaped like tubes too: hard walls, softer middle",
+   "watch": [
+    {
+     "see": "guesses, tests, then changes one thing",
+     "means": "may know how to find out which change helped",
+     "next": "ask: how can you be sure it was that change?"
+    },
+    {
+     "see": "says the paper got stronger",
+     "means": "close: the paper is the same, the shape holds better",
+     "next": "unroll or unfold it: is it a different paper?"
+    },
+    {
+     "see": "the leg buckles or tips",
+     "means": "too wide, too narrow, not upright, or a heavy book",
+     "next": "make it about as wide as a cup, stand it upright, try a lighter book"
+    },
+    {
+     "see": "says bones are hollow and empty",
+     "means": "half right",
+     "next": "say: the middle is filled with soft marrow, and marrow makes blood cells"
+    }
+   ],
+   "safety": "light book only, low table or floor, toes out of the way | scissors not needed"
+  },
+  {
+   "id": "is-a-bone-a-stick",
+   "can": "alive",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "Bones are dead, like dry sticks",
+      "answer": "bones in a living body have blood and living cells; a museum bone is dry because the animal died",
+      "hint": "blood flows through living bones"
+     },
+     {
+      "claim": "A broken bone stays broken for ever",
+      "answer": "most broken bones grow together again, often in some weeks; a doctor makes sure they lie in the right place",
+      "hint": "new bone grows across a break"
+     },
+     {
+      "claim": "Grown-ups have more bones than babies, because they are bigger",
+      "answer": "a newborn has about 275 to 300 pieces, most grown-ups 206; the bones get bigger, and many pieces join",
+      "hint": "some small pieces join into one bigger bone"
+     },
+     {
+      "claim": "You have the same bones all your life, and they never change",
+      "answer": "bones grow while you are young, and the body keeps taking away old bone and building new bone",
+      "hint": "your leg bones were shorter when you were a baby"
+     }
+    ]
+   },
+   "materials": "none | paper and pencil if child likes to draw the answer",
+   "setup": "say: a cousin has seen a plastic skeleton and is sure of this: \"{claim}\" | child writes or says a short answer to the cousin",
+   "ask": "ask: what would you tell the cousin? what do you know that shows it? | how could you check it: which book, page or person? | answer: {answer}",
+   "watch": [
+    {
+     "see": "gives a reason, such as growing, mending or feeling",
+     "means": "may see bone as a living part",
+     "next": "ask: then why is a bone in a museum dry?"
+    },
+    {
+     "see": "says only: that is wrong",
+     "means": "has the answer, not yet the reason",
+     "next": "ask: what would a cousin need to hear to believe you?"
+    },
+    {
+     "see": "agrees with the cousin",
+     "means": "the cousin's idea sounds sensible",
+     "next": "say one fact: {hint} | ask again"
+    },
+    {
+     "see": "tells of a broken bone, own or a friend's",
+     "means": "knows it from life",
+     "next": "listen; ask only what child wants to tell"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "map-of-my-hand",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "part": "one finger, not the thumb",
+      "answer": "three bones in a finger; it bends in the middle, near the tip, and where it meets the hand"
+     },
+     {
+      "part": "the thumb",
+      "answer": "two bones in the thumb itself, and one more in the hand below it"
+     },
+     {
+      "part": "the first finger and the back of the hand behind it",
+      "answer": "four bones in a line: three in the finger and one long one in the hand; it bends at three places"
+     }
+    ]
+   },
+   "materials": "paper | pencil | later: a picture of the bones of a hand, from a book or a health site",
+   "setup": "draw round your own hand | feel {part} with the other hand, gently, and find where it is hard and where it bends",
+   "ask": "say: draw the bones you think are in there; mark each place that bends | count your bones there | then compare with the picture: what did you miss? | answer: {answer}",
+   "watch": [
+    {
+     "see": "draws one bone between each two bends",
+     "means": "may see that bones do not bend; the places between them do",
+     "next": "ask: so how many bends does that give?"
+    },
+    {
+     "see": "draws one long bone all the way",
+     "means": "may feel a finger as one thing",
+     "next": "bend the finger slowly: where does it fold?"
+    },
+    {
+     "see": "counts one too few or too many",
+     "means": "the end near the palm is hard to feel",
+     "next": "feel for it while making a loose fist"
+    },
+    {
+     "see": "wants to draw the whole skeleton",
+     "means": "good",
+     "next": "feel one part at a time, draw it, look it up at the end"
+    }
+   ],
+   "safety": "press gently, only on yourself, not on a sore place | hands differ: use the fingers you have"
+  }
+ ],
+ "left_out": {
+  "joints and what moves them": "how-my-body-moves and bones-and-muscles",
+  "feeling the skull and ribs": "major-body-parts has it",
+  "sharks, turtles, spiders, slugs": "a shark's skeleton is not bone; a turtle has both; the others lead to arguments",
+  "good foods for bones": "no food lists on the cards; one line in the lesson"
+ },
+ "sources": [
+  "https://health.clevelandclinic.org/how-many-bones-does-a-baby-have (search summary)",
+  "https://www.nemours.org/kidshealth/parents/articles/bones-muscles-joints.html",
+  "https://hopkinsmedicine.org/health/conditions-and-diseases/fractures-in-children (search summary)"
+ ]
+}

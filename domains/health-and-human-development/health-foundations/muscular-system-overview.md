@@ -21,52 +21,68 @@ status: validated
 
 ## Core Idea
 
-The muscular system consists of over 600 muscles that enable movement, maintain posture, and produce heat. There are three types of muscle: skeletal muscle (attached to bones, under voluntary control), smooth muscle (in organ walls like the stomach and blood vessels, involuntary), and cardiac muscle (only in the heart, involuntary). Skeletal muscles work by contracting -- pulling on bones to create movement. They always work in pairs: when one muscle contracts (shortens) to bend a joint, its partner relaxes and stretches, and vice versa to straighten the joint. Muscles can only pull, never push, which is why they must work in opposing pairs.
+Muscles let you move, hold you up and make heat. There are over 600 of the kind that moves bones and face. There are three kinds: skeletal muscle, which most people can steer; smooth muscle in the walls of stomach, gut and blood vessels, which works by itself; and heart muscle, only in the heart, which beats by itself. A muscle pulls on a bone and can never push, so at a joint there is a muscle on either side: one bends, and the other straightens. A muscle can also pull without moving anything, such as when you hold a book.
 
 ## How It's Best Learned
 
-Have students make a fist and feel their biceps contract, then straighten their arm and feel the triceps engage -- this demonstrates opposing muscle pairs directly. Use the arm as the primary example: biceps bend the elbow (flexion), triceps straighten it (extension). Distinguish the three muscle types by function: "skeletal = you choose to move it, smooth = your body runs it automatically, cardiac = your heart's special muscle." Show images of the three types under a microscope -- skeletal is striped (striated), smooth is spindle-shaped, cardiac is striped but branched.
+Breathe as usual, use gentle effort and stop when anything hurts. Have no contests in strength or in holding your breath. Sitting versions count just as much. If a doctor has set limits, follow that plan. With chest pain while moving, or a racing heart at rest, stop and tell a grown-up, who calls the doctor now. If somebody passes out while moving or struggles for each breath, call 911.
+
+1. Put one hand on the front of your upper arm and bend the elbow against a little weight. The front gets hard. Now press the hand down on a table, and the back gets hard.
+2. Say each time which muscle pulls. None of them pushes.
+3. Make three columns: I decide, runs by itself, both. Put in kicking, the stomach kneading food, breathing, blinking and the heart.
+4. Look for muscles that work while you are still. Stand on one foot near a wall, or sit without leaning back.
+5. Explain to somebody how you can push a door though muscles only pull.
+
+If you are stuck, ask: what pulls here, and what does it pull on?
 
 ## Common Misconceptions
 
-- Thinking muscles can both push and pull -- muscles can only contract (pull). To move a joint in both directions requires at least two muscles pulling in opposite directions.
-- Believing the heart is a skeletal muscle because it's so strong -- cardiac muscle is a distinct type with unique properties (involuntary, self-stimulating, fatigue-resistant).
-- Thinking you only use muscles during exercise -- muscles maintain posture, move food through your digestive system, and keep your heart beating 24/7.
+- You may think muscles push. They only pull. When you push a door, a muscle pulls your elbow straight.
+- You may think all muscles obey you. Stomach, gut and heart work by themselves.
+- You may think muscles do nothing when you are still. They hold you up and keep heart and food going.
+- You may think the heart is like an arm muscle. It is a kind of its own, makes its own signal and hardly tires, because it lets go between beats.
+- You may think muscles are only in arms and legs. They are also in the face, tongue, belly, eyes, and inside tubes and organs.
 
 ## Questions
 
 ```yaml
-- question: "Why do skeletal muscles need to work in pairs to move a joint?"
+- question: "Why does a joint such as the elbow need a muscle on both sides?"
   type: multiple-choice
   options:
-    - "One muscle gets tired, so the other takes over"
-    - "Muscles can only pull (contract), not push, so two muscles pulling in opposite directions are needed to move a joint both ways"
-    - "Pairs of muscles are stronger than single muscles"
-    - "One muscle handles fast movements while the other handles slow movements"
+    - "One rests while the other one works for it"
+    - "Each muscle can only pull, never push"
+    - "Two muscles are always stronger than one"
+    - "One is for fast moves and one for slow moves"
   answer: 1
-  explanation: "Muscles generate force in only one direction: they shorten (contract) and pull. A single muscle can bend your elbow by pulling your forearm up, but it cannot push your forearm back down. You need a second muscle on the opposite side to pull in the other direction. The biceps bends the elbow; the triceps straightens it. This opposing pair arrangement is the only way muscles can produce two-directional movement at a joint."
+  explanation: "The biceps on the front pulls the forearm up, and it cannot push it down again. The triceps on the back pulls the arm straight."
 
-- question: "The muscles in your stomach wall that churn food during digestion are skeletal muscles you control voluntarily."
+- question: "You can tell the muscles in your stomach to stop and start."
   type: true-false
   answer: false
-  explanation: "The muscles in your stomach (and throughout your digestive tract) are smooth muscle, which operates involuntarily -- your nervous system controls them automatically without you having to think about it. You cannot consciously decide to churn your stomach faster. Skeletal muscles are the ones attached to bones that you control voluntarily, like the muscles in your arms and legs."
+  explanation: "The walls of stomach and gut are smooth muscle. It works by itself, also when you sleep. You cannot make it go faster by wanting to. The muscles that move your arms and legs are another kind."
 
-- question: "Describe the three types of muscle tissue and where each is found in the body."
+- question: "Name the three kinds of muscle and one place for each."
   type: short-answer
-  answer: "Skeletal muscle is attached to bones and is under voluntary control -- it moves your arms, legs, and face. Smooth muscle is found in the walls of organs like the stomach, intestines, and blood vessels and works involuntarily. Cardiac muscle is found only in the heart and works involuntarily, beating continuously without tiring."
-  explanation: "The three muscle types differ in structure, location, and control. Skeletal muscle is striated (striped) and voluntary. Smooth muscle is non-striated and involuntary. Cardiac muscle is striated but involuntary, with unique properties that allow it to beat rhythmically for a lifetime without fatigue -- a capability neither of the other two types has."
+  answer: "Skeletal muscle: arms, legs, face. Smooth muscle: stomach, gut, blood vessels. Heart muscle: only in the heart."
+  explanation: "Skeletal muscle is the kind most people can steer. The other two work by themselves. The heart hardly tires, since it lets go between beats."
 ```
 
 ## Explainer
 
-You've learned about bones and how they form the framework of your body. But bones can't move on their own -- they need **muscles** to pull on them. The muscular system provides the force that makes movement possible, from running and jumping to blinking and smiling.
+Bones cannot move by themselves. **Muscles** pull on them. Your brain sends a signal along a **nerve**, and the muscle pulls. A tough cord, the **tendon**, passes the pull on to the bone. A **ligament** is another tough band: it ties bone to bone.
 
-Your body has over **600 skeletal muscles** -- the type attached to bones that you control voluntarily. When your brain sends a signal through a nerve to a skeletal muscle, the muscle contracts (shortens), pulling on the bone it's attached to. Muscles connect to bones through tough, cord-like tissues called **tendons**. When your biceps muscle contracts, it pulls on your forearm bones through a tendon, bending your elbow. But here's the critical detail: **muscles can only pull, never push**. So how does your elbow straighten back out?
+Since muscles only pull, they often work in pairs. The **biceps**, on the front of your upper arm, bends your elbow. The **triceps**, on the back, straightens it. The front of your thigh straightens your knee. The **hamstrings**, at the back, bend it.
 
-The answer is **opposing pairs**. On the back of your upper arm, the **triceps** muscle does the opposite job of the biceps. When the triceps contracts, it pulls the forearm in the other direction, straightening the elbow. Meanwhile, the biceps relaxes and stretches. Every voluntary movement in your body involves at least one pair of muscles working in opposition. Your quadriceps (front of thigh) and hamstrings (back of thigh) are another major pair -- quads straighten the knee, hamstrings bend it.
+Holding still is work too. Your arm gets tired when you hold something out for long.
 
-But skeletal muscle is only one of three types. **Smooth muscle** lines the walls of your internal organs -- your stomach, intestines, blood vessels, and bladder. You can't control smooth muscle voluntarily; it operates on autopilot, contracting in slow, rhythmic waves to push food through your digestive system, regulate blood flow, and control other internal processes.
+There are three kinds. The kind you steer is **skeletal muscle**. Most are tied to bones, and some in your face are tied to skin.
 
-**Cardiac muscle** is found only in your heart. It shares some features with both other types: it's striated (striped) like skeletal muscle, but involuntary like smooth muscle. Its unique property is that it can generate its own electrical signals and contract rhythmically without any input from your brain -- which is why a heart can keep beating briefly even when removed from the body. Cardiac muscle is also extraordinarily fatigue-resistant: it contracts about 100,000 times a day for your entire life without resting.
+**Smooth muscle** is in your stomach, gut, bladder and blood vessels. It works by itself. It squeezes in slow waves and moves food along. It makes blood vessels narrower or wider. It also makes goose bumps and changes the dark dot in your eye.
 
-Muscles also produce **heat** as a byproduct of contraction. In fact, muscle activity generates about 85% of your body heat. Shivering -- the involuntary rapid contraction of skeletal muscles -- is your body's emergency heating system when you're cold.
+**Heart muscle** is only in your heart. It makes its own signal. It hardly tires, since it lets go between beats.
+
+The **diaphragm** is the muscle under your lungs. It moves down so that air comes in.
+
+Working muscles give off heat, so you get warm when you run. Shivering is muscles making quick small pulls to warm you. Shivering with confusion, slurred speech or great sleepiness is an emergency: tell a grown-up at once and call 911.
+
+In some people, after an illness or injury or from birth, the signals do not get through well, or muscles move by themselves. Other people, a chair or a brace can help.

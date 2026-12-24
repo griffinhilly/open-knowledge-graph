@@ -1,0 +1,17 @@
+{
+ "id": "listening-for-sounds",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Letting sounds wash over you without thinking\", \"Paying close attention to what you hear and noticing details\", \"Only listening to music you like\", \"Covering your ears\"]",
+   "new": "  options: [\"Letting sounds wash over you without thinking about them\", \"Paying close attention to what you hear and noticing details\", \"Only listening to music you like\", \"Covering your ears\"]",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"Nothing, all sounds are the same\", \"Whether a sound is high or low, loud or quiet, fast or slow\", \"Only the name of the sound\", \"What color the sound is\"]",
+   "new": "  options: [\"Nothing, because all sounds are exactly the same as each other\", \"Whether a sound is high or low, loud or quiet, fast or slow\", \"Only the name of the sound\", \"What color the sound is\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

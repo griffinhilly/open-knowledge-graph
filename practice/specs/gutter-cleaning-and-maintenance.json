@@ -1,0 +1,481 @@
+{
+ "topic": "gutter-cleaning-and-maintenance",
+ "understand": {
+  "job": "a gutter catches the rain from the roof, and the downspout leads it away from the house",
+  "clog": "leaves stop the water; it runs over the edge and down to the foundation",
+  "slope": "the gutter leans a little toward the downspout",
+  "guard": "a guard keeps leaves out, not grit and seeds",
+  "who": "a child knows the signs, tells a grown-up and never climbs; ladder work is for grown-ups, roofs and high gutters for trained people"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "knows who does which gutter job"
+  },
+  "path": {
+   "claim": "explain",
+   "does": "follows the water when something is wrong"
+  },
+  "model": {
+   "claim": "transfer",
+   "does": "tests slope, leaves and a guard on a model"
+  },
+  "look": {
+   "claim": "produce",
+   "does": "reads the signs of a clog in a drawing and reports them"
+  }
+ },
+ "errors": {
+  "too-careful": {
+   "looks": "hands a small safe job to someone else",
+   "suggests": "may not know yet how simple it is",
+   "next": "do it once together and see that nothing in it can hurt"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that is not theirs",
+   "suggests": "may want to help, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained or big enough for it?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look at a picture together and ask what it does"
+  },
+  "forgets-the-pull": {
+   "looks": "forgets that water runs down, or where it ends up",
+   "suggests": "may stop at the place where the water leaves the pipe",
+   "next": "ask: and where does it go next?"
+  },
+  "guard-means-never": {
+   "looks": "thinks one thing bought once does the job for ever",
+   "suggests": "may have heard it in an advertisement",
+   "next": "ask: what is small enough to get through?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks from outside",
+   "suggests": "may think you can see heat, germs or danger",
+   "next": "ask: what can we not see here? how could we find out safely?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  }
+ },
+ "lines": {
+  "gutter": "who does this?",
+  "gutter.you": "this is done at a table or by telling somebody | nobody has to climb or lift",
+  "gutter.grown": "it is heavy, sharp, or a short climb | a grown-up knows when to stop",
+  "gutter.pro": "it is high, on the roof, or near wires | a fall or a shock can kill",
+  "rain.over": "what is the most likely reason?",
+  "rain.over.why": "water that cannot get to the downspout runs over the edge",
+  "rain.base": "what can happen?",
+  "rain.base.why": "wet soil presses against the wall under the ground, and water finds cracks",
+  "rain.guard": "what do they forget?",
+  "rain.guard.why": "a guard helps with leaves; somebody still has to check",
+  "rain.end": "what would help?",
+  "rain.end.why": "water let out some five feet from the wall does not soak the foundation",
+  "rain.slope": "what is wrong?",
+  "rain.slope.why": "water runs only downhill; a gutter leans a little, so little that you hardly see it",
+  "rain.plant": "what does that tell you?",
+  "rain.plant.why": "old leaves turned to soil; seeds need that; the water has no room",
+  "rain.spring": "why look again in spring?",
+  "rain.spring.why": "a look in fall and one in spring suits many homes; more often under trees",
+  "rain.friend": "what do you do?",
+  "rain.friend.why": "a child does not go on a ladder, also not a little way; a ball is not worth a fall"
+ },
+ "tasks": [
+  {
+   "id": "whose-gutter-job",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "gutter",
+    "groups": {
+     "you": "you",
+     "grown": "a grown-up, from the ground or a low ladder",
+     "pro": "trained people"
+    },
+    "items": [
+     {
+      "t": "tell a grown-up that rain runs over the edge",
+      "g": "you",
+      "e": {
+       "grown": "too-careful",
+       "pro": "too-careful"
+      }
+     },
+     {
+      "t": "draw the house and mark each downspout",
+      "g": "you",
+      "e": {
+       "grown": "too-careful",
+       "pro": "too-careful"
+      }
+     },
+     {
+      "t": "explain what a wet stripe on the wall can mean",
+      "g": "you",
+      "e": {
+       "grown": "too-careful",
+       "pro": "too-careful"
+      }
+     },
+     {
+      "t": "fold a small gutter out of cardboard",
+      "g": "you",
+      "e": {
+       "grown": "too-careful",
+       "pro": "too-careful"
+      }
+     },
+     {
+      "t": "write the date of the last cleaning on the calendar",
+      "g": "you",
+      "e": {
+       "grown": "too-careful",
+       "pro": "too-careful"
+      }
+     },
+     {
+      "t": "remind the family in fall and in spring",
+      "g": "you",
+      "e": {
+       "grown": "too-careful",
+       "pro": "too-careful"
+      }
+     },
+     {
+      "t": "ask who cleans the gutters",
+      "g": "you",
+      "e": {
+       "grown": "too-careful",
+       "pro": "too-careful"
+      }
+     },
+     {
+      "t": "scoop leaves from a low shed gutter",
+      "g": "grown",
+      "e": {
+       "you": "does-too-much",
+       "pro": "too-careful"
+      }
+     },
+     {
+      "t": "set up a stepladder on flat ground",
+      "g": "grown",
+      "e": {
+       "you": "does-too-much",
+       "pro": "too-careful"
+      }
+     },
+     {
+      "t": "move a heavy stone under a downspout",
+      "g": "grown",
+      "e": {
+       "you": "does-too-much",
+       "pro": "too-careful"
+      }
+     },
+     {
+      "t": "push a longer pipe on the end of a downspout",
+      "g": "grown",
+      "e": {
+       "you": "does-too-much",
+       "pro": "too-careful"
+      }
+     },
+     {
+      "t": "pull leaves with sharp bits out of the downspout end",
+      "g": "grown",
+      "e": {
+       "you": "does-too-much",
+       "pro": "too-careful"
+      }
+     },
+     {
+      "t": "decide whether the ground is firm enough for a ladder",
+      "g": "grown",
+      "e": {
+       "you": "does-too-much",
+       "pro": "too-careful"
+      }
+     },
+     {
+      "t": "carry the ladder back to the garage",
+      "g": "grown",
+      "e": {
+       "you": "does-too-much",
+       "pro": "too-careful"
+      }
+     },
+     {
+      "t": "clean the gutter above the second floor",
+      "g": "pro",
+      "e": {
+       "you": "does-too-much",
+       "grown": "does-too-much"
+      }
+     },
+     {
+      "t": "walk on the roof to look for loose shingles",
+      "g": "pro",
+      "e": {
+       "you": "does-too-much",
+       "grown": "does-too-much"
+      }
+     },
+     {
+      "t": "work on a gutter beside a power line",
+      "g": "pro",
+      "e": {
+       "you": "does-too-much",
+       "grown": "does-too-much"
+      }
+     },
+     {
+      "t": "knock ice off the edge of the roof",
+      "g": "pro",
+      "e": {
+       "you": "does-too-much",
+       "grown": "does-too-much"
+      }
+     },
+     {
+      "t": "screw a high gutter back on",
+      "g": "pro",
+      "e": {
+       "you": "does-too-much",
+       "grown": "does-too-much"
+      }
+     },
+     {
+      "t": "change rotten boards under the roof",
+      "g": "pro",
+      "e": {
+       "you": "does-too-much",
+       "grown": "does-too-much"
+      }
+     },
+     {
+      "t": "clean a gutter over a steep slope",
+      "g": "pro",
+      "e": {
+       "you": "does-too-much",
+       "grown": "does-too-much"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-does-it-go",
+   "can": "path",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "rain",
+    "items": [
+     {
+      "id": "over",
+      "show": "It rains hard. Water falls over the edge of the gutter in the middle, like a curtain.",
+      "a": "Leaves block the way",
+      "no": {
+       "The downspout lets too much water through": "does-not-know-it-yet",
+       "The rain is warmer than usual": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "base",
+      "show": "Water falls beside the wall of the house all winter.",
+      "a": "The basement gets damp",
+      "no": {
+       "The roof starts to leak": "does-not-know-it-yet",
+       "The attic gets wet": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "guard",
+      "show": "A family puts a net over the gutter. They say: we never have to look again.",
+      "a": "Grit and small seeds slip through",
+      "no": {
+       "Rain cannot get in now": "does-not-know-it-yet",
+       "Leaves get in twice as fast": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "end",
+      "show": "A downspout ends right beside the wall.",
+      "a": "A longer end that leads the water away",
+      "no": {
+       "A narrower pipe": "does-not-know-it-yet",
+       "A flower bed that keeps the water there": "forgets-the-pull"
+      }
+     },
+     {
+      "id": "slope",
+      "show": "A gutter has no leaves in it. After the rain, water still stands at one end.",
+      "a": "It does not lean toward the downspout",
+      "no": {
+       "It needs a lid to keep the rain from standing": "guard-means-never",
+       "It has too many downspouts": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "plant",
+      "show": "Small green plants grow out of the gutter.",
+      "a": "There is wet dirt in it",
+      "no": {
+       "It is in good order": "goes-by-the-look",
+       "It is made of wood": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "spring",
+      "show": "The gutter was cleaned in fall, after the leaves were down.",
+      "a": "Seeds and twigs came down in winter",
+      "no": {
+       "Gutters shrink in winter": "does-not-know-it-yet",
+       "Rain falls only in spring": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "friend",
+      "show": "Your ball lies in the gutter. A ladder leans on the wall.",
+      "a": "Leave it and tell a grown-up",
+      "no": {
+       "Climb up while a friend holds the ladder": "stays-in-danger",
+       "Climb only halfway up": "stays-in-danger"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "gutter-on-a-tray",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "change": "lay it flat, then lift one end by the thickness of a finger",
+      "out": "flat: water stands; lifted: it runs to the low end"
+     },
+     {
+      "change": "low end down, a ball of wet leaves in the middle",
+      "out": "water rises behind the leaves and runs over the side"
+     },
+     {
+      "change": "low end down, a piece of net on top, then sprinkle leaves and sand",
+      "out": "leaves stay on the net, sand falls through"
+     },
+     {
+      "change": "with the low end down, first use a short end over a sponge, then a straw that leads past it",
+      "out": "with the short end the sponge, our wall, gets wet; with the long one it stays dry"
+     }
+    ]
+   },
+   "materials": "A strip of cereal-box cardboard as long as an arm, folded into an open channel and covered with wide tape so that water runs on it, a tray with a rim, a cup of water, a spoon, leaves, sand, a piece of net from a fruit bag, a sponge, and a straw",
+   "setup": "the taped cardboard is the gutter, and the spoon makes rain | today: {change}",
+   "ask": "bet: where will the water go? | rain with ten spoons, slowly | what happened? likely: {out} | ask: what would that be on a real house? who would get wet? | change one more thing and try again",
+   "watch": [
+    {
+     "see": "says where the water goes next, and next",
+     "means": "your child may follow the whole way of the rain",
+     "next": "ask, \"What would that look like on a real wall?\""
+    },
+    {
+     "see": "gets water running under the cardboard",
+     "means": "the tape has a gap",
+     "next": "tape it again, or fold a new one"
+    },
+    {
+     "see": "pours it all at once",
+     "means": "makes a flood",
+     "next": "say: that is a storm; now try a drizzle"
+    }
+   ],
+   "safety": "wipe the floor | wash hands after playing with leaves and sand"
+  },
+  {
+   "id": "house-detective",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "clue": "rain that falls over the middle of the gutter like a curtain, while nothing comes out of the downspout",
+      "means": "leaves or dirt block the way to the downspout",
+      "who": "a grown-up with a stepladder if the gutter is low, and trained people if it is high"
+     },
+     {
+      "clue": "a puddle and washed-out soil beside the wall, right where the downspout ends",
+      "means": "the water is let out too close to the wall and soaks the ground there",
+      "who": "a grown-up, who puts a longer end on the downspout from the ground"
+     },
+     {
+      "clue": "small green plants that grow out of a gutter above the second floor",
+      "means": "there is wet dirt in the gutter, and the water has no room",
+      "who": "trained people, because it is high"
+     },
+     {
+      "clue": "a gutter that hangs down in the middle, with a wet stripe on the wall below it",
+      "means": "water stands in the low place and runs over there",
+      "who": "trained people, and nobody walks under it until then"
+     }
+    ]
+   },
+   "materials": "paper and pencils",
+   "setup": "draw a simple house with a roof, a gutter and a downspout | add this clue without a word: {clue}",
+   "ask": "\"You are the house detective | what is wrong here?\" | what it means: {means} | your child draws the way of the water with arrows | \"Where would the water like to go? | what stops it?\" | then your child writes one sentence for a report: what, where, since when | ask, \"Who can mend it?\" | answer: {who} | ask, \"You notice something like this on a real house | what do you do?\" (Stay away from it, and tell a grown-up.)",
+   "watch": [
+    {
+     "see": "tells what and where in one sentence",
+     "means": "your child may give a report that someone can use",
+     "next": "ask, \"What would the grown-up want to know next?\""
+    },
+    {
+     "see": "finds nothing",
+     "means": "the clue may be too small in the drawing",
+     "next": "follow one raindrop with your finger from the roof to the ground"
+    },
+    {
+     "see": "wants to go up and look at our own gutter",
+     "means": "your child is curious",
+     "next": "say, \"Nobody has to climb to find out | rain shows it, and a grown-up looks.\""
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "watching the real gutter": "windows, ice, loose gutters, wires and streets; a grown-up looks, a child reports what it happens to notice",
+  "cleaning": "a fall from a ladder can kill",
+  "roof work": "trained people"
+ },
+ "sources": [
+  "https://www.orthoinfo.org/laddersafety (from practice/SAFETY-FACTS.md, not opened again)",
+  "https://www.osha.gov/sites/default/files/publications/portable_ladder_qc.pdf (from practice/SAFETY-FACTS.md, not opened again)",
+  "https://www.statefarm.com/simple-insights/residence/stepbystep-guide-to-gutter-cleaning (summary only: tall home or uneasy on a ladder: hire someone)",
+  "https://basc.pnnl.gov/resource-guides/gutters-and-downspouts (opened: at least 1/16 inch per foot, more than half an inch in ten feet; downspout at least 5 feet from the foundation)"
+ ]
+}

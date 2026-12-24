@@ -1,0 +1,418 @@
+{
+ "topic": "shape-and-form",
+ "understand": {
+  "shape": "shape: flat, with height and width",
+  "form": "form: solid, with height, width and depth; you can go around it",
+  "trick": "a drawing on paper stays flat; light and dark make it look solid",
+  "faces": "one solid thing has many outlines; it depends on where you stand"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells flat, solid, and flat that looks solid apart"
+  },
+  "light": {
+   "claim": "explain",
+   "does": "finds how light and dark run over a solid thing"
+  },
+  "shade": {
+   "claim": "produce",
+   "does": "shades a circle so that others can say where the lamp is"
+  },
+  "views": {
+   "claim": "transfer",
+   "does": "works out a solid thing from its outlines"
+  }
+ },
+ "errors": {
+  "takes-the-picture-for-the-thing": {
+   "looks": "calls a picture of a solid thing solid",
+   "suggests": "the shading does its work",
+   "next": "run a hand over the page: could you pick it up?"
+  },
+  "overlooks-the-shading": {
+   "looks": "misses that a flat picture looks solid",
+   "suggests": "may go by the paper only",
+   "next": "ask: does it look as if you could roll it or put something in it?"
+  },
+  "calls-a-solid-flat": {
+   "looks": "calls a solid thing flat",
+   "suggests": "in talk, shape is used for both",
+   "next": "ask: could you walk around it?"
+  },
+  "sees-depth-in-a-plain-shape": {
+   "looks": "calls a plain flat shape solid, or says it looks solid",
+   "suggests": "may think of the real thing, or mix up the two words, or guess",
+   "next": "draw a plain circle and a shaded one | ask: which one looks as if it could roll?"
+  }
+ },
+ "lines": {
+  "flat-or-solid": "which one is it?",
+  "flat-or-solid.flat": "it has height and width only, and nothing makes it look solid",
+  "flat-or-solid.solid": "it has depth: you could hold it or go around it",
+  "flat-or-solid.trick": "the picture is flat, but light, dark or slanted lines make it look solid"
+ },
+ "tasks": [
+  {
+   "id": "flat-solid-or-a-trick",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "flat-or-solid",
+    "groups": {
+     "flat": "Flat, and looks flat",
+     "solid": "Really solid",
+     "trick": "Flat, but looks solid"
+    },
+    "items": [
+     {
+      "t": "A circle drawn with one line",
+      "g": "flat",
+      "e": {
+       "solid": "sees-depth-in-a-plain-shape",
+       "trick": "sees-depth-in-a-plain-shape"
+      }
+     },
+     {
+      "t": "A square colored in with one even red",
+      "g": "flat",
+      "e": {
+       "solid": "sees-depth-in-a-plain-shape",
+       "trick": "sees-depth-in-a-plain-shape"
+      }
+     },
+     {
+      "t": "The black outline of a tree",
+      "g": "flat",
+      "e": {
+       "solid": "sees-depth-in-a-plain-shape",
+       "trick": "sees-depth-in-a-plain-shape"
+      }
+     },
+     {
+      "t": "A triangle on a road sign",
+      "g": "flat",
+      "e": {
+       "solid": "sees-depth-in-a-plain-shape",
+       "trick": "sees-depth-in-a-plain-shape"
+      }
+     },
+     {
+      "t": "A dark shadow on the ground",
+      "g": "flat",
+      "e": {
+       "solid": "sees-depth-in-a-plain-shape",
+       "trick": "sees-depth-in-a-plain-shape"
+      }
+     },
+     {
+      "t": "A letter A printed in a book",
+      "g": "flat",
+      "e": {
+       "solid": "sees-depth-in-a-plain-shape",
+       "trick": "sees-depth-in-a-plain-shape"
+      }
+     },
+     {
+      "t": "A heart colored in with one crayon, all even",
+      "g": "flat",
+      "e": {
+       "solid": "sees-depth-in-a-plain-shape",
+       "trick": "sees-depth-in-a-plain-shape"
+      }
+     },
+     {
+      "t": "An orange in a bowl",
+      "g": "solid",
+      "e": {
+       "flat": "calls-a-solid-flat",
+       "trick": "calls-a-solid-flat"
+      }
+     },
+     {
+      "t": "A snowball in your hand",
+      "g": "solid",
+      "e": {
+       "flat": "calls-a-solid-flat",
+       "trick": "calls-a-solid-flat"
+      }
+     },
+     {
+      "t": "A cat made of clay",
+      "g": "solid",
+      "e": {
+       "flat": "calls-a-solid-flat",
+       "trick": "calls-a-solid-flat"
+      }
+     },
+     {
+      "t": "A wooden block with painted sides",
+      "g": "solid",
+      "e": {
+       "flat": "calls-a-solid-flat",
+       "trick": "calls-a-solid-flat"
+      }
+     },
+     {
+      "t": "A stone statue of a horse",
+      "g": "solid",
+      "e": {
+       "flat": "calls-a-solid-flat",
+       "trick": "calls-a-solid-flat"
+      }
+     },
+     {
+      "t": "A tin can with a printed label",
+      "g": "solid",
+      "e": {
+       "flat": "calls-a-solid-flat",
+       "trick": "calls-a-solid-flat"
+      }
+     },
+     {
+      "t": "An egg in a nest",
+      "g": "solid",
+      "e": {
+       "flat": "calls-a-solid-flat",
+       "trick": "calls-a-solid-flat"
+      }
+     },
+     {
+      "t": "A photo of a teapot",
+      "g": "trick",
+      "e": {
+       "flat": "overlooks-the-shading",
+       "solid": "takes-the-picture-for-the-thing"
+      }
+     },
+     {
+      "t": "A circle shaded to look like a ball",
+      "g": "trick",
+      "e": {
+       "flat": "overlooks-the-shading",
+       "solid": "takes-the-picture-for-the-thing"
+      }
+     },
+     {
+      "t": "A box drawn so that you see three sides",
+      "g": "trick",
+      "e": {
+       "flat": "overlooks-the-shading",
+       "solid": "takes-the-picture-for-the-thing"
+      }
+     },
+     {
+      "t": "A painted apple with a shadow under it",
+      "g": "trick",
+      "e": {
+       "flat": "overlooks-the-shading",
+       "solid": "takes-the-picture-for-the-thing"
+      }
+     },
+     {
+      "t": "A film of a rolling ball on a screen",
+      "g": "trick",
+      "e": {
+       "flat": "overlooks-the-shading",
+       "solid": "takes-the-picture-for-the-thing"
+      }
+     },
+     {
+      "t": "A painting of a stone pillar, lit from one side",
+      "g": "trick",
+      "e": {
+       "flat": "overlooks-the-shading",
+       "solid": "takes-the-picture-for-the-thing"
+      }
+     },
+     {
+      "t": "A chalk drawing of a hole that seems deep",
+      "g": "trick",
+      "e": {
+       "flat": "overlooks-the-shading",
+       "solid": "takes-the-picture-for-the-thing"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "follow-the-light",
+   "can": "light",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a plain ball or an orange",
+      "how": "light slides slowly into dark, with no edge"
+     },
+     {
+      "thing": "a small plain box",
+      "how": "each side has nearly one tone, and it changes suddenly at the edge"
+     },
+     {
+      "thing": "a paper tube, standing up",
+      "how": "light slides slowly into dark from side to side, and hardly at all from top to bottom"
+     }
+    ]
+   },
+   "materials": "{thing}, one color, not shiny | one lamp or flashlight | white paper under it | a pencil",
+   "setup": "make the room dim | the light comes from one side only, a bit from above",
+   "ask": "ask: where is the lightest place? the darkest? where does the shadow on the table begin? | run a finger over it from light to dark: does it change slowly or suddenly? | usual finding: {how} | draw only the light and the dark, no outline | then move the lamp to the other side: what moves with it?",
+   "watch": [
+    {
+     "see": "says slowly or suddenly, and points",
+     "means": "reads the form from the light",
+     "next": "ask: what would an egg, or a pyramid, look like?"
+    },
+    {
+     "see": "sees a paler strip inside the dark side",
+     "means": "a good eye: light comes back from the white paper",
+     "next": "put dark cloth under it: is the strip still there?"
+    },
+    {
+     "see": "draws a hard line around it first",
+     "means": "that is the outline habit",
+     "next": "ask: is there a line there, or does light meet dark?"
+    },
+    {
+     "see": "sees only one tone",
+     "means": "too much light comes from everywhere",
+     "next": "turn off other lamps, bring the light closer"
+    }
+   ],
+   "safety": "a flashlight or a cool LED lamp, never into eyes; an ordinary bulb gets hot: a grown-up moves the lamp; cord where nobody trips | clear the floor in a dim room; no candles"
+  },
+  {
+   "id": "where-is-my-lamp",
+   "can": "shade",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "from": "from the upper left",
+      "dark": "the lower right"
+     },
+     {
+      "from": "from the upper right",
+      "dark": "the lower left"
+     },
+     {
+      "from": "from straight above",
+      "dark": "the bottom"
+     }
+    ]
+   },
+   "materials": "two circles traced around a cup | a soft pencil | an eraser",
+   "setup": "whisper to your child: the lamp shines {from} | the person who will guess must not hear it",
+   "ask": "your child shades one circle so that it looks like a ball under that lamp, and leaves the other one plain | then a shadow on the ground, on the side away from the lamp | somebody else guesses: where is the lamp? | here the darkest part should lie toward {dark} | ask: is it a ball now? what did you do to the paper? (it is as flat as before; only light and dark were added)",
+   "watch": [
+    {
+     "see": "another person finds the lamp",
+     "means": "the light and dark tell the form",
+     "next": "try two forms in one picture under the same lamp"
+    },
+    {
+     "see": "dark all the way round the edge",
+     "means": "a common way to make it look round; the lamp could then be where the viewer stands",
+     "next": "ask: where does your lamp stand? leave that side white"
+    },
+    {
+     "see": "ball and shadow do not fit the same lamp",
+     "means": "two places are hard to keep in mind",
+     "next": "put a coin where the lamp is and point from it across the ball"
+    },
+    {
+     "see": "dark stripes that follow the lamp in straight bands",
+     "means": "shades the paper and not the ball",
+     "next": "let the bands bend with the edge of the circle"
+    }
+   ],
+   "safety": "small pieces: choking risk for a child under 3 or one who mouths things | pencil: sit down while drawing"
+  },
+  {
+   "id": "one-thing-many-outlines",
+   "can": "views",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a can",
+      "top": "a circle",
+      "side": "a rectangle",
+      "riddle": "from the side a triangle, from above a circle",
+      "ans": "a cone, such as a party hat"
+     },
+     {
+      "thing": "a cereal box",
+      "top": "a narrow rectangle",
+      "side": "a tall rectangle",
+      "riddle": "from every side a circle",
+      "ans": "a ball"
+     },
+     {
+      "thing": "a cup with a handle",
+      "top": "a circle with a small bump",
+      "side": "nearly a rectangle with a loop",
+      "riddle": "from every side a square, when you look straight at it",
+      "ans": "a cube, such as a die"
+     }
+    ]
+   },
+   "materials": "{thing} | paper and pencil",
+   "setup": "nobody turns it yet",
+   "ask": "say: draw the outline you would see from right above, then from the side, level with your eyes. guess first | then look, with one eye shut | usual result: from above {top}, from the side {side} | ask: how can one thing have two outlines? | then a riddle: {riddle}. what could it be? | one answer: {ans} | your child makes the next riddle",
+   "watch": [
+    {
+     "see": "makes a riddle that works",
+     "means": "goes from flat outlines to a solid in the mind",
+     "next": "ask for three outlines of one thing"
+    },
+    {
+     "see": "draws top and side in one picture",
+     "means": "shows what is known about it, not one view",
+     "next": "ask: could you see both from there? stand there"
+    },
+    {
+     "see": "another answer to the riddle that fits",
+     "means": "right: outlines leave things open",
+     "next": "ask: which third view would settle it?"
+    },
+    {
+     "see": "sees an oval, not a circle",
+     "means": "looks from a slant, and sees well",
+     "next": "go right above it"
+    }
+   ],
+   "safety": "can: closed, no sharp lid; plastic cup or a sturdy one | no climbing on chairs to look from above: put it on the floor"
+  }
+ ],
+ "left_out": {
+  "round and angular kinds of shapes": "shape-geometric-versus-organic",
+  "names of the parts of a shadow": "light-and-shadow",
+  "what is a cube, a cone": "the mathematics topics"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/formal_analysis.html"
+ ]
+}

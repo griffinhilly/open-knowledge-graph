@@ -1,0 +1,149 @@
+{
+ "title": "Comparing lengths",
+ "intro": "Your child is learning to find which of two things is longer. Length goes from one end to the other, so both ends count.",
+ "errors": {
+  "forgets-the-other-end": {
+   "means": "Your child may be looking at one end only.",
+   "next": "Lay two pencils with tips level and slide one back. Ask, \"Did it get longer?\""
+  },
+  "says-we-cannot-tell": {
+   "means": "Your child may be careful, or may not join the two facts yet.",
+   "next": "Draw one line for each, with the ends where the facts put them."
+  },
+  "mixes-longer-and-shorter": {
+   "means": "Your child may mix up longer and shorter, or miss which one stopped first.",
+   "next": "Draw both lines, then run a finger along each."
+  },
+  "goes-by-thickness": {
+   "means": "Your child may be taking \"big\" for \"long.\"",
+   "next": "Compare a fat short crayon with a long thin straw."
+  },
+  "joins-facts-that-do-not-join": {
+   "means": "Your child may think two facts always give an answer.",
+   "next": "Draw a short green line. Draw red and blue both longer. Ask, \"Can you draw it both ways?\""
+  },
+  "goes-by-the-bend": {
+   "means": "Your child may think that bending changes the length.",
+   "next": "Lay a string straight, curl it, and straighten it again. Ask, \"Did it get longer or shorter?\""
+  }
+ },
+ "tasks": {
+  "red-blue-or-not-yet": {
+   "title": "Red, blue or not yet",
+   "about": "This checks whether your child can tell from facts which one is longer, or that the facts are not enough."
+  },
+  "up-or-around": {
+   "title": "Up or around?",
+   "materials": "String about as long as an arm, and {thing}.",
+   "setup": "Try it alone first, so you know how yours comes out. Stand it on the table.",
+   "say": "Ask, \"Which is longer, from the bottom to the top, or once around? Guess first.\" Your child lays the string once around, pinches it where it meets, then holds that piece straight up beside it, one end on the table. Ask, \"Why does it look different from what the string says?\" The usual answer: {ans}. The string decides.",
+   "watch": [
+    {
+     "see": "Guesses wrong, is surprised, and trusts the string.",
+     "means": "That is normal. The eye is poor at lengths that bend round.",
+     "next": "Ask, \"Can you find a thing at home where it comes out the other way?\""
+    },
+    {
+     "see": "Winds the string around more than once or leaves a gap.",
+     "means": "The string no longer shows once around.",
+     "next": "Mark the start with a finger and stop exactly there."
+    },
+    {
+     "see": "Holds the string up, but not from the table.",
+     "means": "Your child may not keep one end level yet.",
+     "next": "Ask, \"Where does the bottom of the thing start? Where must the string start?\""
+    },
+    {
+     "see": "Guesses right at once.",
+     "means": "Your child may have seen it before.",
+     "next": "Ask, \"How could you be sure?\" Or try a thinner or fatter thing."
+    }
+   ],
+   "safety": "Never put string around a neck, and put it away after. Use an empty mug, with nothing hot. Keep hands off the sharp edges of an opened can. Use a full, closed one."
+  },
+  "will-it-fit": {
+   "title": "Will it fit?",
+   "materials": "String or a long strip of paper, tape or a pen for a mark, and the thing: {thing}.",
+   "setup": "Keep the thing and the place apart. Nothing is carried there yet.",
+   "say": "Ask, \"Will it fit {place}? How can the string tell us?\" Your child marks the length on the string, takes only the string to the place, and says yes or no. Then try it together with the real thing. Answer: it fits if the marked piece is shorter than the opening. Your own things decide.",
+   "watch": [
+    {
+     "see": "Marks one end and the other, walks over, compares and decides.",
+     "means": "Your child may be using the string as a go-between.",
+     "next": "Ask, \"What if we had two things and only one string?\""
+    },
+    {
+     "see": "Holds the string loosely or on a slant.",
+     "means": "It then shows another length.",
+     "next": "Ask, \"Was it straight there? Is it straight here?\""
+    },
+    {
+     "see": "Measures the wrong side of the thing.",
+     "means": "Choosing the side that matters is the hard part.",
+     "next": "Put the thing in front of its place and ask, \"Which side meets the edge?\""
+    },
+    {
+     "see": "Wants to carry the thing over and try.",
+     "means": "That is also a good test.",
+     "next": "Say, \"The thing is too heavy today. Only the string may travel.\""
+    }
+   ],
+   "safety": "Never put string around a neck, and put it away after. Your child does not lift or climb on furniture. You carry the chair or basket. Keep fingers clear of the drawer and the door."
+  },
+  "the-missing-piece": {
+   "title": "The missing piece",
+   "materials": "A paper strip about as long as a hand, one about twice as long, a third strip to cut, and scissors.",
+   "setup": "Lay both strips flat, with one end of each level.",
+   "say": "Ask, \"How much longer is the long one? Cut a piece that shows it.\" Your child puts the piece at the end of the short strip, so both are the same length. Say, \"Take the piece away, then {change}.\" Ask, \"Would the same piece still fit, or a longer or a shorter one? Why?\" Answer: the same piece. Moving a strip does not make it longer or shorter.",
+   "watch": [
+    {
+     "see": "Says it is the same piece, because nothing was cut or added.",
+     "means": "Your child may see that place does not change length.",
+     "next": "Ask, \"What would change the piece?\""
+    },
+    {
+     "see": "Says the piece must change.",
+     "means": "Your child may be judging by where the ends lie.",
+     "next": "Do not explain yet. Try the piece, then ask again."
+    },
+    {
+     "see": "Cuts a piece as long as the whole long strip.",
+     "means": "Your child may be answering how long, not how much longer.",
+     "next": "Lay the short one on the long one and ask, \"Which part is not covered?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down."
+  },
+  "do-only-what-i-say": {
+   "title": "Do only what I say",
+   "materials": "Two pencils or straws that differ by a finger's width.",
+   "setup": "Hold both in your hands. Say, \"I have never done this. Tell me how to find out which is longer. I do only what you say.\"",
+   "say": "Your child gives the rules in words, hands off. When a rule leaves room for it, {trick}. Ask, \"Is it fair now? What do I still need to be told?\" The point that must come out: {miss}.",
+   "watch": [
+    {
+     "see": "Adds the missing rule in words.",
+     "means": "Your child may know what makes it fair.",
+     "next": "Swap roles. You give the rules, with one left out."
+    },
+    {
+     "see": "Grabs the pencils and does it.",
+     "means": "Your child knows it with the hands. Words are harder.",
+     "next": "Say, \"Hands on your back. What did you just do?\""
+    },
+    {
+     "see": "Laughs and says it is wrong, but not why.",
+     "means": "Your child sees it and has no words yet.",
+     "next": "Ask, \"Which end is in the wrong place?\""
+    }
+   ],
+   "safety": "Keep the points of pencils away from faces."
+  }
+ },
+ "lines": {
+  "longer": "Here are two straws, one red and one blue. They are straight unless it says that one is curled or bent. Which is longer? Tap one. Then tap the check mark.",
+  "longer.red": "With one end of each level, the red one reaches farther.",
+  "longer.blue": "With one end of each level, the blue one reaches farther.",
+  "longer.open": "It could go either way. Nothing here tells how far both go from end to end.",
+  "longer.both": "Each was compared only with the green one. That does not tell which of the two is longer."
+ }
+}

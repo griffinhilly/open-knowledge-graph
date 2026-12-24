@@ -1,0 +1,132 @@
+{
+ "title": "Temperature and thermometers",
+ "intro": "Your child is learning to read a thermometer and to say how hot or cold it is. The number needs its scale, Fahrenheit or Celsius.",
+ "errors": {
+  "one-mark-off": {
+   "means": "Your child may have lost count of the marks, or tapped the wrong key.",
+   "next": "Put a finger on the number below the line and hop up mark by mark."
+  },
+  "counts-each-mark-as-one": {
+   "means": "Your child may not have looked at what a mark is worth.",
+   "next": "Count the spaces from one number to the next. There are five spaces for ten degrees."
+  },
+  "drops-the-minus": {
+   "means": "Your child may forget which side of zero it is.",
+   "next": "Ask, \"Is the top of the line above or below the 0?\""
+  },
+  "counts-the-wrong-way": {
+   "means": "Your child may be reading below zero as above.",
+   "next": "Start at 0 and count down."
+  },
+  "forgets-which-scale": {
+   "means": "Your child may be looking at the number only.",
+   "next": "Say both together: \"32 Fahrenheit, 0 Celsius.\" Ask, \"Which scale is this?\""
+  }
+ },
+ "tasks": {
+  "read-fahrenheit": {
+   "title": "Read Fahrenheit",
+   "about": "This checks whether your child can read a Fahrenheit thermometer with one degree for each mark."
+  },
+  "read-celsius-below-zero": {
+   "title": "Celsius, below zero too",
+   "about": "This checks whether your child can read a Celsius thermometer with two degrees for each mark, also below zero."
+  },
+  "would-water-freeze": {
+   "title": "Would water freeze?",
+   "about": "This checks whether your child can tell from the number and the scale whether water would freeze."
+  },
+  "pour-them-together": {
+   "title": "Pour them together",
+   "materials": "A kitchen, bath or room thermometer that may get wet, not a glass one with silver liquid. A bowl. You also need {a}.",
+   "setup": "Your child measures each cup, waits until the number stops moving, and writes it down with C or F.",
+   "say": "Say, \"We pour both into the bowl. What number will we see? Why?\" Pour, stir and measure. Answer: {r}. Ask, \"Which things do add up when we pour, and which do not?\"",
+   "watch": [
+    {
+     "see": "Says it does not add up, because it is only more of the same.",
+     "means": "Your child has seen a hard idea.",
+     "next": "Ask, \"What about the milliliters?\" They do add up."
+    },
+    {
+     "see": "Adds the two numbers.",
+     "means": "This is very common, since most amounts we pour do add up.",
+     "next": "Ask, \"Would two cups of bath water make boiling water?\""
+    },
+    {
+     "see": "Gets a result a little cooler than expected.",
+     "means": "The bowl and the air take some warmth.",
+     "next": "Ask, \"Where did the warmth go?\""
+    },
+    {
+     "see": "Reads too soon.",
+     "means": "The thermometer needs time.",
+     "next": "Wait until the number stays."
+    }
+   ],
+   "safety": "Stay beside your child. Use plastic, not glass. Use lukewarm or cool water, never hot. Wipe wet floors. Empty everything at once after. You fill the lukewarm cup and test it. It should be no warmer than a bath. A kitchen thermometer can have a sharp point. You hold it, and your child reads."
+  },
+  "cold-metal-warm-wood": {
+   "title": "Cold metal, warm wood",
+   "materials": "You need {a} and {b}, both in this room since yesterday, out of the sun and away from heaters. A room thermometer and a cloth.",
+   "setup": "Your child touches both with a flat hand.",
+   "say": "Ask, \"Which one is colder? What will the thermometer say about each?\" Lay the thermometer on {a} under the cloth for ten minutes and read it. Then do the same on {b}. The usual result is nearly the same number. Ask, \"How can both be true?\" Answer: both are as warm as the room. Metal and tile take warmth from your hand faster, and your hand feels that.",
+   "watch": [
+    {
+     "see": "Is surprised and wants to do it again.",
+     "means": "That is good. So are most grown-ups.",
+     "next": "Change the order and see."
+    },
+    {
+     "see": "Says the thermometer is wrong.",
+     "means": "That is a fair doubt.",
+     "next": "Hold its tip between two fingers for a minute and ask, \"Does it still go up?\""
+    },
+    {
+     "see": "Says the metal is cold because it is metal.",
+     "means": "Your child is mixing how it feels with how cold it is.",
+     "next": "Ask, \"Who made it cold? Was it in the refrigerator?\""
+    },
+    {
+     "see": "Gets numbers that differ by a degree or two.",
+     "means": "The floor, a wall or a sunny spot may be the cause.",
+     "next": "Lay both things on the same table and try again."
+    }
+   ],
+   "safety": "Do not use a glass thermometer with silver liquid. If one breaks, everyone and all pets leave the room at once, and nobody walks through the drops. No child helps, and no vacuum or broom is used. Call Poison Help, 1-800-222-1222. Use dull edges only, and nothing from the stove."
+  },
+  "degrees-in-a-letter": {
+   "title": "Degrees in a letter",
+   "materials": "Paper and pencil, and a thermometer with both scales side by side, if you have one.",
+   "setup": "Say, \"In our made-up letter, {m}.\"",
+   "say": "Ask, \"What will the friend wear? How do you know? What is missing in the letter?\" Then say, \"Write an answer that nobody can take the wrong way.\" Answer: the scale is missing. There it is most likely {s}: {r}. Also, {o}.",
+   "watch": [
+    {
+     "see": "Asks, \"Fahrenheit or Celsius?\"",
+     "means": "Your child sees that the number needs its scale.",
+     "next": "Ask, \"Which numbers would be clear without it?\" Very few would."
+    },
+    {
+     "see": "Dresses the friend by the number alone.",
+     "means": "Your child is using the scale known from home.",
+     "next": "Ask, \"Where does the friend live? What do people use there?\""
+    },
+    {
+     "see": "Knows that water freezes at a different number on each scale.",
+     "means": "Your child has two fixed points, 32 and 0.",
+     "next": "Ask, \"And a warm room?\" It is about 68 and 20."
+    },
+    {
+     "see": "Tries to work out the exact number.",
+     "means": "That is not needed here.",
+     "next": "Ask, \"Is it above or below freezing? Is it like a room, warmer or colder?\""
+    }
+   ],
+   "safety": "The friend and letter are made up. No real letters to strangers."
+  }
+ },
+ "lines": {
+  "ice": "Look at the number and at the scale. What is right for water outside? Tap one. Then tap the check mark.",
+  "ice.below": "This is under 32 degrees Fahrenheit, or under 0 degrees Celsius.",
+  "ice.above": "This is over 32 degrees Fahrenheit, or over 0 degrees Celsius."
+ }
+}

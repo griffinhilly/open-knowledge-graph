@@ -1,0 +1,327 @@
+{
+ "topic": "capacity-and-volume-intro",
+ "understand": {
+  "inside": "how much a thing holds is about the room inside, not how tall or heavy it is",
+  "test": "fill one to the top and pour it into the other: runs over, room left, or just full",
+  "units": "with the same cup, filled the same way, you can count how much each holds; a smaller cup needs more fillings",
+  "same": "pouring water into another shape does not make more or less of it"
+ },
+ "can": {
+  "compare": {
+   "claim": "explain",
+   "does": "guesses which holds more, tests it by pouring, reads the result"
+  },
+  "count": {
+   "claim": "transfer",
+   "does": "measures with a cup, and tells what happens with a smaller cup"
+  },
+  "fair": {
+   "claim": "explain",
+   "does": "finds what is wrong with a test and mends it"
+  },
+  "solid": {
+   "claim": "transfer",
+   "does": "compares two containers with solid things"
+  },
+  "look": {
+   "claim": "explain",
+   "does": "tells what may change and what stays when water is poured into a new shape"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "which-holds-more-socks",
+   "can": "solid",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a shoe box",
+      "b": "a cooking pot"
+     },
+     {
+      "a": "a small basket",
+      "b": "a shoe box"
+     },
+     {
+      "a": "a cooking pot",
+      "b": "a mixing bowl"
+     },
+     {
+      "a": "a cooking pot",
+      "b": "a small basket"
+     }
+    ]
+   },
+   "materials": "{a} | {b} | pairs of socks, each pair rolled into a ball, as many as you have",
+   "setup": "both empty, on the floor | not enough socks to fill them: take smaller containers | agree: full means that nothing sticks out above the edge",
+   "ask": "ask: which one will hold more sock balls? | child fills one, counting, then empties it and fills the other | then: which one held more? was that what you thought? | answer: the one with the bigger count; the numbers depend on your things",
+   "watch": [
+    {
+     "see": "fills both the same way, compares the two counts",
+     "means": "may see that holding more is about the room inside",
+     "next": "find something that would hold only one"
+    },
+    {
+     "see": "heaps the socks up over the edge of one",
+     "means": "may not mind yet when full is",
+     "next": "lay a flat hand on top: does it lie level?"
+    },
+    {
+     "see": "chooses by height or by size, does not want to fill",
+     "means": "looking is quicker | sometimes right",
+     "next": "say: let us check"
+    },
+    {
+     "see": "counts differ by one, or come out the same",
+     "means": "close ones are hard to tell | socks can be squashed",
+     "next": "say: they hold about the same"
+    }
+   ],
+   "safety": "cooking pot: a light one, cold, away from the stove | no glass or heavy bowls | no plastic bags"
+  },
+  {
+   "id": "guess-then-pour",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "mark": [
+      "a toy block",
+      "a spoon"
+     ]
+    },
+    "rows": [
+     {
+      "f": "a tall, narrow plastic cup",
+      "t": "a low, wide food tub"
+     },
+     {
+      "f": "a tall plastic bottle with a wide mouth",
+      "t": "a wide plastic bowl"
+     },
+     {
+      "f": "a small plastic food tub",
+      "t": "a tall plastic cup"
+     }
+    ]
+   },
+   "materials": "{f} | {t} | {mark} | a tray or the sink | water",
+   "setup": "adult tries the pair out first, alone, to know what will happen | on the tray, both empty | on some days choose a pair in which the taller one holds more, so that short and wide does not become the rule",
+   "ask": "ask: which one holds more? put {mark} in front of it | child fills the first one up to the top: {f} | pours it into the other: {t} | ask: what does the water tell us? | answer: it runs over: the first one holds more | there is room left: the second one holds more | just full: about the same",
+   "watch": [
+    {
+     "see": "reads the result from the water, also when the guess was wrong",
+     "means": "may trust the test more than the look",
+     "next": "now fill the second one up to the top; before pouring it into the first: what will happen now?"
+    },
+    {
+     "see": "guesses the taller one",
+     "means": "may go by height | very common, and sometimes right: the water decides",
+     "next": "ask: and how wide is it inside?"
+    },
+    {
+     "see": "stays with the guess although the water showed something else",
+     "means": "common | the eye is strong",
+     "next": "say what you saw, no arguing; try another pair on another day"
+    },
+    {
+     "see": "thinks that room left means that the second one holds less",
+     "means": "the result has to be read the other way",
+     "next": "ask: is it full? could more go in?"
+    },
+    {
+     "see": "pours beside it, or does not fill to the top",
+     "means": "pouring is hard | the test does not count then",
+     "next": "do it again more slowly, over the tray"
+    }
+   ],
+   "safety": "stay beside child the whole time | empty every bowl, cup and bucket at once after | plastic, not glass | water cool or lukewarm, never hot | wipe wet floors: they get slippery"
+  },
+  {
+   "id": "big-cup-small-cup",
+   "can": "count",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "a mixing bowl made of plastic"
+     },
+     {
+      "c": "a small sand bucket"
+     },
+     {
+      "c": "a big plastic food tub"
+     }
+    ]
+   },
+   "materials": "{c} | a big plastic cup and a clearly smaller one | paper and pencil for tally marks | water | a tray, or outside",
+   "setup": "adult tries it first: three to six big cups are right; if it takes more, put a strip of tape inside and fill only up to it, both times | child fills {c} with the big cup, one mark for each cup | adult writes the number down | then adult empties it",
+   "ask": "ask: now with the small cup. Will we need more cups, fewer, or the same number? why? | then try it, one mark for each cup | answer: more of the small cups; your own numbers are right",
+   "watch": [
+    {
+     "see": "says more, because each one brings less",
+     "means": "may see that the size of the cup changes the number",
+     "next": "ask: does the container hold more now than before? (no, the same)"
+    },
+    {
+     "see": "says fewer, because the cup is small",
+     "means": "may let small go with small",
+     "next": "pour three small cups, look how far the water has come"
+    },
+    {
+     "see": "says the same number",
+     "means": "may think of the container, which does hold the same as before | true for the container, not for the number of cups",
+     "next": "fill the big cup and the small cup side by side: which one brings more water?"
+    },
+    {
+     "see": "fills some cups only halfway",
+     "means": "may not see that each cup has to be the same",
+     "next": "ask: is that one as full as the last one?"
+    },
+    {
+     "see": "the last cup does not fit in completely",
+     "means": "that happens nearly always",
+     "next": "say: five and a bit, or whatever your number is"
+    },
+    {
+     "see": "loses count",
+     "means": "pouring and counting at once is a lot",
+     "next": "child pours, adult makes the marks"
+    }
+   ],
+   "safety": "stay beside child the whole time | empty every bowl, cup and bucket at once after | plastic, not glass | water cool or lukewarm, never hot | wipe wet floors: they get slippery"
+  },
+  {
+   "id": "the-toy-tests-it",
+   "can": "fair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "a soft toy, kept dry",
+      "a sock puppet on your dry hand"
+     ]
+    },
+    "rows": [
+     {
+      "does": "fills the first bowl only halfway, pours it into the second, and says: there is room left, so the second one holds more",
+      "fix": "fill the first one up to the top"
+     },
+     {
+      "does": "fills the first bowl with a big cup, counting, and the second bowl with a small cup, counting, and says: the bigger number holds more",
+      "fix": "use the same cup for both"
+     },
+     {
+      "does": "fills the first bowl to the top, spills a lot on the tray while pouring, and says: the second one is not full, so it holds more",
+      "fix": "do it again without spilling, slowly"
+     },
+     {
+      "does": "lifts both empty bowls and says: this one is heavier, so it holds more",
+      "fix": "fill one and pour it into the other; heavy does not tell how much goes in"
+     }
+    ]
+   },
+   "materials": "{who} | two plastic bowls of different shapes | a big and a small plastic cup | a tray | water",
+   "setup": "toy wants to know which bowl holds more | adult acts it out for the toy, with real water where it is needed | choose two bowls that hold nearly the same, and try it alone first: if the toy pours one bowl into the other, there has to be room left",
+   "ask": "toy {does} | ask: is that a good way to find out? what should the toy do? | child shows the toy | answer: {fix}",
+   "watch": [
+    {
+     "see": "finds the mistake, shows a better way",
+     "means": "may know what makes a test fair",
+     "next": "child makes a mistake on purpose for you to find"
+    },
+    {
+     "see": "mends it another way that works",
+     "means": "good too, there is more than one fair test",
+     "next": "ask: how does your way tell which one holds more?"
+    },
+    {
+     "see": "says that the toy is wrong, not why",
+     "means": "may have learned that toys are wrong in such games",
+     "next": "ask: what did the toy do first? was that all right?"
+    },
+    {
+     "see": "agrees with the toy",
+     "means": "the toy did get an answer; the mistake is easy to miss",
+     "next": "do the test the right way beside it, compare"
+    }
+   ],
+   "safety": "stay beside child the whole time | empty every bowl, cup and bucket at once after | plastic, not glass | water cool or lukewarm, never hot | wipe wet floors: they get slippery"
+  },
+  {
+   "id": "same-water-new-shape",
+   "can": "look",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a tall, narrow plastic cup",
+      "h": "higher"
+     },
+     {
+      "s": "a wide, flat food tub",
+      "h": "lower"
+     }
+    ]
+   },
+   "materials": "two plastic cups that look the same | {s} | water | a tray",
+   "setup": "both cups filled about halfway, to the same height | adult tries first that all the water of one cup fits into the new one | child says when they are the same; adult adds or takes away a little",
+   "ask": "adult pours one cup into the new one: {s} | ask: if you were very thirsty, would it matter which one you got? what makes you think so? | then pour it back into its cup and look again | for the adult to know: the water stands {h}; it is still the same amount",
+   "watch": [
+    {
+     "see": "says it is the same water, or that nothing was added",
+     "means": "may think of the pouring, not only of the look",
+     "next": "ask: how could we show that to somebody who does not believe it?"
+    },
+    {
+     "see": "says that one has more now",
+     "means": "most young children think so | it changes with time, not with telling",
+     "next": "pour it back, say what you see, leave it there"
+    },
+    {
+     "see": "says the same, no reason",
+     "means": "may know it, or may say what was said before",
+     "next": "ask: but this one looks different; what happened?"
+    },
+    {
+     "see": "wants to pour again and again",
+     "means": "pouring is a good way to find out",
+     "next": "let child pour; ask before each time what it will look like"
+    }
+   ],
+   "safety": "stay beside child the whole time | empty every bowl, cup and bucket at once after | plastic, not glass | water cool or lukewarm, never hot | wipe wet floors: they get slippery"
+  }
+ ],
+ "left_out": {
+  "any screen task": "how much something holds has to be tried with real things",
+  "rice, beans and other small grains": "choking risk, can go into nose or ear, slippery on the floor | water and socks do the same work",
+  "cups, pints, liters as units": "later topics",
+  "containers put in order by three": "the lesson has it",
+  "teaching a child that the amount stays the same": "comes with time; one card explores it, nobody scores it"
+ }
+}

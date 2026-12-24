@@ -1,0 +1,152 @@
+{
+ "title": "Patterns in motion",
+ "intro": "Your child is learning to write down where a thing is at equal steps of time, and to read from the gaps whether it keeps a steady speed, speeds up, slows down or repeats.",
+ "errors": {
+  "counts-on-by-one": {
+   "means": "Your child may be adding one instead of the step, without having looked for the step.",
+   "next": "Ask, \"How far does it get in each second?\""
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may have gone back instead of on, or on instead of back, as the row can grow or shrink.",
+   "next": "Ask, \"Are the numbers growing or shrinking?\""
+  },
+  "gives-the-step": {
+   "means": "Your child found the pattern and stopped there, typing the step and not the next place.",
+   "next": "Ask, \"So where is it one second later?\""
+  },
+  "bigger-numbers-mean-faster": {
+   "means": "Your child may think it speeds up because the numbers grow, though they grow whenever a thing moves away.",
+   "next": "Write the difference under each pair of numbers."
+  },
+  "smaller-numbers-mean-slower": {
+   "means": "Your child may think it slows down because the numbers shrink, though they shrink when a thing comes back.",
+   "next": "Write the difference under each pair of numbers."
+  },
+  "misses-the-return": {
+   "means": "Your child may not see that the places repeat, after looking at two or three numbers only.",
+   "next": "Ask, \"Was it here before?\""
+  },
+  "misreads-the-steps": {
+   "means": "Your child may be mixing up steps that grow with steps that shrink. This takes one more step of thinking than the places alone.",
+   "next": "Lay strips of paper as long as each step side by side."
+  },
+  "graph-is-a-picture": {
+   "means": "Your child may read the graph as a drawing of a hill or a road, since lines on paper often are pictures.",
+   "next": "Walk it: put your finger on the time line and say where the walker is."
+  },
+  "pattern-never-ends": {
+   "means": "Your child may think the pattern goes on whatever happens, as the numbers go on so neatly.",
+   "next": "Ask, \"What could change it?\""
+  },
+  "forgets-equal-times": {
+   "means": "Your child may be comparing ways that took different times, as the marks alone look like enough.",
+   "next": "Ask, \"How long did each part take?\""
+  }
+ },
+ "lines": {
+  "pat": "These are a toy car's inches from the wall, once every second. What does the car do? Tap one. Then tap the check mark.",
+  "pat.s": "The steps from one number to the next are all equal.",
+  "pat.f": "The steps from one number to the next grow.",
+  "pat.l": "The steps from one number to the next shrink.",
+  "pat.r": "It comes back to places where it was before.",
+  "mot.gaps": "What did the car do? Tap one. Then tap the check mark.",
+  "mot.gaps.why": "In each second it got farther than in the second before.",
+  "mot.flat": "What did the walker do during the level part? Tap one. Then tap the check mark.",
+  "mot.flat.why": "Time went on, and the distance from home did not change.",
+  "mot.home": "What did the walker do? Tap one. Then tap the check mark.",
+  "mot.home.why": "The line shows the distance from home, not the shape of the road.",
+  "mot.steep": "What does that tell you? Tap one. Then tap the check mark.",
+  "mot.steep.why": "A steeper line means more distance in the same time.",
+  "mot.sum": "How far did the ball get in all four seconds? Tap one. Then tap the check mark.",
+  "mot.sum.why": "2 + 4 + 6 + 8 = 20. The 8 is only the last second.",
+  "mot.carpet": "How far does the car get in the next second? Tap one. Then tap the check mark.",
+  "mot.carpet.why": "The carpet slows it. A pattern holds only while nothing new acts.",
+  "mot.swing": "Where is the swing 9 seconds from now? Tap one. Then tap the check mark.",
+  "mot.swing.why": "9 seconds are three full swings, and each one ends beside you.",
+  "mot.snail": "Is there a pattern? Tap one. Then tap the check mark.",
+  "mot.snail.why": "It goes equal ways in equal times: slow, and perfectly steady.",
+  "mot.times": "What does the cart do? Tap one. Then tap the check mark.",
+  "mot.times.why": "It goes 10 feet in each second. The last part took 3 seconds, not 1.",
+  "mot.roll": "What is likely in the next second? Tap one. Then tap the check mark.",
+  "mot.roll.why": "Each step is 2 feet shorter than the one before.",
+  "mot.photo": "What does the photo show? Tap one. Then tap the check mark.",
+  "mot.photo.why": "Equal times, longer ways: gravity keeps speeding the ball up.",
+  "mot.up": "What happens next? Tap one. Then tap the check mark.",
+  "mot.up.why": "Gravity slows the ball all the way up, and then speeds it up on the way down."
+ },
+ "tasks": {
+  "where-is-it-next": {
+   "title": "Where is it next?",
+   "about": "This checks whether your child can continue a row of places at steady speed."
+  },
+  "name-the-motion": {
+   "title": "Name the motion",
+   "about": "This checks whether your child can name the motion from a row of places."
+  },
+  "read-the-marks": {
+   "title": "Read the marks",
+   "about": "This checks whether your child can think through marks, tables and graphs of motion."
+  },
+  "walk-the-dots": {
+   "title": "Walk the dots",
+   "materials": "A long strip of paper, or paper sheets taped in a row, a pen and small floor markers such as socks or slips of paper.",
+   "setup": "Agree on a beat: you clap once a second. Show it once: a dot is where the walker is at each clap.",
+   "say": "Say, \"Draw a row of dots for this walk: {walk}.\" Your child draws, and you walk exactly what the dots say, one dot at each clap and no more. Ask, \"Was that what you meant? Mend the dots.\" Answer: {ans}. Then swap: you draw dots and your child walks them.",
+   "watch": [
+    {
+     "see": "Spaces the dots by how far the walker gets in each clap.",
+     "means": "Your child reads motion from the gaps.",
+     "next": "Ask, \"What would standing still look like?\" All dots are on one spot, so write how many."
+    },
+    {
+     "see": "Draws the road, a hill or a stick figure.",
+     "means": "That is a drawing of the scene, not of place and time.",
+     "next": "Clap and put a sock down at each clap. Then say, \"Draw the socks.\""
+    },
+    {
+     "see": "Puts dots close together for fast.",
+     "means": "Your child may be thinking of quick little steps.",
+     "next": "Walk it and ask, \"How far do I get in one clap when I am fast?\""
+    },
+    {
+     "see": "Draws more dots for fast.",
+     "means": "Your child is mixing up number and distance.",
+     "next": "Ask, \"How many claps did I walk?\""
+    }
+   ],
+   "safety": "Use a clear floor. Take socks off your feet if it is slippery. Walk, do not run."
+  },
+  "ten-swings": {
+   "title": "Ten swings",
+   "values": {
+    "a string twice as long, which you tape to the top of an open door frame": "a string twice as long, which I tape to the top of an open door frame"
+   },
+   "materials": "A string about as long as your arm, a small thing that is easy to tie on, such as a key or a big metal nut, tape and a timer.",
+   "setup": "Tie the thing on and tape the string firmly to the edge of a table, so that it can swing free.",
+   "say": "Pull it a little to the side, let go and time ten full swings, there and back. Write it down. Ask before, \"What if we use {change}? Longer, shorter, or the same time?\" Time ten swings again. Usual result: {result}. Ask, \"Which pattern do you see in the swings? What stays the same, and what slowly changes?\" Answer: each swing takes the same time, while the swings get smaller.",
+   "watch": [
+    {
+     "see": "Changes only one thing and keeps the rest.",
+     "means": "That is a fair test.",
+     "next": "Ask, \"Which clock could you build from this?\" Old clocks had a pendulum."
+    },
+    {
+     "see": "Is sure that the heavy one is faster.",
+     "means": "It fits the idea that heavy things fall faster.",
+     "next": "Do it again, and let the numbers speak."
+    },
+    {
+     "see": "Counts there and back as two.",
+     "means": "That is an easy slip.",
+     "next": "Count only when it is back on your side."
+    },
+    {
+     "see": "Gets times that differ by a little.",
+     "means": "That is normal: your thumb is not a machine.",
+     "next": "Ask, \"Is the difference bigger than between two equal tries?\""
+    }
+   ],
+   "safety": "Never put string around a neck, and take it down and put it away after. Keep faces out of the path of the swing. At a door frame, you tape the string, your child does not climb, and the door is wedged open so that it cannot shut. Small things are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

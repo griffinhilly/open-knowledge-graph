@@ -1,0 +1,475 @@
+{
+ "topic": "vocabulary-building",
+ "understand": {
+  "word-means": "a word stands for a kind of thing, a doing or a way of being, not only for the one we saw",
+  "many-places": "a word grows when we meet it in many places",
+  "levels": "knowing which one it is comes before saying it, and saying it comes before explaining it",
+  "groups": "some words name a whole group: fruit, clothes"
+ },
+ "can": {
+  "use": {
+   "claim": "recognize",
+   "does": "picks the thing that fits a doing word, then gives another example"
+  },
+  "do": {
+   "claim": "recognize",
+   "does": "moves in the way a word says, without being shown"
+  },
+  "group": {
+   "claim": "recognize",
+   "does": "picks what belongs to a group word"
+  },
+  "find": {
+   "claim": "transfer",
+   "does": "finds a new example of a describing word"
+  },
+  "tell": {
+   "claim": "explain",
+   "does": "says how two near things differ"
+  }
+ },
+ "errors": {
+  "near-kind": {
+   "looks": "picks something close to the group but not in it, such as a carrot for fruit or a worm for insect",
+   "suggests": "may have a wide idea of the group word; usual while a word is growing",
+   "next": "name three that belong and one near one that does not, and say why"
+  },
+  "goes-with": {
+   "looks": "picks something that goes with the group, such as an umbrella for weather",
+   "suggests": "may be thinking of what belongs together in life, not of what kind of thing it is",
+   "next": "sort real things into two heaps while saying the group word"
+  },
+  "unrelated": {
+   "looks": "picks something with no link to the group",
+   "suggests": "may be guessing, or the word may be new, or not known in English",
+   "next": "use the group word at meals or when getting dressed, then play again another day"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-one-can-you",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "word": "pour with",
+      "answer": "the cup",
+      "other": "what else can you pour?",
+      "more": "water, milk, sand or rice"
+     },
+     {
+      "word": "stir with",
+      "answer": "the spoon",
+      "other": "what else can you stir?",
+      "more": "soup, paint or a bath"
+     },
+     {
+      "word": "wipe with",
+      "answer": "the towel",
+      "other": "what else can you wipe?",
+      "more": "a table, a nose or a window"
+     },
+     {
+      "word": "dry your hands with",
+      "answer": "the towel",
+      "other": "what else can you dry?",
+      "more": "a plate, a dog or your hair"
+     }
+    ]
+   },
+   "materials": "a cup, a big spoon, a dish towel and a plate, all empty and clean",
+   "setup": "name each one with child, then put them in a loose heap, not a row | do not say what they are for",
+   "ask": "ask: which one can you {word}? | keep eyes on child | answer: {answer}; if child picks another and can show how, that is right too | then put the things away and ask: {other} | for example: {more}",
+   "watch": [
+    {
+     "see": "picks one that works and gives another example",
+     "means": "may know the word beyond this one thing",
+     "next": "use the word yourself two more times today"
+    },
+    {
+     "see": "picks one that works, no other example",
+     "means": "knows it here; the wider meaning may come",
+     "next": "you give one, child gives one"
+    },
+    {
+     "see": "picks something else and shows a way it could work",
+     "means": "is using the word; that counts",
+     "next": "ask: and which is easiest?"
+    },
+    {
+     "see": "picks something that does not fit, or picks a favorite",
+     "means": "the word may be new, or not known in English",
+     "next": "do it together while saying the word"
+    },
+    {
+     "see": "starts to play kitchen",
+     "means": "play is a good place for words",
+     "next": "play too, and say what you both do"
+    }
+   ],
+   "safety": "keep away from the stove and hot water"
+  },
+  {
+   "id": "walk-this-way",
+   "can": "do",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "stomp",
+      "b": "tiptoe",
+      "ma": "with loud, heavy feet",
+      "mb": "on your toes, very quietly"
+     },
+     {
+      "a": "rush",
+      "b": "stroll",
+      "ma": "very fast, as if late",
+      "mb": "slowly, with nowhere to go"
+     },
+     {
+      "a": "march",
+      "b": "creep",
+      "ma": "with high knees, like a band",
+      "mb": "slowly and quietly, so that nobody hears"
+     },
+     {
+      "a": "hop",
+      "b": "slide",
+      "ma": "on one foot, or both together",
+      "mb": "without lifting your feet"
+     }
+    ]
+   },
+   "materials": "a cushion to mark where to turn",
+   "setup": "put the cushion well short of any wall or furniture | a hallway or a clear bit of floor, or outdoors | stand still yourself and do not show the moves",
+   "ask": "say: go to the cushion. {a}! | then come back: {b}! | the meanings, for you: {a}: {ma}; {b}: {mb} | then change places: child does one and you say which",
+   "watch": [
+    {
+     "see": "moves in a different way for each word, and it fits",
+     "means": "may know both words",
+     "next": "ask: what else walks like that?"
+    },
+    {
+     "see": "moves the same way for both",
+     "means": "one or both words may be new",
+     "next": "now show it and say it together"
+    },
+    {
+     "see": "looks at you or at another child first",
+     "means": "may be checking, or copying",
+     "next": "let child go first next time"
+    },
+    {
+     "see": "does a move that nearly fits",
+     "means": "words like these are close to each other",
+     "next": "say what you see, then show {a} and {b}, one after the other"
+    },
+    {
+     "see": "runs about",
+     "means": "moving may be the fun part",
+     "next": "call out the words while child moves"
+    }
+   ],
+   "safety": "clear floor, no socks on a slippery floor | outdoors: away from the road | not toward a wall, glass or stairs"
+  },
+  {
+   "id": "group-words",
+   "can": "group",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "pickOne",
+   "items": 8,
+   "params": {
+    "sets": [
+     {
+      "id": "fruit",
+      "yes": [
+       "apple",
+       "banana",
+       "strawberry"
+      ],
+      "no": {
+       "carrot": "near-kind",
+       "cookie": "near-kind",
+       "tree": "goes-with",
+       "shoe": "unrelated",
+       "bell": "unrelated",
+       "bee": "unrelated",
+       "chair": "unrelated",
+       "bed": "unrelated",
+       "sock": "unrelated",
+       "hat": "unrelated",
+       "scarf": "unrelated",
+       "snow": "unrelated"
+      }
+     },
+     {
+      "id": "clothes",
+      "yes": [
+       "sock",
+       "hat",
+       "mittens",
+       "scarf"
+      ],
+      "no": {
+       "umbrella": "near-kind",
+       "bed": "unrelated",
+       "box": "unrelated",
+       "banana": "unrelated",
+       "fish": "unrelated",
+       "apple": "unrelated",
+       "strawberry": "unrelated",
+       "chair": "unrelated",
+       "bee": "unrelated",
+       "rain": "unrelated",
+       "lightning": "unrelated"
+      }
+     },
+     {
+      "id": "insect",
+      "yes": [
+       "bee"
+      ],
+      "no": {
+       "bird": "near-kind",
+       "worm": "near-kind",
+       "snail": "near-kind",
+       "flower": "goes-with",
+       "leaf": "goes-with",
+       "chair": "unrelated",
+       "sock": "unrelated",
+       "apple": "unrelated",
+       "banana": "unrelated",
+       "bed": "unrelated",
+       "rain": "unrelated",
+       "wind": "unrelated",
+       "strawberry": "unrelated"
+      }
+     },
+     {
+      "id": "furniture",
+      "yes": [
+       "chair",
+       "bed"
+      ],
+      "no": {
+       "cup": "near-kind",
+       "book": "near-kind",
+       "sock": "unrelated",
+       "cloud": "unrelated",
+       "duck": "unrelated",
+       "hat": "unrelated",
+       "scarf": "unrelated",
+       "bee": "unrelated",
+       "rain": "unrelated",
+       "snow": "unrelated",
+       "lightning": "unrelated",
+       "wind": "unrelated"
+      }
+     },
+     {
+      "id": "weather",
+      "yes": [
+       "rain",
+       "snow",
+       "wind",
+       "lightning"
+      ],
+      "no": {
+       "moon": "near-kind",
+       "mountain": "near-kind",
+       "umbrella": "goes-with",
+       "mittens": "goes-with",
+       "cup": "unrelated",
+       "key": "unrelated",
+       "apple": "unrelated",
+       "banana": "unrelated",
+       "chair": "unrelated",
+       "bed": "unrelated",
+       "bee": "unrelated",
+       "strawberry": "unrelated"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "word-hunt",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "word": "wobbly",
+      "means": "not steady, moves from side to side",
+      "show": "a stack of three shoes",
+      "finds": "a loose chair, jelly or a tall pile of pillows"
+     },
+     {
+      "word": "soggy",
+      "means": "wet all through and soft",
+      "show": "a bit of bread dipped in water",
+      "finds": "a wet paper towel, a cold tea bag or cereal left in milk"
+     },
+     {
+      "word": "narrow",
+      "means": "thin from side to side, hard to squeeze through",
+      "show": "the gap beside a cupboard or a bed",
+      "finds": "a crack, a ribbon or a thin path"
+     },
+     {
+      "word": "rough",
+      "means": "bumpy or scratchy to touch",
+      "show": "the sole of a shoe",
+      "finds": "a brick, tree bark, a towel or a doormat"
+     },
+     {
+      "word": "enormous",
+      "means": "very, very big",
+      "show": "a big building or a tall tree through the window",
+      "finds": "a bus, a truck or the sky"
+     }
+    ]
+   },
+   "materials": "what is around you",
+   "setup": "say the word and what it means: {word}, {means} | show one: {show} | say the word again",
+   "ask": "say: can you find something else that is {word}? | go with child | then ask: how is it {word}? | for example: {finds} | use the word again at supper, and in two days ask: what did we find that was {word}?",
+   "watch": [
+    {
+     "see": "finds a new one and says how it fits",
+     "means": "may be carrying the word to new things",
+     "next": "find one that is not {word} at all"
+    },
+    {
+     "see": "brings the same thing you showed",
+     "means": "holds the word to the first example",
+     "next": "say: yes; and what else feels or looks like that?"
+    },
+    {
+     "see": "brings or points to something that does not fit",
+     "means": "has a guess at the meaning",
+     "next": "say what you see: this one is not {word}, because ...; then look at the first one again"
+    },
+    {
+     "see": "finds one but uses another word for it",
+     "means": "the idea may be there before the word",
+     "next": "say both words: yes, and it is {word}"
+    },
+    {
+     "see": "goes looking and forgets the word",
+     "means": "the hunt may be more fun",
+     "next": "say the word again as a reminder"
+    }
+   ],
+   "safety": "child does not lift, climb or lean on things to test them | no broken glass or sharp edges | wash hands after touching outdoor things | bread for showing is thrown away, not eaten | at a window: closed or guarded, no climbing | near a road: hold hands"
+  },
+  {
+   "id": "tell-toy-the-difference",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a cup",
+      "b": "a bowl",
+      "diff": "a cup is for drinking and often has a handle; a bowl is wider"
+     },
+     {
+      "a": "a hat",
+      "b": "a hood",
+      "diff": "a hood is joined to a coat; a hat is a separate thing"
+     },
+     {
+      "a": "a chair",
+      "b": "a stool",
+      "diff": "a stool has no back"
+     },
+     {
+      "a": "a river",
+      "b": "a puddle",
+      "diff": "a river is long and moves; a puddle is small, still and dries up"
+     },
+     {
+      "a": "a path",
+      "b": "a road",
+      "diff": "cars go on a road; people walk on a path"
+     }
+    ]
+   },
+   "materials": "a soft toy | {a} and {b} to look at, or a picture of each, or only talk",
+   "setup": "toy mixes things up: toy points at {a} and calls it {b}",
+   "ask": "toy says: why is that not {b}? | child explains to toy | any true difference is right: look, use, size, parts | one answer: {diff}",
+   "watch": [
+    {
+     "see": "gives a true difference",
+     "means": "may know what makes each one what it is",
+     "next": "toy asks for one more"
+    },
+    {
+     "see": "says \"because it is {a}\"",
+     "means": "knows the name; the why is harder",
+     "next": "toy asks: what is it like?"
+    },
+    {
+     "see": "says they are the same",
+     "means": "some things can be called either, and families differ",
+     "next": "look at both together and find one difference"
+    },
+    {
+     "see": "shows with hands instead of words",
+     "means": "a good way to explain",
+     "next": "put words to it: yes, it is wide"
+    },
+    {
+     "see": "tells about own cup, hat or walk",
+     "means": "starts from own life",
+     "next": "ask: and what makes that {a}?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "lines": {
+  "fruit": "which one is a fruit?",
+  "fruit.why": "apples, bananas and strawberries are fruit",
+  "clothes": "which one do we wear as clothes?",
+  "clothes.why": "socks, hats, mittens and scarves are clothes; we wear them",
+  "insect": "which one is an insect?",
+  "insect.why": "a bee is an insect; it has six legs",
+  "furniture": "which one is furniture?",
+  "furniture.why": "chairs and beds are furniture; big things in a room to sit, sleep or put things on",
+  "weather": "which one is a kind of weather?",
+  "weather.why": "rain, snow, wind and lightning are weather; weather is what the air and sky are doing"
+ },
+ "left_out": {
+  "names of common things": "many are known already; the harder part is using a word in a new place",
+  "guessing a word from a story": "vocabulary-from-context, and asking-questions-about-stories (stop the story)",
+  "counting how many words a child knows": "no home count is reliable, and a child with two languages has words in both",
+  "learning words from a list": "words stay better when used for something",
+  "colors, shapes and place words": "their own topics"
+ }
+}

@@ -1,0 +1,415 @@
+{
+ "topic": "knife-grip-and-safety",
+ "understand": {
+  "claw": "fingertips curled in, knuckles toward the blade",
+  "still": "board on a damp cloth, flat side of the food down",
+  "saw": "slide forward and back, do not press straight down",
+  "drop": "a falling knife is never caught",
+  "who": "a grown-up does everything with a sharp knife; a child practices the claw with a ruler, and cuts soft food with a table knife while a grown-up is beside them and stays"
+ },
+ "can": {
+  "sense": {
+   "claim": "transfer",
+   "does": "picks the step that keeps fingers whole"
+  },
+  "order": {
+   "claim": "recognize",
+   "does": "puts the setting up in order"
+  },
+  "claw": {
+   "claim": "produce",
+   "does": "keeps fingertips out of the way"
+  },
+  "cut": {
+   "claim": "produce",
+   "does": "cuts soft food with a table knife, slowly and in control"
+  },
+  "teach": {
+   "claim": "explain",
+   "does": "sees what is wrong in a cutting hand and says why"
+  }
+ },
+ "errors": {
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks from outside",
+   "suggests": "may think you can see heat, germs or danger",
+   "next": "ask: what can we not see here? how could we find out safely?"
+  },
+  "skips-a-step": {
+   "looks": "goes on before something is ready or checked",
+   "suggests": "may be in a hurry to see the result",
+   "next": "ask: what should be checked before the next step?"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more heat or more of a thing",
+   "suggests": "may think more always works better",
+   "next": "ask: what does the extra do to the thing itself?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look at a picture together and ask what it does"
+  },
+  "waits-too-long": {
+   "looks": "waits, or finishes something else first",
+   "suggests": "may not know how fast this gets worse",
+   "next": "ask: what is happening during each minute you wait?"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that is not theirs",
+   "suggests": "may want to help, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained or big enough for it?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in the opposite order",
+   "suggests": "may have tapped from the last to the first, or may be guessing",
+   "next": "ask: what must be there before anything else can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "has two of the three steps the wrong way round",
+   "suggests": "may know the steps but not what each one needs, or may be guessing",
+   "next": "act the steps out once and say each one aloud"
+  }
+ },
+ "lines": {
+  "knife.fall": "what do you do?",
+  "knife.fall.why": "nobody can be sure to catch the handle; a knife on the floor hurts nobody",
+  "knife.sink": "where does the grown-up put the knife?",
+  "knife.sink.why": "nobody can see a blade under the foam; a grown-up washes it",
+  "knife.roll": "what helps?",
+  "knife.roll.why": "food that lies flat cannot roll away under the blade",
+  "knife.slide": "what helps?",
+  "knife.slide.why": "a damp cloth grips the board and the counter",
+  "knife.dull": "why is a dull knife a danger?",
+  "knife.dull.why": "a sharp knife goes in with little force and stays where the cook puts it; it cuts skin easily too, so it is for a grown-up",
+  "knife.call": "what comes first?",
+  "knife.call.why": "eyes stay on the blade as long as it is in your hand",
+  "knife.tips": "what do you change?",
+  "knife.tips.why": "then the knuckles are in front and the tips are behind",
+  "knife.blood": "what do you do?",
+  "knife.blood.why": "pressing slows the bleeding | nobody is cross about a cut",
+  "knife.alone": "what is best?",
+  "knife.alone.why": "you use no knife when you are alone",
+  "set-up": "you cut a banana with a table knife | A grown-up is beside you and stays | what is the order?",
+  "set-up.why": "first the board must lie still, then the food, then the hand is safe, and only then the knife moves",
+  "make-claw": "how do you make the claw?",
+  "make-claw.why": "the open hand closes, the tips curl in, and only then does it hold the food"
+ },
+ "tasks": [
+  {
+   "id": "knife-sense",
+   "can": "sense",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "knife",
+    "items": [
+     {
+      "id": "fall",
+      "show": "A knife slides off the counter.",
+      "a": "Step back and let it fall",
+      "no": {
+       "Catch it by the handle": "stays-in-danger",
+       "Stop it with your foot": "stays-in-danger"
+      }
+     },
+     {
+      "id": "sink",
+      "show": "A grown-up has finished cutting. The sink is full of soapy water.",
+      "a": "Flat beside the sink, to be washed by itself",
+      "no": {
+       "Into the water with the spoons": "goes-by-the-look",
+       "Into the drawer, to be washed at some later time": "skips-a-step"
+      }
+     },
+     {
+      "id": "roll",
+      "show": "A grown-up wants to cut a round potato. It rolls about on the board.",
+      "a": "Cut it in half first",
+      "no": {
+       "Press harder with the knife": "more-is-better",
+       "Hold it with your fingertips": "stays-in-danger"
+      }
+     },
+     {
+      "id": "slide",
+      "show": "A grown-up is cutting. The board slides on the counter.",
+      "a": "A damp cloth under it",
+      "no": {
+       "Hold it still with an elbow": "stays-in-danger",
+       "Cut faster, before it moves again": "more-is-better"
+      }
+     },
+     {
+      "id": "dull",
+      "show": "A dull knife slips off the skin of a tomato.",
+      "a": "It needs a hard push and then slips",
+      "no": {
+       "It is no danger, dull means safe": "goes-by-the-look",
+       "It makes the tomato go bad": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "call",
+      "show": "You cut a banana with a table knife, and a grown-up is beside you. Somebody calls your name.",
+      "a": "Knife down, then look up",
+      "no": {
+       "Look up and go on cutting": "stays-in-danger",
+       "Cut the last bit quickly": "more-is-better"
+      }
+     },
+     {
+      "id": "tips",
+      "show": "You practice with a ruler as the knife. Your fingertips stick out toward it.",
+      "a": "Curl them in, like a claw",
+      "no": {
+       "Hold the food with one finger only": "stays-in-danger",
+       "Look away, so that you do not worry": "stays-in-danger"
+      }
+     },
+     {
+      "id": "blood",
+      "show": "Your finger has a cut, and it bleeds.",
+      "a": "Press a clean cloth on it and shout for a grown-up",
+      "no": {
+       "Hide it in a pocket, or you may not cut again for a very long time": "waits-too-long",
+       "Shake the hand until it stops": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "alone",
+      "show": "You come home hungry. Nobody else is there. You want an apple in slices.",
+      "a": "Bite into the whole apple",
+      "no": {
+       "Use the small sharp knife": "does-too-much",
+       "Use the big one, it has more weight": "does-too-much"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "before-the-first-cut",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 6,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "set-up",
+      "steps": [
+       "Lay a damp cloth on the table",
+       "Set the board on the cloth",
+       "Lay the peeled banana on the board",
+       "Make a claw on the banana",
+       "Slide the table knife through it",
+       "Lay the knife down flat"
+      ]
+     },
+     {
+      "id": "make-claw",
+      "steps": [
+       "Hold up one open hand",
+       "Close the gaps between the fingers",
+       "Curl the fingertips in",
+       "Set the hand on the food"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "can-the-blade-see-you",
+   "can": "claw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "hold": "the claw on a long thing",
+      "thing": "a cucumber or a rolled-up sock",
+      "good": "tips curled in, knuckles in front, thumb behind"
+     },
+     {
+      "hold": "the bridge over a round thing",
+      "thing": "a small apple or a ball of socks",
+      "good": "thumb on one side, fingers on the other, a high arch; the knife would go under the arch"
+     },
+     {
+      "hold": "the claw that walks back",
+      "thing": "a cucumber or a rolled-up sock",
+      "good": "after each pretend cut the hand moves back a little, and the tips stay in"
+     }
+    ]
+   },
+   "materials": "{thing} | a ruler as the knife | a washable marker | a board and a damp cloth",
+   "setup": "no blade today | draw a dot on each fingernail of the hand that holds the food | the hold: {hold}",
+   "ask": "the grown-up looks from the side of the ruler, where the blade would be: can I see a dot? | how it should look: {good} | your child makes ten slow pretend cuts with the ruler | swap: your child looks for my dots",
+   "watch": [
+    {
+     "see": "shows no dots in ten cuts",
+     "means": "your child may have a safe hand, at least when slow",
+     "next": "try the next hold with the ruler"
+    },
+    {
+     "see": "a dot shows when the hand moves back",
+     "means": "the moving is the hard part",
+     "next": "two cuts, stop, look, two more cuts"
+    },
+    {
+     "see": "the thumb sticks out",
+     "means": "very common",
+     "next": "say: tuck the thumb behind its friends"
+    },
+    {
+     "see": "left hand holds the ruler",
+     "means": "fine: whichever hand feels right",
+     "next": "the other hand makes the claw"
+    }
+   ],
+   "safety": "a ruler and no knife | marker washed off after"
+  },
+  {
+   "id": "soft-food-first",
+   "can": "cut",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "food": "a peeled banana",
+      "next": "slices as thick as a finger"
+     },
+     {
+      "food": "a roll of playdough from a shop",
+      "next": "slices that are all about the same"
+     },
+     {
+      "food": "a boiled potato, cold and cut in half by you before the start",
+      "next": "slices, with the flat side of the potato down"
+     }
+    ]
+   },
+   "materials": "{food}, a table knife with a round tip and no teeth, and a board on a damp cloth",
+   "setup": "you are beside your child and stay the whole time | sit at a table, away from sharp knives, with nobody else at the board | today: {next}",
+   "ask": "\"Claw | eyes on the knife | slide it forward and back.\" | one cut, then stop and look | the hand goes round the handle, and the first finger stays off the top edge | five good cuts are enough | then the knife lies flat on the board and you take it away",
+   "watch": [
+    {
+     "see": "cuts slowly, with the tips in and the food lying still",
+     "means": "your child may have the claw and the saw together",
+     "next": "ask, \"What will you check first next time?\""
+    },
+    {
+     "see": "pushes straight down",
+     "means": "most children do at first",
+     "next": "say, \"Saw, like a violin | let the knife do it.\""
+    },
+    {
+     "see": "lays the free hand on top of the knife",
+     "means": "it feels strong, and it slips",
+     "next": "stop, then go back to claw and saw"
+    },
+    {
+     "see": "speeds up or jokes",
+     "means": "your child may be tired, or proud",
+     "next": "the board closes for today"
+    },
+    {
+     "see": "asks for a sharp knife",
+     "means": "your child may feel ready for more",
+     "next": "say, \"Sharp knives are for grown-ups | your claw is what we practice.\""
+    }
+   ],
+   "safety": "A child cuts only with a grown-up beside them | pieces of food: choking risk for a child under 4 | playdough is not for eating, and many kinds contain wheat, so check for allergy"
+  },
+  {
+   "id": "fix-my-hands",
+   "can": "teach",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "bad": "flat fingers on the food, tips toward the ruler",
+      "why": "the tips would be the first thing the blade meets"
+     },
+     {
+      "bad": "looking at your child and talking while the ruler goes on",
+      "why": "the eyes left the blade"
+     },
+     {
+      "bad": "a board on a bare counter that slides at each cut",
+      "why": "food and blade no longer go where you want"
+     },
+     {
+      "bad": "the ruler drops, and the hand grabs for it",
+      "why": "a hand can meet the blade; feet back, let it fall"
+     },
+     {
+      "bad": "nothing wrong: claw, still board, slow saw",
+      "why": "some cooks do it right; look twice"
+     }
+    ]
+   },
+   "materials": "a ruler as the knife | a board, a sock or a cucumber",
+   "setup": "play a cook who does this: {bad} | do not say what is wrong, or whether anything is",
+   "ask": "ask: would you let me go on? | what would you change, and why? | answer: {why} | your child puts your hands right | then swap roles",
+   "watch": [
+    {
+     "see": "names what the blade could reach",
+     "means": "may see the danger and not only the rule",
+     "next": "ask: which of these happens in our kitchen?"
+    },
+    {
+     "see": "says only: wrong",
+     "means": "may have seen it, or may guess",
+     "next": "ask: show me with your hand"
+    },
+    {
+     "see": "finds a fault when there was none",
+     "means": "expects a trick",
+     "next": "say: good that you looked; what did I do right?"
+    }
+   ],
+   "safety": "a ruler, never a real knife, also not for the grown-up who plays it wrong"
+  }
+ ],
+ "left_out": {
+  "a small sharp knife": "it needs a grown-up's judgment at every cut; SAFETY-FACTS allows it beside a grown-up, a page for a child who may read alone does not teach it",
+  "pinch grip on the blade": "explained for later",
+  "speed": "never a goal",
+  "raw meat": "grown-up only"
+ },
+ "sources": [
+  "https://www.cde.ca.gov/LS/NU/ed/documents/clawsawtechnique.pdf",
+  "https://www.akti.org/education/teach-children-knife-safety/ (summary only: a sharp knife is safer than a dull one)",
+  "https://baketivity.com/blogs/news/basic-knife-skills-for-kids-safe-tips-for-parents (summary only: bridge hold)",
+  "https://medlineplus.gov/ency/article/000045.htm (from practice/SAFETY-FACTS.md, not opened again)",
+  "https://www.cacfp.org/assets/pdf/April+2025+Mealtime+Memo_cacfp.org (opened: damp towel under the board, no knife in soapy water, fingertips curled like a claw, \"yield to falling knives\", dull blades cause more accidents)"
+ ]
+}

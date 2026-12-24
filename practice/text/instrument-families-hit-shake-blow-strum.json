@@ -1,0 +1,158 @@
+{
+ "title": "Ways of playing instruments",
+ "intro": "Your child is learning that instruments can be put in groups by what hands or breath do: hit, shake, blow, strum or pluck. Some fit two groups and some fit none well, so the groups are a handy start.",
+ "errors": {},
+ "tasks": {
+  "meet-the-four": {
+   "title": "Four sound makers",
+   "materials": "A pot, a lidded box with big wooden blocks inside and taped shut, an empty plastic bottle with the cap off, a clean plastic comb and a towel.",
+   "setup": "Try all four yourself first. Turn the pot upside down on a towel. Blow across the top of the bottle. A note is hard to get, and a windy sound is fine. Run a thumb slowly along the teeth of the comb. It is quiet, so sit near. Put all four on the floor and show nothing yet.",
+   "say": "\"How could we make a sound with this?\" Give {first} first, then the others one by one, and let your child try. When all four have made a sound, say the four words with the moves: \"Hit, shake, blow, strum.\" Then {then}.",
+   "watch": [
+    {
+     "see": "Finds a way for each.",
+     "means": "Your child is exploring how a thing can sound.",
+     "next": "Say the word for what the hands or breath did."
+    },
+    {
+     "see": "Hits everything.",
+     "means": "Hitting works on nearly anything, and it is a true way to play.",
+     "next": "Say, \"That is hitting. Can you wake it up without hitting?\""
+    },
+    {
+     "see": "Blows into the bottle and gets no note.",
+     "means": "Blowing across is hard.",
+     "next": "Listen for the windy sound together, or make the note yourself."
+    },
+    {
+     "see": "Plays one thing only.",
+     "means": "Your child likes it.",
+     "next": "Let your child play, and bring the next one later."
+    }
+   ],
+   "safety": "Use blocks too big to swallow, and keep the box taped. Keep the bottle cap out of reach. Use a clean comb and bottle, and wipe the bottle between mouths. When blowing, take three or four breaths, then a rest. Stop if dizzy. Keep sounds soft, not near ears."
+  },
+  "pretend-player": {
+   "title": "Pretend to play",
+   "materials": "A pot, a lidded box with big wooden blocks inside and taped shut, an empty plastic bottle with the cap off, and a clean plastic comb.",
+   "setup": "Set the four sound makers in a row, in mixed order. Your child has already played them. Stand where your child can see you.",
+   "say": "With no sound and no words, {mime}. Then ask, \"Which of our four do we play in the same way? Go and play it.\" The answer is {way}, so {thing}. You could be playing {name}. Then your child pretends and you find the match.",
+   "watch": [
+    {
+     "see": "Goes to the matching thing and plays it that way.",
+     "means": "Your child is matching by the way of playing.",
+     "next": "Try a new pretend instrument, or let your child pretend."
+    },
+    {
+     "see": "Chooses another thing but plays it with the same move.",
+     "means": "That is right too. Your child sees the move.",
+     "next": "Say, \"Yes, you can {way} that too.\""
+    },
+    {
+     "see": "Chooses by looks or by favorite.",
+     "means": "Your child may not have noticed the move.",
+     "next": "Do the move together, then try the same move on each thing."
+    },
+    {
+     "see": "Copies the move and chooses nothing.",
+     "means": "Your child has seen the move.",
+     "next": "Say, \"Now find something here that likes that move.\""
+    }
+   ],
+   "safety": "Use blocks too big to swallow, and keep the box taped. Keep the bottle cap out of reach. Use a clean comb and bottle, and wipe the bottle between mouths. When blowing, take three or four breaths, then a rest. Stop if dizzy. Keep sounds soft, not near ears."
+  },
+  "how-did-i-do-that": {
+   "title": "How did I play",
+   "materials": "A pot, a lidded box with big wooden blocks inside and taped shut, an empty plastic bottle with the cap off, a clean plastic comb and a towel.",
+   "setup": "Your child has played all four. Hide them {hide}. Sit close, as the comb is quiet.",
+   "say": "Out of sight, play one twice, then put it down. Ask, \"What did I do to make that sound? {answer}.\" Show it and check. Do about six turns in mixed order. Then your child hides and plays.",
+   "watch": [
+    {
+     "see": "Gives the right way.",
+     "means": "Your child can tell the way of playing from the sound.",
+     "next": "Play it softer, or play two, one after the other."
+    },
+    {
+     "see": "Finds the thing but does not say how.",
+     "means": "Your child knows the sound, and the word is still new.",
+     "next": "Do the move together and say the word."
+    },
+    {
+     "see": "Mixes up the pot and the box.",
+     "means": "Both can knock.",
+     "next": "Play the two one after the other, where your child can see."
+    },
+    {
+     "see": "Tries to look.",
+     "means": "Your child wants to know.",
+     "next": "That is fine. Play it in sight, then hide it again."
+    }
+   ],
+   "safety": "Use blocks too big to swallow, and keep the box taped. Keep the bottle cap out of reach. Use a clean comb and bottle, and wipe the bottle between mouths. When blowing, take three or four breaths, then a rest. Stop if dizzy. Keep sounds soft, not near ears."
+  },
+  "one-thing-two-ways": {
+   "title": "One thing, two ways",
+   "materials": "{thing}.",
+   "setup": "Try both ways yourself first. With this one, {care}.",
+   "say": "\"Play it one way.\" Then ask, \"Is there another way to play it?\" Two ways that work: {ways}. Then ask, \"So which group does it go in?\" It can go in more than one. A tambourine is like that: it is hit and shaken.",
+   "watch": [
+    {
+     "see": "Finds a second way.",
+     "means": "Your child sees that the group comes from the playing.",
+     "next": "Ask, \"Is there a third?\""
+    },
+    {
+     "see": "Says one group only.",
+     "means": "Your child may think each thing has one place.",
+     "next": "Play it both ways again, then say, \"This one can visit two groups.\""
+    },
+    {
+     "see": "Finds a way that is not on your list, such as rubbing or scraping.",
+     "means": "That is a true way. Real instruments are scraped and rubbed too.",
+     "next": "Ask your child to name that new group."
+    },
+    {
+     "see": "Does not find a second way.",
+     "means": "The first way may fill your child's mind.",
+     "next": "Show one, and let your child finish it."
+    }
+   ],
+   "safety": "Use blocks too big to swallow, and keep the box taped. Use a clean comb. Keep the bottle cap out of reach. When blowing, take three or four breaths, then a rest. Stop if dizzy. Use clean keys, not in the mouth, and wash hands after. Leave off any car key or tag with a battery inside. Keep sounds soft, not near ears.",
+   "values": {
+    "blocks too big to swallow, tape checked": "use blocks too big to swallow, and check the tape",
+    "a clean comb, no broken teeth": "use a clean comb with no broken teeth",
+    "keep the cap out of reach; three or four breaths, then a rest": "keep the cap out of reach, and take three or four breaths, then a rest",
+    "clean keys, not in the mouth; wash hands after": "use clean keys, not in the mouth, and wash hands after"
+   }
+  },
+  "mo-sorts-it-wrong": {
+   "title": "Mo sorts by looks",
+   "materials": "A pot, a lidded box with big wooden blocks inside and taped shut, an empty plastic bottle with the cap off, a clean plastic comb, a toy as Mo, and four spots on the floor for hit, shake, blow and strum.",
+   "setup": "Have Mo put {pair} on one spot and say, \"These go together, {why}.\"",
+   "say": "\"That is one way to sort. Today we sort by how we play.\" Ask, \"How do we play each one? Where does it go?\" The answer: {answer}. Then your child sorts all four and tells Mo why.",
+   "watch": [
+    {
+     "see": "Plays or shows each one, then sorts.",
+     "means": "Your child is sorting by the way of playing.",
+     "next": "Add a new thing from the room."
+    },
+    {
+     "see": "Agrees with Mo.",
+     "means": "Looks are easy to see, and a way of playing is not.",
+     "next": "Play both things, one after the other, and ask what the hands did."
+    },
+    {
+     "see": "Puts a thing in another place and shows a way that works.",
+     "means": "It is right by what your child showed.",
+     "next": "Say, \"You hit the box, so it can go with hit.\""
+    },
+    {
+     "see": "Wants to put one thing in two places.",
+     "means": "That is right. Some fit two.",
+     "next": "Put it between the two spots."
+    }
+   ],
+   "safety": "Use blocks too big to swallow, and keep the box taped. Keep the bottle cap out of reach. Use a clean comb and bottle, and wipe the bottle between mouths. When blowing, take three or four breaths, then a rest. Stop if dizzy. Keep sounds soft, not near ears."
+  }
+ }
+}

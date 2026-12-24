@@ -1,0 +1,142 @@
+{
+ "title": "And and or",
+ "intro": "Your child is learning what \"and\" and \"or\" ask for. In logic, \"or\" means at least one, while an offer in daily life often means choose one.",
+ "errors": {
+  "or-means-only-one": {
+   "means": "Your child may be using the \"or\" of offers: one, not both.",
+   "next": "Say, \"That is how offers often go. In this game, or means at least one. Are there more than none?\""
+  },
+  "or-needs-both": {
+   "means": "Your child may be reading \"or\" as \"and\".",
+   "next": "Ask, \"Is there at least one true part?\""
+  },
+  "and-needs-only-one": {
+   "means": "Your child may stop after the first true part.",
+   "next": "Check the second part too. Say, \"And needs both.\""
+  },
+  "did-not-check-the-parts": {
+   "means": "Your child may have slipped on one of the parts.",
+   "next": "Look at each part alone and ask, \"Does it fit, yes or no?\""
+  },
+  "takes-and-for-or": {
+   "means": "Your child may hear \"and\" as a list to pick from.",
+   "next": "Ask, \"If one is missing, is the rule kept?\""
+  },
+  "takes-or-for-and": {
+   "means": "Your child may hear \"or\" as \"and\".",
+   "next": "Ask, \"Is there one of them? Is that enough?\""
+  },
+  "misses-the-daily-or": {
+   "means": "Your child may go by the order of the words, or not think of the person who speaks.",
+   "next": "Ask, \"What does the person want to be sure of? Which answers would be fine with them?\""
+  },
+  "forgets-the-no": {
+   "means": "Your child may not see that \"no\" goes with both words.",
+   "next": "Say it as two sentences: \"No food. No drink.\""
+  }
+ },
+ "tasks": {
+  "at-least-one-or-both": {
+   "title": "True or false?",
+   "about": "This checks whether your child can tell whether a sentence with and or or is true."
+  },
+  "what-is-asked-for": {
+   "title": "What is asked for?",
+   "about": "This checks whether your child can tell what and or or asks for in a real situation."
+  },
+  "hand-me-everything-that": {
+   "title": "Give me everything that",
+   "materials": "You need {m}.",
+   "setup": "Put it all in one pile.",
+   "say": "Say, \"Give me everything that {x} and {y}.\" Count them, then put it all back. Say, \"Now everything that {x} or {y}. Both is fine too.\" Ask, \"Which pile was larger? Could the and pile ever be the larger one?\" No: whatever fits both also fits at least one. The piles can be equal, but the and pile is never larger.",
+   "watch": [
+    {
+     "see": "The or pile holds the things that fit both as well.",
+     "means": "Your child may be using \"or\" as in logic: at least one.",
+     "next": "Ask, \"Which ones were in both piles? Why?\""
+    },
+    {
+     "see": "Leaves out of the or pile what fits both.",
+     "means": "This is the \"or\" of offers: one, not both. It is common, and no mistake in daily talk.",
+     "next": "Say, \"I meant one, or the other, or both. Which ones come in now?\""
+    },
+    {
+     "see": "The and pile holds things that fit only one rule.",
+     "means": "Your child may hear \"and\" as these and also those. That is a fair hearing, since \"bring the cups and the bowls\" means just that.",
+     "next": "Say, \"I mean each single thing must fit both.\""
+    },
+    {
+     "see": "Finds that nothing fits both.",
+     "means": "Then the and pile is empty, and that is an answer.",
+     "next": "Ask, \"What would a thing have to be like to go in?\""
+    }
+   ],
+   "safety": "{sf}",
+   "values": {
+    "no sharp knives; a grown-up picks out what goes in the pile": "Use no sharp knives. A grown-up picks out what goes in the pile.",
+    "empty the pockets first: coins and other small things are a choking risk for a child under 3 or one who mouths things": "Empty the pockets first: coins and other small things are a choking risk for a child under 3 or one who mouths things.",
+    "a low pile, so that no heavy book falls on a foot": "Make a low pile, so that no heavy book falls on a foot.",
+    "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+   }
+  },
+  "say-it-so-nobody-can-misread": {
+   "title": "Say it so it's clear",
+   "materials": "You need paper and a pencil.",
+   "setup": "Say or write this sentence: \"{s}\"",
+   "say": "Ask, \"Could you do both? What might the speaker mean? How could you find out?\" Your child then writes it twice, once so that only one is allowed and once so that both are fine. The two meanings are these: {one}. Or: {both}. Words that help: \"either, but not both\", \"one, or both\", \"at least one\".",
+   "watch": [
+    {
+     "see": "Sees that the sentence can be heard in two ways.",
+     "means": "Your child may see that neither way is a mistake.",
+     "next": "Ask your child to find an \"or\" on a sign, a form or a game rule. Ask, \"Which way is it meant?\""
+    },
+    {
+     "see": "Is sure that \"or\" always means only one.",
+     "means": "The \"or\" of offers is the one that is heard most.",
+     "next": "Ask, \"A sign says bring a pen or a pencil. Would they send you home with both?\""
+    },
+    {
+     "see": "Is sure that \"or\" always lets in both.",
+     "means": "That is right in logic, but the speaker may still mean one.",
+     "next": "Ask, \"Would the speaker be surprised if you took both?\""
+    },
+    {
+     "see": "Says, \"I would ask.\"",
+     "means": "That is the best way when it matters.",
+     "next": "Ask, \"What exactly would you ask?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "and-or": "In this game, or means at least one of the two. Is the sentence true or false? Tap one. Then tap the check mark.",
+  "and-or.true": "The parts are as the little word asks.",
+  "and-or.false": "The parts are not as the little word asks.",
+  "and-or.andboth": "Both parts are true, and that is what and asks for.",
+  "and-or.or1": "One part is true. For or, one is enough.",
+  "and-or.orboth": "Both parts are true, so there is at least one. In logic, or lets in both.",
+  "and-or.and1": "The word \"and\" needs both parts to be true. Here one part is false.",
+  "and-or.none": "Both parts are false. The word \"or\" needs at least one true part.",
+  "and-or.nand": "Both parts are false. The word \"and\" needs both to be true.",
+  "daily.rain": "Has Kim done what the sign asks? Tap one. Then tap the check mark.",
+  "daily.rain.why": "The sign wants people to stay dry. One is enough, and both do no harm.",
+  "daily.menu": "What does the menu most likely mean? Tap one. Then tap the check mark.",
+  "daily.menu.why": "Offers often mean one. Whoever wants both can ask.",
+  "daily.ride": "May Leo ride? Tap one. Then tap the check mark.",
+  "daily.ride.why": "And asks for both: the height and the ticket.",
+  "daily.free": "Does Nora get in free? Tap one. Then tap the check mark.",
+  "daily.free.why": "One of the two is enough. Nobody can be both.",
+  "daily.food": "May Sam take a drink of juice there? Tap one. Then tap the check mark.",
+  "daily.food.why": "No goes with both words: no food, and no drink.",
+  "daily.gate": "Which of the two may you bring in? Tap one. Then tap the check mark.",
+  "daily.gate.why": "No goes with both words, so each one is forbidden.",
+  "daily.paint": "What does Mia still need? Tap one. Then tap the check mark.",
+  "daily.paint.why": "And means both things on the list.",
+  "daily.pen": "Can Omar fill in the form? Tap one. Then tap the check mark.",
+  "daily.pen.why": "Or gives two ways, and each is enough.",
+  "daily.question": "Is that a true answer? Tap one. Then tap the check mark.",
+  "daily.question.why": "Yes is true. It would help more to say which one.",
+  "daily.bus": "Which bus can you take? Tap one. Then tap the check mark.",
+  "daily.bus.why": "Each of the two goes to the zoo, so one is enough."
+ }
+}

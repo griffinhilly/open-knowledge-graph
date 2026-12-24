@@ -1,0 +1,154 @@
+{
+ "title": "Animal life cycles",
+ "intro": "Your child is learning that an animal begins life, grows up and becomes an adult, and that adults can have young who go through the same stages. The circle is about the kind of animal, because each single animal grows old and dies.",
+ "errors": {
+  "expects-a-change-of-shape": {
+   "means": "Your child may have heard about the butterfly and think that all animals, or all insects, change like that.",
+   "next": "Ask, \"What does it look like when it has just come out?\""
+  },
+  "expects-a-small-parent": {
+   "means": "Your child may think that every baby is a small copy.",
+   "next": "Look for a picture of the young one together. Ask, \"Does it have wings? Legs?\""
+  },
+  "mixes-up-the-start": {
+   "means": "Your child may go by where the animal lives.",
+   "next": "Ask, \"Who feeds it milk?\" Nearly all milk-feeding animals are born live, and a few lay eggs."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way round, or started from the end.",
+   "next": "Ask, \"Which one is at the very start?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the start and the end but not the middle.",
+   "next": "Ask, \"Could this step happen if that one had not happened yet?\""
+  },
+  "takes-the-circle-for-one-animal": {
+   "means": "Your child may think the circle is about one animal.",
+   "next": "Draw two circles side by side, one for the mother and then one for her young."
+  },
+  "thinks-adult-means-parent": {
+   "means": "Your child may think that being an adult means having young.",
+   "next": "Ask, \"How do you know that an animal is grown?\""
+  },
+  "thinks-another-animal-came": {
+   "means": "Your child may not see that one animal can change its shape.",
+   "next": "Ask, \"Where did the caterpillar go?\""
+  },
+  "thinks-they-choose-the-speed": {
+   "means": "Your child may think of growing as something one does on purpose.",
+   "next": "Ask, \"Could a kitten decide to be a cat by Friday?\""
+  }
+ },
+ "tasks": {
+  "small-copy-or-new-shape": {
+   "title": "Small copy or new shape",
+   "about": "This checks whether your child can tell if a young animal looks like its parents or has another shape."
+  },
+  "one-life-in-order": {
+   "title": "One life in order",
+   "about": "This checks whether your child can put the stages of one life in order."
+  },
+  "round-and-round": {
+   "title": "Round and round",
+   "about": "This checks whether your child can say why the life of a kind of animal goes on in a circle."
+  },
+  "mend-the-circle": {
+   "title": "Mend the circle",
+   "materials": "Five or six slips of paper, a pencil and a plate to draw round.",
+   "setup": "Draw a large circle. On the slips, write or draw these stages of {animal}, wrong ones too: {wrong}. Lay them on the circle in that order.",
+   "say": "\"Somebody drew the life of {animal}, and something is wrong. Can you mend it?\" Your child takes slips away or makes new ones. Answer: {fix}. \"How could you check that yourself?\" (A book, a film of a real one, or watching one grow.) \"Which other animal would get a circle like this one?\" For example {extra}.",
+   "watch": [
+    {
+     "see": "Mends it and says why.",
+     "means": "Your child may know that not all animals grow in the same way.",
+     "next": "Ask, \"What would have to happen for the circle to stop for all of them?\" (No young ones at all.)"
+    },
+    {
+     "see": "Puts a cocoon or a caterpillar into every circle.",
+     "means": "Your child may think that all animals change as a butterfly does.",
+     "next": "Ask, \"Have you ever seen a kitten in a cocoon? What did it do instead?\""
+    },
+    {
+     "see": "Adds more stages than the answer has, such as old age.",
+     "means": "That is right too: a stage can be split, and animals do grow old.",
+     "next": "Ask, \"Which stages could we not leave out?\""
+    },
+    {
+     "see": "Lays the slips in a line that ends with the adult.",
+     "means": "This is natural, since one animal's life does have an end.",
+     "next": "Ask, \"Where do the next ones come from?\" Then join the ends."
+    }
+   ],
+   "safety": "Keep small slips and pencils away from a child under 3 or one who mouths things."
+  },
+  "growing-up-to-scale": {
+   "title": "Growing up to scale",
+   "materials": "A roll of paper or sheets taped together, a ruler or tape measure, and a pencil.",
+   "setup": "One centimeter stands for one month. Each strip runs from the first day (egg laid, or born) to the day the animal can have young of its own. The numbers are rounded, since warmth and food change them.",
+   "say": "\"Here are {two}. How long will each strip be? Put a finger on your bet.\" Then measure and mark. {one}. {other}. \"What surprised you?\" Then ask, \"{ask}\"",
+   "watch": [
+    {
+     "see": "Works out the length from the months.",
+     "means": "Your child can use a scale.",
+     "next": "Ask, \"How long would the strip be if one centimeter stood for a year?\""
+    },
+    {
+     "see": "Thinks big animals always need longer.",
+     "means": "This is a fair rule of thumb, with exceptions.",
+     "next": "Ask, \"What could you look up to test that?\""
+    },
+    {
+     "see": "Asks about people.",
+     "means": "People grow for many years, and each at their own pace.",
+     "next": "Say, \"About 18 years or a little more, and everybody has their own speed.\" There is no need to measure anybody."
+    },
+    {
+     "see": "Mixes up months and years.",
+     "means": "Your child needs to use the twelve months in a year.",
+     "next": "Count together: one year is 12 centimeters."
+    }
+   ],
+   "values": {
+    "fruit fly: about a third of a centimeter": "Fruit fly: about a third of a centimeter",
+    "monarch: about 1 centimeter, one month from egg to butterfly": "Monarch: about 1 centimeter, one month from egg to butterfly",
+    "mouse: about 2 centimeters, for two months": "Mouse: about 2 centimeters, for two months",
+    "elephant cow: about 140 centimeters, nearly 12 years until she can have a calf; many have their first calf at about 14": "Elephant cow: about 140 centimeters, nearly 12 years until she can have a calf. Many have their first calf at about 14",
+    "how long would the strip be for a mouse, which needs about two months? (about 2 centimeters)": "How long would the strip be for a mouse, which needs about two months? (About 2 centimeters.)",
+    "which strip shows an animal that must be looked after for years? how can you tell? (the long one; elephants stay with their herd while they grow)": "Which strip shows an animal that must be looked after for years? How can you tell? (The long one: elephants stay with their herd while they grow.)",
+    "how many mice could grow up one after the other while one elephant grows up? (about 70)": "How many mice could grow up one after the other while one elephant grows up? (About 70.)",
+    "cat: about 6 centimeters, for about 6 months; some need only 4 months, some 12": "Cat: about 6 centimeters, for about 6 months. Some need only 4 months, some 12"
+   }
+  }
+ },
+ "lines": {
+  "young-shape": "Think of this animal when it has just hatched or been born. Is it like a small copy of its parents, or quite another shape? Tap one. Then tap the check mark.",
+  "young-shape.small": "The young one has the same kind of body as its parents, only smaller. Some parts, such as wings, may still have to grow.",
+  "young-shape.changes": "The young one looks so different that you would not guess its parents. It is a caterpillar, grub, maggot, wriggler or tadpole.",
+  "ladybug-life": "This is the life of a ladybug, from the egg. Put these in order. Tap them in order. Then tap the check mark.",
+  "ladybug-life.why": "Out of the egg comes a dark, crawling larva. It eats and grows, rests as a pupa, and comes out with wings.",
+  "frog-life": "This is the life of a pond frog, from the egg. Put these in order. Tap them in order. Then tap the check mark.",
+  "frog-life.why": "A tadpole breathes with gills. Back legs come before front legs. The tail shrinks last.",
+  "grasshopper-life": "This is the life of a grasshopper, from the egg. Put these in order. Tap them in order. Then tap the check mark.",
+  "grasshopper-life.why": "A grasshopper has no pupa. The young one hops from the start and sheds its skin many times. It gets full wings at the last change.",
+  "hen-life": "This is the life of a hen, from the egg. Put these in order. Tap them in order. Then tap the check mark.",
+  "hen-life.why": "A chick grows inside the egg and comes out wet. It turns fluffy, gets real feathers, and is a hen when grown.",
+  "cycle-why.hen-dies": "What happens to the life cycle of chickens? Tap one. Then tap the check mark.",
+  "cycle-why.hen-dies.why": "The circle is about the kind of animal. One hen dies, and her young go on.",
+  "cycle-why.same-one": "Who is the butterfly? Tap one. Then tap the check mark.",
+  "cycle-why.same-one.why": "One animal lived through all of it. Its body was rebuilt inside the pupa.",
+  "cycle-why.cricket-next": "What will happen to it? Tap one. Then tap the check mark.",
+  "cycle-why.cricket-next.why": "Crickets have no pupa. They shed their skin again and again, and get wings at the end.",
+  "cycle-why.no-kittens": "Is she an adult? Tap one. Then tap the check mark.",
+  "cycle-why.no-kittens.why": "Adult means grown. Many grown animals never have young.",
+  "cycle-why.back-to-start": "What happens at the place where the circle closes? Tap one. Then tap the check mark.",
+  "cycle-why.back-to-start.why": "No animal goes back. The next circle belongs to the young ones.",
+  "cycle-why.whale": "How did the calf come into the sea? Tap one. Then tap the check mark.",
+  "cycle-why.whale.why": "A whale is a mammal. Its calf grows inside the mother and is born live.",
+  "cycle-why.platypus": "What does the platypus show us? Tap one. Then tap the check mark.",
+  "cycle-why.platypus.why": "The platypus and the echidnas are mammals that lay eggs. Nearly all other mammals are born live.",
+  "cycle-why.speed": "Why the big difference? Tap one. Then tap the check mark.",
+  "cycle-why.speed.why": "How fast an animal grows up belongs to its kind. Warmth and food speed it up or slow it down, but an elephant can never grow up in days.",
+  "cycle-why.small-fly": "What is right about the tiny one? Tap one. Then tap the check mark.",
+  "cycle-why.small-fly.why": "Young flies are maggots without wings. A fly with wings is grown and gets no bigger."
+ }
+}

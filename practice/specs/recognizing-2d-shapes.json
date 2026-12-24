@@ -1,0 +1,83 @@
+{
+ "topic": "recognizing-2d-shapes",
+ "understand": {
+  "what-counts": "sides, corners, straight or curved decide the name",
+  "what-does-not": "color, size and direction do not change the name",
+  "four-names": "circle: round, no corners | triangle: three straight sides | rectangle: four square corners | square: four square corners and equal sides",
+  "family": "every square is also a rectangle"
+ },
+ "can": {
+  "find": {"claim":"recognize","does":"hears a name, finds every shape with that name"},
+  "match": {"claim":"recognize","does":"matches by shape when color and size pull another way"},
+  "guess": {"claim":"explain","does":"uses one visible part to say what a shape could or could not be"},
+  "walk": {"claim":"produce","does":"makes a named shape with whole-body movement"},
+  "build": {"claim":"transfer","does":"uses and names shapes inside a picture"}
+ },
+ "errors": {
+  "missed-a-plain-one": {"looks":"leaves out an ordinary one of the named shape","suggests":"may have stopped early, or name not known yet","next":"one name at a time: find two together"},
+  "only-flat-ones": {"looks":"leaves out a turned one","suggests":"may think direction is part of the shape","next":"turn a paper shape slowly, ask its name at each stop"},
+  "ignores-side-lengths": {"looks":"picks a longer rectangle for a square","suggests":"may not tell the two names apart yet","next":"fold corner to corner: do the edges meet?"},
+  "any-shape": {"looks":"picks a shape with another name","suggests":"may be mixing up names, or picking everything","next":"two shapes only, name both, then ask for one"}
+ },
+ "tasks": [
+  {"id":"find-by-name","can":"find","mode":"CHECK","judge":"screen","medium":"screen","level":1,"gen":"findShapes","params":{"targets":["circle","square","triangle","rectangle"],"no":["circle","square","triangle","rectangle"],"count":5,"turnRate":0},"items":8},
+  {"id":"find-turned","can":"find","mode":"CHECK","judge":"screen","medium":"screen","level":2,"gen":"findShapes","params":{"targets":["square","triangle","rectangle"],"no":["circle","square","triangle","rectangle"],"turnRate":0.8},"items":6},
+  {"id":"same-shape-match","can":"match","mode":"DO","judge":"adult","medium":"adult","level":1,"gen":"adultCard",
+   "params": {"slots": {}, "rows": [
+     {"show": "a big red square", "match": "a small blue square", "lure": "a big red circle", "other": "a small blue triangle", "touch": "count the corners on both together"},
+     {"show": "a small blue triangle", "match": "a big red triangle, point down", "lure": "a small blue square", "other": "a big red circle", "touch": "count the corners on both together"},
+     {"show": "a big red circle", "match": "a small blue circle", "lure": "a big red rectangle", "other": "a small blue square", "touch": "run a finger round both: no corners on either"},
+     {"show": "a small blue rectangle", "match": "a big red rectangle, standing tall", "lure": "a small blue circle", "other": "a big red triangle", "touch": "count the corners on both together"}]},
+   "materials": "paper cut-outs, colored in or cut from colored paper: {show}, {match}, {lure}, {other}", "setup": "{show} in front of child | the other three in a row, in any order | for the adult to know: the match is {match}",
+   "ask": "point to {show} | ask: which one has the same shape as this? | then: how are they the same? how are they different?",
+   "watch": [
+    {"see": "picks {match}, says color or size is different", "means": "may know that color and size do not change a shape", "next": "do the shapes have names? say them"},
+    {"see": "picks {lure}", "means": "may be matching by color and size | a fair match, not the one asked for", "next": "use one color only; bring color back later"},
+    {"see": "picks {other}", "means": "may be guessing, or may not know what same shape means", "next": "lay shapes on top of each other to compare"},
+    {"see": "picks right but gives no reason", "means": "may see it before having words", "next": "{touch}"}],
+   "safety": "adult does the cutting | keep scissors out of reach"},
+  {"id":"peek-a-shape","can":"guess","mode":"DO","judge":"adult","medium":"adult","level":3,"gen":"adultCard",
+   "params": {"slots": {}, "rows": [
+     {"part": "a curved edge", "shape": "a circle", "could": "of our four shapes only a circle has a curved edge", "stay": "says circle at once and stays with it", "stay_means": "right | only the circle fits", "stay_next": "ask: how did you know so soon?", "two": "a circle and a triangle"},
+     {"part": "one square corner", "shape": "a square", "could": "could be a square or a rectangle, both are good guesses", "stay": "sticks to a guess that no longer fits", "stay_means": "may be enjoying one favorite answer, or holding on to it", "stay_next": "show the whole shape, cover it again, talk about the part", "two": "a square and a circle"},
+     {"part": "one square corner", "shape": "a long rectangle", "could": "could be a square or a rectangle, both are good guesses", "stay": "sticks to a guess that no longer fits", "stay_means": "may be enjoying one favorite answer, or holding on to it", "stay_next": "show the whole shape, cover it again, talk about the part", "two": "a rectangle and a triangle"},
+     {"part": "one sharp narrow corner", "shape": "a triangle with three narrow corners", "could": "of our four shapes only a triangle has a narrow corner", "stay": "says triangle at once and stays with it", "stay_means": "right | only the triangle fits", "stay_next": "ask: how did you know so soon?", "two": "a circle and a triangle"}]},
+   "materials": "paper cut-out: {shape} | a big book to hide it behind | to point to: a paper circle, a square, a rectangle, and a triangle with three narrow corners and no square corner", "setup": "the four paper shapes on the table | adult hides {shape} behind the book, slides it out until only {part} shows | for the adult to know: {could}",
+   "ask": "ask: which of our four could it be? which could it not be? why? | slide out a bit more, ask again | then show it all",
+   "watch": [
+    {"see": "rules some out by corners or curves", "means": "may be using parts, not the whole look", "next": "child hides a shape, adult guesses"},
+    {"see": "guesses again when more shows", "means": "uses new information", "next": "ask what made child change"},
+    {"see": "{stay}", "means": "{stay_means}", "next": "{stay_next}"},
+    {"see": "names any shape", "means": "names or parts may be new", "next": "choose between two shapes: {two}"}],
+   "safety": "adult does the cutting | keep scissors out of reach"},
+  {"id":"walk-a-shape","can":"walk","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard",
+   "params": {"slots": {}, "rows": [
+     {"shape": "circle", "path": "curving all the way, no sharp turns, back to the start", "q": "how did you keep it round?", "good": "path curves all the way and comes back", "slip": "walks straight bits with corners", "slip_means": "may be thinking of another shape, or taking a short cut", "slip_next": "adult walks it first, child follows, both say round and round", "run": "walk round a chair together"},
+     {"shape": "triangle", "path": "three straight walks, back to the start", "q": "how did you know when to turn?", "good": "path has the right turns and comes back", "slip": "walks round in a loop, no corners", "slip_means": "corners may not be part of the picture yet", "slip_next": "adult walks it first, both say turn at each corner", "run": "follow the edge of a rug, count the corners"},
+     {"shape": "square", "path": "four straight walks, all about the same number of steps, back to the start", "q": "how did you know when to turn?", "good": "path has the right turns and comes back", "slip": "walks round in a loop, no corners", "slip_means": "corners may not be part of the picture yet", "slip_next": "adult walks it first, both say turn at each corner", "run": "follow the edge of a rug, count the corners"},
+     {"shape": "rectangle", "path": "four straight walks, square turns, back to the start | long and short sides or all the same are both right", "q": "how did you know when to turn?", "good": "path has the right turns and comes back", "slip": "walks round in a loop, no corners", "slip_means": "corners may not be part of the picture yet", "slip_next": "adult walks it first, both say turn at each corner", "run": "follow the edge of a rug, count the corners"}]},
+   "materials": "open floor or grass | something to mark the start, such as a sock", "setup": "sock on the floor as the start | for the adult to know: a {shape} is {path}",
+   "ask": "ask child to walk a big {shape} and come back to the sock | then: {q}",
+   "watch": [
+    {"see": "{good}", "means": "may have the whole shape in mind", "next": "walk a very small one, or one starting from another side"},
+    {"see": "{slip}", "means": "{slip_means}", "next": "{slip_next}"},
+    {"see": "starts well but does not come back to the sock", "means": "closing the shape may be new", "next": "look for the sock near the end"},
+    {"see": "runs about", "means": "may need to move first", "next": "{run}"}],
+   "safety": "clear the floor | outside: away from traffic and water"},
+  {"id":"shape-picture","can":"build","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard",
+   "params": {"slots":{"thing":["a house","a truck","a robot","a boat"]}},
+   "materials": "paper cut-outs in mixed sizes: several circles, squares, triangles, rectangles | plain paper", "setup": "cut-outs spread out, turned all ways",
+   "ask": "ask child to make {thing} out of the shapes, any way child likes | then: tell me about the shapes you used. Where are they?",
+   "watch": [
+    {"see":"names shapes inside the picture, whatever their size or direction","means":"can still see each shape as part of something bigger","next":"find shapes inside a real chair or a door"},
+    {"see":"names the parts only, such as wheel or roof","means":"sees the picture first | that is a good picture","next":"ask: what shape is that part?"},
+    {"see":"uses one name for two shapes","means":"those names may still be mixed up","next":"put the two side by side, count sides, compare lengths"},
+    {"see":"calls a square a rectangle","means":"right | every square is a rectangle","next":"say it has a second name, square"}],
+   "safety": "adult does the cutting | keep scissors out of reach | the picture itself is not judged"}
+ ],
+ "left_out": {
+  "yes/no: is this one?": "young children may lean to one answer whatever the question",
+  "near-misses such as ovals, gaps and slanted shapes": "covered shape by shape in the circle, triangle, square and rectangle topics",
+  "why a square is also a rectangle": "taught in rectangle-identification"
+ }
+}

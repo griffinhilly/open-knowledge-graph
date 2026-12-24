@@ -1,0 +1,11 @@
+{
+ "id": "spoken-language-basics",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"One thing — put something somewhere\", \"Two things — put the book on the table, then bring the cup\", \"Three things — put, table, bring\", \"You cannot tell from this sentence\"]",
+   "new": "  options: [\"One thing — put the book and the cup on the table\", \"Two things — put the book on the table, then bring the cup\", \"Three things — put, table, bring\", \"You cannot tell from this sentence\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

@@ -1,0 +1,339 @@
+{
+ "topic": "freeze-dance",
+ "understand": {
+  "what": "freeze dance: move while the music goes, hold still when it stops, move again when it starts",
+  "two": "two things are practiced: noticing the stop, and holding the body still",
+  "still": "nobody is quite still: breathing, blinking and a wobble are fine",
+  "signal": "the stop can be heard, seen or felt; a child who does not hear well plays with a sign to see or a beat to feel",
+  "any": "any music and any move will do, also sitting down, hands only, or in a wheelchair",
+  "nobody_out": "nobody is out; the one who stops late needs the practice most"
+ },
+ "can": {
+  "ears": {
+   "claim": "recognize",
+   "does": "goes by the music and not by what you do"
+  },
+  "signal": {
+   "claim": "transfer",
+   "does": "stops at a sign that is seen or felt"
+  },
+  "shape": {
+   "claim": "produce",
+   "does": "stops in a certain shape and holds it for a moment"
+  },
+  "turned": {
+   "claim": "transfer",
+   "does": "plays with the rule turned round"
+  },
+  "lead": {
+   "claim": "produce",
+   "does": "runs the music for others, with stops"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "do-not-trust-me",
+   "can": "ears",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "music": [
+      "a phone or radio where you can stop the sound with one touch",
+      "your own singing, with your mouth hidden behind your hand"
+     ],
+     "move": [
+      "sway",
+      "march on the spot",
+      "wave one arm",
+      "dance any way you like"
+     ]
+    }
+   },
+   "materials": "{music}",
+   "setup": "first play the plain game a few times: dance, stop, dance | then say: now I may try to trick you. go by the music, not by me | for a child who does not hear well: play the card with a stop to see or feel in place of this",
+   "ask": "music on, both {move} | sometimes the music stops and you go on moving | sometimes the music goes on and you stand still | in between do it the right way | after a while ask: what told you when to stop? | then child tricks you",
+   "watch": [
+    {
+     "see": "goes by the music, laughs at you",
+     "means": "may be using ears and not eyes",
+     "next": "make the tricks rarer, so that they come as a surprise"
+    },
+    {
+     "see": "does what you do",
+     "means": "watching others is how most games are learned",
+     "next": "one round with you a few steps behind child, watching; then tricks again"
+    },
+    {
+     "see": "stops with the music, then starts again because you move",
+     "means": "heard it; holding on is the hard part",
+     "next": "very short stops at first"
+    },
+    {
+     "see": "stands still to be sure",
+     "means": "careful, or wants to see what you do",
+     "next": "say: when it plays, we move; start with one trick only"
+    },
+    {
+     "see": "is cross at being tricked",
+     "means": "tricks are not for everybody",
+     "next": "play the plain game; let child do the tricking"
+    }
+   ],
+   "safety": "clear floor, away from stairs, hard corners and hot things, rugs that slide put away | bare feet or shoes, no socks on smooth floors | wheelchair, walker or unsteady legs: extra room, and sitting down or hands only is the full game | a child who does not hear well needs to see you or the sign; never grab from behind | music at low to middle volume, no ear close to a speaker | watch child the whole time | child spins and gets dizzy: stop and sit down"
+  },
+  {
+   "id": "a-stop-you-can-see-or-feel",
+   "can": "signal",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sign": "a bright cloth held up high",
+      "need": "a bright cloth",
+      "again": "cloth down: go on",
+      "missed": "stand where child faces you",
+      "swap": "child gives the sign and you move"
+     },
+     {
+      "sign": "the ceiling light goes off, with daylight in the room",
+      "need": "a room with daylight and a light switch",
+      "again": "light on: go on",
+      "missed": "leave the light off for longer, or play when the room is a little darker",
+      "swap": "child says now, and you work the switch"
+     },
+     {
+      "sign": "the drumming on the table or floor stops, and your child feels that with both hands on it",
+      "need": "a wooden table or floor that shakes when you drum on it with your hands; try it first; here the rest of the body moves and the hands stay",
+      "again": "drumming again: go on",
+      "missed": "drum harder; both of child's hands flat on the table or floor",
+      "swap": "child drums and stops, and you feel it"
+     },
+     {
+      "sign": "both your arms up in the air",
+      "need": "nothing",
+      "again": "arms down: go on",
+      "missed": "stand where child faces you",
+      "swap": "child gives the sign and you move"
+     }
+    ]
+   },
+   "materials": "{need} | music if you like",
+   "setup": "the sign for stop: {sign} | show it, and what it means | adult stands or sits where child can see, or feel, it",
+   "ask": "say: this time the sign tells us when to stop | move any way you like | give the sign at surprising moments; hold it for about two breaths | {again} | then swap: {swap} | ask a child who hears music: which is easier for you, this one or music that stops? otherwise: shall we keep this sign or find another one?",
+   "watch": [
+    {
+     "see": "stops at the sign",
+     "means": "may be watching, or feeling, for the change",
+     "next": "can child do it when the stop comes sooner, or later, than expected?"
+    },
+    {
+     "see": "misses the sign while dancing",
+     "means": "may be busy dancing, or did not notice it",
+     "next": "move slower; {missed}; a light tap on the arm, if you have agreed on that"
+    },
+    {
+     "see": "looks at the sign all the time and hardly moves",
+     "means": "careful",
+     "next": "tell child that the sign stays for a while: no hurry"
+    },
+    {
+     "see": "starts again too early",
+     "means": "holding still is hard",
+     "next": "make the stop shorter"
+    },
+    {
+     "see": "likes this one better than music",
+     "means": "seeing or feeling may suit child",
+     "next": "play it this way from now on"
+    }
+   ],
+   "safety": "clear floor, away from stairs, hard corners and hot things, rugs that slide put away | bare feet or shoes, no socks on smooth floors | wheelchair, walker or unsteady legs: extra room, and sitting down or hands only is the full game | a child who does not hear well needs to see you or the sign; never grab from behind | music at low to middle volume, no ear close to a speaker | watch child the whole time | child spins and gets dizzy: stop and sit down | no lights flashed on and off fast; no climbing to reach a switch"
+  },
+  {
+   "id": "statue-of-what",
+   "can": "shape",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "shape": "a statue as low as you can be",
+      "more": "sitting down or bending the head counts"
+     },
+     {
+      "shape": "a statue as wide as you can be",
+      "more": "arms, legs, fingers or a wide mouth, all of it counts"
+     },
+     {
+      "shape": "a tree with branches",
+      "more": "next time a tree in a storm that has just stopped"
+     },
+     {
+      "shape": "a statue with one hand up and one hand down",
+      "more": "next time the other way round"
+     },
+     {
+      "shape": "a sleeping cat",
+      "more": "on the floor, on a chair or only with the head on the hands"
+     }
+    ]
+   },
+   "materials": "a phone or radio, or your voice",
+   "setup": "choose the shape before the music starts: {shape} | try it once with no music",
+   "ask": "say: when the music stops, you are {shape} | music on, dance; music off, hold it for about three slow breaths | {more} | then child names a shape, also a funny one, and you both do it",
+   "watch": [
+    {
+     "see": "stops and gets into the shape",
+     "means": "may be keeping the shape in mind while dancing",
+     "next": "two shapes in turn: which one comes now?"
+    },
+    {
+     "see": "stops at once and forgets the shape",
+     "means": "one of the two jobs is done",
+     "next": "say the shape again just before the stop"
+    },
+    {
+     "see": "wobbles, or needs a hand on a wall or chair",
+     "means": "that is how balance is practiced",
+     "next": "fine; choose a wider or lower shape"
+    },
+    {
+     "see": "does the shape all the time",
+     "means": "likes the shape",
+     "next": "ask: how does that one dance?"
+    },
+    {
+     "see": "holds it and giggles",
+     "means": "giggling is allowed",
+     "next": "say: a laughing statue!"
+    }
+   ],
+   "safety": "clear floor, away from stairs, hard corners and hot things, rugs that slide put away | bare feet or shoes, no socks on smooth floors | wheelchair, walker or unsteady legs: extra room, and sitting down or hands only is the full game | a child who does not hear well needs to see you or the sign; never grab from behind | music at low to middle volume, no ear close to a speaker | watch child the whole time | child spins and gets dizzy: stop and sit down | no one-legged shapes on or near furniture; a wall to touch is fine | low shapes: go down slowly, there is no hurry"
+  },
+  {
+   "id": "upside-down-rule",
+   "can": "turned",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "how": [
+      "move with your hands only",
+      "move any way you like, on the spot",
+      "move across the room and back"
+     ]
+    }
+   },
+   "materials": "a phone or radio, or a pot and a wooden spoon",
+   "setup": "first play it the usual way for a minute | then say: now the rule is upside down",
+   "ask": "say: when it is quiet, you move; when the music plays, you are a statue | show it once together | {how} | start with long stretches, then shorter ones | then ask: which way are we playing now? and go back to the usual way",
+   "watch": [
+    {
+     "see": "moves in the quiet, stops for the music",
+     "means": "may be holding a new rule against an old habit",
+     "next": "change the rule in the middle, and say so"
+    },
+    {
+     "see": "dances when the music comes on",
+     "means": "the old rule is strong | grown-ups slip as well",
+     "next": "say the rule aloud at each change: music: statue!"
+    },
+    {
+     "see": "looks at you first, then does the same",
+     "means": "may go by you",
+     "next": "stand a few steps behind child, watching, for a round"
+    },
+    {
+     "see": "gets mixed up and laughs",
+     "means": "that is the fun of it",
+     "next": "go on, no counting of mistakes"
+    },
+    {
+     "see": "does not like it",
+     "means": "the usual game is good too",
+     "next": "go back to it"
+    }
+   ],
+   "safety": "clear floor, away from stairs, hard corners and hot things, rugs that slide put away | bare feet or shoes, no socks on smooth floors | wheelchair, walker or unsteady legs: extra room, and sitting down or hands only is the full game | a child who does not hear well needs to see you or the sign; never grab from behind | music at low to middle volume, no ear close to a speaker | watch child the whole time | child spins and gets dizzy: stop and sit down"
+  },
+  {
+   "id": "you-run-the-music",
+   "can": "lead",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "music": [
+      "a phone or radio; show child the one button",
+      "a pot and a wooden spoon",
+      "your child's own singing"
+     ],
+     "extra": [
+      "you dance the way the music sounds",
+      "you dance sitting on a chair, hands and feet only",
+      "you ask before each round: fast or slow?"
+     ]
+    }
+   },
+   "materials": "{music}",
+   "setup": "child has the music, you dance | others may join: brothers, sisters, toys in your hands",
+   "ask": "say: you decide when it stops. The dancers do not know | child starts and stops as child likes | {extra} | ask after a while: when was it hardest for me? | then: how long can you make me wait?",
+   "watch": [
+    {
+     "see": "makes stops, some short, some long",
+     "means": "uses music and quiet on purpose",
+     "next": "ask: can you make one that I do not expect?"
+    },
+    {
+     "see": "stops and starts very fast",
+     "means": "likes the power of it",
+     "next": "droop slowly, in a silly way; say: I need a bit more dancing in between"
+    },
+    {
+     "see": "never stops",
+     "means": "enjoys the music or watching you",
+     "next": "say: I am getting tired; what could you do?"
+    },
+    {
+     "see": "always stops after the same time",
+     "means": "even stops are a start",
+     "next": "count aloud: I know when it comes!"
+    },
+    {
+     "see": "wants to dance as well",
+     "means": "both at once is hard",
+     "next": "you run the music; child dances and calls: stop!"
+    }
+   ],
+   "safety": "clear floor, away from stairs, hard corners and hot things, rugs that slide put away | bare feet or shoes, no socks on smooth floors | wheelchair, walker or unsteady legs: extra room, and sitting down or hands only is the full game | a child who does not hear well needs to see you or the sign; never grab from behind | music at low to middle volume, no ear close to a speaker | watch child the whole time | child spins and gets dizzy: stop and sit down | leader looks first: is there room for everybody?"
+  }
+ ],
+ "left_out": {
+  "the plain game, sound against no sound": "sound-and-silence has it",
+  "listen until a sound has died away": "sound-and-silence has it",
+  "stop, wait and take turns in general": "waiting-and-patience has it",
+  "being out when you move": "the one who needs the practice would play least",
+  "counting how long child stays still, or how fast child stops": "no useful measure at this age",
+  "any screen task": "devices add delay, and it can be seen as well as heard"
+ }
+}

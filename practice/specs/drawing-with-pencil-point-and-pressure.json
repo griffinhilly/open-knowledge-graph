@@ -1,0 +1,240 @@
+{
+ "topic": "drawing-with-pencil-point-and-pressure",
+ "understand": {
+  "press": "pressing harder makes a line darker and usually wider, up to the limit of that pencil",
+  "tilt": "upright, the tip makes a thin line; tilted low, the side makes a wide, soft one",
+  "within": "one line can change on its way; that can show weight, light or distance, if you want it to",
+  "grade": "every pencil has its own darkest dark; H pencils stay pale, B pencils go darker"
+ },
+ "can": {
+  "swell": {
+   "claim": "produce",
+   "does": "changes the pressure within one stroke without lifting"
+  },
+  "side": {
+   "claim": "explain",
+   "does": "chooses tip or side for a job and says why"
+  },
+  "code": {
+   "claim": "recognize",
+   "does": "reads pressure from a line"
+  },
+  "lamp": {
+   "claim": "transfer",
+   "does": "lets thick and thin lines tell where the light is"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "whisper-loud-whisper",
+   "can": "swell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "path": "a long hill",
+      "loud": "at the top of the hill"
+     },
+     {
+      "path": "a wave with three bumps",
+      "loud": "in the middle bump"
+     },
+     {
+      "path": "a snail shell, from the outside in",
+      "loud": "halfway in"
+     }
+    ]
+   },
+   "materials": "a soft pencil, such as 2B, or any pencil | large paper or printer paper, with some newspaper under it",
+   "setup": "first draw {path} in the air with the whole arm",
+   "ask": "say: draw it in one stroke, without lifting. begin so lightly that you can hardly see it, press more until it is loudest {loud}, then fade out | three times, slowly | then turn the paper over and feel the back with a finger: where did you press? | ask: what did your fingers do? what did your arm do?",
+   "watch": [
+    {
+     "see": "the line swells and fades",
+     "means": "controls the pressure on the way",
+     "next": "ask: can you do it the other way round, thin where it was thick?"
+    },
+    {
+     "see": "it is the same all along",
+     "means": "may hold very tight",
+     "next": "hold the pencil farther from the tip and try again"
+    },
+    {
+     "see": "it jumps from pale to dark",
+     "means": "pressure in one step",
+     "next": "count slowly to five on the way up"
+    },
+    {
+     "see": "the point snaps",
+     "means": "a soft lead breaks easily",
+     "next": "sharpen it, a bit less long; that happens to everybody"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | sharpener: a closed one, no loose blade"
+  },
+  {
+   "id": "tip-or-side",
+   "can": "side",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "small": "the whiskers of a cat",
+      "big": "a night sky"
+     },
+     {
+      "small": "the veins of a leaf",
+      "big": "a foggy field"
+     },
+     {
+      "small": "cracks in a stone",
+      "big": "the stone’s dark side"
+     }
+    ]
+   },
+   "materials": "one pencil with a long, sharp point | paper | a clock",
+   "setup": "draw two boxes as big as a playing card",
+   "ask": "ask: tip or side: which would you take for {small}, and which for {big}? | your child bets, then tries both ways in both boxes; time the big one | compare: how wide is one stroke? how dark? which one took longer? | ask: when would you use the wrong one on purpose?",
+   "watch": [
+    {
+     "see": "tilts for the big one and stands the pencil up for the small one",
+     "means": "matches the tool to the job",
+     "next": "ask: what happens if the point is blunt?"
+    },
+    {
+     "see": "the tilted pencil hardly marks",
+     "means": "the wood may touch the paper",
+     "next": "lay it lower, or sharpen it so that more lead shows"
+    },
+    {
+     "see": "fills the big one with the tip",
+     "means": "works, and takes long; hatching is a way too",
+     "next": "ask: what looks different?"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | sharpener: a closed one, no loose blade"
+  },
+  {
+   "id": "number-code",
+   "can": "code",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "code": "1 3 5 3 1"
+     },
+     {
+      "code": "5 1 5 1 5"
+     },
+     {
+      "code": "1 2 3 4 5"
+     },
+     {
+      "code": "2 2 5 2 2"
+     }
+    ]
+   },
+   "materials": "two pencils of the same kind | two sheets | something to hide behind",
+   "setup": "agree: 1 is hardly there, 5 is as dark as it goes without tearing",
+   "ask": "you draw one long line in five parts, hidden from view, with this pressure: {code} | your child looks and writes down the five numbers | compare | then your child draws a secret code and you read it | ask: which two numbers are easy to mix up? how could you draw them so that nobody mixes them up? | for you: being one off is no mistake; the ups and downs are what count",
+   "watch": [
+    {
+     "see": "reads the ups and downs",
+     "means": "sees pressure in a line",
+     "next": "say: now seven parts"
+    },
+    {
+     "see": "all numbers are one too high or low",
+     "means": "has another scale, and it fits",
+     "next": "say: you read the change rightly"
+    },
+    {
+     "see": "draws the 5 so hard that the paper tears",
+     "means": "strong hand",
+     "next": "say: 5 is the darkest that the paper likes"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about"
+  },
+  {
+   "id": "the-heavy-side",
+   "can": "lamp",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "an egg-shaped stone or a potato",
+      "lamp": "high on the left",
+      "heavy": "low on the right"
+     },
+     {
+      "thing": "an apple",
+      "lamp": "high on the right",
+      "heavy": "low on the left"
+     },
+     {
+      "thing": "a ball",
+      "lamp": "straight above",
+      "heavy": "along the bottom"
+     }
+    ]
+   },
+   "materials": "{thing} | one lamp | a soft pencil | paper",
+   "setup": "the lamp stands {lamp}; dim the room a little",
+   "ask": "say: draw only the outline of {thing}, no shading. let the line be thin where the light falls, and thick where it is dark | show it to somebody who has not seen the lamp: where does the light come from? | for you: the thick part belongs {heavy} | ask: did one line say it? what else could a thick line say? weight, nearness, loudness: painters use it in many ways",
+   "watch": [
+    {
+     "see": "the other person points to the right side",
+     "means": "the line carries the light",
+     "next": "move the lamp and draw it again"
+    },
+    {
+     "see": "the line is thick where the lamp is",
+     "means": "thinks of strong light as a strong line",
+     "next": "cover the lamp for a moment: which side changes?"
+    },
+    {
+     "see": "shades the inside as well",
+     "means": "a habit; it helps the reader",
+     "next": "say: now once with nothing but the line"
+    },
+    {
+     "see": "the other person has no idea",
+     "means": "a line alone does not always tell",
+     "next": "make thin thinner and thick thicker"
+    }
+   ],
+   "safety": "a flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles | pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "order of pencil grades": "drawing-materials-selection-and-properties",
+  "smooth gray, blending": "pencil-shading",
+  "gray from many lines": "hatching-and-cross-hatching"
+ },
+ "sources": [
+  "https://www.winsornewton.com/blogs/guides/how-to-understand-pencil-grades",
+  "https://www.umass.edu/ehs/drawing-safety-arts"
+ ]
+}

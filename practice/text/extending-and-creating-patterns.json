@@ -1,0 +1,178 @@
+{
+ "title": "Going on with patterns and making them",
+ "intro": "Your child is learning that a repeating pattern has a part that comes again and again. They can choose that part, keep to it in things, sounds or moves, and use it to find a mistake.",
+ "errors": {
+  "repeats-the-last": {
+   "means": "Your child may be copying what they saw last.",
+   "next": "Say the row aloud from the start and leave a pause for the next word."
+  },
+  "takes-turns": {
+   "means": "Your child may be treating it as two things that take turns.",
+   "next": "Say the three places as one group, with a pause after each group."
+  }
+ },
+ "tasks": {
+  "i-go-on-with-yours": {
+   "title": "I go on with yours",
+   "materials": "{need}, all mixed in one pile.",
+   "setup": "Sit side by side.",
+   "say": "\"You make a pattern, and I will go on with it.\" If there is only one round, ask for the same again. Say the part that repeats and add one round with one mistake in it. \"Did I do it right? What is your rule?\"",
+   "watch": [
+    {
+     "see": "Makes a part that comes again and catches your mistake.",
+     "means": "Your child may be holding a rule in mind.",
+     "next": "Ask for a new rule with the same things."
+    },
+    {
+     "see": "Makes a row with no part that comes again.",
+     "means": "Your child may be making something pretty, which is also good.",
+     "next": "Say, \"Tell me the bit that comes again.\" If there is none, choose a bit together."
+    },
+    {
+     "see": "Makes two things take turns every time.",
+     "means": "This is the first pattern most children make.",
+     "next": "Say, \"Put two of one kind in your rule.\""
+    },
+    {
+     "see": "Likes your mistake.",
+     "means": "Your child may be changing the rule on purpose.",
+     "next": "Ask, \"Is that a new rule?\" If it is, say it aloud."
+    },
+    {
+     "see": "Lines up all of one kind.",
+     "means": "That is sorting. It is not a pattern yet.",
+     "next": "You make one round and your child makes the next."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Paper pieces are not for a child who mouths things. Do any cutting yourself."
+  },
+  "build-what-you-hear": {
+   "title": "Build what you hear",
+   "materials": "{need}.",
+   "setup": "Give your child the things in a pile. Look only at your child, or sit where you cannot see the pile.",
+   "say": "Do this three times over, with no longer stop between rounds: {beat}. \"Can you build that with these?\" Your child chooses which thing stands for which sound. Do it again as often as asked. One right way is {eg}, three times.",
+   "watch": [
+    {
+     "see": "Chooses a thing for each sound and keeps the order and any doubles.",
+     "means": "Your child may be hearing the rule itself.",
+     "next": "Swap: your child makes the sounds and you build."
+    },
+    {
+     "see": "Has the right kinds, but loses a double or one of the sounds.",
+     "means": "One sound is easy to miss.",
+     "next": "Do one round only and build it, then do the next."
+    },
+    {
+     "see": "Puts down one thing for every sound, in any order.",
+     "means": "Your child may be counting the sounds and not yet following the rule.",
+     "next": "First give each sound its thing: \"This is clap.\""
+    },
+    {
+     "see": "Does the sounds back.",
+     "means": "Your child copies well. The step to things is new.",
+     "next": "Your child does the sounds while you both put down the things."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Stamp softly."
+  },
+  "mend-the-row": {
+   "title": "Mend the row",
+   "materials": "{need}.",
+   "setup": "Sit side by side. Lay this row from your child's left to right: {row}. Keep any extra things in a pile (sometimes there are none). Say how it is meant to go: {rule}, again and again.",
+   "say": "\"Something is wrong with this row. Can you find the place?\" Then, \"Can you mend it?\" Then read the whole row aloud. The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Goes along saying the rule, stops at the place and mends it.",
+     "means": "Your child may be checking with the rule.",
+     "next": "Let your child break a row for you to mend."
+    },
+    {
+     "see": "Finds the place and mends it another way that also keeps the rule.",
+     "means": "That is right too.",
+     "next": "Ask your child to say the mended row."
+    },
+    {
+     "see": "Changes something at the end only.",
+     "means": "Your child may think a pattern is about what comes next.",
+     "next": "Put a finger on the first thing and say the rule group by group."
+    },
+    {
+     "see": "Says nothing is wrong.",
+     "means": "Your child may be looking at the kinds and missing the order.",
+     "next": "Push only the first group a little apart, since it is right. Say it, then check the next group against it."
+    },
+    {
+     "see": "Makes a new row.",
+     "means": "Your child may want their own rule.",
+     "next": "That is fine. Ask what the new rule is."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Wash hands after touching things from outdoors.",
+   "values": {
+    "4 leaves, 4 big stones, 4 sticks": "4 leaves from plants you know are safe, 4 big stones and 4 sticks"
+   }
+  },
+  "which-is-the-trick-row": {
+   "title": "Find the trick row",
+   "materials": "{need}.",
+   "setup": "First show both kinds: make one row that follows a rule, and a trick row that follows none. Then look away while your child makes two rows.",
+   "say": "\"Make one row with a rule and one trick row. I have to find the trick.\" Guess aloud and say how: \"I look for a part that comes again.\" Then, \"Was I right? How do you know?\"",
+   "watch": [
+    {
+     "see": "Makes one of each and can tell which is which.",
+     "means": "Your child may know what makes a pattern.",
+     "next": "Make the trick harder: a rule with one thing out of place."
+    },
+    {
+     "see": "Makes both rows follow a rule.",
+     "means": "Making no rule can be hard, because hands fall into one.",
+     "next": "Ask, \"Which is the trick?\" Then mix up one row together."
+    },
+    {
+     "see": "Makes both rows mixed up.",
+     "means": "Your child may still be finding out what a rule is.",
+     "next": "Make the rule row together and let your child make the trick row."
+    },
+    {
+     "see": "Tells you the answer at once.",
+     "means": "Your child cannot wait to share it.",
+     "next": "That is fine. Ask how you could have found out."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Paper pieces are not for a child who mouths things. Do any cutting yourself."
+  },
+  "pattern-with-a-job": {
+   "title": "A pattern with a job",
+   "materials": "{what}.",
+   "setup": "Ask your child what the pattern should be made of.",
+   "say": "\"Let us make {make}.\" Your child chooses the part that comes again and goes on as long as they like. You can join in at the other end or take a turn.",
+   "watch": [
+    {
+     "see": "Keeps to a part that comes again.",
+     "means": "Your child is making a pattern on purpose.",
+     "next": "Ask someone else to go on with it."
+    },
+    {
+     "see": "Starts with a pattern, then does what looks nice.",
+     "means": "Taste has taken over. There is nothing to mend.",
+     "next": "Ask which bit your child likes best."
+    },
+    {
+     "see": "Changes the rule in the middle.",
+     "means": "Your child may have had a new idea.",
+     "next": "Ask where the new rule starts."
+    },
+    {
+     "see": "Wants you to choose.",
+     "means": "Your child may like a start.",
+     "next": "Give two ideas and let your child pick."
+    }
+   ],
+   "safety": "Clear the floor before you move around. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "three-place-patterns": {
+   "title": "Three places that repeat",
+   "about": "A row repeats a part three places long, and your child taps the picture that comes next."
+  }
+ }
+}

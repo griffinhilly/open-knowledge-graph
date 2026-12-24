@@ -1,0 +1,275 @@
+{
+ "topic": "sorting-by-single-attribute",
+ "understand": {
+  "one-question": "one rule is one question asked of every thing: does it have a handle?",
+  "ignore": "everything else about the thing can wait",
+  "not": "the things that do not fit the rule make a group too",
+  "edge": "some things are in between; then people have to agree"
+ },
+ "can": {
+  "has": {
+   "claim": "recognize",
+   "does": "sorts by one given question into has it and does not have it"
+  },
+  "hand": {
+   "claim": "transfer",
+   "does": "sorts by touch or sound alone, with looks out of the way"
+  },
+  "rule": {
+   "claim": "produce",
+   "does": "says one rule clearly enough for another person to sort by"
+  },
+  "edge": {
+   "claim": "explain",
+   "does": "finds a fair place for a thing in between, and gives a reason"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "one-question",
+   "can": "has",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "all": "a cup with a handle, a hairbrush, a cloth or paper bag with handles, a sock, a book, a bowl without handles",
+      "q": "does it have a handle?",
+      "yes": "cup, hairbrush, bag",
+      "no": "sock, book, bowl"
+     },
+     {
+      "all": "a towel, a sock, a sheet of paper, a wooden spoon, a block, a cup, a washcloth",
+      "q": "can you fold it?",
+      "yes": "towel, sock, paper, washcloth",
+      "no": "spoon, block, cup"
+     },
+     {
+      "all": "a hat, a sock, a shoe, a spoon, a book, a block, a cup",
+      "q": "is it made for wearing?",
+      "yes": "hat, sock, shoe",
+      "no": "spoon, book, block, cup"
+     },
+     {
+      "all": "a cereal box, an envelope, a toilet paper roll, a sock, a spoon, a block",
+      "q": "is it made of paper or cardboard?",
+      "yes": "box, envelope, roll",
+      "no": "sock, spoon, block"
+     }
+    ]
+   },
+   "materials": "{all} | two sheets of paper",
+   "setup": "all in one pile | one sheet for yes, one for no",
+   "ask": "say the question: {q} | ask child to ask it of every thing, and put the thing on yes or no | then: what is the same about all the yes things? and the no things? | yes: {yes} | no: {no} | the no things may share nothing else: only that the answer is no",
+   "watch": [
+    {
+     "see": "asks the question of each one, keeps to it",
+     "means": "may hold one rule to the end",
+     "next": "same things, a new question"
+    },
+    {
+     "see": "starts well, then puts things together by look or use",
+     "means": "the rule may have slipped away | common",
+     "next": "say the question again for each thing"
+    },
+    {
+     "see": "leaves the no things in the pile",
+     "means": "may think only the yes things count",
+     "next": "say: these have an answer too; it is no"
+    },
+    {
+     "see": "puts one the other way and gives a reason",
+     "means": "may have seen something adult did not",
+     "next": "let the reason stand if it fits the question"
+    }
+   ],
+   "safety": "things that do not break, nothing small enough to swallow"
+  },
+  {
+   "id": "hands-know",
+   "can": "hand",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "all": "a sock, a small towel, a soft toy, a spoon, a block, a plastic cup",
+      "ready": "one bowl for soft, one for hard",
+      "q": "is it soft or hard?",
+      "ans": "soft: sock, towel, toy; hard: spoon, block, cup"
+     },
+     {
+      "all": "a sock, a washcloth, a sheet of paper, a wooden spoon, a block, a plastic lid that is stiff",
+      "ready": "one bowl for things that bend, one for things that stay stiff",
+      "q": "can you bend it easily?",
+      "ans": "bend: sock, washcloth, paper; stiff: spoon, block, lid"
+     },
+     {
+      "all": "a big sheet of foil, loosely crumpled, bigger than the fist of a child, a crumpled sheet of paper, an empty paper bag, a sock, a washcloth, a soft toy that makes no sound",
+      "ready": "one bowl for things that crackle, one for quiet things",
+      "q": "does it crackle when you squeeze it?",
+      "ans": "crackle: foil, paper, paper bag; quiet: sock, washcloth, toy"
+     }
+    ]
+   },
+   "materials": "{all} | a cloth bag or pillowcase | two bowls",
+   "setup": "things in the bag, unseen | {ready}",
+   "ask": "child reaches in, no looking, takes hold of one thing | ask, before it comes out: {q} | child says, then puts it in one bowl or the other | go on until the bag is empty | then look: are they all where they belong? | {ans}",
+   "watch": [
+    {
+     "see": "goes by the feel or the sound each time",
+     "means": "may keep to one rule with nothing to pull the eye",
+     "next": "same things, a new rule for the hand"
+    },
+    {
+     "see": "says what the thing is, and sorts by that",
+     "means": "knows it at once by touch",
+     "next": "ask: and what does it feel or sound like?"
+    },
+    {
+     "see": "looks into the bag",
+     "means": "feeling without looking may be odd",
+     "next": "let child look at everything first, then mix it again"
+    },
+    {
+     "see": "moves some after looking at them",
+     "means": "checking | good",
+     "next": "ask what changed your mind"
+    }
+   ],
+   "safety": "cloth bag only, never plastic | no bag over a head | nothing sharp, breakable or small enough to swallow | foil and paper: not in the mouth"
+  },
+  {
+   "id": "sort-it-my-way",
+   "can": "rule",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "things": [
+      "clean socks of different sizes and kinds",
+      "spoons, lids and bowls that do not break",
+      "large toys of different kinds"
+     ]
+    }
+   },
+   "materials": "about ten {things} | two or three spots on the floor",
+   "setup": "all in one pile | child sits on their hands: only words",
+   "ask": "say: you are the boss. Tell me one rule, and I will sort them all | adult says the rule back, then sorts by it | near the end adult puts one in the wrong group, without a word | wait: does the boss notice? | only then ask: did I keep to your rule all the way? show me",
+   "watch": [
+    {
+     "see": "gives one rule, catches the slip",
+     "means": "may hold a rule while someone else does the work",
+     "next": "adult gives a rule, child sorts"
+    },
+    {
+     "see": "tells where each thing goes, one by one, no rule",
+     "means": "may know the groups before having words for them",
+     "next": "say it for child: big ones here, is that the rule?"
+    },
+    {
+     "see": "gives a rule nobody can check, such as the nice ones",
+     "means": "own taste is real | hard for another person to follow",
+     "next": "ask: what could I look at to know?"
+    },
+    {
+     "see": "does not notice the slip",
+     "means": "watching to the end is a lot",
+     "next": "fewer things; say the rule each time one goes down"
+    },
+    {
+     "see": "changes the rule partway",
+     "means": "a new idea",
+     "next": "say: new rule; put everything back in the pile first"
+    }
+   ],
+   "safety": "small objects | choking risk for a child under 3 or one who mouths things | use big blocks, socks or spoons"
+  },
+  {
+   "id": "the-in-between-one",
+   "can": "edge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "all": "three big socks, three small socks, one middle-sized sock",
+      "g1": "big socks",
+      "g2": "small socks",
+      "mid": "the middle-sized sock",
+      "eg": "with the big ones, because it is bigger than the small ones; or a third group: middle-sized"
+     },
+     {
+      "all": "three plain socks, three socks with a pattern all over, one plain sock with a single stripe",
+      "g1": "plain socks",
+      "g2": "socks with a pattern",
+      "mid": "the sock with one stripe",
+      "eg": "with the patterned ones, because it is not all plain; or with the plain ones, because it is nearly plain"
+     },
+     {
+      "all": "a towel, a washcloth, a soft toy, a wooden spoon, a block, a plastic cup, a clean shoe",
+      "g1": "soft things",
+      "g2": "hard things",
+      "mid": "the shoe",
+      "eg": "a third group for things that are both; or by the part you touch first"
+     },
+     {
+      "all": "three books, three soft toys, one soft cloth book",
+      "g1": "books",
+      "g2": "soft toys",
+      "mid": "the cloth book",
+      "eg": "with the books, because you turn its pages; or a new group for both"
+     }
+    ]
+   },
+   "materials": "{all}",
+   "setup": "two groups already made: {g1} and {g2} | keep back {mid}",
+   "ask": "say the names of the groups | hold up {mid} | ask: where does this one go? why there? | then: could we change the groups, so that it has a good place? | many answers are right, such as: {eg}",
+   "watch": [
+    {
+     "see": "chooses a group and gives a reason about it",
+     "means": "may use the rule, also at its edge",
+     "next": "hold up another odd one"
+    },
+    {
+     "see": "makes a new group for it",
+     "means": "a good way out",
+     "next": "give the new group a name together"
+    },
+    {
+     "see": "puts it in the middle, between the two",
+     "means": "sees that it is a bit of both",
+     "next": "ask: is it closer to one side?"
+    },
+    {
+     "see": "chooses by something else, such as color",
+     "means": "the rule may have slipped away",
+     "next": "say what the two groups are, once more"
+    }
+   ],
+   "safety": "nothing breakable or small enough to swallow | shoe: clean sole, wash hands after"
+  }
+ ],
+ "left_out": {
+  "own rule, sorting again another way, guessing a rule, two rules at once, the screen game": "sorting-by-attributes",
+  "a screen game that sorts by one rule": "no game for this yet",
+  "by color only": "some children see colors differently",
+  "counting or graphing the groups": "later"
+ }
+}

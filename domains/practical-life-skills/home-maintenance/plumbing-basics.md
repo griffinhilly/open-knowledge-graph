@@ -19,60 +19,101 @@ status: validated
 # Plumbing Basics: Pipes, Valves, and Shut-Offs
 
 ## Core Idea
-A home's plumbing consists of two systems: supply lines that bring pressurized fresh water in, and drain-waste-vent lines that carry wastewater out by gravity. Every fixture has a local shut-off valve (under sinks, behind toilets) and the entire home has a main shut-off, usually near the water meter. Knowing where these valves are and how to close them is the single most important plumbing skill — it stops water damage in seconds during a leak or pipe burst.
+A home has two sets of pipes. Supply pipes bring clean water in under pressure, and drain and vent pipes let used water out by gravity. Most sinks, toilets and washing machines have their own small valves; tubs and showers often do not. The main water valve stops all of it, and it is often near the water meter or where the pipe enters. The most useful skill is to know where the valves are, so that a grown-up can close the right one quickly. If water is at an outlet, a cord or the breaker panel, nobody steps in.
 
 ## How It's Best Learned
-Walk through your home and physically locate every shut-off valve. Test each one by turning it off and verifying water flow stops. Note any valves that are corroded or hard to turn — these should be serviced before an emergency forces their use.
+Work on paper first. A grown-up works the real valves, drains and tanks.
+
+1. Draw a home from the side, with the pipe that comes in, a sink, a toilet and a washing machine. Draw the main water valve and the small valves. Say what each one stops.
+2. Read a test: a grown-up put food coloring in the toilet tank, nobody flushed, and after 10 minutes there was color in the bowl. What does it mean? The tank leaks into the bowl.
+3. Play a burst pipe with two toys on the drawing. The child shouts for a grown-up and leaves the wet room. The grown-up closes the valve, if the way is dry, then calls a plumber.
+
+At home, ask a grown-up to tell you where the main water valve is. A grown-up turns only a valve that moves easily. A stiff, rusty or crusted one is a job for a plumber.
+
+If no grown-up is at home and water runs, stay out and call one.
+
+For a slow drain, a grown-up uses a plastic strip or plunger, and no drain cleaner, because it burns. Nobody uses a plunger where someone has poured in drain cleaner.
+
+**Water at an outlet, a cord or the breaker panel:** Nobody steps in. Shout, leave the room and fetch a grown-up. The power company cuts the power.
+
+**Gas, a smell of rotten eggs or a hiss:** Everyone goes out at once. Touch no switch, light no flame, use no phone inside. Call 911 or the gas company from well away outside. Go back only when they say so.
+
+**Drain cleaner on skin or in the eyes:** Shout for a grown-up and rinse at once under running water for at least 20 minutes. Clothes with cleaner on them come off meanwhile. Then call Poison Help, 1-800-222-1222. If it was swallowed, call Poison Help at once and never make the person throw up. If somebody collapses, has a seizure, has trouble breathing or cannot be woken, call 911.
+
+Nobody knows where the main valve is? A grown-up asks the landlord, a neighbor or the water company today, not on the day of the leak.
 
 ## Common Misconceptions
-- Hot and cold supply pipes are interchangeable — they carry the same water but are at different temperatures and must be routed correctly to fixtures.
-- Drain clogs are always in the visible trap — many clogs form farther down the line and are not solved by cleaning the trap.
+- You may think hot and cold can be swapped. At a sink hot is usually on the left, and people get burned when it is not.
+- You may think every clog sits in the bend you can see. Many are farther along.
+- You may think a stuck valve needs more force. It can snap, so a grown-up closes the main valve and calls a plumber.
+- You may think drain cleaner is the easy way. It burns skin and eyes and can splash up under a plunger.
+- You may think a burst pipe is only about water. Water that reaches an outlet can shock you.
 
 ## Questions
 
 ```yaml
-- question: "A pipe under your bathroom sink suddenly starts spraying water. What is the single most important thing to do first?"
+- question: "A thin hose under your bathroom sink starts to spray. The floor is still dry. What comes first?"
   type: multiple-choice
   options:
-    - "Call a plumber immediately and wait for them to arrive"
-    - "Place towels and buckets to contain the water"
-    - "Close the shut-off valve under the sink to stop the water flow"
-    - "Turn off the hot water heater to reduce pressure"
+    - "Call a plumber and wait"
+    - "Put down towels and buckets"
+    - "A grown-up closes the valve under the sink"
+    - "Turn off the switch on the water heater"
   answer: 2
-  explanation: "The first action is always to stop the water at the nearest shut-off valve — the two valves on the supply lines directly under the sink. This stops the damage in seconds, giving you time to assess and call for help if needed. Towels and buckets can help but do not address the source. Calling a plumber while water sprays freely can result in thousands of dollars of water damage before they arrive. The hot water heater is irrelevant here — the issue is with the supply valve at the fixture."
+  explanation: "Closing the valve stops the water. A child shouts for a grown-up and leaves the room. If the valve is stuck, the grown-up does not force it but goes to the main water valve. Then come the towels, then the plumber. If water has reached an outlet, everyone stays out, and a grown-up calls the power company."
 
-- question: "Which of the following correctly describes the difference between supply lines and drain-waste-vent lines?"
+- question: "How does water move through the pipes of a home?"
   type: multiple-choice
   options:
-    - "Supply lines carry wastewater by gravity; drain lines carry fresh water under pressure"
-    - "Supply lines carry pressurized fresh water in; drain lines carry wastewater out by gravity"
-    - "Both systems use pressure, but supply lines carry hot water and drain lines carry cold water"
-    - "They are the same system — water flows in and out through the same pipes"
+    - "Clean water by gravity, used water by pressure"
+    - "Clean water by pressure, used water by gravity"
+    - "Hot water by pressure, cold water by gravity"
+    - "Cold water by pressure, hot water by gravity"
   answer: 1
-  explanation: "Home plumbing is two completely separate systems. Supply lines are pressurized — they push clean water from the municipal main to every fixture. Drain-waste-vent lines are not pressurized; they rely on gravity to carry wastewater away, which is why they must slope downhill and why a clog is a very different problem than a burst supply pipe. They never mix. Knowing which system you're dealing with is the first step in diagnosing any plumbing problem."
+  explanation: "Clean water is pushed, so a broken supply pipe sprays. Used water runs downhill, so a blocked drain backs up. For the first, a grown-up closes a valve. For the second, everyone stops using water."
 
-- question: "Both the supply lines and the drain-waste-vent lines in a home use water pressure to move water."
-  type: true-false
-  answer: false
-  explanation: "Only the supply lines are pressurized. Drain-waste-vent lines carry wastewater away by gravity — they are not pressurized, which is why they must slope consistently downhill and must be vented to the outside to allow air in. This distinction matters practically: a clogged drain is a gravity-flow problem (something is blocking the slope), while a burst supply pipe is a pressure problem (pressurized water escaping). Different systems, different diagnostics, different fixes."
-
-- question: "Every plumbing fixture in a home has its own individual shut-off valve that can stop water to that fixture without shutting off the whole house."
+- question: "The bend under a sink holds water on purpose."
   type: true-false
   answer: true
-  explanation: "Yes — local shut-off valves are standard on all fixtures. Under each sink you'll find two (one hot, one cold) on the supply lines. Behind each toilet there's typically one valve on the wall or floor. Washing machines have valves on the supply hoses. These let you isolate a single fixture for repairs without affecting the rest of the house. Knowing where all of them are — and verifying they work before an emergency — is the most important plumbing preparation a homeowner can do."
+  explanation: "The bend is called a trap, and the water in it keeps sewer smell out of the room. If a sink is not used for weeks, the water dries up. Run the faucet for a few seconds and the seal is back."
 
-- question: "Why is it important to know where your plumbing shut-off valves are before a leak or pipe burst happens?"
+- question: "Every plumbing fixture in every home has its own shutoff valve."
+  type: true-false
+  answer: false
+  explanation: "Most sinks have two and toilets one, and washing machines have valves for their hoses. But tubs and showers often have none you can reach, and some older homes lack others. For these a grown-up uses the main water valve, so it helps to know where it is."
+
+- question: "Why find the water valves on a calm day, before anything leaks?"
   type: short-answer
-  answer: "Because water damage can happen extremely fast — within minutes, a burst pipe or failed connection can soak floors, walls, and ceilings. If you have to search for the shut-off valve during the emergency, water continues flowing the entire time. Knowing the valve's location in advance means you can close it in seconds, stopping the damage almost immediately."
-  explanation: "Shut-off valves are only useful if you can find them quickly under stress. Older valves may also be corroded or stiff from disuse — a valve you can't turn during a crisis is no valve at all. The practical advice of the topic is to walk through your home now, locate every valve, test each one, and note any that need servicing. This one preventive action can save thousands of dollars when an emergency occurs."
+  answer: "A broken pipe pours out water every minute. If you know the way, a grown-up can close the valve in seconds. Searching takes time while the floor gets wetter."
+  explanation: "A grown-up finds the main water valve first, then the small ones, tags them and tells you where they are. A stiff or rusty one is not forced; a plumber changes it. In an apartment, a grown-up asks the landlord or the building manager."
 ```
 
 ## Explainer
 
-A home's plumbing performs two completely separate jobs, handled by two completely separate sets of pipes that never mix. **Supply lines** carry fresh water under pressure from the municipal main (or a well) to every fixture — sinks, showers, toilets, dishwashers, and washing machines. **Drain-waste-vent (DWV) lines** carry used water away by gravity: they are not pressurized, which is why they must slope consistently downhill and why a clog is a fundamentally different kind of problem than a burst supply pipe. Understanding which system is involved in any given problem immediately narrows down both the diagnosis and the fix.
+A home has two sets of pipes that never join.
 
-The single most important plumbing skill is knowing where your **shut-off valves** are. Every fixture has its own: look under any sink for two small valves on the supply lines (one hot, one cold), behind each toilet for a single valve on the wall or floor, and near a washing machine for valves on the supply hoses. Turn them clockwise to close. The whole house has a **main shut-off valve**, usually located near the water meter — often outside at the street, in a basement, or in a utility closet. When water is actively spraying from a burst pipe or failed connection, the only thing standing between you and thousands of dollars of water damage is how quickly you can close the right valve. Walk through your home now and locate every one. Some valves in older homes haven't been turned in years and may be stiff or corroded — exercising them periodically keeps them operational when it counts.
+- **Supply pipes** bring clean water in under pressure. A broken one sprays. They include the main water valve, water meter, water heater, small valves under sinks and behind the toilet, and thin hoses to the faucet, washing machine and ice maker.
+- **Drain pipes** carry used water down by gravity, so they slope. A blocked one makes water back up. They include sink and tub drains, the overflow hole near a sink's rim, the wide pipe below the toilet, a floor grate, the trap and the vent pipe.
 
-The most common plumbing problems homeowners face are dripping faucets, running toilets, and slow or blocked drains — and all three have straightforward DIY solutions. A **dripping faucet** typically indicates a worn washer or cartridge inside the faucet body, replaceable with basic tools for a few dollars in parts. A **running toilet** usually means the flapper valve at the bottom of the tank isn't sealing properly, or the fill valve is set to overfill — both repairs cost less than $15. **Slow drains** usually have a buildup of hair, soap scum, or grease in the trap or the adjacent drain line, removable with a drain snake or plunger before resorting to chemical drain openers.
+The **trap** is a U-shaped bend under a sink. It always holds some water, so sewer smell cannot pass. Hair and soap get stuck there. If a sink is not used for weeks, the trap can dry out and the sink smells. Run the water for a few seconds. The **vent pipe** goes up through the roof and lets air into the drains.
 
-Understanding the **trap** — the U-shaped section of pipe under every sink and floor drain — explains both why drains occasionally smell and why clogs tend to form where they do. The trap holds a small amount of water at all times, creating a seal that blocks sewer gases from entering the home through the drain. If a fixture goes unused for weeks (a guest bathroom, a vacation home), that water evaporates and sewer odors enter — solved by running the fixture for a few seconds. The same curve that holds water also catches hair and debris, making the trap the first place to check for a clog. Most traps can be removed by hand or with basic pliers and cleared without any specialized knowledge — a reasonable first repair for someone new to home maintenance.
+A round valve handle closes clockwise. A lever is closed when it lies across the pipe. Never force one, because an old valve can snap.
+
+**Common faults**
+
+- A dripping faucet often has a worn rubber part. One drop each second can waste more than 3,000 gallons a year.
+- A running toilet, or tank color in the bowl, often means a worn **flapper**, the rubber lid in the tank.
+- A toilet about to overflow: a grown-up closes the valve behind it, if the floor is dry. Nobody flushes again.
+- A slow drain: a grown-up tries a plastic drain strip, then a plunger.
+
+Hot water at 140 degrees Fahrenheit (60 Celsius) burns badly in about 6 seconds. A grown-up sets the heater to 120 (49 Celsius) by its manual, and a tenant asks the landlord.
+
+Nobody uses drain cleaner. It burns skin and eyes, and a plunger can splash it up.
+
+**Who does what?**
+
+- A child learns where the valves are, shouts for a grown-up and leaves a wet room. If no grown-up is at home, a child stays out and calls one.
+- A grown-up works valves and the plunger, opens the toilet tank, and opens a plastic trap with a bucket, gloves and eye protection, never after drain cleaner.
+- A plumber handles old metal traps, stiff valves, burst pipes and the inside of the water heater.
+
+With water at an outlet, a cord or the breaker panel, nobody steps in. Shout, leave the room and fetch a grown-up. The power company cuts the power.

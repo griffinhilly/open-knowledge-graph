@@ -1,0 +1,615 @@
+{
+ "topic": "different-points-of-view",
+ "understand": {
+  "why": "two people see one thing differently because they stand in different places, know different things, or want different things",
+  "both": "often both are right from where they are; but a claim that can be checked can be wrong, whoever makes it",
+  "ask": "what somebody else thinks is a guess until you ask",
+  "agree": "to understand somebody is not the same as to agree",
+  "harm": "a reason can explain why somebody hurt another person; it never makes the hurting all right, and nobody has to understand a person who hurts them"
+ },
+ "can": {
+  "why": {
+   "claim": "recognize",
+   "does": "tells why two people see it differently"
+  },
+  "right": {
+   "claim": "recognize",
+   "does": "tells whether both can be right or one can be shown wrong"
+  },
+  "place": {
+   "claim": "produce",
+   "does": "draws or tells a thing from the other side"
+  },
+  "sides": {
+   "claim": "explain",
+   "does": "tells a quarrel fairly from each side"
+  },
+  "limit": {
+   "claim": "explain",
+   "does": "tells a reason from an excuse"
+  }
+ },
+ "errors": {
+  "place-for-something-else": {
+   "looks": "misses that they stand in different places",
+   "suggests": "may think about the people and not about where they are",
+   "next": "ask: what can each of them see from there?"
+  },
+  "knowing-for-something-else": {
+   "looks": "misses that one knows something the other does not",
+   "suggests": "may think that everybody knows what the reader knows",
+   "next": "ask: who was there? who was told?"
+  },
+  "wanting-for-something-else": {
+   "looks": "misses that they want or like different things",
+   "suggests": "may look for a mistake where there is none",
+   "next": "ask: could they know all the same things and still differ?"
+  },
+  "every-view-is-right": {
+   "looks": "says both can be right though it can be checked",
+   "suggests": "may think that every view counts the same",
+   "next": "ask: how could they find out? then one of them is mistaken"
+  },
+  "one-must-be-wrong": {
+   "looks": "says that both cannot be right though they can",
+   "suggests": "may think that a difference means a mistake",
+   "next": "ask: could each be right about themselves, or from where they stand?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "why-do-they-differ",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "why-differ",
+    "groups": {
+     "place": "They are in different places.",
+     "know": "One knows something the other does not.",
+     "want": "They like or want different things."
+    },
+    "items": [
+     {
+      "t": "Ana sees the front of the bus. Ben sees the back.",
+      "g": "place",
+      "e": {
+       "know": "place-for-something-else",
+       "want": "place-for-something-else"
+      }
+     },
+     {
+      "t": "Lea sees a 6 on the floor. Tom, across from her, sees a 9.",
+      "g": "place",
+      "e": {
+       "know": "place-for-something-else",
+       "want": "place-for-something-else"
+      }
+     },
+     {
+      "t": "To Ida, on the hill, the house looks tiny. To Max, at the gate, it looks huge.",
+      "g": "place",
+      "e": {
+       "know": "place-for-something-else",
+       "want": "place-for-something-else"
+      }
+     },
+     {
+      "t": "Max hears the band loudly. Ida, three streets away, hardly hears it.",
+      "g": "place",
+      "e": {
+       "know": "place-for-something-else",
+       "want": "place-for-something-else"
+      }
+     },
+     {
+      "t": "Zoe says the tree is left of the barn. Sam, behind the barn, says right.",
+      "g": "place",
+      "e": {
+       "know": "place-for-something-else",
+       "want": "place-for-something-else"
+      }
+     },
+     {
+      "t": "From the stairs Omar sees the top of the box. Kim, below, sees its side.",
+      "g": "place",
+      "e": {
+       "know": "place-for-something-else",
+       "want": "place-for-something-else"
+      }
+     },
+     {
+      "t": "In the front row Leo sees the whole stage. Nora, at the back, sees hats.",
+      "g": "place",
+      "e": {
+       "know": "place-for-something-else",
+       "want": "place-for-something-else"
+      }
+     },
+     {
+      "t": "Ana laughs at the box. She packed it. Ben wonders what is inside.",
+      "g": "know",
+      "e": {
+       "place": "knowing-for-something-else",
+       "want": "knowing-for-something-else"
+      }
+     },
+     {
+      "t": "Kim waits at the gate. Tom read the note that the trip is off.",
+      "g": "know",
+      "e": {
+       "place": "knowing-for-something-else",
+       "want": "knowing-for-something-else"
+      }
+     },
+     {
+      "t": "Sam thinks the cake is for him. Lea heard that it is for Grandma.",
+      "g": "know",
+      "e": {
+       "place": "knowing-for-something-else",
+       "want": "knowing-for-something-else"
+      }
+     },
+     {
+      "t": "The bang scares Tom. Ida saw the door blow shut and stays calm.",
+      "g": "know",
+      "e": {
+       "place": "knowing-for-something-else",
+       "want": "knowing-for-something-else"
+      }
+     },
+     {
+      "t": "Max thinks Zoe is rude. Nora knows that Zoe cannot hear well.",
+      "g": "know",
+      "e": {
+       "place": "knowing-for-something-else",
+       "want": "knowing-for-something-else"
+      }
+     },
+     {
+      "t": "Leo looks for the ball in the shed. Omar moved it to the porch.",
+      "g": "know",
+      "e": {
+       "place": "knowing-for-something-else",
+       "want": "knowing-for-something-else"
+      }
+     },
+     {
+      "t": "Ben thinks the shop is open. Kim saw the sign: closed today.",
+      "g": "know",
+      "e": {
+       "place": "knowing-for-something-else",
+       "want": "knowing-for-something-else"
+      }
+     },
+     {
+      "t": "It is raining. Ana is glad for her garden. Ben is sad about his game.",
+      "g": "want",
+      "e": {
+       "place": "wanting-for-something-else",
+       "know": "wanting-for-something-else"
+      }
+     },
+     {
+      "t": "One hour is left. Tom would like to swim. Lea would like to read.",
+      "g": "want",
+      "e": {
+       "place": "wanting-for-something-else",
+       "know": "wanting-for-something-else"
+      }
+     },
+     {
+      "t": "Sam calls the soup too spicy. Ida calls it just right.",
+      "g": "want",
+      "e": {
+       "place": "wanting-for-something-else",
+       "know": "wanting-for-something-else"
+      }
+     },
+     {
+      "t": "Snow fell. Zoe cheers for her sled. Her uncle sighs at the shovel.",
+      "g": "want",
+      "e": {
+       "place": "wanting-for-something-else",
+       "know": "wanting-for-something-else"
+      }
+     },
+     {
+      "t": "Max hopes for a loud party. Nora hopes for a quiet one.",
+      "g": "want",
+      "e": {
+       "place": "wanting-for-something-else",
+       "know": "wanting-for-something-else"
+      }
+     },
+     {
+      "t": "Kim finds the long film great. Leo finds it dull.",
+      "g": "want",
+      "e": {
+       "place": "wanting-for-something-else",
+       "know": "wanting-for-something-else"
+      }
+     },
+     {
+      "t": "Bedtime is at eight. Omar would rather play on. His dad would rather rest.",
+      "g": "want",
+      "e": {
+       "place": "wanting-for-something-else",
+       "know": "wanting-for-something-else"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "can-both-be-right",
+   "can": "right",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "both-right",
+    "groups": {
+     "both": "both can be right",
+     "one": "not both: it can be checked"
+    },
+    "items": [
+     {
+      "t": "“I am cold in here.” “I am warm in here.”",
+      "g": "both",
+      "e": {
+       "one": "one-must-be-wrong"
+      }
+     },
+     {
+      "t": "“The cup is left of the plate.” “It is right of it,” from across the table.",
+      "g": "both",
+      "e": {
+       "one": "one-must-be-wrong"
+      }
+     },
+     {
+      "t": "“I like the blue one best.” “I like the red one best.”",
+      "g": "both",
+      "e": {
+       "one": "one-must-be-wrong"
+      }
+     },
+     {
+      "t": "“That was a long day for me.” “For me it went fast.”",
+      "g": "both",
+      "e": {
+       "one": "one-must-be-wrong"
+      }
+     },
+     {
+      "t": "“This bag is heavy for me.” “It is light for me.”",
+      "g": "both",
+      "e": {
+       "one": "one-must-be-wrong"
+      }
+     },
+     {
+      "t": "“I had fun at the fair.” “I was bored there.”",
+      "g": "both",
+      "e": {
+       "one": "one-must-be-wrong"
+      }
+     },
+     {
+      "t": "“The song makes me sad.” “It makes me want to dance.”",
+      "g": "both",
+      "e": {
+       "one": "one-must-be-wrong"
+      }
+     },
+     {
+      "t": "“I see a 6.” “I see a 9,” from the other side.",
+      "g": "both",
+      "e": {
+       "one": "one-must-be-wrong"
+      }
+     },
+     {
+      "t": "“Winter is my favorite.” “Summer is mine.”",
+      "g": "both",
+      "e": {
+       "one": "one-must-be-wrong"
+      }
+     },
+     {
+      "t": "“The dog scares me.” “He does not scare me.”",
+      "g": "both",
+      "e": {
+       "one": "one-must-be-wrong"
+      }
+     },
+     {
+      "t": "“My street is quiet.” “Mine is noisy,” says a friend from another town.",
+      "g": "both",
+      "e": {
+       "one": "one-must-be-wrong"
+      }
+     },
+     {
+      "t": "“There are 12 eggs in the box.” “There are 10 eggs in the box.”",
+      "g": "one",
+      "e": {
+       "both": "every-view-is-right"
+      }
+     },
+     {
+      "t": "“The bus left at 4:00 today.” “That bus left at 4:20 today.”",
+      "g": "one",
+      "e": {
+       "both": "every-view-is-right"
+      }
+     },
+     {
+      "t": "“A spider has 8 legs.” “A spider has 6 legs.”",
+      "g": "one",
+      "e": {
+       "both": "every-view-is-right"
+      }
+     },
+     {
+      "t": "“This rope is longer than that one.” “No, it is shorter.”",
+      "g": "one",
+      "e": {
+       "both": "every-view-is-right"
+      }
+     },
+     {
+      "t": "“7 + 5 is 12.” “I feel that 7 + 5 is 13.”",
+      "g": "one",
+      "e": {
+       "both": "every-view-is-right"
+      }
+     },
+     {
+      "t": "“The door is locked.” “It is not locked,” about the same door now.",
+      "g": "one",
+      "e": {
+       "both": "every-view-is-right"
+      }
+     },
+     {
+      "t": "“The moon is smaller than the earth.” “In my view it is larger.”",
+      "g": "one",
+      "e": {
+       "both": "every-view-is-right"
+      }
+     },
+     {
+      "t": "“This book has 90 pages.” “It has 200 pages,” about the same book.",
+      "g": "one",
+      "e": {
+       "both": "every-view-is-right"
+      }
+     },
+     {
+      "t": "“Ice is frozen water.” “In my opinion it is a kind of glass.”",
+      "g": "one",
+      "e": {
+       "both": "every-view-is-right"
+      }
+     },
+     {
+      "t": "“The word is spelled with one t.” “With two,” about the word cat.",
+      "g": "one",
+      "e": {
+       "both": "every-view-is-right"
+      }
+     },
+     {
+      "t": "“Today is Tuesday here.” “Today is Friday here,” in the same room.",
+      "g": "one",
+      "e": {
+       "both": "every-view-is-right"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "from-the-other-side",
+   "can": "place",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "a cup with a handle and a book standing up",
+      "q": "which of them is on the left? where does the handle point?"
+     },
+     {
+      "m": "a shoe and a box larger than the shoe",
+      "q": "which one hides a part of the other? which end of the shoe is near?"
+     },
+     {
+      "m": "a toy animal or a stuffed animal and a pot with no lid",
+      "q": "do you see its face or its back? which one is on the right?"
+     },
+     {
+      "m": "the numbers 6 and 9 and the letters M and W, each written large on its own sheet",
+      "q": "what do you read? what do I read?"
+     }
+    ]
+   },
+   "materials": "{m} | paper and a pencil for each | a table",
+   "setup": "put the things in the middle of the table | sit across from each other",
+   "ask": "your child draws or tells what you see, without getting up | help with: {q} | then change seats and compare | ask: was one of us wrong? | answer: no: the things stayed the same, and the place was different",
+   "watch": [
+    {
+     "see": "swaps left and right for your side",
+     "means": "may picture the other place",
+     "next": "ask: and what does a fly on the ceiling see?"
+    },
+    {
+     "see": "draws what is seen from the own chair",
+     "means": "very usual at first",
+     "next": "change seats, look, go back, try once more"
+    },
+    {
+     "see": "says: how should I know what you see?",
+     "means": "a fair point: it can be worked out here, or asked",
+     "next": "ask: what question would help you?"
+    },
+    {
+     "see": "shows it by pointing, with no left or right",
+     "means": "counts; the words are another skill",
+     "next": "say the word that goes with it"
+    }
+   ],
+   "safety": "a pot or cup that does not break"
+  },
+  {
+   "id": "tell-it-twice",
+   "can": "sides",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Lea and Max have one swing. Lea waited a long time. Max just got off to tie his shoe.",
+      "q": "Did you see that I was only tying my shoe? How long have you been waiting?"
+     },
+     {
+      "s": "Ida turned the music up. Tom turned it off. Ida was practicing a dance. Tom was doing his homework.",
+      "q": "What do you need it for? How long do you still need?"
+     },
+     {
+      "s": "Sam told everybody about Zoe’s surprise. Sam thought that Zoe knew. Zoe had wanted to tell it herself.",
+      "q": "What did you think I knew? How did you find out?"
+     },
+     {
+      "s": "Ben and Nora build a fort. Ben moved the blankets while Nora was out. Nora liked it the way it was. Ben thought that it would fall.",
+      "q": "Why did you move it? What did you like about it?"
+     }
+    ]
+   },
+   "materials": "nothing",
+   "setup": "say that the people are made up | read: {s}",
+   "ask": "your child tells it as the first one, saying I, and then as the other one, saying I | rule: each must tell it so that the person would say: yes, that is how it was for me | then: what could each of them ask the other? | some questions: {q} | is there a way that both could live with?",
+   "watch": [
+    {
+     "see": "both tellings sound fair",
+     "means": "may hold two views at once",
+     "next": "ask: is there something neither of them knows?"
+    },
+    {
+     "see": "makes one of them the bad one",
+     "means": "may have taken a side at once",
+     "next": "ask: what would this one say about it? begin with: I only wanted"
+    },
+    {
+     "see": "tells a quarrel of their own",
+     "means": "may want to be heard more than to practice",
+     "next": "listen; ask for the other side only later, if at all"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-reason-is-no-excuse",
+   "can": "limit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Leo’s tower fell. He was so angry that he hit Sam.",
+      "r": "his tower fell, and he was angry",
+      "w": "hitting hurts, whatever the reason",
+      "h": "Sam: is he hurt? Then Leo: help to calm down, and to make it right"
+     },
+     {
+      "s": "Kim was tired. She called Ben a mean name.",
+      "r": "she was tired",
+      "w": "being tired does not make a mean name all right",
+      "h": "Ben: he may say stop and walk away, and tell a grown-up. Then Kim: rest, and to say sorry"
+     },
+     {
+      "s": "A big cousin twisted Ana’s arm. He says that it was only a joke.",
+      "r": "he says that he meant it as a joke",
+      "w": "it hurt, and a joke that hurts is no joke",
+      "h": "Ana: she tells a grown-up she trusts, and goes on telling until one helps. She does not have to understand him"
+     },
+     {
+      "s": "A grown-up in a story shouts and throws things at home. He had a bad day at work.",
+      "r": "he had a bad day",
+      "w": "nobody may scare or hurt people for that",
+      "h": "the children: they go where it is safe and tell another grown-up they trust; 911 if somebody is in danger now. It is not their fault and not their job to fix it"
+     }
+    ]
+   },
+   "materials": "nothing",
+   "setup": "say that the people are made up | read: {s} | choose another version if this one is close to something in your home",
+   "ask": "ask: why did it happen? was it all right? who needs help first, and what help? | a reason: {r} | all right? no: {w} | help: {h} | say: you can tell me or another grown-up you trust, always, also if somebody said not to",
+   "watch": [
+    {
+     "see": "tells the reason and still says that it was not all right",
+     "means": "may see that to understand is not to allow",
+     "next": "ask: what else could the person have done with the feeling?"
+    },
+    {
+     "see": "says that it was all right because there was a reason",
+     "means": "may take a reason for permission",
+     "next": "say plainly: no; everybody may be angry; nobody may hurt somebody"
+    },
+    {
+     "see": "says that the one who was hurt should have understood",
+     "means": "puts the job on the wrong person",
+     "next": "say: the one who was hurt does not have to understand anything first; they get help first"
+    },
+    {
+     "see": "tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that",
+     "means": "needs you to stay calm, believe and act",
+     "next": "in this order: 1 stay calm, keep your voice low | 2 listen, let child use own words, do not press for details or fill in | 3 say: I believe you; it is not your fault; thank you for telling me | 4 do not promise to keep it secret; say: I will do all I can to keep you safe | 5 keep child away from the person who may have done it | 6 report it at once: 911 if there is danger now; if not, report it to local or state child-protection services or the police; to find the number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof | 7 write down child's own words as soon as you can, away from child | 8 ask child's doctor or a children's advocacy center for care, and get support for yourself"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "who tells a story": "point-of-view",
+  "statements and matters of taste": "true-and-false-statements"
+ },
+ "sources": [
+  "https://frontiersin.org/articles/10.3389/fpsyg.2016.00177/full",
+  "https://circle.ubc.ca/handle/2429/7187 (summary only)"
+ ],
+ "lines": {
+  "why-differ": "Why do these two see it differently?",
+  "why-differ.place": "from where each one is, it looks or sounds different",
+  "why-differ.know": "one has been told or has seen something; telling the other would change it",
+  "why-differ.want": "they like different things, or they want different things; neither has made a mistake",
+  "both-right": "Can both be right?",
+  "both-right.both": "each tells about their own feelings, taste, body or place, and there each can be right",
+  "both-right.one": "counting, measuring or looking settles it, so a point of view does not help"
+ }
+}

@@ -1,0 +1,543 @@
+{
+ "topic": "picture-graphs-with-scale",
+ "understand": {
+  "why": "with large numbers one picture for each thing takes too much room",
+  "less": "a key twice as large needs half as many pictures; the numbers stay the same",
+  "fit": "a key fits well when most numbers come out in whole or half pictures",
+  "rest": "sometimes something is left over that is not half a picture: choose another key, or round and say so",
+  "half": "half a picture is allowed only where half of the key makes sense"
+ },
+ "can": {
+  "total": {
+   "claim": "produce",
+   "does": "reads rows with a key and adds them"
+  },
+  "fits": {
+   "claim": "recognize",
+   "does": "tells whether a number comes out in whole pictures, with a half, or not"
+  },
+  "twice": {
+   "claim": "explain",
+   "does": "draws one table with two keys and says what stays"
+  },
+  "rest": {
+   "claim": "explain",
+   "does": "decides what to do with a number that does not fit"
+  },
+  "week": {
+   "claim": "transfer",
+   "does": "counts something for some days and shows it with a key"
+  }
+ },
+ "errors": {
+  "counts-the-pictures": {
+   "looks": "gives the number of stars",
+   "suggests": "may not look at what one star is worth",
+   "next": "point to the key: how many does one star stand for?"
+  },
+  "leaves-a-row-out": {
+   "looks": "adds all rows but one",
+   "suggests": "may skip a row",
+   "next": "tick each row when it is added"
+  },
+  "one-picture-off": {
+   "looks": "is off by one star",
+   "suggests": "may have lost count",
+   "next": "count the stars again, a finger on each"
+  },
+  "reads-the-wrong-row": {
+   "looks": "gives the number of another row",
+   "suggests": "may slip a row up or down on the way across",
+   "next": "put a finger under the row and go across"
+  },
+  "forgets-the-half-picture": {
+   "looks": "does not think of half a picture, or takes one where none is needed",
+   "suggests": "may only look whether the key fits in",
+   "next": "take away what the whole pictures show: what is left? is it half of the key?"
+  },
+  "says-it-cannot-be-drawn": {
+   "looks": "gives up, though it can be drawn",
+   "suggests": "may have slipped while counting up by the key",
+   "next": "count up by the key and write each number"
+  },
+  "overlooks-an-odd-rest": {
+   "looks": "thinks it can be drawn, but what is left is not half of the key",
+   "suggests": "may stop when it is nearly right",
+   "next": "ask: how many are left over? is that just half of the key?"
+  }
+ },
+ "lines": {
+  "fits": "Can you draw this number?",
+  "fits.clean": "count up by the key: you land exactly on the number",
+  "fits.half": "count up by the key: what is left over is just half of the key",
+  "fits.no": "count up by the key: something is left over, and it is not half of the key"
+ },
+ "tasks": [
+  {
+   "id": "add-up-the-graph",
+   "can": "total",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "starGraph",
+   "params": {
+    "labels": [
+     "cats",
+     "dogs",
+     "birds",
+     "fish",
+     "frogs",
+     "bees",
+     "hens"
+    ],
+    "worth": [
+     3,
+     5,
+     10
+    ],
+    "tall": [
+     1,
+     6
+    ],
+    "asks": [
+     "all",
+     "read"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "does-it-come-out",
+   "can": "fits",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "fits",
+    "groups": {
+     "clean": "with whole pictures only",
+     "half": "with one half picture too",
+     "no": "neither way"
+    },
+    "items": [
+     {
+      "t": "One picture is 2 birds. Show 14 birds.",
+      "g": "clean",
+      "e": {
+       "half": "forgets-the-half-picture",
+       "no": "says-it-cannot-be-drawn"
+      }
+     },
+     {
+      "t": "One picture is 2 birds. Show 8 birds.",
+      "g": "clean",
+      "e": {
+       "half": "forgets-the-half-picture",
+       "no": "says-it-cannot-be-drawn"
+      }
+     },
+     {
+      "t": "One picture is 4 birds. Show 16 birds.",
+      "g": "clean",
+      "e": {
+       "half": "forgets-the-half-picture",
+       "no": "says-it-cannot-be-drawn"
+      }
+     },
+     {
+      "t": "One picture is 4 birds. Show 20 birds.",
+      "g": "clean",
+      "e": {
+       "half": "forgets-the-half-picture",
+       "no": "says-it-cannot-be-drawn"
+      }
+     },
+     {
+      "t": "One picture is 5 birds. Show 30 birds.",
+      "g": "clean",
+      "e": {
+       "half": "forgets-the-half-picture",
+       "no": "says-it-cannot-be-drawn"
+      }
+     },
+     {
+      "t": "One picture is 5 birds. Show 15 birds.",
+      "g": "clean",
+      "e": {
+       "half": "forgets-the-half-picture",
+       "no": "says-it-cannot-be-drawn"
+      }
+     },
+     {
+      "t": "One picture is 10 birds. Show 40 birds.",
+      "g": "clean",
+      "e": {
+       "half": "forgets-the-half-picture",
+       "no": "says-it-cannot-be-drawn"
+      }
+     },
+     {
+      "t": "One picture is 6 birds. Show 18 birds.",
+      "g": "clean",
+      "e": {
+       "half": "forgets-the-half-picture",
+       "no": "says-it-cannot-be-drawn"
+      }
+     },
+     {
+      "t": "One picture is 3 birds. Show 21 birds.",
+      "g": "clean",
+      "e": {
+       "half": "forgets-the-half-picture",
+       "no": "says-it-cannot-be-drawn"
+      }
+     },
+     {
+      "t": "One picture is 8 birds. Show 24 birds.",
+      "g": "clean",
+      "e": {
+       "half": "forgets-the-half-picture",
+       "no": "says-it-cannot-be-drawn"
+      }
+     },
+     {
+      "t": "One picture is 4 birds. Show 14 birds.",
+      "g": "half",
+      "e": {
+       "clean": "forgets-the-half-picture",
+       "no": "says-it-cannot-be-drawn"
+      }
+     },
+     {
+      "t": "One picture is 4 birds. Show 10 birds.",
+      "g": "half",
+      "e": {
+       "clean": "forgets-the-half-picture",
+       "no": "says-it-cannot-be-drawn"
+      }
+     },
+     {
+      "t": "One picture is 4 birds. Show 18 birds.",
+      "g": "half",
+      "e": {
+       "clean": "forgets-the-half-picture",
+       "no": "says-it-cannot-be-drawn"
+      }
+     },
+     {
+      "t": "One picture is 2 birds. Show 7 birds.",
+      "g": "half",
+      "e": {
+       "clean": "forgets-the-half-picture",
+       "no": "says-it-cannot-be-drawn"
+      }
+     },
+     {
+      "t": "One picture is 2 birds. Show 11 birds.",
+      "g": "half",
+      "e": {
+       "clean": "forgets-the-half-picture",
+       "no": "says-it-cannot-be-drawn"
+      }
+     },
+     {
+      "t": "One picture is 10 birds. Show 25 birds.",
+      "g": "half",
+      "e": {
+       "clean": "forgets-the-half-picture",
+       "no": "says-it-cannot-be-drawn"
+      }
+     },
+     {
+      "t": "One picture is 10 birds. Show 45 birds.",
+      "g": "half",
+      "e": {
+       "clean": "forgets-the-half-picture",
+       "no": "says-it-cannot-be-drawn"
+      }
+     },
+     {
+      "t": "One picture is 6 birds. Show 15 birds.",
+      "g": "half",
+      "e": {
+       "clean": "forgets-the-half-picture",
+       "no": "says-it-cannot-be-drawn"
+      }
+     },
+     {
+      "t": "One picture is 6 birds. Show 21 birds.",
+      "g": "half",
+      "e": {
+       "clean": "forgets-the-half-picture",
+       "no": "says-it-cannot-be-drawn"
+      }
+     },
+     {
+      "t": "One picture is 8 birds. Show 20 birds.",
+      "g": "half",
+      "e": {
+       "clean": "forgets-the-half-picture",
+       "no": "says-it-cannot-be-drawn"
+      }
+     },
+     {
+      "t": "One picture is 4 birds. Show 13 birds.",
+      "g": "no",
+      "e": {
+       "clean": "overlooks-an-odd-rest",
+       "half": "overlooks-an-odd-rest"
+      }
+     },
+     {
+      "t": "One picture is 4 birds. Show 15 birds.",
+      "g": "no",
+      "e": {
+       "clean": "overlooks-an-odd-rest",
+       "half": "overlooks-an-odd-rest"
+      }
+     },
+     {
+      "t": "One picture is 5 birds. Show 12 birds.",
+      "g": "no",
+      "e": {
+       "clean": "overlooks-an-odd-rest",
+       "half": "overlooks-an-odd-rest"
+      }
+     },
+     {
+      "t": "One picture is 5 birds. Show 18 birds.",
+      "g": "no",
+      "e": {
+       "clean": "overlooks-an-odd-rest",
+       "half": "overlooks-an-odd-rest"
+      }
+     },
+     {
+      "t": "One picture is 10 birds. Show 34 birds.",
+      "g": "no",
+      "e": {
+       "clean": "overlooks-an-odd-rest",
+       "half": "overlooks-an-odd-rest"
+      }
+     },
+     {
+      "t": "One picture is 10 birds. Show 18 birds.",
+      "g": "no",
+      "e": {
+       "clean": "overlooks-an-odd-rest",
+       "half": "overlooks-an-odd-rest"
+      }
+     },
+     {
+      "t": "One picture is 6 birds. Show 14 birds.",
+      "g": "no",
+      "e": {
+       "clean": "overlooks-an-odd-rest",
+       "half": "overlooks-an-odd-rest"
+      }
+     },
+     {
+      "t": "One picture is 6 birds. Show 20 birds.",
+      "g": "no",
+      "e": {
+       "clean": "overlooks-an-odd-rest",
+       "half": "overlooks-an-odd-rest"
+      }
+     },
+     {
+      "t": "One picture is 8 birds. Show 18 birds.",
+      "g": "no",
+      "e": {
+       "clean": "overlooks-an-odd-rest",
+       "half": "overlooks-an-odd-rest"
+      }
+     },
+     {
+      "t": "One picture is 3 birds. Show 14 birds.",
+      "g": "no",
+      "e": {
+       "clean": "overlooks-an-odd-rest",
+       "half": "overlooks-an-odd-rest"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "draw-it-twice",
+   "can": "twice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "cats 12, dogs 8, fish 6",
+      "k": "2",
+      "a": "12, 8 and 6 pictures; then 6, 4 and 3"
+     },
+     {
+      "d": "red 9, blue 15, green 12",
+      "k": "3",
+      "a": "9, 15 and 12 pictures; then 3, 5 and 4"
+     },
+     {
+      "d": "bus 20, car 10, bike 15",
+      "k": "5",
+      "a": "20, 10 and 15 pictures; then 4, 2 and 3"
+     }
+    ]
+   },
+   "materials": "two sheets of paper | pencil",
+   "setup": "write the table: votes: {d}",
+   "ask": "child draws the first graph with one small circle for each vote | then the second one with a key: one circle is {k} votes | ask: what is different? what is the same? which took longer? which can you read more quickly? | ask: if a friend sees only the second graph, what must be written on it? | answer: {a}; the votes are the same",
+   "watch": [
+    {
+     "see": "says the votes stay, only the pictures are fewer",
+     "means": "may see what a key does",
+     "next": "ask: what would the longest row be with a key twice as large?"
+    },
+    {
+     "see": "makes the second graph by taking pictures away here and there",
+     "means": "may think fewer pictures mean fewer votes",
+     "next": "ring the circles of the first graph in groups of {k}: each ring is one new circle"
+    },
+    {
+     "see": "forgets the key on the second graph",
+     "means": "the one who draws knows it",
+     "next": "ask: how would a friend know that a circle is not one vote?"
+    },
+    {
+     "see": "likes the first one better, because you can count it",
+     "means": "fair, for small numbers",
+     "next": "ask: and with 200 votes?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-number-that-does-not-fit",
+   "can": "rest",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "5",
+      "n": "17",
+      "q": "three pictures are 15; 2 are left over",
+      "b": "a key of 1, or round to 15 and write: about"
+     },
+     {
+      "k": "10",
+      "n": "34",
+      "q": "three pictures are 30; 4 are left over",
+      "b": "a key of 2, or round to 35 or 30 and write: about"
+     },
+     {
+      "k": "4",
+      "n": "23",
+      "q": "five pictures are 20; 3 are left over",
+      "b": "a key of 1, or round to 24 or 22 and write: about"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "write the key: one picture is {k} people | say: this row must show {n} people",
+   "ask": "ask: how many pictures do you draw? what is left over? what could we do with it? | let child try and find more than one way | ask: which way would you choose if people must know the exact number? and if they only want a quick look? | answer: {q}; ways: another key, such as {b}; or write the number at the end of the row",
+   "watch": [
+    {
+     "see": "finds two ways and says when each is good",
+     "means": "weighs up exact against quick",
+     "next": "ask: how would you tell the reader that it is rounded?"
+    },
+    {
+     "see": "draws a half picture, though the rest is not half of the key",
+     "means": "close, but it tells another number",
+     "next": "ask: what does your row say now, as a number?"
+    },
+    {
+     "see": "cuts the picture into small parts, such as fifths",
+     "means": "right in idea, hard to draw and to read",
+     "next": "ask: could you tell this part from that one from across the table?"
+    },
+    {
+     "see": "leaves the rest out without a word",
+     "means": "then the graph says something that is not so",
+     "next": "ask: what would you write below it, so that it stays true?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-week-in-pictures",
+   "can": "week",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "how many birds land where you can see them from a window, in ten minutes"
+     },
+     {
+      "w": "how many letters, papers and packages with writing on them come into your home"
+     },
+     {
+      "w": "how many pages your child reads or hears read aloud"
+     }
+    ]
+   },
+   "materials": "paper on a wall or door | pencil | a clock",
+   "setup": "for five days, at the same time each day, count: {w} | write the number for each day | days with nothing count too: 0",
+   "ask": "after five days ask: what is the largest number? which key gives no more than ten pictures in a row? | child draws the graph, with key, names of the days and a title | ask: what does it show? what might be the reason for the high and the low days? | then: what would you see if you did it again next week?",
+   "watch": [
+    {
+     "see": "chooses the key after looking at all the numbers",
+     "means": "plans from the data",
+     "next": "ask: which day was hard to draw? why?"
+    },
+    {
+     "see": "numbers are so small that no key is needed",
+     "means": "then one picture for one thing is best",
+     "next": "ask: when would you need a key?"
+    },
+    {
+     "see": "a day is missing",
+     "means": "it happens; a gap is not a 0",
+     "next": "ask: how can the graph show that nobody counted?"
+    },
+    {
+     "see": "is sure about the reason for a high day",
+     "means": "it may be so, but the graph does not say why",
+     "next": "ask: how could you find out?"
+    }
+   ],
+   "safety": "birds: look from inside, touch and feed none | closed window or child away from an open one; screens do not stop a fall"
+  }
+ ],
+ "left_out": {
+  "reading half pictures": "scaled-picture-graphs",
+  "finding the key": "picture-graphs-3rd",
+  "two keys, pictures of different size": "picture-graphs-read-create-2nd"
+ },
+ "sources": [
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/measurement-and-data/pictograph",
+  "https://prek-math-te.stanford.edu/measurement-data/what-children-know-and-need-know-about-data",
+  "https://www.cambridgemaths.org/blogs/the-trouble-with-graphs/"
+ ]
+}

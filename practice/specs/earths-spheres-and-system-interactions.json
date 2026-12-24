@@ -1,0 +1,521 @@
+{
+ "topic": "earths-spheres-and-system-interactions",
+ "understand": {
+  "four": "geosphere: rock and soil; hydrosphere: water and ice; atmosphere: air; biosphere: living things",
+  "overlap": "they overlap: a handful of soil holds all four",
+  "chain": "a change in one goes on into the others",
+  "people": "people are a part of the biosphere and change all four"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "puts parts of the Earth into the right sphere"
+  },
+  "chain": {
+   "claim": "explain",
+   "does": "follows a change from one part of the Earth to another"
+  },
+  "soil": {
+   "claim": "explain",
+   "does": "finds all four parts in one small thing"
+  },
+  "web": {
+   "claim": "transfer",
+   "does": "follows a change through all four parts"
+  }
+ },
+ "errors": {
+  "mixes-water-and-air": {
+   "looks": "mixes up water and air",
+   "suggests": "clouds and rain are up in the air",
+   "next": "ask: what is it made of? not: where is it?"
+  },
+  "forgets-that-ice-is-water": {
+   "looks": "does not count ice or hidden water as water",
+   "suggests": "hydro makes us think of the sea",
+   "next": "ask: what is left if it melts?"
+  },
+  "mixes-living-and-not": {
+   "looks": "takes something living for ground, or the other way",
+   "suggests": "plants stand in the ground and are easily counted to it",
+   "next": "ask: does it grow, feed or have young?"
+  },
+  "leaves-us-out": {
+   "looks": "leaves people out of the living things",
+   "suggests": "we think of nature as something outside",
+   "next": "ask: do we eat, breathe and grow?"
+  },
+  "stops-after-one": {
+   "looks": "sees only the first change",
+   "suggests": "one arrow is enough for most stories",
+   "next": "ask: and what does that change next?"
+  },
+  "turns-the-arrow-round": {
+   "looks": "turns cause and effect round",
+   "suggests": "both are in the same story",
+   "next": "ask: which of the two was there before the other?"
+  },
+  "names-are-new": {
+   "looks": "does not know yet which name stands for what",
+   "suggests": "the four Greek names are new",
+   "next": "say: geo is earth, hydro is water, atmo is air, bio is life; then ask what the thing is made of"
+  }
+ },
+ "lines": {
+  "which-sphere": "which part of the Earth does it belong to?",
+  "which-sphere.geo": "geosphere: the solid Earth, from sand to the core",
+  "which-sphere.hyd": "hydrosphere: all water, also frozen or under the ground",
+  "which-sphere.atm": "atmosphere: the gases around the Earth",
+  "which-sphere.bio": "biosphere: everything that lives, from germs to whales",
+  "which-sphere.r4": "it lies in water, but it is rock",
+  "which-sphere.r6": "ice is frozen water",
+  "which-sphere.r7": "it is hidden between grains of rock, but it is water",
+  "which-sphere.r10": "snow is frozen water",
+  "which-sphere.r12": "wind is moving air",
+  "which-sphere.r15": "the mountain is rock; the gas around it is air",
+  "which-sphere.r17": "people eat, breathe and grow: we belong to the living things",
+  "which-sphere.r18": "it stands in soil, but it grows",
+  "which-sphere.r19": "they are tiny and alive",
+  "which-sphere.r20": "it lives in the water, but it is a living thing",
+  "sphere-chain.leaf": "which part changes which?",
+  "sphere-chain.leaf.why": "nearly all the oxygen that we breathe has come from living things",
+  "sphere-chain.root": "which part changes which?",
+  "sphere-chain.root.why": "the root is alive, the rock belongs to the solid Earth",
+  "sphere-chain.volcano": "what came between the two?",
+  "sphere-chain.volcano.why": "the change went from the solid Earth into the air, and from there to the weather",
+  "sphere-chain.beaver": "what began it all?",
+  "sphere-chain.beaver.why": "one change leads to the next: animal, water, other living things",
+  "sphere-chain.ice": "what happens to the rest of the ice?",
+  "sphere-chain.ice.why": "the change comes back and makes itself stronger; this is called feedback",
+  "sphere-chain.forest": "what may happen to the stream below?",
+  "sphere-chain.forest.why": "without roots and leaves the rain washes soil into the stream",
+  "sphere-chain.drop": "where is it then?",
+  "sphere-chain.drop.why": "water moves through all the parts and is never used up",
+  "sphere-chain.jar": "why does it not dry out?",
+  "sphere-chain.jar.why": "leaves give off water, drops form on the wall and run back into the soil; light still has to come from outside",
+  "sphere-chain.city": "why?",
+  "sphere-chain.city.why": "people changed the ground, and that changed the way of the water"
+ },
+ "tasks": [
+  {
+   "id": "which-sphere",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "which-sphere",
+    "groups": {
+     "geo": "geosphere: rock and soil",
+     "hyd": "hydrosphere: water and ice",
+     "atm": "atmosphere: air",
+     "bio": "biosphere: living things"
+    },
+    "items": [
+     {
+      "t": "a sand dune",
+      "g": "geo",
+      "e": {
+       "hyd": "names-are-new",
+       "atm": "names-are-new",
+       "bio": "mixes-living-and-not"
+      }
+     },
+     {
+      "t": "lava, set hard",
+      "g": "geo",
+      "e": {
+       "hyd": "names-are-new",
+       "atm": "names-are-new",
+       "bio": "mixes-living-and-not"
+      }
+     },
+     {
+      "t": "the iron core of the Earth",
+      "g": "geo",
+      "e": {
+       "hyd": "names-are-new",
+       "atm": "names-are-new",
+       "bio": "mixes-living-and-not"
+      }
+     },
+     {
+      "t": "a pebble in a stream",
+      "g": "geo",
+      "e": {
+       "hyd": "mixes-water-and-air",
+       "bio": "mixes-living-and-not",
+       "atm": "names-are-new"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "the stone of Mount Everest",
+      "g": "geo",
+      "e": {
+       "hyd": "names-are-new",
+       "atm": "names-are-new",
+       "bio": "mixes-living-and-not"
+      }
+     },
+     {
+      "t": "a glacier",
+      "g": "hyd",
+      "e": {
+       "geo": "forgets-that-ice-is-water",
+       "atm": "mixes-water-and-air",
+       "bio": "names-are-new"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "what fills a deep well",
+      "g": "hyd",
+      "e": {
+       "geo": "names-are-new",
+       "atm": "mixes-water-and-air",
+       "bio": "names-are-new"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "the salty Atlantic",
+      "g": "hyd",
+      "e": {
+       "geo": "names-are-new",
+       "atm": "mixes-water-and-air",
+       "bio": "names-are-new"
+      }
+     },
+     {
+      "t": "a puddle",
+      "g": "hyd",
+      "e": {
+       "geo": "names-are-new",
+       "atm": "mixes-water-and-air",
+       "bio": "names-are-new"
+      }
+     },
+     {
+      "t": "a snowbank",
+      "g": "hyd",
+      "e": {
+       "geo": "forgets-that-ice-is-water",
+       "atm": "mixes-water-and-air",
+       "bio": "names-are-new"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "oxygen that you breathe in",
+      "g": "atm",
+      "e": {
+       "geo": "names-are-new",
+       "hyd": "mixes-water-and-air",
+       "bio": "names-are-new"
+      }
+     },
+     {
+      "t": "the wind",
+      "g": "atm",
+      "e": {
+       "geo": "names-are-new",
+       "hyd": "mixes-water-and-air",
+       "bio": "names-are-new"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "the ozone layer",
+      "g": "atm",
+      "e": {
+       "geo": "names-are-new",
+       "hyd": "mixes-water-and-air",
+       "bio": "names-are-new"
+      }
+     },
+     {
+      "t": "nitrogen, the main gas around us",
+      "g": "atm",
+      "e": {
+       "geo": "names-are-new",
+       "hyd": "mixes-water-and-air",
+       "bio": "names-are-new"
+      }
+     },
+     {
+      "t": "the thin gas on a mountain top",
+      "g": "atm",
+      "e": {
+       "geo": "names-are-new",
+       "hyd": "mixes-water-and-air",
+       "bio": "names-are-new"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "a mushroom",
+      "g": "bio",
+      "e": {
+       "geo": "mixes-living-and-not",
+       "hyd": "mixes-living-and-not",
+       "atm": "names-are-new"
+      }
+     },
+     {
+      "t": "you",
+      "g": "bio",
+      "e": {
+       "geo": "leaves-us-out",
+       "hyd": "leaves-us-out",
+       "atm": "leaves-us-out"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "grass in a field",
+      "g": "bio",
+      "e": {
+       "geo": "mixes-living-and-not",
+       "hyd": "mixes-living-and-not",
+       "atm": "names-are-new"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "germs in a handful of soil",
+      "g": "bio",
+      "e": {
+       "geo": "mixes-living-and-not",
+       "hyd": "mixes-living-and-not",
+       "atm": "names-are-new"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "a whale",
+      "g": "bio",
+      "e": {
+       "hyd": "mixes-living-and-not",
+       "geo": "mixes-living-and-not",
+       "atm": "names-are-new"
+      },
+      "w": "r20"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "who-changes-whom",
+   "can": "chain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "sphere-chain",
+    "items": [
+     {
+      "id": "leaf",
+      "show": "Green plants take in one gas and give off oxygen.",
+      "a": "Living things change the air.",
+      "no": {
+       "Rock changes the air.": "mixes-living-and-not",
+       "Living things change the water.": "mixes-water-and-air"
+      }
+     },
+     {
+      "id": "root",
+      "show": "A root grows in a crack and splits the rock.",
+      "a": "Living things change the rock.",
+      "no": {
+       "The rock changes living things.": "turns-the-arrow-round",
+       "One rock changes another rock.": "mixes-living-and-not"
+      }
+     },
+     {
+      "id": "volcano",
+      "show": "A volcano throws ash and gas high up. The next summer is cooler.",
+      "a": "Tiny bits in the air dimmed the sunlight.",
+      "no": {
+       "The lava used up the heat of the sun.": "stops-after-one",
+       "Shadow from the mountain fell everywhere.": "stops-after-one"
+      }
+     },
+     {
+      "id": "beaver",
+      "show": "Beavers build a dam. A pond fills. Frogs move in, and trees at the edge drown.",
+      "a": "A living thing changed the water.",
+      "no": {
+       "Water changed a living thing.": "turns-the-arrow-round",
+       "The frogs dug out the pond.": "turns-the-arrow-round"
+      }
+     },
+     {
+      "id": "ice",
+      "show": "Bright ice melts. The dark sea below takes up more sunlight and gets warmer.",
+      "a": "It melts faster.",
+      "no": {
+       "It grows back at once.": "stops-after-one",
+       "Nothing more happens.": "stops-after-one"
+      }
+     },
+     {
+      "id": "forest",
+      "show": "All the trees on a slope are cut down. Then come heavy rains.",
+      "a": "It fills with mud.",
+      "no": {
+       "It becomes clear and slow.": "stops-after-one",
+       "It stops being water.": "mixes-water-and-air"
+      }
+     },
+     {
+      "id": "drop",
+      "show": "A drop leaves the sea, rains on a hill and is drunk by a tree. The leaf gives it off again.",
+      "a": "In the air",
+      "no": {
+       "In the river": "mixes-water-and-air",
+       "Back in the sea at once": "stops-after-one"
+      }
+     },
+     {
+      "id": "jar",
+      "show": "A plant lives for years in a closed jar with soil, water and air. Nobody waters it.",
+      "a": "The same water goes round and round.",
+      "no": {
+       "The plant makes new water out of light.": "stops-after-one",
+       "Water slips in through the lid.": "stops-after-one"
+      }
+     },
+     {
+      "id": "city",
+      "show": "A meadow becomes a parking lot. After rain, the street below is flooded.",
+      "a": "Rain can no longer soak in.",
+      "no": {
+       "More rain falls on parking lots.": "turns-the-arrow-round",
+       "Cars press water out of the ground.": "stops-after-one"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "four-in-a-handful",
+   "can": "soil",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a handful of garden soil on a plate",
+      "how": "crumble it, look with a magnifying glass; drop a pinch into a clear plastic cup of water and watch for bubbles",
+      "find": "rock: grains; water: it feels damp; air: bubbles rise; life: roots, a worm, bits of leaves"
+     },
+     {
+      "thing": "a potted plant",
+      "how": "look at leaves, soil and pot; press a paper towel on the soil",
+      "find": "rock: grains in the soil; water: a wet spot on the towel; air: between the crumbs and round the leaves; life: the plant"
+     },
+     {
+      "thing": "a puddle or a pond edge, seen from a dry, safe place",
+      "how": "look for a while without touching the water",
+      "find": "rock: mud and stones; water; air: ripples made by wind, bubbles; life: insects, green slime, a bird that drinks"
+     }
+    ]
+   },
+   "materials": "{thing} | paper with four boxes: rock and soil, water, air, living things",
+   "setup": "{how}",
+   "ask": "ask: can you find something for each box? | write or draw it | possible finds: {find} | ask: which was the hardest to find? | ask: is there any that touches none of the others?",
+   "watch": [
+    {
+     "see": "says that the parts are mixed",
+     "means": "sees that these are not layers",
+     "next": "ask: what would happen if one box were empty?"
+    },
+    {
+     "see": "leaves the air box empty",
+     "means": "air is easy to forget",
+     "next": "ask: what is in the gaps between the crumbs?"
+    },
+    {
+     "see": "puts dead leaves nowhere",
+     "means": "a good question",
+     "next": "they come from living things and slowly turn into soil: write them on the line"
+    }
+   ],
+   "safety": "no soil or sand from beside old painted walls or busy roads (lead), or places cats and dogs use; wash hands after | magnifying glass away from the sun, also when put away: it can start a fire; never look at the sun through it | animals: look, do not pick up; put worms back | rivers, lakes and the sea only with a grown-up within reach; stay out of fast, deep or muddy water and off ice | empty the cup at once after"
+  },
+  {
+   "id": "pull-one-string",
+   "can": "web",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "it does not rain here for a whole year",
+      "ideas": "streams shrink; soil turns to dust; wind carries the dust into the air; plants wilt, animals move away",
+      "back": "who could plant or build something that helps?"
+     },
+     {
+      "event": "a town plants a thousand trees on a bare hill",
+      "ideas": "roots hold the soil; rain soaks in and the stream stays clear; the air is cooler and damper; birds and insects come",
+      "back": "what takes a year, what takes fifty?"
+     },
+     {
+      "event": "a volcano covers the land with ash",
+      "ideas": "new ground forms; ash clogs streams; the air is dusty and the sky dim; plants die, and later new ones grow on the rich soil",
+      "back": "which harm turns into something good later?"
+     },
+     {
+      "event": "a river is held back by a new dam",
+      "ideas": "a lake covers the land; mud stays behind the dam; more water dries up into the air; fish cannot pass, water birds come",
+      "back": "who gains, and who loses?"
+     }
+    ]
+   },
+   "materials": "four scraps of paper: rock and soil, water, air, living things | a pencil | a large sheet",
+   "setup": "lay the four scraps in the corners of the sheet | write in the middle: {event}",
+   "ask": "ask: what does that change first? draw an arrow and write a word on it | ask: and what does that change? | go on until all four have an arrow | possible: {ideas} | then ask: {back} | many answers are right if each arrow has a reason",
+   "watch": [
+    {
+     "see": "finds an arrow that comes back to where it began",
+     "means": "sees that parts work on each other in both directions",
+     "next": "say: that is called feedback"
+    },
+    {
+     "see": "stops after one arrow",
+     "means": "one step feels like the whole story",
+     "next": "put your finger on the last word: ask what it does to its neighbor"
+    },
+    {
+     "see": "is worried by the event",
+     "means": "big changes can frighten",
+     "next": "take the trees; and ask who helps when something goes wrong"
+    }
+   ],
+   "safety": "a talk with paper only | if the event is close to something your family went through, choose another"
+  }
+ ],
+ "left_out": {
+  "carbon in all four": "hard for this age; water is easier to follow",
+  "sealed glass garden": "a plastic jar does as well"
+ },
+ "sources": [
+  "https://www.usgs.gov/special-topics/water-science-school/science/how-much-water-there-earth",
+  "https://education.nationalgeographic.org/resource/weathering"
+ ]
+}

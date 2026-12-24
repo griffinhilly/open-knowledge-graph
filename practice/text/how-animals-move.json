@@ -1,0 +1,240 @@
+{
+ "title": "How animals move",
+ "intro": "Your child is learning the ways animals move, such as walking, hopping, slithering, swimming and flying, and which body part does the pushing. Different parts can do the same job, many animals move in more than one way, and some stay in one place most of their lives.",
+ "errors": {
+  "half-the-clue": {
+   "means": "Your child may have kept only part of the clue in mind.",
+   "next": "Play Land, water, air with a duck and a frog."
+  },
+  "small-so-no-legs": {
+   "means": "Your child may think that small crawling or flying animals have no legs.",
+   "next": "Look at a photo of a bee and count its legs."
+  },
+  "jumps-so-flies": {
+   "means": "Your child may count a big jump as flying.",
+   "next": "Jump and see that you come down. Ask, \"What keeps a bird up?\""
+  },
+  "other-way": {
+   "means": "It may be a guess.",
+   "next": "Act the two animals out together."
+  }
+ },
+ "tasks": {
+  "boss-the-animal": {
+   "title": "Boss the animal",
+   "materials": "Nothing is needed.",
+   "setup": "Clear the floor. Do only what you are told, and no more. If getting down on the floor is hard for you, move a soft toy instead.",
+   "say": "Say, \"I want to move like {animal}. I do not know how.\" Then, \"Tell me what to do with my arms, legs, belly.\" Do exactly what your child says, with nothing extra. If your child says only, \"Go like {animal},\" then {slip}. A good set of rules would be: {good}. Then swap. You give the rules and your child guesses the animal.",
+   "watch": [
+    {
+     "see": "Names body parts and what they do.",
+     "means": "Your child may be thinking about what does the pushing.",
+     "next": "Ask, \"What must I not do?\""
+    },
+    {
+     "see": "Shows it and does not tell.",
+     "means": "Your child knows it in the body.",
+     "next": "Copy it and put it into words: \"So my knees are bent?\""
+    },
+    {
+     "see": "Laughs at your mistakes and says, \"No, no!\"",
+     "means": "Your child sees what does not fit.",
+     "next": "Ask, \"What should I change?\""
+    },
+    {
+     "see": "Makes the sound of the animal.",
+     "means": "It is a good clue.",
+     "next": "Say, \"I have the sound. Now my legs?\""
+    }
+   ],
+   "safety": "Clear the floor and stay away from stairs and hard edges. Keep jumps small and from the floor only. Move only as far as is comfortable."
+  },
+  "no-arms-no-legs": {
+   "title": "No arms, no legs",
+   "materials": "A rug or a blanket spread flat, and a smooth floor. Long sleeves and pants.",
+   "setup": "Use {floor}. Your child lies down. The way to go is short, about one big step.",
+   "say": "Say, \"Get to the other side {how}.\" Then, \"Here is a tip: {tip}.\" Ask, \"What did you push with?\" Then try the other floor. Ask, \"Which is easier? Why?\" Usually you slip more on the smooth floor, because cloth slides. For you, the real animal: {real}.",
+   "watch": [
+    {
+     "see": "Says what pushed, such as belly, sides or hips.",
+     "means": "Your child may see that moving needs something to push with and something to push on.",
+     "next": "Ask, \"How would a snake climb a tree?\" It wraps round the trunk or pushes on the rough bark, and holds tight."
+    },
+    {
+     "see": "Uses arms or legs.",
+     "means": "It is what our bodies do.",
+     "next": "Say, \"Hug yourself and try one more time.\""
+    },
+    {
+     "see": "Hardly moves.",
+     "means": "It is hard work for a body with long legs.",
+     "next": "Say, \"Snakes have many more back bones. They bend more.\""
+    },
+    {
+     "see": "Finds the smooth floor easier.",
+     "means": "It can happen, with bare skin or a slippery rug.",
+     "next": "Say, \"What did your floor do? Each one is different.\""
+    },
+    {
+     "see": "Rolls over and over.",
+     "means": "It is another good way with no legs.",
+     "next": "Say, \"That works! Some caterpillars can do that too.\""
+    }
+   ],
+   "safety": "Use a clean, clear floor with no splinters, away from stairs. Stop if skin rubs.",
+   "values": {
+    "like a snake: wriggle from side to side": "like a snake, wriggling from side to side",
+    "like an earthworm: pull yourself short, then stretch out long": "like an earthworm, pulling yourself short and then stretching long",
+    "an earthworm gets short and fat, then long and thin; tiny bristles hold on to the soil": "an earthworm gets short and fat, then long and thin, while tiny bristles hold on to the soil"
+   }
+  },
+  "hands-like-feet": {
+   "title": "Hands like feet",
+   "materials": "A bath, or a wide plastic tub of lukewarm water on a towel.",
+   "setup": "Push up sleeves and put hands under the water.",
+   "say": "Ask, \"Which will push more water?\" Show the two choices, in either order: {best}, or {other}. Try both slowly: {way}. Ask, \"What did you feel? What did the water do?\" Then, \"Which animal has something like that?\" Usually the flat, wide hand pushes more. It is like {animal}.",
+   "watch": [
+    {
+     "see": "Feels the difference and names a wide foot, fin or tail.",
+     "means": "Your child may link the shape of a body part with its job.",
+     "next": "Ask, \"What could you wear on your feet to swim faster?\""
+    },
+    {
+     "see": "Says they are the same.",
+     "means": "Slow or small moves feel alike.",
+     "next": "Go a little faster, with the whole hand under water."
+    },
+    {
+     "see": "Splashes.",
+     "means": "Water does that.",
+     "next": "Splash for a while, then try one slow push."
+    },
+    {
+     "see": "Names another swimmer.",
+     "means": "That is fine if it has a wide part that pushes.",
+     "next": "Ask, \"Which part does it use?\""
+    }
+   ],
+   "safety": "Stay beside your child all the time, and never leave a child in or near water. Use lukewarm water, never hot. Empty the tub at once after, and wipe wet floors.",
+   "values": {
+    "flat hand, fingers together, like a paddle": "a flat hand with fingers together, like a paddle",
+    "both flat hands pushed back together": "both flat hands pushing back together",
+    "flat hand waved from side to side, thumb up": "a flat hand waving from side to side with the thumb up",
+    "flat hand waved up and down, palm down": "a flat hand waving up and down with the palm down",
+    "one finger waved the same way": "one finger waving the same way",
+    "a duck: skin between its toes makes a paddle": "a duck, which has skin between its toes that makes a paddle",
+    "a frog: it kicks back with two big webbed feet": "a frog, which kicks back with two big webbed feet",
+    "a fish: its tail swings from side to side": "a fish, whose tail swings from side to side",
+    "a whale: its flat tail goes up and down": "a whale, whose flat tail goes up and down",
+    "thumb up, wave left and right": "thumb up, waving left and right",
+    "palm down, wave up and down": "palm down, waving up and down"
+   }
+  },
+  "land-water-air": {
+   "title": "Land, water, air",
+   "materials": "Three big sheets of paper, one each for land, water and air, and tape.",
+   "setup": "Lay them apart on the floor, name them and tape them down.",
+   "say": "Say, \"You are {animal}. Go everywhere you can move.\" Add, \"Show me how you move there.\" When your child stops, ask, \"Is that all?\" Then, \"Which part of your body did you use?\" For you: {all}.",
+   "watch": [
+    {
+     "see": "Goes to every place this animal can go and to no other, and shows how.",
+     "means": "Your child may know that one animal can move in several ways.",
+     "next": "Your child picks an animal, and you go."
+    },
+    {
+     "see": "{trap}.",
+     "means": "Your child may be going by one thing about it.",
+     "next": "Ask, \"{check}\""
+    },
+    {
+     "see": "Goes to all three with every animal.",
+     "means": "That is right for the duck. For the others your child may like all three, or be guessing.",
+     "next": "Say, \"Show me what you do there. What do you use?\""
+    },
+    {
+     "see": "Does not know this animal.",
+     "means": "It is a fact to learn, not to guess.",
+     "next": "Tell one thing and act it together."
+    },
+    {
+     "see": "Makes up a flying whale.",
+     "means": "It is a good story.",
+     "next": "Say, \"In the story, yes. And a real one?\""
+    }
+   ],
+   "safety": "Clear the floor. Tape the papers flat at every edge, and use no towels, because they slide. Step or crouch on the papers, and keep jumps small and beside them. No jumping from furniture. Never touch a real bat, alive or dead; after any touch call a doctor straight away, bite or no bite.",
+   "values": {
+    "all three: walks on land, paddles on water, flies in the air": "all three, since a duck walks on land, paddles on water and flies in the air",
+    "two: waddles or slides on land, swims with its wings in water; it cannot fly": "two, since a penguin waddles or slides on land and swims with its wings in water, and it cannot fly",
+    "two: jumps on land, kicks with its back legs in water; a jump is not flying, though a few tree frogs can glide": "two, since a frog jumps on land and kicks with its back legs in water (a jump is not flying, though a few tree frogs can glide)",
+    "air first; it can also crawl on the ground or a wall; it is no bird": "the air first, and a bat can also crawl on the ground or a wall (it is not a bird)",
+    "one: only water; its tail goes up and down": "one, only water, and a whale's tail goes up and down",
+    "leaves one out": "Leaves one place out",
+    "goes to the air because it is a bird": "Goes to the air because a penguin is a bird",
+    "stays in the water": "Stays in the water",
+    "says it only hangs": "Says a bat only hangs",
+    "goes to the land as well": "Goes to the land as well",
+    "what does it do in the park pond? and when it wants to leave?": "What does it do in the park pond? What about when it wants to leave?",
+    "what does it use its wings for?": "What does it use its wings for?",
+    "where have you seen one sit?": "Where have you seen one sit?",
+    "how does it get its supper of insects?": "How does it get its supper of insects?",
+    "what does it push with? would that work on sand?": "What does it push with? Would that work on sand?"
+   }
+  },
+  "tell-who-was-not-there": {
+   "title": "Tell who was not there",
+   "materials": "Nothing is needed.",
+   "setup": "Go outdoors or stand at a closed window. Find {what}. Stand still, a few big steps away. For an ant, crouch beside it with hands on your knees, and touch nothing.",
+   "say": "Say, \"We are spies. We watch for one minute, quietly.\" Then ask, \"{look}\" Afterwards your child tells {who} how it moved, with words or by doing it. You move just the way your child told it. Ask, \"Was it like that?\" For you, you may see that {tell}.",
+   "watch": [
+    {
+     "see": "Tells or shows how it moved, not only what it was.",
+     "means": "Your child may be watching the body, more than just which animal it is.",
+     "next": "Ask, \"What did it do before it stopped?\""
+    },
+    {
+     "see": "Says only its name.",
+     "means": "Naming is the usual answer.",
+     "next": "Ask, \"How did it go? Show with your fingers.\""
+    },
+    {
+     "see": "Tells something it did not do.",
+     "means": "Remembering is hard.",
+     "next": "Go and look again together."
+    },
+    {
+     "see": "Runs after it.",
+     "means": "Your child wants to be close.",
+     "next": "Say, \"Spies keep still. If we run, it goes.\""
+    },
+    {
+     "see": "Reports that it stayed still all the time.",
+     "means": "It is true, and worth telling.",
+     "next": "Say, \"That is news too. It did not move.\""
+    }
+   ],
+   "safety": "Watch only, with no chasing, touching or feeding. Keep far off if it has young, is eating or looks at you. Ask the owner before going near a pet. Keep the window closed, with no climbing on the sill. Hold hands near streets. After grass or bushes, check for ticks and wash hands. Wash a bite or scratch at once with soap and running water for 15 minutes, then call a doctor straight away. Never touch a bat, alive or dead; after any touch call a doctor straight away, bite or no bite.",
+   "values": {
+    "walks or hops? flaps all the time or glides?": "Does it walk or hop? Does it flap or glide?",
+    "straight or in turns? up walls too? all legs at once?": "Straight or turning? Up walls? All legs at once?",
+    "walks, runs, leaps, climbs? what does the tail do?": "Does it run, leap or climb? And its tail?",
+    "pigeons walk, sparrows mostly hop": "pigeons walk and sparrows mostly hop",
+    "a squirrel's and a cat's tail help them balance; a dog's tail mostly shows how it feels": "a squirrel's and a cat's tail help them balance, and a dog's tail mostly shows how it feels"
+   }
+  },
+  "who-moves-like-this": {
+   "title": "Who moves like this?",
+   "about": "Your child picks the animal that moves in the way you hear described."
+  }
+ },
+ "lines": {
+  "no-legs": "Which one has no legs and creeps or wriggles? Tap it.",
+  "no-legs.why": "Worms and snails have no legs. A bee has six.",
+  "land-water-air": "Which one can walk, swim and fly? Tap it.",
+  "land-water-air.why": "A duck walks on land, swims on water and flies in the air.",
+  "flies": "Which one can fly? Tap it.",
+  "flies.why": "Bees and most birds have wings that keep them up. A frog jumps and comes down again.",
+  "jumps-back-legs": "Which one makes big jumps with strong back legs? Tap it.",
+  "jumps-back-legs.why": "A frog pushes off with its long back legs."
+ }
+}

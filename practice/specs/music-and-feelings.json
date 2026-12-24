@@ -1,0 +1,331 @@
+{
+ "topic": "music-and-feelings",
+ "understand": {
+  "what": "people use music in many ways: to move, to rest, to remember, to be sad with, to be together",
+  "may": "music may change how someone feels, or fit how they feel already, or do nothing",
+  "differ": "the same song can be dear to one person and too much for another; a memory can be part of that",
+  "own": "child feels what child feels; no song has to make anyone happy or calm",
+  "ask": "before you put on music for someone, ask what they want"
+ },
+ "can": {
+  "choose": {
+   "claim": "produce",
+   "does": "chooses music, or no music, for a moment of the day"
+  },
+  "say": {
+   "claim": "produce",
+   "does": "plays how something was for them, if they want to"
+  },
+  "memory": {
+   "claim": "produce",
+   "does": "hears about a song that holds a memory, may tell one"
+  },
+  "ask": {
+   "claim": "transfer",
+   "does": "has a toy ask what a friend wants to hear, in place of cheering it up"
+  },
+  "honest": {
+   "claim": "recognize",
+   "does": "hears an adult tell truly what a song did or did not do"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "you-run-the-radio",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "now": "it is time to tidy up",
+      "two": "something quick, or something silly"
+     },
+     {
+      "now": "you have both just come home",
+      "two": "something to move to, or something quiet"
+     },
+     {
+      "now": "supper is cooking and everyone is waiting",
+      "two": "a song to sing, or a song to hear"
+     },
+     {
+      "now": "it is raining and you are staying in",
+      "two": "something that sounds like the rain, or something that does not"
+     }
+    ]
+   },
+   "materials": "a phone or radio, or your voices",
+   "setup": "the moment: {now}",
+   "ask": "say: you are in charge of the music now; what shall we have? no music is fine too | if nothing comes, offer: {two} | after a while ask: keep it, change it, or off? | do what child says",
+   "watch": [
+    {
+     "see": "chooses",
+     "means": "knows what is wanted now",
+     "next": "enjoy it; no need to ask why"
+    },
+    {
+     "see": "chooses no music",
+     "means": "quiet is a choice too",
+     "next": "turn it off"
+    },
+    {
+     "see": "changes it after a few seconds",
+     "means": "trying is part of choosing",
+     "next": "let it be three tries, then one stays for a whole song"
+    },
+    {
+     "see": "chooses something you did not expect, such as a wild song when tired",
+     "means": "may want just that",
+     "next": "play it, not loud"
+    },
+    {
+     "see": "chooses what you cannot stand",
+     "means": "tastes differ",
+     "next": "one turn for child, the next for you; say: I do not like it, and you may"
+    }
+   ],
+   "safety": "low volume | screen face down or put away"
+  },
+  {
+   "id": "this-is-how-it-was",
+   "can": "say",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "maker": [
+      "a cardboard box to tap",
+      "a pot upside down on a towel",
+      "your voices, with no words"
+     ],
+     "what": [
+      "your morning",
+      "the way home",
+      "waiting for something"
+     ]
+    }
+   },
+   "materials": "{maker}",
+   "setup": "a calm moment | adult goes first",
+   "ask": "say: I will play you {what} | play it, half a minute, with {maker} | say one sentence about it, such as: first slow, then a big rush | then: do you want to play me something of yours? | when child has played, play a bit of it back | no guessing what child feels",
+   "watch": [
+    {
+     "see": "plays, and tells you about it",
+     "means": "found a way to say it",
+     "next": "listen; say: thank you for playing me that"
+    },
+    {
+     "see": "plays and says nothing",
+     "means": "the playing may be all there is to say",
+     "next": "play a bit of it back and leave it"
+    },
+    {
+     "see": "bangs",
+     "means": "may be the feeling, or may be fun",
+     "next": "listen; if it is too loud: softer, please, my ears; not: what is wrong?"
+    },
+    {
+     "see": "does not want to",
+     "means": "allowed",
+     "next": "play one more of yours, or stop"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no score | not loud, not near ears | stop when child wants"
+  },
+  {
+   "id": "a-song-with-someone-in-it",
+   "can": "memory",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "a person",
+      "a place",
+      "one special day"
+     ],
+     "when": [
+      "at bedtime",
+      "while you wait somewhere",
+      "while you cook or fold laundry"
+     ]
+    }
+   },
+   "materials": "your voice, or a phone",
+   "setup": "{when} | choose a song that makes you think of {who} | something light",
+   "ask": "sing or play a bit | tell the memory in two or three sentences | say: that is why this song is special to me; for someone else it is just a song | then: is there a song that makes you think of something? | no answer is fine",
+   "watch": [
+    {
+     "see": "tells about a song",
+     "means": "has one that means something",
+     "next": "ask to hear it, or sing it together"
+    },
+    {
+     "see": "says something about your story",
+     "means": "is thinking about you and the song",
+     "next": "answer; tell one bit more"
+    },
+    {
+     "see": "names a song with no reason",
+     "means": "likes it, and that is reason enough",
+     "next": "sing it"
+    },
+    {
+     "see": "gets sad about someone who is not there",
+     "means": "the song brought them to mind",
+     "next": "stay close; ask: stop, or go on?"
+    },
+    {
+     "see": "says no, or nothing",
+     "means": "may have none in mind now",
+     "next": "leave it there"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no score | stop when child wants"
+  },
+  {
+   "id": "ask-pip-first",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "Pip's friend has gone home, and Pip is sad",
+      "tries": "sings a loud party song",
+      "wants": "a slow song, and someone to sit with"
+     },
+     {
+      "event": "Pip's tower fell, and Pip is cross",
+      "tries": "hums a lullaby",
+      "wants": "to drum on a box"
+     },
+     {
+      "event": "Pip has a new hat and is very happy",
+      "tries": "sings a sleepy song",
+      "wants": "to dance"
+     },
+     {
+      "event": "thunder has scared Pip",
+      "tries": "sings louder and louder",
+      "wants": "no song at all, a hug first"
+     }
+    ]
+   },
+   "materials": "two toys, Pip and Mo | a box",
+   "setup": "act out: {event} | Mo wants to do something nice for Pip and {tries} | Pip shakes its head",
+   "ask": "ask: Mo means well; what could Mo do now? | child tries, being Mo | if Mo asks, Pip answers: {wants} | then let the toys do it | answer: ask Pip; nobody can know from outside which music, if any, is right for Pip",
+   "watch": [
+    {
+     "see": "has Mo ask Pip",
+     "means": "knows that Pip can tell",
+     "next": "play what Pip wants; ask Pip if it was right"
+    },
+    {
+     "see": "tries another song",
+     "means": "keeps looking for a way to help",
+     "next": "Pip says yes or no; then: how could Mo find out faster?"
+    },
+    {
+     "see": "makes Pip like the first song",
+     "means": "would like it to work",
+     "next": "let Pip say: thank you, but not now"
+    },
+    {
+     "see": "stops the music and hugs or sits with Pip",
+     "means": "company may be the better help",
+     "next": "Pip says if that is good; ask: any music, or none?"
+    }
+   ],
+   "safety": "soft sounds"
+  },
+  {
+   "id": "before-and-after",
+   "can": "honest",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "before": "I am tired and a bit grumpy",
+      "after": "I am still grumpy, and I liked the song"
+     },
+     {
+      "before": "I feel all in a rush",
+      "after": "I am a bit slower now"
+     },
+     {
+      "before": "I feel a little sad today",
+      "after": "I am still a little sad, and it was good to sing"
+     },
+     {
+      "before": "I feel fine",
+      "after": "I feel fine, and my feet want to move"
+     }
+    ]
+   },
+   "materials": "one song you like",
+   "setup": "a small true moment of your own | the words here are examples; say only what is true",
+   "ask": "say how you are, such as: {before} | sing or play one song together | say how you are now, such as: {after} | then: how was the song for you? any answer or none",
+   "watch": [
+    {
+     "see": "tells how it was",
+     "means": "has noticed something",
+     "next": "listen; no: did it make you happy?"
+    },
+    {
+     "see": "says: it did nothing",
+     "means": "may be true",
+     "next": "say: songs do that too"
+    },
+    {
+     "see": "tries to cheer you up",
+     "means": "cares about you",
+     "next": "say: thank you; it is mine and it is all right, you need not fix it"
+    },
+    {
+     "see": "asks for the song again",
+     "means": "liked it",
+     "next": "sing it again"
+    }
+   ],
+   "safety": "small feelings of yours only, nothing that could worry child"
+  }
+ ],
+ "left_out": {
+  "what mood is in this music": "musical-moods and happy-and-sad-music have it",
+  "music to make child calm or happy": "may help, may not; never promised",
+  "score or chart of moods": "own feelings are not marked",
+  "screen task": "what child feels has no key"
+ }
+}

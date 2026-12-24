@@ -1,0 +1,349 @@
+{
+ "topic": "silly-stories-and-humor",
+ "understand": {
+  "surprise": "something is often funny because it is not how things usually go",
+  "kinds": "it can be what someone does, a word, a sound or a picture",
+  "taste": "people laugh at different things",
+  "kind": "a joke is for sharing; when someone is hurt or sad about it, stop"
+ },
+ "can": {
+  "spot": {
+   "claim": "explain",
+   "does": "tells what is not as usual in something silly"
+  },
+  "word": {
+   "claim": "produce",
+   "does": "puts a funny word in a line they know"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes up something silly in a story"
+  },
+  "for-all": {
+   "claim": "explain",
+   "does": "tells who in a story enjoys a joke, who does not, and what shows it"
+  },
+  "share": {
+   "claim": "produce",
+   "does": "shares something silly with someone"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "something-is-off",
+   "can": "spot",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "needs": "a clean sock",
+      "act": "put a sock on your ear and say: my hat is so warm",
+      "usual": "a sock goes on a foot"
+     },
+     {
+      "needs": "a book with big pictures",
+      "act": "sit side by side, hold a book upside down, read from it and say: what strange words",
+      "usual": "a book is held the right way up"
+     },
+     {
+      "needs": "a light bowl that does not break",
+      "act": "put a bowl on your head and say: supper is ready",
+      "usual": "a bowl goes on the table with food in it"
+     },
+     {
+      "needs": "a shoe and a small blanket",
+      "act": "tuck a shoe with a clean sole into bed and whisper good night to it",
+      "usual": "people go to bed, and shoes do not"
+     }
+    ]
+   },
+   "materials": "{needs}",
+   "setup": "with a serious face, {act}",
+   "ask": "wait for child to notice | then ask: what is the matter? how does it go? | usual way: {usual} | then child does it wrong and you put it right",
+   "watch": [
+    {
+     "see": "laughs and tells or shows the usual way",
+     "means": "may be seeing what makes it silly",
+     "next": "ask: what would be even sillier?"
+    },
+    {
+     "see": "laughs, does not say why",
+     "means": "may see it, or may be laughing with you",
+     "next": "ask: show me how it should be"
+    },
+    {
+     "see": "puts it right and does not laugh",
+     "means": "knows the usual way | does not find it funny, which is fine",
+     "next": "thank child; try another kind of silly"
+    },
+    {
+     "see": "copies you",
+     "means": "may be joining the joke",
+     "next": "do it together, then ask: is this how we always do it?"
+    },
+    {
+     "see": "does not notice",
+     "means": "may be busy, or may not know the usual way",
+     "next": "show the usual way first, then do the wrong one again"
+    }
+   ],
+   "safety": "bowls that do not break; nothing on a face or over a mouth"
+  },
+  {
+   "id": "swap-the-last-word",
+   "can": "word",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "Mary had a little",
+      "word": "lamb"
+     },
+     {
+      "line": "The cow jumped over the",
+      "word": "moon"
+     },
+     {
+      "line": "Humpty Dumpty sat on a",
+      "word": "wall"
+     },
+     {
+      "line": "Old Mother Hubbard went to the",
+      "word": "cupboard"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "an old rhyme | say the line the usual way twice: {line} {word}",
+   "ask": "say the line again and stop before the last word | say: a silly word this time | wait about five seconds | say the whole line with child's word in it",
+   "watch": [
+    {
+     "see": "gives a word that does not belong",
+     "means": "may be making the joke",
+     "next": "ask: what happens then?"
+    },
+    {
+     "see": "gives a word that sounds like {word}",
+     "means": "playing with sounds",
+     "next": "try another word that sounds like it, real or not"
+    },
+    {
+     "see": "says {word}",
+     "means": "knows the rhyme, or missed the change",
+     "next": "say: that is the real one; adult goes first with a sock or a potato"
+    },
+    {
+     "see": "uses a bathroom word",
+     "means": "very funny to many young children",
+     "next": "laugh or not, as you like; say where such words are fine at your home, then ask for another"
+    },
+    {
+     "see": "does not know the rhyme",
+     "means": "it is new to them",
+     "next": "say it a few times on other days, or use a line your child knows"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-wrong-way-round-day",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "rule": [
+      "the dogs take the people for a walk",
+      "everyone wears shoes on their hands",
+      "people say goodbye when they arrive",
+      "the children go to work and the grown-ups go to play"
+     ],
+     "place": [
+      "on our street",
+      "at the store",
+      "at a bus stop"
+     ]
+    }
+   },
+   "materials": "none | paper and crayons if wanted",
+   "setup": "say: it is Wrong Way Round Day, and {rule}",
+   "ask": "ask: what do we see {place}? | take turns to add one thing | nothing is too silly | end with: and the next day it all went back",
+   "watch": [
+    {
+     "see": "adds something new",
+     "means": "own joke",
+     "next": "ask: and what do the others say?"
+    },
+    {
+     "see": "says the same thing as you",
+     "means": "joining in",
+     "next": "say it a bit differently and pass it back"
+    },
+    {
+     "see": "says: no, that is wrong",
+     "means": "knows how it should be",
+     "next": "say: right! only today it is the wrong way round"
+    },
+    {
+     "see": "laughs and wants to hear more",
+     "means": "being the audience is a part too",
+     "next": "go on; leave a gap now and then"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "who-is-laughing",
+   "can": "for-all",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "Fox hid Hen's hat and laughed. Hen looked everywhere. Then she sat down with her head under her wing.",
+      "answer": "Fox did; Hen did not, she hid her head",
+      "then": "what could Fox do now?",
+      "all_means": "it may be funny to your child, and it was to Fox",
+      "all_next": "say: look at Hen; what did she do?",
+      "mean": "may see that Hen did not enjoy it"
+     },
+     {
+      "story": "Duck was waddling along. Goose copied her walk and laughed. Duck stopped and looked at the ground.",
+      "answer": "Goose did; Duck did not, she stopped walking",
+      "then": "what could Goose do now?",
+      "all_means": "it may be funny to your child, and it was to Goose",
+      "all_next": "say: look at Duck; what did she do?",
+      "mean": "may see that Duck did not enjoy it"
+     },
+     {
+      "story": "Bear put a bowl on his own head and marched around. Mouse laughed so much that she fell over. Bear laughed too and did it again.",
+      "answer": "both did: they laughed, and Bear did it again",
+      "then": "what could they do next?",
+      "all_means": "right for this story",
+      "all_next": "ask: how can you tell?",
+      "mean": "may think that laughing at someone is always unkind; here Bear enjoyed it too"
+     },
+     {
+      "story": "Cat told a joke about a fish. Dog laughed. Snail said, \"I do not get it,\" and yawned.",
+      "answer": "Dog did, and perhaps Cat; Snail did not, he yawned",
+      "then": "what could Cat do for Snail?",
+      "all_means": "it may be funny to your child, and it was to Dog",
+      "all_next": "say: listen to Snail; what did he say?",
+      "mean": "may think Snail was left out, which can be so"
+     }
+    ]
+   },
+   "materials": "none | two toys to act it out if wanted",
+   "setup": "tell it once: {story}",
+   "ask": "ask: who thought it was funny? who did not? | then: what in the story tells you? | answer: {answer} | then: {then}",
+   "watch": [
+    {
+     "see": "tells who and gives a clue",
+     "means": "may be watching how a joke lands",
+     "next": "ask: what would you say to them?"
+    },
+    {
+     "see": "says everybody, or says it was funny",
+     "means": "{all_means}",
+     "next": "{all_next}"
+    },
+    {
+     "see": "says who, no clue",
+     "means": "may know it; the clue is harder",
+     "next": "act it out and stop at that part"
+    },
+    {
+     "see": "says somebody is mean",
+     "means": "{mean}",
+     "next": "ask: what shows you that?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "try-it-on-someone",
+   "can": "share",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "kind": [
+      "a sound",
+      "a walk",
+      "a made-up word",
+      "a wrong name for something in the room"
+     ],
+     "who": [
+      "someone in your home",
+      "a soft toy that you speak for",
+      "someone you know, on the phone"
+     ]
+    },
+    "avoid": [
+     {
+      "kind": "a walk",
+      "who": "someone you know, on the phone"
+     },
+     {
+      "kind": "a wrong name for something in the room",
+      "who": "someone you know, on the phone"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "help child choose something silly to share: {kind}",
+   "ask": "child tries it on you first | then on {who} | after: what did they do? | a laugh, a smile or nothing are all fine",
+   "watch": [
+    {
+     "see": "does it, and watches or listens for what the other one does",
+     "means": "sharing a joke takes two",
+     "next": "ask: will you try it on someone else?"
+    },
+    {
+     "see": "does it over and over",
+     "means": "it worked, so once more",
+     "next": "laugh as long as it is funny; then say you are done for now"
+    },
+    {
+     "see": "the other person does not laugh",
+     "means": "people find different things funny",
+     "next": "say: not their kind of funny; what might be?"
+    },
+    {
+     "see": "does not want to",
+     "means": "may be shy",
+     "next": "adult does it; child watches or listens for what the other one does"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "any screen task": "what is funny to a child cannot be marked",
+  "is this joke funny": "taste; never right or wrong",
+  "riddles and words with two meanings": "they need more words than most young children have",
+  "could it really happen": "real-vs-make-believe covers it",
+  "noticing a changed word in a book": "favorite-books covers it"
+ }
+}

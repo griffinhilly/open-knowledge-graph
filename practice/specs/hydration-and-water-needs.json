@@ -1,0 +1,590 @@
+{
+ "topic": "hydration-and-water-needs",
+ "understand": {
+  "balance": "water goes out all day in pee, sweat, breath and poop; drinks and food put it back",
+  "more": "heat, moving a lot, fever, throwing up and diarrhea take more water out",
+  "differ": "no single number is right for everybody | official pages for US children speak of about 5 cups of drinks a day at 4 to 8 and 7 to 8 for older children; more in heat and play",
+  "thirst": "thirst is a real signal: always drink then | when it is hot or you play hard, drink before it comes, in small amounts",
+  "too-much": "very much water in a short time is dangerous; no water contests",
+  "food": "fruit, vegetables, soup and milk bring water too"
+ },
+ "can": {
+  "when": {
+   "claim": "recognize",
+   "does": "tells when the body loses extra water"
+  },
+  "judge": {
+   "claim": "transfer",
+   "does": "decides about drinking in a real scene"
+  },
+  "graph": {
+   "claim": "recognize",
+   "does": "reads and compares amounts on a graph"
+  },
+  "food": {
+   "claim": "explain",
+   "does": "shows that food holds water and where it went"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "plans water for a day out"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "weighs a saying about water"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and ask what it does or where it belongs"
+  },
+  "misses-lost-water": {
+   "looks": "says a losing-water day is an ordinary day, or the other way round",
+   "suggests": "may think only of thirst, not of what goes out",
+   "next": "ask: where does water leave the body here?"
+  },
+  "waits-for-trouble": {
+   "looks": "waits until somebody feels bad",
+   "suggests": "may think drinking is a cure, not a habit",
+   "next": "say: in heat and hard play, small drinks at every break"
+  },
+  "thinks-more-is-always-better": {
+   "looks": "chooses a huge amount",
+   "suggests": "may have heard that water is always healthy",
+   "next": "say: the body can only get rid of so much at once; sip, do not race"
+  },
+  "one-number-for-all": {
+   "looks": "uses one number for everybody",
+   "suggests": "has heard of 8 glasses",
+   "next": "ask: does a small child in the shade need as much as a big one in the sun?"
+  },
+  "picks-a-sweet-drink": {
+   "looks": "chooses soda or a sports drink for ordinary play",
+   "suggests": "advertising says so",
+   "next": "say: water does the job for ordinary play"
+  },
+  "does-not-get-help": {
+   "looks": "leaves an ill person alone or lets them go on",
+   "suggests": "may not know that heat can make a person very ill",
+   "next": "say: hot and confused means emergency number"
+  },
+  "counts-the-lines": {
+   "looks": "gives the number of lines, not of cups",
+   "suggests": "may not have looked at the scale",
+   "next": "ask: how much is one line worth here?"
+  },
+  "adds-instead": {
+   "looks": "adds the two bars",
+   "suggests": "may have missed: how many more",
+   "next": "lay a finger at the top of the smaller bar and count up"
+  },
+  "reads-one-bar": {
+   "looks": "gives the height of one bar",
+   "suggests": "may have stopped halfway",
+   "next": "ask: which two days are we comparing?"
+  },
+  "one-line-off": {
+   "looks": "is one line too high or too low",
+   "suggests": "may have slipped a line",
+   "next": "follow the line across with a ruler"
+  },
+  "reads-the-wrong-bar": {
+   "looks": "gives the number of another bar",
+   "suggests": "may lose track of which bar is asked for",
+   "next": "put a finger on the name first, then go from there to the end of the bar"
+  }
+ },
+ "lines": {
+  "more-water": "does the body need more water than on a quiet day, or about as much?",
+  "more-water.more": "the body loses extra water here, so it needs more than usual",
+  "more-water.usual": "the body loses about as much as on any quiet day, so the usual drinks are enough",
+  "cooler.read": "cups of water taken from the team's jug each day. how many on {a}?",
+  "cooler.more": "cups of water taken from the team's jug each day. how many more on {a} than on {b}?",
+  "water.break": "what is a good idea?",
+  "water.break.why": "in heat and hard play the body loses water fast | small drinks along the way keep up with it",
+  "water.contest": "what do you say?",
+  "water.contest.why": "far too much water in a short time upsets the salt in the blood | it can make a person very ill",
+  "water.cousins": "what can you tell from that?",
+  "water.cousins.why": "size, heat, food and moving all change how much a person needs",
+  "water.tag": "which drink does the job?",
+  "water.tag.why": "for ordinary play water is enough | the other two bring sugar you do not need for this",
+  "water.confused": "what now?",
+  "water.confused.why": "very hot and confused can mean heat stroke, an emergency | someone stays with him, gets him into the shade and cools him with water on the skin | no drink while he is confused",
+  "water.shirt": "where did that water come from?",
+  "water.shirt.why": "sweat is water from the body | as it dries it takes heat along",
+  "water.fog": "what does the fog show?",
+  "water.fog.why": "the air you breathe out carries water | on cold glass it turns into tiny drops",
+  "water.sea": "can sea water help?",
+  "water.sea.why": "to get rid of the salt the body needs more water than you drank",
+  "water.sick": "what now?",
+  "water.sick.why": "a sick person who is hard to wake needs medical help now | no grown-up near: call the emergency number"
+ },
+ "tasks": [
+  {
+   "id": "more-than-usual",
+   "can": "when",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "more-water",
+    "groups": {
+     "more": "more than usual",
+     "usual": "about as usual"
+    },
+    "items": [
+     {
+      "t": "playing soccer on a hot day",
+      "g": "more",
+      "e": {
+       "usual": "misses-lost-water"
+      }
+     },
+     {
+      "t": "a day in bed with a fever",
+      "g": "more",
+      "e": {
+       "usual": "misses-lost-water"
+      }
+     },
+     {
+      "t": "throwing up again and again",
+      "g": "more",
+      "e": {
+       "usual": "misses-lost-water"
+      }
+     },
+     {
+      "t": "having diarrhea",
+      "g": "more",
+      "e": {
+       "usual": "misses-lost-water"
+      }
+     },
+     {
+      "t": "digging in the garden in the summer sun",
+      "g": "more",
+      "e": {
+       "usual": "misses-lost-water"
+      }
+     },
+     {
+      "t": "a long bike ride up a hill",
+      "g": "more",
+      "e": {
+       "usual": "misses-lost-water"
+      }
+     },
+     {
+      "t": "dancing for an hour",
+      "g": "more",
+      "e": {
+       "usual": "misses-lost-water"
+      }
+     },
+     {
+      "t": "reading on the sofa",
+      "g": "usual",
+      "e": {
+       "more": "misses-lost-water"
+      }
+     },
+     {
+      "t": "watching a film about the desert",
+      "g": "usual",
+      "e": {
+       "more": "misses-lost-water"
+      }
+     },
+     {
+      "t": "drawing at a table",
+      "g": "usual",
+      "e": {
+       "more": "misses-lost-water"
+      }
+     },
+     {
+      "t": "a slow card game in the shade",
+      "g": "usual",
+      "e": {
+       "more": "misses-lost-water"
+      }
+     },
+     {
+      "t": "listening to a story about a race",
+      "g": "usual",
+      "e": {
+       "more": "misses-lost-water"
+      }
+     },
+     {
+      "t": "doing homework in a cool room",
+      "g": "usual",
+      "e": {
+       "more": "misses-lost-water"
+      }
+     },
+     {
+      "t": "sitting in a cool bus",
+      "g": "usual",
+      "e": {
+       "more": "misses-lost-water"
+      }
+     },
+     {
+      "t": "running in a long race",
+      "g": "more",
+      "e": {
+       "usual": "misses-lost-water"
+      }
+     },
+     {
+      "t": "raking leaves on a hot afternoon",
+      "g": "more",
+      "e": {
+       "usual": "misses-lost-water"
+      }
+     },
+     {
+      "t": "hiking with a heavy backpack",
+      "g": "more",
+      "e": {
+       "usual": "misses-lost-water"
+      }
+     },
+     {
+      "t": "playing the piano at home",
+      "g": "usual",
+      "e": {
+       "more": "misses-lost-water"
+      }
+     },
+     {
+      "t": "doing a puzzle on the rug",
+      "g": "usual",
+      "e": {
+       "more": "misses-lost-water"
+      }
+     },
+     {
+      "t": "painting a picture of the sun",
+      "g": "usual",
+      "e": {
+       "more": "misses-lost-water"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-would-you-do",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "water",
+    "items": [
+     {
+      "id": "break",
+      "show": "A game on a hot day has gone on for half an hour. Nobody feels thirsty.",
+      "a": "A short drink break now",
+      "no": {
+       "Just play on": "waits-for-trouble",
+       "Everyone empties a big bottle at once": "thinks-more-is-always-better"
+      }
+     },
+     {
+      "id": "contest",
+      "show": "Two friends want to see who can drink the most water.",
+      "a": "No, that can be dangerous",
+      "no": {
+       "Go ahead, water can never harm anyone": "thinks-more-is-always-better",
+       "Yes, if it is cold": "thinks-more-is-always-better"
+      }
+     },
+     {
+      "id": "cousins",
+      "show": "One cousin drinks about five cups a day, the other about eight. Both feel well.",
+      "a": "People need different amounts",
+      "no": {
+       "The first one is ill": "one-number-for-all",
+       "Both should drink exactly eight cups": "one-number-for-all"
+      }
+     },
+     {
+      "id": "tag",
+      "show": "You have played tag for twenty minutes.",
+      "a": "Water",
+      "no": {
+       "A sports drink": "picks-a-sweet-drink",
+       "Soda": "picks-a-sweet-drink"
+      }
+     },
+     {
+      "id": "confused",
+      "show": "At practice in the heat, a friend is very hot and talks in a confused way.",
+      "a": "Get help, call the emergency number",
+      "no": {
+       "Let him walk slowly": "does-not-get-help",
+       "Give him a bottle and leave him in the shade": "does-not-get-help"
+      }
+     },
+     {
+      "id": "shirt",
+      "show": "After the race your shirt is wet. Nobody spilled anything.",
+      "a": "From inside your body",
+      "no": {
+       "From the air": "misses-lost-water",
+       "From the cloth, which melts in the heat": "misses-lost-water"
+      }
+     },
+     {
+      "id": "fog",
+      "show": "You breathe on a cold window and it fogs up.",
+      "a": "Water leaves with every breath",
+      "no": {
+       "The glass is slowly starting to melt away": "misses-lost-water",
+       "Your breath is much dirtier than the window": "misses-lost-water"
+      }
+     },
+     {
+      "id": "sea",
+      "show": "You are on a beach with nothing but the sea to drink from.",
+      "a": "No, the salt takes water from you",
+      "no": {
+       "Yes, water is water wherever it comes from": "misses-lost-water",
+       "Yes, if you drink a lot": "thinks-more-is-always-better"
+      }
+     },
+     {
+      "id": "sick",
+      "show": "Your sister is ill. She cannot keep any drink down and is hard to wake.",
+      "a": "Tell a grown-up at once",
+      "no": {
+       "Let her sleep until the next morning": "does-not-get-help",
+       "Bring her a very big glass of juice": "thinks-more-is-always-better"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-water-jug",
+   "can": "graph",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "barGraph",
+   "params": {
+    "labels": [
+     "Monday",
+     "Tuesday",
+     "Wednesday",
+     "Thursday"
+    ],
+    "keep": true,
+    "scale": [
+     2,
+     5
+    ],
+    "tall": [
+     2,
+     6
+    ],
+    "asks": [
+     "read",
+     "more"
+    ],
+    "line": "cooler"
+   }
+  },
+  {
+   "id": "where-did-the-water-go",
+   "can": "food",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "food": "a thin slice of cucumber and a plain cracker",
+      "time": "the next evening"
+     },
+     {
+      "food": "a thin slice of apple and a dry breakfast flake",
+      "time": "the day after tomorrow"
+     },
+     {
+      "food": "a thin slice of tomato and a piece of hard, dry bread",
+      "time": "the day after tomorrow"
+     }
+    ]
+   },
+   "materials": "{food} | two plates | a piece of paper to draw round them",
+   "setup": "grown-up cuts | lay both on plates, draw round each piece, leave them in an airy place out of reach until {time}",
+   "ask": "ask before: which will change more, and why? | after: draw round them again on the same paper, feel both | ask: where did the water go? what does that tell you about what you eat? | answer: the juicy one shrinks a lot, since most of it was water that went into the air; the dry one changes little; juicy food counts as part of what you drink",
+   "watch": [
+    {
+     "see": "says the water went into the air",
+     "means": "may see that food holds water",
+     "next": "ask: which food at home would shrink the most? which the least?"
+    },
+    {
+     "see": "says somebody ate a bit, or it shrank by itself",
+     "means": "a fair guess",
+     "next": "weigh or draw it earlier the next time, or put a second piece in a closed box"
+    },
+    {
+     "see": "finds mold or fruit flies",
+     "means": "it lay too long or too damp",
+     "next": "throw it away without touching and try a thinner slice in a warmer, airier place"
+    },
+    {
+     "see": "sees little change",
+     "means": "slices too thick or air too damp",
+     "next": "thinner slices, one more day"
+    }
+   ],
+   "safety": "grown-up uses the knife | nobody eats these pieces afterwards | wash hands before and after | leave out foods that anyone is allergic to"
+  },
+  {
+   "id": "plan-the-water",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a team of six",
+      "trip": "a soccer match at noon in July",
+      "idea": "a big jug and a break every 20 minutes or so"
+     },
+     {
+      "who": "a grandmother and a toddler",
+      "trip": "a walk to the market on a warm morning",
+      "idea": "two bottles, a bench in the shade, watery fruit"
+     },
+     {
+      "who": "a class",
+      "trip": "a cold day in the snow",
+      "idea": "drinks here too, since breath and sweat take water out in winter as well; something warm, not hot"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "make a plan for {who}, for {trip}",
+   "ask": "ask: when does the water go out of their bodies? when and how do they put it back? what do you pack? what if the bottle is empty? | then: what would tell you that someone needs help? | things a good plan may hold: {idea}; small drinks at every break; knowing where to fill up; shade; a grown-up who knows",
+   "watch": [
+    {
+     "see": "plans drinks before and during, not only after",
+     "means": "may see water as a balance",
+     "next": "change one thing, such as the weather or the length of the trip. what changes in the plan?"
+    },
+    {
+     "see": "writes one number for everybody",
+     "means": "has heard a rule",
+     "next": "ask: are they all the same size? does each of them move as much?"
+    },
+    {
+     "see": "packs only juice or soda",
+     "means": "likes it",
+     "next": "say: take water for the thirst; the other one can be a treat at lunch"
+    },
+    {
+     "see": "plans to drink it all at the start",
+     "means": "wants to be safe",
+     "next": "say: sips along the way; a big load at once does not stay, and far too much is dangerous"
+    }
+   ],
+   "safety": "a made-up trip, nobody's own drinking is counted or judged | a child whose doctor sets how much to drink follows that | very hot and confused, passes out, or has a seizure: 911 or your emergency number | until help comes: stay, shade or a cool place, cool water on the skin, nothing to drink"
+  },
+  {
+   "id": "is-the-saying-true",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "Everybody needs exactly eight glasses a day",
+      "answer": "water matters, but the amount depends on size, heat, food and how much you move"
+     },
+     {
+      "claim": "Only plain water counts",
+      "answer": "water is the best everyday drink; milk, soup and juicy fruit bring water too"
+     },
+     {
+      "claim": "If you are thirsty, it is already too late",
+      "answer": "thirst is a normal signal, so drink; only in heat and hard play is it wise to drink before you feel it"
+     },
+     {
+      "claim": "The more water, the better",
+      "answer": "enough is good; far too much in a short time is dangerous"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: people often say: \"{claim}\"",
+   "ask": "ask: what is right in it? what is not? how would you say it better? | answer: {answer}",
+   "watch": [
+    {
+     "see": "finds what is right and what is not",
+     "means": "may be able to weigh a claim",
+     "next": "ask: who might like you to believe it?"
+    },
+    {
+     "see": "says true or false and stops",
+     "means": "a start",
+     "next": "ask: true for whom? true when?"
+    },
+    {
+     "see": "says a teacher or coach said so",
+     "means": "trusts them",
+     "next": "say: good people pass on simple rules; the real answer is a little longer"
+    },
+    {
+     "see": "asks about the color of pee",
+     "means": "a useful sign",
+     "next": "say: pale yellow often goes with enough water, dark yellow can mean drink some more; food and vitamins can change it too"
+    }
+   ],
+   "safety": "talk only | nobody holds back a drink from someone who is thirsty"
+  }
+ ],
+ "left_out": {
+  "what water does, sweat and cooling, own cup": "why-we-drink-water and skin-as-an-organ",
+  "counting own cups, weighing before and after sport": "no measuring of children's bodies or intake",
+  "salts in the blood": "later topic"
+ },
+ "sources": [
+  "https://www.healthychildren.org/English/healthy-living/nutrition/Pages/Choose-Water-for-Healthy-Hydration.aspx",
+  "https://www.cdc.gov/healthy-weight-growth/water-healthy-drinks/index.html",
+  "https://www.nemours.org/kidshealth/parents/articles/dehydration.html",
+  "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html",
+  "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+  "https://oceanservice.noaa.gov/facts/drinksw.html",
+  "https://nutritionsource.hsph.harvard.edu/water/ (summary only: thirst, too much water)"
+ ]
+}

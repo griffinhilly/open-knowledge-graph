@@ -1,0 +1,160 @@
+{
+ "title": "Taking away by opening a ten",
+ "intro": "Your child is learning that when there are too few ones, a ten can be opened into ten ones. The number stays the same.",
+ "errors": {
+  "opens-a-ten-too-many": {
+   "means": "Your child may open one more ten than needed.",
+   "next": "Count up from the tens to the number."
+  },
+  "keeps-the-ones-digit": {
+   "means": "Your child may read the digit off the number.",
+   "next": "Build it with strips and ask, \"Where are the missing squares?\""
+  },
+  "opens-a-ten-too-few": {
+   "means": "Your child may have lost a ten on the way.",
+   "next": "Add up what you have and ask, \"Is it the whole number?\""
+  },
+  "repeats-the-number": {
+   "means": "Your child may not see what is asked.",
+   "next": "Lay out the tens first and ask, \"How much is still missing?\""
+  },
+  "smaller-from-larger": {
+   "means": "Your child may not mind which number is taken away.",
+   "next": "Lay out only the first number. Ask, \"Are there enough ones to take away?\""
+  },
+  "forgets-the-broken-ten": {
+   "means": "Your child may have opened a ten and still counted it.",
+   "next": "Cross out the ten that was opened, then count the tens again."
+  },
+  "other-sum": {
+   "means": "Your child may have read past the sign.",
+   "next": "Point to the sign and say aloud what it asks."
+  },
+  "misses-the-slip": {
+   "means": "Your child may not have checked.",
+   "next": "Add the answer to what was taken away."
+  },
+  "takes-one-slip-for-the-other": {
+   "means": "Your child may see that it is wrong, but not why.",
+   "next": "Look at the ones first and ask, \"How did they get there?\""
+  },
+  "sees-a-slip-that-is-not-there": {
+   "means": "Your child may expect a slip every time.",
+   "next": "Add the answer to what was taken away."
+  }
+ },
+ "tasks": {
+  "fewer-tens-more-ones": {
+   "title": "Fewer tens, more ones",
+   "about": "This checks whether your child can tell how many ones a number has when some of its tens are opened."
+  },
+  "take-away-and-open-a-ten": {
+   "title": "Take away",
+   "about": "This checks whether your child can take away when a ten must be opened."
+  },
+  "which-slip-was-it": {
+   "title": "Which slip?",
+   "about": "This checks whether your child can tell which slip was made in a take-away."
+  },
+  "open-a-ten": {
+   "title": "Open a ten",
+   "materials": "Paper strips of ten squares and single squares, blunt scissors, and paper and a pencil.",
+   "setup": "Your child lays out {a} in strips and squares. Lay out only this number, not the one that is taken away.",
+   "say": "Say, \"Give me {b}.\" Ask, \"Do you have enough single squares? What can you do?\" Your child cuts one strip into ten squares. Ask before going on, \"How much is on the table now? Still {a}, or more?\" Then your child gives you {b}, and you put it out of sight. Ask, \"How much is left? Write it.\" Answer: {a} is {t}; {r} are left.",
+   "watch": [
+    {
+     "see": "Cuts a strip and says that it is still {a}.",
+     "means": "Your child may see that only the packing has changed.",
+     "next": "Ask, \"How would you write that with numbers?\""
+    },
+    {
+     "see": "Thinks that there is more now, since there are more pieces.",
+     "means": "Your child may count pieces, not squares.",
+     "next": "Lay the ten squares on a strip."
+    },
+    {
+     "see": "Gives you whole strips and wants change back.",
+     "means": "That is clever, and it works.",
+     "next": "Ask, \"How much change do you need?\""
+    },
+    {
+     "see": "Takes the ones the other way round on paper.",
+     "means": "The hands know it, the numbers do not yet.",
+     "next": "Write each step right after it is done."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Small pieces are a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  },
+  "with-and-without-opening": {
+   "title": "With or without opening",
+   "materials": "Four small paper cards with the digits {d}, one on each, a line under each to show which way up, and paper and a pencil.",
+   "setup": "Lay the cards face up.",
+   "say": "Say, \"Use all four cards to make two numbers with two digits, and take the smaller from the larger. First find one where you do not have to open a ten. Then find one where you must.\" Ask, \"Where do you have to look?\" Work out both and check with plus. Answer: there are many ways, such as {n} with no ten opened and {y} with one.",
+   "watch": [
+    {
+     "see": "Looks only at the ones digits to decide.",
+     "means": "Your child may know when a ten has to be opened.",
+     "next": "Ask, \"Which cards must stand in the ones places then?\""
+    },
+    {
+     "see": "Works out each one to see.",
+     "means": "Your child finds it too, more slowly.",
+     "next": "Ask, \"Could you tell before you work it out?\""
+    },
+    {
+     "see": "Takes the smaller digit from the larger when it gets hard.",
+     "means": "Your child may turn the ones round.",
+     "next": "Check with plus and ask, \"Do you get the first number back?\""
+    },
+    {
+     "see": "Asks for the largest or the smallest answer.",
+     "means": "That is a good new riddle.",
+     "next": "Do it together."
+    }
+   ],
+   "safety": "Paper cards are small pieces, a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  }
+ },
+ "lines": {
+  "look": "Is it right? Tap one. Then tap the check mark.",
+  "look.ok": "One ten became ten ones, leaving one ten fewer.",
+  "look.flip": "The ones were turned round. You take from the first number.",
+  "look.keep": "The opened ten was still counted. That is ten too many.",
+  "other.n43": "How many ones? Tap one. Then tap the check mark.",
+  "other.n43.why": "3 tens are 30. From 30 up to 43 is 13.",
+  "other.n52": "How many ones? Tap one. Then tap the check mark.",
+  "other.n52.why": "4 tens are 40. From 40 up to 52 is 12.",
+  "other.n67": "How many ones? Tap one. Then tap the check mark.",
+  "other.n67.why": "6 tens are 60. From 60 up to 67 is 7.",
+  "other.n81": "How many ones? Tap one. Then tap the check mark.",
+  "other.n81.why": "7 tens are 70. From 70 up to 81 is 11.",
+  "other.n34": "How many ones? Tap one. Then tap the check mark.",
+  "other.n34.why": "2 tens are 20. From 20 up to 34 is 14.",
+  "other.n90": "How many ones? Tap one. Then tap the check mark.",
+  "other.n90.why": "8 tens are 80. From 80 up to 90 is 10.",
+  "other.n75": "How many ones? Tap one. Then tap the check mark.",
+  "other.n75.why": "7 tens are 70. From 70 up to 75 is 5.",
+  "other.n28": "How many ones? Tap one. Then tap the check mark.",
+  "other.n28.why": "1 ten is 10. From 10 up to 28 is 18.",
+  "other.n46": "How many ones? Tap one. Then tap the check mark.",
+  "other.n46.why": "2 tens are 20. From 20 up to 46 is 26.",
+  "other.n59": "How many ones? Tap one. Then tap the check mark.",
+  "other.n59.why": "4 tens are 40. From 40 up to 59 is 19.",
+  "other.n62": "How many ones? Tap one. Then tap the check mark.",
+  "other.n62.why": "6 tens are 60. From 60 up to 62 is 2.",
+  "other.n37": "How many ones? Tap one. Then tap the check mark.",
+  "other.n37.why": "1 ten is 10. From 10 up to 37 is 27.",
+  "other.n50": "How many ones? Tap one. Then tap the check mark.",
+  "other.n50.why": "4 tens are 40. From 40 up to 50 is 10.",
+  "other.n85": "How many ones? Tap one. Then tap the check mark.",
+  "other.n85.why": "6 tens are 60. From 60 up to 85 is 25.",
+  "other.n72": "How many ones? Tap one. Then tap the check mark.",
+  "other.n72.why": "5 tens are 50. From 50 up to 72 is 22.",
+  "other.n94": "How many ones? Tap one. Then tap the check mark.",
+  "other.n94.why": "7 tens are 70. From 70 up to 94 is 24.",
+  "other.n63": "How many ones? Tap one. Then tap the check mark.",
+  "other.n63.why": "3 tens are 30. From 30 up to 63 is 33.",
+  "other.n58": "How many ones? Tap one. Then tap the check mark.",
+  "other.n58.why": "3 tens are 30. From 30 up to 58 is 28."
+ }
+}

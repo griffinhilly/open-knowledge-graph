@@ -1,0 +1,196 @@
+{
+ "title": "Heavier, lighter or the same",
+ "intro": "Weight is felt in the hands or shown by a balance, where the heavier side goes down and level means about the same. It cannot be seen: a big thing can be light and a small thing heavy.",
+ "errors": {},
+ "tasks": {
+  "big-or-heavy": {
+   "title": "Big or heavy",
+   "materials": "You need {light} and {heavy}.",
+   "setup": "Put both on the floor before your child lifts them. For you to know: the heavier one is {heavy}, the lighter one is {light}, and {truth}. Mix these pairs over the days, so small does not come to mean heavy.",
+   "say": "\"Which do you think is {word}? Why?\" Then your child holds one in each hand. Ask, \"Which is {word} now?\" Then ask, \"And which is {other}?\"",
+   "watch": [
+    {
+     "see": "Answers by the feel after holding, even if the first guess was different.",
+     "means": "Your child trusts their hands over the look.",
+     "next": "Ask why the guess and the hands did not agree, or did."
+    },
+    {
+     "see": "After holding, says the bigger one is heavier.",
+     "means": "{size}",
+     "next": "{sizenext}"
+    },
+    {
+     "see": "Is right for heavier and mixed up for lighter.",
+     "means": "The word lighter may be the hard part.",
+     "next": "Use both words in one turn while pointing."
+    },
+    {
+     "see": "Asks to hold them before guessing.",
+     "means": "Your child may know that looking is not enough.",
+     "next": "Ask why holding helps."
+    }
+   ],
+   "safety": "Use nothing heavier than your child lifts easily. Sit on the floor, because dropped things hurt toes. Check that any can has no sharp edges.",
+   "values": {
+    "size may still rule": "Size may still rule.",
+    "swap hands, close eyes, hold again": "Swap hands, close eyes and hold again.",
+    "right this time, but it could be size or feel": "That is right this time, but it could be size or feel.",
+    "ask how they know; another day, use a pair where the smaller one is heavier": "Ask how your child knows. Another day, use a pair where the smaller one is heavier.",
+    "a full bottle of water, lid tight": "a full bottle of water with the lid on tight",
+    "a paper bag, blown up and folded shut": "a blown-up paper bag folded shut"
+   }
+  },
+  "look-alike-bags": {
+   "title": "Look-alike bags",
+   "materials": "Two matching cloth bags or pillowcases. Also {in1} and {in2}.",
+   "setup": "Out of your child's sight, put {in1} in one bag and {in2} in the other. Puff both out to look alike and close the tops. For you to know: {truth}.",
+   "say": "\"What can you tell me by looking?\" Then your child lifts both. Ask, \"Heavier, lighter, or about the same?\" Then open the bags.",
+   "watch": [
+    {
+     "see": "Lifts, compares and answers to match the feel.",
+     "means": "Your child may be using felt weight.",
+     "next": "Swap the bags behind your back and try again."
+    },
+    {
+     "see": "Names one bag as heavier just from the look.",
+     "means": "Your child may expect to see weight.",
+     "next": "Ask what their hands say."
+    },
+    {
+     "see": "Says you cannot tell by looking, or talks only about size or color.",
+     "means": "That is a good answer to the first question.",
+     "next": "Lift and find out."
+    },
+    {
+     "see": "{miss}",
+     "means": "{missmeans}",
+     "next": "{missnext}"
+    },
+    {
+     "see": "Lifts one only.",
+     "means": "Your child may not see that it takes two to compare.",
+     "next": "Put one in each hand at the same time."
+    }
+   ],
+   "safety": "Use nothing heavier than your child lifts easily. Sit on the floor, because dropped things hurt toes. Use cloth or paper bags only, never plastic, because of suffocation risk. No bag goes over a head.",
+   "values": {
+    "says they are about the same": "Says they are about the same.",
+    "says one is heavier": "Says one is heavier.",
+    "may have held them one after the other, or not know the words yet": "Your child may have held them one after the other, or may not know the words yet.",
+    "may expect that one must always be heavier": "Your child may expect that one must always be heavier.",
+    "one bag in each hand at the same time, say which arm is pulled down": "Put one bag in each hand at the same time and say which arm is pulled down.",
+    "take the two bars out, one in each hand, say about the same": "Take the two bars out, put one in each hand and say, \"About the same.\""
+   }
+  },
+  "heavier-than-this": {
+   "title": "Heavier than this",
+   "materials": "You need {ref}.",
+   "setup": "Play this {place}. Your child holds {ref} first. Many answers are right.",
+   "say": "\"Find something {word} than {ref}.\" Then ask, \"How do you know?\"",
+   "watch": [
+    {
+     "see": "Lifts things and compares them with {ref}.",
+     "means": "Your child uses hands as well as eyes.",
+     "next": "Find something bigger than {ref} but lighter."
+    },
+    {
+     "see": "Picks by size without lifting.",
+     "means": "Size may stand for weight.",
+     "next": "Put it in your child's other hand and ask again."
+    },
+    {
+     "see": "{wrong}",
+     "means": "{wrongmeans}",
+     "next": "Hold it and {ref}, one in each hand, and name each one lighter or heavier."
+    },
+    {
+     "see": "Brings a favorite thing.",
+     "means": "Your child may be playing, and that is fine.",
+     "next": "Compare it with {ref} together."
+    }
+   ],
+   "safety": "Small things are a choking risk for a child under 3 or one who mouths things. Keep coins, small batteries and small toy parts out of reach. Use nothing heavier than your child lifts easily. Sit on the floor, because dropped things hurt toes. Show which shelves are allowed, with no glass, knives, cleaning products or medicines. No pulling things down from high up.",
+   "values": {
+    "brings something lighter": "Brings something lighter.",
+    "brings something heavier": "Brings something heavier.",
+    "may have gone by size, or mixed up the two words": "Your child may have gone by size, or mixed up the two words.",
+    "lighter may be the harder word": "Lighter may be the harder word."
+   }
+  },
+  "hanger-balance": {
+   "title": "Coat hanger balance",
+   "materials": "A clothes hanger with a notch or clip at each end, two matching small paper or cloth bags with handles, and a hook or rail it can swing from. Also {one} and {two}.",
+   "setup": "Hang the hanger with an empty bag at each end and check that it is level. For you to know: with {one} on one side and {two} on the other, {result}.",
+   "say": "Your child holds {one} and {two} first. Ask, \"What will the hanger do?\" Your child puts one in each bag and lets go. Ask, \"What is it telling us?\"",
+   "watch": [
+    {
+     "see": "Says the heavier side goes down, or level means about the same.",
+     "means": "Your child links the balance to what their hands felt.",
+     "next": "Choose two things that are hard to tell apart by hand."
+    },
+    {
+     "see": "{guess}",
+     "means": "{guessmeans}",
+     "next": "{guessnext}"
+    },
+    {
+     "see": "Thinks the higher side is heavier.",
+     "means": "Your child may read up as more. Reading a balance is its own skill.",
+     "next": "Be the balance: arms out, and the heavier arm sinks."
+    },
+    {
+     "see": "Enjoys the swinging only.",
+     "means": "Finding out how it moves comes first.",
+     "next": "Press one side down and say, \"That is what heavy does.\""
+    }
+   ],
+   "safety": "You hang the hanger, low and away from faces, because the hook is a risk to eyes. No cords or strings around necks. Use cloth or paper bags only, never plastic.",
+   "values": {
+    "another bar of the same soap": "a second bar of the same soap",
+    "says the orange side will go down because it is bigger": "Says the orange side will go down because it is bigger.",
+    "says the paper side will go down because it is bigger": "Says the paper side will go down because it is bigger.",
+    "says one side must go down": "Says one side must go down.",
+    "right, but size is not the reason": "That is right, but size is not the reason.",
+    "size may stand for weight": "Size may stand for weight.",
+    "may expect that one must always be heavier": "Your child may expect that one must always be heavier.",
+    "hold both again: which one pulls the arm down more?": "Hold both again and ask which one pulls the arm down more.",
+    "hold both again, then look at the hanger": "Hold both again, then look at the hanger.",
+    "change the two bars over, look again": "Change the two bars over and look again."
+   }
+  },
+  "light-to-heavy": {
+   "title": "Lightest to heaviest",
+   "materials": "You need {x}, {y} and {z}.",
+   "setup": "Mix the three things up on the floor. For you to know, from light to heavy: {x}, {y}, {z}.",
+   "say": "\"Put them in order, lightest to heaviest.\" Let your child lift as often as they like. Then ask, \"How did you find out?\"",
+   "watch": [
+    {
+     "see": "Lifts them two at a time and ends in the right order.",
+     "means": "Your child may have a plan for comparing.",
+     "next": "Add a fourth thing."
+    },
+    {
+     "see": "Orders them by size.",
+     "means": "Size may stand for weight.",
+     "next": "Hold the biggest and the smallest, one in each hand."
+    },
+    {
+     "see": "Finds the heaviest and is unsure about the other two.",
+     "means": "It is a step on the way.",
+     "next": "Put the heaviest aside and compare the two left."
+    },
+    {
+     "see": "Lifts each once and guesses.",
+     "means": "A feel may be hard to remember.",
+     "next": "Always hold two at the same time."
+    }
+   ],
+   "safety": "Use nothing heavier than your child lifts easily. Sit on the floor, because dropped things hurt toes.",
+   "values": {
+    "a full bottle of water, lid tight": "a full bottle of water with the lid on tight",
+    "a bag of rice, about 2 pounds": "a bag of rice of about 2 pounds",
+    "a full can of soup or beans, about 15 ounces": "a full can of soup or beans of about 15 ounces"
+   }
+  }
+ }
+}

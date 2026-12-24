@@ -1,0 +1,159 @@
+{
+ "title": "Tall tales",
+ "intro": "Your child is learning that a tall tale is told as if it were true and stretched until it cannot be. Teller and listener share the joke.",
+ "errors": {
+  "rare-is-impossible": {
+   "means": "Your child may go by what they have seen. Children often take unlikely to mean impossible.",
+   "next": "Ask, \"Is it only rare, or could it never be?\" Look it up."
+  },
+  "magic-for-stretch": {
+   "means": "Your child may put all impossible things in one pile.",
+   "next": "Ask, \"Is there a spell or magic thing? Or is something real made much too big?\""
+  },
+  "stretch-for-magic": {
+   "means": "Your child may put all impossible things in one pile.",
+   "next": "Ask, \"What did it, a spell or a very big somebody?\""
+  },
+  "takes-it-as-true": {
+   "means": "Your child may have been caught by the serious telling.",
+   "next": "Ask, \"What would really happen?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be settling on the first one that seems to fit.",
+   "next": "Read all three, then try each one before choosing."
+  },
+  "does-not-know-it-yet": {
+   "means": "The idea may be new, or it may be a guess.",
+   "next": "Read the clue again and say in your own words what it tells."
+  }
+ },
+ "tasks": {
+  "rare-stretched-or-magic": {
+   "title": "Rare, stretched or magic",
+   "about": "Your child tells a rare true thing from a stretched line and from magic."
+  },
+  "what-does-it-show": {
+   "title": "What does it show",
+   "about": "Your child says what a stretch tells about the hero."
+  },
+  "make-it-taller": {
+   "title": "Make it taller",
+   "materials": "Nothing needed.",
+   "setup": "Sit facing each other, very serious. Whoever smiles may go on.",
+   "say": "You say, \"{start}\" Your child makes it bigger: \"So ... that ...\" Take turns, each a little taller. One idea: {eg}. Tricks are an exact number, a place or \"I saw it myself.\" Last, ask, \"What was the true thing we started from?\"",
+   "watch": [
+    {
+     "see": "Stretches the true thing and keeps a serious face.",
+     "means": "Your child may have the trick of the tall tale.",
+     "next": "Your child starts with a true thing from today."
+    },
+    {
+     "see": "Brings in a spell or a wizard.",
+     "means": "A fairy tale has walked in, and that is fun too.",
+     "next": "Ask, \"Can you do it without magic, only by making it bigger?\""
+    },
+    {
+     "see": "Says something that could happen.",
+     "means": "It is not tall enough yet.",
+     "next": "Ask, \"And what if it were a hundred times more?\""
+    },
+    {
+     "see": "Laughs halfway.",
+     "means": "Laughing is the point.",
+     "next": "Laugh too, and start again."
+    }
+   ]
+  },
+  "what-is-under-it": {
+   "title": "What is under it",
+   "materials": "Nothing needed.",
+   "setup": "Read this aloud with a serious face: {tale}",
+   "say": "\"Where did you first notice? What could be true?\" Here: {real}. \"What do the tellers seem to admire?\" One view: {admire}. \"Does it explain how something came to be?\" Here: {nature}. Then ask, \"Is the teller lying? What is the difference?\"",
+   "watch": [
+    {
+     "see": "Says the teller wants us to notice.",
+     "means": "Your child may see that it is a shared joke.",
+     "next": "Your child tells it to somebody else with a serious face."
+    },
+    {
+     "see": "Says it is a lie.",
+     "means": "That is half right, since it is not true.",
+     "next": "Ask, \"Does a liar want to be found out?\""
+    },
+    {
+     "see": "Believes a part of it.",
+     "means": "The serious face works.",
+     "next": "Ask, \"How could we find out if that can happen?\""
+    },
+    {
+     "see": "Admires something else in the hero.",
+     "means": "Any quality that the tale shows is right.",
+     "next": "Ask, \"Which sentence shows it?\""
+    }
+   ],
+   "values": {
+    "nothing; it is about a person": "nothing, because it is about a person"
+   }
+  },
+  "hero-or-real": {
+   "title": "Hero or real",
+   "materials": "A library, or a trusted site with you beside your child.",
+   "setup": "Say, \"People tell this about {who}: {tall}.\"",
+   "say": "\"What would you want to know? Where could we find out if {who} was a real person?\" Look together. What is known: {known}. Ask, \"Which part did tellers stretch? Why this person? How sure can we be, and how do the sources know?\"",
+   "watch": [
+    {
+     "see": "Asks how anybody knows.",
+     "means": "Your child may be thinking like a historian.",
+     "next": "Look for something from that time, such as a letter, a list or a newspaper."
+    },
+    {
+     "see": "Says a real person means a true story.",
+     "means": "The two get mixed.",
+     "next": "Ask, \"Could people make up things about you?\""
+    },
+    {
+     "see": "Finds sources that disagree.",
+     "means": "That is common with old heroes.",
+     "next": "Write down what all of them agree on."
+    },
+    {
+     "see": "Asks why John Henry had to die.",
+     "means": "It is a sad and serious song. Many real workers did die in the tunnels.",
+     "next": "Say so plainly. Ask what the song wants us to remember."
+    }
+   ],
+   "safety": "Stay beside your child for anything online.",
+   "values": {
+    "a hero of songs about the men, many of them Black, who drilled railroad tunnels by hand; there may have been a real John Henry, and historians do not agree who and where": "he is a hero of songs about the men, many of them Black, who drilled railroad tunnels by hand. There may have been a real John Henry, and historians do not agree who and where",
+    "thought up by a writer, Edward O’Reilly, and printed as if cowboys had long told it": "he was thought up by a writer, Edward O’Reilly, and printed as if cowboys had long told it",
+    "that one man with a hammer beat a steam drill; in the songs he wins, and dies from the work": "that one man with a hammer beat a steam drill, and in the songs he wins and dies from the work",
+    "a real man, a hunter and soldier from Tennessee who was elected to Congress": "he was a real man, a hunter and soldier from Tennessee who was elected to Congress",
+    "a real man named John Chapman, who started apple nurseries in what was then the West": "he was a real man named John Chapman, who started apple nurseries in what was then the West"
+   }
+  }
+ },
+ "lines": {
+  "sortit": "Which kind of line is this? Tap one. Then tap the check mark.",
+  "sortit.r": "It is unusual, but things like this do happen.",
+  "sortit.t": "It starts from something real and stretches it far too big.",
+  "sortit.m": "A spell, a wish, a spirit or a magic thing does it.",
+  "shows": "The teller stretches one thing about the hero. Which one? Tap one. Then tap the check mark.",
+  "shows.why": "Nobody can really do this. What would a person need lots of?",
+  "shows.wait": "Stones never hatch. He would wait longer than anybody can.",
+  "shows.sad": "It takes a sea of tears to float a boat. She was that sad.",
+  "shows.kind": "He gives away even his shadow. Nobody can give more than that.",
+  "shows.strong": "Tracks are steel. Only huge strength could bend them.",
+  "shows.fast": "She is quicker than the dark. Nobody is that fast.",
+  "shows.tall": "A tower is high, and she is higher still.",
+  "shows.hunger": "A whole harvest does not fill him. That is a giant hunger.",
+  "shows.eyes": "Nobody can see an ant from a mile away. His eyes are that sharp.",
+  "shows.voice": "Even her whisper shakes windows. Think of her shout.",
+  "shows.brave": "Others run from a tornado. He gives it orders.",
+  "shows.sleep": "Cold, water and noise do not wake her. That is very deep sleep.",
+  "shows.talk": "Beards take weeks to grow, and he is still talking."
+ }
+}

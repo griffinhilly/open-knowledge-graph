@@ -1,0 +1,554 @@
+{
+ "topic": "what-is-a-file",
+ "understand": {
+  "what": "a file is one stored thing with a name: a letter, a photo, a song",
+  "end": "the ending after the last dot tells the kind; the name before it is your choice",
+  "close": "closing puts it away; the stored file stays",
+  "save": "only what has been saved is in the file; some programs save by themselves",
+  "window": "the window is not the file; it only shows it"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells the kind of a file by its ending"
+  },
+  "still": {
+   "claim": "transfer",
+   "does": "says what is in the file after an event"
+  },
+  "thing": {
+   "claim": "explain",
+   "does": "tells a file from a window, a folder and a program"
+  },
+  "rename": {
+   "claim": "produce",
+   "does": "renames a file and shows that the inside stays"
+  },
+  "find": {
+   "claim": "produce",
+   "does": "finds four kinds of files on a device"
+  }
+ },
+ "errors": {
+  "goes-by-the-name": {
+   "looks": "goes by the word in the name",
+   "suggests": "the word is easier to read than the ending",
+   "next": "cover the name and look only at the end"
+  },
+  "takes-the-first-ending": {
+   "looks": "takes an ending in the middle",
+   "suggests": "two dots confuse",
+   "next": "say: only the last one counts"
+  },
+  "close-means-gone": {
+   "looks": "thinks that closing erases it",
+   "suggests": "it vanishes from sight",
+   "next": "close it, open it again"
+  },
+  "typed-means-saved": {
+   "looks": "thinks that everything typed is in the file",
+   "suggests": "some programs do save by themselves",
+   "next": "ask: did it say saved?"
+  },
+  "name-changes-the-inside": {
+   "looks": "thinks that a new name changes what is inside",
+   "suggests": "name and thing feel like one",
+   "next": "rename it, open it, look"
+  },
+  "window-is-the-file": {
+   "looks": "takes the window for the file",
+   "suggests": "one sees them only together",
+   "next": "open the same file twice in turn: where does it live in between?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "another-guess": {
+   "looks": "picks something that does not fit",
+   "suggests": "may be a guess",
+   "next": "read it again together: which words matter?"
+  }
+ },
+ "lines": {
+  "kind": "what is in this file?",
+  "kind.pic": "jpg, png and gif stand for pictures",
+  "kind.snd": "mp3, wav and m4a stand for sound",
+  "kind.txt": "txt, docx and pdf mostly hold writing",
+  "kind.vid": "mp4 and mov stand for video",
+  "then.close": "where is the letter?",
+  "then.close.why": "closing only puts it away",
+  "then.typed": "the program does not save by itself. what is in the file?",
+  "then.typed.why": "only what was saved is in the file",
+  "then.name": "what is inside after that?",
+  "then.name.why": "a name is a label",
+  "then.off": "the letter was saved. where is it in the morning?",
+  "then.off.why": "saved files stay without power",
+  "then.end": "what have you got?",
+  "then.end.why": "a new ending does not make a new kind; the inside is still the photo",
+  "then.same": "what will the computer do?",
+  "then.same.why": "one folder cannot hold two files with exactly the same name; replace means that the old one is gone, so press Cancel and choose another name",
+  "then.auto": "what is in the file?",
+  "then.auto.why": "it said saved, so it is in",
+  "then.open": "how many letters are stored?",
+  "then.open.why": "the window shows it; the file is one",
+  "then.program": "what must you do to look at it?",
+  "then.program.why": "a file needs a program that can show its kind",
+  "kind.last": "only the ending after the last dot counts"
+ },
+ "tasks": [
+  {
+   "id": "what-kind-of-file",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "sortInto",
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "pic": "a picture",
+     "snd": "a sound",
+     "txt": "writing",
+     "vid": "a video"
+    },
+    "items": [
+     {
+      "t": "song.jpg",
+      "g": "pic",
+      "e": {
+       "snd": "goes-by-the-name"
+      }
+     },
+     {
+      "t": "film-poster.png",
+      "g": "pic",
+      "e": {
+       "vid": "goes-by-the-name"
+      }
+     },
+     {
+      "t": "my letter.jpg",
+      "g": "pic",
+      "e": {
+       "txt": "goes-by-the-name"
+      }
+     },
+     {
+      "t": "dog.png",
+      "g": "pic"
+     },
+     {
+      "t": "beach.jpg",
+      "g": "pic"
+     },
+     {
+      "t": "story.mp3.png",
+      "g": "pic",
+      "e": {
+       "snd": "takes-the-first-ending"
+      },
+      "w": "last"
+     },
+     {
+      "t": "photo-story.mp3",
+      "g": "snd",
+      "e": {
+       "pic": "goes-by-the-name"
+      }
+     },
+     {
+      "t": "film music.mp3",
+      "g": "snd",
+      "e": {
+       "vid": "goes-by-the-name"
+      }
+     },
+     {
+      "t": "book-read-aloud.m4a",
+      "g": "snd",
+      "e": {
+       "txt": "goes-by-the-name"
+      }
+     },
+     {
+      "t": "rain.wav",
+      "g": "snd"
+     },
+     {
+      "t": "drum.mp3",
+      "g": "snd"
+     },
+     {
+      "t": "letter.txt.mp3",
+      "g": "snd",
+      "e": {
+       "txt": "takes-the-first-ending"
+      },
+      "w": "last"
+     },
+     {
+      "t": "song words.txt",
+      "g": "txt",
+      "e": {
+       "snd": "goes-by-the-name"
+      }
+     },
+     {
+      "t": "about my photo.docx",
+      "g": "txt",
+      "e": {
+       "pic": "goes-by-the-name"
+      }
+     },
+     {
+      "t": "video-ideas.txt",
+      "g": "txt",
+      "e": {
+       "vid": "goes-by-the-name"
+      }
+     },
+     {
+      "t": "list.txt",
+      "g": "txt"
+     },
+     {
+      "t": "report.docx",
+      "g": "txt"
+     },
+     {
+      "t": "beach.jpg.txt",
+      "g": "txt",
+      "e": {
+       "pic": "takes-the-first-ending"
+      },
+      "w": "last"
+     },
+     {
+      "t": "photo day.mp4",
+      "g": "vid",
+      "e": {
+       "pic": "goes-by-the-name"
+      }
+     },
+     {
+      "t": "my song.mp4",
+      "g": "vid",
+      "e": {
+       "snd": "goes-by-the-name"
+      }
+     },
+     {
+      "t": "letter-to-you.mov",
+      "g": "vid",
+      "e": {
+       "txt": "goes-by-the-name"
+      }
+     },
+     {
+      "t": "goal.mp4",
+      "g": "vid"
+     },
+     {
+      "t": "waves.mov",
+      "g": "vid"
+     },
+     {
+      "t": "dog.png.mp4",
+      "g": "vid",
+      "e": {
+       "pic": "takes-the-first-ending"
+      },
+      "w": "last"
+     }
+    ],
+    "silent": true
+   }
+  },
+  {
+   "id": "what-is-in-it-now",
+   "can": "still",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "then",
+    "items": [
+     {
+      "id": "close",
+      "show": "You saved a letter. Then you closed its window.",
+      "a": "still stored",
+      "no": {
+       "erased": "close-means-gone",
+       "in the window, which waits somewhere": "window-is-the-file"
+      }
+     },
+     {
+      "id": "typed",
+      "show": "You saved: I have a dog. Then you typed: and a cat. You closed without saving.",
+      "a": "I have a dog",
+      "no": {
+       "I have a dog and a cat": "typed-means-saved",
+       "nothing": "close-means-gone"
+      }
+     },
+     {
+      "id": "name",
+      "show": "A file is called trip.txt. It holds: we saw a whale. You rename it to sea.txt.",
+      "a": "we saw a whale",
+      "no": {
+       "we saw the sea, as the name says": "name-changes-the-inside",
+       "nothing": "name-changes-the-inside"
+      }
+     },
+     {
+      "id": "off",
+      "show": "You save a letter and shut the computer down for the night.",
+      "a": "where you saved it",
+      "no": {
+       "gone, the power was off": "close-means-gone",
+       "in the window, just as you left it": "window-is-the-file"
+      }
+     },
+     {
+      "id": "end",
+      "show": "You rename whale.jpg to whale.mp3.",
+      "a": "a photo with a wrong ending",
+      "no": {
+       "a song about a whale, made from it": "name-changes-the-inside",
+       "an empty file": "name-changes-the-inside"
+      }
+     },
+     {
+      "id": "same",
+      "show": "In a folder lies list.txt. You save another file there with exactly the same name.",
+      "a": "ask before it replaces the old one",
+      "no": {
+       "keep both under exactly the same name": "another-guess",
+       "mix both": "another-guess"
+      }
+     },
+     {
+      "id": "auto",
+      "show": "You write in a program that saves by itself. At the top it says: saved. You close it.",
+      "a": "all that you wrote",
+      "no": {
+       "nothing, you never pressed save": "close-means-gone",
+       "only the first line": "another-guess"
+      }
+     },
+     {
+      "id": "open",
+      "show": "You open the file letter.docx, close it, and open it once more.",
+      "a": "one",
+      "no": {
+       "two": "window-is-the-file",
+       "none, the last time used it up": "close-means-gone"
+      }
+     },
+     {
+      "id": "program",
+      "show": "A file ends in .mp4. Your writing program cannot show it.",
+      "a": "open it with a video program",
+      "no": {
+       "rename it so that it ends in .txt": "name-changes-the-inside",
+       "erase it": "another-guess"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-name-another-name",
+   "can": "rename",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sys": "Windows",
+      "way": "click the file once, press F2, type the new name, press Enter",
+      "note": "the ending may be hidden: in File Explorer choose View, Show, File name extensions"
+     },
+     {
+      "sys": "a Mac",
+      "way": "click the file once, press Return, type the new name, press Return",
+      "note": "the ending may be hidden; the settings of Finder can show it"
+     },
+     {
+      "sys": "a Chromebook",
+      "way": "open Files, right-click the file, Rename",
+      "note": "the ending is shown"
+     }
+    ]
+   },
+   "materials": "a computer with {sys} | a practice file with one line of writing",
+   "setup": "{note} | open the practice file, read the line, close it",
+   "ask": "bet: what will be inside after a new name? | learner changes only the name, not the ending: {way} | opens it and looks | ask: what has changed, what has not? | ask: what happens to the ending, and why do we leave it alone?",
+   "watch": [
+    {
+     "see": "changes the name and keeps the ending",
+     "means": "may see two parts of the name",
+     "next": "ask: which part is for you, which for the computer?"
+    },
+    {
+     "see": "takes the ending away too",
+     "means": "easy to do",
+     "next": "the computer may warn; press undo or type the ending again: nothing inside is lost"
+    },
+    {
+     "see": "thinks it is now a second file",
+     "means": "a new name looks like a new thing",
+     "next": "count the files in the folder"
+    },
+    {
+     "see": "the file is open and cannot be renamed",
+     "means": "some programs hold it",
+     "next": "close it first"
+    }
+   ],
+   "safety": "practice files only | a child uses only a machine and an account that a grown-up has allowed; a grown-up decides about settings"
+  },
+  {
+   "id": "find-four-kinds",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "kind": "a picture",
+      "ends": "jpg, png, or heic on some phones"
+     },
+     {
+      "kind": "some writing",
+      "ends": "txt, docx or pdf"
+     },
+     {
+      "kind": "a sound",
+      "ends": "mp3, wav or m4a; if there is none, record one second of sound"
+     },
+     {
+      "kind": "a video",
+      "ends": "mp4 or mov"
+     }
+    ]
+   },
+   "materials": "a computer or phone, with its owner",
+   "setup": "start in the program for files: File Explorer on Windows, Finder on a Mac, Files on a Chromebook or a phone; on a phone the pictures are in Photos",
+   "ask": "learner finds {kind} | open it, then close it, then find it again | ask: what is its name? which ending? | look for one of these endings: {ends} | ask: where was it while it was closed?",
+   "watch": [
+    {
+     "see": "finds it again without help after closing",
+     "means": "may know that the file has a place",
+     "next": "ask: and after a restart?"
+    },
+    {
+     "see": "finds a sign, but no ending",
+     "means": "endings are often hidden",
+     "next": "right-click it for its details; on a phone it may not be shown"
+    },
+    {
+     "see": "opens a program instead",
+     "means": "the signs look alike",
+     "next": "ask: which thing did you make yourself with it?"
+    },
+    {
+     "see": "says: it is in the program",
+     "means": "many people think so, and on phones it looks so",
+     "next": "search for its name in the program for files"
+    }
+   ],
+   "safety": "a child uses only a machine and an account that a grown-up has allowed; a grown-up decides about settings | look only at files that the owner is glad to show"
+  },
+  {
+   "id": "is-this-a-file",
+   "can": "thing",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "the photo beach.jpg on the desktop",
+      "view": "yes, a file"
+     },
+     {
+      "thing": "the window in which you see the photo",
+      "view": "no; the window only shows it"
+     },
+     {
+      "thing": "the folder Holiday with ten photos in it",
+      "view": "no; a folder holds files"
+     },
+     {
+      "thing": "the song that plays from a website",
+      "view": "not on your computer as a file of yours; it comes over the internet while you listen"
+     },
+     {
+      "thing": "a letter that you have typed and never saved",
+      "view": "not yet; in a program that saves by itself, yes"
+     },
+     {
+      "thing": "the photo program itself",
+      "view": "it is a program; it is made of files too, but not of yours, and we leave them alone"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "say: is this a file? {thing}",
+   "ask": "learner says yes, no or not yet, and why | one view: {view} | ask: how could you check that on a real computer? | then learner explains to somebody who never used a computer what a file is, without the word file",
+   "watch": [
+    {
+     "see": "asks whether it was saved",
+     "means": "may have the main idea",
+     "next": "ask: how can you see it?"
+    },
+    {
+     "see": "says: everything on the screen is a file",
+     "means": "a fair first idea",
+     "next": "close the window: what is left?"
+    },
+    {
+     "see": "explains with paper and drawers",
+     "means": "a good picture",
+     "next": "ask: where does the picture stop being true? on a computer, copies cost nothing"
+    },
+    {
+     "see": "says: the song is in the phone",
+     "means": "some programs do store songs",
+     "next": "turn the Wi-Fi and mobile data off: does it still play?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "all the endings": "file-types-and-extensions",
+  "places and paths": "file-system-basics",
+  "folders": "what-is-a-folder",
+  "ways to save": "saving-and-opening-files"
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/windows/common-file-name-extensions-in-windows-da4a4430-8e76-89c5-59f7-1cdbbc75cb01",
+  "https://support.apple.com/guide/mac-help/mchlp1093/mac",
+  "renaming on Windows, Mac and Chromebook, and what other endings mean: from memory"
+ ]
+}

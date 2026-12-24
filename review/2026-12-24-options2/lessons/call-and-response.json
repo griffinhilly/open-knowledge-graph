@@ -1,0 +1,17 @@
+{
+ "id": "call-and-response",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"A phone call\", \"A sound or phrase that someone starts with\", \"The last part of a song\", \"A loud noise\"]",
+   "new": "  options: [\"A phone call\", \"The part that someone starts with\", \"The very last part of a song\", \"A loud noise\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"Stay quiet and listen\", \"Copy or answer what was just played or sung\", \"Sing a different song\", \"Clap as loudly as you can\"]",
+   "new": "  options: [\"Stay quiet and listen\", \"Copy it or answer it\", \"Sing a different song\", \"Clap as loudly as you can\"]",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

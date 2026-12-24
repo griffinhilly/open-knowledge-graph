@@ -1,0 +1,155 @@
+{
+ "title": "Moods in music",
+ "intro": "People often hear a mood in music, such as lively, calm, sad, spooky or silly. Your child is learning that speed and loudness do much of this, and that two people can feel different things from one song.",
+ "errors": {},
+ "tasks": {
+  "what-does-it-bring": {
+   "title": "What it brings",
+   "materials": "A phone or radio, with {music}.",
+   "setup": "Lie or sit together. Low light is fine. Play a minute or so.",
+   "say": "Ask, \"What do you see or think of when you hear this? {tell}.\" Your child goes first and you go after, so yours does not lead. Say, \"Mine is different,\" or \"Mine is like yours.\"",
+   "watch": [
+    {
+     "see": "Gives a feeling, a story, a color or a move.",
+     "means": "Your child found something in the music.",
+     "next": "Ask, \"Which bit of the music did that?\""
+    },
+    {
+     "see": "Says \"nothing\" or \"I do not know.\"",
+     "means": "Your child may need longer, or is just listening.",
+     "next": "Listen again or stop. Do not ask twice."
+    },
+    {
+     "see": "Says the same as you.",
+     "means": "Your child shares yours, or has no word of their own yet.",
+     "next": "Another day, let your child tell and keep yours back."
+    },
+    {
+     "see": "Says stop, covers their ears or gets sad.",
+     "means": "Music can be too much.",
+     "next": "Turn it off at once and stay close."
+    }
+   ],
+   "safety": "Keep the volume low. There is no score. Stop when your child wants."
+  },
+  "what-did-i-change": {
+   "title": "What did I change",
+   "materials": "Your voice.",
+   "setup": "Choose a song your child knows very well. Practice both ways yourself first.",
+   "say": "Sing two lines the usual way. Then sing the same two lines {way}. Ask, \"What did I do to the song? Show me by singing it.\" The answer: {answer}. Then ask, \"Did it feel different to you?\" Any answer is fine.",
+   "watch": [
+    {
+     "see": "Tells or sings the change.",
+     "means": "Your child hears what was done to the music.",
+     "next": "Let your child change it while you guess."
+    },
+    {
+     "see": "Says a feeling, such as sleepy or cross.",
+     "means": "Your child heard the change as a mood, which is a good start.",
+     "next": "Ask, \"What made it sound that way? Was it fast, slow, loud or quiet?\""
+    },
+    {
+     "see": "Says it is another song.",
+     "means": "The change was big.",
+     "next": "Sing the usual way again, then change it a little."
+    },
+    {
+     "see": "Wants the usual song.",
+     "means": "The real way matters to your child.",
+     "next": "Sing it properly, and try another day with a made-up tune."
+    }
+   ],
+   "safety": "No shouting near ears.",
+   "values": {
+    "much slower, equally loud": "much slower, but just as loud",
+    "much faster, equally loud": "much faster, but just as loud",
+    "slower and quieter, two changes; naming one of them is right too, then ask what else": "slower and quieter. That is two changes, and naming one of them is right too. Ask what else"
+   }
+  },
+  "sing-it-for-teddy": {
+   "title": "Sing it for Teddy",
+   "materials": "A soft toy.",
+   "setup": "Choose a song your child knows well. Call the toy Teddy.",
+   "say": "\"Teddy {state}. How shall we sing it for Teddy now?\" Your child decides, and you both sing it that way. Then ask, \"And how do we sing it when Teddy {next}?\"",
+   "watch": [
+    {
+     "see": "Changes speed, loudness or voice.",
+     "means": "Your child is using the music to make a mood.",
+     "next": "Say what you heard, such as, \"You made it slow.\""
+    },
+    {
+     "see": "Sings it the usual way.",
+     "means": "That is fine for Teddy too.",
+     "next": "Try one change yourself and ask Teddy."
+    },
+    {
+     "see": "Changes the words.",
+     "means": "Your child is making a mood with words.",
+     "next": "Sing your child's words."
+    },
+    {
+     "see": "Makes Teddy dance or hug instead.",
+     "means": "Your child is showing it with the body.",
+     "next": "Hum along to the move."
+    }
+   ]
+  },
+  "two-listeners": {
+   "title": "Two listeners",
+   "materials": "Three toys, Mo, Lulu and one more, and a song you sing or play.",
+   "setup": "Sing or play {song}. Mo {one}. Lulu {two}. The third toy says, \"One of you is wrong!\"",
+   "say": "\"Who is right?\" Then ask, \"What would you tell the one who said that?\" Both are right, because the same song can feel different to different people.",
+   "watch": [
+    {
+     "see": "Says both.",
+     "means": "Your child accepts that listeners differ.",
+     "next": "Ask, \"And what is it like for you today?\" Any answer or none is fine."
+    },
+    {
+     "see": "Chooses one.",
+     "means": "Your child may hear it that way too, or may be looking for one right answer.",
+     "next": "Let the other toy say, \"But that is how it is for me.\""
+    },
+    {
+     "see": "Says neither, and gives their own idea.",
+     "means": "That is a third true answer.",
+     "next": "Say, \"So that makes three.\""
+    },
+    {
+     "see": "Plays with the toys.",
+     "means": "The talk can wait.",
+     "next": "Sing the song again and let the toys move."
+    }
+   ]
+  },
+  "sounds-for-the-story": {
+   "title": "Sounds for a story",
+   "materials": "Your voices, hands, a box to tap and paper to rustle.",
+   "setup": "Sit on the floor.",
+   "say": "\"In our story, {moment}. What music or sounds could go with that?\" Try two different ones and listen: {try}. Your child chooses which to keep. Then tell that bit of the story with the sounds.",
+   "watch": [
+    {
+     "see": "Tries and chooses.",
+     "means": "Your child is listening for what fits their own story.",
+     "next": "Ask, \"What comes next, and how does it sound?\""
+    },
+    {
+     "see": "Chooses something you did not expect.",
+     "means": "Your child may hear it another way.",
+     "next": "Ask your child to tell the story with it."
+    },
+    {
+     "see": "Wants every sound at once.",
+     "means": "Your child enjoys making noise.",
+     "next": "Make one big noisy bit, then a quiet one."
+    },
+    {
+     "see": "Tells the story and forgets the sounds.",
+     "means": "Your child is in the story.",
+     "next": "Add a soft sound yourself behind the words."
+    }
+   ],
+   "safety": "Keep sounds soft, not near ears."
+  }
+ }
+}

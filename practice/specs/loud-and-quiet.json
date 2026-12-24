@@ -1,0 +1,55 @@
+{
+ "topic": "loud-and-quiet",
+ "understand": {
+  "volume": "loud and quiet = how strong a sound is",
+  "separate": "loud does not mean high, fast or long",
+  "control": "the same song or instrument can be loud or quiet"
+ },
+ "can": {
+  "hear": {"claim": "recognize", "does": "tells which of two sounds is louder or quieter, whatever the pitch or length"},
+  "do": {"claim": "produce", "does": "makes the same sound louder and quieter on purpose"},
+  "split": {"claim": "transfer", "does": "keeps loudness and speed apart while moving"}
+ },
+ "errors": {
+  "high-means-loud": {"looks": "picks the higher sound as the louder one", "suggests": "may mix up high and loud", "next": "same note, once loud, once quiet"},
+  "picks-louder-always": {"looks": "picks the louder sound even when asked for the quieter", "suggests": "may not know the word quieter yet", "next": "use the word quiet in play: quiet feet, quiet voice"},
+  "picks-quieter-always": {"looks": "picks the quieter sound even when asked for the louder", "suggests": "may not know the word louder yet", "next": "make one sound together, then make it louder, and say the word"},
+  "mixed-up": {"looks": "picks the opposite of what was asked, again and again", "suggests": "may have the two words the wrong way round", "next": "drum: big bang, tiny tap, name each"}
+ },
+ "tasks": [
+  {"id": "two-sounds", "can": "hear", "mode": "CHECK", "judge": "screen", "medium": "screen", "level": 1, "gen": "louder", "params": {"gapDb": 20, "durs": [0.8], "freqPairs": [[700, 784], [880, 988]]}, "items": 6},
+  {"id": "two-sounds-crossed", "can": "hear", "mode": "CHECK", "judge": "screen", "medium": "screen", "level": 3, "gen": "louder", "params": {"gapDb": 18, "durs": [0.5, 1], "freqPairs": [[600, 900], [700, 1050]]}, "items": 10},
+  {"id": "same-song", "can": "do", "mode": "DO", "judge": "adult", "medium": "adult", "level": 1, "gen": "adultCard",
+   "params": {"slots": {"song": ["a song the child knows", "a made-up tune", "a counting song"], "first": ["quietly", "loudly"]}},
+   "materials": "voices", "setup": "sit together",
+   "ask": "adult and child sing {song} together {first} | then together the other way (loud if it was quiet, quiet if it was loud) | child chooses which way next",
+   "watch": [
+    {"see": "changes loudness, keeps the speed", "means": "controls loudness by itself", "next": "grow slowly from quiet to loud"},
+    {"see": "gets faster when louder", "means": "loud and fast go together for now", "next": "clap a slow beat, sing loudly over it"},
+    {"see": "shouts", "means": "loud means shouting for now", "next": "a big singing voice, not a shout"}],
+   "safety": ""},
+  {"id": "long-and-short", "can": "split", "mode": "DO", "judge": "adult", "medium": "adult", "level": 3, "gen": "adultCard",
+   "params": {"slots": {"sound": ["la", "moo", "beep"], "a": ["long and quiet"], "b": ["short and loud"]}, "swap": ["a", "b"]},
+   "materials": "voices", "setup": "sit facing each other",
+   "ask": "adult sings {sound} {a}, then {sound} {b} | ask: which one was loud? show me with your voice | then child makes one for the adult to copy",
+   "watch": [
+    {"see": "copies the short loud one", "means": "may be hearing loudness apart from length, or copying the last one heard if that was it", "next": "same two in the other order | then try long and loud, then short and quiet"},
+    {"see": "picks the long one as loud", "means": "long and loud may go together for now, or it was the last one heard", "next": "same two in the other order | then the same length twice, once loud, once quiet"},
+    {"see": "copies both, does not choose", "means": "enjoys the copying | the question may be too long", "next": "make one sound at a time and name it"},
+    {"see": "copies whichever came last, in both orders", "means": "is echoing, not choosing yet", "next": "one sound at a time: is this one loud or quiet?"}],
+   "safety": "no shouting near ears"},
+  {"id": "walk-it", "can": "split", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"rows": [{"a": "loud and slow", "b": "quiet and fast", "other": "loud and fast, then quiet and slow", "slip": "goes fast when it is loud, slow when it is quiet", "why": "loud and fast may go together for now", "help": "play loud and slow, take slow giant steps together"}, {"a": "loud and fast", "b": "quiet and slow", "other": "loud and slow, then quiet and fast", "slip": "goes slow when it is loud, fast when it is quiet", "why": "big steps may feel slow and tiptoe quick, whatever the beat", "help": "play loud and fast, take quick high steps on the spot together"}], "slots": {"pot": ["a pot with a spoon", "a box as a drum", "a table top"]}, "swap": ["a", "b"]},
+   "materials": "{pot}", "setup": "child stands in a clear space",
+   "ask": "rule: loud = big high steps; quiet = tiptoe; feet follow the speed | play {a} on {pot}, then play {b} | then swap: child plays, adult walks",
+   "watch": [
+    {"see": "steps match both loudness and speed", "means": "may hear two things at once, or may follow only loudness | one pair cannot show which", "next": "play the other pair: {other}"},
+    {"see": "{slip}", "means": "{why}", "next": "{help}"},
+    {"see": "runs whatever is played", "means": "excited, or the game is new", "next": "start with quiet and slow"}],
+   "safety": "clear floor space, bare feet or shoes, not socks | keep loud sounds away from ears"}
+ ],
+ "left_out": {
+  "which picture is loud": "tests knowledge of things, not hearing",
+  "decibel score": "a web page cannot measure sound at the ear"
+ }
+}

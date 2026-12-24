@@ -22,28 +22,34 @@ status: draft
 # Instruments You Hit
 
 ## Core Idea
-Some instruments make sound when you hit or strike them. Drums, xylophones, triangles, and wood blocks all work this way. The sound depends on what the instrument is made of, how hard you hit it, and where you hit it. Hitting instruments are some of the oldest in the world.
+Some instruments make sound when you hit or tap them: drums, xylophones, triangles and wood blocks. The sound depends on what the instrument is made of, what you hit it with, how hard and where. People have played drums for thousands of years.
 
 ## How It's Best Learned
-Let children try hitting different surfaces (drum head, wood block, triangle) and describe how the sounds differ. Experiment with hitting the same drum softly and hard, in the center and near the edge. Play a matching game where children listen to a struck instrument behind a screen and guess which one it is.
+You need no instruments. Use a pot upside down on a towel, a cardboard box or a plastic tub, with hands or a wooden spoon. Let your child play one thing freely. Then ask for a different sound from the same thing: middle and edge, fingertips and flat hand, hand and spoon.
+
+Next, play tiny tap and strong tap. A toy is asleep and must not wake up. Hands close together means tiny, and wide apart means strong. Then show three things, such as a metal pot, a wooden board and a plastic tub. Tap one out of sight and let your child find it. Later, hunt for a sound that rings on and one that stops at once. Ask first, then tap softly. A pot lid or triangle rings only when held by its knob or string, or hung. Flat in the hand, it goes dull.
+
+If your child only hits hard, use one finger and ask for a different sound that is just as soft. If they mix up two hidden sounds, tap them one after the other in sight. Keep ears away from the pot, leave glass, screens and hot things alone, and leave room between children with spoons.
 
 ## Common Misconceptions
-- Thinking you have to hit instruments as hard as possible; gentle taps make music too.
-- Believing drums can only make one sound; different striking positions and techniques create many sounds.
-- Confusing hitting with being rough; playing struck instruments requires control, not force.
+- Your child hits harder each time to get more music. Play a whole song together with one finger.
+- Your child asks for another drum to get another sound. Find a second sound on this one: middle, edge or side.
+- Your child says the biggest thing will be the loudest. Tap both and listen.
+- Your child stops a pot lid from ringing by holding its edge. Hold it by the knob instead, and compare.
+- Your child hits with no control when excited. Put the spoon down, play with hands, then tap slowly.
 
 ## Questions
 
 ```yaml
 - question: "What are some instruments you hit to make sound?"
   type: multiple-choice
-  options: ["Drums, xylophones, and triangles", "Recorders and flutes", "Guitars and harps", "Shakers and maracas"]
+  options: ["Drums and triangles", "Recorders and flutes", "Guitars and harps", "Shakers and maracas"]
   answer: 0
   explanation: "Drums, xylophones, and triangles all make sound when you hit or strike them. That is what makes them hitting instruments!"
 
 - question: "What changes the sound when you hit an instrument?"
   type: multiple-choice
-  options: ["Only the color of the instrument", "How hard you hit it and where you hit it", "Only the time of day", "Whether someone is listening"]
+  options: ["Only the color the instrument is painted", "How hard you hit it and where you hit it", "Only the time of day", "Whether someone is listening"]
   answer: 1
   explanation: "The sound changes based on how hard you hit and where you hit. A soft tap sounds different than a hard hit!"
 

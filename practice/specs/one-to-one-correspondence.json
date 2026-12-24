@@ -1,0 +1,349 @@
+{
+ "topic": "one-to-one-correspondence",
+ "understand": {
+  "partner": "every thing in one group gets one partner from the other group, and only one",
+  "no-number": "pairing shows enough, too many or too few before anybody counts",
+  "stand-in": "a mark or a block can stand for one thing that has gone by"
+ },
+ "can": {
+  "beat": {
+   "claim": "produce",
+   "does": "puts out one thing for each sound, no more and no fewer"
+  },
+  "lines": {
+   "claim": "recognize",
+   "does": "pairs two drawn groups and tells which has some left over"
+  },
+  "mark": {
+   "claim": "transfer",
+   "does": "keeps a record with one mark for each thing seen"
+  },
+  "missing": {
+   "claim": "explain",
+   "does": "uses leftover stand-ins to tell whether somebody is missing"
+  },
+  "enough": {
+   "claim": "transfer",
+   "does": "fetches just enough for a group in another place"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "block-for-each-knock",
+   "can": "beat",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "n": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "on": [
+      "on the table",
+      "on the floor behind your back",
+      "on a pan with a spoon, not loudly"
+     ]
+    }
+   },
+   "materials": "10 big blocks | a bowl",
+   "setup": "sit side by side | blocks in a pile, bowl in front of child | adult knocks {on}, out of sight if possible",
+   "ask": "say: put one block in the bowl for each knock you hear | knock {n} times, slowly, long enough between knocks to put one in | then: now I knock just the same again. Take one block out for each knock | ask: what is left in the bowl? | answer: {n} blocks go in; none left at the end",
+   "watch": [
+    {
+     "see": "one block for each knock, nothing left at the end",
+     "means": "may match one thing to one sound",
+     "next": "knock a little faster, or not evenly"
+    },
+    {
+     "see": "keeps putting blocks in between knocks",
+     "means": "may be filling the bowl | a game too",
+     "next": "hold the block together, wait for the knock, let go"
+    },
+    {
+     "see": "misses one",
+     "means": "the hand may still be busy | not a sign of not hearing",
+     "next": "knock more slowly"
+    },
+    {
+     "see": "says one, two, three with the knocks",
+     "means": "a good way to keep track",
+     "next": "ask how many went in"
+    }
+   ],
+   "safety": "blocks too big to swallow | no knocking close to an ear"
+  },
+  {
+   "id": "lines-between",
+   "can": "lines",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "5 circles spread wide across the page",
+      "b": "6 crosses close together",
+      "ans": "one cross left over, so more crosses"
+     },
+     {
+      "a": "7 circles close together",
+      "b": "5 crosses spread wide across the page",
+      "ans": "two circles left over, so more circles"
+     },
+     {
+      "a": "6 circles spread wide across the page",
+      "b": "6 crosses close together",
+      "ans": "none left over, so the same"
+     },
+     {
+      "a": "4 circles spread wide across the page",
+      "b": "6 crosses close together",
+      "ans": "two crosses left over, so more crosses"
+     }
+    ]
+   },
+   "materials": "paper | thick crayon",
+   "setup": "adult draws {a}, and below them {b}",
+   "ask": "ask: which are there more of, circles or crosses, or the same? how can we find out without counting? | if stuck: give each circle one cross, with a line between them | then: which have no partner? | answer: {ans}",
+   "watch": [
+    {
+     "see": "joins them one to one, tells what is left over",
+     "means": "may see that leftovers show which group has more",
+     "next": "adult draws one more; what changed?"
+    },
+    {
+     "see": "chooses the group that is spread out more",
+     "means": "may go by the space it takes | common",
+     "next": "join the first two pairs together, let child go on"
+    },
+    {
+     "see": "gives one circle two lines",
+     "means": "may lose track of which have a partner",
+     "next": "put a finger on each one as it gets its line"
+    },
+    {
+     "see": "counts both groups",
+     "means": "another good way",
+     "next": "then join them with lines: does it come out the same?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "one-mark-each",
+   "can": "mark",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "on a walk",
+      "safe": "stop at the side, away from the road, for each mark",
+      "what": "dog you meet",
+      "many": "dogs"
+     },
+     {
+      "where": "at a window, looking out",
+      "safe": "window shut or guarded, no climbing on the sill, away from blind cords",
+      "what": "car or bus that goes by",
+      "many": "cars and buses"
+     },
+     {
+      "where": "on the sofa with a picture book",
+      "safe": "book on your lap, paper beside child",
+      "what": "page the adult turns",
+      "many": "page turns"
+     },
+     {
+      "where": "on the floor, adult drops socks into a basket from standing, one at a time",
+      "safe": "clear floor",
+      "what": "sock that lands in the basket",
+      "many": "socks in the basket"
+     }
+    ]
+   },
+   "materials": "paper on something firm | crayon or pencil",
+   "setup": "{where} | {safe}",
+   "ask": "ask child to make one mark for each {what} | stop after about ten, or when child has had enough | later, show the paper to someone who was not there | ask: what do these marks tell? how many {many} were there? | right: as many marks as {many}; no marks if there were none",
+   "watch": [
+    {
+     "see": "one mark each time",
+     "means": "may use a mark to stand for one thing",
+     "next": "ask: which mark was the last one?"
+    },
+    {
+     "see": "makes many marks for one",
+     "means": "may be drawing or scribbling it",
+     "next": "say: one came, one mark; hold the paper still until the next"
+    },
+    {
+     "see": "forgets to mark some",
+     "means": "watching and marking at once is a lot",
+     "next": "adult says now, child makes the mark"
+    },
+    {
+     "see": "wants to draw each one as a picture",
+     "means": "one picture each is a fine record too",
+     "next": "count the pictures at the end"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | pencil: not in the mouth | walk with the pencil put away, stop to make a mark | outdoors: hold hands near traffic"
+  },
+  {
+   "id": "sheep-and-blocks",
+   "can": "missing",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "6",
+      "have": "8",
+      "extra": "no spare sheep",
+      "do": "adult hides one sheep under the cloth",
+      "ans": "one block is left, so one sheep is not home",
+      "ask2": "point to what is left in the bowl: a sheep went out for this block; is it home?"
+     },
+     {
+      "n": "8",
+      "have": "10",
+      "extra": "no spare sheep",
+      "do": "adult hides two sheep under the cloth",
+      "ans": "two blocks are left, so two sheep are not home",
+      "ask2": "point to what is left in the bowl: a sheep went out for this block; is it home?"
+     },
+     {
+      "n": "7",
+      "have": "9",
+      "extra": "no spare sheep",
+      "do": "adult only pretends to hide one",
+      "ans": "no block is left, so all the sheep are home",
+      "ask2": "point to the empty bowl: is there a block still waiting for a sheep?"
+     },
+     {
+      "n": "5",
+      "have": "7",
+      "extra": "one more toy or sock, kept out of sight",
+      "do": "adult adds the spare sheep to the others",
+      "ans": "the blocks run out before the last sheep comes in, so there is one sheep too many",
+      "ask2": "point to the empty bowl: every block has its sheep; what about this last sheep?"
+     }
+    ]
+   },
+   "materials": "{n} soft toys or socks as sheep | {have} big blocks | a bowl | a cloth | {extra}",
+   "setup": "the shepherd cannot count | sheep in a line by a gate",
+   "ask": "in the morning: each sheep goes out, child puts one block in the bowl for it, nobody counts | child looks away: {do} | in the evening: each sheep comes in, child takes one block out for it | ask: what do the blocks tell the shepherd? | answer: {ans}",
+   "watch": [
+    {
+     "see": "tells it from the blocks",
+     "means": "may know that each block stands for one sheep",
+     "next": "child is the one who hides a sheep next time"
+    },
+    {
+     "see": "looks about for the sheep, does not use the blocks",
+     "means": "may have the story in mind, not the matching",
+     "next": "{ask2}"
+    },
+    {
+     "see": "counts the sheep",
+     "means": "a good way too",
+     "next": "ask: and if you did not know any numbers?"
+    },
+    {
+     "see": "plays with the sheep",
+     "means": "the story is the fun part",
+     "next": "let them graze, then call them home one by one"
+    }
+   ],
+   "safety": "things too big to swallow | cloth not over a face"
+  },
+  {
+   "id": "just-one-trip",
+   "can": "enough",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "n": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ]
+    },
+    "rows": [
+     {
+      "who": "cups",
+      "spot": "on the table or floor",
+      "what": "spoons"
+     },
+     {
+      "who": "soft toys",
+      "spot": "on the table or floor",
+      "what": "socks"
+     },
+     {
+      "who": "sheets of paper",
+      "spot": "on the table",
+      "what": "blocks"
+     }
+    ]
+   },
+   "materials": "{n} {who} | 10 {what}",
+   "setup": "{who} in a line {spot} | {what} on the far side of the room or in the next room, where the {who} cannot be seen",
+   "ask": "say: each one needs one of the {what}. Bring just enough, none left over. You may go only once | then hand them out and look | ask: how did you know how many to bring? | answer: {n}",
+   "watch": [
+    {
+     "see": "counts first, or shows the number on fingers, then brings {n}",
+     "means": "may use a number to carry the matching to another place",
+     "next": "next time change how many there are"
+    },
+    {
+     "see": "takes something along to help: a drawing, a block for each",
+     "means": "a clever way",
+     "next": "ask how it helped"
+    },
+    {
+     "see": "brings an armful",
+     "means": "sure there will be enough | not yet just enough",
+     "next": "ask before the next try: what could you do before you go?"
+    },
+    {
+     "see": "brings one too few or one too many",
+     "means": "close | the count may have slipped on the way",
+     "next": "check together, then try with one fewer"
+    }
+   ],
+   "safety": "clear way to walk, non-slip feet | things that do not break, too big to swallow | sheets of paper: on the table, since they slip on the floor"
+  }
+ ],
+ "left_out": {
+  "one word for each thing, rings, a toy that miscounts, sharing out from a pile beside it": "one-to-one-counting-correspondence",
+  "which of two counted groups has more": "counting-to-10",
+  "any screen task": "the matching has to be seen or heard as it happens",
+  "marks in groups of five": "later"
+ }
+}

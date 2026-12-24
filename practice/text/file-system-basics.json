@@ -1,0 +1,168 @@
+{
+ "title": "Folders, paths and finding files",
+ "intro": "The learner is practicing that folders stand inside folders, like boxes in boxes, and that every file has one place. A path is the way to that place.",
+ "errors": {
+  "name-taken-for-place": {
+   "means": "A word in the name can seem to settle it.",
+   "next": "Ask, \"Which name stands last?\" That is the file itself."
+  },
+  "misses-the-deeper-one": {
+   "means": "The learner may be looking only one step deep.",
+   "next": "Open the box in the box and ask, \"Is it still in the big one?\""
+  },
+  "move-taken-for-copy": {
+   "means": "Copy and move can look alike.",
+   "next": "Ask, \"Is it still in the old place?\""
+  },
+  "erased-means-gone": {
+   "means": "It vanishes from sight, so it may seem gone for good.",
+   "next": "Look into the bin together."
+  },
+  "bin-keeps-everything": {
+   "means": "The bin helps so often that it may seem to keep all.",
+   "next": "Ask, \"Was the bin emptied? Was it a USB drive?\""
+  },
+  "two-things-are-one": {
+   "means": "The names are the same.",
+   "next": "Write a word into one and open the other."
+  },
+  "another-guess": {
+   "means": "This may be a guess.",
+   "next": "Read it again together and ask, \"Which words matter?\""
+  }
+ },
+ "tasks": {
+  "is-it-inside-school": {
+   "title": "Is it inside School?",
+   "about": "This checks whether the learner can read a path and say whether a file is inside a folder."
+  },
+  "where-is-it-now": {
+   "title": "Where is it now?",
+   "about": "This checks whether the learner can say where a file is after a change."
+  },
+  "the-lost-file": {
+   "title": "The lost file",
+   "materials": "A computer, and a practice file called purple-turnip. The system on it: {sys}.",
+   "setup": "While the learner looks away, put the practice file {where}.",
+   "say": "First ask, \"Which two folders will you look in? Why these?\" Then the learner asks the computer for help: {way}. When it is found, read its path or the folders above it aloud. Move it to where it should be. Ask, \"How will you find it in a year?\"",
+   "watch": [
+    {
+     "see": "Looks at the path, not only at the name.",
+     "means": "The learner may see the place as part of the file.",
+     "next": "Ask, \"Which folder is just above it?\""
+    },
+    {
+     "see": "Opens it from the search and leaves it there.",
+     "means": "It is found once and lost again.",
+     "next": "Ask, \"Where is it now? Show me the folder.\""
+    },
+    {
+     "see": "Searches for a wrong spelling.",
+     "means": "The search may be strict.",
+     "next": "Try only the first half of the name."
+    },
+    {
+     "see": "Finds two.",
+     "means": "There may be a copy.",
+     "next": "Look at the dates and ask, \"Which is the newer one?\""
+    }
+   ],
+   "safety": "Use practice files only. Do not move or erase files of the system or of others. A child uses only a machine and an account that a grown-up has allowed. A grown-up decides about settings.",
+   "values": {
+    "a Mac": "macOS",
+    "a Chromebook": "ChromeOS",
+    "Windows or a Mac": "Windows or macOS"
+   }
+  },
+  "walk-to-the-file": {
+   "title": "Walk to the file",
+   "materials": "One big box or envelope, two small ones that fit inside, paper slips and a pencil.",
+   "setup": "Use one big box for the first name and two small ones inside it. Write the names on them. Put the right slip in, and the trick slip: {trick}.",
+   "say": "Read slowly: \"{route}.\" The learner walks with a finger and takes one slip, then writes the way as a path: {path}. Then change parts: the learner hides a slip and gives you only the path. Do exactly what the path says, no more.",
+   "watch": [
+    {
+     "see": "Writes the names in order from outside in.",
+     "means": "The learner may read a path as a way.",
+     "next": "Ask, \"Which part is the thing itself?\""
+    },
+    {
+     "see": "Takes the other slip with the same name.",
+     "means": "Two files may have one name in two places.",
+     "next": "Ask, \"How does the path tell them apart?\""
+    },
+    {
+     "see": "Starts with the slip and goes outward.",
+     "means": "Some postal addresses go that way.",
+     "next": "Say, \"A path starts at the outside.\""
+    },
+    {
+     "see": "Says: up means back to the bigger box.",
+     "means": "The learner has understood going up.",
+     "next": "Ask, \"How do you go up on your computer?\""
+    }
+   ],
+   "safety": "Keep paper slips and small boxes away from a child under 3 or one who puts things in the mouth."
+  },
+  "gone-and-back": {
+   "title": "Gone and back",
+   "materials": "A computer, and a practice file with one line in it, stored on the computer itself. The system on it: {sys}.",
+   "setup": "The bin is here: {bin}.",
+   "say": "Ask first, \"Where will it be after you erase it?\" The learner erases the practice file, looks in the folder, then in the bin. Bring it back: {back}. Ask, \"Where did it go? Is the line still in it?\" Then ask, \"When would this not work?\"",
+   "watch": [
+    {
+     "see": "Looks in the old folder after bringing it back.",
+     "means": "The learner knows that it returns to its place.",
+     "next": "Ask, \"And if the bin had been emptied?\""
+    },
+    {
+     "see": "Says: then the bin is a safe place to keep things.",
+     "means": "That is a common habit.",
+     "next": "Say, \"Some bins empty themselves, often after 30 days.\""
+    },
+    {
+     "see": "Wants to empty the bin.",
+     "means": "That is tidy, and final.",
+     "next": "Ask the owner, and look at every name first."
+    },
+    {
+     "see": "Finds other old files there.",
+     "means": "That is likely.",
+     "next": "Leave them. They belong to the owner."
+    },
+    {
+     "see": "Fears it.",
+     "means": "That is good care.",
+     "next": "Say, \"This is a practice file. That is why we made it.\""
+    }
+   ],
+   "safety": "Use practice files only. Nobody empties the bin of somebody else. A child uses only a machine and an account that a grown-up has allowed. A grown-up decides about settings.",
+   "values": {
+    "a Mac": "macOS",
+    "a Chromebook": "ChromeOS"
+   }
+  }
+ },
+ "lines": {
+  "inside": "Is this file somewhere inside the folder School? Tap one. Then tap the check mark.",
+  "inside.in": "School stands in the path before the file, so you go through it on the way. Deeper folders count too.",
+  "inside.out": "You do not go through a folder called School. A file name or a longer folder name with that word is something else.",
+  "now.move": "Where is the file now? Tap one. Then tap the check mark.",
+  "now.move.why": "Moving takes it out of the old folder.",
+  "now.copy": "You change the one in School. What about the one in Home? Tap one. Then tap the check mark.",
+  "now.copy.why": "Two copies go their own ways.",
+  "now.bin": "You erased a photo on the drive of your computer, and nothing else. Where is it? Tap one. Then tap the check mark.",
+  "now.bin.why": "The first step only moves it to the bin.",
+  "now.empty": "You erased a photo and then emptied the bin. Where can you still find it? Tap one. Then tap the check mark.",
+  "now.empty.why": "After emptying, only another copy helps.",
+  "now.folder": "You erase the folder Trip. What about the photos in it? Tap one. Then tap the check mark.",
+  "now.folder.why": "A folder goes with everything inside it.",
+  "now.rename": "You rename the folder Trip to Lake. What about the photos in it? Tap one. Then tap the check mark.",
+  "now.rename.why": "The label changes, not the things inside. The path now has the new name.",
+  "now.path": "What is the name of the folder that holds the file? Tap one. Then tap the check mark.",
+  "now.path.why": "The folder right before the file name holds it.",
+  "now.save": "You do not know where you saved a letter. You know its name: bees. What is quick? Tap one. Then tap the check mark.",
+  "now.save.why": "The computer can look through all folders by name.",
+  "now.usb": "You erase a file straight from a USB drive on a Windows computer. What do you count on? Tap one. Then tap the check mark.",
+  "now.usb.why": "On Windows, a file erased from a USB drive may be gone at once."
+ }
+}

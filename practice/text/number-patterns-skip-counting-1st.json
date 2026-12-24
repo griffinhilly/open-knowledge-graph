@@ -1,0 +1,167 @@
+{
+ "title": "Number patterns in jumps",
+ "intro": "In a jump count, each number is the one before plus the same amount, from any start, and tells the total so far rather than the number of groups. Some numbers are in more than one count: 10 and 20 are in the 2s, 5s and 10s.",
+ "errors": {
+  "skipped-one": {
+   "means": "Your child may have jumped twice.",
+   "next": "Add one more group of real things and say the new total."
+  },
+  "said-the-last-word": {
+   "means": "Your child may be repeating the number instead of going on.",
+   "next": "Take turns: you say one number and your child says the next."
+  },
+  "went-back": {
+   "means": "Your child may be unsure which way the count goes.",
+   "next": "Lay out one more group for each number you say."
+  },
+  "started-again": {
+   "means": "Your child may only know the count from the start.",
+   "next": "Say the count together up to the stopping place."
+  },
+  "far-off": {
+   "means": "Your child may be guessing.",
+   "next": "Use a shorter count, with real groups."
+  },
+  "back-to-ones": {
+   "means": "Your child may have gone back to counting by ones.",
+   "next": "Add a whole group at once and ask for the new total."
+  },
+  "skips-the-gap": {
+   "means": "Your child may be going on from the end of the row and not filling the space.",
+   "next": "Say the row aloud together and clap at the empty space."
+  }
+ },
+ "tasks": {
+  "groups-and-total": {
+   "title": "Count the groups",
+   "materials": "You need {set}.",
+   "setup": "Set them in a row, with a gap after each {one}.",
+   "say": "\"Count the {unit} by jumps.\" Touch each {one} once. Ask, \"How many {unit}?\" Then, \"How many {many}?\" The answer: {count}; {total} {unit}, {g} {many}.",
+   "watch": [
+    {
+     "see": "Says {total} {unit} and {g} {many}.",
+     "means": "Your child may know the count gives the total, and the number of groups is something else.",
+     "next": "Add one more {one} and ask for the new total without starting again."
+    },
+    {
+     "see": "Gives the same number for both questions.",
+     "means": "Your child may not have the total and the groups apart yet.",
+     "next": "Cover all but one {one} and ask how many {unit} it has."
+    },
+    {
+     "see": "Counts every one singly.",
+     "means": "It is slower but sound.",
+     "next": "Count that way first, then by jumps, and compare."
+    },
+    {
+     "see": "Says the jumps while touching single {unit}.",
+     "means": "The chant may not be tied to groups yet.",
+     "next": "Slide one whole {one} over for each number."
+    }
+   ]
+  },
+  "find-the-rule": {
+   "title": "Find the rule",
+   "materials": "Nothing needed. Fingers or blocks can help check.",
+   "setup": "Play anywhere: on a walk, in a line or at bedtime.",
+   "say": "Say slowly, \"{said}.\" Ask, \"What comes next?\" Then, \"How did you work it out?\" The answer is {next}, because {add} is added each time.",
+   "watch": [
+    {
+     "see": "Says {next} and tells the rule.",
+     "means": "Your child may see a rule as well as a chant.",
+     "next": "Let your child make a pattern for you to work out."
+    },
+    {
+     "see": "Says {next} but cannot say how.",
+     "means": "Your child may know the count by heart, or feel the rule before being able to tell it.",
+     "next": "Say the same jump from a new start, \"{fresh},\" and ask what comes next."
+    },
+    {
+     "see": "Says the number one more than the last.",
+     "means": "Your child may have gone back to counting by ones.",
+     "next": "Count on fingers from one number to the next and notice the jump."
+    },
+    {
+     "see": "Starts a count from its beginning.",
+     "means": "Your child may know this jump from one start only.",
+     "next": "Lay out the last number in blocks and add {add} more."
+    },
+    {
+     "see": "Shrugs.",
+     "means": "Three numbers by ear may be a lot.",
+     "next": "Write them down, or say them again more slowly."
+    }
+   ],
+   "safety": "On a walk, stay clear of traffic."
+  },
+  "mend-the-count": {
+   "title": "Fix the toy's jumps",
+   "materials": "A soft toy or sock puppet.",
+   "setup": "The toy counts by jumps and slips once.",
+   "say": "In a toy voice, say \"{said},\" with a clap for each number. Ask, \"Where did the jump go wrong? Can you help?\" For you to know: {fix}.",
+   "watch": [
+    {
+     "see": "Finds the place and puts it right.",
+     "means": "Your child may be checking each jump.",
+     "next": "Ask how your child knew, then try a longer count."
+    },
+    {
+     "see": "Knows something is wrong but not where.",
+     "means": "The break in the chant may be clear before the size of the jump is.",
+     "next": "Say it again slowly and have your child put up a hand at the slip."
+    },
+    {
+     "see": "Says it was fine.",
+     "means": "Your child may not be checking each jump.",
+     "next": "Count out the jumps with real groups."
+    },
+    {
+     "see": "Says the whole count again correctly.",
+     "means": "Your child may know it by heart, which is a fair way to fix it.",
+     "next": "Ask which number the toy got wrong."
+    }
+   ]
+  },
+  "where-they-meet": {
+   "title": "Where counts meet",
+   "materials": "Paper and two colors of pencil or crayon.",
+   "setup": "Write 1 to 20 in two rows of ten.",
+   "say": "\"Ring each number as you count by {a}. Start at {a}.\" Then say, \"Next we put a dot by each number as you count by {b}. Start at {b}.\" Before any dots, ask, \"Which numbers will get a ring and a dot?\" Then your child puts the dots. Ask, \"What do you notice?\" The answer: {both} get both.",
+   "watch": [
+    {
+     "see": "Predicts some of {both}, then checks.",
+     "means": "Your child may be thinking about both rules at once.",
+     "next": "Ask which number after 20 would be next."
+    },
+    {
+     "see": "Marks both counts well with no prediction.",
+     "means": "The counts may be clear. Looking ahead is harder.",
+     "next": "Cover the numbers past the first meeting place and look only at that one."
+    },
+    {
+     "see": "Makes uneven jumps.",
+     "means": "Your child may lose the size of the jump.",
+     "next": "Whisper the numbers in between and say the landing number aloud."
+    },
+    {
+     "see": "Wants to color them all.",
+     "means": "The coloring may be the fun part.",
+     "next": "Let your child finish, then start a new sheet."
+    }
+   ],
+   "safety": "Do not give pencils or crayons to a child who mouths things."
+  },
+  "next-by-2s": {
+   "title": "Next, counting by 2s",
+   "about": "This checks whether your child can pick the next number in a count by 2s."
+  },
+  "next-by-5s": {
+   "title": "Next, counting by 5s",
+   "about": "The same game, counting by 5s."
+  },
+  "fill-the-gap-by-2s": {
+   "title": "Which number is missing",
+   "about": "A number is missing inside a count by 2s, and your child picks the one that keeps the rule."
+  }
+ }
+}

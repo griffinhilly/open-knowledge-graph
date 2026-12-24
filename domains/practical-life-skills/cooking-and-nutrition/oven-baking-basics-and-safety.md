@@ -21,53 +21,91 @@ status: validated
 # Using the Oven: Baking and Roasting
 
 ## Core Idea
-The oven cooks food with dry heat from all directions at a set temperature. Children learn to set temperature correctly, use protective equipment, and determine doneness without repeatedly opening the oven door.
+
+An oven cooks with hot, dry air on all sides. A grown-up sets it, puts the food in and waits. The food shows when it is done: a clean toothpick, the right number on a thermometer or a fork that slides in. The door, glass, racks, trays and steam burn, and a hot tray looks just like a cold one. So a grown-up does everything at the oven. You know the signs, tell the others that something is hot and keep away.
+
+## How It's Best Learned
+
+Who does what: a grown-up does everything at the oven, also the tests. You name the signs, plan, tell and keep away. Everything on this list happens at a table or with a cardboard box.
+
+1. Draw three looks of a cookie: a round ball, spread out and shiny, golden at the edge. Mix them up and put them in order.
+2. Make an oven from a box with a flap. Call the steps while somebody takes out a pretend tray: mitts, door, steam, rack, walk, set down, shut, off.
+3. Plan the landing place. What must be true of it? It is dry, empty and near.
+4. Sort the baking jobs. Which are done far from the oven?
+
+What a grown-up does at the real oven: the mitts are thick and dry and cover the wrists, because a wet mitt lets heat through. Children and pets stay at least 3 feet (1 meter) away. When a tray comes out, the grown-up says "hot" and lays a mitt on it. Brown does not prove that meat is done. Chicken needs 165°F (74°C) and ground meat 160°F (71°C) in the thickest part.
+
+Fire in a pan or in the oven: Get out and shout for a grown-up. Do not fight the fire, and put no water on it. If no grown-up comes at once, or the fire does not go out, everyone leaves the home and calls 911 from outside.
+
+Burn: Get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in.
+
+Stuck, and not sure whether it is done? Ask the grown-up what the test showed.
+
+## Common Misconceptions
+
+- When the timer rings, it is done. (The timer says when to test.)
+- Brown outside means done inside. (Test the middle.)
+- Opening the door shows more. (Heat falls out. A baker uses the light and the glass.)
+- A wet mitt protects better. (Heat goes through wet cloth fast.)
+- A tray that is not glowing is not hot. (Hot metal looks like cold metal.)
 
 ## Questions
 
 ```yaml
-- question: "You are baking a sponge cake and open the oven twice during the first 30 minutes to check on it. The cake comes out dense and sunken. What is the most likely cause?"
+- question: "Somebody opens the oven door again and again to look at a cake. What can happen?"
   type: multiple-choice
   options:
-    - "The oven temperature was set too high"
-    - "Repeatedly opening the oven door released heat and disrupted the baking chemistry"
-    - "The cake was left in the oven too long"
-    - "The oven was never fully preheated"
-  answer: 1
-  explanation: "Each time you open an oven door, the internal temperature drops 25–50°F. For delicate baked goods like sponge cake, this disrupts the rise — the batter relies on consistent, stable heat from the start to set its structure correctly. The fix is to use the oven window and light to observe without opening, and to wait until the minimum recommended time before checking. Opening the door is the classic mistake that turns anxious baking into sunken results."
-
-- question: "You set the oven dial to 375°F and load your cookies as soon as the display reads 375°F. They bake for the full recommended time but come out pale and underbaked. What most likely went wrong?"
-  type: multiple-choice
-  options:
-    - "375°F is too low a temperature for cookies"
-    - "The cookies were placed on the wrong oven rack"
-    - "You loaded the oven before it fully stabilized — the dial reading is a target, not the actual temperature"
-    - "Cookies always require longer than recipe times"
+    - "The cake turns sour"
+    - "The cake burns right away on top"
+    - "The cake may sink or take longer"
+    - "Nothing at all"
   answer: 2
-  explanation: "Many ovens display the target temperature before actually reaching it — most need 10–20 minutes after the dial hits the target to fully stabilize. An oven thermometer placed inside reveals the real internal temperature, which can differ from the dial by 25°F or more. Loading food too early means it cooks in rising, uneven heat rather than stable conditions, producing undercooked results even when the timer is followed correctly."
+  explanation: "Each time heat falls out. A cake that is still soft can sink. A baker switches on the light and looks through the glass."
 
-- question: "In oven cooking, the key skill is constant monitoring and active adjustment throughout the cooking process — just like stovetop cooking."
+- question: "The oven says it is ready. Your cookies often come out pale. What helps you find out why?"
+  type: multiple-choice
+  options:
+    - "An oven thermometer inside"
+    - "A longer recipe"
+    - "A second tray on top of the first one"
+    - "A wet mitt"
+  answer: 0
+  explanation: "The dial is a goal. The real heat can be lower. A thermometer shows it, and a grown-up puts it in while the oven is cold."
+
+- question: "When the timer rings, the food is always done."
   type: true-false
   answer: false
-  explanation: "Oven and stovetop cooking require opposite approaches. Stovetop cooking is active — you stir, flip, and adjust continuously. Oven cooking is patient — you set up conditions correctly at the start and then largely leave the food alone. Repeatedly opening the door disrupts the enclosed heat environment and can ruin delicate baked goods. The skill in oven cooking is reading doneness signals (toothpick test, internal thermometer, visual browning at edges) without needing to intervene constantly."
+  explanation: "The timer tells you when to test. Ovens and pans differ."
 
-- question: "Setting a hot pan directly on a cold, damp countertop after removing it from the oven is an acceptable alternative to a wire cooling rack."
+- question: "A hot glass dish may be set down on a wet, cold counter."
   type: true-false
   answer: false
-  explanation: "A very hot pan placed on a cold or damp surface undergoes thermal shock — the sudden temperature change can warp thin pans permanently. A damp surface is especially dangerous because the steam generated when hot metal contacts moisture can cause burns. The safe practice is to set hot pans on a wire cooling rack or folded dry towels, which allow airflow underneath, avoid warping, and eliminate steam burn risk."
+  explanation: "Hot glass can break when it meets something cold and wet. A dry wire rack is a good place."
 
-- question: "Why does preheating matter for baked goods, and what does an oven thermometer tell you that the dial setting cannot?"
+- question: "The chicken is golden brown. How does the grown-up know that it is safe to eat?"
   type: short-answer
-  answer: "Preheating ensures the oven has reached and stabilized at the target temperature before food goes in. Baked goods depend on consistent heat from the first moment — leavening agents activate at specific temperatures and structures begin setting immediately. An oven thermometer placed inside shows the actual internal temperature, which often differs from the dial by 25°F or more. The dial is a target, not a measurement. The thermometer also reveals whether your oven runs consistently hot or cold, letting you calibrate future baking."
-  explanation: "Many baking failures trace not to wrong technique but to oven variability. An oven that runs 30°F too hot will burn items that appear to follow the recipe correctly. The thermometer converts a hidden variable into a measurement, enabling you to wait for true stability and adjust for systematic differences between the dial and the actual temperature."
+  answer: "With a food thermometer in the thickest part. It must show 165°F (74°C). The color of the skin does not tell."
+  explanation: "The outside gets hot first. The middle comes last."
 ```
 
 ## Explainer
 
-The oven is different from stovetop cooking in one fundamental way: you set the temperature and then largely leave the food alone. Stovetop cooking is active — you stir, flip, and adjust constantly. Oven cooking is patient — you set up the conditions correctly at the start and trust the enclosed heat to do its work. This difference shapes everything about how you use it safely and effectively.
+A pan on the stove needs stirring. An oven needs patience, because hot air cooks the food from all sides.
 
-**Preheating** matters because an oven at the right temperature cooks food differently than one that is still warming up. Baked goods especially depend on precise heat from the moment they go in — a cake batter placed in a cold oven starts cooking too slowly, affecting rise and texture. Most ovens take 10–20 minutes to reach temperature; use the preheat signal or wait the full time before putting food in. The temperature you set on the dial is also not perfectly accurate — many ovens run 25°F hotter or cooler than the display. An inexpensive oven thermometer placed inside tells you what the oven actually reaches, which helps explain why your brownies keep burning (oven runs hot) or cookies come out pale (oven runs cool).
+Most recipes want the oven hot before the food goes in. Many ovens take 10 to 20 minutes to heat up.
 
-**Protective equipment** is non-negotiable because oven surfaces, racks, pans, and steam all operate at temperatures that cause immediate burns. **Oven mitts** should cover your wrists and forearms, not just your hands — steam escaping from a covered dish will burn exposed skin. Always pull a rack out before lifting a pan rather than reaching deep into the oven. Set hot pans on a heat-safe surface (a wire rack or folded towels), not directly on a cold counter or damp surface, where the temperature shock can warp thin pans.
+Then the food goes in and the door stays shut. If it is opened often, the heat falls out. A grown-up switches on the light and looks through the glass. A cake starts flat, then it rises, then it turns golden.
 
-**Checking doneness without opening the door** is a skill because every time you open the oven you release heat, dropping the internal temperature by 25–50°F and disrupting baking chemistry (especially in delicate items like soufflés and custards). Use the oven light to watch through the window, or wait until the minimum recommended time before opening. Doneness tests vary by food: a toothpick inserted in a cake should come out clean, a thermometer inserted in a roast should read the correct internal temperature, and roasted vegetables should be browned at the edges and tender when pierced with a fork. Learning these signals means you never need to guess.
+The timer tells you when to test. The food tells you when it is done. A toothpick comes out of a cake clean. A fork slides into vegetables. For chicken, a thermometer shows 165°F (74°C) in the thickest part.
+
+Every oven is a little different, so write your own times down.
+
+An oven can burn you in many ways: the door, the glass, the racks, the tray and the steam from under foil. Hot metal looks just like cold metal.
+
+That is why a grown-up opens the door, moves trays and does the tests. Their mitts are thick, dry and long.
+
+You keep away from the oven, also after the baking. If you see a tray that may be hot, do not touch it, and tell the others.
+
+A hot glass dish never goes on a wet place, because it can break.
+
+At the very end a grown-up checks one thing: is the oven off?

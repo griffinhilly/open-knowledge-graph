@@ -1,0 +1,491 @@
+{
+ "topic": "what-is-speed",
+ "understand": {
+  "what": "speed says how far something goes in a certain time: distance divided by time",
+  "both": "to compare two speeds you need both how far and how long",
+  "ahead": "the one in front, or the one who gets there first, is not always the faster one: look where and when each started",
+  "average": "most things speed up and slow down; the average speed is the whole way divided by the whole time",
+  "unit": "a speed always has two units, such as miles per hour, kilometers per hour or meters per second",
+  "keep": "60 miles per hour does not mean that anybody drives for an hour"
+ },
+ "can": {
+  "one": {
+   "claim": "produce",
+   "does": "finds the distance for one hour from a whole trip"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "compares two speeds from distance and time"
+  },
+  "think": {
+   "claim": "explain",
+   "does": "judges a speed when starts, stops or times are not the same"
+  },
+  "race": {
+   "claim": "explain",
+   "does": "says who was faster when start or end is not the same"
+  },
+  "measure": {
+   "claim": "produce",
+   "does": "measures the speed of their own slow walk"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "uses a speed to plan a trip"
+  }
+ },
+ "errors": {
+  "repeats-a-number": {
+   "looks": "types one of the numbers from the question",
+   "suggests": "may not have worked anything out yet",
+   "next": "ask: is that for one, or for all of them?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "multiplies where sharing was needed",
+   "suggests": "both numbers are there, and times is well practiced",
+   "next": "ask: should one hour have more miles than the whole trip?"
+  },
+  "adds-or-takes-instead": {
+   "looks": "takes one number from the other",
+   "suggests": "may see two numbers and no story",
+   "next": "draw as many boxes as the second number and share the first out"
+  },
+  "one-off": {
+   "looks": "is one too many or one too few",
+   "suggests": "a small slip in the times table",
+   "next": "check: your answer times the second number"
+  },
+  "goes-by-one-number": {
+   "looks": "chooses the one with the bigger first number",
+   "suggests": "may look at how far it goes, and not at how long it takes",
+   "next": "work out how much for one, for both"
+  },
+  "mixes-up-the-two-numbers": {
+   "looks": "multiplies, or divides the other way round",
+   "suggests": "the step from two numbers to one is new",
+   "next": "ask: how far in one hour, or in one second?"
+  },
+  "calls-them-equal": {
+   "looks": "says they are the same",
+   "suggests": "may not have worked out both",
+   "next": "write the answer for one under A and under B"
+  },
+  "ahead-means-faster": {
+   "looks": "takes the one in front, or the first to arrive, as the faster one",
+   "suggests": "it is so in most races; at ages 6 to 8 many go by who is closer to the end",
+   "next": "ask: did both start at the same place and time?"
+  },
+  "needs-a-whole-hour": {
+   "looks": "thinks miles per hour only counts after an hour",
+   "suggests": "the word hour sounds like that",
+   "next": "ask: how far in half an hour?"
+  },
+  "speed-never-changes": {
+   "looks": "takes the average as the speed at every moment",
+   "suggests": "one number is given for the whole trip",
+   "next": "ask: what did the car do at the red light?"
+  },
+  "less-time-means-faster": {
+   "looks": "takes the one that took less time as the faster one",
+   "suggests": "looks at time only",
+   "next": "ask: how far did each one go?"
+  },
+  "needs-two-units": {
+   "looks": "does not miss the units",
+   "suggests": "a number alone looks complete",
+   "next": "ask: 2 what, in what time?"
+  },
+  "farther-means-faster": {
+   "looks": "takes the one that went farther as the faster one",
+   "suggests": "looks at distance only",
+   "next": "ask: how long did each one take?"
+  }
+ },
+ "lines": {
+  "speed.head-start": "which one was faster?",
+  "speed.head-start.why": "in the same time Red had to go a longer way",
+  "speed.early-start": "who went faster?",
+  "speed.early-start.why": "Tom did the same way in 10 minutes less",
+  "speed.short-trip": "how far does it get?",
+  "speed.short-trip.why": "60 miles is what it would do in a whole hour; half the time gives half the way",
+  "speed.average": "what do you know for sure?",
+  "speed.average.why": "it stood still at the lights, so at other times it must have been faster than 30",
+  "speed.still-behind": "which dog was faster?",
+  "speed.still-behind.why": "in the same 10 seconds Rex went the longer way",
+  "speed.late-train": "which one was faster?",
+  "speed.late-train.why": "A came in first, but took two hours; B did the same way in one hour and a half",
+  "speed.curve": "which one was faster?",
+  "speed.curve.why": "the curve is longer, and both took the same time",
+  "speed.quarter": "how far does it get?",
+  "speed.quarter.why": "40 miles in a whole hour; a quarter of the time gives a quarter of the way",
+  "speed.two-hours": "how far does it get?",
+  "speed.two-hours.why": "12 miles in the first hour and 12 more in the second",
+  "speed.bench": "what was the speed on the bench?",
+  "speed.bench.why": "on the bench the walker did not move; the average is for the whole trip",
+  "speed.unit": "what is missing on the sign?",
+  "speed.unit.why": "2 inches in a minute and 2 miles in an hour are very different",
+  "speed.measure": "what must you measure?",
+  "speed.measure.why": "speed is distance divided by time, so you need both",
+  "speed.mo-jo": "who walked faster?",
+  "speed.mo-jo.why": "nobody said how long each of them took",
+  "speed.li-sue": "who went faster?",
+  "speed.li-sue.why": "both the way and the time are missing",
+  "speed.late-swimmer": "who swam faster?",
+  "speed.late-swimmer.why": "Ada did the same way in 5 seconds less"
+ },
+ "tasks": [
+  {
+   "id": "miles-in-one-hour",
+   "can": "one",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "perOne",
+   "params": {
+    "kind": "speed",
+    "per": [
+     3,
+     12
+    ],
+    "many": [
+     2,
+     9
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "which-one-is-faster",
+   "can": "compare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "perOneMore",
+   "params": {
+    "kind": "speed",
+    "per": [
+     3,
+     12
+    ],
+    "many": [
+     2,
+     9
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "look-at-start-and-end",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "speed",
+    "items": [
+     {
+      "id": "head-start",
+      "show": "Two toy cars start at the same moment. Red starts far behind Blue. They stop at the same moment, side by side.",
+      "a": "Red",
+      "no": {
+       "Blue": "ahead-means-faster",
+       "Both the same": "ahead-means-faster"
+      }
+     },
+     {
+      "id": "early-start",
+      "show": "Mia left home at 8:00 and Tom at 8:10. They took the same road and got to school together.",
+      "a": "Tom",
+      "no": {
+       "Mia": "ahead-means-faster",
+       "Both the same": "ahead-means-faster"
+      }
+     },
+     {
+      "id": "short-trip",
+      "show": "A car drives at 60 miles per hour all the time, for only half an hour.",
+      "a": "30 miles",
+      "no": {
+       "60 miles": "needs-a-whole-hour",
+       "120 miles": "mixes-up-the-two-numbers"
+      }
+     },
+     {
+      "id": "average",
+      "show": "A car trip was 30 miles long and took one hour. There were red lights on the way.",
+      "a": "Its average speed was 30 miles per hour.",
+      "no": {
+       "It drove at exactly 30 miles per hour the whole time.": "speed-never-changes",
+       "It never went faster than 30 miles per hour.": "speed-never-changes"
+      }
+     },
+     {
+      "id": "still-behind",
+      "show": "Two dogs run for 10 seconds. Rex starts far behind Pip. At the end Rex is only a little behind.",
+      "a": "Rex",
+      "no": {
+       "Pip": "ahead-means-faster",
+       "Both the same": "ahead-means-faster"
+      }
+     },
+     {
+      "id": "late-train",
+      "show": "Two trains go the same way. Train A runs from 1:00 to 3:00. Train B runs from 2:00 to 3:30.",
+      "a": "Train B",
+      "no": {
+       "Train A": "ahead-means-faster",
+       "Both the same": "ahead-means-faster"
+      }
+     },
+     {
+      "id": "curve",
+      "show": "Two ants leave one crumb together and reach the next crumb together. The red ant walks a big curve, the black ant a straight line.",
+      "a": "The red ant",
+      "no": {
+       "The black ant": "less-time-means-faster",
+       "Both the same": "ahead-means-faster"
+      }
+     },
+     {
+      "id": "quarter",
+      "show": "A bus drives at 40 miles per hour all the time, for a quarter of an hour.",
+      "a": "10 miles",
+      "no": {
+       "40 miles": "needs-a-whole-hour",
+       "160 miles": "mixes-up-the-two-numbers"
+      }
+     },
+     {
+      "id": "two-hours",
+      "show": "A boat goes 12 miles per hour all the time, for two hours.",
+      "a": "24 miles",
+      "no": {
+       "12 miles": "needs-a-whole-hour",
+       "6 miles": "mixes-up-the-two-numbers"
+      }
+     },
+     {
+      "id": "bench",
+      "show": "A walker rests on a bench for a while. For the whole trip the average speed was 3 miles per hour.",
+      "a": "Zero",
+      "no": {
+       "3 miles per hour": "speed-never-changes",
+       "6 miles per hour": "mixes-up-the-two-numbers"
+      }
+     },
+     {
+      "id": "unit",
+      "show": "A sign says: the speed of this snail is 2.",
+      "a": "The units, such as inches per minute.",
+      "no": {
+       "Nothing.": "needs-two-units",
+       "The name of the one who measured the snail.": "needs-two-units"
+      }
+     },
+     {
+      "id": "measure",
+      "show": "You want to know the speed of a toy car.",
+      "a": "How far it goes and how long it takes.",
+      "no": {
+       "How far it goes.": "farther-means-faster",
+       "How long it takes and how big its wheels are.": "less-time-means-faster"
+      }
+     },
+     {
+      "id": "mo-jo",
+      "show": "Mo walked farther than Jo today.",
+      "a": "You cannot tell from this.",
+      "no": {
+       "Mo": "farther-means-faster",
+       "Jo, who had the shorter way to go.": "less-time-means-faster"
+      }
+     },
+     {
+      "id": "li-sue",
+      "show": "Li got home before Sue. They came from different places and left at different times.",
+      "a": "You cannot tell from this.",
+      "no": {
+       "Sue": "mixes-up-the-two-numbers",
+       "Li, since the first one home is faster.": "ahead-means-faster"
+      }
+     },
+     {
+      "id": "late-swimmer",
+      "show": "Ada and Bo swim one length of the pool. Ada starts 5 seconds after Bo. They touch the wall together.",
+      "a": "Ada",
+      "no": {
+       "Bo": "ahead-means-faster",
+       "Both the same": "ahead-means-faster"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "two-toys-one-winner",
+   "can": "race",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "plan": "red starts two hands behind blue; both start together and stop together, side by side",
+      "ans": "red: a longer way in the same time"
+     },
+     {
+      "plan": "red starts three hands behind blue; both start together and stop together, and red is still a little behind",
+      "ans": "red, though it never got in front: it went farther in the same time"
+     },
+     {
+      "plan": "both start together from one line and go equally far; blue gets there first",
+      "ans": "blue: the same way in less time"
+     },
+     {
+      "plan": "red goes round in a big curve and blue goes straight; both start together from one line and get to the same end together",
+      "ans": "red: its curved way is longer"
+     }
+    ]
+   },
+   "materials": "two toy cars or other small things, one red, one blue, or two you can tell apart | a table or a bare floor",
+   "setup": "practice alone first; go slowly, each hand at a steady speed | the race: {plan}",
+   "ask": "say: watch the whole race. which one was faster? | child decides before any talk; show it again if asked | ask: how do you know? | lay a string along each way and compare the strings | answer: {ans} | then child plans a race that will fool you",
+   "watch": [
+    {
+     "see": "talks about both the way and the time",
+     "means": "has what speed is made of",
+     "next": "ask: could the slower one win? how?"
+    },
+    {
+     "see": "says the one in front at the end",
+     "means": "goes by the last look; common up to about eight",
+     "next": "show it again: where did each one start?"
+    },
+    {
+     "see": "says the one that went farther, when the times were not the same",
+     "means": "looks at distance only",
+     "next": "ask: did they stop at the same moment?"
+    },
+    {
+     "see": "says both were the same because they came in together",
+     "means": "goes by the end",
+     "next": "compare the two strings"
+    }
+   ],
+   "safety": "string never around a neck; put it away after | small toys: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "your-own-slow-speed",
+   "can": "measure",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "way": "heel to toe, each foot touching the last"
+     },
+     {
+      "way": "in very slow, very big steps"
+     },
+     {
+      "way": "on hands and knees"
+     }
+    ]
+   },
+   "materials": "a measuring tape or a ruler and string | a timer | tape or a sock to mark start and end | paper; a calculator is fine",
+   "setup": "a clear strip of floor | mark the start",
+   "ask": "say: go {way}, for exactly 10 seconds. I say go and stop | mark where you stop, and measure from the start | ask: how far did you go in one second? how do you find out? | divide the distance by 10; tell it with both units, such as centimeters per second | ask: how far would you get in one minute, if you kept it up? | how can you check that? | do it twice: do you get the same?",
+   "watch": [
+    {
+     "see": "divides by 10 and says both units",
+     "means": "can make a speed out of two measurements",
+     "next": "ask: what if I had stopped you after 5 seconds?"
+    },
+    {
+     "see": "gives only the distance",
+     "means": "half of a speed",
+     "next": "ask: in what time?"
+    },
+    {
+     "see": "gets another number the second time",
+     "means": "normal: nobody moves like a machine",
+     "next": "ask: which number would you tell a friend? | the average is a good choice"
+    },
+    {
+     "see": "wants to race",
+     "means": "that is fun, and it is not measured here",
+     "next": "race against your own number, not against another person"
+    }
+   ],
+   "safety": "clear the floor, no socks on a slippery floor | easy pace, no running indoors | stop if dizzy or if anything hurts; a toy that rolls or is pushed can take the walk instead"
+  },
+  {
+   "id": "when-must-we-leave",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "the nearest park or playground"
+     },
+     {
+      "place": "the bus stop or the nearest shop"
+     },
+     {
+      "place": "a friend's or a relative's home that you can walk to"
+     }
+    ]
+   },
+   "materials": "a map on paper or on your phone, with a scale | a timer | paper",
+   "setup": "plan a walk to {place}; nobody needs to go today",
+   "ask": "ask: when must we leave to be there at three o'clock? what do we need to know? | let your child find it: how far it is, and how fast we walk | measure the walking speed: walk for one minute at your usual pace along a safe path, and see how far you got | then work it out | ask: what could make it slower? how much time will you add? | if you go there one day: compare plan and real time",
+   "watch": [
+    {
+     "see": "asks for both the distance and the speed",
+     "means": "sees what a plan like this needs",
+     "next": "ask: and on a bike?"
+    },
+    {
+     "see": "guesses a time",
+     "means": "may be a good guess",
+     "next": "ask: how would you show that to somebody who does not believe it?"
+    },
+    {
+     "see": "forgets waiting, hills or a tired friend",
+     "means": "a clean number on paper",
+     "next": "ask: what happened the last time we walked?"
+    },
+    {
+     "see": "multiplies or divides the wrong way round",
+     "means": "a lot of steps at once",
+     "next": "make a small table: 1 minute, 2 minutes, 5 minutes"
+    }
+   ],
+   "safety": "measure away from traffic, with you beside your child | no real address shared online"
+  }
+ ],
+ "left_out": {
+  "kilometers, meters": "the screen uses miles; the cards take any unit",
+  "acceleration": "later"
+ },
+ "sources": [
+  "https://www.staff.uni-mainz.de/oberfeld/downloads/keshavarz_et_al_2010.pdf"
+ ]
+}

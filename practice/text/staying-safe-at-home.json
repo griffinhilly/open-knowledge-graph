@@ -1,0 +1,165 @@
+{
+ "title": "Staying safe at home",
+ "intro": "Grown-ups make a home safe with locks, height, distance and being near, because a young child who knows a rule may still not follow it. Your child can learn to stop, leave it and tell a grown-up, and to get out with a grown-up when the smoke alarm sounds, never hiding.",
+ "errors": {},
+ "tasks": {
+  "look-from-down-low": {
+   "title": "Look from down low",
+   "materials": "Your phone or paper for a list.",
+   "setup": "This is your job. First, without your child, get down to your child's height in {room}. Look for these: {look}. Move or lock what is dangerous. Then bring your child in, beside you.",
+   "say": "\"I am checking this room is ready for you. What can you reach from here?\" Have your child show by pointing only. Look for what you missed. Move or lock the most dangerous thing now, and the rest today.",
+   "watch": [
+    {
+     "see": "Points to something you had not seen.",
+     "means": "Children see low places well.",
+     "next": "Move it, lock it or fix it now. Say thanks."
+    },
+    {
+     "see": "Wants to touch what was found.",
+     "means": "Of course.",
+     "next": "Get it out of reach first and talk later."
+    },
+    {
+     "see": "Starts to climb to show you.",
+     "means": "This is useful news for you. Stop the climb kindly.",
+     "next": "Fix that furniture to the wall. Move the tempting thing down low or away."
+    },
+    {
+     "see": "Knows the rule, \"Do not touch.\"",
+     "means": "Knowing is not the same as not touching.",
+     "next": "Lock it all the same."
+    }
+   ],
+   "safety": "Go first and hold anything risky yourself. Keep medicine and cleaning products locked, up high, out of sight and in their own containers. If your child may have swallowed something, call Poison Help at 1-800-222-1222 at once. Call 911 if your child collapses, has a seizure, has trouble breathing or cannot be woken. If your child may have swallowed a button battery, or has one in the nose or ear, go to the emergency room at once. Do not wait for signs. Do not make your child vomit, and give no food or drink. Call the National Battery Ingestion Hotline at 1-800-498-8666 on the way, and ask about honey (only over 12 months old). Never leave a young child alone in or near a bath or other water, even for a moment. Any gun must be unloaded and locked, with the ammunition locked apart."
+  },
+  "leave-it-and-tell": {
+   "title": "Leave it and tell",
+   "materials": "Paper, a paper cup and a toy as Bear.",
+   "setup": "Tell your child what it stands for. Use {thing}. Put it {where}. Bear finds it.",
+   "say": "\"Bear, stop! Hands back. Leave it. Come and tell me.\" Have Bear do it once. Then your child walks by and finds it. Ask, \"What do you do?\" Come at once and take it away.",
+   "watch": [
+    {
+     "see": "Leaves it and comes to you.",
+     "means": "Your child can do the steps in play. It does not show what your child would do alone.",
+     "next": "Come at once. Say, \"Thank you for telling me.\""
+    },
+    {
+     "see": "Leaves it, but does not come to tell.",
+     "means": "That is half of it.",
+     "next": "Act it with Bear: leave it, then feet go to the grown-up."
+    },
+    {
+     "see": "Brings it to you.",
+     "means": "Your child wants to help.",
+     "next": "Say, \"Next time, leave it there. Come and get me.\" Practice once more."
+    },
+    {
+     "see": "Picks it up or plays with it.",
+     "means": "It is only paper, or the pull is strong.",
+     "next": "Show it once more with Bear. Lock the real ones away."
+    },
+    {
+     "see": "Hides it.",
+     "means": "Your child may fear being in trouble.",
+     "next": "Say, \"You will never be in trouble for telling me.\""
+    }
+   ],
+   "safety": "Use paper only. Never use real medicine, candy, a real lighter, battery or bottle. Never call medicine candy. This game does not replace locks."
+  },
+  "beep-beep-out": {
+   "title": "Beep beep, out we go",
+   "materials": "Nothing. Choose a meeting place outside before you start, such as a tree, a lamp post or a neighbor's door, well away from the building.",
+   "setup": "Be with your child in {start}. Tell your child first, \"This is practice.\" Make the beep with your own voice.",
+   "say": "\"Beep, beep! Come to me. Out we go.\" Go out together, {how}. Leave toys. Meet at the place and stay there. Once your child knows the way, say, \"If you cannot get to me, go out the way we practiced. Feel a shut door with the back of your hand. If it is hot or has smoke behind it, use another way out. At our place, call 911 from outside.\" Ask, \"When may we go back in?\" The answer, for you: when firefighters say so. In practice today, you say when it is over. Then say, \"We never go back in for a toy or a pet. We tell the firefighters.\"",
+   "watch": [
+    {
+     "see": "Comes to you and goes out.",
+     "means": "Your child can follow the plan with you.",
+     "next": "Practice from another room, by day and one evening."
+    },
+    {
+     "see": "Goes to fetch a toy.",
+     "means": "Your child wants to save it.",
+     "next": "Say, \"Things stay. We go.\" Practice that part again."
+    },
+    {
+     "see": "Hides or covers their ears.",
+     "means": "The sound can frighten. Hiding is dangerous in a fire.",
+     "next": "Go to your child. Say, \"Never hide. Come to me.\" Use a softer beep next time."
+    },
+    {
+     "see": "Stands still.",
+     "means": "Your child needs you to lead.",
+     "next": "Take your child's hand. Decide which grown-up fetches this child."
+    },
+    {
+     "see": "Sleeps through the real alarm.",
+     "means": "Many young children do.",
+     "next": "Make this the plan: a grown-up goes and gets your child."
+    }
+   ],
+   "safety": "Use no real smoke, fire or matches. Keep the way clear. On stairs, walk upright and hold the rail and your child's hand. Use no elevator. Outside, hold hands and keep the meeting place away from cars. Do not use a window or fire escape for practice. For grown-ups: still plan to fetch your child, and do not count on your child getting out alone. Have a working smoke alarm on every level and in or near each bedroom, and test them monthly. Know two ways out. Everybody gets out at once, takes nothing and shuts doors behind them. Feel a shut door with the back of your hand. If it is hot or has smoke behind it, it stays shut: use another way out. If there is no other way out, stay behind the shut door, call 911 and signal at the window. Crawl low under smoke only if that is the only way out. Go to the meeting place, call 911 from outside and never go back in."
+  },
+  "the-kitchen-line": {
+   "title": "The kitchen line",
+   "materials": "Things for your child's job, a box that plays the stove and an empty cold pan.",
+   "setup": "For the line, use {line}. Put the box on a table. It plays the stove. Stand at it with the empty pan. Set the line at least 3 feet from the box. Your child's place is behind the line.",
+   "say": "\"The box is the stove, and I cook. This is your side.\" Your child does this there: {job}. Your child may call you, and you come to the line.",
+   "watch": [
+    {
+     "see": "Stays on their own side.",
+     "means": "A job helps.",
+     "next": "When you really cook, keep your child at least 3 feet away where you can see them."
+    },
+    {
+     "see": "Comes over the line.",
+     "means": "Your child forgot, or wants to be near you.",
+     "next": "Walk your child back and bring the job closer to the line."
+    },
+    {
+     "see": "Goes over on purpose to see.",
+     "means": "Your child is testing the line.",
+     "next": "Laugh less and move your child back each time. If you cannot watch, use a gate or wait to cook."
+    },
+    {
+     "see": "Wants to see the pan.",
+     "means": "Your child is curious.",
+     "next": "Show the empty, cold pan."
+    }
+   ],
+   "safety": "The box and the pan are cold. When you really cook, the line does not keep your child safe alone, so watch your child the whole time. Use back burners and turn handles in. Hold no child in your arms while you cook or hold a hot drink. Leave nothing on the floor where you walk."
+  },
+  "why-is-it-locked": {
+   "title": "Why is it locked?",
+   "materials": "A toy as Pip, and a closed box or low cupboard with nothing risky in it.",
+   "setup": "Pretend that {thing} would be locked in here. Do not show your child where the real ones are kept. Keep it closed. Pip says, \"Open it! I want {thing}!\"",
+   "say": "\"Why is it locked? What would you tell Pip?\" For you to know, the answer is this: {why}. Then ask, \"What can Pip do if Pip finds one lying about?\" The answer is to leave it and tell a grown-up.",
+   "watch": [
+    {
+     "see": "Gives a reason and says what to do.",
+     "means": "Your child may know why.",
+     "next": "Ask, \"What else should be locked up?\""
+    },
+    {
+     "see": "Says it is locked because it is bad, or because they are little.",
+     "means": "That is a start, and partly true.",
+     "next": "Say why in one sentence: {why}."
+    },
+    {
+     "see": "Says, \"I am big. I can use it.\"",
+     "means": "Your child feels able.",
+     "next": "Say, \"That one is a grown-up job. This one is your job.\" Give your child a real one."
+    },
+    {
+     "see": "Tries to open it.",
+     "means": "Your child is curious, as most children are.",
+     "next": "Say, \"It is only pretend.\" Later, without your child, check the real locks, and that everything is up high and out of sight."
+    }
+   ],
+   "safety": "Have nothing risky in the box or cupboard. Keep the real things locked, up high and out of sight. Do not make it a game to get it open.",
+   "values": {
+    "the wrong amount can make a person very ill, even medicine that helps; only a grown-up gives it": "the wrong amount can make a person very ill, even with medicine that helps, and only a grown-up gives it"
+   }
+  }
+ }
+}

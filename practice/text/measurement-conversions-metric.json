@@ -1,0 +1,128 @@
+{
+ "title": "Changing metric units",
+ "intro": "Your child is learning to change metric units of length, weight and liquid. The first part of a unit's name tells its size: kilo means 1,000, centi a hundredth and milli a thousandth.",
+ "errors": {
+  "goes-the-wrong-way": {
+   "means": "Your child may not picture which unit is larger.",
+   "next": "Ask, \"Which unit is smaller?\" It takes more of the smaller one."
+  },
+  "one-place-off": {
+   "means": "Your child may know the way, but not the number that links the two units.",
+   "next": "Say the link first. Ask, \"How many of the small one make one of the large one?\""
+  },
+  "adds-or-takes-instead": {
+   "means": "Your child may know the number that links the units, but not what to do with it.",
+   "next": "Draw one large unit filled with small ones, then a second one."
+  },
+  "keeps-the-number": {
+   "means": "Your child may think that only the word changes.",
+   "next": "Draw one large unit filled with small ones."
+  },
+  "mixes-the-steps": {
+   "means": "Your child may know that it is a number with zeros, but not which one.",
+   "next": "Read the first part of each name: deci is a tenth, centi a hundredth, milli a thousandth, kilo a thousand."
+  }
+ },
+ "tasks": {
+  "ten-hundred-thousand": {
+   "title": "10, 100 or 1,000?",
+   "about": "This checks whether your child knows how many of one unit make another."
+  },
+  "change-it-both-ways": {
+   "title": "Change the unit",
+   "about": "This checks whether your child can change lengths, weights and amounts of liquid, both ways."
+  },
+  "one-thing-three-units": {
+   "title": "One thing, three units",
+   "materials": "You need a tape measure with centimeters and millimeters, and paper with three columns: mm, cm, m.",
+   "setup": "Measure this in centimeters, to the nearest whole one, and write it in the middle column: {x}.",
+   "say": "Ask, \"What will it be in millimeters? And in meters? Write it before you look.\" Check with the tape: count the small lines and look at the 100 mark. Ask, \"Did the thing change? Why is one number so large and the other so small? What do the digits do?\" For example, 84 cm is 840 mm and 0.84 m.",
+   "watch": [
+    {
+     "see": "Says: small unit, many; large unit, few.",
+     "means": "Your child has the reason for multiplying or dividing.",
+     "next": "Ask, \"What would it be in kilometers?\""
+    },
+    {
+     "see": "Makes the number larger for meters.",
+     "means": "Your child may link a large unit with a large number.",
+     "next": "Ask, \"Is it more than one meter or less?\" Look at the tape."
+    },
+    {
+     "see": "Takes 10 between centimeters and meters.",
+     "means": "Your child may think each step is ten.",
+     "next": "Find the 100 on the tape. That is one meter."
+    },
+    {
+     "see": "Says to just move the point.",
+     "means": "This works, but does not tell which way.",
+     "next": "Ask, \"How do you know which way, without a rule?\""
+    }
+   ],
+   "safety": "Let the metal tape run back slowly. Its edge and end can cut or pinch."
+  },
+  "is-this-right": {
+   "title": "Is this right?",
+   "materials": "You need paper, a pencil and a ruler.",
+   "setup": "Write on a slip: {s}.",
+   "say": "Say, \"Kim changed the unit. Can it be? Think of the real length, weight or amount before you do any sum.\" If it is wrong, ask, \"What did Kim do? Put it right.\" Then your child writes one for you, right or wrong. Answer: {a}.",
+   "watch": [
+    {
+     "see": "Pictures the size first, then works it out.",
+     "means": "Your child checks by sense and by number.",
+     "next": "Ask, \"Which wrong answer would be the most dangerous in real life?\""
+    },
+    {
+     "see": "Works it out, without asking if it makes sense.",
+     "means": "The sum is fine, but the check is missing.",
+     "next": "Say, \"Show me with your hands, or name something that big.\""
+    },
+    {
+     "see": "Says a right one is wrong.",
+     "means": "Your child may expect a mistake each time.",
+     "next": "Ask, \"How many of the small unit make one large one?\""
+    },
+    {
+     "see": "Finds the mistake, but not how it came about.",
+     "means": "That is the harder part.",
+     "next": "Ask, \"Which number did Kim use: 10, 100 or 1,000? Did Kim multiply, divide or add?\""
+    }
+   ]
+  },
+  "add-what-does-not-match": {
+   "title": "Units that don't match",
+   "materials": "You need paper and a pencil.",
+   "setup": "Read this aloud and write down only the numbers with their units: {q}",
+   "say": "Ask, \"What must you do before you add or take away? Which unit will you choose? Why?\" Your child works it out. Tell a true story: in 1999 a spacecraft was lost at Mars. One team had worked in metric units, another in US units, and nobody noticed that the numbers did not match. Ask, \"How could they have noticed?\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Brings all to one unit first, and says which and why.",
+     "means": "Your child is ready to use units together.",
+     "next": "Ask, \"Would another unit have been easier?\""
+    },
+    {
+     "see": "Adds the bare numbers.",
+     "means": "This is the usual slip. The space team also had each other's numbers, but not the units.",
+     "next": "Point to two of the numbers. Ask, \"That many what? And that many what?\""
+    },
+    {
+     "see": "Chooses the large unit and gets fractions or a point.",
+     "means": "This is right, and harder.",
+     "next": "Ask, \"In which unit are there only whole numbers?\""
+    },
+    {
+     "see": "Gives a number without a unit at the end.",
+     "means": "Then the next person has the same trouble.",
+     "next": "Ask, \"That many what?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "link": "How many does it take? Tap one. Then tap the check mark.",
+  "link.ten": "These two units are neighbors in the metric chain. One step is ten.",
+  "link.hun": "There are two steps in the metric chain. Ten times ten is 100.",
+  "link.tho": "There are three steps in the metric chain. Ten times ten times ten is 1,000.",
+  "link.ton": "A metric ton is 1,000 kilograms. Its name does not show the number, so it has to be learned."
+ }
+}

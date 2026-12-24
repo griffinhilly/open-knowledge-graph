@@ -30,10 +30,16 @@ status: validated
 # Scaled Bar Graphs
 
 ## Core Idea
-A scaled bar graph uses a scale other than 1 (e.g., each unit represents 2, 5, or 10) to display larger data sets compactly. Students read the scale, determine the value of each bar, and answer comparison questions: 'How many more?', 'How many in all?'. They also create scaled bar graphs from data tables.
+On this kind of bar graph, one line at the side is worth more than 1. It may be worth 2, 5, 10 or 20. That way large numbers fit on a page. Before you read any bar, find out what one line is worth. Then read each bar that way and compare the bars. You can ask how many more one bar shows than another, or how many they show in all. You can also draw a graph like this yourself, using the numbers in a table.
 
 ## How It's Best Learned
-Start by reading pre-made bar graphs with different scales, identifying the scale first. Then have students create their own using survey data from class. Explicitly compare a scale-of-1 graph to a scale-of-5 graph for the same data.
+1. Look at the side of the graph first. What is one line worth?
+2. If only some lines have a number, share out the distance. From 0 to 20 in 4 even steps means 5 for each step.
+3. Read a bar by going straight across from its top. Halfway between two lines is half a step.
+4. Draw one table twice, once with steps of 5 and once with steps of 10. The numbers stay the same, and the bars get half as high.
+5. Make a graph of large numbers of your own, such as the minutes you spent on four things yesterday. Choose the step by the largest number.
+
+If you are stuck, write the missing numbers beside the lines before you read any bar.
 
 ## Common Misconceptions
 - Reading bars between gridlines incorrectly when the scale is not 1.
@@ -50,7 +56,7 @@ Start by reading pre-made bar graphs with different scales, identifying the scal
     - "11 students — because 6 + 5 = 11"
     - "15 students — because the scale adds 5 per bar"
   answer: 1
-  explanation: "The scale tells you what each gridline represents. If each unit = 5, then a bar at the 6th gridline represents 6 × 5 = 30. Reading the bar height as a face value (6) is the most common error on scaled bar graphs — it ignores the scale entirely."
+  explanation: "The scale tells you what each gridline represents. If each unit = 5, then a bar at the 6th gridline represents 6 × 5 = 30. 6 is the number of lines, not of students."
 
 - question: "On a scaled bar graph where each unit = 10, the 'red' bar reaches halfway between the 30 and 40 gridlines, and the 'blue' bar reaches the 50 gridline. How many more students chose blue than red?"
   type: multiple-choice
@@ -70,20 +76,26 @@ Start by reading pre-made bar graphs with different scales, identifying the scal
 - question: "The main reason to use a scale greater than 1 on a bar graph is to make large data sets fit into a readable, practical chart."
   type: true-false
   answer: true
-  explanation: "Scaling compresses large numbers visually. A graph showing 340 students at scale = 1 would need a 340-unit axis. At scale = 10, the same data fits in 34 units. The visual relationships between bars are preserved; only the labeling changes. Scaling doesn't distort the data — it makes it manageable."
+  explanation: "Think of a bar for 340 students. With steps of 1, it would be 340 squares high. With steps of 10, it is 34 squares high. With steps of 50, it is not even 7 squares high. The numbers stay the same. Only the picture gets smaller."
 
 - question: "What is the first thing you should do before reading any bar on a scaled bar graph, and why?"
   type: short-answer
-  answer: "Identify the scale — find out what value each gridline unit represents. Without knowing the scale, you cannot convert bar height into an actual quantity."
-  explanation: "The same bar height means completely different values depending on the scale. A bar at height 4 means 4 students at scale=1, 20 students at scale=5, and 40 students at scale=10. The scale is the key that unlocks the numbers. Always read it first — it's usually labeled on the y-axis or in a legend."
+  answer: "Find out what one line is worth. Without that, you cannot tell how many a bar shows."
+  explanation: "A bar up to the 4th line is 4 with steps of 1. It is 20 with steps of 5 and 40 with steps of 10. The numbers at the side tell you which it is."
 ```
 
 ## Explainer
 
-You've already worked with basic bar graphs where each unit on the vertical axis stands for exactly one thing — one student, one vote, one item. A **scaled bar graph** uses the same visual format but changes the meaning of each unit. When the scale says "each square = 5 students," a bar that reaches the 4th gridline represents 4 × 5 = 20 students, not 4. The bars still communicate quantity through height, but you must translate height into value using the scale.
+You know bar graphs where one line is 1. Now look at a graph where the side says that each line is 5 students. A bar goes up to the 4th line. It does not show 4 students. It shows 4 × 5 = 20 students.
 
-Why would anyone use a scale other than 1? Because data can be large. If a school has 340 students and you want to graph attendance by grade, a scale-of-1 bar graph would need to be 340 units tall — impractical to draw or read. A scale of 10 collapses the same data into a 34-unit bar. A scale of 20 makes it 17 units. **Scaling** is a compression tool that makes large numbers visually manageable without losing the ability to compare and calculate.
+Why would anybody draw it this way? Think of a school with 60 to 80 students in each grade. You want one bar for each grade. If each step is 1, the tallest bar is 80 squares high. That hardly fits on a page. With steps of 10, it is only 8 squares high. With steps of 20, it is only 4.
 
-The critical habit is: **identify the scale before reading any bar**. Look at the y-axis label (e.g., "Number of Students"), find the gridlines, and determine what each unit represents. If the scale is 5 and a bar reaches the 6th gridline, the value is 30 — not 6. When a bar falls between two gridlines, you estimate: if the scale is 10 and a bar is halfway between 40 and 50, the value is 45.
+There is a price. With a large step, small differences are hard to see. Two graphs of the same numbers can look high or flat only because the step is different. So compare the numbers, not the pictures.
 
-Answering comparison questions ("how many more X than Y?") works the same as with scale-1 graphs — find both values, then subtract. The only added step is converting bar heights to real values using the scale first. Once you have the actual numbers, the arithmetic is ordinary subtraction or addition. A bar graph's job is to make comparisons fast and visual; the scale is just the key that unlocks the numbers.
+Sometimes not every line has a number. Then count the steps between two numbers and share them out. Say the side goes from 0 to 150 in 5 steps. Each step is worth 30.
+
+A bar can also end between two lines. A bar halfway between the lines for 40 and 50 shows 45. If it ends somewhere else between two lines, you can only say about how many it shows.
+
+To find how many more, first read both bars. Then take the smaller number from the larger one. Say each line is worth 10. One bar reaches the 7th line, so it shows 70. Another reaches the 4th line, so it shows 40. The first bar shows 30 more.
+
+So each time you meet a new graph, look at the side first. Then read the bars.

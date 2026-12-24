@@ -1,0 +1,403 @@
+{
+ "topic": "washing-hands-and-hygiene",
+ "understand": {
+  "germs": "germs are far too small to see | most do no harm, some can make people sick | hands carry them to mouth, nose and eyes",
+  "how": "wet, soap, rub all over about 20 seconds, rinse, dry | backs, between fingers, thumbs, under nails",
+  "soap": "soap loosens oil, dirt and germs so that water can carry them away | cold or warm water both work",
+  "when": "before eating or making food | after the toilet | after coughing, sneezing or blowing the nose | after animals, soil, trash or play outdoors",
+  "gel": "hand sanitizer: only when there is no soap and water, at least 60 percent alcohol, a grown-up puts it on and watches; not for dirty or greasy hands"
+ },
+ "can": {
+  "steps": {
+   "claim": "produce",
+   "does": "washes hands at a real moment, with the steps in an order that works"
+  },
+  "allover": {
+   "claim": "produce",
+   "does": "gets paint off every side of the hands"
+  },
+  "soap": {
+   "claim": "explain",
+   "does": "finds out what soap adds to water"
+  },
+  "travel": {
+   "claim": "explain",
+   "does": "follows marks from hand to thing to hand and links them with germs"
+  },
+  "when": {
+   "claim": "transfer",
+   "does": "says what a toy should do next, and why"
+  },
+  "stop": {
+   "claim": "explain",
+   "does": "finds a place in a story where the germs could have been stopped"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "you-tell-me-how",
+   "can": "steps",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "when": [
+      "before a meal or snack",
+      "after the toilet",
+      "after playing outside"
+     ],
+     "timer": [
+      "a song that lasts about 20 seconds",
+      "slow counting to 20 together"
+     ]
+    }
+   },
+   "materials": "sink | soap | clean towel | a steady stool, if needed | {timer}",
+   "setup": "{when} | adult sets the water: cool or a little warm, tested on your own wrist",
+   "ask": "say: I forgot how. what do I do first? and now? | do it as child says, while child washes too | rub for {timer} | steps for you: wet, soap, rub everywhere, rinse, dry",
+   "watch": [
+    {
+     "see": "leads through all the steps",
+     "means": "may know the routine",
+     "next": "ask: how do we get between the fingers?"
+    },
+    {
+     "see": "leaves out the soap",
+     "means": "water feels like enough",
+     "next": "hold up your hands: what takes the dirt off? put the soap where it is easy to see"
+    },
+    {
+     "see": "is done in a few seconds",
+     "means": "20 seconds is long",
+     "next": "sing it through; or you count and child rubs"
+    },
+    {
+     "see": "plays with the water",
+     "means": "water is lovely",
+     "next": "tap off while you rub, on again to rinse"
+    },
+    {
+     "see": "needs help with taps, reach or rubbing",
+     "means": "help is part of it",
+     "next": "wash together, your hands around theirs if they like"
+    }
+   ],
+   "safety": "adult controls the hot tap; water heater at 120 F (49 C) or lower | stay beside a child on a stool | wipe up wet floors"
+  },
+  {
+   "id": "spots-to-find",
+   "can": "allover",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "on your child's hands",
+      "on your hands, and your child washes them"
+     ],
+     "tell": [
+      "Tell me when they are clean",
+      "Stop when you think every bit is gone"
+     ]
+    },
+    "rows": [
+     {
+      "spot": "between the fingers",
+      "miss": "slide the fingers of one hand between the fingers of the other"
+     },
+     {
+      "spot": "on the backs of the hands",
+      "miss": "rub the back of one hand with the palm of the other"
+     },
+     {
+      "spot": "around the thumbs",
+      "miss": "hold one thumb in the other hand and twist"
+     },
+     {
+      "spot": "on the fingertips by the nails",
+      "miss": "scratch the fingertips softly in the other palm"
+     }
+    ]
+   },
+   "materials": "washable paint, a thin smear | soap | sink or bowl | old towel",
+   "setup": "put a little paint {spot}, {who} | let it dry for a minute | {tell} is all you say; do not point to the place",
+   "ask": "say: get these hands really clean. {tell} | when child says done, look at all sides together | is there paint left {spot}?",
+   "watch": [
+    {
+     "see": "turns the hands and gets it all",
+     "means": "may know that hands have more than one side",
+     "next": "next time put it in two places"
+    },
+    {
+     "see": "paint left {spot}",
+     "means": "an easy place to miss",
+     "next": "show this move: {miss}"
+    },
+    {
+     "see": "washes only the palms",
+     "means": "palms are what we see and use",
+     "next": "ask: what is on the other side?"
+    },
+    {
+     "see": "loves the paint and does not want it off",
+     "means": "fine",
+     "next": "make prints first, wash after"
+    }
+   ],
+   "safety": "paint: fingerpaint, or washable paint whose label allows it on hands; wash off straight after; away from eyes and mouth; leave out if skin is sore | cool or slightly warm water, tested by adult | bowl: plastic, stay beside child, empty it at once after | wipe wet floors"
+  },
+  {
+   "id": "soap-or-no-soap",
+   "can": "soap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "on": [
+      "two plastic lids",
+      "two plastic plates"
+     ],
+     "first": [
+      "the plain water one first",
+      "the soapy one first"
+     ]
+    }
+   },
+   "materials": "{on} | a few drops of cooking oil | dish or hand soap | two plastic bowls of slightly warm water | paper towel",
+   "setup": "rub a thin film of oil on both, let child feel it | one gets rubbed in plain water, one in water with soap | {first}, the same time for each, count to 20",
+   "ask": "before ask: which will come clean? why? | after, rinse both the same way under the tap, let them drip, then feel: which is still slippery? | without the rinse, soap itself feels slippery | answer: plain water leaves more oil behind; soap helps water lift it off | say: soap helps lift oil and germs off hands in the same way",
+   "watch": [
+    {
+     "see": "says the soap got it off",
+     "means": "may see what soap does",
+     "next": "ask: so what do we need at the sink?"
+    },
+    {
+     "see": "says water got it off too",
+     "means": "some does come off with water alone",
+     "next": "feel both again, or wipe each with a paper towel and look at the marks"
+    },
+    {
+     "see": "says the bubbles did it",
+     "means": "bubbles come with soap; the soap does the work",
+     "next": "take away most of the bubbles and try again"
+    },
+    {
+     "see": "is happy just washing",
+     "means": "that is practice too",
+     "next": "wash both together, ask once which feels slippery"
+    }
+   ],
+   "safety": "oil on the floor is slippery: wipe it up | soap away from eyes | stay beside child; empty both bowls at once after | oil: check allergies"
+  },
+  {
+   "id": "chalk-on-the-move",
+   "can": "travel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "whose": [
+      "your hand",
+      "your child's hand"
+     ]
+    },
+    "rows": [
+     {
+      "things": "a dark cup, a spoon and a door handle",
+      "end": "the cup, the spoon and the handle"
+     },
+     {
+      "things": "a dark cloth, a toy and a chair back",
+      "end": "the cloth, the toy and the chair"
+     },
+     {
+      "things": "a book with a dark cover, a dark sleeve and a light switch",
+      "end": "the book, the sleeve and the switch"
+     }
+    ]
+   },
+   "materials": "sidewalk chalk in a bright color | {things}",
+   "setup": "rub chalk thickly on {whose} | then touch: {things} | then shake hands with each other",
+   "ask": "ask: where has the chalk gone? find every place | then: chalk we can see; germs we cannot. what if this had been germs? | what could we have done before touching things? | answer: marks on {end} and on both hands; washing first would have stopped most of it | then wash and wipe up together",
+   "watch": [
+    {
+     "see": "finds the marks and says germs could travel like that",
+     "means": "may link touch with passing germs on",
+     "next": "ask: which things do lots of people touch?"
+    },
+    {
+     "see": "finds the marks, talks only about chalk",
+     "means": "the chalk is what is there",
+     "next": "say: germs ride on hands too, only we cannot see them"
+    },
+    {
+     "see": "says there are no germs, because none can be seen",
+     "means": "sensible, since eyes tell most things",
+     "next": "say: they are too small to see; doctors use a microscope"
+    },
+    {
+     "see": "worries about touching things",
+     "means": "may be frightened",
+     "next": "say: most germs do no harm, and washing takes care of it; stop there"
+    }
+   ],
+   "safety": "chalk dust away from faces; leave out for a child with asthma | not near eyes | bits of chalk: choking risk under 3 or if child mouths things | wipe the things and wash hands after; a light switch: you wipe it yourself, with a dry cloth only"
+  },
+  {
+   "id": "what-next-bear",
+   "can": "when",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "a toy bear",
+      "a doll"
+     ]
+    },
+    "rows": [
+     {
+      "what": "has just used the toilet, and its hands look clean",
+      "next": "wash with soap: after the toilet, every time",
+      "slip": "says no need, the hands look clean",
+      "about": "goes by what can be seen",
+      "then": "say: germs are too small to see, so we wash every time"
+     },
+     {
+      "what": "has petted a dog and now wants a cracker",
+      "next": "wash first, then eat",
+      "slip": "says eat the cracker",
+      "about": "food comes first, or the dog looked clean",
+      "then": "ask: where have those hands been? where are they going now?"
+     },
+     {
+      "what": "has sneezed into its hands and now wants to play with your toy",
+      "next": "wash first; next time sneeze into a tissue or elbow",
+      "slip": "says wipe them on a shirt, or just play",
+      "about": "wiping looks like cleaning",
+      "then": "ask: what is on the hands now? where will it go next?"
+     },
+     {
+      "what": "has been looking at a picture book on the sofa and wants to look at one more",
+      "next": "go on reading: no need to wash just now",
+      "slip": "says wash the hands",
+      "about": "has learned washing as a rule for everything; no harm done",
+      "then": "say: washing is for certain times; ask: which times do we know?"
+     }
+    ]
+   },
+   "materials": "{who} | a cloth as a pretend sink",
+   "setup": "act it out: {who} {what}",
+   "ask": "ask: what should {who} do next? why? | then {who} does as child says | answer: {next}",
+   "watch": [
+    {
+     "see": "gives the answer with a reason",
+     "means": "may know what makes washing worth it",
+     "next": "ask: when else do we wash?"
+    },
+    {
+     "see": "gives the answer, no reason",
+     "means": "the rule may come before the reason",
+     "next": "ask: how come? then give one short reason yourself"
+    },
+    {
+     "see": "{slip}",
+     "means": "{about}",
+     "next": "{then}"
+    },
+    {
+     "see": "wants to act out the whole day",
+     "means": "fine",
+     "next": "let {who} meet a time to wash and a time with no need to"
+    }
+   ],
+   "safety": "pretend food only"
+  },
+  {
+   "id": "how-did-duck-get-sick",
+   "can": "stop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "show": [
+      "with two toys",
+      "with your hands as Bear and Duck"
+     ]
+    },
+    "rows": [
+     {
+      "way": "Bear has a cold and sneezes into a paw, then holds a block. Duck takes the block, then rubs an eye",
+      "stops": "sneeze into a tissue or elbow, wash paws, wash paws again before touching a face"
+     },
+     {
+      "way": "Bear has a sick belly, uses the toilet and does not wash, then takes a cracker from the bowl. Duck takes the next one",
+      "stops": "wash after the toilet, wash before eating"
+     },
+     {
+      "way": "Bear has a cold, wipes its nose with a paw and opens the door. Duck opens the door, then eats an apple",
+      "stops": "use a tissue, wash paws, Duck washes before eating"
+     }
+    ]
+   },
+   "materials": "two toys, or none | a block, a bowl or anything the story needs",
+   "setup": "act the story slowly, {show}: {way}. The next day Duck has the same sickness",
+   "ask": "ask: how might the germs have got from Bear to Duck? show me the way they went | then: where could somebody have stopped them? | possible places: {stops}",
+   "watch": [
+    {
+     "see": "follows the way from one to the other",
+     "means": "may see how germs can travel by hand",
+     "next": "ask: is there a second place to stop them?"
+    },
+    {
+     "see": "says it was from what Duck ate or touched",
+     "means": "right for part of the way: germs went from paw to thing to Duck",
+     "next": "ask: how did the germs get onto it?"
+    },
+    {
+     "see": "says Bear was bad",
+     "means": "germs are nobody's fault",
+     "next": "say: Bear did not know; what could Bear do next time?"
+    },
+    {
+     "see": "says Duck was out in the cold",
+     "means": "a common idea about being sick",
+     "next": "say: maybe; watch the paws, let us go through it again"
+    },
+    {
+     "see": "says it just happened",
+     "means": "the germs cannot be seen",
+     "next": "put a paper dot on Bear's paw as the germ and move it along"
+    }
+   ],
+   "safety": "pretend food only | paper dot: choking risk under 3 or if child mouths things | no scary talk about sickness"
+  }
+ ],
+ "left_out": {
+  "order the steps on screen": "shows knowing about washing, not doing it",
+  "glitter as germs": "small bits can scratch eyes and are hard to clean up; chalk shows the same",
+  "hand sanitizer as an activity": "swallowing even a little can be dangerous for children; the rule is in the lesson",
+  "baths, hair, clean clothes": "families do these differently | hands are the part with the clearest gain",
+  "brushing teeth": "its own topic"
+ }
+}

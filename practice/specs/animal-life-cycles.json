@@ -1,0 +1,555 @@
+{
+ "topic": "animal-life-cycles",
+ "understand": {
+  "stages": "an animal begins life, grows up, becomes an adult; adults can have young, and the young go through the same stages",
+  "circle": "the circle is about the kind of animal, not about one animal: one animal is born, grows old and dies; its young go on",
+  "adult": "an adult animal is grown even if it never has young",
+  "shapes": "some young look like small parents (cat, snake, grasshopper); some have quite another shape at first (butterfly, ladybug, frog)",
+  "start": "most kinds of animals begin in an egg outside the mother; nearly all mammals and some sharks, snakes and others are born live",
+  "time": "from days (fruit fly) to many years (elephant)"
+ },
+ "can": {
+  "shape": {
+   "claim": "recognize",
+   "does": "tells whether the young of an animal looks like its parents or has another shape"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts the stages of one life in order"
+  },
+  "circle": {
+   "claim": "explain",
+   "does": "gives the reason why the life of a kind goes on in a circle"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds and mends a wrong stage in a drawn life cycle"
+  },
+  "time": {
+   "claim": "transfer",
+   "does": "compares how long different animals take to grow up, to scale"
+  }
+ },
+ "errors": {
+  "expects-a-change-of-shape": {
+   "looks": "says the young one has quite another shape, but it does not",
+   "suggests": "may have heard about the butterfly and think that all animals, or all insects, change like that",
+   "next": "ask: what does it look like when it has just come out?"
+  },
+  "expects-a-small-parent": {
+   "looks": "says the young one looks like its parents, but it does not",
+   "suggests": "may think that every baby is a small copy",
+   "next": "look for a picture of the young one together: does it have wings? legs?"
+  },
+  "mixes-up-the-start": {
+   "looks": "mixes up hatching and being born live",
+   "suggests": "may go by where the animal lives",
+   "next": "ask: who feeds it milk? | then: nearly all milk-feeding animals are born live; a few lay eggs"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the question the other way round, or started from the end",
+   "next": "ask: which one is at the very start?"
+  },
+  "swaps-two-steps": {
+   "looks": "has one or two steps out of place",
+   "suggests": "may know the start and the end but not the middle",
+   "next": "ask: could this step happen if that one had not happened yet?"
+  },
+  "takes-the-circle-for-one-animal": {
+   "looks": "says that one animal starts again, or that all stops when it dies",
+   "suggests": "may think the circle is about one animal",
+   "next": "draw two circles side by side: the mother, and then her young"
+  },
+  "thinks-adult-means-parent": {
+   "looks": "says an animal without young is not grown",
+   "suggests": "may think that being an adult means having young",
+   "next": "ask: how do you know that an animal is grown?"
+  },
+  "thinks-another-animal-came": {
+   "looks": "says a new animal took the place of the old one",
+   "suggests": "may not see that one animal can change its shape",
+   "next": "ask: where did the caterpillar go?"
+  },
+  "thinks-they-choose-the-speed": {
+   "looks": "thinks the time comes from wish or food only",
+   "suggests": "may think of growing as something one does on purpose",
+   "next": "ask: could a kitten decide to be a cat by Friday?"
+  }
+ },
+ "lines": {
+  "young-shape": "think of this animal when it has just hatched or been born. does it look like a small copy of its parents, or does it have quite another shape?",
+  "young-shape.small": "the young one has the same kind of body as its parents, only smaller; some parts, such as wings, may still have to grow",
+  "young-shape.changes": "the young one looks so different that you would not guess its parents: a caterpillar, a grub, a maggot, a wriggler or a tadpole",
+  "ladybug-life": "the life of a ladybug, from the egg. put these in order",
+  "ladybug-life.why": "out of the egg comes a dark, crawling larva; it eats and grows, rests as a pupa, and comes out with wings",
+  "frog-life": "the life of a pond frog, from the egg. put these in order",
+  "frog-life.why": "a tadpole breathes with gills; back legs come before front legs; the tail shrinks last",
+  "grasshopper-life": "the life of a grasshopper, from the egg. put these in order",
+  "grasshopper-life.why": "a grasshopper has no pupa: the young one hops from the start, sheds its skin many times, and gets full wings at the last change",
+  "hen-life": "the life of a hen, from the egg. put these in order",
+  "hen-life.why": "a chick grows inside the egg, comes out wet, turns fluffy, gets real feathers, and is a hen when it is grown",
+  "cycle-why.hen-dies": "what happens to the life cycle of chickens?",
+  "cycle-why.hen-dies.why": "the circle is about the kind of animal; one hen dies, and her young go on",
+  "cycle-why.same-one": "who is the butterfly?",
+  "cycle-why.same-one.why": "one animal lived through all of it; its body was rebuilt inside the pupa",
+  "cycle-why.cricket-next": "what will happen to it?",
+  "cycle-why.cricket-next.why": "crickets have no pupa; they shed their skin again and again, and get wings at the end",
+  "cycle-why.no-kittens": "is she an adult?",
+  "cycle-why.no-kittens.why": "adult means grown; many grown animals never have young",
+  "cycle-why.back-to-start": "what happens at the place where the circle closes?",
+  "cycle-why.back-to-start.why": "no animal goes back; the next circle belongs to the young ones",
+  "cycle-why.whale": "how did the calf come into the sea?",
+  "cycle-why.whale.why": "a whale is a mammal; its calf grows inside the mother and is born live",
+  "cycle-why.platypus": "what does the platypus show us?",
+  "cycle-why.platypus.why": "the platypus and the echidnas are mammals that lay eggs; nearly all other mammals are born live",
+  "cycle-why.speed": "why the big difference?",
+  "cycle-why.speed.why": "how fast an animal grows up belongs to its kind; warmth and food speed it up or slow it down, but an elephant can never grow up in days",
+  "cycle-why.small-fly": "is the tiny one a baby of the big one?",
+  "cycle-why.small-fly.why": "young flies are maggots without wings; a fly with wings is grown and gets no bigger"
+ },
+ "tasks": [
+  {
+   "id": "small-copy-or-new-shape",
+   "can": "shape",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "young-shape",
+    "groups": {
+     "small": "like a small copy",
+     "changes": "quite another shape"
+    },
+    "items": [
+     {
+      "t": "a grasshopper",
+      "g": "small",
+      "e": {
+       "changes": "expects-a-change-of-shape"
+      }
+     },
+     {
+      "t": "a cricket",
+      "g": "small",
+      "e": {
+       "changes": "expects-a-change-of-shape"
+      }
+     },
+     {
+      "t": "a cockroach",
+      "g": "small",
+      "e": {
+       "changes": "expects-a-change-of-shape"
+      }
+     },
+     {
+      "t": "a praying mantis",
+      "g": "small",
+      "e": {
+       "changes": "expects-a-change-of-shape"
+      }
+     },
+     {
+      "t": "a spider",
+      "g": "small",
+      "e": {
+       "changes": "expects-a-change-of-shape"
+      }
+     },
+     {
+      "t": "a garden snail",
+      "g": "small",
+      "e": {
+       "changes": "expects-a-change-of-shape"
+      }
+     },
+     {
+      "t": "a crocodile",
+      "g": "small",
+      "e": {
+       "changes": "expects-a-change-of-shape"
+      }
+     },
+     {
+      "t": "a snake",
+      "g": "small",
+      "e": {
+       "changes": "expects-a-change-of-shape"
+      }
+     },
+     {
+      "t": "a butterfly",
+      "g": "changes",
+      "e": {
+       "small": "expects-a-small-parent"
+      }
+     },
+     {
+      "t": "a ladybug",
+      "g": "changes",
+      "e": {
+       "small": "expects-a-small-parent"
+      }
+     },
+     {
+      "t": "a housefly",
+      "g": "changes",
+      "e": {
+       "small": "expects-a-small-parent"
+      }
+     },
+     {
+      "t": "a honeybee",
+      "g": "changes",
+      "e": {
+       "small": "expects-a-small-parent"
+      }
+     },
+     {
+      "t": "an ant",
+      "g": "changes",
+      "e": {
+       "small": "expects-a-small-parent"
+      }
+     },
+     {
+      "t": "a mosquito",
+      "g": "changes",
+      "e": {
+       "small": "expects-a-small-parent"
+      }
+     },
+     {
+      "t": "a pond frog",
+      "g": "changes",
+      "e": {
+       "small": "expects-a-small-parent"
+      }
+     },
+     {
+      "t": "a garden toad",
+      "g": "changes",
+      "e": {
+       "small": "expects-a-small-parent"
+      }
+     },
+     {
+      "t": "a turtle",
+      "g": "small",
+      "e": {
+       "changes": "expects-a-change-of-shape"
+      }
+     },
+     {
+      "t": "a lizard",
+      "g": "small",
+      "e": {
+       "changes": "expects-a-change-of-shape"
+      }
+     },
+     {
+      "t": "a moth",
+      "g": "changes",
+      "e": {
+       "small": "expects-a-small-parent"
+      }
+     },
+     {
+      "t": "a wasp",
+      "g": "changes",
+      "e": {
+       "small": "expects-a-small-parent"
+      }
+     }
+    ]
+   },
+   "items": 12
+  },
+  {
+   "id": "one-life-in-order",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "ladybug-life",
+      "steps": [
+       "Yellow eggs stick to a leaf.",
+       "A dark crawler without wings hunts tiny bugs.",
+       "It hangs still on a leaf, as a pupa.",
+       "Soft, pale wings unfold and dry.",
+       "The adult flies off with bright spots."
+      ]
+     },
+     {
+      "id": "frog-life",
+      "steps": [
+       "Eggs float in clear jelly.",
+       "A swimmer breathes with gills, and has no legs.",
+       "Back legs show beside the tail.",
+       "All four legs are there, and the tail shrinks.",
+       "It sits on land, with no tail left."
+      ]
+     },
+     {
+      "id": "grasshopper-life",
+      "steps": [
+       "Eggs lie in the soil.",
+       "A tiny hopper comes out, without wings.",
+       "Short wing stubs show on its back.",
+       "With full wings, it can fly.",
+       "The grown female lays eggs of her own."
+      ]
+     },
+     {
+      "id": "hen-life",
+      "steps": [
+       "A tiny body grows inside a shell.",
+       "A wet chick breaks out.",
+       "It runs about in dry, yellow fluff.",
+       "It has real feathers, but lays no eggs yet.",
+       "The grown hen lays eggs."
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "round-and-round",
+   "can": "circle",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "cycle-why",
+    "items": [
+     {
+      "id": "hen-dies",
+      "a": "It goes on through her chicks.",
+      "no": {
+       "It stops with her.": "takes-the-circle-for-one-animal",
+       "The hen starts again as a new egg.": "takes-the-circle-for-one-animal"
+      },
+      "show": "An old hen dies. Three of her chicks are grown now, and they lay eggs."
+     },
+     {
+      "id": "same-one",
+      "a": "The same animal, in a new shape",
+      "no": {
+       "Another animal": "thinks-another-animal-came",
+       "The mother of the caterpillar, who came back": "thinks-another-animal-came"
+      },
+      "show": "A caterpillar becomes a pupa. Two weeks later a butterfly comes out."
+     },
+     {
+      "id": "cricket-next",
+      "a": "It grows, sheds its skin and gets wings.",
+      "no": {
+       "It spins a cocoon.": "expects-a-change-of-shape",
+       "It becomes a worm first, and a cricket later.": "expects-a-change-of-shape"
+      },
+      "show": "A tiny cricket hatches. It hops, but it has no wings."
+     },
+     {
+      "id": "no-kittens",
+      "a": "She is, because she is fully grown.",
+      "no": {
+       "She is not, until her first kittens come.": "thinks-adult-means-parent",
+       "She is still a kitten.": "thinks-adult-means-parent"
+      },
+      "show": "A cat is six years old. She has never had kittens."
+     },
+     {
+      "id": "back-to-start",
+      "a": "A grown frog lays new eggs.",
+      "no": {
+       "The grown frog turns into an egg again.": "takes-the-circle-for-one-animal",
+       "The grown frog becomes a tadpole again.": "takes-the-circle-for-one-animal"
+      },
+      "show": "Egg, tadpole, young frog, grown frog. The drawing is a circle."
+     },
+     {
+      "id": "whale",
+      "a": "It was born live.",
+      "no": {
+       "It hatched from a big soft egg.": "mixes-up-the-start",
+       "It was a larva that grew fins.": "mixes-up-the-start"
+      },
+      "show": "A whale calf swims beside its mother and drinks her milk."
+     },
+     {
+      "id": "platypus",
+      "a": "A few mammals lay eggs.",
+      "no": {
+       "It is a bird.": "mixes-up-the-start",
+       "Milk only comes from animals born live.": "mixes-up-the-start"
+      },
+      "show": "A young platypus hatches from an egg. Then it drinks its mother's milk."
+     },
+     {
+      "id": "speed",
+      "a": "Each kind has its own speed.",
+      "no": {
+       "Flies hurry, because they want to fly.": "thinks-they-choose-the-speed",
+       "The elephant would be faster if it tried.": "thinks-they-choose-the-speed"
+      },
+      "show": "A fruit fly is grown in about ten days. An elephant needs more than ten years."
+     },
+     {
+      "id": "small-fly",
+      "a": "A young fly has no wings yet.",
+      "no": {
+       "Small flies grow into big ones.": "expects-a-small-parent",
+       "Every small animal is still a baby.": "expects-a-small-parent"
+      },
+      "show": "A tiny fly sits beside a big fly on the window."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "mend-the-circle",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "animal": "a ladybug",
+      "wrong": "egg, tiny ladybug, big ladybug",
+      "fix": "egg, larva (a dark crawler with six legs and no wings), pupa, ladybug; a ladybug with wings does not grow any more",
+      "extra": "a housefly or an ant, which have the same four stages"
+     },
+     {
+      "animal": "a grasshopper",
+      "wrong": "egg, caterpillar, cocoon, grasshopper",
+      "fix": "egg, small hopper without wings, bigger hopper with wing stubs, grasshopper; there is no cocoon",
+      "extra": "a cricket or a cockroach, which grow in the same way"
+     },
+     {
+      "animal": "a frog",
+      "wrong": "egg, tiny frog, big frog",
+      "fix": "egg, tadpole, tadpole with legs, small frog, grown frog; the start with a tail and gills is missing",
+      "extra": "a toad, which grows in the same way"
+     },
+     {
+      "animal": "a cat",
+      "wrong": "egg, kitten, cocoon, cat",
+      "fix": "kitten, young cat, grown cat; a cat is born live, and it never rests in a cocoon",
+      "extra": "a dog or a cow, which are born live too"
+     }
+    ]
+   },
+   "materials": "five or six slips of paper | pencil | a plate to draw round",
+   "setup": "draw a large circle | on the slips write or draw these stages of {animal}, wrong ones too: {wrong} | lay them on the circle in that order",
+   "ask": "say: somebody drew the life of {animal}, and something is wrong. can you mend it? take slips away, or make new ones | answer: {fix} | then ask: how could you check that yourself? | a book, a film of a real one, or watching one grow | then ask: which other animal would get a circle like this one? | for example {extra}",
+   "watch": [
+    {
+     "see": "mends it and says why",
+     "means": "may know that not all animals grow in the same way",
+     "next": "ask: what would have to happen for the circle to stop for all of them? | no young ones at all"
+    },
+    {
+     "see": "puts a cocoon or a caterpillar into every circle",
+     "means": "may think that all animals change as a butterfly does",
+     "next": "ask: have you ever seen a kitten in a cocoon? what did it do instead?"
+    },
+    {
+     "see": "adds more stages than the answer has, such as old age",
+     "means": "right too: a stage can be split, and animals do grow old",
+     "next": "ask: which stages could we not leave out?"
+    },
+    {
+     "see": "lays the slips in a line that ends with the adult",
+     "means": "natural: one animal's life does have an end",
+     "next": "ask: where do the next ones come from? then join the ends"
+    }
+   ],
+   "safety": "small slips and pencils away from a child under 3 or one who mouths things"
+  },
+  {
+   "id": "growing-up-to-scale",
+   "can": "time",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "two": "a fruit fly and a cat",
+      "one": "fruit fly: about a third of a centimeter",
+      "other": "cat: about 6 centimeters, for about 6 months; some need only 4 months, some 12",
+      "ask": "how long would the strip be for a mouse, which needs about two months? (about 2 centimeters)"
+     },
+     {
+      "two": "a monarch butterfly and an elephant",
+      "one": "monarch: about 1 centimeter, one month from egg to butterfly",
+      "other": "elephant cow: about 140 centimeters, nearly 12 years until she can have a calf; many have their first calf at about 14",
+      "ask": "which strip shows an animal that must be looked after for years? how can you tell? (the long one; elephants stay with their herd while they grow)"
+     },
+     {
+      "two": "a mouse and an elephant",
+      "one": "mouse: about 2 centimeters, for two months",
+      "other": "elephant cow: about 140 centimeters, nearly 12 years until she can have a calf; many have their first calf at about 14",
+      "ask": "how many mice could grow up one after the other while one elephant grows up? (about 70)"
+     }
+    ]
+   },
+   "materials": "a roll of paper, or sheets taped together | ruler or tape measure | pencil",
+   "setup": "one centimeter stands for one month | the strip runs from the first day (egg laid, or born) to the day it can have young of its own | the numbers are rounded, since warmth and food change them",
+   "ask": "ask: here are {two}. how long will each strip be? put a finger on your bet | then measure and mark: {one} | {other} | ask: what surprised you? | then ask: {ask}",
+   "watch": [
+    {
+     "see": "works out the length from the months",
+     "means": "can use a scale",
+     "next": "ask: how long would the strip be if one centimeter stood for a year?"
+    },
+    {
+     "see": "thinks big animals always need longer",
+     "means": "a fair rule of thumb, with exceptions",
+     "next": "ask: what could you look up to test that?"
+    },
+    {
+     "see": "asks about people",
+     "means": "people grow for many years, and each at their own pace",
+     "next": "say: about 18 years or a little more, and everybody has their own speed | no need to measure anybody"
+    },
+    {
+     "see": "mixes up months and years",
+     "means": "twelve months in a year must be used",
+     "next": "count together: one year is 12 centimeters"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "who is the baby of whom": "covered by animal-babies-and-parents",
+  "asking about own growth or family": "not needed here; growing up differs from person to person",
+  "how long each stage lasts, as a quiz": "differs with warmth and food"
+ },
+ "sources": [
+  "https://askabiologist.asu.edu/incomplete-metamorphosis",
+  "https://www.vanderbilt.edu/modeldata/lifecycles/curriculum_lifecycles_bigideas_change.htm",
+  "https://par.nsf.gov/servlets/purl/10356363 (summary only)",
+  "https://ielc.libguides.com/sdzg/factsheets/african_elephant/reproduction (summary only)"
+ ]
+}

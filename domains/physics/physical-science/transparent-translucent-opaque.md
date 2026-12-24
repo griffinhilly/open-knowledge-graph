@@ -18,16 +18,26 @@ status: validated
 # Transparent, Translucent, and Opaque
 
 ## Core Idea
-Materials interact with light in different ways. Transparent materials like clear glass let almost all light pass through, so you can see clearly through them. Translucent materials like frosted glass let some light through but scatter it, so you can see light but not clear shapes. Opaque materials like wood and metal block all light, creating shadows behind them. How a material handles light determines what it is useful for.
+When light meets a thing, it can go straight through, go through all mixed up, or be stopped. There is a word for each. If a thing is **transparent**, you see clearly through it. If it is **translucent**, light comes through, but the picture is blurred. If it is **opaque**, no light comes through, and there is a dark shadow behind it. These words help you choose what to use for a job. First ask what the light should do there, and then pick the material.
 
 ## How It's Best Learned
-Collect a variety of materials (clear plastic wrap, wax paper, tissue paper, cardboard, foil, frosted glass) and hold them in front of a flashlight. Sort them into three categories based on how much light passes through. Try reading text through each material to test clarity.
+1. Lay a sheet on large print. Can you read it? Lift it slowly. When does the print blur?
+2. Hold the same sheet in front of a lamp. Does it glow?
+3. Give each thing one of three words. Transparent: you see clearly through it. Translucent: light, but no clear picture. Opaque: no light.
+4. Try clear plastic wrap, wax paper, white paper, a thin cloth, foil, cardboard and a colored clear bottle.
+5. Stand a small LED flashlight on a table. Lay tissue paper on it sheet by sheet, and count until no glow is left.
+6. Choose a material for a job: a shadow-puppet screen, a cookie jar, a wrapping for a surprise.
+
+If you are stuck, ask two things. Does light come through? Is the picture clear?
+
+No light into anyone’s eyes, not by way of a mirror either. Use no laser, also no laser pointer or laser toy: the beam can harm an eye for good, also when it bounces off something shiny. Clear the floor before the room goes dark. Never look at the sun, not even for a moment and not with sunglasses: it can burn the eye for good, and it does not hurt while it happens. Never send sunlight from a mirror or shiny thing into eyes. Plastic wrap and bags never go over a face. No paper or cloth on a hot lamp or close to it. Foil edges can cut.
 
 ## Common Misconceptions
 - Transparent means colorless. (Colored glass or tinted sunglasses are transparent — they let light through, just in certain colors.)
 - Translucent and transparent mean the same thing. (Transparent materials let you see clear images through them; translucent materials let light through but scatter it so images are blurry.)
 - Opaque objects absorb all light. (Opaque objects block light from passing through, but they can still reflect light — that is how you see them.)
-- A material is always in the same category. (Some materials change — water is transparent in a thin layer but can appear opaque when very deep.)
+- A thing is always in the same group. (One sheet of tissue paper lets light through. With each sheet more light is taken away, until none is left.)
+- Thin things let light through. (Foil is thinner than paper and still stops it: the stuff matters.)
 
 ## Questions
 
@@ -50,10 +60,22 @@ Collect a variety of materials (clear plastic wrap, wax paper, tissue paper, car
 ```
 
 ## Explainer
-Hold a clear glass of water up to a lamp and you can see right through it. That glass is **transparent** — it lets almost all light pass straight through without scattering it. Now hold up a sheet of wax paper. You can see that light is getting through, but everything on the other side looks blurry. That is because wax paper is **translucent** — it lets some light through but scatters it in different directions. Finally, hold up a book. No light gets through at all. The book is **opaque** — it blocks light completely.
+Ask two questions about a thing. Does light get through? Can I see clearly through it?
 
-These three categories — transparent, translucent, and opaque — describe how materials interact with light. **Transparent** materials include clear glass, clean water, and plastic wrap. Light passes through them with very little scattering, which is why you can see clearly through a window. **Translucent** materials include frosted glass, thin fabric, and some types of paper. They glow when light hits them but you cannot make out sharp details on the other side. **Opaque** materials include wood, metal, stone, and your own body. They either absorb or reflect the light that hits them, and none gets through.
+If both answers are yes, it is **transparent**. Window glass, clean water, clear plastic wrap and a magnifying glass are transparent. Color does not matter. A green bottle and clear apple juice are transparent.
 
-What makes a material fall into one category or another? It depends on the material's structure. In transparent materials, the particles are arranged in a way that lets light waves pass through without bouncing around. In translucent materials, the particles scatter the light as it passes, blurring the image. In opaque materials, the particles absorb or reflect the light before it can get through.
+If light gets through but there is no clear picture, it is **translucent**, because the light is scattered. Wax paper, frosted glass, tissue paper and a lampshade are translucent. So is a sheet of white paper in front of a lamp. You can read through wax paper that lies flat on print. Lift it, and the words blur.
 
-People choose materials based on how they handle light. Windows are made of transparent glass so you can see outside. Shower doors are often translucent frosted glass so light gets in but privacy is maintained. Walls are opaque so they block light between rooms. Sunglasses use tinted transparent material to reduce glare while still letting you see. Understanding these three properties helps you make smart choices about materials for any situation.
+If no light gets through, it is **opaque**. Wood, brick, metal, foil and a mirror are opaque.
+
+Light that is stopped is not lost. Some bounces off, and that is how you see the thing. Some is taken in and warms it a tiny bit.
+
+Thin is not the same as see-through. Foil is thinner than paper and stops light. Each layer of tissue takes away some light.
+
+Your hand looks opaque. But hold it over a small flashlight in the dark, and your fingers glow red, because a little light gets through.
+
+A book has a dark shadow. Wax paper has a paler one, and clear glass the palest.
+
+People choose by the job: clear windows, frosted bathroom windows and thick curtains for sleeping by day.
+
+Dark sunglasses are transparent. They never make it safe to look at the sun.

@@ -1,0 +1,223 @@
+{
+ "title": "Finding a calm spot",
+ "intro": "A calm spot is a place your child likes to go to rest, be quiet or settle: a corner, a chair, somewhere outdoors with a grown-up, or a place beside someone. Your child chooses when to go and when to leave, and it is never a punishment.",
+ "errors": {},
+ "tasks": {
+  "try-three-spots": {
+   "title": "Try three spots",
+   "materials": "Nothing, just three places your child can reach.",
+   "setup": "Pick a calm time and make it a game. Walk through your home, or through a park, together.",
+   "say": "Say, \"Let us try out some spots.\" Let your child lead you to three. Sit in each one together for about five slow breaths. In each, ask, \"{ask}\" At the end, ask, \"Which one would you like to go back to?\" One, all or none is fine.",
+   "watch": [
+    {
+     "see": "Likes one and says why, or just stays in it.",
+     "means": "Your child may have found a spot that suits them.",
+     "next": "Visit it again on an ordinary day, with a book."
+    },
+    {
+     "see": "Likes none.",
+     "means": "Sitting still in a spot may not suit your child.",
+     "next": "Ask, \"Is there a place where you like to move? Or a person you like to be near?\" That counts too."
+    },
+    {
+     "see": "Turns it into hide-and-seek.",
+     "means": "Hiding is fun.",
+     "next": "At home, agree on open places only, with nothing that shuts. Play one round, then sit together in the last hiding place. Outdoors, do not hide. Race together to the next spot."
+    },
+    {
+     "see": "Chooses a place that is not safe, such as a cupboard.",
+     "means": "Your child may like it small and dim.",
+     "next": "Say, \"Not in there, the door could shut.\" Make a small open spot beside it together."
+    }
+   ],
+   "safety": "Keep away from windows, blind cords, heaters and furniture that could tip. Never inside a chest, cupboard, fridge, washer, dryer or car, or anything else that can shut. Nothing over a face and no plastic bags. Stay within hearing. Outdoors, stay beside your child, clear of water, cars and climbing.",
+   "values": {
+    "what can you see from here? do you like that?": "What can you see from here? Do you like that?",
+    "is it loud or quiet here? do you like that?": "Is it loud or quiet here? Do you like that?",
+    "is it snug or wide open here? do you like that?": "Is it snug or wide open here? Do you like that?",
+    "would you like me here, or a little way off?": "Would you like me here, or a little way off?"
+   }
+  },
+  "a-spot-that-fits-pip": {
+   "title": "A spot for Pip",
+   "materials": "A toy to be Pip, a small cloth, two cushions, an empty box with no lid, and some blocks.",
+   "setup": "Say, \"Pip wants a calm spot.\" Then tell your child that Pip {likes}.",
+   "say": "Ask, \"Can you make Pip a spot that fits?\" Let your child build. Then ask, \"What makes it right for Pip?\" One idea is {idea}. Many spots fit.",
+   "watch": [
+    {
+     "see": "Builds something that goes with what Pip likes.",
+     "means": "Your child may see that a spot has to suit the one who uses it.",
+     "next": "Bring in Lulu, who likes just the opposite. Ask, \"What now?\""
+    },
+    {
+     "see": "Builds what your child would like.",
+     "means": "Your child's own likes come to mind first.",
+     "next": "Say, \"You would like that. Now ask Pip.\" Have Pip tell again what Pip likes."
+    },
+    {
+     "see": "Builds and builds and forgets Pip.",
+     "means": "Building is a good game.",
+     "next": "Let your child finish, then walk Pip in and ask, \"Does it fit you, Pip?\""
+    },
+    {
+     "see": "Says Pip should just like it.",
+     "means": "Your child may expect everybody to like the same things.",
+     "next": "Let Pip try it and say kindly what is not right yet."
+    }
+   ],
+   "safety": "Keep the cloth off faces. Use things too big to swallow."
+  },
+  "grown-up-says-it-wrong": {
+   "title": "When the grown-up is wrong",
+   "materials": "A toy to be Pip, a second toy to be the grown-up, and a cushion for Pip's calm spot.",
+   "setup": "Say, \"This cushion is Pip's calm spot. Pip likes it.\" Then say what happened today: {event}. Now the grown-up toy {does}",
+   "say": "Ask, \"Is that all right for Pip's spot? What would you tell the grown-up?\" Let your child tell it. Have the grown-up toy say, \"Oh, I see,\" and try again the new way. A better way for the grown-up toy to say it: \"{better}\"",
+   "watch": [
+    {
+     "see": "Tells the grown-up that Pip may choose, or finds kinder words.",
+     "means": "Your child may know the difference between choosing and being sent.",
+     "next": "Swap. Your child plays the grown-up and you play Pip."
+    },
+    {
+     "see": "Says Pip was naughty and has to go.",
+     "means": "This is common. Your child may know it from somewhere.",
+     "next": "Say, \"Something may need to be put right. The calm spot is for resting, not for that.\""
+    },
+    {
+     "see": "Sends the grown-up to the cushion.",
+     "means": "Your child is turning it around, as a joke or to make a point.",
+     "next": "Ask, \"Did the grown-up choose that? How is it?\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "This is pretend only. Stop when your child wants to.",
+   "values": {
+    "says: go to your spot, and stay there until you are good!": "says, \"Go to your spot, and stay there until you are good.\"",
+    "says: no, not yet, you have not been there long enough!": "says, \"No, not yet, you have not been there long enough.\"",
+    "says: no calm spot for you today, only for children who do as they are told!": "says, \"No calm spot for you today. It is only for children who do as they are told.\"",
+    "pulls Pip over to the cushion, to make Pip feel better": "pulls Pip over to the cushion, to make Pip feel better.",
+    "I will not let shouting hurt our ears; do you want your spot, or do you want me?": "I will not let shouting hurt our ears. Do you want your spot, or do you want me?",
+    "you may come out whenever you like": "You may come out whenever you like.",
+    "let us wipe up the milk together; your spot is always there for you": "Let us wipe up the milk together. Your spot is always there for you.",
+    "your spot is there if you want it; may I sit beside you here?": "Your spot is there if you want it. May I sit beside you here?"
+   }
+  },
+  "my-spot-my-rules": {
+   "title": "My spot, my rules",
+   "materials": "A spot your child likes. Paper and washable crayons if your child wants a sign.",
+   "setup": "Pick a calm time and go to the spot. You are the visitor.",
+   "say": "Say, \"You are the boss of this spot. Tell me how I should do it.\" Ask, \"{ask}\" Do exactly what your child says, and no more. Let your child change it until it is right. Then add two rules of your own: \"You can come out any time. I come in without asking if I need to keep you safe.\"",
+   "watch": [
+    {
+     "see": "Gives clear rules.",
+     "means": "Your child knows what they want there.",
+     "next": "Keep to the rules on ordinary days too."
+    },
+    {
+     "see": "Says nobody may come in, ever.",
+     "means": "Your child may be trying out being the boss.",
+     "next": "Say, \"I will knock and wait. If you are in danger, I come in.\""
+    },
+    {
+     "see": "Wants you in there all the time.",
+     "means": "Your child may like company more than quiet.",
+     "next": "That is fine. It is a spot for two."
+    },
+    {
+     "see": "Makes the rules wild and silly.",
+     "means": "Being in charge is fun.",
+     "next": "Play along, and ask again another day."
+    },
+    {
+     "see": "Shares it with a brother, sister or friend, and they quarrel.",
+     "means": "One spot may be too few.",
+     "next": "Make a second one, or ask each child what they need."
+    }
+   ],
+   "safety": "No lock, and nothing that ties the entrance shut. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Keep no score.",
+   "values": {
+    "how should I knock, when there is no door?": "How should I knock, when there is no door?",
+    "may I talk in there, or shall I be quiet?": "May I talk in there, or shall I be quiet?",
+    "where do I sit: inside, outside, or right next to you?": "Where do I sit: inside, outside, or right next to you?",
+    "how do I know that you want to be left alone?": "How do I know that you want to be left alone?"
+   }
+  },
+  "no-corner-here": {
+   "title": "A calm spot away",
+   "materials": "A toy to be Pip, a second toy to be {grown}, and blocks or cups to build the place.",
+   "setup": "The place is a {place}. Build it quickly from blocks. Say, \"It is all too much for Pip, and the calm spot is at home.\"",
+   "say": "Ask, \"Where could Pip have a calm spot here? Show me.\" Then ask, \"Who goes with Pip?\" One idea is {idea}. Other places are right if {grown} can see Pip.",
+   "watch": [
+    {
+     "see": "Finds a spot and takes the grown-up along, or tells them.",
+     "means": "Your child may see that a calm spot can be found in many places.",
+     "next": "Next time you are out, look for one together before you need it."
+    },
+    {
+     "see": "Sends Pip off alone, or lets Pip hide.",
+     "means": "Your child may be thinking of the quiet and not of getting lost.",
+     "next": "Ask, \"Can the grown-up see Pip? Where could both of them go?\""
+    },
+    {
+     "see": "Takes Pip home.",
+     "means": "That is a fair answer, and sometimes it is the best one.",
+     "next": "Ask, \"And until they are home?\""
+    },
+    {
+     "see": "Says there is no spot.",
+     "means": "Your child may think only of the corner at home.",
+     "next": "Ask, \"Could it be right beside the grown-up?\""
+    }
+   ],
+   "safety": "This is pretend only. On real trips, keep your child where you can see and reach them."
+  },
+  "would-you-like-your-spot": {
+   "title": "Offer the spot once",
+   "materials": "Yourself, and your child's spot if there is one.",
+   "setup": "Your child is upset, or it is loud and busy. First check whether your child is hurt, hungry, tired or too hot. Stop anything that could hurt someone. If your child has just hurt someone or broken a rule, see to that first and stay near. Offer the spot later, so that it does not sound like being sent.",
+   "say": "Say what you see, in a few words. Say once, \"Your spot is there if you want it. {offer}. Staying here is fine too.\" Then wait. Your child decides when it is over. Later, do not ask, \"Are you good now?\"",
+   "watch": [
+    {
+     "see": "Goes to the spot, with you or without.",
+     "means": "Your child took the offer today.",
+     "next": "Keep to what you offered, and stay within hearing."
+    },
+    {
+     "see": "Says no, or does not answer.",
+     "means": "Your child may want you more than a place.",
+     "next": "Sit down near your child. Do not offer the spot a second time."
+    },
+    {
+     "see": "Wants to leave it after a moment.",
+     "means": "That may have been enough.",
+     "next": "Let your child come out, also if still upset."
+    },
+    {
+     "see": "Goes there often and wants to stay for long.",
+     "means": "Your child may like quiet, or the room may be too loud, or something may be hard.",
+     "next": "Look at noise and rush first. Sit near and say, \"I noticed you like it in here.\""
+    },
+    {
+     "see": "Hides from one certain person, or is afraid to come out.",
+     "means": "Your child may be shy of somebody new, or may not feel safe.",
+     "next": "Stay with your child and stay calm. Listen if your child wants to talk, without pressing questions. While you are unsure, do not make your child go to, greet or stay alone with that person. Trust your own worry and ask your child's doctor or a child-protection service for advice, also if your child says nothing. If your child says anything about it, follow the advice below for something that worries you."
+    },
+    {
+     "see": "Is upset very often, or for very long.",
+     "means": "It is worth a word with someone who knows children's health.",
+     "next": "Talk to your child's doctor."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Never send, carry or shut your child in as a punishment. Do not leave a young child alone and out of hearing. Keep no score. Keep away from windows, blind cords, heaters and furniture that could tip. Never inside a chest, cupboard, fridge, washer, dryer or car, or anything else that can shut. Nothing over a face and no plastic bags."
+  }
+ }
+}

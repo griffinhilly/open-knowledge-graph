@@ -1,0 +1,551 @@
+{
+ "topic": "neighborhoods-and-communities",
+ "understand": {
+  "hood": "a neighborhood is the area around where people live; it has no sharp edge, and two neighbors may draw it differently",
+  "kinds": "it can be a block of apartments, a street, a few farms far apart, a village, a trailer park, boats in a harbor",
+  "community": "a community is people who share something: a place, an interest or a goal; they need not all know each other",
+  "nested": "a neighborhood is part of a town or city, and that is part of a country; you are in all of them at once",
+  "people": "people make it: those who live there, work there, meet there",
+  "work": "neighbors do not always agree; things get better when somebody speaks up, listens and does a part"
+ },
+ "can": {
+  "nest": {
+   "claim": "recognize",
+   "does": "orders places that lie inside each other"
+  },
+  "hold": {
+   "claim": "recognize",
+   "does": "tells what holds a community together"
+  },
+  "both": {
+   "claim": "recognize",
+   "does": "reasons about being part of several places, and about people who do not know each other"
+  },
+  "look": {
+   "claim": "produce",
+   "does": "draws the neighborhood from memory and checks it outside"
+  },
+  "edge": {
+   "claim": "explain",
+   "does": "compares where people see the edge of a neighborhood"
+  },
+  "change": {
+   "claim": "transfer",
+   "does": "plans a change and thinks of everybody it touches"
+  }
+ },
+ "errors": {
+  "either-or": {
+   "looks": "thinks that being in the neighborhood means not being in the town",
+   "suggests": "young children often draw town and country side by side; part and whole are hard",
+   "next": "draw one circle inside the other and put a dot in both"
+  },
+  "must-know-everybody": {
+   "looks": "thinks that a community is only people who know each other",
+   "suggests": "may be thinking of friends or family",
+   "next": "ask: do all people in your town know each other?"
+  },
+  "buildings-make-it": {
+   "looks": "goes by houses and streets, not by people",
+   "suggests": "buildings are what one sees",
+   "next": "ask: what is left if everybody moves away?"
+  },
+  "one-kind-of-place": {
+   "looks": "thinks that a neighborhood must look one way",
+   "suggests": "may know one kind best",
+   "next": "ask: who lives near whom here?"
+  },
+  "place-for-everything": {
+   "looks": "says a place holds them together, though they live far apart",
+   "suggests": "may take community for another word for town",
+   "next": "ask: do they live near each other? what do they share?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "starts-at-the-end": {
+   "looks": "gives the order back to front",
+   "suggests": "may have mixed up which end to start from",
+   "next": "read the question again: what comes first?"
+  },
+  "swaps-two-steps": {
+   "looks": "has two of the three in the wrong order",
+   "suggests": "may not have compared each pair",
+   "next": "take two at a time and ask: which of these comes first?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "place-in-a-place",
+   "can": "nest",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "stepOrder",
+   "items": 9,
+   "params": {
+    "lines": [
+     {
+      "id": "inCity",
+      "steps": [
+       "a kitchen",
+       "an apartment building",
+       "a neighborhood",
+       "a city",
+       "a country"
+      ]
+     },
+     {
+      "id": "inLand",
+      "steps": [
+       "a barn",
+       "a farm",
+       "a wide valley",
+       "a country",
+       "a continent"
+      ]
+     },
+     {
+      "id": "inTown",
+      "steps": [
+       "a shelf of bread",
+       "a bakery",
+       "a shopping street",
+       "a neighborhood",
+       "a town"
+      ]
+     },
+     {
+      "id": "inSchool",
+      "steps": [
+       "a desk",
+       "a classroom",
+       "a school",
+       "a town",
+       "a country"
+      ]
+     },
+     {
+      "id": "inPort",
+      "steps": [
+       "a cabin",
+       "a ship",
+       "a harbor",
+       "a city",
+       "a continent"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-holds-them-together",
+   "can": "hold",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "hold",
+    "groups": {
+     "p": "the place where they live",
+     "i": "something they love to do",
+     "g": "a job they want done"
+    },
+    "items": [
+     {
+      "t": "Everybody in one apartment building",
+      "g": "p"
+     },
+     {
+      "t": "The people of a small island",
+      "g": "p"
+     },
+     {
+      "t": "Families around one square",
+      "g": "p"
+     },
+     {
+      "t": "People in one far-off valley",
+      "g": "p"
+     },
+     {
+      "t": "The families on the boats in one harbor",
+      "g": "p"
+     },
+     {
+      "t": "Chess players who meet online",
+      "g": "i",
+      "e": {
+       "p": "place-for-everything"
+      }
+     },
+     {
+      "t": "Bird watchers from all over the country",
+      "g": "i",
+      "e": {
+       "p": "place-for-everything"
+      }
+     },
+     {
+      "t": "People who play the drum together on Fridays",
+      "g": "i"
+     },
+     {
+      "t": "Fans who swap comics by mail",
+      "g": "i",
+      "e": {
+       "p": "place-for-everything"
+      }
+     },
+     {
+      "t": "Knitters who share patterns around the world",
+      "g": "i",
+      "e": {
+       "p": "place-for-everything"
+      }
+     },
+     {
+      "t": "People from ten towns who clean up one river",
+      "g": "g",
+      "e": {
+       "p": "place-for-everything"
+      }
+     },
+     {
+      "t": "Parents who ask the mayor for a safe crossing",
+      "g": "g"
+     },
+     {
+      "t": "Helpers who raise money for a new playground",
+      "g": "g"
+     },
+     {
+      "t": "Volunteers who are planting 1,000 trees",
+      "g": "g"
+     },
+     {
+      "t": "People who work to keep a library open",
+      "g": "g"
+     },
+     {
+      "t": "Everybody in the trailers by the lake",
+      "g": "p"
+     },
+     {
+      "t": "All the neighbors on one long street",
+      "g": "p"
+     },
+     {
+      "t": "People who dance on the square every summer",
+      "g": "i",
+      "e": {
+       "p": "place-for-everything"
+      }
+     },
+     {
+      "t": "Gardeners who trade seeds by mail",
+      "g": "i",
+      "e": {
+       "p": "place-for-everything"
+      }
+     },
+     {
+      "t": "Neighbors who ask for a stop sign on their street",
+      "g": "g",
+      "e": {
+       "p": "place-for-everything"
+      }
+     },
+     {
+      "t": "Students who collect 500 coats before winter",
+      "g": "g"
+     }
+    ]
+   }
+  },
+  {
+   "id": "in-both-at-once",
+   "can": "both",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "both",
+    "items": [
+     {
+      "id": "oak",
+      "show": "Oak Hill is a neighborhood in the town of Dale. Lin lives in Oak Hill.",
+      "a": "Yes, Oak Hill is part of Dale.",
+      "no": {
+       "No, Lin lives in Oak Hill, not in Dale.": "either-or",
+       "Yes, but only when in town.": "either-or"
+      }
+     },
+     {
+      "id": "big",
+      "show": "Dale has six neighborhoods. Oak Hill is one of them.",
+      "a": "Dale",
+      "no": {
+       "Oak Hill": "either-or",
+       "both the same": "either-or"
+      }
+     },
+     {
+      "id": "know",
+      "show": "About 3,000 people live in Oak Hill. Lin knows about 40 of them.",
+      "a": "Yes, they share the place.",
+      "no": {
+       "No, Lin has never met them.": "must-know-everybody",
+       "Yes, once Lin has met them all.": "must-know-everybody"
+      }
+     },
+     {
+      "id": "empty",
+      "show": "The old mine closed. The houses, the church and the shop still stand. Nobody has lived there for fifty years.",
+      "a": "the people",
+      "no": {
+       "taller buildings": "buildings-make-it",
+       "a school": "buildings-make-it"
+      }
+     },
+     {
+      "id": "farms",
+      "show": "The next farm is two miles away. When snow closes the road, the farmers clear it together and check on each other.",
+      "a": "Yes, they live nearest to each other.",
+      "no": {
+       "No, neighbors must live next door to each other.": "one-kind-of-place",
+       "Yes, but only while there is snow.": "one-kind-of-place"
+      }
+     },
+     {
+      "id": "works",
+      "show": "Mr. Sol drives the school bus in Oak Hill. In the evening he goes home to another town.",
+      "a": "Yes, by the work he does there.",
+      "no": {
+       "No, he sleeps in another town.": "either-or",
+       "Yes, if he buys a house there.": "buildings-make-it"
+      }
+     },
+     {
+      "id": "fence",
+      "show": "Some neighbors want a dog park. Others want a garden. They meet, argue for two hours, and plan both, each a bit smaller.",
+      "a": "They can disagree and still work together.",
+      "no": {
+       "They are no community, because a real one always agrees.": "must-know-everybody",
+       "The park is what makes them a community.": "buildings-make-it"
+      }
+     },
+     {
+      "id": "online",
+      "show": "Forty people in many countries build model ships and help each other online every week.",
+      "a": "Yes, they share an interest.",
+      "no": {
+       "No, they have no street.": "one-kind-of-place",
+       "Yes, once they move to one town.": "one-kind-of-place"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "map-it-then-walk-it",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "look": [
+      "places where people sit or meet",
+      "places where somebody is working",
+      "the ways a person in a wheelchair could go",
+      "what one can hear and smell",
+      "trees, water and places for animals"
+     ]
+    }
+   },
+   "materials": "paper, pencil",
+   "setup": "child draws the way from your door to some place nearby, from memory, as far as they can | on this walk look for: {look}",
+   "ask": "take the drawing along and walk that way together | mark what was missing or in another place, and add {look} | at home ask: what had you never noticed? why do you think that was? | who uses this place who was not there today? | if you cannot go out, do it from a window or with somebody who tells you the way",
+   "watch": [
+    {
+     "see": "changes the map after looking",
+     "means": "may see that a map can be checked",
+     "next": "draw the way again as a bird would see it"
+    },
+    {
+     "see": "draws only own home and one other place",
+     "means": "these are the ones that count for child",
+     "next": "ask: what do we pass on the way?"
+    },
+    {
+     "see": "draws buildings and nobody in them",
+     "means": "usual",
+     "next": "ask: who did we meet? where would you put them?"
+    },
+    {
+     "see": "the map and the way do not match in size",
+     "means": "steps are hard to draw",
+     "next": "count steps between two places and compare"
+    }
+   ],
+   "safety": "an adult goes along; stay on the sidewalk or the edge facing traffic, drawing only when you stand still, away from cars | no address or full name on a map you show to others or put online"
+  },
+  {
+   "id": "where-does-it-end",
+   "can": "edge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "somebody who has lived there for a long time",
+      "somebody who moved there not long ago",
+      "somebody your child’s age",
+      "somebody who works there"
+     ]
+    }
+   },
+   "materials": "two sheets of paper, pencils",
+   "setup": "child draws the neighborhood with a line around it | ask {who}, whom you know, to do the same or to tell where it ends",
+   "ask": "compare | ask: where are the lines different? why might that be? | is one of you wrong? | no: most neighborhoods have no sharp edge; a town may draw one on a map for its own use | then: what is just outside your line? what would have to happen for you to count it in?",
+   "watch": [
+    {
+     "see": "finds a reason why the lines differ",
+     "means": "may see that people know a place from their own ways",
+     "next": "ask a third person"
+    },
+    {
+     "see": "says own line is the right one",
+     "means": "it is right for child",
+     "next": "ask: where would the mail carrier draw it?"
+    },
+    {
+     "see": "draws only one street, or the whole town",
+     "means": "both can be somebody’s neighborhood",
+     "next": "ask: which people do you meet there?"
+    },
+    {
+     "see": "is shy with the other person",
+     "means": "fine",
+     "next": "child writes the question, and you ask it"
+    }
+   ],
+   "safety": "only people you know, with an adult there"
+  },
+  {
+   "id": "make-it-better-for-whom",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "there is no place to sit on the long way to the shop",
+      "who": "old people, people with small children, anybody with heavy bags",
+      "but": "who pays for a bench? will it be loud under my window?"
+     },
+     {
+      "p": "cars go fast on the road where children walk to school",
+      "who": "children, people who walk or ride bikes",
+      "but": "drivers who are late, the bus that has to pass, the shop that gets its goods by truck"
+     },
+     {
+      "p": "there is an empty lot full of trash",
+      "who": "everybody who passes, and animals",
+      "but": "who owns it? what should it become, and who will look after it in winter?"
+     },
+     {
+      "p": "some neighbors cannot talk with each other, because they speak different languages",
+      "who": "all of them, those who came long ago and those who came last month",
+      "but": "Who has time? Who feels shy? Who could teach whom a few words?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a made-up neighborhood has this problem: {p}",
+   "ask": "ask: whom does it help if it changes? | for example: {who} | who may have doubts? | for example: {but} | child makes a plan: what, who does what, whom to ask first, how to see after a month if it worked | then one of you speaks for somebody with doubts, and child answers | ask: is there something like this where you live?",
+   "watch": [
+    {
+     "see": "plans for people unlike themselves",
+     "means": "may see a community and not only own street",
+     "next": "write a real letter together about something small"
+    },
+    {
+     "see": "says: the mayor should do it",
+     "means": "often a part of the answer",
+     "next": "ask: how would the mayor find out? what could neighbors do?"
+    },
+    {
+     "see": "brushes the doubts aside",
+     "means": "is sure of the good idea",
+     "next": "ask: what would they need to say yes?"
+    },
+    {
+     "see": "has an idea that costs nothing",
+     "means": "good to try first",
+     "next": "ask: who would start?"
+    }
+   ],
+   "safety": "child does not pick up trash without an adult, gloves and a safe place; no broken glass, no needles; no work near traffic"
+  }
+ ],
+ "left_out": {
+  "jobs of community helpers": "the topic community-helpers covers them",
+  "what a good neighborhood looks like": "no one kind is right"
+ },
+ "sources": [
+  "https://www.cambridge.org/core/product/identifier/CBO9780511521232A012/type/BOOK_PART",
+  "https://perceiving-acting-thinking.lab.uiowa.edu/sites/perceiving-acting-thinking.lab.uiowa.edu/files/2023-08/Nested_Spatial_Relations_PES_1995.pdf (summary only)"
+ ],
+ "lines": {
+  "inCity": "each place lies inside the next. put them in order, from the smallest to the largest",
+  "inCity.why": "the kitchen is in a building, the building in a neighborhood, the neighborhood in a city, and the city in a country",
+  "inLand": "each place lies inside the next. put them in order, from the smallest to the largest",
+  "inLand.why": "the barn is on the farm, the farm is in a valley, the valley in a country, and the country on a continent",
+  "inTown": "each place lies inside the next. put them in order, from the smallest to the largest",
+  "inTown.why": "the shelf is in the bakery, the bakery on a street, the street in a neighborhood, and the neighborhood in a town",
+  "hold": "every one of these is a community. what holds it together?",
+  "hold.p": "they share the place where they live",
+  "hold.i": "they share something they love to do or care about, wherever they live",
+  "hold.g": "they want to get one thing done, and work for it",
+  "both.oak": "does Lin live in Dale?",
+  "both.oak.why": "a neighborhood lies inside its town, so Lin is in both at once",
+  "both.big": "which has more people?",
+  "both.big.why": "Dale counts the people of all six, Oak Hill among them",
+  "both.know": "are the others part of Lin’s community?",
+  "both.know.why": "people can share a place without knowing each other",
+  "both.empty": "what is missing for a community?",
+  "both.empty.why": "the buildings are there; a community is people",
+  "both.farms": "are they neighbors?",
+  "both.farms.why": "they live nearest to each other and look after the road together",
+  "both.works": "does he belong to Oak Hill’s community in some way?",
+  "both.works.why": "people can be part of a place by living, working or helping there",
+  "both.fence": "what does this show?",
+  "both.fence.why": "they did not agree at first and found a plan all the same",
+  "both.online": "can they be a community?",
+  "both.online.why": "a community can share an interest and need not share a place",
+  "inSchool": "each place lies inside the next. put them in order, from the smallest to the largest",
+  "inSchool.why": "the desk is in the classroom, the classroom in the school, the school in a town, and the town in a country",
+  "inPort": "each place lies inside the next. put them in order, from the smallest to the largest",
+  "inPort.why": "the cabin is on the ship, the ship in the harbor, the harbor in a city, and the city on a continent"
+ }
+}

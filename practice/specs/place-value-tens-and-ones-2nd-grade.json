@@ -1,0 +1,360 @@
+{
+ "topic": "place-value-tens-and-ones-2nd-grade",
+ "understand": {
+  "worth": "the same digit is worth ten times as much in the tens place",
+  "change": "a change in the tens digit changes the number by tens",
+  "trade": "one ten can be paid as ten ones, the amount stays",
+  "order": "the tens digit decides first which number is larger"
+ },
+ "can": {
+  "worth": {
+   "claim": "recognize",
+   "does": "tells what a digit is worth"
+  },
+  "join": {
+   "claim": "produce",
+   "does": "puts tens and ones together, in any order"
+  },
+  "hear": {
+   "claim": "produce",
+   "does": "writes a spoken two-digit number"
+  },
+  "change": {
+   "claim": "explain",
+   "does": "changes one digit with one plus or minus"
+  },
+  "pay": {
+   "claim": "transfer",
+   "does": "pays an amount with few tens and many ones"
+  },
+  "place": {
+   "claim": "transfer",
+   "does": "decides where a digit helps most"
+  }
+ },
+ "errors": {
+  "says-the-digit": {
+   "looks": "says 3 for the 3 in 34",
+   "suggests": "may read the digit alone, not its place",
+   "next": "build 34 from tens and ones: which part is the 3?"
+  },
+  "one-place-off": {
+   "looks": "ten times too much or too little",
+   "suggests": "may count the places wrongly",
+   "next": "write a 0 for each digit to the right of the marked one"
+  },
+  "reads-on-to-the-end": {
+   "looks": "reads the marked digit and all after it, so 34 for the 3 in 34",
+   "suggests": "may not split off the one digit",
+   "next": "cover the digits after it: how much is this part alone?"
+  },
+  "writes-the-parts-in-a-row": {
+   "looks": "writes 506 for 50 + 6",
+   "suggests": "may write each part in full, one after the other",
+   "next": "lay the 6 on the 0 of 50"
+  },
+  "keeps-the-order-it-sees": {
+   "looks": "writes the digits in the order shown, not by size",
+   "suggests": "may not look at how large each part is",
+   "next": "ask: which part is the largest? it goes first"
+  },
+  "writes-what-it-hears": {
+   "looks": "writes 306 for thirty-six",
+   "suggests": "may write each part in full as it is heard",
+   "next": "write 30, lay the 6 on its 0"
+  },
+  "drops-the-empty-place": {
+   "looks": "writes 3 for thirty",
+   "suggests": "may not see that an empty place needs a 0",
+   "next": "build it: 3 tens, no ones; what goes in the ones place?"
+  },
+  "turns-two-digits-round": {
+   "looks": "writes the last two digits the other way round",
+   "suggests": "may be a slip, or may write the ones first",
+   "next": "read aloud what is written: is it what you heard?"
+  },
+  "mixes-teen-and-ten": {
+   "looks": "writes 13 for thirty",
+   "suggests": "may hear -ty and -teen alike",
+   "next": "say both slowly: which one is three tens?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-it-worth",
+   "can": "worth",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "digitWorth",
+   "params": {
+    "size": [
+     2,
+     2
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "put-it-together",
+   "can": "join",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "buildNumber",
+   "params": {
+    "size": [
+     2,
+     2
+    ],
+    "mixed": true
+   },
+   "items": 8
+  },
+  {
+   "id": "write-what-you-hear",
+   "can": "hear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "hearNumber",
+   "params": {
+    "size": [
+     2,
+     2
+    ],
+    "zero": 0.2
+   },
+   "items": 8
+  },
+  {
+   "id": "change-one-digit",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 34,
+      "b": 84,
+      "ans": "add 50",
+      "k": 5,
+      "place": "tens",
+      "slip": "says 5, not 50"
+     },
+     {
+      "a": 46,
+      "b": 16,
+      "ans": "take away 30",
+      "k": 3,
+      "place": "tens",
+      "slip": "says 3, not 30"
+     },
+     {
+      "a": 27,
+      "b": 23,
+      "ans": "take away 4",
+      "k": 4,
+      "place": "ones",
+      "slip": "says 40, not 4"
+     },
+     {
+      "a": 52,
+      "b": 92,
+      "ans": "add 40",
+      "k": 4,
+      "place": "tens",
+      "slip": "says 4, not 40"
+     },
+     {
+      "a": 61,
+      "b": 68,
+      "ans": "add 7",
+      "k": 7,
+      "place": "ones",
+      "slip": "says 70, not 7"
+     },
+     {
+      "a": 75,
+      "b": 35,
+      "ans": "take away 40",
+      "k": 4,
+      "place": "tens",
+      "slip": "says 4, not 40"
+     }
+    ]
+   },
+   "materials": "paper and pencil | a calculator to check, if you have one",
+   "setup": "write {a}",
+   "ask": "say: turn {a} into {b} with one plus or one minus | ask: what do you have to do? why that much? | check it on paper or with a calculator | answer: {ans}, since the {place} digit changes by {k}",
+   "watch": [
+    {
+     "see": "says {ans}, tells which place has changed",
+     "means": "may know what the digit is worth",
+     "next": "child sets the next one: two numbers with one digit different"
+    },
+    {
+     "see": "{slip}",
+     "means": "may take the changed digit for the other place",
+     "next": "try it: what do you get? is it {b}?"
+    },
+    {
+     "see": "counts from {a} to {b}",
+     "means": "right and slow when it is far",
+     "next": "ask: which digit has changed, and which stays?"
+    },
+    {
+     "see": "works out both numbers in tens and ones",
+     "means": "right | sees all the parts",
+     "next": "ask: which part is the same in both?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-wallet-is-short-of-tens",
+   "can": "pay",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 47,
+      "t": "2 tens",
+      "o": 27,
+      "d": 7,
+      "T": "4 tens and 7 ones"
+     },
+     {
+      "n": 63,
+      "t": "4 tens",
+      "o": 23,
+      "d": 3,
+      "T": "6 tens and 3 ones"
+     },
+     {
+      "n": 52,
+      "t": "3 tens",
+      "o": 22,
+      "d": 2,
+      "T": "5 tens and 2 ones"
+     },
+     {
+      "n": 35,
+      "t": "1 ten",
+      "o": 25,
+      "d": 5,
+      "T": "3 tens and 5 ones"
+     },
+     {
+      "n": 80,
+      "t": "6 tens",
+      "o": 20,
+      "d": 0,
+      "T": "8 tens and no ones"
+     }
+    ]
+   },
+   "materials": "play money, or paper slips marked $10 and $1",
+   "setup": "things cost ${n} in this game",
+   "ask": "ask: how would you pay ${n} with as few bills as you can, using only $10 and $1 bills? | then: you have only {t}, and lots of ones; how many ones do you need? | answer: {T}; then with {t}: {o} ones",
+   "watch": [
+    {
+     "see": "says {o}, tells that a missing ten is ten ones",
+     "means": "may see that the amount stays",
+     "next": "ask: and with no tens at all?"
+    },
+    {
+     "see": "says {d}",
+     "means": "may read the ones off the number, though some tens are missing",
+     "next": "lay out {t}: how much is that? how much is still to pay?"
+    },
+    {
+     "see": "counts on from the tens to {n}",
+     "means": "a sure way",
+     "next": "ask: how many ones stand for one missing ten?"
+    },
+    {
+     "see": "swaps each missing ten for ten ones",
+     "means": "just the idea",
+     "next": "ask: how many bills are there now?"
+    }
+   ],
+   "safety": "paper cards and squares: choking risk for a child under 3 or one who mouths things | adult does the cutting"
+  },
+  {
+   "id": "place-it-before-you-see-the-next",
+   "can": "place",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "goal": "the larger number",
+      "tip": "large digits in the tens, small ones in the ones"
+     },
+     {
+      "goal": "the smaller number",
+      "tip": "small digits in the tens, large ones in the ones"
+     },
+     {
+      "goal": "the number nearest to 50",
+      "tip": "a 4 or a 5 in the tens; with a 4 a large digit in the ones, with a 5 a small one"
+     }
+    ]
+   },
+   "materials": "nine small paper cards, 1 to 9, a line under each number to show which way up | paper and pencil",
+   "setup": "each player draws two boxes side by side: tens, ones | cards face down",
+   "ask": "say: turn over a card, write the number in one of your boxes, put the card away; no changing | then the other player | when all boxes are full, {goal} wins | after each card ask: why there? | then: with your two digits, what would have been the best number? | good play: {tip}",
+   "watch": [
+    {
+     "see": "thinks about how large the digit is and where it helps",
+     "means": "may know that the tens place weighs more",
+     "next": "play with three boxes: hundreds, tens, ones"
+    },
+    {
+     "see": "puts the first card always in the same box",
+     "means": "may not look at the digit yet",
+     "next": "ask: if this were a 9, where would you want it? and a 1?"
+    },
+    {
+     "see": "compares the finished numbers by the ones",
+     "means": "may take the digits one by one",
+     "next": "read both numbers aloud; build them with tens and ones"
+    },
+    {
+     "see": "chooses well and still loses",
+     "means": "luck is part of it",
+     "next": "ask: was it a good choice all the same?"
+    }
+   ],
+   "safety": "paper cards and squares: choking risk for a child under 3 or one who mouths things | adult does the cutting"
+  }
+ ],
+ "left_out": {
+  "bundling, trading, a digit card on top of another": "tens-and-ones-place-value, tens-and-ones-base-ten",
+  "24 as 1 ten and 14 ones with sticks": "two-digit-number-composition-1st",
+  "hundreds": "place-value-whole-numbers",
+  "which of two numbers is more": "comparing-two-digit-numbers",
+  "fourteen and forty by ear": "the game has a few teens (13 to 19) and full tens; it also has a note for 41 when 14 is right"
+ },
+ "sources": [
+  "https://www.oise.utoronto.ca/robertson/blog/using-clinical-interviews-uncover-students-place-value-misconceptions-2022-08-29",
+  "https://www.frontiersin.org/articles/10.3389/feduc.2021.642153"
+ ]
+}

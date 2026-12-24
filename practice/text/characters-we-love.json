@@ -1,0 +1,161 @@
+{
+ "title": "Characters we love",
+ "intro": "Your child is learning that characters are who a story is about: people, animals, toys, even a cloud or a pancake. We get to know them by what they do, say and want. People like different ones, for their own reasons.",
+ "errors": {},
+ "tasks": {
+  "who-was-it": {
+   "title": "Who was it?",
+   "materials": "Three toys or cups to be {names}.",
+   "setup": "Name each one twice. Tell the story without touching them: \"{story}\" Mix the three up and say their names again.",
+   "say": "Ask, \"{q1}\" Your child picks one up, then puts it back with the others before the next question. Then ask, \"{q2}\" and \"{q3}\" in the same way. The answers in order are {answers}. One toy is right twice and one is never right, so going in naming order or picking what is left does not work. Look at your child while you ask, and keep your eyes off the toys.",
+   "watch": [
+    {
+     "see": "Picks the right one each time.",
+     "means": "Your child may be telling them apart by what they did.",
+     "next": "Ask, \"How did you know?\""
+    },
+    {
+     "see": "Picks the same one each time.",
+     "means": "Your child may like that one best. One or two answers can be right this way by luck.",
+     "next": "Tell the story again and let your child move the toys."
+    },
+    {
+     "see": "Picks the one that usually would.",
+     "means": "Your child is going by what is usual and has not yet gone by this story.",
+     "next": "Say, \"Often, yes. Listen for this one.\""
+    },
+    {
+     "see": "Forgets which toy is which.",
+     "means": "Three names may be a lot.",
+     "next": "Use two characters only."
+    }
+   ],
+   "safety": "Use toys and things too big to fit in a mouth."
+  },
+  "what-did-they-want": {
+   "title": "What did they want?",
+   "materials": "Nothing needed.",
+   "setup": "Tell the story once: {story}",
+   "say": "Ask, \"What did {who} want?\" Then ask, \"What in the story tells you?\" The wish is {want}. The clue is that {clue}. Also right: {also}. Any wish that fits the clue is right.",
+   "watch": [
+    {
+     "see": "Says what {who} wanted and gives a clue.",
+     "means": "Your child may be reading a wish from what someone does.",
+     "next": "Ask, \"What would {who} do if it had not worked?\""
+    },
+    {
+     "see": "Says a wish but no clue.",
+     "means": "Your child may know it without being able to say how.",
+     "next": "Tell it again and ask your child to say \"stop\" at the clue."
+    },
+    {
+     "see": "Says what {who} did and leaves out the wish.",
+     "means": "What we see comes before what we work out.",
+     "next": "Ask, \"And why did {who} do that?\""
+    },
+    {
+     "see": "Says what they would want themselves.",
+     "means": "Your child is thinking about their own wishes.",
+     "next": "Say, \"You would. And {who}?\""
+    }
+   ],
+   "values": {
+    "waited in boots until it rained": "Lou waited in boots until it rained",
+    "she kept running at the gate": "Pim kept running at the gate",
+    "put out food and kept still": "Rosa put out food and kept still",
+    "kept singing, and danced when someone joined in": "Tom kept singing, and danced when someone joined in"
+   }
+  },
+  "oops": {
+   "title": "Oops",
+   "materials": "A sock or soft toy, or nothing.",
+   "setup": "Tell the story, with a toy as {who} if you like: \"{story}\"",
+   "say": "Ask, \"What did {who} get wrong?\" Then ask, \"What did {who} do about it?\" In the story, {wrong}. Then {after}. Last, ask, \"What do you think of {who}?\" Any answer is fine.",
+   "watch": [
+    {
+     "see": "Tells the mistake and what came after.",
+     "means": "Your child may see that a character can put something right.",
+     "next": "Ask, \"What else could {who} have done?\""
+    },
+    {
+     "see": "Says {who} is bad.",
+     "means": "The mistake may fill the whole picture.",
+     "next": "Ask, \"What did {who} do next?\""
+    },
+    {
+     "see": "Says {who} did nothing wrong.",
+     "means": "Your child may be on the side of {who}, may have a reason, or may have missed it.",
+     "next": "Ask why, and listen. Then ask how the others felt."
+    },
+    {
+     "see": "Tells about a mistake of their own.",
+     "means": "Your child is linking the story to their life.",
+     "next": "Listen without adding a lesson, then go back to {who}."
+    }
+   ]
+  },
+  "come-to-ours": {
+   "title": "A visitor from a book",
+   "materials": "Nothing needed. Your child chooses a character they know well.",
+   "setup": "Play this anywhere: at the table, outside or on the way home.",
+   "say": "Ask, \"Who should visit us?\" Then ask this. \"{who_does}?\" Then ask, \"What makes you think so?\" A good answer fits how that character acts in the story, and there is no single right one.",
+   "watch": [
+    {
+     "see": "Has the character act as in the story, and says why.",
+     "means": "Your child may know the character as more than a look.",
+     "next": "Ask, \"Who would they be friends with here?\""
+    },
+    {
+     "see": "Has the character do what your child would do.",
+     "means": "Your child is playing the character as themselves.",
+     "next": "Ask, \"And in the book, what are they like?\""
+    },
+    {
+     "see": "Tells only what the character looks like.",
+     "means": "Looks are often easier to tell.",
+     "next": "Ask, \"Are they careful? Noisy? Show me.\""
+    },
+    {
+     "see": "Acts it out instead of telling.",
+     "means": "Acting shows a lot.",
+     "next": "Play the other person in the scene."
+    }
+   ],
+   "values": {
+    "what would they do at our lunch table": "What would they do at our lunch table",
+    "what would they do if they lost a shoe on the way here": "What would they do if they lost a shoe on the way here",
+    "what would they do in a very long line": "What would they do in a very long line",
+    "what would they say if it started to pour with rain": "What would they say if it started to pour with rain"
+   }
+  },
+  "one-i-like": {
+   "title": "One I like",
+   "materials": "Nothing needed. Have books near if you want them.",
+   "setup": "Pick a relaxed moment {when}.",
+   "say": "Go first. Tell about {kind} you like, and one thing it does. Then ask, \"Is there one you like?\" No reason is needed.",
+   "watch": [
+    {
+     "see": "Names or shows one.",
+     "means": "Your child is sharing a liking.",
+     "next": "Say what you noticed about that one too."
+    },
+    {
+     "see": "Picks the same one as you.",
+     "means": "Your child may agree, or may be joining you.",
+     "next": "Ask for a bit they like in the story."
+    },
+    {
+     "see": "Likes a mean or naughty one.",
+     "means": "Villains can be fun.",
+     "next": "Ask, \"What is the best thing they do?\""
+    },
+    {
+     "see": "Says \"I don't know.\"",
+     "means": "Your child may have no favorite, and that is fine.",
+     "next": "Leave it. Notice who they ask to hear about."
+    }
+   ],
+   "safety": "On a walk, hold hands near streets and stop away from traffic to talk or play."
+  }
+ }
+}

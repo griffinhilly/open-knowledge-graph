@@ -1,0 +1,159 @@
+{
+ "title": "Tens and ones",
+ "intro": "Your child is learning that in a two-digit number the left digit counts tens and the right one counts ones. 47 is 4 tens and 7 ones, and also 47 ones.",
+ "errors": {
+  "each-ten-as-one": {
+   "means": "Your child may not see a rod as ten yet.",
+   "next": "Count the squares in one rod together."
+  },
+  "counts-ones-by-ten": {
+   "means": "Your child may be carrying on counting by tens.",
+   "next": "Point at the change: tens stop here, now ones."
+  },
+  "swaps-the-digits": {
+   "means": "Your child may be mixing up the places.",
+   "next": "Say it in words first: two tens, four ones."
+  },
+  "adds-tens-to-the-ones": {
+   "means": "Your child may be counting each new rod as one.",
+   "next": "Count the new rods by tens."
+  },
+  "loses-the-ones": {
+   "means": "Your child may be counting the rods only.",
+   "next": "Touch the single blocks and ask, \"Do they still count?\""
+  },
+  "adds-to-both-digits": {
+   "means": "Your child may be adding the new rods twice.",
+   "next": "Ask, \"Did any single blocks come in?\""
+  },
+  "one-ten-off": {
+   "means": "Your child may have skipped a rod.",
+   "next": "Touch each rod while counting by tens."
+  }
+ },
+ "tasks": {
+  "rods-and-blocks": {
+   "title": "Rods and blocks",
+   "about": "This checks whether your child can tell how many there are in rods and single blocks."
+  },
+  "some-more-rods": {
+   "title": "Some more rods",
+   "about": "This checks whether your child can add tens and leave the ones alone."
+  },
+  "guess-the-pile-in-tens": {
+   "title": "Guess the pile in tens",
+   "materials": "You need {thing}, {how}. Also small cups or bowls, paper and pencil.",
+   "setup": "Put a loose pile of {thing} on the table, between 20 and 99. If it looks like more, take some away.",
+   "say": "Say, \"Don't count yet. How many tens do you think are in there? Write your guess.\" Your child makes one group of ten, then may change the guess. Then make groups of ten and leave the rest over. Ask, \"How many tens, how many ones? So what number do we write? Where in the number can you see the groups?\"",
+   "watch": [
+    {
+     "see": "Writes the number from the groups, without counting all over.",
+     "means": "Your child may be reading tens and ones as one number.",
+     "next": "Put one more group of ten beside it and ask, \"What number now?\""
+    },
+    {
+     "see": "Counts everything one by one to be sure.",
+     "means": "That is right, only slower.",
+     "next": "Compare and ask, \"Is it the same number as from the groups?\""
+    },
+    {
+     "see": "Adds the number of groups to the leftovers and writes that.",
+     "means": "Your child may be counting each ten as one.",
+     "next": "Ask, \"How many are in this cup?\""
+    },
+    {
+     "see": "Makes a guess that is far off.",
+     "means": "Nobody is good at this at first.",
+     "next": "After one group of ten, guess again."
+    }
+   ],
+   "safety": "Small things are a choking risk for a child under 3 or one who mouths things; use big blocks or socks instead. Dry pasta is not for eating raw."
+  },
+  "one-more-ten-more": {
+   "title": "One more, ten more",
+   "materials": "Paper and pencil.",
+   "setup": "Agree that a long line is ten and a dot is one. Your child draws {n} that way and writes the number under it.",
+   "say": "Ask, \"If I draw one more dot, what is the new number? Which digit changes?\" Draw it and look. Go back to {n}. Ask, \"And if I draw one more long line?\" Answer: {o}, and {t}. Here {w}. Then ask about one less and ten less.",
+   "watch": [
+    {
+     "see": "Tells the new number and points to the line or dot that did it.",
+     "means": "Your child may be linking each digit to its place.",
+     "next": "Ask, \"How many times can I add a dot before the tens digit changes?\""
+    },
+    {
+     "see": "Counts on by ones to find ten more.",
+     "means": "That is right, only slower.",
+     "next": "Draw the long line and ask, \"What is there now?\""
+    },
+    {
+     "see": "Changes the wrong digit.",
+     "means": "Your child may be mixing up the two places.",
+     "next": "Write a small line over the tens digit and a dot over the ones digit."
+    },
+    {
+     "see": "Draws ten dots instead of a line.",
+     "means": "The amount is right.",
+     "next": "Ring the ten dots and swap them for a line."
+    }
+   ]
+  },
+  "dimes-and-pennies": {
+   "title": "Dimes and pennies",
+   "materials": "Dimes and pennies, or paper rounds marked 10 and 1.",
+   "setup": "Lay out two rows. First: {d} dimes and {p} pennies. Second: {d2} dimes and {p2} pennies. Say, \"A dime is worth ten pennies.\"",
+   "say": "Say, \"Both rows have the same number of coins. Are they worth the same? Which one would you like to have? Why? How many cents are in each? Write it.\" Answer: {n} cents and {n2} cents, so the second is more. Ask, \"Where can you see the dimes in the number?\"",
+   "watch": [
+    {
+     "see": "Goes by the dimes, then the pennies.",
+     "means": "Your child may be using tens and ones on money.",
+     "next": "Ask, \"How many pennies would you give me for the second row?\""
+    },
+    {
+     "see": "Says they are the same, since there are as many coins.",
+     "means": "Your child may be counting things, not worth.",
+     "next": "Lay ten pennies beside one dime."
+    },
+    {
+     "see": "Thinks a penny is worth more because it is larger.",
+     "means": "Coins mislead the eye.",
+     "next": "Read the coins together: ten cents, one cent."
+    },
+    {
+     "see": "Counts dimes as one each.",
+     "means": "Your child may not see a dime as ten yet.",
+     "next": "Count the dimes aloud by tens."
+    }
+   ],
+   "safety": "Coins are a choking risk for a child under 3 or one who mouths things. Keep button batteries well away, since they look like coins. If one may have been swallowed, go to the emergency room at once without waiting for signs; National Battery Ingestion Hotline 1-800-498-8666."
+  },
+  "two-digits-two-numbers": {
+   "title": "Two digits, two numbers",
+   "materials": "Two slips of paper with the digits {a} and {b}. Also a few long and short things (straws for tens, buttons for ones), or lines and dots on paper.",
+   "setup": "Put both slips on the table.",
+   "say": "Say, \"Make a number with both slips. Now make another one with the same slips.\" Ask, \"Which one is more? How can it be more, with the same digits? Show me with tens and ones.\" Answer: {hi} is more than {lo}: {w}.",
+   "watch": [
+    {
+     "see": "Explains with tens and ones.",
+     "means": "Your child may know that the place gives the worth.",
+     "next": "Ask, \"Which two digits would make the largest number of all?\""
+    },
+    {
+     "see": "Says they are the same, since the digits are the same.",
+     "means": "Your child may not be looking at the place.",
+     "next": "Lay out both with tens and ones and look."
+    },
+    {
+     "see": "Reads the number from right to left.",
+     "means": "Your child may still be mixing up the places.",
+     "next": "Say it in words: tens first, then ones."
+    },
+    {
+     "see": "Picks the larger one, but cannot say why.",
+     "means": "Your child may know it by heart from counting.",
+     "next": "Ask, \"How many tens are in this one, and in that one?\""
+    }
+   ],
+   "safety": "Buttons and cut straws are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

@@ -23,61 +23,79 @@ status: validated
 # Operating System Fundamentals
 
 ## Core Idea
-An operating system (OS) is software that manages your computer's hardware and enables you to run programs. Common examples are Windows, macOS, iOS, and Android. The OS handles file management, runs applications, manages memory, and provides a user interface. Learning your OS helps you navigate efficiently and understand where settings and support resources are located.
+An operating system is the program that runs the whole device. It stands between your programs and the parts: screen, memory, printer and files. Examples are Windows, macOS, Linux and ChromeOS on computers, and Android and iOS on phones. If you know its name, you can look for the right help.
 
 ## How It's Best Learned
-Explore your device's Settings or System Preferences. Open File Manager or Finder to see how files are organized. Practice launching and switching between different applications.
+1. Play it: you are the system and the others are programs. There is one table and one pencil. Programs may only ask.
+2. What do you do when two want the pencil at once? When one covers the whole table?
+3. Sort jobs. What do all programs need? That is the job of the system.
+4. With the owner, find the name of the system in the settings, often under About.
+5. With two devices, look for the same thing on both, such as brightness or the bin. Write down the two names.
+
+Change nothing without the owner, and set brightness back. With one device or none, compare with a computer at a library. If you are stuck, use the search box in the settings.
 
 ## Common Misconceptions
-- All operating systems work exactly the same way.
-- You never need to update your OS once installed.
-- The OS only consumes resources that could go to your applications.
+- You think all systems are alike. They do the same jobs, but names and places differ, and a program made for one often does not run on another.
+- You think an update was for nothing because nothing looks new. Many updates close holes that nobody sees.
+- You call the browser or the desktop picture the system. These are only what you see.
+- You think an app can simply listen or look. On phones and tablets an app must ask the system, and the system asks the owner. On computers many programs ask, not all, so a grown-up chooses which programs go on them.
+- One program is frozen, so you think the computer is broken. Often the system still runs and can close just that one.
 
 ## Questions
 
 ```yaml
-- question: "Your computer runs fine with one program open but slows dramatically when you open five programs simultaneously. Which OS function is being stressed?"
+- question: "With one program the laptop is quick. With nine programs it crawls. What is the system busy with?"
   type: multiple-choice
   options:
-    - "The file system — too many files are being read at once"
-    - "The user interface — too many windows are being drawn on screen"
-    - "Process and memory management — the OS must allocate limited CPU time and RAM across all running programs"
-    - "The update service — background OS updates are competing with your programs"
-  answer: 2
-  explanation: "When multiple programs run simultaneously, the OS must divide its finite RAM and CPU time among them — this is process and memory management. If five programs collectively need more RAM than is available, the OS starts using slower storage as overflow (swapping), causing the slowdown. The other options are either not the primary bottleneck or misidentify the OS function involved."
+    - "Drawing a new picture for the desktop"
+    - "Looking for a tenth program"
+    - "Making the battery larger for all of the nine"
+    - "Sharing memory and time among the nine"
+  answer: 3
+  explanation: "Memory and time are limited. Save, then close what you do not need."
 
-- question: "What is the primary role of an operating system?"
+- question: "What is the main job of an operating system?"
   type: multiple-choice
   options:
-    - "To provide internet connectivity for applications"
-    - "To store your personal files and documents securely"
-    - "To manage hardware resources and provide a layer that lets applications use them without knowing hardware details"
-    - "To run the web browser and other user-facing applications directly"
-  answer: 2
-  explanation: "The OS is the translation layer between applications and hardware. Applications don't know how to talk directly to a specific CPU, RAM module, or disk — the OS handles that complexity so that a browser written once can run on countless different hardware configurations. Without the OS, every application would need to include its own hardware drivers and resource management code."
+    - "To show web pages"
+    - "To run the device and share its parts among the programs"
+    - "To keep the screen clean"
+    - "To write letters, draw pictures and play music by itself, with no other program"
+  answer: 1
+  explanation: "Web pages, letters and music are jobs of single programs. All of them need the system."
 
-- question: "OS updates are primarily cosmetic improvements — new wallpapers, icons, and interface redesigns — rather than essential maintenance."
+- question: "An update of the system is useless if everything looks as before."
   type: true-false
   answer: false
-  explanation: "False. While OS updates sometimes include visual changes, their most critical function is patching security vulnerabilities. The OS is the deepest software layer on your device; a flaw in the OS can expose every application and file on your system. Attackers actively target known unpatched vulnerabilities. Skipping OS updates is equivalent to leaving a known broken lock on your building — the visible appearance may be fine while the security is seriously compromised."
+  explanation: "Many updates mend faults and close ways in for harmful programs. The owner of the device installs it."
 
-- question: "The same task — like installing new software — works differently on Windows versus macOS because different OSes have genuinely different designs, not just different appearances."
+- question: "The bin for erased files can have another name on another system."
   type: true-false
   answer: true
-  explanation: "True. Different OSes reflect different design philosophies and make different choices about permissions, file systems, package management, and security models. Installing software on Windows typically involves running an .exe installer; on macOS you often drag an application to the Applications folder or use the App Store; on Linux you commonly use a package manager from the command line. These are not superficial differences — they reflect fundamentally different approaches to the same problem."
+  explanation: "It is Recycle Bin on Windows and Trash on a Mac. The job is the same, so look for a word that means the same."
 
-- question: "Why can't a web browser or other application directly access your computer's RAM or network card without going through the operating system?"
+- question: "A coloring app wants to use the microphone. A box appears and asks you. Why does the app not just listen?"
   type: short-answer
-  answer: "Applications don't know which specific hardware is installed or how to communicate with it at the hardware level. The OS acts as a universal translator: it provides standardized interfaces (system calls) that any application can use, then handles the actual communication with whatever hardware is present. This also lets the OS enforce security and fairness — preventing one application from monopolizing all RAM or letting a malicious program access hardware it shouldn't touch."
-  explanation: "The OS abstraction is what makes it possible to write one application that runs on millions of different hardware configurations. Without it, software would need to be rewritten for every CPU and hardware combination. The OS also serves as a gatekeeper, preventing applications from interfering with each other's memory or accessing unauthorized hardware."
+  answer: "The operating system stands in between. It asks the owner first."
+  explanation: "A coloring app does not need to hear you, so the owner can say no."
 ```
 
 ## Explainer
 
-You already know from computer hardware basics that a computer is a collection of physical components — a CPU that executes instructions, RAM that holds data temporarily, and storage that holds data permanently. The problem is that these components speak entirely different languages and operate at wildly different speeds. The **operating system** is the software layer that sits between you and all that hardware, translating your actions into the low-level instructions each piece of hardware understands.
+Nine programs are open. There is one screen, one printer and one memory. Who sees that they do not fight?
 
-Think of the OS as the management layer of a building. The CPU, RAM, and storage are the physical infrastructure — the electrical system, plumbing, and floors. The OS is the building manager who decides who gets which room, how many people can be in a given space at once, and where all the files are stored. When you open a web browser, the OS allocates a slice of CPU time, reserves a block of RAM, and finds the browser's program files on disk — all without you thinking about any of it. This resource allocation is called **process management**.
+That is the **operating system**. It is loaded when you turn the computer on, and it runs until you shut it down.
 
-The most visible part of the OS is its **user interface** — the desktop, windows, icons, and menus on Windows or macOS, or the home screen on a phone. But beneath that sits the **file system**: a structured hierarchy that organizes all your data into folders and files. The OS maintains a kind of address book mapping every file's name to its physical location on the disk. When you click a document, the OS translates the folder path into disk sectors, reads those bytes, and hands them to the application that opens it. Different OSes use different file systems (Windows uses NTFS, macOS uses APFS, Linux often uses ext4), which is why a USB drive formatted on one system sometimes needs reformatting to work on another.
+It has many jobs. It shares memory and time. It keeps the files in folders. It joins the Wi-Fi. It passes your typing to the right window. It puts printing jobs in a row, and it puts the computer to sleep. That way, two programs that want to print take turns.
 
-OS updates matter because the OS is also your first line of defense in security. Vulnerabilities in the OS — flaws in its code that malicious software can exploit — are discovered regularly. Updates patch these holes. An unpatched OS is like a building with a known broken lock that management hasn't fixed; it doesn't matter how well-behaved the tenants are. Different OSes also have genuinely different design philosophies: Windows prioritizes compatibility with a huge range of hardware, macOS prioritizes tight integration with Apple hardware, and Linux prioritizes customization and transparency. These aren't equivalent — the same action (installing software, accessing system settings, managing permissions) works differently across platforms, which is why learning your specific OS through direct exploration is more useful than reading about OS concepts in the abstract.
+Picture a referee, who does not play, but keeps the game going. Single programs do single jobs: a calculator adds, and a browser shows pages. Without a system the computer shows almost nothing.
+
+The system is also a gate. On phones and tablets an app that wants the camera must ask, and the system asks the owner. On computers many programs ask, not all.
+
+One program can freeze while the others go on. The system can close just that one.
+
+Some names of systems are Windows, macOS, Linux, ChromeOS, Android, iOS and iPadOS. A program made for one system mostly needs another version for the next.
+
+Updates close holes. A device that gets no more updates should not be used for banking and email.
+
+Names and places differ between systems, so use the search box in the settings. The settings belong to the owner of the device, so ask before you change anything there.

@@ -1,0 +1,444 @@
+{
+ "topic": "home-maintenance-fundamentals",
+ "understand": {
+  "three": "on the calendar | fix soon | act now",
+  "chain": "a small fault makes the next one",
+  "early": "early repair is usually cheaper, not always",
+  "first": "people first, then the call, then the house",
+  "limits": "roof, gas, panel: trained people"
+ },
+ "can": {
+  "when": {
+   "claim": "recognize",
+   "does": "tells planned care, small faults and emergencies apart"
+  },
+  "round": {
+   "claim": "produce",
+   "does": "reads a check report and says what comes next"
+  },
+  "chain": {
+   "claim": "explain",
+   "does": "says how a small fault grows"
+  },
+  "first": {
+   "claim": "transfer",
+   "does": "names the first move in an emergency"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud and ask what it does or what could go wrong"
+  },
+  "too-careful": {
+   "looks": "treats a small fault as an emergency",
+   "suggests": "may think that every fault is urgent",
+   "next": "ask: is anyone in danger? does it get worse by the minute?"
+  },
+  "waits-too-long": {
+   "looks": "waits, or finishes something else first",
+   "suggests": "may not know how fast this gets worse",
+   "next": "ask: what is happening during each minute you wait?"
+  }
+ },
+ "lines": {
+  "when": "how soon?",
+  "when.plan": "nothing is wrong now | the next check goes on the calendar so that it stays that way",
+  "when.soon": "something small has failed, and nobody is in danger | it gets bigger if you leave it",
+  "when.now": "people are in danger, or damage grows by the minute",
+  "when.out": "get everyone out first, then call from outside",
+  "when.water": "shout for a grown-up, who closes the water valve if the way there is dry, then calls a plumber | nobody stands under a wet ceiling: it can come down | water near an outlet: everyone stays out"
+ },
+ "tasks": [
+  {
+   "id": "how-soon",
+   "can": "when",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "when",
+    "groups": {
+     "plan": "nothing is wrong: on the calendar",
+     "soon": "small repair, this week or so",
+     "now": "act this minute"
+    },
+    "items": [
+     {
+      "t": "the smoke alarms passed their test last month",
+      "g": "plan",
+      "e": {
+       "soon": "wrong-group",
+       "now": "wrong-group"
+      }
+     },
+     {
+      "t": "a clean filter went into the furnace last month",
+      "g": "plan",
+      "e": {
+       "soon": "wrong-group",
+       "now": "wrong-group"
+      }
+     },
+     {
+      "t": "the smoke alarm is two years old",
+      "g": "plan",
+      "e": {
+       "soon": "wrong-group",
+       "now": "wrong-group"
+      }
+     },
+     {
+      "t": "the heater had its checkup last fall",
+      "g": "plan",
+      "e": {
+       "soon": "wrong-group",
+       "now": "wrong-group"
+      }
+     },
+     {
+      "t": "the garden hose is outside in summer",
+      "g": "plan",
+      "e": {
+       "soon": "wrong-group",
+       "now": "wrong-group"
+      }
+     },
+     {
+      "t": "the dryer's vent pipe was cleaned last year",
+      "g": "plan",
+      "e": {
+       "soon": "wrong-group",
+       "now": "wrong-group"
+      }
+     },
+     {
+      "t": "the bathroom outlet passed its TEST last month",
+      "g": "plan",
+      "e": {
+       "soon": "wrong-group",
+       "now": "wrong-group"
+      }
+     },
+     {
+      "t": "a faucet drips once a second",
+      "g": "soon",
+      "e": {
+       "plan": "waits-too-long",
+       "now": "too-careful"
+      }
+     },
+     {
+      "t": "a crack has opened in the caulk by the tub",
+      "g": "soon",
+      "e": {
+       "plan": "waits-too-long",
+       "now": "too-careful"
+      }
+     },
+     {
+      "t": "the toilet keeps running after a flush",
+      "g": "soon",
+      "e": {
+       "plan": "waits-too-long",
+       "now": "too-careful"
+      }
+     },
+     {
+      "t": "a door handle is loose",
+      "g": "soon",
+      "e": {
+       "plan": "waits-too-long",
+       "now": "too-careful"
+      }
+     },
+     {
+      "t": "a window screen has a tear",
+      "g": "soon",
+      "e": {
+       "plan": "waits-too-long",
+       "now": "too-careful"
+      }
+     },
+     {
+      "t": "one roof shingle lies in the yard",
+      "g": "soon",
+      "e": {
+       "plan": "waits-too-long",
+       "now": "too-careful"
+      }
+     },
+     {
+      "t": "the sink drains slowly",
+      "g": "soon",
+      "e": {
+       "plan": "waits-too-long",
+       "now": "too-careful"
+      }
+     },
+     {
+      "t": "the carbon monoxide alarm sounds",
+      "g": "now",
+      "e": {
+       "plan": "waits-too-long",
+       "soon": "waits-too-long"
+      },
+      "w": "out"
+     },
+     {
+      "t": "you smell gas in the hall",
+      "g": "now",
+      "e": {
+       "plan": "waits-too-long",
+       "soon": "waits-too-long"
+      },
+      "w": "out"
+     },
+     {
+      "t": "smoke comes from a wall outlet",
+      "g": "now",
+      "e": {
+       "plan": "waits-too-long",
+       "soon": "waits-too-long"
+      },
+      "w": "out"
+     },
+     {
+      "t": "water sprays from a pipe",
+      "g": "now",
+      "e": {
+       "plan": "waits-too-long",
+       "soon": "waits-too-long"
+      },
+      "w": "water"
+     },
+     {
+      "t": "water pours through the ceiling",
+      "g": "now",
+      "e": {
+       "plan": "waits-too-long",
+       "soon": "waits-too-long"
+      },
+      "w": "water"
+     },
+     {
+      "t": "the smoke alarm sounds and you smell burning",
+      "g": "now",
+      "e": {
+       "plan": "waits-too-long",
+       "soon": "waits-too-long"
+      },
+      "w": "out"
+     },
+     {
+      "t": "a hose burst behind the washing machine",
+      "g": "now",
+      "e": {
+       "plan": "waits-too-long",
+       "soon": "waits-too-long"
+      },
+      "w": "water"
+     }
+    ]
+   }
+  },
+  {
+   "id": "five-minute-round",
+   "can": "round",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "the smoke alarms",
+      "note": "kitchen loud, bedroom loud, hall silent also with a new battery",
+      "answer": "today: a grown-up puts a new alarm in the hall. No alarm should be more than 10 years old"
+     },
+     {
+      "thing": "the carbon monoxide alarms",
+      "note": "one in the basement, none near the bedrooms",
+      "answer": "today: a grown-up buys one. They belong on every level and outside where people sleep"
+     },
+     {
+      "thing": "the clothes dryer",
+      "note": "the clothes stay damp, and the flap outside hardly opens",
+      "answer": "today: nobody uses it. A grown-up unplugs it and cleans the vent pipe, or calls a service. A gas dryer is always for a service"
+     },
+     {
+      "thing": "the heating filter",
+      "note": "gray and matted, five months old",
+      "answer": "this week: a grown-up switches the system off and puts in a new one of the same size. It is changed at least every 3 months"
+     },
+     {
+      "thing": "the pipes under the sink",
+      "note": "a dry paper towel stayed dry",
+      "answer": "fine. The next check goes on the calendar"
+     }
+    ]
+   },
+   "materials": "Paper and a pencil.",
+   "setup": "A grown-up checked {thing} and wrote: {note}. Read it aloud.",
+   "ask": "Ask, \"Is that fine, is it for this week, or must something happen today? What does the grown-up do?\" Answer: {answer}. Ask, \"What does this check keep from happening?\" Then your child writes the next check on the calendar.",
+   "watch": [
+    {
+     "see": "Says what could happen if nobody acts.",
+     "means": "Your child may see why somebody checks.",
+     "next": "Ask, \"Who would be awake to see the first sign of trouble?\""
+    },
+    {
+     "see": "Says it can wait, because it still works.",
+     "means": "This is common.",
+     "next": "Ask, \"What would the first sign of trouble be?\""
+    },
+    {
+     "see": "Wants to press the buttons at home.",
+     "means": "Your child wants to help.",
+     "next": "Say, \"A grown-up tests the alarms. You write the date.\""
+    }
+   ],
+   "safety": "Paper only. A grown-up does the checks on alarms, dryers, heaters and pipes."
+  },
+  {
+   "id": "small-now-big-later",
+   "can": "chain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sign": "a crack in the caulk beside the tub",
+      "chain": "water gets behind; wood stays wet; mold and rot; a new floor or wall",
+      "act": "everybody keeps it dry; a grown-up takes the old caulk out and puts in new caulk made for baths"
+     },
+     {
+      "sign": "a gutter that spills over in the rain",
+      "chain": "water runs down the wall and stands by the house; wet basement, rotten boards",
+      "act": "a grown-up looks from the ground and hires someone, since falls from ladders are the main danger here"
+     },
+     {
+      "sign": "a dryer that takes twice as long",
+      "chain": "lint fills the pipe; heat builds up; a fire can start",
+      "act": "nobody uses it; a grown-up unplugs it, then cleans the screen and the vent pipe, or calls a service; a gas dryer: always a service"
+     },
+     {
+      "sign": "a dark spot on the ceiling after rain",
+      "chain": "the roof leaks; the wood above gets wet; more comes with each storm",
+      "act": "a grown-up takes a photo with the date and calls a roofer; everybody stays off the roof, and nobody stands under a wet ceiling"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "you see this: {sign} | draw it on the left side of the paper",
+   "ask": "draw three boxes with arrows: what happens next, and next, and next if nobody does anything? | one likely answer: {chain} | which arrow is the cheapest to cut? | what would you do this week, and who does it? | answer: {act}",
+   "watch": [
+    {
+     "see": "each box follows from the one before",
+     "means": "may see why early is cheaper",
+     "next": "look for one such first box in your own home"
+    },
+    {
+     "see": "jumps to the worst at once",
+     "means": "knows the end, not the way",
+     "next": "ask: what has to get wet, or hot, before that?"
+    },
+    {
+     "see": "says it may never happen",
+     "means": "true for some",
+     "next": "say: right, not always; compare the cost of the small repair with the large one"
+    },
+    {
+     "see": "wants to do the roof or the gutter alone",
+     "means": "keen to save money",
+     "next": "ask: what if the ladder slips? let a trained person do it"
+    }
+   ],
+   "safety": "talk and paper only | no ladder and no roof | a ceiling that bulges with water can come down: keep people out from under it"
+  },
+  {
+   "id": "first-move",
+   "can": "first",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "you smell rotten eggs in the kitchen",
+      "move": "Everyone goes out at once. Touch no switch, light no flame, use no phone inside. Call 911 or the gas company from well away outside. Go back only when they say so",
+      "why": "a tiny spark can light gas"
+     },
+     {
+      "event": "the carbon monoxide alarm sounds, and nobody feels ill",
+      "move": "Everyone goes out to fresh air at once, also when nobody feels ill. Then call 911 from outside. Go back only when the responders say so",
+      "why": "the gas has no smell, and feeling well proves nothing"
+     },
+     {
+      "event": "a hose behind the washing machine bursts",
+      "move": "you stay out of the water and shout for a grown-up. With water near an outlet or a cord, everybody stays out, and a grown-up calls the power company. If the way is dry, a grown-up closes the water valve and calls a plumber",
+      "why": "each minute brings more water, and it may have reached an outlet"
+     },
+     {
+      "event": "an outlet sparks and smells burnt",
+      "move": "nobody touches it. If there is smoke or fire, if sparks or sizzling go on, or if a burning smell stays or has no clear source, everyone gets out and calls 911 from outside. If it stopped at once, a grown-up with dry hands on a dry floor switches off its breaker and gets an electrician the same day",
+      "why": "it can go on burning inside the wall"
+     }
+    ]
+   },
+   "materials": "paper with the emergency number, the gas company, the power company and a plumber | tape",
+   "setup": "pretend only | tell it: {event}",
+   "ask": "Ask, \"What is the very first thing you do? What do you not touch?\" Answer: {move}. Why: {why}. Then walk to the door and to the meeting place together. A grown-up hangs the paper by the door and saves the numbers in every phone.",
+   "watch": [
+    {
+     "see": "people first, then the call, then the house",
+     "means": "may have the order",
+     "next": "ask it at another time, without warning"
+    },
+    {
+     "see": "looks for the cause first",
+     "means": "natural for someone who likes to fix things",
+     "next": "say: with gas and carbon monoxide the search itself can kill"
+    },
+    {
+     "see": "Wants to run to the valve or the breaker.",
+     "means": "Your child wants to save the house.",
+     "next": "Say, \"A grown-up does that, and only if the way is dry. You get out and tell.\""
+    },
+    {
+     "see": "would call from the kitchen",
+     "means": "may not know that a phone can make a spark",
+     "next": "walk to the place outside from which you would call"
+    }
+   ],
+   "safety": "This is pretend, with no real call and no real gas. A child's part is to get out, tell a grown-up, and call from outside if alone. Outside the US, use your own emergency number."
+  }
+ ],
+ "left_out": {
+  "season lists": "seasonal-home-maintenance",
+  "where the valves are": "plumbing-basics and the layout page"
+ },
+ "sources": [
+  "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/",
+  "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers",
+  "https://portal.ct.gov/pura/gas-pipeline-safety/what-to-do-if--you-smell-natural-gas",
+  "https://www.energystar.gov/saveathome/heating-cooling",
+  "https://www.usfa.fema.gov/downloads/pdf/publications/clothes_dryer_fire_safety_flyer.pdf (summary only)",
+  "https://extension.umn.edu/protecting-home-rain-and-ice/dealing-and-preventing-ice-dams",
+  "https://www.osha.gov/sites/default/files/publications/portable_ladder_qc.pdf",
+  "https://cpsc.gov/Newsroom/News-Releases/2026/As-Winter-Storms-Threaten-Millions-in-the-US-CPSC-Issues-Safety-Tips-to-Help-Families-Prevent-Carbon-Monoxide-Poisoning-and-Fires"
+ ]
+}

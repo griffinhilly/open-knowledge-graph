@@ -1,0 +1,17 @@
+{
+ "id": "rectangle-identification",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"It must have two long sides and two short sides\"",
+   "new": "    - \"It must have two long sides and two short sides only\"",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"It must have four sides, four square corners, and opposite sides equal in length\"",
+   "new": "    - \"It must have 4 sides, 4 square corners, equal opposite sides\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

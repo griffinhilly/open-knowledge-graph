@@ -1,0 +1,177 @@
+{
+ "title": "Feeling proud",
+ "intro": "Proud is a strong, warm feeling about something you did, got better at or stood up for, and people can be proud of others too. Telling good news is not bragging, and nobody has to feel proud.",
+ "errors": {
+  "misses-the-comparing": {
+   "means": "The child may not yet see that winning compares you with others, even though it is your own work too.",
+   "next": "Ask, \"Would the sentence still be true with nobody else there?\""
+  },
+  "takes-winning-for-meanness": {
+   "means": "The child may have learned that one must not say it.",
+   "next": "Say, \"A result is not mean. What would make it mean?\""
+  },
+  "misses-the-put-down": {
+   "means": "The child may be used to such words.",
+   "next": "Ask, \"How would it be to hear that?\" If someone talks to the child like that, say, \"It is not your fault,\" and step in."
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "three-ways-to-say-it": {
+   "title": "Three ways to say it",
+   "about": "Checks whether the child can tell own progress, comparing with others and putting down apart."
+  },
+  "then-and-now": {
+   "title": "Then and now",
+   "materials": "{two}",
+   "setup": "Lay them side by side, the older one first. If there is no old one, make one now, write the date on it and look again in a month.",
+   "say": "The child looks first. Ask, \"What do you do differently now? How did that come about? Who or what helped?\" Say what you see, with no grade, such as \"{see}.\" Then ask, \"What would you like to try next, if anything?\"",
+   "watch": [
+    {
+     "see": "Finds a change and tells how it came.",
+     "means": "The child sees their own progress.",
+     "next": "Write the date and one sentence on the back."
+    },
+    {
+     "see": "Likes the old one better.",
+     "means": "Taste changes, and the old one may be better in some way.",
+     "next": "Ask, \"What did it have?\""
+    },
+    {
+     "see": "Finds only faults.",
+     "means": "The child may measure against others, or against a picture in their head.",
+     "next": "Say one plain thing that you see."
+    },
+    {
+     "see": "Is not interested.",
+     "means": "Not now.",
+     "next": "Put them away, with no speech."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Do not compare with a brother, sister or friend. Do not make this about weight or looks.",
+   "values": {
+    "an old drawing and a new one": "An old drawing and a new one",
+    "a page of old handwriting and a new one": "A page of old handwriting and a new one",
+    "an old story your child wrote and a new one": "An old story the child wrote and a new one",
+    "a video of a song or a trick from before and one from now": "A video of a song or a trick from before and one from now",
+    "here the arms start at the shoulder": "Here the arms start at the shoulder",
+    "these words have spaces between them": "These words have spaces between them",
+    "this one tells why the dog ran off": "This one tells why the dog ran off",
+    "you no longer stop in the middle": "You no longer stop in the middle"
+   }
+  },
+  "no-medal": {
+   "title": "No medal",
+   "materials": "Nothing",
+   "setup": "Say: {story}",
+   "say": "Ask, \"Is there something {who} could be proud of? What exactly?\" It could be: {could}. Then ask, \"Does {who} have to be proud?\" The answer is no. Being let down is all right as well. Ask, \"What would be an empty thing to say to {who}?\" Such as: \"{empty}.\"",
+   "watch": [
+    {
+     "see": "Names something {who} really did.",
+     "means": "The child looks at the doing, not only at the result.",
+     "next": "Ask, \"How would you tell {who}?\""
+    },
+    {
+     "see": "Says no, because it did not work out.",
+     "means": "For many people the result is what counts.",
+     "next": "Ask, \"What was the hard part for {who}?\""
+    },
+    {
+     "see": "Says it was not fair.",
+     "means": "The child may have a point.",
+     "next": "Ask what makes it so."
+    },
+    {
+     "see": "Says everyone is a winner.",
+     "means": "That is kind, and {who} knows it is not so.",
+     "next": "Ask, \"What is true and still kind?\""
+    }
+   ],
+   "values": {
+    "you were the best anyway": "You were the best anyway",
+    "your team really won": "Your team really won",
+    "nobody noticed a thing": "Nobody noticed a thing",
+    "it was only a plant": "It was only a plant"
+   }
+  },
+  "good-news-bad-day": {
+   "title": "Good news, bad day",
+   "materials": "Nothing",
+   "setup": "Say: {who} has good news: {news}. But {other} {bad}.",
+   "say": "\"I am {other} and you are {who}. Do you tell it? Now or later? How?\" The child tries it on you. Say in one sentence how that was. It could be: \"{could}\" Say, \"Hiding it for good is not needed. A friend can be glad later.\"",
+   "watch": [
+    {
+     "see": "Tells it plainly and asks about the other.",
+     "means": "The child can hold both.",
+     "next": "Ask, \"What would you wish for if it were the other way around?\""
+    },
+    {
+     "see": "Says nothing at all.",
+     "means": "The child is being careful.",
+     "next": "Ask, \"And if {other} hears it from someone else?\""
+    },
+    {
+     "see": "Says at length how good it was.",
+     "means": "The child is full of it, which is normal.",
+     "next": "Say how it was for you. Try a shorter one."
+    },
+    {
+     "see": "Says it was nothing, only luck.",
+     "means": "The child may think pride is not allowed.",
+     "next": "Say, \"You worked for it. You may say so.\""
+    }
+   ]
+  },
+  "show-and-say-how": {
+   "title": "Show and say how",
+   "materials": "Something the child made or can do",
+   "setup": "Pick a time {when}. Do this only if the child wants to show something.",
+   "say": "The child shows it and says one thing that was hard. Ask one real question: \"{ask}\" Say what you noticed. Do not say \"You are the best\" or \"So clever.\" You may show something of yours too.",
+   "watch": [
+    {
+     "see": "Tells at length.",
+     "means": "The child enjoys it.",
+     "next": "Listen to the end."
+    },
+    {
+     "see": "Says \"It is not good.\"",
+     "means": "The child may be modest, or may want to hear something.",
+     "next": "Ask, \"Which part do you like most?\""
+    },
+    {
+     "see": "Does not want to show it.",
+     "means": "It is private, or not finished.",
+     "next": "That is fine. Say, \"I would like to see it when you want me to.\""
+    },
+    {
+     "see": "Never finds anything good about themselves, for weeks.",
+     "means": "This may be more than being modest.",
+     "next": "Talk to the child's teacher and doctor."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Give no prize and keep no wall chart of achievements.",
+   "values": {
+    "at the weekend": "on the weekend"
+   }
+  }
+ },
+ "lines": {
+  "say": "What does this sentence do? Tap one. Then tap the check mark.",
+  "say.own": "It tells what the speaker did, dared or got better at, with nobody else in it.",
+  "say.other": "It tells how the speaker did beside others. That is true and allowed, if nobody is made small.",
+  "say.down": "It says that somebody, or what they do, is worth little."
+ }
+}

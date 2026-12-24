@@ -1,0 +1,17 @@
+{
+ "id": "repeating-sounds-and-patterns",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"A loud noise\", \"A group of sounds that comes again and again\", \"A colorful picture\", \"A fast song\"]",
+   "new": "  options: [\"A very loud noise, heard once\", \"Sounds that come again and again\", \"A colorful picture\", \"A fast song\"]",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"They make music boring\", \"They help us remember, predict, and feel the structure of music\", \"They are only in children's music\", \"Patterns are not important\"]",
+   "new": "  options: [\"They make music boring\", \"They help us remember and guess what comes next\", \"They are only found in music for children\", \"Patterns are not important\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

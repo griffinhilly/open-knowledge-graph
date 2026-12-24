@@ -27,13 +27,22 @@ status: validated
 Three-digit numbers contain a hundreds place, a tens place, and a ones place. The hundreds digit represents groups of one hundred. For example, 245 = 2 hundreds + 4 tens + 5 ones = 200 + 40 + 5.
 
 ## How It's Best Learned
-Build three-digit numbers with base-ten blocks (flats, rods and units) on a place-value mat, then record each one in standard form, expanded form and words. Include numbers with zeros, like 307 and 370, so learners see an empty column on the mat. Then work the other way: given 12 tens and 3 ones, trade 10 rods for a flat and write 123.
+1. No blocks to buy: cut strips of ten squares and single squares from squared paper, or bundle toothpicks in tens, with some loose ones. Lay out 245 and write it as 200 + 40 + 5.
+2. Ask what each digit is worth, such as the 3 in 345 and the 3 in 837.
+3. Lay out more than nine of a kind: 2 hundreds, 14 tens, 3 ones. Trade ten tens for a hundred: 343.
+4. Ask how many tens are in 245, with those inside the hundreds. There are 24.
+5. On a calculator, type 347. Make the 4 disappear with one minus. What must you take away? 40.
+6. Use it: a school needs 236 pencils in packs of ten. That is 23 full packs and 6 more pencils, so buy 24 packs to have enough.
+7. If your child is stuck, write each part in full, 200, 140, 3, then add.
+
+Use blunt scissors, sitting down. A grown-up counts toothpicks out and in, and they are not for running about. Small pieces are a choking risk for a child under 3 or one who mouths things. Count them out and back in.
 
 ## Common Misconceptions
-- A digit is worth the same wherever it sits, so the 3 in 345 is worth 3. (The 3 is in the hundreds place, so it is worth 300.)
-- Zero is worth nothing, so it can be dropped and 307 is the same as 37. (The zero holds the tens place empty. Without it the 3 slides into the tens place and the number becomes thirty-seven.)
-- "Three hundred seven" is written 3007, because you write 300 and then 7. (The parts combine: 300 + 7 = 307, with the 7 filling the ones place.)
-- 245 has 4 tens and no more, because the tens digit is 4. (The tens digit counts the tens left after the hundreds are bundled. Since each hundred is 10 tens, 245 has 24 tens in all, plus 5 ones.)
+- Your child says the 3 in 345 is worth 3. Cover the 45 and ask, "3 what?"
+- Your child says the 0 in 307 can go. Show that it then reads 37.
+- Your child writes 2 hundreds, 14 tens, 3 ones as 2143. Each place holds one digit, so trade ten tens first.
+- Your child says 245 has 4 tens and no more. Each hundred holds ten more, so there are 24.
+- To make a digit disappear, your child takes the digit away: 347 − 4 is 343. It takes 40.
 
 ## Questions
 
@@ -51,17 +60,17 @@ Build three-digit numbers with base-ten blocks (flats, rods and units) on a plac
 - question: "What does the zero in 307 tell you?"
   type: multiple-choice
   options:
-    - "There are no tens — so 307 = 300 + 7, and the zero holds the tens place empty"
+    - "The tens place is empty: 307 = 300 + 7"
     - "The number is approximately round"
     - "You should skip the tens column when reading this number"
     - "The number could also be written as 37 since the zero contributes nothing"
   answer: 0
   explanation: "Zero as a placeholder is essential — without it, the digits 3 and 7 would slide together and form 37, a completely different number. The zero in 307 holds the tens place, ensuring the 3 stays in the hundreds position (worth 300) and the 7 stays in the ones position (worth 7). Removing it would change the number's value entirely."
 
-- question: "The digit 5 in the number 500 is worth exactly 100 times more than the digit 5 in the number 5."
+- question: "The digit 5 in the number 500 is worth exactly 100 times as much as the digit 5 in the number 5."
   type: true-false
   answer: true
-  explanation: "In 500, the digit 5 is in the hundreds place: value = 500. In 5, the digit 5 is in the ones place: value = 5. Since 500 ÷ 5 = 100, the hundreds-place digit is indeed worth 100 times more. Each place to the left multiplies a digit's value by 10 — moving two places left multiplies by 100."
+  explanation: "In 500, the digit 5 is in the hundreds place: value = 500. In 5, the digit 5 is in the ones place: value = 5. Since 500 ÷ 5 = 100, the hundreds-place digit is indeed worth 100 times as much. Each place to the left multiplies a digit's value by 10 — moving two places left multiplies by 100."
 
 - question: "In the number 423, the digit 2 is worth 2."
   type: true-false

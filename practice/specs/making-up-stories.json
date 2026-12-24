@@ -1,0 +1,318 @@
+{
+ "topic": "making-up-stories",
+ "understand": {
+  "need": "someone, something that happens, and how it turns out are enough to start",
+  "anything": "it can be short, silly or impossible",
+  "out-loud": "no writing needed: say it, act it, draw it",
+  "change": "a made-up story can be changed as often as you like, it belongs to the one who tells it"
+ },
+ "can": {
+  "want": {
+   "claim": "produce",
+   "does": "makes up someone who wants something, and what gets in the way"
+  },
+  "turns": {
+   "claim": "produce",
+   "does": "keeps a story going by adding to what another person said"
+  },
+  "things": {
+   "claim": "transfer",
+   "does": "joins unlike things into one story"
+  },
+  "place": {
+   "claim": "transfer",
+   "does": "makes up who could live in a real place"
+  },
+  "change": {
+   "claim": "produce",
+   "does": "hears own story read back and changes or keeps it"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "oh-no-but-luckily",
+   "can": "turns",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "start": [
+      "a cow got on the bus",
+      "a boy woke up as small as a pea",
+      "the moon fell into the garden",
+      "a sandwich ran out of the kitchen"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "good for a wait, a walk or a long ride | you say every \"oh no\", child says every \"but luckily\"",
+   "ask": "say: once {start}. Oh no, and then ... | add one small trouble | child goes on: but luckily ... | go back and forth four or five times | then ask: and how does it end?",
+   "watch": [
+    {
+     "see": "adds something that goes on from yours",
+     "means": "is building on what was said",
+     "next": "swap: child says the oh no"
+    },
+    {
+     "see": "adds something from nowhere",
+     "means": "stories jump, that is allowed",
+     "next": "use it in your next bit so that it fits"
+    },
+    {
+     "see": "fixes it all at once",
+     "means": "a quick end can be fun",
+     "next": "say: that was quick; what about tomorrow?"
+    },
+    {
+     "see": "makes it worse and worse",
+     "means": "trouble may be the fun part",
+     "next": "swap jobs: you do the luckily"
+    },
+    {
+     "see": "laughs and says nothing",
+     "means": "may be enjoying yours",
+     "next": "give two luckies to choose from"
+    }
+   ],
+   "safety": "near a road: hold hands"
+  },
+  {
+   "id": "someone-who-wants",
+   "can": "want",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "a snail",
+      "a very small giant",
+      "an old shoe",
+      "a shy dragon"
+     ],
+     "want": [
+      "to see the sea",
+      "to be the loudest of all",
+      "to have a birthday party",
+      "to find out what is behind the door"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "child can use this one or choose their own: {who} who wants {want}",
+   "ask": "ask one at a time, and wait after each: what is their name? | why is it hard for them? | what do they try? | does it work? | then child tells it all, or you tell it back to them | not getting it is a fine end too",
+   "watch": [
+    {
+     "see": "makes something get in the way, and an end",
+     "means": "has a story with a pull in it",
+     "next": "ask who else would like to hear it"
+    },
+    {
+     "see": "gives them what they want at once",
+     "means": "a happy short story",
+     "next": "ask: and if the door had been shut?"
+    },
+    {
+     "see": "answers each question, does not tell the whole",
+     "means": "the bits are there",
+     "next": "you tell it back in their words"
+    },
+    {
+     "see": "tells about a known character from a book or show",
+     "means": "borrowing is how many stories start",
+     "next": "ask: what do they do that they never did before?"
+    },
+    {
+     "see": "goes for fights and crashes",
+     "means": "many children like big action",
+     "next": "go along; ask what the other one wanted"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "three-things-one-story",
+   "can": "things",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "a spoon, a sock and a box",
+      "use": "the spoon is somebody, the sock is a bed, the box is the house"
+     },
+     {
+      "things": "a cup, a shoe and a hat",
+      "use": "the cup is somebody, the shoe is a car, the hat is where they are going"
+     },
+     {
+      "things": "a pillow, a brush and a cloth or paper bag",
+      "use": "the pillow is a mountain, the brush is somebody, the bag is what they carry"
+     },
+     {
+      "things": "a box, a scarf and a potato",
+      "use": "the potato is somebody, the box is a boat, the scarf is the sea"
+     }
+    ]
+   },
+   "materials": "{things}, or any three things child picks",
+   "setup": "put the three things out in front of child",
+   "ask": "say: these three are all in one story. Who is it about? | wait | things can be what they are or something else | if stuck, offer: {use} | child moves them and tells",
+   "watch": [
+    {
+     "see": "makes one story with all three",
+     "means": "is finding links between unlike things",
+     "next": "add one more thing in the middle of the story"
+    },
+    {
+     "see": "tells about one thing only",
+     "means": "one may be enough",
+     "next": "ask: does the next one know about this?"
+    },
+    {
+     "see": "says what each thing is for",
+     "means": "is seeing them as they are",
+     "next": "pick one up and give it a voice"
+    },
+    {
+     "see": "plays without telling",
+     "means": "the story may be in the hands",
+     "next": "say aloud what you see happening, then wait"
+    },
+    {
+     "see": "wants other things",
+     "means": "choosing is a good start",
+     "next": "let child fetch three"
+    }
+   ],
+   "safety": "things too big to fit in a mouth | no loose scarf or bag over the head or around the neck"
+  },
+  {
+   "id": "who-lives-here",
+   "can": "place",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "a hole at the foot of a tree",
+      "a crack in a wall",
+      "the space under a bench",
+      "a puddle",
+      "the space behind a couch"
+     ],
+     "ask1": [
+      "what do they have for breakfast?",
+      "what are they afraid of?",
+      "who comes to visit them?"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "find a place like this one, outdoors or at home: {place} | crouch down and look, do not reach in",
+   "ask": "whisper: who could live here? | wait | then: {ask1} | then: one day something happened to them. What? | tell it to someone at home later",
+   "watch": [
+    {
+     "see": "makes up somebody and something that happens",
+     "means": "a place has set off a story",
+     "next": "come back another day: what happened next?"
+    },
+    {
+     "see": "says who, and nothing happens",
+     "means": "a character is a good start",
+     "next": "say: one day there was a knock"
+    },
+    {
+     "see": "says a real animal, such as an ant or a spider",
+     "means": "that may be true",
+     "next": "ask: what would that one tell us?"
+    },
+    {
+     "see": "says \"nobody\"",
+     "means": "sees it as it is",
+     "next": "ask: who used to? or say who you think"
+    },
+    {
+     "see": "is a little scared",
+     "means": "thinking of someone hidden can be scary",
+     "next": "make them tiny and friendly, or go on"
+    }
+   ],
+   "safety": "hands out of holes and cracks: animals, glass | away from the road | near water, even a puddle, stay right beside your child"
+  },
+  {
+   "id": "i-write-you-say",
+   "can": "change",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "paper": [
+      "the back of an envelope",
+      "a sheet of paper folded into a book",
+      "your phone, as a note"
+     ],
+     "after": [
+      "act it out together, with child as the boss",
+      "child draws one part of it",
+      "read it to someone at supper"
+     ]
+    }
+   },
+   "materials": "{paper} | something to write with, if it is on paper",
+   "setup": "say: you tell a story, and I put down just what you say",
+   "ask": "write it word for word, without mending it | read it back slowly, just as told | ask: is that how you want it? do you want to change or add something? | change it as child says | then {after}",
+   "watch": [
+    {
+     "see": "changes or adds something",
+     "means": "may be hearing own story as a listener does",
+     "next": "read the new one"
+    },
+    {
+     "see": "keeps it just as it is",
+     "means": "it may be finished",
+     "next": "read it again tomorrow"
+    },
+    {
+     "see": "talks too fast for you to write",
+     "means": "the story runs ahead of the pen",
+     "next": "say: wait, I want to get it all; or record the voice"
+    },
+    {
+     "see": "tells one sentence",
+     "means": "one sentence can be a story",
+     "next": "read it with feeling; ask: is there more?"
+    },
+    {
+     "see": "wants to write it too",
+     "means": "marks and scribbles are their writing",
+     "next": "let child write under yours and read it to you"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  }
+ ],
+ "left_out": {
+  "any mark for a story": "made-up stories are never scored, by adult or screen",
+  "any screen task": "telling needs a listener",
+  "drawing a story in three parts": "beginning-middle-end (three picture strip)",
+  "changing a book you know": "asking-questions-about-stories (what if)",
+  "whether it could really happen": "real-vs-make-believe"
+ }
+}

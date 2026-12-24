@@ -28,60 +28,81 @@ status: validated
 # Ink Drawing and Pen Techniques
 
 ## Core Idea
-Ink drawing uses permanent, typically black ink applied with dip pens, technical pens, brushes, or felt-tip markers to create images through pure line and tonal buildup. Unlike pencil or charcoal, ink is unforgiving — marks cannot be erased — which demands confident, deliberate mark-making and careful planning of light and dark areas. Tone is built through hatching (parallel lines), cross-hatching (layered intersecting lines), stippling (dots), and contour hatching (lines that follow the form's surface direction). Line weight variation — thick lines for shadow edges and near objects, thin lines for light areas and distant forms — creates depth and visual hierarchy without any tonal shading. Brush-and-ink techniques add expressive gestural quality, ranging from controlled calligraphic strokes to loose, splattered washes.
+Drawing with ink means drawing with marks that stay. You can use felt-tip pens, ballpoints, brushes, and pens that you dip. Most ink cannot be rubbed out, so you plan where the paper stays white. A pen has no gray. Gray comes from how much white shows between the marks. You can draw lines side by side (hatching), lines across them (cross-hatching), dots (stippling), or curved lines round the form (contour hatching). Thick lines often look near, and fine lines far.
 
 ## How It's Best Learned
-Start with a single dip pen or fine-liner and practice hatching exercises: parallel lines at consistent spacing, then cross-hatching to build tonal gradations from white to black. Apply these techniques to a simple object study, focusing on controlling line weight and spacing to describe form and light.
+1. Take a water-based felt-tip or a ballpoint pen. Fill three small boxes with lines side by side: pale, middle, dark.
+2. Make the same three grays with dots.
+3. Look from across the room with nearly closed eyes. Add marks where a box is too pale.
+4. Draw an egg or a mug. Leave the lightest place white and let the lines bend round the form.
+5. Make the darkest marks last.
+6. With a grown-up in the room, dip a cotton swab in ink for children, or a blunt twig from a tree that a grown-up knows is safe. Touch the tip to the rim of the jar first.
+
+If a line goes wrong, make it part of the picture. If it is all the same gray, leave one place white and make one black. If it smears, right-handers begin on the left and left-handers on the right, with a clean sheet under the hand.
+
+A metal nib is sharp. Use it only with a grown-up beside you, who puts it in and takes it out. Point it away from faces, never carry it about and never shake it. A stab with a pen: tell a grown-up, wash it with soap and soak it in warm soapy water for 15 minutes. The grown-up calls a doctor if a bit may still be inside or your tetanus shots are not up to date.
+
+A grown-up pours the ink, only a spoonful, and closes the bottle. No ink and no pen goes in your mouth. An everyday pen for writing, such as a ballpoint, is fine. Felt-tips, ink and other art things must have the AP seal, the words "conforms to ASTM D4236" and no warning on the label. Ink is water-based and not for eating. Never use a permanent marker. Wear old clothes and put newspaper under it. Ink in an eye: do not rub, tell a grown-up at once, rinse at once with lukewarm running water for at least 20 minutes; the grown-up calls Poison Help 1-800-222-1222. Never put a pen into or onto skin. Wash your hands after.
 
 ## Common Misconceptions
-- Ink drawing requires perfect lines from the start — skilled ink artists build tone gradually through accumulated marks, and slight irregularities add character rather than ruining the drawing.
-- Ink is only useful for illustration or comics — ink has a rich fine-art tradition spanning Rembrandt's wash drawings, Chinese brush painting, and contemporary pen-and-ink practice.
+- Press harder for darker. A pen gives the same black, so make more marks.
+- One wrong line spoils it. Turn it into something.
+- Do the darkest places first. They stay for good, so begin pale and add slowly.
+- White can be added at the end. White is the paper, so mark it lightly in pencil first.
+- Dry ink never runs. Many felt-tip pens do. Test with a drop of water.
+- Every line must be perfect. Small wobbles make it lively.
 
 ## Questions
 
 ```yaml
-- question: "An ink artist wants to create a very dark shadow area. Which technique would be most effective for deepening the tone?"
+- question: "Your pen drawing needs a darker shadow. What do you do?"
   type: multiple-choice
   options:
-    - "Use a single layer of widely spaced parallel lines"
-    - "Apply multiple overlapping layers of hatching in different directions (cross-hatching)"
-    - "Use only stippling, because dots always build darker tone than lines"
-    - "Leave the area blank — ink tone cannot reach true black"
+    - "Press harder with the same pen on the same lines"
+    - "Add a second set of lines across the first"
+    - "Wait until it is dry, since ink dries darker"
+    - "Rub the lines with a finger"
   answer: 1
-  explanation: "Cross-hatching — layering lines at multiple angles — is the primary technique for building deep, dark tonal areas in ink. Each additional layer further reduces the white paper showing through, darkening the value. Widely spaced lines (option A) produce light values, not dark ones. Stippling (option C) can build tone but is slow and less efficient for large dark areas. And ink can absolutely achieve rich, near-black values through dense mark accumulation (option D is false)."
+  explanation: "Gray in ink comes from the white between the marks. More lines leave less white. Pressing only hurts the tip."
 
-- question: "An illustrator wants to make a figure in the foreground feel closer and more visually dominant than the background. Using only line weight — no tonal shading — what should they do?"
+- question: "You draw a gate close by and a barn far away, with lines only. What often helps?"
   type: multiple-choice
   options:
-    - "Draw the foreground figure with thin, delicate lines to show fine detail"
-    - "Draw both figure and background with the same line weight for visual consistency"
-    - "Draw the foreground figure with thick, bold lines and the background with thin, fine lines"
-    - "Avoid line weight variation — depth requires tonal shading, not line width changes"
+    - "Fine lines for the gate and bold ones for the barn"
+    - "One kind of line for both, to keep it tidy"
+    - "Bold lines for the gate and fine ones for the barn"
+    - "Dots for the gate and no lines for the barn"
   answer: 2
-  explanation: "Line weight variation is one of the most powerful spatial tools in ink drawing. Thick, bold lines signal nearness, shadow edges, and visual importance; thin lines suggest distance, light, and secondary detail. By drawing the foreground with heavy lines and the background with fine lines, the artist creates convincing depth and hierarchy using only the width of the marks — no shading required."
+  explanation: "Thick, dark lines seem to come forward and fine ones stay back. It works often, but artists also break this habit."
 
-- question: "In ink drawing, you should plan your darkest marks first and then add lighter tones around them."
-  type: true-false
-  answer: false
-  explanation: "The correct sequence is the opposite: work from light to dark. Because ink cannot be erased, once a dark mark is made it cannot be lightened. The lightest areas — reserved white paper — must be identified and protected from the start. You build tone gradually: light hatching first, then progressively darker layers, with the deepest darks added last when you can judge them against the full value range already established."
-
-- question: "Cross-hatching consists of two or more layers of hatching lines that intersect at different angles."
+- question: "With ink it is wise to draw the blackest places last."
   type: true-false
   answer: true
-  explanation: "Cross-hatching is defined by the crossing of lines from different directions. A first layer might run diagonally one way; a second layer crosses it at a different angle. The mesh created by intersecting lines traps more white paper, producing a darker, richer tone than a single layer. 'Cross' in cross-hatching literally refers to the crossing directions of the lines."
+  explanation: "You can always add dark, but you cannot take it away. You may plan the dark places from the start."
 
-- question: "Why does the permanence of ink — the fact that marks cannot be erased — actually improve a drawing student's skills over time, rather than just creating frustration?"
+- question: "In cross-hatching a second set of lines goes across the first."
+  type: true-false
+  answer: true
+  explanation: "The second set of lines crosses the first at a slant. More ink and less white looks darker."
+
+- question: "You cannot rub ink out. How does that change the way you draw?"
   type: short-answer
-  answer: "Because it forces the student to plan ahead — to think about where light and dark areas should go before making any marks. This planning habit develops visual confidence and deliberate mark-making that transfers to every other medium."
-  explanation: "The constraint of permanence is pedagogically valuable: students who can't erase must develop previsualization — mentally constructing the finished image before drawing. This trains the same analytical eye that improves drawing in pencil, charcoal, watercolor, and digital media. The limitation becomes a teacher."
+  answer: "Example: I look longer, I decide where the paper stays white, I begin with pale places, and I use a wrong line in the picture."
+  explanation: "Answers differ. A good one names something you do before the pen touches the paper."
 ```
 
 ## Explainer
 
-From mark-making fundamentals and contour drawing, you already know how to create deliberate marks and trace the edges of forms with confidence. Ink drawing takes those skills and raises the stakes: because ink is permanent, every mark you make is final. This constraint, which feels intimidating at first, actually sharpens your decision-making and forces you to plan ahead — skills that improve your drawing in every medium.
+A pencil line can go. An ink line stays. So ink asks you to look first.
 
-The primary techniques for building tone in ink are **hatching**, **cross-hatching**, and **stippling**. Hatching uses parallel lines; closer spacing reads as darker, wider spacing as lighter. The direction of the lines matters — hatching that follows the curve of a form (called **contour hatching**) reinforces the sense of three-dimensionality, while hatching at a single uniform angle creates a flatter, more graphic effect. Cross-hatching adds a second (or third) layer of lines at a different angle over the first, darkening the area and creating a mesh-like texture that can simulate rich shadow. Stippling builds tone through accumulated dots — denser clusters produce darker areas, sparse dots produce lighter ones. Stippling is slow but produces a smooth, grain-like tonal quality that hatching cannot achieve.
+A pen gives only full color. How do you get gray? Leave white between the marks.
 
-**Line weight** is your other essential tool. A thick line suggests shadow, nearness, or visual importance; a thin line suggests light, distance, or secondary detail. By varying the pressure on a dip pen or switching between nib sizes, you can create depth and hierarchy using line alone, without any tonal shading at all. Look at comic art or architectural illustration and you'll see this principle at work: the outline of a figure is drawn with a bold, heavy line, while interior details use finer lines, and distant background elements are rendered with the thinnest strokes. This single variable — thick versus thin — can do an enormous amount of spatial work.
+**Hatching** is lines side by side: close together looks dark, far apart looks pale. **Cross-hatching** adds a second set across the first. **Stippling** is dots, slow work with a soft, grainy look. **Contour hatching** uses lines that bend round an apple as a thread would. **Scribble shading** uses loops, which are good for wool and bushes.
 
-The key practical shift from pencil to ink is planning your values before you start. With pencil, you can erase and adjust; with ink, you build from light to dark and cannot go back. Start by identifying your lightest areas — these will remain untouched white paper. Lay in your lightest hatching in the midtone areas, then gradually build darker passages through additional hatching layers. Save your heaviest darks and boldest line weights for last, when you can judge them against the values already established. This light-to-dark discipline, combined with the permanence of the medium, trains a kind of visual confidence that transfers directly to painting and every other medium you'll encounter.
+Thick often looks near, and fine often looks far.
+
+Here is an order that helps. Mark the places that stay white. Begin pale. Go darker in layers. Put the blackest marks last. And if a line goes wrong, use it.
+
+Pens you can try are a felt-tip, a ballpoint, a cotton swab and a blunt twig from a tree that a grown-up knows is safe. For long ages people drew with reeds and feathers dipped in ink.
+
+The rules for ink and for the metal nib stand in How It's Best Learned. The nib is only for use beside a grown-up.

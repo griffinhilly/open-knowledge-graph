@@ -1,0 +1,176 @@
+{
+ "title": "Counting coins",
+ "intro": "Your child is learning to count the cents in a mixed heap of coins. The step of the count changes when the kind of coin changes.",
+ "errors": {
+  "counts-the-coins": {
+   "means": "Your child may be counting things, not cents.",
+   "next": "Write the cents under each coin, then add."
+  },
+  "one-off": {
+   "means": "Your child may have lost count, or typed the wrong number.",
+   "next": "Count again, with a finger on each step."
+  },
+  "swaps-dime-and-nickel": {
+   "means": "Your child may go by size, since the nickel is larger.",
+   "next": "Lay two nickels beside one dime. That is a fair trade."
+  },
+  "takes-another-coin": {
+   "means": "Your child may be unsure of this value yet.",
+   "next": "Say the name and the cents with the coin in the hand."
+  },
+  "keeps-the-old-step": {
+   "means": "Your child may not have looked at the new coin.",
+   "next": "Touch the next coin and say its cents before you count on."
+  },
+  "counts-the-coin-as-one": {
+   "means": "Your child may be counting coins, not cents.",
+   "next": "Ask, \"How many cents does this one add?\""
+  },
+  "sees-a-slip-that-is-not-there": {
+   "means": "Your child may expect a slip every time.",
+   "next": "Count it yourself first, then compare."
+  },
+  "takes-the-order-for-a-slip": {
+   "means": "Your child may take a good habit for a rule.",
+   "next": "Count it in both orders and ask, \"What is the total?\""
+  },
+  "looks-at-the-wrong-coin": {
+   "means": "Your child may see that something is off, but not where.",
+   "next": "Write each number under its coin."
+  },
+  "does-not-find-the-slip": {
+   "means": "Your child may have checked only the start.",
+   "next": "Touch one coin for each number."
+  }
+ },
+ "tasks": {
+  "coins-all-mixed-up": {
+   "title": "Count the coins",
+   "about": "This checks whether your child can find the cents in a mixed heap of coins."
+  },
+  "change-the-step": {
+   "title": "What comes next?",
+   "about": "This checks whether your child can change the step when a new kind of coin comes."
+  },
+  "what-went-wrong": {
+   "title": "What went wrong?",
+   "about": "This checks whether your child can find the slip in somebody's count."
+  },
+  "most-and-least": {
+   "title": "Most and least",
+   "materials": "Paper rounds with 25¢, 10¢, 5¢ and 1¢ written on them, at least four of each, or coins. Paper and a pencil.",
+   "setup": "The rule: take exactly {n} coins, and each of the four kinds must be there.",
+   "say": "Ask, \"What is the most that it can be worth? What is the least? How do you know that it cannot be more?\" Then say, \"Find another heap of {n} coins between the two and count it aloud.\" Answer: the most is {m}. The least is {l}.",
+   "watch": [
+    {
+     "see": "Takes one of each first, then thinks about the rest.",
+     "means": "Your child sees which coins are fixed.",
+     "next": "Ask, \"What would one more coin change?\""
+    },
+    {
+     "see": "Forgets one of the four kinds.",
+     "means": "Your child may be thinking only of the largest coin.",
+     "next": "Read the rule again."
+    },
+    {
+     "see": "Tries many heaps and keeps the best.",
+     "means": "It is a good way to begin.",
+     "next": "Ask, \"Which coin could you swap to get more?\""
+    },
+    {
+     "see": "Thinks that both must be the same, since the number of coins is the same.",
+     "means": "Your child may be counting coins, not cents.",
+     "next": "Write the cents under each coin."
+    }
+   ],
+   "safety": "Coins are a choking risk for a child under 3 or one who mouths things. Count them out and back in, and wash hands after. If a coin is swallowed, or may be, call a doctor at once, also when your child seems fine. It could have been a button battery: go to the emergency room at once. For trouble breathing, or if your child cannot cough or talk, call 911 at once."
+  },
+  "i-do-what-you-say": {
+   "title": "I do what you say",
+   "materials": "Coins, or paper rounds with 25¢, 10¢, 5¢ and 1¢ written on them.",
+   "setup": "Put down a mixed heap: {h}. You play a machine that knows no coins.",
+   "say": "Say, \"Tell me how to count this. I do just what you say and no more.\" Do it to the letter: if you only hear \"count them\", say 1, 2, 3. Your child gives better orders until the total is right. Ask, \"Which order did the machine need most?\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Tells you to sort first, or to begin with the large ones.",
+     "means": "Your child may know what makes it easier.",
+     "next": "Ask, \"What if I start with the pennies? Is the total wrong then?\""
+    },
+    {
+     "see": "Forgets to say what each coin is worth.",
+     "means": "Your child may take it as known.",
+     "next": "Hold up a dime and ask, \"How much do I add?\""
+    },
+    {
+     "see": "Takes over and counts alone.",
+     "means": "Your child may be quicker with the hands than with words.",
+     "next": "Keep the coins and say, \"Now you say it, I move them.\""
+    },
+    {
+     "see": "Laughs at the silly count and mends it.",
+     "means": "Your child sees that coins are not all 1.",
+     "next": "Do another silly count: every coin is 10."
+    }
+   ],
+   "safety": "Coins are a choking risk for a child under 3 or one who mouths things. Count them out and back in, and wash hands after. If a coin is swallowed, or may be, call a doctor at once, also when your child seems fine. It could have been a button battery: go to the emergency room at once. For trouble breathing, or if your child cannot cough or talk, call 911 at once."
+  }
+ },
+ "lines": {
+  "next.n0": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.n0.why": "A dime is 10 cents. 50 and 10 make 60.",
+  "next.n1": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.n1.why": "A nickel is 5 cents. 45 and 5 make 50.",
+  "next.n2": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.n2.why": "A penny is 1 cent. 30 and 1 make 31.",
+  "next.n3": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.n3.why": "A nickel is 5 cents. 75 and 5 make 80.",
+  "next.n4": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.n4.why": "A nickel is 5 cents. 25 and 5 make 30.",
+  "next.n5": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.n5.why": "A dime is 10 cents. 15 and 10 make 25.",
+  "next.n6": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.n6.why": "A dime is 10 cents. 3 and 10 make 13.",
+  "next.n7": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.n7.why": "A penny is 1 cent. 35 and 1 make 36.",
+  "next.n8": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.n8.why": "A quarter is 25 cents. 20 and 25 make 45.",
+  "next.n9": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.n9.why": "A quarter is 25 cents. 10 and 25 make 35.",
+  "next.n10": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.n10.why": "A dime is 10 cents. 35 and 10 make 45.",
+  "next.n11": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.n11.why": "A nickel is 5 cents. 40 and 5 make 45.",
+  "next.n12": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.n12.why": "A penny is 1 cent. 55 and 1 make 56.",
+  "next.n13": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.n13.why": "A nickel is 5 cents. 2 and 5 make 7.",
+  "next.n14": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.n14.why": "A dime is 10 cents. 15 and 10 make 25.",
+  "next.n15": "Which number comes next? Tap one. Then tap the check mark.",
+  "next.n15.why": "A penny is 1 cent. 70 and 1 make 71.",
+  "slip.a": "Is it right? If not, what went wrong? Tap one. Then tap the check mark.",
+  "slip.a.why": "Count 25, 50, 60. The nickel adds 5, so 65.",
+  "slip.b": "Is it right? If not, what went wrong? Tap one. Then tap the check mark.",
+  "slip.b.why": "Count 25, 35, 45, 55, and the penny makes 56.",
+  "slip.c": "Is it right? If not, what went wrong? Tap one. Then tap the check mark.",
+  "slip.c.why": "Two dimes, two nickels and two pennies make 32. The count fits.",
+  "slip.d": "Is it right? If not, what went wrong? Tap one. Then tap the check mark.",
+  "slip.d.why": "Count 25, 30, 35. Each penny adds 1, so 36, 37.",
+  "slip.e": "Is it right? If not, what went wrong? Tap one. Then tap the check mark.",
+  "slip.e.why": "Count 10, 20, 30 for the dimes. The nickel makes 35.",
+  "slip.f": "Is it right? If not, what went wrong? Tap one. Then tap the check mark.",
+  "slip.f.why": "You may count in any order. The total stays 38.",
+  "slip.g": "Is it right? If not, what went wrong? Tap one. Then tap the check mark.",
+  "slip.g.why": "Count 25, 50 for the quarters, then 60 and 70.",
+  "slip.h": "Is it right? If not, what went wrong? Tap one. Then tap the check mark.",
+  "slip.h.why": "Count 10, 15, 20, 25. The penny makes 26.",
+  "slip.i": "Is it right? If not, what went wrong? Tap one. Then tap the check mark.",
+  "slip.i.why": "Count 10, 20, 30, 40. The two pennies make 41, 42.",
+  "slip.j": "Is it right? If not, what went wrong? Tap one. Then tap the check mark.",
+  "slip.j.why": "Start at 25 and add four fives. You get 45.",
+  "slip.k": "Is it right? If not, what went wrong? Tap one. Then tap the check mark.",
+  "slip.k.why": "After 75 comes 80 for the nickel, then 81 for the penny.",
+  "slip.l": "Is it right? If not, what went wrong? Tap one. Then tap the check mark.",
+  "slip.l.why": "Start at 10 and take five steps of 5. You get 35."
+ }
+}

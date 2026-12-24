@@ -1,0 +1,635 @@
+{
+ "topic": "understanding-money-value",
+ "understand": {
+  "agree": "a coin counts for as much as people and the law agree, not for its size or metal",
+  "words": "US coins say their value in words, such as ONE DIME, not with a number; so it must be learned",
+  "trade": "a trade is fair when both sides are worth the same, whatever the number of coins",
+  "few": "the same amount can be a big heap or a few coins",
+  "old": "a rare old coin may sell for more, but in a shop it pays only what it says"
+ },
+ "can": {
+  "trade": {
+   "claim": "recognize",
+   "does": "tells a fair trade from one that is not"
+  },
+  "many": {
+   "claim": "produce",
+   "does": "says how many of one coin make another"
+  },
+  "few": {
+   "claim": "produce",
+   "does": "trades a heap for as few coins as it can be"
+  },
+  "agree": {
+   "claim": "explain",
+   "does": "says what makes money worth something"
+  },
+  "missing": {
+   "claim": "transfer",
+   "does": "works out which coin is hidden"
+  }
+ },
+ "errors": {
+  "adds-wrong": {
+   "looks": "puts the trade on the wrong side",
+   "suggests": "may have added wrong, or be unsure of a value",
+   "next": "add up each side alone and write it down"
+  },
+  "counts-coins-not-cents": {
+   "looks": "thinks more coins are more money",
+   "suggests": "may count the coins",
+   "next": "write the cents under each coin, then add both sides"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks an answer that is close to the right one",
+   "suggests": "may have the idea, with a slip on the way",
+   "next": "work it out again and say each step"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer that does not belong",
+   "suggests": "may be a guess",
+   "next": "do one together first"
+  }
+ },
+ "lines": {
+  "trade": "What happens to you in this trade?",
+  "trade.fair": "both sides are worth the same number of cents",
+  "trade.gain": "the cents you get are more than the cents you give",
+  "trade.lose": "the cents you get are fewer than the cents you give",
+  "many": "How many do you need?",
+  "many.why": "count up by the value of the small coin until you reach the large one"
+ },
+ "tasks": [
+  {
+   "id": "a-fair-trade",
+   "can": "trade",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "trade",
+    "groups": {
+     "fair": "it is fair",
+     "gain": "you win",
+     "lose": "you lose"
+    },
+    "items": [
+     {
+      "t": "You give 1 dime. You get 2 nickels.",
+      "g": "fair",
+      "e": {
+       "gain": "counts-coins-not-cents",
+       "lose": "adds-wrong"
+      }
+     },
+     {
+      "t": "You give 1 quarter. You get 2 dimes, 1 nickel.",
+      "g": "fair",
+      "e": {
+       "gain": "counts-coins-not-cents",
+       "lose": "adds-wrong"
+      }
+     },
+     {
+      "t": "You give 5 nickels. You get 1 quarter.",
+      "g": "fair",
+      "e": {
+       "gain": "adds-wrong",
+       "lose": "counts-coins-not-cents"
+      }
+     },
+     {
+      "t": "You give 2 quarters. You get 5 dimes.",
+      "g": "fair",
+      "e": {
+       "gain": "counts-coins-not-cents",
+       "lose": "adds-wrong"
+      }
+     },
+     {
+      "t": "You give 1 nickel, 5 pennies. You get 1 dime.",
+      "g": "fair",
+      "e": {
+       "gain": "adds-wrong",
+       "lose": "counts-coins-not-cents"
+      }
+     },
+     {
+      "t": "You give 3 dimes. You get 1 quarter, 1 nickel.",
+      "g": "fair",
+      "e": {
+       "gain": "adds-wrong",
+       "lose": "counts-coins-not-cents"
+      }
+     },
+     {
+      "t": "You give 2 dimes, 5 pennies. You get 1 quarter.",
+      "g": "fair",
+      "e": {
+       "gain": "adds-wrong",
+       "lose": "counts-coins-not-cents"
+      }
+     },
+     {
+      "t": "You give 1 dime. You get 1 nickel.",
+      "g": "lose",
+      "e": {
+       "fair": "counts-coins-not-cents",
+       "gain": "adds-wrong"
+      }
+     },
+     {
+      "t": "You give 1 quarter. You get 2 dimes.",
+      "g": "lose",
+      "e": {
+       "fair": "adds-wrong",
+       "gain": "counts-coins-not-cents"
+      }
+     },
+     {
+      "t": "You give 1 dime. You get 6 pennies.",
+      "g": "lose",
+      "e": {
+       "fair": "adds-wrong",
+       "gain": "counts-coins-not-cents"
+      }
+     },
+     {
+      "t": "You give 1 quarter. You get 4 nickels.",
+      "g": "lose",
+      "e": {
+       "fair": "adds-wrong",
+       "gain": "counts-coins-not-cents"
+      }
+     },
+     {
+      "t": "You give 2 quarters. You get 4 dimes, 1 nickel.",
+      "g": "lose",
+      "e": {
+       "fair": "adds-wrong",
+       "gain": "counts-coins-not-cents"
+      }
+     },
+     {
+      "t": "You give 3 dimes. You get 1 quarter.",
+      "g": "lose",
+      "e": {
+       "fair": "adds-wrong",
+       "gain": "adds-wrong"
+      }
+     },
+     {
+      "t": "You give 1 quarter. You get 2 nickels, 5 pennies.",
+      "g": "lose",
+      "e": {
+       "fair": "adds-wrong",
+       "gain": "counts-coins-not-cents"
+      }
+     },
+     {
+      "t": "You give 1 nickel. You get 1 dime.",
+      "g": "gain",
+      "e": {
+       "fair": "counts-coins-not-cents",
+       "lose": "adds-wrong"
+      }
+     },
+     {
+      "t": "You give 4 nickels. You get 1 quarter.",
+      "g": "gain",
+      "e": {
+       "fair": "adds-wrong",
+       "lose": "counts-coins-not-cents"
+      }
+     },
+     {
+      "t": "You give 8 pennies. You get 1 dime.",
+      "g": "gain",
+      "e": {
+       "fair": "adds-wrong",
+       "lose": "counts-coins-not-cents"
+      }
+     },
+     {
+      "t": "You give 2 dimes. You get 1 quarter.",
+      "g": "gain",
+      "e": {
+       "fair": "adds-wrong",
+       "lose": "counts-coins-not-cents"
+      }
+     },
+     {
+      "t": "You give 3 nickels. You get 2 dimes.",
+      "g": "gain",
+      "e": {
+       "fair": "adds-wrong",
+       "lose": "counts-coins-not-cents"
+      }
+     },
+     {
+      "t": "You give 4 dimes. You get 2 quarters.",
+      "g": "gain",
+      "e": {
+       "fair": "adds-wrong",
+       "lose": "counts-coins-not-cents"
+      }
+     },
+     {
+      "t": "You give 1 nickel, 3 pennies. You get 1 dime.",
+      "g": "gain",
+      "e": {
+       "fair": "adds-wrong",
+       "lose": "counts-coins-not-cents"
+      }
+     },
+     {
+      "t": "You give 1 nickel. You get 6 pennies.",
+      "g": "gain",
+      "e": {
+       "fair": "adds-wrong",
+       "lose": "adds-wrong"
+      }
+     },
+     {
+      "t": "You give 1 dime. You get 3 nickels.",
+      "g": "gain",
+      "e": {
+       "fair": "adds-wrong",
+       "lose": "adds-wrong"
+      }
+     },
+     {
+      "t": "You give 1 quarter. You get 3 dimes.",
+      "g": "gain",
+      "e": {
+       "fair": "adds-wrong",
+       "lose": "adds-wrong"
+      }
+     },
+     {
+      "t": "You give 3 nickels. You get 1 dime.",
+      "g": "lose",
+      "e": {
+       "fair": "adds-wrong",
+       "gain": "adds-wrong"
+      }
+     },
+     {
+      "t": "You give 6 nickels. You get 1 quarter.",
+      "g": "lose",
+      "e": {
+       "fair": "adds-wrong",
+       "gain": "adds-wrong"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-many-make",
+   "can": "many",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "many",
+    "pairs": [
+     {
+      "q": "How many nickels make a dime?",
+      "a": "2",
+      "near": [
+       "5",
+       "10"
+      ]
+     },
+     {
+      "q": "How many nickels make a quarter?",
+      "a": "5",
+      "near": [
+       "2",
+       "4"
+      ]
+     },
+     {
+      "q": "How many pennies make a nickel?",
+      "a": "5",
+      "near": [
+       "10",
+       "25"
+      ]
+     },
+     {
+      "q": "How many pennies make a dime?",
+      "a": "10",
+      "near": [
+       "5",
+       "2"
+      ]
+     },
+     {
+      "q": "How many pennies make a quarter?",
+      "a": "25",
+      "near": [
+       "50",
+       "100"
+      ]
+     },
+     {
+      "q": "How many nickels make a dollar?",
+      "a": "20",
+      "near": [
+       "25",
+       "50"
+      ]
+     },
+     {
+      "q": "How many dimes make a dollar?",
+      "a": "10",
+      "near": [
+       "4",
+       "20"
+      ]
+     },
+     {
+      "q": "How many quarters make a dollar?",
+      "a": "4",
+      "near": [
+       "5",
+       "25"
+      ]
+     },
+     {
+      "q": "How many pennies make a dollar?",
+      "a": "100",
+      "near": [
+       "50",
+       "10"
+      ]
+     },
+     {
+      "q": "How many quarters make a half dollar?",
+      "a": "2",
+      "near": [
+       "4",
+       "5"
+      ]
+     },
+     {
+      "q": "How many dimes make a half dollar?",
+      "a": "5",
+      "near": [
+       "2",
+       "10"
+      ]
+     },
+     {
+      "q": "How many pennies make a half dollar?",
+      "a": "50",
+      "near": [
+       "25",
+       "100"
+      ]
+     },
+     {
+      "q": "How many nickels make two dimes?",
+      "a": "4",
+      "near": [
+       "2",
+       "10"
+      ]
+     },
+     {
+      "q": "How many nickels make three dimes?",
+      "a": "6",
+      "near": [
+       "4",
+       "5"
+      ]
+     },
+     {
+      "q": "How many quarters make two dollars?",
+      "a": "8",
+      "near": [
+       "4",
+       "2"
+      ]
+     },
+     {
+      "q": "How many dimes make two dollars?",
+      "a": "20",
+      "near": [
+       "10",
+       "2"
+      ]
+     },
+     {
+      "q": "How many dimes make two quarters?",
+      "a": "5",
+      "near": [
+       "2",
+       "10"
+      ]
+     },
+     {
+      "q": "How many nickels make three quarters?",
+      "a": "15",
+      "near": [
+       "5",
+       "10"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "as-few-as-you-can",
+   "can": "few",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "12 nickels and 5 pennies",
+      "a": "65 cents: 2 quarters, 1 dime, 1 nickel"
+     },
+     {
+      "h": "6 dimes and 4 nickels",
+      "a": "80 cents: 3 quarters, 1 nickel"
+     },
+     {
+      "h": "3 dimes, 3 nickels and 2 pennies",
+      "a": "47 cents: 1 quarter, 2 dimes, 2 pennies"
+     },
+     {
+      "h": "8 nickels and 1 dime",
+      "a": "50 cents: 2 quarters"
+     }
+    ]
+   },
+   "materials": "coins, or paper rounds with 25¢, 10¢, 5¢ and 1¢ written on them | paper",
+   "setup": "you are the bank, with coins of all kinds | child has a heap: {h}",
+   "ask": "say: this is heavy in the pocket; bring it to the bank and trade until you have as few coins as you can | before each trade child says why it is fair | ask at the end: how do you know that it cannot be fewer? did you lose money? | answer: {a}; other coins, such as a half dollar, may make it fewer still",
+   "watch": [
+    {
+     "see": "adds it all first, then takes the largest coins that fit",
+     "means": "works from the value",
+     "next": "ask: how many coins would it be with no dimes in the bank?"
+    },
+    {
+     "see": "trades bit by bit",
+     "means": "works as well",
+     "next": "ask: is there another trade you can make?"
+    },
+    {
+     "see": "is unhappy to get fewer coins",
+     "means": "may feel that fewer is less",
+     "next": "write the cents on both sides: are they the same?"
+    },
+    {
+     "see": "trades one coin for one coin",
+     "means": "may count coins, not cents",
+     "next": "lay two nickels beside a dime and count by fives"
+    }
+   ],
+   "safety": "coins: choking risk for a child under 3 or one who mouths things; count them out and back in, wash hands after | a swallowed coin, or maybe swallowed: call a doctor at once, also when child seems fine | it could have been a button battery: emergency room at once | trouble breathing, or cannot cough or talk: call 911 at once"
+  },
+  {
+   "id": "money-made-of-paper",
+   "can": "agree",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "small red paper squares",
+      "y": "big blue ones",
+      "r": "one small red counts as much as five big blue"
+     },
+     {
+      "x": "paper rounds with a star",
+      "y": "plain ones of the same size",
+      "r": "one with a star counts as much as ten plain"
+     },
+     {
+      "x": "short paper strips",
+      "y": "long ones",
+      "r": "one short counts as much as four long"
+     }
+    ]
+   },
+   "materials": "paper | blunt scissors | pencil | three things from the kitchen to sell",
+   "setup": "make play money: {x} and {y} | agree on a rule: {r} | write prices",
+   "ask": "play shop for a while, change places | then ask: why is this paper worth more than that one? who decided? | ask: what if a stranger comes in who does not know our rule? | ask: how is it with a dime and a nickel? | answer: we agreed; a dime is smaller than a nickel and still counts double, because law and people hold to it",
+   "watch": [
+    {
+     "see": "says: because we agreed",
+     "means": "sees that value is a rule people share",
+     "next": "ask: what would happen if one of us changed the rule in secret?"
+    },
+    {
+     "see": "says: because it is bigger, prettier or made of metal",
+     "means": "often true for things, not for money",
+     "next": "ask: what makes one worth more in our game: its looks, or our rule?"
+    },
+    {
+     "see": "wants to make a lot more money",
+     "means": "a fine moment",
+     "next": "do it, and ask: if everybody has a hundred, will I still sell the apple for one?"
+    },
+    {
+     "see": "asks about old coins that cost a lot",
+     "means": "collectors pay for rare ones",
+     "next": "say: in a shop, that old dime still pays for 10 cents"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down"
+  },
+  {
+   "id": "one-coin-is-hidden",
+   "can": "missing",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "1 quarter and 1 nickel",
+      "t": "40",
+      "a": "a dime"
+     },
+     {
+      "s": "3 dimes",
+      "t": "55",
+      "a": "a quarter"
+     },
+     {
+      "s": "1 quarter, 1 dime and 1 penny",
+      "t": "41",
+      "a": "a nickel"
+     },
+     {
+      "s": "2 quarters and 2 dimes",
+      "t": "95",
+      "a": "a quarter"
+     }
+    ]
+   },
+   "materials": "coins, or paper rounds with 25¢, 10¢, 5¢ and 1¢ written on them | a cup",
+   "setup": "before child looks, put {a} under the cup | beside it, for all to see: {s}",
+   "ask": "say: all of it together is {t} cents | ask: which coin is under the cup? how do you know? | look | then child hides one, or two, and tells you the total | answer: {a}",
+   "watch": [
+    {
+     "see": "adds what is seen and counts on to the total",
+     "means": "uses value to find what is hidden",
+     "next": "ask: what if two coins are under the cup? is there only one answer?"
+    },
+    {
+     "see": "guesses and checks each coin",
+     "means": "works too, with four kinds",
+     "next": "ask: how much is missing?"
+    },
+    {
+     "see": "asks for the size of the lump, or listens to the cup",
+     "means": "clever, but the sum tells it surely",
+     "next": "say: do it again without touching the cup"
+    },
+    {
+     "see": "names an amount that is not a coin",
+     "means": "the amount may be right",
+     "next": "ask: is there one coin for that?"
+    }
+   ],
+   "safety": "coins: choking risk for a child under 3 or one who mouths things; count them out and back in, wash hands after | a swallowed coin, or maybe swallowed: call a doctor at once, also when child seems fine | it could have been a button battery: emergency room at once | trouble breathing, or cannot cough or talk: call 911 at once"
+  }
+ ],
+ "left_out": {
+  "names of the coins, by size and by value": "coins-and-their-values",
+  "adding many coins": "counting-coins-and-bills"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dime_(United_States_coin)",
+  "https://coinnews.net/mints/coin-specifications-for-us-circulating-change",
+  "https://www.understood.org/en/articles/counting-money-why-some-kids-struggle-with-it",
+  "https://www.childrenscolorado.org/conditions-and-advice/parenting/parenting-articles/swallowed-foreign-objects/",
+  "https://www.pbs.org/newshour/nation/u-s-mint-in-philadelphia-to-press-final-penny-as-the-1-cent-coin-gets-canceled",
+  "https://coinsite.com/why-is-the-dime-smaller-than-the-nickel/",
+  "https://www.poison.org/battery/guideline"
+ ]
+}

@@ -1,0 +1,412 @@
+{
+ "topic": "feeling-jealous",
+ "understand": {
+  "what": "jealous is used for two things: wanting what another has (some say envious) and fearing to lose somebody's love or time to another",
+  "word": "both uses are common; what counts is which of the two it is, because they need different things",
+  "normal": "the feeling is common and does not make you bad; what you do with it can hurt",
+  "both": "you can be glad for somebody and jealous at once",
+  "act": "your feeling is no reason to rule over who your friend sees",
+  "proof": "being jealous is not a proof of love or friendship"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells wanting from fear of losing"
+  },
+  "under": {
+   "claim": "explain",
+   "does": "finds what the person may really wish for"
+  },
+  "act": {
+   "claim": "transfer",
+   "does": "finds a next step that puts no chain on the other"
+  },
+  "both": {
+   "claim": "explain",
+   "does": "lets glad and jealous stand side by side"
+  },
+  "ask": {
+   "claim": "produce",
+   "does": "asks for time or a turn, in own words"
+  }
+ },
+ "errors": {
+  "mixes-the-two": {
+   "looks": "takes one kind for the other",
+   "suggests": "both are called jealous in daily life",
+   "next": "ask: is it about a thing, or about a person?"
+  },
+  "sees-a-wish-that-is-not-there": {
+   "looks": "finds jealousy where the person is glad",
+   "suggests": "may think of what own feeling would be",
+   "next": "ask: which words tell how this one feels?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "want-it-or-fear-it",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "about": "story",
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "want": "wants what somebody else has",
+     "lose": "fears to lose somebody",
+     "glad": "is glad for somebody"
+    },
+    "items": [
+     {
+      "t": "My cousin got a bike. I wish it were mine.",
+      "g": "want"
+     },
+     {
+      "t": "She draws so well. Why can I not do that?",
+      "g": "want"
+     },
+     {
+      "t": "He gets to stay up late. I want that too.",
+      "g": "want"
+     },
+     {
+      "t": "They have a dog. I have wanted one for years.",
+      "g": "want"
+     },
+     {
+      "t": "I wish I had won that prize, not Leo.",
+      "g": "want",
+      "e": {
+       "lose": "mixes-the-two"
+      }
+     },
+     {
+      "t": "My best friend has a new friend. I am afraid she will forget me.",
+      "g": "lose"
+     },
+     {
+      "t": "Dad is always with the baby. Is there time for me?",
+      "g": "lose",
+      "e": {
+       "want": "mixes-the-two"
+      }
+     },
+     {
+      "t": "Grandma laughs more with my cousin. Does she still like me?",
+      "g": "lose",
+      "e": {
+       "want": "mixes-the-two"
+      }
+     },
+     {
+      "t": "They went swimming without me. Do they not want me now?",
+      "g": "lose",
+      "e": {
+       "want": "mixes-the-two"
+      }
+     },
+     {
+      "t": "My brother moves in with his girlfriend. I worry that he will stop calling.",
+      "g": "lose"
+     },
+     {
+      "t": "You won! I jumped when I heard your name.",
+      "g": "glad"
+     },
+     {
+      "t": "My sister got the part, and I cannot stop smiling.",
+      "g": "glad"
+     },
+     {
+      "t": "He learned to swim at last. Good for him!",
+      "g": "glad"
+     },
+     {
+      "t": "They have a new puppy. I love how happy they are.",
+      "g": "glad",
+      "e": {
+       "want": "sees-a-wish-that-is-not-there"
+      }
+     },
+     {
+      "t": "My friend made a new friend. How nice for her.",
+      "g": "glad",
+      "e": {
+       "lose": "sees-a-wish-that-is-not-there"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-under-it",
+   "can": "under",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Omar",
+      "story": "The baby is six weeks old. Omar says: babies are boring, send it back.",
+      "wish": "time with his parents, as before",
+      "say": "Can we read, only you and me?"
+     },
+     {
+      "who": "Ana",
+      "story": "Ana's friend shows her new roller skates. Ana says: those are ugly.",
+      "wish": "skates too, or to be asked to have a go",
+      "say": "I would like to try them. May I?"
+     },
+     {
+      "who": "Raj",
+      "story": "Raj's sister gets clapping for her song. Raj starts to sing very loudly.",
+      "wish": "to be seen too",
+      "say": "Can I show you something of mine later?"
+     },
+     {
+      "who": "Kim",
+      "story": "Kim's friend sits with a new girl. Kim says to the others: the new girl is strange.",
+      "wish": "not to lose her friend",
+      "say": "I miss sitting with you. Tomorrow?"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: {story}",
+   "ask": "ask: what does {who} say or do? what might {who} wish for under that? | could be: {wish} | then: what could {who} ask for in plain words? | one way: {say} | ask: can everything be had? what if not?",
+   "watch": [
+    {
+     "see": "finds a wish that fits the story",
+     "means": "looks behind the grumbling",
+     "next": "ask: who could help with that wish?"
+    },
+    {
+     "see": "says {who} is mean",
+     "means": "sees the act",
+     "next": "say: the act was not kind; what was it about?"
+    },
+    {
+     "see": "says {who} just wants the same thing",
+     "means": "may be all there is to it",
+     "next": "ask: if {who} got one, would it be over?"
+    },
+    {
+     "see": "tells of own brother, sister or friend",
+     "means": "it is near",
+     "next": "listen; you need not settle who is right"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "no-chain",
+   "can": "act",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Ben",
+      "story": "his friend Leo plays with Sam every day now",
+      "a": "tell Leo to choose: Sam or me",
+      "b": "ask Leo to do something together on Saturday",
+      "c": "tell Sam that Leo does not like him",
+      "free": "asking for Saturday"
+     },
+     {
+      "who": "Mia",
+      "story": "her cousin was asked to a party and she was not",
+      "a": "say she will play with her cousin next week",
+      "b": "say the party will be dull, to spoil it",
+      "c": "ask the cousin to stay home",
+      "free": "making a plan for next week"
+     },
+     {
+      "who": "Eva",
+      "story": "her friend has a new neighbor of the same age",
+      "a": "ring the bell each time they play, to keep watch",
+      "b": "be cold to the friend until she asks why",
+      "c": "ask if they could all three play once",
+      "free": "asking to play all three"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: {who} is jealous because {story} | {who} thinks of three things to do: {a}; {b}; {c}",
+   "ask": "ask for each: what happens then, for {who} and for the friend? | which one leaves the friend free? | answer: {free} | then find a fourth way | say: you may ask for time; you may not forbid a friend to have other friends",
+   "watch": [
+    {
+     "see": "sees which one leaves the friend free, and why",
+     "means": "thinks of both people",
+     "next": "ask: and if the friend says no?"
+    },
+    {
+     "see": "chooses one that forbids something",
+     "means": "the fear is speaking",
+     "next": "ask: how would it be if someone said that to you?"
+    },
+    {
+     "see": "says hide it and say nothing",
+     "means": "safe for now",
+     "next": "ask: how does {who} feel tomorrow?"
+    },
+    {
+     "see": "says a friend forbids child to see others",
+     "means": "a warning sign if it goes on",
+     "next": "say: a friend may not do that, and it is not your fault; I will help | if it goes on or child is afraid: talk to the teacher, plan time with others"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "glad-for-you-and",
+   "can": "both",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Finn",
+      "other": "Zoe",
+      "story": "Finn and Zoe both tried out for the team. Zoe got in.",
+      "say": "Well done. I wish I were in too."
+     },
+     {
+      "who": "Nora",
+      "other": "her sister",
+      "story": "Nora's sister is off to the sea with her class. Nora stays home.",
+      "say": "Have fun! I want to hear all about it, and I am a bit jealous."
+     },
+     {
+      "who": "Ivo",
+      "other": "Max",
+      "story": "Max learned to read before Ivo, and he is younger.",
+      "say": "You read that well. I am still working on it."
+     }
+    ]
+   },
+   "materials": "two hands",
+   "setup": "say: {story}",
+   "ask": "show it with your hands: one hand is glad, one hand is jealous | child moves each hand up or down for how much {who} might have of each | ask why | any height with a reason is fine | then: what could {who} say to {other} that is true? | one way: {say}",
+   "watch": [
+    {
+     "see": "both hands are up",
+     "means": "sees two feelings at once",
+     "next": "ask: which one will be smaller next week?"
+    },
+    {
+     "see": "one hand only",
+     "means": "may be how it is for {who}",
+     "next": "ask: could there be a tiny bit of the other?"
+    },
+    {
+     "see": "says {who} must be glad",
+     "means": "may think jealousy is forbidden",
+     "next": "say: nobody chooses the first feeling"
+    },
+    {
+     "see": "does not want to use hands",
+     "means": "words will do",
+     "next": "ask: more glad, more jealous, or half and half?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "time-for-us",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "a walk round the block",
+      "safe": "near streets your child walks on the inside"
+     },
+     {
+      "what": "ten minutes of a card game",
+      "safe": "small game pieces out of reach of a baby"
+     },
+     {
+      "what": "cooking something simple",
+      "safe": "you handle the hot pan and sharp knife"
+     }
+    ]
+   },
+   "materials": "a calendar or a sheet of paper",
+   "setup": "a calm moment | useful when there is a new baby, a new friend or a busy time",
+   "ask": "say: sometimes I miss doing things with you | choose one thing to do, only you two: {what} | write down when, and keep to it | if it falls through, say so and set a new day | child may ask for such a time whenever child wants to",
+   "watch": [
+    {
+     "see": "chooses something else",
+     "means": "better still",
+     "next": "write that down"
+    },
+    {
+     "see": "does not believe it will happen",
+     "means": "it may have fallen through before",
+     "next": "make it small and soon, such as ten minutes today"
+    },
+    {
+     "see": "says somebody is loved more",
+     "means": "a heavy thought",
+     "next": "do not argue; say: tell me when you feel that; I want to know"
+    },
+    {
+     "see": "hurts the baby, a brother or a sister",
+     "means": "the feeling is allowed, the hurting is not",
+     "next": "keep them safe first; more time with you; talk to child's doctor if it goes on"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "a promise you can keep | time together is not a prize for being good | {safe}"
+  }
+ ],
+ "left_out": {
+  "jealous or envious?": "daily speech uses jealous for both; marking it wrong would be unfair",
+  "have you been jealous?": "a child's own feelings are never scored"
+ },
+ "sources": [
+  "https://scholarworks.gvsu.edu/fsdg/682",
+  "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.663735/full"
+ ],
+ "lines": {
+  "kind": "what does this one say?",
+  "kind.want": "it is about something another person has or can do; some call it envy, many call it jealousy",
+  "kind.lose": "it is about a person, and the fear of losing their love or time",
+  "kind.glad": "the words show joy about something good for someone else"
+ }
+}

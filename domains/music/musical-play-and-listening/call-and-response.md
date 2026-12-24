@@ -30,28 +30,38 @@ status: draft
 # Call and Response
 
 ## Core Idea
-Call and response is when one person sings or plays something (the call) and another person or group answers back (the response). The response can be an exact echo or something different that fits with the call. This is one of the most ancient forms of making music together.
+Call and response is when one person or group sings or plays something (the call) and another answers (the response). The answer can be an echo, something different, or the same line every time. People in many places make music this way.
 
 ## How It's Best Learned
-Sing call-and-response songs where the teacher sings a line and children sing back. Try songs where the response is different from the call, not just an echo. Let children take turns being the caller and create their own calls for the group to answer.
+Start with one answer that never changes. You call "We are stamping on the ground!" and your child answers each time "Oh yes, oh yes!" Leave a gap, hold out an open hand and wait about five seconds.
+
+Next, try an answer that is not a copy. Hum upward, like a question, and let your child answer in their own way. Then your child calls, and you wait to be called.
+
+Use it for a job, such as folding a blanket or tidying toys, and move on the answer. Keep cloth off faces and from around necks, and stay away from stairs. Then let two toys talk and ask whether that was an echo or a different answer.
+
+For songs from other places, say where each comes from and listen to people from there singing it. Kye Kye Kule is a children's game song from Ghana. A leader sings and touches the body from the shoulders down, and the others copy.
+
+If your child is stuck, answer with a clap, a wave or a stamp, or let a toy answer first. Do not mark voices. Keep loud calls away from ears and clear the floor for stamping.
 
 ## Common Misconceptions
-- Thinking call and response is the same as echoing; the response can be different from the call.
-- Believing only one person can be the caller; anyone can lead, and groups can alternate roles.
-- Assuming call and response only exists in certain types of music; it appears in folk, gospel, pop, and many traditions worldwide.
+- Your child copies each call. An echo is one kind of answer. Say, "Now one that is not the same."
+- Your child sings along the whole time. Shorten the call, stop and open a hand.
+- Your child leaves no gap when calling. Hold up a hand and ask, "Our turn?"
+- Your child thinks only the grown-up may call. Hand over the job.
+- Your child answers silently, with a move for example. That counts too.
 
 ## Questions
 
 ```yaml
 - question: "What is a 'call' in call-and-response music?"
   type: multiple-choice
-  options: ["A phone call", "A sound or phrase that someone starts with", "The last part of a song", "A loud noise"]
+  options: ["A phone call", "The part that someone starts with", "The very last part of a song", "A loud noise"]
   answer: 1
   explanation: "A call is a sound or phrase that someone sings or plays first. It is like saying 'Hello!' and then waiting for someone to say 'Hello!' back."
 
 - question: "What do you do when it is your turn in call-and-response?"
   type: multiple-choice
-  options: ["Stay quiet and listen", "Copy or answer what was just played or sung", "Sing a different song", "Clap as loudly as you can"]
+  options: ["Stay quiet and listen", "Copy it or answer it", "Sing a different song", "Clap as loudly as you can"]
   answer: 1
   explanation: "When someone calls, you respond! You echo what they did, or you answer with your own idea. It is like a musical conversation."
 
@@ -67,8 +77,8 @@ Sing call-and-response songs where the teacher sings a line and children sing ba
 
 - question: "Have a call-and-response conversation with a friend using sounds. You call, they respond, then you respond again."
   type: short-answer
-  answer: "Example: You say 'Hello!' and friend says 'Hello!' back. Or you clap twice and friend claps twice back. Or you sing 'La la la' and friend sings 'La la la' back."
-  explanation: "Good answers show understanding of the back-and-forth pattern where one person starts and the other person replies or copies."
+  answer: "Example: You call 'Hello!' and your friend sings 'Hello!' back. Or you clap twice and your friend stamps. Or you hum up and your friend hums down."
+  explanation: "One person starts and the other answers. A copy and a different answer both count."
 
 ```
 
@@ -78,9 +88,9 @@ Sing call-and-response songs where the teacher sings a line and children sing ba
 
 The **call** is the first part. Someone sings a phrase, plays a rhythm, or makes a sound. They are inviting others to participate. The call might be as simple as "Hello!" or a short musical phrase, or a rhythmic clap. The call says "It is your turn now!"
 
-The **response** is what comes next. The other person or group echoes the same sound, or they answer with something new. If you hear "Hello!" you might say "Hello!" back. If you hear a rhythm clapped out, you might clap the same rhythm back. If someone sings "La la la," you sing "La la la" back. The response is your turn to make a sound!
+The **response** is what comes next. The other person or group echoes the same sound, or they answer with something new. If you hear "Hello!" you might say "Hello!" back, which is an echo. If you hear "Who is there?" you might answer "It is me," which is a different answer. If you hear a rhythm clapped out, you might clap the same rhythm back, or stamp. The response is your turn to make a sound!
 
-**Call-and-response builds listening and turn-taking skills.** You have to listen closely to know when your turn is coming. You have to wait for your turn instead of jumping in. You have to try to match what you heard, or create something that answers the call. These are important skills for music, conversation, and playing together!
+**Call-and-response asks you to listen and to take turns.** You have to listen closely to know when your turn is coming. You wait for your turn. In some songs the answer begins a little before the call has ended. You have to try to match what you heard, or create something that answers the call. These are important skills for music, conversation, and playing together!
 
-Call-and-response happens everywhere! In church, a leader might sing a phrase and everyone sings back. In parades, musicians call back and forth. In playground games, children might chant back and forth. In Africa and the Caribbean, call-and-response is a big part of music and celebration. Try it yourself: call out "One, two, three!" and have a friend call back "Four, five, six!" Or clap a rhythm and have a friend clap it back. Call-and-response is joyful, social, and fun!
+People use call-and-response in many places, for games, work and singing together. On big sailing ships one singer led and the crew answered, so that they could haul the ropes at the same moment (Library of Congress). Many African American work songs had a leader who sang a line and a crew that answered (Carnegie Hall). People taken from Africa and held in slavery brought ways of singing with them. A leader and an answering group were heard in West Africa too. People held in slavery, and workers after them, kept the singing up at work. It helped them through hard work and let them say what they thought of those in power. Kye Kye Kule is a children's game song from Ghana with a leader and answers. Try it yourself: call out "One, two, three!" and have a friend call back "Four, five, six!" Or clap a rhythm and have a friend clap it back. It can be fun, and it has also carried hard work, sorrow and protest.
 

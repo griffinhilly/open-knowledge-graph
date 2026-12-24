@@ -1,0 +1,532 @@
+{
+ "topic": "opening-a-web-browser",
+ "understand": {
+  "three": "three things work together: the connection carries, the browser shows, the website is what you see",
+  "start": "the first page is only the page the browser starts with; it can be changed",
+  "bar": "the bar at the top is the same idea in every browser",
+  "close": "closing the browser does not erase the website",
+  "names": "the signs and places differ between devices; look for the same parts"
+ },
+ "can": {
+  "three": {
+   "claim": "recognize",
+   "does": "tells browser, website and connection apart"
+  },
+  "way": {
+   "claim": "produce",
+   "does": "knows the way from the dark screen to a page"
+  },
+  "see": {
+   "claim": "transfer",
+   "does": "explains what an unexpected screen means"
+  },
+  "hands": {
+   "claim": "produce",
+   "does": "opens a browser on a device and finds its parts"
+  },
+  "paper": {
+   "claim": "explain",
+   "does": "shows with paper what the browser is and what the site is"
+  }
+ },
+ "errors": {
+  "starts-at-the-end": {
+   "looks": "puts the steps the wrong way round",
+   "suggests": "may begin with the goal",
+   "next": "ask: what must be there before this can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "has two steps in the wrong place",
+   "suggests": "may know the steps and not what each one needs",
+   "next": "act it out with a finger, one step at a time"
+  },
+  "mixes-the-three": {
+   "looks": "takes one of the three for another",
+   "suggests": "on the screen they appear together",
+   "next": "ask: is it on your device, somewhere far away, or on the way between?"
+  },
+  "browser-is-the-internet": {
+   "looks": "thinks that the browser is the whole internet",
+   "suggests": "that is where most people meet it",
+   "next": "ask: what else needs the internet? a video call, a game"
+  },
+  "closed-is-erased": {
+   "looks": "thinks that the site goes when the window goes",
+   "suggests": "it has gone from the screen",
+   "next": "say: you closed the window of your room; the street is still there"
+  },
+  "blames-the-wrong-piece": {
+   "looks": "blames a piece that works",
+   "suggests": "all three are needed, so they get mixed up",
+   "next": "ask: what still works?"
+  },
+  "another-guess": {
+   "looks": "picks something that does not help",
+   "suggests": "may be a guess",
+   "next": "look at the screen together: what does it say?"
+  }
+ },
+ "lines": {
+  "three": "which of the three is meant?",
+  "three.program": "the browser is a program on your own device; it fetches pages and shows them",
+  "three.site": "a website is made by somebody and lies on a computer elsewhere; you visit it",
+  "three.link": "the internet connection only carries things to and from your device",
+  "way": "from a dark screen to a page: which comes first?",
+  "way.why": "each step needs the one before it: no browser without a running computer, no page without an address",
+  "see.closed": "where is the page now?",
+  "see.closed.why": "the page lies on a computer elsewhere; you only stopped looking",
+  "see.start": "what is this page?",
+  "see.start.why": "each browser has a first page; the owner of the computer can choose another",
+  "see.nosign": "what do you try first?",
+  "see.nosign.why": "the sign is only a shortcut; the program is most likely still there",
+  "see.other": "how do you get there?",
+  "see.other.why": "websites do not belong to one browser; nearly all open in each of them",
+  "see.offline": "which piece is missing?",
+  "see.offline.why": "the browser itself is open and tells you what is wrong; look at the Wi-Fi",
+  "see.waiting": "what does it mean?",
+  "see.waiting.why": "the turning sign shows that something is being fetched; wait a little",
+  "see.behind": "where is it most likely?",
+  "see.behind.why": "windows can cover each other; choose the browser in the row of open programs",
+  "see.allow": "what do you press?",
+  "see.allow.why": "the page works without that; such messages are often advertisements",
+  "see.game": "how can that be?",
+  "see.game.why": "the browser is one program of many that use the connection"
+ },
+ "tasks": [
+  {
+   "id": "browser-site-or-connection",
+   "can": "three",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "three",
+    "groups": {
+     "program": "the browser",
+     "site": "a website",
+     "link": "the connection"
+    },
+    "items": [
+     {
+      "t": "You open it by its sign on the screen",
+      "g": "program",
+      "e": {
+       "site": "mixes-the-three",
+       "link": "mixes-the-three"
+      }
+     },
+     {
+      "t": "It has a Back button",
+      "g": "program",
+      "e": {
+       "site": "mixes-the-three",
+       "link": "mixes-the-three"
+      }
+     },
+     {
+      "t": "It can hold several tabs",
+      "g": "program",
+      "e": {
+       "site": "mixes-the-three",
+       "link": "mixes-the-three"
+      }
+     },
+     {
+      "t": "It gets updates, like other programs",
+      "g": "program",
+      "e": {
+       "site": "mixes-the-three",
+       "link": "mixes-the-three"
+      }
+     },
+     {
+      "t": "A tablet mostly comes with one already in it",
+      "g": "program",
+      "e": {
+       "site": "mixes-the-three",
+       "link": "mixes-the-three"
+      }
+     },
+     {
+      "t": "It turns what arrives into a page you see",
+      "g": "program",
+      "e": {
+       "site": "mixes-the-three",
+       "link": "mixes-the-three"
+      }
+     },
+     {
+      "t": "Its settings say which page comes first",
+      "g": "program",
+      "e": {
+       "site": "mixes-the-three",
+       "link": "mixes-the-three"
+      }
+     },
+     {
+      "t": "It has an address of its own",
+      "g": "site",
+      "e": {
+       "program": "mixes-the-three",
+       "link": "mixes-the-three"
+      }
+     },
+     {
+      "t": "A library made it, to show when it is open",
+      "g": "site",
+      "e": {
+       "program": "mixes-the-three",
+       "link": "mixes-the-three"
+      }
+     },
+     {
+      "t": "Somebody far away can change its words today",
+      "g": "site",
+      "e": {
+       "program": "mixes-the-three",
+       "link": "mixes-the-three"
+      }
+     },
+     {
+      "t": "A thousand people read it at the same moment",
+      "g": "site",
+      "e": {
+       "program": "mixes-the-three",
+       "link": "mixes-the-three"
+      }
+     },
+     {
+      "t": "You visit it, read, and go on to another",
+      "g": "site",
+      "e": {
+       "program": "mixes-the-three",
+       "link": "mixes-the-three"
+      }
+     },
+     {
+      "t": "It can have a page of prices and a page of photos",
+      "g": "site",
+      "e": {
+       "program": "mixes-the-three",
+       "link": "mixes-the-three"
+      }
+     },
+     {
+      "t": "It is made of many pages about owls",
+      "g": "site",
+      "e": {
+       "program": "mixes-the-three",
+       "link": "mixes-the-three"
+      }
+     },
+     {
+      "t": "It comes in by cable or by Wi-Fi",
+      "g": "link",
+      "e": {
+       "program": "mixes-the-three",
+       "site": "mixes-the-three"
+      }
+     },
+     {
+      "t": "Airplane mode cuts it off",
+      "g": "link",
+      "e": {
+       "program": "mixes-the-three",
+       "site": "mixes-the-three"
+      }
+     },
+     {
+      "t": "The router passes it on",
+      "g": "link",
+      "e": {
+       "program": "mixes-the-three",
+       "site": "mixes-the-three"
+      }
+     },
+     {
+      "t": "The family pays a company for it each month",
+      "g": "link",
+      "e": {
+       "program": "mixes-the-three",
+       "site": "mixes-the-three"
+      }
+     },
+     {
+      "t": "It is weaker two rooms away",
+      "g": "link",
+      "e": {
+       "program": "mixes-the-three",
+       "site": "mixes-the-three"
+      }
+     },
+     {
+      "t": "It carries phone calls and films as well",
+      "g": "link",
+      "e": {
+       "program": "mixes-the-three",
+       "site": "mixes-the-three"
+      }
+     },
+     {
+      "t": "A storm can break it for a whole street",
+      "g": "link",
+      "e": {
+       "program": "mixes-the-three",
+       "site": "mixes-the-three"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-dark-screen-to-page",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 8,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "way",
+      "steps": [
+       "The computer is switched on",
+       "The desktop appears",
+       "The browser is opened",
+       "The bar at the top is clicked",
+       "An address is typed",
+       "Enter is pressed",
+       "The page is shown"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-this-screen-mean",
+   "can": "see",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "see",
+    "items": [
+     {
+      "id": "closed",
+      "show": "You read a page about owls. Then you close the browser.",
+      "a": "still on the web",
+      "no": {
+       "erased, since the window is closed": "closed-is-erased",
+       "in the trash bin of the computer": "closed-is-erased"
+      }
+     },
+     {
+      "id": "start",
+      "show": "You open the browser. A page with a search box and news appears. You have not typed anything.",
+      "a": "the page this browser starts with",
+      "no": {
+       "a letter that somebody sent you": "another-guess",
+       "the whole internet": "browser-is-the-internet"
+      }
+     },
+     {
+      "id": "nosign",
+      "show": "The browser was on the desktop yesterday. Today its sign is not there.",
+      "a": "look for it in the list of programs",
+      "no": {
+       "buy a new computer": "another-guess",
+       "call the internet company and complain": "blames-the-wrong-piece"
+      }
+     },
+     {
+      "id": "other",
+      "show": "At the library the browser has another name and other colors. You know the address of the page you want.",
+      "a": "type the address at the top, as at home",
+      "no": {
+       "not at all; each browser has its own sites": "browser-is-the-internet",
+       "go home first": "another-guess"
+      }
+     },
+     {
+      "id": "offline",
+      "show": "The browser opens. It says: you are not connected.",
+      "a": "the connection",
+      "no": {
+       "the browser, install it again": "blames-the-wrong-piece",
+       "the website, somebody erased it": "blames-the-wrong-piece"
+      }
+     },
+     {
+      "id": "waiting",
+      "show": "You pressed Enter. The page is white. A small circle turns at the top.",
+      "a": "the page is still on its way to you",
+      "no": {
+       "the page has nothing on it": "another-guess",
+       "the browser has been erased": "blames-the-wrong-piece"
+      }
+     },
+     {
+      "id": "behind",
+      "show": "The browser was open. You opened a drawing program. Now you cannot see the browser.",
+      "a": "behind the other window",
+      "no": {
+       "closed by the drawing program": "closed-is-erased",
+       "gone from the computer until tomorrow": "closed-is-erased"
+      }
+     },
+     {
+      "id": "allow",
+      "show": "A page asks: may we send you messages? The buttons say Allow and Block.",
+      "a": "Block, or ask a grown-up",
+      "no": {
+       "Allow, else the page does not work": "another-guess",
+       "both, one after the other": "another-guess"
+      }
+     },
+     {
+      "id": "game",
+      "show": "The browser is closed. A game on the tablet still plays against a friend far away.",
+      "a": "other programs use the internet as well",
+      "no": {
+       "the browser is secretly open": "browser-is-the-internet",
+       "the friend is in the tablet": "another-guess"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "open-it-and-name-the-parts",
+   "can": "hands",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dev": "a computer",
+      "open": "look for the sign of the browser in the row at the bottom, on the desktop or in the list of programs; click or double-click it",
+      "parts": "the bar for addresses, Back, Reload, the tab at the top, the sign that closes the window"
+     },
+     {
+      "dev": "a phone or a tablet",
+      "open": "look for the sign of the browser on the home screen or in the list of all apps; tap it once",
+      "parts": "the bar for addresses, at the top or at the bottom; Back; Reload, sometimes hidden in a menu; the number or squares that show the open tabs"
+     },
+     {
+      "dev": "a computer at a library",
+      "open": "ask at the desk whether you may use it and which program is the browser",
+      "parts": "the bar for addresses, Back, Reload, the tab, and the way to sign out or end your time"
+     },
+     {
+      "dev": "a drawing, with no device",
+      "open": "draw a window with a bar, two arrows, a round arrow and one tab; tap it with a finger",
+      "parts": "the bar, Back, Forward, Reload, the tab; say what each would do"
+     }
+    ]
+   },
+   "materials": "{dev}",
+   "setup": "a grown-up sits beside and has agreed to it | we only open the browser and look at its first page; we visit nothing | with a drawing: play each step with a finger",
+   "ask": "learner opens it: {open} | then finds and names: {parts} | point and ask: what would this do? | close the window, then open it again without help | tomorrow: once more, and on another device if there is one | ask: what looks different there, what is the same?",
+   "watch": [
+    {
+     "see": "clicks the first news on the page",
+     "means": "first pages are made to be clicked",
+     "next": "say: today we only look at the frame"
+    },
+    {
+     "see": "calls the search box the internet",
+     "means": "many people do",
+     "next": "ask: what else in this home uses the internet?"
+    },
+    {
+     "see": "closes the tab and is surprised that all is gone",
+     "means": "the last tab closes the window in many browsers",
+     "next": "open it again: nothing is broken"
+    },
+    {
+     "see": "finds the parts on a second device",
+     "means": "may know the idea and not only the picture",
+     "next": "ask: how did you know?"
+    }
+   ],
+   "safety": "a child uses a browser with a grown-up near, on a device and with settings that the grown-up has chosen | something frightening or strange appears: close it or turn the screen away and tell a grown-up; the child is not to blame"
+  },
+  {
+   "id": "a-browser-out-of-paper",
+   "can": "paper",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "act": "pull another strip through the frame",
+      "view": "the website changed; the browser stayed"
+     },
+     {
+      "act": "take the strip out and put the frame away",
+      "view": "the browser is closed; the strip, the website, is still on the table"
+     },
+     {
+      "act": "hold a hand between the strip and the frame, so that no strip gets in",
+      "view": "the connection is cut; browser and website are both fine"
+     },
+     {
+      "act": "draw something new on the strip while it is out of the frame, then pull it through",
+      "view": "the makers changed their site; you see it when you fetch it again"
+     },
+     {
+      "act": "hold the same strip behind a second frame",
+      "view": "another browser shows the same site"
+     }
+    ]
+   },
+   "materials": "two sheets of stiff paper, three long strips of paper, crayons, blunt scissors",
+   "setup": "cut a window into a sheet, big enough for the strips: that is the browser; draw a bar and arrows on the frame | learner draws a made-up website on each strip: an owl page, a bus page, a cake page",
+   "ask": "now {act} | ask: what has changed: browser, website or connection? | answer: {view} | then learner does something, and you say which it was | ask at the end: where is a real website when you do not look at it?",
+   "watch": [
+    {
+     "see": "says: the browser is gone, for a new strip",
+     "means": "may take the page for the browser",
+     "next": "tap the frame: is this still here?"
+    },
+    {
+     "see": "draws the bar on the strip",
+     "means": "the two belong together on a screen",
+     "next": "pull the strip out: does the bar go with every page?"
+    },
+    {
+     "see": "invents a new fault",
+     "means": "may have the three pieces apart",
+     "next": "you guess which piece it is"
+    }
+   ],
+   "safety": "blunt scissors, sitting at a table; a grown-up makes the first cut in the middle of the sheet"
+  }
+ ],
+ "left_out": {
+  "Back, Forward and bookmarks": "web-browser-basics",
+  "typing an address": "typing-a-web-address",
+  "joining the Wi-Fi": "connecting-to-the-internet"
+ },
+ "sources": [
+  "https://web.dev/articles/howbrowserswork",
+  "https://digital.gov/2012/08/06/how-kids-search (summary only)",
+  "https://pubmed.ncbi.nlm.nih.gov/41553470/ (summary only)"
+ ]
+}

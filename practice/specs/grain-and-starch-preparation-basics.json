@@ -1,0 +1,386 @@
+{
+ "topic": "grain-and-starch-preparation-basics",
+ "understand": {
+  "swell": "dry grains take up hot water, swell and soften",
+  "two": "two ways: a measured amount of water that is all drunk up, or a lot of water that is poured off",
+  "package": "the package gives water and time; your bite says when it is done",
+  "rice": "cooked rice and pasta spoil like other cooked food, rice above all"
+ },
+ "can": {
+  "cause": {
+   "claim": "transfer",
+   "does": "finds what went wrong in the pot"
+  },
+  "bite": {
+   "claim": "produce",
+   "does": "tests pasta by biting and stops at the right moment"
+  },
+  "absorb": {
+   "claim": "produce",
+   "does": "cooks rice with measured water under a lid"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "compares oats made in two ways"
+  },
+  "new": {
+   "claim": "transfer",
+   "does": "reads a package and plans an unknown grain"
+  }
+ },
+ "errors": {
+  "mixes-up-the-water": {
+   "looks": "chooses too much or too little water",
+   "suggests": "may mix up rice, which drinks it all, and pasta, which is drained",
+   "next": "ask: does this water get poured off, or eaten?"
+  },
+  "does-not-see-the-cause": {
+   "looks": "picks something that would not help",
+   "suggests": "may not know yet what steam and stirring do, or may be guessing",
+   "next": "cook a small pot and watch for that one thing"
+  },
+  "clock-only": {
+   "looks": "waits for the last minute on the package",
+   "suggests": "may trust the clock more than the bite",
+   "next": "bite a piece at the first time given, then each minute"
+  },
+  "thinks-rice-is-safe": {
+   "looks": "keeps rice that stood out all night",
+   "suggests": "may think only meat goes bad, or that frying makes it safe",
+   "next": "say: rice goes into the cold within an hour if we can, never later than two; out all night means trash"
+  }
+ },
+ "lines": {
+  "pot.mush": "what would you change?",
+  "pot.mush.why": "rice drinks up nearly all of the water in the pot, so too much makes it soft",
+  "pot.hard": "what now?",
+  "pot.hard.why": "the grain still needs water and time",
+  "pot.lid": "what is lost each time?",
+  "pot.lid.why": "the steam under the lid cooks the top of the rice",
+  "pot.pasta": "what happens to the pasta?",
+  "pot.pasta.why": "pasta takes what it needs, and the rest is poured off",
+  "pot.stick": "what helps next time?",
+  "pot.stick.why": "the outside is sticky at the start, and stirring keeps the pieces apart",
+  "pot.test": "how do you know the pasta is done?",
+  "pot.test.why": "the bite tells you; the time on the package tells you when to start tasting",
+  "pot.night": "what now?",
+  "pot.night.why": "germs in rice can leave a poison that frying does not remove, and it has no smell",
+  "pot.new": "where do you begin?",
+  "pot.new.why": "grains differ in water and time, and the package gives both"
+ },
+ "tasks": [
+  {
+   "id": "what-about-the-pot",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "pot",
+    "items": [
+     {
+      "id": "mush",
+      "show": "The rice is done, but it is soft and wet like porridge.",
+      "a": "A little less water",
+      "no": {
+       "More water": "mixes-up-the-water",
+       "Stirring it hard the whole time": "does-not-see-the-cause"
+      }
+     },
+     {
+      "id": "hard",
+      "show": "The water is gone. The rice is still hard in the middle.",
+      "a": "A splash of water, lid on, low heat",
+      "no": {
+       "High heat, no water": "mixes-up-the-water",
+       "Rinse it under the cold tap": "does-not-see-the-cause"
+      }
+     },
+     {
+      "id": "lid",
+      "show": "Rice cooks on low under a lid. A cook looks in every minute.",
+      "a": "Steam and heat",
+      "no": {
+       "Only smell": "does-not-see-the-cause",
+       "Nothing, looking makes no difference": "does-not-see-the-cause"
+      }
+     },
+     {
+      "id": "pasta",
+      "show": "There is twice as much water in the pasta pot as planned.",
+      "a": "Nothing bad",
+      "no": {
+       "It turns to mush, as rice would": "mixes-up-the-water",
+       "It never gets soft in so much water": "mixes-up-the-water"
+      }
+     },
+     {
+      "id": "stick",
+      "show": "The spaghetti sticks together in one lump.",
+      "a": "Stir in the first minutes",
+      "no": {
+       "Use a smaller pot": "mixes-up-the-water",
+       "Leave the pot alone until the end": "does-not-see-the-cause"
+      }
+     },
+     {
+      "id": "test",
+      "show": "The package says 9 to 11 minutes.",
+      "a": "Taste a piece at 9 minutes",
+      "no": {
+       "Throw a piece at the wall": "does-not-see-the-cause",
+       "Wait for 11, the clock knows best": "clock-only"
+      }
+     },
+     {
+      "id": "night",
+      "show": "A pot of cooked rice stood on the stove all night.",
+      "a": "Throw it out",
+      "no": {
+       "Fry it very hot with an egg": "thinks-rice-is-safe",
+       "Smell it, then decide": "thinks-rice-is-safe"
+      }
+     },
+     {
+      "id": "new",
+      "show": "You have a bag of a grain you never cooked.",
+      "a": "Read the water and time on the package",
+      "no": {
+       "Cook it like spaghetti": "mixes-up-the-water",
+       "Use as much water as for rice": "mixes-up-the-water"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "bite-by-bite",
+   "can": "bite",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "shape": "spaghetti",
+      "look": "a thin white thread in the middle"
+     },
+     {
+      "shape": "short tubes such as penne",
+      "look": "a white ring inside the wall"
+     },
+     {
+      "shape": "spirals",
+      "look": "a white line in the thick part"
+     }
+    ]
+   },
+   "materials": "dry pasta: {shape} | half a pound (225 g) for two or three people | a large pot with 2 quarts (2 liters) of water, 1 to 2 teaspoons of salt | a timer, a long spoon, a colander in the sink",
+   "setup": "a grown-up handles the pot, the boiling water and the draining | the cook measures, sets the timer and is the taster | pasta goes in when the water boils; stir in the first 2 minutes",
+   "ask": "say: start tasting 2 minutes before the time on the package | the grown-up lifts out one piece and cools it under the cold tap | bite it and look at the cut: do you see {look}? | taste one more each minute: when would you stop? why? | write your minute on the package",
+   "watch": [
+    {
+     "see": "stops while it is soft with a little bite",
+     "means": "may have found their own point",
+     "next": "ask: it goes on cooking in hot sauce; would you stop earlier for that?"
+    },
+    {
+     "see": "likes it quite soft",
+     "means": "a matter of taste",
+     "next": "say: then that is your minute; nobody is wrong here"
+    },
+    {
+     "see": "wants to throw it at the wall",
+     "means": "an old kitchen joke",
+     "next": "say: sticky only means wet starch; the bite tells you"
+    },
+    {
+     "see": "does not see any white",
+     "means": "it may be done already, or the piece is cooked through",
+     "next": "compare with a piece taken 2 minutes earlier next time"
+    }
+   ],
+   "safety": "boiling water, steam and draining: grown-up only; pour slowly away from you, no child between stove and sink | the piece is cooled before anyone bites | allergies: wheat, egg | a burn: away from the heat, then cool running water for 20 minutes; no ice, butter, oil or cream; rings and wet clothes off, but leave what sticks; cover loosely with something clean, open no blisters; ask a doctor or nurse about any burn on a child; large, deep or on the face: 911 or your emergency number; a child tells a grown-up at once"
+  },
+  {
+   "id": "lid-on-hands-off",
+   "can": "absorb",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rice": "1 cup (about 200 g)",
+      "water": "2 cups (about 480 ml)",
+      "who": "three or four people"
+     },
+     {
+      "rice": "half a cup (about 100 g)",
+      "water": "1 cup (about 240 ml)",
+      "who": "two people"
+     },
+     {
+      "rice": "1 and a half cups (about 300 g)",
+      "water": "3 cups (about 720 ml)",
+      "who": "five or six people"
+     }
+    ]
+   },
+   "materials": "long-grain white rice: {rice} | {water} of water, or what the package says | a pot with a tight lid, a timer, a fork",
+   "setup": "cook for {who} | the cook measures and rinses; a grown-up handles the stove and the hot pot",
+   "ask": "say: rice and water go into the pot; bring it to a boil, stir once, lid on, lowest heat, 15 to 18 minutes | the rule of this card: nobody lifts the lid | listen instead: bubbling, then quiet | burner off, wait 5 more minutes, then open the lid away from your face | is there water left? are the grains soft in the middle? | what would you change next time: water, time or heat?",
+   "watch": [
+    {
+     "see": "uses the sound to guess how far it is",
+     "means": "may notice more than the clock",
+     "next": "ask: what was different when the water was gone?"
+    },
+    {
+     "see": "the rice is wet",
+     "means": "too much water for this pot, or too short",
+     "next": "lid on, 3 more minutes; next time a little less water"
+    },
+    {
+     "see": "the rice is hard and the pot dry",
+     "means": "the heat was too high or the lid was loose",
+     "next": "add a splash of hot water, lid on, 5 minutes"
+    },
+    {
+     "see": "lifts the lid to look",
+     "means": "hard to resist",
+     "next": "ask: what came out? where was that heat needed?"
+    }
+   ],
+   "safety": "stove, hot pot and steam: grown-up only | leftover rice: flat in a dish and into the refrigerator within 1 hour if you can, never more than 2 (1 when it is hotter than 90°F, 32°C); eat it within a day, heat it once until it steams; rice left out all night is thrown away | a burn: away from the heat, then cool running water for 20 minutes; no ice, butter, oil or cream; rings and wet clothes off, but leave what sticks; cover loosely with something clean, open no blisters; ask a doctor or nurse about any burn on a child; large, deep or on the face: 911 or your emergency number; a child tells a grown-up at once"
+  },
+  {
+   "id": "two-bowls-of-oats",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "oats and cold water heated together",
+      "two": "oats stirred into water that already boils",
+      "see": "the cold start is often creamier, the hot start keeps more bite"
+     },
+     {
+      "one": "stirred the whole time",
+      "two": "stirred only twice",
+      "see": "much stirring rubs off starch and makes it thicker and smoother"
+     },
+     {
+      "one": "half a cup of oats with 1 cup of water",
+      "two": "half a cup of oats with 1 and a half cups of water",
+      "see": "more water makes it thinner; it still thickens while it stands"
+     }
+    ]
+   },
+   "materials": "for each bowl: half a cup of rolled oats (45 g) and 1 cup of water (240 ml), unless the bowl says something else | a small pot, washed between the two, two bowls | labels 1 and 2",
+   "setup": "bowl 1: {one} | bowl 2: {two} | everything else stays the same: rolled oats, about 5 minutes on medium-low heat | a grown-up works at the stove; the cook measures and gives the times",
+   "ask": "ask before: what will be different? | after: look, tip the bowl, taste when it is cool enough | which do you like, and what made it so? | likely: {see}",
+   "watch": [
+    {
+     "see": "links the difference with water, heat or stirring",
+     "means": "may see what the starch does",
+     "next": "ask: how would you make it for someone who likes it thick?"
+    },
+    {
+     "see": "tastes no difference",
+     "means": "can be true, small changes are hard to taste",
+     "next": "let both stand 5 minutes and look again"
+    },
+    {
+     "see": "changed something else as well",
+     "means": "easy to do",
+     "next": "ask: which change did it? how could we tell?"
+    }
+   ],
+   "safety": "hot porridge sticks to skin: cool it, stir, test on the lip | grown-up at the stove | allergies: milk, nuts, and oats may contain wheat | no honey for a baby under 1 year | a burn: away from the heat, then cool running water for 20 minutes; no ice, butter, oil or cream; rings and wet clothes off, but leave what sticks; cover loosely with something clean, open no blisters; ask a doctor or nurse about any burn on a child; large, deep or on the face: 911 or your emergency number; a child tells a grown-up at once"
+  },
+  {
+   "id": "a-grain-you-never-met",
+   "can": "new",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "grain": "couscous",
+      "way": "a grown-up pours boiling water over it, lid on, about 5 minutes; no draining"
+     },
+     {
+      "grain": "quinoa",
+      "way": "rinse it; measured water that is all drunk up; about 15 minutes"
+     },
+     {
+      "grain": "pearl barley",
+      "way": "much water, about 30 minutes, then drain; or in a soup"
+     },
+     {
+      "grain": "brown rice",
+      "way": "like white rice, but more water and about 40 minutes"
+     }
+    ]
+   },
+   "materials": "a package of {grain}, or its cooking directions on a screen | paper and pencil",
+   "setup": "nobody has cooked {grain} in this kitchen before",
+   "ask": "say: read the back. which of the two ways is it: is the water drunk up, or poured off? | how much water for 1 cup, and how long? | draw your plan as three small pictures | a common way: {way}; the package wins if it says something else | then cook it, the grown-up at the stove",
+   "watch": [
+    {
+     "see": "finds water, time and way without help",
+     "means": "may be able to cook any grain now",
+     "next": "ask: what will you taste for at the end?"
+    },
+    {
+     "see": "reads the serving size as the amount of water",
+     "means": "packages are crowded",
+     "next": "cover all but the cooking part with your hand"
+    },
+    {
+     "see": "plans to cook it like rice, whatever it says",
+     "means": "a rule that worked once",
+     "next": "ask: what does the package say about the lid?"
+    },
+    {
+     "see": "the plan did not work",
+     "means": "it happens to cooks too",
+     "next": "write on the package: more, less or longer"
+    }
+   ],
+   "safety": "grown-up at the stove and for hot water | allergies: couscous, barley hold wheat or its relatives; not for people with celiac disease | leftovers into the refrigerator within 2 hours (1 when it is hotter than 90°F, 32°C), rice within 1 if you can | a burn: cool running water for 20 minutes, no ice, no butter; tell a grown-up at once; ask a doctor or nurse about any burn on a child"
+  }
+ ],
+ "left_out": {
+  "cooking times by heart": "they are on every package",
+  "whole grain or white": "a matter for the pages on nutrition"
+ },
+ "sources": [
+  "https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker",
+  "https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://www.foodnetwork.com/how-to/articles/how-to-make-perfect-rice-a-step-by-step-guide (summary only: 2 cups of water, 18 minutes)",
+  "https://www.americastestkitchen.com/articles/1692-nailing-the-perfect-ratio-of-water-to-rice (summary only: evaporation decides)",
+  "https://healthcare.utah.edu/healthfeed/postings/2019/01/scalds.php (summary only)",
+  "https://www.cdc.gov/botulism/prevention/index.html"
+ ]
+}

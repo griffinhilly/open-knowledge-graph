@@ -1,0 +1,180 @@
+{
+ "title": "Stars and star pictures",
+ "intro": "Your child is learning that stars are huge suns very far away, and that a constellation is a picture people see from Earth.",
+ "errors": {
+  "calls-it-a-star": {
+   "means": "Your child may think that every light in the night sky is a star.",
+   "next": "Ask, \"Does it move while we watch? Does it make its own light, far beyond the planets?\""
+  },
+  "not-the-sun-a-star": {
+   "means": "Your child may think stars are small, or only come out at night.",
+   "next": "Say, \"The sun is a star that we see from close by.\""
+  },
+  "mixes-star-and-picture": {
+   "means": "The names sound alike, so your child may mix them up.",
+   "next": "Ask, \"Is that the name of one dot, or of many dots together?\""
+  },
+  "other-wrong-idea": {
+   "means": "It may look that way from Earth.",
+   "next": "Read the reason, then find it in the lesson."
+  },
+  "doubts-a-true-one": {
+   "means": "Your child may not have met this fact yet.",
+   "next": "Read the reason, then find it in the lesson."
+  },
+  "does-not-know-the-name": {
+   "means": "Your child may not have met this name yet.",
+   "next": "Find it on a star map together. Ask, \"Is it one dot, or many dots together?\""
+  }
+ },
+ "tasks": {
+  "star-picture-or-other": {
+   "title": "Star, picture or other",
+   "about": "This checks whether your child can tell single stars from star pictures and from other lights in the sky."
+  },
+  "true-about-stars": {
+   "title": "True or not",
+   "about": "This checks whether your child can tell true statements about stars from wrong ones."
+  },
+  "same-size-far-away": {
+   "title": "Near and far",
+   "materials": "Two {things} of the same size.",
+   "setup": "First, {safe}. Put one on a table nearby and the other as far off as you can. Stand by the near one and close one eye.",
+   "say": "\"Which one can you hide behind your thumb? Try both, with your arm stretched out. Is the far one smaller? How do you know?\" Then ask, \"Why does the sun look big and other stars like dots?\" The sun is much nearer. The others are so far that even huge ones look like dots.",
+   "watch": [
+    {
+     "see": "Says it only looks small, and links that to the stars.",
+     "means": "Your child may understand size and distance together.",
+     "next": "Ask, \"Could a dim star be bigger than a bright one?\" Yes, if it is much farther away."
+    },
+    {
+     "see": "Says the far one is smaller.",
+     "means": "That is what the eye tells us.",
+     "next": "Walk over, or fetch it, and put the two side by side."
+    },
+    {
+     "see": "Says stars are small suns.",
+     "means": "This is half right. Many are smaller than the sun, many are bigger, and all are huge.",
+     "next": "Ask, \"How many Earths fit side by side across the sun?\" About 109."
+    },
+    {
+     "see": "The thumb hides both.",
+     "means": "The near one is too small or too far.",
+     "next": "Go closer to the near one."
+    }
+   ],
+   "safety": "Leave nothing where someone could trip. Throw nothing breakable. Never try this with the sun.",
+   "values": {
+    "shoes off the stairs, where someone could trip": "keep shoes off the stairs, where someone could trip"
+   }
+  },
+  "the-picture-falls-apart": {
+   "title": "The picture falls apart",
+   "materials": "Five small things that can stand, such as cups or blocks, and a table.",
+   "setup": "Your child crouches at the table's end, one eye shut, eyes two hands above the top, so far things look higher. You move the five things nearer and farther, as your child directs, until they make this shape: {shape}.",
+   "say": "\"Does everyone see {shape}? Now look from the side. What happened?\" From the side it is a different picture, though nothing moved but us. \"What does that tell us about star pictures?\" Their stars can be far apart, one behind another.",
+   "watch": [
+    {
+     "see": "Says the picture depends on where you look from.",
+     "means": "Your child has the main idea.",
+     "next": "Ask, \"Would someone near another star see our Orion?\" No, the stars would stand in other places."
+    },
+    {
+     "see": "Sets them all in one line at the same distance.",
+     "means": "That is easier, but then it hardly changes from the side.",
+     "next": "Say, \"Let us put two of them far back. How do we fix the picture?\""
+    },
+    {
+     "see": "Says the stars moved.",
+     "means": "That is natural, since the picture did change.",
+     "next": "Go back to the first place and look again."
+    },
+    {
+     "see": "Finds it hard to see the picture.",
+     "means": "The light may be low, or both eyes open.",
+     "next": "Hold a phone camera where your child's eye was."
+    }
+   ],
+   "safety": "Bottle tops and small blocks are a choking risk for a child under 3 or one who mouths things. Use nothing made of glass."
+  },
+  "find-one-tonight": {
+   "title": "Find one tonight",
+   "materials": "Warm clothes, and a star map or app set for your place and month. Many are free.",
+   "setup": "On a clear night, away from lamps, wait ten minutes for eyes to adjust. This picture is {where}.",
+   "say": "\"Can you find {picture}?\" How to look: {how}. Ask, \"Which star is brightest? Are they all one color?\" Then tell your child: {turn}.",
+   "watch": [
+    {
+     "see": "Finds it and can show you how.",
+     "means": "Your child can match a map to the sky.",
+     "next": "Ask, \"Look again in two hours. Where has it gone, and why?\" Earth has turned."
+    },
+    {
+     "see": "Sees other pictures in it.",
+     "means": "People have always done that.",
+     "next": "Ask for its name. Other peoples gave these stars other names too."
+    },
+    {
+     "see": "Cannot find it.",
+     "means": "Clouds, city light, trees or the wrong month may hide it.",
+     "next": "Look up which bright picture is up tonight where you are, and look for that one."
+    },
+    {
+     "see": "Points to a bright light that does not twinkle.",
+     "means": "It may be a planet.",
+     "next": "Check the map. Planets are often brighter and steadier."
+    }
+   ],
+   "safety": "An adult goes along. Stay away from roads, water and drops. Begin only after the sun has set, and never look at the sun, with or without a map or an app."
+  },
+  "a-picture-of-your-own": {
+   "title": "Your own star picture",
+   "materials": "Dark paper and something light to draw with, or white paper and a pencil. For the dots: {dots}.",
+   "setup": "To make the dots, {make}.",
+   "say": "\"What do you see in the dots? Join some of them. You do not have to use them all. What is it called, and how did it get into the sky?\" Your child tells or writes the story.",
+   "watch": [
+    {
+     "see": "Sees something and tells a story.",
+     "means": "That is how star pictures began.",
+     "next": "Turn the paper upside down, as if seen from the other half of the world. Ask, \"What is it now?\""
+    },
+    {
+     "see": "Sees nothing.",
+     "means": "Dots are only dots at first.",
+     "next": "Turn the paper, or choose just four dots."
+    },
+    {
+     "see": "Copies a picture they know.",
+     "means": "That is a fine way in.",
+     "next": "Ask, \"What would someone see who had never heard of it?\""
+    },
+    {
+     "see": "Wants yours.",
+     "means": "It is nice to compare.",
+     "next": "Make one each from the same dots."
+    }
+   ],
+   "safety": "Dry rice or beans are a choking risk for a child under 3 or one who mouths things. Keep them out of ears and noses, and sweep up after.",
+   "values": {
+    "let them fall on the paper from low down, then put a dot where each one lies, take them off again": "let the rice or beans fall on the paper from low down, put a dot where each one lies, then take them off",
+    "close your eyes and tap the pencil lightly on the paper about fifteen times, with someone holding the paper": "close your eyes and tap the pencil lightly on the paper about fifteen times while someone holds the paper"
+   }
+  }
+ },
+ "lines": {
+  "sky-lights": "Is it a star, a star picture, or something else? Tap one. Then tap the check mark.",
+  "sky-lights.star": "It is a star. A huge ball of hot gas makes its own light.",
+  "sky-lights.picture": "It is a star picture. People joined stars in their minds and named it.",
+  "sky-lights.other": "It is not a star. It is much closer than the stars at night.",
+  "star-true": "Is this true about stars? Tap one. Then tap the check mark.",
+  "star-true.yes": "It is true. Stars are huge balls of hot gas. Many are bigger than our sun.",
+  "star-true.no": "It is not true. Stars are huge gas balls, at very different distances. All are much farther than the moon.",
+  "sky-lights.venus": "It is not a star. It is the planet Venus, lit by the sun.",
+  "sky-lights.meteor": "It is not a star. A bit of rock or dust burns up above us.",
+  "star-true.sun": "It is true. The sun is a star, the one nearest to us.",
+  "star-true.day": "It is true. Stars go on shining, but the bright sky hides them.",
+  "star-true.heat": "It is true. Blue stars are the hottest, and red ones the coolest.",
+  "star-true.air": "It is true. Their light wobbles on its way through moving air.",
+  "star-true.place": "It is true. Which stars you see depends on where you live.",
+  "star-true.dayno": "It is not true. Stars shine all day. The bright sky hides them."
+ }
+}

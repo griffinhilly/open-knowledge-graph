@@ -1,0 +1,433 @@
+{
+ "topic": "recognizing-your-triggers",
+ "understand": {
+  "what": "a trigger = something that often sets off a strong feeling in a person: noise, hunger, a sudden change, being laughed at",
+  "pattern": "one time tells little; look at what several times have in common, also hours before: sleep, food, noise",
+  "differ": "triggers differ from person to person, and what sets off one leaves another cold",
+  "plan": "before: make it smaller or get ready; during: one small step; after: rest, tell, put right",
+  "others": "often others can change something: speak more softly, warn beforehand, stop laughing",
+  "not_yours": "shouting at a child day after day, hitting, scaring or teasing is not a trigger to be managed by the child; others have to stop it, and a grown-up has to help",
+  "word": "feeling strongly is not wrong; hurting people or breaking things is not all right"
+ },
+ "can": {
+  "pattern": {
+   "claim": "transfer",
+   "does": "finds what several upsets have in common"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "makes a plan for before, during and after"
+  },
+  "others": {
+   "claim": "explain",
+   "does": "tells what a person can do from what others have to change"
+  },
+  "clue": {
+   "claim": "explain",
+   "does": "asks good questions about an upset nobody understands"
+  },
+  "mine": {
+   "claim": "produce",
+   "does": "may name one of its own"
+  }
+ },
+ "errors": {
+  "goes-by-one-entry": {
+   "looks": "picks something that is true of one day only",
+   "suggests": "stops at the first clue",
+   "next": "read all three; is it in each of them?"
+  },
+  "blames-the-person": {
+   "looks": "says the person is like that",
+   "suggests": "takes a pattern for a character",
+   "next": "ask: what was going on just before?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "three-days-one-pattern",
+   "can": "pattern",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "diary",
+    "items": [
+     {
+      "id": "food",
+      "show": "Tom got cross: Monday just before lunch. Saturday before a late supper. Sunday, when he had skipped breakfast.",
+      "a": "He was hungry",
+      "no": {
+       "He had to go to school": "goes-by-one-entry",
+       "He is just a cross person": "blames-the-person"
+      }
+     },
+     {
+      "id": "loud",
+      "show": "Ana got upset: at a full swimming pool. At a party with drums. In the noisy lunch room.",
+      "a": "It was very loud",
+      "no": {
+       "She had to swim": "goes-by-one-entry",
+       "She does not like people": "blames-the-person"
+      }
+     },
+     {
+      "id": "things",
+      "show": "Leo got angry: his brother took his pen. His cousin opened his bag. A friend read his notebook.",
+      "a": "Nobody had asked him first",
+      "no": {
+       "His brother took his pen": "goes-by-one-entry",
+       "He never wants to share anything": "blames-the-person"
+      }
+     },
+     {
+      "id": "eyes",
+      "show": "Kim felt sick: before reading aloud. Before a solo in the choir. When all sang Happy Birthday to her.",
+      "a": "All eyes were on her",
+      "no": {
+       "She had to sing alone": "goes-by-one-entry",
+       "She is no good at anything": "blames-the-person"
+      }
+     },
+     {
+      "id": "change",
+      "show": "Raj cried: the trip was called off. He got a new seat in class. Supper was suddenly at his aunt's.",
+      "a": "The plan changed suddenly",
+      "no": {
+       "He had to sit in a new seat": "goes-by-one-entry",
+       "He always has to have his own way": "blames-the-person"
+      }
+     },
+     {
+      "id": "sleep",
+      "show": "Zoe snapped at everyone: after a sleepover. After a long drive at night. After the late fireworks.",
+      "a": "She had slept too little",
+      "no": {
+       "She had been sitting in the car": "goes-by-one-entry",
+       "She is not a nice person": "blames-the-person"
+      }
+     },
+     {
+      "id": "stop",
+      "show": "Omar shouted: he had to turn off his game. He had to put away his paints. He had to come in from the yard.",
+      "a": "He had to stop at once",
+      "no": {
+       "He could not go on painting": "goes-by-one-entry",
+       "He never does what he is told": "blames-the-person"
+      }
+     },
+     {
+      "id": "laugh",
+      "show": "Eva ran off: her cousin laughed at her shoes. A boy laughed at her drawing. The class laughed when she misspoke.",
+      "a": "Somebody laughed at her",
+      "no": {
+       "It was about her drawing": "goes-by-one-entry",
+       "She cannot take a joke": "blames-the-person"
+      }
+     },
+     {
+      "id": "skin",
+      "show": "Ben got fidgety and cross: in a wool sweater. With a label in his collar. With a wet sleeve.",
+      "a": "Something bothered his skin",
+      "no": {
+       "He was wearing a wool sweater": "goes-by-one-entry",
+       "He makes trouble on purpose": "blames-the-person"
+      }
+     },
+     {
+      "id": "bye",
+      "show": "Nia got very quiet: when her friend moved away. When Grandma's bus left. On the last day of camp.",
+      "a": "She had to say goodbye",
+      "no": {
+       "She was at the bus stop": "goes-by-one-entry",
+       "She is a boring person": "blames-the-person"
+      }
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "before-during-after",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Ana",
+      "story": "Fireworks tonight. Loud bangs scare Ana, but she wants to see the lights.",
+      "ideas": "before: ear protection, a place far off, or a window; during: hold a hand, go in; after: warm drink, tell about it"
+     },
+     {
+      "who": "Omar",
+      "story": "Each time Omar has to stop his game there is shouting.",
+      "ideas": "before: agree on when it ends, a sign five minutes before; during: finish the move, stand up; after: something to eat, say sorry if he has yelled at somebody"
+     },
+     {
+      "who": "Kim",
+      "story": "Tomorrow Kim gives a talk. Last time she felt sick with all the eyes on her.",
+      "ideas": "before: practice in front of one person, breakfast; during: feet on the floor, look at a friend, hold a card; after: rest, tell what went all right"
+     },
+     {
+      "who": "Tom",
+      "story": "On Thursdays Tom comes home hungry and tired, and then the quarrels start.",
+      "ideas": "before: a snack for the way; during: ten minutes alone; after: eat first, then talk, put right what he has said"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "draw three boxes: before, during, after | say: {story}",
+   "ask": "fill the boxes for {who}: what can make it smaller or get {who} ready? what small thing can {who} do when it begins? what is good afterward? | some ideas: {ideas} | ask: which one would you try first? what if it does not work?",
+   "watch": [
+    {
+     "see": "finds something for each box that fits {who}",
+     "means": "may see that there are three chances to do something",
+     "next": "ask: who could help with it, and how would {who} ask?"
+    },
+    {
+     "see": "fills only the box during",
+     "means": "thinks of it only when it is there",
+     "next": "ask: what could {who} do the evening before?"
+    },
+    {
+     "see": "says {who} should just stay away from it",
+     "means": "wants to keep {who} safe",
+     "next": "say: sometimes that is right; ask: what if that cannot be done, or {who} does not want that?"
+    },
+    {
+     "see": "says {who} just has to be calm",
+     "means": "has heard that",
+     "next": "say: that is the hardest part; what would make it easier?"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "made-up people"
+  },
+  {
+   "id": "who-can-change-something",
+   "can": "others",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Raj",
+      "story": "Raj gets upset when plans change with no warning.",
+      "think": "Raj: ask in the morning what is on; others: tell him early, write it on a sheet"
+     },
+     {
+      "who": "Eva",
+      "story": "The class laughs whenever Eva misspeaks.",
+      "think": "the others have to stop, and the teacher sees to that; Eva may tell the teacher; she need not learn to like it"
+     },
+     {
+      "who": "Ben",
+      "story": "Ben cannot stand the label in his shirt.",
+      "think": "Ben: say so, choose the shirt; others: cut the label out"
+     },
+     {
+      "who": "Mia",
+      "story": "A grown-up at home shouts at Mia nearly every day, and she is afraid.",
+      "think": "that is not Mia's to manage; the grown-up has to stop; she may tell a teacher, a grandparent or another person she trusts, and tell the next one if nobody helps; 911 if there is danger now"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you tell, your child thinks along; no quiz | say: {story}",
+   "ask": "ask: what can {who} do? what can others do? | what we think: {think} | ask: which would help more here? whom could {who} ask or tell? | say: you can learn to handle some things; but nobody has to learn to put up with being hurt or scared",
+   "watch": [
+    {
+     "see": "finds something for both sides",
+     "means": "may see that it is not up to {who} alone",
+     "next": "ask: what if the others do not do it?"
+    },
+    {
+     "see": "says it is all up to {who}",
+     "means": "has often heard: pull yourself together",
+     "next": "ask: what would it cost the others?"
+    },
+    {
+     "see": "says it is all up to the others",
+     "means": "may be tired of being the one",
+     "next": "say: often that is right, always when somebody is scared or hurt by others; for the rest ask: is there one small thing {who} would like to be able to do?"
+    },
+    {
+     "see": "tells of shouting or fear at home or at school",
+     "means": "can be serious",
+     "next": "listen; believe; say: that is not your fault, and it is not your job to get used to it | do not send child back to calm down or to sort it out alone | at home, or if child may be unsafe: go by the next row, 'says something that worries you' | at school: talk to the teacher or the head today"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "shouting that scares, hitting, threats, teasing: a grown-up has to step in; tell again if nobody listens"
+  },
+  {
+   "id": "detective-without-blame",
+   "can": "clue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Zoe",
+      "story": "Zoe slams the door when she is asked how school was.",
+      "truth": "she is asked by three people in a row before she has even put down her bag"
+     },
+     {
+      "who": "Finn",
+      "story": "Finn kicks the chair before every spelling test.",
+      "truth": "he cannot see the board well and is ashamed to say so"
+     },
+     {
+      "who": "Ida",
+      "story": "Ida cries when her sister puts on a certain song.",
+      "truth": "it was on when their old dog died"
+     },
+     {
+      "who": "Sam",
+      "story": "Sam gets cross each time the family goes shopping.",
+      "truth": "the light and the music in the store give him a headache"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "say: {story} Nobody knows why. | you know the answer, but do not say it: {truth}",
+   "ask": "your child asks you questions, and you answer truthfully as {who} | after five questions: what do you think it was? | then ask: which question helped most? which one would have made {who} angry or silent? | if it is not found: tell it, and look for a question that would have led there",
+   "watch": [
+    {
+     "see": "asks what was before: sleep, food, noise, who was there",
+     "means": "may look for the pattern, not for guilt",
+     "next": "swap: your child thinks up a story, you ask"
+    },
+    {
+     "see": "asks: why are you so mean?",
+     "means": "jumps to the person",
+     "next": "ask: how could you ask it so that {who} wants to answer?"
+    },
+    {
+     "see": "guesses at once",
+     "means": "wants to be fast",
+     "next": "say: maybe; which question would show it?"
+    }
+   ],
+   "safety": "a game with made-up people; do not question your child like that about itself"
+  },
+  {
+   "id": "one-of-mine",
+   "can": "mine",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mine": "when I am hungry I get short with people"
+     },
+     {
+      "mine": "when two people talk to me at once I get cross"
+     },
+     {
+      "mine": "when I cannot find my keys I get loud"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "at a calm moment, not after a quarrel | you begin with a small one of your own: {mine}",
+   "ask": "say how you notice it, and what helps a little | then: is there something that easily sets you off? you need not tell me | if your child tells: say it back in its words; ask: what could I do so that it gets smaller? | choose one thing that you will do",
+   "watch": [
+    {
+     "see": "names one",
+     "means": "knows itself a bit",
+     "next": "write down what you will do, and do it"
+    },
+    {
+     "see": "says: when you shout",
+     "means": "trusts you with something hard",
+     "next": "say thank you; do not defend yourself; say what you will change; if you cannot do it alone, get help for yourself"
+    },
+    {
+     "see": "says: nothing",
+     "means": "does not know or does not want to",
+     "next": "fine; leave it"
+    },
+    {
+     "see": "names something from long ago that still frightens it",
+     "means": "may be more than a small trigger",
+     "next": "listen, do not dig; talk with the child's doctor | if someone may have hurt child: go by the row 'says something that worries you'"
+    },
+    {
+     "see": "says they want to die, or want to hurt themselves",
+     "means": "some young children do say this; it does not always mean what an adult would mean | always taken seriously, also when it seems a joke",
+     "next": "911 or the emergency room now if child has hurt themselves or is in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if child is hard to wake, has a seizure or struggles to breathe | then: stay calm and keep child with you; do not leave child alone | say: I am glad you told me; I will help you | ask once, calmly, in plain words: what do you mean? what made you feel like that? | do not say: you do not mean that | call or text 988 in the US, day or night, for advice as a parent or carer, and call child's doctor today | with child beside you, or with another grown-up's help, put out of reach: all medicines, cleaning products, sharp things, cords, ropes and belts | guns: out of the home if possible; if not, unloaded, locked, bullets locked apart"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "never use what your child tells you in a quarrel later"
+  }
+ ],
+ "left_out": {
+  "ways of calming down": "calming-down-strategies",
+  "being stuck with a job": "feeling-frustrated-and-why",
+  "what is the child's trigger?": "private; never asked on a screen",
+  "trauma": "for a professional"
+ },
+ "sources": [
+  "https://childmind.org/article/is-my-childs-anger-normal/"
+ ],
+ "lines": {
+  "diary.food": "What fits all three?",
+  "diary.food.why": "each time he had gone long without food; a snack in his bag may help",
+  "diary.loud": "What fits all three?",
+  "diary.loud.why": "the pool, the drums and the lunch room are all noisy; she could take breaks, and others could turn it down",
+  "diary.things": "What fits all three?",
+  "diary.things.why": "pen, bag, notebook: each time somebody took or opened a thing of his without asking; the others can change that",
+  "diary.eyes": "What fits all three?",
+  "diary.eyes.why": "reading aloud, singing alone, being sung to: each time everybody looks at her",
+  "diary.change": "What fits all three?",
+  "diary.change.why": "trip, seat, supper: each time something was suddenly not as he expected; it may help to tell him early",
+  "diary.sleep": "What fits all three?",
+  "diary.sleep.why": "all three came after a night that was too short",
+  "diary.stop": "What fits all three?",
+  "diary.stop.why": "game, paints, yard: each time he had to break off; a warning five minutes before may help",
+  "diary.laugh": "What fits all three?",
+  "diary.laugh.why": "each time others laughed at her; it is for them to stop, and if they go on, a grown-up has to help",
+  "diary.skin": "What fits all three?",
+  "diary.skin.why": "wool, a label, a wet sleeve: each time something scratched or felt bad on his skin; that can be changed",
+  "diary.bye": "What fits all three?",
+  "diary.bye.why": "friend, Grandma, camp: each time somebody or something she liked went away or came to an end"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "id": "freeze-dance",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Keep dancing\", \"Sit down quickly\", \"Freeze and stay still\", \"Run to a friend\"]",
+   "new": "  options: [\"Keep dancing\", \"Sit down quickly\", \"Stop and freeze\", \"Run to a friend\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"It teaches you to run fast\", \"You practice noticing when the music stops, and stopping your body\", \"It teaches you colors\", \"It teaches you to laugh\"]",
+   "new": "  options: [\"It teaches you to run very fast\", \"You practice stopping your body\", \"It teaches you colors\", \"It teaches you to laugh\"]",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

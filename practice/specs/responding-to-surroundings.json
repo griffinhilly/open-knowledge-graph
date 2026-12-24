@@ -1,0 +1,311 @@
+{
+ "topic": "responding-to-surroundings",
+ "understand": {
+  "link": "a living thing notices something and then does something about it",
+  "body": "your body responds too, even without your deciding",
+  "plant": "plants respond, most of them slowly",
+  "machine": "some machines react as well, because people built them to | so reacting alone does not show that a thing is alive"
+ },
+ "can": {
+  "guess": {
+   "claim": "explain",
+   "does": "says what an animal may have noticed, from what it does"
+  },
+  "body": {
+   "claim": "recognize",
+   "does": "sees the eye respond to light"
+  },
+  "watch": {
+   "claim": "produce",
+   "does": "watches a small animal and says what happened and what it did"
+  },
+  "machine": {
+   "claim": "explain",
+   "does": "tells a reacting machine from a living thing"
+  },
+  "plant": {
+   "claim": "transfer",
+   "does": "predicts where a plant will grow when light comes from one side"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "what-did-it-notice",
+   "can": "guess",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "turn": [
+      "you act it and your child guesses",
+      "your child acts it with you, then guesses"
+     ]
+    },
+    "rows": [
+     {
+      "act": "a dog is lying down; its ears go up and it runs to the door",
+      "ans": "heard steps, a key or a knock; or smelled somebody"
+     },
+     {
+      "act": "a cat is asleep; its nose twitches and it goes to its bowl",
+      "ans": "smelled or heard its food"
+     },
+     {
+      "act": "a bird is pecking on the ground; it looks up and flies off",
+      "ans": "saw or heard somebody coming"
+     },
+     {
+      "act": "a snail is creeping; it pulls its feelers in",
+      "ans": "something touched them"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "clear some floor | {turn}",
+   "ask": "act: {act} | ask: what did it notice? what makes you think so? | then: which part of its body told it? | likely: {ans} | another idea that fits is right too | then child makes one up for you",
+   "watch": [
+    {
+     "see": "names something it could have heard, seen, smelled or felt",
+     "means": "links what happened to what it did",
+     "next": "ask: and what would it do if it noticed food, or a friend?"
+    },
+    {
+     "see": "tells what it did, not why",
+     "means": "the doing is easier to see",
+     "next": "ask: what happened just before that?"
+    },
+    {
+     "see": "says it wanted to",
+     "means": "true as well: animals have wants",
+     "next": "ask: what made it want to just then?"
+    },
+    {
+     "see": "goes on playing the animal",
+     "means": "pretending has begun",
+     "next": "join in and make a noise: what does your animal do?"
+    }
+   ],
+   "safety": "clear the floor, no climbing on furniture"
+  },
+  {
+   "id": "the-black-spot",
+   "can": "body",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "cover": [
+      "shut your eyes and put your hands over them",
+      "make the room dim and stay sitting together"
+     ]
+    }
+   },
+   "materials": "a room with a window or an ordinary ceiling light",
+   "setup": "sit face to face near the light, not looking at the sun or into a lamp",
+   "ask": "say: find the black spot in the middle of my eye | then {cover} while child counts to 20, or you do | then uncover, or switch the light on, and look at each other at once | ask: what does the black spot do? | usual result: it is big at first and quickly gets smaller | ask: did I tell it to do that? | answer: no, the eye notices the light and does it by itself; a smaller spot lets less light in | hard to see in very dark brown eyes: use brighter daylight, or another person",
+   "watch": [
+    {
+     "see": "sees it get smaller",
+     "means": "has seen a body respond by itself",
+     "next": "ask: what else does your body do by itself? such as shiver or blink"
+    },
+    {
+     "see": "sees nothing change",
+     "means": "it is quick, and small",
+     "next": "look again, from closer, at the moment the eyes open"
+    },
+    {
+     "see": "says you did it",
+     "means": "people do most things on purpose",
+     "next": "do it again without a word: who told it this time?"
+    },
+    {
+     "see": "does not like the dark or covered eyes",
+     "means": "fair",
+     "next": "only you cover your eyes"
+    }
+   ],
+   "safety": "no flashlight into eyes; never look at the sun | dim room: stay seated"
+  },
+  {
+   "id": "small-animal-watch",
+   "can": "watch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "role": [
+      "your child whispers what it does, you listen",
+      "you whisper what it does, your child checks it"
+     ]
+    },
+    "rows": [
+     {
+      "animal": "an ant on a path",
+      "do": "lay a leaf or a twig in its way",
+      "usual": "it stops, feels about, and goes round or over"
+     },
+     {
+      "animal": "a bird on the ground",
+      "do": "stand still for a while, then take one slow step toward it",
+      "usual": "it looks up, hops away or flies off"
+     },
+     {
+      "animal": "a pill bug or another small crawler under a flowerpot",
+      "do": "have your child stand a step back, tip the pot yourself by its top edge with no fingers under it, look, then set it back gently",
+      "usual": "most run for the dark; some roll up"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "go outdoors and find {animal} | crouch or stand quietly first | if you can see it already, watch what it does before anything happens",
+   "ask": "{role} | then {do} | ask: what happened? what did it do about it? | usual result: {usual} | if it does nothing, that is a true result | then leave it in peace",
+   "watch": [
+    {
+     "see": "says both: what happened, and what the animal did",
+     "means": "puts the two together",
+     "next": "ask: why might that be good for it?"
+    },
+    {
+     "see": "tells only what the animal did",
+     "means": "the animal is the interesting bit",
+     "next": "ask: what was different just before?"
+    },
+    {
+     "see": "wants to chase it or pick it up",
+     "means": "being close is exciting",
+     "next": "say: it responds to us too. how can we be so still that it stays?"
+    },
+    {
+     "see": "finds no animal",
+     "means": "cold, wind or noise can be the reason",
+     "next": "watch people or a pet instead: what did they notice?"
+    }
+   ],
+   "safety": "look, do not touch or catch | child never lifts or reaches under pots, stones or logs: things that sting or bite can hide there | only adult tips the one flowerpot, by its top edge; leave it out where scorpions, venomous spiders or snakes live | stand clear of ant nests: some ants bite or sting | streets: hold hands | wash hands after"
+  },
+  {
+   "id": "it-reacted-too",
+   "can": "machine",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "speaker": [
+      "a soft toy",
+      "a sock puppet"
+     ]
+    },
+    "rows": [
+     {
+      "m": "a shop door that opens when you come near",
+      "n": "somebody coming",
+      "ans": "dog that comes to the door"
+     },
+     {
+      "m": "a lamp that goes on when someone walks by",
+      "n": "somebody moving",
+      "ans": "cat that looks up when you walk by"
+     },
+     {
+      "m": "a toy that makes a noise when you press it",
+      "n": "a hand pressing",
+      "ans": "puppy that looks around when you stroke it"
+     }
+    ]
+   },
+   "materials": "{speaker} | the machine itself if there is one near, or tell about it",
+   "setup": "talk where you can see it, or at home",
+   "ask": "speak for {speaker}: {m} notices {n} and does something, so it must be alive | ask child: what would you tell {speaker}? how is it different from a {ans}? | answer: it does react, that part is true; but people built it to do that, and it does not grow, eat or have young | so more than one sign is needed",
+   "watch": [
+    {
+     "see": "says somebody made it, or it needs a battery or plug",
+     "means": "knows where the reaction comes from",
+     "next": "{speaker} asks: so what would show that a thing is alive?"
+    },
+    {
+     "see": "says it does not eat, grow or have babies",
+     "means": "uses more than one sign of life",
+     "next": "ask: and a plant?"
+    },
+    {
+     "see": "agrees that it is alive",
+     "means": "reacting looks like being alive",
+     "next": "ask: was it ever a baby one? will it get bigger?"
+    },
+    {
+     "see": "says it does not notice anything",
+     "means": "a fair point: it has no feelings to notice with",
+     "next": "ask: what does it have inside that sets it off?"
+    }
+   ],
+   "safety": "shop doors: keep fingers away, adult holds child's hand | toy with batteries: battery door screwed shut | button battery swallowed: emergency room at once, do not wait for signs; National Battery Ingestion Hotline 1-800-498-8666"
+  },
+  {
+   "id": "one-window-box",
+   "can": "plant",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "plant": [
+      "bean seedlings",
+      "sunflower seedlings"
+     ],
+     "hole": [
+      "on the left side",
+      "on the right side"
+     ]
+    }
+   },
+   "materials": "a small pot of {plant}, a few days up | a cardboard box with a lid, taller than the plants",
+   "setup": "adult cuts one hole as big as an egg {hole} of the box, near the top | pot inside, lid on, hole toward a bright window | water when the soil feels dry | open and look every two days, for about a week",
+   "ask": "at the start ask: light comes in only here. what do you think the plants will do? show me with your arm | after some days: what did they do? did anybody bend them? | usual result: they lean and grow toward the hole; they may be long and pale | afterwards put them in the light",
+   "watch": [
+    {
+     "see": "guesses that they go toward the light",
+     "means": "may see that plants respond too",
+     "next": "when they lean, turn the pot around; ask: what will they do now?"
+    },
+    {
+     "see": "guesses straight up, or no change",
+     "means": "plants usually look still",
+     "next": "keep the guess; look together in two days"
+    },
+    {
+     "see": "says somebody pushed them",
+     "means": "looks for a person who did it",
+     "next": "mark the pot with tape and close the lid together"
+    },
+    {
+     "see": "forgets about it",
+     "means": "days are long",
+     "next": "a mark by the calendar or the bed: today we look"
+    }
+   ],
+   "safety": "seeds: choking risk under 3 or if child mouths things | no tasting | bagged potting mix, or soil away from busy roads and old painted walls | wash hands after | window: closed or guarded, no climbing | a group or class: ask families about plant, seed and food allergies first; sunflower seeds are a food allergy for some | adult cuts the box | bean or seed in the nose or ear: it swells when damp; do not poke or rinse; get medical help at once"
+  }
+ ],
+ "left_out": {
+  "turn a leaning pot": "covered by plants-are-alive-too",
+  "clap means jump": "a game with a rule; good fun and named in the lesson, but it shows listening, not that living things respond",
+  "coat on when it is cold": "covered by weather topics",
+  "a plant that shuts when touched": "few homes have one"
+ }
+}

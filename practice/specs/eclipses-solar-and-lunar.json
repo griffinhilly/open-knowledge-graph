@@ -1,0 +1,563 @@
+{
+ "topic": "eclipses-solar-and-lunar",
+ "understand": {
+  "solar": "solar: the moon stands between sun and Earth; its shadow falls on a small part of the Earth; only at new moon",
+  "lunar": "lunar: the Earth stands between sun and moon; its shadow falls on the moon; only at full moon",
+  "tilt": "not every month: the moon's path is tilted, so it mostly passes above or below the line",
+  "safe": "a lunar eclipse is safe to watch; the sun never without proper protection"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells solar from lunar eclipses"
+  },
+  "safe": {
+   "claim": "transfer",
+   "does": "knows which ways of watching are safe"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains eclipses with shadows, paths and sizes"
+  },
+  "model": {
+   "claim": "explain",
+   "does": "builds both eclipses and explains which shadow falls where"
+  },
+  "pinhole": {
+   "claim": "produce",
+   "does": "makes a safe picture of the sun and says why it is safe"
+  }
+ },
+ "errors": {
+  "swaps-the-two": {
+   "looks": "swaps solar and lunar",
+   "suggests": "solar has the moon in the middle, which is confusing",
+   "next": "ask: which one goes dark? that gives the name"
+  },
+  "mixes-with-phases": {
+   "looks": "mixes up an eclipse with the phases of the moon",
+   "suggests": "both make a part of the moon dark",
+   "next": "ask: does it take two weeks or a few hours?"
+  },
+  "expects-one-each-month": {
+   "looks": "forgets that the path is tilted",
+   "suggests": "a flat drawing puts all three in one line each month",
+   "next": "hold two hoops, one tilted: where do they meet?"
+  },
+  "thinks-it-is-safe": {
+   "looks": "thinks a covered sun, sunglasses or a camera makes it safe",
+   "suggests": "it looks dim, and dim seems harmless",
+   "next": "one thin bright edge is enough to burn an eye; look at a pinhole picture instead"
+  },
+  "sees-magic-in-it": {
+   "looks": "thinks something harmful or strange comes from the eclipse",
+   "suggests": "there are many old stories",
+   "next": "ask: what is it really? a shadow"
+  }
+ },
+ "lines": {
+  "solar-or-lunar": "which kind of eclipse is this?",
+  "solar-or-lunar.sol": "solar: the moon is in the middle and hides the sun",
+  "solar-or-lunar.lun": "lunar: the Earth is in the middle and its shadow falls on the moon",
+  "solar-or-lunar.r4": "the moon's shadow is small when it reaches the Earth",
+  "solar-or-lunar.r7": "it gets dark by day, and animals take it for evening",
+  "solar-or-lunar.r9": "it is the sun's outer gas, which shows only when the sun itself is hidden",
+  "solar-or-lunar.r10": "the small shadow moves on fast",
+  "solar-or-lunar.r14": "moonlight is far too weak to hurt your eyes",
+  "solar-or-lunar.r15": "all who have night and the moon above them see the same",
+  "solar-or-lunar.r18": "the moon is then on the side away from the sun",
+  "solar-or-lunar.r19": "the Earth's air bends a little red light into its own shadow",
+  "solar-or-lunar.r20": "seen from the moon, the Earth is in the way",
+  "eclipse-safe.thin": "may you look without glasses?",
+  "eclipse-safe.thin.why": "the bright edge is as strong as ever; there is no pain to warn you",
+  "eclipse-safe.shades": "is that safe for the sun?",
+  "eclipse-safe.shades.why": "eclipse glasses let through thousands of times less light than sunglasses",
+  "eclipse-safe.pinhole": "where do you look?",
+  "eclipse-safe.pinhole.why": "the paper shows a small sun with a bite out of it, and you never face the sun",
+  "eclipse-safe.phone": "what do you say?",
+  "eclipse-safe.phone.why": "the telescope gathers so much sunlight that it burns through the glasses and into the eye",
+  "eclipse-safe.scratch": "what now?",
+  "eclipse-safe.scratch.why": "a scratch or hole lets bright light in; look at a pinhole picture instead",
+  "eclipse-safe.red": "what do you need to watch it?",
+  "eclipse-safe.red.why": "you look at the moon at night, and that is always safe",
+  "eclipse-safe.food": "what is true?",
+  "eclipse-safe.food.why": "an eclipse is a shadow; the sun is the same as on any day",
+  "eclipse-safe.after": "what should happen?",
+  "eclipse-safe.after.why": "a burned eye does not hurt, so the spot is the sign to take seriously",
+  "eclipse-why.month": "why not?",
+  "eclipse-why.month.why": "the moon's path is tilted by about 5 degrees, so its shadow mostly misses the Earth",
+  "eclipse-why.size": "how can the small moon hide it?",
+  "eclipse-why.size.why": "the sun is about 400 times as wide as the moon, and about 400 times as far away, so both look the same size",
+  "eclipse-why.red": "where does the light come from?",
+  "eclipse-why.red.why": "the air lets the red light through best, just as at sunset",
+  "eclipse-why.half": "is that an eclipse?",
+  "eclipse-why.half.why": "at half moon the Earth's shadow is nowhere near the moon; we just see half of its lit side",
+  "eclipse-why.shape": "what did people long ago learn from that?",
+  "eclipse-why.shape.why": "only a ball throws a round shadow from every side",
+  "eclipse-why.see": "why?",
+  "eclipse-why.see.why": "for a total solar eclipse you must be in the narrow path of the shadow; any one place waits 300 to 400 years, on average",
+  "eclipse-why.full": "what is wrong?",
+  "eclipse-why.full.why": "at full moon the moon is on the far side of the Earth and cannot hide the sun",
+  "eclipse-why.ring": "is that ring safe to look at?",
+  "eclipse-why.ring.why": "this is a ring eclipse, called annular; you need protection the whole time",
+  "solar-or-lunar.r5": "it is the sun that you would be looking at, and it burns eyes; a grown-up checks the glasses first"
+ },
+ "tasks": [
+  {
+   "id": "sun-or-moon",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "solar-or-lunar",
+    "groups": {
+     "sol": "solar eclipse",
+     "lun": "lunar eclipse"
+    },
+    "items": [
+     {
+      "t": "The moon stands between the sun and the Earth.",
+      "g": "sol",
+      "e": {
+       "lun": "swaps-the-two"
+      }
+     },
+     {
+      "t": "It gets dark for a few minutes in the middle of the day.",
+      "g": "sol",
+      "e": {
+       "lun": "swaps-the-two"
+      }
+     },
+     {
+      "t": "It can only happen at new moon.",
+      "g": "sol",
+      "e": {
+       "lun": "mixes-with-phases"
+      }
+     },
+     {
+      "t": "Only people in a narrow strip see all of it.",
+      "g": "sol",
+      "e": {
+       "lun": "swaps-the-two"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "You need eclipse glasses to look at it.",
+      "g": "sol",
+      "e": {
+       "lun": "thinks-it-is-safe"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A black disk hides the sun.",
+      "g": "sol",
+      "e": {
+       "lun": "swaps-the-two"
+      }
+     },
+     {
+      "t": "Birds go to their nests at noon.",
+      "g": "sol",
+      "e": {
+       "lun": "swaps-the-two"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A shadow races over land and sea on Earth.",
+      "g": "sol",
+      "e": {
+       "lun": "swaps-the-two"
+      }
+     },
+     {
+      "t": "A ring of pale light glows round a dark disk.",
+      "g": "sol",
+      "e": {
+       "lun": "swaps-the-two"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The full part lasts a few minutes at most.",
+      "g": "sol",
+      "e": {
+       "lun": "swaps-the-two"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The Earth stands between the sun and the moon.",
+      "g": "lun",
+      "e": {
+       "sol": "swaps-the-two"
+      }
+     },
+     {
+      "t": "It can only happen at full moon.",
+      "g": "lun",
+      "e": {
+       "sol": "mixes-with-phases"
+      }
+     },
+     {
+      "t": "A round, bright moon slowly turns dark red.",
+      "g": "lun",
+      "e": {
+       "sol": "swaps-the-two"
+      }
+     },
+     {
+      "t": "You can watch it with bare eyes, all night if you like.",
+      "g": "lun",
+      "e": {
+       "sol": "thinks-it-is-safe"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Half the Earth can see it, if there are no clouds.",
+      "g": "lun",
+      "e": {
+       "sol": "swaps-the-two"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The Earth's round shadow creeps over a bright disk.",
+      "g": "lun",
+      "e": {
+       "sol": "swaps-the-two"
+      }
+     },
+     {
+      "t": "It is over in some hours, and the moon is round and bright again.",
+      "g": "lun",
+      "e": {
+       "sol": "mixes-with-phases"
+      }
+     },
+     {
+      "t": "It happens at night.",
+      "g": "lun",
+      "e": {
+       "sol": "swaps-the-two"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Light from all the sunrises on Earth falls on the moon.",
+      "g": "lun",
+      "e": {
+       "sol": "swaps-the-two"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "An astronaut on the moon would see the Earth hide the sun.",
+      "g": "lun",
+      "e": {
+       "sol": "swaps-the-two"
+      },
+      "w": "r20"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "is-it-safe-to-look",
+   "can": "safe",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "eclipse-safe",
+    "items": [
+     {
+      "id": "thin",
+      "show": "The moon covers nearly all of the sun. Only a thin bright edge is left.",
+      "a": "No, it can still burn eyes.",
+      "no": {
+       "Yes, as it is nearly dark by now": "thinks-it-is-safe",
+       "No, there is nothing left to see.": "thinks-it-is-safe"
+      }
+     },
+     {
+      "id": "shades",
+      "show": "Your friend puts on two pairs of dark sunglasses.",
+      "a": "No, no sunglasses are ever enough.",
+      "no": {
+       "Yes, two pairs make it dark enough.": "thinks-it-is-safe",
+       "No, but three pairs would do.": "thinks-it-is-safe"
+      }
+     },
+     {
+      "id": "pinhole",
+      "show": "You stand with your back to the sun. Its light falls through a pinhole onto white paper.",
+      "a": "At the small picture on the paper",
+      "no": {
+       "Through the hole, up at the sun": "thinks-it-is-safe",
+       "Over your shoulder, at the sun": "thinks-it-is-safe"
+      }
+     },
+     {
+      "id": "phone",
+      "show": "Somebody wants to look at the sun through a telescope while wearing eclipse glasses.",
+      "a": "Stop, that can burn your eye.",
+      "no": {
+       "Fine, that is safe twice over.": "thinks-it-is-safe",
+       "Stop, take the glasses off first.": "thinks-it-is-safe"
+      }
+     },
+     {
+      "id": "scratch",
+      "show": "The eclipse glasses have been in a drawer for years. One side has a scratch.",
+      "a": "Do not use them; tell a grown-up.",
+      "no": {
+       "Use them and close that one eye.": "thinks-it-is-safe",
+       "Rub the scratch with a wet cloth.": "thinks-it-is-safe"
+      }
+     },
+     {
+      "id": "red",
+      "show": "Tonight there is a total lunar eclipse.",
+      "a": "A clear sky and your own eyes",
+      "no": {
+       "Eclipse glasses with a stamp": "swaps-the-two",
+       "A room with the curtains shut": "sees-magic-in-it"
+      }
+     },
+     {
+      "id": "food",
+      "show": "A neighbor says: food that stands outside in an eclipse turns bad from its rays.",
+      "a": "Nothing new comes from the sun.",
+      "no": {
+       "The food must be thrown out.": "sees-magic-in-it",
+       "Only milk and fruit turn bad.": "sees-magic-in-it"
+      }
+     },
+     {
+      "id": "after",
+      "show": "Somebody has looked at the sun and now sees a dark spot in the middle.",
+      "a": "Tell a grown-up; see an eye doctor today.",
+      "no": {
+       "Wait a month, as it does not hurt.": "thinks-it-is-safe",
+       "Look up again to see if it is still there.": "thinks-it-is-safe"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "why-not-each-month",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "eclipse-why",
+    "items": [
+     {
+      "id": "month",
+      "show": "There is a new moon every month. Most months bring no solar eclipse.",
+      "a": "The moon passes a bit above or below.",
+      "no": {
+       "The moon is too small to hide the sun.": "expects-one-each-month",
+       "The sun is behind the clouds then.": "expects-one-each-month"
+      }
+     },
+     {
+      "id": "size",
+      "show": "The sun is far, far wider than the moon.",
+      "a": "It is also far, far away from us.",
+      "no": {
+       "The moon grows in front of the sun.": "sees-magic-in-it",
+       "Eclipses make the sun shrink.": "sees-magic-in-it"
+      }
+     },
+     {
+      "id": "red",
+      "show": "In a total lunar eclipse the moon does not go black. It glows red.",
+      "a": "From sunlight bent by Earth's air",
+      "no": {
+       "From fires inside the moon": "sees-magic-in-it",
+       "From the red planet Mars": "sees-magic-in-it"
+      }
+     },
+     {
+      "id": "half",
+      "show": "A half moon stands in the sky on Monday and is a bit bigger on Tuesday.",
+      "a": "No, it is a phase of the moon.",
+      "no": {
+       "Yes, the Earth's shadow covers half.": "mixes-with-phases",
+       "No, a cloud covers the other half.": "mixes-with-phases"
+      }
+     },
+     {
+      "id": "shape",
+      "show": "In every lunar eclipse the edge of the Earth's shadow is curved.",
+      "a": "That the Earth is round",
+      "no": {
+       "That the moon is flat": "sees-magic-in-it",
+       "That the sun is near": "sees-magic-in-it"
+      }
+     },
+     {
+      "id": "see",
+      "show": "More people have seen a total lunar eclipse than a total solar one.",
+      "a": "Half the Earth can see it at once.",
+      "no": {
+       "It happens every single month.": "expects-one-each-month",
+       "People are not allowed to look at the sun.": "thinks-it-is-safe"
+      }
+     },
+     {
+      "id": "full",
+      "show": "A friend says: on the next full moon there will be a solar eclipse.",
+      "a": "It must be new moon for that.",
+      "no": {
+       "It must be a half moon for that.": "mixes-with-phases",
+       "Nothing, that can well happen.": "swaps-the-two"
+      }
+     },
+     {
+      "id": "ring",
+      "show": "Sometimes the moon is a little farther away. Then a bright ring of sun is left all round.",
+      "a": "No, it is still the bright sun.",
+      "no": {
+       "Yes, the middle is covered.": "thinks-it-is-safe",
+       "No, rings in the sky bring bad luck.": "sees-magic-in-it"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "three-balls",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "make": "a solar eclipse",
+      "ans": "lamp, small ball, big ball in one line; a small round shadow falls on the big ball",
+      "q": "who on the big ball sees it? (only those inside the spot)",
+      "first": "which ball is in the middle? where does the shadow fall?"
+     },
+     {
+      "make": "a lunar eclipse",
+      "ans": "lamp, big ball, small ball in one line; the small ball goes into the big shadow",
+      "q": "who on the big ball sees it? (everyone on the night side)",
+      "first": "which ball is in the middle? where does the shadow fall?"
+     },
+     {
+      "make": "a month with no eclipse at all",
+      "ans": "carry the small ball round on a tilted path, above the line on one side and below on the other; the shadow passes above or below the other ball",
+      "q": "at which two places does the tilted path cross the line?",
+      "first": "why does no shadow hit the other ball?"
+     }
+    ]
+   },
+   "materials": "a lamp without a shade, or a flashlight | a big ball, as the Earth | a ball about a quarter as wide, as the moon, on a stick or a fork | a dim room",
+   "setup": "stand the light at the height of the big ball, three steps away",
+   "ask": "say: the light is the sun. make {make} | ask: {first} | answer: {ans} | then ask: {q} | ask: what is wrong with our model? | the real moon is thirty Earths away, and the sun far, far beyond",
+   "watch": [
+    {
+     "see": "names the one that goes dark",
+     "means": "has the key to the two names",
+     "next": "ask: which phase must the moon have for that?"
+    },
+    {
+     "see": "swaps the two names",
+     "means": "the usual slip",
+     "next": "say: solar means sun: is the sun hidden?"
+    },
+    {
+     "see": "makes an eclipse at each round",
+     "means": "the path is held flat",
+     "next": "tilt the path: a little above at the front, a little below at the back"
+    }
+   ],
+   "safety": "lamp hot and bright: do not touch, do not stare into it; cord out of the way; nothing that burns near it | flashlight not into eyes | fork or stick: you hold it, points away from faces | clear floor in a dim room"
+  },
+  {
+   "id": "pinhole-sun",
+   "can": "pinhole",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "hole": "a pinhole in a piece of card",
+      "more": "move the card farther from the paper: what happens to the spot? (bigger and dimmer)"
+     },
+     {
+      "hole": "the holes of a kitchen colander or a cracker",
+      "more": "each hole makes its own small sun: what would they all look like in an eclipse? (each with a bite out)"
+     },
+     {
+      "hole": "the small gaps between your crossed fingers, or between the leaves of a tree",
+      "more": "look at the ground: many of the spots are round, though the gaps are not. why? (they are pictures of the round sun)"
+     }
+    ]
+   },
+   "materials": "{hole} | a sheet of white paper | a sunny day",
+   "setup": "if a hole must be made, you make it; child does not use the pin | both stand with your backs to the sun | let the light fall over your shoulder through the holes onto the paper",
+   "ask": "say: we never look at the sun; we look at its picture | ask: what shape are the spots? | round, when the holes are far enough from the paper | then: {more} | ask: why is this safe and looking up is not? | practice this on any sunny day, and you are ready for an eclipse",
+   "watch": [
+    {
+     "see": "keeps the back to the sun without being told",
+     "means": "has the habit that counts",
+     "next": "let your child teach it to someone else"
+    },
+    {
+     "see": "wants to look through the hole",
+     "means": "it seems to be made for that",
+     "next": "stop, turn round together, and look at the paper only"
+    },
+    {
+     "see": "the spot is a blur",
+     "means": "the hole is too big or the paper too near",
+     "next": "you make a smaller hole, or step back"
+    }
+   ],
+   "safety": "never look at the sun, also not when most of it is covered: it can burn the eye for good, and that does not hurt while it happens | only through eclipse glasses or a viewer marked ISO 12312-2, with no scratch, tear or hole, that a grown-up has checked; the grown-up stays beside child the whole time | not safe: sunglasses, smoked glass, film, X-ray pictures | never through a camera, phone, binoculars or telescope, also not with eclipse glasses on | safest: back to the sun, and look at its picture on paper through a pinhole, never through the hole | totality: only inside the path of a total eclipse, only in the few minutes when the sun is wholly covered, and a grown-up who knows the times decides; glasses back on at once when the first bright bit shows; a ring or partial eclipse needs them the whole time | spot or blur after looking: tell a grown-up, eye doctor the same day | pin: you use it and put it away | a colander goes on no head and in no pan here"
+  }
+ ],
+ "left_out": {
+  "phases of the moon": "covered by moon-and-its-phases",
+  "looking at a real solar eclipse": "no task asks for it; the lesson gives the rules",
+  "nodes and the names of the shadows": "later topic"
+ },
+ "sources": [
+  "https://science.nasa.gov/moon/eclipses/",
+  "https://science.nasa.gov/eclipses/safety/",
+  "https://science.nasa.gov/eclipses/faq/",
+  "https://scholars.uky.edu/en/publications/young-children-do-not-hold-the-classic-earths-shadow-misconceptio/ (summary only)",
+  "https://science.nasa.gov/svs/5000-years-of-total-solar-eclipses/",
+  "https://www.nps.gov/articles/cosmiccoincidence.htm"
+ ]
+}

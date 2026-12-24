@@ -1,0 +1,139 @@
+{
+ "title": "Seeing light and dark",
+ "intro": "Your child is learning to see how light or dark a spot looks, apart from its color name. This is called value.",
+ "errors": {
+  "goes-by-the-name": {
+   "means": "Your child may answer from what they know about the thing or its color.",
+   "next": "Ask, \"If it were a gray photo, how gray would this place be?\""
+  },
+  "vivid-means-light": {
+   "means": "The word bright is used both for strong and for light, which may confuse.",
+   "next": "Say, \"Nearly shut your eyes. Which one is closer to white?\""
+  },
+  "fooled-by-the-shadow": {
+   "means": "The eye counts in the neighbors, so this may look right.",
+   "next": "Cover all but the two spots."
+  },
+  "thinks-it-changed-its-color": {
+   "means": "Your child may take light for paint.",
+   "next": "Ask, \"What would it be at the window?\""
+  },
+  "swaps-light-and-dark": {
+   "means": "Your child may have read the question the other way round.",
+   "next": "Ask, \"Which one is closer to black? And which to white?\""
+  }
+ },
+ "tasks": {
+  "light-or-dark": {
+   "title": "Light or dark?",
+   "about": "Your child judges how light or dark something looks, whatever its name."
+  },
+  "two-holes": {
+   "title": "Two holes",
+   "materials": "You need a sheet of dark gray or black paper with two holes as big as a pea, two fingers apart, and the things named below. Use only one light: a window by day, or one lamp in a dim room.",
+   "setup": "Place two things side by side, a hand apart, with the light from one side. One is {a}. The other is {b}. Stand about three steps back, where you see both.",
+   "say": "Without the sheet, ask, \"Which one is lighter?\" Then hold the sheet at arm's length, shut one eye and move until one spot shows in each hole, so that you cannot tell what they are. Ask, \"Which hole is lighter now?\" Usually {usual}. It depends on the light, so any honest answer counts. Take the sheet away and ask, \"Does your first answer come back? What did the holes take away?\"",
+   "watch": [
+    {
+     "see": "Is surprised that the answer changes.",
+     "means": "Your child has separated value from the thing.",
+     "next": "Ask, \"Which one would you paint darker?\""
+    },
+    {
+     "see": "Still says white is lighter.",
+     "means": "Your child knows what it is.",
+     "next": "Move the sheet until no edge can be seen in the hole."
+    },
+    {
+     "see": "Cannot get both into the holes.",
+     "means": "The things are too far apart.",
+     "next": "Step back until both fit, or push the two things closer together."
+    },
+    {
+     "see": "The answer does not change.",
+     "means": "The shade is not deep enough. Your child has looked rightly.",
+     "next": "Turn off all other lights and make the shady one darker with a big book. Then look again."
+    }
+   ],
+   "safety": "Window closed or guarded, no climbing. Never look at the sun. Never through the holes at the sun or a lamp. A flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles. Clear the floor in a dim room."
+  },
+  "light-spot-dark-spot": {
+   "title": "Light spot, dark spot",
+   "materials": "You need {dark}, {light} and a lamp at the side or a window.",
+   "setup": "Dim the room to one light, from one side. Set both side by side. Use nothing that can break.",
+   "say": "Say, \"Bet. Is there a spot on the dark one that is lighter than some spot on the light one? Look for the lightest spot on the dark one and the darkest spot on the light one. Nearly shut eyes help.\" Point to both and compare. No such pair yet? Move the lamp until the dark one glints. Look in a deep fold or inside the white one. Still none? That counts too: the light is too even. Ask, \"So what does white mean, and what does light mean?\" Draw only these two spots in gray, side by side.",
+   "watch": [
+    {
+     "see": "Finds or makes such a pair.",
+     "means": "Your child knows that light decides too.",
+     "next": "Ask, \"Where on your own sleeve is it darkest?\""
+    },
+    {
+     "see": "Says it cannot be.",
+     "means": "Your child goes by the names.",
+     "next": "Use a shiny dark thing and move the lamp until it glints."
+    },
+    {
+     "see": "Finds the glint, but not the dark spot.",
+     "means": "The white thing is lit from all sides.",
+     "next": "Look inside the cup or into a fold."
+    },
+    {
+     "see": "Moves the lamp without being told.",
+     "means": "Your child experiments.",
+     "next": "Ask, \"What is your rule?\""
+    }
+   ],
+   "safety": "A flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles. Window closed or guarded, no climbing. Never look at the sun."
+  },
+  "when-the-light-goes": {
+   "title": "When the light goes",
+   "materials": "You need {set}, a room in the evening, and a lamp that can be turned low or a door that can be closed bit by bit.",
+   "setup": "Lay the six in a row, sit down beside them and clear the floor.",
+   "say": "Ask, \"Which color will be lost first when it gets dark?\" Make it darker step by step and wait two or three minutes each time. Ask, \"Which colors can you still name? Which things can you still tell apart?\" When nearly dark, say, \"Point to the lightest and the darkest.\" Turn the lights on and check. Usually the names of colors get lost first, light and dark stay longer, and reds often look very dark. Ask, \"Which of the six would you find first in a dark room? Why?\"",
+   "watch": [
+    {
+     "see": "Tells light from dark when the names are gone.",
+     "means": "Your child sees value alone.",
+     "next": "Ask, \"Which two were the same in the dark?\""
+    },
+    {
+     "see": "Names the colors all the same.",
+     "means": "Your child may remember them.",
+     "next": "Mix the row in the dark and ask again."
+    },
+    {
+     "see": "Does not like the dark.",
+     "means": "That is all right.",
+     "next": "Stop at half dark. It works there too."
+    },
+    {
+     "see": "Says white or light things show best.",
+     "means": "That is a good use of the idea.",
+     "next": "Say that this is true in a dim room. Light clothes do not make anybody safe on a road at night. A child goes there only with a grown-up."
+    }
+   ],
+   "safety": "Nobody walks about in the dark; clear the floor first. No candles; no light into eyes. Crayon bits and marker caps: choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "val.blues": "Which sock has the darker value? Tap one. Then tap the check mark.",
+  "val.blues.why": "The hue is blue in both, but navy is much closer to black.",
+  "val.egg": "Which one is lighter, the tomato or the egg? Tap one. Then tap the check mark.",
+  "val.egg.why": "A strong color can still be fairly dark. In a gray photo the tomato is darker than the egg.",
+  "val.marker": "Which patch is darker? Tap one. Then tap the check mark.",
+  "val.marker.why": "Pale gray is close to white. Strong blue is not.",
+  "val.cat": "What has made the spot light? Tap one. Then tap the check mark.",
+  "val.cat.why": "Shiny black fur sends some light back, so the spot looks lighter. The fur stays black.",
+  "val.cup": "How light is that side? Tap one. Then tap the check mark.",
+  "val.cup.why": "The paint is the same all around, but less light gets to that side.",
+  "val.checker": "How do the two squares look to most people? Tap one. Then tap the check mark.",
+  "val.checker.why": "The eye counts in the shadow and the neighbors. Cover everything else and they match.",
+  "val.reds": "Which is darker in a gray photo? Tap one. Then tap the check mark.",
+  "val.reds.why": "A gray photo shows only light and dark, and there the two are the same.",
+  "val.sun": "Which one sends more light to your eyes? Tap one. Then tap the check mark.",
+  "val.sun.why": "So much sunlight falls on the shoe that even the little it sends back is more.",
+  "val.pink": "Which one is lighter? Tap one. Then tap the check mark.",
+  "val.pink.why": "Hue tells which color and value tells how light. Pink is much closer to white."
+ }
+}

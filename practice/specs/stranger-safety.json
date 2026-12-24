@@ -1,0 +1,356 @@
+{
+ "topic": "stranger-safety",
+ "understand": {
+  "known": "most harm to children comes from people they know; so the rules hold for everybody, known or not",
+  "check": "check first: go nowhere with anybody, get into no car, change no plan, before asking the grown-up who looks after you",
+  "act": "look at what somebody does, not at how they look or whether you know them",
+  "tricks": "tricky people offer things, ask a child for help, tell of an emergency, ask for secrets",
+  "help": "grown-ups who need help ask grown-ups",
+  "most": "most people are kind; when you are lost you will have to talk to somebody you do not know: a worker with a name tag, a police officer, a parent with children",
+  "loud": "you may be rude, shout, run, pull away; if you could not, that is not your fault",
+  "fault": "never your fault, never too late to tell; if one does not help, tell another",
+  "adult": "grown-ups keep children safe; the practice only helps",
+  "danger": "in danger get away first, ask and tell afterward; trouble at home: somebody outside home, Childhelp 1-800-422-4453",
+  "photo": "a photo already sent: not the child’s fault, no paying, no more photos, tell; NCMEC 1-800-843-5678"
+ },
+ "can": {
+  "check": {
+   "claim": "transfer",
+   "does": "asks first, whoever it is"
+  },
+  "tricks": {
+   "claim": "explain",
+   "does": "hears how tricks work and says the check-first rule in own words"
+  },
+  "lost": {
+   "claim": "produce",
+   "does": "stays, looks round, and asks a helper"
+  },
+  "loud": {
+   "claim": "produce",
+   "does": "uses voice and feet to get away and tell"
+  },
+  "plan": {
+   "claim": "explain",
+   "does": "knows who may fetch them and what to do if somebody else comes"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "check-first",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a neighbor we like",
+      "offer": "Come over, we have new kittens!",
+      "then": "yes, and I will come along"
+     },
+     {
+      "who": "the big brother of a friend",
+      "offer": "It is raining. Jump in, I will drive you home.",
+      "then": "no, I will fetch you myself, thank him for the offer"
+     },
+     {
+      "who": "somebody you have never seen",
+      "offer": "Your dad sent me to fetch you.",
+      "then": "no, nobody was sent, and you did just right"
+     },
+     {
+      "who": "a coach",
+      "offer": "We are meeting somewhere else today. Come along with me.",
+      "then": "not before I have called the club"
+     }
+    ]
+   },
+   "materials": "none, or two toys",
+   "setup": "say: we have one rule for everybody, people we like too: check first | that means: before you go anywhere with anybody, get into a car or change our plan, you ask me or whoever is looking after you | only in danger you need not ask first: in a fire, or when somebody hurts you, get away to where people are, then tell | if the one who looks after you is the one who hurts or scares you, tell somebody outside home",
+   "ask": "play it: {who} says to you: {offer} | child answers in own words, for example: I have to check first | and comes to you | you say: thank you for checking; then you decide aloud: {then} | ask: and if the one who asks says there is no time? answer: then most of all | ask: is it the same if it is somebody we know well? yes, the same",
+   "watch": [
+    {
+     "see": "says it and comes to you",
+     "means": "has the rule",
+     "next": "try it another day, in the middle of something else"
+    },
+    {
+     "see": "says: but I know them!",
+     "means": "most people think the rule is about strangers",
+     "next": "say: yes, and they may be nice; I still need to know where you are"
+    },
+    {
+     "see": "goes along in the game",
+     "means": "wants the nice thing, or is polite",
+     "next": "say: it sounds good, does it not? that is why we have a rule; try again"
+    },
+    {
+     "see": "is worried about people",
+     "means": "may think that danger is everywhere",
+     "next": "say: most people are kind; the rule is just so that I know where you are"
+    },
+    {
+     "see": "tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that",
+     "means": "needs you to stay calm, believe and act",
+     "next": "in this order: 1 stay calm, keep your voice low | 2 listen, let child use own words, do not press for details or fill in | 3 say: I believe you; it is not your fault; thank you for telling me | 4 do not promise to keep it secret; say: I will do all I can to keep you safe | 5 keep child away from the person who may have done it | 6 report it at once: 911 if there is danger now; if not, report it to local or state child-protection services or the police; to find the number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof | 7 write down child's own words as soon as you can, away from child | 8 ask child's doctor or a children's advocacy center for care, and get support for yourself"
+    }
+   ],
+   "safety": "calm voice, a few minutes, no frightening stories; stop when child wants | an adult teaches; nothing here is a test | an adult keeps to it too: asks before taking other people’s children anywhere"
+  },
+  {
+   "id": "how-a-trick-works",
+   "can": "tricks",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "trick": "somebody offers you something nice, such as candy, money, a game or a ride",
+      "why": "it is hard to say no to something you want",
+      "true": "you may take a gift only after you have asked me",
+      "do": "check first with me, every time"
+     },
+     {
+      "trick": "a grown-up asks you to help look for a dog, to carry something or to show the way",
+      "why": "you like to help",
+      "true": "grown-ups who need help ask other grown-ups",
+      "do": "check first with me, every time"
+     },
+     {
+      "trick": "somebody says that there was an accident, that your mother is in the hospital and that you must come quickly",
+      "why": "you are frightened and want to hurry",
+      "true": "I would send somebody from our list; go to the grown-up who is with you, and they will call; if you are alone, go to where people are, such as a store, and ask a worker to call me",
+      "do": "check first with me, every time"
+     },
+     {
+      "trick": "somebody says that you did something wrong, and that you must come along or they will tell",
+      "why": "you are afraid of trouble",
+      "true": "you will not be in trouble with me for telling",
+      "do": "tell me or another grown-up you trust, every time"
+     },
+     {
+      "trick": "somebody says that you two have a secret and that you may not tell anybody",
+      "why": "it feels special to share a secret",
+      "true": "a surprise ends soon, and people are glad; a secret you must never tell gets told",
+      "do": "tell me or another grown-up you trust, every time"
+     },
+     {
+      "trick": "somebody you only know from a game or a phone wants to meet you, or wants a photo of you",
+      "why": "it feels as if you were friends",
+      "true": "we do not know who it is; no photos, no meeting, and you show it to me; if you have already sent one, tell me: you are not in trouble, and there is help",
+      "do": "tell me or another grown-up you trust, every time"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "an adult tells it; child need not guess | say: some people use tricks to get a child to go with them or keep quiet; they can be somebody we know, and they can be very friendly",
+   "ask": "tell one trick, no more: {trick} | say why it works: {why} | say what is true: {true} | say: you do not have to find out whether it is a trick; {do} | and: if it ever happens, tell me or another grown-up you trust, also if you went along, also if it is somebody from home: then tell somebody outside home; you need no proof; it is never your fault | ask: what would you say to that person? | ask: do you have a question?",
+   "watch": [
+    {
+     "see": "says the rule in own words",
+     "means": "has taken it in",
+     "next": "say: just so; another day we take another trick"
+    },
+    {
+     "see": "says: I would see that at once",
+     "means": "feels strong",
+     "next": "say: grown-ups fall for tricks too; that is why we have a rule"
+    },
+    {
+     "see": "asks: what do they want?",
+     "means": "wants to understand",
+     "next": "say: a few people want to hurt children or do things that are not allowed; it is my job to keep you safe, and the rule helps"
+    },
+    {
+     "see": "has heard such words before",
+     "means": "may only remember a harmless thing, or may have something to tell",
+     "next": "ask calmly: who said it? and then? do not press; keep to the steps below if there is harm"
+    },
+    {
+     "see": "has already sent a photo, or somebody threatens to show one",
+     "means": "may be frightened and think that it is too late",
+     "next": "say: it is not your fault, and you are not in trouble with me | pay nothing, send nothing more | block the person, but do not erase the messages or the account; do not copy the picture or send it on | call the National Center for Missing & Exploited Children, 1-800-843-5678, day or night, or report at report.cybertip.org | takeitdown.ncmec.org helps to get nude or partly nude pictures of someone under 18 off many sites: free, no name needed, the picture stays on your device | stay close to child tonight; if child speaks of dying or hurting themselves, do not leave them alone, call or text 988, day or night | 911 if there is danger now"
+    },
+    {
+     "see": "tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that",
+     "means": "needs you to stay calm, believe and act",
+     "next": "in this order: 1 stay calm, keep your voice low | 2 listen, let child use own words, do not press for details or fill in | 3 say: I believe you; it is not your fault; thank you for telling me | 4 do not promise to keep it secret; say: I will do all I can to keep you safe | 5 keep child away from the person who may have done it | 6 report it at once: 911 if there is danger now; if not, report it to local or state child-protection services or the police; to find the number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof | 7 write down child's own words as soon as you can, away from child | 8 ask child's doctor or a children's advocacy center for care, and get support for yourself"
+    }
+   ],
+   "safety": "calm voice, a few minutes, no frightening stories; stop when child wants | an adult teaches; nothing here is a test"
+  },
+  {
+   "id": "lost-and-found",
+   "can": "lost",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "question": [
+      "Where are the pencils?",
+      "What time do you close?",
+      "Where is the restroom?",
+      "Do you have a book about animals?"
+     ]
+    }
+   },
+   "materials": "a store or library where people work",
+   "setup": "before you go in, look together: what do the workers wear? | say: if you cannot see me: stop, stay in the building, call my real name",
+   "ask": "ask: who could help you? | look for them together: somebody who works here, with a name tag; a police officer; a parent with children | say: tell them: I am lost, my name is ..., please call my grown-up | say: you stay where people are; do not go out to the car, and do not go off with anybody to look for me | now practice for real: child asks a worker: {question}, with you a few steps away | ask: how was it?",
+   "watch": [
+    {
+     "see": "asks and gets an answer",
+     "means": "can talk to somebody new",
+     "next": "another time child chooses whom to ask"
+    },
+    {
+     "see": "does not dare",
+     "means": "many do not",
+     "next": "go together; child says only the first word; or shows a card with your number"
+    },
+    {
+     "see": "says: I may not talk to strangers",
+     "means": "has heard the old rule",
+     "next": "say: you may, when I am here or when you need help; you just do not go away with anybody"
+    },
+    {
+     "see": "knows neither your name nor your number",
+     "means": "has not needed them yet",
+     "next": "sing the number to a tune; or put a card in the pocket, not to be seen from outside"
+    },
+    {
+     "see": "tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that",
+     "means": "needs you to stay calm, believe and act",
+     "next": "in this order: 1 stay calm, keep your voice low | 2 listen, let child use own words, do not press for details or fill in | 3 say: I believe you; it is not your fault; thank you for telling me | 4 do not promise to keep it secret; say: I will do all I can to keep you safe | 5 keep child away from the person who may have done it | 6 report it at once: 911 if there is danger now; if not, report it to local or state child-protection services or the police; to find the number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof | 7 write down child's own words as soon as you can, away from child | 8 ask child's doctor or a children's advocacy center for care, and get support for yourself"
+    }
+   ],
+   "safety": "you stay in sight | a very young or shy child only watches | no pretending to be lost, and no hiding from child as a lesson"
+  },
+  {
+   "id": "loud-and-away",
+   "can": "loud",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "move": [
+      "shout: No! Leave me alone!",
+      "shout: You are not my mom! You are not my dad!",
+      "pull your arm away from nothing, step back, and shout: Stop it!",
+      "drop your bag and run, shouting: Help!"
+     ]
+    }
+   },
+   "materials": "a place where noise is fine: a yard, a field, a room with the windows shut",
+   "setup": "say: most of the time we are polite; if somebody tries to take you away or will not let you go, you need not be",
+   "ask": "practice, one at a time, both of you together: {move} | then run to the place we agreed on and tell: somebody tried to take me | an adult answers: well done for telling me; I believe you | say: people who hear you should help; the words You are not my mom, you are not my dad tell them what is going on | and say: some people cannot shout or move when they are frightened; that is the body, not a fault; you can always tell afterward",
+   "watch": [
+    {
+     "see": "is loud and runs to you",
+     "means": "has it in voice and feet",
+     "next": "say: that was loud; now we whisper"
+    },
+    {
+     "see": "laughs or hardly makes a sound",
+     "means": "it is odd to shout at nobody",
+     "next": "shout together; or shout at a tree"
+    },
+    {
+     "see": "is frightened by it",
+     "means": "the thought behind it is frightening",
+     "next": "stop; say: this hardly ever happens, and it is my job to look after you"
+    },
+    {
+     "see": "says: I could not do that",
+     "means": "honest",
+     "next": "say: then you do what you can, and tell me; I will always believe you"
+    },
+    {
+     "see": "tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that",
+     "means": "needs you to stay calm, believe and act",
+     "next": "in this order: 1 stay calm, keep your voice low | 2 listen, let child use own words, do not press for details or fill in | 3 say: I believe you; it is not your fault; thank you for telling me | 4 do not promise to keep it secret; say: I will do all I can to keep you safe | 5 keep child away from the person who may have done it | 6 report it at once: 911 if there is danger now; if not, report it to local or state child-protection services or the police; to find the number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof | 7 write down child's own words as soon as you can, away from child | 8 ask child's doctor or a children's advocacy center for care, and get support for yourself"
+    }
+   ],
+   "safety": "nobody plays the bad person; nobody grabs child | warn people nearby | not close to an ear | clear ground"
+  },
+  {
+   "id": "who-may-fetch-you",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "when": [
+      "after school",
+      "a day at a friend’s home",
+      "sports or a club",
+      "a day at the park with another family"
+     ]
+    }
+   },
+   "materials": "paper and pencil | your phone",
+   "setup": "sit down together, for {when} | write the grown-ups who may fetch child; only few",
+   "ask": "child says who feels right; you decide | say: with these you may go if I told you so; with anybody else you check first | ask: what do you do if somebody who is not on the list says I sent them? answer: do not go; go back in to the teacher or the grown-up in charge, and they call me | ask: and if somebody on the list comes and I did not tell you? answer: check first, too | child repeats it in own words | give the list to the school or club",
+   "watch": [
+    {
+     "see": "knows what to do in both cases",
+     "means": "the plan is clear",
+     "next": "ask again in a month"
+    },
+    {
+     "see": "does not want somebody on the list",
+     "means": "may have a reason, or none that can be said",
+     "next": "take that person off for now; say: you can tell me why, whenever you like | if child is also afraid of that person or avoids them, take it seriously: do not leave child alone with that person, and talk to child’s doctor"
+    },
+    {
+     "see": "asks for a secret password",
+     "means": "a well-known idea",
+     "next": "fine if you like; but the rule stays: check first; words get told or forgotten"
+    },
+    {
+     "see": "tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that",
+     "means": "needs you to stay calm, believe and act",
+     "next": "in this order: 1 stay calm, keep your voice low | 2 listen, let child use own words, do not press for details or fill in | 3 say: I believe you; it is not your fault; thank you for telling me | 4 do not promise to keep it secret; say: I will do all I can to keep you safe | 5 keep child away from the person who may have done it | 6 report it at once: 911 if there is danger now; if not, report it to local or state child-protection services or the police; to find the number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof | 7 write down child's own words as soon as you can, away from child | 8 ask child's doctor or a children's advocacy center for care, and get support for yourself"
+    }
+   ],
+   "safety": "calm voice, a few minutes, no frightening stories; stop when child wants | an adult teaches; nothing here is a test | if a court has decided who may fetch child, tell the school in writing"
+  }
+ ],
+ "left_out": {
+  "any screen game": "no quiz on who is safe",
+  "role play of a stranger with a car": "frightens, and teaches the rarer danger",
+  "how a dangerous person looks": "nobody can tell by looks",
+  "a gut feeling as the only test": "tricky people make a child feel good; the check-first rule works without a feeling",
+  "touch and secrets in full": "personal-boundaries and feeling-safe-and-trust have them"
+ },
+ "sources": [
+  "https://www.missingkids.org/education/kidsmartz",
+  "https://cf.missingkids.org/content/dam/kidsmartz/pdfs/KidSmartz_Safety_Scenarios.pdf",
+  "https://www.menlopark.gov/Government/Departments/Police/Crime-safety-and-prevention/Child-safety-teaching-safe-behaviors",
+  "https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Sexual-Abuse.aspx",
+  "Clever Never Goes, a program of Action Against Abduction (summary only)",
+  "https://www.missingkids.org/gethelpnow/isyourexplicitcontentoutthere",
+  "https://takeitdown.ncmec.org/",
+  "https://www.missingkids.org/content/ncmec/en/netsmartz/topics/sextortion.html",
+  "https://www.childhelphotline.org/how-it-works/"
+ ],
+ "lines": {}
+}

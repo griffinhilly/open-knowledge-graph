@@ -1,0 +1,627 @@
+{
+ "topic": "3d-shapes-sorting-2nd",
+ "understand": {
+  "surface": "a solid can have flat surfaces, curved ones, or both",
+  "predict": "the surfaces tell what it will do: roll straight, roll in a curve, carry something",
+  "rule": "a sorting rule must fit everything in the group and nothing outside it",
+  "many": "a solid belongs in every group whose rule it meets",
+  "turned": "laying a can down does not make it another shape"
+ },
+ "can": {
+  "surface": {
+   "claim": "recognize",
+   "does": "sorts things by their surfaces, also odd ones"
+  },
+  "rule": {
+   "claim": "explain",
+   "does": "finds the rule behind two groups"
+  },
+  "path": {
+   "claim": "explain",
+   "does": "foretells the way a solid will roll, and why"
+  },
+  "both": {
+   "claim": "explain",
+   "does": "places solids where two rules meet"
+  },
+  "new": {
+   "claim": "transfer",
+   "does": "foretells what an unusual thing will do"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts a thing in another group",
+   "suggests": "may not picture all of its surfaces",
+   "next": "find the thing, run a hand all over it"
+  },
+  "round-means-curved-only": {
+   "looks": "says that a can or a coin is only curved",
+   "suggests": "may look at the side and forget the ends",
+   "next": "stand it on its end: what does it stand on?"
+  },
+  "misses-the-curve": {
+   "looks": "says that it is only flat",
+   "suggests": "may look at the flat end and forget the rest",
+   "next": "roll it: what does it roll on?"
+  },
+  "rule-fits-the-other-group": {
+   "looks": "gives a rule that also fits a thing in group two",
+   "suggests": "may look at group one only",
+   "next": "try the rule on each thing in group two"
+  },
+  "fits-one-thing-only": {
+   "looks": "gives a rule that fits only part of group one, or shuts one out",
+   "suggests": "may look at one thing only",
+   "next": "try the rule on each thing in group one"
+  },
+  "fits-group-two-only": {
+   "looks": "gives a rule that fits group two, not group one",
+   "suggests": "may have mixed up the two groups",
+   "next": "point to group one, name each thing, say what it has"
+  }
+ },
+ "tasks": [
+  {
+   "id": "flat-curved-or-both",
+   "can": "surface",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "surf",
+    "groups": {
+     "flat": "only flat surfaces",
+     "curved": "only a curved surface",
+     "both": "both flat and curved"
+    },
+    "items": [
+     {
+      "t": "a closed shoe box",
+      "g": "flat"
+     },
+     {
+      "t": "a cube",
+      "g": "flat"
+     },
+     {
+      "t": "a brick",
+      "g": "flat"
+     },
+     {
+      "t": "a wooden ramp with straight sides",
+      "g": "flat"
+     },
+     {
+      "t": "a pyramid with a square bottom",
+      "g": "flat"
+     },
+     {
+      "t": "a ball",
+      "g": "curved"
+     },
+     {
+      "t": "a marble",
+      "g": "curved"
+     },
+     {
+      "t": "an egg",
+      "g": "curved"
+     },
+     {
+      "t": "a soap bubble in the air",
+      "g": "curved"
+     },
+     {
+      "t": "a closed soup can",
+      "g": "both",
+      "e": {
+       "curved": "round-means-curved-only",
+       "flat": "misses-the-curve"
+      }
+     },
+     {
+      "t": "a coin",
+      "g": "both",
+      "e": {
+       "curved": "round-means-curved-only",
+       "flat": "misses-the-curve"
+      }
+     },
+     {
+      "t": "a ball cut in half",
+      "g": "both",
+      "e": {
+       "curved": "round-means-curved-only",
+       "flat": "misses-the-curve"
+      }
+     },
+     {
+      "t": "a closed cone",
+      "g": "both",
+      "e": {
+       "curved": "round-means-curved-only",
+       "flat": "misses-the-curve"
+      }
+     },
+     {
+      "t": "a round layer cake",
+      "g": "both",
+      "e": {
+       "curved": "round-means-curved-only",
+       "flat": "misses-the-curve"
+      }
+     },
+     {
+      "t": "a sugar cube",
+      "g": "flat"
+     },
+     {
+      "t": "a closed square box",
+      "g": "flat"
+     },
+     {
+      "t": "a drop of water in the air",
+      "g": "curved"
+     },
+     {
+      "t": "a globe without its stand",
+      "g": "curved"
+     },
+     {
+      "t": "a closed tuna can",
+      "g": "both",
+      "e": {
+       "curved": "round-means-curved-only",
+       "flat": "misses-the-curve"
+      }
+     },
+     {
+      "t": "a hockey puck",
+      "g": "both",
+      "e": {
+       "curved": "round-means-curved-only",
+       "flat": "misses-the-curve"
+      }
+     },
+     {
+      "t": "a table tennis ball",
+      "g": "curved"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-was-the-rule",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "rule",
+    "items": [
+     {
+      "id": "r1",
+      "show": "Group one: a ball, a can, a closed cone. Group two: a shoe box, a cube.",
+      "a": "has a curved surface",
+      "no": {
+       "has a flat surface": "fits-one-thing-only",
+       "has no flat surface": "fits-one-thing-only"
+      }
+     },
+     {
+      "id": "r2",
+      "show": "Group one: a coin, a marble. Group two: a brick, a cube-shaped block.",
+      "a": "has a curved surface",
+      "no": {
+       "has a flat surface": "fits-one-thing-only",
+       "has no flat surface": "fits-one-thing-only"
+      }
+     },
+     {
+      "id": "r3",
+      "show": "Group one: a can, a closed cone. Group two: a shoe box, a brick.",
+      "a": "has a curved surface",
+      "no": {
+       "has a flat surface": "rule-fits-the-other-group",
+       "holds a book flat": "fits-one-thing-only"
+      }
+     },
+     {
+      "id": "r4",
+      "show": "Group one: a can, a cube, a closed cone. Group two: a ball, a marble.",
+      "a": "has a flat surface",
+      "no": {
+       "has a curved surface": "fits-one-thing-only",
+       "has only flat surfaces": "fits-one-thing-only"
+      }
+     },
+     {
+      "id": "r5",
+      "show": "Group one: a coin, a brick. Group two: a ball, a marble.",
+      "a": "has a flat surface",
+      "no": {
+       "has a curved surface": "fits-one-thing-only",
+       "has two round ends": "fits-one-thing-only"
+      }
+     },
+     {
+      "id": "r6",
+      "show": "Group one: a closed cone, a shoe box. Group two: a marble, a ball.",
+      "a": "has a flat surface",
+      "no": {
+       "has only flat surfaces": "fits-one-thing-only",
+       "has a curved surface": "fits-one-thing-only"
+      }
+     },
+     {
+      "id": "r7",
+      "show": "Group one: a shoe box, a cube, a brick. Group two: a can, a closed cone.",
+      "a": "has only flat surfaces",
+      "no": {
+       "has a flat surface": "rule-fits-the-other-group",
+       "all its faces are squares": "fits-one-thing-only"
+      }
+     },
+     {
+      "id": "r8",
+      "show": "Group one: a brick, a cube-shaped block. Group two: a coin, a closed cone, a ball.",
+      "a": "has only flat surfaces",
+      "no": {
+       "has a flat surface": "rule-fits-the-other-group",
+       "all its faces are squares": "fits-one-thing-only"
+      }
+     },
+     {
+      "id": "r9",
+      "show": "Group one: a cube, a shoe box. Group two: a can, a coin.",
+      "a": "has only flat surfaces",
+      "no": {
+       "has a flat surface": "rule-fits-the-other-group",
+       "holds a book flat": "rule-fits-the-other-group"
+      }
+     },
+     {
+      "id": "r10",
+      "show": "Group one: a ball, a marble. Group two: a can, a closed cone, a cube.",
+      "a": "has no flat surface",
+      "no": {
+       "has a curved surface": "rule-fits-the-other-group",
+       "has a flat surface": "fits-group-two-only"
+      }
+     },
+     {
+      "id": "r11",
+      "show": "Group one: a ball, a marble. Group two: a coin, a can.",
+      "a": "has no flat surface",
+      "no": {
+       "has a curved surface": "rule-fits-the-other-group",
+       "has two round ends": "fits-group-two-only"
+      }
+     },
+     {
+      "id": "r12",
+      "show": "Group one: a marble, a ball. Group two: a closed cone, a brick.",
+      "a": "has no flat surface",
+      "no": {
+       "has a curved surface": "rule-fits-the-other-group",
+       "has only flat surfaces": "fits-group-two-only"
+      }
+     },
+     {
+      "id": "r13",
+      "show": "Group one: a can, a cube, a shoe box. Group two: a ball, a closed cone.",
+      "a": "holds a book flat",
+      "no": {
+       "has a flat surface": "rule-fits-the-other-group",
+       "has only flat surfaces": "fits-one-thing-only"
+      }
+     },
+     {
+      "id": "r14",
+      "show": "Group one: a can, a brick. Group two: a closed cone, a marble.",
+      "a": "holds a book flat",
+      "no": {
+       "has a flat surface": "rule-fits-the-other-group",
+       "has a curved surface": "fits-one-thing-only"
+      }
+     },
+     {
+      "id": "r15",
+      "show": "Group one: a can, a shoe box, a cube-shaped block. Group two: a closed cone.",
+      "a": "holds a book flat",
+      "no": {
+       "has a flat surface": "rule-fits-the-other-group",
+       "has a curved surface": "fits-one-thing-only"
+      }
+     },
+     {
+      "id": "r16",
+      "show": "Group one: a can, a coin. Group two: a ball, a cube, a closed cone.",
+      "a": "has two round ends",
+      "no": {
+       "has a curved surface": "rule-fits-the-other-group",
+       "has a flat surface": "rule-fits-the-other-group"
+      }
+     },
+     {
+      "id": "r17",
+      "show": "Group one: a coin, a can. Group two: a closed cone, a shoe box.",
+      "a": "has two round ends",
+      "no": {
+       "has a flat surface": "rule-fits-the-other-group",
+       "holds a book flat": "rule-fits-the-other-group"
+      }
+     },
+     {
+      "id": "r18",
+      "show": "Group one: a can, a coin. Group two: a closed cone, a marble.",
+      "a": "has two round ends",
+      "no": {
+       "has a curved surface": "rule-fits-the-other-group",
+       "has a flat surface": "rule-fits-the-other-group"
+      }
+     },
+     {
+      "id": "r19",
+      "show": "Group one: a cube, a cube-shaped block. Group two: a shoe box, a brick.",
+      "a": "all its faces are squares",
+      "no": {
+       "has only flat surfaces": "rule-fits-the-other-group",
+       "holds a book flat": "rule-fits-the-other-group"
+      }
+     },
+     {
+      "id": "r20",
+      "show": "Group one: a cube-shaped block, a cube. Group two: a brick, a can.",
+      "a": "all its faces are squares",
+      "no": {
+       "has a flat surface": "rule-fits-the-other-group",
+       "holds a book flat": "rule-fits-the-other-group"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "draw-the-way-it-will-go",
+   "can": "path",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "solid": "a ball",
+      "start": "set it on the floor",
+      "ans": "straight ahead, whichever way you push: it is curved the same all over"
+     },
+     {
+      "solid": "a full can, unopened",
+      "start": "lay it on its side; you will push the long side",
+      "ans": "straight, forward or back only: it is curved one way and straight the other"
+     },
+     {
+      "solid": "a closed paper cone: you roll stiff paper to a point, tape the seam flat, cut the wide end level, tape a paper circle over it",
+      "start": "lay it on its side; you will push the wide end",
+      "ans": "round in a curve, with its point near the middle: the wide end has farther to go than the point"
+     },
+     {
+      "solid": "a closed cereal box",
+      "start": "lay it flat",
+      "ans": "it slides a little or stays; it does not roll: it touches the floor with a flat face"
+     }
+    ]
+   },
+   "materials": "{solid} | a smooth, level floor | a paper strip or a finger to show the way",
+   "setup": "{start}",
+   "ask": "ask: if I push it gently, which way will it go? show me the path with your finger | push | ask: why did it go like that? | answer: {ans}",
+   "watch": [
+    {
+     "see": "shows the path first and names the surface as the reason",
+     "means": "may use the shape to foretell",
+     "next": "ask: what would you change to make it go another way?"
+    },
+    {
+     "see": "is right, says: because it always does",
+     "means": "has seen it before",
+     "next": "ask: which part touches the floor?"
+    },
+    {
+     "see": "is surprised",
+     "means": "that is what the test is for",
+     "next": "do it again, look at the part that touches the floor"
+    },
+    {
+     "see": "pushes hard",
+     "means": "then almost anything moves or tips",
+     "next": "ask for a push as light as a breath"
+    }
+   ],
+   "safety": "clear the floor; roll low, away from people | full cans are heavy: mind toes"
+  },
+  {
+   "id": "two-circles-for-solids",
+   "can": "both",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "it can roll",
+      "b": "a book can lie flat on it",
+      "both": "the can",
+      "onlya": "the ball, the cone",
+      "onlyb": "the box, the block"
+     },
+     {
+      "a": "it has a flat surface",
+      "b": "it has a curved surface",
+      "both": "the can, the cone",
+      "onlya": "the box, the block",
+      "onlyb": "the ball"
+     },
+     {
+      "a": "it can roll",
+      "b": "it can stand still on a flat end",
+      "both": "the can, the cone",
+      "onlya": "the ball",
+      "onlyb": "the box, the block"
+     }
+    ]
+   },
+   "materials": "a ball | a full can, unopened | a closed cereal box | a cube-shaped block | a closed paper cone: you roll stiff paper to a point, tape the seam flat, cut the wide end level, tape a paper circle over it | two big sheets of paper that overlap",
+   "setup": "write on one sheet: {a}; on the other: {b} | solids in a row beside them",
+   "ask": "child tries each solid, then puts it on one sheet, on the overlap, or beside the sheets | ask: could it go anywhere else as well? | answer: overlap: {both}; only {a}: {onlya}; only {b}: {onlyb}",
+   "watch": [
+    {
+     "see": "tests each one for both rules",
+     "means": "may see that a solid can fit two groups",
+     "next": "ask: what else at home belongs in the overlap?"
+    },
+    {
+     "see": "gives each solid one place and stops",
+     "means": "may think that one group is all it can have",
+     "next": "ask: does it fit the other rule too? try it"
+    },
+    {
+     "see": "changes the answer when the can is laid down",
+     "means": "may think that turning changes the shape",
+     "next": "ask: did the can change, or only the way it lies?"
+    },
+    {
+     "see": "the cone causes an argument",
+     "means": "it is the hardest one",
+     "next": "try it both ways up, go by what happens"
+    }
+   ],
+   "safety": "full cans are heavy: mind toes | clear floor for rolling | small blocks: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "what-will-this-one-do",
+   "can": "new",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a full roll of toilet paper",
+      "ans": "on its side it rolls, on its end it carries a book: like a can with a hole through it"
+     },
+     {
+      "thing": "a hardcover book",
+      "ans": "does not roll, and carries another book well: like a thin box"
+     },
+     {
+      "thing": "a hard-boiled egg in its shell",
+      "ans": "rolls in a curve, since one end is fatter; no book lies flat on it by itself"
+     },
+     {
+      "thing": "a pencil with six flat sides",
+      "ans": "tips over from side to side when pushed: almost a roll; a book lies on it but wobbles, since it is so thin"
+     },
+     {
+      "thing": "an orange",
+      "ans": "rolls, a little unevenly; a book will not stay flat on it"
+     }
+    ]
+   },
+   "materials": "{thing} | a smooth, level floor | a thin book",
+   "setup": "{thing} on the floor, not touched yet",
+   "ask": "ask: will it roll? could a book lie flat on top of it? look and say why, before you try | then try both | answer: {ans}",
+   "watch": [
+    {
+     "see": "points to a surface as the reason",
+     "means": "may use what is known on something new",
+     "next": "ask your child to pick the next thing to foretell"
+    },
+    {
+     "see": "guesses, then tries",
+     "means": "fine as a start",
+     "next": "ask: which part made it do that?"
+    },
+    {
+     "see": "says it is like a can, or like a box",
+     "means": "a very good way to think",
+     "next": "ask: what is the same? what is different?"
+    },
+    {
+     "see": "it does something else than the answer says",
+     "means": "real things vary: a dent or a soft floor is enough",
+     "next": "look together for the reason"
+    }
+   ],
+   "safety": "roll things on the floor, not on a table edge | put pencils and food away after"
+  }
+ ],
+ "left_out": {
+  "counting faces, edges and corners": "3d-shapes-attributes",
+  "how many faces or edges a can has": "books count this in different ways, so no question asks it"
+ },
+ "sources": [
+  "https://www.themathdoctors.org/?p=1801"
+ ],
+ "lines": {
+  "surf": "What kind of surface does it have?",
+  "surf.flat": "every part of its outside is flat",
+  "surf.curved": "there is no flat place anywhere on it",
+  "surf.both": "it has a flat place to stand on, and a curved part as well",
+  "rule.r1": "What is the rule for group one?",
+  "rule.r1.why": "each thing in group one has a curved surface; nothing in group two has",
+  "rule.r2": "What is the rule for group one?",
+  "rule.r2.why": "each thing in group one has a curved surface; nothing in group two has",
+  "rule.r3": "What is the rule for group one?",
+  "rule.r3.why": "each thing in group one has a curved surface; nothing in group two has",
+  "rule.r4": "What is the rule for group one?",
+  "rule.r4.why": "each thing in group one has a flat surface; nothing in group two has",
+  "rule.r5": "What is the rule for group one?",
+  "rule.r5.why": "each thing in group one has a flat surface; nothing in group two has",
+  "rule.r6": "What is the rule for group one?",
+  "rule.r6.why": "each thing in group one has a flat surface; nothing in group two has",
+  "rule.r7": "What is the rule for group one?",
+  "rule.r7.why": "group one has nothing but flat surfaces; each thing in group two has a curved one",
+  "rule.r8": "What is the rule for group one?",
+  "rule.r8.why": "group one has nothing but flat surfaces; each thing in group two has a curved one",
+  "rule.r9": "What is the rule for group one?",
+  "rule.r9.why": "group one has nothing but flat surfaces; each thing in group two has a curved one",
+  "rule.r10": "What is the rule for group one?",
+  "rule.r10.why": "nothing in group one has a flat surface; each thing in group two has one",
+  "rule.r11": "What is the rule for group one?",
+  "rule.r11.why": "nothing in group one has a flat surface; each thing in group two has one",
+  "rule.r12": "What is the rule for group one?",
+  "rule.r12.why": "nothing in group one has a flat surface; each thing in group two has one",
+  "rule.r13": "What is the rule for group one?",
+  "rule.r13.why": "each thing in group one has a flat top when it stands; in group two the top is a point or curved",
+  "rule.r14": "What is the rule for group one?",
+  "rule.r14.why": "each thing in group one has a flat top when it stands; in group two the top is a point or curved",
+  "rule.r15": "What is the rule for group one?",
+  "rule.r15.why": "each thing in group one has a flat top when it stands; in group two the top is a point or curved",
+  "rule.r16": "What is the rule for group one?",
+  "rule.r16.why": "each thing in group one has two flat round ends; nothing in group two has",
+  "rule.r17": "What is the rule for group one?",
+  "rule.r17.why": "each thing in group one has two flat round ends; nothing in group two has",
+  "rule.r18": "What is the rule for group one?",
+  "rule.r18.why": "each thing in group one has two flat round ends; nothing in group two has",
+  "rule.r19": "What is the rule for group one?",
+  "rule.r19.why": "on each thing in group one all the faces are squares; in group two they are not",
+  "rule.r20": "What is the rule for group one?",
+  "rule.r20.why": "on each thing in group one all the faces are squares; in group two they are not"
+ }
+}

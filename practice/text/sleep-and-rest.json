@@ -1,0 +1,170 @@
+{
+ "title": "Sleep and rest",
+ "intro": "In sleep the body and brain rest and do quiet work: the heart beats, breathing goes on and the brain is busy, sometimes with dreams. A tired child may look sleepy, cross, clumsy or wild, and rest without sleep helps too, since nobody can fall asleep on command.",
+ "errors": {},
+ "tasks": {
+  "put-bear-to-bed": {
+   "title": "Put Bear to bed",
+   "materials": "A soft toy as Bear, a cloth as a blanket and your own bedtime things.",
+   "setup": "{start}. Today {who}.",
+   "say": "\"What comes next for Bear? And then?\" There is no single right order. What counts is that it is like your evenings. End with a last goodnight.",
+   "watch": [
+    {
+     "see": "Goes through steps like your own.",
+     "means": "Your child may know the evening well.",
+     "next": "Let your child lead their own bedtime the same way."
+    },
+    {
+     "see": "Knows single steps, mixed up.",
+     "means": "Your child may know the parts, not yet the order.",
+     "next": "Say, \"First ... then ...\" Use the same order each night."
+    },
+    {
+     "see": "Bear gets up again and again.",
+     "means": "Your child may be playing their own evening.",
+     "next": "Give Bear one last wish, then say goodnight. Try it with your child too."
+    },
+    {
+     "see": "Has only one step.",
+     "means": "Perhaps evenings differ.",
+     "next": "Choose three steps to do every night, such as brush, book, bed."
+    }
+   ],
+   "safety": "Play with toy bedding. A baby's crib stays empty of toys and blankets."
+  },
+  "too-bright-too-loud": {
+   "title": "Too bright, too loud",
+   "materials": "A toy as Pip, and what the story needs: a lamp, a phone, quiet music turned up a little, or some blocks.",
+   "setup": "Say, \"It is night in the story.\" Lay Pip down. Then act this out: {trouble}. Pip cannot get to sleep.",
+   "say": "\"What is keeping Pip awake? What can we do?\" Your child changes it or tells you. A likely answer is to {help}.",
+   "watch": [
+    {
+     "see": "Finds it and changes it.",
+     "means": "Your child links the room to sleep.",
+     "next": "Look round your own bedroom together. Is there anything to change?"
+    },
+    {
+     "see": "Finds another way, such as covering Pip's eyes, moving Pip or turning the phone over.",
+     "means": "That works too.",
+     "next": "Let Pip try it. Keep cloth off Pip's face, as for a real child."
+    },
+    {
+     "see": "Tells Pip to shut its eyes.",
+     "means": "Your child may think sleep is only a matter of trying.",
+     "next": "Say, \"Pip tries. It is still hard. Look around Pip.\""
+    },
+    {
+     "see": "Says Pip is not tired.",
+     "means": "That could be.",
+     "next": "Say, \"That happens. Pip can rest and look at a book.\""
+    },
+    {
+     "see": "Wants to be Pip.",
+     "means": "That is good.",
+     "next": "Change places. Your child lies down, and you find the trouble."
+    }
+   ],
+   "safety": "You handle plugs, lamps and cords. Never put a cloth over a lamp.",
+   "values": {
+    "a bright lamp shines in its eyes": "a bright lamp shines in Pip's eyes"
+   }
+  },
+  "still-working": {
+   "title": "Still working",
+   "materials": "Nothing. A heartbeat is hard to feel by hand, so an ear on your chest works best.",
+   "setup": "Lie down together {time}. Listen for {part}.",
+   "say": "\"Let's be quiet for ten breaths.\" Ask, \"What is still going, though we lie still?\" Then say, \"Pip thinks bodies switch off at night. What would you tell Pip?\" For you to know: the heart beats and breathing goes on. The brain works and may dream. The body rests, grows and mends.",
+   "watch": [
+    {
+     "see": "Says something goes on in sleep.",
+     "means": "Your child sees that sleep is not switched off.",
+     "next": "Ask, \"What else might your body do at night?\""
+    },
+    {
+     "see": "Says nothing happens.",
+     "means": "It does look that way.",
+     "next": "Say, \"Last night you were asleep. You were still breathing.\""
+    },
+    {
+     "see": "Talks about dreams.",
+     "means": "That is a good example.",
+     "next": "Listen. The brain was busy."
+    },
+    {
+     "see": "Asks, \"Could it stop?\"",
+     "means": "This is a real worry.",
+     "next": "Say calmly, \"Your heart and breath go on while you sleep. They do it by themselves. I am near.\""
+    }
+   ],
+   "safety": "Never say that dying is like going to sleep. It can make sleep frightening."
+  },
+  "is-pip-tired": {
+   "title": "Is Pip tired?",
+   "materials": "A toy as Pip.",
+   "setup": "Say, \"It is late in the day.\" Then act this out: Pip {sign}.",
+   "say": "\"What might be going on with Pip? What could help?\" For you to know, Pip may be tired. It could also be this: {other}. Then ask, \"How could we find out?\"",
+   "watch": [
+    {
+     "see": "Says Pip may be tired and offers rest.",
+     "means": "Your child reads the sign.",
+     "next": "Ask, \"What does Pip like when tired?\""
+    },
+    {
+     "see": "Says Pip is naughty.",
+     "means": "Your child sees what Pip does, not why.",
+     "next": "Say, \"Maybe Pip is worn out. What then?\""
+    },
+    {
+     "see": "Has another reason that fits.",
+     "means": "That is a good thought.",
+     "next": "Say, \"Could be. How can we find out?\""
+    },
+    {
+     "see": "Says, \"I am not tired.\"",
+     "means": "Your child has heard that question before.",
+     "next": "Say, \"This is about Pip.\""
+    }
+   ],
+   "values": {
+    "has something in its eye": "Pip has something in its eye",
+    "hungry, or really wanted it whole": "Pip is hungry, or really wanted it whole",
+    "full of fun, or needs to move": "Pip is full of fun, or needs to move",
+    "bored, or feeling ill": "Pip is bored, or feeling ill"
+   }
+  },
+  "one-song-rest": {
+   "title": "One-song rest",
+   "materials": "Nothing.",
+   "setup": "Lie down together {place} for about as long as one song. Nobody has to sleep.",
+   "say": "\"Let's rest. Now {way}.\" Afterward ask, \"How was that?\" Any answer is fine.",
+   "watch": [
+    {
+     "see": "Lies still for a bit.",
+     "means": "Your child found some rest.",
+     "next": "Try the same time tomorrow."
+    },
+    {
+     "see": "Wriggles or talks.",
+     "means": "Resting is hard on some days.",
+     "next": "Make it half as long. Rub your child's back if they like."
+    },
+    {
+     "see": "Falls asleep.",
+     "means": "Your child was tired.",
+     "next": "Let your child sleep if the time suits."
+    },
+    {
+     "see": "Gets up.",
+     "means": "That is enough for today.",
+     "next": "Indoors, stay lying a little longer. Outside, get up too."
+    },
+    {
+     "see": "Snores loudly on most nights, gasps or stops breathing in sleep, or is worn out by day.",
+     "means": "This can have a cause a doctor can treat.",
+     "next": "Talk to your child's doctor."
+    }
+   ],
+   "safety": "Outside, choose full shade, never look at the sun and keep your child beside you. Never leave a baby asleep on a sofa or armchair."
+  }
+ }
+}

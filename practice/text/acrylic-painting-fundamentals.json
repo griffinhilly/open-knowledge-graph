@@ -1,0 +1,167 @@
+{
+ "title": "Painting with acrylics",
+ "intro": "Your child is learning how acrylic paint behaves: it mixes with water while wet and dries into a film of plastic that water no longer dissolves. On dry paint a pale color can go over a dark one.",
+ "errors": {
+  "thinks-water-wakes-it": {
+   "means": "Your child may be thinking of school paint, which water loosens again.",
+   "next": "Rub a dry dot of each with a wet brush."
+  },
+  "treats-it-like-watercolor": {
+   "means": "Your child may know the rule for see-through paint.",
+   "next": "Try one white dab on a dry dark patch."
+  },
+  "forgets-how-fast-it-dries": {
+   "means": "Your child may not be reckoning with drying.",
+   "next": "Touch the edge of a patch after five minutes."
+  },
+  "forgets-to-wait": {
+   "means": "Your child may see drying time as lost time.",
+   "next": "Work on another corner until the first is dry."
+  },
+  "mixes-up-thick-and-thin": {
+   "means": "Your child may not link water to the strength of the color.",
+   "next": "Brush a watery stroke and a thick stroke side by side."
+  },
+  "does-not-know-it-yet": {
+   "means": "It may be a guess.",
+   "next": "Do the matching test with real paint."
+  }
+ },
+ "tasks": {
+  "what-dry-paint-does": {
+   "title": "What dry paint does",
+   "about": "This checks whether your child can tell what acrylic does when wet, dry, thick or thin."
+  },
+  "how-many-coats": {
+   "title": "How many coats?",
+   "materials": "You need acrylic paint for children in {dark} and {pale}, thick paper, a flat brush, water, a cloth and a clock.",
+   "setup": "Your child paints four bars of {dark} and lets them dry until they no longer feel cool or sticky.",
+   "say": "Say, \"We paint {pale} over it. The first bar stays as it is. How many coats until the dark is gone?\" Your child marks a guess. Paint one thin coat on bars 2, 3 and 4. Let it dry. Add one more on 3 and 4, let it dry, and add one more on 4. Compare. Good to know: {tip}. Ask, \"Where in a picture would you want the dark to show through a little?\"",
+   "watch": [
+    {
+     "see": "Waits for each coat and finds the number.",
+     "means": "Your child sees that covering takes layers.",
+     "next": "Ask, \"Would thicker paint need fewer coats?\" Test it on the back."
+    },
+    {
+     "see": "Goes on while it is wet, and the colors mix.",
+     "means": "Your child may not have waited long enough.",
+     "next": "Touch the edge, not the middle. Sticky means wait."
+    },
+    {
+     "see": "Covers it after one coat.",
+     "means": "The paint is thick or strong.",
+     "next": "Thin it with a little water and try again."
+    },
+    {
+     "see": "Still sees the dark after three coats.",
+     "means": "This color hides little.",
+     "next": "If it is not white already, mix in some white or put a coat of white under it."
+    }
+   ],
+   "safety": "Use paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label. It is not for eating. Cover cuts first. The brush never goes in the mouth, and nobody shapes its tip with the lips. Put paint water in a wide, marked jar that is no drinking cup. Food and drinks stay off the table. Pour the water away right after. Wear an old shirt: dried acrylic does not wash out. Keep the window open. Wash hands and brushes with water before the paint dries."
+  },
+  "which-dot-wakes-up": {
+   "title": "Which dot wakes up?",
+   "materials": "You need one color of acrylic paint for children, another color of {other}, thick paper, a soft brush, water and a white tissue.",
+   "setup": "Make one spot of each on the paper. Leave them for a few hours.",
+   "say": "Say, \"Both are dry. Now each gets ten soft strokes with a wet brush. Which one will move?\" Your child bets, strokes, then dabs with the white tissue. Good to know: {tip}. Ask, \"What does that mean for a brush you forget to rinse? For a spot on a shirt? For painting one layer over another?\"",
+   "watch": [
+    {
+     "see": "Says that acrylic turned into something new when it dried.",
+     "means": "Your child has the main idea.",
+     "next": "Ask, \"Which paint would you take for a picture that hangs in a damp place?\""
+    },
+    {
+     "see": "Says that both were mixed with water, so both must come off.",
+     "means": "That is a sensible first idea.",
+     "next": "Let the tissue decide, and ask, \"What changed while it dried?\""
+    },
+    {
+     "see": "Sees the acrylic come off too.",
+     "means": "It was not dry through, or it was very watery.",
+     "next": "Wait until tomorrow and stroke again."
+    }
+   ],
+   "safety": "Use paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label. It is not for eating. Cover cuts first. The brush never goes in the mouth, and nobody shapes its tip with the lips. Put paint water in a wide, marked jar that is no drinking cup. Food and drinks stay off the table. Pour the water away right after. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Wash hands after."
+  },
+  "blend-before-it-sets": {
+   "title": "Blend before it sets",
+   "materials": "You need acrylic paint for children in {a} and {b}, thick paper, two brushes, water and a plate for mixing.",
+   "setup": "Your child makes two pairs of patches. First {a} and {b} touch and are blended at once. Then do the same again, but wait fifteen minutes before blending.",
+   "say": "First ask, \"Which one will blend better?\" Your child does both and compares the edges. Say, \"The second one has a hard edge. Mend it!\" One way to try is this: {fix}. Ask, \"What would you do on a big sky?\"",
+   "watch": [
+    {
+     "see": "Gets a soft first edge and a hard second one.",
+     "means": "That is the usual result.",
+     "next": "Ask, \"How many minutes do you have?\" Find out with a third pair."
+    },
+    {
+     "see": "Blends both well.",
+     "means": "The paint is thick, wet or slow to dry.",
+     "next": "Wait longer, or spread it thinner."
+    },
+    {
+     "see": "Blends so long that the color gets patchy.",
+     "means": "The paint began to dry under the brush.",
+     "next": "Say, \"A few strokes, then hands off.\""
+    },
+    {
+     "see": "Finds another way to mend it.",
+     "means": "Your child is thinking like a painter.",
+     "next": "Write it on the sheet beside the patch."
+    }
+   ],
+   "safety": "Use paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label. It is not for eating. Cover cuts first. The brush never goes in the mouth, and nobody shapes its tip with the lips. Put paint water in a wide, marked jar that is no drinking cup. Food and drinks stay off the table. Pour the water away right after. Wear an old shirt: dried acrylic does not wash out. Wash hands after."
+  },
+  "wet-beside-dry": {
+   "title": "Wet beside dry",
+   "materials": "You need acrylic paint for children, a small jar with a lid, white paper and a brush.",
+   "setup": "Your child mixes {mix}, enough for two patches. They paint one patch and let it dry. The rest waits in the closed jar.",
+   "say": "Then paint a second patch from the jar, touching the first. Ask at once, \"Is there a difference between wet and dry? Which one is darker?\" Write it down with the name of the paint. Ask, \"If you want to match something exactly, what will you do next time?\" Many acrylics dry a bit darker, dark colors most. Some makers have changed the binder, and then you see almost nothing.",
+   "watch": [
+    {
+     "see": "Sees that the dry one is darker.",
+     "means": "That is the usual result.",
+     "next": "Ask, \"So how should the wet mix look?\" It should be a little lighter than the goal."
+    },
+    {
+     "see": "Sees no difference.",
+     "means": "That may be true for this paint.",
+     "next": "Write that down. Try a pale mix too."
+    },
+    {
+     "see": "Sees only that wet paint shines.",
+     "means": "Shine changes the look as well.",
+     "next": "Tilt the paper until the shine is gone, then compare."
+    },
+    {
+     "see": "Wants to correct the first patch at once.",
+     "means": "Your child may be judging wet paint.",
+     "next": "Say, \"Judge it when both are dry.\""
+    }
+   ],
+   "safety": "Use paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label. It is not for eating. Cover cuts first. The brush never goes in the mouth, and nobody shapes its tip with the lips. Put paint water in a wide, marked jar that is no drinking cup. Food and drinks stay off the table. Pour the water away right after. The lid is a small piece and a choking risk for a child under 3 or one who mouths things. Wash hands after."
+  }
+ },
+ "lines": {
+  "acrylic.brush": "What do you find? Tap one. Then tap the check mark.",
+  "acrylic.brush.why": "As the water leaves, acrylic turns into a plastic film. Water no longer dissolves it, so rinse brushes before they dry.",
+  "acrylic.over": "What can you do with acrylic? Tap one. Then tap the check mark.",
+  "acrylic.over.why": "Thick white acrylic hides what is under it once that is dry. One coat may still let some blue through.",
+  "acrylic.edge": "What happens? Tap one. Then tap the check mark.",
+  "acrylic.edge.why": "A thin layer of acrylic dries within minutes. Blend while both are wet.",
+  "acrylic.mud": "What do you get? Tap one. Then tap the check mark.",
+  "acrylic.mud.why": "Wet paints mix. Let the blue dry first if you want clean yellow.",
+  "acrylic.darker": "Why? Tap one. Then tap the check mark.",
+  "acrylic.darker.why": "In many acrylics the wet binder, the glue that holds the color, is a bit white. Wet paint looks paler, and it dries see-through.",
+  "acrylic.thin": "How does it look when dry? Tap one. Then tap the check mark.",
+  "acrylic.thin.why": "Much water means little color on each spot, so the paper shows through.",
+  "acrylic.ridge": "How should you put it on? Tap one. Then tap the check mark.",
+  "acrylic.ridge.why": "Thick paint keeps its shape when it dries. Watery paint runs flat.",
+  "acrylic.shirt": "When is the best time to wash it? Tap one. Then tap the check mark.",
+  "acrylic.shirt.why": "Wet acrylic washes out with water. Dry acrylic is plastic and stays.",
+  "acrylic.yellow": "What helps most? Tap one. Then tap the check mark.",
+  "acrylic.yellow.why": "Some colors, many yellows among them, hide less than others. More coats cover more, each on a dry one."
+ }
+}

@@ -22,12 +22,25 @@ status: validated
 Perimeter is the distance around a shape. For rectangles and squares, it's the sum of all side lengths. A rectangle with sides 3 and 5 has perimeter 3 + 5 + 3 + 5 = 16 units. For a square, perimeter = 4 × side length.
 
 ## How It's Best Learned
-Draw a 5-by-3 rectangle on grid paper and have learners trace its edge, writing each side as they pass it: 5 + 3 + 5 + 3 = 16 units. Then shade the 15 squares inside to contrast area with perimeter. After several rectangles, ask them to notice each side length appears twice, which leads to 2 × (length + width), and 4 × side for squares.
+You need squared paper, a pencil, a ruler, string and a square piece of paper. String never goes around a neck, and put it away after. Use blunt scissors, sitting down.
+
+Draw a rectangle 5 by 3 on the lines. Go around the edge with a finger and write each side: 5 + 3 + 5 + 3 = 16. Each length came twice, so 2 × (5 + 3) = 16 as well. Show on the drawing why.
+
+A square with side 6 has four equal sides, so the way around is 4 × 6 = 24. A triangle with 3 equal sides of 6 works the same way, with 3 × 6.
+
+Now go backward. A string of 24 cm goes around a square, so each side is 24 ÷ 4 = 6 cm.
+
+Push two squares of side 5 together. The way around is 30, not 40, because the two sides that touch are inside now. Cut a paper square of side 8 into two equal rectangles. Is the way around one of them half of 32? Measure it: it is 24.
+
+If you are stuck, put a finger on a corner, go around until you are back there, and say every length aloud.
 
 ## Common Misconceptions
-- The perimeter of a rectangle is length + width. (That adds only two of the four sides. A 5-by-3 rectangle has perimeter 5 + 3 + 5 + 3 = 16.)
-- To find perimeter, multiply length by width. (Length × width gives the area, in square units. Perimeter adds the side lengths and is measured in units of length.)
-- On grid paper, the perimeter is the number of squares along the edge. (Count the unit lengths on the edge instead. A 5-by-3 rectangle has 12 squares touching its edge but a perimeter of 16, because each corner square has two outside edges.)
+- You think length plus width is enough. That is halfway around; a 5 by 3 rectangle has 16 around it, not 8.
+- You multiply length by width. That counts the squares inside, while the way around is a length.
+- You count the squares along the edge. A 5 by 3 rectangle has 12 squares at the edge but 16 steps around it, because a corner square has two outside edges.
+- You use 4 times a side for every rectangle. It works only when all four sides are equal.
+- You think two squares pushed together have twice the way around. The two touching sides are inside now.
+- You think half of a square has half the way around. The cut makes a new side.
 
 ## Questions
 
@@ -36,7 +49,7 @@ Draw a 5-by-3 rectangle on grid paper and have learners trace its edge, writing 
   type: multiple-choice
   options:
     - "11 cm — add length and width"
-    - "28 cm — multiply length by width"
+    - "28 cm — multiply the length by the width"
     - "22 cm — add all four sides: 7 + 4 + 7 + 4"
     - "14 cm — double the length only"
   answer: 2
@@ -65,7 +78,7 @@ Draw a 5-by-3 rectangle on grid paper and have learners trace its edge, writing 
 - question: "Why is the formula for the perimeter of a rectangle 2 × length + 2 × width, rather than just length × width?"
   type: short-answer
   answer: "Because perimeter is the sum of all four sides, not a product of two sides. A rectangle has two sides equal to the length and two equal to the width. Adding all four gives length + width + length + width, which is the same as 2 × length + 2 × width. Multiplying length × width gives area — the space inside — which is a completely different measurement."
-  explanation: "The formula 2l + 2w is just a compressed way of adding all four sides of a rectangle: l + w + l + w = 2l + 2w. It's useful because it reduces four additions to two multiplications, but it comes directly from the definition of perimeter. Length × width is the area formula — it counts how many unit squares fit inside. These two formulas answer two completely different geometric questions about the same shape."
+  explanation: "The formula 2l + 2w is just a compressed way of adding all four sides of a rectangle: l + w + l + w = 2l + 2w. It is only a shorter way to write the same sum, and it comes straight from what perimeter means. Length × width is the area formula — it counts how many unit squares fit inside. These two formulas answer two completely different geometric questions about the same shape."
 ```
 
 ## Explainer
@@ -74,6 +87,6 @@ You've already worked with the general idea of perimeter — the total distance 
 
 For a rectangle with length 5 and width 3, the four sides are 5, 3, 5, and 3. Adding them: 5 + 3 + 5 + 3 = 16. Notice you're adding each dimension exactly twice. That pattern leads to a shortcut: **perimeter of a rectangle = 2 × length + 2 × width**, or equivalently 2 × (length + width). Both expressions are just compressed ways of adding all four sides. Use whichever feels more natural — they always give the same result.
 
-A square is a rectangle where all four sides are equal. If one side is 6 units, perimeter = 6 + 6 + 6 + 6 = 24, or faster: **4 × side length**. This formula isn't a rule to memorize blindly — it falls directly out of the fact that you're adding the same number four times, which is what multiplication means. You already know multiplication, so a formula that replaces four additions with one multiplication is just efficiency.
+A square is a rectangle where all four sides are equal. If one side is 6 units, perimeter = 6 + 6 + 6 + 6 = 24, or faster: **4 × side length**. This formula isn't a rule to memorize blindly — it falls directly out of the fact that you're adding the same number four times, which is what multiplication means. You already know multiplication, so one multiplication in place of adding four equal numbers just saves work.
 
 An important distinction to keep clear: perimeter is a **linear measurement** — it's a distance, measured in units like centimeters or feet. Area, which you'll study soon, measures how much space is enclosed inside a shape — and uses square units. The perimeter of a room is how much baseboard trim you'd need along the walls; the area is how much flooring you'd need to cover the floor. Two different questions, two different measurements, both about the same shape. Keeping this distinction sharp now will prevent a very common confusion that trips students up for years.

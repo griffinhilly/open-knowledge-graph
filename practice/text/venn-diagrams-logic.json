@@ -1,0 +1,181 @@
+{
+ "title": "Venn diagrams (two circles)",
+ "intro": "Your child is learning to sort by two rules with two circles that overlap. They make four places: left only, both, right only and outside.",
+ "errors": {
+  "stops-after-one-rule": {
+   "means": "Your child may stop after the first rule that fits.",
+   "next": "Ask both questions each time: \"Does it fit the left rule? The right one?\""
+  },
+  "middle-too-soon": {
+   "means": "Your child may think the middle is for things that partly fit.",
+   "next": "Point to the middle and ask, \"Is it in the left circle? In the right one too?\" Then both rules must fit."
+  },
+  "one-rule-is-enough": {
+   "means": "Your child may think that a thing needs both rules to get in.",
+   "next": "Ask, \"Which rule does it fit?\" Then it belongs in that circle."
+  },
+  "forgets-the-outside": {
+   "means": "Your child may think that everything must go in a circle.",
+   "next": "Ask both questions. Two times no means outside."
+  },
+  "wrong-circle": {
+   "means": "Your child may have lost track of which rule is which.",
+   "next": "Say the two rules aloud and point."
+  },
+  "leaves-out-the-middle": {
+   "means": "Your child may think that the middle is a group apart.",
+   "next": "Trace the whole circle with a finger, the middle too."
+  },
+  "counts-the-middle-wrongly": {
+   "means": "Your child may be adding up numbers without looking at the places.",
+   "next": "Put a finger on each place that the question asks about."
+  },
+  "reads-more-than-it-shows": {
+   "means": "Your child may read the picture and not the rules.",
+   "next": "Ask, \"What do the two rules say?\" The picture knows no more."
+  },
+  "shares-something": {
+   "means": "Your child may take the middle for what things share.",
+   "next": "Take one thing at a time and ask, \"Does it fit both rules?\""
+  }
+ },
+ "tasks": {
+  "where-does-the-word-go": {
+   "title": "Where does it go?",
+   "about": "This checks whether your child can put a thing in the right one of four places."
+  },
+  "what-does-it-say": {
+   "title": "What do the circles say?",
+   "about": "This checks whether your child can read and count what a diagram shows."
+  },
+  "two-circles-on-the-table": {
+   "title": "Two circles on the table",
+   "materials": "You need the largest paper you have, or two sheets taped together, a pencil and {m}.",
+   "setup": "Draw two large circles that overlap. Write a rule beside each. Left: {l}. Right: {r}.",
+   "say": "Say, \"Ask two questions of each thing. Does it fit the left rule? Does it fit the right rule?\" Your child puts it down or, if it is too large, writes its name in the place. At the end ask, \"Is any place empty? Could you find something for it?\"",
+   "watch": [
+    {
+     "see": "Asks both questions, then places it.",
+     "means": "Your child may see the four places.",
+     "next": "Ask, \"What would you have to change on this thing to move it to the middle?\""
+    },
+    {
+     "see": "Puts things that fit no rule beside the paper and says so.",
+     "means": "That is right: outside is a place of the diagram.",
+     "next": "Draw a frame around both circles so that outside is seen as a place."
+    },
+    {
+     "see": "Puts everything in one circle or the other.",
+     "means": "Your child may stop after the first rule that fits.",
+     "next": "Take one from a circle and ask, \"Does it fit the other rule too?\""
+    },
+    {
+     "see": "Is not sure whether something fits, such as a tiny red dot.",
+     "means": "It is a good question about the rule.",
+     "next": "Make the rule sharper together, then use it for all."
+    }
+   ],
+   "safety": "Cans are heavy: keep them away from the edge of the table. Small things are a choking risk for a child under 3 or one who mouths things."
+  },
+  "guess-my-two-rules": {
+   "title": "Guess my two rules",
+   "materials": "You need paper and a pencil.",
+   "setup": "Draw two circles that overlap, with no rules. Write inside them. Left only: {l}. Middle: {b}. Right only: {r}. Outside: {o}.",
+   "say": "Ask, \"What is the rule for each circle?\" Say, \"The middle must fit both, and what is outside must fit neither.\" Ways that work: {a}. Then your child makes one for you.",
+   "watch": [
+    {
+     "see": "Tests a rule on all four places.",
+     "means": "Your child may see that a rule must also keep things out.",
+     "next": "Ask, \"Can you name one more thing for each place?\""
+    },
+    {
+     "see": "Finds a rule for the left-only things and forgets the middle.",
+     "means": "Your child may not see the middle as part of the circle.",
+     "next": "Trace the whole left circle. These must fit as well."
+    },
+    {
+     "see": "Finds another rule that fits.",
+     "means": "It counts if it fits all four places.",
+     "next": "Ask, \"What could I add so that only one of our rules still fits?\""
+    },
+    {
+     "see": "Says there is no rule.",
+     "means": "It may be too many things at once.",
+     "next": "Start with the middle and ask, \"What is true of it?\" Then test that on the left."
+    }
+   ],
+   "values": {
+    "left: even numbers; right: numbers in the count by fives": "left, even numbers, and right, numbers in the count by fives",
+    "left: has fur; right: can fly": "left, has fur, and right, can fly",
+    "all of them but the chair and the lamp can carry people from place to place; left: has wheels; right: gets people there with no motor (a plain bicycle)": "all of them but the chair and the lamp can carry people from place to place, so left is \"has wheels\" and right is \"gets people there with no motor\", as a plain bicycle does",
+    "left: has 31 days; right: starts with J": "left, has 31 days, and right, starts with J"
+   }
+  },
+  "which-place-stays-empty": {
+   "title": "The empty place",
+   "materials": "You need paper and a pencil.",
+   "setup": "Draw two circles that overlap. Left: {l}. Right: {r}.",
+   "say": "Ask, \"Can you find one for each of the four places? Is there a place that must stay empty? How can you be sure?\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Says why nothing can go there.",
+     "means": "Your child may reason from the rules, not from having looked long enough.",
+     "next": "Ask, \"Can you make two rules of your own that leave the middle empty?\""
+    },
+    {
+     "see": "Says it is empty because nothing was found.",
+     "means": "Not found yet and cannot be are two things.",
+     "next": "Ask, \"What would it have to be like?\""
+    },
+    {
+     "see": "Says the drawing is wrong.",
+     "means": "It is a fair thought. Some people would draw the circles in another way here.",
+     "next": "Ask, \"How would you draw it so that no empty place is left?\""
+    },
+    {
+     "see": "Fills every place.",
+     "means": "Check each one against both rules.",
+     "next": "Read the two rules aloud for the one you doubt."
+    }
+   ],
+   "values": {
+    "the middle, and for whole numbers also the outside: each is even or odd, never both": "the middle stays empty, and for whole numbers the outside too, since each is even or odd, never both",
+    "left only: every triangle has straight sides, so all of them are in the middle": "left only stays empty, since every triangle has straight sides, so all of them are in the middle",
+    "left only: every dog is an animal, so all dogs are in the middle": "left only stays empty, since every dog is an animal, so all dogs are in the middle",
+    "none: March is left only, January and July are in the middle, June is right only, April is outside": "no place must stay empty: March is left only, January and July are in the middle, June is right only and April is outside",
+    "the middle: no number is more than 10 and less than 5; 7 goes outside": "the middle stays empty, since no number is more than 10 and less than 5, and 7 goes outside"
+   }
+  }
+ },
+ "lines": {
+  "two-circles": "Left circle: words that start with S. Right circle: words with four letters. Where does this word go? Tap one. Then tap the check mark.",
+  "two-circles.s": "It starts with s, but it does not have four letters.",
+  "two-circles.both": "It starts with s and it has four letters, so it is in both circles.",
+  "two-circles.four": "It has four letters, but it does not start with s.",
+  "two-circles.out": "It does not start with s and does not have four letters. Outside is a place too.",
+  "read-circles.ana": "What do we know about Ana? Tap one. Then tap the check mark.",
+  "read-circles.ana.why": "The middle lies in both circles, so both rules are true for her.",
+  "read-circles.ben": "What do we know about Ben? Tap one. Then tap the check mark.",
+  "read-circles.ben.why": "He is outside the right circle, so that rule is not true for him.",
+  "read-circles.cleo": "What do we know about Cleo? Tap one. Then tap the check mark.",
+  "read-circles.cleo.why": "The circles ask only about dogs and cats. She may have a rabbit.",
+  "read-circles.dogs": "How many have a dog? Tap one. Then tap the check mark.",
+  "read-circles.dogs.why": "The dog circle holds 4 and the 3 in the middle: 4 + 3 = 7.",
+  "read-circles.skates": "How many have skates? Tap one. Then tap the check mark.",
+  "read-circles.skates.why": "The circle for skates holds 1 and the 2 in the middle: 1 + 2 = 3.",
+  "read-circles.one": "How many play just one of the two? Tap one. Then tap the check mark.",
+  "read-circles.one.why": "Just one means outside the middle: 5 + 3 = 8.",
+  "read-circles.all": "How many people were asked? Tap one. Then tap the check mark.",
+  "read-circles.all.why": "Add all four places: 4 + 3 + 5 + 2 = 14.",
+  "read-circles.size": "What does that tell us? Tap one. Then tap the check mark.",
+  "read-circles.size.why": "A circle may be drawn in any size. Count what is in it.",
+  "read-circles.odd": "Why is the middle empty? Tap one. Then tap the check mark.",
+  "read-circles.odd.why": "The middle is for numbers that fit both rules, and there are none.",
+  "read-circles.squares": "Where does every square go? Tap one. Then tap the check mark.",
+  "read-circles.squares.why": "A square is a square and has four sides, so it fits both rules.",
+  "read-circles.or": "Which places hold things that are red or round, or both? Tap one. Then tap the check mark.",
+  "read-circles.or.why": "Or, meant like this, takes in everything that is inside at least one circle.",
+  "read-circles.birds": "Where do the two birds go? Tap one. Then tap the check mark.",
+  "read-circles.birds.why": "Being alike does not count. Neither bird has fur, so the middle is wrong."
+ }
+}

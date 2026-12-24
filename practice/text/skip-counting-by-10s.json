@@ -1,0 +1,135 @@
+{
+ "title": "Counting by tens",
+ "intro": "Your child is learning that each jump is a full ten, from any number, and that the ones digit stays as it is. After 90 comes 100, then 110.",
+ "errors": {
+  "counts-on-by-one": {
+   "means": "Your child may have dropped the jump and gone back to ones.",
+   "next": "Ask how much it is from each number to the next. Add that again."
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may have lost the way the row runs.",
+   "next": "Ask, \"Do the numbers get larger or smaller?\""
+  },
+  "gives-the-step": {
+   "means": "Your child may have found the rule and stopped there.",
+   "next": "Say, \"That is the rule. Now use it once.\""
+  },
+  "counts-the-coins": {
+   "means": "Your child may be counting each coin as one cent.",
+   "next": "Ask, \"How much is this one coin worth? And these two together?\""
+  },
+  "swaps-dime-and-nickel": {
+   "means": "Your child may be going by size. The dime is smaller and worth more.",
+   "next": "Lay one of each side by side and say both values."
+  },
+  "one-off": {
+   "means": "This may be a slip in counting.",
+   "next": "Go through it once more, slowly."
+  }
+ },
+ "tasks": {
+  "find-the-missing-number": {
+   "title": "Find the missing number",
+   "about": "This checks whether your child can go on by tens, forward and back, from any number, past 100."
+  },
+  "dimes-then-pennies": {
+   "title": "Dimes, then pennies",
+   "about": "This checks whether your child can count dimes by tens and pennies by ones."
+  },
+  "how-many-tens-to-get-there": {
+   "title": "How many tens?",
+   "materials": "Paper and pencil.",
+   "setup": "Write {a} on the left and {b} on the right of a long line.",
+   "say": "Say, \"You stand on {a} and want to get to {b}. Every jump is ten. How many jumps? Guess first, then count them.\" Then ask, \"So how far is it?\" It takes {k} jumps: {c}. That is {m}.",
+   "watch": [
+    {
+     "see": "Puts up one finger for each jump and says {k}.",
+     "means": "Your child may be counting jumps, not numbers.",
+     "next": "Ask, \"How many jumps from {b} back to {a}?\""
+    },
+    {
+     "see": "Says {k1}.",
+     "means": "Your child may have counted the starting number as a jump.",
+     "next": "Draw the first jump and ask, \"Which number does it land on?\""
+    },
+    {
+     "see": "Sees it from the tens, without counting.",
+     "means": "That is right, and a short way.",
+     "next": "Ask, \"How can you tell from the two numbers?\""
+    },
+    {
+     "see": "Says {m} for the number of jumps.",
+     "means": "Your child may be giving the distance, or counting in ones.",
+     "next": "Say, \"That is how far it is. How many tens is that?\""
+    },
+    {
+     "see": "Changes the last digit on the way.",
+     "means": "Your child may not see that a ten leaves the ones alone.",
+     "next": "Write the numbers under one another and ask, \"What stays the same?\""
+    }
+   ]
+  },
+  "where-did-the-tens-go-wrong": {
+   "title": "Where did it go wrong?",
+   "materials": "Paper and pencil.",
+   "setup": "Write {s}.",
+   "say": "Say, \"Someone counted by tens and wrote this. Is every jump a ten? Where does it go wrong? How can you check a jump?\" Answer: {wh}, and {fx}. Mended, it reads {g}.",
+   "watch": [
+    {
+     "see": "Finds the place and says how large the wrong jump was.",
+     "means": "Your child may know what the rule asks.",
+     "next": "Ask, \"Can you write a row with a new mistake for me to find?\""
+    },
+    {
+     "see": "Finds the place but cannot mend it.",
+     "means": "Your child hears that it is wrong.",
+     "next": "Go one ten on from the last right number and ask, \"What do you get?\""
+    },
+    {
+     "see": "Says that the whole row is wrong because it is not 10, 20, 30.",
+     "means": "Your child may think a count by tens must start at 10.",
+     "next": "Check the first jump and ask, \"How much is it?\""
+    },
+    {
+     "see": "Finds nothing wrong.",
+     "means": "Your child may be going by the look of the row.",
+     "next": "Write the size of each jump between the numbers."
+    }
+   ]
+  },
+  "a-count-that-can-stop": {
+   "title": "A count that can stop",
+   "materials": "About 60 to 120 {things}, paper and pencil.",
+   "setup": "Make a big loose pile that nobody has counted.",
+   "say": "Say, \"Count this pile. In the middle I will ask you something, and you must not have to start again. How could you lay them out?\" When a part is done, chat about something else. Ask, \"How many have you counted so far? How do you know?\" Then finish. To check, another person counts the groups and what is left.",
+   "watch": [
+    {
+     "see": "Makes heaps or rows of ten, counts them by tens, then the rest by ones.",
+     "means": "Your child may be using tens to keep hold of a count.",
+     "next": "Ask, \"What if ten more came? And one more?\""
+    },
+    {
+     "see": "Makes fives or twos.",
+     "means": "That is right, and also a good way.",
+     "next": "Ask, \"Can some of them be joined into tens?\""
+    },
+    {
+     "see": "Counts one by one and loses the place.",
+     "means": "A long count is easy to lose.",
+     "next": "Ask, \"What could show you what is already counted?\""
+    },
+    {
+     "see": "Counts the last heap, which is not full, as ten.",
+     "means": "Your child may be counting heaps without looking.",
+     "next": "Count that one by ones."
+    },
+    {
+     "see": "Gets different totals in two counts.",
+     "means": "That happens to everyone.",
+     "next": "Check that each heap has ten."
+    }
+   ],
+   "safety": "These are small objects: a choking risk for a child under 3 or one who mouths things. Beans and seeds in the nose or ear swell when damp: do not poke or rinse, and get medical help at once. Put them away after."
+  }
+ }
+}

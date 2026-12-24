@@ -1,0 +1,270 @@
+{
+ "topic": "instruments-you-shake",
+ "understand": {
+  "how": "some instruments sound when they are shaken: maracas, shakers, bells on a band",
+  "why": "loose pieces move and knock against each other or against the walls",
+  "change": "what is inside, how much, the container and the way you shake all change the sound"
+ },
+ "can": {
+  "control": {
+   "claim": "produce",
+   "does": "shakes in different ways on purpose and stops the sound"
+  },
+  "predict": {
+   "claim": "explain",
+   "does": "says or shows which things will rattle and what is moving"
+  },
+  "match": {
+   "claim": "recognize",
+   "does": "finds two shakers with the same filling by ear"
+  },
+  "change": {
+   "claim": "transfer",
+   "does": "changes a shaker to get a different sound"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "which-will-rattle",
+   "can": "predict",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "after": [
+      "show me what is moving",
+      "make an empty box rattle, using the big spoons"
+     ]
+    },
+    "rows": [
+     {
+      "things": "a closed box of dry pasta that is not full, a pillow and a bunch of keys",
+      "answer": "the pasta and the keys rattle, the pillow does not",
+      "look": "open the pasta box, let your child look in without touching, then shut it firmly"
+     },
+     {
+      "things": "an empty lunch box, the same kind of box with two big spoons inside and a rolled-up sock",
+      "answer": "only the box with the spoons rattles",
+      "look": "open both boxes, let your child see what is inside, then shut them and leave them where they are"
+     },
+     {
+      "things": "a closed box of crayons with a few taken out, a book and a towel",
+      "answer": "only the crayons rattle",
+      "look": "open the crayon box, let your child look in, then shut it"
+     }
+    ]
+   },
+   "materials": "{things} | for the last step: two big spoons and an empty box with a lid; the lunch box and its spoons will do",
+   "setup": "adult tries each one first, out of hearing, to be sure an empty box or its catch does not rattle | put the things in a row | {look} | nobody shakes yet | answer: {answer}",
+   "ask": "say: which of these will make a rattle when we shake it? put a hand on it | then child shakes each one | then say: {after}",
+   "watch": [
+    {
+     "see": "picks the rattlers before shaking, then shows the loose pieces",
+     "means": "may link the sound to loose pieces moving",
+     "next": "close eyes: is the box full or nearly empty?"
+    },
+    {
+     "see": "touches all of them",
+     "means": "may want to try, not guess",
+     "next": "shake one, then guess the next"
+    },
+    {
+     "see": "guesses by size or favorite",
+     "means": "may not think of what is inside yet",
+     "next": "open the box, look, close it, shake it"
+    },
+    {
+     "see": "shakes hard, does not look",
+     "means": "the shaking is the fun",
+     "next": "one slow tilt: listen to it slide"
+    }
+   ],
+   "safety": "lids shut firmly or taped | a child who mouths things: only big things inside, no pasta, no crayons | clean keys, no mouthing | shake away from faces and ears"
+  },
+  {
+   "id": "shake-it-my-way",
+   "can": "control",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "way": [
+      "one shake, then stop",
+      "quick tiny shakes",
+      "slow swings from side to side",
+      "tip it over very slowly"
+     ]
+    },
+    "avoid": [
+     {
+      "way": "tip it over very slowly",
+      "shaker": "a bunch of keys"
+     }
+    ],
+    "rows": [
+     {
+      "shaker": "a taped box with dry pasta inside",
+      "hold": "with both hands"
+     },
+     {
+      "shaker": "a bunch of keys",
+      "hold": "by the ring in one hand, so that the keys hang free"
+     },
+     {
+      "shaker": "a closed box with two big spoons inside",
+      "hold": "with both hands"
+     }
+    ]
+   },
+   "materials": "{shaker} | two of them if you have them",
+   "setup": "child holds the shaker {hold} | adult shows one way and says it",
+   "ask": "the way: {way} | adult plays it, child plays it | then adult plays it with back turned and child copies from the sound | then child invents a way and adult copies",
+   "watch": [
+    {
+     "see": "sound is close to adult sound, even when child cannot see",
+     "means": "may be steering the shaking by ear",
+     "next": "put two ways together: slow, then quick"
+    },
+    {
+     "see": "same shaking every time",
+     "means": "may have one way so far",
+     "next": "hold the shaker together and do one slow swing"
+    },
+    {
+     "see": "pieces go on rattling after the stop",
+     "means": "stopping the hand is not enough, a shaker needs to be held still",
+     "next": "hug it to your tummy to stop it"
+    },
+    {
+     "see": "shakes fast and laughs",
+     "means": "fast and loud is a fine start",
+     "next": "follow child, then get slower and slower"
+    }
+   ],
+   "safety": "lid taped shut, check the tape each time | throw away a cracked box | a child who mouths things: use the spoons, not pasta or keys | room to swing | not next to ears"
+  },
+  {
+   "id": "find-the-twin",
+   "can": "match",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "same": "a handful of dry pasta",
+      "other": "a few balls of crumpled paper"
+     },
+     {
+      "same": "two big wooden blocks",
+      "other": "a rolled-up sock"
+     },
+     {
+      "same": "two spoonfuls of dry rice",
+      "other": "a handful of dry pasta"
+     }
+    ]
+   },
+   "materials": "three boxes or tubs that look the same and cannot be seen through | tape | fillings: {same} in two of them, {other} in one",
+   "setup": "adult fills and tapes them, out of sight of child | mark the twins underneath | same shake for each",
+   "ask": "adult shakes each one while child listens, eyes closed if child likes | say: two of these are twins, they sound the same; which two? | child shakes them to check | look at the marks together | mix them and do it again",
+   "watch": [
+    {
+     "see": "finds the twins, and again after mixing",
+     "means": "may be comparing the sounds",
+     "next": "harder: the same filling, a little and a lot"
+    },
+    {
+     "see": "picks two that stand side by side",
+     "means": "may be choosing by place",
+     "next": "only shake two: same or different sound?"
+    },
+    {
+     "see": "says all are the same",
+     "means": "the word same can mean the boxes look alike",
+     "next": "close eyes and hear two very different ones"
+    },
+    {
+     "see": "wants to open them",
+     "means": "a good question: what is inside?",
+     "next": "guess first, then adult opens one"
+    }
+   ],
+   "safety": "dry rice and pasta are choking risks and can go into noses and ears: adult fills, tapes and puts away | under 3 or mouths things: only blocks, socks and paper balls too big to swallow | pick up spills at once"
+  },
+  {
+   "id": "change-the-shaker",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "want": [
+      "quieter",
+      "louder",
+      "as different as possible"
+     ]
+    },
+    "rows": [
+     {
+      "part": "how much goes in",
+      "box": "a box with a lid"
+     },
+     {
+      "part": "what goes in",
+      "box": "a box with a lid"
+     },
+     {
+      "part": "which box it goes in",
+      "box": "two different boxes with lids, such as a cardboard one and a plastic one"
+     }
+    ]
+   },
+   "materials": "{box} | tape | big things to put inside: blocks, spoons, paper balls, a sock",
+   "setup": "start with three blocks or big spoons already in a box | shake it and listen",
+   "ask": "say: how could we make it sound {want}? let us change {part} | child chooses the change and says or shows what may happen | shake and listen | then one more change, child idea",
+   "watch": [
+    {
+     "see": "chooses a change, listens and changes again",
+     "means": "may be linking what is inside to the sound",
+     "next": "only one change at a time: which one did it?"
+    },
+    {
+     "see": "stuffs the box full and it goes nearly silent",
+     "means": "a real discovery: pieces need room to move",
+     "next": "take some out and listen again"
+    },
+    {
+     "see": "fills and empties, does not shake",
+     "means": "filling is a game of its own",
+     "next": "shake it for them now and then"
+    },
+    {
+     "see": "shakes harder to change the sound",
+     "means": "how you shake counts too",
+     "next": "same shake, new filling"
+    }
+   ],
+   "safety": "only things too big to swallow when child does the filling | adult closes the lid | not next to ears"
+  }
+ ],
+ "left_out": {
+  "shaking on the beat of a song": "belongs with rhythm with instruments",
+  "stop when the music stops": "covered by sound and silence",
+  "rain stick": "it is tipped more than shaken, and few homes have one",
+  "screen task": "needs good recordings of real instruments, which the page does not have yet"
+ }
+}

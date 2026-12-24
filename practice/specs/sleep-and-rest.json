@@ -1,0 +1,307 @@
+{
+ "topic": "sleep-and-rest",
+ "understand": {
+  "what": "sleep = the body and brain rest and do quiet work | heart beats, breath goes on, the brain is busy, some of it with dreams",
+  "need": "recommended in 24 hours, naps counted: 11 to 14 hours at 1 to 2 years, 10 to 13 at 3 to 5, 9 to 12 at 6 to 12 (American Academy of Sleep Medicine; used by CDC and AAP) | children differ",
+  "signs": "tired can look sleepy, or cross, clumsy or wild",
+  "rest": "rest without sleep helps too | nobody can fall asleep on command",
+  "adult": "adult sets the time and the order; same calm steps each night; screens off at least an hour before bed and out of the bedroom"
+ },
+ "can": {
+  "order": {
+   "claim": "produce",
+   "does": "leads a toy, then self, through the bedtime steps"
+  },
+  "room": {
+   "claim": "transfer",
+   "does": "finds what in a room makes sleep hard, helps change it"
+  },
+  "night": {
+   "claim": "explain",
+   "does": "says that the body goes on working in sleep"
+  },
+  "signs": {
+   "claim": "explain",
+   "does": "reads signs that a toy may be tired and says what could help"
+  },
+  "rest": {
+   "claim": "produce",
+   "does": "tries a quiet rest"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "put-bear-to-bed",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "start": [
+      "Bear has just had supper",
+      "Bear is out of the bath",
+      "Bear is still playing on the floor"
+     ],
+     "who": [
+      "your child tells you what to do for Bear",
+      "your child does it for Bear"
+     ]
+    }
+   },
+   "materials": "a soft toy as Bear | a cloth as blanket | your own bedtime things",
+   "setup": "{start} | {who}",
+   "ask": "ask: what comes next for Bear? and then? | no single right order; what counts is that it is like your evenings | end with a last goodnight",
+   "watch": [
+    {
+     "see": "goes through steps like your own",
+     "means": "may know the evening well",
+     "next": "let child lead own bedtime the same way"
+    },
+    {
+     "see": "knows single steps, mixed up",
+     "means": "may know the parts, not yet the order",
+     "next": "say: first ... then ...; same order each night"
+    },
+    {
+     "see": "Bear gets up again and again",
+     "means": "may be playing own evening",
+     "next": "Bear gets one last wish, then goodnight | try it with child too"
+    },
+    {
+     "see": "has only one step",
+     "means": "perhaps evenings differ",
+     "next": "choose three steps to do every night, such as brush, book, bed"
+    }
+   ],
+   "safety": "play with toy bedding; a baby's crib stays empty of toys and blankets"
+  },
+  {
+   "id": "too-bright-too-loud",
+   "can": "room",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "trouble": "a bright lamp shines in its eyes",
+      "help": "turn it off or leave a dim light"
+     },
+     {
+      "trouble": "a phone next to the pillow keeps lighting up",
+      "help": "put the phone in another room"
+     },
+     {
+      "trouble": "the music is loud",
+      "help": "turn it off, or very low"
+     },
+     {
+      "trouble": "the bed is full of building blocks",
+      "help": "clear the bed"
+     }
+    ]
+   },
+   "materials": "a toy as Pip | what the story needs: a lamp, a phone, quiet music turned up a little, or some blocks",
+   "setup": "say: it is night in the story | Pip lies down | {trouble} | Pip cannot get to sleep",
+   "ask": "ask: what is keeping Pip awake? what can we do? | child changes it or tells you | likely: {help}",
+   "watch": [
+    {
+     "see": "finds it and changes it",
+     "means": "links the room to sleep",
+     "next": "look round your own bedroom together: anything to change?"
+    },
+    {
+     "see": "finds another way, such as covering Pip's eyes, moving Pip or turning the phone over",
+     "means": "works too",
+     "next": "let Pip try it; keep cloth off Pip's face, as for a real child"
+    },
+    {
+     "see": "tells Pip to shut its eyes",
+     "means": "may think sleep is only a matter of trying",
+     "next": "say: Pip tries; it is still hard; look around Pip"
+    },
+    {
+     "see": "says Pip is not tired",
+     "means": "could be",
+     "next": "say: that happens; Pip can rest and look at a book"
+    },
+    {
+     "see": "wants to be Pip",
+     "means": "good",
+     "next": "change places; child lies down, you find the trouble"
+    }
+   ],
+   "safety": "adult handles plugs, lamps and cords | no cloth over a lamp"
+  },
+  {
+   "id": "still-working",
+   "can": "night",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "part": [
+      "breathing, with a hand on the tummy",
+      "the heartbeat, with a hand on the chest or an ear on your chest"
+     ],
+     "time": [
+      "at a quiet moment by day",
+      "as the last thing at bedtime"
+     ]
+    }
+   },
+   "materials": "none | a heartbeat is hard to feel by hand; an ear on your chest works best",
+   "setup": "lie down together {time} | listen for {part}",
+   "ask": "be quiet for ten breaths | ask: what is still going, though we lie still? | then: Pip thinks a body switches off at night; what would you tell Pip? | answer: the heart beats and breathing goes on; the brain works and may dream; the body rests, grows and mends",
+   "watch": [
+    {
+     "see": "says something goes on in sleep",
+     "means": "sees that sleep is not switched off",
+     "next": "ask: what else might the body do at night?"
+    },
+    {
+     "see": "says nothing happens",
+     "means": "it does look that way",
+     "next": "say: when you slept last night, you were still breathing"
+    },
+    {
+     "see": "talks about dreams",
+     "means": "a good example",
+     "next": "listen; the brain was busy"
+    },
+    {
+     "see": "asks: could it stop?",
+     "means": "a real worry",
+     "next": "say calmly: your heart and breath go on by themselves while you sleep; I am near"
+    }
+   ],
+   "safety": "never say that dying is like going to sleep; it can make sleep frightening"
+  },
+  {
+   "id": "is-pip-tired",
+   "can": "signs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sign": "rubs its eyes and yawns",
+      "other": "has something in its eye"
+     },
+     {
+      "sign": "cries because the banana broke",
+      "other": "hungry, or really wanted it whole"
+     },
+     {
+      "sign": "runs about wildly and bumps into things",
+      "other": "full of fun, or needs to move"
+     },
+     {
+      "sign": "lies on the floor and stares",
+      "other": "bored, or feeling ill"
+     }
+    ]
+   },
+   "materials": "a toy as Pip",
+   "setup": "say: it is late in the day | act out: Pip {sign}",
+   "ask": "ask: what might be going on with Pip? what could help? | Pip may be tired; it could also be: {other} | how could we find out?",
+   "watch": [
+    {
+     "see": "says Pip may be tired, offers rest",
+     "means": "reads the sign",
+     "next": "ask: what does Pip like when tired?"
+    },
+    {
+     "see": "says Pip is naughty",
+     "means": "sees what Pip does, not why",
+     "next": "say: maybe Pip is worn out; what then?"
+    },
+    {
+     "see": "has another reason that fits",
+     "means": "a good thought",
+     "next": "say: could be; how can we find out?"
+    },
+    {
+     "see": "says: I am not tired",
+     "means": "has heard that question before",
+     "next": "say: this is about Pip"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-song-rest",
+   "can": "rest",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "on a rug",
+      "on the bed",
+      "in a shady place outside"
+     ],
+     "way": [
+      "listen for three sounds",
+      "let your arms and legs get heavy",
+      "look at what is above you"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "lie down together {place} | about as long as one song | nobody has to sleep",
+   "ask": "say: {way} | after: how was that? | any answer is fine",
+   "watch": [
+    {
+     "see": "lies still for a bit",
+     "means": "found some rest",
+     "next": "same time tomorrow"
+    },
+    {
+     "see": "wriggles or talks",
+     "means": "resting is hard on some days",
+     "next": "make it half as long; rub child's back if liked"
+    },
+    {
+     "see": "falls asleep",
+     "means": "was tired",
+     "next": "let child sleep if the time suits"
+    },
+    {
+     "see": "gets up",
+     "means": "enough for today",
+     "next": "indoors: you stay lying a little longer; outside: get up too"
+    },
+    {
+     "see": "snores loudly on most nights, gasps or stops breathing in sleep, or is worn out by day",
+     "means": "can have a cause a doctor can treat",
+     "next": "talk to child's doctor"
+    }
+   ],
+   "safety": "outside: full shade, never look at the sun, child beside you | never leave a baby asleep on a sofa or armchair"
+  }
+ ],
+ "left_out": {
+  "counting how long child slept": "adult's job; no chart, no reward for sleeping",
+  "fear of the dark": "feeling-scared covers it",
+  "any screen task": "shows knowing about sleep only, and screens near bedtime work against it"
+ }
+}

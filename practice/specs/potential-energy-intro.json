@@ -1,0 +1,526 @@
+{
+ "topic": "potential-energy-intro",
+ "understand": {
+  "what": "potential energy is stored energy: a thing has it because of where it is, how it is stretched or squeezed, or what it is made of",
+  "put": "somebody or something had to put it in: you lift, you stretch, the charger charges",
+  "height": "more height or more weight: more is stored; the way up does not matter, only how much higher",
+  "out": "let go, and it turns into motion, then into warmth and sound",
+  "keep": "it can stay stored for a very long time",
+  "kinds": "height, stretch and squeeze, and the make-up of food, fuel and batteries"
+ },
+ "can": {
+  "change": {
+   "claim": "recognize",
+   "does": "says whether stored energy grows or shrinks"
+  },
+  "think": {
+   "claim": "explain",
+   "does": "compares, follows and predicts stored energy"
+  },
+  "band": {
+   "claim": "explain",
+   "does": "measures that more stretch stores more"
+  },
+  "find": {
+   "claim": "transfer",
+   "does": "finds stored energy at home and says how it got in and how it gets out"
+  }
+ },
+ "errors": {
+  "mixes-in-and-out": {
+   "looks": "mixes up storing and letting out",
+   "suggests": "both look like something happening",
+   "next": "ask: could it do more afterward, or less?"
+  },
+  "still-means-none": {
+   "looks": "says a thing at rest has no energy",
+   "suggests": "energy looks like action",
+   "next": "ask: what happens if I let go?"
+  },
+  "only-height": {
+   "looks": "thinks only high things store energy",
+   "suggests": "height is the usual example; a known error",
+   "next": "wind up a toy: what is stored, though nothing went up?"
+  },
+  "the-way-counts": {
+   "looks": "thinks a longer way up stores more",
+   "suggests": "a longer way feels like more effort",
+   "next": "ask: does the book know how it got to the shelf?"
+  },
+  "weight-is-forgotten": {
+   "looks": "says two things at one height store the same",
+   "suggests": "looks at height only",
+   "next": "ask: which one would dent the clay more?"
+  },
+  "more-out-than-in": {
+   "looks": "gets more out than was put in",
+   "suggests": "it would be nice",
+   "next": "ask: where would the extra come from?"
+  },
+  "energy-is-gone": {
+   "looks": "says the energy is gone",
+   "suggests": "people say it like that",
+   "next": "ask: what moved, got warm or made a sound?"
+  },
+  "leaks-away": {
+   "looks": "thinks stored energy fades with time",
+   "suggests": "batteries and wound-up toys do run down",
+   "next": "ask: a rock on a cliff: is it lower after a year?"
+  },
+  "height-or-stretch-is-forgotten": {
+   "looks": "says the same thing always stores the same",
+   "suggests": "looks at the thing and not at how high it is or how far it is stretched",
+   "next": "ask: what did you change, and which one took more effort?"
+  }
+ },
+ "lines": {
+  "pot": "what happens to the stored energy?",
+  "pot.i": "energy is put in: it is lifted, stretched, squeezed, charged or filled",
+  "pot.o": "stored energy comes out as motion, light or warmth",
+  "pe.shelf": "where does it store more energy?",
+  "pe.shelf.why": "from higher up it can fall farther and hit harder",
+  "pe.path": "which one stores more energy?",
+  "pe.path.why": "only how high it is counts, not how it got there",
+  "pe.two": "which one stores more energy?",
+  "pe.two.why": "the heavier one took more lifting and would hit harder",
+  "pe.who": "where did its stored energy come from?",
+  "pe.who.why": "your muscles put it in when you lifted the ball",
+  "pe.half": "which energy does it have now?",
+  "pe.half.why": "it can still fall farther, and it is already moving",
+  "pe.coaster": "how high can the next hill be?",
+  "pe.coaster.why": "it cannot get more height out than was put in, and rubbing takes a share",
+  "pe.spring": "does the spring store energy?",
+  "pe.spring.why": "squeezing stores energy just as stretching does",
+  "pe.year": "what about its stored energy?",
+  "pe.year.why": "the rock is as high as before, and it can still fall",
+  "pe.floor": "where did its stored energy go?",
+  "pe.floor.why": "stored energy became motion, and motion became a bump, a sound and warmth",
+  "pe.food": "does it store energy?",
+  "pe.food.why": "your body lets that energy out and moves and warms you with it",
+  "pe.far": "what changes?",
+  "pe.far.why": "you had to pull harder and farther, and all that goes into the spring",
+  "pe.night": "what is the lake?",
+  "pe.night.why": "a little less comes out than the pump put in, but it comes when it is needed"
+ },
+ "tasks": [
+  {
+   "id": "more-stored-or-less",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "pot",
+    "groups": {
+     "i": "more is stored",
+     "o": "less is stored"
+    },
+    "items": [
+     {
+      "t": "You lift a book onto a shelf",
+      "g": "i",
+      "e": {
+       "o": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "You wind up a toy",
+      "g": "i",
+      "e": {
+       "o": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "An archer pulls back the bow",
+      "g": "i",
+      "e": {
+       "o": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "You squeeze a spring",
+      "g": "i",
+      "e": {
+       "o": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "A phone battery is charging",
+      "g": "i",
+      "e": {
+       "o": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "A chairlift carries a skier uphill",
+      "g": "i",
+      "e": {
+       "o": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "A pump fills a water tank on a tower",
+      "g": "i",
+      "e": {
+       "o": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "A crane raises a steel beam",
+      "g": "i",
+      "e": {
+       "o": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "You pump more air into a bike tire",
+      "g": "i",
+      "e": {
+       "o": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "You stretch a rubber band farther",
+      "g": "i",
+      "e": {
+       "o": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "You carry your bike up the stairs",
+      "g": "i",
+      "e": {
+       "o": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "You ride a sled down a hill",
+      "g": "o",
+      "e": {
+       "i": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "A wound-up toy walks across the table",
+      "g": "o",
+      "e": {
+       "i": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "The bow snaps back, and the arrow flies",
+      "g": "o",
+      "e": {
+       "i": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "You switch on a flashlight",
+      "g": "o",
+      "e": {
+       "i": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "A log burns",
+      "g": "o",
+      "e": {
+       "i": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "You drop a book",
+      "g": "o",
+      "e": {
+       "i": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "Water rushes down out of a dam",
+      "g": "o",
+      "e": {
+       "i": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "A car uses up its gasoline",
+      "g": "o",
+      "e": {
+       "i": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "A pinball spring kicks the ball away",
+      "g": "o",
+      "e": {
+       "i": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "A roller coaster car races down the first hill",
+      "g": "o",
+      "e": {
+       "i": "mixes-in-and-out"
+      }
+     },
+     {
+      "t": "A candle burns",
+      "g": "o",
+      "e": {
+       "i": "mixes-in-and-out"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-much-is-stored",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "pe",
+    "items": [
+     {
+      "id": "shelf",
+      "show": "The same book can lie on a low shelf or on a high shelf.",
+      "a": "On the high shelf, as it can fall farther",
+      "no": {
+       "The same on both": "height-or-stretch-is-forgotten",
+       "On neither one": "still-means-none"
+      }
+     },
+     {
+      "id": "path",
+      "show": "Two equal boxes stand on the second floor. One was carried up steep stairs, the other was pushed up a long ramp.",
+      "a": "Both the same, as they are equally high",
+      "no": {
+       "The one from the long ramp": "the-way-counts",
+       "The one from the steep stairs": "the-way-counts"
+      }
+     },
+     {
+      "id": "two",
+      "show": "A full bucket and an empty bucket stand on the same high shelf.",
+      "a": "The full one, as it is heavier",
+      "no": {
+       "Both the same": "weight-is-forgotten",
+       "Neither, as they are at rest": "still-means-none"
+      }
+     },
+     {
+      "id": "who",
+      "show": "You lift a ball and hold it up.",
+      "a": "From you and the food you ate",
+      "no": {
+       "From nowhere, it was always in the ball": "more-out-than-in",
+       "From nobody: a ball held still has none": "still-means-none"
+      }
+     },
+     {
+      "id": "half",
+      "show": "A ball falls from a roof. It is halfway down.",
+      "a": "Some stored, some of motion",
+      "no": {
+       "Only stored energy": "mixes-in-and-out",
+       "Only energy of motion": "mixes-in-and-out"
+      }
+     },
+     {
+      "id": "coaster",
+      "show": "A roller coaster car rolls down from the first hill. It has no engine on the way.",
+      "a": "Lower than the first one",
+      "no": {
+       "Higher than the first one": "more-out-than-in",
+       "Any height, if the car is fast": "more-out-than-in"
+      }
+     },
+     {
+      "id": "spring",
+      "show": "A spring in a pen is squeezed. The pen lies flat on a table.",
+      "a": "Yes, it could push out again.",
+      "no": {
+       "No, only things that are high up do.": "only-height",
+       "No, it is not moving.": "still-means-none"
+      }
+     },
+     {
+      "id": "year",
+      "show": "A rock has rested on a cliff for a thousand years.",
+      "a": "It is still there, as much as before.",
+      "no": {
+       "It has slowly faded away.": "leaks-away",
+       "It has grown by itself.": "more-out-than-in"
+      }
+     },
+     {
+      "id": "floor",
+      "show": "A book falls to the floor and lies still.",
+      "a": "Into sound and a little warmth",
+      "no": {
+       "It is gone.": "energy-is-gone",
+       "Nowhere, as a book on a shelf has none": "still-means-none"
+      }
+     },
+     {
+      "id": "food",
+      "show": "A slice of bread lies on a plate.",
+      "a": "Yes, in what it is made of.",
+      "no": {
+       "No, bread is not up high enough.": "only-height",
+       "No, bread does not move.": "still-means-none"
+      }
+     },
+     {
+      "id": "far",
+      "show": "You pull a toy with a spring back a little, then much farther.",
+      "a": "More is stored the second time.",
+      "no": {
+       "Nothing changes.": "height-or-stretch-is-forgotten",
+       "Less is stored, as the spring gets tired.": "leaks-away"
+      }
+     },
+     {
+      "id": "night",
+      "show": "By day a pump moves water up into a high lake. At night the water runs down and drives a machine that makes electricity.",
+      "a": "A store that gives energy back later",
+      "no": {
+       "A source of free extra energy": "more-out-than-in",
+       "A place where energy is lost for good": "energy-is-gone"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "pull-back-and-let-go",
+   "can": "band",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "first": "one finger back",
+      "second": "three fingers back",
+      "result": "it rolls much farther"
+     },
+     {
+      "first": "two fingers back",
+      "second": "two fingers back, with coins taped on the car",
+      "result": "the same energy in a heavier car: it starts more slowly; the distance depends on wheels and floor, so measure it"
+     },
+     {
+      "first": "two fingers back",
+      "second": "two fingers back, with a towel under the lane",
+      "result": "the same energy, and a much shorter way: rubbing takes it sooner"
+     }
+    ]
+   },
+   "materials": "a long, wide rubber band, or sewing elastic tied into a loop, that reaches round both legs without being stretched to more than twice its length | two legs of one heavy chair or table | a toy car | tape, a ruler, paper",
+   "setup": "you stretch the band lightly between the two legs, just above the floor | bare floor, a clear lane in front, a cushion at the end | tape a line behind the band for each pull: 1, 2 and 3 fingers wide",
+   "ask": "sit beside the lane, not in it | put the car in front of the band | say: push it backward into the band, {first} | let go; measure how far it rolls; three goes | ask before: and {second}? | usual result: {result} | ask: where was the energy just before you let go? who put it there? where is it when the car stands still?",
+   "watch": [
+    {
+     "see": "says: my arm put it in",
+     "means": "follows energy back past the band",
+     "next": "ask: and where did your arm get it?"
+    },
+    {
+     "see": "says more pull, more energy",
+     "means": "has the main thing",
+     "next": "ask: is it double for a double pull? look at the numbers | it is usually more than double"
+    },
+    {
+     "see": "says the band makes the car go, and stops there",
+     "means": "the last step only",
+     "next": "ask: could a slack band do it?"
+    },
+    {
+     "see": "the car jumps or turns over",
+     "means": "band too high or pulled at a slant",
+     "next": "lower the band to the middle of the car"
+    }
+   ],
+   "safety": "rubber band: near no face or eye, all heads well back and higher than the band, fingers clear when it is let go; you put it on, check it for cracks and take it off; it stays between the legs of the furniture | only a car that stays on the floor, nothing is shot through the air, never toward a person or a pet | small car: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "energy-in-waiting",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "the kitchen",
+      "kind": "one in what it is made of, one high up, one of your choice",
+      "ans": "bread, oil, a full shelf, a clip that holds a bag shut"
+     },
+     {
+      "where": "the place where you sleep",
+      "kind": "one that is stretched or squeezed, one high up, one of your choice",
+      "ans": "a mattress under you, a picture on the wall, a waistband, a battery in a toy"
+     },
+     {
+      "where": "a garage, a hall or a closet",
+      "kind": "one that is squeezed or wound, one in what it is made of, one of your choice",
+      "ans": "air in a bike tire, a spring in a door closer, wood, a coat on a high hook"
+     },
+     {
+      "where": "a playground you know well",
+      "kind": "one that somebody lifts, one that is stretched or squeezed, one of your choice",
+      "ans": "a person at the top of the slide, a spring rider that somebody presses down and holds, a raised seesaw seat"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "look round one room, or remember it: {where}",
+   "ask": "say: find three things that store energy, and are not moving: {kind} | for each: how did the energy get in? how could it get out? what would it turn into? | look and tell only; let nothing out that breaks, burns or falls | some answers: {ans} | then: which of your three holds its energy the longest?",
+   "watch": [
+    {
+     "see": "says who or what put the energy in",
+     "means": "sees a store and not a gift",
+     "next": "ask: and before that?"
+    },
+    {
+     "see": "names only high things",
+     "means": "height is the example everyone knows",
+     "next": "ask: what is bent, squeezed or stretched here? what could burn or be eaten?"
+    },
+    {
+     "see": "names a lamp or a fan that is on",
+     "means": "that is energy at work, not waiting",
+     "next": "ask: where was it stored before?"
+    },
+    {
+     "see": "names something surprising, such as a mousetrap or a closed umbrella with a button",
+     "means": "good: both hold a spring",
+     "next": "ask: who set it?"
+    }
+   ],
+   "safety": "look, do not touch: matches, fuel, set traps, batteries, heavy things on shelves | button batteries: swallowed is an emergency, emergency room at once, do not wait for signs; National Battery Ingestion Hotline 1-800-498-8666"
+  }
+ ],
+ "left_out": {
+  "naming the kinds": "what-is-energy sorts them",
+  "bounce height": "what-is-energy does it",
+  "launching things through the air": "eyes; the car stays on the floor"
+ },
+ "sources": [
+  "https://www.cpp.edu/respect/resources/documents_4th/gr4.et_common_student_ideas.pdf"
+ ]
+}

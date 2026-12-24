@@ -1,0 +1,160 @@
+{
+ "title": "Printing and stamping",
+ "intro": "Your child is learning that only the part that touches the paper leaves a mark, and that the amount of paint and the pressing change the print. One tool can be used again and again, and folding wet paint makes a second mark.",
+ "errors": {},
+ "tasks": {
+  "guess-the-print": {
+   "title": "Guess the print",
+   "materials": "You need {tool}, a spoonful of washable paint spread thin on a flat plate, and paper.",
+   "setup": "Your child feels the part that will touch the paper.",
+   "say": "\"What mark will it leave? Draw it in the air.\" Press it in the paint, press it on the paper and lift straight up. \"What came out? Is it what you thought?\" For you: {print}. Then ask, \"Which part touched?\"",
+   "watch": [
+    {
+     "see": "Draws or names the whole thing.",
+     "means": "Your child may be thinking of the thing, not the part that touches.",
+     "next": "Feel that part again, then look at the print."
+    },
+    {
+     "see": "Guesses close, then says which part touched.",
+     "means": "Your child may see why the print looks that way.",
+     "next": "Ask, \"Can the same thing leave a different mark?\""
+    },
+    {
+     "see": "Will not guess.",
+     "means": "Not knowing is fair.",
+     "next": "Press first, then guess for the next tool."
+    },
+    {
+     "see": "Slides it about.",
+     "means": "That makes a brushed mark, which is also worth having.",
+     "next": "Do one press beside it and compare."
+    }
+   ],
+   "safety": "Use washable, child-safe paint, which is not for eating. Keep hands away from eyes until washed. If there are cuts or sore skin, wait until they have healed. Wash hands after. For washing up, use a plastic bowl with lukewarm water, never hot. Stay beside your child, empty it at once after and wipe wet floors. Small pieces are a choking risk for a child under 3 or one who mouths things. If you use a potato, you cut it, nobody eats it, and you throw it away after."
+  },
+  "again-without-more-paint": {
+   "title": "Change the print",
+   "materials": "You need a cardboard tube or a piece of clean sponge, a spoonful of washable paint spread thin on a flat plate, and paper.",
+   "setup": "Make one print together first.",
+   "say": "\"What will happen if you {change}?\" Your child does it. \"What is different?\" For you, what usually happens: {happens}.",
+   "watch": [
+    {
+     "see": "Tells what changed and why.",
+     "means": "Your child may link paint and pressing to the print.",
+     "next": "Ask, \"How would you make the palest one? The clearest?\""
+    },
+    {
+     "see": "Sees a change but cannot say why.",
+     "means": "Seeing it comes first.",
+     "next": "Do the two ways side by side."
+    },
+    {
+     "see": "Does it some other way.",
+     "means": "Your child is finding out in their own way.",
+     "next": "Watch. Then do the asked way once yourself, beside theirs."
+    },
+    {
+     "see": "Says a print has gone wrong.",
+     "means": "Your child may be hoping for one kind of print.",
+     "next": "Ask, \"What could this one be?\""
+    }
+   ],
+   "safety": "Use washable, child-safe paint, which is not for eating. Keep hands away from eyes until washed. If there are cuts or sore skin, wait until they have healed. Wash hands after. For washing up, use a plastic bowl with lukewarm water, never hot. Stay beside your child, empty it at once after and wipe wet floors. Do not let your child bite bits off the sponge."
+  },
+  "one-tool-picture": {
+   "title": "One tool picture",
+   "materials": "You need only {tool}, a spoonful of washable paint spread thin on a flat plate, and {surface}.",
+   "setup": "Put brushes and crayons away today.",
+   "say": "\"This is all we have. {invite}\" Wait. Your child may stop at one print or fill the sheet.",
+   "watch": [
+    {
+     "see": "Puts prints together to make something.",
+     "means": "One mark can stand for many things.",
+     "next": "Ask, \"What else could that mark be?\""
+    },
+    {
+     "see": "Prints on top of prints until it is one color.",
+     "means": "Your child is watching it fill up.",
+     "next": "Offer a new sheet when they want one."
+    },
+    {
+     "see": "Makes rows or a pattern.",
+     "means": "Printing makes repeating easy.",
+     "next": "Read the row aloud with your child."
+    },
+    {
+     "see": "Wants a brush.",
+     "means": "A brush is another way of making pictures.",
+     "next": "Say, \"First find out what this one can do.\" Then bring the brush."
+    }
+   ],
+   "safety": "Use washable, child-safe paint, which is not for eating. For printing with a fingertip, use fingerpaint, or washable paint whose label allows it on hands, and wash it off straight after. Keep hands away from eyes until washed. If there are cuts or sore skin, wait until they have healed. Wash hands after. For washing up, use a plastic bowl with lukewarm water, never hot. Stay beside your child, empty it at once after and wipe wet floors. Small pieces are a choking risk for a child under 3 or one who mouths things. Do not let your child bite bits off the sponge. Check that boxes have no staples.",
+   "values": {
+    "what could you make with it?": "What could you make with it?",
+    "what happens when two prints touch?": "What happens when two prints touch?",
+    "who might live on this sheet?": "Who might live on this sheet?"
+   }
+  },
+  "print-with-water": {
+   "title": "Print with water",
+   "materials": "You need {tool}, a shallow tray with a very wet cloth in it as a stamp pad, and {surface}.",
+   "setup": "Press the tool on the wet cloth, then on the dry surface.",
+   "say": "\"No paint today, only water. What can you print?\" Wait. Then: \"Look at the first one. What is happening to it?\" It fades as it dries.",
+   "watch": [
+    {
+     "see": "Hurries to print before they fade.",
+     "means": "Your child has seen that they dry.",
+     "next": "Ask, \"Which one will go first?\""
+    },
+    {
+     "see": "Prints on the same spot.",
+     "means": "It is all wet now, so nothing shows.",
+     "next": "Ask, \"Where is it still dry?\""
+    },
+    {
+     "see": "Goes looking for other things to print with.",
+     "means": "Anything that can get wet may do.",
+     "next": "Ask, \"What mark will that leave?\""
+    },
+    {
+     "see": "Is sorry that they fade.",
+     "means": "Your child would like to keep one.",
+     "next": "Make one in paint, or draw around it with a crayon."
+    }
+   ],
+   "safety": "Use a plastic tray and only as much water as the cloth holds, lukewarm or cool, never hot. Stay beside your child, empty the tray at once after and wipe wet floors. On pavement, stay away from cars and driveways and clear of glass, and check that it is cool to the back of your hand. Do not let your child bite bits off the sponge. Use a box with no staples."
+  },
+  "fold-and-open": {
+   "title": "Fold and open",
+   "materials": "You need paper folded in half and opened again, washable paint, and a brush or a fingertip.",
+   "setup": "Put {blob} on one half only.",
+   "say": "\"When we fold it, press and open it, where will the paint be? Show me.\" Fold, rub with a flat hand and open. \"What happened?\" For you: {result}.",
+   "watch": [
+    {
+     "see": "Points to the matching place on the other half.",
+     "means": "Your child may be thinking of the fold as a mirror.",
+     "next": "Ask, \"Where would you put one so that the two come out touching?\""
+    },
+    {
+     "see": "Points to the same half only.",
+     "means": "Your child may not expect the paint to go across.",
+     "next": "Fold a dry sheet over a finger to show what touches what."
+    },
+    {
+     "see": "Points across, but not to the matching place.",
+     "means": "Your child may know it goes across and be working out where.",
+     "next": "Open and close it slowly and watch the two halves meet."
+    },
+    {
+     "see": "Sees a butterfly or a face.",
+     "means": "Many people do.",
+     "next": "Ask, \"What does it need?\" Then add to it."
+    }
+   ],
+   "safety": "Use washable, child-safe paint, which is not for eating. For painting with a fingertip, use fingerpaint, or washable paint whose label allows it on hands, and wash it off straight after. Keep hands away from eyes until washed. If there are cuts or sore skin, wait until they have healed. Wash hands after. For washing up, use a plastic bowl with lukewarm water, never hot. Stay beside your child, empty it at once after and wipe wet floors.",
+   "values": {
+    "two spots close together, one on each side of the fold; they may join if there is a lot of paint": "two spots close together, one on each side of the fold. They may join if there is a lot of paint"
+   }
+  }
+ }
+}

@@ -1,0 +1,559 @@
+{
+ "topic": "electrical-safety-basics",
+ "understand": {
+  "breaker": "a breaker guards wires, not people",
+  "proof": "a label or one silent tester is no proof",
+  "self": "a first-timer may look, unplug, test buttons, label, reset once",
+  "pro": "open wires, panel, new outlets: a licensed electrician",
+  "water": "wet hands, wet floor, flooded room: stay out"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "sorts jobs by who may do them"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "says why something that looks safe is not"
+  },
+  "look": {
+   "claim": "transfer",
+   "does": "finds electrical hazards in a drawing and says who does the job"
+  },
+  "gfci": {
+   "claim": "produce",
+   "does": "reads the test of a safety outlet and says what comes next"
+  },
+  "panel": {
+   "claim": "produce",
+   "does": "works out from notes which breaker serves which room"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud and ask what it does or what could go wrong"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that needs a trained person",
+   "suggests": "may want to help or to save money, or may not know the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "too-careful": {
+   "looks": "hands a small safe job to someone else",
+   "suggests": "may not know yet how simple it is",
+   "next": "Say, \"A grown-up can do this one. Nothing is opened or taken apart.\""
+  },
+  "waits-too-long": {
+   "looks": "waits, or finishes something else first",
+   "suggests": "may not know how fast this gets worse",
+   "next": "ask: what is happening during each minute you wait?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "trusts-the-label-only": {
+   "looks": "takes one sign as proof that the power is off",
+   "suggests": "may think a switched breaker is enough",
+   "next": "say: labels can be wrong and a tester can fail"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "look at the label or the page for this very case"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "Look at a picture together and ask what it does."
+  },
+  "trusts-the-breaker": {
+   "looks": "thinks the breaker protects a person",
+   "suggests": "may think it trips before anyone is hurt",
+   "next": "say: a breaker guards the wires; far less current than it lets through can stop a heart"
+  }
+ },
+ "lines": {
+  "who": "who does this?",
+  "who.you": "nothing is opened and no wire is touched | dry hands",
+  "who.pro": "this means bare wires, or a fault nobody can see from outside | a licensed electrician is trained and allowed to do it",
+  "who.away": "power lines can kill, and so can the ground near them | stay at least 35 feet back and call 911 and the power company",
+  "who.unplug": "hold the plug, not the cord, with dry hands",
+  "who.smoke": "this may be a fire | everyone out, then 911 from outside",
+  "safe.breaker": "why did it stay on?",
+  "safe.breaker.why": "a 15 amp breaker is there to keep wires from overheating | far less than 15 amps can stop a heart",
+  "safe.label": "what do you know now?",
+  "safe.label.why": "labels are often wrong, and one box can have two circuits | nothing is safe to open because of a label",
+  "safe.pen": "what can that mean?",
+  "safe.pen.why": "a tester can fail, for example with a weak battery | electricians try it on a live outlet before and after",
+  "safe.again": "what does the grown-up do now?",
+  "safe.again.why": "a breaker that trips again is reporting a fault | switching it on again and again can start a fire",
+  "safe.cord": "what is wrong here?",
+  "safe.cord.why": "under a rug the heat cannot get out and feet wear the cord | nobody sees the damage",
+  "safe.flood": "what do you do?",
+  "safe.flood.why": "the water may be live, so nobody steps in to reach the panel | a grown-up calls the power company, which can cut the power outside",
+  "safe.gen": "where may it run?",
+  "safe.gen.why": "its exhaust holds carbon monoxide, which has no smell and kills in minutes | open doors do not make a garage safe",
+  "safe.bath": "what do you do?",
+  "safe.bath.why": "something plugged in can shock you through the water, also when it is switched off | hands off and call a grown-up, who cuts the power first, with dry hands on a dry floor",
+  "who.flood": "the water may be live | nobody steps in; the power company cuts the power from outside",
+  "who.person": "whoever touches the person gets the shock too | stay back and call 911",
+  "who.line": "power lines can kill | stay far back; the power company takes it down"
+ },
+ "tasks": [
+  {
+   "id": "who-does-it",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "who",
+    "groups": {
+     "you": "a grown-up, no training needed",
+     "pro": "a licensed electrician",
+     "away": "nobody: stay away, call for help"
+    },
+    "items": [
+     {
+      "t": "push the TEST button on a bathroom outlet",
+      "g": "you",
+      "e": {
+       "pro": "too-careful",
+       "away": "too-careful"
+      }
+     },
+     {
+      "t": "look along a lamp cord for cracks",
+      "g": "you",
+      "e": {
+       "pro": "too-careful",
+       "away": "too-careful"
+      }
+     },
+     {
+      "t": "throw out an unplugged charger with a split cord",
+      "g": "you",
+      "e": {
+       "pro": "too-careful",
+       "away": "too-careful"
+      }
+     },
+     {
+      "t": "write room names beside the breakers",
+      "g": "you",
+      "e": {
+       "pro": "too-careful",
+       "away": "too-careful"
+      }
+     },
+     {
+      "t": "move a rug off an extension cord",
+      "g": "you",
+      "e": {
+       "pro": "too-careful",
+       "away": "too-careful"
+      }
+     },
+     {
+      "t": "move a heater farther from the curtains",
+      "g": "you",
+      "e": {
+       "pro": "too-careful",
+       "away": "too-careful"
+      }
+     },
+     {
+      "t": "unplug the toaster after breakfast",
+      "g": "you",
+      "e": {
+       "pro": "too-careful",
+       "away": "too-careful"
+      },
+      "w": "unplug"
+     },
+     {
+      "t": "change a breaker inside the panel",
+      "g": "pro",
+      "e": {
+       "you": "does-too-much"
+      }
+     },
+     {
+      "t": "find out why an outlet feels hot",
+      "g": "pro",
+      "e": {
+       "you": "does-too-much"
+      }
+     },
+     {
+      "t": "add a new outlet to a room",
+      "g": "pro",
+      "e": {
+       "you": "does-too-much"
+      }
+     },
+     {
+      "t": "see why the same breaker trips every day",
+      "g": "pro",
+      "e": {
+       "you": "does-too-much"
+      }
+     },
+     {
+      "t": "fix a wall switch that crackles",
+      "g": "pro",
+      "e": {
+       "you": "does-too-much"
+      }
+     },
+     {
+      "t": "replace old wiring in a wall",
+      "g": "pro",
+      "e": {
+       "you": "does-too-much"
+      }
+     },
+     {
+      "t": "connect a generator to the house wiring",
+      "g": "pro",
+      "e": {
+       "you": "does-too-much"
+      }
+     },
+     {
+      "t": "move a fallen power line off the yard",
+      "g": "away",
+      "e": {
+       "you": "stays-in-danger",
+       "pro": "waits-too-long"
+      }
+     },
+     {
+      "t": "step into a basement where water reached the outlets",
+      "g": "away",
+      "e": {
+       "you": "stays-in-danger",
+       "pro": "waits-too-long"
+      },
+      "w": "flood"
+     },
+     {
+      "t": "pull a person off a live wire",
+      "g": "away",
+      "e": {
+       "you": "stays-in-danger",
+       "pro": "waits-too-long"
+      },
+      "w": "person"
+     },
+     {
+      "t": "saw off a branch that leans on a power line",
+      "g": "away",
+      "e": {
+       "you": "stays-in-danger",
+       "pro": "waits-too-long"
+      },
+      "w": "line"
+     },
+     {
+      "t": "walk up to a car under a fallen power line",
+      "g": "away",
+      "e": {
+       "you": "stays-in-danger",
+       "pro": "waits-too-long"
+      }
+     },
+     {
+      "t": "fetch a kite from a power line",
+      "g": "away",
+      "e": {
+       "you": "stays-in-danger",
+       "pro": "waits-too-long"
+      },
+      "w": "line"
+     },
+     {
+      "t": "open a breaker panel that smokes",
+      "g": "away",
+      "e": {
+       "you": "stays-in-danger",
+       "pro": "waits-too-long"
+      },
+      "w": "smoke"
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-it-really-safe",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "safe",
+    "items": [
+     {
+      "id": "breaker",
+      "show": "A person got a shock. The breaker did not trip.",
+      "a": "It guards the wires, not people",
+      "no": {
+       "The breaker must have been broken all along": "trusts-the-breaker",
+       "The shock was not a real one": "trusts-the-breaker"
+      }
+     },
+     {
+      "id": "label",
+      "show": "A grown-up switches off the breaker marked bedroom.",
+      "a": "Only what the label says",
+      "no": {
+       "Every bedroom outlet is surely dead": "trusts-the-label-only",
+       "The whole house is off now": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "pen",
+      "show": "A tester pen stays silent at an outlet.",
+      "a": "The outlet is off, or the pen failed",
+      "no": {
+       "The outlet is off for certain": "trusts-the-label-only",
+       "The outlet has turned itself into a safe kind": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "again",
+      "show": "A breaker trips. A grown-up unplugs things and resets it. It trips again.",
+      "a": "Leave it off, call an electrician",
+      "no": {
+       "Hold it in the on position": "stays-in-danger",
+       "Put in a breaker for a higher current": "does-too-much"
+      }
+     },
+     {
+      "id": "cord",
+      "show": "A heater runs on an extension cord under a rug.",
+      "a": "The cord can overheat unseen",
+      "no": {
+       "The rug may fade along the cord": "does-not-know-it-yet",
+       "Nothing, the rug protects the cord from feet": "old-rule"
+      }
+     },
+     {
+      "id": "flood",
+      "show": "Water covers the basement floor. The breaker panel is on the far wall.",
+      "a": "Stay out and tell a grown-up",
+      "no": {
+       "Wade over in rubber boots": "stays-in-danger",
+       "Go in to see how deep it is": "stays-in-danger"
+      }
+     },
+     {
+      "id": "gen",
+      "show": "The power is out. A family has a generator.",
+      "a": "Outside, 20 feet or more from the house",
+      "no": {
+       "In the garage with the big door wide open": "stays-in-danger",
+       "On the porch, out of the rain": "stays-in-danger"
+      }
+     },
+     {
+      "id": "bath",
+      "show": "A hair dryer falls into a full sink. It is still plugged in.",
+      "a": "Hands off, call a grown-up",
+      "no": {
+       "Lift it out quickly by the handle": "stays-in-danger",
+       "Pull out the plug with wet hands": "stays-in-danger"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "cord-and-outlet-walk",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "room": "a bedroom",
+      "faults": "a cord under the rug, and a heater close to the bed",
+      "answer": "a grown-up moves the rug off the cord, and keeps the heater 3 feet from anything that burns"
+     },
+     {
+      "room": "a kitchen",
+      "faults": "a toaster cord with a split, and an outlet with a brown edge",
+      "answer": "the split cord: nobody touches the cord or the plug. A grown-up with dry hands on a dry floor switches off its breaker first, then unplugs it and throws it out. The brown outlet: a grown-up switches off its breaker, and an electrician comes the same day"
+     },
+     {
+      "room": "a bathroom",
+      "faults": "a plugged-in hair dryer lying in a full sink, and an outlet with no TEST and RESET buttons",
+      "answer": "the hair dryer: nobody touches it or the plug. A grown-up with dry hands on a dry floor switches off its breaker first. The outlet: a grown-up asks an electrician"
+     },
+     {
+      "room": "a yard",
+      "faults": "a cord lying in a puddle, and a kite on a power line",
+      "answer": "the cord: nobody goes near the puddle. A grown-up switches off its breaker from a dry place. The kite: everybody stays far back, and a grown-up calls the power company"
+     }
+    ]
+   },
+   "materials": "Paper and a pencil.",
+   "setup": "Draw {room} with these faults: {faults}. Draw a few things that are right, too.",
+   "ask": "Say, \"You are the inspector. What would you report, and what could happen there? Who does the job: a grown-up, an electrician, or must everybody stay away?\" Answer: {answer}.",
+   "watch": [
+    {
+     "see": "Says what could happen, not only that it is wrong.",
+     "means": "Your child may be thinking ahead.",
+     "next": "Ask, \"Which fault would you report first?\""
+    },
+    {
+     "see": "Wants to unplug or move it.",
+     "means": "Your child wants to help.",
+     "next": "Say, \"Your job is to see it and tell a grown-up. You touch no plug, cord or outlet.\""
+    },
+    {
+     "see": "Wants to tape a split cord.",
+     "means": "It looks thrifty.",
+     "next": "Say, \"Tape does not make it whole. A grown-up throws it out, with the breaker off first.\""
+    }
+   ],
+   "safety": "A drawing only: nobody goes round the house to touch plugs or cords. If there is smoke or fire, if sparks or sizzling go on, or if a burning smell stays or has no clear source, everyone gets out and calls 911 from outside. Do not touch a person who is touching electricity. Stay back, shout for a grown-up and call 911. Outside the US, use your own emergency number."
+  },
+  {
+   "id": "press-test-press-reset",
+   "can": "gfci",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "a bathroom outlet",
+      "note": "TEST: lamp off. RESET: lamp on",
+      "answer": "it passed. The grown-up writes the date and tests it again next month"
+     },
+     {
+      "place": "a kitchen outlet",
+      "note": "TEST: lamp still on",
+      "answer": "it no longer protects. Nobody uses it, and an electrician replaces it"
+     },
+     {
+      "place": "a garage outlet",
+      "note": "TEST: lamp off. RESET: lamp still off",
+      "answer": "it may have failed, or something is wrong on the line. Nobody uses it, and an electrician looks at it"
+     },
+     {
+      "place": "an outdoor outlet",
+      "note": "It rained, so I did not test",
+      "answer": "that was right. The grown-up tests it on a dry day and closes the cover after"
+     }
+    ]
+   },
+   "materials": "Paper and a pencil.",
+   "setup": "A grown-up plugged a lamp into {place}, pressed TEST, then RESET, and wrote: {note}. Read it aloud.",
+   "ask": "Say, \"This outlet watches for electricity leaking away, perhaps through a person. Then it cuts the power in a small part of a second.\" Ask, \"Did it pass? What does the grown-up do next?\" Answer: {answer}.",
+   "watch": [
+    {
+     "see": "Knows that the lamp must go out and come back.",
+     "means": "Your child may know what the two buttons do.",
+     "next": "Ask, \"How often should a grown-up test it?\" Once a month."
+    },
+    {
+     "see": "Says it is fine because the lamp is lit.",
+     "means": "Your child may not know that TEST must cut the power.",
+     "next": "Ask, \"What should TEST do to the lamp?\""
+    },
+    {
+     "see": "Thinks it makes water and electricity safe.",
+     "means": "This is easy to believe.",
+     "next": "Say, \"A person can still feel a shock. Plugged-in things stay away from water all the same.\""
+    }
+   ],
+   "safety": "Paper only. A grown-up presses the buttons, with dry hands on a dry floor. Nobody puts a finger or an object into an outlet."
+  },
+  {
+   "id": "which-switch-is-which",
+   "can": "panel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "calls": "1: the hall light. 2: nothing that I can see. 3: the bedroom lamp. 4: the refrigerator",
+      "question": "What do we know about number 2?",
+      "answer": "only that it is none of the things the helper looked at. The grown-up tries it again with a lamp in other rooms"
+     },
+     {
+      "calls": "1: the bedroom lamp. 2: the bathroom light. 3: the other bedroom outlet. 4: the kitchen",
+      "question": "The old label says bedroom beside number 1 only. What is wrong with that?",
+      "answer": "the bedroom has two breakers. With number 1 off, one outlet there still has power"
+     },
+     {
+      "calls": "1: the living room. 2: the porch. 3: the hall, and it trips again as soon as it is on. 4: the kitchen",
+      "question": "What does the grown-up do with number 3?",
+      "answer": "the grown-up leaves it off and calls an electrician"
+     }
+    ]
+   },
+   "materials": "Paper and a pencil.",
+   "setup": "Draw a panel with four switches, 1 to 4. A grown-up switched off one at a time, and a helper in the rooms called out what went dark: {calls}. Read the calls aloud.",
+   "ask": "Say, \"Write beside each number what it serves.\" Then ask, \"{question}\" Answer: {answer}. Ask, \"Why does a grown-up label the panel before anything goes wrong?\" To cut the power in a hurry.",
+   "watch": [
+    {
+     "see": "Writes only what the calls prove.",
+     "means": "Your child may be keeping to the evidence.",
+     "next": "Ask, \"What do we still not know?\""
+    },
+    {
+     "see": "Trusts the old label.",
+     "means": "This is common.",
+     "next": "Say, \"Labels can be wrong. That is why a grown-up tries them.\""
+    },
+    {
+     "see": "Wants to try it at home.",
+     "means": "That is the fun part.",
+     "next": "Say, \"The panel is for a grown-up. You can draw it and write the list.\""
+    }
+   ],
+   "safety": "A drawing only. A child never touches the panel. Behind its metal cover parts stay live, also when the main breaker is off."
+  }
+ ],
+ "left_out": {
+  "replacing an outlet or switch": "the page treated it as a first job; left to an electrician",
+  "testing wires for power": "explained, not practiced"
+ },
+ "sources": [
+  "https://www.cpsc.gov/s3fs-public/513.pdf",
+  "https://ehs.washington.edu/system/files/resources/resetting-circuit-breakers.pdf",
+  "https://www.fluke.com/en-us/learn/blog/electrical/non-contact-voltage-detector-basics",
+  "https://www.cpsc.gov/s3fs-public/468_WhattoKnowGenerators_2022_v5.pdf",
+  "https://cpsc.gov/Newsroom/News-Releases/2026/As-Winter-Storms-Threaten-Millions-in-the-US-CPSC-Issues-Safety-Tips-to-Help-Families-Prevent-Carbon-Monoxide-Poisoning-and-Fires",
+  "https://extension.illinois.edu/energy/flooding (summary only)",
+  "https://www.esfi.org/?p=961 (summary only)",
+  "https://www.kcc.ks.gov/images/PDFs/electric/ESFI-Downed-Power-Lines.pdf",
+  "https://lafd.org/electrical-safety",
+  "https://esasafe.com/safety/storm-safety/flood-safety/",
+  "https://doi.idaho.gov/psa/electrical-safety"
+ ]
+}

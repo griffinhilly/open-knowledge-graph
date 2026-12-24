@@ -1,0 +1,163 @@
+{
+ "title": "Above and below",
+ "intro": "Your child is learning that above means higher than something and below means lower than it, so one thing can be above one thing and below another. The words work whether or not the things touch, and \"on top of\" and \"under\" are often right as well.",
+ "errors": {
+  "opposite-place": {
+   "means": "Your child may know it is about up and down, but not which word is which.",
+   "next": "Do both words in one turn: hand above, then hand below."
+  },
+  "another-place": {
+   "means": "The word may be new, or may mean only \"near\" to your child.",
+   "next": "Use your head and knees to show above and below."
+  }
+ },
+ "tasks": {
+  "pick-the-picture": {
+   "title": "Pick the picture",
+   "about": "This checks whether your child can hear \"above\" or \"below\" and pick the picture that fits."
+  },
+  "hand-above-hand-below": {
+   "title": "Hand above, hand below",
+   "materials": "Nothing to gather.",
+   "setup": "Stand facing each other. Keep your own hands still behind your back. Your child puts one flat hand on the {part}. Start there, because a hanging arm is already below.",
+   "say": "\"Move your hand {one} your {part}.\" Wait. \"Put it back on your {part}. Now move it {two} your {part}.\"",
+   "watch": [
+    {
+     "see": "Gets both right without looking to you for help.",
+     "means": "Your child may know both words.",
+     "next": "Let your child give the orders, and get one wrong now and then."
+    },
+    {
+     "see": "Does the opposite each time.",
+     "means": "Up and down may be clear, but not which word is which.",
+     "next": "Say \"higher\" with \"above\" and \"lower\" with \"below,\" and try again."
+    },
+    {
+     "see": "Leaves the hand on the {part} both times.",
+     "means": "Your child may be hearing only the body part.",
+     "next": "Move your own hand with your child: up for above, down for below."
+    },
+    {
+     "see": "Watches you for a clue.",
+     "means": "Your child may be reading faces and hands.",
+     "next": "Play it from behind your child."
+    }
+   ]
+  },
+  "not-in-it": {
+   "title": "Not in it",
+   "materials": "You need one {thing} and one {anchor}.",
+   "setup": "Hold the {anchor} still in the air, level with your child's chest. Give your child the {thing}.",
+   "say": "\"Hold the {thing} {word} the {anchor}.\" Do not point or glance to help.",
+   "watch": [
+    {
+     "see": "Holds it {word} the {anchor}, in the air.",
+     "means": "Your child may be following the word rather than habit.",
+     "next": "Ask for the other word."
+    },
+    {
+     "see": "Puts it in the {anchor}.",
+     "means": "This may be the usual thing to do with it.",
+     "next": "Ask what \"in\" looks like, then what \"{word}\" looks like."
+    },
+    {
+     "see": "Holds it in the opposite place.",
+     "means": "Your child may know it is about up and down, but not which word is which.",
+     "next": "Do \"above\" and \"below\" in one turn."
+    },
+    {
+     "see": "Holds it at the side.",
+     "means": "The word may sound like \"near\" to your child.",
+     "next": "Start with hands: high, then low."
+    }
+   ],
+   "safety": "If you use a block, it must be too big to swallow. A cup should be empty, and use nothing breakable."
+  },
+  "tell-the-toy": {
+   "title": "Tell the toy",
+   "materials": "You need two soft toys and a cloth.",
+   "setup": "Cover the second toy's eyes with the cloth. Hold the first toy in the air {word} {anchor}, without touching it.",
+   "say": "\"This toy cannot see. Where is its friend? Use words.\" If your child points, say, \"It cannot see your finger.\"",
+   "watch": [
+    {
+     "see": "Says \"{word},\" or another word that is true for this place.",
+     "means": "Your child can put a place into words.",
+     "next": "Move the toy from above to below, or from below to above, and ask again."
+    },
+    {
+     "see": "Says \"there,\" or points.",
+     "means": "Your child may know the place and not yet the word.",
+     "next": "Say it for your child: \"{word} {anchor}.\" Move the toy from above to below, or from below to above, and ask again."
+    },
+    {
+     "see": "Names only {anchor}.",
+     "means": "Your child may be halfway there.",
+     "next": "Ask, \"Is it higher or lower than that?\""
+    },
+    {
+     "see": "Says the opposite word.",
+     "means": "Your child may be mixing up the pair.",
+     "next": "Hold the toy above, then below, and say both words."
+    }
+   ]
+  },
+  "the-one-in-the-middle": {
+   "title": "The one in the middle",
+   "materials": "You need a {top} and a {mid}.",
+   "setup": "Put the {mid} on the {low}, and the {top} on the {mid}. For you to know: the {mid} is above the {low} and below the {top}.",
+   "say": "\"What is the {mid} above?\" Then ask, \"What is the {mid} below?\" Then, \"How can it be both?\"",
+   "watch": [
+    {
+     "see": "Answers both and says it depends what you compare with.",
+     "means": "Your child may know that these words need something to compare with.",
+     "next": "Move the {top} under the {mid} and ask what is true now."
+    },
+    {
+     "see": "Answers one and gets stuck on the other.",
+     "means": "Your child may think a thing is either above or below.",
+     "next": "Cover the {low} and ask. Then cover the {top} and ask."
+    },
+    {
+     "see": "Swaps the two.",
+     "means": "Your child may be mixing up the words, or may be naming what is above the {mid}.",
+     "next": "Touch the {mid} first, then move a finger up, then down."
+    },
+    {
+     "see": "Says it is in the middle.",
+     "means": "That is true, and a good way to see it.",
+     "next": "Ask what is on each side, up and down."
+    }
+   ],
+   "safety": "Use nothing breakable."
+  },
+  "look-up-look-down": {
+   "title": "Look up, look down",
+   "materials": "Nothing to gather.",
+   "setup": "Stand where you can both see {ref}. Many answers are right.",
+   "say": "\"Find things {word} {ref}.\" Take turns, two each.",
+   "watch": [
+    {
+     "see": "Names only things that are {word} it.",
+     "means": "Your child may be using the word in new places.",
+     "next": "Pick one of those things. Ask what else it is above, and what it is below."
+    },
+    {
+     "see": "Names things near {ref}, both high and low.",
+     "means": "Your child may hear the word as \"near.\"",
+     "next": "Ask about each one, \"Higher or lower than that?\""
+    },
+    {
+     "see": "Names things in the other direction.",
+     "means": "The two words may be mixed up.",
+     "next": "Point up and say \"above.\" Point down and say \"below.\""
+    },
+    {
+     "see": "Names one, then stops.",
+     "means": "Your child may be done, or stuck for names.",
+     "next": "Let your child point while you say the word."
+    }
+   ],
+   "safety": "Outside, stay away from traffic. No climbing and no leaning on windows."
+  }
+ }
+}

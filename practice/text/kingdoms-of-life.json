@@ -1,0 +1,136 @@
+{
+ "title": "Kingdoms of living things",
+ "intro": "Your child is learning that a kingdom is one of the widest groups of living things, sorted by how many cells, whether there is a nucleus, and how food is got.",
+ "errors": {
+  "counts-fungi-as-plants": {
+   "means": "Your child may be going by the way it grows out of the ground.",
+   "next": "Ask, \"Where is its green? What does it live on?\""
+  },
+  "goes-by-looks": {
+   "means": "Your child may be sorting by what is seen first, such as size or looks.",
+   "next": "Ask, \"How does it feed? What are its cells like?\""
+  },
+  "thinks-catching-means-animal": {
+   "means": "Your child may be going by the catching and call a flytrap an animal.",
+   "next": "Ask, \"What is its green for?\""
+  },
+  "thinks-germs-are-tiny-animals": {
+   "means": "Your child may picture germs as little bugs.",
+   "next": "Say, \"A germ is one single cell without a nucleus.\""
+  },
+  "thinks-groups-are-fixed": {
+   "means": "Your child may think of science as finished, with one true list.",
+   "next": "Say, \"The living things stay the same. People try to group them better.\""
+  },
+  "thinks-still-means-plant": {
+   "means": "Your child may be going by moving, so that what does not walk is a plant.",
+   "next": "Ask, \"How does it get its food?\""
+  },
+  "thinks-tiny-means-bacteria": {
+   "means": "Your child may take small for a group.",
+   "next": "Ask, \"Does it have a nucleus? How many cells?\""
+  },
+  "thinks-water-is-food": {
+   "means": "Your child may call everything food that is taken in.",
+   "next": "Say, \"Water gives no energy. Sugar or wood does.\""
+  },
+  "wrong-kingdom": {
+   "means": "Your child may not know this one yet.",
+   "next": "Ask, \"How does it get its food?\""
+  }
+ },
+ "lines": {
+  "kingdom": "In which kingdom does it belong? Tap one. Then tap the check mark.",
+  "kingdom.animal": "It has many cells and must eat other living things, also if it never walks.",
+  "kingdom.plant": "It has many cells and makes its own food from light.",
+  "kingdom.fungus": "It soaks up food from what it grows on. It makes no food from light.",
+  "kingdom.bacteria": "Each one is a single tiny cell without a nucleus.",
+  "kingdom.yeast": "Yeast is one cell, but it has a nucleus and is close kin to the mushrooms.",
+  "kingdom.flytrap": "It makes its food from light like other plants. The insects only give it minerals that its poor soil lacks.",
+  "king-why.log-food": "Where does it get its food? Tap one. Then tap the check mark.",
+  "king-why.log-food.why": "Fungi let juices out, break down dead wood and soak up what they can use.",
+  "king-why.pond-hunter": "Is it a bacterium? Tap one. Then tap the check mark.",
+  "king-why.pond-hunter.why": "Bacteria have no nucleus. Single cells with a nucleus, such as amoebas, are often called protists.",
+  "king-why.flytrap-kind": "What is it? Tap one. Then tap the check mark.",
+  "king-why.flytrap-kind.why": "It lives on food that it makes from light. The fly gives minerals.",
+  "king-why.coral-kind": "What is it? Tap one. Then tap the check mark.",
+  "king-why.coral-kind.why": "It must catch and eat its food. Many corals also get sugar from algae that live in them.",
+  "king-why.two-books": "How can that be? Tap one. Then tap the check mark.",
+  "king-why.two-books.why": "The single cells with a nucleus are the hardest to group. Six is a common number in schools.",
+  "king-why.archaea": "One group or two? Tap one. Then tap the check mark.",
+  "king-why.archaea.why": "Their outer layers and their working parts differ. That tells more than looks.",
+  "king-why.new-thing": "Where would you put it? Tap one. Then tap the check mark.",
+  "king-why.new-thing.why": "Threads that soak up food from outside are the mark of fungi. An animal takes food into its body first.",
+  "king-why.whale-ant": "What do the two share? Tap one. Then tap the check mark.",
+  "king-why.whale-ant.why": "A kingdom is a very wide group. Only a few basic things are shared.",
+  "king-why.yeast-kind": "Where does it belong? Tap one. Then tap the check mark.",
+  "king-why.yeast-kind.why": "Most fungi have many cells. Yeast is one that has only one."
+ },
+ "tasks": {
+  "which-kingdom": {
+   "title": "Which kingdom",
+   "about": "This checks whether your child can put living things in a kingdom."
+  },
+  "reasons-for-a-kingdom": {
+   "title": "Reasons for a kingdom",
+   "about": "This checks whether your child can give cells and food as reasons."
+  },
+  "three-questions-only": {
+   "title": "Three questions only",
+   "materials": "Nothing.",
+   "setup": "Think of {secret} and do not say it.",
+   "say": "\"I am thinking of something alive. You may ask me three questions, and then tell me its kingdom. Do not ask for its name or its kingdom.\" Your answers: how many cells: {c}. How it gets food: {f}. Nucleus: {n}. For anything else, answer as well as you can, or say you do not know. It belongs to {k}. Then ask, \"Which of your questions helped most? Which one was wasted?\"",
+   "watch": [
+    {
+     "see": "Asks how it feeds or how many cells it has.",
+     "means": "Your child may know what kingdoms are built on.",
+     "next": "Change places: your child thinks of something, and you ask."
+    },
+    {
+     "see": "Asks about color, size or where it lives.",
+     "means": "These help to guess the name, not the kingdom.",
+     "next": "Say, \"A green thing can be a frog. What does every plant do?\""
+    },
+    {
+     "see": "Asks whether it moves.",
+     "means": "This is a clue, not a proof: corals stay put, and some bacteria swim.",
+     "next": "Ask, \"Can you think of an animal that stays in one place?\""
+    },
+    {
+     "see": "Runs out of questions.",
+     "means": "Three is hard.",
+     "next": "Give two more, then play again with another one."
+    }
+   ]
+  },
+  "kingdoms-at-home": {
+   "title": "Kingdoms around you",
+   "materials": "Paper and a pencil.",
+   "setup": "Make four columns: animals, plants, fungi, bacteria. Add a fifth: hard to place.",
+   "say": "\"Find at least one for each column {where}.\" Help if needed: {hint}. Ask for each, \"How do you know? How does it get its food?\" Then ask, \"Which column was hardest to fill? Why?\" The answer is often bacteria, because nobody sees them, though they are everywhere.",
+   "watch": [
+    {
+     "see": "Puts something into hard to place and says why.",
+     "means": "This is just what scientists do with many single cells.",
+     "next": "Look it up together."
+    },
+    {
+     "see": "Puts mushrooms with the plants.",
+     "means": "This is the most common mix-up.",
+     "next": "Ask, \"Is there anything green on it? Where does its food come from?\""
+    },
+    {
+     "see": "Puts bacteria with the animals.",
+     "means": "Your child may think of germs as tiny bugs.",
+     "next": "Say, \"A flea has many thousands of cells. A bacterium has only one, without a nucleus.\""
+    },
+    {
+     "see": "Says there are none in our house.",
+     "means": "Your child may think only of dirt.",
+     "next": "Say, \"They are on every table and on all of us. Most do no harm.\""
+    }
+   ],
+   "safety": "Mold: look with the bag or box closed, do not open, sniff or taste; then a grown-up throws it away. Only plants you know are safe; no climbing plants on trunks (poison ivy, bare ones too); no berries, no mushrooms, nothing in the mouth. Wash hands after."
+  }
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "title": "How I have grown",
+ "intro": "Your child was once a small baby, and their body has grown. Growing is too slow to see, and it can come in small spurts with quiet times between, but old clothes, photos and outlines show it. Living bodies grow while shoes and toys do not, and each body grows in its own way and time, so compare your child only with their own past.",
+ "errors": {
+  "backwards": {
+   "means": "Your child may know the order and have started at the wrong end, or may have missed the word \"first\".",
+   "next": "Use two pictures and ask which one came first."
+  },
+  "mixed-order": {
+   "means": "Three pictures may be a lot to hold in mind, or the game itself may be new.",
+   "next": "Tell the story aloud with a toy or your own photos, two steps at a time."
+  }
+ },
+ "tasks": {
+  "it-used-to-fit": {
+   "title": "It used to fit",
+   "materials": "An old {thing} your child has outgrown, and one that fits now. If there is no old one, {instead}.",
+   "setup": "Lay the two side by side.",
+   "say": "\"Who could wear this one? Could you, when you were smaller? Why not now?\" Then ask, \"Did the {thing} get smaller? Or did something else happen?\" For you: your child's body grew, and the {thing} stayed the same. If it is borrowed or in a picture, say your child once wore one about that small.",
+   "watch": [
+    {
+     "see": "Says \"I grew,\" or names a part that got bigger, such as foot, head or body.",
+     "means": "Your child may see that their body has changed.",
+     "next": "Point to the one that fits now and ask, \"Will this one still fit next year?\""
+    },
+    {
+     "see": "Says the {thing} shrank.",
+     "means": "That can happen in the wash, so it is a fair idea.",
+     "next": "Say that some clothes do shrink. This one was this small from the start."
+    },
+    {
+     "see": "Says it is for babies.",
+     "means": "That is true, and there is more to it.",
+     "next": "Ask, \"Were you ever that small?\""
+    },
+    {
+     "see": "Wants to squeeze it on.",
+     "means": "That is a good test.",
+     "next": "With a real one, let your child try, and ask what is in the way. With a picture, hold your child's own {thing} beside it and talk."
+    }
+   ],
+   "safety": "Small things are a choking risk for a child under 3 or one who mouths things. Make no remarks about your child being big or small for their age.",
+   "values": {
+    "borrow one from a younger child": "borrow one from a child who is younger"
+   }
+  },
+  "my-hand-today": {
+   "title": "Trace and compare later",
+   "materials": "This one takes {wait}. You need paper and a crayon.",
+   "setup": "Draw around {part}, holding the crayon upright. Write the date and keep the paper safe. Plan to look again in {wait}, and tell your child when that is.",
+   "say": "Today, ask, \"What will it look like then? Show me with your finger.\" When the time comes, draw again, lay one drawing on the other and ask, \"What happened?\" Compare only with your child's own old outline. Little or no change is fine.",
+   "watch": [
+    {
+     "see": "Guesses a bit bigger.",
+     "means": "Your child may expect to go on growing.",
+     "next": "Ask, \"Which will grow, your body or the paper?\""
+    },
+    {
+     "see": "Guesses enormous.",
+     "means": "It may be a wish or a joke, and it is fun.",
+     "next": "Draw the giant one too."
+    },
+    {
+     "see": "Guesses the same.",
+     "means": "A body does feel the same from one day to the next.",
+     "next": "Show an old outline, photo or shoe."
+    },
+    {
+     "see": "Wants to compare with a friend, brother or sister.",
+     "means": "That is natural.",
+     "next": "Say, \"Everybody grows in their own way. Let us find your old one.\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Never rank children by size."
+  },
+  "then-and-now": {
+   "title": "Then and now",
+   "materials": "You need {look}.",
+   "setup": "Look at it together.",
+   "say": "\"How does a baby {job}? Show me.\" Then ask, \"How do you do it now? Show me.\" Every way of doing it now is right, with or without help, wheels, signs or a tube.",
+   "watch": [
+    {
+     "see": "Shows both ways.",
+     "means": "Your child may see that they have changed.",
+     "next": "Ask, \"What would you like to learn next?\""
+    },
+    {
+     "see": "Shows only the baby way.",
+     "means": "Being a baby is fun.",
+     "next": "Join in, then ask, \"And now?\""
+    },
+    {
+     "see": "Says \"I was never a baby.\"",
+     "means": "It is hard to picture.",
+     "next": "Tell one small true story, or say that all people start as babies."
+    },
+    {
+     "see": "Is sad, or has no baby photos.",
+     "means": "The past can be hard, or not known.",
+     "next": "Use a doll or a baby in a book, and stay with now."
+    }
+   ],
+   "safety": "Keep small food out of the pretend play. Tell only what you know and what your child may hear.",
+   "values": {
+    "ask for something": "ask for something",
+    "a doll, wrapped up as a baby": "a doll wrapped up as a baby"
+   }
+  },
+  "next-year": {
+   "title": "Bigger next year?",
+   "materials": "You need {grower} and {stays}. They can be real, in a picture or only talked about.",
+   "setup": "Put them side by side if you can.",
+   "say": "\"Think of next year. Which one will have grown? Which one will still be the size it is now? Why?\" For you: {grower} will most likely grow, and {stays} will not. The question is about change, and not about which of the two is larger.",
+   "watch": [
+    {
+     "see": "Picks the living one and says it grows.",
+     "means": "Your child may know that growing belongs to living things.",
+     "next": "Ask, \"What does it need so it can grow?\""
+    },
+    {
+     "see": "Says both.",
+     "means": "Your child may hope so, or may think time makes all things bigger.",
+     "next": "Ask, \"Has your cup grown since last year?\""
+    },
+    {
+     "see": "Says neither.",
+     "means": "Slow growth is hard to picture.",
+     "next": "Look at a photo from last year."
+    },
+    {
+     "see": "Says you get a bigger one from the store.",
+     "means": "That is true of shoes and cups.",
+     "next": "Ask, \"Is it the same one?\""
+    },
+    {
+     "see": "Names the one that is larger now, such as the shoe or the lamp post.",
+     "means": "Your child has compared the two sizes, and is right for that question.",
+     "next": "Ask, \"Which one will have changed by next year?\""
+    }
+   ],
+   "safety": "No touching animals you do not know. Small toys are a choking risk for a child under 3."
+  },
+  "nobody-saw-it": {
+   "title": "Nobody saw it grow",
+   "materials": "This one takes {wait}. For it you need {things}.",
+   "setup": "{do}.",
+   "say": "At the first look, ask, \"Is it growing right now? Can you see it?\" At the second look, ask, \"Is there more? When did that happen?\" For you: it grows a tiny bit at a time, too slowly to see.",
+   "watch": [
+    {
+     "see": "Says it grew a bit at a time, or while you slept and played.",
+     "means": "Your child may see that slow change adds up.",
+     "next": "Ask, \"What else grows like that?\""
+    },
+    {
+     "see": "Says it happened last night.",
+     "means": "It can seem sudden.",
+     "next": "Look together again tomorrow. Ask, \"Can you see any difference in one day?\""
+    },
+    {
+     "see": "Says it did not grow.",
+     "means": "That may be true so far.",
+     "next": "Wait longer."
+    },
+    {
+     "see": "Watches hard to catch it growing.",
+     "means": "That is a scientist's idea.",
+     "next": "Watch for one minute together, then ask what you would need to catch it."
+    }
+   ],
+   "safety": "You trim the nails. Wash hands after touching plants and soil. No tasting. Seeds are a choking risk for a child under 3.",
+   "values": {
+    "take it from the back, then take another after three months": "take a photo of it from the back, then take another after three months",
+    "a photo of your child's hair, if it is growing out": "a camera, and hair that your child is growing out"
+   }
+  },
+  "growing-up-order": {
+   "title": "Put growing in order",
+   "about": "This checks whether your child can put pictures of a living thing growing up in order, from first to last."
+  }
+ }
+}

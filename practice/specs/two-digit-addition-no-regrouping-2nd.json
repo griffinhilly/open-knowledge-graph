@@ -1,0 +1,460 @@
+{
+ "topic": "two-digit-addition-no-regrouping-2nd",
+ "understand": {
+  "like": "add like to like: tens to tens, ones to ones",
+  "place": "a single digit has no tens, so it goes to the ones: 42 + 5 is 47",
+  "order": "tens first or ones first: with no new ten nothing has to be changed later",
+  "part": "if one part is missing, start from the whole and see what was added"
+ },
+ "can": {
+  "add": {
+   "claim": "produce",
+   "does": "adds two-digit numbers with no new ten"
+  },
+  "gap": {
+   "claim": "produce",
+   "does": "finds a missing number in a sum"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "tells what went wrong in a sum"
+  },
+  "first": {
+   "claim": "explain",
+   "does": "compares tens first with ones first"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "finds sums for a given total"
+  }
+ },
+ "errors": {
+  "other-sum": {
+   "looks": "takes away instead of adding, or adds instead of taking away",
+   "suggests": "may have read past the sign",
+   "next": "point to the sign and say aloud what it asks"
+  },
+  "uses-the-sign-it-sees": {
+   "looks": "does the sign in sight with the two numbers in sight",
+   "suggests": "may not see that a part is missing",
+   "next": "put your answer in the empty place and read the whole line aloud: is it true?"
+  },
+  "one-off": {
+   "looks": "one too few or one too many",
+   "suggests": "may have lost count, or typed the wrong number",
+   "next": "count again, a finger on each step"
+  },
+  "misses-the-slip": {
+   "looks": "says that a wrong sum is right",
+   "suggests": "may not have checked",
+   "next": "add tens with tens, then ones with ones"
+  },
+  "takes-one-slip-for-the-other": {
+   "looks": "sees the slip, but names another",
+   "suggests": "may see that it is wrong, not why",
+   "next": "ask: is the answer too large or too small?"
+  },
+  "sees-a-slip-that-is-not-there": {
+   "looks": "finds a slip in a right sum",
+   "suggests": "may expect one every time",
+   "next": "work it out yourself first, then compare"
+  }
+ },
+ "lines": {
+  "ok": "Is it right?",
+  "ok.yes": "tens with tens and ones with ones: it is right",
+  "ok.tens": "the single ones belong in the ones place; they were added to the tens",
+  "ok.left": "one part of the second number was never added"
+ },
+ "tasks": [
+  {
+   "id": "two-digit-sums",
+   "can": "add",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "+",
+    "a": [
+     21,
+     76
+    ],
+    "b": [
+     12,
+     67
+    ],
+    "trades": [
+     0,
+     0
+    ],
+    "max": 99
+   },
+   "items": 8
+  },
+  {
+   "id": "what-is-missing",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "calc",
+   "params": {
+    "op": "+",
+    "a": [
+     21,
+     65
+    ],
+    "b": [
+     12,
+     56
+    ],
+    "trades": [
+     0,
+     0
+    ],
+    "max": 99,
+    "empty": "any"
+   },
+   "items": 8
+  },
+  {
+   "id": "did-every-part-go-home",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "ok",
+    "groups": {
+     "yes": "yes, it is right",
+     "tens": "no, ones went to the tens",
+     "left": "no, a part was left out"
+    },
+    "items": [
+     {
+      "t": "42 + 5 = 92",
+      "g": "tens",
+      "e": {
+       "yes": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "23 + 14 = 37",
+      "g": "yes",
+      "e": {
+       "tens": "sees-a-slip-that-is-not-there",
+       "left": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "51 + 36 = 57",
+      "g": "left",
+      "e": {
+       "yes": "misses-the-slip",
+       "tens": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "34 + 3 = 64",
+      "g": "tens",
+      "e": {
+       "yes": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "25 + 41 = 66",
+      "g": "yes",
+      "e": {
+       "tens": "sees-a-slip-that-is-not-there",
+       "left": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "62 + 27 = 82",
+      "g": "left",
+      "e": {
+       "yes": "misses-the-slip",
+       "tens": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "31 + 24 = 91",
+      "g": "tens",
+      "e": {
+       "yes": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "26 + 3 = 29",
+      "g": "yes",
+      "e": {
+       "tens": "sees-a-slip-that-is-not-there",
+       "left": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "15 + 62 = 17",
+      "g": "left",
+      "e": {
+       "yes": "misses-the-slip",
+       "tens": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "64 + 3 = 94",
+      "g": "tens",
+      "e": {
+       "yes": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "44 + 35 = 79",
+      "g": "yes",
+      "e": {
+       "tens": "sees-a-slip-that-is-not-there",
+       "left": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "13 + 45 = 53",
+      "g": "left",
+      "e": {
+       "yes": "misses-the-slip",
+       "tens": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "43 + 12 = 73",
+      "g": "tens",
+      "e": {
+       "yes": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "61 + 7 = 68",
+      "g": "yes",
+      "e": {
+       "tens": "sees-a-slip-that-is-not-there",
+       "left": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "36 + 52 = 38",
+      "g": "left",
+      "e": {
+       "yes": "misses-the-slip",
+       "tens": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "22 + 7 = 92",
+      "g": "tens",
+      "e": {
+       "yes": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "37 + 21 = 58",
+      "g": "yes",
+      "e": {
+       "tens": "sees-a-slip-that-is-not-there",
+       "left": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "24 + 53 = 74",
+      "g": "left",
+      "e": {
+       "yes": "misses-the-slip",
+       "tens": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "52 + 13 = 92",
+      "g": "tens",
+      "e": {
+       "yes": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "72 + 6 = 78",
+      "g": "yes",
+      "e": {
+       "tens": "sees-a-slip-that-is-not-there",
+       "left": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "31 + 27 = 38",
+      "g": "left",
+      "e": {
+       "yes": "misses-the-slip",
+       "tens": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "11 + 8 = 91",
+      "g": "tens",
+      "e": {
+       "yes": "misses-the-slip",
+       "left": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "56 + 33 = 89",
+      "g": "yes",
+      "e": {
+       "tens": "sees-a-slip-that-is-not-there",
+       "left": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "63 + 24 = 83",
+      "g": "left",
+      "e": {
+       "yes": "misses-the-slip",
+       "tens": "takes-one-slip-for-the-other"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "tens-first-or-ones-first",
+   "can": "first",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "43 + 25",
+      "s": 68,
+      "b": "47 + 25",
+      "t": 72,
+      "w": "6 tens first, then 12 ones: the 6 becomes a 7"
+     },
+     {
+      "a": "31 + 54",
+      "s": 85,
+      "b": "38 + 54",
+      "t": 92,
+      "w": "8 tens first, then 12 ones: the 8 becomes a 9"
+     },
+     {
+      "a": "52 + 16",
+      "s": 68,
+      "b": "56 + 16",
+      "t": 72,
+      "w": "6 tens first, then 12 ones: the 6 becomes a 7"
+     }
+    ]
+   },
+   "materials": "paper and pencil for both of you",
+   "setup": "write {a} two times, one for each of you",
+   "ask": "say: I start with the tens, you start with the ones; do we get the same? | compare | then the same with {b} | ask: what happened to the one who started with the tens? why did it not matter before? | answer: {s} both ways | {t} both ways, but: {w}",
+   "watch": [
+    {
+     "see": "says that both ways give the same total",
+     "means": "may see that order does not change a sum",
+     "next": "ask: which way do you like better, and why?"
+    },
+    {
+     "see": "says that you must always start with the ones",
+     "means": "may take a habit for a rule",
+     "next": "look at the first sum again: did my way go wrong?"
+    },
+    {
+     "see": "sees that in the second sum a new ten comes up",
+     "means": "has found the point",
+     "next": "ask: how can you tell before you start?"
+    },
+    {
+     "see": "starts with the tens in the second sum and leaves the tens as they were",
+     "means": "may forget to change them",
+     "next": "ask: where did the ten from the ones go?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "make-this-total",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": 68,
+      "e": "45 + 23, 31 + 37 or 50 + 18",
+      "x": "from 45 + 23, move ten: 35 + 33"
+     },
+     {
+      "t": 76,
+      "e": "45 + 31, 61 + 15 or 26 + 50",
+      "x": "from 45 + 31, move ten: 35 + 41"
+     },
+     {
+      "t": 57,
+      "e": "34 + 23, 41 + 16 or 27 + 30",
+      "x": "from 34 + 23, move ten: 24 + 33"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {t} in the middle of a sheet with a ring around it",
+   "ask": "say: find five sums of two numbers from 10 up that make {t}, with no new ten | ask: how can you be sure without adding it all again? | ask: take one sum and make another one from it by moving something from one number to the other; does the total stay? | answer: many ways, such as {e} | moving: {x}",
+   "watch": [
+    {
+     "see": "splits the tens and the ones each in a new way",
+     "means": "uses the two places",
+     "next": "ask: how many ways are there for the tens alone?"
+    },
+    {
+     "see": "takes any first number and works out the second",
+     "means": "finds the missing part",
+     "next": "ask: how did you find it so fast?"
+    },
+    {
+     "see": "finds a sum with a new ten, such as 39 and a number for the rest",
+     "means": "the total is right, the rule is not kept",
+     "next": "ask: do the ones make ten or more here?"
+    },
+    {
+     "see": "moves 1 from one number to the other",
+     "means": "may see that the total stays",
+     "next": "ask: what if you move ten?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "strips and squares, the digit that slipped over": "two-digit-addition-no-regrouping",
+  "when a new ten comes up": "regrouping-addition-trading-ones-for-tens"
+ },
+ "sources": [
+  "https://www.cpalms.org/PreviewStandard/Export/15286 (summary only)",
+  "https://ncetm.org.uk/classroom-resources/primm-114-addition-and-subtraction-two-digit-numbers-and-multiples-of-ten"
+ ]
+}

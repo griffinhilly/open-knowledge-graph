@@ -25,12 +25,22 @@ status: validated
 Regrouping is the process of combining ten individual ones into one ten. When adding, if you have 10 or more ones, you bundle them into a new ten and record the leftover ones. For example, 17 ones becomes 1 ten and 7 ones.
 
 ## How It's Best Learned
-Use bundles of ten sticks or base-ten blocks to physically show this trading. Have students practice bundling 10 ones repeatedly until the concept is automatic.
+1. No blocks to buy: cut strips of ten squares and single squares from squared paper, or bundle toothpicks in tens, with some loose ones. Set a rule: nobody keeps ten or more single ones. Ten of them go for one ten.
+2. Lay out 28 and add 7 ones, which gives 15 ones. Trade ten: 3 tens and 5 ones is 35.
+3. Look before you add. Do the ones make ten or more in 46 + 24, 34 + 52 and 39 + 45?
+4. Write 28 + 35. 8 and 5 make 13, so write 3 and put a little 1 above the tens.
+5. Ask what the little 1 is worth. Your child shows it: ten squares.
+6. Find the slip in 47 + 35 = 72 and in 47 + 35 = 712. The right total is 82.
+7. If your child is stuck, cover the tens, add only the ones and lay them out.
+
+Use blunt scissors, sitting down. A grown-up counts toothpicks out and in, and they are not for running about. Small pieces are a choking risk for a child under 3 or one who mouths things. Count them out and back in.
 
 ## Common Misconceptions
-- Misunderstanding what the regrouped ten represents.
-- Writing the regrouped number in the wrong place.
-- Forgetting to add the regrouped ten.
+- The new ten is left out: 47 + 35 = 72. Ask about how much it must be: 40 and 30 are 70, and 12 more.
+- All the ones stand in the ones place: 712. Ask, "Is that near 80?"
+- Your child thinks the little 1 is worth 1. It stands above the tens, so show ten squares.
+- The new ten and the ones are swapped, with 1 written below and the 2 above. Say that 12 is one ten and two ones.
+- Your child makes a new ten where there is none, as in 34 + 52. Cover the tens: 4 and 2 make 6.
 
 ## Questions
 
@@ -49,7 +59,7 @@ Use bundles of ten sticks or base-ten blocks to physically show this trading. Ha
   type: multiple-choice
   options:
     - "83 is correct — the carried digit just marks the ones column answer"
-    - "The correct answer is 93; she forgot to add the carried ten to the tens column (5 + 3 + 1 = 9)"
+    - "The correct answer is 93; she left the new ten out of the tens"
     - "The correct answer is 103; she should have carried a 1 to the hundreds column too"
     - "The correct answer is 83; carrying only applies when the ones sum exceeds 15"
   answer: 1

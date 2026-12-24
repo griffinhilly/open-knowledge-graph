@@ -1,0 +1,17 @@
+{
+ "id": "letter-recognition",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Identify which letters appear in a written word by recognizing their shapes and names\"",
+   "new": "    - \"Name the letters in a written word by their shapes\"",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"Because children's brains normally treat mirror-image shapes as the same object — a rule that must be overridden for letters\"",
+   "new": "    - \"Because brains usually treat a mirror image as the same thing\"",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

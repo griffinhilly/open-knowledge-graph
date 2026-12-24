@@ -1,0 +1,355 @@
+{
+ "topic": "asking-for-help",
+ "understand": {
+  "what": "asking for help = letting someone know you need them and what is wrong",
+  "ways": "words, showing, bringing the thing, calling out, taking someone by the hand all count",
+  "when": "some things can wait or be tried first | some need a grown-up now: someone is hurt, smoke or fire, lost, frightened or unsafe",
+  "high": "things up high: ask before climbing, not after",
+  "everyone": "grown-ups ask for help too",
+  "adult": "a child asks more easily when asking has worked before"
+ },
+ "can": {
+  "ask": {
+   "claim": "produce",
+   "does": "lets someone know that help is needed, by words or by showing"
+  },
+  "say": {
+   "claim": "produce",
+   "does": "says or shows what is wrong, so a helper who cannot see it can help"
+  },
+  "now": {
+   "claim": "explain",
+   "does": "tells apart what needs a grown-up now from what can wait"
+  },
+  "lost": {
+   "claim": "transfer",
+   "does": "practices staying put, calling out and finding someone who works there"
+  },
+  "both": {
+   "claim": "transfer",
+   "does": "gives help when a grown-up asks, sees that everyone asks"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "stuck-lid",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "stuck": "a big toy that child saw you shut inside a box with a tight lid",
+      "words": "open, please"
+     },
+     {
+      "stuck": "a coat zipper that will not start",
+      "words": "zip, please"
+     },
+     {
+      "stuck": "a sock with a knot in it and a soft toy inside",
+      "words": "help me undo it"
+     },
+     {
+      "stuck": "a cloth bag tied shut with a favorite toy inside",
+      "words": "untie it, please"
+     }
+    ]
+   },
+   "materials": "{stuck}",
+   "setup": "try it yourself first: too hard for this child, easy for you | child wants to use the thing | sit near, hands in lap, friendly face",
+   "ask": "say: can you do it? | wait about 10 seconds | do not offer help yet | if child asks in any way, help at once",
+   "watch": [
+    {
+     "see": "says a word, hands it to you, points, or looks at you and back at it",
+     "means": "all of these can be asking",
+     "next": "help straight away; say the words once: {words}"
+    },
+    {
+     "see": "keeps trying, calm",
+     "means": "may not want help yet | trying is good too",
+     "next": "wait; say: I am here if you want me"
+    },
+    {
+     "see": "gets it done without help",
+     "means": "it was not too hard today",
+     "next": "enjoy it; make it a little harder another day"
+    },
+    {
+     "see": "gives up and walks off",
+     "means": "may not have thought of asking",
+     "next": "go over with the thing; say: you can tell me, {words}"
+    },
+    {
+     "see": "asks before trying",
+     "means": "may want company, or may know it is too hard",
+     "next": "loosen it a little, let child finish"
+    },
+    {
+     "see": "gets upset",
+     "means": "too hard for now",
+     "next": "help now; pick something easier another day"
+    }
+   ],
+   "safety": "big toy only, nothing small enough to swallow | no plastic bags | no glass"
+  },
+  {
+   "id": "eyes-shut-helper",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "you",
+      "another grown-up or an older child"
+     ]
+    },
+    "rows": [
+     {
+      "job": "a sleeve that is inside out",
+      "clue": "what it is, and that it is the wrong way round"
+     },
+     {
+      "job": "a plastic cup standing upside down, and a toy that has to go in",
+      "clue": "that the cup has to be turned, then the toy goes in"
+     },
+     {
+      "job": "a low tower of blocks, and one more block beside the helper's hand",
+      "clue": "what to pick up, and where to put it"
+     },
+     {
+      "job": "a picture book held upside down",
+      "clue": "that the book has to be turned"
+     }
+    ]
+   },
+   "materials": "for the game: {job}",
+   "setup": "the helper is {who} | helper sits with eyes shut, holds the thing or has it right in front, and does not know what is wrong",
+   "ask": "helper says: my hands do the work, yours rest; my eyes are shut; what do you need? | helper does only what child tells or guides hands to do | useful to say: {clue}",
+   "watch": [
+    {
+     "see": "says what is wrong or guides your hands to it",
+     "means": "may see that a helper needs to know the problem",
+     "next": "do it; say which part of the message helped you"
+    },
+    {
+     "see": "says only: help",
+     "means": "a good start",
+     "next": "ask: help with what?"
+    },
+    {
+     "see": "says: that one, or points",
+     "means": "may forget that you cannot see",
+     "next": "say: my eyes are shut; what is it called?"
+    },
+    {
+     "see": "does it alone",
+     "means": "solved | fine",
+     "next": "swap: child shuts eyes, you ask for help"
+    }
+   ],
+   "safety": "stay seated while eyes are shut | child may keep own eyes open"
+  },
+  {
+   "id": "now-or-later",
+   "can": "now",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "Mo's friend has fallen and cannot get up",
+      "answer": "now; someone is hurt"
+     },
+     {
+      "event": "Mo smells smoke",
+      "answer": "now; go to the grown-up, do not look for the smoke"
+     },
+     {
+      "event": "the baby has put something small in its mouth",
+      "answer": "now; call out, a grown-up takes it out"
+     },
+     {
+      "event": "Mo wants the blue crayon and only has red",
+      "answer": "can wait, or use red for now"
+     },
+     {
+      "event": "Mo's shoe has come off",
+      "answer": "can wait, or Mo can try first"
+     },
+     {
+      "event": "Mo wants a toy from a very high shelf",
+      "answer": "can wait, but Mo must not climb; ask when the grown-up is free"
+     }
+    ]
+   },
+   "materials": "a toy as Mo | a second toy as a grown-up who is on the phone",
+   "setup": "say: the grown-up is busy talking | act out: {event}",
+   "ask": "ask: does Mo go and call right now, or can it wait a little? show me what Mo does | answer: {answer}",
+   "watch": [
+    {
+     "see": "makes Mo do what fits, such as call at once, wait, or put the shoe on alone",
+     "means": "may see what makes something urgent",
+     "next": "ask: why now, or why not now?"
+    },
+    {
+     "see": "makes Mo wait though someone is hurt or there is smoke",
+     "means": "may have learned never to interrupt",
+     "next": "say: for this you may always interrupt, even if I am on the phone, asleep or in the bath"
+    },
+    {
+     "see": "makes Mo call right now for a small thing",
+     "means": "safe, and common",
+     "next": "say: calling is fine; a small thing can wait until the talk is over"
+    },
+    {
+     "see": "when there is danger, makes Mo fix it, comfort the friend or take the thing out alone",
+     "means": "may want to be the helper | kind, and not enough",
+     "next": "say: fetch the grown-up first"
+    },
+    {
+     "see": "in the shelf story, makes Mo climb",
+     "means": "may not see a climb as a danger",
+     "next": "say: Mo asks first; now move real wanted things down low"
+    }
+   ],
+   "safety": "toys only, no real smoke, no real small thing | end calmly; stop if child is worried | show child how to wake you"
+  },
+  {
+   "id": "who-works-here",
+   "can": "lost",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "a store",
+      "person": "someone at the checkout or with a store name tag"
+     },
+     {
+      "place": "a library",
+      "person": "someone at the desk"
+     },
+     {
+      "place": "a museum",
+      "person": "a guard or someone at the front desk"
+     },
+     {
+      "place": "a swimming pool",
+      "person": "a lifeguard"
+     }
+    ]
+   },
+   "materials": "a real visit | your phone number on a card in the pocket or written inside a coat",
+   "setup": "at {place}, child next to you the whole time | calm voice, a minute at most",
+   "ask": "say: if you cannot see me, stop, stay in this place, and call my name | practice the calling once, softly where people need quiet | then: who works here? show me | likely: {person} | say: if one is close, tell them: I cannot find my grown-up | also: do not leave this place with anyone; I will come for you",
+   "watch": [
+    {
+     "see": "stops, calls, and shows someone who works there",
+     "means": "can do the steps with you near",
+     "next": "do it again in another place next week"
+    },
+    {
+     "see": "starts to go looking for you",
+     "means": "a natural thing to do",
+     "next": "practice: feet stop, voice calls"
+    },
+    {
+     "see": "calls you Mom, Dad or another family name only",
+     "means": "knows you by that name",
+     "next": "teach the name other people use for you"
+    },
+    {
+     "see": "shows a shopper or another visitor",
+     "means": "may not see the difference yet",
+     "next": "show what tells you: name tag, uniform, or standing behind the desk"
+    },
+    {
+     "see": "is shy to talk to a worker",
+     "means": "usual",
+     "next": "ask the worker together where something is; child can hand over the card"
+    },
+    {
+     "see": "looks worried",
+     "means": "enough for today",
+     "next": "say: I keep watch; this is only practice"
+    }
+   ],
+   "safety": "your eyes on child all the time, hold hands in crowds and parking lots | at a pool stay within arm's reach, and add to the words: move away from the water | never hide or pretend to leave as a test | do not count on a young child to remember this | when lost for real: if there is a pool or other water near, look in the water first and shout for the lifeguard; tell staff at once; call 911"
+  },
+  {
+   "id": "my-turn-to-ask",
+   "can": "both",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "job": [
+      "carry the other end of a towel",
+      "find the matching sock",
+      "hold a cloth or paper bag open",
+      "look and say if the picture hangs straight"
+     ],
+     "when": [
+      "while tidying up",
+      "before going out",
+      "after a meal"
+     ]
+    }
+   },
+   "materials": "things you are using anyway",
+   "setup": "{when} | a job where help is really useful",
+   "ask": "say: I need help; can you {job}? | afterward say what the help did: now it is done | child may say no",
+   "watch": [
+    {
+     "see": "helps",
+     "means": "likes to be needed",
+     "next": "ask again tomorrow with a new job"
+    },
+    {
+     "see": "helps in own way",
+     "means": "fine",
+     "next": "use it if you can"
+    },
+    {
+     "see": "says no",
+     "means": "a real question can get a no",
+     "next": "say: ok; and do it another way, cheerfully"
+    },
+    {
+     "see": "asks you for help soon after",
+     "means": "may have seen that asking is ordinary",
+     "next": "help, and say: glad you asked"
+    }
+   ],
+   "safety": "light, clean, unbreakable things only"
+  }
+ ],
+ "left_out": {
+  "asking when scared": "feeling-scared has a card for a scared toy that calls its grown-up",
+  "which people are safe": "needs its own adult-led talk; see feeling-safe-and-trust",
+  "calling 911 on a phone": "worth teaching with the adult; never dial for practice; not a card because it cannot be tried safely",
+  "any screen quiz": "choosing a picture shows that the rule is known, not that the child asks",
+  "staged tests with strangers": "frightening and not for families"
+ }
+}

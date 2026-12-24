@@ -1,0 +1,578 @@
+{
+ "topic": "giving-reasons-for-opinions",
+ "understand": {
+  "what": "a reason answers: why do you think so?",
+  "fits": "a good reason is true and has to do with the opinion",
+  "other": "somebody else can have good reasons too; knowing them makes your own thinking better",
+  "taste": "for pure taste, such as a favorite color, liking it is enough",
+  "no": "nobody owes a reason for saying no to being touched, and nobody has to defend how they look or what their family believes",
+  "mind": "you may change your mind for a good reason, and keep it if there is none"
+ },
+ "can": {
+  "pick": {
+   "claim": "recognize",
+   "does": "tells a reason from a repeat and from something beside the point"
+  },
+  "side": {
+   "claim": "recognize",
+   "does": "tells what a reason speaks for"
+  },
+  "give": {
+   "claim": "produce",
+   "does": "gives two reasons and the best one of the other side"
+  },
+  "change": {
+   "claim": "explain",
+   "does": "says what would change the own mind"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses reasons for a real choice at home"
+  }
+ },
+ "errors": {
+  "repeats-the-opinion": {
+   "looks": "takes the opinion in other words for a reason",
+   "suggests": "may hear because and stop there",
+   "next": "ask: why? does this tell me anything new?"
+  },
+  "true-but-beside-the-point": {
+   "looks": "takes something true that has nothing to do with it",
+   "suggests": "may think that true is enough",
+   "next": "ask: if this were not so, would you think otherwise?"
+  },
+  "loud-or-many-is-no-reason": {
+   "looks": "takes being sure, being many or being the boss for a reason",
+   "suggests": "may think that a strong voice makes a strong reason",
+   "next": "ask: what do these people know about it?"
+  },
+  "for-taken-as-against": {
+   "looks": "mixes up the two sides",
+   "suggests": "may have thought of the own view, or lost the question",
+   "next": "say the idea again; then: does this make you want it more, or less?"
+  },
+  "beside-the-point-taken-in": {
+   "looks": "counts something that speaks for neither side",
+   "suggests": "may think that everything about the thing is a reason",
+   "next": "ask: does it make the idea better or worse?"
+  },
+  "sees-no-bearing": {
+   "looks": "says that a reason speaks for neither side",
+   "suggests": "may not see the step in between",
+   "next": "say the missing step: and so it would be better, or worse, because"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-is-a-reason",
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "reason",
+    "items": [
+     {
+      "id": "recess",
+      "show": "“Recess should be longer.”",
+      "a": "We come back rested.",
+      "no": {
+       "It should not be so short.": "repeats-the-opinion",
+       "Recess starts at ten o’clock.": "true-but-beside-the-point"
+      }
+     },
+     {
+      "id": "bench",
+      "show": "“The bus stop needs a bench.”",
+      "a": "Some people cannot stand for long.",
+      "no": {
+       "There really ought to be a bench at the stop.": "repeats-the-opinion",
+       "The bus is blue and has two doors.": "true-but-beside-the-point"
+      }
+     },
+     {
+      "id": "pet",
+      "show": "“A cat would suit our small flat.”",
+      "a": "It needs no walks outside.",
+      "no": {
+       "Cats and small flats go well together.": "repeats-the-opinion",
+       "My aunt’s cat is called Pepper.": "true-but-beside-the-point"
+      }
+     },
+     {
+      "id": "game",
+      "show": "“Let us play chess, not cards.”",
+      "a": "Some of our cards are missing.",
+      "no": {
+       "I said so first.": "loud-or-many-is-no-reason",
+       "The box of the chess game is brown.": "true-but-beside-the-point"
+      }
+     },
+     {
+      "id": "light",
+      "show": "“The bike needs a new light.”",
+      "a": "The old one goes out when it rains.",
+      "no": {
+       "Everybody at school says so.": "loud-or-many-is-no-reason",
+       "A new light is what the bike needs.": "repeats-the-opinion"
+      }
+     },
+     {
+      "id": "book",
+      "show": "“This is a good book for a trip.”",
+      "a": "Its stories are short.",
+      "no": {
+       "It is very good to take along.": "repeats-the-opinion",
+       "It was printed in the spring.": "true-but-beside-the-point"
+      }
+     },
+     {
+      "id": "garden",
+      "show": "“Beans are a good first plant to grow.”",
+      "a": "They usually come up within two weeks.",
+      "no": {
+       "I am completely sure about it.": "loud-or-many-is-no-reason",
+       "The word beans has five letters.": "true-but-beside-the-point"
+      }
+     },
+     {
+      "id": "door",
+      "show": "“We should paint the door yellow.”",
+      "a": "Visitors would find it more easily.",
+      "no": {
+       "It should be yellow.": "repeats-the-opinion",
+       "My big brother wants it.": "loud-or-many-is-no-reason"
+      }
+     },
+     {
+      "id": "walk",
+      "show": "“We should walk to the library.”",
+      "a": "It is hard to find a parking place there.",
+      "no": {
+       "Walking there is the thing to do.": "repeats-the-opinion",
+       "The library has a green roof.": "true-but-beside-the-point"
+      }
+     },
+     {
+      "id": "list",
+      "show": "“Write a list before you shop.”",
+      "a": "You forget less.",
+      "no": {
+       "A list is something that you should write.": "repeats-the-opinion",
+       "Most lists are longer than they are wide.": "true-but-beside-the-point"
+      }
+     },
+     {
+      "id": "window",
+      "show": "“Let us eat by the window.”",
+      "a": "There is more light.",
+      "no": {
+       "I am older, so I decide.": "loud-or-many-is-no-reason",
+       "Windows are made of glass.": "true-but-beside-the-point"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "for-or-against",
+   "can": "side",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "sunday",
+    "groups": {
+     "pro": "for the idea",
+     "con": "against the idea",
+     "off": "for neither side"
+    },
+    "items": [
+     {
+      "t": "Many people work all week and have no other day to come.",
+      "g": "pro",
+      "e": {
+       "con": "for-taken-as-against",
+       "off": "sees-no-bearing"
+      }
+     },
+     {
+      "t": "Children could do homework there on the last free day.",
+      "g": "pro",
+      "e": {
+       "con": "for-taken-as-against",
+       "off": "sees-no-bearing"
+      }
+     },
+     {
+      "t": "People would have a warm place on Sundays that costs nothing.",
+      "g": "pro",
+      "e": {
+       "con": "for-taken-as-against",
+       "off": "sees-no-bearing"
+      }
+     },
+     {
+      "t": "On other days there are never enough seats.",
+      "g": "pro",
+      "e": {
+       "con": "for-taken-as-against",
+       "off": "sees-no-bearing"
+      }
+     },
+     {
+      "t": "The bus runs past it on Sundays too.",
+      "g": "pro",
+      "e": {
+       "con": "for-taken-as-against",
+       "off": "sees-no-bearing"
+      }
+     },
+     {
+      "t": "Three people already offered to help on Sundays.",
+      "g": "pro",
+      "e": {
+       "con": "for-taken-as-against",
+       "off": "sees-no-bearing"
+      }
+     },
+     {
+      "t": "Families could go there together on Sundays.",
+      "g": "pro",
+      "e": {
+       "con": "for-taken-as-against",
+       "off": "sees-no-bearing"
+      }
+     },
+     {
+      "t": "Somebody would have to work on their free day.",
+      "g": "con",
+      "e": {
+       "pro": "for-taken-as-against",
+       "off": "sees-no-bearing"
+      }
+     },
+     {
+      "t": "Heating the building one more day costs money.",
+      "g": "con",
+      "e": {
+       "pro": "for-taken-as-against",
+       "off": "sees-no-bearing"
+      }
+     },
+     {
+      "t": "The town would have to buy fewer new books to pay for it.",
+      "g": "con",
+      "e": {
+       "pro": "for-taken-as-against",
+       "off": "sees-no-bearing"
+      }
+     },
+     {
+      "t": "In a test month hardly anybody came on Sundays.",
+      "g": "con",
+      "e": {
+       "pro": "for-taken-as-against",
+       "off": "sees-no-bearing"
+      }
+     },
+     {
+      "t": "The cleaning is done on Sundays, when it is empty.",
+      "g": "con",
+      "e": {
+       "pro": "for-taken-as-against",
+       "off": "sees-no-bearing"
+      }
+     },
+     {
+      "t": "Neighbors would lose their one quiet day on that street.",
+      "g": "con",
+      "e": {
+       "pro": "for-taken-as-against",
+       "off": "sees-no-bearing"
+      }
+     },
+     {
+      "t": "It would have to close on Wednesdays, when school groups come.",
+      "g": "con",
+      "e": {
+       "pro": "for-taken-as-against",
+       "off": "sees-no-bearing"
+      }
+     },
+     {
+      "t": "The library was built from red bricks.",
+      "g": "off",
+      "e": {
+       "pro": "beside-the-point-taken-in",
+       "con": "beside-the-point-taken-in"
+      }
+     },
+     {
+      "t": "The word Sunday has six letters.",
+      "g": "off",
+      "e": {
+       "pro": "beside-the-point-taken-in",
+       "con": "beside-the-point-taken-in"
+      }
+     },
+     {
+      "t": "A library lends books.",
+      "g": "off",
+      "e": {
+       "pro": "beside-the-point-taken-in",
+       "con": "beside-the-point-taken-in"
+      }
+     },
+     {
+      "t": "The tallest shelf stands next to the door.",
+      "g": "off",
+      "e": {
+       "pro": "beside-the-point-taken-in",
+       "con": "beside-the-point-taken-in"
+      }
+     },
+     {
+      "t": "Monday comes after Sunday.",
+      "g": "off",
+      "e": {
+       "pro": "beside-the-point-taken-in",
+       "con": "beside-the-point-taken-in"
+      }
+     },
+     {
+      "t": "The sign over the door has gold letters.",
+      "g": "off",
+      "e": {
+       "pro": "beside-the-point-taken-in",
+       "con": "beside-the-point-taken-in"
+      }
+     },
+     {
+      "t": "My cousin once lost her library card.",
+      "g": "off",
+      "e": {
+       "pro": "beside-the-point-taken-in",
+       "con": "beside-the-point-taken-in"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "two-for-one-against",
+   "can": "give",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "Is it better to live near a park or near a store?",
+      "o": "a park: a place to play that costs nothing; a store: no long way with heavy bags"
+     },
+     {
+      "q": "Is a rainy day a good day?",
+      "o": "good: plants need it; not good: games outside are called off"
+     },
+     {
+      "q": "Should people take off their shoes at the door?",
+      "o": "yes: the floor stays clean; no: some feet get cold, and it takes time"
+     },
+     {
+      "q": "Is a paper book better than a book on a screen?",
+      "o": "paper: needs no power; screen: letters can be made larger"
+     },
+     {
+      "q": "Should a class have a pet?",
+      "o": "yes: everybody learns to care for it; no: somebody must feed it in the vacation, and some get ill from fur"
+     }
+    ]
+   },
+   "materials": "nothing, or paper for notes",
+   "setup": "ask the question: {q} | you take the side that your child does not take",
+   "ask": "your child gives an opinion and two reasons, each with because | then the hard part: what is the best reason on the other side? | then you do the same for yours | some reasons: {o} | ask at the end: did a reason of the other side make you stop and think?",
+   "watch": [
+    {
+     "see": "gives a strong reason for the other side",
+     "means": "may see that a good reason on the other side does not make one’s own wrong",
+     "next": "ask: and what do you answer to it?"
+    },
+    {
+     "see": "picks a silly reason for the other side",
+     "means": "an easy one to beat",
+     "next": "ask: what would the smartest person on that side say?"
+    },
+    {
+     "see": "says: because it is better, or because I like it",
+     "means": "the opinion once more; for a pure matter of taste that is enough",
+     "next": "ask: what would I notice if I tried it?"
+    },
+    {
+     "see": "has an opinion and no words for the reason",
+     "means": "may feel it before knowing why",
+     "next": "ask: think of one time when it was so; what happened?"
+    },
+    {
+     "see": "has no opinion",
+     "means": "fine; one can also not know yet",
+     "next": "ask: what would you need to know to decide?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-would-change-your-mind",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "the quickest way to the store",
+      "c": "walk or ride both ways and take the time"
+     },
+     {
+      "x": "which paper airplane folds are best for flying far",
+      "c": "three throws each, and measure"
+     },
+     {
+      "x": "the best place in the home to read",
+      "c": "try each place for ten minutes; look at light, noise and chair"
+     },
+     {
+      "x": "the best way to pack a bag so that nothing gets crushed",
+      "c": "pack it both ways, shake it, open it"
+     }
+    ]
+   },
+   "materials": "what you need to try it out",
+   "setup": "each of you says what you think about {x}, and why | you need not agree",
+   "ask": "before you try anything, each finishes this sentence: I would change my mind if ... | then find out: {c} | then each says: I still think so because ..., or: I have changed my mind because ...",
+   "watch": [
+    {
+     "see": "names something that could really happen",
+     "means": "may see that a reason can be tested",
+     "next": "ask: how sure are you now, before we try?"
+    },
+    {
+     "see": "says: nothing would change my mind",
+     "means": "that can be said about taste; here something can be tested",
+     "next": "ask: what if it went against you three times?"
+    },
+    {
+     "see": "changes the view to please you",
+     "means": "being kind is not a reason",
+     "next": "say: I only want to know what you think; which reason moved you?"
+    },
+    {
+     "see": "keeps the view with a new reason",
+     "means": "also good, if the reason fits what you both saw",
+     "next": "ask: what did we see that speaks for it?"
+    }
+   ],
+   "safety": "walk together, and mind the traffic: finding the quickest way is no race | airplanes away from faces"
+  },
+  {
+   "id": "ask-for-something-with-reasons",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "what you do together on a free afternoon"
+     },
+     {
+      "w": "where a piece of furniture or a picture should be"
+     },
+     {
+      "w": "which book or film you share next"
+     },
+     {
+      "w": "who does which job at home this week"
+     }
+    ]
+   },
+   "materials": "nothing",
+   "setup": "choose something that is really open: {w} | say at the start who decides, and that a no is possible",
+   "ask": "your child makes a proposal with two reasons, one of them good for somebody else as well | you ask one real question | then decide, and say which reason counted",
+   "watch": [
+    {
+     "see": "finds a reason that matters to the other person",
+     "means": "may think about who is listening",
+     "next": "say which reason moved you, also if the answer is no"
+    },
+    {
+     "see": "gives reasons only for the own gain",
+     "means": "honest, and a start",
+     "next": "ask: what is in it for the others?"
+    },
+    {
+     "see": "gets loud, or begs",
+     "means": "may have learned that it works",
+     "next": "say: I will listen to reasons; which is your best one?"
+    },
+    {
+     "see": "asks why you decided against it",
+     "means": "a fair question",
+     "next": "give your true reason, in one sentence"
+    }
+   ],
+   "safety": "furniture: a grown-up moves what is heavy"
+  }
+ ],
+ "left_out": {
+  "facts and matters of taste": "true-and-false-statements",
+  "why somebody else sees it differently": "different-points-of-view"
+ },
+ "sources": [
+  "https://scielo.br/j/prc/a/TPGTJw39vwJRB5yzz8R768g/abstract/?lang=en",
+  "https://link.springer.com/article/10.1007/s10212-024-00914-6 (summary only)"
+ ],
+ "lines": {
+  "reason.recess": "Which one is a reason for it?",
+  "reason.recess.why": "being rested speaks for a longer break; not so short only says it again",
+  "reason.bench": "Which one is a reason for it?",
+  "reason.bench.why": "it tells who would be helped, and how",
+  "reason.pet": "Which one is a reason for it?",
+  "reason.pet.why": "it tells what makes a cat fit; go well together only says it again",
+  "reason.game": "Which one is a reason for it?",
+  "reason.game.why": "with cards missing, a card game does not work, and chess does",
+  "reason.light": "Which one is a reason for it?",
+  "reason.light.why": "it tells what is wrong with the old one; many voices do not make a thing so",
+  "reason.book": "Which one is a reason for it?",
+  "reason.book.why": "it tells what makes the book fit a trip; very good to take along only says it again",
+  "reason.garden": "Which one is a reason for it?",
+  "reason.garden.why": "quick growth helps somebody who is just beginning",
+  "reason.door": "Which one is a reason for it?",
+  "reason.door.why": "a bright door is easy to see; somebody’s wish says that they want it, not why it is good",
+  "reason.walk": "Which one is a reason for it?",
+  "reason.walk.why": "it tells what walking would spare you",
+  "reason.list": "Which one is a reason for it?",
+  "reason.list.why": "it tells what the list is good for",
+  "reason.window": "Which one is a reason for it?",
+  "reason.window.why": "more light makes that place better for eating",
+  "sunday": "The idea: the town library should open on Sundays. What does this sentence speak for?",
+  "sunday.pro": "it shows why the idea is good, or why it would work",
+  "sunday.con": "it tells of a cost or a trouble, or makes one doubt that it is worth it",
+  "sunday.off": "it may be true, but it makes the idea no better and no worse"
+ }
+}

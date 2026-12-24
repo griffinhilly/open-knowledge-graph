@@ -1,0 +1,157 @@
+{
+ "title": "Real and pretend",
+ "intro": "Your child is learning that real things are not all of one kind, and that \"real\" can mean it is there, or it is the genuine thing. Some cases stay open.",
+ "errors": {
+  "only-things-are-real": {
+   "means": "Your child may think that real means you can touch it.",
+   "next": "Ask, \"What does it do? How could somebody notice it or measure it?\""
+  },
+  "story-taken-for-real": {
+   "means": "Your child may know it so well that it feels real.",
+   "next": "Ask, \"Where could we go to meet it?\""
+  },
+  "thing-or-happening": {
+   "means": "The line between a thing and a happening is not easy.",
+   "next": "Ask, \"Could you put it in a box and find it there tomorrow?\""
+  },
+  "mixes-up-genuine-and-there": {
+   "means": "The word real is used both for being there and for being genuine.",
+   "next": "Ask, \"A real what?\""
+  },
+  "nothing-about-it-is-real": {
+   "means": "Your child may give up on the whole because a part is made up.",
+   "next": "Ask, \"Which part could you photograph?\""
+  },
+  "agreed-means-not-real": {
+   "means": "Your child may think that made by people means made up.",
+   "next": "Ask, \"What happens in the store if you hand it over?\""
+  }
+ },
+ "tasks": {
+  "hold-it-or-not": {
+   "title": "Hold it or not?",
+   "about": "This checks whether your child can sort real things, real happenings and made-up things."
+  },
+  "real-in-what-way": {
+   "title": "Real in what way?",
+   "about": "This checks whether your child can say in what way something is real."
+  },
+  "a-real-what": {
+   "title": "A real what?",
+   "materials": "You need {m}.",
+   "setup": "Look at it together.",
+   "say": "Ask, \"Is it real?\" Whatever the answer, ask back, \"A real what?\" Ask, \"How could you show it to somebody who does not believe you?\" It is: {y}. It is not: {n}. Then your child finds the next thing in the room to ask about.",
+   "watch": [
+    {
+     "see": "Says it is a real this, but no real that.",
+     "means": "Your child may see that real needs a second word.",
+     "next": "Ask, \"Is there something that is not a real anything?\""
+    },
+    {
+     "see": "Says only yes or only no.",
+     "means": "Your child may have one of the two meanings in mind.",
+     "next": "Ask, \"A real what?\""
+    },
+    {
+     "see": "Finds a test: touch it, use it, look behind it.",
+     "means": "Your child may see how one finds out.",
+     "next": "Ask, \"Which test works for wind, or for a sound?\""
+    },
+    {
+     "see": "Makes jokes with it.",
+     "means": "That is a good sign.",
+     "next": "Join in, then ask which joke was nearly true."
+    },
+    {
+     "see": "Is afraid of something made up, such as a monster at night.",
+     "means": "The fear is real, also when the monster is not.",
+     "next": "Do not laugh and do not argue. Say, \"You are scared, and I am here.\" Ask, \"What would help you now?\" Ask gently whether something happened that frightened them. If someone may have hurt or scared your child, believe your child, and get help."
+    }
+   ],
+   "safety": "Coins and small toys are a choking risk for a child under 3 or one who mouths things. A mirror stays on the wall."
+  },
+  "make-something-count": {
+   "title": "Make something count",
+   "materials": "You need {t}, or what it takes to make it, and paper for the rule.",
+   "setup": "Say, \"Today we make something that counts only because we agree.\"",
+   "say": "Agree what it stands for: {t} means {d}, or something of your own. Write the rule down and use it until evening. Then ask, \"Did it work? Would it work in the house next door? What would make it stop? Is it real, then? What do we each think?\"",
+   "watch": [
+    {
+     "see": "Sees that it works as long as everybody keeps to it.",
+     "means": "Your child may see how money and rules can be real.",
+     "next": "Ask, \"What else works like that? A red light, a border, a name?\""
+    },
+    {
+     "see": "Says that it is not real, since you made it up.",
+     "means": "That is a serious view.",
+     "next": "Ask, \"And yet something happened because of it. What was that?\""
+    },
+    {
+     "see": "Tries to make more tickets.",
+     "means": "It is a clever test of the rule.",
+     "next": "Ask, \"What would then happen to what a ticket is worth?\""
+    },
+    {
+     "see": "Forgets it.",
+     "means": "Then it did not count for long, and that is an answer too.",
+     "next": "Ask, \"What helps people to remember what they have agreed on?\""
+    }
+   ],
+   "safety": "Buttons are a choking risk for a child under 3 or one who mouths things. Put tape flat on the floor, away from stairs, so that nobody trips."
+  },
+  "hard-to-decide": {
+   "title": "Hard to decide",
+   "materials": "You need nothing.",
+   "setup": "Say, \"Here is one that thinkers do not agree on. Is it real? {x}.\"",
+   "say": "One of you finds a reason for real, the other a reason for not real. Then swap sides. One for: {f}. One against: {g}. Ask, \"Which one do you find stronger today? What would you have to say real means?\" There is no last word here.",
+   "watch": [
+    {
+     "see": "Says what real should mean, and then decides.",
+     "means": "That is just what thinkers do.",
+     "next": "Try the same meaning on something else and ask, \"Does it still work?\""
+    },
+    {
+     "see": "Wants to know the right answer.",
+     "means": "Most questions have one. This one is still open.",
+     "next": "Say, \"People have asked this for a very long time. Which reason is the best so far?\""
+    },
+    {
+     "see": "Brings up something that your family or others believe in.",
+     "means": "It may be a serious question.",
+     "next": "Listen. You may say what you believe, and that others believe otherwise. Nobody has to settle it now. Do not sort it into real and pretend as a game."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kinds": "What is this? Tap one. Then tap the check mark.",
+  "kinds.thing": "It takes up room, and one could touch it, now or with the right tools.",
+  "kinds.other": "It happens, or one can see, hear, smell, feel or measure it. Still, one cannot put it in a box.",
+  "kinds.story": "It lives in tales and pictures. Nobody can go and meet it.",
+  "sense.car": "What is true? Tap one. Then tap the check mark.",
+  "sense.car.why": "It is there, and it is a genuine toy. Nobody can drive to work in it.",
+  "sense.rose": "What is true? Tap one. Then tap the check mark.",
+  "sense.rose.why": "The silk is there. It is no genuine rose.",
+  "sense.actor": "What is real here? Tap one. Then tap the check mark.",
+  "sense.actor.why": "Paul is there and one hears him. The king is a part he plays.",
+  "sense.money": "Why does that work? Tap one. Then tap the check mark.",
+  "sense.money.why": "The paper is cheap. It counts because everybody there accepts it.",
+  "sense.game": "What happens? Tap one. Then tap the check mark.",
+  "sense.game.why": "Nobody has agreed that play money counts there.",
+  "sense.rule": "What is true? Tap one. Then tap the check mark.",
+  "sense.rule.why": "Made by people is not the same as made up in a tale. The players keep to it.",
+  "sense.dream": "What is real here? Tap one. Then tap the check mark.",
+  "sense.dream.why": "He did dream, and his heart does pound. There was no fall.",
+  "sense.story": "What is true? Tap one. Then tap the check mark.",
+  "sense.story.why": "A made-up person can bring up a real feeling.",
+  "sense.wind": "What is true? Tap one. Then tap the check mark.",
+  "sense.wind.why": "Many real things are known by what they do.",
+  "sense.photo": "What is on the table? Tap one. Then tap the check mark.",
+  "sense.photo.why": "The photo is there. Grandpa is where he lives."
+ }
+}

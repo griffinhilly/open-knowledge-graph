@@ -1,0 +1,540 @@
+{
+ "topic": "tall-tales",
+ "understand": {
+  "what": "a tall tale is told as if it were true, and stretched until it cannot be",
+  "joke": "it is a joke that teller and listener share; a lie wants to be believed, a tall tale wants to be seen through in the end",
+  "how": "start with something real: a cold night, a strong worker, a big fish; make it bigger; add exact numbers; keep a serious face",
+  "not": "no spell does it, as in a fairy tale; animals do not teach a lesson, as in a fable",
+  "who": "some heroes grew out of real people, such as Davy Crockett and John Chapman, called Johnny Appleseed; Pecos Bill was thought up by a writer; tales of Paul Bunyan were told by loggers and then spread by a lumber company’s ads and by books",
+  "world": "people in many countries tell stretched stories; the American ones are only the best known here"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells a stretched line from a rare true thing and from magic"
+  },
+  "shows": {
+   "claim": "recognize",
+   "does": "says what a stretch tells about the hero"
+  },
+  "stretch": {
+   "claim": "produce",
+   "does": "stretches a true thing and tells it with a serious face"
+  },
+  "under": {
+   "claim": "explain",
+   "does": "finds what could be true in a tale and what the tellers admired"
+  },
+  "real": {
+   "claim": "transfer",
+   "does": "asks how to find out what is true about a famous hero"
+  }
+ },
+ "errors": {
+  "rare-is-impossible": {
+   "looks": "calls a rare but real thing a tall tale",
+   "suggests": "may go by what they have seen themselves; children often take unlikely for impossible",
+   "next": "ask: is it only rare, or could it never be? look it up"
+  },
+  "magic-for-stretch": {
+   "looks": "takes a stretched line for magic",
+   "suggests": "may put all impossible things in one pile",
+   "next": "ask: is there a spell or a magic thing? or is something real only made much too big?"
+  },
+  "stretch-for-magic": {
+   "looks": "takes magic for a stretch",
+   "suggests": "may put all impossible things in one pile",
+   "next": "ask: what did it, a spell or a very big somebody?"
+  },
+  "takes-it-as-true": {
+   "looks": "says a stretched line could happen",
+   "suggests": "may have been caught by the serious telling",
+   "next": "ask: what would really happen?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a close neighbor of the right answer",
+   "suggests": "may be settling on the first one that seems to fit",
+   "next": "read all three, then try each one before choosing"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer the clue does not fit",
+   "suggests": "may be new, or a guess",
+   "next": "read the clue again and say in own words what it tells"
+  }
+ },
+ "tasks": [
+  {
+   "id": "rare-stretched-or-magic",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "sortit",
+    "groups": {
+     "r": "rare, but it happens",
+     "t": "a tall-tale stretch",
+     "m": "fairy-tale magic"
+    },
+    "items": [
+     {
+      "t": "Hail as big as a baseball broke a window.",
+      "g": "r",
+      "e": {
+       "t": "rare-is-impossible"
+      }
+     },
+     {
+      "t": "A tree has been growing for over a thousand years.",
+      "g": "r",
+      "e": {
+       "t": "rare-is-impossible"
+      }
+     },
+     {
+      "t": "A woman walked all the way across America.",
+      "g": "r",
+      "e": {
+       "t": "rare-is-impossible"
+      }
+     },
+     {
+      "t": "A farmer grew a pumpkin heavier than a horse.",
+      "g": "r",
+      "e": {
+       "t": "rare-is-impossible"
+      }
+     },
+     {
+      "t": "A lost dog found its way home after many miles.",
+      "g": "r",
+      "e": {
+       "t": "rare-is-impossible"
+      }
+     },
+     {
+      "t": "It was so cold that our words froze and fell.",
+      "g": "t",
+      "e": {
+       "r": "takes-it-as-true",
+       "m": "magic-for-stretch"
+      }
+     },
+     {
+      "t": "Her shadow came home an hour after she did.",
+      "g": "t",
+      "e": {
+       "r": "takes-it-as-true",
+       "m": "magic-for-stretch"
+      }
+     },
+     {
+      "t": "The corn grew so fast that it knocked birds from the sky.",
+      "g": "t",
+      "e": {
+       "r": "takes-it-as-true",
+       "m": "magic-for-stretch"
+      }
+     },
+     {
+      "t": "We hung our wet coats on the fog.",
+      "g": "t",
+      "e": {
+       "r": "takes-it-as-true",
+       "m": "magic-for-stretch"
+      }
+     },
+     {
+      "t": "He sneezed, and three hills lay flat.",
+      "g": "t",
+      "e": {
+       "r": "takes-it-as-true",
+       "m": "magic-for-stretch"
+      }
+     },
+     {
+      "t": "A fairy taps the stone, and it turns to bread.",
+      "g": "m",
+      "e": {
+       "t": "stretch-for-magic"
+      }
+     },
+     {
+      "t": "A spell puts the whole town to sleep.",
+      "g": "m",
+      "e": {
+       "t": "stretch-for-magic"
+      }
+     },
+     {
+      "t": "She says one word, and the broom sweeps alone.",
+      "g": "m",
+      "e": {
+       "t": "stretch-for-magic"
+      }
+     },
+     {
+      "t": "He rubs the lamp, and a spirit bows to him.",
+      "g": "m",
+      "e": {
+       "t": "stretch-for-magic"
+      }
+     },
+     {
+      "t": "A witch turns the prince into a frog.",
+      "g": "m",
+      "e": {
+       "t": "stretch-for-magic"
+      }
+     },
+     {
+      "t": "It was so cold that the wide river froze over.",
+      "g": "r",
+      "e": {
+       "t": "rare-is-impossible"
+      }
+     },
+     {
+      "t": "The wind was so strong that it tore off a roof.",
+      "g": "r",
+      "e": {
+       "t": "rare-is-impossible"
+      }
+     },
+     {
+      "t": "Two mosquitoes carried off a cow.",
+      "g": "t",
+      "e": {
+       "r": "takes-it-as-true",
+       "m": "magic-for-stretch"
+      }
+     },
+     {
+      "t": "We sawed the thick soup into boards.",
+      "g": "t",
+      "e": {
+       "r": "takes-it-as-true",
+       "m": "magic-for-stretch"
+      }
+     },
+     {
+      "t": "A boy wishes on a star, and by morning he can fly.",
+      "g": "m",
+      "e": {
+       "t": "stretch-for-magic"
+      }
+     },
+     {
+      "t": "Whoever drinks from this well turns into a deer.",
+      "g": "m",
+      "e": {
+       "t": "stretch-for-magic"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-it-show",
+   "can": "shows",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "shows",
+    "pairs": [
+     {
+      "q": "He tied the railroad tracks into a bow.",
+      "a": "strength",
+      "w": "strong"
+     },
+     {
+      "q": "She blew out the lamp and was in bed before it got dark.",
+      "a": "speed",
+      "w": "fast"
+     },
+     {
+      "q": "She had to kneel down to look into the church tower.",
+      "a": "height",
+      "w": "tall"
+     },
+     {
+      "q": "He ate the whole harvest and asked when lunch was.",
+      "a": "hunger",
+      "w": "hunger"
+     },
+     {
+      "q": "He could count the legs of an ant a mile away.",
+      "a": "sharp eyes",
+      "w": "eyes"
+     },
+     {
+      "q": "When she whispered, windows shook in the next town.",
+      "a": "a loud voice",
+      "w": "voice"
+     },
+     {
+      "q": "He told the tornado to wipe its feet before it came in.",
+      "a": "courage",
+      "w": "brave"
+     },
+     {
+      "q": "The winter, the flood and the brass band did not wake her.",
+      "a": "deep sleep",
+      "w": "sleep"
+     },
+     {
+      "q": "He told so long a story that his listeners grew beards.",
+      "a": "endless talk",
+      "w": "talk"
+     },
+     {
+      "q": "He sat by the pond until the stones hatched.",
+      "a": "patience",
+      "near": [
+       "deep sleep"
+      ],
+      "w": "wait"
+     },
+     {
+      "q": "She cried until boats could sail down the street.",
+      "a": "deep sadness",
+      "near": [
+       "a loud voice"
+      ],
+      "w": "sad"
+     },
+     {
+      "q": "He gave a stranger his coat, his supper and half his shadow.",
+      "a": "kindness",
+      "near": [
+       "courage"
+      ],
+      "w": "kind"
+     }
+    ]
+   }
+  },
+  {
+   "id": "make-it-taller",
+   "can": "stretch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "start": "It was windy yesterday.",
+      "eg": "so windy that the chickens laid the same egg twice"
+     },
+     {
+      "start": "My aunt is good at throwing.",
+      "eg": "so good that the ball came back the next day from the other side"
+     },
+     {
+      "start": "The soup was hot.",
+      "eg": "so hot that the spoon asked for a glass of water"
+     },
+     {
+      "start": "We waited a long time for the bus.",
+      "eg": "so long that the bus stop grew leaves"
+     },
+     {
+      "start": "I caught a fish.",
+      "eg": "so big that the photo of it weighed ten pounds"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "sit facing each other, very serious | rule: whoever smiles may go on",
+   "ask": "you say: {start} | child makes it bigger: so ... that ... | then you, then child, each a little taller | one idea: {eg} | tricks: an exact number, a place, or: I saw it myself | last ask: what was the true thing we started from?",
+   "watch": [
+    {
+     "see": "stretches the true thing and keeps a serious face",
+     "means": "may have the trick of the tall tale",
+     "next": "child starts with a true thing from today"
+    },
+    {
+     "see": "brings in a spell or a wizard",
+     "means": "a fairy tale has walked in; fun too",
+     "next": "ask: can you do it without magic, only by making it bigger?"
+    },
+    {
+     "see": "says something that could happen",
+     "means": "not tall enough yet",
+     "next": "ask: and what if it were a hundred times more?"
+    },
+    {
+     "see": "laughs halfway",
+     "means": "that is the point of it",
+     "next": "laugh too, and start again"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-is-under-it",
+   "can": "under",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tale": "Hanna Stone built our bridge. She had no rope, so she braided the river into one. The wind tried to stop her. She put it in a barrel and sat on the lid. By supper the bridge stood, and she was only a little bit thirsty.",
+      "real": "there is a bridge, and somebody built it in wind and weather",
+      "admire": "hard work, and not giving up",
+      "nature": "why there is a bridge"
+     },
+     {
+      "tale": "Our mail carrier, Big Ernesto, never missed a day. When snow covered the houses, he dropped the letters down the chimneys, 412 of them, and every one was still dry. Once a bear stood in his way. Ernesto had a letter for him, too.",
+      "real": "mail was carried in deep snow, in places where bears live",
+      "admire": "that people could count on him",
+      "nature": "nothing; it is about a person"
+     },
+     {
+      "tale": "My great-aunt Lu dug a hole for a fence post and forgot to stop. She came out on the other side, said good morning, and walked home. The hole is still there. We call it the Deep Lake.",
+      "real": "there is a lake, and people do dig holes for posts",
+      "admire": "being stubborn and staying calm",
+      "nature": "how the lake was made"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "read it aloud, with a serious face: {tale}",
+   "ask": "ask: where did you first notice? | what in it could be true? | here: {real} | what do the people who tell it seem to admire? | one view: {admire} | does it explain how something came to be? | here: {nature} | then: is the teller lying? what is the difference?",
+   "watch": [
+    {
+     "see": "says the teller wants us to notice",
+     "means": "may see that it is a shared joke",
+     "next": "child tells it to somebody else with a serious face"
+    },
+    {
+     "see": "says it is a lie",
+     "means": "half right: it is not true",
+     "next": "ask: does a liar want to be found out?"
+    },
+    {
+     "see": "believes a part of it",
+     "means": "the serious face works",
+     "next": "ask: how could we find out if that can happen?"
+    },
+    {
+     "see": "admires something else in the hero",
+     "means": "any quality that the tale shows is right",
+     "next": "ask: which sentence shows it?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "hero-or-real",
+   "can": "real",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Davy Crockett",
+      "known": "a real man, a hunter and soldier from Tennessee who was elected to Congress",
+      "tall": "that he grinned at a raccoon until it came down from the tree"
+     },
+     {
+      "who": "Johnny Appleseed",
+      "known": "a real man named John Chapman, who started apple nurseries in what was then the West",
+      "tall": "that he walked all over America, dropping seeds wherever he went"
+     },
+     {
+      "who": "John Henry",
+      "known": "a hero of songs about the men, many of them Black, who drilled railroad tunnels by hand; there may have been a real John Henry, and historians do not agree who and where",
+      "tall": "that one man with a hammer beat a steam drill; in the songs he wins, and dies from the work"
+     },
+     {
+      "who": "Pecos Bill",
+      "known": "thought up by a writer, Edward O’Reilly, and printed as if cowboys had long told it",
+      "tall": "that he was raised by coyotes and rode a tornado"
+     }
+    ]
+   },
+   "materials": "a library, or a trusted site with an adult beside child",
+   "setup": "say: people tell this about {who}: {tall}",
+   "ask": "ask: what would you want to know? where could we find out if {who} was a real person? | look together | what is known: {known} | ask: which part did tellers stretch? why this person? | how sure can we be, and how do the sources know?",
+   "watch": [
+    {
+     "see": "asks how anybody knows",
+     "means": "may be thinking like a historian",
+     "next": "look for something from that time: a letter, a list, a newspaper"
+    },
+    {
+     "see": "says a real person means a true story",
+     "means": "the two get mixed",
+     "next": "ask: could people make up things about you?"
+    },
+    {
+     "see": "finds sources that disagree",
+     "means": "common with old heroes",
+     "next": "write down what all of them agree on"
+    },
+    {
+     "see": "asks why John Henry had to die",
+     "means": "a sad and serious song; many real workers did die in the tunnels",
+     "next": "say so plainly; ask what the song wants us to remember"
+    }
+   ],
+   "safety": "online only with an adult beside child"
+  }
+ ],
+ "left_out": {
+  "dangerous stunts as examples": "a child may try them",
+  "is it funny": "no right answer"
+ },
+ "sources": [
+  "https://plainshumanities.unl.edu/encyclopedia/doc/egp.fol.042.html",
+  "https://ask.loc.gov/history-humanities-social-sciences/faq/410043",
+  "https://www.nps.gov/neri/planyourvisit/the-legend-of-john-henry-talcott-wv.htm",
+  "https://en.wikipedia.org/wiki/John_Henry_(folklore) (summary only)",
+  "https://www.smithsonianmag.com/history/how-davy-crockett-the-rugged-frontiersman-killed-at-the-alamo-became-an-unlikely-american-hero-180987140/ (summary only)",
+  "https://daily.jstor.org/the-real-story-behind-johnny-appleseed (summary only)"
+ ],
+ "lines": {
+  "sortit": "which kind of line is this?",
+  "sortit.r": "it is unusual, but things like this do happen",
+  "sortit.t": "it starts from something real and is stretched far past what is possible; no magic is named",
+  "sortit.m": "a spell, a wish, a spirit or a magic thing does it; that is how fairy tales work",
+  "shows": "the teller stretches one thing about the hero. which one?",
+  "shows.why": "nobody can really do this; ask what a person would need a lot of, to come even near to it",
+  "shows.wait": "stones never hatch, so he would have to wait without end",
+  "shows.sad": "so many tears: a very sad heart",
+  "shows.kind": "he gives away more than anybody can give",
+  "shows.strong": "bending steel takes great strength",
+  "shows.fast": "she is quicker than the dark",
+  "shows.tall": "a tower is high, and she is higher",
+  "shows.hunger": "a whole harvest does not fill him",
+  "shows.eyes": "nobody can see an ant from a mile away",
+  "shows.voice": "even her whisper shakes windows",
+  "shows.brave": "others would run from a tornado; he gives it orders",
+  "shows.sleep": "nothing wakes her",
+  "shows.talk": "beards take weeks to grow, and he is still talking"
+ }
+}

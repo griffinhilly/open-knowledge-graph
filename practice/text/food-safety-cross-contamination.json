@@ -1,0 +1,148 @@
+{
+ "title": "Keeping germs off food",
+ "intro": "Your child is learning how germs travel from raw meat to food that nobody cooks, and how to stop them. Raw meat is a grown-up job, and your child is the one who watches the path.",
+ "errors": {
+  "goes-by-the-look": {
+   "means": "Your child may think you can see heat, germs or danger.",
+   "next": "Ask, \"What can we not see here? How could we find out safely?\""
+  },
+  "spreads-the-germs": {
+   "means": "Your child may go by what looks clean.",
+   "next": "Ask, \"What did that hand, plate or cloth touch before?\""
+  },
+  "cooked-so-all-is-safe": {
+   "means": "Your child may not be following the food that was never heated.",
+   "next": "Ask, \"Which food on this table never got hot?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Look at a picture together and ask what it does."
+  },
+  "forgets-the-pull": {
+   "means": "Your child may stop at the place where the water leaves the pipe.",
+   "next": "Ask, \"And where does it go next?\""
+  },
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Read it aloud and ask what would really happen."
+  }
+ },
+ "tasks": {
+  "follow-the-germs": {
+   "title": "Follow the germs",
+   "about": "This checks whether your child can follow germs to the place where they matter."
+  },
+  "which-shelf": {
+   "title": "Which shelf?",
+   "about": "This checks whether your child can put raw food below ready food."
+  },
+  "sticky-note-path": {
+   "title": "Sticky note trail",
+   "materials": "A clean new sponge as pretend raw meat, sticky notes or bits of paper, and sheets of paper with the name or a drawing of each thing in a kitchen: {touch}.",
+   "setup": "Lay the sheets on a table. This is the pretend kitchen. You play the cook who makes {meal}. Pick up the sponge and go on as usual, touching the sheets. Your child puts a note on every sheet the cook touches after that, until the cook pretends to wash hands at the faucet.",
+   "say": "\"Count the notes. Which of these does somebody touch with clean hands later?\" Then change the plan: \"What could the cook set out before?\" Play it again and try to get down to two notes. Ask, \"When does the cook wash hands?\" (Right after the raw meat, before anything else.)",
+   "watch": [
+    {
+     "see": "Sets salt, oil and pan out first.",
+     "means": "Your child may see how to stop the path before it starts.",
+     "next": "Ask, \"What could the cook do with only one hand on the meat?\""
+    },
+    {
+     "see": "Puts a note on the faucet.",
+     "means": "Sharp eyes: it is easy to miss.",
+     "next": "Ask, \"How can the cook turn it on, then?\" (With an elbow or a paper towel.)"
+    },
+    {
+     "see": "Thinks the cook did it wrong.",
+     "means": "Everybody touches this much.",
+     "next": "Say, \"Nobody is careless. The path is just invisible.\""
+    }
+   ],
+   "safety": "A sponge and paper only, no real meat."
+  },
+  "unpack-the-shopping": {
+   "title": "Unpack the shopping",
+   "materials": "Slips of paper with one word on each, and a drawing of a refrigerator with three shelves.",
+   "setup": "Write these on slips: {bag}.",
+   "say": "Your child lays each slip on a shelf or beside the refrigerator and says why. Lowest, in a dish: {low}. Ask, \"What is right above it? What would happen if it leaked? Which things were in the same bag in the shop? How would you pack them?\"",
+   "watch": [
+    {
+     "see": "Puts the raw thing lowest and gives the reason.",
+     "means": "Your child may think about drips and not only the rule.",
+     "next": "Ask, \"And if the bottom has only a drawer with fruit?\" (Raw meat goes in a dish with a rim, on the shelf above, tightly wrapped.)"
+    },
+    {
+     "see": "Sorts by size or by what fits.",
+     "means": "That is how most people do it.",
+     "next": "Ask, \"Which one could leak?\""
+    },
+    {
+     "see": "Says cooked chicken goes low too.",
+     "means": "Your child may go by the word chicken.",
+     "next": "Ask, \"Will this one be heated again before we eat it?\""
+    }
+   ],
+   "safety": "Slips only. A grown-up puts real raw meat away.",
+   "values": {
+    "the beef": "the beef",
+    "the fish": "the fish",
+    "the chicken; the eggs stay in their carton": "the chicken, and the eggs stay in their carton",
+    "the shrimp, thawing in a bowl": "the shrimp, thawing in a bowl",
+    "frozen shrimp, not cooked, for tomorrow, butter, a cake with cream, carrots, bread": "frozen raw shrimp for tomorrow, butter, a cake with cream, carrots, bread"
+   }
+  },
+  "stop-the-story": {
+   "title": "Stop the story",
+   "materials": "Nothing to set out.",
+   "setup": "Read slowly, one sentence at a time: \"{story}.\" Your child claps when germs move to a place where nobody will cook them.",
+   "say": "After the clap ask, \"From where to where? What should come in between?\" Answer: {stop}. Then your child tells you a story with one mistake, or with none.",
+   "watch": [
+    {
+     "see": "Claps at the right moment and names the path.",
+     "means": "Your child may follow the germs in their head.",
+     "next": "Ask for a story that is hard to catch."
+    },
+    {
+     "see": "Claps at every raw thing.",
+     "means": "Your child may think raw meat itself is the mistake.",
+     "next": "Say, \"Raw meat is fine. What does it touch next?\""
+    },
+    {
+     "see": "Waits for the end.",
+     "means": "Stories have a bigger mistake at the end, as a rule.",
+     "next": "Read it again and stop after each sentence."
+    }
+   ],
+   "safety": "Talk only. Names in the stories are made up.",
+   "values": {
+    "at the bread: the hands had just held raw chicken": "clap at the bread, because the hands had just held raw chicken",
+    "at the plate: raw juice is still on it": "clap at the plate, because raw juice is still on it",
+    "nowhere: every step is safe, since the lettuce came first and all was washed": "no clap, because every step is safe: the lettuce came first and all was washed",
+    "at the glasses: the cloth had wiped up raw egg": "clap at the glasses, because the cloth had wiped up raw egg"
+   }
+  }
+ },
+ "lines": {
+  "path.mill": "Where can germs be now? Tap one. Then tap the check mark.",
+  "path.mill.why": "The hands got clean, but the mill did not. What was touched before the washing must be washed too.",
+  "path.board": "Which food can make people ill? Tap one. Then tap the check mark.",
+  "path.board.why": "The oven heated the chicken, not the board and not the tomatoes.",
+  "path.plate": "Where do they go? Tap one. Then tap the check mark.",
+  "path.plate.why": "Raw juice is still on the first plate. A napkin only spreads it.",
+  "path.sauce": "Which sauce is safe? Tap one. Then tap the check mark.",
+  "path.sauce.why": "The sauce in the bowl holds raw juice. Spice and lemon do not make it safe.",
+  "path.sponge": "What is on the table now? Tap one. Then tap the check mark.",
+  "path.sponge.why": "The sponge carries what it wiped up. A grown-up uses a paper towel, puts it in the trash, then takes soap and hot water.",
+  "path.cart": "What would have helped? Tap one. Then tap the check mark.",
+  "path.cart.why": "Raw fish and meat travel in their own bag, away from food that nobody cooks.",
+  "path.tongs": "What is better? Tap one. Then tap the check mark.",
+  "path.tongs.why": "Raw juice sticks to the tongs and goes back on the cooked food.",
+  "path.wood": "What keeps their food safe? Tap one. Then tap the check mark.",
+  "path.wood.why": "Both kinds of board can carry germs. A board with deep grooves is replaced.",
+  "path.drip": "What can happen? Tap one. Then tap the check mark.",
+  "path.drip.why": "Cold slows germs down but does not kill them. Food that raw juice dripped on goes in the trash. Raw meat stands lowest, in a dish.",
+  "shelf": "Where in the refrigerator? Tap one. Then tap the check mark.",
+  "shelf.low": "It will be cooked later, and its juice can carry germs. Nothing stands below it to drip on.",
+  "shelf.up": "It is eaten as it is. Nothing raw may drip on it."
+ }
+}

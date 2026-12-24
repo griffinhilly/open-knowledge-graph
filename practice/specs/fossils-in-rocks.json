@@ -1,0 +1,520 @@
+{
+ "topic": "fossils-in-rocks",
+ "understand": {
+  "how": "quick cover by mud or sand, many layers, a very long time, then the rock is laid bare",
+  "kinds": "a fossil is a part or the shape of a living thing, or a sign of what it did",
+  "stone": "minerals fill or replace bone, shell or wood; sometimes some of the old material is still there",
+  "where": "nearly all fossils are in sedimentary rock; melted rock would burn what lay in it"
+ },
+ "can": {
+  "kinds": {
+   "claim": "recognize",
+   "does": "tells body fossils from trace fossils"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "says why some things become fossils and most do not"
+  },
+  "cast": {
+   "claim": "explain",
+   "does": "makes a mold and a cast and says which is which"
+  },
+  "sponge": {
+   "claim": "explain",
+   "does": "shows how something soft gets hard when minerals fill it"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "puts a wrong idea about fossils right"
+  }
+ },
+ "errors": {
+  "takes-a-trace-for-a-body": {
+   "looks": "takes a sign of life for a part of the body",
+   "suggests": "both are called fossils, and both are stone",
+   "next": "ask: did this ever belong to the animal's body, or did the animal leave it?"
+  },
+  "takes-a-body-for-a-trace": {
+   "looks": "takes a part or shape of the body for a sign of what it did",
+   "suggests": "a print of a leaf and a print of a foot sound alike",
+   "next": "ask: does it show what it looked like, or what it did?"
+  },
+  "everything-becomes-a-fossil": {
+   "looks": "thinks dead things usually become fossils",
+   "suggests": "museums are full of them",
+   "next": "ask: how many leaves fell last fall? where are they now?"
+  },
+  "bone-stays-bone": {
+   "looks": "thinks nothing changes in the ground",
+   "suggests": "the shape is the same as before",
+   "next": "lift a stone and a dry stick of the same size, and ask which one a dinosaur bone feels like"
+  },
+  "any-rock-will-do": {
+   "looks": "thinks fossils can be in any rock",
+   "suggests": "rocks look alike at first",
+   "next": "ask: how was this rock made? would a leaf survive that?"
+  }
+ },
+ "lines": {
+  "body-or-trace": "each of these was found in old rock. what kind of fossil is it?",
+  "body-or-trace.body": "a body fossil: it shows what the living thing looked like",
+  "body-or-trace.trace": "a trace fossil: the animal left it while it was alive",
+  "body-or-trace.r4": "a leaf print shows the shape of the plant itself, so it is a body fossil",
+  "body-or-trace.r5": "the whole insect is there, held in hardened tree resin",
+  "body-or-trace.r8": "feathers are a part of the body, also when only their print is left",
+  "body-or-trace.r9": "the tiny bones are a young animal: a body fossil",
+  "body-or-trace.r11": "the shell is gone, but its shape is left in the rock: a mold; it shows the body",
+  "body-or-trace.r14": "droppings are not a part of the body; they show what the animal ate",
+  "body-or-trace.r15": "the bone is a body fossil; the marks show that another animal bit it",
+  "body-or-trace.r19": "the shell is a body fossil; the hole shows what the snail did",
+  "body-or-trace.r20": "the nest is no part of the body; the animal built it",
+  "fossil-why.leaf": "which one has a better chance to become a fossil?",
+  "fossil-why.leaf.why": "mud covers it and keeps air and hungry animals away; on the path it rots or is eaten",
+  "fossil-why.lava": "where would you look for a fossil fish?",
+  "fossil-why.lava.why": "mud settles gently over a fish; granite and lava rock were once melted and far too hot",
+  "fossil-why.heavy": "why?",
+  "fossil-why.heavy.why": "water in the ground brings minerals, and these turn it to stone bit by bit",
+  "fossil-why.few": "why so few?",
+  "fossil-why.few.why": "quick cover is rare; without it nearly everything is eaten or rots",
+  "fossil-why.mountain": "how did it get there?",
+  "fossil-why.mountain.why": "the shell was buried in the sea floor; much later the rock was pushed up into a mountain",
+  "fossil-why.shell-gone": "is the hollow a fossil?",
+  "fossil-why.shell-gone.why": "a hollow like this is called a mold; if minerals fill it later, that is a cast",
+  "fossil-why.marble": "why do you hardly ever see shells in marble?",
+  "fossil-why.marble.why": "new crystals grew in the rock, and the old shapes were lost",
+  "fossil-why.jelly": "which is more likely to leave a fossil?",
+  "fossil-why.jelly.why": "hard parts last longer; soft bodies rot within days",
+  "fossil-why.found": "what happened?",
+  "fossil-why.found.why": "weather wears rock away until something inside shows"
+ },
+ "tasks": [
+  {
+   "id": "body-or-trace",
+   "can": "kinds",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "body-or-trace",
+    "groups": {
+     "body": "a part or shape of the body",
+     "trace": "a sign of what it did"
+    },
+    "items": [
+     {
+      "t": "the jaw of a small dinosaur",
+      "g": "body",
+      "e": {
+       "trace": "takes-a-body-for-a-trace"
+      }
+     },
+     {
+      "t": "a shark's tooth",
+      "g": "body",
+      "e": {
+       "trace": "takes-a-body-for-a-trace"
+      }
+     },
+     {
+      "t": "a spiral sea shell",
+      "g": "body",
+      "e": {
+       "trace": "takes-a-body-for-a-trace"
+      }
+     },
+     {
+      "t": "the flat print of a fern leaf",
+      "g": "body",
+      "e": {
+       "trace": "takes-a-body-for-a-trace"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "a mosquito in amber",
+      "g": "body",
+      "e": {
+       "trace": "takes-a-body-for-a-trace"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "a tree trunk turned to stone",
+      "g": "body",
+      "e": {
+       "trace": "takes-a-body-for-a-trace"
+      }
+     },
+     {
+      "t": "the skeleton of a fish",
+      "g": "body",
+      "e": {
+       "trace": "takes-a-body-for-a-trace"
+      }
+     },
+     {
+      "t": "a print of feathers around a small skeleton",
+      "g": "body",
+      "e": {
+       "trace": "takes-a-body-for-a-trace"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "an egg with tiny bones inside",
+      "g": "body",
+      "e": {
+       "trace": "takes-a-body-for-a-trace"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "a claw as long as your hand",
+      "g": "body",
+      "e": {
+       "trace": "takes-a-body-for-a-trace"
+      }
+     },
+     {
+      "t": "the hollow shape of a clam",
+      "g": "body",
+      "e": {
+       "trace": "takes-a-body-for-a-trace"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "three-toed footprints in a row",
+      "g": "trace",
+      "e": {
+       "body": "takes-a-trace-for-a-body"
+      }
+     },
+     {
+      "t": "tunnels dug by worms",
+      "g": "trace",
+      "e": {
+       "body": "takes-a-trace-for-a-body"
+      }
+     },
+     {
+      "t": "droppings with bits of fish bone in them",
+      "g": "trace",
+      "e": {
+       "body": "takes-a-trace-for-a-body"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "tooth marks on a bone",
+      "g": "trace",
+      "e": {
+       "body": "takes-a-trace-for-a-body"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "a trail where a crab walked",
+      "g": "trace",
+      "e": {
+       "body": "takes-a-trace-for-a-body"
+      }
+     },
+     {
+      "t": "a burrow filled with sand",
+      "g": "trace",
+      "e": {
+       "body": "takes-a-trace-for-a-body"
+      }
+     },
+     {
+      "t": "a groove left by a dragging tail",
+      "g": "trace",
+      "e": {
+       "body": "takes-a-trace-for-a-body"
+      }
+     },
+     {
+      "t": "a hole that a snail drilled into a shell",
+      "g": "trace",
+      "e": {
+       "body": "takes-a-trace-for-a-body"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "a nest scraped into the ground",
+      "g": "trace",
+      "e": {
+       "body": "takes-a-trace-for-a-body"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "scratches where claws dug for food",
+      "g": "trace",
+      "e": {
+       "body": "takes-a-trace-for-a-body"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "will-it-last",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "fossil-why",
+    "items": [
+     {
+      "id": "leaf",
+      "show": "A leaf falls on a dry path. Another sinks into soft mud at the bottom of a lake.",
+      "a": "The one that sank into the mud",
+      "no": {
+       "The one that stays dry on the path": "everything-becomes-a-fossil",
+       "Both, as all leaves turn to stone in time": "everything-becomes-a-fossil"
+      }
+     },
+     {
+      "id": "lava",
+      "show": "You have three rocks: granite, lava rock and shale made of old mud.",
+      "a": "In the shale, the old mud",
+      "no": {
+       "In the lava rock": "any-rock-will-do",
+       "In the granite": "any-rock-will-do"
+      }
+     },
+     {
+      "id": "heavy",
+      "show": "A dinosaur bone is much heavier than a fresh bone of the same size.",
+      "a": "Minerals have filled it or taken its place.",
+      "no": {
+       "Dinosaurs were so big that all of their bones weigh more.": "bone-stays-bone",
+       "It has soaked up water and never dried.": "bone-stays-bone"
+      }
+     },
+     {
+      "id": "few",
+      "show": "Billions of animals have died. Only a few of them are fossils.",
+      "a": "Most were eaten, or they rotted away.",
+      "no": {
+       "Most of them had no bones or shells.": "everything-becomes-a-fossil",
+       "Most fossils have been sold.": "everything-becomes-a-fossil"
+      }
+     },
+     {
+      "id": "mountain",
+      "show": "A seashell lies in the rock on a high mountain.",
+      "a": "Old sea floor was lifted up.",
+      "no": {
+       "A bird dropped it.": "any-rock-will-do",
+       "It grew inside the rock.": "any-rock-will-do"
+      }
+     },
+     {
+      "id": "shell-gone",
+      "show": "Water has washed the shell out of the rock. A hollow in the same shape is left.",
+      "a": "Yes, it keeps the shape of the shell.",
+      "no": {
+       "No, there must be bone or shell left in it.": "bone-stays-bone",
+       "Yes, as every hole in a rock is a fossil.": "any-rock-will-do"
+      }
+     },
+     {
+      "id": "marble",
+      "show": "Limestone full of shells was baked and squeezed into marble.",
+      "a": "Heat and pressure wiped them out.",
+      "no": {
+       "Marble is made by people, not by nature.": "any-rock-will-do",
+       "Shells never fall into limestone.": "any-rock-will-do"
+      }
+     },
+     {
+      "id": "jelly",
+      "show": "A jellyfish and a clam die on the sea floor on the same day.",
+      "a": "The clam, for its hard shell",
+      "no": {
+       "The jellyfish, for its soft body": "everything-becomes-a-fossil",
+       "Neither, as the sea has no fossils": "any-rock-will-do"
+      }
+     },
+     {
+      "id": "found",
+      "show": "A bone lay deep in the rock for millions of years. Today a hiker sees the tip of it.",
+      "a": "Wind and rain wore the rock away.",
+      "no": {
+       "The bone pushed itself up to the light.": "bone-stays-bone",
+       "A bird let the bone fall there.": "any-rock-will-do"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "mold-and-cast",
+   "can": "cast",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a shell or a nut shell",
+      "lost": "color, weight, and what lived inside"
+     },
+     {
+      "thing": "a leaf with thick veins",
+      "lost": "color, smell, and that it could bend"
+     },
+     {
+      "thing": "the foot of a toy animal",
+      "lost": "color, and what the rest of the animal looked like"
+     }
+    ]
+   },
+   "materials": "playdough in two colors | {thing} | a few drops of cooking oil and a paper towel",
+   "setup": "press the thing into a flat piece of one color and lift it out | wipe a thin film of oil over the hollow | press the other color into it, then peel the two apart",
+   "ask": "ask: which piece is the hollow? that is a mold | ask: which one looks like the thing itself? that is a cast | ask: is any of the real thing left in the cast? | no: only its shape | ask: what is lost? | {lost} | then ask: in the ground, what plays the part of the second color? | minerals from water, very slowly",
+   "watch": [
+    {
+     "see": "says the cast has the shape but not the stuff",
+     "means": "has the main idea of many fossils",
+     "next": "ask: what would you put on the label in a museum?"
+    },
+    {
+     "see": "calls both of them the same",
+     "means": "the two words are new",
+     "next": "say: a mold is like a baking tin, a cast is like the cake"
+    },
+    {
+     "see": "the two colors stick together",
+     "means": "too little oil, or the dough is too soft",
+     "next": "oil again, and leave the mold in the open for an hour first"
+    }
+   ],
+   "safety": "playdough from a shop, or a recipe that cooks the dough; never dough made with raw flour; not for eating; many contain wheat: check for allergy; keep from pets (salt) | small things: choking risk for a child under 3 or one who mouths things; count them and put them away after | cooking oil and nut shells: check for allergy | leaves: only plants you know are safe, nothing in the mouth, wash hands after"
+  },
+  {
+   "id": "sponge-to-stone",
+   "can": "sponge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "soft": "a strip of soft foam sponge, the kind that stays soft when it is dry"
+     },
+     {
+      "soft": "a strip of thick paper towel, folded in four"
+     }
+    ]
+   },
+   "materials": "{soft}, two pieces of the same size | two cups of lukewarm water | a lot of table salt, about 5 tablespoons | two plates",
+   "setup": "stir the salt into one cup until no more of it goes away; leave the other cup plain | soak one piece in each | lay each on its own plate with two spoonfuls of its water in a warm, airy place for two or three days, until dry",
+   "ask": "ask before: what will be different when both are dry? | usual result: the salty one is stiffer and heavier, with white crystals; the plain one has no crystals and bends easily | ask: where did the salt come from, and where did the water go? | ask: how is this like a bone in wet ground? | water carries minerals into its tiny holes, and they stay | ask: what is different? | a bone takes thousands of years or more, and other minerals do it",
+   "watch": [
+    {
+     "see": "says that something from the water stayed inside",
+     "means": "can use it to explain why fossil bones are heavy",
+     "next": "ask: how could we test which one is heavier?"
+    },
+    {
+     "see": "says it is only dry",
+     "means": "partly right: both are dry",
+     "next": "ask: then why is the other one soft?"
+    },
+    {
+     "see": "nothing gets stiff",
+     "means": "too little salt, or not dry yet",
+     "next": "wait another day; next time use more salt"
+    },
+    {
+     "see": "both are stiff",
+     "means": "the sponge is the kind that dries hard by itself",
+     "next": "look for white crystals and feel the weight; next time use soft foam"
+    }
+   ],
+   "safety": "salt water is not for drinking: keep it from small children and pets | lukewarm water, not hot | keep salty fingers out of eyes | keep the plates out of reach until the end"
+  },
+  {
+   "id": "mend-the-fossil-idea",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "idea": "A fossil is the real old bone, just very dirty.",
+      "ans": "mostly not: minerals have filled it or taken its place, so it is now stone; in some fossils a part of the old material is left",
+      "more": "how could you tell a fossil bone from a fresh one? (weight, and the rock around it)"
+     },
+     {
+      "idea": "If I bury a chicken bone in the garden, I get a fossil next year.",
+      "ans": "no: it would rot or be dug up; it needs quick deep cover, minerals and a very long time",
+      "more": "which place on Earth would give it a better chance? (the muddy bottom of a lake or a sea)"
+     },
+     {
+      "idea": "Every fossil is a dinosaur.",
+      "ans": "no: most fossils are sea animals with shells; there are also plants, insects, fish and footprints",
+      "more": "why are sea shells so common? (hard, and mud falls on them all the time)"
+     },
+     {
+      "idea": "You can find fossils in any stone if you break enough of them.",
+      "ans": "no: nearly all are in sedimentary rock, which was once mud or sand",
+      "more": "why not in granite? (it was melted, far too hot)"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "read the sentence as if a friend had said it",
+   "ask": "say: a friend says: {idea} | ask: what is right about it, and what is not? | answer: {ans} | then ask: {more}",
+   "watch": [
+    {
+     "see": "gives a reason, not only no",
+     "means": "understands how fossils form",
+     "next": "ask your child to make up a wrong sentence for you"
+    },
+    {
+     "see": "says it is right",
+     "means": "it sounds sensible",
+     "next": "go through the story: dies, is covered, layers, minerals, laid bare; where does the friend's idea break?"
+    },
+    {
+     "see": "knows an exception",
+     "means": "some real bone, skin or hair has been found, above all from the Ice Age",
+     "next": "say: well spotted; that is why we say mostly"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "fossil or not a fossil": "covered by fossils-as-evidence",
+  "what fossils tell about old seas and climates": "covered by fossils-as-evidence",
+  "splitting stones with a hammer": "chips fly into eyes: not for children"
+ },
+ "sources": [
+  "https://www.nps.gov/subjects/fossils/what-is-a-fossil.htm",
+  "https://hmcoastguard.uk/coast"
+ ]
+}

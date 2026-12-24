@@ -1,0 +1,192 @@
+{
+ "title": "Nursery rhymes",
+ "intro": "Your child is meeting short poems and songs with a beat that hands and feet can feel. Knowing a rhyme by heart and hearing that two words rhyme are two different skills.",
+ "errors": {},
+ "tasks": {
+  "leave-off-the-end": {
+   "title": "Leave off the end",
+   "materials": "Nothing needed.",
+   "setup": "Here is the whole rhyme: \"{one}, {two} {last}.\" Say it three times together over the day, always with the same beat.",
+   "say": "Then say it again and stop before the last word: \"{one}, {two} …\" Wait about five seconds and look at your child. The answer is \"{last}\". Do not mouth the word.",
+   "watch": [
+    {
+     "see": "Says \"{last}\".",
+     "means": "Your child may remember the rhyme. This does not yet show that your child hears it rhyme.",
+     "next": "Ask, \"What else sounds like {last}?\" Real or made-up words are fine."
+    },
+    {
+     "see": "Says another word that sounds alike, such as \"{other}\".",
+     "means": "Your child may hear the rhyme. That is just as good.",
+     "next": "Say it their way too."
+    },
+    {
+     "see": "Says a word that makes sense but does not rhyme.",
+     "means": "Your child may be going by the story.",
+     "next": "Say both endings and listen to them together."
+    },
+    {
+     "see": "Joins in with the beat or the moves only.",
+     "means": "Part of it is there.",
+     "next": "Say it together a few more times."
+    },
+    {
+     "see": "Says nothing.",
+     "means": "Your child may still be listening, or may not know it is their turn.",
+     "next": "Finish it yourself, and try again tomorrow."
+    }
+   ]
+  },
+  "show-me-the-rhyme": {
+   "title": "Show me the rhyme",
+   "materials": "Nothing needed.",
+   "setup": "Say or sing it once, with no moves: \"{rhyme}\"",
+   "say": "Ask, \"How could we show that?\" Say it again slowly while your child makes the moves. Then say it once more: {when} \"{ask}\" For you to know: {answer}. Any move that goes with the words is right. If your child is stuck, offer this: {idea}.",
+   "watch": [
+    {
+     "see": "Makes moves that go with the words.",
+     "means": "Your child may know what the words tell.",
+     "next": "Let your child teach the moves to someone else."
+    },
+    {
+     "see": "Copies your moves.",
+     "means": "Copying is a way in.",
+     "next": "Next time, leave one move out and wait."
+    },
+    {
+     "see": "Makes the same move all the way through.",
+     "means": "Your child may enjoy the beat more than the words.",
+     "next": "Stop at one line and ask, \"What is happening here?\""
+    },
+    {
+     "see": "Asks what a word means.",
+     "means": "Old rhymes have old words.",
+     "next": "Tell it in a few words, and use it again later."
+    },
+    {
+     "see": "Says it makes no sense.",
+     "means": "Your child is right that many rhymes are odd.",
+     "next": "Ask, \"What is the silliest bit?\""
+    }
+   ],
+   "safety": "Clear the floor. Rock gently, with no pulling on arms.",
+   "values": {
+    "stop after: the mouse ran up the clock": "stop after \"the mouse ran up the clock\" and ask,",
+    "stop after: to the top of the hill": "stop after \"to the top of the hill\" and ask,",
+    "at the end": "go to the end and ask,",
+    "which way is the mouse going?": "Which way is the mouse going?",
+    "where are the men now?": "Where are the men now?",
+    "how is the water, wild or calm?": "How is the water, wild or calm?",
+    "what happened to Humpty?": "What happened to Humpty?",
+    "calm; gently means softly": "calm, since \"gently\" means softly",
+    "sit facing each other, and rock slowly; a stream is a little river": "sit facing each other and rock slowly (a stream is a little river)"
+   }
+  },
+  "fast-train-slow-train": {
+   "title": "Fast train, slow train",
+   "materials": "Nothing needed, or a cushion and a wooden spoon.",
+   "setup": "The rhyme is \"{rhyme}.\" Say it and {move} together at an easy speed. For you, the strong beats are in capitals: {beats}.",
+   "say": "\"Now the slow train.\" Say it much slower, and let your child keep the beat. Then, \"Now the fast train.\" The second time, stop your own moves and only say the rhyme.",
+   "watch": [
+    {
+     "see": "Changes speed when you do.",
+     "means": "Your child may be following the beat.",
+     "next": "Let your child set the speed, and you follow."
+    },
+    {
+     "see": "Keeps one speed all the time.",
+     "means": "Holding a beat is one step, and changing it is another.",
+     "next": "Make the change smaller, and do it side by side."
+    },
+    {
+     "see": "Moves on every bit of every word.",
+     "means": "Your child is hearing the parts of words, which is also a good game.",
+     "next": "Lean on the strong beats with your voice."
+    },
+    {
+     "see": "Moves freely, off the beat.",
+     "means": "Keeping time with someone is hard for many young children.",
+     "next": "Hold hands and rock or march together."
+    },
+    {
+     "see": "Says it and forgets to move.",
+     "means": "Two jobs at once is a lot.",
+     "next": "You say it while your child moves."
+    }
+   ],
+   "safety": "Clear the floor. The spoon stays on the cushion, away from faces."
+  },
+  "which-silly-end": {
+   "title": "Which silly end?",
+   "materials": "Nothing needed.",
+   "setup": "Pick this up when your child knows the real line well: \"{real}.\" Say it once the real way. Then say, \"Now it has gone silly.\"",
+   "say": "Say both silly ways in the same voice, holding up one hand for each: \"{start} {a}. Or: {start} {b}.\" Ask, \"Which one sounds more like a rhyme?\" Your child touches a hand. The answer is \"{rhymes}\", which sounds like \"{with_}\".",
+   "watch": [
+    {
+     "see": "Picks \"{rhymes}\".",
+     "means": "Your child may be hearing the end sounds. One pick can be luck.",
+     "next": "Ask for one more silly word that would fit."
+    },
+    {
+     "see": "Picks the other one.",
+     "means": "Your child may be choosing the funnier one, or the last one said.",
+     "next": "Say the two words with \"{with_}\", slowly."
+    },
+    {
+     "see": "Wants the real words.",
+     "means": "Your child knows it well and likes it that way.",
+     "next": "Say it the real way and ask, \"Which word sounds like {with_}?\" The answer is \"{realword}\"."
+    },
+    {
+     "see": "Picks the same hand each time.",
+     "means": "Your child may not be listening for the sound yet.",
+     "next": "Go back to finishing a rhyme together."
+    },
+    {
+     "see": "Makes up their own silly end.",
+     "means": "Your child is playing with words.",
+     "next": "Say it, and ask whether it sounds like \"{with_}\"."
+    }
+   ]
+  },
+  "our-silly-rhyme": {
+   "title": "Our silly rhyme",
+   "materials": "Nothing needed. Use paper if you want to keep the rhyme.",
+   "setup": "Do this {where}. There is no need to write anything.",
+   "say": "Say the start with a good beat: \"{start}\" Your child ends it any way they like, with a real word or a made-up one. Say the whole thing together. Then let your child start one.",
+   "watch": [
+    {
+     "see": "Ends it with a word that rhymes.",
+     "means": "Your child is playing with sound.",
+     "next": "Add a second line together."
+    },
+    {
+     "see": "Makes up a word that is not real.",
+     "means": "Made-up words can rhyme too.",
+     "next": "Use it as if it were real."
+    },
+    {
+     "see": "Ends it with a word that does not rhyme.",
+     "means": "It is still your child's line.",
+     "next": "Keep it, and say one of yours that rhymes, for fun."
+    },
+    {
+     "see": "Uses a rude word.",
+     "means": "Rude words make people laugh.",
+     "next": "Laugh or not, as your family does, and offer another start."
+    },
+    {
+     "see": "Has no idea.",
+     "means": "A blank is common when someone is asked.",
+     "next": "Give two ends and let your child choose."
+    }
+   ],
+   "safety": "In the bath, stay within reach all the time. Near a road, hold hands.",
+   "values": {
+    "I saw a cat. It wore a ...": "I saw a cat. It wore a …",
+    "I met a bee. It sat in a ...": "I met a bee. It sat in a …",
+    "I know a mouse. It has a ...": "I know a mouse. It has a …",
+    "My big old car can go so ...": "My big old car can go so …"
+   }
+  }
+ }
+}

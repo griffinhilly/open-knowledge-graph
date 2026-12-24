@@ -1,0 +1,144 @@
+{
+ "title": "Beaches and coastlines",
+ "intro": "Your child is learning that waves wear some places away and build others up, and that sand tells what it is made of. A coast never stays quite the same.",
+ "errors": {
+  "thinks-the-coast-stands-still": {
+   "means": "Change may be too slow to see on one visit.",
+   "next": "Ask, \"What did last winter's storm do here?\" Look for an old photo of the same beach."
+  },
+  "sees-only-the-taking": {
+   "means": "Crashing waves are easy to see, and sand that settles is not.",
+   "next": "Ask, \"So where does all that sand go?\""
+  },
+  "sand-has-one-source": {
+   "means": "Your child may think all sand is alike, since many beaches we see are tan.",
+   "next": "Look at sand through a magnifying glass, indoors and away from the sun. Ask, \"How many kinds of bits are there?\""
+  },
+  "names-the-wrong-cause": {
+   "means": "Your child may have guessed, or may know another true thing about the sea.",
+   "next": "Ask, \"What touches this rock or this sand day after day?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "The two names may be easy to mix up.",
+   "next": "Ask your child to say in one sentence each how the two differ."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this word yet.",
+   "next": "Look the word up in the lesson, then have your child make a clue for it."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have started from the end, or read the task the other way.",
+   "next": "Ask, \"Which of these comes before the others? Put a finger on it.\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may not be sure of this part yet, or may have tapped too fast.",
+   "next": "Tell the whole story in your own words, then have your child place these three again."
+  }
+ },
+ "tasks": {
+  "name-that-shape": {
+   "title": "Name that shape",
+   "about": "This checks whether your child knows the names for the shapes of a coast."
+  },
+  "from-rock-to-pillar": {
+   "title": "From rock to pillar",
+   "about": "This checks whether your child can put the story of a sea stack in order."
+  },
+  "why-does-it-look-like-that": {
+   "title": "Why does it look so?",
+   "about": "This checks whether your child can find the reason for what a beach looks like."
+  },
+  "waves-in-a-tray": {
+   "title": "Waves in a tray",
+   "materials": "A wide, flat plastic tub, clean play sand, water, a flat piece of plastic or wood to make waves, some stones and a towel.",
+   "setup": "Press wet sand into a slope at one end. Pour in water gently until it reaches a third of the way up. Do not make waves yet.",
+   "say": "Ask first, \"What will the sand do?\" and have your child draw the slope from the side. Then {change}. Usual result: {r}. Ask, \"{q}\" Then ask, \"Where is the missing sand now?\" Most of it lies under the water, a bit further out. Last, ask, \"What would a gentle summer do here?\"",
+   "values": {
+    "which waves took more sand away?": "Which waves took more sand away?",
+    "which half kept its shape better?": "Which half kept its shape better?",
+    "which half lost more sand?": "Which half lost more sand?"
+   },
+   "watch": [
+    {
+     "see": "Says where the sand went, not only that it is gone.",
+     "means": "Your child may see that waves take and give.",
+     "next": "Ask, \"How could it get back up?\""
+    },
+    {
+     "see": "Says the sand is gone.",
+     "means": "It is hard to see under cloudy water.",
+     "next": "Let it settle for ten minutes, then feel along the bottom."
+    },
+    {
+     "see": "The whole slope slides down at once.",
+     "means": "The sand was too dry or too steep.",
+     "next": "Press it flatter and wetter, and start with tiny waves."
+    }
+   ],
+   "safety": "Stay beside your child at the water. Empty every tub, bowl and cup at once after: a small child can drown even in a little water. Wipe the wet floor. No soil or sand from beside old painted walls or busy roads (lead), or places cats and dogs use. Wash hands after. Small things: choking risk for a child under 3 or one who mouths things. Count them and put them away after. No sand down the drain."
+  },
+  "sand-detective": {
+   "title": "Sand detective",
+   "materials": "You need {stuff}. Also a sheet of white paper, a sheet of dark paper, and a magnifying glass, used indoors, away from the sun.",
+   "setup": "Spread the sand or soil thinly, a little on each paper.",
+   "say": "Ask, \"{first}\" Then ask, \"Are the grains round or sharp? Are they all the same size?\" Useful to know: {tell}. Ask, \"What was it before it was sand? How far may it have traveled?\" Nobody can be sure, and a good reason counts.",
+   "values": {
+    "how many colors are there?": "How many colors are there?",
+    "which one has bits of plants in it?": "Which one has bits of plants in it?",
+    "which grains have sharp corners?": "Which grains have sharp corners?"
+   },
+   "watch": [
+    {
+     "see": "Gives a reason from what can be seen.",
+     "means": "Your child uses the grains as evidence.",
+     "next": "Ask, \"What would sand look like beside a volcano?\""
+    },
+    {
+     "see": "Says sand was always sand.",
+     "means": "This is a common idea.",
+     "next": "Have your child rub two grains between two fingernails. Ask, \"What would happen after a thousand years of that?\""
+    },
+    {
+     "see": "Sees only one color.",
+     "means": "The grains are small.",
+     "next": "Push a few grains apart with a toothpick, on the dark paper."
+    }
+   ],
+   "safety": "Keep the magnifying glass away from the sun, also when put away: it can start a fire. Never look at the sun through it. No soil or sand from beside old painted walls or busy roads (lead), or places cats and dogs use. Wash hands after. Small things: choking risk for a child under 3 or one who mouths things. Count them and put them away after. Keep sand out of eyes. No blowing."
+  }
+ },
+ "lines": {
+  "coast-shapes": "Which shape of the coast is this? Tap one. Then tap the check mark.",
+  "coast-shapes.sea-cave": "Waves dig at a weak place in the rock until there is a hollow: a sea cave.",
+  "coast-shapes.arch": "When a cave breaks through to the other side, an arch is left.",
+  "coast-shapes.sea-stack": "When the roof of an arch falls, a sea stack is left standing.",
+  "coast-shapes.beach": "A beach is loose sand, pebbles or shells that waves have dropped at the edge of the land.",
+  "coast-shapes.sandbar": "A sandbar lies off the shore, often just under the water.",
+  "coast-shapes.spit": "Moving water carries sand along the shore. It drops it where the land turns away, and a spit grows.",
+  "coast-shapes.headland": "Hard rock wears away slowly, so it is left sticking out: a headland.",
+  "coast-shapes.bay": "Softer rock wears away faster, so the sea cuts a bay into the land.",
+  "coast-shapes.cliff": "Waves cut away the foot and the top breaks off. A steep wall is left: a cliff.",
+  "rock-to-pillar": "A headland of hard rock stands in the waves. Put these in order. Tap them in order. Then tap the check mark.",
+  "rock-to-pillar.why": "Waves start at a weak place, hollow it out and break through, and the roof falls. A pillar is left, and it wears down too.",
+  "coast-why.black": "What is the sand made of? Tap one. Then tap the check mark.",
+  "coast-why.black.why": "Black sand is mostly dark volcanic rock, broken small.",
+  "coast-why.fish": "What do the grains become? Tap one. Then tap the check mark.",
+  "coast-why.fish.why": "Many white beaches in Hawaii are coral that parrotfish have ground up.",
+  "coast-why.river": "Why does it get thinner? Tap one. Then tap the check mark.",
+  "coast-why.river.why": "Rivers bring much of the sand, and waves go on carrying some away.",
+  "coast-why.storm": "What happened? Tap one. Then tap the check mark.",
+  "coast-why.storm.why": "Storm waves drag sand out. Gentle waves can bring much of it back.",
+  "coast-why.photo": "What moved? Tap one. Then tap the check mark.",
+  "coast-why.photo.why": "Waves cut at the foot, the top falls, and the edge moves inland.",
+  "coast-why.round": "Why are the pebbles round? Tap one. Then tap the check mark.",
+  "coast-why.round.why": "Corners stick out and get knocked off before the rest.",
+  "coast-why.hard": "What will it look like later? Tap one. Then tap the check mark.",
+  "coast-why.hard.why": "Soft rock wears away faster, so the sea reaches in there.",
+  "coast-why.take": "What is missing? Tap one. Then tap the check mark.",
+  "coast-why.take.why": "What waves take in one place, they often drop in another.",
+  "coast-why.lake": "Can that be a real beach? Tap one. Then tap the check mark.",
+  "coast-why.lake.why": "Waves on a lake also drop sand and pebbles at the edge.",
+  "coast-why.pink": "Where did the color come from? Tap one. Then tap the check mark.",
+  "coast-why.pink.why": "Some pink beaches get their color from the shells of tiny living things in the sea."
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "title": "Puppets and stories",
+ "intro": "Your child is learning that nearly anything can be a puppet once it moves and has something to say, with a wish and a voice of its own. The puppet that moves seems to be the one speaking, and a shadow can be a puppet too.",
+ "errors": {},
+ "tasks": {
+  "it-woke-up": {
+   "title": "It woke up",
+   "materials": "Your puppet today is {puppet}.",
+   "setup": "Keep it asleep in your lap at first. Sit low, side by side.",
+   "say": "Make it wake up and look around. It {habit}. It asks your child, \"Who are you?\" Wait. Then hold it out: \"Do you want to be it now?\" Talk to the puppet, not to your child.",
+   "watch": [
+    {
+     "see": "Takes it and makes it talk.",
+     "means": "Your child has given it a voice.",
+     "next": "Ask the puppet, \"What do you want to do today?\""
+    },
+    {
+     "see": "Talks to the puppet but will not hold it.",
+     "means": "Being the other one in the talk is joining in.",
+     "next": "Keep it going, and let the puppet ask for help."
+    },
+    {
+     "see": "Moves it without a sound.",
+     "means": "A puppet can act without words.",
+     "next": "Answer what it does: \"Oh, you are hiding.\""
+    },
+    {
+     "see": "Says it is only a sock, a spoon or a hand.",
+     "means": "True.",
+     "next": "Say, \"Yes, and this one is hungry.\" Then wait."
+    },
+    {
+     "see": "Makes it bite or hit.",
+     "means": "Your child is trying out being fierce.",
+     "next": "Let your puppet say, \"Ouch, stop. What else can you do?\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use a puppet with no loose eyes, buttons or beads, which are a choking risk for a child under 3 or one who mouths things. Keep a spoon away from eyes, and do not run with it. Stop if your child is scared."
+  },
+  "who-could-this-be": {
+   "title": "Who could this be",
+   "materials": "You need {stuff}. You also need crayons or washable markers, scraps of paper and washable glue.",
+   "setup": "Lay it out with nothing begun.",
+   "say": "\"Someone is in here. Who could it be?\" Your child draws or adds whatever they like. Then ask the puppet, not your child: \"What is your name? {question}\"",
+   "watch": [
+    {
+     "see": "Tells who it is, then makes it.",
+     "means": "The idea came first.",
+     "next": "Ask the puppet what it needs for that."
+    },
+    {
+     "see": "Makes it, then finds out who it is.",
+     "means": "The making gave the idea.",
+     "next": "Ask, \"What does it sound like?\""
+    },
+    {
+     "see": "Keeps adding and never plays with it.",
+     "means": "The making is the play.",
+     "next": "Leave it out for another day."
+    },
+    {
+     "see": "Asks you to draw the face.",
+     "means": "Your child may be unsure how to begin.",
+     "next": "Say, \"It does not need a face yet. What does it have?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Small pieces are a choking risk for a child under 3 or one who mouths things. A paper bag goes on a hand, never over a head. Use no plastic bags. Use a blunt stick, keep it away from eyes, and do not run with it. You do any cutting with sharp scissors. Use washable, child-safe glue, which is not for eating.",
+   "values": {
+    "what do you like to eat?": "What do you like to eat?",
+    "what are you looking for?": "What are you looking for?",
+    "what are you good at?": "What are you good at?"
+   }
+  },
+  "who-is-talking": {
+   "title": "Who is talking",
+   "materials": "You need 2 simple puppets: socks, spoons or your two hands.",
+   "setup": "Hold up both, facing your child. Hide your mouth behind something, or turn your head away.",
+   "say": "Let the puppets talk to each other about {topic}, both in your own usual voice. Move only the one that speaks. Stop and ask, \"Who said that? How do you know?\" For you: the one that moved. Then your child holds both and makes them talk.",
+   "watch": [
+    {
+     "see": "Says the one that moved, or moves only the speaker.",
+     "means": "Your child may have found out how a puppet seems to talk.",
+     "next": "Try with both moving, and ask, \"Now who is talking?\""
+    },
+    {
+     "see": "Points to you.",
+     "means": "True.",
+     "next": "Ask, \"And in the story, which of these two?\""
+    },
+    {
+     "see": "Shakes both puppets all the time.",
+     "means": "Holding one still is hard.",
+     "next": "Let your child work one and you the other."
+    },
+    {
+     "see": "Makes them bump and fight.",
+     "means": "It is easier than talking.",
+     "next": "Give them a job to do together."
+    }
+   ],
+   "safety": "Keep spoons away from eyes. Small pieces are a choking risk for a child under 3 or one who mouths things."
+  },
+  "puppet-gets-it-wrong": {
+   "title": "Puppet gets it wrong",
+   "materials": "You need any puppet, or a sock on your hand.",
+   "setup": "Choose a story your child knows very well, or something you did together today.",
+   "say": "The puppet says, \"I know that story. I will tell it.\" It tells it in short steps and {slip}. Go on as if nothing happened, then stop and wait. If your child says nothing, the puppet asks, \"Was that right?\" The puppet thanks your child and tells that part again the way your child says.",
+   "watch": [
+    {
+     "see": "Stops the puppet and puts it right.",
+     "means": "Your child may be holding the story in mind.",
+     "next": "The puppet asks, \"And what happens next?\""
+    },
+    {
+     "see": "Laughs, or looks at you.",
+     "means": "Your child may have noticed without the words for it.",
+     "next": "The puppet asks, \"What is so funny?\""
+    },
+    {
+     "see": "Does not mind.",
+     "means": "Your child may not have noticed, or may like the new way.",
+     "next": "Make a bigger mistake, or choose a story your child knows better."
+    },
+    {
+     "see": "Makes up a new way for it to go.",
+     "means": "Telling is more fun than mending.",
+     "next": "Let your child's story win. The puppet joins in."
+    }
+   ]
+  },
+  "bigger-on-the-wall": {
+   "title": "Bigger on the wall",
+   "materials": "You need a flashlight, or one small lamp on a table, and a plain wall.",
+   "setup": "Make the room nearly dark. Shine the light at the wall from about two big steps away. Your child sits beside the beam, out of the light, and holds the puppet into it: {puppet}.",
+   "say": "\"Hello, shadow. Who are you?\" Play a little. Then ask, \"How can we make it {size}?\" Your child tries. For you: {answer}.",
+   "watch": [
+    {
+     "see": "Moves the hand toward or away from the light and sees it change.",
+     "means": "Your child may be finding out what the light does.",
+     "next": "Ask, \"Can a small one meet a big one?\""
+    },
+    {
+     "see": "Moves the wrong way first, then turns back.",
+     "means": "Your child is testing it.",
+     "next": "Ask, \"What did you find out?\""
+    },
+    {
+     "see": "Reaches up or spreads the fingers.",
+     "means": "Your child may think the puppet itself must be bigger.",
+     "next": "Move your own hand slowly toward the light."
+    },
+    {
+     "see": "Does not like the dark.",
+     "means": "Your child needs more light on.",
+     "next": "Open the door a little. A pale shadow is enough."
+    }
+   ],
+   "safety": "Use an LED lamp if you can. A bulb can be hot, so do not touch it. Keep the cord out of the way and set the lamp where it cannot be knocked over. Do not look into the light, and never shine a flashlight into anyone's eyes. Clear the floor before it gets dark. With a flashlight, screw the battery cover shut. If a button battery is swallowed, go to the emergency room at once and do not wait for signs. The National Battery Ingestion Hotline is 1-800-498-8666."
+  }
+ }
+}

@@ -1,0 +1,198 @@
+{
+ "title": "Sorting solid shapes",
+ "intro": "Your child is learning that a solid can have flat surfaces, curved ones or both, and that the surfaces tell what it will do. A solid belongs in every group whose rule it meets, and a can laid on its side is still the same shape.",
+ "errors": {
+  "wrong-group": {
+   "means": "Your child may not be picturing all of its surfaces.",
+   "next": "Find the thing and run a hand all over it."
+  },
+  "round-means-curved-only": {
+   "means": "Your child may be looking at the side and forgetting the ends.",
+   "next": "Stand it on its end and ask, \"What does it stand on?\""
+  },
+  "misses-the-curve": {
+   "means": "Your child may be looking at the flat end and forgetting the rest.",
+   "next": "Roll it and ask, \"What does it roll on?\""
+  },
+  "rule-fits-the-other-group": {
+   "means": "Your child may be looking at group one only.",
+   "next": "Try the rule on each thing in group two."
+  },
+  "fits-one-thing-only": {
+   "means": "Your child may be looking at one thing only.",
+   "next": "Try the rule on each thing in group one."
+  },
+  "fits-group-two-only": {
+   "means": "Your child may have mixed up the two groups.",
+   "next": "Point to group one, name each thing and say what it has."
+  }
+ },
+ "tasks": {
+  "flat-curved-or-both": {
+   "title": "Flat, curved or both",
+   "about": "This checks whether your child can sort things by their surfaces, odd ones too."
+  },
+  "what-was-the-rule": {
+   "title": "What was the rule",
+   "about": "This checks whether your child can find the rule behind two groups."
+  },
+  "draw-the-way-it-will-go": {
+   "title": "Show the way first",
+   "materials": "{solid}. A smooth, level floor, and a paper strip or a finger to show the way.",
+   "setup": "{start}.",
+   "say": "\"If I push it gently, which way will it go? Show me the path with your finger.\" Push. Then ask, \"Why did it go like that?\" The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Shows the path first and names the surface as the reason.",
+     "means": "Your child may be using the shape to foretell.",
+     "next": "Ask, \"What would you change to make it go another way?\""
+    },
+    {
+     "see": "Is right and says, \"Because it always does.\"",
+     "means": "Your child has seen it before.",
+     "next": "Ask, \"Which part touches the floor?\""
+    },
+    {
+     "see": "Is surprised.",
+     "means": "That is what the test is for.",
+     "next": "Do it again and look at the part that touches the floor."
+    },
+    {
+     "see": "Pushes hard.",
+     "means": "Then almost anything moves or tips.",
+     "next": "Ask for a push as light as a breath."
+    }
+   ],
+   "safety": "Clear the floor, and roll low, away from people. Full cans are heavy, so mind toes.",
+   "values": {
+    "a closed paper cone: you roll stiff paper to a point, tape the seam flat, cut the wide end level, tape a paper circle over it": "A closed paper cone (roll stiff paper to a point, tape the seam flat, cut the wide end level and tape a paper circle over it)",
+    "a ball": "A ball",
+    "a full can, unopened": "A full, unopened can",
+    "a closed cereal box": "A closed cereal box",
+    "set it on the floor": "Set it on the floor",
+    "lay it on its side; you will push the long side": "Lay it on its side on the floor. You will push the long side",
+    "lay it on its side; you will push the wide end": "Lay it on its side on the floor. You will push the wide end",
+    "lay it flat": "Lay it flat on the floor",
+    "straight ahead, whichever way you push: it is curved the same all over": "straight ahead, whichever way you push, because it is curved the same all over",
+    "straight, forward or back only: it is curved one way and straight the other": "straight, forward or back only, because it is curved one way and straight the other",
+    "round in a curve, with its point near the middle: the wide end has farther to go than the point": "around in a curve, with its point near the middle, because the wide end has farther to go than the point",
+    "it slides a little or stays; it does not roll: it touches the floor with a flat face": "it slides a little or stays. It does not roll, because it touches the floor with a flat face"
+   }
+  },
+  "two-circles-for-solids": {
+   "title": "Two sheets for solids",
+   "materials": "A ball, a full unopened can, a closed cereal box, a cube-shaped block and a closed paper cone (roll stiff paper to a point, tape the seam flat, cut the wide end level and tape a paper circle over it). Two big sheets of paper that overlap.",
+   "setup": "Write \"{a}\" on one sheet and \"{b}\" on the other. Set the solids in a row beside them.",
+   "say": "\"Try each one, then put it on a sheet, on the overlap or beside the sheets.\" Ask, \"Could it go anywhere else as well?\" The answer: on the overlap, {both}. Only on the first sheet, {onlya}. Only on the second, {onlyb}.",
+   "watch": [
+    {
+     "see": "Tests each one for both rules.",
+     "means": "Your child may see that a solid can fit two groups.",
+     "next": "Ask, \"What else at home belongs in the overlap?\""
+    },
+    {
+     "see": "Gives each solid one place and stops.",
+     "means": "Your child may think that it can have only one group.",
+     "next": "Ask, \"Does it fit the other rule too? Try it.\""
+    },
+    {
+     "see": "Changes the answer when the can is laid down.",
+     "means": "Your child may think that turning changes the shape.",
+     "next": "Ask, \"Did the can change, or only the way it lies?\""
+    },
+    {
+     "see": "Argues about the cone.",
+     "means": "The cone is the hardest one.",
+     "next": "Try it both ways up and go by what happens."
+    }
+   ],
+   "safety": "Full cans are heavy, so mind toes. Clear the floor for rolling. Small blocks are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "the can": "the can",
+    "the ball, the cone": "the ball and the cone",
+    "the box, the block": "the box and the block",
+    "the can, the cone": "the can and the cone",
+    "the ball": "the ball"
+   }
+  },
+  "what-will-this-one-do": {
+   "title": "What will it do",
+   "materials": "A smooth, level floor, a thin book and {thing}.",
+   "setup": "Put {thing} on the floor. Nobody touches it yet.",
+   "say": "\"Will it roll? Could a book lie flat on top of it? Look and tell me why before you try.\" Then try both. The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Points to a surface as the reason.",
+     "means": "Your child may be using what they know on something new.",
+     "next": "Ask your child to pick the next thing to foretell."
+    },
+    {
+     "see": "Guesses, then tries.",
+     "means": "That is fine as a start.",
+     "next": "Ask, \"Which part made it do that?\""
+    },
+    {
+     "see": "Says it is like a can, or like a box.",
+     "means": "That is a very good way to think.",
+     "next": "Ask, \"What is the same? What is different?\""
+    },
+    {
+     "see": "Sees it do something other than the answer says.",
+     "means": "Real things vary: a dent or a soft floor is enough.",
+     "next": "Look together for the reason."
+    }
+   ],
+   "safety": "Roll things on the floor, not near a table edge. Put pencils and food away after.",
+   "values": {
+    "on its side it rolls, on its end it carries a book: like a can with a hole through it": "on its side it rolls, and on its end it carries a book, like a can with a hole through it",
+    "does not roll, and carries another book well: like a thin box": "it does not roll, and it carries another book well, like a thin box"
+   }
+  }
+ },
+ "lines": {
+  "surf": "What kind of surface does it have? Tap one. Then tap the check mark.",
+  "surf.flat": "Every part of its outside is flat.",
+  "surf.curved": "There is no flat place anywhere on it.",
+  "surf.both": "It has a flat place to stand on, and a curved part too.",
+  "rule.r1": "What is the rule for group one? Tap one. Then tap the check mark.",
+  "rule.r1.why": "Each thing in group one has a curved surface. Nothing in group two has one.",
+  "rule.r2": "What is the rule for group one? Tap one. Then tap the check mark.",
+  "rule.r2.why": "Each thing in group one has a curved surface. Nothing in group two has one.",
+  "rule.r3": "What is the rule for group one? Tap one. Then tap the check mark.",
+  "rule.r3.why": "Each thing in group one has a curved surface. Nothing in group two has one.",
+  "rule.r4": "What is the rule for group one? Tap one. Then tap the check mark.",
+  "rule.r4.why": "Each thing in group one has a flat surface. Nothing in group two has one.",
+  "rule.r5": "What is the rule for group one? Tap one. Then tap the check mark.",
+  "rule.r5.why": "Each thing in group one has a flat surface. Nothing in group two has one.",
+  "rule.r6": "What is the rule for group one? Tap one. Then tap the check mark.",
+  "rule.r6.why": "Each thing in group one has a flat surface. Nothing in group two has one.",
+  "rule.r7": "What is the rule for group one? Tap one. Then tap the check mark.",
+  "rule.r7.why": "Group one has only flat surfaces. Each thing in group two has a curved one.",
+  "rule.r8": "What is the rule for group one? Tap one. Then tap the check mark.",
+  "rule.r8.why": "Group one has only flat surfaces. Each thing in group two has a curved one.",
+  "rule.r9": "What is the rule for group one? Tap one. Then tap the check mark.",
+  "rule.r9.why": "Group one has only flat surfaces. Each thing in group two has a curved one.",
+  "rule.r10": "What is the rule for group one? Tap one. Then tap the check mark.",
+  "rule.r10.why": "Nothing in group one has a flat surface. Each thing in group two has one.",
+  "rule.r11": "What is the rule for group one? Tap one. Then tap the check mark.",
+  "rule.r11.why": "Nothing in group one has a flat surface. Each thing in group two has one.",
+  "rule.r12": "What is the rule for group one? Tap one. Then tap the check mark.",
+  "rule.r12.why": "Nothing in group one has a flat surface. Each thing in group two has one.",
+  "rule.r13": "What is the rule for group one? Tap one. Then tap the check mark.",
+  "rule.r13.why": "Each thing in group one has a flat top when it stands. In group two, tops are pointed or curved.",
+  "rule.r14": "What is the rule for group one? Tap one. Then tap the check mark.",
+  "rule.r14.why": "Each thing in group one has a flat top when it stands. In group two, tops are pointed or curved.",
+  "rule.r15": "What is the rule for group one? Tap one. Then tap the check mark.",
+  "rule.r15.why": "Each thing in group one has a flat top when it stands. In group two, tops are pointed or curved.",
+  "rule.r16": "What is the rule for group one? Tap one. Then tap the check mark.",
+  "rule.r16.why": "Each thing in group one has two flat round ends. Nothing in group two has.",
+  "rule.r17": "What is the rule for group one? Tap one. Then tap the check mark.",
+  "rule.r17.why": "Each thing in group one has two flat round ends. Nothing in group two has.",
+  "rule.r18": "What is the rule for group one? Tap one. Then tap the check mark.",
+  "rule.r18.why": "Each thing in group one has two flat round ends. Nothing in group two has.",
+  "rule.r19": "What is the rule for group one? Tap one. Then tap the check mark.",
+  "rule.r19.why": "In group one, all the faces are squares. In group two, they are not.",
+  "rule.r20": "What is the rule for group one? Tap one. Then tap the check mark.",
+  "rule.r20.why": "In group one, all the faces are squares. In group two, they are not."
+ }
+}

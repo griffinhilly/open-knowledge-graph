@@ -1,0 +1,11 @@
+{
+ "id": "measuring-weight-3rd",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"250 kilograms is about the weight of 250 one-liter bottles of water — far too much for any kitchen recipe\"",
+   "new": "    - \"250 kilograms is as heavy as 250 one-liter bottles of water\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

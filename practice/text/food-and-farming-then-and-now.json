@@ -1,0 +1,175 @@
+{
+ "title": "Food and farming, then and now",
+ "intro": "Your child is learning where foods first grew, how people kept them from spoiling and who did the farming. Some ways without machines are still used today.",
+ "errors": {
+  "goes-by-where-it-is-famous": {
+   "means": "Your child may be going by the country a dish is famous in. Tomatoes make us think of Italy, and potatoes of Ireland.",
+   "next": "Say, \"Ask where the plant grew first, not where the dish is from.\""
+  },
+  "nobody-works-there": {
+   "means": "Your child may think that machines or shops do it all, since the workers are out of sight.",
+   "next": "Ask, \"Who put it into the box?\""
+  },
+  "did-not-know-better": {
+   "means": "Your child may think people did not know what they did, taking no refrigerator for no knowledge.",
+   "next": "Ask, \"What does the salt do? What does the cold do?\""
+  },
+  "only-long-ago": {
+   "means": "Your child may take a way without machines for the past, having seen it only in old pictures.",
+   "next": "Ask, \"Does the text say which year?\""
+  },
+  "wrong-group": {
+   "means": "Your child picked another group, with no clear pattern. The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "not-in-the-story": {
+   "means": "Your child picked something that the little story does not say. They may have read fast, or may be guessing.",
+   "next": "Read the story again together and put a finger on the words that show it."
+  }
+ },
+ "tasks": {
+  "which-side-of-the-ocean": {
+   "title": "Which side of the ocean?",
+   "about": "This checks whether your child can tell which foods were first grown in the Americas."
+  },
+  "why-did-they-do-that": {
+   "title": "Why did they do that?",
+   "about": "This checks whether your child can give the reason behind an old or new way of growing and keeping food."
+  },
+  "back-to-the-field": {
+   "title": "Back to the field",
+   "materials": "The food or its package, paper and a pencil.",
+   "setup": "Put it on the table: {food}.",
+   "say": "Say, \"Draw a line of boxes from our table back to the field. In each box, write who does something there, and with what: a driver, a cook, a picker, a farmer, a machine.\" The package may tell where it comes from. Ask, \"At which step do the most people work? Where does a machine help? How might this line have looked 150 years ago: shorter or longer? Which box would you like to visit? How could you check one of your boxes?\"",
+   "watch": [
+    {
+     "see": "Puts people into the boxes, not only trucks.",
+     "means": "Your child sees the work.",
+     "next": "Ask, \"What does this person need to know?\""
+    },
+    {
+     "see": "Stops at the store.",
+     "means": "That is where we meet food.",
+     "next": "Ask, \"And who brought it to the store?\""
+    },
+    {
+     "see": "Says that 150 years ago all grew it at home.",
+     "means": "Many did, not all.",
+     "next": "Say, \"Towns had bakers and markets, and sailors brought tea and sugar.\""
+    },
+    {
+     "see": "Knows somebody who does such work.",
+     "means": "That is a good source.",
+     "next": "Ask them, if they like to tell."
+    }
+   ],
+   "safety": "Nothing needs to be eaten for this. If anything is, check for allergies."
+  },
+  "keep-a-slice": {
+   "title": "Keep a slice",
+   "materials": "{food}, cut by you, three small clear plastic boxes with lids (no glass), a paper towel, salt, tape and a pen.",
+   "setup": "Cut three slices, equally thick. Box 1: one slice, lid on, on the counter. Box 2: one slice, lid on, in the refrigerator. Box 3: rub one slice with two spoons of salt, lay it on the paper towel and leave the lid off, on the counter. Label each.",
+   "say": "First ask, \"Which will look best after three days, and why?\" Look once a day and draw what you see. The lids of boxes 1 and 2 stay closed. After three days compare. Expect this: the salty slice shrinks and gets leathery, since salt pulls the water out. The cold one changes least. The one on the counter gets soft or brown, or grows fuzz. Ask, \"Which of these ways could people use 300 years ago? What would they do before eating the salty one?\" They would soak it in water.",
+   "watch": [
+    {
+     "see": "Explains with water or cold.",
+     "means": "Your child has the idea.",
+     "next": "Ask, \"What does a can do?\" It shuts new germs out after heat has killed those inside."
+    },
+    {
+     "see": "Says the salty one is spoiled because it looks bad.",
+     "means": "It looks odd.",
+     "next": "Ask, \"Is it wet or dry?\" Germs need water."
+    },
+    {
+     "see": "The slices hardly differ after three days.",
+     "means": "The room may be cool or the food dry.",
+     "next": "Wait two more days, then look again."
+    },
+    {
+     "see": "Wants to taste.",
+     "means": "Your child is curious.",
+     "next": "Say, \"This is an experiment, not food.\""
+    }
+   ],
+   "safety": "You do the cutting. Nobody eats the slices. Boxes with fuzz stay shut and go into the trash as they are, on day five at the latest. Wash hands after.",
+   "values": {
+    "a cucumber": "A cucumber",
+    "an apple": "An apple",
+    "a zucchini": "A zucchini"
+   }
+  },
+  "a-meal-from-before": {
+   "title": "A meal from before",
+   "materials": "Paper and a pencil.",
+   "setup": "The place and time: {where}. People there had {had}. These had not come yet: {not}.",
+   "say": "Say, \"Plan a dinner with three things on the plate, only from what was there.\" Then ask, \"Which dish you know could not be made? What is missing? How would you keep food for winter there?\" Then the other way round: \"What did the ocean ships bring in both directions after 1492?\" Say plainly: \"Ships also brought sicknesses that killed very many Native people, and they brought enslaved Africans.\" Ask, \"How could you check one of the foods?\"",
+   "watch": [
+    {
+     "see": "Finds a good meal with what there is.",
+     "means": "Your child sees that people ate well without our foods.",
+     "next": "Ask, \"What would you drink?\""
+    },
+    {
+     "see": "Uses a tomato in Italy or cheese in Mexico.",
+     "means": "This is the most common slip.",
+     "next": "Say, \"That came by ship later.\""
+    },
+    {
+     "see": "Says, \"Poor people, no pizza.\"",
+     "means": "Your child misses what is missing.",
+     "next": "Ask, \"What did they have that you like too?\""
+    },
+    {
+     "see": "Asks what was good and bad about the ships.",
+     "means": "That is hard thinking.",
+     "next": "Say, \"Both: new food for many, and terrible loss for Native peoples.\""
+    }
+   ],
+   "safety": "Use paper only. If you cook the meal, check for allergies, and you handle knives and heat."
+  }
+ },
+ "lines": {
+  "root": "Before 1492, where did people grow it? Tap one. Then tap the check mark.",
+  "root.r1": "Tomatoes come from the Americas. Italy got them only after 1492.",
+  "root.r2": "Potatoes were first grown in the Andes mountains of South America.",
+  "root.r3": "Farmers in what is now Mexico bred corn from a wild grass.",
+  "root.r4": "People in the Americas made drinks from cacao long before there were candy bars.",
+  "root.r5": "Peanuts were first grown in South America.",
+  "root.r6": "Pumpkins are squash, one of the oldest crops of the Americas.",
+  "root.r7": "Chili peppers come from the Americas. India and Thailand got them after 1492.",
+  "root.r8": "Native farmers in North America grew sunflowers for their seeds.",
+  "root.r9": "Avocados come from Mexico and Central America.",
+  "root.r10": "Pineapples come from South America. They came to Hawaii much later.",
+  "root.r11": "Wheat was first grown in western Asia.",
+  "root.r12": "This kind of rice was first grown in China.",
+  "root.r13": "The apples we eat come from central Asia. Settlers brought them to America.",
+  "root.r14": "Onions were first grown in Asia.",
+  "root.r15": "Oranges come from Asia. Florida got them after 1492.",
+  "root.r16": "Bananas were first grown in southeast Asia.",
+  "root.r17": "Coffee comes from Africa. Brazil got it much later.",
+  "root.r18": "Peaches were first grown in China. Georgia got them much later.",
+  "root.r19": "Sugar cane was first grown in Asia and on islands near it.",
+  "root.r20": "Lettuce was already grown in ancient Egypt, more than 4,000 years ago.",
+  "food.dry": "Why did the rings keep? Tap one. Then tap the check mark.",
+  "food.dry.why": "Without water, the tiny living things that spoil food cannot grow.",
+  "food.sisters": "Why plant them together? Tap one. Then tap the check mark.",
+  "food.sisters.why": "The beans need a pole, the corn needs rich soil, and shade keeps weeds down. Many Native farmers still plant this way.",
+  "food.rice": "Whose knowledge was at work? Tap one. Then tap the check mark.",
+  "food.rice.why": "They knew the plant, the water and the tools. They were forced to work, and others got the money.",
+  "food.half": "How can that be? Tap one. Then tap the check mark.",
+  "food.half.why": "One farmer with a big machine can harvest in an hour what took many people days.",
+  "food.berry": "What is most likely? Tap one. Then tap the check mark.",
+  "food.berry.why": "Cold trucks bring them from warm places within days. On many farms people pick strawberries by hand.",
+  "food.ox": "When does this take place? Tap one. Then tap the check mark.",
+  "food.ox.why": "He has a phone, so it is now. On small or steep fields, oxen can be the better choice.",
+  "food.store": "What changed? Tap one. Then tap the check mark.",
+  "food.store.why": "In a self-service store you walk around and carry. Stores and markets are much older than that.",
+  "food.ice": "What did they know? Tap one. Then tap the check mark.",
+  "food.ice.why": "Thick walls and sawdust slow the heat, so the ice melts very slowly.",
+  "food.sausage": "What is right? Tap one. Then tap the check mark.",
+  "food.sausage.why": "Salt and smoke dry the meat and hold germs back.",
+  "food.corn": "What does this show? Tap one. Then tap the check mark.",
+  "food.corn.why": "They keep the seed and the knowledge alive on purpose."
+ }
+}

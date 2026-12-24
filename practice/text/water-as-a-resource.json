@@ -1,0 +1,147 @@
+{
+ "title": "Water as a resource",
+ "intro": "Your child is learning that most water is salty and only a tiny part of the fresh water is in rivers and lakes. A place can use water faster than it comes back, or spoil it.",
+ "errors": {
+  "all-water-will-do": {
+   "means": "Water is water at first sight, so salt water may count as water we can use.",
+   "next": "Ask, \"Could you drink it, or water a plant with it?\""
+  },
+  "forgets-the-ice": {
+   "means": "We see lakes and not Antarctica, so the ice is easy to forget.",
+   "next": "Ask, \"Where on Earth is ice kilometers thick?\""
+  },
+  "lake-under-the-ground": {
+   "means": "A well looks like a hole with a pool in it, so your child may picture a lake or river below the ground.",
+   "next": "Pour water into a cup of pebbles. Ask, \"Where is it?\""
+  },
+  "never-runs-short": {
+   "means": "The total does stay the same, so it may seem that water cannot run short.",
+   "next": "Ask, \"Does it come back to this well, and how soon?\""
+  },
+  "mixes-the-waters": {
+   "means": "There are two questions in one: salty or fresh, and frozen or liquid.",
+   "next": "Ask one after the other: \"Does it come from the sea, or from rain and snow?\" Then, \"Is it frozen?\""
+  }
+ },
+ "tasks": {
+  "can-we-use-it": {
+   "title": "Can we use it?",
+   "about": "This checks whether your child can sort water into salty, frozen and liquid fresh water."
+  },
+  "will-there-be-enough": {
+   "title": "Will there be enough?",
+   "about": "This checks whether your child can explain why water can run short and what helps."
+  },
+  "all-the-water-in-one-bottle": {
+   "title": "All the water in one bottle",
+   "materials": "A bottle with 1 liter of water (a little blue color if you like), four small clear plastic cups marked guess, ice, ground and drop (the bottle is marked salt), a tablespoon (15 milliliters), a teaspoon (5 milliliters), and a dropper or a straw.",
+   "setup": "Say, \"This liter is all the water on Earth.\"",
+   "say": "Ask, \"How much of it is fresh?\" Your child pours their guess into the guess cup, marks its height and pours it back. Then show: only 5 teaspoons are fresh, and what stays in the bottle is salty. From the bottle into the cups: ice, 1 tablespoon and half a teaspoon; ground, a teaspoon and a half; drop, one or two drops, for all lakes and rivers together. Ask, \"What surprises you?\" Ask, \"{q}\" A fair answer: {more}.",
+   "values": {
+    "which of these cups could a farm use at once?": "Which of these cups could a farm use at once?",
+    "what if the drop gets dirty?": "What if the drop gets dirty?",
+    "why is there still water in the river every year?": "Why is there still water in the river every year?"
+   },
+   "watch": [
+    {
+     "see": "Sees that the drop is what we mostly live on.",
+     "means": "Your child has the main idea.",
+     "next": "Ask, \"How would you look after that drop?\""
+    },
+    {
+     "see": "Says we shall run out of water.",
+     "means": "The drop looks frightening.",
+     "next": "Say, \"It rains again and again. The trouble is using it too fast or making it dirty.\""
+    },
+    {
+     "see": "Mixes up the cups.",
+     "means": "The small cups look alike.",
+     "next": "Read the labels together: the bottle is salt, and the cups are ice, ground, drop."
+    }
+   ],
+   "safety": "Stay beside your child at the water. Empty every tub, bowl and cup at once after: a small child can drown even in a little water. Wipe the wet floor. Use plastic cups. Food color stains. None of the colored water is drunk. The straw is for dipping with a finger on top, not for sucking."
+  },
+  "the-full-cup": {
+   "title": "The full cup",
+   "materials": "Two clear plastic cups of the same size, {fill}, water and a marker.",
+   "setup": "Fill one cup to the rim with {fill}. Fill the other with water and mark how high it stands.",
+   "say": "Ask, \"Is the first cup full? Will any water go in? How much?\" Your child pours slowly from the second cup until water shows at the top. See how much is missing in the second. Ask, \"{q}\" Answer: {a}. Ask, \"So what does water under the ground look like?\" It looks like wet sand or stone, not a dark lake. Ask, \"What if someone pumps out more than rain puts in?\"",
+   "values": {
+    "where did the water go?": "Where did the water go?",
+    "does the water sink in quickly or slowly? why?": "Does the water sink in quickly or slowly? Why?",
+    "put a finger on top of the straw and lift it: what is in it?": "Put a finger on top of the straw and lift it: what is in it?"
+   },
+   "watch": [
+    {
+     "see": "Says that the water is in the gaps.",
+     "means": "Your child has the right picture of groundwater.",
+     "next": "Ask, \"What would be bad ground for a well?\" Clay, or solid rock with no cracks."
+    },
+    {
+     "see": "Still thinks of a lake.",
+     "means": "Caves with lakes do exist, but they are rare.",
+     "next": "Ask, \"Point to the lake in this cup.\""
+    },
+    {
+     "see": "Pours too fast and it spills.",
+     "means": "A cup is small.",
+     "next": "Use a spoon."
+    }
+   ],
+   "safety": "Use plastic cups. Stay beside your child at the water. Empty every tub, bowl and cup at once after: a small child can drown even in a little water. Wipe the wet floor. Pebbles: choking risk for a child under 3 or one who mouths things. No soil or sand from beside old painted walls or busy roads (lead), or from places cats and dogs use. Wash hands after. Do not blow in dry sand. The straw is not for sucking. Stay away from real wells: a fall into one can kill."
+  },
+  "catch-the-drip": {
+   "title": "Catch the drip",
+   "materials": "A measuring cup, a clock with seconds, paper, a pencil and a bowl.",
+   "setup": "Cold water only. You set the tap: {what}.",
+   "say": "Ask, \"How much will it be?\" Your child catches it and measures. Work it out: {calc}. Compare with something you know, such as glasses or buckets. Ask, \"Is that a lot? For whom? What could we do?\" One idea: {idea}. Use the caught water for plants. Say, \"Washing hands and drinking is no waste.\"",
+   "watch": [
+    {
+     "see": "Works it out and compares.",
+     "means": "Your child uses numbers to judge.",
+     "next": "Ask, \"Which would save more, this or a shorter shower? How could we find out?\""
+    },
+    {
+     "see": "Wants to stop washing hands.",
+     "means": "That goes too far.",
+     "next": "Say, \"Health first. We save where nobody misses it.\""
+    },
+    {
+     "see": "The sum is too long.",
+     "means": "There are many zeros.",
+     "next": "Do one step a day, or use a calculator."
+    }
+   ],
+   "safety": "Cold tap only: hot water can burn. You turn the taps. Stay beside your child at the water. Empty every tub, bowl and cup at once after: a small child can drown even in a little water. Wipe the wet floor. No child on a chair at the sink without you beside it."
+  }
+ },
+ "lines": {
+  "which-water": "What kind of water is this? Tap one. Then tap the check mark.",
+  "which-water.salt": "This is salty: too much salt to drink or to water most plants.",
+  "which-water.ice": "This is fresh, but frozen: most of the fresh water on Earth is ice, far from most people.",
+  "which-water.fresh": "This is fresh and liquid: the kind that people, animals and fields need.",
+  "which-water.r4": "It is filled by the sea.",
+  "which-water.r5": "This is a lake with no way out. Water dries up and the salt stays.",
+  "which-water.r9": "It broke off a glacier, and glaciers are made of snow: fresh water.",
+  "which-water.r16": "It is water from the ground.",
+  "which-water.r18": "Fresh does not mean clean: do not drink it.",
+  "water-why.well": "What happens? Tap one. Then tap the check mark.",
+  "water-why.well.why": "It comes back far too slowly. It is like a bank account with more going out than in.",
+  "water-why.sponge": "Where was the water before? Tap one. Then tap the check mark.",
+  "water-why.sponge.why": "It seeps out of the wet sand into the hole.",
+  "water-why.sea": "Why does it not just drink the sea? Tap one. Then tap the check mark.",
+  "water-why.sea.why": "Some towns do it, but it costs a lot. Drinking sea water makes you thirstier and ill.",
+  "water-why.oil": "Why is that bad for the well next door? Tap one. Then tap the check mark.",
+  "water-why.oil.why": "Spoiled water is still there, but nobody can use it.",
+  "water-why.same": "How can people still run short? Tap one. Then tap the check mark.",
+  "water-why.same.why": "What counts is clean fresh water in the right place.",
+  "water-why.field": "Which takes the most? Tap one. Then tap the check mark.",
+  "water-why.field.why": "About 70 percent goes to fields and animals. Food needs water.",
+  "water-why.lake": "What is the best answer? Tap one. Then tap the check mark.",
+  "water-why.lake.why": "About 69 percent is ice and snow and about 30 percent is in the ground. Lakes and rivers hold less than one percent of fresh water.",
+  "water-why.paving": "What does that do to the groundwater below? Tap one. Then tap the check mark.",
+  "water-why.paving.why": "The rain runs off into drains and streams.",
+  "water-why.drip": "How much is that in a year? Tap one. Then tap the check mark.",
+  "water-why.drip.why": "It is more than 3,000 gallons a year, says the EPA."
+ }
+}

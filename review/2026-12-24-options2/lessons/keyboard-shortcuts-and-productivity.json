@@ -1,0 +1,11 @@
+{
+ "id": "keyboard-shortcuts-and-productivity",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Universal shortcuts transfer across nearly every application you use, so each one learned multiplies its benefit everywhere\"",
+   "new": "    - \"Universal shortcuts work in nearly every app you use, so each one you learn helps you everywhere\"",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

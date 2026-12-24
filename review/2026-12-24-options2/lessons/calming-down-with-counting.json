@@ -1,0 +1,17 @@
+{
+ "id": "calming-down-with-counting",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Solve math problems\", \"Give yourself time to calm down and think\", \"Make the problem go away\", \"Count all your feelings\"]",
+   "new": "  options: [\"Solve math problems\", \"Give yourself time to calm down\", \"Make the problem go away for good\", \"Count all your feelings\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"Always exactly ten\", \"As many as help you, such as three, five or ten\", \"Never fewer than twenty\", \"Only the numbers you like least\"]",
+   "new": "  options: [\"Always exactly ten\", \"As many as help you\", \"Never fewer than twenty\", \"Only the numbers you like least\"]",
+   "why": "Question 3: the right option was clearly the longest."
+  }
+ ]
+}

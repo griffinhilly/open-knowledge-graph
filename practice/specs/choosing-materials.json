@@ -1,0 +1,544 @@
+{
+ "topic": "choosing-materials",
+ "understand": {
+  "job": "begin with the job: what must this part do, and what must never happen to it?",
+  "property": "a property says how a material behaves: does water get through, does it bend, is it hard to scratch, how heavy is it, how fast does heat go through",
+  "part": "one thing can need different materials for different parts",
+  "trade": "every choice gives something up: price, weight, how long it lasts, how it feels; strongest or dearest is not best for everything",
+  "words": "hard, stiff and strong are three different things: glass is hard and stiff and still breaks from a knock",
+  "test": "a small test of the real job tells more than a guess"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "names the property that does the job"
+  },
+  "pick": {
+   "claim": "explain",
+   "does": "picks a material for a need and sees why the others fail"
+  },
+  "test": {
+   "claim": "produce",
+   "does": "tests materials in the same way and compares"
+  },
+  "parts": {
+   "claim": "explain",
+   "does": "says why parts of one thing are made of different materials"
+  },
+  "swap": {
+   "claim": "transfer",
+   "does": "predicts what goes wrong, or right, with another material"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses a property that is close to the right one",
+   "suggests": "may mix up hard and stiff, or light and bendy",
+   "next": "try both on one thing: can you scratch it? can you bend it?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses a property that does not fit",
+   "suggests": "may be a new word, or a guess",
+   "next": "find something in the room that has this property"
+  },
+  "strongest-is-best": {
+   "looks": "takes the strongest material",
+   "suggests": "may think that strong always wins",
+   "next": "ask: what does this part have to do? does it need strength at all?"
+  },
+  "costly-is-best": {
+   "looks": "takes the most expensive one, or goes by the price",
+   "suggests": "may think that price shows quality",
+   "next": "ask: what would the money buy here?"
+  },
+  "misses-a-need": {
+   "looks": "picks something that fails at one of the needs",
+   "suggests": "may have looked at one need only",
+   "next": "read the needs again and check each one"
+  }
+ },
+ "lines": {
+  "prop": "which property does the job here?",
+  "prop.why": "find what the thing has to do, then name how the material behaves",
+  "prop.p0": "the lake must not get through: that is waterproof",
+  "prop.p1": "the socks stay dry because the puddle cannot get through the rubber",
+  "prop.p2": "stiff means that it hardly bends under a load",
+  "prop.p3": "the top must not bend: that is stiff",
+  "prop.p4": "it has to change its shape and not break",
+  "prop.p5": "the foot rolls, so the sole must roll with it",
+  "prop.p6": "hard means that other things scarcely scratch it",
+  "prop.p7": "the harder one scratches and cuts the softer one",
+  "prop.p8": "it weighs little for its size",
+  "prop.p9": "a heavy kite would stay on the ground",
+  "prop.p10": "the drops go into the gaps between the threads",
+  "prop.p11": "the spill is inside the sponge now",
+  "prop.p12": "light goes through the wall of the jar",
+  "prop.p13": "it also keeps the sea out, but looking needs light to come through",
+  "prop.p14": "heat goes only slowly through the thick, dry cloth; lifting a hot pan is a job for a grown-up",
+  "prop.p15": "the wall lets heat out only slowly",
+  "pick.handle": "what would you make the handle of?",
+  "pick.handle.why": "glass would shatter and cardboard would fold | wood is tough and takes up some of the shaking; many good handles are steel with a rubber grip",
+  "pick.parcel": "what goes around the cup?",
+  "pick.parcel.why": "crumpled paper is mostly air: light, and it gives way | marble and steel are heavy and hard",
+  "pick.plant": "what do you tie it with?",
+  "pick.plant.why": "the cloth bends and spreads the pull | a thin wire would cut into the stem, and a dry twig snaps",
+  "pick.sign": "which sign lasts longest?",
+  "pick.sign.why": "paper and cardboard get soft when wet | paint keeps water away from the metal",
+  "pick.bowl": "which bowl do you take?",
+  "pick.bowl.why": "glass can break and iron is heavy to carry | the label must say that it is made for food and for heat",
+  "pick.curtain": "what should the curtain be like?",
+  "pick.curtain.why": "the job is to stop light | thick, dark cloth stops more of it; the price does not",
+  "pick.pan": "what is a good plan?",
+  "pick.pan.why": "heat runs fast through metal and slowly through wood | two parts, two jobs, two materials",
+  "pick.fair": "which test is fair?",
+  "pick.fair.why": "only the cloth may be different | then the difference comes from the cloth",
+  "pick.bridge": "what must the new material be?",
+  "pick.bridge.why": "it does not break, so it is strong enough | it bends too much: it is not stiff enough",
+  "pick.window": "which would suit it best?",
+  "pick.window.why": "steel would stop the ball and the light too | clear, tough plastic lets light in and does not shatter easily"
+ },
+ "tasks": [
+  {
+   "id": "which-property",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "matchUp",
+   "params": {
+    "ask": "prop",
+    "pairs": [
+     {
+      "q": "A boat hull keeps the lake outside",
+      "a": "waterproof",
+      "near": [
+       "stiff",
+       "light"
+      ],
+      "w": "p0"
+     },
+     {
+      "q": "Rubber boots let you stand in a puddle with dry socks",
+      "a": "waterproof",
+      "near": [
+       "bendy",
+       "hard"
+      ],
+      "w": "p1"
+     },
+     {
+      "q": "A shelf board does not sag under books",
+      "a": "stiff",
+      "near": [
+       "hard",
+       "light"
+      ],
+      "w": "p2"
+     },
+     {
+      "q": "A table top does not curve when you lean on it",
+      "a": "stiff",
+      "near": [
+       "hard",
+       "light"
+      ],
+      "w": "p3"
+     },
+     {
+      "q": "A garden hose goes around the corner of a house",
+      "a": "bendy",
+      "near": [
+       "waterproof",
+       "light"
+      ],
+      "w": "p4"
+     },
+     {
+      "q": "The sole of a running shoe follows your foot",
+      "a": "bendy",
+      "near": [
+       "stiff",
+       "waterproof"
+      ],
+      "w": "p5"
+     },
+     {
+      "q": "Keys in a pocket leave no scratch on a glass marble",
+      "a": "hard",
+      "near": [
+       "stiff",
+       "see-through"
+      ],
+      "w": "p6"
+     },
+     {
+      "q": "A drill tip cuts wood and hardly wears down",
+      "a": "hard",
+      "near": [
+       "stiff",
+       "light"
+      ],
+      "w": "p7"
+     },
+     {
+      "q": "A hiker hardly feels the empty bottle in the backpack",
+      "a": "light",
+      "near": [
+       "bendy",
+       "waterproof"
+      ],
+      "w": "p8"
+     },
+     {
+      "q": "A soft wind is enough to lift a kite",
+      "a": "light",
+      "near": [
+       "stiff",
+       "bendy"
+      ],
+      "w": "p9"
+     },
+     {
+      "q": "A towel takes the drops off your skin",
+      "a": "soaks up liquid",
+      "near": [
+       "bendy",
+       "light"
+      ],
+      "w": "p10"
+     },
+     {
+      "q": "A sponge weighs more after you wiped up a spill",
+      "a": "soaks up liquid",
+      "near": [
+       "light",
+       "bendy"
+      ],
+      "w": "p11"
+     },
+     {
+      "q": "You count the beans in a closed jar",
+      "a": "see-through",
+      "near": [
+       "hard",
+       "waterproof"
+      ],
+      "w": "p12"
+     },
+     {
+      "q": "Divers look at fish past the front of a mask",
+      "a": "see-through",
+      "near": [
+       "waterproof",
+       "hard"
+      ],
+      "w": "p13"
+     },
+     {
+      "q": "A cook lifts a hot pan with a thick mitt",
+      "a": "slows heat",
+      "near": [
+       "soaks up liquid",
+       "bendy"
+      ],
+      "w": "p14"
+     },
+     {
+      "q": "Soup in a thermos is still warm at noon",
+      "a": "slows heat",
+      "near": [
+       "waterproof",
+       "stiff"
+      ],
+      "w": "p15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pick-for-the-job",
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "pick",
+    "items": [
+     {
+      "id": "handle",
+      "show": "A hammer has a steel head. Its handle must not break, and it should soften the knock in your hand.",
+      "a": "Tough wood",
+      "no": {
+       "Glass": "misses-a-need",
+       "Cardboard": "misses-a-need"
+      }
+     },
+     {
+      "id": "parcel",
+      "show": "You mail a cup. The filling must weigh little and soften knocks.",
+      "a": "Crumpled paper",
+      "no": {
+       "Steel nuts": "strongest-is-best",
+       "Chips of costly marble": "costly-is-best"
+      }
+     },
+     {
+      "id": "plant",
+      "show": "A young tomato plant leans over. You tie it to a stick. The stem is soft.",
+      "a": "A strip of soft cloth",
+      "no": {
+       "A thin steel wire, the strongest of all": "strongest-is-best",
+       "A dry twig, bent into a ring": "misses-a-need"
+      }
+     },
+     {
+      "id": "sign",
+      "show": "A sign must stand in the garden all year, in rain and snow.",
+      "a": "One of painted metal",
+      "no": {
+       "One of thick cardboard with a pretty drawing": "misses-a-need",
+       "One of paper, in pretty colors": "misses-a-need"
+      }
+     },
+     {
+      "id": "bowl",
+      "show": "A bowl for camping gets dropped a lot. You carry it all day. Warm soup goes in.",
+      "a": "Tough plastic, made for warm food",
+      "no": {
+       "Thick glass": "misses-a-need",
+       "Iron, because nothing can break it, not even a rock": "strongest-is-best"
+      }
+     },
+     {
+      "id": "curtain",
+      "show": "A baby wakes up at five because the morning light comes in.",
+      "a": "Thick and dark",
+      "no": {
+       "Thin and white": "misses-a-need",
+       "Made of silk, which costs the most": "costly-is-best"
+      }
+     },
+     {
+      "id": "pan",
+      "show": "The bottom of a pan must pass heat on. The handle must not.",
+      "a": "Metal below, wood for the handle",
+      "no": {
+       "Metal for all of it": "strongest-is-best",
+       "All of it wood": "misses-a-need"
+      }
+     },
+     {
+      "id": "fair",
+      "show": "You want to know which of two cloths keeps out more rain.",
+      "a": "The same water on both, for the same time",
+      "no": {
+       "More water on the thick one": "misses-a-need",
+       "Ask in the shop which one costs more": "costly-is-best"
+      }
+     },
+     {
+      "id": "bridge",
+      "show": "A toy bridge of thin plastic does not break. But it sags so much that the cars roll back.",
+      "a": "Stiffer than this one",
+      "no": {
+       "Dearer than this one": "costly-is-best",
+       "Able to keep out rain": "misses-a-need"
+      }
+     },
+     {
+      "id": "window",
+      "show": "A window lets light in. Balls sometimes hit it.",
+      "a": "Clear, tough plastic",
+      "no": {
+       "Glass that is as thin as paper": "misses-a-need",
+       "A steel plate that no ball can hurt": "strongest-is-best"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-small-tests",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "keep water out",
+      "things": "a piece of paper towel, a piece of cotton cloth, a piece of baking foil",
+      "how": "lay each one over a cup, press a small dip into it, put one teaspoon of water into the dip, wait five minutes",
+      "usual": "the paper towel and the cloth get wet through; the foil holds the water unless it has a tear",
+      "more": "crumple each one, flatten it and test again. what changes?"
+     },
+     {
+      "need": "reach across a gap without sagging",
+      "things": "three strips of the same length and width: paper, thin cardboard, thick box cardboard",
+      "how": "lay each one across the same gap between two books, as wide as a hand; the ends rest a finger’s width on each book; put a small eraser in the middle, measure how far the middle sinks",
+      "usual": "paper sinks most and often falls through; box cardboard sinks least; it is stiffer along its ridges than across them",
+      "more": "try a strip of box cardboard with the ridges the other way. what changes?"
+     },
+     {
+      "need": "keep an ice cube frozen for long",
+      "things": "baking foil, a thick woolly sock, one layer of paper towel",
+      "how": "wrap one ice cube in each, all the same size, put each on its own plate in the same place, look every ten minutes and wrap it up again quickly; it can take an hour or two",
+      "usual": "the thick sock often keeps it longest: cloth full of air lets heat in slowly; the sock itself makes no warmth",
+      "more": "only think: what would the sock do for a warm potato?"
+     }
+    ]
+   },
+   "materials": "{things} | paper and pencil | for the test: cups and a spoon, or books, an eraser and a ruler, or plates and ice",
+   "setup": "the job: {need} | lay everything out",
+   "ask": "your child touches each one and bets: best, middle, worst | test: {how} | ask: what did we keep the same, so that it is fair? | usual result: {usual} | compare with the bet | then: {more}",
+   "watch": [
+    {
+     "see": "says which property did it, not only which one won",
+     "means": "may link a material with a job",
+     "next": "ask: for which other job would the winner be a bad choice?"
+    },
+    {
+     "see": "bets on the one that looks best or costs most",
+     "means": "goes by looks",
+     "next": "ask: what does the job need? feel for that"
+    },
+    {
+     "see": "changes two things at once",
+     "means": "cannot tell what made the difference",
+     "next": "say: only the material may change"
+    },
+    {
+     "see": "the result is another one than usual",
+     "means": "tears, thickness and folds matter",
+     "next": "look for the reason together; do it once more"
+    }
+   ],
+   "safety": "small pieces: choking risk for a child under 3 or one who mouths things | ice: from the freezer with a dry cloth or a spoon, not with a wet hand; ice cubes are a choking risk too | scissors with round tips: sitting down, blades closed in the palm when carried, a grown-up in the room; thick cardboard: a grown-up cuts it | foil edges are sharp: fold them in | wipe wet floors, empty the cups after"
+  },
+  {
+   "id": "one-thing-many-parts",
+   "can": "parts",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a wooden pencil with an eraser",
+      "parts": "wood outside: easy to sharpen and to hold; a gray core of graphite and clay: rubs off on paper; rubber or soft plastic: takes the marks away; a metal ring: holds the eraser"
+     },
+     {
+      "thing": "a sneaker with laces",
+      "parts": "cloth on top: bends and lets air through; rubber below: grips and bends; foam inside: soft; tips on the laces: stiff enough to find the holes"
+     },
+     {
+      "thing": "a closed umbrella",
+      "parts": "thin coated cloth: keeps rain out and folds; metal or fiberglass ribs: thin and springy; plastic or wooden handle: good to hold"
+     }
+    ]
+   },
+   "materials": "{thing} | paper and pencil",
+   "setup": "lay {thing} in front of you; nothing is taken apart",
+   "ask": "your child draws it and points an arrow at each different material | for each arrow: what is the job of this part? which property helps? | for you: {parts} | then cover one arrow: what could you use there if this material did not exist? | ask: what is the name of the thing, and what are the names of its materials?",
+   "watch": [
+    {
+     "see": "gives a job and a property for each part",
+     "means": "sees that one thing is made of several materials",
+     "next": "ask: which part will wear out first? what would you change?"
+    },
+    {
+     "see": "calls the thing and the material by the same name",
+     "means": "a common mix-up: a glass is a thing, glass is a material",
+     "next": "ask: which other things are made of it?"
+    },
+    {
+     "see": "says strong for every part",
+     "means": "has one word for many properties",
+     "next": "ask: does it have to bend? be light? keep water out?"
+    },
+    {
+     "see": "finds a part that is not on your list",
+     "means": "may well be right",
+     "next": "ask how you both could check"
+    }
+   ],
+   "safety": "the umbrella stays closed near faces | pencils and pens: point down when walking about | small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "made-of-the-wrong-stuff",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "odd": "an umbrella of thick wool",
+      "bad": "it soaks up rain, gets heavy and drips",
+      "good": "on a cold, dry day, as a roof to sit under"
+     },
+     {
+      "odd": "a spoon of paper",
+      "bad": "it goes soft in the soup",
+      "good": "for one taste of something dry; it weighs nothing"
+     },
+     {
+      "odd": "a window of wood",
+      "bad": "the room stays dark",
+      "good": "as a shutter in a storm, or for sleeping"
+     },
+     {
+      "odd": "a coat of baking foil",
+      "bad": "it tears when you bend your arms, and it rustles",
+      "good": "to be seen from far away"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: a shop sells {odd}",
+   "ask": "your child draws it in use and says what happens | ask: which property is missing? one answer: {bad} | now turn it round: who could be glad of it, and when? one answer: {good} | then your child invents the next odd thing, and you say what goes wrong",
+   "watch": [
+    {
+     "see": "names the property, not only that it is silly",
+     "means": "can use the idea on a new thing",
+     "next": "ask: what is the smallest change that would mend it?"
+    },
+    {
+     "see": "laughs and says it cannot work",
+     "means": "a start",
+     "next": "ask: what exactly happens first? and then?"
+    },
+    {
+     "see": "finds a good use of their own",
+     "means": "as good as the one on the card",
+     "next": "ask: what would you write in the ad?"
+    }
+   ],
+   "safety": "talk and drawing only: nothing is built to wear or to eat with | pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "where a material comes from": "natural-and-synthetic-materials",
+  "how much a material can carry": "materials-and-strength-testing",
+  "plastic bags as a test material": "danger of suffocation"
+ },
+ "sources": [
+  "https://edu.rsc.org/primary-science/materials-cards/2360.article",
+  "https://explorify.wellcome.ac.uk/teacher-support/teaching-science/materials-tackle-the-tricky-bits (summary only)",
+  "https://www.repository.cam.ac.uk/handle/1810/311139 (summary only)"
+ ]
+}

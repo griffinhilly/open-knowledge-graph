@@ -1,0 +1,90 @@
+{
+ "topic": "feeling-happy",
+ "understand": {
+  "what": "happy = a good feeling that can come with something liked, big or small",
+  "differs": "different things make different people happy",
+  "quiet": "happy can be loud or quiet | a person can be happy without smiling or laughing",
+  "not-always": "nobody is happy all the time, and nobody has to be",
+  "cannot-tell": "a smile alone does not show how someone feels | asking helps"
+ },
+ "can": {
+  "their-happy": {"claim":"transfer","does":"chooses for each character what that character likes, not what child likes"},
+  "quiet-happy": {"claim":"explain","does":"sees that a quiet character may be happy, uses a clue from the story"},
+  "no-must": {"claim":"transfer","does":"finds something to say or do for a character who is not happy when others are"},
+  "notice": {"claim":"produce","does":"notices small good things, if child wants to"},
+  "make": {"claim":"produce","does":"makes something about a thing child likes"}
+ },
+ "errors": {},
+ "tasks": [
+  {"id":"a-treat-for-each","can":"their-happy","mode":"DO","judge":"adult","medium":"adult","level":2,"about":"story","gen":"adultCard",
+   "params": {"slots":{},"rows":[{"one":"banging a pan","two":"looking at a book","things":"a pan with a wooden spoon | a book"},{"one":"rolling a ball","two":"drawing","things":"a ball | paper with a crayon"},{"one":"building with blocks","two":"being wrapped in a blanket","things":"large blocks | a small blanket"}],"swap":["one","two"]},
+   "materials": "two toys | {things}",
+   "setup": "Mo loves {one}, does not like {two} | Lulu loves {two}, does not like {one} | say it once, act it once",
+   "ask": "ask: what would make Mo happy? what would make Lulu happy? | child gives each a thing | then ask: which would you choose?",
+   "watch": [
+    {"see":"gives each what that one likes","means":"sees that others can like other things","next":"make up a third friend with a new taste"},
+    {"see":"gives both the thing child likes best","means":"a kind thought, from own side","next":"let Lulu say: I like something else; can you guess?"},
+    {"see":"mixes up who likes what","means":"a lot to remember","next":"say it again while each toy sits by its thing"},
+    {"see":"starts to play with the things","means":"they are fun","next":"play first, ask later"}],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"},
+  {"id":"quiet-happy","can":"quiet-happy","mode":"DO","judge":"adult","medium":"adult","level":3,"about":"story","gen":"adultCard",
+   "params": {"slots": {}, "rows": [
+     {"scene": "sits by the window and watches the rain", "says": "I love watching the rain"},
+     {"scene": "lies on the grass and looks at an ant", "says": "I like it here, please do not call me in yet"},
+     {"scene": "holds a warm cup and does not talk", "says": "this is just what I wanted"}]},
+   "materials": "a toy as Pip",
+   "setup": "Pip {scene} | Pip does not smile or laugh | someone asks: are you ok, Pip? | Pip says softly: {says}",
+   "ask": "ask: how might Pip feel? what tells you? | happy, calm and cozy all fit | clue: what Pip says",
+   "watch": [
+    {"see":"says happy, calm or a near word, and uses what Pip said","means":"sees that happy can be quiet","next":"ask: what might loud happy look like?"},
+    {"see":"says sad or tired","means":"fair from how Pip looks","next":"say again what Pip said; ask: does that change your idea?"},
+    {"see":"says Pip is not happy without a smile","means":"may read only the face","next":"say: some happy is on the inside; how could we find out? ask Pip"},
+    {"see":"wants to cheer Pip up","means":"kind","next":"let Pip say: I like it here; sit with me"}],
+   "safety": ""},
+  {"id":"no-need-to-smile","can":"no-must","mode":"DO","judge":"adult","medium":"adult","level":3,"about":"story","gen":"adultCard",
+   "params": {"slots":{},"rows":[{"place":"at a party","others":"everyone is dancing","call":"come on, Pip, smile!"},{"place":"at the playground","others":"the others are laughing on the slide","call":"you should be happy, Pip!"},{"place":"at dinner with the family","others":"everyone is telling jokes","call":"do not spoil it, Pip!"}]},
+   "materials": "three or four toys, spoons or blocks as people",
+   "setup": "Pip is {place} | {others} | Pip does not feel happy today | someone says: {call}",
+   "ask": "ask: what else could they say or do for Pip? show me",
+   "watch": [
+    {"see":"asks Pip what is wrong, or sits with Pip","means":"lets Pip feel what Pip feels","next":"let Pip answer; what happens next?"},
+    {"see":"tries to make Pip laugh","means":"kind, and sometimes it helps","next":"ask Pip first: do you want a joke or some quiet?"},
+    {"see":"says Pip must smile","means":"may think happy is the only right feeling","next":"say: nobody is happy all the time; Pip can just be here"},
+    {"see":"makes Pip leave","means":"a quiet place can be a good idea","next":"ask: does Pip want to be alone or with someone?"}],
+   "safety": ""},
+  {"id":"small-good-things","can":"notice","mode":"DO","judge":"nobody","medium":"adult","level":1,"about":"child","gen":"adultCard",
+   "params": {"slots":{"sense":["something nice to hear","something nice to touch","something nice to look at"],"place":["on a walk","in bed before sleep","while tidying up"]}},
+   "materials": "none",
+   "setup": "{place}, no hurry",
+   "ask": "adult finds one first: {sense}, and says why it is nice for adult | then: is there one for you? | no need to answer",
+   "watch": [
+    {"see": "finds one", "means": "enjoys noticing", "next": "enjoy it together a moment; no need to say more"},
+    {"see": "likes something you do not", "means": "people like different things", "next": "say: tell me what you like about it"},
+    {"see": "says nothing is nice", "means": "may be having a hard moment | allowed", "next": "say: some days are like that; stay close"},
+    {"see": "seems to enjoy almost nothing for many days", "means": "worth a word with someone who knows children's health", "next": "talk to child's doctor"},
+    {"see": "says something that worries you", "means": "needs a calm listener", "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"}],
+   "safety": "a talk, not a test | no score | stop when child wants | outside: look, touch only things that are safe; wash hands after soil, plants or animals"},
+  {"id":"make-a-happy-thing","can":"make","mode":"MAKE","judge":"nobody","medium":"adult","level":1,"about":"child","gen":"adultCard",
+   "params": {"slots": {}, "rows": [
+     {"how": "draw it with crayons", "keep": "put it up on a wall"},
+     {"how": "build it with blocks or boxes", "keep": "leave it standing for a while"},
+     {"how": "act it out", "keep": "act it out together again"},
+     {"how": "make up a little song about it", "keep": "sing it again another day"}]},
+   "materials": "paper and crayons, or blocks and boxes, or nothing",
+   "setup": "adult and child each think of one thing they like",
+   "ask": "{how} | adult takes a turn too, with their own thing | then: tell me about yours | do not guess what it is, do not ask for a happy face",
+   "watch": [
+    {"see": "tells about it", "means": "shares what matters to child", "next": "ask one question; {keep}"},
+    {"see": "makes something with no link to happy", "means": "own idea | fine", "next": "enjoy it as it is"},
+    {"see": "copies yours", "means": "likes doing it together", "next": "fine; another day let child choose first"},
+    {"see": "does not want to tell", "means": "the making was enough", "next": "say thank you for making it with me"}],
+   "safety": "small blocks and crayon bits and marker caps: choking risk under 3 or if child mouths things"}
+ ],
+ "left_out": {
+  "any screen task": "marking a feeling right or wrong can teach hiding it",
+  "point to the happy face": "a smile does not always mean happy, and happy does not always show",
+  "asking child to be happy or to smile": "teaches hiding other feelings",
+  "happy compared with excited": "feeling-excited covers it",
+  "feelings that change through a day": "feelings-come-and-go covers it"
+ }
+}

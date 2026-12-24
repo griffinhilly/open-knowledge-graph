@@ -1,0 +1,177 @@
+{
+ "title": "Reading consonant blends",
+ "intro": "Your child is learning to read two or three consonants side by side, as in stop and jump, where each one keeps its own sound.",
+ "errors": {
+  "loses-a-sound": {
+   "means": "Your child may lose one of two consonants that stand side by side.",
+   "next": "Cover the word. Uncover one letter at a time and have your child say each sound."
+  },
+  "one-letter-off": {
+   "means": "Your child may be looking at only part of the word.",
+   "next": "Have your child put a finger under each letter, from the first to the last."
+  },
+  "letters-are-sounds": {
+   "means": "Your child may be giving every letter a sound of its own.",
+   "next": "Say ship slowly and put down one finger for each sound. That makes three fingers for four letters."
+  },
+  "joins-two-sounds": {
+   "means": "Your child may hear the blend as one lump.",
+   "next": "Say frog slowly, then say it without the r: fog. The r was a sound of its own."
+  },
+  "counts-letters": {
+   "means": "Your child may be counting what is seen instead of what is heard.",
+   "next": "Have your child close their eyes, hear the word and put down one finger for each sound."
+  },
+  "misses-a-sound": {
+   "means": "Your child may lose the inside sound of a blend.",
+   "next": "Stretch the word. Say plant, then pant, and ask what went missing."
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "which-word-is-it": {
+   "title": "Which word is it",
+   "about": "Your child finds the printed word among words that differ by a letter or two."
+  },
+  "blend-or-team": {
+   "title": "Blend or team",
+   "about": "Your child tells a blend from two letters that make one sound."
+  },
+  "count-the-sounds": {
+   "title": "Count the sounds",
+   "about": "Your child reads a word and counts its sounds instead of its letters."
+  },
+  "one-more-letter": {
+   "title": "One more letter",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {w1}, {w2} and {w3} under each other in small letters. Show no picture and say none of them aloud.",
+   "say": "Ask, \"Read the first one. Now the next.\" At each step ask, \"Which letters are new? What did they add?\" For you: {w1}, {w2}, {w3}. Point to them in mixed order. Ask, \"Use one in a sentence.\" To check, have your child put a finger under each letter and ask, \"Did your voice say something for each one?\"",
+   "watch": [
+    {
+     "see": "Reads all three, also in mixed order.",
+     "means": "Your child may be using every letter.",
+     "next": "Have your child make a new chain of three words for you to read."
+    },
+    {
+     "see": "Drops one sound and says something like {near}.",
+     "means": "The inside sound of a blend is easy to lose.",
+     "next": "Cover the word. Uncover one letter at a time while your child keeps the voice going."
+    },
+    {
+     "see": "Adds a small uh between the letters, such as buh or tuh.",
+     "means": "Your child may have learned the letter sounds with an uh on the end.",
+     "next": "Say the sound short and go straight on to the next letter."
+    },
+    {
+     "see": "Says a word that starts the same and does not fit the letters.",
+     "means": "Your child may be guessing from the first letter.",
+     "next": "Say, \"Good start. Now slide a finger to the very last letter.\""
+    },
+    {
+     "see": "Sounds it out slowly, then says it right.",
+     "means": "This is reading. Speed comes with practice.",
+     "next": "Read the same three again tomorrow."
+    }
+   ]
+  },
+  "the-lost-sound": {
+   "title": "The lost sound",
+   "materials": "Paper and a pencil.",
+   "setup": "Copy this line exactly, with its mistake: {line}",
+   "say": "Say, \"Somebody who is learning to write wrote this.\" Ask, \"What does it really say?\" Then, \"What did the writer mean? Which sound got lost, and where does its letter go?\" For you: {bad} should be {fix}. The lost letter is {gone}. Ask, \"How could the writer catch this next time?\" One good answer is to say the word slowly and touch one letter for each sound.",
+   "watch": [
+    {
+     "see": "Reads {bad} as written, then mends it.",
+     "means": "Your child may be reading what is there instead of what should be there.",
+     "next": "Have your child write a line with one lost sound for you to mend."
+    },
+    {
+     "see": "Reads {fix} at once and sees no mistake.",
+     "means": "The sentence helped. Good readers do this too.",
+     "next": "Cover everything but {bad} and ask, \"What do these letters say?\""
+    },
+    {
+     "see": "Knows a letter is missing and puts it in the wrong place.",
+     "means": "Your child may hear the sound and not yet its place in the row.",
+     "next": "Say {fix} slowly together, with one finger for each sound."
+    },
+    {
+     "see": "Says only that it is spelled wrong.",
+     "means": "Your child sees it and has not yet said why.",
+     "next": "Ask, \"What would you tell the writer to listen for?\""
+    }
+   ]
+  },
+  "blend-hunt": {
+   "title": "Blend hunt",
+   "materials": "You need {place}, plus paper and a pencil.",
+   "setup": "Draw three columns: each letter is heard, a team with one sound, and some of both.",
+   "say": "Say, \"Find ten words with two or more consonants side by side. Say each word slowly and write it in a column.\" For you, the first column takes milk and sport, the second fish and back, the third brush and three. Skip any word you cannot agree on. Ask, \"How can you check?\" One way is one finger for each sound, then a look at the letters.",
+   "watch": [
+    {
+     "see": "Says the word slowly before choosing a column.",
+     "means": "Your child may be sorting by sound.",
+     "next": "Look for a word with three consonants in a row."
+    },
+    {
+     "see": "Sorts by how the letters look.",
+     "means": "Your child may not be listening yet.",
+     "next": "Say the word while your child looks away and counts the sounds."
+    },
+    {
+     "see": "Puts ll, ss or tt in the team column.",
+     "means": "That is right: two letters give one sound.",
+     "next": "Ask, \"What does the double letter sound like alone?\""
+    },
+    {
+     "see": "Puts a word with a silent letter, such as knee or lamb, in the team column.",
+     "means": "This is a fair answer, since the two letters give one sound there.",
+     "next": "Say so, and start a list of words with silent letters."
+    },
+    {
+     "see": "Is unsure about ng or nk, as in sing and pink.",
+     "means": "People do count these in different ways. Ng is one sound, and nk is that sound and a k.",
+     "next": "Leave them out, or say sing and sink and compare."
+    }
+   ],
+   "safety": "Use packets only, from a shelf your child can reach. Take nothing with cleaning products in it."
+  }
+ },
+ "lines": {
+  "find-word.hand": "Which word names the part of your arm with five fingers? Tap one. Then tap the check mark.",
+  "find-word.hand.why": "Hand: h, a, n, d. You can hear both n and d.",
+  "find-word.frog": "Which word names a small jumping animal that lives near ponds? Tap one. Then tap the check mark.",
+  "find-word.frog.why": "Frog: f, r, o, g. The r comes straight after the f.",
+  "find-word.clap": "Which word means to hit your hands together? Tap one. Then tap the check mark.",
+  "find-word.clap.why": "Clap: c, l, a, p. Without the l it is another word.",
+  "find-word.nest": "Which word names the place where a bird lays its eggs? Tap one. Then tap the check mark.",
+  "find-word.nest.why": "Nest: n, e, s, t. You can hear both s and t at the end.",
+  "find-word.tent": "Which word names the thing you sleep in when you go camping? Tap one. Then tap the check mark.",
+  "find-word.tent.why": "Tent: t, e, n, t. It ends in two consonants, n and t.",
+  "find-word.sled": "Which word names a thing for riding down a snowy hill? Tap one. Then tap the check mark.",
+  "find-word.sled.why": "Sled: s, l, e, d. The vowel is e.",
+  "find-word.lamp": "Which word names a thing that gives light? Tap one. Then tap the check mark.",
+  "find-word.lamp.why": "Lamp: l, a, m, p. You can hear both m and p.",
+  "find-word.plant": "Which word names a living thing with roots and leaves? Tap one. Then tap the check mark.",
+  "find-word.plant.why": "Plant: p, l, a, n, t. It has five letters and five sounds.",
+  "find-word.crab": "Which word names a sea animal with claws that walks sideways? Tap one. Then tap the check mark.",
+  "find-word.crab.why": "Crab: c, r, a, b. The r comes straight after the c.",
+  "find-word.milk": "Which word names a white drink that comes from cows? Tap one. Then tap the check mark.",
+  "find-word.milk.why": "Milk: m, i, l, k. It ends in two consonants, l and k.",
+  "find-word.trap": "Which word names a thing for catching mice? Tap one. Then tap the check mark.",
+  "find-word.trap.why": "Trap: t, r, a, p. The vowel is a.",
+  "find-word.flag": "Which word names a piece of cloth that flies from a pole? Tap one. Then tap the check mark.",
+  "find-word.flag.why": "Flag: f, l, a, g. Look at the last letter too.",
+  "start-sounds": "Read the word to yourself. It starts with two consonants. Do they make two sounds, or one sound together? Tap one. Then tap the check mark.",
+  "start-sounds.two": "You can hear both letters, one after the other. That is a blend.",
+  "start-sounds.one": "The two letters work as a team and give one sound.",
+  "how-many": "Read the word to yourself, then say it slowly. How many sounds has it? Count sounds, not letters. Tap one. Then tap the check mark.",
+  "how-many.s3": "It has three sounds. Two letters in this word work as a team.",
+  "how-many.s4": "It has four sounds. Say it slowly, one finger for each sound. A team such as sh or ck counts once.",
+  "how-many.s5": "It has five sounds. You can hear every letter in this word.",
+  "how-many.two": "It has three sounds. It has two teams of letters, and each team gives one sound."
+ }
+}

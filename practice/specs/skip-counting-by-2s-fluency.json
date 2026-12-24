@@ -1,0 +1,406 @@
+{
+ "topic": "skip-counting-by-2s-fluency",
+ "understand": {
+  "anywhere": "the count can start at any number, go forward or back",
+  "pairs": "each number is the total of pairs so far",
+  "left": "one left over is counted as one, not two",
+  "ending": "the last digits come round again and again"
+ },
+ "can": {
+  "tool": {
+   "claim": "transfer",
+   "does": "counts a loose pile by moving two at a time"
+  },
+  "turns": {
+   "claim": "produce",
+   "does": "keeps a count by 2s going from the middle, taking turns"
+  },
+  "pairs": {
+   "claim": "explain",
+   "does": "works out how many pairs make a number"
+  },
+  "land": {
+   "claim": "explain",
+   "does": "tells which number a count will land on, and why"
+  },
+  "next": {
+   "claim": "recognize",
+   "does": "picks the next number by 2s, past 20 and past 100"
+  }
+ },
+ "errors": {
+  "said-the-last-word": {
+   "looks": "picks the number just heard",
+   "suggests": "may be repeating, not going on",
+   "next": "take turns: adult says one number, child says the next"
+  },
+  "went-back": {
+   "looks": "picks the number before the last one",
+   "suggests": "may be unsure which way the count goes",
+   "next": "say the last two numbers again, then wait for the next"
+  },
+  "skipped-one": {
+   "looks": "picks the number after the next one",
+   "suggests": "may leave out a number here",
+   "next": "say the three numbers around the gap together"
+  },
+  "far-off": {
+   "looks": "picks a number much too far on",
+   "suggests": "may be guessing",
+   "next": "use a shorter part of the count"
+  },
+  "back-to-ones": {
+   "looks": "picks the number one more than the last",
+   "suggests": "may have gone back to counting by ones",
+   "next": "add a whole group at once, ask for the new total"
+  },
+  "started-again": {
+   "looks": "picks 2",
+   "suggests": "may know the count only from the start",
+   "next": "give three numbers before the stop"
+  }
+ },
+ "tasks": [
+  {
+   "id": "two-at-a-time",
+   "can": "tool",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "things": [
+      "blocks",
+      "pieces of dry pasta",
+      "crayons"
+     ]
+    },
+    "rows": [
+     {
+      "n": "14",
+      "count": "2, 4, 6, 8, 10, 12, 14",
+      "end": "none left over",
+      "odd": "gets a different total one by one",
+      "oddm": "a slide of one or three, or a slip in either count",
+      "oddn": "lay them out in pairs, count again both ways"
+     },
+     {
+      "n": "17",
+      "count": "2, 4, 6, 8, 10, 12, 14, 16",
+      "end": "one left over, so one more: 17",
+      "odd": "adds two for the last single one, says 18",
+      "oddm": "may keep the jump going without looking",
+      "oddn": "look at the last slide: how many are in it?"
+     },
+     {
+      "n": "20",
+      "count": "2, 4, 6, 8, 10, 12, 14, 16, 18, 20",
+      "end": "none left over",
+      "odd": "gets a different total one by one",
+      "oddm": "a slide of one or three, or a slip in either count",
+      "oddn": "lay them out in pairs, count again both ways"
+     },
+     {
+      "n": "23",
+      "count": "2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22",
+      "end": "one left over, so one more: 23",
+      "odd": "adds two for the last single one, says 24",
+      "oddm": "may keep the jump going without looking",
+      "oddn": "look at the last slide: how many are in it?"
+     },
+     {
+      "n": "26",
+      "count": "2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26",
+      "end": "none left over",
+      "odd": "gets a different total one by one",
+      "oddm": "a slide of one or three, or a slip in either count",
+      "oddn": "lay them out in pairs, count again both ways"
+     }
+    ]
+   },
+   "materials": "{n} loose {things}",
+   "setup": "{things} in a pile, not in pairs | for the adult to know, not to say: {n}",
+   "ask": "ask child to find out how many, sliding two at a time and counting by 2s | then count them one by one: same? | answer: {count}; {end}",
+   "watch": [
+    {
+     "see": "slides two for each number, gets {n}",
+     "means": "may use the count as a tool",
+     "next": "more things; guess first"
+    },
+    {
+     "see": "says the next number for each single one",
+     "means": "the count may still be a chant",
+     "next": "two fingers, two things, one number"
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "{oddn}"
+    },
+    {
+     "see": "changes to ones partway",
+     "means": "safe way when unsure | often where a new ten starts",
+     "next": "say the last three numbers together, go on by 2s"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "your-number-my-number",
+   "can": "turns",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "way": "forward",
+      "start": "14",
+      "stop": "28",
+      "count": "14, 16, 18, 20, 22, 24, 26, 28",
+      "cross": "18, 20"
+     },
+     {
+      "way": "forward",
+      "start": "24",
+      "stop": "38",
+      "count": "24, 26, 28, 30, 32, 34, 36, 38",
+      "cross": "28, 30"
+     },
+     {
+      "way": "forward",
+      "start": "36",
+      "stop": "50",
+      "count": "36, 38, 40, 42, 44, 46, 48, 50",
+      "cross": "38, 40 or 48, 50"
+     },
+     {
+      "way": "back",
+      "start": "20",
+      "stop": "6",
+      "count": "20, 18, 16, 14, 12, 10, 8, 6",
+      "cross": "10, 8"
+     },
+     {
+      "way": "back",
+      "start": "34",
+      "stop": "20",
+      "count": "34, 32, 30, 28, 26, 24, 22, 20",
+      "cross": "30, 28"
+     },
+     {
+      "way": "forward",
+      "start": "13",
+      "stop": "27",
+      "count": "13, 15, 17, 19, 21, 23, 25, 27",
+      "cross": "19, 21"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "while walking, waiting or riding | one says a number, the other says the next",
+   "ask": "say: we count by 2s, {way}, taking turns. I start: {start} | child says the next, adult the next, and so on to {stop} | the whole count: {count}",
+   "watch": [
+    {
+     "see": "says each of own numbers without starting over",
+     "means": "may pick up the count anywhere",
+     "next": "child starts, chooses the number and the direction"
+    },
+    {
+     "see": "whispers the number between, then says the right one",
+     "means": "working it out | fine",
+     "next": "keep to a short stretch; same one again tomorrow"
+    },
+    {
+     "see": "goes wrong or slows down at {cross}",
+     "means": "moving into another ten is often the hard spot",
+     "next": "say only that part, forward and back"
+    },
+    {
+     "see": "goes the other way, or moves by one instead of two",
+     "means": "may have lost the direction or the size of the jump",
+     "next": "say the last two numbers again, show two fingers"
+    }
+   ],
+   "safety": "walking outside: away from traffic"
+  },
+  {
+   "id": "walk-in-twos",
+   "can": "pairs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "8",
+      "k": "4",
+      "count": "2, 4, 6, 8"
+     },
+     {
+      "n": "12",
+      "k": "6",
+      "count": "2, 4, 6, 8, 10, 12"
+     },
+     {
+      "n": "14",
+      "k": "7",
+      "count": "2, 4, 6, 8, 10, 12, 14"
+     },
+     {
+      "n": "16",
+      "k": "8",
+      "count": "2, 4, 6, 8, 10, 12, 14, 16"
+     },
+     {
+      "n": "20",
+      "k": "10",
+      "count": "2, 4, 6, 8, 10, 12, 14, 16, 18, 20"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or {n} blocks, to check",
+   "setup": "tell it as a story: {n} children walk to the park, two by two",
+   "ask": "ask: how many pairs of children is that? how can you find out by counting by 2s? | child may put up one finger for each pair | then draw it or lay it out | answer: {k} pairs, because {count} is {k} jumps",
+   "watch": [
+    {
+     "see": "counts by 2s, keeps track of the jumps, says {k}",
+     "means": "may hold the total and the pairs apart",
+     "next": "ask: two more children come; how many pairs now?"
+    },
+    {
+     "see": "says {n}",
+     "means": "may be telling the children, not the pairs",
+     "next": "ask: how many children in one pair? in two pairs?"
+    },
+    {
+     "see": "counts by 2s, forgets how many jumps",
+     "means": "two things to track at once is a lot",
+     "next": "adult puts up a finger for each number said"
+    },
+    {
+     "see": "draws them all and counts pairs",
+     "means": "a sound way",
+     "next": "now say the 2s while pointing at each pair"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "where-will-it-land",
+   "can": "land",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "2",
+      "nums": "15, 28, 31",
+      "ans": "28",
+      "why": "starting at 2, every number ends in 2, 4, 6, 8 or 0"
+     },
+     {
+      "s": "2",
+      "nums": "43, 34, 29",
+      "ans": "34",
+      "why": "starting at 2, every number ends in 2, 4, 6, 8 or 0"
+     },
+     {
+      "s": "2",
+      "nums": "37, 45, 50",
+      "ans": "50",
+      "why": "starting at 2, every number ends in 2, 4, 6, 8 or 0"
+     },
+     {
+      "s": "1",
+      "nums": "17, 12, 20",
+      "ans": "17",
+      "why": "starting at 1, every number ends in 1, 3, 5, 7 or 9"
+     },
+     {
+      "s": "1",
+      "nums": "26, 40, 33",
+      "ans": "33",
+      "why": "starting at 1, every number ends in 1, 3, 5, 7 or 9"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "adult writes and says: {nums}",
+   "ask": "ask: we count by 2s, starting at {s}. Which of these three will we say? how can you tell without counting all the way? | then count and see | answer: {ans}; {why}",
+   "watch": [
+    {
+     "see": "picks {ans}, talks about the last digit, or odd and even",
+     "means": "may use the pattern, not only the count",
+     "next": "child writes three numbers for adult"
+    },
+    {
+     "see": "counts all the way to find out",
+     "means": "sound | slower",
+     "next": "look at the numbers just said: what do they end in?"
+    },
+    {
+     "see": "picks another",
+     "means": "may be guessing, or going by the first digit",
+     "next": "write the first ten numbers of the count, one under another; look at the ends"
+    },
+    {
+     "see": "picks {ans}, cannot say why",
+     "means": "may feel the pattern before telling it",
+     "next": "ask why one of the others will not come"
+    }
+   ],
+   "safety": "pencil: not for a child who mouths things"
+  },
+  {
+   "id": "by-twos-past-twenty",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "nextNumber",
+   "params": {
+    "min": 18,
+    "max": 58,
+    "step": 2,
+    "run": 2
+   },
+   "items": 6
+  },
+  {
+   "id": "by-twos-near-one-hundred",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "nextNumber",
+   "params": {
+    "min": 90,
+    "max": 116,
+    "step": 2,
+    "run": 2
+   },
+   "items": 6
+  }
+ ],
+ "left_out": {
+  "first count to 20, ready-made groups, a jump of the wrong size": "skip-counting-by-2s and number-patterns-skip-counting-1st",
+  "even and odd by pairing": "even-and-odd-numbers",
+  "a timer or speed score": "speed alone does not show understanding",
+  "times tables": "later topic"
+ }
+}

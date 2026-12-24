@@ -1,0 +1,119 @@
+{
+ "title": "Power tool safety",
+ "intro": "Your child is learning why power tools are for trained grown-ups and what a grown-up checks before the start. The practice uses a cardboard tool. While a real tool runs, your child is in another room.",
+ "errors": {
+  "too-careful": {
+   "means": "Your child may not know yet how simple it is.",
+   "next": "Do it once together and see that nothing in it can hurt."
+  },
+  "does-too-much": {
+   "means": "Your child may want to help, or may not see the danger.",
+   "next": "Ask, \"What is the worst thing that could happen here, and who is trained or big enough for it?\""
+  },
+  "stays-in-danger": {
+   "means": "Your child may not see yet who could get hurt.",
+   "next": "Ask, \"Who could get hurt here, and what moves them away from the danger?\""
+  },
+  "goes-by-the-look": {
+   "means": "Your child may think you can see heat, germs or danger.",
+   "next": "Ask, \"What can we not see here? How could we find out safely?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Look at a picture together and ask what it does."
+  }
+ },
+ "tasks": {
+  "whose-power-job": {
+   "title": "Whose job is it?",
+   "about": "This checks whether your child knows which jobs are for a child, a grown-up or nobody."
+  },
+  "why-this-rule": {
+   "title": "Why this rule?",
+   "about": "This checks whether your child can give the reason for a rule."
+  },
+  "safety-inspector": {
+   "title": "Safety inspector",
+   "materials": "A cardboard box with a drawn switch as the power tool, a piece of string as its cord, a table as the bench, a book as the board, clothespins or two heavy books as clamps, and a pair of glasses.",
+   "setup": "No real tool is in the room. Set this up and say nothing about it: {faults}. Then stand at the bench as if you were about to start.",
+   "say": "\"You are the inspector. May I begin?\" Your child walks round and says what must change. Answer: {right}. Put it right and ask again. Ask, \"What could have happened?\" Last question: \"With a real tool, where are you when I start?\" (In another room.) Then swap roles.",
+   "watch": [
+    {
+     "see": "Looks at floor, clothes, board and plug.",
+     "means": "Your child may see the whole place and not only the tool.",
+     "next": "Let your child draw a checklist for the workshop."
+    },
+    {
+     "see": "Sees one fault and stops.",
+     "means": "One is easy to see.",
+     "next": "Say, \"Look once more, from the floor up.\""
+    },
+    {
+     "see": "Wants to try a real tool.",
+     "means": "Of course.",
+     "next": "Say, \"Not at your age. Later a trained grown-up can teach you.\""
+    },
+    {
+     "see": "Finds a fault where there is none.",
+     "means": "Your child may expect a trick.",
+     "next": "Ask, \"What makes you say so? It may be a good idea.\""
+    }
+   ]
+  },
+  "hand-or-motor": {
+   "title": "Hand or motor?",
+   "materials": "Paper and pencil.",
+   "setup": "Tell your child the job: {job}.",
+   "say": "Ask, \"Hand or motor? Why? What is gained, and what is the danger? Who does it?\" One good answer: {idea}. Ask, \"When would you decide the other way?\" Your child draws the job and writes who does what.",
+   "watch": [
+    {
+     "see": "Weighs speed against danger.",
+     "means": "Your child may choose a tool and not only like one.",
+     "next": "Ask, \"What does the noise do to the neighbors?\""
+    },
+    {
+     "see": "Always chooses the motor.",
+     "means": "It is exciting.",
+     "next": "Ask, \"How long does it take to fetch, set up, check and clean?\""
+    },
+    {
+     "see": "Chooses the hand for sixty screws.",
+     "means": "It is possible, and slow.",
+     "next": "Say, \"That is right too. How would your arm feel?\""
+    }
+   ],
+   "safety": "Talk only. All tools, hand tools too, are used by a grown-up.",
+   "values": {
+    "one hole for a hook in a scrap of soft wood": "one hole for a hook in a scrap of soft wood",
+    "sixty screws in a garden fence": "sixty screws in a garden fence",
+    "smooth edges on a small box": "smooth edges on a small box",
+    "a hole in the bathroom wall": "a hole in the bathroom wall",
+    "cut twenty boards to the same length": "cut twenty boards to the same length"
+   }
+  }
+ },
+ "lines": {
+  "power": "Who does this when a board is drilled and sawn? Tap one. Then tap the check mark.",
+  "power.you": "No tool is near, and you are far from the noise and the blade.",
+  "power.grown": "The tool has a motor or was just used. It takes strength, training and a calm hand.",
+  "power.nobody": "This is how people get badly hurt, grown-ups too.",
+  "rule.clamp": "What does the wood do? Tap one. Then tap the check mark.",
+  "rule.clamp.why": "Spinning wood hits hands and faces, so it is clamped.",
+  "rule.coast": "When may the grown-up touch it? Tap one. Then tap the check mark.",
+  "rule.coast.why": "Many blades turn on for some seconds. With the plug out, the saw cannot start by itself. You never touch a blade.",
+  "rule.sharp": "Which is safer in trained hands? Tap one. Then tap the check mark.",
+  "rule.sharp.why": "A dull blade needs a push, gets stuck and can jump back.",
+  "rule.wall": "What is wrong there? Tap one. Then tap the check mark.",
+  "rule.wall.why": "A bit that hits a wire can shock or start a fire. Another place is chosen, and checked first.",
+  "rule.sleeve": "What can happen? Tap one. Then tap the check mark.",
+  "rule.sleeve.why": "Cloth and long hair wind round it in a moment. Tie them back.",
+  "rule.ears": "What does that mean? Tap one. Then tap the check mark.",
+  "rule.ears.why": "Loud noise harms hearing bit by bit and for good. Nobody feels it.",
+  "rule.sag": "What does the cut do? Tap one. Then tap the check mark.",
+  "rule.sag.why": "A pinched saw can jump back at the person. The board must be held up on both sides of the cut, or the loose end short and free.",
+  "rule.talk": "What do you do? Tap one. Then tap the check mark.",
+  "rule.talk.why": "A person who is startled moves the saw. When it is quiet, call from the door.",
+  "rule.found": "What do you do? Tap one. Then tap the check mark.",
+  "rule.found.why": "It starts at the lightest touch. The battery comes out when it is put away."
+ }
+}

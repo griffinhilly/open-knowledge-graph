@@ -1,0 +1,409 @@
+{
+ "topic": "brain-and-nerves",
+ "understand": {
+  "two-way": "news goes from the body to the brain; orders go from the brain to the muscles",
+  "time": "messages are fast but take time: that is why nobody catches at once",
+  "reflex": "for a hot pan, the spinal cord gives the order to pull away; the brain finds out a moment later",
+  "nerve": "a nerve is a bundle of very many thin fibers, a bit like a cable",
+  "lost": "when messages do not get through, a part feels numb or does not obey"
+ },
+ "can": {
+  "way": {
+   "claim": "recognize",
+   "does": "tells news going in from an order going out"
+  },
+  "route": {
+   "claim": "produce",
+   "does": "puts the steps of a message in order, also for a reflex"
+  },
+  "trace": {
+   "claim": "produce",
+   "does": "shows on a drawing where the message goes"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "changes one thing in a reaction test and compares fairly"
+  },
+  "numb": {
+   "claim": "transfer",
+   "does": "works out what goes wrong when messages do not get through"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "ask: is the body telling, or is it being told?"
+  },
+  "news-taken-for-order": {
+   "looks": "says that a feeling or a sight is an order from the brain",
+   "suggests": "may hear a word about moving, or may think all messages start in the brain",
+   "next": "ask: who knew it first, the skin or the brain?"
+  },
+  "order-taken-for-news": {
+   "looks": "says that a move is news for the brain",
+   "suggests": "may think of what the move feels like, which is also sent back",
+   "next": "ask: what has to happen in the muscle?"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps in exactly the opposite order",
+   "suggests": "may be starting from the end, or may have read the question the other way round",
+   "next": "ask: what had to happen before anything else could?"
+  },
+  "swaps-two-steps": {
+   "looks": "has the steps in a mixed order",
+   "suggests": "may know the steps and not yet what leads to what | with three steps this can also be a guess",
+   "next": "act it out with a finger moving along your own body"
+  }
+ },
+ "lines": {
+  "way": "which way does this message go?",
+  "way.in": "this is news from the body for the brain",
+  "way.out": "this is an order from the brain to muscles",
+  "catch": "you catch a ball. tap the steps in order",
+  "catch.why": "eyes, brain, muscles, hand | the news goes in and the order comes out",
+  "hot": "you touch a hot pan. tap the steps in order",
+  "hot.why": "the spinal cord answers first, so the hand is away before you feel the pain in full",
+  "name": "someone calls your name. tap the steps in order",
+  "name.why": "sound, ear, nerve, brain, muscle | the brain knows the name before the head turns"
+ },
+ "tasks": [
+  {
+   "id": "news-or-order",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "way",
+    "groups": {
+     "in": "news going to the brain",
+     "out": "an order to the muscles"
+    },
+    "items": [
+     {
+      "t": "the message that the soup is salty",
+      "g": "in",
+      "e": {
+       "out": "news-taken-for-order"
+      }
+     },
+     {
+      "t": "the message that your sock has a lump",
+      "g": "in",
+      "e": {
+       "out": "news-taken-for-order"
+      }
+     },
+     {
+      "t": "the message that a loud horn is near",
+      "g": "in",
+      "e": {
+       "out": "news-taken-for-order"
+      }
+     },
+     {
+      "t": "the message that the water is cold",
+      "g": "in",
+      "e": {
+       "out": "news-taken-for-order"
+      }
+     },
+     {
+      "t": "the message that your knee is bent",
+      "g": "in",
+      "e": {
+       "out": "news-taken-for-order"
+      }
+     },
+     {
+      "t": "the message that something tickles your neck",
+      "g": "in",
+      "e": {
+       "out": "news-taken-for-order"
+      }
+     },
+     {
+      "t": "the message that the light turned green",
+      "g": "in",
+      "e": {
+       "out": "news-taken-for-order"
+      }
+     },
+     {
+      "t": "the message that closes your hand",
+      "g": "out",
+      "e": {
+       "in": "order-taken-for-news"
+      }
+     },
+     {
+      "t": "the message that turns your head left",
+      "g": "out",
+      "e": {
+       "in": "order-taken-for-news"
+      }
+     },
+     {
+      "t": "the message that makes your jaw chew",
+      "g": "out",
+      "e": {
+       "in": "order-taken-for-news"
+      }
+     },
+     {
+      "t": "the message that makes your leg kick",
+      "g": "out",
+      "e": {
+       "in": "order-taken-for-news"
+      }
+     },
+     {
+      "t": "the message that lifts your mouth corners",
+      "g": "out",
+      "e": {
+       "in": "order-taken-for-news"
+      }
+     },
+     {
+      "t": "the message that makes your fingers squeeze",
+      "g": "out",
+      "e": {
+       "in": "order-taken-for-news"
+      }
+     },
+     {
+      "t": "the message that lifts your left foot",
+      "g": "out",
+      "e": {
+       "in": "order-taken-for-news"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "message-in-order",
+   "can": "route",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "catch",
+      "steps": [
+       "The ball flies toward you",
+       "Your eyes pick up light from the ball",
+       "Your brain works out where the ball will be",
+       "An order runs down to the arm",
+       "The arm muscles pull",
+       "Your fingers close on the ball"
+      ]
+     },
+     {
+      "id": "hot",
+      "steps": [
+       "Your finger touches the hot pan",
+       "A nerve carries news to the spinal cord",
+       "The spinal cord sends an order to the arm",
+       "The arm muscle pulls the hand away",
+       "You feel how much it hurts"
+      ]
+     },
+     {
+      "id": "name",
+      "steps": [
+       "A friend says your name",
+       "The sound reaches your ear",
+       "A message goes along a nerve to the brain",
+       "The brain knows that it is your name",
+       "An order goes to the neck muscles",
+       "Your head turns"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "trace-the-message",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a pencil",
+      "event": "see a pencil and pick it up",
+      "route": "eyes to brain; brain down the spinal cord to the arm and hand; touch news from the fingers back up to the brain"
+     },
+     {
+      "thing": "a phone or a timer",
+      "event": "hear a timer and switch it off",
+      "route": "ears to brain; brain down the spinal cord to the arm and hand; touch news from the finger back up"
+     },
+     {
+      "thing": "a bag with three small things in it, such as a spoon, a sock and a block",
+      "event": "feel in the bag and pull out the spoon without looking",
+      "route": "touch news from the fingers up the arm and the spinal cord to the brain; the brain sends the order to close the hand"
+     }
+    ]
+   },
+   "materials": "paper | two colored pencils | {thing}",
+   "setup": "draw the outline of a body with a brain and a line down the back for the spinal cord | do it for real, slowly: {event}",
+   "ask": "say: draw the news in one color and the orders in the other, with arrows | tell the whole trip aloud | how do you know it was the brain that decided? | one good drawing: {route}",
+   "watch": [
+    {
+     "see": "draws both ways and says what each one carries",
+     "means": "may see nerves as a road with two directions",
+     "next": "ask: what news came back while you did it?"
+    },
+    {
+     "see": "draws only from the brain out",
+     "means": "may think the brain knows by itself",
+     "next": "ask: how did the brain find out?"
+    },
+    {
+     "see": "draws a line that does not pass the brain",
+     "means": "may think the hand decides, or may have a reflex in mind",
+     "next": "ask: who chose to do it?"
+    },
+    {
+     "see": "lets the message go through blood or bones",
+     "means": "may think of tubes in the body",
+     "next": "say: nerves are bundles of very thin fibers, next to them run the blood vessels"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "falling-ruler",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "change": "while counting backward aloud from 50",
+      "result": "it falls farther, since the brain has two jobs"
+     },
+     {
+      "change": "with eyes shut; helper says \"now\" at the moment of letting go",
+      "result": "differs from person to person; the ear has to do the eyes' job, and the helper is never exactly on time"
+     },
+     {
+      "change": "after ten extra practice tries",
+      "result": "often a little less far; sometimes no change"
+     }
+    ]
+   },
+   "materials": "a light plastic or wooden ruler, 12 inches (30 cm) or longer | paper and pencil | a helper",
+   "setup": "child sits, forearm on the table, hand over the edge, thumb and finger open around the 0 mark | helper holds the ruler at the top and lets go without warning | write down the mark where it is caught | five tries: usual way | five tries: {change}",
+   "ask": "before: will it fall farther, less far, or the same? why? | after: compare the middle number of each five | why can nobody catch it at 0? | what must stay the same for a fair test? | answer: the message needs time: eyes, brain, arm, hand | common result: {result} | this is a choice you make fast; a reflex, like pulling away from a hot pan, does not wait for the brain",
+   "watch": [
+    {
+     "see": "says the ruler falls while the message is on its way",
+     "means": "may see that thinking takes time",
+     "next": "ask: which part of the trip did we make longer or shorter?"
+    },
+    {
+     "see": "grabs before it falls",
+     "means": "is guessing the moment",
+     "next": "wait longer, and do not count that try"
+    },
+    {
+     "see": "misses it every time",
+     "means": "common: a 12-inch ruler falls past in a quarter of a second",
+     "next": "use a longer light ruler, or set the gap between the fingers to about one inch"
+    },
+    {
+     "see": "results jump about",
+     "means": "usual with so few tries",
+     "next": "do more tries; look at the middle one"
+    },
+    {
+     "see": "wants to know who is fastest",
+     "means": "turns it into a contest",
+     "next": "say: we compare two ways of doing it, both yours"
+    }
+   ],
+   "safety": "light ruler, no metal | nothing breakable below | helper sits or stands steady"
+  },
+  {
+   "id": "no-news-today",
+   "can": "numb",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "after the dentist, Sam's lip is numb, and Sam is hungry",
+      "answer": "news about touch and pain from the lip does not get through; Sam could bite it without knowing; wait to eat until the feeling is back"
+     },
+     {
+      "story": "Mia sat on her foot during a long film, and now she wants to jump up",
+      "answer": "the nerve was pressed; news from the foot and orders to it are weak; she could fall; sit, move the foot, wait until the tingling stops"
+     },
+     {
+      "story": "Leo played in the snow without gloves, his fingers are numb, and he wants to warm them on a heater",
+      "answer": "news about heat from the fingers is weak, so he could burn them without noticing; go inside and tell a grown-up; use warm, not hot, water that the grown-up tests, or warm hands; no heater, no rubbing; skin that is pale, gray, yellowish, hard or waxy, or fingers that stay numb: may be frostbite, get medical help now"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "tell the story: {story}",
+   "ask": "ask: which news or order is not getting through? | what could go wrong? | what would be sensible? | answer: {answer}",
+   "watch": [
+    {
+     "see": "says the news from the part does not arrive",
+     "means": "may see what nerves are for",
+     "next": "ask: why is it useful that things can hurt?"
+    },
+    {
+     "see": "says the finger, lip or foot is broken",
+     "means": "looks at the part, not at the messages",
+     "next": "ask: what if the news is just not getting through?"
+    },
+    {
+     "see": "says it is nice when nothing hurts",
+     "means": "understandable",
+     "next": "ask: how would you notice a hot plate?"
+    },
+    {
+     "see": "tells of a time this happened",
+     "means": "knows it from the inside",
+     "next": "ask: what did the news feel like when it came back?"
+    }
+   ],
+   "safety": "do not try to make a part numb: no ice left on the skin, no sitting on a leg on purpose | numbness or weakness that comes suddenly, comes after an injury or does not go away: get medical help"
+  }
+ ],
+ "left_out": {
+  "how fast in miles an hour": "differs a great deal between nerves",
+  "memory and learning": "my-brain-thinks",
+  "making parts numb": "unsafe"
+ },
+ "sources": [
+  "https://my.clevelandclinic.org/health/body/reflexes",
+  "https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/biology-of-the-nervous-system/nerves",
+  "https://faculty.washington.edu/chudler/chreflex.html (search summary)"
+ ]
+}

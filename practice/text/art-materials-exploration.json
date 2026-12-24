@@ -1,0 +1,127 @@
+{
+ "title": "Exploring art materials",
+ "intro": "Your child is learning that each material feels different and makes its own marks, and that one material can make many kinds. Things around the home can make marks too, so nothing costly is needed.",
+ "errors": {},
+ "tasks": {
+  "one-tool-many-marks": {
+   "title": "One tool, many marks",
+   "materials": "You need {tool} and {surface}. Tape down what your child will draw on.",
+   "setup": "Put out only this one tool today.",
+   "say": "\"I wonder how many marks this can make.\" Then wait and watch. If your child is stuck, try a mark yourself, such as tiny taps or a very light line.",
+   "watch": [
+    {
+     "see": "Presses hard or soft, uses the side or makes dots.",
+     "means": "Your child is finding out what the tool can do.",
+     "next": "Say what you see: \"This one is thick. This one is faint.\""
+    },
+    {
+     "see": "Makes one kind of mark again and again.",
+     "means": "Your child may be enjoying just that.",
+     "next": "Leave them to it. Another day, change what they draw on."
+    },
+    {
+     "see": "Says \"finished\" after a moment.",
+     "means": "Your child decides when it is finished.",
+     "next": "Offer to keep it, and put the tool where your child can reach it."
+    }
+   ],
+   "safety": "Use washable, child-safe materials. Caps and bits of chalk or crayon are a choking risk for a child under 3 or one who mouths things. If the tool is a pencil, sit down to use it."
+  },
+  "what-happens-if": {
+   "title": "What happens if",
+   "materials": "You need {need}. You also need two pieces of {sheet}.",
+   "setup": "Your child does the steps and you help.",
+   "say": "Start together: {first}. \"What will happen if we {then}?\" Try it. \"What happened?\" For you: {happens}.",
+   "watch": [
+    {
+     "see": "Tells or shows what changed.",
+     "means": "Your child notices what the material does.",
+     "next": "Ask, \"What else could we try it with?\""
+    },
+    {
+     "see": "Is surprised.",
+     "means": "Your child may have expected something else.",
+     "next": "Do it again and see if it is the same or different."
+    },
+    {
+     "see": "Says nothing and does it again.",
+     "means": "Your child is testing without words.",
+     "next": "Say what you see, without asking a question."
+    },
+    {
+     "see": "Turns it into a picture.",
+     "means": "Your child has moved on to making.",
+     "next": "Let the picture lead."
+    }
+   ],
+   "safety": "Use washable, child-safe materials. Caps and bits of chalk or crayon are a choking risk for a child under 3 or one who mouths things. Wipe up spills. Do not blow chalk dust."
+  },
+  "mark-detective": {
+   "title": "Mark detective",
+   "materials": "You need {a}, {b} and paper. Pick similar colors if you can.",
+   "setup": "While your child closes their eyes or turns away, make {mark} with {a}. Then put both tools down side by side.",
+   "say": "\"Which one made this?\" Let your child try both tools on the paper first. \"How did you find out?\" The mark came from {a}. How to tell: {tell}.",
+   "watch": [
+    {
+     "see": "Tries both and compares the marks.",
+     "means": "Your child is using marks as clues.",
+     "next": "Swap, so your child makes the mark and you are the detective."
+    },
+    {
+     "see": "Picks the right one but cannot say how.",
+     "means": "Your child may see the difference, or may be lucky.",
+     "next": "Play three more rounds."
+    },
+    {
+     "see": "Picks a favorite.",
+     "means": "Your child may be choosing a tool they like, without comparing.",
+     "next": "Make both marks side by side, then look and touch."
+    },
+    {
+     "see": "Peeks.",
+     "means": "Your child wants to win.",
+     "next": "Laugh, and let your child hide the next one."
+    }
+   ],
+   "safety": "Use washable, child-safe materials. Caps and bits of chalk or crayon are a choking risk for a child under 3 or one who mouths things. If you use a pencil, sit down to use it.",
+   "values": {
+    "a patch filled in": "a filled-in patch",
+    "crayon is waxy with gaps; marker is smooth and even": "the crayon looks waxy and has gaps, and the marker is smooth and even",
+    "chalk smudges when rubbed; crayon hardly does": "the chalk smudges when you rub it, and the crayon hardly does",
+    "pencil is thin and gray; paint is wide with brush streaks, and wet at first": "the pencil line is thin and gray, and the paint line is wide with brush streaks and wet at first"
+   }
+  },
+  "mark-maker-hunt": {
+   "title": "Mark-maker hunt",
+   "materials": "You need {finds}, plus {stuff}. Add paper if you use paint.",
+   "setup": "Set up outdoors, or on an old towel. Start with {finds}, then let your child find one more thing.",
+   "say": "\"These are not for drawing. I wonder what marks they make.\" Let your child lead.",
+   "watch": [
+    {
+     "see": "Presses, drags, rolls or prints.",
+     "means": "Your child is trying the thing in several ways.",
+     "next": "Say what you notice and ask nothing."
+    },
+    {
+     "see": "Goes looking for other things.",
+     "means": "Your child has the idea that many things can make marks.",
+     "next": "Make a small box of finds for next time."
+    },
+    {
+     "see": "Wants a brush or crayon.",
+     "means": "Your child knows what they like.",
+     "next": "Hand it over, and use both together."
+    },
+    {
+     "see": "Does not want messy hands.",
+     "means": "Some children dislike the feel.",
+     "next": "Offer a tool with a handle."
+    }
+   ],
+   "safety": "Use washable, child-safe materials. Caps and bits of chalk or crayon are a choking risk for a child under 3 or one who mouths things. Stay beside your child with a fork. Use only leaves from plants you know are safe. Keep sand away from eyes, and avoid sand used by cats or dogs. Wash hands after. Stay close around water. On pavement, stay away from cars. Hot sun can make pavement burn: test it with the back of your hand, and use shade or a cool time.",
+   "values": {
+    "water on dry pavement": "water and a patch of dry pavement"
+   }
+  }
+ }
+}

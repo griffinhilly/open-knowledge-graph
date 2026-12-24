@@ -1,0 +1,17 @@
+{
+ "id": "skin-and-touch",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"It only makes you look nice\"",
+   "new": "    - \"It is only there to make you look nice\"",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"It protects what is inside your body and lets you feel things\"",
+   "new": "    - \"It protects your insides and lets you feel\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

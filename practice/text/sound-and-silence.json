@@ -1,0 +1,168 @@
+{
+ "title": "Sound and silence",
+ "intro": "Sound is what we hear, made by something shaking. Silence is when we can hear no sound. In real rooms a little sound is nearly always left. In music, a gap is part of the music.",
+ "errors": {},
+ "tasks": {
+  "quiet-listening": {
+   "title": "Quiet listening",
+   "materials": "Nothing to gather.",
+   "setup": "Sit still together {place}. Your child can close their eyes if they like. Keep your own eyes open.",
+   "say": "\"Let us make no sound and listen. We will take {breaths} slow breaths.\" Then ask, \"What did you hear?\" Your child can tell you, point or copy the sound.",
+   "watch": [
+    {
+     "see": "Tells of a small or far-off sound.",
+     "means": "Your child hears what is left when it is quiet.",
+     "next": "Listen again and ask, \"Anything even quieter?\""
+    },
+    {
+     "see": "Says there was no sound.",
+     "means": "Your child may mean that nobody talked.",
+     "next": "Listen again, and whisper the name of one sound."
+    },
+    {
+     "see": "Names things that are not making a sound now.",
+     "means": "Your child may be saying what is usually there.",
+     "next": "Ask, \"Did your ears hear it just now?\""
+    },
+    {
+     "see": "Giggles or talks.",
+     "means": "Being quiet is hard.",
+     "next": "Try one breath only."
+    },
+    {
+     "see": "Often misses everyday sounds, at other times too.",
+     "means": "This can have many causes, such as being busy or having a cold.",
+     "next": "If it keeps happening, mention it to your child's doctor and ask about a hearing check."
+    }
+   ],
+   "safety": "Open a window less than 4 inches or use a guard. A screen does not stop a fall. Sit on the floor back from the sill, with no climbing. Outdoors, do not sit next to a road."
+  },
+  "stop-when-it-stops": {
+   "title": "Stop with the sound",
+   "materials": "For the sound: {sound}.",
+   "setup": "Clear some space. Stand behind your child or hide your hands, so your child hears the stop and does not see it.",
+   "say": "\"When you hear the sound, {move}. When it stops, be a statue.\" Leave no gaps while the sound is on. Stop at surprising moments, each time with a clear silence of a few seconds. Then let your child make the sound while you move.",
+   "watch": [
+    {
+     "see": "Stops soon after the sound stops.",
+     "means": "Your child may be listening closely.",
+     "next": "Make the silences longer and see if the statue can wait."
+    },
+    {
+     "see": "Looks at you to know when to stop.",
+     "means": "Your child may be using their eyes.",
+     "next": "Hide the thing making the sound."
+    },
+    {
+     "see": "Keeps going.",
+     "means": "Your child may be enjoying the moving, or stopping may be hard for now.",
+     "next": "Use slower moves and longer sounds, and say \"stop\" at first."
+    },
+    {
+     "see": "Starts again in the silence.",
+     "means": "Waiting is the hard part.",
+     "next": "Make the silence very short."
+    }
+   ],
+   "safety": "Clear the floor space. Keep loud sounds away from ears.",
+   "values": {
+    "adult's singing": "your singing"
+   }
+  },
+  "when-is-it-gone": {
+   "title": "When is it gone",
+   "materials": "You need {need}.",
+   "setup": "Test the sound first. It must last some seconds. If it does not, use another lid or glass, or hum. Your child sits with one hand up, eyes closed or turned away, so their ears do the work.",
+   "say": "\"When you cannot hear it anymore, {sign}.\" Make the sound once: {ringer}. Listen too. Do it three times, leaving some to fade and cutting others short. To cut one short, {cut}.",
+   "watch": [
+    {
+     "see": "Gives the sign close to the end, long or short.",
+     "means": "Your child may be following the sound itself.",
+     "next": "Let your child make the sound while you give the sign."
+    },
+    {
+     "see": "Gives the sign after the same wait each time.",
+     "means": "This may be a guess at the time.",
+     "next": "Cut one very short, then let one go on."
+    },
+    {
+     "see": "Gives the sign at once.",
+     "means": "That is right if you cut the sound short. If it was still going, your child may have heard only the start, or may be eager.",
+     "next": "Listen together with eyes open first."
+    },
+    {
+     "see": "Gives the sign a little later than you would.",
+     "means": "Your child may still hear it.",
+     "next": "Ask, \"Was it still there?\""
+    }
+   ],
+   "safety": "If you use a glass, you hold and tap it. Tap softly, away from ears.",
+   "values": {
+    "a hum that adult lets fade": "a hum that you let fade",
+    "a metal pot lid, a spoon": "a metal pot lid and a spoon",
+    "a stemmed glass, a spoon": "a stemmed glass and a spoon",
+    "voice": "your voice"
+   }
+  },
+  "song-with-a-hole": {
+   "title": "Song with a hole",
+   "materials": "Just your voices.",
+   "setup": "Sing {song} together once, all the way through.",
+   "say": "\"Now the song gets a hole.\" This time, {hole}. Next, let your child decide where the hole goes. \"What did the quiet bit feel like?\" That question has no wrong answer.",
+   "watch": [
+    {
+     "see": "Waits in the hole, then comes in again.",
+     "means": "Your child may be keeping the song going inside.",
+     "next": "Try two holes."
+    },
+    {
+     "see": "Sings straight through.",
+     "means": "The song pulls them along.",
+     "next": "Hold up a hand for the hole."
+    },
+    {
+     "see": "Fills the hole with the word and laughs.",
+     "means": "Your child knows what is missing.",
+     "next": "Take turns filling it and leaving it."
+    },
+    {
+     "see": "Makes a hole of their own.",
+     "means": "Your child is using silence on purpose.",
+     "next": "Follow your child's hand."
+    }
+   ]
+  },
+  "clap-with-a-gap": {
+   "title": "Clap with a gap",
+   "materials": "Just your hands.",
+   "setup": "Sit facing each other. In every gap, {gap}, with no sound.",
+   "say": "Clap this evenly, twice: {pattern}. A gap is a silence as long as one clap. \"Now you do it.\" Then ask your child to make one with a gap for you to copy.",
+   "watch": [
+    {
+     "see": "Keeps the gap in the right place.",
+     "means": "Your child may hear the silence as part of the pattern.",
+     "next": "Do it without the gap movement."
+    },
+    {
+     "see": "Claps the right number but leaves no gap.",
+     "means": "Your child heard the claps, and the silence has not come yet.",
+     "next": "Whisper \"shh\" in the gap."
+    },
+    {
+     "see": "Claps on and on.",
+     "means": "Stopping is hard, or clapping is fun.",
+     "next": "Do just one clap and one gap."
+    },
+    {
+     "see": "Puts gaps in their own pattern but not when copying.",
+     "means": "Your child can use silence. Remembering a pattern is a separate skill.",
+     "next": "Copy your child's patterns for a while."
+    }
+   ],
+   "values": {
+    "open hands wide": "open your hands wide",
+    "touch lips with one finger": "touch your lips with one finger"
+   }
+  }
+ }
+}

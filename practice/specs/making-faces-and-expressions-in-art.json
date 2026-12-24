@@ -1,0 +1,302 @@
+{
+ "topic": "making-faces-and-expressions-in-art",
+ "understand": {
+  "parts": "a few marks can make a face; moving one part, such as the mouth or the brows, changes how it looks",
+  "guess": "a drawn face gives a hint about a feeling, never proof: tears can come with sadness, laughing or onions",
+  "story": "what happened to the person tells more than the face alone",
+  "any": "any face is fine to draw, cross and scared ones too"
+ },
+ "can": {
+  "build": {
+   "claim": "produce",
+   "does": "puts a face together from loose things"
+  },
+  "notice": {
+   "claim": "recognize",
+   "does": "finds the part of a face that changed, and says how it looks now"
+  },
+  "mirror": {
+   "claim": "explain",
+   "does": "tells or shows what own face parts do"
+  },
+  "two": {
+   "claim": "explain",
+   "does": "fits one drawn face to two different stories"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes a face for someone in a story"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "face-that-moves",
+   "can": "build",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "base": [
+      "a sheet of newspaper",
+      "a big circle drawn on the inside of a flattened box",
+      "a towel laid flat"
+     ],
+     "parts": [
+      "socks and spoons",
+      "torn scraps of plain colored or brown paper, some big and some small",
+      "loose leaves and short twigs"
+     ]
+    }
+   },
+   "materials": "{base} for the head | {parts} for the parts",
+   "setup": "on the floor or a table | nothing gets glued",
+   "ask": "say: this could be a face. what does it need? | wait | later, move one part a little and say: oh, now it looks different | child moves the next one",
+   "watch": [
+    {
+     "see": "moves parts and looks again",
+     "means": "finding out that small moves change a face",
+     "next": "ask: who is it now?"
+    },
+    {
+     "see": "puts parts in places of own choosing",
+     "means": "the face belongs to child",
+     "next": "say what you see, such as how many eyes"
+    },
+    {
+     "see": "makes something other than a face",
+     "means": "has another idea",
+     "next": "follow it"
+    },
+    {
+     "see": "pulls the face as well",
+     "means": "drawing and own face go together",
+     "next": "pull it too"
+    }
+   ],
+   "safety": "small parts: choking risk under 3 or if child mouths things | use big parts then | loose leaves and twigs: safe plants only, keep twigs from eyes, wash hands"
+  },
+  {
+   "id": "what-did-i-change",
+   "can": "notice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "change": [
+      "the mouth curves up",
+      "the mouth curves down",
+      "the mouth is a round, open shape",
+      "there are brows, sloping down toward the nose",
+      "the eyes are closed lines"
+     ]
+    }
+   },
+   "materials": "paper | a crayon or washable marker",
+   "setup": "draw a face: a circle, two dots, a short straight mouth, no brows | let child look at it | while child looks away, draw a second face beside it, the same except: {change}",
+   "ask": "ask: what is different in the new one? | answer: {change} | then: how does this person look now? what might have happened to them? | any feeling fits if child has a story for it | swap: child draws the next change, you find it",
+   "watch": [
+    {
+     "see": "finds the change and tells a story",
+     "means": "links the marks to an idea about the person",
+     "next": "change two parts at once"
+    },
+    {
+     "see": "tells how it looks, not what changed",
+     "means": "sees the whole face first",
+     "next": "cover the lower half of both faces, then the upper half: which half is different?"
+    },
+    {
+     "see": "points to something you did not mean, such as a wobbly circle",
+     "means": "a true difference in your drawing",
+     "next": "say: you are right. there is one more"
+    },
+    {
+     "see": "talks about the mouth when it is the eyes or brows",
+     "means": "the mouth is often noticed first",
+     "next": "cover both mouths with your hands and look again"
+    },
+    {
+     "see": "gives a feeling you did not expect",
+     "means": "may have a reason",
+     "next": "ask: what happened to them?"
+    }
+   ],
+   "safety": "washable, child-safe materials | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "mirror-first",
+   "can": "mirror",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "moment": [
+      "you bite into something very sour",
+      "something jumps out of a box",
+      "you try hard not to laugh",
+      "you smell old socks",
+      "you blow a very big bubble"
+     ]
+    }
+   },
+   "materials": "a mirror, or the front camera of a phone | paper and crayons for after",
+   "setup": "both of you in front of it",
+   "ask": "say: show me your face when {moment} | ask: what did your mouth do? what did your eyes do? | any part counts, such as nose, cheeks or brows; nothing much is a true answer too | you do it too: yours may be different, and that is fine | then: do you want to draw one of those faces?",
+   "watch": [
+    {
+     "see": "names or points to a part that moved",
+     "means": "notices parts, not only the whole face",
+     "next": "do it again and watch a different part"
+    },
+    {
+     "see": "pulls a face but cannot say what moved",
+     "means": "doing comes before telling",
+     "next": "freeze; touch own mouth, then own brows"
+    },
+    {
+     "see": "laughs too much to hold it",
+     "means": "the game is working",
+     "next": "laugh; draw the laughing face"
+    },
+    {
+     "see": "does not want to be looked at",
+     "means": "fine",
+     "next": "you pull the face, child tells you what moved"
+    }
+   ],
+   "safety": "washable, child-safe materials | crayon bits and marker caps: choking risk under 3 or if child mouths things | glass mirror: fixed to a wall, or held by you"
+  },
+  {
+   "id": "one-face-two-stories",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "face": "eyes with tears running down",
+      "one": "has lost a favorite toy",
+      "two": "is laughing so hard that tears come"
+     },
+     {
+      "face": "a wide-open mouth",
+      "one": "sees a big wave coming",
+      "two": "is singing as loud as possible"
+     },
+     {
+      "face": "closed eyes and a straight mouth",
+      "one": "is asleep on the bus",
+      "two": "is listening very hard to a tiny sound"
+     },
+     {
+      "face": "brows sloping down toward the nose",
+      "one": "has been pushed out of the line",
+      "two": "is trying hard to balance one more block on a tall tower"
+     }
+    ]
+   },
+   "materials": "paper and a crayon | two toys or two fingers to act with",
+   "setup": "draw this face: {face}",
+   "ask": "ask: what might be happening to this person? | then tell two short stories: one person {one}; another {two} | ask: which one could have this face? | answer: both could | ask: how could we find out? | answer: ask them, or see what happened",
+   "watch": [
+    {
+     "see": "says it could be both",
+     "means": "may know that a face alone does not tell it all",
+     "next": "child draws a face, you both make up two stories"
+    },
+    {
+     "see": "picks one and gives a reason",
+     "means": "a good story for that face",
+     "next": "say: yes. and could it be the other one too?"
+    },
+    {
+     "see": "says the drawing is wrong for one story",
+     "means": "has one picture in mind for that story",
+     "next": "ask child to draw how it should look; both may be right"
+    },
+    {
+     "see": "loses the thread",
+     "means": "two stories are a lot to hold",
+     "next": "act out one story today"
+    }
+   ],
+   "safety": "washable, child-safe materials | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "a-face-for-someone",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "stuff": [
+      "paper and crayons",
+      "playdough",
+      "a paper bag and washable markers"
+     ],
+     "who": [
+      "a giant",
+      "an old cat",
+      "a robot",
+      "a very small dragon"
+     ],
+     "event": [
+      "cannot find one shoe",
+      "hears a strange noise in the kitchen",
+      "has been waiting all day for a friend",
+      "has just been told no"
+     ]
+    }
+   },
+   "materials": "{stuff}",
+   "setup": "say: here is a story. {who} {event}",
+   "ask": "ask: what might their face look like? you can make it any way you like | wait | then: tell me about them, if you want to | no face is wrong",
+   "watch": [
+    {
+     "see": "makes a face and tells why it looks so",
+     "means": "face and story belong together",
+     "next": "ask: what happens next? does the face change?"
+    },
+    {
+     "see": "makes a smiling face whatever the story",
+     "means": "smiles are often drawn first, or child has another idea",
+     "next": "ask nothing about it; tell the next bit of the story"
+    },
+    {
+     "see": "says I cannot make a face",
+     "means": "may be comparing with other pictures",
+     "next": "make a wobbly one of your own; do not make it for child"
+    },
+    {
+     "see": "makes the whole story and no face",
+     "means": "took the story another way",
+     "next": "listen to it"
+    }
+   ],
+   "safety": "washable, child-safe materials | crayon bits and marker caps: choking risk under 3 or if child mouths things | playdough: shop-bought, or homemade from a recipe that cooks the dough, no raw flour dough; not for eating, keep from pets, check for wheat allergy | bag: paper, not plastic, and not over anyone's head"
+  }
+ ],
+ "left_out": {
+  "match the face to the feeling": "one face does not mean one feeling",
+  "draw how you feel, checked by you": "a child's own feelings are never marked",
+  "copy a model face": "teaches one picture",
+  "masks and face paint": "covered in later topics"
+ }
+}

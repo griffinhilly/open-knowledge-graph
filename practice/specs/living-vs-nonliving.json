@@ -1,0 +1,81 @@
+{
+ "topic": "living-vs-nonliving",
+ "understand": {
+  "grow": "living things grow, need water and food, can make more of their own kind | plants make their own food using light",
+  "plants": "plants are living things, though they stay in one place",
+  "moving": "moving does not make a thing alive | toy cars, balls and wind-blown paper move and are not alive"
+ },
+ "can": {
+  "pick": {"claim": "recognize", "does": "picks the thing that can grow by itself, animal or plant, over things that move or lie still"},
+  "sort": {"claim": "recognize", "does": "sorts real things by can grow, then by alive"},
+  "why": {"claim": "explain", "does": "says what a living thing does that a moving object does not"},
+  "new-ones": {"claim": "explain", "does": "tells how a new living thing comes to be, and how a new object comes to be"},
+  "find": {"claim": "transfer", "does": "finds living things that stay still, and moving things that are not alive, outdoors"}
+ },
+ "errors": {
+  "moves-so-alive": {"looks": "picks a thing that rolls or flies, such as a toy car or kite", "suggests": "may use moving as the sign of life", "next": "roll a ball | ask what made it go; then look at a plant that has grown"},
+  "rock-can-grow": {"looks": "picks the rock", "suggests": "may think things found outdoors all grow, or may be guessing", "next": "keep a stone by a growing plant | look at both each week"},
+  "object-can-grow": {"looks": "picks an everyday object such as a cup or key", "suggests": "may be guessing, or may hear bigger as big", "next": "look at the child's old small shoes | feet grew, shoes did not"}
+ },
+ "tasks": [
+  {"id": "animal-grows", "can": "pick", "mode": "CHECK", "judge": "screen", "medium": "screen", "level": 1, "gen": "pickOne",
+   "params": {"sets": [{"id": "grow-animal", "yes": ["dog", "cat", "bird", "fish", "snail", "duck", "cow"], "no": {"toy car": "moves-so-alive", "kite": "moves-so-alive", "bus": "moves-so-alive", "rock": "rock-can-grow", "cup": "object-can-grow", "key": "object-can-grow", "chair": "object-can-grow"}}]}, "items": 8},
+  {"id": "plant-grows", "can": "pick", "mode": "CHECK", "judge": "screen", "medium": "screen", "level": 2, "gen": "pickOne",
+   "params": {"sets": [{"id": "grow-plant", "yes": ["tree", "seedling", "cactus"], "no": {"toy car": "moves-so-alive", "kite": "moves-so-alive", "bicycle": "moves-so-alive", "rock": "rock-can-grow", "spoon": "object-can-grow", "shoe": "object-can-grow", "bell": "object-can-grow"}}]}, "items": 8},
+  {"id": "two-trays", "can": "sort", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"slots": {"plant": ["a potted plant", "a weed growing in a pot or a crack", "a tray of sprouting seeds"], "mover": ["a toy car", "a ball", "a wind-up toy"], "still": ["a stone", "a spoon", "a cup"]}},
+   "materials": "{plant} | {mover} | {still} | a photo of a baby or a young animal such as a puppy, not a grown pet | two trays or sheets of paper", "setup": "show {mover} moving first | if a thing cannot be moved, child points to it and to a tray",
+   "ask": "ask: which of these can grow bigger all by themselves? put those here | then mix them again and ask: which ones are alive? | answer: the plant and the baby or young animal, both times; not {mover}, not {still}",
+   "watch": [
+    {"see": "plant goes with things that grow, but is left out of alive", "means": "may have the idea; the word alive may mean only animals and people for now | common", "next": "say plants are alive too: they grow and need water"},
+    {"see": "{mover} goes with alive", "means": "may use moving as the sign of life", "next": "ask: what does it eat? how did it get this big?"},
+    {"see": "plant is left out both times", "means": "may not have seen a plant grow", "next": "mark a plant's height on a stick, look again in a few days"},
+    {"see": "plant and baby or young animal chosen both times, {mover} and {still} left out", "means": "may hold the idea across animals and plants", "next": "talk about a harder one, such as a mushroom (alive: it grows) or a cloud (not alive, though it moves and changes)"},
+    {"see": "puts everything on the tray", "means": "may enjoy filling the tray, or may not have followed the question", "next": "hold up one thing at a time: can this one grow bigger by itself?"}],
+   "safety": "wash hands after plants and soil | small toys, stones and seeds: choking risk under 3 or if child mouths things"},
+  {"id": "what-made-it-go", "can": "why", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"rows": [{"animal": "a cat", "does": "meow or climb"}, {"animal": "a bird", "does": "fly or sing"}, {"animal": "an ant", "does": "dig or carry crumbs"}], "slots": {"mover": ["a ball", "a toy car", "a scrap of paper"]}},
+   "materials": "{mover}", "setup": "push or blow {mover} so it moves across the floor",
+   "ask": "ask: what made it go? | then: {animal} moves too. what can {animal} do that this can not? | possible answers: eat, drink, grow, have babies, go by itself, {does}",
+   "watch": [
+    {"see": "says a push or a blow made it go", "means": "sees that the movement came from outside", "next": "ask what makes {animal} go"},
+    {"see": "names eating, growing or having babies", "means": "may have a reason beyond moving", "next": "ask the same about a tree, which does not walk"},
+    {"see": "says it wanted to go", "means": "may be playing, or may give objects wishes", "next": "leave it alone together and wait: does it go again?"},
+    {"see": "names only legs, eyes or a face", "means": "is comparing looks | true, but plants have none of these and are alive", "next": "look at a plant: what does it do?"},
+    {"see": "names what {animal} does, such as {does}", "means": "true and a good answer | tells what this animal does by itself", "next": "ask: what does it need so it can keep doing that?"}],
+   "safety": "small toys: choking risk under 3 or if child mouths things"},
+  {"id": "where-new-ones-come-from", "can": "new-ones", "mode": "DO", "judge": "adult", "medium": "adult", "level": 3, "gen": "adultCard",
+   "params": {"rows": [{"living": "duck", "from": "an egg or a parent duck", "look": "look at a picture of a duck with eggs or ducklings"}, {"living": "cat", "from": "a mother cat", "look": "look at a picture of a cat with kittens"}, {"living": "apple tree", "from": "a seed, an apple with seeds in it, or another apple tree", "look": "cut an apple open, look for the seeds"}, {"living": "sunflower", "from": "a seed, or another sunflower", "look": "look at sunflower seeds, or a picture of a sunflower full of seeds"}], "slots": {"object": ["cup", "chair", "shoe", "toy car"]}, "swap": ["living", "object"]},
+   "materials": "none", "setup": "sit together, or talk on a walk",
+   "ask": "ask: where does a brand new {living} come from? show me or tell me | then: where does a brand new {object} come from? | answer: the living one comes from {from}; objects are made by people",
+   "watch": [
+    {"see": "for the living one, tells of {from}", "means": "may know that living things make more of their own kind", "next": "ask what the new one needs so it can grow"},
+    {"see": "names a living start of the wrong kind, such as a seed for a cat or an egg for a tree", "means": "may have part of the idea: it comes from something living", "next": "say it comes from {from}, then {look}"},
+    {"see": "says the shop for both", "means": "fair | many things come from a shop", "next": "ask: and before the shop?"},
+    {"see": "gives the object a baby or a parent", "means": "may be joking, or may think all things have babies", "next": "enjoy it, then ask who made it"},
+    {"see": "has no idea", "means": "may not have met this yet", "next": "{look}"}],
+   "safety": "if fruit is cut: adult uses the knife | seeds not for eating, choking risk under 3 | on a walk: hold hands near streets, stop away from traffic to talk or play"},
+  {"id": "odd-finds", "can": "find", "mode": "DO", "judge": "adult", "medium": "adult", "level": 3, "gen": "adultCard",
+   "params": {"rows": [{"find": "something alive that stays in one place", "answers": "a tree, grass, moss, a weed", "reasons": "it grows, or it is big", "check": "does it stay in one place? does it grow and need water?", "slip": "may think a still thing such as a rock is alive, or may have kept only one part of the hunt in mind"}, {"find": "something that moves but is not alive", "answers": "a car, a flag, water in the gutter, a blown bag", "reasons": "it does not eat or grow, or it is fast", "check": "does it move? does it eat or grow?", "slip": "may use moving as the sign of life, or may have kept only one part of the hunt in mind"}, {"find": "something alive that is smaller than your thumb", "answers": "an ant, a tiny weed, a sprout", "reasons": "it grows, or it is little", "check": "is it smaller than your thumb? does it eat, drink or grow?", "slip": "may be going by size alone"}, {"find": "something that was never alive", "answers": "a stone, a metal gate, a puddle", "reasons": "it never grew, or it is hard", "check": "did it ever grow? was it once part of a plant or an animal? wood, dry leaves, paper and shells were", "slip": "may take never alive to mean not moving now"}], "slots": {"place": ["on a walk", "in a park", "from a window"]}, "avoid": [{"find": "something alive that is smaller than your thumb", "place": "from a window"}]},
+   "materials": "none", "setup": "{place}",
+   "ask": "ask child to find {find} | ask: how do you know? | possible finds: {answers}",
+   "watch": [
+    {"see": "finds one and gives a reason about growing, eating or drinking, or about not doing these", "means": "may use what living things do, not how they look", "next": "swap: child sets a hunt for the adult"},
+    {"see": "finds one, cannot say why", "means": "the knowing often comes before the words", "next": "offer two reasons to choose from: {reasons}"},
+    {"see": "chooses something that does not fit", "means": "{slip}", "next": "say: let us check. {check}"},
+    {"see": "wants to look at something else", "means": "the walk is more interesting than the hunt | fine", "next": "follow the child, talk about that thing"}],
+   "safety": "streets: hold hands, do not run after things that blow | look at plants and insects, do not taste or pick | wash hands after | window: closed or guarded, no climbing"}
+ ],
+ "lines": {
+  "grow-animal": "which one can grow bigger all by itself?",
+  "grow-animal.why": "animals start small and grow | things that people made, and rocks, do not grow by themselves",
+  "grow-plant": "which one can grow bigger all by itself?",
+  "grow-plant.why": "plants stay in one place, but they grow | things that people made, and rocks, do not grow by themselves"
+ },
+ "left_out": {
+  "which is alive on screen": "many young children use alive only for animals and people, so it tests the word",
+  "fire, clouds, sun": "they change or move and confuse adults' reasons too | talk only",
+  "seeds, eggs, dead leaves": "resting, dead and never alive are three different ideas | two groups cannot hold them",
+  "toy bear on screen": "the name bear also means the real animal"
+ }
+}

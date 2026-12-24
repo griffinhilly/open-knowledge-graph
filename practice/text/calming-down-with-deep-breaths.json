@@ -1,0 +1,189 @@
+{
+ "title": "Calming down with slow breaths",
+ "intro": "Slow, easy breathing, most of all a long breath out, can help a body slow down. Your child may still have the feeling, and that is ok. It is one choice an adult offers and does too.",
+ "errors": {},
+ "tasks": {
+  "long-breath-games": {
+   "title": "Long breath games",
+   "materials": "{need}.",
+   "setup": "Pick a calm moment, sitting or lying down. Do it too.",
+   "say": "\"{game}.\" Take three or four breaths, then rest. The way out is long and soft, and the way in comes by itself. Ask, \"Again, or enough?\"",
+   "watch": [
+    {
+     "see": "Breathes longer or softer.",
+     "means": "Your child has found the slow way out.",
+     "next": "Let your child lead one for you."
+    },
+    {
+     "see": "Huffs hard and fast.",
+     "means": "Blowing hard is what blowing usually means.",
+     "next": "Say, \"So softly that nobody can hear it.\""
+    },
+    {
+     "see": "Lifts their shoulders and holds the breath.",
+     "means": "Your child heard \"big breath\" and did not hear \"slow.\"",
+     "next": "Leave out the word deep, and only do the way out."
+    },
+    {
+     "see": "Giggles.",
+     "means": "It is funny.",
+     "next": "Laugh too. That is a fine end."
+    }
+   ],
+   "safety": "Take three or four breaths, then a rest, and stop if dizzy. Never hold the breath. Have nothing small enough to breathe in near the mouth. If your child has asthma or another breathing illness, do what the doctor advised.",
+   "values": {
+    "none": "nothing but you",
+    "lie on your back with the toy on your tummy; give it a slow ride up and down": "Lie on your back with the toy on your tummy. Give it a slow ride up and down",
+    "this is pretend soup, too hot; cool it with a long soft breath and do not spill": "This is pretend soup, too hot. Cool it with a long soft breath. Do not spill",
+    "let us be a snake with a long, long, quiet hiss": "Let us be a snake with a long, long, quiet hiss",
+    "let us hum one low note, and stop as soon as we want to breathe in": "Let us hum one low note. Stop as soon as you want to breathe in",
+    "slide a finger up your thumb and breathe in, slide down and breathe out; then the next finger; stop after three or four fingers": "Slide a finger up your thumb and breathe in. Slide down and breathe out. Now the next finger. Stop after three or four fingers"
+   }
+  },
+  "teach-pip-slow": {
+   "title": "Teach Pip slow",
+   "materials": "A toy as Pip.",
+   "setup": "Speak for Pip: \"I can breathe slowly!\" Then make Pip breathe the wrong way: {slip}.",
+   "say": "Ask, \"Is that slow? Show Pip how you do it.\" Have Pip copy your child exactly, then do it a bit better each time. What helps Pip: {tip}.",
+   "watch": [
+    {
+     "see": "Shows a slower, softer breath.",
+     "means": "Your child can do it when calm and show it.",
+     "next": "Ask as Pip, \"And when could I use that?\""
+    },
+    {
+     "see": "Shows Pip a fast one.",
+     "means": "Your child may be playing, or slow is not clear yet.",
+     "next": "You and Pip do a long quiet \"shh\" together."
+    },
+    {
+     "see": "Tells Pip in words.",
+     "means": "Your child knows how to say it.",
+     "next": "Say, \"Pip did not get it. Show Pip.\""
+    },
+    {
+     "see": "Laughs at Pip and copies the wrong way.",
+     "means": "The wrong way is fun.",
+     "next": "Let Pip do it wrong once more while your child watches. Then breathe slowly together."
+    }
+   ],
+   "safety": "For the wrong way, you do it through Pip, once or twice only. Your child takes three or four breaths, then a rest. Stop if dizzy."
+  },
+  "pip-says-no-thanks": {
+   "title": "Pip says no thanks",
+   "materials": "A toy as Pip, a cushion and an empty cup.",
+   "setup": "Tell this story: {event}. A friend says, \"Take a breath, Pip.\" Pip says, \"{says}.\"",
+   "say": "Ask, \"Is that ok? What could we do for Pip now?\" Let your child do it. It could be sitting close, a cuddle if Pip wants one, water, a quiet place, fixing what went wrong, or waiting and trying a breath later. Then say, \"Pip may still feel a bit {feel}, and that is ok.\"",
+   "watch": [
+    {
+     "see": "Offers something else, or company.",
+     "means": "Your child knows there are many ways.",
+     "next": "Ask Pip, \"Did that help a bit?\""
+    },
+    {
+     "see": "Tells Pip to breathe anyway.",
+     "means": "Your child may have heard it said like that.",
+     "next": "Say, \"Pip can choose. What else is there?\""
+    },
+    {
+     "see": "Says Pip must stop crying or stop being {feel}.",
+     "means": "Your child may have heard this.",
+     "next": "Say, \"Pip can feel {feel} as long as it takes. We stay near.\""
+    },
+    {
+     "see": "Wants to fix the problem.",
+     "means": "That is often a good help.",
+     "next": "Fix it in play, and see how Pip is."
+    }
+   ],
+   "values": {
+    "no, I want my drawing": "No, I want my drawing",
+    "no, leave me alone": "No, leave me alone",
+    "Pip's friend said: I do not want to play": "Pip's friend did not want to play"
+   }
+  },
+  "my-own-breath": {
+   "title": "Your own slow breath",
+   "materials": "Nothing but you.",
+   "setup": "Use a small true moment: {moment}.",
+   "say": "Say, \"{words}.\" Take one or two slow breaths, long on the way out, so your child can see. Go on with the day. Your child need not do it.",
+   "watch": [
+    {
+     "see": "Breathes with you.",
+     "means": "Your child is joining in.",
+     "next": "Enjoy it. No more is needed."
+    },
+    {
+     "see": "Asks why you do that.",
+     "means": "Your child wants to know.",
+     "next": "Say, \"It helps me slow down. Sometimes a bit, sometimes a lot.\""
+    },
+    {
+     "see": "Blows at you or giggles.",
+     "means": "Your child is making a game of it.",
+     "next": "Blow back softly."
+    },
+    {
+     "see": "Takes no notice.",
+     "means": "Your child may have seen it all the same.",
+     "next": "Do it again another day."
+    }
+   ],
+   "safety": "If you are driving, keep your eyes open and on the road.",
+   "values": {
+    "this is slow, and I am getting grumpy; I will breathe out slowly": "This is slow, and I am getting grumpy. I will breathe out slowly",
+    "that was a rush; I will breathe out slowly": "That was a rush. I will breathe out slowly",
+    "I am a bit nervous; I will breathe out slowly first": "I am a bit nervous. I will breathe out slowly first"
+   }
+  },
+  "breathe-near-me": {
+   "title": "Breathe near your child",
+   "materials": "Yourself.",
+   "setup": "When your child is upset, first make it safe. Get down low, use few words, and start with your own breath.",
+   "say": "Breathe slowly and let it be heard, {way}. Say once, at most, \"You can breathe with me, or not.\" Then wait. Your child may go on crying. Talk about what happened later.",
+   "watch": [
+    {
+     "see": "Breathes more slowly, or leans in.",
+     "means": "Your calm company may help.",
+     "next": "Stay a while. Do not praise your child for being calm."
+    },
+    {
+     "see": "Cries on.",
+     "means": "Your child needs more time, and crying is fine.",
+     "next": "Stay near. There is no need to say it again."
+    },
+    {
+     "see": "Shouts, \"I do not want to breathe.\"",
+     "means": "Your child heard it as an order.",
+     "next": "Say, \"Ok, no breathing. I am here.\""
+    },
+    {
+     "see": "Wants to be alone.",
+     "means": "Your child needs space.",
+     "next": "Move back, and stay in sight or within hearing."
+    },
+    {
+     "see": "Cries hard or gets a fright, then holds their breath, turns blue or passes out.",
+     "means": "This is not a matter of calming down.",
+     "next": "Lay your child down, flat or on their side, away from hard and sharp things. Do not hold your child upright. Take out any food or objects you can see in the mouth, and put nothing in. Do not shake your child. Call 911 or your emergency number if your child is not breathing again after 1 minute, if jerking lasts more than 1 minute, or if anything makes you unsure. Afterward, give a hug and no blame. The first time it happens, call your child's doctor now."
+    },
+    {
+     "see": "Wheezes or struggles for air, or has lips that look blue or gray with no crying fit just before.",
+     "means": "This is an illness rather than a feeling.",
+     "next": "Call 911 or your emergency number now for any of these: struggling for each breath; a very tight wheeze; barely able to speak or cry; blue or gray lips or face; hard to wake, passed out or stopped breathing; may have choked on something; or it began suddenly after a sting, a medicine or a food. Go to the emergency room now if the wheeze is loud, the ribs pull in with each breath, or it gets worse. For any other wheeze, call your child's doctor now. Use the medicine plan if your child has one."
+    },
+    {
+     "see": "Is upset very often, or for very long.",
+     "means": "It is worth a word with someone who knows children's health.",
+     "next": "Talk to your child's doctor."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "This is an offer, with no score. Never make it a condition for a hug, a turn or going back to play."
+  }
+ }
+}

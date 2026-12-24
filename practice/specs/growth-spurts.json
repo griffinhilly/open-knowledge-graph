@@ -1,0 +1,474 @@
+{
+ "topic": "growth-spurts",
+ "understand": {
+  "what": "a time of quick growing, the largest one in puberty: from about 2 inches (5 cm) a year to about twice that",
+  "when": "the beginning differs a lot: often about 11 to 12 for girls and about two years later for boys, but years earlier or later is ordinary",
+  "where": "long bones grow near their ends, in soft plates that turn to bone at the end of the teen years",
+  "uneven": "hands and feet often go first, then arms and legs, then the trunk",
+  "plan": "how tall mostly comes from the family; nothing from a shop makes a healthy person taller",
+  "pains": "aches in both legs in the evening are common in children; the cause is not known, and they are not worse in a spurt | a swollen joint, a limp, pain in the daytime: a doctor"
+ },
+ "can": {
+  "steps": {
+   "claim": "explain",
+   "does": "puts the steps of bone growth in order"
+  },
+  "words": {
+   "claim": "recognize",
+   "does": "knows the words of growing"
+  },
+  "judge": {
+   "claim": "transfer",
+   "does": "answers a worry with what is known"
+  },
+  "graph": {
+   "claim": "recognize",
+   "does": "reads growing off a graph"
+  },
+  "ends": {
+   "claim": "explain",
+   "does": "shows with a paper bone where new length comes from"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "helps a made-up person through a quick year"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two neighbors, or may be guessing",
+   "next": "say the two side by side and ask what differs"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this word yet, or may be guessing",
+   "next": "look the word up together and use it in a sentence today"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps in exactly the opposite order",
+   "suggests": "may have begun from the end, or read the question the other way round",
+   "next": "ask: what has to be there before anything else can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "has the steps in a mixed order",
+   "suggests": "may know the steps and not yet what leads to what; with three steps it can also be a guess",
+   "next": "tell it as a story: this happens, and because of that ..."
+  },
+  "early-means-forever": {
+   "looks": "takes an early or late start for the final result",
+   "suggests": "may see the class of today as the end of the story",
+   "next": "say: the start differs by years; nobody can read the end from it"
+  },
+  "can-be-pushed": {
+   "looks": "thinks pills, food or stretching make people taller",
+   "suggests": "sees such ads",
+   "next": "ask: who earns money with that?"
+  },
+  "growing-must-hurt": {
+   "looks": "puts every pain down to growing, or thinks bones tear",
+   "suggests": "the name growing pains says so",
+   "next": "say: evening aches in both legs are common; one sore, swollen joint is for the doctor"
+  },
+  "thinks-it-never-stops": {
+   "looks": "thinks grown bones can go on getting longer",
+   "suggests": "may not know about the plates",
+   "next": "show the end of the paper bone, all hard"
+  },
+  "counts-the-lines": {
+   "looks": "gives the number of lines, not of centimeters",
+   "suggests": "may not have looked at the scale",
+   "next": "ask: how much is one line worth here?"
+  },
+  "adds-instead": {
+   "looks": "adds the two bars",
+   "suggests": "may have missed: how many more",
+   "next": "count up from the smaller bar"
+  },
+  "reads-one-bar": {
+   "looks": "gives the height of one bar",
+   "suggests": "may have stopped halfway",
+   "next": "ask: which two years do we compare?"
+  },
+  "one-line-off": {
+   "looks": "is a line too high or too low",
+   "suggests": "may have slipped a line",
+   "next": "follow the line across with a ruler"
+  },
+  "leaves-a-bar-out": {
+   "looks": "adds only three of the four years",
+   "suggests": "may have lost count",
+   "next": "tick off each bar"
+  },
+  "reads-the-wrong-bar": {
+   "looks": "gives the number of another bar",
+   "suggests": "may lose track of which bar is asked for",
+   "next": "put a finger on the name first, then go from there to the end of the bar"
+  }
+ },
+ "lines": {
+  "plate": "how do bones grow longer, and why does it stop? tap the steps in order, starting with the hormones",
+  "plate.why": "hormones give the signal, the soft plates near the ends of the bones make new tissue, it hardens, and one day the plates harden too",
+  "growth-word": "which word is this?",
+  "growth-word.why": "each word names one thing: a part of the body, a messenger or plan inside it, a time of growing, or a doctor's tool",
+  "year-bars.read": "a made-up child: centimeters grown in each year of life. how many at {a}?",
+  "year-bars.more": "a made-up child: centimeters grown in each year of life. how many more at {a} than at {b}?",
+  "year-bars.all": "a made-up child: centimeters grown in each year of life. how many in all four years together?",
+  "spurt.late": "what is true?",
+  "spurt.late.why": "the start differs by years from person to person | if he wonders about it, a doctor can take a look",
+  "spurt.girls": "why?",
+  "spurt.girls.why": "on average the quick time begins about two years earlier in girls",
+  "spurt.ache": "what do doctors say about such aches?",
+  "spurt.ache.why": "they are called growing pains, but they are not worse when someone grows quickly | rubbing or warmth often helps; if they stay, ask a doctor",
+  "spurt.knee": "what is right?",
+  "spurt.knee.why": "a swollen joint or a limp is not a growing pain | it can have a cause that needs care, so a doctor looks at it",
+  "spurt.uncle": "will his bones get longer?",
+  "spurt.uncle.why": "the soft plates that make bones longer have turned to bone | stretching is still good for him",
+  "spurt.ad": "what do you do?",
+  "spurt.ad.why": "no pill from a shop makes a healthy person taller | pills from an ad can do harm",
+  "spurt.feet": "can that be?",
+  "spurt.feet.why": "hands and feet often grow first, arms and legs a little later",
+  "spurt.fast": "what may that be?",
+  "spurt.fast.why": "growing about twice as fast as before is what a spurt in puberty looks like"
+ },
+ "tasks": [
+  {
+   "id": "from-signal-to-stop",
+   "can": "steps",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 8,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "plate",
+      "steps": [
+       "More growth hormones are sent into the blood",
+       "Cells in the soft plates split faster",
+       "New soft tissue forms near the ends of the bones",
+       "Soft tissue hardens into bone",
+       "The soft plates are gone, all bone now",
+       "The person gets no taller"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "words-of-growing",
+   "can": "words",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "matchUp",
+   "params": {
+    "ask": "growth-word",
+    "pairs": [
+     {
+      "q": "the soft part near the end of a long bone where length is added",
+      "a": "growth plate",
+      "near": [
+       "cartilage"
+      ]
+     },
+     {
+      "q": "a tough, bendy tissue that can turn into bone",
+      "a": "cartilage",
+      "near": [
+       "growth plate",
+       "muscle"
+      ]
+     },
+     {
+      "q": "a messenger that travels in the blood and tells cells what to do",
+      "a": "hormone",
+      "near": [
+       "gene"
+      ]
+     },
+     {
+      "q": "the years in which a child's body becomes a grown-up body",
+      "a": "puberty",
+      "near": [
+       "growth spurt"
+      ]
+     },
+     {
+      "q": "a time when someone gets taller much faster than before",
+      "a": "growth spurt",
+      "near": [
+       "puberty"
+      ]
+     },
+     {
+      "q": "a piece of the body's plan, passed on by birth parents",
+      "a": "gene",
+      "near": [
+       "hormone"
+      ]
+     },
+     {
+      "q": "curved lines that a doctor uses to follow height over the years",
+      "a": "growth chart",
+      "near": [
+       "X-ray"
+      ]
+     },
+     {
+      "q": "a picture that shows the bones inside",
+      "a": "X-ray",
+      "near": [
+       "growth chart"
+      ]
+     },
+     {
+      "q": "it pulls on bones and gets stronger with use",
+      "a": "muscle",
+      "near": [
+       "cartilage"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-true-here",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "spurt",
+    "items": [
+     {
+      "id": "late",
+      "show": "Eli is thirteen. His friends have shot up, he has not.",
+      "a": "His spurt may come later",
+      "no": {
+       "He has missed it and will stay this size": "early-means-forever",
+       "He needs more milk": "can-be-pushed"
+      }
+     },
+     {
+      "id": "girls",
+      "show": "In sixth grade many girls are taller than many of the boys.",
+      "a": "Girls often start earlier",
+      "no": {
+       "Girls end up taller than boys nearly always": "early-means-forever",
+       "Boys have finished": "early-means-forever"
+      }
+     },
+     {
+      "id": "ache",
+      "show": "Both of Rosa's legs ache in the evening. In the morning she runs about as always.",
+      "a": "The cause is not known",
+      "no": {
+       "Bones are tearing the muscles as they grow": "growing-must-hurt",
+       "She will be tall": "early-means-forever"
+      }
+     },
+     {
+      "id": "knee",
+      "show": "Max's knee is swollen and he limps. He says he must be growing.",
+      "a": "He should see a doctor",
+      "no": {
+       "He should wait until he has finished growing": "growing-must-hurt",
+       "He should run more": "growing-must-hurt"
+      }
+     },
+     {
+      "id": "uncle",
+      "show": "An uncle of forty stretches every day. He wants to get taller.",
+      "a": "No, they are fully hardened",
+      "no": {
+       "Yes, if he keeps it up for a whole year": "thinks-it-never-stops",
+       "Yes, while he sleeps": "thinks-it-never-stops"
+      }
+     },
+     {
+      "id": "ad",
+      "show": "An ad says: pills that make you grow four inches!",
+      "a": "Leave it and tell a grown-up",
+      "no": {
+       "Try them for one week and measure": "can-be-pushed",
+       "Take half of what it says on the package": "can-be-pushed"
+      }
+     },
+     {
+      "id": "feet",
+      "show": "Ida needs new shoes again, but her sleeves still fit.",
+      "a": "Yes, feet often go first",
+      "no": {
+       "No, a body always grows evenly all over": "early-means-forever",
+       "No, her feet will soon be far too big": "early-means-forever"
+      }
+     },
+     {
+      "id": "fast",
+      "show": "One year Leo grew two inches. The next year he grew four.",
+      "a": "A growth spurt",
+      "no": {
+       "A sign that he is ill": "growing-must-hurt",
+       "The work of longer sleep": "can-be-pushed"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-by-year",
+   "can": "graph",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "barGraph",
+   "params": {
+    "labels": [
+     "age 10",
+     "age 11",
+     "age 12",
+     "age 13"
+    ],
+    "keep": true,
+    "scale": [
+     2
+    ],
+    "tall": [
+     2,
+     5
+    ],
+    "asks": [
+     "read",
+     "more",
+     "all"
+    ],
+    "line": "year-bars"
+   }
+  },
+  {
+   "id": "paper-bone",
+   "can": "ends",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "one end"
+     },
+     {
+      "place": "each end, so there are two bands"
+     }
+    ]
+   },
+   "materials": "two strips of stiff paper about as long as a hand | scissors | tape | pencil",
+   "setup": "draw two dots in the middle of the first strip, two fingers apart, and shade a narrow band near {place} | that strip is a young leg bone, the shaded band is its soft plate",
+   "ask": "say: this bone gets longer. cut it at the band and tape in a new piece | do it again, always at the band | ask: how far apart are the two dots now? so where was length added? | then: what happens when the band itself becomes hard? | answer: the dots stay two fingers apart, since the middle did not stretch; the length was added at the shaded band; when the band is hard, the bone stays as long as it is",
+   "watch": [
+    {
+     "see": "says the middle did not stretch",
+     "means": "may see how a bone gets longer",
+     "next": "ask: how is a rubber band different?"
+    },
+    {
+     "see": "thinks the whole bone stretches",
+     "means": "most people do",
+     "next": "pull a strip gently: does paper stretch? measure the dots again"
+    },
+    {
+     "see": "asks what a doctor sees",
+     "means": "good question",
+     "next": "say: on an X-ray the soft band looks like a gap; in grown-ups it is gone"
+    },
+    {
+     "see": "asks whether it hurts",
+     "means": "a fair worry",
+     "next": "say: this growing is not something you feel"
+    }
+   ],
+   "safety": "scissors: blunt, sitting down | paper only, nobody's own bones are pressed or pulled"
+  },
+  {
+   "id": "a-quick-year",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Kai, 12, keeps bumping into things since his arms and legs got longer",
+      "answer": "some people feel clumsy for a while in a quick year, others do not; practice and patience, warm up before sport"
+     },
+     {
+      "who": "Mina, 10, is a head taller than her friends and is asked to act older",
+      "answer": "her quick time has begun early; she is still ten, and grown-ups should treat her so"
+     },
+     {
+      "who": "Sol, 14, is hungry all the time and feels odd about it",
+      "answer": "growing uses a lot of food; regular meals, more when hungry, nothing to be ashamed of"
+     },
+     {
+      "who": "Ron, 13, hides because he is the smallest in the team",
+      "answer": "starts differ by years; it says nothing about how good he is; if he worries, a doctor can look at how he grows"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a made-up person: {who} | they ask you for advice",
+   "ask": "ask: what is going on with them? what would you say? what would help this week? | answer: {answer}",
+   "watch": [
+    {
+     "see": "explains and has something practical",
+     "means": "may be able to use it when it comes",
+     "next": "ask: what would you have wanted to hear?"
+    },
+    {
+     "see": "says: that will be over soon",
+     "means": "may be so; nobody knows when",
+     "next": "say: we cannot promise when; what helps today?"
+    },
+    {
+     "see": "begins to speak about themselves",
+     "means": "it is close to home",
+     "next": "listen; no comparing; a worry about growing goes to the doctor"
+    },
+    {
+     "see": "laughs at them",
+     "means": "it can be a way of being shy",
+     "next": "say: this happens to nearly everyone; what would be a kind thing to say?"
+    }
+   ],
+   "safety": "made-up people only | nobody's own height or body is discussed unless they bring it up"
+  }
+ ],
+ "left_out": {
+  "measuring child and comparing with a chart": "bodies are not ranked",
+  "the other changes of puberty": "puberty-basics",
+  "exact ages at which plates close": "sources differ, and people do"
+ },
+ "sources": [
+  "https://www.healthychildren.org/English/ages-stages/gradeschool/puberty/Pages/Physical-Development-Whats-Normal-Whats-Not.aspx",
+  "https://www.nemours.org/kidshealth/parents/articles/growth-6-12.html",
+  "https://www.nemours.org/kidshealth/parents/articles/growing-pains.html",
+  "https://www.orthoinfo.org/en/diseases--conditions/growth-plate-fractures/",
+  "https://www.msdmanuals.com/professional/pediatrics/growth-and-development/physical-growth-and-sexual-maturation-of-adolescents (summary only: ages of quickest growth)",
+  "https://eprints.glos.ac.uk/15267/ (summary only: clumsiness in quick growth is not settled)"
+ ]
+}

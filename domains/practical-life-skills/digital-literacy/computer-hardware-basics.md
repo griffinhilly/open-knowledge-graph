@@ -49,7 +49,7 @@ Say which number is for open things and which is for kept things. Last, read an 
 - question: "Your computer is quick with three browser tabs and crawls with forty. A meter shows that the memory is full. Which part is most likely holding it back?"
   type: multiple-choice
   options:
-    - "The processor, since it must count the tabs"
+    - "The processor, since it has to count every tab that is open"
     - "The storage drive, since every tab is saved as a file"
     - "The memory (RAM), since there is no room left for what is open"
     - "The power supply, since each tab needs more electricity"

@@ -1,0 +1,496 @@
+{
+ "topic": "animal-reproduction-basics",
+ "understand": {
+  "two": "most animals begin when a sperm cell from a male joins an egg cell from a female; the young one is a mix of both",
+  "one": "some animals can have young alone: a hydra buds, a flatworm splits, aphids have daughters without males; such young are copies, or very nearly",
+  "where": "the two cells can meet inside a body (birds, mammals, insects) or outside in the water (most fish, most frogs)",
+  "eggs": "laying eggs or giving birth is a different question from one parent or two",
+  "mix": "in a mixed group it is likelier that some survive a new disease or a change; copying is faster and needs no partner",
+  "number": "many young with little care, or few with much care: both work"
+ },
+ "can": {
+  "source": {
+   "claim": "recognize",
+   "does": "tells one parent from two"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "reasons about mixes, copies, eggs and numbers of young"
+  },
+  "lucky": {
+   "claim": "explain",
+   "does": "shows with a chance game why a mixed group is safer over time"
+  },
+  "test": {
+   "claim": "transfer",
+   "does": "finds explanations for a strange birth and a way to test them"
+  }
+ },
+ "errors": {
+  "forgets-the-second-parent": {
+   "looks": "counts only one parent where there were two",
+   "suggests": "may count only the animal that lays the eggs or gives birth",
+   "next": "ask: where did the sperm cell come from?"
+  },
+  "thinks-all-is-like-mammals": {
+   "looks": "puts everything inside the mother",
+   "suggests": "may take cats and dogs as the picture of all animals",
+   "next": "ask: where does a fish leave its eggs?"
+  },
+  "thinks-animals-plan-their-young": {
+   "looks": "says the animal wants many or few",
+   "suggests": "may give animals human plans",
+   "next": "ask: does a cod count its eggs?"
+  },
+  "thinks-copies-differ": {
+   "looks": "overlooks that copies are alike, or looks for another cause of the differences",
+   "suggests": "may not link copy with same instructions",
+   "next": "ask: where did its instructions come from?"
+  },
+  "thinks-meeting-outside-is-no-meeting": {
+   "looks": "says fish or frogs have one parent",
+   "suggests": "may think that parents must touch",
+   "next": "ask: what did the male let out into the water?"
+  },
+  "thinks-one-parent-always-works": {
+   "looks": "says a hen can copy herself",
+   "suggests": "may think that what a hydra does, all animals can do",
+   "next": "say: only some kinds can; a hen needs a rooster for chicks"
+  },
+  "thinks-one-way-is-best": {
+   "looks": "says one way is always better",
+   "suggests": "may look for a winner",
+   "next": "ask: and if the place changes? and if it stays the same?"
+  },
+  "thinks-the-carrier-gives-all": {
+   "looks": "takes the one that carries the young for the only parent",
+   "suggests": "may mix up carrying and passing on",
+   "next": "ask: who made the egg cell? who made the sperm?"
+  },
+  "thinks-there-are-always-two": {
+   "looks": "says two parents, but there was only one",
+   "suggests": "may think that every animal has a father",
+   "next": "ask: was there any other animal in this story?"
+  }
+ },
+ "lines": {
+  "young-from": "how many parents passed on their instructions to the young one?",
+  "young-from.two": "an egg cell and a sperm cell joined, so the young one has a mix of the instructions of both parents",
+  "young-from.one": "only one parent passed on its instructions, so the young one is a copy of it, or very nearly",
+  "young-from.water": "the two cells met outside the bodies, in the water; still there were two parents",
+  "young-from.noegg": "an egg does not always need sperm: in a few kinds of animals the eggs of a female grow into young without a father",
+  "repro-why.same-aphids": "who is in danger?",
+  "repro-why.same-aphids.why": "copies share the same strong and weak points; in a mixed group some may be spared",
+  "repro-why.cod": "why does the cod lay so many?",
+  "repro-why.cod.why": "nobody guards the eggs and young of a cod, and most are eaten; an elephant guards its one calf; both ways keep a kind going",
+  "repro-why.trout": "where do egg and sperm meet?",
+  "repro-why.trout.why": "most fish and most frogs do it outside the body; that works only where it is wet",
+  "repro-why.puppies": "why are they different?",
+  "repro-why.puppies.why": "each puppy gets a different half of the instructions of each parent",
+  "repro-why.hydra": "how do the instructions of the two compare?",
+  "repro-why.hydra.why": "the bud grew from cells of its only parent; now and then a tiny change happens",
+  "repro-why.hens-only": "what will come out of the eggs?",
+  "repro-why.hens-only.why": "a hen lays with or without a rooster, but without sperm no chick grows",
+  "repro-why.seahorse": "who are the parents?",
+  "repro-why.seahorse.why": "the female made the egg cells and the male the sperm; who carries the eggs is another matter",
+  "repro-why.changing-lake": "in which lake is it likelier that some can cope?",
+  "repro-why.changing-lake.why": "when all are different, the chance is better that a few happen to fit the new conditions",
+  "repro-why.alone": "what is good about needing no partner?",
+  "repro-why.alone.why": "copying is fast and one animal is enough; it works well as long as the place stays good",
+  "repro-why.guppy": "how many parents did each young fish have?",
+  "repro-why.guppy.why": "egg outside or live birth is one question; one parent or two is another"
+ },
+ "tasks": [
+  {
+   "id": "one-parent-or-two",
+   "can": "source",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "young-from",
+    "groups": {
+     "two": "two parents",
+     "one": "one parent"
+    },
+    "items": [
+     {
+      "t": "A trout's eggs meet sperm in the open water.",
+      "g": "two",
+      "e": {
+       "one": "thinks-meeting-outside-is-no-meeting"
+      },
+      "w": "water"
+     },
+     {
+      "t": "In a pond, frog eggs get sperm as they are laid.",
+      "g": "two",
+      "e": {
+       "one": "thinks-meeting-outside-is-no-meeting"
+      },
+      "w": "water"
+     },
+     {
+      "t": "A sea urchin's egg meets sperm in the sea.",
+      "g": "two",
+      "e": {
+       "one": "thinks-meeting-outside-is-no-meeting"
+      },
+      "w": "water"
+     },
+     {
+      "t": "A chick got half its instructions from a rooster.",
+      "g": "two",
+      "e": {
+       "one": "forgets-the-second-parent"
+      }
+     },
+     {
+      "t": "A kitten is a mix of a black cat and a white cat.",
+      "g": "two",
+      "e": {
+       "one": "forgets-the-second-parent"
+      }
+     },
+     {
+      "t": "A female spider mates, and later she lays eggs.",
+      "g": "two",
+      "e": {
+       "one": "forgets-the-second-parent"
+      }
+     },
+     {
+      "t": "A male seahorse carries eggs that a female made.",
+      "g": "two",
+      "e": {
+       "one": "forgets-the-second-parent"
+      }
+     },
+     {
+      "t": "Two dogs have six puppies, and no two are alike.",
+      "g": "two",
+      "e": {
+       "one": "forgets-the-second-parent"
+      }
+     },
+     {
+      "t": "A sperm cell joins an egg cell inside a cow.",
+      "g": "two",
+      "e": {
+       "one": "forgets-the-second-parent"
+      }
+     },
+     {
+      "t": "A whale calf has a mother and a father.",
+      "g": "two",
+      "e": {
+       "one": "forgets-the-second-parent"
+      }
+     },
+     {
+      "t": "A hydra grows a bud, and the bud breaks off.",
+      "g": "one",
+      "e": {
+       "two": "thinks-there-are-always-two"
+      }
+     },
+     {
+      "t": "A flatworm splits, and each half grows whole again.",
+      "g": "one",
+      "e": {
+       "two": "thinks-there-are-always-two"
+      }
+     },
+     {
+      "t": "In summer an aphid has daughters without any male.",
+      "g": "one",
+      "e": {
+       "two": "thinks-there-are-always-two"
+      }
+     },
+     {
+      "t": "An all-female kind of lizard lays eggs that hatch.",
+      "g": "one",
+      "e": {
+       "two": "thinks-there-are-always-two"
+      },
+      "w": "noegg"
+     },
+     {
+      "t": "A stick insect that never met a male lays eggs. They hatch.",
+      "g": "one",
+      "e": {
+       "two": "thinks-there-are-always-two"
+      },
+      "w": "noegg"
+     },
+     {
+      "t": "A sea anemone pulls itself apart into two.",
+      "g": "one",
+      "e": {
+       "two": "thinks-there-are-always-two"
+      }
+     },
+     {
+      "t": "A coral polyp divides, and now there are two.",
+      "g": "one",
+      "e": {
+       "two": "thinks-there-are-always-two"
+      }
+     },
+     {
+      "t": "One arm of a Linckia sea star grows into a whole star.",
+      "g": "one",
+      "e": {
+       "two": "thinks-there-are-always-two"
+      }
+     },
+     {
+      "t": "The young one is a copy of its mother.",
+      "g": "one",
+      "e": {
+       "two": "thinks-there-are-always-two"
+      }
+     },
+     {
+      "t": "A tiny jellyfish buds off from a polyp.",
+      "g": "one",
+      "e": {
+       "two": "thinks-there-are-always-two"
+      }
+     }
+    ]
+   },
+   "items": 12
+  },
+  {
+   "id": "why-two-why-one",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "repro-why",
+    "items": [
+     {
+      "id": "same-aphids",
+      "a": "Probably all of them",
+      "no": {
+       "Only the weak ones": "thinks-copies-differ",
+       "Nobody at all": "thinks-one-way-is-best"
+      },
+      "show": "All the aphids on a rose come from one mother without a father. A disease comes that can kill her."
+     },
+     {
+      "id": "cod",
+      "a": "Most get eaten.",
+      "no": {
+       "Its eggs have no father.": "thinks-meeting-outside-is-no-meeting",
+       "It wants a very big family.": "thinks-animals-plan-their-young"
+      },
+      "show": "A cod lays millions of eggs and swims away. An elephant has one calf and guards it for years."
+     },
+     {
+      "id": "trout",
+      "a": "Outside, in the water",
+      "no": {
+       "Inside the female": "thinks-all-is-like-mammals",
+       "Nowhere at all": "thinks-meeting-outside-is-no-meeting"
+      },
+      "show": "A trout lays eggs on the gravel. A male swims over them and lets out sperm."
+     },
+     {
+      "id": "puppies",
+      "a": "Each one got its own mix.",
+      "no": {
+       "Only some have a father.": "forgets-the-second-parent",
+       "They ate other food.": "thinks-copies-differ"
+      },
+      "show": "Six puppies have the same mother and the same father. One is spotted, two are brown, three are black."
+     },
+     {
+      "id": "hydra",
+      "a": "They are nearly the same.",
+      "no": {
+       "The bud has half of them.": "thinks-there-are-always-two",
+       "The bud has new ones from a father.": "thinks-there-are-always-two"
+      },
+      "show": "A hydra has grown a bud. The bud lets go and lives on its own."
+     },
+     {
+      "id": "hens-only",
+      "a": "Nothing, however long she sits",
+      "no": {
+       "Chicks, as from every egg": "forgets-the-second-parent",
+       "Copies of the hen": "thinks-one-parent-always-works"
+      },
+      "show": "A hen lives with other hens only. She has laid ten eggs and sits on them."
+     },
+     {
+      "id": "seahorse",
+      "a": "The male and a female",
+      "no": {
+       "Only the male": "thinks-the-carrier-gives-all",
+       "Only the female, because eggs come from her": "forgets-the-second-parent"
+      },
+      "show": "A male seahorse carries the eggs in a pouch until the young swim out."
+     },
+     {
+      "id": "changing-lake",
+      "a": "The one with the mix",
+      "no": {
+       "The one with the copies": "thinks-one-way-is-best",
+       "In both alike": "thinks-copies-differ"
+      },
+      "show": "In one lake the water fleas are all copies of one mother. In another lake they are a mix. Both lakes get warmer."
+     },
+     {
+      "id": "alone",
+      "a": "She can have young at once.",
+      "no": {
+       "All her young differ.": "thinks-copies-differ",
+       "Her young will never fall ill.": "thinks-one-way-is-best"
+      },
+      "show": "An aphid lands on a fresh plant. She is alone, and there is plenty of food."
+     },
+     {
+      "id": "guppy",
+      "a": "Two in both cases",
+      "no": {
+       "The guppy two, the trout one": "thinks-meeting-outside-is-no-meeting",
+       "The guppy one, since she kept them inside": "thinks-the-carrier-gives-all"
+      },
+      "show": "A guppy's young swim out of her body. A trout's young come out of eggs on the gravel."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "copies-and-mixes",
+   "can": "lucky",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "a germ that harms only animals with one kind of blood",
+      "num": "its kind of blood"
+     },
+     {
+      "what": "a very hot summer that only animals with one kind of skin cannot bear",
+      "num": "its kind of skin"
+     },
+     {
+      "what": "a poison in the food that harms only animals with one kind of stomach",
+      "num": "its kind of stomach"
+     }
+    ]
+   },
+   "materials": "sixteen slips of paper | pencil | one die",
+   "setup": "make eight copies: roll once and write that number on all eight | make eight mixed ones: roll for each slip and write its own number | the number stands for {num}",
+   "ask": "say: these are two groups of small animals. now comes trouble: {what}. the die says which number is hit | ask first: which group will do better? | roll six times; each time take away every slip with that number | usual result: the mixed group loses some in about half of the rolls, and seldom all of them; the copies lose nobody, and then perhaps all eight at once | ask: which group would you bet on for a long time? why? | answer: the mixed one, since it is unlikely that all are hit by one trouble; but copies can be lucky for a while | then ask: when might copies do well?",
+   "watch": [
+    {
+     "see": "says that copies are safe or lost all together",
+     "means": "may see why a mix can help a group",
+     "next": "ask: which animals do you know that are copies of one parent? | hydras, aphids in summer"
+    },
+    {
+     "see": "the copies are still all there after six rolls",
+     "means": "this happens in about one game out of three",
+     "next": "play on, or play again | ask: were they strong, or lucky?"
+    },
+    {
+     "see": "a slip number is not in the mixed group at all",
+     "means": "normal: eight rolls rarely give all six numbers",
+     "next": "say: then this trouble did not hurt that group"
+    },
+    {
+     "see": "says the mixed ones fought back",
+     "means": "may think that they did something",
+     "next": "ask: did they change their number, or did they have it before the trouble came?"
+    }
+   ],
+   "safety": "slips and die: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "the-keepers-puzzle",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "a female shark has lived alone in a tank for three years. one morning there is a baby shark",
+      "a": "she met a male long ago and kept his sperm; some sharks can do that",
+      "b": "her egg grew without a father; in a few kinds of sharks this has been seen",
+      "test": "compare the instructions (DNA) of mother and young: if nothing in it comes from another shark, there was no father"
+     },
+     {
+      "case": "a box holds only female stick insects. they lay eggs, and young ones hatch",
+      "a": "one of them was a male and nobody noticed",
+      "b": "this kind can have young without males",
+      "test": "raise one young female alone from the start and see whether her eggs hatch"
+     },
+     {
+      "case": "one single snail lives in a jar. after some weeks there are tiny snails",
+      "a": "it met another snail before it came into the jar and kept the sperm",
+      "b": "it used its own egg cells and its own sperm; some pond snails can do both",
+      "test": "raise a newly hatched snail all alone and see whether it has young"
+     }
+    ]
+   },
+   "materials": "nothing, or paper for notes",
+   "setup": "say: a zoo keeper calls you. this has really happened in zoos or schools",
+   "ask": "tell: {case} | ask: how can that be? find two explanations | possible: {a} | or: {b} | then ask: how could the keeper find out which one is right? | one good way: {test}",
+   "watch": [
+    {
+     "see": "finds two explanations and a test",
+     "means": "can use the two ways of having young in a new case",
+     "next": "ask: what would you tell the keeper to write down from now on?"
+    },
+    {
+     "see": "says it is impossible",
+     "means": "may think that there must always be a father beside the mother",
+     "next": "say: yet it happened. what do we not know about this animal's past?"
+    },
+    {
+     "see": "says somebody put it there",
+     "means": "a fair idea that a good keeper checks first",
+     "next": "say: suppose nobody opened it. what else could it be?"
+    },
+    {
+     "see": "asks whether people can do that",
+     "means": "a natural question",
+     "next": "say: no, people always begin from an egg cell and a sperm cell | stay with the animals"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "people": "stays with animals; families are not a topic for this page",
+  "mating as an act": "plain words only: the sperm gets into the female, or meets the eggs in the water",
+  "egg or live birth, by animal": "covered by animal-life-cycles",
+  "komodo dragons and turkeys": "now and then young without a father: interesting, but not for right or wrong"
+ },
+ "sources": [
+  "https://www.floridamuseum.ufl.edu/iz/2012/11/07/from-the-field-in-the-sea-comets-become-stars/",
+  "https://learner.org/?p=1657 (summary only; the page has closed)",
+  "https://discovery-pp.ucl.ac.uk/10130883/1/Reiss_Reproduction.pdf (summary only)",
+  "https://www.discovermagazine.com/health/creatures-that-say-no-to-sex (summary only)"
+ ]
+}

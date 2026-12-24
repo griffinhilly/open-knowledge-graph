@@ -1,0 +1,17 @@
+{
+ "id": "when-feelings-are-big",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"You are being bad\", \"Your body might shake, you might cry hard, and the feeling feels very strong\", \"You should hide\", \"Something is wrong with you\"]",
+   "new": "  options: [\"You are being bad\", \"The feeling is very strong inside you\", \"You should hide\", \"There is something wrong with you\"]",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"Pretend it is not there\", \"Something that suits you, such as a hug, quiet or slow breaths, and a grown-up who stays near\", \"Break something\", \"Hide it so that nobody knows\"]",
+   "new": "  options: [\"Pretend that the big feeling is not there at all\", \"A hug, quiet or slow breaths, and a grown-up near\", \"Break something\", \"Hide it so that nobody knows\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

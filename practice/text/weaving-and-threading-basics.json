@@ -1,0 +1,152 @@
+{
+ "title": "Weaving and lacing",
+ "intro": "In weaving, a strip goes over one, under the next, and the next strip starts the other way. In threading, a lace is pulled through a hole and is then on the other side.",
+ "errors": {},
+ "tasks": {
+  "over-the-bridge": {
+   "title": "Over and under",
+   "materials": "You need a sheet of thick paper, {strip}, longer than the sheet is wide, and scissors for you.",
+   "setup": "Fold the sheet in half and cut 5 slits in from the fold, two fingers apart. Stop two fingers before the edge, then open it and tape its corners to the table. Weave one strip first while you say, \"{talk}.\"",
+   "say": "\"Now yours. Where does it go first?\" As your child pushes the strip along, you both say \"{talk}.\" At each step ask, \"Was it over or under just now? So what comes next?\"",
+   "watch": [
+    {
+     "see": "Takes turns over and under to the end.",
+     "means": "Your child may have the rule in their hands.",
+     "next": "On the next one, say nothing and only watch."
+    },
+    {
+     "see": "Goes over two in a row.",
+     "means": "This is easy to do when the slit lies flat.",
+     "next": "Lift the paper there so your child can see the gap, and pull the strip back one step."
+    },
+    {
+     "see": "Goes over everything.",
+     "means": "Your child may be putting the strip on top, as in gluing.",
+     "next": "Ask your child to pull it a little, and ask, \"Is anything holding it in?\" Then lift every second one for your child."
+    },
+    {
+     "see": "Pushes and the strip bends.",
+     "means": "A soft strip is hard to push.",
+     "next": "Use a strip from a cereal box, or fold the end over to make it stiff."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down, and do the hard cutting yourself. Small pieces are a choking risk for a child under 3 or one who mouths things. Card edges can scratch."
+  },
+  "start-the-other-way": {
+   "title": "Start the other way",
+   "materials": "You need the slit sheet from the first weaving card, or a new one, and 3 strips in a different color from the sheet.",
+   "setup": "Weave the first strip yourself and push it up.",
+   "say": "Ask, \"Did the first strip start over or under?\" Then say, \"Start this one {start}.\" Your child weaves it while you help lift. Ask, \"What do you see when you look at both?\" For you: {see}. Then ask, \"How should the third one start to go on with that?\" For you: {third}. A child who wants another look can choose it.",
+   "watch": [
+    {
+     "see": "Starts it as asked and sees what comes of it.",
+     "means": "Your child may be linking the start to the pattern.",
+     "next": "Ask, \"What if we did it the other way?\""
+    },
+    {
+     "see": "Weaves well, but starts the wrong way.",
+     "means": "The start and taking turns are two rules at once.",
+     "next": "Put a finger on the first start and say it aloud, then begin."
+    },
+    {
+     "see": "Begins right, then loses the turns halfway.",
+     "means": "Your child needs the words.",
+     "next": "Say \"over, under\" together, slowly."
+    },
+    {
+     "see": "Sees no difference.",
+     "means": "The strips may be far apart or close in color.",
+     "next": "Push them close together and look from a step away."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down, and do the hard cutting yourself. Small pieces are a choking risk for a child under 3 or one who mouths things."
+  },
+  "where-is-the-lace-now": {
+   "title": "Where is the lace",
+   "materials": "You need a cereal box, a shoelace about as long as your child's arm, and a hole punch or pointed tool for you.",
+   "setup": "Cut {shape} from the box, as big as a hand. Make 8 holes near the edge, a thumb apart and wide enough for the lace. Knot the lace at one end.",
+   "say": "Show two stitches like this: {path}. Say, \"Now you.\" Stop now and then and ask, \"Is the end of your lace on the front or the back? How do you get to the next hole?\" For you: {see}.",
+   "watch": [
+    {
+     "see": "Turns the card over to find the lace.",
+     "means": "Your child may know that it goes through and comes out behind.",
+     "next": "Before your child turns it, ask, \"Where will it come out?\""
+    },
+    {
+     "see": "Goes a different path from yours.",
+     "means": "That is a true stitch too.",
+     "next": "Ask, \"What does yours look like from the back?\""
+    },
+    {
+     "see": "Pulls the lace right out again.",
+     "means": "The pulling is strong.",
+     "next": "Check the knot, and say, \"Pull until it stops.\""
+    },
+    {
+     "see": "Cannot get the end through.",
+     "means": "The end may be frayed, or the hole too small.",
+     "next": "Wrap the end in tape, or make the holes wider."
+    }
+   ],
+   "safety": "Never put a lace or string around a neck. Stay with your child, and put it away after. Make the holes and do the cutting yourself. Card edges can scratch."
+  },
+  "last-one-on": {
+   "title": "Last one on",
+   "materials": "You need 4 wide rings cut from cardboard tubes and a shoelace about as long as your child's arm. Mark three rings differently, with {mark}. Leave one plain.",
+   "setup": "Tie the plain ring to one end of the lace, so nothing slips off there.",
+   "say": "Your child threads the three marked rings, one after another, and says each mark. Ask, \"I want to take one off without untying anything. Which one can come off first? Point first, then try.\" Then say, \"Look from {from}. Which marked ring is nearest to it?\" For you: the last one on comes off first, and it is nearest to the free end. The first one on is nearest to the tied-on ring.",
+   "watch": [
+    {
+     "see": "Points to the last one before trying.",
+     "means": "Your child may see the order in the row.",
+     "next": "Ask, \"And which comes off after that?\""
+    },
+    {
+     "see": "Points to the first one.",
+     "means": "\"First on, first off\" is how a line of people works, so it can seem right.",
+     "next": "Try it, and ask, \"What is in the way?\""
+    },
+    {
+     "see": "Points to a favorite.",
+     "means": "Your child may be wishing and not working it out yet.",
+     "next": "Say, \"Let us see what has to move so that one can come off.\""
+    },
+    {
+     "see": "Has trouble threading.",
+     "means": "Two hands have two jobs.",
+     "next": "Hold the lace stiff for your child, or lay the ring flat and let your child poke down through it."
+    }
+   ],
+   "safety": "Never put a lace or string around a neck. Stay with your child, and put it away after. Use only wide pieces of tube for rings, with no beads or pasta, which are a choking risk for a child under 3 or one who mouths things. You do the cutting."
+  },
+  "weave-anything": {
+   "title": "Weave anything",
+   "materials": "You need {frame} and {stuff}, each strip about as long as your child's arm.",
+   "setup": "Set the frame so it stays steady, at your child's height.",
+   "say": "\"What could you do with these and this?\" Wait. If your child is stuck, put one strip in and out yourself. It does not need to go over and under, and any way is fine. Your child says when it is full.",
+   "watch": [
+    {
+     "see": "Goes in and out in turns.",
+     "means": "Your child is using the weaving rule.",
+     "next": "Ask, \"What does it look like from behind?\""
+    },
+    {
+     "see": "Ties, stuffs or hangs the strips.",
+     "means": "That is another way to fill a frame.",
+     "next": "Say what you see."
+    },
+    {
+     "see": "Pulls them out and begins again.",
+     "means": "Undoing is part of it.",
+     "next": "Let it run. There is no need to keep it."
+    },
+    {
+     "see": "Gets cross because it slips out.",
+     "means": "Smooth strips slide.",
+     "next": "Use cloth, or tuck the end back in."
+    }
+   ],
+   "safety": "Never put a strip around a neck. Stay with your child, and put the strips away after. You do the cutting. Carton edges can scratch. Put the frame where nobody walks into it. With a chair, steady it against a table and hold it, with no climbing."
+  }
+ }
+}

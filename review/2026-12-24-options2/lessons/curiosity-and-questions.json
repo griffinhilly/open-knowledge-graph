@@ -1,0 +1,17 @@
+{
+ "id": "curiosity-and-questions",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"The feeling of already knowing everything\"",
+   "new": "    - \"The feeling of already knowing all about everything\"",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"Guessing a country and leaving it there\"",
+   "new": "    - \"Guessing a country and never checking the guess\"",
+   "why": "Question 3: the right option was clearly the longest."
+  }
+ ]
+}

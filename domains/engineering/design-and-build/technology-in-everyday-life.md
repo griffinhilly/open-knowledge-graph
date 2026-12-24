@@ -24,43 +24,61 @@ status: validated
 # Technology in Everyday Life
 
 ## Core Idea
-Technology is any designed object or system that solves a problem or meets a human need. Technology is not limited to computers and phones — a pencil is technology, a zipper is technology, a bicycle is technology. Every technology was engineered by someone who identified a problem and designed a solution using the principles of the design process, materials, structures, simple machines, and circuits. By looking at everyday objects through an engineering lens, students learn to see the designed world as a collection of solved problems and begin thinking about problems they could solve.
+Technology is what people make to get something done. It needs no plug and need not be new. A pencil, a zipper, a road and a phone all count. Behind each thing stands something that was hard to do. Some things were planned by one team. Some grew through many hands over hundreds of years, and some began by chance. Most things solve one trouble and bring another, such as noise, trash or cost.
 
 ## How It's Best Learned
-Choose five everyday objects (a stapler, a water bottle, a flashlight, a bicycle, a thermos) and have students reverse-engineer each one: What problem does it solve? What materials was it made from, and why? What simple machines are inside it? Does it use any circuits or sensors? How has this technology changed over time? Then challenge students to identify a small problem in their own life and sketch a technology that would solve it using concepts from the course: design process, materials, structures, simple machines, or circuits.
+1. Find ten things near you that people made, at least five of them without a plug.
+2. Choose one and ask: Which problem does it solve? How was it done before?
+3. Use it slowly and watch what moves. Draw it with arrows.
+4. Ask what it is made of, and why this.
+5. Ask what new trouble it brings: noise, trash, cost, somebody who cannot use it.
+6. Think of a small trouble of your own and sketch a thing or a new way that helps.
+
+If you see no problem behind it, imagine a whole day without it. If everything seems good about it, ask who hears it, pays for it and throws it away.
+
+Look and use, but open nothing. Never open or poke a thing with a plug or a battery. A grown-up runs knives, the stove, the dryer and other machines.
 
 ## Common Misconceptions
-- Technology means computers and electronics. (Technology includes every designed object: tools, clothing, vehicles, containers, buildings, furniture. A hammer is technology. A bridge is technology. A pencil is technology.)
-- Technology is always new and modern. (The wheel, the lever, the arch, and the nail are ancient technologies that are still used daily. Technology is about solving problems, not about being new.)
-- Technology is too complicated for kids to design. (Students have been learning the building blocks — design process, materials, structures, simple machines, circuits — and can combine them to design real solutions to real problems.)
+- Technology means electricity. Count the things in the bathroom that work without a plug.
+- Technology is new. Early humans were already making stone tools more than two and a half million years ago, and the wheel is thousands of years old.
+- One clever person invented it in one day. Most things were changed by many people, over many years.
+- The newest is the best. Ask what it needs to work, and who has to use it.
+- It only helps. Look for the other side, such as noise, trash, or people who are left out.
+- Only grown-ups can think something up. A hook in the right place is an idea too.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following is an example of technology?"
+- question: "Which row holds nothing but technology?"
   type: multiple-choice
-  options: ["Only smartphones and computers", "Only things invented in the last 50 years", "Any designed object that solves a problem, from a pencil to a spacecraft", "Only objects that use electricity"]
-  answer: 2
-  explanation: "Technology is any designed object or system that solves a problem. A pencil solves the problem of making marks. A bridge solves the problem of crossing a river. A smartphone solves many problems at once. Age and complexity do not define technology — purpose does."
+  options: ["A phone, a cloud, a computer", "A spoon, a road, a zipper", "A river, a bridge, a boat", "A robot, a thunderstorm, a lamp"]
+  answer: 1
+  explanation: "People made the spoon, the road and the zipper to get something done. A cloud, a river and a thunderstorm come from nature. A plug is not needed."
 
-- question: "A bicycle is not really technology because it does not use electricity or computers."
+- question: "A stone that somebody chipped sharp to cut meat is a kind of technology."
   type: true-false
-  answer: false
-  explanation: "A bicycle is a sophisticated piece of technology that combines multiple engineering principles: wheels and axles reduce friction, gears provide adjustable speed-to-force ratios, levers (brake handles, pedals) multiply force, a triangulated frame provides structural rigidity, and selected materials balance weight and strength. Technology does not require electricity."
+  answer: true
+  explanation: "Somebody shaped it for a job. Sharp stones like that are among the oldest tools we know."
 
-- question: "Pick an everyday object and identify at least two engineering concepts from this course that are used in its design."
+- question: "Choose something from your kitchen. Which problem does it solve, and what new trouble does it bring?"
   type: short-answer
-  answer: "A flashlight uses a simple circuit (battery, switch, and LED or bulb) and choosing materials (metal housing for durability, rubber grip for comfort, glass lens to focus light). It also demonstrates the design process — early flashlights were large and dim, and engineers improved them over many generations into today's bright, compact versions."
-  explanation: "This question practices seeing the designed world through an engineering lens. Every everyday object embodies multiple engineering concepts. A stapler uses levers and material selection. A water bottle uses material properties and fastening. Looking at objects this way reinforces the idea that engineering is not distant or abstract — it is in every object you touch."
+  answer: "Example: a refrigerator keeps milk fresh for days. It needs power all day, and it is hard to throw away."
+  explanation: "Every thing has at least two sides. The new trouble may be noise, cost, trash, danger, or somebody who cannot use it."
 ```
 
 ## Explainer
-Stop and look around you. Every human-made object within sight is a piece of **technology** — something that was engineered to solve a problem. The chair supports your weight (structural engineering). The pencil makes marks that can be erased (material engineering). The window lets in light but keeps out rain and wind (material selection plus structural design). The zipper on your jacket holds two pieces of fabric together using interlocking teeth — a brilliant mechanical design that took decades to perfect.
+Look around your room. A chair, a pencil, a window, a zipper: each one answers a trouble. A window lets light in and keeps the rain out.
 
-Technology is not just electronics. That is a common misunderstanding, probably because phones and computers are the most visible technologies in daily life. But the **wheel** is technology. The **nail** is technology. The **arch** is technology. These are ancient inventions that are still used every single day because they solve fundamental problems extremely well. Technology means "a designed solution to a human problem." Age and complexity are irrelevant.
+A zipper has two rows of little teeth and a slider that hooks them together. Early zippers, in the 1890s, jammed. It took more than one inventor and about twenty years until a good one was sold in 1913.
 
-What makes this course powerful is that you now have the vocabulary to **reverse-engineer** the world. Pick up any object and you can analyze it: What **problem** does it solve? What **materials** were chosen, and why? What **shapes** make it strong? What **simple machines** are hidden inside it? Does it use **circuits** or **sensors**? How might an engineer **test and improve** it?
+Technology can work with no plug. The wheel, the nail and the arch are very old, and people still use them every day.
 
-Take a **bicycle** as an example. The problem: how to move faster than walking using only human power. The solution combines: **wheels and axles** (reduce friction, convert rotation to forward motion), **gears** (trade pedaling speed for wheel speed — low gear for hills, high gear for flat roads), **levers** (brake handles multiply your finger squeeze into strong braking force; pedals are lever arms), a **triangulated frame** (two triangles made from tubes — the strongest shape in the lightest arrangement), and **material selection** (steel or aluminum for strength-to-weight ratio, rubber for tire grip, foam for seat comfort). Every part of the bicycle is an engineering decision.
+How can you look at a thing closely? Ask what trouble it solves. Ask what it is made of, and why. Find what moves. Think about who can use it and who cannot.
 
-The most exciting part is that this course has given you the same thinking tools that engineers use. You know how to identify problems, brainstorm solutions, choose materials, use structural principles, apply simple machines, build circuits, and test and improve. You do not need a factory or a degree to start engineering. You need curiosity, the design process, and the willingness to build, test, fail, learn, and try again.
+Try it on a bicycle. Its wheels roll. It may have gears, an easy one for hills and a fast one for flat roads. The brake handle turns a small squeeze into a strong one. The frame has triangles, which do not lean over. Rubber sits where the bike must grip.
+
+There is another side, too. A car takes you far, and it brings noise and traffic. Ask who hears a thing, who pays for it and who throws it away.
+
+The newest thing is not always the best. A paper map still works when the phone battery is empty.
+
+Now it is your turn. Watch, ask, draw, build small, test and change. Look and use, but open nothing.

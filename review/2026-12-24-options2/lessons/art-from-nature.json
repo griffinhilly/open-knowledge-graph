@@ -1,0 +1,11 @@
+{
+ "id": "art-from-nature",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Nothing, sticks are not for art\", \"Use it to draw in sand or arrange it in a sculpture\", \"Only throw it\", \"Only use it as a wand\"]",
+   "new": "  options: [\"Nothing, because a stick is not made for art\", \"Draw in sand with it or build with it\", \"Only throw it\", \"Only use it as a wand\"]",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

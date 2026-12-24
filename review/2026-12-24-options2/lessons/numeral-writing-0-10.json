@@ -1,0 +1,23 @@
+{
+ "id": "numeral-writing-0-10",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Recognizing a numeral and writing it correctly are two different skills; she has mastered the first but is still building the second\"",
+   "new": "    - \"Reading a 5 and writing a 5 are two skills, and one is still growing\"",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"It helps you write in a straight line\"",
+   "new": "    - \"It helps you write in a neat, straight line\"",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"It connects the symbol, the spoken word, and the quantity all at once, reinforcing what the numeral means\"",
+   "new": "    - \"It ties the number sign to the word and the amount\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

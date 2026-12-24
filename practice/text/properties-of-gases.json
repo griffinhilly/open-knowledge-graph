@@ -1,0 +1,172 @@
+{
+ "title": "What gases do",
+ "intro": "Your child is learning that a gas spreads through all the space it has, can be squeezed, has weight and pushes on things.",
+ "errors": {
+  "empty-means-nothing": {
+   "means": "We say \"empty\" every day, so your child may think nothing is in it.",
+   "next": "Push the open bottle upside down into water and ask, \"What keeps the water out?\""
+  },
+  "other-guess": {
+   "means": "This may be a guess, or a word may be new.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "liquids-squeeze-too": {
+   "means": "Soft bottles give way, so water or solids may seem to squeeze too.",
+   "next": "Squeeze a bottle that is full to the brim, lid on."
+  },
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Ask, \"What made you choose that one?\""
+  },
+  "gas-sits-at-one-end": {
+   "means": "Your child may be thinking of a gas as a liquid.",
+   "next": "Ask, \"Where in the room can you breathe?\""
+  },
+  "gas-has-no-weight": {
+   "means": "We never feel the weight of air.",
+   "next": "Ask, \"What is heavier, a flat ball or the same ball pumped up?\""
+  },
+  "suck-pulls": {
+   "means": "Sucking feels like pulling.",
+   "next": "Ask, \"Would it work if the glass were closed tight, with no air above the drink?\""
+  },
+  "air-does-not-push": {
+   "means": "Air pushes from all sides, so nothing is felt.",
+   "next": "Ask, \"What pushes on the drink in the glass?\""
+  }
+ },
+ "tasks": {
+  "can-you-squeeze-it": {
+   "title": "Can you squeeze it?",
+   "about": "This checks whether your child can find hidden gas by asking what can be squeezed."
+  },
+  "what-does-the-gas-do": {
+   "title": "What does the gas do?",
+   "about": "This checks whether your child can explain what happens with the weight, push and spreading of gas."
+  },
+  "the-bottle-that-will-not-fill": {
+   "title": "The bottle that will not fill",
+   "materials": "A plastic bottle, a funnel with a narrow end, modeling clay or playdough, a cup of water and a tray.",
+   "setup": "Put the funnel in the neck of the bottle. Then set the clay: {way}.",
+   "say": "\"This bottle is empty, is it not? What will happen when I pour?\" Pour quickly until the funnel is full, then stop. Usual result: {r}. Ask, \"What is in the way? How can you help the water in without touching the funnel?\" Your child changes one thing and tries again. Ask, \"Why does juice gulp out of a carton with one small hole, and run smoothly with two?\"",
+   "watch": [
+    {
+     "see": "Says the air has to get out first.",
+     "means": "Your child sees air as stuff that takes up room.",
+     "next": "Ask, \"How could you catch the air that comes out?\" Under water, in a cup."
+    },
+    {
+     "see": "Says the funnel is blocked.",
+     "means": "That is a fair guess.",
+     "next": "Take it out and look through it."
+    },
+    {
+     "see": "Sees the water run straight in.",
+     "means": "There is a gap in the clay, or the funnel is wide.",
+     "next": "Press the clay round it once more and pour faster."
+    },
+    {
+     "see": "Says the bottle was empty.",
+     "means": "That is how we talk.",
+     "next": "Hold it upside down under water, tip it and ask, \"What comes out?\""
+    }
+   ],
+   "safety": "Stay beside your child at the water. Empty every tub, bowl and cup at once after. Never leave the water standing alone: a small child can drown even in a little water. Wipe the wet floor. Clay: choking risk for a child under 3 or one who mouths things. Use playdough from a shop or cooked, never with raw flour. It is not for eating. Many contain wheat: check for allergy. Keep from pets (salt)."
+  },
+  "shrink-the-bottle": {
+   "title": "Shrink the bottle",
+   "materials": "An empty, thin plastic water bottle with a tight lid, and a cold place.",
+   "setup": "Let warm room air into it, then close the lid tightly.",
+   "say": "Your child squeezes it. Ask, \"How does it feel? We will {cold}. What will the bottle look like then? Draw it.\" Usual result: {r}. Ask, \"Did any air get out? How can you find out?\" {back}, and it goes back to its old shape. The same air takes up less room when it is cold, and the air outside pushes the sides in. Ask, \"What does a ball do that lies outside in winter?\"",
+   "watch": [
+    {
+     "see": "Says the air inside needs less room.",
+     "means": "Your child has the reason.",
+     "next": "Ask, \"What if we opened the lid while it is cold and closed it again? What would happen in the warm room?\""
+    },
+    {
+     "see": "Says the air has leaked out.",
+     "means": "That is a good thing to check.",
+     "next": "Let it warm up with the lid closed and ask, \"Is it full again?\""
+    },
+    {
+     "see": "Says the cold pulled it in.",
+     "means": "The word cold is doing the work here.",
+     "next": "Ask, \"What is outside the bottle that could push?\""
+    },
+    {
+     "see": "Sees nothing happen.",
+     "means": "The plastic is thick or the lid loose.",
+     "next": "Take a thinner bottle and close it more tightly."
+    }
+   ],
+   "safety": "Stay beside your child at the water. Empty every tub, bowl and cup at once after. Never leave the water standing alone: a small child can drown even in a little water. Wipe the wet floor. No hot water and no heating of a closed bottle: it can burst or scald. Nothing with bubbles and nothing made of glass in the freezer: it can burst. Bottle lid: choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "leave it on the table for ten minutes": "Leave it on the table for ten minutes",
+    "hold it in both warm hands, or under lukewarm water": "Hold it in both warm hands, or under lukewarm water"
+   }
+  },
+  "straw-riddle": {
+   "title": "The straw riddle",
+   "materials": "Drinking straws, a new one for each person, and a plastic cup of water. The trick is this: {trick}.",
+   "setup": "You make any hole with scissors or a pin, away from your child.",
+   "say": "Your child first drinks with a good straw. \"Now try this: {trick}. Will it work?\" Usual result: {r}. Ask, \"Why? Who is really pushing the drink up?\" Answer: {ans}. Ask, \"Could an astronaut outside the station drink from an open glass with a straw?\" No: without air, nothing pushes the drink up.",
+   "watch": [
+    {
+     "see": "Says the air outside pushes the drink up.",
+     "means": "The hard idea is there.",
+     "next": "Ask, \"Would a straw as tall as a house work?\" No: the air can push water up only about 10 meters."
+    },
+    {
+     "see": "Says the hole lets the drink out.",
+     "means": "Look together and ask, \"Does anything drip?\"",
+     "next": "Hold a finger on the hole and then lift it."
+    },
+    {
+     "see": "Says you must suck harder.",
+     "means": "It is a matter of air, not of strength.",
+     "next": "Try as hard as is comfortable, once."
+    },
+    {
+     "see": "Finds it still works a little.",
+     "means": "The hole is tiny, or a finger is near it.",
+     "next": "Make the hole bigger."
+    }
+   ],
+   "safety": "You use the pin or scissors and put them away. Sit still while drinking. No running with a straw in the mouth. Stop when dizzy. Use plain water."
+  }
+ },
+ "lines": {
+  "squeeze": "Can it be pressed into much less room? Tap one. Then tap the check mark.",
+  "squeeze.y": "The bits of a gas are far apart, so they can be pushed closer together.",
+  "squeeze.n": "Liquids and hard solids have hardly any room between their bits. They may bend, but they do not get much smaller.",
+  "squeeze.r3": "It is full of air.",
+  "squeeze.r7": "Its holes are full of air, and the air is pressed out.",
+  "squeeze.r8": "Most of the bag is gas.",
+  "squeeze.r9": "It is full of little holes with gas in them.",
+  "squeeze.r10": "There is a lot of air between the flakes. That is why a snowball gets so small.",
+  "gas.half": "Where is the rest? Tap one. Then tap the check mark.",
+  "gas.half.why": "A gas always spreads through all the space it has.",
+  "gas.ball": "What does the scale show? Tap one. Then tap the check mark.",
+  "gas.ball.why": "The added air weighs a few grams.",
+  "gas.straw": "What pushes the juice up? Tap one. Then tap the check mark.",
+  "gas.straw.why": "You take air out of the straw. The air outside still pushes, and up it goes.",
+  "gas.hole": "Why? Tap one. Then tap the check mark.",
+  "gas.hole.why": "With air in the straw, it pushes inside as well as outside. So the juice stays down.",
+  "gas.funnel": "Why? Tap one. Then tap the check mark.",
+  "gas.funnel.why": "Poke a hole in the clay: air comes out, and water goes in.",
+  "gas.cold": "Why? Tap one. Then tap the check mark.",
+  "gas.cold.why": "In the warm room it goes back to its old shape.",
+  "gas.soda": "What does a good scale show? Tap one. Then tap the check mark.",
+  "gas.soda.why": "The bubbles were gas, and gas has weight. It is in the room now.",
+  "gas.room": "About how heavy is the air in it? Tap one. Then tap the check mark.",
+  "gas.room.why": "50,000 liters are about 60 kilograms of air.",
+  "gas.skin": "Why do you not feel it? Tap one. Then tap the check mark.",
+  "gas.skin.why": "Your body and the air in your lungs push back just as hard.",
+  "gas.pump": "What do you feel? Tap one. Then tap the check mark.",
+  "gas.pump.why": "The same air in less room pushes harder. That is how a tire holds you up.",
+  "gas.suction": "What holds it? Tap one. Then tap the check mark.",
+  "gas.suction.why": "Pressing drove out most of the air behind it. Now the push from outside wins.",
+  "explain.cold.why": "The air outside pushes the sides in. In the warm room the bottle goes back to its old shape."
+ }
+}

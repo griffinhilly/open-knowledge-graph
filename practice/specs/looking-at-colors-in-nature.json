@@ -1,0 +1,284 @@
+{
+ "topic": "looking-at-colors-in-nature",
+ "understand": {
+  "look": "what is really there can differ from what we expect: a tree trunk may be gray or green, not brown",
+  "many": "one leaf or stone usually holds several colors and shades",
+  "changes": "the same place changes color with light, weather and time"
+ },
+ "can": {
+  "find": {
+   "claim": "transfer",
+   "does": "finds something outdoors close to a color that is held up"
+  },
+  "many": {
+   "claim": "recognize",
+   "does": "finds several colors in one natural thing"
+  },
+  "surprise": {
+   "claim": "explain",
+   "does": "compares what was expected with what is seen"
+  },
+  "change": {
+   "claim": "explain",
+   "does": "tells what changed color in one place, and what might have done it"
+  },
+  "record": {
+   "claim": "produce",
+   "does": "makes own record of colors seen"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "carry-a-color",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "color": [
+      "green",
+      "brown",
+      "gray",
+      "yellow",
+      "white"
+     ],
+     "place": [
+      "in a park or yard",
+      "on a walk along a street with trees",
+      "beside a hedge or a patch of weeds"
+     ]
+    }
+   },
+   "materials": "a scrap of cloth or paper, or a sock, in {color}",
+   "setup": "{place} | look first yourself: is there anything near this color today? if not, take another color | give child the scrap to carry",
+   "ask": "ask: can you find anything out here that is nearly this color? | hold the scrap right next to it, or up toward it if it is far away | ask: is it lighter, darker or about the same? | leave out things people made, if child likes that rule",
+   "watch": [
+    {
+     "see": "holds the scrap against things and compares",
+     "means": "uses eyes, not only the color word",
+     "next": "ask for one lighter and one darker"
+    },
+    {
+     "see": "points to a different color",
+     "means": "may have forgotten the scrap, or be showing a find",
+     "next": "enjoy the find, then hold the scrap up beside it"
+    },
+    {
+     "see": "says there is none",
+     "means": "may be right today",
+     "next": "look close to the ground, then under a leaf"
+    },
+    {
+     "see": "mixes green with brown on several days, while yellow is easy",
+     "means": "can happen while learning, and can also come from how the eyes see color",
+     "next": "ask about it at an eye check"
+    }
+   ],
+   "safety": "outdoors: hold hands near streets, stay away from water | look, do not taste: berries, mushrooms and many plants can make people ill | only touch plants you know are safe | wash hands after"
+  },
+  {
+   "id": "how-many-in-one",
+   "can": "many",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "a loose leaf from the ground",
+      "a stone, first dry, then with water on it",
+      "the trunk of a tree",
+      "a patch of ground as big as your hand"
+     ]
+    }
+   },
+   "materials": "{thing}",
+   "setup": "get close, in good light",
+   "ask": "ask: how many different colors can you find in just this one? show me where | take turns, one color each | any color you can both see counts | made-up names are welcome",
+   "watch": [
+    {
+     "see": "finds small or hidden colors",
+     "means": "looks closely",
+     "next": "look at another side, or closer still"
+    },
+    {
+     "see": "names one color and stops",
+     "means": "one word may seem enough",
+     "next": "point to one small spot: what color is just this bit?"
+    },
+    {
+     "see": "says light and dark of one color",
+     "means": "that is seeing shades",
+     "next": "ask for a name for each, such as frog green"
+    },
+    {
+     "see": "is more interested in a bug on it",
+     "means": "a good reason to look closely",
+     "next": "what colors is the bug? look, do not touch"
+    }
+   ],
+   "safety": "outdoors: hold hands near streets, stay away from water | look, do not taste: berries, mushrooms and many plants can make people ill | only touch plants you know are safe | wash hands after | small stones: choking risk under 3 or if child mouths things | ground: check first for glass and dog mess | soil near old painted walls or busy roads can hold lead: look, do not dig | leaves: only from plants you know, fallen and dead ones too; poison ivy and its relatives can give a rash even when dead | tree trunk: no climbing plant on it"
+  },
+  {
+   "id": "guess-then-look",
+   "can": "surprise",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "the sky",
+      "may": "can be gray, white, blue or pink, and is often paler near the bottom"
+     },
+     {
+      "thing": "the trunk of the nearest tree",
+      "may": "often gray or greenish, not plain brown"
+     },
+     {
+      "thing": "a leaf on the nearest plant",
+      "may": "often more than one green; some plants have red, purple, yellow or striped leaves"
+     },
+     {
+      "thing": "the water in a puddle",
+      "may": "shows the colors of the sky and things around it, or of the mud below"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "in daylight | start indoors, where you cannot see out | think of {thing}",
+   "ask": "no puddle today: choose another thing | ask: what color do you think {thing} is right now? | then go and look for as long as you like | ask: what color is it really? any other colors? | adult note: {may}",
+   "watch": [
+    {
+     "see": "says it is different from the guess",
+     "means": "trusts eyes over the usual answer",
+     "next": "ask: could it be another color on another day?"
+    },
+    {
+     "see": "says the usual color without really looking",
+     "means": "many people do | pictures often show it that way",
+     "next": "hold something of that color up beside it and compare"
+    },
+    {
+     "see": "the guess was right",
+     "means": "today it matched",
+     "next": "look for one part that is another color"
+    },
+    {
+     "see": "says it has no color",
+     "means": "may mean gray, clear or pale | a fair thing to say",
+     "next": "hold something white beside it: the same or different?"
+    }
+   ],
+   "safety": "outdoors: hold hands near streets, stay away from ponds, streams and pools | puddle: a shallow one off the road, hold hands, look only | look, do not taste: berries, mushrooms and many plants can make people ill | only touch plants you know are safe | wash hands after | never look straight at the sun"
+  },
+  {
+   "id": "same-place-twice",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "view": [
+      "the sky above one roof",
+      "a tree or a bush",
+      "a patch of ground or a wall outside"
+     ],
+     "when": [
+      "later the same day",
+      "after rain",
+      "close to sunset"
+     ]
+    }
+   },
+   "materials": "white paper and a few crayons",
+   "setup": "choose one thing you can see from home: {view} | child rubs a patch of its color on paper; for white, draw a ring and leave it empty | come back {when} and add a second patch beside it",
+   "ask": "look out with the room light off, or from the doorstep | ask: what is different from last time? | ask: what might have changed it? | ideas for you: light, clouds, wet or dry, time of day, leaves or flowers | if nothing changed, that is a finding too",
+   "watch": [
+    {
+     "see": "uses the first patch to compare",
+     "means": "relies on the record, not only memory",
+     "next": "add a third patch another day"
+    },
+    {
+     "see": "gives a reason, such as it rained",
+     "means": "links a change to a cause",
+     "next": "ask: how could we check?"
+    },
+    {
+     "see": "says it is the same when it looks different to you",
+     "means": "the change may be small, or child sees it another way",
+     "next": "point to one spot on the paper and one outside"
+    },
+    {
+     "see": "would rather draw the whole thing",
+     "means": "has found a better use for the paper",
+     "next": "let it lead"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | windows: closed or guarded, no climbing to see out, blind cords out of reach | never look straight at the sun"
+  },
+  {
+   "id": "color-collection",
+   "can": "record",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "way": [
+      "paper and crayons",
+      "a strip of cardboard with a line of glue, for loose leaves and bits of grass",
+      "a clear patch of ground, to lay out loose leaves and sticks in a row"
+     ]
+    }
+   },
+   "materials": "{way}",
+   "setup": "after a walk, or while sitting outside",
+   "ask": "say: let us keep some of the colors we saw | child chooses which ones and where they go | one open question: which one do you want to remember?",
+   "watch": [
+    {
+     "see": "puts colors in an order or in groups",
+     "means": "has own idea of what goes together",
+     "next": "ask child to tell you about it"
+    },
+    {
+     "see": "with crayons: layers two to get closer to a color",
+     "means": "is looking and adjusting",
+     "next": "say what you see: it changed when you added that one"
+    },
+    {
+     "see": "with crayons: uses colors that were not there",
+     "means": "the picture belongs to child",
+     "next": "enjoy it"
+    },
+    {
+     "see": "wants to bring everything home",
+     "means": "hard to choose",
+     "next": "pick a few loose things; leave the rest for the animals"
+    }
+   ],
+   "safety": "outdoors: hold hands near streets, stay away from water | look, do not taste: berries, mushrooms and many plants can make people ill | only touch plants you know are safe | wash hands after | crayon bits and small finds: choking risk under 3 or if child mouths things | leaves: only from plants you know, fallen and dead ones too; poison ivy and its relatives can give a rash even when dead | ground: check first for glass and dog mess | soil near old painted walls or busy roads can hold lead: choose another place | glue: washable, child-safe, not for eating"
+  }
+ ],
+ "left_out": {
+  "leaves are green, true or false": "depends on the plant and the time of year",
+  "naming plants": "not the skill here",
+  "matching a color exactly with paint": "covered by mixing colors",
+  "screen tasks": "screens shift shades; the looking has to happen outdoors"
+ }
+}

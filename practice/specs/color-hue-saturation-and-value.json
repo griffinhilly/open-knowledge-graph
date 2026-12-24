@@ -1,0 +1,463 @@
+{
+ "topic": "color-hue-saturation-and-value",
+ "understand": {
+  "three": "hue: which color it is, its place on the wheel; saturation: how vivid or how grayish; value: how light or dark",
+  "apart": "you can ask about each one alone: a dull pale green and a vivid dark green share a hue",
+  "mixing": "with real paint one step often changes two things: white makes a color lighter and also less vivid",
+  "gray": "plain gray has a value and no hue"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells which of the three has changed"
+  },
+  "scale": {
+   "claim": "produce",
+   "does": "puts mixes in order from vivid to gray, or from light to dark"
+  },
+  "steer": {
+   "claim": "explain",
+   "does": "changes a paint in one way at a time and says what else moved"
+  },
+  "tell": {
+   "claim": "transfer",
+   "does": "describes a color so well with the three words that somebody finds it"
+  }
+ },
+ "errors": {
+  "takes-dull-for-dark": {
+   "looks": "mixes up dull and dark, or vivid and light",
+   "suggests": "one word, bright, is used for both",
+   "next": "lay a dull light color beside a vivid dark one | ask of each: how gray? how dark?"
+  },
+  "goes-by-the-name": {
+   "looks": "says the hue changed when it did not",
+   "suggests": "a new name such as navy sounds like a new hue, though it is still blue",
+   "next": "ask: where on the wheel was it, and where is it now?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the question the other way round",
+   "next": "ask: which one is at the very start?"
+  },
+  "swaps-two-steps": {
+   "looks": "has one or two steps out of place",
+   "suggests": "may know the two ends but not the middle",
+   "next": "ask: which two are hardest to tell apart? what is different about them?"
+  },
+  "misses-the-new-hue": {
+   "looks": "the hue moved, but calls it saturation or value",
+   "suggests": "may look at strong, pale or dark words, or may be guessing",
+   "next": "ask: where on the wheel was it, and where is it now? point to both"
+  }
+ },
+ "lines": {
+  "what-changed": "only one thing has changed: hue, saturation or value?",
+  "what-changed.hue": "it moved to another place on the wheel; how vivid and how dark stayed the same",
+  "what-changed.sat": "same place on the wheel, same lightness; it became more grayish or more vivid",
+  "what-changed.val": "only light and dark changed",
+  "what-changed.gray": "black, white and gray have no hue; between them only the value can change",
+  "fade-red": "from the most vivid red to no color at all",
+  "fade-red.why": "more gray in the mix means less saturation; plain gray has none",
+  "deep-blue": "from the lightest to the darkest",
+  "deep-blue.why": "white makes a paint lighter, black makes it darker",
+  "what-changed.gone": "no color is left, so its strength went down to nothing; light and dark stayed"
+ },
+ "tasks": [
+  {
+   "id": "what-has-changed",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "what-changed",
+    "groups": {
+     "hue": "Hue",
+     "sat": "Saturation",
+     "val": "Value"
+    },
+    "items": [
+     {
+      "t": "Vivid red became red-violet, just as vivid and dark.",
+      "g": "hue",
+      "e": {
+       "sat": "misses-the-new-hue",
+       "val": "misses-the-new-hue"
+      }
+     },
+     {
+      "t": "Dull green became dull blue, no lighter and no darker.",
+      "g": "hue",
+      "e": {
+       "sat": "misses-the-new-hue",
+       "val": "misses-the-new-hue"
+      }
+     },
+     {
+      "t": "Pale yellow became an equally pale green.",
+      "g": "hue",
+      "e": {
+       "sat": "misses-the-new-hue",
+       "val": "misses-the-new-hue"
+      }
+     },
+     {
+      "t": "Dark red became an equally dark purple.",
+      "g": "hue",
+      "e": {
+       "sat": "misses-the-new-hue",
+       "val": "misses-the-new-hue"
+      }
+     },
+     {
+      "t": "It moved one step round the color wheel, nothing more.",
+      "g": "hue",
+      "e": {
+       "sat": "misses-the-new-hue",
+       "val": "misses-the-new-hue"
+      }
+     },
+     {
+      "t": "Vivid yellow became yellow-green, just as vivid and light.",
+      "g": "hue",
+      "e": {
+       "sat": "misses-the-new-hue",
+       "val": "misses-the-new-hue"
+      }
+     },
+     {
+      "t": "Blue-green became blue, just as strong and dark.",
+      "g": "hue",
+      "e": {
+       "sat": "misses-the-new-hue",
+       "val": "misses-the-new-hue"
+      }
+     },
+     {
+      "t": "A soft violet became an equally soft blue.",
+      "g": "hue",
+      "e": {
+       "sat": "misses-the-new-hue",
+       "val": "misses-the-new-hue"
+      }
+     },
+     {
+      "t": "Vivid red became grayish red, just as light.",
+      "g": "sat",
+      "e": {
+       "hue": "goes-by-the-name",
+       "val": "takes-dull-for-dark"
+      }
+     },
+     {
+      "t": "A dusty blue became a strong blue, no darker.",
+      "g": "sat",
+      "e": {
+       "hue": "goes-by-the-name",
+       "val": "takes-dull-for-dark"
+      }
+     },
+     {
+      "t": "A gray just as dark was mixed into the orange.",
+      "g": "sat",
+      "e": {
+       "hue": "goes-by-the-name",
+       "val": "takes-dull-for-dark"
+      }
+     },
+     {
+      "t": "Neon green became dull green of the same lightness.",
+      "g": "sat",
+      "e": {
+       "hue": "goes-by-the-name",
+       "val": "takes-dull-for-dark"
+      }
+     },
+     {
+      "t": "A grayish violet lost its gray, but stayed as dark.",
+      "g": "sat",
+      "e": {
+       "hue": "goes-by-the-name",
+       "val": "takes-dull-for-dark"
+      }
+     },
+     {
+      "t": "The photo lost all its color. Light and dark stayed.",
+      "g": "sat",
+      "e": {
+       "hue": "goes-by-the-name",
+       "val": "takes-dull-for-dark"
+      },
+      "w": "gone"
+     },
+     {
+      "t": "The orange got quieter. Its black-and-white copy looks the same.",
+      "g": "sat",
+      "e": {
+       "hue": "goes-by-the-name",
+       "val": "takes-dull-for-dark"
+      }
+     },
+     {
+      "t": "A faded green sock was dyed strong green, no darker.",
+      "g": "sat",
+      "e": {
+       "hue": "goes-by-the-name",
+       "val": "takes-dull-for-dark"
+      }
+     },
+     {
+      "t": "The same green, just as vivid, but darker.",
+      "g": "val",
+      "e": {
+       "hue": "goes-by-the-name",
+       "sat": "takes-dull-for-dark"
+      }
+     },
+     {
+      "t": "A dark gray became a light gray.",
+      "g": "val",
+      "e": {
+       "hue": "goes-by-the-name",
+       "sat": "takes-dull-for-dark"
+      },
+      "w": "gray"
+     },
+     {
+      "t": "A black line became a gray line.",
+      "g": "val",
+      "e": {
+       "hue": "goes-by-the-name",
+       "sat": "takes-dull-for-dark"
+      },
+      "w": "gray"
+     },
+     {
+      "t": "A black-and-white photo was printed darker.",
+      "g": "val",
+      "e": {
+       "hue": "goes-by-the-name",
+       "sat": "takes-dull-for-dark"
+      },
+      "w": "gray"
+     },
+     {
+      "t": "The same blue, as strong as before, but lighter.",
+      "g": "val",
+      "e": {
+       "hue": "goes-by-the-name",
+       "sat": "takes-dull-for-dark"
+      }
+     },
+     {
+      "t": "Same strength, same hue, but its gray copy got darker.",
+      "g": "val",
+      "e": {
+       "hue": "goes-by-the-name",
+       "sat": "takes-dull-for-dark"
+      }
+     },
+     {
+      "t": "White paint became gray paint.",
+      "g": "val",
+      "e": {
+       "hue": "goes-by-the-name",
+       "sat": "takes-dull-for-dark"
+      },
+      "w": "gray"
+     },
+     {
+      "t": "The same violet, no duller, but closer to black.",
+      "g": "val",
+      "e": {
+       "hue": "goes-by-the-name",
+       "sat": "takes-dull-for-dark"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "from-end-to-end",
+   "can": "scale",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "fade-red",
+      "steps": [
+       "Pure red paint",
+       "Red with a little gray",
+       "Red and gray, half and half",
+       "Gray with a little red",
+       "Plain gray"
+      ]
+     },
+     {
+      "id": "deep-blue",
+      "steps": [
+       "White with one drop of blue",
+       "White and blue, half and half",
+       "Plain blue paint",
+       "Blue with a little black",
+       "Black with one drop of blue"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-thing-at-a-time",
+   "can": "steer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "red",
+      "hue": "a little yellow",
+      "dull": "a very little green",
+      "goes": "orange",
+      "light": "add white: it gets lighter"
+     },
+     {
+      "c": "blue",
+      "hue": "a little green",
+      "dull": "a very little orange",
+      "goes": "blue-green",
+      "light": "add white: it gets lighter"
+     },
+     {
+      "c": "yellow",
+      "hue": "a very little red",
+      "dull": "a tiny touch of violet",
+      "goes": "orange",
+      "light": "add white: only a little lighter, because yellow is very light already"
+     },
+     {
+      "c": "green",
+      "hue": "a little yellow",
+      "dull": "a very little red",
+      "goes": "yellow-green",
+      "light": "add white: it gets lighter"
+     }
+    ]
+   },
+   "materials": "washable paint: {c}, white, and the paints named below | a white plate or thick white paper | brushes | water to rinse",
+   "setup": "four small puddles of {c}, the same size, in a row | leave the first as it is",
+   "ask": "say: make three new ones. in each, try to change only one thing | hue: add {hue}, it moves toward {goes} | saturation: add {dull}, it gets duller | value: {light} | after each ask: what changed? did anything else change too? | usual finding: white also makes it less vivid, and the dull one often gets a bit darker; with paint it is hard to change just one",
+   "watch": [
+    {
+     "see": "says that two things moved at once",
+     "means": "sees the three apart from each other",
+     "next": "ask: what could you add to bring one of them back?"
+    },
+    {
+     "see": "calls the dull one dark",
+     "means": "the two often come together",
+     "next": "hold the dull one and the first one side by side with nearly shut eyes: is one really darker?"
+    },
+    {
+     "see": "one puddle turns to mud",
+     "means": "too much of the second color",
+     "next": "start a new puddle; touch the paint with only the tip of the brush"
+    },
+    {
+     "see": "the change cannot be seen",
+     "means": "too little was added, or paints differ",
+     "next": "add one more dab, then compare again"
+    },
+    {
+     "see": "mixes up the same colors again and again, such as red and green",
+     "means": "some people see these colors differently; that is not a mistake",
+     "next": "name the colors aloud, go by lighter and darker | ask about an eye check at the next visit"
+    }
+   ],
+   "safety": "washable, child-safe paint, not for eating | wash hands after | wipe up spills"
+  },
+  {
+   "id": "find-my-color",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "the bookshelf",
+      "thing": "the back of a book"
+     },
+     {
+      "place": "the clothes on a shelf or a line",
+      "thing": "one piece of clothing"
+     },
+     {
+      "place": "the food boxes and cans in the kitchen",
+      "thing": "one patch of color on a box"
+     },
+     {
+      "place": "the view from the window",
+      "thing": "one thing out there"
+     }
+    ]
+   },
+   "materials": "{place}",
+   "setup": "your child secretly picks {thing} | you do not know which",
+   "ask": "your child describes only the color, never the thing: hue first, then how vivid or grayish, then how light or dark | you point at what you think it is | then swap: you describe, your child finds | ask: which of the three words helped most here?",
+   "watch": [
+    {
+     "see": "gives all three, and you find it",
+     "means": "uses the three as three different clues",
+     "next": "pick two things with the same hue: which word tells them apart now?"
+    },
+    {
+     "see": "says only a name such as blue",
+     "means": "that is the hue; two clues are missing",
+     "next": "ask: a strong blue or a grayish one? light or dark?"
+    },
+    {
+     "see": "uses a comparison, such as like wet sand",
+     "means": "a good clue in its own words",
+     "next": "ask: and what would the three words be?"
+    },
+    {
+     "see": "you point at the wrong one",
+     "means": "the clue fits both, or the light plays a trick",
+     "next": "hold the two side by side if you can and find the word that was missing"
+    },
+    {
+     "see": "mixes up the same colors again and again, such as red and green",
+     "means": "some people see these colors differently; that is not a mistake",
+     "next": "name the colors aloud, go by lighter and darker | ask about an eye check at the next visit"
+    }
+   ],
+   "safety": "window: closed or guarded, no climbing | cans and glass: leave them on the shelf, only point"
+  }
+ ],
+ "left_out": {
+  "which dimension matters most": "value is often called the most important; that is a view, and value-and-tone tests it",
+  "screen sliders": "in many programs a yellow and a blue at the same setting are not equally light to the eye; so the word value means something else there",
+  "mixing a dull color two ways": "covered by color-mixing"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/formal_analysis.html",
+  "https://www.staff.uni-mainz.de/oberfeld/downloads/Wilms-Oberfeld2018_Article_ColorAndEmotionEffectsOfHueSat.pdf",
+  "https://en.wikipedia.org/wiki/HSL_and_HSV (summary only)"
+ ]
+}

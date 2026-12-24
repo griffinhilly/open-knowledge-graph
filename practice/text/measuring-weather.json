@@ -1,0 +1,145 @@
+{
+ "title": "Measuring the weather",
+ "intro": "Your child is learning what each weather tool measures, and that readings can be compared only when they are taken in the same place, at the same time, in the same way.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two names that belong together.",
+   "next": "Say both names and what is different about them. Then play again."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or may have tapped too fast.",
+   "next": "Read the clue again, and look the word up in the lesson together."
+  },
+  "wrong-kind-of-number": {
+   "means": "Your child may not know this unit yet.",
+   "next": "Ask, \"Which word helps you: degrees, millimeters, an hour, or a direction such as south?\""
+  },
+  "gives-where-it-goes": {
+   "means": "Your child may be giving the side the wind blows to. It is the most common slip, since we see where things fly.",
+   "next": "Face the wind so you feel it on your nose. Say, \"You are looking at where it comes from.\""
+  },
+  "wrong-side": {
+   "means": "Your child may be unsure of north, south, east and west.",
+   "next": "Draw the four sides on paper and move a finger the way the wind blows."
+  }
+ },
+ "tasks": {
+  "which-tool": {
+   "title": "Which tool",
+   "about": "This checks whether your child links each weather tool to what it does."
+  },
+  "what-was-measured": {
+   "title": "What was measured",
+   "about": "This checks whether your child can tell from a reading what was measured."
+  },
+  "where-is-it-from": {
+   "title": "Where the wind is from",
+   "about": "This checks whether your child can work out which direction a wind comes from."
+  },
+  "your-own-rain-gauge": {
+   "title": "Your own rain gauge",
+   "materials": "You need {jar}, a ruler and tape.",
+   "setup": "Tape the ruler outside, 0 level with the inside of the flat bottom. Set the gauge in the open, away from walls and trees. So it cannot tip, {hold}.",
+   "say": "After rain, or once a day at the same time, read it with your eyes level with the water. Write the number and date, then empty it. Ask, \"How deep would it stand on flat ground if none soaked in or ran off?\" As deep as in the gauge. Ask, \"Would a jar twice as wide show more?\" Guess, then try. About the same depth: it catches more but spreads it wider.",
+   "watch": [
+    {
+     "see": "Says the depth is about the same, and why.",
+     "means": "Your child may understand why rain is measured as a depth.",
+     "next": "Ask, \"Would a bottle with a narrow neck and wide belly be fair? Why not?\""
+    },
+    {
+     "see": "Says the wide one must show more.",
+     "means": "It does hold more water.",
+     "next": "Pour the wide one's water into the narrow one and look. There is more water, but it was not deeper."
+    },
+    {
+     "see": "Reads from above, or counts from the edge of the ruler.",
+     "means": "This is a normal slip.",
+     "next": "Ask, \"Where is 0 on the ruler?\" Come down until the water looks like a line."
+    },
+    {
+     "see": "Sees no rain for days.",
+     "means": "0 is a reading too.",
+     "next": "Write 0. Use a watering can only to practice reading."
+    }
+   ],
+   "safety": "Use plastic, not glass. You do not need to cut anything. If a bottle must be cut, an adult does it and tapes the edge. Empty it after each reading, because standing water draws mosquitoes and small children can drown in very little water. Do not go outdoors in a thunderstorm, and wait until 30 minutes after the last thunder. The water is not for drinking."
+  },
+  "sun-spot-shade-spot": {
+   "title": "Sun spot, shade spot",
+   "materials": "An outdoor thermometer, not one for fever, and paper and pencil.",
+   "setup": "Choose two spots close together, one {a} and one {b}.",
+   "say": "Ask, \"Will the number be the same? Which one tells how warm the air is?\" Leave the thermometer ten minutes in each spot and read it. Usually {result}. Ask, \"Which would go in a weather report?\" The shady, airy one, away from walls and warm ground. In the sun the thermometer itself heats up.",
+   "watch": [
+    {
+     "see": "Says the sun warmed the thermometer, not only the air.",
+     "means": "Your child may know why the shade is used.",
+     "next": "Ask, \"Where would you put a weather station at school?\""
+    },
+    {
+     "see": "Says the air is hotter in the sun.",
+     "means": "This is partly true close to warm ground.",
+     "next": "Hold the thermometer in your own shadow in the same sunny spot. See what happens after some minutes."
+    },
+    {
+     "see": "Reads it at once.",
+     "means": "It needs time.",
+     "next": "Ask, \"Is the number still moving?\" Wait until it stops."
+    },
+    {
+     "see": "Finds no difference.",
+     "means": "Cloud, wind or a short wait may be why.",
+     "next": "Try again on a clear day."
+    }
+   ],
+   "safety": "Use a thermometer without mercury. A broken glass one is a job for an adult. Nobody touches metal or pavement that lies in the sun, not even to test it: it can burn. Wear shoes. You lay the thermometer on warm ground, and take it off when it nears its top mark. Wear a sun hat and rest in shade in strong heat. Read with the sun behind you and never look at it."
+  },
+  "does-a-fan-cool-a-thermometer": {
+   "title": "Does a fan cool it",
+   "materials": "A dry room thermometer that has been in the room for an hour, and {fan}.",
+   "setup": "Read the thermometer and write down the number.",
+   "say": "Ask, \"Will the number go up, go down or stay? What will your hand feel?\" Then {do}. Next, {time}. Read again and feel with a dry hand. Usually the number stays nearly the same and the hand feels cooler. Ask, \"How can both be true?\" Moving air takes warmth from warm skin. The thermometer is already as warm as the air.",
+   "watch": [
+    {
+     "see": "Says the warm skin loses warmth, and the thermometer does not.",
+     "means": "Your child has a hard idea.",
+     "next": "Ask, \"So what does a weather report mean by 'feels like'?\""
+    },
+    {
+     "see": "Expects the number to drop, and is surprised.",
+     "means": "So are most grown-ups.",
+     "next": "Do it again to be sure, then ask, \"What is a fan good for, then?\""
+    },
+    {
+     "see": "The number does change a little.",
+     "means": "Sun, a warm motor or a hand on the thermometer may be why.",
+     "next": "Keep hands off and try again."
+    },
+    {
+     "see": "Thinks the thermometer is broken.",
+     "means": "That is a fair thing to suspect.",
+     "next": "Hold the tip between two fingers for a minute and ask, \"Does it still go up?\""
+    }
+   ],
+   "safety": "A parent switches on an electric fan. Keep fingers, hair and sleeves away from the blades, and no water near it. Use a thermometer without mercury."
+  }
+ },
+ "lines": {
+  "which-tool": "Which tool fits the clue? Tap one. Then tap the check mark.",
+  "which-tool.why": "Each tool measures one thing.",
+  "what-was-measured": "What does this reading tell us? Tap one. Then tap the check mark.",
+  "what-was-measured.temp": "Degrees tell how warm the air is.",
+  "what-was-measured.rain": "A depth in millimeters or inches tells how much rain fell.",
+  "what-was-measured.speed": "A distance in one hour tells how fast the wind blows.",
+  "what-was-measured.way": "A direction tells where the wind comes from, such as southwest.",
+  "wind-from": "Where does the wind come from? Tap one. Then tap the check mark.",
+  "wind-from.north": "It comes from the north. It blows toward the south. It is a north wind.",
+  "wind-from.south": "It comes from the south. It blows toward the north. It is a south wind.",
+  "wind-from.east": "It comes from the east. It blows toward the west. It is an east wind.",
+  "wind-from.west": "It comes from the west. It blows toward the east. It is a west wind."
+ },
+ "words": {
+  "It catches rain and shows how deep it is.": "It catches water from clouds and shows its depth.",
+  "Its arrow shows where the wind comes from.": "Its arrow shows where moving air comes from."
+ }
+}

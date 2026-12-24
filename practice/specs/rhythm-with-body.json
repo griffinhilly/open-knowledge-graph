@@ -1,0 +1,336 @@
+{
+ "topic": "rhythm-with-body",
+ "understand": {
+  "what": "a body can make rhythm: clap, pat, stamp, tap, rub, click the tongue",
+  "two": "a beat is even, like steps; a pattern has its own order, such as pat, pat, clap",
+  "slow": "keeping together and copying take practice; a partner at child's own speed makes it easier",
+  "snap": "snapping fingers is hard for small hands and not needed"
+ },
+ "can": {
+  "find": {
+   "claim": "produce",
+   "does": "finds different sounds own body can make"
+  },
+  "copy": {
+   "claim": "produce",
+   "does": "copies a short pattern after it has stopped"
+  },
+  "inside": {
+   "claim": "produce",
+   "does": "keeps the beat going through silent beats"
+  },
+  "parts": {
+   "claim": "produce",
+   "does": "keeps own part while a partner does another"
+  },
+  "read": {
+   "claim": "transfer",
+   "does": "plays a row of things that stand for body sounds, and makes one"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "body-shop",
+   "can": "find",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "part": [
+      "only your hands",
+      "only your feet, while you sit",
+      "only your mouth, with no words",
+      "your hands on your legs"
+     ],
+     "more": [
+      "the quietest one you can find",
+      "one that is short and one that goes on",
+      "one nobody at home has thought of"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "sit on the floor or on chairs that do not roll",
+   "ask": "say: what sounds can we make with {part}? | child finds one, you copy it | then you find one, child may copy | go on until you have three or more | then: can you find {more}?",
+   "watch": [
+    {
+     "see": "finds several",
+     "means": "explores what the body can do",
+     "next": "put two of them in a row"
+    },
+    {
+     "see": "makes one sound again and again",
+     "means": "likes it, or it is becoming a rhythm",
+     "next": "join in with it"
+    },
+    {
+     "see": "says: I cannot snap",
+     "means": "snapping is hard | many grown-ups cannot",
+     "next": "rub the finger and thumb together; that has a sound too"
+    },
+    {
+     "see": "watches you",
+     "means": "collects ideas",
+     "next": "do two, slowly, and wait"
+    }
+   ],
+   "safety": "gentle pats, not on the head, ears or neck, not on other people unless they say yes | feet: soft shoes or bare on a clean floor"
+  },
+  {
+   "id": "my-turn-your-turn",
+   "can": "copy",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pattern": "pat, pat",
+      "easier": "one pat",
+      "harder": "pat, pat, pat"
+     },
+     {
+      "pattern": "pat, clap",
+      "easier": "pat, pat",
+      "harder": "pat, clap, pat"
+     },
+     {
+      "pattern": "clap, clap, stamp",
+      "easier": "clap, stamp",
+      "harder": "clap, clap, stamp, stamp"
+     },
+     {
+      "pattern": "pat, pat, clap",
+      "easier": "pat, clap",
+      "harder": "pat, pat, clap, clap"
+     },
+     {
+      "pattern": "one slow clap, then two quick claps",
+      "easier": "clap, clap",
+      "harder": "two quick claps, one slow clap, two quick claps"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "sit facing each other, low enough that both feet reach the floor; for stamping, stand if that is easier | pat = both hands on own knees",
+   "ask": "say: my turn | do: {pattern} | stop, put your hands down | say: your turn, and open a hand toward child | wait | do it three times before you change it | then child makes one and you copy",
+   "watch": [
+    {
+     "see": "does it after you, same sounds, same number",
+     "means": "holds a short pattern in mind",
+     "next": "try: {harder}"
+    },
+    {
+     "see": "plays at the same time as you",
+     "means": "joining in comes before taking turns",
+     "next": "whisper: listen first; hold up a flat hand until you have finished"
+    },
+    {
+     "see": "goes on and on",
+     "means": "the start is there, the end is not clear yet",
+     "next": "say the sounds as you do them and close your hands at the end"
+    },
+    {
+     "see": "right number, other sounds, or right sounds, other number, or both right but not the slow and quick",
+     "means": "has kept part of it",
+     "next": "say it aloud with the moves; or go to: {easier}"
+    },
+    {
+     "see": "makes up another one",
+     "means": "wants to lead",
+     "next": "copy child's; then yours again"
+    }
+   ],
+   "safety": "soft floor or shoes for stamping, no hard stamping with bare heels"
+  },
+  {
+   "id": "the-beat-goes-inside",
+   "can": "inside",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "loud": [
+      "pat your knees",
+      "clap",
+      "tap the floor with a flat hand"
+     ],
+     "word": [
+      "\"here\"",
+      "\"boom\"",
+      "a number, one to four"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "sit facing each other | go at a comfortable walking speed",
+   "ask": "together {loud} four times, saying {word} on each | then four times in the air, no sound, same speed, only lips move | then four with sound again | go round three or four times | then you stop moving in the silent part: does child come back in about when you do? | close is close enough",
+   "watch": [
+    {
+     "see": "comes back in with you",
+     "means": "keeps the beat going without hearing it",
+     "next": "make the silent part longer, or child leads"
+    },
+    {
+     "see": "goes on with sound in the silent part",
+     "means": "stopping the sound and not the beat is hard",
+     "next": "make big slow air pats together; whisper in the silent part"
+    },
+    {
+     "see": "comes back early",
+     "means": "silence feels long | usual",
+     "next": "do two loud and two silent"
+    },
+    {
+     "see": "waits for your hands",
+     "means": "uses the eyes too",
+     "next": "fine; now try it side by side"
+    },
+    {
+     "see": "stops",
+     "means": "too much at once",
+     "next": "only pat together, at child's speed"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-jobs",
+   "can": "parts",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mine": "pat your knees, slow and even",
+      "yours": "one clap each time I pat",
+      "easy": "both pat, then one of you changes to clapping"
+     },
+     {
+      "mine": "stamp one foot, slow and even",
+      "yours": "say \"soup\" each time I stamp",
+      "easy": "both stamp and both say it"
+     },
+     {
+      "mine": "pat your knees, slow and even",
+      "yours": "rub your hands together all the time",
+      "easy": "both rub, then you begin to pat"
+     },
+     {
+      "mine": "pat your knees, slow and even",
+      "yours": "one clap in the gap after each pat",
+      "easy": "one says \"me\", the other says \"you\", taking turns, with no hands"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "sit side by side, low enough that both feet reach the floor | your job: {mine} | adult starts and keeps going",
+   "ask": "say: I keep mine going; your job is: {yours} | wait until child is ready to come in | about ten rounds | then change jobs",
+   "watch": [
+    {
+     "see": "keeps own part for a while",
+     "means": "can hold a part next to another",
+     "next": "change jobs, or look away from each other"
+    },
+    {
+     "see": "slides over to your part",
+     "means": "the other part pulls | common for grown-ups too",
+     "next": "make it easier: {easy}"
+    },
+    {
+     "see": "speeds up",
+     "means": "excited, or the gaps feel long",
+     "next": "you follow child's speed first, then slow down together"
+    },
+    {
+     "see": "stops to listen to you",
+     "means": "hearing how it fits comes first",
+     "next": "go on softly; child comes in when ready"
+    }
+   ],
+   "safety": "clear floor | stamp softly"
+  },
+  {
+   "id": "play-the-socks",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "row": "sock, spoon",
+      "plays": "stamp, clap"
+     },
+     {
+      "row": "spoon, spoon, sock",
+      "plays": "clap, clap, stamp"
+     },
+     {
+      "row": "sock, spoon, sock",
+      "plays": "stamp, clap, stamp"
+     },
+     {
+      "row": "sock, sock, spoon, spoon",
+      "plays": "stamp, stamp, clap, clap"
+     }
+    ]
+   },
+   "materials": "three socks | three spoons | a sheet of paper for a rest",
+   "setup": "agree: a sock means stamp, a spoon means clap | try each a few times | side by side, so the row looks the same to both; sit low with both feet on the floor, or stand; row in front, not underfoot | lay in a row, with spaces: {row}",
+   "ask": "say: this is our music; play it from this end | point to the left end | child plays it, you may touch each thing in turn | answer: {plays} | then child lays a new row and you play it just as it lies",
+   "watch": [
+    {
+     "see": "plays one sound for each thing, in order",
+     "means": "reads the row as music",
+     "next": "lay a sheet of paper in the row: it means a rest"
+    },
+    {
+     "see": "claps for everything",
+     "means": "the meaning of the sock slipped away",
+     "next": "play only the socks, then only the spoons, then both"
+    },
+    {
+     "see": "starts from the other end",
+     "means": "no rule says which end, until you agree on one",
+     "next": "put a toy at the starting end"
+    },
+    {
+     "see": "lays a very long row",
+     "means": "likes making",
+     "next": "play it all, or as far as you can; ask child to help"
+    },
+    {
+     "see": "plays with the socks and spoons",
+     "means": "fine for today",
+     "next": "sit by; use them as sticks on a cushion"
+    }
+   ],
+   "safety": "spoons are for laying out, not for running with | stamp softly, not on the row"
+  }
+ ],
+ "left_out": {
+  "rocking and marching together to a song": "moving-to-music has it",
+  "clap with a gap": "sound-and-silence has it",
+  "making and continuing a taking-turns pattern": "ab-repeating-patterns and simple-ab-patterns have it",
+  "pass mark for keeping a beat": "none is known for this age",
+  "screen task": "children keep a beat better with a person than with a machine"
+ }
+}

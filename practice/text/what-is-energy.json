@@ -1,0 +1,164 @@
+{
+ "title": "What is energy",
+ "intro": "Your child is learning that energy is what it takes to make something move, warm up, light up or change. It is never used up, but it spreads out and is then hard to use.",
+ "errors": {
+  "mixes-the-stores": {
+   "means": "The four kinds are new, and some things have more than one.",
+   "next": "Ask, \"What would you have to do to let the energy out: drop it, let go, burn or eat it, or stop it?\""
+  },
+  "energy-is-gone": {
+   "means": "People say every day that energy is used up, so your child may too.",
+   "next": "Feel for warmth and listen for sound. That is where much of it is."
+  },
+  "energy-is-stuff": {
+   "means": "Food and batteries can be held in the hand, so energy may seem to be a stuff.",
+   "next": "Ask, \"Is a wound-up toy heavier in any way you can see?\""
+  },
+  "energy-from-nothing": {
+   "means": "The source is out of sight.",
+   "next": "Ask, \"What had it just before?\""
+  },
+  "only-living-have-it": {
+   "means": "We say \"I am full of energy\", so your child may think of living things only.",
+   "next": "Ask, \"Could a rock on a cliff do something?\""
+  },
+  "energy-is-force": {
+   "means": "Both make things happen, so your child may mix them up.",
+   "next": "Say, \"A force is a push right now. Energy is what can be stored.\""
+  }
+ },
+ "tasks": {
+  "where-is-the-energy": {
+   "title": "Where is the energy",
+   "about": "Your child says where the energy is."
+  },
+  "where-does-it-go": {
+   "title": "Where does it go",
+   "about": "Your child says where energy goes when something slows, stops or goes dark."
+  },
+  "higher-start": {
+   "title": "A higher start",
+   "materials": "A board or big stiff book as a ramp, a stack of books, a toy car or small ball, a paper cup or light box it fits into, and a ruler.",
+   "setup": "Rest the ramp on {low} for low, and on twice as many books for high. Lay the cup on its side at the foot, open end toward the ramp. Use {first}.",
+   "say": "\"Let go at the top, do not push. How far will the cup slide?\" Try three times each and write how far. Usually the higher start pushes it farther. \"Where was the energy before you let go? Who put it there? Where is it when the cup stands still?\" (Stored in being high up, since you lifted it, then motion, then warmth.)",
+   "watch": [
+    {
+     "see": "Says, \"I lifted it, so I put the energy in.\"",
+     "means": "Your child follows energy past the toy to a person.",
+     "next": "Ask, \"And where did you get it?\" From food."
+    },
+    {
+     "see": "Says higher is faster.",
+     "means": "That is right, and one step short.",
+     "next": "Ask, \"What did it have more of, up there?\""
+    },
+    {
+     "see": "Says the energy is gone when it stops.",
+     "means": "That is the usual way of saying it.",
+     "next": "Rub the floor quickly with a finger. Ask, \"What do you feel?\""
+    },
+    {
+     "see": "The cup falls over or the car misses.",
+     "means": "The ramp is too steep or the cup too light.",
+     "next": "Use a lower ramp, or a heavier cup with a coin taped in."
+    }
+   ],
+   "safety": "A small ball or coin is a choking risk for a child under 3 or one who mouths things. Make a stack that cannot topple, and pick up the car after."
+  },
+  "never-higher": {
+   "title": "Never higher",
+   "materials": "A rubber ball or tennis ball, {floor}, and a wall with paper tape strips, or a helper's hand as a marker.",
+   "setup": "Mark a height on the wall, about at your child's chest.",
+   "say": "\"Hold it at the mark and only let go. How high will it come back on {floor}?\" Put a strip there. Try, and mark what happens: {result}. \"Can it ever come back higher than the mark? Why not?\" Bet, then try anything, but only let go. (It can never have more energy than at the start. Each bounce turns some into warmth and sound.)",
+   "watch": [
+    {
+     "see": "Says it lost some to the floor, the sound or the warmth.",
+     "means": "Your child has energy going somewhere, not vanishing.",
+     "next": "Ask, \"What would a ball do that lost none?\""
+    },
+    {
+     "see": "Gets it higher by throwing it down.",
+     "means": "That is right: the arm added energy.",
+     "next": "Ask, \"Where did the extra come from?\""
+    },
+    {
+     "see": "Says it gets tired.",
+     "means": "This picture is taken from people.",
+     "next": "Ask, \"What did you hear when it hit?\" That took some."
+    },
+    {
+     "see": "Says the energy is used up.",
+     "means": "That is the everyday way of saying it.",
+     "next": "Ask, \"Where could we look for it?\""
+    }
+   ],
+   "safety": "Play away from lamps, glass and the stove. Clear the floor."
+  },
+  "trace-it-back": {
+   "title": "Trace it back",
+   "materials": "Paper and pencil.",
+   "setup": "Begin with: {start}.",
+   "say": "\"Where did it get its energy? And that, where did it get it? Go back as far as you can and draw a chain with arrows.\" One chain: {way}. \"At each arrow, does some get lost on the way? Where to?\" (A part turns into warmth at every step. Nothing vanishes.) \"What else could the chain have gone through?\"",
+   "watch": [
+    {
+     "see": "Has each step give energy to the next.",
+     "means": "Your child can follow energy through changes.",
+     "next": "Ask for a chain that ends in sound."
+    },
+    {
+     "see": "Stops at food or at the battery.",
+     "means": "That is a good place to be stuck.",
+     "next": "Ask, \"Who made the food? What did that need to grow?\""
+    },
+    {
+     "see": "Adds water, air or sleep as energy.",
+     "means": "They are needed, and they are not the source.",
+     "next": "Ask, \"Does it only help, or does it bring energy?\""
+    },
+    {
+     "see": "Says the Sun is the end.",
+     "means": "It is, for this chain.",
+     "next": "Say, \"How the Sun shines is a question for later. We can look it up together.\""
+    }
+   ],
+   "safety": "Talk and draw. No fire is needed."
+  }
+ },
+ "lines": {
+  "store": "Where does this thing have the energy that is ready to use? Tap one. Then tap the check mark.",
+  "store.up": "It is still, and high up. Let it drop, and it gets moving.",
+  "store.bend": "Let go, and it springs back.",
+  "store.food": "The energy is stored in what it is made of. Eating, burning or switching on lets it out.",
+  "store.move": "It is moving, and could push something or knock it over.",
+  "energy.rolling": "Where is its energy now? Tap one. Then tap the check mark.",
+  "energy.rolling.why": "Rubbing warmed the floor, the ball and the air a tiny bit. It is too little to feel.",
+  "energy.hands": "Where does the warmth come from? Tap one. Then tap the check mark.",
+  "energy.hands.why": "Energy of motion turns into warmth. Your muscles got it from food.",
+  "energy.rock": "What do you say? Tap one. Then tap the check mark.",
+  "energy.rock.why": "High up, energy is stored. When the rock falls, it turns into motion.",
+  "energy.flashlight": "Where has the energy gone? Tap one. Then tap the check mark.",
+  "energy.flashlight.why": "Energy left the battery as light and warmth and spread through the room.",
+  "energy.bounce": "Why not back to the table? Tap one. Then tap the check mark.",
+  "energy.bounce.why": "The ball and the floor get a tiny bit warmer, and you hear the bump.",
+  "energy.toy": "Where did the energy for walking come from? Tap one. Then tap the check mark.",
+  "energy.toy.why": "Your hand wound the spring. The spring stored the energy and then moved the legs.",
+  "energy.meaning": "Which sentence uses the word energy the way science does? Tap one. Then tap the check mark.",
+  "energy.meaning.why": "In science anything warm, moving or stored counts. Feeling lively is another fine meaning.",
+  "energy.table": "What is there all the time? Tap one. Then tap the check mark.",
+  "energy.table.why": "The box pushes down, which is a force. Energy passes on only when something moves or changes.",
+  "energy.lamp-room": "What happens to the room? Tap one. Then tap the check mark.",
+  "energy.lamp-room.why": "Light falls on walls and things and turns into warmth.",
+  "energy.wheel": "Where does the wheel get its energy? Tap one. Then tap the check mark.",
+  "energy.wheel.why": "Moving air has energy and passes some of it on to the wheel.",
+  "energy.soup": "Where has the energy gone? Tap one. Then tap the check mark.",
+  "energy.soup.why": "The air and the table become a little warmer.",
+  "energy.two-rocks": "Which has more stored energy? Tap one. Then tap the check mark.",
+  "energy.two-rocks.why": "The higher one can fall farther and hit harder.",
+  "energy.band": "Does it have energy? Tap one. Then tap the check mark.",
+  "energy.band.why": "Energy is stored in the stretch and comes out when you let go.",
+  "energy.candle": "Where is its energy now? Tap one. Then tap the check mark.",
+  "energy.candle.why": "Light and warmth went out into the room and warmed it a little.",
+  "energy.bike": "Where do your legs get the energy? Tap one. Then tap the check mark.",
+  "energy.bike.why": "Food is the source. Rest lets the body recover, and brings in no energy."
+ }
+}

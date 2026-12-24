@@ -1,0 +1,189 @@
+{
+ "title": "Plants are alive too",
+ "intro": "Plants are living things: they grow, need water, air and light, and can make new plants. Trees, grass, weeds and moss are plants too, and plants change and even turn toward light, too slowly to see at once. A paper or plastic flower does not grow or need water.",
+ "errors": {},
+ "tasks": {
+  "real-or-pretend": {
+   "title": "Real or pretend plant",
+   "materials": "{fake}, {real} and a little water. If you look again later, that takes two weeks.",
+   "setup": "Put them side by side on a table.",
+   "say": "\"One is alive and one is pretend. How can we find out?\" Let your child look, smell and feel gently. Then ask, \"If we come back in two weeks, what might each one have done?\" For you: the real one takes up water and can grow. The pretend one stays the same.",
+   "watch": [
+    {
+     "see": "Says one will grow, or needs water.",
+     "means": "Your child may use signs of life.",
+     "next": "Look at both again in two weeks. A houseplant may show no change so soon and is still alive. Seedlings show it best."
+    },
+    {
+     "see": "Says one is real because of its smell or feel.",
+     "means": "That is good noticing. It shows the plant is real, and does not yet show it is alive.",
+     "next": "Ask, \"What will it do that the pretend one never will?\""
+    },
+    {
+     "see": "Says neither is alive.",
+     "means": "This is common: \"alive\" may mean only animals and people for now.",
+     "next": "Ask instead, \"Which one can grow?\""
+    },
+    {
+     "see": "Goes by color or prettiness.",
+     "means": "Some pretend plants look very good.",
+     "next": "Feel a leaf of each, then ask about water."
+    }
+   ],
+   "safety": "No tasting, because some houseplants are poisonous. Small things are a choking risk for a child under 3 or one who mouths things. Wash hands after."
+  },
+  "same-leaf-later": {
+   "title": "Same plant, later",
+   "materials": "This one takes two weeks. You need {plant}, and {things}.",
+   "setup": "Today, {how}, and write the date. Keep the record {spot}. Look again after a week, then after two.",
+   "say": "Before the second look, ask, \"What do you think it did?\" Then compare and ask, \"What is the same? What is new?\" No change in a week is possible, above all in cold weather.",
+   "watch": [
+    {
+     "see": "Names something new, such as a longer leaf or a bud.",
+     "means": "Your child may see growth as a sign of life.",
+     "next": "Ask, \"Did you see it happen? Why not?\""
+    },
+    {
+     "see": "Says it is the same.",
+     "means": "That may be true.",
+     "next": "Hold the record beside the plant and check together."
+    },
+    {
+     "see": "Says somebody changed it.",
+     "means": "Your child has seen a change and is looking for a cause.",
+     "next": "Ask, \"Could it have done it by itself?\""
+    },
+    {
+     "see": "Has forgotten the first look.",
+     "means": "A week is long.",
+     "next": "Show the record and tell the story of that day."
+    }
+   ],
+   "safety": "You use any sharp scissors. No tasting. Wash hands after touching plants and soil. If you use a jar, choose plastic if you can, and change the water every few days.",
+   "values": {
+    "draw around the new leaf, and mark which one it is": "draw around the new leaf and mark which one it is"
+   }
+  },
+  "turn-the-pot": {
+   "title": "Turn the pot",
+   "materials": "This one takes several days to a week or more. You need a bright window and {plant}.",
+   "setup": "Choose a plant that already leans to the light. Turn the pot so it leans into the room. Leave it several days and water as usual.",
+   "say": "\"Which way will it lean next week?\" Then look and ask, \"What did it do?\" For you: it usually bends back toward the window. Seedlings are quickest, and a stiff old plant may hardly move.",
+   "watch": [
+    {
+     "see": "Guesses it will turn back to the light.",
+     "means": "Your child may see that plants respond to what is around them.",
+     "next": "Ask, \"How could we make it lean the other way?\""
+    },
+    {
+     "see": "Guesses it will stay.",
+     "means": "That is sensible, since plants seem still.",
+     "next": "Take a photo each day and compare."
+    },
+    {
+     "see": "Says somebody moved it.",
+     "means": "Your child is looking for a person who did it.",
+     "next": "Mark the pot with tape and try again."
+    },
+    {
+     "see": "Sees no change after a week.",
+     "means": "It may be a stiff plant, or light may come from all sides.",
+     "next": "Try with young seedlings."
+    }
+   ],
+   "safety": "Keep the window closed or guarded, with no climbing. No tasting. Wash hands after."
+  },
+  "count-the-plants": {
+   "title": "Count the plants",
+   "materials": "Nothing to gather.",
+   "setup": "Look around {place}.",
+   "say": "\"How many different living plants can you find? Show me.\" If {doubt} is there and was left out, ask, \"What about {doubt}? Why, or why not?\" For you: trees, grass, weeds and moss are all plants and all alive. A tree without leaves in winter is usually alive too.",
+   "watch": [
+    {
+     "see": "Finds small and large ones, trees too.",
+     "means": "Your child may have a wide idea of \"plant.\"",
+     "next": "Ask, \"Which is the oldest here, do you think?\""
+    },
+    {
+     "see": "Names flowers only.",
+     "means": "\"Plant\" may mean flower for now.",
+     "next": "Ask about {doubt}: \"Does it grow? Does it need water?\""
+    },
+    {
+     "see": "Says a tree is not a plant, it is a tree.",
+     "means": "This is a common idea, because the word \"plant\" is wide.",
+     "next": "Say it is both, as a dog is a dog and an animal."
+    },
+    {
+     "see": "Says {doubt} is not alive.",
+     "means": "Your child may see no sign that it is.",
+     "next": "Look closely for new green, or for buds."
+    },
+    {
+     "see": "Shows a mushroom.",
+     "means": "It is alive and growing, so that was good looking. It is not a plant, though many people think so.",
+     "next": "Say it is alive, and it is its own kind of living thing. Do not touch it."
+    }
+   ],
+   "safety": "Hold hands near streets. Look, but do not taste or pick, because some plants sting or are poisonous. Wash hands after. At a window, keep it closed or guarded, with no climbing."
+  },
+  "toy-is-not-sure": {
+   "title": "The toy is not sure",
+   "materials": "You need {toy}, and a real plant to look at.",
+   "setup": "Sit by the plant.",
+   "say": "Speak for the toy: \"Plants are not alive. {reason}.\" Then ask your child, \"What would you tell the toy?\" One good answer: {answer}.",
+   "watch": [
+    {
+     "see": "Tells that it grows, drinks or makes seeds.",
+     "means": "Your child may have reasons that fit both plants and animals.",
+     "next": "Have the toy ask, \"Is a carrot in the kitchen alive?\" Enjoy the talk."
+    },
+    {
+     "see": "Says it is alive, but gives no reason.",
+     "means": "The knowing often comes before the words.",
+     "next": "Ask, \"What does it need from us?\""
+    },
+    {
+     "see": "Agrees with the toy.",
+     "means": "\"Alive\" may mean moving or having a face for now, or your child is being nice to the toy.",
+     "next": "Ask, \"Can it grow? Can the toy grow?\""
+    },
+    {
+     "see": "Gives a new reason of their own.",
+     "means": "Your child is thinking.",
+     "next": "Have the toy ask for more."
+    }
+   ],
+   "safety": "No tasting. Wash hands after touching plants."
+  },
+  "seeds-in-the-kitchen": {
+   "title": "Seeds in the kitchen",
+   "materials": "You need {food}, a plate, and what it takes to {next}.",
+   "setup": "Cut {food} open yourself.",
+   "say": "\"What do you find inside? What are they for?\" Then, together, {next}. For you: they are seeds, and some can grow into new plants of the same kind. Seeds from store food do not always sprout.",
+   "watch": [
+    {
+     "see": "Says a new plant can grow from them.",
+     "means": "Your child may know that plants make more plants.",
+     "next": "Ask, \"And what will be inside its fruit?\""
+    },
+    {
+     "see": "Says they are for eating, or to throw away.",
+     "means": "Some seeds are good to eat, so this is partly true.",
+     "next": "Ask, \"What if one fell on wet ground?\""
+    },
+    {
+     "see": "Says they are stones or bits.",
+     "means": "Your child has not met seeds this way.",
+     "next": "Put one on wet paper and look each day."
+    },
+    {
+     "see": "Wants to taste.",
+     "means": "Your child is curious.",
+     "next": "Save the food for a meal, if your child eats it."
+    }
+   ],
+   "safety": "You use the knife. Check for allergies. Pepper and squash juice can bother skin and eyes. Seeds are a choking risk for a child under 3. Use bagged potting mix, or soil dug away from busy roads and old painted walls. Wash hands after touching soil."
+  }
+ }
+}

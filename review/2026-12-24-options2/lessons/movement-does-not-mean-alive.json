@@ -1,0 +1,11 @@
+{
+ "id": "movement-does-not-mean-alive",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Yes, because it moves on its own\", \"Yes, because it looks like an animal\", \"No, because it does not grow, eat, or have babies\", \"No, because it is small\"]",
+   "new": "  options: [\"Yes, because it moves on its own\", \"Yes, because it has legs and walks like an animal\", \"No, because it does not grow, eat, or have babies\", \"No, because it is small\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

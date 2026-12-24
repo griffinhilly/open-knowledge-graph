@@ -1,0 +1,170 @@
+{
+ "title": "Technology in everyday life",
+ "intro": "Your child is learning that technology is what people make or plan to get something done, with or without a plug. Most of it solves one problem and brings others.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may have read only half of the clue.",
+   "next": "Ask, \"Which word in the clue rules it out?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "The word may be new, or the tap may be a guess.",
+   "next": "Find the thing or a picture of it."
+  },
+  "only-with-a-plug": {
+   "means": "Your child may count only electric things as technology, or forget that they need power.",
+   "next": "Ask, \"Who planned the shape of a spoon?\""
+  },
+  "newest-is-best": {
+   "means": "New things look better in ads.",
+   "next": "Ask, \"What does it need to work? What if that is missing?\""
+  },
+  "only-good-sides": {
+   "means": "Ads tell only one side.",
+   "next": "Ask, \"Who hears it, pays for it, throws it away?\""
+  },
+  "misses-the-person": {
+   "means": "Your child may be thinking of themselves only.",
+   "next": "Ask, \"And somebody who cannot see, or walk, or read?\""
+  }
+ },
+ "tasks": {
+  "which-thing-solved-it": {
+   "title": "Which thing solved it?",
+   "about": "This checks whether your child can name the thing that solved a problem."
+  },
+  "what-does-it-solve-and-cost": {
+   "title": "Solves and costs",
+   "about": "This checks whether your child sees what a technology solves and what it costs."
+  },
+  "a-day-without": {
+   "title": "A day without",
+   "materials": "None, or paper to draw the day.",
+   "setup": "Say, \"Tomorrow {gone} is gone. Everything else stays.\"",
+   "say": "Your child goes through the day aloud from waking up. Ask, \"What is missing first? What do you do in its place?\" After that you ask only, \"And then?\" For you, easily overlooked: {think}. Ask, \"What would people invent first to replace it? Is there anything that would be better without it?\"",
+   "watch": [
+    {
+     "see": "Finds things that hide it.",
+     "means": "Your child may be seeing technology in the background.",
+     "next": "Ask, \"Who made that, and how did it get here?\""
+    },
+    {
+     "see": "Stops after two things.",
+     "means": "The first ones are easy.",
+     "next": "Go room by room and look about you."
+    },
+    {
+     "see": "Replaces it with something that needs it too.",
+     "means": "That is funny and useful.",
+     "next": "Ask, \"And what is that made of?\""
+    },
+    {
+     "see": "Finds something good about it.",
+     "means": "Your child may be seeing both sides.",
+     "next": "Ask, \"So why do we keep it?\""
+    }
+   ],
+   "safety": "Only in the head: nobody gives up eyeglasses, medicine or shoes for this."
+  },
+  "two-ways-one-job": {
+   "title": "Two ways, one job",
+   "materials": "You need {old} and {now}, or a picture of the new one. Paper and a pencil.",
+   "setup": "The job: {job}.",
+   "say": "Your child guesses how long each way takes and what each one needs. Try the old way for real if you can, with {old}. Show or tell about the new one, {now}. Ask, \"{ask1}\" Your child makes two lists for each: good and not so good. For you: {sides}. Ask, \"Which would you choose on a normal day, in a power cut, for somebody with sore hands?\"",
+   "watch": [
+    {
+     "see": "The choice changes with the person and the day.",
+     "means": "Your child may be weighing instead of ranking.",
+     "next": "Ask, \"What could make the old way as good as the new one?\""
+    },
+    {
+     "see": "Says new is better, and that is all.",
+     "means": "This is usual.",
+     "next": "Ask, \"What must be there so that it works?\""
+    },
+    {
+     "see": "Says old was better, and that is all.",
+     "means": "This is usual too.",
+     "next": "Ask, \"Who had to do all that work then?\""
+    },
+    {
+     "see": "Asks who invented it.",
+     "means": "Your child wants the story.",
+     "next": "Look it up together. Many people had a part in most inventions."
+    }
+   ],
+   "safety": "{safe}",
+   "values": {
+    "only a grown-up runs the dryer; no line at the height of a neck; put the line away after": "Only a grown-up runs the dryer. No line at the height of a neck. Put the line away after.",
+    "no message is really sent; no real address in the example": "No message is really sent. Use no real address in the example.",
+    "cold, no stove; the electric mixer stays unplugged and is only looked at; no tasting of raw batter: raw flour and raw egg can carry germs; wash hands, bowls and counter with soap after": "Keep it cold, with no stove. The electric mixer stays unplugged and is only looked at. No tasting of raw batter, since raw flour and raw egg can carry germs. Wash hands, bowls and counter with soap afterward."
+   }
+  },
+  "find-out-by-looking": {
+   "title": "Find out by looking",
+   "materials": "You need {thing}, paper and a pencil.",
+   "setup": "Use {thing} three times, slowly, and say nothing.",
+   "say": "Your child tries it and draws what moves, with arrows. Ask, \"Which problem does it solve? How was it done before? What happens inside, where you cannot see? Draw a guess.\" For you: {parts}; {why}. Ask, \"Which part would break first? What would you change, and for whom?\"",
+   "watch": [
+    {
+     "see": "The drawing shows what pushes what.",
+     "means": "Your child may be thinking about how it works.",
+     "next": "Ask, \"What if this part were twice as long?\""
+    },
+    {
+     "see": "Says it just does it.",
+     "means": "The working part is hidden.",
+     "next": "Do it very slowly and listen."
+    },
+    {
+     "see": "Wants to open it.",
+     "means": "Your child is curious.",
+     "next": "Say, \"Draw your guess first. Opening is for another day, with a grown-up, and never for a thing with a plug.\""
+    },
+    {
+     "see": "The guess differs from what is inside.",
+     "means": "A guess is good when it could be tested.",
+     "next": "Ask, \"How could we check without opening it?\""
+    }
+   ],
+   "safety": "Nothing is taken apart; never open or poke anything with a plug or a battery. Whisk: fingers and hair away from the wheels. Clothespin not on skin. Small pieces: choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "solve": "Which thing solved this problem? Tap one. Then tap the check mark.",
+  "solve.why": "Somebody had this trouble and planned a thing against it.",
+  "solve.p0": "Little teeth on both sides hook into each other when the slider passes.",
+  "solve.p1": "The gray core leaves a layer on the paper that an eraser lifts off.",
+  "solve.p2": "A roof that folds up.",
+  "solve.p3": "The wheel carries much of the weight, and long handles help you lift.",
+  "solve.p4": "It shows days and weeks. A clock shows hours.",
+  "solve.p5": "The curved glass bends the light before it gets into the eye.",
+  "solve.p6": "Both look at the same kind of numbers.",
+  "solve.p7": "Everybody knows what red and green mean.",
+  "solve.p8": "Germs grow more slowly in the cold.",
+  "solve.p9": "Steps that can be carried. Only for grown-ups.",
+  "solve.p10": "Soap holds on to grease and to water, so both go down the drain.",
+  "solve.p11": "The streets, drawn small, as a bird would see them.",
+  "solve.p12": "A closed cover that shows if somebody opened it.",
+  "solve.p13": "The chain and the wheels turn one push into a long way.",
+  "solve.p14": "The wick draws up melted wax, and the wax burns. A flame is for grown-ups.",
+  "solve.p15": "A high, loud sound carries far.",
+  "tech.outage": "Which of these still works? Tap one. Then tap the check mark.",
+  "tech.outage.why": "Your hand gives the power. Things with a plug stand still.",
+  "tech.spoon": "What would you answer? Tap one. Then tap the check mark.",
+  "tech.spoon.why": "Its long handle keeps the hand away from the heat, and its bowl lifts the soup. That was planned.",
+  "tech.hike": "What would have been a good second plan? Tap one. Then tap the check mark.",
+  "tech.hike.why": "Paper needs no power. Two different ways are safer than one.",
+  "tech.fan": "What does the blower cost, apart from money? Tap one. Then tap the check mark.",
+  "tech.fan.why": "It wins time and costs quiet, and it needs fuel or power. Who decides which counts more?",
+  "tech.stairs": "What did the builders forget? Tap one. Then tap the check mark.",
+  "tech.stairs.why": "A ramp helps wheelchairs, strollers and suitcases too.",
+  "tech.burr": "What did he copy? Tap one. Then tap the check mark.",
+  "tech.burr.why": "A burr has no glue. It hooks into fur. One side of the tape has hooks, the other has loops.",
+  "tech.cord": "Which problem did this solve? Tap one. Then tap the check mark.",
+  "tech.cord.why": "Now you can call from the road. It also brought a new trouble: calls at every hour.",
+  "tech.bottle": "Which one is better? Tap one. Then tap the check mark.",
+  "tech.bottle.why": "After a flood, light bottles bring clean water fast. For school every day, one that lasts makes less trash.",
+  "tech.door": "Whom does it help the most? Tap one. Then tap the check mark.",
+  "tech.door.why": "Also people with a wheelchair or a stroller. It needs power all day for that."
+ }
+}

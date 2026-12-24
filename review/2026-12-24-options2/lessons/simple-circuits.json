@@ -1,0 +1,11 @@
+{
+ "id": "simple-circuits",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"The wires must be thick\", \"The loop must be complete with no gaps\", \"There must be two batteries\", \"The bulb must be large\"]",
+   "new": "  options: [\"The wires must be thick\", \"The loop must be complete with no gaps\", \"There must be at least two batteries\", \"The bulb must be large\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

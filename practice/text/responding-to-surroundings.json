@@ -1,0 +1,164 @@
+{
+ "title": "Noticing and doing something",
+ "intro": "A living thing notices something and then does something about it; your own body does this even without your deciding, and plants do too, mostly slowly. Some machines react because people built them to, so reacting alone does not show that a thing is alive.",
+ "errors": {},
+ "tasks": {
+  "what-did-it-notice": {
+   "title": "What did it notice",
+   "materials": "Nothing to gather.",
+   "setup": "Clear some floor. This time {turn}.",
+   "say": "Act this out: {act}. Ask, \"What did it notice? What makes you think so?\" Then ask, \"Which part of its body told it?\" For you, a likely answer: {ans}. Another idea that fits is right too. Then your child makes one up for you.",
+   "watch": [
+    {
+     "see": "Names something it could have heard, seen, smelled or felt.",
+     "means": "Your child links what happened to what it did.",
+     "next": "Ask, \"And what would it do if it noticed food, or a friend?\""
+    },
+    {
+     "see": "Tells what it did, not why.",
+     "means": "The doing is easier to see.",
+     "next": "Ask, \"What happened just before that?\""
+    },
+    {
+     "see": "Says it wanted to.",
+     "means": "That is true as well, since animals have wants.",
+     "next": "Ask, \"What made it want to just then?\""
+    },
+    {
+     "see": "Goes on playing the animal.",
+     "means": "Pretending has begun.",
+     "next": "Join in, make a noise and ask, \"What does your animal do?\""
+    }
+   ],
+   "safety": "Clear the floor. No climbing on furniture.",
+   "values": {
+    "heard steps, a key or a knock; or smelled somebody": "it heard steps, a key or a knock, or it smelled somebody",
+    "smelled or heard its food": "it smelled or heard its food",
+    "saw or heard somebody coming": "it saw or heard somebody coming"
+   }
+  },
+  "the-black-spot": {
+   "title": "The black spot",
+   "materials": "You need a room with a window or an ordinary ceiling light.",
+   "setup": "Sit face to face near the light. Do not look at the sun or into a lamp.",
+   "say": "\"Find the black spot in the middle of my eye.\" Then {cover} while your child counts to 20, or you count. Uncover, or switch the light on, and look at each other at once. Ask, \"What does the black spot do?\" It is usually big at first and quickly gets smaller. Ask, \"Did I tell it to do that?\" For you: no, the eye notices the light and does it by itself, and a smaller spot lets less light in. It is hard to see in very dark brown eyes, so use brighter daylight or another person.",
+   "watch": [
+    {
+     "see": "Sees it get smaller.",
+     "means": "Your child has seen a body respond by itself.",
+     "next": "Ask, \"What else does your body do by itself?\" Shivering and blinking are examples."
+    },
+    {
+     "see": "Sees nothing change.",
+     "means": "The change is quick and small.",
+     "next": "Look again from closer, at the moment the eyes open."
+    },
+    {
+     "see": "Says you did it.",
+     "means": "People do most things on purpose.",
+     "next": "Do it again without a word, then ask, \"Who told it this time?\""
+    },
+    {
+     "see": "Does not like the dark or covered eyes.",
+     "means": "That is fair.",
+     "next": "Only you cover your eyes."
+    }
+   ],
+   "safety": "No flashlight into eyes, and never look at the sun. In a dim room, stay seated."
+  },
+  "small-animal-watch": {
+   "title": "Watch a small animal",
+   "materials": "Nothing to gather.",
+   "setup": "Go outdoors and find {animal}. Crouch or stand quietly. If you can see it already, watch what it does before anything happens.",
+   "say": "This time {role}. Next, {do}. Ask, \"What happened? What did it do about it?\" For you, the usual result: {usual}. If it does nothing, that is a true result. Then leave it in peace.",
+   "watch": [
+    {
+     "see": "Says both what happened and what the animal did.",
+     "means": "Your child puts the two together.",
+     "next": "Ask, \"Why might that be good for it?\""
+    },
+    {
+     "see": "Tells only what the animal did.",
+     "means": "The animal is the interesting bit.",
+     "next": "Ask, \"What was different just before?\""
+    },
+    {
+     "see": "Wants to chase it or pick it up.",
+     "means": "Being close is exciting.",
+     "next": "Say, \"It responds to us too. How can we be so still that it stays?\""
+    },
+    {
+     "see": "Finds no animal.",
+     "means": "Cold, wind or noise can be the reason.",
+     "next": "Watch people or a pet instead, and ask, \"What did they notice?\""
+    }
+   ],
+   "safety": "Look, but do not touch or catch. Your child never lifts or reaches under pots, stones or logs, since things that sting or bite can hide there. Only you tip the one flowerpot, by its top edge. Leave that out where scorpions, venomous spiders or snakes live. Stand clear of ant nests, because some ants bite or sting. Hold hands near streets. Wash hands after.",
+   "values": {
+    "it stops, feels about, and goes round or over": "it stops, feels about, and goes around or over"
+   }
+  },
+  "it-reacted-too": {
+   "title": "Is it alive",
+   "materials": "You need {speaker}, and the machine itself if there is one near. If not, tell about it.",
+   "setup": "Talk where you can see the machine, or at home.",
+   "say": "Speak for {speaker}. \"{m} notices {n} and does something, so it must be alive.\" Then ask your child, \"What would you tell {speaker}? How is it different from a {ans}?\" For you: it does react, that part is true. People built it to do that, and it does not grow, eat or have young. So you need more than one sign.",
+   "watch": [
+    {
+     "see": "Says somebody made it, or it needs a battery or plug.",
+     "means": "Your child knows where the reaction comes from.",
+     "next": "Have {speaker} ask, \"So what would show that a thing is alive?\""
+    },
+    {
+     "see": "Says it does not eat, grow or have babies.",
+     "means": "Your child uses more than one sign of life.",
+     "next": "Ask, \"And a plant?\""
+    },
+    {
+     "see": "Agrees that it is alive.",
+     "means": "Reacting looks like being alive.",
+     "next": "Ask, \"Was it ever a baby one? Will it get bigger?\""
+    },
+    {
+     "see": "Says it does not notice anything.",
+     "means": "That is a fair point, since it has no feelings to notice with.",
+     "next": "Ask, \"What does it have inside that sets it off?\""
+    }
+   ],
+   "safety": "At shop doors, keep fingers away and hold your child's hand. On a toy with batteries, the battery door must be screwed shut. If a button battery is swallowed, go to the emergency room at once, without waiting for signs. National Battery Ingestion Hotline: 1-800-498-8666.",
+   "values": {
+    "a soft toy": "your soft toy",
+    "a sock puppet": "your sock puppet"
+   }
+  },
+  "one-window-box": {
+   "title": "A box with one window",
+   "materials": "You need a small pot of {plant}, a few days up, and a cardboard box with a lid that is taller than the plants.",
+   "setup": "Cut one hole as big as an egg {hole} of the box, near the top. Put the pot inside and the lid on, with the hole toward a bright window. Water when the soil feels dry. Open and look every two days, for about a week.",
+   "say": "At the start ask, \"Light comes in only here. What do you think the plants will do? Show me with your arm.\" After some days ask, \"What did they do? Did anybody bend them?\" For you: they usually lean and grow toward the hole, and they may be long and pale. Afterwards, put them in the light.",
+   "watch": [
+    {
+     "see": "Guesses that they go toward the light.",
+     "means": "Your child may see that plants respond too.",
+     "next": "When they lean, turn the pot around and ask, \"What will they do now?\""
+    },
+    {
+     "see": "Guesses straight up, or no change.",
+     "means": "Plants usually look still.",
+     "next": "Keep the guess and look together in two days."
+    },
+    {
+     "see": "Says somebody pushed them.",
+     "means": "Your child is looking for a person who did it.",
+     "next": "Mark the pot with tape and close the lid together."
+    },
+    {
+     "see": "Forgets about it.",
+     "means": "Days are long.",
+     "next": "Make a mark by the calendar or the bed to mean that today we look."
+    }
+   ],
+   "safety": "Seeds are a choking risk for a child under 3 or one who mouths things. No tasting. Use bagged potting mix, or soil away from busy roads and old painted walls. Wash hands after. Keep the window closed or guarded, with no climbing. With a group or class, ask families about plant, seed and food allergies first. Sunflower seeds are a food allergy for some. You cut the box. A bean or seed in the nose or ear swells when damp. Do not poke or rinse. Get medical help at once."
+  }
+ }
+}

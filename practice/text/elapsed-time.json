@@ -1,0 +1,183 @@
+{
+ "title": "How long it lasts",
+ "intro": "Your child is learning that how long something lasts is the way from the start to the end, and is different from the time on the clock. Ending later does not mean lasting longer.",
+ "errors": {},
+ "tasks": {
+  "what-fits-in-half-an-hour": {
+   "title": "Fits in half an hour",
+   "materials": "A clock with hands, or a clock app with hands, paper and a crayon.",
+   "setup": "Pick a time when {doing} will take less than an hour. Start at an o'clock or at half past. Your child draws how the clock looks now.",
+   "say": "\"Where will the long hand be in half an hour? Will we be done with {doing} before that, just then, or after?\" Do it as you always do. When it is done, have your child draw the clock again. Ask, \"How far did the long hand go? Was it less than half an hour, about half an hour, or more?\"",
+   "watch": [
+    {
+     "see": "Compares the two clocks and tells how far the long hand went.",
+     "means": "Your child may see time going by as a way around the clock.",
+     "next": "Ask for a guess about the next thing: \"Will it take longer than this?\""
+    },
+    {
+     "see": "Tells the time at the end when asked how long.",
+     "means": "Your child may take the end for how long it lasted.",
+     "next": "Put the two drawings side by side and say, \"From here to here.\""
+    },
+    {
+     "see": "Makes a guess that is far off.",
+     "means": "Long or short depends on how much fun it is, for grown-ups too.",
+     "next": "Keep the guess on the paper and try again another day."
+    },
+    {
+     "see": "Hurries to win against the clock.",
+     "means": "Racing can be fun, and it changes the answer.",
+     "next": "Say, \"We want to know how long it takes when we do not hurry.\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Outside, your child holds a hand near cars. No climbing to reach a clock."
+  },
+  "hop-from-start-to-end": {
+   "title": "Hop from start to end",
+   "materials": "A paper clock with 1 to 12, a clearly long and a clearly short hand, and a clear stretch of floor.",
+   "setup": "Set the clock to {s}. Your child stands at one end of the floor.",
+   "say": "\"It starts at {s} and ends at {e}. How long is that?\" Move the clock on. Your child makes one big hop for each full hour and one small hop for half an hour, and stops you at {e}. The answer: {steps}, so {ans}. A small hop may come first or last. Two small hops for an hour are right too.",
+   "watch": [
+    {
+     "see": "Hops only when an hour or a half has gone by, and tells how long.",
+     "means": "Your child may be counting the time between, not the numbers.",
+     "next": "Ask it without the clock, with only hops."
+    },
+    {
+     "see": "Hops for the start too and says {over}.",
+     "means": "Your child may be counting the clock times, not the steps between them.",
+     "next": "Stand still at {s} and say, \"Nothing has gone by yet.\" Then make the first hop."
+    },
+    {
+     "see": "Says {e}.",
+     "means": "Your child may be giving the time at the end.",
+     "next": "Say, \"That is when it stopped. How many hops did it take?\""
+    },
+    {
+     "see": "Leaves out a small hop, makes it as big as an hour, or puts one in where none belongs.",
+     "means": "The half may not be clear yet.",
+     "next": "Watch the long hand and ask, \"All the way around, or only half?\""
+    },
+    {
+     "see": "Hops on and on.",
+     "means": "Hopping may be the best part.",
+     "next": "Now you hop and your child moves the clock."
+    }
+   ],
+   "safety": "Clear the floor, with no slippery socks. Paper hands are not for a child who mouths things. You do the cutting and keep the scissors out of reach."
+  },
+  "the-toy-says-how-long": {
+   "title": "The toy says how long",
+   "materials": "A soft toy, and a paper clock with 1 to 12, a clearly long and a clearly short hand.",
+   "setup": "The toy tells about {what}: it began at {s} and ended at {e}, on the same day.",
+   "say": "In a toy voice, say, \"{toy}.\" Ask your child, \"What do you tell the toy? How long was it really?\" Your child may use the clock. The answer: {ans}, from {s} to {e}.",
+   "watch": [
+    {
+     "see": "Tells how long, and what the toy mixed up.",
+     "means": "Your child may know that when and how long are two questions.",
+     "next": "Ask both about breakfast today: when it was and how long it took."
+    },
+    {
+     "see": "Says the toy is wrong but gives no number.",
+     "means": "Your child may have learned that toys in games are wrong.",
+     "next": "Set the clock to {s} and say, \"Show the toy how to count on.\""
+    },
+    {
+     "see": "Agrees with the toy.",
+     "means": "The end time is the number heard last.",
+     "next": "Ask, \"What time was it when it began? Had any time gone by then?\""
+    },
+    {
+     "see": "Counts on and is one hour over.",
+     "means": "Your child may be counting the start as the first hour.",
+     "next": "Say, \"From {s} to one hour later is one.\""
+    }
+   ],
+   "safety": "Paper hands are not for a child who mouths things. You do the cutting and keep the scissors out of reach.",
+   "values": {
+    "it ended at 4, so it lasted four hours": "It ended at 4, so it lasted four hours",
+    "it ended at half past 5, so it lasted five and a half hours": "It ended at half past 5, so it lasted five and a half hours",
+    "it ended at 12, so it lasted twelve hours": "It ended at 12, so it lasted twelve hours",
+    "it ended at half past 3, so it lasted three and a half hours": "It ended at half past 3, so it lasted three and a half hours"
+   }
+  },
+  "which-lasted-longer": {
+   "title": "Which lasted longer",
+   "materials": "Paper, a crayon and a paper clock with 1 to 12, a clearly long and a clearly short hand.",
+   "setup": "Say, \"Two children built a tower on the same day, first one, later the other. The first one built {one}. The second one built {two}.\"",
+   "say": "\"Who built for a longer time, or was it the same? How can we find out?\" Your child may use the clock, or draw a dash for each hour and a dot for a half. The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Finds how long each one took, then compares.",
+     "means": "Your child may see that how long does not depend on when.",
+     "next": "Ask, \"Can you make up another one that lasts just as long as the first?\""
+    },
+    {
+     "see": "Says the second one, because it ended later.",
+     "means": "Your child may take later for longer, which is right only sometimes.",
+     "next": "Ask, \"When did that one begin?\""
+    },
+    {
+     "see": "Picks one because its clock numbers are bigger.",
+     "means": "Your child may be comparing the clock numbers.",
+     "next": "Make a dash for each hour that went by, for each child."
+    },
+    {
+     "see": "Finds one and forgets it while finding the other.",
+     "means": "Two things to keep in mind is a lot.",
+     "next": "Write or draw the first answer down."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Paper hands are not for a child who mouths things. You do the cutting and keep the scissors out of reach.",
+   "values": {
+    "the first one: three hours and one hour": "the first one, with three hours against one hour",
+    "the first one: two hours and one hour": "the first one, with two hours against one hour",
+    "the second one: one hour and two and a half hours": "the second one, with two and a half hours against one hour",
+    "both the same: two hours and two hours": "both the same, two hours each"
+   }
+  },
+  "when-will-it-be-ready": {
+   "title": "When is it ready",
+   "materials": "A paper clock with 1 to 12, a clearly long and a clearly short hand.",
+   "setup": "This is a story, so nothing real is needed. Put the clock hands off, beside the clock. Say, \"{st}.\"",
+   "say": "\"{q}\" Your child sets the clock where the counting begins, then moves it {dir}. The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Moves {dir} by the right amount and tells the new time.",
+     "means": "Your child may be using how long to plan.",
+     "next": "Ask the same with half an hour more."
+    },
+    {
+     "see": "Tells how long instead of when.",
+     "means": "Your child may be answering the other question.",
+     "next": "Ask, \"What will the clock look like then?\""
+    },
+    {
+     "see": "Moves the wrong way.",
+     "means": "Before and after may be mixed up.",
+     "next": "Ask, \"Which comes first, the start or the end? Which one do we know?\""
+    },
+    {
+     "see": "Moves the right way, one step too many or too few.",
+     "means": "Your child may be counting the time where it began.",
+     "next": "Stand still at the first time, then count each full turn of the long hand. Half a turn is half an hour."
+    }
+   ],
+   "safety": "Paper hands are not for a child who mouths things. This is a story only, and your child does not use the oven or the washing machine. You do the cutting and keep the scissors out of reach.",
+   "values": {
+    "a loaf goes into the oven at 3 o'clock and bakes for one hour": "A loaf goes into the oven at 3 o'clock and bakes for one hour",
+    "the washing machine starts at 10 o'clock and runs for one and a half hours": "The washing machine starts at 10 o'clock and runs for one and a half hours",
+    "friends come at half past 1 and stay for two hours": "Friends come at half past 1 and stay for two hours",
+    "we leave at 11 o'clock and the trip takes two hours": "We leave at 11 o'clock and the trip takes two hours",
+    "we have to be there at 5 o'clock and the way takes half an hour": "We have to be there at 5 o'clock and the way takes half an hour",
+    "the film ends at 6 o'clock and lasts two hours": "The film ends at 6 o'clock and lasts two hours",
+    "when does it come out?": "When does it come out?",
+    "when does it stop?": "When does it stop?",
+    "when do they go home?": "When do they go home?",
+    "when do we get there?": "When do we get there?",
+    "when do we have to leave?": "When do we have to leave?",
+    "when did it begin?": "When did it begin?"
+   }
+  }
+ }
+}

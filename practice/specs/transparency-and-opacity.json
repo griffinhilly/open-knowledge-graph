@@ -1,0 +1,517 @@
+{
+ "topic": "transparency-and-opacity",
+ "understand": {
+  "same": "the same stuff can be clear, cloudy or closed: clear ice, white snow; clear soapy water, white foam",
+  "why": "many little bits, bubbles, scratches or threads scatter light, and the thing looks white or cloudy",
+  "clear": "fill the gaps, smooth the surface or let the bits settle, and it gets clearer",
+  "all": "liquids and gases can be clear, cloudy or closed as well: water, thin milk, fog",
+  "thin": "thin is not the same as clear: foil is thin and closed; thick glass can be clear",
+  "deep": "much of a clear thing takes away light bit by bit: deep in the sea it is dark",
+  "color": "clear things may have a color"
+ },
+ "can": {
+  "change": {
+   "claim": "explain",
+   "does": "says whether a change makes something clearer or cloudier"
+  },
+  "explain": {
+   "claim": "explain",
+   "does": "explains clear and cloudy by what the light meets"
+  },
+  "cloud": {
+   "claim": "explain",
+   "does": "finds how little it takes to cloud water and whether it clears again"
+  },
+  "spot": {
+   "claim": "explain",
+   "does": "makes paper clearer and explains it"
+  },
+  "compare": {
+   "claim": "transfer",
+   "does": "explains why one stuff looks clear and cloudy"
+  }
+ },
+ "errors": {
+  "turns-it-round": {
+   "looks": "takes clearer for cloudier",
+   "suggests": "two words for one scale",
+   "next": "ask: could you read better through it before or after?"
+  },
+  "only-solids": {
+   "looks": "thinks of solids only",
+   "suggests": "windows and doors are the usual examples",
+   "next": "ask: what can you see through milk? through fog?"
+  },
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "wrong-group": {
+   "looks": "puts it in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "ask: what made you choose that one?"
+  },
+  "white-means-colored": {
+   "looks": "says a white thing has been dyed white",
+   "suggests": "white is a color word",
+   "next": "crush a bit of clear ice: where did the white come from?"
+  },
+  "stuff-has-changed": {
+   "looks": "says it is a new stuff now",
+   "suggests": "it looks so different",
+   "next": "ask: what do you get when the foam goes flat, or the snow melts?"
+  },
+  "thin-means-clear": {
+   "looks": "goes by how thin it is",
+   "suggests": "thin paper lets light through",
+   "next": "hold up a sheet of foil"
+  },
+  "color-means-closed": {
+   "looks": "says colored things are not clear",
+   "suggests": "clear is often used for colorless",
+   "next": "look through a colored bottle"
+  }
+ },
+ "lines": {
+  "change": "can you see through it better or worse than before?",
+  "change.b": "there is less in the way that scatters the light",
+  "change.w": "there are many little bits, drops, bubbles or scratches now, and they scatter the light",
+  "change.r3": "tiny drops of water settle on the glass",
+  "change.r7": "fog is made of tiny drops of water in the air",
+  "change.r8": "it turns white: tiny threads tangle up and scatter the light",
+  "change.r12": "the air between the flakes is gone, and clear water is left",
+  "change.r15": "the oil fills the gaps between the threads of the paper, so more light goes through",
+  "change.r16": "it becomes a yellow liquid that you can nearly see through",
+  "change.r20": "water fills the gaps between the threads",
+  "cloudy.snow": "why?",
+  "cloudy.snow.why": "light bounces about between the crystals and comes back in all directions",
+  "cloudy.foam": "what is left?",
+  "cloudy.foam.why": "only the bubbles made it white",
+  "cloudy.foil": "which one lets light through?",
+  "cloudy.foil.why": "the stuff counts more than the thickness; metal stops light even when thin",
+  "cloudy.deep": "why?",
+  "cloudy.deep.why": "a glass of it takes away so little that you do not notice",
+  "cloudy.milk": "can a liquid be opaque?",
+  "cloudy.milk.why": "tiny drops of fat in it scatter the light; a very thin layer lets a little through",
+  "cloudy.frost": "what is it now?",
+  "cloudy.frost.why": "light still comes through, but the rough side scatters it",
+  "cloudy.tape": "why?",
+  "cloudy.tape.why": "now the surface is smooth again for the light",
+  "cloudy.tea": "what is it?",
+  "cloudy.tea.why": "a clear picture counts, not the color",
+  "cloudy.air": "what has changed?",
+  "cloudy.air.why": "gases can be clear, too, and drops in them scatter the light",
+  "cloudy.stack": "why?",
+  "cloudy.stack.why": "a little, fifty times over, is a lot"
+ },
+ "tasks": [
+  {
+   "id": "clearer-or-cloudier",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "change",
+    "groups": {
+     "b": "better: it gets clearer",
+     "w": "worse: it gets cloudier"
+    },
+    "items": [
+     {
+      "t": "Clear ice is crushed to a heap of tiny bits.",
+      "g": "w",
+      "e": {
+       "b": "turns-it-round"
+      }
+     },
+     {
+      "t": "A drop of milk is stirred into water.",
+      "g": "w"
+     },
+     {
+      "t": "You breathe on a cold window.",
+      "g": "w",
+      "e": {
+       "b": "turns-it-round"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Clear soapy water is beaten to foam.",
+      "g": "w",
+      "e": {
+       "b": "turns-it-round"
+      }
+     },
+     {
+      "t": "A clear plastic lid gets many scratches.",
+      "g": "w"
+     },
+     {
+      "t": "Mud is stirred up in a pond.",
+      "g": "w"
+     },
+     {
+      "t": "Fog rolls into a valley.",
+      "g": "w",
+      "e": {
+       "b": "only-solids"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The clear part of a raw egg is cooked.",
+      "g": "w",
+      "e": {
+       "b": "other-guess"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Smoke spreads in a room.",
+      "g": "w"
+     },
+     {
+      "t": "Dust settles on a window pane.",
+      "g": "w"
+     },
+     {
+      "t": "Mud sinks to the bottom of a still jar.",
+      "g": "b",
+      "e": {
+       "w": "turns-it-round"
+      }
+     },
+     {
+      "t": "Snow melts in a glass.",
+      "g": "b",
+      "e": {
+       "w": "other-guess"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The foam on a glass of water goes flat.",
+      "g": "b"
+     },
+     {
+      "t": "A steamed-up window dries.",
+      "g": "b"
+     },
+     {
+      "t": "White paper gets a spot of oil.",
+      "g": "b",
+      "e": {
+       "w": "turns-it-round"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A solid piece of butter is melted.",
+      "g": "b",
+      "e": {
+       "w": "other-guess"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Dirty water runs through a fine filter.",
+      "g": "b"
+     },
+     {
+      "t": "A scratched plastic window is polished smooth.",
+      "g": "b"
+     },
+     {
+      "t": "Fog lifts in the morning.",
+      "g": "b"
+     },
+     {
+      "t": "A thin white curtain gets wet.",
+      "g": "b",
+      "e": {
+       "w": "turns-it-round"
+      },
+      "w": "r20"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "why-is-it-white",
+   "can": "explain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "cloudy",
+    "items": [
+     {
+      "id": "snow",
+      "show": "A single snow crystal is clear. A heap of snow is white.",
+      "a": "The many edges scatter the light.",
+      "no": {
+       "Snow has a white dye in it.": "white-means-colored",
+       "Snow is a new stuff, not water.": "stuff-has-changed"
+      }
+     },
+     {
+      "id": "foam",
+      "show": "Soap makes white foam in clear water. After a while the foam is gone.",
+      "a": "Clear water with soap in it",
+      "no": {
+       "White water": "white-means-colored",
+       "A new kind of white and soapy liquid": "stuff-has-changed"
+      }
+     },
+     {
+      "id": "foil",
+      "show": "A sheet of kitchen foil is thinner than a hair. A glass door is hundreds of times thicker.",
+      "a": "The glass door",
+      "no": {
+       "The foil": "thin-means-clear",
+       "Both of them": "thin-means-clear"
+      }
+     },
+     {
+      "id": "deep",
+      "show": "Clear sea water: near the top it is bright, and very deep down it is dark.",
+      "a": "Water takes away light bit by bit.",
+      "no": {
+       "Deep water is another stuff.": "stuff-has-changed",
+       "Light cannot go into water, only onto it.": "other-guess"
+      }
+     },
+     {
+      "id": "milk",
+      "show": "Milk stands in a glass.",
+      "a": "Yes, like milk",
+      "no": {
+       "No, liquids are always clear": "only-solids",
+       "Only when it is frozen": "only-solids"
+      }
+     },
+     {
+      "id": "frost",
+      "show": "A glass pane is made rough on one side, and nothing else is done to it.",
+      "a": "Translucent",
+      "no": {
+       "As clear as before": "other-guess",
+       "Opaque": "other-guess"
+      }
+     },
+     {
+      "id": "tape",
+      "show": "You press clear, smooth sticky tape on a rough, frosted plastic lid. Under the tape you see better.",
+      "a": "The glue fills the tiny pits.",
+      "no": {
+       "Tape gives off light.": "other-guess",
+       "The tape melts the plastic under it.": "stuff-has-changed"
+      }
+     },
+     {
+      "id": "tea",
+      "show": "Weak black tea is brown, and you can read print through the glass.",
+      "a": "Transparent",
+      "no": {
+       "Opaque, as it is brown": "color-means-closed",
+       "Not one of the three, as it is liquid": "only-solids"
+      }
+     },
+     {
+      "id": "air",
+      "show": "On a clear day you see far hills. On a foggy day you see only the nearest tree.",
+      "a": "Tiny drops of water hang in the air.",
+      "no": {
+       "The air has turned solid.": "stuff-has-changed",
+       "The light is slower.": "other-guess"
+      }
+     },
+     {
+      "id": "stack",
+      "show": "One clear plastic sheet is easy to see through. A stack of 50 looks pale and blurry.",
+      "a": "Each sheet sends back a little light.",
+      "no": {
+       "The lower sheets are of another stuff.": "stuff-has-changed",
+       "Plastic gets cloudy when it touches plastic.": "other-guess"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "cloud-the-water",
+   "can": "cloud",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "stuff": "milk, one drop at a time",
+      "r": "pale after a few drops, and it stays cloudy",
+      "ans": "the drops of fat are so small that they stay spread out"
+     },
+     {
+      "stuff": "cornstarch, a pinch at a time",
+      "r": "cloudy at once; after some hours most of it lies at the bottom and the water is clearer",
+      "ans": "the grains are heavy enough to sink"
+     },
+     {
+      "stuff": "salt, a pinch at a time",
+      "r": "clear again once it is stirred until gone, or a little cloudy: some salt has a powder in it that keeps it from clumping, and that does not dissolve",
+      "ans": "dissolved salt is in bits so tiny that they do not scatter the light"
+     }
+    ]
+   },
+   "materials": "a clear plastic cup of water | {stuff} | a page with large print, held right against the back of the cup | a spoon",
+   "setup": "child looks through the cup at the print: can you read it?",
+   "ask": "ask before: how much will it take until you cannot read any more? write the bet | add {stuff}, stir, look, and count | usual result: {r} | ask: which word fits now, transparent, translucent or opaque? when did it change? | leave it for an hour: what will you see? | ask: what does the light meet in there? | answer: {ans}",
+   "watch": [
+    {
+     "see": "says there are tiny bits in the way of the light",
+     "means": "has the reason for cloudy",
+     "next": "ask: how could you get them out again?"
+    },
+    {
+     "see": "says the water has turned white",
+     "means": "it looks so",
+     "next": "ask: what if we let it stand, or poured it through a filter?"
+    },
+    {
+     "see": "finds no exact moment",
+     "means": "right: it goes by steps",
+     "next": "lay the three words along a line and point: where is it now?"
+    },
+    {
+     "see": "says it is still clear, only white",
+     "means": "clear and light are mixed up",
+     "next": "ask: can you read the print?"
+    }
+   ],
+   "safety": "stay beside child at the water; empty every tub, bowl and cup at once after | never leave the water standing alone: a small child can drown even in a little water | wipe the wet floor | nobody drinks it | check food allergies (milk) | keep salt from small children and pets"
+  },
+  {
+   "id": "the-see-through-spot",
+   "can": "spot",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "drop": "a drop of cooking oil, rubbed in",
+      "later": "the spot stays, as oil does not dry up"
+     },
+     {
+      "drop": "a drop of water",
+      "later": "the spot is gone when the paper is dry"
+     }
+    ]
+   },
+   "materials": "white paper | {drop} | print to lay under it | a lamp on a table, or a window on the side where the sun is not",
+   "setup": "lay the paper on print: can you read it? | hold it up: how much light comes through?",
+   "ask": "ask before: will the spot let more light through, or less? | put on {drop} and wait a minute | look at it on the print, on a dark table, and held up toward the light | usual result: held up, the spot is brighter than the paper round it; on a dark table it looks darker | ask: how can one spot be brighter and darker? | answer: more light goes through, so less comes back to you | look again tomorrow: {later} | ask: what was between the threads of the paper before?",
+   "watch": [
+    {
+     "see": "says something has filled the holes",
+     "means": "has the reason",
+     "next": "ask: what happens to a thin white curtain when it gets wet?"
+    },
+    {
+     "see": "says the spot is dirt, so it is darker",
+     "means": "on the table it does look so",
+     "next": "hold it up against the light again"
+    },
+    {
+     "see": "says the paper has got thinner",
+     "means": "the light seems to say so",
+     "next": "feel it: is it thinner?"
+    },
+    {
+     "see": "wants to try other things",
+     "means": "the best next step",
+     "next": "juice, milk, wax rubbed on: bet first"
+    }
+   ],
+   "safety": "never look at the sun, also not through paper | no paper on a hot lamp | wipe up oil at once: slippery"
+  },
+  {
+   "id": "same-stuff-two-looks",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "one strip of clear sticky tape",
+      "b": "the side of the whole roll",
+      "ans": "many layers, each sends back a little light"
+     },
+     {
+      "a": "a clear ice cube, or its clear edge",
+      "b": "the white middle of the same cube, or crushed ice",
+      "ans": "little bubbles or many edges scatter the light"
+     },
+     {
+      "a": "water in a plastic cup with a little dish soap",
+      "b": "the foam you beat from it with a fork",
+      "ans": "thousands of thin bubbles scatter the light"
+     }
+    ]
+   },
+   "materials": "{a} | {b} | a page with print",
+   "setup": "lay both side by side on the print",
+   "ask": "ask: is it the same stuff? how could you prove it? | ask: why can I read through the one and not through the other? | look closely, with a phone camera or a magnifying glass indoors: what is in the way of the light? | answer: {ans} | ask: can you turn one into the other, and back? | ask for one more thing at home that has two looks",
+   "watch": [
+    {
+     "see": "says it is the same stuff, only cut up or full of bubbles",
+     "means": "looks at how it is built",
+     "next": "ask: what about sugar, one crystal and a spoonful?"
+    },
+    {
+     "see": "says one of them is white stuff",
+     "means": "goes by the look",
+     "next": "let the foam or the ice stand: what does it turn into?"
+    },
+    {
+     "see": "says it is thicker, so darker",
+     "means": "partly right for the tape",
+     "next": "ask: is a thick clear glass dark?"
+    },
+    {
+     "see": "finds another pair",
+     "means": "the idea is at work",
+     "next": "make a list on the refrigerator"
+    }
+   ],
+   "safety": "ice: choking risk for a child under 3 or one who mouths things; you crush it in a cloth | soap away from eyes and mouth | magnifying glass out of the sunshine, also when put away: it can start a fire | never look at the sun, with or without it"
+  }
+ ],
+ "left_out": {
+  "the three words, shadows and choosing materials": "transparent-translucent-opaque"
+ },
+ "sources": [
+  "https://www.thenational.academy/teachers/lessons/opaque-transparent-and-translucent",
+  "https://explorify.wellcome.ac.uk/blog/light-tackle-the-tricky-bits (summary only)",
+  "https://www.ucanr.edu/site/uc-master-food-preservers-central-sierra/article/preserve-it-series-all-salt-not-same"
+ ]
+}

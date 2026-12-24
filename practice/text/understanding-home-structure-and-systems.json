@@ -1,0 +1,136 @@
+{
+ "title": "How a home works",
+ "intro": "Your child is learning what holds a home up, how water, power and heat move through it and who helps when something goes wrong. Your child looks, draws and builds models. Repairs are for grown-ups and trained people.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may be mixing up two names.",
+   "next": "Look at both things side by side."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Look at a picture together and ask what it does."
+  },
+  "forgets-the-pull": {
+   "means": "Your child may stop at the place where the water leaves the pipe.",
+   "next": "Ask, \"And where does it go next?\""
+  },
+  "one-wall-is-like-another": {
+   "means": "Your child may not see what rests on it.",
+   "next": "Ask, \"What sits on top of this part?\""
+  },
+  "stays-in-danger": {
+   "means": "Your child may not see yet who could get hurt.",
+   "next": "Ask, \"Who could get hurt here, and what moves them away from the danger?\""
+  },
+  "goes-by-the-look": {
+   "means": "Your child may think you can see heat, germs or danger.",
+   "next": "Ask, \"What can we not see here? How could we find out safely?\""
+  }
+ },
+ "tasks": {
+  "who-can-help": {
+   "title": "Who can help?",
+   "about": "This checks whether your child can find the right helper for a trouble."
+  },
+  "how-it-hangs-together": {
+   "title": "How it hangs together",
+   "about": "This checks whether your child can explain how parts of a home work together."
+  },
+  "which-wall-carries": {
+   "title": "Which wall carries?",
+   "materials": "Index cards or cereal-box cardboard, tape, one thin sheet of card or stiff paper as the roof, and small light books or a bag of rice.",
+   "setup": "Build a room together, as long as your arm from the elbow to the fingers: {plan}. Lay the roof on top with a small weight in its middle.",
+   "say": "\"Bet: what happens?\" Then {test}. Likely: {out}. Ask, \"How can you tell a wall that carries from one that only divides? Can you see it in a real house from the room?\" (Often not, which is why an expert looks first.)",
+   "watch": [
+    {
+     "see": "Looks for what lies on top of the wall.",
+     "means": "Your child may follow the weight down to the ground.",
+     "next": "Ask, \"And what does the foundation carry?\""
+    },
+    {
+     "see": "Sees that the roof does not sag.",
+     "means": "The card is too stiff or the weight too small.",
+     "next": "Use a thinner sheet, or add one more book."
+    },
+    {
+     "see": "Thinks thick walls carry and thin ones do not.",
+     "means": "That is often true, not always.",
+     "next": "Say, \"What sits on it decides.\""
+    }
+   ],
+   "safety": "Light things only. Real walls: nobody hits, cuts or drills them.",
+   "values": {
+    "two long outer walls and one wall across the middle that touches the roof": "two long outer walls and one wall across the middle that touches the roof",
+    "two long outer walls and one short wall inside that does not reach the roof": "two long outer walls and one short wall inside that does not reach the roof",
+    "two long outer walls only": "two long outer walls only",
+    "take the middle one out": "take the middle one out",
+    "take the short one out": "take the short one out",
+    "lay books on the roof one by one, then add a wall in the middle and try again": "lay books on the roof one by one, then add a wall in the middle and try again",
+    "the roof sags in the middle: this wall carried some of it": "the roof sags in the middle, because this wall carried some of it",
+    "nothing changes: it only divided the room": "nothing changes, because it only divided the room",
+    "with the middle wall it carries more": "with the middle wall it carries more"
+   }
+  },
+  "air-behind-the-water": {
+   "title": "Air behind the water",
+   "materials": "{thing}, a sink or a basin, and a towel.",
+   "setup": "Make any hole yourself. Your child bets first.",
+   "say": "Do it: {act}. Ask, \"What happened?\" {out}. Ask, \"What had to come in before the water could go out?\" Then ask, \"A pipe goes from the drains up through the roof. What is it for?\" (It lets air in, and smells out.) Your child draws a house with that pipe.",
+   "watch": [
+    {
+     "see": "Says air must get in.",
+     "means": "Your child may be able to explain a gurgling sink.",
+     "next": "Ask, \"What if a bird built a nest on that pipe?\""
+    },
+    {
+     "see": "Says the finger holds the water.",
+     "means": "That is close: it holds the air out.",
+     "next": "Ask, \"What does the finger really touch?\""
+    },
+    {
+     "see": "Finds that it does not work.",
+     "means": "A leak lets air in.",
+     "next": "Press the finger flat, or tape the seam."
+    }
+   ],
+   "safety": "Wipe the floor. Use plastic, not glass.",
+   "values": {
+    "a straw full of water, a finger on top": "A straw full of water, with a finger on top",
+    "a plastic bottle full of water, held upside down over the sink": "A plastic bottle full of water, held upside down over the sink",
+    "a juice or milk carton with a small hole near the bottom, cap on": "A juice or milk carton with a small hole near the bottom, cap on",
+    "lift it out of the plastic cup, then take the finger away": "lift it out of the plastic cup, then take the finger away",
+    "let it run out; then again with a bendy straw from the outside to the air inside": "let it run out, then do it again with a bendy straw from the outside to the air inside",
+    "open the cap": "open the cap",
+    "the water stays in until air can come in at the top": "The water stays in until air can come in at the top",
+    "without the straw it gulps; with the straw it runs smoothly and faster": "Without the straw it gulps, and with the straw it runs smoothly and faster",
+    "with the cap on it soon only drips; with the cap off it runs": "With the cap on it soon only drips, and with the cap off it runs"
+   }
+  }
+ },
+ "lines": {
+  "help": "Whom does a grown-up call? Tap one. Then tap the check mark.",
+  "help.why": "Each helper has learned one part of the home.",
+  "help.el": "This is about wires and power. An electrician is trained for it.",
+  "help.pl": "This is about pipes, valves or drains. A plumber mends them.",
+  "help.ht": "This is about warm or cool air from the machine. A heating technician knows it.",
+  "help.rf": "This is about the cover that keeps rain out. A roofer is trained to work up there.",
+  "home.power": "Why does no water come? Tap one. Then tap the check mark.",
+  "home.power.why": "One system needs another. Homes on city water often still have water.",
+  "home.up": "How does it get up there? Tap one. Then tap the check mark.",
+  "home.up.why": "A pump or a water tower pushes it. Used water runs down by its own weight.",
+  "home.drain": "How must it lie? Tap one. Then tap the check mark.",
+  "home.drain.why": "Water runs down by itself, never up.",
+  "home.vent": "Why? Tap one. Then tap the check mark.",
+  "home.vent.why": "Water that runs out needs air behind it, like juice from a can with only one hole.",
+  "home.wall": "Who must look first? Tap one. Then tap the check mark.",
+  "home.wall.why": "Some walls carry the floor above. Without them it can fall.",
+  "home.stain": "Why? Tap one. Then tap the check mark.",
+  "home.stain.why": "Water follows wood and pipes downhill before it drops.",
+  "home.furnace": "Why? Tap one. Then tap the check mark.",
+  "home.furnace.why": "The gas makes the heat, and the fan brings it to the rooms.",
+  "home.gas": "What do you do? Tap one. Then tap the check mark.",
+  "home.gas.why": "One spark can light the gas. Touch no switch and use no phone inside. Call 911 or the gas company from well away outside.",
+  "home.door": "What might be moving? Tap one. Then tap the check mark.",
+  "home.door.why": "The walls stand on the foundation. When it sinks a little, frames go crooked. A grown-up has it looked at."
+ }
+}

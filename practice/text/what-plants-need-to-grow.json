@@ -1,0 +1,166 @@
+{
+ "title": "What plants need",
+ "intro": "Most plants need light, water, air, minerals and room to grow, and they make their own food in their leaves, so soil is not their food. Too much water harms them, and a sign that something is wrong can have more than one cause.",
+ "errors": {},
+ "tasks": {
+  "thirsty-or-not": {
+   "title": "Thirsty or not",
+   "materials": "You need {plant} in a pot with a hole in the bottom, a small cup of water and a saucer.",
+   "setup": "Do not water it first.",
+   "say": "Ask, \"Does it want water today? How can we find out?\" Your child puts a finger in the soil beside the plant, up to the first bend. That only reaches the top, so you feel too, about an inch down. If it feels dry down there, water it slowly until a little runs into the saucer, then tip that out. If it feels damp, wait. Look again {again}. Some plants, such as cactus, like to be quite dry.",
+   "watch": [
+    {
+     "see": "Feels the soil and decides by that.",
+     "means": "Your child may see that a plant does not always want water.",
+     "next": "Ask, \"How will we know next time?\""
+    },
+    {
+     "see": "Wants to water in any case.",
+     "means": "Watering is fun.",
+     "next": "Let your child water a stone outside, or fill the cup for when the soil is dry."
+    },
+    {
+     "see": "Goes by the leaves.",
+     "means": "Hanging leaves can mean thirst, or too much water.",
+     "next": "Check with a finger as well."
+    },
+    {
+     "see": "Says yes at once, without checking.",
+     "means": "Your child may think more is better.",
+     "next": "Feel first, then decide together."
+    }
+   ],
+   "safety": "Use only plants that are not poisonous, and no tasting. Wash hands after touching soil. Wipe up spills. With a group or class, ask families about plant, seed and food allergies first. Mold and pollen bother some people.",
+   "values": {
+    "a pot of herbs": "some herbs",
+    "a pot of seedlings": "some seedlings"
+   }
+  },
+  "plant-doctor": {
+   "title": "Plant doctor",
+   "materials": "You need paper and a crayon to draw the plant, or you can just tell it.",
+   "setup": "Draw or tell the clues.",
+   "say": "\"Here is {who} with a plant that is not well. {clues}.\" Ask, \"What could be wrong? What makes you think so?\" Then ask, \"What would you do?\" For you, it most likely needs {ans}. What may help: {help}. Then look at a plant you have and ask, \"How is that one?\"",
+   "watch": [
+    {
+     "see": "Uses the clues to choose.",
+     "means": "Your child is reasoning from signs.",
+     "next": "Change one clue and ask, \"{flip}\""
+    },
+    {
+     "see": "Says water each time.",
+     "means": "This is right when the soil is dry, and a fair start when the pot dries out fast. Otherwise, water is the need children meet first.",
+     "next": "Tell all the clues again, slowly, and ask, \"What else do you notice?\""
+    },
+    {
+     "see": "Says to give it food or medicine.",
+     "means": "That fits people.",
+     "next": "Ask, \"How does a plant get its food?\""
+    },
+    {
+     "see": "Says it is sad.",
+     "means": "This is a way to say it is not well.",
+     "next": "Ask, \"What would help it?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "and if the soil were quite dry and the leaves hung down?": "And if the soil were quite dry and the leaves hung down?",
+    "and if the soil were soaking wet?": "And if the soil were soaking wet?",
+    "and if the soil were quite dry?": "And if the soil were quite dry?",
+    "and if no roots were showing and the soil stayed wet?": "And if no roots were showing and the soil stayed wet?"
+   }
+  },
+  "wrong-present": {
+   "title": "The wrong present",
+   "materials": "You need {who}, and a plant to look at or a drawn one.",
+   "setup": "This is pretend only, and nothing goes on the real plant.",
+   "say": "Speak for {who}. \"I brought your plant {gift}. {why}.\" Then ask your child, \"What would you tell me?\" For you: {ans}. Then ask, \"What would be a good present for a plant?\"",
+   "watch": [
+    {
+     "see": "Tells why it does not help.",
+     "means": "Your child may know how a plant lives.",
+     "next": "Still speaking for {who}, ask, \"And where does its food come from?\""
+    },
+    {
+     "see": "Says no, but gives no reason.",
+     "means": "The knowing often comes before the words.",
+     "next": "Offer two reasons and let your child choose."
+    },
+    {
+     "see": "Says \"thank you\" and gives it.",
+     "means": "Your child may be being kind, or the gift may make sense to them.",
+     "next": "Say, \"Let us think what the plant would do with it.\""
+    },
+    {
+     "see": "Invents a better gift.",
+     "means": "Your child is thinking of the plant.",
+     "next": "Ask, \"What would that do for it?\""
+    }
+   ],
+   "safety": "No tasting. Wash hands after touching plants.",
+   "values": {
+    "a toy bear": "your toy bear",
+    "a sock puppet": "your sock puppet"
+   }
+  },
+  "no-soil-at-all": {
+   "title": "No soil at all",
+   "materials": "You need {start}, a small plastic cup or saucer, and water.",
+   "setup": "Get it ready like this: {prep}. Stand it in a little water in a bright place. Change the water every two days.",
+   "say": "Ask, \"There is no soil here. Do you think anything will grow? Where?\" Look every two or three days, most of all at {watch2}. For you, the usual result: {usual}. Ask, \"What did it have, if it had no soil?\" For you: water, air and light, and what was stored in it. To go on growing for long it needs minerals too, and soil is where most plants get them.",
+   "watch": [
+    {
+     "see": "Guesses, then looks closely.",
+     "means": "Your child is testing an idea.",
+     "next": "Ask, \"What will happen if we put it in soil now?\""
+    },
+    {
+     "see": "Says it cannot grow without soil.",
+     "means": "That fits most plants a child has seen.",
+     "next": "Keep the guess and look again."
+    },
+    {
+     "see": "Says the water is its food.",
+     "means": "Water is part of it.",
+     "next": "Say, \"It makes food with water, air and light.\""
+    },
+    {
+     "see": "It goes soft or smells.",
+     "means": "That happens, and the water may be old.",
+     "next": "Throw it out, and start with two or three pieces this time."
+    }
+   ],
+   "safety": "You do the cutting. Use a plastic cup, not glass, keep the water shallow, and keep it out of reach of babies. No tasting once it has stood in water. Wash hands after. Keep pets away. With a group or class, ask families about plant, seed and food allergies first. A piece of raw carrot is a choking risk for a child under 3 or one who mouths things."
+  },
+  "house-for-a-plant": {
+   "title": "A home for a plant",
+   "materials": "You need {pretend}.",
+   "setup": "Say that this is a plant that likes plenty of light.",
+   "say": "\"This plant has come to live here. Walk about with me. Where would it grow well? What does it get there? Now {then}.\" For you: a good place is near a window, away from a heater, where water can be brought. A poor place is a cupboard or a dark corner. Then ask, \"Is there any place where we would forget to water it?\"",
+   "watch": [
+    {
+     "see": "Chooses by light and says so.",
+     "means": "Your child may be thinking of what the plant needs.",
+     "next": "Ask, \"And is it easy to water there?\""
+    },
+    {
+     "see": "Chooses a pretty or favorite place.",
+     "means": "Your child is thinking of people, which counts too.",
+     "next": "Ask, \"How much light comes in there?\""
+    },
+    {
+     "see": "Puts it outdoors.",
+     "means": "There is light and rain out there.",
+     "next": "Ask, \"What about a very cold or very hot day?\""
+    },
+    {
+     "see": "Puts it in their own bed.",
+     "means": "Your child wants to look after it.",
+     "next": "Ask, \"Where will it find light when the blanket is up?\""
+    }
+   ],
+   "safety": "Keep windows closed or guarded, with no climbing on sills. Keep away from blind and curtain cords. For a real plant later, choose one that is not poisonous and keep it out of reach of babies and pets."
+  }
+ }
+}

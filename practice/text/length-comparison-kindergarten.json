@@ -1,0 +1,189 @@
+{
+ "title": "Longer or shorter",
+ "intro": "Your child is learning to compare two lengths fairly by looking at both ends, which is easiest with one end of each level. One thing can be longer than this and shorter than that, a bent way can be longer than a straight one, and comparing can answer a question before you try.",
+ "errors": {
+  "mixed-up-lengths": {
+   "means": "Your child may be guessing, or not looking at both ends.",
+   "next": "Lay two straws with one end level and look at the other end."
+  },
+  "picks-longer-always": {
+   "means": "Your child may hear shorter as longer, which is common in younger children.",
+   "next": "Use both words in one turn: this one is longer, this one is shorter."
+  },
+  "looks-at-one-end": {
+   "means": "Your child may look at one end only.",
+   "next": "Slide the two until one end of each is level, then look again."
+  }
+ },
+ "tasks": {
+  "unfair-start": {
+   "title": "The toy that cheats",
+   "materials": "Two soft toys, one clearly taller, and a thick book.",
+   "setup": "Put the toys side by side, both facing your child. Then set up the trick: {trick}.",
+   "say": "\"Which toy has the longer body, from top to feet? How can we find out for sure?\" Your child may move them. The answer is {ans}.",
+   "watch": [
+    {
+     "see": "Puts both flat on the floor, or lays both straight, side by side with feet level.",
+     "means": "Your child may know what makes it fair.",
+     "next": "Try two other toys and ask what has to be the same."
+    },
+    {
+     "see": "Picks the one whose head is higher now.",
+     "means": "Your child may look at one end only, which is common.",
+     "next": "{help}"
+    },
+    {
+     "see": "Picks right without moving them.",
+     "means": "Your child may see past the trick.",
+     "next": "Ask, \"How would you show someone who does not believe you?\""
+    },
+    {
+     "see": "Picks a favorite, or the toy that is bigger all over.",
+     "means": "Longer may mean bigger or better to your child here.",
+     "next": "Run a finger from top to feet on each."
+    }
+   ],
+   "safety": "Keep the thick book flat on the floor, and do not let your child stand on it.",
+   "values": {
+    "the one sitting down; stand it up to see": "the one sitting down (stand it up to see)",
+    "look at the feet: do they start at the same place?": "Look at the feet together and ask if they start at the same place.",
+    "ask: is one lying and one standing? what if both lay down?": "Ask, \"Is one lying and one standing? What if both lay down?\"",
+    "ask: is one sitting and one standing? what if both stood?": "Ask, \"Is one sitting and one standing? What if both stood?\""
+   }
+  },
+  "will-it-reach": {
+   "title": "Will it reach",
+   "materials": "You need {a} and {b}.",
+   "setup": "Do not line anything up yet.",
+   "say": "\"{job} Is it long enough? Guess first.\" Then, \"How can we find out?\" Let your child try it. Check for yourself too, because the answer depends on your things.",
+   "watch": [
+    {
+     "see": "Puts one end level and looks at the other end.",
+     "means": "Your child can compare without being told how.",
+     "next": "Find something that is only just long enough."
+    },
+    {
+     "see": "Lays it in the middle and checks both ends.",
+     "means": "It is a good way too, since both ends count.",
+     "next": "Ask how much is left over at each end."
+    },
+    {
+     "see": "Decides by looking.",
+     "means": "Your child may not see a need to check.",
+     "next": "Ask, \"How could you show me?\""
+    },
+    {
+     "see": "Says it reaches, with the ends not level.",
+     "means": "Your child may be looking at one end only.",
+     "next": "Ask, \"Where does it start? Is that where it should start?\""
+    }
+   ],
+   "safety": "Use things with no sharp ends, and keep the spoon away from faces. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "a shoebox, lid off": "a shoebox with the lid off",
+    "the spoon has to lie flat along the bottom of the box": "The spoon has to lie flat along the bottom of the box.",
+    "the towel has to be as long as you, from head to feet, when you lie down": "The towel has to be as long as you, from head to feet, when you lie down.",
+    "the strip has to go all the way along the longest edge of the book": "The strip has to go all the way along the longest edge of the book.",
+    "the paper has to show all of the shoe when we draw round it": "The paper has to show all of the shoe when we draw around it.",
+    "a sheet of paper and a crayon": "a sheet of paper, plus a crayon"
+   }
+  },
+  "longer-and-shorter-at-once": {
+   "title": "The one in the middle",
+   "materials": "You need {s}, {m} and {l}.",
+   "setup": "Lay them side by side with one end of each level. For you to know: the shortest is {s}, and the longest is {l}. Check that this is true of your own things.",
+   "say": "Point to {m}. \"What is this one longer than?\" Then, \"What is it shorter than?\" Then, \"How can it be both?\"",
+   "watch": [
+    {
+     "see": "Answers both and says it depends what it is next to.",
+     "means": "Your child may know the words need two things.",
+     "next": "Add something else and ask where it goes."
+    },
+    {
+     "see": "Answers one and gets stuck on the other.",
+     "means": "Your child may think a thing is either long or short.",
+     "next": "Hide the longest one ({l}) and ask. Then hide the shortest ({s}) and ask."
+    },
+    {
+     "see": "Swaps the two answers.",
+     "means": "The words may be mixed up.",
+     "next": "Point and say, \"This one is longer than this one.\""
+    },
+    {
+     "see": "Says it is the middle one.",
+     "means": "It is true, and a good way to see it.",
+     "next": "Ask what is on each side of it."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Point the pencil away from faces."
+  },
+  "two-roads": {
+   "title": "Two toy roads",
+   "materials": "{total} {units}, all the same length, and a small toy to walk.",
+   "setup": "Make a straight road of {s} {units} end to end. Below it, make a zigzag road of {b} {units} end to end. Start and end it level with the straight one.",
+   "say": "\"The toy walks each road from start to end. On which road does it walk farther? How can you tell?\" Then your child walks the toy and counts the {units} on each road. The answer is the bent road, {b} against {s}.",
+   "watch": [
+    {
+     "see": "Says the bent one, because of the turns or by counting.",
+     "means": "Your child may follow the whole path and not only the ends.",
+     "next": "Make a third road, the longest that fits in the same space."
+    },
+    {
+     "see": "Says they are the same, because they start and end together.",
+     "means": "Your child may look only at the ends, which is common.",
+     "next": "Walk both with a finger at the same speed."
+    },
+    {
+     "see": "Says the straight one.",
+     "means": "Your child may hear longer as straighter, or as stretched out.",
+     "next": "Pull the bent road out straight and compare."
+    },
+    {
+     "see": "Counts well and cannot say what it means.",
+     "means": "The count is there and the link is new.",
+     "next": "Ask, \"Which road has more to walk on?\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things."
+  },
+  "mend-the-measure": {
+   "title": "Fix my measuring",
+   "materials": "Matching {units}, all the same length, and {long}. 8 teaspoons or 12 crayons are enough.",
+   "setup": "Lay {units} along {long}, from end to end of it, but {slip}. Keep spares close by.",
+   "say": "Count the ones you laid. \"I say it is this many {units} long. Is that a fair way? What would you change?\" Let your child mend it and count. {effect}",
+   "watch": [
+    {
+     "see": "Makes them touch, end to end, in one line.",
+     "means": "Your child may know that no part may be left out or covered twice.",
+     "next": "Ask, \"Will it take more or fewer with something shorter than these?\""
+    },
+    {
+     "see": "Sees nothing wrong.",
+     "means": "Your child may look at the number and not at what is covered.",
+     "next": "Run a finger along and ask what is measured here, and here."
+    },
+    {
+     "see": "Mends one place only.",
+     "means": "It is a start.",
+     "next": "Go along together and check each join."
+    },
+    {
+     "see": "Counts without looking at the line.",
+     "means": "Counting may be the easy part.",
+     "next": "Ask, \"Did we cover all of it, once?\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "leaves gaps between them": "leave gaps between them",
+    "some lie partly on top of the next": "let some lie partly on top of the next",
+    "with the gaps closed, it takes more of them": "With the gaps closed, it takes more of them.",
+    "laid out flat, it takes fewer of them": "Laid out flat, it takes fewer of them."
+   }
+  },
+  "longer-shorter-uneven": {
+   "title": "Bars that start uneven",
+   "about": "The two bars do not start level, so this checks whether your child looks at both ends before picking one."
+  }
+ }
+}

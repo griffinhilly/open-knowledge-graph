@@ -1,0 +1,574 @@
+{
+ "topic": "sorting-by-attributes-logic",
+ "understand": {
+  "rule": "a rule must let in everything that is in and keep out everything that is out",
+  "clear": "a rule is clear when two people get the same groups",
+  "choice": "which rule is best depends on what you want to find out",
+  "edge": "a thing that fits nowhere shows that the rule needs mending"
+ },
+ "can": {
+  "find": {
+   "claim": "recognize",
+   "does": "finds the rule that fits what is in and what is out"
+  },
+  "clear": {
+   "claim": "recognize",
+   "does": "tells a clear rule from one that depends on the person"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes a rule that somebody else can follow"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "sorts one set in several ways and says what each way shows"
+  },
+  "edge": {
+   "claim": "explain",
+   "does": "mends a rule when a thing fits nowhere"
+  }
+ },
+ "errors": {
+  "leaves-one-in-thing-out": {
+   "looks": "picks a rule that does not fit all that is in",
+   "suggests": "may stop after the first one or two things",
+   "next": "test the rule on each thing that is in"
+  },
+  "lets-in-what-is-out": {
+   "looks": "picks a rule that is true of what is in, but also of what is out",
+   "suggests": "may not look at the things that are out",
+   "next": "test the rule on each thing that is out: it must say no"
+  },
+  "does-not-trust-a-clear-rule": {
+   "looks": "says that a clear rule would come out differently",
+   "suggests": "may think of slips that people make",
+   "next": "try it with five things and two people"
+  },
+  "takes-own-view-for-the-rule": {
+   "looks": "says that everyone would sort the same",
+   "suggests": "may feel sure of the own view",
+   "next": "ask: is a full bucket heavy for you? would a strong grown-up say so too?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-rule-fits",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "rule-hunt",
+    "items": [
+     {
+      "id": "even",
+      "show": "In: 4, 10, 26. Out: 7, 13, 5.",
+      "a": "even numbers",
+      "no": {
+       "numbers under 20": "leaves-one-in-thing-out",
+       "numbers": "lets-in-what-is-out"
+      }
+     },
+     {
+      "id": "wear",
+      "show": "In: sock, glove, hat. Out: spoon, cup, lamp.",
+      "a": "things to wear",
+      "no": {
+       "things for the feet": "leaves-one-in-thing-out",
+       "things in a house": "lets-in-what-is-out"
+      }
+     },
+     {
+      "id": "fives",
+      "show": "In: 5, 15, 40. Out: 12, 33, 8.",
+      "a": "ends in 5 or 0",
+      "no": {
+       "odd numbers": "leaves-one-in-thing-out",
+       "numbers less than 50": "lets-in-what-is-out"
+      }
+     },
+     {
+      "id": "fly",
+      "show": "In: robin, bat, butterfly. Out: dog, snake, trout.",
+      "a": "animals that fly",
+      "no": {
+       "birds": "leaves-one-in-thing-out",
+       "animals": "lets-in-what-is-out"
+      }
+     },
+     {
+      "id": "sides",
+      "show": "In: triangle, square, hexagon. Out: circle, oval.",
+      "a": "only straight sides",
+      "no": {
+       "shapes with four sides": "leaves-one-in-thing-out",
+       "flat shapes": "lets-in-what-is-out"
+      }
+     },
+     {
+      "id": "yellow",
+      "show": "In: banana, lemon, canary. Out: cherry, crow, lime.",
+      "a": "yellow things",
+      "no": {
+       "fruit": "leaves-one-in-thing-out",
+       "things from nature": "lets-in-what-is-out"
+      }
+     },
+     {
+      "id": "letters",
+      "show": "In: cat, sun, pig. Out: horse, tree, frog.",
+      "a": "words with 3 letters",
+      "no": {
+       "animals": "leaves-one-in-thing-out",
+       "words without an e": "lets-in-what-is-out"
+      }
+     },
+     {
+      "id": "digits",
+      "show": "In: 12, 21, 30. Out: 14, 25, 8.",
+      "a": "digits add up to 3",
+      "no": {
+       "even numbers": "leaves-one-in-thing-out",
+       "two-digit numbers": "lets-in-what-is-out"
+      }
+     },
+     {
+      "id": "wheels",
+      "show": "In: bicycle, car, wagon. Out: boat, sled, horse.",
+      "a": "has wheels",
+      "no": {
+       "has a motor": "leaves-one-in-thing-out",
+       "can carry a person": "lets-in-what-is-out"
+      }
+     },
+     {
+      "id": "days",
+      "show": "In: Monday, Friday, Sunday. Out: Tuesday, Thursday, Wednesday.",
+      "a": "words with 6 letters",
+      "no": {
+       "days of the weekend": "leaves-one-in-thing-out",
+       "days of the week": "lets-in-what-is-out"
+      }
+     },
+     {
+      "id": "tails",
+      "show": "In: p, q, g. Out: b, d, h.",
+      "a": "has a tail that hangs down",
+      "no": {
+       "comes after n": "leaves-one-in-thing-out",
+       "is a letter": "lets-in-what-is-out"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "would-two-people-agree",
+   "can": "clear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "clear-rule",
+    "groups": {
+     "same": "they get the same groups",
+     "differs": "their groups may differ"
+    },
+    "items": [
+     {
+      "t": "has wheels, has no wheels",
+      "g": "same",
+      "e": {
+       "differs": "does-not-trust-a-clear-rule"
+      }
+     },
+     {
+      "t": "longer than this pencil, or not",
+      "g": "same",
+      "e": {
+       "differs": "does-not-trust-a-clear-rule"
+      }
+     },
+     {
+      "t": "even numbers, odd numbers",
+      "g": "same",
+      "e": {
+       "differs": "does-not-trust-a-clear-rule"
+      }
+     },
+     {
+      "t": "more than 100 pages, or not",
+      "g": "same",
+      "e": {
+       "differs": "does-not-trust-a-clear-rule"
+      }
+     },
+     {
+      "t": "has a zipper, has none",
+      "g": "same",
+      "e": {
+       "differs": "does-not-trust-a-clear-rule"
+      }
+     },
+     {
+      "t": "has three corners, or not",
+      "g": "same",
+      "e": {
+       "differs": "does-not-trust-a-clear-rule"
+      }
+     },
+     {
+      "t": "weighs more than one pound, or not",
+      "g": "same",
+      "e": {
+       "differs": "does-not-trust-a-clear-rule"
+      }
+     },
+     {
+      "t": "words with an e, words without an e",
+      "g": "same",
+      "e": {
+       "differs": "does-not-trust-a-clear-rule"
+      }
+     },
+     {
+      "t": "made before 2020, or not",
+      "g": "same",
+      "e": {
+       "differs": "does-not-trust-a-clear-rule"
+      }
+     },
+     {
+      "t": "floats in this bowl of water, or sinks",
+      "g": "same",
+      "e": {
+       "differs": "does-not-trust-a-clear-rule"
+      }
+     },
+     {
+      "t": "starts with A to M, starts with N to Z",
+      "g": "same",
+      "e": {
+       "differs": "does-not-trust-a-clear-rule"
+      }
+     },
+     {
+      "t": "has a lid, has no lid",
+      "g": "same",
+      "e": {
+       "differs": "does-not-trust-a-clear-rule"
+      }
+     },
+     {
+      "t": "nice, not nice",
+      "g": "differs",
+      "e": {
+       "same": "takes-own-view-for-the-rule"
+      }
+     },
+     {
+      "t": "heavy, not heavy",
+      "g": "differs",
+      "e": {
+       "same": "takes-own-view-for-the-rule"
+      }
+     },
+     {
+      "t": "easy words, hard words",
+      "g": "differs",
+      "e": {
+       "same": "takes-own-view-for-the-rule"
+      }
+     },
+     {
+      "t": "good books, boring books",
+      "g": "differs",
+      "e": {
+       "same": "takes-own-view-for-the-rule"
+      }
+     },
+     {
+      "t": "large numbers, small numbers",
+      "g": "differs",
+      "e": {
+       "same": "takes-own-view-for-the-rule"
+      }
+     },
+     {
+      "t": "old toys, new toys",
+      "g": "differs",
+      "e": {
+       "same": "takes-own-view-for-the-rule"
+      }
+     },
+     {
+      "t": "loud songs, quiet songs",
+      "g": "differs",
+      "e": {
+       "same": "takes-own-view-for-the-rule"
+      }
+     },
+     {
+      "t": "pretty colors, other colors",
+      "g": "differs",
+      "e": {
+       "same": "takes-own-view-for-the-rule"
+      }
+     },
+     {
+      "t": "funny pictures, serious pictures",
+      "g": "differs",
+      "e": {
+       "same": "takes-own-view-for-the-rule"
+      }
+     },
+     {
+      "t": "useful, not useful",
+      "g": "differs",
+      "e": {
+       "same": "takes-own-view-for-the-rule"
+      }
+     },
+     {
+      "t": "a long walk, a short walk",
+      "g": "differs",
+      "e": {
+       "same": "takes-own-view-for-the-rule"
+      }
+     },
+     {
+      "t": "smells strong, or not",
+      "g": "differs",
+      "e": {
+       "same": "takes-own-view-for-the-rule"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "your-rule-my-hands",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "ten books"
+     },
+     {
+      "m": "ten pieces of clean clothing"
+     },
+     {
+      "m": "ten closed cans, boxes and packets from the kitchen"
+     },
+     {
+      "m": "ten toys or tools from the desk, such as pens, erasers and clips"
+     }
+    ]
+   },
+   "materials": "{m} | paper | pencil",
+   "setup": "all in one pile",
+   "ask": "your child thinks of a rule and writes it down in one sentence, without showing the pile sorted | you sort by exactly what is written, nothing more | then: did it come out as you meant it? if not, what must the sentence say?",
+   "watch": [
+    {
+     "see": "the sentence works at once",
+     "means": "may have thought of the hard cases",
+     "next": "ask: what if we add something new? find a thing that makes it hard"
+    },
+    {
+     "see": "says: you know what I mean",
+     "means": "the rule is in the head, not on the paper",
+     "next": "sort one thing wrongly, in a way that the sentence allows"
+    },
+    {
+     "see": "mends the sentence after seeing the groups",
+     "means": "just how clear rules are made",
+     "next": "try the new sentence with another person"
+    },
+    {
+     "see": "writes two rules in one, such as red or large",
+     "means": "it can work if it says where a small red thing goes",
+     "next": "ask: what about one that is both?"
+    }
+   ],
+   "safety": "small things such as clips: choking risk for a child under 3 or one who mouths things | sharp tools stay out of the pile"
+  },
+  {
+   "id": "one-pile-three-questions",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "3, 8, 12, 15, 20, 21, 30, 7",
+      "q1": "which numbers can be shared fairly by two",
+      "q2": "which numbers come up when you count by threes",
+      "a1": "8, 12, 20, 30 can, and 3, 15, 21, 7 cannot",
+      "a2": "3, 12, 15, 21, 30 do, and 8, 20, 7 do not"
+     },
+     {
+      "s": "ant, whale, robin, bee, horse, eagle, shark, frog",
+      "q1": "which of these animals have six legs, four, two or none",
+      "q2": "which are larger than a person",
+      "a1": "ant and bee six; horse and frog four; robin and eagle two; whale and shark none",
+      "a2": "whale and horse are; with the shark it depends on the kind: some are longer than a car, some are shorter than a school ruler"
+     },
+     {
+      "s": "March, July, May, August, June, October, April, November",
+      "q1": "which months have 31 days",
+      "q2": "which come before summer vacation in your area",
+      "a1": "March, July, May, August, October have 31; June, April, November have 30",
+      "a2": "it depends on the place; ask where June goes and why"
+     }
+    ]
+   },
+   "materials": "eight slips of paper | pencil",
+   "setup": "write one on each slip: {s}",
+   "ask": "ask: how could you sort these so that we can see at once {q1}? | then sort again for this: {q2} | then find a third way of your own: what does that one show? | answer: first {a1}; then {a2}",
+   "watch": [
+    {
+     "see": "changes the groups to suit the question",
+     "means": "may see that a sort answers a question",
+     "next": "ask: which of the three would you use in a shop, a library or a game?"
+    },
+    {
+     "see": "asks which way is the right one",
+     "means": "each is right for its question",
+     "next": "ask: right for finding out what?"
+    },
+    {
+     "see": "changes the rule in the middle",
+     "means": "easy to do with many slips",
+     "next": "say the rule aloud before each slip"
+    },
+    {
+     "see": "third way is by looks or by the writing",
+     "means": "it counts if the rule is clear",
+     "next": "ask: could I do it without your help?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "where-does-this-one-go",
+   "can": "edge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "fruit, vegetable",
+      "e": "apple, pear; carrot, onion",
+      "o": "a tomato",
+      "a": "say what counts: with seeds inside, it is a fruit; used in salads and soups, it is a vegetable; both rules are fine if you say which"
+     },
+     {
+      "g": "has wheels, has no wheels",
+      "e": "car, bicycle; boat, sled",
+      "o": "a car with its wheels taken off",
+      "a": "say: has wheels now; or: is made to have wheels"
+     },
+     {
+      "g": "hot, cold",
+      "e": "boiling water, fire; ice, snow",
+      "o": "water from the tap at room temperature",
+      "a": "add a group in between, or give a limit in degrees"
+     },
+     {
+      "g": "living things, things that never lived",
+      "e": "dog, tree; stone, glass",
+      "o": "a wooden spoon",
+      "a": "add a group: was part of a living thing"
+     },
+     {
+      "g": "shapes with 3 corners, shapes with 4 corners",
+      "e": "triangles; squares, rectangles",
+      "o": "a circle",
+      "a": "add a group for no corners, or one for any other number"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "write the two groups as headings: {g} | place these first: {e}",
+   "ask": "ask: and where does this one go: {o}? | your child decides, or changes the rule or the groups | ask: is it clear now where everything goes? | ways that work: {a}",
+   "watch": [
+    {
+     "see": "sharpens the rule, or adds a group",
+     "means": "may see that a hard case tests the rule",
+     "next": "ask: does your new rule still fit the things we placed first?"
+    },
+    {
+     "see": "puts it somewhere without a word",
+     "means": "ask for the reason",
+     "next": "say: somebody else would put it in the other group; what do you tell them?"
+    },
+    {
+     "see": "leaves it out",
+     "means": "then the sort is not finished",
+     "next": "ask: how could the groups be changed so that nothing is left?"
+    },
+    {
+     "see": "says that it belongs in both",
+     "means": "it can: two circles that overlap show that",
+     "next": "draw them; what goes in the middle?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "sorting real things, two rules at once": "sorting-by-attributes",
+  "counting the groups in a graph": "data-and-graphs-intro"
+ },
+ "sources": [
+  "https://www.oise.utoronto.ca/robertson/lesson-plans/sorting-children",
+  "https://nrich.maths.org/14844"
+ ],
+ "lines": {
+  "clear-rule": "Two people sort the same pile by this rule, without talking. What happens?",
+  "clear-rule.same": "the rule says exactly what to look at, so anyone gets the same groups",
+  "clear-rule.differs": "the rule leaves it to each person, by taste or with no fixed limit, so the groups may differ",
+  "rule-hunt.even": "Which rule fits?",
+  "rule-hunt.even.why": "26 is in, so under 20 fails; 7 is a number too, and it is out",
+  "rule-hunt.wear": "Which rule fits?",
+  "rule-hunt.wear.why": "a glove is not for the feet; a spoon is in a house too, and it is out",
+  "rule-hunt.fives": "Which rule fits?",
+  "rule-hunt.fives.why": "40 is not odd; 12 is less than 50, and it is out",
+  "rule-hunt.fly": "Which rule fits?",
+  "rule-hunt.fly.why": "a bat and a butterfly are no birds; a dog is an animal, and it is out",
+  "rule-hunt.sides": "Which rule fits?",
+  "rule-hunt.sides.why": "a triangle has three sides; a circle is flat too, and it is out",
+  "rule-hunt.yellow": "Which rule fits?",
+  "rule-hunt.yellow.why": "a canary is no fruit; a cherry comes from nature, and it is out",
+  "rule-hunt.letters": "Which rule fits?",
+  "rule-hunt.letters.why": "sun is no animal; frog has no e, and it is out",
+  "rule-hunt.digits": "Which rule fits?",
+  "rule-hunt.digits.why": "21 is not even; 14 has two digits, and it is out",
+  "rule-hunt.wheels": "Which rule fits?",
+  "rule-hunt.wheels.why": "a bicycle here has no motor; a boat carries people, and it is out",
+  "rule-hunt.days": "Which rule fits?",
+  "rule-hunt.days.why": "Monday is not on the weekend; Tuesday is a day of the week, and it is out",
+  "rule-hunt.tails": "Which rule fits?",
+  "rule-hunt.tails.why": "g comes before n; b is a letter, and it is out"
+ }
+}

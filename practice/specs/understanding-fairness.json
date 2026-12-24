@@ -1,0 +1,559 @@
+{
+ "topic": "understanding-fairness",
+ "understand": {
+  "ideas": "three ideas of fair: the same for each; more for who needs more; more for who did more; people mix them",
+  "none": "no one idea fits every time; it depends on what is being shared and why",
+  "ask": "before judging ask: what is the rule for, who decided, who had a say, what do I not know?",
+  "private": "a reason may be private: then a teacher can say: there is a reason, and need not tell it",
+  "feel": "feeling treated unfairly is worth looking into, also if it turns out to be fair in the end",
+  "say": "you may say that something is unfair: what happened, why, what you would like",
+  "harm": "being treated worse for skin, language, religion, a disability, being a girl or a boy is not fair: tell a grown-up, tell again if nobody listens"
+ },
+ "can": {
+  "idea": {
+   "claim": "recognize",
+   "does": "hears which idea of fair is behind a sentence"
+  },
+  "ask": {
+   "claim": "transfer",
+   "does": "picks what one has to know before judging"
+  },
+  "share": {
+   "claim": "produce",
+   "does": "shares out with numbers and gives reasons"
+  },
+  "veil": {
+   "claim": "explain",
+   "does": "makes a rule without knowing which part will be its own"
+  },
+  "say": {
+   "claim": "produce",
+   "does": "says that something is unfair, and to whom"
+  }
+ },
+ "errors": {
+  "mixes-same-and-need": {
+   "looks": "mixes the same for all with what each one needs",
+   "suggests": "both sound friendly",
+   "next": "ask: does each one get just as much here?"
+  },
+  "mixes-need-and-deed": {
+   "looks": "mixes needing something with having done something",
+   "suggests": "in both somebody gets more",
+   "next": "ask: does somebody get it because of what they did, or because of what they lack?"
+  },
+  "mixes-same-and-deed": {
+   "looks": "mixes the same for all with a reward",
+   "suggests": "has the word fair for both",
+   "next": "ask: would each one get as much, whatever they did?"
+  },
+  "goes-by-liking": {
+   "looks": "judges by who is a friend",
+   "suggests": "wants to stand by somebody",
+   "next": "ask: and if it were somebody you do not know?"
+  },
+  "looks-only-at-own-part": {
+   "looks": "asks only what they get themselves",
+   "suggests": "fears getting too little",
+   "next": "ask: what would one who is not in it want to know?"
+  },
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and say what makes it belong there"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-idea-of-fair",
+   "can": "idea",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "idea",
+    "groups": {
+     "same": "the same for each",
+     "need": "more for who needs more",
+     "did": "more for who did more"
+    },
+    "items": [
+     {
+      "t": "Everybody gets one, and nobody gets two.",
+      "g": "same",
+      "e": {
+       "need": "mixes-same-and-need",
+       "did": "mixes-same-and-deed"
+      }
+     },
+     {
+      "t": "There are four of us, so each one gets a quarter.",
+      "g": "same",
+      "e": {
+       "need": "mixes-same-and-need",
+       "did": "mixes-same-and-deed"
+      }
+     },
+     {
+      "t": "Each player is on for ten minutes.",
+      "g": "same",
+      "e": {
+       "need": "mixes-same-and-need",
+       "did": "mixes-same-and-deed"
+      }
+     },
+     {
+      "t": "Each of us has one vote.",
+      "g": "same",
+      "e": {
+       "need": "mixes-same-and-need",
+       "did": "mixes-same-and-deed"
+      }
+     },
+     {
+      "t": "It is a game, so big and small play by one rule.",
+      "g": "same",
+      "e": {
+       "need": "mixes-same-and-need",
+       "did": "mixes-same-and-deed"
+      }
+     },
+     {
+      "t": "Everyone pays one dollar.",
+      "g": "same",
+      "e": {
+       "need": "mixes-same-and-need",
+       "did": "mixes-same-and-deed"
+      }
+     },
+     {
+      "t": "We all came to buy a ticket, so we all wait in line.",
+      "g": "same",
+      "e": {
+       "need": "mixes-same-and-need",
+       "did": "mixes-same-and-deed"
+      }
+     },
+     {
+      "t": "He cannot see from there, so he gets the front seat.",
+      "g": "need",
+      "e": {
+       "same": "mixes-same-and-need",
+       "did": "mixes-need-and-deed"
+      }
+     },
+     {
+      "t": "She had no lunch, so she gets the bigger piece.",
+      "g": "need",
+      "e": {
+       "same": "mixes-same-and-need",
+       "did": "mixes-need-and-deed"
+      }
+     },
+     {
+      "t": "His leg is broken, so he may use the elevator.",
+      "g": "need",
+      "e": {
+       "same": "mixes-same-and-need",
+       "did": "mixes-need-and-deed"
+      }
+     },
+     {
+      "t": "She is the smallest, so she gets the highest stool.",
+      "g": "need",
+      "e": {
+       "same": "mixes-same-and-need",
+       "did": "mixes-need-and-deed"
+      }
+     },
+     {
+      "t": "He is cold, so he gets the second blanket.",
+      "g": "need",
+      "e": {
+       "same": "mixes-same-and-need",
+       "did": "mixes-need-and-deed"
+      }
+     },
+     {
+      "t": "She hears badly, so she sits near the speaker.",
+      "g": "need",
+      "e": {
+       "same": "mixes-same-and-need",
+       "did": "mixes-need-and-deed"
+      }
+     },
+     {
+      "t": "His shoes are too small, so he gets the new pair.",
+      "g": "need",
+      "e": {
+       "same": "mixes-same-and-need",
+       "did": "mixes-need-and-deed"
+      }
+     },
+     {
+      "t": "She raked two yards, so she gets twice as much.",
+      "g": "did",
+      "e": {
+       "same": "mixes-same-and-deed",
+       "need": "mixes-need-and-deed"
+      }
+     },
+     {
+      "t": "He picked most of the berries, so he takes home the most.",
+      "g": "did",
+      "e": {
+       "same": "mixes-same-and-deed",
+       "need": "mixes-need-and-deed"
+      }
+     },
+     {
+      "t": "They built the hut, so they may name it.",
+      "g": "did",
+      "e": {
+       "same": "mixes-same-and-deed",
+       "need": "mixes-need-and-deed"
+      }
+     },
+     {
+      "t": "She worked for three hours, so she gets more than I do.",
+      "g": "did",
+      "e": {
+       "same": "mixes-same-and-deed",
+       "need": "mixes-need-and-deed"
+      }
+     },
+     {
+      "t": "He ran fastest, so he gets the medal.",
+      "g": "did",
+      "e": {
+       "same": "mixes-same-and-deed",
+       "need": "mixes-need-and-deed"
+      }
+     },
+     {
+      "t": "She found the treasure, so she may open it.",
+      "g": "did",
+      "e": {
+       "same": "mixes-same-and-deed",
+       "need": "mixes-need-and-deed"
+      }
+     },
+     {
+      "t": "You cooked, so you get to pick the movie.",
+      "g": "did",
+      "e": {
+       "same": "mixes-same-and-deed",
+       "need": "mixes-need-and-deed"
+      }
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "what-must-you-know-first",
+   "can": "ask",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "know",
+    "items": [
+     {
+      "id": "pay",
+      "show": "Kim gets five dollars for raking leaves, Tom gets three. Is that fair?",
+      "a": "How much each one raked",
+      "no": {
+       "Whether Kim is a friend of mine": "goes-by-liking",
+       "Whether I would have got some money too": "looks-only-at-own-part"
+      }
+     },
+     {
+      "id": "cookie",
+      "show": "Ida gets the last cookie. Is that fair?",
+      "a": "Who has had one already",
+      "no": {
+       "How kind Ida has been to me": "goes-by-liking",
+       "Whether I like that kind of cookie": "looks-only-at-own-part"
+      }
+     },
+     {
+      "id": "recess",
+      "show": "The whole class has to stay in at recess. Is that fair?",
+      "a": "Who did what",
+      "no": {
+       "How much I like the teacher": "goes-by-liking",
+       "Whether I wanted to go out at all": "looks-only-at-own-part"
+      }
+     },
+     {
+      "id": "first",
+      "show": "Leo is first for the third time. Is that fair?",
+      "a": "How the turns were decided",
+      "no": {
+       "Whether Leo is popular": "goes-by-liking",
+       "When I will be first": "looks-only-at-own-part"
+      }
+     },
+     {
+      "id": "ball",
+      "show": "No ball games in the yard! Is that fair?",
+      "a": "What the rule is there for",
+      "no": {
+       "Who will be cross": "goes-by-liking",
+       "Whether I have a ball with me": "looks-only-at-own-part"
+      }
+     },
+     {
+      "id": "bed",
+      "show": "Raj may stay up longer than his sister. Is that fair?",
+      "a": "How much sleep each one needs",
+      "no": {
+       "Which of them I like": "goes-by-liking",
+       "How long I may stay up": "looks-only-at-own-part"
+      }
+     },
+     {
+      "id": "club",
+      "show": "Sam may not join the club. Is that fair?",
+      "a": "What reason they gave",
+      "no": {
+       "How much I like Sam": "goes-by-liking",
+       "Whether I am still in it": "looks-only-at-own-part"
+      }
+     },
+     {
+      "id": "jobs",
+      "show": "Eva has to wash the dishes today, and Ben does not. Is that fair?",
+      "a": "Who did it the last few times",
+      "no": {
+       "Who of them smiles more": "goes-by-liking",
+       "Whether I have to dry": "looks-only-at-own-part"
+      }
+     },
+     {
+      "id": "time",
+      "show": "Omar gets more time for a test. Is that fair?",
+      "a": "Whether there is a reason for it",
+      "no": {
+       "Whether Omar is good at soccer": "goes-by-liking",
+       "Whether I could do with it as well": "looks-only-at-own-part"
+      }
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "three-boxes-at-the-fence",
+   "can": "share",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "boxes": "three boxes",
+      "answer": "one each: Ana 170, Ben 140, Kim 105, so Kim does not see; Ana none, Ben one, Kim two: 140, 140, 135, all see"
+     },
+     {
+      "boxes": "two boxes",
+      "answer": "Ana and Ben one each: Kim does not see; both for Kim: 135, then Ben does not see; with two boxes there is no way for all three at once, so they need turns or another place"
+     },
+     {
+      "boxes": "four boxes",
+      "answer": "one each and one left over: Ana 170, Ben 140, Kim with two 135, all see; or Ana none and one box to sit on"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "draw a fence 130 cm high | three people want to look over it; the eyes are at this height when they stand on the ground: Ana 140 cm, Ben 110 cm, Kim 75 cm | there are {boxes}, each 30 cm high",
+   "ask": "ask: first, one box for each as far as they go: who can see now? work it out | then: is there a way for all three to see? | answer: {answer} | ask: which way do you find fair, and why? | then: what else could one change, apart from the boxes? some answers: a fence with gaps, take turns, look from somewhere else",
+   "watch": [
+    {
+     "see": "reckons it out and gives a reason",
+     "means": "may tell equal from fair in this case",
+     "next": "ask: when would one box each be the fairer way? answer: for instance when all of them want to sit on them"
+    },
+    {
+     "see": "says: one each, that is fair",
+     "means": "goes by the same for each",
+     "next": "ask: who can see now?"
+    },
+    {
+     "see": "says: Ana needs none",
+     "means": "sees the need",
+     "next": "ask: what if Ana says: but I had one too? what do you say to her?"
+    },
+    {
+     "see": "wants to try it with real boxes",
+     "means": "likes to do it",
+     "next": "only on the floor, with cups and dolls"
+    }
+   ],
+   "safety": "on paper only: nobody climbs on stacked boxes"
+  },
+  {
+   "id": "you-do-not-know-which-one",
+   "can": "veil",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "how a pizza is shared",
+      "roles": "one has done the cooking, one comes in hungry from a long walk",
+      "think": "hungry, cooked, or half each: each idea has something for it"
+     },
+     {
+      "what": "who may use the only computer",
+      "roles": "one has homework to do on it, one wants to talk to a grandmother far away",
+      "think": "fixed times; the thing that cannot wait first"
+     },
+     {
+      "what": "how a running game is played",
+      "roles": "one runs very fast, one is rolling in a wheelchair",
+      "think": "another course, other tasks, teams; it should be fun for both"
+     }
+    ]
+   },
+   "materials": "two slips of paper, a pencil",
+   "setup": "make a rule for: {what} | but: you do not know yet who you will be: {roles} | write the roles on slips and turn them face down",
+   "ask": "make the rule together; three sentences at most | only then does each of you draw a slip: that is who you are now | ask: is the rule still all right for you? what would you change? | something to think of: {think} | ask: how did it help not to know who you would be?",
+   "watch": [
+    {
+     "see": "thinks of all roles while making the rule",
+     "means": "may see a rule from outside",
+     "next": "ask: which rule at home should we look at like that? then do it truthfully"
+    },
+    {
+     "see": "makes a rule that suits itself",
+     "means": "forgets the slips",
+     "next": "say: careful, you may be the other one"
+    },
+    {
+     "see": "wants to change the rule after drawing",
+     "means": "now sees the other side",
+     "next": "good; ask: what had we not thought of?"
+    },
+    {
+     "see": "says: then nobody gets anything",
+     "means": "is being careful",
+     "next": "ask: is there a way in which it is good for both?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "that-is-not-fair-what-now",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Ida",
+      "story": "Ida sets the table every day, and her brother never does.",
+      "way": "I have set the table all week; he has not once; I would like us to take turns",
+      "end": "say: such things can be settled at home; try it with a list"
+     },
+     {
+      "who": "Omar",
+      "story": "Some say to Omar: you talk funny, you cannot be in our play.",
+      "way": "you leave me out because of how I speak; that is unfair",
+      "end": "say: that is not Omar's fault, and not for him to solve alone; he tells a teacher; if that one does not help, the next one: the principal, or a grown-up at home"
+     },
+     {
+      "who": "Finn",
+      "story": "The whole group lost its free time because two were loud. Finn had been quiet.",
+      "way": "I was quiet and still lost my free time; could only those who were loud put it right?",
+      "end": "say: if he feels safe with that teacher, he can say it calmly after class, perhaps with a friend beside him; if not, he tells another grown-up"
+     },
+     {
+      "who": "Zoe",
+      "story": "The coach says: girls may not be goalkeepers.",
+      "way": "I would like to try out for goalkeeper like everybody else",
+      "end": "say: being left out for being a girl is unfair; she tells a grown-up she trusts, who talks to the coach; if that does not help, the next one"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you tell, your child thinks along | say: {story}",
+   "ask": "ask: what is unfair here? | what would {who} like to have instead? | say it in three short parts: what happened, why it is unfair, what I would like | one way: {way} | whom could {who} say it to? | {end}",
+   "watch": [
+    {
+     "see": "says what happened and what should be different",
+     "means": "may speak up without insulting anybody",
+     "next": "ask: and if they say no? answer: ask for the reason, or ask somebody else"
+    },
+    {
+     "see": "says only: that is mean!",
+     "means": "feels it, has no words for it yet",
+     "next": "ask: what exactly should be different tomorrow?"
+    },
+    {
+     "see": "says: it is no use anyway",
+     "means": "may have tried it before",
+     "next": "ask: who would listen? take it seriously; do something yourself if it is real"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "being treated worse for who one is: not for a child to argue out alone; a grown-up steps in | being hit, hurt or scared, or touched when you do not want it, is never a question of fair shares, turns or rules: nobody has to give a good reason; go, and tell a grown-up; if that one does not help, the next one"
+  }
+ ],
+ "left_out": {
+  "turn or cut, is that fair among friends": "sharing-and-turn-taking",
+  "why a certain child in class gets help": "private; no health names in examples"
+ },
+ "sources": [
+  "https://time.com/4264968/child-justice-fairness/"
+ ],
+ "lines": {
+  "idea": "which idea of fair is behind this sentence?",
+  "idea.same": "each one gets just as much, whoever they are and whatever they did",
+  "idea.need": "somebody gets something because they lack it or cannot do without",
+  "idea.did": "somebody gets something because of what they did",
+  "know.pay": "What would help you most to decide?",
+  "know.pay.why": "if both raked the same, it looks odd; if Kim raked twice as long, it looks different",
+  "know.cookie": "What would help you most to decide?",
+  "know.cookie.why": "if all the others have had one, it is her turn",
+  "know.recess": "What would help you most to decide?",
+  "know.recess.why": "many people find it unfair to punish those who did nothing",
+  "know.first": "What would help you most to decide?",
+  "know.first.why": "if a die decided it, it is luck; if Leo decided it himself, it is something else",
+  "know.ball": "What would help you most to decide?",
+  "know.ball.why": "maybe a window broke, maybe somebody sleeps by day; then one can look for another place or time",
+  "know.bed": "What would help you most to decide?",
+  "know.bed.why": "younger children mostly need more sleep",
+  "know.club": "What would help you most to decide?",
+  "know.club.why": "full is one reason; if it is because of how Sam looks, speaks or believes, it is unfair, and a grown-up has to know",
+  "know.jobs": "What would help you most to decide?",
+  "know.jobs.why": "one day alone does not show it; look at the whole week",
+  "know.time": "What would help you most to decide?",
+  "know.time.why": "the teacher may say that there is one and keep it private; if you need more time too, ask for yourself"
+ }
+}

@@ -1,0 +1,207 @@
+{
+ "title": "First aid basics",
+ "intro": "Your child is learning to get safe first, then get a grown-up, and to call the emergency number if no grown-up is there. They also learn a few simple things to do for a burn, a cut and a nosebleed.",
+ "errors": {
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and ask what it does or where it belongs."
+  },
+  "runs-into-danger": {
+   "means": "Your child may think helping means being fast and brave.",
+   "next": "Say, \"A helper who gets hurt needs help too.\" Ask, \"How can you help from here?\""
+  },
+  "old-home-remedy": {
+   "means": "Your child has probably heard it from someone.",
+   "next": "Say what it does: ice and butter can make a burn worse, and blood runs down the throat when the head is back."
+  },
+  "waits-too-long": {
+   "means": "Your child may not know that some things get worse fast.",
+   "next": "Say, \"You never have to be sure before you get help.\""
+  },
+  "does-too-much": {
+   "means": "Your child may want to do what is seen on TV.",
+   "next": "Say, \"Your job is to bring help and stay near.\""
+  },
+  "touches-blood": {
+   "means": "Your child may not know that blood can carry germs.",
+   "next": "Practice handing over a clean cloth."
+  },
+  "calls-for-small-things": {
+   "means": "Your child would rather be safe, which is not a bad fault.",
+   "next": "Say, \"If you are ever unsure, calling is right. This one a grown-up can handle.\""
+  },
+  "misses-the-danger": {
+   "means": "Your child may know who to tell and not yet how fast it must go.",
+   "next": "Ask, \"Can this person breathe, wake up and talk?\""
+  }
+ },
+ "lines": {
+  "call-or-tell": "What does this need? Tap one. Then tap the check mark.",
+  "call-or-tell.call": "A life may be in danger, so call the emergency number at once. A grown-up calls if one is there. If not, you do.",
+  "call-or-tell.tell": "Nobody is in danger here. A grown-up can help without an emergency call. If it gets worse, that changes.",
+  "first.road": "What do you do? Tap one. Then tap the check mark.",
+  "first.road.why": "A car can hit you too. Shout for a grown-up. If none comes, call the emergency number.",
+  "first.burn": "What helps the burn? Tap one. Then tap the check mark.",
+  "first.burn.why": "Cool running water takes the heat out of the skin. Ice and butter can make a burn worse.",
+  "first.minute": "What now? Tap one. Then tap the check mark.",
+  "first.minute.why": "The skin stays hot inside for longer than you think. Aim for 20 minutes.",
+  "first.nose": "How do you sit? Tap one. Then tap the check mark.",
+  "first.nose.why": "Leaning forward lets the blood come out, not run down your throat. Pinch the soft part for ten minutes and get a grown-up.",
+  "first.choke": "What do you do? Tap one. Then tap the check mark.",
+  "first.choke.why": "Something is blocking his air. A grown-up has to help this second, and someone calls the emergency number. No grown-up there? Make the call yourself.",
+  "first.cough": "What do you do? Tap one. Then tap the check mark.",
+  "first.cough.why": "A strong cough is the best way to bring it up. Stay with her. If she can no longer cough, talk or breathe, call the emergency number.",
+  "first.asleep": "What do you do? Tap one. Then tap the check mark.",
+  "first.asleep.why": "Someone who cannot be woken is in danger. The person on the phone tells you what to do next.",
+  "first.wire": "What do you do? Tap one. Then tap the check mark.",
+  "first.wire.why": "Electricity can go through him into you. Stay back and call.",
+  "first.pills": "What do you do? Tap one. Then tap the check mark.",
+  "first.pills.why": "Some medicines harm slowly, so looking fine proves nothing. The grown-up calls Poison Help at once. If you are alone with him, call the emergency number.",
+  "first.knee": "How can you help? Tap one. Then tap the check mark.",
+  "first.knee.why": "Pressing slows the bleeding. When she holds the cloth herself, you do not touch her blood.",
+  "first.pond": "What do you do? Tap one. Then tap the check mark.",
+  "first.pond.why": "Someone who is afraid can pull you under. Stay well back from the edge. Shout for a grown-up and call the emergency number. Throw something that floats only if you can do it from there.",
+  "call-or-tell.roof": "Nobody is in danger as long as nobody climbs. A grown-up decides how to get it down."
+ },
+ "tasks": {
+  "what-comes-first": {
+   "title": "What comes first",
+   "about": "Your child picks the first thing to do in a scene."
+  },
+  "call-or-tell": {
+   "title": "Call or tell",
+   "about": "Your child tells an emergency from a small hurt."
+  },
+  "the-pretend-call": {
+   "title": "The pretend call",
+   "materials": "A block or a piece of card as a phone, never a real one. Paper with your address and your emergency number on it.",
+   "setup": "You are the person who answers emergency calls. Tell the scene this way: {scene}, and you are the only one who can call.",
+   "say": "Say, \"Emergency, what has happened?\" Then, \"Where are you? Who is hurt? Can they talk to you?\" Then, \"Stay with me, do not hang up.\" Your child answers in their own words. After, ask, \"What would you do if you did not know the address?\" Some answers: a street sign, a shop name, a letter with the address on it.",
+   "watch": [
+    {
+     "see": "Says where, what happened and who, and stays on the line.",
+     "means": "Your child may be able to do it.",
+     "next": "Ask it in a new order, or speak faster."
+    },
+    {
+     "see": "Does not know the address.",
+     "means": "That is very common.",
+     "next": "Write it by the door together and say it once a day for a week."
+    },
+    {
+     "see": "Hangs up after telling.",
+     "means": "Your child thinks the job is done.",
+     "next": "Say, \"The person on the phone tells you how to help until someone comes.\""
+    },
+    {
+     "see": "Is afraid of getting it wrong.",
+     "means": "It is a big thing.",
+     "next": "Say, \"Nobody is angry at a real call for help, even if it turns out small.\""
+    },
+    {
+     "see": "Makes it silly.",
+     "means": "It is a game after all.",
+     "next": "Laugh, then say, \"A real call as a joke can keep help from someone else.\""
+    }
+   ],
+   "safety": "Pretend phone only: no real call for practice. The emergency number is 911 in the US, 112 across the EU and 999 in the UK; elsewhere look it up and write it down. Phones differ, so show your child how yours makes an emergency call when it is locked, without calling."
+  },
+  "old-advice": {
+   "title": "Old advice",
+   "materials": "None.",
+   "setup": "Say, \"A neighbor tells you: {advice}.\"",
+   "say": "Ask, \"What would you answer, politely? Why would you not do it?\" A possible answer: {answer}. Then ask, \"How could we check who is right?\" One answer: the page of a health service or the Red Cross, not the neighbor and not me.",
+   "watch": [
+    {
+     "see": "Says what to do and why the old way harms.",
+     "means": "Your child may understand it, not only know a rule.",
+     "next": "Ask, \"How would you tell a younger child?\""
+    },
+    {
+     "see": "Knows the rule but no reason.",
+     "means": "It is a useful start.",
+     "next": "Say the reason once, then let your child say it back in their own words."
+    },
+    {
+     "see": "Trusts the neighbor.",
+     "means": "Grown-ups often pass this on.",
+     "next": "Say, \"Kind people can be wrong. That is why we look it up.\""
+    },
+    {
+     "see": "Has seen it done at home.",
+     "means": "That is likely.",
+     "next": "Say, \"Many of us learned it that way, and we know more now.\""
+    }
+   ],
+   "safety": "Talk only: nothing is tried out. For a real burn: Get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in. Outside the US, use your own emergency number.",
+   "values": {
+    "no: ice can hurt the skin more; cool running water is enough": "No. Ice can hurt the skin more. Cool running water is enough",
+    "no: the blood runs down the throat and can make you throw up; lean forward and pinch the soft part for ten minutes": "No. The blood runs down the throat and can make you throw up. Lean forward and pinch the soft part for ten minutes",
+    "no: it can burn a second time on the way up; tell a grown-up, who calls Poison Help at once, 1-800-222-1222 in the US, or the emergency number if he collapses, has a seizure, struggles to breathe or cannot be woken": "No. It can burn a second time on the way up. Tell a grown-up, who calls Poison Help at once, 1-800-222-1222 in the US, or the emergency number if he collapses, has a seizure, struggles to breathe or cannot be woken",
+    "no: he stops playing and a grown-up is told at once; very sleepy, hard to wake, confused, throwing up again and again, or a headache that gets worse are some of the signs that mean: call the emergency number": "No. He stops playing and a grown-up is told at once. Some of the signs that mean call the emergency number: very sleepy, hard to wake, confused, throwing up again and again, or a headache that gets worse",
+    "no: butter keeps the heat in and can make it worse; cool running water, aim for 20 minutes": "No. Butter keeps the heat in and can make it worse. Use cool running water and aim for 20 minutes"
+   }
+  },
+  "toy-patient": {
+   "title": "Toy patient",
+   "materials": "A washable toy, and {things}.",
+   "setup": "The toy has {hurt}. Your child is the helper and talks all the time: \"Now I do this, because ...\"",
+   "say": "Say, \"Help your patient. What do you do first? What next? When would you fetch a grown-up?\" One answer: {steps}. A grown-up is told every time, also for small things.",
+   "watch": [
+    {
+     "see": "Washes their own hands or gets a clean cloth before touching.",
+     "means": "Your child may know that germs matter in a wound.",
+     "next": "Ask, \"What are we keeping out?\""
+    },
+    {
+     "see": "Begins with the bandage.",
+     "means": "That is the fun part.",
+     "next": "Ask, \"What is under it? What if there is dirt?\""
+    },
+    {
+     "see": "Gives up the cooling after a few seconds.",
+     "means": "20 minutes feel endless.",
+     "next": "Set a timer and find out what one could do meanwhile: sing, tell a story or call someone."
+    },
+    {
+     "see": "Wants to do it on a person.",
+     "means": "Your child is keen to help.",
+     "next": "Say, \"Hands and arms may play patient for a cloth or a bandage. No pushing on the belly, no blowing into mouths, nothing round a neck.\""
+    }
+   ],
+   "safety": "On a toy only. Use cool tap water, never hot. Stay beside your child at the tub or sink, empty it after and wipe wet floors. Bandages and strips are not for necks or faces. Put the things away from a child under 3 or one who mouths things."
+  },
+  "is-it-safe-for-me": {
+   "title": "Is it safe for me",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw or tell this: {scene}. Your child is in the picture, as the one who sees it.",
+   "say": "Ask, \"What could hurt you here? Draw it. How can you help without going near?\" What could hurt: {danger}. A way to help: {help}. Then ask, \"What if you think you are strong enough?\" The answer is still no.",
+   "watch": [
+    {
+     "see": "Sees the danger and finds a way to help from a distance.",
+     "means": "Your child may be able to stop and think.",
+     "next": "Ask, \"Who is the nearest grown-up in a place like that?\""
+    },
+    {
+     "see": "Runs in, in the story.",
+     "means": "It is brave and kind.",
+     "next": "Say, \"Then two people need help. What can your voice do?\""
+    },
+    {
+     "see": "Says, nothing, I cannot help.",
+     "means": "Your child feels left out.",
+     "next": "Say, \"Shouting and calling is the help that saves people.\""
+    },
+    {
+     "see": "Is upset by the picture.",
+     "means": "It may be too close to something.",
+     "next": "Stop, and draw the helpers arriving."
+    }
+   ],
+   "safety": "Talk and drawing only. Never act it out near water, a road, fire or a plug.",
+   "values": {
+    "a ball lies in the road and a small child runs after it": "a ball lies in the road and a young child runs after it"
+   }
+  }
+ }
+}

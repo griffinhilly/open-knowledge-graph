@@ -1,0 +1,331 @@
+{
+ "topic": "shapes-in-art",
+ "understand": {
+  "build": "a shape can stand for part of a thing: a triangle can be a roof, a sail or an ear",
+  "inside": "pictures and real things have shapes inside them",
+  "together": "two shapes put together make a new one",
+  "free": "a wobbly drawn circle still works as a wheel or a sun"
+ },
+ "can": {
+  "become": {
+   "claim": "produce",
+   "does": "turns one shape into part of a picture"
+  },
+  "spot": {
+   "claim": "recognize",
+   "does": "finds a named shape inside a picture and says what it is there"
+  },
+  "look": {
+   "claim": "transfer",
+   "does": "looks at a real thing and picks shapes to build it with"
+  },
+  "trace": {
+   "claim": "explain",
+   "does": "guesses what shape an object will leave, then checks"
+  },
+  "join": {
+   "claim": "explain",
+   "does": "puts two pieces together, says what shape came out"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "what-could-it-turn-into",
+   "can": "become",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "shape": "circle",
+      "turn": "in the middle"
+     },
+     {
+      "shape": "circle",
+      "turn": "near the bottom, to one side"
+     },
+     {
+      "shape": "triangle",
+      "turn": "near the top, one point down"
+     },
+     {
+      "shape": "triangle",
+      "turn": "at the bottom, flat side down"
+     },
+     {
+      "shape": "square",
+      "turn": "in the middle, standing on one corner"
+     },
+     {
+      "shape": "square",
+      "turn": "near the bottom, flat side down"
+     },
+     {
+      "shape": "long rectangle",
+      "turn": "in the middle, standing tall"
+     },
+     {
+      "shape": "long rectangle",
+      "turn": "near the top, lying down"
+     }
+    ]
+   },
+   "materials": "one shape cut from colored or brown paper: a {shape} | a big sheet of white paper | glue or tape | crayons",
+   "setup": "stick the shape down {turn}",
+   "ask": "say: here is a {shape}. what could it turn into? | wait; child draws around it, on it, or adds more | do one of your own beside, a different way",
+   "watch": [
+    {
+     "see": "adds to it and gives it a name",
+     "means": "sees a part of something in a plain shape",
+     "next": "a new sheet, the same shape in another place: what now?"
+    },
+    {
+     "see": "covers it all with color",
+     "means": "has own use for it",
+     "next": "say what you see"
+    },
+    {
+     "see": "asks what it is meant to be",
+     "means": "may be looking for a right answer",
+     "next": "say: nobody knows yet"
+    },
+    {
+     "see": "wants another shape",
+     "means": "has a plan",
+     "next": "give as many as you have"
+    }
+   ],
+   "safety": "scissors: you do the cutting, keep them out of reach | crayon and paper bits: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "shape-in-the-picture",
+   "can": "spot",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "shape": [
+      "circle",
+      "triangle",
+      "rectangle",
+      "square"
+     ],
+     "picture": [
+      "a picture book",
+      "a cereal box or other food packet",
+      "a picture on the wall",
+      "one of the drawings your child has kept"
+     ]
+    }
+   },
+   "materials": "{picture}",
+   "setup": "sit side by side | check first that there is a {shape} in it, not only the edge of the page or box | if there is none, choose another picture or another shape",
+   "ask": "ask: can you find a {shape} hiding in here? trace it with your finger | then: what is it in this picture? | nearly the shape is good enough: drawn shapes are often wobbly | asked for a rectangle, a square is right too",
+   "watch": [
+    {
+     "see": "traces it and says what it is there",
+     "means": "sees the shape and the thing at once",
+     "next": "ask for another one, much smaller"
+    },
+    {
+     "see": "points to a thing of that shape and names the thing, such as the wheel",
+     "means": "a right find; the shape name can come later",
+     "next": "say: yes, the wheel is a circle (use the thing and shape found); trace it together"
+    },
+    {
+     "see": "traces the edge of the page or the box",
+     "means": "a true find, if it is that shape",
+     "next": "say: yes, and there is one inside the picture as well"
+    },
+    {
+     "see": "traces a shape with another name",
+     "means": "the two names may be mixed up",
+     "next": "trace both, look at the sides and corners"
+    },
+    {
+     "see": "finds none",
+     "means": "hard to see a shape inside a busy picture",
+     "next": "cover most of the page and look at one corner"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "build-what-you-see",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "a chair",
+      "a cup",
+      "a toy car or bus",
+      "a window",
+      "a door"
+     ]
+    }
+   },
+   "materials": "{thing} to look at | paper shapes in several sizes: circles, triangles, squares, rectangles",
+   "setup": "sit where child can see all of {thing} | shapes spread out",
+   "ask": "ask: what shapes can you see in this? | then: can you put it together from these? | ask: which part is this one? | it does not have to look like it",
+   "watch": [
+    {
+     "see": "looks back at the thing while choosing",
+     "means": "uses eyes to pick a shape",
+     "next": "look from further away or from another side: any new shapes?"
+    },
+    {
+     "see": "makes it from memory without looking",
+     "means": "has a picture in mind already",
+     "next": "point to one real part: which shape is close to that?"
+    },
+    {
+     "see": "picks shapes for their colors and makes a pattern",
+     "means": "a different good idea",
+     "next": "enjoy it"
+    },
+    {
+     "see": "says none of these fit",
+     "means": "real things are seldom exact",
+     "next": "bend, overlap or tear one until it suits"
+    }
+   ],
+   "safety": "scissors: you do the cutting, keep them out of reach | window: closed, no climbing, blind cords out of reach | door: mind fingers"
+  },
+  {
+   "id": "what-will-it-leave",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "object": "a plastic cup",
+      "way": "open end down",
+      "leaves": "a circle; round or a ring counts too"
+     },
+     {
+      "object": "a small box",
+      "way": "biggest side down",
+      "leaves": "a rectangle; a square if the sides are equal"
+     },
+     {
+      "object": "a cardboard tube",
+      "way": "standing up",
+      "leaves": "a circle; round or a ring counts too"
+     },
+     {
+      "object": "a cardboard tube",
+      "way": "lying down, held still",
+      "leaves": "a long rectangle, or close to it; the crayon has to stand straight up"
+     }
+    ]
+   },
+   "materials": "{object} | paper | a crayon",
+   "setup": "let child turn {object} around and look at all sides | then hold it just above the paper: {way}",
+   "ask": "ask: if we put it down like this and draw around it, what shape will we get? | child draws a guess in the air or points to one like it, then you trace it together | answer: {leaves} | a wobbly line is fine | ask: what could we make out of that?",
+   "watch": [
+    {
+     "see": "guesses right before tracing",
+     "means": "can picture one side of a solid thing",
+     "next": "put it down another way: same shape or not?"
+    },
+    {
+     "see": "names the object, not a shape",
+     "means": "thinking of the whole thing",
+     "next": "rub a finger round the side that will touch the paper"
+    },
+    {
+     "see": "guesses another shape",
+     "means": "a guess is for checking",
+     "next": "trace it, then hold the object beside the line"
+    },
+    {
+     "see": "goes on tracing everything",
+     "means": "a good way to collect shapes",
+     "next": "make the pile of outlines into a picture"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | glass cups: use plastic"
+  },
+  {
+   "id": "two-into-one",
+   "can": "join",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pieces": "two equal paper squares",
+      "makes": "a long rectangle, or a step shape if one is slid along"
+     },
+     {
+      "pieces": "a paper square cut from corner to corner into two triangles",
+      "makes": "the square again, a bigger triangle, or a slanted four-sided shape"
+     },
+     {
+      "pieces": "a paper circle cut in half",
+      "makes": "the circle again, or an S-like wave if one half is slid along"
+     },
+     {
+      "pieces": "a long paper rectangle cut from corner to corner into two triangles",
+      "makes": "the rectangle again, a big triangle, a kite or a slanted four-sided shape"
+     }
+    ]
+   },
+   "materials": "{pieces}",
+   "setup": "cut them out beforehand, from paper that is the same on both sides | the two pieces apart on the table",
+   "ask": "ask: what shape can you make if these two touch along an edge? | then: can you make a different one? sliding, turning and flipping are all allowed | some that work: {makes}",
+   "watch": [
+    {
+     "see": "turns and flips pieces and finds two or more",
+     "means": "looks for new ways to fit",
+     "next": "add two more pieces the same"
+    },
+    {
+     "see": "makes one and stops",
+     "means": "one answer may feel like the answer",
+     "next": "turn one piece slowly and wait"
+    },
+    {
+     "see": "puts them corner to corner or overlaps them",
+     "means": "a design of own",
+     "next": "ask what it could be, then try edge to edge"
+    },
+    {
+     "see": "makes a shape but has no name for it",
+     "means": "some have no easy name",
+     "next": "count sides and corners, make up a name"
+    }
+   ],
+   "safety": "scissors: you do the cutting, keep them out of reach"
+  }
+ ],
+ "left_out": {
+  "naming shapes on a screen": "covered by recognizing-2d-shapes and the topic on each shape",
+  "what makes a triangle a triangle": "covered by triangle-identification",
+  "a neat copy of a shape": "tests hand control",
+  "stamping": "covered by printing",
+  "any score for the picture": "only the finding, tracing and fitting are looked at"
+ }
+}

@@ -1,0 +1,412 @@
+{
+ "topic": "value-and-tone",
+ "understand": {
+  "what": "value: how light or dark something is, whatever its color",
+  "own": "two different colors can have the same value; then one fades into the other in a gray copy",
+  "neighbor": "a tone looks lighter beside dark and darker beside light",
+  "use": "the eye is drawn to places where light meets dark, but contrast everywhere leaves nothing special",
+  "words": "tone is used for the same thing by many; some use it in another sense"
+ },
+ "can": {
+  "steps": {
+   "claim": "produce",
+   "does": "puts tones in order"
+  },
+  "copy": {
+   "claim": "explain",
+   "does": "works out what is left when color is taken away"
+  },
+  "bet": {
+   "claim": "transfer",
+   "does": "judges the value of colored things and checks with a photo"
+  },
+  "scale": {
+   "claim": "produce",
+   "does": "makes a scale and measures things with it"
+  },
+  "three": {
+   "claim": "transfer",
+   "does": "makes a picture with three tones"
+  }
+ },
+ "errors": {
+  "goes-by-the-hue": {
+   "looks": "thinks a difference in color is also a difference in light and dark",
+   "suggests": "color is loud",
+   "next": "take a black-and-white photo of the two side by side"
+  },
+  "fooled-by-the-neighbor": {
+   "looks": "thinks the patch itself has changed",
+   "suggests": "the eye always compares",
+   "next": "cut two patches from one sheet and slide them together"
+  },
+  "more-is-better": {
+   "looks": "wants more color or more of everything",
+   "suggests": "it helps sometimes, not here",
+   "next": "ask: what would still be there in a gray copy?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the question the other way round",
+   "next": "ask: which one is at the very start?"
+  },
+  "swaps-two-steps": {
+   "looks": "has one or two steps out of place",
+   "suggests": "may know the two ends but not the middle",
+   "next": "ask: which two are hardest to tell apart? what is different about them?"
+  },
+  "forgets-what-is-around-it": {
+   "looks": "works on the egg and not on what is around it",
+   "suggests": "may look only at the egg itself",
+   "next": "lay a scrap of white paper on a white sheet, then on a dark one | ask: where does it look whiter?"
+  },
+  "expects-the-small-things": {
+   "looks": "expects small details to show best with nearly shut eyes",
+   "suggests": "may be thinking of what one sees with open eyes",
+   "next": "look at a picture together with nearly shut eyes | ask: what is gone now, and what is still there?"
+  }
+ },
+ "lines": {
+  "gray-steps": "from the lightest to the darkest",
+  "gray-steps.why": "more black in the mix makes it darker",
+  "pencil-steps": "white paper, black pencil. from the lightest to the darkest patch",
+  "pencil-steps.why": "the more of the white paper is covered, the darker the patch looks from afar",
+  "gray-copy.vanish": "why?",
+  "gray-copy.vanish.why": "without color only light and dark are left; if both are equally dark, nothing shows",
+  "gray-copy.yellow": "why is it hard to read?",
+  "gray-copy.yellow.why": "both are very light, so there is hardly any contrast",
+  "gray-copy.navy": "which patch is darker in the copy?",
+  "gray-copy.navy.why": "a full yellow is always light, a navy blue is always dark",
+  "gray-copy.twins": "which gray is lighter?",
+  "gray-copy.twins.why": "they come from one sheet; only the neighbors differ",
+  "gray-copy.paper": "how can you make the egg look whiter?",
+  "gray-copy.paper.why": "paper cannot get whiter, but it looks whiter beside something dark",
+  "gray-copy.squint": "what do you still see best?",
+  "gray-copy.squint.why": "the small things blur; the big light and dark parts stay",
+  "gray-copy.sign": "what helps most?",
+  "gray-copy.sign.why": "letters show when they are much lighter or much darker than what is behind them",
+  "gray-copy.pink": "how do the two look in the copy?",
+  "gray-copy.pink.why": "pink is much lighter than dark red, though both belong to red",
+  "gray-copy.hidden": "what do you see in the copy?",
+  "gray-copy.hidden.why": "color is taken away, light and dark stay",
+  "gray-copy.coat": "which will be hardest to see on a dark road at night?",
+  "gray-copy.coat.why": "a dark thing in front of a dark place has nothing to stand out from; reflectors help most of all"
+ },
+ "tasks": [
+  {
+   "id": "light-to-dark",
+   "can": "steps",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "gray-steps",
+      "steps": [
+       "Pure white paint",
+       "White with one drop of black",
+       "White with ten drops of black",
+       "Black and white, half and half",
+       "Black with one drop of white",
+       "Pure black paint"
+      ]
+     },
+     {
+      "id": "pencil-steps",
+      "steps": [
+       "No lines at all",
+       "A few thin lines, far apart",
+       "Many thin lines, close together",
+       "Thin lines close together, crossed by as many again",
+       "Black all over, no paper to be seen"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-the-gray-copy-shows",
+   "can": "copy",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "gray-copy",
+    "items": [
+     {
+      "id": "vanish",
+      "show": "A poster has red letters on green. In a black-and-white copy the letters are gone.",
+      "a": "The red and the green are equally dark.",
+      "no": {
+       "Red and green are opposites on the wheel, so they cancel.": "goes-by-the-hue",
+       "The letters were not colorful enough.": "more-is-better"
+      }
+     },
+     {
+      "id": "yellow",
+      "show": "Lemon yellow letters stand on white paper. You can hardly read them.",
+      "a": "Both are very light.",
+      "no": {
+       "Yellow is a weak color that fades fast.": "goes-by-the-hue",
+       "The page needs more colors.": "more-is-better"
+      }
+     },
+     {
+      "id": "navy",
+      "show": "A lemon yellow patch lies beside a navy blue patch. You take a black-and-white photo.",
+      "a": "The navy blue one",
+      "no": {
+       "The lemon yellow one": "goes-by-the-hue",
+       "Neither: both turn into the same gray": "goes-by-the-hue"
+      }
+     },
+     {
+      "id": "twins",
+      "show": "Two gray squares are cut from one sheet. One lies on black paper, the other on white paper.",
+      "a": "Neither",
+      "no": {
+       "The one on black": "fooled-by-the-neighbor",
+       "The one on white": "fooled-by-the-neighbor"
+      }
+     },
+     {
+      "id": "paper",
+      "show": "You draw a white egg on white paper. You have only a black pencil.",
+      "a": "Make the part around it darker.",
+      "no": {
+       "Press very hard along the outline and leave the rest.": "forgets-what-is-around-it",
+       "You cannot: it needs white paint.": "forgets-what-is-around-it"
+      }
+     },
+     {
+      "id": "squint",
+      "show": "You look at a painting with your eyes almost shut.",
+      "a": "The big light and dark parts",
+      "no": {
+       "The names of all the different colors": "goes-by-the-hue",
+       "The smallest details and thinnest lines": "expects-the-small-things"
+      }
+     },
+     {
+      "id": "sign",
+      "show": "A sign has dark blue letters on a black board. It should be easy to read from far away.",
+      "a": "Make the letters pale blue.",
+      "no": {
+       "Make the letters dark red, which is a stronger color.": "goes-by-the-hue",
+       "Add a pattern all around the letters.": "more-is-better"
+      }
+     },
+     {
+      "id": "pink",
+      "show": "A pale pink sock and a dark red sock lie on a chair. You take a black-and-white photo.",
+      "a": "The pink one is lighter.",
+      "no": {
+       "Both are the same gray, since both are a kind of red.": "goes-by-the-hue",
+       "The pink one is darker.": "goes-by-the-hue"
+      }
+     },
+     {
+      "id": "hidden",
+      "show": "A photo of a snowy field with a black crow and a red berry. You take all the color out.",
+      "a": "A dark crow, and a berry in some gray",
+      "no": {
+       "Only the crow, because gray hides every berry": "goes-by-the-hue",
+       "Nothing, because the picture needs color": "more-is-better"
+      }
+     },
+     {
+      "id": "coat",
+      "show": "Three coats: white, pale yellow and dark green. None has a reflector.",
+      "a": "The dark green one",
+      "no": {
+       "The pale yellow one": "goes-by-the-hue",
+       "The white one": "goes-by-the-hue"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "bet-on-the-gray-photo",
+   "can": "bet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "set": "six socks or T-shirts in different colors"
+     },
+     {
+      "set": "six crayons or colored pencils, and a patch drawn with each"
+     },
+     {
+      "set": "six books with different covers"
+     },
+     {
+      "set": "six packages from the kitchen shelf"
+     }
+    ]
+   },
+   "materials": "{set} | a phone or camera with a black-and-white setting, held by you",
+   "setup": "even daylight, no lamp on one side | leave out things that shine",
+   "ask": "say: forget the color names. lay them from the lightest to the darkest | trick: look with nearly shut eyes | your child marks the two that are hardest to tell apart | then take a black-and-white photo of the whole row | ask: where were we right? which one fooled us? | often strong reds and blues turn out darker than people think, and yellow lighter; phones differ a little",
+   "watch": [
+    {
+     "see": "changes the order after the photo and says why",
+     "means": "learns to see value under color",
+     "next": "ask: find two colors that turn into the same gray"
+    },
+    {
+     "see": "sorts by rainbow order",
+     "means": "goes by hue",
+     "next": "ask of two: which would be harder to find in the dark?"
+    },
+    {
+     "see": "two trade places in the photo",
+     "means": "near neighbors; also cameras turn color to gray in their own way",
+     "next": "call them equal"
+    },
+    {
+     "see": "says the photo is wrong",
+     "means": "the eye and the camera are not the same",
+     "next": "look at both with nearly shut eyes and decide together"
+    },
+    {
+     "see": "mixes up the same colors again and again, such as red and green",
+     "means": "some people see these colors differently; that is not a mistake",
+     "next": "name the colors aloud, go by lighter and darker | ask about an eye check at the next visit"
+    }
+   ],
+   "safety": "glass and cans: a grown-up takes them down | phone: only the camera"
+  },
+  {
+   "id": "a-ruler-for-light-and-dark",
+   "can": "scale",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "on a white wall in a corner",
+      "hint": "the two walls of a corner nearly always differ, though the paint is the same"
+     },
+     {
+      "where": "on a white sheet that hangs in folds",
+      "hint": "the folds go through several steps, and none is quite white"
+     },
+     {
+      "where": "on the inside of an empty white box or bowl",
+      "hint": "the bottom and the sides get different light"
+     }
+    ]
+   },
+   "materials": "a strip of stiff paper with five boxes in a row | a soft pencil | scissors",
+   "setup": "leave box one white, make box five as dark as you can, then find the middle for box three, then two and four | punch or cut a small hole near each box, or use the edge of the strip",
+   "ask": "say: this is a ruler, not for length but for dark | hold it close and measure {where} | ask: which step fits here? and there? find the lightest and the darkest place | first guess, then measure | for you: {hint} | ask: did you think it was all white?",
+   "watch": [
+    {
+     "see": "finds that white things are not white everywhere",
+     "means": "sees value and not what is known about the thing",
+     "next": "draw it with those steps only"
+    },
+    {
+     "see": "boxes two, three and four look alike",
+     "means": "the pencil steps are hard to hit",
+     "next": "put more on four, take some off two with an eraser"
+    },
+    {
+     "see": "says it is white, that is all",
+     "means": "knows that the thing is white",
+     "next": "cover everything but two spots with your hands: which spot is darker?"
+    },
+    {
+     "see": "holds the strip in other light than the thing",
+     "means": "then it cannot fit",
+     "next": "hold it right beside the spot"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | sitting still, no climbing to reach a corner | small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "only-three-tones",
+   "can": "three",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "pic": [
+      "a night with one lit window",
+      "a cat on a chair",
+      "a boat on a lake",
+      "a tree on a hill"
+     ]
+    },
+    "rows": [
+     {
+      "base": "gray"
+     },
+     {
+      "base": "black"
+     },
+     {
+      "base": "white"
+     }
+    ]
+   },
+   "materials": "black, white and gray paper; or newspaper for the gray | a {base} sheet to glue on | scissors, a glue stick",
+   "setup": "make {pic} | no lines, no color",
+   "ask": "say: before you glue, choose the one place people should see first. put the strongest light against dark there, and keep the rest closer together | lay it, step back, look with nearly shut eyes, change one thing, then glue | ask somebody: what do you see first? | ask: was that your place? if not, what pulled more?",
+   "watch": [
+    {
+     "see": "keeps the strongest contrast for one place",
+     "means": "plans light and dark",
+     "next": "ask: now move that place by changing two pieces"
+    },
+    {
+     "see": "strong contrast everywhere",
+     "means": "each piece looks good alone",
+     "next": "turn half of the white pieces into gray: what happens?"
+    },
+    {
+     "see": "the thing melts into the background",
+     "means": "two tones are too close, or that was the plan",
+     "next": "ask: do you want it hidden or seen?"
+    },
+    {
+     "see": "wants color",
+     "means": "color is fun, and it hides light and dark",
+     "next": "do a second one in color with the same light and dark"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | small pieces: choking risk for a child under 3 or one who mouths things | newsprint rubs off: wash hands after"
+  }
+ ],
+ "left_out": {
+  "which of two grays is darker, on a screen": "wanted as a drawn game; there is none yet",
+  "shading a ball": "covered by shape-and-form",
+  "the best amount of contrast": "a choice"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/formal_analysis.html",
+  "https://webexhibits.org/colorart/contrast.html (summary only)",
+  "https://experts.umn.edu/en/publications/psychophysics-of-reading-xi-comparing-color-contra-and-luminance-/ (summary only)"
+ ]
+}

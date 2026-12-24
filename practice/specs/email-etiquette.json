@@ -1,0 +1,455 @@
+{
+ "topic": "email-etiquette",
+ "understand": {
+  "voice": "the reader cannot hear your voice or see your face, so a joke or a short word can be taken wrongly",
+  "top": "say early what you want; the reader should not have to search",
+  "calm": "write when you are cross if you like, but send later",
+  "kind": "a greeting, please, thank you and your name cost little",
+  "same": "ways to be polite differ between families, jobs and countries"
+ },
+ "can": {
+  "word": {
+   "claim": "recognize",
+   "does": "finds the word that sounds cross"
+  },
+  "reader": {
+   "claim": "transfer",
+   "does": "sees a message with the eyes of the reader"
+  },
+  "voices": {
+   "claim": "explain",
+   "does": "shows that one written line can mean two things"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "mends an email so that the reader knows what to do"
+  },
+  "two": {
+   "claim": "produce",
+   "does": "writes the same news for two readers"
+  }
+ },
+ "errors": {
+  "taps-another-word": {
+   "looks": "taps a word that only names the thing",
+   "suggests": "may look for a word with a hard meaning",
+   "next": "read it aloud twice, once without the word you tapped"
+  },
+  "hears-own-voice": {
+   "looks": "takes the message as the writer meant it",
+   "suggests": "the writer hears the own voice while reading",
+   "next": "read it aloud in a flat voice: what is left?"
+  },
+  "answers-in-anger": {
+   "looks": "would answer at once and sharply",
+   "suggests": "anger wants out",
+   "next": "ask: how will you see this tomorrow?"
+  },
+  "more-is-politer": {
+   "looks": "thinks that longer is better",
+   "suggests": "long looks like effort",
+   "next": "ask: where in it is the question?"
+  },
+  "expects-an-answer-now": {
+   "looks": "would push for an answer",
+   "suggests": "chat has made us used to quick answers",
+   "next": "ask: what could the other person be doing right now?"
+  },
+  "another-guess": {
+   "looks": "picks something that does not help the reader",
+   "suggests": "may be a guess",
+   "next": "ask: what does the reader know after that?"
+  }
+ },
+ "lines": {
+  "cross": "one word makes this sound cross or rude. which one?",
+  "cross.why": "read the sentence without this word: it says the same thing and sounds calmer",
+  "eyes.caps": "how will many readers take it?",
+  "eyes.caps.why": "a whole message in capitals looks like shouting to many people; one word in capitals can be fine",
+  "eyes.joke": "what may happen?",
+  "eyes.joke.why": "he cannot hear your voice; say it in person, or write: do not worry, that could happen to me too",
+  "eyes.line28": "what would help the reader most?",
+  "eyes.line28.why": "say first what you want, then the reasons; many readers skim",
+  "eyes.angry": "what is the best next step?",
+  "eyes.angry.why": "what is sent cannot surely be called back; most people change something the next day; talking may be better still",
+  "eyes.noon": "what do you do?",
+  "eyes.noon.why": "an email waits until somebody has time; if it is urgent, a phone call is better",
+  "eyes.ok": "what does that tell you about the friend?",
+  "eyes.ok.why": "a short answer can mean: busy, tired, or simply yes",
+  "eyes.pass": "what do you do?",
+  "eyes.pass.why": "she wrote it to you; if a message says that somebody is in danger, show it to a grown-up at once",
+  "eyes.forgot": "what do you do?",
+  "eyes.forgot.why": "this happens to everybody; one short line mends it",
+  "eyes.who": "what does the coach not know?",
+  "eyes.who.why": "write a first name at the end; to people you do not know a grown-up helps you decide which name",
+  "eyes.three": "what will most likely go wrong?",
+  "eyes.three.why": "one email for one matter is easier to answer and to find again; or number the three"
+ },
+ "tasks": [
+  {
+   "id": "the-word-that-stings",
+   "can": "word",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 8,
+   "gen": "tapWord",
+   "params": {
+    "ask": "cross",
+    "items": [
+     {
+      "s": "You always forget the list from Ana.",
+      "a": "always"
+     },
+     {
+      "s": "Finally you have sent the list.",
+      "a": "Finally"
+     },
+     {
+      "s": "Obviously the game is on Friday.",
+      "a": "Obviously"
+     },
+     {
+      "s": "Your silly plan starts at four.",
+      "a": "silly"
+     },
+     {
+      "s": "Even you can find the gate.",
+      "a": "Even"
+     },
+     {
+      "s": "Whatever, we can meet at five.",
+      "a": "Whatever"
+     },
+     {
+      "s": "The boring list from Ana is here.",
+      "a": "boring"
+     },
+     {
+      "s": "Please read my email properly.",
+      "a": "properly"
+     },
+     {
+      "s": "Bring back my ball, thief.",
+      "a": "thief"
+     },
+     {
+      "s": "I have your stupid book here.",
+      "a": "stupid"
+     },
+     {
+      "s": "Your awful song is on my phone.",
+      "a": "awful"
+     },
+     {
+      "s": "Send me the photo already.",
+      "a": "already"
+     },
+     {
+      "s": "Tell your lazy team about the bus.",
+      "a": "lazy"
+     },
+     {
+      "s": "The messy page you wrote is with me.",
+      "a": "messy"
+     }
+    ]
+   }
+  },
+  {
+   "id": "with-the-eyes-of-the-reader",
+   "can": "reader",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "eyes",
+    "items": [
+     {
+      "id": "caps",
+      "show": "An email says: COME TO PRACTICE AT FOUR. BRING THE BALL.",
+      "a": "as shouting",
+      "no": {
+       "as a sign that the writer is in a good mood": "hears-own-voice",
+       "as a secret": "another-guess"
+      }
+     },
+     {
+      "id": "joke",
+      "show": "Tom dropped the cake. You write to him: Great job! You mean it as a joke.",
+      "a": "Tom may think that you mock him",
+      "no": {
+       "Tom can hear that it is a joke": "hears-own-voice",
+       "Tom gets no email": "another-guess"
+      }
+     },
+     {
+      "id": "line28",
+      "show": "An email is thirty lines long. The question to the reader is in line twenty-eight.",
+      "a": "the question at the top",
+      "no": {
+       "ten more lines that explain it all": "more-is-politer",
+       "larger letters": "another-guess"
+      }
+     },
+     {
+      "id": "angry",
+      "show": "You are furious with a friend and have just written a sharp email.",
+      "a": "do not send it yet; read it tomorrow",
+      "no": {
+       "send it now, while you still mean it": "answers-in-anger",
+       "send it to all friends too": "answers-in-anger"
+      }
+     },
+     {
+      "id": "noon",
+      "show": "You wrote to a neighbor this morning. At noon there is no answer.",
+      "a": "wait a day or two, then ask kindly",
+      "no": {
+       "write: WHY DO YOU NOT ANSWER?": "expects-an-answer-now",
+       "send the same email every hour until noon tomorrow": "expects-an-answer-now"
+      }
+     },
+     {
+      "id": "ok",
+      "show": "You write a long email to a friend. The answer is one word: ok.",
+      "a": "not much; ask if you wonder",
+      "no": {
+       "that the friend is angry with you": "hears-own-voice",
+       "that the friend did not read it": "hears-own-voice"
+      }
+     },
+     {
+      "id": "pass",
+      "show": "Ana writes to you that she is sad about her cat. Ben would like to read it.",
+      "a": "ask Ana first",
+      "no": {
+       "send it on to Ben, he is nice": "another-guess",
+       "send it on without her name at the top": "another-guess"
+      }
+     },
+     {
+      "id": "forgot",
+      "show": "You wrote: here is the photo. But you forgot to put the photo in.",
+      "a": "write again with the photo, and say sorry",
+      "no": {
+       "wait until the reader finds out": "another-guess",
+       "say that the reader has lost it": "another-guess"
+      }
+     },
+     {
+      "id": "who",
+      "show": "An email to a coach ends: see you Friday! It has no name, and the address is owl77.",
+      "a": "who wrote it",
+      "no": {
+       "which day is meant": "another-guess",
+       "whether the writer was cheerful": "another-guess"
+      }
+     },
+     {
+      "id": "three",
+      "show": "In one email you ask about the bus, thank for a book, and tell of a lost shoe.",
+      "a": "one of the three gets no answer",
+      "no": {
+       "nothing, longer is always more polite": "more-is-politer",
+       "the shoe gets lost again": "another-guess"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-line-three-voices",
+   "can": "voices",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "Interesting idea.",
+      "a": "really curious",
+      "b": "bored",
+      "clear": "I like your idea. How did you think of it?"
+     },
+     {
+      "line": "You came early.",
+      "a": "pleased",
+      "b": "annoyed",
+      "clear": "How nice that you came early!"
+     },
+     {
+      "line": "Fine, do it your way.",
+      "a": "relaxed",
+      "b": "offended",
+      "clear": "Your way is good too. Go ahead!"
+     },
+     {
+      "line": "I saw your drawing.",
+      "a": "full of praise",
+      "b": "like somebody who found a mistake",
+      "clear": "I saw your drawing. The horse looks alive!"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "write this line on paper: {line} | sit back to back, so that nobody sees a face",
+   "ask": "read the line aloud, once {a} and once {b} | learner says each time how you feel | then point to the paper: how does it sound here? | learner rewrites it so that only the kind meaning is left | one way: {clear} | then learner reads a line in a voice of their own choice, and you guess",
+   "watch": [
+    {
+     "see": "hears no difference",
+     "means": "the voice may have been too much the same",
+     "next": "make it much stronger, then try again"
+    },
+    {
+     "see": "says: on paper it could be both",
+     "means": "has found the point of this card",
+     "next": "ask: what did the voice do that the paper cannot?"
+    },
+    {
+     "see": "adds a smiling face",
+     "means": "that helps between friends",
+     "next": "ask: would it help with somebody you do not know?"
+    },
+    {
+     "see": "guesses wrong",
+     "means": "people do, more often than they think, in studies too",
+     "next": "say: so ask, before you are hurt"
+    }
+   ],
+   "safety": "only friendly play: no line that makes fun of learner or of somebody in the family"
+  },
+  {
+   "id": "mend-this-email",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "bad": "hi can you do it by then?? thx",
+      "task": "ask a neighbor to feed a cat from Friday to Sunday",
+      "miss": "what to do, from when to when, and who is asking"
+     },
+     {
+      "bad": "I AM STILL WAITING!!! WHERE IS MY BOOK",
+      "task": "ask a friend to bring a book back",
+      "miss": "a greeting, the name of the book, a day that suits, a calm tone"
+     },
+     {
+      "bad": "Hello, I hope you are well. It has been raining here. My brother has a cold. The bus was late today. Anyway, maybe I cannot come. Bye",
+      "task": "tell a coach that you cannot come on Saturday",
+      "miss": "the news at the top, the day, and yes or no instead of maybe"
+     },
+     {
+      "bad": "You forgot me again. Typical.",
+      "task": "tell somebody that you were not on the list for a trip",
+      "miss": "what happened, without blame, and what you would like now"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "write this on paper: {bad} | the writer wanted to: {task} | the names are made up",
+   "ask": "you are the reader and say only what you do not understand | learner mends it | look for: {miss} | then read it once more as the reader and do what it says | ask: which change helped most? | several good versions are possible",
+   "watch": [
+    {
+     "see": "makes it longer and longer",
+     "means": "may think that long is polite",
+     "next": "ask: which line would you miss least?"
+    },
+    {
+     "see": "puts the news into the first line",
+     "means": "thinks of the reader",
+     "next": "ask: what comes next, and what can go?"
+    },
+    {
+     "see": "keeps the sharp word",
+     "means": "may agree with the writer",
+     "next": "ask: do you want to be right, or do you want the book?"
+    },
+    {
+     "see": "is stuck at the first line",
+     "means": "a blank page is hard",
+     "next": "say it aloud first, then write down what you said"
+    }
+   ],
+   "safety": "made-up people and paper only; a child writes a real email with a grown-up, to people the grown-up knows"
+  },
+  {
+   "id": "two-readers-one-news",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "news": "you will be ten minutes late",
+      "one": "your best friend",
+      "two": "the leader of a museum tour, whom you do not know"
+     },
+     {
+      "news": "you would like to know when the pool opens",
+      "one": "a cousin who swims there",
+      "two": "the office of the pool"
+     },
+     {
+      "news": "you broke a cup and are sorry",
+      "one": "your aunt or uncle",
+      "two": "a cafe"
+     },
+     {
+      "news": "thank you for a book",
+      "one": "a friend of your age",
+      "two": "an older neighbor"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the news: {news} | nothing is really sent",
+   "ask": "learner writes it to {one}, then to {two} | lay the two side by side | ask: what is the same? what changed: greeting, words, how much you explain, the end? | ask: what would sound odd if you swapped them? | there is no single right greeting; ask how people do it in your family or language",
+   "watch": [
+    {
+     "see": "writes both alike",
+     "means": "may be fine if both are friendly and clear",
+     "next": "ask: does the second reader know who you are?"
+    },
+    {
+     "see": "makes the second one stiff and full of long words",
+     "means": "may think that polite means difficult",
+     "next": "ask: would you say it like that aloud?"
+    },
+    {
+     "see": "explains more to the stranger",
+     "means": "thinks of what the reader knows",
+     "next": "ask: what could you leave out for the friend?"
+    }
+   ],
+   "safety": "made-up examples; no home address or full name in an email to somebody the family does not know"
+  }
+ ],
+ "left_out": {
+  "To, Cc, Bcc and subject lines": "email-fundamentals",
+  "how to send it": "writing-and-sending-an-email",
+  "chats": "instant-messaging-and-chat-etiquette"
+ },
+ "sources": [
+  "https://www.stern.nyu.edu/experience-stern/faculty-research/justin-kruger-email-research",
+  "https://www.bps.org.uk/research-digest/oops-how-sarcastic-emails-fall-flat",
+  "https://www.apa.org/monitor/feb06/egos (summary only)"
+ ]
+}

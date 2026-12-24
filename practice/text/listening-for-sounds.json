@@ -1,0 +1,169 @@
+{
+ "title": "Listening for sounds",
+ "intro": "Listening means turning attention to a sound on purpose. Your child is learning that it helps to know what to listen for, to be still and to hear the thing again. When several sounds go on at once, you can choose one to follow.",
+ "errors": {},
+ "tasks": {
+  "follow-your-ears": {
+   "title": "Find the sound",
+   "materials": "{maker}.",
+   "setup": "Hide the sound {hide} while your child is out of the room or covers their eyes. Keep it soft, with no other noise. {near}.",
+   "say": "\"Stand still first. Where is it? Point.\" {go}.",
+   "watch": [
+    {
+     "see": "Points, walks, stops or turns their head.",
+     "means": "Your child is using their ears to steer.",
+     "next": "Hide it farther off or make it softer."
+    },
+    {
+     "see": "Runs to the usual hiding places.",
+     "means": "Your child is looking first and listening later.",
+     "next": "Say, \"Stop. Be still. Point again.\""
+    },
+    {
+     "see": "Follows your eyes.",
+     "means": "Your child is reading your face.",
+     "next": "Turn away or close your eyes while your child looks."
+    },
+    {
+     "see": "Cannot find it, even when it is close.",
+     "means": "It may be too soft, or the room too noisy. Hearing can be worse with a cold.",
+     "next": "Make it louder. If your child often misses soft sounds or voices, talk to your child's doctor."
+    }
+   ],
+   "safety": "Keep the phone at low volume, not held to an ear. Set a timer so that it does not ring during the game. Use no timer or clock with a button battery unless its cover is screwed shut. Hide nothing high up, near a stove, a cord or a window. Keep the floor clear.",
+   "values": {
+    "you behind a sofa or a half-open door, humming, with short stops to breathe": "by going behind a sofa or a half-open door yourself and humming, with short stops to breathe,",
+    "just loud enough to hear from the middle of the room": "Make it just loud enough to hear from the middle of the room",
+    "a tick is faint: start one or two steps away, and try it yourself first": "A tick is faint, so start one or two steps away, and try it yourself first",
+    "go and find it together; stop and listen again on the way; adult does not look at the place; then child hides it": "Then go and find it together, and stop to listen again on the way. Do not look at the hiding place yourself. Next, your child hides it",
+    "child comes to find you; stops and listens again on the way; then child hides and hums": "Your child comes to find you, and stops to listen again on the way. Next, your child hides and hums"
+   }
+  },
+  "only-that-one": {
+   "title": "Only that sound",
+   "materials": "{things}.",
+   "setup": "Practice each sound once where your child can see. Then sit behind your child, so ears do the work.",
+   "say": "\"When you hear {target}, {sign}. When you hear {other}, do nothing.\" Make about ten sounds, slowly, mixed, both equally loud. Then your child makes the sounds and you answer.",
+   "watch": [
+    {
+     "see": "Answers the one sound and lets the other go by.",
+     "means": "Your child is holding one sound in mind.",
+     "next": "Swap the two sounds, or go a little faster."
+    },
+    {
+     "see": "Answers every sound.",
+     "means": "Holding back is hard. The ears may be fine.",
+     "next": "Slow down, say the rule again and try only four."
+    },
+    {
+     "see": "Answers late.",
+     "means": "Your child is still deciding.",
+     "next": "Leave longer gaps."
+    },
+    {
+     "see": "Stops after a few.",
+     "means": "The game may be long or dull.",
+     "next": "Swap, so your child makes the sounds."
+    }
+   ],
+   "safety": "Keep sounds soft, not near ears. Keep the floor clear if your child gets up.",
+   "values": {
+    "a plastic or metal cup | a spoon": "a plastic or metal cup and a spoon",
+    "none": "nothing but you",
+    "a \"shh\"": "a shh"
+   }
+  },
+  "same-song-again": {
+   "title": "Listen again",
+   "materials": "A phone or radio, and one short song with a singer and something playing.",
+   "setup": "Listen to the song beforehand, so you know whether it has {what} in it. Sit where nothing else is on.",
+   "say": "Play it once, only to enjoy it. Then say, \"This time let us listen for {what}. {show}.\" Play it a third time and let your child choose what to listen for.",
+   "watch": [
+    {
+     "see": "Shows it at the right moment.",
+     "means": "Your child can follow one part of the music.",
+     "next": "Listen for something smaller."
+    },
+    {
+     "see": "Says it is not there, and it is not.",
+     "means": "Your child is right. That is good listening.",
+     "next": "Choose something that is there."
+    },
+    {
+     "see": "Tells about something else in the song.",
+     "means": "Your child listened to that.",
+     "next": "Go with it. Play it again for your child's own find."
+    },
+    {
+     "see": "Dances or sings instead.",
+     "means": "Your child is with the music in another way.",
+     "next": "Dance, and try listening another time."
+    },
+    {
+     "see": "Does not hear it.",
+     "means": "It may be hard to pick out.",
+     "next": "Point at the moment it comes, then play it again."
+    }
+   ],
+   "safety": "Keep the volume low."
+  },
+  "two-at-once": {
+   "title": "Two sounds at once",
+   "materials": "Nothing but you.",
+   "setup": "Sit behind your child, or have your child cover their eyes. Try each of the two sounds alone first.",
+   "say": "Do both together: {both}. Ask, \"What two things can you hear? Copy them.\" Then start both again and stop one, so the other goes on. Ask, \"Which one stopped?\" Stop the other one next time. Then your child tries doing two at once.",
+   "watch": [
+    {
+     "see": "Copies both.",
+     "means": "Your child hears two things in one sound.",
+     "next": "Stop one more slyly, after a longer time."
+    },
+    {
+     "see": "Copies one.",
+     "means": "One sound took all the attention. This is common.",
+     "next": "Do the other one alone, then both again."
+    },
+    {
+     "see": "Names the one that goes on.",
+     "means": "Your child may have heard what is left and missed what went.",
+     "next": "Say, \"That one is still here. So which one went away?\""
+    },
+    {
+     "see": "Turns round to see.",
+     "means": "Your child wants to check.",
+     "next": "Show it in sight, then from behind again."
+    }
+   ],
+   "safety": "Keep sounds soft, not near ears."
+  },
+  "draw-what-you-hear": {
+   "title": "Draw the sound",
+   "materials": "Paper and crayons.",
+   "setup": "Sit at a table or on the floor.",
+   "say": "Make this sound twice: {sound}. Say, \"Make some marks for that.\" There is no right way. Then your child points along the marks and sings or taps them. Next, your child makes a sound and you draw it.",
+   "watch": [
+    {
+     "see": "Makes marks that change with the sound.",
+     "means": "Your child is turning what they hear into something to see.",
+     "next": "Say what you see, such as a long line, then dots."
+    },
+    {
+     "see": "Draws the thing that might make it.",
+     "means": "Your child thought about where the sound came from.",
+     "next": "Ask what it sounds like when it goes."
+    },
+    {
+     "see": "Draws something else.",
+     "means": "Drawing is fun.",
+     "next": "That is fine. Make another sound while your child draws."
+    },
+    {
+     "see": "Does not want to draw.",
+     "means": "Your child may like moving more.",
+     "next": "Show the sound with a finger in the air."
+    }
+   ],
+   "safety": "Use washable crayons, and keep them away from the mouth. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "flowers-and-pollination",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"To sting the flowers\", \"To collect food: nectar and pollen\", \"To sleep inside the petals\", \"To eat the leaves\"]",
+   "new": "  options: [\"To sting the flowers\", \"To get nectar and pollen\", \"To sleep inside the petals\", \"To eat the leaves\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

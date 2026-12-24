@@ -1,0 +1,152 @@
+{
+ "title": "Cloud storage: files kept online",
+ "intro": "Your child is learning that an online folder lies on computers that a company runs in large buildings. You can reach it from many devices, mostly only while you are online.",
+ "errors": {
+  "every-copy-follows": {
+   "means": "Your child may see all copies as one thing, so that a copy changes with the first one.",
+   "next": "Write a list twice on paper, change one and ask what the other says."
+  },
+  "link-is-a-copy": {
+   "means": "Your child may think that a link holds the old list, since a link looks like something you give away.",
+   "next": "Say, \"A link is like an address. Whoever goes there sees what is there now.\""
+  },
+  "it-is-inside-the-device": {
+   "means": "Your child may think that the file is in this device, since that is where they see it.",
+   "next": "Ask, \"Could you see it on another device too?\""
+  },
+  "forgets-the-internet": {
+   "means": "Your child may think that it opens anywhere, since at home it always works.",
+   "next": "Ask, \"How does it get from their computer to you?\""
+  },
+  "one-word-is-enough": {
+   "means": "Your child may think that only the first person can use the link, since you gave it to one person.",
+   "next": "Ask, \"What can this person do with a link?\""
+  },
+  "look-is-change": {
+   "means": "Your child may mix up looking and changing, since both begin with opening it.",
+   "next": "Ask, \"May you write in a book of the library?\""
+  },
+  "another-guess": {
+   "means": "This may be a guess.",
+   "next": "Draw the file and all who can reach it."
+  }
+ },
+ "lines": {
+  "later": "Later you change your list. Do the others see the change? Tap one. Then tap the check mark.",
+  "later.same": "Everybody looks at the one list online, so everybody sees the change.",
+  "later.own": "They hold a copy from before. It does not know what you do now.",
+  "later.link": "The email or the paper carries only the way to the list, not the list itself.",
+  "on.where": "Where is it stored? Tap one. Then tap the check mark.",
+  "on.where.why": "Cloud is only a word for it. They are real computers in large buildings.",
+  "on.broken": "Can you see them again? Tap one. Then tap the check mark.",
+  "on.broken.why": "The files are not in the tablet. A grown-up signs in on another device.",
+  "on.train": "Can you open it now? Tap one. Then tap the check mark.",
+  "on.train.why": "The story has to come over the internet. Some services can store a copy on the device beforehand.",
+  "on.look": "What can she do? Tap one. Then tap the check mark.",
+  "on.look.why": "Whoever may only look cannot type in it. The owner can change it.",
+  "on.write": "Who sees that the page is gone? Tap one. Then tap the check mark.",
+  "on.write.why": "There is one story for all. Many services keep older versions, so ask the owner to look there.",
+  "on.pass": "Can Cleo open the album? Tap one. Then tap the check mark.",
+  "on.pass.why": "An open link works for everybody who gets it. The owner can limit it to named people.",
+  "on.off": "What about the photo Ben has? Tap one. Then tap the check mark.",
+  "on.off.why": "The link is closed now. What was downloaded before stays with him.",
+  "on.match": "What about the ten photos on the laptop? Tap one. Then tap the check mark.",
+  "on.match.why": "Matching works for erasing too. Look in the online bin soon; many services empty it after some weeks.",
+  "on.full": "What makes the most room? Tap one. Then tap the check mark.",
+  "on.full.why": "Videos are far larger than letters. Ask the owner before anything goes, and keep a copy of what matters.",
+  "on.two": "How many pages are there in the end? Tap one. Then tap the check mark.",
+  "on.two.why": "Both write in one page and see each other write."
+ },
+ "tasks": {
+  "do-they-see-the-change": {
+   "title": "Do they see it?",
+   "about": "This checks whether your child can tell a shared file from a separate copy."
+  },
+  "what-happens-online": {
+   "title": "What happens online?",
+   "about": "This checks whether your child can say what happens to files and links in an online folder."
+  },
+  "the-list-on-the-wall": {
+   "title": "The list on the wall",
+   "materials": "Two sheets of paper, a pencil and something that holds paper on a wall or a door.",
+   "setup": "Hang a sheet with a short list, such as things for a picnic, on the wall: that is the online file. Your child is the owner first. The rule for you: {rule}.",
+   "say": "Then {act}. Before anyone looks, ask, \"What does each of us see now?\" Look: {view}. Ask, \"Was that a link or a copy? May I look, or also change?\" Change parts and take another rule.",
+   "watch": [
+    {
+     "see": "Says that the sheet in the hand changes too.",
+     "means": "Your child may see all copies as one.",
+     "next": "Lay the sheet beside the wall and read both aloud."
+    },
+    {
+     "see": "Writes on the list although the rule says only look.",
+     "means": "The rule is hard to feel on paper.",
+     "next": "Cover the list with your hand and ask, \"What would a computer do here?\""
+    },
+    {
+     "see": "Asks who else may come into the kitchen.",
+     "means": "Your child is thinking of who can reach it.",
+     "next": "Ask, \"How would you keep it to two people?\""
+    }
+   ],
+   "safety": "Put only made-up things on the list. Keep small pins away from children who put things in the mouth; tape is enough."
+  },
+  "who-may-see-who-may-change": {
+   "title": "Who may see it?",
+   "materials": "Paper and a pencil.",
+   "setup": "Nothing is really shared. Say, \"This is in an online folder: {thing}.\"",
+   "say": "Your child writes two lines: who may look, and who may change it. Ask, \"What if one of them passes the link on?\" One view: {view}. Ask, \"How long should the link work? Who would switch it off?\"",
+   "watch": [
+    {
+     "see": "Gives everybody everything.",
+     "means": "Sharing feels friendly.",
+     "next": "Ask, \"What could a stranger do with it?\""
+    },
+    {
+     "see": "Gives nobody anything.",
+     "means": "It is safe, but then the picnic list is no use.",
+     "next": "Ask, \"Who needs it to do their part?\""
+    },
+    {
+     "see": "Tells looking and changing apart.",
+     "means": "Your child may see that these are two choices.",
+     "next": "Ask, \"Why would you let somebody look but not change?\""
+    }
+   ],
+   "safety": "Use talk and paper only. A child does not open an account and does not share a real link: the grown-up who owns the account does that."
+  },
+  "put-it-there-and-find-it": {
+   "title": "Put it there, find it",
+   "materials": "You need {place}, and a practice file with one sentence.",
+   "setup": "With a device, the grown-up who owns the account is beside your child and signs in. The practice file goes into the online folder. On paper, play the same with the slip.",
+   "say": "Ask, \"Where is it now? How many are there?\" Then {find}. Change the sentence there and ask, \"Has the first place changed too? Would this work without internet?\" With a device, the grown-up may turn the Wi-Fi off for a moment to test it. At the end the practice file goes to the bin.",
+   "values": {
+    "open the same folder on the second device; is the file there? wait a minute if not": "open the same folder on the second device and look for the file, waiting a minute if it is not there",
+    "close everything, then look for the file in the online folder and not where you wrote it": "close everything and have your child look for the file in the online folder, not where they wrote it",
+    "the helper there shows which folder is online; look for the file there, and sign out at the end": "the helper there shows which folder is online; look for the file there, and sign out at the end",
+    "learner draws the device, the internet and the far computer, and moves a slip along the lines: first there, then to a second device": "have your child draw the device, the internet and the far computer, and move a slip along the lines: first there, then to a second device"
+   },
+   "watch": [
+    {
+     "see": "Looks only where the file was written.",
+     "means": "Your child may think that a file stays where it was made.",
+     "next": "Ask, \"Which places does this file have now?\""
+    },
+    {
+     "see": "The file does not appear on the second device.",
+     "means": "It may need time, or the other device is signed in as somebody else.",
+     "next": "Wait, then let the grown-up look at the sign of the online folder."
+    },
+    {
+     "see": "Asks who else can read it.",
+     "means": "That is an important question.",
+     "next": "The grown-up shows where that is set."
+    }
+   ],
+   "safety": "The account is the grown-up's. Your child does not type the sign-in words and does not make an account. Put no photo of a person and no home address in the practice file."
+  }
+ },
+ "words": {
+  "taking out some long videos": "taking out some of the long videos",
+  "one": "only one page for both of them"
+ }
+}

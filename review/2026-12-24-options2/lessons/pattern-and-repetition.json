@@ -1,0 +1,11 @@
+{
+ "id": "pattern-and-repetition",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Translation — the motif is slid along a line at regular intervals without changing its orientation\"",
+   "new": "    - \"Translation — the motif is slid along without turning\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

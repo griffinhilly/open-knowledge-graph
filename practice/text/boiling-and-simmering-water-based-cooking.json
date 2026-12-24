@@ -1,0 +1,142 @@
+{
+ "title": "Cooking in hot water",
+ "intro": "Your child is learning which foods can take big bubbles, which need small ones, and how to plan a pot so that everything is ready together. The tasks are done with paper and a pretend kitchen. A grown-up does the real cooking.",
+ "errors": {
+  "too-gentle": {
+   "means": "Your child may be careful with everything, or may be guessing.",
+   "next": "Say, \"This one does not fall apart. It can take big bubbles.\""
+  },
+  "boils-what-breaks": {
+   "means": "Your child may think all food in water is cooked the same way.",
+   "next": "Ask, \"What do the bubbles do to this food?\""
+  },
+  "waits-too-long": {
+   "means": "Your child may not know how fast this gets worse.",
+   "next": "Ask, \"What is happening during each minute you wait?\""
+  },
+  "does-too-much": {
+   "means": "Your child may want to help, or may not see the danger.",
+   "next": "Ask, \"What is the worst thing that could happen here, and who is trained or big enough for it?\""
+  },
+  "stays-in-danger": {
+   "means": "Your child may not see yet who could get hurt.",
+   "next": "Ask, \"Who could get hurt here, and what moves them away from the danger?\""
+  },
+  "misses-where-heat-goes": {
+   "means": "Your child may think heat and steam just vanish.",
+   "next": "Ask, \"Where is it now? What did it warm up?\""
+  }
+ },
+ "tasks": {
+  "big-or-small-bubbles": {
+   "title": "Big or small bubbles?",
+   "about": "This checks whether your child can say whether a food wants big or small bubbles."
+  },
+  "scald-sense": {
+   "title": "Stay safe by the pot",
+   "about": "This checks whether your child can pick the step that keeps people from scalds."
+  },
+  "all-ready-at-once": {
+   "title": "All ready at once",
+   "materials": "Paper, pencil and a clock.",
+   "setup": "Tell the story: a cook has one pot of simmering broth, and everything shall be ready at {ready}. In go: {soup}. The minutes are rough numbers for this plan. In a real pot, a fork tells the cook when a food is done.",
+   "say": "Ask, \"What goes in first? Why not all together?\" Your child writes a start time beside each food. Answer: {answer}. Ask, \"What happens to the last one if it goes in first?\"",
+   "watch": [
+    {
+     "see": "Counts back from the end.",
+     "means": "Your child may see that the end is what is fixed.",
+     "next": "Ask, \"And if we want to eat 20 minutes later?\""
+    },
+    {
+     "see": "Puts the shortest time first.",
+     "means": "Your child may read a small number as early.",
+     "next": "Ask, \"Which one needs the longest bath?\""
+    },
+    {
+     "see": "Says to cut the potato smaller.",
+     "means": "That is a clever cook: small pieces cook faster.",
+     "next": "Ask, \"How could you test that?\""
+    }
+   ],
+   "safety": "Paper only. No stove is needed.",
+   "values": {
+    "potatoes 5:45, carrots 5:50, peas 5:57": "potatoes at 5:45, carrots at 5:50 and peas at 5:57",
+    "celery 6:18, pasta 6:22, beans 6:25": "celery at 6:18, pasta at 6:22 and beans at 6:25",
+    "pumpkin 12:02, corn 12:15, spinach 12:18": "pumpkin at 12:02, corn at 12:15 and spinach at 12:18",
+    "barley 6:25, turnip 6:45, parsley 6:59": "barley at 6:25, turnip at 6:45 and parsley at 6:59"
+   }
+  },
+  "fifteen-minutes-later": {
+   "title": "Fifteen minutes later",
+   "materials": "Paper with two boxes, one marked \"now\" and one marked \"15 minutes later\", and a pencil.",
+   "setup": "Sit at the table and read this aloud: {scene}. The burner is off.",
+   "say": "\"Is the cooking over?\" Your child draws the food in both boxes. \"What is different in the second box? Where is the heat now?\" Likely: {later}. Ask, \"What could the cook do to stop it?\" One way: {fix}. Then ask, \"Where else does food go on cooking after the burner is off?\" (A roast on its board, rice in a pot with a lid.)",
+   "watch": [
+    {
+     "see": "Says that the food is still hot inside.",
+     "means": "Your child may understand that heat goes on working.",
+     "next": "Ask, \"When should a cook stop if the food goes on cooking by itself?\""
+    },
+    {
+     "see": "Says it is over when the burner is off.",
+     "means": "Most people think of the burner and not of the food.",
+     "next": "Ask, \"Is the food cold at that moment?\""
+    },
+    {
+     "see": "Says that ice makes the color bright.",
+     "means": "The cold only stops the change.",
+     "next": "Ask, \"What color were the beans when they came out of the pot?\""
+    }
+   ],
+   "safety": "Paper only. No stove is needed."
+  },
+  "captain-of-the-way": {
+   "title": "Captain of the way",
+   "materials": "Two tables or chairs, a washtub, an empty plastic bowl, two pot holders and a strainer.",
+   "setup": "Play this away from the real kitchen. One table is the stove, the washtub on the other is the sink, and the empty bowl is the pot. Set this up before your child comes in: {trap}.",
+   "say": "\"You are the captain. Nothing moves until you say the way is clear.\" Your child looks from the pretend stove to the pretend sink and gives orders. The traps: {fix}. Then the cook carries the empty bowl along the way, tips it away from the body and says, \"Hot, coming through.\" Ask, \"Where does the captain stand while this happens?\" (Out of the way.) \"Who does this with a real pot?\" (A grown-up, and you stay out of the kitchen.)",
+   "watch": [
+    {
+     "see": "Finds the trap and checks for more.",
+     "means": "Your child may think ahead about where water could go.",
+     "next": "Ask, \"And if the phone rings halfway?\""
+    },
+    {
+     "see": "Wants to carry the pot.",
+     "means": "Your child may want a bigger part.",
+     "next": "Say, \"The pot is my part. Without a captain I do not start.\""
+    },
+    {
+     "see": "Stands beside the washtub to watch.",
+     "means": "That is easy to forget.",
+     "next": "Ask, \"Where would the water go if I tripped?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "bubbles": "Which bubbles suit this food? Tap one. Then tap the check mark.",
+  "bubbles.big": "This food is firm, and thin water runs round it. Bubbles do it no harm.",
+  "bubbles.small": "This one is soft and would be knocked to pieces.",
+  "bubbles.thick": "Thick food spits when it boils hard, and it burns at the bottom. Small bubbles and stirring keep it safe.",
+  "bubbles.meat": "Tough meat turns tender slowly. Small bubbles for a long time do that and keep the pieces whole.",
+  "scald.handle": "What do you do? Tap one. Then tap the check mark.",
+  "scald.handle.why": "One bump can tip boiling water over a person. A grown-up turns the handle, and you stay back.",
+  "scald.pour": "Who carries it to the sink? Tap one. Then tap the check mark.",
+  "scald.pour.why": "The pot is heavy, and the steam rises into the face. This is a grown-up job, always.",
+  "scald.lid": "Which edge goes up first? Tap one. Then tap the check mark.",
+  "scald.lid.why": "Steam rushes out where the lid opens. It burns like boiling water.",
+  "scald.skin": "What do you do first? Tap one. Then tap the check mark.",
+  "scald.skin.why": "Cool running water for 20 minutes takes the heat out. Ice and butter make it worse. A grown-up asks a doctor or nurse.",
+  "scald.dry": "What does the grown-up do? Tap one. Then tap the check mark.",
+  "scald.dry.why": "Cold water in a very hot pot turns to steam at once and spits. A pot that stands still hurts nobody.",
+  "scald.small": "What helps? Tap one. Then tap the check mark.",
+  "scald.small.why": "Nobody plays within 3 feet (1 meter) of the stove. A spill falls on whoever is below.",
+  "scald.spoon": "What about its handle? Tap one. Then tap the check mark.",
+  "scald.spoon.why": "Heat climbs up metal. A simmer is nearly as hot as a boil.",
+  "scald.puddle": "What do you do? Tap one. Then tap the check mark.",
+  "scald.puddle.why": "Somebody could slip with a hot pot. A grown-up makes the stove safe and then wipes.",
+  "scald.throw": "How do they go in? Tap one. Then tap the check mark.",
+  "scald.throw.why": "What falls from high up splashes."
+ }
+}

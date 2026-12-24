@@ -1,0 +1,324 @@
+{
+ "topic": "characters-we-love",
+ "understand": {
+  "who": "characters are who a story is about: people, animals, toys, even a cloud or a pancake",
+  "doing": "we get to know them by what they do, say and want",
+  "mistakes": "a character can get things wrong and still be one we like",
+  "own-favorite": "people like different characters, for their own reasons"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "tells characters apart by what each one did"
+  },
+  "want": {
+   "claim": "explain",
+   "does": "says what a character wanted and which part of the story shows it"
+  },
+  "mistake": {
+   "claim": "explain",
+   "does": "tells what a character got wrong and what they did about it"
+  },
+  "visit": {
+   "claim": "transfer",
+   "does": "puts a known character in a new place and has them act like themselves"
+  },
+  "share": {
+   "claim": "produce",
+   "does": "tells about a character they like, if they want to"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "who-was-it",
+   "can": "who",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "names": "Bear, Mouse and Duck",
+      "story": "Bear was afraid of the wobbly bridge. Mouse held his paw. Duck went last with the lunch, and they ate it on the other side.",
+      "q1": "Who carried the lunch?",
+      "q2": "Who was afraid?",
+      "q3": "Who went last?",
+      "answers": "Duck, Bear, Duck"
+     },
+     {
+      "names": "Lion, Snail and Cat",
+      "story": "Lion lost the race because he stopped to smell a flower. Cat fell asleep on the way. Snail kept going, and Snail won.",
+      "q1": "Who smelled a flower?",
+      "q2": "Who kept going?",
+      "q3": "Who won?",
+      "answers": "Lion, Snail, Snail"
+     },
+     {
+      "names": "Baby, Grandma and Dog",
+      "story": "Grandma hid under the table. Dog could not find her. Baby lifted the cloth and laughed.",
+      "q1": "Who lifted the cloth?",
+      "q2": "Who laughed?",
+      "q3": "Who was hiding?",
+      "answers": "Baby, Baby, Grandma"
+     }
+    ]
+   },
+   "materials": "three toys or cups to be {names}",
+   "setup": "name each one twice | tell the story without touching them: {story} | mix the three up, say their names again",
+   "ask": "ask: {q1} | child picks one up, then puts it back with the others before the next question | {q2} | {q3} | answers: {answers} | one of them is right twice and one is never right, so naming order or picking what is left does not work | look at child, not at the toys",
+   "watch": [
+    {
+     "see": "picks the right one each time",
+     "means": "may be telling them apart by what they did",
+     "next": "ask: how did you know?"
+    },
+    {
+     "see": "picks the same one each time",
+     "means": "may like that one best | one or two answers can be right this way by luck",
+     "next": "tell the story again and let child move the toys"
+    },
+    {
+     "see": "picks the one that usually would",
+     "means": "going by what is usual, not by this story",
+     "next": "say: often, yes; listen for this one"
+    },
+    {
+     "see": "forgets which toy is which",
+     "means": "three names may be a lot",
+     "next": "two characters only"
+    }
+   ],
+   "safety": "toys and things too big to fit in a mouth"
+  },
+  {
+   "id": "what-did-they-want",
+   "can": "want",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Pim",
+      "story": "Pim the goat stood by the gate all morning. Each time it opened, she ran at it. At last she got through and ate all the red flowers.",
+      "want": "to get out and eat the flowers",
+      "clue": "she kept running at the gate",
+      "also": "to get out, or to get at the flowers"
+     },
+     {
+      "who": "Lou",
+      "story": "Lou put on boots and a coat and watched the sky. \"Not yet,\" said Lou. When the first drops fell, Lou ran out and jumped in every puddle.",
+      "want": "to play in the rain",
+      "clue": "waited in boots until it rained",
+      "also": "to jump in puddles, or to go out in the rain"
+     },
+     {
+      "who": "Rosa",
+      "story": "Rosa put a bit of fish under the table. She sat very still. A shy gray cat came out, ate it, and sat by her foot.",
+      "want": "to make friends with the cat",
+      "clue": "put out food and kept still",
+      "also": "to feed the cat, to see it or to get it to come out"
+     },
+     {
+      "who": "Old Tom",
+      "story": "Old Tom sang outside the cave every day. Nobody sang back. One day a small voice in the cave joined in, and Tom danced all the way home.",
+      "want": "someone to sing with",
+      "clue": "kept singing, and danced when someone joined in",
+      "also": "to hear someone sing back, or to find a friend"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "tell the story once: {story}",
+   "ask": "ask: what did {who} want? | then: what in the story tells you? | answer: {want} | also right: {also} | any wish that fits the clue is right | clue: {clue}",
+   "watch": [
+    {
+     "see": "says what {who} wanted and gives a clue",
+     "means": "may be reading a wish from what someone does",
+     "next": "ask: what would {who} do if it had not worked?"
+    },
+    {
+     "see": "says a wish, no clue",
+     "means": "may know it without being able to say how",
+     "next": "tell it again; child says stop at the clue"
+    },
+    {
+     "see": "says what {who} did, not what {who} wanted",
+     "means": "what we see comes before what we work out",
+     "next": "ask: and why did {who} do that?"
+    },
+    {
+     "see": "says what they themselves would want",
+     "means": "thinking about own wishes",
+     "next": "say: you would; and {who}?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "oops",
+   "can": "mistake",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Ned",
+      "story": "Ned told everyone that he had made the cake. His sister had made it. The next day Ned told them the truth, and she gave him a big slice.",
+      "wrong": "he said the cake was his",
+      "after": "he told the truth"
+     },
+     {
+      "who": "Dot",
+      "story": "Dot the dragon took her friend's kite and did not ask. It tore on a tree, and Dot flew away and hid. Then she came back with paper and string, and they made a new one.",
+      "wrong": "she took the kite without asking, and hid when it tore",
+      "after": "she came back and helped make a new one"
+     },
+     {
+      "who": "Fox",
+      "story": "Fox laughed at Hen's big hat. Then the rain came down. Fox said sorry, and Hen let him stand under the hat too.",
+      "wrong": "he laughed at the hat",
+      "after": "he said sorry"
+     }
+    ]
+   },
+   "materials": "a sock or soft toy, or none",
+   "setup": "tell it, with a toy as {who} if you like: {story}",
+   "ask": "ask: what did {who} get wrong? | then: what did {who} do about it? | answers: {wrong}; then {after} | last: what do you think of {who}? any answer is fine",
+   "watch": [
+    {
+     "see": "tells the mistake and what came after",
+     "means": "may see that a character can put something right",
+     "next": "ask: what else could {who} have done?"
+    },
+    {
+     "see": "says {who} is bad",
+     "means": "the mistake may fill the whole picture",
+     "next": "ask: what did {who} do next?"
+    },
+    {
+     "see": "says {who} did nothing wrong",
+     "means": "may be on the side of {who}, may have a reason, or may have missed it",
+     "next": "ask why, and listen; then ask how the others felt"
+    },
+    {
+     "see": "tells about a mistake of own",
+     "means": "a link to own life",
+     "next": "listen, no lesson; go back to {who}"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "come-to-ours",
+   "can": "visit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who_does": [
+      "what would they do at our lunch table",
+      "what would they do if they lost a shoe on the way here",
+      "what would they do in a very long line",
+      "what would they say if it started to pour with rain"
+     ]
+    }
+   },
+   "materials": "none | child chooses a character they know well",
+   "setup": "anywhere: at the table, outside, on the way home",
+   "ask": "ask who should visit | then: {who_does}? | then: what makes you think so? | a good answer fits how that character acts in the story; no single right one",
+   "watch": [
+    {
+     "see": "has the character act as in the story, and says why",
+     "means": "may know the character, not only the look",
+     "next": "ask: who would they be friends with here?"
+    },
+    {
+     "see": "has the character do what child would do",
+     "means": "playing it as self",
+     "next": "say: and in the book, what are they like?"
+    },
+    {
+     "see": "tells only what the character looks like",
+     "means": "looks are often easier to tell",
+     "next": "ask: are they careful? noisy? show me"
+    },
+    {
+     "see": "acts it out instead of telling",
+     "means": "acting shows a lot",
+     "next": "play the other person in the scene"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-i-like",
+   "can": "share",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "when": [
+      "after a story",
+      "at a meal",
+      "on a walk"
+     ],
+     "kind": [
+      "a character",
+      "an animal or toy from a story",
+      "someone small in a story"
+     ]
+    }
+   },
+   "materials": "none | books near if wanted",
+   "setup": "{when}",
+   "ask": "adult goes first: tells about {kind} they like, and one thing it does | then: is there one you like? | no reason needed",
+   "watch": [
+    {
+     "see": "names or shows one",
+     "means": "sharing a liking",
+     "next": "say what you noticed about it too"
+    },
+    {
+     "see": "picks the same one as you",
+     "means": "may agree, or may be joining you",
+     "next": "ask for a bit they like in the story"
+    },
+    {
+     "see": "likes a mean or naughty one",
+     "means": "villains can be fun",
+     "next": "ask what is the best thing they do"
+    },
+    {
+     "see": "says \"I don't know\"",
+     "means": "may have no favorite | fine",
+     "next": "leave it; notice who they ask to hear about"
+    }
+   ],
+   "safety": "on a walk: hold hands near streets, stop away from traffic to talk or play"
+  }
+ ],
+ "left_out": {
+  "any screen task": "telling why needs talk; a picture can be picked by its looks",
+  "who the main character is": "main-character-vs-supporting covers it",
+  "real or pretend": "real-vs-make-believe covers it",
+  "which character is best": "taste; never right or wrong"
+ }
+}

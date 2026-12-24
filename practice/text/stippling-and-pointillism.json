@@ -1,0 +1,118 @@
+{
+ "title": "Pictures made of dots",
+ "intro": "Your child is learning that dots can make gray and color: from far enough away the eye no longer sees each one.",
+ "errors": {},
+ "tasks": {
+  "steps-until-it-melts": {
+   "title": "Steps until it melts",
+   "materials": "You need {small}, {big}, two sheets of paper and tape.",
+   "setup": "Your child fills two squares, each as big as a playing card, with dots, one with each tool, with about as much white as dark in both. Hang them up at eye height.",
+   "say": "Say, \"We walk back until the dots melt into one even tone. For which one do we have to go farther?\" Your child bets, walks, counts the steps for each and writes them down. Then somebody else does it. Ask, \"Is it the same number?\" Usually bigger dots need more steps. People differ, and glasses count too. Ask, \"How big could dots be on the side of a house?\" If the room is too short, use a phone camera and make the picture very small.",
+   "watch": [
+    {
+     "see": "Links the size of the dots with the distance.",
+     "means": "Your child has the rule.",
+     "next": "Ask, \"How many steps for dots of a middle size? Guess, then test.\""
+    },
+    {
+     "see": "Never sees them melt.",
+     "means": "The room is short, or the dots are far apart.",
+     "next": "Half-close the eyes, or put the dots closer together."
+    },
+    {
+     "see": "Makes lines instead of dots.",
+     "means": "Your child is in a hurry.",
+     "next": "Lift the pen each time. A smaller square is fine."
+    }
+   ],
+   "safety": "Clear the floor before walking back, and look behind you. If you use paint, take paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label. It is not for eating. Cover cuts first. Food and drinks stay off the table. For a finger dipped in paint, use only washable paint whose label allows it on hands. Wash it straight off. Keep it off sore skin and away from the eyes. A cotton swab does not go in ears, nose or mouth. Cotton swabs, crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "round-with-dots": {
+   "title": "Round with dots",
+   "materials": "You need {thing}, a lamp or window at the side, a thin felt-tip pen or ballpoint pen and paper.",
+   "setup": "Your child draws a circle or an oval as big as a coin, very lightly.",
+   "say": "Say, \"No lines, only dots. Begin with the darkest place, let the dots thin out toward the light, and leave the lightest place empty.\" Every two minutes hold it at the end of your arm. Ask, \"{extra}\" Ask, \"What did you do to make it darker?\" There is more than one way. Stop when it is round enough. Small is good, since dots take time.",
+   "watch": [
+    {
+     "see": "Lets the dots thin out slowly toward the light.",
+     "means": "Your child steers the gray.",
+     "next": "Ask, \"Could you leave out the outline?\""
+    },
+    {
+     "see": "Puts dots in neat rows.",
+     "means": "Then you see stripes.",
+     "next": "Say, \"Like rain on a sidewalk.\""
+    },
+    {
+     "see": "Taps very hard and fast.",
+     "means": "The tip suffers.",
+     "next": "Set each dot down gently. Use bigger or closer dots to go darker."
+    },
+    {
+     "see": "Stops after a short while.",
+     "means": "It is slow work.",
+     "next": "Do only the shadow side. That is enough."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Use a flashlight or a cool LED lamp, never into eyes. Keep the cord where nobody trips. No candles. If you use an egg, wash hands after.",
+   "values": {
+    "the skin has little dents: how could dots show them?": "The skin has little dents. How could dots show them?",
+    "the stone has specks: which dots are specks and which are shadow?": "The stone has specks. Which dots are specks and which are shadow?",
+    "the egg is smooth: how even do the dots have to be?": "The egg is smooth. How even do the dots have to be?"
+   }
+  },
+  "dots-against-stirring": {
+   "title": "Dots against stirring",
+   "materials": "You need washable paint in {a} and {b}, cotton swabs, white paper, a plate and tape.",
+   "setup": "In square one, make dots of {a} and {b} close together, not touching. In square two, stir the same two together.",
+   "say": "Ask, \"From far away, will both look the same?\" Your child bets, then walks back step by step and says what changes. Usual result: {see}. Ask, \"What is between the dots that is not in the stirred paint?\" It is the white paper. Ask, \"What would happen on black paper?\" In the big picture of a Sunday on an island in the Art Institute of Chicago you can see such dots. A grown-up opens the page of the museum.",
+   "watch": [
+    {
+     "see": "Says that the dots stay apart on the paper and mix only in the eye.",
+     "means": "Your child has the main idea.",
+     "next": "Ask, \"What do you see when you go close again?\""
+    },
+    {
+     "see": "Says the dots never quite mix.",
+     "means": "That is true for many people and most distances.",
+     "next": "Say, \"Painters liked that shimmer.\""
+    },
+    {
+     "see": "Lets the dots run together.",
+     "means": "There is too much paint.",
+     "next": "Dab the swab on the plate first."
+    },
+    {
+     "see": "Sees another color than you do.",
+     "means": "Eyes and paints differ.",
+     "next": "Write both down."
+    }
+   ],
+   "safety": "Use paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label. It is not for eating. Cover cuts first. Food and drinks stay off the table. A cotton swab does not go in ears, nose or mouth. Small pieces are a choking risk for a child under 3 or one who mouths things. Clear the floor before walking back. Wash hands after. A grown-up opens the museum page and stays."
+  },
+  "dots-in-the-kitchen": {
+   "title": "Dots in the kitchen",
+   "materials": "You need {where}, a magnifying glass or a phone camera that you hold, paper and colored pens.",
+   "setup": "Sit indoors in good light, out of the sun.",
+   "say": "Say, \"Find a pale color, a skin color or a gray. Go very close.\" Ask, \"What is it made of? How many different colors of dots can you find?\" Your child draws a tiny piece, very big. Then they find a dark place. Ask, \"Are there more dots or bigger ones? How can a printer with a few inks show so many colors?\"",
+   "watch": [
+    {
+     "see": "Finds dots of different colors.",
+     "means": "Your child sees how the print works.",
+     "next": "Ask, \"Is there a place with no dots at all?\""
+    },
+    {
+     "see": "Sees no dots.",
+     "means": "Some prints are too fine, and some use a solid ink.",
+     "next": "Try another picture, or a stronger glass."
+    },
+    {
+     "see": "Finds letters without dots.",
+     "means": "Letters are often printed solid.",
+     "next": "Ask, \"Why would letters be made without dots?\" They need sharp edges."
+    }
+   ],
+   "safety": "Use the magnifying glass only indoors, out of the sun, and put it away after. Never look at the sun. Wash hands after. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

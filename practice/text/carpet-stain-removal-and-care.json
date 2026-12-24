@@ -1,0 +1,133 @@
+{
+ "title": "Carpet stains",
+ "intro": "Your child is learning to get a spill out of carpet: lift, press, test, treat, rinse and dry. Press and do not rub, working from the edge in, with little soap and little water.",
+ "errors": {
+  "mixes-products": {
+   "means": "Your child may think two cleaners are stronger than one.",
+   "next": "Say, \"One product at a time. Some pairs make poison gas.\""
+  },
+  "more-is-better": {
+   "means": "Your child may think more always works better.",
+   "next": "Ask, \"What does the extra rubbing, soap or water do to the carpet?\""
+  },
+  "skips-a-step": {
+   "means": "Your child may be in a hurry to see a result.",
+   "next": "Ask, \"What will this look like tomorrow if that step is missing?\""
+  },
+  "blames-one-cause": {
+   "means": "Your child may not know that systems affect each other.",
+   "next": "Ask, \"What else could make the same sign?\""
+  },
+  "old-rule": {
+   "means": "Your child has probably heard this rule often.",
+   "next": "Look at the label or the page for this very case."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Look at the real thing or a picture together and ask what it does."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have started from the finished job.",
+   "next": "Ask, \"What is there before anyone has done anything?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may not see why one step needs the other.",
+   "next": "Ask, \"Could you do this one if the other were not done yet?\""
+  }
+ },
+ "tasks": {
+  "clean-up-order": {
+   "title": "Clean up in order",
+   "about": "This checks whether your child can put the steps after a spill in order."
+  },
+  "why-that-way": {
+   "title": "Why that way?",
+   "about": "This checks whether your child can say why a step is done that way."
+  },
+  "press-or-rub": {
+   "title": "Press or rub?",
+   "materials": "You need {spill}, a light-colored old towel folded double on a tray, two white cloths or paper towels, a pencil and a watch.",
+   "setup": "This is a trial on an old towel, not on the carpet. Make two equal spots, {spot} each, a hand's width apart. Draw a pencil line round each one.",
+   "say": "Ask, \"Which spot will be bigger after one minute?\" Press one with a clean cloth, straight down and up, turning to a dry part each time. Rub the other in circles. Compare with the pencil lines and look at the layer below. Ask, \"What will you do when it is the real carpet?\"",
+   "watch": [
+    {
+     "see": "The rubbed spot is bigger or fuzzier.",
+     "means": "This is what usually happens.",
+     "next": "Say where the color went: sideways and down."
+    },
+    {
+     "see": "The two look much the same.",
+     "means": "The spot may have dried in, or the towel is very thick.",
+     "next": "Try again with fresh spots and rub longer."
+    },
+    {
+     "see": "The same wet part of the cloth is pressed again and again.",
+     "means": "Your child may not see that a full cloth gives the spill back.",
+     "next": "Turn to a dry part and look at the color it picks up."
+    },
+    {
+     "see": "Pressing starts in the middle.",
+     "means": "This is a natural first move.",
+     "next": "Start the next one at the pencil line and move in."
+    }
+   ],
+   "safety": "Use an old towel and old clothes, because some of these stain. Cold drinks only, nothing hot. Keep drinks used for the trial away from cups people drink from. Wash hands after."
+  },
+  "the-real-spot": {
+   "title": "The real spot",
+   "materials": "White cloths, a spoon, a spray bottle or bowl with cold water, and gloves. For the soap mix, 1/4 teaspoon of clear dish soap in 1 cup of cool water, no stronger.",
+   "setup": "The spot: {spot}. Find the carpet's label or ask what it is made of; wool needs a cleaner that names wool. Try the cleaner on a hidden corner and press a white cloth on it. Color on the cloth or a change in the carpet means stop.",
+   "say": "First, {first}. Then {then}. Last, rinse by dabbing with cold water, press dry, and lay towels on it with a flat weight. A child beside you may hand over clean cloths. Ask, \"Do you see color on the cloth?\"",
+   "watch": [
+    {
+     "see": "The cloth picks up color each time.",
+     "means": "It is working.",
+     "next": "Keep going with the same cleaner. Change only when nothing more comes up."
+    },
+    {
+     "see": "The hidden corner changes color.",
+     "means": "This cleaner does not suit the carpet.",
+     "next": "Stop, rinse the corner and ask a carpet cleaner."
+    },
+    {
+     "see": "The mark is gone and comes back when dry.",
+     "means": "Soap or spill is still deep down.",
+     "next": "Rinse again with little water and press dry with a weight."
+    },
+    {
+     "see": "The mark stays after three rounds.",
+     "means": "Some marks do stay, also when done right.",
+     "next": "Stop before the carpet wears and ask a professional."
+    },
+    {
+     "see": "Someone wants to try a second product at once.",
+     "means": "This is natural when the first is slow.",
+     "next": "Rinse the first one out fully. Never put bleach with ammonia, vinegar or any other cleaner."
+    }
+   ],
+   "safety": "Use one product at a time with a window open, and never mix cleaners. Never put bleach on urine, which holds ammonia: together they make poison gas. A child does not help with blood or urine. Use no flammable solvent, and none near a flame or a heater. Cleaners stay in their own bottle, locked up. If swallowed or in the eyes, call Poison Help 1-800-222-1222. Keep children and pets off the spot until it is dry. Wash hands after."
+  }
+ },
+ "lines": {
+  "juice": "A cup of juice tips over on the carpet. What is the order? Tap them in order. Then tap the check mark.",
+  "juice.why": "Take up loose liquid first and test before you treat. Then rinse out the soap and dry.",
+  "mud": "Wet mud has been walked into the carpet. What is the order? Tap them in order. Then tap the check mark.",
+  "mud.why": "Wet mud smears, but dry mud crumbles and can be vacuumed. The mark left needs soap, rinsing and drying.",
+  "why.rub": "What does rubbing do? Tap one. Then tap the check mark.",
+  "why.rub.why": "Rubbing moves the spill sideways and down and roughens the fibers. Pressing lets the cloth soak it up.",
+  "why.edge": "Where do you start? Tap one. Then tap the check mark.",
+  "why.edge.why": "From the edge inward, the spot stays small. From the middle out, it grows.",
+  "why.soap": "Why does it get dirty again? Tap one. Then tap the check mark.",
+  "why.soap.why": "Soap left in the carpet is sticky and holds new dirt. That is why you rinse.",
+  "why.test": "Why try a hidden corner? Tap one. Then tap the check mark.",
+  "why.test.why": "Some cleaners take out the color or harm the fiber. In a corner, nobody sees it.",
+  "why.blood": "Which water? Tap one. Then tap the check mark.",
+  "why.blood.why": "Heat can set the protein in blood. Cold water leaves it easier to lift.",
+  "why.mix": "What should they do? Tap one. Then tap the check mark.",
+  "why.mix.why": "Bleach with ammonia gives off poison gas, and so does bleach with acids. Use one product at a time.",
+  "why.wool": "What do you check first? Tap one. Then tap the check mark.",
+  "why.wool.why": "Wool is an animal fiber. Some enzyme and ammonia cleaners are not meant for it. The label says so.",
+  "why.wet": "What can go wrong? Tap one. Then tap the check mark.",
+  "why.wet.why": "Water that soaks through stays in the pad below and can smell or grow mold. Use little and press dry."
+ }
+}

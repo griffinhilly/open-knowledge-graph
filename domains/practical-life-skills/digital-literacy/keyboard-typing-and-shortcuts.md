@@ -19,20 +19,33 @@ status: validated
 # Keyboard Typing & Basic Shortcuts
 
 ## Core Idea
-The keyboard is used to type text and numbers, and special key combinations (like Ctrl+S for save) let you do tasks quickly. Learning basic typing and common shortcuts makes computer use faster and more efficient.
+The keyboard is used to type text and numbers, and special key combinations (like Ctrl and S for save, on a Mac Command and S) let you do tasks quickly. Learning basic typing and common shortcuts makes computer use faster and more efficient.
 
 ## How It's Best Learned
-Practice typing text in a word processor. Learn one shortcut at a time (save, copy, paste) and practice until it becomes automatic. Use typing practice websites if available.
+Open a practice page, type three short lines and save it. Use made-up text only.
+
+Learn Undo first, Ctrl and Z, on a Mac Command and Z. Erase a line on purpose and bring it back. Now you can try things here without harm.
+
+Next, mark a word with two quick clicks on it and copy it. Click elsewhere and paste. Then cut a word and paste it. Hold Ctrl or Command first, keep it down, tap the letter, then let go.
+
+Save after every few lines.
+
+Last, type a list in the wrong order and mend it by cutting and pasting. Before each step, say what will be on the page, then look.
+
+If a letter appears instead, Ctrl was let go too early. Undo and try again. If everything is gone, it was marked and typed over. Press Undo.
 
 ## Common Misconceptions
-- You must use the correct finger for each key. (Consistent placement helps, but many people type successfully with their own method.)
-- All shortcuts work the same everywhere. (Most are standard, but programs have their own.)
-- Shift is only used for capital letters. (Shift also produces symbols like ! and @.)
+- "Copying shows something." It does not. Paste to see it.
+- "Typing adds to marked text." It takes its place. Undo brings it back.
+- "One save is enough." It keeps the page as it is at that moment, unless the program saves by itself.
+- "You must use the right finger for each key." That is helpful but not needed. Many people type well in their own way.
+- "Every shortcut works everywhere." The first few mostly do. On a Mac, Command stands for Ctrl. Others differ.
+- "Shift is only for capitals." It also gives signs such as ! and ?.
 
 ## Questions
 
 ```yaml
-- question: "You want to copy a paragraph, paste it elsewhere, and then undo the paste. Which sequence of shortcuts works in most programs?"
+- question: "On a Windows computer, you want to copy a paragraph, paste it elsewhere, and then undo the paste. Which keys work in most programs?"
   type: multiple-choice
   options:
     - "F1, F2, F3"
@@ -40,22 +53,22 @@ Practice typing text in a word processor. Learn one shortcut at a time (save, co
     - "Alt+C, Alt+V, Alt+Z"
     - "Shift+C, Shift+V, Shift+Z"
   answer: 1
-  explanation: "Ctrl+C copies, Ctrl+V pastes, and Ctrl+Z undoes — these are the most universally consistent shortcuts across programs. Alt and Shift are modifier keys with different roles (Alt opens menus; Shift changes case or extends selections). Function keys like F1 are not copy/paste/undo. These five core Ctrl shortcuts (C, V, Z, S, A) are worth memorizing as muscle memory because they apply nearly everywhere."
+  explanation: "Ctrl and C copies, Ctrl and V pastes, and Ctrl and Z undoes. A Chromebook uses the same. On a Mac, hold Command instead of Ctrl. With Shift you would only type capital letters over the marked text."
 
-- question: "Why is keeping your fingers on the home row more important than typing fast?"
+- question: "What does it help you to begin from the same place on the keyboard each time?"
   type: multiple-choice
   options:
-    - "It isn't — typing speed is what matters most"
-    - "The home row keys are the most commonly used letters in English"
-    - "Returning to the home row after each keystroke means you can find any key without looking at the keyboard"
-    - "Home row position prevents accidentally pressing modifier keys"
+    - "Those keys are the most used letters in English"
+    - "It stops you from touching Ctrl by mistake"
+    - "You can find the keys while watching the screen"
+    - "The computer notices it and types faster"
   answer: 2
-  explanation: "The benefit of home row isn't which keys are there — it's consistency. When your fingers always return to the same anchor position, your hands build a spatial map of the keyboard. You can reach any key accurately without looking down. Inconsistent typists — who hunt for some keys — are slow not because their fingers move slowly, but because they must visually locate keys. Consistency fixes this."
+  explanation: "From a fixed place, each key is always the same reach away, so the fingers learn it. The middle row with F and J is the usual place. Many people type well with their own way, as long as each letter keeps its finger. Looking at the screen lets you see mistakes at once."
 
 - question: "Most keyboard shortcuts like Ctrl+C and Ctrl+Z work the same way across many different programs — word processors, browsers, and email clients all use the same conventions."
   type: true-false
   answer: true
-  explanation: "Core shortcuts like Ctrl+C (copy), Ctrl+V (paste), Ctrl+Z (undo), Ctrl+S (save), and Ctrl+A (select all) are standard across virtually all Windows and web applications because developers follow shared conventions. This is what makes them worth learning — you invest the muscle memory once and benefit in every program you use."
+  explanation: "Copy, paste, undo, save and mark all use the same letters in most programs, since program makers keep to one custom. On a Mac the key held is Command; on Windows and a Chromebook it is Ctrl. A few programs differ."
 
 - question: "The Shift key is only used to type capital letters."
   type: true-false
@@ -65,15 +78,15 @@ Practice typing text in a word processor. Learn one shortcut at a time (save, co
 - question: "You're using a program you've never opened before and want to find its keyboard shortcuts without already knowing them. What's one way to discover them, and why does it work?"
   type: short-answer
   answer: "Open the program's menus and look at each menu item — most programs display the keyboard shortcut next to the item name (e.g., 'Save   Ctrl+S'). This works because developers follow conventions of displaying shortcuts in menus, and scanning menus also teaches you what actions the program is capable of."
-  explanation: "Menus are the built-in shortcut guide for any program. This technique works because: (1) it's always available without internet access, (2) shortcuts shown next to menu items are the program's actual shortcuts, not general guesses, and (3) it teaches you both the shortcut and the program's feature set at the same time. Once you learn the logic — Ctrl for actions, Ctrl+Shift for extended actions — you can also make educated guesses before checking."
+  explanation: "Menus are the built-in shortcut guide for any program. This technique works because: (1) it's always available without internet access, (2) shortcuts shown next to menu items are the program's actual shortcuts, not general guesses, and (3) it teaches you both the shortcut and the program's feature set at the same time. Look in the menu before you try a new one, since some keys close a page or a program. Try it on a practice page first."
 ```
 
 ## Explainer
 
-The keyboard is divided into logical zones: the letter keys in the center, number keys along the top row, function keys (F1–F12) above those, and a cluster of navigation and editing keys on the right side. The most important thing to understand early is that the keyboard does not just produce characters — certain keys act as **modifier keys** that change what every other key does. **Ctrl**, **Alt**, and **Shift** are the three main modifiers, and they unlock a second and third "layer" of commands without adding extra buttons.
+Letters are in the middle of the keyboard, numbers above them, F keys at the top and arrows on the right. Some keys are held down with another: **Shift**, **Ctrl** and **Alt**, or Command, Option and Control on a Mac. With Ctrl or Command held, a letter key gives a command and does not type. Laptops and Chromebooks leave some keys out.
 
-The most valuable keyboard shortcuts are ones that apply almost everywhere across all programs. **Ctrl+C** copies, **Ctrl+V** pastes, **Ctrl+Z** undoes, **Ctrl+S** saves, and **Ctrl+A** selects everything. These five shortcuts alone save more time than any others. They work in word processors, browsers, spreadsheets, email clients, and most other software because developers follow the same conventions. Learning them as physical muscle memory — so you press them without thinking — is the goal, not memorizing what they mean intellectually.
+The ones worth learning first are undo (Z), copy (C), cut (X), paste (V), save (S) and mark all (A). Hold **Ctrl** on Windows and a Chromebook, **Command** on a Mac. They work in most writing programs, browsers and mail programs. Practice until your hand does it without a thought.
 
-Typing speed is less important than typing consistently. The reason touch typing (placing your fingers on the home row: left hand on A-S-D-F, right hand on J-K-L-semicolon) is recommended is not speed — it is accuracy. When your fingers return to the same position after every keystroke, you can find any key without looking down. You can type while watching the screen, which is what makes typing feel effortless. Most people who "can't type" are actually just inconsistent: they type fast for familiar words and slow down to hunt for others. Building home-row habits fixes this more than speed drills.
+Being right matters more than being quick. One way is to rest your fingers on A S D F and J K L ; and come back there; the bumps on F and J show the place. Another way that works uses fewer fingers, but always the same finger for the same letter. In one study, many people who taught themselves were as quick as trained ones. Looking at the screen and not at the keys helps you see mistakes.
 
-**Keyboard shortcuts follow patterns** once you learn the logic. Ctrl+something usually performs an action on the selected content (Copy, Cut, Paste, Save, Print). Ctrl+Shift+something often reverses or extends that action (e.g., Ctrl+Z undoes, Ctrl+Shift+Z redoes). Function keys often control system-level behaviors like brightness, volume, and refresh (F5). Knowing the logic means you can often guess an unfamiliar shortcut rather than needing to look it up. When you encounter a new program, scanning its menus is worthwhile: most programs display keyboard shortcuts next to each menu item, teaching you the vocabulary of that program as you use it.
+**Many shortcuts go with the English word**: C for copy, S for save, P for print, F for find. Shift often turns one round or widens it, but not always. To redo, press Ctrl and Y on Windows, Shift, Command and Z on a Mac, or Ctrl, Shift and Z on a Chromebook. The F keys differ between machines. Do not guess in a real document: Ctrl and W closes the page. Look in the menus, where many lines show their keys.

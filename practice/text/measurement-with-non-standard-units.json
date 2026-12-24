@@ -1,0 +1,176 @@
+{
+ "title": "Measuring with everyday things",
+ "intro": "Your child is learning that the units in one row have to be the same length, or the count means little. Real things often end between two counts, and you can choose a unit to suit the job.",
+ "errors": {},
+ "tasks": {
+  "build-a-road": {
+   "title": "Build a road",
+   "materials": "{all} {u}, all the same length, paper tape and a soft toy.",
+   "setup": "Make a tape mark on the floor as the start, with clear floor in front of it. Put all the {u} in a heap. Anything used has its long side along the road.",
+   "say": "\"The toy needs a road that is exactly {n} {u} long. Put a mark where it ends.\" Then pick up what lies on the road and leave the two marks. Ask, \"How could the toy check that it is {n} long?\" It is right with {n} laid end to end from the start mark, and the end mark right where the last one stops.",
+   "watch": [
+    {
+     "see": "Starts at the mark, lays them with ends touching and stops after {n}.",
+     "means": "Your child may see that a number and a unit make a length.",
+     "next": "Ask for a road one longer, and ask, \"Where will the new mark go?\""
+    },
+    {
+     "see": "Leaves gaps.",
+     "means": "The road comes out too long.",
+     "next": "Say, \"The toy steps into a hole here.\" Close the gaps and look where the end is now."
+    },
+    {
+     "see": "Lets them overlap.",
+     "means": "The road comes out too short.",
+     "next": "Lay the ones that overlap end to end and ask, \"Where does it stop now?\""
+    },
+    {
+     "see": "Uses all {all}.",
+     "means": "Your child may be using what is there, and the number got lost.",
+     "next": "Ask, \"How many did the toy want?\""
+    },
+    {
+     "see": "Makes a bent road.",
+     "means": "That is a fair road too, just as long as a straight one.",
+     "next": "Ask, \"How would you check it?\""
+    }
+   ],
+   "safety": "Small sticks and spoons are not for a child who mouths things. Paper on the floor slips, so no running over it. Paper tape is not for a child who mouths things, and lift it after."
+  },
+  "a-bit-more-or-nearly": {
+   "title": "A bit more, nearly",
+   "materials": "{k} paper strips, each as long as a new crayon, and paper tape.",
+   "setup": "Before your child looks, make a tape line on the floor as long as {n} strips and {x}.",
+   "say": "\"How many strips long is this line?\" Your child lays them and counts. When it does not come out even, wait to hear what your child will say. Then ask, \"How could we tell someone about the last piece?\" The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Finds their own words for the part, such as {ans}.",
+     "means": "Your child may see that lengths do not stop at whole numbers.",
+     "next": "Measure something real and ask, \"Does it come out even?\""
+    },
+    {
+     "see": "Says {n} and leaves the rest out.",
+     "means": "Your child may think only whole ones count.",
+     "next": "Run a finger over the last piece and ask, \"Is this part of the line?\""
+    },
+    {
+     "see": "Says {k}, though the last strip goes past the end.",
+     "means": "That is how many it takes to cover it, which is not quite its length.",
+     "next": "Ask, \"Does the line go all the way under this last one?\""
+    },
+    {
+     "see": "Pushes strips together or apart to make it fit.",
+     "means": "Your child may think it has to come out even.",
+     "next": "Say, \"It is fine if it does not. What could we call this piece?\""
+    },
+    {
+     "see": "Folds or tears the last strip to fit.",
+     "means": "That is a very good way to show the part.",
+     "next": "Ask, \"How much of a strip is that?\""
+    }
+   ],
+   "safety": "Paper pieces are not for a child who mouths things. You do the cutting and keep the scissors out of reach. Paper tape is not for a child who mouths things, and lift it after."
+  },
+  "which-one-would-you-use": {
+   "title": "Which would you use",
+   "materials": "You need {thing}. Add a large spoon only if it is one of the two choices.",
+   "setup": "Measure nothing yet. Tell your child the choice: {u}.",
+   "say": "Show your child what to measure, {thing}, and ask, \"Which one would you use? Why?\" Let your child try it, then try the other one and ask, \"What was different?\" For you to know: {v}. {o}.",
+   "watch": [
+    {
+     "see": "Chooses and gives a reason about the size or the counting.",
+     "means": "Your child may see that the unit should suit the job.",
+     "next": "Ask, \"What would you use for the way to the front door? For a stamp?\""
+    },
+    {
+     "see": "Chooses the one that is more fun.",
+     "means": "That is a real reason, and trying shows the rest.",
+     "next": "Try both, then ask, \"Which one was easier to count?\""
+    },
+    {
+     "see": "Loses count with the small one.",
+     "means": "Many small ones are hard to count.",
+     "next": "Count in tens, or put down a block after each ten."
+    },
+    {
+     "see": "Says one of the numbers must be wrong.",
+     "means": "Your child may think a thing has only one number.",
+     "next": "Say both with their names: so many of this, so many of that."
+    }
+   ],
+   "safety": "Clear the floor. Small objects are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "big steps: few to count, quickly done": "Big steps are few to count and quickly done",
+    "finger widths fit the book many times": "Finger widths fit the book many times",
+    "hand spans: a number that is easy to count": "Hand spans give a number that is easy to count",
+    "the spoon works too; it has to be moved many times": "The spoon works too, though it has to be moved many times",
+    "with a step you can only say: less than one": "With a step you can only say less than one",
+    "finger widths work too; it is easy to lose count": "Finger widths work too, though it is easy to lose count"
+   }
+  },
+  "six-what": {
+   "title": "Six what",
+   "materials": "5 long paper strips, as long as a new crayon, 10 short paper strips exactly half as long, paper tape and a soft toy.",
+   "setup": "Lay one row on the floor: {row}. Make a tape line beside it, exactly as long as the row.",
+   "say": "In a toy voice, say, \"I counted. This line is {c} long.\" Ask, \"{c} what? What would you tell the toy?\" Then ask, \"How could we measure it so that the number is clear?\" The answer: use only one kind, either {short} short ones or {long} long ones. Your child may take up the row and use its strips. The tape line stays.",
+   "watch": [
+    {
+     "see": "Says the strips are not the same and uses only one kind.",
+     "means": "Your child may know that a unit has to stay the same.",
+     "next": "Ask, \"Could we also say how many long and how many short? Does that tell it?\""
+    },
+    {
+     "see": "Counts again and says {c}.",
+     "means": "The count is right. The size is the question.",
+     "next": "Lay a long one and a short one side by side and ask, \"Do they cover the same?\""
+    },
+    {
+     "see": "Mends it with short ones, or with long ones.",
+     "means": "Both are right.",
+     "next": "Try the other kind too and ask, \"Why is the number different?\""
+    },
+    {
+     "see": "Says so many long and so many short.",
+     "means": "That is true and clear too.",
+     "next": "Ask, \"What if a friend has only short ones?\""
+    }
+   ],
+   "safety": "Paper pieces are not for a child who mouths things. You do the cutting and keep the scissors out of reach. Paper tape is not for a child who mouths things, and lift it after.",
+   "values": {
+    "two long strips and four short ones, ends touching, mixed in order": "two long strips and four short ones, mixed in order with ends touching",
+    "three long strips and two short ones, ends touching, mixed in order": "three long strips and two short ones, mixed in order with ends touching",
+    "one long strip and four short ones, ends touching, mixed in order": "one long strip and four short ones, mixed in order with ends touching",
+    "three long strips and four short ones, ends touching, mixed in order": "three long strips and four short ones, mixed in order with ends touching"
+   }
+  },
+  "count-the-spaces": {
+   "title": "Count the spaces",
+   "materials": "A long strip of paper cut along the long side of a sheet, a crayon and a ribbon or paper strip cut to fit.",
+   "setup": "Draw marks on the long strip, a thumb's width apart, and write 0 to 10 at the marks. Cut the short strip so that it lies exactly from the mark {s} to the mark {e}, and put it there.",
+   "say": "\"The measuring strip is stuck to the table and cannot move. How many spaces long is this one?\" Then ask, \"How did you find out?\" The answer: {n} spaces, from {s} to {e}.",
+   "watch": [
+    {
+     "see": "Counts the spaces beside it and says {n}.",
+     "means": "Your child may see that the length is the spaces rather than the number at the end.",
+     "next": "Put it at another place on the strip and ask, \"Will the number change?\""
+    },
+    {
+     "see": "Says {e}.",
+     "means": "Your child may be reading the number at the end.",
+     "next": "Ask, \"Does it start at 0? Which spaces are not under it?\""
+    },
+    {
+     "see": "Says {k}.",
+     "means": "Your child may be counting the marks, with the one at the start.",
+     "next": "Hop a finger from mark to mark and count the hops."
+    },
+    {
+     "see": "Wants to slide it back to 0.",
+     "means": "That is a good idea that works.",
+     "next": "Say, \"Do it to check. First tell me what you think we will see.\""
+    }
+   ],
+   "safety": "Paper pieces are not for a child who mouths things. You do the cutting and keep the scissors out of reach. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Never put ribbon around a neck, and put it away after."
+  }
+ }
+}

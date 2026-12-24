@@ -1,0 +1,351 @@
+{
+ "topic": "musical-games",
+ "understand": {
+  "what": "a musical game = a game where the music, the song or the beat tells you what to do",
+  "rules": "it has a rule that everybody knows; rules can be changed, if all agree",
+  "skills": "you practice listening for a cue, waiting for it and doing something together",
+  "all": "a good game has something to do for everybody, also for one who does not hear, run or like noise",
+  "old": "many singing games are old and come in many versions; the way your family plays it is right too",
+  "rosie": "the story that Ring Around the Rosie is about the plague is not supported: folklorists find no sign of it before the middle of the 20th century"
+ },
+ "can": {
+  "cue": {
+   "claim": "recognize",
+   "does": "waits for the word in a song, then does the move"
+  },
+  "guide": {
+   "claim": "transfer",
+   "does": "uses louder and softer singing to find something, or to guide somebody"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds what spoils a game and changes one rule"
+  },
+  "teach": {
+   "claim": "produce",
+   "does": "tells the rules so that somebody else can play"
+  },
+  "invent": {
+   "claim": "produce",
+   "does": "makes up a game with music in it"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "wait-for-the-word",
+   "can": "cue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "song": "Ring Around the Rosie",
+      "word": "down",
+      "move": "sink down to the floor slowly",
+      "trick": "up"
+     },
+     {
+      "song": "Pop Goes the Weasel",
+      "word": "pop",
+      "move": "throw both arms up",
+      "trick": "hop"
+     },
+     {
+      "song": "London Bridge, with your arms and your child's as the bridge and a toy on the floor under it",
+      "word": "lady",
+      "move": "bring the bridge down softly around the toy",
+      "trick": "baby"
+     },
+     {
+      "song": "Row, Row, Row Your Boat, rocking to and fro",
+      "word": "dream",
+      "move": "go still, as if asleep",
+      "trick": "drum"
+     }
+    ]
+   },
+   "materials": "your voice",
+   "setup": "the song: {song} | sing it once, slowly | the word to wait for: {word} | the move: {move} | any other move will do in its place: head, one hand, a toy; agree on it first",
+   "ask": "say: when that word comes, {move}. not before! | sing and play it two or three times, the same way | then make a long stop just before the word, and wait | then sing another word in its place, such as {trick}: what does child do?",
+   "watch": [
+    {
+     "see": "moves on the word, waits in the long stop",
+     "means": "may be listening for the word itself",
+     "next": "child sings and you wait for the word"
+    },
+    {
+     "see": "moves just before the word",
+     "means": "knows the song and cannot wait; that is part of the fun",
+     "next": "say: almost! make the stop shorter, then longer"
+    },
+    {
+     "see": "moves when you move",
+     "means": "may follow eyes, not ears | also fine for one who does not hear it",
+     "next": "sit still yourself; or agree on a sign to see, such as a raised hand"
+    },
+    {
+     "see": "moves at the other word, or laughs",
+     "means": "the trick worked | hearing that it is wrong is good listening",
+     "next": "ask: what did I sing?"
+    },
+    {
+     "see": "only sings or watches",
+     "means": "takes part in own way",
+     "next": "go on; a toy can do the move"
+    }
+   ],
+   "safety": "sinking down slowly, on a clear floor, nobody pulls anybody by the hands | arms come down softly, never round a neck | away from stairs and hard corners; bare feet or shoes, no socks on smooth floors | watch child the whole time | circling makes child dizzy: stop and sit down"
+  },
+  {
+   "id": "singing-shows-the-way",
+   "can": "guide",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "a rolled-up pair of socks",
+      "a wooden spoon",
+      "a soft toy"
+     ],
+     "song": [
+      "one you both know",
+      "only la la la",
+      "one you make up about the thing"
+     ]
+    }
+   },
+   "materials": "{thing} | your voices",
+   "setup": "child stands still and looks away, eyes shut or not | hide it low down in the same room | a child who does not hear well: use hands that open wide for near and close for far, where child can see them",
+   "ask": "say: I sing where it is: soft when you are far, louder when you are near | sing any song, {song}, and change only how loud | child looks for it | then swap: child hides it and sings, you look | ask: how did you know which way to go?",
+   "watch": [
+    {
+     "see": "turns round when it gets softer",
+     "means": "may be using the singing to find the way",
+     "next": "make the steps smaller: only a little louder"
+    },
+    {
+     "see": "walks everywhere and finds it by looking",
+     "means": "looking works as well",
+     "next": "hide it in or under something, where eyes do not help"
+    },
+    {
+     "see": "stands still",
+     "means": "may not know that it changes as child moves",
+     "next": "go along and say: hear that? it got louder"
+    },
+    {
+     "see": "sings the same way all the time when it is child's turn",
+     "means": "singing and watching at once is hard",
+     "next": "ask: am I near now? show me with your voice"
+    },
+    {
+     "see": "goes where you look",
+     "means": "good at reading faces",
+     "next": "look at child, not at the hiding place"
+    }
+   ],
+   "safety": "no shouting, not near an ear | hiding places low down, no climbing, not near the stove, the bathroom or a cord | thing too big to swallow | clear floor, eyes open before moving, walk, no running | spoon not in the mouth | watch child the whole time"
+  },
+  {
+   "id": "mend-this-game",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "game": "music plays, and when it stops each one sits on a cushion; there is one too few",
+      "trouble": "the one without a cushion has to sit out, and that is dull",
+      "fix": "nobody is out; everybody shares the cushions that are left",
+      "need": "two cushions | something to play music, or your voice"
+     },
+     {
+      "game": "a song goes round, and when it ends the one with the sock does a trick",
+      "trouble": "one toy cannot hear the end of the song",
+      "fix": "the singer also puts a hand up at the end, where all can see it",
+      "need": "a sock"
+     },
+     {
+      "game": "everybody hops while the drum goes",
+      "trouble": "one toy uses a wheelchair and does not hop",
+      "fix": "each one moves in its own way while the drum goes",
+      "need": "a pot and a wooden spoon"
+     },
+     {
+      "game": "one toy sings a line and the others sing it back",
+      "trouble": "the line is so long that nobody can remember it",
+      "fix": "sing a short line, two or three words",
+      "need": "nothing else"
+     },
+     {
+      "game": "one toy is the leader and the others copy the moves",
+      "trouble": "it is always the same leader",
+      "fix": "after each song somebody else leads",
+      "need": "nothing else"
+     }
+    ]
+   },
+   "materials": "three or more toys | {need}",
+   "setup": "the toys play a game: {game} | something is wrong: {trouble}",
+   "ask": "ask: what is the trouble with this game? | then: how could we change one rule, so that it works? | play it with child's rule and see | one way: {fix} | ask: is it better? does it need another change?",
+   "watch": [
+    {
+     "see": "changes a rule, and it helps",
+     "means": "may see that a rule can be changed to fit the players",
+     "next": "ask: who else could play it now?"
+    },
+    {
+     "see": "tells the toy to try harder, or to stop playing",
+     "means": "looks for the fault in the player",
+     "next": "say: it is not Toy's fault; the game can change"
+    },
+    {
+     "see": "changes everything at once",
+     "means": "full of ideas",
+     "next": "say: one change first, then we see"
+    },
+    {
+     "see": "the new rule does not work",
+     "means": "trying it shows that",
+     "next": "say: now we know; what else?"
+    },
+    {
+     "see": "says the game is fine",
+     "means": "may like it that way",
+     "next": "let the toy say how it is for it; ask again"
+    }
+   ],
+   "safety": "clear floor, no running | music at low to middle volume | cushions on the floor, not on furniture; none over a face"
+  },
+  {
+   "id": "tell-me-the-rules",
+   "can": "teach",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "game": [
+      "Ring Around the Rosie",
+      "a clapping game",
+      "a game with a song that goes round in a circle"
+     ],
+     "who": [
+      "you, and you pretend not to know it",
+      "someone on a call who can see you both",
+      "a toy that was asleep"
+     ]
+    }
+   },
+   "materials": "nothing, or what the game needs",
+   "setup": "choose together a singing or music game child knows, such as {game} | the learner: {who}",
+   "ask": "say: somebody here has never played it. What does a new player have to know? | child tells or shows the rules | the learner does only what was said, and no more | something will be missing: stop and ask: and now? | go on until the game works",
+   "watch": [
+    {
+     "see": "tells what to do and when to do it",
+     "means": "may have the rule clear in mind",
+     "next": "ask: what if somebody forgets?"
+    },
+    {
+     "see": "starts to play and says nothing",
+     "means": "knows it with the body",
+     "next": "the learner copies, then asks: when do I start?"
+    },
+    {
+     "see": "tells what you do, leaves out the signal",
+     "means": "often the last thing said",
+     "next": "do the move at the wrong time and look puzzled"
+    },
+    {
+     "see": "changes the rules along the way",
+     "means": "games grow like that",
+     "next": "ask: is that a new rule? then we all need to know it"
+    },
+    {
+     "see": "is cross when the learner gets it wrong",
+     "means": "it is clear to child already",
+     "next": "say: thank you, now I know more"
+    }
+   ],
+   "safety": "clear floor, away from stairs and hard corners; no socks on smooth floors | sink down slowly, nobody pulls anybody by the hands | circling makes child dizzy: stop and sit down | on a call: only with someone you know well, you stay beside child"
+  },
+  {
+   "id": "game-from-three-things",
+   "can": "invent",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "two cushions",
+      "a dish towel",
+      "a pair of rolled-up socks",
+      "a big cardboard box"
+     ],
+     "sound": [
+      "a pot and a wooden spoon",
+      "your voices",
+      "a song from a phone"
+     ]
+    }
+   },
+   "materials": "{thing} | {sound}",
+   "setup": "put the things in front of you | say: these want to be a game",
+   "ask": "say: let us make a game with {thing} and {sound} | ask: what do we do while there is music? | then: what is the signal? | then: and what happens then? | play it as child says | child gives it a name | play it again another day",
+   "watch": [
+    {
+     "see": "has an idea and plays it",
+     "means": "makes own rules",
+     "next": "play along just as it is"
+    },
+    {
+     "see": "plays with the things, no game",
+     "means": "trying out comes first",
+     "next": "join in; ask later: shall we do that every time the sound comes?"
+    },
+    {
+     "see": "makes a rule so that child always wins",
+     "means": "likes to win",
+     "next": "play it once that way; ask: and what would make me want to play again?"
+    },
+    {
+     "see": "uses a game child knows",
+     "means": "a good start",
+     "next": "ask: what shall we make different?"
+    },
+    {
+     "see": "wants you to begin",
+     "means": "needs a first step",
+     "next": "offer one: while it sounds, it goes round; and then?"
+    }
+   ],
+   "safety": "nothing hard is thrown | cloth not round a neck or over a face | clear floor, away from stairs and hard corners | watch child the whole time | not loud close to an ear | box: staples and loose tape off first; lid open when a child is in it; not near stairs; nobody stands on it"
+  }
+ ],
+ "left_out": {
+  "stop when the music stops": "freeze-dance has all of it, and sound-and-silence has the first try",
+  "one calls, the others answer": "call-and-response has it",
+  "taking turns with an instrument": "taking-turns-with-music has it",
+  "musical chairs with chairs and somebody out": "pushing, falls, and the first one out plays least; the cushion version is on the mending card",
+  "winning, points, who was best": "not the skill",
+  "any screen task": "a game with a person does it better"
+ }
+}

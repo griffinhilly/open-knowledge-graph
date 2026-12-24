@@ -1,0 +1,143 @@
+{
+ "title": "Asking why",
+ "intro": "Your child is learning that a good answer to why gives a reason, which tells something the question did not. Some whys ask what made a thing happen and others ask what it is for.",
+ "errors": {
+  "says-it-again": {
+   "means": "Your child may be taking a repeat for a reason. The words fit so well that it sounds like an answer.",
+   "next": "Ask, \"What do I know now that I did not know before?\""
+  },
+  "true-but-no-reason": {
+   "means": "Your child may be mixing up being true and being the reason.",
+   "next": "Ask, \"Would it still happen if that were not so?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have mixed up which end to start from.",
+   "next": "Read the question again and ask, \"Which one comes first?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may not have compared each pair of steps.",
+   "next": "Take two at a time and ask, \"Which of these comes first?\""
+  }
+ },
+ "tasks": {
+  "is-that-a-reason": {
+   "title": "Is that a reason?",
+   "about": "This checks whether your child can tell a reason from a repeat and from an unrelated fact."
+  },
+  "back-to-the-first-why": {
+   "title": "Back to the start",
+   "about": "This checks whether your child can go back from what happened to what made it happen."
+  },
+  "why-chain": {
+   "title": "The why chain",
+   "materials": "Paper, if you like to draw the chain.",
+   "setup": "Start with this: {fact}.",
+   "say": "Your child asks why, and you give a real answer. Your child asks why of your answer, and so on, up to five times. Then swap, so that you ask. When you do not know, say so. One way it can go: {maybe}. At the end ask, \"Where did we stop? Did nobody know, or was it about what we care for?\"",
+   "watch": [
+    {
+     "see": "Asks about the last answer each time.",
+     "means": "Your child is following the chain.",
+     "next": "Ask, \"Could the first answer have been another one?\""
+    },
+    {
+     "see": "Asks why like a drum, with no interest.",
+     "means": "It has become a game.",
+     "next": "Ask, \"Which answer do you doubt?\""
+    },
+    {
+     "see": "Gives an answer that only repeats.",
+     "means": "That happens to grown-ups too.",
+     "next": "Say, \"That was no reason. Let me think again.\""
+    },
+    {
+     "see": "Meets your \"I do not know\".",
+     "means": "That is true for everybody at some point.",
+     "next": "Say so, and choose together how you could find out."
+    }
+   ]
+  },
+  "two-becauses": {
+   "title": "Two becauses",
+   "materials": "Nothing is needed.",
+   "setup": "Ask, \"{why}\"",
+   "say": "Let your child find an answer. Then say, \"Good. Now find another one that is just as true.\" One kind tells what made it happen: {made}. The other tells what it is for: {goal}. Ask, \"Who might want to hear the first kind? Who the second?\"",
+   "watch": [
+    {
+     "see": "Finds both.",
+     "means": "Your child hears two questions in one why.",
+     "next": "Ask for a third."
+    },
+    {
+     "see": "Says that only one can be right.",
+     "means": "Many whys at school have one answer.",
+     "next": "Ask, \"Is the other one false?\""
+    },
+    {
+     "see": "Mixes the two into one sentence.",
+     "means": "Your child sees that they belong together.",
+     "next": "Ask, \"Which part is about the past, and which about what comes next?\""
+    }
+   ],
+   "safety": "Only talk about it. Nobody touches a stove or a kettle for this."
+  },
+  "guess-then-test": {
+   "title": "Guess, then test",
+   "materials": "You need {mat}.",
+   "setup": "Look at this together: {see}.",
+   "say": "Ask, \"Why might that be?\" Find two guesses and choose one. Ask, \"If that is the reason, what should happen when we change only that?\" Try it this way: {way}. Ask, \"Does our guess still stand? What else could it be?\" What often comes out: {out}.",
+   "watch": [
+    {
+     "see": "Changes one thing only.",
+     "means": "Your child is making a fair test.",
+     "next": "Ask, \"How could we be even more sure?\""
+    },
+    {
+     "see": "Changes several things at once.",
+     "means": "Your child may want to see something happen.",
+     "next": "Ask, \"Which of them did it?\""
+    },
+    {
+     "see": "Keeps the guess although it did not work out.",
+     "means": "It is hard to give up an idea.",
+     "next": "Say, \"That happens to scientists too. What would change your mind?\""
+    },
+    {
+     "see": "Gets another result than the card says.",
+     "means": "Real things do that.",
+     "next": "That is a finding. Look for what was different."
+    }
+   ],
+   "safety": "Before you try it: {safe}."
+  }
+ },
+ "lines": {
+  "why.coat": "Why do people wear a coat in winter? Which answer gives a reason? Tap one. Then tap the check mark.",
+  "why.coat.why": "The coat slows the warmth that leaves the body.",
+  "why.ice": "Why does ice float on water? Which answer gives a reason? Tap one. Then tap the check mark.",
+  "why.ice.why": "Water takes up more room when it freezes.",
+  "why.puddle": "Why does a puddle get smaller on a warm day? Which answer gives a reason? Tap one. Then tap the check mark.",
+  "why.puddle.why": "Warm water turns into vapor, which you cannot see.",
+  "why.plant": "Why do the leaves of this plant hang down? Which answer gives a reason? Tap one. Then tap the check mark.",
+  "why.plant.why": "Without water the leaves lose their stiffness.",
+  "why.library": "Why do towns have libraries? Which answer gives a reason? Tap one. Then tap the check mark.",
+  "why.library.why": "The answer says what a library is good for.",
+  "why.soup": "Why does hot soup cool down on the table? Which answer gives a reason? Tap one. Then tap the check mark.",
+  "why.soup.why": "Warmth goes from the hot thing to the cooler things around it.",
+  "why.bell": "Why does a bell sound when you hit it? Which answer gives a reason? Tap one. Then tap the check mark.",
+  "why.bell.why": "The shaking reaches our ears.",
+  "why.sky": "Why is the sky blue by day? Which answer gives a reason? Tap one. Then tap the check mark.",
+  "why.sky.why": "Sunlight holds all colors. The air sends blue in all directions much more than red or yellow.",
+  "why.light": "Why do cars stop at a red light? Which answer gives a reason? Tap one. Then tap the check mark.",
+  "why.light.why": "The rule is there to keep people from crashing.",
+  "why.salt": "Why does Dad put a lid on the pot? Which answer gives a reason? Tap one. Then tap the check mark.",
+  "why.salt.why": "With a lid, less warmth gets away.",
+  "flashlight": "Ana needs a flashlight. Why, and why, and why? Begin with what happened last, and go back. Tap them in order. Then tap the check mark.",
+  "flashlight.why": "Each line gives the reason for the one before it.",
+  "late": "Ben eats lunch alone. Why, and why, and why? Begin with what happened last, and go back. Tap them in order. Then tap the check mark.",
+  "late.why": "Each line gives the reason for the one before it.",
+  "bread": "The birds have a feast. Why, and why, and why? Begin with what happened last, and go back. Tap them in order. Then tap the check mark.",
+  "bread.why": "Each line gives the reason for the one before it.",
+  "boots": "The floor is wet. Why, and why, and why? Begin with what happened last, and go back. Tap them in order. Then tap the check mark.",
+  "boots.why": "Each line gives the reason for the one before it."
+ }
+}

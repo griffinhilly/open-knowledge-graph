@@ -1,0 +1,59 @@
+{
+ "title": "Pairs that make 20",
+ "intro": "Your child is learning that each pair that makes ten gives pairs that make twenty, by putting ten more to just one of the two. Counting on to twenty is right too, and the pattern is shorter.",
+ "errors": {
+  "one-off": {"means": "Your child may have counted the first number as a step, or lost one.", "next": "Draw four rows of five boxes, cross out the first number and count what is free."},
+  "adds-what-it-sees": {"means": "Your child may add whatever numbers there are.", "next": "Say, \"Twenty is all of them.\" Show twenty boxes and cross some out."},
+  "repeats-a-number": {"means": "If it is the number at the start, your child may not know yet what the question mark stands for. If it is the total, your child may be saying where the count ended.", "next": "Read it aloud: \"This many, and how many more, until there are twenty?\""}
+ },
+ "tasks": {
+  "four-hands": {"title": "Four hands",
+   "materials": "Your hands and your child's hands.",
+   "setup": "Sit side by side. Thumbs count as fingers. You both hold up all ten, which makes twenty fingers together. Your child can count them to be sure.",
+   "say": "\"We show {a} together. I keep all ten up. How many do you need?\" The number your child needs to hold up is {s}. Ask, \"How many fingers are folded? How many are up and folded together?\" The answer is {b} folded, and still twenty in all. Then swap who holds up all ten.",
+   "watch": [
+    {"see": "Puts up {s} at once and tells you {b}.", "means": "Your child may see {a} as ten and {s}.", "next": "Ask, \"Which two numbers make our twenty now?\""},
+    {"see": "Counts all the raised fingers from one.", "means": "It is a right way.", "next": "Ask, \"Do we have to count my ten each time?\""},
+    {"see": "Says {s} for the folded ones.", "means": "Your child may be telling the ones held up.", "next": "Stroke the folded ones and ask, \"How many of these?\""},
+    {"see": "Says ten or more are folded.", "means": "Your child may have looked at another hand, or guessed.", "next": "Hold your ten away to the side and look at your child's hands only."},
+    {"see": "Cannot keep the fingers down.", "means": "Some numbers are hard to show.", "next": "Press hands on the table with the folded fingers tucked under."}
+   ]},
+  "free-places": {"title": "How many are free",
+   "materials": "Paper and a crayon.",
+   "setup": "Draw four rows of five boxes to stand for twenty {place}. Your child counts them, or counts the rows by fives.",
+   "say": "\"{a} of the twenty {place} are taken.\" Before anything is drawn, ask for a bet: \"How many are free?\" Write the bet down. Your child crosses out {a}, row after row. Then count the free ones and compare with the bet. The answer: {b} are free. The taken ones fill two full rows, which is ten, and there are {s} more taken.",
+   "watch": [
+    {"see": "Gets the bet right and tells how.", "means": "Your child may be using a pair that makes ten.", "next": "Ask, \"And if one more is taken?\""},
+    {"see": "Misses the bet but counts right.", "means": "The picture gives the answer now. Doing it in the head comes later.", "next": "Ask, \"Which part could you see without counting?\""},
+    {"see": "Bets {s}.", "means": "Your child may be taking the last digit for the answer.", "next": "Say, \"These are the ones taken after the first ten. Now point to the free ones.\""},
+    {"see": "Crosses out boxes all over.", "means": "It works, but it is hard to read.", "next": "Ask, \"How could we cross out so that we see it at once?\""},
+    {"see": "Gives any number as a bet.", "means": "A bet can be just that.", "next": "Ask, \"More than ten free, or fewer?\""}
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."},
+  "little-one-big-one": {"title": "Little one, big one",
+   "materials": "Just your voices.",
+   "setup": "Play anywhere: on a walk, in the tub or waiting in line. It suits a child who knows most pairs that make ten.",
+   "say": "Ask one after the other: \"What goes with {a} to make ten?\" \"What goes with {A} to make twenty?\" \"What goes with {a} to make twenty?\" Then ask, \"What do you notice?\" The answers are {b}, {b} and {B}.",
+   "watch": [
+    {"see": "Uses the first answer for the second.", "means": "Your child may see that the ten was put to one number, so the partner stays.", "next": "Ask, \"Can you make a pair like this for me?\""},
+    {"see": "Says {b} for the third as well.", "means": "Your child may not have heard \"twenty\", as {a} and {b} make only ten.", "next": "Ask, \"Is that ten or twenty? Who needs the other ten?\""},
+    {"see": "Says {B} for the second.", "means": "Your child may be putting ten to both.", "next": "Say, \"{A} has its ten already. How far is it to twenty?\""},
+    {"see": "Counts on with fingers.", "means": "It is a right way.", "next": "Let it be, then look back and ask which two answers are the same."},
+    {"see": "Does not know the first one.", "means": "The pairs that make ten may need more time.", "next": "Play with ten fingers first. Twenty can wait."}
+   ],
+   "safety": "On a walk, hold hands near streets. At bath time, stay beside your child."},
+  "toy-has-too-many-tens": {"title": "Toy's extra ten",
+   "materials": "A soft toy, paper and a crayon.",
+   "setup": "Agree that a long line means ten and a dot means one. Draw two lines for 10 + 10, which is twenty.",
+   "say": "Toy says, \"{o} and {r} make ten, so {p} and {q} make twenty.\" Draw it: a line with this many dots, {o}, and another line with this many, {r}. Ask, \"Does Toy have twenty? What went wrong? How can Toy put it right?\" The answer: that makes thirty, because there are two lines and the dots make another ten. Right pairs are {fix}.",
+   "watch": [
+    {"see": "Sees three tens and takes one line away.", "means": "Your child may know that only one number gets the ten.", "next": "Ask, \"Does it matter which line goes?\""},
+    {"see": "Counts every line as one.", "means": "A line that stands for ten is new.", "next": "Count the lines by tens, \"ten, twenty\", then count the dots."},
+    {"see": "Says that Toy is right.", "means": "The numbers sound right.", "next": "Draw a ring round all the dots and ask, \"How many? And the two lines?\""},
+    {"see": "Counts on by ones up to thirty.", "means": "It is a sure way.", "next": "Ask, \"Could you see the tens at once?\""},
+    {"see": "Finds another pair that makes twenty.", "means": "That is right as well.", "next": "Ask why Toy's two numbers did not work."}
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."},
+  "what-makes-twenty": {"title": "What makes twenty", "about": "This checks whether your child can find the partner in a written sum."}
+ }
+}

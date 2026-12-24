@@ -1,0 +1,86 @@
+{
+ "topic": "feeling-excited",
+ "understand": {
+  "what": "excited = a big, lively feeling, often about something good that is coming",
+  "happy-differs": "happy can be calm and about now | excited has more energy and often looks ahead | they can come together",
+  "waiting": "waiting is hard when excited | something to do helps",
+  "ok": "lots of energy is not being naughty",
+  "safe": "a person can be excited and still careful",
+  "mixed": "excited and nervous can come together"
+ },
+ "can": {
+  "ahead": {"claim":"explain","does":"links excitement in a story to something that is coming"},
+  "wait-idea": {"claim":"transfer","does":"finds something a character can do while waiting"},
+  "safe": {"claim":"transfer","does":"finds a way for a character to stay excited and be safe or kind"},
+  "steer": {"claim":"produce","does":"plays with big and small energy, notices the body"},
+  "look-forward": {"claim":"produce","does":"looks forward to a real event, sees it get nearer"}
+ },
+ "errors": {},
+ "tasks": [
+  {"id":"before-and-after","can":"ahead","mode":"DO","judge":"adult","medium":"adult","level":2,"about":"story","gen":"adultCard",
+   "params": {"slots": {}, "rows": [
+     {"before": "packs a bag and keeps asking: is it time for the beach yet?", "now": "is back from the beach, sits in a towel and hums"},
+     {"before": "runs to the window again and again to see if a friend is here", "now": "leans on the friend and looks at a book"},
+     {"before": "hops at the kitchen door while a cake bakes", "now": "sits and slowly eats the cake"}]},
+   "materials": "a toy as Pip | any small things for the story",
+   "setup": "act out two parts | first: Pip {before} | later: Pip {now}",
+   "ask": "ask: how might Pip feel in the first part? and in the later part? what is different? | likely: excited while it is still coming, happy or calm later",
+   "watch": [
+    {"see":"tells the parts apart: cannot wait, then calm or happy","means":"may link excited to what is coming","next":"ask: what else might Pip be excited about?"},
+    {"see":"says happy for both","means":"true too | the word excited may be new","next":"say: happy, and extra bouncy because it has not happened yet; that is excited"},
+    {"see":"says Pip is nervous, or cross about waiting","means":"can be so | feelings mix before a big thing","next":"ask what in the story shows it"},
+    {"see":"bounces like Pip","means":"knows it with the body","next":"bounce together, give it the word: excited"}],
+   "safety": "play and bounce away from a real oven or stove"},
+  {"id":"pip-cannot-wait","can":"wait-idea","mode":"DO","judge":"adult","medium":"adult","level":2,"about":"story","gen":"adultCard",
+   "params": {"slots":{},"rows":[{"event":"a friend is coming after lunch","place":"at home"},{"event":"the bus to the zoo has not come yet","place":"at the bus stop"},{"event":"the cake is too hot to eat","place":"in the kitchen"},{"event":"it is raining and Pip wants to play in the park","place":"by the window"}]},
+   "materials": "a toy, or two fingers as Pip",
+   "setup": "Pip is {place} | {event} | Pip hops and says: I cannot wait!",
+   "ask": "ask: what could Pip do while waiting? | let child show Pip",
+   "watch": [
+    {"see":"gives Pip something to do: sing, draw, look for things, help","means":"knows that filling the time helps","next":"Pip does it; ask for another idea"},
+    {"see":"makes the event happen at once","means":"wants it now, like Pip","next":"say: nearly! what does Pip do first?"},
+    {"see":"says Pip must just wait or sit still","means":"may have heard this said","next":"Pip says: that is so hard! can my hands do something?"},
+    {"see":"tells what child does when waiting","means":"uses own life | good","next":"let Pip try child's way"}],
+   "safety": ""},
+  {"id":"excited-and-careful","can":"safe","mode":"DO","judge":"adult","medium":"adult","level":2,"about":"story","gen":"adultCard",
+   "params": {"slots":{},"rows":[{"event":"sees the swimming pool","act":"starts to run on the wet floor"},{"event":"is going to a party","act":"shouts beside a sleeping baby"},{"event":"sees a friend","act":"hugs so hard that the friend squeaks"},{"event":"gets to the park","act":"pulls away from a grown-up's hand near the street"}]},
+   "materials": "two or three toys",
+   "setup": "act out: Pip {event}, is so excited, and {act} | stop there",
+   "ask": "say: Pip is not naughty, Pip is excited | ask: how can Pip be excited and careful too? show me",
+   "watch": [
+    {"see":"changes what Pip does, keeps Pip excited","means":"sees that both can go together","next":"act the new ending"},
+    {"see":"makes Pip stop being excited","means":"may think the feeling is the trouble","next":"say: Pip can stay excited; what can Pip's feet or voice do?"},
+    {"see":"says Pip is naughty","means":"may mix up big energy with being bad","next":"say: big feelings make bodies fast; let us help Pip"},
+    {"see":"lets Pip go on","means":"may enjoy the wild part","next":"ask what might happen next to Pip or the others"}],
+   "safety": ""},
+  {"id":"big-bounce-small-bounce","can":"steer","mode":"DO","judge":"nobody","medium":"adult","level":1,"about":"child","gen":"adultCard",
+   "params": {"slots":{"move":["jump","wiggle","stomp","spin your arms"],"end":["as small as a mouse","as slow as a snail","frozen like a statue"]}},
+   "materials": "clear space, outdoors if you can",
+   "setup": "stand with room all around",
+   "ask": "say: {move} as big as you can | then smaller and smaller, until you are {end} | then a hand on the chest: what do you notice? | do it with child",
+   "watch": [
+    {"see":"goes from big to small","means":"playing with own energy","next":"child calls out big or small, you follow"},
+    {"see":"stays big","means":"enjoying it","next":"go on; make only your own moves small"},
+    {"see":"notices heart, breath, warmth, or nothing","means":"all fine | moving makes the heart fast, and so can feelings","next":"ask: is it like this when something fun is coming?"},
+    {"see":"does not want to","means":"fine","next":"you be the bouncer, child gives the orders"}],
+   "safety": "clear floor, no hard corners | not on a bed or sofa | stop if dizzy"},
+  {"id":"steps-until","can":"look-forward","mode":"DO","judge":"nobody","medium":"adult","level":1,"about":"child","gen":"adultCard",
+   "params": {"slots":{},"rows":[{"event":"a walk","steps":"socks, shoes, coat"},{"event":"a bath with cups to pour from","steps":"find a towel, find the cups, run the water"},{"event":"a favorite story","steps":"pajamas, brush teeth, choose the book"},{"event":"a snack together","steps":"wash hands, clear the table, sit down"}]},
+   "materials": "paper | a crayon",
+   "setup": "something real that will surely happen today: {event} | draw one small picture for each step: {steps}",
+   "ask": "say: after these, {event} | child crosses off each step when it is done | then do it right away | keep the promise",
+   "watch": [
+    {"see": "asks how many are left", "means": "uses the pictures to see how near it is", "next": "look together; which is next?"},
+    {"see": "cannot wait", "means": "waiting is hard when excited | not a fault", "next": "give child a job in the next step; fewer steps next time"},
+    {"see": "is not excited about {event}", "means": "people look forward to different things", "next": "ask what child would like to look forward to"},
+    {"see": "seems worried about something that is coming", "means": "excited and nervous can come together", "next": "tell what will happen first, next and last; stay close"},
+    {"see": "says something that worries you", "means": "needs a calm listener", "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"}],
+   "safety": "no score for waiting | adult runs the water, tests it, stays within reach at the bath | snack: foods safe for child, no allergies, cut to avoid choking"}
+ ],
+ "left_out": {
+  "any screen task": "marking a feeling right or wrong can teach hiding it",
+  "scoring how long child waits": "a short wait can be sensible; waiting is practiced, not measured",
+  "more on waiting": "waiting-and-patience covers it",
+  "very big feelings": "when-feelings-are-big covers it"
+ }
+}

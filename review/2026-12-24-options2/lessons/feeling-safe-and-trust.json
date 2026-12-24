@@ -1,0 +1,17 @@
+{
+ "id": "feeling-safe-and-trust",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Nothing bad ever happens to you\", \"You feel that someone looks after you, listens and helps\", \"You are always alone\", \"You have the most toys\"]",
+   "new": "  options: [\"Nothing bad ever happens to you\", \"You feel looked after and helped\", \"You are always alone\", \"You have the most toys\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"Keep it, because grown-ups must be obeyed\", \"Tell another grown-up, and keep telling until someone helps\", \"Wait until you are older\", \"Think it is your fault\"]",
+   "new": "  options: [\"Keep it, because grown-ups must always be obeyed\", \"Tell another grown-up, and keep telling until someone helps\", \"Wait until you are older\", \"Think it is your fault\"]",
+   "why": "Question 3: the right option was clearly the longest."
+  }
+ ]
+}

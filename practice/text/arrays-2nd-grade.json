@@ -1,0 +1,131 @@
+{
+ "title": "Arrays: rows and columns",
+ "intro": "Your child is learning that an array has the same number in every row and in every column. A row goes across, and a column goes up and down.",
+ "errors": {
+  "goes-around-instead": {
+   "means": "Your child may be going round the outside and counting the edge.",
+   "next": "Have your child color each square while counting."
+  },
+  "adds-two-sides": {
+   "means": "Your child may be adding the number of rows and the number of columns.",
+   "next": "Cover all rows but one and ask, \"How many here?\" Then show the next."
+  },
+  "one-row-off": {
+   "means": "Your child may lose track of the rows or the columns.",
+   "next": "Check how many are in one row. Then write the running total at the end of each row."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up the words row and column, or miscount the rows.",
+   "next": "Slide a finger across and say \"row\", then down and say \"column\"."
+  }
+ },
+ "tasks": {
+  "squares-in-all": {
+   "title": "Squares in all",
+   "about": "This checks whether your child can find how many squares are in an array."
+  },
+  "row-by-row": {
+   "title": "Row by row",
+   "about": "This checks whether your child can link rows and columns to the sum, row by row."
+  },
+  "most-of-it-is-hidden": {
+   "title": "Most of it is hidden",
+   "materials": "Squared paper or a grid drawn by hand, and a sheet of paper to cover it.",
+   "setup": "Draw a rectangle of squares, {r} rows and {c} columns. Cover it so that only the top row and the left column show.",
+   "say": "\"The squares go on in the same way under the sheet.\" Ask, \"How many squares are there altogether, with the hidden ones? How do you know?\" Lift the sheet to check. Answer: {r} rows of {c}, {t} squares.",
+   "watch": [
+    {
+     "see": "Uses the top row and the number of rows, and says {t}.",
+     "means": "Your child may see the rows and columns together.",
+     "next": "Ask, \"How many are hidden?\""
+    },
+    {
+     "see": "Says {seen}.",
+     "means": "Your child may count only the squares in view.",
+     "next": "Point to the second row and ask, \"How far does it go under the sheet?\""
+    },
+    {
+     "see": "Says {s}.",
+     "means": "Your child may have added the row and the column. The corner square is in both.",
+     "next": "Ask, \"How many squares are in the second row? And in the third?\""
+    },
+    {
+     "see": "Draws the missing lines on the sheet, then counts.",
+     "means": "That is a good way.",
+     "next": "Ask, \"Could you know it from one row?\""
+    },
+    {
+     "see": "Guesses how many are hidden.",
+     "means": "Your child may not see yet that the lines go on.",
+     "next": "Slide the sheet down by one row at a time."
+    }
+   ]
+  },
+  "a-quarter-turn": {
+   "title": "A quarter turn",
+   "materials": "A sheet of paper and a pencil.",
+   "setup": "Draw {r} rows with {c} dots in each, neatly under one another.",
+   "say": "Ask, \"How many rows? How many columns? How many dots?\" Say, \"Now I turn the sheet on its side. Guess first: how many rows, columns and dots?\" Turn it and look. Then ask, \"Someone says you must count the dots again. What do you tell them?\" Answer: before, {r} rows and {c} columns. After, {c} rows and {r} columns. {t} dots both times.",
+   "watch": [
+    {
+     "see": "Says {t} without counting, since no dot came or went.",
+     "means": "Your child may see that turning changes only the look.",
+     "next": "Ask, \"So what do you know about {r} rows of {c} and {c} rows of {r}?\""
+    },
+    {
+     "see": "Counts again to be sure.",
+     "means": "Your child is still finding out.",
+     "next": "Turn it back and forth, and ask before each turn."
+    },
+    {
+     "see": "Mixes up rows and columns.",
+     "means": "These are two new words, easy to swap.",
+     "next": "Slide a hand across for row and down for column, before and after the turn."
+    },
+    {
+     "see": "Expects more dots when there are more rows.",
+     "means": "Your child may go by one of the two numbers.",
+     "next": "Ask, \"What happened to the number in each row?\""
+    }
+   ]
+  },
+  "arrays-around-us": {
+   "title": "Arrays around us",
+   "materials": "Paper and a pencil.",
+   "setup": "Look around {place} together. Things to find: {ex}.",
+   "say": "\"Find things that stand in straight rows and columns.\" For each one, ask, \"How many rows? How many columns? How many in all, without counting every one?\" Then ask, \"If one were missing, would it still be an array?\" Answer: with one missing it is not a full array. You could find the full total and take one away.",
+   "watch": [
+    {
+     "see": "Tells rows and columns and works out the total.",
+     "means": "Your child may use the shape to count.",
+     "next": "Ask, \"How would it look turned on its side?\""
+    },
+    {
+     "see": "Counts every one.",
+     "means": "It is right and slow.",
+     "next": "Cover all but one row with a hand, or draw it and cover the drawing."
+    },
+    {
+     "see": "Picks things in rows that do not line up, such as bricks or a honeycomb.",
+     "means": "Your child has a good eye for rows. There are no straight columns there.",
+     "next": "Have your child slide a finger down. Ask, \"Does it meet one in every row?\""
+    },
+    {
+     "see": "Finds only one row.",
+     "means": "One row is an array too, a thin one.",
+     "next": "Ask, \"Is there one with more rows?\""
+    },
+    {
+     "see": "Finds nothing.",
+     "means": "Your child may look for the word, not the shape.",
+     "next": "Show one: window panes, buttons or tiles."
+    }
+   ],
+   "safety": "No climbing on furniture. Stay away from a hot stove. Outside, an adult is there, and you stay off the road."
+  }
+ },
+ "lines": {
+  "rows": "Add it up row by row. Which sum is it? Tap one. Then tap the check mark.",
+  "rows.why": "Each number in the sum is one row. The columns tell how many are in a row."
+ }
+}

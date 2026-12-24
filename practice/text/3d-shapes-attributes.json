@@ -1,0 +1,163 @@
+{
+ "title": "Faces, edges and corners",
+ "intro": "Your child is learning the parts of a solid: a face is a flat surface, an edge is a line where two surfaces meet, and a corner is a point where edges meet. Parts at the back and underneath count too, and every closed box shaped like a cereal box has 6 faces, 12 edges and 8 corners, whatever its size.",
+ "errors": {},
+ "tasks": {
+  "hand-finger-fingertip": {
+   "title": "Hand, finger, fingertip",
+   "materials": "You need {box}, closed.",
+   "setup": "Show each part once. Lay your whole hand flat on a face, run a finger along an edge and put a fingertip on a corner. Then turn the box around.",
+   "say": "\"Find {part}.\" Wait. \"Now find another one, somewhere else on the box.\" A right touch shows this: {how}.",
+   "watch": [
+    {
+     "see": "Finds two, in different places.",
+     "means": "Your child may know this word.",
+     "next": "Ask for one of the other two kinds of part."
+    },
+    {
+     "see": "Touches a different kind of part.",
+     "means": "Your child may be mixing the words. Check edge and corner first.",
+     "next": "Say the word while doing it: slide along the edge, stop at the corner."
+    },
+    {
+     "see": "Goes back to the place you showed.",
+     "means": "Your child may remember the place and not yet the kind of part.",
+     "next": "Turn the box and ask again."
+    },
+    {
+     "see": "Uses the everyday word side.",
+     "means": "Fair enough, since side can mean a face or an edge.",
+     "next": "Ask, \"The flat part, or the line?\""
+    }
+   ],
+   "safety": "Use a closed box with no staples. Cardboard edges can scratch, so slide gently.",
+   "values": {
+    "it is flat all over | on a small end only the fingers fit, and it still counts": "it is flat all over. On a small end only the fingers fit, and it still counts"
+   }
+  },
+  "mark-every-face": {
+   "title": "Tape on every face",
+   "materials": "You need {solid} and small pieces of paper tape.",
+   "setup": "Stand {solid} on the table. Let your child look without lifting it.",
+   "say": "\"How many flat faces do you think it has?\" Then your child lifts it, puts one piece of tape on each flat face and counts the pieces. The answer is {n}.",
+   "watch": [
+    {
+     "see": "Gets to {n}, by guessing or with the tape.",
+     "means": "Your child may be thinking about faces that cannot be seen from the front.",
+     "next": "Ask which faces were hidden at first."
+    },
+    {
+     "see": "Leaves out a flat face that was hidden, such as the one it stood on.",
+     "means": "Your child may count only what shows, which is common.",
+     "next": "Turn it over slowly and ask, \"Is there a flat face with no tape?\""
+    },
+    {
+     "see": "Puts two pieces on one face.",
+     "means": "Your child may have lost track.",
+     "next": "Say, \"One piece each. Which face has two?\""
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "{oddn}"
+    }
+   ],
+   "safety": "Tape pieces are a choking risk for a child under 3 or one who mouths things. A block should be too big to swallow. A can must be full and unopened, with no sharp edges. Mind your toes.",
+   "values": {
+    "says 4": "Says 4.",
+    "says 3, counting the curved side": "Says 3, counting the curved side.",
+    "may have gone round the sides and left out top and bottom": "Your child may have gone around the sides and left out the top and bottom.",
+    "fair: some books call the curved side a face too": "Fair enough: books differ, and some call the curved side a face too.",
+    "put a hand on the top, then on the bottom": "Put a hand on the top, then on the bottom.",
+    "ask: which ones could it stand on without rolling?": "Ask, \"Which ones could it stand on without rolling?\""
+   }
+  },
+  "straw-box": {
+   "title": "A box of straws",
+   "materials": "12 pieces of paper straw, all the same length and about as long as a finger. 8 small balls of play dough and a spare lump. Keep the full count out of sight.",
+   "setup": "Together, make a flat square first with 4 straws and 4 balls. Then stand one straw up in each corner. Steady them, since they may lean.",
+   "say": "\"This will be a box made of lines. How many {what} will the whole box have when it is done?\" Let your child guess and say why, then finish the box and count. The answer is {n}: {how}.",
+   "watch": [
+    {
+     "see": "Says {n}, or works it out from the bottom and the top.",
+     "means": "Your child may be picturing the part not built yet.",
+     "next": "Ask how many a taller box would have."
+    },
+    {
+     "see": "Says the number that is there now.",
+     "means": "Your child may count only what can be seen.",
+     "next": "Point to the empty top and ask, \"What goes here?\""
+    },
+    {
+     "see": "Guesses another number, then counts {n} at the end.",
+     "means": "Your child is learning from the build. The whole box is hard to picture.",
+     "next": "Count again in parts: bottom, middle, top."
+    },
+    {
+     "see": "It falls over and your child loses interest.",
+     "means": "Straws and dough lean easily.",
+     "next": "Put a real box beside it and count on that."
+    }
+   ],
+   "safety": "Dough and straw pieces are a choking risk for a child under 3 or one who mouths things. Use play dough from a shop or from a recipe that cooks the dough, never one made with raw flour. It is not for eating. Many contain wheat, so check for allergy, and keep it from pets because of the salt. You do the cutting, and keep the scissors out of reach."
+  },
+  "big-box-small-box": {
+   "title": "Big box, small box",
+   "materials": "You need {small}, {big} and a crayon or small pieces of paper tape.",
+   "setup": "Put {small} in front of your child and {big} farther away. Both are closed.",
+   "say": "\"Count the {part} on the small one. Mark each one.\" Then, \"How many {part} will the big one have? Why?\" Count the big one to check. The answer is {n} on each.",
+   "watch": [
+    {
+     "see": "Says {n} before counting and gives a reason.",
+     "means": "Your child may know that size does not change the count.",
+     "next": "Ask, \"Could we find a closed box with a different number?\" Yes, one of another shape: a box with a six-sided lid has 8 flat faces."
+    },
+    {
+     "see": "Says the big one has more.",
+     "means": "Your child may link bigger with more, which is common.",
+     "next": "Count one by one, pointing to the same place on both boxes."
+    },
+    {
+     "see": "Has to count to find out.",
+     "means": "Your child is still finding this out.",
+     "next": "Try a third box and ask for a guess first."
+    },
+    {
+     "see": "Gets different totals for the two.",
+     "means": "Keeping track is hard. Your child may have missed one or counted one again.",
+     "next": "Mark each one as it is counted, top ones first, then bottom ones."
+    }
+   ],
+   "safety": "Tape pieces and crayon bits are a choking risk for a child under 3 or one who mouths things. Cardboard edges can scratch."
+  },
+  "which-one-am-i": {
+   "title": "Which one am I",
+   "materials": "A ball, a full can, a closed cereal box and a paper cone with its wide end closed by a paper circle.",
+   "setup": "Roll, tape and close the cone yourself. Put all four on the table and let your child pick them up and turn them.",
+   "say": "\"I am thinking of one of these. {clue}. Which is it? How do you know?\" The answer is {ans}. Then ask your child to give you a riddle, telling parts only.",
+   "watch": [
+    {
+     "see": "Picks {ans} and points out the parts.",
+     "means": "Your child may be going by the parts.",
+     "next": "Ask which other one comes closest, and what does not fit."
+    },
+    {
+     "see": "Picks one that fits only part of the clue.",
+     "means": "Your child may stop at the first part heard.",
+     "next": "Say the clue again and check one part at a time."
+    },
+    {
+     "see": "Picks right and cannot say why.",
+     "means": "Your child may see it before having the words.",
+     "next": "Let your child touch the parts while you name them."
+    },
+    {
+     "see": "Gives a riddle about use or color, such as \"You can kick it.\"",
+     "means": "It is a real riddle, though not about the shape.",
+     "next": "Ask, \"What would my hand feel on it?\""
+    }
+   ],
+   "safety": "Use a full, unopened can with no sharp edges, and mind your toes. Keep the cone point away from eyes. Use things too big to swallow."
+  }
+ }
+}

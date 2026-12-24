@@ -24,10 +24,19 @@ status: validated
 Children compare lengths of objects directly—which is longer and which is shorter. This develops understanding of measurable attributes and builds vocabulary for describing physical properties.
 
 ## How It's Best Learned
-Compare two objects side by side. Use ribbons, sticks, or straws of different lengths. Ask "Which is longer?" Align the bottom ends so comparison is accurate. Practice with many pairs.
+Put a wooden spoon and a crayon side by side, with one end of each level. Run a finger along each from end to end. Say: this one is longer, this one is shorter. Use both words in the same turn, because young children often hear shorter as longer.
+
+When that is easy, try a closer pair. Next, compare a long thin thing with a short fat one, such as a straw and an orange. Longer does not mean bigger. Then set the ends uneven on purpose, so the shorter one sticks out. Ask which is longer and how to be sure, and let the child move them. After that, the child finds something longer or shorter than their own foot and shows how they know.
+
+If the child is stuck, push both things against a wall or the edge of a book so the starts are level. Then look at the other ends.
+
+Pull a ribbon or string straight to compare it, and put string away afterwards because it can strangle. Small objects are a choking risk under 3 or for a child who mouths things. Use large blocks or socks instead.
 
 ## Common Misconceptions
-Children may compare only a part of an object, or not align objects properly for comparison. They might confuse "longer" with "taller" or "bigger."
+- Picks the one that sticks out further, without looking at where each starts. Look at both ends together, slide the starts level and look again.
+- Picks the longer one when you ask for the shorter. The word is the hard part. Use both words in one turn.
+- Picks the fatter or bigger thing as longer. Run a finger along each one from end to end.
+- Says one is taller. This is not a mistake. Taller is the usual word for the length of something standing up, so you can accept it.
 
 ## Questions
 
@@ -60,7 +69,7 @@ Children may compare only a part of an object, or not align objects properly for
 - question: "A bigger or heavier object is always longer than a smaller or lighter object."
   type: true-false
   answer: false
-  explanation: "Length is one specific measurable attribute — how far an object extends from end to end. An object can be bigger (wider, heavier, or taller) without being longer. For example, a thick, heavy wooden block could be shorter in length than a thin, light piece of string. Confusing 'bigger' with 'longer' is a common error that this comparison activity is designed to correct."
+  explanation: "Length is one specific measurable attribute — how far an object extends from end to end. An object can be wider, fatter or heavier without being longer. For example, a thick, heavy wooden block could be shorter in length than a thin, light piece of string. Confusing 'bigger' with 'longer' is a common error that this comparison activity is designed to correct."
 
 - question: "Why is it important to align the bottom ends of two objects before comparing their lengths?"
   type: short-answer
@@ -74,6 +83,6 @@ Length is one of the first measurable **attributes** children encounter — a pr
 
 The foundational activity is **direct comparison**: place two objects side by side with their starting ends lined up, and look at which one extends further. A red crayon and a blue crayon, held at one end — the one that sticks out past the other is longer. This direct method works without any counting, measuring, or numbers. It's pure observation of a physical relationship. The key word vocabulary — **longer**, **shorter**, **same length** — gives children the language to describe what they see and to communicate comparisons.
 
-Aligning at one end is crucial and must be made explicit. If you place a long pencil and a short pencil end-to-end but with different starting points (one starting an inch further), the comparison becomes unreliable. Children need to understand that the rule is: *start both objects at the same point, then see which one reaches further*. This develops the foundational habit that carries forward into formal measurement — every measurement begins at a defined zero point.
+Aligning at one end is crucial and must be made explicit. If you place a long pencil and a short pencil side by side, with one starting an inch further along, looking only at the far ends can give the wrong answer. Children need to understand that the rule is: *start both objects at the same point, then see which one reaches further*. This develops the foundational habit that carries forward into formal measurement — every measurement begins at a defined zero point.
 
 As children practice comparing many pairs of objects, they begin to build a mental ordering sense: this straw is longer than that ribbon, which is longer than that pencil. This prepares them for **transitive reasoning** ("if A is longer than B and B is longer than C, then A is longer than C") and for the idea of ordering objects from shortest to longest — the direct precursor to measurement with units.

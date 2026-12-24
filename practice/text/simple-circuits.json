@@ -1,0 +1,176 @@
+{
+ "title": "Simple circuits",
+ "intro": "Your child is learning that current flows only round a complete loop, from one end of the battery through the lamp to the other end. The current is not used up on the way.",
+ "errors": {
+  "one-wire-is-enough": {
+   "means": "Your child may think one wire from the battery to the lamp will do. It is the most common first idea, and a lamp cord looks like one wire.",
+   "next": "Ask, \"How many wires are hidden in a cord?\" There are two or three."
+  },
+  "used-up": {
+   "means": "Your child may think the current is used up on the way, mixing up current and energy.",
+   "next": "Act it out with a loop of string. Ask, \"Does any string go missing?\""
+  },
+  "clash": {
+   "means": "Your child may picture something coming from both ends and meeting in the lamp. Two wires look like two roads to it.",
+   "next": "Ask, \"What does the string do? Does it go round, or come from both sides?\""
+  },
+  "gap-does-not-matter": {
+   "means": "Your child may have missed a gap, or something that carries no current. A tiny gap is easy to overlook.",
+   "next": "Trace the loop together with a finger, without lifting it."
+  },
+  "misses-the-loop": {
+   "means": "Your child may not see yet that the loop is complete, since the way goes through several things.",
+   "next": "Trace it with a finger, from the battery and back."
+  },
+  "misses-the-short": {
+   "means": "Your child may not see that metal alone joins the ends of the battery, or what to do then. All wires look harmless.",
+   "next": "Trace the way and ask, \"Is there a way with no lamp in it?\""
+  },
+  "sees-danger-everywhere": {
+   "means": "Your child may have learned to be careful, which is good, and now calls an ordinary loop a short circuit.",
+   "next": "Ask, \"Does the current have to pass a lamp?\""
+  },
+  "needs-filling": {
+   "means": "Your child may think the current starts at the battery and has to travel first, like water in an empty hose.",
+   "next": "Pull the loop of string and ask, \"Does the far side wait?\""
+  },
+  "switch-must-come-first": {
+   "means": "Your child may think current is on its way to the lamp, so the switch has to sit before it.",
+   "next": "Ask, \"Where can you grip a loop of string so that all of it stops?\""
+  }
+ },
+ "lines": {
+  "cir": "A good battery, a good lamp, metal wires. What happens? Tap one. Then tap the check mark.",
+  "cir.y": "There is a whole loop, and it goes through the lamp.",
+  "cir.n": "The loop is broken somewhere, or it does not reach both ends of the battery.",
+  "cir.d": "Metal alone joins the two ends of the battery. It gets hot fast.",
+  "cir.past": "Most of the current takes the easy way past the lamp, with nothing to slow it. Wire and battery get hot.",
+  "cur.after": "Where is the current larger, before the lamp or after it? Tap one. Then tap the check mark.",
+  "cur.after.why": "The same charges go round. The lamp takes energy from them, not charge.",
+  "cur.two": "Which lamp is brighter? Tap one. Then tap the check mark.",
+  "cur.two.why": "The same current goes through both lamps.",
+  "cur.one-wire": "What is missing? Tap one. Then tap the check mark.",
+  "cur.one-wire.why": "Without a whole loop nothing flows, however strong the battery is.",
+  "cur.meet": "What is true? Tap one. Then tap the check mark.",
+  "cur.meet.why": "If you cut either wire, everything stops.",
+  "cur.switch": "Does the switch still turn the lamp off? Tap one. Then tap the check mark.",
+  "cur.switch.why": "A gap anywhere stops the current everywhere.",
+  "cur.long": "When does the lamp light up? Tap one. Then tap the check mark.",
+  "cur.long.why": "The charges are everywhere in the wire, and they all begin to move together.",
+  "cur.series": "What does the other lamp do? Tap one. Then tap the check mark.",
+  "cur.series.why": "The burned-out lamp is a gap in the only loop.",
+  "cur.parallel": "What does the other lamp do? Tap one. Then tap the check mark.",
+  "cur.parallel.why": "Its own loop is still whole. Lamps in a house are joined like that.",
+  "cur.hot": "What do you do first? Tap one. Then tap the check mark.",
+  "cur.hot.why": "It is a short circuit. The grown-up opens the loop at a cool part, and nobody touches the hot part until it is cool.",
+  "cur.empty": "What ran out? Tap one. Then tap the check mark.",
+  "cur.empty.why": "The charges went round and came back. The energy left as light and warmth.",
+  "cur.cord": "How can this cord make a loop? Tap one. Then tap the check mark.",
+  "cur.cord.why": "One wire goes there and one comes back. Many cords have a third one for safety.",
+  "cur.pocket": "Why is that a bad idea? Tap one. Then tap the check mark.",
+  "cur.pocket.why": "Keep each battery in its pack or with tape over the ends."
+ },
+ "tasks": {
+  "light-dark-or-short": {
+   "title": "Light, dark or danger?",
+   "about": "This checks whether your child can say if the lamp lights, stays dark, or the battery is shorted."
+  },
+  "round-and-round": {
+   "title": "Round and round",
+   "about": "This checks whether your child can explain the loop and what is not used up."
+  },
+  "the-string-loop": {
+   "title": "The string loop",
+   "values": {
+    "two lamps, one hand each": "two lamps, one in each hand",
+    "hold the string lightly and let it slide through your hand": "Hold the string lightly. Let it slide through your hand.",
+    "hold the string so firmly that it stops; then let it run again": "Hold the string so hard that it stops. Then let it run again.",
+    "let it slide through both hands; is it slower in the second hand than in the first?": "Let it slide through both hands. Is it slower in the second hand?"
+   },
+   "materials": "Smooth string or thin rope about as long as two people, tied into a loop with a small flat knot. Tape to mark one spot, if you like.",
+   "setup": "You are the battery. Your child is {who}. Sit opposite each other, with the loop running through both your hands as a big ring, nearly straight, with no slack between you.",
+   "say": "Pull the string round steadily, hand over hand. Say, \"{do}\" Ask, \"When did your string start to move? At once, or later? Is less string coming back to me? What do you feel in your hand?\" Then your child grips it tight at another place. Ask, \"What happens everywhere? Does it matter where?\" Answer: all of it moves at once and stops at once, and none is used up. A hand that the string rubs through gets warm, and that is the energy.",
+   "watch": [
+    {
+     "see": "Says the string comes back, and only the warmth is new.",
+     "means": "Your child has current and energy apart, which is hard.",
+     "next": "Ask, \"So what runs out when a battery is empty?\""
+    },
+    {
+     "see": "Says the string is used up in the hand.",
+     "means": "These are words from daily life.",
+     "next": "Mark one spot with tape and watch it go round."
+    },
+    {
+     "see": "Squeezes so hard that nothing moves.",
+     "means": "A nice find: it is like a lamp that is too hard to get through.",
+     "next": "Ask, \"What does the battery feel now?\""
+    },
+    {
+     "see": "Asks what the string really is.",
+     "means": "This is a very good question.",
+     "next": "Say, \"Tiny charges that were in the wire all the time. The string is only a picture.\""
+    }
+   ],
+   "safety": "Never put the string around a neck, wrist or finger, and put it away after. Pull gently: fast string can burn the skin."
+  },
+  "does-it-carry": {
+   "title": "Does it carry?",
+   "materials": "One battery in a holder with two wires. A small old-style flashlight bulb with a thin wire inside, not an LED, for 1.5 to 3 volts, in a holder. One more wire with metal clips or bare ends. Tape. Things to test: {things}.",
+   "setup": "You build it and check every joint, and the battery goes in last. The loop has one gap in it, and the bulb is in the loop. Tape both holders to the table. Tape down the free wire from the battery too, so that its end cannot reach the bulb holder. There it could make a loop with no bulb in it. Touch the two free wire ends together for a moment, and the lamp lights.",
+   "say": "Say, \"Now a thing goes into the gap. First bet: light or dark?\" Your child touches both wire ends to it. Usual result: {r}. Sort the things into two rows. Ask, \"What do the ones that work have in common?\" Open the loop after each test.",
+   "watch": [
+    {
+     "see": "Says that metals carry it, and not just hard or shiny things.",
+     "means": "Your child has the rule.",
+     "next": "Ask, \"What is the coat of a wire for?\""
+    },
+    {
+     "see": "Finds that a metal thing does not work.",
+     "means": "There may be paint, lacquer or dirt on it, or a loose touch.",
+     "next": "Scrape nothing sharp. Try another spot and press firmly."
+    },
+    {
+     "see": "Says the lamp is dimmer because the thing used some current.",
+     "means": "This is the usual picture.",
+     "next": "Ask, \"Is it dim before the thing, or in the whole loop?\""
+    },
+    {
+     "see": "Wants to try the wall outlet, a phone or water.",
+     "means": "Your child is curious, and this is dangerous.",
+     "next": "Say never, stop, and say why: that electricity can kill."
+    }
+   ],
+   "safety": "Stay beside your child the whole time. Use only a new AA or AAA battery of the plain zinc-carbon kind, 1.5 volts each. Never a lithium or rechargeable one, a battery from a phone, toy or tool, a 9 volt or a car battery. Never a button battery: swallowed, it is an emergency. Go to the emergency room at once and do not wait for signs. National Battery Ingestion Hotline 1-800-498-8666. Never join the two ends of a battery with only a wire, foil or a coin: wire and battery get hot fast and can burn you. If a wire or the battery gets warm or smells, your child lets go, steps back and calls you. You open the loop at a part that is cool and has a plastic coat, or by lifting the battery out if it is cool. Nobody touches the hot part until it is cool. That battery is not used again. If no cool part can be reached, leave it on a bare hard surface, with nothing that burns near it, until it is cold. Smoke: everyone out, and call the emergency number. The bulb itself gets warm, and that is normal. The lamp must always be in the loop. Nothing here ever goes near a wall outlet, a plug or a cord: that electricity can kill. Small bulbs, clips and coins are a choking risk for a child under 3 or one who mouths things."
+  },
+  "why-is-it-dark": {
+   "title": "Why is it dark?",
+   "materials": "One battery in a holder with two wires. A small old-style flashlight bulb with a thin wire inside, not an LED, for 1.5 to 3 volts, in a holder. Tape and a strip of paper.",
+   "setup": "While your child looks away, you take the battery out and put in one fault: {fault}. The battery goes back in last.",
+   "say": "Say, \"It should light, and it does not. Find out why, one step at a time.\" Your child tells you what they will check and why before touching it. You take the battery out before a wire is moved, and look at the loop before you put it back. Answer: {fix}. Then your child hides a fault for you. The battery comes out of the holder first. Allow only faults that make a gap, never both wires on one side of the bulb holder, and never a wire from end to end of the battery. You look at it before the battery goes back in.",
+   "watch": [
+    {
+     "see": "Follows the loop with a finger from the battery and back.",
+     "means": "Your child has a method that finds every gap.",
+     "next": "Ask, \"How would you find it in a long chain of lamps?\""
+    },
+    {
+     "see": "Swaps things at random.",
+     "means": "It may work, and one does not learn where the fault was.",
+     "next": "Ask, \"What could you check without changing anything?\""
+    },
+    {
+     "see": "Wants more batteries.",
+     "means": "Your child is thinking of strength and not of the loop.",
+     "next": "Ask, \"Would a stronger battery jump the gap?\""
+    },
+    {
+     "see": "Finds a fault you did not make.",
+     "means": "It happens: loose bulbs are common.",
+     "next": "Say it was a good find, and mend that first."
+    }
+   ],
+   "safety": "Stay beside your child the whole time. Use only a new AA or AAA battery of the plain zinc-carbon kind, 1.5 volts each. Never a lithium or rechargeable one, a battery from a phone, toy or tool, a 9 volt or a car battery. Never a button battery: swallowed, it is an emergency. Go to the emergency room at once and do not wait for signs. National Battery Ingestion Hotline 1-800-498-8666. Never join the two ends of a battery with only a wire, foil or a coin: wire and battery get hot fast and can burn you. If a wire or the battery gets warm or smells, your child lets go, steps back and calls you. You open the loop at a part that is cool and has a plastic coat, or by lifting the battery out if it is cool. Nobody touches the hot part until it is cool. That battery is not used again. If no cool part can be reached, leave it on a bare hard surface, with nothing that burns near it, until it is cold. Smoke: everyone out, and call the emergency number. The bulb itself gets warm, and that is normal. Nothing here ever goes near a wall outlet, a plug or a cord: that electricity can kill. Small bulbs are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

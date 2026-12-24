@@ -1,0 +1,619 @@
+{
+ "topic": "pushes-and-pulls",
+ "understand": {
+  "force": "a force is a push or a pull of one thing on another",
+  "does": "it can start, stop, speed up, slow down or turn a thing, or change its shape",
+  "still": "things at rest have forces on them too; they balance",
+  "dead": "floors, walls, air, water and magnets push or pull, not only people",
+  "rub": "a rolling ball slows because the ground and the air push against it; it does not run out of force",
+  "keep": "without rubbing a moving thing would go on by itself"
+ },
+ "can": {
+  "change": {
+   "claim": "recognize",
+   "does": "says what a force changed"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "finds the push or pull behind an event"
+  },
+  "still": {
+   "claim": "explain",
+   "does": "finds pushes on things that do not move"
+  },
+  "roll": {
+   "claim": "explain",
+   "does": "bets and tests how the floor changes a roll"
+  },
+  "hands": {
+   "claim": "transfer",
+   "does": "moves a thing with pushes or pulls of a chosen kind"
+  }
+ },
+ "errors": {
+  "mixes-the-changes": {
+   "looks": "names another change than the one that happened",
+   "suggests": "two changes can come close together, or the words are new",
+   "next": "act it out slowly: how was it before, and how after?"
+  },
+  "runs-out-of-push": {
+   "looks": "says the push is used up or still inside the thing",
+   "suggests": "a ball looks as if it carried its push along",
+   "next": "roll it on a towel and then on a bare floor: same push, what differs?"
+  },
+  "things-want": {
+   "looks": "says the thing wants to stop, rest or fall",
+   "suggests": "a common way of talking",
+   "next": "ask: what is touching it or pulling it?"
+  },
+  "no-motion-no-force": {
+   "looks": "says there is no force because nothing moves",
+   "suggests": "most forces we notice make things move",
+   "next": "press both palms together: nothing moves; do you feel it?"
+  },
+  "only-people-push": {
+   "looks": "thinks only people or living things push",
+   "suggests": "we do most pushing ourselves",
+   "next": "ask: what does wind do to a door?"
+  },
+  "more-stuff-same-push": {
+   "looks": "misses that a heavier load changes less",
+   "suggests": "looks at the push only",
+   "next": "push an empty box, then the same box full of books"
+  }
+ },
+ "lines": {
+  "changed": "what does the push or pull do here?",
+  "changed.go": "it was still before, and now it moves",
+  "changed.slow": "it was moving, and now it is slower or still",
+  "changed.turn": "it was moving, and now it goes in another direction",
+  "changed.shape": "it is bent, squashed or stretched",
+  "force.grass": "why does it stop?",
+  "force.grass.why": "grass and air push against the ball the whole time; on a smooth floor it rolls much farther",
+  "force.book": "which forces act on it?",
+  "force.book.why": "gravity pulls the book down and the table pushes it up just as hard, so it stays",
+  "force.wall": "is there a force?",
+  "force.wall.why": "a push is a push, whether or not the thing moves",
+  "force.leaf": "what moves it?",
+  "force.leaf.why": "wind is moving air, and it can push",
+  "force.puck": "what keeps it going?",
+  "force.puck.why": "a moving thing goes on by itself until something slows it; smooth ice hardly does",
+  "force.rope": "why not?",
+  "force.rope.why": "two equal pulls in opposite directions balance",
+  "force.cart": "what happens?",
+  "force.cart.why": "the same push changes the motion of a heavier thing less",
+  "force.apple": "what pulls it down?",
+  "force.apple.why": "the pull of the Earth is called gravity; it needs no hand and no string",
+  "force.ball-back": "what sent it back?",
+  "force.ball-back.why": "the ball pressed on the wall and the wall pushed back",
+  "force.chair": "what keeps you from falling to the floor?",
+  "force.chair.why": "the Earth pulls you down and the chair pushes you up just as hard",
+  "force.sled": "what is different?",
+  "force.sled.why": "the road rubs against the sled much more than the snow does",
+  "force.truck": "what is different the second time?",
+  "force.truck.why": "on the same thing a bigger push makes a bigger change",
+  "force.stream": "what moves it along?",
+  "force.stream.why": "water that moves can push, just as wind can",
+  "force.sponge": "is there still a force?",
+  "force.sponge.why": "let go, and it springs back: your hand was pressing all the time",
+  "force.up": "why?",
+  "force.up.why": "gravity pulls down the whole time: on the way up, at the top and on the way down"
+ },
+ "tasks": [
+  {
+   "id": "what-did-the-force-change",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "changed",
+    "groups": {
+     "go": "sets it moving",
+     "slow": "slows or stops it",
+     "turn": "turns it another way",
+     "shape": "changes its shape"
+    },
+    "items": [
+     {
+      "t": "You kick a ball that lies still.",
+      "g": "go",
+      "e": {
+       "slow": "mixes-the-changes",
+       "turn": "mixes-the-changes",
+       "shape": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "Wind picks up a leaf from the ground.",
+      "g": "go",
+      "e": {
+       "slow": "mixes-the-changes",
+       "turn": "mixes-the-changes",
+       "shape": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "You pull a closed drawer open.",
+      "g": "go",
+      "e": {
+       "slow": "mixes-the-changes",
+       "turn": "mixes-the-changes",
+       "shape": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "Somebody shoves a parked cart.",
+      "g": "go",
+      "e": {
+       "slow": "mixes-the-changes",
+       "turn": "mixes-the-changes",
+       "shape": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "A goalkeeper catches the ball and holds it.",
+      "g": "slow",
+      "e": {
+       "go": "mixes-the-changes",
+       "turn": "mixes-the-changes",
+       "shape": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "You squeeze the brakes of your bike.",
+      "g": "slow",
+      "e": {
+       "go": "mixes-the-changes",
+       "turn": "mixes-the-changes",
+       "shape": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "A rolling marble gets onto thick carpet.",
+      "g": "slow",
+      "e": {
+       "go": "mixes-the-changes",
+       "turn": "mixes-the-changes",
+       "shape": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "A sled runs into deep snow.",
+      "g": "slow",
+      "e": {
+       "go": "mixes-the-changes",
+       "turn": "mixes-the-changes",
+       "shape": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "Side wind blows a flying ball off its path.",
+      "g": "turn",
+      "e": {
+       "go": "mixes-the-changes",
+       "slow": "mixes-the-changes",
+       "shape": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "A player heads a flying ball to the left.",
+      "g": "turn",
+      "e": {
+       "go": "mixes-the-changes",
+       "slow": "mixes-the-changes",
+       "shape": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "You turn the handlebars of a rolling bike.",
+      "g": "turn",
+      "e": {
+       "go": "mixes-the-changes",
+       "slow": "mixes-the-changes",
+       "shape": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "A rolling ball bounces back off the curb.",
+      "g": "turn",
+      "e": {
+       "go": "mixes-the-changes",
+       "slow": "mixes-the-changes",
+       "shape": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "You press your thumb into clay.",
+      "g": "shape",
+      "e": {
+       "go": "mixes-the-changes",
+       "slow": "mixes-the-changes",
+       "turn": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "You stretch a hair tie.",
+      "g": "shape",
+      "e": {
+       "go": "mixes-the-changes",
+       "slow": "mixes-the-changes",
+       "turn": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "You crumple a sheet of paper.",
+      "g": "shape",
+      "e": {
+       "go": "mixes-the-changes",
+       "slow": "mixes-the-changes",
+       "turn": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "You sit down on a soft cushion.",
+      "g": "shape",
+      "e": {
+       "go": "mixes-the-changes",
+       "slow": "mixes-the-changes",
+       "turn": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "A horse starts to pull a parked wagon.",
+      "g": "go",
+      "e": {
+       "slow": "mixes-the-changes",
+       "turn": "mixes-the-changes",
+       "shape": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "A parachute opens above a falling jumper.",
+      "g": "slow",
+      "e": {
+       "go": "mixes-the-changes",
+       "turn": "mixes-the-changes",
+       "shape": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "You tap a rolling marble from the side.",
+      "g": "turn",
+      "e": {
+       "go": "mixes-the-changes",
+       "slow": "mixes-the-changes",
+       "shape": "mixes-the-changes"
+      }
+     },
+     {
+      "t": "You twist a wet towel.",
+      "g": "shape",
+      "e": {
+       "go": "mixes-the-changes",
+       "slow": "mixes-the-changes",
+       "turn": "mixes-the-changes"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "find-the-push",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "force",
+    "items": [
+     {
+      "id": "grass",
+      "show": "You kick a ball across the grass. It gets slower and stops.",
+      "a": "The grass pushes against it.",
+      "no": {
+       "It has used up its push.": "runs-out-of-push",
+       "It wants to lie still again.": "things-want"
+      }
+     },
+     {
+      "id": "book",
+      "show": "A book lies still on a table.",
+      "a": "Gravity down, the table up.",
+      "no": {
+       "None, since the book is not moving.": "no-motion-no-force",
+       "Only gravity, as tables cannot push.": "only-people-push"
+      }
+     },
+     {
+      "id": "wall",
+      "show": "You push a brick wall as hard as you can. It does not move.",
+      "a": "Yes, you push on the wall.",
+      "no": {
+       "No, since nothing moves.": "no-motion-no-force",
+       "Only when the wall falls over.": "no-motion-no-force"
+      }
+     },
+     {
+      "id": "leaf",
+      "show": "A dry leaf slides across the yard. Nobody is near it.",
+      "a": "Moving air pushes it.",
+      "no": {
+       "It moves by itself, without a force.": "only-people-push",
+       "It wants to get to the other side.": "things-want"
+      }
+     },
+     {
+      "id": "puck",
+      "show": "A puck glides over very smooth ice. Nobody touches it.",
+      "a": "Nothing needs to.",
+      "no": {
+       "The push that is still inside it.": "runs-out-of-push",
+       "The ice pulls it along.": "only-people-push"
+      }
+     },
+     {
+      "id": "rope",
+      "show": "Two teams pull on a rope. For a while it does not move at all.",
+      "a": "Both pull equally hard.",
+      "no": {
+       "Nobody is pulling right now.": "no-motion-no-force",
+       "The rope is taking a rest.": "things-want"
+      }
+     },
+     {
+      "id": "cart",
+      "show": "You give an empty cart and a full cart the same short push.",
+      "a": "The empty one gets faster.",
+      "no": {
+       "Both of them get equally fast.": "more-stuff-same-push",
+       "The full one gets faster, as it is heavier.": "more-stuff-same-push"
+      }
+     },
+     {
+      "id": "apple",
+      "show": "An apple comes loose from its branch and falls.",
+      "a": "The Earth",
+      "no": {
+       "Nothing, it just falls.": "only-people-push",
+       "The apple wants to go down.": "things-want"
+      }
+     },
+     {
+      "id": "ball-back",
+      "show": "You throw a ball at a wall, and it comes back to you.",
+      "a": "The wall pushed it.",
+      "no": {
+       "The ball turned round by itself.": "things-want",
+       "Nothing, as walls cannot push.": "only-people-push"
+      }
+     },
+     {
+      "id": "chair",
+      "show": "You sit still on a chair.",
+      "a": "The chair, which pushes you up.",
+      "no": {
+       "Nothing.": "no-motion-no-force",
+       "My own weight, which holds me in place.": "only-people-push"
+      }
+     },
+     {
+      "id": "sled",
+      "show": "You give a sled a push on snow, then the same push on a bare road.",
+      "a": "It stops sooner on the road.",
+      "no": {
+       "Nothing.": "runs-out-of-push",
+       "It goes farther on the road, as that is hard.": "runs-out-of-push"
+      }
+     },
+     {
+      "id": "truck",
+      "show": "You push a toy truck softly, then the same truck hard.",
+      "a": "It gets going faster.",
+      "no": {
+       "Nothing.": "more-stuff-same-push",
+       "It gets going more slowly than before.": "mixes-the-changes"
+      }
+     },
+     {
+      "id": "stream",
+      "show": "A leaf floats down a stream.",
+      "a": "The moving water, which pushes it.",
+      "no": {
+       "No force.": "only-people-push",
+       "The leaf itself, as it wants to reach the sea.": "things-want"
+      }
+     },
+     {
+      "id": "sponge",
+      "show": "You squash a sponge and hold it like that. Nothing moves now.",
+      "a": "Yes, your hand is pressing.",
+      "no": {
+       "No.": "no-motion-no-force",
+       "No, since the sponge wants to stay small.": "things-want"
+      }
+     },
+     {
+      "id": "up",
+      "show": "You throw a ball straight up. It gets slower on its way up.",
+      "a": "The Earth keeps pulling it down.",
+      "no": {
+       "It gets tired.": "things-want",
+       "The push inside it is running out bit by bit.": "runs-out-of-push"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "nothing-moves-who-pushes",
+   "can": "still",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "act": "press your palms together hard, so that neither hand moves",
+      "pushes": "each hand pushes the other, equally hard"
+     },
+     {
+      "act": "lean with both hands against a wall",
+      "pushes": "you push the wall, and the wall pushes you; without it you would fall forward"
+     },
+     {
+      "act": "hold a bag of books still in one hand",
+      "pushes": "the Earth pulls the bag down, your hand pulls it up"
+     },
+     {
+      "act": "sit on a chair with your feet off the floor",
+      "pushes": "the Earth pulls you down, the chair pushes you up"
+     }
+    ]
+   },
+   "materials": "what the act needs | paper and pencil",
+   "setup": "child does it: {act} | count slowly to ten",
+   "ask": "ask: does anything move? is there a push or a pull? where do you feel it? | draw it, with an arrow for each push or pull | answer: {pushes} | ask: what would happen if the chair, the wall or one hand stopped pushing or pulling?",
+   "watch": [
+    {
+     "see": "draws two arrows that point against each other",
+     "means": "sees that still things can have forces on them",
+     "next": "ask: which arrow shows the push on you, or on the bag? what gives that push?"
+    },
+    {
+     "see": "draws one arrow, their own push",
+     "means": "most people find only this one",
+     "next": "ask: what does the wall, the chair or the Earth do?"
+    },
+    {
+     "see": "says there is no force, as nothing moves",
+     "means": "the most common idea",
+     "next": "do it once more: where on your body do you feel something press or pull?"
+    },
+    {
+     "see": "says a wall or a chair cannot push",
+     "means": "it does not look busy",
+     "next": "press on a soft cushion: feel it push back; a wall does that too, without being seen to give"
+    }
+   ],
+   "safety": "a firm wall, not a window or a door | a bag your child can hold with ease; stop if anything hurts | a chair that stands firmly"
+  },
+  {
+   "id": "same-push-other-floor",
+   "can": "roll",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a bare floor",
+      "b": "a towel laid flat"
+     },
+     {
+      "a": "a bare floor",
+      "b": "a carpet or a folded blanket"
+     }
+    ]
+   },
+   "materials": "a toy car or a ball | a big book on a smaller one as a ramp | a coin or strip of paper as a marker | {a} and {b}",
+   "setup": "ramp at the edge of {a} | let the car go from the top, no push",
+   "ask": "say: the ramp gives the same start each time | ask before: where will it stop on {a}? where on {b}? put a marker at each guess | three goes on each | usual result: it stops much sooner on {b} | ask: why? who pushed against it? what would a floor be like where it never stopped?",
+   "watch": [
+    {
+     "see": "says the towel or carpet pushes or rubs against it",
+     "means": "has the slowing down as a force",
+     "next": "ask: and what slows it on the smooth floor? | the floor, the wheels and the air, only less"
+    },
+    {
+     "see": "says it had less push left, or ran out",
+     "means": "a very common picture",
+     "next": "ask: the ramp was the same: so what was different?"
+    },
+    {
+     "see": "gives it a little push on the ramp",
+     "means": "wants it to go far",
+     "next": "ask: how do we know it was the floor and not your hand?"
+    },
+    {
+     "see": "it runs off the table or hits a wall",
+     "means": "too little room",
+     "next": "use a lower ramp"
+    }
+   ],
+   "safety": "marker coins, small balls and loose toy wheels: choking risk for a child under 3 or one who mouths things | pick up car and ball after, so nobody slips"
+  },
+  {
+   "id": "move-it-my-way",
+   "can": "hands",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rule": "no part of you may touch it",
+      "ideas": "blow, fan it with cardboard, tilt the tray it lies on, roll something else into it"
+     },
+     {
+      "rule": "only pulls, no pushes",
+      "ideas": "tape a strip of paper to it and pull, pull the cloth it lies on, hook it with a spoon"
+     },
+     {
+      "rule": "only pushes, and it must turn a corner",
+      "ideas": "a push along, then a push from the side; let it bounce off a book"
+     }
+    ]
+   },
+   "materials": "a ball of crumpled paper | cardboard, a spoon, tape, a cloth, a tray, books",
+   "setup": "mark a start and an end on the table or the floor, about as far apart as your arm is long",
+   "ask": "say: get the paper ball from here to there. the rule: {rule} | find three ways | after each ask: what pushed or pulled the ball? which way did that force go? | ideas if stuck: {ideas} | then child makes a rule for you, and you do exactly what it allows",
+   "watch": [
+    {
+     "see": "names what did the pushing: the air, the cardboard, the book",
+     "means": "sees that things push, too",
+     "next": "ask: what stopped the ball at the end?"
+    },
+    {
+     "see": "mixes up a push and a pull",
+     "means": "some are hard to tell: a hook behind the ball pulls, a finger behind it pushes",
+     "next": "ask: does the force go toward the one who does it, or away?"
+    },
+    {
+     "see": "bends the rule in a clever way",
+     "means": "good: that shows where the words are loose",
+     "next": "make the rule tighter together"
+    },
+    {
+     "see": "says gravity did it when the tray is tilted",
+     "means": "right, and not many think of it",
+     "next": "ask: does gravity push or pull?"
+    }
+   ],
+   "safety": "blow in short goes, stop if dizzy | cloth only pulled when nothing breakable or hot is on it"
+  }
+ ],
+ "left_out": {
+  "plain sorting into push or pull": "the lesson does it; many acts are both",
+  "numbers for forces": "later"
+ },
+ "sources": [
+  "https://www.cpp.edu/respect/resources/documents_3rd/forces/gr3.forces_common_student_ideas.pdf",
+  "https://www.monash.edu/__data/assets/pdf_file/0012/3399672/Forces-and-Motion-Pushes-and-pulls.pdf (summary only)"
+ ]
+}

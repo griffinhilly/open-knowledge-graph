@@ -1,0 +1,11 @@
+{
+ "id": "body-signals-for-emotions",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Changes you can notice in your body, such as a fast heart or a rumbling tummy\", \"Things you should ignore\", \"Only bad things\", \"Things only grown-ups have\"]",
+   "new": "  options: [\"Clues you can notice in your body\", \"Things you should ignore\", \"Only bad things\", \"Things that only grown-ups have\"]",
+   "why": "Question 3: the right option was clearly the longest."
+  }
+ ]
+}

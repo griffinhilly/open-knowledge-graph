@@ -1,0 +1,17 @@
+{
+ "id": "instruments-you-hit",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Drums, xylophones, and triangles\", \"Recorders and flutes\", \"Guitars and harps\", \"Shakers and maracas\"]",
+   "new": "  options: [\"Drums and triangles\", \"Recorders and flutes\", \"Guitars and harps\", \"Shakers and maracas\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"Only the color of the instrument\", \"How hard you hit it and where you hit it\", \"Only the time of day\", \"Whether someone is listening\"]",
+   "new": "  options: [\"Only the color the instrument is painted\", \"How hard you hit it and where you hit it\", \"Only the time of day\", \"Whether someone is listening\"]",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

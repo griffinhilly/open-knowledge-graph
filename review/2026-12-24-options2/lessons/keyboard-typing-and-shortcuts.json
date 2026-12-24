@@ -1,0 +1,11 @@
+{
+ "id": "keyboard-typing-and-shortcuts",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Your fingers can find the keys while you look at the screen\"",
+   "new": "    - \"You can find the keys while watching the screen\"",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

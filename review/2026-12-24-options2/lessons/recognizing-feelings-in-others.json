@@ -1,0 +1,11 @@
+{
+ "id": "recognizing-feelings-in-others",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"The person is angry, for certain\", \"The person may be cross, sad, tired or just thinking\", \"The person does not like you\", \"The person is about to shout\"]",
+   "new": "  options: [\"The person is angry, and it is certain to be at you\", \"The person may be cross, sad, tired or just thinking\", \"The person does not like you\", \"The person is about to shout\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

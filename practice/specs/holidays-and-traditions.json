@@ -1,0 +1,577 @@
+{
+ "topic": "holidays-and-traditions",
+ "understand": {
+  "holiday": "a holiday is a day kept for a reason: an event, a person, a belief, a season",
+  "tradition": "a tradition is something people do again and again because it means something to them; it can be a year old or a thousand",
+  "differ": "some families keep a day, some keep others, some keep none; within one faith or country people do it in different ways",
+  "change": "they change: people add, drop and move things",
+  "two": "one day can mean joy to some and grief to others",
+  "calendar": "some days have a fixed date; some follow the Moon or a weekday, so they move"
+ },
+ "can": {
+  "know": {
+   "claim": "recognize",
+   "does": "knows what some holidays are about"
+  },
+  "trad": {
+   "claim": "recognize",
+   "does": "tells a tradition by repeating and meaning, not by age"
+  },
+  "think": {
+   "claim": "explain",
+   "does": "explains why holidays differ, move and change"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "starts a small tradition and decides whether to keep it"
+  },
+  "learn": {
+   "claim": "transfer",
+   "does": "finds out how others keep a day, and asks kindly"
+  }
+ },
+ "errors": {
+  "must-be-old": {
+   "looks": "does not count something new as a tradition",
+   "suggests": "the word sounds old",
+   "next": "ask: how did the oldest ones begin?"
+  },
+  "old-is-enough": {
+   "looks": "takes something old, or done only once, for a tradition",
+   "suggests": "old and tradition go together in talk",
+   "next": "ask: do people do it again and again?"
+  },
+  "all-keep-it": {
+   "looks": "thinks that everybody keeps the day, or in the same way",
+   "suggests": "own way feels like the rule",
+   "next": "ask: what do we know about others who keep it?"
+  },
+  "never-changes": {
+   "looks": "thinks holidays stay as they are",
+   "suggests": "one sees only today",
+   "next": "ask an older person how the day was when they were small"
+  },
+  "one-meaning": {
+   "looks": "sees only one meaning in a day",
+   "suggests": "most talk is about the glad side",
+   "next": "ask: for whom may this day be hard?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a close neighbor of the right answer",
+   "suggests": "may be settling on the first one that seems to fit",
+   "next": "read all three, then try each one before choosing"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer the clue does not fit",
+   "suggests": "may be new, or a guess",
+   "next": "read the clue again and say in own words what it tells"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "again-is-enough": {
+   "looks": "takes everything done again and again for a tradition",
+   "suggests": "repeating is the easiest sign to see",
+   "next": "ask: what does it stand for, for the people who do it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-the-day-about",
+   "can": "know",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 10,
+   "params": {
+    "ask": "day",
+    "pairs": [
+     {
+      "q": "many Muslim families: the month of fasting is over",
+      "a": "Eid al-Fitr",
+      "near": [
+       "Hanukkah",
+       "Diwali"
+      ]
+     },
+     {
+      "q": "many Jewish families: eight nights, one more candle each night",
+      "a": "Hanukkah",
+      "near": [
+       "Diwali",
+       "Passover"
+      ]
+     },
+     {
+      "q": "many Jewish families: a meal that recalls the way out of slavery in Egypt",
+      "a": "Passover",
+      "near": [
+       "Hanukkah",
+       "Easter"
+      ]
+     },
+     {
+      "q": "many Hindus, Sikhs and Jains, each with reasons of their own: rows of lamps",
+      "a": "Diwali",
+      "near": [
+       "Hanukkah",
+       "Nowruz"
+      ]
+     },
+     {
+      "q": "many Christians: the birth of Jesus",
+      "a": "Christmas",
+      "near": [
+       "Easter",
+       "Vesak"
+      ]
+     },
+     {
+      "q": "many Christians: Jesus rose from the dead",
+      "a": "Easter",
+      "near": [
+       "Christmas",
+       "Passover"
+      ]
+     },
+     {
+      "q": "many Buddhists: the life of the Buddha",
+      "a": "Vesak",
+      "near": [
+       "Christmas",
+       "Diwali"
+      ]
+     },
+     {
+      "q": "Iran and its neighbors: the year begins with spring",
+      "a": "Nowruz",
+      "near": [
+       "Lunar New Year"
+      ]
+     },
+     {
+      "q": "many Chinese, Korean and Vietnamese families: a fresh start in January or February, set by the Moon",
+      "a": "Lunar New Year",
+      "near": [
+       "Nowruz"
+      ]
+     },
+     {
+      "q": "Mexico, from Indigenous peoples: families welcome back those they have lost, with flowers, candles and favorite food",
+      "a": "Day of the Dead",
+      "near": [
+       "Memorial Day"
+      ]
+     },
+     {
+      "q": "the United States: for the men and women who died while serving in its military",
+      "a": "Memorial Day",
+      "near": [
+       "Day of the Dead",
+       "Juneteenth"
+      ]
+     },
+     {
+      "q": "the United States: in 1865 word reached Texas that slavery had ended",
+      "a": "Juneteenth",
+      "near": [
+       "Independence Day",
+       "Martin Luther King Jr. Day"
+      ]
+     },
+     {
+      "q": "the United States: in 1776 it said that it was free of Britain",
+      "a": "Independence Day",
+      "near": [
+       "Juneteenth"
+      ]
+     },
+     {
+      "q": "the United States: a leader who worked for equal rights",
+      "a": "Martin Luther King Jr. Day",
+      "near": [
+       "Juneteenth",
+       "Memorial Day"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "tradition-or-not",
+   "can": "trad",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "trad",
+    "groups": {
+     "y": "a tradition",
+     "n": "not a tradition"
+    },
+    "items": [
+     {
+      "t": "Since last year they have baked pancakes every first Sunday.",
+      "g": "y",
+      "e": {
+       "n": "must-be-old"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A birthday in this class means the same song, sung by all.",
+      "g": "y"
+     },
+     {
+      "t": "Each fall the village lights a fire on the hill.",
+      "g": "y"
+     },
+     {
+      "t": "Two friends climb the same tree on the last day of every school year.",
+      "g": "y",
+      "e": {
+       "n": "must-be-old"
+      }
+     },
+     {
+      "t": "When all are together, somebody has to tell the story of the lost shoe.",
+      "g": "y"
+     },
+     {
+      "t": "Every New Year’s Eve the family eats the same soup.",
+      "g": "y"
+     },
+     {
+      "t": "The team shakes hands with the other team after each game.",
+      "g": "y"
+     },
+     {
+      "t": "Once a year the street has breakfast together, for three years now.",
+      "g": "y",
+      "e": {
+       "n": "must-be-old"
+      }
+     },
+     {
+      "t": "On every first day of school Dad puts a note in the lunch box.",
+      "g": "y",
+      "e": {
+       "n": "must-be-old"
+      }
+     },
+     {
+      "t": "When spring comes, the whole family plants beans, as their grandparents did.",
+      "g": "y"
+     },
+     {
+      "t": "They went to the sea once, long ago.",
+      "g": "n",
+      "e": {
+       "y": "old-is-enough"
+      }
+     },
+     {
+      "t": "The clock on the wall is two hundred years old.",
+      "g": "n",
+      "e": {
+       "y": "old-is-enough"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Mia brushes her teeth every evening.",
+      "g": "n",
+      "e": {
+       "y": "again-is-enough"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A tree fell on the road in 1950.",
+      "g": "n",
+      "e": {
+       "y": "old-is-enough"
+      }
+     },
+     {
+      "t": "The trash truck comes each Monday.",
+      "g": "n",
+      "e": {
+       "y": "again-is-enough"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The museum has a very old drum.",
+      "g": "n",
+      "e": {
+       "y": "old-is-enough"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The bus leaves every ten minutes.",
+      "g": "n",
+      "e": {
+       "y": "again-is-enough"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Mom always locks the door at night.",
+      "g": "n",
+      "e": {
+       "y": "again-is-enough"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The bridge was built by the Romans.",
+      "g": "n",
+      "e": {
+       "y": "old-is-enough"
+      }
+     },
+     {
+      "t": "Once a year somebody checks the furnace.",
+      "g": "n",
+      "e": {
+       "y": "again-is-enough"
+      },
+      "w": "r4"
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-is-it-so",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "hol",
+    "items": [
+     {
+      "id": "eid",
+      "show": "Last year Eid al-Fitr came about eleven days earlier than the year before.",
+      "a": "It follows the Moon.",
+      "no": {
+       "People forgot the date.": "never-changes",
+       "Each family picks a day.": "all-keep-it"
+      }
+     },
+     {
+      "id": "france",
+      "show": "On July 4 a girl in France goes to school as usual.",
+      "a": "It is a holiday of another country.",
+      "no": {
+       "Her school has forgotten it.": "all-keep-it",
+       "She does not like holidays.": "all-keep-it"
+      }
+     },
+     {
+      "id": "thanks",
+      "show": "In 1863 President Lincoln called for a day of thanks in November. In 1941 a law fixed it on the fourth Thursday.",
+      "a": "Holidays are made by people and can change.",
+      "no": {
+       "The day was always the same.": "never-changes",
+       "The first one was in 1941.": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "mourn",
+      "show": "On Thanksgiving Day many families in the United States eat together. In Plymouth some Native Americans and friends meet to mourn.",
+      "a": "One day can mean different things.",
+      "no": {
+       "One group has the wrong date.": "one-meaning",
+       "They do not know the story of the day.": "one-meaning"
+      }
+     },
+     {
+      "id": "two",
+      "show": "Noor’s family breaks the fast with dates and soup. Ali’s family has other food. Both are Muslim.",
+      "a": "One faith, many ways of keeping a day.",
+      "no": {
+       "One of the families does it wrong.": "all-keep-it",
+       "They cannot both be Muslim.": "all-keep-it"
+      }
+     },
+     {
+      "id": "none",
+      "show": "Sam’s family keeps no holidays. On the class birthday chart Sam wrote: no party, please.",
+      "a": "leave it as Sam wants it",
+      "no": {
+       "surprise Sam with a party": "all-keep-it",
+       "ask Sam in front of all what is wrong": "all-keep-it"
+      }
+     },
+     {
+      "id": "new",
+      "show": "In 1966 Maulana Karenga in Los Angeles began Kwanzaa, a week in honor of African American family, community and culture. Many keep it today.",
+      "a": "New holidays can begin.",
+      "no": {
+       "It is too young to count.": "must-be-old",
+       "Everybody in Africa keeps it.": "all-keep-it"
+      }
+     },
+     {
+      "id": "old",
+      "show": "Great-aunt Li says: “When I was small, we had one candle and an orange. Now there are lights on every house.”",
+      "a": "Ways of keeping a day change.",
+      "no": {
+       "She must remember it quite wrongly.": "never-changes",
+       "It is another holiday now.": "never-changes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "start-a-small-tradition",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "when": [
+      "the first warm day of the year",
+      "the end of a week",
+      "when somebody has lost a tooth",
+      "when somebody comes home after a time away",
+      "the first day of a new month"
+     ]
+    }
+   },
+   "materials": "whatever your idea needs",
+   "setup": "say: we will start something of our own; the occasion: {when}",
+   "ask": "each of you says one idea; small, cheap and fast is best | agree on one | ask: what should it stand for? | do it now or on the next such day, and again the next two times | after the third time decide: keep it, change it or drop it? | nobody marks it",
+   "watch": [
+    {
+     "see": "has an idea that means something to them",
+     "means": "knows what makes a tradition",
+     "next": "ask: what would we tell a guest about it?"
+    },
+    {
+     "see": "wants presents or sweets",
+     "means": "that is what many days are like",
+     "next": "ask: what else could make it special?"
+    },
+    {
+     "see": "copies something from another family",
+     "means": "that is how many traditions travel",
+     "next": "fine; say from whom you have it"
+    },
+    {
+     "see": "it is forgotten the second time",
+     "means": "most new ones do not last",
+     "next": "ask: was it too much work, or not dear enough to us?"
+    }
+   ],
+   "safety": "candles and fire only in an adult’s hands | food: check for allergies"
+  },
+  {
+   "id": "ask-about-a-day",
+   "can": "learn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "about": [
+      "what people eat, and who cooks it",
+      "what the day remembers",
+      "what children do on that day",
+      "how the day was when the person was small"
+     ]
+    }
+   },
+   "materials": "a person who keeps the day and likes to tell, or a book or film by somebody who does",
+   "setup": "choose a day that neither of you keeps | today you want to know: {about}",
+   "ask": "write three questions first | kind ones begin: how do you, what do you like about, what does it mean to you | leave out: why do you not, that is odd | ask, listen, say thank you | then say: this is how one family does it | ask: what could be otherwise in the next house?",
+   "watch": [
+    {
+     "see": "says: this family, not: those people",
+     "means": "knows that one is not all",
+     "next": "ask: how could we find a second one?"
+    },
+    {
+     "see": "compares with own days",
+     "means": "looks for what is shared",
+     "next": "ask: and what is quite different?"
+    },
+    {
+     "see": "says: that is weird",
+     "means": "it is new",
+     "next": "ask: which of our days would need a long explanation?"
+    },
+    {
+     "see": "the other person does not want to tell",
+     "means": "their right",
+     "next": "say thank you and take a book"
+    }
+   ],
+   "safety": "only people you know, with an adult | food: check for allergies"
+  }
+ ],
+ "left_out": {
+  "which holidays do you keep": "private; child may tell or not",
+  "which faith is right": "each family holds its own",
+  "Santa and other visitors": "families speak of them in different ways",
+  "costumes and decorations of other people’s holy days as a craft": "belong to those who keep the day"
+ },
+ "sources": [
+  "https://uc.edu/about/equity-inclusion/equal-opportunity/student-religious-accommodations-for-courses-policy/observances.html",
+  "https://visit.archives.gov/whats-on/explore-exhibits/thanksgiving-historical-perspectives",
+  "https://www.archives.gov/news/articles/juneteenth-original-document",
+  "https://www.pbs.org/newshour/world/what-is-diwali",
+  "https://ich.unesco.org/en/RL/dia-de-muertos-00054",
+  "https://ich.unesco.org/en/RL/nawrouz-novruz-nowrouz-nowrouz-nawrouz-nauryz-nooruz-nowruz-navruz-nevruz-nowruz-navruz-02097",
+  "https://ich.unesco.org/en/RL/spring-festival-social-practices-of-the-chinese-people-in-celebration-of-traditional-new-year-02126",
+  "https://www.opm.gov/frequently-asked-questions/pay-and-leave-faq/pay-administration/what-are-federal-holidays/ (summary only)",
+  "https://www.history.com/topics/holidays/kwanzaa-history",
+  "https://www.history.com/topics/holidays/memorial-day-history"
+ ],
+ "lines": {
+  "day": "which day is it?",
+  "day.why": "the clue tells who keeps it and what for",
+  "trad": "is it a tradition?",
+  "trad.y": "people do it again and again, and it means something to them",
+  "trad.n": "it happened once, or it is only old or useful",
+  "trad.r1": "it is new, but they do it again and again and look forward to it",
+  "trad.r2": "it is old; a tradition is something people do",
+  "trad.r3": "an old thing is not a tradition; playing it every year could be",
+  "hol.eid": "why?",
+  "hol.eid.why": "twelve months by the Moon are about eleven days shorter than the year on most wall calendars",
+  "hol.france": "why?",
+  "hol.france.why": "on that day the United States celebrates its independence; other countries have days of their own",
+  "hol.thanks": "what does this show?",
+  "hol.thanks.why": "dates, meals and meanings of many days have changed",
+  "hol.mourn": "what does this show?",
+  "hol.mourn.why": "for them the coming of the settlers was the start of great losses; that is part of the day’s history",
+  "hol.two": "what does this show?",
+  "hol.two.why": "food and habits depend on country, family and taste",
+  "hol.none": "what is a kind thing to do?",
+  "hol.none.why": "some families keep few days or none; they need not explain it",
+  "hol.new": "what does this show?",
+  "hol.new.why": "every holiday was new once",
+  "hol.old": "what does this show?",
+  "hol.old.why": "the day is the same, the habits are not",
+  "trad.r4": "it comes again and again, but it is only a job to get done or a timetable; a tradition stands for something to the people who do it"
+ }
+}

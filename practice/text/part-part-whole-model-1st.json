@@ -1,0 +1,77 @@
+{
+ "title": "Parts and the whole",
+ "intro": "Your child is learning that in a story about parts, some numbers count a part and one counts everybody. The same group can be split in many ways, and the whole stays.",
+ "errors": {
+  "one-off": {"means": "Your child may have counted the starting number, lost one, or counted one twice.", "next": "Say the first number, then put up a finger for each number after it."},
+  "other-way-round": {"means": "Your child may be looking for a part when all of them are asked for.", "next": "Draw a ring round both parts and say, \"This is what we are looking for.\""},
+  "repeats-a-number": {"means": "Your child may not see yet what is missing.", "next": "Draw a house with two rooms and a roof. Ask, \"Which place is empty?\""},
+  "adds-what-it-sees": {"means": "Your child may add whatever numbers there are.", "next": "Ask, \"Which number is everybody?\" Put it on the roof of the house."}
+ },
+ "tasks": {
+  "split-it-twice": {"title": "Split it two ways",
+   "materials": "Six to nine {group}. Mix large with small and dark with light.",
+   "setup": "Put them all in one heap and have your child count them.",
+   "say": "\"Can you make two parts, so each one belongs somewhere? You choose how.\" Then ask, \"How many in this part? In that part? Altogether?\" Push them together and say, \"Now make two parts another way.\" Ask, \"What is different now? What is still the same?\" The whole is the same each time. The parts may be different, or by chance the same.",
+   "watch": [
+    {"see": "Says there are just as many altogether as before.", "means": "Your child may see that the whole does not depend on how it is split.", "next": "Cover one part with your arm. Ask, \"How can you find out how many are under there?\""},
+    {"see": "Counts everything again the second time.", "means": "It is a sure way.", "next": "Ask first, \"Did any come or go?\""},
+    {"see": "Makes three parts or more.", "means": "That works too, because there can be more than two parts.", "next": "Ask, \"Do all the parts still make the whole?\""},
+    {"see": "Finds that one thing does not fit in either part.", "means": "It happens when the rule is not clear for everything.", "next": "Let your child decide where it goes, or find a new rule."},
+    {"see": "Sees no second way.", "means": "The first rule may still be in the way.", "next": "Lay a big one and a small one side by side. Ask, \"How are these different?\""}
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use things too big to swallow. After handling shoes, wash hands. Choose clothes with no cords or strings, and put nothing over a face. Use thin books that are not heavy enough to hurt a foot."},
+  "toy-mixed-up-the-house": {"title": "Toy mixes the numbers",
+   "materials": "{a} spoons, {b} socks, paper, a crayon and a soft toy.",
+   "setup": "Lay the spoons and socks on the table in one row, spoons first. Draw a house with two rooms and a roof. Say, \"Each room is for one kind. The roof is for everything on the table.\" Let the toy write the numbers: {a} on the roof, {w} in one room and {b} in the other.",
+   "say": "\"Toy put the numbers in, and something got mixed up.\" Point to each number and ask, \"What does this number count?\" Then ask, \"Which numbers should change places? How do you know?\" The answer: {w} goes on the roof for everything on the table. The rooms get {a} for the spoons and {b} for the socks. Either room can be for either kind.",
+   "watch": [
+    {"see": "Shows on the table what each number counts.", "means": "Your child may see the parts and the whole in the same things.", "next": "Take one sock away and ask, \"Which numbers have to change now?\""},
+    {"see": "Puts the biggest number on the roof and cannot say why.", "means": "It works, because a whole is never smaller than its parts. It may be a rule your child uses without knowing the reason.", "next": "Ask, \"What does the roof number count? Show me with your arm.\""},
+    {"see": "Wants to swap the two rooms only.", "means": "Your child may think each room belongs to one side.", "next": "Agree that the rooms can swap. Then ask, \"And what is the roof for?\""},
+    {"see": "Cannot read the numbers.", "means": "Reading numbers is another skill.", "next": "Put dots in place of the numbers."},
+    {"see": "Says that Toy is right.", "means": "Your child may trust Toy, or not know yet what the roof is for.", "next": "Sweep your arm round everything. Ask, \"How many? Where does that number live?\""}
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use things too big to swallow. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."},
+  "which-numbers-change": {"title": "Which numbers change",
+   "materials": "Nine large blocks, paper and a crayon.",
+   "setup": "Draw a house with two rooms and a roof, with rooms big enough for the blocks. Put {a} blocks in the room on your child's left and {b} in the room on the right. Write those numbers by the rooms and {w} on the roof.",
+   "say": "\"Watch: {event}.\" Move that block. Ask, \"Which numbers on the house are wrong now? What should I write?\" Cross out and write only what your child tells you. Then check by counting. The answer: {ans}.",
+   "watch": [
+    {"see": "Names the right numbers to change.", "means": "Your child may see how the parts and the whole hang together.", "next": "Ask, \"What could happen so that all three numbers change?\""},
+    {"see": "Your child {see}.", "means": "Your child {means}.", "next": "{next}"},
+    {"see": "Changes all three numbers.", "means": "Your child may think everything is new when something moves.", "next": "Point to each place in turn and ask, \"Did anyone come in here or go out?\""},
+    {"see": "Counts everything again, then tells you.", "means": "It is a sure way.", "next": "Ask for a guess before the next move."}
+   ],
+   "safety": "Use large blocks, too big to swallow. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "changes the number of the room, leaves the roof": "changes the number of the room and leaves the roof as it was",
+    "count everybody in the house again": "Count everybody in the house again together.",
+    "ask: how many live in the whole house now?": "Ask, \"How many live in the whole house now?\""
+   }},
+  "everybody-or-a-part": {"title": "Everybody or a part",
+   "materials": "Thirteen large blocks. That is more than the story needs.",
+   "setup": "Keep the blocks put away for now.",
+   "say": "Tell the story: \"{story}\" Ask, \"What is it we do not know: how many there are in all, or how many in one part?\" Then say, \"Show me the story with blocks and find out.\" What is missing is {miss}, and the number is {ans}.",
+   "watch": [
+    {"see": "Tells what is missing, builds it and finds {ans}.", "means": "Your child may see which number is everybody.", "next": "Ask your child to tell you a story with a number missing."},
+    {"see": "Finds {ans} but does not say what was missing.", "means": "Your child has the answer. The words for it may be new.", "next": "Ask, \"So what does {ans} count?\""},
+    {"see": "Says {lure}.", "means": "Your child {why}.", "next": "{next}"},
+    {"see": "Puts out a group of blocks for each number in the story.", "means": "{gm}", "next": "{gn}"},
+    {"see": "Loses the story.", "means": "Three facts are a lot to hold.", "next": "Tell it again, one sentence at a time, with a block or a finger for each."}
+   ],
+   "safety": "Use large blocks, too big to swallow.",
+   "values": {
+    "all of them": "the number for everybody",
+    "a good start; one of the groups belongs inside the other": "It is a good start. One of the groups belongs inside the other.",
+    "right: these are the two parts of the story": "That is right. These are the two parts of the story.",
+    "ask of each group: who are these? are some of them the same ones?": "Ask of each group, \"Who are these? Are some of them the same ones?\"",
+    "ask: and how many are there altogether?": "Ask, \"And how many are there altogether?\"",
+    "ask: which number tells about all the birds?": "Ask, \"Which number tells about all the birds?\"",
+    "ask: do the 5 and the 2 sit in the same place? who is everybody?": "Ask, \"Do the 5 and the 2 sit in the same place? Who is everybody?\"",
+    "ask: are the 3 with a hat some of the 8, or other children?": "Ask, \"Are the 3 with a hat some of the 8, or other children?\"",
+    "ask: are the dirty ones spoons too? then how many spoons?": "Ask, \"Are the dirty ones spoons too? Then how many spoons?\"",
+    "ask: are the 4 on the floor some of the 9, or other socks?": "Ask, \"Are the 4 on the floor some of the 9, or other socks?\""
+   }},
+  "whole-or-part": {"title": "Find the missing number", "about": "This checks whether your child can answer sums where the whole or a part is missing."}
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "title": "Lengths that are nearly the same",
+ "intro": "Moving, turning or bending a thing does not change its length. Two things are the same length when both ends match. In an order from shortest to longest, each one is longer than all before it. A string can carry a length from one place to another.",
+ "errors": {
+  "mixed-up-lengths": {
+   "means": "Your child may be guessing, or not comparing end to end.",
+   "next": "Lay two straws with one end of each level and look at the other end."
+  },
+  "picks-longer-always": {
+   "means": "Your child may hear \"shorter\" as \"longer.\" This is common.",
+   "next": "Use both words in one turn: \"This one is longer, this one is shorter.\""
+  },
+  "looks-at-one-end": {
+   "means": "Your child may look at one end only.",
+   "next": "Slide the ends level and look again."
+  }
+ },
+ "tasks": {
+  "close-pairs": {
+   "title": "Nearly the same length",
+   "about": "This checks whether your child can pick the longer or shorter of two bars that are close in length, with ends not lined up."
+  },
+  "find-its-twin": {
+   "title": "Find the match",
+   "materials": "Six {stuff}: a model, one just as long, one a finger-width longer, one a finger-width shorter and two exactly half as long.",
+   "setup": "Put the model in front of your child, with the other five {lie}.",
+   "say": "\"Find one the same length as this one.\" Then ask, \"How can you be sure?\"",
+   "watch": [
+    {
+     "see": "Puts them side by side and checks both ends.",
+     "means": "Your child may know what same length means.",
+     "next": "Find two short ones that together, end to end, match the model."
+    },
+    {
+     "see": "Matches one end only and takes a longer or shorter one.",
+     "means": "Your child may check one end only.",
+     "next": "Feel both ends with a finger and ask if they stop together."
+    },
+    {
+     "see": "Picks by eye.",
+     "means": "Your child may not see a need to check.",
+     "next": "Put it next to the model and ask what your child notices."
+    },
+    {
+     "see": "Finds it by trying each one.",
+     "means": "It is a good plan.",
+     "next": "Ask which ones could be left out without trying."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. You do the cutting. Stay close."
+  },
+  "line-them-up": {
+   "title": "Shortest to longest",
+   "materials": "Three {stuff} of clearly different lengths. Also {extra}, kept hidden.",
+   "setup": "Mix up the three in front of your child. For you to know, the fourth goes {where}.",
+   "say": "\"Put them in order, shortest to longest.\" Then bring out the fourth and ask, \"Where does this one go?\" and \"How do you know?\"",
+   "watch": [
+    {
+     "see": "Has ends level, each longer than the last, and fits the fourth first time.",
+     "means": "Your child may compare each one with its neighbors.",
+     "next": "Try five to put in order."
+    },
+    {
+     "see": "Has tops that look like stairs while the other ends are not level.",
+     "means": "This may be the look of an order, made at one end.",
+     "next": "Slide them all to the edge of a book and look again."
+    },
+    {
+     "see": "Gets two in order and puts the third anywhere.",
+     "means": "Your child may compare only two at a time.",
+     "next": "Find the shortest first, then the shortest of what is left."
+    },
+    {
+     "see": "Starts again to fit the fourth.",
+     "means": "This is still finding out, and it works well.",
+     "next": "Ask whether it is longer than this one, then the next."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. You do the cutting. If you use twigs, check for sharp ends and wash hands afterward."
+  },
+  "did-it-change": {
+   "title": "Did it change",
+   "materials": "You need {pair}.",
+   "setup": "Lay them side by side, one end of each level. Your child looks and says how the lengths compare. Then, while your child watches, you {change}. For you to know, not to read out: {truth}",
+   "say": "\"What can you tell me about their lengths now?\" After the answer, right or wrong, ask, \"How do you know?\"",
+   "watch": [
+    {
+     "see": "Says the lengths are just as before, and only the place or the bend changed.",
+     "means": "Your child may know that length stays the same.",
+     "next": "Try it with a bigger move."
+    },
+    {
+     "see": "Says one is longer now because it sticks out, or shorter because it is bent.",
+     "means": "The look may decide for your child, which is common.",
+     "next": "Put it back as it was, look, then move it again slowly."
+    },
+    {
+     "see": "Puts them back to check.",
+     "means": "That is a good way to find out.",
+     "next": "Ask for a guess before checking."
+    },
+    {
+     "see": "Tells about the move instead of the length.",
+     "means": "Your child may not know what is being asked.",
+     "next": "Ask, \"If we put them back straight, side by side, with one end level, what would we see at the other ends?\""
+    }
+   ],
+   "safety": "String is a strangling risk. Stay close and put it away afterward.",
+   "values": {
+    "slides one along so it sticks out": "slide one along so it sticks out",
+    "slides the shorter one along so it sticks out": "slide the shorter one along so it sticks out",
+    "pushes one into a wiggle, so its ends come closer together": "push one into a wiggle, so its ends come closer together",
+    "turns one to point another way": "turn one to point another way",
+    "Still the same length: one end sticks out here, the other falls short there.": "They are still the same length. One end sticks out here, and the other falls short there.",
+    "Still the same length: pull it straight to see.": "They are still the same length. Pull it straight to see.",
+    "Still the same length: turn it back to see.": "They are still the same length. Turn it back to see."
+   }
+  },
+  "ask-the-string": {
+   "title": "Let the string help",
+   "materials": "A string longer than both things.",
+   "setup": "Show your child {a} and {b}. Check them yourself too, because the answer depends on the real things near you.",
+   "say": "\"Which is longer, {a} or {b}?\" Then say, \"We cannot bring them together.\" Ask, \"How could this string help?\"",
+   "watch": [
+    {
+     "see": "Holds the string along one, marks or pinches the end and carries it to the other.",
+     "means": "Your child may see that a string can carry a length.",
+     "next": "Let your child pick two new places, guess, and check with the string."
+    },
+    {
+     "see": "Stretches the string along one, lets go and starts afresh on the other.",
+     "means": "Your child may see how to measure and not yet how to keep it.",
+     "next": "Pinch the end and ask what to do next."
+    },
+    {
+     "see": "Decides by looking.",
+     "means": "Your child may not see a need to check.",
+     "next": "Guess first, then find out with the string."
+    },
+    {
+     "see": "Plays with the string.",
+     "means": "This may be a new use for string to your child.",
+     "next": "Do the first one yourself while your child holds the end."
+    }
+   ],
+   "safety": "String is a strangling risk. Stay close and put it away afterward. Outside, keep away from traffic. Keep the window closed."
+  }
+ }
+}

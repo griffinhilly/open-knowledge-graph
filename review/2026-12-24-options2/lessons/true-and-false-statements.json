@@ -1,0 +1,11 @@
+{
+ "id": "true-and-false-statements",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"'7 is greater than 3' — a claim that is either true or false\"",
+   "new": "    - \"'7 is greater than 3' — a claim to check\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

@@ -1,0 +1,330 @@
+{
+ "topic": "skip-counting-by-10s",
+ "understand": {
+  "jump": "each jump is a full ten, from any number",
+  "ones": "adding ten leaves the ones digit as it is: 26, 36, 46",
+  "hundred": "after 90 comes 100, then 110: ten tens make a hundred and it goes on",
+  "use": "heaps of ten let you stop and start a long count"
+ },
+ "can": {
+  "rule": {
+   "claim": "produce",
+   "does": "goes on by tens, forward and back, from any number, past 100"
+  },
+  "money": {
+   "claim": "transfer",
+   "does": "counts dimes by tens and pennies by ones"
+  },
+  "jumps": {
+   "claim": "produce",
+   "does": "finds how many tens lie between two numbers"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "finds a wrong jump and says why it is wrong"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "counts a big pile in tens"
+  }
+ },
+ "errors": {
+  "counts-on-by-one": {
+   "looks": "goes on by one",
+   "suggests": "may have dropped the jump and gone back to ones",
+   "next": "ask: how much is it from each number to the next? add that again"
+  },
+  "goes-the-wrong-way": {
+   "looks": "goes back where the row goes on, or the other way round",
+   "suggests": "may have lost the way the row runs",
+   "next": "ask: do the numbers get larger or smaller?"
+  },
+  "gives-the-step": {
+   "looks": "types the size of the jump, not the number",
+   "suggests": "may have found the rule and stopped there",
+   "next": "say: that is the rule; now use it once"
+  },
+  "counts-the-coins": {
+   "looks": "gives the number of coins",
+   "suggests": "may count each coin as one cent",
+   "next": "ask: how much is this one coin worth? and these two together?"
+  },
+  "swaps-dime-and-nickel": {
+   "looks": "takes a nickel for ten cents or a dime for five",
+   "suggests": "may go by size: the dime is smaller and worth more",
+   "next": "lay one of each side by side and say both values"
+  },
+  "one-off": {
+   "looks": "one too many or one too few",
+   "suggests": "may be a slip in counting",
+   "next": "go through it once more, slowly"
+  }
+ },
+ "tasks": [
+  {
+   "id": "find-the-missing-number",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "numberRule",
+   "params": {
+    "kinds": [
+     "add",
+     "take"
+    ],
+    "step": [
+     10,
+     10
+    ],
+    "max": 130,
+    "missing": true
+   },
+   "items": 8
+  },
+  {
+   "id": "dimes-then-pennies",
+   "can": "money",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "coinSum",
+   "params": {
+    "coins": {
+     "dime": [
+      2,
+      5
+     ],
+     "penny": [
+      1,
+      4
+     ]
+    },
+    "max": 99
+   },
+   "items": 8
+  },
+  {
+   "id": "how-many-tens-to-get-there",
+   "can": "jumps",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 30,
+      "b": 80,
+      "k": 5,
+      "k1": 6,
+      "m": 50,
+      "c": "40, 50, 60, 70, 80"
+     },
+     {
+      "a": 17,
+      "b": 67,
+      "k": 5,
+      "k1": 6,
+      "m": 50,
+      "c": "27, 37, 47, 57, 67"
+     },
+     {
+      "a": 24,
+      "b": 84,
+      "k": 6,
+      "k1": 7,
+      "m": 60,
+      "c": "34, 44, 54, 64, 74, 84"
+     },
+     {
+      "a": 40,
+      "b": 110,
+      "k": 7,
+      "k1": 8,
+      "m": 70,
+      "c": "50, 60, 70, 80, 90, 100, 110"
+     },
+     {
+      "a": 58,
+      "b": 98,
+      "k": 4,
+      "k1": 5,
+      "m": 40,
+      "c": "68, 78, 88, 98"
+     },
+     {
+      "a": 65,
+      "b": 95,
+      "k": 3,
+      "k1": 4,
+      "m": 30,
+      "c": "75, 85, 95"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {a} on the left and {b} on the right of a long line",
+   "ask": "say: you stand on {a} and want to get to {b}. Every jump is ten | ask: how many jumps? guess first, then count them | then: so how far is it? | answer: {k} jumps: {c} | {m}",
+   "watch": [
+    {
+     "see": "puts up one finger for each jump, says {k}",
+     "means": "may count jumps, not numbers",
+     "next": "ask: how many jumps from {b} back to {a}?"
+    },
+    {
+     "see": "says {k1}",
+     "means": "may have counted the starting number as a jump",
+     "next": "draw the first jump: which number does it land on?"
+    },
+    {
+     "see": "sees it from the tens, without counting",
+     "means": "right | a short way",
+     "next": "ask: how can you tell from the two numbers?"
+    },
+    {
+     "see": "says {m} for the number of jumps",
+     "means": "may give the distance, or count in ones",
+     "next": "ask: that is how far it is; how many tens is that?"
+    },
+    {
+     "see": "changes the last digit on the way",
+     "means": "may not see that a ten leaves the ones alone",
+     "next": "write the numbers under one another: what stays the same?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "where-did-the-tens-go-wrong",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "80, 90, 100, 200, 300",
+      "g": "80, 90, 100, 110, 120",
+      "wh": "after 100 it jumped by hundreds",
+      "fx": "after 100 comes one more ten: 110"
+     },
+     {
+      "s": "80, 90, 100, 101, 102",
+      "g": "80, 90, 100, 110, 120",
+      "wh": "after 100 it went on by ones",
+      "fx": "after 100 comes one more ten: 110"
+     },
+     {
+      "s": "26, 36, 46, 50, 60",
+      "g": "26, 36, 46, 56, 66",
+      "wh": "it lost the 6 and jumped only 4",
+      "fx": "a full ten more than 46 is 56"
+     },
+     {
+      "s": "9, 19, 29, 30, 40",
+      "g": "9, 19, 29, 39, 49",
+      "wh": "it lost the 9 and jumped only 1",
+      "fx": "a full ten more than 29 is 39"
+     },
+     {
+      "s": "73, 83, 93, 100, 110",
+      "g": "73, 83, 93, 103, 113",
+      "wh": "it lost the 3 and jumped only 7",
+      "fx": "a full ten more than 93 is 103"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {s}",
+   "ask": "say: someone counted by tens and wrote this | ask: is every jump a ten? where does it go wrong? how can you check a jump? | answer: {wh}; {fx} | mended: {g}",
+   "watch": [
+    {
+     "see": "finds the place and says how large the wrong jump was",
+     "means": "may know what the rule asks",
+     "next": "ask: write a row with a new mistake for me to find"
+    },
+    {
+     "see": "finds the place, cannot mend it",
+     "means": "hears that it is wrong",
+     "next": "go one ten on from the last right number: what do you get?"
+    },
+    {
+     "see": "says that the whole row is wrong because it is not 10, 20, 30",
+     "means": "may think a count by tens must start at 10",
+     "next": "check the first jump: how much is it?"
+    },
+    {
+     "see": "finds nothing wrong",
+     "means": "may go by the look of the row",
+     "next": "write the size of each jump between the numbers"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-count-that-can-stop",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "things": [
+      "pieces of dry pasta",
+      "paper clips",
+      "dry beans"
+     ]
+    }
+   },
+   "materials": "about 60 to 120 {things} | paper and pencil",
+   "setup": "a big loose pile | nobody has counted it",
+   "ask": "say: count this pile. In the middle I will ask you something, and you must not have to start again | ask: how could you lay them out? | when a part is done, talk for a moment about something else | ask: how many have you counted so far? how do you know? | then finish | check: another person counts the groups and what is left",
+   "watch": [
+    {
+     "see": "makes heaps or rows of ten, counts them by tens, then the rest by ones",
+     "means": "may use tens to keep hold of a count",
+     "next": "ask: what if ten more came? and one more?"
+    },
+    {
+     "see": "makes fives or twos",
+     "means": "right | also a good way",
+     "next": "ask: can some of them be joined into tens?"
+    },
+    {
+     "see": "counts one by one and loses the place",
+     "means": "a long count is easy to lose",
+     "next": "ask: what could show you what is already counted?"
+    },
+    {
+     "see": "counts the last heap, which is not full, as ten",
+     "means": "may count heaps without looking",
+     "next": "count that one by ones"
+    },
+    {
+     "see": "two counts give different totals",
+     "means": "happens to everyone",
+     "next": "check that each heap has ten"
+    }
+   ],
+   "safety": "small objects: choking risk for a child under 3 or one who mouths things | beans and seeds in the nose or ear swell when damp; do not poke or rinse; get medical help at once | put them away after"
+  }
+ ],
+ "left_out": {
+  "a steady beat, fingers, odd starts": "skip-counting-by-10s-fluency",
+  "bundles of sticks": "tens-and-ones-place-value",
+  "how many tens are in 320": "place-value-whole-numbers"
+ },
+ "sources": [
+  "https://portal.ct.gov/-/media/sde/ct-core-standards/2014/07/ctdt_gr2_nbt_2.pdf"
+ ]
+}

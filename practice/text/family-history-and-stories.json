@@ -1,0 +1,166 @@
+{
+ "title": "Family history and stories",
+ "intro": "Your child is learning that family history is what is known and told about people who belong together. Each person decides who belongs, and not knowing a part of it is a true answer.",
+ "errors": {
+  "before-her-time": {
+   "means": "Your child may take something from before a person's birth for that person's own memory. Long ago can feel like one time.",
+   "next": "Ask, \"How old was she then?\""
+  },
+  "own-story-not-seen": {
+   "means": "Your child may think that people remember only what they were told.",
+   "next": "Ask, \"Was she there, and how old was she?\""
+  },
+  "says-more-than-it-shows": {
+   "means": "Your child may be reading more out of a source than is in it. The mind fills the gaps.",
+   "next": "Ask, \"Where exactly do you see it?\""
+  },
+  "one-must-be-lying": {
+   "means": "Your child may take two versions for a lie, and want one true story.",
+   "next": "Ask, \"How could both have come about?\""
+  },
+  "only-famous-counts": {
+   "means": "Your child may think only great people and events are history. Books often tell of those.",
+   "next": "Ask, \"Who baked the bread that day?\""
+  },
+  "one-way-to-belong": {
+   "means": "Your child may count only one kind of tie, such as birth, and may know that kind best.",
+   "next": "Ask, \"Who looks after whom here? Whom does the person name?\""
+  },
+  "gap-means-nothing": {
+   "means": "Your child may think that not knowing means there is no history. Empty boxes can look like a mistake.",
+   "next": "Ask, \"What do we know about today?\""
+  },
+  "only-the-old-is-real": {
+   "means": "Your child may take a changed thing for a false one. The oldest sounds like the right one.",
+   "next": "Ask, \"What has stayed the same in it?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Read the clue again and ask your child to say what it tells."
+  }
+ },
+ "tasks": {
+  "was-she-there": {
+   "title": "Was Rosa there?",
+   "about": "This checks whether your child can tell what a person could remember from what she must have heard."
+  },
+  "what-does-it-tell": {
+   "title": "What does it tell?",
+   "about": "This checks whether your child can see what a photo, a paper or a story allows, and what it does not."
+  },
+  "one-story-three-mouths": {
+   "title": "One story, three tellers",
+   "materials": "Three people, or two people and a phone that records.",
+   "setup": "Write down five details first, out of sight. You will tell about {story}.",
+   "say": "Tell it in one minute, with the details. Your child listens once, then tells it to a third person who did not hear it. The third person tells it back. Look at the five details together and ask, \"Which are still there? Which have changed? What is new?\" Ask, \"Did anybody lie?\" Then ask, \"How may a story change in fifty years? How could we keep it?\"",
+   "watch": [
+    {
+     "see": "Finds changes and does not blame anybody.",
+     "means": "Your child sees how telling works.",
+     "next": "Ask, \"Which kind of detail got lost first: names, numbers or feelings?\""
+    },
+    {
+     "see": "Is upset about their own mistakes.",
+     "means": "It may feel like a test.",
+     "next": "Say, \"That is the point. It happens to all of us.\""
+    },
+    {
+     "see": "Keeps all five.",
+     "means": "Your child is a good listener, or the story was short.",
+     "next": "Use a longer one."
+    }
+   ],
+   "safety": "Tell a small, light story, with nothing private about anybody."
+  },
+  "a-thing-that-tells": {
+   "title": "A thing that tells",
+   "materials": "You need {thing}, paper and a pencil.",
+   "setup": "Put the thing on the table.",
+   "say": "Ask, \"What can you see on it: wear, mending, marks or writing?\" Ask, \"Who made it? Who used it, and for what? How did it get here?\" Write three columns: we see it, we were told, we guess. Ask somebody who may know more. If nobody knows, make up a story for it and write \"made up\" above it.",
+   "watch": [
+    {
+     "see": "Keeps seeing and guessing apart.",
+     "means": "Your child is thinking like a historian.",
+     "next": "Ask, \"How could we make a guess more certain?\""
+    },
+    {
+     "see": "Goes straight to a story.",
+     "means": "That is good fun.",
+     "next": "Ask, \"Which part of it can you see on the thing?\""
+    },
+    {
+     "see": "Says it is only an old pan, or another plain thing.",
+     "means": "Ordinary things may seem to have no story.",
+     "next": "Ask, \"What would be missing in this home without it?\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Check the thing for sharp edges and small parts."
+  },
+  "a-picture-of-who-belongs": {
+   "title": "Who belongs",
+   "materials": "Paper, pencils, and if you like scissors and paste.",
+   "setup": "Your picture will have this shape: {shape}.",
+   "say": "\"Make a picture of a family. It can be yours, a part of yours, one from a book or one you think up. You need not tell me which.\" Your child puts in whom they want, in any order, with words if they like. Places may stay empty, new ones can be added, and one person can be in two pictures. You make one too. If your child wants to tell, listen. Ask nothing about who is missing. Nobody marks it.",
+   "watch": [
+    {
+     "see": "Makes up a family, or takes one from a book.",
+     "means": "That is as good as any other.",
+     "next": "If your child likes, ask for one story about them."
+    },
+    {
+     "see": "Puts in a foster parent, a friend, a pet or somebody who has died.",
+     "means": "They belong for your child.",
+     "next": "Say, \"I see they have a place here.\""
+    },
+    {
+     "see": "Leaves somebody out, or leaves an empty place.",
+     "means": "It can mean nothing at all, or something your child does not want to say.",
+     "next": "Do not ask. Say, \"I am here if you want to tell me about it.\""
+    },
+    {
+     "see": "Is sad, or does not want to.",
+     "means": "It may be close to home.",
+     "next": "Stop and do something nice together. Nobody has to make one."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Show the picture to others only if your child wants. Use blunt scissors, sitting down."
+  }
+ },
+ "lines": {
+  "rosa": "Rosa, a made-up person, was born in 1950. What can Rosa tell from her own memory? Tap one. Then tap the check mark.",
+  "rosa.o": "She was old enough then, and it was part of her life.",
+  "rosa.h": "She was not born yet, or she was a baby. She knows it from others, from photos or papers.",
+  "rosa.r1": "She was there, but nobody remembers being born.",
+  "rosa.r2": "She said it, but hardly anybody remembers being that small.",
+  "fam.photo": "What does it tell? Tap one. Then tap the check mark.",
+  "fam.photo.why": "The words give a name, a year and a day. The rest you would have to ask.",
+  "fam.trip": "What is fair to say? Tap one. Then tap the check mark.",
+  "fam.trip.why": "Both told it as they remembered. The ticket helps with the number, and the stories with what it was like.",
+  "fam.recipe": "What does this show? Tap one. Then tap the check mark.",
+  "fam.recipe.why": "Things that are handed on change a little with each person.",
+  "fam.ines": "Which stories belong to Ines's history? Tap one. Then tap the check mark.",
+  "fam.ines.why": "A person can belong to more than one family, and Ines decides what to tell.",
+  "fam.gap": "What can Paul write? Tap one. Then tap the check mark.",
+  "fam.gap.why": "Many families have such gaps. An honest gap is better than a made-up name.",
+  "fam.bikes": "Is that history? Tap one. Then tap the check mark.",
+  "fam.bikes.why": "Without such stories we would not know how most people lived.",
+  "fam.lee": "Can Mr. Lee be in their family story? Tap one. Then tap the check mark.",
+  "fam.lee.why": "Families say for themselves who belongs.",
+  "fam.cousins": "How many generations are the cousins? Tap one. Then tap the check mark.",
+  "fam.cousins.why": "Cousins stand on the same step. Their parents are one step up, their grandparents two.",
+  "fam.letter": "What is a good next step? Tap one. Then tap the check mark.",
+  "fam.letter.why": "Libraries, teachers and clubs can help.",
+  "fam.king": "Is it certain? Tap one. Then tap the check mark.",
+  "fam.king.why": "A story alone may be true or may have grown. Write down who told it, and look for a second source."
+ }
+}

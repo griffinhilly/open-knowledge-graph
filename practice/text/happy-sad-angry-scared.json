@@ -1,0 +1,176 @@
+{
+ "title": "Happy, sad, angry and scared",
+ "intro": "Everyone has these four common feelings, grown-ups too. Your child is learning them, and that a feeling can tell something about what is happening. No feeling is bad to have, though what a person does with it can help or hurt. Feelings can come in pairs, and two people can feel differently about one thing.",
+ "errors": {},
+ "tasks": {
+  "what-might-mo-feel": {
+   "title": "How might Mo feel",
+   "materials": "A soft toy, or two of your fingers with faces drawn on them.",
+   "setup": "Tell your child, \"This is Mo.\" Act out what happens: {event}. Keep your own face plain.",
+   "say": "\"How might Mo feel?\" Then ask, \"Could Mo feel something else too?\" For you to know: words that fit are {fits}. Other words can fit too, if your child has a reason.",
+   "watch": [
+    {
+     "see": "Gives a word that fits.",
+     "means": "Your child is linking what happened to a feeling.",
+     "next": "Ask what in the story made your child think so."
+    },
+    {
+     "see": "Says good or bad.",
+     "means": "It is a fair start. Many feelings begin as just good or bad.",
+     "next": "Offer one closer word, such as {closer}, and use it again today."
+    },
+    {
+     "see": "Uses the same word for every story.",
+     "means": "Your child may have one word for many feelings.",
+     "next": "Act out two very different stories, one after the other."
+    },
+    {
+     "see": "Says how your child would feel.",
+     "means": "Your child is thinking from their own side.",
+     "next": "Say, \"You would feel that. What about Mo?\""
+    },
+    {
+     "see": "Says nothing.",
+     "means": "Your child may be shy, or may want to see it again.",
+     "next": "Act it out again and let your child move Mo."
+    },
+    {
+     "see": "Gives a word that does not seem to fit.",
+     "means": "Your child may have a reason you have not heard.",
+     "next": "Ask, \"What makes Mo feel that?\""
+    }
+   ]
+  },
+  "feeling-first": {
+   "title": "What happened to Pip",
+   "materials": "A spoon, a stick or a toy to be Pip.",
+   "setup": "Say, \"Pip is {where}. Pip feels {feeling}.\"",
+   "say": "\"What might have happened to Pip? Show me.\" Your child may move Pip or tell you.",
+   "watch": [
+    {
+     "see": "Makes up something that could make Pip feel {feeling}.",
+     "means": "Your child is linking a feeling to a cause.",
+     "next": "Ask, \"What could Pip do next?\""
+    },
+    {
+     "see": "Makes up something that does not seem to fit.",
+     "means": "There may be a reason you have not heard yet.",
+     "next": "Ask, \"How did that make Pip feel {feeling}?\""
+    },
+    {
+     "see": "Acts out the feeling but gives no cause.",
+     "means": "Your child knows how a person who is {feeling} can look or sound.",
+     "next": "Ask, \"And what happened just before?\""
+    },
+    {
+     "see": "Has no idea.",
+     "means": "Starting from nothing is hard.",
+     "next": "Offer a beginning: \"Pip was holding something, and then...\""
+    }
+   ]
+  },
+  "two-friends": {
+   "title": "Two friends, two feelings",
+   "materials": "Two toys, or a sock on each of your hands.",
+   "setup": "Say, \"These are Mo and Lulu.\" Act out what happens: {event}. Then show that Mo {one}. Lulu {two}.",
+   "say": "\"How might Mo feel? How might Lulu feel? What tells you?\" There is no single right answer. A clue from the story is what counts.",
+   "watch": [
+    {
+     "see": "Gives each a feeling and points to what they did.",
+     "means": "Your child is using clues and accepts that two friends can feel differently.",
+     "next": "Ask, \"How could we find out for sure?\" One answer is to ask them."
+    },
+    {
+     "see": "Gives both the same feeling.",
+     "means": "Your child may be thinking of their own feeling about it.",
+     "next": "Act out only what Lulu did, then ask again."
+    },
+    {
+     "see": "Says one of them is wrong or silly.",
+     "means": "Your child may expect everyone to feel the same.",
+     "next": "Say, \"Both are fine. Same thing, different feelings.\""
+    },
+    {
+     "see": "Mixes up who did what.",
+     "means": "It is a lot to hold in mind.",
+     "next": "Let your child hold one toy and act that one."
+    }
+   ],
+   "values": {
+    "sits down and shouts no": "sits down and shouts \"no\"",
+    "a friend comes by with a calm dog on a leash, and the friend says petting is ok": "a friend comes by with a calm dog on a leash, and says petting is okay"
+   },
+   "safety": "In the dog story, say that we ask the owner and our own grown-up before touching any dog."
+  },
+  "keep-the-feeling": {
+   "title": "Keep the feeling, change it",
+   "materials": "A toy to be Pip, and other toys for the story.",
+   "setup": "Act this out gently: Pip feels {feel}, and {act}.",
+   "say": "\"It is okay to feel {feel}. What else could Pip do? Show me.\" You mean what Pip could do instead while feeling {feel}.",
+   "watch": [
+    {
+     "see": "Shows another thing Pip could do.",
+     "means": "Your child is keeping the feeling and changing what Pip does.",
+     "next": "Act it out with the new ending."
+    },
+    {
+     "see": "Says Pip must not be {feel}.",
+     "means": "Some feelings may seem not allowed.",
+     "next": "Say, \"Pip can be {feel}. It is what Pip does that has to change.\""
+    },
+    {
+     "see": "Says Pip is bad.",
+     "means": "Your child may be mixing up what Pip did with who Pip is.",
+     "next": "Say, \"{harm}. Pip is not bad, and can try another way.\""
+    },
+    {
+     "see": "Copies what Pip did.",
+     "means": "Your child is trying it out in play.",
+     "next": "Use the toys to show a safe way, and invite your child to join."
+    }
+   ],
+   "values": {
+    "shouts go away at a friend who wants to help": "shouts \"go away\" at a friend who wants to help",
+    "the cup could break or hit someone": "The cup could break or hit someone",
+    "pushing can hurt a friend": "Pushing can hurt a friend",
+    "the cat got a fright and could be hurt": "The cat got a fright and could be hurt",
+    "shouting go away can hurt a friend's feelings": "Shouting 'go away' can hurt a friend's feelings"
+   },
+   "safety": "Throw nothing real that can break or hurt. Use a paper cup, or only pretend."
+  },
+  "any-word": {
+   "title": "A word about today",
+   "materials": "Nothing but a calm moment.",
+   "setup": "Be close together {time}.",
+   "say": "Name one small, true feeling of yours from today and say why. Then ask, \"How about you?\" Any word, two words or none are all fine.",
+   "watch": [
+    {
+     "see": "Names a feeling.",
+     "means": "Your child wants to share it.",
+     "next": "Say it back without correcting it."
+    },
+    {
+     "see": "Names two feelings that seem opposite.",
+     "means": "Feelings can mix.",
+     "next": "Say, \"Both at once. That happens.\""
+    },
+    {
+     "see": "Says nothing, or talks of something else.",
+     "means": "That is fine.",
+     "next": "Share yours again another day."
+    },
+    {
+     "see": "Feelings seem to get in the way of play, sleep or eating most days.",
+     "means": "It is worth a word with someone who knows children's health.",
+     "next": "Talk to your child's doctor."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Keep this as a relaxed talk with no testing and no score. Stop when your child wants to."
+  }
+ }
+}

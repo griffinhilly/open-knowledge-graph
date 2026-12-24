@@ -1,0 +1,614 @@
+{
+ "topic": "oral-history-interviewing-grandparents",
+ "understand": {
+  "what": "oral history is what people tell about times they lived through, asked for and written down or recorded",
+  "who": "any older person can be asked: a relative, a neighbor, a teacher, somebody in a care home; not everybody has grandparents, and nobody has to explain why",
+  "open": "open questions bring stories; short ones give a date or a name; a good interview uses both; the best next question comes out of the last answer",
+  "right": "the story belongs to the person who tells it: ask before you record or pass it on; they may skip, stop or change their mind",
+  "hurt": "some memories hurt: do not push; stop, say thank you",
+  "check": "a memory can be wrong in a date and right about how it felt; a paper or a second person helps",
+  "long": "peoples have kept their history by telling it for thousands of years; Klamath people tell how a mountain fell in and a lake filled the hole, and scientists found that it happened about 7,700 years ago"
+ },
+ "can": {
+  "open": {
+   "claim": "recognize",
+   "does": "tells questions that open a story from questions that get a word or two"
+  },
+  "react": {
+   "claim": "recognize",
+   "does": "chooses what to do next in an interview: follow up, respect, check"
+  },
+  "steps": {
+   "claim": "recognize",
+   "does": "puts the steps of an interview in order"
+  },
+  "listen": {
+   "claim": "produce",
+   "does": "listens and asks one question that grows out of the answer"
+  },
+  "real": {
+   "claim": "transfer",
+   "does": "interviews an older person and thanks them"
+  },
+  "check": {
+   "claim": "explain",
+   "does": "checks one thing from a memory in another source"
+  }
+ },
+ "errors": {
+  "wants-a-story-gets-a-word": {
+   "looks": "takes a short question for an open one",
+   "suggests": "it starts with what or who",
+   "next": "try it out: could one word answer it?"
+  },
+  "open-looks-short": {
+   "looks": "takes an open question for a short one",
+   "suggests": "it may begin with can you or do you",
+   "next": "try it out: would you answer this with yes only?"
+  },
+  "next-on-the-list": {
+   "looks": "goes on with the list, whatever was said",
+   "suggests": "the list feels safe",
+   "next": "ask: what did the person just say that you would like to know more about?"
+  },
+  "pushes": {
+   "looks": "presses for more when the person does not want to",
+   "suggests": "curious, or afraid of an empty page",
+   "next": "say: their story, their choice"
+  },
+  "puts-words-in": {
+   "looks": "asks so that the answer is already in the question",
+   "suggests": "wants to help",
+   "next": "ask: which answer does this question hope for?"
+  },
+  "memory-is-proof": {
+   "looks": "takes every detail for certain",
+   "suggests": "an eyewitness sounds sure",
+   "next": "ask: how could we check the year?"
+  },
+  "memory-is-worthless": {
+   "looks": "throws the story out because of one mistake",
+   "suggests": "one slip seems to spoil all",
+   "next": "ask: what can this person know that no paper tells?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "starts-at-the-end": {
+   "looks": "gives the order back to front",
+   "suggests": "may have mixed up which end to start from",
+   "next": "read the question again: what comes first?"
+  },
+  "swaps-two-steps": {
+   "looks": "has the three in a mixed order",
+   "suggests": "may not have compared each pair, or may be guessing",
+   "next": "take two at a time and ask: which of these comes first?"
+  },
+  "only-a-grandparent": {
+   "looks": "thinks that only a grandparent will do",
+   "suggests": "the page has grandparents in its name",
+   "next": "say: think of a neighbor, a teacher, somebody at the library; nobody has to say why"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-word-or-a-story",
+   "can": "open",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "open",
+    "groups": {
+     "o": "a story",
+     "s": "a word or two"
+    },
+    "items": [
+     {
+      "t": "What was a school day like for you?",
+      "g": "o",
+      "e": {
+       "s": "open-looks-short"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Can you tell me about the street where you grew up?",
+      "g": "o",
+      "e": {
+       "s": "open-looks-short"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "What was recess like?",
+      "g": "o",
+      "e": {
+       "s": "open-looks-short"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "How did you and your friends spend the summer?",
+      "g": "o",
+      "e": {
+       "s": "open-looks-short"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "What happened on your street when it snowed a lot?",
+      "g": "o",
+      "e": {
+       "s": "open-looks-short"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Do you remember a teacher you liked? What was special about them?",
+      "g": "o",
+      "e": {
+       "s": "open-looks-short"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "How did people in your street help each other?",
+      "g": "o",
+      "e": {
+       "s": "open-looks-short"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "What did a birthday look like when you were eight?",
+      "g": "o",
+      "e": {
+       "s": "open-looks-short"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "How did you make friends?",
+      "g": "o",
+      "e": {
+       "s": "open-looks-short"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "What do you miss, and why?",
+      "g": "o",
+      "e": {
+       "s": "open-looks-short"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "What year were you born?",
+      "g": "s",
+      "e": {
+       "o": "wants-a-story-gets-a-word"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "What was the name of your school?",
+      "g": "s",
+      "e": {
+       "o": "wants-a-story-gets-a-word"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Did you like school?",
+      "g": "s",
+      "e": {
+       "o": "wants-a-story-gets-a-word"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "How many people lived in your house?",
+      "g": "s",
+      "e": {
+       "o": "wants-a-story-gets-a-word"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Who sat next to you in class when you were in third grade?",
+      "g": "s",
+      "e": {
+       "o": "wants-a-story-gets-a-word"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "How old were you when you got your first bike?",
+      "g": "s",
+      "e": {
+       "o": "wants-a-story-gets-a-word"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Was it cold in your room in winter when the stove was out?",
+      "g": "s",
+      "e": {
+       "o": "wants-a-story-gets-a-word"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Can you tell me what your favorite color was as a child?",
+      "g": "s",
+      "e": {
+       "o": "wants-a-story-gets-a-word"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "How far was it to the store?",
+      "g": "s",
+      "e": {
+       "o": "wants-a-story-gets-a-word"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Where were you born?",
+      "g": "s",
+      "e": {
+       "o": "wants-a-story-gets-a-word"
+      },
+      "w": "r20"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-do-you-do-now",
+   "can": "react",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "oral",
+    "items": [
+     {
+      "id": "dog",
+      "show": "Mr. Diaz says: “We had no phone, but we had a dog that carried notes.” The next question on your list is about food.",
+      "a": "Ask how the dog did that.",
+      "no": {
+       "Ask the question about food.": "next-on-the-list",
+       "Say that dogs cannot carry notes.": "memory-is-worthless"
+      }
+     },
+     {
+      "id": "night",
+      "show": "Mrs. Khan says quietly: “We had to leave at night.” Then she looks out of the window.",
+      "a": "Would you like to tell more, or stop here?",
+      "no": {
+       "Why did you not simply stay at home?": "pushes",
+       "Next question: what games did you play back then?": "next-on-the-list"
+      }
+     },
+     {
+      "id": "record",
+      "show": "You would like to record what Mr. Bell says.",
+      "a": "Ask him whether he agrees.",
+      "no": {
+       "Hide the phone, so he talks freely.": "pushes",
+       "Just start recording.": "pushes"
+      }
+     },
+     {
+      "id": "lead",
+      "show": "You want to know how Ann felt on her first day at work.",
+      "a": "How was that day for you?",
+      "no": {
+       "You were very scared that day, right?": "puts-words-in",
+       "It was your best day ever, right?": "puts-words-in"
+      }
+     },
+     {
+      "id": "year",
+      "show": "Uncle Ray says the big snow was in 1977. The newspaper with the photo is from January 1978.",
+      "a": "the paper’s date, and what Uncle Ray remembers",
+      "no": {
+       "1977, for he was there himself": "memory-is-proof",
+       "nothing, for he got it wrong": "memory-is-worthless"
+      }
+     },
+     {
+      "id": "sis",
+      "show": "Two sisters tell about the same fire. One remembers the noise. The other remembers the smell.",
+      "a": "Both of them can be right.",
+      "no": {
+       "One of them lies.": "memory-is-worthless",
+       "The older one surely knows better.": "memory-is-proof"
+      }
+     },
+     {
+      "id": "no",
+      "show": "Mr. Lund says: “I do not want to talk about my brother.”",
+      "a": "Leave it and ask something else.",
+      "no": {
+       "Ask his wife about the brother.": "pushes",
+       "Tell him it is for school.": "pushes"
+      }
+     },
+     {
+      "id": "grand",
+      "show": "Your task is to interview an older person. Sam has no grandparents.",
+      "a": "Ask a neighbor or a teacher.",
+      "no": {
+       "Say that he cannot do the task this time.": "only-a-grandparent",
+       "Make up a grandfather.": "only-a-grandparent"
+      }
+     },
+     {
+      "id": "lake",
+      "show": "Klamath people tell how a mountain fell in and a lake filled the hole. Scientists found out that it did fall in, about 7,700 years ago.",
+      "a": "Told stories can hold true history.",
+      "no": {
+       "Stories cannot last without writing.": "memory-is-worthless",
+       "Each word of it can be proved.": "memory-is-proof"
+      }
+     },
+     {
+      "id": "after",
+      "show": "The interview is over. Mrs. Ito told you a funny story about her boss. A friend of yours wants to put it online.",
+      "a": "Ask Mrs. Ito first.",
+      "no": {
+       "Do it, for it is funny.": "pushes",
+       "Do it without her name.": "pushes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "steps-of-an-interview",
+   "can": "steps",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "stepOrder",
+   "items": 9,
+   "params": {
+    "lines": [
+     {
+      "id": "plan",
+      "steps": [
+       "ask the person whether they would like to do it",
+       "write a list of questions for this person",
+       "sit down together and listen",
+       "say thank you at the door",
+       "show them the page you made from it"
+      ]
+     },
+     {
+      "id": "rec",
+      "steps": [
+       "ask whether you may record",
+       "make a short test recording",
+       "record the talk",
+       "listen to the recording at home",
+       "write out the best part"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "grow-the-question",
+   "can": "listen",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "about": [
+      "a time you got lost in a building",
+      "the best sandwich you ever ate",
+      "something you made that did not work",
+      "a very loud day",
+      "an animal you once met"
+     ]
+    }
+   },
+   "materials": "none, or paper for a list",
+   "setup": "two people; each will be asked once | you go first as the one who answers | the subject: {about}",
+   "ask": "child asks one opening question about it | you answer in three or four sentences, with one odd detail in it | child may now ask only something that grows out of your answer | do this three times | then swap: you ask, child answers what they like; pass is allowed | ask: which question brought out the most? what did you want to know and did not ask?",
+   "watch": [
+    {
+     "see": "picks up the odd detail",
+     "means": "listens well",
+     "next": "say: I would not have told that if you had not asked"
+    },
+    {
+     "see": "goes on to a new subject each time",
+     "means": "is thinking of the next question while you talk",
+     "next": "say: first repeat one word I said, then ask about it"
+    },
+    {
+     "see": "asks yes or no questions",
+     "means": "the easiest kind",
+     "next": "ask: how could you ask so that I have to tell something?"
+    },
+    {
+     "see": "says pass",
+     "means": "their right",
+     "next": "go on with another subject"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "light subjects only; nobody has to tell anything private"
+  },
+  {
+   "id": "interview-someone-older",
+   "can": "real",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "about": [
+      "games and free time",
+      "getting to school or work",
+      "what people did in the evening",
+      "what was new and exciting then",
+      "rules at school"
+     ]
+    }
+   },
+   "materials": "paper and pencil | if the person agrees, something that records",
+   "setup": "choose an older person you both know: a relative, a neighbor, a teacher, somebody from your club or place of worship; it need not be family | you ask first whether they would like to | you are there the whole time, or on the phone with child | the subject: {about}",
+   "ask": "child writes five questions, four of them open | begins with: may I write this down? you can skip any question | asks, waits, lets the person finish, asks one thing more | also asks: about which year was that, and where? | says thank you | writes half a page and shows or reads it to the person: is it right so? may I show it to others?",
+   "watch": [
+    {
+     "see": "waits through a silence",
+     "means": "good; stories often come after it",
+     "next": "tell child that you noticed"
+    },
+    {
+     "see": "the person gets sad or tired",
+     "means": "happens",
+     "next": "stop, say thank you, have a drink together; the interview may be over"
+    },
+    {
+     "see": "the person says things about a group of people that hurt",
+     "means": "some do",
+     "next": "afterward say: that was not fair, and this is why"
+    },
+    {
+     "see": "child finds out that it was not so different",
+     "means": "a finding too",
+     "next": "write it down"
+    }
+   ],
+   "safety": "only people you know, with you there; no visits alone, no strangers | nothing goes online"
+  },
+  {
+   "id": "check-a-memory",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "kind": [
+      "what the weather did on a certain day",
+      "what something cost",
+      "when a building, a road or a shop opened",
+      "which song or film was new then"
+     ]
+    }
+   },
+   "materials": "your notes from an interview, or your own memory of something at least ten years old | a library or a computer you use together",
+   "setup": "choose one thing from it that somebody else must have known too: {kind}",
+   "ask": "child says first: how sure are we, from one to five? | where could it stand: newspaper, photo, calendar, map, second person? | look together | then write: remembered, found, still open | ask: does a wrong year make the story worthless? what do we have from the story that no paper tells?",
+   "watch": [
+    {
+     "see": "finds that the memory was a little wrong",
+     "means": "the usual result",
+     "next": "say: memories slide; ask: which part was right?"
+    },
+    {
+     "see": "finds nothing",
+     "means": "many things were never written down",
+     "next": "write: only told; that is worth keeping too"
+    },
+    {
+     "see": "wants to tell the person: you were wrong",
+     "means": "pleased with the find",
+     "next": "ask: how could we say it kindly, as something we found?"
+    },
+    {
+     "see": "finds that it was right",
+     "means": "nice",
+     "next": "ask: are we now sure about the rest as well?"
+    }
+   ],
+   "safety": "you use the internet together | something small and light, nothing painful"
+  }
+ ],
+ "left_out": {
+  "your own family": "family-history-and-stories has it; here any older person will do",
+  "war and flight as a set subject": "only the person who tells may choose it",
+  "recording for the internet": "private"
+ },
+ "sources": [
+  "https://oralhistory.org/about/do-oral-history/",
+  "https://storycorps.org/participate/great-questions/",
+  "https://en.wikipedia.org/wiki/Mount_Mazama"
+ ],
+ "lines": {
+  "open": "what does this question ask for?",
+  "open.r1": "one word cannot answer it",
+  "open.r2": "it could be answered with yes, but it asks for a story",
+  "open.r3": "like asks for a picture in words",
+  "open.r4": "there is much to tell",
+  "open.r5": "it asks what happened, so a story follows",
+  "open.r6": "the second part opens it up",
+  "open.r7": "it asks how, and that needs examples",
+  "open.r8": "it asks for a picture in words",
+  "open.r9": "it asks how, and that needs a story",
+  "open.r10": "the why brings out the story",
+  "open.r11": "a number answers it",
+  "open.r12": "a name answers it",
+  "open.r13": "yes or no answers it",
+  "open.r14": "a number answers it",
+  "open.r15": "a name answers it",
+  "open.r16": "a number answers it",
+  "open.r17": "yes or no answers it",
+  "open.r18": "one word answers it",
+  "open.r19": "a distance answers it",
+  "open.r20": "a place answers it",
+  "oral.dog": "what do you do?",
+  "oral.dog.why": "the best question grows out of the answer; the list can wait",
+  "oral.night": "what is kind to say?",
+  "oral.night.why": "she decides how far to go; both answers are fine",
+  "oral.record": "what comes first?",
+  "oral.record.why": "it is his voice and his story",
+  "oral.lead": "which question is best?",
+  "oral.lead.why": "the other two already tell her what to answer",
+  "oral.year": "what do you write?",
+  "oral.year.why": "the paper is better for the date, and he is better for how it was",
+  "oral.sis": "what is right?",
+  "oral.sis.why": "each noticed something else",
+  "oral.no": "what do you do?",
+  "oral.no.why": "he does not have to say why",
+  "oral.grand": "what can Sam do?",
+  "oral.grand.why": "oral history is about people who remember, not about relatives",
+  "oral.lake": "what does this show?",
+  "oral.lake.why": "it is Crater Lake in Oregon; the story also tells of spirits, which matter to the Klamath in another way",
+  "oral.after": "what do you do?",
+  "oral.after.why": "she told it to you, not to everybody",
+  "plan": "an interview: put the steps in order, from first to last",
+  "plan.why": "without a yes there is no interview; questions are ready before you sit down; the page is made from what you heard",
+  "rec": "recording a talk: put the steps in order, from first to last",
+  "rec.why": "a test shows whether it works before the talk begins; you can only write out what you have heard"
+ }
+}

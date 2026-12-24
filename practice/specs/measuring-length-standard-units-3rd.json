@@ -1,0 +1,622 @@
+{
+ "topic": "measuring-length-standard-units-3rd",
+ "understand": {
+  "ends": "length is the distance between the two ends, wherever the thing lies on the ruler",
+  "nearest": "to the nearest inch means: the closest whole inch; the true length may be up to half an inch more or less",
+  "many": "things of different length can have the same length to the nearest inch",
+  "unit": "choose a unit that keeps the number easy to handle"
+ },
+ "can": {
+  "broken": {
+   "claim": "produce",
+   "does": "measures from any mark"
+  },
+  "near": {
+   "claim": "produce",
+   "does": "gives the length to the nearest inch when the end lies between marks"
+  },
+  "unit": {
+   "claim": "recognize",
+   "does": "tells inches, feet and miles by the size of the thing"
+  },
+  "range": {
+   "claim": "explain",
+   "does": "shows which lengths all count as 6 inches"
+  },
+  "differ": {
+   "claim": "explain",
+   "does": "says why two careful people get different numbers"
+  }
+ },
+ "errors": {
+  "reads-only-the-end": {
+   "looks": "gives the number at the far end",
+   "suggests": "may forget where the strip starts",
+   "next": "ask: where does it start? how many inches lie before that?"
+  },
+  "counts-the-marks": {
+   "looks": "one inch too many",
+   "suggests": "may count the marks and not the spaces between them",
+   "next": "hop from mark to mark and count the hops"
+  },
+  "one-off": {
+   "looks": "one inch too few",
+   "suggests": "may lose count on the way",
+   "next": "count the spaces again, a finger on each"
+  },
+  "one-inch-off": {
+   "looks": "one or two inches too many or too few",
+   "suggests": "may lose count of the inches, or count marks and not the spaces between",
+   "next": "hop from mark to mark and count the hops"
+  },
+  "takes-the-farther-mark": {
+   "looks": "takes the mark on the other side",
+   "suggests": "may always go up, always go down, or not compare",
+   "next": "ask: which mark is nearer? draw the end between the two marks"
+  },
+  "mixes-up-the-units": {
+   "looks": "picks a unit that is far too large or too small",
+   "suggests": "may go by the number alone",
+   "next": "show an inch, then a foot, with your hands; is the thing longer than that many?"
+  }
+ },
+ "lines": {
+  "near": "the strip lies on a ruler with inches; how long is it, to the nearest inch?",
+  "near.s0m6": "how long is it, to the nearest inch?",
+  "near.s0m6.why": "the nearest mark is 6; it starts at 0, so 6 inches; a little more than that in truth",
+  "near.s0m9": "how long is it, to the nearest inch?",
+  "near.s0m9.why": "the nearest mark is 9; it starts at 0, so 9 inches; a little less than that in truth",
+  "near.s2m8": "how long is it, to the nearest inch?",
+  "near.s2m8.why": "the nearest mark is 8; from 2 to 8 it is 8 − 2 = 6 inches; a little more than that in truth",
+  "near.s1m6": "how long is it, to the nearest inch?",
+  "near.s1m6.why": "the nearest mark is 6; from 1 to 6 it is 6 − 1 = 5 inches; a little less than that in truth",
+  "near.s3m10": "how long is it, to the nearest inch?",
+  "near.s3m10.why": "the nearest mark is 10; from 3 to 10 it is 10 − 3 = 7 inches; a little more than that in truth",
+  "near.s1m9": "how long is it, to the nearest inch?",
+  "near.s1m9.why": "the nearest mark is 9; from 1 to 9 it is 9 − 1 = 8 inches; a little more than that in truth",
+  "near.s4m9": "how long is it, to the nearest inch?",
+  "near.s4m9.why": "the nearest mark is 9; from 4 to 9 it is 9 − 4 = 5 inches; a little less than that in truth",
+  "near.s0m4": "how long is it, to the nearest inch?",
+  "near.s0m4.why": "the nearest mark is 4; it starts at 0, so 4 inches; a little more than that in truth",
+  "near.s2m11": "how long is it, to the nearest inch?",
+  "near.s2m11.why": "the nearest mark is 11; from 2 to 11 it is 11 − 2 = 9 inches; a little less than that in truth",
+  "near.s5m9": "how long is it, to the nearest inch?",
+  "near.s5m9.why": "the nearest mark is 9; from 5 to 9 it is 9 − 5 = 4 inches; a little more than that in truth",
+  "near.s3m7": "how long is it, to the nearest inch?",
+  "near.s3m7.why": "the nearest mark is 7; from 3 to 7 it is 7 − 3 = 4 inches; a little less than that in truth",
+  "near.s0m11": "how long is it, to the nearest inch?",
+  "near.s0m11.why": "the nearest mark is 11; it starts at 0, so 11 inches; a little less than that in truth",
+  "near.s1m4": "how long is it, to the nearest inch?",
+  "near.s1m4.why": "the nearest mark is 4; from 1 to 4 it is 4 − 1 = 3 inches; a little more than that in truth",
+  "near.s6m10": "how long is it, to the nearest inch?",
+  "near.s6m10.why": "the nearest mark is 10; from 6 to 10 it is 10 − 6 = 4 inches; a little less than that in truth",
+  "near.s2m6": "how long is it, to the nearest inch?",
+  "near.s2m6.why": "the nearest mark is 6; from 2 to 6 it is 6 − 2 = 4 inches; a little more than that in truth",
+  "near.s4m11": "how long is it, to the nearest inch?",
+  "near.s4m11.why": "the nearest mark is 11; from 4 to 11 it is 11 − 4 = 7 inches; a little more than that in truth",
+  "near.s0m7": "how long is it, to the nearest inch?",
+  "near.s0m7.why": "the nearest mark is 7; it starts at 0, so 7 inches; a little more than that in truth",
+  "near.s5m12": "how long is it, to the nearest inch?",
+  "near.s5m12.why": "the nearest mark is 12; from 5 to 12 it is 12 − 5 = 7 inches; a little less than that in truth",
+  "unit": "the number fits, the unit is missing; which one is it?",
+  "unit.in": "it is short enough to lie on a table; an inch is about as wide as a grown-up’s thumb",
+  "unit.ft": "it is as large as things in a room, on a street or in a zoo; a foot is as long as a school ruler of 12 inches",
+  "unit.mi": "it is a long way to go; a mile is about 20 minutes of walking"
+ },
+ "tasks": [
+  {
+   "id": "start-anywhere",
+   "can": "broken",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "ruler",
+   "params": {
+    "long": [
+     3,
+     9
+    ],
+    "start": [
+     1,
+     5
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "between-two-marks",
+   "can": "near",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "near",
+    "items": [
+     {
+      "id": "s0m6",
+      "show": "The strip starts at the 0. It ends a little past the 6.",
+      "a": "6",
+      "no": {
+       "4": "one-inch-off",
+       "5": "one-inch-off"
+      }
+     },
+     {
+      "id": "s0m9",
+      "show": "The strip starts at the 0. It ends a little before the 9.",
+      "a": "9",
+      "no": {
+       "8": "takes-the-farther-mark",
+       "10": "one-inch-off"
+      }
+     },
+     {
+      "id": "s2m8",
+      "show": "The strip starts at the 2. It ends a little past the 8.",
+      "a": "6",
+      "no": {
+       "7": "takes-the-farther-mark",
+       "8": "reads-only-the-end"
+      }
+     },
+     {
+      "id": "s1m6",
+      "show": "The strip starts at the 1. It ends a little before the 6.",
+      "a": "5",
+      "no": {
+       "3": "one-inch-off",
+       "4": "takes-the-farther-mark"
+      }
+     },
+     {
+      "id": "s3m10",
+      "show": "The strip starts at the 3. It ends a little past the 10.",
+      "a": "7",
+      "no": {
+       "6": "one-inch-off",
+       "8": "takes-the-farther-mark"
+      }
+     },
+     {
+      "id": "s1m9",
+      "show": "The strip starts at the 1. It ends a little past the 9.",
+      "a": "8",
+      "no": {
+       "9": "reads-only-the-end",
+       "10": "one-inch-off"
+      }
+     },
+     {
+      "id": "s4m9",
+      "show": "The strip starts at the 4. It ends a little before the 9.",
+      "a": "5",
+      "no": {
+       "3": "one-inch-off",
+       "4": "takes-the-farther-mark"
+      }
+     },
+     {
+      "id": "s0m4",
+      "show": "The strip starts at the 0. It ends a little past the 4.",
+      "a": "4",
+      "no": {
+       "3": "one-inch-off",
+       "5": "takes-the-farther-mark"
+      }
+     },
+     {
+      "id": "s2m11",
+      "show": "The strip starts at the 2. It ends a little before the 11.",
+      "a": "9",
+      "no": {
+       "10": "one-inch-off",
+       "11": "reads-only-the-end"
+      }
+     },
+     {
+      "id": "s5m9",
+      "show": "The strip starts at the 5. It ends a little past the 9.",
+      "a": "4",
+      "no": {
+       "2": "one-inch-off",
+       "3": "one-inch-off"
+      }
+     },
+     {
+      "id": "s3m7",
+      "show": "The strip starts at the 3. It ends a little before the 7.",
+      "a": "4",
+      "no": {
+       "3": "takes-the-farther-mark",
+       "7": "reads-only-the-end"
+      }
+     },
+     {
+      "id": "s0m11",
+      "show": "The strip starts at the 0. It ends a little before the 11.",
+      "a": "11",
+      "no": {
+       "12": "one-inch-off",
+       "13": "one-inch-off"
+      }
+     },
+     {
+      "id": "s1m4",
+      "show": "The strip starts at the 1. It ends a little past the 4.",
+      "a": "3",
+      "no": {
+       "1": "one-inch-off",
+       "2": "one-inch-off"
+      }
+     },
+     {
+      "id": "s6m10",
+      "show": "The strip starts at the 6. It ends a little before the 10.",
+      "a": "4",
+      "no": {
+       "3": "takes-the-farther-mark",
+       "10": "reads-only-the-end"
+      }
+     },
+     {
+      "id": "s2m6",
+      "show": "The strip starts at the 2. It ends a little past the 6.",
+      "a": "4",
+      "no": {
+       "5": "takes-the-farther-mark",
+       "6": "reads-only-the-end"
+      }
+     },
+     {
+      "id": "s4m11",
+      "show": "The strip starts at the 4. It ends a little past the 11.",
+      "a": "7",
+      "no": {
+       "5": "one-inch-off",
+       "6": "one-inch-off"
+      }
+     },
+     {
+      "id": "s0m7",
+      "show": "The strip starts at the 0. It ends a little past the 7.",
+      "a": "7",
+      "no": {
+       "6": "one-inch-off",
+       "8": "takes-the-farther-mark"
+      }
+     },
+     {
+      "id": "s5m12",
+      "show": "The strip starts at the 5. It ends a little before the 12.",
+      "a": "7",
+      "no": {
+       "8": "one-inch-off",
+       "12": "reads-only-the-end"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "inches-feet-or-miles",
+   "can": "unit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "unit",
+    "groups": {
+     "in": "inches",
+     "ft": "feet",
+     "mi": "miles"
+    },
+    "items": [
+     {
+      "t": "A new pencil: 7 and a half",
+      "g": "in",
+      "e": {
+       "ft": "mixes-up-the-units",
+       "mi": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A dollar bill, long side: about 6",
+      "g": "in",
+      "e": {
+       "ft": "mixes-up-the-units",
+       "mi": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A dinner plate, across: about 10",
+      "g": "in",
+      "e": {
+       "ft": "mixes-up-the-units",
+       "mi": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A toothbrush: about 7",
+      "g": "in",
+      "e": {
+       "ft": "mixes-up-the-units",
+       "mi": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A sheet of printer paper, long side: 11",
+      "g": "in",
+      "e": {
+       "ft": "mixes-up-the-units",
+       "mi": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A new crayon: a little over 3 and a half",
+      "g": "in",
+      "e": {
+       "ft": "mixes-up-the-units",
+       "mi": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A banana: about 8",
+      "g": "in",
+      "e": {
+       "ft": "mixes-up-the-units",
+       "mi": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A room door, its height: about 7",
+      "g": "ft",
+      "e": {
+       "in": "mixes-up-the-units",
+       "mi": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A city bus: about 40",
+      "g": "ft",
+      "e": {
+       "in": "mixes-up-the-units",
+       "mi": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A bed: a little more than 6",
+      "g": "ft",
+      "e": {
+       "in": "mixes-up-the-units",
+       "mi": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A car: about 15",
+      "g": "ft",
+      "e": {
+       "in": "mixes-up-the-units",
+       "mi": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A giraffe, its height: about 16",
+      "g": "ft",
+      "e": {
+       "in": "mixes-up-the-units",
+       "mi": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A basketball hoop, its height: 10",
+      "g": "ft",
+      "e": {
+       "in": "mixes-up-the-units",
+       "mi": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A bedroom, wall to wall: about 11",
+      "g": "ft",
+      "e": {
+       "in": "mixes-up-the-units",
+       "mi": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A marathon race: about 26",
+      "g": "mi",
+      "e": {
+       "in": "mixes-up-the-units",
+       "ft": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A drive of one hour on a highway: about 60",
+      "g": "mi",
+      "e": {
+       "in": "mixes-up-the-units",
+       "ft": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A walk of 20 minutes: about 1",
+      "g": "mi",
+      "e": {
+       "in": "mixes-up-the-units",
+       "ft": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A flight across the United States: about 2,500",
+      "g": "mi",
+      "e": {
+       "in": "mixes-up-the-units",
+       "ft": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A bicycle ride of one hour: about 10",
+      "g": "mi",
+      "e": {
+       "in": "mixes-up-the-units",
+       "ft": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "How high a passenger jet flies: about 7",
+      "g": "mi",
+      "e": {
+       "in": "mixes-up-the-units",
+       "ft": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "From one town to the next: about 11",
+      "g": "mi",
+      "e": {
+       "in": "mixes-up-the-units",
+       "ft": "mixes-up-the-units"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "all-of-these-are-six",
+   "can": "range",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "6 inches",
+      "u": "inch",
+      "s": "a little over 5 and a half inches",
+      "l": "a little under 6 and a half inches",
+      "d": "almost 1 inch"
+     },
+     {
+      "n": "4 inches",
+      "u": "inch",
+      "s": "a little over 3 and a half inches",
+      "l": "a little under 4 and a half inches",
+      "d": "almost 1 inch"
+     },
+     {
+      "n": "10 centimeters",
+      "u": "centimeter",
+      "s": "a little over 9 and a half centimeters",
+      "l": "a little under 10 and a half centimeters",
+      "d": "almost 1 centimeter"
+     }
+    ]
+   },
+   "materials": "paper strips | a wooden or plastic ruler with that unit | blunt scissors | pencil",
+   "setup": "say: we measure to the nearest {u}",
+   "ask": "ask: can you cut two strips that both count as {n}, but are not equally long? | your child cuts and measures | then: what is the shortest one that still counts as {n}? the longest? | lay them side by side | ask: how much longer is one than the other? | answer: from {s} to {l}, so they can differ by {d} | what lies just halfway is a matter of agreement; many people go up",
+   "watch": [
+    {
+     "see": "says that all must be equally long",
+     "means": "may think that a measured number is exact",
+     "next": "ask: where does this strip really end?"
+    },
+    {
+     "see": "cuts strips on both sides of the mark",
+     "means": "may see what nearest means",
+     "next": "ask: how far may you go before it counts as the next number?"
+    },
+    {
+     "see": "goes past the halfway point",
+     "means": "may look only at the last number passed",
+     "next": "mark the halfway point between the two marks"
+    },
+    {
+     "see": "starts at the end of the ruler, not at the 0",
+     "means": "on many rulers the 0 lies a little further in",
+     "next": "ask: where does this ruler begin to count?"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down"
+  },
+  {
+   "id": "three-people-three-numbers",
+   "can": "differ",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "the long side of a table",
+      "w": "the ruler had to be moved, and the starts did not meet; or somebody measured a little slantwise"
+     },
+     {
+      "t": "the way from one corner of a rug to the opposite corner",
+      "w": "the line between the corners is not drawn, so people go a little to one side; a rug can be pulled or bunched"
+     },
+     {
+      "t": "a pillow, from side to side",
+      "w": "the pillow is soft; pressing it changes it, and its edge is round"
+     }
+    ]
+   },
+   "materials": "a wooden or plastic ruler or a paper tape | paper and pencil",
+   "setup": "choose: {t} | two or three people measure it, one after the other; nobody tells the number yet",
+   "ask": "each one writes the length to the nearest inch | then show the papers together | ask: are the numbers the same? why might they differ? who is right? | then agree on how to measure, and all do it again | ask: are they closer now? | a likely reason: {w} | small differences are normal",
+   "watch": [
+    {
+     "see": "says that somebody must be wrong",
+     "means": "may think that one exact number can always be found",
+     "next": "measure twice yourself: do you get the same?"
+    },
+    {
+     "see": "finds a reason in how it was measured",
+     "means": "may see that a rule for measuring helps",
+     "next": "ask: what should we all do in the same way?"
+    },
+    {
+     "see": "all numbers are the same",
+     "means": "that happens; the nearest inch hides small differences",
+     "next": "do it once more in centimeters"
+    },
+    {
+     "see": "leaves gaps or overlaps when moving the ruler",
+     "means": "a gap makes the number too small, an overlap too large",
+     "next": "mark the end of the ruler with paper tape before moving it"
+    }
+   ],
+   "safety": "only a wooden or plastic ruler or a paper tape, no metal tape measure | both feet stay on the floor, no climbing"
+  }
+ ],
+ "left_out": {
+  "measuring around bends; planning with lengths": "measurement-length-standard-units-3rd",
+  "inches against centimeters": "measuring-length-standard-units-2nd",
+  "halves and quarters of an inch": "line-plots-3rd"
+ },
+ "sources": [
+  "https://files.eric.ed.gov/fulltext/EJ1093323.pdf",
+  "https://en.wikipedia.org/wiki/United_States_one-dollar_bill",
+  "https://en.wikipedia.org/wiki/Bed_size",
+  "https://en.wikipedia.org/wiki/Transit_bus",
+  "https://en.wikipedia.org/wiki/Plate_(dishware)",
+  "https://en.wikipedia.org/wiki/Cruise_(aeronautics)",
+  "https://en.wikipedia.org/wiki/Toyota_Corolla_(E210)",
+  "https://en.wikipedia.org/wiki/Giraffe",
+  "https://en.wikipedia.org/wiki/Pencil"
+ ]
+}

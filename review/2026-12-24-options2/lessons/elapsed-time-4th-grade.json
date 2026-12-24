@@ -1,0 +1,17 @@
+{
+ "id": "elapsed-time-4th-grade",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"3:80 is not a real time — after 59 minutes a new hour begins, so the correct answer is 4:20 PM\"",
+   "new": "    - \"3:80 is not a real time; the movie ends at 4:20 PM\"",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"It provides a clean anchor point that keeps you working with real clock positions, preventing base-60 errors\"",
+   "new": "    - \"It gives an anchor point that helps you avoid base-60 errors\"",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

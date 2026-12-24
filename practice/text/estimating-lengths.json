@@ -1,0 +1,160 @@
+{
+ "title": "Estimating lengths",
+ "intro": "Your child is learning to estimate a length by comparing it with a length they know and counting how often that fits. An estimate is good when it is near enough for its use and your child can say how they got it.",
+ "errors": {
+  "mixes-too-big-and-too-small": {
+   "means": "Your child may know that something is wrong, but not which way it goes.",
+   "next": "Ask, \"Did I count a bit where nothing lies, or leave a bit out?\""
+  },
+  "adds-instead": {
+   "means": "Your child may be taking the numbers and adding them.",
+   "next": "Ask, \"What happens here?\" Act it out or draw it."
+  },
+  "one-place-off": {
+   "means": "Your child may slip while multiplying.",
+   "next": "Do the easy one first, 10 times the length. Ask, \"Does it fit as often as 10 times?\""
+  },
+  "rejects-a-fair-guess": {
+   "means": "Your child may expect the exact number, or may not know the thing well.",
+   "next": "Near enough is fine. Compare it with a length your child knows, such as a door of about 7 feet."
+  },
+  "does-not-see-it-is-too-large": {
+   "means": "Your child may not have a picture of the unit.",
+   "next": "Ask, \"How many of them would reach across this room?\""
+  },
+  "does-not-see-it-is-too-small": {
+   "means": "Your child may not have a picture of the unit.",
+   "next": "Show the length with your hands or on the floor."
+  },
+  "counts-one-too-many": {
+   "means": "Your child may start counting at the wrong place.",
+   "next": "Count aloud each time the known length is laid down."
+  },
+  "gives-how-many-times": {
+   "means": "Your child may stop after the first step.",
+   "next": "Ask, \"4 what? And how long is one of them?\""
+  }
+ },
+ "tasks": {
+  "can-that-be": {
+   "title": "Can that be?",
+   "about": "This checks whether your child can tell if a length makes sense."
+  },
+  "how-often-does-it-fit": {
+   "title": "How often it fits",
+   "about": "This checks whether your child can work from a known length to an unknown one."
+  },
+  "a-ruler-you-always-carry": {
+   "title": "A ruler you carry",
+   "materials": "You need a ruler or tape measure, {x}, and paper with three columns: thing, estimate, measured.",
+   "setup": "Your child first looks for something about {u} long, on their hand or arm or in the house, and checks it with the ruler. Ideas: {e}.",
+   "say": "Say, \"This is your own measure for {u}.\" Your child estimates {x}, one after another. They step their own measure along, write the estimate, then measure at once before the next. After three, ask, \"Are you getting closer? Are you mostly too long or too short? What will you change?\"",
+   "watch": [
+    {
+     "see": "Steps the known length along the thing and counts.",
+     "means": "Your child is estimating by comparing.",
+     "next": "Ask, \"Can you do it now with your eyes only?\""
+    },
+    {
+     "see": "Writes a number at once and cannot say why.",
+     "means": "Your child may be guessing.",
+     "next": "Ask, \"How many times would your own measure fit on it?\""
+    },
+    {
+     "see": "Does not want to write before measuring.",
+     "means": "Your child may be afraid of being wrong.",
+     "next": "Say your own estimate first and make it a bad one. Say, \"Off is fine. We want to get closer.\""
+    },
+    {
+     "see": "Changes the estimate after measuring.",
+     "means": "Your child wants it to look right.",
+     "next": "Say, \"The wrong ones tell us most. Leave it there.\""
+    }
+   ],
+   "safety": "Use only the hand and arm as rulers, and do not compare bodies, since hands differ. Coins, keys and erasers are a choking risk for a child under 3 or one who mouths things. If a coin is swallowed, or may have been, call a doctor at once, even if your child seems fine. If it could have been a button battery, go to the emergency room at once. If there is trouble breathing, or your child cannot cough or talk, call 911 at once."
+  },
+  "lucky-or-thoughtful": {
+   "title": "Lucky or thoughtful?",
+   "materials": "You need nothing.",
+   "setup": "Read both slowly. First: {one}. Second: {two}. Then say what the tape measure shows: {r}.",
+   "say": "Ask, \"Who made an estimate? Who just guessed? How do you know?\" Then ask, \"Next time, with a new thing, whom would you ask? Why?\" Answer: {t}. What counts is how they got it.",
+   "watch": [
+    {
+     "see": "Looks at how each one got the number.",
+     "means": "Your child may see that an estimate has a reason.",
+     "next": "Ask, \"How could the estimate get even closer?\""
+    },
+    {
+     "see": "Chooses the one whose number is nearest, whatever the reason.",
+     "means": "Your child may be judging by the result only.",
+     "next": "Ask, \"Would favorite numbers work for the next thing too?\""
+    },
+    {
+     "see": "Says an estimate must be exact.",
+     "means": "Your child is mixing up estimating and measuring.",
+     "next": "Ask, \"If you buy a rug, how near is near enough? And a windowpane?\""
+    },
+    {
+     "see": "Has a better way than both.",
+     "means": "That is what we want.",
+     "next": "Try it on something in the room."
+    }
+   ]
+  },
+  "too-big-to-measure": {
+   "title": "Too big to measure",
+   "materials": "You need paper, a pencil and a tape measure for the small part.",
+   "setup": "Choose {x}. Stay where you can see it well.",
+   "say": "Ask, \"About how high or how long is it? What do you know that helps?\" Something to compare with is {k}. Then {b}. Your child writes the estimate and how they found it. Then find another way and compare the two. Ask, \"Are they near each other? Which one do you trust more?\" The answer is your own, and within a few doors or steps is good.",
+   "watch": [
+    {
+     "see": "Finds something of known size next to it and counts up.",
+     "means": "Your child carries a known length to something large.",
+     "next": "Ask, \"What would make your number too large? What would make it too small?\""
+    },
+    {
+     "see": "Gives a number in the thousands, or a very small one.",
+     "means": "Your child may have no picture of such lengths yet.",
+     "next": "Ask, \"How many doors, one above the other, would that be?\""
+    },
+    {
+     "see": "Two ways give two numbers.",
+     "means": "This always happens, and close is good.",
+     "next": "Ask, \"What lies between the two?\""
+    },
+    {
+     "see": "Gives up because it cannot be measured.",
+     "means": "Your child may think only a tape measure can tell.",
+     "next": "Start with the smallest part you can measure."
+    }
+   ],
+   "safety": "Outdoors, a grown-up comes along. Stay on the sidewalk, away from cars. No climbing. Do not look into the sun when you look up."
+  }
+ },
+ "lines": {
+  "sense": "Somebody says how long this is. What do you think? Tap one. Then tap the check mark.",
+  "sense.low": "Picture that length. The real thing is much longer.",
+  "sense.ok": "Picture that length. The real thing is about so long.",
+  "sense.high": "Picture that length. The real thing is much shorter.",
+  "fit.shelf": "About how long is the whole thing it was laid along? Tap one. Then tap the check mark.",
+  "fit.table": "About how long is the whole thing it was laid along? Tap one. Then tap the check mark.",
+  "fit.bench": "About how long is the whole thing it was laid along? Tap one. Then tap the check mark.",
+  "fit.desk": "About how long is the whole thing it was laid along? Tap one. Then tap the check mark.",
+  "fit.wall": "About how long is the whole thing it was laid along? Tap one. Then tap the check mark.",
+  "fit.fence": "About how long is the whole thing it was laid along? Tap one. Then tap the check mark.",
+  "fit.hall": "About how long is the whole thing it was laid along? Tap one. Then tap the check mark.",
+  "fit.street": "About how long is the whole thing it was laid along? Tap one. Then tap the check mark.",
+  "fit.window": "About how long is the whole thing it was laid along? Tap one. Then tap the check mark.",
+  "fit.path": "About how long is the whole thing it was laid along? Tap one. Then tap the check mark.",
+  "fit.shelf.why": "4 times 6: say the length once for each time it fits.",
+  "fit.table.why": "5 times 11: say the length once for each time it fits.",
+  "fit.bench.why": "7 times 8: say the length once for each time it fits.",
+  "fit.desk.why": "6 times 7: say the length once for each time it fits.",
+  "fit.wall.why": "3 times 6: say the length once for each time it fits.",
+  "fit.fence.why": "4 times 15: say the length once for each time it fits.",
+  "fit.hall.why": "9 times 2: say the length once for each time it fits.",
+  "fit.street.why": "5 times 12: say the length once for each time it fits.",
+  "fit.window.why": "8 times 5: say the length once for each time it fits.",
+  "fit.path.why": "6 times 2: say the length once for each time it fits."
+ }
+}

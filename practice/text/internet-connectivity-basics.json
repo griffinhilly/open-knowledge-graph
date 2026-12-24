@@ -1,0 +1,150 @@
+{
+ "title": "How the internet reaches a home",
+ "intro": "The learner is practicing the chain from a device to the internet: router, modem, provider. Each piece can fail alone, and asking what still works helps to find it.",
+ "errors": {
+  "router-does-it-all": {
+   "means": "The box at home is the only piece one sees.",
+   "next": "Ask, \"Which devices are affected? What still works?\""
+  },
+  "blames-outside": {
+   "means": "It is easy to say that the internet is down.",
+   "next": "Ask, \"Does it work on another device?\""
+  },
+  "starts-at-the-end": {
+   "means": "The learner may have tapped the last step first.",
+   "next": "Ask, \"What must be there before anything else can happen?\""
+  },
+  "swaps-two-steps": {
+   "means": "The order may be new.",
+   "next": "Do it once for real and say each step."
+  },
+  "mixes-up-near-ones": {
+   "means": "The two may be easy to confuse.",
+   "next": "Put the two side by side and ask, \"What does one do that the other does not?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "The word may be new.",
+   "next": "Show it once on a real screen."
+  }
+ },
+ "tasks": {
+  "the-way-to-a-website": {
+   "title": "The way to a website",
+   "about": "This checks whether the learner can put the way to a website in order."
+  },
+  "which-side-of-the-router": {
+   "title": "Which side of the router?",
+   "about": "This checks whether the learner can say on which side of the router the fault is."
+  },
+  "how-does-it-come-in": {
+   "title": "How does it come in?",
+   "about": "This checks whether the learner knows the ways into a house."
+  },
+  "the-chain-of-people": {
+   "title": "The chain of people",
+   "materials": "Cards with the names laptop, router, modem, provider and website, people, toys or cups to hold them, and a ball of paper as the message.",
+   "setup": "Stand the cards in a row. The message goes from hand to hand to the website and back with a drawing on it.",
+   "say": "Play it once without a fault. Then this happens: {fault}. Ask, \"What does the person at the laptop see?\" Answer: {sign}. Ask, \"What would you test to find out which piece it is?\" Then the learner chooses a fault in secret and you ask questions.",
+   "watch": [
+    {
+     "see": "Asks what the other devices do.",
+     "means": "The learner may know the best question.",
+     "next": "Ask, \"What does the answer tell you?\""
+    },
+    {
+     "see": "Says: the Wi-Fi is broken, for every fault.",
+     "means": "Wi-Fi is the word people use for all of it.",
+     "next": "Point and ask, \"Which two hands are the Wi-Fi?\""
+    },
+    {
+     "see": "Has the message jump over a piece.",
+     "means": "The pieces are new.",
+     "next": "Say what each one passes on."
+    },
+    {
+     "see": "Says: at our house the router and the modem are one box.",
+     "means": "That is often true.",
+     "next": "Hold both cards in one hand."
+    }
+   ],
+   "safety": "Play on a clear floor. Only paper is thrown."
+  },
+  "find-it-at-home": {
+   "title": "Find it at home",
+   "materials": "Paper and a pencil.",
+   "setup": "Walk through the home together. If there is no internet at home, look at a library or draw a made-up house.",
+   "say": "Say, \"Look for {seek}.\" A tip: {tip}. The learner draws it into a map with lines between the pieces. Ask, \"If this piece stopped, what else would stop?\" Write on the map whom to call if it is out.",
+   "watch": [
+    {
+     "see": "Draws the Wi-Fi as waves and the cables as lines.",
+     "means": "The learner may see two kinds of links.",
+     "next": "Ask, \"Where does the Wi-Fi end?\""
+    },
+    {
+     "see": "Finds only one box.",
+     "means": "That is very common.",
+     "next": "Write: modem and router in one."
+    },
+    {
+     "see": "Finds no box.",
+     "means": "Some homes use only phones or a shared network.",
+     "next": "Draw that. It is a chain too."
+    },
+    {
+     "see": "Wants to press the small buttons.",
+     "means": "One of them can erase all settings.",
+     "next": "Say, \"Look, do not press.\""
+    }
+   ],
+   "safety": "Look only: no plug, cable or button is touched. No wall box is opened. Nobody climbs to a dish or a roof."
+  },
+  "how-fast-is-it": {
+   "title": "How fast is it?",
+   "materials": "A phone or a computer at home, paper, and a speed test. Many search pages show one if you search for: speed test.",
+   "setup": "A grown-up or the owner starts the test page. On mobile data a test uses up some of the monthly amount, so use the Wi-Fi.",
+   "say": "Ask first, \"Where or when will it be faster?\" Measure three times {one}. Then three times {two}. Write the numbers down. The middle one of three is a fair one. Ask, \"Does this explain the difference? What else changed?\"",
+   "watch": [
+    {
+     "see": "Repeats a test because the numbers jump.",
+     "means": "The learner may know that one test is not enough.",
+     "next": "Ask, \"How far apart were they?\""
+    },
+    {
+     "see": "Finds no difference.",
+     "means": "That is a true result. The slowest piece may be the line.",
+     "next": "Ask, \"Which piece of the chain sets the limit?\""
+    },
+    {
+     "see": "Says: twice the speed, twice as fast websites.",
+     "means": "That is not so. Small pages depend on other things too.",
+     "next": "Try it and see whether a simple page opens faster."
+    },
+    {
+     "see": "Finds the bigger number in the far room.",
+     "means": "It happens, since the number jumps.",
+     "next": "Measure again, one right after the other."
+    }
+   ],
+   "safety": "A child uses only a machine and an account that a grown-up has allowed. A grown-up decides about settings. Keep eyes on the way, not on the screen. Keep cables out of the way of feet."
+  }
+ },
+ "lines": {
+  "way": "You open a website on a laptop at home. Which way does your request go? Tap them in order. Then tap the check mark.",
+  "way.why": "Wi-Fi only reaches as far as the router. The modem passes it on to the provider, and the provider to the internet.",
+  "back": "The page is on its way to your laptop. Put the way in order. Tap them in order. Then tap the check mark.",
+  "back.why": "It is the same chain in the other direction.",
+  "side": "Where is the fault, most likely? Tap one. Then tap the check mark.",
+  "side.near": "Only one device or one spot is affected, so the rest of the chain works.",
+  "side.far": "The devices still reach the router, or all of them fail at once. Look at the modem and the provider.",
+  "come": "Which one is it? Tap one. Then tap the check mark.",
+  "come.why": "Each way uses another carrier: light, a TV line, a phone line, or radio from a tower or from space.",
+  "side.other": "The laptop is on another router. Choose your own network.",
+  "come.fiber": "Fiber carries light through glass.",
+  "come.cable": "Cable internet uses the TV line.",
+  "come.dsl": "DSL uses the telephone line.",
+  "come.mobile": "Mobile data goes by radio between the phone and a tower.",
+  "come.sat": "A satellite in space needs no line and no tower nearby.",
+  "come.wifi": "Wi-Fi is the radio piece inside the home, between device and router.",
+  "come.ether": "Ethernet is the cable inside the home, between computer and router."
+ }
+}

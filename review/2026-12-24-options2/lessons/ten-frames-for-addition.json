@@ -1,0 +1,11 @@
+{
+ "id": "ten-frames-for-addition",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Because adding through 10 uses number bonds students already know, making it easier than counting from an arbitrary sum\"",
+   "new": "    - \"Because making 10 first uses number pairs students already know\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

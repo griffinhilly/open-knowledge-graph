@@ -1,0 +1,178 @@
+{
+ "title": "Bar graphs",
+ "intro": "Your child is learning to turn a table into bars, so that each bar ends at its number. A graph shows what was counted, not why.",
+ "errors": {
+  "leaves-a-bar-out": {
+   "means": "Your child may be losing track.",
+   "next": "Write each number down, then add."
+  },
+  "adds-instead": {
+   "means": "Your child may hear \"more\" and add.",
+   "next": "Lay a ruler at the end of the shorter bar. Count only what goes past it."
+  },
+  "reads-one-bar": {
+   "means": "Your child may stop after the first number.",
+   "next": "Ask, \"And how many does the other one have?\""
+  },
+  "counts-the-lines": {
+   "means": "Your child may not have looked at the numbers at the side.",
+   "next": "Ask, \"How much is one line worth?\""
+  },
+  "misses-the-wrong-bar": {
+   "means": "Your child may have checked only the first bar.",
+   "next": "Check all three, one after the other."
+  },
+  "mixes-too-tall-and-too-short": {
+   "means": "Your child may be mixing up the table and the bars.",
+   "next": "Say, \"The table is right. Does the bar go past it or stop before it?\""
+  },
+  "sees-a-slip-that-is-not-there": {
+   "means": "Your child may be comparing with the wrong name.",
+   "next": "Put a finger on the name in the table, then on the same name in the bars."
+  },
+  "drops-the-name": {
+   "means": "Your child may think that 0 is not worth showing.",
+   "next": "Ask, \"How will the reader know that milk was a choice?\""
+  },
+  "draws-a-bar-for-zero": {
+   "means": "Your child may feel that every name needs a bar.",
+   "next": "Ask, \"How many squares would you color for nobody?\""
+  },
+  "thinks-width-does-not-matter-here": {
+   "means": "Your child may be reading the picture as a whole.",
+   "next": "Move a paper bar. Ask, \"Does it still end at the same line?\""
+  },
+  "one-bar-for-each-person": {
+   "means": "Your child may be mixing up people and kinds.",
+   "next": "Ask, \"What are the choices?\" Each one gets one bar."
+  },
+  "changes-all-the-bars": {
+   "means": "Your child may not yet link one answer to one square.",
+   "next": "Color one square for the new person. Ask, \"In which bar?\""
+  },
+  "mixes-names-and-numbers": {
+   "means": "Your child may not have the two lines apart yet.",
+   "next": "Ask, \"What are the kinds?\" They stand below."
+  },
+  "adds-all-the-bars": {
+   "means": "Your child may be thinking of the total.",
+   "next": "Ask, \"How tall is the tallest single bar?\""
+  },
+  "takes-one-number-for-all": {
+   "means": "Your child may stop at the first number.",
+   "next": "Read all the numbers first."
+  },
+  "starts-the-side-anywhere": {
+   "means": "Your child may not see that the height must match the number.",
+   "next": "Draw 4 and 8 on a side that starts at 3. Ask, \"Does 8 look twice as tall?\""
+  },
+  "thinks-width-does-not-matter": {
+   "means": "Your child may look at the ends only, not at how others will see it.",
+   "next": "Step back and ask, \"Which looks like the most?\""
+  },
+  "overlooks-the-steps": {
+   "means": "Your child may not be reading the numbers one by one.",
+   "next": "Read them aloud and say how much is added each time."
+  },
+  "reads-what-is-not-there": {
+   "means": "Your child may be filling a gap with a guess.",
+   "next": "Ask, \"Where on the graph do you see that?\""
+  }
+ },
+ "tasks": {
+  "more-and-altogether": {
+   "title": "More and altogether",
+   "about": "This checks whether your child can use a bar graph to find how many more and how many altogether."
+  },
+  "does-it-fit-the-table": {
+   "title": "Do the bars fit?",
+   "about": "This checks whether your child can compare bars with the table they came from."
+  },
+  "what-the-graph-needs": {
+   "title": "What a graph needs",
+   "about": "This checks whether your child knows what makes a bar graph fair and readable."
+  },
+  "twenty-of-something": {
+   "title": "Count twenty things",
+   "materials": "You need squared paper, or paper and a ruler, a pencil, and a book when you count letters or page numbers.",
+   "setup": "Agree what to count: {w}. Nobody touches sharp or breakable things. Looking is enough.",
+   "say": "Ask, \"Which bar will be the tallest? Guess.\" Your child marks each thing, writes the four numbers, checks that they make 20 and draws the graph. Then ask, \"How many {q}? How many more or fewer than you guessed? What can someone who was not here read from your graph? What can it not tell?\"",
+   "watch": [
+    {
+     "see": "Checks that the bars make 20 together.",
+     "means": "Your child may see that each thing belongs to just one bar.",
+     "next": "Ask, \"What would be wrong if they made 21?\""
+    },
+    {
+     "see": "Draws the bars before the numbers at the side.",
+     "means": "There may not be a plan for the height yet.",
+     "next": "Ask, \"How high does the tallest one have to go?\""
+    },
+    {
+     "see": "Finds that one thing fits two bars.",
+     "means": "It is a fair problem: the rule was not clear enough.",
+     "next": "Agree on a rule, write it down and go on."
+    },
+    {
+     "see": "Says why something is so, not only how many.",
+     "means": "The graph shows how many, not why.",
+     "next": "Ask, \"Where does it say that?\""
+    }
+   ]
+  },
+  "bars-from-clues": {
+   "title": "Bars from clues",
+   "materials": "Squared paper, or paper and a ruler, and a pencil.",
+   "setup": "Write the clues: {c}.",
+   "say": "Say, \"Here are clues, but no graph. Draw the graph that fits them all.\" Ask, \"Which bar do you have to draw first? Why?\" Then ask, \"How many altogether?\" Then your child makes clues for you. Answer: {a}; altogether {t}.",
+   "watch": [
+    {
+     "see": "Draws the bar with a plain number first.",
+     "means": "Your child may see which clue stands on its own.",
+     "next": "Ask, \"Could you begin with another one?\""
+    },
+    {
+     "see": "Counts from the top of one bar to find the next.",
+     "means": "Your child is using the gap between the bars.",
+     "next": "Ask, \"How many squares is the gap?\""
+    },
+    {
+     "see": "Takes the number in the clue for the bar itself, such as {m}.",
+     "means": "Your child may read the number and skip the words.",
+     "next": "Read the clue again, with a finger at the top of the first bar."
+    },
+    {
+     "see": "Writes the numbers first, then draws.",
+     "means": "That works just as well.",
+     "next": "Ask, \"Does your drawing show every clue?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "fit": "Do the bars show what the table says? Tap one. Then tap the check mark.",
+  "fit.right": "Each bar ends at its number in the table.",
+  "fit.high": "One bar goes past the number the table gives it.",
+  "fit.low": "One bar stops short of the number the table gives it.",
+  "make.zero": "What should change? Tap one. Then tap the check mark.",
+  "make.zero.why": "Start at 0. Then twice as many makes a bar twice as tall.",
+  "make.step": "What is wrong? Tap one. Then tap the check mark.",
+  "make.step.why": "Every step up must add the same amount. From 2 to 4 adds 2.",
+  "make.high": "How far must the numbers at the side go? Tap one. Then tap the check mark.",
+  "make.high.why": "The tallest bar needs 9, so the side must reach 9.",
+  "make.bars": "How many bars do you draw? Tap one. Then tap the check mark.",
+  "make.bars.why": "Each kind gets one bar: tea, milk and juice.",
+  "make.none": "What do you draw for milk? Tap one. Then tap the check mark.",
+  "make.none.why": "The name shows milk was a choice. A count of 0 has no height.",
+  "make.wide": "Why is that a problem? Tap one. Then tap the check mark.",
+  "make.wide.why": "A wide bar looks big. With equal widths, only the height tells how many.",
+  "make.name": "What can a reader tell? Tap one. Then tap the check mark.",
+  "make.name.why": "With no title and no names, nobody knows what the bars show.",
+  "make.next": "What goes on the bottom line? Tap one. Then tap the check mark.",
+  "make.next.why": "The kinds go below the bars. The numbers go up the side.",
+  "make.late": "What do you change? Tap one. Then tap the check mark.",
+  "make.late.why": "One more answer makes one bar one step taller.",
+  "make.gap": "Do the numbers change? Tap one. Then tap the check mark.",
+  "make.gap.why": "Height tells how many. Even gaps just make the graph easier to read."
+ }
+}

@@ -1,0 +1,347 @@
+{
+ "topic": "identifying-three-dimensional-shapes",
+ "understand": {
+  "names": "sphere, cube, rectangular prism (box shape), cylinder, cone",
+  "surfaces": "flat only, curved only, or both: this sorts the solids",
+  "turned": "a solid keeps its name however it lies",
+  "family": "a cube is a special rectangular prism: every edge the same length",
+  "near": "real things are only close to the shape: an orange is nearly a sphere"
+ },
+ "can": {
+  "sort": {
+   "claim": "explain",
+   "does": "sorts solids by flat and curved surfaces, says why"
+  },
+  "turned": {
+   "claim": "recognize",
+   "does": "names a solid that lies in an odd way"
+  },
+  "tell": {
+   "claim": "produce",
+   "does": "describes a hidden solid so well that somebody else can name it"
+  },
+  "hunt": {
+   "claim": "transfer",
+   "does": "finds a named solid among real things and checks it"
+  },
+  "cube": {
+   "claim": "explain",
+   "does": "tells when a box shape is a cube"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "three-places",
+   "can": "sort",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "a ball, an orange, a cereal box, a toothpaste box, two full cans and a closed paper cone",
+      "start": "the ball, the cereal box and one can",
+      "ans": "flat only: the toothpaste box; curved only: the orange; both: the other can and the cone"
+     },
+     {
+      "things": "two balls, a block, a small parcel box, a full can and two closed paper cones",
+      "start": "one ball, the block and one cone",
+      "ans": "flat only: the parcel box; curved only: the other ball; both: the can and the other cone"
+     }
+    ]
+   },
+   "materials": "{things} | three sheets of paper",
+   "setup": "three sheets on the floor: flat surfaces only, curved surface only, both | adult puts one thing on each to start: {start} | paper cone: adult makes it: roll stiff paper to a point, tape the seam flat, cut the wide end level so it stands, tape on a paper circle",
+   "ask": "child picks up the others one at a time, runs a hand all over it, puts it on a sheet | ask each time: what did your hand find? | answer: {ans}",
+   "watch": [
+    {
+     "see": "puts them right, tells what is flat and what is curved",
+     "means": "may be sorting by the surfaces",
+     "next": "ask: which ones could you stack? which ones could roll?"
+    },
+    {
+     "see": "puts the can or the cone with the ball",
+     "means": "may have noticed only that it can roll",
+     "next": "stand it up: which part is it standing on?"
+    },
+    {
+     "see": "puts the can or the cone with the boxes",
+     "means": "may have noticed only the flat end",
+     "next": "lay a hand round the side: is that flat?"
+    },
+    {
+     "see": "sorts by size, color or use",
+     "means": "a fair way to sort | not this one",
+     "next": "play that sort first, then come back to hands"
+    }
+   ],
+   "safety": "things too big to swallow | cans: full, unopened, no sharp edges, mind toes | cone point: away from eyes | adult does the cutting"
+  },
+  {
+   "id": "still-the-same-shape",
+   "can": "turned",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "solid": "a full can",
+      "first": "stand it on its end",
+      "name": "cylinder",
+      "turn": "lay it on its side",
+      "why": "two round flat ends and a curved side"
+     },
+     {
+      "solid": "a closed paper cone",
+      "first": "stand it on its wide end; to make one, roll stiff paper to a point, tape the seam flat, cut the wide end level, tape on a paper circle",
+      "name": "cone",
+      "turn": "lay it on its side",
+      "why": "one round flat end and one point"
+     },
+     {
+      "solid": "a cereal box",
+      "first": "stand it up",
+      "name": "rectangular prism, or box shape",
+      "turn": "lay it on its big front",
+      "why": "six flat faces, all rectangles"
+     },
+     {
+      "solid": "a cube-shaped block",
+      "first": "set it flat",
+      "name": "cube",
+      "turn": "hold it up so that it stands on one corner",
+      "why": "six square faces, all the same size"
+     }
+    ]
+   },
+   "materials": "{solid} | a sock or soft toy",
+   "setup": "{first} | say its name together: {name} | then {turn}",
+   "ask": "Toy says: look at it now! It is not a {name} any more! | ask: what would you tell Toy? what is it now? | answer: still a {name}; {why}",
+   "watch": [
+    {
+     "see": "says it is still a {name}",
+     "means": "may know that lying another way changes nothing",
+     "next": "child turns it in the oddest way, asks you"
+    },
+    {
+     "see": "agrees with Toy",
+     "means": "may tie the name to the way it usually stands",
+     "next": "turn it slowly back and forth, saying the name all the way"
+    },
+    {
+     "see": "names the thing, such as a can or a box",
+     "means": "true, it is that too",
+     "next": "say: yes, and its shape is called a {name}"
+    },
+    {
+     "see": "uses a flat name, such as circle, square or triangle",
+     "means": "may be naming what shows from one side",
+     "next": "say: from here it looks like that; turn it, and it looks different; the whole thing is a {name}"
+    }
+   ],
+   "safety": "thing too big to swallow | can: full, unopened, no sharp edges, mind toes | cone point: away from eyes"
+  },
+  {
+   "id": "only-your-hand-knows",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "hid": "a small full can",
+      "clues": "two flat round ends, a curved side, no point"
+     },
+     {
+      "hid": "a ball",
+      "clues": "curved all over, no flat place, no point"
+     },
+     {
+      "hid": "a cube-shaped block",
+      "clues": "flat sides all alike, with corners"
+     },
+     {
+      "hid": "a toothpaste box",
+      "clues": "flat sides, some long and some short, with corners"
+     },
+     {
+      "hid": "a closed paper cone, made from stiff paper with a paper circle taped on the wide end",
+      "clues": "one point, one flat round end"
+     }
+    ]
+   },
+   "materials": "cloth bag or pillowcase | {hid}",
+   "setup": "adult puts {hid} in the bag while child looks away | adult then sits with back turned, so child is the only one who knows by feel | on another turn, let child put in a surprise for you",
+   "ask": "child feels inside, does not look, tells you only what the hand finds: not what it is or what it is for | adult draws it in the air or guesses, using only what child says | if stuck: is there a flat place? a point? | worth telling: {clues}",
+   "watch": [
+    {
+     "see": "tells flat, round or pointed parts, enough to guess from",
+     "means": "may be thinking in parts of a shape",
+     "next": "ask for just one more clue that would make you quite sure"
+    },
+    {
+     "see": "says what it is: a ball!",
+     "means": "knows it by touch",
+     "next": "say: do not tell me; what makes your hand think so?"
+    },
+    {
+     "see": "tells size, cold or smooth",
+     "means": "true clues | about the stuff, not the shape",
+     "next": "ask: if it were made of wood, what would stay the same?"
+    },
+    {
+     "see": "says only that it is round",
+     "means": "many solids are round somewhere",
+     "next": "ask: round all over, or is there a flat place?"
+    }
+   ],
+   "safety": "cloth bag only, never plastic, never over a head | thing too big to swallow | can: no sharp edges | cone point: away from eyes"
+  },
+  {
+   "id": "hunt-and-prove",
+   "can": "hunt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "show": "a full can",
+      "name": "cylinder",
+      "proof": "two flat round ends the same size, a curved side",
+      "eg": "a glue stick, a rolling pin without handles, a roll of paper standing up (it has a hole)",
+      "miss": "a drinking cup: often wider at the top"
+     },
+     {
+      "show": "a cereal box",
+      "name": "rectangular prism, or box shape",
+      "proof": "six flat faces, square corners",
+      "eg": "a book, a brick, a drawer, a refrigerator",
+      "miss": "a tissue packet with soft, round edges"
+     },
+     {
+      "show": "a ball",
+      "name": "sphere",
+      "proof": "curved all over, the same from every side",
+      "eg": "an orange, a globe",
+      "miss": "an egg: longer one way"
+     },
+     {
+      "show": "a cube-shaped block",
+      "name": "cube",
+      "proof": "six square faces, all the same size",
+      "eg": "a playing die (adult holds it), some tissue boxes, some gift boxes",
+      "miss": "a box that is taller than it is wide"
+     }
+    ]
+   },
+   "materials": "things at home or on a walk | to show first: {show}",
+   "setup": "show one, turn it round, name it: {name}",
+   "ask": "ask child to find something else with this shape | then: prove it to me: what makes it one? | look for: {proof} | could be: {eg} | near miss: {miss}",
+   "watch": [
+    {
+     "see": "finds one, shows the parts",
+     "means": "may be checking the shape, not only the look",
+     "next": "find one that is nearly right, tell what spoils it"
+    },
+    {
+     "see": "finds a near miss",
+     "means": "close; real things are often only nearly the shape",
+     "next": "put it beside the first: what is the same? what is not?"
+    },
+    {
+     "see": "brings a flat picture or a paper shape",
+     "means": "may be matching one side only",
+     "next": "ask: can you put your hand round it?"
+    },
+    {
+     "see": "brings the same kind of thing again",
+     "means": "safe and right",
+     "next": "ask for one that is much bigger, or used for something else"
+    }
+   ],
+   "safety": "child asks before touching | nothing hot, heavy, sharp, breakable or up high | hold hands near roads"
+  },
+  {
+   "id": "is-it-a-cube-yet",
+   "can": "cube",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "2 blocks",
+      "how": "side by side",
+      "ans": "not a cube: longer one way"
+     },
+     {
+      "n": "4 blocks",
+      "how": "two by two, one layer",
+      "ans": "not a cube: the top is a square, but it is not as tall as it is wide"
+     },
+     {
+      "n": "8 blocks",
+      "how": "two by two, two layers",
+      "ans": "a cube: two blocks long, wide and tall"
+     },
+     {
+      "n": "3 blocks",
+      "how": "one on top of the other",
+      "ans": "not a cube: much taller than wide"
+     }
+    ]
+   },
+   "materials": "8 cube-shaped blocks, all the same size",
+   "setup": "show one block: this is a cube, every edge is the same length | adult or child pushes {n} together: {how}",
+   "ask": "ask: is the whole thing a cube, or some other box shape? how could we check? | one way: use a finger or a strip of paper to compare how long, how wide and how tall | answer: {ans} | both kinds are rectangular prisms; a cube is the special one",
+   "watch": [
+    {
+     "see": "compares long, wide and tall, then decides",
+     "means": "may be using what makes a cube a cube",
+     "next": "ask: what is the next bigger cube? how many blocks might it take? (after 1 block comes 8; after 8 comes 27, three long, wide and tall: more than you have here, so only guess)"
+    },
+    {
+     "see": "says it is a cube because it is made of cubes",
+     "means": "a fair thought, but not a reason: things made of cubes can have other shapes | with 8 blocks the answer is right all the same",
+     "next": "lay four blocks in one long row: also made of cubes; is that a cube?"
+    },
+    {
+     "see": "says it is a square",
+     "means": "may be looking at one face",
+     "next": "say: that face is a square; now turn it"
+    },
+    {
+     "see": "goes on building",
+     "means": "building is a good way to find out",
+     "next": "ask for a cube at the end"
+    }
+   ],
+   "safety": "blocks too big to swallow"
+  }
+ ],
+ "left_out": {
+  "any screen task": "a still picture of a solid is flat, so square for a picture of a cube can be a fair answer",
+  "rolling and pushing, tracing the ends, big and small of one kind": "recognizing-3d-shapes",
+  "counting faces, edges, corners": "3d-shapes-attributes",
+  "pyramids and other prisms": "later"
+ }
+}

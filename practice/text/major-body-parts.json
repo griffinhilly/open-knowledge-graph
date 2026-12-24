@@ -1,0 +1,171 @@
+{
+ "title": "Major body parts",
+ "intro": "Some parts of the body are inside, where we cannot see them: the brain in the head, the heart and lungs in the chest, and the stomach high in the belly. Each has a job, hard bones protect soft parts, and parts work together. Bodies differ, and people do jobs in different ways.",
+ "errors": {},
+ "tasks": {
+  "heart-before-and-after": {
+   "title": "Heart before and after",
+   "materials": "Nothing to gather.",
+   "setup": "Sit quietly for a minute first. Feel for a heartbeat with {listen}. Then {move} together, and feel again the same way.",
+   "say": "\"What can you feel or hear now? What is different from before? Where is it?\" For you: the heart, in the middle of the chest, beats faster and harder after moving. Whoever's heart is checked must do the moving. It is common to notice nothing at first.",
+   "watch": [
+    {
+     "see": "Says or shows it is faster or stronger.",
+     "means": "Your child may notice a heart working harder.",
+     "next": "Ask, \"Why might a moving body want a faster heart?\" Then say that it sends more blood to the muscles."
+    },
+    {
+     "see": "Notices nothing before, and something after.",
+     "means": "This is usual, since a resting heartbeat is hard to feel.",
+     "next": "Rest together and feel it slow down."
+    },
+    {
+     "see": "Talks only about being hot or puffed.",
+     "means": "Your child has noticed something else that is true.",
+     "next": "Say, \"And the heart?\" Then feel or listen again."
+    },
+    {
+     "see": "Wants to keep dancing.",
+     "means": "Moving is the best part.",
+     "next": "Dance, then try one quick feel at the end."
+    }
+   ],
+   "safety": "Clear floor space. Stop if your child is unwell, dizzy or short of breath. If a doctor has limited exercise, follow that and only listen.",
+   "values": {
+    "a hand flat on the chest": "your child's hand flat on their own chest",
+    "an ear on your chest, listening to your heart": "your child's ear on your chest, listening to your heart",
+    "march your arms and legs, standing or sitting": "march with your arms and legs, standing or sitting,"
+   }
+  },
+  "breath-in-breath-out": {
+   "title": "Breathe in and out",
+   "materials": "You need {mover}.",
+   "setup": "Hold or place {mover} in front of your child. Have your child put both of their hands {hands}, take a big breath in, then blow.",
+   "say": "\"What did your hands feel? Where did the air go when you breathed in?\" For you: the chest gets bigger, and air goes into two lungs, one on each side of the chest.",
+   "watch": [
+    {
+     "see": "Says the chest got bigger, or that air is in there.",
+     "means": "Your child may link breath with the chest.",
+     "next": "Ask, \"When the air goes out, what does your chest do?\""
+    },
+    {
+     "see": "Says the air goes in the tummy.",
+     "means": "The belly moves with breath too, so it is a fair idea.",
+     "next": "Feel belly and ribs together, and say the lungs are up here."
+    },
+    {
+     "see": "Blows, but does not notice their own chest.",
+     "means": "The moving thing is more interesting.",
+     "next": "Let your child feel your ribs while you breathe."
+    },
+    {
+     "see": "Breathes many times fast.",
+     "means": "Your child is excited.",
+     "next": "Rest, then take one slow breath each."
+    }
+   ],
+   "safety": "One or two big breaths at a time. Stop if dizzy. Tissue and paper scraps are not for a child who mouths things. If you use a scarf, hold it, and never put it around the neck."
+  },
+  "where-does-it-live": {
+   "title": "Where is it inside",
+   "materials": "You need {token}.",
+   "setup": "Sit or stand facing each other. Do not point to the place or look at it.",
+   "say": "\"You have {part} inside you. Where? Hold {token} there on yourself.\" Then ask, \"What is that for?\" For you: {home}; {job}. For lungs, either side of the chest is right.",
+   "watch": [
+    {
+     "see": "Holds it close to the right place and tells a job.",
+     "means": "Your child may know both the place and the job.",
+     "next": "Ask for another inside part, or find the same one on a doll."
+    },
+    {
+     "see": "Shows the right place, but no job.",
+     "means": "Knowing the place often comes first.",
+     "next": "Do something that uses the part: think of a rhyme, take a breath, feel the heartbeat or take a sip."
+    },
+    {
+     "see": "For the stomach, places it low down or over the whole belly.",
+     "means": "\"Tummy\" often means the whole front.",
+     "next": "Say that the belly is all of this. The stomach is one part, up here under the ribs."
+    },
+    {
+     "see": "Does not know.",
+     "means": "Inside parts cannot be seen, so somebody has to tell us.",
+     "next": "Tell and show on yourself, and ask again another day."
+    }
+   ],
+   "values": {
+    "in the head, under the hard skull": "it is in the head, under the hard skull",
+    "in the middle of the chest, a little to the left": "it is in the middle of the chest, a little to the left",
+    "in the chest, one on each side": "they are in the chest, one on each side",
+    "high in the belly, just under the ribs, a little to the left": "it is high in the belly, just under the ribs, a little to the left"
+   },
+   "safety": "A paper scrap is not for a child who mouths things, so use a sock or a hand."
+  },
+  "hard-and-soft": {
+   "title": "Hard bone, soft belly",
+   "materials": "Nothing to gather.",
+   "setup": "Feel two places gently with fingertips, beginning with {first}. Feel {hard}, then the soft middle of the belly.",
+   "say": "\"Which is hard? What might the hard part be for? What is inside, under the hard part, that it keeps safe?\" For you: when you feel {hard}, there is bone just under the skin. It protects {inside}.",
+   "watch": [
+    {
+     "see": "Says it keeps something safe, and names it.",
+     "means": "Your child may see why bones are where they are.",
+     "next": "Ask, \"What do people wear to help the skull on a bike? Why?\""
+    },
+    {
+     "see": "Knows hard and soft, but not what is inside.",
+     "means": "Your child has felt the bone, and what is inside is new.",
+     "next": "Tell it, then ask your child to teach a toy."
+    },
+    {
+     "see": "Says bones are for standing up.",
+     "means": "That is true too.",
+     "next": "Say yes, and these ones also keep something safe."
+    },
+    {
+     "see": "Giggles or pulls away.",
+     "means": "It tickles, or touch is not welcome now.",
+     "next": "Have your child feel only their own body."
+    },
+    {
+     "see": "Says it keeps the belly safe.",
+     "means": "The belly was the soft place just felt, so it is a fair answer. The lowest ribs do cover the top of the belly.",
+     "next": "Put the hand back on {hard} and ask, \"What is inside, right under here?\""
+    }
+   ],
+   "safety": "Use gentle fingers, with no pressing. Do not touch a child who does not want to be touched."
+  },
+  "who-helped": {
+   "title": "Which parts helped",
+   "materials": "You need {things}.",
+   "setup": "Do it together: {job}.",
+   "say": "\"Which parts of you helped? Think first of {early}.\" Then ask, \"Any more?\" Possible answers: {helpers}. Leave out parts your child does not have or use, and ask what did the job for them.",
+   "watch": [
+    {
+     "see": "Names two or more parts, one of them inside.",
+     "means": "Your child may see that parts work together. If you asked for inside parts first, some of that was your hint.",
+     "next": "Ask, \"What did your brain do?\""
+    },
+    {
+     "see": "Names one part.",
+     "means": "Your child has named the part that did most.",
+     "next": "Do it again slowly and ask, \"And what else moved?\""
+    },
+    {
+     "see": "Names only outside parts.",
+     "means": "Inside parts give few signs.",
+     "next": "Feel the heart or the breath and ask again."
+    },
+    {
+     "see": "Names a thing, such as the ball or the cup.",
+     "means": "Your child may be telling the story and not naming a body part.",
+     "next": "Ask, \"And which part of you?\""
+    }
+   ],
+   "safety": "Clear floor space. Sit down to drink.",
+   "values": {
+    "nothing": "nothing extra"
+   }
+  }
+ }
+}

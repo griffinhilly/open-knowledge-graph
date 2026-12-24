@@ -1,0 +1,122 @@
+{
+ "title": "What pictures are made of",
+ "intro": "Your child is learning seven elements: line, shape, form, color, value, texture and space. Value means how light or dark, and other lists differ a little.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may not yet see what sets the two apart.",
+   "next": "Ask, \"What is the same about the two, and what is different?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know the word yet, or may be guessing.",
+   "next": "Show the thing itself and say its name."
+  }
+ },
+ "tasks": {
+  "which-element-was-changed": {
+   "title": "Which element changed?",
+   "about": "Your child names the element that one change has touched."
+  },
+  "one-thing-seven-times": {
+   "title": "One thing, seven times",
+   "materials": "You need {thing}, paper with seven boxes, a pencil, crayons, scissors, scraps and modeling dough.",
+   "setup": "Write one word in each box: line, shape, form, color, value, texture, space.",
+   "say": "Say, \"Show it seven times, each time by one element only.\" Help with these. Line: only its edges and veins or seams. Shape: cut or filled in, flat, one color. Form: a small solid one of dough. Color: patches of its colors, no outline. Value: light and dark in gray. Texture: a patch of its surface. Space: only what is around it. Not all seven need to be done today. Ask, \"Which one is most like the real thing? Which was hard to keep clean?\"",
+   "watch": [
+    {
+     "see": "Keeps shape and form apart.",
+     "means": "Your child knows flat from solid.",
+     "next": "Ask, \"What does the solid one have that the cut one lacks?\""
+    },
+    {
+     "see": "Color and value look alike.",
+     "means": "This is a common mix-up.",
+     "next": "Take a black-and-white photo of both boxes."
+    },
+    {
+     "see": "The color box has an outline.",
+     "means": "The hand is used to it.",
+     "next": "Cover it and ask, \"Do the patches alone still tell something?\""
+    },
+    {
+     "see": "Is tired after three.",
+     "means": "Seven are many.",
+     "next": "Hang up three and do the others another day."
+    }
+   ],
+   "safety": "Scissors blunt, sitting down. Pencils and pens: point down when walking about. Dough: child-safe with the AP seal, not for eating; store-bought or cooked dough, no raw flour dough. Small pieces: choking risk for a child under 3 or one who mouths things. Wash hands after."
+  },
+  "take-one-away": {
+   "title": "Take one away",
+   "materials": "You need a picture with many colors, such as a calendar page or book cover. To test it you {how}.",
+   "setup": "Look at the whole picture first and say what it is about.",
+   "say": "Ask, \"What will be missing without {no}?\" Then try it. Ask, \"What can you still tell, and what not?\" Usually {find}. Uncover the picture and ask, \"What do you notice now that you did not see before? Which element could this picture do without, and which one not?\"",
+   "watch": [
+    {
+     "see": "Says what is lost and what stays.",
+     "means": "Your child sees the elements one by one.",
+     "next": "Ask, \"Which one would you take away to make it a night picture?\""
+    },
+    {
+     "see": "Says that it is spoiled.",
+     "means": "Your child likes it whole.",
+     "next": "Ask, \"And what is still good about it?\""
+    },
+    {
+     "see": "Nothing much seems to change.",
+     "means": "This element may do little here.",
+     "next": "Try another picture and compare."
+    },
+    {
+     "see": "Calls light and dark a color.",
+     "means": "This is a common mix-up.",
+     "next": "Say, \"Gray has light and dark, and no hue. Hue means which color.\""
+    }
+   ],
+   "safety": "Small pieces: choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "make a black-and-white photo of it, or look at a black-and-white copy": "make a black-and-white photo or copy of it",
+    "look at it through a sheet of baking parchment, held a little in front of it": "look at it through baking parchment held a little in front of it",
+    "cover all around the main thing with white paper": "cover all around the main thing with white paper"
+   }
+  },
+  "what-does-red-say": {
+   "title": "What does a color say?",
+   "materials": "You need a sheet for a list and a pencil.",
+   "setup": "For one day your child collects places where {c} is used.",
+   "say": "Ask at each, \"What does the color say here? How do we know?\" In the evening read the list aloud and ask, \"Is there one meaning that fits all?\" Some examples for you: {ex}. Ask somebody who grew up in another place what it says there. Then say, \"Make a small sign in which {c} says something new, and test it on somebody.\"",
+   "watch": [
+    {
+     "see": "Says that it depends on the place.",
+     "means": "Your child has the main point.",
+     "next": "Ask, \"What else tells you the meaning: the shape, the words, the place?\""
+    },
+    {
+     "see": "Says that red means danger, always.",
+     "means": "Your child has one strong example.",
+     "next": "Ask, \"And the strawberry?\""
+    },
+    {
+     "see": "Finds only one place.",
+     "means": "Your child needs time.",
+     "next": "Look into the kitchen and out of the window."
+    },
+    {
+     "see": "Two people disagree.",
+     "means": "Both can be right.",
+     "next": "Ask each where they learned it."
+    }
+   ],
+   "safety": "Pencils and pens: point down when walking about."
+  }
+ },
+ "lines": {
+  "el": "One thing has been changed. Which element was it? Tap one. Then tap the check mark.",
+  "el.line": "The stroke itself is different. What it goes around is as before.",
+  "el.shape": "The flat outline is another one now.",
+  "el.form": "It has become solid, with depth, or something solid became flat.",
+  "el.color": "It has another hue, about as light or dark as before.",
+  "el.value": "It is only lighter or darker. The hue is the same.",
+  "el.texture": "Only the surface is different.",
+  "el.space": "The room around or between the things is different."
+ }
+}

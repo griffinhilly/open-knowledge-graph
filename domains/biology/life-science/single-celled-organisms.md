@@ -25,42 +25,64 @@ status: validated
 # Single-Celled Organisms
 
 ## Core Idea
-A single-celled organism is a living thing made of just one cell that performs all the functions needed for life — eating, growing, responding to the environment, and reproducing. Bacteria, many protists (like amoebas and paramecia), and some fungi and algae are single-celled. Despite being microscopically small, these organisms are incredibly successful: bacteria are the most abundant life forms on Earth and live in almost every environment. Understanding single-celled life shows that complexity is not required for survival and that cells are remarkably self-sufficient.
+Your body has a huge number of cells that share the work. Some living things have just one cell. That one cell does everything. It takes in food, grows, reacts to what is around it and makes more of its kind. Bacteria are single cells. So are amoebas, yeast and many algae. Most are too small to see without a microscope, an instrument that makes tiny things look big. Yet they live nearly everywhere. A living thing does not need a brain, a heart or legs. It needs at least one cell.
 
 ## How It's Best Learned
-Observing live single-celled organisms under a microscope is the most memorable approach. Pond water samples often contain amoebas, paramecia, and euglena. Students can watch them move, feed, and respond to stimuli in real time. Compare their behavior to the list of characteristics of living things — students should see that each organism meets every criterion despite being a single cell. Video microscopy is a good backup if live specimens are unavailable.
+1. Put a teaspoon of dry yeast and a teaspoon of sugar in half a cup of lukewarm water, in an open cup. After 10 to 20 minutes foam rises. These are living single cells.
+2. Watch a film of an amoeba or a paramecium through a microscope. How does it eat, move, react, get oxygen and make more?
+3. Sort. One cell: amoeba, paramecium, euglena, diatom, yeast, bacteria (such as those that make yogurt, E. coli, Salmonella and the germ of strep throat), the malaria parasite. Many cells: flea, mite, water flea, louse, moss, mold. Small is not the same as one cell.
+4. Double a dot: 1, 2, 4, 8. What does this mean for food left in the warm?
+
+Yeast: Water lukewarm, never hot. Never close the cup, a jar or a bottle with working yeast in it: gas can burst it. Do not drink it. Wheat or yeast allergy: skip this one. Wipe up spills, wash hands after.
+
+Pond water: only a grown-up takes the sample, and you stay back from the edge, with a grown-up within reach. Never take it from water that looks like green paint, has foam or scum, smells bad or has dead fish; stay away, pets too. Do not taste or drink it. Wash hands after. With a microscope that has a mirror, never catch sunlight with it: it can harm your eye for good. Glass slides can break and cut, so a grown-up handles them.
+
+If you are stuck, ask who does this job in a dog, and who does it in one cell.
 
 ## Common Misconceptions
 - Thinking single-celled organisms are not really alive because they are too small.
 - Believing all bacteria are harmful — most bacteria are harmless or beneficial (digestion, decomposition).
-- Assuming single-celled organisms are "simple" and unimportant — they drive global nutrient cycles and outnumber all other organisms combined.
+- Thinking they are unimportant. There are far more of them than of all animals and plants together, and they keep soil and water going.
+- Thinking any tiny animal is one cell. A flea, a mite and a water flea have many cells.
 
 ## Questions
 
 ```yaml
-- question: "What makes a single-celled organism different from a multi-celled organism?"
+- question: "What is special about a living thing that has only one cell?"
   type: multiple-choice
-  options: ["It cannot reproduce", "It is made of only one cell that does everything", "It does not need energy", "It is always harmful"]
+  options: ["It cannot make more of its kind", "One cell does all the work", "It gets along without energy", "It always makes people ill"]
   answer: 1
-  explanation: "A single-celled organism consists of one cell that carries out all life functions — nutrition, energy production, waste removal, and reproduction. Multi-celled organisms have many cells that specialize in different tasks. Single-celled organisms can reproduce, do need energy, and are usually harmless."
+  explanation: "Its one cell feeds, gets rid of waste, reacts, grows and divides. In an animal with many cells, the cells share the work. Single cells need energy and can make more of their kind, and most do people no harm."
 
 - question: "Most bacteria cause disease."
   type: true-false
   answer: false
   explanation: "Only a small fraction of bacteria cause disease. Many bacteria are essential for life — they help decompose dead matter, recycle nutrients in soil, and aid in human digestion. Some bacteria are even used to make foods like yogurt and cheese."
 
-- question: "Explain how a single-celled organism like an amoeba can survive without specialized organs."
+- question: "An amoeba has no mouth, no lungs and no legs. How can it stay alive?"
   type: short-answer
-  answer: "An amoeba's single cell performs all necessary life functions on its own. It takes in food by surrounding particles with its cell membrane, breaks down food for energy, removes waste, and reproduces by splitting in two. It does not need separate organs because one cell handles everything."
-  explanation: "This highlights the self-sufficiency of cells. Organs are collections of specialized cells in multi-celled organisms, but a single cell already contains all the molecular machinery needed for life. Specialization is a strategy for efficiency in larger organisms, not a requirement for life itself."
+  answer: "Its one cell does the jobs. It flows round food and takes it in. Oxygen seeps in through its thin skin, the membrane, and waste goes out. It moves by stretching out a part of itself, and it divides in two."
+  explanation: "The cell is so small that food and oxygen have only a tiny way to go. A large body is too thick for that, so it has parts such as lungs and a heart."
 ```
 
 ## Explainer
 
-When you think of living things, you probably picture animals and plants — organisms you can see and touch. But the vast majority of life on Earth is invisible to the naked eye. Single-celled organisms — living things made of just one cell — are everywhere: in the soil, in the ocean, in the air, and even inside your body. A single teaspoon of healthy soil contains billions of bacteria, each one a complete living organism.
+A teaspoon of good soil can hold between 100 million and 1 billion bacteria.
 
-How can one cell do everything a whole organism needs? The answer is that a cell is already a remarkably capable unit. An amoeba, for example, moves by extending parts of its flexible membrane in the direction it wants to go. When it encounters a food particle, it wraps its membrane around the particle and pulls it inside, forming a food vacuole where digestion occurs. It absorbs oxygen directly through its membrane, produces energy using mitochondria, and expels waste the same way. When it is ready to reproduce, it simply divides in two — no partner needed. One cell, all the jobs.
+Watch one cell at work. An amoeba has no mouth, legs or lungs. It stretches out a part of itself and flows after it. It flows round a bit of food and closes over it. Oxygen, a gas it needs, seeps in through its thin skin, called the membrane. Waste goes out.
 
-Bacteria are even simpler in structure than amoeba — they lack a nucleus and most organelles — yet they are the most successful life forms on Earth by almost any measure. They thrive in boiling hot springs, frozen Antarctic ice, deep-sea volcanic vents, and your intestines. Most bacteria are not dangerous; in fact, your body contains trillions of helpful bacteria that aid digestion and protect against harmful microbes. Only a small percentage of bacterial species cause disease.
+To make more, an amoeba divides in two. No old one is left over, because it lives on as the two.
 
-Studying single-celled organisms reveals something profound: life does not require a brain, a heart, or legs. It requires a cell — a membrane-bound package of molecules that can take in energy, maintain itself, and reproduce. Multi-celled organisms like humans and oak trees evolved from single-celled ancestors, adding complexity and specialization over billions of years. But the foundation — the cell — remains the same.
+A single cell can react. A paramecium that bumps into a grain of sand backs off, turns and swims on.
+
+Bacteria are even simpler. They have no nucleus, the part of a cell that holds its instructions. Some live in hot springs and some in ice. Most do no harm. Some make yogurt, some help you digest food, and some break down dead leaves.
+
+A few kinds make people ill. You cannot see which ones are there. So wash your hands before you eat and after the toilet, and keep food cold. In the warm, some bacteria double every 20 minutes.
+
+Small does not mean one cell. Some animals that you can hardly see have very many cells. And some single cells in the sea are big enough to see with ease.
+
+A cell of your skin cannot live alone in a pond. It has one job and needs the rest of your body. An amoeba can live alone.
+
+The first living things were single cells. Animals and plants with many cells came much later.
+
+Try this: one cell divides every 20 minutes. How many cells are there after two hours? There are 64, because the number doubles six times.

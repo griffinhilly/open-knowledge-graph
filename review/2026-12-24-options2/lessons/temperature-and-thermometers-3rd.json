@@ -1,0 +1,11 @@
+{
+ "id": "temperature-and-thermometers-3rd",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"67°F — each space equals 1 degree, and the 7th tick is 7 degrees above 60\"",
+   "new": "    - \"67°F — 7 spaces of 1 degree above 60\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

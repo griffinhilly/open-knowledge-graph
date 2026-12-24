@@ -1,0 +1,199 @@
+{
+ "title": "Flat shapes: sides and corners",
+ "intro": "Your child is learning that sides, corners, straight or curved edges and a closed outline decide what kind of shape it is, whatever its size, color, turning or width. An outline can be all straight, all curved or some of each, and one example that breaks a rule shows the rule is not always true.",
+ "errors": {
+  "ignores-the-clue": {
+   "means": "Your child may be choosing by the general look, or may have lost the clue.",
+   "next": "Say the clue again. Run a finger around one shape and test it."
+  },
+  "usual-look-only": {
+   "means": "Your child may expect each shape to look as it does in most books.",
+   "next": "Turn a paper shape slowly and ask, \"What changes? What stays?\""
+  },
+  "missed-a-plain-one": {
+   "means": "Your child may have stopped looking too soon.",
+   "next": "Go through them one by one with a finger."
+  }
+ },
+ "tasks": {
+  "straight-curved-or-both": {
+   "title": "Straight, curved or both",
+   "materials": "Paper shapes of one color, each bigger than a hand: {set}. Three sheets of paper.",
+   "setup": "Mix the shapes and turn them all ways. Draw a straight line on one sheet, a curved line on another and both on the last.",
+   "say": "Your child runs a finger all the way around one shape. \"Only straight? Only curved? Or some of each?\" Your child puts it on that sheet and goes on with the rest. Then ask, \"What is the same about these ones?\" The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Follows the whole edge, then chooses.",
+     "means": "Your child may be using the edge, whatever the general look.",
+     "next": "Find a thing at home for each sheet."
+    },
+    {
+     "see": "Puts a shape that has both with the straight or the curved ones.",
+     "means": "Your child may have stopped at the first bit of edge.",
+     "next": "Start the finger on the other part and go all the way around."
+    },
+    {
+     "see": "Groups by big and small, or puts pointed ones together.",
+     "means": "It is a fair sort by another rule.",
+     "next": "Say, \"That is one way. Now only the edge counts.\""
+    },
+    {
+     "see": "Chooses at once without touching.",
+     "means": "Your child may see it, or may go by the name.",
+     "next": "Ask to be shown the straight part and the curved part, if there are any."
+    }
+   ],
+   "safety": "Paper pieces are not for a child who mouths things. You do the cutting and keep scissors out of reach. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "edges-around-us": {
+   "title": "Edges around us",
+   "materials": "Nothing.",
+   "setup": "Look {place} together. Only the outline counts, the line around the outside, seen from the front or from above.",
+   "say": "\"Find something with {kind}.\" Then ask, \"{q}\" Many answers are right, such as {eg}. Look at your own things.",
+   "watch": [
+    {
+     "see": "Finds one and follows its outline with a finger.",
+     "means": "Your child may see the edge of a real thing.",
+     "next": "Ask for a stranger one."
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "{oddn}"
+    },
+    {
+     "see": "Tells what the thing is for.",
+     "means": "Your child is telling about the thing and has not looked at its outline yet.",
+     "next": "Say, \"Pretend it is only a shadow. What does the edge do?\""
+    },
+    {
+     "see": "Finds nothing.",
+     "means": "The thing may be hard to spot {place}.",
+     "next": "Offer two things and let your child choose the one that fits."
+    }
+   ],
+   "safety": "Choose nothing hot, sharp or breakable. No climbing.",
+   "values": {
+    "show me each straight part": "Show me each straight part.",
+    "does it turn a corner anywhere?": "Does it turn a corner anywhere?",
+    "where does the straight part stop?": "Where does the straight part stop?",
+    "chooses something with rounded corners as only straight": "Chooses something with rounded corners as only straight.",
+    "very common in real things | the straight parts are easy to see": "This is very common in real things. The straight parts are easy to see.",
+    "slide a finger round a corner slowly: sharp or curved?": "Slide a finger around a corner slowly and ask, \"Sharp or curved?\"",
+    "chooses something with a straight part or a corner": "Chooses something with a straight part or a corner.",
+    "the round part is easy to see": "The round part is easy to see.",
+    "follow the whole edge with a finger: is any part straight? any corner?": "Follow the whole edge with a finger and ask, \"Is any part straight? Any corner?\"",
+    "chooses something that is all straight or all curved": "Chooses something that is all straight or all curved.",
+    "may have stopped at the first part of the edge": "Your child may have stopped at the first part of the edge.",
+    "follow the edge all the way round: which part is straight? which part is curved?": "Follow the edge all the way around and ask, \"Which part is straight? Which part is curved?\""
+   }
+  },
+  "strangest-that-still-counts": {
+   "title": "The strangest shape",
+   "materials": "Paper and a crayon.",
+   "setup": "Draw the usual one first: {usual}. Say the rule: {rule}.",
+   "say": "\"Draw the strangest {name} you can. It has to follow the rule.\" Then test it together: count the sides and look for a gap. Ask, \"What is strange about yours?\" Ideas: {idea}.",
+   "watch": [
+    {
+     "see": "Draws an unusual one that passes the test.",
+     "means": "Your child may know what counts and what can change.",
+     "next": "Take turns, each one stranger than the last."
+    },
+    {
+     "see": "Draws one much like the usual one.",
+     "means": "Your child may think it has to look that way, or may like it.",
+     "next": "Draw a strange one yourself and ask, \"Does it pass the test?\""
+    },
+    {
+     "see": "Draws something that fails the test.",
+     "means": "Strange came first and the rule second.",
+     "next": "Ask, \"What could we change so that it passes?\""
+    },
+    {
+     "see": "Makes wobbly lines.",
+     "means": "Hands are still learning. Count what your child meant.",
+     "next": "Lay strips of paper as the sides."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "point up, sides about the same": "pointing up, with sides about the same"
+   }
+  },
+  "mend-the-almost-shape": {
+   "title": "Mend the almost-shape",
+   "materials": "Paper, a crayon and a second sheet of paper.",
+   "setup": "Draw this, as big as a hand: {drawn}.",
+   "say": "\"This one wants to be a {name}. Something is not right yet.\" Ask, \"What is it? Can you mend it?\" The answer: {wrong}. To mend it, {fix}.",
+   "watch": [
+    {
+     "see": "Finds it, mends it and tells what was wrong.",
+     "means": "Your child may be testing the parts as well as the look.",
+     "next": "Your child draws an almost-shape for you to mend."
+    },
+    {
+     "see": "Says it is fine as it is.",
+     "means": "Your child may go by the general look. Small faults are easy to pass over.",
+     "next": "{look}"
+    },
+    {
+     "see": "Sees that something is wrong but cannot mend it.",
+     "means": "Seeing comes before drawing.",
+     "next": "Draw slowly while your child says when to stop."
+    },
+    {
+     "see": "Draws a whole new one.",
+     "means": "That works too.",
+     "next": "Ask, \"What does the new one have that the old one had not?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "an ant walks along the line: where does it fall off?": "Say, \"An ant walks along the line. Where does it fall off?\"",
+    "lay the edge of a sheet of paper along each side": "Lay the edge of a sheet of paper along each side.",
+    "touch and count each side": "Touch and count each side.",
+    "put a fingertip on each corner: which one is not sharp?": "Put a fingertip on each corner and ask, \"Which one is not sharp?\""
+   }
+  },
+  "prove-the-toy-wrong": {
+   "title": "Prove the toy wrong",
+   "materials": "A soft toy, paper, a crayon and scissors for you.",
+   "setup": "Sit the toy facing your child.",
+   "say": "In the toy's voice: \"{says}. Always!\" Ask, \"Can you draw one that is different?\" It should show the toy's words are not always so. Then, \"Tell the toy why.\" One that works: {ex}.",
+   "watch": [
+    {
+     "see": "Draws one that breaks the rule and tells why.",
+     "means": "Your child may see that one example is enough.",
+     "next": "Your child makes up a rule that really is always true."
+    },
+    {
+     "see": "Says the toy is wrong but shows nothing.",
+     "means": "Your child may know, or may have learned that toys in games are wrong.",
+     "next": "Say, \"The toy wants to see one.\""
+    },
+    {
+     "see": "Agrees with the toy.",
+     "means": "Your child may have met only the usual kind.",
+     "next": "{help} Then ask the toy again."
+    },
+    {
+     "see": "Draws one that fits what the toy said.",
+     "means": "Your child may be showing what the toy means.",
+     "next": "Say, \"Yes, that one fits. Is there one that does not?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Only you use the scissors, and they go out of reach afterward.",
+   "values": {
+    "draw a triangle, then turn the paper round": "Draw a triangle, then turn the paper around.",
+    "draw one short side, then two long ones that meet": "Draw one short side, then two long ones that meet.",
+    "draw two long sides and two short ones": "Draw two long sides and two short ones.",
+    "cut across a paper circle and feel the two corners": "Cut across a paper circle and feel the two corners.",
+    "draw a tiny square and a huge triangle, count both": "Draw a tiny square and a huge triangle and count both."
+   }
+  },
+  "tap-by-edges-and-sides": {
+   "title": "Shapes that fit",
+   "about": "This checks whether your child can tap every shape that fits a clue about its sides."
+  }
+ }
+}

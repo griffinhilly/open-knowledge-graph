@@ -1,0 +1,660 @@
+{
+ "topic": "measuring-length-nonstandard-units-1st",
+ "understand": {
+  "cover": "the count tells the length only if the units are all the same length, touch, do not overlap, lie straight and cover it from end to end",
+  "slip": "gaps and skipped parts make the count too small; overlaps and detours make it too big",
+  "unit": "a number without its unit does not tell a length",
+  "swap": "if one long unit is as long as two short ones, the count in short ones is twice the count in long ones",
+  "steady": "a good unit keeps its length each time you put it down"
+ },
+ "can": {
+  "slips": {
+   "claim": "explain",
+   "does": "tells whether a way of laying units makes the count too small or too big"
+  },
+  "compare": {
+   "claim": "recognize",
+   "does": "compares two lengths given in long and short units, or sees that the unit is missing"
+  },
+  "swap": {
+   "claim": "transfer",
+   "does": "works out the count in another unit before measuring"
+  },
+  "steady": {
+   "claim": "explain",
+   "does": "finds out by trying twice which thing makes the better unit"
+  },
+  "estimate": {
+   "claim": "produce",
+   "does": "measures a part and predicts the whole"
+  }
+ },
+ "errors": {
+  "mixes-too-small-and-too-big": {
+   "looks": "says too big for gaps, or too small for overlaps",
+   "suggests": "may know that it is wrong, but not which way",
+   "next": "lay five strips with gaps and five without along the same edge: which row needs fewer to reach the end?"
+  },
+  "misses-the-slip": {
+   "looks": "says the count is right though something went wrong",
+   "suggests": "may count without looking at how the strips lie",
+   "next": "ask: is every bit of the shelf covered, and only once?"
+  },
+  "sees-a-slip-that-is-not-there": {
+   "looks": "says a fair count is wrong",
+   "suggests": "may think that color or the starting side matters",
+   "next": "count the same row from both ends"
+  },
+  "goes-by-the-number": {
+   "looks": "takes the line with the bigger number",
+   "suggests": "may forget that the strips differ in length",
+   "next": "turn each long strip into two short ones, then compare"
+  },
+  "says-we-cannot-tell": {
+   "looks": "says we cannot tell, though both units are named",
+   "suggests": "may not turn long strips into short ones yet",
+   "next": "draw both lines with strips"
+  },
+  "forgets-to-ask-which-strips": {
+   "looks": "compares two numbers though one unit is not told",
+   "suggests": "may think a number alone is a length",
+   "next": "ask: how long would it be with long strips? and with short ones?"
+  },
+  "counts-wrong": {
+   "looks": "chooses a line that does not fit",
+   "suggests": "may have miscounted",
+   "next": "write the number of short strips beside each line"
+  }
+ },
+ "lines": {
+  "count": "somebody measures a shelf with paper strips; the strips are all the same length unless it says so; compared with a careful count, what will the number be?",
+  "count.few": "some of the shelf was not counted",
+  "count.many": "some strips were counted that the shelf did not need",
+  "count.longer": "a longer strip covers more of the shelf, so fewer strips are counted",
+  "count.shorter": "a shorter strip covers less of the shelf, so more strips are counted",
+  "count.right": "every bit of the shelf is covered once, with strips of one length",
+  "which": "one long strip is as long as two short strips; both lines are straight; which line is longer?",
+  "which.a": "counted in short strips, line A has more",
+  "which.b": "counted in short strips, line B has more",
+  "which.same": "counted in short strips, both have the same number",
+  "which.open": "it does not say which strips, and that can change the answer"
+ },
+ "tasks": [
+  {
+   "id": "too-small-too-big",
+   "can": "slips",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "count",
+    "groups": {
+     "few": "too small",
+     "many": "too big",
+     "right": "just right"
+    },
+    "items": [
+     {
+      "t": "There is a gap after every strip.",
+      "g": "few",
+      "e": {
+       "many": "mixes-too-small-and-too-big",
+       "right": "misses-the-slip"
+      }
+     },
+     {
+      "t": "The first strip lies a little inside the start.",
+      "g": "few",
+      "e": {
+       "many": "mixes-too-small-and-too-big",
+       "right": "misses-the-slip"
+      }
+     },
+     {
+      "t": "The strips stop well before the end.",
+      "g": "few",
+      "e": {
+       "many": "mixes-too-small-and-too-big",
+       "right": "misses-the-slip"
+      }
+     },
+     {
+      "t": "The counting goes: zero, one, two, three.",
+      "g": "few",
+      "e": {
+       "many": "mixes-too-small-and-too-big",
+       "right": "misses-the-slip"
+      }
+     },
+     {
+      "t": "One strip is left out of the count.",
+      "g": "few",
+      "e": {
+       "many": "mixes-too-small-and-too-big",
+       "right": "misses-the-slip"
+      }
+     },
+     {
+      "t": "The strips skip the spot where a box stands.",
+      "g": "few",
+      "e": {
+       "many": "mixes-too-small-and-too-big",
+       "right": "misses-the-slip"
+      }
+     },
+     {
+      "t": "One strip is much longer than the rest.",
+      "g": "few",
+      "e": {
+       "many": "mixes-too-small-and-too-big",
+       "right": "misses-the-slip"
+      },
+      "w": "longer"
+     },
+     {
+      "t": "One strip is much shorter than the rest.",
+      "g": "many",
+      "e": {
+       "few": "mixes-too-small-and-too-big",
+       "right": "misses-the-slip"
+      },
+      "w": "shorter"
+     },
+     {
+      "t": "The strips go around a box that stands there.",
+      "g": "many",
+      "e": {
+       "few": "mixes-too-small-and-too-big",
+       "right": "misses-the-slip"
+      }
+     },
+     {
+      "t": "The row goes on, one strip past the end.",
+      "g": "many",
+      "e": {
+       "few": "mixes-too-small-and-too-big",
+       "right": "misses-the-slip"
+      }
+     },
+     {
+      "t": "The strips are made of thick paper.",
+      "g": "right",
+      "e": {
+       "few": "sees-a-slip-that-is-not-there",
+       "many": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "Two friends lay the strips together.",
+      "g": "right",
+      "e": {
+       "few": "sees-a-slip-that-is-not-there",
+       "many": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "From end to end: no gap, no overlap, no bend.",
+      "g": "right",
+      "e": {
+       "few": "sees-a-slip-that-is-not-there",
+       "many": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "The strips overlap a little.",
+      "g": "many",
+      "e": {
+       "few": "mixes-too-small-and-too-big",
+       "right": "misses-the-slip"
+      }
+     },
+     {
+      "t": "One strip is counted twice.",
+      "g": "many",
+      "e": {
+       "few": "mixes-too-small-and-too-big",
+       "right": "misses-the-slip"
+      }
+     },
+     {
+      "t": "The strips go in a zigzag.",
+      "g": "many",
+      "e": {
+       "few": "mixes-too-small-and-too-big",
+       "right": "misses-the-slip"
+      }
+     },
+     {
+      "t": "The row starts well before the shelf does.",
+      "g": "many",
+      "e": {
+       "few": "mixes-too-small-and-too-big",
+       "right": "misses-the-slip"
+      }
+     },
+     {
+      "t": "The strips touch, in a straight line from end to end.",
+      "g": "right",
+      "e": {
+       "few": "sees-a-slip-that-is-not-there",
+       "many": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "The row is counted from the other end.",
+      "g": "right",
+      "e": {
+       "few": "sees-a-slip-that-is-not-there",
+       "many": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "The strips have many colors.",
+      "g": "right",
+      "e": {
+       "few": "sees-a-slip-that-is-not-there",
+       "many": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "One strip is moved along from mark to mark.",
+      "g": "right",
+      "e": {
+       "few": "sees-a-slip-that-is-not-there",
+       "many": "sees-a-slip-that-is-not-there"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "long-strips-short-strips",
+   "can": "compare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "which",
+    "groups": {
+     "a": "line A",
+     "b": "line B",
+     "same": "the same length",
+     "open": "we cannot tell"
+    },
+    "items": [
+     {
+      "t": "A: 4 long. B: 6 short.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-number",
+       "same": "counts-wrong",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "A: 5 long. B: 9 short.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-number",
+       "same": "counts-wrong",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "A: 3 long. B: 4 short.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-number",
+       "same": "counts-wrong",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "A: 7 short. B: 3 long.",
+      "g": "a",
+      "e": {
+       "b": "counts-wrong",
+       "same": "counts-wrong",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "A: 6 short. B: 4 long.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-number",
+       "same": "counts-wrong",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "A: 9 short. B: 5 long.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-number",
+       "same": "counts-wrong",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "A: 2 long. B: 5 short.",
+      "g": "b",
+      "e": {
+       "a": "counts-wrong",
+       "same": "counts-wrong",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "A: 8 short. B: 8 long.",
+      "g": "b",
+      "e": {
+       "a": "counts-wrong",
+       "same": "goes-by-the-number",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "A: 4 short. B: 2 long.",
+      "g": "same",
+      "e": {
+       "a": "goes-by-the-number",
+       "b": "counts-wrong",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "A: 3 long. B: 6 short.",
+      "g": "same",
+      "e": {
+       "a": "counts-wrong",
+       "b": "goes-by-the-number",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "A: 10 short. B: 5 long.",
+      "g": "same",
+      "e": {
+       "a": "goes-by-the-number",
+       "b": "counts-wrong",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "A: 1 long. B: 2 short.",
+      "g": "same",
+      "e": {
+       "a": "counts-wrong",
+       "b": "goes-by-the-number",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "A: 7 strips. B: 9 strips.",
+      "g": "open",
+      "e": {
+       "a": "forgets-to-ask-which-strips",
+       "b": "forgets-to-ask-which-strips",
+       "same": "forgets-to-ask-which-strips"
+      }
+     },
+     {
+      "t": "A: 5 long. B: 8 strips.",
+      "g": "open",
+      "e": {
+       "a": "forgets-to-ask-which-strips",
+       "b": "forgets-to-ask-which-strips",
+       "same": "forgets-to-ask-which-strips"
+      }
+     },
+     {
+      "t": "A: 4 strips. B: 6 short.",
+      "g": "open",
+      "e": {
+       "a": "forgets-to-ask-which-strips",
+       "b": "forgets-to-ask-which-strips",
+       "same": "forgets-to-ask-which-strips"
+      }
+     },
+     {
+      "t": "A: 9 strips. B: 6 strips.",
+      "g": "open",
+      "e": {
+       "a": "forgets-to-ask-which-strips",
+       "b": "forgets-to-ask-which-strips",
+       "same": "forgets-to-ask-which-strips"
+      }
+     },
+     {
+      "t": "A: 6 long. B: 9 short.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-number",
+       "same": "counts-wrong",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "A: 8 short. B: 5 long.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-number",
+       "same": "counts-wrong",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "A: 8 short. B: 4 long.",
+      "g": "same",
+      "e": {
+       "a": "goes-by-the-number",
+       "b": "counts-wrong",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "A: 6 long. B: 7 strips.",
+      "g": "open",
+      "e": {
+       "a": "forgets-to-ask-which-strips",
+       "b": "forgets-to-ask-which-strips",
+       "same": "forgets-to-ask-which-strips"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "say-the-number-first",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "4",
+      "l": "4 inches, or 10 centimeters",
+      "s": "2 inches, or 5 centimeters",
+      "k": "two",
+      "a": "8",
+      "m": "12",
+      "b": "6"
+     },
+     {
+      "n": "3",
+      "l": "6 inches, or 15 centimeters",
+      "s": "2 inches, or 5 centimeters",
+      "k": "three",
+      "a": "9",
+      "m": "12",
+      "b": "4"
+     },
+     {
+      "n": "5",
+      "l": "4 inches, or 10 centimeters",
+      "s": "2 inches, or 5 centimeters",
+      "k": "two",
+      "a": "10",
+      "m": "14",
+      "b": "7"
+     }
+    ]
+   },
+   "materials": "paper strips: some {l} long, a few {s} long | tape | no ruler for your child yet",
+   "setup": "tape line on the floor, exactly as long as {n} long strips | child covers it with long strips and counts {n} | show that {k} short strips make one long strip",
+   "ask": "ask: how many short strips will this line take? say the number first, then try only as many as you need to be sure | then: another line takes {m} short strips; how many long ones? | answers: {a} short; {b} long",
+   "watch": [
+    {
+     "see": "says the number and gives the reason: each long one is so many short ones",
+     "means": "may see how the two units hang together",
+     "next": "ask: what if a short strip were cut in half again?"
+    },
+    {
+     "see": "knows it will be more, but not how many",
+     "means": "halfway there",
+     "next": "lay short strips on one long strip, then on the next, and count on"
+    },
+    {
+     "see": "says fewer, because the strips are smaller",
+     "means": "a common slip: small unit, small number",
+     "next": "lay the first few: are we at the end yet?"
+    },
+    {
+     "see": "adds instead of making groups",
+     "means": "may see how much longer, not how many times",
+     "next": "ask: how many short ones for one long one? for two?"
+    }
+   ],
+   "safety": "tape line flat on the floor, taken up after | small paper pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "half-way-then-guess",
+   "can": "estimate",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "the couch",
+      "u": "open hands, thumb to little finger"
+     },
+     {
+      "thing": "a table",
+      "u": "spoons, laid end to end"
+     },
+     {
+      "thing": "a hallway or the longest wall",
+      "u": "feet, heel to toe"
+     }
+    ]
+   },
+   "materials": "{thing} | the unit: {u}",
+   "setup": "child measures along {thing} with {u}, but only to about the middle, and says the number",
+   "ask": "ask: how many for the whole length? how did you get that? | then go on to the end and count | ask: was your guess close? what would make the next guess better? | answer: about double the first number; your own count decides",
+   "watch": [
+    {
+     "see": "doubles, or adds the same again",
+     "means": "may use the part to know the whole",
+     "next": "ask: what if you measured only a quarter of it?"
+    },
+    {
+     "see": "guesses a number with no link to the first part",
+     "means": "may see each measure as new",
+     "next": "say: this much took so many; how much is still to go?"
+    },
+    {
+     "see": "the units leave gaps or change size",
+     "means": "normal with hands and feet",
+     "next": "ask: what could you use that never changes?"
+    },
+    {
+     "see": "the guess is off by a few",
+     "means": "that is a good guess: the middle was only judged by eye",
+     "next": "say so, and try the next thing"
+    }
+   ],
+   "safety": "clear floor, no socks on a slippery floor | choose real spoons, no knives or forks"
+  },
+  {
+   "id": "same-number-twice",
+   "can": "steady",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "heel-to-toe steps",
+      "two": "ordinary walking steps",
+      "line": "a hallway or a room",
+      "why": "walking steps are not all the same length"
+     },
+     {
+      "one": "a spoon",
+      "two": "a soft sock",
+      "line": "the edge of a table",
+      "why": "the sock stretches and crumples"
+     },
+     {
+      "one": "a stiff paper strip",
+      "two": "a strip of soft tissue paper",
+      "line": "the edge of a bed",
+      "why": "the tissue tears, stretches and slides"
+     }
+    ]
+   },
+   "materials": "{line} | to measure with: {one}, and {two}",
+   "setup": "write two headings: {one} and {two}",
+   "ask": "child measures {line} with {one}, twice, then with {two}, twice, and writes all four numbers | ask: which one gave the same number again, or nearly? which would you trust? why? | usual answer: {one}; {why} | if both came out steady: try a longer way",
+   "watch": [
+    {
+     "see": "chooses the steady one and says why",
+     "means": "may know what a good unit needs",
+     "next": "ask: what else at home would make a good unit? a bad one?"
+    },
+    {
+     "see": "chooses the one that is nicer or quicker",
+     "means": "may think of comfort, not of the number",
+     "next": "look at the four numbers together: which pair agrees?"
+    },
+    {
+     "see": "makes the second number fit the first",
+     "means": "wants to be right",
+     "next": "say: different numbers are what we are looking for"
+    },
+    {
+     "see": "numbers agree for both",
+     "means": "can happen on a short line",
+     "next": "measure something three times as long"
+    }
+   ],
+   "safety": "clear floor, no socks on a slippery floor | cloth never around a neck"
+  }
+ ],
+ "left_out": {
+  "covering a line, hands of two people, only one strip": "measuring-length-nonstandard",
+  "mixed rows, spaces on a strip": "measurement-with-non-standard-units"
+ },
+ "sources": [
+  "https://ncetm.org.uk/classroom-resources/cp-year-2-unit-14-sense-of-measure-capacity-volume-mass/",
+  "https://files.eric.ed.gov/fulltext/EJ1093323.pdf"
+ ]
+}

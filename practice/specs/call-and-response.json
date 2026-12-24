@@ -1,0 +1,332 @@
+{
+ "topic": "call-and-response",
+ "understand": {
+  "what": "one starts, the call; another one or a group answers, the response",
+  "kinds": "the answer can be an echo, or something different, or one line that is the same every time",
+  "turns": "leave room for the answer | in many songs a response starts before the call has quite ended, and that is fine too",
+  "lead": "anybody can call, and the caller can change",
+  "no_voice": "hands, feet, moves and a hum can call and answer",
+  "work": "it has helped people work together: on sailing ships a singer led and the crew answered while hauling ropes (Library of Congress); African American work songs often had a leader's line and a refrain by the crew (Carnegie Hall)"
+ },
+ "can": {
+  "reply": {
+   "claim": "produce",
+   "does": "comes in with the same reply after calls that change"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "answers a call with something that is not a copy"
+  },
+  "lead": {
+   "claim": "produce",
+   "does": "calls, and waits for the answer"
+  },
+  "work": {
+   "claim": "transfer",
+   "does": "uses a call and an answer to do a job together"
+  },
+  "tell": {
+   "claim": "explain",
+   "does": "tells an echo from a different answer"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "the-answer-stays-the-same",
+   "can": "reply",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "reply": "\"Oh yes, oh yes!\"",
+      "c1": "\"We are walking on our toes!\"",
+      "c2": "\"We are stamping on the ground!\"",
+      "c3": "\"We are turning all around!\""
+     },
+     {
+      "reply": "\"Not me, not me!\"",
+      "c1": "\"Who has a trunk just like an elephant?\"",
+      "c2": "\"Who has a shell just like a snail?\"",
+      "c3": "\"Who has a tail just like a cat?\""
+     },
+     {
+      "reply": "\"Here we come!\"",
+      "c1": "\"Hello, table, we are hungry!\"",
+      "c2": "\"Hello, spoons, we are hungry!\"",
+      "c3": "\"Hello, soup, we are hungry!\""
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "face each other | child's answer is always: {reply} | say it together twice first",
+   "ask": "say: whatever I call, you answer: {reply} | call, spoken or sung on two notes: {c1} | open a hand toward child | then: {c2} | then: {c3} | then child makes up a call",
+   "watch": [
+    {
+     "see": "answers {reply} after each call",
+     "means": "may know when it is time to come in",
+     "next": "leave out the hand: does child hear when it is time?"
+    },
+    {
+     "see": "copies the call",
+     "means": "an echo is an answer too, only not this game's one",
+     "next": "say: I say mine, you say yours; do two calls with a toy that answers first"
+    },
+    {
+     "see": "talks along with you all the time",
+     "means": "likes to join in; the turns may not be clear yet",
+     "next": "call shorter, stop, hand open"
+    },
+    {
+     "see": "says nothing, does the moves or smiles",
+     "means": "may be shy, or may need time",
+     "next": "let a knock on the floor be the answer"
+    },
+    {
+     "see": "answers something else that fits",
+     "means": "plays with it",
+     "next": "take it as the new answer"
+    }
+   ],
+   "safety": "clear floor"
+  },
+  {
+   "id": "answer-but-do-not-copy",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "call": "pat, pat, clap on knees and hands",
+      "idea": "stamp, stamp"
+     },
+     {
+      "call": "a hum that goes up, like a question",
+      "idea": "a hum that goes down"
+     },
+     {
+      "call": "two knocks on the floor",
+      "idea": "a swish with a flat hand"
+     },
+     {
+      "call": "a long, slow stretch with both arms up, no sound",
+      "idea": "curling up small"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "sit facing each other | adult's call is always: {call}",
+   "ask": "say: this is a talk with no words; I ask, you answer; do not copy me, make up your own | do the call | wait about five seconds | three rounds, the same call each time | one answer that would do: {idea} | then ask: were your answers the same, or did they change? both are fine",
+   "watch": [
+    {
+     "see": "answers with something of own",
+     "means": "may know that an answer can be different",
+     "next": "swap: child asks, you answer"
+    },
+    {
+     "see": "copies",
+     "means": "common; copying is one kind of answer",
+     "next": "say: that was an echo; now one that is not the same; show two with a toy"
+    },
+    {
+     "see": "goes on and on",
+     "means": "enjoys own music",
+     "next": "let it end, then agree: short ones, as long as mine"
+    },
+    {
+     "see": "asks: what shall I do?",
+     "means": "an open question can be hard",
+     "next": "offer two: a clap or a stamp? then: one I have not heard"
+    }
+   ],
+   "safety": "not loud close to an ear | clear floor for stamping"
+  },
+  {
+   "id": "you-are-the-caller",
+   "can": "lead",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "two or three soft toys, you move them and give their answer",
+      "anybody at home who wants to join",
+      "nobody else needed, only you two"
+     ],
+     "kind": [
+      "the voice",
+      "hands and feet",
+      "big moves and no sound"
+     ]
+    }
+   },
+   "materials": "{who}",
+   "setup": "child is the caller and calls with {kind} | the others answer with an echo first",
+   "ask": "say: you call, we answer; what will you call? | answer just as it came | on the third call answer too early, right into it | wait: what does the caller do? | then ask: would you like another kind of answer from us? tell us",
+   "watch": [
+    {
+     "see": "calls, waits, and minds when you come in early",
+     "means": "may feel that a call needs room and an answer",
+     "next": "caller now passes the job on by pointing at someone"
+    },
+    {
+     "see": "does not mind the early answer, or goes on over it",
+     "means": "fits too: in many songs the answer begins before the call has ended",
+     "next": "ask: shall we wait for the end, or come in early?"
+    },
+    {
+     "see": "calls again and again with no gap",
+     "means": "may forget the answer is part of it",
+     "next": "hold up a hand: our turn? answer, then hand down"
+    },
+    {
+     "see": "calls something very long",
+     "means": "has a lot to say",
+     "next": "answer only the end of it: is that all right?"
+    },
+    {
+     "see": "does not want to lead",
+     "means": "answering is a full part too",
+     "next": "let a toy be the caller, child moves it"
+    }
+   ],
+   "safety": "not loud close to an ear | clear floor for stamping"
+  },
+  {
+   "id": "a-song-for-a-job",
+   "can": "work",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "folding towels or small blankets together",
+      "call": "\"Take the corner in your hand!\"",
+      "reply": "\"Fold it over!\"",
+      "move": "one fold",
+      "need": "three or four towels or small blankets"
+     },
+     {
+      "job": "putting blocks or toys away",
+      "call": "\"Who can find another one?\"",
+      "reply": "\"In it goes!\"",
+      "move": "drop one in the box",
+      "need": "toys on the floor and a box"
+     },
+     {
+      "job": "pulling a box of toys along the floor",
+      "call": "\"Heavy, heavy, is the load!\"",
+      "reply": "\"Pull it now!\"",
+      "move": "one short pull each, side by side, holding the edge of the box",
+      "need": "a cardboard box with a few soft toys in it"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "a real job: {job} | you call, child answers, and on the answer both do the move | made-up words, any tune",
+   "ask": "call: {call} | answer: {reply} | on the answer: {move} | keep the same speed | after a few rounds child may call | then ask: did it help us to move at the same time? | to tell: sailors on big sailing ships did it like that, one sang and the crew answered while they pulled the ropes",
+   "watch": [
+    {
+     "see": "moves on the answer",
+     "means": "may use the answer as the sign to go",
+     "next": "child calls now, faster or slower"
+    },
+    {
+     "see": "moves all the time",
+     "means": "is busy with the job",
+     "next": "make the answer one short word: hup!"
+    },
+    {
+     "see": "sings and forgets the job",
+     "means": "the song is the better part",
+     "next": "fine; finish the song, then the job"
+    },
+    {
+     "see": "moves just after you",
+     "means": "may be watching you, not listening",
+     "next": "look away or stand side by side"
+    }
+   ],
+   "safety": "clear floor, away from stairs | cloth not over a face or round a neck | no string on the box | box without a heavy lid that can fall"
+  },
+  {
+   "id": "echo-or-answer",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t1": "clap, clap; then clap, clap",
+      "t2": "clap, clap; then stamp"
+     },
+     {
+      "t1": "la-la up; then la-la up",
+      "t2": "la-la up; then la-la down"
+     },
+     {
+      "t1": "\"Hey, you there!\"; then \"Hey, you there!\"",
+      "t2": "\"Hey, you there!\"; then \"What is it?\""
+     }
+    ],
+    "swap": [
+     "t1",
+     "t2"
+    ]
+   },
+   "materials": "two toys",
+   "setup": "toys face each other | adult plays both, with two different voices",
+   "ask": "say: listen how they talk | first talk: {t1} | second talk: {t2} | ask: in which talk was it an echo? how did you hear that? | do both again if child likes | answer: the echo is the one where the second toy did just the same as the first",
+   "watch": [
+    {
+     "see": "finds the echo and says it was the same",
+     "means": "may hear the difference between an echo and another answer",
+     "next": "child plays the second toy: echo or not? you guess"
+    },
+    {
+     "see": "finds it, cannot say why",
+     "means": "hears it; words may come later",
+     "next": "ask: can you do the echo for me?"
+    },
+    {
+     "see": "chooses the other one",
+     "means": "may mean that it is the better answer",
+     "next": "ask: which one said the same thing back?"
+    },
+    {
+     "see": "mixes up which talk was first",
+     "means": "two talks are a lot to hold",
+     "next": "play only one: same, or something different?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "copying a rhythm exactly": "rhythm-with-body has it, and echoing-patterns covers it",
+  "well-known songs from other places": "only with where the song comes from and somebody who knows it; the lesson names one",
+  "singing in tune": "never marked",
+  "any screen task": "needs a partner who waits and listens"
+ }
+}

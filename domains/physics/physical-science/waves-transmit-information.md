@@ -24,10 +24,19 @@ status: validated
 # Using Waves to Send Information: Analog and Digital Signals
 
 ## Core Idea
-Waves can carry messages from one place to another when we put a pattern into them. A drum beat, a flashing light, and a radio wave can all carry a code. An analog signal changes smoothly, copying the shape of the original sound or picture. A digital signal uses only a few set values, usually two, such as on and off or 1 and 0, and it is easier to send and copy without errors.
+A wave can carry a message when somebody puts a pattern into it. Light, sound and radio waves can all do this. The sender and the receiver must both know what the pattern means. That is called a **code**. There are two kinds of signal. An **analog** signal changes smoothly and can take any value. A **digital** signal has only a few set values, such as on and off, or 1 and 0. Digital signals are easier to copy without mistakes.
 
 ## How It's Best Learned
-Have students invent a flashlight or tapping code and send a short word across the room; then add "noise" by having classmates tap randomly and see which codes still work. Compare a smooth wavy line (analog) with a line that jumps between two levels (digital). Look at everyday examples: a phone call, a Wi-Fi signal, a TV remote, and a fiber-optic cable. Ask why a digital message can be copied many times without getting worse.
+1. Agree on a code with a friend, such as one knock for yes and two for no. Write down the key.
+2. Send five messages without a word, and count how many arrive.
+3. Let somebody tap on something else at the same time. That is noise. Mend your code until it gets through.
+4. Send a picture. Draw 5 by 5 squares, fill some, and read each row aloud, 1 for black and 0 for white. Your friend draws it.
+5. Also send how many 1s are in each row, so that a slip shows.
+6. Copy a wavy line and a row of ten 1s and 0s six times, each time from the last copy. Which one changed?
+
+If you are stuck, make the signs more different from each other.
+
+Flash a lamp slowly, no more than one flash a second, and at a wall, never into eyes: fast flashes can cause a seizure in some people. Use no laser. Clear the floor before the room goes dark. Keep sounds soft, not close to an ear.
 
 ## Common Misconceptions
 - Digital means "shown on a computer screen." (Digital means the information is coded as separate values, like 1s and 0s; a flashing light can be a digital signal.)
@@ -39,7 +48,7 @@ Have students invent a flashlight or tapping code and send a short word across t
 ```yaml
 - question: "Which of these is a digital signal?"
   type: multiple-choice
-  options: ["The smooth groove on a vinyl record", "A flashlight blinking short and long flashes in Morse code", "The changing height of a water wave", "The sound of a person humming"]
+  options: ["The smooth groove on a vinyl record", "A flashlight blinking in Morse code", "The changing height of a water wave", "The sound of a person humming"]
   answer: 1
   explanation: "Morse code uses only two kinds of flashes (short and long) with gaps between them. Each part of the message is one of a few set values, which is what makes a signal digital."
 - question: "A radio station sends sound waves through the air all the way to your radio."
@@ -48,7 +57,7 @@ Have students invent a flashlight or tapping code and send a short word across t
   explanation: "Sound waves fade quickly and travel slowly. The station sends radio waves, which are invisible light. Your radio picks up the pattern in the radio waves and uses it to make sound."
 - question: "Why can a digital music file be copied many times without losing quality?"
   type: multiple-choice
-  options: ["Digital files are made of sound waves", "Each copy only has to tell a 1 from a 0, so small errors can be fixed and the copy matches the original", "Digital copies are bigger than the original", "Computers add extra music to each copy"]
+  options: ["Digital files are made of sound waves", "Each copy only has to tell a 1 from a 0", "Digital copies are bigger than the original", "Computers add extra music to each copy"]
   answer: 1
   explanation: "A receiver only needs to decide whether each piece is a 1 or a 0. A little noise does not change that decision, so each copy can be exact."
 - question: "Design a simple light code to send the answers 'yes' and 'no' across a dark field. Explain why your code would still work if the light flickers a little."
@@ -58,12 +67,16 @@ Have students invent a flashlight or tapping code and send a short word across t
 ```
 
 ## Explainer
-People have used waves to send messages for a very long time. Drums carried signals between villages, and ships used flashing lamps at night. In each case the sender puts a pattern into a wave, and the receiver reads the pattern. The wave carries energy, but the pattern carries the information.
+A lamp that only shines tells nothing. A message needs a change that both people have agreed on. That is a **code** with a key. Whatever disturbs a signal is called **noise**, such as wind, a flicker or somebody else’s tapping.
 
-There are two main ways to put a pattern into a wave. In an analog signal, the wave changes smoothly to copy the original. When you speak into an old telephone, the electric signal goes up and down just as the air pressure of your voice does. The groove of a vinyl record wiggles in the same shape as the music. Analog signals can sound very natural, but they have a weakness. Every time the signal is sent far or copied, a little noise sneaks in. The receiver cannot tell the noise from the real signal, so the errors build up.
+A clock hand that glides, the groove of a record, a voice and the line in a thermometer are analog. They can stop anywhere.
 
-In a digital signal, the message is turned into a code that uses only a few set values, usually two. Morse code is an early example. In the 1840s, Samuel Morse's telegraph sent messages as short and long pulses of electric current. Today computers use 1s and 0s. A light can be on or off, and a radio wave can be strong or weak, to stand for 1 or 0. The receiver only has to decide which of the two values each piece is. A little noise does not change that decision, so the message arrives correctly. Digital messages can also include extra check numbers that help the receiver find and fix mistakes.
+A light switch, yes and no flashes, Morse code, braille dots, black and white squares, and 1s and 0s are digital. There is nothing between the signs, and no screen is needed.
 
-Many waves can carry digital signals. Wi-Fi and cell phones use radio waves. A TV remote uses invisible infrared light. Fiber-optic cables send pulses of light through thin glass threads, carrying huge amounts of information across oceans. Even sound can carry digital codes, as in the beeps of old modems.
+Digital signals copy well. A shaky 1 is still read as a 1 and written clean. So copy 50 is like the first, when each sign is checked. In a wavy line, small slips add up. Analog can still sound very good.
 
-The rule for a good code is the same everywhere: make each message's pattern very different from the others. Then wind, static, or a flicker will not turn "yes" into "no." Engineers use this idea when they design the signals that connect phones, computers, and satellites.
+You can send a picture as numbers, row by row: 1 for black and 0 for white. To check it, send how many 1s are in each row. If the count does not fit, ask for the row again.
+
+A good code has signs that are very different, such as one long flash and three short ones.
+
+Radio stations send radio waves, a kind of light we cannot see. The radio turns the pattern back into sound. Most TV remotes blink with infrared light, which we cannot see either. Glass threads carry flashes of light under the sea.

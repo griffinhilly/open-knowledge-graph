@@ -1,0 +1,149 @@
+{
+ "title": "Clouds and rain",
+ "intro": "Your child is learning that clouds are tiny drops or ice crystals made when rising air cools, and that their shapes hint at the weather. Most clouds give no rain.",
+ "errors": {
+  "goes-by-the-color": {
+   "means": "Gray may look like rain to your child, and white like sunshine.",
+   "next": "Ask, \"Is it flat or a heap? Is it high or low?\" Then think about the color."
+  },
+  "mixes-heap-and-tower": {
+   "means": "Both look like cauliflower, though one may be miles tall.",
+   "next": "Ask, \"Is it wider than tall, or taller than wide? Is the bottom dark?\""
+  },
+  "mixes-the-layers": {
+   "means": "The low gray sheet and the high thin streaks can both cover much of the sky.",
+   "next": "Ask, \"Does it look near or very far up? Do things on the ground still have sharp shadows?\" Sharp shadows mean thin high cloud. No sharp shadows means a thick low sheet. Never look at the sun to check."
+  },
+  "every-cloud-rains": {
+   "means": "Rain does come from clouds, so it may seem that every cloud rains in the end.",
+   "next": "Count the clouds you see this week, and how many rain."
+  },
+  "cloud-is-a-thing": {
+   "means": "A cloud may look like cotton, smoke or a bag of water from below.",
+   "next": "Remember fog: it is a cloud on the ground, and you can walk through it."
+  },
+  "names-not-firm": {
+   "means": "Your child may not know the four names well yet.",
+   "next": "Draw the four clouds side by side: heap, flat sheet, high wisp, giant tower. Then read the clue again."
+  },
+  "misses-the-danger": {
+   "means": "A storm may seem far off to your child while it is still dry.",
+   "next": "Say the rule together: \"Dark tower of cloud or thunder: out of the water, into a building, never under a tree.\""
+  }
+ },
+ "tasks": {
+  "which-cloud": {
+   "title": "Which cloud is it?",
+   "about": "This checks whether your child can tell four kinds of cloud by look and by weather."
+  },
+  "rain-or-no-rain": {
+   "title": "Rain or no rain",
+   "about": "This checks whether your child can explain why a cloud rains, stays up or looks dark."
+  },
+  "drops-that-join": {
+   "title": "Drops that join",
+   "materials": "A smooth, see-through plastic lid or a plastic plate, {tool}, plain water and a towel.",
+   "setup": "Tilt the lid a little over the towel. Then {how}. Many tiny drops should sit still.",
+   "say": "Ask, \"What must happen before a drop runs down?\" Add a little more water at a time. Usual result: small drops stay. When some touch, they join. A big one suddenly runs and picks up others on its way. Ask, \"How is that like a cloud that begins to rain? What is different?\" In a cloud the drops float in air, and nothing tilts.",
+   "values": {
+    "your fingertips": "your fingertips",
+    "a spray bottle set to a fine mist": "a spray bottle set to a fine mist"
+   },
+   "watch": [
+    {
+     "see": "Says that joined drops are heavier and then run.",
+     "means": "Your child has the main idea of how rain starts.",
+     "next": "Ask, \"So why do most clouds not rain?\""
+    },
+    {
+     "see": "Says the lid was full.",
+     "means": "That is close, and it fits what you see here.",
+     "next": "Ask, \"Is a cloud a container that can be full? Or is it about the size of the drops?\""
+    },
+    {
+     "see": "Water runs at once.",
+     "means": "There is too much water, or the lid is too steep.",
+     "next": "Wipe it dry, hold it flatter and use finer drops."
+    }
+   ],
+   "safety": "Plain water only, not a bottle that held a cleaner. Not into faces. Wipe the wet floor."
+  },
+  "cloud-diary": {
+   "title": "Cloud diary",
+   "materials": "Paper, a pencil and the four cloud names from the lesson, with a small sketch of each.",
+   "setup": "Stand in the shade of a building, or look out of a window, with your backs to the sun.",
+   "say": "Say, \"For five days, {when}, draw the clouds you see. Write a name, or a question mark.\" Then, \"Guess: dry or rain by the time you look again?\" Later, {then}, say, \"Write what really came.\" On day five ask, \"Which clouds were a good hint? Which fooled us?\" Two or three kinds at once are common, and a sky without clouds goes in the diary too.",
+   "watch": [
+    {
+     "see": "Uses shape and height, not only color.",
+     "means": "Your child looks as weather watchers do.",
+     "next": "Ask, \"Which cloud would make you leave the pool?\""
+    },
+    {
+     "see": "Writes rain for every gray sky.",
+     "means": "This is a common guess.",
+     "next": "Count at the end: how many gray skies stayed dry?"
+    },
+    {
+     "see": "No cloud fits the four names.",
+     "means": "That is quite right, since there are many more kinds.",
+     "next": "Write what it looks like. Altocumulus, for example, is a high flock of small puffs."
+    }
+   ],
+   "safety": "Never look at the sun, also not through cloud or sunglasses. Thunder or lightning: go in at once, into a building or a closed car with a metal roof, and wait until 30 minutes after the last thunder. Never under a tree. Indoors stay away from windows, doors, taps, bath and plugged-in things. Window: closed or guarded, no climbing."
+  },
+  "why-is-it-dark": {
+   "title": "Why is it dark?",
+   "materials": "You need {stuff}, a flashlight and a dim room.",
+   "setup": "Hold one layer flat between you, a little above eye height. You shine the light on it from above, and your child looks from below.",
+   "say": "Say, \"The light is the sun, and this is a cloud.\" Ask, \"What will you see from below when the cloud gets thicker?\" Use {n} layers. It looks darker each time. Then look at it from above: still white. Ask, \"Did it get dirty? So why is a storm cloud dark below? What would a pilot see from above?\"",
+   "watch": [
+    {
+     "see": "Says that less light gets through.",
+     "means": "Your child has the reason.",
+     "next": "Ask, \"Is a dark cloud always a rain cloud?\" No, but a thick one has more water in it."
+    },
+    {
+     "see": "Says it is because of the shadow.",
+     "means": "That is a good way to say it.",
+     "next": "Ask, \"Whose shadow is it?\" It is the cloud's own upper part."
+    },
+    {
+     "see": "Sees no difference.",
+     "means": "The room is too bright, or the light too strong.",
+     "next": "Make it darker, or add layers."
+    }
+   ],
+   "safety": "Flashlight never into eyes: hold the paper between the light and the face. Clear the floor in a dim room. No hot lamp near paper."
+  }
+ },
+ "lines": {
+  "cloud-kinds": "Which kind of cloud is it? Tap one. Then tap the check mark.",
+  "cloud-kinds.cu": "Cumulus clouds are white heaps with blue sky between them. They mostly mean fair weather.",
+  "cloud-kinds.st": "Stratus is a low, flat, gray sheet. It brings dull weather, sometimes drizzle.",
+  "cloud-kinds.ci": "Cirrus clouds are thin wisps of ice very high up. Often a change of weather is on its way.",
+  "cloud-kinds.cb": "Cumulonimbus is a giant tower with a dark base. It is a thunderstorm cloud.",
+  "cloud-kinds.r5": "Many cumulus clouds need sun-warmed ground. When it cools, they fade away.",
+  "cloud-kinds.r10": "Fog is a stratus cloud that touches the ground.",
+  "cloud-kinds.r17": "The tower grows until it can rise no higher. Then its top spreads out like an anvil.",
+  "cloud-kinds.r20": "A cumulus that keeps growing can become a cumulonimbus. Go into a building before it is overhead.",
+  "cloud-why.dark": "Why is it so dark? Tap one. Then tap the check mark.",
+  "cloud-why.dark.why": "In a thick cloud most light goes back up or to the sides. From a plane above, the same cloud shines white.",
+  "cloud-why.up": "Why does the cloud drop not fall on you? Tap one. Then tap the check mark.",
+  "cloud-why.up.why": "Tiny drops sink so slowly that rising air holds them up.",
+  "cloud-why.fair": "Where did they go? Tap one. Then tap the check mark.",
+  "cloud-why.fair.why": "Most clouds never rain. Their drops dry up into the air again.",
+  "cloud-why.grow": "What comes next, if this goes on? Tap one. Then tap the check mark.",
+  "cloud-why.grow.why": "Rain begins when drops, or crystals of ice, have grown heavy.",
+  "cloud-why.mount": "Why just there? Tap one. Then tap the check mark.",
+  "cloud-why.mount.why": "Air cools as it rises. When it is cooler, its water gas turns to drops.",
+  "cloud-why.fog": "What are you walking through? Tap one. Then tap the check mark.",
+  "cloud-why.fog.why": "Fog is made like a cloud, of tiny drops. Water as a gas cannot be seen.",
+  "cloud-why.hair": "What would a careful sky watcher say? Tap one. Then tap the check mark.",
+  "cloud-why.hair.why": "Cirrus often comes before a change. It is a hint and not a promise.",
+  "cloud-why.tower": "What is the best thing to do? Tap one. Then tap the check mark.",
+  "cloud-why.tower.why": "A tower like this can send lightning before any rain falls.",
+  "cloud-why.plane": "What do you see? Tap one. Then tap the check mark.",
+  "cloud-why.plane.why": "A cloud is mist: tiny drops with a lot of air between them."
+ }
+}

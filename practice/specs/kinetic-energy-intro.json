@@ -1,0 +1,593 @@
+{
+ "topic": "kinetic-energy-intro",
+ "understand": {
+  "what": "kinetic energy is the energy a thing has because it moves",
+  "both": "it grows with mass and with speed",
+  "speed": "speed counts more: twice as heavy gives twice as much, twice as fast gives four times as much",
+  "zero": "a thing at rest has none, however heavy it is; it may have stored energy",
+  "where": "when a thing slows, the energy goes into warmth, a little sound, or into whatever it pushes along",
+  "not_speed": "it is not the same as speed: a fly and a truck at one speed have very different amounts"
+ },
+ "can": {
+  "more": {
+   "claim": "recognize",
+   "does": "says which of two has more energy of motion"
+  },
+  "how": {
+   "claim": "explain",
+   "does": "explains doubling, stopping and passing on"
+  },
+  "mass": {
+   "claim": "explain",
+   "does": "tests what mass does at equal start"
+  },
+  "match": {
+   "claim": "transfer",
+   "does": "makes a light and a heavy thing hit equally hard"
+  },
+  "answer": {
+   "claim": "explain",
+   "does": "answers a wrong claim with a reason or a test"
+  }
+ },
+ "errors": {
+  "weight-only": {
+   "looks": "goes by weight and forgets speed",
+   "suggests": "heavy things look powerful",
+   "next": "ask: is it moving at all?"
+  },
+  "speed-only": {
+   "looks": "goes by speed and forgets mass",
+   "suggests": "a common idea among children",
+   "next": "ask: which would you rather stop with your foot: a ball or a cart?"
+  },
+  "still-things-have-it": {
+   "looks": "gives energy of motion to a thing at rest",
+   "suggests": "stored energy and motion are easily mixed up",
+   "next": "ask: is it moving right now?"
+  },
+  "slow-means-none": {
+   "looks": "says slow things have none",
+   "suggests": "slow looks like nothing",
+   "next": "ask: could the snail push a crumb?"
+  },
+  "double-means-double": {
+   "looks": "says twice as fast gives twice as much",
+   "suggests": "most things grow like that",
+   "next": "roll one car from a mark, then from a start four times as high: about twice as fast; how far does the box go?"
+  },
+  "energy-is-gone": {
+   "looks": "says the energy is gone when the thing stops",
+   "suggests": "people say it like that",
+   "next": "listen to the bump, or rub your palms together and stop: where did some of it go?"
+  },
+  "heavier-rolls-faster": {
+   "looks": "says the heavy one gets much faster on the same ramp",
+   "suggests": "fits the idea that heavy things fall faster",
+   "next": "let both go side by side"
+  },
+  "direction-counts": {
+   "looks": "thinks the direction changes the amount",
+   "suggests": "plus and minus on a line may be behind it",
+   "next": "ask: does the box slide less if we roll from the other side?"
+  }
+ },
+ "lines": {
+  "kin": "which one has more energy of motion? a number means miles in one hour",
+  "kin.f": "it is heavier, or faster, or the only one of the two that moves",
+  "kin.s": "it is heavier, or faster, or the only one of the two that moves",
+  "kin.much": "it is slower, but so many thousand times heavier that it still has more",
+  "kin.rest": "the thing at rest may have stored energy, but only a moving thing has energy of motion",
+  "ke.double": "how much energy of motion does it have now?",
+  "ke.double.why": "twice as fast gives 2 × 2 times as much",
+  "ke.mass": "how much more energy of motion does it have?",
+  "ke.mass.why": "twice as heavy gives twice as much; only twice as fast gives 4 times as much",
+  "ke.brake": "about how much does it need at 60?",
+  "ke.brake.why": "twice as fast means four times the energy for the brakes to take away: 4 × 45",
+  "ke.triple": "how much energy of motion does it have now?",
+  "ke.triple.why": "3 × 3 = 9",
+  "ke.stop": "where is most of its energy of motion now?",
+  "ke.stop.why": "rubbing turned it into warmth; much of it is too little to feel",
+  "ke.pass": "what happened to the energy?",
+  "ke.pass.why": "the click you hear and a tiny bit of warmth took the rest",
+  "ke.ramp": "how do they get to the bottom?",
+  "ke.ramp.why": "gravity pulls the heavy one harder, and it is also harder to speed up",
+  "ke.cup": "which cup slides farther?",
+  "ke.cup.why": "at the same speed, more mass brings more energy",
+  "ke.fly": "what is the same?",
+  "ke.fly.why": "the truck is many million times heavier and has that much more energy",
+  "ke.left": "when did it have more energy of motion?",
+  "ke.left.why": "only mass and speed count",
+  "ke.snail": "does it have energy of motion?",
+  "ke.snail.why": "whatever moves has some",
+  "ke.wind": "why?",
+  "ke.wind.why": "what the windmill gained, the moving air lost",
+  "kin.heavier": "both go equally fast, and this one is heavier",
+  "kin.faster": "the same thing, and this time it is faster",
+  "kin.moves": "the other one stands still, so it has none, however heavy it is"
+ },
+ "tasks": [
+  {
+   "id": "more-energy-of-motion",
+   "can": "more",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "kin",
+    "groups": {
+     "f": "the first one",
+     "s": "the second one"
+    },
+    "items": [
+     {
+      "t": "A full bus at 30 and an empty bus at 30",
+      "g": "f",
+      "e": {
+       "s": "speed-only"
+      },
+      "w": "heavier"
+     },
+     {
+      "t": "A ball at 20 and the same ball at 10",
+      "g": "f",
+      "e": {
+       "s": "weight-only"
+      },
+      "w": "faster"
+     },
+     {
+      "t": "A bowling ball and a tennis ball, both at 5",
+      "g": "f",
+      "e": {
+       "s": "speed-only"
+      },
+      "w": "heavier"
+     },
+     {
+      "t": "A crawling snail and a parked truck",
+      "g": "f",
+      "e": {
+       "s": "weight-only"
+      },
+      "w": "moves"
+     },
+     {
+      "t": "A truck at walking speed and a baseball just thrown",
+      "g": "f",
+      "e": {
+       "s": "speed-only"
+      },
+      "w": "much"
+     },
+     {
+      "t": "The same car at 60 and at 30",
+      "g": "f",
+      "e": {
+       "s": "weight-only"
+      },
+      "w": "faster"
+     },
+     {
+      "t": "A rolling pea and a rock on a high cliff",
+      "g": "f",
+      "e": {
+       "s": "still-things-have-it"
+      },
+      "w": "rest"
+     },
+     {
+      "t": "A strong wind and the same air as a light breeze",
+      "g": "f",
+      "e": {
+       "s": "weight-only"
+      },
+      "w": "faster"
+     },
+     {
+      "t": "A loaded cart and an empty cart, rolling side by side",
+      "g": "f",
+      "e": {
+       "s": "speed-only"
+      },
+      "w": "heavier"
+     },
+     {
+      "t": "A drifting iceberg and a flying fly",
+      "g": "f",
+      "e": {
+       "s": "speed-only"
+      },
+      "w": "much"
+     },
+     {
+      "t": "A parked bus and a flying bee",
+      "g": "s",
+      "e": {
+       "f": "weight-only"
+      },
+      "w": "moves"
+     },
+     {
+      "t": "A heavy ball on a high roof and a rolling marble",
+      "g": "s",
+      "e": {
+       "f": "still-things-have-it"
+      },
+      "w": "rest"
+     },
+     {
+      "t": "A skater at 5 and the same skater at 10",
+      "g": "s",
+      "e": {
+       "f": "weight-only"
+      },
+      "w": "faster"
+     },
+     {
+      "t": "An empty wagon and a full wagon, at one speed",
+      "g": "s",
+      "e": {
+       "f": "speed-only"
+      },
+      "w": "heavier"
+     },
+     {
+      "t": "A light ball and a heavy ball, equally fast",
+      "g": "s",
+      "e": {
+       "f": "speed-only"
+      },
+      "w": "heavier"
+     },
+     {
+      "t": "An arrow on a drawn bow and the same arrow in flight",
+      "g": "s",
+      "e": {
+       "f": "still-things-have-it"
+      },
+      "w": "rest"
+     },
+     {
+      "t": "The same bike at 8 and at 12",
+      "g": "s",
+      "e": {
+       "f": "weight-only"
+      },
+      "w": "faster"
+     },
+     {
+      "t": "A ping-pong ball and a golf ball, both at 10",
+      "g": "s",
+      "e": {
+       "f": "speed-only"
+      },
+      "w": "heavier"
+     },
+     {
+      "t": "A truck at a red light and a walking ant",
+      "g": "s",
+      "e": {
+       "f": "weight-only"
+      },
+      "w": "moves"
+     },
+     {
+      "t": "A bullet train standing at the station and a slow snail",
+      "g": "s",
+      "e": {
+       "f": "weight-only"
+      },
+      "w": "moves"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "double-stop-pass-on",
+   "can": "how",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "ke",
+    "items": [
+     {
+      "id": "double",
+      "show": "The same ball rolls twice as fast as before.",
+      "a": "4 times as much",
+      "no": {
+       "2 times as much": "double-means-double",
+       "Just as much, as it is the same ball": "weight-only"
+      }
+     },
+     {
+      "id": "mass",
+      "show": "Two carts roll equally fast. One is twice as heavy.",
+      "a": "2 times as much",
+      "no": {
+       "4 times as much": "double-means-double",
+       "The same, as both are equally fast": "speed-only"
+      }
+     },
+     {
+      "id": "brake",
+      "show": "A car at 30 needs about 45 feet of hard braking to stop.",
+      "a": "180 feet",
+      "no": {
+       "90 feet": "double-means-double",
+       "45 feet": "weight-only"
+      }
+     },
+     {
+      "id": "triple",
+      "show": "A bike goes 3 times as fast as before.",
+      "a": "9 times as much",
+      "no": {
+       "3 times as much": "double-means-double",
+       "6 times as much": "double-means-double"
+      }
+     },
+     {
+      "id": "stop",
+      "show": "A bike brakes and stands still.",
+      "a": "In warm brakes, wheels and air",
+      "no": {
+       "It is gone.": "energy-is-gone",
+       "Still in the bike, waiting": "still-things-have-it"
+      }
+     },
+     {
+      "id": "pass",
+      "show": "A rolling marble hits a resting one. The first one stops, and the second one rolls off.",
+      "a": "Most of it passed to the second marble.",
+      "no": {
+       "It was used up in the bump.": "energy-is-gone",
+       "The second marble used its own energy of motion.": "still-things-have-it"
+      }
+     },
+     {
+      "id": "ramp",
+      "show": "A light and a heavy ball of the same size and kind start side by side at the top of a ramp.",
+      "a": "At about the same time",
+      "no": {
+       "The heavy one much sooner": "heavier-rolls-faster",
+       "The heavy one in half the time": "heavier-rolls-faster"
+      }
+     },
+     {
+      "id": "cup",
+      "show": "A light and a heavy toy car come off the same ramp equally fast. Each one hits a paper cup.",
+      "a": "The one hit by the heavy car",
+      "no": {
+       "The one hit by the light car": "speed-only",
+       "Both slide equally far": "speed-only"
+      }
+     },
+     {
+      "id": "fly",
+      "show": "A fly and a truck both move at 5 miles per hour.",
+      "a": "Only their speed",
+      "no": {
+       "Their energy of motion": "speed-only",
+       "Their speed and their energy": "speed-only"
+      }
+     },
+     {
+      "id": "left",
+      "show": "A ball rolls to the left. Later it rolls to the right, just as fast.",
+      "a": "Both times the same",
+      "no": {
+       "On the way to the right": "direction-counts",
+       "On the way to the left": "direction-counts"
+      }
+     },
+     {
+      "id": "snail",
+      "show": "A snail crawls up a wall.",
+      "a": "Yes, a very small amount.",
+      "no": {
+       "No, it is far too slow.": "slow-means-none",
+       "No, only machines and balls do.": "slow-means-none"
+      }
+     },
+     {
+      "id": "wind",
+      "show": "Wind turns a big windmill. Behind the windmill the air moves more slowly.",
+      "a": "It gave some energy to the windmill.",
+      "no": {
+       "The windmill cools the air down.": "energy-is-gone",
+       "The air got tired on the way.": "energy-is-gone"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "light-car-heavy-car",
+   "can": "mass",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "order": [
+      "empty car first",
+      "loaded car first"
+     ],
+     "more": [
+      "what if we loaded it twice as much?",
+      "what would happen with a heavier box?",
+      "where did the energy of the car go when the box had stopped?"
+     ]
+    }
+   },
+   "materials": "a toy car with room to load, or a small box on it | coins and tape | a board and books as a ramp | a small empty light box, such as one for tea bags | a ruler",
+   "setup": "ramp on two books | box at the foot of the ramp, a closed side toward the car | {order}",
+   "ask": "say: let go at the top, no push | three goes empty and three loaded; write down how far the box slides | ask before: does the loaded car roll down faster? does it push the box farther? | usual result: about equally fast, and the loaded one pushes the box farther | ask: how can that be, if it is not faster? | ask: {more}",
+   "watch": [
+    {
+     "see": "says mass counts as well as speed",
+     "means": "has the second half of the idea",
+     "next": "ask: could a light car ever do as much?"
+    },
+    {
+     "see": "says the loaded one was faster",
+     "means": "that is what many people expect",
+     "next": "race two cars side by side, one loaded"
+    },
+    {
+     "see": "says it is stronger, or has more force",
+     "means": "everyday words for it",
+     "next": "ask: what does it have more of when it gets to the box?"
+    },
+    {
+     "see": "loaded car rubs or swerves",
+     "means": "load touches a wheel or sits to one side",
+     "next": "tape the load low, in the middle"
+    }
+   ],
+   "safety": "coins and small cars: choking risk for a child under 3 or one who mouths things | stack that cannot topple; pick up the car after"
+  },
+  {
+   "id": "make-it-a-tie",
+   "can": "match",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "fixed": "the loaded car, started low on the ramp,",
+      "other": "the empty car",
+      "tool": "where it starts on the ramp",
+      "ans": "the empty car must start higher, so that it comes in faster"
+     },
+     {
+      "fixed": "the empty car, started at the top,",
+      "other": "the loaded car",
+      "tool": "where it starts on the ramp",
+      "ans": "the loaded car must start lower, so that it comes in slower"
+     },
+     {
+      "fixed": "the empty car, started at the top,",
+      "other": "the empty car on a slightly flatter ramp, one thin book less,",
+      "tool": "the load",
+      "ans": "it comes in slower now, so it needs more mass"
+     }
+    ]
+   },
+   "materials": "two toy cars, or one car and a load of coins with tape | a board and a stack of thin books as a ramp | a small empty light box, such as one for tea bags | a ruler | paper",
+   "setup": "let {fixed} push the box three times; the box stands at the foot, a closed side toward the car; mark the usual place where the box stops",
+   "ask": "say: now make {other} push the box just as far. you may change only one thing: {tool} | child tries, writes each try down | answer: {ans} | ask: which one was faster at the bottom? so what did each one have more of?",
+   "watch": [
+    {
+     "see": "changes the start a little at a time and writes it down",
+     "means": "works like a tester",
+     "next": "ask: is it a tie every time, or only once?"
+    },
+    {
+     "see": "gives it a push by hand",
+     "means": "quick, and it hides the reason",
+     "next": "say: only gravity may help"
+    },
+    {
+     "see": "says a tie is impossible, as one is heavier",
+     "means": "goes by mass only",
+     "next": "ask: what else can a car have more of?"
+    },
+    {
+     "see": "finds a tie and says why",
+     "means": "puts mass and speed together",
+     "next": "ask: how about a car with three loads?"
+    }
+   ],
+   "safety": "coins and small cars: choking risk for a child under 3 or one who mouths things | stack that cannot topple | no throwing"
+  },
+  {
+   "id": "answer-this",
+   "can": "answer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "a parked truck has the most energy of motion, since nothing here is heavier",
+      "ans": "it does not move, so it has none; a walking ant has more"
+     },
+     {
+      "claim": "speed and energy of motion are the same thing",
+      "ans": "a fly and a truck at one speed: try to stop each; or a light and a heavy car against a small empty box"
+     },
+     {
+      "claim": "when my bike stops, its energy is gone",
+      "ans": "the brakes, the wheels and the air are a bit warmer; energy moved on"
+     },
+     {
+      "claim": "if I ride twice as fast, I need twice as much road to stop",
+      "ans": "more like four times, on the same road with the same braking"
+     },
+     {
+      "claim": "a slow truck can have more energy of motion than a fast baseball",
+      "ans": "true: the truck is so much heavier that it makes up for the speed"
+     },
+     {
+      "claim": "a heavy sled pulled slowly has more energy than a light sled",
+      "ans": "you cannot tell yet: how fast is the light one?"
+     }
+    ]
+   },
+   "materials": "things for a test, if you want: a ball, a toy car, a small empty box",
+   "setup": "you play a friend who says: {claim}",
+   "ask": "say it as if you meant it | child answers with a reason, an example or a test | do not help for a while; ask only: how do you know? | a good answer: {ans} | then child makes a claim, true or false, and you must find out which",
+   "watch": [
+    {
+     "see": "brings an example",
+     "means": "strong: one good example beats a rule",
+     "next": "ask: can you show it with the things here?"
+    },
+    {
+     "see": "says only: that is wrong",
+     "means": "knows it, cannot yet say why",
+     "next": "ask: what would we see if the claim were right?"
+    },
+    {
+     "see": "agrees with the claim",
+     "means": "can be right, since one of the claims is true; or you sounded sure",
+     "next": "ask: how do you know? shall we test it?"
+    },
+    {
+     "see": "says: yes, but",
+     "means": "many claims are half true",
+     "next": "ask: which half?"
+    }
+   ],
+   "safety": "small things: choking risk for a child under 3 or one who mouths things | roll, do not throw"
+  }
+ ],
+ "left_out": {
+  "where energy is stored": "potential-energy-intro and what-is-energy do it",
+  "the formula": "later"
+ },
+ "sources": [
+  "https://www.cpp.edu/respect/resources/documents_4th/gr4.et_common_student_ideas.pdf",
+  "https://van.physics.illinois.edu/ask/listing/136",
+  "https://waps.cfa.harvard.edu/mosart/misconceptions.php (summary only)",
+  "https://www.physicsclassroom.com/PhysicsClassroom/media/interactive/Stopping%20Distance/StoppingDistancev2.html (summary only)"
+ ]
+}

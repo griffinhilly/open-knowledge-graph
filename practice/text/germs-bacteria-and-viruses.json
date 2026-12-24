@@ -1,0 +1,159 @@
+{
+ "title": "Germs: bacteria and viruses",
+ "intro": "Your child is learning that bacteria are living cells, while a virus is much smaller and makes copies only inside a living cell. Most kinds of bacteria do no harm, and antibiotics work on bacteria and not on viruses.",
+ "errors": {
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and ask what it does or where it belongs."
+  },
+  "mixes-the-two-kinds": {
+   "means": "Your child may use germ as one word for everything, or may be guessing.",
+   "next": "Ask, \"Does it need somebody else's cell?\""
+  },
+  "all-bacteria-are-bad": {
+   "means": "Your child has mostly heard of the bad ones.",
+   "next": "Find yogurt with live cultures on a label."
+  },
+  "pills-for-everything": {
+   "means": "Your child may have seen pills help before.",
+   "next": "Ask, \"Which kind of germ gives you a cold?\""
+  },
+  "goes-by-what-it-sees": {
+   "means": "Your child may think a cause has to be seen or felt.",
+   "next": "Ask, \"How small is a germ?\""
+  },
+  "thinks-a-virus-grows-alone": {
+   "means": "Your child may think of viruses as tiny animals.",
+   "next": "Say, \"A virus is like a plan with no workshop. It needs a cell.\""
+  }
+ },
+ "lines": {
+  "bac-or-vir": "Bacteria or virus? Tap one. Then tap the check mark.",
+  "bac-or-vir.bac": "This fits bacteria: living cells that can grow and split on their own.",
+  "bac-or-vir.vir": "This fits a virus: genes in a coat of protein. It needs a living cell to make copies.",
+  "germs.cold": "Why? Tap one. Then tap the check mark.",
+  "germs.cold.why": "Antibiotics work on bacteria only. A cold comes from a virus, and the body fights it off.",
+  "germs.leftover": "What is right? Tap one. Then tap the check mark.",
+  "germs.leftover.why": "Many sore throats come from viruses. The wrong medicine can do harm, so a doctor decides.",
+  "germs.clean": "Why wash them before lunch? Tap one. Then tap the check mark.",
+  "germs.clean.why": "Looking cannot tell you whether germs are there.",
+  "germs.spray": "Is that good news? Tap one. Then tap the check mark.",
+  "germs.spray.why": "Bacteria help us break down food and turn dead leaves into soil. And viruses would still be there.",
+  "germs.soap": "What happens to the germs? Tap one. Then tap the check mark.",
+  "germs.soap.why": "Soap loosens dirt, oil and germs, and the water carries them off.",
+  "germs.coat": "What is the cold caused by? Tap one. Then tap the check mark.",
+  "germs.coat.why": "Without the virus there is no cold, however chilly it is.",
+  "germs.handle": "Does it make more of itself there? Tap one. Then tap the check mark.",
+  "germs.handle.why": "A virus needs a living cell to make copies. It can still be carried to a nose, so wash your hands.",
+  "germs.soup": "What can happen? Tap one. Then tap the check mark.",
+  "germs.soup.why": "Bacteria find food in the soup and split again and again. That is why food goes in the fridge.",
+  "germs.vaccine": "What does it do? Tap one. Then tap the check mark.",
+  "germs.vaccine.why": "The body learns to know the germ, so it can fight fast later.",
+  "bac-or-vir.useful": "This is useful work done by bacteria. Most kinds of bacteria do no harm.",
+  "bac-or-vir.strep": "Strep throat comes from bacteria. Many other sore throats come from viruses, so a doctor tests.",
+  "bac-or-vir.ill": "This illness comes from a virus. Antibiotics do nothing to it.",
+  "bac-or-vir.works": "Antibiotics attack parts that bacteria have and viruses do not.",
+  "bac-or-vir.nothing": "A virus has none of the parts that antibiotics attack.",
+  "bac-or-vir.size": "A virus is much smaller than a bacterium, often about ten times smaller across."
+ },
+ "tasks": {
+  "which-kind": {
+   "title": "Which kind",
+   "about": "Your child tells bacteria and viruses apart by what they are and do."
+  },
+  "why-is-that": {
+   "title": "Why is that",
+   "about": "Your child gives the reason in an everyday scene."
+  },
+  "from-one-to-many": {
+   "title": "From one to many",
+   "materials": "About 40 small paper scraps, or dots drawn with a pen, and paper. Also: {extra}.",
+   "setup": "Show {kind}. Start with one.",
+   "say": "Ask, \"How many will there be after five rounds? Write down your guess.\" Then play it: {rule}. Count after each round. The count: {count}. Ask, \"What does this kind of germ need, so that it can go on?\" It needs {need}.",
+   "watch": [
+    {
+     "see": "Guesses 5 or 10, and is surprised.",
+     "means": "This is very common, since growing by rounds is hard to feel.",
+     "next": "Go on to round six on paper and see what happens to the pile."
+    },
+    {
+     "see": "Says what the germ needs.",
+     "means": "Your child may see the difference between the two kinds.",
+     "next": "Ask, \"So what would stop it?\""
+    },
+    {
+     "see": "Lets the virus split by itself.",
+     "means": "Your child mixes the two kinds.",
+     "next": "Ask, \"Who does the work of copying here?\""
+    },
+    {
+     "see": "Asks if this happens in the body right now.",
+     "means": "It is a good question.",
+     "next": "Say, \"Most kinds in us are harmless, and the body's defenses keep watch.\""
+    }
+   ],
+   "safety": "Small scraps are not for a child under 3 or one who mouths things. The speed is made up; real germs differ."
+  },
+  "how-small": {
+   "title": "How small",
+   "materials": "A ruler, a large sheet of paper and {pen}.",
+   "setup": "The real ones are far too small to see, so draw them much larger. The smallest comes first: draw {start} as a virus.",
+   "say": "Say, \"A middling bacterium is about ten times as wide. Draw it. A cell from your body is often about ten times as wide as that, or more. Does it fit on the paper?\" The three widths: {sizes}. Ask, \"Why can a virus fit inside a cell, and even inside a bacterium?\"",
+   "watch": [
+    {
+     "see": "Measures ten times the width, twice.",
+     "means": "Your child may have a feel for the sizes.",
+     "next": "Ask, \"What would you need for a grain of sand?\" It would take a hall, not a sheet."
+    },
+    {
+     "see": "Draws a bit larger each time.",
+     "means": "Ten times is hard to picture.",
+     "next": "Lay ten of the small ones side by side along the ruler."
+    },
+    {
+     "see": "Draws faces and legs on them.",
+     "means": "They look like that in cartoons.",
+     "next": "Enjoy it, then ask which part a real one does not have."
+    },
+    {
+     "see": "Says a germ is a kind of insect.",
+     "means": "Your child has seen such pictures.",
+     "next": "Say, \"Bacteria are single cells, much smaller than any insect.\""
+    }
+   ],
+   "safety": "Keep pencil points down when walking about."
+  },
+  "what-would-you-say": {
+   "title": "What would you say",
+   "materials": "None.",
+   "setup": "Say, \"Someone tells you: {claim}.\"",
+   "say": "Ask, \"What is right in it, and what is not? What would you answer?\" A possible answer: {answer}. Ask, \"How could you check it?\"",
+   "watch": [
+    {
+     "see": "Finds the part that is right as well.",
+     "means": "Your child may think carefully.",
+     "next": "Let your child make up a claim for you, half right and half wrong."
+    },
+    {
+     "see": "Says it is all wrong.",
+     "means": "Your child is quick.",
+     "next": "Ask, \"Is there anything true in it?\""
+    },
+    {
+     "see": "Agrees.",
+     "means": "Many people do.",
+     "next": "Go back: \"Which kind of germ is it, and what does it need?\""
+    },
+    {
+     "see": "Worries about germs everywhere.",
+     "means": "It can become a fear.",
+     "next": "Say, \"Most do us no harm. Washing hands at the right moments is enough.\""
+    }
+   ],
+   "safety": "Keep scary talk out. Nobody is dirty or to blame for being ill. Questions about medicine go to a doctor or pharmacist.",
+   "values": {
+    "no: never keep or share it; ask the doctor or pharmacist how long to take it and where leftovers go": "No. Never keep or share it. Ask the doctor or pharmacist how long to take it and where leftovers go"
+   }
+  }
+ }
+}

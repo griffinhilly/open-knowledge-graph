@@ -1,0 +1,273 @@
+{
+ "topic": "line-symmetry",
+ "understand": {
+  "fold": "a line of symmetry is a fold that lands every part on its partner",
+  "distance": "partners are the same distance from the line, straight across",
+  "not-area": "two equal halves are not enough",
+  "how-many": "a shape can have none, one, several, or for a circle no end of them",
+  "not-turning": "looking the same after a turn is another thing"
+ },
+ "can": {
+  "count": {
+   "claim": "recognize",
+   "does": "finds the line of symmetry of a shape, also a turned one"
+  },
+  "think": {
+   "claim": "recognize",
+   "does": "finds the fold of a rectangle that matches, and leaves the corner-to-corner lines"
+  },
+  "bet": {
+   "claim": "explain",
+   "does": "foretells whether a fold will match, then tests"
+  },
+  "finish": {
+   "claim": "produce",
+   "does": "draws the missing half, also across a slanting line"
+  },
+  "words": {
+   "claim": "transfer",
+   "does": "finds words that stay the same in a mirror"
+  }
+ },
+ "errors": {
+  "folds-corner-to-corner": {
+   "looks": "takes the line from corner to corner of a rectangle",
+   "suggests": "may think that two equal parts are enough",
+   "next": "fold a sheet of paper that way: what sticks out?"
+  },
+  "cuts-beside-the-middle": {
+   "looks": "takes a line beside the middle",
+   "suggests": "may look at its direction only",
+   "next": "measure from the line to both edges"
+  },
+  "any-line-through-the-middle": {
+   "looks": "takes a line through the middle whose halves do not match",
+   "suggests": "may think that any line through the middle will do",
+   "next": "cut the shape out and fold it there"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-would-you-fold",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "symLine",
+   "params": {
+    "shapes": [
+     "mirror",
+     "isosceles"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "fold-a-rectangle",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "symLine",
+   "params": {
+    "shapes": [
+     "rect"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "bet-on-the-fold",
+   "can": "bet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "shape": "a sheet of printer paper",
+      "line": "from corner to opposite corner",
+      "ans": "no: two corners stick out; only the two folds through the middles of the sides match"
+     },
+     {
+      "shape": "a paper square",
+      "line": "from corner to opposite corner",
+      "ans": "yes; there are four folds in all: two like this, two through the middles of the sides"
+     },
+     {
+      "shape": "a paper parallelogram that leans, two long and two short sides",
+      "line": "through the middles of the two long sides",
+      "ans": "no: the slanting ends stick out; no fold matches at all"
+     },
+     {
+      "shape": "a paper triangle with two equal sides and a shorter third one",
+      "line": "from the corner between the equal sides to the middle of the third side",
+      "ans": "yes; it is the only one"
+     }
+    ]
+   },
+   "materials": "{shape} | pencil | ruler",
+   "setup": "draw a line on it: {line}",
+   "ask": "ask: if we fold along this line, will the edges meet everywhere? bet first: show me what will stick out | fold and look | answer: {ans} | then: find all the other folds that do match",
+   "watch": [
+    {
+     "see": "says beforehand what will happen, and why",
+     "means": "may fold it in the mind",
+     "next": "ask: how many folds in all will match?"
+    },
+    {
+     "see": "says only: both parts are equal",
+     "means": "equal parts are not enough: they must also land on each other",
+     "next": "lay the folded shape down, look at the edges"
+    },
+    {
+     "see": "stops after this one line",
+     "means": "there may be other folds that match, or none",
+     "next": "turn the shape a little, try every way"
+    },
+    {
+     "see": "fold is a little off",
+     "means": "folding along a drawn line is hard",
+     "next": "crease it along a ruler, look at the big picture"
+    },
+    {
+     "see": "says that it matches because the shape looks the same upside down",
+     "means": "may mix up turning and folding; looking the same after a turn is another thing",
+     "next": "fold it and see where each corner lands"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "draw-the-other-half",
+   "can": "finish",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "up and down",
+      "slip": "copies the half facing the same way",
+      "slipm": "may slide it across and not flip it",
+      "slipn": "fold on the line: do they land on each other?"
+     },
+     {
+      "line": "straight across",
+      "slip": "copies the half the same way up",
+      "slipm": "may slide it down and not flip it",
+      "slipn": "think of a lake: which way up is the picture in the water?"
+     },
+     {
+      "line": "slanting, through the corners of the squares",
+      "slip": "draws it as if the line went up and down",
+      "slipm": "a slanting line is much harder",
+      "slipn": "turn the paper until the line stands upright, then count along the diagonals of the squares"
+     }
+    ]
+   },
+   "materials": "squared paper | two colors | ruler | a small safe mirror, if you have one",
+   "setup": "draw a line of symmetry: {line} | on one side draw half a figure along the lines of the squares: start on the line, 4 or 5 straight strokes, not too even, end on the line",
+   "ask": "say: this is half. Draw the other half, so that the line is a line of symmetry | ask: how do you know where each corner goes? | check: fold on the line and hold it against the light, or stand the mirror on the line | then your child draws a half for you",
+   "watch": [
+    {
+     "see": "counts squares from the line for each corner",
+     "means": "may use equal distances",
+     "next": "ask for a half that does not touch the line"
+    },
+    {
+     "see": "{slip}",
+     "means": "{slipm}",
+     "next": "{slipn}"
+    },
+    {
+     "see": "one corner is a square off",
+     "means": "a slip of counting",
+     "next": "count that corner again from the line"
+    },
+    {
+     "see": "draws by eye, nearly right",
+     "means": "a good eye, now for exactness",
+     "next": "check two corners by counting"
+    }
+   ],
+   "safety": "mirror: plastic, or glass with a covered edge; you put it away after | never catch the sun in it"
+  },
+  {
+   "id": "words-that-stay-the-same",
+   "can": "words",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "word": "BOOK",
+      "ans": "yes: B, O and K each have a line of symmetry straight across"
+     },
+     {
+      "word": "HIDE",
+      "ans": "yes: all four letters have a line straight across"
+     },
+     {
+      "word": "BOAT",
+      "ans": "no: B and O stay; A and T stand on their heads"
+     },
+     {
+      "word": "CHOICE",
+      "ans": "yes: C, H, O, I and E all have a line straight across"
+     },
+     {
+      "word": "DUCK",
+      "ans": "no: D, C and K stay; U turns upside down"
+     }
+    ]
+   },
+   "materials": "thin white paper | dark pencil | a window by day, or a lamp",
+   "setup": "your child writes {word} in plain capitals, the upper and lower half of each letter alike where they can be",
+   "ask": "say: we will turn the paper over, top edge to the bottom, and look through it from the back | ask: will it still say {word}? which letters will change? | bet, then hold it to the light | answer: {ans} | then: find another word that stays the same",
+   "watch": [
+    {
+     "see": "looks for a line across the middle of each letter",
+     "means": "may see the line of symmetry in each letter",
+     "next": "ask: which capitals can never be used? why?"
+    },
+    {
+     "see": "tests letter by letter with the paper",
+     "means": "works well, slower",
+     "next": "ask: what do the letters that stay have in common?"
+    },
+    {
+     "see": "thinks of the line going up and down",
+     "means": "A, M or T have that one; here it goes across",
+     "next": "turn the paper over slowly, watch one letter"
+    },
+    {
+     "see": "a letter changes that should stay",
+     "means": "handwriting: its halves were not alike",
+     "next": "write that letter again with equal halves"
+    }
+   ],
+   "safety": "use the window from inside, closed, no climbing | lamp: not hot, not into the eyes"
+  }
+ ],
+ "left_out": {
+  "turning symmetry": "only named, to keep it apart",
+  "flips and turns as moves": "rotations-and-reflections-3rd",
+  "counting all the lines of a shape on the screen": "the card bet-on-the-fold asks for all the folds"
+ },
+ "sources": [
+  "https://merga.net.au/wp-content/uploads/DOCS/common/Uploaded%20files/Annual%20Conference%20Proceedings/2019%20Annual%20Conference%20Proceedings/RP_Seah_Horne.pdf"
+ ]
+}

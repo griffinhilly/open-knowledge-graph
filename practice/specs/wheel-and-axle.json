@@ -1,0 +1,581 @@
+{
+ "topic": "wheel-and-axle",
+ "understand": {
+  "what": "a wheel and axle are fixed together and turn together: one turn of one is one turn of the other",
+  "force": "turn the wheel, and the thin axle turns with more force over a shorter way: doorknob, screwdriver, faucet",
+  "speed": "turn the axle, and the rim of the wheel goes farther and faster with less force: a fan, a driven car wheel",
+  "trade": "4 times as wide: a quarter of the force and 4 times the way; nothing for free",
+  "roll": "wheels that only carry a load, as on a cart, do another job: they roll and do not scrape; the only rubbing is at the small, smooth axle",
+  "same": "a doorknob is a wheel in this sense though it never touches the ground"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells the three jobs of wheels apart"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains the trade and how wheels cut rubbing"
+  },
+  "twist": {
+   "claim": "explain",
+   "does": "feels that the wide side wins a twist"
+  },
+  "roll": {
+   "claim": "explain",
+   "does": "compares scraping and rolling"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "makes a thing easier to turn"
+  }
+ },
+ "errors": {
+  "which-part-is-turned": {
+   "looks": "mixes up turning the wheel and turning the axle",
+   "suggests": "both turn at once",
+   "next": "ask: where does the push come in: at the wide part or the thin part?"
+  },
+  "only-carries": {
+   "looks": "takes a machine that turns something for a wheel that only rolls along",
+   "suggests": "most wheels we see are on carts",
+   "next": "ask: does turning it make something else turn?"
+  },
+  "rolling-looks-like-a-machine": {
+   "looks": "thinks a wheel on a cart multiplies force or speed",
+   "suggests": "all wheels look alike",
+   "next": "ask: is anybody turning the axle? the cart is just pushed"
+  },
+  "wheels-must-roll": {
+   "looks": "says it is no wheel and axle since it does not roll on the ground",
+   "suggests": "the word wheel makes one think of cars",
+   "next": "ask: is there a wide part fixed to a thin part?"
+  },
+  "force-for-free": {
+   "looks": "says a bigger wheel makes extra work or needs nothing in return",
+   "suggests": "it feels easier",
+   "next": "ask: how far did your hand travel?"
+  },
+  "wrong-way-round": {
+   "looks": "turns the rule round",
+   "suggests": "two things change at once",
+   "next": "twist a bottle by its body and then by its neck"
+  },
+  "rim-and-axle-turn-apart": {
+   "looks": "says the axle turns more often than the wheel, or less",
+   "suggests": "the rim does move faster",
+   "next": "put a mark on both and count turns"
+  },
+  "small-touch": {
+   "looks": "says wheels help because so little of them touches the ground",
+   "suggests": "it is written in many books",
+   "next": "ask: does the part that touches the ground slide?"
+  }
+ },
+ "lines": {
+  "whl": "what does the wheel do here?",
+  "whl.w": "a hand or foot moves the wide part a long way, and the thin part turns with more force",
+  "whl.a": "the thin part in the middle is driven, and the wide part sweeps round far and fast",
+  "whl.c": "nobody turns its axle; it keeps the load from scraping over the ground",
+  "axl.knob": "why was the knob easier?",
+  "axl.knob.why": "the same job, spread over a longer way round",
+  "axl.four": "how hard must you push at the rim of the wheel?",
+  "axl.four.why": "4 times as wide, a quarter of the force",
+  "axl.way": "how far did your hand travel?",
+  "axl.way.why": "that long way is the price for the small force",
+  "axl.turns": "how often does the axle turn?",
+  "axl.turns.why": "they are fixed together",
+  "axl.rim": "which one travels faster?",
+  "axl.rim.why": "in one turn the fly goes round a much bigger circle",
+  "axl.ground": "what do you say?",
+  "axl.ground.why": "rolling along is a different job of wheels",
+  "axl.scrape": "why?",
+  "axl.scrape.why": "the spot that touches the ground does not slide; rubbing is left mostly at the small, smooth axles",
+  "axl.stuck": "what is it like to pull now?",
+  "axl.stuck.why": "without turning, the wheels scrape",
+  "axl.oil": "where does the oil belong?",
+  "axl.oil.why": "that is where the parts rub; oil on floor or tires would only make them slip",
+  "axl.thick": "which one turns a tight screw with less force of your hand?",
+  "axl.thick.why": "the handle is the wheel: wider means less force and a longer way",
+  "axl.fan": "what is true of the tips of the blades?",
+  "axl.fan.why": "driving the thin part gives speed and costs force",
+  "axl.bike": "what happens when the pedals go round once?",
+  "axl.bike.why": "the chain moves 40 teeth, and that is two rounds for the small gear"
+ },
+ "tasks": [
+  {
+   "id": "three-jobs-of-a-wheel",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "whl",
+    "groups": {
+     "w": "the wide part is turned, for more force",
+     "a": "the thin part is turned, for more speed",
+     "c": "it only rolls along and carries"
+    },
+    "items": [
+     {
+      "t": "A round doorknob",
+      "g": "w",
+      "e": {
+       "a": "which-part-is-turned",
+       "c": "only-carries"
+      }
+     },
+     {
+      "t": "The thick handle of a screwdriver",
+      "g": "w",
+      "e": {
+       "a": "which-part-is-turned",
+       "c": "only-carries"
+      }
+     },
+     {
+      "t": "A faucet handle shaped like a star",
+      "g": "w",
+      "e": {
+       "a": "which-part-is-turned",
+       "c": "only-carries"
+      }
+     },
+     {
+      "t": "The steering wheel of a car",
+      "g": "w",
+      "e": {
+       "a": "which-part-is-turned",
+       "c": "only-carries"
+      }
+     },
+     {
+      "t": "The crank that winds a bucket up from a well",
+      "g": "w",
+      "e": {
+       "a": "which-part-is-turned",
+       "c": "only-carries"
+      }
+     },
+     {
+      "t": "The big hand wheels on a water main",
+      "g": "w",
+      "e": {
+       "a": "which-part-is-turned",
+       "c": "only-carries"
+      }
+     },
+     {
+      "t": "A key-shaped handle that winds up a toy",
+      "g": "w",
+      "e": {
+       "a": "which-part-is-turned",
+       "c": "only-carries"
+      }
+     },
+     {
+      "t": "The blades of an electric fan",
+      "g": "a",
+      "e": {
+       "w": "which-part-is-turned",
+       "c": "only-carries"
+      }
+     },
+     {
+      "t": "The propeller of a motor boat",
+      "g": "a",
+      "e": {
+       "w": "which-part-is-turned",
+       "c": "only-carries"
+      }
+     },
+     {
+      "t": "The back wheel of a bike, turned at its hub",
+      "g": "a",
+      "e": {
+       "w": "which-part-is-turned",
+       "c": "only-carries"
+      }
+     },
+     {
+      "t": "The wheels of a car that its motor turns",
+      "g": "a",
+      "e": {
+       "w": "which-part-is-turned",
+       "c": "only-carries"
+      }
+     },
+     {
+      "t": "The blades of a helicopter",
+      "g": "a",
+      "e": {
+       "w": "which-part-is-turned",
+       "c": "only-carries"
+      }
+     },
+     {
+      "t": "A spinning top, twirled at its thin stem",
+      "g": "a",
+      "e": {
+       "w": "which-part-is-turned",
+       "c": "only-carries"
+      }
+     },
+     {
+      "t": "The big disc of an electric saw",
+      "g": "a",
+      "e": {
+       "w": "which-part-is-turned",
+       "c": "only-carries"
+      }
+     },
+     {
+      "t": "The wheels of a shopping cart",
+      "g": "c",
+      "e": {
+       "w": "rolling-looks-like-a-machine",
+       "a": "rolling-looks-like-a-machine"
+      }
+     },
+     {
+      "t": "The wheels of a suitcase",
+      "g": "c",
+      "e": {
+       "w": "rolling-looks-like-a-machine",
+       "a": "rolling-looks-like-a-machine"
+      }
+     },
+     {
+      "t": "The wheels of a stroller",
+      "g": "c",
+      "e": {
+       "w": "rolling-looks-like-a-machine",
+       "a": "rolling-looks-like-a-machine"
+      }
+     },
+     {
+      "t": "The small wheels under an office chair",
+      "g": "c",
+      "e": {
+       "w": "rolling-looks-like-a-machine",
+       "a": "rolling-looks-like-a-machine"
+      }
+     },
+     {
+      "t": "The wheels of a wagon that is pulled",
+      "g": "c",
+      "e": {
+       "w": "rolling-looks-like-a-machine",
+       "a": "rolling-looks-like-a-machine"
+      }
+     },
+     {
+      "t": "The wheels of a skateboard rolling downhill",
+      "g": "c",
+      "e": {
+       "w": "rolling-looks-like-a-machine",
+       "a": "rolling-looks-like-a-machine"
+      }
+     },
+     {
+      "t": "The wheels of a trailer behind a car",
+      "g": "c",
+      "e": {
+       "w": "rolling-looks-like-a-machine",
+       "a": "rolling-looks-like-a-machine"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "wide-and-thin",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "axl",
+    "items": [
+     {
+      "id": "knob",
+      "show": "The knob comes off a door. Only the thin rod is left, and you can hardly turn it.",
+      "a": "Your hand moved farther, with less force.",
+      "no": {
+       "The knob made extra work for free.": "force-for-free",
+       "The knob weighed more.": "force-for-free"
+      }
+     },
+     {
+      "id": "four",
+      "show": "A wheel is 4 times as wide as its axle. You need a force of 80 at the axle. Leave out rubbing.",
+      "a": "20",
+      "no": {
+       "320": "wrong-way-round",
+       "80": "force-for-free"
+      }
+     },
+     {
+      "id": "way",
+      "show": "A crank makes a circle 6 times as big as the thin drum that winds up the rope. You pull the crank round and wind up 1 foot of rope.",
+      "a": "6 feet",
+      "no": {
+       "1 foot": "force-for-free",
+       "A sixth of a foot": "wrong-way-round"
+      }
+     },
+     {
+      "id": "turns",
+      "show": "A big wheel is fixed to a thin axle. The wheel turns round 10 times.",
+      "a": "10 times",
+      "no": {
+       "More often, since it is thinner": "rim-and-axle-turn-apart",
+       "Less often, since it is thinner": "rim-and-axle-turn-apart"
+      }
+     },
+     {
+      "id": "rim",
+      "show": "A wheel and its axle turn together. A fly sits on the rim and an ant sits on the axle.",
+      "a": "The fly on the rim",
+      "no": {
+       "The ant on the axle": "wrong-way-round",
+       "Both equally fast": "rim-and-axle-turn-apart"
+      }
+     },
+     {
+      "id": "ground",
+      "show": "Mia says: a doorknob is no wheel and axle. It does not roll on the ground.",
+      "a": "It is one: wide part, thin part, turning together.",
+      "no": {
+       "Right, a wheel must roll.": "wheels-must-roll",
+       "Right, and a faucet is none either.": "wheels-must-roll"
+      }
+     },
+     {
+      "id": "scrape",
+      "show": "A heavy box is hard to drag. On a cart it moves easily.",
+      "a": "The wheels roll and do not scrape.",
+      "no": {
+       "So little of each wheel touches the ground.": "small-touch",
+       "The cart takes the weight of the box away.": "force-for-free"
+      }
+     },
+     {
+      "id": "stuck",
+      "show": "The axles of a cart are rusted and stuck, so its wheels cannot turn.",
+      "a": "Like dragging a box",
+      "no": {
+       "As easy as before, as it has wheels": "small-touch",
+       "Easier, as nothing spins": "small-touch"
+      }
+     },
+     {
+      "id": "oil",
+      "show": "A bit of oil makes a squeaky cart run more easily.",
+      "a": "Between wheel and axle",
+      "no": {
+       "On the outside of the wheels": "small-touch",
+       "On the floor": "small-touch"
+      }
+     },
+     {
+      "id": "thick",
+      "show": "Two screwdrivers fit the same screw. One has a thick handle, one a thin handle.",
+      "a": "The one with the thick handle",
+      "no": {
+       "The one with the thin handle": "wrong-way-round",
+       "Both the same, as the screw is the same": "force-for-free"
+      }
+     },
+     {
+      "id": "fan",
+      "show": "A motor turns the thin shaft of a fan.",
+      "a": "They move faster than the shaft.",
+      "no": {
+       "They push harder than the shaft.": "wrong-way-round",
+       "They turn round more often than the shaft.": "rim-and-axle-turn-apart"
+      }
+     },
+     {
+      "id": "bike",
+      "show": "On a bike the front gear at the pedals has 40 teeth, the back gear has 20. A chain joins them.",
+      "a": "The back wheel goes round twice.",
+      "no": {
+       "The back wheel goes round once.": "rim-and-axle-turn-apart",
+       "The back wheel goes round half a turn.": "wrong-way-round"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "twist-against-me",
+   "can": "twist",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a strong plastic bottle, full, with the cap on tight",
+      "hold": "one holds the wide body, the other the neck, not the cap",
+      "ans": "the body is the wheel, the neck is the axle"
+     },
+     {
+      "thing": "a rolling pin with handles that are fixed, or a wooden spoon with a thick bowl",
+      "hold": "one holds the thick part, the other the thin handle",
+      "ans": "the thick part is the wheel, the thin handle is the axle"
+     },
+     {
+      "thing": "a cardboard tube with a pencil that has never been sharpened taped firmly across one end like a handle bar",
+      "hold": "one turns by the ends of the pencil, the other holds the tube itself",
+      "ans": "the pencil reaches out farther than the tube, so its ends work like the rim of a wheel"
+     }
+    ]
+   },
+   "materials": "{thing} | a dry cloth if hands are damp",
+   "setup": "sit facing each other at a table | {hold}",
+   "ask": "say: we both twist, slowly, in opposite ways. who will win? bet first | then swap ends and bet again | usual result: the one at the wide part wins, often even a child against a grown-up who does not use full strength | answer: {ans} | ask: whose hand moved farther? | turn it on the table a quarter turn and look",
+   "watch": [
+    {
+     "see": "says the wide part goes farther round, so it needs less force",
+     "means": "has the trade",
+     "next": "ask: what if the bottle were as wide as a bucket?"
+    },
+    {
+     "see": "says you let them win",
+     "means": "fair to suspect",
+     "next": "swap ends, then ask a third person to try"
+    },
+    {
+     "see": "the hand at the thin part slips",
+     "means": "less grip there, so the test is not quite fair",
+     "next": "wrap a rubber band or cloth round the thin part and try again"
+    },
+    {
+     "see": "says the wide part is stronger",
+     "means": "a good start",
+     "next": "ask: where does the extra force come from? is it for free?"
+    }
+   ],
+   "safety": "slow twisting, no jerks; stop if a wrist hurts | no glass"
+  },
+  {
+   "id": "scrape-or-roll",
+   "can": "roll",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rollers": "six round pencils or markers",
+      "more": "how would you move a stone block across a yard this way?"
+     },
+     {
+      "rollers": "a layer of marbles in a low lid, higher than its rim, with a flat piece of stiff cardboard on top",
+      "more": "which directions can it go now? where have you seen balls used like that? there are small steel balls inside the wheels of skates and bikes"
+     },
+     {
+      "rollers": "two or three equal cans, lying down",
+      "more": "are big rollers better than small ones? test it"
+     }
+    ]
+   },
+   "materials": "a heavy book or a box with books in it | {rollers} | one thick rubber band and a piece of string | a ruler",
+   "setup": "you tie the string round the book and hook the band to it",
+   "ask": "pull it slowly over the floor, or the middle of a big table, and measure the band | ask before: what will change with this under it: {rollers}? | try and measure again | usual result: the band hardly stretches | ask: where did it rub before? where does it rub now? | ask: {more}",
+   "watch": [
+    {
+     "see": "says the rollers turn, so nothing scrapes",
+     "means": "has the reason",
+     "next": "ask: where does a real cart still rub? | at the axle"
+    },
+    {
+     "see": "says less of it touches the table",
+     "means": "often said, and not the main point",
+     "next": "you tape the rollers to the table so that they cannot turn: they touch just as little, and what does the band say?"
+    },
+    {
+     "see": "pencils or cans come out at the back",
+     "means": "right: they roll slower than the book",
+     "next": "ask: how do carts solve that? | the axle holds the wheel in place"
+    }
+   ],
+   "safety": "rubber bands near no face or eye; you put them on and take them off; put them away after | string never around a neck; put it away after | fingers and toes out from under the book, away from the edge of the table | marbles and small round things: choking risk for a child under 3 or one who mouths things; pick them up from the floor at once"
+  },
+  {
+   "id": "make-it-easier-to-turn",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a pencil that has never been sharpened, stuck upright into a ball of stiff dough",
+      "idea": "you make a hole in the middle of a cardboard disc; push the pencil through, tape it firmly and turn the disc at its rim"
+     },
+     {
+      "thing": "a small screw lid on a plastic bottle, closed firmly by you",
+      "idea": "tape a craft stick across the lid as a handle"
+     },
+     {
+      "thing": "a thin round stick without a point, pushed through two holes that you made in a box, with a string and a small bag on it to wind up",
+      "idea": "tape a crank or a cardboard disc to one end of the stick"
+     }
+    ]
+   },
+   "materials": "{thing} | things to add: cardboard, tape, a craft stick, cloth, a big lid",
+   "setup": "let child try to turn it with two fingertips first",
+   "ask": "say: make it easier to turn, without turning any harder | child plans, builds, tries | one way: {idea} | ask: what is the wheel now, and what is the axle? what does it cost?",
+   "watch": [
+    {
+     "see": "makes the part for the hand wider",
+     "means": "uses the idea",
+     "next": "ask: how wide is too wide?"
+    },
+    {
+     "see": "adds only grip, such as cloth",
+     "means": "a real help, and another idea: more friction",
+     "next": "ask: that stops slipping. and what would make the push itself smaller?"
+    },
+    {
+     "see": "tapes something on that turns by itself",
+     "means": "not fixed: wheel and axle must turn together",
+     "next": "ask: does the thin part turn when yours turns?"
+    },
+    {
+     "see": "says it costs nothing",
+     "means": "easy to miss",
+     "next": "count how far the hand goes for one turn"
+    }
+   ],
+   "safety": "scissors: blunt, sitting down | leave faucets, stoves and locks alone: this is for a small thing on the table | dough: from a shop, or cooked, never raw flour; not for eating; many kinds contain wheat: check for allergy | string never around a neck | small lids: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "gears": "one question only",
+  "cars and engines": "gearboxes are for later"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Wheel_and_axle",
+  "https://ebsco.com/research-starters/engineering/simple-machines-wheel-and-axle",
+  "https://en.wikipedia.org/wiki/Bicycle_gearing (summary only)"
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "title": "Counting coins and bills",
+ "intro": "Your child is learning to add up coins and bills. The total is the same in every order, and starting with the large ones only makes it easier. Saying the running total, the sum so far, shows at any moment how much it is.",
+ "errors": {
+  "one-off": {
+   "means": "Your child may have lost count, or typed the wrong key.",
+   "next": "Count again, with a finger on each."
+  },
+  "counts-the-coins": {
+   "means": "Your child may be counting things, not cents.",
+   "next": "Write the cents under each coin, then add."
+  },
+  "swaps-dime-and-nickel": {
+   "means": "Your child may be going by size, since the nickel is larger.",
+   "next": "Lay two nickels beside one dime. That is a fair trade."
+  },
+  "stops-short-of-a-dollar": {
+   "means": "Your child may have lost some coins on the way, or added wrong.",
+   "next": "Put the coins in a row and write the running total under each."
+  },
+  "goes-past-a-dollar": {
+   "means": "Your child may be taking many coins for much money, or may have added wrong.",
+   "next": "Put the coins in a row and write the running total under each."
+  },
+  "one-coin-off": {
+   "means": "Your child may have missed that each number is one coin.",
+   "next": "Put down one coin for each number you hear."
+  }
+ },
+ "tasks": {
+  "up-to-a-dollar": {
+   "title": "Add the coins",
+   "about": "This checks whether your child can add coins up to 99 cents."
+  },
+  "is-it-a-dollar": {
+   "title": "Is it a dollar?",
+   "about": "This checks whether your child can tell if coins make a dollar."
+  },
+  "which-coins-do-you-hear": {
+   "title": "Which coins?",
+   "about": "This checks whether your child can hear from a running count which coins were used."
+  },
+  "count-it-in-two-orders": {
+   "title": "Count it two ways",
+   "materials": "You need coins, or paper rounds with 25¢, 10¢, 5¢ and 1¢ written on them, and paper.",
+   "setup": "Put down a mixed heap: {h}.",
+   "say": "Your child counts it aloud, starting with the smallest coins, and writes the total. Then your child counts again, starting with the largest. Then in any order that seems good, such as a quarter and a nickel first. Ask, \"Did the total change? Which way was easiest for you? Why?\" Answer: {a} each time. The order is there to help, it is not a rule.",
+   "watch": [
+    {
+     "see": "Makes pairs that give round numbers.",
+     "means": "Your child is looking for easy steps.",
+     "next": "Ask, \"Which other coins go well together?\""
+    },
+    {
+     "see": "Gets two different totals.",
+     "means": "There was a slip on the way, since the total cannot change.",
+     "next": "Write the running total under each coin."
+    },
+    {
+     "see": "Says you must start with the large ones.",
+     "means": "This is a good habit, often taught as a rule.",
+     "next": "Ask, \"Did starting with pennies give a wrong total?\""
+    },
+    {
+     "see": "Stops when changing from dimes to nickels.",
+     "means": "The change of step is the hard place.",
+     "next": "Say the number reached, touch the next coin and say what it adds."
+    }
+   ],
+   "safety": "Coins are a choking risk for a child under 3 or one who mouths things. Count them out and back in, and wash hands after. If a coin is swallowed, or may have been, call a doctor at once, even if your child seems fine. If it could have been a button battery, go to the emergency room at once. If there is trouble breathing, or your child cannot cough or talk, call 911 at once."
+  },
+  "bills-and-coins": {
+   "title": "Bills and coins",
+   "materials": "Make paper money together: slips with $1, $5, $10 and $20, and rounds with 25¢, 10¢, 5¢ and 1¢. You also need paper.",
+   "setup": "Lay out, mixed up: {h}.",
+   "say": "Ask, \"How much is it?\" Your child puts bills on one side and coins on the other, counts each, and writes the total with the dollar sign and the point. Ask, \"What do the numbers behind the point tell?\" Then your child lays out an amount for you. You count aloud and make one slip. Can your child catch it? Answer: {a}.",
+   "watch": [
+    {
+     "see": "Counts bills first, then coins, and puts them together.",
+     "means": "Your child keeps dollars and cents apart.",
+     "next": "Ask, \"What happens when the coins make more than a dollar?\""
+    },
+    {
+     "see": "Counts each bill as one dollar.",
+     "means": "Your child may be counting things.",
+     "next": "Read the number on each bill aloud."
+    },
+    {
+     "see": "Writes 5 cents as .5.",
+     "means": "The first place behind the point counts dimes.",
+     "next": "Ask, \"How many dimes are in it?\" There are none, so write 0 there."
+    },
+    {
+     "see": "Does not catch your slip.",
+     "means": "Listening and adding at once is hard.",
+     "next": "Count again, more slowly, with a pause after each bill or coin."
+    }
+   ],
+   "safety": "Coins are a choking risk for a child under 3 or one who mouths things. Count them out and back in, and wash hands after. If a coin is swallowed, or may have been, call a doctor at once, even if your child seems fine. If it could have been a button battery, go to the emergency room at once. If there is trouble breathing, or your child cannot cough or talk, call 911 at once."
+  },
+  "pay-it-another-way": {
+   "title": "Pay it another way",
+   "materials": "You need paper bills and coins, as many as you like, and something with a price tag you write: {p}.",
+   "setup": "The thing costs {p}. The buyer must pay it exactly.",
+   "say": "Ask, \"How can you pay that?\" Then, \"Pay it again in quite another way.\" Then, \"Now use as few bills and coins as you can.\" Then, \"What if you have no quarters?\" The seller counts aloud each time. There are many ways, such as {a}.",
+   "watch": [
+    {
+     "see": "Finds several ways and trades one for the other.",
+     "means": "Your child moves freely between coins and bills.",
+     "next": "Ask, \"Which way uses the most quarters?\""
+    },
+    {
+     "see": "Finds one way and stops.",
+     "means": "Your child may think there is one right answer.",
+     "next": "Ask, \"What could you give in place of this quarter?\""
+    },
+    {
+     "see": "Pays too much or too little.",
+     "means": "The amount needs a second count.",
+     "next": "Count it together, aloud, and ask, \"How much is still missing, or too much?\""
+    },
+    {
+     "see": "Has trouble writing the price in cents.",
+     "means": "The point parts dollars from cents.",
+     "next": "Ask, \"How many cents are in one dollar? And in this price?\""
+    }
+   ],
+   "safety": "Coins are a choking risk for a child under 3 or one who mouths things. Count them out and back in, and wash hands after. If a coin is swallowed, or may have been, call a doctor at once, even if your child seems fine. If it could have been a button battery, go to the emergency room at once. If there is trouble breathing, or your child cannot cough or talk, call 911 at once."
+  }
+ },
+ "lines": {
+  "dollar": "Is it a dollar? Tap one. Then tap the check mark.",
+  "dollar.under": "Count on from the largest coins. You stop before 100 cents.",
+  "dollar.one": "Count on from the largest coins. You land on 100 cents.",
+  "dollar.over": "Count on from the largest coins. You go past 100 cents.",
+  "run.r1": "Which coins are these? Tap one. Then tap the check mark.",
+  "run.r2": "Which coins are these? Tap one. Then tap the check mark.",
+  "run.r3": "Which coins are these? Tap one. Then tap the check mark.",
+  "run.r4": "Which coins are these? Tap one. Then tap the check mark.",
+  "run.r5": "Which coins are these? Tap one. Then tap the check mark.",
+  "run.r6": "Which coins are these? Tap one. Then tap the check mark.",
+  "run.r7": "Which coins are these? Tap one. Then tap the check mark.",
+  "run.r8": "Which coins are these? Tap one. Then tap the check mark.",
+  "run.r9": "Which coins are these? Tap one. Then tap the check mark.",
+  "run.r10": "Which coins are these? Tap one. Then tap the check mark.",
+  "run.r1.why": "Look at each jump. 25 is a quarter, 10 a dime, 5 a nickel and 1 a penny.",
+  "run.r2.why": "Look at each jump. 25 is a quarter, 10 a dime, 5 a nickel and 1 a penny.",
+  "run.r3.why": "Look at each jump. 25 is a quarter, 10 a dime, 5 a nickel and 1 a penny.",
+  "run.r4.why": "Look at each jump. 25 is a quarter, 10 a dime, 5 a nickel and 1 a penny.",
+  "run.r5.why": "Look at each jump. 25 is a quarter, 10 a dime, 5 a nickel and 1 a penny.",
+  "run.r6.why": "Look at each jump. 25 is a quarter, 10 a dime, 5 a nickel and 1 a penny.",
+  "run.r7.why": "Look at each jump. 25 is a quarter, 10 a dime, 5 a nickel and 1 a penny.",
+  "run.r8.why": "Look at each jump. 25 is a quarter, 10 a dime, 5 a nickel and 1 a penny.",
+  "run.r9.why": "Look at each jump. 25 is a quarter, 10 a dime, 5 a nickel and 1 a penny.",
+  "run.r10.why": "Look at each jump. 25 is a quarter, 10 a dime, 5 a nickel and 1 a penny."
+ }
+}

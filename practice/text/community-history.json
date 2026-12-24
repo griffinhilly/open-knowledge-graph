@@ -1,0 +1,161 @@
+{
+ "title": "Community history",
+ "intro": "Your child is learning that every place has a past, much of it about ordinary people, and how to read the clues it left. A clue allows a good guess, and a second clue makes it stronger.",
+ "errors": {
+  "clue-proves-too-much": {
+   "means": "Your child may be reading more into a clue than it shows, because a clue feels like proof.",
+   "next": "Ask, \"What else could explain it? What would we need to be sure?\""
+  },
+  "always-like-this": {
+   "means": "Your child may think the place was always so, seeing only what is there today.",
+   "next": "Ask, \"What is the oldest thing you can see from here?\""
+  },
+  "starts-with-settlers": {
+   "means": "Your child may be starting the history with the first settlers, as many signs do.",
+   "next": "Ask, \"Who lived here before them, and where are these people today?\""
+  },
+  "only-the-famous": {
+   "means": "Your child may be counting only famous people or places, the ones in statues and films.",
+   "next": "Ask, \"Who baked the bread in this street?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child gave the order back to front, and may have mixed up which end to start from.",
+   "next": "Read the question again together. Ask, \"What comes first?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child has three of them in a mixed order. They may not have compared each pair, or may be guessing.",
+   "next": "Take two at a time and ask, \"Which of these comes first?\""
+  }
+ },
+ "tasks": {
+  "what-does-the-clue-say": {
+   "title": "What does the clue say?",
+   "about": "This checks whether your child can say what a clue in a town allows us to guess, and what it does not."
+  },
+  "one-corner-through-time": {
+   "title": "One corner through time",
+   "about": "This checks whether your child can put what stood in one place in order of time."
+  },
+  "look-up-and-look-down": {
+   "title": "Look up, look down",
+   "materials": "Paper, a pencil and, if you like, a camera.",
+   "setup": "Do it like this: {way}.",
+   "say": "Say, \"Find five clues that something here was different once.\" It may be a date on a wall, a bricked-up door, a shop sign in stone, a street name, an old rail, a very old tree or a wide gate. For each, your child writes two lines: \"I see\" and \"I guess\". Ask, \"What else could explain it?\" Then pick the best guess and ask, \"How could we check it?\" Try a library, an old map or somebody who has lived here long. Check one this week.",
+   "watch": [
+    {
+     "see": "Keeps seeing and guessing apart.",
+     "means": "Your child thinks like a historian.",
+     "next": "Ask, \"Which guess are you surest of?\""
+    },
+    {
+     "see": "Finds nothing.",
+     "means": "New places have few old marks.",
+     "next": "Ask, \"What stood here before the houses?\" Look for old maps or photos of the place."
+    },
+    {
+     "see": "Makes up a wild story.",
+     "means": "It is good fun.",
+     "next": "Write \"made up\" above it. Then find one clue that fits or does not."
+    },
+    {
+     "see": "Asks who lived here first.",
+     "means": "That is an important question.",
+     "next": "Go on with the card about whose land it is."
+    }
+   ],
+   "safety": "Safety: {safe}.",
+   "values": {
+    "walk around one block together": "walk around one block together",
+    "your child walks with you, never alone; stop on the sidewalk to look and write; no entering empty buildings or private yards": "your child walks with you, never alone. Stop on the sidewalk to look and write. Do not enter empty buildings or private yards",
+    "window closed or guarded; no climbing on the sill": "keep the window closed or guarded, with no climbing on the sill",
+    "you open the page and stay beside your child": "you open the page and stay beside your child"
+   }
+  },
+  "write-a-better-sign": {
+   "title": "Write a better sign",
+   "materials": "Paper and a pencil.",
+   "setup": "Read out this made-up sign: {sign} Keep this back for now: {gap}.",
+   "say": "First ask only, \"Who is missing?\" and let your child think. Then tell what the sign leaves out. Say, \"Write a new sign of three sentences at most. Say who, what and about when.\" Ask, \"Who may be glad about your sign? Who may want to argue about it?\" Then find a real sign or street name near you and ask the same.",
+   "watch": [
+    {
+     "see": "Names people who did the work.",
+     "means": "Your child sees more than the owners.",
+     "next": "Ask, \"How could we find out one of their names?\""
+    },
+    {
+     "see": "Throws the old name out.",
+     "means": "That is one way to do it.",
+     "next": "Ask, \"What is lost if we take it away? What if both stand there?\""
+    },
+    {
+     "see": "Says it is unfair.",
+     "means": "It is.",
+     "next": "Say, \"Yes. What can a sign do about it?\""
+    },
+    {
+     "see": "Writes that Native people are gone.",
+     "means": "Many old signs say so.",
+     "next": "Say, \"Native nations live today.\" Help write \"whose descendants live today\"."
+    }
+   ],
+   "safety": "These signs are made up. Look at a real sign together, from the sidewalk."
+  },
+  "whose-land-is-it": {
+   "title": "Whose land is it?",
+   "materials": "A library, or a computer that you use together, paper and a pencil.",
+   "setup": "Say, \"People lived here long before the first settlers. Today we want to know {ask}.\"",
+   "say": "You search, and your child decides what to write down. Good places are the web page of a Native nation itself, a tribal museum or a public library. native-land.ca is a start. The site itself says its maps are not official borders and that one should ask the nations. Say, \"Write three sentences: who, where, and what they do today.\" Use the name the people use for themselves, if you find it. Ask, \"What did you think before? What surprised you?\" If you live outside the Americas, ask who lived in your place 1,000 years ago.",
+   "watch": [
+    {
+     "see": "Finds more than one people.",
+     "means": "This is quite usual. Land was shared, and people moved.",
+     "next": "Write down all of them."
+    },
+    {
+     "see": "Uses only \"they were\" and \"they lived\".",
+     "means": "The past is what most books show.",
+     "next": "Look for one thing that happened this year."
+    },
+    {
+     "see": "Finds two sources that differ.",
+     "means": "That happens.",
+     "next": "Trust the nation's own page more for its own story."
+    },
+    {
+     "see": "Belongs to this or another Native nation.",
+     "means": "Your child may know much, or may not wish to be the expert.",
+     "next": "Ask nothing special. Your child may tell or not."
+    }
+   ],
+   "safety": "Use the internet together, and type in no names or address. Some of this history is hard: soldiers and laws drove people from their land, and promises were broken. Say so in one plain sentence, and tell what the people do today."
+  }
+ },
+ "lines": {
+  "clue.bank": "What is a good guess? Tap one. Then tap the check mark.",
+  "clue.bank.why": "A word cut in stone stays when the shop changes.",
+  "clue.mill": "What is a good guess? Tap one. Then tap the check mark.",
+  "clue.mill.why": "The name is a hint without a date. An old map could tell more.",
+  "clue.river": "What does the name tell us? Tap one. Then tap the check mark.",
+  "clue.river.why": "Many names of rivers and states come from Native languages. Ojibwe people live in the United States and Canada today.",
+  "clue.plaque": "What is wrong with the sign? Tap one. Then tap the check mark.",
+  "clue.plaque.why": "Native people made such tools 3,000 years ago. The Millers were only the first settlers.",
+  "clue.date": "What may we say? Tap one. Then tap the check mark.",
+  "clue.date.why": "A date above a door mostly gives the year of building. Parts of a house are replaced later.",
+  "clue.names": "What do the street names show? Tap one. Then tap the check mark.",
+  "clue.names.why": "Somebody chooses names. The workers are part of the story too.",
+  "clue.rail": "What is a good guess? Tap one. Then tap the check mark.",
+  "clue.rail.why": "Old railroad lines are flat and often become paths.",
+  "clue.new": "Are they part of the town's history? Tap one. Then tap the check mark.",
+  "clue.new.why": "History goes on every day, and newcomers have always been part of it.",
+  "clue.two": "What do we do? Tap one. Then tap the check mark.",
+  "clue.two.why": "Memories slip by a year or two. A paper from that week helps with the date.",
+  "clue.plain": "Does it have a history? Tap one. Then tap the check mark.",
+  "clue.plain.why": "Every place has a history.",
+  "corner": "Here is one corner of a town in North America. Put what stood there in order, from oldest to newest. Tap them in order. Then tap the check mark.",
+  "corner.why": "The Native town was there long before settlers built mills. Settlers pushed its people off the land, and Native nations live today. Steam trains came in the 1830s and gas stations after 1900. Public charging places for electric cars like these are from our time.",
+  "shop": "Here is one shop. Put what it was in order, from oldest to newest. Tap them in order. Then tap the check mark.",
+  "shop.why": "Horses came before cars. TV sets were sold from about the 1930s, and videos were rented from the late 1970s. Cell phones came after that.",
+  "call": "How did news get around one town? Put it in order, from oldest to newest. Tap them in order. Then tap the check mark.",
+  "call.why": "Town criers are older than newspapers. The telephone came in 1876, and web pages in the 1990s."
+ }
+}

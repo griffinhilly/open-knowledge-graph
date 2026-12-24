@@ -1,0 +1,182 @@
+{
+ "title": "Naming flat shapes",
+ "intro": "Your child is learning to name circles, triangles, squares and rectangles by their sides and corners, and by whether the edges are straight or curved. Color, size and direction do not change the name. Every square is also a rectangle.",
+ "errors": {
+  "missed-a-plain-one": {
+   "means": "Your child may have stopped early, or may not know the name yet.",
+   "next": "Take one name at a time and find two together."
+  },
+  "only-flat-ones": {
+   "means": "Your child may think direction is part of the shape.",
+   "next": "Turn a paper shape slowly and ask its name at each stop."
+  },
+  "ignores-side-lengths": {
+   "means": "Your child may not tell the names square and rectangle apart yet.",
+   "next": "Fold the shape corner to corner and ask, \"Do the edges meet?\""
+  },
+  "any-shape": {
+   "means": "Your child may be mixing up names, or picking everything.",
+   "next": "Use two shapes only. Name both, then ask for one."
+  }
+ },
+ "tasks": {
+  "find-by-name": {
+   "title": "Find the named shape",
+   "about": "This checks whether your child can hear a shape name and find every circle, square, triangle or rectangle that was asked for."
+  },
+  "find-turned": {
+   "title": "Find turned shapes",
+   "about": "This checks whether your child can still find squares, triangles or rectangles when many of them are turned."
+  },
+  "same-shape-match": {
+   "title": "Same shape match",
+   "materials": "Paper cut-outs, colored in or cut from colored paper: {show}, {match}, {lure} and {other}.",
+   "setup": "Put {show} in front of your child. Lay the other three in a row, in any order. For you to know: the match is {match}.",
+   "say": "Point to the first one, {show}. Ask, \"Which has the same shape as this?\" Then ask, \"How are they the same? How are they different?\"",
+   "watch": [
+    {
+     "see": "Picks the match, {match}, and says the color or size is different.",
+     "means": "Your child may know that color and size do not change a shape.",
+     "next": "Ask, \"Do these shapes have names?\" and say them."
+    },
+    {
+     "see": "Picks {lure}.",
+     "means": "Your child may be matching by color and size. It is a fair match, but not the one asked for.",
+     "next": "Use one color only, and bring color back later."
+    },
+    {
+     "see": "Picks {other}.",
+     "means": "Your child may be guessing, or may not know what same shape means.",
+     "next": "Lay shapes on top of each other to compare them."
+    },
+    {
+     "see": "Picks the right one but gives no reason.",
+     "means": "Seeing it may come before the words for it.",
+     "next": "{touch}"
+    }
+   ],
+   "safety": "You do the cutting, and keep scissors out of reach.",
+   "values": {
+    "count the corners on both together": "Count the corners on both together.",
+    "run a finger round both: no corners on either": "Run a finger around both. Neither one has corners.",
+    "a big red rectangle, standing tall": "a big red rectangle that stands tall",
+    "a big red triangle, point down": "a big red triangle with its point down"
+   }
+  },
+  "peek-a-shape": {
+   "title": "Peek at a shape",
+   "materials": "A paper cut-out of {shape} to hide, and a big book to hide it behind. To point to, a paper circle, square and rectangle, and a triangle with three narrow corners and no square corner.",
+   "setup": "Put the four paper shapes on the table. Hide the cut-out, {shape}, behind the book. Slide it out until only {part} shows. For you to know: {could}.",
+   "say": "\"Which of our four could it be? Which couldn't it be? Why?\" Slide it out a bit more and ask again. Then show it all.",
+   "watch": [
+    {
+     "see": "Rules some out by corners or curves.",
+     "means": "Your child may be using parts as well as the whole look.",
+     "next": "Let your child hide a shape while you guess."
+    },
+    {
+     "see": "Guesses again when more shows.",
+     "means": "Your child is using new information.",
+     "next": "Ask what made them change."
+    },
+    {
+     "see": "{stay}",
+     "means": "{stay_means}",
+     "next": "{stay_next}"
+    },
+    {
+     "see": "Names any shape.",
+     "means": "The names or parts may be new.",
+     "next": "Offer a choice between two shapes: {two}."
+    }
+   ],
+   "safety": "You do the cutting, and keep scissors out of reach.",
+   "values": {
+    "of our four shapes only a circle has a curved edge": "of our four shapes, only a circle has a curved edge",
+    "could be a square or a rectangle, both are good guesses": "it could be a square or a rectangle, and both are good guesses",
+    "of our four shapes only a triangle has a narrow corner": "of our four shapes, only a triangle has a narrow corner",
+    "says circle at once and stays with it": "Says circle at once and stays with it.",
+    "says triangle at once and stays with it": "Says triangle at once and stays with it.",
+    "sticks to a guess that no longer fits": "Sticks to a guess that no longer fits.",
+    "right | only the circle fits": "That is right, because only the circle fits.",
+    "right | only the triangle fits": "That is right, because only the triangle fits.",
+    "may be enjoying one favorite answer, or holding on to it": "Your child may be enjoying one favorite answer, or holding on to it.",
+    "ask: how did you know so soon?": "Ask, \"How did you know so soon?\"",
+    "show the whole shape, cover it again, talk about the part": "Show the whole shape, cover it again and talk about the part."
+   }
+  },
+  "walk-a-shape": {
+   "title": "Walk a shape",
+   "materials": "Open floor or grass, and something to mark the start, such as a sock.",
+   "setup": "Put the sock on the floor as the start. For you to know, the path for a {shape} is: {path}.",
+   "say": "\"Walk a big {shape}. Come back to the sock.\" Then ask, \"{q}\"",
+   "watch": [
+    {
+     "see": "{good}",
+     "means": "Your child may have the whole shape in mind.",
+     "next": "Walk a very small one, or one starting from another side."
+    },
+    {
+     "see": "{slip}",
+     "means": "{slip_means}",
+     "next": "{slip_next}"
+    },
+    {
+     "see": "Starts well but does not come back to the sock.",
+     "means": "Closing the shape may be new.",
+     "next": "Look for the sock near the end."
+    },
+    {
+     "see": "Runs about.",
+     "means": "Your child may need to move first.",
+     "next": "{run}"
+    }
+   ],
+   "safety": "Clear the floor. Outside, stay away from traffic and water.",
+   "values": {
+    "four straight walks, square turns, back to the start | long and short sides or all the same are both right": "four straight walks with square turns, back to the start. Long and short sides are right, and so are sides all the same",
+    "how did you keep it round?": "How did you keep it round?",
+    "how did you know when to turn?": "How did you know when to turn?",
+    "path curves all the way and comes back": "The path curves all the way and comes back.",
+    "path has the right turns and comes back": "The path has the right turns and comes back.",
+    "walks straight bits with corners": "Walks straight bits with corners.",
+    "walks round in a loop, no corners": "Walks around in a loop, with no corners.",
+    "may be thinking of another shape, or taking a short cut": "Your child may be thinking of another shape, or taking a shortcut.",
+    "corners may not be part of the picture yet": "Corners may not be part of the picture yet.",
+    "adult walks it first, child follows, both say round and round": "Walk it first yourself, let your child follow, and both say \"round and round.\"",
+    "adult walks it first, both say turn at each corner": "Walk it first yourself, and both say \"turn\" at each corner.",
+    "walk round a chair together": "Walk around a chair together.",
+    "follow the edge of a rug, count the corners": "Follow the edge of a rug and count the corners."
+   }
+  },
+  "shape-picture": {
+   "title": "Make a shape picture",
+   "materials": "Paper cut-outs in mixed sizes, with several circles, squares, triangles and rectangles. Plain paper.",
+   "setup": "Spread the cut-outs out, turned all ways.",
+   "say": "\"Make {thing} with the shapes. Any way you like.\" Then say, \"Tell me about your shapes. Where are they?\"",
+   "watch": [
+    {
+     "see": "Names shapes inside the picture, whatever their size or direction.",
+     "means": "Your child can still see each shape as part of something bigger.",
+     "next": "Find shapes inside a real chair or a door."
+    },
+    {
+     "see": "Names the parts only, such as wheel or roof.",
+     "means": "Your child sees the picture first, and it is a good picture.",
+     "next": "Ask, \"What shape is that part?\""
+    },
+    {
+     "see": "Uses one name for two shapes.",
+     "means": "Those names may still be mixed up.",
+     "next": "Put the two side by side, count the sides and compare the lengths."
+    },
+    {
+     "see": "Calls a square a rectangle.",
+     "means": "That is right, because every square is a rectangle.",
+     "next": "Say it has a second name, square."
+    }
+   ],
+   "safety": "You do the cutting, and keep scissors out of reach. Do not judge the picture itself."
+  }
+ }
+}

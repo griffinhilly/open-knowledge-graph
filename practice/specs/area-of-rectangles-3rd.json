@@ -1,0 +1,329 @@
+{
+ "topic": "area-of-rectangles-3rd",
+ "understand": {
+  "why": "length × width counts squares: so many in a row, so many rows",
+  "corner": "the two sides that count meet at a corner; in a square both have the same length",
+  "units": "area is told in squares: square inches, square feet, square centimeters",
+  "not-around": "the longer way around does not mean the larger area",
+  "double": "one side doubled: twice the area; both sides doubled: four times"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "finds the area from two sides, no squares drawn"
+  },
+  "apart": {
+   "claim": "recognize",
+   "does": "does what is asked: area or the way around, from the side lengths"
+  },
+  "measure": {
+   "claim": "transfer",
+   "does": "measures a real thing and tells its area with the unit"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "finds the larger of two rectangles and does not trust the look"
+  },
+  "double": {
+   "claim": "explain",
+   "does": "predicts what doubling a side does"
+  }
+ },
+ "errors": {
+  "goes-around-instead": {
+   "looks": "gives the way around, not the squares inside",
+   "suggests": "may mix up area and perimeter",
+   "next": "draw the rows of squares in the rectangle, then count them"
+  },
+  "adds-two-sides": {
+   "looks": "adds the two sides, so 5 by 3 is 8",
+   "suggests": "may add the two numbers in sight",
+   "next": "ask: do we want the squares inside or the way around? then do only that"
+  },
+  "one-row-off": {
+   "looks": "one row or column too many or too few",
+   "suggests": "may slip in the times table",
+   "next": "start from a fact you know and add one row"
+  },
+  "fills-it-instead": {
+   "looks": "gives the squares inside, not the way around",
+   "suggests": "may multiply without reading the question",
+   "next": "run a finger along the edge, once around: that is what we want"
+  },
+  "counts-corners-once": {
+   "looks": "a little less than the way around",
+   "suggests": "may slip while adding the four sides",
+   "next": "write all four sides, then add"
+  }
+ },
+ "tasks": [
+  {
+   "id": "two-sides-one-area",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "rect",
+   "params": {
+    "asks": [
+     "area"
+    ],
+    "as": [
+     "sides"
+    ],
+    "side": [
+     2,
+     10
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "area-or-the-way-around",
+   "can": "apart",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "rect",
+   "params": {
+    "asks": [
+     "area",
+     "around"
+    ],
+    "as": [
+     "sides"
+    ],
+    "side": [
+     3,
+     9
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "measure-something-real",
+   "can": "measure",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "th": "the cover of a book",
+      "u": "inches",
+      "o": "inch",
+      "s": "a square inch is about as large as a postage stamp"
+     },
+     {
+      "th": "a playing card",
+      "u": "centimeters",
+      "o": "centimeter",
+      "s": "a square centimeter is about as large as a fingernail"
+     },
+     {
+      "th": "a small rug or a towel laid flat",
+      "u": "feet",
+      "o": "foot",
+      "s": "a square foot is about as large as a large floor tile"
+     },
+     {
+      "th": "the top of a table with four square corners",
+      "u": "feet",
+      "o": "foot",
+      "s": "a square foot is about as large as a large floor tile"
+     }
+    ]
+   },
+   "materials": "ruler or tape measure | {th} | paper and pencil",
+   "setup": "choose what to measure: {th} | {s}",
+   "ask": "ask first: how many such squares would cover it? write the guess down | then: which two sides do you have to measure? measure them to the nearest whole {o}, and work it out | ask: what does the number count? how close was your guess? | answer: long side × short side, in square {u}",
+   "watch": [
+    {
+     "see": "measures two sides that meet at a corner, multiplies, says square {u}",
+     "means": "may know what the number counts",
+     "next": "ask: how could you check it with a second way?"
+    },
+    {
+     "see": "measures all four sides and adds",
+     "means": "found the way around",
+     "next": "ask: would that many squares cover it?"
+    },
+    {
+     "see": "says only {u}",
+     "means": "the number is fine | the unit is the one for lengths",
+     "next": "draw a line one {o} long, and beside it a square with sides of one {o}"
+    },
+    {
+     "see": "a side does not come out in whole {u}",
+     "means": "normal",
+     "next": "say about; take the nearest one"
+    }
+   ],
+   "safety": "a metal tape measure can snap back: the grown-up lets it in slowly | no climbing on furniture"
+  },
+  {
+   "id": "which-one-is-larger",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "8 by 3",
+      "b": "5 by 5",
+      "x": "24",
+      "y": "25",
+      "p": "22",
+      "q": "20",
+      "big": "second",
+      "f": "first"
+     },
+     {
+      "a": "9 by 3",
+      "b": "5 by 5",
+      "x": "27",
+      "y": "25",
+      "p": "24",
+      "q": "20",
+      "big": "first",
+      "f": "first"
+     },
+     {
+      "a": "5 by 3",
+      "b": "12 by 1",
+      "x": "15",
+      "y": "12",
+      "p": "16",
+      "q": "26",
+      "big": "first",
+      "f": "second"
+     },
+     {
+      "a": "6 by 4",
+      "b": "11 by 2",
+      "x": "24",
+      "y": "22",
+      "p": "20",
+      "q": "26",
+      "big": "first",
+      "f": "second"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil",
+   "setup": "draw two rectangles on squared paper: the first {a} squares, the second {b} squares",
+   "ask": "say: they are two gardens | ask before counting: which one has more room to plant? | then: find out | ask: which one needs the longer fence? what do you notice? | answer: area {x} and {y} squares: the {big} has more room | the way around {p} and {q}: the {f} needs the longer fence",
+   "watch": [
+    {
+     "see": "works out both and says that you cannot tell the room from the length or the fence",
+     "means": "may keep area and the way around apart",
+     "next": "say: draw one with the same way around as the longer fence, and even more room"
+    },
+    {
+     "see": "goes by the longest side",
+     "means": "may judge by length | in one version that comes out right by luck",
+     "next": "count the squares in both"
+    },
+    {
+     "see": "works out the fence and takes it for the room",
+     "means": "may mix up the two",
+     "next": "color the inside of one, trace the edge of the other"
+    },
+    {
+     "see": "sees it at a glance and is right",
+     "means": "may be luck",
+     "next": "ask: how can you be sure?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "twice-as-long",
+   "can": "double",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 3,
+      "b": 4,
+      "A": 12,
+      "B": 24,
+      "C": 48
+     },
+     {
+      "a": 5,
+      "b": 4,
+      "A": 20,
+      "B": 40,
+      "C": 80
+     },
+     {
+      "a": 3,
+      "b": 5,
+      "A": 15,
+      "B": 30,
+      "C": 60
+     },
+     {
+      "a": 3,
+      "b": 3,
+      "A": 9,
+      "B": 18,
+      "C": 36
+     }
+    ]
+   },
+   "materials": "squared paper | pencil",
+   "setup": "draw a rectangle {a} by {b} squares, area {A} | leave room beside and below it",
+   "ask": "ask: what happens to the area if one side is twice as long? | guess, draw, check | then: what if both sides are twice as long? guess first | ask: why is that more than twice as much? | answer: one side doubled: {B} | both sides doubled: {C}, four times {A}; the first rectangle fits in four times",
+   "watch": [
+    {
+     "see": "sees the first rectangle four times in the big one",
+     "means": "may see what doubling both sides does",
+     "next": "ask: and if both sides were three times as long?"
+    },
+    {
+     "see": "says that both sides doubled gives {B}",
+     "means": "the usual first guess",
+     "next": "draw the first rectangle into the big one: how often does it fit?"
+    },
+    {
+     "see": "works it out with × only",
+     "means": "right",
+     "next": "ask: where can you see that in the drawing?"
+    },
+    {
+     "see": "adds 2 to each side",
+     "means": "may hear twice as plus 2",
+     "next": "lay the side down two times, end to end"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "covering with squares": "area-by-unit-squares-3rd",
+  "fence or carpet": "perimeter-finding-3rd",
+  "shapes that are not rectangles": "area-of-irregular-shapes-3rd"
+ },
+ "sources": [
+  "https://par.nsf.gov/servlets/purl/10134270",
+  "https://par.nsf.gov/servlets/purl/10122861 (opened in part for the twin page)",
+  "https://printninja.com/card-dimensions/ (summary only: a playing card is about 57 to 64 mm by 89 mm)"
+ ],
+ "lines": {}
+}

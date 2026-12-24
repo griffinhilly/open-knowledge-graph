@@ -1,0 +1,128 @@
+{
+ "title": "Everyday sounds",
+ "intro": "Your child is learning that things, animals, people, weather and machines all make sounds, and that ears can find them when eyes cannot. The sounds can be high or low, loud or quiet, long or short, and people can copy them in songs and stories.",
+ "errors": {},
+ "tasks": {
+  "sound-hunt": {
+   "title": "Sound hunt",
+   "materials": "Nothing needed.",
+   "setup": "Choose where to listen: {place}. Stand still together to listen, then go on.",
+   "say": "\"Let us hunt for {find}.\" Your child can point to where each sound comes from, tell what it may be or copy it. Find one yourself too. When it can be done safely, go and see what made it.",
+   "watch": [
+    {
+     "see": "Points toward a sound and has an idea of what made it.",
+     "means": "Your child may be linking a sound to its source.",
+     "next": "Try a sound you cannot see and ask, \"What could it be?\""
+    },
+    {
+     "see": "Names things in sight that make no sound now.",
+     "means": "Your child may be telling what is there and not yet what is heard.",
+     "next": "Cup hands behind ears, wait and whisper, \"What is that one?\""
+    },
+    {
+     "see": "Hears it but does not know what it is.",
+     "means": "A sound can be new.",
+     "next": "Go and look, or tell your child."
+    },
+    {
+     "see": "Walks on.",
+     "means": "Standing still is a lot to ask.",
+     "next": "Listen for one sound only, then walk."
+    },
+    {
+     "see": "Often misses everyday sounds, at other times too.",
+     "means": "This can have many causes, such as being busy or having a cold.",
+     "next": "If it keeps happening, mention it to your child's doctor and ask about a hearing check."
+    }
+   ],
+   "safety": "Stop only well away from traffic, and hold hands near a street. Keep eyes open outdoors. At an open window or door, stay beside your child and allow no climbing. Do not go up to animals you do not know."
+  },
+  "what-made-that": {
+   "title": "What made that?",
+   "materials": "Gather {things}.",
+   "setup": "Show each thing and let your child hear it first. To play them, {how}. Then keep all three things together, out of sight or all behind the same cover. Make one sound {hide}. Put the thing down, then bring all three into view in a new order before your child answers.",
+   "say": "\"Which one was that?\" Your child can {answer}. Play that thing again in sight and check together. Do five or six turns, not in a fixed order. Then your child hides and you guess.",
+   "watch": [
+    {
+     "see": "Finds the right thing most times.",
+     "means": "Your child may know the thing by its sound.",
+     "next": "Play two sounds, one after the other."
+    },
+    {
+     "see": "Picks the thing used last, or a favorite one.",
+     "means": "Your child may be guessing or choosing what they like.",
+     "next": "Use only two things with very different sounds."
+    },
+    {
+     "see": "Mixes up the same two each time.",
+     "means": "Those two may sound alike.",
+     "next": "Play them one after the other, in sight."
+    },
+    {
+     "see": "Peeks.",
+     "means": "Your child wants to be sure, or the wait is hard.",
+     "next": "Let your child cover their own eyes, or be the one who hides."
+    }
+   ],
+   "safety": "Keep sounds soft and away from ears. Wash hands after handling keys. The crayon box stays shut, and is left out for a child who mouths things."
+  },
+  "copy-a-real-sound": {
+   "title": "Copy that sound",
+   "materials": "A real sound you can hear now: {sound}.",
+   "setup": "Listen to the real sound first, two or three times if it comes back.",
+   "say": "\"Can you make it {with}?\" Then listen to the real one again if you can. Ask, \"What could we change so it is more like it?\" Copy it yourself too, in another way.",
+   "watch": [
+    {
+     "see": "The copy has something of the real sound, such as its length, its beat or how it fades.",
+     "means": "Your child may be listening to how it sounds.",
+     "next": "Try another sound that is nearly the same."
+    },
+    {
+     "see": "Says a word for it, such as drip or vroom.",
+     "means": "Your child knows the word people use, which is a start.",
+     "next": "Listen again and ask, \"Is it long or short?\""
+    },
+    {
+     "see": "Makes the same noise for every sound.",
+     "means": "Making noise may be the fun.",
+     "next": "Try two very different sounds, one after the other."
+    },
+    {
+     "see": "Changes the copy after listening again.",
+     "means": "Your child may be comparing their sound with the real one.",
+     "next": "Ask your child to teach you the copy."
+    },
+    {
+     "see": "Will not make a sound.",
+     "means": "Your child may be shy or want to listen.",
+     "next": "Copy it badly and let your child help fix it."
+    }
+   ],
+   "safety": "Use cold water at the tap. Listen to traffic from indoors or well away from the street. Keep fingers away from doors and machines."
+  },
+  "story-with-sounds": {
+   "title": "Story with sounds",
+   "materials": "Use {makers}.",
+   "setup": "Sit on the floor with room for the sounds.",
+   "say": "Tell a very short story about {story}, three or four sentences. Stop after each one and wait for your child to add a sound, using {makers}. Next time, your child can tell it or change the ending. Nothing here is right or wrong.",
+   "watch": [
+    {
+     "see": "Picks a sound and has a reason for it.",
+     "means": "Your child has an idea of what the story needs.",
+     "next": "Ask what comes next in the story."
+    },
+    {
+     "see": "Makes sounds all the way through.",
+     "means": "Making sounds is the story for now.",
+     "next": "Follow the sounds and tell what you hear."
+    },
+    {
+     "see": "Listens and adds nothing.",
+     "means": "Your child may be enjoying the story.",
+     "next": "Ask your child to choose which sound you make."
+    }
+   ],
+   "safety": "Make only soft sounds near ears. Leave glass, knives and small things out of the sound makers."
+  }
+ }
+}

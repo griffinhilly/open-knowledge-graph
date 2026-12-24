@@ -1,0 +1,577 @@
+{
+ "topic": "backup-and-data-protection",
+ "understand": {
+  "two": "a backup is a second copy, kept so that a lost or spoiled file can come back",
+  "apart": "a copy in the same place can be lost together with the first one",
+  "mirror": "a folder that always matches another one repeats your mistakes too",
+  "test": "only bringing a file back and opening it shows that the copy works",
+  "old": "a copy is as new as the day it was made"
+ },
+ "can": {
+  "apart": {
+   "claim": "recognize",
+   "does": "tells whether something is left when one device breaks"
+  },
+  "next": {
+   "claim": "transfer",
+   "does": "says what a copy can and cannot save in a new case"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "chooses places for copies and tests them against bad luck"
+  },
+  "back": {
+   "claim": "produce",
+   "does": "makes a copy and brings the old version back"
+  },
+  "say": {
+   "claim": "explain",
+   "does": "answers somebody who trusts a copy that does not help"
+  }
+ },
+ "errors": {
+  "same-place-counts": {
+   "looks": "counts something that broke with the laptop",
+   "suggests": "two files look like two chances",
+   "next": "ask: where is it, if this laptop is at the bottom of a lake?"
+  },
+  "overlooks-the-other-place": {
+   "looks": "thinks that it is lost",
+   "suggests": "may not see the other place in the sentence",
+   "next": "read it again: which other place is named?"
+  },
+  "a-match-is-a-backup": {
+   "looks": "trusts a folder that mirrors, or a drive that is always joined",
+   "suggests": "it does look like a second copy",
+   "next": "ask: if I erase it here, what happens there?"
+  },
+  "copy-grows-by-itself": {
+   "looks": "thinks that a copy takes in later work",
+   "suggests": "may see a copy as tied to the first file",
+   "next": "copy a line on paper, change the first line, look at both"
+  },
+  "trusts-the-message": {
+   "looks": "believes the word finished",
+   "suggests": "messages sound sure",
+   "next": "ask: what would show it, and not only say it?"
+  },
+  "gives-up-early": {
+   "looks": "thinks that nothing can be done",
+   "suggests": "losing work feels final",
+   "next": "ask: is there an older copy anywhere?"
+  },
+  "another-guess": {
+   "looks": "picks something that does not help",
+   "suggests": "may be a guess",
+   "next": "ask: how would that bring the file back?"
+  }
+ },
+ "lines": {
+  "there": "the laptop is broken for good. can you still get it?",
+  "there.yes": "it is also kept somewhere else, not only on this laptop",
+  "there.no": "everything that is left of it was on the laptop",
+  "there.sign": "this only points to the file; it does not hold what is in it",
+  "there.moved": "moved means: it left the old place; nothing stayed there",
+  "there.gone": "the other copy has been erased, so it cannot help any more",
+  "there.never": "it was never saved, so there was no file to copy",
+  "copy.mirror": "what happens to the photo online?",
+  "copy.mirror.why": "a mirror repeats what you do, mistakes too; many services keep it in an online bin for some weeks, so tell a grown-up soon",
+  "copy.sunday": "what is on the drive?",
+  "copy.sunday.why": "a copy is as new as the day it was made",
+  "copy.bus": "what is lost?",
+  "copy.bus.why": "both were in one place; one copy should live somewhere else",
+  "copy.test": "how do you find out whether the copy works?",
+  "copy.test.why": "opening a file from the copy shows it; a message only says it",
+  "copy.first": "which folder do you copy first?",
+  "copy.first.why": "nobody can give you these photos again; the others can be fetched again",
+  "copy.forget": "what helps most?",
+  "copy.forget.why": "a program does not forget; still, look now and then whether it works",
+  "copy.locked": "which copy is still good?",
+  "copy.locked.why": "the program cannot reach what is not joined to the computer",
+  "copy.twins": "where is the film now?",
+  "copy.twins.why": "the second drive helps when one drive breaks; it does not help against a mistake",
+  "copy.half": "what do you do?",
+  "copy.half.why": "an older copy still holds what you erased today",
+  "copy.sick": "what is the best next step?",
+  "copy.sick.why": "a drive with errors may stop for good; what can still be read should be copied first"
+ },
+ "tasks": [
+  {
+   "id": "the-laptop-is-broken",
+   "can": "apart",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "there",
+    "groups": {
+     "yes": "yes, from another place",
+     "no": "no, it is lost"
+    },
+    "items": [
+     {
+      "t": "The essay, also on a USB drive in a drawer",
+      "g": "yes",
+      "e": {
+       "no": "overlooks-the-other-place"
+      }
+     },
+     {
+      "t": "Photos that Grandma has on her computer too",
+      "g": "yes",
+      "e": {
+       "no": "overlooks-the-other-place"
+      }
+     },
+     {
+      "t": "A song you sent to your cousin last week",
+      "g": "yes",
+      "e": {
+       "no": "overlooks-the-other-place"
+      }
+     },
+     {
+      "t": "Photos moved from the laptop to the computer of Grandma",
+      "g": "yes",
+      "e": {
+       "no": "overlooks-the-other-place"
+      }
+     },
+     {
+      "t": "A video that is still on the phone as well",
+      "g": "yes",
+      "e": {
+       "no": "overlooks-the-other-place"
+      }
+     },
+     {
+      "t": "Pictures on the laptop, also left on the camera card",
+      "g": "yes",
+      "e": {
+       "no": "overlooks-the-other-place"
+      }
+     },
+     {
+      "t": "A story that your teacher got by email",
+      "g": "yes",
+      "e": {
+       "no": "overlooks-the-other-place"
+      }
+     },
+     {
+      "t": "The recipe list, copied to the tablet in May",
+      "g": "yes",
+      "e": {
+       "no": "overlooks-the-other-place"
+      }
+     },
+     {
+      "t": "Drawings on the laptop and on an unplugged drive",
+      "g": "yes",
+      "e": {
+       "no": "overlooks-the-other-place"
+      }
+     },
+     {
+      "t": "A letter you printed and hung on the wall",
+      "g": "yes",
+      "e": {
+       "no": "overlooks-the-other-place"
+      }
+     },
+     {
+      "t": "A film that is on a disc in the closet",
+      "g": "yes",
+      "e": {
+       "no": "overlooks-the-other-place"
+      }
+     },
+     {
+      "t": "Your team list, copied to the computer at school",
+      "g": "yes",
+      "e": {
+       "no": "overlooks-the-other-place"
+      }
+     },
+     {
+      "t": "The essay, twice in two folders of the laptop",
+      "g": "no",
+      "e": {
+       "yes": "same-place-counts"
+      }
+     },
+     {
+      "t": "A photo with a star on it, only on the laptop",
+      "g": "no",
+      "e": {
+       "yes": "same-place-counts"
+      }
+     },
+     {
+      "t": "A sign on the desktop that opens the story",
+      "g": "no",
+      "e": {
+       "yes": "same-place-counts"
+      },
+      "w": "sign"
+     },
+     {
+      "t": "Photos you moved from the phone to the laptop",
+      "g": "no",
+      "e": {
+       "yes": "same-place-counts"
+      },
+      "w": "moved"
+     },
+     {
+      "t": "A folder on the laptop with the name Backup",
+      "g": "no",
+      "e": {
+       "yes": "same-place-counts"
+      }
+     },
+     {
+      "t": "A letter you typed and never saved",
+      "g": "no",
+      "e": {
+       "yes": "same-place-counts"
+      },
+      "w": "never"
+     },
+     {
+      "t": "A film in the trash bin of the laptop",
+      "g": "no",
+      "e": {
+       "yes": "same-place-counts"
+      }
+     },
+     {
+      "t": "A USB drive copy that you erased in June",
+      "g": "no",
+      "e": {
+       "yes": "same-place-counts"
+      },
+      "w": "gone"
+     },
+     {
+      "t": "A poem saved ten times on the laptop",
+      "g": "no",
+      "e": {
+       "yes": "same-place-counts"
+      }
+     },
+     {
+      "t": "A list of the file names, on paper",
+      "g": "no",
+      "e": {
+       "yes": "same-place-counts"
+      },
+      "w": "sign"
+     },
+     {
+      "t": "A folder online that was emptied last month",
+      "g": "no",
+      "e": {
+       "yes": "same-place-counts"
+      },
+      "w": "gone"
+     },
+     {
+      "t": "A report under two names, both on the laptop",
+      "g": "no",
+      "e": {
+       "yes": "same-place-counts"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-can-the-copy-do",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "copy",
+    "items": [
+     {
+      "id": "mirror",
+      "show": "A folder on your laptop is mirrored online: both always match. By mistake you erase a photo on the laptop.",
+      "a": "it is taken away there too, a few moments later",
+      "no": {
+       "it stays there, safe from every mistake": "a-match-is-a-backup",
+       "it is stored twice": "another-guess"
+      }
+     },
+     {
+      "id": "sunday",
+      "show": "On Sunday you copy your story to a drive. On Monday you write two new pages. On Tuesday the laptop breaks.",
+      "a": "the story as it was on Sunday",
+      "no": {
+       "the story with both new pages": "copy-grows-by-itself",
+       "nothing, since the laptop is broken now": "gives-up-early"
+      }
+     },
+     {
+      "id": "bus",
+      "show": "The laptop and the drive with the copies are in one bag. The bag is left on a bus.",
+      "a": "the laptop and the copies",
+      "no": {
+       "only the laptop": "same-place-counts",
+       "nothing, a copy cannot get lost with the bag": "same-place-counts"
+      }
+     },
+     {
+      "id": "test",
+      "show": "The screen says: copy finished.",
+      "a": "bring back one file from it, open it and look",
+      "no": {
+       "read the message once more": "trusts-the-message",
+       "look at how large the drive is, and compare": "trusts-the-message"
+      }
+     },
+     {
+      "id": "first",
+      "show": "There is room for one folder: songs you can get again, a game you can get again, or the photos of your baby brother.",
+      "a": "the photos",
+      "no": {
+       "the game, it is the largest of the three": "another-guess",
+       "the songs, you hear them daily": "another-guess"
+      }
+     },
+     {
+      "id": "forget",
+      "show": "Dad copies the family photos by hand every Sunday. After three weeks he forgets.",
+      "a": "a program that makes the copy by itself every week",
+      "no": {
+       "a larger drive for the photos": "another-guess",
+       "one very careful copy, and then never again": "copy-grows-by-itself"
+      }
+     },
+     {
+      "id": "locked",
+      "show": "A harmful program scrambles every file that the computer can reach. Nobody can open them.",
+      "a": "the one on an unplugged drive",
+      "no": {
+       "the one in the mirrored folder": "a-match-is-a-backup",
+       "the one on a drive that is always plugged in": "a-match-is-a-backup"
+      }
+     },
+     {
+      "id": "twins",
+      "show": "A box holds two drives. Whatever you do is done on both at the same moment. You erase a film.",
+      "a": "on neither of the two",
+      "no": {
+       "on the second drive, as a copy": "a-match-is-a-backup",
+       "on both, until the next restart": "another-guess"
+      }
+     },
+     {
+      "id": "half",
+      "show": "You erased half of your story and saved it. On a drive there is a copy from yesterday.",
+      "a": "open the copy from yesterday",
+      "no": {
+       "begin again, the half is gone for good": "gives-up-early",
+       "save the story once more": "another-guess"
+      }
+     },
+     {
+      "id": "sick",
+      "show": "The only copy of your photos is on one USB drive. The computer reads it with errors.",
+      "a": "ask a grown-up to copy it now",
+      "no": {
+       "wait and see whether the errors go away": "another-guess",
+       "store new photos on it": "another-guess"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-copies-against-bad-luck",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "luck": "the bag with the laptop is left on a train",
+      "view": "every sheet in or beside the bag is gone"
+     },
+     {
+      "luck": "water runs over the desk",
+      "view": "every sheet on or under the desk is gone, also a copy that lay beside the first"
+     },
+     {
+      "luck": "you scribble over the drawing by mistake, and one copy is a mirror that does the same",
+      "view": "the first sheet and the mirror are spoiled; only a copy that was put away is good"
+     },
+     {
+      "luck": "nobody can get into the home for a week",
+      "view": "only a copy in another place, such as with a friend or online, can be reached"
+     }
+    ]
+   },
+   "materials": "four sheets of paper, a pencil, small slips for the names of places",
+   "setup": "learner makes a small drawing on one sheet: that is the file | learner copies it twice by hand, quickly | with slips for places, such as desk, bag, shelf, home of a friend, online, learner puts each sheet where it should live | nothing is really spoiled: a lost sheet is turned over",
+   "ask": "then say: {luck} | learner turns over every sheet that is lost | what must be so: {view} | is one good copy left? if not, learner moves one sheet and you try the same bad luck again | ask: what is the smallest number of copies that would do? where must they be? | then learner thinks up bad luck for your plan",
+   "watch": [
+    {
+     "see": "puts all sheets close together",
+     "means": "may think that the number alone protects",
+     "next": "play the bad luck once and ask: what would you move?"
+    },
+    {
+     "see": "makes ten copies",
+     "means": "more feels safer",
+     "next": "ask: which two places would already be enough here?"
+    },
+    {
+     "see": "puts one sheet with a friend or online",
+     "means": "may see that place matters",
+     "next": "ask: who may look at it there?"
+    },
+    {
+     "see": "says that such things never happen",
+     "means": "may not have lost anything yet",
+     "next": "ask: what was lost or broken in this family last year?"
+    }
+   ],
+   "safety": "only paper, no water and no real devices in this game"
+  },
+  {
+   "id": "bring-the-old-one-back",
+   "can": "back",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "way": "a USB drive",
+      "copy": "copy the practice file to the USB drive, then remove the drive in the way your computer asks",
+      "back": "plug the drive in and open the copy there"
+     },
+     {
+      "way": "a second folder on the same computer",
+      "copy": "copy the practice file into a new folder called Copy",
+      "back": "open the file in the folder Copy; then ask: against what does this copy not help?"
+     },
+     {
+      "way": "paper, when there is no computer",
+      "copy": "write the line on a second sheet and put it in another room",
+      "back": "fetch the second sheet"
+     }
+    ]
+   },
+   "materials": "{way}; a practice file or a sheet with one line, nothing that matters",
+   "setup": "with a device: a grown-up sits beside and has agreed to its use | the practice file, or the sheet, holds one line, such as: the owl is in the tree | make the copy: {copy}",
+   "ask": "learner changes the first one to: the owl is in the soup; on a device, saves it | ask first: what will the copy say? | {back} | read it aloud | ask: which day does the copy show? | ask: when is it time for a new copy?",
+   "watch": [
+    {
+     "see": "bets that the copy has changed too",
+     "means": "may think that the two are tied together",
+     "next": "open both side by side"
+    },
+    {
+     "see": "opens the first one by mistake",
+     "means": "they have the same name",
+     "next": "ask: where are you now? read the folder"
+    },
+    {
+     "see": "says: now I must copy again",
+     "means": "may see that a copy gets old",
+     "next": "ask: how often, for homework? for photos?"
+    },
+    {
+     "see": "wants to try it with real photos",
+     "means": "interested",
+     "next": "do that together with the owner, and keep the first ones where they are"
+    }
+   ],
+   "safety": "practice files only; the owner of the device decides what is copied and where | a USB drive that you found somewhere is never plugged in: give it to a grown-up"
+  },
+  {
+   "id": "is-that-enough",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "says": "All my photos are online, so nothing can happen to them.",
+      "view": "online is one place; a mistake, a closed account or a forgotten sign-in can take them away; a second copy elsewhere helps"
+     },
+     {
+      "says": "I have a copy. It is in the same folder.",
+      "view": "it helps if you spoil one of the two; it does not help if the computer is lost"
+     },
+     {
+      "says": "I copied everything once, two years ago.",
+      "view": "good for old photos; everything from the last two years is missing"
+     },
+     {
+      "says": "I will do it when the computer begins to act strangely.",
+      "view": "it can stop without a warning, or be stolen; the copy must be there before"
+     },
+     {
+      "says": "I have one copy at home and one at the home of my sister, and I opened both last week.",
+      "view": "that is a good plan; nothing needs mending"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you play somebody who says: {says}",
+   "ask": "learner says what is good about it and what could still go wrong | one view: {view} | play on and ask: why? | learner gives one small tip that you could do today",
+   "watch": [
+    {
+     "see": "says at once: wrong",
+     "means": "may expect a mistake each time",
+     "next": "ask: what does this copy protect against?"
+    },
+    {
+     "see": "names one kind of bad luck that gets through",
+     "means": "may test a plan by trying to break it",
+     "next": "ask: and what would stop that one?"
+    },
+    {
+     "see": "finds something wrong with the good plan too",
+     "means": "no plan is perfect",
+     "next": "ask: is it good enough for photos? why?"
+    }
+   ],
+   "safety": "made-up people only; no names of real accounts and no sign-in words said aloud"
+  }
+ ],
+ "left_out": {
+  "folders and paths": "file-system-basics",
+  "sharing files online": "cloud-storage-basics",
+  "repairing a whole system": "system-backup-and-recovery",
+  "the program that scrambles files": "malware-and-antivirus-basics"
+ },
+ "sources": [
+  "https://www.cisa.gov/stopransomware/ransomware-guide",
+  "https://www.cisa.gov/back-government-data (summary only)",
+  "https://www.ncsc.gov.uk/blog-post/offline-backups-in-an-online-world (summary only)",
+  "https://support.google.com/drive/answer/2375102",
+  "https://support.microsoft.com/en-us/office/restore-deleted-files-or-folders-in-onedrive-949ada80-0026-4db3-a953-c99083e6a84f"
+ ]
+}

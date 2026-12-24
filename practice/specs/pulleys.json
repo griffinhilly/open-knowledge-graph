@@ -1,0 +1,499 @@
+{
+ "topic": "pulleys",
+ "understand": {
+  "fixed": "one fixed pulley only turns the pull round: you pull down, the load goes up; the force stays about the same",
+  "move": "a pulley that hangs on the rope and goes up with the load cuts the force: two parts of rope share the load",
+  "count": "count the parts of rope that hold up the moving part: 2 parts, half the force; 4 parts, a quarter",
+  "pay": "the rope you pull is that many times as long as the lift",
+  "rub": "real pulleys rub, so you pull a little more than the sum says",
+  "number": "the number of wheels alone does not tell: two fixed wheels save nothing"
+ },
+ "can": {
+  "share": {
+   "claim": "produce",
+   "does": "works out the pull from load and rope parts"
+  },
+  "think": {
+   "claim": "explain",
+   "does": "says what a pulley changes and what it costs"
+  },
+  "build": {
+   "claim": "explain",
+   "does": "compares a fixed and a moving loop"
+  },
+  "tell": {
+   "claim": "explain",
+   "does": "mends a wrong claim or a wrong drawing"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes the answer for one part more or less, or multiplies",
+   "suggests": "the parts are easy to miscount",
+   "next": "draw the rope and touch each part that holds the load"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a pull that does not fit",
+   "suggests": "may not have found the rule",
+   "next": "ask: how many ropes share the load?"
+  },
+  "fixed-saves-force": {
+   "looks": "says one fixed pulley makes the load lighter",
+   "suggests": "pulling down feels easier, as your own weight helps",
+   "next": "hang the load on a band, with and without the pulley"
+  },
+  "force-for-free": {
+   "looks": "says pulleys give extra force or save work",
+   "suggests": "it feels like that",
+   "next": "measure how much rope you pulled"
+  },
+  "counts-the-wheels": {
+   "looks": "goes by the number of wheels",
+   "suggests": "more wheels usually do help",
+   "next": "ask: which ropes hold the part that moves?"
+  },
+  "forgets-the-rope": {
+   "looks": "thinks the load rises as far as the rope is pulled",
+   "suggests": "true for one fixed pulley only",
+   "next": "mark the rope with tape and measure both"
+  },
+  "no-rubbing": {
+   "looks": "leaves out rubbing",
+   "suggests": "sums leave it out",
+   "next": "pull a string over a stick, then over a spool that turns"
+  }
+ },
+ "lines": {
+  "share": "leave out rubbing. how hard must you pull?",
+  "share.why": "each part of the rope carries an equal share of the load, and you pull with one share",
+  "pul.flag": "what does the wheel do for you?",
+  "pul.flag.why": "one fixed wheel changes the direction of the pull, not its size",
+  "pul.one": "how hard must you pull to lift it?",
+  "pul.one.why": "the wheel only turns the pull round, and rubbing takes a bit extra",
+  "pul.why": "why?",
+  "pul.why.why": "your own weight helps you pull down, and you can stay on the ground",
+  "pul.rope": "how much rope must you pull?",
+  "pul.rope.why": "each of the 4 parts must get 1 foot shorter",
+  "pul.two-fixed": "how hard must you pull?",
+  "pul.two-fixed.why": "only one part of the rope holds the load, however many fixed wheels there are",
+  "pul.moving": "how hard must you pull?",
+  "pul.moving.why": "the ceiling holds one part of the rope and you hold the other",
+  "pul.work": "what about the work, force times distance, compared with lifting by hand?",
+  "pul.work.why": "four times the rope, and rubbing in the wheels",
+  "pul.rusty": "what will you notice?",
+  "pul.rusty.why": "the pull must beat the rubbing as well as the load",
+  "pul.crane": "why?",
+  "pul.crane.why": "less force in the rope, and the beam rises slowly",
+  "pul.fast": "where does the load rise faster?",
+  "pul.fast.why": "in B every foot of rope is shared by 6 parts, so the load rises only a sixth as fast",
+  "pul.stand": "what happens?",
+  "pul.stand.why": "with one fixed wheel you can pull no harder than you weigh, unless you hold on to something"
+ },
+ "tasks": [
+  {
+   "id": "share-the-load",
+   "can": "share",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "share",
+    "pairs": [
+     {
+      "q": "40 pounds hang on 2 parts of the rope",
+      "a": "20 pounds",
+      "near": [
+       "15 pounds",
+       "25 pounds",
+       "12 pounds",
+       "30 pounds"
+      ]
+     },
+     {
+      "q": "60 pounds hang on 2 parts of the rope",
+      "a": "30 pounds",
+      "near": [
+       "25 pounds",
+       "35 pounds",
+       "20 pounds",
+       "40 pounds"
+      ]
+     },
+     {
+      "q": "100 pounds hang on 2 parts of the rope",
+      "a": "50 pounds",
+      "near": [
+       "45 pounds",
+       "40 pounds",
+       "35 pounds",
+       "30 pounds"
+      ]
+     },
+     {
+      "q": "30 pounds hang on 2 parts of the rope",
+      "a": "15 pounds",
+      "near": [
+       "12 pounds",
+       "20 pounds",
+       "8 pounds",
+       "25 pounds"
+      ]
+     },
+     {
+      "q": "60 pounds hang on 3 parts of the rope",
+      "a": "20 pounds",
+      "near": [
+       "15 pounds",
+       "25 pounds",
+       "12 pounds",
+       "30 pounds"
+      ]
+     },
+     {
+      "q": "90 pounds hang on 3 parts of the rope",
+      "a": "30 pounds",
+      "near": [
+       "25 pounds",
+       "35 pounds",
+       "20 pounds",
+       "40 pounds"
+      ]
+     },
+     {
+      "q": "120 pounds hang on 3 parts of the rope",
+      "a": "40 pounds",
+      "near": [
+       "35 pounds",
+       "45 pounds",
+       "30 pounds",
+       "50 pounds"
+      ]
+     },
+     {
+      "q": "36 pounds hang on 3 parts of the rope",
+      "a": "12 pounds",
+      "near": [
+       "15 pounds",
+       "8 pounds",
+       "20 pounds",
+       "25 pounds"
+      ]
+     },
+     {
+      "q": "80 pounds hang on 4 parts of the rope",
+      "a": "20 pounds",
+      "near": [
+       "15 pounds",
+       "25 pounds",
+       "12 pounds",
+       "30 pounds"
+      ]
+     },
+     {
+      "q": "100 pounds hang on 4 parts of the rope",
+      "a": "25 pounds",
+      "near": [
+       "20 pounds",
+       "30 pounds",
+       "15 pounds",
+       "35 pounds"
+      ]
+     },
+     {
+      "q": "200 pounds hang on 4 parts of the rope",
+      "a": "50 pounds",
+      "near": [
+       "45 pounds",
+       "40 pounds",
+       "35 pounds",
+       "30 pounds"
+      ]
+     },
+     {
+      "q": "60 pounds hang on 4 parts of the rope",
+      "a": "15 pounds",
+      "near": [
+       "12 pounds",
+       "20 pounds",
+       "8 pounds",
+       "25 pounds"
+      ]
+     },
+     {
+      "q": "90 pounds hang on 2 parts of the rope",
+      "a": "45 pounds",
+      "near": [
+       "40 pounds",
+       "50 pounds",
+       "35 pounds",
+       "30 pounds"
+      ]
+     },
+     {
+      "q": "150 pounds hang on 3 parts of the rope",
+      "a": "50 pounds",
+      "near": [
+       "45 pounds",
+       "40 pounds",
+       "35 pounds",
+       "30 pounds"
+      ]
+     },
+     {
+      "q": "32 pounds hang on 4 parts of the rope",
+      "a": "8 pounds",
+      "near": [
+       "12 pounds",
+       "15 pounds",
+       "20 pounds",
+       "25 pounds"
+      ]
+     },
+     {
+      "q": "140 pounds hang on 4 parts of the rope",
+      "a": "35 pounds",
+      "near": [
+       "30 pounds",
+       "40 pounds",
+       "25 pounds",
+       "45 pounds"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-does-the-pulley-do",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "pul",
+    "items": [
+     {
+      "id": "flag",
+      "show": "A flag hangs on a rope that runs over one wheel at the top of a pole.",
+      "a": "You pull down, and the flag goes up.",
+      "no": {
+       "It makes the flag lighter.": "fixed-saves-force",
+       "It adds force to your pull.": "force-for-free"
+      }
+     },
+     {
+      "id": "one",
+      "show": "A bucket weighs 20 pounds. The rope goes over one wheel that is fixed to a beam.",
+      "a": "A little more than 20 pounds",
+      "no": {
+       "10 pounds": "fixed-saves-force",
+       "Exactly 0, once it moves": "force-for-free"
+      }
+     },
+     {
+      "id": "why",
+      "show": "One fixed wheel does not cut the force. People use it all the same.",
+      "a": "Pulling down is handier than lifting up.",
+      "no": {
+       "The rope gets shorter.": "forgets-the-rope",
+       "The load weighs less while it hangs.": "fixed-saves-force"
+      }
+     },
+     {
+      "id": "rope",
+      "show": "A load hangs on 4 parts of the rope. You want to raise it 1 foot.",
+      "a": "4 feet",
+      "no": {
+       "1 foot": "forgets-the-rope",
+       "A quarter of a foot": "forgets-the-rope"
+      }
+     },
+     {
+      "id": "two-fixed",
+      "show": "A rope runs over two wheels. Both are screwed to the ceiling. One end of the rope holds the load.",
+      "a": "About as hard as with one wheel",
+      "no": {
+       "Half as hard, as there are two wheels": "counts-the-wheels",
+       "Twice as hard": "counts-the-wheels"
+      }
+     },
+     {
+      "id": "moving",
+      "show": "A wheel is hooked to the load and goes up with it. The rope runs under it: one end is tied to the ceiling, you pull the other end up.",
+      "a": "About half the weight",
+      "no": {
+       "The whole weight": "counts-the-wheels",
+       "Nothing, the ceiling does it all": "force-for-free"
+      }
+     },
+     {
+      "id": "work",
+      "show": "With a set of pulleys you need only a quarter of the force.",
+      "a": "It is a little more.",
+      "no": {
+       "It is only a quarter as well.": "force-for-free",
+       "It is zero.": "force-for-free"
+      }
+     },
+     {
+      "id": "rusty",
+      "show": "An old set of pulleys has rusty wheels that hardly turn.",
+      "a": "You pull harder than the sum says.",
+      "no": {
+       "Nothing, as only the parts of the rope count.": "no-rubbing",
+       "You need less rope.": "forgets-the-rope"
+      }
+     },
+     {
+      "id": "crane",
+      "show": "A crane lifts a steel beam with a rope that goes back and forth many times between two sets of wheels.",
+      "a": "Many parts of the rope share the weight.",
+      "no": {
+       "The beam rises faster that way.": "forgets-the-rope",
+       "The beam becomes lighter.": "force-for-free"
+      }
+     },
+     {
+      "id": "fast",
+      "show": "Two pulley sets lift the same load. In A it hangs on 2 parts of the rope, in B on 6. You pull rope equally fast.",
+      "a": "In A",
+      "no": {
+       "In B, as it has more rope": "forgets-the-rope",
+       "Equally fast in both": "forgets-the-rope"
+      }
+     },
+     {
+      "id": "stand",
+      "show": "You stand on the floor and pull down on a rope over one fixed wheel. The load on the other end is much heavier than you.",
+      "a": "You lift yourself, not the load.",
+      "no": {
+       "The load rises slowly.": "fixed-saves-force",
+       "The wheel makes up the difference.": "force-for-free"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "over-and-under",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "ring": "a smooth ring or the handle of a plastic cup, tied to the bag",
+      "more": "rub the stick with a dry bar of soap and try way 1 again"
+     },
+     {
+      "ring": "an empty thread spool on a pencil, tied to the bag so that it can turn, and a plain smooth ring",
+      "more": "compare it with a plain ring: does a wheel that turns help?"
+     },
+     {
+      "ring": "a big smooth paper clip, tied to the bag",
+      "more": "put one more spoon into the bag: does the rule still hold?"
+     }
+    ]
+   },
+   "materials": "a smooth broomstick across two firm chairs, taped so that it cannot roll off, or a towel bar that is fixed well | smooth string, about three arm lengths | {ring} | a small soft bag with a few spoons or socks in it | a rubber band | a ruler",
+   "setup": "you tie the band to the end of the string that will be pulled | keep the bag low, a hand above a cushion",
+   "ask": "first hang the bag from the band alone and measure the band | way 1: string over the stick, bag on one end, pull the other end down; measure the band | way 2: tie one end to the stick, run the string down through the ring on the bag and up again, pull that end up; measure the band | ask before each: longer or shorter than hanging? | usual result: way 1 is clearly longer, as the string rubs hard on the stick; way 2 needs clearly less pull, though still more than half, as the string rubs there too | ask: who holds the other half? | answer: the stick | ask: how much string did you pull to raise the bag by one hand? | {more}",
+   "watch": [
+    {
+     "see": "says two strings share the bag",
+     "means": "has the reason, not only the rule",
+     "next": "ask: how could four strings share it?"
+    },
+    {
+     "see": "says way 1 is easier because you pull down",
+     "means": "pulling down does feel handy",
+     "next": "look at the band: what does it say?"
+    },
+    {
+     "see": "notices the string is pulled twice as far",
+     "means": "has found the price",
+     "next": "ask: is that a good bargain? when?"
+    },
+    {
+     "see": "way 2 is not shorter",
+     "means": "string rubs or is pulled at a slant",
+     "next": "smoother string, pull straight up"
+    }
+   ],
+   "safety": "string never around a neck or a hand; take it down and put it away after | you check the stick and chairs first: nobody hangs on or leans on them | soft, light load, low, over a cushion; no heads, hands or feet under it | fingers away from where string runs over or through something | rubber bands near no face or eye; pull slowly, to twice the length at most, else take a spoon out; you put them on and take them off; put them away after | small things: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "mend-the-claim",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "I put one wheel on the ceiling, and now the box needs half the pull",
+      "ans": "no: one fixed wheel only turns the pull round"
+     },
+     {
+      "claim": "I hung the box on a wheel that goes up with it, and now it needs half the pull",
+      "ans": "yes, nearly: two parts of the rope share it, and rubbing takes a little"
+     },
+     {
+      "claim": "with four ropes holding the box I pull 1 foot of rope and the box rises 4 feet",
+      "ans": "the other way round: 4 feet of rope for 1 foot of height"
+     },
+     {
+      "claim": "with pulleys I get extra work for free",
+      "ans": "no: less force, but more rope; the work is the same, plus rubbing"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "you say it as if you were sure: {claim}",
+   "ask": "say: am I right? draw it and show me | child draws rope and wheels and marks the parts that hold the load | do not help for a while | answer: {ans} | ask: how could we test that?",
+   "watch": [
+    {
+     "see": "draws the rope and counts the parts that hold the moving wheel",
+     "means": "has the rule at work",
+     "next": "ask: draw one that needs only a third"
+    },
+    {
+     "see": "counts the wheels",
+     "means": "works often, not always",
+     "next": "draw two wheels, both on the ceiling: what then?"
+    },
+    {
+     "see": "counts the end you pull down as well",
+     "means": "the usual miscount",
+     "next": "ask: does that end hold up the moving wheel, or does it only hang down from the top?"
+    },
+    {
+     "see": "agrees with you at once, without drawing",
+     "means": "can be right, since one of the claims is true; or you sounded sure",
+     "next": "ask: how can we be sure? how much rope do I have to pull?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "real pulley hoists": "grown-up work: falling loads and pinched fingers",
+  "counterweights in elevators": "later"
+ },
+ "sources": [
+  "https://ebsco.com/research-starters/physics/simple-machines-pulley",
+  "https://en.wikipedia.org/wiki/Block_and_tackle (summary only)"
+ ]
+}

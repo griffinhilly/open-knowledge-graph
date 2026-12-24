@@ -1,0 +1,180 @@
+{
+ "title": "Authors we know",
+ "intro": "Authors have habits, such as the words they use, the length of their sentences, the people, the jokes and the endings, and together these are called style. Your child is learning that one book is not enough to know a style, and that two or three give a good guess but never a promise.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may be settling on the first one that seems to fit.",
+   "next": "Read all three, then try each one before choosing."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to your child, or a guess.",
+   "next": "Read the clue again and ask your child to say in their own words what it tells."
+  },
+  "not-in-the-text": {
+   "means": "Your child may be filling a gap with their own ideas.",
+   "next": "Ask, \"Which words say so?\""
+  },
+  "one-is-all": {
+   "means": "Your child may be turning a good guess into a rule.",
+   "next": "Ask, \"Could the next one be different?\""
+  },
+  "book-is-the-person": {
+   "means": "Your child may not keep the writer and the story apart.",
+   "next": "Ask, \"Does somebody who writes about dragons keep one?\""
+  },
+  "looks-up-the-first-name": {
+   "means": "Names in lists often start with the last name.",
+   "next": "Ask, \"Which part of the name does the family share?\""
+  },
+  "looks-up-the-title": {
+   "means": "Your child may not know how this shelf is ordered.",
+   "next": "Read again how the books stand."
+  },
+  "fame-decides": {
+   "means": "Your child may think others know better what suits them.",
+   "next": "Ask, \"What would tell you if you like it?\""
+  },
+  "taste-is-a-grade": {
+   "means": "Your child may see taste as a test.",
+   "next": "Ask, \"Is there a food you do not like that is still good food?\""
+  },
+  "misses-the-reason": {
+   "means": "Your child may be listening for the title only.",
+   "next": "Ask, \"Which words come after 'because'?\""
+  },
+  "one-name-one-person": {
+   "means": "That is so for most books, but not here.",
+   "next": "Read the letter again."
+  }
+ },
+ "tasks": {
+  "hear-the-habit": {
+   "title": "Hear the habit",
+   "about": "This checks whether your child can name the habit of writing that a line shows."
+  },
+  "what-can-you-say": {
+   "title": "What can you say?",
+   "about": "This checks whether your child can tell what a few books can and cannot say about an author."
+  },
+  "same-hand": {
+   "title": "Same maker?",
+   "materials": "You need {things}.",
+   "setup": "Choose in secret two pieces from the same one, and a third from somebody else. Cover the names.",
+   "say": "Read or play a short piece of each, without saying who it is. Ask, \"Which two come from the same one? What gave it away?\" Listen for reasons such as words, length of sentences, jokes, what it is about and how it ends. Then show the names. Ask, \"What would the next one by the same person probably have? What might surprise you?\"",
+   "watch": [
+    {
+     "see": "Names something in the words or the sound.",
+     "means": "Your child may be hearing a style.",
+     "next": "Swap, so your child chooses three and you guess."
+    },
+    {
+     "see": "Goes by the topic only, such as both have dogs.",
+     "means": "That is a fair clue, but somebody else can write about dogs.",
+     "next": "Ask, \"How do they say it?\""
+    },
+    {
+     "see": "Picks the wrong two and gives a reason.",
+     "means": "Styles can be close, and people change theirs.",
+     "next": "Look for one thing that all three share."
+    },
+    {
+     "see": "Has no idea.",
+     "means": "The pieces may be too short or too alike.",
+     "next": "Take three that are very different, such as one that rhymes."
+    }
+   ],
+   "safety": "Online, you choose the pieces and sit beside your child."
+  },
+  "two-ways-to-say-it": {
+   "title": "Two ways to say it",
+   "materials": "Nothing is needed. Paper if you like.",
+   "setup": "Here is what happened: {event}.",
+   "say": "Your child tells it in the first style: {one}. Then again in the second: {two}. After each, ask, \"How did you do that?\" Then ask, \"Which was more fun to tell? Which would you like to read for a whole book?\" Last, ask, \"Do you have a habit of your own?\" You may tell your child a kind one that you have noticed.",
+   "watch": [
+    {
+     "see": "Makes the two sound different, and what happened stays the same.",
+     "means": "Your child may see that style is how, not what.",
+     "next": "Your child thinks of a third style for you to try."
+    },
+    {
+     "see": "Changes what happens instead.",
+     "means": "Your child may mix up the story and the way of telling it.",
+     "next": "Say the event again and ask, \"How else could somebody say that?\""
+    },
+    {
+     "see": "Finds one of them hard.",
+     "means": "Habits need practice.",
+     "next": "Say the first sentence yourself."
+    },
+    {
+     "see": "Tells it in their own way.",
+     "means": "That is a style too.",
+     "next": "Say what you heard in it."
+    }
+   ]
+  },
+  "is-that-so": {
+   "title": "Is that so?",
+   "materials": "Nothing is needed. A library or a trusted site if you want to look further.",
+   "setup": "Say, \"Somebody told me: {claim}\"",
+   "say": "Ask, \"What do you think? How could we find out?\" Then tell this: {fact} Ask, \"So what is a better way to say it?\" One better way: {better}. If you have a book here, look for the name of the author, and for a line about them at the back.",
+   "watch": [
+    {
+     "see": "Makes the claim smaller: some, many, not always.",
+     "means": "Your child may be learning to be careful with rules.",
+     "next": "Ask, \"How many books would you want to see before you say 'many'?\""
+    },
+    {
+     "see": "Is surprised.",
+     "means": "Most readers are.",
+     "next": "Ask, \"Does it change how you like the books?\""
+    },
+    {
+     "see": "Asks how anybody knows.",
+     "means": "That is a very good question.",
+     "next": "Look together at letters, interviews or a library page."
+    },
+    {
+     "see": "Does not know the books.",
+     "means": "There is no need to. The fact stands without them.",
+     "next": "Ask the same about a singer or a maker of cartoons."
+    }
+   ],
+   "safety": "Go online only with you beside your child. An author may also write books for grown-ups, so look at a new one first."
+  }
+ },
+ "lines": {
+  "habit": "Which habit of writing do you hear in this line? Tap one. Then tap the check mark.",
+  "habit.why": "Look at how it is said, not only at what it is about.",
+  "habit.rhyme": "Deep and sleep end with the same sound.",
+  "habit.words": "Flibbet, zworped and quonkle are made up for fun.",
+  "habit.reader": "The line speaks to you, who are reading it.",
+  "habit.short": "No sentence has more than three words.",
+  "habit.sounds": "Clang, drip and whoo let you hear the place.",
+  "habit.like": "Hair like a nest, a laugh like a gate: one thing helps you see another.",
+  "habit.list": "The sentence names one thing after another.",
+  "habit.letters": "It starts with Dear and ends with the name of the one who writes.",
+  "habit.stretch": "Nobody is as tall as that; it is made much bigger for fun.",
+  "habit.again": "Not today comes back three times.",
+  "habit.taste": "Bread, butter, garlic, soup: you could almost eat it.",
+  "habit.things": "A shoe speaks as if it were a person.",
+  "sure.one": "What does Kai know for sure? Tap one. Then tap the check mark.",
+  "sure.one.why": "He has read one book; the others may be different, and a book does not tell what the author is like at home.",
+  "sure.three": "What is a good guess about the fourth book? Tap one. Then tap the check mark.",
+  "sure.three.why": "Three books make a good guess, not a promise; authors try new things.",
+  "sure.bear": "What do we know about Ira Stone? Tap one. Then tap the check mark.",
+  "sure.bear.why": "The one who tells the story is made up by the author; the author is a person.",
+  "sure.shelf": "Where does Ben look for more books by her? Tap one. Then tap the check mark.",
+  "sure.shelf.why": "Reyes is the last name, and it begins with R.",
+  "sure.new": "How can Jo find out if she likes it? Tap one. Then tap the check mark.",
+  "sure.new.why": "Famous or thick says nothing about whether it suits her; the first pages do.",
+  "sure.dislike": "What does that tell us? Tap one. Then tap the check mark.",
+  "sure.dislike.why": "Readers have different tastes; it is no fault of his or hers.",
+  "sure.changed": "Why might a reader be surprised? Tap one. Then tap the check mark.",
+  "sure.changed.why": "It is the same author; writers can change their style.",
+  "sure.friend": "Why does that help the librarian? Tap one. Then tap the check mark.",
+  "sure.friend.why": "With the reason the librarian can look for other books with such brothers.",
+  "sure.name": "Who wrote the books? Tap one. Then tap the check mark.",
+  "sure.name.why": "The letter says that four wrote them; a made-up name on a book is called a pen name."
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "title": "Personal limits",
+ "intro": "A boundary is a limit: what is all right for you and what is not, about your body, things, space, time and name. You may say it kindly, firmly or loudly, and you need not give a reason or say sorry.",
+ "errors": {
+  "attacks-the-person": {
+   "means": "The child may feel strong saying it, but the limit is not in the words.",
+   "next": "Ask, \"What should the other one do from now on?\""
+  },
+  "hides-the-wish": {
+   "means": "The child may be used to being nice first.",
+   "next": "Ask, \"Is that what this person wants? How could it be said?\""
+  }
+ },
+ "tasks": {
+  "say-the-limit": {
+   "title": "Say the limit",
+   "about": "Checks whether your child can pick words that tell a limit clearly."
+  },
+  "again-go-tell": {
+   "title": "Say it again, go, tell",
+   "materials": "Two toys or drawn figures, and a third one as the grown-up",
+   "setup": "Act out this story: {story}. {who} says, \"{no}\" The other one {goes}.",
+   "say": "Ask, \"What can {who} do now?\" Let your child act it. Ways: say it again, louder; go away; tell a grown-up. The grown-up in your story always listens and stops it. Say, \"{who} did nothing wrong. When a no is not heard, grown-ups have to help.\"",
+   "watch": [
+    {
+     "see": "Says it again or goes to the grown-up.",
+     "means": "Your child has a way to go on.",
+     "next": "Ask, \"And if that grown-up is busy? Whom next?\""
+    },
+    {
+     "see": "Makes {who} give in.",
+     "means": "It can seem easier.",
+     "next": "Say, \"That can happen, and it is not the fault of {who}. {who} can still tell a grown-up.\" Ask, \"What else is there?\""
+    },
+    {
+     "see": "Makes {who} hit.",
+     "means": "Your child is angry, with reason.",
+     "next": "Ask, \"What works and hurts nobody?\""
+    },
+    {
+     "see": "Says it is telling tales.",
+     "means": "Your child may have been told so.",
+     "next": "Say, \"Telling to get help is never telling tales.\""
+    },
+    {
+     "see": "Tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that.",
+     "means": "Your child needs you to stay calm, believe and act.",
+     "next": "Do these in this order. 1. Stay calm and keep your voice low. 2. Listen and let your child use their own words. Do not press for details or fill in gaps. 3. Say, \"I believe you. It is not your fault. Thank you for telling me.\" 4. Do not promise to keep it secret. Say, \"I will do all I can to keep you safe.\" 5. Keep your child away from the person who may have done it. 6. Report it at once. Call 911 if there is danger now. If not, report it to local or state child-protection services or police. For their number or advice, call Childhelp at 1-800-422-4453, day or night, or text GO to it. Childhelp gives advice but takes no reports. You do not need proof. 7. Write down your child's own words as soon as you can, away from your child. 8. Ask your child's doctor or a children's advocacy center for care, and get support for yourself."
+    }
+   ],
+   "safety": "Use small troubles about things, names and space. Tell no story about touch. Always end with help coming."
+  },
+  "when-the-no-is-for-me": {
+   "title": "When the no is for me",
+   "materials": "Nothing",
+   "setup": "Your child asks you, \"{ask}\" You say, \"{no}\"",
+   "say": "Your child answers. Ask, \"What makes a no easier to hear?\" One way to answer: \"{ok}\" Then swap: you ask, your child says no, and you take it well: \"OK, thanks for telling me.\" Say, \"A no is not about whether I like you.\"",
+   "watch": [
+    {
+     "see": "Takes it and finds something else.",
+     "means": "Your child can hear a no.",
+     "next": "Say, \"That made it easy for me.\""
+    },
+    {
+     "see": "Asks why.",
+     "means": "Your child is curious, or hoping.",
+     "next": "Say, \"You may ask once. The other one need not explain.\""
+    },
+    {
+     "see": "Asks again and again.",
+     "means": "Your child wants it very much.",
+     "next": "Ask, \"How is it when someone does that to you?\""
+    },
+    {
+     "see": "Is hurt.",
+     "means": "A no can sting, even in play.",
+     "next": "Say, \"Yes, it stings. And I still like you.\""
+    },
+    {
+     "see": "Tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that.",
+     "means": "Your child needs you to stay calm, believe and act.",
+     "next": "Do these in this order. 1. Stay calm and keep your voice low. 2. Listen and let your child use their own words. Do not press for details or fill in gaps. 3. Say, \"I believe you. It is not your fault. Thank you for telling me.\" 4. Do not promise to keep it secret. Say, \"I will do all I can to keep you safe.\" 5. Keep your child away from the person who may have done it. 6. Report it at once. Call 911 if there is danger now. If not, report it to local or state child-protection services or police. For their number or advice, call Childhelp at 1-800-422-4453, day or night, or text GO to it. Childhelp gives advice but takes no reports. You do not need proof. 7. Write down your child's own words as soon as you can, away from your child. 8. Ask your child's doctor or a children's advocacy center for care, and get support for yourself."
+    }
+   ],
+   "safety": "Say no to small things only, and let your child's no in the game stand."
+  },
+  "yes-sometimes-no": {
+   "title": "Yes, sometimes, no",
+   "materials": "Three sheets of paper marked yes, sometimes and no, slips of paper and a pencil",
+   "setup": "Choose a calm moment. You do your own beside your child. The slips are about {area}.",
+   "say": "Write small things on slips, such as: {such}. Your child puts their own slips where they want them today, or leaves them out. For \"sometimes\" ask, \"When is it fine, and when not?\" Then ask, \"Is there one I should do in another way?\" Do it from now on. Your child may move a slip any day.",
+   "watch": [
+    {
+     "see": "Puts something you do under no.",
+     "means": "Your child trusts you with it.",
+     "next": "Say, \"Thank you, I did not know. I will ask from now on.\""
+    },
+    {
+     "see": "Puts everything under yes.",
+     "means": "That may be so, or your child may want to please you.",
+     "next": "Put one of yours under no, so your child sees it is allowed."
+    },
+    {
+     "see": "Puts something under no that has to be, such as a seat belt or medicine.",
+     "means": "Your child would like a say in it.",
+     "next": "Say why it has to be, and let your child choose how."
+    },
+    {
+     "see": "Wants no slips at all.",
+     "means": "Today that is the limit.",
+     "next": "Stop. Say, \"Well said.\""
+    },
+    {
+     "see": "Tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that.",
+     "means": "Your child needs you to stay calm, believe and act.",
+     "next": "Do these in this order. 1. Stay calm and keep your voice low. 2. Listen and let your child use their own words. Do not press for details or fill in gaps. 3. Say, \"I believe you. It is not your fault. Thank you for telling me.\" 4. Do not promise to keep it secret. Say, \"I will do all I can to keep you safe.\" 5. Keep your child away from the person who may have done it. 6. Report it at once. Call 911 if there is danger now. If not, report it to local or state child-protection services or police. For their number or advice, call Childhelp at 1-800-422-4453, day or night, or text GO to it. Childhelp gives advice but takes no reports. You do not need proof. 7. Write down your child's own words as soon as you can, away from your child. 8. Ask your child's doctor or a children's advocacy center for care, and get support for yourself."
+    }
+   ],
+   "safety": "Never argue with your child's answer. Nobody has to hug or kiss anyone, family too."
+  },
+  "body-and-secrets": {
+   "title": "Bodies and secrets",
+   "materials": "Nothing",
+   "setup": "Talk {time}. Keep it short and calm, in the same voice as for elbow or knee.",
+   "say": "Say one or two of these, not all, and always end with the last one. \"Every part has a real name: elbow, knee, penis, vulva, bottom.\" \"The parts under underwear are private.\" \"Someone may help you wash, or a doctor may look, to keep you clean and healthy, with me there.\" \"You may say no to anyone.\" \"A surprise ends, and people are glad.\" Last: \"If someone touches your private parts, asks you to touch theirs, or says never tell, tell me or another grown-up you trust, until someone helps. It is never your fault.\"",
+   "watch": [
+    {
+     "see": "Asks a question.",
+     "means": "Your child wants to know.",
+     "next": "Answer in one true sentence."
+    },
+    {
+     "see": "Laughs or uses a funny word.",
+     "means": "That is usual.",
+     "next": "Say the real name once and go on."
+    },
+    {
+     "see": "Is not interested.",
+     "means": "Your child has heard enough.",
+     "next": "Say one sentence another day."
+    },
+    {
+     "see": "Says \"I know all that.\"",
+     "means": "Your child may well know it.",
+     "next": "Say, \"Good. And you can always tell me, also much later.\""
+    },
+    {
+     "see": "Tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that.",
+     "means": "Your child needs you to stay calm, believe and act.",
+     "next": "Do these in this order. 1. Stay calm and keep your voice low. 2. Listen and let your child use their own words. Do not press for details or fill in gaps. 3. Say, \"I believe you. It is not your fault. Thank you for telling me.\" 4. Do not promise to keep it secret. Say, \"I will do all I can to keep you safe.\" 5. Keep your child away from the person who may have done it. 6. Report it at once. Call 911 if there is danger now. If not, report it to local or state child-protection services or police. For their number or advice, call Childhelp at 1-800-422-4453, day or night, or text GO to it. Childhelp gives advice but takes no reports. You do not need proof. 7. Write down your child's own words as soon as you can, away from your child. 8. Ask your child's doctor or a children's advocacy center for care, and get support for yourself."
+    }
+   ],
+   "safety": "You teach here. Do not ask questions to test what your child remembers. Tell no story about touch or a real person. Stop when your child wants to."
+  }
+ },
+ "lines": {
+  "limit.pencils": "Which one tells the limit clearly? Tap one. Then tap the check mark.",
+  "limit.pencils.why": "It says what Nia wants: ask first.",
+  "limit.nick": "Which one tells the limit clearly? Tap one. Then tap the check mark.",
+  "limit.nick.why": "It says what Tom wants to be called.",
+  "limit.door": "Which one tells the limit clearly? Tap one. Then tap the check mark.",
+  "limit.door.why": "It says what to do: knock and wait.",
+  "limit.diary": "Which one tells the limit clearly? Tap one. Then tap the check mark.",
+  "limit.diary.why": "It says that it is private and what not to do.",
+  "limit.space": "Which one tells the limit clearly? Tap one. Then tap the check mark.",
+  "limit.space.why": "It says what Kim needs and what to do.",
+  "limit.photo": "Which one tells the limit clearly? Tap one. Then tap the check mark.",
+  "limit.photo.why": "It says plainly what must not happen.",
+  "limit.quiet": "Which one tells the limit clearly? Tap one. Then tap the check mark.",
+  "limit.quiet.why": "It says how long and what comes after.",
+  "limit.bike": "Which one tells the limit clearly? Tap one. Then tap the check mark.",
+  "limit.bike.why": "It is a plain no. No reason is needed.",
+  "limit.joke": "Which one tells the limit clearly? Tap one. Then tap the check mark.",
+  "limit.joke.why": "It says what has to stop."
+ }
+}

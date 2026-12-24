@@ -1,0 +1,526 @@
+{
+ "topic": "food-safety-storage-and-handling",
+ "understand": {
+  "zone": "germs grow fast between 40 and 140°F (4 and 60°C), so food stays colder or hotter than that",
+  "time": "2 hours out of the cold at most, 1 hour when it is hotter than 90°F (32°C); cooked rice into the cold within 1 hour if you can",
+  "senses": "look and smell do not show the germs that make people ill",
+  "heat": "cooking kills most germs, but some leave a poison that heat does not remove",
+  "cold": "cold slows germs, it does not kill them",
+  "travel": "raw juices travel by drips, hands, boards and knives"
+ },
+ "can": {
+  "judge": {
+   "claim": "transfer",
+   "does": "decides if food can be kept"
+  },
+  "place": {
+   "claim": "produce",
+   "does": "puts food in the right place on a drawing and says why"
+  },
+  "chill": {
+   "claim": "produce",
+   "does": "shows with a model why shallow food cools fast"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "writes the last day on leftovers"
+  },
+  "cold": {
+   "claim": "produce",
+   "does": "measures how cold the refrigerator is"
+  },
+  "answer": {
+   "claim": "explain",
+   "does": "answers a wrong saying about food"
+  }
+ },
+ "errors": {
+  "trusts-heat-or-nose": {
+   "looks": "keeps food that was out too long or went bad",
+   "suggests": "may trust the smell, or think that boiling makes all well again",
+   "next": "ask: how many hours was it warm? the clock decides, not the nose"
+  },
+  "trusts-the-cold": {
+   "looks": "keeps very old leftovers",
+   "suggests": "may think cold stops everything",
+   "next": "say: cold slows germs, it does not stop them; 3 to 4 days for cooked leftovers"
+  },
+  "afraid-of-all-food": {
+   "looks": "throws out food that is still fine",
+   "suggests": "may be careful with everything, or may be guessing",
+   "next": "ask: does it need the cold? was it in the cold? how long?"
+  }
+ },
+ "lines": {
+  "keep-or-bin": "what now?",
+  "keep-or-bin.keep": "it was kept as it should be, and not for too long",
+  "keep-or-bin.bin": "it was out, or kept, too long, and heat does not take away every poison that germs leave behind",
+  "keep-or-bin.dry": "apples, bananas, oranges and dry food do not need the cold",
+  "keep-or-bin.can": "a sound, closed can keeps for a long time in the cupboard",
+  "keep-or-bin.can2": "a closed jar keeps in the cupboard until it is opened",
+  "keep-or-bin.bulge": "bulging ends can mean that dangerous germs grew inside; do not open or taste it; a grown-up throws it out",
+  "keep-or-bin.old": "cold only slows germs down; cooked leftovers keep for 3 to 4 days",
+  "keep-or-bin.mold": "mold reaches deeper into soft food than you can see"
+ },
+ "tasks": [
+  {
+   "id": "keep-it-or-bin-it",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "keep-or-bin",
+    "groups": {
+     "keep": "eat it or put it away",
+     "bin": "throw it out"
+    },
+    "items": [
+     {
+      "t": "lukewarm soup, off the stove for an hour",
+      "g": "keep",
+      "e": {
+       "bin": "afraid-of-all-food"
+      }
+     },
+     {
+      "t": "vegetable stew, made yesterday, in the refrigerator since",
+      "g": "keep",
+      "e": {
+       "bin": "afraid-of-all-food"
+      }
+     },
+     {
+      "t": "a whole banana, on the counter since yesterday",
+      "g": "keep",
+      "e": {
+       "bin": "afraid-of-all-food"
+      },
+      "w": "dry"
+     },
+     {
+      "t": "dry pasta, in the cupboard for three months",
+      "g": "keep",
+      "e": {
+       "bin": "afraid-of-all-food"
+      },
+      "w": "dry"
+     },
+     {
+      "t": "a can of beans, no dents, bought in spring",
+      "g": "keep",
+      "e": {
+       "bin": "afraid-of-all-food"
+      },
+      "w": "can"
+     },
+     {
+      "t": "boiled eggs, four days in the refrigerator",
+      "g": "keep",
+      "e": {
+       "bin": "afraid-of-all-food"
+      }
+     },
+     {
+      "t": "a closed jar of jam, in the cupboard",
+      "g": "keep",
+      "e": {
+       "bin": "afraid-of-all-food"
+      },
+      "w": "can2"
+     },
+     {
+      "t": "cooked chicken, in the refrigerator since last night",
+      "g": "keep",
+      "e": {
+       "bin": "afraid-of-all-food"
+      }
+     },
+     {
+      "t": "whole apples, in a bowl since yesterday",
+      "g": "keep",
+      "e": {
+       "bin": "afraid-of-all-food"
+      },
+      "w": "dry"
+     },
+     {
+      "t": "dry oats, open bag, no bugs",
+      "g": "keep",
+      "e": {
+       "bin": "afraid-of-all-food"
+      },
+      "w": "dry"
+     },
+     {
+      "t": "cooked rice, on the stove since last night",
+      "g": "bin",
+      "e": {
+       "keep": "trusts-heat-or-nose"
+      }
+     },
+     {
+      "t": "a pot of soup, out all night, smells good",
+      "g": "bin",
+      "e": {
+       "keep": "trusts-heat-or-nose"
+      }
+     },
+     {
+      "t": "milk, on the breakfast table since morning, now evening",
+      "g": "bin",
+      "e": {
+       "keep": "trusts-heat-or-nose"
+      }
+     },
+     {
+      "t": "cooked beans, out all night, boiled again",
+      "g": "bin",
+      "e": {
+       "keep": "trusts-heat-or-nose"
+      }
+     },
+     {
+      "t": "cut melon, four hours on a picnic table",
+      "g": "bin",
+      "e": {
+       "keep": "trusts-heat-or-nose"
+      }
+     },
+     {
+      "t": "cooked chicken, three hours in a hot car",
+      "g": "bin",
+      "e": {
+       "keep": "trusts-heat-or-nose"
+      }
+     },
+     {
+      "t": "a can with bulging ends",
+      "g": "bin",
+      "e": {
+       "keep": "trusts-heat-or-nose"
+      },
+      "w": "bulge"
+     },
+     {
+      "t": "meat stew, two weeks in the refrigerator",
+      "g": "bin",
+      "e": {
+       "keep": "trusts-the-cold"
+      },
+      "w": "old"
+     },
+     {
+      "t": "soft bread with one moldy spot",
+      "g": "bin",
+      "e": {
+       "keep": "trusts-heat-or-nose"
+      },
+      "w": "mold"
+     },
+     {
+      "t": "pizza with cheese, on the table overnight",
+      "g": "bin",
+      "e": {
+       "keep": "trusts-heat-or-nose"
+      }
+     },
+     {
+      "t": "pasta with sauce, ten days in the refrigerator",
+      "g": "bin",
+      "e": {
+       "keep": "trusts-the-cold"
+      },
+      "w": "old"
+     },
+     {
+      "t": "a whole orange, on the counter for three days",
+      "g": "keep",
+      "e": {
+       "bin": "afraid-of-all-food"
+      },
+      "w": "dry"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-place-for-each",
+   "can": "place",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "food": "a pack of raw chicken",
+      "place": "on the lowest shelf, in a dish with a rim, so that nothing drips on other food"
+     },
+     {
+      "food": "a carton of eggs",
+      "place": "on a shelf inside, in their carton, not in the door, which is warmer"
+     },
+     {
+      "food": "half a cut melon",
+      "place": "on a shelf, covered, within 2 hours of cutting"
+     },
+     {
+      "food": "an open can of corn",
+      "place": "in a clean box with a lid, not left in the can"
+     }
+    ]
+   },
+   "materials": "Paper, a pencil and four slips of paper.",
+   "setup": "Draw a refrigerator: three shelves, a door and a small counter beside it. Write a food on a slip: {food}. No real food is needed.",
+   "ask": "Say, \"You are the boss of this refrigerator. Where does it go? What could go wrong in another place?\" One good answer: {place}. Then make slips for a salad and a cake, and ask, \"Where are they safe? Why?\"",
+   "watch": [
+    {
+     "see": "Gives a reason with drips, cold or time.",
+     "means": "Your child may be thinking about how germs travel.",
+     "next": "Ask, \"Which food in here is eaten raw? Is it safe where it is?\""
+    },
+    {
+     "see": "Goes by free space.",
+     "means": "That is how most of us do it.",
+     "next": "Ask, \"What if it leaks?\""
+    },
+    {
+     "see": "Picks another place, with a good reason.",
+     "means": "Refrigerators differ.",
+     "next": "Say, \"Right. What counts is no drips on other food, and cold enough.\""
+    }
+   ],
+   "safety": "This is paper only. A grown-up handles raw meat and raw eggs."
+  },
+  {
+   "id": "cool-it-fast",
+   "can": "chill",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "food": "cooked rice",
+      "how": "a grown-up spreads it flat in a wide dish",
+      "limit": "1 hour if you can, never more than 2 (1 when it is hotter than 90°F, 32°C)"
+     },
+     {
+      "food": "soup",
+      "how": "a grown-up pours it into several shallow boxes, about 2 inches (5 cm) deep",
+      "limit": "2 hours, or 1 hour when it is hotter than 90°F (32°C)"
+     },
+     {
+      "food": "bean stew",
+      "how": "a grown-up divides it into small boxes and leaves the lids loose until it is cold",
+      "limit": "2 hours, or 1 hour when it is hotter than 90°F (32°C)"
+     }
+    ]
+   },
+   "materials": "A tall plastic cup, a wide flat plastic dish, lukewarm water, a measuring cup and a clock.",
+   "setup": "This is a model: lukewarm water plays {food}. Pour one cup of it into the tall cup and one cup into the flat dish. Put both into the refrigerator for 20 minutes.",
+   "ask": "Ask first, \"Which cools sooner, deep or flat? Why?\" After 20 minutes dip a clean finger into each. Then ask, \"What would you tell a grown-up who has {food} left over?\" One good answer: {how}. It goes into the cold within {limit}.",
+   "watch": [
+    {
+     "see": "Says the flat one has more cold air round it.",
+     "means": "Your learner may see that heat leaves from the outside.",
+     "next": "Ask, \"What if there were only one deep pot?\" A grown-up divides it into small boxes."
+    },
+    {
+     "see": "Wants food to be quite cold before it goes in.",
+     "means": "That is an old rule from other times.",
+     "next": "Say, \"Small, flat amounts can go in while still warm.\""
+    },
+    {
+     "see": "Feels no difference.",
+     "means": "The water was hardly warm, or the time was short.",
+     "next": "Wait 10 more minutes and feel again."
+    }
+   ],
+   "safety": "Use lukewarm water only, never hot, and plastic, not glass. Empty both at once after and wipe up spills. A grown-up pours and carries real hot food."
+  },
+  {
+   "id": "write-the-last-day",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "food": "vegetable stew",
+      "keep": "3 to 4 days",
+      "other": "freeze some of it today"
+     },
+     {
+      "food": "boiled eggs",
+      "keep": "1 week",
+      "other": "share them, or boil fewer next time; they do not freeze well"
+     },
+     {
+      "food": "cooked chicken",
+      "keep": "3 to 4 days",
+      "other": "freeze some of it today"
+     },
+     {
+      "food": "cooked rice",
+      "keep": "1 day by UK advice; the US rule for leftovers is 3 to 4 days",
+      "other": "freeze it today, flat in a bag"
+     }
+    ]
+   },
+   "materials": "tape or paper, a pen | {food} in a box in the refrigerator | a calendar",
+   "setup": "the food was cooked today and went into the cold in time",
+   "ask": "say: it keeps {keep} | write a label: what it is, today, and the last day to eat it | how did you work out the day? | then: what if we cannot eat it by then? (one answer: {other})",
+   "watch": [
+    {
+     "see": "counts on from today without counting today twice",
+     "means": "may use the calendar well",
+     "next": "ask: and if it was cooked yesterday?"
+    },
+    {
+     "see": "counts today as day one",
+     "means": "a common way; it ends a day earlier, which is safe",
+     "next": "say: fine, both ways are safe as long as we do not go past it"
+    },
+    {
+     "see": "says we will smell it",
+     "means": "most people do",
+     "next": "say: the germs that make us ill often have no smell; the label is better"
+    },
+    {
+     "see": "wants to write a later day",
+     "means": "does not want to waste food",
+     "next": "ask: who could eat some of it tomorrow?"
+    }
+   ],
+   "safety": "old food is thrown out without tasting | heat leftovers to 165°F (74°C), steaming all through; a grown-up uses the stove or microwave"
+  },
+  {
+   "id": "how-cold-is-it",
+   "can": "cold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "spot": "on the middle shelf"
+     },
+     {
+      "spot": "in the door"
+     },
+     {
+      "spot": "at the back of the lowest shelf"
+     }
+    ]
+   },
+   "materials": "a refrigerator thermometer, or a kitchen thermometer that reads low numbers | a plastic cup of water | a clock",
+   "setup": "put the cup of water with the thermometer in it {spot} and close the door | leave it for several hours, or overnight",
+   "ask": "ask before: will it be colder or warmer than the other places? | read it: it should be 40°F (4°C) or lower | too warm? the grown-up turns the dial to colder, and you measure again tomorrow | what should not stand in the warmest place? (milk, eggs)",
+   "watch": [
+    {
+     "see": "compares two places and moves the food that needs the cold",
+     "means": "may use the number for something",
+     "next": "ask: when do we check again?"
+    },
+    {
+     "see": "reads the wrong side, F or C",
+     "means": "two scales on one tool",
+     "next": "ask: which one says about 40, which about 4?"
+    },
+    {
+     "see": "says it feels cold, so it is fine",
+     "means": "fingers feel cold at 50°F (10°C) too",
+     "next": "ask: can your hand tell 39 from 45?"
+    },
+    {
+     "see": "the number jumps after the door was open",
+     "means": "warm air came in",
+     "next": "say: good eye; close it, and read again in an hour"
+    }
+   ],
+   "safety": "use a thermometer without glass or mercury | wipe up spilled water"
+  },
+  {
+   "id": "what-would-you-say",
+   "can": "answer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "It smells fine, so it is fine",
+      "answer": "the germs that make people ill often have no smell, taste or color; ask how long it was warm"
+     },
+     {
+      "claim": "I will boil it again, then it is safe",
+      "answer": "boiling kills germs, but some leave a poison that stays; rice left out is the best-known case"
+     },
+     {
+      "claim": "The freezer kills all germs",
+      "answer": "freezing stops them, it does not kill them; when the food thaws they go on growing"
+     },
+     {
+      "claim": "Meat thaws best on the counter",
+      "answer": "the outside gets warm while the middle is frozen; a grown-up thaws it in the refrigerator, or in cold water or the microwave and then cooks it at once"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: your uncle says: \"{claim}\"",
+   "ask": "ask: what is right in it, and what is not? what would you answer, politely? | answer: {answer} | how could you check? (the page of a food agency, not a video)",
+   "watch": [
+    {
+     "see": "explains with time and warmth",
+     "means": "may have understood what germs need",
+     "next": "ask: what would you do with that food now?"
+    },
+    {
+     "see": "says uncle always did it and is fine",
+     "means": "luck is not a test",
+     "next": "ask: how many times would you want to be lucky?"
+    },
+    {
+     "see": "becomes afraid of every meal",
+     "means": "has taken it very seriously",
+     "next": "say: a few habits do it: cold in time, clean hands, cooked through"
+    }
+   ],
+   "safety": "talk only, nobody tastes old food | somebody ill after eating, with blood, high fever, or who cannot keep water down: call a doctor"
+  }
+ ],
+ "left_out": {
+  "long lists of storage times": "a chart by the refrigerator does that better than memory",
+  "canning and pickling at home": "mistakes can be deadly; that needs its own course"
+ },
+ "sources": [
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://www.cdc.gov/food-safety/prevention/index.html",
+  "https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
+  "https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker",
+  "https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely",
+  "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts (refused the fetch; 3 to 4 days for leftovers opened only for egg dishes on the FDA page)"
+ ]
+}

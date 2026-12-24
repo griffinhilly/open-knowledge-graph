@@ -1,0 +1,136 @@
+{
+ "title": "Parts of words",
+ "intro": "Your child is learning that many words are built from parts that mean something, such as un + kind or help + ful. The base carries the main meaning.",
+ "errors": {
+  "same-letters-same-part": {
+   "means": "Your child may be looking at the first letters only.",
+   "next": "Cover them and ask, \"Is what is left a word that has to do with it?\""
+  },
+  "misses-the-part": {
+   "means": "Your child may be thinking of the word as one thing.",
+   "next": "Cover the first letters and ask, \"Do you know the rest?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may have the base right, and the part not yet.",
+   "next": "Ask, \"What does the part before or after it do?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to your child, or it may be a guess.",
+   "next": "Find the base first and say what it means."
+  },
+  "adds-up-blindly": {
+   "means": "The sum of the parts often works, so it is tempting to skip the line. Your child may have done that.",
+   "next": "Put your meaning into the line and ask, \"Does it make sense?\""
+  },
+  "one-meaning-only": {
+   "means": "Your child may not know yet that a part can mean two things.",
+   "next": "Ask, \"Is the base a doing word or a word for what it is like?\""
+  },
+  "mixes-up-two-parts": {
+   "means": "Both parts stand at the front and are short. Your child may be taking one for the other.",
+   "next": "Make both words, retie and untie, and act them out."
+  },
+  "does-not-use-the-line": {
+   "means": "Your child may not have read to the end.",
+   "next": "Read the whole line aloud once more."
+  }
+ },
+ "tasks": {
+  "real-part-or-just-letters": {
+   "title": "A part or just letters?",
+   "about": "This checks whether your child can tell a real part from the same letters by chance."
+  },
+  "which-word-is-built-so": {
+   "title": "Which word fits?",
+   "about": "This checks whether your child can pick the word whose parts fit the meaning."
+  },
+  "does-the-sum-work": {
+   "title": "Does the sum work?",
+   "about": "This checks whether your child can check the sum of the parts against the line."
+  },
+  "build-on-a-base": {
+   "title": "Build on a base",
+   "materials": "Slips of paper with un-, re-, mis-, -er, -ful, -less and -able, and one slip for the base. A dictionary, or a grown-up with one.",
+   "setup": "Write the base on a slip: {base}",
+   "say": "Your child puts parts before and after it, one or two at a time, and says each new word and what it would mean. Ask, \"A real word, or one we made up?\" If you are not sure, look it up. Some real ones: {real}. Then take one made-up word, give it a meaning and use it in a line.",
+   "watch": [
+    {
+     "see": "Says what a made-up word would mean.",
+     "means": "Your child may be using the parts, not only memory.",
+     "next": "Ask, \"When would somebody need that word?\""
+    },
+    {
+     "see": "Calls a made-up word real.",
+     "means": "It follows the pattern, so it sounds right.",
+     "next": "Look it up. New words are made in just this way."
+    },
+    {
+     "see": "Puts the parts on the wrong side.",
+     "means": "Your child may not feel yet which ones go first.",
+     "next": "Point to the little line on the slip: it shows where the base goes."
+    },
+    {
+     "see": "Wonders about a letter that changes.",
+     "means": "That is right: usable loses the e of use.",
+     "next": "Write both under each other and look."
+    }
+   ]
+  },
+  "a-family-of-words": {
+   "title": "A family of words",
+   "materials": "Paper and pencil.",
+   "setup": "Write these in a column: {words}",
+   "say": "Ask, \"Which letters do they share?\" Your child circles them. Ask, \"What could that part mean? Think of what the things do.\" The part is {root}, and it means {mean}. Your child says for each word where the meaning hides. For example: {link}. Then one where it is hard to see: {far}. Ask, \"Would the part help you there?\" Look for one more word of the family.",
+   "watch": [
+    {
+     "see": "Finds the link in their own words.",
+     "means": "Your child may use it for the next new word.",
+     "next": "Keep a family tree on the wall and add to it."
+    },
+    {
+     "see": "Guesses the meaning wrong at first.",
+     "means": "Three words are few clues.",
+     "next": "Use each one in a line and guess again."
+    },
+    {
+     "see": "Adds a word that only looks alike, such as porch.",
+     "means": "That is a good test.",
+     "next": "Ask, \"Is anything carried?\" Then look it up."
+    },
+    {
+     "see": "Does not know the words.",
+     "means": "They come from Latin and Greek and are used in books more than at home.",
+     "next": "Show the thing or a picture first."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "part": "Are the first letters a part with a meaning, or just letters? Tap one. Then tap the check mark.",
+  "part.y": "Take the first part off. A base is left that belongs to the meaning.",
+  "part.n": "Take the first letters off. No word is left that has to do with it.",
+  "part.missing": "Take mis off and sing is left, but what is missing does not sing. The base is miss.",
+  "fit": "Which word fits? Tap one. Then tap the check mark.",
+  "fit.why": "Find the base first. Then see what the part before or after it does.",
+  "sum.priceless": "What does priceless mean here? Tap one. Then tap the check mark.",
+  "sum.priceless.why": "It says without a price. People use it for things so valuable that no price would do. The guards are the clue.",
+  "sum.unlock": "What does unlocks mean here? Tap one. Then tap the check mark.",
+  "sum.unlock.why": "With a doing word, un- can mean: undo it.",
+  "sum.untie": "What does untied mean here? Tap one. Then tap the check mark.",
+  "sum.untie.why": "Here un- means: undo what was done.",
+  "sum.inflammable": "What does inflammable mean here? Tap one. Then tap the check mark.",
+  "sum.inflammable.why": "Here in- does not mean not. It comes from inflame, to set on fire. Flammable is the clearer word.",
+  "sum.taller": "What does taller mean here? Tap one. Then tap the check mark.",
+  "sum.taller.why": "The -er can mean more, as in taller, or a person who does it, as in teacher.",
+  "sum.builder": "What does builder mean here? Tap one. Then tap the check mark.",
+  "sum.builder.why": "An -er after a doing word often means the person who does it.",
+  "sum.handful": "What does handful mean here? Tap one. Then tap the check mark.",
+  "sum.handful.why": "Here -ful tells how much: a hand full, a spoon full.",
+  "sum.understand": "What does understand mean here? Tap one. Then tap the check mark.",
+  "sum.understand.why": "The word is very old. Its two parts no longer tell you what it means.",
+  "sum.recover": "What does recovered mean here? Tap one. Then tap the check mark.",
+  "sum.recover.why": "To re-cover a chair is to put new cloth on it. This line speaks of being ill.",
+  "sum.disappear": "What does disappeared mean here? Tap one. Then tap the check mark.",
+  "sum.disappear.why": "The dis- turns appear into its opposite."
+ }
+}

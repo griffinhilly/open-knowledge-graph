@@ -1,0 +1,470 @@
+{
+ "topic": "oven-baking-basics-and-safety",
+ "understand": {
+  "still": "a cook sets the oven, waits and looks through the window",
+  "signs": "food shows when it is done: a clean toothpick, the right number on a thermometer, a fork that slides in",
+  "hot": "door, racks, tray, dish and steam burn",
+  "wet": "a wet mitt lets heat through",
+  "who": "a grown-up does everything at the oven; a child knows the signs, plans the way with a box, says hot and keeps away"
+ },
+ "can": {
+  "done": {
+   "claim": "transfer",
+   "does": "reads the signs and picks the next step"
+  },
+  "who": {
+   "claim": "recognize",
+   "does": "knows which baking jobs are far from the heat"
+  },
+  "look": {
+   "claim": "explain",
+   "does": "puts the looks of baking food in order and says when to test"
+  },
+  "way": {
+   "claim": "produce",
+   "does": "plans the way of a hot tray"
+  }
+ },
+ "errors": {
+  "trusts-the-clock-only": {
+   "looks": "goes by the time and not by the food",
+   "suggests": "may think the pack is always right",
+   "next": "say: the clock says when to test; the food says when it is done"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more heat or more of a thing",
+   "suggests": "may think more always works better",
+   "next": "ask: what does the extra do to the thing itself?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks from outside",
+   "suggests": "may think you can see heat, germs or danger",
+   "next": "ask: what can we not see here? how could we find out safely?"
+  },
+  "misses-where-heat-goes": {
+   "looks": "leaves out where the heat or the water went",
+   "suggests": "may think heat and steam just vanish",
+   "next": "ask: where is it now? what did it warm up?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that is not theirs",
+   "suggests": "may want to help, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained or big enough for it?"
+  },
+  "too-careful": {
+   "looks": "hands a small safe job to someone else",
+   "suggests": "may not know yet how simple it is",
+   "next": "do it once together and see that nothing in it can hurt"
+  }
+ },
+ "lines": {
+  "oven.stick": "what does the grown-up do now?",
+  "oven.stick.why": "wet batter means the middle is not baked; ovens differ, so times do too",
+  "oven.chicken": "is it ready?",
+  "oven.chicken.why": "brown skin shows nothing about the inside; chicken is safe at 165°F (74°C)",
+  "oven.mitt": "what does the grown-up use?",
+  "oven.mitt.why": "heat goes through wet cloth fast and can burn the hand",
+  "oven.peek": "what do you do?",
+  "oven.peek.why": "the door and the glass can burn | the door also stays shut to keep the heat in",
+  "oven.ring": "what do you do?",
+  "oven.ring.why": "the hot tray is a grown-up job; one more minute hurts no cookie",
+  "oven.glass": "where may it stand?",
+  "oven.glass.why": "hot glass can break when it meets something cold and wet",
+  "oven.tray": "what do you do?",
+  "oven.tray.why": "hot metal looks just like cold metal",
+  "oven.foil": "where do you stand?",
+  "oven.foil.why": "steam rushes out and burns like boiling water",
+  "oven.pale": "what is the best plan?",
+  "oven.pale.why": "a small step and a look; cookies burn fast at the end",
+  "job": "who does this on baking day?",
+  "job.you": "this is done far from the oven",
+  "job.grown": "the oven, or something just out of it, is close to the hand | that burns in a moment"
+ },
+ "tasks": [
+  {
+   "id": "is-it-done",
+   "can": "done",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "oven",
+    "items": [
+     {
+      "id": "stick",
+      "show": "The timer rings. The grown-up pokes a toothpick into the cake. It comes out with wet batter on it.",
+      "a": "Bake a few more minutes, then test again",
+      "no": {
+       "Take it out, the timer rang": "trusts-the-clock-only",
+       "Turn the oven much hotter": "more-is-better"
+      }
+     },
+     {
+      "id": "chicken",
+      "show": "The chicken is brown and crisp. The thermometer in the thickest part says 150°F.",
+      "a": "No, it needs 165°F",
+      "no": {
+       "Yes, it is brown": "goes-by-the-look",
+       "Yes, if it rests a while on the table": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "mitt",
+      "show": "An oven mitt fell into the sink and is wet.",
+      "a": "Another dry, thick mitt or pot holder",
+      "no": {
+       "The wet mitt, water keeps it cool": "misses-where-heat-goes",
+       "The wet mitt, but quickly": "stays-in-danger"
+      }
+     },
+     {
+      "id": "peek",
+      "show": "The cake has been in for ten minutes. You want to know how it looks.",
+      "a": "Ask the grown-up how it looks",
+      "no": {
+       "Open the door a little": "does-too-much",
+       "Go close and look through the glass": "stays-in-danger"
+      }
+     },
+     {
+      "id": "ring",
+      "show": "The timer rings. The grown-up is in the next room.",
+      "a": "Call them and stay away from the oven",
+      "no": {
+       "Take the tray out with two mitts": "does-too-much",
+       "Open the door so that it stops baking": "does-too-much"
+      }
+     },
+     {
+      "id": "glass",
+      "show": "A grown-up takes a glass dish out of the hot oven.",
+      "a": "On a dry wire rack",
+      "no": {
+       "In the sink, with cold water": "misses-where-heat-goes",
+       "On the wet counter": "misses-where-heat-goes"
+      }
+     },
+     {
+      "id": "tray",
+      "show": "The tray came out of the oven five minutes ago. It looks like any other tray.",
+      "a": "Stay away and tell the others it is hot",
+      "no": {
+       "Nothing, five minutes is long enough to cool": "goes-by-the-look",
+       "Touch it to find out": "stays-in-danger"
+      }
+     },
+     {
+      "id": "foil",
+      "show": "The grown-up lifts the foil off a steaming dish.",
+      "a": "Well away, until it is open",
+      "no": {
+       "Close, to smell it": "stays-in-danger",
+       "On the side where the foil opens": "stays-in-danger"
+      }
+     },
+     {
+      "id": "pale",
+      "show": "The cookies look pale. The pack says 10 to 12 minutes, and 10 are over.",
+      "a": "Two minutes, then a grown-up looks",
+      "no": {
+       "Twenty more minutes, to be quite sure": "more-is-better",
+       "Take them out now, 10 is on the pack": "trusts-the-clock-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "whose-oven-job",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "job",
+    "groups": {
+     "you": "you",
+     "grown": "a grown-up"
+    },
+    "items": [
+     {
+      "t": "draw what a muffin looks like when it is done",
+      "g": "you",
+      "e": {
+       "grown": "too-careful"
+      }
+     },
+     {
+      "t": "set a small timer at the table",
+      "g": "you",
+      "e": {
+       "grown": "too-careful"
+      }
+     },
+     {
+      "t": "choose which cookies to bake",
+      "g": "you",
+      "e": {
+       "grown": "too-careful"
+      }
+     },
+     {
+      "t": "write the shopping list for the cake",
+      "g": "you",
+      "e": {
+       "grown": "too-careful"
+      }
+     },
+     {
+      "t": "write down when the cookies went in",
+      "g": "you",
+      "e": {
+       "grown": "too-careful"
+      }
+     },
+     {
+      "t": "read the recipe aloud",
+      "g": "you",
+      "e": {
+       "grown": "too-careful"
+      }
+     },
+     {
+      "t": "clear the table before anybody bakes",
+      "g": "you",
+      "e": {
+       "grown": "too-careful"
+      }
+     },
+     {
+      "t": "tell a grown-up that the mitts are wet",
+      "g": "you",
+      "e": {
+       "grown": "too-careful"
+      }
+     },
+     {
+      "t": "ice the cake the next day",
+      "g": "you",
+      "e": {
+       "grown": "too-careful"
+      }
+     },
+     {
+      "t": "work out how many cookies each person gets",
+      "g": "you",
+      "e": {
+       "grown": "too-careful"
+      }
+     },
+     {
+      "t": "slide the tray in at 350°F",
+      "g": "grown",
+      "e": {
+       "you": "does-too-much"
+      }
+     },
+     {
+      "t": "take the tray out when the timer rings",
+      "g": "grown",
+      "e": {
+       "you": "does-too-much"
+      }
+     },
+     {
+      "t": "poke the cake with a toothpick",
+      "g": "grown",
+      "e": {
+       "you": "does-too-much"
+      }
+     },
+     {
+      "t": "move the rack while something bakes",
+      "g": "grown",
+      "e": {
+       "you": "does-too-much"
+      }
+     },
+     {
+      "t": "peel the foil off the lasagna at dinner time",
+      "g": "grown",
+      "e": {
+       "you": "does-too-much"
+      }
+     },
+     {
+      "t": "turn the tray round halfway through",
+      "g": "grown",
+      "e": {
+       "you": "does-too-much"
+      }
+     },
+     {
+      "t": "check the roast with a thermometer",
+      "g": "grown",
+      "e": {
+       "you": "does-too-much"
+      }
+     },
+     {
+      "t": "tip muffins out of the tin right after baking",
+      "g": "grown",
+      "e": {
+       "you": "does-too-much"
+      }
+     },
+     {
+      "t": "open the door to let the steam out",
+      "g": "grown",
+      "e": {
+       "you": "does-too-much"
+      }
+     },
+     {
+      "t": "spread sauce on the chicken halfway through",
+      "g": "grown",
+      "e": {
+       "you": "does-too-much"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-looks",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "food": "muffins",
+      "looks": "Look A: domed and shiny. Look B: wet and flat. Look C: golden and dull",
+      "order": "B, then A, then C",
+      "sign": "the tops spring back, and a toothpick comes out clean"
+     },
+     {
+      "food": "drop cookies",
+      "looks": "Look A: golden at the edge. Look B: round balls. Look C: spread out and shiny",
+      "order": "B, then C, then A",
+      "sign": "the edges are golden, and the middle is no longer shiny"
+     },
+     {
+      "food": "potato wedges",
+      "looks": "Look A: pale and wet. Look B: brown at the edges. Look C: pale and dry",
+      "order": "A, then C, then B",
+      "sign": "the edges are brown, and a fork slides in"
+     },
+     {
+      "food": "a pan of cornbread",
+      "looks": "Look A: risen, with a crack. Look B: golden. Look C: flat and wet",
+      "order": "C, then A, then B",
+      "sign": "the top is golden, the edges pull away from the pan, and a toothpick comes out clean"
+     }
+    ]
+   },
+   "materials": "three slips of paper marked A, B and C, and a pencil",
+   "setup": "sit at the table | say that a baker looked through the oven glass three times while {food} were baking, and wrote down each look | read aloud, and let your child draw each look on its slip: {looks}",
+   "ask": "\"Put the three looks in order.\" | answer: {order} | \"At which look does the baker test? | what is the sign that it is done?\" | the sign: {sign} | ask, \"The timer rings at the second look | what does the baker do?\" (Bake on, and test a few minutes later.)",
+   "watch": [
+    {
+     "see": "names a sign and not only a time",
+     "means": "your child may read the food and not only the clock",
+     "next": "ask, \"What sign would you wait for in a pizza?\""
+    },
+    {
+     "see": "would take it out when the timer rings",
+     "means": "the timer sounds like an order",
+     "next": "say, \"It tells the baker when to test.\""
+    },
+    {
+     "see": "would open the door to see better",
+     "means": "that is natural",
+     "next": "say, \"Each time, heat falls out | and the door is a grown-up job.\""
+    }
+   ],
+   "safety": "paper only | no oven is needed"
+  },
+  {
+   "id": "cardboard-oven",
+   "can": "way",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dish": "a flat tray of cookies",
+      "catch": "the landing place is full of toys",
+      "fix": "clear it first, because a hot tray needs a dry, empty place"
+     },
+     {
+      "dish": "a dish with a cover of foil",
+      "catch": "one pot holder is a thin, damp cloth",
+      "fix": "use dry, thick mitts, because heat goes through a wet cloth; the foil opens away from the face"
+     },
+     {
+      "dish": "a cake pan, filled to the top",
+      "catch": "a toddler, or a doll, sits in the way",
+      "fix": "somebody takes the small one out before the door opens"
+     },
+     {
+      "dish": "a muffin pan",
+      "catch": "a chair stands between the oven and the table",
+      "fix": "move the chair first, and take the short way"
+     }
+    ]
+   },
+   "materials": "A cardboard box with a flap as the oven, a piece of cardboard as {dish}, two mitts, and a table as the landing place",
+   "setup": "play this away from the real oven | you are the baker who takes out {dish} | set up this snag first and say nothing about it: {catch}",
+   "ask": "\"You call the steps, and I do only what you call.\" | the steps: mitts on, stand to the side, open the door all the way, let the steam out, pull the rack out, lift with two hands, walk, set down, shut the door, oven off | your child stops you whenever something is missing | the snag: {catch} | one way out: {fix} | ask, \"What do we say to the others?\" (Hot, coming through.) \"Where are you when I do this with the real oven?\" (Well away.)",
+   "watch": [
+    {
+     "see": "looks at the landing place before the door opens",
+     "means": "your child may plan the whole way",
+     "next": "ask, \"What if the bell rings now?\""
+    },
+    {
+     "see": "forgets the oven knob at the end",
+     "means": "that is very common",
+     "next": "say, \"The job ends when the oven is off.\""
+    },
+    {
+     "see": "wants to be the baker",
+     "means": "it is only cardboard, so that is fair",
+     "next": "swap roles, and say, \"With the real oven, this is my part.\""
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "looking into a hot oven": "door, glass and trays burn; the looks are put in order on paper",
+  "dial and real heat, F and C, hot spots": "the page on oven temperature and preheating has them"
+ },
+ "sources": [
+  "https://fireline.seattle.gov/?p=7820",
+  "https://www.cdc.gov/food-safety/prevention/index.html",
+  "https://www.hse.ie/babies-children/child-safety/preventing-burns/cooking-hot-food/ (summary only)",
+  "https://www.nhs.uk/conditions/burns-and-scalds/treatment/ (from practice/SAFETY-FACTS.md, not opened again)",
+  "from memory: wet mitts pass heat on; hot glass can break when it meets water or a cold wet place; toothpick test"
+ ]
+}

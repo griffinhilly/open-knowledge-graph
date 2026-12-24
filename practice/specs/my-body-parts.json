@@ -1,0 +1,75 @@
+{
+ "topic": "my-body-parts",
+ "understand": {
+  "names": "each part of the body has a name",
+  "big": "head, trunk, arms, legs | trunk = middle part: chest, tummy and back",
+  "jobs": "parts do different jobs and work together | people do things in different ways"
+ },
+ "can": {
+  "self": {"claim": "recognize", "does": "touches a named part on own body with no hint"},
+  "say": {"claim": "produce", "does": "says the name of a part the adult shows"},
+  "other": {"claim": "transfer", "does": "finds the same part on a doll, a picture or another person"},
+  "join": {"claim": "transfer", "does": "brings two named parts together"},
+  "job": {"claim": "explain", "does": "finds another way to do a job when one part rests, says which part did it"}
+ },
+ "errors": {},
+ "tasks": [
+  {"id": "touch-your-own", "can": "self", "mode": "DO", "judge": "adult", "medium": "adult", "level": 1, "gen": "adultCard",
+   "params": {"rows": [{"part": "nose", "near": "mouth"}, {"part": "ear", "near": "cheek"}, {"part": "tummy", "near": "chest"}, {"part": "foot", "near": "leg"}, {"part": "chin", "near": "cheek"}, {"part": "back", "near": "tummy"}, {"part": "knee", "near": "leg"}, {"part": "elbow", "near": "arm"}, {"part": "shoulder", "near": "neck"}, {"part": "wrist", "near": "hand"}, {"part": "ankle", "near": "foot"}, {"part": "heel", "near": "toes"}], "slots": {"how": ["with one finger", "with a whole hand", "with a rolled-up sock"]},
+    "avoid": [{"part": "nose", "how": "with a whole hand"}, {"part": "nose", "how": "with a rolled-up sock"}, {"part": "ear", "how": "with a whole hand"}, {"part": "ear", "how": "with a rolled-up sock"}, {"part": "chin", "how": "with a whole hand"}, {"part": "chin", "how": "with a rolled-up sock"}, {"part": "wrist", "how": "with a whole hand"}, {"part": "wrist", "how": "with a rolled-up sock"}, {"part": "ankle", "how": "with a whole hand"}, {"part": "ankle", "how": "with a rolled-up sock"}, {"part": "heel", "how": "with a whole hand"}, {"part": "heel", "how": "with a rolled-up sock"}, {"part": "elbow", "how": "with a whole hand"}, {"part": "elbow", "how": "with a rolled-up sock"}]},
+   "materials": "none, or a clean sock", "setup": "adult keeps own hands still and looks at child's face, not at the part | use parts the child has and can reach",
+   "ask": "ask child to touch their own {part} {how} | one part at a time",
+   "watch": [
+    {"see": "touches the {part}", "means": "may know this word | one try cannot show it", "next": "ask again another day, among other parts"},
+    {"see": "touches the {near} or something close by", "means": "may know roughly where; the exact place is still coming", "next": "touch both on yourself: this is the {near}, this is the {part}"},
+    {"see": "looks at adult and copies", "means": "a hint may have slipped out, or the word is new", "next": "say and show it once, play again later"},
+    {"see": "touches something silly on purpose", "means": "a joke often means they know", "next": "laugh, then ask for the real one"}],
+   "safety": ""},
+  {"id": "name-this-part", "can": "say", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"rows": [{"part": "knee", "mix": "elbow", "big": "leg", "show": "facing child, one finger on own knee"}, {"part": "elbow", "mix": "knee", "big": "arm", "show": "facing child, one finger on own elbow"}, {"part": "wrist", "mix": "ankle", "big": "arm", "show": "facing child, one finger on own wrist"}, {"part": "ankle", "mix": "wrist", "big": "leg", "show": "facing child, one finger on own ankle"}, {"part": "chin", "mix": "cheek", "big": "face", "show": "facing child, one finger on own chin"}, {"part": "shoulder", "mix": "neck", "big": "arm", "show": "facing child, one finger on own shoulder"}, {"part": "chest", "mix": "tummy", "big": "body", "show": "facing child, flat hand on own chest"}, {"part": "back", "mix": "shoulder", "big": "body", "show": "turned sideways, still watching child, hand on the middle of own back"}], "slots": {"when": ["at bath time", "while getting dressed", "in front of a mirror"]}},
+   "materials": "none", "setup": "{when} | adult shows the part: {show}",
+   "ask": "ask: what is this part called? | wait | any name the family uses, in any language, is fine | answer: {part}",
+   "watch": [
+    {"see": "says {part}, or the family's word for it", "means": "may have the word ready to use", "next": "ask: what can you do with it?"},
+    {"see": "says {mix}", "means": "the two words may be mixed up", "next": "touch each and name each: {part}, {mix}"},
+    {"see": "names a bigger part: {big}", "means": "true, and not yet exact", "next": "say yes, {big}, and this bit is the {part}"},
+    {"see": "touches own {part}, says nothing", "means": "sees which part is meant, or is copying | does not show that the word is known", "next": "say the word, carry on | later, hands still, ask: where is your {part}?"}],
+   "safety": "bath: stay within reach of child"},
+  {"id": "same-part-elsewhere", "can": "other", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"rows": [{"part": "knee", "animal": "at the front of the back leg, near the belly; the joint that points backward lower down is the ankle"}, {"part": "elbow", "animal": "at the top of the front leg, close to the chest"}, {"part": "shoulder", "animal": "above the front leg, where it joins the body"}, {"part": "chin", "animal": "under the mouth"}, {"part": "foot", "animal": "the paw at the end of each leg"}], "slots": {"who": ["a doll", "a person in a picture book", "the adult, standing still", "a drawing of a person"]}},
+   "materials": "for pointing at: {who} | a doll, picture or drawing must show the {part}: no stick figure", "setup": "child touches own {part} first",
+   "ask": "show child {who} | ask: where is the {part} here? point to it | if clothes or the picture hide it, ask where it would be | if it is not drawn or made, ask where it would go",
+   "watch": [
+    {"see": "points to the right place", "means": "may link own body to another body", "next": "try a dog or cat, in a picture: where might its {part} be? | answer: {animal}"},
+    {"see": "right on self, wrong here", "means": "knows the word; finding it on another body is harder, on a flat picture most of all", "next": "use a doll or a real person first"},
+    {"see": "points between two places", "means": "the edges of a part may not be clear yet", "next": "trace round the {part} on own body"}],
+   "safety": ""},
+  {"id": "part-to-part", "can": "join", "mode": "DO", "judge": "adult", "medium": "adult", "level": 3, "gen": "adultCard",
+   "params": {"rows": [{"a": "elbow", "b": "knee"}, {"a": "chin", "b": "chest"}, {"a": "hand", "b": "heel"}, {"a": "wrist", "b": "forehead"}, {"a": "thumb", "b": "ankle"}, {"a": "nose", "b": "knee"}, {"a": "hand", "b": "back"}], "slots": {"pose": ["sitting on the floor", "lying on one side"]}},
+   "materials": "none", "setup": "{pose} | clear space | adult does not show it first",
+   "ask": "ask child to touch their {a} to their {b} | then child gives the adult a pair to try",
+   "watch": [
+    {"see": "brings the right two together", "means": "may hold two part names at once", "next": "child invents a harder pair"},
+    {"see": "one part right, one wrong", "means": "one of the words may be new, or two may be a lot to hold", "next": "ask for each part alone, then together"},
+    {"see": "knows the parts, cannot reach", "means": "a matter of stretch, not of words", "next": "choose an easier pair"},
+    {"see": "waits for adult and copies", "means": "needs to see it for now", "next": "do it together, say both words"}],
+   "safety": "soft floor, clear space | no forcing a stretch"},
+  {"id": "another-way", "can": "job", "mode": "DO", "judge": "adult", "medium": "adult", "level": 3, "gen": "adultCard",
+   "params": {"rows": [{"rest": "hands", "job": "move a cushion across the room", "ways": "push with feet or tummy; hug it with arms", "need": "a cushion"}, {"rest": "feet", "job": "get across a rug", "ways": "roll; pull along on tummy with arms; slide on bottom with feet held up; crawling counts if the feet only trail", "need": "a rug that does not slip"}, {"rest": "mouth", "job": "show that you want a drink", "ways": "point, act it out, fetch a cup", "need": "a cup within reach"}, {"rest": "eyes", "job": "find a sock in a pile of toys", "ways": "feel with hands", "need": "a sock and some toys"}], "slots": {"who": ["child", "adult, and child says what to do"]}},
+   "materials": "{need}", "setup": "resting part: {rest} | who tries first: {who}",
+   "ask": "ask: how could you {job} without using your {rest}? | try it | then: which part did the work? | possible ways: {ways}",
+   "watch": [
+    {"see": "finds a way and names the part that did it", "means": "may know that parts have jobs and can help each other", "next": "rest another part, same job"},
+    {"see": "finds a way, does not name the part", "means": "the body solved it first", "next": "say what you saw: which part went first"},
+    {"see": "uses the resting part", "means": "habit is strong | fine", "next": "laugh, try again slowly"},
+    {"see": "is stuck", "means": "the job may be new", "next": "adult tries a silly way first"}],
+   "safety": "soft floor, clear space | no blindfold: child closes eyes and can open them | cushion away from faces"}
+ ],
+ "left_out": {
+  "tap the part on screen": "young children do less well on a flat figure than on a doll or a person",
+  "left and right": "not steady for most children until about 7; a separate topic",
+  "parts inside the body": "cannot be seen or touched; a separate topic",
+  "private parts, body safety": "need their own rules; not on these cards",
+  "one right way to use a body": "bodies differ | leave out any part a child does not have or use"
+ }
+}

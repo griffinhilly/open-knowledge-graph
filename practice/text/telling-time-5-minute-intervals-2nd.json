@@ -1,0 +1,126 @@
+{
+ "title": "Telling time in 5-minute steps",
+ "intro": "Your child is learning that the long hand takes 5 minutes from one number to the next. The short hand creeps on all the time, and between two numbers the hour is the one it has passed.",
+ "errors": {
+  "reads-the-number-as-minutes": {
+   "means": "Your child may be reading the number that is printed there.",
+   "next": "Count by fives from the 12, touching each number."
+  },
+  "swaps-the-hands": {
+   "means": "Your child may not know yet which hand is which.",
+   "next": "Cover the long hand and ask, \"Which hour are we in?\""
+  },
+  "takes-the-next-hour": {
+   "means": "The short hand is close to the next number, and that fools many people.",
+   "next": "Ask, \"Has it reached the number yet?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may have the idea, with a slip on the way.",
+   "next": "Work it out again and say each step."
+  },
+  "mixes-full-and-half": {
+   "means": "Your child may not be looking at the long hand.",
+   "next": "Ask, \"Is the long hand at the top or at the bottom?\""
+  }
+ },
+ "tasks": {
+  "every-five-minutes": {
+   "title": "Read the clock",
+   "about": "This checks whether your child can read a clock to 5 minutes."
+  },
+  "ten-to-ten-past": {
+   "title": "Words and times",
+   "about": "This checks whether your child can find the time that belongs to words such as ten to four."
+  },
+  "only-the-short-hand": {
+   "title": "Only the short hand",
+   "materials": "You need paper and a pencil, and a real clock with hands if you have one.",
+   "setup": "Draw a clock with all twelve numbers and only a short hand, {s}.",
+   "say": "Say, \"The long hand has fallen off. Which hour are we in? Is it early or late in that hour?\" Then ask, \"About where must the long hand have been?\" Your child draws it. Ask, \"What would the short hand do in the next 20 minutes?\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Names the hour that was passed, and says early or late.",
+     "means": "Your child reads the short hand as moving all the time.",
+     "next": "Ask, \"Could the long hand be at the 12 here? Why not?\""
+    },
+    {
+     "see": "Names the number that is closest, though it is not reached yet.",
+     "means": "This is very common with ten to an hour.",
+     "next": "Ask, \"Has it got there yet?\""
+    },
+    {
+     "see": "Puts the long hand where it cannot be.",
+     "means": "Your child may see the two hands as strangers.",
+     "next": "On a real clock, turn the long hand slowly round once and watch the short one."
+    },
+    {
+     "see": "Says that nobody can tell without the long hand.",
+     "means": "That is right for the exact minute.",
+     "next": "Ask, \"Is it nearer to this hour or to the next one?\""
+    }
+   ],
+   "safety": "With a real clock, a grown-up takes it down and keeps the battery door closed."
+  },
+  "straighten-the-clock": {
+   "title": "Straighten the clock",
+   "materials": "You need a long strip of paper, or sheets taped end to end, a pencil and a ruler.",
+   "setup": "Draw a line with 60 small steps, all alike, and write 0 at the start. It may go round a corner.",
+   "say": "Say, \"This is one trip of the long hand, laid out straight.\" Your child writes 12 at the 0, then a 1 where 5 minutes are over, a 2 at the next five, and so on. Ask, \"At which minute does the {n} stand? Why is it not {n} minutes? What stands at the 60?\" Answer: {n} stands at {a}. The numbers on a clock count hours, and the long hand uses them as marks for fives. At 60 stands the 12 again.",
+   "watch": [
+    {
+     "see": "Says each number is five small steps on.",
+     "means": "Your child has the reason, not only the rhyme.",
+     "next": "Ask, \"What stands at 5 minutes before the end?\""
+    },
+    {
+     "see": "Writes the 1 at the start.",
+     "means": "Your child may begin to count with the first mark.",
+     "next": "Ask, \"How many minutes are over when the trip begins?\""
+    },
+    {
+     "see": "Counts all the small steps.",
+     "means": "This is safe, and slow.",
+     "next": "Ask, \"Could you go in jumps?\""
+    },
+    {
+     "see": "Says it is so because of the five times table.",
+     "means": "That is true, but ask further.",
+     "next": "Ask, \"What are there five of between two numbers?\""
+    }
+   ],
+   "safety": "Never put the paper strip around a neck."
+  },
+  "how-long-is-five-minutes": {
+   "title": "How long is 5 minutes?",
+   "materials": "You need a clock with hands.",
+   "setup": "Hang or stand the clock where you can see it all the time, and your child sees it only when turning round.",
+   "say": "Your child looks at the clock, says where the long hand is and where it will be in 5 minutes. Then your child turns away, and this is what to do: {x}. Your child calls out when 5 minutes seem to be over. Ask, \"Where is the long hand now? How many minutes was it really?\" Do the same on another day with something else to do, and ask, \"When did it feel long, and when short?\"",
+   "watch": [
+    {
+     "see": "Says it goes one number further.",
+     "means": "Your child knows how far the long hand goes.",
+     "next": "Ask, \"And how far has the short hand gone?\""
+    },
+    {
+     "see": "Calls much too early or late.",
+     "means": "This is usual, for grown-ups too.",
+     "next": "Try it yourself and ask, \"How near do I get?\""
+    },
+    {
+     "see": "Moves the hand by five numbers.",
+     "means": "Your child may be taking five minutes for five numbers.",
+     "next": "Count the small steps from one number to the next."
+    },
+    {
+     "see": "Counts in the head to 60, five times.",
+     "means": "This is a way to measure without a clock.",
+     "next": "Ask, \"Is your counting as fast as a second?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "say": "What does the clock show? Tap one. Then tap the check mark.",
+  "say.why": "\"Past\" counts from the hour that has begun. \"To\" counts what is left until the next hour."
+ }
+}

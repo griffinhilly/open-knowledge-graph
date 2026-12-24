@@ -1,0 +1,403 @@
+{
+ "topic": "phonological-awareness-segmenting",
+ "understand": {
+  "apart": "a spoken word can be pulled into its sounds, in order",
+  "order": "bigger pieces first, single sounds later",
+  "not-letters": "sounds are heard, letters are seen; the two counts can differ",
+  "use": "saying each sound helps a child choose letters when writing"
+ },
+ "can": {
+  "split": {
+   "claim": "produce",
+   "does": "says a word in pieces so that someone else can guess it"
+  },
+  "each": {
+   "claim": "produce",
+   "does": "moves one thing for each sound, in words of two and three sounds"
+  },
+  "last": {
+   "claim": "produce",
+   "does": "says only the last sound of a word"
+  },
+  "missing": {
+   "claim": "explain",
+   "does": "tells which sound was left out"
+  },
+  "letters": {
+   "claim": "explain",
+   "does": "finds that a word can have more letters than sounds"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "you-be-the-robot",
+   "can": "split",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "a sock, a fork and a mug",
+      "parts": "sss ... ock, fff ... ork, mmm ... ug"
+     },
+     {
+      "things": "a shoe, a leaf and a napkin",
+      "parts": "shh ... oo, lll ... eef, nnn ... apkin"
+     },
+     {
+      "things": "some soap, a lid and a magazine",
+      "parts": "sss ... oap, lll ... id, mmm ... agazine"
+     }
+    ]
+   },
+   "materials": "{things}",
+   "setup": "all three in front of adult | name them together | adult shows once with something else: robot says rrr ... ug, I guess rug | child is now the robot",
+   "ask": "say: pick one, do not tell me which; say it like the robot, in pieces | adult guesses only after child has said all the pieces | any pieces that join up to the name are right | first sound and the rest: {parts}",
+   "watch": [
+    {
+     "see": "says the first sound, then the rest",
+     "means": "may be hearing where the first sound ends",
+     "next": "another day, ask for it in even smaller pieces"
+    },
+    {
+     "see": "splits a longer name into beats, such as nap ... kin",
+     "means": "a real way to split a word | bigger pieces come first",
+     "next": "say your own robot word with only the first sound cut off"
+    },
+    {
+     "see": "says every sound by itself",
+     "means": "hears the small pieces | farther along than this game asks",
+     "next": "go on to boxes and blocks"
+    },
+    {
+     "see": "says the whole name",
+     "means": "may not have caught what the robot does",
+     "next": "swap back: adult is the robot twice, then child tries the same words"
+    },
+    {
+     "see": "points, or tells what it is for",
+     "means": "a good clue, not about sound",
+     "next": "say: robots only have the word; whisper the first sound together"
+    },
+    {
+     "see": "says nothing or walks off",
+     "means": "may be tired, or the game may be too long",
+     "next": "stop there; another day, adult does one turn first"
+    }
+   ],
+   "safety": "nothing small enough to swallow | mug: one that does not break"
+  },
+  {
+   "id": "one-more-sound",
+   "can": "each",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w1": "moo",
+      "s1": "mmm, oo",
+      "w2": "moon",
+      "s2": "mmm, oo, nnn",
+      "key": "oo is the middle of spoon"
+     },
+     {
+      "w1": "no",
+      "s1": "nnn, oh",
+      "w2": "nose",
+      "s2": "nnn, oh, zzz",
+      "key": "oh is the middle of boat"
+     },
+     {
+      "w1": "see",
+      "s1": "sss, ee",
+      "w2": "seem",
+      "s2": "sss, ee, mmm",
+      "key": "ee is the middle of feet"
+     },
+     {
+      "w1": "lie",
+      "s1": "lll, eye",
+      "w2": "line",
+      "s2": "lll, eye, nnn",
+      "key": "eye is the middle of night"
+     },
+     {
+      "w1": "shoe",
+      "s1": "shh, oo",
+      "w2": "shoes",
+      "s2": "shh, oo, zzz",
+      "key": "oo is the middle of spoon"
+     }
+    ]
+   },
+   "materials": "4 big blocks | paper with four empty boxes drawn in a row",
+   "setup": "blocks below the boxes | more boxes than needed, on purpose: do not say how many sounds | show once with zoo: zzz, slide a block; oo, slide a block; run a finger under them: zoo | say the sound itself, not a letter name such as ess or em (ee, oh and eye are both, and are right); {key}",
+   "ask": "say {w1}, once in your usual voice, once stretched with no gaps | child says each sound and slides a block into a box for it | clear the boxes | now {w2}, the same way | ask: what is new? | answer: {w1} has two: {s1}; {w2} has three: {s2}; the new one is at the end",
+   "watch": [
+    {
+     "see": "two blocks, then three, a sound with each",
+     "means": "may be hearing single sounds in short words",
+     "next": "a word with no partner, such as fan or mess"
+    },
+    {
+     "see": "one block for the whole word",
+     "means": "may hear the word as one piece | usual on the way",
+     "next": "adult says the sounds, child slides the blocks; then swap"
+    },
+    {
+     "see": "two blocks for {w2} as well",
+     "means": "may hear the first sound and then all the rest",
+     "next": "stretch {w2}, hold its last sound: what comes at the end?"
+    },
+    {
+     "see": "fills all four boxes",
+     "means": "may think every box needs a block",
+     "next": "draw a long line instead of boxes"
+    },
+    {
+     "see": "says letter names, such as ess for sss or em for mmm",
+     "means": "may be thinking of how it is written | but ee, oh and eye are right here: they are sounds in these words and also letter names",
+     "next": "say: those are letters; what does your mouth do?"
+    },
+    {
+     "see": "right number of blocks, says nothing",
+     "means": "the count alone cannot show which sounds",
+     "next": "point to one block: what does this one say?"
+    }
+   ],
+   "safety": "blocks too big to swallow"
+  },
+  {
+   "id": "the-tiny-echo",
+   "can": "last",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "word": "bus",
+      "last": "sss",
+      "rest": "us"
+     },
+     {
+      "word": "leaf",
+      "last": "fff",
+      "rest": "eef"
+     },
+     {
+      "word": "ham",
+      "last": "mmm",
+      "rest": "am"
+     },
+     {
+      "word": "fish",
+      "last": "shh",
+      "rest": "ish"
+     },
+     {
+      "word": "moon",
+      "last": "nnn",
+      "rest": "oon"
+     },
+     {
+      "word": "cheese",
+      "last": "zzz",
+      "rest": "eez"
+     }
+    ]
+   },
+   "materials": "none | good for a walk or bath time",
+   "setup": "say: I am in a cave with a tiny echo; it gives back only the very last sound | show once: adult calls nose, echo says zzz in a small soft voice, not a whisper (a whispered zzz turns into sss) | sounds, not letter names",
+   "ask": "adult calls: {word} | in your usual voice, not leaning on the end | child is the echo | answer: {last}",
+   "watch": [
+    {
+     "see": "says {last} softly",
+     "means": "may be hearing the end by itself | if zzz comes out as sss, count it as right",
+     "next": "child calls, adult echoes; adult gets one wrong on purpose"
+    },
+    {
+     "see": "gives back more, such as {rest}",
+     "means": "hears the end part, not yet the single sound | real echoes do that too",
+     "next": "say: even smaller; hold the last sound long"
+    },
+    {
+     "see": "gives the first sound",
+     "means": "may listen most to how words start",
+     "next": "say the word and hold only its end"
+    },
+    {
+     "see": "gives back the whole word",
+     "means": "may be playing a real echo",
+     "next": "adult echoes three words first"
+    },
+    {
+     "see": "says a letter name",
+     "means": "knows something about letters",
+     "next": "ask: what does it sound like at the end of the word?"
+    }
+   ],
+   "safety": "no calling close to an ear | bath time: stay beside child"
+  },
+  {
+   "id": "toy-lost-a-sound",
+   "can": "missing",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "word": "sun",
+      "said": "sss ... nnn",
+      "lost": "uh, the start of up",
+      "where": "middle",
+      "all": "sss, uh, nnn"
+     },
+     {
+      "word": "fish",
+      "said": "fff ... ih",
+      "lost": "shh",
+      "where": "end",
+      "all": "fff, ih, shh; ih is the start of in"
+     },
+     {
+      "word": "nose",
+      "said": "oh ... zzz",
+      "lost": "nnn",
+      "where": "start",
+      "all": "nnn, oh, zzz; oh is the middle of boat"
+     },
+     {
+      "word": "moon",
+      "said": "mmm ... nnn",
+      "lost": "oo, the middle of spoon",
+      "where": "middle",
+      "all": "mmm, oo, nnn"
+     },
+     {
+      "word": "leaf",
+      "said": "lll ... ee",
+      "lost": "fff",
+      "where": "end",
+      "all": "lll, ee, fff; ee is the middle of feet"
+     }
+    ]
+   },
+   "materials": "a sock or soft toy | a few big blocks, if you want them",
+   "setup": "say: Toy takes words to bits, but Toy loses bits | adult says the word first, so child knows it: {word}",
+   "ask": "Toy says slowly: {said} | ask: what did Toy lose? | then child says the word to Toy with every sound in it | answer: Toy lost {lost}, from the {where} | all of it: {all}",
+   "watch": [
+    {
+     "see": "says the lost sound",
+     "means": "may be holding all the sounds in mind and checking",
+     "next": "child loses a sound on purpose, adult finds it"
+    },
+    {
+     "see": "says the whole word again, pleased",
+     "means": "knows it is not right | may not have found the gap",
+     "next": "put down one block for each of Toy's sounds, leave a space where one is lost"
+    },
+    {
+     "see": "says a sound that Toy did say",
+     "means": "may hear the sounds, not which one is gone",
+     "next": "say the word and Toy's bits one after the other, slowly"
+    },
+    {
+     "see": "says Toy is right",
+     "means": "may be a lot to compare",
+     "next": "an easier one, with two sounds: the word is see, Toy says only sss; Toy lost ee"
+    }
+   ],
+   "safety": "blocks too big to swallow"
+  },
+  {
+   "id": "ears-then-eyes",
+   "can": "letters",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "word": "shoe",
+      "s": "two sounds: shh, oo",
+      "why": "the first two letters make one sound together, and so do the last two"
+     },
+     {
+      "word": "knee",
+      "s": "two sounds: nnn, ee",
+      "why": "the first letter is silent, and the last two make one sound together"
+     },
+     {
+      "word": "fish",
+      "s": "three sounds: fff, ih, shh",
+      "why": "the last two letters make one sound together"
+     },
+     {
+      "word": "moon",
+      "s": "three sounds: mmm, oo, nnn",
+      "why": "the two letters in the middle make one sound together"
+     }
+    ]
+   },
+   "materials": "paper | dark crayon or marker",
+   "setup": "for a child who knows some letters | paper face down | no reading needed",
+   "ask": "say {word} | child puts up one finger for each sound | then adult writes {word} large and child counts the letters | ask: why are they not the same? | answer: {s}, but four letters; {why}",
+   "watch": [
+    {
+     "see": "finds the sounds, says that two letters can work together or one is quiet",
+     "means": "may be keeping sounds and letters apart",
+     "next": "look for the same letters in a book"
+    },
+    {
+     "see": "puts up four fingers before seeing the word",
+     "means": "may know the spelling and be counting letters",
+     "next": "say: only your ears; say it with eyes closed"
+    },
+    {
+     "see": "puts up fewer fingers than sounds",
+     "means": "may be hearing bigger pieces",
+     "next": "stretch the word, go back to blocks and boxes"
+    },
+    {
+     "see": "has no idea why they differ",
+     "means": "a hard question",
+     "next": "tell the answer, point to the letters it is about"
+    },
+    {
+     "see": "says there must be four sounds",
+     "means": "may trust the writing more than the ear",
+     "next": "say each sound once more, touch the letter or letters that make it"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  }
+ ],
+ "left_out": {
+  "any screen task": "a browser voice cannot say single sounds reliably, and a screen cannot hear which sounds child says",
+  "steps for sounds, sorting by first sound, rhyme": "phonemic-awareness",
+  "joining sounds into a word": "phonological-awareness-blending",
+  "words with two consonants together, such as stop or jump": "harder; after three-sound words",
+  "asking only how many sounds": "a counting slip would look like a hearing slip"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "transparency-and-opacity",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Translucent — some light passes through but images are blurry and unclear\"",
+   "new": "    - \"Translucent — light passes, but shapes blur\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

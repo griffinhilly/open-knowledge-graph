@@ -1,0 +1,144 @@
+{
+ "title": "Sorting by a rule",
+ "intro": "Your child is learning to sort by a rule. A good rule lets in everything that is in, keeps out everything that is out, and gives two people the same groups.",
+ "errors": {
+  "leaves-one-in-thing-out": {
+   "means": "Your child may be stopping after the first one or two things.",
+   "next": "Test the rule on each thing that is in."
+  },
+  "lets-in-what-is-out": {
+   "means": "Your child may not be looking at the things that are out.",
+   "next": "Test the rule on each thing that is out. It must say no."
+  },
+  "does-not-trust-a-clear-rule": {
+   "means": "Your child may be thinking of slips that people make.",
+   "next": "Try it with five things and two people."
+  },
+  "takes-own-view-for-the-rule": {
+   "means": "Your child may feel sure of their own view.",
+   "next": "Ask, \"Is a full bucket of water heavy for you? Would a strong grown-up say so too?\""
+  }
+ },
+ "tasks": {
+  "which-rule-fits": {
+   "title": "Which rule fits?",
+   "about": "This checks whether your child can find the rule that fits what is in and what is out."
+  },
+  "would-two-people-agree": {
+   "title": "Would two people agree?",
+   "about": "This checks whether your child can tell a clear rule from one that depends on the person."
+  },
+  "your-rule-my-hands": {
+   "title": "Your rule, my hands",
+   "materials": "You need {m}, paper and a pencil.",
+   "setup": "Put everything in one pile.",
+   "say": "Say, \"Think of a rule and write it down in one sentence. Do not show me the pile sorted.\" You sort by exactly what is written, nothing more. Then ask, \"Did it come out as you meant it? If not, what must the sentence say?\"",
+   "watch": [
+    {
+     "see": "Writes a sentence that works at once.",
+     "means": "Your child may have thought of the hard cases.",
+     "next": "Ask, \"What if we add something new? Can you find a thing that makes it hard?\""
+    },
+    {
+     "see": "Says that you know what was meant.",
+     "means": "The rule is in the head, not on the paper.",
+     "next": "Sort one thing wrongly, in a way that the sentence allows."
+    },
+    {
+     "see": "Mends the sentence after seeing the groups.",
+     "means": "That is just how clear rules are made.",
+     "next": "Try the new sentence with another person."
+    },
+    {
+     "see": "Writes two rules in one, such as red or large.",
+     "means": "It can work if it says where a small red thing goes.",
+     "next": "Ask, \"What about one that is both?\""
+    }
+   ],
+   "safety": "Small things such as clips are a choking risk for a child under 3 or one who mouths things. Sharp tools stay out of the pile."
+  },
+  "one-pile-three-questions": {
+   "title": "One pile, three questions",
+   "materials": "Eight slips of paper and a pencil.",
+   "setup": "Write one on each slip: {s}.",
+   "say": "Ask, \"How could you sort these so that we can see at once {q1}?\" Then say, \"Sort again for this: {q2}.\" Then say, \"Find a third way of your own. What does that one show?\" Answer: first {a1}. Then {a2}.",
+   "watch": [
+    {
+     "see": "Changes the groups to suit the question.",
+     "means": "Your child may see that a sort answers a question.",
+     "next": "Ask, \"Which of the three would you use in a shop, a library or a game?\""
+    },
+    {
+     "see": "Asks which way is the right one.",
+     "means": "Each is right for its question.",
+     "next": "Ask, \"Right for finding out what?\""
+    },
+    {
+     "see": "Changes the rule in the middle.",
+     "means": "That is easy to do with many slips.",
+     "next": "Say the rule aloud before each slip."
+    },
+    {
+     "see": "Finds a third way by looks or by the writing.",
+     "means": "It counts if the rule is clear.",
+     "next": "Ask, \"Could I do it without your help?\""
+    }
+   ]
+  },
+  "where-does-this-one-go": {
+   "title": "Where does this one go?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write the two groups as headings: {g}. Place these first: {e}.",
+   "say": "Ask, \"And where does this one go: {o}?\" Your child decides, or changes the rule or the groups. Then ask, \"Is it clear now where everything goes?\" Ways that work: {a}.",
+   "watch": [
+    {
+     "see": "Sharpens the rule, or adds a group.",
+     "means": "Your child may see that a hard case tests the rule.",
+     "next": "Ask, \"Does your new rule still fit the things we placed first?\""
+    },
+    {
+     "see": "Puts it somewhere without a word.",
+     "means": "Ask for the reason.",
+     "next": "Say, \"Somebody else would put it in the other group. What do you tell them?\""
+    },
+    {
+     "see": "Leaves it out.",
+     "means": "Then the sort is not finished.",
+     "next": "Ask, \"How could the groups be changed so that nothing is left?\""
+    },
+    {
+     "see": "Says that it belongs in both.",
+     "means": "It can, and two circles that overlap show that.",
+     "next": "Draw them together and ask, \"What goes in the middle?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "clear-rule": "Two people sort the same pile by this rule, without talking. What happens? Tap one. Then tap the check mark.",
+  "clear-rule.same": "The rule says exactly what to look at, so anyone gets the same groups.",
+  "clear-rule.differs": "The rule leaves it to each person, by taste or with no fixed limit, so the groups may differ.",
+  "rule-hunt.even": "Which rule fits? Tap one. Then tap the check mark.",
+  "rule-hunt.even.why": "26 is in, so numbers under 20 cannot be the rule. 7 is a number too, and it is out.",
+  "rule-hunt.wear": "Which rule fits? Tap one. Then tap the check mark.",
+  "rule-hunt.wear.why": "A glove is not for the feet. A spoon is in a house too, and it is out.",
+  "rule-hunt.fives": "Which rule fits? Tap one. Then tap the check mark.",
+  "rule-hunt.fives.why": "40 is not odd. 12 is less than 50, and it is out.",
+  "rule-hunt.fly": "Which rule fits? Tap one. Then tap the check mark.",
+  "rule-hunt.fly.why": "A bat and a butterfly are not birds. A dog is an animal, and it is out.",
+  "rule-hunt.sides": "Which rule fits? Tap one. Then tap the check mark.",
+  "rule-hunt.sides.why": "A triangle has three sides. A circle is flat too, and it is out.",
+  "rule-hunt.yellow": "Which rule fits? Tap one. Then tap the check mark.",
+  "rule-hunt.yellow.why": "A canary is not a fruit. A cherry comes from nature, and it is out.",
+  "rule-hunt.letters": "Which rule fits? Tap one. Then tap the check mark.",
+  "rule-hunt.letters.why": "Sun is not an animal. Frog has no e, and it is out.",
+  "rule-hunt.digits": "Which rule fits? Tap one. Then tap the check mark.",
+  "rule-hunt.digits.why": "21 is not even. 14 has two digits, and it is out.",
+  "rule-hunt.wheels": "Which rule fits? Tap one. Then tap the check mark.",
+  "rule-hunt.wheels.why": "A bicycle here has no motor. A boat carries people, and it is out.",
+  "rule-hunt.days": "Which rule fits? Tap one. Then tap the check mark.",
+  "rule-hunt.days.why": "Monday is not on the weekend. Tuesday is a day of the week, and it is out.",
+  "rule-hunt.tails": "Which rule fits? Tap one. Then tap the check mark.",
+  "rule-hunt.tails.why": "g comes before n. b is a letter, and it is out."
+ }
+}

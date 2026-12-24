@@ -1,0 +1,11 @@
+{
+ "id": "feeling-lonely",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Tell yourself nobody likes you anyway\", \"Do something you enjoy, reach out to someone, or talk to an adult\", \"Keep it a secret, because it must be your own fault\", \"Write to strangers online until one answers\"]",
+   "new": "  options: [\"Tell yourself that nobody likes you anyway, so why try\", \"Do something you enjoy, reach out to someone, or talk to an adult\", \"Keep it a secret, because it must be your own fault\", \"Write to strangers online until one answers\"]",
+   "why": "Question 4: the right option was clearly the longest."
+  }
+ ]
+}

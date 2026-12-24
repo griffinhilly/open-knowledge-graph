@@ -1,0 +1,153 @@
+{
+ "title": "Making a sandwich or wrap",
+ "intro": "Your cook is learning to build a lunch from parts that can be swapped: something that fills, something that holds it and something fresh, and to keep it cold until noon.",
+ "errors": {
+  "forgets-the-clock": {
+   "means": "Your cook may think only of now, not of four hours later.",
+   "next": "Ask, \"Where is this food kept at home?\""
+  },
+  "only-meat-spoils": {
+   "means": "Your cook may think only meat goes bad.",
+   "next": "Say, \"Cooked and wet foods spoil too.\""
+  },
+  "goes-by-the-shell": {
+   "means": "A shell looks like a package, so your cook may trust it.",
+   "next": "Say, \"Boiling opens tiny holes. Boiled eggs belong in the cold.\""
+  },
+  "goes-by-the-name": {
+   "means": "Your cook knows that tuna spoils.",
+   "next": "Ask, \"Is it open?\""
+  },
+  "cold-for-everything": {
+   "means": "Your cook may be playing it safe, or may be guessing.",
+   "next": "Ask, \"Does it stand in the refrigerator at home?\""
+  }
+ },
+ "tasks": {
+  "cold-or-not": {
+   "title": "Cold pack or not?",
+   "about": "This checks whether your cook knows which lunch foods need a cold pack."
+  },
+  "roll-it-so-it-holds": {
+   "title": "Roll it so it holds",
+   "materials": "A large soft tortilla, a board, and these fillings, about half a cup in all: {fill}.",
+   "setup": "A grown-up warms the tortilla in a pan or microwave for a few seconds, so that it does not crack. The cook lays out the fillings.",
+   "say": "Say, \"Make a strip across the middle, not to the edge. Leave two fingers free all round. Put {dry} underneath and {wet} on top. Fold in both sides, then the edge near you over the filling, pull it snug and roll.\" Wait a minute, seam down, then cut it across. Ask, \"Is everything still inside? What would you do differently?\"",
+   "watch": [
+    {
+     "see": "Leaves the edge free and folds the sides first.",
+     "means": "Your cook may see why it holds.",
+     "next": "Ask, \"How would you roll a very wet filling?\""
+    },
+    {
+     "see": "It bursts.",
+     "means": "There was too much inside. It happens to all of us.",
+     "next": "Take a third out and roll again. Eat the rest with a fork."
+    },
+    {
+     "see": "It opens at the bottom.",
+     "means": "The sides were not folded in.",
+     "next": "Try once with a paper napkin and no food."
+    },
+    {
+     "see": "Spreads the filling to the edge.",
+     "means": "That is how it is done with bread.",
+     "next": "Ask, \"Where will it go when you roll?\""
+    }
+   ],
+   "safety": "Wash hands with soap for 20 seconds before and after. Check allergies: wheat, milk, fish, and the sesame in hummus. Cut soft wraps with a table knife, and use sharp knives only with a grown-up. Eat it now, or put it in the refrigerator within 2 hours. No raw sprouts in it for children, older people, pregnant women or people who are ill easily.",
+   "values": {
+    "the beans": "the beans",
+    "the cheese": "the cheese"
+   }
+  },
+  "the-soggy-test": {
+   "title": "The soggy test",
+   "materials": "Two slices of the same bread, two slices of tomato of the same size, {layer}, and a clock.",
+   "setup": "Slice 1 gets tomato straight on the bread. Slice 2 gets {layer} first, then the tomato. A grown-up slices the tomato, or an older child does it with a grown-up beside them.",
+   "say": "Ask first, \"Which bread will be wetter after 30 minutes?\" Then lift off the tomato, press the bread with a finger and look at the back. Likely: {see}. Ask, \"How would you build a sandwich that has to wait until noon?\" One more answer is to pack the tomato by itself.",
+   "watch": [
+    {
+     "see": "Uses the result to change the order in a sandwich.",
+     "means": "Your cook may be thinking ahead to lunch.",
+     "next": "Ask, \"Which other fillings are as wet as tomato?\""
+    },
+    {
+     "see": "Both slices are wet, or both dry.",
+     "means": "The tomato was very ripe, or the time too short.",
+     "next": "Wait 30 minutes more."
+    },
+    {
+     "see": "Says it tastes the same.",
+     "means": "Taste is a fair point.",
+     "next": "Ask, \"Would it after four hours?\""
+    }
+   ],
+   "safety": "Eat the bread or throw it away within 2 hours. Check allergies: milk, wheat, mustard. Wash hands with soap for 20 seconds before and after."
+  },
+  "lunch-for-somebody": {
+   "title": "Lunch for somebody",
+   "materials": "What is in the kitchen now, and paper and pencil.",
+   "setup": "Make up a guest: {guest}.",
+   "say": "Say, \"Build a lunch from what is here: something that fills, something that holds it, something fresh. How do you know it is right for this guest?\" One idea: {idea}. Ask, \"Which part did you swap, and for what?\"",
+   "watch": [
+    {
+     "see": "Changes the part that does not fit and keeps the rest.",
+     "means": "Your cook may think in parts, not in recipes.",
+     "next": "Ask, \"Now the bread is gone too. What holds it?\""
+    },
+    {
+     "see": "Makes their own favorite.",
+     "means": "That is natural.",
+     "next": "Ask, \"Which part can the guest not eat?\""
+    },
+    {
+     "see": "Leaves out the fresh part.",
+     "means": "The kitchen may be small, or your cook may not like it.",
+     "next": "Ask, \"What could crunch? Fruit counts too.\""
+    },
+    {
+     "see": "Checks a label.",
+     "means": "Your cook is being careful.",
+     "next": "Ask, \"What word were you looking for?\""
+    }
+   ],
+   "safety": "This is a made-up guest. For a real person with an allergy, ask them or their grown-ups. Make no remarks on what anybody eats or leaves. A can has a sharp edge, so a grown-up opens it."
+  },
+  "still-cold-at-noon": {
+   "title": "Still cold at noon?",
+   "materials": "A lunch bag, insulated if you have one, {cold}, a cup of cold water with a lid, a kitchen thermometer and a clock.",
+   "setup": "This is a test before a real school day. The cup of water plays the sandwich and comes straight from the refrigerator. Pack the bag with {cold}, close it, and leave it where a school bag would stand.",
+   "say": "Ask first, \"Will the water still be cold after four hours?\" Measure it now, and after four hours. At 40°F (4°C) or lower, that bag works. If it is warmer, ask, \"What could you change?\" More cold packs, a better bag, less air inside or a bag in the shade may help. Try again.",
+   "watch": [
+    {
+     "see": "Changes one thing and tests again.",
+     "means": "Your cook is working like a scientist.",
+     "next": "Write the best way on the bag."
+    },
+    {
+     "see": "Feels the outside of the bag.",
+     "means": "That is quick, but it tells little.",
+     "next": "Ask, \"What does the thermometer say?\""
+    },
+    {
+     "see": "It was too warm.",
+     "means": "Now you know before it counted.",
+     "next": "Use two cold packs, or food that needs no cold."
+    },
+    {
+     "see": "Forgot to look after four hours.",
+     "means": "That is a normal day.",
+     "next": "Use a timer, or note when you did look."
+    }
+   ],
+   "safety": "Only water goes in the test, no food. Throw away a lunch with meat, fish, egg, milk foods or cooked rice that was warm for more than 2 hours, or 1 hour above 90°F (32°C). Wash the bag after each use."
+  }
+ },
+ "lines": {
+  "cold-pack": "A lunch bag, four hours until lunch. Does this need a cold pack? Tap one. Then tap the check mark.",
+  "cold-pack.cold": "Germs grow fast in it when it is warm, so it stays below 40°F (4°C) until lunch.",
+  "cold-pack.dry": "It is dry, whole or sealed, so it keeps for a morning.",
+  "cold-pack.sealed": "Sealed in its can it needs no cold. Once open, it does."
+ }
+}

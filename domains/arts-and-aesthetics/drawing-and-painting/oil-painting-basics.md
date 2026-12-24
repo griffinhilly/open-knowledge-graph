@@ -29,60 +29,81 @@ status: validated
 # Oil Painting Basics
 
 ## Core Idea
-Oil paint is a slow-drying medium in which pigment is bound in linseed or other drying oils. Its extended open time — hours to days — allows for extended wet-into-wet blending, subtle tonal transitions, and extensive revision, making it the dominant medium of Western painting for five centuries. The fundamental rule of oil painting is 'fat over lean': earlier layers should contain less oil (thinner, faster-drying) while later layers contain more oil, preventing cracking as layers dry at different rates. Solvents like odorless mineral spirits are used to thin early layers; mediums increase oil content for later glazes.
+Oil paint is color stirred into an oil that slowly turns hard. It stays soft for hours or days, so painters have much time to blend and change things. Layers follow a rule called fat over lean: little oil below and more oil on top, so that the picture does not crack. Grown-up painters often thin the first layers with a solvent. Children paint with no solvent, since breathing or swallowing it can harm. At this age you use oil pastels. Oil paint from a tube, also the kind that mixes with water, waits until after sixth grade.
 
 ## How It's Best Learned
-Begin with a limited palette (titanium white, yellow ochre, burnt sienna, ultramarine blue, ivory black) and paint monochromatic or near-monochromatic studies before adding full color. Practice blending two colors wet-into-wet directly on canvas to understand the medium's unique handling characteristics.
+1. Put a drop of water and a drop of cooking oil on a plastic lid. Look tomorrow: which one is still there? Wash the oil off with dish soap and lukewarm water, with no cloth or paper towel.
+2. Blend two colors of oil pastel softly into each other. Look again the next day.
+3. Take one oil pastel color and white. Mix five steps from them and blend two of them.
+4. Draw one simple thing in that one color, with pale layers and dark ones.
+5. Then add two or three more colors. Put a thin see-through layer of red over yellow and look.
+
+If you are stuck because it turns to mud, wipe your finger on scrap paper, use less color and rub less.
+
+Painting with thinner, varnish and sprays is for grown-ups, and not in a room with children. Up to and including sixth grade, you use oil pastels with the AP seal, the words "conforms to ASTM D4236" and no warning on the label. Oil paint from a tube, also the kind that mixes with water, waits until later, and then with a grown-up beside you. With your pastels a grown-up stays near, the window is open and you wear an old shirt. No food or drink goes on the table. Wash your hands with warm water and soap.
+
+Only a grown-up handles turpentine, mineral spirits and white spirit, also "odorless" ones: what you do not smell can still harm when breathed in or swallowed. The same goes for tubes with a warning, such as many cadmium, cobalt and lead colors.
+
+Only a grown-up handles cloths with linseed oil or oily paint. The same goes for paper towels. They can heat up by themselves and catch fire. They are never crumpled and never put in a heap, a basket or any bin. The grown-up puts them at once under water in a metal can with a tight lid (with no can, a zip bag filled with water). Or the grown-up first lays them flat in one layer outdoors on concrete, out of the sun, corners held down, until stiff, and then puts them in the can with water. Cooking oil never gets stiff, so that goes straight into the water. Then they go as the town's waste service says.
+
+Never put a brush in your mouth, and never clean skin with thinner. If someone swallows paint thinner or oil, call Poison Help at 1-800-222-1222 at once and do not make the person throw up. Call 911 if there is trouble breathing or the person cannot be woken.
+
+Oil pastel bits are a choking risk for a child under 3 or one who mouths things.
 
 ## Common Misconceptions
-- Violating the 'fat over lean' rule by using too much oil in early layers causes lower layers to dry slower than upper ones, leading to cracking over time.
-- Oil paint does not 'dry' by evaporation like acrylics — it cures through oxidation. A surface that is touch-dry may still be soft underneath for weeks.
+- Oil paint dries like water paint. It is much slower: it hardens by taking in oxygen from the air, which takes days, in thick paint much longer.
+- Dry on top means dry inside. It may still be soft.
+- The order of layers does not matter. A layer that hardens first on top of a slow one can crack.
+- No smell means harmless. An "odorless" thinner is still a thinner, for grown-ups only.
+- Every tube is for everybody. Read the label.
 
 ## Questions
 
 ```yaml
-- question: "A painter does a detailed underpainting with oil paint straight from the tube (rich in oil), then applies a thin solvent-thinned layer over it the next day. What problem will likely develop over time?"
+- question: "A grown-up painter puts a layer that dries fast on top of an oily layer that is still soft inside. What can happen later?"
   type: multiple-choice
   options:
-    - "No problem — using less oil in upper layers is always safe"
-    - "The solvent in the upper layer will immediately dissolve the underpainting"
-    - "The fat lower layer dries more slowly than the lean upper layer, so the upper layer becomes rigid while the lower layer is still moving — causing cracks"
-    - "Oil paint never cracks, so layer order doesn't affect the final result"
-  answer: 2
-  explanation: "This violates the 'fat over lean' rule. The underpainting is fat (full oil content, slow-drying) and the upper layer is lean (solvent-thinned, fast-drying). When the upper layer dries and becomes rigid first, the still-wet, still-moving fat layer beneath it tries to contract as it eventually cures — and the rigid upper film cracks under the stress. The rule 'fat over lean' ensures each lower layer is stable before the layer above it dries."
-
-- question: "What distinguishes a glaze from simply mixing two colors on the palette?"
-  type: multiple-choice
-  options:
-    - "A glaze uses a palette knife rather than a brush to apply color"
-    - "Glazing produces optical color mixing — light passes through the transparent layer, reflects off the opaque layer beneath, and passes through the glaze again, creating luminous color that looks different from the same colors mixed directly"
-    - "A glaze means adding white to a color to make it more transparent and lighter"
-    - "Glazing and palette mixing produce identical results; glazing is just a slower way to achieve the same color"
+    - "The top layer turns back into water"
+    - "The top layer cracks as the lower one moves"
+    - "The lower layer comes through as new color"
+    - "The two layers fall off on the same day"
   answer: 1
-  explanation: "A glaze is a thin, transparent layer applied over a dry opaque layer. The optical effect is different from direct mixing because light actually travels through the glaze twice (in and out), interacting with the opaque layer beneath. A transparent red glaze over dry yellow doesn't just look like orange — it looks like a luminous orange with depth, because the light path through two separate layers creates a different visual effect than two pigments mechanically mixed on a palette."
+  explanation: "The top is hard already, and the layer below still moves a little. It is like ice on moving water. So painters put less oil below and more oil on top. Grown-up painters thin the lower layers with solvent, also called thinner; it harms when breathed in or swallowed; only grown-ups use it, away from children."
 
-- question: "Oil paint dries by evaporation, just like watercolor or acrylic — it just takes longer."
+- question: "A thin, see-through blue layer lies over dry yellow paint. Painters call it a glaze. What makes it special?"
+  type: multiple-choice
+  options:
+    - "The light passes the blue and meets the yellow"
+    - "The blue and the yellow are stirred together"
+    - "The blue layer has white paint stirred into it"
+    - "The yellow layer is scraped off before the blue"
+  answer: 0
+  explanation: "Light goes through the blue, comes back from the yellow and passes the blue again. You see green, and it looks a little different from stirred green. Many painters like its glow."
+
+- question: "Oil paint dries like watercolor: its water goes into the air."
   type: true-false
   answer: false
-  explanation: "Oil paint cures through oxidation — a slow chemical reaction in which the oil molecules react with oxygen in the air to form a hard film. This is fundamentally different from evaporation. The practical consequence: a surface that feels 'touch-dry' may still be chemically soft underneath for weeks or months. Understanding this prevents mistakes like varnishing too early or assuming a painting is structurally stable just because it no longer feels tacky."
+  explanation: "There is no water in the oil that has to leave. The oil takes in oxygen from the air and slowly turns solid. The top gets hard first, and the inside can stay soft for a long time."
 
-- question: "In oil painting, 'fat over lean' means that each successive layer should contain progressively more oil than the layer beneath it."
+- question: "Painters say fat over lean. It means that the layers on top have more oil than the ones below."
   type: true-false
   answer: true
-  explanation: "'Fat' means higher oil content (slower drying); 'lean' means lower oil content (faster drying, often achieved by thinning with solvent). Building lean-to-fat ensures each lower layer dries and stabilizes before the layer above it. Early layers are thinned with solvent; later refinements and glazes use paint at full consistency or enriched with medium. This structural principle has kept oil paintings intact for centuries."
+  explanation: "Fat means much oil, lean means little. The lower layer should get hard sooner. Grown-up painters thin the early layers with solvent, which harms and is not for children."
 
-- question: "Explain why the 'fat over lean' rule exists in oil painting. What physically happens if you violate it?"
+- question: "Why do oil painters put the layer with little oil below and the one with much oil on top?"
   type: short-answer
-  answer: "'Fat over lean' exists because layers with more oil take longer to cure than leaner layers. If you place a lean (fast-curing) layer over a fat (slow-curing) layer, the upper layer dries and hardens while the lower layer is still soft and shifting. As the fat lower layer eventually finishes curing and contracts slightly, the rigid upper film cannot flex with it — and it cracks. By building lean-to-fat, you ensure each layer is stable and done moving before anything is applied on top of it, creating a structurally sound paint film."
-  explanation: "The rule is not arbitrary — it reflects the physics of oxidative curing. Painters discovered it empirically centuries ago by noticing which studio habits led to cracked paintings. Understanding the mechanism (not just the rule) lets you reason about edge cases: for example, why you can paint wet-into-wet in a single session (all paint at the same curing stage) even if some layers are fatter than others."
+  answer: "The layer with little oil gets hard sooner. If the top got hard first, it could crack while the layer below still moves."
+  explanation: "Painters call it fat over lean. In oil paint it can take months or years until a crack shows."
 ```
 
 ## Explainer
 
-If you've worked with acrylics, you know the experience of paint drying quickly — sometimes frustratingly so — leaving you scrambling to blend before edges set. Oil painting is a fundamentally different experience. Because oil paint cures through **oxidation** (a slow chemical reaction with air) rather than evaporation, it stays workable on your palette and canvas for hours or even days. This extended **open time** is the medium's defining characteristic and the reason it dominated Western painting from the Renaissance onward: it gives you time to think, to blend, to revise, and to build up complex color relationships gradually.
+The oil is mostly linseed oil, pressed from the seeds of flax, a plant with blue flowers. Water goes off into the air. This oil stays. It takes in oxygen from the air and slowly turns from runny to solid. A skin comes first and the inside later. That takes days, and thick paint much longer. So a painter can still blend a cheek or a cloud the next day. Painters in Europe have used oil paint for more than five hundred years.
 
-The most important technical rule in oil painting is **fat over lean**. "Lean" paint has less oil (thinned with solvent like odorless mineral spirits); "fat" paint has more oil (used straight from the tube or mixed with an oil-based medium). Earlier layers should be leaner, later layers fatter. The reason is structural: lean layers dry faster than fat ones. If you put a fast-drying lean layer over a slow-drying fat layer, the top dries and becomes rigid while the bottom is still moving — and the result is cracking. By building lean-to-fat, each layer dries before the one above it, creating a stable paint film. In practice, this means your first block-in should use paint thinned with a little solvent, while later refinements and glazes can use paint at full consistency or enriched with medium.
+Paint with little oil gets hard sooner, so it goes below. Think of ice on a puddle. If the water below moves, the ice on top cracks.
 
-Your knowledge of **color mixing** transfers directly to oils, but the medium adds some new behaviors. Oil paint is more transparent than acrylics in many pigments, which enables **glazing** — applying a thin, transparent layer of color over a dry opaque layer. A glaze of transparent red over dry yellow produces a luminous orange that looks different from the same two colors mixed on the palette, because light passes through the glaze, bounces off the opaque layer beneath, and passes through the glaze again. This optical mixing produces richer, more complex color than direct mixing alone. If you've studied color temperature, you'll find that glazing is one of the most powerful ways to shift the temperature of a passage without muddying it.
+A glaze is a thin, see-through layer over a dry one. Light goes through it, comes back from the layer below and passes it again. Blue over yellow looks green, and many painters like its glow. Try see-through candy wrappers or colored folders, held on top of each other against a window. Never hold them up to the sun.
 
-A practical starting point is a **limited palette**: titanium white, yellow ochre, burnt sienna, ultramarine blue, and ivory black. These five colors can mix a surprisingly wide range of values and muted colors, and the constraint forces you to focus on value relationships and color temperature rather than chasing exact hues. Begin with monochromatic studies — a single color plus white — to learn how the paint handles: how much pressure to apply with the brush, how wet-into-wet blending feels compared to acrylics, how to load the brush for thick impasto strokes versus thin coverage. Once the medium's physical behavior feels natural, introduce the full limited palette and start exploring the color possibilities that make oil painting so rewarding.
+Oil pastels are your way in. They are color with oil and wax, and they do not get hard like oil paint. You can blend them today and tomorrow. Begin with one color and white, then add more. A grown-up painter often starts with few colors, too, sometimes one color and white, to watch light and dark.
+
+You use oil pastels with the AP seal, the words "conforms to ASTM D4236" and no warning on the label. Oil paint from a tube, also the kind that mixes with water, waits until after sixth grade. Grown-up painters thin the first layers with solvent, also called thinner. It harms when breathed in or swallowed, also when it does not smell. Only grown-ups use it, away from children. Cloths and paper towels with oil can catch fire by themselves. Do not touch them, never put them in a bin, and tell a grown-up.

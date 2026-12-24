@@ -1,0 +1,397 @@
+{
+ "topic": "water-cycle-basics",
+ "understand": {
+  "round": "water moves round and round between sea, air and land | no beginning and no end",
+  "up": "evaporation: liquid water becomes a gas nobody can see; it needs no boiling",
+  "drops": "condensation: the gas cools and becomes tiny drops; clouds and fog are made of drops or bits of ice",
+  "down": "precipitation: drops or ice grow heavy and fall as rain, snow, sleet or hail",
+  "paths": "many ways round: some water stays in ice, lakes or under the ground for a very long time; plants give off water too"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells evaporation, condensation and precipitation in everyday events"
+  },
+  "line": {
+   "claim": "recognize",
+   "does": "puts one trip of water in order"
+  },
+  "box": {
+   "claim": "explain",
+   "does": "links a small model to sea, sky and rain"
+  },
+  "trip": {
+   "claim": "produce",
+   "does": "tells how water got from one place to a glass"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds what is wrong in a story about the water cycle"
+  }
+ },
+ "errors": {
+  "mixes-up-and-drops": {
+   "looks": "mixes up evaporation and condensation",
+   "suggests": "the two are each other's opposite, and the words are long",
+   "next": "ask: is water turning into a gas we cannot see, or are drops appearing?"
+  },
+  "mixes-drops-and-falling": {
+   "looks": "mixes up condensation and precipitation",
+   "suggests": "both bring water back into sight",
+   "next": "ask: is it falling from a cloud, or forming right there?"
+  },
+  "mixes-drying-and-falling": {
+   "looks": "mixes up evaporation and precipitation",
+   "suggests": "may not know the words yet",
+   "next": "ask: is the water going up into the air, or coming down?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the three steps in backward order",
+   "suggests": "may have started from the end, or read the task the other way",
+   "next": "ask: which of these comes before the others? put a finger on it"
+  },
+  "swaps-two-steps": {
+   "looks": "two of the three steps have changed places",
+   "suggests": "may not be sure of this part yet, or tapped too fast",
+   "next": "tell the whole line in your own words, then place these three"
+  }
+ },
+ "lines": {
+  "water-steps": "what is the water doing here?",
+  "water-steps.up": "evaporation: liquid water turns into a gas that we cannot see and mixes with the air",
+  "water-steps.drops": "condensation: water that was a gas in the air cools and turns into tiny drops",
+  "water-steps.down": "precipitation: water falls from a cloud",
+  "sea-to-river": "follow some water that starts in the sea and ends in a river. put these in order",
+  "sea-to-river.why": "warmed by the sun, water leaves the sea as a gas; it cools into cloud drops, they grow heavy and fall, and the water runs downhill"
+ },
+ "tasks": [
+  {
+   "id": "what-is-the-water-doing",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "water-steps",
+    "groups": {
+     "up": "evaporation",
+     "drops": "condensation",
+     "down": "precipitation"
+    },
+    "items": [
+     {
+      "t": "A puddle dries up in the sun.",
+      "g": "up",
+      "e": {
+       "drops": "mixes-up-and-drops",
+       "down": "mixes-drying-and-falling"
+      }
+     },
+     {
+      "t": "Wet hair dries.",
+      "g": "up",
+      "e": {
+       "drops": "mixes-up-and-drops",
+       "down": "mixes-drying-and-falling"
+      }
+     },
+     {
+      "t": "Laundry dries on a line.",
+      "g": "up",
+      "e": {
+       "drops": "mixes-up-and-drops",
+       "down": "mixes-drying-and-falling"
+      }
+     },
+     {
+      "t": "Water left in an open dish slowly goes.",
+      "g": "up",
+      "e": {
+       "drops": "mixes-up-and-drops",
+       "down": "mixes-drying-and-falling"
+      }
+     },
+     {
+      "t": "A bathroom mirror fogs up.",
+      "g": "drops",
+      "e": {
+       "up": "mixes-up-and-drops",
+       "down": "mixes-drops-and-falling"
+      }
+     },
+     {
+      "t": "Drops form on a cold drink can.",
+      "g": "drops",
+      "e": {
+       "up": "mixes-up-and-drops",
+       "down": "mixes-drops-and-falling"
+      }
+     },
+     {
+      "t": "Dew forms on the grass at night.",
+      "g": "drops",
+      "e": {
+       "up": "mixes-up-and-drops",
+       "down": "mixes-drops-and-falling"
+      }
+     },
+     {
+      "t": "Your breath makes a little cloud in the cold.",
+      "g": "drops",
+      "e": {
+       "up": "mixes-up-and-drops",
+       "down": "mixes-drops-and-falling"
+      }
+     },
+     {
+      "t": "Snow falls on a hill.",
+      "g": "down",
+      "e": {
+       "up": "mixes-drying-and-falling",
+       "drops": "mixes-drops-and-falling"
+      }
+     },
+     {
+      "t": "Hail bounces on the road.",
+      "g": "down",
+      "e": {
+       "up": "mixes-drying-and-falling",
+       "drops": "mixes-drops-and-falling"
+      }
+     },
+     {
+      "t": "Light rain falls on the sea.",
+      "g": "down",
+      "e": {
+       "up": "mixes-drying-and-falling",
+       "drops": "mixes-drops-and-falling"
+      }
+     },
+     {
+      "t": "Icy sleet comes down.",
+      "g": "down",
+      "e": {
+       "up": "mixes-drying-and-falling",
+       "drops": "mixes-drops-and-falling"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "from-sea-to-river",
+   "can": "line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "sea-to-river",
+      "steps": [
+       "Sunshine warms the top of the sea.",
+       "Water goes into the air as a gas.",
+       "Tiny cloud drops form high up in the cold.",
+       "Drops join until they are too heavy to float.",
+       "Rain falls on a hill.",
+       "Water runs downhill into a river."
+      ]
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "a-water-cycle-in-a-box",
+   "can": "box",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "extra": "a sunny sill",
+      "place": "stand it in the sun, with one half of the lid shaded by a folded cloth",
+      "wait": "in two hours",
+      "hot": "feel the box yourself before anyone else does: it can get warm in strong sun"
+     },
+     {
+      "extra": "ice in a small closed plastic box",
+      "place": "stand the box in the room, and put the closed box of ice on the lid",
+      "wait": "in twenty minutes",
+      "hot": "lukewarm water, never hot; ice cubes are a choking risk for a child under 3 or one who mouths things"
+     }
+    ]
+   },
+   "materials": "a clear plastic box with a clear lid that closes well | a few spoonfuls of lukewarm water | {extra}",
+   "setup": "wipe the inside of the lid dry, then water in the bottom, lid on | {place} | {hot}",
+   "ask": "ask before: what do you think we will see on the lid {wait}? why? | look, without opening | usual result: small drops under the lid; they grow and may run or fall back | ask: which part is the sea? where is the evaporation, the condensation, the rain? | ask: what is different from the real sky? | answers: no wind, no hills, and a lid; real clouds form in the air, on tiny bits of dust, with no lid",
+   "watch": [
+    {
+     "see": "names what each part stands for, and one thing that does not fit",
+     "means": "can use a model and see its limits",
+     "next": "ask: is there still as much water in the box as before? how could we find out? | weigh it with the lid on, before and after"
+    },
+    {
+     "see": "says the drops splashed or leaked up there",
+     "means": "a sensible guess",
+     "next": "wipe the lid, close it, and do not move the box this time"
+    },
+    {
+     "see": "says the water is gone or used up",
+     "means": "it may look like less",
+     "next": "ask: did anything leave the box?"
+    },
+    {
+     "see": "no drops yet",
+     "means": "the lid is as warm as the water",
+     "next": "put something cold on the lid, or wait until evening"
+    }
+   ],
+   "safety": "plastic, not glass | water lukewarm, never hot | a box in strong sun can get warm: an adult feels it before anyone else | ice cubes: choking risk for a child under 3 or one who mouths things | stay near water with a young child about | empty and dry the box after; do not drink the water | sill: window closed or guarded, no climbing, blind cords out of reach"
+  },
+  {
+   "id": "how-did-it-get-here",
+   "can": "trip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "start": "in a puddle",
+      "way": "it dried into the air, became cloud drops, rained on a hill, ran into a river or a well, was cleaned and piped to the tap"
+     },
+     {
+      "start": "in the sea",
+      "way": "it went into the air as a gas and left the salt behind, became a cloud, rained on land, reached a river or a well, was cleaned and piped to the tap"
+     },
+     {
+      "start": "snow on a mountain",
+      "way": "it melted, ran down into a river or into the ground, was cleaned and piped to the tap"
+     },
+     {
+      "start": "in a wet towel on a line",
+      "way": "it dried into the air, became cloud drops, rained on land, reached a river or a well, was cleaned and piped to the tap"
+     },
+     {
+      "start": "inside a tree",
+      "way": "the leaves gave it off into the air, it became cloud drops, rained on land, reached a river or a well, was cleaned and piped to the tap"
+     }
+    ]
+   },
+   "materials": "a glass of water | paper and pencil if you like",
+   "setup": "pour a glass of water and look at it",
+   "ask": "say: some of this water was once {start} | ask: how could it have got into this glass? tell or draw the whole trip | one way: {way} | many ways are right | then ask: can you find a second way that is different?",
+   "watch": [
+    {
+     "see": "each step can really happen, and one leads to the next",
+     "means": "can use the cycle to explain something new",
+     "next": "ask: where may it be in a hundred years?"
+    },
+    {
+     "see": "goes straight from there to the glass",
+     "means": "leaves out the part in the air, or thinks of a pipe",
+     "next": "ask: did it change on the way? was it ever a gas?"
+    },
+    {
+     "see": "gets stuck in a cloud",
+     "means": "this step is the hardest to picture",
+     "next": "ask: what do small drops do when they join?"
+    },
+    {
+     "see": "uses rivers, soil or wells and no cloud",
+     "means": "can be right: melted snow and ground water do reach a tap that way",
+     "next": "ask: how did it get up the hill to begin with?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "mend-the-water-story",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "Water must boil before it can turn into a gas.",
+      "answer": "no: water evaporates at any temperature, faster when it is warm",
+      "show": "a wet cloth dries in a cool room"
+     },
+     {
+      "claim": "When a puddle dries, the water is gone forever.",
+      "answer": "no: some has soaked into the ground, some is in the air as a gas; it will rain again somewhere",
+      "show": "drops on a cold can: water comes back out of the air"
+     },
+     {
+      "claim": "Clouds are made of water as a gas.",
+      "answer": "no: the gas cannot be seen; what we see is tiny drops or bits of ice",
+      "show": "breathe on a cold mirror: when you can see it, it is drops"
+     },
+     {
+      "claim": "Rain falls when clouds bump into each other and break.",
+      "answer": "no: inside a cloud, drops or bits of ice join or grow until they are too heavy to stay up",
+      "show": "drops on a window join, and the big ones run down"
+     },
+     {
+      "claim": "The water cycle starts in the sea and ends with rain.",
+      "answer": "no: it goes round, and you can start anywhere",
+      "show": "draw it as a ring and put a finger on any place"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "read the sentence as if it came from a book",
+   "ask": "say: a book says: {claim} | ask: is that right? what would you write instead? | answer: {answer} | ask: what at home shows it? | {show}",
+   "watch": [
+    {
+     "see": "mends it and names something that shows it",
+     "means": "may understand, not only know the words",
+     "next": "ask your child to make a wrong sentence for you to mend"
+    },
+    {
+     "see": "says it is right",
+     "means": "it is a common idea, and sounds right",
+     "next": "look at the thing at home that shows it, then read the sentence again"
+    },
+    {
+     "see": "says it is wrong, but gives no better one",
+     "means": "feels that something is off",
+     "next": "ask: which word would you change?"
+    },
+    {
+     "see": "uses own words and not the long ones",
+     "means": "fine: the idea counts",
+     "next": "say the long word once, and go on"
+    }
+   ],
+   "safety": "no boiling water, no kettle, no steam: burns"
+  }
+ ],
+ "left_out": {
+  "which wet thing dries first, drops on a cold cup": "covered by water-as-solid-liquid-gas",
+  "where a puddle's edge goes": "covered by rainy-days",
+  "boiling water to show it": "burns; and the white mist is drops, not the gas",
+  "ground water, sublimation, plants giving off water": "named only; later topics"
+ },
+ "sources": [
+  "https://www.usgs.gov/special-topics/water-science-school/science/evaporation-and-water-cycle",
+  "https://arbs.nzcer.org.nz/node/7340"
+ ]
+}

@@ -22,7 +22,15 @@ status: validated
 Capacity measures how much a container holds. Common units are cups, pints, quarts, gallons (customary) and milliliters, liters (metric). Pouring and comparing helps students develop intuition for capacity.
 
 ## How It's Best Learned
-Set out a 1-cup measure, pint, quart and gallon containers, a 1-liter bottle and a tub of water. The learner predicts how many cups will fill the pint, then pours to check (2). They repeat for the quart (2 pints) and the gallon (4 quarts), recording each result on a nesting chart. Pouring a full liter into the quart shows that a liter is a little more than a quart.
+1. Collect clean, empty containers that held food or drink, and read their labels: a 1-pint cream carton, a 1-quart carton, a gallon milk jug and a 1-liter bottle. You also need a 1-cup measure.
+2. Work at the sink or on a tray with cool water, with a grown-up beside you.
+3. Guess how many cups fill the pint, then pour and count: 2. Do the same for the quart: 4.
+4. Find how many quarts fill the gallon: 4.
+5. Draw a big box for the gallon. Put 4 quarts in it, 2 pints in each quart and 2 cups in each pint.
+6. Pour a full quart into the empty liter bottle. A little room is left, so a liter is a little more than a quart.
+7. Empty everything at once and wipe wet floors.
+
+For a smaller unit, multiply: 3 quarts are 3 times 4, or 12 cups. For a larger one, share: 12 cups are 3 quarts. 1 liter is 1,000 milliliters. If stuck, turn everything into cups and compare. If numbers do not come out, fill the cup to the same line each time. A carton holds a little more than its label says.
 
 ## Common Misconceptions
 - A taller container holds more. (A short, wide container can hold more than a tall, thin one. Pouring from one into the other is the way to check.)
@@ -37,7 +45,7 @@ Set out a 1-cup measure, pint, quart and gallon containers, a 1-liter bottle and
   options:
     - "2 cups — because 2 cups equal 1 pint"
     - "4 cups — because 2 cups make 1 pint and 2 pints make 1 quart"
-    - "8 cups — because that's how many are in a half-gallon"
+    - "8 cups — because that is how many are in a half-gallon jug"
     - "1 cup — a quart and a cup are about the same size"
   answer: 1
   explanation: "The units nest: 2 cups = 1 pint, 2 pints = 1 quart. So 1 quart = 2 pints = 4 cups. Tracing the chain — cups → pints → quarts — gives you the answer without needing to memorize '4 cups per quart' directly. This nesting structure is the key insight: each unit is built from smaller ones in a consistent way."
@@ -72,8 +80,8 @@ Set out a 1-cup measure, pint, quart and gallon containers, a 1-liter bottle and
 
 You already have a sense of what **capacity** means — it is how much a container can hold. Now we put precise numbers on that idea by using standard units. Without standard units, "a big cup" or "a small bottle" means something different to every person. Units let everyone measure and communicate capacity in a way that is consistent and comparable.
 
-In the customary system, the four main units are the **cup**, **pint**, **quart**, and **gallon**. They nest inside each other: 2 cups make 1 pint, 2 pints make 1 quart, and 4 quarts make 1 gallon. A good way to build intuition is to connect these to familiar containers: a standard drinking glass holds about 1 cup; a small milk carton at lunch holds half a pint (1 cup); a large sports drink bottle might be close to 1 quart; a large milk jug from the grocery store is 1 gallon. These anchors help you estimate before you measure.
+In the system used in the United States, the four main units are the **cup**, **pint**, **quart**, and **gallon**. Pints and gallons in Britain are larger. They nest inside each other: 2 cups make 1 pint, 2 pints make 1 quart, and 4 quarts make 1 gallon. A good way to build intuition is to connect these to familiar containers: a small drinking glass holds about 1 cup; a small milk carton at lunch holds half a pint (1 cup); a large sports drink bottle might be close to 1 quart; a large milk jug from the grocery store is 1 gallon. These anchors help you estimate before you measure.
 
-In the metric system, the two main units at this level are the **milliliter** (mL) and the **liter** (L). One liter equals 1,000 milliliters. A standard water bottle is about 500 mL, or half a liter. Milliliters are useful for small amounts — medicine is often measured in mL. Liters are practical for larger amounts like beverages or cooking.
+In the metric system, the two main units at this level are the **milliliter** (mL) and the **liter** (L). One liter equals 1,000 milliliters. A standard water bottle is about 500 mL, or half a liter. Milliliters are useful for small amounts — medicine is often measured in mL, always by a grown-up and with the tool that comes with it, not with a kitchen spoon. Liters are practical for larger amounts like beverages or cooking.
 
 Measuring capacity works best with hands-on practice: fill a cup with water and pour it into a pint container to see that you need two cups. This physical experience builds the lasting intuition that no amount of memorizing conversion numbers can replace. When you encounter measurement problems later — including converting between units — these concrete mental images of containers give you something real to anchor your reasoning.

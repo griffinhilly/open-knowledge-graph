@@ -1,0 +1,11 @@
+{
+ "id": "different-points-of-view",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"The number keeps changing.\"",
+   "new": "    - \"The number changes all the time.\"",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

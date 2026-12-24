@@ -1,0 +1,458 @@
+{
+ "topic": "line-plots-3rd",
+ "understand": {
+  "where": "the X goes above the measured length, not above the turn or the count",
+  "fine": "halves and quarters stand between the whole numbers; finer measuring pulls stacks apart that looked like one",
+  "shape": "look for where the X crowd, how far they reach and which ones stand alone",
+  "alone": "one that stands far away may be special, or a slip in measuring: look again",
+  "two": "two groups can be compared on one line"
+ },
+ "can": {
+  "halves": {
+   "claim": "produce",
+   "does": "reads a plot with half inches"
+  },
+  "quarters": {
+   "claim": "produce",
+   "does": "reads a plot with quarter inches"
+  },
+  "where": {
+   "claim": "recognize",
+   "does": "knows above which number an X belongs"
+  },
+  "fine": {
+   "claim": "explain",
+   "does": "says what finer measuring shows"
+  },
+  "groups": {
+   "claim": "transfer",
+   "does": "compares two groups with plots on one line"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds out how a wrong plot came about"
+  }
+ },
+ "errors": {
+  "counts-the-mark-itself": {
+   "looks": "counts those that are exactly at the number",
+   "suggests": "longer than is easily heard as at least",
+   "next": "ask: is a 5 inch leaf longer than 5 inches?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "counts the X to the left, the shorter ones",
+   "suggests": "may mix up on which side the longer ones stand",
+   "next": "ask: on which side do the numbers grow? run a finger that way from the number"
+  },
+  "one-off": {
+   "looks": "one too few or one too many",
+   "suggests": "may have lost count, or typed the wrong key",
+   "next": "count again, a finger on each"
+  },
+  "counts-the-places": {
+   "looks": "counts places on the line, not X",
+   "suggests": "may take a stack for one thing",
+   "next": "touch each X once"
+  },
+  "counts-the-marks-on-the-line": {
+   "looks": "counts the marks, also those with no X",
+   "suggests": "may take a mark for a thing that was measured",
+   "next": "ask: was anything measured here?"
+  },
+  "reads-the-number-below": {
+   "looks": "gives the number on the line, not how many X",
+   "suggests": "may mix up how long and how many",
+   "next": "ask: is that in inches, or how many?"
+  },
+  "counts-every-cross": {
+   "looks": "counts all X when only one place is asked",
+   "suggests": "may miss the number in the question",
+   "next": "cover all but that place"
+  },
+  "one-mark-off": {
+   "looks": "gives the number of X at the mark beside it",
+   "suggests": "may slip sideways on the way up from the line",
+   "next": "lay a pencil upright on the number"
+  },
+  "plots-the-count": {
+   "looks": "puts the X above how many there are",
+   "suggests": "may mix up how many and how long",
+   "next": "the line tells how long; how many shows in the stack"
+  },
+  "plots-the-order": {
+   "looks": "puts the X above the number of the turn",
+   "suggests": "may take the line for a list: first, second, third",
+   "next": "ask: what do the numbers on the line tell: which one, or how long?"
+  },
+  "mixes-up-the-small-marks": {
+   "looks": "takes another mark between the same two whole numbers",
+   "suggests": "quarters and halves are easy to mix up",
+   "next": "find the half first; one quarter lies before it, one after"
+  },
+  "plots-the-guess": {
+   "looks": "puts the X above the guessed length",
+   "suggests": "may take the first length that is named",
+   "next": "ask: which number did the ruler give?"
+  }
+ },
+ "lines": {
+  "where.w1": "Above which number does its X go?",
+  "where.w1.why": "the line tells how long; which one it was, and how many there are, does not matter here",
+  "where.w2": "Above which number does its X go?",
+  "where.w2.why": "the line tells the length that was measured; a guess does not count, nor which one it was, nor how many there are",
+  "where.w3": "Above which number does its X go?",
+  "where.w3.why": "the line tells how long; which one it was, and how many there are, does not matter here",
+  "where.w4": "Above which number does its X go?",
+  "where.w4.why": "the line tells the length that was measured; a guess does not count, nor which one it was, nor how many there are",
+  "where.w5": "Above which number does its X go?",
+  "where.w5.why": "the line tells how long; which one it was, and how many there are, does not matter here",
+  "where.w6": "Above which number does its X go?",
+  "where.w6.why": "the line tells how long; which one it was, and how many there are, does not matter here",
+  "where.w7": "Above which number does its X go?",
+  "where.w7.why": "the line tells the length that was measured; a guess does not count, nor which one it was, nor how many there are",
+  "where.w8": "Above which number does its X go?",
+  "where.w8.why": "the line tells how long; which one it was, and how many there are, does not matter here",
+  "where.w9": "Above which number does its X go?",
+  "where.w9.why": "the line tells the length that was measured; a guess does not count, nor which one it was, nor how many there are",
+  "where.w10": "Above which number does its X go?",
+  "where.w10.why": "the line tells the length that was measured; a guess does not count, nor which one it was, nor how many there are",
+  "where.w11": "Above which number does its X go?",
+  "where.w11.why": "the line tells the length that was measured; a guess does not count, nor which one it was, nor how many there are"
+ },
+ "tasks": [
+  {
+   "id": "leaves-in-half-inches",
+   "can": "halves",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "linePlot",
+   "params": {
+    "per": 2,
+    "from": [
+     1,
+     8
+    ],
+    "wholes": 4,
+    "asks": [
+     "count",
+     "longer",
+     "all"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "leaves-in-quarter-inches",
+   "can": "quarters",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "linePlot",
+   "params": {
+    "per": 4,
+    "from": [
+     1,
+     8
+    ],
+    "wholes": 2,
+    "asks": [
+     "count",
+     "longer"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "where-does-the-x-go",
+   "can": "where",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "where",
+    "items": [
+     {
+      "id": "w1",
+      "show": "Bean plant number 5 of 8 is 14 centimeters long.",
+      "a": "14",
+      "no": {
+       "5": "plots-the-order",
+       "8": "plots-the-count"
+      }
+     },
+     {
+      "id": "w2",
+      "show": "Kim guessed 6 1/2 inches. Pencil number 3 of 7 is 6 inches long.",
+      "a": "6",
+      "no": {
+       "6 1/2": "plots-the-guess",
+       "3": "plots-the-order"
+      }
+     },
+     {
+      "id": "w3",
+      "show": "Leaf number 2 of 9 is 4 1/4 inches long.",
+      "a": "4 1/4",
+      "no": {
+       "9": "plots-the-count",
+       "4 1/2": "mixes-up-the-small-marks"
+      }
+     },
+     {
+      "id": "w4",
+      "show": "Strip number 6 of 8 is 3 inches long. Kim had guessed 3 3/4 inches.",
+      "a": "3",
+      "no": {
+       "3 3/4": "plots-the-guess",
+       "8": "plots-the-count"
+      }
+     },
+     {
+      "id": "w5",
+      "show": "Worm number 4 of 6 is 9 centimeters long.",
+      "a": "9",
+      "no": {
+       "4": "plots-the-order",
+       "6": "plots-the-count"
+      }
+     },
+     {
+      "id": "w6",
+      "show": "Shell number 1 of 8 is 2 1/2 inches long.",
+      "a": "2 1/2",
+      "no": {
+       "1": "plots-the-order",
+       "2 1/4": "mixes-up-the-small-marks"
+      }
+     },
+     {
+      "id": "w7",
+      "show": "Kim guessed 12 1/2 centimeters. Feather number 3 of 5 is 11 centimeters long.",
+      "a": "11",
+      "no": {
+       "12 1/2": "plots-the-guess",
+       "3": "plots-the-order"
+      }
+     },
+     {
+      "id": "w8",
+      "show": "Stick number 8 of 10 is 5 1/4 inches long.",
+      "a": "5 1/4",
+      "no": {
+       "10": "plots-the-count",
+       "5 1/2": "mixes-up-the-small-marks"
+      }
+     },
+     {
+      "id": "w9",
+      "show": "Kim guessed 5 1/4 centimeters. Key number 2 of 6 is 5 1/2 centimeters long.",
+      "a": "5 1/2",
+      "no": {
+       "5 1/4": "plots-the-guess",
+       "6": "plots-the-count"
+      }
+     },
+     {
+      "id": "w10",
+      "show": "Spoon number 5 of 9 is 7 inches long. Kim had guessed 7 1/2 inches.",
+      "a": "7",
+      "no": {
+       "7 1/2": "plots-the-guess",
+       "9": "plots-the-count"
+      }
+     },
+     {
+      "id": "w11",
+      "show": "Ribbon number 1 of 6 is 4 3/4 inches long. Kim had guessed 4 inches.",
+      "a": "4 3/4",
+      "no": {
+       "4": "plots-the-guess",
+       "6": "plots-the-count"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "rough-first-then-fine",
+   "can": "fine",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "twelve leaves from one tree or bush that you know is safe to touch, or twelve blades of grass",
+      "w": "gently pressed flat"
+     },
+     {
+      "x": "twelve strips that your child tears from paper, all meant to be 3 inches long",
+      "w": "laid flat"
+     },
+     {
+      "x": "twelve pencils, crayons and pens",
+      "w": "lying straight"
+     }
+    ]
+   },
+   "materials": "{x} | a ruler with quarter inches | paper | pencil",
+   "setup": "things {w}, side by side | two number lines of the same length, one under the other",
+   "ask": "child measures each to the nearest whole inch and makes the first plot | then measures the same things to the nearest quarter inch and makes the second plot right below | ask: what does the second plot show that the first one hides? | ask: did the things change? | answer: the same twelve; stacks spread out, because whole inches put things together that differ a little",
+   "watch": [
+    {
+     "see": "says that the tall stack was made of different lengths",
+     "means": "may see what rounding does",
+     "next": "ask: when is the rough plot good enough?"
+    },
+    {
+     "see": "the fine plot has only low stacks",
+     "means": "normal with few things",
+     "next": "ask: around which length do they crowd?"
+    },
+    {
+     "see": "trouble with the quarter marks",
+     "means": "the small marks are many",
+     "next": "find the half mark first; the quarters lie on both sides of it"
+    },
+    {
+     "see": "says one plot must be wrong",
+     "means": "may expect one true picture",
+     "next": "take one leaf or strip or pencil: where is it in each plot?"
+    }
+   ],
+   "safety": "only plants you know are safe, nothing in the mouth, wash hands after | pencil points away from faces | crayon bits: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "two-groups-one-line",
+   "can": "groups",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "ten leaves from one plant",
+      "b": "ten leaves from another kind of plant",
+      "u": "to the nearest half inch, by their length"
+     },
+     {
+      "a": "ten words from a book for young readers",
+      "b": "ten words from a book or paper for grown-ups",
+      "u": "by the number of letters"
+     },
+     {
+      "a": "ten lines, meant to be 4 inches, drawn with the hand your child writes with",
+      "b": "ten lines, meant to be 4 inches, drawn with the other hand, no ruler",
+      "u": "to the nearest quarter inch"
+     }
+    ]
+   },
+   "materials": "{a} | {b} | ruler | paper | pencil in two colors",
+   "setup": "one long number line in the middle of the sheet",
+   "ask": "child measures both groups {u} | X for the first group go above the line, X for the second below it | ask: where does each group crowd? which one spreads farther? | ask: is every one of the second group longer than every one of the first? | then say in one sentence what the two groups are like | answer: your own numbers decide",
+   "watch": [
+    {
+     "see": "compares where the X crowd, and how wide they spread",
+     "means": "looks at the groups, not at single ones",
+     "next": "ask: what would you expect from ten more?"
+    },
+    {
+     "see": "compares only the two longest",
+     "means": "one alone can mislead",
+     "next": "cover the longest of each group: what do you see now?"
+    },
+    {
+     "see": "the groups overlap and child says nothing can be told",
+     "means": "overlap is usual",
+     "next": "ask: where is the middle of each heap?"
+    },
+    {
+     "see": "uses two lines with different steps",
+     "means": "then the eye cannot compare",
+     "next": "ask: is 4 at the same place in both?"
+    }
+   ],
+   "safety": "only plants you know are safe, nothing in the mouth, wash hands after"
+  },
+  {
+   "id": "how-did-this-happen",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "14, 9, 12, 9",
+      "p": "numbers 1 to 4, one X above each",
+      "a": "Kim put them by turn: first, second, third, fourth; the X belong above 9, 9, 12 and 14"
+     },
+     {
+      "d": "6, 6, 7, 6",
+      "p": "one X above 3 and one X above 1",
+      "a": "Kim plotted how many there are of each; three X belong above 6, one above 7"
+     },
+     {
+      "d": "5, 5 1/2, 5 1/2, 6",
+      "p": "one X above 5, two above 5 1/2, one above 6",
+      "a": "nothing is wrong"
+     },
+     {
+      "d": "8, 10, 8, 11",
+      "p": "two X above 8, one above 10, one above 11; the 9 is missing on the line, and 8, 10 and 11 stand the same distance apart",
+      "a": "the X are right, the line is not: 9 needs its place, though it stays empty"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "write the lengths, in centimeters: {d} | draw Kim’s plot: {p}",
+   "ask": "say: Kim made this plot of these lengths | ask: is it right? if not, what was Kim thinking? | child draws it so that it is right, or shows why it is | answer: {a}",
+   "watch": [
+    {
+     "see": "explains how the plot came about, and mends it",
+     "means": "may understand both parts: the line and the stack",
+     "next": "ask: what would you tell Kim, in one sentence?"
+    },
+    {
+     "see": "sees that it is wrong but not why",
+     "means": "compares the picture with one in the head",
+     "next": "take the first number of the list: where is its X?"
+    },
+    {
+     "see": "looks for a mistake where there is none",
+     "means": "one version is right",
+     "next": "check the list against the plot, number by number"
+    },
+    {
+     "see": "says it is fine, because there are X and numbers",
+     "means": "may look at the form only",
+     "next": "ask: which X is the first number of the list?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "choosing the kind of graph": "line-plots",
+  "whole inches, first plots": "line-plot-measurements"
+ },
+ "sources": [
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/measurement-and-data/line-plot",
+  "https://im.kendallhunt.com/K5/teachers/grade-3/unit-6/lesson-5/preparation.html"
+ ]
+}

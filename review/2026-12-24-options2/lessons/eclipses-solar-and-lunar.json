@@ -1,0 +1,11 @@
+{
+ "id": "eclipses-solar-and-lunar",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"The moon is too far away in most months\"",
+   "new": "    - \"The moon is too far from Earth in most months\"",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

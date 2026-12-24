@@ -51,7 +51,7 @@ Call Poison Help, day or night, at 1-800-222-1222, at once, if your child may ha
   type: multiple-choice
   options:
     - "Your toys"
-    - "A book on the shelf"
+    - "A picture book on the low shelf"
     - "Medicine in the bathroom cabinet"
     - "Your pillow"
   answer: 2

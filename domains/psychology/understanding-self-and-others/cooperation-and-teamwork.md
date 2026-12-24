@@ -21,55 +21,64 @@ status: draft
 # Cooperation and Teamwork
 
 ## Core Idea
-Cooperation means working together with others toward a shared goal, even when you have different ideas about how to get there. Good teamwork requires listening, compromising, and doing your part. The result of cooperation is usually better than what any one person could do alone — and the process of working together builds trust and friendship.
+Cooperating means people work toward the same thing, and each one's part counts. It helps to say what the goal is, who does what, and what to do when somebody is stuck. You may have different ideas: say yours, listen, and decide together. Some jobs go better together, and some go better alone. In a group one or two can end up doing all the work, so agree on who does what. You may leave a group that hurts somebody or does something dangerous, and tell a grown-up.
 
 ## How It's Best Learned
-Do team challenges where the task can only be completed if everyone contributes (building a bridge with limited materials, solving a puzzle with pieces distributed among the group). Reflect afterward: What worked? What was hard? How did you handle disagreements? Assign rotating team roles (leader, recorder, encourager) to practice different teamwork skills.
+1. Do a small job that needs both of you, such as folding a towel with one hand each. Talk about what each one needed.
+2. Share out a real job. List the small jobs, ask who can and who wants to do what, and look at it halfway.
+3. Tell stories of teams in trouble: somebody has not begun, all talk at once, the model falls. Ask what would help the team to go on.
+4. After something has gone wrong, say what happened without a name in the sentence. Then talk about what to change, and whether somebody has something to put right.
+5. Ask of a new job: alone, together, or a bit of both?
+
+Your own part counts too. Say when you are stuck, and ask before you take over. Quiet children, and those who find groups tiring, can have a part that suits them. If your child is stuck, ask, "What does the other one need from you right now?"
 
 ## Common Misconceptions
-- Thinking cooperation means always doing what the group wants even if you disagree; good teammates share their ideas respectfully.
-- Believing teamwork means everyone does the same amount of work in the same way; different people contribute different strengths.
-- Assuming that if a team project goes badly, one person is to blame; teams succeed and fail together.
+- Your child thinks cooperating means going along with everything. Ask your child to say what they think, and why.
+- Your child thinks everybody has to do the same. Show that parts can differ.
+- Your child blames one person when it fails. Look first at what happened. If somebody forgot a promise, that person can put it right.
+- Your child thinks together is always better. Say that it depends on the job.
+- Your child helps by doing it for somebody. Have your child ask first.
+- Your child thinks you have to stay in a group whatever it does. Say that you do not when it hurts somebody or is dangerous.
 
 ## Questions
 
 ```yaml
-- question: "What makes a good teammate?"
+- question: "Kim's team wants to build a tower. Which sentence helps the team most?"
   type: multiple-choice
-  options: ["Doing exactly what you want to do", "Listening to others and working together toward a goal", "Always being the best player", "Never asking for help"]
+  options: ["I will build it, you can watch", "Good idea; can the bottom be wider?", "Do it your way, I do not care", "We lost last time because of you"]
   answer: 1
-  explanation: "Good teamwork means everyone is working toward the same goal. Team members listen to each other's ideas, help when someone struggles, and celebrate together when you succeed."
+  explanation: "Saying the idea is good and adding a wider bottom takes up somebody's idea and adds one. Building it alone leaves the others out. Not caring leaves the work to others. Saying we lost because of you looks for somebody to blame."
 
-- question: "In a group project, it is okay to do only your part and not care if others are struggling."
+- question: "True or false: if a teammate is stuck, the best help is to take over and do the part yourself."
   type: true-false
   answer: false
-  explanation: "When you are part of a team, the whole group's success matters. If a teammate is stuck, helping them helps the whole group. Good teammates look out for each other."
+  explanation: "Ask first: do you want a hand? Then the part stays theirs, and they learn how. If it really cannot be done in time, plan together what is still possible. You are not to blame for another person's part."
 
-- question: "True or false: The best team has one person who is much better than everyone else."
+- question: "True or false: only the best player in a team matters."
   type: true-false
   answer: false
-  explanation: "The strongest teams have people with different skills who respect each other and work together. One person being really good at one thing is helpful, but a team where everyone contributes is unstoppable."
+  explanation: "A very good player helps a lot, but somebody has to pass the ball, keep the goal and cheer up the others. Which team wins depends on many things."
 
 - question: "What should you do if you disagree with a teammate's idea during a project?"
   type: multiple-choice
-  options: ["Stay quiet so you do not hurt their feelings", "Say their idea is bad without explaining why", "Respectfully share your thoughts and listen to theirs", "Try to convince everyone that you are right"]
+  options: ["Stay quiet, so that nobody is hurt", "Say that the idea is bad", "Say what you think, and listen", "Go on until all say you are right"]
   answer: 2
-  explanation: "Good teams need people who are willing to share honest ideas respectfully. You can disagree with someone's idea while still respecting them as a person. This helps the team find the best solution."
+  explanation: "You can say no to an idea and still like the person. If you stay quiet, the team does not hear what you saw. If you listen too, you may find something better together."
 
-- question: "Think of a time you worked on a team (sports, group project, or game). What did you do to help the team succeed?"
+- question: "Eva's team builds a model bridge. Tom is stuck with his part and says nothing. What could Eva do, and what could Tom do?"
   type: short-answer
-  answer: "I helped my friend when she got stuck on her part of the project. I also encouraged the team when we felt tired."
-  explanation: "A good answer shows awareness of how your actions helped others. This might include helping teammates, encouraging people, communicating clearly, or making the team feel included and valued."
+  answer: "Eva could ask: do you want a hand? Tom could say: I am stuck, can somebody show me?"
+  explanation: "A good answer has something for both: one asks, and the other says what he needs. Doing his part for him without asking would leave Tom out."
 ```
 
 ## Explainer
 
-**Cooperation and teamwork** are skills that help groups of people work together toward a shared goal. When you are on a team — whether in sports, a group project, or a game — each person has a role to play, and every role matters. A great team is not just about having the best individual players; it is about people who trust each other and know how to work together.
+**Cooperating** means working toward the same thing. Each part counts, also the small ones.
 
-Good **teammates** listen to each other, share ideas respectfully, and help when someone is struggling. They celebrate when the team wins and support each other when things get tough. When there is disagreement, they talk it through rather than just shutting down. They recognize that different people bring different strengths, and those differences make the team stronger.
+In a **team**, say your idea, listen to the others, and choose together. People are good at different things, and that helps. You may say no to a plan that hurts somebody or is dangerous, leave, and tell a grown-up.
 
-One of the trickiest parts of teamwork is balancing individual effort with group effort. You still need to do your own part well, but you also need to care about whether others are keeping up. If a teammate is lost or confused, helping them helps the whole group. If someone is feeling left out, including them makes the team more united.
+Do your own part, and say when you are stuck. If somebody else looks stuck, ask, "Do you want a hand?" Do not take over. You are not to blame for another person's part.
 
-**Communication** is the glue that holds teams together. This means speaking up when you have an idea, listening when others talk, and checking in with each other about how things are going. It also means giving credit to others and accepting feedback without getting defensive.
+If somebody has nothing to do or is not heard, **ask them in**. If somebody tells you what could be better, listen first, and then choose what you use.
 
-When teams work well, it feels amazing. You achieve things together that you could not achieve alone. You feel like you belong, and you know that others are counting on you. That sense of belonging and shared purpose is one of the most rewarding feelings in childhood — and in life.
+Some things can only be done together, such as a play, a game or carrying a mattress. It can feel good to have done your part, and it can also be tiring. Both are all right. You can like people and still like working alone.

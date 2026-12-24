@@ -1,0 +1,206 @@
+{
+ "title": "Thinking clearly about what is on a screen",
+ "intro": "Tapping fast is one skill, and asking who made this and why is another. The learner is practicing to ask good questions about what a screen shows, and to think before sharing.",
+ "errors": {
+  "goes-by-looks": {
+   "means": "Good looks are cheap to make.",
+   "next": "Ask, \"Who made it, and how do you know?\""
+  },
+  "goes-by-numbers": {
+   "means": "Many people can be wrong together.",
+   "next": "Ask, \"How many of them checked it?\""
+  },
+  "thinks-it-can-be-undone": {
+   "means": "It vanishes from the learner's own screen, so it may seem gone.",
+   "next": "Ask, \"Who may have saved it already?\""
+  },
+  "leaves-it-to-the-app": {
+   "means": "A button that is ready is quickly pressed.",
+   "next": "Ask, \"What does it need this for?\""
+  },
+  "says-more-than-it-seems": {
+   "means": "One small detail can look harmless.",
+   "next": "Ask, \"Could somebody find you with this, alone or with one more detail?\""
+  },
+  "hides-a-harmless-thing": {
+   "means": "Caution is good, and this one is safe.",
+   "next": "Ask, \"How many people could say the same?\""
+  },
+  "another-guess": {
+   "means": "This may be a guess.",
+   "next": "Read it again together and ask, \"Which words matter?\""
+  }
+ },
+ "tasks": {
+  "which-question-first": {
+   "title": "What comes first?",
+   "about": "This checks whether the learner can pick the question that a scene calls for."
+  },
+  "does-it-give-you-away": {
+   "title": "Does it give you away?",
+   "about": "This checks whether the learner can see which details tell strangers who or where you are."
+  },
+  "who-made-this-and-why": {
+   "title": "Who made this, and why?",
+   "materials": "A screen that you look at together, and paper for four short answers.",
+   "setup": "Choose {thing}. Look at it for one minute without talking.",
+   "say": "Ask four questions, one line each: \"Who made it? How do you know? What do they want you to do or to believe? What is left out?\" Then ask, \"Where on the screen did you find the answer?\" If it cannot be found, write: not to be found.",
+   "watch": [
+    {
+     "see": "Finds the name of the maker at the very bottom or under About.",
+     "means": "The learner may know where to look.",
+     "next": "Ask, \"And who pays for it?\""
+    },
+    {
+     "see": "Says: the internet made it.",
+     "means": "Many people think of it as one voice.",
+     "next": "Ask, \"Who typed it?\""
+    },
+    {
+     "see": "Says: they are all lying.",
+     "means": "Doubt is good, but all doubt is no help.",
+     "next": "Ask, \"Which part could you check in two minutes?\""
+    },
+    {
+     "see": "Says: it is free, so nobody wants anything.",
+     "means": "Free things are often paid for by advertisements.",
+     "next": "Count the advertisements together."
+    },
+    {
+     "see": "Cannot find a maker.",
+     "means": "That is a true finding, not a miss.",
+     "next": "Ask, \"Does that change how far you trust it?\""
+    }
+   ],
+   "safety": "A child uses only a machine and an account that a grown-up has allowed. A grown-up decides about settings. A child looks beside a grown-up, with no sign-up and no comments."
+  },
+  "two-screens-two-lists": {
+   "title": "Two screens, two lists",
+   "materials": "Two devices that belong to two people, both of them present.",
+   "setup": "On both devices, {what}. Lay the screens side by side. Do not open anything.",
+   "say": "Ask first, \"Will the lists be the same?\" Compare the first three things on each. Ask, \"Why could they differ? Who decided what stands on top?\" Possible reasons are the place, earlier searches, settings, advertisements and the time. Ask, \"What might you never get to see?\"",
+   "watch": [
+    {
+     "see": "Says that a program chose the order.",
+     "means": "The learner may see behind the screen.",
+     "next": "Ask, \"What does the program want you to do?\""
+    },
+    {
+     "see": "Finds that the lists are the same.",
+     "means": "It happens, and nothing went wrong.",
+     "next": "Say, \"Then ask what would have to be different.\" Try another word."
+    },
+    {
+     "see": "Says: the first is the best.",
+     "means": "That is a common habit.",
+     "next": "Look together and ask, \"Does it say Sponsored?\""
+    },
+    {
+     "see": "Thinks that a person sits there and chooses.",
+     "means": "People wrote the rules, and the program sorts.",
+     "next": "Ask, \"Could a person do that for millions in one second?\""
+    }
+   ],
+   "safety": "A child uses only a machine and an account that a grown-up has allowed. A grown-up decides about settings. A child does this beside a grown-up. Front pages can show things that are not for children: stop and close it.",
+   "values": {
+    "search for the word football on both": "search for the word football",
+    "search for a word with two meanings, such as bat or crane, on both": "search for a word with two meanings, such as bat or crane",
+    "open the same video site or news site on both and look only at the front page": "open the same video site or news site and look only at the front page",
+    "search for: places to eat near me, on both": "search for: places to eat near me"
+   }
+  },
+  "before-it-is-sent": {
+   "title": "Before it is sent",
+   "materials": "Paper slips instead of a phone.",
+   "setup": "Read the case aloud: \"{case}.\" Nothing is really sent.",
+   "say": "Ask, \"Would you send it, change it, ask somebody, or leave it?\" Then ask, \"Who is in it? Is it true? Would you be glad if everybody saw it? Could you take it back?\" One view: {view}.",
+   "watch": [
+    {
+     "see": "Thinks of the person in the picture.",
+     "means": "The learner may see sharing from the other side.",
+     "next": "Ask, \"How would you ask that person?\""
+    },
+    {
+     "see": "Says: only my friends will see it.",
+     "means": "Each friend has friends.",
+     "next": "Draw it: you, three friends, and three friends of each."
+    },
+    {
+     "see": "Would send it and erase it later.",
+     "means": "Erasing does not reach copies.",
+     "next": "Ask, \"Who might have saved it by then?\""
+    },
+    {
+     "see": "Has another answer with a good reason.",
+     "means": "There is more than one good way.",
+     "next": "Ask, \"What would make you change your mind?\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use made-up examples only: no real names, addresses, passwords or accounts. If a real message worries the learner, do not answer it and do not erase it. Show it to a grown-up or somebody trusted. Do not ask for real stories of being laughed at. If one comes, listen and get help from somebody trusted.",
+   "values": {
+    "do not send it on, do not copy it; tell a grown-up you trust right away; if the first one does not help, tell another; whoever tells is not in trouble, and the person in the picture needs help, not laughter": "do not send it on and do not copy it. Tell a grown-up you trust right away. If the first one does not help, tell another. Whoever tells is not in trouble, and the person in the picture needs help, not laughter"
+   }
+  },
+  "teach-one-habit": {
+   "title": "Teach one habit",
+   "materials": "A person who will be the pupil, or a toy, and a screen or a drawing of one.",
+   "setup": "The learner has two minutes to get ready. The habit: {habit}.",
+   "say": "Say, \"Teach me what to do, where to look and why it matters.\" The pupil acts like a beginner and asks, \"Why?\" Then the pupil does it alone while the learner keeps hands off.",
+   "watch": [
+    {
+     "see": "Shows it, says why, and lets the pupil do it.",
+     "means": "The learner may own the habit.",
+     "next": "Ask, \"When would it fail?\""
+    },
+    {
+     "see": "Says only: because it is dangerous.",
+     "means": "The learner knows the rule, not yet the reason.",
+     "next": "Ask, \"What could happen, step by step?\""
+    },
+    {
+     "see": "Does it for the pupil.",
+     "means": "Quick helpers often do.",
+     "next": "Say, \"Hands behind your back.\""
+    },
+    {
+     "see": "Has a pupil who finds a case where the habit does not help.",
+     "means": "That is a good moment.",
+     "next": "Ask, \"Which other habit would help there?\""
+    }
+   ],
+   "safety": "A child uses only a machine and an account that a grown-up has allowed. A grown-up decides about settings."
+  }
+ },
+ "lines": {
+  "scene.ad": "What is this? Tap one. Then tap the check mark.",
+  "scene.ad.why": "A paid post must say so. Look for a small word such as Sponsored or Ad.",
+  "scene.robot": "What should you do before you believe it? Tap one. Then tap the check mark.",
+  "scene.robot.why": "Programs can now make pictures that look real.",
+  "scene.million": "What does the number prove? Tap one. Then tap the check mark.",
+  "scene.million.why": "Pressing a button is not checking. Some of the presses may come from programs.",
+  "scene.friend": "What comes first? Tap one. Then tap the check mark.",
+  "scene.friend.why": "The picture shows your friend, so your friend has a say.",
+  "scene.torch": "What do you ask yourself? Tap one. Then tap the check mark.",
+  "scene.torch.why": "A flashlight needs no names and no place. Say no, or take another one.",
+  "scene.old": "What is the matter with it? Tap one. Then tap the check mark.",
+  "scene.old.why": "A true page can be out of date. Look for the day it was written.",
+  "scene.feed": "Why did that happen? Tap one. Then tap the check mark.",
+  "scene.feed.why": "The program shows more of what keeps you watching.",
+  "scene.gone": "Can you be sure that nobody has it? Tap one. Then tap the check mark.",
+  "scene.gone.why": "Others may have saved it or passed it on. That is why you think before you send.",
+  "scene.homework": "What is still your job? Tap one. Then tap the check mark.",
+  "scene.homework.why": "Such programs can say false things in a sure voice.",
+  "scene.copy": "What is missing? Tap one. Then tap the check mark.",
+  "scene.copy.why": "Others should be able to look it up, and the maker deserves the credit.",
+  "tells": "Could a stranger use this to find you or get into your things? Tap one. Then tap the check mark.",
+  "tells.yes": "It tells who you are, where you are, or how to get in.",
+  "tells.no": "Very many people could say the same, so it points to nobody.",
+  "tells.way": "With it somebody could get into your things and pretend to be you.",
+  "tells.empty": "It tells everybody that your home stands empty."
+ }
+}

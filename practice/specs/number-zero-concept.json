@@ -1,0 +1,328 @@
+{
+ "topic": "number-zero-concept",
+ "understand": {
+  "place": "zero has a place in the count: just before one",
+  "answer": "zero is a real answer to how many, in the same way as two or five",
+  "sign": "0 is the sign for it",
+  "smallest": "of the numbers used to count things, zero is the smallest"
+ },
+ "can": {
+  "back": {
+   "claim": "produce",
+   "does": "counts back past one to zero"
+  },
+  "answer": {
+   "claim": "recognize",
+   "does": "gives zero as the answer when counting real things"
+  },
+  "score": {
+   "claim": "transfer",
+   "does": "uses zero as a score and compares it"
+  },
+  "sign": {
+   "claim": "recognize",
+   "does": "puts the numeral 0 with the empty tub"
+  },
+  "hop": {
+   "claim": "explain",
+   "does": "works out where hops back land, also on zero"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "all-the-way-down",
+   "can": "back",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "n": [
+      "three",
+      "four",
+      "five"
+     ],
+     "how": [
+      "holding up one finger fewer each time, down to a closed fist",
+      "crouching a little lower each time, down to the floor"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "say: we count back from {n}, {how}",
+   "ask": "child counts back aloud | at one, adult waits | ask: what comes after one, when we count back? | answer: zero | then jump up",
+   "watch": [
+    {
+     "see": "says zero after one",
+     "means": "may have zero in the count",
+     "next": "ask: which number comes just before one when we count up?"
+    },
+    {
+     "see": "says nothing, or none",
+     "means": "right idea | may not know that this amount has a number word",
+     "next": "say: yes, none, and the number for none is zero; count back again with zero at the end"
+    },
+    {
+     "see": "stops at one",
+     "means": "may think one is where numbers end",
+     "next": "hold up one finger, fold it down: how many now?"
+    },
+    {
+     "see": "says go or blast off after one",
+     "means": "knows the rocket game | zero may be new there",
+     "next": "say both: zero, then blast off"
+    },
+    {
+     "see": "loses the way counting back",
+     "means": "counting back is hard | may not be about zero",
+     "next": "count back from two only: two, one, zero"
+    }
+   ],
+   "safety": "clear floor space"
+  },
+  {
+   "id": "count-the-pockets",
+   "can": "answer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "pockets",
+      "none": "a sock",
+      "some": "pants or a jacket with pockets"
+     },
+     {
+      "what": "buttons",
+      "none": "a sock",
+      "some": "a shirt with buttons"
+     },
+     {
+      "what": "wheels",
+      "none": "a spoon",
+      "some": "a toy car"
+     }
+    ]
+   },
+   "materials": "{none} | {some}",
+   "setup": "both on the floor | child may touch and turn them | adult has checked: no {what} on one of them",
+   "ask": "ask of the one with {what}: how many {what}? | then of {none}: how many {what}? | then: which has the smaller number? | answer: zero {what} on {none}; that is the smaller number",
+   "watch": [
+    {
+     "see": "says zero, picks it as the smaller number",
+     "means": "may treat zero as an amount",
+     "next": "think of something else at home with zero {what}"
+    },
+    {
+     "see": "says none, or it does not have any",
+     "means": "right idea",
+     "next": "say it back: yes, zero {what}"
+    },
+    {
+     "see": "says that is a silly question",
+     "means": "may think how many needs something to count",
+     "next": "agree it is funny; zero is still the answer"
+    },
+    {
+     "see": "says one",
+     "means": "may count the thing itself",
+     "next": "show the {what} on the other one: how many of those here?"
+    }
+   ],
+   "safety": "small loose parts: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "missed-them-all",
+   "can": "score",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "target": [
+      "a laundry basket",
+      "an open box",
+      "a circle of string on the floor"
+     ],
+     "n": [
+      2,
+      3
+     ]
+    }
+   },
+   "materials": "{n} pairs of rolled-up socks | {target} | paper and pencil",
+   "setup": "child stands close, adult stands far away",
+   "ask": "each throws {n} at {target} | adult goes first, and misses all of them on purpose | child is scorekeeper | ask: what is my score? how will you write it? | after child's turn: whose score is smaller? | answer: adult's score is zero; if child also gets none in, the scores are the same | any mark that means zero is fine; 0 is the usual one",
+   "watch": [
+    {
+     "see": "says zero and marks it in some way",
+     "means": "may see zero as a score like any other",
+     "next": "ask: if I get one in next time, what is my score then?"
+    },
+    {
+     "see": "leaves it empty, or says you have no score",
+     "means": "may think nothing needs no number | it was a real turn",
+     "next": "ask how others will know that I had a turn"
+    },
+    {
+     "see": "gives a point for trying",
+     "means": "being kind | fine",
+     "next": "keep two scores: tries, and socks that went in"
+    },
+    {
+     "see": "writes the letter O or a circle",
+     "means": "0 and O look much the same | right here",
+     "next": "say: with numbers we call it zero"
+    }
+   ],
+   "safety": "soft things only | away from anything breakable | string: pick it up after, never round a neck | pencils: not for a child who mouths things"
+  },
+  {
+   "id": "signs-for-tubs",
+   "can": "sign",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "socks",
+      "large blocks",
+      "spoons"
+     ]
+    },
+    "rows": [
+     {
+      "a": 1,
+      "b": 3
+     },
+     {
+      "a": 2,
+      "b": 4
+     },
+     {
+      "a": 1,
+      "b": 5
+     }
+    ]
+   },
+   "materials": "3 tubs or bowls | 8 {thing} | paper cards: 0, {a}, {b} | one spare card marked 1, kept out of sight until the last question",
+   "setup": "number of {thing} in the tubs: none, {a}, {b} | tubs and cards in mixed order",
+   "ask": "ask child to put the right card by each tub | then point to the empty one: what does its card say? | then: adult puts one in the empty tub, puts the spare 1 down beside the 0 card: which card is right for it now? | answer: 0 by the empty tub; after that, 1",
+   "watch": [
+    {
+     "see": "puts 0 by the empty tub and reads it as zero",
+     "means": "may link sign, word and amount",
+     "next": "child makes a new tub for the 0 card"
+    },
+    {
+     "see": "matches the others, 0 is left over",
+     "means": "may have found it by what was left",
+     "next": "cards {a} and 0 only: ask for the 0 tub first"
+    },
+    {
+     "see": "calls it O, or a circle",
+     "means": "same shape as the letter | the name depends on where it stands",
+     "next": "say: on number cards it is zero"
+    },
+    {
+     "see": "mixes up {a} and {b}",
+     "means": "those numerals may be new",
+     "next": "practice those first, then bring 0 back"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "hop-back",
+   "can": "hop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "your child hops",
+      "a toy hops, moved by your child"
+     ]
+    },
+    "rows": [
+     {
+      "s": 3,
+      "h": 3,
+      "e": 0
+     },
+     {
+      "s": 2,
+      "h": 2,
+      "e": 0
+     },
+     {
+      "s": 2,
+      "h": 1,
+      "e": 1
+     },
+     {
+      "s": 4,
+      "h": 4,
+      "e": 0
+     },
+     {
+      "s": 3,
+      "h": 2,
+      "e": 1
+     },
+     {
+      "s": 1,
+      "h": 1,
+      "e": 0
+     }
+    ]
+   },
+   "materials": "5 paper cards: 0, 1, 2, 3, 4",
+   "setup": "cards 1 to 4 in a row on the floor, in order | ask where 0 should go: before the 1 | then {who}, starting on {s}, turned to face the 0 end",
+   "ask": "say: {h} toward zero, one card each time. Which number will you land on? | guess first, then hop | answer: {e}",
+   "watch": [
+    {
+     "see": "says {e} before hopping",
+     "means": "may see the row in the mind, zero included",
+     "next": "start on another card: how many hops to 0?"
+    },
+    {
+     "see": "counts the card stood on as the first hop",
+     "means": "common slip | lands one too high",
+     "next": "say: the first hop is when the feet move"
+    },
+    {
+     "see": "puts 0 after 4, or leaves it out",
+     "means": "zero may have no place in the row yet",
+     "next": "count back together: two, one, and then?"
+    },
+    {
+     "see": "hops, then reads the card",
+     "means": "finds out by doing",
+     "next": "start on another card, cover the numbers with socks, guess again"
+    }
+   ],
+   "safety": "tape cards down so they do not slip | clear floor space | face the way of the hops, no hopping backward | steps are as good as hops"
+  }
+ ],
+ "left_out": {
+  "the words none and zero, giving zero things, cups in order, plates on the screen": "understanding-zero",
+  "zero in 10 and 20": "place value topics",
+  "adding zero, numbers below zero": "later topics"
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "title": "Elements and principles of art",
+ "intro": "Your child is learning that elements are what a picture is made of, and principles are ways to put it together. A principle always works on elements: contrast needs two tones, sizes or colors. This lesson names seven of each, but other books and museums count a little differently, so the lists are tools and not laws. Artists may break a principle on purpose.",
+ "errors": {
+  "takes-an-element-for-a-principle": {
+   "means": "Both lists are often learned at once, so your child may mix them.",
+   "next": "Ask, \"Can you put a finger on it, or is it about how things stand to each other?\""
+  },
+  "takes-a-principle-for-an-element": {
+   "means": "You see the result in the picture, so it may seem to be a part.",
+   "next": "Ask, \"Is it there with only one piece on the page, or do you need several?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two names that belong together.",
+   "next": "Say both names and what is different about them. Then play again."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or may have tapped too fast.",
+   "next": "Read the clue again and look the word up in the lesson together."
+  }
+ },
+ "tasks": {
+  "made-of-or-put-together": {
+   "title": "Made of or put together?",
+   "about": "This checks whether your child can tell what a picture is made of from how it is put together."
+  },
+  "find-the-word": {
+   "title": "Find the word",
+   "about": "This checks whether your child can name the element or principle from what it does."
+  },
+  "same-pieces-new-rule": {
+   "title": "Same pieces, new rule",
+   "materials": "Nine paper pieces (three big, three middle and three small, some dark and some light) and a sheet as a background.",
+   "setup": "The pieces stay the same the whole time, and nothing may be added.",
+   "say": "\"Lay them for {p1}.\" Take a photo or remember it. \"Now use the same pieces for {p2}.\" Show the two to somebody, read both rules aloud and ask, \"Which is which?\" Ask your child, \"What did you change, if the pieces are the same?\" Say, \"The pieces are the elements. The way they lie is the principle.\"",
+   "watch": [
+    {
+     "see": "Lays them so the other person can match rule and layout.",
+     "means": "The arrangement shows the idea.",
+     "next": "Let the other person choose the next rule."
+    },
+    {
+     "see": "Asks for more pieces.",
+     "means": "Your child is thinking of what, not yet of how.",
+     "next": "Say, \"The job is to use only the places.\""
+    },
+    {
+     "see": "Makes layouts that the viewer mixes up.",
+     "means": "One layout can hold several principles at once, and that is true of most pictures.",
+     "next": "Ask, \"Which one is strongest here?\" Push it further."
+    },
+    {
+     "see": "Folds or tears a piece.",
+     "means": "Your child found a new way to change it.",
+     "next": "Allow it as a second round and ask, \"What is different now, the element or the principle?\""
+    }
+   ],
+   "safety": "Small pieces are a choking risk for a child under 3 or one who mouths things. Use blunt scissors, sitting down.",
+   "values": {
+    "balance: both sides seem equally heavy": "balance, so that both sides seem equally heavy",
+    "emphasis: one piece is seen before all the others": "emphasis, so that one piece is seen before all the others",
+    "pattern: the pieces come back in a regular way": "pattern, so that the pieces come back in a regular way",
+    "movement: an eye wanders from one corner to another": "movement, so that an eye wanders from one corner to another",
+    "unity: all pieces look like one family or one thing": "unity, so that all pieces look like one family or one thing",
+    "contrast: as different as can be, side by side": "contrast, with pieces as different as can be, side by side"
+   }
+  },
+  "who-does-the-job": {
+   "title": "Who does the job?",
+   "materials": "The thing to look at: {thing}.",
+   "setup": "Look at it for as long as three slow breaths, then turn away or close your eyes.",
+   "say": "Ask, \"What do you still remember?\" Then look again and finish this sentence together: \"The ... makes the ...\" Give one example of your own first, such as \"The thick line makes the name stand out.\" Make three sentences, each with another element: line, shape, color, light and dark, texture or space. Then ask, \"What would you change to make something else stand out?\"",
+   "watch": [
+    {
+     "see": "Joins an element to what it does.",
+     "means": "Your child sees how the picture works.",
+     "next": "Ask, \"What if that color were gray?\""
+    },
+    {
+     "see": "Only names things, such as red or a circle.",
+     "means": "Your child has the first half.",
+     "next": "Ask, \"And what does the red do there?\""
+    },
+    {
+     "see": "Says, \"I like it.\"",
+     "means": "It is a start.",
+     "next": "Ask, \"Which part do you like, and what is it made of?\""
+    },
+    {
+     "see": "Uses other words than the lists.",
+     "means": "What counts is the idea.",
+     "next": "Say the book word once, and go on."
+    }
+   ],
+   "safety": "To look at a sign on a street, stay on the sidewalk with a grown-up."
+  },
+  "break-it-on-purpose": {
+   "title": "Break it on purpose",
+   "materials": "Paper, and anything to draw, paint or glue with.",
+   "setup": "Talk for a moment about what {rule} means.",
+   "say": "\"Rules can be broken, if you know which one. Make a picture that breaks {rule}: {how}. What it shows is up to you.\" Then show it to somebody and ask only, \"How does it seem to you?\" Ask your child, \"When would that be just the right thing?\" It might be a storm, a joke, a bad dream or a hiding place.",
+   "watch": [
+    {
+     "see": "Breaks one thing and keeps the rest.",
+     "means": "Your child is doing it on purpose.",
+     "next": "Ask, \"How little change is enough?\""
+    },
+    {
+     "see": "Makes everything wild.",
+     "means": "It is hard to see which rule it was.",
+     "next": "Ask, \"Which one thing would you put back in order?\""
+    },
+    {
+     "see": "Breaks it so that the viewer does not notice.",
+     "means": "The eye is forgiving.",
+     "next": "Push it further."
+    },
+    {
+     "see": "Does not like to do it wrong.",
+     "means": "It is not wrong, it is a choice.",
+     "next": "Do one together, then one that is as calm as can be."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Use washable, child-safe paint, not for eating. Wash hands after and wipe up spills."
+  }
+ },
+ "lines": {
+  "made-or-arranged": "Is it what a picture is made of, or how it is put together? Tap one. Then tap the check mark.",
+  "made-or-arranged.el": "It is an element: a part or quality you can point to.",
+  "made-or-arranged.pr": "It is a principle: it tells how the parts stand to each other.",
+  "which-word": "Which word is it? Tap one. Then tap the check mark.",
+  "which-word.flip": "What does this word mean? Tap one. Then tap the check mark.",
+  "which-word.why": "Elements are the parts: line, shape, form, color, value, texture, space. Principles are the ways of arranging: balance, contrast, emphasis, movement, pattern, rhythm, unity.",
+  "which-word.line": "A line is a mark on the page. Movement is the way your eye goes.",
+  "which-word.solid": "Shape is flat. Form is solid.",
+  "which-word.light": "Color is red, blue and so on. Value is only how light or dark.",
+  "which-word.surface": "Texture is how a surface feels or seems to feel. Pattern is a piece that repeats.",
+  "which-word.room": "Space is the room around and between things, not the things.",
+  "which-word.whole": "Balance is about weight on the two sides. Unity is about belonging together.",
+  "which-word.differ": "Contrast is a strong difference. Emphasis is one part seen before the rest."
+ }
+}

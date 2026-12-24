@@ -1,0 +1,375 @@
+{
+ "topic": "biomimicry-nature-inspired-design",
+ "understand": {
+  "what": "biomimicry = find out how a part of a plant or animal works, then use the idea to solve a problem people have",
+  "part": "people copy the part that does the job, or the way it works; not the color or the whole animal",
+  "own": "the part helps the plant or animal itself; it is not there for us",
+  "burr": "George de Mestral, a Swiss engineer, looked through a microscope at burrs from a walk with his dog in the 1940s; they had tiny hooks; he made a strip with hooks and a strip with loops, and it took years",
+  "bird": "Eiji Nakatsu, an engineer in Japan who liked to watch birds, and his team tried many nose shapes for a fast train; one like a kingfisher's beak did best; the train ran from 1997 and made less noise at tunnels",
+  "owl": "the same team made the arm on the train's roof quieter with an idea from the comb-like edge of an owl's wing feathers",
+  "lotus": "Wilhelm Barthlott and Christoph Neinhuis, plant scientists in Germany, showed that tiny waxy bumps keep lotus leaves clean; a paint for outside walls followed in 1999",
+  "gecko": "Mark Cutkosky's team at Stanford made pads with tiny rubbery wedges, after the tiny hairs on a gecko's toes; with two of them a man climbed a glass wall",
+  "test": "looking like nature does not make it work: in a lab test the fabric of one swimsuit sold as being like shark skin did not make a moving model faster; the suit may help in other ways; so try things out"
+ },
+ "can": {
+  "hook": {
+   "claim": "explain",
+   "does": "finds how hooks and loops hold, and what they need to hold on to"
+  },
+  "clean": {
+   "claim": "explain",
+   "does": "tells what a waxy leaf does with a drop and a bit of dirt"
+  },
+  "shape": {
+   "claim": "explain",
+   "does": "compares two shapes going into water and links it with a diving bird"
+  },
+  "part": {
+   "claim": "explain",
+   "does": "picks the part that does the job, not the color or the look"
+  },
+  "solve": {
+   "claim": "transfer",
+   "does": "takes an idea from a living thing for a new problem, and tries it"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "what-do-the-hooks-hold",
+   "can": "hook",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "stuff": "an old terry towel",
+      "result": "it holds, because a towel is full of little loops"
+     },
+     {
+      "stuff": "a smooth plastic lid",
+      "result": "it does not hold, because there is nothing for a hook to catch"
+     },
+     {
+      "stuff": "a fluffy wool or fleece sock",
+      "result": "it mostly holds, because hooks catch in the fuzzy threads"
+     },
+     {
+      "stuff": "a sheet of paper",
+      "result": "it hardly holds, because paper has no loops"
+     }
+    ]
+   },
+   "materials": "a shoe, bag or jacket with a hook-and-loop strap | {stuff} | a magnifying glass if you have one | a photo of a burr, from a book or found by you beforehand",
+   "setup": "open the strap a few times and listen | touch both sides: one is scratchy, one is soft",
+   "ask": "ask: how do the two sides hold on to each other? look very closely | then: here is {stuff}; will the scratchy side hold on to it? say your bet, then press and pull gently | ask: why? | usual result: {result} | tell: seeds of a plant called burdock ride in a burr with tiny hooks; a man found burrs on his dog, looked at them very closely, and had the idea for this strap",
+   "watch": [
+    {
+     "see": "says the hooks catch in the loops or threads",
+     "means": "may see how the part works",
+     "next": "ask: what else in this room would it hold on to? try"
+    },
+    {
+     "see": "says it is glue, or sticky",
+     "means": "it does feel like that",
+     "next": "touch it with a dry finger: does anything come off on you?"
+    },
+    {
+     "see": "bets wrong, then sees what happens",
+     "means": "that is what a test is for",
+     "next": "ask: what is different about this stuff?"
+    },
+    {
+     "see": "wants to open and close it over and over",
+     "means": "likes the noise and the feel",
+     "next": "fine; ask: which bit makes the noise?"
+    },
+    {
+     "see": "cannot see the hooks",
+     "means": "they are small",
+     "next": "bend the strap over your finger and look along the edge in good light"
+    }
+   ],
+   "safety": "old cloth only, hooks can pull threads | a light touch of the scratchy side with a fingertip is fine; do not rub it on skin; keep it off hair and faces | real burrs: look, do not touch; tiny bristles can hurt eyes and skin | magnifying glass: never toward the sun, and put it away after"
+  },
+  {
+   "id": "the-leaf-that-cleans-itself",
+   "can": "clean",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "leaf": "an outer leaf of a cabbage, not rubbed",
+      "other": "a paper towel",
+      "res": "the paper towel soaks it up and stays dirty"
+     },
+     {
+      "leaf": "a leaf of kale, not washed",
+      "other": "a paper towel",
+      "res": "the paper towel soaks it up and stays dirty"
+     },
+     {
+      "leaf": "an outer leaf of a cabbage, not rubbed",
+      "other": "a piece of cotton cloth",
+      "res": "the cloth gets wet and stays dirty"
+     }
+    ]
+   },
+   "materials": "{leaf} | {other} | a pinch of dry soil from a bag of potting soil or a flowerpot | a little water in a plastic cup | a spoon | a tray",
+   "setup": "you try the leaf first: a drop should sit on it like a bead; if not, take another leaf; washing and rubbing take the wax off | lay both on the tray | sprinkle a few crumbs of soil on each",
+   "ask": "say: both got dirty; can one drop of water clean them? | ask: what will the drop do here? and here? point to your bet | child lets a drop or two fall beside the crumbs, then tips it so that the drop rolls over them | ask: where did the dirt go? | usual result: on the waxy leaf the drop rolls off and takes some crumbs along; {res} | say: a lotus leaf does this very well; people made a paint for house walls that way, so that rain washes dirt off",
+   "watch": [
+    {
+     "see": "says the drop picked up the dirt",
+     "means": "may see what the waxy leaf does",
+     "next": "ask: what in our home should be able to do that?"
+    },
+    {
+     "see": "says the leaf is wet, or dry",
+     "means": "good looking",
+     "next": "touch it: is it wet where the drop has been?"
+    },
+    {
+     "see": "the drop does not take the crumbs",
+     "means": "crumbs too big, or wax rubbed off",
+     "next": "fewer and finer crumbs, another spot; say: it did not work, let us find out why"
+    },
+    {
+     "see": "pours a lot",
+     "means": "likes water",
+     "next": "one spoon at a time; then let child pour outside or over the sink"
+    }
+   ],
+   "safety": "soil: not from beside old painted walls or busy roads, nor where cats and dogs go | nothing in the mouth; do not eat the leaf after | wash hands after | wipe up drips, empty the cup"
+  },
+  {
+   "id": "dive-like-a-bird",
+   "can": "shape",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "water": [
+      "the bath, at bath time",
+      "a wide plastic tub of lukewarm water, on a towel on the floor"
+     ],
+     "third": [
+      "try a fist",
+      "try fingers spread wide",
+      "let your child make up a hand shape"
+     ]
+    }
+   },
+   "materials": "{water}",
+   "setup": "any sleeves up | wait until the water is calm | hold your hands a small way above it",
+   "ask": "ask: which makes the bigger splash: a flat hand coming down, or fingertips first, like a beak? say your bet | try one, wait for calm water, then the other, from the same height | then {third} | usual result: a flat hand makes a big splash, fingertips first only a small one; the other shape is yours to find out | say: a kingfisher dives for fish with its long pointed beak first; people who built a fast train in Japan tried many noses, and one like that beak was best: less noise at the tunnels",
+   "watch": [
+    {
+     "see": "says the pointed one slips in",
+     "means": "may link the shape with what the water does",
+     "next": "ask: what else has a pointed front? why might that be?"
+    },
+    {
+     "see": "sees no difference",
+     "means": "one hand may have come down harder",
+     "next": "do it again, both slowly; then you do it and child watches"
+    },
+    {
+     "see": "only wants to splash",
+     "means": "splashing is a try-out as well",
+     "next": "three big ones; then: can you make the smallest splash there is?"
+    },
+    {
+     "see": "says a train does not go into water",
+     "means": "quite right",
+     "next": "say: it pushes into air, and in a tunnel the air cannot get out of the way easily"
+    }
+   ],
+   "safety": "stay within arm's reach the whole time | lukewarm, not hot | no splashing into faces | wipe up wet floors | empty the water at once after | hands only, nobody dives"
+  },
+  {
+   "id": "toy-copies-the-wrong-bit",
+   "can": "part",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "animal": "a burr",
+      "knows": "a burr is a prickly ball with seeds in it, and it sticks to fur",
+      "wish": "a strap that closes a shoe",
+      "wrong": "I will paint the strap brown and make it round.",
+      "part": "the tiny hooks",
+      "own": "to ride on an animal, so that the seeds get to a new place",
+      "truth": "George de Mestral, an engineer from Switzerland, copied the hooks and made a strap that closes and opens",
+      "also": "the prickles"
+     },
+     {
+      "animal": "a kingfisher",
+      "knows": "a kingfisher dives into water to catch fish, with hardly a splash",
+      "wish": "a fast train that does not boom at tunnels",
+      "wrong": "I will paint the train blue and orange.",
+      "part": "the shape of the long, pointed beak",
+      "own": "to slip into the water and catch a fish",
+      "truth": "Eiji Nakatsu and his team in Japan tried many shapes; a nose much like that beak was best",
+      "also": "the beak"
+     },
+     {
+      "animal": "a gecko",
+      "knows": "a gecko is a small lizard that can run up a smooth wall",
+      "wish": "gloves for climbing up glass",
+      "wrong": "I will sew a long tail on the gloves.",
+      "part": "the pads under its toes, with hairs so tiny that you cannot see them",
+      "own": "to climb without falling",
+      "truth": "a team at Stanford University made hand pads with tiny rubbery ridges, and a man climbed a glass wall with them",
+      "also": "its feet or toes"
+     },
+     {
+      "animal": "a lotus leaf",
+      "knows": "a lotus grows in muddy water, and its leaves stay clean",
+      "wish": "a wall that the rain can wash clean",
+      "wrong": "I will paint the wall green.",
+      "part": "the tiny waxy bumps on top of the leaf",
+      "own": "to stay clean when it rains",
+      "truth": "plant scientists in Germany found out how it works, and a paint for outside walls was made with that idea",
+      "also": "the top of the leaf, or: water runs off it"
+     },
+     {
+      "animal": "an owl",
+      "knows": "many owls fly so quietly that a mouse may not hear them coming",
+      "wish": "a quieter arm for the roof of a train, the arm that gets the electricity",
+      "wrong": "I will stick two big round eyes on it.",
+      "part": "the edge of the wing feathers, which is like a comb",
+      "own": "to fly quietly and catch food",
+      "truth": "the same people in Japan who built the train with the beak nose used it, and the arm got quieter",
+      "also": "its wings or feathers"
+     }
+    ]
+   },
+   "materials": "a toy as the inventor | a photo of {animal}, from a library book or found by you beforehand",
+   "setup": "look at the photo together first | tell: {knows}",
+   "ask": "say: Toy wants to make {wish}, and wants to copy {animal} | Toy says: I know! {wrong} Done! | ask: will that work? what should Toy copy? show me in the photo, or tell me | answer: {part} | just as right: {also} | then: and what is that good for, for {animal}? | answer: {own} | then tell what people really did: {truth}",
+   "watch": [
+    {
+     "see": "names the part or what it does",
+     "means": "may know that the way it works is copied, not the look",
+     "next": "child is the inventor, and you ask: which bit do you need?"
+    },
+    {
+     "see": "agrees with Toy",
+     "means": "the look is what one sees first",
+     "next": "ask: does that bit do the job? what does?"
+    },
+    {
+     "see": "wants to copy all of it",
+     "means": "a likely first idea",
+     "next": "ask: do we need every bit? which bit does this job?"
+    },
+    {
+     "see": "says it is there so that people can copy it",
+     "means": "it looks that way once we use it",
+     "next": "ask: who used it first? what for?"
+    },
+    {
+     "see": "does not know",
+     "means": "the animal or plant may be new, or the part hard to see",
+     "next": "tell the answer as a story; ask again another day"
+    }
+   ],
+   "safety": "a story, not to be tried: no climbing on windows, sills, walls or furniture | burr: photo only, do not touch a real one"
+  },
+  {
+   "id": "who-could-help-toy",
+   "can": "solve",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "trouble": "it rains, and Toy gets wet",
+      "who": "a duck, whose oily feathers let water run off; a waxy leaf",
+      "things": "wax paper or foil, paper, tape",
+      "test": "drip a spoon of water on it: is Toy still dry?"
+     },
+     {
+      "trouble": "Toy wants to take a paper flower along on its back, with both hands free",
+      "who": "a burr, which hooks on; a baby opossum, which holds on to its mother's fur",
+      "things": "tape, a clothespin, a strip of cloth, a paper flower",
+      "test": "make Toy run and jump: is the flower still there?"
+     },
+     {
+      "trouble": "Toy wants to sleep out in the cold",
+      "who": "a sheep with its thick wool; a bird that fluffs up its feathers",
+      "things": "socks, a towel, crumpled paper",
+      "test": "put your hand in where Toy lies: does it get warm after a while?"
+     },
+     {
+      "trouble": "Toy wants to come down slowly from high up, and it drops like a stone",
+      "who": "a dandelion seed with its fluffy top; a maple seed that spins",
+      "things": "tissue paper, a paper napkin, tape",
+      "test": "let it go from as high as your child can reach standing on the floor: slower than before?"
+     }
+    ]
+   },
+   "materials": "a small, light, washable toy, too big to swallow | things to build with: {things}",
+   "setup": "act out: {trouble}",
+   "ask": "ask: which animal or plant has that worked out? | wait | ideas if stuck: {who} | then: how does it do that? | then: could we make something for Toy that works in that way? child chooses from the things and builds | try it out: {test} | ask: what would you change?",
+   "watch": [
+    {
+     "see": "names a living thing and what helps it",
+     "means": "may be carrying an idea from nature over to a new problem",
+     "next": "ask: is there another animal that does it in a different way?"
+    },
+    {
+     "see": "builds something good with no animal in mind",
+     "means": "solves the problem",
+     "next": "say: that works! does anything alive do it like that?"
+    },
+    {
+     "see": "makes Toy look like the animal or plant",
+     "means": "starts from the look",
+     "next": "ask: which bit does the job? let us try only that"
+    },
+    {
+     "see": "it does not work the first time",
+     "means": "so it goes for inventors too",
+     "next": "change one thing and test again"
+    },
+    {
+     "see": "wants to play with the toy",
+     "means": "fine",
+     "next": "play along; the trouble may come up again"
+    }
+   ],
+   "safety": "string, tape and cloth not round a neck or over a face | no plastic bags | adult cuts, and works the clothespin | small bits: choking risk under 3 or if child mouths things | a spoon of water at a time, over a tray; wipe up"
+  }
+ ],
+ "left_out": {
+  "a drop on feathers, fur or skin, and what a covering is good for": "animal-coverings has it",
+  "webbed hands in water": "how-animals-move has it",
+  "a building in Zimbabwe cooled like a termite mound, a swimsuit like shark skin": "often told; the first was not checked, and tests of one such suit did not find that its surface helps",
+  "a bird feather found outdoors": "US law does not let people keep feathers of most wild birds, and they can carry germs",
+  "a real burr in the hand": "fine bristles can get into eyes and skin",
+  "any screen task": "no pictures of beaks, burrs or geckos yet, and matching an invention to an animal can be learned by heart"
+ }
+}

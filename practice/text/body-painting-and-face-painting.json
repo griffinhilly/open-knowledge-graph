@@ -1,0 +1,157 @@
+{
+ "title": "Face and body painting",
+ "intro": "Your child is learning that only paint made for faces or bodies stays on skin, and a grown-up reads the label. Anyone may say no, or stop, at any time. A few marks can suggest an animal or a character, and a picture on a body moves when the body moves.",
+ "errors": {},
+ "tasks": {
+  "water-picture": {
+   "title": "Painting with water",
+   "materials": "You need a clean, soft brush never used for art paint, and a cup with a little plain water.",
+   "setup": "Roll up a sleeve or trouser leg if it is in the way. Keep a dry towel near.",
+   "say": "\"You can paint with just water. What goes on {place}?\" Your child paints on their own skin. Then: \"Look at it shine. Watch what happens.\"",
+   "watch": [
+    {
+     "see": "Paints slowly and watches the wet line.",
+     "means": "Your child is looking and feeling at once.",
+     "next": "Ask, \"What does the brush feel like there?\""
+    },
+    {
+     "see": "Says it has gone.",
+     "means": "The water dried.",
+     "next": "Ask, \"Where shall the next one go?\""
+    },
+    {
+     "see": "Says it tickles, or stops.",
+     "means": "Skin feels a brush strongly.",
+     "next": "Try a fingertip dipped in water, or stop."
+    },
+    {
+     "see": "Wants to paint you.",
+     "means": "A good moment for asking first.",
+     "next": "Say, \"Ask me where.\""
+    }
+   ],
+   "safety": "Use a plastic cup with a little lukewarm or cool water, never hot. Stay beside your child, empty the cup at once after and wipe wet floors. Sit down to use the brush. Keep it out of the mouth and away from the eyes. Leave out any place with cuts, a rash or sore skin."
+  },
+  "ask-me-first": {
+   "title": "Ask me first",
+   "materials": "You need a clean, soft brush never used for art paint, and a cup with a little plain water.",
+   "setup": "Bare your arm to the elbow. Your child asks to paint you first. Then you swap.",
+   "say": "\"You can paint on me with water. Ask me first.\" When your child asks, say: \"{answer}.\" Then swap. You ask, your child answers, and you do just what the answer says. A no needs no reason.",
+   "watch": [
+    {
+     "see": "Asks, hears the answer and goes by it.",
+     "means": "Asking and listening went together.",
+     "next": "Ask back, and let your child say yes or no."
+    },
+    {
+     "see": "Starts painting without asking.",
+     "means": "The brush was too tempting.",
+     "next": "Move your arm back kindly and say, \"Ask me first.\""
+    },
+    {
+     "see": "Goes on after your no, or past your limit.",
+     "means": "Stopping is hard in the middle of fun.",
+     "next": "Say, \"I said no more.\" Put the brush down together."
+    },
+    {
+     "see": "Says no when you ask.",
+     "means": "A clear answer.",
+     "next": "Say, \"Okay.\" Do not ask again today."
+    }
+   ],
+   "safety": "Paint hands, arms and knees only. Use a plastic cup with a little lukewarm or cool water, never hot. Stay beside your child, empty the cup at once after and wipe wet floors. Sit down to use the brush. Keep it out of the mouth and away from the eyes. Leave out any place with cuts, a rash or sore skin. Never paint a child who has said no, even in play.",
+   "values": {
+    "yes, on my hand, but not on my arm": "Yes, on my hand, but not on my arm",
+    "no, thank you, not today": "No, thank you, not today",
+    "yes, just one line, then stop": "Yes, just one line, then stop"
+   }
+  },
+  "where-may-this-go": {
+   "title": "Where may it go",
+   "materials": "You need {thing}, closed.",
+   "setup": "Hold it up. The lid stays on.",
+   "say": "\"Where may this go: on paper, or on a face? How could we find out?\" For you, the answer: {answer}. Read the label aloud and ask, \"What does it say it is for?\" Always end with, \"Ask a grown-up before anything goes on a face.\"",
+   "watch": [
+    {
+     "see": "Says to ask, or to look at the label.",
+     "means": "Your child may know that you cannot tell by looking.",
+     "next": "Ask, \"What would you do if a friend held it out to you?\""
+    },
+    {
+     "see": "Picks the right place but gives no reason.",
+     "means": "It may be a lucky guess, as there are only two.",
+     "next": "Read the label together, then try another thing."
+    },
+    {
+     "see": "Says it can go on a face because it washes off.",
+     "means": "Washing off paper or clothes is not the same as being made for skin.",
+     "next": "Point to the label and ask, \"Does it say face?\""
+    },
+    {
+     "see": "Says paint may go on hands.",
+     "means": "True for finger paint while painting. It is washed off after.",
+     "next": "Ask, \"And on a face?\""
+    }
+   ],
+   "safety": "Your child does not open it. No art paint, marker or craft glitter goes on a face."
+  },
+  "three-marks": {
+   "title": "Three marks",
+   "materials": "You need paper with a big empty face shape drawn on it, and crayons.",
+   "setup": "A mirror helps, but you do not need one.",
+   "say": "\"This face wants to be {who}. You get three marks. What will you draw?\" Wait. Then: \"How does {who} move? Show me with your face or body.\"",
+   "watch": [
+    {
+     "see": "Chooses marks and tells what they are.",
+     "means": "Your child may be thinking about what stands out.",
+     "next": "Ask, \"Which one mark would you keep?\""
+    },
+    {
+     "see": "Uses many more than three.",
+     "means": "The drawing has taken over.",
+     "next": "That is fine. Ask, \"Which marks matter most?\""
+    },
+    {
+     "see": "Cannot think of a mark.",
+     "means": "Your child may need the thing in mind first.",
+     "next": "Act it together, then ask, \"How could you tell it was {who}?\""
+    },
+    {
+     "see": "Wants it on their own face at once.",
+     "means": "Drawing on paper is not the same thing.",
+     "next": "Plan it on paper today. Paint another day with paint made for skin, and not on a face under 3."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "picture-that-moves": {
+   "title": "A picture that moves",
+   "materials": "You need face or body paint whose label says it is for skin, a soft, clean brush, a wet cloth and mild soap.",
+   "setup": "A few days before, put a dab on your child's arm and look at it for a couple of days. Any redness, itch or swelling means do not use it. On the day, first ask your child whether and where. Then paint {design}, small and quick, or let your child paint it. Let it dry fully before moving.",
+   "say": "\"What will happen to it if you {move}?\" Try it. \"What did it do?\" For you: {happens}.",
+   "watch": [
+    {
+     "see": "Guesses, moves and tells what changed.",
+     "means": "Your child may see that skin folds and stretches.",
+     "next": "Ask, \"Where could we put one that does not move much?\""
+    },
+    {
+     "see": "Moves at once without guessing.",
+     "means": "Trying is a good way to find out.",
+     "next": "Ask, \"Can you make it do that again, slowly?\""
+    },
+    {
+     "see": "Pulls the hand away or wants it off.",
+     "means": "Your child has had enough, and that is an answer.",
+     "next": "Stop, and wash it off gently together."
+    },
+    {
+     "see": "Asks for one on the face.",
+     "means": "A cheek needs the same test and the same yes, and a child of 3 or older.",
+     "next": "From 3 years, paint a small one on a cheek, away from eyes and mouth. Under 3, offer a hand or arm instead."
+    }
+   ],
+   "safety": "Use skin paint only. Read the label, follow its age, check the date, and throw it away if it smells bad. No markers, no art paint and no craft glitter. Never paint near the eyes or mouth, or on sore skin. Each person gets their own clean brush. At any itch, sting or redness, wash it off at once. Wash it off before bed. Put no paint on the face of a child under 3. For a child who sucks fingers or mouths things, paint the arm, not the hand."
+  }
+ }
+}

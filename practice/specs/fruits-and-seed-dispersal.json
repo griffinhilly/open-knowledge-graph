@@ -1,0 +1,686 @@
+{
+ "topic": "fruits-and-seed-dispersal",
+ "understand": {
+  "fruit": "a fruit grows from a flower and holds the seeds; tomatoes, peppers and acorns are fruits; carrots and potatoes are not",
+  "why": "away from the parent there is more light, water and room",
+  "ways": "wind, animals (eaten, buried, in the fur), water, or shot out by the fruit",
+  "fit": "shape tells the way: wing, hair, hook, soft flesh, cork",
+  "noplan": "no plant plans this; plants whose seeds traveled well left more young",
+  "few": "most seeds never grow up; a few are enough"
+ },
+ "can": {
+  "ride": {
+   "claim": "recognize",
+   "does": "tells by its look how a seed travels"
+  },
+  "fruit": {
+   "claim": "recognize",
+   "does": "tells a fruit from other plant parts"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains what traveling is good for"
+  },
+  "build": {
+   "claim": "transfer",
+   "does": "builds and improves a flying seed"
+  },
+  "open": {
+   "claim": "explain",
+   "does": "shows from inside what makes a fruit"
+  }
+ },
+ "errors": {
+  "mixes-pollen-and-seeds": {
+   "looks": "mixes up pollen and seeds",
+   "suggests": "both travel, and both can stick",
+   "next": "say: pollen comes first, in the flower; seeds come later, in the fruit"
+  },
+  "thinks-all-plant-food-is-fruit": {
+   "looks": "calls any plant part a fruit, or guesses",
+   "suggests": "may use the word for all that grows",
+   "next": "ask: did it grow from a flower?"
+  },
+  "thinks-eaten-seeds-are-dead": {
+   "looks": "thinks eaten or buried seeds are lost",
+   "suggests": "sounds sensible",
+   "next": "ask: what is hard about a cherry pit?"
+  },
+  "thinks-fruit-means-sweet": {
+   "looks": "says it is a vegetable, not a fruit",
+   "suggests": "kitchen words go by taste",
+   "next": "ask: are there seeds inside?"
+  },
+  "thinks-near-is-best": {
+   "looks": "thinks seeds do best beside the parent",
+   "suggests": "may think of families",
+   "next": "ask: how much light is there under a big tree?"
+  },
+  "thinks-plants-come-from-nothing": {
+   "looks": "does not look for a seed",
+   "suggests": "may not ask where it came from",
+   "next": "ask: what must have arrived first?"
+  },
+  "thinks-plants-plan": {
+   "looks": "gives the plant wishes or feelings",
+   "suggests": "may speak as in stories",
+   "next": "ask: does it know that there is a wind?"
+  },
+  "thinks-seed-holder-means-fruit": {
+   "looks": "calls a cone a fruit",
+   "suggests": "a fair guess, for it holds seeds",
+   "next": "ask: was there a flower?"
+  },
+  "wrong-way-of-travel": {
+   "looks": "chooses another way",
+   "suggests": "may not have looked for wing, hook, flesh or cork",
+   "next": "ask: what would hold it up in the air? what would hold on to fur?"
+  }
+ },
+ "lines": {
+  "seed-ride": "how do its seeds travel?",
+  "seed-ride.wind": "it is light and has a wing, hairs or a parachute, so the wind carries it",
+  "seed-ride.animal": "an animal eats it, buries it, or carries it off, for example in its fur",
+  "seed-ride.water": "it holds air or cork, so it floats",
+  "seed-ride.pop": "the drying or swollen fruit bursts and throws the seeds out",
+  "is-fruit": "in science, is this a fruit?",
+  "is-fruit.fruit": "it grew from a flower and holds the seeds",
+  "is-fruit.other": "it is a root, a stem, a leaf or a flower bud, and there are no seeds in it",
+  "seed-why.under-tree": "what is the trouble there?",
+  "seed-why.under-tree.why": "seedlings need light, water and room, and the big tree takes most of it",
+  "seed-why.bird-berry": "where may a new bush grow?",
+  "seed-why.bird-berry.why": "the soft part feeds the bird; many seeds pass through unharmed",
+  "seed-why.green-berry": "what is the effect of that?",
+  "seed-why.green-berry.why": "no plant plans this; bushes whose fruits were eaten too early left fewer young",
+  "seed-why.strawberry": "what are the dots?",
+  "seed-why.strawberry.why": "the red part is the swollen end of the flower stalk; scientists count the dots as the fruits",
+  "seed-why.squirrel": "what may happen to the rest?",
+  "seed-why.squirrel.why": "a forgotten acorn is well planted; most are eaten, and a few are enough",
+  "seed-why.pine": "is the cone a fruit?",
+  "seed-why.pine.why": "a fruit grows from a flower and closes round the seeds; a cone does not",
+  "seed-why.sock": "what have you been doing?",
+  "seed-why.sock.why": "burrs hold ripe seeds; pollen comes earlier, when a flower blooms",
+  "seed-why.island": "how did they get there?",
+  "seed-why.island.why": "every plant there came from a seed, a spore or a living piece",
+  "seed-why.seedless": "how do farmers get new plants?",
+  "seed-why.seedless.why": "wild bananas are full of hard seeds; people keep the seedless kind going with shoots"
+ },
+ "tasks": [
+  {
+   "id": "how-does-it-travel",
+   "can": "ride",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "seed-ride",
+    "groups": {
+     "wind": "by wind",
+     "animal": "by animals",
+     "water": "by water",
+     "pop": "it is shot out"
+    },
+    "items": [
+     {
+      "t": "a dandelion seed under its parachute",
+      "g": "wind",
+      "e": {
+       "animal": "wrong-way-of-travel",
+       "water": "wrong-way-of-travel",
+       "pop": "wrong-way-of-travel"
+      }
+     },
+     {
+      "t": "a maple seed with a wing",
+      "g": "wind",
+      "e": {
+       "animal": "wrong-way-of-travel",
+       "water": "wrong-way-of-travel",
+       "pop": "wrong-way-of-travel"
+      }
+     },
+     {
+      "t": "a milkweed seed with silky hairs",
+      "g": "wind",
+      "e": {
+       "animal": "wrong-way-of-travel",
+       "water": "wrong-way-of-travel",
+       "pop": "wrong-way-of-travel"
+      }
+     },
+     {
+      "t": "a thistle seed on its down",
+      "g": "wind",
+      "e": {
+       "animal": "wrong-way-of-travel",
+       "water": "wrong-way-of-travel",
+       "pop": "wrong-way-of-travel"
+      }
+     },
+     {
+      "t": "a birch seed as thin as paper",
+      "g": "wind",
+      "e": {
+       "animal": "wrong-way-of-travel",
+       "water": "wrong-way-of-travel",
+       "pop": "wrong-way-of-travel"
+      }
+     },
+     {
+      "t": "a burr with tiny hooks",
+      "g": "animal",
+      "e": {
+       "wind": "wrong-way-of-travel",
+       "water": "wrong-way-of-travel",
+       "pop": "wrong-way-of-travel"
+      }
+     },
+     {
+      "t": "a cherry that a thrush swallows",
+      "g": "animal",
+      "e": {
+       "wind": "wrong-way-of-travel",
+       "water": "wrong-way-of-travel",
+       "pop": "wrong-way-of-travel"
+      }
+     },
+     {
+      "t": "an acorn that a jay buries",
+      "g": "animal",
+      "e": {
+       "wind": "wrong-way-of-travel",
+       "water": "wrong-way-of-travel",
+       "pop": "wrong-way-of-travel"
+      }
+     },
+     {
+      "t": "a blackberry in a fox's supper",
+      "g": "animal",
+      "e": {
+       "wind": "wrong-way-of-travel",
+       "water": "wrong-way-of-travel",
+       "pop": "wrong-way-of-travel"
+      }
+     },
+     {
+      "t": "a seed with an oily bit that ants like",
+      "g": "animal",
+      "e": {
+       "wind": "wrong-way-of-travel",
+       "water": "wrong-way-of-travel",
+       "pop": "wrong-way-of-travel"
+      }
+     },
+     {
+      "t": "a coconut on a beach",
+      "g": "water",
+      "e": {
+       "wind": "wrong-way-of-travel",
+       "animal": "wrong-way-of-travel",
+       "pop": "wrong-way-of-travel"
+      }
+     },
+     {
+      "t": "a lotus seed head in a pond",
+      "g": "water",
+      "e": {
+       "wind": "wrong-way-of-travel",
+       "animal": "wrong-way-of-travel",
+       "pop": "wrong-way-of-travel"
+      }
+     },
+     {
+      "t": "a mangrove seedling that fell into the tide",
+      "g": "water",
+      "e": {
+       "wind": "wrong-way-of-travel",
+       "animal": "wrong-way-of-travel",
+       "pop": "wrong-way-of-travel"
+      }
+     },
+     {
+      "t": "a corky iris seed beside a river",
+      "g": "water",
+      "e": {
+       "wind": "wrong-way-of-travel",
+       "animal": "wrong-way-of-travel",
+       "pop": "wrong-way-of-travel"
+      }
+     },
+     {
+      "t": "a hollow sea bean on the shore",
+      "g": "water",
+      "e": {
+       "wind": "wrong-way-of-travel",
+       "animal": "wrong-way-of-travel",
+       "pop": "wrong-way-of-travel"
+      }
+     },
+     {
+      "t": "a ripe pod of touch-me-not",
+      "g": "pop",
+      "e": {
+       "wind": "wrong-way-of-travel",
+       "animal": "wrong-way-of-travel",
+       "water": "wrong-way-of-travel"
+      }
+     },
+     {
+      "t": "a wild pea pod that dries and twists open",
+      "g": "pop",
+      "e": {
+       "wind": "wrong-way-of-travel",
+       "animal": "wrong-way-of-travel",
+       "water": "wrong-way-of-travel"
+      }
+     },
+     {
+      "t": "a witch hazel fruit in the fall",
+      "g": "pop",
+      "e": {
+       "wind": "wrong-way-of-travel",
+       "animal": "wrong-way-of-travel",
+       "water": "wrong-way-of-travel"
+      }
+     },
+     {
+      "t": "a wild cucumber full of pressed juice",
+      "g": "pop",
+      "e": {
+       "wind": "wrong-way-of-travel",
+       "animal": "wrong-way-of-travel",
+       "water": "wrong-way-of-travel"
+      }
+     },
+     {
+      "t": "a wisteria pod that cracks on a dry day",
+      "g": "pop",
+      "e": {
+       "wind": "wrong-way-of-travel",
+       "animal": "wrong-way-of-travel",
+       "water": "wrong-way-of-travel"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "fruit-or-not",
+   "can": "fruit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "is-fruit",
+    "groups": {
+     "fruit": "a fruit",
+     "other": "another plant part"
+    },
+    "items": [
+     {
+      "t": "a tomato",
+      "g": "fruit",
+      "e": {
+       "other": "thinks-fruit-means-sweet"
+      }
+     },
+     {
+      "t": "a cucumber",
+      "g": "fruit",
+      "e": {
+       "other": "thinks-fruit-means-sweet"
+      }
+     },
+     {
+      "t": "a bell pepper",
+      "g": "fruit",
+      "e": {
+       "other": "thinks-fruit-means-sweet"
+      }
+     },
+     {
+      "t": "a pumpkin",
+      "g": "fruit",
+      "e": {
+       "other": "thinks-fruit-means-sweet"
+      }
+     },
+     {
+      "t": "a pea pod",
+      "g": "fruit",
+      "e": {
+       "other": "thinks-fruit-means-sweet"
+      }
+     },
+     {
+      "t": "an eggplant",
+      "g": "fruit",
+      "e": {
+       "other": "thinks-fruit-means-sweet"
+      }
+     },
+     {
+      "t": "an acorn",
+      "g": "fruit",
+      "e": {
+       "other": "thinks-fruit-means-sweet"
+      }
+     },
+     {
+      "t": "a grain of corn",
+      "g": "fruit",
+      "e": {
+       "other": "thinks-fruit-means-sweet"
+      }
+     },
+     {
+      "t": "an olive",
+      "g": "fruit",
+      "e": {
+       "other": "thinks-fruit-means-sweet"
+      }
+     },
+     {
+      "t": "a chili",
+      "g": "fruit",
+      "e": {
+       "other": "thinks-fruit-means-sweet"
+      }
+     },
+     {
+      "t": "a carrot",
+      "g": "other",
+      "e": {
+       "fruit": "thinks-all-plant-food-is-fruit"
+      }
+     },
+     {
+      "t": "a potato",
+      "g": "other",
+      "e": {
+       "fruit": "thinks-all-plant-food-is-fruit"
+      }
+     },
+     {
+      "t": "a celery stalk",
+      "g": "other",
+      "e": {
+       "fruit": "thinks-all-plant-food-is-fruit"
+      }
+     },
+     {
+      "t": "a leaf of lettuce",
+      "g": "other",
+      "e": {
+       "fruit": "thinks-all-plant-food-is-fruit"
+      }
+     },
+     {
+      "t": "an onion",
+      "g": "other",
+      "e": {
+       "fruit": "thinks-all-plant-food-is-fruit"
+      }
+     },
+     {
+      "t": "a stalk of rhubarb",
+      "g": "other",
+      "e": {
+       "fruit": "thinks-all-plant-food-is-fruit"
+      }
+     },
+     {
+      "t": "a head of broccoli",
+      "g": "other",
+      "e": {
+       "fruit": "thinks-all-plant-food-is-fruit"
+      }
+     },
+     {
+      "t": "spinach",
+      "g": "other",
+      "e": {
+       "fruit": "thinks-all-plant-food-is-fruit"
+      }
+     },
+     {
+      "t": "a radish",
+      "g": "other",
+      "e": {
+       "fruit": "thinks-all-plant-food-is-fruit"
+      }
+     },
+     {
+      "t": "ginger",
+      "g": "other",
+      "e": {
+       "fruit": "thinks-all-plant-food-is-fruit"
+      }
+     }
+    ]
+   },
+   "items": 12
+  },
+  {
+   "id": "why-travel",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "seed-why",
+    "items": [
+     {
+      "id": "under-tree",
+      "a": "Too little light and room",
+      "no": {
+       "The mother tree is unkind to them.": "thinks-plants-plan",
+       "None, for it is their home.": "thinks-near-is-best"
+      },
+      "show": "A thousand maple seeds fall straight down under their tree."
+     },
+     {
+      "id": "bird-berry",
+      "a": "Where droppings fall",
+      "no": {
+       "Nowhere, for the seeds were eaten": "thinks-eaten-seeds-are-dead",
+       "In the stomach of the bird": "thinks-eaten-seeds-are-dead"
+      },
+      "show": "A thrush eats a berry and flies off. The small hard seeds are not digested."
+     },
+     {
+      "id": "green-berry",
+      "a": "It is eaten at the right time.",
+      "no": {
+       "The bush shows that it likes red.": "thinks-plants-plan",
+       "The seeds inside turn sweet too.": "thinks-fruit-means-sweet"
+      },
+      "show": "A berry is hard, green and sour until its seeds are ready. After that it is red and sweet."
+     },
+     {
+      "id": "strawberry",
+      "a": "Tiny dry fruits",
+      "no": {
+       "Grains of its pollen": "mixes-pollen-and-seeds",
+       "Drops of sugar": "thinks-fruit-means-sweet"
+      },
+      "show": "A strawberry has tiny yellow dots on the outside."
+     },
+     {
+      "id": "squirrel",
+      "a": "Some grow into oaks.",
+      "no": {
+       "They are lost for the tree.": "thinks-eaten-seeds-are-dead",
+       "They turn into soil by spring, all of them.": "thinks-eaten-seeds-are-dead"
+      },
+      "show": "A squirrel buries many acorns. It finds most of them again, but not all."
+     },
+     {
+      "id": "pine",
+      "a": "No, pines have no flowers.",
+      "no": {
+       "Yes, because there are seeds in it.": "thinks-seed-holder-means-fruit",
+       "Yes, because it grows on a tree.": "thinks-all-plant-food-is-fruit"
+      },
+      "show": "The seeds of a pine lie on the scales of a cone. A thin wing helps them fly."
+     },
+     {
+      "id": "sock",
+      "a": "Carrying seeds",
+      "no": {
+       "Carrying pollen": "mixes-pollen-and-seeds",
+       "Hurting a plant": "thinks-plants-plan"
+      },
+      "show": "After a walk your socks are full of small hooked balls."
+     },
+     {
+      "id": "island",
+      "a": "As seeds, by sea, wind and birds",
+      "no": {
+       "They came out of the bare rock.": "thinks-plants-come-from-nothing",
+       "Plants from the shore wanted new land.": "thinks-plants-plan"
+      },
+      "show": "A new island rises from the sea. After some years a few palms and grasses grow there."
+     },
+     {
+      "id": "seedless",
+      "a": "From shoots of old ones",
+      "no": {
+       "They plant the peel.": "thinks-plants-come-from-nothing",
+       "They pollinate the specks.": "mixes-pollen-and-seeds"
+      },
+      "show": "The bananas in the store have only tiny dark specks and no real seeds."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "slow-the-fall",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a strip of paper with a slit from one end to the middle, the two halves bent to opposite sides, a paper clip at the other end",
+      "like": "a maple seed: it spins"
+     },
+     {
+      "a": "a small square of thin tissue, its four corners tied with thread to a paper clip",
+      "like": "a dandelion seed: it hangs under a parachute"
+     },
+     {
+      "a": "a wide, thin sheet of paper with a paper clip in the middle of one long edge",
+      "like": "a gliding seed of a tropical climber: it sails to the side"
+     }
+    ]
+   },
+   "materials": "paper or thin tissue | paper clips, all the same | thread | blunt scissors | tape | a tape measure",
+   "setup": "make this seed: {a} | take one bare paper clip to compare | both are let go from the same height, standing on the floor with an arm stretched up",
+   "ask": "ask first: which one lands first? why should a slow fall help a seed? | drop both three times | usual result: the bare clip falls straight down; the other one falls slower | it is like {like} | then: let a grown-up fan it from the side with a piece of cardboard and measure how far each one gets | ask: change one thing so that it flies farther: size, weight or shape. what will you change? | test it three times again",
+   "watch": [
+    {
+     "see": "changes one thing only and tests it more than once",
+     "means": "a fair test",
+     "next": "ask: what would happen to a very heavy seed? | falls near, but holds more food"
+    },
+    {
+     "see": "says slow means more time for the wind",
+     "means": "has the main idea",
+     "next": "ask: what about a day without wind?"
+    },
+    {
+     "see": "it falls like a stone",
+     "means": "too heavy or crumpled",
+     "next": "use thinner paper, or a smaller clip"
+    },
+    {
+     "see": "throws it",
+     "means": "fun, but another test",
+     "next": "say: a tree cannot throw. just let go"
+    }
+   ],
+   "safety": "feet on the floor, no chairs or stairs | paper clips: choking risk for a child under 3 or one who mouths things | thread never round a neck; put it away after | scissors: blunt, sitting down"
+  },
+  {
+   "id": "open-the-kitchen-fruit",
+   "can": "open",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "a tomato, a cucumber and a carrot",
+      "n": "tomato and cucumber have seeds inside; the carrot is a root without seeds",
+      "g": "tomato: animals eat it; the seeds are slippery and slide down whole",
+      "v": "a tomato"
+     },
+     {
+      "f": "an apple, a bell pepper and a potato",
+      "n": "apple and pepper have seeds inside; the potato is a swollen stem without seeds",
+      "g": "apple: large animals eat it and drop or pass the seeds",
+      "v": "a bell pepper"
+     },
+     {
+      "f": "an orange or a lemon, a pea pod and an onion",
+      "n": "orange and pea pod hold seeds, though some oranges are bred without; the onion is a bud of thick leaves",
+      "g": "pea pod: when it dries, it twists open and throws the peas",
+      "v": "a pea pod"
+     }
+    ]
+   },
+   "materials": "{f}, washed | knife for the grown-up | board | paper",
+   "setup": "a grown-up cuts each one in half",
+   "ask": "ask before cutting: which of these is a fruit in the eyes of a scientist? how will we see it? | cut, look, count the seeds or guess how many | answer: {n} | look for the dry rest of the flower at one end | ask: who or what could carry these seeds away in the wild? what makes you think so? | likely: {g} | ask: so why do we call {v} a vegetable? | kitchen words go by taste and use; both are right in their place",
+   "watch": [
+    {
+     "see": "looks for seeds, not for sweetness",
+     "means": "may know what a fruit is",
+     "next": "ask: what about a zucchini? a stalk of celery?"
+    },
+    {
+     "see": "calls the carrot, the potato or the onion a fruit",
+     "means": "common",
+     "next": "ask: where was it in the plant?"
+    },
+    {
+     "see": "finds no seeds in a fruit",
+     "means": "bred without seeds, or picked young",
+     "next": "look for tiny pale specks"
+    },
+    {
+     "see": "wants to plant the seeds",
+     "means": "a good next test",
+     "next": "try tomato seeds in a pot; an apple seed needs a cold winter first"
+    }
+   ],
+   "safety": "only a grown-up uses the knife | leave out any food your child is allergic to | do not eat the seeds of apples or the pits of peaches, cherries or plums; do not crack pits | no tasting of raw potato | only fruit from the store or your own garden, never berries found outside | seeds: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "from flower to fruit, step by step": "covered by flowers-and-pollination",
+  "tasting or gathering wild berries": "never",
+  "blowing at dandelions": "in the lesson"
+ },
+ "sources": [
+  "https://bio.libretexts.org/Bookshelves/Botany/Botany_(Ha_Morrow_and_Algiers)/02%3A_Biodiversity_(Organismal_Groups)/2.07%3A_Angiosperm_Diversity/2.7.03%3A_Fruits_and_Dispersal",
+  "https://livescience.com/planet-earth/plants/why-do-strawberries-have-seeds-on-the-outside (summary only)",
+  "https://beyondpenguins.ehe.osu.edu/?p=2290"
+ ]
+}

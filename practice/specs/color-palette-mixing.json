@@ -1,0 +1,246 @@
+{
+ "topic": "color-palette-mixing",
+ "understand": {
+  "ahead": "painters often mix the main colors, from dark to light, before the first stroke",
+  "strong": "paints differ in strength: a dot of one changes a heap, a dot of another hardly shows",
+  "few": "three colors and white already give very many mixtures; more tubes can add colors that those three cannot reach",
+  "family": "colors mixed from the same few paints share something, and many people like that; it is a choice, not a law"
+ },
+ "can": {
+  "string": {
+   "claim": "produce",
+   "does": "mixes a row of steps from shadow to light and paints with only those"
+  },
+  "strength": {
+   "claim": "explain",
+   "does": "finds the strong paint and says how to add it"
+  },
+  "pack": {
+   "claim": "transfer",
+   "does": "chooses few paints for a job and proves that they are enough"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "says what changes when a picture is made from few or from many paints"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "five-heaps-first",
+   "can": "string",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a red apple or a red cup",
+      "mid": "red",
+      "dark": "red with a little green or blue",
+      "light": "red with white, or with a little yellow"
+     },
+     {
+      "thing": "a green pear or a green cup",
+      "mid": "green",
+      "dark": "green with a little red or blue",
+      "light": "green with yellow and white"
+     },
+     {
+      "thing": "an orange or an orange cup",
+      "mid": "orange",
+      "dark": "orange with a little blue",
+      "light": "orange with yellow and white"
+     }
+    ]
+   },
+   "materials": "{thing} | washable paint: red, yellow, blue, green, white | a white plate | paper, a brush, water, a cloth | daylight from one side",
+   "setup": "put {thing} where light comes from one side",
+   "ask": "say: before you paint, mix five heaps in a row, from the darkest place to the lightest | start in the middle with {mid} | one way to the dark: {dark} | one way to the light: {light} | hold a dab beside the thing and change it | then paint it, using only these five | ask: did you miss a color? where? | ask: what was easier because the heaps were ready?",
+   "watch": [
+    {
+     "see": "five heaps that step from dark to light",
+     "means": "planned the row",
+     "next": "ask: half-close your eyes: are the steps even?"
+    },
+    {
+     "see": "all five look nearly alike",
+     "means": "may be shy of the ends",
+     "next": "do the darkest and the lightest first"
+    },
+    {
+     "see": "adds black for the dark at once",
+     "means": "works too, and looks different",
+     "next": "mix both darks and choose"
+    },
+    {
+     "see": "starts to paint before mixing",
+     "means": "wants to begin",
+     "next": "let it be; mix the row for the next thing and compare"
+    }
+   ],
+   "safety": "paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands after | no eating of what lay among the paints"
+  },
+  {
+   "id": "a-dot-in-a-heap",
+   "can": "strength",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "blue",
+      "b": "yellow"
+     },
+     {
+      "a": "red",
+      "b": "yellow"
+     },
+     {
+      "a": "black",
+      "b": "white"
+     }
+    ]
+   },
+   "materials": "washable paint: {a} and {b} | two white plates | two cotton swabs | paper",
+   "setup": "plate one: a spoonful of {b}. plate two: a spoonful of {a}",
+   "ask": "say: we put one dot of the other color into each heap. which heap will change more? | your child bets, stirs, looks | then add dot by dot and count: how many until anybody would call it a new color? | usual result: a few dots of {a} change the {b}; many dots of {b} hardly change the {a} | ask: so which one do you put into which when you want a pale mix?",
+   "watch": [
+    {
+     "see": "says: the strong one goes into the weak one, bit by bit",
+     "means": "has the rule and its reason",
+     "next": "ask: which paint in your box is the strongest? test two more"
+    },
+    {
+     "see": "both change about the same",
+     "means": "some school paints are made alike in strength",
+     "next": "try another pair and compare the counts"
+    },
+    {
+     "see": "pours instead of dotting",
+     "means": "may be in a hurry",
+     "next": "use the clean end of the swab: one dip is one dot"
+    }
+   ],
+   "safety": "paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first; food and drinks off the table | cotton swab: not in ears, nose or mouth; small pieces: choking risk for a child under 3 or one who mouths things | wash hands after"
+  },
+  {
+   "id": "pack-the-paint-bag",
+   "can": "pack",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "a forest with a small red mushroom",
+      "need": "two greens, a brown and one clear red"
+     },
+     {
+      "job": "a fire at night, painted from imagination",
+      "need": "an orange, a dark blue and a pale yellow"
+     },
+     {
+      "job": "a stormy sea with one yellow boat",
+      "need": "a gray, a blue-green and one clear yellow"
+     }
+    ]
+   },
+   "materials": "all your washable paints | paper | a plate, a brush, water, a cloth",
+   "setup": "say: we go away to paint {job}. only four tubes fit in the bag",
+   "ask": "your child chooses four and says why each one | then proves it: mix these from the four: {need} | ask: what can you not reach with them? would another four be better? | change one tube, if your child wants, and try again | then paint, only with the four | for you: there are several good bags; white is often useful",
+   "watch": [
+    {
+     "see": "chooses by what can be mixed",
+     "means": "thinks ahead",
+     "next": "ask: could it be done with three?"
+    },
+    {
+     "see": "chooses the four favorite colors",
+     "means": "a fair start",
+     "next": "ask: show me the brown"
+    },
+    {
+     "see": "finds a color that cannot be mixed from them",
+     "means": "an important finding",
+     "next": "say: right, more paints can do more; a few are easier to know"
+    },
+    {
+     "see": "mixes a different brown or green than you expected",
+     "means": "there are many",
+     "next": "keep it if it suits the job"
+    }
+   ],
+   "safety": "paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands after"
+  },
+  {
+   "id": "three-paints-or-all",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pic": "a bowl with three fruits"
+     },
+     {
+      "pic": "a street with four houses"
+     },
+     {
+      "pic": "a garden with a path"
+     }
+    ]
+   },
+   "materials": "two sheets with the same simple drawing of {pic} | washable paint | a brush, water, a cloth",
+   "setup": "sheet one: only red, yellow, blue and white, everything mixed. sheet two: any paint, straight from the pot, nothing mixed",
+   "ask": "when both are dry, hang them side by side | ask: what is different? do not say which is better yet | then ask somebody who has not seen you paint: which one was made from only three colors and white? how can you tell? | last: which one do you like more? any answer is right",
+   "watch": [
+    {
+     "see": "says that mixed colors have something in common",
+     "means": "sees the family likeness",
+     "next": "ask: point to two places that share a paint"
+    },
+    {
+     "see": "says that the second one is louder",
+     "means": "pot colors are often brighter",
+     "next": "ask: for which picture would you want that?"
+    },
+    {
+     "see": "likes the second one more",
+     "means": "a matter of taste, no mistake",
+     "next": "ask: what does it do that the other one does not?"
+    },
+    {
+     "see": "the other person guesses wrong",
+     "means": "it does not always show",
+     "next": "ask what they looked at"
+    }
+   ],
+   "safety": "paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands after | grown-up tapes up high; no climbing"
+  }
+ ],
+ "left_out": {
+  "keeping the plate clean, matching a color": "color-mixing-and-palette-management",
+  "scales of gray": "value-and-tone",
+  "which colors go together": "color-relationships; a matter of taste"
+ },
+ "sources": [
+  "https://goldenartistcolors.com/justpaint/limited-palettes-a-color-mixing-approach/",
+  "https://www.cpsc.gov/s3fs-public/5015.pdf",
+  "https://acmiart.org/classroom-art-materials-safety"
+ ]
+}

@@ -1,0 +1,484 @@
+{
+ "topic": "temperature-reading",
+ "understand": {
+  "how": "in a liquid thermometer the liquid takes up more room when it gets warmer, so it climbs; a digital one uses electricity to feel it",
+  "read": "eyes level with the top of the liquid; find what one small mark is worth; count on from the number below",
+  "wait": "wait until it stops moving, and leave the bulb in what you measure while you read",
+  "place": "the bulb must be in the middle of the stuff, not on the bottom or wall; for air: in the shade",
+  "scale": "always say Celsius or Fahrenheit: water freezes at 0 degrees Celsius, 32 degrees Fahrenheit",
+  "points": "in Celsius: freezer 18 below zero, ice 0, refrigerator 4, room 20, body 37, hot desert day 50, boiling 100, bread oven 200",
+  "only": "it shows how hot; it does not make heat"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads a Celsius scale to 100"
+  },
+  "sense": {
+   "claim": "recognize",
+   "does": "knows a few fixed temperatures in Celsius"
+  },
+  "trust": {
+   "claim": "explain",
+   "does": "finds what spoils a reading"
+  },
+  "fair": {
+   "claim": "explain",
+   "does": "finds how a wrong way of measuring changes the number"
+  },
+  "hunt": {
+   "claim": "transfer",
+   "does": "plans fair readings in several places"
+  }
+ },
+ "errors": {
+  "one-mark-off": {
+   "looks": "one mark too high or too low",
+   "suggests": "may have lost count of the marks, or tapped the wrong key",
+   "next": "put a finger on the number below the line and hop up mark by mark"
+  },
+  "counts-each-mark-as-one": {
+   "looks": "counts one degree for each mark, though each is worth two",
+   "suggests": "may not have looked what a mark is worth",
+   "next": "count the spaces from one number to the next: five spaces for ten degrees"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks one that is nearly right",
+   "suggests": "may mix up two that lie close together",
+   "next": "lay the two side by side: what is different?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that is far off",
+   "suggests": "may be a guess, or something new",
+   "next": "look it up in the lesson together, then try again"
+  },
+  "reads-too-soon": {
+   "looks": "takes the first number",
+   "suggests": "it does show a number at once",
+   "next": "watch the line for a minute: does it still move?"
+  },
+  "makes-the-heat": {
+   "looks": "says the thermometer makes the warmth",
+   "suggests": "the line climbs by itself",
+   "next": "hold it in cool water: does the water get warmer?"
+  },
+  "reads-out-of-the-water": {
+   "looks": "lifts it out to read it",
+   "suggests": "it is easier to see there",
+   "next": "ask: what does the bulb feel now?"
+  },
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "eye-not-level": {
+   "looks": "trusts a reading at a slant",
+   "suggests": "one stands above it",
+   "next": "move your head up and down: does the number change?"
+  },
+  "sun-on-the-bulb": {
+   "looks": "takes the reading in the sunshine for the air",
+   "suggests": "it is warm there",
+   "next": "ask: what warms the bulb, the air or the Sun?"
+  },
+  "scale-not-named": {
+   "looks": "forgets which scale it is",
+   "suggests": "both are called degrees",
+   "next": "ask: would ice melt at this number?"
+  },
+  "wrong-mark-between": {
+   "looks": "reads the nearest number, or miscounts the marks",
+   "suggests": "small marks are easy to miss",
+   "next": "count the steps between two numbers first"
+  },
+  "broken-is-play": {
+   "looks": "would touch or clean up a broken thermometer",
+   "suggests": "the drops look like toys",
+   "next": "say: leave the room at once and call a grown-up"
+  }
+ },
+ "lines": {
+  "points": "which temperature fits best?",
+  "points.why": "look at the list of fixed points in the lesson: ice 0, refrigerator 4, room 20, body 37, boiling water 100, bread oven 200",
+  "points.flip": "what has about this temperature?",
+  "points.89-degrees-below-zero-Celsius": "about 89 degrees below zero Celsius, in Antarctica",
+  "trust.soon": "what went wrong?",
+  "trust.soon.why": "the bulb was still nearly as warm as the drawer",
+  "trust.lift": "what will the number be?",
+  "trust.lift.why": "in the air the wet bulb cools at once; read it while the bulb is under water",
+  "trust.level": "what should Kim do?",
+  "trust.level.why": "at a slant the line seems to stand at another mark",
+  "trust.bottom": "what do you measure?",
+  "trust.bottom.why": "stir, and let a grown-up hold the tip in the middle of the soup",
+  "trust.sunny": "which one tells how warm the air is?",
+  "trust.sunny.why": "sunlight warms the bulb itself; weather stations measure in the shade",
+  "trust.scale": "what is missing?",
+  "trust.scale.why": "30 degrees Celsius is lukewarm; at 30 degrees Fahrenheit water is frozen",
+  "trust.why": "why?",
+  "trust.why.why": "warmth makes the liquid swell; the tube is so thin that a little more room shows as a long way up",
+  "trust.marks": "what does it show?",
+  "trust.marks.why": "four marks make five steps, and 10 ÷ 5 = 2 for each step: 22, then 24",
+  "trust.half": "what do you write?",
+  "trust.half.why": "between two marks you may estimate",
+  "trust.broken": "what do you do?",
+  "trust.broken.why": "silver liquid is mercury, and its fumes are poison; no broom, no vacuum, no child helps",
+  "trust.heat": "what does it do to the water?",
+  "trust.heat.why": "it shows the temperature and does not make it",
+  "trust.mountain": "at how many degrees Celsius might it boil there?",
+  "trust.mountain.why": "100 is right by the sea; high up the air pushes less, and water boils sooner",
+  "points.50-degrees-Celsius": "the hottest deserts get to about 50 degrees Celsius; no weather ever comes near boiling"
+ },
+ "tasks": [
+  {
+   "id": "read-celsius",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "thermo",
+   "params": {
+    "scale": "C",
+    "min": 0,
+    "max": 100,
+    "step": 2
+   },
+   "items": 8
+  },
+  {
+   "id": "what-has-this-temperature",
+   "can": "sense",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "points",
+    "pairs": [
+     {
+      "q": "Ice that is just melting",
+      "a": "0 degrees Celsius",
+      "near": [
+       "4 degrees Celsius",
+       "18 degrees below zero Celsius"
+      ]
+     },
+     {
+      "q": "The inside of a home freezer",
+      "a": "18 degrees below zero Celsius",
+      "near": [
+       "0 degrees Celsius",
+       "89 degrees below zero Celsius"
+      ]
+     },
+     {
+      "q": "The inside of a refrigerator",
+      "a": "4 degrees Celsius",
+      "near": [
+       "0 degrees Celsius",
+       "20 degrees Celsius"
+      ]
+     },
+     {
+      "q": "A comfortable room",
+      "a": "20 degrees Celsius",
+      "near": [
+       "37 degrees Celsius",
+       "4 degrees Celsius"
+      ]
+     },
+     {
+      "q": "The inside of a healthy person",
+      "a": "37 degrees Celsius",
+      "near": [
+       "20 degrees Celsius",
+       "50 degrees Celsius"
+      ]
+     },
+     {
+      "q": "The air on a very hot day in a desert",
+      "a": "50 degrees Celsius",
+      "near": [
+       "100 degrees Celsius",
+       "37 degrees Celsius"
+      ],
+      "w": "50-degrees-Celsius"
+     },
+     {
+      "q": "Water that boils in a pot by the sea",
+      "a": "100 degrees Celsius",
+      "near": [
+       "50 degrees Celsius",
+       "200 degrees Celsius"
+      ]
+     },
+     {
+      "q": "An oven that bakes bread",
+      "a": "200 degrees Celsius",
+      "near": [
+       "100 degrees Celsius",
+       "50 degrees Celsius"
+      ]
+     },
+     {
+      "q": "The coldest air ever measured on the ground",
+      "a": "89 degrees below zero Celsius",
+      "near": [
+       "18 degrees below zero Celsius",
+       "0 degrees Celsius"
+      ],
+      "w": "89-degrees-below-zero-Celsius"
+     }
+    ],
+    "flip": true
+   },
+   "items": 6
+  },
+  {
+   "id": "can-you-trust-the-number",
+   "can": "trust",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "trust",
+    "items": [
+     {
+      "id": "soon",
+      "show": "Pia puts a thermometer from the drawer into cold water and reads it at once: 19 degrees Celsius.",
+      "a": "She did not wait.",
+      "no": {
+       "Nothing: the first number is the right one.": "reads-too-soon",
+       "The water was warmed by the thermometer.": "makes-the-heat"
+      }
+     },
+     {
+      "id": "lift",
+      "show": "Tom lifts the thermometer out of warm water, holds it to the window and reads it.",
+      "a": "Too low",
+      "no": {
+       "Just right": "reads-out-of-the-water",
+       "Too high": "other-guess"
+      }
+     },
+     {
+      "id": "level",
+      "show": "Kim reads a thermometer on the wall from far below.",
+      "a": "Get the eyes level with the top of the line",
+      "no": {
+       "Take away two degrees": "eye-not-level",
+       "Read it from below twice": "eye-not-level"
+      }
+     },
+     {
+      "id": "bottom",
+      "show": "You measure soup in a pot, and the tip rests on the hot bottom.",
+      "a": "The pot more than the soup",
+      "no": {
+       "The soup, just as it should be": "other-guess",
+       "The air over the soup": "other-guess"
+      }
+     },
+     {
+      "id": "sunny",
+      "show": "Two thermometers hang outside, one in the sun and one in the shade. The one in the sun shows more.",
+      "a": "The one in the shade",
+      "no": {
+       "The one in the sun": "sun-on-the-bulb",
+       "Neither, as they should be added up": "other-guess"
+      }
+     },
+     {
+      "id": "scale",
+      "show": "A note says: the water is at 30 degrees.",
+      "a": "Celsius or Fahrenheit",
+      "no": {
+       "Nothing": "scale-not-named",
+       "How much water it is": "other-guess"
+      }
+     },
+     {
+      "id": "why",
+      "show": "The line in a thermometer climbs when you hold the bulb.",
+      "a": "The liquid gets warmer and needs more room.",
+      "no": {
+       "The hand pushes the liquid up.": "other-guess",
+       "More liquid is made in the bulb.": "other-guess"
+      }
+     },
+     {
+      "id": "marks",
+      "show": "Between 20 and 30 there are four small marks. The line ends at the second one.",
+      "a": "24 degrees",
+      "no": {
+       "22 degrees": "wrong-mark-between",
+       "20 degrees": "wrong-mark-between"
+      }
+     },
+     {
+      "id": "half",
+      "show": "The line ends halfway between the marks for 20 and 22.",
+      "a": "About 21 degrees",
+      "no": {
+       "22 degrees, the nearest number above": "wrong-mark-between",
+       "Nothing, as there is no mark": "wrong-mark-between"
+      }
+     },
+     {
+      "id": "broken",
+      "show": "An old glass thermometer falls and breaks. Little silver balls roll over the floor.",
+      "a": "Leave the room and call a grown-up.",
+      "no": {
+       "Sweep them up quickly.": "broken-is-play",
+       "Collect them in a glass, as they are pretty.": "broken-is-play"
+      }
+     },
+     {
+      "id": "heat",
+      "show": "A thermometer lies in a cup of water for an hour.",
+      "a": "Nothing you would notice",
+      "no": {
+       "It heats the water up.": "makes-the-heat",
+       "It cools it down.": "other-guess"
+      }
+     },
+     {
+      "id": "mountain",
+      "show": "A town lies 10,000 feet up in the mountains. Water boils there at a lower temperature than by the sea.",
+      "a": "At about 90",
+      "no": {
+       "At about 130": "other-guess",
+       "Always at 100": "other-guess"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "spoil-the-reading",
+   "can": "fair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "bad": "read it at once, before the number stands still",
+      "r": "the number is still close to that of the room",
+      "ans": "the tip needs time to get as cold as the water"
+     },
+     {
+      "bad": "lift it out, count to twenty and then read",
+      "r": "the number has moved toward that of the room",
+      "ans": "the tip now feels the air"
+     },
+     {
+      "bad": "let the tip touch an ice cube in the water",
+      "r": "often lower than in the middle of the cup",
+      "ans": "it measures the ice and not the water"
+     }
+    ]
+   },
+   "materials": "a kitchen or room thermometer that may get wet, digital or with colored liquid | a plastic cup of cold water from the refrigerator | an ice cube | paper and pencil",
+   "setup": "child stirs and measures the right way first: tip in the middle, wait until the number stands still, read with eyes level, write it with C or F",
+   "ask": "say: now we do it wrong on purpose | {bad} | ask before: will the number be too high, too low or the same? | usual result: {r} | ask: why? | answer: {ans} | ask: write three rules for somebody who has never used a thermometer",
+   "watch": [
+    {
+     "see": "tells what the tip feels at that moment",
+     "means": "has the idea behind all the rules",
+     "next": "ask: where would you hold it to measure the air in this room?"
+    },
+    {
+     "see": "says the thermometer is broken",
+     "means": "a fair thought",
+     "next": "measure once more the right way: does it agree with the first time?"
+    },
+    {
+     "see": "hardly any difference",
+     "means": "the water is too much like the room",
+     "next": "use colder water"
+    },
+    {
+     "see": "forgets C or F",
+     "means": "the number seems enough",
+     "next": "ask: would this be ice or a bath?"
+    }
+   ],
+   "safety": "only a thermometer with colored alcohol or a digital one, no glass one with silver liquid: that is mercury; if one breaks: everyone and all pets leave the room at once, nobody walks through the drops, no child helps; a grown-up opens a window to the outside, shuts the door to the rest of the home, uses no vacuum and no broom, pours nothing down a drain, calls Poison Help 1-800-222-1222 and asks what to do | cold or lukewarm water only, never hot | stay beside child at the water; empty every tub, bowl and cup at once after | never leave the water standing alone: a small child can drown even in a little water | wipe the wet floor | a kitchen thermometer can have a sharp tip: you hold it, child reads"
+  },
+  {
+   "id": "hunt-the-warmest-spot",
+   "can": "hunt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "one room: on the floor, on a table, on a high shelf that you reach for",
+      "r": "often a little warmer near the ceiling, as warm air rises"
+     },
+     {
+      "where": "your home: beside a window, in the middle of a room, in a closet",
+      "r": "often coolest near the window in winter, and warmest there in sunny weather"
+     },
+     {
+      "where": "outdoors in the shade: on the grass, at child height, under a bush",
+      "r": "often nearly the same; sunlight on the bulb would spoil it"
+     }
+    ]
+   },
+   "materials": "a room thermometer | a clock | paper with a table: place, temperature, C or F",
+   "setup": "choose three spots: {where} | out of the sunshine and away from heaters",
+   "ask": "child bets first: warmest, coolest | at each spot wait until the number stands still, at least five minutes, read with eyes level, write it down | usual result: {r} | ask: how do you know it is the place, and not the time of day? | go back to the first spot at the end and measure again | ask: where would you put the thermometer to tell how warm the room is?",
+   "watch": [
+    {
+     "see": "measures the first spot again",
+     "means": "checks that nothing else has changed",
+     "next": "ask: and if it has changed?"
+    },
+    {
+     "see": "all the numbers are alike",
+     "means": "a true result",
+     "next": "ask: how small a difference can this thermometer show?"
+    },
+    {
+     "see": "holds the bulb with the fingers",
+     "means": "then it measures the hand",
+     "next": "carry it by the top, or lay it down"
+    },
+    {
+     "see": "takes the feeling for the number",
+     "means": "skin is easily fooled",
+     "next": "ask: what did your feet say about the floor, and what does the number say?"
+    }
+   ],
+   "safety": "only a thermometer with colored alcohol or a digital one, no glass one with silver liquid: that is mercury; if one breaks: everyone and all pets leave the room at once, nobody walks through the drops, no child helps; a grown-up opens a window to the outside, shuts the door to the rest of the home, uses no vacuum and no broom, pours nothing down a drain, calls Poison Help 1-800-222-1222 and asks what to do | you reach for high places; no climbing, no leaning out of a window; keep from blind and curtain cords"
+  }
+ ],
+ "left_out": {
+  "below zero in weather, two cups poured together, metal and wood": "temperature-and-thermometers-3rd"
+ },
+ "sources": [
+  "https://www.epa.gov/node/107357",
+  "https://courses.ems.psu.edu/meteo3/book/export/html/1974",
+  "https://pc-science-and-language.readthedocs.io/en/latest/prac_errors/errors_parallax.html (summary only)",
+  "https://van.physics.illinois.edu/qa/listing.php?id=1457 (summary only)",
+  "https://wmo.int/ar/asu-map?map=Temp_020",
+  "https://en.wikipedia.org/wiki/Highest_temperature_recorded_on_Earth",
+  "https://engineeringtoolbox.com/boiling-points-water-altitude-d_1344.html",
+  "https://www.epa.gov/mercury/what-do-if-mercury-thermometer-breaks",
+  "https://www.nist.gov/document/gmp-3-reading-meniscus-20190507pdf (opened: an eye that is not level gives a parallax error)"
+ ]
+}

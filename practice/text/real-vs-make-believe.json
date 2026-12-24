@@ -1,0 +1,160 @@
+{
+ "title": "Real or make-believe",
+ "intro": "Your child is learning that some things in a story could really happen and some could only happen in a story. One story can have both. A story about things that could happen can still be made up, and a story that could not happen can hold feelings and troubles that people really have.",
+ "errors": {},
+ "tasks": {
+  "two-bowls": {
+   "title": "Two bowls",
+   "materials": "Two bowls that look different and six spoons.",
+   "setup": "Say, \"This bowl is for things that could happen. This bowl is for things that only happen in stories.\" Do two together first: somebody drops a sock (could happen), and a sock tells a joke (only in a story). Leave those two spoons in as a reminder. Then do the four.",
+   "say": "Say these one at a time, in the same voice for each. Look at your child and keep your eyes off the bowls: {e1}; {e2}; {e3}; {e4}. Your child puts a spoon in a bowl for each. The answers in order: {answers}. Getting all four right by luck happens about 1 time in 16, so play again another day with others.",
+   "watch": [
+    {
+     "see": "Puts all four where they belong.",
+     "means": "Your child may be telling them apart.",
+     "next": "Ask about one, \"What makes you think so?\""
+    },
+    {
+     "see": "Says, \"I never saw that.\"",
+     "means": "Your child is going by what they have seen, which is a usual way to decide.",
+     "next": "Ask, \"Could it happen to someone, somewhere?\""
+    },
+    {
+     "see": "Says, \"I saw it in a cartoon.\"",
+     "means": "On a screen it did happen.",
+     "next": "Ask, \"Could it happen here in our kitchen?\""
+    },
+    {
+     "see": "Puts all in one bowl, or takes turns with the bowls.",
+     "means": "Your child may not have the game yet, or may like that bowl.",
+     "next": "Act out one of each kind and place those spoons together."
+    },
+    {
+     "see": "Puts what they would like to happen in the first bowl.",
+     "means": "Wishing and could-be are close.",
+     "next": "Say, \"I wish it too! Could it?\""
+    }
+   ],
+   "safety": "Use metal or wooden spoons too big to fit whole in a mouth, and bowls that do not break."
+  },
+  "let-us-try-it": {
+   "title": "Let us try it",
+   "materials": "You need {needs}.",
+   "setup": "Say, as if you wonder, \"In a story, {event}. In our home we can try.\"",
+   "say": "Try it together: {try}. Ask, \"What happened?\" Then ask, \"Why could that only be in a story?\" One reason: {reason}. The reason can be in any words.",
+   "watch": [
+    {
+     "see": "Gives a reason about how things really are.",
+     "means": "Your child may be thinking about what makes it impossible.",
+     "next": "Ask, \"What in real life is a bit like it?\""
+    },
+    {
+     "see": "Says, \"Because it is not real.\"",
+     "means": "That is right, and the reason is still missing.",
+     "next": "Ask, \"What would it need to be able to do that?\""
+    },
+    {
+     "see": "Plays that it did happen.",
+     "means": "Your child may be pretending, and knows it.",
+     "next": "Play along. Then ask, \"And when we are not pretending?\""
+    },
+    {
+     "see": "Says it did not work this time.",
+     "means": "Your child may think it could still happen.",
+     "next": "Try once more. Then tell your reason."
+    }
+   ],
+   "safety": "Jump only straight up, from a clear floor. No trying to fly, and no climbing on or jumping off things."
+  },
+  "which-bit-could-not": {
+   "title": "Which part could not?",
+   "materials": "Nothing needed.",
+   "setup": "Tell it at an even pace, with no funny voice for any part: {story}",
+   "say": "Ask, \"Which part could not really happen?\" The answer: {never}. Then ask, \"Which part could happen?\" For example: {could}. Tell it again if your child asks.",
+   "watch": [
+    {
+     "see": "Finds the part, and one that could be.",
+     "means": "Your child may see that one story can hold both.",
+     "next": "Let your child add one more thing that could not happen."
+    },
+    {
+     "see": "Says the whole story could not happen.",
+     "means": "One such part colors the rest.",
+     "next": "Go back to one ordinary part and ask, \"And this?\""
+    },
+    {
+     "see": "Names a part that could happen but is odd.",
+     "means": "Unusual can feel impossible.",
+     "next": "Say, \"It is rare, and it could be. Is there one that nobody could do?\""
+    },
+    {
+     "see": "Tells the part they liked best.",
+     "means": "The question may have slipped by.",
+     "next": "Say, \"I like that too. Could it really happen? What would stop it?\""
+    }
+   ]
+  },
+  "make-it-impossible": {
+   "title": "Only in a story",
+   "materials": "Nothing needed. It is good on a walk or in a line.",
+   "setup": "Say something ordinary: \"{line}\" Show once with another line: \"I ate an apple. The apple ate my hat.\"",
+   "say": "Say, \"Change it so it could only happen in stories.\" Then say, \"Now change it back so it could happen.\"",
+   "watch": [
+    {
+     "see": "Makes one that nobody could do.",
+     "means": "Your child may know where the line is.",
+     "next": "Ask, \"What would happen next in that story?\""
+    },
+    {
+     "see": "Uses your example with one word changed, such as \"The soup ate my hat.\"",
+     "means": "Your child may be copying the example, or may have the idea.",
+     "next": "Say, \"Now one where nobody eats anything.\""
+    },
+    {
+     "see": "Makes one that is odd but could be, such as soup for breakfast.",
+     "means": "Unusual and impossible are close.",
+     "next": "Say, \"That could happen. Can you go further, so that nobody could do it?\""
+    },
+    {
+     "see": "Says something that is not linked.",
+     "means": "Your child is enjoying the idea.",
+     "next": "Take their idea and ask, \"Could that really happen? Why not?\""
+    },
+    {
+     "see": "Is stuck.",
+     "means": "Starting from nothing is hard.",
+     "next": "Offer a helper: \"What if it could talk? What if it was as big as a house?\""
+    }
+   ],
+   "safety": "Near a road, hold hands. The game can wait."
+  },
+  "true-inside": {
+   "title": "Something true inside",
+   "materials": "Nothing needed.",
+   "setup": "Tell it once: \"{story}\"",
+   "say": "Ask, \"What in this story could never happen?\" It could be {never}. Then ask, \"What in it do people really feel or do?\" For example: {people}.",
+   "watch": [
+    {
+     "see": "Finds something that people really feel or do.",
+     "means": "Your child may see that a made-up story can hold something true.",
+     "next": "Ask, \"Do you know another story like that?\""
+    },
+    {
+     "see": "Says nothing in it is real.",
+     "means": "That is right about the things in it. The feeling is harder to spot.",
+     "next": "Ask, \"Could a person be like that? How?\""
+    },
+    {
+     "see": "Tells about a time of their own.",
+     "means": "Your child found the true part.",
+     "next": "Listen, then say, \"So that bit is true for people too.\""
+    },
+    {
+     "see": "Only likes the funny part.",
+     "means": "Your child enjoyed the story.",
+     "next": "That is fine. Ask one question, then stop."
+    }
+   ]
+  }
+ }
+}

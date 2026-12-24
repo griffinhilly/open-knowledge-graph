@@ -1,0 +1,177 @@
+{
+ "title": "Being proud of yourself",
+ "intro": "Proud is a good feeling some people get about something they did, made, tried or stood by. Your child is learning that nobody has to win or be best, and that not feeling proud is fine too. Nobody has to earn being loved.",
+ "errors": {},
+ "tasks": {
+  "lulu-came-last": {
+   "title": "Lulu's story",
+   "materials": "A toy to be Lulu, and other toys if you like.",
+   "setup": "Act out this story: {event}.",
+   "say": "\"Is there anything here Lulu could be proud of? What?\" Then ask, \"And could something else be true too, such as sad or cross?\" One possible answer is that {maybe}. Lulu goes along with your child's answer, such as \"Yes, a bit of both\" or \"No, today I am just sad, and that is fine.\"",
+   "watch": [
+    {
+     "see": "Finds something Lulu did.",
+     "means": "Your child may see that there is more than winning.",
+     "next": "Ask, \"What might Lulu say to herself?\""
+    },
+    {
+     "see": "Says there is nothing.",
+     "means": "That is a fair answer. Your child may be going by the result.",
+     "next": "Say, \"Tell me again what Lulu did, one thing after the other.\" Stop at the part that was hard."
+    },
+    {
+     "see": "Says Lulu is sad.",
+     "means": "That is a true answer.",
+     "next": "Say, \"Yes, that may be. Can she be sad and proud as well?\""
+    },
+    {
+     "see": "Makes it all come out well.",
+     "means": "Your child likes a good ending.",
+     "next": "That is fine. Then ask about the story as it was first."
+    },
+    {
+     "see": "Says, \"I can do that!\"",
+     "means": "Your child is thinking of their own doing.",
+     "next": "Listen. Then go back to Lulu if your child wants."
+    }
+   ],
+   "safety": "Keep it a made-up story. Do not use it to talk about a real child who lost."
+  },
+  "four-ways-to-be-proud": {
+   "title": "Ways to look proud",
+   "materials": "A toy. You also need {need}.",
+   "setup": "Say, \"Toy has just {did}, and Toy is proud.\" Act it out: Toy {shows}.",
+   "say": "\"What do you see Toy do?\" Then ask, \"How else could somebody show that they are proud? Show me with Toy, or act it as if you were Toy.\" Find two or three more ways. Then tell what Toy says: \"{says}\" Ask, \"Does everybody have to show it?\"",
+   "watch": [
+    {
+     "see": "Shows two or more different ways.",
+     "means": "Your child may know that one feeling can look many ways.",
+     "next": "Show a very quiet one and see whether your child spots it."
+    },
+    {
+     "see": "Shows only the loud way, with arms up.",
+     "means": "It is the one seen most in pictures.",
+     "next": "Ask, \"And if somebody is shy?\""
+    },
+    {
+     "see": "Says Toy is not proud, because of how Toy acts.",
+     "means": "Your child may think there is one proper look.",
+     "next": "Tell again what Toy says. Toy knows best."
+    },
+    {
+     "see": "Does not know the word proud.",
+     "means": "The word may be new, or your family may have another name for it.",
+     "next": "Say, \"Glad about something you did.\" Use the word your family uses."
+    }
+   ],
+   "safety": "Clear the floor for jumping. Do not ask your child to show their own pride."
+  },
+  "glad-but-not-better": {
+   "title": "Proud without putting down",
+   "materials": "Two toys to be Pip and Mo.",
+   "setup": "Pip says, \"{brag}\" Mo's head goes down.",
+   "say": "\"Which bit of that made Mo's head go down?\" Then say, \"Pip is really proud. How can Pip say it and leave that bit out?\" Your child says it for Pip. One way is \"{mended}\" Mo looks up and says, \"Tell me how you did it!\"",
+   "watch": [
+    {
+     "see": "Keeps what Pip did and leaves Mo out of it.",
+     "means": "Your child may hear the difference between telling and putting down.",
+     "next": "Let your child make up a proud line of their own for Pip."
+    },
+    {
+     "see": "Says Pip should say nothing.",
+     "means": "Your child may think that being proud is not nice.",
+     "next": "Say, \"Pip may be glad and say so. Only the part about Mo hurts.\""
+    },
+    {
+     "see": "Lets Pip say that Mo is good too.",
+     "means": "It is a kind idea.",
+     "next": "Fine, if Mo likes it. Pip's own news may stay as well."
+    },
+    {
+     "see": "Lets Mo answer with something even bigger.",
+     "means": "That is how it often goes.",
+     "next": "Laugh, and ask, \"And now whose head goes down?\""
+    },
+    {
+     "see": "Says the same as Pip did.",
+     "means": "The two may sound alike to your child.",
+     "next": "Say both ways one after the other. Let Mo act each time."
+    }
+   ],
+   "safety": "Use toys only. Do not use this to scold a child who has just boasted."
+  },
+  "how-did-you-do-it": {
+   "title": "How did you do it",
+   "materials": "Your hand as a microphone. Use a toy one or a spoon only while sitting at home.",
+   "setup": "Find a moment {when}. Your child is the reporter first, and you answer.",
+   "say": "Your child asks, or you help with the question: \"What did you do that was hard for you? How did you do it?\" Tell a small true thing, such as \"{mine}.\" Then ask, \"Would you like to be asked too?\" If so, say what you saw, such as \"You put your shoes on. How did you do that?\" Then listen. There is no need to say \"well done.\"",
+   "watch": [
+    {
+     "see": "Tells how, step by step.",
+     "means": "Your child knows what they did.",
+     "next": "Say back one thing your child told you: \"So first you ..., and then it went on.\""
+    },
+    {
+     "see": "Tells of something that seems small, or easy.",
+     "means": "Your child decides what counts.",
+     "next": "Ask, \"What was that like?\""
+    },
+    {
+     "see": "Tells of something that did not happen.",
+     "means": "Your child is wishing out loud, which is common.",
+     "next": "Say, \"You would like that. And what is already so?\""
+    },
+    {
+     "see": "Says \"nothing,\" or \"I cannot do anything.\"",
+     "means": "Your child may be tired, shy or feeling low.",
+     "next": "Say one plain thing you saw today, then leave it. If your child often says so and seems sad, talk to your child's doctor."
+    },
+    {
+     "see": "Only wants to be the reporter.",
+     "means": "Asking is taking part.",
+     "next": "Answer as long as your child likes."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Keep this as a talk with no testing and no score. Do not compare your child with brothers, sisters or friends. Use a spoon only while sitting, never while walking or in a car."
+  },
+  "a-place-for-it": {
+   "title": "A place for it",
+   "materials": "Something your child has made, done or found: {thing}.",
+   "setup": "Let your child choose it. You may offer two or three to choose from.",
+   "say": "\"This one is yours. What shall we do with it?\" Your child decides: up on a wall or shelf, in a box, given to somebody, sent as a photo to someone you know well, or away with it. Ask, \"Who may see it?\" If your child wants, write down what they say about it, in their words.",
+   "watch": [
+    {
+     "see": "Knows at once where it goes.",
+     "means": "Your child has a plan for it.",
+     "next": "Do it that way."
+    },
+    {
+     "see": "Chooses one you would not have chosen.",
+     "means": "Your child sees something else in it.",
+     "next": "Say, \"Tell me about this one.\""
+    },
+    {
+     "see": "Wants to throw it away.",
+     "means": "Your child may be done with it.",
+     "next": "That is fine. Ask once if you may keep a photo."
+    },
+    {
+     "see": "Asks, \"Is it good?\"",
+     "means": "Your child would like to know what you see.",
+     "next": "Say one true thing you see in it, such as a color, a line or a shape. Then ask, \"What do you like about it?\""
+    },
+    {
+     "see": "Does not want to choose.",
+     "means": "Not today.",
+     "next": "Leave it."
+    }
+   ],
+   "safety": "Keep pins and thumbtacks where a small child cannot reach them. No climbing on chairs to hang it. Ask your child before you show or send it, and do not send it to people you do not know. Small finds and blocks are a choking risk for a child under 3 or one who mouths things. Use leaves only from plants you know are safe. Nothing goes in the mouth. Wash hands after handling leaves and stones."
+  }
+ }
+}

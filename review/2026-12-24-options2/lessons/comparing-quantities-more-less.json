@@ -1,0 +1,11 @@
+{
+ "id": "comparing-quantities-more-less",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"She confused the size of individual objects with the total count of objects in the group\"",
+   "new": "    - \"She mixed up how big the blocks are with how many there are\"",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

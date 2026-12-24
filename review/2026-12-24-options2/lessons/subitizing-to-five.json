@@ -1,0 +1,17 @@
+{
+ "id": "subitizing-to-five",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"The child recognized the whole group at once using a familiar pattern\"",
+   "new": "    - \"The child saw the whole familiar pattern at once\"",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"A familiar pattern can be named without counting each dot\"",
+   "new": "    - \"You can name it without counting each dot\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

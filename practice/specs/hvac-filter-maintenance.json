@@ -1,0 +1,484 @@
+{
+ "topic": "hvac-filter-maintenance",
+ "understand": {
+  "job": "the filter catches dust before the air reaches the fan",
+  "clog": "a full filter lets little air through: the rooms get less warm or cool air, and the machine wears",
+  "rule": "look every month, change it when it is dark gray, and after three months at the latest, unless its maker says otherwise",
+  "fit": "same size, arrow toward the machine, not denser than the system can take",
+  "who": "a grown-up switches the system off, opens it, looks and changes the filter; a child knows the rule, keeps the log, reminds and keeps away from the machine"
+ },
+ "can": {
+  "when": {
+   "claim": "transfer",
+   "does": "uses the rule for changing"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "knows what a filter does and what goes wrong"
+  },
+  "model": {
+   "claim": "explain",
+   "does": "shows that catching more lets less through"
+  },
+  "look": {
+   "claim": "produce",
+   "does": "reads a filter from its date, shade, size and arrow and says what to do"
+  }
+ },
+ "errors": {
+  "looks-clean": {
+   "looks": "goes by the look and forgets the date",
+   "suggests": "may think dust always shows",
+   "next": "say: when three months are over, it goes, clean or not"
+  },
+  "changes-too-early": {
+   "looks": "throws out a filter that is still good",
+   "suggests": "may think newer is always better",
+   "next": "read the rule again: dark gray, or three months"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look at a picture together and ask what it does"
+  },
+  "mixes-up-near-ones": {
+   "looks": "chooses a thing that is close to the right one",
+   "suggests": "may mix up two names",
+   "next": "look at both things side by side"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more heat or more of a thing",
+   "suggests": "may think more always works better",
+   "next": "ask: what does the extra do to the thing itself?"
+  },
+  "skips-a-step": {
+   "looks": "goes on before something is ready or checked",
+   "suggests": "may be in a hurry to see the result",
+   "next": "ask: what should be checked before the next step?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "trusts-the-clock-only": {
+   "looks": "goes by the date alone",
+   "suggests": "may think every filter fills at the same speed",
+   "next": "say: three months is the latest day; full means now | ask: what fills a filter sooner?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks from outside",
+   "suggests": "may think you can see heat, germs or danger",
+   "next": "ask: what can we not see here? how could we find out safely?"
+  }
+ },
+ "lines": {
+  "filter": "the rule: change it when it is dark gray, and after three months at the latest | what does the grown-up do?",
+  "filter.now": "three months are over",
+  "filter.wait": "three months are not over, and dust has not filled it",
+  "filter.dark": "dark gray means full of dust | full is full, whatever the date",
+  "air.job": "what does it do?",
+  "air.job.why": "the air passes through it, and the dust stays in it",
+  "air.full": "what do you notice in the rooms?",
+  "air.full.why": "little air gets through, so little heat reaches the rooms",
+  "air.arrow": "where must it point?",
+  "air.arrow.why": "the arrow shows the way the air flows: from the room into the machine",
+  "air.size": "will that do?",
+  "air.size.why": "air takes the easy way through the gap and carries the dust along",
+  "air.dense": "what should they find out first?",
+  "air.dense.why": "a dense filter holds back more air; health experts like 13 or the highest the system can handle; the manual or a technician tells",
+  "air.none": "what does the grown-up do?",
+  "air.none.why": "with no filter the dust goes into the machine; a towel blocks the air",
+  "air.off": "what comes first?",
+  "air.off.why": "a running fan sucks in dust and loose things",
+  "air.dog": "where must it be changed earlier?",
+  "air.dog.why": "hair and dust fill it sooner; the monthly look shows it",
+  "air.ice": "what does the grown-up do?",
+  "air.ice.why": "too little air can make it freeze; a dirty filter is one cause; a technician finds others"
+ },
+ "tasks": [
+  {
+   "id": "change-it-now",
+   "can": "when",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "filter",
+    "groups": {
+     "now": "change it now",
+     "wait": "leave it in and look again next month"
+    },
+    "items": [
+     {
+      "t": "put in January 5, today is May 2, looks clean",
+      "g": "now",
+      "e": {
+       "wait": "looks-clean"
+      }
+     },
+     {
+      "t": "put in March 1, today is June 20, a little gray",
+      "g": "now",
+      "e": {
+       "wait": "looks-clean"
+      }
+     },
+     {
+      "t": "put in June 10, today is October 1, looks clean",
+      "g": "now",
+      "e": {
+       "wait": "looks-clean"
+      }
+     },
+     {
+      "t": "put in April 2, today is May 1, dark gray",
+      "g": "now",
+      "e": {
+       "wait": "looks-clean"
+      },
+      "w": "dark"
+     },
+     {
+      "t": "put in July 1, today is August 3, dark gray, two dogs at home",
+      "g": "now",
+      "e": {
+       "wait": "looks-clean"
+      },
+      "w": "dark"
+     },
+     {
+      "t": "put in September 1, today is September 28, dark gray",
+      "g": "now",
+      "e": {
+       "wait": "looks-clean"
+      },
+      "w": "dark"
+     },
+     {
+      "t": "put in February 1, today is June 1, light gray",
+      "g": "now",
+      "e": {
+       "wait": "looks-clean"
+      }
+     },
+     {
+      "t": "put in May 15, today is September 1, white",
+      "g": "now",
+      "e": {
+       "wait": "looks-clean"
+      }
+     },
+     {
+      "t": "put in October 1, today is November 2, dark gray after building work",
+      "g": "now",
+      "e": {
+       "wait": "looks-clean"
+      },
+      "w": "dark"
+     },
+     {
+      "t": "put in August 8, today is December 24, light gray",
+      "g": "now",
+      "e": {
+       "wait": "looks-clean"
+      }
+     },
+     {
+      "t": "put in March 1, today is April 1, light gray",
+      "g": "wait",
+      "e": {
+       "now": "changes-too-early"
+      }
+     },
+     {
+      "t": "put in January 10, today is February 12, nearly white",
+      "g": "wait",
+      "e": {
+       "now": "changes-too-early"
+      }
+     },
+     {
+      "t": "put in June 5, today is July 1, light gray, one cat at home",
+      "g": "wait",
+      "e": {
+       "now": "changes-too-early"
+      }
+     },
+     {
+      "t": "put in October 3, today is December 1, light gray",
+      "g": "wait",
+      "e": {
+       "now": "changes-too-early"
+      }
+     },
+     {
+      "t": "put in April 20, today is June 2, a little gray",
+      "g": "wait",
+      "e": {
+       "now": "changes-too-early"
+      }
+     },
+     {
+      "t": "put in May 1, today is May 30, white",
+      "g": "wait",
+      "e": {
+       "now": "changes-too-early"
+      }
+     },
+     {
+      "t": "put in July 4, today is September 1, light gray",
+      "g": "wait",
+      "e": {
+       "now": "changes-too-early"
+      }
+     },
+     {
+      "t": "put in November 1, today is November 20, a little gray",
+      "g": "wait",
+      "e": {
+       "now": "changes-too-early"
+      }
+     },
+     {
+      "t": "put in August 1, today is October 5, nearly white",
+      "g": "wait",
+      "e": {
+       "now": "changes-too-early"
+      }
+     },
+     {
+      "t": "put in February 14, today is April 1, light gray",
+      "g": "wait",
+      "e": {
+       "now": "changes-too-early"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "filter-sense",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "air",
+    "items": [
+     {
+      "id": "job",
+      "show": "A filter sits where the room air goes back into the heating.",
+      "a": "It catches dust before the fan",
+      "no": {
+       "It makes the air warm": "does-not-know-it-yet",
+       "It keeps out the cold wind": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "full",
+      "show": "The filter is thick with dust. The heating runs all day.",
+      "a": "They stay cooler than usual",
+      "no": {
+       "They get far too hot for anybody to sit in": "does-not-know-it-yet",
+       "They smell of fresh air": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "arrow",
+      "show": "The new filter has an arrow on its frame.",
+      "a": "Toward the fan and the furnace",
+      "no": {
+       "Toward the room, where the air comes out": "mixes-up-near-ones",
+       "Up, always": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "size",
+      "show": "The old frame says 16 x 25 x 1. The shop has only 16 x 20 x 1.",
+      "a": "No, dusty air would go round it",
+      "no": {
+       "Yes, a gap lets in more air": "more-is-better",
+       "Yes, if you push it tightly to one side": "skips-a-step"
+      }
+     },
+     {
+      "id": "dense",
+      "show": "Filters have a number. A higher one catches smaller dust. A family wants the highest.",
+      "a": "What the system can take",
+      "no": {
+       "What color it has": "does-not-know-it-yet",
+       "Nothing, higher is better": "more-is-better"
+      }
+     },
+     {
+      "id": "none",
+      "show": "The old filter is out. The new one comes in a week.",
+      "a": "Leave the system off or put the old one back",
+      "no": {
+       "Run it with no filter, since a week is not very long": "skips-a-step",
+       "Put a bath towel in the slot": "stays-in-danger"
+      }
+     },
+     {
+      "id": "off",
+      "show": "A grown-up wants to change the filter. The fan is blowing.",
+      "a": "Switch the system off",
+      "no": {
+       "Pull quickly while it blows": "skips-a-step",
+       "Hold the door open with a stick": "stays-in-danger"
+      }
+     },
+     {
+      "id": "dog",
+      "show": "Two homes have the same filter. In one live two long-haired dogs.",
+      "a": "In the home with the dogs",
+      "no": {
+       "In the home without dogs": "does-not-know-it-yet",
+       "In both on the same day": "trusts-the-clock-only"
+      }
+     },
+     {
+      "id": "ice",
+      "show": "In summer there is ice on the pipe of the air conditioner.",
+      "a": "Switch it off and check the filter",
+      "no": {
+       "Chip the ice off with a knife": "stays-in-danger",
+       "Be glad, it cools well": "goes-by-the-look"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pour-through-it",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "one paper coffee filter",
+      "two": "three paper coffee filters, one inside the other",
+      "out": "three layers let the water through more slowly"
+     },
+     {
+      "one": "a clean paper coffee filter",
+      "two": "a paper coffee filter with two spoons of wet coffee grounds in it",
+      "out": "the full one is slower, and that is what a dirty filter does"
+     },
+     {
+      "one": "a piece of net",
+      "two": "a paper coffee filter",
+      "out": "the net is fast and lets fine grounds through; the paper is slower and holds them back"
+     }
+    ]
+   },
+   "materials": "A funnel, a plastic jar, cold water, a measuring cup, a clock, a spoon of coffee grounds for each try, paper coffee filters and a piece of net",
+   "setup": "water stands for air, and coffee grounds stand for dust | set the funnel in the jar | the two filters today: {one}, and {two}",
+   "ask": "\"Bet: which one lets the water through faster?\" | your child stirs a spoon of coffee grounds into half a cup of cold water, pours it into the first filter and counts the seconds | then your child does the same with the second | likely: {out} | ask, \"Which one catches more? | which one lets more through? | what does the fan of the heating have to do when the filter is full?\" (Work harder.) \"So why not simply take the thickest filter?\"",
+   "watch": [
+    {
+     "see": "says that more catching means less flow",
+     "means": "your child may see both sides of a filter",
+     "next": "ask, \"How do people choose, then?\" (They ask what the system can take.)"
+    },
+    {
+     "see": "presses the water through with a spoon",
+     "means": "the fan has to do the same",
+     "next": "say, \"You just did what the machine does | it wears out sooner.\""
+    },
+    {
+     "see": "sees no difference",
+     "means": "there may be too little water or too few grounds",
+     "next": "take a full cup and count again"
+    }
+   ],
+   "safety": "wipe the floor | put the grounds in the trash"
+  },
+  {
+   "id": "filter-detective",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "date": "put in on March 1, and today is June 15",
+      "shade": "light gray",
+      "size": "16 x 25 x 1",
+      "order": "change it, because three months are over, even if it does not look full"
+     },
+     {
+      "date": "put in on October 1, and today is October 30",
+      "shade": "dark gray",
+      "size": "20 x 20 x 1",
+      "order": "change it, because dark gray means full, whatever the date"
+     },
+     {
+      "date": "put in on May 1, and today is June 1",
+      "shade": "light gray",
+      "size": "16 x 20 x 1",
+      "order": "leave it in and look again next month"
+     },
+     {
+      "date": "the day is missing, and nobody knows it",
+      "shade": "gray",
+      "size": "14 x 20 x 1",
+      "order": "change it, write the date on the new one and start fresh"
+     }
+    ]
+   },
+   "materials": "paper, a pencil and a calendar",
+   "setup": "sit at the table and draw a filter as a frame with folds in it | shade it with the pencil: {shade} | write the size on the edge: {size} | draw an arrow and the words \"air flow\" | then read the note aloud: {date}",
+   "ask": "\"You are the filter detective | what does the grown-up do with this one?\" | answer: {order} | \"What do you write on the shopping list?\" (The size, exactly as it stands on the edge.) \"Which way does the arrow go?\" (With the air, toward the fan and the furnace.) Then ask for your own home: which kind of filter is there, if any, and when was it changed? | tell your child, who writes a reminder on the calendar for next month",
+   "watch": [
+    {
+     "see": "checks both date and shade",
+     "means": "your child may use the whole rule",
+     "next": "your child is now the family's filter reminder"
+    },
+    {
+     "see": "goes by the shade alone",
+     "means": "it is easier to see",
+     "next": "ask, \"When was it put in?\""
+    },
+    {
+     "see": "says to shake or wash it",
+     "means": "that seems to save money",
+     "next": "say, \"A paper filter does not get clean that way | only the kinds marked washable do.\""
+    },
+    {
+     "see": "wants to see the real one",
+     "means": "your child is curious",
+     "next": "say, \"I look at it when the system is off, and I tell you what I see.\""
+    }
+   ],
+   "safety": "paper only | nobody opens the system for this card"
+  }
+ ],
+ "left_out": {
+  "looking at the real filter": "fan, power, dust and sometimes gas; a grown-up looks and tells",
+  "energy numbers": "hard to check at home"
+ },
+ "sources": [
+  "https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist",
+  "https://www.carrier.com/us/en/residential/hvac-resources/furnaces/changing-furnace-filters/",
+  "https://www.epa.gov/indoor-air-quality-iaq/what-merv-rating",
+  "https://www.energy.gov/sites/prod/files/HomeCooling101-final.pdf (summary only)"
+ ]
+}

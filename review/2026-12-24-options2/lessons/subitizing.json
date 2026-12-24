@@ -1,0 +1,17 @@
+{
+ "id": "subitizing",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Subitizing — seeing how many there are at a glance, without counting\"",
+   "new": "    - \"Subitizing — seeing how many at a glance\"",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"Only small groups can be seen at a glance, about three or four for young children and about four for adults; for more, people count or see smaller groups, and that is not a fault of the student\"",
+   "new": "    - \"Only about four can be seen at a glance, even by adults, so counting or grouping is no fault\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

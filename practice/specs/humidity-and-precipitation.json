@@ -1,0 +1,375 @@
+{
+ "topic": "humidity-and-precipitation",
+ "understand": {
+  "vapor": "there is water in the air as a gas nobody can see; how much there is, is the humidity",
+  "warm": "warm air can have more of it than cold air; when air cools enough, drops form",
+  "kinds": "what lands depends on how warm or cold the air is on the way down",
+  "feel": "in damp air sweat and laundry dry slowly"
+ },
+ "can": {
+  "names": {
+   "claim": "recognize",
+   "does": "knows the names for water that comes out of the air"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains damp and dry air in everyday cases"
+  },
+  "wet": {
+   "claim": "explain",
+   "does": "measures how damp the air is with a wet and a dry thermometer"
+  },
+  "fog": {
+   "claim": "transfer",
+   "does": "finds the temperature at which drops form"
+  }
+ },
+ "errors": {
+  "damp-means-rain": {
+   "looks": "thinks damp air means rain now",
+   "suggests": "before rain it often feels damp",
+   "next": "ask: what else must happen before drops can fall?"
+  },
+  "vapor-can-be-seen": {
+   "looks": "thinks steam, mist or cloud is the gas",
+   "suggests": "we say that a kettle steams",
+   "next": "what you see is drops; the gas itself is clear"
+  },
+  "warm-and-cold-swapped": {
+   "looks": "has cold air hold more water, or drops form when air warms",
+   "suggests": "cold and wet go together",
+   "next": "ask: which cup gets wet outside, the cold one or the warm one?"
+  },
+  "drying-needs-heat": {
+   "looks": "looks only at warmth when things dry",
+   "suggests": "the sun dries things fast",
+   "next": "ask: could a cold, dry wind dry a shirt too?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "the two are easily mixed up",
+   "next": "ask: what is the difference between these two? say it in one sentence each"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name that does not fit the clue",
+   "suggests": "may not know this word yet",
+   "next": "look the word up in the lesson, then make a clue for it yourself"
+  }
+ },
+ "lines": {
+  "water-names": "what is it called?",
+  "water-names.snow": "below freezing all the way: snow",
+  "water-names.rain": "warm enough all the way down: rain",
+  "water-names.sleet": "snow melts a little in a warm layer and freezes again in deep cold air near the ground: sleet",
+  "water-names.freezing-rain": "the cold layer near the ground is so thin that the drops freeze only when they land",
+  "water-names.hail": "strong winds in the storm cloud hold the ice up, water freezes onto it, and it grows",
+  "water-names.dew": "the grass cools the air beside it, and drops form right there; nothing has fallen",
+  "water-names.frost": "the glass is below freezing, and the gas turns to ice on it; nothing has fallen",
+  "water-names.fog": "air near the ground has cooled so far that tiny drops float in it",
+  "water-names.flip": "what is this?",
+  "humid-why.sticky": "why?",
+  "humid-why.sticky.why": "sweat cools you when it turns to gas; damp air slows that",
+  "humid-why.laundry": "on which day may it dry faster?",
+  "humid-why.laundry.why": "in fog the air already has about all the water it can have",
+  "humid-why.kettle": "where is the water a gas?",
+  "humid-why.kettle.why": "the gas cannot be seen; the mist is tiny drops; look from far away: steam burns",
+  "humid-why.mountain": "why does it rain on the first side?",
+  "humid-why.mountain.why": "cool air can keep less water as a gas, so clouds and rain form",
+  "humid-why.hundred": "what do you expect in the next few minutes?",
+  "humid-why.hundred.why": "the air must rise and cool, and drops must grow, before rain falls",
+  "humid-why.winter": "what is true of the warm air inside?",
+  "humid-why.winter.why": "the same bit of water is in it, but warm air could have much more, so it dries your lips",
+  "humid-why.glasses": "what happened?",
+  "humid-why.glasses.why": "the cold glass cools the air beside it, and drops form",
+  "humid-why.dewnight": "why is it wet?",
+  "humid-why.dewnight.why": "dew does not fall; it forms where it is",
+  "humid-why.layers": "what lands?",
+  "humid-why.layers.why": "it melts a little and freezes again before it lands"
+ },
+ "tasks": [
+  {
+   "id": "what-is-it-called",
+   "can": "names",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "water-names",
+    "pairs": [
+     {
+      "q": "flakes of ice crystals that never melt on the way down",
+      "a": "snow",
+      "near": [
+       "sleet",
+       "frost"
+      ],
+      "w": "snow"
+     },
+     {
+      "q": "drops of water that fall through air above freezing",
+      "a": "rain",
+      "near": [
+       "freezing rain",
+       "dew"
+      ],
+      "w": "rain"
+     },
+     {
+      "q": "drops that freeze to small ice balls before they land",
+      "a": "sleet",
+      "near": [
+       "hail",
+       "freezing rain"
+      ],
+      "w": "sleet"
+     },
+     {
+      "q": "drops that land liquid and turn to a sheet of ice at once",
+      "a": "freezing rain",
+      "near": [
+       "sleet",
+       "rain"
+      ],
+      "w": "freezing-rain"
+     },
+     {
+      "q": "lumps of ice that grow inside a thunderstorm",
+      "a": "hail",
+      "near": [
+       "sleet",
+       "snow"
+      ],
+      "w": "hail"
+     },
+     {
+      "q": "drops that form on cool grass on a clear night",
+      "a": "dew",
+      "near": [
+       "frost",
+       "rain"
+      ],
+      "w": "dew"
+     },
+     {
+      "q": "white ice crystals that form on a freezing car window",
+      "a": "frost",
+      "near": [
+       "snow",
+       "dew"
+      ],
+      "w": "frost"
+     },
+     {
+      "q": "a cloud that lies on the ground",
+      "a": "fog",
+      "near": [
+       "dew",
+       "rain"
+      ],
+      "w": "fog"
+     }
+    ],
+    "flip": true
+   },
+   "items": 8
+  },
+  {
+   "id": "damp-or-dry",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "humid-why",
+    "items": [
+     {
+      "id": "sticky",
+      "show": "Two days are equally warm. On the damp day you feel much hotter.",
+      "a": "Your sweat dries too slowly to cool you.",
+      "no": {
+       "Damp air is really much hotter air.": "drying-needs-heat",
+       "The drops in the air burn your skin.": "vapor-can-be-seen"
+      }
+     },
+     {
+      "id": "laundry",
+      "show": "Laundry hangs outside on a warm, foggy day and on a cool, dry, windy day.",
+      "a": "On the cool, dry, windy one",
+      "no": {
+       "On the warm, foggy one": "drying-needs-heat",
+       "Never, unless the sun shines": "drying-needs-heat"
+      }
+     },
+     {
+      "id": "kettle",
+      "show": "Above the spout of a kettle there is a clear gap, and only then white mist.",
+      "a": "In the clear gap",
+      "no": {
+       "In the white mist": "vapor-can-be-seen",
+       "Nowhere, as gas is not wet": "vapor-can-be-seen"
+      }
+     },
+     {
+      "id": "mountain",
+      "show": "Damp wind is pushed up a mountain. It rains on that side. The other side is dry.",
+      "a": "The air cools as it climbs.",
+      "no": {
+       "The air gets warmer as it climbs.": "warm-and-cold-swapped",
+       "The rock soaks the wind with water.": "damp-means-rain"
+      }
+     },
+     {
+      "id": "hundred",
+      "show": "The weather page says: humidity 95 percent. The sky is blue.",
+      "a": "It may well stay dry; there is no cloud.",
+      "no": {
+       "Rain, as the air is nearly full.": "damp-means-rain",
+       "It must rain as soon as it is 100 percent.": "damp-means-rain"
+      }
+     },
+     {
+      "id": "winter",
+      "show": "In winter you heat the cold air that comes in from outside. Your lips get dry.",
+      "a": "It could take up much more water.",
+      "no": {
+       "It is wetter than the air outside.": "warm-and-cold-swapped",
+       "The heater has eaten the oxygen.": "drying-needs-heat"
+      }
+     },
+     {
+      "id": "glasses",
+      "show": "You come from the cold into a warm kitchen. Your glasses go white.",
+      "a": "Gas from the air became drops.",
+      "no": {
+       "Drops from outside have melted on them.": "warm-and-cold-swapped",
+       "You see the gas itself on them.": "vapor-can-be-seen"
+      }
+     },
+     {
+      "id": "dewnight",
+      "show": "The evening is damp and clear. In the morning the grass is wet, and it has not rained.",
+      "a": "Air cooled, and dew formed.",
+      "no": {
+       "The grass sweated in the warm night.": "warm-and-cold-swapped",
+       "A cloud must have passed unseen.": "damp-means-rain"
+      }
+     },
+     {
+      "id": "layers",
+      "show": "Snow falls from a cloud, goes through a thin warm layer and then through deep, cold air.",
+      "a": "Small balls of ice: sleet",
+      "no": {
+       "Large soft flakes: snow": "warm-and-cold-swapped",
+       "Warm drops: summer rain": "warm-and-cold-swapped"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "wet-thermometer",
+   "can": "wet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "spot": "in the living room, then in the bathroom right after a shower",
+      "r": "the gap is bigger in the living room; in the damp bathroom the two are nearly the same (wipe the tip dry before the first reading: it may fog up)"
+     },
+     {
+      "spot": "indoors on a heated winter day, then outside in the shade on a mild, rainy day",
+      "r": "the gap is bigger in the dry heated room"
+     },
+     {
+      "spot": "indoors, once without fanning and with a longer wait, then with fanning",
+      "r": "fanning makes the wet one drop faster and a bit lower; it hardly changes the dry one"
+     }
+    ]
+   },
+   "materials": "a thermometer without mercury that has a bulb or a probe tip, such as a garden or kitchen one, and that shows room warmth (many for meat start too high) | not a digital room display (water ruins it) and not a fever thermometer (it shows only body warmth) | a small piece of cotton cloth | water that has stood in the room for an hour | a piece of cardboard as a fan | paper and pencil",
+   "setup": "read the dry thermometer | then wrap the tip in the wet cloth and fan it gently with a piece of cardboard for three to five minutes, until the number stays the same | read again: the difference is the gap",
+   "ask": "ask before: will the wet one show more, less or the same? | usual result: less, since drying takes warmth away | ask: when would the gap be small? | do it {spot} | usual result: {r} | ask: so what does a big gap tell us? | dry air: water dries fast into it | ask: why do you feel cold when you step out of the pool?",
+   "watch": [
+    {
+     "see": "says big gap, dry air",
+     "means": "can read the test",
+     "next": "ask: what gap would you expect in fog? (hardly any)"
+    },
+    {
+     "see": "says the water was cold",
+     "means": "a fair idea",
+     "next": "use water as warm as the room, and wait: the wet one still drops"
+    },
+    {
+     "see": "no gap at all",
+     "means": "very damp air, or read too soon",
+     "next": "wait longer, or fan it"
+    }
+   ],
+   "safety": "thermometer without mercury; a broken glass one is a job for a grown-up | shower room: hot water and wet floor: you turn the taps, wipe the floor | electric things stay away from water"
+  },
+  {
+   "id": "when-does-it-fog",
+   "can": "fog",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "day": "today, and again on a day that feels sticky",
+      "r": "on the damp day the cup fogs sooner, with less ice"
+     },
+     {
+      "day": "in the kitchen after cooking, with the stove off and cool, and in a bedroom",
+      "r": "in the kitchen it usually fogs sooner"
+     }
+    ]
+   },
+   "materials": "a shiny metal cup or an empty, clean metal can with a smooth rim | room-warm water | small pieces of ice and a spoon | a thermometer without mercury",
+   "setup": "fill the cup half with water | wipe the outside dry | add ice piece by piece and stir | draw a finger across the outside now and then",
+   "ask": "ask before: will it fog? at how many degrees? | stop when your finger leaves a track; read the thermometer | write down room, time and number | do it {day} | usual result: {r} | say: that number is called the dew point | ask: what does a high dew point tell about the air? | it has a lot of water in it | if no fog comes: the air is very dry; that is a result as well",
+   "watch": [
+    {
+     "see": "links the number to how damp the air is",
+     "means": "uses a measurement as evidence",
+     "next": "ask: what happens outside on a night that gets colder than this number? (dew or fog)"
+    },
+    {
+     "see": "says the cup leaks",
+     "means": "many people think so",
+     "next": "ask: why was it dry before the ice went in?"
+    },
+    {
+     "see": "adds all the ice at once",
+     "means": "then you miss the moment",
+     "next": "start again with one small piece at a time"
+    }
+   ],
+   "safety": "can: you check the rim for sharp edges | ice: choking risk for a child under 3 or one who mouths things; take it with a dry cloth or a spoon, not with wet hands | you breathe away from the cup, or it fogs from that | wipe up water"
+  }
+ ],
+ "left_out": {
+  "evaporation, condensation, precipitation as words": "covered by water-cycle-basics",
+  "where drops on a cold cup come from": "covered by water-as-solid-liquid-gas",
+  "kinds of clouds": "covered by clouds-and-rain"
+ },
+ "sources": [
+  "http://www.nssl.noaa.gov/education/svrwx101/winter/types/",
+  "https://www.weather.gov/safety/lightning-safety-overview",
+  "https://www.nssl.noaa.gov/education/svrwx101/hail/"
+ ]
+}

@@ -1,0 +1,351 @@
+{
+ "topic": "retelling-a-story",
+ "understand": {
+  "own-words": "telling a story you heard, in your own words, not word for word",
+  "what-matters": "who it is about, what went wrong or was wanted, what they did, how it turned out",
+  "for-someone": "it is for a listener, best of all one who did not hear it",
+  "not-reading": "you need not be able to read; hearing and understanding is enough"
+ },
+ "can": {
+  "props": {
+   "claim": "produce",
+   "does": "tells a well-known tale while moving things"
+  },
+  "fix": {
+   "claim": "recognize",
+   "does": "hears that a retelling has gone wrong and puts it right"
+  },
+  "words": {
+   "claim": "produce",
+   "does": "says a line from a story in other words"
+  },
+  "missed": {
+   "claim": "produce",
+   "does": "tells a new story to someone who did not hear it"
+  },
+  "short": {
+   "claim": "explain",
+   "does": "picks what matters most and tells it very short"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "kitchen-table-theater",
+   "can": "props",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tale": "Goldilocks and the Three Bears",
+      "things": "three bowls or cups, big, middle and small, and a spoon to be Goldilocks",
+      "key": "goes into the bears' house; tries the porridge, the chairs and the beds; the small ones are just right; the bears come home; she runs away"
+     },
+     {
+      "tale": "The Three Billy Goats Gruff",
+      "things": "three socks, small, middle and big, a book as a bridge and a shoe to be the troll",
+      "key": "the small goat says wait for my brother; the middle one says it too; the big one pushes the troll off; they all eat grass on the other side"
+     },
+     {
+      "tale": "The Enormous Turnip",
+      "things": "a pillow to be the turnip, and a few socks or toys to pull",
+      "key": "the turnip will not come out; one more comes to pull each time; the smallest one helps and out it comes"
+     },
+     {
+      "tale": "The Little Red Hen",
+      "things": "four cups to be the hen and three friends, and a bit of cloth to be the bread",
+      "key": "who will help me? not I; she does it all herself; who will help me eat it? all say I will; she eats it herself, or with her chicks"
+     }
+    ]
+   },
+   "materials": "{things}",
+   "setup": "only when child has heard {tale} a few times, from a book or from you | say what each thing is | versions differ; the one your family tells is the right one here",
+   "ask": "say: you tell it and move them. I am the audience | help only with: and then? | the main bits: {key}",
+   "watch": [
+    {
+     "see": "tells and moves most of it in order",
+     "means": "may know the tale well",
+     "next": "put the things away and tell it without them"
+    },
+    {
+     "see": "moves things, says little",
+     "means": "may know it; showing is a way of telling",
+     "next": "you say the words while child moves"
+    },
+    {
+     "see": "does the voices and one favorite scene",
+     "means": "the best scene sticks",
+     "next": "ask: how did they get there?"
+    },
+    {
+     "see": "changes the tale",
+     "means": "may be making it their own, or have lost the thread",
+     "next": "enjoy it; then ask: and how did it go when we heard it?"
+    },
+    {
+     "see": "plays something else with the things",
+     "means": "play comes first today",
+     "next": "let it be; tell it yourself at bedtime"
+    }
+   ],
+   "safety": "things too big to fit in a mouth, nothing that breaks"
+  },
+  {
+   "id": "oops-wrong-story",
+   "can": "fix",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tale": "Goldilocks and the Three Bears",
+      "slip": "She sat on the small chair, and it was much too hard. So she sat on it all day.",
+      "right": "the small chair was just right, and then it broke"
+     },
+     {
+      "tale": "The Three Little Pigs",
+      "slip": "The wolf blew at the brick house, and it fell right down. Then he blew at the straw house, and it stood.",
+      "right": "the straw house fell; the brick house stood"
+     },
+     {
+      "tale": "The Little Red Hen",
+      "slip": "Who will help me plant the wheat? said the hen. We will! said all her friends.",
+      "right": "they all said not I, and she did it herself"
+     },
+     {
+      "tale": "The Three Billy Goats Gruff",
+      "slip": "The big goat went over the bridge first, and the troll ran away. Then came the small goat.",
+      "right": "the small goat went first, and the big one came last"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "only a tale child knows well: {tale} | say: I will tell a bit of {tale}. Tell me if I get it wrong",
+   "ask": "tell it with a straight face: {slip} | wait | if nothing: hm, is that how it goes? how does it go? | answer: {right}",
+   "watch": [
+    {
+     "see": "stops you and says how it goes",
+     "means": "may have the story in mind and be checking yours against it",
+     "next": "make a smaller slip"
+    },
+    {
+     "see": "says \"no!\" but not what is right",
+     "means": "may feel that something is off",
+     "next": "ask: what really happened?"
+    },
+    {
+     "see": "says nothing, or says it is right",
+     "means": "may be polite, may trust you, or may not know this part",
+     "next": "look in the book, or tell it the real way"
+    },
+    {
+     "see": "likes your way better",
+     "means": "a story can be told many ways",
+     "next": "tell it to the end your way, then the old way"
+    },
+    {
+     "see": "gives another version they know",
+     "means": "old tales have many versions",
+     "next": "say: I did not know that one; tell me"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "say-it-your-way",
+   "can": "words",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "The giant was furious, and he bellowed at the top of his voice.",
+      "like": "he was really mad and he shouted"
+     },
+     {
+      "line": "The weary fox crept back to his den.",
+      "like": "the tired fox went home very quietly"
+     },
+     {
+      "line": "She peered into the gloomy cave, but there was nobody to be seen.",
+      "like": "she looked in the dark cave and it was empty"
+     },
+     {
+      "line": "The mouse was so famished that he devoured the entire cheese.",
+      "like": "he was very hungry and ate it all"
+     }
+    ]
+   },
+   "materials": "a sock or soft toy that does not know big words",
+   "setup": "read the line in a story voice: {line}",
+   "ask": "toy says: I do not get it. What happened? | child tells toy in own words | about right: {like} | if child does not know a word, say what it means, then ask again",
+   "watch": [
+    {
+     "see": "says what happened in simpler or other words",
+     "means": "may have caught the meaning, not only the sound",
+     "next": "try a line from a book you are reading"
+    },
+    {
+     "see": "says the same words back",
+     "means": "remembers them well; the meaning may or may not be there",
+     "next": "ask: show me what they did"
+    },
+    {
+     "see": "acts it out",
+     "means": "that shows the meaning",
+     "next": "put words to it together"
+    },
+    {
+     "see": "tells half of it",
+     "means": "the other half may hold a new word",
+     "next": "ask: and what about the rest? explain the word"
+    },
+    {
+     "see": "asks what a word means",
+     "means": "a good way to find out",
+     "next": "tell it, then let child tell toy"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "someone-missed-it",
+   "can": "missed",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "Pip the penguin had one red boot. The other one had floated away. Pip sat down in the boot that was left and paddled after it. Now Pip has two boats.",
+      "who": "Pip the penguin",
+      "wrong": "one boot floated away",
+      "did": "paddled after it in the other boot",
+      "end": "now there are two boats; two boots is right too"
+     },
+     {
+      "story": "Nan baked a pie and put it on the window sill. A goat ate it all. Nan did not shout. She gave the goat a bell, so that next time she would hear it coming.",
+      "who": "Nan and a goat",
+      "wrong": "the goat ate the pie",
+      "did": "gave the goat a bell",
+      "end": "she will hear it next time"
+     },
+     {
+      "story": "A small cloud wanted to rain, but nobody liked rain. It went a long way, over hills and towns. Then it came to a dry garden, and the beans all shouted hooray.",
+      "who": "a small cloud",
+      "wrong": "nobody wanted its rain",
+      "did": "went a long way to look",
+      "end": "a dry garden was glad of it"
+     }
+    ]
+   },
+   "materials": "a person or a soft toy that did not hear the story",
+   "setup": "the one who missed it is out of the room, or toy is asleep under a cloth | tell the story twice: {story}",
+   "ask": "the listener comes back | say: they missed it. Tell them | help only with: what else? | who: {who} | what was wrong: {wrong} | what they did: {did} | end: {end} | own words are best",
+   "watch": [
+    {
+     "see": "tells who, what was wrong and how it ended",
+     "means": "may be giving the listener what they need",
+     "next": "tell it again tomorrow, with no reminder"
+    },
+    {
+     "see": "tells only the end or the best bit",
+     "means": "that part sticks most",
+     "next": "listener asks: what was wrong at the start?"
+    },
+    {
+     "see": "adds things that were not in it",
+     "means": "filling in is common in telling",
+     "next": "ask: was that in the story, or is it yours? both are fine"
+    },
+    {
+     "see": "tells a story from own life",
+     "means": "one story calls up another",
+     "next": "listen; then: and in this story?"
+    },
+    {
+     "see": "says little or looks at you",
+     "means": "telling is harder than knowing; may be shy",
+     "next": "tell it together, one bit each, or give toys to show it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "tell-it-tiny",
+   "can": "short",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "time": [
+      "before we get to the corner",
+      "while I put on my shoes",
+      "before I finish folding this towel"
+     ],
+     "story": [
+      "the book we read today",
+      "a tale you know very well",
+      "a film or show you like"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "you do one first, for a story you both know: a wolf wanted to eat three pigs, but one house was too strong",
+   "ask": "say: tell me {story}, but tiny. You have to finish {time} | then ask: what did you leave out? why? | no racing: if time runs out, let child finish | right = you could tell from it who it was about and what happened",
+   "watch": [
+    {
+     "see": "tells who and the main thing, leaves out the small bits",
+     "means": "may be choosing what matters",
+     "next": "ask for it in one sentence"
+    },
+    {
+     "see": "tells it all, very fast",
+     "means": "everything may seem important",
+     "next": "ask: which bit could we not do without?"
+    },
+    {
+     "see": "tells one small detail",
+     "means": "that detail may be what they love",
+     "next": "say: I like that; and who was it about?"
+    },
+    {
+     "see": "gives only the name of the story",
+     "means": "the name is a very tiny version",
+     "next": "ask: and what happens in it?"
+    },
+    {
+     "see": "stops in the middle",
+     "means": "time or the words ran out",
+     "next": "you end it in one sentence"
+    }
+   ],
+   "safety": "near a road: hold hands; the story can wait"
+  }
+ ],
+ "left_out": {
+  "any screen task": "a screen cannot judge a retelling; picture order can be guessed from picture clues",
+  "beginning, middle, end as words": "beginning-middle-end",
+  "word for word memory": "not the aim; joining in with a fixed line is repetition-and-patterns",
+  "telling about own day": "storytelling-basics"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "id": "measurement-comparison-length",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"She cannot tell which is longer without lining them up at the same starting end\"",
+   "new": "    - \"She cannot tell until both start at the same end\"",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"Only if the other sticks haven't been touched\"",
+   "new": "    - \"Only if the other two sticks have not been touched\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

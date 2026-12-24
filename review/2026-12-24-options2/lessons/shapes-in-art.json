@@ -1,0 +1,11 @@
+{
+ "id": "shapes-in-art",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Only in math books\", \"Only in art class\", \"Everywhere, in art and in the real world\", \"Only on paper\"]",
+   "new": "  options: [\"Only in math books that you read at school\", \"Only in art class\", \"Everywhere, in art and in the real world\", \"Only on paper\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

@@ -1,0 +1,509 @@
+{
+ "topic": "imagination-vs-reality",
+ "understand": {
+  "what": "imagination = having something in mind that you do not see or hear now; reality = what is there or did happen, whether anybody thinks of it or not",
+  "thing": "a drawing of a dragon is real paper; the dragon is not there; the feeling about a story is real, the story may not be",
+  "unseen": "something can be real though you cannot see it: wind, germs, the far side of the Moon",
+  "mix": "plans, guesses about others and memories mix both: they must be checked",
+  "memory": "a memory can change; picturing something often can make you surer that it happened",
+  "use": "imagination is for more than play: planning, inventing, understanding other people",
+  "tell": "being hurt or scared is told at once, without proof; finding out is for grown-ups, and nobody tests the child’s memory"
+ },
+ "can": {
+  "there": {
+   "claim": "recognize",
+   "does": "tells what is there from what is only in mind"
+  },
+  "check": {
+   "claim": "explain",
+   "does": "finds what was only guessed, planned or added"
+  },
+  "draw": {
+   "claim": "transfer",
+   "does": "compares a picture in the mind with the real thing"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "uses imagination to prepare for something real"
+  },
+  "mix": {
+   "claim": "produce",
+   "does": "makes up something out of real and imagined parts"
+  }
+ },
+ "errors": {
+  "unseen-is-unreal": {
+   "looks": "takes something that cannot be seen for imagined",
+   "suggests": "seeing feels like the proof",
+   "next": "ask: how could we find out that it is there?"
+  },
+  "thing-and-its-picture": {
+   "looks": "mixes the drawing, the actor or the book with what they show",
+   "suggests": "both have the same name",
+   "next": "ask: could you touch it? what exactly?"
+  },
+  "plan-is-real": {
+   "looks": "takes a plan for something that is there already",
+   "suggests": "it may feel quite sure",
+   "next": "ask: could it still turn out another way?"
+  },
+  "feeling-is-unreal": {
+   "looks": "thinks that a feeling about something made up is not real",
+   "suggests": "the story is made up, so all of it seems so",
+   "next": "ask: did your heart beat faster?"
+  },
+  "guess-is-fact": {
+   "looks": "takes a guess for a fact",
+   "suggests": "the picture in the mind is so clear",
+   "next": "ask: who saw it? how could one check?"
+  },
+  "all-or-nothing": {
+   "looks": "takes the whole thing for true or for false",
+   "suggests": "a mix is harder to hold",
+   "next": "ask: which part is sure? which is not?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "there-or-in-mind",
+   "can": "there",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "mind",
+    "groups": {
+     "r": "really there",
+     "m": "only in the mind so far"
+    },
+    "items": [
+     {
+      "t": "the paper with a drawing of a dragon on it",
+      "g": "r",
+      "e": {
+       "m": "thing-and-its-picture"
+      }
+     },
+     {
+      "t": "the fast heartbeat after a bad dream",
+      "g": "r",
+      "e": {
+       "m": "feeling-is-unreal"
+      }
+     },
+     {
+      "t": "a laugh about a made-up joke",
+      "g": "r",
+      "e": {
+       "m": "feeling-is-unreal"
+      }
+     },
+     {
+      "t": "the actor who plays a robot",
+      "g": "r",
+      "e": {
+       "m": "thing-and-its-picture"
+      }
+     },
+     {
+      "t": "a germ too small to see",
+      "g": "r",
+      "e": {
+       "m": "unseen-is-unreal"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "the wind on your face",
+      "g": "r",
+      "e": {
+       "m": "unseen-is-unreal"
+      }
+     },
+     {
+      "t": "the far side of the Moon",
+      "g": "r",
+      "e": {
+       "m": "unseen-is-unreal"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "a wizard costume in the closet",
+      "g": "r",
+      "e": {
+       "m": "thing-and-its-picture"
+      }
+     },
+     {
+      "t": "the tears at a sad film",
+      "g": "r",
+      "e": {
+       "m": "feeling-is-unreal"
+      }
+     },
+     {
+      "t": "the book that a tale is printed in",
+      "g": "r",
+      "e": {
+       "m": "thing-and-its-picture"
+      }
+     },
+     {
+      "t": "the dragon that a drawing shows",
+      "g": "m",
+      "e": {
+       "r": "thing-and-its-picture"
+      }
+     },
+     {
+      "t": "the bear in last night’s dream",
+      "g": "m",
+      "e": {
+       "r": "thing-and-its-picture"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "the robot that an actor plays",
+      "g": "m",
+      "e": {
+       "r": "thing-and-its-picture"
+      }
+     },
+     {
+      "t": "the party you are planning for next week",
+      "g": "m",
+      "e": {
+       "r": "plan-is-real"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "a house the builder has only thought of",
+      "g": "m",
+      "e": {
+       "r": "plan-is-real"
+      }
+     },
+     {
+      "t": "the talking fox in a tale",
+      "g": "m",
+      "e": {
+       "r": "thing-and-its-picture"
+      }
+     },
+     {
+      "t": "next summer, as you picture it",
+      "g": "m",
+      "e": {
+       "r": "plan-is-real"
+      }
+     },
+     {
+      "t": "the invisible friend at the tea party",
+      "g": "m",
+      "e": {
+       "r": "thing-and-its-picture"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "a machine that somebody wants to invent one day",
+      "g": "m",
+      "e": {
+       "r": "plan-is-real"
+      }
+     },
+     {
+      "t": "the mouse you picture when you hear a scratching noise",
+      "g": "m",
+      "e": {
+       "r": "guess-is-fact"
+      },
+      "w": "r6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-do-we-know",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "know",
+    "items": [
+     {
+      "id": "picnic",
+      "show": "Two sisters remember the same picnic. One is sure that the dog was with them. A photo of everybody there shows no dog.",
+      "a": "Her memory has added the dog.",
+      "no": {
+       "The picnic never took place.": "all-or-nothing",
+       "Her whole memory is made up.": "all-or-nothing"
+      }
+     },
+     {
+      "id": "wave",
+      "show": "Lea did not wave back. Max thinks: “She is angry with me.” Lea did not have her glasses on.",
+      "a": "that Lea is angry",
+      "no": {
+       "that Lea did not wave": "guess-is-fact",
+       "that Lea had no glasses on": "guess-is-fact"
+      }
+     },
+     {
+      "id": "film",
+      "show": "A film begins with the words “based on a true story”. In it a parrot gives a speech.",
+      "a": "Some of it happened, some is made up.",
+      "no": {
+       "All of it happened just so.": "all-or-nothing",
+       "None of it ever happened.": "all-or-nothing"
+      }
+     },
+     {
+      "id": "shark",
+      "show": "A picture online shows a shark swimming along a flooded street. Nobody can say who took it.",
+      "a": "that there is a picture",
+      "no": {
+       "that a shark was in the street": "guess-is-fact",
+       "that sharks live in streets when it rains": "guess-is-fact"
+      }
+     },
+     {
+      "id": "stage",
+      "show": "Omar thinks: “What if I forget my lines tomorrow?” His tummy feels funny.",
+      "a": "the funny feeling",
+      "no": {
+       "the forgotten lines": "plan-is-real",
+       "nothing at all": "feeling-is-unreal"
+      }
+     },
+     {
+      "id": "bridge",
+      "show": "Ida pictures a bridge of paper that holds an apple. She builds it. It sags.",
+      "a": "what her picture had left out",
+      "no": {
+       "that picturing things is useless": "all-or-nothing",
+       "that the bridge was not real": "thing-and-its-picture"
+      }
+     },
+     {
+      "id": "noise",
+      "show": "There is a noise in the kitchen at night. Tim says: “A burglar!” His mother finds the lid of a pot on the floor.",
+      "a": "the noise",
+      "no": {
+       "the burglar": "guess-is-fact",
+       "only the picture in Tim’s mind": "all-or-nothing"
+      }
+     },
+     {
+      "id": "book",
+      "show": "You cry at the end of a book. The girl in it never lived.",
+      "a": "The sadness is real, the girl is not.",
+      "no": {
+       "Neither of them is real.": "feeling-is-unreal",
+       "The girl must have lived.": "guess-is-fact"
+      }
+     },
+     {
+      "id": "told",
+      "show": "Zoe has heard the story of her first haircut many times. Now she sees it all before her. She was one year old.",
+      "a": "from what she was told",
+      "no": {
+       "only from her own eyes": "guess-is-fact",
+       "from nowhere, she is lying": "all-or-nothing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "draw-it-then-look",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "the front of a coin",
+      "your front door",
+      "the box of something you eat often",
+      "the kitchen clock"
+     ]
+    }
+   },
+   "materials": "paper and pencil | {thing}, out of sight at first",
+   "setup": "say: draw {thing} from memory, as exactly as you can; no looking",
+   "ask": "both of you draw, each on your own paper | mark with a star what you are quite sure of | then look at the real one | ask: what did your mind add? what did it leave out? was a starred part wrong? | draw it again while looking | ask: how well do we know things that we see every day? | say: this was about small things; if somebody hurts or scares you, tell me or another grown-up you trust; you need no proof and need not be sure",
+   "watch": [
+    {
+     "see": "finds own mistakes with interest",
+     "means": "can check a picture in the mind",
+     "next": "ask: where else could that happen, when two people tell of the same thing?"
+    },
+    {
+     "see": "was sure of something that was not so",
+     "means": "usual, with grown-ups too",
+     "next": "say: being sure and being right are two things"
+    },
+    {
+     "see": "is unhappy with the drawing",
+     "means": "thinks it is about drawing well",
+     "next": "say: mine is wrong in more places; this is a game about memory"
+    },
+    {
+     "see": "tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that",
+     "means": "needs you to stay calm, believe and act",
+     "next": "in this order: 1 stay calm, keep your voice low | 2 listen, let child use own words, do not press for details or fill in | 3 say: I believe you; it is not your fault; thank you for telling me | 4 do not promise to keep it secret; say: I will do all I can to keep you safe | 5 keep child away from the person who may have done it | 6 report it at once: 911 if there is danger now; if not, report it to local or state child-protection services or the police; to find the number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof | 7 write down child's own words as soon as you can, away from child | 8 ask child's doctor or a children's advocacy center for care, and get support for yourself"
+    }
+   ],
+   "safety": "coins and small things: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "walk-through-it-first",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "make a snack for two",
+      "safe": "you do what is hot or sharp yourself; check for allergies; wash hands"
+     },
+     {
+      "what": "go to the store for three things",
+      "safe": "go along; hold hands at the street"
+     },
+     {
+      "what": "build a tower as high as your knee",
+      "safe": "blocks or boxes, nothing that breaks"
+     },
+     {
+      "what": "clear one shelf or drawer",
+      "safe": "first take out what is sharp, heavy or poisonous"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "soon you will really do this: {what}",
+   "ask": "close your eyes and walk through it in your mind, step by step, aloud | the other one writes the steps | make two marks: sure, and only pictured | ask: what could go another way? what do we do then? | do it for real, the same day if you can | afterward look at the list: what came as pictured? what did not?",
+   "watch": [
+    {
+     "see": "thinks of something that could go wrong and of a way out",
+     "means": "uses imagination to prepare",
+     "next": "say: that helped us"
+    },
+    {
+     "see": "pictures only the nice parts",
+     "means": "looking forward",
+     "next": "ask: and if something is missing or breaks?"
+    },
+    {
+     "see": "pictures only trouble",
+     "means": "may be worried",
+     "next": "ask for one good thing and one thing we can do; do not go on if it gets worse"
+    },
+    {
+     "see": "it came out quite differently",
+     "means": "plans do that",
+     "next": "ask: what could we not have known?"
+    }
+   ],
+   "safety": "{safe}"
+  },
+  {
+   "id": "half-real-place",
+   "can": "mix",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "an animal",
+      "an island",
+      "a machine for the kitchen",
+      "a sport"
+     ]
+    }
+   },
+   "materials": "paper and pencils",
+   "setup": "think up {thing}",
+   "ask": "it has two parts that are real and one that is made up | draw it or tell it | the other one guesses which part is made up, and asks questions | look up what neither of you is sure about | swap | nobody marks it",
+   "watch": [
+    {
+     "see": "the made-up part sounds real, and a real one does not",
+     "means": "plays with the border",
+     "next": "say: you nearly had me; how could I have checked?"
+    },
+    {
+     "see": "makes up everything",
+     "means": "imagination runs ahead",
+     "next": "fine; then ask for two real things in it"
+    },
+    {
+     "see": "believes in the made-up part after a while",
+     "means": "that happens to people",
+     "next": "say: good to know where it came from"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "could it happen or only in a story": "real-vs-make-believe has it",
+  "whether God, spirits, Santa or ghosts are real": "families hold this in different ways; not for a game",
+  "own fears and bad dreams as a task": "private; feeling-scared has it"
+ },
+ "sources": [
+  "https://magazine.washington.edu/?p=18857",
+  "https://staff.washington.edu/eloftus/Articles/Imagine.htm (summary only)",
+  "https://cris.maastrichtuniversity.nl/en/publications/challenging-memories-in-children-and-adults-using-an-imagination-/ (summary only)"
+ ],
+ "lines": {
+  "mind": "is this really there, or only in somebody’s mind so far?",
+  "mind.r": "it is there, or it happened, whether anybody thinks of it or not",
+  "mind.m": "somebody pictures it; nobody could go there and find it now",
+  "mind.r1": "nobody sees it with bare eyes, but a microscope shows it",
+  "mind.r2": "you never see it from here, but spacecraft have taken photos of it",
+  "mind.r3": "you may have been truly afraid; the bear was only in the dream",
+  "mind.r4": "the plan may be good, but the party has not happened",
+  "mind.r5": "playing with an invisible friend is fine; the friend lives in the mind of the one who plays",
+  "mind.r6": "something scratches, that is real; the mouse is a guess until somebody looks",
+  "know.picnic": "what may have happened?",
+  "know.picnic.why": "memories are true in many parts and still change; nobody has to be lying",
+  "know.wave": "what is only Max’s idea?",
+  "know.wave.why": "he saw that she did not wave; the reason is a guess, and he can ask her",
+  "know.film": "what is a fair guess?",
+  "know.film.why": "based on means that a true story was the start; films add and change things",
+  "know.shark": "what do we know?",
+  "know.shark.why": "pictures can be made up or changed; look for who made it and whether others report it",
+  "know.stage": "what is real right now?",
+  "know.stage.why": "the play has not happened yet; the feeling is there, and it counts",
+  "know.bridge": "what did the trying show?",
+  "know.bridge.why": "imagine, try, change: that is how inventors work",
+  "know.noise": "what was real from the start?",
+  "know.noise.why": "he heard something; what it was he added",
+  "know.book": "what is true?",
+  "know.book.why": "made-up stories can bring real feelings",
+  "know.told": "where may her picture come from?",
+  "know.told.why": "hardly anybody remembers being one; the mind makes a picture out of what it hears | that is so with small things like a haircut; if somebody hurt you, tell, you need no proof"
+ }
+}

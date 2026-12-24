@@ -21,53 +21,89 @@ status: validated
 # Boiling and Simmering: Water-Based Cooking
 
 ## Core Idea
-Boiling (vigorous bubbles) and simmering (gentle bubbles) are two ways to cook foods in hot water. Different foods require different heat levels and timing to become tender without falling apart.
+
+Water can boil, with big bubbles that do not stop when the cook stirs, or simmer, with a few small bubbles. Firm food such as pasta, corn or green beans can take big bubbles. Soft fish, stew and thick sauces need small ones. Each food has its own time. A pot of boiling water is most dangerous when it is moved. A grown-up does all the work at the stove. You plan on paper, notice what is in the way, tell a grown-up and keep away.
+
+## How It's Best Learned
+
+Who does what: a grown-up works at the stove, lifts and pours. You plan, notice, tell and keep away. Everything on this list happens at a table or in a pretend kitchen.
+
+1. Write ten foods on slips. Which want big bubbles, and which want small ones?
+2. Plan a soup on paper. Write the minutes each food needs and count back from dinner time.
+3. Play captain. One table is the stove, a washtub is the sink and an empty bowl is the pot. What stands in the way?
+4. Draw green beans now and 15 minutes later, once from ice water and once from a covered bowl. What is different?
+
+What a grown-up does at the real stove: the pot stands on a back burner with its handle turned in. The lid opens away from the face. Food goes in low, a few pieces at a time. Nobody plays within 3 feet (1 meter) of the stove.
+
+Burn: Get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in.
+
+Fire in a pan or in the oven: Get out and shout for a grown-up. Do not fight the fire, and put no water on it. If no grown-up comes at once, or the fire does not go out, everyone leaves the home and calls 911 from outside.
+
+Stuck, and not sure how a food should bubble? Ask whether it is soft or thick. If it is, it needs small bubbles.
+
+## Common Misconceptions
+
+- All food in water cooks the same way. (Firm food can take big bubbles; soft and thick food needs small ones.)
+- A simmer is not hot enough to burn you. (It is nearly as hot as a boil.)
+- Only the water is hot. (Steam, lid, spoon and handle can burn too.)
+- When the burner is off, the cooking stops. (Food goes on cooking in its own heat until it cools.)
+- Everything goes in at once. (Then one food is hard and another is mush. The slowest goes in first.)
 
 ## Questions
 
 ```yaml
-- question: "You're making a delicate fish stew and want it fully cooked. You turn the burner to maximum for a vigorous boil. What is the most likely outcome?"
+- question: "A cook makes a stew with soft fish and turns the burner to the top. What is most likely?"
   type: multiple-choice
   options:
-    - "The fish cooks evenly and thoroughly at the highest possible temperature"
-    - "The vigorous boil shreds the fish and clouds the broth, even though the temperature is barely higher than a simmer"
-    - "The faster boil seals the fish's proteins, keeping it firm and tender"
-    - "The fish cooks identically to a simmer but finishes faster"
-  answer: 1
-  explanation: "Water cannot exceed its boiling point, so a vigorous boil is only marginally hotter than a simmer (~10–25°F difference). The real damage comes from turbulence — the mechanical churning of a full boil shreds delicate fish and emulsifies fat into the broth, making it cloudy. The correct technique is to simmer, which applies near-boiling heat without the mechanical violence."
+    - "The fish breaks into small bits"
+    - "The fish gets a hard, crisp brown crust"
+    - "The fish stays raw"
+    - "The fish floats out of the pot"
+  answer: 0
+  explanation: "Big bubbles knock soft food about. The water is only a little hotter than at a simmer."
 
-- question: "A recipe says 'bring to a boil, then reduce to a simmer for 45 minutes.' The primary reason for reducing to a simmer rather than continuing to boil is:"
+- question: "A recipe says: bring to a boil, then simmer. What does the cook do when big bubbles come?"
   type: multiple-choice
   options:
-    - "To save energy — simmering uses significantly less fuel"
-    - "To avoid mechanically breaking down the ingredients through turbulence while maintaining near-boiling temperature"
-    - "To allow the liquid to cool enough to prevent evaporation"
-    - "Because flavors only develop below 212°F"
-  answer: 1
-  explanation: "The temperature difference between simmering and boiling is small — roughly 10–25°F. The decisive difference is turbulence. A full boil churns and shreds; a simmer extracts flavor gently without mechanically disrupting the food. Long braises, soups, and stews simmer because the sustained heat softens collagen and develops flavor while the gentle motion keeps ingredients intact."
+    - "Leave the burner as it is until most of the water is gone"
+    - "Take the pot off and serve"
+    - "Turn the heat down until a few small bubbles are left"
+    - "Pour half of the water away"
+  answer: 2
+  explanation: "The boil heats everything through. The simmer then cooks gently and keeps the pieces whole."
 
-- question: "Adding more heat to already-boiling water will raise its temperature above 212°F (100°C), cooking food faster."
+- question: "Potatoes need 15 minutes and peas need 3. The peas should go into the pot first."
   type: true-false
   answer: false
-  explanation: "Water cannot exceed its boiling point at a given pressure. Once it reaches a full boil, additional heat increases the rate of bubbling (turbulence) but not the temperature. The water stays at 212°F — more vigorous boiling doesn't speed up cooking through higher temperature, it just creates more mechanical agitation."
+  explanation: "The slowest food goes in first. The peas go in for the last 3 minutes, and then both are ready together."
 
-- question: "The primary reason to simmer rather than boil a braise is to reduce the mechanical agitation that would shred delicate ingredients, since the temperature difference between boiling and simmering is relatively small."
+- question: "A simmer can burn your skin."
   type: true-false
   answer: true
-  explanation: "This is correct. The gap between simmering (~185–205°F) and boiling (212°F) is not dramatic. The real distinction is turbulence: a rolling boil churns and mechanically damages food, while a gentle simmer applies steady heat without agitation. This is why soups, braises, and fish dishes are simmered rather than boiled."
+  explanation: "Simmering water is nearly as hot as boiling water, and its steam burns too. Keep away from the stove. A grown-up lifts the lid."
 
-- question: "Why does it matter whether you boil or simmer a delicate ingredient like fish if both methods reach nearly the same temperature?"
+- question: "Why does a cook put green beans into ice water after boiling them?"
   type: short-answer
-  answer: "Although the temperature difference is small (roughly 10–25°F), a full boil creates vigorous turbulence that physically shreds delicate fish and can cloud the cooking liquid, while a simmer applies gentle heat without mechanical agitation. The choice between boiling and simmering is primarily about turbulence, not temperature — making it essential for preserving the texture and appearance of fragile ingredients."
-  explanation: "This is the key insight: maximum temperature is the same regardless of how hard water boils. The variable is agitation. Understanding that water has a fixed boiling point prevents the common beginner mistake of cranking the heat to cook delicate foods faster."
+  answer: "The cold stops the cooking. Without it the beans go on cooking in their own heat and turn soft and dull."
+  explanation: "The same happens to an egg in its shell."
 ```
 
 ## Explainer
 
-Water-based cooking uses heat to transform the texture, flavor, and safety of food. The key thing to understand is that liquid water cannot get hotter than its boiling point — at sea level, that is 212°F (100°C). Once water reaches a full **boil** (vigorous, rolling bubbles that can't be stirred down), adding more heat just makes it boil more vigorously; the temperature stays the same. A **simmer** is when the water is hot but not quite boiling — small, occasional bubbles rise gently, typically at around 185–205°F (85–96°C). The difference between boiling and simmering is not temperature in a dramatic sense, but turbulence. That turbulence matters enormously for delicate foods.
+Many foods are cooked in hot water. The big question is how wild the water may be.
 
-When you boil pasta or potatoes, the vigorous agitation is fine — they are sturdy enough to tumble around without damage, and fast cooking is the priority. But the same vigorous motion can shred a fish fillet, toughen egg proteins, or turn a braise cloudy and greasy. **Simmering** is used when you want the sustained heat of near-boiling water without the mechanical violence of full boil. Soups and stews are simmered for long periods because the gentle heat extracts flavor from bones and vegetables while keeping the liquid clear. Braised meats simmer until collagen dissolves into gelatin, making tough cuts like short ribs tender and silky.
+In a boil, big bubbles rise all over and do not stop when you stir. In a simmer there are only a few small bubbles, and the water is a little less hot.
 
-Getting comfortable with boiling and simmering means learning to read your pot. A boil is unmistakable — large, continuous bubbles that churn the surface. A simmer is more subtle: lazy bubbles rising from the bottom, the surface barely disturbed. A common beginner mistake is turning the heat to maximum and walking away. When your sauce is supposed to simmer, it quickly reaches a rolling boil, splatters, burns on the bottom, and reduces unevenly. Learning to set the burner to low-medium and adjust based on what you see is the core skill. A tight-fitting lid can raise the effective temperature slightly by trapping steam, which is useful for getting hard vegetables tender faster.
+Firm food can take a boil. Pasta, corn and green beans tumble about and stay in one piece.
 
-Timing matters as much as temperature. **Al dente** pasta is boiled for a precise number of minutes — pull it too early and it's hard at the center; too late and it becomes mushy. **Blanching** — a brief boil followed by plunging into ice water — sets color in green vegetables and stops cooking instantly. Once you understand that the goal is always to apply enough heat for long enough to achieve the transformation you want (starch gelatinization, protein coagulation, collagen breakdown) without overshooting it, the decision between boiling and simmering becomes intuitive rather than arbitrary.
+Soft food breaks, so fish, ripe fruit and an egg without its shell get small bubbles. So does thick food such as tomato sauce or pea soup, which spits and burns at the bottom when it boils hard. Tough meat for a stew needs small bubbles for a long time to become tender.
+
+Every food needs its own time, and small pieces are ready sooner than large ones. When several foods share a pot, the slowest goes in first.
+
+Food goes on cooking after it leaves the pot. Ice water stops it, so green beans stay bright and firm.
+
+The dangerous moment is when the pot moves. It is heavy, it steams, and somebody may be standing in the way. Moving it is a grown-up job.
+
+You can do your part away from the stove. Plan the times on paper. If you see something lying in the way, or a small child near the stove, tell the grown-up before the pot moves. Then stay out of the kitchen.
+
+If something hot burns your skin, get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice and no butter. A grown-up asks a doctor or nurse about it.

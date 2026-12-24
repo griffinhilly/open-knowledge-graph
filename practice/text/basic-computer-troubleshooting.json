@@ -1,0 +1,201 @@
+{
+ "title": "Fixing simple computer problems",
+ "intro": "The learner is practicing to find a fault by changing one thing at a time, and then looking again. The learner also practices telling a helper what happened, and knowing when to stop.",
+ "errors": {
+  "ignores-the-test": {
+   "means": "The learner may be going by a hunch and not by what was seen.",
+   "next": "Ask, \"What worked in this story? Then that part cannot be broken.\""
+  },
+  "blames-everything": {
+   "means": "One fault can feel like all of it.",
+   "next": "Ask, \"What still works?\""
+  },
+  "changes-two-things": {
+   "means": "The learner may not see that two changes hide the answer.",
+   "next": "Ask, \"How could you find out which of the two it was?\""
+  },
+  "cure-taken-for-cause": {
+   "means": "A restart can clear the signs and leave the cause.",
+   "next": "Ask, \"What if it comes back next week?\""
+  },
+  "tries-what-is-dangerous": {
+   "means": "The learner may not know that this one can hurt, or cost money.",
+   "next": "Say, \"Heat, liquid, bare wire, strangers with a phone number: hands off.\""
+  },
+  "afraid-to-try": {
+   "means": "The learner may fear breaking something.",
+   "next": "Say, \"A setting can be put back.\" Then try it together."
+  },
+  "vague-taken-for-a-report": {
+   "means": "The learner may believe that others can see the screen too.",
+   "next": "Ask, \"What could a person on the phone do with this?\""
+  },
+  "misses-a-useful-fact": {
+   "means": "Short facts can look unimportant.",
+   "next": "Ask, \"Which part does this clear, or point to?\""
+  },
+  "another-guess": {
+   "means": "This may be a guess.",
+   "next": "Read it again together and ask, \"Which words matter?\""
+  }
+ },
+ "tasks": {
+  "what-did-the-test-show": {
+   "title": "What did it show?",
+   "about": "This checks whether the learner can say what a test has shown about where the fault is."
+  },
+  "try-it-or-stop": {
+   "title": "Try it or stop",
+   "about": "This checks whether the learner knows when to stop and get help."
+  },
+  "does-it-help-the-helper": {
+   "title": "Is it a clue?",
+   "about": "This checks whether the learner can tell a useful report from a vague one."
+  },
+  "the-planted-fault": {
+   "title": "The planted fault",
+   "materials": "You need {need}. It is your own, or its owner agrees.",
+   "setup": "Save all work first. While the learner looks away, {fault}. The learner will notice this: {see}.",
+   "say": "Ask, \"What did you expect, and what happens instead?\" Before each try the learner says, \"If this helps, then it was...\" One change, then look. Put back what did not help. One answer: {fix}. At the end ask, \"Which try told you most, even if it did not help?\"",
+   "watch": [
+    {
+     "see": "Says what a try will show before making it.",
+     "means": "The learner may be testing, not guessing.",
+     "next": "Next time plant a fault that you think up together."
+    },
+    {
+     "see": "Changes three things at once.",
+     "means": "That is natural when in a hurry.",
+     "next": "Ask, \"If it works now, which one was it?\" Then put two of them back."
+    },
+    {
+     "see": "Restarts first.",
+     "means": "It is a good first step in real life. This planted fault may or may not survive it.",
+     "next": "Say, \"Fine, save first. If it is still there, what do you know now?\""
+    },
+    {
+     "see": "Finds it at once by looking at the signs on the screen.",
+     "means": "That is a right way too.",
+     "next": "Ask, \"Which sign gave it away?\""
+    },
+    {
+     "see": "Gives up.",
+     "means": "The learner may think that only experts can do this.",
+     "next": "Ask, \"What still works?\" Cross that off."
+    }
+   ],
+   "safety": "The learner opens no case, plug, battery or charger. A child uses only a machine and an account that a grown-up has allowed. A grown-up decides about settings. Plant only a fault that you know how to undo.",
+   "values": {
+    "Windows or Chromebook: Ctrl and 0; Mac: Command and 0": "on Windows or a Chromebook, press Ctrl and 0, and on a Mac press Command and 0",
+    "turn airplane mode off, Wi-Fi on, and wait for the Wi-Fi sign; do it straight after, since a phone cannot call for help in this mode": "turn airplane mode off and Wi-Fi on, and wait for the Wi-Fi sign. Do it straight after, since a phone cannot call for help in this mode"
+   }
+  },
+  "a-note-for-the-helper": {
+   "title": "A note for the helper",
+   "materials": "Paper and a pencil. A third person or a toy is the helper.",
+   "setup": "Read this aloud, once or twice: \"{story}.\"",
+   "say": "Say, \"Write a note for a helper who has seen nothing. What did you do? What did you expect? What happened? What were the exact words?\" The words on the screen: {words}. The helper reads the note and says what happened, using only the note. Ask, \"What did the helper have to guess?\"",
+   "watch": [
+    {
+     "see": "Has all four parts.",
+     "means": "The learner may know what a helper needs.",
+     "next": "Ask for one more line: \"What have you tried already?\""
+    },
+    {
+     "see": "Writes: it does not work.",
+     "means": "That says a feeling, not a fact.",
+     "next": "Ask, \"What would I have seen if I had stood beside you?\""
+    },
+    {
+     "see": "Changes the words of the message.",
+     "means": "Close words may lead to another fault.",
+     "next": "Say, \"Copy it letter by letter, or take a picture of the screen.\""
+    },
+    {
+     "see": "Writes a guess about the cause.",
+     "means": "Guesses are fine if they are marked as guesses.",
+     "next": "Ask, \"Which line did you see, and which one do you think?\""
+    },
+    {
+     "see": "Tells it aloud and does not want to write.",
+     "means": "Telling is just as good here.",
+     "next": "Write down what is said, and no more."
+    }
+   ],
+   "safety": "Put no names, passwords or account numbers in a note.",
+   "values": {
+    "you wanted to print a letter. an orange light blinked on the printer. the screen said: Paper jam in tray 2": "You wanted to print a letter. An orange light blinked on the printer. The screen said: Paper jam in tray 2",
+    "you wanted to save a drawing. it worked yesterday. today the screen said: Disk is full": "You wanted to save a drawing. It worked yesterday. Today the screen said: Disk is full",
+    "you wanted to watch a film on the tablet. the picture stood still after ten seconds, three times. there was no message": "You wanted to watch a film on the tablet. The picture stood still after ten seconds, three times. There was no message",
+    "you wanted to hear music with wireless headphones. they worked with the phone, but not with the laptop. the screen said: Not connected": "You wanted to hear music with wireless headphones. They worked with the phone, but not with the laptop. The screen said: Not connected"
+   }
+  },
+  "would-you-follow-this": {
+   "title": "Would you follow this?",
+   "materials": "Nothing is needed.",
+   "setup": "Say, \"You searched for the words of an error message. This is what you found: {found}.\"",
+   "say": "Ask, \"Would you do it? What do you know about who says it? What could go wrong? Can it be undone?\" One view: {view}. Then the learner invents a piece of advice, good or bad, and you decide.",
+   "watch": [
+    {
+     "see": "Asks who says it.",
+     "means": "The learner may judge the source, not the promise.",
+     "next": "Ask, \"How would you find the real page of the maker?\""
+    },
+    {
+     "see": "Asks whether it can be undone.",
+     "means": "That is a strong question.",
+     "next": "Ask, \"What would you save first?\""
+    },
+    {
+     "see": "Takes the advice because it sounds sure.",
+     "means": "Loud and sure are easy to believe.",
+     "next": "Ask, \"What does this person gain if you do it?\""
+    },
+    {
+     "see": "Trusts nothing at all.",
+     "means": "That is safe, but then nothing gets repaired.",
+     "next": "Ask, \"Whose advice would be worth trying?\""
+    }
+   ],
+   "safety": "Use made-up examples only: no real phone numbers or sites. If a real message worries the learner, do not answer it and do not erase it. Show it to a grown-up or somebody trusted. If a caller or a pop-up wants you to call, pay or let somebody in, hang up or close it.",
+   "values": {
+    "no; a real warning gives no phone number to call. close the page, or close the browser": "No; a real warning gives no phone number to call. Close the page, or close the browser",
+    "not yet; you do not know what is in the folder, and you may not get it back. look for a second source": "Not yet; you do not know what is in the folder, and you may not get it back. Look for a second source",
+    "careful; anyone can pay to stand there. find the number in the booklet or on the site of the maker": "Careful; anyone can pay to stand there. Find the number in the booklet or on the site of the maker"
+   }
+  }
+ },
+ "lines": {
+  "test.site": "Where is the fault, most likely? Tap one. Then tap the check mark.",
+  "test.site.why": "The other sites work. So the computer and its connection work too.",
+  "test.phone": "Where is the fault, most likely? Tap one. Then tap the check mark.",
+  "test.phone.why": "The phone uses the same Wi-Fi and works. So the Wi-Fi is cleared.",
+  "test.both": "Where is the fault, most likely? Tap one. Then tap the check mark.",
+  "test.both.why": "Two machines fail at once, so look at what they share.",
+  "test.mouse": "Where is the fault, most likely? Tap one. Then tap the check mark.",
+  "test.mouse.why": "The second mouse works in the same place. So the place is cleared.",
+  "test.game": "Where is the fault, most likely? Tap one. Then tap the check mark.",
+  "test.game.why": "Everything else runs. So look at the one thing that does not.",
+  "test.sound": "Where is the fault, most likely? Tap one. Then tap the check mark.",
+  "test.sound.why": "The headphones prove that the sound leaves the computer.",
+  "test.charger": "Where is the fault, most likely? Tap one. Then tap the check mark.",
+  "test.charger.why": "With the other charger it fills. So the laptop can still charge.",
+  "test.two": "What made it print? Tap one. Then tap the check mark.",
+  "test.two.why": "Two changes at once hide the answer. Next time make one change, then look.",
+  "test.again": "What do you know now? Tap one. Then tap the check mark.",
+  "test.again.why": "A restart can clear the signs. If they return, look for the cause.",
+  "test.letter": "What has this cleared? Tap one. Then tap the check mark.",
+  "test.letter.why": "A second drawing fails too, so it is not that one drawing.",
+  "stop": "Do you try it yourself, or do you stop and get help? Tap one. Then tap the check mark.",
+  "stop.try": "This is a setting, a switch or a loose end. You can put it back.",
+  "stop.stop": "Heat, liquid, bare wire and a swollen battery can hurt you. A stranger who wants money or control is not helping.",
+  "tell": "Can a helper on the phone use this sentence? Tap one. Then tap the check mark.",
+  "tell.yes": "It says what was seen, when, or what was tried. So it points somewhere.",
+  "tell.no": "It tells how you feel or that something is wrong. It does not say what, where or when.",
+  "stop.restart": "Save your work and restart. That is quick and does no harm.",
+  "stop.look": "Searching for its name changes nothing.",
+  "stop.paper": "Putting in paper is part of using a printer.",
+  "stop.power": "This can burn you, give a shock or start a fire. Keep your hands off and tell a grown-up. With smoke or hissing, get out first.",
+  "stop.cheat": "Somebody wants your money or your computer. Do not call, pay or press. Tell a grown-up."
+ }
+}

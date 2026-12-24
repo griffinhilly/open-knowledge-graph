@@ -1,0 +1,11 @@
+{
+ "id": "waiting-and-patience",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"You have to stay still forever\", \"You get through the wait, even if you do not like it\", \"You enjoy every minute of waiting\", \"You give up\"]",
+   "new": "  options: [\"You have to stay still forever\", \"You get through the wait, even if you do not like it\", \"You enjoy every single minute that you have to wait\", \"You give up\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

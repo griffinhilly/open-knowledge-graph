@@ -1,0 +1,133 @@
+{
+ "title": "Backbone or no backbone",
+ "intro": "Your child is learning that vertebrates have a backbone, a row of small bones inside the back, and that all other animals are invertebrates.",
+ "errors": {
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or may have tapped too fast.",
+   "next": "Read the clue again. Look the word up in the lesson together."
+  },
+  "goes-by-animal-size": {
+   "means": "Your child may think that large animals need bones.",
+   "next": "Ask, \"What holds up a jellyfish in the water?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two names that belong together.",
+   "next": "Say both names and what is different about them. Then play again."
+  },
+  "thinks-a-hard-cover-is-a-backbone": {
+   "means": "Your child may take anything hard for bone.",
+   "next": "Ask, \"Is the hard part inside or outside?\""
+  },
+  "thinks-a-shell-replaces-the-backbone": {
+   "means": "Your child may think a shell is a house and mix up shell and backbone.",
+   "next": "Say, \"A turtle's shell is grown onto its back bones. A snail has no bones.\""
+  },
+  "thinks-bendy-means-no-backbone": {
+   "means": "Your child may think of a backbone as one stiff rod. This is common at all ages.",
+   "next": "Thread many short pieces on a string and curl it."
+  },
+  "thinks-most-have-backbones": {
+   "means": "Your child may be thinking of pets and zoo animals.",
+   "next": "Ask, \"How many kinds of beetles are there?\" There are more than all animals with a backbone together."
+  }
+ },
+ "lines": {
+  "backbone": "Does this animal have a backbone? Tap one. Then tap the check mark.",
+  "backbone.yes": "A row of small bones runs down its back, inside the body.",
+  "backbone.no": "There are no bones in it at all. It is held up by a hard cover, by water, or by its muscles.",
+  "backbone.shark": "Its backbone is made of cartilage, the bendy stuff in your ears. It is still a backbone.",
+  "backbone.turtle": "The shell is grown together with the backbone and the ribs.",
+  "backbone.star": "Small hard plates lie under its skin, but there is no row of bones down a back.",
+  "animal-group": "Which group fits the clue? Tap one. Then tap the check mark.",
+  "animal-group.flip": "Which clue fits this group? Tap one. Then tap the check mark.",
+  "animal-group.why": "Each group has a body plan of its own.",
+  "bone-why.hundred-kinds": "About how many have a backbone? Tap one. Then tap the check mark.",
+  "bone-why.hundred-kinds.why": "Most kinds of animals are insects and other small ones without bones. We notice the large ones.",
+  "bone-why.bendy-snake": "How is that possible? Tap one. Then tap the check mark.",
+  "bone-why.bendy-snake.why": "Some snakes have several hundred small bones in a row. Each is joined to the next by a small joint.",
+  "bone-why.tight-gap": "What makes this possible? Tap one. Then tap the check mark.",
+  "bone-why.tight-gap.why": "Only its beak is hard. The rest can get thin.",
+  "bone-why.crab-grows": "What does it do? Tap one. Then tap the check mark.",
+  "bone-why.crab-grows.why": "It slips out, swells while the new cover is soft, and hides until it is hard. Bones inside grow along with the body.",
+  "bone-why.beach-jelly": "Why? Tap one. Then tap the check mark.",
+  "bone-why.beach-jelly.why": "It has no hard parts. Do not touch it, for it can still sting.",
+  "bone-why.small-skeleton": "Who could it have been? Tap one. Then tap the check mark.",
+  "bone-why.small-skeleton.why": "A skull and a row of back bones belong to an animal with a backbone.",
+  "bone-why.giant": "Which group is it in? Tap one. Then tap the check mark.",
+  "bone-why.giant.why": "Water carries its weight. Size does not decide.",
+  "bone-why.turtle-out": "What is wrong? Tap one. Then tap the check mark.",
+  "bone-why.turtle-out.why": "The backbone and ribs are grown together with the shell. A hermit crab does change shells."
+ },
+ "tasks": {
+  "backbone-or-not": {
+   "title": "Backbone or none",
+   "about": "This checks whether your child can tell who has a backbone."
+  },
+  "which-animal-group": {
+   "title": "Which animal group",
+   "about": "This checks whether your child knows the marks of the main groups."
+  },
+  "with-or-without-bones": {
+   "title": "With or without bones",
+   "about": "This checks whether your child can explain bending, growing and holding up."
+  },
+  "many-short-pieces": {
+   "title": "Many short pieces",
+   "materials": "Paper drinking straws, string, blunt scissors and tape.",
+   "setup": "Cut one straw or two into {few} and others into {many}. Thread each set on its own string and tape the ends so that nothing slides off. A third string stays bare.",
+   "say": "\"Which one will bend best and still hold its shape a little?\" Curl each one, then push gently from both ends. Usual result: the bare string bends and cannot push back; long pieces push back and bend only at a few places; many short pieces do both. Ask, \"Which one is like the row of bones in {back}? How can an animal be bendy and have a backbone?\" Then say, \"Feel the row of small bumps on the back of your own neck.\"",
+   "watch": [
+    {
+     "see": "Says that many small bones make it bendy.",
+     "means": "Your child may let go of the idea that bones are always stiff.",
+     "next": "Ask, \"Why are the bones in your upper leg long and not many?\" They are for standing and lifting."
+    },
+    {
+     "see": "Says the bare string is most like the animal.",
+     "means": "This is the most usual idea at every age.",
+     "next": "Ask, \"Could a bare string hold itself up in the air?\""
+    },
+    {
+     "see": "The pieces slide apart.",
+     "means": "The string is too loose.",
+     "next": "Push them together and tape again."
+    },
+    {
+     "see": "Asks what the bones are for besides holding.",
+     "means": "This is a good question.",
+     "next": "Say, \"The thick nerve from the brain runs through them, well protected.\""
+    }
+   ],
+   "safety": "String never round a neck; put it away after. Short pieces of straw: choking risk for a child under 3 or one who mouths things. Nobody presses on anybody's back or neck."
+  },
+  "ten-animals-fast": {
+   "title": "Ten animals fast",
+   "materials": "Paper and a pencil.",
+   "setup": "Make two columns: with a backbone, and without.",
+   "say": "Do this: {src}. Sort them into the columns and look up the ones you are unsure of. Ask, \"Which column is longer?\" Then say, \"Of all known kinds of animals, more than nine out of ten have no backbone.\" Ask, \"Why does your list look like it does?\" People name large animals and pets; outdoors at ground level it is mostly the small ones. Then ask, \"How could we get a fairer list?\"",
+   "watch": [
+    {
+     "see": "Says that people notice big animals.",
+     "means": "Your child may see that a list depends on how it was made.",
+     "next": "Ask, \"What list would a bird make?\""
+    },
+    {
+     "see": "Puts snakes or eels in the wrong column.",
+     "means": "This is very common.",
+     "next": "Make the model with short pieces of straw."
+    },
+    {
+     "see": "Puts a crab or a beetle with the backbones.",
+     "means": "Your child takes a hard cover for bones.",
+     "next": "Ask, \"Is the hard part inside or outside?\""
+    },
+    {
+     "see": "The list has only backboneless animals.",
+     "means": "This is likely outdoors.",
+     "next": "Ask, \"And which ones were hiding from us?\""
+    }
+   ],
+   "safety": "Wild animals: look, never touch, chase, feed or pick up; a bat above all, alive or dead: a bat bite may not show and can give rabies, so call a doctor or health department after any contact. An animal bite: wash at once with soap and running water for 15 minutes, then call a doctor straight away. Droppings, nests and feathers: do not touch. Only plants you know are safe; no climbing plants on trunks (poison ivy, bare ones too); no berries, no mushrooms, nothing in the mouth. Stay away from cars."
+  }
+ }
+}

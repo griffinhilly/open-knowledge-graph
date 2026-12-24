@@ -1,0 +1,216 @@
+{
+ "title": "Reading numbers to 100",
+ "intro": "Your child is learning to read numbers with two digits: the left one gives the tens word and the right one the rest, and in 20, 30 and up to 90 the 0 is not spoken. Reading a number is one thing, and knowing how much it is takes longer.",
+ "errors": {
+  "number-not-known": {
+   "means": "Your child may be listening to one part of the name only, mixing up the order of the digits, or guessing.",
+   "next": "Say the tens word first and find the numbers that begin with it. Then listen for the rest."
+  },
+  "next-door-number": {
+   "means": "Your child may hear only a part of the name, or be guessing.",
+   "next": "Write the two numbers one below the other and read both aloud. Ask, \"Which part sounds different?\""
+  },
+  "far-off": {
+   "means": "Your child may be going the wrong way, counting up where the row goes down.",
+   "next": "Read the row aloud together. Are the numbers getting bigger or smaller?"
+  },
+  "skips-the-gap": {
+   "means": "Your child may be reading on from the end and not looking at the gap.",
+   "next": "Read the row aloud and clap once at the gap."
+  },
+  "repeats-a-neighbor": {
+   "means": "Your child may take a number that looks right there.",
+   "next": "Read the number before the gap. This row counts back, so ask what is one less."
+  },
+  "swaps-the-digits": {
+   "means": "Your child may not yet read the left digit as the tens.",
+   "next": "Write the number, and say the tens while you touch the left digit."
+  },
+  "hears-only-the-tens": {
+   "means": "Your child may hold on to the first part of the word only.",
+   "next": "Say the number again slowly, and ask for the last part."
+  }
+ },
+ "tasks": {
+  "read-it-i-write": {
+   "title": "You read, I write",
+   "materials": "Four folded papers, each with one big dark number and a line under it to show which way up: {set}. Also blank paper and a crayon for you.",
+   "setup": "Mix the papers. Sit so that you cannot see what your child sees.",
+   "say": "\"Open one paper and read it to me. Don't show me.\" Write only what you hear. Two separate words, such as {apart}, become two separate numbers, far apart. Lay the two papers side by side and ask, \"What is the same? What is not?\" Do all four. The notes below use one of them as an example: {n} is read {name}.",
+   "watch": [
+    {
+     "see": "Reads each one as a single name, and the two papers match.",
+     "means": "Your child may read the tens word and the rest together.",
+     "next": "Swap: you read one aloud and your child writes it."
+    },
+    {
+     "see": "Reads {n} as {apart}.",
+     "means": "Your child knows both signs, and may not know yet that together they have one name. This is common.",
+     "next": "Say, \"Standing here, this one is called {part}. Together it is {name}.\""
+    },
+    {
+     "see": "Reads {n} as {other}.",
+     "means": "Your child may start with the digit on the right.",
+     "next": "Put a finger on the left digit and say, \"This one is said first.\""
+    },
+    {
+     "see": "Says {part} and stops.",
+     "means": "Your child knows the tens word.",
+     "next": "Say, \"You said {part}. And how many more?\""
+    },
+    {
+     "see": "Shows you the paper and does not read it.",
+     "means": "Your child may not know this one, or not feel sure.",
+     "next": "Swap: you read a number aloud and your child finds it among the papers."
+    }
+   ],
+   "safety": "Paper cards are not for a child who mouths things. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "find-the-page": {
+   "title": "Find the page",
+   "materials": "A book with more than 100 numbered pages, and a slip of paper.",
+   "setup": "Look together for where the page numbers are. Then shut the book.",
+   "say": "\"Please open it at page {name}.\" Your child opens it anywhere, reads the page number there and decides which way to turn. On the way, ask, \"Which page are we on? Which way now?\" For you to know: the page says {n}. From page {past} go back, and from page {before} go on.",
+   "watch": [
+    {
+     "see": "Turns a thick piece at once, then slows down near the page.",
+     "means": "Your child may use the tens first, then the rest.",
+     "next": "Ask for page 100."
+    },
+    {
+     "see": "Turns one page after another.",
+     "means": "It is a sure way that uses the order.",
+     "next": "Say, \"Turn a thick piece this time. Are we in the {tens} yet?\""
+    },
+    {
+     "see": "Turns the wrong way.",
+     "means": "Your child may not know yet which number comes later, or may be new to turning so many pages.",
+     "next": "Say both numbers and ask, \"Which one do we reach first when we count?\""
+    },
+    {
+     "see": "Stops at a page that has only one digit in common with {n}.",
+     "means": "Your child may be looking at one digit.",
+     "next": "Write {n} on the slip and hold it beside the page number."
+    },
+    {
+     "see": "Stops to look at a page.",
+     "means": "Books are for that.",
+     "next": "Leave the slip at that page and go on later."
+    }
+   ]
+  },
+  "letter-came-back": {
+   "title": "The letter that came back",
+   "materials": "A folded paper as a letter, a dark crayon and a soft toy.",
+   "setup": "Write on the letter, big, for Toy: {wrote}. Leave room beside it.",
+   "say": "\"Toy sent this to house number {name}, and it came back. It never reached that house.\" Ask, \"What went wrong with the number? Can you mend it?\" You may do the writing. Then ask, \"How did Toy come to write it like that?\" The answer is {right}. {why}.",
+   "watch": [
+    {
+     "see": "Mends it, and tells how Toy got there.",
+     "means": "Your child may know that the place of a digit does the work.",
+     "next": "Let your child write another letter with a muddle for you to mend."
+    },
+    {
+     "see": "Mends it, but cannot say how it happened.",
+     "means": "Your child may know how the number should look.",
+     "next": "Say {name} slowly. Ask, \"Which part do we hear first? Where is it written?\""
+    },
+    {
+     "see": "Thinks Toy wrote it right.",
+     "means": "Your child may write it like that too. It is a common step on the way.",
+     "next": "Find {right} on a page of a thick book and put it beside the letter."
+    },
+    {
+     "see": "Changes it into another wrong number.",
+     "means": "Your child sees that something is off.",
+     "next": "Say only the tens word and ask, \"Which digit tells us that?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Paper is not for a child who mouths things."
+  },
+  "torn-out-of-the-chart": {
+   "title": "Torn from the chart",
+   "materials": "Seven paper cards with a line under each number to show which way up: one with {mid}, and the others with {cards}. A sheet with five boxes in the shape of a plus sign. Another sheet with three rows: 1 2 3, below it 11 12 13, below it 21 22 23.",
+   "setup": "Look at the three rows together and say that this is a corner of a big number chart. Ask what happens going across and going down. Then put {mid} in the middle box, with the other cards mixed beside it.",
+   "say": "\"This piece was torn out of the same big chart. Which cards go round {mid}? Two are left over.\" Then ask, \"How did you know?\" The answer is left {l}, right {r}, above {up} and below {down}. Left over are {sp}.",
+   "watch": [
+    {
+     "see": "Places all four, and tells what changes across and down.",
+     "means": "Your child may see the pattern: one more across, ten more down.",
+     "next": "Ask, \"What would stand below {down}?\""
+    },
+    {
+     "see": "Gets left and right, but not above and below.",
+     "means": "Your child may know the count, and the jump of ten is newer.",
+     "next": "Look at the three rows again: 2, below it 12, below that 22."
+    },
+    {
+     "see": "Puts the bigger one above.",
+     "means": "Up often means more. In this chart numbers grow going down, the way we read a page.",
+     "next": "Point to the 1 at the top and ask, \"Where does the chart begin?\""
+    },
+    {
+     "see": "Uses one of the cards that should be left over.",
+     "means": "Your child may be going by one digit only.",
+     "next": "Read that card and {mid} aloud, one after the other."
+    },
+    {
+     "see": "Counts on or back in a whisper.",
+     "means": "It is a good way to find them.",
+     "next": "Ask, \"How many steps from {mid} to {down}?\""
+    }
+   ],
+   "safety": "Paper cards are not for a child who mouths things."
+  },
+  "biggest-with-two-digits": {
+   "title": "Numbers around the house",
+   "materials": "You need {place}, plus paper and a crayon for you.",
+   "setup": "Look at {place} together. Show your child one number made of just two digits.",
+   "say": "\"Find five numbers with just two digits, and read each one to me.\" Write them down. Then ask, \"Which of our five is the biggest? What does it tell people?\" The 49 in a price such as 3.49 may count as a find.",
+   "watch": [
+    {
+     "see": "Reads them as whole names, and picks out the biggest.",
+     "means": "Your child may read two-digit numbers and compare them.",
+     "next": "Ask, \"What is the biggest number with two digits there could be?\" It is 99."
+    },
+    {
+     "see": "Reads the digits one by one.",
+     "means": "Your child knows the signs, and the joined name is newer.",
+     "next": "Say the joined name and let your child find that number again."
+    },
+    {
+     "see": "Takes two digits out of a longer number, such as 25 out of 250.",
+     "means": "It is right to see a 25 there, and it is part of a longer number.",
+     "next": "Ask, \"How many digits stand close together here?\""
+    },
+    {
+     "see": "Reads them well, but picks another one as the biggest.",
+     "means": "Reading and comparing are two skills.",
+     "next": "Look at the left digits and ask, \"Which has the most tens?\" If two are the same, look at the right digits."
+    },
+    {
+     "see": "Finds few, and looks at the pictures.",
+     "means": "A busy page is hard to search.",
+     "next": "Point to a number and let your child read it."
+    }
+   ],
+   "safety": "Glass jars and heavy cans stay in the cupboard. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "hear-a-big-number": {
+   "title": "Hear it, find it",
+   "about": "Your child hears a number from 21 to 99 and picks it among numbers more than two away."
+  },
+  "hear-it-among-near-ones": {
+   "title": "Close numbers",
+   "about": "Your child hears a number from 21 to 99 and picks it among numbers close to it."
+  },
+  "gap-counting-back": {
+   "title": "Counting back",
+   "about": "Your child finds the number missing from a row that counts back."
+  },
+  "hear-it-among-look-alikes": {
+   "title": "Look-alike numbers",
+   "about": "Your child hears a number from 21 to 99 and picks it among numbers that look like it, such as 74 and 42 for 47."
+  }
+ }
+}

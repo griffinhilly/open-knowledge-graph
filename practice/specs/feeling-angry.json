@@ -1,0 +1,86 @@
+{
+ "topic": "feeling-angry",
+ "understand": {
+  "what": "anger = a strong feeling that often comes when something seems unfair, hurts, or gets in the way",
+  "reason": "there is usually a reason, even when it is hard to find | anger can show what matters to someone",
+  "not-bad": "feeling angry does not make a person bad",
+  "limit": "the feeling is ok | hurting people or breaking things is not",
+  "settle": "slowing down helps anger settle more than hitting or shouting does | stomping hurts no one, but may not calm"
+ },
+ "can": {
+  "reason": {"claim":"explain","does":"works out from a story what a character is angry about and wants"},
+  "safe-way": {"claim":"transfer","does":"shows a character a way to be angry that hurts no one and breaks nothing"},
+  "say-it": {"claim":"produce","does":"puts anger into words: what is wrong, what is wanted"},
+  "repair": {"claim":"transfer","does":"finds something a character can do after hurting someone"},
+  "slow-down": {"claim":"produce","does":"tries slowing-down moves in a calm moment, picks any that child likes"}
+ },
+ "errors": {},
+ "tasks": [
+  {"id":"what-is-it-about","can":"reason","mode":"DO","judge":"adult","medium":"adult","level":2,"about":"story","gen":"adultCard",
+   "params": {"slots":{},"rows":[{"event":"Pip waits a long time for the swing | Lulu runs in and takes it","answer":"Pip waited and lost the turn | Pip wants the turn"},{"event":"Pip wants to pour the milk | a grown-up pours it first","answer":"Pip did not get to do it | Pip wants to do it alone"},{"event":"Pip pulls and pulls at a zipper | it stays stuck","answer":"nobody did anything wrong; the zipper is in the way | Pip wants it to work, or help"},{"event":"Pip draws a picture | Mo scribbles on it","answer":"Pip's work is spoiled | Pip wants it left alone"}]},
+   "materials": "toys or folded paper people",
+   "setup": "act out: {event} | Pip stamps and growls",
+   "ask": "ask: what is Pip angry about? what does Pip want? | likely answer: {answer} | other answers with a reason are fine",
+   "watch": [
+    {"see":"says what went wrong and what Pip wants","means":"sees the reason under the anger","next":"ask: who could Pip tell?"},
+    {"see":"says Pip is just angry, or Pip is naughty","means":"may see the stamping, not what came before","next":"act the first part again; stop before Pip stamps"},
+    {"see":"says Pip is sad","means":"could be true too | anger and sadness often mix","next":"say: maybe both; what would help?"},
+    {"see":"wants to act it out again and again","means":"may be working something out","next":"let child be Pip"}],
+   "safety": ""},
+  {"id":"stop-the-hit","can":"safe-way","mode":"DO","judge":"adult","medium":"adult","level":2,"about":"story","gen":"adultCard",
+   "params": {"slots":{},"rows":[{"event":"Mo took Pip's truck","urge":"hit Mo"},{"event":"Pip's tower keeps falling down","urge":"throw the blocks"},{"event":"it is time to leave the park","urge":"kick the gate"},{"event":"Lulu laughed at Pip's hat","urge":"bite Lulu"}]},
+   "materials": "a sock on your hand as Pip",
+   "setup": "Pip tells child: {event}! I am so angry, I want to {urge}!",
+   "ask": "Pip asks: what can I do that hurts no one and breaks nothing? show me | Pip copies what child shows",
+   "watch": [
+    {"see": "shows a safe way: says stop, walks away, gets help, squeezes a cushion, breathes slowly", "means": "has an idea ready for Pip", "next": "Pip tries it, then asks for one more"},
+    {"see": "says do not be angry", "means": "may think the feeling is the problem", "next": "Pip says: I am angry, and that is ok; what can my hands do?"},
+    {"see": "tells Pip to hit, kick, bite or throw", "means": "common at this age | may be a joke or something seen", "next": "Pip says: that could hurt someone or break something; what else?"},
+    {"see": "tells Pip to shout", "means": "a strong voice is allowed | shouting at a person can scare them", "next": "Pip says in a strong voice, to no one: I am so angry! | then ask: what next?"},
+    {"see": "has no idea", "means": "ideas are hard to find from nothing", "next": "show two ways, let child choose one for Pip"}],
+   "safety": ""},
+  {"id":"words-for-pip","can":"say-it","mode":"DO","judge":"adult","medium":"adult","level":2,"about":"story","gen":"adultCard",
+   "params": {"slots":{},"rows":[{"event":"Mo grabs the crayon Pip is using","words":"I am angry; I was using that; please give it back"},{"event":"Lulu keeps poking Pip","words":"stop; I do not like that"},{"event":"a grown-up turns off the music in the middle of Pip's song","words":"I am angry; I wanted to hear the end"},{"event":"Mo says Pip cannot play","words":"I am angry; I want to play too"}]},
+   "materials": "two toys, or a picture book with people in it",
+   "setup": "act out: {event} | Pip growls, has no words yet",
+   "ask": "say: Pip needs words | ask child to be Pip's voice | strong voice is fine | one way to say it: {words}",
+   "watch": [
+    {"see":"says what is wrong or what Pip wants","means":"turns anger into words others can use","next":"the other toy listens and answers"},
+    {"see":"says only stop or no","means":"short, clear, works well","next":"add: because ..."},
+    {"see":"calls names","means":"has the anger, not yet the message","next":"ask: what does Pip want them to do?"},
+    {"see":"growls along","means":"joins the feeling first","next":"growl together once, then say one sentence for Pip"},
+    {"see":"makes Pip grab or hit","means":"hands are faster than words","next":"start again; Pip holds hands still and you both say it"}],
+   "safety": ""},
+  {"id":"after-the-storm","can":"repair","mode":"DO","judge":"nobody","medium":"adult","level":3,"about":"story","gen":"adultCard",
+   "params": {"slots":{},"rows":[{"did":"knocked over Lulu's tower","now":"Lulu is looking at the blocks"},{"did":"shouted at Mo","now":"Mo has gone to sit in a corner"},{"did":"tore Mo's drawing","now":"Mo is holding the two pieces"}]},
+   "materials": "two toys | blocks or paper for the story",
+   "setup": "say: Pip was very angry and {did} | now Pip is calm, and {now} | Pip says: am I bad?",
+   "ask": "ask child what to tell Pip | then: what could Pip do now? | let the toys do it",
+   "watch": [
+    {"see":"tells Pip something kind, or finds a way to mend it","means":"sees that a person can put things right","next":"act out the ending"},
+    {"see":"says Pip is bad","means":"may have heard this said, or felt it","next":"tell Pip: you are not bad; you did a thing that hurt, and you can help now"},
+    {"see":"makes Pip say sorry","means":"one way","next":"ask: is there also something Pip could do?"},
+    {"see":"leaves the toys","means":"enough for now","next":"finish the story in one line: Pip came back and helped"}],
+   "safety": ""},
+  {"id":"slow-moves","can":"slow-down","mode":"DO","judge":"nobody","medium":"adult","level":1,"about":"child","gen":"adultCard",
+   "params": {"slots":{"move":["blow a tissue slowly so it flutters","press both hands slowly on a wall, then let go","hug a cushion and breathe out slowly","walk very slowly and quietly to another room"],"place":["in the morning","after lunch","before a story"]}},
+   "materials": "a tissue | a cushion",
+   "setup": "a calm moment {place}, not while child is angry",
+   "ask": "say: here is something to try when we feel angry | do it together three times: {move} | ask: do you want to keep this one or try another?",
+   "watch": [
+    {"see": "likes it", "means": "one more thing to use", "next": "do it yourself when you feel cross, and say so"},
+    {"see": "does it fast or wildly", "means": "having fun", "next": "fine; do one very slow one at the end"},
+    {"see": "does not want to", "means": "not every idea suits every child", "next": "ask what child would like: a drink, a hug, a quiet place"},
+    {"see": "will not use it when really angry", "means": "normal | hard to do in the middle of it", "next": "stay near, keep everyone safe, say little; talk later"},
+    {"see": "anger often ends in someone hurt, or you feel you cannot manage", "means": "you do not have to do this alone", "next": "if someone may get hurt now: move everyone apart, put child somewhere safe, step away for a moment, call someone you trust; emergency services if anyone is in danger | later: talk to child's doctor"},
+    {"see": "says something that worries you", "means": "needs a calm listener", "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"}],
+   "safety": "no score | choose what suits child | keep tissue out of the mouth"}
+ ],
+ "left_out": {
+  "any screen task": "marking a feeling right or wrong can teach hiding it",
+  "angry face cards": "people often do not scowl when angry; a face alone does not tell",
+  "hitting a pillow to let anger out": "studies put together find that venting does not lower anger; slowing down does",
+  "telling when child was last angry": "can feel like a telling-off; stories do the work here",
+  "long work on being stuck": "handling-frustration covers it"
+ }
+}

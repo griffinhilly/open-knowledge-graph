@@ -27,13 +27,27 @@ status: validated
 # One-to-One Correspondence
 
 ## Core Idea
-Each object in a set is paired with exactly one count word or tally mark. This principle ensures accurate counting and lays the foundation for comparing sets.
+One-to-one means one partner each: one cup for each child, one mark or one number word for each thing. It is needed for counting correctly, together with saying the words in order. It also shows which of two groups has more, before anyone counts.
 
 ## How It's Best Learned
-Touch or move each object as you say its count word. Line objects up in a row. Match objects from one set to another (napkins to children).
+1. Start with no numbers. Give one spoon to each cup, or one sock to each foot. Is any left over? Is anyone without?
+2. Put a block in a bowl for each knock on the table.
+3. Draw circles and crosses and join each circle to one cross. What is left over shows which has more.
+4. Spread one row out wide and pair again. The room they take does not matter.
+5. Make one mark on paper for each dog or bus that goes by, and count the marks later.
+6. Ask your child to bring just enough spoons from another room in one trip, after finding a way to know how many.
+7. Add number words, one for each thing as it is moved.
+
+If your child is stuck, use three pairs only and put each partner right beside or on top of its own thing.
+
+Hold hands near traffic. Keep windows shut or guarded, with no climbing on sills, and keep away from blind and curtain cords. Walk with the pencil put away, and stop to make a mark. Keep the way to walk clear and check that feet will not slip. Use things that do not break. Do not knock close to an ear. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Keep the pencil out of the mouth. Small objects are a choking risk for a child under 3 or one who mouths things. Use big blocks, socks or spoons.
 
 ## Common Misconceptions
-Counting too fast without touching objects. Counting an object twice or skipping some. Double-counting when objects are rearranged.
+- Gives one thing two partners, or skips one. Put each partner right beside its own thing, one at a time.
+- Says the row that is spread out has more. Pair them up and look at what is left.
+- Says number words faster than the hand moves. Move each thing and say the word as it lands.
+- Gives out everything when asked for one each. Sharing out all is another good idea; ask which are extra.
+- Counts right without touching. That is fine; ask your child how they kept track.
 
 ## Questions
 
@@ -42,16 +56,16 @@ Counting too fast without touching objects. Counting an object twice or skipping
   type: multiple-choice
   options:
     - "She didn't have enough toys to count"
-    - "She violated one-to-one correspondence by pairing one toy with two count words"
+    - "One toy got two number words instead of one"
     - "She started counting at the wrong number"
     - "She said the count words in the wrong order"
   answer: 1
-  explanation: "Pointing at one toy twice while saying two different count words breaks one-to-one correspondence — one object got two partners. The rule is that each object gets exactly one count word and each count word goes to exactly one object. Touching each object physically as you count it prevents this error by keeping hand and voice synchronized."
+  explanation: "Pointing at one toy twice while saying two different count words breaks one-to-one correspondence — one object got two partners. The rule is that each object gets exactly one count word and each count word goes to exactly one object. Touching or moving each toy while counting helps hand and voice stay together."
 
 - question: "There are 5 children at a table. A teacher places one napkin in front of each child and has 2 napkins left over. What can we conclude — without counting either group again?"
   type: multiple-choice
   options:
-    - "There must be exactly 7 napkins, but we need to count to be sure"
+    - "There are as many napkins as children"
     - "There are fewer napkins than children because some are leftover"
     - "There are more napkins than children"
     - "We cannot compare the groups without counting both"
@@ -71,7 +85,7 @@ Counting too fast without touching objects. Counting an object twice or skipping
 - question: "Why does touching or moving each object as you say a count word help you count more accurately than just looking at the objects?"
   type: short-answer
   answer: "Touching each object as you say its count word enforces the one-to-one pairing by keeping your hand and voice synchronized. This makes it hard to count an object twice (your hand has already moved on) or skip one (your hand physically visits each object). When you only look, your eyes can jump around, making it easy to lose track of which objects have been counted."
-  explanation: "The physical action creates a reliable pairing between touch and spoken count word. This is why the strategy of sliding objects to a separate pile as you count is so effective — the physical separation makes counted and uncounted objects visually distinct, eliminating the possibility of double-counting or skipping."
+  explanation: "The physical action creates a reliable pairing between touch and spoken count word. This is why the strategy of sliding objects to a separate pile as you count is so effective — the pile makes it easy to see what has been counted, so double counts and skips are less likely."
 ```
 
 ## Explainer

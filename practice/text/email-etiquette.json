@@ -1,0 +1,78 @@
+{
+ "title": "Writing a kind, clear email",
+ "intro": "Your child is learning that the reader cannot hear their voice or see their face. So a joke or a short word can be taken wrongly.",
+ "errors": {
+  "taps-another-word": {"means": "Your child may be tapping a word that only names the thing, or looking for a word with a hard meaning.", "next": "Read it aloud twice, once without the word your child tapped."},
+  "hears-own-voice": {"means": "Your child may take the message as the writer meant it, since the writer hears their own voice while reading.", "next": "Read it aloud in a flat voice and ask, \"What is left?\""},
+  "answers-in-anger": {"means": "Your child may want to answer at once and sharply, since anger wants out.", "next": "Ask, \"How will you see this tomorrow?\""},
+  "more-is-politer": {"means": "Your child may think that longer is better, since long looks like effort.", "next": "Ask, \"Where in it is the question?\""},
+  "expects-an-answer-now": {"means": "Your child may want to push for an answer, since chat has made us used to quick answers.", "next": "Ask, \"What could the other person be doing right now?\""},
+  "another-guess": {"means": "This may be a guess.", "next": "Ask, \"What does the reader know after that?\""}
+ },
+ "lines": {
+  "cross": "One word makes this sound cross or rude. Which one? Tap one. Then tap the check mark.",
+  "cross.why": "Read the sentence without this word. It says the same thing and sounds calmer.",
+  "eyes.caps": "How will many readers take it? Tap one. Then tap the check mark.",
+  "eyes.caps.why": "A whole message in capitals looks like shouting to many people. One word in capitals can be fine.",
+  "eyes.joke": "What may happen? Tap one. Then tap the check mark.",
+  "eyes.joke.why": "He cannot hear your voice. Say it in person, or write: do not worry, that could happen to me too.",
+  "eyes.line28": "What would help the reader most? Tap one. Then tap the check mark.",
+  "eyes.line28.why": "Say first what you want, then the reasons. Many readers skim.",
+  "eyes.angry": "What is the best next step? Tap one. Then tap the check mark.",
+  "eyes.angry.why": "What is sent cannot surely be called back. Most people change something the next day. Talking may be better still.",
+  "eyes.noon": "What do you do? Tap one. Then tap the check mark.",
+  "eyes.noon.why": "An email waits until somebody has time. If it is urgent, a phone call is better.",
+  "eyes.ok": "What does that tell you about the friend? Tap one. Then tap the check mark.",
+  "eyes.ok.why": "A short answer can mean busy, tired, or simply yes.",
+  "eyes.pass": "What do you do? Tap one. Then tap the check mark.",
+  "eyes.pass.why": "She wrote it to you. If a message says that somebody is in danger, show it to a grown-up at once.",
+  "eyes.forgot": "What do you do? Tap one. Then tap the check mark.",
+  "eyes.forgot.why": "This happens to everybody. One short line mends it.",
+  "eyes.who": "What does the coach not know? Tap one. Then tap the check mark.",
+  "eyes.who.why": "Write a first name at the end. For people you do not know, a grown-up helps you decide which name.",
+  "eyes.three": "What will most likely go wrong? Tap one. Then tap the check mark.",
+  "eyes.three.why": "One email for one matter is easier to answer and to find again. Or number the three."
+ },
+ "tasks": {
+  "the-word-that-stings": {"title": "The word that stings", "about": "This checks whether your child can find the word that makes a line sound cross or rude."},
+  "with-the-eyes-of-the-reader": {"title": "Through the reader's eyes", "about": "This checks whether your child can think about how a message reaches the reader."},
+  "one-line-three-voices": {
+   "title": "One line, three voices",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this line on paper: {line} Sit back to back, so that nobody sees a face.",
+   "say": "Read the line aloud, once {a} and once {b}. Each time ask, \"How do you feel?\" Then point to the paper and ask, \"How does it sound here?\" Your child rewrites it so that only the kind meaning is left. One way: {clear} Then your child reads a line in a voice of their choice, and you guess.",
+   "watch": [
+    {"see": "Hears no difference.", "means": "The voice may have been too much the same.", "next": "Make it much stronger, then try again."},
+    {"see": "Says, \"On paper it could be both.\"", "means": "Your child has found the point of this card.", "next": "Ask, \"What did the voice do that the paper cannot?\""},
+    {"see": "Adds a smiling face.", "means": "That helps between friends.", "next": "Ask, \"Would it help with somebody you do not know?\""},
+    {"see": "Guesses wrong.", "means": "People do, more often than they think, in studies too.", "next": "Say, \"So ask, before you are hurt.\""}
+   ],
+   "safety": "Keep it friendly play only, with no line that makes fun of your child or of somebody in the family."
+  },
+  "mend-this-email": {
+   "title": "Mend this email",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this on paper: \"{bad}\" The writer wanted to {task}. The names are made up.",
+   "say": "You are the reader and say only what you do not understand. Your child mends it. Look for {miss}. Then read it once more as the reader and do what it says. Ask, \"Which change helped most?\" Several good versions are possible.",
+   "watch": [
+    {"see": "Makes it longer and longer.", "means": "Your child may think that long is polite.", "next": "Ask, \"Which line would you miss least?\""},
+    {"see": "Puts the news into the first line.", "means": "Your child is thinking of the reader.", "next": "Ask, \"What comes next, and what can go?\""},
+    {"see": "Keeps the sharp word.", "means": "Your child may agree with the writer.", "next": "Ask, \"Do you want to be right, or do you want the book?\""},
+    {"see": "Is stuck at the first line.", "means": "A blank page is hard.", "next": "Say it aloud first, then write down what you said."}
+   ],
+   "safety": "Use made-up people and paper only. A child writes a real email with a grown-up, to people the grown-up knows."
+  },
+  "two-readers-one-news": {
+   "title": "Two readers, one news",
+   "materials": "Paper and a pencil.",
+   "setup": "The news: {news}. Nothing is really sent.",
+   "say": "Your child writes it to {one}, then to {two}. Lay the two side by side. Ask, \"What is the same? What changed: the greeting, the words, how much you explain, the end? What would sound odd if you swapped them?\" There is no single right greeting; talk about how people do it in your family or language.",
+   "watch": [
+    {"see": "Writes both alike.", "means": "That may be fine if both are friendly and clear.", "next": "Ask, \"Does the second reader know who you are?\""},
+    {"see": "Makes the second one stiff and full of long words.", "means": "Your child may think that polite means difficult.", "next": "Ask, \"Would you say it like that aloud?\""},
+    {"see": "Explains more to the stranger.", "means": "Your child is thinking of what the reader knows.", "next": "Ask, \"What could you leave out for the friend?\""}
+   ],
+   "safety": "Use made-up examples. Put no home address or full name in an email to somebody the family does not know."
+  }
+ }
+}

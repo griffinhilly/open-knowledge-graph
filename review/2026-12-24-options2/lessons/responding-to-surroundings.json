@@ -1,0 +1,11 @@
+{
+ "id": "responding-to-surroundings",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"The young sunflower is confused\", \"The young sunflower is responding to sunlight\", \"Someone is turning the young sunflower\", \"The wind is pushing the young sunflower\"]",
+   "new": "  options: [\"The young sunflower is confused\", \"The young sunflower is responding to sunlight\", \"Somebody is turning the young sunflower by hand\", \"The wind is pushing the young sunflower\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

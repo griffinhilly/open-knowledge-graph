@@ -27,45 +27,63 @@ status: validated
 # Culture and Society
 
 ## Core Idea
-Culture encompasses the shared beliefs, values, norms, symbols, language, and material objects that members of a society use to make sense of their world and coordinate action. It is both a product of human activity and a constraint on it—we create culture, yet culture shapes how we perceive and respond to reality. Sociologists distinguish material culture (physical artifacts) from non-material culture (ideas, norms, values) and study how cultural meanings are produced, contested, and transmitted across generations.
+A society is people who live together and share rules and ways of organizing life, for example the people of one country. Culture is what they share and pass on: ideas, rules, language, stories, habits and things. The things people make are material culture, and ideas, rules and beliefs are nonmaterial culture. Nobody is born with culture: you learn it. It is never quite the same for all, and it changes.
 
 ## How It's Best Learned
-Compare the same behavior (e.g., eye contact, punctuality, mourning) across different cultures to see how norms vary. Read ethnographic accounts that make familiar cultural practices strange. Analyzing advertisements, rituals, or everyday routines as systems of meaning is an effective exercise.
+1. Find rules in your day that nobody wrote down, on the bus, at the table or in the library.
+2. Sort them. What is a thing, and what is an idea or a rule?
+3. Choose one habit. Find three reasons why people do it, and three why others do it another way.
+4. Ask somebody who does it, "Is my guess right?"
+5. Ask an older person what was not allowed when they were small, and is now.
+6. Use the words value, norm, belief and symbol.
+
+Say "some people", not "all people there". One person is not a country.
+
+If you are stuck, think of a guest who has never been to your home. What would you have to explain?
 
 ## Common Misconceptions
-- Culture is not fixed or monolithic; cultures are internally diverse and constantly changing.
-- 'Cultural' explanations are not the opposite of 'structural' ones—culture is itself a structural feature of society.
+- You may think that all people of one culture think alike. They differ, argue and change things.
+- You may think you are born with your culture. A child learns the ways of the people it grows up with.
+- You may think culture means only food, clothes and festivals. It is also what counts as polite, fair or funny.
+- You may think your own ways are normal and those of others are strange. Each way feels normal to those who grew up with it.
+- You may think that whoever tries to understand must agree. You can know the reasons and still say that something is wrong.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following is an example of non-material culture?"
+- question: "Which of these is nonmaterial culture?"
   type: multiple-choice
   options:
-    - "A religious text printed in a sacred language"
-    - "The norm that guests should bring a gift to a dinner party"
-    - "A traditional costume worn during a festival"
-    - "The architecture of a place of worship"
+    - "A book of old songs"
+    - "A rule that guests bring gifts"
+    - "A dress worn at a festival"
+    - "A house of worship"
   answer: 1
-  explanation: "Non-material culture consists of ideas, norms, values, beliefs, and symbolic meanings—things that exist in social practice and shared understanding rather than physical form. A norm about gift-giving is non-material: it has no physical substance, but it powerfully shapes behavior. The other options are all material artifacts, even though they carry symbolic meaning. The distinction matters because material culture can be preserved in museums, while non-material culture can only be transmitted through socialization."
+  explanation: "A rule cannot be touched. People share it and act on it. The other three are things, though they carry meaning."
 
-- question: "Culture is largely fixed within a society—while surface fashions may change, core values and norms remain stable across generations."
+- question: "What people in a country hold to be right can change within a hundred years."
   type: true-false
-  answer: false
-  explanation: "Cultures are internally diverse and continuously changing, even their core elements. Attitudes toward gender roles, racial hierarchy, religious authority, and family structure have shifted dramatically within single societies over decades—changes driven by social movements, economic transformations, demographic shifts, and contact with other cultures. Treating culture as fixed mistakes a snapshot for a permanent state and often serves to naturalize existing power arrangements."
+  answer: true
+  explanation: "For example, 150 years ago no country let all women vote in national elections. New Zealand was first, in 1893. Today no country with national elections bars women by law. People argued and worked for it."
 
-- question: "In what sense does culture both enable and constrain human action? Give an example of the same cultural element functioning as both."
+- question: "A family has the rule that every guest gets a meal. How can this rule help people, and how can it be hard for somebody?"
   type: short-answer
-  answer: "Culture enables action by providing shared meanings, symbols, and scripts that allow coordination without constant negotiation—language, for instance, lets us communicate complex ideas. The same language constrains action by making some thoughts easier to express and others nearly impossible, and by marking speakers as belonging to certain groups. Similarly, a norm of hospitality enables generous community life while constraining those who cannot afford to meet its expectations."
-  explanation: "The enabling/constraining duality is central to sociological thinking about culture. Culture is not merely a cage or merely a resource—it is both simultaneously. This dual character explains why cultural change is difficult (constraints are real) but not impossible (actors can creatively reinterpret or resist cultural scripts)."
+  answer: "Guests feel welcome and know what to expect. For somebody with little money or time it can be a burden."
+  explanation: "Culture helps us act together and also puts limits on us, both at once."
 ```
 
 ## Explainer
 
-Every human society has culture, but no two cultures are identical—and the differences go far deeper than food, clothing, or festival. Culture is the entire system of shared meanings, norms, symbols, and practices through which a group of people makes the world intelligible and coordinates life together. When you know which side of the road to drive on, how to greet a stranger, what counts as rude, and what death requires of you, you are drawing on a vast inherited cultural framework that you absorbed mostly without noticing.
+You know which side to drive on, how to greet and what is rude, and you hardly remember learning it. That is culture. A society is the people who live together with it.
 
-Sociologists draw a useful distinction between material and non-material culture. Material culture is the physical world that humans shape—tools, buildings, clothing, art, food. Non-material culture is the invisible infrastructure of ideas: the norms that govern behavior, the values that rank what matters, the beliefs about how the world works, and the symbols that compress complex meaning into a gesture or a word. A religious building is material culture; the beliefs and rituals it houses are non-material. Both are real, but they operate differently: material culture can outlast the society that made it (Egyptian pyramids, Roman aqueducts), while non-material culture requires active transmission through socialization to survive.
+Material culture is things such as a spoon, a ring or a school building. Nonmaterial culture is a promise, a rule, a belief or a tune. Many things carry meaning: a ring is a thing, and the promise is not.
 
-The most important thing to understand about culture is that it is both enabling and constraining at the same time. Language enables you to think thoughts of extraordinary complexity and share them with millions of people—but it also makes some thoughts easier to formulate than others, and marks you as an insider or outsider the moment you open your mouth. A norm of hospitality enables warm, generous community life, but it also places demands on hosts that can be exhausting or impossible to meet. Culture gives you the script for navigating social life; it also limits what roles are available.
+Some words help here. A value is what counts as good, such as honesty. A norm is how one should behave, such as letting others get off first. A law is a norm written down by a government, with penalties. A belief is what is held to be true. A symbol stands for something else, as a red heart does.
 
-A common mistake is to treat cultural explanations and structural explanations as opposites. ("Is homelessness caused by cultural failure or structural inequality?") This frames culture as belonging to individuals and structure as external to them. In sociological terms, culture is itself a structural feature—it exists above and prior to any individual, shapes what options feel available, and is reproduced through institutions, media, schools, and families. Understanding culture sociologically means asking not just what people believe but how those beliefs are produced, maintained, and contested through social processes.
+You learn culture by watching, copying and being told, and this is called socialization. A child adopted into another country learns the ways of the people it lives with. Many people share in several cultures.
+
+Culture helps and it limits. A family rule to feed every guest well makes guests welcome. For somebody with little money it can be hard.
+
+Ethnocentrism is measuring others by your own ways. Cultural relativism is asking first what something means to those who do it. It does not mean that everything is right. Culture shock is feeling lost where the usual rules do not hold.
+
+People change culture. They argue, invent, move and mix.

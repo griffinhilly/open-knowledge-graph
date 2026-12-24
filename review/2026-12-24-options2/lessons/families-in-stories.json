@@ -1,0 +1,11 @@
+{
+ "id": "families-in-stories",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Because families are boring\", \"Because they help us understand how families love and care for each other\", \"Because all families are the same\", \"Because we should not read about other families\"]",
+   "new": "  options: [\"Because families are boring\", \"They show how families care for each other\", \"Because all families are the same\", \"Because we should not read about other families\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

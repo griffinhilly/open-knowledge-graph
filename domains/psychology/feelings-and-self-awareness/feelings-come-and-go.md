@@ -29,55 +29,70 @@ status: draft
 # Feelings Come and Go
 
 ## Core Idea
-Feelings do not last forever — they come and go, like weather. You might feel sad in the morning and happy by lunchtime. Knowing that feelings change helps you be patient with yourself when you are having a hard time, because the hard feeling will pass.
+Feelings change, and one day can hold many of them. Some pass quickly, some stay long, and some go and come back. It can help to know that a hard feeling often gets lighter with time and company. Nobody can say just when.
 
 ## How It's Best Learned
-Use a weather metaphor: feelings are like clouds passing through the sky — sometimes sunny, sometimes rainy, always changing. Have children track their feelings at different times of day using a simple chart. Read stories where a character's feelings change throughout the day.
+1. Start with a toy's day. Pip loses a shoe, shares a snack and hears an owl. How might Pip feel at each?
+2. Draw the day as one line that goes up, down or zigzag, and draw your own too. Keep it as a drawing, with no chart and no record. Use washable crayons, and keep them away from the mouth. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Do not explain to your child what the line means.
+3. Try a feeling that comes back. Grandma has gone home after a visit. Mo misses her, plays, then sees her empty chair. Nothing is wrong with Mo. Choose another story if your child has just lost someone, or something like this.
+4. Later, ask which may stay longer, being upset about a dropped cracker or missing an old home. If you use strips to show it, use string or strips under 6 inches. Keep them from going round the neck, and put them away after.
+
+Tell your own small change of the day. Your child may answer or not.
+
+If your child says something that worries you, stay calm and listen. Do not press for details. Say, "Thank you for telling me." If someone may have hurt your child, or your child may be unsafe, say, "I believe you. It is not your fault." Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. For their number or advice, call Childhelp at 1-800-422-4453, day or night, or text GO to it. Childhelp gives advice but takes no reports. You do not need proof. The lesson on feeling safe and trust has the full steps.
+
+Weather can be a picture for feelings: it changes and nobody is to blame. Add that we can still put on a coat, so we can still do something that helps.
+
+In the middle of a hard feeling, leave out promises that it will pass. Say, I am here, and talk about change later. If your child is stuck, act one part with toys. Stop when your child wants.
+
+If your child seems sad, worried or angry most days, or the feeling does not lift, talk to your child's doctor.
 
 ## Common Misconceptions
-- Thinking that once you feel sad, you will feel sad forever; feelings always change with time.
-- Believing that changing feelings means something is wrong; it is completely normal for your feelings to shift many times a day.
-- Assuming that trying to make a feeling go away faster will work; feelings have their own timing and it is better to let them pass naturally.
+- Your child says, I will be sad forever. Strong feelings can seem so. Say, it feels very big now, I will stay with you.
+- Your child is upset that a feeling came back. Say that feelings can do that and nothing is wrong.
+- Your child laughs soon after crying. Both were real, so take both as true.
+- Your child thinks a happy person has no sad feelings. Explain that two feelings can come on one day, or together.
+- You want to say cheer up, it is over. Say it was hard, and wait.
 
 ## Questions
 
 ```yaml
-- question: "Feelings are like ___. They change and move through your life."
+- question: "Feelings can be like ___. They change through the day."
   type: multiple-choice
-  options: ["Rainbows", "Weather and clouds", "Mountains", "Chairs"]
-  answer: 1
-  explanation: "Great! Feelings are like weather and clouds. Sometimes it is sunny, sometimes rainy, but the weather always changes. Feelings work the same way."
+  options: ["The weather", "A brick wall", "A mountain", "A chair"]
+  answer: 0
+  explanation: "Weather changes, sometimes quickly and sometimes slowly. Feelings can too."
 
 - question: "If you feel sad, you will feel sad forever."
   type: true-false
   answer: false
-  explanation: "This is not true. Feelings always change with time. You might feel sad in the morning, but by lunch or later in the day, you might feel happy or calm."
+  explanation: "Feelings usually change, though a big sadness can stay for a long while or come back. Someone can keep you company in it."
 
 - question: "What does it mean if your feelings change many times a day?"
   type: multiple-choice
-  options: ["Something is wrong with you", "You are confused", "It is completely normal and healthy", "You should only feel one feeling"]
+  options: ["Something is wrong with you", "You are confused", "That happens to people, and it is ok", "You should only ever feel one feeling"]
   answer: 2
-  explanation: "It is completely normal! Your feelings shift many times a day based on what happens around you. That is how feelings work, and it is healthy."
+  explanation: "Many feelings can come in one day. Things happen, and feelings change with them."
 
-- question: "If you try really hard to make a bad feeling go away quickly, it will disappear."
+- question: "You can switch a sad feeling off at once if you try hard."
   type: true-false
   answer: false
-  explanation: "This is not true. Feelings have their own timing. It is better to let them pass naturally. The more you fight them, the longer they might stay."
+  explanation: "Feelings do not have a switch. Time, company, playing or fixing what went wrong may help. You need not hide the feeling."
 
 - question: "Tell about a time when your feelings changed during the day. What feeling did you start with, and what feeling did you end with?"
   type: short-answer
-  answer: "I felt sad when I woke up, but then I played with my friend and felt happy"
-  explanation: "A good answer shows two different feelings at different times of day. This shows you understand that feelings come and go throughout the day."
+  answer: "I was sad when I woke up, then I played with my friend and felt happy"
+  explanation: "Any answer is fine, also about a toy or a story, or none. There is no right feeling, and a feeling may still be there."
 ```
 
 ## Explainer
 
-Here is something wonderful to know: **feelings do not last forever — they come and go.** Feelings are like the weather in the sky. Sometimes it is sunny, sometimes it is rainy, sometimes it is snowy, but the weather always changes. Your feelings work the same way! You might feel sad in the morning and happy by lunchtime. You might feel excited at the start of the day and tired at bedtime.
+**Feelings change, a bit like weather.** You might be sad in the morning and happy by lunch, or excited early and tired at bedtime. Some feelings stay for days, and that happens too.
 
-When you feel sad or angry or scared right now, it can feel like you will feel that way forever. But that is not true. **All feelings pass.** The sadness will get lighter. The anger will cool down. The fear will fade away. It might take a little while, but change is coming. Knowing this helps you be patient with yourself when you are having a hard time.
+A big feeling can seem as if it will stay forever. **Most feelings get lighter with time.** Some take long, such as missing someone, and may come back. You need not wait alone, because a grown-up can stay with you.
 
-Something special to remember: **it is completely normal for your feelings to change many times in one day.** You might feel grumpy when you wake up, happy when you see your friend, frustrated when something is hard, excited about snack time, and silly before bedtime. All of these feelings can happen in one day, and that is perfect and healthy. You are not broken or confused — you are just being a normal human with normal feelings.
+**One day can hold many feelings.** You might be grumpy on waking, glad to see a friend, cross when something is hard and silly before bed. That is an ordinary day. Two feelings can also come at the same time.
 
-You might wonder, "Can I make feelings go away faster if I try hard?" The answer is no. **Feelings have their own timing.** The more you try to push a feeling away or ignore it, the longer it might stay. It is better to let feelings move through you naturally, like clouds passing through the sky. Notice the feeling, maybe talk about it, maybe do something to help yourself feel a little better, and then let it pass on its own time.
+**There is no switch for feelings.** Telling someone, a cuddle, playing, resting or fixing what went wrong may help. You do not have to hide a feeling or hurry it. Sometimes it stays a while anyway.
 
-The most wonderful part about knowing feelings come and go is that the **happy feelings will come back.** When you are sad, happy is on its way. When you are angry, calm is coming. Every single feeling is temporary, and the next feeling is always approaching.
+**Happy feelings come and go too**, so enjoy them while they are here. After a hard time, good moments can come again. If a hard feeling stays for many days, tell a grown-up. That is a good thing to do.

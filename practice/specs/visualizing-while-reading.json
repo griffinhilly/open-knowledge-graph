@@ -1,0 +1,539 @@
+{
+ "topic": "visualizing-while-reading",
+ "understand": {
+  "what": "visualizing means making a picture in your mind from the words; it can have sounds, smells and feelings too",
+  "fit": "the words set limits: what they say must be there; what they leave open you may fill in your own way",
+  "change": "when new words come, change the picture",
+  "use": "it can help you notice that you lost the thread: if you cannot say who is where, read that part again",
+  "none": "some people see no pictures in their mind; they understand and enjoy stories too; they can draw, act, use a map, list what they know",
+  "train": "practice in it has helped some readers in studies; it is one tool among several"
+ },
+ "can": {
+  "fits": {
+   "claim": "recognize",
+   "does": "tells which picture fits all the words"
+  },
+  "open": {
+   "claim": "recognize",
+   "does": "tells what the words say, leave open or rule out"
+  },
+  "build": {
+   "claim": "transfer",
+   "does": "builds what a text says, to check understanding"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "collects what the words give, in a way that suits them"
+  },
+  "view": {
+   "claim": "explain",
+   "does": "explains that readers differ and that no picture is no failure"
+  }
+ },
+ "errors": {
+  "usual-picture": {
+   "looks": "picks what such things usually look like",
+   "suggests": "may be using what they know and not these words",
+   "next": "read the words again and point to the one that surprises you"
+  },
+  "misses-one-detail": {
+   "looks": "picks a picture that is right but for one thing",
+   "suggests": "may have stopped after the first match",
+   "next": "check the picture against the words one by one"
+  },
+  "open-taken-as-told": {
+   "looks": "says the words tell it, though they do not",
+   "suggests": "may have a clear picture and forget where it came from",
+   "next": "ask: put a finger on the word that says so"
+  },
+  "open-taken-as-wrong": {
+   "looks": "says a picture is against the words, though they leave it open",
+   "suggests": "may think that there is one right picture",
+   "next": "ask: which word would it break?"
+  },
+  "against-the-words": {
+   "looks": "accepts a picture that breaks the words",
+   "suggests": "may think that any picture is fine",
+   "next": "ask: what do the words say about that?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-picture-fits",
+   "can": "fits",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "fits",
+    "items": [
+     {
+      "id": "tower",
+      "show": "The moon was a thin slice. One lamp burned, high up in the tower.",
+      "a": "thin moon, one lit window high up",
+      "no": {
+       "round moon, one lit window high up": "usual-picture",
+       "thin moon, every window in the tower lit": "misses-one-detail"
+      }
+     },
+     {
+      "id": "hat",
+      "show": "Nana’s hat was much too big. It sat on her ears.",
+      "a": "a hat that comes down to her ears",
+      "no": {
+       "a small hat on top of her hair": "usual-picture",
+       "a big hat on the chair beside her": "misses-one-detail"
+      }
+     },
+     {
+      "id": "hen",
+      "show": "The old boat lay upside down on the grass, and a hen had moved in under it.",
+      "a": "an upside-down boat on land, a hen under it",
+      "no": {
+       "a boat on the lake, a hen on board": "usual-picture",
+       "a boat on land, a dog under it": "misses-one-detail"
+      }
+     },
+     {
+      "id": "chairs",
+      "show": "There were three chairs. Only the one in the middle was broken.",
+      "a": "whole, broken, whole",
+      "no": {
+       "broken, whole, whole": "misses-one-detail",
+       "whole, whole, whole": "misses-one-detail"
+      }
+     },
+     {
+      "id": "path",
+      "show": "It had rained all night. Now the sun was out, and the path steamed.",
+      "a": "sunshine and a wet path",
+      "no": {
+       "pouring rain and a wet path": "misses-one-detail",
+       "sunshine and a dry path": "usual-picture"
+      }
+     },
+     {
+      "id": "shy",
+      "show": "The giant was shy. He hid behind the thinnest tree in the wood.",
+      "a": "a giant we can easily see",
+      "no": {
+       "a giant nobody can see": "usual-picture",
+       "a thin tree with nobody near it": "misses-one-detail"
+      }
+     },
+     {
+      "id": "hill",
+      "show": "Ben trudged up the hill. His bag scraped along behind him.",
+      "a": "a tired boy pulling his bag",
+      "no": {
+       "a boy running with a bag on his back": "misses-one-detail",
+       "a boy sitting on his bag at the top": "misses-one-detail"
+      }
+     },
+     {
+      "id": "door",
+      "show": "The door stood open just wide enough for a mouse.",
+      "a": "a door with a very narrow gap",
+      "no": {
+       "a door that stands wide open": "usual-picture",
+       "a door shut tight": "misses-one-detail"
+      }
+     },
+     {
+      "id": "ends",
+      "show": "The storm had taken the bridge. Only its two ends were left.",
+      "a": "two ends and a gap between",
+      "no": {
+       "a long bridge from side to side": "usual-picture",
+       "a river with nothing on its banks": "misses-one-detail"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "told-open-or-against",
+   "can": "open",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "free",
+    "groups": {
+     "w": "the words say it",
+     "o": "the words leave it open",
+     "x": "the words are against it"
+    },
+    "items": [
+     {
+      "t": "“An old dog slept.” Picture: the dog is asleep.",
+      "g": "w",
+      "e": {
+       "o": "open-taken-as-wrong"
+      }
+     },
+     {
+      "t": "“She ran in the rain.” Picture: rain is falling.",
+      "g": "w"
+     },
+     {
+      "t": "“Two red boats raced.” Picture: both boats are red.",
+      "g": "w"
+     },
+     {
+      "t": "“He grinned.” Picture: he is smiling.",
+      "g": "w"
+     },
+     {
+      "t": "“Snow lay on the roof.” Picture: the roof is white.",
+      "g": "w"
+     },
+     {
+      "t": "“An old dog slept.” Picture: the dog is brown.",
+      "g": "o",
+      "e": {
+       "w": "open-taken-as-told",
+       "x": "open-taken-as-wrong"
+      }
+     },
+     {
+      "t": "“She ran in the rain.” Picture: she has long hair.",
+      "g": "o",
+      "e": {
+       "w": "open-taken-as-told",
+       "x": "open-taken-as-wrong"
+      }
+     },
+     {
+      "t": "“Two red boats raced.” Picture: seagulls watch.",
+      "g": "o",
+      "e": {
+       "w": "open-taken-as-told",
+       "x": "open-taken-as-wrong"
+      }
+     },
+     {
+      "t": "“He grinned.” Picture: he has a beard.",
+      "g": "o",
+      "e": {
+       "w": "open-taken-as-told",
+       "x": "open-taken-as-wrong"
+      }
+     },
+     {
+      "t": "“Snow lay on the roof.” Picture: the house is small.",
+      "g": "o",
+      "e": {
+       "w": "open-taken-as-told",
+       "x": "open-taken-as-wrong"
+      }
+     },
+     {
+      "t": "“An old dog slept.” Picture: the dog chases a cat.",
+      "g": "x",
+      "e": {
+       "o": "against-the-words",
+       "w": "against-the-words"
+      }
+     },
+     {
+      "t": "“She ran in the rain.” Picture: she sits on a bench.",
+      "g": "x",
+      "e": {
+       "o": "against-the-words",
+       "w": "against-the-words"
+      }
+     },
+     {
+      "t": "“Two red boats raced.” Picture: three boats.",
+      "g": "x",
+      "e": {
+       "o": "against-the-words",
+       "w": "against-the-words"
+      }
+     },
+     {
+      "t": "“He grinned.” Picture: he is crying hard.",
+      "g": "x",
+      "e": {
+       "o": "against-the-words",
+       "w": "against-the-words"
+      }
+     },
+     {
+      "t": "“Snow lay on the roof.” Picture: a bare, dry roof.",
+      "g": "x",
+      "e": {
+       "o": "against-the-words",
+       "w": "against-the-words"
+      }
+     },
+     {
+      "t": "“The tall girl whispered.” Picture: she speaks very softly.",
+      "g": "w",
+      "e": {
+       "o": "open-taken-as-wrong"
+      }
+     },
+     {
+      "t": "“The tall girl whispered.” Picture: her shoes are green.",
+      "g": "o",
+      "e": {
+       "w": "open-taken-as-told",
+       "x": "open-taken-as-wrong"
+      }
+     },
+     {
+      "t": "“The tall girl whispered.” Picture: she shouts.",
+      "g": "x",
+      "e": {
+       "o": "against-the-words",
+       "w": "against-the-words"
+      }
+     },
+     {
+      "t": "“Three birds sat on a wire.” Picture: none of them is flying.",
+      "g": "w",
+      "e": {
+       "o": "open-taken-as-wrong"
+      }
+     },
+     {
+      "t": "“Three birds sat on a wire.” Picture: all three are black.",
+      "g": "o",
+      "e": {
+       "w": "open-taken-as-told",
+       "x": "open-taken-as-wrong"
+      }
+     },
+     {
+      "t": "“Three birds sat on a wire.” Picture: they peck in the grass.",
+      "g": "x",
+      "e": {
+       "o": "against-the-words",
+       "w": "against-the-words"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "build-it-from-the-words",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "The well is in the middle of the yard. The barn stands north of it, the house south of it. A path runs from the house past the well to the barn. The dog sleeps beside the path, between the well and the barn.",
+      "need": "four small things for well, barn, house and dog; a string or strip of paper for the path",
+      "key": "in a line: barn, dog beside the path, well, house",
+      "q": "Mia walks from the house to the barn. what does she pass first, the dog or the well?",
+      "a": "the well"
+     },
+     {
+      "text": "Four friends sit on a bench. Ana is on the left end. Ben sits next to Cy. Dee does not sit next to Ana. Cy sits next to Ana.",
+      "need": "four small things, each with a letter: A, B, C, D",
+      "key": "from the left: Ana, Cy, Ben, Dee",
+      "q": "who sits on the right end?",
+      "a": "Dee"
+     },
+     {
+      "text": "The shop has two shelves. The jam is on the top shelf, above the bread. The tea is beside the bread, on its left. Above the tea there is an empty place.",
+      "need": "a sheet with two long boxes, and three small things for jam, bread and tea",
+      "key": "top: empty place, jam; below: tea, bread",
+      "q": "where would you put a jar so that it stands left of the jam?",
+      "a": "in the empty place, above the tea"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "write or read aloud: {text}",
+   "ask": "child builds it with the things, and goes back to the words as often as they like | compare with the words, one sentence at a time | answer: {key} | ask: {q} | answer: {a} | then ask: did building it show you something that you had not understood?",
+   "watch": [
+    {
+     "see": "goes back to the words and moves a thing",
+     "means": "may be checking understanding, which is the point",
+     "next": "child writes a place for you to build"
+    },
+    {
+     "see": "builds it from the first sentence only",
+     "means": "long descriptions are hard to hold",
+     "next": "read one sentence, place one thing, go on"
+    },
+    {
+     "see": "mirrors left and right",
+     "means": "depends on where one sits",
+     "next": "sit side by side and look from the same place"
+    },
+    {
+     "see": "builds it another way that also fits the words",
+     "means": "right too",
+     "next": "ask: which word would decide it?"
+    }
+   ],
+   "safety": "small things are a choking risk for a child under 3 or one who mouths things; put string away after"
+  },
+  {
+   "id": "collect-what-the-words-give",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "Behind the bakery it was still dark. The wall was warm. Trays clattered, somebody whistled, and the cat sat where the warm air came out."
+     },
+     {
+      "text": "The tent smelled of wet grass. All night the rain drummed on the roof. In the morning a snail was walking slowly across the window."
+     },
+     {
+      "text": "The bus was full. A baby stared at a man’s green tie. Oranges rolled down the aisle at every stop, and strangers passed them back."
+     },
+     {
+      "text": "Grandfather’s workshop was one long table. Clocks lay open on it like small shells, and every one of them ticked at its own speed."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write it large or read it aloud twice, slowly: {text}",
+   "ask": "say: some people see a picture, some hear or feel it, and some just know what is there. all of these are fine | child chooses a way: draw it, act it, make the sounds, or write a list of what is there | then ask: which words gave you that? what did you add yourself? what is still open?",
+   "watch": [
+    {
+     "see": "points to words for some things and says that others are their own",
+     "means": "may see what the text gives and what the reader brings",
+     "next": "do it with a page of their own book"
+    },
+    {
+     "see": "says: I see nothing",
+     "means": "some people do not see pictures in their mind; it is not a failure",
+     "next": "say: that is fine; then ask: who is there? what is happening? what would you hear?"
+    },
+    {
+     "see": "tells only what can be seen",
+     "means": "the word visualize points that way",
+     "next": "ask: if you closed your eyes there, what would you notice?"
+    },
+    {
+     "see": "adds things that break the words",
+     "means": "a story of their own has started",
+     "next": "ask: do the words allow that?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "no-pictures-in-my-head",
+   "can": "view",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "says": "I never see pictures when I read. I must be a bad reader.",
+      "view": "not so: some people see none, and in a study they remembered a story as well as others and liked it as much",
+      "idea": "ask yourself who, where and what just happened, or make a small sketch"
+     },
+     {
+      "says": "You drew the castle with one tower, and I saw five. One of us is wrong.",
+      "view": "both can be right, if the words do not say how many towers there are",
+      "idea": "look for the words about the castle"
+     },
+     {
+      "says": "My picture is mine, so it cannot be wrong. I saw the old dog as a puppy.",
+      "view": "the picture is yours, but the words say old, so it does not fit this story",
+      "idea": "change what breaks the words and keep the rest"
+     },
+     {
+      "says": "The film got it wrong. She does not look like that.",
+      "view": "the film is one reader’s picture; see if the words are against it",
+      "idea": "find the lines that tell how she looks"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: somebody told me: {says}",
+   "ask": "ask: what would you say to them? | one view: {view} | something they could do: {idea} | then ask: how is it for you when you read? any answer is fine | you tell how it is for you, too",
+   "watch": [
+    {
+     "see": "sees that readers differ and that the words still count",
+     "means": "may have both halves",
+     "next": "ask two other people how it is for them"
+    },
+    {
+     "see": "says one of them must be right",
+     "means": "may think there is one picture",
+     "next": "read the words again: what do they really say?"
+    },
+    {
+     "see": "tells you they see nothing, or a lot",
+     "means": "both are ways people are",
+     "next": "say thank you, and do not call it better or worse"
+    },
+    {
+     "see": "does not want to tell about themselves",
+     "means": "nobody has to",
+     "next": "stay with the person on the card"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how clear is your picture, as a score": "nobody else can see it, and it is not a measure of reading",
+  "one right drawing": "the words leave much open"
+ },
+ "sources": [
+  "https://www.ru.nl/en/research/research-news/lack-of-visual-imagery-does-not-lead-to-less-pleasure-in-reading",
+  "https://repository.tilburguniversity.edu/items/80824de1-1604-439a-8276-3a651c3f2058 (summary only)",
+  "https://www.readingrockets.org/classroom/classroom-strategies/visual-imagery",
+  "https://www.frontiersin.org/articles/10.3389/fpsyg.2016.01630/pdf (summary only)"
+ ],
+ "lines": {
+  "free": "does the picture fit the words?",
+  "free.w": "the words tell us this, so every picture of it should have it",
+  "free.o": "the words leave this open; each reader may fill it in differently",
+  "free.x": "the words say something else, so this picture does not fit",
+  "fits.tower": "which picture fits the words?",
+  "fits.tower.why": "the words say a thin slice of moon and one lamp",
+  "fits.hat": "which picture fits the words?",
+  "fits.hat.why": "it is on her head and so big that it slides down to her ears",
+  "fits.hen": "which picture fits the words?",
+  "fits.hen.why": "the boat is on grass and upside down, and a hen lives under it",
+  "fits.chairs": "which picture fits the words?",
+  "fits.chairs.why": "only the middle one is broken, so the ones beside it are whole",
+  "fits.path": "which picture fits the words?",
+  "fits.path.why": "the rain is over, the sun shines, and the path is still wet; that is why it steams",
+  "fits.shy": "which picture fits the words?",
+  "fits.shy.why": "a thin tree cannot hide a giant; that is the joke",
+  "fits.hill": "which picture fits the words?",
+  "fits.hill.why": "trudged means he walks slowly, as if every step is work, and the bag is dragged",
+  "fits.door": "which picture fits the words?",
+  "fits.door.why": "a mouse needs only a small gap",
+  "fits.ends": "which picture fits the words?",
+  "fits.ends.why": "the middle is gone and the ends still stand"
+ }
+}

@@ -20,10 +20,18 @@ status: draft
 # Feeling Proud and Accomplished
 
 ## Core Idea
-Pride is the glowing feeling you get when you achieve something through your own effort — finishing a hard book, learning a new skill, or standing up for someone. Healthy pride comes from recognizing your effort and growth, not from thinking you are better than others. Taking time to notice your accomplishments builds confidence for future challenges.
+Pride is a strong, warm feeling about something you did, learned or stood up for, like finishing a hard book, learning a new skill or helping someone. You can be proud of your family, a friend or your team too. It can be loud or quiet, and nobody has to feel it. Looking at how far you have come may make you want to go on. That is different from needing to be above others.
 
 ## How It's Best Learned
-Create personal achievement portfolios where children collect evidence of things they have worked hard on. Distinguish between two kinds of pride: pride in effort ('I practiced every day') versus pride in comparison ('I'm better than everyone'). Celebrate growth over time by comparing old work to new work.
+Lay an old piece of work beside a new one, such as a drawing, handwriting or a video of a trick. Your child looks first. Ask, "What do you do differently now? How did that come about?"
+
+Say what you see, with no grade: "Here the arms start at the shoulder." Do not say "You are the best" or "Better than your brother." Do not make it about weight or looks, and give no prize or wall chart. In a study with 583 children, comparing with their own past and with others both made them proud. Comparing with others also made them want to be above others.
+
+Then talk about someone who did not win. Ask, "What could they be proud of? Must they be?" The answer to the last is no.
+
+Practice telling good news to someone who had a bad day. Winning is fine to enjoy. Making others small is not.
+
+If your child is stuck, or finds only faults, say one thing you noticed and leave it. If your child finds nothing good about themselves for weeks, talk to the teacher and a doctor.
 
 ## Common Misconceptions
 - Confusing pride with bragging; you can feel proud of yourself quietly without putting others down.
@@ -33,11 +41,11 @@ Create personal achievement portfolios where children collect evidence of things
 ## Questions
 
 ```yaml
-- question: "What does healthy pride feel like?"
+- question: "Which of these is being proud of your own work?"
   type: multiple-choice
-  options: ["Thinking you are better than everyone else", "Recognizing your own effort and growth without putting others down", "Bragging about everything you do", "Only feeling good when you win or are the best"]
+  options: ["Thinking you are better than everyone else", "Being glad about something you did or learned", "Bragging about everything you do", "Only feeling good when you win or are the best"]
   answer: 1
-  explanation: "Healthy pride is genuine appreciation for your own work and growth. It does not require putting others down or being perfect. It is about recognizing 'I worked hard and I grew.'"
+  explanation: "You can be proud of something you did, dared or learned. It can be loud or quiet. Being glad about winning is fine too, and nobody has to feel proud."
 
 - question: "You should only feel proud when you accomplish something big."
   type: true-false
@@ -47,30 +55,30 @@ Create personal achievement portfolios where children collect evidence of things
 - question: "True or false: Feeling proud of yourself means you think you have nothing left to learn."
   type: true-false
   answer: false
-  explanation: "Pride and learning go together. You can be proud of how far you have come and still know there is more to learn. Pride in your effort motivates you to keep growing."
+  explanation: "Pride and learning go together. You can be proud of how far you have come and still know there is more to learn. Being proud may make you want to go on."
 
-- question: "How is healthy pride different from bragging?"
+- question: "How is being proud different from bragging?"
   type: multiple-choice
-  options: ["There is no difference", "Healthy pride is quiet appreciation of yourself; bragging is trying to make others feel bad", "Bragging is better because more people notice", "Healthy pride means never talking about what you did"]
+  options: ["There is no difference, since both are about you", "Being proud is a feeling, and bragging is showing off", "Bragging is better, because more people notice it", "Being proud means never talking about what you did"]
   answer: 1
-  explanation: "You can feel proud and even share your accomplishment without bragging. Bragging is making others feel worse so you feel better. Pride is just appreciating yourself."
+  explanation: "You may tell good news, and that is not bragging. Showing off again and again, or putting others down, can hurt. Someone who brags may just want to be noticed."
 
 - question: "Describe something you worked hard on and felt proud of. How did that feel?"
   type: short-answer
-  answer: "I practiced my spelling words every day and got 100 percent on my test. It felt amazing to see all my hard work pay off."
-  explanation: "A good answer shows the connection between effort and accomplishment, and demonstrates genuine pride based on personal work rather than comparison to others."
+  answer: "I read aloud although I was scared. I felt a bit proud and still shaky."
+  explanation: "This is about your own feelings, so it is not marked. Any answer is fine, also a different feeling, a drawing or none. For the grown-up: if an answer worries you, stay calm, listen, thank the child and get help."
 ```
 
 ## Explainer
 
-**Pride and accomplishment** are those glowing, warm feelings you get when you work hard and achieve something — whether it is finishing a hard book, mastering a new skill, standing up for someone, or achieving a goal you set. That feeling of 'I did it!' is incredibly powerful.
+**Pride and accomplishment** are glad, warm feelings you may get when you work hard and achieve something — whether it is finishing a hard book, mastering a new skill, standing up for someone, or achieving a goal you set. The thought 'I did it!' can feel strong, or quiet, or like nothing much.
 
-There are two very different kinds of pride, and it is important to understand the difference. **Healthy pride** comes from recognizing your own effort and growth. You are proud of yourself because you practiced, you tried hard, you did not give up, or you grew as a person. This kind of pride makes you feel good about yourself and motivates you to keep learning. **Unhealthy pride** comes from comparison — thinking you are better than others or putting people down so you can feel good. This kind of pride actually makes relationships harder and does not feel as good.
+There is more than one way to feel proud. In one way, you look at **what you did, dared or learned**. In another, you look at how you did beside others. Winning feels good too, and that is all right. In a study, children who compared with their own past wanted to get better, and children who compared with others wanted to be above them. It goes wrong when you put others down to feel big.
 
 One of the beautiful things about pride is that **it does not have to be about big wins**. Learning one new thing, being kind when it was hard, practicing something difficult, or showing up even when you were scared — all of these deserve recognition. Every day you are growing and trying, and that is worth noticing.
 
-**Celebrating your growth** helps you see how far you have come. Keep old work and compare it to new work. You will be amazed at how much you have improved. This is not about being perfect; it is about growing.
+**Celebrating your growth** helps you see how far you have come. Keep old work and compare it to new work. You may see something you do in another way now. This is not about being perfect; it is about growing.
 
-It is also important to know that **pride and humility go together**. You can be proud of yourself and still know that you have things to learn. You can appreciate your effort and recognize that others are working hard too. The strongest people know how to feel good about themselves without needing to make others feel small.
+It is also important to know that **pride and humility go together**. You can be proud of yourself and still know that you have things to learn. You can appreciate your effort and recognize that others are working hard too. You can be glad about what you did without making others feel small.
 
-When you feel truly proud of yourself — the quiet, genuine kind of pride — you are more confident to try new things and face challenges. That pride in your own effort and growth is one of the best gifts you can give yourself.
+When you feel proud of yourself, loud or quiet, you may want to try new things. Nobody has to feel proud.

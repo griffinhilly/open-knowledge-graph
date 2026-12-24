@@ -1,0 +1,17 @@
+{
+ "id": "identifying-three-dimensional-shapes",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Rectangular prism — all six faces are flat rectangles or squares\"",
+   "new": "    - \"Rectangular prism — all six of its faces are flat\"",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"A cylinder has two flat circular faces and a curved side, while a sphere has no flat faces at all\"",
+   "new": "    - \"A cylinder has two flat faces; a sphere has none\"",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

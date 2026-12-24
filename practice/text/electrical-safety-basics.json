@@ -1,0 +1,151 @@
+{
+ "title": "Electrical safety",
+ "intro": "Your child is learning which electrical jobs a grown-up with no training can do and which need a licensed electrician. A breaker guards the wires, not people, and a label or one silent tester is no proof that power is off.",
+ "errors": {
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Read it aloud and ask what it does or what could go wrong."
+  },
+  "does-too-much": {
+   "means": "Your child may want to help or to save money, or may not know the danger.",
+   "next": "Ask, \"What is the worst thing that could happen here, and who is trained for it?\""
+  },
+  "too-careful": {
+   "means": "Your child may not know yet how simple the job is.",
+   "next": "Say, \"A grown-up can do this one. Nothing is opened or taken apart.\""
+  },
+  "waits-too-long": {
+   "means": "Your child may not know how fast this gets worse.",
+   "next": "Ask, \"What is happening during each minute you wait?\""
+  },
+  "stays-in-danger": {
+   "means": "Your child may not see yet who could get hurt.",
+   "next": "Ask, \"Who could get hurt here, and what moves them away from the danger?\""
+  },
+  "trusts-the-label-only": {
+   "means": "Your child may think a switched breaker is enough to prove the power is off.",
+   "next": "Say, \"Labels can be wrong and a tester can fail.\""
+  },
+  "old-rule": {
+   "means": "Your child has probably heard this rule often.",
+   "next": "Look at the label or the page for this very case."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Look at a picture together and ask what it does."
+  },
+  "trusts-the-breaker": {
+   "means": "Your child may think the breaker trips before anyone is hurt.",
+   "next": "Say, \"A breaker guards the wires. Far less current than it lets through can stop a heart.\""
+  }
+ },
+ "tasks": {
+  "who-does-it": {
+   "title": "Who does this job?",
+   "about": "This checks whether your child can sort jobs by who may do them."
+  },
+  "is-it-really-safe": {
+   "title": "Is it really safe?",
+   "about": "This checks whether your child can say why something that looks safe is not."
+  },
+  "cord-and-outlet-walk": {
+   "title": "Find the faults",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw {room} with these faults: {faults}. Draw a few things that are right, too.",
+   "say": "Say, \"You are the inspector. What would you report, and what could happen there? Who does the job: a grown-up, an electrician, or must everybody stay away?\" Answer: {answer}.",
+   "watch": [
+    {
+     "see": "Says what could happen, not only that it is wrong.",
+     "means": "Your child may be thinking ahead.",
+     "next": "Ask, \"Which fault would you report first?\""
+    },
+    {
+     "see": "Wants to unplug or move it.",
+     "means": "Your child wants to help.",
+     "next": "Say, \"Your job is to see it and tell a grown-up. You touch no plug, cord or outlet.\""
+    },
+    {
+     "see": "Wants to tape a split cord.",
+     "means": "It looks thrifty.",
+     "next": "Say, \"Tape does not make it whole. A grown-up throws it out, with the breaker off first.\""
+    }
+   ],
+   "safety": "A drawing only: nobody goes round the house to touch plugs or cords. If there is smoke or fire, if sparks or sizzling go on, or if a burning smell stays or has no clear source, everyone gets out and calls 911 from outside. Do not touch a person who is touching electricity. Stay back, shout for a grown-up and call 911. Outside the US, use your own emergency number."
+  },
+  "press-test-press-reset": {
+   "title": "TEST and RESET",
+   "materials": "Paper and a pencil.",
+   "setup": "A grown-up plugged a lamp into {place}, pressed TEST, then RESET, and wrote: {note}. Read it aloud.",
+   "say": "Say, \"This outlet watches for electricity leaking away, perhaps through a person. Then it cuts the power in a small part of a second.\" Ask, \"Did it pass? What does the grown-up do next?\" Answer: {answer}.",
+   "watch": [
+    {
+     "see": "Knows that the lamp must go out and come back.",
+     "means": "Your child may know what the two buttons do.",
+     "next": "Ask, \"How often should a grown-up test it?\" Once a month."
+    },
+    {
+     "see": "Says it is fine because the lamp is lit.",
+     "means": "Your child may not know that TEST must cut the power.",
+     "next": "Ask, \"What should TEST do to the lamp?\""
+    },
+    {
+     "see": "Thinks it makes water and electricity safe.",
+     "means": "This is easy to believe.",
+     "next": "Say, \"A person can still feel a shock. Plugged-in things stay away from water all the same.\""
+    }
+   ],
+   "safety": "Paper only. A grown-up presses the buttons, with dry hands on a dry floor. Nobody puts a finger or an object into an outlet."
+  },
+  "which-switch-is-which": {
+   "title": "Which switch is which?",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw a panel with four switches, 1 to 4. A grown-up switched off one at a time, and a helper in the rooms called out what went dark: {calls}. Read the calls aloud.",
+   "say": "Say, \"Write beside each number what it serves.\" Then ask, \"{question}\" Answer: {answer}. Ask, \"Why does a grown-up label the panel before anything goes wrong?\" To cut the power in a hurry.",
+   "watch": [
+    {
+     "see": "Writes only what the calls prove.",
+     "means": "Your child may be keeping to the evidence.",
+     "next": "Ask, \"What do we still not know?\""
+    },
+    {
+     "see": "Trusts the old label.",
+     "means": "This is common.",
+     "next": "Say, \"Labels can be wrong. That is why a grown-up tries them.\""
+    },
+    {
+     "see": "Wants to try it at home.",
+     "means": "That is the fun part.",
+     "next": "Say, \"The panel is for a grown-up. You can draw it and write the list.\""
+    }
+   ],
+   "safety": "A drawing only. A child never touches the panel. Behind its metal cover parts stay live, also when the main breaker is off."
+  }
+ },
+ "lines": {
+  "who": "Who does this? Tap one. Then tap the check mark.",
+  "who.you": "A grown-up can do it with dry hands. Nothing is opened and no wire is touched.",
+  "who.pro": "This means bare wires, or a fault hidden inside. A licensed electrician is trained and allowed.",
+  "who.away": "Power lines can kill, and so can the ground near them. Stay at least 35 feet back and call 911 and the power company.",
+  "who.unplug": "A grown-up holds the plug, not the cord, with dry hands.",
+  "who.smoke": "This may be a fire. Everyone gets out, then calls 911 from outside.",
+  "safe.breaker": "Why did it stay on? Tap one. Then tap the check mark.",
+  "safe.breaker.why": "A 15 amp breaker keeps wires from overheating. Far less than 15 amps can stop a heart.",
+  "safe.label": "What do you know now? Tap one. Then tap the check mark.",
+  "safe.label.why": "Labels are often wrong, and one box can have two circuits. A label makes nothing safe to open.",
+  "safe.pen": "What can that mean? Tap one. Then tap the check mark.",
+  "safe.pen.why": "A tester can fail, with a weak battery for example. Electricians try it on a live outlet before and after.",
+  "safe.again": "What does the grown-up do now? Tap one. Then tap the check mark.",
+  "safe.again.why": "A breaker that trips again is reporting a fault. Switching it on again and again can start a fire.",
+  "safe.cord": "What is wrong here? Tap one. Then tap the check mark.",
+  "safe.cord.why": "Under a rug, heat cannot get out and feet wear the cord. Nobody sees the damage.",
+  "safe.flood": "What do you do? Tap one. Then tap the check mark.",
+  "safe.flood.why": "The water may be live, so nobody steps in to reach the panel. A grown-up calls the power company, which can cut the power outside.",
+  "safe.gen": "Where may it run? Tap one. Then tap the check mark.",
+  "safe.gen.why": "Its exhaust holds carbon monoxide, which has no smell and kills in minutes. Open doors do not make a garage safe.",
+  "safe.bath": "What do you do? Tap one. Then tap the check mark.",
+  "safe.bath.why": "A plugged-in thing can shock you through water, even when off. Hands off. A grown-up with dry hands on a dry floor cuts the power first.",
+  "who.flood": "The water may be live, so nobody steps in. The power company cuts the power from outside.",
+  "who.person": "Whoever touches the person gets the shock too. Stay back and call 911.",
+  "who.line": "Power lines can kill, so nobody reaches for it. Stay far back and call the power company."
+ }
+}

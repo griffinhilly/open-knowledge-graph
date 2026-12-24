@@ -1,0 +1,11 @@
+{
+ "id": "gutter-cleaning-and-maintenance",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"It stays on the roof all year\"",
+   "new": "    - \"It stays up on the roof all year long\"",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

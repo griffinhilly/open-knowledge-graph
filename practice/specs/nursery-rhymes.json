@@ -1,0 +1,386 @@
+{
+ "topic": "nursery-rhymes",
+ "understand": {
+  "what": "short poems and songs passed from person to person; many are very old",
+  "beat": "they have a beat that hands and feet can feel",
+  "sound-alike": "line ends often sound alike, and that helps us remember what comes",
+  "silly": "they may be odd or make no sense, and that is part of the fun",
+  "two-things": "knowing a rhyme by heart and hearing that two words rhyme are two different skills"
+ },
+ "can": {
+  "finish": {
+   "claim": "produce",
+   "does": "fills in the last word of a new short rhyme"
+  },
+  "beat": {
+   "claim": "produce",
+   "does": "moves to the beat of a rhyme when it goes slower or faster"
+  },
+  "act": {
+   "claim": "explain",
+   "does": "shows with hands or body what the words tell"
+  },
+  "fits": {
+   "claim": "recognize",
+   "does": "picks the silly ending that sounds right"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "makes up an ending or a rhyme of own"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "leave-off-the-end",
+   "can": "finish",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "Little gray mouse in a tall green boot",
+      "two": "played us a tune on a silver",
+      "last": "flute",
+      "other": "suit"
+     },
+     {
+      "one": "Three fat frogs on a muddy mat",
+      "two": "sang all night to a sleepy",
+      "last": "cat",
+      "other": "hat"
+     },
+     {
+      "one": "One red hen on the garden gate",
+      "two": "sang to the sun at half past",
+      "last": "eight",
+      "other": "late"
+     },
+     {
+      "one": "Old Mister Crow has a hole in his sock",
+      "two": "so he hung it to dry on the kitchen",
+      "last": "clock",
+      "other": "rock"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "the whole rhyme: {one}, {two} {last} | say it three times together over the day, always with the same beat",
+   "ask": "then say it again and stop before the last word: {one}, {two} ... | wait about five seconds, look at child | answer: {last} | do not mouth the word",
+   "watch": [
+    {
+     "see": "says {last}",
+     "means": "may remember the rhyme; does not yet show that they hear the rhyme",
+     "next": "ask: what else sounds like {last}? real or made-up words are fine"
+    },
+    {
+     "see": "says another word that sounds alike, such as {other}",
+     "means": "may hear the rhyme; that is as good",
+     "next": "say it their way too"
+    },
+    {
+     "see": "says a word that makes sense but does not rhyme",
+     "means": "may be going by the story",
+     "next": "say both endings and listen to them together"
+    },
+    {
+     "see": "joins in with the beat or the moves only",
+     "means": "part of it is there",
+     "next": "say it together a few more times"
+    },
+    {
+     "see": "says nothing",
+     "means": "may still be listening, or not know it is their turn",
+     "next": "finish it yourself; try again tomorrow"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "show-me-the-rhyme",
+   "can": "act",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rhyme": "Hickory, dickory, dock, the mouse ran up the clock. The clock struck one, the mouse ran down. Hickory, dickory, dock.",
+      "idea": "fingers run up your arm, one clap, fingers run down",
+      "ask": "which way is the mouse going?",
+      "when": "stop after: the mouse ran up the clock",
+      "answer": "up; it goes down after the clock strikes"
+     },
+     {
+      "rhyme": "The grand old Duke of York, he had ten thousand men. He marched them up to the top of the hill, and he marched them down again.",
+      "idea": "march on the spot and stand tall, then crouch",
+      "ask": "where are the men now?",
+      "when": "stop after: to the top of the hill",
+      "answer": "at the top of the hill; then they march down"
+     },
+     {
+      "rhyme": "Row, row, row your boat, gently down the stream. Merrily, merrily, merrily, merrily, life is but a dream.",
+      "idea": "sit facing each other, and rock slowly; a stream is a little river",
+      "ask": "how is the water, wild or calm?",
+      "when": "at the end",
+      "answer": "calm; gently means softly"
+     },
+     {
+      "rhyme": "Humpty Dumpty sat on a wall. Humpty Dumpty had a great fall. All the king's horses and all the king's men could not put Humpty together again.",
+      "idea": "a fist sits on your arm, then falls into your lap",
+      "ask": "what happened to Humpty?",
+      "when": "at the end",
+      "answer": "he fell, and nobody could put him together again"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say or sing it once, no moves: {rhyme}",
+   "ask": "ask: how could we show that? | say it again slowly while child makes the moves | then once more, {when}, and ask: {ask} | answer: {answer} | any move that goes with the words is right | if stuck, offer: {idea}",
+   "watch": [
+    {
+     "see": "makes moves that go with the words",
+     "means": "may know what the words tell",
+     "next": "child teaches the moves to someone else"
+    },
+    {
+     "see": "copies yours",
+     "means": "copying is a way in",
+     "next": "next time leave one move out and wait"
+    },
+    {
+     "see": "makes the same move all the way through",
+     "means": "may enjoy the beat more than the words",
+     "next": "stop at one line: what is happening here?"
+    },
+    {
+     "see": "asks what a word means",
+     "means": "old rhymes have old words",
+     "next": "tell it in a few words; use it again later"
+    },
+    {
+     "see": "says it makes no sense",
+     "means": "right, many rhymes are odd",
+     "next": "ask: what is the silliest bit?"
+    }
+   ],
+   "safety": "clear floor | gentle rocking, no pulling on arms"
+  },
+  {
+   "id": "fast-train-slow-train",
+   "can": "beat",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "move": [
+      "pat your knees",
+      "march on the spot",
+      "tap a cushion with a wooden spoon"
+     ]
+    },
+    "rows": [
+     {
+      "rhyme": "Hickory, dickory, dock, the mouse ran up the clock",
+      "beats": "HICKory, DICKory, DOCK, the MOUSE ran UP the CLOCK"
+     },
+     {
+      "rhyme": "Jack and Jill went up the hill to fetch a pail of water",
+      "beats": "JACK and JILL went UP the HILL to FETCH a PAIL of WAter"
+     },
+     {
+      "rhyme": "Baa, baa, black sheep, have you any wool",
+      "beats": "BAA, BAA, BLACK SHEEP, HAVE you ANy WOOL"
+     }
+    ]
+   },
+   "materials": "none, or a cushion and a wooden spoon",
+   "setup": "the rhyme: {rhyme} | say it and {move} together at an easy speed | the strong beats, for you: {beats}",
+   "ask": "say: now the slow train | say it much slower, let child keep the beat | then: now the fast train | stop your own moves the second time, only say it",
+   "watch": [
+    {
+     "see": "changes speed when you do",
+     "means": "may be following the beat",
+     "next": "child sets the speed, you follow"
+    },
+    {
+     "see": "keeps one speed all the time",
+     "means": "holding a beat is one step, changing it is another",
+     "next": "make the change smaller; do it side by side"
+    },
+    {
+     "see": "moves on every bit of every word",
+     "means": "is hearing the parts of words; also a good game",
+     "next": "lean on the strong beats with your voice"
+    },
+    {
+     "see": "moves freely, off the beat",
+     "means": "keeping time with someone is hard for many young children",
+     "next": "hold hands and rock or march together"
+    },
+    {
+     "see": "says it and forgets to move",
+     "means": "two jobs at once is a lot",
+     "next": "you say it, child moves"
+    }
+   ],
+   "safety": "clear floor | spoon stays on the cushion, not near faces"
+  },
+  {
+   "id": "which-silly-end",
+   "can": "fits",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "real": "The mouse ran up the clock",
+      "start": "Hickory, dickory, dock, the mouse ran up the",
+      "a": "sock",
+      "b": "tree",
+      "rhymes": "sock",
+      "with_": "dock",
+      "realword": "clock"
+     },
+     {
+      "real": "How I wonder what you are",
+      "start": "Twinkle, twinkle, little star, I can see you from the",
+      "a": "car",
+      "b": "bus",
+      "rhymes": "car",
+      "with_": "star",
+      "realword": "are"
+     },
+     {
+      "real": "Jack and Jill went up the hill",
+      "start": "Jack and Jill went up the",
+      "a": "mill",
+      "b": "stairs",
+      "rhymes": "mill",
+      "with_": "Jill",
+      "realword": "hill"
+     },
+     {
+      "real": "Humpty Dumpty had a great fall",
+      "start": "Humpty Dumpty sat on a wall, Humpty Dumpty had a",
+      "a": "ball",
+      "b": "sneeze",
+      "rhymes": "ball",
+      "with_": "wall",
+      "realword": "fall"
+     }
+    ],
+    "swap": [
+     "a",
+     "b"
+    ]
+   },
+   "materials": "none",
+   "setup": "child knows the real line well: {real} | say it once the real way | then: now it has gone silly",
+   "ask": "say both silly ways in the same voice, a hand up for each: {start} {a}. Or: {start} {b}. | ask: which one sounds more like a rhyme? | child touches a hand | answer: {rhymes}, it sounds like {with_}",
+   "watch": [
+    {
+     "see": "picks {rhymes}",
+     "means": "may be hearing the end sounds; one pick can be luck",
+     "next": "ask for one more silly word that would fit"
+    },
+    {
+     "see": "picks the other one",
+     "means": "may be choosing the funnier one, or the last one said",
+     "next": "say the two words with {with_}, slowly"
+    },
+    {
+     "see": "wants the real words",
+     "means": "knows it well and likes it that way",
+     "next": "say it the real way; ask: which word sounds like {with_}? | answer: {realword}"
+    },
+    {
+     "see": "picks the same hand each time",
+     "means": "may not be listening for sound yet",
+     "next": "go back to finishing a rhyme together"
+    },
+    {
+     "see": "makes up own silly end",
+     "means": "is playing with words",
+     "next": "say it; does it sound like {with_}?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "our-silly-rhyme",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "start": [
+      "I saw a cat. It wore a ...",
+      "I met a bee. It sat in a ...",
+      "I know a mouse. It has a ...",
+      "My big old car can go so ..."
+     ],
+     "where": [
+      "on a walk",
+      "in the bath",
+      "while tidying up"
+     ]
+    }
+   },
+   "materials": "none | paper if you want to keep it",
+   "setup": "{where} | no need to write anything",
+   "ask": "say the start with a good beat: {start} | child ends it any way they like, real word or made-up | say the whole thing together | then child starts one",
+   "watch": [
+    {
+     "see": "ends it with a word that rhymes",
+     "means": "is playing with sound",
+     "next": "add a second line together"
+    },
+    {
+     "see": "makes up a word that is not real",
+     "means": "made-up words can rhyme too",
+     "next": "use it as if it were real"
+    },
+    {
+     "see": "ends it with a word that does not rhyme",
+     "means": "it is still their line",
+     "next": "keep it; say one of yours that rhymes, for fun"
+    },
+    {
+     "see": "uses a rude word",
+     "means": "rude words make people laugh",
+     "next": "laugh or not, as your family does; offer another start"
+    },
+    {
+     "see": "has no idea",
+     "means": "a blank is common when asked",
+     "next": "give two ends and let child choose"
+    }
+   ],
+   "safety": "in the bath: stay within reach all the time | near a road: hold hands"
+  }
+ ],
+ "left_out": {
+  "matching rhyming pictures": "phonemic-awareness",
+  "which rhymes a child knows": "that shows what the family sings, not a skill",
+  "any screen task": "saying, moving and singing with a person is the point",
+  "a line that comes back in a story": "repetition-and-patterns"
+ }
+}

@@ -1,0 +1,364 @@
+{
+ "topic": "comparing-and-ordering-numbers-to-20",
+ "understand": {
+  "turn": "12 is more than 9 and 9 is less than 12 say the same thing",
+  "between": "more than one number and less than another leaves only the numbers between them, not those two",
+  "chain": "if one number is more than a second, and the second is more than a third, the first is more than the third",
+  "same": "equal numbers share one place in the order",
+  "ink": "how big a number is written says nothing about how much it is"
+ },
+ "can": {
+  "ink": {
+   "claim": "explain",
+   "does": "compares two numbers whatever the size of the writing"
+  },
+  "say": {
+   "claim": "explain",
+   "does": "tells whether a sentence with more, less or the same holds, and says it the other way round"
+  },
+  "scores": {
+   "claim": "transfer",
+   "does": "orders three counts of its own, also when two are equal"
+  },
+  "between": {
+   "claim": "produce",
+   "does": "names the numbers that fit two clues"
+  },
+  "chain": {
+   "claim": "transfer",
+   "does": "puts three toys in order from two clues"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "big-ink-small-ink",
+   "can": "ink",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "9",
+      "b": "11",
+      "ans": "11 is more"
+     },
+     {
+      "a": "7",
+      "b": "13",
+      "ans": "13 is more"
+     },
+     {
+      "a": "18",
+      "b": "8",
+      "ans": "18 is more"
+     },
+     {
+      "a": "6",
+      "b": "10",
+      "ans": "10 is more"
+     },
+     {
+      "a": "15",
+      "b": "14",
+      "ans": "15 is more, by just one"
+     }
+    ]
+   },
+   "materials": "two sheets of paper of the same size | a crayon, a pencil",
+   "setup": "write {a} so that it fills one sheet | write {b} very small on the other sheet, still easy to read | a line under each to show which way up",
+   "ask": "say: Toy goes by the writing: the bigger it is written, the more it is | ask: what do you think? which number is more? how can you show Toy? | then, on the backs, child writes or asks you to write {a} tiny and {b} huge: what has changed? | answer: {ans}; the size of the writing changes nothing",
+   "watch": [
+    {
+     "see": "tells which is more, shows it by counting, a row or fingers",
+     "means": "may know that the number decides",
+     "next": "child writes two numbers to trick you"
+    },
+    {
+     "see": "says: this one is written bigger",
+     "means": "goes by the look; it can be right by luck",
+     "next": "count together from one: which number do we reach later?"
+    },
+    {
+     "see": "says the right number, no reason",
+     "means": "the idea may be there before the words",
+     "next": "ask: which one would you rather have, in crackers? why?"
+    },
+    {
+     "see": "thinks the other number is more after the change",
+     "means": "the look is strong",
+     "next": "child shuts both eyes; you read both numbers aloud, then ask again"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "say-it-the-other-way-round",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "8 is more than 13",
+      "ans": "not true: 13 is more than 8, or 8 is less than 13"
+     },
+     {
+      "s": "16 is less than 19",
+      "ans": "true; the other way round: 19 is more than 16"
+     },
+     {
+      "s": "12 is less than 9",
+      "ans": "not true: 9 is less than 12, or 12 is more than 9"
+     },
+     {
+      "s": "14 is more than 11",
+      "ans": "true; the other way round: 11 is less than 14"
+     },
+     {
+      "s": "17 is the same as 7",
+      "ans": "not true: 17 is more than 7, or 7 is less than 17. If your child says only that they are not the same, that is right too: ask which is more"
+     }
+    ]
+   },
+   "materials": "a soft toy",
+   "setup": "sit together, no cards and no writing | the toy whispers in your ear",
+   "ask": "say: Toy says: {s} | ask: what do you tell Toy? | once it is true, ask: can you say the same thing and start with the other number? | answer: {ans}",
+   "watch": [
+    {
+     "see": "mends it or leaves it, then turns it round",
+     "means": "may know that more and less are two sides of one thing",
+     "next": "child whispers one for you"
+    },
+    {
+     "see": "once the sentence is true, turns the numbers round but keeps the word: 13 is more than 8, so 8 is more than 13",
+     "means": "makes the sentence say something else",
+     "next": "use fingers or blocks for 2 and 5: 5 is more than 2, so 2 is ...?"
+    },
+    {
+     "see": "says every sentence is wrong, or every one is right",
+     "means": "may be waiting for the trick, or agreeing with Toy",
+     "next": "ask: which of the two numbers is more? say only that"
+    },
+    {
+     "see": "knows which is more, stumbles over less",
+     "means": "less is often learned later than more",
+     "next": "start the sentence: ... is less than; let your child finish it"
+    },
+    {
+     "see": "wants to see the numbers",
+     "means": "hearing only is harder",
+     "next": "write both down, then go on"
+    }
+   ],
+   "safety": "soft toy: no loose buttons or eyes for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "three-tries",
+   "can": "scores",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "move": [
+      "jumps on the spot",
+      "blocks in a tower before it falls",
+      "heel-to-toe steps along a room"
+     ]
+    }
+   },
+   "materials": "paper and pencil | about 20 large blocks if you build towers",
+   "setup": "child has three tries at {move} | 20 is the most: stop there | in one of the tries call stop early, so that the numbers differ",
+   "ask": "child counts each try aloud, you or child write the number on its own piece of paper | ask: which try had the fewest? which had the most? lay the three papers in order, fewest first | if two are equal: where do they go? | answer: it depends on the tries; equal numbers lie one on top of the other or side by side",
+   "watch": [
+    {
+     "see": "lays them fewest to most, reads them out",
+     "means": "may order numbers that stand for something real",
+     "next": "ask: what number would a fourth try need to be the new most?"
+    },
+    {
+     "see": "lays them in the order of the tries: first, second, third",
+     "means": "may be thinking of when, not of how many",
+     "next": "say: that is the order in time; now fewest first"
+    },
+    {
+     "see": "two are equal and one is put before the other",
+     "means": "no harm done; either way round is right",
+     "next": "ask: is one of these two more? so they share a place"
+    },
+    {
+     "see": "loses the count in a try",
+     "means": "moving and counting at once is hard",
+     "next": "you count aloud together, or do fewer"
+    },
+    {
+     "see": "only wants to beat the last number",
+     "means": "more is the fun part",
+     "next": "ask: how many more would beat it?"
+    }
+   ],
+   "safety": "jumping and walking: clear floor, non-slip feet | blocks too big to swallow | paper: choking risk for a child under 3 or one who mouths things | tower: light blocks, stop at child's chin even before 20, no climbing on anything to build higher"
+  },
+  {
+   "id": "two-clues",
+   "can": "between",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "lo": "8",
+      "hi": "12",
+      "ok": "9, 10 or 11"
+     },
+     {
+      "lo": "13",
+      "hi": "17",
+      "ok": "14, 15 or 16"
+     },
+     {
+      "lo": "9",
+      "hi": "11",
+      "ok": "only 10"
+     },
+     {
+      "lo": "15",
+      "hi": "20",
+      "ok": "16, 17, 18 or 19"
+     },
+     {
+      "lo": "6",
+      "hi": "8",
+      "ok": "only 7"
+     }
+    ]
+   },
+   "materials": "paper and pencil to help",
+   "setup": "sit together, at home or on a bus | nothing written yet",
+   "ask": "say: I am thinking of a number, one we say when we count; it is more than {lo} and less than {hi} | ask: what could it be? | then: is there any other it could be? how do you know that you have them all? | answer: {ok}; a child who says a number and a half is right that it lies between: say so, then ask for one we say when we count",
+   "watch": [
+    {
+     "see": "names all that fit, says why there are no more",
+     "means": "may hold both clues at once",
+     "next": "child gives two clues for you"
+    },
+    {
+     "see": "names {lo} or {hi}",
+     "means": "may take more than and less than to include the number itself",
+     "next": "for {lo}: is {lo} more than {lo}? | for {hi}: is {hi} less than {hi}?"
+    },
+    {
+     "see": "names a number that fits only one clue",
+     "means": "two clues are a lot to keep",
+     "next": "write both down; check the number against each"
+    },
+    {
+     "see": "names one that fits and stops",
+     "means": "has found a true one",
+     "next": "if there are others, say: that fits; could it be another?"
+    },
+    {
+     "see": "goes on guessing at random",
+     "means": "the words may be too quick",
+     "next": "write the numbers from {lo} to {hi} in a row; cross out what cannot be"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "whose-number-is-it",
+   "can": "chain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Bear has more than Cat, and Cat has more than Dog",
+      "cards": "7, 12 and 16",
+      "ans": "Dog 7, Cat 12, Bear 16",
+      "q": "Bear or Dog",
+      "top": "Bear"
+     },
+     {
+      "c": "Cat has less than Dog, and Dog has less than Bear",
+      "cards": "9, 11 and 18",
+      "ans": "Cat 9, Dog 11, Bear 18",
+      "q": "Bear or Cat",
+      "top": "Bear"
+     },
+     {
+      "c": "Bear has less than Cat, and Bear has more than Dog",
+      "cards": "5, 13 and 20",
+      "ans": "Dog 5, Bear 13, Cat 20",
+      "q": "Cat or Dog",
+      "top": "Cat"
+     },
+     {
+      "c": "Dog has more than Bear, and Cat has less than Bear",
+      "cards": "8, 10 and 14",
+      "ans": "Cat 8, Bear 10, Dog 14",
+      "q": "Dog or Cat",
+      "top": "Dog"
+     }
+    ]
+   },
+   "materials": "three soft toys, called Bear, Cat and Dog for this game | three number cards, a line under each number to show which way up: {cards}",
+   "setup": "toys in a row, mixed cards in front of them",
+   "ask": "say: each toy has one of these numbers | then the clues, slowly, twice: {c} | ask: which number belongs to which toy? | then: who has more, {q}? nobody told us that; how can we know? | answer: {ans}",
+   "watch": [
+    {
+     "see": "gives each toy its number, tells how it follows",
+     "means": "may join two clues into one order",
+     "next": "child makes up two clues for you"
+    },
+    {
+     "see": "gets two toys right for the first clue, forgets the second",
+     "means": "two clues are a lot to keep",
+     "next": "say one clue, move the two toys: the one with more to the right; then the next clue"
+    },
+    {
+     "see": "gives the greatest number to another toy than {top}",
+     "means": "may have lost a clue, or follow the order of the words",
+     "next": "say one clue again and ask: who has less?"
+    },
+    {
+     "see": "says that a favorite toy should have the most, whatever the clues say",
+     "means": "being fair to a friend matters more",
+     "next": "say: next round it may be this one's turn; what do the clues say?"
+    },
+    {
+     "see": "says we cannot know about {q}",
+     "means": "careful: it was not said straight out",
+     "next": "stand the toys in order, least first, and look at both ends"
+    }
+   ],
+   "safety": "paper cards: choking risk for a child under 3 or one who mouths things | soft toys: no loose buttons or eyes for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "the signs < and >": "comparing-two-digit-numbers, and comparing-numbers-1-to-20, a later topic",
+  "putting four loose cards in order, a late card, greatest first": "ordering-numbers-to-20",
+  "the order of the count, next-door numbers": "ordering-numbers-to-20-kindergarten",
+  "groups of things": "comparing-quantities and comparing-quantities-more-less",
+  "any screen task": "no game that compares written numbers yet"
+ }
+}

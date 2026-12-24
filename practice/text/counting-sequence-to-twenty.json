@@ -1,0 +1,175 @@
+{
+ "title": "Counting on to twenty",
+ "intro": "Your child is learning that the count goes on after ten in a fixed order, from eleven to twenty. Eleven and twelve have names of their own, thirteen to nineteen each hold a small number followed by teen, and each number from eleven to nineteen is ten and some more.",
+ "errors": {
+  "said-the-last-word": {
+   "means": "Your child may be repeating the number and not going on.",
+   "next": "Take turns: you say one number and your child says the next."
+  },
+  "went-back": {
+   "means": "Your child may be unsure which way the count goes.",
+   "next": "Say the last two numbers again, then wait for the next."
+  },
+  "skipped-one": {
+   "means": "Your child may leave out a number here.",
+   "next": "Say the three numbers around the gap together."
+  },
+  "far-off": {
+   "means": "Your child may be guessing.",
+   "next": "Use a shorter part of the count."
+  },
+  "started-again": {
+   "means": "Your child may know the list only from the start.",
+   "next": "Give a longer running start: eight, nine, ten."
+  }
+ },
+ "tasks": {
+  "pick-up-the-count": {
+   "title": "Pick up the count",
+   "materials": "Nothing to gather.",
+   "setup": "Play while {doing} together. You start the count and your child goes on.",
+   "say": "Count aloud: \"{start}.\" Stop and wait for your child to go on to {stop}. The answer: {rest}.",
+   "watch": [
+    {
+     "see": "Says all of {rest}.",
+     "means": "This part of the list may be firm.",
+     "next": "Start one number later, or give only one number to start from."
+    },
+    {
+     "see": "Stops or leaves one out near {hard}.",
+     "means": "{hardwhy}",
+     "next": "Say {near} together a few times, then try again."
+    },
+    {
+     "see": "Makes up a word, such as {made}.",
+     "means": "Your child has heard how the words are built. It is not carelessness.",
+     "next": "Say the real word and let your child go on from there."
+    },
+    {
+     "see": "Goes back to one.",
+     "means": "Your child may know the list as one long chain.",
+     "next": "Let your child do it, and listen for where it breaks."
+    },
+    {
+     "see": "Says nothing.",
+     "means": "Your child may not know it is their turn.",
+     "next": "Say the next number too, then point to your child."
+    }
+   ],
+   "safety": "Clear the floor. Outside, stay away from traffic.",
+   "values": {
+    "these two do not sound like three and five": "Thirteen and fifteen do not sound like three and five.",
+    "it does not sound like five": "Fifteen does not sound like five.",
+    "the teen words stop here and a new word comes": "The teen words stop here and a new word comes."
+   }
+  },
+  "toys-own-word": {
+   "title": "The toy's own word",
+   "materials": "A soft toy or sock puppet.",
+   "setup": "Say that the toy is learning to count. It says one number its own way.",
+   "say": "Make the toy count slowly: {said}. Ask, \"Which word did the toy make up? What do we say?\" Then say the right words together. The answer is {right}, where the toy said {wrong}.",
+   "watch": [
+    {
+     "see": "Says {right}.",
+     "means": "Your child may know the real word.",
+     "next": "Let your child work the toy and make up a word for you to find."
+    },
+    {
+     "see": "Hears {wrong} and cannot give the real word.",
+     "means": "Your child may hear that something is off before having the word.",
+     "next": "Say the number before it, then the real word, together."
+    },
+    {
+     "see": "Says it sounds fine.",
+     "means": "The made-up word makes sense, and your child may say it that way too.",
+     "next": "Say both slowly and tell which one people use."
+    },
+    {
+     "see": "Laughs and makes up more.",
+     "means": "Your child is playing with how the words are built.",
+     "next": "Enjoy a few, then count the real words once."
+    }
+   ]
+  },
+  "ten-and-some": {
+   "title": "Ten and some more",
+   "materials": "Your hands. If hands do not have ten fingers, use a row of ten socks and have more socks ready.",
+   "setup": "Sit side by side. Hold up ten fingers and keep them up.",
+   "say": "\"Here are ten.\" Ask your child to put up {k} more beside them. \"Ten and {k}. What number is that?\" The answer is {n}. {hear}",
+   "watch": [
+    {
+     "see": "Says {n} without counting the ten.",
+     "means": "Your child may see the number as ten and some.",
+     "next": "Ask, \"And with one more finger?\""
+    },
+    {
+     "see": "Counts every finger from one and gets {n}.",
+     "means": "It is a sound way to find out.",
+     "next": "Next time say ten, touch your hands and go on from there."
+    },
+    {
+     "see": "Says ten and {k}, or a word like ten-{k}.",
+     "means": "Your child has the idea and is missing the usual word.",
+     "next": "Say, \"Yes, and we call it {n}.\""
+    },
+    {
+     "see": "Says another number.",
+     "means": "The words may not be firm here, or a finger was missed.",
+     "next": "Count on together from ten, one finger at a time."
+    }
+   ],
+   "values": {
+    "the name gives no clue: it has to be learned": "The name eleven gives no clue, so it has to be learned.",
+    "the name gives little clue: it has to be learned": "The name twelve gives little clue, so it has to be learned.",
+    "the first part is three, said another way": "In thirteen, the first part is three, said another way.",
+    "four can be heard in it": "You can hear four in fourteen.",
+    "the first part is five, said another way": "In fifteen, the first part is five, said another way.",
+    "six can be heard in it": "You can hear six in sixteen.",
+    "seven can be heard in it": "You can hear seven in seventeen.",
+    "nine can be heard in it": "You can hear nine in nineteen."
+   }
+  },
+  "twenty-steps": {
+   "title": "Twenty steps",
+   "materials": "A toy or shoe to mark the guess.",
+   "setup": "Start at {start}. Choose a clear, straight way with room for the whole walk. If there is not room, go along a longer wall or a hallway.",
+   "say": "\"Where will you be after twenty {kind}? Put the marker there.\" Then, \"Walk and count out loud. Say one number for each step.\" Walk beside your child and leave the counting to them.",
+   "watch": [
+    {
+     "see": "Says one word for each step, all the way to twenty.",
+     "means": "Your child may hold the list while doing something else.",
+     "next": "Look at the marker together. Was the guess too near, too far or just right?"
+    },
+    {
+     "see": "The words run ahead of the feet.",
+     "means": "The list may be fine. Matching words to steps is a separate skill.",
+     "next": "Slow down: step, say, step, say."
+    },
+    {
+     "see": "The count breaks between ten and twenty.",
+     "means": "That part may not be firm when your child is busy.",
+     "next": "Stand still, say that part together and walk on."
+    },
+    {
+     "see": "Reaches twenty and keeps counting.",
+     "means": "Your child may know more of the list.",
+     "next": "Let it go on and note where it breaks."
+    },
+    {
+     "see": "Ends far from the marker.",
+     "means": "It says nothing about counting. A guess is only a guess.",
+     "next": "Guess again from the same start."
+    }
+   ],
+   "safety": "Clear the floor and check that feet will not slip. Outside, hold hands near traffic."
+  },
+  "next-after-ten": {
+   "title": "After ten",
+   "about": "The puppet counts a few numbers past ten and stops, and this checks whether your child can pick the one that comes next."
+  },
+  "next-with-no-run-up": {
+   "title": "Just one number",
+   "about": "This time the puppet says only one number in the teens, so your child has to find the next one with no run-up."
+  }
+ }
+}

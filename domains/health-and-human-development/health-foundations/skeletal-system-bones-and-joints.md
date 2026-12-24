@@ -20,52 +20,66 @@ status: validated
 
 ## Core Idea
 
-The skeletal system is your body's framework -- 206 bones in an adult that provide structure, protect vital organs, store minerals (especially calcium), produce blood cells in the marrow, and work with muscles to enable movement. Bones are not dry, dead sticks; they are living tissue with blood vessels and nerves, constantly being broken down and rebuilt. Joints are where two or more bones meet, and different types of joints allow different types of movement: hinge joints (elbow, knee) move in one direction like a door, ball-and-socket joints (hip, shoulder) rotate in many directions, and fixed joints (skull) don't move at all.
+Your skeleton holds you up, guards soft parts such as brain, heart and lungs, lets muscles move you, keeps a store of calcium, and makes new blood cells in the marrow. A grown-up has about 206 bones. Bone is alive: it has blood and nerves, grows, mends and is rebuilt all the time. Where bones meet there is a joint, and its shape decides how it moves. A hinge moves one way and back (elbow, knee). A ball in a cup moves every way (hip, shoulder). A pivot turns (top of the neck). A fixed joint does not move (skull of a grown-up).
 
 ## How It's Best Learned
 
-Use a model skeleton to identify major bones (skull, spine, ribs, pelvis, femur, humerus). Have students feel their own bones -- the hard shin (tibia), the kneecap (patella), the collarbone (clavicle) -- to connect anatomy to their own bodies. Demonstrate joint types using their own body: bend the elbow (hinge), rotate the shoulder (ball-and-socket), feel the skull plates (fixed). Break a chicken bone to show that bones are not hollow but contain marrow inside and compact bone outside.
+Do not break bones from food: the splinters are sharp and raw meat carries germs. Look at a picture of the inside instead. Be gentle and stop if anything hurts. After a hard knock to the head, stop and tell a grown-up at once. Call 911 or go to the emergency room now for a headache that gets worse, vomiting again and again, a seizure, confusion or odd behavior, slurred speech, weakness, numbness, poor balance, one pupil larger, seeing double, being very sleepy or hard to wake, or passing out. A bone may be broken if it is very sore, swollen, bent, numb or cannot be used. Keep it still, do not straighten or test it, and tell a grown-up at once. Go to the emergency room now if it is bent, numb or tingling, and otherwise see a doctor the same day. Eat and drink nothing until a doctor has looked. Call 911 if the head, neck, back, hip or upper leg may be broken, bone shows, there is heavy bleeding, the part below is pale, cold or blue, the part cannot be kept still, or the person does not respond. Do not move somebody with a hurt neck or back, do not let them get up, and leave a helmet on. If your bones break easily, follow your doctor's plan.
+
+1. Feel your own bones gently: shin, kneecap, collarbone, ribs, upper arm, shoulder blade and hip bones. Name them on a picture, with the skull, the backbone and the thigh bone.
+2. Test joints. Can the end draw a circle while the other part stays still? Shoulder and hip can, so they are ball and socket. Elbow and knee cannot, so they are hinges. Turning your head uses a pivot. The bones of a grown-up's skull are fixed.
+3. Look for the same kinds at home: a cupboard door, a joystick, tiles.
+4. Do something with one joint on strike, such as closing buttons without your thumb. What is missing?
+5. Explain to somebody how you know that bone is alive: it mends, it grows, it has blood in it.
+
+If you are stuck, move the joint slowly and ask: one way, every way, turning, or not at all?
 
 ## Common Misconceptions
 
-- Thinking bones are dead, dry, and unchanging -- bones are living tissue that constantly remodels, with blood vessels and nerves running through them.
-- Believing babies have fewer bones than adults -- babies actually have about 270 bones, which fuse together as they grow, leaving 206 in adulthood.
-- Thinking all joints are movable -- some joints (like skull sutures) are fused and don't move at all.
+- You may think bones are dead and dry. Living bone has blood and nerves, grows and mends.
+- You may think a baby has fewer bones. It has more, about 270 to 300, and some grow together until about 206 are left.
+- You may think every joint moves. The bones of a grown-up's skull meet and do not move.
+- You may think bones are solid all through. Many have a space with marrow, or a fine sponge inside.
+- You may think the elbow can only bend and stretch. The forearm also turns, since two bones roll over each other just below it.
 
 ## Questions
 
 ```yaml
-- question: "Babies are born with about 270 bones, but adults have only 206. What happened to the extra bones?"
+- question: "A newborn baby has about 270 to 300 separate bones, a grown-up about 206. What happened to the others?"
   type: multiple-choice
   options:
-    - "Some bones dissolve as you age"
-    - "Some bones are removed during growth"
-    - "Some bones fuse together during development"
-    - "The body reabsorbs unnecessary bones"
+    - "They melted away with the years"
+    - "They fell out, one after another"
+    - "They grew together with others"
+    - "They turned into muscle and skin"
   answer: 2
-  explanation: "Many of a baby's bones are initially separate pieces of bone and cartilage that gradually fuse together as the child grows. For example, the skull starts as several separate plates (which allow the head to compress during birth and the brain to grow rapidly) that fuse into a solid skull during childhood. The sacrum at the base of the spine starts as five separate vertebrae that fuse into one bone by adulthood."
+  explanation: "Many bones begin as several pieces, partly of cartilage, and grow together bit by bit. The plates of the skull are apart at birth so that the head can pass and the brain can grow, and most of their seams close only in grown-ups. Five pieces at the lower end of the backbone become one bone, the sacrum."
 
-- question: "Bones are dry, solid, lifeless structures that don't change once you stop growing."
+- question: "A grown-up's bones are dry and dead and never change."
   type: true-false
   answer: false
-  explanation: "Bones are living tissue with blood vessels, nerves, and active cells. Throughout your entire life, specialized cells called osteoclasts break down old bone while osteoblasts build new bone -- a process called remodeling. Your entire skeleton is replaced roughly every 7-10 years. Bones also respond to stress: weight-bearing exercise makes bones denser and stronger, while prolonged inactivity causes them to weaken."
+  explanation: "Bone is alive. It has blood and nerves. Some cells take old bone away, and others build new bone. In grown-ups nearly the whole skeleton is made new in about ten years. Pushing and jumping make bone stronger, and long rest makes it weaker."
 
-- question: "Why does your elbow only bend in one direction while your shoulder can rotate in a circle? What's different about these two joints?"
+- question: "Why can your shoulder draw a circle and your elbow cannot?"
   type: short-answer
-  answer: "The elbow is a hinge joint, shaped like a door hinge so it can only move back and forth in one plane. The shoulder is a ball-and-socket joint, where a round bone end sits in a cup-shaped socket, allowing rotation in many directions. The shape of the joint determines the type and range of movement it allows."
-  explanation: "Joint function follows directly from joint structure. A hinge joint's interlocking bones physically prevent side-to-side motion, providing stability for tasks like lifting. A ball-and-socket joint sacrifices some stability for range of motion, which is why shoulders are more flexible but also more prone to dislocation than elbows."
+  answer: "The elbow is a hinge: it bends and straightens. The shoulder is a ball in a cup: it can tip to all sides."
+  explanation: "The shape decides. The cup of the shoulder is shallow, so the arm can go everywhere, and it slips out more easily than an elbow."
 ```
 
 ## Explainer
 
-You know that your body has bones, and you learned earlier that bones help you stand up and move. Now you're ready to understand the skeletal system in more detail -- what bones actually are, what they do, and how they connect.
+A few people have one or two bones more than 206, or fewer. The longest bone is the thigh bone. The smallest are three tiny bones in each ear that pass sound on.
 
-An adult human has **206 bones**. These bones are grouped into two divisions: the **axial skeleton** (skull, spine, and rib cage -- about 80 bones that form the central axis of your body) and the **appendicular skeleton** (arms, legs, shoulders, and pelvis -- about 126 bones that attach to the axis and enable movement). Your largest bone is the femur (thighbone), which supports your body weight with every step. Your smallest bones are the three tiny bones in each middle ear that transmit sound vibrations.
+Bones **guard** soft parts. Your skull guards your brain. Your ribs guard your heart and lungs. Your backbone guards the cord of nerves in your back.
 
-Bones do far more than just hold you up. They **protect** your most vulnerable organs: the skull encases your brain, the rib cage shields your heart and lungs, and the vertebral column protects your spinal cord. They **store minerals**, especially calcium and phosphorus, that your body can draw on when needed. Deep inside certain bones, **bone marrow** produces red blood cells (which carry oxygen), white blood cells (which fight infection), and platelets (which help blood clot).
+Bones **store calcium** and give some to your blood when muscles and nerves need it. Some bones hold **red marrow**. It makes red cells, which carry oxygen, white cells, which help to fight germs, and platelets, which help a cut to stop bleeding.
 
-Bones are **living tissue**, not the dry, brittle sticks you might picture. They contain blood vessels, nerves, and specialized cells. Two types of cells constantly remodel your skeleton: **osteoblasts** build new bone, and **osteoclasts** break down old bone. This remodeling allows bones to repair fractures, adapt to stress (exercise makes bones denser), and release stored minerals when the body needs them. Your entire skeleton replaces itself roughly every 7-10 years.
+Bone is **alive**. It is damp, with blood and nerves. Some cells build new bone, and others break old bone down. So a break can mend: new bone grows across the gap, and a cast only keeps it still. Pushing and jumping make bone stronger. Bones that are hardly used for months get weaker.
 
-Where bones meet, you have **joints**. Different joint types allow different movements. **Hinge joints** (elbow, knee) move back and forth in one direction, like a door hinge. **Ball-and-socket joints** (hip, shoulder) have a rounded bone end sitting in a cup-shaped socket, allowing rotation in many directions. **Pivot joints** (the top of the neck) allow rotational turning, like shaking your head "no." **Fixed joints** (skull sutures) are fused together and don't move at all -- they exist for protection, not mobility.
+Look for **joints** at home. A **hinge** is like a door, a **ball in a cup** like a joystick, and a **pivot** like a doorknob. A **fixed** joint is like bricks in a wall, and it guards best that way. The cup of your shoulder is shallow, so your arm goes everywhere, but it slips out more easily than an elbow.
 
-Between the bones at movable joints, a layer of smooth, slippery **cartilage** prevents bone from grinding against bone. A capsule of thick fluid called **synovial fluid** lubricates the joint further. Tough bands called **ligaments** hold bones together at the joint, keeping things stable while still allowing the intended range of motion.
+Smooth **cartilage** covers the ends of the bones, and a slippery fluid helps them slide. **Ligaments**, tough bands, tie bone to bone.
+
+Some people have a stiff or missing joint, a brace, a wheelchair or a new joint, and find their own ways.
+
+If a bone may be broken, keep it still, do not straighten it, and tell a grown-up at once. If somebody has a hurt neck or back, nobody moves that person, and somebody calls 911. After a hard knock to the head, stop and tell a grown-up at once.

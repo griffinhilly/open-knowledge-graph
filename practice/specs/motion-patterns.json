@@ -1,0 +1,622 @@
+{
+ "topic": "motion-patterns",
+ "understand": {
+  "how": "write down where a thing is at equal steps of time; then look at how far it got in each step",
+  "steady": "equal ways in equal times: steady speed",
+  "fast": "ways that grow: it speeds up",
+  "slow": "ways that shrink: it slows down, though it still gets farther away",
+  "back": "places that come back again and again: a repeating motion, such as a swing",
+  "graph": "a graph of place and time is not a picture of the road: a slanted line can belong to a flat road; a flat line means standing still",
+  "use": "a pattern lets you predict, as long as nothing new acts on the thing"
+ },
+ "can": {
+  "row": {
+   "claim": "produce",
+   "does": "continues a row of places at steady speed"
+  },
+  "name": {
+   "claim": "recognize",
+   "does": "names the motion from a row of places"
+  },
+  "think": {
+   "claim": "explain",
+   "does": "reads marks, tables and graphs of motion"
+  },
+  "walk": {
+   "claim": "transfer",
+   "does": "turns a pattern of dots into a walk, and a walk into dots"
+  },
+  "swing": {
+   "claim": "explain",
+   "does": "finds out what changes the time of a swing"
+  }
+ },
+ "errors": {
+  "counts-on-by-one": {
+   "looks": "adds one instead of the step",
+   "suggests": "may not have looked for the step",
+   "next": "ask: how far does it get in each second?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "goes back instead of on, or on instead of back",
+   "suggests": "the row can grow or shrink",
+   "next": "ask: are the numbers growing or shrinking?"
+  },
+  "gives-the-step": {
+   "looks": "types the step, not the next place",
+   "suggests": "found the pattern, and stopped there",
+   "next": "ask: so where is it one second later?"
+  },
+  "bigger-numbers-mean-faster": {
+   "looks": "says it speeds up because the numbers grow",
+   "suggests": "the numbers grow whenever a thing moves away",
+   "next": "write the difference under each pair of numbers"
+  },
+  "smaller-numbers-mean-slower": {
+   "looks": "says it slows down because the numbers shrink",
+   "suggests": "the numbers shrink when a thing comes back",
+   "next": "write the difference under each pair of numbers"
+  },
+  "misses-the-return": {
+   "looks": "does not see that the places repeat",
+   "suggests": "looks at two or three numbers only",
+   "next": "ask: was it here before?"
+  },
+  "misreads-the-steps": {
+   "looks": "mixes up steps that grow with steps that shrink",
+   "suggests": "one more step of thinking than the places alone",
+   "next": "lay strips of paper as long as each step side by side"
+  },
+  "graph-is-a-picture": {
+   "looks": "reads the graph as a drawing of a hill or a road",
+   "suggests": "lines on paper often are pictures; studies find this often",
+   "next": "walk it: put your finger on the time line and say where the walker is"
+  },
+  "pattern-never-ends": {
+   "looks": "thinks the pattern goes on whatever happens",
+   "suggests": "the numbers go on so neatly",
+   "next": "ask: what could change it?"
+  },
+  "forgets-equal-times": {
+   "looks": "compares ways that took different times",
+   "suggests": "the marks alone look like enough",
+   "next": "ask: how long did each part take?"
+  }
+ },
+ "lines": {
+  "pat": "a toy car: its distance from the wall in inches, once every second. what does the car do?",
+  "pat.s": "the steps from one number to the next are all equal",
+  "pat.f": "the steps from one number to the next grow",
+  "pat.l": "the steps from one number to the next shrink",
+  "pat.r": "it comes back to places where it was before",
+  "mot.gaps": "what did the car do?",
+  "mot.gaps.why": "in each second it got farther than in the second before",
+  "mot.flat": "what did the walker do during the level part?",
+  "mot.flat.why": "time went on, and the distance from home did not change",
+  "mot.home": "what did the walker do?",
+  "mot.home.why": "the line shows the distance from home, not the shape of the road",
+  "mot.steep": "what does that tell you?",
+  "mot.steep.why": "a steeper line means more distance in the same time",
+  "mot.sum": "how far did it get in all four seconds?",
+  "mot.sum.why": "2 + 4 + 6 + 8 = 20; the 8 is only the last second",
+  "mot.carpet": "how far does it get in the next second?",
+  "mot.carpet.why": "the carpet slows it: a pattern holds only while nothing new acts",
+  "mot.swing": "where is it 9 seconds from now?",
+  "mot.swing.why": "9 seconds are three full swings, and each one ends beside you",
+  "mot.snail": "is there a pattern?",
+  "mot.snail.why": "equal ways in equal times: slow, and perfectly steady",
+  "mot.times": "what does the cart do?",
+  "mot.times.why": "10 feet in each second; the last part took 3 seconds, not 1",
+  "mot.roll": "what is likely in the next second?",
+  "mot.roll.why": "each step is 2 feet shorter than the one before",
+  "mot.photo": "what does the photo show?",
+  "mot.photo.why": "equal times, longer ways: gravity keeps speeding the ball up",
+  "mot.up": "what happens next?",
+  "mot.up.why": "gravity slows it all the way up, and then speeds it up on the way down"
+ },
+ "tasks": [
+  {
+   "id": "where-is-it-next",
+   "can": "row",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "numberRule",
+   "params": {
+    "kinds": [
+     "add",
+     "take"
+    ],
+    "step": [
+     3,
+     15
+    ],
+    "max": 150,
+    "missing": true
+   },
+   "items": 6
+  },
+  {
+   "id": "name-the-motion",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "pat",
+    "groups": {
+     "s": "steady speed",
+     "f": "it speeds up",
+     "l": "it slows down",
+     "r": "it goes back and forth"
+    },
+    "items": [
+     {
+      "t": "0, 5, 10, 15, 20",
+      "g": "s",
+      "e": {
+       "f": "bigger-numbers-mean-faster",
+       "l": "misreads-the-steps",
+       "r": "misreads-the-steps"
+      }
+     },
+     {
+      "t": "0, 12, 24, 36, 48",
+      "g": "s",
+      "e": {
+       "f": "bigger-numbers-mean-faster",
+       "l": "misreads-the-steps",
+       "r": "misreads-the-steps"
+      }
+     },
+     {
+      "t": "3, 7, 11, 15, 19",
+      "g": "s",
+      "e": {
+       "f": "bigger-numbers-mean-faster",
+       "l": "misreads-the-steps",
+       "r": "misreads-the-steps"
+      }
+     },
+     {
+      "t": "40, 30, 20, 10, 0",
+      "g": "s",
+      "e": {
+       "f": "misreads-the-steps",
+       "l": "smaller-numbers-mean-slower",
+       "r": "misreads-the-steps"
+      }
+     },
+     {
+      "t": "50, 42, 34, 26, 18",
+      "g": "s",
+      "e": {
+       "f": "misreads-the-steps",
+       "l": "smaller-numbers-mean-slower",
+       "r": "misreads-the-steps"
+      }
+     },
+     {
+      "t": "100, 101, 102, 103, 104",
+      "g": "s",
+      "e": {
+       "f": "bigger-numbers-mean-faster",
+       "l": "misreads-the-steps",
+       "r": "misreads-the-steps"
+      }
+     },
+     {
+      "t": "0, 1, 4, 9, 16",
+      "g": "f",
+      "e": {
+       "s": "misreads-the-steps",
+       "l": "misreads-the-steps",
+       "r": "misreads-the-steps"
+      }
+     },
+     {
+      "t": "0, 2, 6, 12, 20",
+      "g": "f",
+      "e": {
+       "s": "misreads-the-steps",
+       "l": "misreads-the-steps",
+       "r": "misreads-the-steps"
+      }
+     },
+     {
+      "t": "5, 6, 8, 11, 15",
+      "g": "f",
+      "e": {
+       "s": "misreads-the-steps",
+       "l": "misreads-the-steps",
+       "r": "misreads-the-steps"
+      }
+     },
+     {
+      "t": "0, 3, 9, 18, 30",
+      "g": "f",
+      "e": {
+       "s": "misreads-the-steps",
+       "l": "misreads-the-steps",
+       "r": "misreads-the-steps"
+      }
+     },
+     {
+      "t": "50, 49, 46, 41, 34",
+      "g": "f",
+      "e": {
+       "s": "misreads-the-steps",
+       "l": "smaller-numbers-mean-slower",
+       "r": "misreads-the-steps"
+      }
+     },
+     {
+      "t": "30, 28, 24, 18, 10",
+      "g": "f",
+      "e": {
+       "s": "misreads-the-steps",
+       "l": "smaller-numbers-mean-slower",
+       "r": "misreads-the-steps"
+      }
+     },
+     {
+      "t": "0, 10, 18, 24, 28",
+      "g": "l",
+      "e": {
+       "s": "misreads-the-steps",
+       "f": "bigger-numbers-mean-faster",
+       "r": "misreads-the-steps"
+      }
+     },
+     {
+      "t": "0, 16, 28, 36, 40",
+      "g": "l",
+      "e": {
+       "s": "misreads-the-steps",
+       "f": "bigger-numbers-mean-faster",
+       "r": "misreads-the-steps"
+      }
+     },
+     {
+      "t": "20, 29, 36, 41, 44",
+      "g": "l",
+      "e": {
+       "s": "misreads-the-steps",
+       "f": "bigger-numbers-mean-faster",
+       "r": "misreads-the-steps"
+      }
+     },
+     {
+      "t": "0, 8, 14, 18, 20",
+      "g": "l",
+      "e": {
+       "s": "misreads-the-steps",
+       "f": "bigger-numbers-mean-faster",
+       "r": "misreads-the-steps"
+      }
+     },
+     {
+      "t": "40, 30, 22, 16, 12",
+      "g": "l",
+      "e": {
+       "s": "misreads-the-steps",
+       "f": "misreads-the-steps",
+       "r": "misreads-the-steps"
+      }
+     },
+     {
+      "t": "60, 45, 33, 24, 18",
+      "g": "l",
+      "e": {
+       "s": "misreads-the-steps",
+       "f": "misreads-the-steps",
+       "r": "misreads-the-steps"
+      }
+     },
+     {
+      "t": "0, 6, 0, 6, 0",
+      "g": "r",
+      "e": {
+       "s": "misses-the-return",
+       "f": "misses-the-return",
+       "l": "misses-the-return"
+      }
+     },
+     {
+      "t": "2, 5, 8, 5, 2, 5, 8",
+      "g": "r",
+      "e": {
+       "s": "misses-the-return",
+       "f": "misses-the-return",
+       "l": "misses-the-return"
+      }
+     },
+     {
+      "t": "4, 0, 4, 8, 4, 0, 4",
+      "g": "r",
+      "e": {
+       "s": "misses-the-return",
+       "f": "misses-the-return",
+       "l": "misses-the-return"
+      }
+     },
+     {
+      "t": "10, 0, 10, 0, 10",
+      "g": "r",
+      "e": {
+       "s": "misses-the-return",
+       "f": "misses-the-return",
+       "l": "misses-the-return"
+      }
+     },
+     {
+      "t": "1, 2, 3, 2, 1, 2, 3",
+      "g": "r",
+      "e": {
+       "s": "misses-the-return",
+       "f": "misses-the-return",
+       "l": "misses-the-return"
+      }
+     },
+     {
+      "t": "0, 7, 14, 7, 0, 7, 14",
+      "g": "r",
+      "e": {
+       "s": "misses-the-return",
+       "f": "misses-the-return",
+       "l": "misses-the-return"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "read-the-marks",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "mot",
+    "items": [
+     {
+      "id": "gaps",
+      "show": "A toy car drips one drop of water every second. The gaps between the drops get wider and wider.",
+      "a": "It got faster.",
+      "no": {
+       "It got slower.": "misreads-the-steps",
+       "It drove at a steady speed.": "misreads-the-steps"
+      }
+     },
+     {
+      "id": "flat",
+      "show": "A graph shows how far a walker is from home. The line goes up, then runs level for a while, then goes up again.",
+      "a": "Stood still",
+      "no": {
+       "Walked along a flat road": "graph-is-a-picture",
+       "Walked at a steady speed": "graph-is-a-picture"
+      }
+     },
+     {
+      "id": "home",
+      "show": "A graph shows how far a walker is from home. The line goes up, and then it comes all the way down again.",
+      "a": "Walked away and came back home.",
+      "no": {
+       "Climbed a hill and walked down again.": "graph-is-a-picture",
+       "Walked fast and then slowly.": "smaller-numbers-mean-slower"
+      }
+     },
+     {
+      "id": "steep",
+      "show": "Two walkers on one graph of distance and time. The line of Ana is steeper than the line of Ben.",
+      "a": "Ana walked faster.",
+      "no": {
+       "Ana walked up a steeper hill.": "graph-is-a-picture",
+       "Ana walked for a longer time.": "forgets-equal-times"
+      }
+     },
+     {
+      "id": "sum",
+      "show": "A ball rolls 2 feet in the first second, 4 in the next, then 6, then 8.",
+      "a": "20 feet",
+      "no": {
+       "8 feet": "misreads-the-steps",
+       "10 feet": "pattern-never-ends"
+      }
+     },
+     {
+      "id": "carpet",
+      "show": "A toy car goes 1 foot every second for five seconds. Then it comes to a thick carpet.",
+      "a": "Less than 1 foot",
+      "no": {
+       "1 foot, as the pattern says": "pattern-never-ends",
+       "More than 1 foot": "misreads-the-steps"
+      }
+     },
+     {
+      "id": "swing",
+      "show": "A swing needs 3 seconds to go away from you and come back. Now it is right beside you.",
+      "a": "Beside you again",
+      "no": {
+       "At the far end": "misses-the-return",
+       "Three times as far away": "pattern-never-ends"
+      }
+     },
+     {
+      "id": "snail",
+      "show": "A snail is at 2 inches after one minute, at 4 after two, at 6 after three.",
+      "a": "Yes, 2 inches every minute.",
+      "no": {
+       "No, it is much too slow for one.": "forgets-equal-times",
+       "Yes, it gets faster and faster.": "bigger-numbers-mean-faster"
+      }
+     },
+     {
+      "id": "times",
+      "show": "A cart is at 10 feet after 1 second, at 20 feet after 2 seconds, and at 50 feet after 5 seconds.",
+      "a": "It keeps a steady speed.",
+      "no": {
+       "It suddenly gets faster at the end.": "forgets-equal-times",
+       "It gets slower.": "misreads-the-steps"
+      }
+     },
+     {
+      "id": "roll",
+      "show": "A ball rolls over the grass: 9 feet in the first second, then 7, then 5, then 3.",
+      "a": "About 1 foot",
+      "no": {
+       "About 9 feet again": "misses-the-return",
+       "About 5 feet": "misreads-the-steps"
+      }
+     },
+     {
+      "id": "photo",
+      "show": "A flash camera takes a picture of a falling ball every tenth of a second. In the photo the balls lie farther and farther apart.",
+      "a": "The ball falls faster and faster.",
+      "no": {
+       "The ball falls at a steady speed.": "misreads-the-steps",
+       "Several balls fell one after the other.": "graph-is-a-picture"
+      }
+     },
+     {
+      "id": "up",
+      "show": "A ball rolls up a ramp. It gets 8 inches farther, then 5, then 2.",
+      "a": "It soon stops and rolls back down.",
+      "no": {
+       "It goes on up, 2 inches each second.": "pattern-never-ends",
+       "It stops and stays there for good.": "misses-the-return"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "walk-the-dots",
+   "can": "walk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "walk": "slow at the start, and faster and faster",
+      "ans": "the gaps grow"
+     },
+     {
+      "walk": "quick at the start, then slower until you stand still",
+      "ans": "the gaps shrink, and the last dots lie on one spot"
+     },
+     {
+      "walk": "steady, then a rest of three claps, then steady again",
+      "ans": "equal gaps, three dots more on one spot, then equal gaps again"
+     },
+     {
+      "walk": "steady away, and steady back to the start",
+      "ans": "equal gaps, and on the way back the dots land on the old ones: write numbers beside them"
+     }
+    ]
+   },
+   "materials": "a long strip of paper, or paper sheets taped in a row | a pen | small floor markers, such as socks or slips of paper",
+   "setup": "agree on a beat: you clap once a second | show it once: a dot is where the walker is at each clap",
+   "ask": "say: draw a row of dots for this walk: {walk} | child draws; you walk exactly what the dots say, one dot at each clap, no more | ask: was that what you meant? mend the dots | answer: {ans} | then swap: you draw dots, child walks them",
+   "watch": [
+    {
+     "see": "spaces the dots by how far the walker gets in each clap",
+     "means": "reads motion from the gaps",
+     "next": "ask: what would standing still look like? | all dots on one spot: write how many"
+    },
+    {
+     "see": "draws the road, a hill or a stick figure",
+     "means": "a drawing of the scene, not of place and time",
+     "next": "clap and put a sock down at each clap; now draw the socks"
+    },
+    {
+     "see": "puts dots close together for fast",
+     "means": "may think of quick little steps",
+     "next": "walk it: ask: how far do I get in one clap when I am fast?"
+    },
+    {
+     "see": "draws more dots for fast",
+     "means": "mixes up number and distance",
+     "next": "ask: how many claps did I walk?"
+    }
+   ],
+   "safety": "clear floor, no socks on your feet if it is slippery; walk, do not run"
+  },
+  {
+   "id": "ten-swings",
+   "can": "swing",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "change": "a string half as long",
+      "result": "clearly less time"
+     },
+     {
+      "change": "two of the same things tied on at the same spot, instead of one",
+      "result": "about the same time"
+     },
+     {
+      "change": "a slightly bigger pull to the side, still a small one",
+      "result": "about the same time"
+     },
+     {
+      "change": "a string twice as long, which you tape to the top of an open door frame",
+      "result": "clearly more time"
+     }
+    ]
+   },
+   "materials": "a string about as long as your arm | a small thing that is easy to tie on, such as a key or a big metal nut | tape | a timer",
+   "setup": "you tie it on and tape the string firmly to the edge of a table, so that it can swing free",
+   "ask": "pull it a little to the side, let go, and time ten full swings, there and back | write it down | ask before: what if we use {change}? longer, shorter, or the same time? | time ten swings again | usual result: {result} | ask: which pattern do you see in the swings? what stays the same, and what slowly changes? | answer: each swing takes the same time, while the swings get smaller",
+   "watch": [
+    {
+     "see": "changes only one thing and keeps the rest",
+     "means": "a fair test",
+     "next": "ask: which clock could you build from this? | old clocks had a pendulum"
+    },
+    {
+     "see": "is sure that the heavy one is faster",
+     "means": "fits the idea that heavy things fall faster",
+     "next": "do it again, and let the numbers speak"
+    },
+    {
+     "see": "counts there and back as two",
+     "means": "an easy slip",
+     "next": "count only when it is back on your side"
+    },
+    {
+     "see": "times differ by a little",
+     "means": "normal: your thumb is not a machine",
+     "next": "ask: is the difference bigger than between two equal tries?"
+    }
+   ],
+   "safety": "string never around a neck; take it down and put it away after | faces out of the path of the swing; door frame: you tape it, child does not climb, the door is wedged open so that it cannot shut | small things: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "graphs to draw": "no game draws a line graph yet",
+  "position marks of a rolling ball by eye": "too fast without a camera; measuring-speed times a ball"
+ },
+ "sources": [
+  "https://link.springer.com/article/10.1007/s11858-019-01072-6 (summary only)",
+  "https://dspace.library.uu.nl/bitstream/handle/1874/396875/Moving_towards_understanding.pdf (summary only)",
+  "http://www.guinnessworldrecords.com/world-records/70393-fastest-snail-racing"
+ ]
+}

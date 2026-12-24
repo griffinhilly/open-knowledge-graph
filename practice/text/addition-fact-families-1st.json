@@ -1,0 +1,130 @@
+{
+ "title": "Number families: adding and taking away",
+ "intro": "Three numbers make a family when two of them put together make the third. With two different parts, they give two adding facts and two take-away facts, and a missing number can be found from the other two.",
+ "errors": {
+  "one-off": {
+   "means": "Your child may have counted the first number itself, lost one, or counted one twice.",
+   "next": "Do the same sum with blocks. Say the first number, then count on from the next one."
+  },
+  "repeats-a-number": {
+   "means": "Your child may take a number they heard for the answer, or may not know yet what is asked.",
+   "next": "Lay out the blocks and ask, \"Which ones are we looking for?\""
+  },
+  "other-way-round": {
+   "means": "Your child may have missed the sign or the words.",
+   "next": "Tell it as a tiny story. Ask, \"Did some come, or did some go?\""
+  },
+  "adds-what-it-sees": {
+   "means": "Your child may see a plus sign and add, without looking at where the gap is.",
+   "next": "Lay out the first number, then add blocks one by one until the total is there. Ask, \"How many came?\""
+  }
+ },
+ "tasks": {
+  "three-that-go-together": {
+   "title": "Three that belong",
+   "materials": "Five paper slips, a crayon, paper, and large blocks if you want them.",
+   "setup": "Write one of these numbers on each slip: {set}. Draw a line under any 6 or 9 to show which way up it goes. Lay the slips out, mixed.",
+   "say": "Say, \"Three of these are a family. Two of them put together make the third.\" Ask, \"Which three? How can you be sure?\" Then ask, \"What adding and taking away can you say with them?\" Write down what your child says. The family is {a}, {b} and {n}. Its facts are {sent}.",
+   "watch": [
+    {
+     "see": "Finds {a}, {b} and {n} and proves it with a sum.",
+     "means": "Your child may know what makes three numbers a family.",
+     "next": "Let your child write five new slips with one family for you."
+    },
+    {
+     "see": "Tries one pair after the other.",
+     "means": "This is a good, orderly way.",
+     "next": "Ask, \"Which pairs are not worth trying, because they get too big?\""
+    },
+    {
+     "see": "Picks three numbers that are close together, or that look nice.",
+     "means": "Your child may take family to mean alike.",
+     "next": "Say, \"Two of them have to make the third.\" Try it with fingers or blocks."
+    },
+    {
+     "see": "Finds them, but says only adding facts.",
+     "means": "The take-away facts may not come to mind yet.",
+     "next": "Cover {a} with your hand and ask, \"What is {n} take away {b}?\""
+    },
+    {
+     "see": "Says a fact that starts with the smaller number, such as {a} take away {n}.",
+     "means": "Your child may have the order mixed up.",
+     "next": "Ask, \"You have {a}. Can you give {n} away?\""
+    }
+   ],
+   "safety": "Use large blocks, too big to swallow. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "who-is-the-third": {
+   "title": "Who is the third",
+   "materials": "Paper, a crayon, and large blocks if you want them.",
+   "setup": "Sit side by side. Write {p} and {q} on paper, with room for one more number.",
+   "say": "Say, \"One number is missing. Then these are a family.\" Ask, \"Which number could it be? Say a sum to show it.\" Then say, \"Another number would fit too. Can you find it?\" One answer is {s}, since {s1}. The other is {d}, since {s2}.",
+   "watch": [
+    {
+     "see": "Finds both {s} and {d}.",
+     "means": "Your child may see that {p} can be a part in one family and the whole in another.",
+     "next": "Ask, \"In which family is {p} the biggest?\""
+    },
+    {
+     "see": "Finds {s} and says there is no other.",
+     "means": "Adding comes to mind first.",
+     "next": "Ask, \"What if {p} is the biggest one in the family?\""
+    },
+    {
+     "see": "Finds {d} and says there is no other.",
+     "means": "Your child may take the bigger number for the whole.",
+     "next": "Ask, \"What if both of these are put together?\""
+    },
+    {
+     "see": "Offers {p} or {q} again.",
+     "means": "Your child may be thinking of doubles, or may have run out of ideas.",
+     "next": "Try it. Ask, \"Do two of these three make the third?\""
+    },
+    {
+     "see": "Names a number and has no sum for it.",
+     "means": "Your child may be guessing.",
+     "next": "Lay out {q} blocks and {p} blocks and ask, \"What could we ask about them?\""
+    }
+   ],
+   "safety": "Use large blocks, too big to swallow. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "the-number-that-hums": {
+   "title": "The humming number",
+   "materials": "Nothing to get ready.",
+   "setup": "Play on a walk, in a waiting room or in the bath. Say, \"One number does not want to be heard. It hums.\"",
+   "say": "Say slowly, \"{say}.\" Hum for the \"hmm\", and say it all twice. Ask, \"Which number is humming? How did you find it?\" The answer is {t}. A fact from the same family is: {help}. Then let your child hum a number for you.",
+   "watch": [
+    {
+     "see": "Says {t} and tells a fact from the same family.",
+     "means": "Your child may use one fact to find another.",
+     "next": "Ask, \"Is there one more fact with these three numbers?\""
+    },
+    {
+     "see": "Says {t} after counting up, counting back or using fingers.",
+     "means": "This is a right way.",
+     "next": "Tell your own way too: {help}."
+    },
+    {
+     "see": "Says {w}.",
+     "means": "Your child may have done the other sum, adding instead of taking away, or the other way around.",
+     "next": "Put {w} in place of the hum and say the whole fact out loud. Ask, \"Can that be?\""
+    },
+    {
+     "see": "Says one of the numbers you said.",
+     "means": "It is a lot to keep in mind by ear.",
+     "next": "Say it again and hold up fingers for one of the numbers."
+    },
+    {
+     "see": "Hums a fact for you that does not work out.",
+     "means": "Making one up is harder than solving one.",
+     "next": "Solve it out loud, together."
+    }
+   ],
+   "safety": "In the bath, stay beside your child."
+  },
+  "sum-with-a-gap": {
+   "title": "Find the number",
+   "about": "Your child picks the number that fits a sum with a total from 11 to 20."
+  }
+ }
+}

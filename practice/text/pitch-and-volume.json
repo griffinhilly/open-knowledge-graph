@@ -1,0 +1,181 @@
+{
+ "title": "High and low, loud and soft",
+ "intro": "Your child is learning that pitch is how high or low a note is, and volume is how loud it is. Each can change without the other.",
+ "errors": {
+  "mixed-up": {
+   "means": "Your child may hear the two sounds well and have the words higher and lower the wrong way round.",
+   "next": "Slide your voices up and down together and name each end."
+  },
+  "picks-higher-always": {
+   "means": "Your child may not know the word \"lower\" yet. This does not show that your child cannot hear a difference.",
+   "next": "Say \"low\" while you both hum down low, in play."
+  },
+  "picks-lower-always": {
+   "means": "Your child may not know the word \"higher\" yet. This does not show that your child cannot hear a difference.",
+   "next": "Say \"high\" while you both squeak up high, in play."
+  },
+  "loud-means-high": {
+   "means": "Both pairs are called up and down, also on a radio knob.",
+   "next": "Sing one note softly, then loudly, and ask, \"Did it climb?\""
+  },
+  "far-changes-pitch": {
+   "means": "Quieter may seem lower to your child.",
+   "next": "Walk away from a radio and ask, \"Does the tune change?\""
+  },
+  "other-guess": {
+   "means": "This may be a guess, or a word may be new.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Ask, \"What made you choose that one?\""
+  },
+  "big-shake-means-fast": {
+   "means": "A big shaking and a fast one can both look like more.",
+   "next": "Swing an arm wide and slowly, then in small quick moves. Ask, \"Which is faster?\""
+  },
+  "forgets-what-shakes": {
+   "means": "Both have water in them, so the tapped glass and the blown bottle are easy to mix up.",
+   "next": "Ask, \"What is shaking here, the glass or the air inside?\""
+  },
+  "small-means-low": {
+   "means": "Small may go with less, and less with low.",
+   "next": "Pluck a long and a short part of one rubber band."
+  }
+ },
+ "tasks": {
+  "higher-or-lower": {
+   "title": "Higher or lower?",
+   "about": "This checks whether your child can hear which of two notes is higher or lower."
+  },
+  "which-one-changes": {
+   "title": "Which one changes?",
+   "about": "This checks whether your child can say whether a change moves the note up or down, or only makes it louder or softer."
+  },
+  "explain-the-sound": {
+   "title": "Explain the sound",
+   "about": "This checks whether your child can explain pitch by speed and loudness by the size of the shaking."
+  },
+  "two-knobs": {
+   "title": "Two knobs",
+   "materials": "{thing}",
+   "setup": "Say, \"A sound has two knobs: high and low, loud and soft.\"",
+   "say": "Call, and your child does it with {thing}: \"Louder, same note. Higher, just as loud. Lower and softer.\" Then your child calls and you do it. Make one mistake on purpose and see whether your child catches it. Ask, \"What did you change to make it higher? And louder?\" Answer: {how}.",
+   "watch": [
+    {
+     "see": "Changes one and keeps the other.",
+     "means": "Your child controls the two apart.",
+     "next": "Call \"high and soft\", then \"low and loud\"."
+    },
+    {
+     "see": "Gets louder when going higher.",
+     "means": "This is very common in singing, also for grown-ups.",
+     "next": "Ask for the high note as if someone were asleep."
+    },
+    {
+     "see": "Gets no clear note from the ruler or the band.",
+     "means": "It is held too loosely, or too much sticks out.",
+     "next": "Press firmly right at the edge, and shorten it."
+    },
+    {
+     "see": "Says higher means more.",
+     "means": "Your child may take both for one scale.",
+     "next": "Sing one note softly, then loudly, and ask, \"Did it climb?\""
+    }
+   ],
+   "safety": "Keep faces and eyes away from the ruler and rubber band. You put the band on the box, and an old cracked one goes in the trash. No loud sound close to an ear."
+  },
+  "water-notes": {
+   "title": "Water notes",
+   "materials": "{things}, water, paper and pencil.",
+   "setup": "You fill them: {fill}.",
+   "say": "Ask, \"Which one will be highest?\" Write the bet. Then {act}. Usual result: {r}. Ask, \"What is shaking? How do you know?\" Answer: {ans}. Your child puts them in order from low to high, then plays three notes for you to sing.",
+   "watch": [
+    {
+     "see": "Says what shakes, glass or air.",
+     "means": "Your child goes past the rule to the reason.",
+     "next": "Ask, \"What would happen if you did it the other way, tapping or blowing?\""
+    },
+    {
+     "see": "Says the full one is louder.",
+     "means": "Your child may mean higher or louder.",
+     "next": "Ask, \"Is it higher, or only louder?\" Sing both."
+    },
+    {
+     "see": "Hears the notes and cannot say which is higher.",
+     "means": "Naming high and low is harder than hearing it.",
+     "next": "Show it with a hand: up or down?"
+    },
+    {
+     "see": "Gets no clear note.",
+     "means": "The glass was tapped too low, or the air blown into the bottle.",
+     "next": "Tap near the rim, or blow flat across the edge."
+    }
+   ],
+   "safety": "{glass}. Wipe spills: wet floors are slippery. Pour everything out at once after.",
+   "values": {
+    "you hold the foot of each glass on the table; child taps the rim side gently with a pencil": "you hold the foot of each glass on the table, and your child taps the side near the rim gently with a pencil",
+    "blow gently across the top, not into it": "your child blows gently across the top, not into it",
+    "you handle glass bottles; a chipped or cracked one is not used; stop blowing when dizzy; everyone has their own bottle, clean, never one that held a cleaning product": "You handle glass bottles. A chipped or cracked one is not used. Stop blowing when dizzy. Everyone has their own bottle, clean, never one that held a cleaning product",
+    "only you carry and fill the glasses; a chipped or cracked one is not used; if one breaks, child stays away and you clear it up": "Only you carry and fill the glasses. A chipped or cracked one is not used. If one breaks, your child stays away and you clear it up"
+   }
+  },
+  "draw-the-sound": {
+   "title": "Draw the sound",
+   "materials": "Paper and pencil.",
+   "setup": "Agree on a code. Tall waves are loud and small ones soft. Close together is high and far apart is low.",
+   "say": "\"Draw a sound that is {a}, and one that is {b}.\" Answer: {da}, then {db}. You draw a third, and your child sings or hums it. Ask, \"Could a sound go from low to high while it gets softer? Draw it. Does sound in the air look like that?\" No. The air is squeezed and stretched, and the drawing is a code, like a graph.",
+   "watch": [
+    {
+     "see": "Changes the height and keeps the closeness, or the other way round.",
+     "means": "Your child keeps the two apart on paper as well.",
+     "next": "Ask for a sound that gets louder on one note."
+    },
+    {
+     "see": "Draws loud as close together.",
+     "means": "The two may be swapped, or it is a code of your child's own.",
+     "next": "Ask, \"How would I see from your drawing that it is loud?\""
+    },
+    {
+     "see": "Draws tall and wide for everything big.",
+     "means": "More is more, for both.",
+     "next": "Sing low and loud together, and draw it while singing."
+    },
+    {
+     "see": "Invents another code and sticks to it.",
+     "means": "A code only has to be clear.",
+     "next": "Ask, \"Could a friend read it without you?\""
+    }
+   ],
+   "safety": "Sing, and do not shout near an ear."
+  }
+ },
+ "lines": {
+  "changes": "What changes most? Tap one. Then tap the check mark.",
+  "changes.p": "The shaking gets faster or slower, so the note goes up or down.",
+  "changes.v": "The shaking that gets to you is bigger or smaller. It is just as fast.",
+  "changes.r9": "The table shakes along and moves more air. The tune is the same.",
+  "sound-why.mouse": "What shakes faster? Tap one. Then tap the check mark.",
+  "sound-why.mouse.why": "A high sound comes from fast shaking, also when it is soft.",
+  "sound-why.numbers": "What do you hear? Tap one. Then tap the check mark.",
+  "sound-why.numbers.why": "Faster is higher, and bigger is louder. These are two different things.",
+  "sound-why.tap": "Which one sounds lower? Tap one. Then tap the check mark.",
+  "sound-why.tap.why": "The glass has to move the water along, and that slows its shaking.",
+  "sound-why.blow": "Which one sounds lower? Tap one. Then tap the check mark.",
+  "sound-why.blow.why": "Here the air in the bottle shakes. A lot of air shakes more slowly.",
+  "sound-why.mosquito": "What does that show? Tap one. Then tap the check mark.",
+  "sound-why.mosquito.why": "High tells how fast, and soft tells how big.",
+  "sound-why.knob": "What does its speaker do now? Tap one. Then tap the check mark.",
+  "sound-why.knob.why": "The song keeps its notes. Only the size of the shaking grows.",
+  "sound-why.far": "What is different for the friend? Tap one. Then tap the check mark.",
+  "sound-why.far.why": "The shaking spreads out and gets smaller. It stays just as fast.",
+  "sound-why.ruler": "What is the new note like? Tap one. Then tap the check mark.",
+  "sound-why.ruler.why": "The short end shakes faster.",
+  "sound-why.bass": "Why does it play lower notes? Tap one. Then tap the check mark.",
+  "sound-why.bass.why": "Long and thick means slow, and slow means low.",
+  "sound-why.tune": "What do you do? Tap one. Then tap the check mark.",
+  "sound-why.tune.why": "A tighter string shakes faster.",
+  "sound-why.phones": "What should you do? Tap one. Then tap the check mark.",
+  "sound-why.phones.why": "Too loud for too long harms hearing for good. Often it does not hurt at first."
+ }
+}

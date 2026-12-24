@@ -1,0 +1,623 @@
+{
+ "topic": "jobs-long-ago-vs-today",
+ "understand": {
+  "types": "some jobs are nearly gone, some are very old and are done with new tools, some are new; tools and needs decide",
+  "few": "nearly gone is not gone: a few lamplighters and blacksmiths work today",
+  "child": "children worked in mills, mines and fields; people showed it, spoke up and made laws; about 138 million children in the world still do work that is not for children",
+  "free": "enslaved people did skilled work and were neither free nor paid as free workers were; many jobs were closed to women, Black people and others until they fought for them",
+  "both": "a new machine helps some and costs others their living; new jobs may come, often for other people in other places",
+  "home": "cooking, washing and caring at home is work too, though nobody pays for it"
+ },
+ "can": {
+  "fate": {
+   "claim": "recognize",
+   "does": "tells what became of a job and why"
+  },
+  "fair": {
+   "claim": "recognize",
+   "does": "says who did the work, who was shut out, and what changed it"
+  },
+  "ask": {
+   "claim": "transfer",
+   "does": "asks a worker how the job has changed"
+  },
+  "hand": {
+   "claim": "explain",
+   "does": "compares hand work with a tool and says what is won and lost"
+  },
+  "next": {
+   "claim": "produce",
+   "does": "thinks up a job from a need"
+  }
+ },
+ "errors": {
+  "old-means-gone": {
+   "looks": "thinks that a very old job is gone",
+   "suggests": "old and gone feel alike",
+   "next": "ask: who does this today, and with what?"
+  },
+  "always-been-there": {
+   "looks": "thinks that a new job is old",
+   "suggests": "it is part of everyday life",
+   "next": "ask: which invention does this job need?"
+  },
+  "nothing-ever-goes": {
+   "looks": "thinks that a job that has nearly gone is still common",
+   "suggests": "the word is known from stories",
+   "next": "ask: when did you last see somebody do it?"
+  },
+  "they-wanted-it-so": {
+   "looks": "puts it down to choice or habit",
+   "suggests": "the text does not shout it",
+   "next": "ask: could they say no?"
+  },
+  "over-and-done": {
+   "looks": "thinks that the problem is over everywhere",
+   "suggests": "there is a law here",
+   "next": "ask: is there such a law everywhere, and does everybody keep it?"
+  },
+  "work-is-only-paid": {
+   "looks": "counts only work for money",
+   "suggests": "money is what we hear about",
+   "next": "ask: what would happen if nobody did it for a week?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the little story does not say",
+   "suggests": "may have read fast, or may be guessing",
+   "next": "read the story again together and put a finger on the words that show it"
+  },
+  "sees-one-side": {
+   "looks": "sees only those who gained, or only those who lost",
+   "suggests": "one side of the story is easier to see",
+   "next": "ask: who was glad about the machine, and who was not?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-became-of-the-job",
+   "can": "fate",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "fate",
+    "groups": {
+     "g": "nearly gone",
+     "s": "very old, still common",
+     "n": "less than 100 years old"
+    },
+    "items": [
+     {
+      "t": "lighting the gas lamps in every street",
+      "g": "g",
+      "e": {
+       "s": "nothing-ever-goes",
+       "n": "nothing-ever-goes"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "sawing ice from lakes to sell in summer",
+      "g": "g",
+      "e": {
+       "s": "nothing-ever-goes",
+       "n": "nothing-ever-goes"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "waking workers by tapping on their windows",
+      "g": "g",
+      "e": {
+       "s": "nothing-ever-goes",
+       "n": "nothing-ever-goes"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "sending telegrams in dots and dashes",
+      "g": "g",
+      "e": {
+       "s": "nothing-ever-goes",
+       "n": "nothing-ever-goes"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "plugging in wires by hand to connect phone calls",
+      "g": "g",
+      "e": {
+       "s": "nothing-ever-goes",
+       "n": "nothing-ever-goes"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "doing sums all day as a human “computer”",
+      "g": "g",
+      "e": {
+       "s": "nothing-ever-goes",
+       "n": "always-been-there"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "making wheels for horse wagons",
+      "g": "g",
+      "e": {
+       "s": "nothing-ever-goes",
+       "n": "nothing-ever-goes"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "baking bread at night, to sell in the morning",
+      "g": "s",
+      "e": {
+       "g": "old-means-gone",
+       "n": "old-means-gone"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "growing grain for a whole village",
+      "g": "s",
+      "e": {
+       "g": "old-means-gone",
+       "n": "old-means-gone"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "catching fish at sea with a net",
+      "g": "s",
+      "e": {
+       "g": "old-means-gone",
+       "n": "old-means-gone"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "building roofs and stairs out of wood",
+      "g": "s",
+      "e": {
+       "g": "old-means-gone",
+       "n": "old-means-gone"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "helping babies to be born",
+      "g": "s",
+      "e": {
+       "g": "old-means-gone",
+       "n": "old-means-gone"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "teaching children to write",
+      "g": "s",
+      "e": {
+       "g": "old-means-gone",
+       "n": "old-means-gone"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "cutting hair",
+      "g": "s",
+      "e": {
+       "g": "old-means-gone",
+       "n": "old-means-gone"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "writing apps for people’s phones",
+      "g": "n",
+      "e": {
+       "g": "always-been-there",
+       "s": "always-been-there"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "flying to a space station",
+      "g": "n",
+      "e": {
+       "g": "always-been-there",
+       "s": "always-been-there"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "making games that one plays on a screen",
+      "g": "n",
+      "e": {
+       "g": "always-been-there",
+       "s": "always-been-there"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "steering a drone with a camera",
+      "g": "n",
+      "e": {
+       "g": "always-been-there",
+       "s": "always-been-there"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "building websites",
+      "g": "n",
+      "e": {
+       "g": "always-been-there",
+       "s": "always-been-there"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "repairing robots in a car factory",
+      "g": "n",
+      "e": {
+       "g": "always-been-there",
+       "s": "always-been-there"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "putting solar panels on roofs",
+      "g": "n",
+      "e": {
+       "g": "always-been-there",
+       "s": "always-been-there"
+      },
+      "w": "r21"
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-did-the-work",
+   "can": "fair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "work",
+    "items": [
+     {
+      "id": "mill",
+      "show": "From 1908 on Lewis Hine took photos of children at work in cotton mills and mines. Many people saw them. In 1938 a law kept children out of mills and mines in the whole country.",
+      "a": "People spoke up, and a law came.",
+      "no": {
+       "The children had finished the work.": "they-wanted-it-so",
+       "Children no longer wished to have jobs.": "they-wanted-it-so"
+      }
+     },
+     {
+      "id": "today",
+      "show": "About 138 million children in the world do work today that harms them or keeps them from school.",
+      "a": "It is not over yet.",
+      "no": {
+       "Child labor ended in 1938.": "over-and-done",
+       "Laws have never helped.": "over-and-done"
+      }
+     },
+     {
+      "id": "smith",
+      "show": "Around 1800 George made nails and hinges in Virginia. He was a skilled blacksmith, and he was enslaved. Others sold his work and kept the money.",
+      "a": "Others took his pay and his freedom.",
+      "no": {
+       "He did the job badly.": "they-wanted-it-so",
+       "He had chosen a very hard job.": "they-wanted-it-so"
+      }
+     },
+     {
+      "id": "pilot",
+      "show": "Emily Warner taught others to fly. For years airlines in the United States would not hire her. In 1973 one did. Others followed.",
+      "a": "The bosses hired only men.",
+      "no": {
+       "Women had not yet learned to fly.": "they-wanted-it-so",
+       "There were no planes before 1973.": "they-wanted-it-so"
+      }
+     },
+     {
+      "id": "home",
+      "show": "Rosa cooked, washed, sewed and looked after five children all day. The form asked for her job. Her husband wrote: none.",
+      "a": "She did work, but without pay.",
+      "no": {
+       "Nothing, for work means getting money.": "work-is-only-paid",
+       "Rosa forgot to go to her job.": "work-is-only-paid"
+      }
+     },
+     {
+      "id": "loom",
+      "show": "A machine wove as much cloth as ten weavers. Cloth got cheap. New jobs came, but in a city far away. Old Mr. Finch could not go there.",
+      "a": "Some gained by it, and some lost.",
+      "no": {
+       "All gained, for new jobs came.": "sees-one-side",
+       "All lost, for the machine was bad.": "sees-one-side"
+      }
+     },
+     {
+      "id": "chores",
+      "show": "Ada feeds the hens for ten minutes and goes to school. In 1900 Will, who was ten, worked eleven hours a day in a mine.",
+      "a": "Will had no time to learn or play.",
+      "no": {
+       "Will had to get up, and Ada did not.": "not-in-the-story",
+       "Ada’s work is not real work.": "work-is-only-paid"
+      }
+     },
+     {
+      "id": "lamp",
+      "show": "Paul walks through London in the evening this week. He looks after old gas lamps.",
+      "a": "A few people still do this old job.",
+      "no": {
+       "The story must be 150 years old.": "nothing-ever-goes",
+       "London is waiting for electric light.": "not-in-the-story"
+      }
+     },
+     {
+      "id": "comp",
+      "show": "In 1950 a sign says: “We are looking for computers. Must be good at math.”",
+      "a": "people who did sums all day",
+      "no": {
+       "machines with a screen": "always-been-there",
+       "people who repair laptops": "always-been-there"
+      }
+     },
+     {
+      "id": "farmgirl",
+      "show": "In 1850 most people in the United States lived in the country. On many family farms boys and girls worked in the fields in summer. In winter they went to school, if there was one.",
+      "a": "School had to fit around the farm work.",
+      "no": {
+       "Families did not care about learning.": "they-wanted-it-so",
+       "School was open only in summer.": "not-in-the-story"
+      }
+     },
+     {
+      "id": "green",
+      "show": "Marlon Green had flown planes for the Air Force. An airline did not hire him, because he was Black. He went to court. In 1963 the Supreme Court said that he was right.",
+      "a": "The airline was unfair to him.",
+      "no": {
+       "He had to learn to fly better first.": "they-wanted-it-so",
+       "He was not really looking for work.": "they-wanted-it-so"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask-a-worker",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "q": [
+      "which tool do you use most, and what did people use before?",
+      "what did you have to learn first?",
+      "what has changed since you began?",
+      "what would people miss if you stopped for a week?"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "find a grown-up you both know who likes to talk about their work, paid or not: at home, on a farm, in a shop; you are there | by phone is fine | today’s question: {q}",
+   "ask": "child writes two more questions before | asks, listens, writes down three things | then ask: what in this job was the same 100 years ago? what could nobody have done then? | say thank you | tell a third person about it",
+   "watch": [
+    {
+     "see": "asks a new question about an answer",
+     "means": "really listens",
+     "next": "say: that is what good reporters do"
+    },
+    {
+     "see": "asks what the person earns",
+     "means": "plain curiosity",
+     "next": "say: many people keep that private; ask what they like about the work"
+    },
+    {
+     "see": "the person has lost a job, or is sad about it",
+     "means": "happens to many",
+     "next": "say thank you, change the subject; it is no shame"
+    },
+    {
+     "see": "thinks the job is boring",
+     "means": "cannot see it from outside",
+     "next": "ask: what goes wrong if you make a mistake?"
+    }
+   ],
+   "safety": "only people you know, with you there | the person may skip any question"
+  },
+  {
+   "id": "hand-or-tool",
+   "can": "hand",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mat": "a book, paper, a pencil, a phone or tablet that is yours",
+      "job": "copy five lines out of a book",
+      "one": "by hand with the pencil",
+      "two": "with a photo that you take together",
+      "safe": "the picture stays on your device"
+     },
+     {
+      "mat": "two plastic bowls, water, a measuring cup, a big spoon",
+      "job": "move two cups of water from one bowl to another",
+      "one": "with a spoon",
+      "two": "with a cup",
+      "safe": "plastic, no glass; stay with the water, empty it at once after, wipe the floor"
+     },
+     {
+      "mat": "two sheets of paper, blunt scissors, a ruler",
+      "job": "make ten paper strips, all the same width",
+      "one": "by tearing along folds",
+      "two": "with scissors and a ruler",
+      "safe": "blunt scissors, sitting down"
+     }
+    ]
+   },
+   "materials": "{mat} | a clock",
+   "setup": "the job: {job}",
+   "ask": "do it twice: {one}, then {two} | take the time for both | look at both results | ask: which was faster? which looks better? which was more fun? | what does the tool need that hands do not? (power, money, somebody to repair it) | if you had this job 100 years ago, and somebody bought the tool: what would you feel? what could you do next?",
+   "watch": [
+    {
+     "see": "sees something good in both",
+     "means": "weighs it up",
+     "next": "ask: when would you still do it by hand?"
+    },
+    {
+     "see": "the hand way wins",
+     "means": "it does with small jobs",
+     "next": "ask: and with a thousand of them?"
+    },
+    {
+     "see": "says that the tool takes the work away",
+     "means": "has thought of the worker",
+     "next": "ask: who has to make the tool?"
+    },
+    {
+     "see": "is cross about being slow",
+     "means": "nobody is fast at first",
+     "next": "say: people learned this for years"
+    }
+   ],
+   "safety": "{safe}"
+  },
+  {
+   "id": "a-job-nobody-has-yet",
+   "can": "next",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "need": [
+      "many people live to be 90 and want to stay at home",
+      "a city gets very hot in summer",
+      "people throw away things that could be mended",
+      "children in one class speak six languages"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "start from a need, not from a machine: {need}",
+   "ask": "child thinks up a job that helps with it: what is it called? what does this person do on a Tuesday? what must they know? which tools? | who may lose work because of it, and what could be done for them? | draw a sign: we are looking for ... | ask: which job of today is nearest to it? how could we find out whether it exists already?",
+   "watch": [
+    {
+     "see": "thinks of those who lose out",
+     "means": "has learned from the past",
+     "next": "ask: what would be fair to them?"
+    },
+    {
+     "see": "invents a machine that does everything",
+     "means": "quick way out",
+     "next": "ask: who looks after the machine? who decides?"
+    },
+    {
+     "see": "names a job that exists",
+     "means": "it is a real need then",
+     "next": "fine: look up what these people do"
+    },
+    {
+     "see": "has no idea",
+     "means": "big question",
+     "next": "ask: what would you want help with if you had this need?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what the family earns, who has a job": "private; and losing a job hurts",
+  "which job is best": "none is",
+  "accidents at work in detail": "frightening"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Lamplighter",
+  "https://en.wikipedia.org/wiki/Computer_(occupation)",
+  "https://en.wikipedia.org/wiki/Switchboard_operator",
+  "https://en.wikipedia.org/wiki/Knocker-up",
+  "https://en.wikipedia.org/wiki/Lewis_Hine",
+  "https://en.wikipedia.org/wiki/Fair_Labor_Standards_Act_of_1938",
+  "https://www.ilo.org/publications/major-publications/child-labour-global-estimates-2024-trends-and-road-forward",
+  "https://en.wikipedia.org/wiki/Emily_Howell_Warner",
+  "https://en.wikipedia.org/wiki/Airline",
+  "https://home.nps.gov/natr/learn/historyculture/the-culture-of-slavery-on-the-old-trace.htm",
+  "https://en.wikipedia.org/wiki/Child_labor_laws_in_the_United_States",
+  "https://en.wikipedia.org/wiki/Marlon_Green",
+  "https://en.wikipedia.org/wiki/World_Wide_Web",
+  "https://en.wikipedia.org/wiki/History_of_video_games"
+ ],
+ "lines": {
+  "fate": "what became of this job?",
+  "fate.r1": "electric street lamps switch themselves on; a few lamplighters still work, in London for example",
+  "fate.r2": "refrigerators make their own cold",
+  "fate.r3": "alarm clocks got cheap; the people who did it were called knocker-ups",
+  "fate.r4": "telephones and later messages on a screen took over",
+  "fate.r5": "machines connect the calls now; they were called switchboard operators",
+  "fate.r6": "this was once a real job; machines called computers took it over",
+  "fate.r7": "cars and trucks took the place of most wagons; a few wheelwrights are left",
+  "fate.r8": "bakers have worked for thousands of years; now they have mixers and electric ovens",
+  "fate.r9": "farming is one of the oldest jobs; now there are tractors",
+  "fate.r10": "people have fished for many thousands of years; now they use engines and radar",
+  "fate.r11": "carpenters are among the oldest trades; the saws have motors now",
+  "fate.r12": "midwives have done this in all times",
+  "fate.r13": "there were schools for writing 4,000 years ago",
+  "fate.r14": "barbers worked in ancient Egypt and still do",
+  "fate.r15": "phones with apps are about 20 years old",
+  "fate.r16": "the first person flew into space in 1961",
+  "fate.r17": "the first ones were sold in the 1970s",
+  "fate.r18": "small camera drones came after 2000",
+  "fate.r19": "the World Wide Web began about 1990",
+  "fate.r20": "robots came to car factories in 1961",
+  "fate.r21": "solar cells like these were invented in 1954",
+  "work.mill": "what helped to change it?",
+  "work.mill.why": "it took thirty years of work by many people, children among them; the law left out farm work, and children still work on farms in the United States",
+  "work.today": "what is right?",
+  "work.today.why": "there are fewer than in the year 2000, but still very many; laws, schools and fair pay for parents help",
+  "work.smith": "what was wrong here?",
+  "work.smith.why": "skill did not make him free; the wrong was slavery",
+  "work.pilot": "what had kept her out?",
+  "work.pilot.why": "she was good enough to teach pilots; the airlines hired only men, and that was unfair",
+  "work.home": "what is wrong with that?",
+  "work.home.why": "without her work nobody in the house would have been fed",
+  "work.loom": "what is a fair way to put it?",
+  "work.loom.why": "cheap cloth helped many; Mr. Finch lost his living",
+  "work.chores": "what is the biggest difference?",
+  "work.chores.why": "small chores leave time and are safe; a day in a mine is neither",
+  "work.lamp": "what is right?",
+  "work.lamp.why": "about 1,500 gas lamps still burn in central London, and people like them",
+  "work.comp": "who was wanted?",
+  "work.comp.why": "computer first meant a person; many were women, and some worked out flights for what later became NASA",
+  "work.farmgirl": "what does this show?",
+  "work.farmgirl.why": "the family needed the harvest to live; enslaved children had to work all year, and in several states it was against the law to teach them to read",
+  "work.green": "what had kept him out?",
+  "work.green.why": "his flying was not the problem; he began to fly for that airline in 1965, and other Black pilots followed"
+ }
+}

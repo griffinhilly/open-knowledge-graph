@@ -1,0 +1,11 @@
+{
+ "id": "feeling-jealous",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Being happy for someone else's good thing\", \"Wanting what someone has, or fearing to lose someone\", \"Being tired after a long day\", \"A sign that you are not a good friend\"]",
+   "new": "  options: [\"Being very happy for someone else's good thing\", \"Wanting what someone has, or fearing to lose someone\", \"Being tired after a long day\", \"A sign that you are not a good friend\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

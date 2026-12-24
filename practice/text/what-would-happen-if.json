@@ -1,0 +1,161 @@
+{
+ "title": "What would happen if?",
+ "intro": "Your child is learning to change one thing in their mind, keep the rest, and follow it step by step with a \"because\". Some what-ifs are for the mind only, since trying them could hurt.",
+ "errors": {
+  "changes-more-than-one-thing": {
+   "means": "Your child may be letting the story run on.",
+   "next": "Ask, \"Did we change that too? We changed only one thing.\""
+  },
+  "forgets-the-rest-stays": {
+   "means": "Your child may be looking only at what was changed.",
+   "next": "Ask, \"What else was there that still does its work?\""
+  },
+  "jumps-with-no-because": {
+   "means": "Your child may like the idea.",
+   "next": "Ask, \"How does the one lead to the other?\""
+  },
+  "stops-at-the-first-idea": {
+   "means": "Your child may not be following it further.",
+   "next": "Ask, \"And who would notice it next?\""
+  },
+  "would-try-something-dangerous": {
+   "means": "Your child may be curious, and not see the danger.",
+   "next": "Say plainly, \"This one we only think about. Ask a grown-up what would happen.\""
+  },
+  "will-not-try-a-safe-one": {
+   "means": "Your child may be careful, or not see how to try it.",
+   "next": "Ask, \"What would we need to find out in five minutes?\""
+  }
+ },
+ "tasks": {
+  "what-follows-and-what-stays": {
+   "title": "What stays the same?",
+   "about": "This checks whether your child can find what follows from one change, and what stays."
+  },
+  "try-it-or-think-it": {
+   "title": "Try it or think it?",
+   "about": "This checks whether your child can tell what may be tried from what is only for thinking through."
+  },
+  "three-links-and-a-because": {
+   "title": "Three links, each with because",
+   "materials": "You need paper and a pencil.",
+   "setup": "Say, \"What would happen if {x}? Everything else stays as it is.\"",
+   "say": "Take turns with one link each: \"Then..., because...\" Go on for at least three links and write them down. The other one may ask, \"Does that really follow?\" Then go back to the start and find a second chain. One chain: {e}.",
+   "watch": [
+    {
+     "see": "Gives each link a because.",
+     "means": "Your child may be following step by step.",
+     "next": "Ask, \"Which link is the weakest? What else could happen there?\""
+    },
+    {
+     "see": "Makes a list of ideas, all from the start.",
+     "means": "There are many first steps, and no chain yet.",
+     "next": "Point to one of them and ask, \"And what would come of that?\""
+    },
+    {
+     "see": "Brings in a second magic change.",
+     "means": "The story runs away. That is fun, and another game.",
+     "next": "Say, \"We have changed only one thing. What follows from just that?\""
+    },
+    {
+     "see": "Ends up at something frightening.",
+     "means": "This can happen with what-if.",
+     "next": "Say that it is made up. Look for a chain that goes well."
+    }
+   ]
+  },
+  "change-one-thing-and-look": {
+   "title": "Change one thing and look",
+   "materials": "You need {m}.",
+   "setup": "Say what you will change: {x}. Say what stays: {k}.",
+   "say": "Before you start, each says, \"I think..., because...\" Do it, three times if it is over quickly. Look at {l}. What usually happens: {w}. Ask, \"Did it come as you thought? What would you change next, and only that?\"",
+   "watch": [
+    {
+     "see": "Changes one thing and keeps the rest.",
+     "means": "Your child may see what makes a test fair.",
+     "next": "Ask, \"How would you find out whether it was chance?\""
+    },
+    {
+     "see": "Changes several things at once.",
+     "means": "It is more fun, and one cannot tell what did it.",
+     "next": "Ask, \"Which of them made the difference? How could we know?\""
+    },
+    {
+     "see": "Bends the guess afterward.",
+     "means": "Nobody likes to be wrong.",
+     "next": "Write the guess down before you start. A wrong one teaches as much."
+    },
+    {
+     "see": "Gets another result than the card says.",
+     "means": "Real things do that.",
+     "next": "Look for what was different this time."
+    }
+   ],
+   "safety": "Stand on the floor, not on a chair. Throw away from faces. Ice cubes and small toys are a choking risk for a child under 3 or one who mouths things. Hold ice only for a short time. Use lukewarm water, never hot, and wipe up what is spilled."
+  },
+  "what-if-for-a-real-choice": {
+   "title": "What if, for real",
+   "materials": "You need paper with three headings: good, not so good, not sure.",
+   "setup": "Choose something that you could really do. Ask, \"What if {x}?\"",
+   "say": "Think it through together. Ask, \"What would happen first? And then? Who would like it, who would not? What could go wrong, and what would we do then?\" Write each idea under a heading. If you both like it, try it once. A few days later look at the paper and ask, \"What came as you thought?\"",
+   "watch": [
+    {
+     "see": "Thinks of somebody else who would be touched by it.",
+     "means": "Your child may see beyond their own part.",
+     "next": "Ask, \"How could we find out what they think?\""
+    },
+    {
+     "see": "Sees only the good side, or only the bad one.",
+     "means": "Your child may have decided already.",
+     "next": "Ask, \"What would somebody say who wants the opposite?\""
+    },
+    {
+     "see": "Finds that it came out otherwise.",
+     "means": "Plans do that.",
+     "next": "Ask, \"What did we not think of?\""
+    },
+    {
+     "see": "Asks what if about something that worries them.",
+     "means": "Your child may have carried it around for some time.",
+     "next": "Listen first. Then ask, \"What do we know? What could we do? Who could help?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "whatif.floor": "What if only Ben had taken off his shoes? Tap one. Then tap the check mark.",
+  "whatif.floor.why": "Ana's shoes were muddy as well.",
+  "whatif.bucket": "What if you closed one hole? Tap one. Then tap the check mark.",
+  "whatif.bucket.why": "The other hole is still there. Less water runs out at a time.",
+  "whatif.alarm": "What if the clock had stopped last night? Tap one. Then tap the check mark.",
+  "whatif.alarm.why": "The dog does its part with or without the clock.",
+  "whatif.wheels": "Which of these would work as before? Tap one. Then tap the check mark.",
+  "whatif.wheels.why": "Arms, oars and water are still there. The other two roll on wheels.",
+  "whatif.light": "What if you moved the cup closer to the lamp? Tap one. Then tap the check mark.",
+  "whatif.light.why": "Close to the lamp, the cup blocks more of the light.",
+  "whatif.seven": "What if a week had 8 days, and the new one had school? Tap one. Then tap the check mark.",
+  "whatif.seven.why": "Only one day is new, and it is a school day.",
+  "whatif.salt": "What if he had put it in once? Tap one. Then tap the check mark.",
+  "whatif.salt.why": "One of the two times is taken away. The other stays.",
+  "whatif.key": "What if Kim lost her key? Tap one. Then tap the check mark.",
+  "whatif.key.why": "The other key still fits.",
+  "whatif.paper": "What if there were no paper there for a week, and all else stayed? Tap one. Then tap the check mark.",
+  "whatif.paper.why": "They still know how and still have pens. Only the paper is missing.",
+  "whatif.domino": "What if you took out number 5 before the push? Tap one. Then tap the check mark.",
+  "whatif.domino.why": "Number 4 falls, but it cannot reach number 6, so everything after the gap stays up.",
+  "trysafe": "What would happen if? Can you try this one, or is it only for thinking? Tap one. Then tap the check mark.",
+  "trysafe.try": "Nobody gets hurt, and it can be done today with things at home.",
+  "trysafe.think": "It could hurt somebody.",
+  "trysafe.mix": "Some cleaners make poison gas together. Grown-ups never mix them either. If it happened: everyone out to fresh air at once, and tell a grown-up, who calls Poison Help, 1-800-222-1222, or 911 if breathing is hard.",
+  "trysafe.sun": "It can burn the eye for good, and that does not hurt at first.",
+  "trysafe.berry": "Some berries are poisonous. Ate one already? Tell a grown-up at once, who calls Poison Help, 1-800-222-1222. Call 911 if the person collapses, has a seizure, has trouble breathing or cannot be woken.",
+  "trysafe.power": "The electricity can kill.",
+  "trysafe.ice": "Nobody can tell from above whether it holds. One can break in and drown.",
+  "trysafe.breath": "One can pass out with no warning and drown.",
+  "trysafe.jump": "A fall from high up can break bones or hurt the head. Tell a grown-up at once if somebody fell.",
+  "trysafe.pill": "Medicine for somebody else can poison you. Took one already? Tell a grown-up at once, who calls Poison Help, 1-800-222-1222. Call 911 if the person collapses, has a seizure, has trouble breathing or cannot be woken.",
+  "trysafe.fire": "A small flame can become a house fire within minutes.",
+  "trysafe.magnet": "It can tear a hole in the gut. Swallowed, or maybe swallowed, even just one: tell a grown-up at once. Go to the emergency room now, do not wait. Trouble breathing: 911.",
+  "trysafe.animal": "Wild animals bite, and a bite can make you very ill. Bitten or scratched? Tell a grown-up at once. The bite is washed with soap and running water for 15 minutes, and a doctor is called straight away."
+ }
+}

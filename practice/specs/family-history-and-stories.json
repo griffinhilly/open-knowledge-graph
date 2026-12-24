@@ -1,0 +1,519 @@
+{
+ "topic": "family-history-and-stories",
+ "understand": {
+  "what": "family history = what is known and told about the people who belong together before you and with you",
+  "who": "each person decides who belongs: birth family, adoptive family, foster family, stepfamily, friends who are like family; more than one can count",
+  "gaps": "many families do not know parts of it: through adoption, loss, war, slavery, flight, or because nobody asked in time; a gap is a true answer",
+  "sources": "stories, letters, photos, recipes, tools and papers; each tells a part, and told stories change; compare them",
+  "ordinary": "ordinary people and days are history too",
+  "private": "nobody has to tell own family stories; made-up families do just as well for practice"
+ },
+ "can": {
+  "own": {
+   "claim": "recognize",
+   "does": "tells what a person could remember from what she must have heard"
+  },
+  "read": {
+   "claim": "explain",
+   "does": "sees what a photo, a paper or a story allows, and what not"
+  },
+  "change": {
+   "claim": "explain",
+   "does": "finds out how a story changes when it is passed on"
+  },
+  "thing": {
+   "claim": "produce",
+   "does": "lets a thing in the house tell its story"
+  },
+  "picture": {
+   "claim": "produce",
+   "does": "makes a picture of a family, real or made up, in any shape"
+  }
+ },
+ "errors": {
+  "before-her-time": {
+   "looks": "takes something from before a person’s birth for her own memory",
+   "suggests": "long ago feels like one time",
+   "next": "ask: how old was she then?"
+  },
+  "own-story-not-seen": {
+   "looks": "thinks that people remember only what they were told",
+   "suggests": "perhaps mixes the two",
+   "next": "ask: was she there, and how old was she?"
+  },
+  "says-more-than-it-shows": {
+   "looks": "reads more out of a source than is in it",
+   "suggests": "the mind fills the gaps",
+   "next": "ask: where exactly do you see it?"
+  },
+  "one-must-be-lying": {
+   "looks": "takes two versions for a lie",
+   "suggests": "wants one true story",
+   "next": "ask: how could both have come about?"
+  },
+  "only-famous-counts": {
+   "looks": "thinks only great people and events are history",
+   "suggests": "books often tell of those",
+   "next": "ask: who baked the bread that day?"
+  },
+  "one-way-to-belong": {
+   "looks": "counts only one kind of tie, such as birth",
+   "suggests": "may know one kind best",
+   "next": "ask: who looks after whom here? whom does the person name?"
+  },
+  "gap-means-nothing": {
+   "looks": "thinks that not knowing means there is no history",
+   "suggests": "empty boxes look like a mistake",
+   "next": "ask: what do we know about today?"
+  },
+  "only-the-old-is-real": {
+   "looks": "takes a changed thing for a false one",
+   "suggests": "the oldest sounds like the right one",
+   "next": "ask: what has stayed the same in it?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer the clue does not fit",
+   "suggests": "may be new, or a guess",
+   "next": "read the clue again and say in own words what it tells"
+  }
+ },
+ "tasks": [
+  {
+   "id": "was-she-there",
+   "can": "own",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "rosa",
+    "groups": {
+     "o": "she can remember it herself",
+     "h": "she was told about it"
+    },
+    "items": [
+     {
+      "t": "the big snow of 1958",
+      "g": "o",
+      "e": {
+       "h": "own-story-not-seen"
+      }
+     },
+     {
+      "t": "her first day at work in 1968",
+      "g": "o",
+      "e": {
+       "h": "own-story-not-seen"
+      }
+     },
+     {
+      "t": "the teacher she had in 1959",
+      "g": "o",
+      "e": {
+       "h": "own-story-not-seen"
+      }
+     },
+     {
+      "t": "the birth of her little brother in 1957",
+      "g": "o",
+      "e": {
+       "h": "own-story-not-seen"
+      }
+     },
+     {
+      "t": "the smell of her grandmother’s kitchen in 1960",
+      "g": "o",
+      "e": {
+       "h": "own-story-not-seen"
+      }
+     },
+     {
+      "t": "the first men on the Moon, seen on television in 1969",
+      "g": "o",
+      "e": {
+       "h": "own-story-not-seen"
+      }
+     },
+     {
+      "t": "what the shop sold when she was ten",
+      "g": "o",
+      "e": {
+       "h": "own-story-not-seen"
+      }
+     },
+     {
+      "t": "the song the neighbors sang in 1965",
+      "g": "o",
+      "e": {
+       "h": "own-story-not-seen"
+      }
+     },
+     {
+      "t": "the flood that filled their cellar in 1961",
+      "g": "o",
+      "e": {
+       "h": "own-story-not-seen"
+      }
+     },
+     {
+      "t": "her move to the city in 1970",
+      "g": "o",
+      "e": {
+       "h": "own-story-not-seen"
+      }
+     },
+     {
+      "t": "the storm of 1938",
+      "g": "h",
+      "e": {
+       "o": "before-her-time"
+      }
+     },
+     {
+      "t": "how her parents met",
+      "g": "h",
+      "e": {
+       "o": "before-her-time"
+      }
+     },
+     {
+      "t": "the day she herself was born",
+      "g": "h",
+      "e": {
+       "o": "before-her-time"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "how the village looked in 1930",
+      "g": "h",
+      "e": {
+       "o": "before-her-time"
+      }
+     },
+     {
+      "t": "why the family came to town in 1922",
+      "g": "h",
+      "e": {
+       "o": "before-her-time"
+      }
+     },
+     {
+      "t": "her mother’s first day at school",
+      "g": "h",
+      "e": {
+       "o": "before-her-time"
+      }
+     },
+     {
+      "t": "the price of bread in 1945",
+      "g": "h",
+      "e": {
+       "o": "before-her-time"
+      }
+     },
+     {
+      "t": "the first word she said as a baby",
+      "g": "h",
+      "e": {
+       "o": "before-her-time"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "her grandmother’s wedding",
+      "g": "h",
+      "e": {
+       "o": "before-her-time"
+      }
+     },
+     {
+      "t": "her father’s first job in 1935",
+      "g": "h",
+      "e": {
+       "o": "before-her-time"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-it-tell",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "fam",
+    "items": [
+     {
+      "id": "photo",
+      "show": "On the back of an old photo it says: “Rosa, 1968, first day at the bakery.”",
+      "a": "in which year Rosa began at the bakery",
+      "no": {
+       "how long Rosa stayed there": "says-more-than-it-shows",
+       "that Rosa loved baking": "says-more-than-it-shows"
+      }
+     },
+     {
+      "id": "trip",
+      "show": "Uncle Tom says that the crossing by ship took a week. Aunt Bea says two weeks. An old ticket shows nine days.",
+      "a": "Stories change; a paper can help.",
+      "no": {
+       "One of the two must be lying.": "one-must-be-lying",
+       "Told stories are worth nothing.": "one-must-be-lying"
+      }
+     },
+     {
+      "id": "recipe",
+      "show": "The oldest recipe card for the soup says lard. The next one says oil. Now Lin adds chili.",
+      "a": "The recipe goes on and changes.",
+      "no": {
+       "Only the oldest soup is the real one.": "only-the-old-is-real",
+       "It is not the family’s soup any more.": "only-the-old-is-real"
+      }
+     },
+     {
+      "id": "ines",
+      "show": "Ines was adopted. She likes the stories of her adoptive grandfather. She also keeps a letter from the mother who gave birth to her.",
+      "a": "the stories she herself counts as hers",
+      "no": {
+       "only the ones from birth relatives": "one-way-to-belong",
+       "the ones from the home she lives in, no others": "one-way-to-belong"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "Paul knows nothing about his grandfather. Nobody can tell him.",
+      "a": "This part of the story is not known.",
+      "no": {
+       "He has no family history.": "gap-means-nothing",
+       "He should think up a name for him.": "says-more-than-it-shows"
+      }
+     },
+     {
+      "id": "bikes",
+      "show": "Grandma Wen mended bicycles for forty years. No book tells about her.",
+      "a": "yes, everyday work is part of it",
+      "no": {
+       "no, only famous people make history": "only-famous-counts",
+       "yes, but only once it is in a book": "only-famous-counts"
+      }
+     },
+     {
+      "id": "lee",
+      "show": "Mr. Lee is no relative. For twenty years he ate with the family on Sundays and taught them all to sing.",
+      "a": "yes, if they want him there",
+      "no": {
+       "no, he is not related by birth": "one-way-to-belong",
+       "yes, but only if he marries into it": "one-way-to-belong"
+      }
+     },
+     {
+      "id": "cousins",
+      "show": "Ann is six, Bo is nine, Cy is fourteen. They are cousins.",
+      "a": "one",
+      "no": {
+       "three": "does-not-know-it-yet",
+       "none": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "letter",
+      "show": "There is an old letter in a language that nobody at home reads any more.",
+      "a": "find somebody who can read it",
+      "no": {
+       "guess from the handwriting": "says-more-than-it-shows",
+       "throw it away, it says nothing": "gap-means-nothing"
+      }
+     },
+     {
+      "id": "king",
+      "show": "In the family they say that Great-Grandpa once met a king. No paper and no photo tells of it.",
+      "a": "no, but it may have happened",
+      "no": {
+       "yes, families never make things up": "says-more-than-it-shows",
+       "no, it must be a lie": "one-must-be-lying"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-story-three-mouths",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "story": [
+      "how you once took the wrong bus",
+      "what went wrong with a cake",
+      "what an animal did in the street",
+      "how you looked for something that was in your pocket"
+     ]
+    }
+   },
+   "materials": "three people, or two people and a phone that records",
+   "setup": "tell a small thing that happened, one minute, with details: {story} | an adult writes down five details first, out of sight",
+   "ask": "child listens once, then tells it to a third person who did not hear it | the third one tells it back | now look at the five details: which are still there? which have changed? what is new? | ask: did anybody lie? | ask: and how may a story change in fifty years? how could one keep it?",
+   "watch": [
+    {
+     "see": "finds changes and does not blame anybody",
+     "means": "sees how telling works",
+     "next": "ask: which kind of detail got lost first: names, numbers or feelings?"
+    },
+    {
+     "see": "is upset about own mistakes",
+     "means": "feels like a test",
+     "next": "say: that is the point; it happens to all of us"
+    },
+    {
+     "see": "keeps all five",
+     "means": "good listener, or the story was short",
+     "next": "use a longer one"
+    }
+   ],
+   "safety": "a small, light story, nothing private about anybody"
+  },
+  {
+   "id": "a-thing-that-tells",
+   "can": "thing",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "the oldest thing in the kitchen",
+      "something that was mended",
+      "something somebody gave you",
+      "something that is older than you"
+     ]
+    }
+   },
+   "materials": "{thing} | paper and pencil",
+   "setup": "put it on the table",
+   "ask": "look first: what can you see on it: wear, mending, marks, writing? | ask: who made it? who used it, and for what? how did it get here? | write three columns: we see it, we were told, we guess | ask somebody who may know more | if nobody knows, make up a story for it and write above it: made up",
+   "watch": [
+    {
+     "see": "keeps seeing and guessing apart",
+     "means": "thinks like a historian",
+     "next": "ask: how could we make a guess more certain?"
+    },
+    {
+     "see": "goes straight to a story",
+     "means": "good fun",
+     "next": "ask: which part of it can you see on the thing?"
+    },
+    {
+     "see": "says: it is only an old pan",
+     "means": "ordinary things seem to have no story",
+     "next": "ask: what would be missing in this home without it?"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "an adult checks for sharp edges and small parts"
+  },
+  {
+   "id": "a-picture-of-who-belongs",
+   "can": "picture",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "shape": [
+      "a tree with roots and branches",
+      "a small wood with several trees",
+      "a street with houses side by side",
+      "rings, with you or somebody else in the middle"
+     ]
+    }
+   },
+   "materials": "paper, pencils, and if you like scissors and paste",
+   "setup": "say: make a picture of a family: yours, a part of yours, one from a book, or one you think up; you need not tell me which | shape: {shape}",
+   "ask": "child puts in whom child wants, in any order, with words if child likes | places may stay empty; new ones can be added; one person can be in two pictures | you make one too | if child wants to tell, listen | ask nothing about who is missing | nobody marks it",
+   "watch": [
+    {
+     "see": "makes up a family, or takes one from a book",
+     "means": "as good as any other",
+     "next": "ask for one story about them, if child likes"
+    },
+    {
+     "see": "puts in a foster parent, a friend, a pet or somebody who has died",
+     "means": "they belong for child",
+     "next": "say: I see they have a place here"
+    },
+    {
+     "see": "leaves somebody out, or an empty place",
+     "means": "can mean nothing at all, or something child does not want to say",
+     "next": "do not ask; say: I am here if you want to tell me about it"
+    },
+    {
+     "see": "is sad, or does not want to",
+     "means": "it may be close to home",
+     "next": "stop; do something nice together; nobody has to make one"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "the picture is shown to others only if child wants | scissors blunt, sitting down"
+  }
+ ],
+ "left_out": {
+  "your own family tree, all boxes filled": "many children cannot or do not want to; the last card lets them choose",
+  "ask an older person about their childhood": "long-ago-vs-today has it",
+  "proud of your family": "not every child is, and nobody has to be"
+ },
+ "sources": [
+  "https://www.pbs.org/parents/thrive/navigating-family-heritage-assignments-with-adopted-children",
+  "https://www.umass.edu/ruddchair/resource-documents-adoption-specific (summary only)"
+ ],
+ "lines": {
+  "rosa": "Rosa, a made-up person, was born in 1950: what can she tell from her own memory?",
+  "rosa.o": "she was old enough then, and it was part of her life",
+  "rosa.h": "she was not born yet, or she was a baby; she knows it from others, from photos or papers",
+  "rosa.r1": "she was there, but nobody remembers being born",
+  "rosa.r2": "she said it, but hardly anybody remembers being that small",
+  "fam.photo": "what does it tell?",
+  "fam.photo.why": "the words give a name, a year and a day; the rest you would have to ask",
+  "fam.trip": "what is fair to say?",
+  "fam.trip.why": "both told it as they remembered; the ticket helps with the number, the stories with what it was like",
+  "fam.recipe": "what does this show?",
+  "fam.recipe.why": "things that are handed on change a little with each person",
+  "fam.ines": "which belong to her history?",
+  "fam.ines.why": "a person can belong to more than one family, and she decides what she tells",
+  "fam.gap": "what can he write?",
+  "fam.gap.why": "many families have such gaps; an honest gap is better than a made-up name",
+  "fam.bikes": "is that history?",
+  "fam.bikes.why": "without such stories we would not know how most people lived",
+  "fam.lee": "can he be in their family story?",
+  "fam.lee.why": "families say for themselves who belongs",
+  "fam.cousins": "how many generations is that?",
+  "fam.cousins.why": "cousins stand on the same step; their parents are one step up, their grandparents two",
+  "fam.letter": "what is a good next step?",
+  "fam.letter.why": "libraries, teachers and clubs can help",
+  "fam.king": "is it certain?",
+  "fam.king.why": "a story alone may be true or may have grown; write down who told it, and look for a second source"
+ }
+}

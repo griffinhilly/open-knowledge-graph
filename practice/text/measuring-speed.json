@@ -1,0 +1,189 @@
+{
+ "title": "Measuring speed",
+ "intro": "Your child is learning to measure a distance and a time, and to divide the distance by the time. A thumb on a timer is always a little late, so measuring again helps.",
+ "errors": {
+  "repeats-a-number": {
+   "means": "Your child typed one of the numbers from the question and may not have worked anything out yet.",
+   "next": "Ask, \"Is that for one, or for all of them?\""
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may have multiplied where sharing was needed, since times is well practiced.",
+   "next": "Ask, \"Should one hour have more miles than all of them together?\""
+  },
+  "adds-or-takes-instead": {
+   "means": "Your child may be seeing two numbers and no story, and taking one from the other.",
+   "next": "Draw a box for each hour and share the miles out."
+  },
+  "one-off": {
+   "means": "This may be a small slip in the times table, one too many or one too few.",
+   "next": "Check: your answer times the second number."
+  },
+  "divides-the-wrong-way": {
+   "means": "Your child may have divided the time by the distance, or multiplied. The order is easy to mix up.",
+   "next": "Say the unit aloud: meters for each second."
+  },
+  "trusts-one-number": {
+   "means": "Your child may take a single result as the truth, since the display shows many digits.",
+   "next": "Measure the same roll three times."
+  },
+  "more-digits-more-true": {
+   "means": "Your child may think a finer timer mends a late thumb, because digits look exact.",
+   "next": "Ask, \"Who presses the button?\""
+  },
+  "average-mends-all": {
+   "means": "Your child may think repeating cures every mistake. It does help against chance.",
+   "next": "Ask, \"Is the mistake the same each time?\""
+  },
+  "average-is-each-moment": {
+   "means": "Your child may take the average for the speed at every moment, as one number is given for the whole run.",
+   "next": "Ask, \"Was it as fast at the top as at the bottom?\""
+  },
+  "forgets-the-start-mark": {
+   "means": "Your child may have read only the end of the tape, since a tape usually starts at 0.",
+   "next": "Ask, \"Where did it start?\""
+  },
+  "compares-bare-numbers": {
+   "means": "Your child may be comparing numbers with different units, because the numbers stand out.",
+   "next": "Write both for one minute and in one unit."
+  },
+  "one-must-be-wrong": {
+   "means": "Your child may think a small difference is somebody's fault, as school sums have one answer.",
+   "next": "Time one roll together with two timers."
+  }
+ },
+ "lines": {
+  "meas.short": "What helps most? Tap one. Then tap the check mark.",
+  "meas.short.why": "Your thumb is late by about a fifth of a second. That is much in half a second and little in five.",
+  "meas.odd": "What do you do? Tap one. Then tap the check mark.",
+  "meas.odd.why": "A result far away from the others usually has a reason, such as a late button or a bump.",
+  "meas.avg": "What is a good value for the cat's speed? Tap one. Then tap the check mark.",
+  "meas.avg.why": "The average time is 10 seconds, and 20 ÷ 10 = 2.",
+  "meas.late": "What about the speed Lea gets? Tap one. Then tap the check mark.",
+  "meas.late.why": "Her times are all too short. The same mistake every time does not go away in an average.",
+  "meas.ramp": "What does this number tell you? Tap one. Then tap the check mark.",
+  "meas.ramp.why": "At the top the car was slower, and at the bottom faster.",
+  "meas.units": "Which beetle is faster? Tap one. Then tap the check mark.",
+  "meas.units.why": "In the same unit it is 30 centimeters against 100.",
+  "meas.six": "What is the car's speed? Tap one. Then tap the check mark.",
+  "meas.six.why": "3 ÷ 6 is a half. In one second the car gets less than a meter.",
+  "meas.tape": "What is the ball's speed? Tap one. Then tap the check mark.",
+  "meas.tape.why": "From 3 to 9 is 6 feet, and 6 ÷ 3 = 2.",
+  "meas.friends": "What do you think? Tap one. Then tap the check mark.",
+  "meas.friends.why": "Nobody presses at exactly the right moment.",
+  "meas.half": "How far is that in one minute? Tap one. Then tap the check mark.",
+  "meas.half.why": "A minute is twice as long, so at the same speed the way is twice as long.",
+  "meas.fair": "What makes the test fair? Tap one. Then tap the check mark.",
+  "meas.fair.why": "Then only the car can be the reason for a difference.",
+  "meas.eye": "What is missing? Tap one. Then tap the check mark.",
+  "meas.eye.why": "Eyes can tell which of two is faster. A number needs measuring."
+ },
+ "tasks": {
+  "how-far-in-one-hour": {
+   "title": "How far in an hour?",
+   "about": "This checks whether your child can find the distance for one hour."
+  },
+  "mend-the-measurement": {
+   "title": "Mend the measurement",
+   "about": "This checks whether your child can find what is wrong with a measurement, and mend it."
+  },
+  "short-run-long-run": {
+   "title": "Short run, long run",
+   "values": {
+    "would the times lie closer together, compared with the whole time, if the marks were farther apart?": "\"Would the times lie closer together, compared with the whole time, if the marks were farther apart?\"",
+    "what would happen to your speed if you measured the way wrongly by a hand?": "\"What would happen to your speed if you measured the way wrong by a hand?\"",
+    "is the ball as fast at the second mark as at the first?": "\"Is the ball as fast at the second mark as at the first?\"",
+    "try it with the second mark one big step away: the thumb is as late as before, but the run is longer": "Try it with the second mark one big step away. The thumb is as late as before, but the run is longer.",
+    "work it out with a wrong distance: the speed is off by the same share": "Work it out with a wrong distance. The speed is off by the same share.",
+    "time the first half and the second half by themselves; on a hard floor the difference may be too small for a thumb, on a carpet you see it: the ball slows, so your number is an average": "Time the first half and the second half by themselves. On a hard floor the difference may be too small for a thumb. On a carpet you see it: the ball slows, so your number is an average."
+   },
+   "materials": "A ball or toy car, a board or stiff book for a low ramp, a timer, a measuring tape, tape for marks and paper. A calculator is fine.",
+   "setup": "Put the ramp at one end of a bare floor. Make the first mark at the foot of the ramp and the second mark {far} farther on.",
+   "say": "Let it go from the same place each time. Start the timer at the first mark and stop it at the second. Do five goes and write each time down. Ask, \"How far apart are your slowest and your fastest time? What is a good value?\" Divide the distance by it and say both units. Ask before, {ask2} {why}",
+   "watch": [
+    {
+     "see": "Says a late thumb matters less in a long run.",
+     "means": "Your child sees where the error comes from.",
+     "next": "Ask, \"What would you do to time one blink?\""
+    },
+    {
+     "see": "Picks the time they like best.",
+     "means": "Your child wants a good result.",
+     "next": "Ask, \"Which number would somebody else get?\""
+    },
+    {
+     "see": "Starts the timer when letting go at the top.",
+     "means": "Then the ramp is in the time and not in the distance.",
+     "next": "Ask, \"Where does our distance begin?\""
+    },
+    {
+     "see": "It stops before the second mark.",
+     "means": "It is too slow for that length.",
+     "next": "Raise the ramp a little for all goes and begin again."
+    }
+   ],
+   "safety": "Pick the ball up after, so nobody slips. Small balls are a choking risk for a child under 3 or one who mouths things."
+  },
+  "catch-the-ruler": {
+   "title": "Catch the ruler",
+   "materials": "A light wooden yardstick or meter stick, or a strip of stiff cardboard 20 inches (50 centimeters) long with the inches marked. Paper.",
+   "setup": "Hold the ruler at the top end, hanging down, the 0 at the bottom. Your child holds {hand} open round the 0, not touching.",
+   "say": "Say, \"I let go without a word. Catch it.\" Read the number at the top of the thumb, do five goes and take the middle number. Look it up: 2 inches (5 centimeters) is 0.10 second, 4 inches (10) is 0.14, 6 inches (15) is 0.18, 8 inches (20) is 0.20, 12 inches (30) is 0.25, 16 inches (40) is 0.29 and 20 inches (50) is 0.32. Ask, \"So how late is your thumb on a timer?\" Ask before, \"Will it be quicker with {second}?\" Then try. Ask, \"A car passes two marks in half a second. Can you time that well?\"",
+   "watch": [
+    {
+     "see": "Links it to timing with a thumb.",
+     "means": "Your child knows where the jumps in the results come from.",
+     "next": "Ask, \"In a run of 10 seconds, does a fifth of a second still matter?\""
+    },
+    {
+     "see": "Catches it at 2 inches or less.",
+     "means": "Your child may have guessed the moment.",
+     "next": "Wait a different time before each drop."
+    },
+    {
+     "see": "The ruler falls through.",
+     "means": "That happens to most people now and then.",
+     "next": "Count it as a miss and go on."
+    },
+    {
+     "see": "Is unhappy with the number.",
+     "means": "It sounds like a grade to them.",
+     "next": "Say, \"Nobody is much quicker. Swap, and let me try.\""
+    }
+   ],
+   "safety": "Use a light ruler with no sharp edge, over a table or a clear floor, with feet out of the way.",
+   "values": {
+    "a sound as the signal: you say now when you let go": "a sound as the signal: I say now when I let go",
+    "eyes closed and a tap on the shoulder as the signal": "your eyes closed and a tap on the shoulder as the signal"
+   }
+  },
+  "the-speed-of-slow-things": {
+   "title": "Speed of slow things",
+   "materials": "A ruler or string, a timer and paper.",
+   "setup": "Find {thing}.",
+   "say": "Ask, \"How could we find its speed? What do we measure, and how?\" Your child makes the plan first. A plan that works: {plan}. Do it twice, and say the result with both units. Ask, \"How far would it get in an hour if it kept on like that?\" Then ask, \"What was the hardest part to measure?\"",
+   "watch": [
+    {
+     "see": "Has a plan for both the way and the time.",
+     "means": "Your child can measure what nobody showed.",
+     "next": "Ask, \"What makes your two results differ?\""
+    },
+    {
+     "see": "Has a time and no way, or the other way round.",
+     "means": "That is half of a speed.",
+     "next": "Ask, \"How fast is 5 seconds?\""
+    },
+    {
+     "see": "Gives a number without units.",
+     "means": "Grown-ups do this too.",
+     "next": "Ask, \"3 what, in what time?\""
+    },
+    {
+     "see": "The thing turns, stops or is gone.",
+     "means": "Real things do that.",
+     "next": "Ask, \"Do we count the stops?\" For the average speed, yes."
+    }
+   ],
+   "safety": "Look at small animals, and never touch or block them. Wash hands after being outside. No climbing for the clock or on a windowsill. For shadows, look at the ground, never at the sun."
+  }
+ }
+}

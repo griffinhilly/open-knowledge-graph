@@ -1,0 +1,11 @@
+{
+ "id": "area-of-irregular-shapes-3rd",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"12 square units — add the 9 whole squares plus about 3 wholes from pairing the 6 half-squares\"",
+   "new": "    - \"12 square units — 9 whole squares, plus 3 more from pairing the halves\"",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

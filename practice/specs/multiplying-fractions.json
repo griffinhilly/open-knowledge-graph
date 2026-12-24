@@ -1,0 +1,758 @@
+{
+ "topic": "multiplying-fractions",
+ "understand": {
+  "of": "2/3 × 3/4 means two thirds of three fourths",
+  "smaller": "times a number less than 1 gives less; times 1 the same; times more than 1 gives more (for numbers above 0)",
+  "cut": "cutting each part again multiplies the bottoms, taking some of them multiplies the tops",
+  "common": "the same bottom number is not needed for multiplying; if you make one, both bottoms still get multiplied"
+ },
+ "can": {
+  "of": {
+   "claim": "produce",
+   "does": "finds a fraction of a number"
+  },
+  "size": {
+   "claim": "recognize",
+   "does": "tells whether a product is less than, as much as or more than the first number"
+  },
+  "product": {
+   "claim": "recognize",
+   "does": "finds the product of two fractions"
+  },
+  "fold": {
+   "claim": "explain",
+   "does": "folds a part of a part and explains the bottom number"
+  },
+  "cook": {
+   "claim": "transfer",
+   "does": "measures a part of a recipe amount"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "finds the slip in somebody's working"
+  }
+ },
+ "errors": {
+  "stops-at-one-part": {
+   "looks": "gives one part when several were asked for",
+   "suggests": "took the first step of two",
+   "next": "ask: how many of these parts do we want?"
+  },
+  "gives-the-other-part": {
+   "looks": "gives what is left over instead of the part",
+   "suggests": "may have taken the wrong pile",
+   "next": "ask: which pile did the question want?"
+  },
+  "takes-away-the-bottom": {
+   "looks": "takes the bottom number away: 1/3 of 12 is 9",
+   "suggests": "may read the 3 as three things, not as three equal shares",
+   "next": "deal the things out into that many piles"
+  },
+  "repeats-a-number": {
+   "looks": "types a number that is already in the question",
+   "suggests": "may not know how to begin, or tapped too fast",
+   "next": "draw it, then read the question again"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a choice that does not fit",
+   "suggests": "may be guessing",
+   "next": "work this one out together on paper"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be guessing, or worked too fast",
+   "next": "say the reason for each group aloud, then try again"
+  },
+  "times-always-grows": {
+   "looks": "thinks that multiplying gives more",
+   "suggests": "may carry it over from whole numbers; in one study most middle school students thought so of two decimals below 1",
+   "next": "say it as: a part of the first number"
+  },
+  "fractions-always-shrink": {
+   "looks": "thinks that any fraction makes the number smaller",
+   "suggests": "may take every fraction for less than 1",
+   "next": "ask: is 5/4 more or less than 1?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks an amount that is close",
+   "suggests": "may slip in multiplying or in making it simpler",
+   "next": "multiply again: top times top, bottom times bottom"
+  }
+ },
+ "tasks": [
+  {
+   "id": "part-of-a-number",
+   "can": "of",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "fracOf",
+   "params": {
+    "parts": [
+     3,
+     8
+    ],
+    "max": 60
+   },
+   "items": 8
+  },
+  {
+   "id": "will-it-grow",
+   "can": "size",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "grow",
+    "groups": {
+     "less": "less than the first number",
+     "same": "the same as the first number",
+     "more": "more than the first number"
+    },
+    "items": [
+     {
+      "t": "8 × 3/4",
+      "g": "less",
+      "e": {
+       "more": "times-always-grows"
+      }
+     },
+     {
+      "t": "12 × 1/2",
+      "g": "less",
+      "e": {
+       "more": "times-always-grows"
+      }
+     },
+     {
+      "t": "6 × 2/3",
+      "g": "less",
+      "e": {
+       "more": "times-always-grows"
+      }
+     },
+     {
+      "t": "20 × 9/10",
+      "g": "less",
+      "e": {
+       "more": "times-always-grows"
+      }
+     },
+     {
+      "t": "5 × 4/5",
+      "g": "less",
+      "e": {
+       "more": "times-always-grows"
+      }
+     },
+     {
+      "t": "10 × 1/5",
+      "g": "less",
+      "e": {
+       "more": "times-always-grows"
+      }
+     },
+     {
+      "t": "7 × 6/7",
+      "g": "less",
+      "e": {
+       "more": "times-always-grows"
+      }
+     },
+     {
+      "t": "16 × 5/8",
+      "g": "less",
+      "e": {
+       "more": "times-always-grows"
+      }
+     },
+     {
+      "t": "8 × 4/4",
+      "g": "same",
+      "e": {
+       "more": "times-always-grows",
+       "less": "fractions-always-shrink"
+      }
+     },
+     {
+      "t": "6 × 3/3",
+      "g": "same",
+      "e": {
+       "more": "times-always-grows",
+       "less": "fractions-always-shrink"
+      }
+     },
+     {
+      "t": "12 × 2/2",
+      "g": "same",
+      "e": {
+       "more": "times-always-grows",
+       "less": "fractions-always-shrink"
+      }
+     },
+     {
+      "t": "5 × 5/5",
+      "g": "same",
+      "e": {
+       "more": "times-always-grows",
+       "less": "fractions-always-shrink"
+      }
+     },
+     {
+      "t": "20 × 10/10",
+      "g": "same",
+      "e": {
+       "more": "times-always-grows",
+       "less": "fractions-always-shrink"
+      }
+     },
+     {
+      "t": "7 × 7/7",
+      "g": "same",
+      "e": {
+       "more": "times-always-grows",
+       "less": "fractions-always-shrink"
+      }
+     },
+     {
+      "t": "9 × 8/8",
+      "g": "same",
+      "e": {
+       "more": "times-always-grows",
+       "less": "fractions-always-shrink"
+      }
+     },
+     {
+      "t": "10 × 6/6",
+      "g": "same",
+      "e": {
+       "more": "times-always-grows",
+       "less": "fractions-always-shrink"
+      }
+     },
+     {
+      "t": "8 × 5/4",
+      "g": "more",
+      "e": {
+       "less": "fractions-always-shrink"
+      }
+     },
+     {
+      "t": "6 × 4/3",
+      "g": "more",
+      "e": {
+       "less": "fractions-always-shrink"
+      }
+     },
+     {
+      "t": "12 × 3/2",
+      "g": "more",
+      "e": {
+       "less": "fractions-always-shrink"
+      }
+     },
+     {
+      "t": "20 × 11/10",
+      "g": "more",
+      "e": {
+       "less": "fractions-always-shrink"
+      }
+     },
+     {
+      "t": "5 × 6/5",
+      "g": "more",
+      "e": {
+       "less": "fractions-always-shrink"
+      }
+     },
+     {
+      "t": "10 × 7/5",
+      "g": "more",
+      "e": {
+       "less": "fractions-always-shrink"
+      }
+     },
+     {
+      "t": "7 × 8/7",
+      "g": "more",
+      "e": {
+       "less": "fractions-always-shrink"
+      }
+     },
+     {
+      "t": "16 × 9/8",
+      "g": "more",
+      "e": {
+       "less": "fractions-always-shrink"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "a-part-of-a-part",
+   "can": "product",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "prod",
+    "pairs": [
+     {
+      "q": "1/2 × 1/3",
+      "a": "1/6",
+      "near": [
+       "1/8",
+       "1/9",
+       "1/12",
+       "1/5",
+       "1/16",
+       "2/15",
+       "1/4",
+       "4/25"
+      ]
+     },
+     {
+      "q": "1/2 × 1/4",
+      "a": "1/8",
+      "near": [
+       "1/6",
+       "1/9",
+       "1/12",
+       "1/5",
+       "1/16",
+       "2/15",
+       "1/4",
+       "4/25"
+      ]
+     },
+     {
+      "q": "1/3 × 1/3",
+      "a": "1/9",
+      "near": [
+       "1/6",
+       "1/8",
+       "1/12",
+       "1/5",
+       "1/16",
+       "2/15",
+       "4/25"
+      ]
+     },
+     {
+      "q": "2/3 × 3/4",
+      "a": "1/2",
+      "near": [
+       "3/8",
+       "4/9",
+       "9/16",
+       "8/15",
+       "2/5",
+       "5/12",
+       "3/5"
+      ]
+     },
+     {
+      "q": "1/2 × 3/4",
+      "a": "3/8",
+      "near": [
+       "1/2",
+       "4/9",
+       "3/10",
+       "2/5",
+       "5/12",
+       "1/4"
+      ]
+     },
+     {
+      "q": "1/3 × 1/4",
+      "a": "1/12",
+      "near": [
+       "1/6",
+       "1/8",
+       "1/9",
+       "1/5",
+       "1/16",
+       "2/15",
+       "4/25"
+      ]
+     },
+     {
+      "q": "2/3 × 2/3",
+      "a": "4/9",
+      "near": [
+       "1/2",
+       "3/8",
+       "9/16",
+       "8/15",
+       "2/5",
+       "5/12"
+      ]
+     },
+     {
+      "q": "3/4 × 3/4",
+      "a": "9/16",
+      "near": [
+       "1/2",
+       "4/9",
+       "8/15",
+       "3/5"
+      ]
+     },
+     {
+      "q": "1/2 × 2/5",
+      "a": "1/5",
+      "near": [
+       "1/6",
+       "1/8",
+       "1/9",
+       "1/12",
+       "3/10",
+       "2/15",
+       "1/4",
+       "4/25"
+      ]
+     },
+     {
+      "q": "3/4 × 2/5",
+      "a": "3/10",
+      "near": [
+       "3/8",
+       "1/5",
+       "2/5",
+       "5/12",
+       "1/4"
+      ]
+     },
+     {
+      "q": "2/3 × 4/5",
+      "a": "8/15",
+      "near": [
+       "1/2",
+       "4/9",
+       "9/16",
+       "5/12",
+       "3/5"
+      ]
+     },
+     {
+      "q": "1/2 × 4/5",
+      "a": "2/5",
+      "near": [
+       "1/2",
+       "3/8",
+       "4/9",
+       "3/10",
+       "5/12"
+      ]
+     },
+     {
+      "q": "1/4 × 1/4",
+      "a": "1/16",
+      "near": [
+       "1/6",
+       "1/8",
+       "1/9",
+       "1/12",
+       "2/15",
+       "4/25"
+      ]
+     },
+     {
+      "q": "1/2 × 5/6",
+      "a": "5/12",
+      "near": [
+       "1/2",
+       "3/8",
+       "4/9",
+       "3/10",
+       "8/15",
+       "2/5"
+      ]
+     },
+     {
+      "q": "3/4 × 4/5",
+      "a": "3/5",
+      "near": [
+       "1/2",
+       "9/16",
+       "8/15"
+      ]
+     },
+     {
+      "q": "2/3 × 1/5",
+      "a": "2/15",
+      "near": [
+       "1/6",
+       "1/8",
+       "1/9",
+       "1/12",
+       "1/5",
+       "1/16",
+       "1/4",
+       "4/25"
+      ]
+     },
+     {
+      "q": "1/3 × 3/4",
+      "a": "1/4",
+      "near": [
+       "1/6",
+       "1/8",
+       "3/8",
+       "1/5",
+       "3/10",
+       "2/15",
+       "4/25"
+      ]
+     },
+     {
+      "q": "2/5 × 2/5",
+      "a": "4/25",
+      "near": [
+       "1/6",
+       "1/8",
+       "1/9",
+       "1/12",
+       "1/5",
+       "1/16",
+       "2/15",
+       "1/4"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "fold-a-part-of-a-part",
+   "can": "fold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "1/2",
+      "b": "3/4",
+      "w1": "4 equal strips",
+      "c1": "3",
+      "w2": "2 equal parts",
+      "c2": "1",
+      "ans": "3/8",
+      "all": "8"
+     },
+     {
+      "a": "1/3",
+      "b": "1/2",
+      "w1": "2 equal strips",
+      "c1": "1",
+      "w2": "3 equal parts",
+      "c2": "1",
+      "ans": "1/6",
+      "all": "6"
+     },
+     {
+      "a": "2/3",
+      "b": "3/4",
+      "w1": "4 equal strips",
+      "c1": "3",
+      "w2": "3 equal parts",
+      "c2": "2",
+      "ans": "6/12, or 1/2",
+      "all": "12"
+     },
+     {
+      "a": "1/2",
+      "b": "2/3",
+      "w1": "3 equal strips",
+      "c1": "2",
+      "w2": "2 equal parts",
+      "c2": "1",
+      "ans": "2/6, or 1/3",
+      "all": "6"
+     }
+    ]
+   },
+   "materials": "a sheet of paper | two pencils of different color",
+   "setup": "draw or fold {w1}, all running up and down | shade {c1} of them lightly: that is {b} of the sheet",
+   "ask": "say: now we want {a} of the shaded part only | ask before: will that be more or less than {b}? about how much of the sheet? | then draw or fold {w2} the other way, right across the sheet, and shade {c2} with the other color | ask: how much of the whole sheet has both colors? why are there {all} parts now? | answer: {ans}",
+   "watch": [
+    {
+     "see": "counts the parts with both colors out of the whole sheet",
+     "means": "may see a part of a part",
+     "next": "write {a} × {b} beside it and find the numbers in the drawing"
+    },
+    {
+     "see": "counts all the parts with any color",
+     "means": "may add instead of taking a part of a part",
+     "next": "cover all but the part shaded first: how much of that do we want?"
+    },
+    {
+     "see": "counts only within the shaded part",
+     "means": "may lose the whole sheet",
+     "next": "ask: of the whole sheet, how much is it?"
+    },
+    {
+     "see": "is surprised that the answer is so small",
+     "means": "a good thing to notice",
+     "next": "ask: could a part of {b} ever be more than {b}?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "cook-a-smaller-amount",
+   "can": "cook",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "part": "1/2",
+      "amt": "3/4 cup",
+      "ans": "3/8 cup; no usual cup says that",
+      "how": "fill the 1/4 cup once, then half of the 1/4 cup"
+     },
+     {
+      "part": "1/3",
+      "amt": "3/4 cup",
+      "ans": "1/4 cup",
+      "how": "fill the 1/4 cup once: 3/4 is three of them"
+     },
+     {
+      "part": "1/2",
+      "amt": "2/3 cup",
+      "ans": "1/3 cup",
+      "how": "fill the 1/3 cup once: 2/3 is two of them"
+     },
+     {
+      "part": "2/3",
+      "amt": "1 1/2 cups",
+      "ans": "1 cup",
+      "how": "one third of 1 1/2 is 1/2; two of those make 1 cup"
+     }
+    ]
+   },
+   "materials": "measuring cups: 1, 1/2, 1/3 and 1/4 | a bowl of water | a tray",
+   "setup": "say: the recipe wants {amt}. We make only {part} of the recipe",
+   "ask": "ask: how much do we need? more or less than the recipe says? | then: how can you measure it with these cups? | your child pours | answer: {ans} | {how}",
+   "watch": [
+    {
+     "see": "thinks of the amount as so many equal cups and takes a part of them",
+     "means": "may use the meaning and not only the rule",
+     "next": "ask: and for {part} of 3 cups?"
+    },
+    {
+     "see": "multiplies on paper first",
+     "means": "just as good",
+     "next": "ask: which cups show that amount?"
+    },
+    {
+     "see": "takes {part} of one full cup instead",
+     "means": "may forget what the part is a part of",
+     "next": "measure out {amt} first, then share it"
+    },
+    {
+     "see": "finds another way of pouring that comes to the same",
+     "means": "right",
+     "next": "pour both ways into two equal glasses of plastic and compare"
+    }
+   ],
+   "safety": "water: stay beside your child, empty the bowl straight after, wipe the floor | plastic or metal cups, not glass"
+  },
+  {
+   "id": "find-the-slip",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "says": "1/2 × 1/3: I made 3/6 × 2/6, and that is 6/6, so 1",
+      "ans": "no: the bottoms must be multiplied too; 6/36, or 1/6"
+     },
+     {
+      "says": "1/2 × 1/3: I made 3/6 × 2/6 = 6/36, and that is 1/6",
+      "ans": "yes: a detour, but right"
+     },
+     {
+      "says": "2/3 × 3/4 is 5/7",
+      "ans": "no: tops and bottoms were added; 6/12, or 1/2"
+     },
+     {
+      "says": "Times makes bigger, so 1/2 × 10 must be more than 10",
+      "ans": "no: half of 10 is 5; times a number less than 1 gives less"
+     },
+     {
+      "says": "4/3 × 6 is 8, so times a fraction can give more",
+      "ans": "yes: 4/3 is more than 1"
+     },
+     {
+      "says": "3/4 × 2/5 is 6/9",
+      "ans": "no: the tops were multiplied, the bottoms added; 6/20, or 3/10"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write it down as if somebody handed it in",
+   "ask": "say: somebody says: {says} | ask: do you agree? how can you be sure? | answer: {ans}",
+   "watch": [
+    {
+     "see": "asks first how big the answer should be",
+     "means": "has a check that catches many slips",
+     "next": "ask your child to hide a slip for you"
+    },
+    {
+     "see": "works it out and compares",
+     "means": "sound",
+     "next": "ask: could you have seen it without working it out?"
+    },
+    {
+     "see": "calls the detour wrong",
+     "means": "may think that only one way is allowed",
+     "next": "follow it step by step: is any step false?"
+    },
+    {
+     "see": "agrees with a false one",
+     "means": "most of these are well-known slips",
+     "next": "draw it, or try it with easier numbers"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "dividing by a fraction": "later topic",
+  "canceling before multiplying": "the page tells it; it is a shortcut, not the idea"
+ },
+ "sources": [
+  "https://eprints.whiterose.ac.uk/103138/1/Decimal_DOE_MS_with_tables_7_14_16.pdf",
+  "https://ies.ed.gov/ncee/WWC/PracticeGuide/15"
+ ],
+ "lines": {
+  "grow": "How big is the answer?",
+  "grow.less": "the second number is less than 1, so only a part of the first number is taken",
+  "grow.same": "the second number is exactly 1",
+  "grow.more": "the second number is more than 1, so it is the whole first number and some more",
+  "prod": "Which one is the same amount?",
+  "prod.why": "top times top, bottom times bottom, then the simplest name; the answer is a part of a part"
+ }
+}

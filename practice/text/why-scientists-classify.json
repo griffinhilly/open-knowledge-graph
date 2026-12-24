@@ -1,0 +1,142 @@
+{
+ "title": "Why scientists sort living things",
+ "intro": "Your child is learning that groups show who is related to whom, help us guess what we have not yet seen, and give one name to one kind.",
+ "errors": {
+  "goes-by-looks-or-place": {
+   "means": "Your child may sort by what is seen first.",
+   "next": "Ask, \"A whale and a tuna both live in the sea. Who breathes air?\""
+  },
+  "misses-a-good-clue": {
+   "means": "Your child may not know what this clue is good for.",
+   "next": "Ask, \"How many animals do you know that have it? Are they alike in other ways too?\""
+  },
+  "predicts-too-much": {
+   "means": "Your child may take one mammal as the picture of all.",
+   "next": "Ask, \"Do all mammals live on land? What about a whale?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way round, or started from the end.",
+   "next": "Ask, \"Which one is at the very start?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the start and the end but not the middle.",
+   "next": "Ask, \"Could this step happen if that one had not happened yet?\""
+  },
+  "thinks-groups-never-change": {
+   "means": "Your child may think of science as a finished list.",
+   "next": "Ask, \"What if somebody finds a new clue tomorrow?\""
+  },
+  "thinks-one-group-only": {
+   "means": "Your child may think of groups as boxes side by side.",
+   "next": "Say, \"You live in a street, a town and a country at once.\""
+  },
+  "trusts-everyday-names": {
+   "means": "Your child may not know that names differ by place.",
+   "next": "Ask, \"What does football mean here, and what in England?\""
+  }
+ },
+ "tasks": {
+  "does-this-clue-help": {
+   "title": "Does this clue help",
+   "about": "This checks whether your child can judge which clues help to find relatives."
+  },
+  "groups-in-groups": {
+   "title": "Groups in groups",
+   "about": "This checks whether your child can order groups from the widest to the narrowest."
+  },
+  "use-the-groups": {
+   "title": "Use the groups",
+   "about": "This checks whether your child can use groups to predict, to compare and to name."
+  },
+  "the-unseen-thing": {
+   "title": "The unseen thing",
+   "materials": "You need {stuff}. Also one extra thing, hidden: {new}.",
+   "setup": "Lay the things on the floor in one heap. Put nothing sharp or breakable among them.",
+   "say": "\"Sort these by color.\" Then mix them. \"Now sort them so that a stranger could find things.\" One useful way: {use}. Bring out the new thing. \"Where does it go in each way of sorting?\" \"I only tell you its group. In which way could you guess more about it?\" (Color tells you nearly nothing else. A useful group lets you guess what it is for.) \"Which would be the color way for animals, and which the useful way?\" (By body plan and relatives.)",
+   "watch": [
+    {
+     "see": "Says a good group lets you guess more.",
+     "means": "Your child may have the main idea.",
+     "next": "Ask, \"I have an animal with feathers behind my back. What else do you know about it?\" (Eggs, beak, two legs.)"
+    },
+    {
+     "see": "Says all ways are equally good.",
+     "means": "All are allowed, but not all are equally useful.",
+     "next": "Ask, \"Which one helps when it is dark and you need a cup?\""
+    },
+    {
+     "see": "Argues about where one thing goes.",
+     "means": "This is just what scientists do.",
+     "next": "Say, \"Write down your rule, then try it.\""
+    },
+    {
+     "see": "Makes one group for each thing.",
+     "means": "Your child sees every difference.",
+     "next": "Ask, \"Which two are most alike?\""
+    }
+   ],
+   "safety": "Put no knives, glass or cleaning products in the heap. Small things are a choking risk for a child under 3 or one who mouths things."
+  },
+  "one-name-for-one-thing": {
+   "title": "One name for one thing",
+   "materials": "Paper and pencils for two.",
+   "setup": "Sit back to back. Each draws {pic} and gives it an invented name. Do not say the name yet.",
+   "say": "\"You call yours by your name, I call mine by mine. Now tell me about yours, only with its name.\" Ask, \"Do I know what you drew? Do we need two names, or one?\" Then tell this: people have the same trouble with the word {word}. It means {means}. \"What could people around the world do, so that nobody mixes them up?\" (Give each kind one scientific name with two words, the same in all languages.)",
+   "watch": [
+    {
+     "see": "Says that everybody must use the same name.",
+     "means": "Your child sees what the names are for.",
+     "next": "Ask, \"Who would need that most?\" (Doctors, farmers, people who protect animals.)"
+    },
+    {
+     "see": "Says, \"Just add a picture.\"",
+     "means": "That is good, and scientists do that too.",
+     "next": "Ask, \"And on the phone?\""
+    },
+    {
+     "see": "Finds one of your family's own words for a thing.",
+     "means": "It is a lovely example.",
+     "next": "Ask, \"Would a guest know it?\""
+    },
+    {
+     "see": "Says the Latin name is the real name.",
+     "means": "People think so, but it is an agreement.",
+     "next": "Say, \"The animal has no name for itself. People agreed on one.\""
+    }
+   ],
+   "values": {
+    "in North America a large thrush with an orange breast; in Europe a small round bird with an orange-red face": "in North America a large thrush with an orange breast, and in Europe a small round bird with an orange-red face",
+    "for some people a long-legged fly (crane fly), for others a harvestman, for others a thin cellar spider": "for some people a long-legged fly (crane fly), for others a harvestman, and for others a thin cellar spider",
+    "in North America often the bison; in Africa and Asia other large cattle": "in North America often the bison, and in Africa and Asia other large cattle"
+   }
+  }
+ },
+ "lines": {
+  "kin-clue": "You found an animal that nobody knows. Does this clue help much to find its relatives? Tap one. Then tap the check mark.",
+  "kin-clue.good": "This belongs to the plan of the body, and relatives share it.",
+  "kin-clue.weak": "Animals that are not related at all can share this.",
+  "wolf-groups": "Go from the widest group to the narrowest. Tap them in order. Then tap the check mark.",
+  "wolf-groups.why": "Each group lies inside the one before. All wolves are mammals, but not all mammals are wolves.",
+  "apple-groups": "Go from the widest group to the narrowest. Tap them in order. Then tap the check mark.",
+  "apple-groups.why": "Each group lies inside the one before. Every apple tree is a flowering plant, but not the other way round.",
+  "group-why.new-mammal": "What can you predict? Tap one. Then tap the check mark.",
+  "group-why.new-mammal.why": "All known mammals have a backbone. Food and home differ from kind to kind.",
+  "group-why.dolphin": "Who is its closer relative? Tap one. Then tap the check mark.",
+  "group-why.dolphin.why": "Milk, lungs and bones tell more than shape and place. The DNA says the same.",
+  "group-why.bat": "Who is its closer relative? Tap one. Then tap the check mark.",
+  "group-why.bat.why": "Fur, milk and finger bones make it a mammal.",
+  "group-why.robin": "What would help? Tap one. Then tap the check mark.",
+  "group-why.robin.why": "The same word is used for two birds. Each has its own scientific name, the same in every language.",
+  "group-why.both-names": "Who is right? Tap one. Then tap the check mark.",
+  "group-why.both-names.why": "Mammals are a group inside the animals.",
+  "group-why.mushroom": "Why did that change? Tap one. Then tap the check mark.",
+  "group-why.mushroom.why": "Mushrooms make no food from light, and their DNA is closer to that of animals.",
+  "group-why.crocodile": "Who is the closest living relative of the crocodile here? Tap one. Then tap the check mark.",
+  "group-why.crocodile.why": "Birds and crocodiles share older relatives that lizards do not share. Looks can fool us.",
+  "group-why.first-word": "What does the same first word tell you? Tap one. Then tap the check mark.",
+  "group-why.first-word.why": "The first word names the narrow group, the second the kind within it.",
+  "group-why.pill-bug": "Who is its closer relative? Tap one. Then tap the check mark.",
+  "group-why.pill-bug.why": "Legs, shell and gills show that it belongs with the crabs and shrimps.",
+  "kin-clue.dna": "DNA holds the instructions in every cell. Close relatives have much of it alike."
+ }
+}

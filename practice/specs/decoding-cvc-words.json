@@ -1,0 +1,445 @@
+{
+ "topic": "decoding-cvc-words",
+ "understand": {
+  "path": "read from left to right: say the sound of each letter, run the sounds together without stopping, and hear the word",
+  "every": "every letter counts, also the middle and the last one",
+  "new": "the same way works for words child has never seen, and for made-up ones",
+  "mean": "then ask if the word makes sense; the picture and the story are for the meaning, not for guessing the word",
+  "limits": "short words where each letter has its usual sound: map, sit, mud | some three-letter words do not fit, such as was, her, cow and put",
+  "say": "the middle sounds: a in apple, e in bed, i in sit, o in hot, u in up | hold a sound you can hold, such as the start of sun or map; keep the start of top or bed short"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "slides a finger under three letters and says the word"
+  },
+  "change": {
+   "claim": "produce",
+   "does": "changes one letter to make another word"
+  },
+  "act": {
+   "claim": "transfer",
+   "does": "reads a word alone and shows that it was understood"
+  },
+  "made": {
+   "claim": "transfer",
+   "does": "reads made-up names that cannot be remembered or guessed"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "reads what a label really says, and mends the wrong letter"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "slide-and-say",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "word": "sat",
+      "slow": "sssaaat, like the word sat said slowly, with a quick end",
+      "mid": "a in apple",
+      "near": "sit or sad"
+     },
+     {
+      "word": "map",
+      "slow": "mmmaaap, like the word map said slowly, with a quick end",
+      "mid": "a in apple",
+      "near": "mop or mat"
+     },
+     {
+      "word": "red",
+      "slow": "rrreeed, like the word red said slowly, with a quick end",
+      "mid": "e in bed",
+      "near": "rid or rug"
+     },
+     {
+      "word": "lip",
+      "slow": "llliiip, like the word lip said slowly, with a quick end",
+      "mid": "i in sit",
+      "near": "lap or lit"
+     },
+     {
+      "word": "fit",
+      "slow": "fffiiit, like the word fit said slowly, with a quick end",
+      "mid": "i in sit",
+      "near": "fat or fix"
+     },
+     {
+      "word": "mop",
+      "slow": "mmmooop, like the word mop said slowly, with a quick end",
+      "mid": "o in hot",
+      "near": "map or mom"
+     },
+     {
+      "word": "mud",
+      "slow": "mmmuuud, like the word mud said slowly, with a quick end",
+      "mid": "u in up",
+      "near": "mad or mug"
+     },
+     {
+      "word": "sun",
+      "slow": "sssuuunnn, like the word sun said slowly",
+      "mid": "u in up",
+      "near": "sum or run"
+     }
+    ]
+   },
+   "materials": "three paper slips, one small letter on each, for {word} | only letters whose sounds child knows",
+   "setup": "lay them from child's left to right with gaps | no picture, and do not say the word or what kind of thing it is",
+   "ask": "say: say the first sound and keep it going while your finger slides to the next | push the slips together as you go | ask: what word is it? | answer: {word} | if stuck, do it once together: {slow} | middle sound: the {mid} | then ask: what does it mean? tell me something about it | the meaning may be new, or child may know it in another language: any language counts, and then you tell it; the reading was still right",
+   "watch": [
+    {
+     "see": "reads {word}, slowly or at once",
+     "means": "may be joining the sounds",
+     "next": "make a word with one other letter in it"
+    },
+    {
+     "see": "says three right sounds and no word",
+     "means": "knows the letters; joining is a skill of its own",
+     "next": "join the first two, hold them, then add the last | on another day join words by ear only"
+    },
+    {
+     "see": "says a word close to it, such as {near}",
+     "means": "used some of the letters | one part slipped",
+     "next": "say: nearly. put a finger under the letter that slipped"
+    },
+    {
+     "see": "says the names of the letters",
+     "means": "knows them, and it is another thing we know about them",
+     "next": "ask: what sound does this one have in a word?"
+    },
+    {
+     "see": "guesses a word that fits nothing",
+     "means": "may have learned to guess",
+     "next": "cover all but the first letter, uncover one at a time"
+    },
+    {
+     "see": "says nothing, or looks at your face",
+     "means": "may be new, tired, or hoping for a hint",
+     "next": "look at the paper yourself, wait about five seconds, then do it together"
+    }
+   ],
+   "safety": "slips too big to swallow"
+  },
+  {
+   "id": "one-letter-makes-it-new",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "slips": "m, a, p, o, t",
+      "one": "map",
+      "two": "mop",
+      "ans": "take out a, put in o",
+      "where": "the middle"
+     },
+     {
+      "slips": "s, i, t, a, p",
+      "one": "sit",
+      "two": "sat",
+      "ans": "take out i, put in a",
+      "where": "the middle"
+     },
+     {
+      "slips": "b, u, s, g, t",
+      "one": "bus",
+      "two": "bug",
+      "ans": "take out s, put in g",
+      "where": "the end"
+     },
+     {
+      "slips": "h, o, t, p, n",
+      "one": "hot",
+      "two": "hop",
+      "ans": "take out t, put in p",
+      "where": "the end"
+     },
+     {
+      "slips": "m, u, d, g, s",
+      "one": "mud",
+      "two": "mug",
+      "ans": "take out d, put in g",
+      "where": "the end"
+     },
+     {
+      "slips": "n, e, t, o, m",
+      "one": "net",
+      "two": "not",
+      "ans": "take out e, put in o",
+      "where": "the middle"
+     }
+    ]
+   },
+   "materials": "five paper slips with small letters: {slips} | only letters whose sounds child knows",
+   "setup": "build {one} and read it together | the other two slips lie beside it",
+   "ask": "say: now it says {one}. change one letter so that it says {two} | say {two} once more, a little slower | answer: {ans} | then child slides a finger under it and reads it | then child makes a new word for you to read; silly ones are fine",
+   "watch": [
+    {
+     "see": "changes the right letter and reads it",
+     "means": "may hear where the new sound is and know its letter",
+     "next": "two changes, one after the other"
+    },
+    {
+     "see": "changes the wrong place",
+     "means": "may know that something is new, not where; here it is {where}",
+     "next": "say both words slowly: {one}, {two}. which part changed?"
+    },
+    {
+     "see": "right place, wrong letter",
+     "means": "hears the place | the letter is not fixed yet",
+     "next": "read what it says now, then try the other slip"
+    },
+    {
+     "see": "starts again and builds the whole word",
+     "means": "works too, and is more work",
+     "next": "ask: which letters were already right?"
+    },
+    {
+     "see": "says nothing, or looks at your face",
+     "means": "may be new, tired, or hoping for a hint",
+     "next": "look at the paper yourself, wait about five seconds, then do it together"
+    }
+   ],
+   "safety": "slips too big to swallow"
+  },
+  {
+   "id": "read-it-do-it",
+   "can": "act",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "words": "hop, hum, hug, sit",
+      "pair": "hop, hum and hug"
+     },
+     {
+      "words": "nod, nap, sip, tap",
+      "pair": "nod and nap"
+     },
+     {
+      "words": "run, rub, sit, dig",
+      "pair": "run and rub"
+     },
+     {
+      "words": "tap, tug, hop, nap",
+      "pair": "tap and tug"
+     }
+    ]
+   },
+   "materials": "four paper cards, one word on each in small plain letters: {words} | a cushion to use with them",
+   "setup": "cards face down | stand where you cannot see the card",
+   "ask": "child takes one, reads it without telling, puts it down and does it | you say what you saw | turn the card over together: does it match? | then you take a card, and do it right or wrong; child checks | {pair} start the same, so the first letter is not enough",
+   "watch": [
+    {
+     "see": "does what the card says",
+     "means": "may have read it and understood it",
+     "next": "make new cards together with other doing words"
+    },
+    {
+     "see": "does another one that starts the same",
+     "means": "may be using the first letter and guessing the rest",
+     "next": "say: right start. slide to the last letter"
+    },
+    {
+     "see": "reads it out loud first",
+     "means": "fine; it is still reading",
+     "next": "go on"
+    },
+    {
+     "see": "reads it right and does not know what to do",
+     "means": "the word may be new",
+     "next": "show it, and use it in a sentence"
+    },
+    {
+     "see": "does something of own choice",
+     "means": "moving is more fun than reading",
+     "next": "do three free moves, then one card"
+    },
+    {
+     "see": "says nothing, or looks at your face",
+     "means": "may be new, tired, or hoping for a hint",
+     "next": "look at the paper yourself, wait about five seconds, then do it together"
+    }
+   ],
+   "safety": "slips too big to swallow | clear floor, away from stairs; run on the spot | hugs only for a toy, a cushion or somebody who says yes"
+  },
+  {
+   "id": "names-from-the-moon",
+   "can": "made",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "toys",
+      "little monsters you both draw"
+     ]
+    },
+    "rows": [
+     {
+      "n1": "zat",
+      "n2": "mub",
+      "key": "zat rhymes with cat; mub rhymes with tub"
+     },
+     {
+      "n1": "vop",
+      "n2": "fep",
+      "key": "vop rhymes with top; fep rhymes with step"
+     },
+     {
+      "n1": "nup",
+      "n2": "lig",
+      "key": "nup rhymes with cup; lig rhymes with big"
+     },
+     {
+      "n1": "sab",
+      "n2": "rop",
+      "key": "sab rhymes with cab; rop rhymes with top"
+     }
+    ]
+   },
+   "materials": "two {who} | two paper name tags with small letters: {n1} and {n2} | only letters whose sounds child knows",
+   "setup": "put a tag on each | say: they come from the moon, and nobody here has heard their names",
+   "ask": "ask: what is this one called? you can only find out by reading | then the other | answer: {key} | then child makes up a moon name with three letters, and you read it exactly as written",
+   "watch": [
+    {
+     "see": "reads both names",
+     "means": "may be using the letters: these cannot be remembered or guessed",
+     "next": "let child make a harder name for you"
+    },
+    {
+     "see": "turns it into a real word",
+     "means": "is looking for sense, which is good in a story",
+     "next": "say: it is a moon name. what do the letters say?"
+    },
+    {
+     "see": "reads the first letter and makes up the rest",
+     "means": "may lean on the start of a word",
+     "next": "slide on: what does the last letter say?"
+    },
+    {
+     "see": "swaps two letters round, or takes b for d",
+     "means": "the order or the shapes slipped",
+     "next": "put a finger under the first letter; leave b and d out for some days"
+    },
+    {
+     "see": "says these are not words",
+     "means": "true",
+     "next": "say: right, they are names. do you want to rename them?"
+    },
+    {
+     "see": "says nothing, or looks at your face",
+     "means": "may be new, tired, or hoping for a hint",
+     "next": "look at the paper yourself, wait about five seconds, then do it together"
+    }
+   ],
+   "safety": "slips too big to swallow | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "toy-wrote-the-label",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "cup",
+      "wrong": "cap",
+      "fix": "the middle letter: a out, u in",
+      "mean": "something for your head"
+     },
+     {
+      "thing": "hat",
+      "wrong": "hot",
+      "fix": "the middle letter: o out, a in",
+      "mean": "not cold"
+     },
+     {
+      "thing": "bed",
+      "wrong": "bad",
+      "fix": "the middle letter: a out, e in",
+      "mean": "the word for the opposite of good"
+     },
+     {
+      "thing": "bag",
+      "wrong": "bat",
+      "fix": "the last letter: t out, g in",
+      "mean": "a flying animal, or a stick to hit a ball"
+     },
+     {
+      "thing": "lid",
+      "wrong": "lip",
+      "fix": "the last letter: p out, d in",
+      "mean": "part of your mouth"
+     }
+    ]
+   },
+   "materials": "at home: a {thing} | a paper label with small plain letters: {wrong} | a pen",
+   "setup": "put the label on the {thing} | Toy, any soft toy, is proud of it",
+   "ask": "Toy says: I wrote a label! | ask: read it with your finger. what does it really say? | wait | then: what did Toy want to write? which letter must change? | answer: it says {wrong}, {mean}; {fix} | child tells you or writes the new letter",
+   "watch": [
+    {
+     "see": "reads {wrong} and finds the letter to change",
+     "means": "may be reading all the letters, not the thing",
+     "next": "child writes a wrong label for you to catch"
+    },
+    {
+     "see": "says {thing}",
+     "means": "may be reading the thing, not the letters | most of us would",
+     "next": "cover the {thing}, slide a finger under the label: what do the letters say?"
+    },
+    {
+     "see": "says it is wrong, not where",
+     "means": "sees or hears that something is off",
+     "next": "say {wrong} and {thing} slowly: where are they different?"
+    },
+    {
+     "see": "reads {wrong}, wants to keep it",
+     "means": "it is a funny label",
+     "next": "keep it, and write the right one beside it"
+    },
+    {
+     "see": "says nothing, or looks at your face",
+     "means": "may be new, tired, or hoping for a hint",
+     "next": "look at the paper yourself, wait about five seconds, then do it together"
+    }
+   ],
+   "safety": "label big enough not to swallow | pen: sitting down | plastic cup, not glass | bag: cloth or paper, never plastic"
+  }
+ ],
+ "left_out": {
+  "any screen task": "no game can show a printed word with pictures to choose from yet; reading aloud needs a listener",
+  "swapping the first letter": "covered by letter-sound-correspondence",
+  "joining sounds by ear only": "covered by phonological-awareness-blending",
+  "pan, fan, man, pen, pin, dog, log": "the vowel differs a lot between American accents; fine for reading together, not for judging",
+  "words with sh, ch, ck or two consonants together": "come next",
+  "a clock or a score for speed": "hurrying feeds guessing; speed comes by itself with practice"
+ }
+}

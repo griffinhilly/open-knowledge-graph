@@ -1,0 +1,118 @@
+{
+ "title": "How pictures are seen",
+ "intro": "Your child is learning that what is in a picture and what we think about it are not the same, and both matter. What you look for changes what you see, and the same mark is read differently depending on what stands around it. Faces and strong contrast catch most eyes, but what things mean is partly learned and differs between people and places.",
+ "errors": {
+  "takes-a-guess-for-a-fact": {
+   "means": "The mind fills it in at once, so an idea may seem to be in the picture.",
+   "next": "Ask, \"Which spot in the picture could you point to? Could it be otherwise?\""
+  },
+  "doubts-what-is-there": {
+   "means": "Your child may be extra careful.",
+   "next": "Ask, \"Would two people who point agree on it?\""
+  }
+ },
+ "tasks": {
+  "see-it-or-think-it": {
+   "title": "See it or think it?",
+   "about": "This checks whether your child can tell what can be seen from what is thought about it."
+  },
+  "two-jobs-one-picture": {
+   "title": "Two jobs, one picture",
+   "materials": "A picture with a lot going on, such as a page of a picture book, a painting in a library book or a photo of a market, and two slips of paper.",
+   "setup": "Find two people who have not seen it. Whisper to one, \"{j1}\" Whisper to the other, \"{j2}\"",
+   "say": "Both look at the picture for as long as ten slow breaths, then you cover it. Each one tells everything they remember, not only the job. Ask, \"What did one see and the other not?\" Uncover it and check. Ask, \"Did you see the same picture?\" Say, \"The eyes go where the question sends them.\"",
+   "watch": [
+    {
+     "see": "Links what was missed with the job.",
+     "means": "Your child sees that looking has a purpose.",
+     "next": "Swap jobs with a new picture."
+    },
+    {
+     "see": "Finds that both saw the same.",
+     "means": "The picture is simple, or the time was long.",
+     "next": "Take a fuller one and fewer breaths."
+    },
+    {
+     "see": "Is sad about missing things.",
+     "means": "Everybody misses most of it.",
+     "next": "Count what you found together: it is more than either one alone."
+    },
+    {
+     "see": "Remembers something that is not there.",
+     "means": "Memory fills gaps, and it happens to all of us.",
+     "next": "Look for it together, with no blame."
+    }
+   ],
+   "values": {
+    "how many living things are there?": "How many living things are there?",
+    "what time of day is it, and what is the weather?": "What time of day is it, and what is the weather?",
+    "what could you eat or drink in it?": "What could you eat or drink in it?",
+    "who is looking at whom?": "Who is looking at whom?",
+    "which things are red or orange?": "Which things are red or orange?",
+    "what might have happened just before?": "What might have happened just before?"
+   }
+  },
+  "what-is-the-one-in-the-middle": {
+   "title": "The one in the middle",
+   "materials": "Three cards or slips of paper, a pen and two people who do not know the trick.",
+   "setup": "On one card your child draws {mark}. On the other two cards write {a} on one and {b} on the other.",
+   "say": "Show the first person the mark between {a} and say, \"Read this aloud, please.\" Show the second person the same mark between {b}. Usually the first reads {r1} and the second reads {r2}. Then show them both. Ask your child, \"What changed, the mark or what is around it? Where else does that happen?\" One gray on two colors is an example, and so is a word in two sentences.",
+   "watch": [
+    {
+     "see": "Says that the mark is the same and the neighbors do it.",
+     "means": "Your child sees that we read with what we expect.",
+     "next": "Make a new one together."
+    },
+    {
+     "see": "Sees the person read it the other way.",
+     "means": "The drawing leans to one side.",
+     "next": "Change the drawing a little and test it on someone else."
+    },
+    {
+     "see": "Tells the trick in advance.",
+     "means": "Your child wants to share it.",
+     "next": "The test is spoiled, so find a new person."
+    },
+    {
+     "see": "Says one reading is wrong.",
+     "means": "Both are possible.",
+     "next": "Cover the neighbors and ask, \"What is it now?\""
+    }
+   ]
+  },
+  "a-sign-for-a-stranger": {
+   "title": "A sign for a stranger",
+   "materials": "Paper and a dark pen of one color.",
+   "setup": "The sign has to say \"{msg}.\" It is for {who}.",
+   "say": "\"Use no letters and no numbers. Make a first try in two minutes.\" Show it to somebody who does not know the message and ask, \"What does it tell you to do?\" Listen, and do not explain. Change one thing and test it with another person. Ask your child, \"What did you think everybody would know?\" Signs are partly learned: a heart, a cross or a color does not mean the same everywhere.",
+   "watch": [
+    {
+     "see": "Listens to the wrong answer and changes the sign.",
+     "means": "Your child is working with what the viewer sees.",
+     "next": "Ask, \"Which part did the work in the end?\""
+    },
+    {
+     "see": "Explains the sign to the viewer.",
+     "means": "Your child wants it to work.",
+     "next": "Say, \"You will not be there when they see it.\""
+    },
+    {
+     "see": "Finds that nobody gets it after two tries.",
+     "means": "Some messages are hard without words.",
+     "next": "Ask, \"Which one word would you allow yourself?\""
+    },
+    {
+     "see": "Copies a sign that is already there.",
+     "means": "Signs work because people have learned them.",
+     "next": "Ask, \"How would somebody know it who has never seen it?\""
+    }
+   ],
+   "safety": "Ask people you know. Do not hang the sign over a real warning or exit sign."
+  }
+ },
+ "lines": {
+  "see-or-think": "Somebody talks about a picture. Can you point to it in the picture, or is it an idea about it? Tap one. Then tap the check mark.",
+  "see-or-think.see": "Anybody can point to it.",
+  "see-or-think.think": "It may be right, but the picture does not show it. It could be otherwise."
+ }
+}

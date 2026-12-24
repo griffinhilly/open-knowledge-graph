@@ -1,0 +1,11 @@
+{
+ "id": "connecting-to-the-internet",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"The ISP provides the connection from your home network to the broader internet\"",
+   "new": "    - \"The ISP connects your home network to the internet\"",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

@@ -1,0 +1,471 @@
+{
+ "topic": "measurement-conversions-metric",
+ "understand": {
+  "word": "the first part of the name tells the size: kilo 1,000, centi a hundredth, milli a thousandth",
+  "same": "the same first part means the same for meters, grams and liters",
+  "more": "a smaller unit gives a larger number: multiply; a larger unit gives a smaller number: divide",
+  "steps": "not all steps are ten: from centimeters to meters it is 100, from meters to kilometers 1,000",
+  "one": "before numbers are put together they must be in one unit"
+ },
+ "can": {
+  "link": {
+   "claim": "recognize",
+   "does": "knows how many of one unit make another"
+  },
+  "change": {
+   "claim": "produce",
+   "does": "changes lengths, weights and amounts of liquid, both ways"
+  },
+  "three": {
+   "claim": "explain",
+   "does": "tells one length in three units and says why the numbers differ"
+  },
+  "check": {
+   "claim": "explain",
+   "does": "finds what is wrong in a change of units"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "brings numbers with different units together"
+  }
+ },
+ "errors": {
+  "mixes-the-steps": {
+   "looks": "takes another step: 10, 100 or 1,000",
+   "suggests": "may know that it is a number with zeros, not which one",
+   "next": "read the first part of each name: deci is a tenth, centi a hundredth, milli a thousandth, kilo a thousand"
+  },
+  "goes-the-wrong-way": {
+   "looks": "multiplies where sharing out is needed, or the other way round",
+   "suggests": "may not picture which unit is larger",
+   "next": "ask: which unit is smaller? of the smaller one it takes more"
+  },
+  "one-place-off": {
+   "looks": "a zero too many or too few",
+   "suggests": "may know the way, not the number that links the two units",
+   "next": "say the link first: how many of the small one make one of the large one?"
+  },
+  "adds-or-takes-instead": {
+   "looks": "adds or takes away the number that links the units",
+   "suggests": "may know the number, not what to do with it",
+   "next": "draw one large unit filled with small ones, then a second one"
+  },
+  "keeps-the-number": {
+   "looks": "gives the same number with the new unit",
+   "suggests": "may think that only the word changes",
+   "next": "draw one large unit filled with small ones"
+  }
+ },
+ "lines": {
+  "link": "How many does it take?",
+  "link.ten": "these two units are neighbors in the metric chain: one step is ten",
+  "link.hun": "two steps in the metric chain: ten times ten is 100",
+  "link.tho": "three steps in the metric chain: ten times ten times ten is 1,000",
+  "link.ton": "a metric ton is 1,000 kilograms; its name does not show the number, so it has to be learned"
+ },
+ "tasks": [
+  {
+   "id": "ten-hundred-thousand",
+   "can": "link",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "link",
+    "groups": {
+     "ten": "10",
+     "hun": "100",
+     "tho": "1,000"
+    },
+    "items": [
+     {
+      "t": "How many millimeters make 1 centimeter?",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-the-steps",
+       "tho": "mixes-the-steps"
+      }
+     },
+     {
+      "t": "How many deciliters make 1 liter?",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-the-steps",
+       "tho": "mixes-the-steps"
+      }
+     },
+     {
+      "t": "How many decimeters make 1 meter?",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-the-steps",
+       "tho": "mixes-the-steps"
+      }
+     },
+     {
+      "t": "How many centimeters make 1 decimeter?",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-the-steps",
+       "tho": "mixes-the-steps"
+      }
+     },
+     {
+      "t": "How many milliliters make 1 centiliter?",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-the-steps",
+       "tho": "mixes-the-steps"
+      }
+     },
+     {
+      "t": "How many hectometers make 1 kilometer?",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-the-steps",
+       "tho": "mixes-the-steps"
+      }
+     },
+     {
+      "t": "How many decigrams make 1 gram?",
+      "g": "ten",
+      "e": {
+       "hun": "mixes-the-steps",
+       "tho": "mixes-the-steps"
+      }
+     },
+     {
+      "t": "How many centimeters make 1 meter?",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-the-steps",
+       "tho": "mixes-the-steps"
+      }
+     },
+     {
+      "t": "How many centiliters make 1 liter?",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-the-steps",
+       "tho": "mixes-the-steps"
+      }
+     },
+     {
+      "t": "How many centigrams make 1 gram?",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-the-steps",
+       "tho": "mixes-the-steps"
+      }
+     },
+     {
+      "t": "How many millimeters make 1 decimeter?",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-the-steps",
+       "tho": "mixes-the-steps"
+      }
+     },
+     {
+      "t": "How many meters make 1 hectometer?",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-the-steps",
+       "tho": "mixes-the-steps"
+      }
+     },
+     {
+      "t": "How many milliliters make 1 deciliter?",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-the-steps",
+       "tho": "mixes-the-steps"
+      }
+     },
+     {
+      "t": "How many grams make 1 hectogram?",
+      "g": "hun",
+      "e": {
+       "ten": "mixes-the-steps",
+       "tho": "mixes-the-steps"
+      }
+     },
+     {
+      "t": "How many meters make 1 kilometer?",
+      "g": "tho",
+      "e": {
+       "ten": "mixes-the-steps",
+       "hun": "mixes-the-steps"
+      }
+     },
+     {
+      "t": "How many grams make 1 kilogram?",
+      "g": "tho",
+      "e": {
+       "ten": "mixes-the-steps",
+       "hun": "mixes-the-steps"
+      }
+     },
+     {
+      "t": "How many milliliters make 1 liter?",
+      "g": "tho",
+      "e": {
+       "ten": "mixes-the-steps",
+       "hun": "mixes-the-steps"
+      }
+     },
+     {
+      "t": "How many millimeters make 1 meter?",
+      "g": "tho",
+      "e": {
+       "ten": "mixes-the-steps",
+       "hun": "mixes-the-steps"
+      }
+     },
+     {
+      "t": "How many milligrams make 1 gram?",
+      "g": "tho",
+      "e": {
+       "ten": "mixes-the-steps",
+       "hun": "mixes-the-steps"
+      }
+     },
+     {
+      "t": "How many liters make 1 kiloliter?",
+      "g": "tho",
+      "e": {
+       "ten": "mixes-the-steps",
+       "hun": "mixes-the-steps"
+      }
+     },
+     {
+      "t": "How many kilograms make 1 metric ton?",
+      "g": "tho",
+      "e": {
+       "ten": "mixes-the-steps",
+       "hun": "mixes-the-steps"
+      },
+      "w": "ton"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "change-it-both-ways",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "changeUnits",
+   "params": {
+    "pairs": [
+     {
+      "big": "kilometers",
+      "small": "meters",
+      "k": 1000
+     },
+     {
+      "big": "meters",
+      "small": "centimeters",
+      "k": 100
+     },
+     {
+      "big": "centimeters",
+      "small": "millimeters",
+      "k": 10
+     },
+     {
+      "big": "kilograms",
+      "small": "grams",
+      "k": 1000
+     },
+     {
+      "big": "liters",
+      "small": "milliliters",
+      "k": 1000
+     }
+    ],
+    "max": 9
+   },
+   "items": 8
+  },
+  {
+   "id": "one-thing-three-units",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "the long side of a table"
+     },
+     {
+      "x": "a door, from side to side"
+     },
+     {
+      "x": "a broom, from end to end"
+     }
+    ]
+   },
+   "materials": "tape measure with centimeters and millimeters | paper with three columns: mm, cm, m",
+   "setup": "measure this in centimeters, to the nearest whole one, and write it in the middle: {x}",
+   "ask": "ask: what will it be in millimeters? and in meters? write it before you look | check with the tape: count the small lines, look at the 100 mark | ask: did the thing change? why is one number so large and the other so small? | ask: what do the digits do? | example: 84 cm is 840 mm and 0.84 m",
+   "watch": [
+    {
+     "see": "says: small unit, many; large unit, few",
+     "means": "has the reason for multiplying or dividing",
+     "next": "ask: what would it be in kilometers?"
+    },
+    {
+     "see": "makes the number larger for meters",
+     "means": "may link large unit with large number",
+     "next": "ask: is it more than one meter or less? look at the tape"
+    },
+    {
+     "see": "takes 10 between centimeters and meters",
+     "means": "may think each step is ten",
+     "next": "find the 100 on the tape: that is one meter"
+    },
+    {
+     "see": "says: just move the point",
+     "means": "works, but does not tell which way",
+     "next": "ask: how do you know which way, without a rule?"
+    }
+   ],
+   "safety": "let the metal tape run back slowly; its edge and end can cut or pinch"
+  },
+  {
+   "id": "is-this-right",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "3 kilometers = 300 meters",
+      "a": "3,000 meters: a kilometer is 1,000 meters"
+     },
+     {
+      "s": "250 centimeters = 25,000 meters",
+      "a": "2.5 meters: to a larger unit, divide; 25,000 meters is as far as a long drive across a city"
+     },
+     {
+      "s": "2 liters = 2,000 milliliters",
+      "a": "right: 1,000 milliliters make a liter"
+     },
+     {
+      "s": "4,000 grams = 4 kilograms",
+      "a": "right: 1,000 grams make a kilogram"
+     },
+     {
+      "s": "6 centimeters = 16 millimeters",
+      "a": "60 millimeters: 6 times 10, not 6 and 10"
+     }
+    ]
+   },
+   "materials": "paper | pencil | a ruler",
+   "setup": "write on a slip: {s}",
+   "ask": "say: Kim changed the unit | ask: can it be? think of the real length, weight or amount before you do any sum | if it is wrong: what did Kim do? put it right | then child writes one for you, right or wrong | answer: {a}",
+   "watch": [
+    {
+     "see": "pictures the size first, then works it out",
+     "means": "checks by sense and by number",
+     "next": "ask: which wrong answer would be the most dangerous in real life?"
+    },
+    {
+     "see": "works it out, without asking if it makes sense",
+     "means": "the sum is fine; the check is missing",
+     "next": "ask: show me with your hands, or name something that big"
+    },
+    {
+     "see": "says a right one is wrong",
+     "means": "may expect a mistake each time",
+     "next": "ask: how many of the small unit make one large one?"
+    },
+    {
+     "see": "finds the mistake, but not how it came about",
+     "means": "that is the harder part",
+     "next": "ask: which number did Kim use: 10, 100 or 1,000? multiply, divide or add?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "add-what-does-not-match",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "a walk: 2 km, then 400 m, then 1 km 300 m; how far in all?",
+      "a": "3,700 m, or 3.7 km"
+     },
+     {
+      "q": "a jug holds 1 liter; you pour in 350 mL and then 200 mL; how much still fits?",
+      "a": "450 mL"
+     },
+     {
+      "q": "a board is 1 m long; you cut off 35 cm, then 80 mm; how long is the rest?",
+      "a": "57 cm: 100 less 35 less 8"
+     },
+     {
+      "q": "a bag may weigh 5 kg; in it are 2 kg of potatoes, 1,500 g of apples and 900 g of rice; may anything more go in?",
+      "a": "yes, 600 g: 4,400 g are in it"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "read it aloud and write down only the numbers with their units: {q}",
+   "ask": "ask: what must you do before you add or take away? which unit will you choose? why? | child works it out | tell a true story: in 1999 a spacecraft was lost at Mars; one team had worked in metric units, another in US units, and nobody noticed that the numbers did not match | ask: how could they have noticed? | answer: {a}",
+   "watch": [
+    {
+     "see": "brings all to one unit first, and says which and why",
+     "means": "ready to use units together",
+     "next": "ask: would another unit have been easier?"
+    },
+    {
+     "see": "adds the bare numbers",
+     "means": "the usual slip; the space team knew each other’s numbers too, not the units",
+     "next": "point to two of the numbers | ask: that many what? and that many what?"
+    },
+    {
+     "see": "chooses the large unit and gets fractions or a point",
+     "means": "right, and harder",
+     "next": "ask: in which unit are there only whole numbers?"
+    },
+    {
+     "see": "gives a number without a unit at the end",
+     "means": "then the next person has the same trouble",
+     "next": "ask: that many what?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "gram or kilogram, milliliter or liter: which fits": "mass-grams-kilograms and the topic on liquid volume",
+  "feet, pounds, gallons": "measurement-conversions-customary"
+ },
+ "sources": [
+  "https://www.nist.gov/pml/owm/metric-si-prefixes",
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/measurement-and-data/converting-metric-units",
+  "https://www.jpl.nasa.gov/news/mars-climate-orbiter-team-finds-likely-cause-of-loss/"
+ ]
+}

@@ -1,0 +1,544 @@
+{
+ "topic": "properties-of-solids",
+ "understand": {
+  "shape": "a solid keeps a shape of its own; it may be soft, bendy or stretchy",
+  "words": "one describes it by how hard it is, whether it bends, springs back or snaps, how it feels and what light does",
+  "hard": "hard means: not easily scratched or dented; the harder one scratches the softer one",
+  "strong": "hard is not the same as hard to break: glass is hard, and it breaks",
+  "stiff": "how stiff a thing is also depends on its shape: folded paper carries more than flat paper",
+  "size": "big is not always heavy",
+  "job": "one chooses the material that has the properties the job needs"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "names the property that a sentence tells about"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "uses properties to explain and to choose"
+  },
+  "hard": {
+   "claim": "produce",
+   "does": "puts solids in order of hardness by scratching"
+  },
+  "stiff": {
+   "claim": "transfer",
+   "does": "makes one sheet carry more by its shape"
+  },
+  "job": {
+   "claim": "transfer",
+   "does": "chooses a material by its properties and defends it"
+  }
+ },
+ "errors": {
+  "property-mixed-up": {
+   "looks": "mixes up two words for properties",
+   "suggests": "the words are new",
+   "next": "do the test: press, bend, stroke, look through"
+  },
+  "hard-means-unbreakable": {
+   "looks": "takes hard for hard to break",
+   "suggests": "one word is used for both",
+   "next": "ask: which breaks when it falls, a glass or a rubber ball?"
+  },
+  "wrong-group": {
+   "looks": "puts it in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "ask: what made you choose that one?"
+  },
+  "solid-means-hard": {
+   "looks": "says a soft or bendy thing is no solid",
+   "suggests": "stone and metal are the usual examples",
+   "next": "ask: does it run flat like water?"
+  },
+  "scratch-the-wrong-way": {
+   "looks": "says the scratched one is the harder one",
+   "suggests": "may mix up who does what",
+   "next": "rub a fingernail on a candle stub: which one has the mark?"
+  },
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "big-means-heavy": {
+   "looks": "goes by the size",
+   "suggests": "often works",
+   "next": "lift a big sponge and a small stone"
+  },
+  "shape-does-not-count": {
+   "looks": "thinks only of the stuff, not of the shape",
+   "suggests": "the stuff is what one is asked about most",
+   "next": "fold a sheet of paper like a fan and lay a coin on it"
+  }
+ },
+ "lines": {
+  "property": "what does it tell you about?",
+  "property.h": "scratches and dents show how hard a thing is",
+  "property.b": "bending, springing back or snapping shows how flexible or brittle it is",
+  "property.t": "you find this out with your fingertips: its texture",
+  "property.l": "you find this out with your eyes and a lamp",
+  "property.r6": "a thing that snaps instead of bending is called brittle",
+  "solid.band": "what is it?",
+  "solid.band.why": "it does not run flat; it goes back to a shape of its own",
+  "solid.scratch": "which one is harder?",
+  "solid.scratch.why": "the harder one leaves the mark on the softer one",
+  "solid.glass": "what does this show?",
+  "solid.glass.why": "hard is about scratches; brittle is about snapping and breaking",
+  "solid.pan": "why the handle?",
+  "solid.pan.why": "metal passes warmth on quickly, wood and most plastics slowly; still, only a grown-up handles a hot pan",
+  "solid.clip": "what is it now?",
+  "solid.clip.why": "it has a new shape, and it keeps that one",
+  "solid.sponge": "what does this show?",
+  "solid.sponge.why": "the sponge is full of holes with air in them",
+  "solid.fold": "what has changed?",
+  "solid.fold.why": "folds make it stiff; cardboard has such waves inside",
+  "solid.tire": "which stuff fits?",
+  "solid.tire.why": "rubber does just that",
+  "solid.ruler": "which ruler lasts longest?",
+  "solid.ruler.why": "the blade scratches wood and plastic far more easily than steel",
+  "solid.cotton": "what do you tell him?",
+  "solid.cotton.why": "soft is one property a solid can have",
+  "solid.chalk": "why?",
+  "solid.chalk.why": "the softer one loses bits to the harder one",
+  "solid.window": "what should the material be?",
+  "solid.window.why": "one job needs two properties at once; some clear plastics have both"
+ },
+ "tasks": [
+  {
+   "id": "which-property",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "property",
+    "groups": {
+     "h": "how hard it is",
+     "b": "how it bends",
+     "t": "how it feels to stroke",
+     "l": "what light does"
+    },
+    "items": [
+     {
+      "t": "A fingernail cannot scratch it.",
+      "g": "h",
+      "e": {
+       "t": "property-mixed-up"
+      }
+     },
+     {
+      "t": "Your thumb leaves a dent in it.",
+      "g": "h",
+      "e": {
+       "b": "property-mixed-up",
+       "t": "property-mixed-up"
+      }
+     },
+     {
+      "t": "It scratches a copper coin.",
+      "g": "h",
+      "e": {
+       "t": "property-mixed-up"
+      }
+     },
+     {
+      "t": "A steel nail makes a line in it.",
+      "g": "h",
+      "e": {
+       "t": "property-mixed-up"
+      }
+     },
+     {
+      "t": "After ten years of use it has no scratch.",
+      "g": "h",
+      "e": {
+       "t": "property-mixed-up"
+      }
+     },
+     {
+      "t": "It snaps when you try to curl it up.",
+      "g": "b",
+      "e": {
+       "h": "hard-means-unbreakable"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "You can wind it round a pencil.",
+      "g": "b"
+     },
+     {
+      "t": "It springs back like a ruler.",
+      "g": "b",
+      "e": {
+       "h": "property-mixed-up"
+      }
+     },
+     {
+      "t": "It stays in any curve you give it.",
+      "g": "b",
+      "e": {
+       "h": "property-mixed-up"
+      }
+     },
+     {
+      "t": "It folds flat and does not crack.",
+      "g": "b",
+      "e": {
+       "t": "property-mixed-up"
+      }
+     },
+     {
+      "t": "It is rough like sandpaper.",
+      "g": "t",
+      "e": {
+       "h": "property-mixed-up"
+      }
+     },
+     {
+      "t": "It is smooth like a plate.",
+      "g": "t",
+      "e": {
+       "h": "property-mixed-up",
+       "l": "property-mixed-up"
+      }
+     },
+     {
+      "t": "It is fuzzy like a peach.",
+      "g": "t"
+     },
+     {
+      "t": "It has little bumps all over.",
+      "g": "t",
+      "e": {
+       "h": "property-mixed-up"
+      }
+     },
+     {
+      "t": "It is silky under your fingers.",
+      "g": "t"
+     },
+     {
+      "t": "You can read print through it.",
+      "g": "l"
+     },
+     {
+      "t": "It throws a dark shadow.",
+      "g": "l"
+     },
+     {
+      "t": "It glows in front of a lamp.",
+      "g": "l"
+     },
+     {
+      "t": "It shows your face like a mirror.",
+      "g": "l",
+      "e": {
+       "t": "property-mixed-up"
+      }
+     },
+     {
+      "t": "It hides all that is behind it.",
+      "g": "l"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "solid-thinking",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "solid",
+    "items": [
+     {
+      "id": "band",
+      "show": "A rubber band is stretched and let go.",
+      "a": "A solid that is stretchy",
+      "no": {
+       "A liquid, as its shape changes": "solid-means-hard",
+       "Neither: solids do not stretch": "solid-means-hard"
+      }
+     },
+     {
+      "id": "scratch",
+      "show": "A piece of quartz scratches glass. The glass does not scratch the quartz.",
+      "a": "The quartz",
+      "no": {
+       "The glass": "scratch-the-wrong-way",
+       "Both the same": "other-guess"
+      }
+     },
+     {
+      "id": "glass",
+      "show": "A drinking glass is hard to scratch. It falls and breaks.",
+      "a": "Hard things can break easily.",
+      "no": {
+       "Glass was soft after all.": "hard-means-unbreakable",
+       "Only soft things ever break.": "hard-means-unbreakable"
+      }
+     },
+     {
+      "id": "pan",
+      "show": "A frying pan is made of metal, and its handle often of plastic or wood.",
+      "a": "It passes on warmth more slowly.",
+      "no": {
+       "It is harder than metal.": "property-mixed-up",
+       "It is easier to see through.": "property-mixed-up"
+      }
+     },
+     {
+      "id": "clip",
+      "show": "You bend a paper clip straight.",
+      "a": "Still a solid",
+      "no": {
+       "Half a liquid, as it gave way": "solid-means-hard",
+       "A softer metal": "other-guess"
+      }
+     },
+     {
+      "id": "sponge",
+      "show": "A big dry sponge and a small stone lie on a balance. The stone goes down.",
+      "a": "Bigger is not always heavier.",
+      "no": {
+       "The balance is broken.": "big-means-heavy",
+       "Sponges have no weight at all.": "big-means-heavy"
+      }
+     },
+     {
+      "id": "fold",
+      "show": "A flat sheet of paper between two cups sags under one coin. Folded like a fan, it carries many.",
+      "a": "Its shape",
+      "no": {
+       "Its hardness": "shape-does-not-count",
+       "The stuff it is made of": "shape-does-not-count"
+      }
+     },
+     {
+      "id": "tire",
+      "show": "A bike tire should grip the road and take up bumps.",
+      "a": "One that bends and springs back",
+      "no": {
+       "One that is hard and brittle": "property-mixed-up",
+       "One that is smooth and never gives way": "property-mixed-up"
+      }
+     },
+     {
+      "id": "ruler",
+      "show": "You want to cut straight along a ruler again and again with a knife. A grown-up does the cutting.",
+      "a": "A steel one",
+      "no": {
+       "A wooden one": "property-mixed-up",
+       "A thin plastic one": "property-mixed-up"
+      }
+     },
+     {
+      "id": "cotton",
+      "show": "Tim sorts cotton balls under not a solid, because they are soft.",
+      "a": "They keep a shape, so they are solid.",
+      "no": {
+       "He is right, solids are hard.": "solid-means-hard",
+       "They are a gas, as they are so light.": "solid-means-hard"
+      }
+     },
+     {
+      "id": "chalk",
+      "show": "Chalk leaves a white line on a board.",
+      "a": "Chalk is soft, so bits rub off.",
+      "no": {
+       "The board is softer than chalk.": "scratch-the-wrong-way",
+       "Chalk is a very thick liquid.": "solid-means-hard"
+      }
+     },
+     {
+      "id": "window",
+      "show": "Somebody wants a window that a ball will not break so easily.",
+      "a": "Clear and not brittle",
+      "no": {
+       "Clear and as brittle as can be": "property-mixed-up",
+       "Hard, dark and heavy": "property-mixed-up"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "scratch-ladder",
+   "can": "hard",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "three": "a candle stub, a piece of wood you do not need, a coin",
+      "r": "fingernail marks the wax; the coin marks wax and wood; nothing here marks the coin easily"
+     },
+     {
+      "three": "a bar of soap, an old plastic lid, a smooth hard pebble",
+      "r": "fingernail marks the soap; the pebble marks soap and mostly the lid; nothing here marks the pebble easily"
+     }
+    ]
+   },
+   "materials": "{three} | your fingernail | paper and pencil",
+   "setup": "only old things that may get scratches | lay them on newspaper",
+   "ask": "ask before: which is hardest? which is softest? put them in a row | rule: rub one on the other with a corner; the one with the mark is the softer one | wipe with a wet finger: is it a scratch, or only dust from the other one? | child finds the order | usual result: {r} | ask: where does your fingernail belong in the row? | ask: is the hardest one also the hardest to break? how could we know?",
+   "watch": [
+    {
+     "see": "wipes the line away to check",
+     "means": "knows a mark can be dust from the softer one",
+     "next": "ask: which one lost the bits?"
+    },
+    {
+     "see": "says the one that makes the mark is softer",
+     "means": "the two are swapped",
+     "next": "do nail and wax once more: which one has the line?"
+    },
+    {
+     "see": "presses harder to win",
+     "means": "wants a clear result",
+     "next": "ask: is it fair to press more on one?"
+    },
+    {
+     "see": "two scratch each other",
+     "means": "they are about equally hard",
+     "next": "write them side by side"
+    }
+   ],
+   "safety": "no glass, no knife, no nail for this | no wall, floor or furniture; nothing with old paint | rub away from the other hand | coin, pebble, wax and soap bits: choking risk for a child under 3 or one who mouths things; a coin swallowed, or maybe swallowed: call a doctor at once, also when child seems fine; if it could have been a button battery: emergency room at once; trouble breathing, cannot cough or talk: 911 at once | sweep up and wash hands after"
+  },
+  {
+   "id": "stiff-by-folding",
+   "can": "stiff",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "folded to and fro like a fan, folds running from cup to cup",
+      "why": "each fold stands up like a little wall"
+     },
+     {
+      "f": "rolled into two tubes, lying side by side from cup to cup, with tape",
+      "why": "a tube cannot sag before its walls buckle"
+     },
+     {
+      "f": "with both long edges folded up a finger wide",
+      "why": "the edges stand up and keep the middle from sagging"
+     }
+    ]
+   },
+   "materials": "three sheets of the same paper | two cups or stacks of books, a hand length apart | coins, or dry beans in a small light cup | tape",
+   "setup": "lay a flat sheet across as a bridge: it sags under a coin or two",
+   "ask": "say: the same paper, no more of it. make it carry more | let child invent first; one way: {f} | ask before: how many coins? | load them one at a time in the middle | ask: did the paper get harder? what changed? | answer: only the shape; {why} | ask: where at home do you see folds, tubes or edges that make something stiff?",
+   "watch": [
+    {
+     "see": "says the shape did it, not the stuff",
+     "means": "sees that both count",
+     "next": "look at the torn edge of a cardboard box: what is inside?"
+    },
+    {
+     "see": "tries a shape that is not named here",
+     "means": "the best thing that can happen",
+     "next": "compare it with one on the card, same load, same gap"
+    },
+    {
+     "see": "the folds run the wrong way",
+     "means": "a very usual try, and a good test",
+     "next": "turn it a quarter: what is the difference?"
+    },
+    {
+     "see": "the bridge falls when one coin is laid at the side",
+     "means": "it tips, it does not break",
+     "next": "lay the coins in the middle, or in a small cup"
+    }
+   ],
+   "safety": "coins and beans: choking risk for a child under 3 or one who mouths things; a coin swallowed, or maybe swallowed: call a doctor at once, also when child seems fine; if it could have been a button battery: emergency room at once; trouble breathing, cannot cough or talk: 911 at once; no bean in nose or ear: a bean there swells, do not poke, get medical help at once | paper only, no plates or glasses as a load"
+  },
+  {
+   "id": "job-interview",
+   "can": "job",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "a bridge for toy cars, as long as your arm",
+      "need": "stiff and strong; the look does not matter",
+      "bad": "a towel would sag"
+     },
+     {
+      "job": "a cover for a rainy walk with a doll or toy",
+      "need": "keeps water out and bends",
+      "bad": "a paper napkin soaks through"
+     },
+     {
+      "job": "a spoon for stirring hot soup",
+      "need": "stiff, does not melt, passes on warmth slowly",
+      "bad": "thin plastic can soften"
+     },
+     {
+      "job": "something soft to pack around an egg in a box",
+      "need": "gives way and springs back",
+      "bad": "pebbles would crack it"
+     }
+    ]
+   },
+   "materials": "six solid things from home, such as cloth, wood, a metal spoon, foil, a sponge, a plastic bag, cardboard, paper",
+   "setup": "you are the boss with a job: {job}",
+   "ask": "each thing applies for the job, and child speaks for it: I am a ..., I am ..., so I can ... | you ask back: what are you bad at? | child decides and gives the reason | what the job needs: {need} | {bad} | ask: could two of them do it better together?",
+   "watch": [
+    {
+     "see": "names a property and what it does for the job",
+     "means": "has the idea of choosing a material",
+     "next": "ask: who would be the worst one? why?"
+    },
+    {
+     "see": "says: because it is good",
+     "means": "sees it, and has no word yet",
+     "next": "ask: what would you see if you pressed, bent or wetted it?"
+    },
+    {
+     "see": "chooses something odd and gives a reason",
+     "means": "a reason counts more than the choice",
+     "next": "test it on a small scale"
+    },
+    {
+     "see": "speaks for all six at length",
+     "means": "good practice in finding words",
+     "next": "ask: only one property each"
+    }
+   ],
+   "safety": "talk and try with dry, cool things only: nothing hot, no real soup | plastic bag never over a head; you hold it and put it away | egg: only pretend, or a cooked one"
+  }
+ ],
+ "left_out": {
+  "the scale of hardness with numbers": "later",
+  "warmth passing through things": "later"
+ },
+ "sources": [
+  "https://www.nps.gov/articles/mohs-hardness-scale.htm",
+  "https://edu.rsc.org/resources/states-of-matter-beyond-appearances/4017762.article"
+ ]
+}

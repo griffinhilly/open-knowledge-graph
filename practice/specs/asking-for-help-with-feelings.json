@@ -1,0 +1,412 @@
+{
+ "topic": "asking-for-help-with-feelings",
+ "understand": {
+  "what": "a feeling can be shared: a grown-up can come, listen, hold or help",
+  "when": "any time; it need not be big first, and child need not know its name",
+  "how": "words, a sign, crying, coming close or bringing a toy all count as asking",
+  "kinds": "help can be a hug, company, listening, room, or fixing what went wrong; child can say which, and change their mind",
+  "adult": "it is the grown-up's job to notice and come; child does not have to ask well to get help | grown-ups ask for help too",
+  "no_promise": "help may not make the feeling go away; the company still counts"
+ },
+ "can": {
+  "say": {
+   "claim": "produce",
+   "does": "finds words for a toy that needs someone"
+  },
+  "sign": {
+   "claim": "produce",
+   "does": "agrees on a sign with an adult, may use it"
+  },
+  "kind": {
+   "claim": "transfer",
+   "does": "works out which kind of help a toy wants"
+  },
+  "allow": {
+   "claim": "explain",
+   "does": "answers a toy's reasons for not asking"
+  },
+  "see": {
+   "claim": "recognize",
+   "does": "sees an adult ask another adult"
+  },
+  "real": {
+   "claim": "produce",
+   "does": "is met with company in a hard moment, asked or not"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "pip-calls-someone",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "Pip lies in bed, and the room feels very dark",
+      "words": "\"I am scared. Please stay a bit.\""
+     },
+     {
+      "event": "Pip misses someone who is away",
+      "words": "\"I am sad. Please sit with me.\""
+     },
+     {
+      "event": "Pip is so angry that its feet want to kick",
+      "words": "\"I am so angry. Please help me.\""
+     },
+     {
+      "event": "it is a noisy party, and Pip feels all mixed up",
+      "words": "\"I do not feel good. I want to go out with you.\""
+     }
+    ]
+   },
+   "materials": "a toy as Pip | a second toy as the grown-up, a few steps away",
+   "setup": "act out: {event} | the grown-up toy cannot see it from there",
+   "ask": "ask: how can Pip get the grown-up to come? you be Pip | when Pip calls, says or shows it, the grown-up toy comes at once, stays, and says: I am glad you told me | words that would work: {words}",
+   "watch": [
+    {
+     "see": "calls, or says what Pip feels or needs",
+     "means": "turns a feeling into asking",
+     "next": "ask: what does Pip want the grown-up to do now?"
+    },
+    {
+     "see": "says only: help, or: come",
+     "means": "enough to be heard | no feeling word is needed",
+     "next": "the toy comes and says: I am here; do you want to tell me?"
+    },
+    {
+     "see": "has Pip cry, or walk over and lean on the grown-up",
+     "means": "a true way of asking",
+     "next": "the toy says: I see you need me"
+    },
+    {
+     "see": "has Pip sort it out alone",
+     "means": "may like a strong Pip, or not think of asking",
+     "next": "say: Pip can; what if it is still hard after that?"
+    },
+    {
+     "see": "has Pip hit or kick",
+     "means": "plays out the feeling",
+     "next": "the toy stops it kindly: I will not let you hit; I will stay with you"
+    }
+   ],
+   "safety": "pretend only"
+  },
+  {
+   "id": "our-help-sign",
+   "can": "sign",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sign": [
+      "a hand on your arm",
+      "two squeezes of your hand",
+      "a certain toy put in your lap",
+      "one funny word you both choose"
+     ],
+     "when": [
+      "at breakfast",
+      "on the way home",
+      "before the bedtime story"
+     ]
+    }
+   },
+   "materials": "none, or the toy you choose",
+   "setup": "a calm moment {when}",
+   "ask": "say: sometimes a feeling is there and the words are not; we could have a sign that means: I need you | one idea: {sign} | child chooses this or another | try it out: child gives the sign, you stop, get down low and say: I am here | then you give it and child answers in any way",
+   "watch": [
+    {
+     "see": "chooses a sign and tries it",
+     "means": "likes having a way without words",
+     "next": "answer it every time you can; if you cannot at once, touch back and say when"
+    },
+    {
+     "see": "gives it all day for fun",
+     "means": "is finding out if it works",
+     "next": "answer it, short and friendly; it gets less by itself in most games"
+    },
+    {
+     "see": "forgets it when upset",
+     "means": "upset makes everything harder to remember",
+     "next": "do not wait for it; go to child"
+    },
+    {
+     "see": "does not want one",
+     "means": "allowed",
+     "next": "say: you can always just come"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "child never needs the sign to get help; crying or calling is enough | no score"
+  },
+  {
+   "id": "not-that-kind-of-help",
+   "can": "kind",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "Pip's boat is broken, and Pip cries",
+      "does": "says: we can glue it, fetch the glue!",
+      "wants": "a hug first, the glue later"
+     },
+     {
+      "event": "Pip is very cross with Mo",
+      "does": "hugs Pip tightly",
+      "wants": "no hug; room to stamp, with the grown-up close by"
+     },
+     {
+      "event": "Pip is worried about a new class",
+      "does": "says: you will be fine!",
+      "wants": "to hear what will happen there, step by step"
+     },
+     {
+      "event": "Pip is sad because a friend moved away",
+      "does": "tells a funny joke",
+      "wants": "someone to sit there and listen"
+     }
+    ]
+   },
+   "materials": "a toy as Pip | a second toy as the grown-up",
+   "setup": "act out: {event} | Pip asks for help | the grown-up toy {does}",
+   "ask": "Pip says: thank you, but that is not it | ask: what could Pip say now? and what could the grown-up ask? | child plays one of them or both | then Pip tells: I want {wants} | answer: Pip can say which help it wants, and the grown-up can ask: a hug, company, or help to fix it?",
+   "watch": [
+    {
+     "see": "has Pip say what it wants instead",
+     "means": "knows that help comes in kinds",
+     "next": "ask: and if Pip does not know which?"
+    },
+    {
+     "see": "has the grown-up ask Pip",
+     "means": "sees that a helper can find out",
+     "next": "Pip answers; play it on"
+    },
+    {
+     "see": "has Pip put up with it",
+     "means": "may think that help must be taken as it comes",
+     "next": "say: Pip may say, not that one, please"
+    },
+    {
+     "see": "finds something else that fits Pip",
+     "means": "a good idea of own",
+     "next": "ask Pip: is that it? Pip may say yes"
+    }
+   ],
+   "safety": "pretend only"
+  },
+  {
+   "id": "pip-does-not-dare",
+   "can": "allow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thought": "it is only a little feeling",
+      "answer": "small ones count too; nobody has to wait until it is big"
+     },
+     {
+      "thought": "they will be cross with me",
+      "answer": "having a feeling is not naughty, and asking for help is not either"
+     },
+     {
+      "thought": "they are busy",
+      "answer": "Pip may interrupt; if it cannot be this minute, the grown-up says when"
+     },
+     {
+      "thought": "big ones do it alone",
+      "answer": "grown-ups ask for help as well"
+     },
+     {
+      "thought": "I do not know what it is",
+      "answer": "Pip can come without a word for it"
+     }
+    ]
+   },
+   "materials": "a toy as Pip | a cushion | a second toy as the grown-up",
+   "setup": "Pip sits behind the cushion and feels bad | Pip thinks: {thought}; so I will not say anything",
+   "ask": "ask: what would you tell Pip? | child tells Pip | one answer: {answer} | then let Pip go to the grown-up, who listens",
+   "watch": [
+    {
+     "see": "tells Pip to go and say it",
+     "means": "sees asking as allowed",
+     "next": "ask: how could Pip start?"
+    },
+    {
+     "see": "agrees with Pip",
+     "means": "may have met this in life",
+     "next": "say: I hear you; with me you can always try, also when I look busy"
+    },
+    {
+     "see": "goes and comforts Pip",
+     "means": "is a good friend",
+     "next": "say: that helps; and who is the grown-up for this?"
+    },
+    {
+     "see": "says: I do that too",
+     "means": "tells you something of own",
+     "next": "listen; say: I am glad you told me; no more questions than child wants"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "stop when child wants"
+  },
+  {
+   "id": "i-ask-someone-too",
+   "can": "see",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mine": "I had a long day, and I feel worn out",
+      "who": "I will call a friend and talk a bit"
+     },
+     {
+      "mine": "I am nervous about tomorrow",
+      "who": "I will ask someone how they do it"
+     },
+     {
+      "mine": "I am sad that our visitor has left",
+      "who": "I will ask for a hug from another grown-up, or write to our visitor"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "a small true moment of your own, such as: {mine}",
+   "ask": "say it aloud: {mine}; {who} | do it where child can notice, a grown-up helping a grown-up | later say in one sentence how it was | child has no job in this",
+   "watch": [
+    {
+     "see": "asks about it",
+     "means": "is interested in how grown-ups do it",
+     "next": "one true, short answer"
+    },
+    {
+     "see": "wants to help or hugs you",
+     "means": "cares",
+     "next": "say: thank you, that is kind; the rest is for grown-ups"
+    },
+    {
+     "see": "looks worried",
+     "means": "may think it is big, or their fault",
+     "next": "say: it is a small thing, it is not about you, and I have help"
+    },
+    {
+     "see": "takes no notice",
+     "means": "has perhaps heard it all the same",
+     "next": "leave it"
+    }
+   ],
+   "safety": "small things only; child is not your helper with grown-up worries"
+  },
+  {
+   "id": "you-came-to-me",
+   "can": "real",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "offer": [
+      "a hug",
+      "sitting beside you",
+      "going somewhere quieter together",
+      "telling me about it, or not telling"
+     ]
+    }
+   },
+   "materials": "yourself",
+   "setup": "child is upset and comes, calls, or only cries | stop anything that could hurt someone | get down low | if child has not come, you go",
+   "ask": "say: I am glad you came; or, if you went to child: I saw you, so I came | then few words | offer one thing: {offer} | wait | no: why did you not say so before; no: use your words",
+   "watch": [
+    {
+     "see": "takes the offer",
+     "means": "lets you help",
+     "next": "stay as long as you can; no hurry to cheer up"
+    },
+    {
+     "see": "wants something else",
+     "means": "knows what would help more",
+     "next": "do that if it is safe"
+    },
+    {
+     "see": "pushes you away",
+     "means": "may need room, and you nearby",
+     "next": "say: I am over here; come when you like"
+    },
+    {
+     "see": "cannot say what it is",
+     "means": "common; the word may never come",
+     "next": "say: we do not need to know; I will stay"
+    },
+    {
+     "see": "cries more now that you are here",
+     "means": "may have held it back until you came",
+     "next": "stay; it is no sign that you did it wrong"
+    },
+    {
+     "see": "is upset very often, or for very long",
+     "means": "worth a word with someone who knows children's health",
+     "next": "talk to child's doctor"
+    },
+    {
+     "see": "says they want to die, or want to hurt themselves",
+     "means": "some young children do say this; it does not always mean what an adult would mean | always taken seriously, also when it seems a joke",
+     "next": "911 or the emergency room now if child has hurt themselves or is in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if child is hard to wake, has a seizure or struggles to breathe | then: stay calm and keep child with you; do not leave child alone | say: I am glad you told me; I will help you | ask once, calmly, in plain words: what do you mean? what made you feel like that? | do not say: you do not mean that | call or text 988 in the US, day or night, for advice as a parent or carer, and call child's doctor today | with child beside you, or with another grown-up's help, put out of reach: all medicines, cleaning products, sharp things, cords, ropes and belts | guns: out of the home if possible; if not, unloaded, locked, bullets locked apart"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no score | never make a hug or help depend on asking nicely or on calming down"
+  }
+ ],
+ "left_out": {
+  "asking for help with a stuck thing, or when lost": "asking-for-help has it",
+  "calling a grown-up when scared at night": "feeling-scared has a card for it",
+  "who the trusted grown-ups are, and telling again": "feeling-safe-and-trust has it",
+  "finding the feeling word": "naming-your-feelings has it",
+  "score for asking": "help does not depend on it",
+  "any screen task": "choosing a sentence shows that the rule is known, not that child asks"
+ }
+}

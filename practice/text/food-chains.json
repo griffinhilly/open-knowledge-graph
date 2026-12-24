@@ -1,0 +1,150 @@
+{
+ "title": "Food chains",
+ "intro": "Your child is learning that in a food chain the arrow shows where the food goes, from the one that is eaten into the one that eats. The first living link makes its own food, and the energy comes from sunlight.",
+ "errors": {
+  "forgets-the-decomposers": {
+   "means": "Your child may think dead things just vanish, since the small workers cannot be seen.",
+   "next": "Ask, \"Why is the forest floor not full of last year's dead things?\""
+  },
+  "reads-the-arrow-backward": {
+   "means": "Your child may read the arrow as \"eats\". Many children draw it from the eater to the food.",
+   "next": "Say the arrow aloud as \"goes into\"."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way round, or started from the end.",
+   "next": "Ask, \"Which one is at the very start?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the start and the end but not the middle.",
+   "next": "Ask, \"Could this step happen if that one had not happened yet?\""
+  },
+  "thinks-fungi-make-food": {
+   "means": "Your child may put fungi with the plants because they grow in one place.",
+   "next": "Ask, \"Does it need light?\""
+  },
+  "thinks-hunters-need-no-plants": {
+   "means": "Your child may be looking at one link only.",
+   "next": "Ask, \"What did its food eat?\""
+  },
+  "thinks-one-chain-is-all": {
+   "means": "Your child may think each animal has just one food, or that chains have a fixed length. Drawings often show one chain of three.",
+   "next": "Ask, \"What else does a fox eat?\""
+  },
+  "thinks-plants-eat-soil": {
+   "means": "Your child may think plants take their food from soil. This is very common, and the word plant food adds to it.",
+   "next": "Ask, \"Why does the pot not get empty?\""
+  },
+  "thinks-the-last-one-gets-it-all": {
+   "means": "Your child may mix up strength and energy.",
+   "next": "Ask, \"How much grass does one hawk need, by way of the others?\""
+  },
+  "wrong-role": {
+   "means": "Your child may not know this one.",
+   "next": "Ask, \"Does it need light, does it eat, or does it live on dead things?\""
+  }
+ },
+ "lines": {
+  "role": "How does it get its food? Tap one. Then tap the check mark.",
+  "role.maker": "It makes its own food from light, water and air.",
+  "role.eater": "It eats plants or other animals.",
+  "role.rotter": "It breaks down dead things and lives on them. Minerals go back to soil or water.",
+  "meadow": "Here is a food chain in a meadow. Start with the one that makes food. Tap them in order. Then tap the check mark.",
+  "meadow.why": "Each one is eaten by the next. The arrows point the same way, to the eater.",
+  "lake": "Here is a food chain in a lake. Start with the one that makes food. Tap them in order. Then tap the check mark.",
+  "lake.why": "Tiny algae make food from light and feed all the rest.",
+  "cold-sea": "Here is a food chain in a cold sea. Start with the one that makes food. Tap them in order. Then tap the check mark.",
+  "cold-sea.why": "Tiny algae are the grass of the sea.",
+  "desert": "Here is a food chain in an American desert. Start with the one that makes food. Tap them in order. Then tap the check mark.",
+  "desert.why": "The rat eats the seeds, the snake eats the rat, and the hawk eats the snake.",
+  "chain-why.arrow": "What does the second arrow say? Tap one. Then tap the check mark.",
+  "chain-why.arrow.why": "The arrow shows where the food goes: into the one that eats.",
+  "chain-why.backward": "What is wrong? Tap one. Then tap the check mark.",
+  "chain-why.backward.why": "The food goes from the grain into the mouse, and from the mouse into the owl.",
+  "chain-why.no-algae": "What about the whales? Tap one. Then tap the check mark.",
+  "chain-why.no-algae.why": "Without makers, there is nothing at the start of the chain.",
+  "chain-why.top": "What then? Tap one. Then tap the check mark.",
+  "chain-why.top.why": "Beetles, fungi and bacteria live on it, and minerals go back to the plants.",
+  "chain-why.why-few": "Why only one hawk? Tap one. Then tap the check mark.",
+  "chain-why.why-few.why": "Each animal uses up most of its food for moving, warmth and living. Only a small part is passed on.",
+  "chain-why.fewer-rabbits": "What will the foxes do? Tap one. Then tap the check mark.",
+  "chain-why.fewer-rabbits.why": "Most animals eat more than one thing. So real chains are joined into a web.",
+  "chain-why.soil-food": "Where did most of its food come from? Tap one. Then tap the check mark.",
+  "chain-why.soil-food.why": "Leaves make sugar from air and water with the help of light. The soil gives water and minerals, and the minerals weigh only a little.",
+  "chain-why.two-links": "What do you say? Tap one. Then tap the check mark.",
+  "chain-why.two-links.why": "Some chains have two links, and some have five. Very long ones are rare.",
+  "chain-why.sun-first": "What does the first arrow mean? Tap one. Then tap the check mark.",
+  "chain-why.sun-first.why": "The sun is not a living link. It brings the energy, and grass is the first living one."
+ },
+ "tasks": {
+  "maker-eater-decomposer": {
+   "title": "Who does what",
+   "about": "This checks whether your child can tell makers, eaters and decomposers apart."
+  },
+  "who-feeds-whom": {
+   "title": "Who feeds whom",
+   "about": "This checks whether your child can put a food chain in order."
+  },
+  "read-the-arrows": {
+   "title": "Read the arrows",
+   "about": "This checks whether your child can read the arrows and follow a change."
+  },
+  "dinner-back-to-the-sun": {
+   "title": "Dinner to sunlight",
+   "materials": "Paper and a pencil.",
+   "setup": "Talk about this meal, real or drawn: {food}.",
+   "say": "\"What is each part made of? Where did that get its food?\" Go back until you reach something that makes its own food. Draw it with arrows that point to the one who eats, with your child at the end. Answer: {ans}. Ask, \"Where does the energy come from at the very start?\" It is light from the sun. Then ask, \"Can you find a food that does not go back to a plant or to algae?\" This one is hard: water and salt do not, but they give no energy.",
+   "watch": [
+    {
+     "see": "Goes back to a plant and to light.",
+     "means": "Your child may see that all of us live on makers.",
+     "next": "Ask, \"Which part had the longest chain?\""
+    },
+    {
+     "see": "Stops at the store or the refrigerator.",
+     "means": "That is where food is seen.",
+     "next": "Ask, \"And before it came to the store?\""
+    },
+    {
+     "see": "Points the arrows from the eater to the food.",
+     "means": "This is the usual mistake: it follows who does something.",
+     "next": "Say, \"The arrow means goes into.\""
+    },
+    {
+     "see": "A food in the meal is not eaten in your home.",
+     "means": "That is fine.",
+     "next": "Take what you ate today."
+    }
+   ],
+   "safety": "Talk about where food comes from. No food is good or bad."
+  },
+  "ten-cups-one-drop": {
+   "title": "Ten cups, one drop",
+   "materials": "A big bowl, three plastic cups, a measuring cup, one liter or four cups of water, a spoon and a teaspoon.",
+   "setup": "The water is the energy in the food. The chain is {chain}.",
+   "say": "Put one liter in the bowl: that is in the first link. \"About one tenth goes on to the next one. The rest is used up for living, lost as warmth or never eaten.\" Your child measures 100 milliliters into the first cup, then 10 milliliters (two teaspoons) into the second, then about 1 milliliter (a fifth of a teaspoon, about twenty drops) into the third. Ask, \"How much is left for the last one?\" Then, \"Why are there so few big hunters? What would happen with a fifth link?\" Say, \"One tenth is a rough number. It differs a lot.\"",
+   "watch": [
+    {
+     "see": "Says there is too little left for many hunters.",
+     "means": "Your child may see why chains are short.",
+     "next": "Ask, \"If there were two of the last one, how much more of the first one would they need?\" Twice as much."
+    },
+    {
+     "see": "Says the last one is strongest, so it has the most.",
+     "means": "Your child may mix up strength and amount of food.",
+     "next": "Compare the bowl and the cup again."
+    },
+    {
+     "see": "Thinks the lost part is gone from the world.",
+     "means": "This is a good question.",
+     "next": "Say, \"It became warmth and movement.\""
+    },
+    {
+     "see": "The water does not come out right.",
+     "means": "That is fine: it is a rough picture.",
+     "next": "Use drops: a hundred, ten, one."
+    }
+   ],
+   "safety": "Use plastic, not glass. Wipe up spills. With a small child about, stay beside the water. Empty the bowl at once after."
+  }
+ }
+}

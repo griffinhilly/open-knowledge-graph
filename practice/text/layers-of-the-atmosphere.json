@@ -1,0 +1,187 @@
+{
+ "title": "Layers of the atmosphere",
+ "intro": "Your child is learning the layers of the air from the ground up, what happens in each, and why it gets colder or warmer as you go higher.",
+ "errors": {
+  "does-not-see-what-ozone-does": {
+   "means": "Your child may mix up ozone with clouds or with warming.",
+   "next": "Say, \"Ozone takes up ultraviolet light, the kind that burns skin.\""
+  },
+  "mixes-hot-and-warming": {
+   "means": "For us hot means that it warms us, so your child may think thin hot air would burn at once.",
+   "next": "Ask, \"In a hot oven, which would burn your hand at once, the air or the tray?\""
+  },
+  "puts-it-too-high": {
+   "means": "Your child may think that everything up there is space.",
+   "next": "Ask, \"Is there weather there? Do birds fly there?\""
+  },
+  "puts-it-too-low": {
+   "means": "Your child may think that all sky is near us.",
+   "next": "Ask, \"Could an airplane get there?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way round, or started from the end.",
+   "next": "Ask, \"Which one is at the very start?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the start and the end but not the middle.",
+   "next": "Ask, \"Could this step happen if that one had not happened yet?\""
+  },
+  "thinks-air-is-the-same-everywhere": {
+   "means": "We cannot see air, so your child may think there is as much high up as down here.",
+   "next": "Ask, \"Why do climbers carry bottles?\""
+  },
+  "thinks-higher-is-warmer": {
+   "means": "It is very natural to think the sun is nearer up there. A few miles are nothing on the way to the sun.",
+   "next": "Ask, \"What lies on top of high mountains?\""
+  },
+  "thinks-there-is-a-lid": {
+   "means": "Drawings show lines, so your child may think the air has a sharp end.",
+   "next": "Say, \"The lines are drawn by people. The air just gets thinner.\""
+  }
+ },
+ "tasks": {
+  "in-which-layer": {
+   "title": "In which layer",
+   "about": "This checks whether your child can put things into the right layer of the air."
+  },
+  "from-the-ground-to-space": {
+   "title": "From ground to space",
+   "about": "This checks whether your child can order things by height."
+  },
+  "why-is-it-so-up-there": {
+   "title": "Why is it so up there",
+   "about": "This checks whether your child can give reasons for warm and cold, thick and thin."
+  },
+  "one-millimeter-per-kilometer": {
+   "title": "One millimeter per kilometer",
+   "materials": "A strip of paper about 75 centimeters long, or sheets taped together, a ruler and pencils in several colors.",
+   "setup": "One millimeter on the paper is one kilometer in the air. The bottom edge is the ground.",
+   "say": "\"Where will the Space Station be? Where does the weather end?\" Put small marks for your bets. Then measure and mark in millimeters. {first}. Top of the troposphere: 12. {last}. Top of the mesosphere: 80. Space Station: about 400. Top of the thermosphere: about 700. \"What surprises you?\" Then ask, \"{q}\"",
+   "watch": [
+    {
+     "see": "Sees how thin the layer with weather is.",
+     "means": "Your child reads a scale, not only a drawing.",
+     "next": "Ask, \"Why do most books draw the layers equally thick?\" (The lowest would be too thin to write in.)"
+    },
+    {
+     "see": "Marks are far from the bets.",
+     "means": "That is the point.",
+     "next": "Compare with a drawing in a book: which one tells what?"
+    },
+    {
+     "see": "Mixes up millimeters and centimeters.",
+     "means": "This is easy to do.",
+     "next": "Say, \"Ten kilometers are one centimeter.\""
+    },
+    {
+     "see": "Asks where the sky stops.",
+     "means": "This is a good question.",
+     "next": "Fade the color toward the top, since there is no line."
+    }
+   ],
+   "values": {
+    "the top of Mount Everest: 9": "The top of Mount Everest: 9",
+    "a jet plane: 11": "A jet plane: 11",
+    "the highest clouds of a great storm: up to about 18": "The highest clouds of a great storm: up to about 18",
+    "the top of the stratosphere: 50": "Top of the stratosphere: 50",
+    "a shooting star: about 80": "A shooting star: about 80",
+    "the start of space, as people agreed: 100": "The start of space, as people agreed: 100",
+    "how thick is the layer with all our weather, compared with the whole strip? (a finger's width of 70 centimeters)": "How thick is the layer with all our weather, compared with the whole strip? (A finger's width of 70 centimeters.)",
+    "how far would you have to go for the Moon? (about 384 meters: a few streets away)": "How far would you have to go for the Moon? (About 384 meters: a few streets away.)",
+    "how big would the Earth be on this scale? (nearly 13 meters across: as long as a bus)": "How big would the Earth be on this scale? (Nearly 13 meters across: as long as a bus.)"
+   }
+  },
+  "the-squeezed-pile": {
+   "title": "The squeezed pile",
+   "materials": "You need {stuff}, and a ruler.",
+   "setup": "Measure how thick one of them is when it lies alone. Then make a pile.",
+   "say": "\"Each one is a part of the air, and the bottom is where we live.\" Ask, \"Which one is squeezed the most? Why?\" Measure the lowest and the highest, or feel with a hand between them. Usually {measure}. \"What presses on the lowest? And on the top one?\" (All the others. Nothing.) \"So where is the air thickest? What is it like for a climber who goes up the pile?\"",
+   "watch": [
+    {
+     "see": "Says the air above presses on the air below.",
+     "means": "Your child may know why it thins out.",
+     "next": "Ask, \"Does the pile have a sharp top? Does the air?\" (The pile yes, the air no. This is a limit of the model.)"
+    },
+    {
+     "see": "Says air weighs nothing.",
+     "means": "Nearly everybody thinks so.",
+     "next": "Say, \"The air in an ordinary room weighs about as much as a grown person.\""
+    },
+    {
+     "see": "Asks why we are not squashed.",
+     "means": "This is a very good question.",
+     "next": "Say, \"The air inside us presses back just as strongly.\""
+    },
+    {
+     "see": "Jumps on the pile.",
+     "means": "Of course.",
+     "next": "That is fine on the floor, one at a time. Then build it again."
+    }
+   ],
+   "safety": "Keep the pile on the floor, no higher than the hip, with nobody under it and nothing over a face. Do not do it with a baby near. Clear the floor round it."
+  },
+  "mend-the-sky-idea": {
+   "title": "Mend the sky idea",
+   "materials": "Nothing, or paper to draw on.",
+   "setup": "Read the idea aloud as if a friend had said it.",
+   "say": "\"A friend says, {idea}.\" Ask, \"Is that right? What would you tell your friend?\" Answer: {ans}. Then ask, \"{ask}\"",
+   "watch": [
+    {
+     "see": "Answers with a reason or a drawing.",
+     "means": "Your child can use the idea, not only the names.",
+     "next": "Ask, \"How could one test that?\" (With a balloon and a thermometer, for example.)"
+    },
+    {
+     "see": "Agrees with the friend.",
+     "means": "Most people do, since the ideas sound right.",
+     "next": "Ask, \"What do you know that does not fit?\" (Snow on mountains, for example.)"
+    },
+    {
+     "see": "Says no, but not why.",
+     "means": "Your child has heard it.",
+     "next": "Draw the layers together and find the place."
+    }
+   ],
+   "safety": "Never look at the sun, also not through a telescope or a camera.",
+   "values": {
+    "the higher you go, the warmer it gets, because you come closer to the sun": "The higher you go, the warmer it gets, because you come closer to the sun",
+    "astronauts in the Space Station float because there is no pull from the Earth up there": "Astronauts in the Space Station float because there is no pull from the Earth up there",
+    "the thermosphere is over a thousand degrees, so a hand there would catch fire": "The thermosphere is over a thousand degrees, so a hand there would catch fire",
+    "the ozone hole is a hole in the sky through which air gets out": "The ozone hole is a hole in the sky through which air gets out",
+    "in which layers does it get warmer all the same? what warms them? (the stratosphere, by ozone; the thermosphere, by the strongest rays of the sun)": "In which layers does it get warmer all the same? What warms them? (The stratosphere, by ozone, and the thermosphere, by the strongest rays of the sun.)",
+    "what would happen if the station stopped moving sideways? (it would fall straight down)": "What would happen if the station stopped moving sideways? (It would fall straight down.)",
+    "where do you know something very hot that hardly warms you? (a tiny spark is very hot, but holds little heat; do not try it)": "Where do you know something very hot that hardly warms you? (A tiny spark is very hot, but holds little heat. Do not try it.)",
+    "what have countries done about it? (they stopped making most of the gases that harm ozone, and it is slowly getting better)": "What have countries done about it? (They stopped making most of the gases that harm ozone, and it is slowly getting better.)"
+   }
+  }
+ },
+ "lines": {
+  "air-layer": "In which layer of the air is this? Tap one. Then tap the check mark.",
+  "air-layer.tropo": "The lowest layer holds most of the air, nearly all clouds and nearly all weather.",
+  "air-layer.strato": "This layer is above the weather. Here the ozone layer takes up ultraviolet light.",
+  "air-layer.meso": "This is the third layer. The air is very thin, but most shooting stars glow here.",
+  "air-layer.thermo": "The air here is so thin that a space station can fly through it.",
+  "up-and-up": "Go from the lowest to the highest. Tap them in order. Then tap the check mark.",
+  "up-and-up.why": "Everest is about 9 kilometers high, and ozone about 15 to 35. Shooting stars burn at 50 to 100. The space station is near 400, the Moon 384,000.",
+  "layer-names": "Put the layers of the air in order, from the ground up. Tap them in order. Then tap the check mark.",
+  "layer-names.why": "Weather is below, then ozone, shooting stars, northern lights and the thin edge of space.",
+  "air-why.mountain": "Why is it colder up there? Tap one. Then tap the check mark.",
+  "air-why.mountain.why": "Air that rises has less air pressing on it. It spreads out, and that cools it.",
+  "air-why.ozone-warm": "What warms it? Tap one. Then tap the check mark.",
+  "air-why.ozone-warm.why": "Ozone takes up ultraviolet light and turns it into heat.",
+  "air-why.hot-thin": "How can that be? Tap one. Then tap the check mark.",
+  "air-why.hot-thin.why": "Each bit of gas is very fast, which counts as hot. So few hit the thermometer that they hardly warm it.",
+  "air-why.edge": "What is wrong with it? Tap one. Then tap the check mark.",
+  "air-why.edge.why": "People chose about 100 kilometers as the start of space. The air itself has no edge there.",
+  "air-why.jet": "What is good about that height? Tap one. Then tap the check mark.",
+  "air-why.jet.why": "Thin air slows the plane less. The cabin has pressed air, since people could not breathe outside.",
+  "air-why.everest": "Why? Tap one. Then tap the check mark.",
+  "air-why.everest.why": "The mix is nearly the same as down here. Each breath holds only about a third as much.",
+  "air-why.no-ozone": "What would reach the ground more? Tap one. Then tap the check mark.",
+  "air-why.no-ozone.why": "There would be more sunburn and harm to eyes, skin and plants. The ozone layer does not make weather.",
+  "air-why.shooting-star": "Why does it glow? Tap one. Then tap the check mark.",
+  "air-why.shooting-star.why": "The air in front of it is squeezed and gets very hot. Most bits are gone before coming lower.",
+  "air-why.most-air": "Where is most of it? Tap one. Then tap the check mark.",
+  "air-why.most-air.why": "About three quarters is in the troposphere. The air above presses the air below together."
+ }
+}

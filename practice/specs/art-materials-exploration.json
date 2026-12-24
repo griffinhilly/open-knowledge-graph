@@ -1,0 +1,63 @@
+{
+ "topic": "art-materials-exploration",
+ "understand": {
+  "marks": "each material feels different and makes different marks",
+  "many": "one material can make many kinds of marks",
+  "anything": "things around the home can make marks too | nothing costly is needed"
+ },
+ "can": {
+  "try": {"claim": "produce", "does": "tries more than one way to use a material"},
+  "change": {"claim": "explain", "does": "tells or shows what changed when a material met water, a rub or a new surface"},
+  "detect": {"claim": "recognize", "does": "finds out by testing which material made a mark"},
+  "hunt": {"claim": "transfer", "does": "finds and tries mark-makers that are not art supplies"}
+ },
+ "errors": {},
+ "tasks": [
+  {"id": "one-tool-many-marks", "can": "try", "mode": "MAKE", "judge": "nobody", "medium": "adult", "level": 1, "gen": "adultCard",
+   "params": {"slots": {"tool": ["a crayon", "a piece of chalk", "a washable marker", "a pencil"], "surface": ["cardboard", "a paper bag", "old newspaper", "plain paper"]}},
+   "materials": "{tool} | {surface}, taped down", "setup": "only this one tool today",
+   "ask": "say: I wonder how many different marks this can make | then wait and watch | if stuck, adult tries one: tiny taps, or very lightly",
+   "watch": [
+    {"see": "presses hard, soft, on the side, in dots", "means": "finding out what the tool can do", "next": "say what you see: this one is thick, this one is faint"},
+    {"see": "makes one kind of mark again and again", "means": "may be enjoying just that", "next": "leave it; another day change the surface"},
+    {"see": "says finished after a moment", "means": "finished is the child's call", "next": "offer to keep it; put the tool where child can reach it"}],
+   "safety": "washable, child-safe materials | caps, chalk and crayon bits and marker caps: choking risk under 3 or if child mouths things | pencil: sit down to use it"},
+  {"id": "what-happens-if", "can": "change", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"rows": [{"first": "draw with a wax crayon, pressing hard", "then": "brush watery paint over it", "happens": "the paint slides off the wax, so the line shows through", "need": "a wax crayon that shows up on the sheet, watery paint in another color, a brush"}, {"first": "draw with a washable marker", "then": "brush plain water over it", "happens": "the line spreads and blurs", "need": "a washable marker, water, a brush"}, {"first": "draw with chalk", "then": "rub it with a finger", "happens": "it smudges into a soft cloud", "need": "chalk in a color that shows up on the sheet"}, {"first": "draw with chalk on a dry piece", "then": "draw the same on a wet piece", "happens": "the wet line is often darker or brighter", "need": "chalk in a color that shows up on the sheet, water and a brush to wet one piece first"}], "slots": {"sheet": ["cardboard", "thick paper"]}, "avoid": [{"first": "draw with a washable marker", "sheet": "cardboard"}]},
+   "materials": "{need} | two pieces of {sheet}", "setup": "child does the steps, adult helps",
+   "ask": "first: {first} | ask: what do you think will happen if we {then}? | do it | ask: what happened? | adult note: {happens}",
+   "watch": [
+    {"see": "tells or shows what changed", "means": "notices what the material does", "next": "ask: what else could we try it with?"},
+    {"see": "is surprised", "means": "may have expected something else", "next": "do it again: same or different?"},
+    {"see": "says nothing, does it again", "means": "testing without words", "next": "say what you see, no question"},
+    {"see": "turns it into a picture", "means": "has moved on to making", "next": "let the picture lead"}],
+   "safety": "washable, child-safe materials | caps, chalk and crayon bits and marker caps: choking risk under 3 or if child mouths things | wipe up spills | chalk dust: do not blow it"},
+  {"id": "mark-detective", "can": "detect", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"rows": [{"a": "a crayon", "b": "a washable marker", "tell": "crayon is waxy with gaps; marker is smooth and even"}, {"a": "a pencil", "b": "a brush with paint", "tell": "pencil is thin and gray; paint is wide with brush streaks, and wet at first"}, {"a": "a piece of chalk", "b": "a crayon", "tell": "chalk smudges when rubbed; crayon hardly does"}], "slots": {"mark": ["a long wavy line", "a patch filled in", "a zigzag"]}, "swap": ["a", "b"], "avoid": [{"a": "a pencil", "mark": "a patch filled in"}, {"a": "a brush with paint", "mark": "a patch filled in"}]},
+   "materials": "{a} | {b} | similar colors if possible | paper", "setup": "child closes eyes or turns away | adult makes {mark} with {a} | put both tools down, side by side",
+   "ask": "ask: which one made this? | let child test both tools on the paper first | ask: how did you find out? | answer: {a} | how to tell: {tell}",
+   "watch": [
+    {"see": "tests both and compares the marks", "means": "uses marks as clues", "next": "swap: child makes the mark, adult is the detective"},
+    {"see": "picks right, cannot say how", "means": "may see it, or may be lucky", "next": "play three more rounds"},
+    {"see": "picks a favorite", "means": "may be choosing, not comparing", "next": "make both marks side by side, look and touch"},
+    {"see": "peeks", "means": "wants to win", "next": "laugh, let child hide the next one"}],
+   "safety": "washable, child-safe materials | caps, chalk and crayon bits and marker caps: choking risk under 3 or if child mouths things | pencil: sit down to use it"},
+  {"id": "mark-maker-hunt", "can": "hunt", "mode": "MAKE", "judge": "nobody", "medium": "adult", "level": 3, "gen": "adultCard",
+   "params": {"slots": {"finds": ["a sponge and a fork", "a leaf and a jar lid", "a scrap of cloth and a cardboard tube"], "stuff": ["a little washable paint", "water on dry pavement", "damp sand"]}},
+   "materials": "{finds} | {stuff} | paper if using paint", "setup": "outdoors, or on an old towel | start with {finds}, then child finds one more thing",
+   "ask": "say: these are not for drawing. I wonder what marks they make | let child lead",
+   "watch": [
+    {"see": "presses, drags, rolls or prints", "means": "trying the thing in several ways", "next": "say what you notice, ask nothing"},
+    {"see": "goes looking for other things", "means": "has the idea that many things can make marks", "next": "make a small box of finds for next time"},
+    {"see": "wants a brush or crayon", "means": "knows what they like", "next": "give it; use both together"},
+    {"see": "does not want messy hands", "means": "some children dislike the feel", "next": "offer a tool with a handle"}],
+   "safety": "washable, child-safe materials | caps, chalk and crayon bits and marker caps: choking risk under 3 or if child mouths things | fork: adult beside | leaf: a known, safe plant | sand: keep from eyes, avoid places used by cats or dogs | wash hands after | water: stay close | pavement: away from cars; hot sun can make it burn, adult tests with back of hand, use shade or a cool time"}
+ ],
+ "left_out": {
+  "which of these is an art material": "nearly anything can be one",
+  "any score for what is made": "there is no correct picture",
+  "copy a finished model": "teaches copying, not exploring",
+  "screen drawing": "every tool feels the same on glass",
+  "finger paint, clay, cutting, printing": "each has its own topic"
+ }
+}

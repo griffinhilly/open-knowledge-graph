@@ -1,0 +1,213 @@
+{
+ "title": "Waiting and patience",
+ "intro": "Waiting means that something your child wants is not here yet, and patience means getting through the wait without having to like it. Your child can wait and be cross, sad or wriggly all the same.",
+ "errors": {},
+ "tasks": {
+  "i-keep-my-word": {
+   "title": "I keep my word",
+   "materials": "Nothing, or whatever the wait needs.",
+   "setup": "Choose a real, short wait for something your child wants. Your promise: \"{want}.\" Promise only what you know for sure will come.",
+   "say": "Say what comes and when, with an end your child can see or hear: \"{want}, {end}.\" Offer something to do, such as: \"{do}.\" Then keep your word at once, also if your child was loud. Say, \"That was a wait, and here it is.\" No praise is needed for being quiet.",
+   "values": {
+    "I will read you the book": "I will read you the book",
+    "we will play the game together": "We will play the game together",
+    "we will go outside together": "We will go outside together",
+    "find three things that are red": "Find three things that are red",
+    "sing with me": "Sing with me",
+    "help me": "Help me"
+   },
+   "watch": [
+    {
+     "see": "Sings, talks, wriggles or looks away.",
+     "means": "Your child has found a way through.",
+     "next": "Leave it be."
+    },
+    {
+     "see": "Asks again and again.",
+     "means": "The end is hard to picture.",
+     "next": "Show what is left, such as two plates more or one verse more."
+    },
+    {
+     "see": "Cannot do it, and cries or grabs.",
+     "means": "The wait is too long for today.",
+     "next": "Make it shorter. Next time, make it half as long."
+    },
+    {
+     "see": "Did not trust that it would come.",
+     "means": "Your child may have waited in vain before. It happens to us all.",
+     "next": "Make small promises for some days and keep each one."
+    },
+    {
+     "see": "You could not keep your word.",
+     "means": "That is life.",
+     "next": "Say so: \"I said it, and it did not work out. I am sorry.\" Say when it will be."
+    }
+   ],
+   "safety": "No score and no prize for waiting. Do not use this for food when your child is really hungry, or for the toilet, a hurt or a fright. These come at once."
+  },
+  "what-can-pip-do-meanwhile": {
+   "title": "What can Pip do?",
+   "materials": "A toy to be Pip.",
+   "setup": "Say, \"Pip is {place}. It takes a long, long time.\" Pip says, \"I cannot wait any more!\"",
+   "say": "\"What could Pip do in the meantime, right there? Show me with Pip.\" Then ask for one more. Pip could: {could}.",
+   "watch": [
+    {
+     "see": "Finds something that can be done there.",
+     "means": "Your child sees that a wait can be filled.",
+     "next": "Ask, \"Which one would you take along for yourself?\""
+    },
+    {
+     "see": "Says, \"Nothing, just wait.\"",
+     "means": "That is true, and it is long.",
+     "next": "Say, \"Pip tries, and it is hard. What could Pip's eyes do? Pip's voice?\""
+    },
+    {
+     "see": "Has Pip push to the front, shout or run off.",
+     "means": "Your child wants it to be over.",
+     "next": "Ask, \"What happens then?\" Play it, and then find another way."
+    },
+    {
+     "see": "Says Pip is bad at waiting because Pip is cross.",
+     "means": "Your child may think that patient means glad.",
+     "next": "Say, \"Pip may be cross and still wait.\""
+    },
+    {
+     "see": "Has Pip ask how long it takes.",
+     "means": "That is a good idea.",
+     "next": "The grown-up tells Pip, or says, \"I do not know. I will tell you when I do.\""
+    }
+   ]
+  },
+  "you-say-go": {
+   "title": "You say go",
+   "materials": "What your child needs for this: {job}.",
+   "setup": "Swap places, so that today you are the one who has to wait. Your child's job is {job}. You want to {want}.",
+   "say": "\"I would like to {want}. You tell me when. I have to wait.\" Wait and let it show, kindly: wriggle, hum, and ask once, \"Is it soon?\" Say what you do about it: \"I will hum. That makes it easier.\" When your child says go, say \"Thank you\" and do it. Then ask, \"How was it to be the one who says when?\"",
+   "watch": [
+    {
+     "see": "Enjoys it and makes you wait long.",
+     "means": "Being the boss is a treat.",
+     "next": "Wait as long as you can. If you have to stop, say why."
+    },
+    {
+     "see": "Says go at once.",
+     "means": "Your child likes to give, or finds it hard to look on.",
+     "next": "Say, \"That was kind. Try again and let me hum one song.\""
+    },
+    {
+     "see": "Gives you something to do.",
+     "means": "Your child knows what helps.",
+     "next": "Do it. Use the same idea for your child another day."
+    },
+    {
+     "see": "Takes no notice.",
+     "means": "Your child is deep in their own work.",
+     "next": "Sit by. That is what waiting is like."
+    }
+   ],
+   "safety": "No teasing and no pretend crying. Build block towers no higher than your child's chest."
+  },
+  "it-will-not-be-hurried": {
+   "title": "It will not be hurried",
+   "materials": "You need {need}.",
+   "setup": "Set it up together: {start}. It is done when {done}. Lay three spoons in a row and say what each one means: after one song, after the next meal, and not before tomorrow.",
+   "say": "\"Let us bet. When will it be done?\" Your child turns over the spoon for their own bet, and you may bet too. Ask, \"Can we make it hurry by calling to it?\" Try it. Then go away and do something else. Look again after a song, then after the next meal, and tomorrow if it is not done. What you will see: {see}.",
+   "values": {
+    "cardboard | a little water | three spoons": "cardboard, a little water and three spoons",
+    "a clear plastic cup of cold water | food color | three spoons": "a clear plastic cup of cold water, food color and three spoons",
+    "a washcloth | water | three spoons": "a washcloth, water and three spoons"
+   },
+   "watch": [
+    {
+     "see": "Goes off to play and comes back to look.",
+     "means": "Your child can leave a slow thing alone.",
+     "next": "Ask, \"What did it do while we were gone?\""
+    },
+    {
+     "see": "Wants to stay and watch.",
+     "means": "Your child likes to see it happen.",
+     "next": "Stay for one song and tell each other what you see."
+    },
+    {
+     "see": "Has an idea to help it along, such as wind or stirring.",
+     "means": "Your child sees that some things do speed it up.",
+     "next": "Try the idea on a second one and compare."
+    },
+    {
+     "see": "Bets wrong.",
+     "means": "Nobody can know it the first time.",
+     "next": "Say, \"Now we know. What else takes that long?\""
+    },
+    {
+     "see": "Forgets it.",
+     "means": "The wait was no trouble.",
+     "next": "Call your child when it is done."
+    }
+   ],
+   "safety": "Wipe up drips. Food color stains, so a grown-up handles it. Empty the water after."
+  },
+  "call-or-can-it-wait": {
+   "title": "Call now or wait?",
+   "materials": "Two toys, Pip and Lulu, and a third toy to be the grown-up on the phone.",
+   "setup": "Say, \"The grown-up is busy on the phone.\" Then say, \"Pip {one}. Lulu {two}.\"",
+   "say": "\"Who must call the grown-up right now?\" The answer is the one who is hurt, scared, needs the toilet or sees danger; here it is {answer}. Your child lets that one call, loudly. The grown-up drops the phone and comes. {after} Then say, \"With a thing like that you never wait for me, also when I am busy.\"",
+   "values": {
+    "then ask: and what can Pip do meanwhile?": "Then ask, \"And what can Pip do meanwhile?\"",
+    "then ask: and what can Lulu do meanwhile?": "Then ask, \"And what can Lulu do meanwhile?\"",
+    "then all three toys go outside at once and take nothing; supper can wait": "Then all three toys go outside at once and take nothing. Supper can wait."
+   },
+   "watch": [
+    {
+     "see": "Lets the right one call.",
+     "means": "Your child tells a thing that cannot wait from one that can.",
+     "next": "Ask, \"What else would you call me for at once?\""
+    },
+    {
+     "see": "Lets both call.",
+     "means": "Calling is always allowed.",
+     "next": "Say, \"Yes, both may. Who does the grown-up go to first?\""
+    },
+    {
+     "see": "Has both wait.",
+     "means": "Your child may have learned never to interrupt.",
+     "next": "Say, \"Not when somebody is hurt, scared, needs the toilet or sees danger. Let us hear a loud call.\""
+    },
+    {
+     "see": "Says that {calm} cannot wait.",
+     "means": "It matters a lot to your child.",
+     "next": "Say, \"Yes, that matters too. And {urgent}? What happens if nobody comes for that?\""
+    }
+   ],
+   "safety": "Pretend only. Make the loud call away from ears."
+  },
+  "the-same-minute-twice": {
+   "title": "The same minute twice",
+   "materials": "A timer or a phone clock, and what you need for the second minute.",
+   "setup": "Say, \"We wait for one minute, two times, and find out if it is the same.\" Set the timer where your child does not watch it.",
+   "say": "For the first minute, sit and do nothing at all. For the second minute, {do}. Then ask, \"Which one was longer for you?\" Both were the same on the clock. It can seem different to each of you, and any answer is right. Tell your own.",
+   "watch": [
+    {
+     "see": "Says the empty one was longer.",
+     "means": "Many people find that.",
+     "next": "Say, \"Then we know a trick for the next line.\""
+    },
+    {
+     "see": "Says the busy one was longer.",
+     "means": "So it was for your child.",
+     "next": "Say, \"For me it was the other way,\" or \"For me it was the same.\" Take it as it is."
+    },
+    {
+     "see": "Cannot tell.",
+     "means": "Comparing two times is hard.",
+     "next": "Ask only, \"Which one would you like to do again?\""
+    },
+    {
+     "see": "Does not sit through the first.",
+     "means": "A minute of nothing is long.",
+     "next": "Stop there, since that tells you something too. Try it with ten slow breaths."
+    }
+   ],
+   "safety": "No score. Clear the floor, with no socks on a slippery floor. Stop at the first wobble. The battery cover of a timer is shut tight."
+  }
+ }
+}

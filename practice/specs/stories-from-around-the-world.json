@@ -1,0 +1,316 @@
+{
+ "topic": "stories-from-around-the-world",
+ "understand": {
+  "everywhere": "people in many places tell stories, including where you live",
+  "travel": "stories travel: tales with the same shape are told in different places, with changes",
+  "both": "a story from another place can hold things you know and things that are new",
+  "one-not-all": "an old tale does not show how everyone in a country lives now",
+  "near": "your own family has stories too"
+ },
+ "can": {
+  "tell": {
+   "claim": "produce",
+   "does": "shows or tells what happened in a tale that is new to them"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "says what is the same and what is different in two tales"
+  },
+  "move": {
+   "claim": "transfer",
+   "does": "retells a tale in own street and keeps what makes it that tale"
+  },
+  "notice": {
+   "claim": "produce",
+   "does": "finds something known and something new in a book from another place"
+  },
+  "collect": {
+   "claim": "produce",
+   "does": "asks someone they know for a story and hears it"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "old-tale",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "from": "an old tale told in Russia and Ukraine",
+      "story": "Grandfather grew a turnip so big that he could not pull it up. Grandmother pulled him, then came the girl, the dog and the cat. It still would not move. Then a little mouse helped, and up it came.",
+      "ask": "Who came last, and what happened then?",
+      "answer": "the mouse; the turnip came up"
+     },
+     {
+      "from": "a tale of Anansi, written down in West Africa, in what is now Ghana",
+      "story": "Anansi put all the clever ideas in the world into one pot. He tied it to his front and tried to climb a tree, but the pot got in the way. His son called, \"Put it on your back!\" Anansi was so cross that he threw the pot down, and the ideas went out to everyone.",
+      "ask": "What was wrong with how Anansi carried the pot?",
+      "answer": "it was in front, in the way of climbing; his son had the better idea"
+     },
+     {
+      "from": "an old tale from Japan",
+      "story": "Two rats wanted the strongest husband in the world for their daughter. They asked the sun, but a cloud could cover him. The wind could blow the cloud away, and a wall could stop the wind. But rats could make holes in the wall, so she married a rat.",
+      "ask": "Who could beat the wall?",
+      "answer": "a rat, by making holes in it"
+     },
+     {
+      "from": "a tale of Nasreddin, told in Turkey",
+      "story": "Nasreddin borrowed a big pot and gave it back with a little one inside. \"Your pot had a baby,\" he said, and the neighbor was pleased. Next time he kept the big pot. \"It died,\" he said. \"If a pot can have a baby, a pot can die.\"",
+      "ask": "What did Nasreddin say about the pot the first time, and the next time?",
+      "answer": "first it had a baby, then it died; he kept the pot"
+     }
+    ]
+   },
+   "materials": "toys, or things from the kitchen, to be the characters",
+   "setup": "say where it is from: {from} | tell it: {story}",
+   "ask": "ask: show me what happened | if needed: {ask} | answer: {answer}",
+   "watch": [
+    {
+     "see": "shows or tells it with the turn in it",
+     "means": "may have followed a tale that was all new",
+     "next": "ask: who would you like to tell it to?"
+    },
+    {
+     "see": "tells the start and stops",
+     "means": "the turn may have gone by quickly",
+     "next": "tell the last part again, slowly"
+    },
+    {
+     "see": "makes own ending",
+     "means": "tales change as people tell them",
+     "next": "enjoy it; then: how did the old one end?"
+    },
+    {
+     "see": "asks about the place",
+     "means": "curious about where it is from",
+     "next": "look at a map or a globe; say if you do not know"
+    }
+   ],
+   "safety": "toys and things too big to fit in a mouth"
+  },
+  {
+   "id": "runaway-food",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place_a": "Norway",
+      "tale_a": "A mother made a pancake for her seven hungry children. It jumped out of the pan and rolled away from everyone. A pig gave it a ride over a brook on his snout, and ate it.",
+      "place_b": "Germany",
+      "tale_b": "Three old women made a big fat pancake. It ran into the woods, past a hare, a wolf and a goat. Then it met three hungry children, and it jumped into their basket so they could eat.",
+      "different": "in one a pig eats the pancake by a trick; in the other the pancake chooses to feed the children"
+     },
+     {
+      "place_a": "the United States",
+      "tale_a": "An old woman and an old man baked a gingerbread boy. He jumped out of the oven and ran away from everyone. A fox caught him and ate him, bit by bit.",
+      "place_b": "Germany",
+      "tale_b": "Three old women made a big fat pancake. It ran into the woods, past a hare, a wolf and a goat. Then it met three hungry children, and it jumped into their basket so they could eat.",
+      "different": "in one a fox catches and eats the food; in the other the pancake chooses to feed the children"
+     },
+     {
+      "place_a": "Norway",
+      "tale_a": "A mother made a pancake for her seven hungry children. It jumped out of the pan and rolled away from everyone. A pig gave it a ride over a brook on his snout, and ate it.",
+      "place_b": "Ireland",
+      "tale_b": "A mouse, a rat and a little red hen made a cake, and the hen did all the work. The cake ran away from them. A fox gave it a ride over a river, and ate it.",
+      "different": "a pancake and a pig in one; a cake and a fox in the other"
+     }
+    ]
+   },
+   "materials": "two cups or toys, one for each tale",
+   "setup": "put down one cup and tell the first, from {place_a}: {tale_a} | put down the other cup and tell the second, from {place_b}: {tale_b}",
+   "ask": "ask: what is the same in both? | then: what is different? | child can touch the cup they mean | same: food that runs away | one difference: {different}",
+   "watch": [
+    {
+     "see": "tells one thing that is the same and one that is not",
+     "means": "may be holding two stories side by side",
+     "next": "ask: which ending would you give it?"
+    },
+    {
+     "see": "tells only what is different",
+     "means": "differences may stand out more",
+     "next": "ask: what did the food do in both?"
+    },
+    {
+     "see": "retells one of them",
+     "means": "one tale at a time may be enough",
+     "next": "tell the other one tomorrow, then ask"
+    },
+    {
+     "see": "is upset that the food was eaten",
+     "means": "has feelings for the character",
+     "next": "say it is a made-up tale; let child give it another ending"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "on-our-street",
+   "can": "move",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tale": "a turnip was too big to pull up until the smallest one helped",
+      "change": "What is too big to move here, and who comes to help?",
+      "keep": "one after another they help, and the smallest one makes the difference"
+     },
+     {
+      "tale": "a pancake jumped out of the pan and rolled away",
+      "change": "What food runs away here, and who does it meet?",
+      "keep": "food runs away and meets one after another"
+     },
+     {
+      "tale": "Anansi carried a pot in front of him and could not climb, until his son told him a better way",
+      "change": "What is hard to carry here, and who has the better idea?",
+      "keep": "someone thinks they know everything, and someone younger has a better idea"
+     }
+    ]
+   },
+   "materials": "none | paper to draw on if wanted",
+   "setup": "remind child of the tale: {tale}",
+   "ask": "say: this time it happens where we live | ask: {change} | make it up together | what to keep: {keep}",
+   "watch": [
+    {
+     "see": "changes the things, keeps what happens",
+     "means": "may see the shape under a story",
+     "next": "ask: what if a friend told it at their home?"
+    },
+    {
+     "see": "tells it just as before",
+     "means": "the old way is a good base",
+     "next": "change one thing yourself; child changes the next"
+    },
+    {
+     "see": "makes a whole new story",
+     "means": "has left the old tale behind",
+     "next": "enjoy it; ask what is left of the old one"
+    },
+    {
+     "see": "draws it",
+     "means": "drawing is telling too",
+     "next": "ask about the drawing"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "known-and-new",
+   "can": "notice",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "look": [
+      "food",
+      "homes and streets",
+      "animals and plants",
+      "games and things to do"
+     ]
+    }
+   },
+   "materials": "a picture book set in another place, or by someone from there | from a library if you can",
+   "setup": "look at the cover | say where it is from, if the book tells you",
+   "ask": "read it | then look for {look} | ask: what do you know already? what is new to you? | nothing in it is strange, only new to us",
+   "watch": [
+    {
+     "see": "finds one of each",
+     "means": "noticing both",
+     "next": "look it up, or ask someone who knows"
+    },
+    {
+     "see": "says something is funny or wrong",
+     "means": "new things can seem odd at first",
+     "next": "say: it is new to us; other people may find our things new"
+    },
+    {
+     "see": "finds only what they know",
+     "means": "a good way into a story",
+     "next": "you show one thing that is new to you"
+    },
+    {
+     "see": "says \"everyone there does that\"",
+     "means": "one book can seem like the whole place",
+     "next": "say: this book shows one family or one tale; people there live in many ways"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "story-from-someone",
+   "can": "collect",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "someone older in the family",
+      "a neighbor you know",
+      "a family friend, on the phone"
+     ],
+     "question": [
+      "What story did you like when you were small?",
+      "Who told you stories?",
+      "What is a funny thing that happened when you were small?"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "with someone you know well: {who}",
+   "ask": "help child ask: {question} | listen together | later, tell it to each other",
+   "watch": [
+    {
+     "see": "asks and listens",
+     "means": "collecting a story",
+     "next": "ask child who should hear it next"
+    },
+    {
+     "see": "is too shy to ask",
+     "means": "new or rare people can feel big",
+     "next": "adult asks, child listens"
+    },
+    {
+     "see": "tells own story back",
+     "means": "stories make more stories",
+     "next": "listen to that one too"
+    },
+    {
+     "see": "the person has no story to tell",
+     "means": "not everyone has one ready",
+     "next": "ask about a game, a song or a food from when they were small"
+    }
+   ],
+   "safety": "an adult stays with the child | only people the family knows and trusts"
+  }
+ ],
+ "left_out": {
+  "any screen task": "comparing tales needs talk",
+  "which country a story is from, as a test": "a fact to hear, not a skill at this age",
+  "sacred stories": "families hold them in different ways",
+  "which stories are better": "taste; never right or wrong",
+  "tales held by one people with rules about who tells them and when": "not ours to put on a card"
+ }
+}

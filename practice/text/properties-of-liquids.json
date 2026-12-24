@@ -1,0 +1,166 @@
+{
+ "title": "What liquids do",
+ "intro": "Your child is learning that a liquid takes the shape of what holds it while the amount stays the same, and that liquids flow at different speeds.",
+ "errors": {
+  "shape-changes-amount": {
+   "means": "It stands higher or lower, so it may look like more or less.",
+   "next": "Pour it back into the first glass."
+  },
+  "other-guess": {
+   "means": "This may be a guess, or a word may be new.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "flow-never-changes": {
+   "means": "It is the same stuff, so it may seem it must flow the same way.",
+   "next": "Compare syrup from the refrigerator with syrup from the shelf."
+  },
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Ask, \"What made you choose that one?\""
+  },
+  "level-goes-with-the-jar": {
+   "means": "Your child may be looking at the jar and not at the table.",
+   "next": "Tip a half-full bottle and hold a book level behind it."
+  },
+  "thick-means-heavy": {
+   "means": "Thick and heavy may both feel like heavy going.",
+   "next": "Pour oil and water into one jar and ask, \"Which one is on top?\""
+  },
+  "thick-means-solid": {
+   "means": "A slow liquid hardly seems to move.",
+   "next": "Tip the jar and wait."
+  },
+  "water-has-no-hold": {
+   "means": "Water runs away so easily that it may not seem to hold together.",
+   "next": "Put drops on a coin and look from the side."
+  }
+ },
+ "tasks": {
+  "what-changed-in-the-liquid": {
+   "title": "What changed?",
+   "about": "This checks whether your child can tell apart shape, amount and speed of flow."
+  },
+  "liquid-riddles": {
+   "title": "Liquid riddles",
+   "about": "This checks whether your child can explain level, flow, amount and surface."
+  },
+  "draw-the-water-line": {
+   "title": "Draw the water line",
+   "materials": "A clear plastic bottle, half full of water with the lid tight, paper and pencil, and a few drops of food coloring if you have it.",
+   "setup": "Your child draws the upright bottle with its water line. Then hide the bottle behind a book.",
+   "say": "\"I will hold it {how}. Draw the empty bottle that way first, and the table under it. Now draw where the water will be.\" Show the bottle and compare. Usual result: the top of the water is {r}. Ask, \"What stays the same, however I hold it? Where at home do people use this?\" For example, in a builder's level.",
+   "watch": [
+    {
+     "see": "Draws the top level with the table.",
+     "means": "Your child sees gravity, and not only the bottle.",
+     "next": "Ask, \"And in a bottle that swings?\""
+    },
+    {
+     "see": "Draws the top at a slant with the bottle.",
+     "means": "This is very common, also in grown-ups.",
+     "next": "Hold a ruler level behind the bottle, tip it slowly, and draw once more."
+    },
+    {
+     "see": "Draws the water still at the bottom end.",
+     "means": "Your child may see the water as tied to its place in the bottle.",
+     "next": "Lay the bottle down slowly and watch it run."
+    },
+    {
+     "see": "Draws it well and says the amount is the same.",
+     "means": "Your child has two ideas at once.",
+     "next": "Ask, \"How could you prove it is as much?\""
+    }
+   ],
+   "safety": "Keep the lid tight. Stay beside your child at the water. Empty every tub, bowl and cup at once after. Never leave the water standing alone: a small child can drown even in a little water. Wipe the wet floor. Food coloring stains, and it is not for drinking from the bottle."
+  },
+  "slow-race": {
+   "title": "The slow race",
+   "materials": "A tray or a big plate, one book to lean it on, a teaspoon of each of {ls}, a timer and paper towels.",
+   "setup": "Draw or tape a start line and a finish line.",
+   "say": "Ask, \"In which order will they arrive? What must be the same for a fair race?\" Use the same slant, amount and start. Go one after the other with a timer, or all together with a helper. Usual result: {r}. Ask, \"Is the slowest one still a liquid? How do you know?\" Say, \"Thick and slow is called high viscosity.\" Ask, \"Does slow mean heavy? How could we test it?\"",
+   "watch": [
+    {
+     "see": "Names what must be the same.",
+     "means": "Your child can plan a test.",
+     "next": "Ask, \"Does the size of the spoonful matter?\" Try it."
+    },
+    {
+     "see": "Says the slow one is a solid.",
+     "means": "It seems to stand still.",
+     "next": "Leave it for five minutes and look again."
+    },
+    {
+     "see": "Says the slow one is heavier.",
+     "means": "Thick and heavy are easily mixed.",
+     "next": "Let a little oil and water stand in one glass. The slower oil is on top."
+    },
+    {
+     "see": "Wants to taste.",
+     "means": "Food invites that.",
+     "next": "Say, \"In a test nobody tastes. We eat at the table, from a clean spoon.\""
+    }
+   ],
+   "safety": "Nobody tastes in a test, also not food. Check food allergies. No honey for a child under 1. Use only these liquids, none from the cleaning cupboard but the dish soap. Keep soap away from eyes and mouth, and mix nothing else with it. Wipe up oil and soap at once: slippery."
+  },
+  "drops-on-a-coin": {
+   "title": "Drops on a coin",
+   "materials": "A coin, a dropper or a straw as a dropper, plain water, {b} and paper towels.",
+   "setup": "Lay a clean, dry coin flat on a towel.",
+   "say": "Ask, \"How many drops of water fit on top before it runs over?\" Write the bet. Your child adds drop after drop, close above, and counts. Look from the side and ask, \"What shape is it?\" Dry the coin, then do the same with {b}. Usual result: {r}. Ask, \"What holds the water up there?\" Water holds together strongly at its surface, and soap weakens that.",
+   "watch": [
+    {
+     "see": "Sees the dome from the side.",
+     "means": "Your child looks for how it works and not only at the number.",
+     "next": "Ask, \"Where else have you seen round drops?\""
+    },
+    {
+     "see": "Bets very low.",
+     "means": "Most people do.",
+     "next": "Ask at ten, \"Want to change your bet?\""
+    },
+    {
+     "see": "Gets counts that jump about.",
+     "means": "The drops are big and small, or the table shakes.",
+     "next": "Do it three times and take the middle count."
+    },
+    {
+     "see": "Says the coin has a rim.",
+     "means": "The rim helps a little.",
+     "next": "Turn a flat plastic lid over and try drops there."
+    }
+   ],
+   "safety": "Coins: choking risk for a child under 3 or one who mouths things. A coin swallowed, or maybe swallowed: call a doctor at once, also when your child seems fine. If it could have been a button battery: emergency room at once. Trouble breathing, cannot cough or talk: 911 at once. Wash coin and hands after. Keep soap away from eyes. A straw used as a dropper is held shut with a finger, and nobody sucks on it."
+  }
+ },
+ "lines": {
+  "liquid-change": "What changes most? Tap one. Then tap the check mark.",
+  "liquid-change.s": "It has a new shape, and nothing was added or lost.",
+  "liquid-change.a": "Some liquid has come or gone.",
+  "liquid-change.f": "It is warmer or colder now, and that changes how fast it flows.",
+  "liquid-change.r7": "The top dips in the middle while it turns. There is as much as before.",
+  "liquid-change.r8": "Water goes up into the air bit by bit.",
+  "liquid-change.r12": "Much of the water leaves as steam. The soup may get thicker too, because water is gone.",
+  "liquid.tip": "How does the top of the water lie? Tap one. Then tap the check mark.",
+  "liquid.tip.why": "Gravity pulls all of it down equally. So the top is level, however the bottle leans.",
+  "liquid.oil": "What does this show? Tap one. Then tap the check mark.",
+  "liquid.oil.why": "How it flows and how heavy it is for its size are two different things.",
+  "liquid.honey": "What is honey? Tap one. Then tap the check mark.",
+  "liquid.honey.why": "It flows and takes the shape of the jar. It only needs time.",
+  "liquid.glass": "How much water is there now? Tap one. Then tap the check mark.",
+  "liquid.glass.why": "It is lower, and wider. Pour it back and see.",
+  "liquid.cold": "How can you help it? Tap one. Then tap the check mark.",
+  "liquid.cold.why": "Warmer syrup flows faster.",
+  "liquid.clip": "What holds it? Tap one. Then tap the check mark.",
+  "liquid.clip.why": "This is called surface tension. Push the clip through, and it sinks.",
+  "liquid.soap": "What happens? Tap one. Then tap the check mark.",
+  "liquid.soap.why": "Soap weakens the hold of the surface.",
+  "liquid.fair": "What is wrong? Tap one. Then tap the check mark.",
+  "liquid.fair.why": "Change only the liquid. Keep the same tray, slant, amount and start.",
+  "liquid.drop": "Why does it not run over at once? Tap one. Then tap the check mark.",
+  "liquid.drop.why": "The surface bulges until it is too much.",
+  "liquid.squeeze": "What do you notice? Tap one. Then tap the check mark.",
+  "liquid.squeeze.why": "Water can hardly be squeezed. With air inside it would give way.",
+  "liquid.kinds": "What have they all in common? Tap one. Then tap the check mark.",
+  "liquid.kinds.why": "That is what makes them liquids."
+ }
+}

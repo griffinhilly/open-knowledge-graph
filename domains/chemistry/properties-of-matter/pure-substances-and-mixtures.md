@@ -18,16 +18,25 @@ status: validated
 # Pure Substances and Mixtures
 
 ## Core Idea
-A pure substance is made of only one kind of material, like pure water or a piece of gold. A mixture is two or more different materials combined together, where each material keeps its own properties. Trail mix is a mixture — you can still see and pick out the nuts, raisins, and chocolate pieces. Mixtures can be separated back into their parts, but the parts themselves are not changed by being mixed together.
+A **pure substance** is one single stuff all through. A **mixture** has two or more stuffs in it, and each of them is still there. In some mixtures you can see the different parts. Other mixtures look just like one stuff. Since the parts are still there, you can often get them back. On a food label, the word "pure" means something else: that nothing was added. To find out what something is, never taste or sniff it.
 
 ## How It's Best Learned
-Give students samples to classify: a cup of salt water, a bag of trail mix, a glass of pure water, a handful of soil, a piece of aluminum foil, and a bowl of fruit salad. Have them sort each into "pure substance" or "mixture" and explain their reasoning. Discuss what clues helped them decide.
+1. Look for mixtures you can see: soup, soil, a bowl of nuts and raisins.
+2. Part dry rice and salt with a sieve.
+3. Mix a spoon of salt with a spoon of clean sand, and plan how to get both back. One way: stir them into water, pour it through a coffee filter and let the water dry up in a flat dish by a window.
+4. Let one spoon of salt water and one spoon of distilled water dry on a dark plate. What is left?
+5. Read food labels. What does the shop mean by "pure"? How many stuffs are in the list?
+
+If you are stuck, ask how the two differ: in size, in floating, or in dissolving in water.
+
+Never taste or sniff things in science, also when you think you know what it is. The salt that comes out is not for eating. A grown-up stays beside you at the water. Use plastic, not glass. Empty every tub, bowl and cup right after, since a small child can drown even in a little water. Wipe the wet floor. Use no stove or other heat: the water dries up by itself. If a jar or bottle has no label, leave it closed and tell a grown-up. Small things are a choking risk for a child under 3 or one who mouths things: count them and put them away after. Never mix cleaning products, not even a little: bleach with an acid such as vinegar, with ammonia or with another cleaner makes poison gas. Cleaners are for grown-ups, in their own bottles, locked up. If there are fumes, stinging eyes or a cough, everyone goes out to fresh air at once. Then a grown-up calls Poison Help 1-800-222-1222, or 911 if breathing is hard. A child who is alone makes the call.
 
 ## Common Misconceptions
-- Thinking that if a mixture looks uniform (like salt water), it must be a pure substance.
-- Believing that mixing things together creates a new substance.
-- Assuming you cannot separate a mixture back into its parts.
-- Thinking "pure" means "natural" or "healthy" rather than "made of one kind of material."
+- It looks like one thing, so it is pure. (Salt water, air, milk and brass are mixtures.)
+- Pure means natural or healthy. (On a food label, pure means nothing was added. In science it means one single stuff. Pure orange juice is a mixture. Copper is pure and not healthy to eat.)
+- What dissolves is gone. (It is still there and still counts in the weight: 100 grams of water and 10 grams of sugar make 110 grams.)
+- Mixing never makes anything new. (Mostly each stuff stays what it is. But some react: baking soda and vinegar foam and make a gas that was not there before.)
+- Two cleaners together clean twice as well. (Never mix them, not even a little: some make a poison gas together.)
 
 ## Questions
 
@@ -45,22 +54,28 @@ Give students samples to classify: a cup of salt water, a bag of trail mix, a gl
 - question: "When you mix salt into water, the salt becomes water."
   type: true-false
   answer: false
-  explanation: "False. The salt dissolves and seems to disappear, but it is still salt — it keeps its salty taste and can be recovered by evaporating the water. In a mixture, each substance keeps its own properties even when you cannot see them separately."
+  explanation: "False. The salt dissolves and seems to disappear, but it is still salt: when the water dries up, it is left on the plate. In a mixture, each substance keeps its own properties even when you cannot see them separately."
 
 - question: "What is the main difference between a pure substance and a mixture?"
   type: short-answer
-  answer: "A pure substance is made of only one kind of material, while a mixture is two or more different materials combined together, where each material keeps its own properties."
-  explanation: "The key idea is that in a mixture, the ingredients do not lose their identity. Salt water tastes salty because the salt is still salt. You can separate the parts of a mixture using physical methods like filtering or evaporating, which proves the materials were not changed by being mixed."
+  answer: "A pure substance is one single stuff. A mixture is two or more stuffs together, and each of them is still there."
+  explanation: "In salt water the salt is still salt: when the water dries up, it is left on the plate. So you can often take a mixture apart again, with a sieve, a filter or by letting the water dry up."
 ```
 
 ## Explainer
 
-Look at a glass of lemonade. It might seem like a simple drink, but it is actually a combination of several different materials — water, lemon juice, sugar, maybe some pulp. That makes it a **mixture**. Now look at a glass of distilled water from the science supply shelf. It contains only one thing: water. That makes it a **pure substance**. Learning to tell the difference between pure substances and mixtures is one of the most useful classification skills in science.
+Distilled water, gold, copper, iron and silver are pure substances. So are a diamond, the helium in a tank, white sugar and baking soda. A powder from a factory can be pure. Ice made of distilled water is still only water.
 
-A **pure substance** is made of only one kind of material. Pure gold is just gold. Pure water is just water. A block of ice made from distilled water is a pure substance. You cannot separate a pure substance into different parts using simple physical methods like filtering or picking — there is nothing to separate because it is all the same stuff.
+Soil, trail mix, concrete and lemonade are mixtures.
 
-A **mixture** is two or more different materials combined together. The important thing about mixtures is that each material **keeps its own properties**. In trail mix, the peanuts still taste like peanuts, the raisins are still sweet, and the chocolate is still chocolate. Mixing them together did not create a new substance — it just put different substances in the same bag. You can easily separate them by picking them apart.
+Many mixtures look like one stuff. Air, sea water, milk, honey, vinegar and clear juice are mixtures. Tap water and bottled spring water have a little of the minerals from the ground in them. Brass is two metals melted together, called an **alloy**.
 
-Some mixtures are harder to spot than others. Salt water looks like plain water — clear, colorless, and smooth. But taste it and you know the salt is in there. Even though you cannot see the salt anymore, it is still present and still salty. Mixtures where the parts are evenly spread out and hard to see are called **solutions**, and you will learn more about those soon. The key test is always the same: can you identify more than one material in it, even if you have to use something other than your eyes?
+A mixture can have more or less of each part, so lemonade can be weak or strong. A pure stuff is always the same.
 
-The reason scientists care about this difference is that understanding what something is made of helps you predict how it will behave. A pure substance has one set of properties that never changes. A mixture's properties depend on what is in it and how much of each ingredient there is. Weak lemonade tastes different from strong lemonade, even though both are mixtures of the same ingredients.
+Salt in water is still there, too small to see. The word for this is **dissolved**. The salt still counts in the weight.
+
+You can part a mixture in several ways. Pick the pieces out, or sieve them by size. Filter sand from water. Let water dry up to get the salt. A filter does not hold back dissolved salt.
+
+Some stuffs make something new when they meet. Baking soda and vinegar make a gas. That is more than mixing.
+
+Never taste or sniff things in science, also when you think you know what it is. Never mix cleaning products.

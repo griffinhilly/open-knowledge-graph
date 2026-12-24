@@ -1,0 +1,332 @@
+{
+ "topic": "fixing-leaky-faucets",
+ "understand": {
+  "cause": "water always pushes in the pipe; a worn washer or seal lets drops through",
+  "first": "a grown-up closes the valve under the sink and checks that the water stops",
+  "same": "the new part must match the old one",
+  "drops": "one drop a second is more than 3,000 gallons in a year",
+  "who": "the repair is for a grown-up who knows how, or a plumber; a child notices the drip, says which faucet and since when, and practices on models"
+ },
+ "can": {
+  "order": {
+   "claim": "recognize",
+   "does": "puts the repair and the way of the water in order"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "finds the cause and the right next step"
+  },
+  "drip": {
+   "claim": "transfer",
+   "does": "measures a drip from a paper cup and works out a day"
+  },
+  "trail": {
+   "claim": "produce",
+   "does": "takes a thing apart and puts it together again with the help of pictures"
+  }
+ },
+ "errors": {
+  "starts-at-the-end": {
+   "looks": "puts the steps in the opposite order",
+   "suggests": "may have tapped from the last to the first, or may be guessing",
+   "next": "ask: what must be there before anything else can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "has two of the three steps the wrong way round",
+   "suggests": "may know the steps but not what each one needs, or may be guessing",
+   "next": "act the steps out once and say each one aloud"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more heat or more of a thing",
+   "suggests": "may think more always works better",
+   "next": "ask: what does the extra do to the thing itself?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look at a picture together and ask what it does"
+  },
+  "skips-a-step": {
+   "looks": "goes on before something is ready or checked",
+   "suggests": "may be in a hurry to see the result",
+   "next": "ask: what should be checked before the next step?"
+  },
+  "forgets-the-pull": {
+   "looks": "forgets that water runs down, or where it ends up",
+   "suggests": "may stop at the place where the water leaves the pipe",
+   "next": "ask: and where does it go next?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "silences-the-warning": {
+   "looks": "takes the warning away and leaves the cause",
+   "suggests": "may see the warning as the problem",
+   "next": "ask: what was it trying to tell us?"
+  }
+ },
+ "lines": {
+  "repair": "a grown-up mends a dripping faucet | what is the order?",
+  "repair.why": "the water is shut off and tested before anything is opened, and turned on again only when all is closed",
+  "way-of-a-drop": "how does a drop get out of a closed faucet? | what is the order?",
+  "way-of-a-drop.why": "the water waits under pressure all the time; the worn washer is the weak place",
+  "drip.tight": "what will likely happen?",
+  "drip.tight.why": "the washer is worn; squeezing wears it out faster",
+  "drip.spray": "what was forgotten?",
+  "drip.spray.why": "water pushes in the pipe day and night; the valve holds it back",
+  "drip.stiff": "what is best?",
+  "drip.stiff.why": "an old valve can snap, and then nothing holds the water",
+  "drip.size": "how does the grown-up get it?",
+  "drip.size.why": "only the same size seals",
+  "drip.hole": "what should come first?",
+  "drip.hole.why": "a screw that falls in is gone",
+  "drip.warm": "which side is worn?",
+  "drip.warm.why": "the drops come from the side that leaks",
+  "drip.cabinet": "what do you do?",
+  "drip.cabinet.why": "wet outlets can kill; nobody steps in, and the power company cuts the power",
+  "drip.still": "why?",
+  "drip.still.why": "the rest runs out; if it goes on dripping for long, the valve does not close"
+ },
+ "tasks": [
+  {
+   "id": "drip-steps",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 6,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "repair",
+      "steps": [
+       "Close the valve under the sink",
+       "Turn the faucet on to see that nothing comes",
+       "Take the handle off",
+       "Lift out the worn part",
+       "Put in a new part of the same size",
+       "Screw the handle on",
+       "Open the valve and look for drips"
+      ]
+     },
+     {
+      "id": "way-of-a-drop",
+      "steps": [
+       "Water pushes in the pipe in the wall",
+       "It passes the valve under the sink",
+       "It comes up to the worn washer",
+       "It squeezes past the washer",
+       "A drop falls from the spout"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "drip-sense",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "drip",
+    "items": [
+     {
+      "id": "tight",
+      "show": "A faucet drips. Somebody turns the handle as hard as they can. The drip stops for a day.",
+      "a": "It drips again, worse than before",
+      "no": {
+       "It stays dry for good, since it is tight now": "more-is-better",
+       "The pipe in the wall gets shorter": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "spray",
+      "show": "A grown-up takes the handle off. Water shoots out.",
+      "a": "To close the valve under the sink",
+      "no": {
+       "To take a photo": "skips-a-step",
+       "To buy the new part first": "skips-a-step"
+      }
+     },
+     {
+      "id": "stiff",
+      "show": "The valve under the sink is crusty and will not turn.",
+      "a": "Leave it, and a grown-up calls a plumber",
+      "no": {
+       "Hang on it with a long tool until it gives way at last": "more-is-better",
+       "Hit it with a hammer": "more-is-better"
+      }
+     },
+     {
+      "id": "size",
+      "show": "The old washer is as wide as a dime. The shop has three sizes. A grown-up wants the right one.",
+      "a": "Take the old one along",
+      "no": {
+       "Buy the biggest, it seals more": "more-is-better",
+       "Guess, rubber stretches": "skips-a-step"
+      }
+     },
+     {
+      "id": "hole",
+      "show": "Small screws come out of the faucet. The sink has an open drain.",
+      "a": "A plug or a cloth in the drain",
+      "no": {
+       "A magnet from the kitchen": "does-not-know-it-yet",
+       "Running water to rinse the screws": "skips-a-step"
+      }
+     },
+     {
+      "id": "warm",
+      "show": "The faucet has two handles, hot and cold. The drops are warm.",
+      "a": "The hot side",
+      "no": {
+       "The cold side": "does-not-know-it-yet",
+       "The drain": "forgets-the-pull"
+      }
+     },
+     {
+      "id": "cabinet",
+      "show": "Water has run under the sink and reached an outlet with a plug in it.",
+      "a": "Stay away and fetch a grown-up",
+      "no": {
+       "Pull the plug out quickly": "stays-in-danger",
+       "Wipe it up with a towel": "stays-in-danger"
+      }
+     },
+     {
+      "id": "still",
+      "show": "The valve under the sink is closed. Drops still fall from the spout for a minute, then stop.",
+      "a": "Some water was left in the pipe",
+      "no": {
+       "The valve makes new water": "does-not-know-it-yet",
+       "The valve must be broken": "silences-the-warning"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-much-does-it-drip",
+   "can": "drip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "min": "5 minutes",
+      "hour": "12",
+      "ex": "half a cup in 5 minutes makes 6 cups in an hour and 144 cups in a day: 9 gallons"
+     },
+     {
+      "min": "10 minutes",
+      "hour": "6",
+      "ex": "one cup in 10 minutes makes 6 cups in an hour and 144 cups in a day: 9 gallons"
+     },
+     {
+      "min": "15 minutes",
+      "hour": "4",
+      "ex": "half a cup in 15 minutes makes 2 cups in an hour and 48 cups in a day: 3 gallons"
+     },
+     {
+      "min": "30 minutes",
+      "hour": "2",
+      "ex": "one cup in 30 minutes makes 2 cups in an hour and 48 cups in a day: 3 gallons"
+     }
+    ]
+   },
+   "materials": "A paper cup with a hole made with a pin, so small that the cup only drips, a plastic measuring cup, cold water, a clock, paper and pencil",
+   "setup": "make the pinhole yourself, and put the pin away | the paper cup is the bad faucet | set it over the measuring cup, fill it with cold water and keep it filled | let it drip for {min}",
+   "ask": "\"Bet first | how much will be in the measuring cup? | in a whole day?\" | your child counts the drops in one minute while waiting, then reads the cup | work it out: times {hour} for one hour, times 24 for a day, and 16 cups are one gallon | example: {ex} | water the plants with it | then ask, \"You notice a real faucet that drips | what do you tell, and to whom?\" (Which faucet, since when, and how fast, to a grown-up | in a rented home the grown-up tells the landlord.)",
+   "watch": [
+    {
+     "see": "gets from the cup to the day by steps",
+     "means": "may see how small things add up",
+     "next": "ask: and in a year? (times 365)"
+    },
+    {
+     "see": "is off by a lot in the bet",
+     "means": "nearly everybody is",
+     "next": "say: that is why drips are left alone"
+    },
+    {
+     "see": "less than the first line in the cup",
+     "means": "a slow drip",
+     "next": "use a tablespoon: 16 of them are one cup"
+    }
+   ],
+   "safety": "cold water only, and wipe the floor"
+  },
+  {
+   "id": "trail-of-parts",
+   "can": "trail",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "an empty soap pump, rinsed with water",
+      "hard": "the tube goes on last, with its long end down"
+     },
+     {
+      "thing": "a plastic water bottle with a straw and a ring in the lid",
+      "hard": "the soft ring must lie flat, or the bottle leaks, just like a faucet"
+     },
+     {
+      "thing": "a plastic lunch box with a lid, a tray and a soft seal",
+      "hard": "the seal goes in before the lid"
+     },
+     {
+      "thing": "a car made of about ten building blocks",
+      "hard": "the wheels go on in the same order as they came off"
+     }
+    ]
+   },
+   "materials": "{thing}, a towel as the work place, paper and pencil or a phone camera, and a bowl for small parts",
+   "setup": "look first yourself: does it come apart by hand, with no force and no tool? | your child takes it apart on the towel, one part at a time",
+   "ask": "before each step, your child takes a picture or makes a drawing | \"Lay the parts in a row from left to right as they come off | now put it together from right to left, with your pictures | does it work?\" | the tricky spot: {hard} | ask, \"How would this help a grown-up who mends a faucet?\" | harder: another person puts it together with your child's pictures only",
+   "watch": [
+    {
+     "see": "looks back at a picture before the next part",
+     "means": "your child may use the pictures and not only memory",
+     "next": "ask, \"Which picture was the most useful? | why?\""
+    },
+    {
+     "see": "has one part left over",
+     "means": "this happens to everybody",
+     "next": "go back through the row and ask, \"Which picture shows it?\""
+    },
+    {
+     "see": "pulls harder when it is stuck",
+     "means": "your child wants to go on",
+     "next": "say, \"Stop | is there a thread, a clip, a turn?\""
+    }
+   ],
+   "safety": "small parts: choking risk for a child under 3 or one who mouths things | count the parts before and after"
+  }
+ ],
+ "left_out": {
+  "a child at the open faucet": "water under pressure, sharp edges, old valves; a grown-up or a plumber does all of it",
+  "finding valves": "the page on plumbing basics has that"
+ },
+ "sources": [
+  "https://www.epa.gov/watersense/fix-leak-week",
+  "https://esasafe.com/safety/storm-safety/flood-safety/ (from practice/SAFETY-FACTS.md, not opened again)",
+  "from memory: compression, cartridge and ball faucets; warm side drips point to the hot-water side"
+ ]
+}

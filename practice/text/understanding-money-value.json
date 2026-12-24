@@ -1,0 +1,127 @@
+{
+ "title": "What coins are worth",
+ "intro": "Your child is learning what each coin is worth. A coin counts for as much as people and the law agree, not for its size or metal. A trade is fair when both sides are worth the same.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may have the idea, with a slip on the way.",
+   "next": "Work it out again and say each step."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be a guess.",
+   "next": "Do one together first."
+  },
+  "adds-wrong": {
+   "means": "Your child may have added wrong, or be unsure of a value.",
+   "next": "Add up each side alone and write it down."
+  },
+  "counts-coins-not-cents": {
+   "means": "Your child may be counting the coins.",
+   "next": "Write the cents under each coin, then add both sides."
+  }
+ },
+ "tasks": {
+  "a-fair-trade": {
+   "title": "A fair trade?",
+   "about": "This checks whether your child can tell a fair trade from one that is not."
+  },
+  "how-many-make": {
+   "title": "How many make it?",
+   "about": "This checks whether your child can say how many of one coin make another."
+  },
+  "as-few-as-you-can": {
+   "title": "As few coins as you can",
+   "materials": "You need coins, or paper rounds with 25¢, 10¢, 5¢ and 1¢ written on them, and paper.",
+   "setup": "You are the bank, with coins of all kinds. Your child has a heap: {h}.",
+   "say": "Say, \"This is heavy in the pocket. Bring it to the bank and trade until you have as few coins as you can.\" Before each trade your child says why it is fair. At the end ask, \"How do you know that it cannot be fewer? Did you lose money?\" Answer: {a}. Other coins, such as a half dollar, may make it fewer still.",
+   "watch": [
+    {
+     "see": "Adds it all first, then takes the largest coins that fit.",
+     "means": "Your child works from the value.",
+     "next": "Ask, \"How many coins would it be with no dimes in the bank?\""
+    },
+    {
+     "see": "Trades bit by bit.",
+     "means": "This works as well.",
+     "next": "Ask, \"Is there another trade you can make?\""
+    },
+    {
+     "see": "Is unhappy to get fewer coins.",
+     "means": "Your child may feel that fewer is less.",
+     "next": "Write the cents on both sides and ask, \"Are they the same?\""
+    },
+    {
+     "see": "Trades one coin for one coin.",
+     "means": "Your child may be counting coins, not cents.",
+     "next": "Lay two nickels beside a dime and count by fives."
+    }
+   ],
+   "safety": "Coins are a choking risk for a child under 3 or one who mouths things. Count them out and back in, and wash hands after. If a coin is swallowed, or may have been, call a doctor at once, even if your child seems fine. If it could have been a button battery, go to the emergency room at once. If there is trouble breathing, or your child cannot cough or talk, call 911 at once."
+  },
+  "money-made-of-paper": {
+   "title": "Money made of paper",
+   "materials": "You need paper, blunt scissors, a pencil and three things from the kitchen to sell.",
+   "setup": "Make play money: {x} and {y}. Agree on a rule: {r}. Write prices.",
+   "say": "Play shop for a while and change places. Then ask, \"Why is this paper worth more than that one? Who decided? What if a stranger comes in who does not know our rule? How is it with a dime and a nickel?\" Answer: we agreed. A dime is smaller than a nickel and still counts double, because law and people hold to it.",
+   "watch": [
+    {
+     "see": "Says it is because we agreed.",
+     "means": "Your child sees that value is a rule people share.",
+     "next": "Ask, \"What would happen if one of us changed the rule in secret?\""
+    },
+    {
+     "see": "Says it is because it is bigger, prettier or made of metal.",
+     "means": "This is often true for things, not for money.",
+     "next": "Ask, \"What makes one worth more in our game: its looks, or our rule?\""
+    },
+    {
+     "see": "Wants to make a lot more money.",
+     "means": "This is a fine moment.",
+     "next": "Do it, and ask, \"If everybody has a hundred, will I still sell the apple for one?\""
+    },
+    {
+     "see": "Asks about old coins that cost a lot.",
+     "means": "Collectors pay for rare ones.",
+     "next": "Say, \"In a shop, that old dime still pays for 10 cents.\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down."
+  },
+  "one-coin-is-hidden": {
+   "title": "One coin is hidden",
+   "materials": "You need coins, or paper rounds with 25¢, 10¢, 5¢ and 1¢ written on them, and a cup.",
+   "setup": "Before your child looks, put {a} under the cup. Beside the cup, for all to see, lay {s}.",
+   "say": "Say, \"All of it together is {t} cents. Which coin is under the cup? How do you know?\" Then look. Next your child hides one coin, or two, and tells you the total. Answer: {a}.",
+   "watch": [
+    {
+     "see": "Adds what is seen and counts on to the total.",
+     "means": "Your child uses value to find what is hidden.",
+     "next": "Ask, \"What if two coins are under the cup? Is there only one answer?\""
+    },
+    {
+     "see": "Guesses and checks each coin.",
+     "means": "This works too, with four kinds.",
+     "next": "Ask, \"How much is missing?\""
+    },
+    {
+     "see": "Asks about the size of the lump, or listens to the cup.",
+     "means": "That is clever, but the sum tells it surely.",
+     "next": "Say, \"Do it again without touching the cup.\""
+    },
+    {
+     "see": "Names an amount that is not a coin.",
+     "means": "The amount may be right.",
+     "next": "Ask, \"Is there one coin for that?\""
+    }
+   ],
+   "safety": "Coins are a choking risk for a child under 3 or one who mouths things. Count them out and back in, and wash hands after. If a coin is swallowed, or may have been, call a doctor at once, even if your child seems fine. If it could have been a button battery, go to the emergency room at once. If there is trouble breathing, or your child cannot cough or talk, call 911 at once."
+  }
+ },
+ "lines": {
+  "trade": "What happens to you in this trade? Tap one. Then tap the check mark.",
+  "trade.fair": "Both sides are worth the same number of cents.",
+  "trade.gain": "The cents you get are more than the cents you give.",
+  "trade.lose": "The cents you get are fewer than the cents you give.",
+  "many": "How many do you need? Tap one. Then tap the check mark.",
+  "many.why": "Count up by the value of the small coin until you reach the large one."
+ }
+}

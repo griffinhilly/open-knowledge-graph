@@ -20,42 +20,64 @@ status: validated
 # Floating and Sinking
 
 ## Core Idea
-Whether an object floats or sinks depends on its density compared to the liquid it is placed in. If an object is less dense than the liquid, it floats. If it is denser, it sinks. Water pushes up on any object placed in it — this upward push is called buoyancy. When the buoyant force equals the weight of the object, it floats. Shape matters too: a solid ball of clay sinks, but the same clay shaped into a bowl can float because the bowl shape traps air and lowers the overall density.
+**Density** means how heavy a thing is for its size. If a thing is lighter for its size than the liquid, it floats. If it is heavier for its size, it sinks. Here is why. Water pushes up on everything in it, and weight pulls down. The bigger of the two wins. The word for the water's push is **buoyancy**. Shape can change what happens. A ball of clay sinks, but the same clay made into a bowl can float. With the air inside, the bowl takes up more room in the water and gets a bigger push.
 
 ## How It's Best Learned
-Test a variety of objects in a tub of water (cork, coin, orange with peel, orange without peel, clay ball, clay boat). Predict first, then test. Shape clay into a ball (sinks) and then a boat (floats) to prove that shape changes how density works. Add salt to water and observe objects that sank in fresh water starting to float.
+1. Push an empty closed bottle under water with a flat hand, first a small one and then a big one. Which pushes back harder? Keep your face back, since the bottle can jump up.
+2. Bet first, then test: a coin, a cork, an apple, a grape, a stone on a string.
+3. Make a ball of modeling clay sink. Shape the same clay into a boat that floats. Lay coins in it and see it sit deeper.
+4. Put dry sand into a small closed bottle, spoon by spoon, until only the lid looks out. That is how a submarine goes down.
+5. Test an orange with its peel, then without.
+6. Stir much salt into a cup of water. Does the grape that sank now float?
+
+If you are stuck, ask what pulls down, what pushes up, and which is bigger.
+
+A grown-up stays beside you at the water. Use plastic, not glass. Nobody drinks the salt water. Empty every tub, bowl and cup right after, since a small child can drown even in a little water. Wipe the wet floor. Test things in a tub, not in a pond or pool. Never go into or near deep water alone. Small things are a choking risk for a child under 3 or one who mouths things: count them and put them away after. If someone swallowed a coin, or maybe did: tell a grown-up at once, also when nothing hurts. The grown-up calls a doctor at once. If it could have been a button battery, the grown-up goes to the emergency room with that person at once. No grown-up near? Call 911 or your emergency number. If someone has trouble breathing or cannot cough or talk, call 911 at once. Grapes and apple pieces are not for children under 4 as they are.
 
 ## Common Misconceptions
 - Heavy objects always sink and light objects always float. (A heavy log floats because wood is less dense than water. A tiny pebble sinks because rock is denser than water.)
 - Floating objects have no gravity pulling them down. (Gravity still pulls on floating objects, but the upward buoyant force balances gravity out.)
 - You cannot make a sinking material float. (By changing the shape — like making a bowl — you can trap air and lower the overall density so it floats.)
-- All liquids have the same buoyancy. (Denser liquids like salt water provide more buoyant force than fresh water, which is why it is easier to float in the ocean.)
+- All liquids push equally hard. (Salt water is heavier than the same amount of fresh water and pushes up harder.)
+- Things float better in deep water. (The push depends on the water right around the thing. A boat sits just as deep in a tub as in a lake, if both are fresh water.)
+- A thing with a hole sinks. (A wooden ring floats. A hole matters only when it lets air out and water in.)
+- Water does not push on things that sink. (A stone feels lighter under water. The push is there, but it is smaller than the weight.)
 
 ## Questions
 
 ```yaml
-- question: "Why does a solid ball of clay sink but a clay bowl floats?"
+- question: "Why does a ball of clay sink, but the same clay shaped like a bowl can float?"
   type: multiple-choice
-  options: ["The bowl is lighter", "The bowl shape traps air, lowering the overall density below that of water", "The bowl is made of different clay", "The water pushes the bowl up harder"]
+  options: ["The bowl has less clay in it", "The bowl pushes aside more water", "Clay gets lighter when it is flat", "Water does not push on a ball"]
   answer: 1
-  explanation: "The bowl has the same mass of clay but takes up more space because of the air inside. This makes the overall density less than water, so it floats."
+  explanation: "The clay weighs the same. The bowl, with the air in it, pushes aside more water, so the push up is big enough. The ball gets a push too, but a smaller one."
 
 - question: "An object floats when its density is less than the density of the liquid it is in."
   type: true-false
   answer: true
-  explanation: "If the object's density is lower than the liquid's density, the liquid's buoyant force is strong enough to support the object, and it floats."
+  explanation: "Density means how heavy a thing is for its size. A thing that is lighter for its size than the liquid gets enough push from it to stay up, as wood does on water."
 
 - question: "Why is it easier to float in the ocean than in a freshwater pool?"
   type: short-answer
-  answer: "Ocean water has dissolved salt, which makes it denser than fresh water. The denser water provides more buoyant force."
-  explanation: "Salt water has a higher density than fresh water. Since the liquid is denser, it pushes up harder on your body, making it easier to float."
+  answer: "Sea water has salt in it, so it is heavier for its size (denser) and pushes up harder."
+  explanation: "With a harder push, you need to go down less deep to be held up, so more of you is out of the water. People can still drown in salt water, so never go in without a grown-up."
 ```
 
 ## Explainer
-Drop a rock into a lake and it plunges straight to the bottom. Toss in a wooden stick and it bobs on the surface. Why does one sink and the other float? The answer comes down to **density**. If an object is denser than the water, gravity pulls it down harder than the water can push it up, and it sinks. If the object is less dense, the water pushes it up enough to keep it on the surface, and it floats.
+When the push from the water is bigger than the weight, a thing rises, like a beach ball let go under water. When the weight is bigger, it sinks. When they are equal, it stays still. Say the weight is 40 and the push is 50: the thing rises.
 
-The upward push that water gives to any object is called **buoyancy** (or the **buoyant force**). When you push a beach ball underwater, you can feel the water pushing it back up — that is buoyancy. The buoyant force exists because the water beneath an object pushes up harder than the water above it pushes down. If the buoyant force is equal to the object's weight, the object floats. If gravity is stronger, the object sinks.
+A thing that floats still has weight. A log on a pond is pulled down and pushed up equally.
 
-Here is where things get interesting: **shape** can change whether something floats or sinks. A solid ball of clay sinks because clay is denser than water. But mold that same clay into a boat shape, and it floats. The clay did not get lighter — but the boat shape includes a lot of air inside. The overall density of the clay-plus-air combination is less than water. This is exactly how steel ships float. Steel is about eight times denser than water, but a ship's hull is hollow and full of air, making the average density of the entire ship less than water.
+The more water a thing pushes aside, the harder the push. Size alone does not decide. A big cube and a small cube of the same wax both float.
 
-You can also change the liquid to affect floating and sinking. **Salt water** is denser than fresh water because dissolved salt adds mass without adding much volume. In the Dead Sea, the water is so salty and dense that people float effortlessly on the surface. An egg sinks in fresh water but floats in very salty water — same egg, different liquid density. Understanding floating and sinking connects density, gravity, and buoyancy into one beautiful explanation for why some things stay on top and others go to the bottom.
+Shape matters too. A boat pushes aside much water. A loaded ship sits deeper. A coin sinks, but it floats when it rides on wood.
+
+Air helps. Orange peel is full of air, so a peeled orange sinks. A life jacket is foam full of air.
+
+A submarine lets water in to get heavier and go down. It blows the water out with air to come up.
+
+Other liquids behave in their own way. Oil is lighter than the same amount of water and lies on top. Salt water pushes harder than fresh water.
+
+How deep the water is does not matter. A hole matters only when air gets out and water gets in.
+
+People float more easily in salt water, and they can still drown there. Always go with a grown-up, and in a boat wear a life jacket.

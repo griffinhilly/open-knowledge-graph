@@ -20,24 +20,37 @@ status: validated
 # Password Security
 
 ## Core Idea
-A password is the primary credential protecting most online accounts, and weak or reused passwords are among the leading causes of account compromise. Strong passwords are long (12+ characters), random, and unique per site. Password managers solve the impossible problem of remembering dozens of unique passwords by encrypting and storing them behind one master password.
+A password is the primary credential protecting most online accounts, and weak or reused passwords are among the leading causes of account compromise. Strong passwords are long: at least 15 characters (NIST asks this of sites where a password is the only step, and the FTC says the same; CISA says 16). They are random, made by a program or from several words drawn by chance, and different for every account. A password manager makes, stores and fills them in, and you remember one strong password for it. Turn on a second step to sign in where it is offered. Where a site offers a passkey, use it: you unlock it with your device, and a false page cannot take it (UK NCSC).
 
 ## How It's Best Learned
-Audit your existing passwords using a password manager's built-in strength checker. Replace the five weakest or most reused passwords. Enable a password manager on at least one device.
+Practice without real passwords. Draw four or five words by chance from a book and join them with dashes. Make a silly picture of them, write them again after two minutes, then tear the paper up. This is only practice. For a real one, let a password manager make it, or draw the words from a list of thousands. Never use a password that you saw in a lesson, a film or a comic, because guessing programs know them.
+
+Then do the real ones, for your own accounts only. Start with email, because it can open the others. Then money, then the rest, a few at a time. For each, use a passkey if it is offered. If not, use a long password of its own, made and stored by a password manager or by the browser on your own device, and add a second step to sign in.
+
+On a shared or library computer, do not save it, and sign out. Paper is fine if it lies in a safe place out of sight, not beside the device. A child does this with a grown-up at home, who may know the password; nobody else does. Nobody honest asks for your password or a code that was sent to you. If you gave one away, change the password at once on the real site and everywhere else you used it, and add a second step. A child first tells a grown-up, right away. It happens to clever people, and it is never too late to tell. If nobody listens, tell another grown-up.
+
+If you are stuck because there are too many, do only email today.
 
 ## Common Misconceptions
-- Substituting letters with numbers (p@ssw0rd) does not meaningfully increase security — attackers run these variations automatically.
-- A short, complex password is weaker than a long, simple passphrase.
-- Writing a password down in a physically secure location is not always bad — it is far safer than reusing weak passwords.
+- p@ssw0rd is strong because of the symbols. Programs try such swaps at once.
+- A password must have capitals, numbers and symbols. Length and chance count more. NIST tells sites not to demand such mixes; add them where a site still does.
+- Any long password is good. A song line, a row of keys or the same word three times is quickly found. Words must be drawn by chance.
+- A password must be changed every few months. NIST tells sites not to ask for that. Change it at once if it may be stolen or was used in two places.
+- Never write it down. A note in a safe place, out of sight, is far better than one weak password everywhere.
+- The bank or a help desk may ask for my code. They never do; whoever asks is a cheat.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following passwords would be hardest for an automated cracking tool to guess?"
+- question: "Which of these made-up passwords would be hardest for a guessing program?"
   type: multiple-choice
-  options: ["P@ssw0rd123!", "correct-horse-battery-staple", "Tr0ub4dor&3", "MyD0gNameIsR3x!"]
+  options:
+    - "P@ssw0rd123!"
+    - "turnip-ladder-seven-foggy"
+    - "twinkle-twinkle-little-star"
+    - "MyD0gNameIsR3x!"
   answer: 1
-  explanation: "Length dominates over complexity. 'correct-horse-battery-staple' is 28 characters of four random common words — an attacker guessing random words faces an enormous search space. The other options use predictable substitution patterns (@ for a, 0 for o, 3 for e) that cracking tools explicitly test. A long passphrase of random words is both more secure and easier to remember."
+  explanation: "The words in turnip-ladder-seven-foggy were drawn by chance, and there are very many ways to draw four words. The song line is longer, but it is known, and programs try known lines. Swaps such as 0 for o are tried at once. Never use a password that was printed in a lesson, also not this one."
 
 - question: "Replacing letters with symbols — such as 'p@ssw0rd' instead of 'password' — significantly increases a password's security against automated attacks."
   type: true-false
@@ -47,17 +60,17 @@ Audit your existing passwords using a password manager's built-in strength check
 - question: "Why is using the same password on multiple sites riskier than using a unique password for each?"
   type: short-answer
   answer: "If one site is breached and your password is exposed, attackers immediately try that same password on other popular sites (credential stuffing). A single reused password can compromise every account that shares it."
-  explanation: "Credential stuffing attacks are automated and widespread — attackers take leaked password lists and test them across banks, email providers, and social networks within minutes of a breach. Unique passwords contain the damage to the one compromised site."
+  explanation: "Credential stuffing attacks are automated and widespread — thieves let programs try leaked passwords on banks, email and social networks. Unique passwords contain the damage to the one compromised site."
 ```
 
 ## Explainer
 
-Your password is the primary key to every online account you own — email, banking, social media, and anything else. The threat model is straightforward: attackers either steal password databases from websites (data breaches) or run automated programs that try millions of combinations per second. Understanding these two attack methods explains why conventional password advice ("add a capital letter and a symbol") often misses the point.
+**A password is the key to an account**, such as your email. Thieves try to steal it, guess it or trick you out of it.
 
-When a website is breached, attackers get a list of hashed passwords — scrambled representations that can be reversed by guessing. Modern hardware can test billions of guesses per second. This is why length matters far more than complexity: a 16-character password of lowercase letters has more combinations than an 8-character password with symbols, capitals, and numbers. The passphrase "correct-horse-battery-staple" — four random common words — is both memorable and extremely long. Automated tools do test common substitutions (@ for a, 0 for o), so "p@ssw0rd" offers almost no improvement over "password."
+**Thieves sometimes steal a website's whole list of passwords**, kept in a scrambled form. Then their programs make billions of guesses each second until some match. So use at least 15 characters, chosen by chance. A program can make them, or draw several words from a big list, such as turnip-ladder-seven-foggy. Never use one that was printed here. Songs and swaps such as @ for a are quickly guessed.
 
-Reuse is the other major risk. If you use the same password everywhere and one site is breached, every account you share that password with is now vulnerable. Attackers run "credential stuffing" attacks that automatically try leaked passwords across thousands of sites within minutes of a breach. The fix is simple in principle but hard in practice: every site needs its own unique password.
+**Use a different password for every account.** Then one stolen password does not open the others. A password manager can make and keep them, and you remember one strong password for it. Your own device's browser can save them too. On a shared computer, do not save; sign out. Paper is all right in a safe place, out of sight and not beside the device.
 
-This is where password managers solve an otherwise impossible problem. Remembering 50 unique, random, long passwords is humanly impossible — so most people reuse passwords instead. A password manager generates and stores a unique random password for every site, encrypts the entire vault, and requires only one master password to unlock. The security tradeoff is clear: one very strong master password protects all your others, and you never need to memorize the random ones.
+**Add a second step to sign in** where you can, such as a code on a phone. The password manager needs one too. Use a passkey if offered. You unlock it with your device, and false pages cannot take it.
 
-One surprising truth: writing a password on paper and storing it in your physical wallet is not inherently bad. A physically-secured note is safe from remote attacks, which is where the real risk lies. It is far safer than reusing a weak password across 20 sites. What to avoid is storing passwords in an unencrypted text file on your computer or browser notes — those are trivially accessible to malware.
+**Some tricks need no guessing.** A false page or a person may ask for your password or a code. Nobody honest does that. If you gave one away, tell a grown-up right away. It is not your fault that somebody tricked you; it happens to clever people. Change that password on the real site and everywhere else you used it. If nobody listens, tell another grown-up. A grown-up at home may know your password; nobody else does.

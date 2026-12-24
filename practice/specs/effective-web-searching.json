@@ -1,0 +1,598 @@
+{
+ "topic": "effective-web-searching",
+ "understand": {
+  "words": "use the words that a good page about it would use",
+  "narrow": "too many results: add a word; none that fit: take one away or change it",
+  "ops": "quotation marks, minus and site: are tools for a messy list",
+  "top": "on top does not mean true; some places are paid for",
+  "open": "a line under a result, or an answer by an AI program, is not yet a source: open the page"
+ },
+ "can": {
+  "better": {
+   "claim": "transfer",
+   "does": "chooses the search that fits what is wanted"
+  },
+  "op": {
+   "claim": "recognize",
+   "does": "knows what a search sign does"
+  },
+  "read": {
+   "claim": "transfer",
+   "does": "reads a results page with care"
+  },
+  "three": {
+   "claim": "explain",
+   "does": "compares three searches for the same question"
+  },
+  "change": {
+   "claim": "produce",
+   "does": "improves a search step by step"
+  },
+  "second": {
+   "claim": "explain",
+   "does": "checks a finding in a second place"
+  }
+ },
+ "errors": {
+  "too-wide": {
+   "looks": "picks a search that fits thousands of other things",
+   "suggests": "may think that the search knows what is meant",
+   "next": "ask: what else could these words mean?"
+  },
+  "too-chatty": {
+   "looks": "picks a search with many words that do not help",
+   "suggests": "it is how one would ask a person",
+   "next": "cross out every word that a good page would not have"
+  },
+  "wrong-target": {
+   "looks": "picks a search for something near it",
+   "suggests": "may have caught one word only",
+   "next": "ask: what exactly do you want to have at the end?"
+  },
+  "believes-the-top": {
+   "looks": "trusts the top of the list",
+   "suggests": "first often feels like best",
+   "next": "look for the word Sponsored; ask who wrote it"
+  },
+  "believes-the-line": {
+   "looks": "takes the short line for the whole page",
+   "suggests": "it reads like an answer",
+   "next": "open the page and find the sentence"
+  },
+  "gives-up-early": {
+   "looks": "would stop, or do the same once more",
+   "suggests": "may not know what to change",
+   "next": "change one word, then look"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks one that is close",
+   "suggests": "the two are easy to confuse",
+   "next": "put the two side by side: what does one do that the other does not?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that is far off",
+   "suggests": "the word may be new",
+   "next": "show it once on a real screen"
+  },
+  "another-guess": {
+   "looks": "picks something that does not fit",
+   "suggests": "may be a guess",
+   "next": "read it again together: which words matter?"
+  }
+ },
+ "lines": {
+  "better.bike": "the chain of your bike keeps coming off. which search fits best?",
+  "better.bike.why": "it names the thing and what happens to it",
+  "better.crane": "you want to know what crane birds eat. which search fits best?",
+  "better.crane.why": "crane is also a machine, so say bird",
+  "better.head": "your grandfather's head hurts. which search finds pages by doctors best?",
+  "better.head.why": "health pages use the word headache; if the pain is very bad or sudden, do not search: tell a grown-up or call for help at once",
+  "better.pool": "you want to know when the pool in Milltown opens on Sunday. which search fits best?",
+  "better.pool.why": "the place, the thing and the day narrow it down",
+  "better.poem": "you know one line of a poem, and want the rest. which search fits best?",
+  "better.poem.why": "quotation marks keep the words together, in this order",
+  "better.volcano": "you want pictures of a volcano from the inside, drawn with labels. which search fits best?",
+  "better.volcano.why": "labeled diagram is what such a drawing is called",
+  "better.shoes": "you want to get grass stains out of white shoes. which search fits best?",
+  "better.shoes.why": "it names the stain, the thing and the wish",
+  "better.owl": "you want to know how far an owl can turn its head. which search fits best?",
+  "better.owl.why": "these are the words that a page with the answer would use",
+  "better.none": "your search has nine words and shows nothing that fits. what now?",
+  "better.none.why": "each word narrows the list, so the least important one can go",
+  "op": "which search does this?",
+  "op.why": "on Google and many others: quotation marks keep words together, minus leaves a word out, site: stays on one site; no space after the sign",
+  "list.ad": "why does it stand there?",
+  "list.ad.why": "places marked Sponsored or Ad are paid for",
+  "list.line": "what do you do next?",
+  "list.line.why": "the line is cut out of the page; the words before and after may change its meaning",
+  "list.robot": "what do you do with it?",
+  "list.robot.why": "such answers can be wrong in a sure voice; the pages behind it are the source",
+  "list.two": "what do you know?",
+  "list.two.why": "two pages may have copied from each other; look for one that says how it was measured",
+  "list.old": "which one helps you?",
+  "list.old.why": "the hours can change, so the newest page of the pool itself is best",
+  "list.sell": "what do you keep in mind?",
+  "list.sell.why": "who sells a thing seldom writes what is bad about it",
+  "list.first": "who chose the order?",
+  "list.first.why": "a program guesses what fits and what is helpful; it does not know what is true",
+  "list.help": "what is safest?",
+  "list.help.why": "scammers put false help lines into search results",
+  "op.quote": "quotation marks keep the words together, in this order",
+  "op.minus": "a minus right before a word leaves that word out",
+  "op.site": "site: stays on one website; no space after it",
+  "op.kind": "filetype: finds one kind of file; no space after it",
+  "op.after": "after: with a year finds pages updated later",
+  "op.before": "before: with a year finds pages updated earlier",
+  "op.plain": "without a sign the words may stand anywhere on the page",
+  "op.notsite": "a minus before site: leaves out that website",
+  "op.both": "two signs can work together: one for the kind of file, one for the website"
+ },
+ "tasks": [
+  {
+   "id": "which-search-fits",
+   "can": "better",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "better",
+    "items": [
+     {
+      "id": "bike",
+      "show": "You want to mend it yourself.",
+      "a": "bike chain falls off fix",
+      "no": {
+       "my bike does not work any more": "too-wide",
+       "hello, my bike has a problem, can somebody help me": "too-chatty"
+      }
+     },
+     {
+      "id": "crane",
+      "show": "The first try, crane, showed building machines.",
+      "a": "crane bird food",
+      "no": {
+       "crane pictures and facts": "too-wide",
+       "how a crane lifts heavy things": "wrong-target"
+      }
+     },
+     {
+      "id": "head",
+      "show": "You try to guess the word that such a page would use.",
+      "a": "headache causes",
+      "no": {
+       "grandfather feels bad": "too-wide",
+       "why does the head of my grandfather hurt so much": "too-chatty"
+      }
+     },
+     {
+      "id": "pool",
+      "show": "Milltown is a made-up town.",
+      "a": "Milltown pool opening hours Sunday",
+      "no": {
+       "pool": "too-wide",
+       "how to build a pool in the garden by Sunday": "wrong-target"
+      }
+     },
+     {
+      "id": "poem",
+      "show": "The line is: the owl sat on the silver gate.",
+      "a": "\"the owl sat on the silver gate\"",
+      "no": {
+       "owl poem": "too-wide",
+       "a poem I heard once about an owl somewhere": "too-chatty"
+      }
+     },
+     {
+      "id": "volcano",
+      "show": "You need it for a report.",
+      "a": "volcano labeled diagram",
+      "no": {
+       "volcano facts for everybody": "too-wide",
+       "volcano holiday trips with a guide": "wrong-target"
+      }
+     },
+     {
+      "id": "shoes",
+      "show": "The shoes are made of cloth.",
+      "a": "remove grass stains canvas shoes",
+      "no": {
+       "white shoes": "too-wide",
+       "white canvas shoes for sale, cheap": "wrong-target"
+      }
+     },
+     {
+      "id": "owl",
+      "show": "You need a number.",
+      "a": "how far can an owl turn its head",
+      "no": {
+       "owl": "too-wide",
+       "owl costume with a mask for the head": "wrong-target"
+      }
+     },
+     {
+      "id": "none",
+      "show": "You searched for: tall old red wooden toy train with nine wheels.",
+      "a": "take away the least important words",
+      "no": {
+       "add five more words": "gives-up-early",
+       "search for exactly the same thing again": "gives-up-early"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-sign-do",
+   "can": "op",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "matchUp",
+   "params": {
+    "ask": "op",
+    "pairs": [
+     {
+      "q": "Only pages with these three words side by side",
+      "a": "\"green tree frog\"",
+      "near": [
+       "green tree frog",
+       "frog -tree"
+      ],
+      "w": "quote"
+     },
+     {
+      "q": "Pages about frogs, but without the word tree",
+      "a": "frog -tree",
+      "near": [
+       "\"green tree frog\"",
+       "green tree frog"
+      ],
+      "w": "minus"
+     },
+     {
+      "q": "Pages about frogs from one website only",
+      "a": "frog site:example.org",
+      "near": [
+       "frog -site:example.org"
+      ],
+      "w": "site"
+     },
+     {
+      "q": "Papers about frogs that are PDF files",
+      "a": "frog filetype:pdf",
+      "near": [
+       "frog site:example.org"
+      ],
+      "w": "kind"
+     },
+     {
+      "q": "Pages about frogs, updated after 2023",
+      "a": "frog after:2023",
+      "near": [
+       "frog before:2023"
+      ],
+      "w": "after"
+     },
+     {
+      "q": "Pages about frogs, updated before 2023",
+      "a": "frog before:2023",
+      "near": [
+       "frog after:2023"
+      ],
+      "w": "before"
+     },
+     {
+      "q": "Pages about these three things, words in any order",
+      "a": "green tree frog",
+      "near": [
+       "\"green tree frog\"",
+       "frog -tree"
+      ],
+      "w": "plain"
+     },
+     {
+      "q": "Pages about frogs, but none from this one website",
+      "a": "frog -site:example.org",
+      "near": [
+       "frog site:example.org",
+       "frog -tree"
+      ],
+      "w": "notsite"
+     },
+     {
+      "q": "PDF files about anything, from one website only",
+      "a": "filetype:pdf site:example.org",
+      "near": [
+       "frog filetype:pdf",
+       "frog site:example.org"
+      ],
+      "w": "both"
+     }
+    ],
+    "silent": true
+   }
+  },
+  {
+   "id": "read-the-list",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "list",
+    "items": [
+     {
+      "id": "ad",
+      "show": "You search for the best pencil. The first line says: Sponsored.",
+      "a": "somebody paid for the place",
+      "no": {
+       "it is the best pencil of all": "believes-the-top",
+       "a teacher tested it and put it on top": "believes-the-top"
+      }
+     },
+     {
+      "id": "line",
+      "show": "The line under a result says: ...cats can safely eat this...",
+      "a": "open the page and read around it",
+      "no": {
+       "feed it to the cat": "believes-the-line",
+       "search for a page that says it even more clearly": "believes-the-line"
+      }
+     },
+     {
+      "id": "robot",
+      "show": "Above the results stands an answer written by an AI program. It gives the height of a tower.",
+      "a": "check it on one of the pages below",
+      "no": {
+       "copy it, it stands at the very top": "believes-the-top",
+       "ask the same program again whether it is sure": "believes-the-top"
+      }
+     },
+     {
+      "id": "two",
+      "show": "Two pages say that a snail has 14,000 teeth. The words are the same on both, letter by letter.",
+      "a": "one may have copied the other",
+      "no": {
+       "it is proven, since two pages say it": "believes-the-line",
+       "both are wrong": "another-guess"
+      }
+     },
+     {
+      "id": "old",
+      "show": "You want the hours of a pool. One page is by the pool, from this month. One is a travel page from 2015.",
+      "a": "the page by the pool",
+      "no": {
+       "the travel page, since more people read it": "believes-the-top",
+       "neither, pages about pools are never right": "gives-up-early"
+      }
+     },
+     {
+      "id": "sell",
+      "show": "A page explains why everybody needs vitamin drops. At the end you can buy the drops there.",
+      "a": "the writer earns money with it",
+      "no": {
+       "it must be right, the page is so long": "believes-the-line",
+       "drops are bad": "another-guess"
+      }
+     },
+     {
+      "id": "first",
+      "show": "You search for: why is the sky blue. Ten results appear in a list.",
+      "a": "a program, by its rules",
+      "no": {
+       "chance": "another-guess",
+       "people who have read them and know the answer": "believes-the-top"
+      }
+     },
+     {
+      "id": "help",
+      "show": "Your printer needs help. A result shows a phone number for printer support, from a name you do not know.",
+      "a": "use the number in the booklet",
+      "no": {
+       "call it, since it stands near the top": "believes-the-top",
+       "call it, but give only your first name": "believes-the-top"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-ways-to-ask",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "want": "why leaves turn red"
+     },
+     {
+      "want": "how to fold a paper bird that flaps its wings"
+     },
+     {
+      "want": "what a hedgehog may eat in a garden"
+     },
+     {
+      "want": "how old the oldest building in your town is"
+     }
+    ]
+   },
+   "materials": "a computer or tablet with a search page | paper",
+   "setup": "you want to know: {want}",
+   "ask": "learner writes three different searches on paper first: one word, a whole question, only the most important words | bet: which will do best? | try all three; look at the first five results of each without opening them | ask: which list was best, and which word made the difference?",
+   "watch": [
+    {
+     "see": "changes one word at a time and compares",
+     "means": "may search like a tester",
+     "next": "ask: which word would the best page use?"
+    },
+    {
+     "see": "the whole question does best",
+     "means": "it happens often now; search engines try to understand questions",
+     "next": "say: good. when would few words be better?"
+    },
+    {
+     "see": "types long talk with greetings",
+     "means": "talks to it as to a person",
+     "next": "cross out what the page would not say"
+    },
+    {
+     "see": "opens the first result at once",
+     "means": "quick, and often paid for",
+     "next": "ask: who wrote it? does it say Sponsored?"
+    },
+    {
+     "see": "spells a word wrong and it still works",
+     "means": "the program guesses the spelling",
+     "next": "look: did it search for the word you meant?"
+    }
+   ],
+   "safety": "a child uses only a machine and an account that a grown-up has allowed; a grown-up decides about settings | a child searches beside a grown-up, with safe search on | something upsetting appears: close it and talk about it; nobody is in trouble"
+  },
+  {
+   "id": "mend-the-search",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "want": "how bats, the animals, find their way in the dark",
+      "bad": "bat",
+      "good": "bat animal find way dark, or bat echolocation; bat -baseball also helps"
+     },
+     {
+      "want": "a song of which you only know: the moon forgot its hat",
+      "bad": "song about moon",
+      "good": "\"the moon forgot its hat\" lyrics; the line is made up, so nothing exact may come, and that is a result too"
+     },
+     {
+      "want": "how much water a cactus in a small pot needs",
+      "bad": "help my plant please it looks sad",
+      "good": "potted cactus how much water"
+     },
+     {
+      "want": "the rules of a card game for two that uses all 52 cards",
+      "bad": "games",
+      "good": "card game rules two players 52 cards"
+     }
+    ]
+   },
+   "materials": "a computer or tablet with a search page, or paper only",
+   "setup": "you want: {want} | somebody searched for: {bad}",
+   "ask": "ask: what will come, and why does it not fit? | learner changes one thing, tries it, looks, and changes the next | after three tries: one way was: {good} | ask: which change did most?",
+   "watch": [
+    {
+     "see": "finds a better word on one of the pages and uses it",
+     "means": "the best trick there is",
+     "next": "ask: where did you see that word?"
+    },
+    {
+     "see": "adds more and more words",
+     "means": "each word can shut out good pages",
+     "next": "take the last two away: what happens?"
+    },
+    {
+     "see": "puts a space after site: or after the minus",
+     "means": "then the sign does not work",
+     "next": "try it both ways and compare"
+    },
+    {
+     "see": "has another search that works",
+     "means": "many ways lead there",
+     "next": "compare the two lists"
+    }
+   ],
+   "safety": "a child uses only a machine and an account that a grown-up has allowed; a grown-up decides about settings | a child searches beside a grown-up, with safe search on | something upsetting appears: close it and talk about it; nobody is in trouble"
+  },
+  {
+   "id": "find-it-twice",
+   "can": "second",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "an octopus has three hearts",
+      "view": "you will find it on pages of museums and aquariums; it is true"
+     },
+     {
+      "claim": "people use only a tenth of their brain",
+      "view": "many pages repeat it; pages by brain researchers say that it is false"
+     },
+     {
+      "claim": "goldfish forget everything after three seconds",
+      "view": "often told and false; look for pages that tell of tests with fish"
+     },
+     {
+      "claim": "lightning can strike the same place twice",
+      "view": "true; weather services say so"
+     }
+    ]
+   },
+   "materials": "a computer or tablet with a search page | paper",
+   "setup": "read aloud: {claim} | learner bets: true, false or not sure",
+   "ask": "find two pages that do not copy from each other | for each write: who wrote it, how do they know, what day | then decide | one view: {view} | ask: which page would you show to a friend who does not believe you?",
+   "watch": [
+    {
+     "see": "asks how the page knows",
+     "means": "may look for reasons, not for more voices",
+     "next": "ask: what would count as a test?"
+    },
+    {
+     "see": "searches only for pages that agree",
+     "means": "easy to do without noticing",
+     "next": "search for the claim and the word myth, then compare"
+    },
+    {
+     "see": "counts pages",
+     "means": "many can copy one mistake",
+     "next": "ask: who said it first?"
+    },
+    {
+     "see": "stays unsure",
+     "means": "a fair result if the pages are weak",
+     "next": "write down what would settle it"
+    }
+   ],
+   "safety": "a child uses only a machine and an account that a grown-up has allowed; a grown-up decides about settings | a child searches beside a grown-up, with safe search on | something upsetting appears: close it and talk about it; nobody is in trouble"
+  }
+ ],
+ "left_out": {
+  "more signs": "advanced-search-operators-and-filters",
+  "judging a page in depth": "evaluating-online-information",
+  "address or search": "web-browser-basics"
+ },
+ "sources": [
+  "https://support.google.com/websearch/answer/2466433",
+  "https://support.google.com/websearch/answer/134479",
+  "https://www.google.com/intl/en_us/search/howsearchworks/how-search-works/ranking-results/",
+  "https://developers.google.com/search/docs/appearance/snippet",
+  "https://consumer.ftc.gov/articles/how-spot-avoid-report-tech-support-scams",
+  "https://blog.google/products/search/ai-overViews-update-may-2024 (summary only)",
+  "https://www.weather.gov/safety/lightning-myths",
+  "https://www.livescience.com/how-many-hearts-does-an-octopus-have (summary only)",
+  "https://mcgovern.mit.edu/2024/01/26/do-we-use-only-10-percent-of-our-brain/ (summary only)",
+  "https://livescience.com/goldfish-memory.html (summary only)"
+ ]
+}

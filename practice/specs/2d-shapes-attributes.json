@@ -1,0 +1,385 @@
+{
+ "topic": "2d-shapes-attributes",
+ "understand": {
+  "decides": "number of sides and corners, straight or curved edges, and no gap decide the kind of shape",
+  "does-not": "size, color, turning, thin or wide do not decide it",
+  "three-kinds": "an outline can be all straight, all curved, or some of each",
+  "one-is-enough": "one example that breaks a rule shows that the rule is not always true"
+ },
+ "can": {
+  "edges": {
+   "claim": "recognize",
+   "does": "sorts outlines by kind of edge: straight, curved, some of each"
+  },
+  "fit": {
+   "claim": "recognize",
+   "does": "taps every shape that fits a clue about its edges or sides"
+  },
+  "strange": {
+   "claim": "produce",
+   "does": "draws an unusual shape that still fits the rule"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds what keeps an almost-shape from being the real one, and mends it"
+  },
+  "disprove": {
+   "claim": "transfer",
+   "does": "shows with a drawing that a rule about shapes is not always true"
+  }
+ },
+ "errors": {
+  "ignores-the-clue": {
+   "looks": "taps a shape that does not fit the clue",
+   "suggests": "may be choosing by the general look, or may have lost the clue",
+   "next": "say the clue again; run a finger round one shape and test it"
+  },
+  "usual-look-only": {
+   "looks": "leaves out a shape that fits, because it is turned, slanted or stretched",
+   "suggests": "may expect each shape to look as it does in most books",
+   "next": "turn a paper shape slowly: what changes, what stays?"
+  },
+  "missed-a-plain-one": {
+   "looks": "leaves out an ordinary shape that fits",
+   "suggests": "may have stopped looking too soon",
+   "next": "go through them one by one with a finger"
+  }
+ },
+ "tasks": [
+  {
+   "id": "straight-curved-or-both",
+   "can": "edges",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "set": "a circle, a square, a half circle, a triangle, a pizza slice cut from a circle",
+      "ans": "only straight: square, triangle; only curved: circle; some of each: half circle, pizza slice"
+     },
+     {
+      "set": "an oval, a long rectangle, a shape with five straight sides, a doorway shape with a round top",
+      "ans": "only straight: rectangle, the one with five sides; only curved: oval; some of each: doorway shape"
+     },
+     {
+      "set": "a big square, a small square, a circle, a half circle, a simple leaf shape made of two curves",
+      "ans": "only straight: both squares; only curved: circle and leaf, though the leaf has two points; some of each: half circle"
+     }
+    ]
+   },
+   "materials": "{set}, all cut from paper of one color, bigger than a hand | three sheets of paper",
+   "setup": "shapes mixed up, turned all ways | three sheets: draw a straight line on one, a curved line on one, both on the last",
+   "ask": "child runs a finger all the way round one shape | ask: only straight, only curved, or some of each? | child puts it on that sheet | go on with the rest | then: what is the same about the ones on this sheet? | answer: {ans}",
+   "watch": [
+    {
+     "see": "follows the whole edge, then chooses",
+     "means": "may be using the edge, not the general look",
+     "next": "find a thing at home for each sheet"
+    },
+    {
+     "see": "puts a shape that has both with the straight or the curved ones",
+     "means": "may have stopped at the first bit of edge",
+     "next": "start the finger on the other part, go all the way round"
+    },
+    {
+     "see": "groups by big and small, or puts pointed ones together",
+     "means": "a fair sort | another rule than this one",
+     "next": "say: that is one way; now only the edge counts"
+    },
+    {
+     "see": "chooses at once without touching",
+     "means": "may see it, or may go by the name",
+     "next": "ask to show the straight part and the curved part, if there are any"
+    }
+   ],
+   "safety": "paper pieces and crayon: not for a child who mouths things | adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "edges-around-us",
+   "can": "edges",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "in the kitchen",
+      "in the bedroom",
+      "on a page of a picture book"
+     ]
+    },
+    "rows": [
+     {
+      "kind": "only straight edges",
+      "eg": "a sheet of paper, a picture frame with sharp corners",
+      "q": "show me each straight part",
+      "odd": "chooses something with rounded corners as only straight",
+      "oddm": "very common in real things | the straight parts are easy to see",
+      "oddn": "slide a finger round a corner slowly: sharp or curved?"
+     },
+     {
+      "kind": "only a curved edge",
+      "eg": "the rim of a plate, a round lid",
+      "q": "does it turn a corner anywhere?",
+      "odd": "chooses something with a straight part or a corner",
+      "oddm": "the round part is easy to see",
+      "oddn": "follow the whole edge with a finger: is any part straight? any corner?"
+     },
+     {
+      "kind": "some straight and some curved edges",
+      "eg": "many slices of bread, a tray with rounded corners",
+      "q": "where does the straight part stop?",
+      "odd": "chooses something that is all straight or all curved",
+      "oddm": "may have stopped at the first part of the edge",
+      "oddn": "follow the edge all the way round: which part is straight? which part is curved?"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "look {place} together | only the outline counts, the line round the outside, seen from the front or from above",
+   "ask": "ask child to find something with {kind} | then: {q} | many answers are right, such as: {eg}; look at your own things",
+   "watch": [
+    {
+     "see": "finds one, follows its outline with a finger",
+     "means": "may see the edge of a real thing",
+     "next": "ask for a stranger one"
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "{oddn}"
+    },
+    {
+     "see": "tells what the thing is for",
+     "means": "telling about the thing, not its outline",
+     "next": "say: pretend it is only a shadow; what does the edge do?"
+    },
+    {
+     "see": "finds nothing",
+     "means": "the thing may be hard to spot {place}",
+     "next": "offer two things, let child choose the one that fits"
+    }
+   ],
+   "safety": "nothing hot, sharp or breakable | no climbing"
+  },
+  {
+   "id": "strangest-that-still-counts",
+   "can": "strange",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "name": "triangle",
+      "rule": "3 straight sides, no gap",
+      "usual": "point up, sides about the same",
+      "idea": "very thin, leaning over, or point down"
+     },
+     {
+      "name": "shape with 4 sides",
+      "rule": "4 straight sides, no gap",
+      "usual": "a square or a plain rectangle",
+      "idea": "four different lengths, or leaning over"
+     },
+     {
+      "name": "shape with 5 sides",
+      "rule": "5 straight sides, no gap",
+      "usual": "a house with a pointed roof",
+      "idea": "one very long side, or a corner that goes inward"
+     }
+    ]
+   },
+   "materials": "paper | crayon",
+   "setup": "adult draws the usual one first: {usual} | say the rule: {rule}",
+   "ask": "say: draw the strangest {name} you can that still follows the rule | then test it together: count the sides, look for a gap | ask: what is strange about yours? | ideas: {idea}",
+   "watch": [
+    {
+     "see": "draws an unusual one that passes the test",
+     "means": "may know what counts and what can change",
+     "next": "take turns: each one stranger than the last"
+    },
+    {
+     "see": "draws one much like the usual one",
+     "means": "may think it has to look that way, or may like it",
+     "next": "adult draws a strange one: does it pass the test?"
+    },
+    {
+     "see": "draws something that fails the test",
+     "means": "strange came first, the rule second",
+     "next": "ask: what could we change so that it passes?"
+    },
+    {
+     "see": "lines are wobbly",
+     "means": "hands are still learning | count what child meant",
+     "next": "lay strips of paper as the sides"
+    }
+   ],
+   "safety": "crayon: not for a child who mouths things"
+  },
+  {
+   "id": "mend-the-almost-shape",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "drawn": "three straight lines like a triangle, with a finger-wide gap at one corner",
+      "name": "triangle",
+      "wrong": "it is open",
+      "fix": "draw the missing bit, so that the line closes",
+      "look": "an ant walks along the line: where does it fall off?"
+     },
+     {
+      "drawn": "a triangle with one side clearly bulging outward",
+      "name": "triangle",
+      "wrong": "one side is curved",
+      "fix": "draw a straight line between the two corners at its ends",
+      "look": "lay the edge of a sheet of paper along each side"
+     },
+     {
+      "drawn": "a triangle with its tip cut straight off",
+      "name": "triangle",
+      "wrong": "it has 4 sides",
+      "fix": "make the two sides beside the cut longer until they meet",
+      "look": "touch and count each side"
+     },
+     {
+      "drawn": "a square with one corner clearly rounded",
+      "name": "square",
+      "wrong": "one corner is curved",
+      "fix": "make the two sides beside it longer until they meet",
+      "look": "put a fingertip on each corner: which one is not sharp?"
+     }
+    ]
+   },
+   "materials": "paper | crayon | a second sheet of paper",
+   "setup": "adult draws, as big as a hand: {drawn}",
+   "ask": "say: this one wants to be a {name}, and something is not right yet | ask: what is it? can you mend it? | answer: {wrong}; {fix}",
+   "watch": [
+    {
+     "see": "finds it, mends it, tells what was wrong",
+     "means": "may be testing the parts, not only the look",
+     "next": "child draws an almost-shape for adult to mend"
+    },
+    {
+     "see": "says it is fine as it is",
+     "means": "may go by the general look | small faults are easy to pass over",
+     "next": "{look}"
+    },
+    {
+     "see": "sees that something is wrong, cannot mend it",
+     "means": "seeing comes before drawing",
+     "next": "adult draws slowly, child says when to stop"
+    },
+    {
+     "see": "draws a whole new one",
+     "means": "it works too",
+     "next": "ask: what does the new one have that the old one had not?"
+    }
+   ],
+   "safety": "crayon: not for a child who mouths things"
+  },
+  {
+   "id": "prove-the-toy-wrong",
+   "can": "disprove",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "says": "Every triangle points up",
+      "ex": "any triangle with a flat side on top",
+      "help": "draw a triangle, then turn the paper round"
+     },
+     {
+      "says": "Every triangle has three sides of the same length",
+      "ex": "a triangle with one side clearly shorter",
+      "help": "draw one short side, then two long ones that meet"
+     },
+     {
+      "says": "Every shape with 4 straight sides is a square",
+      "ex": "a long rectangle, or any lopsided one with 4 sides",
+      "help": "draw two long sides and two short ones"
+     },
+     {
+      "says": "A shape with a corner has only straight sides",
+      "ex": "a half circle, or a pizza slice",
+      "help": "cut across a paper circle and feel the two corners"
+     },
+     {
+      "says": "A bigger shape has more corners",
+      "ex": "a huge triangle beside a tiny square",
+      "help": "draw a tiny square and a huge triangle, count both"
+     }
+    ]
+   },
+   "materials": "a soft toy | paper | crayon | scissors, for the adult",
+   "setup": "toy sits facing child",
+   "ask": "toy says: {says}. Always! | ask: can you draw one that shows it is not always so? | then: tell the toy why | one that works: {ex}",
+   "watch": [
+    {
+     "see": "draws one that breaks the rule, tells why",
+     "means": "may see that one example is enough",
+     "next": "child makes up a rule that really is always true"
+    },
+    {
+     "see": "says the toy is wrong, shows nothing",
+     "means": "may know, or may have learned that toys in games are wrong",
+     "next": "say: the toy wants to see one"
+    },
+    {
+     "see": "agrees with the toy",
+     "means": "may have met only the usual kind",
+     "next": "{help}; ask the toy again"
+    },
+    {
+     "see": "draws one that fits what the toy said",
+     "means": "may be showing what the toy means",
+     "next": "say: yes, that one fits; is there one that does not?"
+    }
+   ],
+   "safety": "crayon: not for a child who mouths things | scissors: adult only, out of reach after"
+  },
+  {
+   "id": "tap-by-edges-and-sides",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "shapeClue",
+   "params": {
+    "clues": [
+     "straight",
+     "equal"
+    ]
+   },
+   "items": 6
+  }
+ ],
+ "left_out": {
+  "counting sides and corners, building, cutting off a corner, a shape felt in a bag": "shape-attributes-2d",
+  "walking a shape, two shapes compared, describing by phone": "describing-2d-shapes",
+  "testing square corners, a square as a rectangle": "rectangle-identification",
+  "whether a circle has one side or none": "people use the word in different ways | cards say no straight sides"
+ }
+}

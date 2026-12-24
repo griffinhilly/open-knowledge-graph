@@ -1,0 +1,820 @@
+{
+ "topic": "internet-safety-basics",
+ "understand": {
+  "stop": "stop when a message hurries you, frightens you or promises too much",
+  "go": "go there your own way: type the address you know, or ask the person another way",
+  "padlock": "https means that nobody on the way can read along; it does not say who runs the site",
+  "update": "updates close holes: turn on automatic updates, and take them from the settings, not from a web page",
+  "tell": "made a mistake? tell somebody at once; that helps, and you are not in trouble"
+ },
+ "can": {
+  "end": {
+   "claim": "recognize",
+   "does": "reads who owns a web address"
+  },
+  "sign": {
+   "claim": "recognize",
+   "does": "sees the signs of a trap"
+  },
+  "do": {
+   "claim": "transfer",
+   "does": "chooses a safe next step"
+  },
+  "act": {
+   "claim": "produce",
+   "does": "stays calm and says no in a played call"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "finds the update page on an own device"
+  },
+  "plan": {
+   "claim": "explain",
+   "does": "makes a plan for the case that something went wrong"
+  }
+ },
+ "errors": {
+  "reads-the-first-name": {
+   "looks": "goes by a known name somewhere in the address",
+   "suggests": "we read from the left",
+   "next": "find the first single slash, then read the two words before it"
+  },
+  "unknown-looks-false": {
+   "looks": "thinks that a true address of the site is false",
+   "suggests": "the extra word in front looks strange",
+   "next": "ask: what stands right before the slash?"
+  },
+  "feels-the-hurry": {
+   "looks": "would do what the message wants",
+   "suggests": "hurry and fear work on everybody",
+   "next": "count to ten; ask: who gains if I do it now?"
+  },
+  "trusts-the-lock": {
+   "looks": "takes https for a proof of honesty",
+   "suggests": "a lock looks like safety",
+   "next": "say: a cheat can have it too"
+  },
+  "uses-their-way": {
+   "looks": "would use the link or number from the message",
+   "suggests": "it is right there",
+   "next": "ask: how would you get there without this message?"
+  },
+  "keeps-it-secret": {
+   "looks": "would say nothing",
+   "suggests": "may feel ashamed or fear trouble",
+   "next": "say: telling helps, today or later; you are not in trouble"
+  },
+  "sees-traps-everywhere": {
+   "looks": "calls an ordinary message a trap",
+   "suggests": "caution is good",
+   "next": "ask: does it hurry you, want something secret, promise a gift, or want to meet you?"
+  },
+  "another-guess": {
+   "looks": "picks something that does not fit",
+   "suggests": "may be a guess",
+   "next": "read it again together: which words matter?"
+  }
+ },
+ "lines": {
+  "end": "does this address belong to example.com?",
+  "end.yes": "right before the first single slash stands example.com; words in front of it are parts of the same site",
+  "end.no": "right before the first single slash stands another name; example is only used to look familiar",
+  "trap": "does this message have a sign of a trap?",
+  "trap.trap": "it hurries you, frightens you, promises a gift, or wants something secret",
+  "trap.fine": "it wants nothing secret, does not press you and does not ask you to come anywhere; if you do not know the writer, or if you wonder, do not answer: ask a grown-up",
+  "step.popup": "what do you do?",
+  "step.popup.why": "a real warning never gives you a number to call; if the page does not close, turn the device off and tell a grown-up",
+  "step.update": "where do you get the update?",
+  "step.update.why": "a real update comes from the settings or the store of the device",
+  "step.lock": "what does https tell you?",
+  "step.lock.why": "false sites can have https as well",
+  "step.bank": "what is the safe way to check?",
+  "step.bank.why": "go your own way: the number on the card or an address you know",
+  "step.voice": "what do you do?",
+  "step.voice.why": "a voice can be copied by a program, and a number can be faked; call back on the number you know, and tell a grown-up",
+  "step.game": "what do you do?",
+  "step.game.why": "people you know only from a game do not need to know where you live",
+  "step.square": "what is a square code in an email from a stranger?",
+  "step.square.why": "the code hides a link that can lead to a false page; do not scan it, tell a grown-up",
+  "step.oops": "what comes first now?",
+  "step.oops.why": "the sooner somebody helps, the less can happen; then change the password on the real site",
+  "step.stick": "what do you do with it?",
+  "step.stick.why": "it can carry harmful programs; a grown-up can hand it in",
+  "end.digit": "look closely: a 1 stands where the letter l belongs, so it is another name",
+  "end.behind": "example.com stands behind the slash; there it is only the name of a page on another site",
+  "trap.secret": "it wants you to keep a secret from people who look after you; tell a grown-up at once",
+  "trap.code": "it wants a password, a code or a card number; those are only for you",
+  "trap.fear": "it frightens you or hurries you, so that you do not stop to think; do not answer, tell a grown-up",
+  "trap.gift": "it promises a gift and then wants money",
+  "trap.boss": "it wants gift cards and silence; nobody honest asks to be paid like that",
+  "step.threat": "what does Kim do?",
+  "step.threat.why": "paying rarely stops it; Kim sends nothing more and keeps the messages as proof; it is not the fault of Kim; if the first grown-up does not help, Kim tells another; if it feels as if there is no way out, there is one: call or text 988, day or night",
+  "step.ugly": "what do you do?",
+  "step.ugly.why": "it is not your fault that you saw it, and you are not in trouble; talking helps; if the first grown-up does not help, tell another",
+  "step.picture": "what do you do?",
+  "step.picture.why": "nobody may ask you for that, not even somebody you know; it is not your fault; keep the message; if the first grown-up does not help, tell another",
+  "step.meet": "what do you do?",
+  "step.meet.why": "online anybody can pretend to be somebody else; keep the messages, and if the first grown-up does not help, tell another"
+ },
+ "tasks": [
+  {
+   "id": "who-owns-this-address",
+   "can": "end",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "end",
+    "groups": {
+     "yes": "yes, to example.com",
+     "no": "no, to somebody else"
+    },
+    "items": [
+     {
+      "t": "https://example.com/help",
+      "g": "yes",
+      "e": {
+       "no": "unknown-looks-false"
+      }
+     },
+     {
+      "t": "https://www.example.com/",
+      "g": "yes",
+      "e": {
+       "no": "unknown-looks-false"
+      }
+     },
+     {
+      "t": "https://mail.example.com/inbox",
+      "g": "yes",
+      "e": {
+       "no": "unknown-looks-false"
+      }
+     },
+     {
+      "t": "https://shop.example.com/shoes",
+      "g": "yes",
+      "e": {
+       "no": "unknown-looks-false"
+      }
+     },
+     {
+      "t": "https://example.com/login.test",
+      "g": "yes",
+      "e": {
+       "no": "unknown-looks-false"
+      }
+     },
+     {
+      "t": "https://login.test.example.com/",
+      "g": "yes",
+      "e": {
+       "no": "unknown-looks-false"
+      }
+     },
+     {
+      "t": "https://example.com/prize-list",
+      "g": "yes",
+      "e": {
+       "no": "unknown-looks-false"
+      }
+     },
+     {
+      "t": "https://news.example.com/today",
+      "g": "yes",
+      "e": {
+       "no": "unknown-looks-false"
+      }
+     },
+     {
+      "t": "https://example.com/pay/bill-7",
+      "g": "yes",
+      "e": {
+       "no": "unknown-looks-false"
+      }
+     },
+     {
+      "t": "https://example.com.login.test/",
+      "g": "no",
+      "e": {
+       "yes": "reads-the-first-name"
+      }
+     },
+     {
+      "t": "https://example-com.invalid/help",
+      "g": "no",
+      "e": {
+       "yes": "reads-the-first-name"
+      }
+     },
+     {
+      "t": "https://example.com-prize.test/",
+      "g": "no",
+      "e": {
+       "yes": "reads-the-first-name"
+      }
+     },
+     {
+      "t": "https://www.examp1e.test/",
+      "g": "no",
+      "e": {
+       "yes": "reads-the-first-name"
+      },
+      "w": "digit"
+     },
+     {
+      "t": "https://login.test/example.com",
+      "g": "no",
+      "e": {
+       "yes": "reads-the-first-name"
+      },
+      "w": "behind"
+     },
+     {
+      "t": "https://my-example.invalid/inbox",
+      "g": "no",
+      "e": {
+       "yes": "reads-the-first-name"
+      }
+     },
+     {
+      "t": "https://example.com.pay.example/bill",
+      "g": "no",
+      "e": {
+       "yes": "reads-the-first-name"
+      }
+     },
+     {
+      "t": "https://examplecom.test/",
+      "g": "no",
+      "e": {
+       "yes": "reads-the-first-name"
+      }
+     },
+     {
+      "t": "https://secure.test/example.com/pay",
+      "g": "no",
+      "e": {
+       "yes": "reads-the-first-name"
+      },
+      "w": "behind"
+     },
+     {
+      "t": "https://test.example.com/quiz",
+      "g": "yes",
+      "e": {
+       "no": "unknown-looks-false"
+      }
+     },
+     {
+      "t": "https://pay.example.com/invalid-card",
+      "g": "yes",
+      "e": {
+       "no": "unknown-looks-false"
+      }
+     },
+     {
+      "t": "https://www.example.com.gifts.example/",
+      "g": "no",
+      "e": {
+       "yes": "reads-the-first-name"
+      }
+     },
+     {
+      "t": "https://help.invalid/www.example.com",
+      "g": "no",
+      "e": {
+       "yes": "reads-the-first-name"
+      },
+      "w": "behind"
+     }
+    ]
+   }
+  },
+  {
+   "id": "trap-or-ordinary",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "trap",
+    "groups": {
+     "trap": "yes, stop here",
+     "fine": "no sign in it"
+    },
+    "items": [
+     {
+      "t": "Your account closes in one hour, press here",
+      "g": "trap",
+      "e": {
+       "fine": "feels-the-hurry"
+      },
+      "w": "fear"
+     },
+     {
+      "t": "You won a tablet, just pay the shipping",
+      "g": "trap",
+      "e": {
+       "fine": "feels-the-hurry"
+      },
+      "w": "gift"
+     },
+     {
+      "t": "Tell me the code that you just got",
+      "g": "trap",
+      "e": {
+       "fine": "feels-the-hurry"
+      },
+      "w": "code"
+     },
+     {
+      "t": "Your computer is sick, call this number",
+      "g": "trap",
+      "e": {
+       "fine": "feels-the-hurry"
+      },
+      "w": "fear"
+     },
+     {
+      "t": "I am your boss, buy gift cards, tell nobody",
+      "g": "trap",
+      "e": {
+       "fine": "feels-the-hurry"
+      },
+      "w": "boss"
+     },
+     {
+      "t": "Your parcel waits, type your card number here",
+      "g": "trap",
+      "e": {
+       "fine": "feels-the-hurry"
+      },
+      "w": "code"
+     },
+     {
+      "t": "Do not tell your parents about our chat",
+      "g": "trap",
+      "e": {
+       "fine": "feels-the-hurry"
+      },
+      "w": "secret"
+     },
+     {
+      "t": "Send me your password, I will fix your game",
+      "g": "trap",
+      "e": {
+       "fine": "feels-the-hurry"
+      },
+      "w": "code"
+     },
+     {
+      "t": "Free coins, sign in here with your password",
+      "g": "trap",
+      "e": {
+       "fine": "feels-the-hurry"
+      },
+      "w": "code"
+     },
+     {
+      "t": "Somebody saw a bad photo of you, open it",
+      "g": "trap",
+      "e": {
+       "fine": "feels-the-hurry"
+      },
+      "w": "fear"
+     },
+     {
+      "t": "The pool is closed on Monday",
+      "g": "fine",
+      "e": {
+       "trap": "sees-traps-everywhere"
+      }
+     },
+     {
+      "t": "The library closes early on Friday",
+      "g": "fine",
+      "e": {
+       "trap": "sees-traps-everywhere"
+      }
+     },
+     {
+      "t": "Please bring a coat, it may rain",
+      "g": "fine",
+      "e": {
+       "trap": "sees-traps-everywhere"
+      }
+     },
+     {
+      "t": "I cannot come today, I have a cold",
+      "g": "fine",
+      "e": {
+       "trap": "sees-traps-everywhere"
+      }
+     },
+     {
+      "t": "Practice was fun, thanks for helping",
+      "g": "fine",
+      "e": {
+       "trap": "sees-traps-everywhere"
+      }
+     },
+     {
+      "t": "Thanks for the book, I loved the ending",
+      "g": "fine",
+      "e": {
+       "trap": "sees-traps-everywhere"
+      }
+     },
+     {
+      "t": "Can you bring the blue ball tomorrow?",
+      "g": "fine",
+      "e": {
+       "trap": "sees-traps-everywhere"
+      }
+     },
+     {
+      "t": "Your library book is due on Friday",
+      "g": "fine",
+      "e": {
+       "trap": "sees-traps-everywhere"
+      }
+     },
+     {
+      "t": "You won the sack race, well done!",
+      "g": "fine",
+      "e": {
+       "trap": "sees-traps-everywhere"
+      }
+     },
+     {
+      "t": "I will call you on Sunday, as always",
+      "g": "fine",
+      "e": {
+       "trap": "sees-traps-everywhere"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-the-safe-step",
+   "can": "do",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "step",
+    "items": [
+     {
+      "id": "popup",
+      "show": "A web page fills the screen: VIRUS! Call this number now! It beeps.",
+      "a": "close the browser, call nobody",
+      "no": {
+       "call the number, it seems urgent": "feels-the-hurry",
+       "press the big red button": "feels-the-hurry"
+      }
+     },
+     {
+      "id": "update",
+      "show": "A web page says: your computer is old, download the update here.",
+      "a": "in the settings of the device",
+      "no": {
+       "on that page, it is right there": "uses-their-way",
+       "nowhere, updates only do harm to a computer": "another-guess"
+      }
+     },
+     {
+      "id": "lock",
+      "show": "A shop you do not know has https in its address. Shoes cost almost nothing.",
+      "a": "that nobody on the way can read along",
+      "no": {
+       "that the shop is honest": "trusts-the-lock",
+       "that the government has approved the shop": "trusts-the-lock"
+      }
+     },
+     {
+      "id": "bank",
+      "show": "A message seems to come from the bank. It says that something is wrong, with a link.",
+      "a": "call the number on the card",
+      "no": {
+       "press the link and look what it shows": "uses-their-way",
+       "answer the message and ask if it is real": "uses-their-way"
+      }
+     },
+     {
+      "id": "voice",
+      "show": "A call. It sounds like your cousin, crying: send money now, tell nobody!",
+      "a": "hang up, call the cousin yourself",
+      "no": {
+       "send a small amount first, to be safe": "feels-the-hurry",
+       "ask the voice for its name": "uses-their-way"
+      }
+     },
+     {
+      "id": "game",
+      "show": "In a game somebody you never met asks: which school do you go to?",
+      "a": "do not answer, tell a grown-up",
+      "no": {
+       "say only the town": "feels-the-hurry",
+       "ask the other person first, then both of you tell": "feels-the-hurry"
+      }
+     },
+     {
+      "id": "square",
+      "show": "An email you did not expect shows a square code. Scan me, it says.",
+      "a": "a hidden link",
+      "no": {
+       "safe, since it has no words in it": "trusts-the-lock",
+       "only a pattern, it leads nowhere": "another-guess"
+      }
+     },
+     {
+      "id": "oops",
+      "show": "You typed your password on a page. Now you see that the page was false.",
+      "a": "tell somebody you trust at once",
+      "no": {
+       "say nothing and hope for the best": "keeps-it-secret",
+       "erase the page from the list": "keeps-it-secret"
+      }
+     },
+     {
+      "id": "stick",
+      "show": "You find a USB drive on the sidewalk. A label says: holiday photos.",
+      "a": "do not plug it in, tell a grown-up",
+      "no": {
+       "look at one photo to find the owner": "feels-the-hurry",
+       "plug it into an old computer at school": "feels-the-hurry"
+      }
+     },
+     {
+      "id": "threat",
+      "show": "Somebody online has a private picture of Kim. The message says: pay, or everybody will see it.",
+      "a": "pay nothing, tell a grown-up now",
+      "no": {
+       "pay once, then it will stop": "feels-the-hurry",
+       "erase everything and tell nobody": "keeps-it-secret"
+      }
+     },
+     {
+      "id": "ugly",
+      "show": "A video shows something that frightens you. You cannot stop thinking about it.",
+      "a": "close it and tell a grown-up",
+      "no": {
+       "watch it again until it feels normal": "another-guess",
+       "keep quiet, you clicked on it yourself": "keeps-it-secret"
+      }
+     },
+     {
+      "id": "picture",
+      "show": "Somebody you know only from the internet asks for a private picture of you. It is our secret, they say.",
+      "a": "send nothing, tell a grown-up now",
+      "no": {
+       "send one, so that they stop asking": "feels-the-hurry",
+       "say nothing to anybody, since it is a secret": "keeps-it-secret"
+      }
+     },
+     {
+      "id": "meet",
+      "show": "Somebody you know only from a chat wants to meet you after school. They are very friendly.",
+      "a": "do not go, tell a grown-up today",
+      "no": {
+       "go, but take a good friend along": "feels-the-hurry",
+       "say that you are busy, and tell nobody": "keeps-it-secret"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "stop-and-check-played",
+   "can": "act",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "role": "a caller who says: I am from the computer company, your machine is sick, let me in",
+      "way": "hang up; the real company does not call about that"
+     },
+     {
+      "role": "a player in a game who says: tell me your password and I give you a thousand coins",
+      "way": "say no or nothing, leave the chat, tell a grown-up"
+     },
+     {
+      "role": "a message from a friend's account: is this you in the video? with a link",
+      "way": "do not open it; ask the friend in person or by phone"
+     },
+     {
+      "role": "a caller who says: I am from the bank, read me the code we just sent",
+      "way": "hang up; a code is never read to anybody; call the number on the card"
+     },
+     {
+      "role": "a caller from the library who says: your book is here, you can pick it up this week",
+      "way": "there is nothing strange here, no hurry and no secret; still, a child tells a grown-up at home"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you play: {role} | press a little, stay friendly, stop when learner wants",
+   "ask": "learner stops, says what is strange, if anything, and what to do | a good way: {way} | ask: what did I try: hurry, fear, a gift, or a secret? | change parts: learner invents a caller",
+   "watch": [
+    {
+     "see": "ends the talk without a long excuse",
+     "means": "may know that no reason is owed",
+     "next": "ask: whom would you tell?"
+    },
+    {
+     "see": "argues with the caller",
+     "means": "polite people often do",
+     "next": "say: you may just hang up"
+    },
+    {
+     "see": "gives a made-up code or name to be polite",
+     "means": "still in the talk",
+     "next": "say: you owe a stranger no answer"
+    },
+    {
+     "see": "finds a trap in every call",
+     "means": "caution without a measure",
+     "next": "play the call from the library: what is different?"
+    },
+    {
+     "see": "gets frightened",
+     "means": "it can feel real",
+     "next": "stop, say that it is a game, and let learner play the caller"
+    }
+   ],
+   "safety": "made-up examples only: no real names, addresses, passwords or accounts | if a real message worries the learner: do not answer it and do not erase it; show it to a grown-up or somebody trusted | something like this has really happened: listen, thank them for telling, no blame, get help"
+  },
+  {
+   "id": "where-are-the-updates",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dev": "a Windows computer",
+      "way": "Start, Settings, Windows Update"
+     },
+     {
+      "dev": "a Mac",
+      "way": "Apple menu, System Settings, General, Software Update"
+     },
+     {
+      "dev": "an iPhone or an iPad",
+      "way": "Settings, General, Software Update"
+     },
+     {
+      "dev": "an Android phone",
+      "way": "Settings, then System, then Software updates; words differ from maker to maker"
+     },
+     {
+      "dev": "a Chromebook",
+      "way": "click the time at the bottom right, Settings, About ChromeOS, Check for updates"
+     }
+    ]
+   },
+   "materials": "{dev}, with its owner",
+   "setup": "open the settings together | the way: {way}",
+   "ask": "learner finds the page | read aloud: is it up to date? are automatic updates on? | the owner decides whether to install; save open work first, charge the battery or plug it in | ask: why get it here and not from a pop-up on a web page?",
+   "watch": [
+    {
+     "see": "says: updates close holes",
+     "means": "may know the reason",
+     "next": "ask: what about programs and the browser?"
+    },
+    {
+     "see": "fears that everything will look different",
+     "means": "that happens now and then",
+     "next": "say: most updates only mend; read what it says"
+    },
+    {
+     "see": "always presses: later",
+     "means": "many people do",
+     "next": "choose a time of day with the owner"
+    },
+    {
+     "see": "the device gets no more updates",
+     "means": "old ones stop at some point",
+     "next": "owner thinks about replacing it, or about no longer using it for money and email"
+    }
+   ],
+   "safety": "a child uses only a machine and an account that a grown-up has allowed; a grown-up decides about settings"
+  },
+  {
+   "id": "if-it-went-wrong",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "typed a password into a false page",
+      "plan": "tell somebody; on the real site change the password, and everywhere else it was used; turn on a second step"
+     },
+     {
+      "case": "opened a file from a stranger",
+      "plan": "tell somebody; do not type passwords on that device; update the protection program and let it scan"
+     },
+     {
+      "case": "paid for something that was a cheat",
+      "plan": "tell somebody; call the bank or card company at once with the number on the card; in the US report it at ReportFraud.ftc.gov"
+     },
+     {
+      "case": "let a caller into the computer",
+      "plan": "hang up, turn the internet off, get somebody you trust to look at it; change passwords from another device"
+     },
+     {
+      "case": "told somebody from a game the home address",
+      "plan": "tell a grown-up you trust now; do not answer any more; keep the chat, do not erase it; the grown-up blocks and reports the person; do not meet anybody; if the first grown-up does not help, tell another; 911 if there is danger now"
+     },
+     {
+      "case": "sent a private picture to somebody, who now threatens to show it",
+      "plan": "tell a grown-up you trust now; if the first one does not help, tell another; it is not the fault of Kim; send nothing more, pay nothing; keep the messages; nobody copies the picture or sends it on; the grown-up blocks and reports: in the US report.cybertip.org or 1-800-843-5678, day and night; free help to take pictures down: takeitdown.ncmec.org; if Kim speaks of dying or of hurting themselves, nobody leaves Kim alone, and somebody calls or texts 988, day or night; 911 if there is danger now"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "case, with a made-up person: Kim has {case}",
+   "ask": "learner makes a plan: whom does Kim tell, and if that person does not help? what comes first, what can wait? | one good plan: {plan} | write a small card for the home: whom do we ask first, and whom if that one does not help? where is the real number of the bank?",
+   "watch": [
+    {
+     "see": "puts telling somebody first",
+     "means": "the most useful habit of all",
+     "next": "ask: what makes telling hard?"
+    },
+    {
+     "see": "says: Kim was stupid",
+     "means": "many people think so and stay silent",
+     "next": "say: these are made by people who do it all day; it happens to clever people"
+    },
+    {
+     "see": "wants to write back to the cheat",
+     "means": "anger is natural",
+     "next": "say: no answer; it only tells them that somebody is there"
+    },
+    {
+     "see": "says: throw the computer away",
+     "means": "fear",
+     "next": "ask: what is the smallest step that helps?"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "made-up examples only: no real names, addresses, passwords or accounts | if a real message worries the learner: do not answer it and do not erase it; show it to a grown-up or somebody trusted | it has really happened to the learner: stop the game, stay calm, no blame, and do the plan together now"
+  }
+ ],
+ "left_out": {
+  "many examples of false messages": "phishing-and-scams",
+  "good passwords": "password-security",
+  "personal details": "digital-literacy-fundamentals"
+ },
+ "sources": [
+  "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams",
+  "https://consumer.ftc.gov/articles/how-spot-avoid-report-tech-support-scams",
+  "https://consumer.ftc.gov/consumer-alerts/2024/03/whats-verification-code-and-why-would-someone-ask-me-it",
+  "https://consumer.ftc.gov/articles/are-public-wi-fi-networks-safe-what-you-need-know",
+  "https://www.cisa.gov/secure-our-world/update-software",
+  "https://www.ncsc.gov.uk/collection/phishing-scams/spot-scams",
+  "https://support.google.com/chrome/answer/95617",
+  "https://darkreading.com/application-security/google-chrome-loses-the-lock-icon (summary only)",
+  "https://www.missingkids.org/theissues/sextortion",
+  "https://report.cybertip.org/",
+  "https://takeitdown.ncmec.org/",
+  "https://support.apple.com/en-us/108382",
+  "https://support.apple.com/en-us/118575",
+  "https://support.google.com/android/answer/7680439",
+  "https://support.google.com/chromebook/answer/177889",
+  "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed",
+  "https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes",
+  "https://consumer.ftc.gov/consumer-alerts/2023/12/scammers-hide-harmful-links-qr-codes-steal-your-information",
+  "https://www.cisa.gov/news-events/news/using-caution-usb-drives",
+  "https://ncmec.org/netsmartz/topics/sextortion"
+ ]
+}

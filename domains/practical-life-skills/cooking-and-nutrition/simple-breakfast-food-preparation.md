@@ -23,57 +23,78 @@ status: validated
 # Making Simple Breakfasts
 
 ## Core Idea
-Breakfast provides energy for the body's daily activities. Simple breakfast foods like toast, cereal, fruit, and oatmeal can be prepared safely and independently by elementary-aged children.
+Breakfast provides energy for the body's daily activities. Simple breakfast foods like toast, cereal, fruit, and oatmeal are good places to start. A child can make many of them: spreading, mixing and pouring cold things. The toaster, the microwave and the stove are a grown-up's job.
 
 ## How It's Best Learned
-Making breakfast multiple times per week with various combinations, noticing energy levels and focus throughout the morning.
+Wash your hands and the fruit first. A child makes the cold breakfasts, and a grown-up works the toaster, the microwave and the stove.
+
+1. With no heat, put yogurt, oats and fruit in a bowl, or put cheese on a slice of bread.
+2. Stir oats with cold milk in a box with a lid and leave it in the refrigerator overnight. Begin with as much milk as oats. More milk makes it thinner. Write down your number.
+3. Read the notes of a cook who made toast: 2 is pale, 3 is golden, 4 is black at the edges. Which number would you tell the cook?
+4. Write the steps for scrambled eggs on slips, mix them and put them in order for a grown-up cook. When may the pan come off? When nothing is runny.
+5. Set out bowl, spoon and oats the night before. Milk, yogurt and cut fruit stay cold.
+
+If bread is stuck in the toaster, a grown-up pulls the plug and waits until it is cool. Nobody puts metal or fingers in.
+
+No honey for a baby under 1 year, not even cooked in. Check allergies: milk, egg, wheat, nuts, soy. Whole nuts and dried fruit are choking foods for a child under 4.
+
+**Burn:** Get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in.
+
+**Fire in a pan or in the oven:** Get out and shout for a grown-up. Do not fight the fire, and put no water on it. If no grown-up comes at once, or the fire does not go out, everyone leaves the home and calls 911 from outside.
+
+If you are not hungry early, take it along. If cold oats are too thick, add a spoon of milk. If they are too thin, add oats and wait.
 
 ## Common Misconceptions
-Breakfast must be elaborate or time-consuming; simple combinations of grain, fruit, and protein are nutritious and adequate.
+- You may think breakfast must be cooked or sweet. Any food can be breakfast.
+- You may think it must be eaten the moment you get up. People get hungry at different times.
+- You may think a fork helps with stuck toast. It can give you a deadly shock, so a grown-up pulls the plug first.
+- You may think a bowl from the microwave is only warm. It can burn like a pan.
+- You may like eggs runny. Raw egg can carry germs, so a grown-up cooks them until nothing is runny. Low heat keeps them soft.
+- You may think honey is good for babies. Not before the first birthday.
 
 ## Questions
 
 ```yaml
-- question: "A student skips breakfast because he's not hungry in the morning, planning to eat a bigger lunch instead. What is the most accurate reason why this may reduce his focus during morning classes?"
+- question: "Some children think a little better in the morning after breakfast. What did studies really find?"
   type: multiple-choice
   options:
-    - "Skipping breakfast causes weight loss, which reduces energy available for thinking"
-    - "After 8+ hours of sleep without eating, blood glucose is low; the brain depends on glucose, and waiting until lunch extends this deficit through the morning"
-    - "Breakfast foods contain specific vitamins that lunch foods typically do not provide"
-    - "The body cannot properly digest lunch unless something was eaten earlier in the day"
+    - "Breakfast makes everyone clever"
+    - "A small help in some tests"
+    - "Only a cooked breakfast helps"
+    - "Lunch cannot be digested without it"
   answer: 1
-  explanation: "The body's blood glucose drops during sleep because no food is consumed for 8+ hours. The brain is highly dependent on glucose for focus and cognitive function. Eating breakfast restores blood glucose quickly, re-energizing the brain for morning tasks. Waiting until lunch extends the low-glucose period through the entire morning — which is the physiological reason breakfast affects school and work performance."
+  explanation: "A review of studies found that children often did somewhat better in tests of attention and memory on mornings with breakfast. Not every study found it, and people differ. During the night the liver gives out stored sugar, so a healthy body does not run empty."
 
-- question: "Which breakfast combination best fulfills the goal of providing carbohydrates, protein, and fiber or vitamins?"
+- question: "Which breakfast has a grain food, something with protein and a fruit?"
   type: multiple-choice
   options:
-    - "Orange juice and a slice of white toast"
+    - "Orange juice and white toast"
     - "Cereal with milk and a banana"
     - "Two slices of toast with butter"
-    - "A large glass of water and a granola bar"
+    - "A glass of water and a cracker"
   answer: 1
-  explanation: "Cereal provides carbohydrates (quick energy), milk provides protein (slows digestion and extends satiety), and a banana provides fiber and vitamins. Option A has carbohydrates but minimal protein or fiber. Option C is mostly carbohydrates and fat with little protein. Option D is light in protein and fiber. The three-part structure — carbs + protein + fiber/vitamins — is the nutritional target for an effective breakfast."
+  explanation: "Cereal is the grain food, milk brings protein and the banana is the fruit. Soy drink works too. The others are a start: what would you add? No single meal has to have everything."
 
-- question: "A nutritious breakfast must include cooked food requiring a stove or oven to effectively restore energy after sleep."
+- question: "A breakfast must be cooked on a stove."
   type: true-false
   answer: false
-  explanation: "No cooking is required to restore blood glucose and provide the nutrients needed in the morning. A bowl of cereal with milk, a banana, yogurt, or fruit alone can accomplish this. The misconception that breakfast must be elaborate or cooked is one of the main reasons people skip it — once debunked, the simplicity of adequate breakfast preparation becomes clear."
+  explanation: "Yogurt with oats and fruit, a roll with cheese, or cereal with milk need no heat. Warm food is nice, not needed."
 
-- question: "Preparing breakfast ingredients the night before — leaving fruit on the counter, portioning cereal, or having oatmeal packets ready — makes it significantly more likely you will actually eat breakfast."
+- question: "Milk, yogurt and cut fruit can stand ready on the table all night."
   type: true-false
-  answer: true
-  explanation: "Breakfast is partly a logistics problem, not just a cooking problem. When hungry and tired in the morning, decision-making is harder and willpower is lower. Pre-staging ingredients turns the decision into an automatic behavior rather than a deliberate choice under duress. This is the same principle behind meal prep and habit design — reducing friction at the moment of action increases follow-through."
+  answer: false
+  explanation: "They need the cold: 2 hours out at most, 1 hour when it is hotter than 90°F (32°C). Bowl, spoon, oats, bread and whole fruit can stand out, and that saves time in the morning."
 
-- question: "Why does eating breakfast affect focus and energy during the morning? What is happening in the body after 8 hours of sleep without food?"
+- question: "What does your body live on during the night, and what does breakfast add?"
   type: short-answer
-  answer: "During sleep, the body continues using energy without any intake of food. By morning, blood glucose has dropped and glycogen stores are depleted. The brain depends almost entirely on glucose for fuel, so low blood glucose means reduced focus, slower thinking, and lower energy. Eating breakfast — even a small amount of carbohydrates — quickly restores blood glucose and re-energizes the brain for morning activity."
-  explanation: "This is the physiological basis for 'breaking the fast.' Students who understand this reason are more likely to prioritize breakfast as a practical tool rather than treating it as an arbitrary health rule. The key insight is that the brain's glucose dependence makes morning food intake uniquely important — unlike a muscle that can burn fat during rest, the brain is glucose-first."
+  answer: "At night the body uses its stores. The liver gives out sugar bit by bit, so that brain and muscles have enough. Breakfast fills the stores again and brings water, protein, vitamins and fiber."
+  explanation: "Some people are hungry at once, others later, and both are fine. A person with diabetes follows the plan from their doctor."
 ```
 
 ## Explainer
 
-Breakfast serves a specific biological purpose: after roughly eight hours of sleep without eating, the body's blood sugar has dropped and its glycogen stores are lower than they were the night before. Even a small amount of food restores blood glucose, re-energizes the brain, and helps you focus in the morning. You don't need an elaborate meal to accomplish this — you need a reasonable combination of **carbohydrates** (for quick energy), **protein** (to slow digestion and extend satiety), and ideally **some fiber or vitamins** from fruit or vegetables. A bowl of cereal with milk and a banana hits all three categories with almost no preparation.
+After a night without food many people are hungry, others a little later. At night the liver gives out stored sugar, so the body does not run empty, and breakfast fills the stores again. A simple plan is something that fills (bread, oats, cereal), something with protein (milk, yogurt, egg, beans, nut butter) and a fruit or vegetable. Cereal with milk and a banana has all three, though one meal need not have everything.
 
-The foods involved in simple breakfasts are forgiving entry points to cooking. **Toast** requires only placing bread in a toaster and pressing the lever — the only skill is noticing your preferred doneness level and adjusting the setting accordingly. **Cold cereal** requires reading the serving size on the box (usually one cup) and adding milk — the only judgment involved is how much milk you like. **Oatmeal** involves measuring a dry portion, adding roughly twice the water (or following the package), and either microwaving for 2–3 minutes with a stir partway through, or heating on the stovetop over medium heat while stirring until thickened. **Fresh fruit** — banana, apple, orange — needs no preparation at all. None of these require knives for cutting, open flames, or timing multiple things simultaneously. They are ideal starting points for building comfort in the kitchen.
+The foods involved in simple breakfasts are forgiving entry points to cooking. **Toast** is a job for a grown-up: start low, look, then go one step higher, and write down the number. Put nothing metal and no fingers in the toaster. For stuck bread, a grown-up pulls the plug and lets it cool. Keep towels and paper away from the toaster. **Cold cereal** requires reading the serving size on the box (usually one cup) and adding milk — the only judgment involved is how much milk you like. **Oatmeal** involves measuring a dry portion, adding roughly twice the water (or following the package), and cooking it. Cold oats need no cooking: stir them with milk and leave them in the refrigerator overnight. For hot oatmeal in the microwave, a grown-up uses a bowl twice as high as the food, gives it 90 seconds, stirs, then gives it 30 seconds at a time. A grown-up takes it out with dry mitts. Let it stand 2 minutes, as it goes on thickening, and wait until it is only warm before you eat. On the stove, a grown-up stirs it on low to medium heat. **Fresh fruit** — banana, apple, orange — needs only a rinse under running water, also when you peel it. For a child under 4, give it soft or in very small pieces. Cereal, cold oats and fruit need no heat and no sharp knife. They are ideal starting points for building comfort in the kitchen.
 
-Building a breakfast habit is partly a logistics problem, not just a cooking problem. Standing in front of an open refrigerator when hungry and tired leads to skipping breakfast or making poor choices. The fix is to decide in advance and keep the required ingredients on hand. A bowl of fruit left on the counter, oatmeal packets in a cabinet, and pre-portioned cereal make the decision automatic. As these preparations become routine — you stop thinking about the steps and start thinking about variations — you're ready to add more complexity: scrambled eggs, yogurt with granola, smoothies, avocado toast. Each of those builds on the same basic structure (grain + protein + fruit or vegetable) with additional preparation steps added one at a time.
+Building a breakfast habit is partly a logistics problem, not just a cooking problem. Standing in front of an open refrigerator when hungry and tired makes it hard to decide, so choose the evening before. A bowl of whole fruit on the counter, oatmeal packets in a cabinet, and pre-portioned cereal make the decision automatic. As these preparations become routine — you stop thinking about the steps and start thinking about variations — you're ready to add more complexity: yogurt with granola, avocado toast (a grown-up cuts and toasts), smoothies (a grown-up works the blender), scrambled eggs (a grown-up cooks them until nothing is runny). Each of those builds on the same basic structure (grain + protein + fruit or vegetable) with additional preparation steps added one at a time.

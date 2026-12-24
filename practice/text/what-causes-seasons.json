@@ -1,0 +1,147 @@
+{
+ "title": "Why we have seasons",
+ "intro": "Your child is learning that Earth leans the same way all year, so each half gets higher sun and longer days for part of the year, and the two halves have opposite seasons.",
+ "errors": {
+  "thinks-january-is-winter-everywhere": {
+   "means": "Your child may think everyone has the same season.",
+   "next": "Find the place on a map and ask, \"Is it above or below the equator?\""
+  },
+  "thinks-july-is-summer-everywhere": {
+   "means": "Your child may think everyone has the same season.",
+   "next": "Find the place on a map and ask, \"Is it above or below the equator?\""
+  },
+  "mixes-the-two-halves": {
+   "means": "Your child may not know where the place is, or may have turned the halves around.",
+   "next": "Find it on a map. Say, \"January is winter in the north and summer in the south.\""
+  },
+  "near-means-summer": {
+   "means": "Your child may think being near the sun makes summer. This is the most common idea about seasons, among grown-ups too.",
+   "next": "Ask, \"Then why do Canada and Australia not have summer together?\""
+  },
+  "tilt-changes": {
+   "means": "Your child may think Earth tips back and forth, perhaps from a picture that shows two leaning Earths.",
+   "next": "Carry a leaning ball around a lamp and keep the lean pointing at the same wall."
+  },
+  "other-wrong-idea": {
+   "means": "This may be new to your child, or may sound right.",
+   "next": "Read the reason, then find it in the lesson."
+  },
+  "doubts-a-true-one": {
+   "means": "Your child may not have met this fact yet.",
+   "next": "Read the reason, then find it in the lesson."
+  }
+ },
+ "tasks": {
+  "january-and-july": {
+   "title": "Summer or winter",
+   "about": "This checks whether your child can work out which season a place has in January and in July."
+  },
+  "true-about-seasons": {
+   "title": "True or not",
+   "about": "This checks whether your child can tell true statements about the cause of the seasons from wrong ones."
+  },
+  "same-light-more-ground": {
+   "title": "Same light, more ground",
+   "materials": "A flashlight, a paper tube for its front (such as a toilet roll core), {paper}, a pencil, and something to measure with, such as a ruler.",
+   "setup": "Put the paper flat on a table in a dim room. Put the tube over the front of the flashlight for a sharper patch. Hold it straight above, about a hand's length up.",
+   "say": "\"This is the sun high in the sky.\" Draw around the bright patch. \"Now I tip it, just as far away. Will the patch be bigger, smaller or the same? Brighter or dimmer?\" Draw around the new patch and {count}. Tipped, it covers more and looks dimmer. Ask, \"Which one is a summer midday?\" The small bright one.",
+   "watch": [
+    {
+     "see": "Says the same light has to cover more, so each bit gets less.",
+     "means": "Your child may have the reason why a low sun warms less.",
+     "next": "Ask, \"When in one day is the sun low? Is that the warmest time?\""
+    },
+    {
+     "see": "Says the patch is smaller, or sees no difference.",
+     "means": "The flashlight may have come nearer, or the edge is blurry.",
+     "next": "Keep the distance with a ruler, tip it more, and draw around the brightest part only."
+    },
+    {
+     "see": "Says the low sun is weaker, or farther away.",
+     "means": "That is a natural way to read the dimmer patch.",
+     "next": "Ask, \"Did I change the flashlight? What did I change?\""
+    },
+    {
+     "see": "Adds that winter days are shorter too.",
+     "means": "That is right, and it matters as well.",
+     "next": "Ask, \"So which two things make winter cold?\""
+    }
+   ],
+   "safety": "Never shine the flashlight into eyes."
+  },
+  "the-leaning-ball": {
+   "title": "The leaning ball",
+   "materials": "A ball, a paper straw and tape, a pencil line around the ball's middle, and a lamp without a sharp glare.",
+   "setup": "Tape the straw on top of the ball as the North Pole. Put the lamp in the middle. Pick a wall for the straw to lean toward.",
+   "say": "Your child walks the ball around the lamp, straw always leaning to that wall. \"Stop where the straw {stop}. Which half gets the high, strong light? What season is it in the north, and in the south?\" The answer: {answer}. Then, \"Walk on half a circle. What now?\" The answer: {then}.",
+   "watch": [
+    {
+     "see": "Names both halves rightly, and says why.",
+     "means": "Your child may understand how one lean makes both seasons.",
+     "next": "Ask, \"Where on the ball does it hardly change?\" The answer is around the middle, near the equator."
+    },
+    {
+     "see": "Turns the straw to face the lamp all the time, or tips it back and forth.",
+     "means": "This is the most usual slip with this model.",
+     "next": "Say, \"The straw keeps pointing at the wall.\" Go around again together, slowly."
+    },
+    {
+     "see": "Goes by which half is nearer to the lamp.",
+     "means": "Distance is the idea most people start with.",
+     "next": "Ask, \"Is the light on that half straight on or slanting?\" The real sun is so far away that the lean makes no difference to the distance."
+    },
+    {
+     "see": "Says {fair}.",
+     "means": "This is {fairmeans}.",
+     "next": "{fairnext}"
+    }
+   ],
+   "safety": "The lamp gets hot, so do not touch it and keep paper and cloth away. Keep the cord out of the way. No staring into the light.",
+   "values": {
+    "ask: and for someone on the other half?": "Ask, \"And for someone on the other half?\"",
+    "ask: so what do we call the two times in between?": "Ask, \"So what do we call the two times in between?\""
+   }
+  },
+  "answer-a-friend": {
+   "title": "Answer a friend",
+   "materials": "A map or a globe, if you have one.",
+   "setup": "You play the friend, and be hard to convince.",
+   "say": "As the friend: \"It is hot in summer because Earth is closer to the sun, like sitting by a fire.\" Then ask, \"What would you say to me?\" Push back once: \"{push}\" A good answer: {answer}.",
+   "watch": [
+    {
+     "see": "Uses a fact that does not fit the friend's idea.",
+     "means": "Your child can test an idea against what we know.",
+     "next": "Change places. You defend the lean and your child asks the hard questions."
+    },
+    {
+     "see": "Says, \"No, it is the tilt,\" and stops there.",
+     "means": "Your child knows the word, and the reason may still be missing.",
+     "next": "Ask, \"What does the tilt do to the sunlight?\""
+    },
+    {
+     "see": "Agrees with the friend.",
+     "means": "The idea makes sense near a fire, and many grown-ups hold it.",
+     "next": "Say, \"Then the whole Earth would have summer together. Does it?\""
+    },
+    {
+     "see": "Says Earth is a bit nearer at some time of the year.",
+     "means": "That is true, in early January.",
+     "next": "Ask, \"And which season does Canada have then?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "summer-or-winter": "Is it summer or winter there? Tap one. Then tap the check mark.",
+  "summer-or-winter.summer": "It is summer. That half of Earth leans toward the sun then.",
+  "summer-or-winter.winter": "It is winter. That half of Earth leans away from the sun then.",
+  "season-true": "Is this true about the seasons? Tap one. Then tap the check mark.",
+  "season-true.yes": "It is true. Earth leans the same way all year. Its path is almost a circle.",
+  "season-true.no": "It is not true. Seasons come from Earth's lean, which always points the same way.",
+  "season-true.near": "It is true. Earth is nearest the sun in early January.",
+  "season-true.light": "It is true. The summer sun is higher and up longer. Slanting light spreads out.",
+  "season-true.far": "It is not true. Earth is nearest in January, in the northern winter.",
+  "season-true.halves": "It is true. When one half leans toward the sun, the other leans away.",
+  "season-true.whole": "It is not true. When one half leans toward the sun, the other has winter."
+ }
+}

@@ -23,59 +23,87 @@ status: validated
 # Hand Tools: Identification and Basic Use
 
 ## Core Idea
-Hand tools are simple devices that help us do repairs and maintenance. Common tools include hammers (for nails), screwdrivers (for screws), wrenches (for nuts and bolts), pliers (for gripping), tape measures (for measuring), and levels (for checking straightness). Each has a specific purpose, and using the right tool safely makes work easier and prevents injury.
+
+Hand tools work with your own force. A hammer, screwdriver, wrench, pliers, tape measure and level each have one kind of work. The part that does it must fit the nail, the screw or the nut. A tool with a loose head, a split handle or a worn tip is not used. A grown-up does the work with real tools. Nobody puts a nail or a screw in a wall before a grown-up has checked it, because wires and pipes can run behind it. You name the parts, see what fits, notice damage and tell a grown-up.
 
 ## How It's Best Learned
-Explore a toolbox or hardware store's tool section with an adult. Hold and learn the name and purpose of each tool. Practice using tools safely on supervised projects like hanging a picture.
+
+Who does what: a grown-up uses hammers, screwdrivers, wrenches, pliers, saws and knives. You learn the parts and what fits, and you keep away while somebody works. If you notice a tool lying about, leave it and tell a grown-up.
+
+1. Look at pictures of six tools. For each one ask: which part does the work?
+2. Play: show a tool with empty hands, and the others guess.
+3. Press a slot into a thick round piece of playdough. It is the head of a giant screw. Which cardboard tip fills the slot, and which one tears it?
+4. Two people measure the same table with a soft tape or a ruler. Is it the same number?
+5. Draw a hammer with a loose head, a split handle and a worn screwdriver tip. What do you say to a grown-up when you notice one?
+
+What a grown-up does: safety glasses for everybody near, sleeves and hair back, wood clamped, a tool handed over handle first. At the end the tools go back in the box and the nails are counted.
+
+Cut: Put down what you hold, press a clean cloth on the cut and shout for a grown-up. If it bleeds heavily, call 911 at once, keep pressing, do not lift the cloth to look, and put more cloth on top.
+
+Stuck, because two tools look alike? Ask what each one holds, hits or turns.
 
 ## Common Misconceptions
-Any tool can do any job. (Using the wrong tool is unsafe and damages tools or work.) Heavier tools are always better. (The right tool for the job matters more than weight.)
+- Any tool will do. (A tool that does not fit slips and chews the screw or the nut.)
+- A heavier hammer is better. (It bends thin nails and is hard to aim.)
+- Push harder when it slips. (It needs the right size, not more push.)
+- Level and plumb are the same. (Level is flat like still water. Plumb is straight up and down.)
+- Only the one who hammers needs glasses. (Chips fly to the side too.)
 
 ## Questions
 
 ```yaml
-- question: "You need to tighten a hex nut, but the only gripping tool available is a pair of pliers. You use them anyway. What is the most likely consequence?"
+- question: "Somebody turns a nut with pliers, although a wrench lies there. What can happen?"
   type: multiple-choice
   options:
-    - "Nothing significant — pliers and wrenches are interchangeable for hex nuts"
-    - "The pliers will break under the torque"
-    - "The nut's corners get rounded off, making it very difficult or impossible to remove later"
-    - "The nut will be overtightened and crack the bolt"
-  answer: 2
-  explanation: "A wrench fits a hex nut precisely, distributing force evenly across all six flat sides. Pliers contact only two points on the nut's corners with rounded jaws, applying uneven force that deforms the corners. Once the corners are rounded, no wrench can grip the nut properly either — it becomes extremely difficult to remove. This is the classic example of why using the wrong tool is not just inefficient but damages the work itself."
+    - "The nut gets tighter by itself"
+    - "The corners of the nut get rubbed round"
+    - "The nut melts"
+    - "Nothing, both tools are the same for this"
+  answer: 1
+  explanation: "A wrench holds two flat sides. Pliers slide over the corners. A round nut is hard to turn with any tool."
 
-- question: "Why does a proper hammer swing rely on the weight of the hammer head rather than arm muscle strength?"
+- question: "What does most of the work when a carpenter hammers?"
   type: multiple-choice
   options:
-    - "Arm strength is less accurate than wrist control"
-    - "Heavy hammers are always safer in home settings"
-    - "The hammer head's weight generates kinetic energy along its natural arc, making the strike more efficient and controlled — fighting the arc wastes energy"
-    - "Hammer handles are too short for full arm extension"
-  answer: 2
-  explanation: "A hammer is a lever and weight system engineered to convert a swinging arc into an impact force. The head's mass, moving along its natural arc, does the driving work. When you fight the arc by muscling the swing with arm strength, you reduce accuracy, tire faster, and counteract the tool's mechanical advantage. Letting the hammer fall through its arc is the technique — the tool does the work if you guide it correctly."
+    - "The weight of the hammer head"
+    - "The strength in the arm and shoulder"
+    - "The nail"
+    - "The noise"
+  answer: 0
+  explanation: "The carpenter lifts it, lets it fall and guides it. With too much force the hammer misses more often."
 
-- question: "A heavier hammer is always the best choice for home repair tasks because it drives fasteners more powerfully."
+- question: "A heavier hammer is always better."
   type: true-false
   answer: false
-  explanation: "The right tool for the specific job matters more than raw power. A heavy hammer is appropriate for driving large nails into framing lumber, but the same hammer used on a small finishing nail will drive it through the wood or split delicate trim. A too-heavy hammer also reduces control and tires the user. Tool selection is about matching the tool's purpose and size to the task, not maximizing force."
+  explanation: "For a small nail it is too much: the nail bends and it is hard to aim."
 
-- question: "Using a Phillips-head screwdriver on a Phillips-head screw that is slightly too small for the driver tip risks stripping the screw head."
+- question: "A screwdriver that is too small for the screw can spoil the screw."
   type: true-false
   answer: true
-  explanation: "Matching both the screwdriver type (Phillips vs. flat-head) AND size to the screw is essential. A driver that is too small contacts the screw head at the wrong angles and slips rather than gripping. Each slip strips a bit of metal from the screw's recess. Once a screw head is stripped, it becomes very difficult to drive or remove — requiring specialized extraction tools. The right fit is a precision matter, not just a general match."
+  explanation: "It touches only part of the slot, slips and chews the metal. Then the screw is hard to turn at all."
 
-- question: "Why is 'use the right tool for the job' more than just a preference? What actually goes wrong when you use the wrong tool, and why does it matter beyond the immediate task?"
+- question: "A carpenter checks a shelf and a post with a level. What do the words level and plumb mean?"
   type: short-answer
-  answer: "Using the wrong tool typically causes three problems: it is less effective (requiring more force for worse results), it damages the work (stripping screw heads, rounding nut corners, splitting wood), and it can create safety hazards (slipping tools cause injury). Damage caused by the wrong tool often makes the job harder to fix later — a rounded nut that can't be gripped, a stripped screw that can't be driven or removed. The wrong tool turns a simple task into a complicated one."
-  explanation: "This is the key insight the topic builds toward: tools aren't interchangeable options — they're engineered solutions. Each tool's design (shape, material, leverage geometry) is optimized for a specific interaction. Deviating from that match means the tool's mechanical advantage doesn't apply, and the user compensates with force that damages things. Understanding this transforms how you approach any repair: identify the right tool first, then proceed."
+  answer: "Level means flat, like still water. Plumb means straight up and down, like a string with a weight on it."
+  explanation: "A shelf should be level, a post should be plumb."
 ```
 
 ## Explainer
 
-A hand tool is a simple machine: it multiplies your force, extends your reach, or gives you mechanical advantage that your bare hands cannot. Understanding the physics of each tool makes it much easier to use correctly — and explains why using the wrong tool is both ineffective and unsafe. Every tool you pick up is optimized for a particular task, and matching the tool to the task is the foundational skill.
+A hand tool makes your own hand stronger, longer or more exact. When you look at one, find the part that does the work.
 
-The **hammer** is the tool most beginners over-apply. Its job is to drive fasteners using kinetic energy from a swinging motion — the weight of the head, not arm strength, does the work. A proper hammer swing lets the tool fall along its arc; fighting this motion wastes energy and reduces control. For driving screws, a hammer is the wrong tool entirely — a **screwdriver** or drill turns the fastener, using rotational force to pull threads into wood or metal rather than impact force. Phillips and flat-head screwdrivers are not interchangeable: the wrong type damages the fastener head and makes removal much harder later. Always match the screwdriver to the screw head size as well as type — a too-small driver will strip the head immediately.
+On a hammer, the face hits and the claw pulls nails out. The weight of the head does the work.
 
-**Wrenches and pliers** both grip and turn, but for different situations. A wrench applies torque to a nut or bolt with a fixed, precise fit — this distributes force evenly and doesn't slip. Pliers grip irregularly shaped objects with adjustable jaws. Using pliers on a hex nut when a wrench is available is a common beginner mistake: the rounded plier jaws contact only two points of the nut, applying uneven force that rounds off the corners and makes the nut impossible to remove later. The right fit is important.
+On a screwdriver, the tip must fill the slot. A flat tip is for a line and a cross tip is for a cross. A tip that is too small slips, and one that is too big does not go in.
 
-The **tape measure** and **level** are measuring tools that belong in every home toolkit. Reading a tape measure correctly — understanding the fractional markings (each inch is divided into halves, quarters, eighths, and sixteenths) — is a prerequisite for any cutting or building task. A level tells you whether a surface is truly horizontal (**plumb**) or vertical. When hanging shelves or picture frames, relying on eye judgment alone produces results that look visibly wrong from a distance. Two minutes with a level prevents work you will need to redo. Building comfort with these tools — learning their names, their purposes, and the consequences of using the wrong one — is what makes all downstream maintenance tasks approachable rather than intimidating.
+A wrench has a small wheel that sets the opening. It holds two flat sides of a nut. Pliers squeeze and hold small things, but they rub the corners of a nut round.
+
+With a tape measure, the carpenter hooks the end on the edge, pulls, locks and reads. Between two inch marks stand halves, quarters and smaller parts.
+
+A level has a bubble that goes to the higher side. When it rests between the lines, the thing is level, flat like still water. Upright things are plumb, which means straight up and down.
+
+Before a grown-up uses a tool, they check it. Is the head tight? Is the handle whole? Is the tip not worn?
+
+A grown-up works with real tools and wears safety glasses. When a nail stands alone, the grown-up takes the other hand away and only then hits harder. You stay well away, because a hammer can miss and chips can fly.
+
+Saws, utility knives and loose blades are for a grown-up only. A grown-up puts nails in walls, because wires and pipes may run behind them. Afterward every tool goes back in the box.

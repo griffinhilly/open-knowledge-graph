@@ -21,15 +21,25 @@ status: validated
 # Using a Computer Mouse
 
 ## Core Idea
-A mouse is a tool for pointing at things on a computer screen. When you move the mouse on a desk, the cursor (arrow) on screen moves the same way. You can click the left button once to select something, double-click quickly to open files, and right-click to see more options.
+A mouse is a tool for pointing at things on a computer screen. When you move the mouse on a desk, the cursor (arrow) on screen moves the same way. One click with the left button chooses a thing, presses a button or follows a link, and two quick clicks open an icon on the desktop. Two quick clicks on a word in a text mark the whole word. Hold the button down and move to pull something along. The right button shows a list of things you can do. On some mice the buttons are swapped for the left hand.
 
 ## How It's Best Learned
-Let children practice moving the mouse in different directions and see the cursor follow. Have them click on different objects, then try double-clicking to open a file.
+Sit so that your elbow is close to your body and your wrist is straight, and hold the mouse loosely. For practice, press the right button on an empty place of the desktop. Choose New, then Folder; on a Mac choose New Folder. Make four, and call one of them test. A Chromebook keeps its files in the Files app, so do it there.
+
+First only move. Bring the arrow to each corner of the screen, and look at the arrow, not at your hand. If the desk is too short, lift the mouse, set it back and go on.
+
+Then try one click: mark a folder, open a menu and close it. Next hold and move: pull a folder into test, and let go only when it lies on test.
+
+Try the double-click last: stop, then tap-tap, with the mouse still. This is the hardest part, since the mouse slips between the clicks. On Windows you can click once and press Enter instead.
+
+If you are stuck, use the mouse settings to slow the arrow or allow more time between clicks. A bigger mouse or a trackball may help a hand that shakes. Stop if your hand or wrist hurts.
 
 ## Common Misconceptions
-- Lifting the mouse off the desk and expecting the cursor to still move.
-- Clicking too slowly for it to count as a double-click.
-- Not realizing right-clicking gives different options than left-clicking.
+- "The arrow should move while the mouse is in the air." Only sliding on a surface counts.
+- "A double-click that fails needs more force." Mostly the mouse moved, or the clicks were too far apart. If a box appears round a file name, press Escape and aim at the picture.
+- "Everything needs two clicks." Links and buttons need one, and two may open a thing twice.
+- "I let go early while pulling a file." It stays where the button came up. Pull again.
+- "The right button does the same as the left." It opens a list.
 
 ## Questions
 
@@ -48,16 +58,16 @@ Let children practice moving the mouse in different directions and see the curso
   type: multiple-choice
   options:
     - "Right-click the file icon to open it"
-    - "Double-click the icon — two quick clicks in a row — to open the file"
+    - "Double-click the icon: two quick clicks"
     - "Hold the left mouse button down while moving the mouse"
     - "Click a different icon and try again from the beginning"
   answer: 1
-  explanation: "A single left click selects or highlights an item; it doesn't open it. To open a file, folder, or program, you need a double-click — two clicks in quick succession on the same spot. The computer distinguishes a double-click from two separate single clicks by how fast they occur: if the second click comes quickly enough, it registers as 'open this.' Right-clicking shows a menu of options (including 'Open') but is not the standard way to open a file."
+  explanation: "On the desktop of most computers, one click chooses the icon and two quick clicks open it. The two must come close together and on the same spot. There are other ways, such as right-click and Open. On web pages, phones and tablets one click or tap is enough."
 
 - question: "When you lift a computer mouse off the desk, the cursor on screen continues moving in the same direction until the mouse is set back down."
   type: true-false
   answer: false
-  explanation: "The mouse only tracks motion while it is touching a surface. The moment you lift it, no movement is detected and the cursor freezes in place on screen. This is precisely why you can lift and reposition the mouse freely — the cursor doesn't drift or continue. It stays exactly where it was until the mouse is back on the desk and moving again. This 'pause while lifted' behavior is what makes repositioning possible."
+  explanation: "The mouse senses sliding on a surface. Lifted, it senses nothing, and the arrow stays where it is. That is why you can lift it and set it down in a better place. Lifted only a little, some mice still see the desk."
 
 - question: "Double-clicking requires the two clicks to happen quickly enough — clicking too slowly may cause the computer to treat them as two separate single clicks instead."
   type: true-false
@@ -72,10 +82,10 @@ Let children practice moving the mouse in different directions and see the curso
 
 ## Explainer
 
-A computer mouse is a translator between your hand and the screen. When you slide the mouse to the right on your desk, the **cursor** — the small arrow you see on the screen — moves to the right by the same amount. When you slide left, the cursor moves left. The mouse is always watching how far and in which direction it moves, and the computer instantly moves the cursor to match. You can think of the desk as the "real world" and the screen as the "computer world" — the mouse is the bridge between them.
+A computer mouse turns the movement of your hand into movement of the arrow on the screen, called the **cursor** or pointer. Right goes right, left goes left, and away from you goes up. The distance is not the same: a small movement of the hand can cross the whole screen. How far the arrow goes can be set, and on many computers a quick movement goes farther than a slow one.
 
 The **left button** is the main action button. A single click tells the computer "I'm pointing at this thing." You use it to select a file, highlight text, or press a button. A **double-click** — two quick clicks in a row — tells the computer "I want to open or run this thing." Double-clicking a file's icon opens it; double-clicking a folder shows what's inside. The timing matters: click too slowly and the computer treats it as two separate single-clicks rather than one double-click. With practice, the right rhythm becomes natural.
 
-The **right button** works differently. Instead of doing an action, it opens a small menu of options related to whatever you clicked on. Right-clicking on a file might show options like "Open," "Copy," "Delete," or "Rename." Right-clicking on an empty area of the desktop shows options for the desktop itself. It is a way of saying "show me what I can do here" rather than immediately doing something. When you are unsure what's possible with something on screen, right-clicking it is always a safe way to explore.
+The **right button** opens a list of things you can do with what you point at. A file may offer Open, Copy, Delete or Rename, and an empty place on the desktop offers other things. Opening the list changes nothing; close it with Escape or a click elsewhere. The lines are not all harmless: Delete and Rename do change something, so read before you choose. On a Mac you can hold Control and click.
 
 One thing that confuses new users is **lifting the mouse**. The mouse only tracks movement when it is touching a surface. If you run out of desk space while moving the cursor, you can lift the mouse, reposition it in the middle of your desk, and set it back down — the cursor will stay exactly where it was. The mouse only "knows" it has moved when it is sliding on a surface, not when it is in the air.

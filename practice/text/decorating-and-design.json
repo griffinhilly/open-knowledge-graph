@@ -1,0 +1,155 @@
+{
+ "title": "Decorating things",
+ "intro": "Decorating changes how a thing looks, and your child can choose what to add, where it goes and how much, leaving some space plain if they like. It can also show whose a thing is or what it is for, and the maker decides when it is done.",
+ "errors": {},
+ "tasks": {
+  "somebody-chose-this": {
+   "title": "Somebody chose this",
+   "materials": "You need {thing}.",
+   "setup": "Sit side by side with it between you. Keep hold of anything that can break.",
+   "say": "\"Somebody decided how this should look. What did they put on to decorate it? Show me.\" Then ask, \"Is there a part they left plain?\" and \"Why do you think they put it there?\" Any reason is fine. For some things, \"nothing is plain\" is a true answer.",
+   "watch": [
+    {
+     "see": "Points to the picture, pattern or border.",
+     "means": "Your child may see decoration as something added.",
+     "next": "Ask, \"What would it be like without it?\""
+    },
+    {
+     "see": "Finds a plain part too.",
+     "means": "Your child may notice where the decoration is, as well as what it is.",
+     "next": "Ask, \"What would you put there, or would you leave it?\""
+    },
+    {
+     "see": "Names the thing or says what it is used for.",
+     "means": "The thing itself is more interesting than its looks.",
+     "next": "Find a plain one of the same kind, or cover the pattern with your hand and ask, \"What is gone?\""
+    },
+    {
+     "see": "Points to words or a label.",
+     "means": "Words can be part of the look, so this is a fair answer.",
+     "next": "Ask, \"What is there besides the words?\""
+    }
+   ],
+   "safety": "Plates and bowls can break. You hold them, or use plastic."
+  },
+  "same-pieces-two-ways": {
+   "title": "Same pieces, two ways",
+   "materials": "You need a plain sheet of paper and six {pieces}. No glue.",
+   "setup": "Put the pieces in a heap beside the paper.",
+   "say": "\"Put them {one}.\" Look at it together, or take a photo. \"Now put the same pieces {two}. What changed?\" Then ask, \"Which way do you want to keep? Or is there another way?\" Any choice is right. Glue it only if your child wants to.",
+   "watch": [
+    {
+     "see": "Makes two clearly different arrangements.",
+     "means": "Your child may see that where a piece goes is a choice.",
+     "next": "Ask, \"How many more ways could there be?\""
+    },
+    {
+     "see": "Says they are the same pieces, so nothing changed.",
+     "means": "That is true about the pieces.",
+     "next": "Look at the photo, or lay a second set the first way, and ask, \"Which parts of the paper are empty now?\""
+    },
+    {
+     "see": "Puts them the way they like, not the way you said.",
+     "means": "Your child is designing already.",
+     "next": "Say what you see, then ask for a name for that way."
+    },
+    {
+     "see": "Wants more pieces.",
+     "means": "More is tempting.",
+     "next": "Agree: first with six, then with as many as your child likes."
+    }
+   ],
+   "safety": "Small pieces are a choking risk for a child under 3 or one who mouths things. Use blunt scissors, sitting down, and do the hard cutting yourself.",
+   "values": {
+    "only round the edge": "only around the edge"
+   }
+  },
+  "whose-is-whose": {
+   "title": "Whose is whose",
+   "materials": "You need two {thing}, plain and just the same, and crayons or washable markers. Scraps of colored paper and glue are extra, if you like.",
+   "setup": "Give one each, and sit so that you can both work.",
+   "say": "\"These two look the same. One is for you and one is for me. How can we decorate them so that nobody mixes them up?\" Decorate one each. Mix them with the decorated sides showing, then {way}. Ask, \"Whose is whose? How can you tell?\"",
+   "watch": [
+    {
+     "see": "The two can be told apart at once.",
+     "means": "The decoration does its job.",
+     "next": "Ask, \"Which bit helped the most?\""
+    },
+    {
+     "see": "Only the maker knows, because the marks are pale or tiny.",
+     "means": "Knowing your own work is easy, but others cannot see it yet.",
+     "next": "Ask, \"What could we add so that someone else can see it?\""
+    },
+    {
+     "see": "Makes it the same as yours.",
+     "means": "Copying is friendly, and one way to learn.",
+     "next": "Say, \"Now they match. What could we add to one of them?\""
+    },
+    {
+     "see": "Gets lost in decorating and forgets the job.",
+     "means": "The making is the fun.",
+     "next": "That is fine. Play the mixing game when both are done."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. So are small pieces. Use washable, child-safe materials, not for eating. A paper bag never goes over the head. Walk, and keep the floor clear."
+  },
+  "three-things-then-look": {
+   "title": "Add, then look",
+   "materials": "You need {base}, crayons or washable markers, paper to tear, and glue.",
+   "setup": "Put everything within reach. If it is a crown, make the crown first.",
+   "say": "\"Add {add}. Then we stop and look.\" Look from close, then from a few steps away. Ask, \"Is it done, or does it want something more?\" Your child decides, and may go on as long as they like.",
+   "watch": [
+    {
+     "see": "Says it is done.",
+     "means": "A plain space can be part of the design.",
+     "next": "Ask, \"Where would you like to put it?\""
+    },
+    {
+     "see": "Goes on and fills it all.",
+     "means": "A full design is a design too.",
+     "next": "Say what you see: \"Now there is no plain part left.\""
+    },
+    {
+     "see": "Asks you if it is good.",
+     "means": "Your child is looking for your verdict.",
+     "next": "Say what you notice, then ask, \"Which part do you like looking at?\""
+    },
+    {
+     "see": "Goes on without stopping to look.",
+     "means": "The hands are busy.",
+     "next": "When your child pauses, hold it up yourself for a moment."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. So are small pieces. Use washable, child-safe materials, not for eating. A paper bag never goes over the head. Make a crown from paper joined with tape, with no string."
+  },
+  "no-words-needed": {
+   "title": "Tell it without words",
+   "materials": "You need {base}, crayons or washable markers, scraps of paper and glue.",
+   "setup": "Put it, still plain, in front of your child.",
+   "say": "\"This will be {job}. What could we put on it, so people can see what it is for, with no words?\" Your child can {show}. Then ask, \"Which part tells it?\" Any idea counts, including one only your child can explain.",
+   "watch": [
+    {
+     "see": "Draws a thing that belongs inside or with it.",
+     "means": "Your child links the look to the use.",
+     "next": "Ask, \"What else could give a clue?\""
+    },
+    {
+     "see": "Chooses colors or shapes and gives a reason.",
+     "means": "Looks can carry an idea.",
+     "next": "Ask someone else what they think it is for, and enjoy the answers."
+    },
+    {
+     "see": "Decorates it with favorite things that have no link.",
+     "means": "Your child is making it their own.",
+     "next": "That is fine. Ask, \"Where will it live?\""
+    },
+    {
+     "see": "Says, \"I cannot draw that.\"",
+     "means": "Your child may see it in their mind and find it hard to make.",
+     "next": "Ask, \"What color could it be?\" Or tear a shape together."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. So are small pieces. Use washable, child-safe materials, not for eating. A paper bag never goes over the head."
+  }
+ }
+}

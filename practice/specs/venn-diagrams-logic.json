@@ -1,0 +1,674 @@
+{
+ "topic": "venn-diagrams-logic",
+ "understand": {
+  "circle": "a circle holds everything that fits its rule, and the middle belongs to both circles",
+  "four": "two circles make four places: left only, both, right only, outside",
+  "check": "each thing is tested by both rules, one after the other",
+  "empty": "a place can stay empty; that tells something too",
+  "size": "the size of a circle says nothing about how many belong in it"
+ },
+ "can": {
+  "place": {
+   "claim": "recognize",
+   "does": "puts a thing in the right one of four places"
+  },
+  "read": {
+   "claim": "explain",
+   "does": "reads and counts what a diagram shows"
+  },
+  "sort": {
+   "claim": "produce",
+   "does": "sorts real things by two rules at once"
+  },
+  "guess": {
+   "claim": "explain",
+   "does": "works out the two rules from what is inside"
+  },
+  "empty": {
+   "claim": "transfer",
+   "does": "finds the place that must stay empty and says why"
+  }
+ },
+ "errors": {
+  "stops-after-one-rule": {
+   "looks": "puts a thing in one circle though it fits both",
+   "suggests": "may stop after the first rule that fits",
+   "next": "ask both questions each time: does it fit the left rule? the right one?"
+  },
+  "middle-too-soon": {
+   "looks": "puts a thing in the middle though it fits one rule only",
+   "suggests": "may think the middle is for things that partly fit",
+   "next": "point to the middle: is it in the left circle? in the right one too? then both rules must fit"
+  },
+  "one-rule-is-enough": {
+   "looks": "leaves a thing outside though one rule fits",
+   "suggests": "may think that it needs both rules to get in",
+   "next": "ask: which rule does it fit? then it belongs in that circle"
+  },
+  "forgets-the-outside": {
+   "looks": "puts a thing that fits no rule in a circle",
+   "suggests": "may think that everything must go in a circle",
+   "next": "ask both questions; two times no means outside"
+  },
+  "wrong-circle": {
+   "looks": "mixes up the circles",
+   "suggests": "may have lost track of which rule is which",
+   "next": "say the two rules aloud and point"
+  },
+  "leaves-out-the-middle": {
+   "looks": "counts or names only the part outside the middle",
+   "suggests": "may think that the middle is a group apart",
+   "next": "trace the whole circle with a finger, the middle too"
+  },
+  "counts-the-middle-wrongly": {
+   "looks": "counts the middle twice, or where it does not belong",
+   "suggests": "may add up numbers without looking at the places",
+   "next": "put a finger on each place that the question asks about"
+  },
+  "reads-more-than-it-shows": {
+   "looks": "takes size, place or an empty spot for a message of its own",
+   "suggests": "may read the picture and not the rules",
+   "next": "ask: what do the two rules say? the picture knows no more"
+  },
+  "shares-something": {
+   "looks": "puts two things in the middle because they have something in common",
+   "suggests": "may take the middle for what things share",
+   "next": "one thing at a time: does it fit both rules?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-the-word-go",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "two-circles",
+    "groups": {
+     "s": "in the left circle only",
+     "both": "in the middle, in both circles",
+     "four": "in the right circle only",
+     "out": "outside both circles"
+    },
+    "items": [
+     {
+      "t": "sun",
+      "g": "s",
+      "e": {
+       "both": "middle-too-soon",
+       "four": "wrong-circle",
+       "out": "one-rule-is-enough"
+      }
+     },
+     {
+      "t": "star",
+      "g": "both",
+      "e": {
+       "s": "stops-after-one-rule",
+       "four": "stops-after-one-rule",
+       "out": "wrong-circle"
+      }
+     },
+     {
+      "t": "moon",
+      "g": "four",
+      "e": {
+       "both": "middle-too-soon",
+       "s": "wrong-circle",
+       "out": "one-rule-is-enough"
+      }
+     },
+     {
+      "t": "cat",
+      "g": "out",
+      "e": {
+       "s": "forgets-the-outside",
+       "four": "forgets-the-outside",
+       "both": "forgets-the-outside"
+      }
+     },
+     {
+      "t": "spoon",
+      "g": "s",
+      "e": {
+       "both": "middle-too-soon",
+       "four": "wrong-circle",
+       "out": "one-rule-is-enough"
+      }
+     },
+     {
+      "t": "soup",
+      "g": "both",
+      "e": {
+       "s": "stops-after-one-rule",
+       "four": "stops-after-one-rule",
+       "out": "wrong-circle"
+      }
+     },
+     {
+      "t": "fish",
+      "g": "four",
+      "e": {
+       "both": "middle-too-soon",
+       "s": "wrong-circle",
+       "out": "one-rule-is-enough"
+      }
+     },
+     {
+      "t": "apple",
+      "g": "out",
+      "e": {
+       "s": "forgets-the-outside",
+       "four": "forgets-the-outside",
+       "both": "forgets-the-outside"
+      }
+     },
+     {
+      "t": "seven",
+      "g": "s",
+      "e": {
+       "both": "middle-too-soon",
+       "four": "wrong-circle",
+       "out": "one-rule-is-enough"
+      }
+     },
+     {
+      "t": "sand",
+      "g": "both",
+      "e": {
+       "s": "stops-after-one-rule",
+       "four": "stops-after-one-rule",
+       "out": "wrong-circle"
+      }
+     },
+     {
+      "t": "tree",
+      "g": "four",
+      "e": {
+       "both": "middle-too-soon",
+       "s": "wrong-circle",
+       "out": "one-rule-is-enough"
+      }
+     },
+     {
+      "t": "house",
+      "g": "out",
+      "e": {
+       "s": "forgets-the-outside",
+       "four": "forgets-the-outside",
+       "both": "forgets-the-outside"
+      }
+     },
+     {
+      "t": "sky",
+      "g": "s",
+      "e": {
+       "both": "middle-too-soon",
+       "four": "wrong-circle",
+       "out": "one-rule-is-enough"
+      }
+     },
+     {
+      "t": "ship",
+      "g": "both",
+      "e": {
+       "s": "stops-after-one-rule",
+       "four": "stops-after-one-rule",
+       "out": "wrong-circle"
+      }
+     },
+     {
+      "t": "book",
+      "g": "four",
+      "e": {
+       "both": "middle-too-soon",
+       "s": "wrong-circle",
+       "out": "one-rule-is-enough"
+      }
+     },
+     {
+      "t": "dog",
+      "g": "out",
+      "e": {
+       "s": "forgets-the-outside",
+       "four": "forgets-the-outside",
+       "both": "forgets-the-outside"
+      }
+     },
+     {
+      "t": "snake",
+      "g": "s",
+      "e": {
+       "both": "middle-too-soon",
+       "four": "wrong-circle",
+       "out": "one-rule-is-enough"
+      }
+     },
+     {
+      "t": "sock",
+      "g": "both",
+      "e": {
+       "s": "stops-after-one-rule",
+       "four": "stops-after-one-rule",
+       "out": "wrong-circle"
+      }
+     },
+     {
+      "t": "milk",
+      "g": "four",
+      "e": {
+       "both": "middle-too-soon",
+       "s": "wrong-circle",
+       "out": "one-rule-is-enough"
+      }
+     },
+     {
+      "t": "water",
+      "g": "out",
+      "e": {
+       "s": "forgets-the-outside",
+       "four": "forgets-the-outside",
+       "both": "forgets-the-outside"
+      }
+     },
+     {
+      "t": "sheep",
+      "g": "s",
+      "e": {
+       "both": "middle-too-soon",
+       "four": "wrong-circle",
+       "out": "one-rule-is-enough"
+      }
+     },
+     {
+      "t": "snow",
+      "g": "both",
+      "e": {
+       "s": "stops-after-one-rule",
+       "four": "stops-after-one-rule",
+       "out": "wrong-circle"
+      }
+     },
+     {
+      "t": "duck",
+      "g": "four",
+      "e": {
+       "both": "middle-too-soon",
+       "s": "wrong-circle",
+       "out": "one-rule-is-enough"
+      }
+     },
+     {
+      "t": "ten",
+      "g": "out",
+      "e": {
+       "s": "forgets-the-outside",
+       "four": "forgets-the-outside",
+       "both": "forgets-the-outside"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-does-it-say",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "read-circles",
+    "items": [
+     {
+      "id": "ana",
+      "show": "Left circle: has a dog. Right circle: has a cat. Ana stands in the middle.",
+      "a": "She has a dog and also a cat.",
+      "no": {
+       "She has just one of the two.": "leaves-out-the-middle",
+       "She wants a dog or a cat.": "reads-more-than-it-shows"
+      }
+     },
+     {
+      "id": "ben",
+      "show": "Left circle: has a dog. Right circle: has a cat. Ben stands in the left circle, not in the middle.",
+      "a": "He has a dog, but he has no cat.",
+      "no": {
+       "He has a dog, and maybe a cat.": "wrong-circle",
+       "He does not like cats.": "reads-more-than-it-shows"
+      }
+     },
+     {
+      "id": "cleo",
+      "show": "Left circle: has a dog. Right circle: has a cat. Cleo stands outside both circles.",
+      "a": "She has no dog and no cat.",
+      "no": {
+       "She has no animals of any kind.": "reads-more-than-it-shows",
+       "She does not belong in the picture.": "forgets-the-outside"
+      }
+     },
+     {
+      "id": "dogs",
+      "show": "Only a dog: 4. Both: 3. Only a cat: 5. Neither: 2.",
+      "a": "7",
+      "no": {
+       "4": "leaves-out-the-middle",
+       "12": "counts-the-middle-wrongly"
+      }
+     },
+     {
+      "id": "skates",
+      "show": "Only a bike: 6. Both: 2. Only skates: 1. Neither: 4.",
+      "a": "3",
+      "no": {
+       "1": "leaves-out-the-middle",
+       "2": "counts-the-middle-wrongly"
+      }
+     },
+     {
+      "id": "one",
+      "show": "Only soccer: 5. Both: 4. Only chess: 3. Neither: 6.",
+      "a": "8",
+      "no": {
+       "12": "counts-the-middle-wrongly",
+       "18": "counts-the-middle-wrongly"
+      }
+     },
+     {
+      "id": "all",
+      "show": "Only a hat: 4. Both: 3. Only a scarf: 5. Neither: 2.",
+      "a": "14",
+      "no": {
+       "9": "leaves-out-the-middle",
+       "12": "forgets-the-outside"
+      }
+     },
+     {
+      "id": "size",
+      "show": "The left circle is drawn larger than the right one.",
+      "a": "nothing about how many belong in it",
+      "no": {
+       "that more things belong in the left circle": "reads-more-than-it-shows",
+       "that the left rule comes first": "reads-more-than-it-shows"
+      }
+     },
+     {
+      "id": "odd",
+      "show": "Left circle: even numbers. Right circle: odd numbers. The middle is empty.",
+      "a": "No number is both even and odd.",
+      "no": {
+       "Somebody forgot to fill it in.": "reads-more-than-it-shows",
+       "The two circles are too small.": "reads-more-than-it-shows"
+      }
+     },
+     {
+      "id": "squares",
+      "show": "Left circle: squares. Right circle: shapes with four sides.",
+      "a": "in the middle",
+      "no": {
+       "in the left circle only": "stops-after-one-rule",
+       "outside both circles": "wrong-circle"
+      }
+     },
+     {
+      "id": "or",
+      "show": "Left circle: red things. Right circle: round things.",
+      "a": "left, middle and right",
+      "no": {
+       "only the middle": "middle-too-soon",
+       "left and right, but not the middle": "leaves-out-the-middle"
+      }
+     },
+     {
+      "id": "birds",
+      "show": "Left circle: can fly. Right circle: has fur. A robin and an eagle can both fly.",
+      "a": "both in the left circle only",
+      "no": {
+       "both in the middle, since they are alike": "shares-something",
+       "one in each circle": "wrong-circle"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "two-circles-on-the-table",
+   "can": "sort",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "ten pieces of clean clothing",
+      "l": "has buttons or a zipper",
+      "r": "has some blue on it"
+     },
+     {
+      "m": "ten books",
+      "l": "has a person on the front",
+      "r": "has more than 50 pages"
+     },
+     {
+      "m": "ten kitchen things that are not sharp and do not break",
+      "l": "made only of metal",
+      "r": "longer than your hand"
+     },
+     {
+      "m": "ten closed boxes, cans and packets from the kitchen",
+      "l": "can roll",
+      "r": "has some red on it"
+     }
+    ]
+   },
+   "materials": "the largest paper you have, or two sheets taped together | pencil | {m}",
+   "setup": "draw two large circles that overlap | write a rule beside each: left: {l}; right: {r}",
+   "ask": "your child asks two questions of each thing: does it fit the left rule? does it fit the right rule? | then puts it down, or, if it is too large, writes its name in the place | ask at the end: is any place empty? could you find something for it?",
+   "watch": [
+    {
+     "see": "asks both questions, then places it",
+     "means": "may see the four places",
+     "next": "ask: what would you have to change on this thing to move it to the middle?"
+    },
+    {
+     "see": "puts things that fit no rule beside the paper and says so",
+     "means": "right: outside is a place of the diagram",
+     "next": "draw a frame around both circles so that outside is seen as a place"
+    },
+    {
+     "see": "puts everything in one circle or the other",
+     "means": "may stop after the first rule that fits",
+     "next": "take one from a circle: does it fit the other rule too?"
+    },
+    {
+     "see": "is not sure whether something fits, such as a tiny red dot",
+     "means": "a good question about the rule",
+     "next": "make the rule sharper together, then use it for all"
+    }
+   ],
+   "safety": "cans are heavy: keep them away from the edge of the table | small things: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "guess-my-two-rules",
+   "can": "guess",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "4, 12, 18",
+      "b": "20, 30, 40",
+      "r": "5, 15, 25",
+      "o": "3, 7, 11",
+      "a": "left: even numbers; right: numbers in the count by fives"
+     },
+     {
+      "l": "cat, dog, rabbit",
+      "b": "bat",
+      "r": "robin, butterfly, ladybug",
+      "o": "snake, trout",
+      "a": "left: has fur; right: can fly"
+     },
+     {
+      "l": "car, bus, train",
+      "b": "bicycle",
+      "r": "sled, rowboat",
+      "o": "chair, lamp",
+      "a": "all of them but the chair and the lamp can carry people from place to place; left: has wheels; right: gets people there with no motor (a plain bicycle)"
+     },
+     {
+      "l": "March, May",
+      "b": "January, July",
+      "r": "June",
+      "o": "April, September",
+      "a": "left: has 31 days; right: starts with J"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "draw two circles that overlap, with no rules | write: left only: {l} | middle: {b} | right only: {r} | outside: {o}",
+   "ask": "ask: what is the rule for each circle? | say: the middle must fit both, and what is outside must fit neither | ways that work: {a} | then your child makes one for you",
+   "watch": [
+    {
+     "see": "tests a rule on all four places",
+     "means": "may see that a rule must also keep things out",
+     "next": "ask: name one more thing for each place"
+    },
+    {
+     "see": "finds a rule for the left-only things and forgets the middle",
+     "means": "may not see the middle as part of the circle",
+     "next": "trace the whole left circle: these must fit as well"
+    },
+    {
+     "see": "finds another rule that fits",
+     "means": "it counts if it fits all four places",
+     "next": "ask: what could I add so that only one of our rules still fits?"
+    },
+    {
+     "see": "says there is no rule",
+     "means": "may be too many things at once",
+     "next": "start with the middle: what is true of it? then test that on the left"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "which-place-stays-empty",
+   "can": "empty",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "even numbers",
+      "r": "odd numbers",
+      "a": "the middle, and for whole numbers also the outside: each is even or odd, never both"
+     },
+     {
+      "l": "triangles",
+      "r": "shapes with only straight sides",
+      "a": "left only: every triangle has straight sides, so all of them are in the middle"
+     },
+     {
+      "l": "dogs",
+      "r": "animals",
+      "a": "left only: every dog is an animal, so all dogs are in the middle"
+     },
+     {
+      "l": "months with 31 days",
+      "r": "months that start with J",
+      "a": "none: March is left only, January and July are in the middle, June is right only, April is outside"
+     },
+     {
+      "l": "numbers more than 10",
+      "r": "numbers less than 5",
+      "a": "the middle: no number is more than 10 and less than 5; 7 goes outside"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "draw two circles that overlap | left: {l} | right: {r}",
+   "ask": "ask: can you find one for each of the four places? is there a place that must stay empty? how can you be sure? | answer: {a}",
+   "watch": [
+    {
+     "see": "says why nothing can go there",
+     "means": "may reason from the rules, not from having looked long enough",
+     "next": "ask: make two rules of your own that leave the middle empty"
+    },
+    {
+     "see": "says it is empty because nothing was found",
+     "means": "not found yet and cannot be are two things",
+     "next": "ask: what would it have to be like?"
+    },
+    {
+     "see": "says the drawing is wrong",
+     "means": "a fair thought: some people would draw the circles in another way here",
+     "next": "ask: how would you draw it so that no empty place is left?"
+    },
+    {
+     "see": "fills every place",
+     "means": "check each one against both rules",
+     "next": "read the two rules aloud for the one you doubt"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "one rule at a time, clear rules": "sorting-by-attributes-logic",
+  "the same sort in a grid": "carroll-diagrams"
+ },
+ "sources": [
+  "https://nrich.maths.org/6290/note?nomenu=1",
+  "https://planbee.com/pages/venn-diagrams (summary only)",
+  "https://12262.stem.org.uk/level_3_4/downloads/Venn%20and%20Carroll%20diagrams.pdf (summary only)"
+ ],
+ "lines": {
+  "two-circles": "The left circle is for words that start with S. The right circle is for words with four letters. Where does this word go?",
+  "two-circles.s": "it starts with s, but it does not have four letters",
+  "two-circles.both": "it starts with s and it has four letters, so it is in both circles",
+  "two-circles.four": "it has four letters, but it does not start with s",
+  "two-circles.out": "it does not start with s and does not have four letters; outside is a place too",
+  "read-circles.ana": "What do we know about Ana?",
+  "read-circles.ana.why": "the middle lies in both circles, so both rules are true for her",
+  "read-circles.ben": "What do we know about Ben?",
+  "read-circles.ben.why": "he is outside the right circle, so that rule is not true for him",
+  "read-circles.cleo": "What do we know about Cleo?",
+  "read-circles.cleo.why": "the circles ask only about dogs and cats; she may have a rabbit",
+  "read-circles.dogs": "How many have a dog?",
+  "read-circles.dogs.why": "the dog circle holds 4 and the 3 in the middle: 4 + 3 = 7",
+  "read-circles.skates": "How many have skates?",
+  "read-circles.skates.why": "the circle for skates holds 1 and the 2 in the middle: 1 + 2 = 3",
+  "read-circles.one": "How many play just one of the two?",
+  "read-circles.one.why": "just one means outside the middle: 5 + 3 = 8",
+  "read-circles.all": "How many people were asked?",
+  "read-circles.all.why": "add all four places: 4 + 3 + 5 + 2 = 14",
+  "read-circles.size": "What does that tell us?",
+  "read-circles.size.why": "a circle may be drawn in any size; count what is in it",
+  "read-circles.odd": "Why is the middle empty?",
+  "read-circles.odd.why": "the middle is for numbers that fit both rules, and there are none",
+  "read-circles.squares": "Where does every square go?",
+  "read-circles.squares.why": "a square is a square and has four sides, so it fits both rules",
+  "read-circles.or": "Which places hold things that are red or round, or both?",
+  "read-circles.or.why": "or, meant like this, takes in everything that is inside at least one circle",
+  "read-circles.birds": "Where do the two birds go?",
+  "read-circles.birds.why": "being alike does not count; neither bird has fur, so the middle is wrong"
+ }
+}

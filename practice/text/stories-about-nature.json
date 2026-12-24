@@ -1,0 +1,159 @@
+{
+ "title": "Stories about nature",
+ "intro": "Your child is learning that a story about nature can hold things that are true and things that are made up, and that you can go and look at the real thing. Nature is in a city too: a bird, a weed, the sky. Some nature stories are slow, as a tree changes over months.",
+ "errors": {},
+ "tasks": {
+  "hear-it-then-see-it": {
+   "title": "Hear it, then see it",
+   "materials": "Nothing needed.",
+   "setup": "Tell it by a window or outdoors: \"{story}\" Then look for the real thing. Try {where}.",
+   "say": "Watch for a minute or two. Ask, \"{look}\" Then ask, \"What is like the story? What is not?\" If there is none to see: {none}",
+   "watch": [
+    {
+     "see": "Tells something alike or different.",
+     "means": "Your child may be putting the story next to the real thing.",
+     "next": "Tell the story again with what you saw in it."
+    },
+    {
+     "see": "Tells what it is doing now.",
+     "means": "Your child is watching closely.",
+     "next": "Add, \"In the story it did this. And here?\""
+    },
+    {
+     "see": "Tells the story and does not look.",
+     "means": "The story is strong.",
+     "next": "Point and wait. Say one thing you see."
+    },
+    {
+     "see": "Runs off to something else.",
+     "means": "Outdoors is full.",
+     "next": "Look at that instead, and make a story of it later."
+    }
+   ],
+   "safety": "Stay with your child, away from traffic. Look at small animals and do not touch: some bite or sting. Never look at the sun. Wash hands after touching soil or plants. At a window, keep it closed or guarded, with no climbing. Sun can make pavement hot enough to burn, so test it with the back of your hand.",
+   "values": {
+    "where is it going? is it carrying something?": "Where is it going? Is it carrying something?",
+    "what is it doing with its feet and its beak?": "What is it doing with its feet and its beak?",
+    "which way is it going? what is changing?": "Which way is it going? What is changing?",
+    "ants keep out of sight in cold or wet weather, so look for another small animal or try on a warm day": "Ants keep out of sight in cold or wet weather, so look for another small animal or try on a warm day.",
+    "keep still and listen for one, or try in the morning": "Keep still and listen for one, or try in the morning.",
+    "a clear or an all-gray sky has no single cloud to follow, so try on another day": "A clear or an all-gray sky has no single cloud to follow, so try on another day."
+   }
+  },
+  "true-of-real-ones": {
+   "title": "Do real ones do that?",
+   "materials": "Nothing needed. A book of facts helps, if you have one.",
+   "setup": "Tell it once: {story}",
+   "say": "Ask, \"Which part do real ones do too?\" True: {fact}. Then ask, \"Which part did somebody make up?\" Made up: {made}. Then ask, \"How could we find out more?\" You can watch, ask or look in a book of facts.",
+   "watch": [
+    {
+     "see": "Finds a true part and a made-up part.",
+     "means": "Your child may know that a story can hold both.",
+     "next": "Let your child tell one more true thing, and you add a made-up one."
+    },
+    {
+     "see": "Finds only the made-up part.",
+     "means": "The made-up part stands out.",
+     "next": "Say, \"Yes. And what about the rest?\""
+    },
+    {
+     "see": "Does not know if it is true.",
+     "means": "The gap is in facts, and the idea may still be there.",
+     "next": "Say, \"I will tell you,\" or \"Let us look it up.\""
+    },
+    {
+     "see": "Says it is all true, or all made up.",
+     "means": "One part may color the rest.",
+     "next": "Take one part at a time."
+    }
+   ]
+  },
+  "two-minutes-of-news": {
+   "title": "Two minutes of news",
+   "materials": "Nothing needed.",
+   "setup": "Settle down where you can watch {what}. Watch for about two minutes and say little. If it goes away sooner, that is the end of the story.",
+   "say": "Then turn away and ask, \"What happened? Tell it like a story.\" If your child is stuck, ask, \"What did it do first? And then?\" Anything you both saw is right.",
+   "watch": [
+    {
+     "see": "Tells two or more things that happened, in order.",
+     "means": "Your child may be able to make a story from what they saw.",
+     "next": "Write it down in your child's words and read it back."
+    },
+    {
+     "see": "Tells one thing.",
+     "means": "One thing is a start.",
+     "next": "Say what came next, then ask, \"And then?\""
+    },
+    {
+     "see": "Adds things that did not happen.",
+     "means": "A story is growing.",
+     "next": "Ask, \"Which part did we see?\""
+    },
+    {
+     "see": "Says nothing happened out there.",
+     "means": "That is often true with nature.",
+     "next": "Tell that: \"It sat, and it sat.\" Or find something that moves more."
+    }
+   ],
+   "safety": "Stay with your child, away from traffic. Look at small animals and do not touch: some bite or sting. Never look at the sun. Wash hands after touching soil or plants. At a window, keep it closed or guarded, with no climbing. Sun can make pavement hot enough to burn, so test it with the back of your hand."
+  },
+  "the-slowest-story": {
+   "title": "The slowest story",
+   "materials": "You need {plant}. Also paper and crayons, or a phone to take a picture.",
+   "setup": "Today, look closely and draw it or take a picture. Come back in about two weeks.",
+   "say": "On the second visit, look at it before the picture. Ask, \"What do you think is different?\" Then compare with the picture. Then ask, \"What might come next in its story?\" That nothing changed is a true answer too.",
+   "watch": [
+    {
+     "see": "Finds something that changed.",
+     "means": "Your child may be comparing now with then.",
+     "next": "Keep the pictures in a row, and go again in two weeks."
+    },
+    {
+     "see": "Says it is the same.",
+     "means": "Your child may be right: some plants rest for months.",
+     "next": "Look for one small thing: a bud, a leaf, a hole."
+    },
+    {
+     "see": "Notices something else, such as a bug or a bag.",
+     "means": "A story has more than one thing in it.",
+     "next": "Add it to the picture."
+    },
+    {
+     "see": "Finds it has gone, been cut or dried up.",
+     "means": "That happens to plants.",
+     "next": "Say so plainly and choose another one."
+    }
+   ],
+   "safety": "Stay with your child, away from traffic. Do not taste any part of a plant. Wash hands after touching soil or plants. Touch only plants you know are safe, with no climbing plants on trunks or walls. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "a-tale-from-the-ground": {
+   "title": "A tale from the ground",
+   "materials": "Things that are lying on the ground outdoors.",
+   "setup": "On a walk or in a park, find {who}.",
+   "say": "Say, \"This one is in a story. It {wants}.\" Ask, \"What happens?\" Move it along as your child tells. Leave it there at the end.",
+   "watch": [
+    {
+     "see": "Moves it and tells.",
+     "means": "This is story and play in one.",
+     "next": "Be someone it meets."
+    },
+    {
+     "see": "Collects more things.",
+     "means": "Your child may want more characters, or may just be collecting.",
+     "next": "Ask, \"Do these two know each other?\""
+    },
+    {
+     "see": "Tells you about the thing and no story.",
+     "means": "Your child is looking closely.",
+     "next": "Join in: \"What else can you see on it?\""
+    },
+    {
+     "see": "Does not want to.",
+     "means": "A walk is enough.",
+     "next": "Walk on."
+    }
+   ],
+   "safety": "Nothing small enough to fit in a mouth, and no berries, nuts or mushrooms. No sharp sticks. Stay away from traffic. Wash hands after. Only leaves from plants you know are safe."
+  }
+ }
+}

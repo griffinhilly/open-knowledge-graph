@@ -20,63 +20,75 @@ status: draft
 # Cultural Celebrations and Holidays
 
 ## Core Idea
-People around the world celebrate holidays and special events that are important to their culture, religion, or country. Some holidays honor historical events, some celebrate religious beliefs, and some mark the changing seasons. Learning about different celebrations helps us understand and appreciate the many ways people live, believe, and come together.
+People keep special days for many reasons: an event, a belief, a season, a person, thanks or mourning. A holiday may follow a date, a weekday or the Moon. Not each holy day is a party. People in one country, and even in one family, keep days in different ways, or not at all. A guest asks, watches and may say no thank you.
 
 ## How It's Best Learned
-Create a class calendar marking holidays from different cultures throughout the year. Have children share a holiday their family celebrates and bring in a photo, food, or tradition. Read picture books about celebrations from around the world (Diwali, Lunar New Year, Eid, Hanukkah, Christmas, Kwanzaa). Cook or taste foods from different holiday traditions.
+1. Take a calendar for this year and one for next year.
+2. Find a holiday in both. Is it on the same date? The same weekday? Or neither, because it follows the Moon?
+3. Make a wheel of the year from paper. Write in days that begin a year, give thanks for a harvest or remember people. If you cut, use blunt scissors. When you ask people, ask only people you know.
+4. Explain one day to a visitor from far away. What is it for, when is it, and is it merry or quiet?
+5. Invent a holiday for an island: a reason, a date, one thing all do and one thing for those who do not join in.
+
+Stuck? Ask: does it have the same date each year?
+
+Candles and lamps only with a grown-up. Stay beside them, with hair and sleeves back. Ask about allergies before anybody shares food. Nobody has to tell what they believe or keep.
 
 ## Common Misconceptions
-- Children may think the holidays they celebrate are the only ones that exist or matter.
-- Some children believe holidays in other countries are strange or wrong because they are unfamiliar.
-- Children may not realize that people within the same country can celebrate very different holidays based on their religion or culture.
+- You may think each holiday has a fixed date. (Thanksgiving follows a weekday. Eid and Passover follow the Moon.)
+- You may think May 5 is Mexico's Independence Day. (That is September 16. May 5 recalls a battle in 1862.)
+- You may think Kwanzaa is an African Christmas. (It is a cultural holiday of African Americans, begun in 1966. Some keep both.)
+- You may think all holy days are merry. (On Yom Kippur many Jewish people fast and think.)
+- You may think Lunar New Year is only Chinese. (People in Korea, Vietnam and many other places keep it, each in their way.)
+- You may think a feather headdress is party dress. (In some nations of the Plains a person earns the feathers, a little like a medal. So it is not for a party.)
+- You may think everybody keeps holidays. (Some do not, and that is fine.)
 
 ## Questions
 
 ```yaml
-- question: "Why do people around the world celebrate different holidays?"
+- question: "Thanksgiving in the United States was on November 26 in 2026 and is on November 25 in 2027. Why?"
   type: multiple-choice
-  options:
-    - "Because some people are wrong about which holidays to celebrate"
-    - "Because people have different cultures, religions, and histories"
-    - "Because only some countries have holidays"
-    - "Because holidays are only for children"
-  answer: 1
-  explanation: "People celebrate different holidays because they come from different cultures, follow different religions, and have different histories. Each culture's holidays reflect what that group of people values, remembers, and wants to celebrate together."
+  options: ["It is always the fourth Thursday.", "It follows the Moon.", "The day is drawn by lot each year."]
+  answer: 0
+  explanation: "Both days are Thursdays. A holiday that follows the Moon would move by ten days or more."
 
 - question: "All people in the same country celebrate the exact same holidays."
   type: true-false
   answer: false
-  explanation: "Even within the same country, people may celebrate different holidays. A country like the United States has people from many cultures and religions, so some families celebrate Christmas, some celebrate Hanukkah, some celebrate Kwanzaa, some celebrate Diwali, and some celebrate holidays that others may not have heard of. This diversity is a beautiful thing."
+  explanation: "People in one country come from many places and believe different things. One family keeps Christmas, another Hanukkah, Diwali or Eid, and some keep no holidays."
 
-- question: "Describe a holiday or celebration and explain what it honors or celebrates."
+- question: "Choose a special day. What is it for, and how is its date found?"
   type: short-answer
-  answer: "Thanksgiving is a holiday in the United States where families gather to share a meal and give thanks for the good things in their lives. Diwali is a festival of lights celebrated by Hindus, Sikhs, and Jains to celebrate the victory of light over darkness. Lunar New Year marks the beginning of the new year in many Asian cultures with feasts, fireworks, and family gatherings."
-  explanation: "A good answer names a specific holiday and explains what it celebrates — whether that is a historical event, a religious belief, a seasonal change, or family togetherness."
+  answer: "Cinco de Mayo recalls a battle in Mexico in 1862. It is always on May 5."
+  explanation: "A good answer gives a reason and says date, weekday or Moon. Days of fasting or mourning count as well."
 
-- question: "What do most celebrations around the world have in common?"
+- question: "Noah’s mother does not eat on Yom Kippur. What do you say?"
   type: multiple-choice
-  options:
-    - "They all happen on the same day"
-    - "They all involve the exact same food"
-    - "They bring people together to share something meaningful"
-    - "They are all about the same thing"
-  answer: 2
-  explanation: "While holidays differ in their dates, foods, and traditions, most celebrations share one important thing: they bring people together to share something meaningful. Whether it is a family meal, a religious ceremony, or a community parade, celebrations are about connecting with others."
+  options: ["Happy party!", "I hope the day is good for you.", "You should eat a little something."]
+  answer: 1
+  explanation: "It is a serious day. Not every holy day is merry."
 
 - question: "Learning about holidays from other cultures helps us understand and appreciate different ways of life."
   type: true-false
   answer: true
-  explanation: "When you learn about how other people celebrate, you discover what matters to them and how they see the world. This builds understanding and respect. You do not have to celebrate every holiday yourself, but knowing about them helps you be a kind and informed person."
+  explanation: "When you ask what a day is for, you learn what matters to somebody. You need not keep the day yourself."
 ```
 
 ## Explainer
 
-All around the world, people set aside special days to celebrate things that matter to them. These are **holidays** and **celebrations**, and they are one of the most colorful and joyful parts of human life. Every culture has them, and learning about different celebrations is like opening a window into how other people live and what they care about.
+Why does last year's calendar not fit this year?
 
-Some holidays honor **historical events**. In the United States, the Fourth of July celebrates the country's independence. In Mexico, Cinco de Mayo commemorates a famous battle. In India, Republic Day marks the day the country's constitution took effect. These holidays help people remember important moments from their past and feel proud of where they come from.
+Some days keep their date, but the weekday moves on. July 4 is one in the United States. So is June 19, Juneteenth. On that day in 1865, the army told the people of Texas that all enslaved people were free. The president had declared it about two and a half years before.
 
-Other holidays are connected to **religion** and **beliefs**. **Christmas** celebrates the birth of Jesus for Christians. **Hanukkah** commemorates a miracle in the Jewish temple. **Eid al-Fitr** marks the end of Ramadan, a month of fasting, for Muslims. **Diwali**, the festival of lights, celebrates the victory of light over darkness for Hindus, Sikhs, and Jains. Each of these holidays has its own special prayers, foods, decorations, and traditions.
+Cinco de Mayo is May 5, and Mexico's Independence Day is September 16. India has Republic Day on January 26. Canada Day is July 1, Veterans Day is November 11, and Kwanzaa begins on December 26.
 
-Some celebrations mark the **seasons** or bring communities together. **Lunar New Year** is celebrated by millions of people in China, Korea, Vietnam, and other countries with feasts, fireworks, and parades to welcome the new year. **Harvest festivals** happen in many cultures to give thanks for crops. **Carnival** in Brazil features music, dancing, and elaborate costumes.
+Other days keep a weekday. In the United States, Thanksgiving is the fourth Thursday in November and Labor Day the first Monday in September. Martin Luther King Jr. Day is the third Monday in January, Memorial Day the last Monday in May. Mother's Day and Father's Day are Sundays. In Canada, Thanksgiving is a Monday in October.
 
-Even though these celebrations look very different from each other, they almost all share one thing: they **bring people together**. Families gather, communities come together, and people share food, stories, music, and joy. That shared spirit of togetherness is something every culture on Earth understands.
+Some days follow the Moon, so their dates move by ten days or more. Think of Lunar New Year, Eid al-Fitr and Passover, or Hanukkah, Rosh Hashanah and the Mid-Autumn Festival. Diwali moves too, and it has several stories. Many Hindus tell how Rama came home. Sikhs tell of a Guru who got out of prison.
+
+Yom Kippur is a quiet day. In Ramadan many grown-up Muslims fast until sunset, and then Eid is a feast.
+
+At Lunar New Year, one home has dumplings. Another has sticky rice cakes and calls the day Tết.
+
+On Thanksgiving Day many Native people meet in Plymouth, Massachusetts, for a National Day of Mourning, as they have since 1970. They remember the people who died and the land that settlers took. Some Native families keep Thanksgiving too.
+
+One family keeps both Christmas and Kwanzaa. Another keeps no holidays. Holy dress and signs are not costumes.

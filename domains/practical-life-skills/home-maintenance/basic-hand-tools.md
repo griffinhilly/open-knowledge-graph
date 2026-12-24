@@ -22,43 +22,71 @@ status: validated
 # Basic Hand Tools and Their Uses
 
 ## Core Idea
-Every homeowner needs a small set of hand tools: hammer, flathead and Phillips screwdrivers, adjustable wrench, needle-nose pliers, tape measure, and a level. Each tool has a specific mechanical purpose — a hammer drives nails, a wrench turns fasteners, a level checks flat surfaces. Owning and knowing how to use these tools lets you handle the majority of minor household repairs without calling a professional.
+A small set of hand tools serves most homes: hammer, flathead and Phillips screwdrivers, adjustable wrench, needle-nose pliers, tape measure, and a level. Each tool has a specific mechanical purpose — a hammer drives nails, a wrench turns fasteners, a level shows whether something is level or straight up and down. Owning and knowing how to use these tools lets you handle the majority of minor household repairs without calling a professional.
 
 ## How It's Best Learned
-Handle each tool physically and practice its primary motion — drive a nail, tighten a bolt, measure a board. Keep tools organized in a basic toolbox so they're easy to find when needed.
+Real hammers, screwdrivers, wrenches and pliers are for a grown-up. Find out on a table why fit matters.
+
+1. Screw: press a slot across a thick round of playdough. Cut two strips of stiff cardboard with child-safe scissors, one as wide as the slot and one half as wide. Turn the dough with each. Which one chews the edges?
+2. Nut: shape dough with six flat sides. Hold two flat sides between two pieces of cardboard and turn. Then pinch two corners and turn. What happens to the corners?
+3. Nail: push a paper drinking straw into a flat bar of dough, once in the middle and once close to the end. Where does it split?
+4. Level: lay a level on a table, read it, turn it end for end and read again. Both readings should agree.
+
+Use playdough from a shop or from a recipe that cooks it, never dough made with raw flour. It is not for eating, and many kinds contain wheat.
+
+A grown-up who works with real tools wears safety glasses and begins on scrap wood. Before a nail goes into a real wall, the grown-up checks the spot. It should not be straight above or below an outlet or switch, since wires often run there. Near a kitchen or bath wall, there may be pipes.
+
+If the tool slips, stop. Do not push harder. Change the size or the angle.
+
+**Shock:** Do not touch a person who is touching electricity. Stay back, shout for a grown-up and call 911.
+
+**Sparks or a burning smell:** If there is smoke or fire, if sparks or sizzling go on, or if a burning smell stays or has no clear source, everyone gets out and calls 911 from outside.
 
 ## Common Misconceptions
-- Using the wrong tool for a job (e.g., using a knife as a screwdriver) damages both the tool and the work surface.
-- 'A bigger hammer solves every problem' — forcing a fastener strips it and creates a worse problem.
+- You may think any tool that touches will do. A knife used as a screwdriver can slip into your hand, and pliers on a nut round its corners. Pick the tool that fits.
+- You may think a bigger hammer or more force solves it. When a tool slips, the fit is wrong, so change the tool or the angle.
+- You may think the bubble shows the low side. It goes to the high side.
+- You may think a wall is empty. Wires and pipes run inside it, so check the spot first.
 
 ## Questions
 
 ```yaml
-- question: "A screw has a cross-shaped slot on its head. Which screwdriver should you reach for?"
+- question: "A screw has a cross in its head. Which tool turns it?"
   type: multiple-choice
   options: ["Flathead screwdriver", "Adjustable wrench", "Phillips screwdriver", "Needle-nose pliers"]
   answer: 2
-  explanation: "Phillips screwdrivers have a cross-shaped tip that fits cross-slotted screws. Using a flathead or any other tool would damage the screw head and make the screw harder to remove."
+  explanation: "A Phillips screwdriver has a tip shaped like a cross, so it fills the slot. A flat blade touches only part of it, slips and can chew the metal."
 
-- question: "Using a larger hammer than necessary is always a safe way to ensure a nail goes in faster."
+- question: "If a nail is hard to drive, a much heavier hammer is the best fix."
   type: true-false
   answer: false
-  explanation: "Excessive force from an oversized hammer can bend nails, split wood, or overdrive fasteners. Worse, it can damage the surrounding surface. The right tool matched to the task gives you control — brute force substitutes for neither technique nor the correct tool."
+  explanation: "A heavy hammer is harder to control, and it can bend the nail, split the wood or hit a finger. Better: a grown-up in safety glasses takes a thinner nail, or a place farther from the end, and starts with light taps."
 
-- question: "Why is it important to use a level when hanging shelves or pictures?"
+- question: "Why use a level when a shelf goes up, and not only your eyes?"
   type: short-answer
-  answer: "A level confirms a surface is perfectly horizontal (or vertical), ensuring shelves don't tilt and items placed on them won't slide. The human eye misjudges levelness against walls and floors that are themselves slightly off-plumb."
-  explanation: "Visual estimation is unreliable because reference surfaces in a room often aren't truly level. A spirit or bubble level gives an objective reading based on gravity, eliminating guesswork and preventing crooked results that require redoing the work."
+  answer: "Your eyes compare the shelf with the floor and the ceiling, and these may slope a little. The bubble shows whether the shelf itself is level, so that things do not roll off."
+  explanation: "Turn the level end for end and read again. Both readings should agree. A grown-up puts the shelf up."
 ```
 
 ## Explainer
 
-Think of hand tools as a vocabulary — each word (tool) has a specific meaning (function), and knowing which word to use in which situation is the core skill. You already understand measurement from working with standard units; the tape measure is how that skill shows up at the workbench, letting you mark cut lines, check spacing, and verify fit before you commit.
+Each tool is shaped for one kind of job: to drive, turn, grip, measure or check.
 
-The hammer and screwdriver are the workhorses of the toolbox. A hammer's job is to transfer force from your arm to a nail through a controlled swing — the weight of the head does the work, not your grip strength. A screwdriver converts rotational force into clamping force between fastener and material. The critical detail is matching tip to screw: flathead for slotted screws, Phillips for cross-slotted. Mismatch causes the tip to "cam out" (slip), stripping the slot and turning a one-minute job into a frustrating extraction problem.
+- A **hammer** has a heavy head to drive nails and a **claw** to pull them out. A grown-up holds it near the end and lets the head do the work.
+- A **flathead** screwdriver has one flat blade for one straight slot. A **Phillips** screwdriver has a tip like a plus sign for a cross. The tip has to fill the slot, or it slips and chews the metal.
+- An **adjustable wrench** has jaws you can move, for a six-sided nut or a hex bolt. Close them snugly on two flat sides. Pliers can slide over the corners and make them round.
+- **Needle-nose pliers** have long thin jaws to bend thin wire or hold a tiny part in a narrow gap.
+- A **tape measure** tells how long or how wide. Will the shelf fit? Will the couch go through the door?
+- A **level** has a bubble in liquid. It shows whether something slopes or stands straight up. The bubble is lighter than the liquid, so it goes to the high side. In the center means level.
 
-The adjustable wrench and needle-nose pliers both grip objects, but differently. A wrench applies torque to hex-shaped nuts and bolts — tighten the jaws snugly before turning or you'll round the corners off the fastener. Needle-nose pliers reach into tight spaces and hold small parts or bend wire; they're not designed for heavy torque. Using pliers on a nut instead of a wrench is a classic mistake that ruins the nut's corners.
+The wood matters too. A thick nail near the end of a thin board can split it, so a grown-up takes a thinner nail and places it farther in.
 
-A level is a decision-making tool rather than a shaping tool — it tells you whether a surface follows gravity's definition of horizontal (or vertical). Even a wall that looks straight to your eye may slope by several degrees. When hanging a shelf, a misread of even two degrees means items placed on it roll toward one end. The bubble centered between the lines means the surface is true.
+A grown-up who hammers wears safety glasses, since chips of metal or wood can fly. If something is stuck in an eye, leave it in, do not rub and tell a grown-up. The grown-up takes the person to the emergency room at once. When something slips or bends, stop and ask whether the tool fits. More force is seldom the answer.
 
-The deeper lesson connecting all these tools is that each one is designed around a specific mechanical principle — driving, rotating, gripping, measuring, verifying. Using the right tool respects that principle and protects both the tool and the work. Improvising with the wrong tool (using a knife as a flathead, pliers as a wrench) degrades both, often creating a bigger problem than the one you started with.
+**Who does what?**
+
+- A child measures, reads the level, builds models and says which tool fits.
+- A grown-up drives nails and screws, turns nuts, chooses the spot on a real wall and uses sharp blades.
+- An electrician fixes a wire that was hit, and a plumber fixes a pipe. If a nail hits a wire, the grown-up takes their hands off, and everyone keeps away. A grown-up with dry hands on a dry floor switches off the breaker.
+
+No tools at home? A neighbor, a library or a school may lend some. No home has to own them all.

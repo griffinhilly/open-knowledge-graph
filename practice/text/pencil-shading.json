@@ -1,0 +1,126 @@
+{
+ "title": "Shading with a pencil",
+ "intro": "Your child is learning to put light and dark where the light puts them, so that a flat drawing looks solid.",
+ "errors": {},
+ "tasks": {
+  "press-or-switch": {
+   "title": "Press or switch?",
+   "materials": "You need {hard}, {soft}, paper with a sheet of newspaper under it and an eraser.",
+   "setup": "Draw two boxes as big as a stamp.",
+   "say": "Say, \"Make both as dark as you can. Box one with {hard}, pressing hard. Box two with {soft}, with an easy hand.\" Ask first, \"Which one gets darker?\" Then turn the sheet over and feel the back. Tilt the front to the light and ask, \"Which one shines?\" Then rub both out and ask, \"What stays? When is pressing fine? When would you change the pencil?\"",
+   "watch": [
+    {
+     "see": "Says that both get darker, but one has a limit and leaves a dent.",
+     "means": "Your child has the whole answer.",
+     "next": "Ask, \"Which order would you use in one drawing?\""
+    },
+    {
+     "see": "Says that pressing does not help at all.",
+     "means": "Your child has heard a rule.",
+     "next": "Let the box show it: harder is darker, up to a point."
+    },
+    {
+     "see": "Tears the paper.",
+     "means": "Your child has a strong hand.",
+     "next": "That is fine as a finding. It is the limit."
+    },
+    {
+     "see": "Has only one kind of pencil.",
+     "means": "That is common.",
+     "next": "Compare pressing once with three light layers on top of each other."
+    }
+   ],
+   "safety": "Pencils and pens point down when walking about. Use a closed sharpener, with no loose blade. Wash hands after.",
+   "values": {
+    "an HB pencil, or an ordinary school pencil": "an HB or ordinary school pencil"
+   }
+  },
+  "no-steps": {
+   "title": "No steps",
+   "materials": "You need a soft pencil, such as 2B, or an ordinary one, paper and a scrap of paper with a small hole in it.",
+   "setup": "Draw a band as long as a hand and two fingers wide.",
+   "say": "Say, \"Make it as dark as you like at one end and white at the other, so that nobody can say where it changes.\" One way is {way}. Begin lightly over nearly all of it, then again over the darker half, then over the darkest end. Slide the scrap with the hole along it and ask, \"Does the gray jump anywhere?\" Mend that place. At last turn the band into {becomes}. Ask, \"Where was it hard? How did you mend the jump?\"",
+   "watch": [
+    {
+     "see": "Goes over it in layers.",
+     "means": "Your child builds the dark slowly.",
+     "next": "Try the same with only half the length."
+    },
+    {
+     "see": "Presses hard at once.",
+     "means": "The dark end is then hard to join.",
+     "next": "Start at the white end this time."
+    },
+    {
+     "see": "Ends up with no white end.",
+     "means": "The hand smeared it.",
+     "next": "Lay a clean sheet under the hand."
+    },
+    {
+     "see": "Says it is boring.",
+     "means": "Then it is long enough.",
+     "next": "Turn it into the picture now."
+    }
+   ],
+   "safety": "Pencils and pens point down when walking about. Wash hands after."
+  },
+  "lines-or-smooth": {
+   "title": "Lines or smooth?",
+   "materials": "You need {one}, {two}, a soft pencil, paper and a paper towel rolled to a point.",
+   "setup": "Look at both things in the same light.",
+   "say": "Say, \"Shade a patch of each, only the surface.\" Ask first, \"Which one wants lines you can see, and which one wants to be smooth? Why?\" Your child does each one, then swaps the two ways. To blend, they first put down all the light and dark, then wipe softly. Ask, \"What happens to each one when you swap the ways? Is it wrong, or a different story?\"",
+   "watch": [
+    {
+     "see": "Chooses by the surface.",
+     "means": "Your child sees what each way can do.",
+     "next": "Ask, \"What would you use for smoke, for bark, for hair?\""
+    },
+    {
+     "see": "Blends at once, and all turns the same gray.",
+     "means": "There was too little dark on the paper yet.",
+     "next": "Add the darkest places again on top, then stop."
+    },
+    {
+     "see": "Uses a finger.",
+     "means": "It works, and leaves smears elsewhere.",
+     "next": "Compare with the paper towel."
+    },
+    {
+     "see": "Likes lines on everything.",
+     "means": "That is a style.",
+     "next": "Ask, \"How can lines show that something shines?\""
+    }
+   ],
+   "safety": "If one thing is a board, check it for splinters first. Pencils and pens point down when walking about. Wash hands after."
+  },
+  "light-that-comes-back": {
+   "title": "Light that comes back",
+   "materials": "You need {thing}, one lamp at the side, white, black and {col} paper and a soft pencil.",
+   "setup": "Stand the thing on the white paper. Keep the room dim.",
+   "say": "Say, \"Look at the shadow side. Where is it darkest? Is it darkest right at the edge?\" Hold white paper near that side, then black, then {col}. Your child bets before each, \"What changes?\" Then they shade the thing as it looks with the white paper: light, middle, darkest band, a little lighter again at the edge, and the shadow on the table. Ask, \"Where does the light in the shadow come from?\"",
+   "watch": [
+    {
+     "see": "Sees that the edge gets lighter with white paper.",
+     "means": "Your child has found light that bounces back.",
+     "next": "Ask, \"What does snow do to faces?\""
+    },
+    {
+     "see": "Shades the edge darkest.",
+     "means": "Your child thinks that farther from the lamp is always darker.",
+     "next": "Hold the paper there again, near and far."
+    },
+    {
+     "see": "Sees no difference.",
+     "means": "The room is too bright, or the paper too far away.",
+     "next": "Darken the room more. Hold the paper as near as a finger is long."
+    },
+    {
+     "see": "Makes the bounced light as bright as the lit side.",
+     "means": "Your child has overdone a good thing.",
+     "next": "Say, \"Nearly shut your eyes and compare the two.\""
+    }
+   ],
+   "safety": "Use a flashlight or a cool LED lamp, never into eyes. Keep the cord where nobody trips. No candles. Clear the floor in a dim room. If you use an egg, wash hands after, and do not eat it later if it lay about. Pencils and pens point down when walking about."
+  }
+ }
+}

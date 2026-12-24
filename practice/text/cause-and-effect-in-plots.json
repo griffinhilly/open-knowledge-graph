@@ -1,0 +1,157 @@
+{
+ "title": "Cause and effect in stories",
+ "intro": "A cause makes something happen, and an effect is what happens because of it. Your child is learning that coming after something does not show that it was caused by it, so it helps to ask whether it would have happened without the first thing.",
+ "errors": {
+  "turns-the-arrow": {
+   "means": "Your child may be going by the order of telling, or by which one is nearer.",
+   "next": "Ask, \"Which one had to be there first?\""
+  },
+  "after-is-because": {
+   "means": "This is a very common mistake, also for grown-ups.",
+   "next": "Ask, \"If you take the first thing away in your mind, does the second still happen?\""
+  },
+  "misses-the-link": {
+   "means": "Your child may be looking for the word 'because'.",
+   "next": "Ask, \"What would have happened without it?\""
+  },
+  "skips-a-link": {
+   "means": "Your child has the chain, but not the step asked for.",
+   "next": "Say the steps one by one with 'so' between them."
+  },
+  "one-cause-only": {
+   "means": "Your child may stop at the first one.",
+   "next": "Ask, \"Was there anything else that helped it happen?\""
+  },
+  "takes-the-words": {
+   "means": "Your child may not look behind the words yet.",
+   "next": "Ask, \"What else do we see in the scene?\""
+  },
+  "breaks-the-wrong-link": {
+   "means": "Your child may have mixed up a cause with something near it.",
+   "next": "Ask, \"Does that need the first thing to be there?\""
+  },
+  "not-in-the-text": {
+   "means": "Your child may be filling a gap with their own ideas.",
+   "next": "Ask, \"Which words say so?\""
+  }
+ },
+ "tasks": {
+  "which-made-which": {
+   "title": "Which made which?",
+   "about": "This checks whether your child can tell cause first, effect first and no cause at all apart."
+  },
+  "why-did-it-happen": {
+   "title": "Why did it happen?",
+   "about": "This checks whether your child can find causes in a short text, also hidden, joint and early ones."
+  },
+  "chain-from-the-end": {
+   "title": "Chain from the end",
+   "materials": "Paper strips, a pencil and tape.",
+   "setup": "Write the end of a story on a strip: {end}.",
+   "say": "Ask, \"What made that happen?\" Your child writes or tells it, and tapes that strip into a ring. The next ring goes through it, with the question, \"And what made that happen?\" Make four or five rings back. Then read the chain from the oldest ring, with \"so\" between the rings. At each ring ask, \"Does this really make the next one happen, or does it only come before it?\"",
+   "watch": [
+    {
+     "see": "Makes each ring make the next one happen.",
+     "means": "Your child may be able to build a plot.",
+     "next": "Add a second cause beside one ring."
+    },
+    {
+     "see": "Adds a ring that only comes before the next.",
+     "means": "\"Then\" has slipped in for \"so.\"",
+     "next": "Ask, \"If this had not happened, would the next one still have?\""
+    },
+    {
+     "see": "Stops after two rings.",
+     "means": "Going backward is hard.",
+     "next": "Ask, \"And why was that so?\""
+    },
+    {
+     "see": "Uses a feeling as a cause.",
+     "means": "That is right. Feelings make people act.",
+     "next": "Ask, \"And what made them feel that way?\""
+    }
+   ],
+   "safety": "Tape and strips are for the table. No strip goes around a neck."
+  },
+  "take-a-link-out": {
+   "title": "Take a link out",
+   "materials": "Nothing is needed. Paper for a list if you like.",
+   "setup": "Read or tell this story: \"{story}\"",
+   "say": "Say, \"Now take away {out}: that never happened. What falls away? What is still there?\" One view of what falls away: {falls}. Still there: {stays}. Your child tells the new story in a few sentences. Then your child takes out another link and asks you.",
+   "watch": [
+    {
+     "see": "Follows the change step by step.",
+     "means": "Your child may see what depends on what.",
+     "next": "Ask, \"Which link could you take out so that nearly nothing changes?\""
+    },
+    {
+     "see": "Says that everything would be different.",
+     "means": "Your child may feel the chain and not yet its limits.",
+     "next": "Ask, \"Would the people still live there? Would it still rain?\""
+    },
+    {
+     "see": "Says that it would have happened anyway, in another way.",
+     "means": "That is good thinking. Many things have more than one way to come about.",
+     "next": "Ask, \"What would have to cause it now?\""
+    },
+    {
+     "see": "Changes the story to be kinder.",
+     "means": "That is a wish, and a fine one.",
+     "next": "Ask, \"Which link did you have to change for that?\""
+    }
+   ]
+  },
+  "why-was-it-so": {
+   "title": "Why was it so?",
+   "materials": "Paper and a pencil.",
+   "setup": "Choose something harmless that really happened: {what}.",
+   "say": "Your child writes it in the middle of the paper. On the left goes everything that helped it happen, also small things. On the right goes what came of it. At each cause ask, \"If this had been missing, would it still have happened?\" Look for one thing that only came before, and cross it out. Ask, \"Which cause could nobody have planned?\"",
+   "watch": [
+    {
+     "see": "Finds more than one cause and tests each.",
+     "means": "Your child may be ready to use this on news and history.",
+     "next": "Do the same with something from the past that you both read about."
+    },
+    {
+     "see": "Starts to look for who is to blame.",
+     "means": "Cause and blame get mixed easily.",
+     "next": "Say, \"We are looking for what, not for whose fault.\""
+    },
+    {
+     "see": "Writes the story from start to end.",
+     "means": "Your child has the order, and the arrows are missing.",
+     "next": "Draw an arrow only where you can say \"so.\""
+    },
+    {
+     "see": "Picks something sad or angry.",
+     "means": "Your child may want to talk about it.",
+     "next": "Put the paper aside and listen. Take something light another day."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "link": "Two things happened. How do they belong together? Tap one. Then tap the check mark.",
+  "link.c": "Without the first thing, the second would most likely not have happened.",
+  "link.r": "The story tells the second thing last, but it came earlier and made the first one happen.",
+  "link.n": "One comes after the other, but nothing shows that one made the other happen.",
+  "why.horn": "What woke the baby? Tap one. Then tap the check mark.",
+  "why.horn.why": "The horn scared the seals, and their splash woke her; the horn is one step further back.",
+  "why.note": "Why did Kim think that Jo did not care? Tap one. Then tap the check mark.",
+  "why.note.why": "The note was in the boot, and she wore sandals; something that does not happen can be a cause too.",
+  "why.bread": "Where does this chain start? Tap one. Then tap the check mark.",
+  "why.bread.why": "No salt, dull bread, bread for the ducks, more ducks, visitors: the salt is the first link.",
+  "why.tower": "Why did the tower fall? Tap one. Then tap the check mark.",
+  "why.tower.why": "The wind, the table and the missing block are all named; an event can have more than one cause.",
+  "why.race": "What most likely helped her win? Tap one. Then tap the check mark.",
+  "why.race.why": "Training makes a runner faster; she wore the socks too, but nothing shows that they did anything.",
+  "why.door": "Why did Leo most likely leave the table? Tap one. Then tap the check mark.",
+  "why.door.why": "Nobody says why; the open letter is the clue; a feeling can be a cause.",
+  "why.key": "What would most likely be missing if Ada had not lost her key? Tap one. Then tap the check mark.",
+  "why.key.why": "Without the lost key she would have gone inside; the neighbor would still live there.",
+  "why.bell": "What did the hens learn? Tap one. Then tap the check mark.",
+  "why.bell.why": "The sun came up without the song; that one thing comes before another does not make it the cause.",
+  "why.lie": "Why did his sister not feed the fish? Tap one. Then tap the check mark.",
+  "why.lie.why": "She trusted his words; what people believe makes them act."
+ }
+}

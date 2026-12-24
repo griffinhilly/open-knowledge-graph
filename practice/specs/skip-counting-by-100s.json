@@ -1,0 +1,448 @@
+{
+ "topic": "skip-counting-by-100s",
+ "understand": {
+  "step": "each step adds one hundred: the tens and ones stay as they are",
+  "digit": "the hundreds digit goes up by one, up to 9 hundreds",
+  "thousand": "after 900 comes ten hundreds: 1,000; from 950 comes 1,050",
+  "any-start": "the count can start at any number and go back too"
+ },
+ "can": {
+  "gap": {
+   "claim": "recognize",
+   "does": "finds the missing hundred in a row"
+  },
+  "any": {
+   "claim": "produce",
+   "does": "types the missing number in a row that starts anywhere, forward or back"
+  },
+  "step": {
+   "claim": "recognize",
+   "does": "tells steps of 1, 10 and 100 apart"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds the slip in a count and says why"
+  },
+  "walk": {
+   "claim": "transfer",
+   "does": "uses hundreds to keep a long count"
+  }
+ },
+ "errors": {
+  "counts-on-by-one": {
+   "looks": "goes on by one",
+   "suggests": "may have dropped the jump and gone back to ones",
+   "next": "ask: how much is it from each number to the next? add that again"
+  },
+  "goes-the-wrong-way": {
+   "looks": "goes back where the row goes on, or the other way round",
+   "suggests": "may have lost the way the row runs",
+   "next": "ask: do the numbers get larger or smaller?"
+  },
+  "gives-the-step": {
+   "looks": "types the size of the jump, not the number",
+   "suggests": "may have found the rule and stopped there",
+   "next": "say: that is the rule; now use it once"
+  },
+  "skips-the-gap": {
+   "looks": "picks the number just after the row ends",
+   "suggests": "may go on from one end of the row, not look at the gap",
+   "next": "touch each number, say hm at the gap"
+  },
+  "back-to-ones": {
+   "looks": "picks a number one away from the right one",
+   "suggests": "may have gone back to counting by ones",
+   "next": "write the numbers under one another: which digits stay the same?"
+  },
+  "far-off": {
+   "looks": "picks a number far from the gap, such as one before the row begins",
+   "suggests": "may be guessing",
+   "next": "read the numbers on both sides of the gap aloud"
+  },
+  "mixes-up-the-size-of-the-step": {
+   "looks": "takes a step of 10 for a step of 100, or a step of 1 for a step of 10",
+   "suggests": "may see that a digit went up, not which one",
+   "next": "write the numbers under one another and mark the digit that changes"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-missing-hundred",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "gapNumber",
+   "params": {
+    "step": 100,
+    "min": 100,
+    "max": 1000
+   },
+   "items": 8
+  },
+  {
+   "id": "from-any-number",
+   "can": "any",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "numberRule",
+   "params": {
+    "kinds": [
+     "add",
+     "take"
+    ],
+    "step": [
+     100,
+     100
+    ],
+    "max": 1000,
+    "missing": true
+   },
+   "items": 8
+  },
+  {
+   "id": "how-big-is-the-step",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "step",
+    "groups": {
+     "one": "1",
+     "ten": "10",
+     "hundred": "100"
+    },
+    "items": [
+     {
+      "t": "340, 341, 342",
+      "g": "one",
+      "e": {
+       "ten": "mixes-up-the-size-of-the-step",
+       "hundred": "mixes-up-the-size-of-the-step"
+      }
+     },
+     {
+      "t": "699, 700, 701",
+      "g": "one",
+      "e": {
+       "ten": "mixes-up-the-size-of-the-step",
+       "hundred": "mixes-up-the-size-of-the-step"
+      }
+     },
+     {
+      "t": "98, 99, 100",
+      "g": "one",
+      "e": {
+       "ten": "mixes-up-the-size-of-the-step",
+       "hundred": "mixes-up-the-size-of-the-step"
+      }
+     },
+     {
+      "t": "209, 210, 211",
+      "g": "one",
+      "e": {
+       "ten": "mixes-up-the-size-of-the-step",
+       "hundred": "mixes-up-the-size-of-the-step"
+      }
+     },
+     {
+      "t": "455, 456, 457",
+      "g": "one",
+      "e": {
+       "ten": "mixes-up-the-size-of-the-step",
+       "hundred": "mixes-up-the-size-of-the-step"
+      }
+     },
+     {
+      "t": "899, 900, 901",
+      "g": "one",
+      "e": {
+       "ten": "mixes-up-the-size-of-the-step",
+       "hundred": "mixes-up-the-size-of-the-step"
+      }
+     },
+     {
+      "t": "119, 120, 121",
+      "g": "one",
+      "e": {
+       "ten": "mixes-up-the-size-of-the-step",
+       "hundred": "mixes-up-the-size-of-the-step"
+      }
+     },
+     {
+      "t": "530, 531, 532",
+      "g": "one",
+      "e": {
+       "ten": "mixes-up-the-size-of-the-step",
+       "hundred": "mixes-up-the-size-of-the-step"
+      }
+     },
+     {
+      "t": "340, 350, 360",
+      "g": "ten",
+      "e": {
+       "one": "mixes-up-the-size-of-the-step",
+       "hundred": "mixes-up-the-size-of-the-step"
+      }
+     },
+     {
+      "t": "390, 400, 410",
+      "g": "ten",
+      "e": {
+       "one": "mixes-up-the-size-of-the-step",
+       "hundred": "mixes-up-the-size-of-the-step"
+      }
+     },
+     {
+      "t": "80, 90, 100",
+      "g": "ten",
+      "e": {
+       "one": "mixes-up-the-size-of-the-step",
+       "hundred": "mixes-up-the-size-of-the-step"
+      }
+     },
+     {
+      "t": "195, 205, 215",
+      "g": "ten",
+      "e": {
+       "one": "mixes-up-the-size-of-the-step",
+       "hundred": "mixes-up-the-size-of-the-step"
+      }
+     },
+     {
+      "t": "455, 465, 475",
+      "g": "ten",
+      "e": {
+       "one": "mixes-up-the-size-of-the-step",
+       "hundred": "mixes-up-the-size-of-the-step"
+      }
+     },
+     {
+      "t": "690, 700, 710",
+      "g": "ten",
+      "e": {
+       "one": "mixes-up-the-size-of-the-step",
+       "hundred": "mixes-up-the-size-of-the-step"
+      }
+     },
+     {
+      "t": "107, 117, 127",
+      "g": "ten",
+      "e": {
+       "one": "mixes-up-the-size-of-the-step",
+       "hundred": "mixes-up-the-size-of-the-step"
+      }
+     },
+     {
+      "t": "530, 540, 550",
+      "g": "ten",
+      "e": {
+       "one": "mixes-up-the-size-of-the-step",
+       "hundred": "mixes-up-the-size-of-the-step"
+      }
+     },
+     {
+      "t": "340, 440, 540",
+      "g": "hundred",
+      "e": {
+       "one": "mixes-up-the-size-of-the-step",
+       "ten": "mixes-up-the-size-of-the-step"
+      }
+     },
+     {
+      "t": "100, 200, 300",
+      "g": "hundred",
+      "e": {
+       "one": "mixes-up-the-size-of-the-step",
+       "ten": "mixes-up-the-size-of-the-step"
+      }
+     },
+     {
+      "t": "95, 195, 295",
+      "g": "hundred",
+      "e": {
+       "one": "mixes-up-the-size-of-the-step",
+       "ten": "mixes-up-the-size-of-the-step"
+      }
+     },
+     {
+      "t": "800, 900, 1,000",
+      "g": "hundred",
+      "e": {
+       "one": "mixes-up-the-size-of-the-step",
+       "ten": "mixes-up-the-size-of-the-step"
+      }
+     },
+     {
+      "t": "455, 555, 655",
+      "g": "hundred",
+      "e": {
+       "one": "mixes-up-the-size-of-the-step",
+       "ten": "mixes-up-the-size-of-the-step"
+      }
+     },
+     {
+      "t": "107, 207, 307",
+      "g": "hundred",
+      "e": {
+       "one": "mixes-up-the-size-of-the-step",
+       "ten": "mixes-up-the-size-of-the-step"
+      }
+     },
+     {
+      "t": "250, 350, 450",
+      "g": "hundred",
+      "e": {
+       "one": "mixes-up-the-size-of-the-step",
+       "ten": "mixes-up-the-size-of-the-step"
+      }
+     },
+     {
+      "t": "530, 630, 730",
+      "g": "hundred",
+      "e": {
+       "one": "mixes-up-the-size-of-the-step",
+       "ten": "mixes-up-the-size-of-the-step"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "listen-for-the-slip",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "said": "345, 445, 555, 655",
+      "f": "the third number should be 545; the tens digit went up too",
+      "w": "345, 445, 545, 645"
+     },
+     {
+      "said": "700, 800, 900, 2,000",
+      "f": "after 900 comes 1,000; ten hundreds make one thousand",
+      "w": "700, 800, 900, 1,000"
+     },
+     {
+      "said": "260, 360, 370, 470",
+      "f": "from 360 it went up by only 10",
+      "w": "260, 360, 460, 560"
+     },
+     {
+      "said": "128, 228, 328, 428",
+      "f": "no slip",
+      "w": "128, 228, 328, 428"
+     },
+     {
+      "said": "980, 880, 780, 680",
+      "f": "no slip; the count goes back by 100 each time",
+      "w": "980, 880, 780, 680"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say slowly, then write: {said}",
+   "ask": "say: I tried to count by hundreds | ask: did I do it right? where did it go wrong, if it did? | then: which digits stay the same, and why? | answer: {f} | {w} | one hundred more or less leaves the tens and ones alone",
+   "watch": [
+    {
+     "see": "says which digit should change and why",
+     "means": "may think in hundreds, tens and ones",
+     "next": "ask: what comes next?"
+    },
+    {
+     "see": "hears that something is wrong, cannot say what",
+     "means": "may know the sound of the count",
+     "next": "write the numbers under one another and look down each place"
+    },
+    {
+     "see": "says that every row has a slip, or that none has",
+     "means": "may be guessing",
+     "next": "draw a big square for each hundred, a line for each ten; add one square"
+    },
+    {
+     "see": "mends it by making all the numbers end in 00",
+     "means": "may think that a count by hundreds has to start at 100",
+     "next": "start at 45 together: 145, 245"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "steps-by-the-hundred",
+   "can": "walk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "around a park or playground"
+     },
+     {
+      "where": "along a sidewalk to a place you know and back"
+     },
+     {
+      "where": "up and down the longest free stretch at home, 4 times"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or 10 small sticks",
+   "setup": "walk together {where} | your child counts the steps, starts again at 1 after each hundred, and makes a mark or moves a stick",
+   "ask": "ask before you go: about how many steps will it be? | at the end: how many full hundreds? how many steps on top? how many altogether? | then: what would it be with one hundred more? | answer: marks × 100 and the steps since the last mark; for example 4 marks and 35 steps: 435",
+   "watch": [
+    {
+     "see": "counts the marks by hundreds, then adds the steps on top",
+     "means": "may see a hundred as one thing that can be counted",
+     "next": "ask: how many tens are in one of your marks?"
+    },
+    {
+     "see": "loses count",
+     "means": "normal on a long walk",
+     "next": "go on from the last mark | take turns counting"
+    },
+    {
+     "see": "has no full hundred",
+     "means": "the way was short",
+     "next": "go again, and count on"
+    },
+    {
+     "see": "writes 40035 for 4 hundreds and 35",
+     "means": "may write each part as it is heard",
+     "next": "write 400 and under it 35, then add"
+    }
+   ],
+   "safety": "outside: together, away from cars, on the sidewalk | look up at each crossing; no counting while crossing | easy pace; stop when your child is tired | at home: clear the floor, no socks on a slippery floor"
+  }
+ ],
+ "left_out": {
+  "numbers past 1,000": "only 1,000 itself and one step beyond in the lesson",
+  "which numbers a count will meet": "the pages on counting by 2s and 5s; the reason is the same",
+  "adding several hundreds": "mental-math-add-subtract-hundreds"
+ },
+ "sources": [
+  "https://www.fishtanklearning.org/curriculum/math/2nd-grade/place-value-with-numbers-1000-and-money/",
+  "https://www.oise.utoronto.ca/robertson/blog/using-clinical-interviews-uncover-students-place-value-misconceptions-2022-08-29"
+ ],
+ "lines": {
+  "step": "How much is added each time?",
+  "step.one": "each number is one more than the number before it",
+  "step.ten": "one more ten each time; the ones digit stays",
+  "step.hundred": "one more hundred each time; the tens and ones digits stay"
+ }
+}

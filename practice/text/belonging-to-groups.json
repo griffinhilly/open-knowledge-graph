@@ -1,0 +1,179 @@
+{
+ "title": "Belonging to groups",
+ "intro": "Your child is learning that a group is people who share something and feel they belong together. A person can be in many groups, and members need not be alike in everything.",
+ "errors": {
+  "same-place-is-enough": {
+   "means": "Your child may mean people standing in one place, which is also a fair use of the word group.",
+   "next": "Ask, \"Do they know each other? What will be left of it in an hour?\""
+  },
+  "must-be-in-one-place": {
+   "means": "Your child may think a group has to be seen together.",
+   "next": "Ask, \"What do they share, even from far away?\""
+  },
+  "one-group-only": {
+   "means": "Your child may think a person can only belong in one place.",
+   "next": "Count together: family, class, choir, all on the same day."
+  },
+  "must-be-alike": {
+   "means": "Your child may be looking at what people are like, not at what they share.",
+   "next": "Ask, \"What do they need to share for this group?\""
+  },
+  "left-out-everywhere": {
+   "means": "Your child may know that feeling and hear one no as a no from everybody.",
+   "next": "Look at the other groups in the story."
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "group-or-just-there": {
+   "title": "Group or same place",
+   "about": "Your child tells a group from people who are only in one place."
+  },
+  "who-belongs-where": {
+   "title": "Who belongs where",
+   "about": "Your child works out who belongs where when groups overlap."
+  },
+  "more-than-one-can-do": {
+   "title": "It takes more",
+   "materials": "{mat}",
+   "setup": "The job: {job}.",
+   "say": "\"Let's try it without a plan.\" Stop and ask, \"What made it hard? Who did what?\" Make a plan and do it again. \"Could one person do it?\" ({alone}.) \"What did each of us give? Where else does it take more than one?\"",
+   "watch": [
+    {
+     "see": "Names what each one did.",
+     "means": "Your child may see that a group is more than a number of people.",
+     "next": "Look for the same in a real group, such as a crew or a team."
+    },
+    {
+     "see": "Does it all alone.",
+     "means": "It may be quicker that way, or your child may feel proud.",
+     "next": "Ask, \"Which part can I do for you?\""
+    },
+    {
+     "see": "Gives orders to everybody.",
+     "means": "A group often needs a plan.",
+     "next": "Ask, \"How can the others have a say?\""
+    },
+    {
+     "see": "It fails, and someone laughs or gets angry.",
+     "means": "That is part of groups too.",
+     "next": "Ask, \"What one thing do we change?\""
+    }
+   ],
+   "safety": "{safe}",
+   "values": {
+    "fold a big blanket or sheet neatly, without letting it touch the floor": "fold a big blanket or sheet neatly without letting it touch the floor",
+    "one person has too few hands": "One person has too few hands",
+    "one voice cannot sing two lines at once": "One voice cannot sing two lines at once",
+    "one hand cannot hold and build at once": "One hand cannot hold and build at once",
+    "alone it would be one person’s animal": "Alone it would be one person’s animal",
+    "a blanket or a sheet, two or more people": "You need a blanket or a sheet, and two or more people.",
+    "two or more people": "You need two or more people.",
+    "books, stiff paper, a plastic cup, two or more people": "You need books, stiff paper, a plastic cup and two or more people.",
+    "paper and a pencil, two people": "You need paper, a pencil and two people.",
+    "nobody under the blanket; clear floor": "Nobody goes under the blanket. Clear the floor.",
+    "not loud close to an ear": "Do not sing loudly close to an ear.",
+    "light books, away from the table edge": "Use light books, away from the table edge.",
+    "pencil point down": "Keep the pencil point down."
+   }
+  },
+  "a-club-with-an-open-door": {
+   "title": "A club with room",
+   "materials": "Paper and a pencil.",
+   "setup": "Make-believe: here is {club}. Its rule: {rule}. {who}.",
+   "say": "\"What does the club share? Does it need this rule? How may it feel to be outside?\" Your child changes the rule so the club keeps what it is for and more people can join. One idea: {idea}. Then your child thinks up a club: its name, what members share and how one joins.",
+   "watch": [
+    {
+     "see": "Keeps what the club is for and changes the rest.",
+     "means": "Your child may see what members need to share and what they don't.",
+     "next": "Ask who might still be left out by the new rule."
+    },
+    {
+     "see": "Says, \"Then they should find another club.\"",
+     "means": "That is one way out.",
+     "next": "Ask, \"And if this is the only one in town?\""
+    },
+    {
+     "see": "Lets the club give up what it is for.",
+     "means": "This is kind, and then it is another club.",
+     "next": "Ask, \"What must stay?\""
+    },
+    {
+     "see": "Tells about being left out.",
+     "means": "It may have hurt.",
+     "next": "Listen first. Do not ask for names or details."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child may need a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "This is a game of pretend. If your child really cooks with others, ask about allergies first.",
+   "values": {
+    "Sol uses a wheelchair and loves races": "Sol uses a wheelchair and loves races",
+    "everybody goes their own way and speed over the same course": "everybody covers the same course in their own way and at their own speed",
+    "the others must all say yes": "all the members must say yes"
+   }
+  },
+  "a-map-of-my-groups": {
+   "title": "A map of groups",
+   "materials": "Paper and pencils.",
+   "setup": "Draw {shape}. Each one stands for a group. A group can be small, such as two friends, you and the dog, or people who like one song.",
+   "say": "\"Draw only the groups you want to show.\" Draw your own map too. If your child likes, ask, \"What do you share there? What do you do there?\" Nobody has to have many.",
+   "watch": [
+    {
+     "see": "Shows a few groups, or many.",
+     "means": "Both are fine. The number says nothing about how well someone is liked.",
+     "next": "Say one thing you like about a group on your own map."
+    },
+    {
+     "see": "Wants to leave one out, or cross one out.",
+     "means": "Groups change, and some end.",
+     "next": "Let it be. Do not ask why."
+    },
+    {
+     "see": "Says, \"I have none.\"",
+     "means": "Your child may feel alone, or not think of small groups.",
+     "next": "Say, \"You and I are one.\" If your child often feels alone, talk with the teacher or the doctor."
+    },
+    {
+     "see": "Draws a pet, a game or a book hero.",
+     "means": "Belonging can feel like that.",
+     "next": "Smile and ask nothing."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child may need a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "together": "Are these people a group, or just in the same place? Tap one. Then tap the check mark.",
+  "together.g": "They share something and know it. They need not be in one place.",
+  "together.p": "They are only in one place for now. Nothing holds them together after.",
+  "belong.choir": "Which group do both belong to? Tap one. Then tap the check mark.",
+  "belong.choir.why": "Look for the group that is named for Ana and for Bo.",
+  "belong.monday": "Is Kim still in the paint club? Tap one. Then tap the check mark.",
+  "belong.monday.why": "Missing one day does not end it. You can belong to both.",
+  "belong.jokes": "Can they be in the same club? Tap one. Then tap the check mark.",
+  "belong.jokes.why": "A chess club needs people to share chess, not music or jokes.",
+  "belong.player": "What does she share with the team? Tap one. Then tap the check mark.",
+  "belong.player.why": "She plays the same game with them. A shared language can come later.",
+  "belong.beach": "What do they share? Tap one. Then tap the check mark.",
+  "belong.beach.why": "They want a clean beach and work for it together.",
+  "belong.book-club": "Which one is true? Tap one. Then tap the check mark.",
+  "belong.book-club.why": "One club is full. The choir and her cousins are still there. It may still hurt.",
+  "belong.boat": "Is it still the same rowing group? Tap one. Then tap the check mark.",
+  "belong.boat.why": "A group can go on when somebody is away. People can join or leave.",
+  "belong.band": "Which group are both in? Tap one. Then tap the check mark.",
+  "belong.band.why": "Only Mia is in the band. The family holds both.",
+  "belong.stop": "When did they become a group? Tap one. Then tap the check mark.",
+  "belong.stop.why": "Standing in one place did not make them a group. Doing things together did."
+ }
+}

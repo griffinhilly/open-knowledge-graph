@@ -1,0 +1,155 @@
+{
+ "title": "Heart and blood",
+ "intro": "Your child is learning that blood goes round and round: body, heart, lungs, heart again, body. It picks things up in one place and drops them off in another.",
+ "errors": {
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Ask, \"Who has a lot of it here, and who needs it?\""
+  },
+  "forgets-the-swap": {
+   "means": "Your child may know that blood carries both, not yet where each gets on and off.",
+   "next": "Say, \"Oxygen gets on at the lungs and off at the muscle. Waste gas goes the other way.\""
+  },
+  "food-and-water-the-wrong-way": {
+   "means": "Your child may think food goes straight from the stomach to the muscles.",
+   "next": "Trace it together: small intestine, blood, muscle."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may be starting from the end, or may have read the question the other way round.",
+   "next": "Ask, \"Where does the trip in the question begin?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the steps and not yet what leads to what. With three steps it can also be a guess.",
+   "next": "Draw the round trip and follow it with a finger."
+  }
+ },
+ "tasks": {
+  "round-trip": {
+   "title": "The round trip",
+   "about": "Your child puts the stops of the blood's trip in order."
+  },
+  "on-or-off": {
+   "title": "On or off",
+   "about": "Your child tells what blood picks up and what it drops off at a place."
+  },
+  "walk-the-loop": {
+   "title": "Walk the loop",
+   "materials": "Four sheets of paper, a marker, and about six small yellow and six small green things, such as paper scraps.",
+   "setup": "Write LUNGS, HEART LEFT, HEART RIGHT and {place} on the sheets. Lay the heart sheets side by side, lungs on one side and {place} on the other. Put yellow (oxygen) at the lungs and green (waste gas) at {place}.",
+   "say": "\"You are the blood. Begin at {place} and take what has to go. Tell what you pick up and drop off. How often do you pass the heart in one round?\" The way is {place}, right heart, lungs, left heart, {place}, so two times. Green goes to the lungs, yellow to {place}.",
+   "watch": [
+    {
+     "see": "Passes the heart twice and swaps the loads in the right places.",
+     "means": "Your child may see the round trip as a whole.",
+     "next": "Ask, \"Why does it go back to the heart before the long trip?\""
+    },
+    {
+     "see": "Goes straight from the lungs to {place}.",
+     "means": "This is very common. The heart seems needed only once.",
+     "next": "Ask, \"Who gives it the push for the long way?\""
+    },
+    {
+     "see": "Carries both colors all the way.",
+     "means": "Your child knows that blood carries things, not yet where they get off.",
+     "next": "Stop at each sheet and ask, \"Who needs this here?\""
+    },
+    {
+     "see": "Asks why books draw blood in red and blue.",
+     "means": "Your child has looked at such a map.",
+     "next": "Say, \"The colors only show which blood has more oxygen. Real blood is always red, bright or dark.\""
+    }
+   ],
+   "safety": "Clear the floor and walk, do not run. Paper on a smooth floor slips, so tape it down. Small scraps are not for a child under 3 or one who mouths things.",
+   "values": {
+    "LEG": "LEG",
+    "BRAIN": "BRAIN",
+    "HAND": "HAND"
+   }
+  },
+  "mend-the-map": {
+   "title": "Mend the map",
+   "materials": "Paper and pencil.",
+   "setup": "Draw or write this for your child: {map}. Say, \"Someone drew this map of the way blood goes. One thing is wrong.\"",
+   "say": "\"What is wrong? Mend it. What would go wrong in a body like that?\" One answer: {answer}.",
+   "watch": [
+    {
+     "see": "Mends it and says what would go wrong.",
+     "means": "Your child may understand what each stop is for.",
+     "next": "Ask your child to draw a map with a new mistake for you."
+    },
+    {
+     "see": "Mends it but gives no reason.",
+     "means": "Your child may remember a picture.",
+     "next": "Ask, \"What does the blood get there?\""
+    },
+    {
+     "see": "Finds another thing to mend, such as a missing part.",
+     "means": "Your child may be right, since every map leaves things out.",
+     "next": "Say yes, and look at the arrows once more."
+    },
+    {
+     "see": "Sees no mistake.",
+     "means": "The map looks tidy.",
+     "next": "Follow one drop with a finger and ask, \"{hint}\""
+    }
+   ],
+   "values": {
+    "where does the blood get new oxygen?": "Where does the blood get new oxygen?",
+    "what happens to the drop after the leg?": "What happens to the drop after the leg?",
+    "who gives the blood its push after the lungs?": "Who gives the blood its push after the lungs?",
+    "the lungs are missing; the blood would get no new oxygen and could not get rid of waste gas": "the lungs are missing, so the blood would get no new oxygen and could not get rid of waste gas",
+    "the way back is missing; blood is not used up in the leg, it returns to the heart and goes round again": "the way back is missing, because blood is not used up in the leg but returns to the heart and goes round again",
+    "after the lungs the blood goes back to the heart first; that gives it a strong push for the long way": "after the lungs the blood goes back to the heart first, which gives it a strong push for the long way"
+   }
+  },
+  "blood-questions": {
+   "title": "Blood questions",
+   "materials": "You need {need}.",
+   "setup": "Say, \"Someone asks: {q}\"",
+   "say": "\"What would you answer?\" Then {look}. One answer: {answer}. \"Which book, page or person could check it?\"",
+   "watch": [
+    {
+     "see": "Answers with a reason.",
+     "means": "Your child may be able to use what they know.",
+     "next": "Ask, \"How would you show it to a younger child?\""
+    },
+    {
+     "see": "Says yes, it is so.",
+     "means": "Many grown-ups think so too.",
+     "next": "Look at the evidence together, then ask again."
+    },
+    {
+     "see": "Does not like to talk about blood.",
+     "means": "Many people feel queasy.",
+     "next": "Stop, or talk about it as a delivery service."
+    },
+    {
+     "see": "Knows the answer, not why.",
+     "means": "A good start.",
+     "next": "Look it up together."
+    }
+   ],
+   "safety": "Only look at skin. Do not press, tie or prick anything.",
+   "values": {
+    "good light": "good light",
+    "none": "nothing extra",
+    "look at the inside of a wrist, if veins show there": "look at the inside of a wrist, if veins show there",
+    "no; it is dark red; skin and light make the vein look blue; on some skins veins look green or hardly show": "no, it is dark red, and skin and light make the vein look blue, while on some skins veins look green or hardly show",
+    "it is nearly everywhere in the body, in vessels, some thinner than a hair": "blood is nearly everywhere in the body, in vessels, some thinner than a hair",
+    "no, it pumps it; new blood cells are made in the marrow, inside bones": "no, it pumps it, and new blood cells are made in the marrow inside bones",
+    "no; the same blood goes round again and again; only its worn-out cells are replaced, bit by bit": "no, the same blood goes round again and again, and only its worn-out cells are replaced, bit by bit"
+   }
+  }
+ },
+ "lines": {
+  "load": "Does blood pick this up here, or drop it off? Tap one. Then tap the check mark.",
+  "load.on": "There is plenty of it here, so blood takes it away.",
+  "load.off": "Blood has brought it here and leaves it.",
+  "toe": "Start with blood in the toe. Tap them in order. Then tap the check mark.",
+  "toe.why": "Body to heart, heart to lungs, lungs to heart, heart to body.",
+  "oxygen": "Follow some oxygen from the air to a leg muscle. Tap them in order. Then tap the check mark.",
+  "oxygen.why": "Oxygen goes from air to lungs, blood, heart and then muscle.",
+  "waste": "Follow waste gas from a leg muscle out of the body. Tap them in order. Then tap the check mark.",
+  "waste.why": "Waste gas goes from muscle to blood, heart, lungs and then air."
+ }
+}

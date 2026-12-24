@@ -1,0 +1,151 @@
+{
+ "title": "The heart and blood vessels",
+ "intro": "Your child is learning that the heart is two pumps side by side: the right side sends blood to the lungs, and the left side sends it to the rest of the body. Arteries carry blood away from the heart, veins carry it back, and tiny capillaries in between are where things pass in and out.",
+ "errors": {
+  "goes-by-the-oxygen": {
+   "means": "Your child has learned \"arteries red, veins blue\".",
+   "next": "Ask, \"Is the blood on its way out of the heart, or back to it?\""
+  },
+  "mixes-up-the-vessels": {
+   "means": "The three names may be new.",
+   "next": "Say, \"Artery, away. Vein, back. Capillary, thin as can be, in between.\""
+  },
+  "thinks-blood-is-blue": {
+   "means": "Diagrams use blue, and veins look blue.",
+   "next": "Say, \"Blue in a drawing is only a sign for little oxygen.\""
+  },
+  "skips-a-stop": {
+   "means": "Your child may think of one simple circle or of a one-way street.",
+   "next": "Draw an 8 with the heart in the middle and follow it with a finger."
+  },
+  "picks-an-odd-reason": {
+   "means": "Your child may not link the part and its job yet.",
+   "next": "Ask, \"What is this part for?\""
+  },
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and say what makes it belong there."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two neighbors.",
+   "next": "Say in one sentence what each of the two does."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet.",
+   "next": "Find it in a picture or a book and say its job aloud."
+  }
+ },
+ "tasks": {
+  "which-vessel": {
+   "title": "Which vessel is it?",
+   "about": "This checks whether your child can tell arteries, veins and capillaries apart by job and direction."
+  },
+  "whose-job": {
+   "title": "Whose job is it?",
+   "about": "This checks whether your child can link parts of the heart and blood to their jobs."
+  },
+  "why-or-what-if": {
+   "title": "Why, or what if?",
+   "about": "This checks whether your child can give the reason, or say what would happen."
+  },
+  "how-many-beats": {
+   "title": "How many beats?",
+   "materials": "A clock that shows seconds, paper, a pencil and maybe a calculator.",
+   "setup": "Sit quietly for some minutes. Your child feels their own pulse on the inside of the wrist, below the thumb, lightly with two fingers, and counts for 30 seconds.",
+   "say": "Before working it out, ask, \"How many beats do you think there are in {span}?\" Write down the guess. Then work it out from the count: {way}. Example with 40 beats in 30 seconds: {example}. Ask, \"Is that the true number? What is it that we do not know?\" It is only a good guess, since a heart goes faster when you play and slower when you sleep.",
+   "watch": [
+    {
+     "see": "Works it out and says why it is only an estimate.",
+     "means": "Your child may be able to go from a small count to a large one.",
+     "next": "Ask, \"Would the real number be larger or smaller on a day with a lot of running?\""
+    },
+    {
+     "see": "Forgets a step, such as the 60 minutes.",
+     "means": "Long chains are hard.",
+     "next": "Write one line for each step: half a minute, one minute, one hour."
+    },
+    {
+     "see": "Feels no pulse.",
+     "means": "That is common.",
+     "next": "Press less and move a little. Or count at somebody else's wrist, if they say yes."
+    },
+    {
+     "see": "Compares the number with yours or a friend's.",
+     "means": "Your child likes numbers.",
+     "next": "Say, \"Hearts differ, and a child's often goes faster than a grown-up's. The number is not a mark.\""
+    },
+    {
+     "see": "Worries about the number.",
+     "means": "Your child may be afraid that something is wrong.",
+     "next": "Say, \"This is a counting job, not a health check. If you wonder, we ask the doctor.\""
+    }
+   ],
+   "safety": "Use the wrist only and leave the neck alone. If your child's heart races while they sit still, or your child feels faint or has chest pain, call your child's doctor now. If your child passes out or struggles for each breath, call 911."
+  },
+  "mend-the-drawing": {
+   "title": "Mend the drawing",
+   "materials": "Paper and two different pencils.",
+   "setup": "Draw this quickly: an eight with the heart in the middle, a small loop to the lungs above and a large loop to the body below. Now draw or write this mistake into it: {mistake}.",
+   "say": "Ask, \"Something is wrong here. What is it? Mend it. How do you know?\" One answer: {answer}. Then ask, \"Name each line that touches the heart. Artery or vein? What decides that?\"",
+   "watch": [
+    {
+     "see": "Finds it and gives the reason.",
+     "means": "Your child may have the whole picture in mind.",
+     "next": "Let your child hide a mistake for you."
+    },
+    {
+     "see": "Goes by the colors.",
+     "means": "Diagrams teach that.",
+     "next": "Say, \"Cover the colors. Look only at the arrows.\""
+    },
+    {
+     "see": "Mends something that was right.",
+     "means": "Your child may have it the other way round.",
+     "next": "Follow the way together with a finger, and say what happens at each stop."
+    },
+    {
+     "see": "Asks which way round left and right are.",
+     "means": "That is a good question.",
+     "next": "Say, \"On a drawing we look at somebody who faces us, so their left is on our right.\""
+    },
+    {
+     "see": "Asks what happens when a heart is ill.",
+     "means": "Your child may be thinking of somebody.",
+     "next": "Answer shortly and truthfully. Say, \"Doctors can help many hearts. Do you want to talk about somebody?\""
+    }
+   ],
+   "values": {
+    "in most hearts this wall is closed, so blood gets from right to left only by way of the lungs; some people are born with a small hole there: many small ones close by themselves, and a heart doctor looks after the others": "in most hearts this wall is closed, so blood gets from right to left only by way of the lungs. Some people are born with a small hole there. Many small ones close by themselves, and a heart doctor looks after the others"
+   }
+  }
+ },
+ "lines": {
+  "vessel": "Which kind of blood vessel is it? Tap one. Then tap the check mark.",
+  "vessel.art": "It leads away from the heart, and that is what makes it an artery. Blood is pushed hard there, so the walls are thick and springy.",
+  "vessel.vein": "It leads back to the heart, and that is what makes it a vein. The push is weak there, so many veins have small one-way doors.",
+  "vessel.cap": "It is one of the tiny vessels in between. It is so thin that oxygen, food and waste pass through the wall.",
+  "vessel.lungart": "It leads away from the heart, so it is an artery, though the blood in it has little oxygen.",
+  "vessel.lungvein": "It leads back to the heart, so it is a vein, though the blood in it has much oxygen.",
+  "vessel.blue": "What you see there are veins. The blood in them is dark red and looks blue only through the skin.",
+  "job": "Whose job is it? Tap one. Then tap the check mark.",
+  "job.why": "Each part of the heart and of the blood has a job of its own. Say the job and the name together.",
+  "heart.lungart": "Is it an artery? Tap one. Then tap the check mark.",
+  "heart.lungart.why": "Away from the heart means artery. Back to the heart means vein. The oxygen does not decide.",
+  "heart.blue": "What color is the blood in them? Tap one. Then tap the check mark.",
+  "heart.blue.why": "Blood is always red. Light passing through skin makes the vein look blue or green.",
+  "heart.valve": "What may happen? Tap one. Then tap the check mark.",
+  "heart.valve.why": "The doors, called valves, keep blood going one way. Some people live well with a door that leaks a little. A heart doctor checks it and can help if needed.",
+  "heart.left": "Why? Tap one. Then tap the check mark.",
+  "heart.left.why": "The left side sends blood all the way to head and toes. The right side sends it only to the lungs next to it.",
+  "heart.thin": "What is that good for? Tap one. Then tap the check mark.",
+  "heart.thin.why": "What muscles and brain need passes through the thin wall, and waste passes in. The blood itself goes on.",
+  "heart.toe": "Where does this blood go next? Tap one. Then tap the check mark.",
+  "heart.toe.why": "Blood goes round. It has to pass the heart before it gets to the lungs.",
+  "heart.back": "Where does it go from there? Tap one. Then tap the check mark.",
+  "heart.back.why": "In the lungs it gets oxygen and drops off waste gas. Then it comes back to the left side.",
+  "heart.place": "What is right? Tap one. Then tap the check mark.",
+  "heart.place.why": "It sits between the two lungs. Its tip points to the left, so the beat is often felt there.",
+  "heart.pulse": "What is it? Tap one. Then tap the check mark.",
+  "heart.pulse.why": "Each beat sends a push along the arteries. At the wrist one lies close under the skin."
+ }
+}

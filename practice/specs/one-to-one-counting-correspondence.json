@@ -1,0 +1,380 @@
+{
+ "topic": "one-to-one-counting-correspondence",
+ "understand": {
+  "one-each": "one word for each thing, one thing for each word",
+  "track": "a way to know what has been counted already",
+  "why": "only then does the last word tell how many"
+ },
+ "can": {
+  "match": {
+   "claim": "produce",
+   "does": "gives each one exactly one, without number words"
+  },
+  "sync": {
+   "claim": "produce",
+   "does": "keeps voice and hand together"
+  },
+  "fixed": {
+   "claim": "transfer",
+   "does": "finds a way to keep track of things that cannot be moved"
+  },
+  "ring": {
+   "claim": "transfer",
+   "does": "knows where to stop in a ring"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "sees what went wrong in someone else's count"
+  },
+  "ring-screen": {
+   "claim": "recognize",
+   "does": "counts dots in a ring, then picks how many"
+  }
+ },
+ "errors": {
+  "missed-one": {
+   "looks": "answer one too few",
+   "suggests": "may have stopped too soon or missed one",
+   "next": "mark the first one, go all the way round to it"
+  },
+  "counted-one-twice": {
+   "looks": "answer one too many",
+   "suggests": "may have counted the first one again at the end",
+   "next": "put a finger or a toy at the start"
+  },
+  "far-off": {
+   "looks": "answer off by two or more",
+   "suggests": "may have gone round again, or be guessing",
+   "next": "count things that can be moved into a bowl"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-for-each",
+   "can": "match",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "n": [
+      "3",
+      "4",
+      "5",
+      "6"
+     ]
+    },
+    "rows": [
+     {
+      "who": "soft toys",
+      "what": "socks",
+      "what1": "sock",
+      "have": "9"
+     },
+     {
+      "who": "shoes",
+      "what": "blocks",
+      "what1": "block",
+      "have": "9"
+     },
+     {
+      "who": "plates",
+      "what": "spoons",
+      "what1": "spoon",
+      "have": "9"
+     }
+    ]
+   },
+   "materials": "{n} {who} | {have} {what}",
+   "setup": "{who} in a line or a ring | all the {what} in one pile | more {what} than needed",
+   "ask": "ask child to give each one of the {who} one {what1}, just one | no counting needed | then: does each one have one? what about these that are left?",
+   "watch": [
+    {
+     "see": "one each, leaves the rest",
+     "means": "may see what one each means",
+     "next": "take one away from the middle: who has none?"
+    },
+    {
+     "see": "goes on until all are given out",
+     "means": "may be sharing out everything | a different good idea",
+     "next": "ask: only one each; which are extra?"
+    },
+    {
+     "see": "misses one, or gives one two",
+     "means": "may have lost track of who has one",
+     "next": "go along the line together, touching each one"
+    },
+    {
+     "see": "plays at feeding or dressing them",
+     "means": "the story is the fun part",
+     "next": "join in, then ask who still has none"
+    }
+   ],
+   "safety": "things too big to swallow"
+  },
+  {
+   "id": "one-word-one-move",
+   "can": "sync",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "n": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ],
+     "things": [
+      "blocks",
+      "socks",
+      "spoons"
+     ],
+     "into": [
+      "a bowl",
+      "a shoebox"
+     ]
+    }
+   },
+   "materials": "{n} {things} | {into}",
+   "setup": "{things} in a loose pile in front of child | {into} beside it",
+   "ask": "ask child to move them into {into} one at a time, saying one number for each | adult says nothing | then: how many went in? | answer: {n}",
+   "watch": [
+    {
+     "see": "one word with each move, all the way",
+     "means": "voice and hand may work together",
+     "next": "same things in a row, touching, not moving"
+    },
+    {
+     "see": "words run ahead of the hand",
+     "means": "saying is faster than moving | common",
+     "next": "make each thing land with a tap, say the word on the tap"
+    },
+    {
+     "see": "picks up two at once",
+     "means": "may be in a hurry | one word went to two things",
+     "next": "tip them out, hold out a flat hand for one"
+    },
+    {
+     "see": "leaves out a number word",
+     "means": "the list may be the shaky part, not the matching",
+     "next": "say that part of the list together, then count again"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use big blocks, socks or spoons"
+  },
+  {
+   "id": "cannot-be-moved",
+   "can": "fixed",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "the buttons on a shirt or coat",
+      "need": "a shirt or coat with at least four buttons, laid flat",
+      "trick": "start at the top button, go down"
+     },
+     {
+      "what": "the dots drawn all over a sheet of paper",
+      "need": "paper with nine big dots, not in rows; a crayon",
+      "trick": "put a crayon line through each dot when it is counted"
+     },
+     {
+      "what": "the drawers or cupboard doors in one room",
+      "need": "a room with four to ten low drawers or cupboard doors",
+      "trick": "start by the door, go round one way"
+     },
+     {
+      "what": "the pictures on one page of a book",
+      "need": "a book page with four to ten separate things on it",
+      "trick": "start at the top, go along like reading"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "adult counts {what} first, without saying how many | up to about ten",
+   "ask": "ask child to count {what} | if child is unsure what is done: what could help you remember? | one way: {trick}",
+   "watch": [
+    {
+     "see": "has a plan: starts at one place, goes in order",
+     "means": "may know that order helps in keeping track",
+     "next": "start from another place: will it come out the same?"
+    },
+    {
+     "see": "jumps about, misses or repeats",
+     "means": "no plan yet",
+     "next": "agree on a start; put a finger there"
+    },
+    {
+     "see": "comes to a different number the second time",
+     "means": "may not have kept track one of the times",
+     "next": "count together slowly, one touch or one point each"
+    },
+    {
+     "see": "right without touching",
+     "means": "may keep track by eye",
+     "next": "ask how child knew where to go next"
+    }
+   ],
+   "safety": "no climbing, mind fingers in doors | buttons sewn on firmly, not in the mouth | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "round-the-ring",
+   "can": "ring",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "n": [
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "things": [
+      "blocks",
+      "socks",
+      "spoons"
+     ]
+    }
+   },
+   "materials": "{n} {things} | a small toy",
+   "setup": "{things} in a ring, a hand apart | toy kept back",
+   "ask": "ask: how many are in this ring? | child counts by touching, not moving them | if child goes round and round: how could this toy help you know where you began? | answer: {n}",
+   "watch": [
+    {
+     "see": "stops at the one before the start, says {n}",
+     "means": "may keep the starting place in mind",
+     "next": "start from a different one: same number?"
+    },
+    {
+     "see": "says one more than {n}",
+     "means": "may have counted the first one again",
+     "next": "put the toy by the first one, count again"
+    },
+    {
+     "see": "goes round again and again",
+     "means": "may see no end to a ring",
+     "next": "open the ring into a line, count, close it again"
+    },
+    {
+     "see": "pulls one out to mark the start",
+     "means": "a clever way",
+     "next": "ask what the mark is for"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use big blocks, socks or spoons"
+  },
+  {
+   "id": "watch-the-toy-count",
+   "can": "judge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "does": "touches the third block twice",
+      "said": "one, two, three, four, five, six",
+      "truth": "one block got two numbers, so the count is one too high",
+      "odd": "says it was wrong because of the paw, or the voice, or it was too slow",
+      "oddm": "listening closely | not yet about one word for each",
+      "oddn": "do it again: watch only the paw"
+     },
+     {
+      "does": "jumps over the fourth block",
+      "said": "one, two, three, four",
+      "truth": "one block got no number, so the count is one too low",
+      "odd": "says it was wrong because of the paw, or the voice, or it was too slow",
+      "oddm": "listening closely | not yet about one word for each",
+      "oddn": "do it again: watch only the paw"
+     },
+     {
+      "does": "touches each block once, but says two numbers at the second one",
+      "said": "one, two, three, four, five, six",
+      "truth": "one touch got two numbers, so the count is one too high",
+      "odd": "says it was wrong because of the paw, or the voice, or it was too slow",
+      "oddm": "listening closely | not yet about one word for each",
+      "oddn": "do it again: watch only the paw"
+     },
+     {
+      "does": "touches each block once, starting from the far end",
+      "said": "one, two, three, four, five",
+      "truth": "a right count: any end will do",
+      "odd": "says it was wrong, because it started at the far end",
+      "oddm": "may expect a count to start at the usual end",
+      "oddn": "count from each end together and compare the two numbers"
+     }
+    ]
+   },
+   "materials": "5 big blocks | a soft toy or sock puppet",
+   "setup": "five blocks in a row | child is the checker",
+   "ask": "adult moves the toy's paw, slowly: {does} | toy says: {said} | ask: what did the toy do? would you change anything? | then child shows the toy | what happened: {truth}",
+   "watch": [
+    {
+     "see": "tells what the toy did, as it was",
+     "means": "may watch both the words and the touches",
+     "next": "ask what number the toy should end on"
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "{oddn}"
+    },
+    {
+     "see": "looks only at the last number",
+     "means": "may be checking the total | a fair test",
+     "next": "ask how that number came out"
+    },
+    {
+     "see": "says nothing, or wants to be the toy",
+     "means": "watching may be harder than doing",
+     "next": "child moves the paw, adult says the words"
+    }
+   ],
+   "safety": "blocks too big to swallow"
+  },
+  {
+   "id": "dots-in-a-ring",
+   "can": "ring-screen",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "howMany",
+   "params": {
+    "min": 5,
+    "max": 9,
+    "layouts": [
+     "ring"
+    ],
+    "answerAs": "spoken"
+   },
+   "items": 6
+  }
+ ],
+ "left_out": {
+  "making a set of a given number, large sets": "counting-objects-to-20",
+  "the word list": "counting-sequence-to-ten",
+  "the total and what it means": "counting-to-five and cardinality-principle",
+  "which touch went wrong, on screen": "the screen sees the answer, not yet each touch; an adult can see it"
+ }
+}

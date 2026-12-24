@@ -1,0 +1,331 @@
+{
+ "topic": "beginning-middle-end",
+ "understand": {
+  "parts": "many stories start with someone who wants something or has a problem | then something happens | then we find out how it turned out",
+  "joined": "the parts belong together: one thing leads to the next",
+  "many-ends": "an end can be happy, sad, funny or a surprise",
+  "not-pages": "the beginning is how things start, not just page one",
+  "not-all": "some stories, songs and picture books are built another way"
+ },
+ "can": {
+  "act": {
+   "claim": "produce",
+   "does": "acts out a short new story so that start, change and end come in order"
+  },
+  "because": {
+   "claim": "explain",
+   "does": "says what in the story made the end happen"
+  },
+  "fill": {
+   "claim": "explain",
+   "does": "makes up a missing part that joins the parts around it"
+  },
+  "find": {
+   "claim": "transfer",
+   "does": "tells how a known book starts, what changes and how it ends"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "makes a small story in three pictures"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "act-it-out",
+   "can": "act",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "a sock and a book",
+      "story": "Toy wanted to hide a sock. Toy put it under a book, but the sock stuck out. So Toy sat on top, and nobody saw it.",
+      "start": "Toy wants to hide the sock",
+      "middle": "it goes under the book and sticks out",
+      "end": "Toy sits on it"
+     },
+     {
+      "things": "a shoe and a hat",
+      "story": "Toy could not sleep because a shoe was snoring. Toy put a hat on the shoe. The snoring stopped, and Toy slept.",
+      "start": "the shoe snores and Toy is awake",
+      "middle": "the hat goes on the shoe",
+      "end": "it is quiet and Toy sleeps"
+     },
+     {
+      "things": "a bowl and a big spoon",
+      "story": "Toy wanted to cross the sea. Toy sat in a bowl, but the bowl did not move. Toy used a big spoon to row all the way across.",
+      "start": "Toy wants to cross the sea",
+      "middle": "Toy sits in the bowl and it stays still",
+      "end": "Toy rows across with the spoon"
+     }
+    ]
+   },
+   "materials": "a soft toy | {things}",
+   "setup": "child watches | adult acts out and tells the story once: {story} | put everything back in a heap",
+   "ask": "say: now you do the story | wait | only help: and then? | start: {start} | middle: {middle} | end: {end}",
+   "watch": [
+    {
+     "see": "acts out all three in order",
+     "means": "may be holding the whole story",
+     "next": "tell a new one with other things"
+    },
+    {
+     "see": "goes straight to the end",
+     "means": "the end or best bit is often what sticks",
+     "next": "ask: what was wrong at the start?"
+    },
+    {
+     "see": "leaves out the middle",
+     "means": "may not yet see what made the change",
+     "next": "ask: how did it get from the start to there?"
+    },
+    {
+     "see": "plays a new story with the things",
+     "means": "has gone on to own story",
+     "next": "watch it; then: show me mine once more"
+    },
+    {
+     "see": "acts it out but does not talk",
+     "means": "showing counts",
+     "next": "adult says the words while child moves things"
+    }
+   ],
+   "safety": "toys and things too big to fit in a mouth"
+  },
+  {
+   "id": "what-made-it-happen",
+   "can": "because",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "Ola painted her front door green. A frog thought it was a giant leaf and moved in. Now Ola knocks before she goes into her own house.",
+      "why": "Why does Ola knock?",
+      "answer": "the frog lives there now, because the green door looked like a leaf",
+      "also": "she does not want to scare the frog"
+     },
+     {
+      "story": "Ben had very squeaky shoes. He squeaked past a mouse hole, and ten mice came out to look. Now ten mice follow Ben to the store.",
+      "why": "Why do the mice follow Ben?",
+      "answer": "his shoes were squeaky and the mice came out to see",
+      "also": "they like the squeak, or think it is another mouse"
+     },
+     {
+      "story": "Gus left his bread on the garden wall. The birds ate every crumb. The next morning there were three shiny buttons on the wall, and the birds were looking at Gus.",
+      "why": "Why did the birds leave buttons for Gus?",
+      "answer": "he had left bread and they ate it, so they gave him something back",
+      "also": "to say thank you, or to pay for more bread"
+     },
+     {
+      "story": "Ivy put her boots out in the snow. A small owl went to sleep in one of them. So Ivy walked to school in one boot and one slipper.",
+      "why": "Why did Ivy wear a slipper?",
+      "answer": "an owl was asleep in her other boot",
+      "also": "she did not want to wake the owl"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "tell the story once: {story}",
+   "ask": "ask: {why} | wait | then: how do you know? | answer: {answer} | also right: {also} | any reason that fits the story is right",
+   "watch": [
+    {
+     "see": "gives the reason from the story, or another that fits it",
+     "means": "may be joining the parts together",
+     "next": "ask: what if that had not happened?"
+    },
+    {
+     "see": "gives a reason from everyday life",
+     "means": "a sensible idea that is not from this story",
+     "next": "say: that could be; what happened in this story?"
+    },
+    {
+     "see": "tells the whole story again, no reason",
+     "means": "has the order; the reason may come next",
+     "next": "tell it again and stop just before the end: so what might happen?"
+    },
+    {
+     "see": "says \"because\"",
+     "means": "may not have words for it yet",
+     "next": "act it out with toys, ask child to show"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "missing-part",
+   "can": "fill",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "part": "middle",
+      "told": "First, a kite was stuck at the top of a tall tree. Last, the kite was on the kitchen table, with a feather on it.",
+      "idea": "a big bird pulled it free and flew it home"
+     },
+     {
+      "part": "middle",
+      "told": "First, Duck was too small to see over the wall. Last, Duck was up on top of the wall, waving.",
+      "idea": "a friend let Duck climb on her back"
+     },
+     {
+      "part": "end",
+      "told": "First, a baker made a bun as big as a car. Then it got stuck in the shop door, and nobody could get in or out.",
+      "idea": "everyone ate the bun until there was room"
+     },
+     {
+      "part": "end",
+      "told": "First, a snowman wanted to see summer. Then the sun came out, and his nose began to drip.",
+      "idea": "he moved to the top of a snowy mountain and looked down at summer"
+     },
+     {
+      "part": "beginning",
+      "told": "Then the elephant tiptoed out of the library with a book on her head. In the end she brought it back and said sorry.",
+      "idea": "she wanted a book, but nobody was there to ask"
+     },
+     {
+      "part": "beginning",
+      "told": "Then everyone in the street put on boats instead of shoes. In the end the water went away, and they walked home.",
+      "idea": "it rained so hard that the street became a river"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: this story has a hole in it | the hole is the {part} | tell what there is: {told}",
+   "ask": "ask: what could have happened in the {part}? | then tell the whole story together, with the new part in it | many right answers; it only has to fit | one idea: {idea}",
+   "watch": [
+    {
+     "see": "makes up a part that fits the rest",
+     "means": "may be seeing how the parts join",
+     "next": "leave out another part next time"
+    },
+    {
+     "see": "makes up something that does not join up",
+     "means": "ideas are coming; joining may be next",
+     "next": "say: and how does that get us to the next bit?"
+    },
+    {
+     "see": "repeats what you said",
+     "means": "may not have noticed the hole",
+     "next": "use toys; leave an empty space for the hole"
+    },
+    {
+     "see": "tells one from a book they know",
+     "means": "using a story already in mind",
+     "next": "ask: could that work here?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "walk-the-story",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "spots": [
+      "three cushions in a row",
+      "three places along a wall",
+      "three trees or posts in a park",
+      "three fingers held up"
+     ]
+    }
+   },
+   "materials": "a book child knows well, closed | {spots}",
+   "setup": "lay out or choose {spots} | start by the first one",
+   "ask": "at the first: how did it start? | at the second: what changed? | at the last: how did it turn out? | then open the book and look | right = as it goes in the book, in own words",
+   "watch": [
+    {
+     "see": "tells all three from memory",
+     "means": "may be seeing the shape of a whole book",
+     "next": "try a longer book"
+    },
+    {
+     "see": "tells lots at the first and nothing at the last",
+     "means": "the start may be clearest | may be tired",
+     "next": "begin at the last one: how did it end?"
+    },
+    {
+     "see": "names things in the pictures",
+     "means": "may be telling pictures, not what happened",
+     "next": "ask: what did they want? then what happened?"
+    },
+    {
+     "see": "book does not fit three parts",
+     "means": "some books are lists, songs or days",
+     "next": "say so; choose a book where something goes wrong"
+    }
+   ],
+   "safety": "outdoors: stay close, away from the road and water"
+  },
+  {
+   "id": "three-picture-strip",
+   "can": "own",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "trouble": [
+      "something is lost",
+      "something is much too big",
+      "someone cannot sleep",
+      "a noise will not stop"
+     ]
+    }
+   },
+   "materials": "paper folded into three | crayons",
+   "setup": "child chooses who it is about | the trouble, if child wants one: {trouble}",
+   "ask": "child draws one bit in each part: how it starts, what happens, how it turns out | adult writes the words child says | child tells it to someone",
+   "watch": [
+    {
+     "see": "three pictures that go together",
+     "means": "making a story with a shape",
+     "next": "ask who would like to hear it"
+    },
+    {
+     "see": "one big picture over all three parts",
+     "means": "the drawing is the story",
+     "next": "ask child to tell it; write it down"
+    },
+    {
+     "see": "three separate things",
+     "means": "each picture may have its own story",
+     "next": "ask: could these meet?"
+    },
+    {
+     "see": "scribbles and talks",
+     "means": "the talk may hold the story",
+     "next": "write down the words"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  }
+ ],
+ "left_out": {
+  "any screen task": "putting pictures in order can be done from picture clues without the story, and is unreliable with threes",
+  "saying the words beginning, middle and end": "a child can say the words without the story, or know the story without the words",
+  "retelling to someone who missed it": "retelling-a-story covers it",
+  "order of the day, before and after": "time-sequencing-daily-events covers it"
+ }
+}

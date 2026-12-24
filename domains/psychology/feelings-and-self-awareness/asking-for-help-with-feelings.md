@@ -27,24 +27,41 @@ status: draft
 # Asking for Help with Feelings
 
 ## Core Idea
-When your feelings are too big to handle on your own, it is important to ask a trusted adult for help. Saying 'I need help — I feel really sad' or 'I am too angry to calm down by myself' is brave and smart. Adults can help you figure out what to do when feelings feel overwhelming.
+You can ask a grown-up for help with any feeling, big or small. Words are one way, such as 'I am sad, please sit with me.' Crying, coming close or an agreed sign are asking too. A grown-up can listen, hold you, stay near or help with what went wrong. The feeling may not go away at once, and you need not be alone with it.
 
 ## How It's Best Learned
-Role-play asking for help with feelings using simple scripts like 'I need help. I feel ___.' Practice with different scenarios — feeling scared at bedtime, angry at a friend, sad about missing someone. Emphasize that asking for help is always the right choice when feelings are too big.
+Your part comes first. Notice, go to your child and get down low. Your child never has to ask well to get help.
+
+In a calm moment, play with two toys. Pip is scared in bed. How can Pip get the grown-up to come? The grown-up toy comes at once and stays. Short words are enough, such as "I am sad. Please sit with me," or only "Come." Agree on a sign for when words will not come, such as two squeezes of your hand, and answer it. Play that help comes in kinds: a hug, company, listening, room or fixing. Pip may say, "Not that one."
+
+In a real moment, say, "I am glad you came." Offer one thing and wait. If your child says nothing, stay near and ask no questions. If your child is upset very often or for very long, talk to your child's doctor.
+
+If your child says something that worries you, stay calm, listen and do not press for details. Say, "Thank you for telling me." The practice card says what to do next. For advice, call Childhelp at 1-800-422-4453, day or night; it takes no reports.
+
+If your child says they want to die or hurt themselves, always take it seriously, also when it seems a joke. **If your child has hurt themselves or is in danger now, call 911 or go to the emergency room at once.** If your child may have swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if your child is hard to wake, has a seizure or struggles to breathe. Then take these steps today:
+
+1. Stay calm and stay with your child. Do not leave your child alone.
+2. Say, "I am glad you told me. I will help you." Ask once, calmly, "What do you mean? What made you feel like that?" Do not say, "You do not mean that."
+3. Put all medicines, cleaning products, sharp things, cords, ropes and belts out of reach. Keep your child with you while you do it, or ask another grown-up to do it.
+4. Keep guns out of the home if possible. If not, keep them unloaded and locked, with the bullets locked apart.
+5. In the US, call or text 988, day or night, for advice as a parent or carer. Call your child's doctor today too.
 
 ## Common Misconceptions
-- Thinking you should always be able to handle your feelings alone; even adults need help with feelings sometimes.
-- Believing that asking for help will get you in trouble; trusted adults want to help you with your feelings.
-- Assuming you need to wait until the feeling is really, really big before asking for help; you can ask for help anytime.
+- Your child cries or clings and says nothing. That is asking, so go to your child.
+- Your child gets loud or hits. They may need help too. Stop the hitting and stay.
+- Your child says it is nothing. That may be so. Say, "You can come any time, also with a small thing."
+- Your child fears you will be cross. Say, "You may always tell me what you feel." If something got broken, see to that afterward.
+- Your child pushes your hug away. They may want another kind of help, or room. Ask, or stay near.
+- You find yourself saying "Use your words." That is hard to do when upset. Help first and leave the words for later.
 
 ## Questions
 
 ```yaml
 - question: "When should you ask a trusted adult for help with feelings?"
   type: multiple-choice
-  options: ["Never, you should always handle it alone", "Only when the feeling is really, really big", "Anytime the feeling feels too big or you need help", "Only when you have done something wrong"]
+  options: ["Never, you should always handle it alone", "Only when the feeling is really, really, really big", "Anytime the feeling feels too big or you need help", "Only when you have done something wrong"]
   answer: 2
-  explanation: "You can ask for help anytime! You do not have to wait until the feeling is huge. Trusted adults want to help you whenever you need it."
+  explanation: "You can ask at any time. You do not have to wait until the feeling is huge. If one grown-up cannot help, tell again or tell another one."
 
 - question: "You should always be able to handle your feelings all by yourself."
   type: true-false
@@ -53,29 +70,29 @@ Role-play asking for help with feelings using simple scripts like 'I need help. 
 
 - question: "What could you say if you need help with your feelings?"
   type: multiple-choice
-  options: ["I need help — I feel really sad", "I am too angry to calm down by myself", "I feel scared and I need a hug", "All of these are good ways to ask for help"]
+  options: ["I need help — I feel really sad", "I am too angry and I cannot calm down by myself", "I feel scared and I need a hug", "All of these are good ways to ask for help"]
   answer: 3
-  explanation: "All of these show you asking for help in honest ways. Using your words to tell trusted adults you need help is always the right choice."
+  explanation: "All of these tell someone what you need. You can also cry, come close or take a hand. That is asking too."
 
-- question: "Asking for help with your feelings will get you in trouble."
+- question: "It is naughty to ask for help with a feeling."
   type: true-false
   answer: false
-  explanation: "This is not true. Trusted adults WANT to help you with your feelings. Asking for help is never wrong. They want to take care of you."
+  explanation: "A feeling is not naughty, and asking is not either. If one grown-up is busy or does not help, tell again or tell another one."
 
-- question: "What is a feeling you sometimes need help with, and who could you ask?"
+- question: "When you have a big feeling, what would you like someone to do?"
   type: short-answer
-  answer: "I feel scared and I can ask my mom, or I feel angry and I can ask my teacher"
-  explanation: "Good answers show a real feeling and name a trusted adult. Everyone needs help sometimes, and it shows wisdom to ask."
+  answer: "Sit with me. Or: a hug. Or: leave me alone for a bit."
+  explanation: "Any answer is right, also I do not know. Do it that way next time if you can."
 ```
 
 ## Explainer
 
-When your feelings get too big to handle on your own, it is important to ask a trusted adult for help. This is not something to be shy or embarrassed about. **Asking for help is brave and smart.** It shows you understand yourself and that you know where to find care when you need it.
+You can ask a grown-up for help with a feeling. It can be a big one or a small one. You need not know what it is called. **You can just come.**
 
-Here is an important truth: **you do not have to handle all your feelings alone.** Even grown-ups need help with big feelings sometimes. Your mom probably talks to someone when she is sad. Your dad probably asks for help when he is frustrated. People who are strong and wise ask for help. **Asking for help does not mean you are weak — it means you are smart.**
+**You do not have to manage every feeling alone.** Grown-ups ask for help too. They call a friend, or ask for a hug. **Asking does not mean you are weak.**
 
-Another wonderful thing: **asking for help will NOT get you in trouble.** Trusted adults want to help you with your feelings. They want to know when you are struggling. When you tell them "I feel really sad" or "I am too angry to calm down by myself," they do not get angry at you. They get closer to you. They want to understand you and help you feel better.
+Having a feeling is not naughty, and **asking for help is not naughty.** A good helper listens. Sometimes a grown-up is busy, tired or gets it wrong. Then tell again, or tell another grown-up, until someone helps.
 
-One more important thing: **you do not have to wait until the feeling is really, really big before asking for help.** You can ask anytime! If you feel a little bit scared, you can ask. If you feel frustrated, you can ask. You can ask early, and that is perfect. **Early help is the best help.** The sooner you ask, the sooner you feel better.
+**You do not have to wait until a feeling is very big.** A little bit scared is enough. A bit grumpy is enough. The feeling may stay for a while, and someone can stay with you.
 
-Practice saying "I need help" or "I feel ___ and I need help." The more you practice asking for help, the easier it becomes. And the more you ask, the more you realize that trusted adults are always there for you. You are never alone with your big feelings.
+You can try it with your toys: "Come, please," or "I am sad, sit with me." You can choose a sign with a grown-up for days when words are hard. You can say which help you want: a hug, someone to listen, or a bit of room. If it is not the right help, you can say that too.

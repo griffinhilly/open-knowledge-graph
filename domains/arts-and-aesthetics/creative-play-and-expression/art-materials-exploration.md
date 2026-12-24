@@ -30,25 +30,38 @@ status: draft
 There are so many things you can use to make art! Crayons, markers, paint, chalk, and more. Each one feels different in your hand and makes different kinds of marks. Trying lots of materials helps you discover what you like best.
 
 ## How It's Best Learned
-Set up stations with different materials (crayons, markers, watercolors, chalk, oil pastels). Let children freely explore each one. Talk about how each material feels and what kinds of marks it makes. Rotate materials regularly so children keep discovering new things.
+1. Tape down one surface, such as a paper bag, cardboard or old newspaper. Offer one tool: a crayon, chalk, washable marker or pencil.
+2. Say, 'I wonder how many different marks this can make.' Wait and watch.
+3. Say what you see: this line is thick, this one is faint. Skip praise and 'What is it?'
+4. Change one thing and ask for a guess first. Brush watery paint over wax crayon (it slides off the wax), brush water over washable marker (the line spreads), or rub chalk with a finger (it smudges).
+5. Later, make a mark while your child looks away. They test two tools to find which made it.
+6. Later still, try a sponge, jar lid or leaf with paint or water.
+
+If your child is stuck, make one kind of mark alongside, such as tiny taps, then wait. Do not show a finished picture to copy. If they repeat one mark, leave it and change the surface another day. If they dislike messy hands, offer a tool with a handle. They decide when it is finished.
+
+Use washable, child-safe materials. Small pieces of chalk or crayon and marker caps are a choking risk for young children. The risk is highest under 3 and does not stop at the third birthday, above all for a child who still puts things in the mouth. Keep caps and small bits away and stay close.
 
 ## Common Misconceptions
-- Expensive art supplies make better art; children make wonderful art with basic crayons and paper.
-- Each material has only one correct use; experimenting with unexpected uses is creative.
-- Children should master one material before trying another; exploration of many materials builds understanding.
+These are likely behaviors, not findings from a study.
+
+- Your child uses a tool only one way, or asks for the right way. Try it on its side, or very lightly, and say there are many ways.
+- Your child expects every tool to act alike, such as crayon smudging like chalk. Make both marks side by side, rub both and compare.
+- Your child thinks only shop-bought art supplies make marks. Try a wet finger on dry pavement or a stick in sand.
+- You may wonder about costly supplies. They are not needed; crayon and scrap paper are enough.
+- You may want one material mastered first. There is no need before your child meets another.
 
 ## Questions
 
 ```yaml
-- question: "Which of these is an art material?"
+- question: "Which of these is made for drawing and coloring?"
   type: multiple-choice
   options: ["A crayon", "A pillow", "A shoe", "A spoon"]
   answer: 0
-  explanation: "A crayon is an art material. You use it to draw and color on paper!"
+  explanation: "A crayon is made for drawing and coloring. Other things can make marks too, for example a spoon dipped in paint."
 
 - question: "Why is it good to try different art materials?"
   type: multiple-choice
-  options: ["Because you have to use all of them", "Because each one makes different kinds of marks and feels different", "Because the teacher said so", "Because you need to finish them all"]
+  options: ["Because you have to use all of them", "Because each one makes its own kind of mark", "Because the teacher said so", "Because you need to finish all of them up"]
   answer: 1
   explanation: "Each material is different! Crayons feel waxy, markers are smooth, paint is wet, and chalk is powdery. Trying them all helps you find what you enjoy."
 

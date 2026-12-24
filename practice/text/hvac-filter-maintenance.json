@@ -1,0 +1,129 @@
+{
+ "title": "Heating and cooling filters",
+ "intro": "Your child is learning what an air filter does and when it needs changing. The practice uses a coffee filter and a drawn filter. A grown-up switches the system off, looks at the real filter and changes it.",
+ "errors": {
+  "looks-clean": {
+   "means": "Your child may think dust always shows.",
+   "next": "Say, \"When three months are over, it goes, clean or not.\""
+  },
+  "changes-too-early": {
+   "means": "Your child may think newer is always better.",
+   "next": "Read the rule again: dark gray, or three months."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Look at a picture together and ask what it does."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be mixing up two names.",
+   "next": "Look at both things side by side."
+  },
+  "more-is-better": {
+   "means": "Your child may think more always works better.",
+   "next": "Ask, \"What does the extra do to the thing itself?\""
+  },
+  "skips-a-step": {
+   "means": "Your child may be in a hurry to see the result.",
+   "next": "Ask, \"What should be checked before the next step?\""
+  },
+  "stays-in-danger": {
+   "means": "Your child may not see yet who could get hurt.",
+   "next": "Ask, \"Who could get hurt here, and what moves them away from the danger?\""
+  },
+  "trusts-the-clock-only": {
+   "means": "Your child may think every filter fills at the same speed.",
+   "next": "Say, \"Three months is the latest day. Full means now.\" Ask, \"What fills a filter sooner?\""
+  },
+  "goes-by-the-look": {
+   "means": "Your child may think you can see heat, germs or danger.",
+   "next": "Ask, \"What can we not see here? How could we find out safely?\""
+  }
+ },
+ "tasks": {
+  "change-it-now": {
+   "title": "Change it now?",
+   "about": "This checks whether your child can use the rule for changing a filter."
+  },
+  "filter-sense": {
+   "title": "Filter sense",
+   "about": "This checks whether your child knows what a filter does and what goes wrong."
+  },
+  "pour-through-it": {
+   "title": "Pour through it",
+   "materials": "A funnel, a plastic jar, cold water, a measuring cup, a clock, a spoon of coffee grounds for each try, paper coffee filters and a piece of net.",
+   "setup": "Water stands for air, and coffee grounds stand for dust. Set the funnel in the jar. The two filters today: {one}, and {two}.",
+   "say": "\"Bet: which one lets the water through faster?\" Your child stirs a spoon of coffee grounds into half a cup of cold water, pours it into the first filter and counts the seconds. Then your child does the same with the second. Likely: {out}. Ask, \"Which one catches more? Which one lets more through? What does the fan of the heating have to do when the filter is full?\" (Work harder.) \"So why not simply take the thickest filter?\"",
+   "watch": [
+    {
+     "see": "Says that more catching means less flow.",
+     "means": "Your child may see both sides of a filter.",
+     "next": "Ask, \"How do people choose, then?\" (They ask what the system can take.)"
+    },
+    {
+     "see": "Presses the water through with a spoon.",
+     "means": "The fan has to do the same.",
+     "next": "Say, \"You just did what the machine does. It wears out sooner.\""
+    },
+    {
+     "see": "Sees no difference.",
+     "means": "There may be too little water or too few grounds.",
+     "next": "Take a full cup and count again."
+    }
+   ],
+   "safety": "Wipe the floor. Put the grounds in the trash."
+  },
+  "filter-detective": {
+   "title": "Filter detective",
+   "materials": "Paper, a pencil and a calendar.",
+   "setup": "Sit at the table and draw a filter as a frame with folds in it. Shade it with the pencil: {shade}. Write the size on the edge: {size}. Draw an arrow and the words \"air flow\". Then read the note aloud: {date}.",
+   "say": "\"You are the filter detective. What does the grown-up do with this one?\" Answer: {order}. \"What do you write on the shopping list?\" (The size, exactly as it stands on the edge.) \"Which way does the arrow go?\" (With the air, toward the fan and the furnace.) Then ask for your own home: which kind of filter is there, if any, and when was it changed? Tell your child, who writes a reminder on the calendar for next month.",
+   "watch": [
+    {
+     "see": "Checks both date and shade.",
+     "means": "Your child may use the whole rule.",
+     "next": "Your child is now the family's filter reminder."
+    },
+    {
+     "see": "Goes by the shade alone.",
+     "means": "It is easier to see.",
+     "next": "Ask, \"When was it put in?\""
+    },
+    {
+     "see": "Says to shake or wash it.",
+     "means": "That seems to save money.",
+     "next": "Say, \"A paper filter does not get clean that way. Only the kinds marked washable do.\""
+    },
+    {
+     "see": "Wants to see the real one.",
+     "means": "Your child is curious.",
+     "next": "Say, \"I look at it when the system is off, and I tell you what I see.\""
+    }
+   ],
+   "safety": "Paper only. Nobody opens the system for this card."
+  }
+ },
+ "lines": {
+  "filter": "The rule: change it when it is dark gray, and after three months at the latest. What does the grown-up do? Tap one. Then tap the check mark.",
+  "filter.now": "Three months are over.",
+  "filter.wait": "Three months are not over, and dust has not filled it.",
+  "filter.dark": "Dark gray means full of dust. Full is full, whatever the date.",
+  "air.job": "What does it do? Tap one. Then tap the check mark.",
+  "air.job.why": "The air passes through it, and the dust stays in it.",
+  "air.full": "What do you notice in the rooms? Tap one. Then tap the check mark.",
+  "air.full.why": "Little air gets through, so little heat reaches the rooms.",
+  "air.arrow": "Where must it point? Tap one. Then tap the check mark.",
+  "air.arrow.why": "The arrow shows the way the air flows: from the room into the machine.",
+  "air.size": "Will that do? Tap one. Then tap the check mark.",
+  "air.size.why": "Air takes the easy way through the gap and carries the dust along.",
+  "air.dense": "What should they find out first? Tap one. Then tap the check mark.",
+  "air.dense.why": "A dense filter holds back more air. Health experts like 13 or the highest the system can handle. The manual or a technician tells.",
+  "air.none": "What does the grown-up do? Tap one. Then tap the check mark.",
+  "air.none.why": "With no filter the dust goes into the machine. A towel blocks the air.",
+  "air.off": "What comes first? Tap one. Then tap the check mark.",
+  "air.off.why": "A running fan sucks in dust and loose things.",
+  "air.dog": "Where must it be changed earlier? Tap one. Then tap the check mark.",
+  "air.dog.why": "Hair and dust fill it sooner. The monthly look shows it.",
+  "air.ice": "What does the grown-up do? Tap one. Then tap the check mark.",
+  "air.ice.why": "Too little air can make it freeze. A dirty filter is one cause. A technician finds others."
+ }
+}

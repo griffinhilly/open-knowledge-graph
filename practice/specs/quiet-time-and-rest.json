@@ -1,0 +1,326 @@
+{
+ "topic": "quiet-time-and-rest",
+ "understand": {
+  "what": "quiet time = a while with little noise and little to do: looking at books, drawing, lying down, doing nothing",
+  "awake": "nobody has to sleep; falling asleep is fine if the hour suits",
+  "not_punish": "a break everyone in the home can have, never a punishment or a place to be sent to",
+  "start": "start with a few minutes, with an end child can see or hear | some families build up to half an hour or an hour; no length is right for all",
+  "differ": "some children like it, some find it hard, and it changes from day to day",
+  "how_sure": "sleep helps the body and brain, naps too | for quiet rest without sleep there is far less study, so no big claims"
+ },
+ "can": {
+  "place": {
+   "claim": "produce",
+   "does": "makes a quiet spot"
+  },
+  "do": {
+   "claim": "produce",
+   "does": "spends a short quiet time with one thing, own choice"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "tells a toy what quiet time is and is not"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "finds a place for a rest in a toy's busy day"
+  },
+  "see": {
+   "claim": "recognize",
+   "does": "sees an adult rest"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "make-a-quiet-spot",
+   "can": "place",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "spot": [
+      "a corner of a room",
+      "a spot beside the couch",
+      "a rug with nothing beside it that could tip"
+     ],
+     "add": [
+      "a blanket or a cushion to lie on",
+      "two books",
+      "one soft toy"
+     ]
+    }
+   },
+   "materials": "things you have, such as {add}",
+   "setup": "{spot}, low down, with floor space",
+   "ask": "say: let us make a place for being quiet | ask: what does it need? | child chooses and arranges | one idea: {add} | child gives it a name | both try it out for as long as one song | anyone at home may use it",
+   "watch": [
+    {
+     "see": "arranges it and lies down",
+     "means": "has made a place of own",
+     "next": "ask: when shall we use it?"
+    },
+    {
+     "see": "carries in all the toys",
+     "means": "loves full places",
+     "next": "fine; at quiet time take out one or two together"
+    },
+    {
+     "see": "builds, and does not want to stay in it",
+     "means": "building was the fun",
+     "next": "leave it standing; use it yourself"
+    },
+    {
+     "see": "wants it somewhere else",
+     "means": "knows what feels right",
+     "next": "move it, if the spot is safe"
+    }
+   ],
+   "safety": "away from windows, blind cords, heaters and shelves or furniture that could tip | nothing over a face, no plastic bags | not a sleeping place for a baby"
+  },
+  {
+   "id": "until-the-song-is-over",
+   "can": "do",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "look at books",
+      "draw",
+      "cuddle a soft toy",
+      "do nothing at all"
+     ],
+     "end": [
+      "when two quiet songs are over",
+      "when the timer rings",
+      "when I have folded this pile of laundry"
+     ]
+    }
+   },
+   "materials": "what child chose | for the end: a phone for songs, a timer or some laundry",
+   "setup": "same time of day if you can, such as after lunch | you are quiet too, close by | screens away",
+   "ask": "say: now it is quiet time; you do not have to sleep | child chooses one thing; one idea: {thing} | say: it ends {end}; I will tell you | keep to that end | ask nothing, or: longer, or is that enough?",
+   "watch": [
+    {
+     "see": "stays with it for a while",
+     "means": "found something quiet to do",
+     "next": "same again tomorrow; make it a little longer only if child likes it"
+    },
+    {
+     "see": "comes to you after a minute, or asks: is it over?",
+     "means": "the end is hard to picture",
+     "next": "show what is left; next time make it shorter"
+    },
+    {
+     "see": "talks or sings to self",
+     "means": "that is fine, quiet need not be silent",
+     "next": "let it be"
+    },
+    {
+     "see": "runs about",
+     "means": "the body needs to move first",
+     "next": "stop for today; next time go outside or jump first"
+    },
+    {
+     "see": "falls asleep",
+     "means": "was tired",
+     "next": "let child sleep if the hour suits"
+    },
+    {
+     "see": "is worn out most days, or snores loudly on most nights",
+     "means": "can have a cause a doctor can treat",
+     "next": "talk to child's doctor"
+    }
+   ],
+   "safety": "you stay within hearing | timer: no button battery if you can, battery cover shut tight; button battery swallowed, or in an ear or nose: emergency room at once, do not wait for signs, National Battery Ingestion Hotline 1-800-498-8666 | crayon bits and marker caps: choking risk under 3 or if child mouths things | keep the promise about the end"
+  },
+  {
+   "id": "did-i-do-something-bad",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thought": "I must have been naughty",
+      "answer": "no; quiet time is not for being naughty, everyone can have it",
+      "agree": "ask yourself if quiet time has followed a scolding; keep the two apart"
+     },
+     {
+      "thought": "now I have to fall asleep, and I cannot",
+      "answer": "no need; Pip can look at a book or just lie there",
+      "agree": "say: you do not have to sleep either; and never ask for sleep at quiet time"
+     },
+     {
+      "thought": "I will miss all the fun",
+      "answer": "the others are quiet too, and there is time to play after",
+      "agree": "say: it can feel like that; show when it ends and what comes after"
+     },
+     {
+      "thought": "only babies rest",
+      "answer": "grown-ups rest too",
+      "agree": "let child see you rest too"
+     },
+     {
+      "thought": "I have to be busy all the time",
+      "answer": "no; nobody has to be, and doing nothing for a bit is fine",
+      "agree": "say: we can try doing nothing together, for one song"
+     }
+    ]
+   },
+   "materials": "a toy as Pip | a cushion",
+   "setup": "say: it is quiet time; Pip sits on the cushion with a long face | Pip thinks: {thought}",
+   "ask": "ask: what would you tell Pip? | child tells Pip | one answer: {answer} | then: what could Pip do on the cushion?",
+   "watch": [
+    {
+     "see": "answers Pip's thought in any way, or gives an idea of what to do",
+     "means": "sees quiet time as something Pip can do",
+     "next": "Pip tries it"
+    },
+    {
+     "see": "says Pip is right",
+     "means": "may feel that way about it",
+     "next": "{agree}"
+    },
+    {
+     "see": "sends Pip off to play",
+     "means": "may not want quiet time today",
+     "next": "say: Pip can, when it is over; how long shall Pip's be?"
+    },
+    {
+     "see": "puts Pip to sleep",
+     "means": "rest and sleep go together for many",
+     "next": "say: Pip may sleep; and if it is not sleepy?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-gap-in-the-day",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "swimming",
+      "two": "a long bus ride",
+      "three": "a birthday party with loud music"
+     },
+     {
+      "one": "a morning with many children",
+      "two": "shopping in a full store",
+      "three": "visitors for supper"
+     },
+     {
+      "one": "helping to carry boxes",
+      "two": "a football game in the park",
+      "three": "dancing in the kitchen"
+     }
+    ]
+   },
+   "materials": "a toy as Pip | three blocks or cups in a row | a small cloth",
+   "setup": "the row is Pip's day | touch each: first {one}, then {two}, then {three}",
+   "ask": "say: Pip can have one quiet rest; the cloth is the rest | ask: where shall we put it? why there? | child puts it between two blocks, or at an end | walk Pip through the day | then: what will Pip do in the rest? | any place with a reason is right",
+   "watch": [
+    {
+     "see": "puts it somewhere and gives a reason",
+     "means": "thinks about when a rest is wanted",
+     "next": "ask: and where would you want it?"
+    },
+    {
+     "see": "puts it at the end",
+     "means": "that is bedtime for many",
+     "next": "fine; ask: would Pip like one before that?"
+    },
+    {
+     "see": "puts none",
+     "means": "a full day can be fun",
+     "next": "walk Pip through; Pip gets slower and slower; ask again"
+    },
+    {
+     "see": "wants one after each",
+     "means": "a very restful day",
+     "next": "tear a paper into more rests; let Pip try"
+    }
+   ],
+   "safety": "cloth not over a face"
+  },
+  {
+   "id": "now-i-rest",
+   "can": "see",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "way": [
+      "sit down and put my feet up",
+      "lie on the rug",
+      "sit and do nothing at all"
+     ],
+     "long": [
+      "one song long",
+      "until I have breathed ten times",
+      "five minutes long"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "you are a bit tired, and child is safe and has something to do",
+   "ask": "say: I want a rest now; I will {way}, {long} | do it, with no phone | then: that is my rest done | child may join or not | no lesson about it",
+   "watch": [
+    {
+     "see": "lies down beside you",
+     "means": "likes the company",
+     "next": "be quiet together"
+    },
+    {
+     "see": "climbs on you or talks",
+     "means": "you are free at last",
+     "next": "say: you can lie here with me; talking comes after"
+    },
+    {
+     "see": "asks: are you ill?",
+     "means": "resting can look like that",
+     "next": "say: no, only resting; people do that when they are well too"
+    },
+    {
+     "see": "plays on",
+     "means": "lets you rest",
+     "next": "say after: thank you, that was good"
+    }
+   ],
+   "safety": "only while child is in sight or hearing and safe; do not fall asleep while you are the only one looking after a young child"
+  }
+ ],
+ "left_out": {
+  "lying down for one song, signs of being tired, what the body does in sleep": "sleep-and-rest has them",
+  "hours of sleep": "sleep-and-rest has them",
+  "a chart or reward for being quiet": "turns rest into a test",
+  "quiet time as a consequence": "makes rest feel like a punishment",
+  "any screen task": "screens are what quiet time takes a break from"
+ }
+}

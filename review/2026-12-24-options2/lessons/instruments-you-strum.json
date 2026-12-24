@@ -1,0 +1,11 @@
+{
+ "id": "instruments-you-strum",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"To blow into something\", \"To move your fingers across strings quickly and lightly\", \"To hit something hard\", \"To shake something back and forth\"]",
+   "new": "  options: [\"To blow into something\", \"To brush across the strings\", \"To hit something hard\", \"To shake something back and forth\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

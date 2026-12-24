@@ -29,12 +29,20 @@ status: validated
 Earth's surface is not flat -- it has many different shapes called landforms. Mountains are tall, high areas of land with steep sides and peaks. Valleys are low areas between mountains or hills, often with rivers running through them. Plains are large, flat areas of land that stretch out over wide distances. These landforms were shaped by forces inside and on top of the Earth over millions of years.
 
 ## How It's Best Learned
-Use a sandbox, clay, or play dough to build model mountains, valleys, and plains. Show photographs of real landforms from around the world. Look at topographic maps or satellite images. Take a nature walk and identify any landforms visible in the local area. Compare how different landforms affect how people live -- farming on plains, skiing in mountains, building towns in valleys.
+1. Lay a blanket over two cushions, leaving a dip between them and a flat part. Touch and name the mountain, valley and plain. Your child walks a toy up the mountain, down into the valley and out on the plain.
+2. Let your child build each one with damp sand, play dough or a towel. Ask what makes it a mountain.
+3. Hold a ball at the top and ask where it will stop. Then ask where rain water would go: down into the low part.
+4. Later, look at real land from a window, on a walk or in photos. Trace its edge in the air with a finger. Find the highest and the flattest parts.
+
+If your child mixes up valley and plain, feel them together. A valley has higher land on its sides and a plain does not. If the word is new, say 'valley' while running a hand down into the dip. If there are no mountains nearby, ask what shape the land here has. There is no agreed line between a hill and a mountain, so accept either for a slope.
+
+Use a ball too big to fit in a mouth. Keep sand out of eyes.
 
 ## Common Misconceptions
-- Mountains are permanent and never change. Mountains are slowly being pushed up by forces inside the Earth and worn down by wind and rain. They are constantly changing, just very slowly.
-- The ground has always looked the way it does now. Earth's surface has changed dramatically over millions of years.
-- Plains are boring or empty. Plains support much of the world's agriculture and are home to unique ecosystems like grasslands and prairies.
+- Your child mixes up valley and plain because both are lower than a mountain. Feel the higher sides of the valley together. This is a likely mix-up, not a study finding.
+- Your child calls any slope a mountain. That is fair. Say hill for a small one and mountain for a very big one. This is also a likely mix-up.
+- Your child says people built the mountains, or that mountains are alive. Older interview studies of preschoolers report such ideas. Say no one built the mountains. Most rose very slowly, over a time too long to see. Some are volcanoes, which can grow much faster.
+- Your child thinks land never changes. Pour water on a sand mountain and watch some sand wash down. Real mountains wear down too, far more slowly.
 
 ## Questions
 
@@ -43,7 +51,7 @@ Use a sandbox, clay, or play dough to build model mountains, valleys, and plains
   type: multiple-choice
   options:
     - "Mountains are made of rock and plains are made of soil"
-    - "Mountains are tall with steep sides and peaks, while plains are large, flat areas of land"
+    - "Mountains are tall and steep, and plains are wide and flat"
     - "Plains are always near the ocean and mountains are always far from it"
     - "There is no real difference -- they are the same thing"
   answer: 1
@@ -52,7 +60,7 @@ Use a sandbox, clay, or play dough to build model mountains, valleys, and plains
 - question: "Mountains stay the same size and shape forever."
   type: true-false
   answer: false
-  explanation: "Mountains are constantly changing, but so slowly that you cannot see it in a human lifetime. Forces inside the Earth push mountains up, while rain, wind, ice, and rivers slowly wear them down. Over millions of years, mountains can grow taller, shrink, or be worn down to rolling hills. The Appalachian Mountains, for example, were once as tall as the Himalayas but have been worn down over hundreds of millions of years."
+  explanation: "Most mountains change too slowly to see in a lifetime, though a volcano or a big landslide can change one quickly: Mount St. Helens lost about 1,314 feet (400 meters) of its top on May 18, 1980. Forces inside Earth push them up, and rain, wind, ice and rivers wear them down. The Appalachian Mountains were once much taller than today and have worn down over hundreds of millions of years."
 
 - question: "You see a low area between two mountain ridges with a river flowing through the bottom. What is this landform called?"
   type: short-answer

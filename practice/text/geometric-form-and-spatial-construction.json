@@ -1,0 +1,159 @@
+{
+ "title": "Drawing with simple solids",
+ "intro": "Your child is learning to begin a drawing with boxes, balls, cylinders and cones, and then draw the real edges on top. It is one way among several.",
+ "errors": {
+  "sees-only-the-outline": {
+   "means": "From one side a can looks like a rectangle.",
+   "next": "Turn the thing and ask, \"What does it look like from above?\""
+  },
+  "round-is-a-ball": {
+   "means": "Round has two meanings.",
+   "next": "Ask, \"Does it roll in all directions or only in one?\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip or a new word.",
+   "next": "Hold the thing, or feel it with closed eyes."
+  },
+  "draws-what-it-knows": {
+   "means": "This is very common at every age. A rim is a circle, but it does not look like one.",
+   "next": "Hold a cup at eye level, then lower it slowly."
+  },
+  "details-first": {
+   "means": "Small things are the fun part.",
+   "next": "Ask, \"Where would they sit if the big form were wrong?\""
+  },
+  "thinks-there-is-a-rule": {
+   "means": "Lessons often state a habit as a rule.",
+   "next": "Look at drawings by two artists."
+  }
+ },
+ "tasks": {
+  "which-solid-is-inside": {
+   "title": "Which solid?",
+   "about": "This checks whether your child can find the simple solid in a thing."
+  },
+  "what-would-you-see": {
+   "title": "What would you see?",
+   "about": "This checks whether your child knows what a solid looks like from another side."
+  },
+  "build-it-then-draw-it": {
+   "title": "Build it, then draw it",
+   "materials": "You need {stuff}. Also tape or a glue stick, paper and a soft pencil.",
+   "setup": "Your child builds {model} from the solids in five minutes, with no decoration.",
+   "say": "Put it a little below the eyes. \"Draw only the solids first, lightly, the biggest one first, as if they were of glass.\" Check this: {look}. Then draw the real edges darker. Turn the model a quarter and draw it again, small. Ask, \"Which solid changed its shape on the paper most?\" Then your child adds windows, eyes or stripes that go round the form.",
+   "watch": [
+    {
+     "see": "The solids sit in each other, not side by side.",
+     "means": "Your child may be thinking in space.",
+     "next": "Ask, \"Could you draw it from below without looking?\""
+    },
+    {
+     "see": "Draws the front only, as a flat pattern.",
+     "means": "This is very common.",
+     "next": "Ask, \"Which other side can you see? Put a finger on it.\""
+    },
+    {
+     "see": "Shows sides that cannot be seen together.",
+     "means": "Your child is drawing what the box has.",
+     "next": "Say, \"Draw only what you see from this chair.\""
+    },
+    {
+     "see": "Presses hard at once.",
+     "means": "The light lines need practice.",
+     "next": "Hold the pencil farther back."
+    }
+   ],
+   "safety": "White school glue or glue stick only, washable, not for eating; no super glue and no hot glue gun here: those are for a grown-up only. Scissors with round tips: sitting down, blades closed in the palm when carried, a grown-up in the room; tubes are hard to cut: a grown-up does it. Bottle caps: choking risk for a child under 3 or one who mouths things. Pencils and pens: point down when walking about."
+  },
+  "as-if-it-were-glass": {
+   "title": "As if it were glass",
+   "materials": "You need {thing}, paper, a pencil and a stack of books.",
+   "setup": "Put {thing} on the table, below your child's eyes.",
+   "say": "Your child holds a pencil flat across the rim and says how wide the oval is, and how high. \"Draw the whole thing as if it were of glass, with the hidden edges too, lightly. An oval has no corners at its ends, so go round twice in the air first.\" Also ask about {extra} Now raise it on the books until the rim is at eye level, and draw it again. Ask, \"What happened to the oval? What will it do above your eyes?\"",
+   "watch": [
+    {
+     "see": "The lower oval is rounder than the upper one.",
+     "means": "Your child may see how far below the eyes it is.",
+     "next": "Ask, \"What about a tower high above you?\""
+    },
+    {
+     "see": "Draws a flat line at the bottom under a round rim.",
+     "means": "This is the commonest trouble, since it stands on a flat table.",
+     "next": "Trace the bottom with a finger and ask, \"Is it round there too?\""
+    },
+    {
+     "see": "The oval has points like a lemon.",
+     "means": "It is two curves put together.",
+     "next": "Draw it in one swing, several times, lightly."
+    },
+    {
+     "see": "Draws a full circle on top.",
+     "means": "Your child knows that it is round.",
+     "next": "Close one eye and hold the pencil across."
+    }
+   ],
+   "safety": "Plastic or sturdy things, empty. Can: closed, no sharp lid. Books: a grown-up lifts the heavy ones, over the table. No climbing on chairs. Pencils and pens: point down when walking about.",
+   "values": {
+    "the handle: where does it start, where does it end, seen from here?": "the handle: \"Where does it start and end, seen from here?\"",
+    "the bottom: does it stand on a straight line or on a curve?": "the bottom: \"Does it stand on a straight line or on a curve?\"",
+    "four ovals: two outside, two in the hole": "the four ovals: two outside and two in the hole."
+   }
+  },
+  "animal-from-solids": {
+   "title": "An animal from solids",
+   "materials": "Paper, a soft pencil and, if you like, a photo of {animal}.",
+   "setup": "No eraser for the first minutes. Light lines are allowed to be wrong.",
+   "say": "\"Find the solids in {animal}, the biggest first, then see how they are joined.\" One way: {solids}. \"Draw them lightly, then the real edge around them.\" Now the harder one: {pose}. Ask, \"Which solids move, and which stay the same?\" Your child draws it again. Show both to somebody and ask, \"What is it doing?\" Then ask, \"What did the solids help with, and where were they in your way?\"",
+   "watch": [
+    {
+     "see": "Moves the solids and keeps their size.",
+     "means": "Your child may be using them as a model in the head.",
+     "next": "Ask, \"Now from above, as a bird would see it?\""
+    },
+    {
+     "see": "Copies the outline of the photo.",
+     "means": "It can look very good.",
+     "next": "Say, \"Now turn it round. The photo cannot help you there.\""
+    },
+    {
+     "see": "The figure looks stiff.",
+     "means": "That is normal at first.",
+     "next": "Bend the middle line of the body before you put the solids on."
+    },
+    {
+     "see": "Says it does not look real.",
+     "means": "It need not.",
+     "next": "Ask, \"Can one tell what it is doing?\""
+    }
+   ],
+   "safety": "Pencils and pens: point down when walking about. Draw from a photo or from memory; keep away from animals you do not know."
+  }
+ },
+ "lines": {
+  "solid": "Which solid would you begin with? Tap one. Then tap the check mark.",
+  "solid.ball": "It is round from every side.",
+  "solid.box": "It has flat sides that meet at edges.",
+  "solid.cyl": "Round when you look at its end, and equally thick all along.",
+  "solid.cone": "Round at one end, and it runs to a point.",
+  "solid.r1": "Flat and low, but it has six flat sides and edges: a box.",
+  "solid.r2": "Very short, but round at the end and with a straight edge round it: a flat cylinder, not a ball.",
+  "see.level": "What does the rim look like? Tap one. Then tap the check mark.",
+  "see.level.why": "You look neither into the cup nor under it. Lower it a little and the line opens into an oval.",
+  "see.above": "What does the rim look like? Tap one. Then tap the check mark.",
+  "see.above.why": "From straight above nothing is squeezed together.",
+  "see.two": "Which oval looks rounder? Tap one. Then tap the check mark.",
+  "see.two.why": "The farther below your eyes, the more you look down on it. So the lower oval is more open.",
+  "see.point": "How do you draw its length? Tap one. Then tap the check mark.",
+  "see.point.why": "You see mostly the round end and little of the side. This is called foreshortening.",
+  "see.sides": "How many of its six sides can you see at once? Tap one. Then tap the check mark.",
+  "see.sides.why": "The top and two walls. The others face away, whatever way you turn it.",
+  "see.mug": "What do you draw first? Tap one. Then tap the check mark.",
+  "see.mug.why": "The big form tells you where the handle and the flower sit.",
+  "see.press": "How do you hold the pencil? Tap one. Then tap the check mark.",
+  "see.press.why": "They are a help to find the place. Light lines vanish under the real ones.",
+  "see.cat": "Which solids would you try first? Tap one. Then tap the check mark.",
+  "see.cat.why": "Body and head. An egg is a ball that somebody pulled long.",
+  "see.rest": "Is it spoiled? Tap one. Then tap the check mark.",
+  "see.rest.why": "They show how it was made. Rub them out if you like it better."
+ }
+}

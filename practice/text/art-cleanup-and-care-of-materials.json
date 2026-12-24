@@ -1,0 +1,136 @@
+{
+ "title": "Cleaning up after art",
+ "intro": "Your child is learning that some things spoil if they are left, such as paint drying hard on a brush, and that each job has its own way: rinse, shut, wipe or put back. When a thing has a place, anyone can find it next time.",
+ "errors": {},
+ "tasks": {
+  "is-it-clean-yet": {
+   "title": "Is it clean yet",
+   "materials": "You need {tool} with washable paint still wet on it, a bowl with a little lukewarm water, and an old white cloth or paper towel.",
+   "setup": "Put the bowl on a towel, at your child's height.",
+   "say": "\"This has paint on it. Can you get it out?\" If your child is stuck, show this: {how}. When your child says it is done, ask: \"How can we find out if it is clean?\" The test is to press it on the white cloth. Little or no color coming off means clean, even if the thing itself stays a bit stained. Use a clean corner of the cloth each time, and change the water when it is colored. Then put it to dry: {dry}.",
+   "watch": [
+    {
+     "see": "Washes, tests and washes again.",
+     "means": "Your child is using the cloth to check.",
+     "next": "Ask, \"What else here needs a wash?\""
+    },
+    {
+     "see": "Dips it once and says it is done.",
+     "means": "Once may be enough, or paint may still be on it.",
+     "next": "Press it on the cloth together and look: color or no color?"
+    },
+    {
+     "see": "Goes on playing in the water.",
+     "means": "Water is worth playing with.",
+     "next": "Let it run on a while. Name the last rinse before it comes."
+    },
+    {
+     "see": "The test shows color, and your child says it is clean.",
+     "means": "Your child may be tired of it, or may think one wash is enough.",
+     "next": "One more rinse each, then stop."
+    }
+   ],
+   "safety": "Stay beside your child with any water, and empty the bowl right after. Use lukewarm water, never hot. Wipe drips, because wet floors are slippery. No running with a brush. Keep the brush and sponge out of the mouth, with no biting off bits.",
+   "values": {
+    "squeeze it under the water several times; a sponge holds a lot of paint, so a little color may keep coming": "squeeze it under the water several times (a sponge holds a lot of paint, so a little color may keep coming)"
+   }
+  },
+  "left-open-overnight": {
+   "title": "Left out overnight",
+   "materials": "You need {stuff}. You also need a tub with a tight lid, big enough for one of them, and a plate.",
+   "setup": "Put one in the tub and shut it. Leave the other out on the plate. Keep both out of reach until tomorrow.",
+   "say": "Today: \"What will each one be like tomorrow?\" Tomorrow, feel both. \"What happened? Why?\" For you: {happens}. If they are still alike, leave them one more day. Then ask: \"What should we do with a marker when we stop drawing?\" The answer is to push the cap on firmly, because the ink dries out too.",
+   "watch": [
+    {
+     "see": "Tells or shows that the open one dried.",
+     "means": "Your child links drying to being left open.",
+     "next": "Ask what else at home has a lid, and why."
+    },
+    {
+     "see": "Says how they differ, but not why.",
+     "means": "Your child has seen the change. The cause can come later.",
+     "next": "Open and shut the lid together. Ask, \"Which one was left out in the open?\""
+    },
+    {
+     "see": "Guessed wrong yesterday.",
+     "means": "A guess is for finding out.",
+     "next": "Ask, \"What surprised you?\""
+    },
+    {
+     "see": "Has lost interest by the next day.",
+     "means": "A day is a long wait.",
+     "next": "Feel them yourself and say what you notice."
+    }
+   ],
+   "safety": "Small pieces are a choking risk for a child under 3 or one who mouths things. Use shop-bought playdough, or homemade from a recipe that cooks the dough. Never use dough made with raw flour, because it can carry germs and hands go to mouths. Playdough and paint are not for eating, and wash hands after feeling them. Many playdoughs contain wheat, so check for allergy. Keep dough away from pets, because the salt in it can make them ill.",
+   "values": {
+    "playdough, two flat pieces as big as your palm": "two flat pieces of playdough, each as big as your palm",
+    "washable paint, a spoonful in each of two jar lids": "two jar lids with a spoonful of washable paint in each"
+   }
+  },
+  "where-does-it-live": {
+   "title": "Where does it live",
+   "materials": "You need {things}, and two or three empty boxes or plastic tubs.",
+   "setup": "Do this {when}. Put everything on the table.",
+   "say": "\"Where should these live, so we can find them?\" Let your child decide which go together. Next time you make something, before any box is opened, ask: \"Which box is the one we need?\"",
+   "watch": [
+    {
+     "see": "Has their own rule, such as by color or by favorite.",
+     "means": "Any rule works if it can be remembered.",
+     "next": "Ask your child to tell you the rule, and use it yourself."
+    },
+    {
+     "see": "Next time goes straight to the right box.",
+     "means": "Your child may remember the place. With two or three boxes, one right pick can be luck.",
+     "next": "Add one new thing and ask, \"Where should this one live?\""
+    },
+    {
+     "see": "Next time looks everywhere.",
+     "means": "The place may not be learned yet.",
+     "next": "Let your child draw or stick a picture on each box."
+    },
+    {
+     "see": "Walks off.",
+     "means": "Your child may be finished for today.",
+     "next": "Ask for one thing only, and do the rest yourself."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Playdough goes in something with a lid, away from pets. You put scissors away, out of reach."
+  },
+  "what-would-work": {
+   "title": "What would work",
+   "materials": "You need a damp cloth, a dry cloth, and a small brush and dustpan. For playdough crumbs, also have a lump of the same dough.",
+   "setup": "Use a real mess of this kind when one turns up: {mess}. Put the three things side by side.",
+   "say": "\"What could we use for this?\" Let your child try their own choice first. \"Did it work?\" For you, here is what works: {works}. Other ways can work too.",
+   "watch": [
+    {
+     "see": "Picks one that works.",
+     "means": "Your child may be thinking about what this mess is like.",
+     "next": "Ask, \"How did you know?\""
+    },
+    {
+     "see": "Picks one that does not work, then changes.",
+     "means": "Your child is learning from what happened.",
+     "next": "Say what you saw: what stayed behind and what came away."
+    },
+    {
+     "see": "Keeps on with one that does not work.",
+     "means": "Your child may enjoy the wiping.",
+     "next": "After a while, put another one next to it and say nothing."
+    },
+    {
+     "see": "Says \"I don't want to.\"",
+     "means": "Cleaning up is not always welcome.",
+     "next": "Offer a choice of two jobs, and do the other yourself."
+    }
+   ],
+   "safety": "Use plain water only, with no cleaning sprays. Wipe wet floors dry. Anything sharp or broken is for an adult only. Wash hands after.",
+   "values": {
+    "the damp cloth, before the paint dries": "the damp cloth, used before the paint dries",
+    "hands, or the brush and dustpan": "your hands, or the brush and dustpan",
+    "a dry cloth soaks up most; a damp one works if you wring it out": "a dry cloth, which soaks up most of it, or a damp one that you have wrung out",
+    "now: press a lump of the same dough on the crumbs, or pick them up by hand; later: let them dry, then the brush and dustpan; a wet cloth smears them": "right away, a lump of the same dough pressed on the crumbs, or your hands. Later, once the crumbs have dried, the brush and dustpan. A wet cloth smears them"
+   }
+  }
+ }
+}

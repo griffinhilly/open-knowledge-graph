@@ -1,0 +1,145 @@
+{
+ "title": "What my body needs to grow",
+ "intro": "Your child is learning that food, sleep, moving and water each do another job, and more of one does not make up for another. How tall a person gets comes mostly from the family.",
+ "errors": {
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and ask what it does or where it belongs."
+  },
+  "more-makes-taller": {
+   "means": "Your child may have been told, \"Eat up and you will grow.\"",
+   "next": "Say, \"The body has its own plan. It needs enough, and more than enough adds no height.\""
+  },
+  "one-replaces-another": {
+   "means": "Your child may see them as one big healthy thing.",
+   "next": "Ask, \"Which job is nobody doing now?\""
+  },
+  "one-slip-ruins-it": {
+   "means": "Your child may be worried.",
+   "next": "Say, \"The body works with what is usual, not with one day.\""
+  },
+  "size-is-blame": {
+   "means": "Your child may hear remarks about size.",
+   "next": "Say, \"Healthy children come in many sizes.\""
+  }
+ },
+ "lines": {
+  "which-need": "Which need does this belong to? Tap one. Then tap the check mark.",
+  "which-need.food": "This comes to the body with food.",
+  "which-need.sleep": "This belongs to the long rest at night.",
+  "which-need.move": "This is about moving. Using muscles and bones makes them stronger, and the heart too.",
+  "which-need.water": "This is about water. More than half of the body is water. It carries, it cools, and it goes out again.",
+  "grow.double": "Will it work? Tap one. Then tap the check mark.",
+  "grow.double.why": "The body needs enough food. How tall it gets comes mostly from the family.",
+  "grow.short-night": "What is missing? Tap one. Then tap the check mark.",
+  "grow.short-night.why": "Each need does its own job. No food can do the work of sleep.",
+  "grow.one-night": "What do you tell her? Tap one. Then tap the check mark.",
+  "grow.one-night.why": "Growing goes on for years. What is usual counts, not one night.",
+  "grow.bar": "What does it do? Tap one. Then tap the check mark.",
+  "grow.bar.why": "Hanging is good exercise. Bones do not get longer by pulling.",
+  "grow.gummies": "Is he right? Tap one. Then tap the check mark.",
+  "grow.gummies.why": "Some vitamins do harm in large amounts. Pills and gummies come from a grown-up only. If someone ate many, tell a grown-up at once.",
+  "grow.small": "What follows from that? Tap one. Then tap the check mark.",
+  "grow.small.why": "Healthy children come in many sizes. A doctor looks at how someone grows over time.",
+  "grow.couch": "What do her bones miss? Tap one. Then tap the check mark.",
+  "grow.couch.why": "Bones get stronger when they are used.",
+  "grow.plant": "Why is it like a child who eats well and never sleeps? Tap one. Then tap the check mark.",
+  "grow.plant.why": "Light cannot do the job of water, and food cannot do the job of sleep."
+ },
+ "tasks": {
+  "who-does-the-job": {
+   "title": "Who does the job",
+   "about": "Your child links a job in the body with the need that does it."
+  },
+  "is-that-how-it-works": {
+   "title": "Is that how it works",
+   "about": "Your child judges a belief about growing."
+  },
+  "mend-the-day": {
+   "title": "Mend the day",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw a line for the day of a made-up child, from getting up to the next morning. In it: {day}.",
+   "say": "Ask, \"Which job in the body is not being done well here?\" Then, \"Change the day, but keep one thing this child loves. Why is it better now?\" One answer: {fix}. One day like this does no harm, so think of it as most days.",
+   "watch": [
+    {
+     "see": "Names the job that is missing, not only the rule.",
+     "means": "Your child may see what each need is for.",
+     "next": "Ask, \"What would this child notice after a week?\""
+    },
+    {
+     "see": "Takes away all the fun.",
+     "means": "Rules are easier that way.",
+     "next": "Say, \"Keep the thing this child loves. Where could it go?\""
+    },
+    {
+     "see": "Says, my day is like that.",
+     "means": "It may be so for many reasons.",
+     "next": "Say, \"Lots of people have days like that.\" Do not judge; ask what they would like to change."
+    },
+    {
+     "see": "There is not enough food, sleep or safety at home.",
+     "means": "It is not your child's fault, and not a task for your child.",
+     "next": "Listen and thank them. School, a doctor or local help lines can help families with food."
+    }
+   ],
+   "safety": "Use a made-up child; nobody's own day is marked."
+  },
+  "where-the-picture-fails": {
+   "title": "Where the picture fails",
+   "materials": "Paper and a pencil.",
+   "setup": "Say, \"People say a growing body is like {thing}.\"",
+   "say": "Ask, \"What in it is like food? Like sleep? Like moving?\" Then, \"Where does the picture fail?\" Some answers: {fit}; it fails because {fail}.",
+   "watch": [
+    {
+     "see": "Finds a place where it fails.",
+     "means": "Your child may understand growing itself, not only the picture.",
+     "next": "Ask, \"What would be a better picture? Draw it.\""
+    },
+    {
+     "see": "Says it is exactly like that.",
+     "means": "Pictures are strong.",
+     "next": "Ask, \"Who adds the new bits in each of them?\""
+    },
+    {
+     "see": "Finds a fit nobody thought of.",
+     "means": "It is a right answer in an odd form.",
+     "next": "Write it down, since it counts."
+    },
+    {
+     "see": "Is stuck.",
+     "means": "There are too many parts at once.",
+     "next": "Take one need only and ask, \"What is food here?\""
+    }
+   ]
+  },
+  "a-better-evening": {
+   "title": "A better evening",
+   "materials": "Paper and a pencil.",
+   "setup": "Your child picks one change for three evenings: {change}. The other things in the evening stay as they are.",
+   "say": "Before, ask, \"What do you think will change? How will you notice it?\" Each morning your child says in one word how the night was. After three nights ask, \"What did you find? Can we be sure?\" Any result is fine. Three nights are few, and other things change too.",
+   "watch": [
+    {
+     "see": "Says something else could be the reason.",
+     "means": "Your child thinks like a scientist.",
+     "next": "Ask, \"How could we make the test fairer?\""
+    },
+    {
+     "see": "Finds no difference.",
+     "means": "It is a real result.",
+     "next": "Say, \"Good to know. Keep it or try another change.\""
+    },
+    {
+     "see": "Answers what you would like to hear.",
+     "means": "Your child wants to please.",
+     "next": "Say, \"I do not know the answer. I am curious.\""
+    },
+    {
+     "see": "Sleeps badly night after night, snores loudly or is very tired by day.",
+     "means": "Your child may need more than a new evening.",
+     "next": "Talk with their doctor."
+    }
+   ],
+   "safety": "Never cut sleep as a test. Use no medicine or sleep gummies for this."
+  }
+ }
+}

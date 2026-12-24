@@ -1,0 +1,562 @@
+{
+ "topic": "reading-an-email",
+ "understand": {
+  "head": "the head tells who, when and what about; read it before the text",
+  "want": "ask of each email: what does it want from me, and by when?",
+  "name": "the name shown can be typed by anybody; look at the address too",
+  "spam": "an awaited email that is missing may lie in the spam folder",
+  "grown": "a child reads email with a grown-up; an account belongs to a grown-up or is set up by one"
+ },
+ "can": {
+  "find": {
+   "claim": "produce",
+   "does": "finds the facts in an email"
+  },
+  "fit": {
+   "claim": "recognize",
+   "does": "compares a name with an address"
+  },
+  "part": {
+   "claim": "recognize",
+   "does": "knows the parts of a mailbox"
+  },
+  "tray": {
+   "claim": "transfer",
+   "does": "reads a small mailbox and decides what comes first"
+  },
+  "tell": {
+   "claim": "explain",
+   "does": "tells somebody else what an email wants"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "picks a neighbor of the right one",
+   "suggests": "the two may do nearly the same job",
+   "next": "ask: what does this one do that the other does not?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does something else",
+   "suggests": "may not have met this word yet",
+   "next": "look for it together, on a screen or on a drawing"
+  },
+  "reads-only-the-top": {
+   "looks": "answers from the subject and leaves the text out",
+   "suggests": "the top line is quick to read",
+   "next": "ask: which line of the text says it?"
+  },
+  "mixes-up-facts": {
+   "looks": "picks something else from the email",
+   "suggests": "may have read quickly",
+   "next": "put a finger on the line that answers the question"
+  },
+  "trusts-the-name": {
+   "looks": "goes by the name that is shown",
+   "suggests": "the name stands in large letters",
+   "next": "ask: what stands after the @?"
+  },
+  "unknown-looks-false": {
+   "looks": "thinks that a fitting address is false",
+   "suggests": "addresses look strange at first",
+   "next": "read only the part after the @ aloud"
+  },
+  "another-guess": {
+   "looks": "picks something the email does not say",
+   "suggests": "may be a guess",
+   "next": "read the email aloud once"
+  }
+ },
+ "lines": {
+  "fit": "does the name fit the address behind it?",
+  "fit.yes": "the part after the @ belongs to the name shown; that is a good sign, but no proof",
+  "fit.no": "the part after the @ is something else than the name says: do not answer, ask a grown-up",
+  "fit.person": "a person can use an address at a mail service; the part before the @ fits here; that is a good sign, but no proof: anybody can make up that part",
+  "part": "which part of an email program is it?",
+  "part.why": "say aloud what you want to do, then look for the word that does just that",
+  "mail.lake": "what has changed?",
+  "mail.lake.why": "the text says: still on Sunday, but at the lake",
+  "mail.cup": "what does Rosa want from you?",
+  "mail.cup.why": "please bring a cup: the word please often shows what somebody wants",
+  "mail.choir": "what should you do before next Thursday?",
+  "mail.choir.why": "the last sentence says what to do",
+  "mail.who": "who wrote this email?",
+  "mail.who.why": "the head and the last line name the writer; Omar is the one it is about",
+  "mail.answer": "by when does Ben need an answer?",
+  "mail.answer.why": "by Friday stands beside the question; Saturday is the day of the film",
+  "mail.none": "what do you have to send back?",
+  "mail.none.why": "the text says that no answer is needed",
+  "mail.re": "what does Re: tell you?",
+  "mail.re.why": "most programs put Re: before the subject when somebody answers",
+  "mail.clip": "what does the paper clip show?",
+  "mail.clip.why": "the paper clip stands for a file; open it only if you know who sent it and expect it, and ask a grown-up",
+  "mail.date": "when is the game?",
+  "mail.date.why": "the later email corrects the first; so look at the day it was sent",
+  "mail.bold": "what do thick letters mostly mean?",
+  "mail.bold.why": "most programs show unread emails in thick letters"
+ },
+ "tasks": [
+  {
+   "id": "what-does-it-say",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "mail",
+    "items": [
+     {
+      "id": "lake",
+      "show": "From: Rosa. Subject: Picnic moved. Text: The picnic is still on Sunday, but at the lake and not in the park. Please bring a cup. Rosa",
+      "a": "the place",
+      "no": {
+       "the day": "mixes-up-facts",
+       "the people who come along": "another-guess"
+      }
+     },
+     {
+      "id": "cup",
+      "show": "From: Rosa. Subject: Picnic moved. Text: The picnic is still on Sunday, but at the lake and not in the park. Please bring a cup. Rosa",
+      "a": "that you bring a cup",
+      "no": {
+       "that you move the picnic": "reads-only-the-top",
+       "nothing, it is only news": "reads-only-the-top"
+      }
+     },
+     {
+      "id": "choir",
+      "show": "From: Mr. Hall, choir. Date: Monday. Text: No practice this week, my voice is gone. We sing again next Thursday. Learn page four until then.",
+      "a": "learn page four",
+      "no": {
+       "come to practice this week": "mixes-up-facts",
+       "buy something for the voice of Mr. Hall": "another-guess"
+      }
+     },
+     {
+      "id": "who",
+      "show": "From: Lena Park. Subject: Bike of Omar. Text: Omar has found your bike lock. He leaves it at the front desk. Greetings, Lena",
+      "a": "Lena",
+      "no": {
+       "Omar": "reads-only-the-top",
+       "somebody at the front desk": "mixes-up-facts"
+      }
+     },
+     {
+      "id": "answer",
+      "show": "From: Ben. Subject: Saturday. Text: The film begins at three. Grandma drives us and has one free seat. Can you tell me by Friday if you want it?",
+      "a": "by Friday",
+      "no": {
+       "by Saturday": "reads-only-the-top",
+       "at three": "mixes-up-facts"
+      }
+     },
+     {
+      "id": "none",
+      "show": "From: Town library. Subject: New opening times. Text: From May on we open at nine. You do not need to answer this email.",
+      "a": "nothing",
+      "no": {
+       "your own opening times": "another-guess",
+       "a thank you before the first of May": "another-guess"
+      }
+     },
+     {
+      "id": "re",
+      "show": "You wrote to Ana: do you still have my red cap? Now comes: Re: Red cap. Text: Yes! In my bag. I bring it tomorrow.",
+      "a": "it is an answer to what you wrote",
+      "no": {
+       "it is an advertisement for caps": "another-guess",
+       "the cap has been returned already": "mixes-up-facts"
+      }
+     },
+     {
+      "id": "clip",
+      "show": "From: Aunt Lin. Subject: Your drawing. A small paper clip is shown beside it. Text: I colored it in, look!",
+      "a": "a file came along with it",
+      "no": {
+       "the email is glued shut": "another-guess",
+       "the email has been read before": "mixes-up-facts"
+      }
+     },
+     {
+      "id": "date",
+      "show": "Two emails from the coach. Tuesday: the game is at ten. Wednesday: sorry, the game is at eleven.",
+      "a": "at eleven, as the later one says",
+      "no": {
+       "at ten": "mixes-up-facts",
+       "on Wednesday": "mixes-up-facts"
+      }
+     },
+     {
+      "id": "bold",
+      "show": "In the list three lines are in thick letters. The others are thin.",
+      "a": "nobody has opened these yet",
+      "no": {
+       "these are the important ones": "another-guess",
+       "these are false": "another-guess"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-the-name-fit",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "fit",
+    "groups": {
+     "yes": "yes, it fits",
+     "no": "no, it does not"
+    },
+    "items": [
+     {
+      "t": "Town Library: news@townlibrary.example",
+      "g": "yes",
+      "e": {
+       "no": "unknown-looks-false"
+      }
+     },
+     {
+      "t": "Blue Lake Pool: office@bluelakepool.example",
+      "g": "yes",
+      "e": {
+       "no": "unknown-looks-false"
+      }
+     },
+     {
+      "t": "Hill School: hello@hillschool.example",
+      "g": "yes",
+      "e": {
+       "no": "unknown-looks-false"
+      }
+     },
+     {
+      "t": "Rosa Lind: rosa.lind@mail.example",
+      "g": "yes",
+      "e": {
+       "no": "unknown-looks-false"
+      },
+      "w": "person"
+     },
+     {
+      "t": "Omar K: omar77@post.example",
+      "g": "yes",
+      "e": {
+       "no": "unknown-looks-false"
+      },
+      "w": "person"
+     },
+     {
+      "t": "City Zoo: tickets@cityzoo.example",
+      "g": "yes",
+      "e": {
+       "no": "unknown-looks-false"
+      }
+     },
+     {
+      "t": "Green Bus: times@greenbus.example",
+      "g": "yes",
+      "e": {
+       "no": "unknown-looks-false"
+      }
+     },
+     {
+      "t": "Lena Park: lena-p@mail.example",
+      "g": "yes",
+      "e": {
+       "no": "unknown-looks-false"
+      },
+      "w": "person"
+     },
+     {
+      "t": "Star Choir: singers@starchoir.example",
+      "g": "yes",
+      "e": {
+       "no": "unknown-looks-false"
+      }
+     },
+     {
+      "t": "Owl Museum: team@owlmuseum.example",
+      "g": "yes",
+      "e": {
+       "no": "unknown-looks-false"
+      }
+     },
+     {
+      "t": "Town Library: win77@prizes.example",
+      "g": "no",
+      "e": {
+       "yes": "trusts-the-name"
+      }
+     },
+     {
+      "t": "Blue Lake Pool: bluelakepool@gifts.example",
+      "g": "no",
+      "e": {
+       "yes": "trusts-the-name"
+      }
+     },
+     {
+      "t": "Hill School: x91@fastcash.example",
+      "g": "no",
+      "e": {
+       "yes": "trusts-the-name"
+      }
+     },
+     {
+      "t": "City Zoo: cityzoo@free-phones.example",
+      "g": "no",
+      "e": {
+       "yes": "trusts-the-name"
+      }
+     },
+     {
+      "t": "Green Bus: greenbus@paynow.example",
+      "g": "no",
+      "e": {
+       "yes": "trusts-the-name"
+      }
+     },
+     {
+      "t": "Star Choir: a7a7@lucky.example",
+      "g": "no",
+      "e": {
+       "yes": "trusts-the-name"
+      }
+     },
+     {
+      "t": "Owl Museum: owlmuseum@win-big.example",
+      "g": "no",
+      "e": {
+       "yes": "trusts-the-name"
+      }
+     },
+     {
+      "t": "Red Bank: redbank@quickhelp.example",
+      "g": "no",
+      "e": {
+       "yes": "trusts-the-name"
+      }
+     },
+     {
+      "t": "Toy House: toyhouse@y5z.example",
+      "g": "no",
+      "e": {
+       "yes": "trusts-the-name"
+      }
+     },
+     {
+      "t": "Sun Travel: sun@bestprize.example",
+      "g": "no",
+      "e": {
+       "yes": "trusts-the-name"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-it-called",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 8,
+   "gen": "matchUp",
+   "params": {
+    "ask": "part",
+    "pairs": [
+     {
+      "q": "Emails that have arrived wait here",
+      "a": "inbox",
+      "near": [
+       "spam",
+       "sent"
+      ]
+     },
+     {
+      "q": "What the program takes for junk lands here",
+      "a": "spam",
+      "near": [
+       "trash",
+       "inbox"
+      ]
+     },
+     {
+      "q": "Here you find what you wrote to others",
+      "a": "sent",
+      "near": [
+       "drafts",
+       "inbox"
+      ]
+     },
+     {
+      "q": "Letters you have begun and not mailed yet",
+      "a": "drafts",
+      "near": [
+       "sent",
+       "inbox"
+      ]
+     },
+     {
+      "q": "What you erased lies here for a while",
+      "a": "trash",
+      "near": [
+       "spam",
+       "drafts"
+      ]
+     },
+     {
+      "q": "The line that says what it is about",
+      "a": "subject",
+      "near": [
+       "sender",
+       "attachment"
+      ]
+     },
+     {
+      "q": "The one who wrote it",
+      "a": "sender",
+      "near": [
+       "subject",
+       "attachment"
+      ]
+     },
+     {
+      "q": "A photo or a file that comes along",
+      "a": "attachment",
+      "near": [
+       "subject",
+       "sender"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-mailbox-on-the-table",
+   "can": "tray",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "seek": "the one that needs an answer today",
+      "view": "the coach wants to know by tonight who comes"
+     },
+     {
+      "seek": "the two that belong together; which one counts?",
+      "view": "the bus: the later one counts, the bus leaves at nine"
+     },
+     {
+      "seek": "the one you would not answer but show to a grown-up",
+      "view": "the prize: nobody here has played for one, and it wants a phone number"
+     },
+     {
+      "seek": "the ones that want nothing from you",
+      "view": "the library with the new times, and the photo of the cat"
+     }
+    ]
+   },
+   "materials": "six slips of paper; write on each: from, day, subject, and one or two sentences",
+   "setup": "write six made-up emails: a coach asks who comes tomorrow, answer by tonight | the bus leaves at eight, sent Monday | sorry, the bus leaves at nine, sent Tuesday | the library has new times | a friend sends a photo of a cat | you won, send us your phone number | lay them out with only sender and subject showing; the text is folded under",
+   "ask": "learner bets from the outside, then unfolds and reads | find: {seek} | answer: {view} | ask: what told you: the sender, the day, or the text? | then learner writes a seventh email that fits in",
+   "watch": [
+    {
+     "see": "decides without unfolding",
+     "means": "the outside promises a lot",
+     "next": "ask: what could the text say that changes this?"
+    },
+    {
+     "see": "takes the first bus email",
+     "means": "may not look at the day",
+     "next": "ask: which was sent later?"
+    },
+    {
+     "see": "is glad about the prize",
+     "means": "that is what it is made for",
+     "next": "ask: which game did we play for it?"
+    },
+    {
+     "see": "reads slowly",
+     "means": "reading, not email, is the hard part",
+     "next": "read the text aloud and let learner decide"
+    }
+   ],
+   "safety": "paper and made-up names only; no child signs in to a real mailbox alone"
+  },
+  {
+   "id": "tell-me-what-it-wants",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mail": "an invitation: day, time, place, and what to bring",
+      "miss": "by when to answer"
+     },
+     {
+      "mail": "a change of plan: what was, what is now, and why",
+      "miss": "whom to ask if it does not suit"
+     },
+     {
+      "mail": "a thank you with one question hidden in the middle",
+      "miss": "the question"
+     },
+     {
+      "mail": "a long story from an aunt with one real piece of news",
+      "miss": "the news, in one sentence"
+     }
+    ]
+   },
+   "materials": "paper and a pencil; or a real email that a grown-up has chosen from the own mailbox and opened",
+   "setup": "write or choose: {mail} | a second person has not seen it and waits in another room, or turns around",
+   "ask": "learner reads it, puts it away, and tells the other person: who wrote, what it is about, what we should do and by when | easy to leave out: {miss} | the other person repeats it; then compare with the email | ask: which line would you mark?",
+   "watch": [
+    {
+     "see": "tells the whole email word by word",
+     "means": "may not have chosen yet",
+     "next": "ask: if you could only say two sentences?"
+    },
+    {
+     "see": "leaves out by when",
+     "means": "the most common gap",
+     "next": "ask: when is it too late?"
+    },
+    {
+     "see": "adds something that is not there",
+     "means": "may have guessed from the subject",
+     "next": "look for the line together"
+    }
+   ],
+   "safety": "a grown-up opens the mailbox and chooses the email; a child does not press links or open files in it without asking"
+  }
+ ],
+ "left_out": {
+  "Cc and Bcc": "email-fundamentals",
+  "tricks in messages": "phishing-and-scams",
+  "tone": "email-etiquette",
+  "writing one": "writing-and-sending-an-email"
+ },
+ "sources": [
+  "https://support.google.com/mail/answer/1366858",
+  "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams"
+ ]
+}

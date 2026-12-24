@@ -27,42 +27,58 @@ status: validated
 # What My Body Needs to Grow
 
 ## Core Idea
-To grow strong and healthy, your body needs three big things every day: nutritious food, plenty of sleep, and regular physical activity. These three work together — if one is missing, growth slows down.
+To grow and stay well your body needs food, water, sleep and moving. Each does a job the others cannot do. What counts is most days, not one day. How tall someone gets comes mostly from the family.
 
 ## How It's Best Learned
-Create a "growth triangle" poster with food, sleep, and exercise as the three sides. Have children track each one for a week. Discuss how a plant needs water, sunlight, AND soil — not just one of them — and compare that to what a body needs.
+Begin with a made-up child's day drawn as a line. Which need is missing? Mend the day, and keep one thing this child loves.
+
+Then give each need its job. Food brings building stuff and fuel. Water carries and cools. Sleep is when the body repairs and lets out much growth hormone. Moving gives muscles and bones the push to get stronger.
+
+Next, take a picture, such as a house being built or a plant in a pot. Where does it fit, and where does it fail? A plant makes its own food, but a person has to eat.
+
+Then try one change for three evenings, such as screens off an hour before bed. Guess first, then look. Never cut sleep as a test, and use no medicine or sleep gummies for it.
+
+Do not count or mark what your child eats, and make no remark on size. If your child worries, say that one bad night or a poor meal does no harm.
+
+Not enough food or a safe place to sleep at home is never a child's fault. School, a doctor or local help lines can help.
+
+If your child is stuck, ask which job nobody is doing now.
 
 ## Common Misconceptions
-Children sometimes think that eating a lot of any food will make them grow, without understanding that the type of food matters. Some think sleep has nothing to do with growth, when in fact most growth hormone is released during deep sleep.
+- Your child may think more food makes people taller. Say that the body needs enough, and extra food, pills or stretching add no height. Too many vitamin pills or gummies can harm. If your child ate many, call Poison Help at once, 1-800-222-1222 in the US.
+- Your child may think one need can stand in for another. Explain that good food does not make up for too little sleep.
+- Your child may think sleep is wasted time. Say that in deep sleep the body repairs itself and lets out much of its growth hormone.
+- Your child may think one bad night stops growing. Say that what is usual counts.
+- Your child may think a small child is doing something wrong. Say that healthy children come in many sizes.
 
 ## Questions
 
 ```yaml
-- question: "What are the three main things your body needs every day to grow well?"
+- question: "Which list has things that a growing body needs every day?"
   type: multiple-choice
   options:
-    - "TV, candy, and toys"
-    - "Nutritious food, plenty of sleep, and regular physical activity"
-    - "Only water and sunshine"
-    - "Medicine, vitamins, and rest"
+    - "Television, toys, candy and new clothes"
+    - "Food, water, sleep and moving"
+    - "Medicine, vitamin pills and lots of rest"
+    - "Sunshine and water, just like a plant"
   answer: 1
-  explanation: "Your body needs nutritious food (for building materials and energy), plenty of sleep (for growth and repair), and regular physical activity (for strong bones and muscles). These three things work together — skipping any one of them slows down how well your body can grow."
+  explanation: "Food brings building stuff and fuel, water carries and cools, sleep gives time for repair, and moving tells muscles and bones to get stronger. Each does its own job."
 
-- question: "Your body does most of its growing while you are awake and active."
+- question: "While you sleep, your body does nothing."
   type: true-false
   answer: false
-  explanation: "Your body actually does most of its growing while you are asleep. During deep sleep, your body releases growth hormone, which tells your bones and muscles to grow. That is one of the main reasons children need so much sleep — their bodies are growing rapidly and need that sleeping time to do the work."
+  explanation: "In deep sleep the body repairs itself and lets out much of its growth hormone, and the brain sorts what you learned. Children of 6 to 12 are advised to sleep 9 to 12 hours in 24."
 
-- question: "Why does your body need all three — food, sleep, and exercise — not just one or two?"
+- question: "Why can good food not make up for too little sleep?"
   type: short-answer
-  answer: "Food provides the building materials and energy your body needs. Sleep is when your body actually does most of its growing and repairing. Exercise makes your bones and muscles stronger. Each one does a different job, and your body needs all three working together to grow properly."
-  explanation: "Think of building a house: you need materials (food), workers who do the building at night (sleep), and stress-testing to make the structure strong (exercise). If you have materials but no workers, nothing gets built. If you have workers but no materials, they have nothing to work with. Growth requires all three inputs."
+  answer: "Because each does another job. Food brings building stuff and energy. Sleep gives the body time to repair and to let out growth hormone."
+  explanation: "The same goes for water and for moving. Think of a house: more bricks do not help when no one is there to build. But the picture fails in one point: nobody builds your body from outside, it grows by itself."
 ```
 
 ## Explainer
 
-Growing is not something that just happens automatically — your body needs help. Think of your body like a building under construction. To build a house, you need building materials, workers to put them together, and testing to make sure the structure is strong. Your body's version of this is food, sleep, and exercise.
+Your body grows by itself, following a plan that comes from your family. It needs supplies to do so: food, water, sleep and moving. Picture a house, which needs material, time for the work and use. It is only a picture.
 
-Food gives your body the raw materials it needs. The calcium in milk and cheese builds bones. The protein in chicken, beans, and eggs builds muscles. The vitamins in fruits and vegetables help everything work properly. But eating alone is not enough. Your body does most of its actual growing while you are asleep. During deep sleep, your body releases a special chemical called growth hormone that tells your bones and muscles to get bigger and stronger. That is why children who do not get enough sleep may grow more slowly — their bodies do not have enough time to do the building work.
+Food gives your body the raw materials it needs. The calcium in milk and cheese builds bones. The protein in chicken, beans, and eggs builds muscles. The vitamins in fruits and vegetables help everything work properly. Some food brings iron, so that blood can carry oxygen. Water is needed too: it carries things round the body and cools it. More than half of your body is water, and it goes out as sweat, pee and breath. Eating alone is not enough. In deep sleep the body repairs itself and lets out much of its growth hormone, a messenger that takes part in growing. Sleep also helps you think, learn and feel well. Dreams come during sleep, and a bright screen late in the evening can cut sleep short. One short night does not stop you growing.
 
-Exercise is the third piece. When you run, jump, and play, your muscles and bones get tiny signals that say "we need to be stronger." Your bones respond by adding more hard material, making themselves tougher. Your muscles respond by building more fibers, making themselves stronger. Without exercise, bones and muscles do not get those "be stronger" signals, even if you eat well and sleep plenty. All three — food, sleep, and exercise — are necessary. Missing one is like trying to build that house with materials but no workers, or workers but no materials. They are a team.
+Moving is another piece. When you run, jump, and play, your muscles and bones get tiny signals that say "we need to be stronger." Your bones respond by adding more hard material, making themselves tougher. Your muscles get stronger, mostly because the fibers they already have get thicker. Without moving, bones and muscles miss that signal. Moving also makes your heart beat faster and get stronger, and it trains balance. At ages 6 to 17 the advice is an hour or more a day. Food, water, sleep and moving are a team: each does a job the others cannot.

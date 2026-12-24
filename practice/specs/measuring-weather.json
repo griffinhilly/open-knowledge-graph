@@ -1,0 +1,645 @@
+{
+ "topic": "measuring-weather",
+ "understand": {
+  "tools": "thermometer: how warm the air is | rain gauge: how much rain fell | wind vane: where the wind comes from | anemometer: how fast the wind blows",
+  "from": "a wind is named after where it comes from; the arrow of a vane points there",
+  "shade": "the air is measured in the shade; in the sun the thermometer itself heats up",
+  "feel": "wind makes us feel colder; it does not change what a dry thermometer shows",
+  "same": "same place, same time, same way: only then can days be compared",
+  "depth": "rain is measured as a depth"
+ },
+ "can": {
+  "tool": {
+   "claim": "recognize",
+   "does": "links each tool to what it measures"
+  },
+  "unit": {
+   "claim": "recognize",
+   "does": "tells from a reading what was measured"
+  },
+  "from": {
+   "claim": "recognize",
+   "does": "works out where the wind comes from"
+  },
+  "rain": {
+   "claim": "produce",
+   "does": "sets up a rain gauge and reads it"
+  },
+  "place": {
+   "claim": "explain",
+   "does": "finds that the place changes the reading"
+  },
+  "feel": {
+   "claim": "explain",
+   "does": "finds that a fan cools skin and not a thermometer"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two names that belong together",
+   "next": "say both names and what is different about them | then play again"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name that does not fit the clue",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "read the clue again | look the word up in the lesson together"
+  },
+  "wrong-kind-of-number": {
+   "looks": "links a reading to the wrong thing",
+   "suggests": "may not know this unit yet",
+   "next": "ask: which word helps you? degrees, millimeters, an hour, a direction such as south?"
+  },
+  "gives-where-it-goes": {
+   "looks": "gives the side the wind blows to",
+   "suggests": "the most common slip: we see where things fly",
+   "next": "face the wind so you feel it on your nose: you are looking at where it comes from"
+  },
+  "wrong-side": {
+   "looks": "gives a side that does not fit",
+   "suggests": "may be unsure of north, south, east and west",
+   "next": "draw the four sides on paper and move a finger the way the wind blows"
+  }
+ },
+ "lines": {
+  "which-tool": "which tool fits the clue?",
+  "which-tool.why": "each tool measures one thing",
+  "what-was-measured": "what does this reading tell us?",
+  "what-was-measured.temp": "degrees tell how warm the air is",
+  "what-was-measured.rain": "a depth in millimeters or inches tells how much rain fell",
+  "what-was-measured.speed": "a distance in one hour tells how fast the wind blows",
+  "what-was-measured.way": "a direction, such as southwest or toward the sea on a wind vane, tells where the wind comes from",
+  "wind-from": "where does the wind come from?",
+  "wind-from.north": "from the north: it blows toward the south; it is called a north wind",
+  "wind-from.south": "from the south: it blows toward the north; it is called a south wind",
+  "wind-from.east": "from the east: it blows toward the west; it is called an east wind",
+  "wind-from.west": "from the west: it blows toward the east; it is called a west wind"
+ },
+ "tasks": [
+  {
+   "id": "which-tool",
+   "can": "tool",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "params": {
+    "ask": "which-tool",
+    "pairs": [
+     {
+      "q": "It tells how warm the air is.",
+      "a": "thermometer",
+      "near": [
+       "barometer",
+       "hygrometer"
+      ]
+     },
+     {
+      "q": "It catches rain and shows how deep it is.",
+      "a": "rain gauge",
+      "near": [
+       "hygrometer",
+       "weather radar"
+      ]
+     },
+     {
+      "q": "Its arrow shows where the wind comes from.",
+      "a": "wind vane",
+      "near": [
+       "anemometer"
+      ]
+     },
+     {
+      "q": "Its cups spin faster when the wind is faster.",
+      "a": "anemometer",
+      "near": [
+       "wind vane"
+      ]
+     },
+     {
+      "q": "It tells how hard the air presses.",
+      "a": "barometer",
+      "near": [
+       "thermometer",
+       "hygrometer"
+      ]
+     },
+     {
+      "q": "It tells how damp the air is.",
+      "a": "hygrometer",
+      "near": [
+       "barometer",
+       "rain gauge"
+      ]
+     },
+     {
+      "q": "From the ground, it spots rain far away.",
+      "a": "weather radar",
+      "near": [
+       "weather satellite",
+       "rain gauge"
+      ]
+     },
+     {
+      "q": "It takes pictures of clouds from space.",
+      "a": "weather satellite",
+      "near": [
+       "weather radar"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-was-measured",
+   "can": "unit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "what-was-measured",
+    "groups": {
+     "temp": "how warm the air is",
+     "rain": "how much rain fell",
+     "speed": "how fast the wind blows",
+     "way": "where the wind comes from"
+    },
+    "items": [
+     {
+      "t": "25 degrees Celsius",
+      "g": "temp",
+      "e": {
+       "rain": "wrong-kind-of-number",
+       "speed": "wrong-kind-of-number",
+       "way": "wrong-kind-of-number"
+      }
+     },
+     {
+      "t": "4 degrees below zero",
+      "g": "temp",
+      "e": {
+       "rain": "wrong-kind-of-number",
+       "speed": "wrong-kind-of-number",
+       "way": "wrong-kind-of-number"
+      }
+     },
+     {
+      "t": "90 degrees Fahrenheit",
+      "g": "temp",
+      "e": {
+       "rain": "wrong-kind-of-number",
+       "speed": "wrong-kind-of-number",
+       "way": "wrong-kind-of-number"
+      }
+     },
+     {
+      "t": "2 degrees colder than yesterday",
+      "g": "temp",
+      "e": {
+       "rain": "wrong-kind-of-number",
+       "speed": "wrong-kind-of-number",
+       "way": "wrong-kind-of-number"
+      }
+     },
+     {
+      "t": "12 millimeters since this morning",
+      "g": "rain",
+      "e": {
+       "temp": "wrong-kind-of-number",
+       "speed": "wrong-kind-of-number",
+       "way": "wrong-kind-of-number"
+      }
+     },
+     {
+      "t": "half an inch overnight",
+      "g": "rain",
+      "e": {
+       "temp": "wrong-kind-of-number",
+       "speed": "wrong-kind-of-number",
+       "way": "wrong-kind-of-number"
+      }
+     },
+     {
+      "t": "0 millimeters all week",
+      "g": "rain",
+      "e": {
+       "temp": "wrong-kind-of-number",
+       "speed": "wrong-kind-of-number",
+       "way": "wrong-kind-of-number"
+      }
+     },
+     {
+      "t": "the water in the gauge is 3 centimeters deep",
+      "g": "rain",
+      "e": {
+       "temp": "wrong-kind-of-number",
+       "speed": "wrong-kind-of-number",
+       "way": "wrong-kind-of-number"
+      }
+     },
+     {
+      "t": "30 kilometers an hour",
+      "g": "speed",
+      "e": {
+       "temp": "wrong-kind-of-number",
+       "rain": "wrong-kind-of-number",
+       "way": "wrong-kind-of-number"
+      }
+     },
+     {
+      "t": "15 miles an hour",
+      "g": "speed",
+      "e": {
+       "temp": "wrong-kind-of-number",
+       "rain": "wrong-kind-of-number",
+       "way": "wrong-kind-of-number"
+      }
+     },
+     {
+      "t": "0 kilometers an hour: calm",
+      "g": "speed",
+      "e": {
+       "temp": "wrong-kind-of-number",
+       "rain": "wrong-kind-of-number",
+       "way": "wrong-kind-of-number"
+      }
+     },
+     {
+      "t": "gusts of 80 kilometers an hour",
+      "g": "speed",
+      "e": {
+       "temp": "wrong-kind-of-number",
+       "rain": "wrong-kind-of-number",
+       "way": "wrong-kind-of-number"
+      }
+     },
+     {
+      "t": "southwest",
+      "g": "way",
+      "e": {
+       "temp": "wrong-kind-of-number",
+       "rain": "wrong-kind-of-number",
+       "speed": "wrong-kind-of-number"
+      }
+     },
+     {
+      "t": "northeast",
+      "g": "way",
+      "e": {
+       "temp": "wrong-kind-of-number",
+       "rain": "wrong-kind-of-number",
+       "speed": "wrong-kind-of-number"
+      }
+     },
+     {
+      "t": "the arrow points south",
+      "g": "way",
+      "e": {
+       "temp": "wrong-kind-of-number",
+       "rain": "wrong-kind-of-number",
+       "speed": "wrong-kind-of-number"
+      }
+     },
+     {
+      "t": "the arrow of the vane points to the sea",
+      "g": "way",
+      "e": {
+       "temp": "wrong-kind-of-number",
+       "rain": "wrong-kind-of-number",
+       "speed": "wrong-kind-of-number"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "where-is-it-from",
+   "can": "from",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "wind-from",
+    "groups": {
+     "north": "north",
+     "south": "south",
+     "east": "east",
+     "west": "west"
+    },
+    "items": [
+     {
+      "t": "You look north and the wind is in your face.",
+      "g": "north",
+      "e": {
+       "south": "gives-where-it-goes",
+       "east": "wrong-side",
+       "west": "wrong-side"
+      }
+     },
+     {
+      "t": "Smoke drifts toward the south.",
+      "g": "north",
+      "e": {
+       "south": "gives-where-it-goes",
+       "east": "wrong-side",
+       "west": "wrong-side"
+      }
+     },
+     {
+      "t": "The arrow of the wind vane points north.",
+      "g": "north",
+      "e": {
+       "south": "gives-where-it-goes",
+       "east": "wrong-side",
+       "west": "wrong-side"
+      }
+     },
+     {
+      "t": "A flag streams out toward the south.",
+      "g": "north",
+      "e": {
+       "south": "gives-where-it-goes",
+       "east": "wrong-side",
+       "west": "wrong-side"
+      }
+     },
+     {
+      "t": "You look south and the wind is in your face.",
+      "g": "south",
+      "e": {
+       "north": "gives-where-it-goes",
+       "east": "wrong-side",
+       "west": "wrong-side"
+      }
+     },
+     {
+      "t": "Smoke drifts toward the north.",
+      "g": "south",
+      "e": {
+       "north": "gives-where-it-goes",
+       "east": "wrong-side",
+       "west": "wrong-side"
+      }
+     },
+     {
+      "t": "The arrow of the wind vane points south.",
+      "g": "south",
+      "e": {
+       "north": "gives-where-it-goes",
+       "east": "wrong-side",
+       "west": "wrong-side"
+      }
+     },
+     {
+      "t": "A flag streams out toward the north.",
+      "g": "south",
+      "e": {
+       "north": "gives-where-it-goes",
+       "east": "wrong-side",
+       "west": "wrong-side"
+      }
+     },
+     {
+      "t": "You look east and the wind is in your face.",
+      "g": "east",
+      "e": {
+       "west": "gives-where-it-goes",
+       "north": "wrong-side",
+       "south": "wrong-side"
+      }
+     },
+     {
+      "t": "Smoke drifts toward the west.",
+      "g": "east",
+      "e": {
+       "west": "gives-where-it-goes",
+       "north": "wrong-side",
+       "south": "wrong-side"
+      }
+     },
+     {
+      "t": "The arrow of the wind vane points east.",
+      "g": "east",
+      "e": {
+       "west": "gives-where-it-goes",
+       "north": "wrong-side",
+       "south": "wrong-side"
+      }
+     },
+     {
+      "t": "A flag streams out toward the west.",
+      "g": "east",
+      "e": {
+       "west": "gives-where-it-goes",
+       "north": "wrong-side",
+       "south": "wrong-side"
+      }
+     },
+     {
+      "t": "You look west and the wind is in your face.",
+      "g": "west",
+      "e": {
+       "east": "gives-where-it-goes",
+       "north": "wrong-side",
+       "south": "wrong-side"
+      }
+     },
+     {
+      "t": "Smoke drifts toward the east.",
+      "g": "west",
+      "e": {
+       "east": "gives-where-it-goes",
+       "north": "wrong-side",
+       "south": "wrong-side"
+      }
+     },
+     {
+      "t": "The arrow of the wind vane points west.",
+      "g": "west",
+      "e": {
+       "east": "gives-where-it-goes",
+       "north": "wrong-side",
+       "south": "wrong-side"
+      }
+     },
+     {
+      "t": "A flag streams out toward the east.",
+      "g": "west",
+      "e": {
+       "east": "gives-where-it-goes",
+       "north": "wrong-side",
+       "south": "wrong-side"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "your-own-rain-gauge",
+   "can": "rain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "jar": "a clear plastic jar with straight sides",
+      "hold": "set it in a flowerpot or between stones"
+     },
+     {
+      "jar": "a straight plastic food box, clear or see-through",
+      "hold": "put a clean stone on each side of it"
+     }
+    ]
+   },
+   "materials": "{jar} | a ruler | tape",
+   "setup": "straight sides, a flat bottom | tape the ruler outside, with its 0 level with the inside of the bottom | put the gauge in the open, away from walls and trees, so that it cannot tip: {hold}",
+   "ask": "after rain, or once a day at the same time: read it with your eyes level with the water | write the number and the date, then empty it | ask: how deep would the water stand on flat ground, if none had soaked in or run away? | answer: as deep as in the gauge | then ask: would a jar twice as wide show more? guess, then put one beside it | answer: about the same depth; it catches more water but spreads it wider",
+   "watch": [
+    {
+     "see": "says the depth is about the same, and why",
+     "means": "may understand why rain is measured as a depth",
+     "next": "ask: would a bottle with a narrow neck and wide belly be fair? why not?"
+    },
+    {
+     "see": "says the wide one must show more",
+     "means": "it does hold more water",
+     "next": "pour the wide one's water into the narrow one and look: more water, but it was not deeper"
+    },
+    {
+     "see": "reads from above, or counts from the edge of the ruler",
+     "means": "a normal slip",
+     "next": "ask: where is 0 on the ruler? | come down with your eyes until the water looks like a line"
+    },
+    {
+     "see": "no rain for days",
+     "means": "0 is a reading too",
+     "next": "write 0; use a watering can only to practice reading"
+    }
+   ],
+   "safety": "plastic, not glass | no cutting needed; if a bottle must be cut, an adult does it and tapes the edge | empty after each reading: standing water draws mosquitoes, and small children can drown in very little | not outdoors in a thunderstorm; wait until 30 minutes after the last thunder | not for drinking"
+  },
+  {
+   "id": "sun-spot-shade-spot",
+   "can": "place",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "in full sun",
+      "b": "in the shade of a tree or a house",
+      "result": "the number is higher in the sun"
+     },
+     {
+      "a": "on dark ground in the sun",
+      "b": "in the shade, at about the height of your chest",
+      "result": "much higher on the dark ground, on a clear day"
+     }
+    ]
+   },
+   "materials": "a thermometer for outdoors, not one for fever | paper and pencil",
+   "setup": "choose two spots close together: {a} and {b}",
+   "ask": "ask before: will the number be the same? which one tells how warm the air is? | leave the thermometer ten minutes in the first spot, read it, then ten minutes in the second | usual result: {result} | ask: which one would you put in a weather report? | answer: the shady, airy one, away from walls and warm ground; in the sun the thermometer heats up itself",
+   "watch": [
+    {
+     "see": "says the sun warmed the thermometer, not only the air",
+     "means": "may know why the shade is used",
+     "next": "ask: where would you put a weather station at school?"
+    },
+    {
+     "see": "says it is hotter air in the sun",
+     "means": "partly true close to warm ground",
+     "next": "hold the thermometer in the shade of your own body in the same sunny spot: what happens after some minutes?"
+    },
+    {
+     "see": "reads it at once",
+     "means": "it needs time",
+     "next": "ask: is the number still moving? wait until it stops"
+    },
+    {
+     "see": "finds no difference",
+     "means": "cloud, wind or a short wait",
+     "next": "try again on a clear day"
+    }
+   ],
+   "safety": "thermometer without mercury; a broken glass one is a job for an adult | nobody touches metal or pavement that lies in the sun, not even to test it: it can burn; wear shoes | sun hat and shade in strong heat | read it with the sun behind you; never look at the sun | you lay the thermometer on warm ground, and take it off when it comes near its top mark"
+  },
+  {
+   "id": "does-a-fan-cool-a-thermometer",
+   "can": "feel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "fan": "a stiff piece of cardboard",
+      "do": "wave the cardboard at the thermometer",
+      "time": "keep it up for two minutes, taking turns"
+     },
+     {
+      "fan": "an electric fan",
+      "do": "let the fan blow at the thermometer from two steps away",
+      "time": "wait five minutes"
+     }
+    ]
+   },
+   "materials": "a dry thermometer for rooms that has been in this room for an hour | {fan}",
+   "setup": "read the thermometer and write down the number",
+   "ask": "ask before: what will the number do, go up, go down or stay? what will your hand feel? | then {do} | {time}, then read again and feel with a dry hand | usual result: the number stays nearly the same, the hand feels cooler | ask: how can both be true? | answer: moving air takes warmth away from warm skin; the thermometer is already as warm as the air, so there is nothing to take away",
+   "watch": [
+    {
+     "see": "says the skin is warm and loses warmth, the thermometer does not",
+     "means": "has a hard idea",
+     "next": "ask: so what does the weather report mean by: feels like?"
+    },
+    {
+     "see": "expects the number to drop, is surprised",
+     "means": "so are most adults",
+     "next": "do it again to be sure, then ask: what is a fan good for, then?"
+    },
+    {
+     "see": "the number does change a little",
+     "means": "sun, a warm motor or a hand on the thermometer",
+     "next": "keep hands off and try again"
+    },
+    {
+     "see": "thinks the thermometer is broken",
+     "means": "a fair suspicion",
+     "next": "hold the tip between two fingers for a minute: does it still go up?"
+    }
+   ],
+   "safety": "electric fan: a parent switches it on; fingers, hair and sleeves away from the blades, no water near it | thermometer without mercury"
+  }
+ ],
+ "left_out": {
+  "reading a thermometer on screen": "no game draws a thermometer or a rain gauge yet",
+  "ribbon in the wind": "covered by what-is-wind",
+  "records over weeks": "covered by weather-patterns",
+  "home-made wind vane": "in the lesson as an idea"
+ },
+ "sources": [
+  "https://www.cocorahs.org/Content.aspx?page=measurerain",
+  "https://forecast.weather.gov/glossary.php?word=WIND+DIRECTION",
+  "https://learningweather.psu.edu/node/40"
+ ]
+}

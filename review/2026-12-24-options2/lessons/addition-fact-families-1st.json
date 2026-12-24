@@ -1,0 +1,11 @@
+{
+ "id": "addition-fact-families-1st",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"13 − 6 = 7, because they already know 6 and 7 belong together with 13\"",
+   "new": "    - \"13 − 6 = 7, because 6, 7 and 13 belong together\"",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

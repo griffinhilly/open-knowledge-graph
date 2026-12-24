@@ -1,0 +1,169 @@
+{
+ "title": "What is a cell",
+ "intro": "Your child is learning that a cell is the smallest thing that is alive by itself, and that every living thing is one cell or many cells.",
+ "errors": {
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or may have tapped too fast.",
+   "next": "Read the clue again. Look the word up in the lesson together."
+  },
+  "mixes-cells-and-atoms": {
+   "means": "Both are too small to see, so they may feel the same to your child.",
+   "next": "Say, \"One cell holds many billions of atoms.\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two names that belong together.",
+   "next": "Say both names and what is different about them. Then play again."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way round, or started from the end.",
+   "next": "Ask, \"Which one is at the very start?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the start and the end but not the middle.",
+   "next": "Ask, \"Could this step happen if that one had not happened yet?\""
+  },
+  "thinks-a-part-is-alive": {
+   "means": "Your child may not see where being alive starts.",
+   "next": "Ask, \"Who does the eating, the growing and the dividing?\""
+  },
+  "thinks-cells-come-from-nothing": {
+   "means": "Your child may think food turns straight into skin.",
+   "next": "Ask, \"What could a skin cell beside the cut do?\""
+  },
+  "thinks-cells-get-bigger": {
+   "means": "Your child may think that big animals have big cells, a very natural idea.",
+   "next": "Ask, \"Is a tall house built from giant bricks, or from more bricks?\""
+  },
+  "thinks-cells-swim-in-a-bag": {
+   "means": "Your child may think of the body as holding cells, not as made of them.",
+   "next": "Ask, \"Is a brick wall full of bricks, or made of bricks?\""
+  },
+  "thinks-everything-has-cells": {
+   "means": "Your child may mix up cells and atoms, or take any small part for a cell.",
+   "next": "Ask, \"Can it grow and make more of itself?\""
+  },
+  "thinks-only-animals-have-cells": {
+   "means": "Your child may link cells with animals or with people only.",
+   "next": "Ask, \"Is it alive?\" Then, \"So what is it made of?\""
+  }
+ },
+ "tasks": {
+  "made-of-cells": {
+   "title": "Made of cells",
+   "about": "This checks whether your child can tell what is made of cells."
+  },
+  "from-atom-to-hand": {
+   "title": "From atom to hand",
+   "about": "This checks whether your child can order things by size, from an atom to a hand."
+  },
+  "which-cell-does-it": {
+   "title": "Which cell does it",
+   "about": "This checks whether your child can link a kind of cell with its job."
+  },
+  "cells-at-work": {
+   "title": "Cells at work",
+   "about": "This checks whether your child can give reasons about growing, healing and being alive."
+  },
+  "blow-it-up": {
+   "title": "Blow it up",
+   "materials": "A sheet of paper, a pencil and ruler, and a coin about 2 centimeters wide.",
+   "setup": "Draw round the coin. This is a cell from the inside of a cheek, made more than 300 times bigger. All other things get bigger by the same amount.",
+   "say": "\"How big must we draw a grain of salt now? Show me with your hands first.\" (A square about 10 centimeters wide.) \"Then a bacterium?\" (A pencil dot, less than a millimeter.) \"Then {extra}?\" ({big}.) \"And an atom?\" (Still far too small to draw, thousands of times smaller than the dot.) The numbers are rounded, since cells and grains differ in size.",
+   "watch": [
+    {
+     "see": "Is surprised that the salt grain is so big.",
+     "means": "Your child begins to feel how small a cell is.",
+     "next": "Ask, \"How many cells would fit along the side of the salt grain?\" (About five.)"
+    },
+    {
+     "see": "Thinks a cell is nearly as small as an atom.",
+     "means": "Both cannot be seen.",
+     "next": "Say, \"The dot is a bacterium, and it alone holds many billions of atoms.\""
+    },
+    {
+     "see": "Wants to know the biggest cell.",
+     "means": "This is a good question.",
+     "next": "Say, \"A yolk of a bird's egg is, at the start, one giant cell full of food.\""
+    },
+    {
+     "see": "The numbers are too much.",
+     "means": "That is fine, since the pictures count.",
+     "next": "Only draw coin, square and dot, and tell which is which."
+    }
+   ],
+   "safety": "Coins are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "an ant, half a centimeter long": "an ant, half a centimeter long",
+    "about 1 meter 70: longer than most bathtubs": "About 1 meter 70: longer than most bathtubs",
+    "about 3 centimeters thick, like a broom handle": "About 3 centimeters thick, like a broom handle",
+    "about 2 meters: as high as a door": "About 2 meters: as high as a door"
+   }
+  },
+  "answer-the-cell-mix-up": {
+   "title": "Answer the cell mix-up",
+   "materials": "Nothing, or paper to draw on.",
+   "setup": "Read the idea aloud as if a friend had said it.",
+   "say": "\"A friend says, {idea}.\" \"What is right about it, if anything? What would you tell your friend?\" Answer: {ans}. Then ask, \"{ask}\"",
+   "watch": [
+    {
+     "see": "Explains with an example or a drawing.",
+     "means": "Your child may have made the idea their own.",
+     "next": "Ask your child to make up a mix-up for you."
+    },
+    {
+     "see": "Agrees with the friend.",
+     "means": "The idea is common, also in much older students.",
+     "next": "Ask, \"Is it alive? What does everything alive have?\""
+    },
+    {
+     "see": "Says it is wrong, without a reason.",
+     "means": "Your child remembers a sentence.",
+     "next": "Ask, \"How do people know that?\" (They looked, with microscopes, at thousands of living things.)"
+    },
+    {
+     "see": "Is uneasy about bacteria or cells inside.",
+     "means": "Some children are.",
+     "next": "Say, \"They have been there all your life, and they are part of how a body works.\""
+    }
+   ],
+   "values": {
+    "only animals have cells, because plants do not move": "Only animals have cells, because plants do not move",
+    "a baby has a few big cells, and they stretch": "A baby has a few big cells, and they stretch",
+    "cells are tiny animals that live inside us": "Cells are tiny animals that live inside us",
+    "a rock is made of grains, so the grains are its cells": "A rock is made of grains, so the grains are its cells",
+    "how could you show it? (look at a thin onion skin under a microscope)": "How could you show it? (Look at a thin onion skin under a microscope.)",
+    "what is it like: blowing up a balloon, or building with more bricks?": "What is it like: blowing up a balloon, or building with more bricks?",
+    "what would be left of you without cells? (water, salts and the material between the cells, but nobody)": "What would be left of you without cells? (Water, salts and the material between the cells, but nobody.)",
+    "what would a grain have to do to count as a cell?": "What would a grain have to do to count as a cell?"
+   }
+  }
+ },
+ "lines": {
+  "has-cells": "Is this made of one or more cells? Tap one. Then tap the check mark.",
+  "has-cells.cells": "It is a living thing or a fresh part of one. All living things are made of cells.",
+  "has-cells.none": "It was never alive, so it has no cells. It is made of atoms and molecules, as all things are.",
+  "tiny-to-large": "Go from the smallest to the largest. Tap them in order. Then tap the check mark.",
+  "tiny-to-large.why": "A water molecule is made of three atoms. Even a bacterium holds billions of molecules. Most body cells are larger than a bacterium and smaller than a salt grain.",
+  "cell-job": "Which cell does this job? Tap one. Then tap the check mark.",
+  "cell-job.why": "Cells in a large body have different shapes, each good for its job.",
+  "cell-job.flip": "Which job does this cell do? Tap one. Then tap the check mark.",
+  "cell-why.elephant": "How do their muscle cells compare? Tap one. Then tap the check mark.",
+  "cell-why.elephant.why": "Large bodies are built from more cells.",
+  "cell-why.puppy": "What happens to its cells? Tap one. Then tap the check mark.",
+  "cell-why.puppy.why": "Growing is mostly making more cells. Many of them also grow a little before they divide.",
+  "cell-why.cut": "Where did the new skin cells come from? Tap one. Then tap the check mark.",
+  "cell-why.cut.why": "New cells come only from cells. Food gives them the building material.",
+  "cell-why.yeast": "What can this one cell do? Tap one. Then tap the check mark.",
+  "cell-why.yeast.why": "It takes in food, grows and divides by itself.",
+  "cell-why.pieces": "What is true about these parts? Tap one. Then tap the check mark.",
+  "cell-why.pieces.why": "The parts work only together. That is why the cell is called the smallest living thing.",
+  "cell-why.hooke": "What were the boxes? Tap one. Then tap the check mark.",
+  "cell-why.hooke.why": "Cork is dead bark. The walls stay when the living part has gone.",
+  "cell-why.leaf": "What will you see? Tap one. Then tap the check mark.",
+  "cell-why.leaf.why": "A leaf is not a bag of cells. It is built of them.",
+  "cell-why.atoms": "What is right? Tap one. Then tap the check mark.",
+  "cell-why.atoms.why": "Atoms and molecules are far smaller, but they are not alive.",
+  "cell-why.shapes": "Why are they so different? Tap one. Then tap the check mark.",
+  "cell-why.shapes.why": "Long threads carry messages. Small disks slip through narrow tubes."
+ }
+}

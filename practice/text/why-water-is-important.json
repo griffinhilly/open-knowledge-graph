@@ -1,0 +1,156 @@
+{
+ "title": "Why water is important",
+ "intro": "Your child is learning that people, animals and plants need water to stay alive, including those in dry places. We use water to drink, cook, wash, clean and water plants, and it is worth not wasting.",
+ "errors": {
+  "goes-with-water": {
+   "means": "Your child may be thinking of what goes with water rather than what needs it.",
+   "next": "Say, \"A cup holds water. Does the cup get thirsty?\""
+  },
+  "moves-so-needs-it": {
+   "means": "Your child may be using moving as the sign of life.",
+   "next": "Pretend to give a toy car a drink, then a toy dog. Ask which real one would be thirsty."
+  },
+  "rock-needs-it": {
+   "means": "Your child may be guessing, or may be thinking of rocks seen in rivers and rain.",
+   "next": "Look at a stone and a plant together. Ask which one drinks, then water the plant."
+  },
+  "missed-the-question": {
+   "means": "Your child may be going by the pictures, or may not have caught the question.",
+   "next": "Play the question again and ask your child to tell you what it asked."
+  }
+ },
+ "tasks": {
+  "who-needs-water": {
+   "title": "Who needs water",
+   "about": "This checks whether your child can pick which picture needs water to live, and answer questions about things that go with water: a cup, an umbrella and rain."
+  },
+  "water-hunt": {
+   "title": "Water hunt",
+   "materials": "Nothing to gather.",
+   "setup": "Walk around {place} together.",
+   "say": "\"Where do we use water here? Show me. Who or what is it for?\" Ask your child to think first about {first}. Possible finds: {uses}. Indoors, something that is not a person may be a plant, a pet or the dishes.",
+   "watch": [
+    {
+     "see": "Shows places and says what the water is for.",
+     "means": "Your child may see how often we use water.",
+     "next": "Ask, \"Which one could we not do without?\""
+    },
+    {
+     "see": "Shows places but does not say what for.",
+     "means": "Your child knows where, and the reason may come later.",
+     "next": "Act it out together: what would we do here?"
+    },
+    {
+     "see": "Names only drinking.",
+     "means": "That is the use your child knows best, and it is a good answer.",
+     "next": "Ask how the dishes get clean, or what the trees drink."
+    },
+    {
+     "see": "Wants to play with the water.",
+     "means": "Playing is a good way to get to know water.",
+     "next": "Set out a bowl, a cup and a towel, and stay beside your child."
+    }
+   ],
+   "safety": "Stay within reach of your child around water, even shallow water. You turn on the hot tap. Puddles and ponds are not for drinking. Hold hands near streets."
+  },
+  "two-stems": {
+   "title": "Two stems",
+   "materials": "You need two cut stems of {stem}, two cups and water.",
+   "setup": "Put one stem in a cup of water and one in an empty cup. Set them side by side on {where}, out of hot sun.",
+   "say": "\"What will happen to this one? And to this one?\" Look together after a few hours and again the next day. \"What is different?\" The dry one usually goes limp first. If both droop, try again with fresher stems.",
+   "watch": [
+    {
+     "see": "Guesses that the dry one will droop or die.",
+     "means": "Your child may know that plants need water.",
+     "next": "As soon as it is limp but still green and soft, trim the end and put it in water. Guess again: can it stand up? This may take some hours. A crisp, dry stem will not come back."
+    },
+    {
+     "see": "Guesses that nothing will happen.",
+     "means": "Plants may not seem thirsty to your child.",
+     "next": "Look again tomorrow and touch both."
+    },
+    {
+     "see": "Changes their idea after looking.",
+     "means": "Your child is learning from what happened.",
+     "next": "Try again with another plant."
+    },
+    {
+     "see": "Forgets about it.",
+     "means": "Waiting is hard.",
+     "next": "Put the cups where your child eats."
+    }
+   ],
+   "safety": "You pick and cut the stems. Use no unknown plants. No tasting. Wipe up spills and wash hands after."
+  },
+  "one-cup-left": {
+   "title": "One cup left",
+   "materials": "You need a toy and a cup of water, or an empty cup to pretend with.",
+   "setup": "Tell a story: {why}, and there is just one cup of water left. In the story, {who} is thirsty and also wants to {other}.",
+   "say": "\"What could {who} do with the water? Why?\" Listen for a reason. Sharing it out is a good answer.",
+   "watch": [
+    {
+     "see": "Gives a reason, such as drinking first because of thirst.",
+     "means": "Your child may see that some uses matter more.",
+     "next": "Ask, \"What could wait until there is more water?\""
+    },
+    {
+     "see": "Shares it between the two.",
+     "means": "Your child has found a third way.",
+     "next": "Pour it out and ask if there is enough for both."
+    },
+    {
+     "see": "Says to get more from the tap.",
+     "means": "Your child knows where water comes from at home.",
+     "next": "Say there is no tap in the story for now, and ask what then."
+    },
+    {
+     "see": "Pours it all out at once.",
+     "means": "Your child may be playing.",
+     "next": "Tell the story again with pretend water."
+    }
+   ],
+   "safety": "Wipe up spills. This is only a story: never hold back your child's own drinks."
+  },
+  "clean-it-two-ways": {
+   "title": "Clean it two ways",
+   "materials": "You need {thing} with two smears of {mess}, two cloths and a little cool water.",
+   "setup": "Leave the smears until they are sticky, but not hard. Keep one cloth dry and wet the other.",
+   "say": "\"Which cloth will clean best? Try one on each smear.\" Then ask, \"What did the water do?\" The wet cloth usually cleans it, and the dry one smears it or leaves it sticky. If the dry one does well, what your child saw is right. Ask which smear feels sticky.",
+   "watch": [
+    {
+     "see": "Says the water made it soft, wet or slide off.",
+     "means": "Your child has a reason from what they saw.",
+     "next": "Ask what else at home water helps to clean."
+    },
+    {
+     "see": "Says the wet cloth is better but gives no reason.",
+     "means": "Your child has seen it, and words may follow.",
+     "next": "Do it again slowly and touch the smear when it is wet."
+    },
+    {
+     "see": "After trying both, goes on rubbing with the dry cloth, or says harder is better.",
+     "means": "Your child may think effort does it, which is partly true. Rubbing with the dry cloth at first is only doing the test.",
+     "next": "Let the wet cloth rest on the smear, then wipe."
+    },
+    {
+     "see": "Keeps washing everything.",
+     "means": "Your child has found a good job.",
+     "next": "Let them carry on with a small bowl while you stay beside them."
+    }
+   ],
+   "safety": "These are foods, so check for allergies. Afterward, wash hands, cloths and whatever had the food on it. Wipe up spills."
+  }
+ },
+ "lines": {
+  "needs-water": "Which one needs water to stay alive? Tap it.",
+  "needs-water.why": "Animals and plants need water to live. The other things are not alive. They never get thirsty.",
+  "needs-water-dry": "Which one needs water to stay alive? Tap it.",
+  "needs-water-dry.why": "A cactus and a camel live in dry places. They can wait a long time. But they need water too.",
+  "drink-from": "Which one do we drink water from? Tap it.",
+  "drink-from.why": "We drink water from a cup. The cup itself does not need water.",
+  "rain-off": "Which one do we hold up to keep the rain off? Tap it.",
+  "rain-off.why": "An umbrella keeps the rain off us. It does not need water to live.",
+  "fills-rivers": "Which one falls from the sky and fills the rivers? Tap it.",
+  "fills-rivers.why": "Rain falls from the sky. It fills rivers and ponds."
+ }
+}

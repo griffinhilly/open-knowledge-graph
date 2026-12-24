@@ -1,0 +1,17 @@
+{
+ "id": "body-painting-and-face-painting",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Regular poster paint\", \"Special face paint that is safe for skin\", \"House paint\", \"Any paint you can find\"]",
+   "new": "  options: [\"Regular poster paint\", \"Face paint made for skin\", \"House paint\", \"Any paint you can find\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"Nothing special\", \"An animal, a superhero, a fairy, or any character\", \"Only yourself\", \"Only a clown\"]",
+   "new": "  options: [\"Nothing special at all\", \"Any character you like\", \"Only yourself\", \"Only a clown\"]",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "topic": "sound-and-silence",
+ "understand": {
+  "sound": "sound = what we hear | something shakes and makes it",
+  "quiet": "silence = no sound we can hear | in real rooms a little sound is nearly always left",
+  "gap": "a gap in music is part of the music"
+ },
+ "can": {
+  "notice": {"claim": "produce", "does": "listens in a quiet moment and tells or shows what was heard"},
+  "end": {"claim": "recognize", "does": "shows when a fading sound has gone, by ear alone"},
+  "stop": {"claim": "produce", "does": "stops moving when the sound stops, starts when it starts"},
+  "pattern": {"claim": "produce", "does": "claps a short pattern and keeps the silent gap"},
+  "lead": {"claim": "transfer", "does": "uses sound and silence on purpose in a song"}
+ },
+ "errors": {},
+ "tasks": [
+  {"id": "quiet-listening", "can": "notice", "mode": "DO", "judge": "adult", "medium": "adult", "level": 1, "gen": "adultCard",
+   "params": {"slots": {"place": ["in the kitchen", "by an open window", "in bed", "on a bench outdoors"], "breaths": ["three", "five"]}},
+   "materials": "none", "setup": "{place} | adult and child sit still, child may close eyes, adult keeps eyes open",
+   "ask": "say: let us make no sound for {breaths} slow breaths and listen | then ask: what did you hear? | child may tell, point or copy the sound",
+   "watch": [
+    {"see": "tells of a small or far-off sound", "means": "hears what is left when it is quiet", "next": "listen again: anything even quieter?"},
+    {"see": "says nothing, there was no sound", "means": "may mean nobody talked", "next": "listen again, adult whispers the name of one sound"},
+    {"see": "names things that make no sound now", "means": "may be saying what is usually there", "next": "ask: did your ears hear it just now?"},
+    {"see": "giggles or talks", "means": "being quiet is hard", "next": "one breath only"},
+    {"see": "often misses everyday sounds, at other times too", "means": "can have many causes, such as being busy or having a cold", "next": "if it keeps happening, mention it to child's doctor and ask about a hearing check"}],
+   "safety": "open window: opened less than 4 inches or with a guard; a screen does not stop a fall; sit on the floor back from the sill, no climbing | outdoors: not next to a road"},
+  {"id": "stop-when-it-stops", "can": "stop", "mode": "DO", "judge": "adult", "medium": "adult", "level": 1, "gen": "adultCard",
+   "params": {"slots": {"sound": ["a pot tapped fast and steadily with a spoon", "adult's singing", "music from a phone"], "move": ["walk", "sway", "wave your arms", "wiggle your fingers"]}},
+   "materials": "for the sound: {sound}", "setup": "clear space | adult stands behind child or hides own hands, so child hears the stop and does not see it",
+   "ask": "say: when you hear the sound, {move}; when it stops, be a statue | no gaps while the sound is on | adult stops at surprising moments, each stop a clear silence of a few seconds | then child makes the sound and adult moves",
+   "watch": [
+    {"see": "stops soon after the sound stops", "means": "may be listening closely", "next": "make the silences longer: can the statue wait?"},
+    {"see": "looks at adult to know when to stop", "means": "may be using eyes", "next": "hide the sound maker"},
+    {"see": "keeps going", "means": "may be enjoying the moving, or stopping may be hard for now", "next": "slower moves, longer sounds, say stop at first"},
+    {"see": "starts again in the silence", "means": "waiting is the hard part", "next": "make the silence very short"}],
+   "safety": "clear floor space | keep loud sounds away from ears"},
+  {"id": "when-is-it-gone", "can": "end", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"rows": [{"ringer": "a metal pot lid held up by its knob and tapped", "need": "a metal pot lid, a spoon", "cut": "touch the lid"}, {"ringer": "a stemmed glass held by the stem and tapped lightly", "need": "a stemmed glass, a spoon", "cut": "touch the glass"}, {"ringer": "a hum that adult lets fade", "need": "voice", "cut": "stop humming"}], "slots": {"sign": ["put your hand down", "touch the floor", "point to your ear"]}},
+   "materials": "{need}", "setup": "adult tests first: the sound must last some seconds, or use another lid or glass, or a hum | child sits with one hand up, eyes closed or turned away, so ears do the work",
+   "ask": "say: when you can not hear it any more, {sign} | make the sound once: {ringer} | adult listens too | do it three times, some left to fade, some cut short | to cut it short: {cut}",
+   "watch": [
+    {"see": "gives the sign close to the end, long or short", "means": "may be following the sound itself", "next": "child makes the sound, adult gives the sign"},
+    {"see": "gives the sign after the same wait each time", "means": "may be guessing the time", "next": "cut one very short, then let one go on"},
+    {"see": "gives the sign at once", "means": "right if the sound was cut short | if it was still going: may have heard the start only, or be eager", "next": "listen together with eyes open first"},
+    {"see": "gives the sign a little later than adult", "means": "may still hear it", "next": "ask: was it still there?"}],
+   "safety": "glass: adult holds and taps it | tap softly, not near ears"},
+  {"id": "song-with-a-hole", "can": "lead", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"slots": {"song": ["a song the child knows well", "a counting song"], "hole": ["stop just before the last word", "leave out one word each time it comes", "stop in the middle and wait"]}},
+   "materials": "voices", "setup": "sing {song} together once, all the way",
+   "ask": "say: now the song gets a hole | the hole: {hole} | then child decides where the hole goes | ask: what did the quiet bit feel like? | that last question has no wrong answer",
+   "watch": [
+    {"see": "waits in the hole, then comes in again", "means": "may keep the song going inside", "next": "two holes"},
+    {"see": "sings straight through", "means": "the song pulls them along", "next": "hold up a hand for the hole"},
+    {"see": "fills the hole with the word, and laughs", "means": "knows what is missing", "next": "take turns filling it and leaving it"},
+    {"see": "makes a hole of own", "means": "uses silence on purpose", "next": "adult must follow child's hand"}],
+   "safety": ""},
+  {"id": "clap-with-a-gap", "can": "pattern", "mode": "DO", "judge": "adult", "medium": "adult", "level": 3, "gen": "adultCard",
+   "params": {"slots": {"pattern": ["clap, clap, gap, clap", "clap, gap, clap, clap", "clap, gap, clap, gap, clap", "clap, clap, clap, gap, clap"], "gap": ["open hands wide", "touch lips with one finger", "nod"]}},
+   "materials": "hands", "setup": "sit facing each other | in every gap: {gap}, with no sound",
+   "ask": "adult claps {pattern}, evenly, twice | gap = silence as long as one clap | child copies | then child makes one with a gap for adult to copy",
+   "watch": [
+    {"see": "keeps the gap in the right place", "means": "may hear the silence as part of the pattern", "next": "do it without the gap movement"},
+    {"see": "right number of claps, no gap", "means": "heard the claps, not yet the silence", "next": "whisper shh in the gap"},
+    {"see": "claps on and on", "means": "the stop is hard, or clapping is fun", "next": "one clap, one gap, only"},
+    {"see": "own pattern has gaps, copying does not", "means": "can use silence; remembering a pattern is a separate skill", "next": "copy the child's patterns for a while"}],
+   "safety": ""}
+ ],
+ "left_out": {
+  "screen task": "devices add delay, and a stop on screen can be seen as well as heard | a game with a person does it better",
+  "what is silence quiz": "tests the word, not the listening",
+  "which thing made the sound": "belongs with everyday sounds",
+  "louder and quieter": "covered by loud and quiet",
+  "score for staying quiet": "measures patience, not listening"
+ }
+}

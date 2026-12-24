@@ -1,0 +1,116 @@
+{
+ "title": "Doubles up to 5 and 5",
+ "intro": "Your child is learning that a double is the same number twice, such as 4 and 4, and that the total can be split back into those two equal parts. Double 4 is a different thing from 4 and 2 more. Any way of working that gives the right number is right.",
+ "errors": {
+  "one-off": {
+   "means": "Your child may have counted the starting number as the first step, or lost one count.",
+   "next": "Lay it out with blocks. Name the first pile, then touch only the others while your child counts on."
+  },
+  "other-way-round": {
+   "means": "Your child may have mixed up plus and minus.",
+   "next": "Act it out: more come in. Ask, \"Will there be more or fewer than before?\""
+  },
+  "repeats-a-number": {
+   "means": "Your child may have kept only one of the numbers in mind, or be guessing.",
+   "next": "Put out both piles and move a finger around all of them. Ask, \"How many in all?\""
+  }
+ },
+ "tasks": {
+  "the-same-on-the-other-hand": {
+   "title": "Both hands the same",
+   "materials": "Just your hands. If you want to check with things, {t} large blocks.",
+   "setup": "Your child holds up {n} on one hand. Help with the fingers if needed.",
+   "say": "\"Now do the same on your other hand. How many fingers are up altogether? How did you find out?\" Then do it too, both of you together, and ask, \"Were we right?\" The answer is {t}.",
+   "watch": [
+    {
+     "see": "Says {t} without counting each finger.",
+     "means": "Your child may know this double, or see it at a glance.",
+     "next": "Put hands behind backs and say, \"Tell me without looking.\""
+    },
+    {
+     "see": "Counts everything from one and gets {t}.",
+     "means": "It is right, and a sure way, with more counting.",
+     "next": "Ask, \"How many on this hand? Can you go on from there?\""
+    },
+    {
+     "see": "Says {n}.",
+     "means": "Your child may be telling one hand only.",
+     "next": "Have your child wiggle the fingers of both hands and say, \"All of these.\""
+    },
+    {
+     "see": "Says {p}, though both hands show {n}.",
+     "means": "Your child may have lost count, or added two more and not the same number.",
+     "next": "Lay out a row of {n}, and under it the same row again."
+    },
+    {
+     "see": "Puts up a different number on the other hand.",
+     "means": "It may be a slip, or hard for the fingers.",
+     "next": "Have your child put the hands palm to palm. Ask, \"Does each finger have a partner?\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "one-dot-page-is-shut": {
+   "title": "The shut dot book",
+   "materials": "A sheet of thick paper, a pencil or crayon, and {t} large blocks for checking.",
+   "setup": "Before your child looks, fold the paper like a book and open it. Draw {n} big dots on the left page and {n} on the right, then shut it. Keep it flat on the table so that no dots show through.",
+   "say": "\"There are {t} dots in this book, and just as many on one page as on the other. How many are on one page? How did you work it out?\" Then open it and look. The answer is {n} on each page.",
+   "watch": [
+    {
+     "see": "Says {n}, and tells that {n} and {n} is {t}.",
+     "means": "Your child may use a double from the other end.",
+     "next": "Let your child make a dot book for you."
+    },
+    {
+     "see": "Says {t}.",
+     "means": "Your child may be telling the whole and not one page.",
+     "next": "Give your child {t} blocks to share out on two sheets of paper."
+    },
+    {
+     "see": "Shares out fingers or blocks to find it.",
+     "means": "It is right, and a sure way.",
+     "next": "Ask, \"So what is {n} and {n}?\""
+    },
+    {
+     "see": "Says a number for one page that would not match the other.",
+     "means": "Your child may be guessing.",
+     "next": "Ask, \"And how many on the other page then? Is it the same number on both?\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks. Use the pencil or crayon sitting down. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "doubles-we-can-find": {
+   "title": "Find a double",
+   "materials": "Nothing but what is around you.",
+   "setup": "Look {place}. Show your child one: {show}.",
+   "say": "\"Here is a number and the same number again. Find more like that.\" For each one ask, \"How many here? How many there? How many altogether?\" One that is easy to miss is {more}. Anything with the same number twice is right.",
+   "watch": [
+    {
+     "see": "Finds one and tells all three numbers.",
+     "means": "Your child may see two equal parts and the whole.",
+     "next": "Ask, \"What is the biggest double you can find?\""
+    },
+    {
+     "see": "Finds two things that go together, but not the same number of each.",
+     "means": "Your child may be thinking of pairs, and not of numbers.",
+     "next": "Count each part together. Ask, \"Is it the same number?\""
+    },
+    {
+     "see": "Finds a pair and says \"one and one\".",
+     "means": "It is right. One and one is a double too.",
+     "next": "Ask for one with more than one in each part."
+    },
+    {
+     "see": "Finds none.",
+     "means": "It may be a hard thing to look for.",
+     "next": "Make one: put 3 spoons here and ask for the same over there."
+    }
+   ],
+   "safety": "No climbing on furniture. Keep knives and hot things out of reach. Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "doubles-to-ten": {
+   "title": "Doubles up to ten",
+   "about": "Your child picks the total of a number added to itself, up to 5 and 5."
+  }
+ }
+}

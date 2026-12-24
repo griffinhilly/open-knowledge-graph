@@ -1,0 +1,586 @@
+{
+ "topic": "static-electricity-intro",
+ "understand": {
+  "two": "there are two kinds of charge, plus and minus; most things have equal amounts of both",
+  "rub": "when two things touch or rub, a little charge can move from one to the other; no charge is made",
+  "rule": "unlike charges pull together, like charges push apart",
+  "plain": "a charged thing also pulls things that have no extra charge, such as paper, a wall or water",
+  "dry": "it works best in dry air; damp lets the charge leak away",
+  "spark": "a spark is charge jumping through the air; lightning is a giant one",
+  "magnet": "it is not magnetism: a charged comb pulls paper, a magnet does not"
+ },
+ "can": {
+  "rule": {
+   "claim": "recognize",
+   "does": "says whether two things pull together or push apart"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains what rubbing does"
+  },
+  "comb": {
+   "claim": "explain",
+   "does": "shows a pull without touch, and that rubbing is needed"
+  },
+  "tape": {
+   "claim": "explain",
+   "does": "makes tapes that push apart or pull together"
+  },
+  "trouble": {
+   "claim": "transfer",
+   "does": "finds out why it did not work"
+  }
+ },
+ "errors": {
+  "like-charges-pull": {
+   "looks": "mixes up which charges pull and which push",
+   "suggests": "the rule goes against: like goes with like",
+   "next": "rub two things in the same way: are they charged alike?"
+  },
+  "plain-is-not-pulled": {
+   "looks": "says a thing with no extra charge is not pulled",
+   "suggests": "the rule speaks of two charges only; in one study only 5 of 80 students explained the paper bits well",
+   "next": "hold a rubbed comb near paper that nobody rubbed"
+  },
+  "rubbing-makes-charge": {
+   "looks": "says rubbing makes new charge",
+   "suggests": "it was not there to see before",
+   "next": "ask: if the comb gained some, where did it come from?"
+  },
+  "heat-does-it": {
+   "looks": "says warmth is what does the pulling",
+   "suggests": "rubbing does make things warm",
+   "next": "warm the comb in your hands without rubbing: does it pull?"
+  },
+  "mixes-with-magnets": {
+   "looks": "takes it for magnetism",
+   "suggests": "both pull without touch",
+   "next": "ask: does a magnet pick up paper?"
+  },
+  "damp-helps": {
+   "looks": "says damp air or water makes it work better",
+   "suggests": "water and electricity belong together in warnings",
+   "next": "breathe on the comb and try again"
+  },
+  "another-kind": {
+   "looks": "takes static and other electricity for two different things",
+   "suggests": "one shocks for a moment, one runs a lamp",
+   "next": "ask: what moves in a spark? what moves in a wire?"
+  },
+  "plain-means-empty": {
+   "looks": "takes balanced for empty, or for all of one kind",
+   "suggests": "no extra charge sounds like no charge",
+   "next": "draw a spoon with five plus and five minus signs: how much is left over?"
+  },
+  "comb-always-charged": {
+   "looks": "says a comb pulls without rubbing",
+   "suggests": "may have seen it only after combing",
+   "next": "try it with a comb that has lain about all day"
+  }
+ },
+ "lines": {
+  "pull-push": "do they pull together or push apart?",
+  "pull-push.t": "plus and minus pull each other, and a charged thing also pulls things with no extra charge",
+  "pull-push.a": "both have the same kind of charge, and like charges push each other away",
+  "pull-push.bits": "the paper has no extra charge, and still the charged comb pulls it",
+  "pull-push.swap": "one gained minus, the other lost it: now they are unlike",
+  "static.where-from": "where did it come from?",
+  "static.where-from.why": "charge moved from the wool to the comb; nothing was made",
+  "static.left-wool": "what is the scarf like now?",
+  "static.left-wool.why": "before, plus and minus were equal; now some minus is gone, so there is more plus than minus",
+  "static.wall": "why does it stick?",
+  "static.wall.why": "charges inside the wall shift a tiny bit toward or away from the balloon, and that is enough for a pull",
+  "static.magnet": "would a magnet pick them up as well?",
+  "static.magnet.why": "a magnet pulls iron and steel, not paper; this pull comes from electric charge",
+  "static.damp": "when does it work better?",
+  "static.damp.why": "in damp air the charge leaks away",
+  "static.spark": "what happened?",
+  "static.spark.why": "your body had picked up extra charge; it jumped through the air as a spark",
+  "static.lightning": "what do they have in common?",
+  "static.lightning.why": "in both, charge that had built up jumps through the air; lightning is immensely stronger and can kill",
+  "static.wire": "what is the same in both?",
+  "static.wire.why": "in static electricity charge has built up in one place; in a lit lamp it keeps moving round",
+  "static.hairs": "what do you know about their charge?",
+  "static.hairs.why": "they push each other away, and only like charges do that",
+  "static.straws": "what do they do?",
+  "static.straws.why": "both got the same kind of charge from the same cloth",
+  "static.equal": "what do we say about it?",
+  "static.equal.why": "the charges are there, and they balance; most things are like that",
+  "static.wet": "what does it do now?",
+  "static.wet.why": "on a wet comb the charge leaks away",
+  "static.proof": "what shows that it is not?",
+  "static.proof.why": "magnets pull things without touch as well, but they do not pull paper",
+  "static.not-rubbed": "what do the bits do?",
+  "static.not-rubbed.why": "plus and minus are balanced in the comb until something rubs it"
+ },
+ "tasks": [
+  {
+   "id": "together-or-apart",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "pull-push",
+    "groups": {
+     "t": "pull together",
+     "a": "push apart"
+    },
+    "items": [
+     {
+      "t": "A plus charge and a minus charge",
+      "g": "t",
+      "e": {
+       "a": "like-charges-pull"
+      }
+     },
+     {
+      "t": "A rubbed comb and dry bits of paper",
+      "g": "t",
+      "e": {
+       "a": "plain-is-not-pulled"
+      },
+      "w": "bits"
+     },
+     {
+      "t": "A rubbed balloon and a wall nobody rubbed",
+      "g": "t",
+      "e": {
+       "a": "plain-is-not-pulled"
+      }
+     },
+     {
+      "t": "Hair and the balloon that rubbed it",
+      "g": "t",
+      "e": {
+       "a": "like-charges-pull"
+      },
+      "w": "swap"
+     },
+     {
+      "t": "A rubbed comb and a thin stream of water",
+      "g": "t",
+      "e": {
+       "a": "plain-is-not-pulled"
+      }
+     },
+     {
+      "t": "A rubbed plastic ruler and a feather nobody rubbed",
+      "g": "t",
+      "e": {
+       "a": "plain-is-not-pulled"
+      }
+     },
+     {
+      "t": "A plus charge and a plus charge",
+      "g": "a",
+      "e": {
+       "t": "like-charges-pull"
+      }
+     },
+     {
+      "t": "A minus charge and a minus charge",
+      "g": "a",
+      "e": {
+       "t": "like-charges-pull"
+      }
+     },
+     {
+      "t": "Two equal balloons, both rubbed on one sweater",
+      "g": "a",
+      "e": {
+       "t": "like-charges-pull"
+      }
+     },
+     {
+      "t": "Two equal straws, both rubbed with one cloth",
+      "g": "a",
+      "e": {
+       "t": "like-charges-pull"
+      }
+     },
+     {
+      "t": "Two charged hairs that stand on end",
+      "g": "a",
+      "e": {
+       "t": "like-charges-pull"
+      }
+     },
+     {
+      "t": "Two equal combs, both rubbed on one scarf",
+      "g": "a",
+      "e": {
+       "t": "like-charges-pull"
+      }
+     },
+     {
+      "t": "A rubbed comb and dry grains of salt",
+      "g": "t",
+      "e": {
+       "a": "plain-is-not-pulled"
+      }
+     },
+     {
+      "t": "A comb and the wool that rubbed it",
+      "g": "t",
+      "e": {
+       "a": "like-charges-pull"
+      },
+      "w": "swap"
+     },
+     {
+      "t": "Two balloons, one plus and one minus",
+      "g": "t",
+      "e": {
+       "a": "like-charges-pull"
+      }
+     },
+     {
+      "t": "A comb and a straw, one plus and one minus",
+      "g": "t",
+      "e": {
+       "a": "like-charges-pull"
+      }
+     },
+     {
+      "t": "Two balloons, both minus",
+      "g": "a",
+      "e": {
+       "t": "like-charges-pull"
+      }
+     },
+     {
+      "t": "A comb and a straw, both minus",
+      "g": "a",
+      "e": {
+       "t": "like-charges-pull"
+      }
+     },
+     {
+      "t": "A ruler and a balloon, both plus",
+      "g": "a",
+      "e": {
+       "t": "like-charges-pull"
+      }
+     },
+     {
+      "t": "Two strips of tape, pulled off one table",
+      "g": "a",
+      "e": {
+       "t": "like-charges-pull"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-did-rubbing-do",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "static",
+    "items": [
+     {
+      "id": "where-from",
+      "show": "You rub a plastic comb on wool. Now the comb has extra minus charge.",
+      "a": "From the wool",
+      "no": {
+       "The rubbing made it new": "rubbing-makes-charge",
+       "From warmth in the comb": "heat-does-it"
+      }
+     },
+     {
+      "id": "left-wool",
+      "show": "A comb took some minus charge from a wool scarf.",
+      "a": "It has a little extra plus.",
+      "no": {
+       "It is just as it was before.": "rubbing-makes-charge",
+       "It has extra minus as well.": "rubbing-makes-charge"
+      }
+     },
+     {
+      "id": "wall",
+      "show": "A rubbed balloon sticks to a wall. Nobody rubbed the wall.",
+      "a": "The charged balloon pulls the wall.",
+      "no": {
+       "The wall was charged all the time as well.": "plain-is-not-pulled",
+       "The balloon has turned into a small magnet.": "mixes-with-magnets"
+      }
+     },
+     {
+      "id": "magnet",
+      "show": "A rubbed comb picks up bits of paper.",
+      "a": "No",
+      "no": {
+       "Yes, it is the same pull": "mixes-with-magnets",
+       "Yes, if you rub the magnet": "mixes-with-magnets"
+      }
+     },
+     {
+      "id": "damp",
+      "show": "You try the comb trick on a dry winter day and on a damp summer day.",
+      "a": "On the dry day",
+      "no": {
+       "On the damp day": "damp-helps",
+       "Both days just the same": "damp-helps"
+      }
+     },
+     {
+      "id": "spark",
+      "show": "You walk over a carpet, reach for a metal door handle and get a tiny shock.",
+      "a": "Charge jumped to the handle.",
+      "no": {
+       "The handle has power from the wall.": "another-kind",
+       "The handle was very cold.": "heat-does-it"
+      }
+     },
+     {
+      "id": "lightning",
+      "show": "A flash of lightning and the tiny spark at a door handle.",
+      "a": "Both are charge that jumps.",
+      "no": {
+       "Nothing, since one is so huge.": "another-kind",
+       "Both come from hot metal.": "heat-does-it"
+      }
+     },
+     {
+      "id": "wire",
+      "show": "Static electricity makes hair stand up. Electricity in a wire lights a lamp.",
+      "a": "Both have to do with charge.",
+      "no": {
+       "Nothing, they are two different things.": "another-kind",
+       "Both only work when you rub something.": "rubbing-makes-charge"
+      }
+     },
+     {
+      "id": "hairs",
+      "show": "You comb dry hair. The hairs stand away from each other.",
+      "a": "They are all charged alike.",
+      "no": {
+       "They have none.": "plain-means-empty",
+       "Each one is charged unlike the one beside it.": "like-charges-pull"
+      }
+     },
+     {
+      "id": "straws",
+      "show": "You rub two equal straws with one cloth and hang them side by side.",
+      "a": "They push each other apart.",
+      "no": {
+       "Nothing.": "plain-is-not-pulled",
+       "They pull together, since both are charged.": "like-charges-pull"
+      }
+     },
+     {
+      "id": "equal",
+      "show": "A spoon has just as much plus charge as minus charge.",
+      "a": "It has no extra charge.",
+      "no": {
+       "It is all plus.": "plain-means-empty",
+       "There are no charges at all inside it.": "plain-means-empty"
+      }
+     },
+     {
+      "id": "wet",
+      "show": "A rubbed comb picks up bits of paper. Then you wipe it with a wet cloth.",
+      "a": "It picks up hardly any.",
+      "no": {
+       "The same.": "damp-helps",
+       "It picks up more, since water helps.": "damp-helps"
+      }
+     },
+     {
+      "id": "proof",
+      "show": "A friend says: your comb is a magnet.",
+      "a": "It picked up bits of paper.",
+      "no": {
+       "It is black.": "mixes-with-magnets",
+       "It pulled things without touching them.": "mixes-with-magnets"
+      }
+     },
+     {
+      "id": "not-rubbed",
+      "show": "You hold a comb over bits of paper. Nobody has rubbed or used the comb.",
+      "a": "They stay where they are.",
+      "no": {
+       "They jump up.": "comb-always-charged",
+       "They jump up, since plastic is magnetic.": "mixes-with-magnets"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "a-pull-without-touch",
+   "can": "comb",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "target": "tiny bits of thin, dry paper on a table",
+      "how": "hold the comb a finger above them",
+      "result": "bits hop up; some jump off again"
+     },
+     {
+      "target": "a very thin stream of water from the tap",
+      "how": "bring the comb close to the stream, without getting it wet",
+      "result": "the stream bends toward the comb"
+     },
+     {
+      "target": "an empty drink can lying on its side on a smooth, level table",
+      "how": "hold the comb a finger away from its side, not touching, then move away slowly",
+      "result": "the can rolls after the comb; it needs a strong charge, so rub again if it only rocks"
+     }
+    ]
+   },
+   "materials": "a plastic comb or plastic ruler | something of wool, or clean, dry hair | {target}",
+   "setup": "choose a dry day | do it first without rubbing: {how}",
+   "ask": "ask: what happens? | nothing should happen yet | rub the comb hard on the wool or hair, about twenty strokes | ask before: what will happen now? | {how} | what happens: {result} | ask: did we rub this one too? so what is doing the pulling? is it a magnet? how could you test that?",
+   "watch": [
+    {
+     "see": "says the rubbed comb pulls, though the other thing was not rubbed",
+     "means": "sees that one charged thing is enough",
+     "next": "ask: what else will it pull? test five things"
+    },
+    {
+     "see": "says it is a magnet",
+     "means": "both pull without touch",
+     "next": "ask: what does a magnet pick up? | iron and steel, not paper, water or an aluminum can"
+    },
+    {
+     "see": "nothing happens after rubbing",
+     "means": "damp air, a wet or oily comb, or too few strokes",
+     "next": "dry the comb, rub it on wool, hold it nearer"
+    },
+    {
+     "see": "bits jump off again, or fly away",
+     "means": "they picked up charge from the comb: now they are alike",
+     "next": "ask: what does the rule say about like charges?"
+    }
+   ],
+   "safety": "own comb for each person | tiny scraps: keep from a child under 3 or one who mouths things | cold water only; wipe up drops | no plugs, wires or sockets in this: that electricity can kill | if you test with a magnet: small magnets are dangerous when swallowed: two or more can pull together through the gut and tear it | use only magnets too big to swallow, in one piece, with nothing that can come loose; never magnet balls or a magnet out of a broken toy | count them before and after, then put them out of reach | swallowed, or maybe swallowed, even one: emergency room at once, do not wait for signs; nothing to eat or drink, do not make child vomit; Poison Help 1-800-222-1222; 911 if child has trouble breathing | keep magnets away from a pacemaker or other medical device, and from bank cards"
+  },
+  {
+   "id": "two-tapes",
+   "can": "tape",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "make": "stick two strips side by side on a dry table, rub them flat, then pull both off quickly",
+      "does": "they push apart: both were pulled off the same table, so they are charged alike"
+     },
+     {
+      "make": "stick one strip on the table and the second right on top of it; peel both off slowly together, stroke them once with a finger, then pull the two apart quickly",
+      "does": "they pull together: one took charge from the other, so they are unlike"
+     }
+    ]
+   },
+   "materials": "clear sticky tape | a smooth, dry table | scissors",
+   "setup": "two strips as long as a hand, one end of each folded over as a handle",
+   "ask": "say: {make} | hold them by the handles, hanging down, and bring them near each other, not touching | ask before: together or apart? | what usually happens: {does} | ask: what must the charges be: alike or unlike? how do you know?",
+   "watch": [
+    {
+     "see": "reasons from what they do to what the charges are",
+     "means": "uses the rule backward, which is harder",
+     "next": "ask: what will each strip do near your hand? | both are pulled: a hand has no extra charge"
+    },
+    {
+     "see": "says they are sticky, so of course they stick",
+     "means": "a fair thought",
+     "next": "hold them back to back, the smooth sides facing: does it still happen?"
+    },
+    {
+     "see": "both only curl to the hand",
+     "means": "a hand pulls any charged strip",
+     "next": "hold them by the very end, arms out"
+    },
+    {
+     "see": "nothing happens",
+     "means": "damp air, or pulled off too slowly",
+     "next": "use new strips and pull faster"
+    }
+   ],
+   "safety": "scissors: sitting down | tape not on skin, hair or painted walls"
+  },
+  {
+   "id": "why-did-it-fail",
+   "can": "trouble",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "spoil": "breathe on the comb slowly from close by, all over",
+      "why": "your breath is damp, and damp lets the charge leak away"
+     },
+     {
+      "spoil": "stroke the whole comb with your damp hand",
+      "why": "the charge leaks away through your hand"
+     },
+     {
+      "spoil": "wrap the comb in a damp cloth for a moment, then wipe it",
+      "why": "damp lets the charge leak away"
+     }
+    ]
+   },
+   "materials": "a plastic comb or ruler that works well with bits of paper | wool or dry hair | a slightly damp cloth",
+   "setup": "check that it works: rub, then lift some bits",
+   "ask": "say: watch what I do now | rub the comb again and then {spoil} | hold it over the bits: few or none come | ask: what did I change? why might that matter? | child plans a test with only one thing changed | answer: {why} | ask: why are there more little shocks in winter? | answer: heated winter air indoors is often very dry",
+   "watch": [
+    {
+     "see": "changes one thing and leaves the rest",
+     "means": "plans a fair test",
+     "next": "ask: how many times will you try before you believe it?"
+    },
+    {
+     "see": "says the comb is used up or broken",
+     "means": "thinks of a battery",
+     "next": "dry it, rub it again and see"
+    },
+    {
+     "see": "it still works",
+     "means": "not damp enough: the charge is still there",
+     "next": "do it once more, slowly"
+    },
+    {
+     "see": "says water makes electricity stronger",
+     "means": "from warnings about sockets, and those are right",
+     "next": "say: near a socket wet hands are dangerous, as water lets charge through; that is why it leaks away here"
+    }
+   ],
+   "safety": "nothing with a plug, wire or socket | tiny scraps: keep from a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "balloon cards": "balloons are a choking danger under 8; a comb does the same",
+  "trying for shocks on purpose": "not needed"
+ },
+ "sources": [
+  "https://mdpi.com/2673-9585/2/1/6/html",
+  "https://www.weather.gov/safety/lightning-science-electrification",
+  "https://www.nasa.gov/wp-content/uploads/2023/10/sticky-tape-imaginetic-508.pdf (summary only)",
+  "https://www.nature.com/articles/s41570-019-0115-1.pdf (summary only)"
+ ]
+}

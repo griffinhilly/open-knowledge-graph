@@ -29,60 +29,73 @@ status: validated
 # The Color Wheel
 
 ## Core Idea
-The color wheel is a circular arrangement of hues that maps relationships between colors. In the traditional RYB (red-yellow-blue) model used in painting, the primary colors are red, yellow, and blue; mixing any two primaries produces secondary colors (orange, green, violet); mixing a primary with an adjacent secondary produces tertiary colors (e.g., red-orange, yellow-green). The wheel's circular structure makes color relationships — which colors harmonize, which contrast — immediately visible.
+The color wheel is a ring of colors that shows which ones are related. With paint, people often start from red, yellow and blue, called primary colors. Mix two of them and you get a secondary color: orange, green or purple (also called violet). Mix a primary with the secondary next to it for a color in between, such as red-orange. These are called tertiary colors. Each mix sits between the two it came from. Neighbors look alike, and colors across the ring look very different.
 
 ## How It's Best Learned
-Mix paints or use digital tools to construct the wheel from scratch rather than memorizing a diagram. The act of mixing each color solidifies the relationships.
+Use real paint; screens mix light.
+
+1. Put red, yellow and blue dabs far apart around a white plate.
+2. Mix two on another plate. Ask, "Where does it live?" Between those two. Then do the other pairs. Red and blue may come out dull or brownish, as paints differ.
+3. Lay six colored papers in a ring, one missing. Ask, "Which color is gone? How do you know?"
+4. Lay red, orange, yellow, green, blue and purple in a row. Look at the ends, then bend it into a ring.
+5. On a clear floor, ask which jumps out from across the room: an orange scrap on blue or on red.
+
+If a mix goes anywhere, touch the two it came from and look between. If it turns brown, use fresh dabs of two colors. A child who often mixes up red and green, or blue and purple, may see them differently. Name the colors and ask about an eye check.
+
+Use washable, child-safe paint, not for eating. Wash hands and wipe spills. You cut paper. Small pieces and crayon bits are a choking risk for a child under 3 or one who mouths things.
 
 ## Common Misconceptions
-- The RYB model is a practical mixing model, not a perceptual or scientific one — the scientifically accurate model for light is RGB and for print is CMYK.
-- Tertiary colors are not simply 'muddy' versions of primaries; they are distinct, named hues.
+- Your child puts a mixed color anywhere on the ring. Ask which two made it, since it lives between them.
+- Your child says purple and red have nothing to do with each other. Lay them side by side with a green, and ask which two are more alike.
+- Your child thinks everyone's orange should be the same. Show that how much of each you use changes it, and paints differ.
+- For adults: red, yellow and blue are the old painter's starting colors, handy for paint. Printers use cyan, magenta and yellow with black. Screens use red, green and blue light.
+- For adults: colors such as red-orange are not dirty versions of red. They sit between red and orange.
 
 ## Questions
 
 ```yaml
-- question: "A painter mixes equal amounts of red and yellow paint. According to the RYB color wheel, what color will they get?"
+- question: "You mix some red paint into yellow paint. Which color do you get, and where does it sit on the color wheel?"
   type: multiple-choice
   options:
-    - "Violet, because red and yellow are warm primaries"
-    - "Orange, because mixing two adjacent primaries produces a secondary"
-    - "Brown, because mixing primaries always creates muddy colors"
-    - "Green, because yellow is close to green on the wheel"
+    - "Purple, next to blue"
+    - "Orange, between red and yellow"
+    - "Blue, across from orange"
+    - "Green, between yellow and blue"
   answer: 1
-  explanation: "Red and yellow are two of the three primary colors. Mixing any two primaries produces a secondary color — and red + yellow produces orange. Orange sits between red and yellow on the color wheel, exactly as expected. The 'muddy colors' idea is a misconception: primaries mixed in roughly equal amounts produce clean, distinct secondary hues."
+  explanation: "Red and yellow make orange. It sits between the two colors it came from. More red gives a redder orange, and real paints differ a little."
 
-- question: "An artist places a bright orange shape on a blue background. According to color wheel relationships, what visual effect will result?"
+- question: "You want a small orange shape to stand out. Which background usually works better, blue or red?"
   type: multiple-choice
   options:
-    - "The colors will harmonize and feel calm, because orange and blue are similar in warmth"
-    - "The colors will create the strongest possible contrast, because orange and blue are complementary colors"
-    - "The colors will appear muddy where they meet, because mixing complementaries produces gray"
-    - "The effect depends entirely on size, not on color wheel position"
+    - "Red, because it is a neighbor of orange"
+    - "Blue, because it is across from orange"
+    - "Both are always just the same"
+    - "No color ever stands out"
   answer: 1
-  explanation: "Orange and blue sit directly opposite each other on the color wheel, making them complementary pairs. Complementary colors placed side by side create maximum visual contrast — each makes the other look more vivid. Note that option C confuses placing colors next to each other (which creates contrast) with physically mixing them (which does produce neutral gray). The color wheel predicts placement effects, not just mixing results."
+  explanation: "Orange and blue sit across from each other on the wheel and look very different side by side. Red is a neighbor of orange, so the shape is harder to see. Light and dark matter too, so try it."
 
-- question: "In the RYB model, mixing blue and red paint produces violet."
+- question: "On the painter's wheel, the color between blue and red is purple, also called violet."
   type: true-false
   answer: true
-  explanation: "Blue and red are two of the three primary colors in the RYB model. Mixing them produces violet, which is one of the three secondary colors. Violet sits between blue and red on the color wheel. This is a foundational mixing fact in the traditional painter's model."
+  explanation: "Yes. Purple sits between blue and red. With real paint the mix can come out dull or brownish, so try another red or blue."
 
 - question: "Primary colors are called 'primary' because they are the most common colors found in nature."
   type: true-false
   answer: false
-  explanation: "Primary colors are called 'primary' because they cannot be produced by mixing other colors together — they are the starting ingredients. Their prevalence in nature has nothing to do with their classification. A color is primary because of its unmixability, not its frequency. This matters because it explains why the set of primaries differs between models (RYB for paint, RGB for light): each model has its own irreducible starting colors."
+  explanation: "No, it has nothing to do with how common they are in nature. On this wheel they are the starting colors, and the others are mixed from them. Other wheels start from other colors: printers use cyan, magenta and yellow, and screens use red, green and blue light."
 
-- question: "Why does the color wheel arrange hues in a circle rather than a straight line?"
+- question: "Why do the colors go in a ring and not in a row?"
   type: short-answer
-  answer: "A circle shows that colors connect back to each other — the relationships between hues are continuous, not linear. Arranging colors in a circle makes complementary pairs (opposites), analogous groups (neighbors), and triadic relationships visible at a glance. A straight line would show mixing order but would hide the relational structure that makes the wheel useful as a compositional tool."
-  explanation: "The circular arrangement is the key insight of the color wheel as a tool. It encodes relationships — complementary, analogous, triadic — in a spatial layout where distance and position carry meaning. This is what distinguishes the color wheel from a simple list of colors: the geometry itself teaches you how colors interact."
+  answer: "The two ends belong together, since purple is part red."
+  explanation: "In a ring each mix sits between the two it came from, and colors that look very different sit across from each other."
 ```
 
 ## Explainer
 
-The **color wheel** is essentially a map of how colors relate to each other, arranged in a circle so that relationships between them become visible at a glance. Think of it as a family tree for color: it shows you which colors are parents, which are children, and which are distant relatives. At its foundation sit the three **primary colors** — red, yellow, and blue in the traditional painter's model (RYB). These are called primaries because they cannot be created by mixing other colors together; they are your starting ingredients.
+The **color wheel** is a map of how colors are related, drawn as a ring. On the painter's wheel three colors come first: red, yellow and blue, called **primary colors**. They are your starting colors, and the other colors on this wheel are mixed from them.
 
-When you mix two primaries together, you get a **secondary color**. Red plus yellow makes orange. Yellow plus blue makes green. Blue plus red makes violet. These three secondaries sit between their parent primaries on the wheel, creating six evenly spaced positions. Now take it one step further: mix a primary with its neighboring secondary and you get a **tertiary color**. Red plus orange makes red-orange. Yellow plus green makes yellow-green. Blue plus violet makes blue-violet. This gives you six more positions, for a total of twelve distinct hues arranged in a circle. Each tertiary is named by combining its parent primary and secondary, with the primary name always listed first (red-orange, not orange-red).
+When you mix two primaries you get a **secondary color**. Red and yellow make orange, yellow and blue make green, and blue and red make violet, or purple, which can look dull or brownish with some paints. Each sits between the two it came from, so you have six colors in a ring. Mix a primary with the secondary beside it and you get a **tertiary color**, such as red-orange, yellow-green or blue-violet. That makes twelve in all. The name usually puts the primary first.
 
-The real power of the wheel is not just naming colors — it is revealing **relationships** between them. Colors that sit directly opposite each other on the wheel are called complementary pairs (red and green, blue and orange, yellow and violet). These pairs create the strongest possible contrast when placed side by side — they make each other appear more vivid. Colors that sit next to each other on the wheel are called analogous (like blue, blue-green, and green), and they naturally harmonize because they share a common hue. These relationships form the basis of every color scheme in painting, design, and decoration.
+The wheel also shows **relationships**. Colors straight across from each other are called complementary: red and green, blue and orange, yellow and violet. Side by side they look very different, and each can make the other look brighter. Colors next to each other are called analogous, such as blue, blue-green and green. They look alike and often feel calm together. People use both when they paint and decorate.
 
-One important thing to understand early: the RYB color wheel is a **practical mixing tool**, not a scientifically precise model. It works well for painters because it matches how physical pigments combine, but it does not perfectly describe how light or digital screens handle color (those use RGB and CMYK respectively). You will encounter these other models later, and they each have their own wheel with different primaries. For now, the RYB wheel gives you an intuitive, hands-on framework for understanding how colors are born from mixing and how they interact — and that understanding transfers to any color system you encounter later.
+This wheel is a **practical tool** for paint, not an exact rule, and real paints differ. Screens make colors from red, green and blue light. Printers use cyan, magenta, yellow and black ink. So a screen and a paintbrush can give different answers. For now, use the wheel to guess, then mix and look.

@@ -1,0 +1,548 @@
+{
+ "topic": "carnivores-herbivores-omnivores",
+ "understand": {
+  "groups": "herbivore: lives on plants | carnivore: lives on other animals | omnivore: lives on both",
+  "main": "the word goes by what the body lives on; a deer that chews a bone is still a herbivore, a cat that nibbles grass is still a carnivore",
+  "size": "size says nothing: elephants eat plants, a tiny spider eats animals; the largest animal, the blue whale, eats small krill",
+  "clues": "teeth, beaks, claws and eyes are clues, not proof; droppings, stomachs and watching tell more",
+  "link": "meat eaters need plants too: their prey lives on them",
+  "mood": "hunting is not mean, grazing is not nice; each eats what its body can use"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "puts an animal in the right group, also when size or place misleads"
+  },
+  "clue": {
+   "claim": "explain",
+   "does": "judges what a clue about food shows and what it does not"
+  },
+  "teeth": {
+   "claim": "explain",
+   "does": "finds out by biting what different teeth do"
+  },
+  "signs": {
+   "claim": "transfer",
+   "does": "reads signs of eating outdoors"
+  },
+  "story": {
+   "claim": "explain",
+   "does": "tells a hunt from both sides without good and bad"
+  }
+ },
+ "errors": {
+  "calls-hunting-mean": {
+   "looks": "says the hunter is mean or angry",
+   "suggests": "may judge animals as people are judged",
+   "next": "ask: what would happen to its young if it caught nothing?"
+  },
+  "forgets-the-second-food": {
+   "looks": "names only one kind of food",
+   "suggests": "may know only one thing that this animal eats",
+   "next": "ask: what else have you seen it eat?"
+  },
+  "goes-by-the-place": {
+   "looks": "chooses the food by the place where the animal lives",
+   "suggests": "may think that every animal in the water eats fish",
+   "next": "ask: what do its teeth do to a tree?"
+  },
+  "thinks-big-means-meat": {
+   "looks": "says a very large animal eats meat",
+   "suggests": "may think that size shows what an animal eats",
+   "next": "ask: what does an elephant eat all day?"
+  },
+  "thinks-hunters-need-no-plants": {
+   "looks": "says the loss of plants does not touch the hunters",
+   "suggests": "may not see that the prey lives on plants",
+   "next": "ask: what does the zebra eat? and who eats the zebra?"
+  },
+  "thinks-small-means-plants": {
+   "looks": "says a small animal lives on plants",
+   "suggests": "may think that hunters must be big",
+   "next": "ask: what is the spider waiting for?"
+  },
+  "thinks-they-can-switch": {
+   "looks": "says an animal just eats something else",
+   "suggests": "may think animals can choose any food",
+   "next": "ask: could you live on grass?"
+  },
+  "trusts-one-clue": {
+   "looks": "decides by one sharp tooth or by looks",
+   "suggests": "may think that sharp teeth prove a meat eater",
+   "next": "ask: what else could sharp teeth be good for? | fighting, digging, peeling"
+  },
+  "wrong-group": {
+   "looks": "puts the animal in another group",
+   "suggests": "may not know this animal's food yet",
+   "next": "look it up together: what is found in its stomach or droppings?"
+  }
+ },
+ "lines": {
+  "lives-on": "what does this animal live on?",
+  "lives-on.plants": "a herbivore: its body lives on plants, such as grass, leaves, bark or fruit",
+  "lives-on.animals": "a carnivore: its body lives on other animals, large or very small",
+  "lives-on.both": "it is an omnivore: plants and animals are both a regular part of its food",
+  "food-clue.tusks": "what kind of eater is it?",
+  "food-clue.tusks.why": "what it eats decides, not its size or its tusks",
+  "food-clue.panda": "which clue tells you best what it eats?",
+  "food-clue.panda.why": "droppings show what really went in; teeth only show what could be bitten",
+  "food-clue.dry-land": "what does this mean for the lions?",
+  "food-clue.dry-land.why": "zebras live on grass and lions live on zebras, so the lions need the grass too",
+  "food-clue.hawk": "why does it do that?",
+  "food-clue.hawk.why": "a hawk's body can only live on meat; it is not good or bad",
+  "food-clue.cat-grass": "what kind of eater is the cat?",
+  "food-clue.cat-grass.why": "the word goes by what the body lives on, not by one nibble",
+  "food-clue.hippo": "what are the long teeth most likely for?",
+  "food-clue.hippo.why": "it eats grass with its lips; the long teeth are weapons",
+  "food-clue.no-teeth": "what might the beak be good for?",
+  "food-clue.no-teeth.why": "birds have no teeth; the shape of the beak is a clue to the food",
+  "food-clue.more-deer": "what may happen to the young trees there?",
+  "food-clue.more-deer.why": "deer eat young trees, so more deer can mean fewer trees; hunters matter to plants too",
+  "food-clue.tiny": "what kind of eater is it?",
+  "food-clue.tiny.why": "it lives on the insects in its net; small animals can be hunters"
+ },
+ "tasks": [
+  {
+   "id": "what-does-it-live-on",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "lives-on",
+    "groups": {
+     "plants": "plants",
+     "animals": "other animals",
+     "both": "both"
+    },
+    "items": [
+     {
+      "t": "an elephant",
+      "g": "plants",
+      "e": {
+       "animals": "thinks-big-means-meat",
+       "both": "wrong-group"
+      }
+     },
+     {
+      "t": "a giraffe",
+      "g": "plants",
+      "e": {
+       "animals": "thinks-big-means-meat",
+       "both": "wrong-group"
+      }
+     },
+     {
+      "t": "a beaver",
+      "g": "plants",
+      "e": {
+       "animals": "goes-by-the-place",
+       "both": "goes-by-the-place"
+      }
+     },
+     {
+      "t": "a manatee, or sea cow",
+      "g": "plants",
+      "e": {
+       "animals": "goes-by-the-place",
+       "both": "goes-by-the-place"
+      }
+     },
+     {
+      "t": "a koala",
+      "g": "plants"
+     },
+     {
+      "t": "a horse",
+      "g": "plants",
+      "e": {
+       "animals": "thinks-big-means-meat",
+       "both": "wrong-group"
+      }
+     },
+     {
+      "t": "a blue whale",
+      "g": "animals",
+      "e": {
+       "plants": "goes-by-the-place",
+       "both": "wrong-group"
+      }
+     },
+     {
+      "t": "a frog",
+      "g": "animals",
+      "e": {
+       "plants": "thinks-small-means-plants",
+       "both": "wrong-group"
+      }
+     },
+     {
+      "t": "a dragonfly",
+      "g": "animals",
+      "e": {
+       "plants": "thinks-small-means-plants",
+       "both": "wrong-group"
+      }
+     },
+     {
+      "t": "a garden spider",
+      "g": "animals",
+      "e": {
+       "plants": "thinks-small-means-plants",
+       "both": "wrong-group"
+      }
+     },
+     {
+      "t": "a penguin",
+      "g": "animals"
+     },
+     {
+      "t": "an owl",
+      "g": "animals"
+     },
+     {
+      "t": "a raccoon",
+      "g": "both",
+      "e": {
+       "plants": "forgets-the-second-food",
+       "animals": "forgets-the-second-food"
+      }
+     },
+     {
+      "t": "a chicken",
+      "g": "both",
+      "e": {
+       "plants": "forgets-the-second-food",
+       "animals": "forgets-the-second-food"
+      }
+     },
+     {
+      "t": "a brown bear",
+      "g": "both",
+      "e": {
+       "plants": "forgets-the-second-food",
+       "animals": "forgets-the-second-food"
+      }
+     },
+     {
+      "t": "a pig",
+      "g": "both",
+      "e": {
+       "plants": "forgets-the-second-food",
+       "animals": "forgets-the-second-food"
+      }
+     },
+     {
+      "t": "a crow",
+      "g": "both",
+      "e": {
+       "plants": "forgets-the-second-food",
+       "animals": "forgets-the-second-food"
+      }
+     },
+     {
+      "t": "a rat",
+      "g": "both",
+      "e": {
+       "plants": "forgets-the-second-food",
+       "animals": "forgets-the-second-food"
+      }
+     },
+     {
+      "t": "a rabbit",
+      "g": "plants"
+     },
+     {
+      "t": "a wolf",
+      "g": "animals"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-does-the-clue-show",
+   "can": "clue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "food-clue",
+    "items": [
+     {
+      "id": "tusks",
+      "a": "A plant eater, a herbivore",
+      "no": {
+       "A carnivore, because it is so big": "thinks-big-means-meat",
+       "An omnivore, because of its tusks": "trusts-one-clue"
+      },
+      "show": "It is as heavy as a truck and has long tusks. It pulls up grass and bark for most of the day."
+     },
+     {
+      "id": "panda",
+      "a": "The droppings",
+      "no": {
+       "The pointed teeth, since they look dangerous": "trusts-one-clue",
+       "Its size": "thinks-big-means-meat"
+      },
+      "show": "A giant panda has strong pointed teeth, as other bears do. Its droppings are full of bamboo."
+     },
+     {
+      "id": "dry-land",
+      "a": "They lose their food too.",
+      "no": {
+       "Nothing changes.": "thinks-hunters-need-no-plants",
+       "They start to live on leaves and roots.": "thinks-they-can-switch"
+      },
+      "show": "No rain falls. The grass dies, and the zebras walk away. Lions live here too."
+     },
+     {
+      "id": "hawk",
+      "a": "They need it to live.",
+      "no": {
+       "It is angry with the mouse.": "calls-hunting-mean",
+       "It is a mean bird.": "calls-hunting-mean"
+      },
+      "show": "A hawk catches a mouse and carries it to its chicks."
+     },
+     {
+      "id": "cat-grass",
+      "a": "Still a carnivore, like all cats",
+      "no": {
+       "Now a herbivore": "trusts-one-clue",
+       "A herbivore on some days, a carnivore on others": "thinks-they-can-switch"
+      },
+      "show": "A house cat nibbles a little grass. Its body needs meat to stay alive."
+     },
+     {
+      "id": "hippo",
+      "a": "Fighting other hippos",
+      "no": {
+       "Tearing the meat of big animals": "trusts-one-clue",
+       "Catching fish while it is under water": "goes-by-the-place"
+      },
+      "show": "A hippo has teeth as long as your arm. At night it walks out of the river and grazes."
+     },
+     {
+      "id": "no-teeth",
+      "a": "Cracking seeds",
+      "no": {
+       "Nothing, since eating needs teeth": "trusts-one-clue",
+       "Tearing meat, as every beak does": "trusts-one-clue"
+      },
+      "show": "A finch has no teeth at all. Its beak is short, thick and strong."
+     },
+     {
+      "id": "more-deer",
+      "a": "More of them get eaten by deer.",
+      "no": {
+       "They grow better without the wolves.": "thinks-hunters-need-no-plants",
+       "Nothing changes for trees.": "thinks-hunters-need-no-plants"
+      },
+      "show": "All the wolves are gone from a valley. Each year there are more deer."
+     },
+     {
+      "id": "tiny",
+      "a": "A carnivore",
+      "no": {
+       "A herbivore, since it is so small": "thinks-small-means-plants",
+       "An omnivore, since it eats what comes": "wrong-group"
+      },
+      "show": "It is smaller than your fingernail. It builds a net and waits for something to fly in."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-do-your-teeth-do",
+   "can": "teeth",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "food": "a slice of soft apple",
+      "rip": "the front teeth cut a piece off",
+      "grind": "the wide back teeth crush it"
+     },
+     {
+      "food": "a piece of bread with a crust",
+      "rip": "the front teeth and the pointed ones beside them hold and tear the crust",
+      "grind": "the wide back teeth mash it"
+     },
+     {
+      "food": "a thin slice of cheese or cooked chicken",
+      "rip": "the front teeth cut, and the pointed ones help to tear",
+      "grind": "the back teeth crush it"
+     }
+    ]
+   },
+   "materials": "{food}, cut by you, or another food that your child eats | a mirror | clean hands",
+   "setup": "sit down at a table | look at the teeth in the mirror first",
+   "ask": "say: take one bite, slowly. which teeth cut it off? | then chew slowly: which teeth are working now? | usual result: {rip}; {grind} | ask: if an animal had only wide, flat back teeth, what could it eat well? and one with only blades? | flat ones: tough plants; blades: meat | then ask: do your teeth prove what you eat? | answer: no, they show what you can eat; people can live on many foods, and families choose",
+   "watch": [
+    {
+     "see": "says that people have teeth for cutting and for grinding",
+     "means": "may see why people are called omnivores",
+     "next": "ask: a horse has cutting teeth too. what are they for? | biting off grass"
+    },
+    {
+     "see": "says: we do not eat meat",
+     "means": "right, and no contradiction: many people live without it",
+     "next": "say: the word tells what a human body can use, not what you must eat"
+    },
+    {
+     "see": "has gaps or wobbly teeth",
+     "means": "normal: new teeth come at different ages",
+     "next": "chew on the other side, or look at your teeth instead, if you both like"
+    },
+    {
+     "see": "says pointed teeth mean meat",
+     "means": "a usual idea, and only a clue",
+     "next": "tell: a hippo and a gorilla have huge pointed teeth and live mostly on plants"
+    }
+   ],
+   "safety": "sit down to eat, no talking with a full mouth | small soft pieces: raw apple can choke a young child, so cut it thin | leave out any food your child is allergic to or does not eat | rub nothing on the teeth, pull at none"
+  },
+  {
+   "id": "who-ate-here",
+   "can": "signs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "in a garden, a park or beside a path",
+      "sign": "leaves with holes or missing edges",
+      "who": "a caterpillar, a beetle or a snail: plant eaters",
+      "more": "is somebody sitting under the leaf? look, do not touch"
+     },
+     {
+      "where": "near a fence, a lamp or a bush",
+      "sign": "a spider web with small wrapped bundles or wings in it",
+      "who": "a spider: a meat eater",
+      "more": "what would the spider do if no insects came?"
+     },
+     {
+      "where": "under a tree",
+      "sign": "nut shells, gnawed cones or pecked fruit",
+      "who": "squirrels, mice or birds; many of them eat plants and animals, so the sign shows only this one meal",
+      "more": "tooth marks or beak marks? (teeth leave narrow grooves, a beak leaves holes and chips)"
+     },
+     {
+      "where": "from a window or a bench",
+      "sign": "a bird that is feeding",
+      "who": "it depends: a pigeon pecks seeds, a robin pulls worms and also eats berries, a gull eats nearly everything",
+      "more": "what does the shape of its beak make easy?"
+     }
+    ]
+   },
+   "materials": "outdoor clothes, or a window | paper and pencil",
+   "setup": "go and look {where} | search for {sign} | if there is none, look for any other sign of eating, or draw what you would expect to find",
+   "ask": "ask: who may have eaten here? what makes you think so? | likely: {who} | then ask: {more} | then ask: what would you need to see to be sure?",
+   "watch": [
+    {
+     "see": "tells clue and guess apart: I see holes, so I think",
+     "means": "can reason from a sign",
+     "next": "ask: what else could have made that?"
+    },
+    {
+     "see": "is sure at once",
+     "means": "a guess with no doubt",
+     "next": "ask: who else has a mouth that size?"
+    },
+    {
+     "see": "calls the animal after one meal",
+     "means": "one sign shows one meal only",
+     "next": "say: and tomorrow it may eat something else. what would that make it?"
+    },
+    {
+     "see": "wants to pick it up",
+     "means": "curious",
+     "next": "keep hands behind backs and look closer, or take a photo"
+    }
+   ],
+   "safety": "look only: touch no droppings, feathers, nests, webs or animals; feed no wild animals | only plants you know are safe; no berries, no mushrooms, nothing in the mouth; no climbing plants on trunks (poison ivy, bare ones too) | wash hands after | at a window: keep it closed, no climbing on the sill"
+  },
+  {
+   "id": "one-hunt-told-twice",
+   "can": "story",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "hunter": "a fox with four hungry cubs",
+      "prey": "a rabbit"
+     },
+     {
+      "hunter": "a barn owl with chicks in the nest",
+      "prey": "a mouse"
+     },
+     {
+      "hunter": "a garden spider that has not eaten for a week",
+      "prey": "a fly"
+     },
+     {
+      "hunter": "a heron standing in a cold pond",
+      "prey": "a frog"
+     }
+    ]
+   },
+   "materials": "nothing, or two toys to hold",
+   "setup": "tell it like a short news report, one minute each | one of you speaks for {hunter}, the other for {prey} | then change places",
+   "ask": "say: it is evening. {hunter} looks for food, and here comes {prey}. what happens? you decide the end | after both reports ask: was one of them bad? | then ask: what would happen to the hunter's kind if it never caught anything? and if it caught every single one? | answer: with no food it dies out; with none left it has no food either",
+   "watch": [
+    {
+     "see": "says that both only want to live",
+     "means": "may see that eating meat is not mean",
+     "next": "ask: does the grass have a side in this story too?"
+    },
+    {
+     "see": "is sad for the prey",
+     "means": "a kind feeling, and no mistake",
+     "next": "say: I can feel that too | let the prey get away this time; many hunts fail"
+    },
+    {
+     "see": "says the hunter could eat grass",
+     "means": "may think animals can choose",
+     "next": "ask: what would its teeth, or its beak, and its stomach do with grass?"
+    },
+    {
+     "see": "makes the hunter evil",
+     "means": "stories often do that",
+     "next": "ask: is it angry, or is it hungry? how could you tell?"
+    }
+   ],
+   "safety": "talk and pretend only | if your child is upset by the end, change it or stop"
+  }
+ ],
+ "left_out": {
+  "food chains and webs": "a later topic",
+  "what your child or the family should eat": "a family's own choice; people can live well with or without meat",
+  "giant panda in the sorting game": "lives on bamboo, now and then eats meat; good for talking",
+  "chimpanzee, hippo, squirrel": "sources differ on how much meat they eat"
+ },
+ "sources": [
+  "https://www.cpp.edu/respect/resources/documents_5th/gr5.fw_common_student_ideas.pdf",
+  "https://nps.gov/teachers/classrooms/carnivores-herbivores-omnivores.htm",
+  "https://courses.lumenlearning.com/wm-biology2/chapter/herbivores-carnivores-and-omnivores/ (summary only)"
+ ]
+}

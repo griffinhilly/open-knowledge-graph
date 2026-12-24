@@ -1,0 +1,432 @@
+{
+ "topic": "handling-frustration",
+ "understand": {
+  "what": "frustration = the feeling when you want to do something and it will not work | some feel hot, some tight, some want to cry; some notice nothing",
+  "normal": "anybody can feel it, grown-ups too | it does not mean that you are bad at the thing | it does not always mean that you are learning either: sometimes the job is too hard, or you are tired or hungry",
+  "ways": "change one thing, take a break and come back, ask for a bit of help, or stop for today | trying the same thing again and again seldom helps by itself",
+  "stop_ok": "stopping can be a good choice; nobody has to finish everything",
+  "limit": "the feeling is ok; throwing hard things or hurting someone gets stopped, kindly",
+  "adult": "give the smallest help that gets child moving again; do not take the job over | in a study of 4- and 5-year-olds, those whose hard puzzles were finished by an adult tried for less time on the next hard thing",
+  "no_promise": "practice helps with many things, not by tomorrow and not with everything"
+ },
+ "can": {
+  "boss": {
+   "claim": "produce",
+   "does": "tells a stuck toy what to do differently"
+  },
+  "change": {
+   "claim": "transfer",
+   "does": "changes one thing about a job that does not work, and tests it"
+  },
+  "part": {
+   "claim": "produce",
+   "does": "says or shows which bit help is needed with"
+  },
+  "think": {
+   "claim": "explain",
+   "does": "answers a toy that thinks being stuck means something is wrong with it"
+  },
+  "see": {
+   "claim": "recognize",
+   "does": "sees a grown-up get stuck and find a way on"
+  },
+  "real": {
+   "claim": "produce",
+   "does": "chooses a hint, help, a break or stopping when stuck"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "boss-the-stuck-toy",
+   "can": "boss",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "put a small cup and a big cup together",
+      "wrong": "Toy pushes the big cup down into the small one",
+      "need": "two plastic cups, one that fits well inside the other",
+      "fix": "put the small one into the big one"
+     },
+     {
+      "job": "put a lid on a box",
+      "wrong": "Toy holds the lid upside down",
+      "need": "a box or tub with a lid that only fits one way up",
+      "fix": "turn the lid over"
+     },
+     {
+      "job": "pull a sock onto your other hand",
+      "wrong": "Toy pushes at the closed toe end",
+      "need": "a second sock",
+      "fix": "start at the open end"
+     },
+     {
+      "job": "put blocks into a cup",
+      "wrong": "the cup stands upside down, and the blocks slide off",
+      "need": "a plastic cup and three blocks that fit into it",
+      "fix": "turn the cup over"
+     }
+    ]
+   },
+   "materials": "a sock on your hand as Toy | {need}",
+   "setup": "Toy tries to {job} | {wrong} | Toy does just the same three times and groans: it will not work!",
+   "ask": "say: Toy is stuck, and it does not know what to do; you tell it | Toy does exactly what child says, and no more | what works: {fix}",
+   "watch": [
+    {
+     "see": "tells or shows Toy another way",
+     "means": "may know that doing it differently can help",
+     "next": "Toy says: I thought I was bad at it! what would you tell Toy?"
+    },
+    {
+     "see": "says: try again",
+     "means": "a common first idea",
+     "next": "Toy tries the same way again, same result; ask: what could Toy do another way?"
+    },
+    {
+     "see": "does it for Toy",
+     "means": "quicker to do than to say",
+     "next": "say: Toy wants to do it itself; what should it move?"
+    },
+    {
+     "see": "laughs and wants Toy to get stuck again",
+     "means": "being stuck is funny when it is not you",
+     "next": "do it again; then swap: child plays Toy"
+    }
+   ],
+   "safety": "plastic, not glass | things too big to swallow"
+  },
+  {
+   "id": "change-one-thing",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "make a sheet of paper stand up on its edge",
+      "how": "flat, just as it is",
+      "need": "a sheet of paper",
+      "fix": "fold it down the middle and open it a bit, like a card"
+     },
+     {
+      "job": "build a tower of six",
+      "how": "on a soft cushion",
+      "need": "six light blocks or plastic cups and a cushion",
+      "fix": "build on the hard floor"
+     },
+     {
+      "job": "carry four rolled-up pairs of socks across the room",
+      "how": "all on the back of one hand",
+      "need": "four rolled-up pairs of socks and a bowl near by",
+      "fix": "put them in the bowl, or go more than once"
+     },
+     {
+      "job": "get a soft toy out from under the couch",
+      "how": "with one hand, lying on the floor",
+      "need": "a soft toy, pushed just out of your child's reach and a long wooden spoon lying near by",
+      "fix": "use the spoon, or try from the other side"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "try it yourself first: the first way should not work well, the second should | show the job: {job}, {how}",
+   "ask": "ask child to try it that way, two times | then: hm, what could we change? only one thing | child makes a bet: will it work now? | try it | one change that works: {fix} | other changes that work are just as right | adult gives an idea only when child asks or is out of ideas",
+   "watch": [
+    {
+     "see": "changes something and looks at what happens",
+     "means": "may use a miss to find the next idea",
+     "next": "ask: what did you change? what did that do?"
+    },
+    {
+     "see": "tries the same way again, harder",
+     "means": "common; it sometimes even works",
+     "next": "say: you tried it that way; what else could be different: the place, the thing, or how you hold it?"
+    },
+    {
+     "see": "hands it to you",
+     "means": "wants help, that is one of the ways",
+     "next": "ask: which bit shall I do? do only that"
+    },
+    {
+     "see": "gets cross, or walks off",
+     "means": "enough for now, or not a fun job",
+     "next": "say: that was a fiddly one; leave it there; come back or not"
+    },
+    {
+     "see": "it works the first way",
+     "means": "got there at once",
+     "next": "make it a little harder: one more block, or a bit further away"
+    }
+   ],
+   "safety": "couch or chair must not tip; nobody crawls under | sit or stand clear when a tower falls | things too big to swallow"
+  },
+  {
+   "id": "only-the-tricky-bit",
+   "can": "part",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "a jacket with a zipper",
+      "bit": "fit the two ends together and hold the bottom still",
+      "last": "pull the zipper up"
+     },
+     {
+      "need": "a shirt with big buttons",
+      "bit": "push the button halfway through the hole",
+      "last": "pull it out on the other side"
+     },
+     {
+      "need": "a plastic jar with a screw lid, with something in it that your child wants",
+      "bit": "loosen the lid a little",
+      "last": "turn it off and take out what is inside"
+     },
+     {
+      "need": "a puzzle a little harder than the usual ones",
+      "bit": "turn one piece the right way round beside its place",
+      "last": "push it in"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "a real job, with time to spare | child wants to do it and can nearly manage",
+   "ask": "let child begin | when child is stuck, count ten slow breaths before you speak, sooner if child is upset | ask: which bit is the tricky one? show me | do only that bit, such as: {bit} | give it back: now you | the last move is child's, such as: {last}",
+   "watch": [
+    {
+     "see": "shows the bit and goes on alone after it",
+     "means": "may know where help is needed",
+     "next": "next time wait and see if child asks for just that bit"
+    },
+    {
+     "see": "says: you do it",
+     "means": "may be tired, or may not see the bits",
+     "next": "do more this time, slowly, and leave the very last move"
+    },
+    {
+     "see": "pushes your hand away",
+     "means": "wants to do it alone",
+     "next": "hands in your lap; say: I am here"
+    },
+    {
+     "see": "is upset",
+     "means": "too hard for today",
+     "next": "do it together or finish it kindly; no lesson; an easier job another day"
+    }
+   ],
+   "safety": "no score, no clock | not when you are in a hurry | buttons, puzzle pieces and small things in a jar: choking risk for a child under 3 or one who mouths things; put something big in the jar"
+  },
+  {
+   "id": "what-pip-thinks",
+   "can": "think",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "a few blocks",
+      "event": "the tower falls for the third time",
+      "thought": "I am bad at this, and I always will be",
+      "answer": "it did not work today; that does not say what Pip can do later"
+     },
+     {
+      "need": "a jacket",
+      "event": "the zipper sticks, and a friend offers to help",
+      "thought": "if somebody helps me, it does not count",
+      "answer": "help counts; Pip can do the rest"
+     },
+     {
+      "need": "paper and a crayon",
+      "event": "the drawing does not look the way Pip wants",
+      "thought": "Mo draws better, so I will never draw again",
+      "answer": "Mo and Pip draw differently; Pip may draw, or do something else"
+     },
+     {
+      "need": "a puzzle or some blocks",
+      "event": "it is late, Pip is yawning, and it is not finished",
+      "thought": "I must not stop until it is done",
+      "answer": "stopping is fine; it can stay there until tomorrow"
+     }
+    ]
+   },
+   "materials": "a toy as Pip | {need}",
+   "setup": "act out: {event} | Pip thinks: {thought}",
+   "ask": "ask: what would you tell Pip? | child tells Pip | one answer: {answer} | then: what could Pip do now? | go on, change something, ask, take a break or stop are all right",
+   "watch": [
+    {
+     "see": "tells Pip something kind or gives an idea",
+     "means": "may know that being stuck is not the end",
+     "next": "let Pip do it and say how it went"
+    },
+    {
+     "see": "agrees with Pip",
+     "means": "may think so too, about self",
+     "next": "say: many people think that; tell a time you were stuck"
+    },
+    {
+     "see": "says: Pip has to try again",
+     "means": "may have heard that one must never stop",
+     "next": "ask: and if Pip is very tired?"
+    },
+    {
+     "see": "fixes it for Pip",
+     "means": "wants it to be all right",
+     "next": "say: Pip is glad; and what can Pip do next time?"
+    }
+   ],
+   "safety": "things too big to swallow | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "i-am-stuck-too",
+   "can": "see",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mine": "I cannot get this knot open",
+      "way": "I will look at it from the other side"
+     },
+     {
+      "mine": "I cannot find my keys",
+      "way": "I will stop, and think where I had them last"
+     },
+     {
+      "mine": "this shelf will not go together",
+      "way": "I will leave it, and look again after supper"
+     },
+     {
+      "mine": "I do not understand this letter",
+      "way": "I will call someone and ask"
+     }
+    ]
+   },
+   "materials": "none, or the thing you are stuck with",
+   "setup": "a small, true moment when something does not work for you, such as: {mine} | child is near, not made to watch",
+   "ask": "say it aloud: {mine}; that annoys me | say what you do: {way} | do it | say how it came out, also if it still does not work | no: so you see, never give up",
+   "watch": [
+    {
+     "see": "comes to look or gives you a tip",
+     "means": "takes an interest",
+     "next": "try the tip, say what it did"
+    },
+    {
+     "see": "wants to fix it for you",
+     "means": "likes to help",
+     "next": "let child, or give a part of it"
+    },
+    {
+     "see": "looks worried",
+     "means": "your crossness may seem big",
+     "next": "say: I am a bit annoyed with the thing, not with you"
+    },
+    {
+     "see": "takes no notice",
+     "means": "may have heard it all the same",
+     "next": "go on with your day"
+    }
+   ],
+   "safety": "small troubles only | no throwing or banging | child is not your helper with grown-up worries"
+  },
+  {
+   "id": "hint-help-break-or-stop",
+   "can": "real",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "see": [
+      "that keeps falling down, and you want it to stay",
+      "you worked on that for a long time",
+      "that is a fiddly one"
+     ],
+     "after": [
+      "a break: put the job on a tray, so that nobody clears it away",
+      "a hint: one sentence, then hands in your lap",
+      "stopping: say, fine, that is enough for today"
+     ]
+    }
+   },
+   "materials": "yourself",
+   "setup": "child is stuck and getting cross | first: hungry, tired, too loud? | if things fly, stop the throwing hand and move hard things away",
+   "ask": "say: {see} | wait | then once: do you want a hint, some help, a break, or to stop for today? | with a very upset child offer only two, or none, and stay near | do what child chose | {after}",
+   "watch": [
+    {
+     "see": "chooses one",
+     "means": "can tell what is needed today",
+     "next": "do just that and no more"
+    },
+    {
+     "see": "shouts: leave me alone",
+     "means": "wants room",
+     "next": "say: I am over here; stay where child can see you"
+    },
+    {
+     "see": "throws or hits",
+     "means": "too much just now",
+     "next": "say: I will not let you throw that; put it aside; talk later, in one sentence"
+    },
+    {
+     "see": "stops and never comes back to it",
+     "means": "may have been too hard or not interesting",
+     "next": "no reminder needed; offer an easier one some day"
+    },
+    {
+     "see": "gets stuck and cross with nearly everything, or it stops child from playing, eating or getting dressed most days",
+     "means": "worth a word with someone who knows children's health",
+     "next": "talk to child's doctor"
+    },
+    {
+     "see": "is upset very often, or for very long",
+     "means": "worth a word with someone who knows children's health",
+     "next": "talk to child's doctor"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no score, no prize for going on | never hold, shake or shut in a child for being cross | do not laugh or film"
+  }
+ ],
+ "left_out": {
+  "calling somebody and saying what is wrong": "asking-for-help has it",
+  "safe things to do in place of hitting": "feeling-angry has them",
+  "ways to settle": "calming-down-strategies has them",
+  "jobs that cannot be done, to see how child copes": "unkind, and it teaches that trying is no use",
+  "counting tries, stickers for not giving up": "stopping can be sensible",
+  "any screen task": "tapping the answer 'try again' shows only that the rule is known"
+ }
+}

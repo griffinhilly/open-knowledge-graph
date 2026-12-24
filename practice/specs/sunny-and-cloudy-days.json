@@ -1,0 +1,277 @@
+{
+ "topic": "sunny-and-cloudy-days",
+ "understand": {
+  "sky": "sunny: little or no cloud | partly cloudy: patches of blue | cloudy: cloud covers most or all of the sky",
+  "sun-stays": "on a cloudy day the sun is still there, above the clouds | some light gets through, so day is light",
+  "clouds": "clouds are made of tiny drops of water or bits of ice, not cotton",
+  "warm": "sunny can be cold, cloudy can be warm",
+  "look": "look at the sky, the ground and shadows, never at the sun"
+ },
+ "can": {
+  "match": {
+   "claim": "produce",
+   "does": "makes a model that shows how much cloud there is now"
+  },
+  "shadow": {
+   "claim": "explain",
+   "does": "uses shadows and light on the ground to tell whether the sun is shining here"
+  },
+  "hidden": {
+   "claim": "explain",
+   "does": "says where the light is when something covers it"
+  },
+  "made-of": {
+   "claim": "recognize",
+   "does": "finds tiny drops of water on a cold surface and links them to cloud"
+  },
+  "check": {
+   "claim": "transfer",
+   "does": "guesses warm or cold from a look at the sky, then goes out to check"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "make-todays-sky",
+   "can": "match",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "cloud": [
+      "torn white tissue",
+      "cotton balls",
+      "torn scraps of white paper"
+     ],
+     "where": [
+      "on the doorstep",
+      "at a window",
+      "in a park"
+     ]
+    }
+   },
+   "materials": "blue paper or a blue cloth | a tray or box lid with sides, to keep the wind off | {cloud}",
+   "setup": "stand {where} with the sun behind you or behind a building | look at one big piece of sky | windy: do it at a window",
+   "ask": "ask: how much of that sky is cloud? make it here with {cloud} | then: is it sunny, cloudy or some of each? | a bare blue paper is right for a clear sky; then ask what to add if one cloud came",
+   "watch": [
+    {
+     "see": "covers about as much as the sky does",
+     "means": "may be reading how much cloud there is",
+     "next": "do it again later: add some or take some away?"
+    },
+    {
+     "see": "makes a pretty sky, not this one",
+     "means": "is making a picture | fine",
+     "next": "ask: and the sky up there: more blue or more white?"
+    },
+    {
+     "see": "says cloudy because there is one cloud",
+     "means": "one is enough for the word, for now",
+     "next": "say: some cloud, lots of blue: partly cloudy"
+    },
+    {
+     "see": "says clouds are cotton",
+     "means": "it does look like it",
+     "next": "say it is only our model; try the breath card another day"
+    }
+   ],
+   "safety": "never look at the sun, even with sunglasses or through cloud | small things: choking risk under 3 or if child mouths things | window: closed or guarded, no climbing"
+  },
+  {
+   "id": "ask-the-ground",
+   "can": "shadow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "your hand",
+      "a toy",
+      "a cup"
+     ]
+    }
+   },
+   "materials": "{thing}, outdoors in daylight",
+   "setup": "hold or stand {thing} just above the ground | all eyes on the ground, nobody looks for the sun",
+   "ask": "ask: is there a shadow? dark and clear, or pale, or none? | then: so is the sun shining on us now, or is something in the way? | answer: clear dark shadow = direct sun; pale or none = cloud or shade | try again a few steps away, or when the light changes",
+   "watch": [
+    {
+     "see": "links a clear shadow with sun, or a pale one or none with cloud or shade",
+     "means": "may be reading the sky from the ground",
+     "next": "ask: what would have to change to make the shadow look different?"
+    },
+    {
+     "see": "tells about the shadow, or that there is none, and does not link it to the sun",
+     "means": "the link is new",
+     "next": "sun out: move into shade and out again, watch it go and come | no shadow: try again when the sun is out"
+    },
+    {
+     "see": "thinks the shadow is a mark on the ground",
+     "means": "may not see yet what makes it",
+     "next": "move {thing} slowly: what does the shadow do?"
+    },
+    {
+     "see": "looks up for the sun",
+     "means": "natural",
+     "next": "turn child gently round: the ground can tell us"
+    }
+   ],
+   "safety": "never look at the sun, even with sunglasses or through cloud | hot day: hats, shade, a short time | ground in sun can burn: test it with the back of your hand | streets: hold hands"
+  },
+  {
+   "id": "is-the-light-still-on",
+   "can": "hidden",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "cover": [
+      "a thin cloth",
+      "a sheet of paper",
+      "a paper towel"
+     ],
+     "toy": [
+      "a toy bear",
+      "a doll",
+      "a toy car"
+     ]
+    }
+   },
+   "materials": "a flashlight | {cover} | {toy}",
+   "setup": "dim room | adult holds the flashlight so it shines on {toy} | child holds {cover} between them, well away from the flashlight",
+   "ask": "say: this light is our pretend sun, this is a cloud | ask: what changed for {toy}? where is our sun now? | answer: still there, still shining; less light gets through | then: how is that like a cloudy day?",
+   "watch": [
+    {
+     "see": "says the light is still on behind it",
+     "means": "may see that a cloud hides the sun, and the sun stays",
+     "next": "ask: is it as dark as night now? why not?"
+    },
+    {
+     "see": "says the light went off or went away",
+     "means": "may think what cannot be seen has gone",
+     "next": "lower the cover, watch the light come back on {toy} | eyes on {toy}, not on the flashlight"
+    },
+    {
+     "see": "adds more covers",
+     "means": "testing thick and thin",
+     "next": "ask: which kind of day is this one?"
+    },
+    {
+     "see": "plays with shadows",
+     "means": "a good way in",
+     "next": "play, then ask once"
+    }
+   ],
+   "safety": "do not shine the flashlight in eyes | flashlight only, no hot lamp | keep cloth and paper away from any lamp"
+  },
+  {
+   "id": "a-tiny-cloud",
+   "can": "made-of",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "cold": [
+      "a mirror",
+      "a metal spoon",
+      "a window pane"
+     ]
+    }
+   },
+   "materials": "{cold}, cool to the touch | a mirror or a spoon can wait in the fridge first | a dry cloth to wipe it",
+   "setup": "wipe it dry | then bring mouth and {cold} close together",
+   "ask": "ask: breathe on it slowly. what came? touch it: what is it made of? | answer: tiny drops of water from your breath | say: clouds and fog are tiny drops too, floating, or bits of ice when it is very cold | ask: so could you sit on a cloud?",
+   "watch": [
+    {
+     "see": "says it is water, or wet",
+     "means": "has found the drops",
+     "next": "ask: what might happen if lots of drops joined up?"
+    },
+    {
+     "see": "says it is smoke or steam",
+     "means": "steam is close to right: the white mist over a hot drink is tiny drops of water too | smoke only looks like it",
+     "next": "touch it: is the finger dry or wet?"
+    },
+    {
+     "see": "says yes, you could sit on a cloud",
+     "means": "it looks solid from here | stories say so too",
+     "next": "think of walking in fog: does it hold you up?"
+    },
+    {
+     "see": "nothing shows",
+     "means": "the thing is too warm, or the air too dry",
+     "next": "mirror or spoon: cool it longer, try again | window: wait for a colder day"
+    }
+   ],
+   "safety": "mirror and glass: adult holds it, no broken edges | spoon from the fridge, not the freezer | window: closed or guarded, no climbing"
+  },
+  {
+   "id": "guess-then-step-out",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "time": [
+      "after breakfast",
+      "in the middle of the morning",
+      "after lunch"
+     ],
+     "clue": [
+      "the color of the sky",
+      "the trees and flags",
+      "what people outside are wearing"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "look out of a window {time}, before you step outside | look at {clue}",
+   "ask": "ask: sunny, cloudy or some of each? do you think it feels warm or cold out there? | go out and feel | ask: were we right? | a wrong guess is as useful as a right one",
+   "watch": [
+    {
+     "see": "guesses, checks, changes the guess",
+     "means": "is learning from what they feel",
+     "next": "ask: what fooled us?"
+    },
+    {
+     "see": "says sunny, so warm",
+     "means": "often true, not always",
+     "next": "on a cold bright day, feel it together"
+    },
+    {
+     "see": "says cloudy, so rain",
+     "means": "many clouds bring none",
+     "next": "count cloudy days with and without rain for a week"
+    },
+    {
+     "see": "feels it, says only nice or bad",
+     "means": "tells what they like",
+     "next": "ask: warm nice or cool nice?"
+    }
+   ],
+   "safety": "never look at the sun, even with sunglasses or through cloud | window: closed or guarded, no climbing | go indoors for thunder"
+  }
+ ],
+ "left_out": {
+  "names of cloud types": "later",
+  "why it rains": "beyond a fair score at this age",
+  "which picture is sunny, on screen": "the page says the picture's name, which gives it away",
+  "sunglasses, coats and umbrellas": "covered by what is weather",
+  "sunny side or shady side, which is warmer": "covered by temperature and weather"
+ }
+}

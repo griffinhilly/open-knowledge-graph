@@ -1,0 +1,333 @@
+{
+ "topic": "alphabet-books",
+ "understand": {
+  "each-page": "an alphabet book gives each letter a turn, usually with a word that begins with it",
+  "one-of-many": "the picture is one example | many words can stand for a letter",
+  "letter-not-picture": "the letter is the mark, the picture is a thing | B is not another name for ball",
+  "any-start": "start at any page | nobody needs to know the letters first"
+ },
+ "can": {
+  "page": {
+   "claim": "transfer",
+   "does": "finds the page for a letter that matters to child"
+  },
+  "tell-apart": {
+   "claim": "recognize",
+   "does": "shows which mark is the letter, names a thing that could go with it"
+  },
+  "more": {
+   "claim": "produce",
+   "does": "gives another word that starts with the same sound"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "sees that a letter and its picture do not fit, puts it right"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes a page for own alphabet book"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "whose-page",
+   "can": "page",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "your child's name",
+      "your name",
+      "a friend's name",
+      "a pet or favorite toy's name"
+     ]
+    }
+   },
+   "materials": "an alphabet book, from a library or homemade, that has the letter | paper and a pen",
+   "setup": "write one letter large, in the form the book uses, capital or small: the first letter of {who} | say its name",
+   "ask": "ask child to find the page with that letter | look at the page together | ask: what would you put on this page instead?",
+   "watch": [
+    {
+     "see": "matches the shape and stops there",
+     "means": "may know the letter by its look",
+     "next": "ask for the letter's name; then someone else's letter"
+    },
+    {
+     "see": "stops at a letter that looks a little like it",
+     "means": "close | shapes are being compared",
+     "next": "lay the paper beside the page: what is the same, what is not?"
+    },
+    {
+     "see": "sings the alphabet to get there",
+     "means": "uses the order as a map | clever",
+     "next": "open the book near the place, sing from there"
+    },
+    {
+     "see": "stops at a picture it likes",
+     "means": "the pictures are the best part",
+     "next": "talk about it, show its letter, go on"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "hidden-picture",
+   "can": "tell-apart",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "letter": "M",
+      "sound": "mmm",
+      "more": "moon, milk or monkey"
+     },
+     {
+      "letter": "S",
+      "sound": "sss",
+      "more": "sun, sock or soup"
+     },
+     {
+      "letter": "B",
+      "sound": "a short b",
+      "more": "ball, bed or bus"
+     },
+     {
+      "letter": "T",
+      "sound": "a short t",
+      "more": "table, tiger or toe"
+     }
+    ]
+   },
+   "materials": "an alphabet book | a sheet of paper",
+   "setup": "cover the picture and the word on the {letter} page before child sees it | only the big letter shows",
+   "ask": "ask: what is this mark called? | say its sound if child does not: {sound} | ask: what could be hiding? | then uncover it | answer: anything that starts with that sound is a good guess, such as {more}",
+   "watch": [
+    {
+     "see": "names the letter and guesses a word that fits",
+     "means": "may link the letter to its sound",
+     "next": "hide a page child chooses"
+    },
+    {
+     "see": "remembers the picture from last time",
+     "means": "knows the book | memory, not yet the letter",
+     "next": "ask what else could hide there; use a new book"
+    },
+    {
+     "see": "names a thing when asked for the letter",
+     "means": "may think the letter is another name for the picture",
+     "next": "touch each: this is the letter; this is the thing"
+    },
+    {
+     "see": "guesses something that does not fit",
+     "means": "may be guessing, or thinking of how a word is spelled",
+     "next": "say both sounds slowly, uncover it together"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-more-word",
+   "can": "more",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "while you walk",
+      "while you cook with your child away from the stove",
+      "at bedtime"
+     ]
+    },
+    "rows": [
+     {
+      "letter": "C",
+      "word": "cat",
+      "more": "cup, cake, coat",
+      "near": "kite"
+     },
+     {
+      "letter": "F",
+      "word": "fish",
+      "more": "foot, fork, five",
+      "near": "phone"
+     },
+     {
+      "letter": "S",
+      "word": "sock",
+      "more": "sun, soup, seven",
+      "near": "circle"
+     },
+     {
+      "letter": "N",
+      "word": "nose",
+      "more": "net, nine, night",
+      "near": "knee"
+     }
+    ]
+   },
+   "materials": "none | works after the book is shut",
+   "setup": "say: in an alphabet book {letter} could be for {word}",
+   "ask": "say: {letter} is for {word}, and {letter} is for ... | wait | take turns, any place, {place} | good answers: {more}",
+   "watch": [
+    {
+     "see": "gives a word with the same first sound",
+     "means": "may hear first sounds",
+     "next": "ask for one more; then a new letter"
+    },
+    {
+     "see": "gives a word that goes with {word} in life",
+     "means": "linked by meaning, not by sound",
+     "next": "say the first sound of {word} twice, look for something near you"
+    },
+    {
+     "see": "gives a word with the same sound that is written with another first letter, such as {near}",
+     "means": "a good ear | spelling comes later",
+     "next": "say: yes, it sounds the same; it is written with another letter"
+    },
+    {
+     "see": "gives a word that begins with the same letter but another sound, such as cheese for C or shoe for S",
+     "means": "right by the letter, and alphabet books do it too | may know some spelling",
+     "next": "say: yes, that starts with the letter too; now one with the same first sound as {word}"
+    },
+    {
+     "see": "says {word} again",
+     "means": "safe answer, may not see that others fit",
+     "next": "give two yourself, one of them silly and wrong; let child choose"
+    },
+    {
+     "see": "says nothing or walks off",
+     "means": "may be tired, or the game may be too long",
+     "next": "stop there | another day, do one turn yourself first"
+    }
+   ],
+   "safety": "on a walk: stop away from traffic"
+  },
+  {
+   "id": "printer-mistake",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "letter": "M",
+      "right": "a moon",
+      "wrong": "a sock",
+      "fix": "S for sock"
+     },
+     {
+      "letter": "S",
+      "right": "a sun",
+      "wrong": "a ball",
+      "fix": "B for ball"
+     },
+     {
+      "letter": "B",
+      "right": "a bed",
+      "wrong": "a fish",
+      "fix": "F for fish"
+     },
+     {
+      "letter": "T",
+      "right": "a table",
+      "wrong": "a moon",
+      "fix": "M for moon"
+     }
+    ]
+   },
+   "materials": "paper | a pen",
+   "setup": "draw two alphabet pages: a big {letter} with {right}, and a big {letter} with {wrong} | simple drawings are fine | name both pictures",
+   "ask": "say: one of these pages went wrong at the printer; which one, and how can we mend it? | answer: the page with {wrong} | either draw a new picture or write a new letter: {fix}",
+   "watch": [
+    {
+     "see": "finds it and mends it",
+     "means": "may know the rule of the book, not only the pages | picking one can be luck, mending it says more",
+     "next": "child makes a wrong page for you"
+    },
+    {
+     "see": "finds it, cannot say why",
+     "means": "hears that something is off",
+     "next": "say letter sound and picture name slowly, one after the other"
+    },
+    {
+     "see": "picks the page with the worse drawing",
+     "means": "fair | judges the art",
+     "next": "redraw it; name both pictures again"
+    },
+    {
+     "see": "says both are fine",
+     "means": "may not listen for the first sound yet",
+     "next": "go back to one page: what does it start with?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "our-own-page",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "how": [
+      "draws the things",
+      "sticks on pictures from packets and flyers",
+      "draws around things from home that are bigger than a hand"
+     ]
+    }
+   },
+   "materials": "paper | crayons | old packets and flyers | glue",
+   "setup": "write one big letter that child chooses | look for things that go with it",
+   "ask": "child fills the page: {how} | you write the words child tells you | keep the pages together, add one when you like | any order is fine",
+   "watch": [
+    {
+     "see": "fills it with things that start with the letter",
+     "means": "may use the sound",
+     "next": "read the page to someone else"
+    },
+    {
+     "see": "adds things that do not fit",
+     "means": "it is child's own page",
+     "next": "write their names anyway; notice together how each begins"
+    },
+    {
+     "see": "decorates the letter",
+     "means": "spending time with its shape",
+     "next": "say its name while child works"
+    },
+    {
+     "see": "stops after one thing",
+     "means": "one is a page",
+     "next": "keep it; make another another day"
+    }
+   ],
+   "safety": "you cut, or child uses blunt scissors with you beside | tiny bits away from a child who mouths things"
+  }
+ ],
+ "left_out": {
+  "any screen task": "letter-recognition has the letter tasks; the book itself is the skill here",
+  "naming all the letters": "letter-recognition covers it",
+  "reciting the alphabet": "a song can be known without the letters",
+  "odd pages such as X for xylophone, G for giraffe or S for ship": "the word does not start with the sound first taught for that letter; say so and move on"
+ }
+}

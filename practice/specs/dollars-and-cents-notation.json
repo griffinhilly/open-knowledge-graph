@@ -1,0 +1,703 @@
+{
+ "topic": "dollars-and-cents-notation",
+ "understand": {
+  "point": "the point stands between the dollars and the cents",
+  "two": "cents always take two digits: 7 cents is $0.07, 70 cents is $0.70",
+  "ways": "cents can be written with ¢ too: 45¢ is $0.45; use only one of the two signs",
+  "cut": "a calculator leaves out zeros at the end: 3.5 is $3.50"
+ },
+ "can": {
+  "write": {
+   "claim": "produce",
+   "does": "finds the right way to write a spoken amount"
+  },
+  "same": {
+   "claim": "recognize",
+   "does": "compares amounts written with ¢ and with $"
+  },
+  "tag": {
+   "claim": "explain",
+   "does": "finds what a wrong price tag says"
+  },
+  "calc": {
+   "claim": "transfer",
+   "does": "reads a calculator as money"
+  },
+  "hear": {
+   "claim": "produce",
+   "does": "writes and reads amounts with a partner"
+  }
+ },
+ "errors": {
+  "puts-the-zero-behind": {
+   "looks": "writes $3.70 for three dollars and seven cents",
+   "suggests": "may not see that the first place behind the point is for tens of cents",
+   "next": "lay out 7 cents and 70 cents: which one is it?"
+  },
+  "drops-the-zero": {
+   "looks": "writes $0.37 for three dollars and seven cents",
+   "suggests": "may push the numbers together and leave the 0 out",
+   "next": "read aloud the amount that was written: is it the one you heard?"
+  },
+  "point-in-the-wrong-place": {
+   "looks": "the point stands in the wrong place, so it is far too many dollars",
+   "suggests": "may write the digits first and then look for a place for the point",
+   "next": "say the dollars, write the point, then say the cents"
+  },
+  "leaves-the-dollars-out": {
+   "looks": "writes the cents only",
+   "suggests": "may stop after one part",
+   "next": "say it again: how many dollars?"
+  },
+  "puts-the-zero-in-front": {
+   "looks": "writes $2.05 for two dollars and fifty cents",
+   "suggests": "may put a zero in by habit",
+   "next": "ask: is it 5 cents or 50 cents?"
+  },
+  "takes-cents-for-dollars": {
+   "looks": "writes cents as dollars",
+   "suggests": "may read past the word cents",
+   "next": "ask: is it more or less than one dollar?"
+  },
+  "drops-a-digit": {
+   "looks": "writes only a part of the cents",
+   "suggests": "may think that a zero must stand behind the point",
+   "next": "read back what you wrote: how many cents is it?"
+  },
+  "swaps-dollars-and-cents": {
+   "looks": "puts the dollars behind the point",
+   "suggests": "may not have the two sides apart yet",
+   "next": "cover what is behind the point: how many dollars?"
+  },
+  "mixes-the-two-places": {
+   "looks": "takes the smaller amount for the larger",
+   "suggests": "may mix up tens of cents and single cents, or dollars and cents",
+   "next": "read both aloud with dollars and cents"
+  },
+  "overlooks-the-place": {
+   "looks": "calls them the same since the digits are the same",
+   "suggests": "may read the digits, not their place",
+   "next": "lay out both with paper coins"
+  },
+  "the-sign-fools": {
+   "looks": "calls one of them more when both are the same",
+   "suggests": "may think that $ is always more than ¢",
+   "next": "write both as cents"
+  }
+ },
+ "lines": {
+  "same": "Which is more?",
+  "same.first": "100 cents are a dollar; written as cents the first one is the larger number",
+  "same.second": "100 cents are a dollar; written as cents the second one is the larger number",
+  "same.both": "100 cents are a dollar, so both are the same money",
+  "write.w307": "How do you write that?",
+  "write.w307.why": "dollars stand in front of the point, cents behind it, always two digits: $3.07",
+  "write.w409": "How do you write that?",
+  "write.w409.why": "dollars stand in front of the point, cents behind it, always two digits: $4.09",
+  "write.w250": "How do you write that?",
+  "write.w250.why": "dollars stand in front of the point, cents behind it, always two digits: $2.50",
+  "write.w7": "How do you write that?",
+  "write.w7.why": "dollars stand in front of the point, cents behind it, always two digits: $0.07",
+  "write.w1005": "How do you write that?",
+  "write.w1005.why": "dollars stand in front of the point, cents behind it, always two digits: $10.05",
+  "write.w640": "How do you write that?",
+  "write.w640.why": "dollars stand in front of the point, cents behind it, always two digits: $6.40",
+  "write.w90": "How do you write that?",
+  "write.w90.why": "dollars stand in front of the point, cents behind it, always two digits: $0.90",
+  "write.w508": "How do you write that?",
+  "write.w508.why": "dollars stand in front of the point, cents behind it, always two digits: $5.08",
+  "write.w1125": "How do you write that?",
+  "write.w1125.why": "dollars stand in front of the point, cents behind it, always two digits: $11.25",
+  "write.w5": "How do you write that?",
+  "write.w5.why": "dollars stand in front of the point, cents behind it, always two digits: $0.05",
+  "write.w860": "How do you write that?",
+  "write.w860.why": "dollars stand in front of the point, cents behind it, always two digits: $8.60",
+  "write.w203": "How do you write that?",
+  "write.w203.why": "dollars stand in front of the point, cents behind it, always two digits: $2.03",
+  "write.w48": "How do you write that?",
+  "write.w48.why": "dollars stand in front of the point, cents behind it, always two digits: $0.48",
+  "write.w1206": "How do you write that?",
+  "write.w1206.why": "dollars stand in front of the point, cents behind it, always two digits: $12.06",
+  "write.w720": "How do you write that?",
+  "write.w720.why": "dollars stand in front of the point, cents behind it, always two digits: $7.20",
+  "write.w104": "How do you write that?",
+  "write.w104.why": "dollars stand in front of the point, cents behind it, always two digits: $1.04"
+ },
+ "tasks": [
+  {
+   "id": "how-to-write-it",
+   "can": "write",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "write",
+    "items": [
+     {
+      "id": "w307",
+      "show": "three dollars and seven cents",
+      "a": "$3.07",
+      "no": {
+       "$3.70": "puts-the-zero-behind",
+       "$307.00": "point-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "w409",
+      "show": "four dollars and nine cents",
+      "a": "$4.09",
+      "no": {
+       "$0.49": "drops-the-zero",
+       "$4.90": "puts-the-zero-behind"
+      }
+     },
+     {
+      "id": "w250",
+      "show": "two dollars and fifty cents",
+      "a": "$2.50",
+      "no": {
+       "$2.05": "puts-the-zero-in-front",
+       "$0.50": "leaves-the-dollars-out"
+      }
+     },
+     {
+      "id": "w7",
+      "show": "seven cents",
+      "a": "$0.07",
+      "no": {
+       "$0.70": "puts-the-zero-behind",
+       "$7.00": "takes-cents-for-dollars"
+      }
+     },
+     {
+      "id": "w1005",
+      "show": "ten dollars and five cents",
+      "a": "$10.05",
+      "no": {
+       "$1.05": "drops-the-zero",
+       "$10.50": "puts-the-zero-behind"
+      }
+     },
+     {
+      "id": "w640",
+      "show": "six dollars and forty cents",
+      "a": "$6.40",
+      "no": {
+       "$6.04": "puts-the-zero-in-front",
+       "$0.40": "leaves-the-dollars-out"
+      }
+     },
+     {
+      "id": "w90",
+      "show": "ninety cents",
+      "a": "$0.90",
+      "no": {
+       "$0.09": "puts-the-zero-in-front",
+       "$90.00": "takes-cents-for-dollars"
+      }
+     },
+     {
+      "id": "w508",
+      "show": "five dollars and eight cents",
+      "a": "$5.08",
+      "no": {
+       "$0.58": "drops-the-zero",
+       "$5.80": "puts-the-zero-behind"
+      }
+     },
+     {
+      "id": "w1125",
+      "show": "eleven dollars and twenty-five cents",
+      "a": "$11.25",
+      "no": {
+       "$25.11": "swaps-dollars-and-cents",
+       "$1125.00": "point-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "w5",
+      "show": "five cents",
+      "a": "$0.05",
+      "no": {
+       "$0.50": "puts-the-zero-behind",
+       "$5.00": "takes-cents-for-dollars"
+      }
+     },
+     {
+      "id": "w860",
+      "show": "eight dollars and sixty cents",
+      "a": "$8.60",
+      "no": {
+       "$8.06": "puts-the-zero-in-front",
+       "$60.08": "swaps-dollars-and-cents"
+      }
+     },
+     {
+      "id": "w203",
+      "show": "two dollars and three cents",
+      "a": "$2.03",
+      "no": {
+       "$0.23": "drops-the-zero",
+       "$0.03": "leaves-the-dollars-out"
+      }
+     },
+     {
+      "id": "w48",
+      "show": "forty-eight cents",
+      "a": "$0.48",
+      "no": {
+       "$0.04": "drops-a-digit",
+       "$48.00": "takes-cents-for-dollars"
+      }
+     },
+     {
+      "id": "w1206",
+      "show": "twelve dollars and six cents",
+      "a": "$12.06",
+      "no": {
+       "$1.26": "drops-the-zero",
+       "$12.60": "puts-the-zero-behind"
+      }
+     },
+     {
+      "id": "w720",
+      "show": "seven dollars and twenty cents",
+      "a": "$7.20",
+      "no": {
+       "$7.02": "puts-the-zero-in-front",
+       "$0.20": "leaves-the-dollars-out"
+      }
+     },
+     {
+      "id": "w104",
+      "show": "one dollar and four cents",
+      "a": "$1.04",
+      "no": {
+       "$1.40": "puts-the-zero-behind",
+       "$104.00": "point-in-the-wrong-place"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "two-ways-of-writing",
+   "can": "same",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "same",
+    "groups": {
+     "first": "the first",
+     "second": "the second",
+     "both": "the same money"
+    },
+    "items": [
+     {
+      "t": "First: 406¢. Second: $4.06.",
+      "g": "both",
+      "e": {
+       "first": "the-sign-fools",
+       "second": "the-sign-fools"
+      }
+     },
+     {
+      "t": "First: $3.50. Second: $3.05.",
+      "g": "first",
+      "e": {
+       "second": "mixes-the-two-places",
+       "both": "overlooks-the-place"
+      }
+     },
+     {
+      "t": "First: $0.99. Second: $1.00.",
+      "g": "second",
+      "e": {
+       "first": "mixes-the-two-places",
+       "both": "overlooks-the-place"
+      }
+     },
+     {
+      "t": "First: 75¢. Second: $0.75.",
+      "g": "both",
+      "e": {
+       "first": "the-sign-fools",
+       "second": "the-sign-fools"
+      }
+     },
+     {
+      "t": "First: 120¢. Second: $1.02.",
+      "g": "first",
+      "e": {
+       "second": "mixes-the-two-places",
+       "both": "overlooks-the-place"
+      }
+     },
+     {
+      "t": "First: 7¢. Second: $0.07.",
+      "g": "both",
+      "e": {
+       "first": "the-sign-fools",
+       "second": "the-sign-fools"
+      }
+     },
+     {
+      "t": "First: 60¢. Second: $6.00.",
+      "g": "second",
+      "e": {
+       "first": "mixes-the-two-places",
+       "both": "overlooks-the-place"
+      }
+     },
+     {
+      "t": "First: $2.15. Second: $2.51.",
+      "g": "second",
+      "e": {
+       "first": "mixes-the-two-places",
+       "both": "overlooks-the-place"
+      }
+     },
+     {
+      "t": "First: 500¢. Second: $5.00.",
+      "g": "both",
+      "e": {
+       "first": "the-sign-fools",
+       "second": "the-sign-fools"
+      }
+     },
+     {
+      "t": "First: $10.05. Second: $10.50.",
+      "g": "second",
+      "e": {
+       "first": "mixes-the-two-places",
+       "both": "overlooks-the-place"
+      }
+     },
+     {
+      "t": "First: 80¢. Second: $0.08.",
+      "g": "first",
+      "e": {
+       "second": "mixes-the-two-places",
+       "both": "overlooks-the-place"
+      }
+     },
+     {
+      "t": "First: 309¢. Second: $3.09.",
+      "g": "both",
+      "e": {
+       "first": "the-sign-fools",
+       "second": "the-sign-fools"
+      }
+     },
+     {
+      "t": "First: 45¢. Second: $4.50.",
+      "g": "second",
+      "e": {
+       "first": "mixes-the-two-places",
+       "both": "overlooks-the-place"
+      }
+     },
+     {
+      "t": "First: $1.01. Second: $1.10.",
+      "g": "second",
+      "e": {
+       "first": "mixes-the-two-places",
+       "both": "overlooks-the-place"
+      }
+     },
+     {
+      "t": "First: 640¢. Second: $6.40.",
+      "g": "both",
+      "e": {
+       "first": "the-sign-fools",
+       "second": "the-sign-fools"
+      }
+     },
+     {
+      "t": "First: $0.09. Second: $0.90.",
+      "g": "second",
+      "e": {
+       "first": "mixes-the-two-places",
+       "both": "overlooks-the-place"
+      }
+     },
+     {
+      "t": "First: $2.30. Second: $2.03.",
+      "g": "first",
+      "e": {
+       "second": "mixes-the-two-places",
+       "both": "overlooks-the-place"
+      }
+     },
+     {
+      "t": "First: 125¢. Second: $1.25.",
+      "g": "both",
+      "e": {
+       "first": "the-sign-fools",
+       "second": "the-sign-fools"
+      }
+     },
+     {
+      "t": "First: $0.70. Second: $0.07.",
+      "g": "first",
+      "e": {
+       "second": "mixes-the-two-places",
+       "both": "overlooks-the-place"
+      }
+     },
+     {
+      "t": "First: 88¢. Second: $0.88.",
+      "g": "both",
+      "e": {
+       "first": "the-sign-fools",
+       "second": "the-sign-fools"
+      }
+     },
+     {
+      "t": "First: $11.00. Second: $10.10.",
+      "g": "first",
+      "e": {
+       "second": "mixes-the-two-places",
+       "both": "overlooks-the-place"
+      }
+     },
+     {
+      "t": "First: 410¢. Second: $4.01.",
+      "g": "first",
+      "e": {
+       "second": "mixes-the-two-places",
+       "both": "overlooks-the-place"
+      }
+     },
+     {
+      "t": "First: 30¢. Second: $3.00.",
+      "g": "second",
+      "e": {
+       "first": "mixes-the-two-places",
+       "both": "overlooks-the-place"
+      }
+     },
+     {
+      "t": "First: 205¢. Second: $2.05.",
+      "g": "both",
+      "e": {
+       "first": "the-sign-fools",
+       "second": "the-sign-fools"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-tag-that-says-something-else",
+   "can": "tag",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": ".99¢",
+      "m": "a pen should cost 99 cents",
+      "s": "less than one cent",
+      "r": "99¢ or $0.99",
+      "g": "the buyer would be glad"
+     },
+     {
+      "t": "$.7",
+      "m": "a sticker should cost 7 cents",
+      "s": "70 cents, and it should have two digits behind the point",
+      "r": "7¢ or $0.07",
+      "g": "the shop would be glad"
+     },
+     {
+      "t": "$3.5",
+      "m": "a notebook should cost 3 dollars and 5 cents",
+      "s": "3 dollars and 50 cents, and it should have two digits behind the point",
+      "r": "$3.05",
+      "g": "the shop would be glad"
+     },
+     {
+      "t": "$45¢",
+      "m": "an eraser should cost 45 cents",
+      "s": "nothing clear: two signs, one says dollars, one says cents",
+      "r": "45¢ or $0.45",
+      "g": "nobody can tell who gains"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write the tag: {t} | say what it was meant to say: {m}",
+   "ask": "ask: what does the tag really say? who would be glad about it, the buyer or the shop? | child writes the tag again | ask: how can the reader be sure now? | then look for prices on a flyer or a package: which way are they written? | answer: it says {s}; {g} | better: {r}",
+   "watch": [
+    {
+     "see": "reads what is written, not what is meant",
+     "means": "looks closely",
+     "next": "ask: what would you pay if the shop held to the tag?"
+    },
+    {
+     "see": "says that everybody knows what is meant",
+     "means": "often true, and still the tag is wrong",
+     "next": "say: a machine reads only what is there"
+    },
+    {
+     "see": "writes one of the two right ways",
+     "means": "both are right",
+     "next": "ask: can you write it with the other sign?"
+    },
+    {
+     "see": "leaves out the 0 in front of the point, such as $.99",
+     "means": "often seen in shops; the amount is the same",
+     "next": "say: with the 0 nobody overlooks the point"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-calculator-shows-less",
+   "can": "calc",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "1.25 + 2.25",
+      "d": "3.5",
+      "r": "$3.50",
+      "w": "3 dollars and 5 cents"
+     },
+     {
+      "s": "0.35 + 0.45",
+      "d": "0.8",
+      "r": "$0.80",
+      "w": "8 cents"
+     },
+     {
+      "s": "2.05 + 1.05",
+      "d": "3.1",
+      "r": "$3.10",
+      "w": "3 dollars and 1 cent"
+     },
+     {
+      "s": "4.60 + 1.40",
+      "d": "6",
+      "r": "$6.00",
+      "w": "6 cents"
+     }
+    ]
+   },
+   "materials": "a calculator, or one on a phone | paper and pencil",
+   "setup": "write: {s} | say: these are two prices in dollars",
+   "ask": "ask: what will the calculator show? make a guess | child types it in and writes down what it shows | ask: how much money is that? write it as a price | ask: why does the calculator leave something out? | answer: it shows {d}; that is {r}, not {w} | zeros at the end behind the point change nothing, so it drops them",
+   "watch": [
+    {
+     "see": "writes {r} at once",
+     "means": "may know that cents take two digits",
+     "next": "ask: which other sum would end with a 0 that is left out?"
+    },
+    {
+     "see": "reads it as {w}",
+     "means": "may count what is behind the point as cents, one by one",
+     "next": "work it out without the calculator, cents first"
+    },
+    {
+     "see": "the display shows the zeros after all",
+     "means": "some calculators do",
+     "next": "say: good; then ask what it would mean without them"
+    },
+    {
+     "see": "thinks that the calculator is broken",
+     "means": "a good question",
+     "next": "try 1.50 + 1.50 and look"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-says-one-writes",
+   "can": "hear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "four dollars and nine cents",
+      "x": "$4.09",
+      "b": "four dollars and ninety cents",
+      "y": "$4.90"
+     },
+     {
+      "a": "eight cents",
+      "x": "$0.08 or 8¢",
+      "b": "eight dollars",
+      "y": "$8.00 or $8"
+     },
+     {
+      "a": "ten dollars and five cents",
+      "x": "$10.05",
+      "b": "five dollars and ten cents",
+      "y": "$5.10"
+     },
+     {
+      "a": "sixty cents",
+      "x": "$0.60 or 60¢",
+      "b": "six cents",
+      "y": "$0.06 or 6¢"
+     }
+    ]
+   },
+   "materials": "paper and pencil | paper rounds with 10¢ and 1¢, slips with $1 to check",
+   "setup": "sit so that your child cannot see your paper",
+   "ask": "say: {a} | child writes it | say: {b} | child writes that too | lay the two side by side: which is more? how can you tell by the numbers? | then child says an amount and you write; make a slip once: does your child catch it? | answer: {x}, and {y}",
+   "watch": [
+    {
+     "see": "writes both with the right zeros",
+     "means": "may know what each place is for",
+     "next": "ask: what would happen if the zero were gone?"
+    },
+    {
+     "see": "writes both the same way",
+     "means": "may hear the digits, not the places",
+     "next": "lay out both with paper coins"
+    },
+    {
+     "see": "uses the ¢ sign for an amount under a dollar",
+     "means": "right",
+     "next": "ask: how does it look with the $ sign?"
+    },
+    {
+     "see": "catches your slip",
+     "means": "reads with care",
+     "next": "ask: how much money would the slip have cost?"
+    }
+   ],
+   "safety": "paper rounds: small pieces: choking risk for a child under 3 or one who mouths things; count them out and back in"
+  }
+ ],
+ "left_out": {
+  "adding money": "money word problems",
+  "what tenths and hundredths are": "intro-to-decimals"
+ },
+ "sources": [
+  "https://www.cambridgemaths.org/Images/research-3-money-and-decimals-full.pdf",
+  "https://doe.virginia.gov/home/showpublisheddocument/24496/638044681959170000 (summary only)"
+ ]
+}

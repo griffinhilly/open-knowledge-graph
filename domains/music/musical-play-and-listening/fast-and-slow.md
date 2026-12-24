@@ -27,30 +27,38 @@ status: draft
 # Fast and Slow
 
 ## Core Idea
-Music can move quickly or slowly. Fast music makes you want to run or dance, while slow music feels calm and gentle. The speed of music is called its tempo, and it helps set the feeling of a song.
+Music can move quickly or slowly. In fast music the beats come quickly one after another, and in slow music there is more time between them. The speed of music is called its tempo. Many people feel like making quick moves with fast music and gentle moves with slow music. Speed can change how a song feels, but it does not decide it.
 
 ## How It's Best Learned
-Clap a steady beat and then speed it up or slow it down while children follow along. Play recordings of fast and slow music and have children walk, skip, or tiptoe to match the speed. Ask: How does the fast music make your body want to move? What about the slow music?
+Clear some floor space and let your child lead first. Your child walks, stirs a pretend pot or makes a toy hop, and you clap or sing once for each move. Ask, "Can you make me go slow? Can you make me go fast?"
+
+Next, your child follows you. Start at the speed your child already has, for about ten beats. Then go a little faster or a little slower, equally loud. Sing a song your child knows slowly, then fast, with the same words and tune. Later, whisper some words fast, then say them slowly and strongly, and ask which was the fast one.
+
+Say "fast" and "slow" in daily things too, such as stirring, climbing stairs and patting.
+
+If your child gets louder and no faster, go fast and very quiet. Slowing down is often harder, so if your child only speeds up, stop, breathe and rock slowly together. Matching a beat from outside is hard for many young children. If your child keeps their own speed, join it and stay there.
 
 ## Common Misconceptions
-- Confusing fast with loud and slow with quiet; a song can be fast and quiet or slow and loud.
-- Thinking fast music is always happy and slow music is always sad; tempo and mood are related but not the same.
-- Believing a song stays the same speed all the way through; many songs speed up or slow down.
+- Your child gets louder when asked to go faster. Play something fast and very quiet together.
+- Your child makes bigger moves and no quicker ones. Tap small with your fingers, slow and then fast.
+- Your child says a fast song is the happy one. How a song feels has no wrong answer. Ask about speed separately: "Did the beats come quickly?"
+- Your child says the fast version is a different song. Sing one line slowly, then the same line fast.
+- Your child calls a short song a fast song. Sing one short line slowly.
 
 ## Questions
 
 ```yaml
-- question: "What does fast music usually make you want to do?"
+- question: "What makes music fast?"
   type: multiple-choice
-  options: ["Fall asleep", "Stay very quiet", "Dance and run", "Sit and think"]
-  answer: 2
-  explanation: "Fast music makes you want to move quickly—like dancing, running, or skipping! It has energy that makes your body want to move fast too."
-
-- question: "How does slow music usually feel?"
-  type: multiple-choice
-  options: ["Energetic and jumpy", "Calm and gentle", "Loud and exciting", "Confused and mixed up"]
+  options: ["It is very loud", "The beats come quickly", "It is a happy song", "It is a short song"]
   answer: 1
-  explanation: "Slow music feels calm and gentle. It does not rush. It gives you time to move slowly, like tiptoeing or swaying gently."
+  explanation: "Fast is about how quickly the beats come. A fast song can be quiet, and it can be sad or long."
+
+- question: "What makes music slow?"
+  type: multiple-choice
+  options: ["It is very quiet", "It is sad", "The beats come far apart", "It has no words in it"]
+  answer: 2
+  explanation: "Slow is about the time between the beats. Slow music can be quiet or loud, and calm, sad or grand."
 
 - question: "Fast music is always loud, and slow music is always quiet."
   type: true-false
@@ -73,11 +81,11 @@ Clap a steady beat and then speed it up or slow it down while children follow al
 
 **Fast and slow** are all about the **speed of music**. The speed of music is called the **tempo**. Some music rushes along, and some music takes its time. You can hear and feel the difference right away!
 
-**Fast music** moves quickly. When you listen to a fast song, your ears hear quick sounds coming one after another. Your body responds by wanting to move quickly too! You might skip, run, dance with quick movements, or clap your hands fast. Fast music has energy and makes you feel alive and active. Think of a marching band or a dance song at a party—these are fast, and they make you want to move fast!
+**Fast music** moves quickly, and the sounds come quickly one after another. Many people want to move quickly with it: skip, clap fast or dance with quick steps. Some people like to sit and listen, and that is fine. Many dance songs are fast.
 
-**Slow music** moves gently and takes its time. The sounds come more slowly, giving you space to listen. Slow music makes you feel calm and peaceful. Your body wants to move slowly—you might sway gently, stretch, or tiptoe. A lullaby is slow. A gentle song about resting is slow. These songs help you feel calm and safe.
+**Slow music** takes its time, with more space between the beats. Many people sway, stretch or tiptoe to it. A lullaby is usually slow. Slow music can feel calm, sad, grand or something else.
 
 Here is the important part: **fast and slow are not the same as loud and quiet!** You can have fast, quiet music or slow, loud music. You can have happy fast music or scary fast music. You can have sad slow music or peaceful slow music. Speed and feeling are different things. Speed and volume are different things too!
 
-As you listen to more and more music, you will notice that many songs change speed during the song. A song might start slow and then get faster. Or it might speed up to a climax and then slow down at the end. Listening to how the tempo changes is like following a musical story with your ears!
+Many songs keep about the same speed all the way through. Some change: they start slow and get faster, or slow down at the end. Listen for a change and show it with your hands, with quicker pats or slower pats.
 

@@ -31,11 +31,23 @@ status: validated
 Students learn to compare numbers to 20 using concepts of 'more,' 'less,' and 'equal,' and can arrange numbers in order from least to greatest or greatest to least. Comparing numbers helps develop understanding of quantity and prepares students for working with larger numbers.
 
 ## How It's Best Learned
-Use objects to physically compare groups, number lines to visualize position, and practice saying sentences like "8 is more than 5" and "15 is less than 18."
+Clear the floor for jumping and see that feet will not slip. Use light blocks too big to swallow. Stop a tower at your child's chin, even before 20, and let nobody climb to build higher. Paper cards, small pieces, crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.
+
+1. Compare real counts. Ask, "8 jumps and 13 jumps: which is more? How do you know?"
+2. Say it both ways: 13 is more than 8, and 8 is less than 13.
+3. Try equal numbers. 10 is the same as 10, neither more nor less.
+4. Write one number very big and one very small, such as 9 and 11. The size of the writing does not count.
+5. Take three tries at something you can count, such as jumps or blocks in a tower. Write each number on paper and lay them from fewest to most. Two equal numbers share a place.
+6. Ask for a number more than 8 and less than 12: 9, 10 or 11.
+
+To check, ask which number we reach later when we count. That one is more. If your child is stuck, use 2 and 5 with large blocks and say both sentences. Or count up together and listen.
 
 ## Common Misconceptions
-- Confusing which number is more based on digit appearance rather than value.
-- Difficulty ordering more than two numbers at a time.
+- Says 9 is more than 11, because 9 is a big digit or 11 has only ones. Count on from 9: "Ten, eleven." The left 1 in 11 is a whole ten.
+- Uses less as if it meant more. Less is often learned later. Show one thing and five things, ask which is less, and say both sentences.
+- Turns the numbers around but keeps the word: 13 is more than 8, so 8 is more than 13. Show it with 2 and 5.
+- Gives 8 as an answer to "more than 8." Ask, "Is 8 more than 8?"
+- Orders two numbers well but loses the way with three. Find the least first, lay it down, then compare the two that are left.
 
 ## Questions
 
@@ -58,7 +70,7 @@ Use objects to physically compare groups, number lines to visualize position, an
     - "You need to count out objects to compare any two numbers"
     - "The student should compare the sum of digits: 9 vs 1+1=2, making 9 the larger"
   answer: 1
-  explanation: "The student is making the classic error of judging numbers by the appearance of their digits rather than their value. The numeral 9 is one character, and the numeral 11 uses two 1s — but this visual difference has nothing to do with quantity. What matters is where each number sits in the counting sequence. 11 comes after 9, so 11 is greater. A number line makes this clear: position on the line, not the look of the digit, determines size."
+  explanation: "The student is making the classic error of judging numbers by the appearance of their digits rather than their value. The student looks at 9 and at two small 1s and does not think of what each 1 stands for. In 11 the left 1 is one ten and the right 1 is one more: ten and one. The size and thickness of the writing have nothing to do with the amount. What matters is where each number sits in the counting sequence. 11 comes after 9, so 11 is greater. A number line makes this clear: position on the line, not the look of the digit, determines size."
 
 - question: "On a number line from 0 to 20, any number to the right of another number represents a greater quantity."
   type: true-false
@@ -84,4 +96,4 @@ The key idea is that numbers have an **order** — a fixed sequence from smalles
 
 A **number line** is the visual tool that makes this concrete. Draw a line with 0 on the left and 20 on the right, with every number marked in order. Any number to the right of another number is greater; any number to the left is less. Comparing 12 and 17 becomes visual: 17 is to the right of 12, so 17 is greater. Ordering three or more numbers — say 5, 14, and 9 — means finding each one on the line and reading them from left to right: 5, 9, 14. The number line turns an abstract question ("which is more?") into a spatial one ("which is further right?"), and spatial questions are often easier to answer.
 
-Watch out for a common trap: the way numbers look doesn't always match their size. The number 9 is a single digit, but it's greater than any single-digit number below it. The number 11 has two digits, which might look "bigger" on the page, but the important thing is its position in the counting sequence, not its visual appearance. What matters is always the quantity the number represents — and counting sequence (or the number line) is the reliable guide to that, not how the numerals look.
+Watch out for a common trap: the way numbers look doesn't always match their size. 9 is the greatest single digit, so 9 can look like more than 11, which is written with two 1s. But the left 1 in 11 stands for a whole ten: ten and one more. When you count, 11 comes after 9, so 11 is more. How big or bold a number is written does not matter either. The count, or the number line, is a sure guide.

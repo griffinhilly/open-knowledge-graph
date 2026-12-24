@@ -1,0 +1,595 @@
+{
+ "topic": "muscular-system-overview",
+ "understand": {
+  "kinds": "three kinds: skeletal muscle moves bones and face when you want it to; smooth muscle works by itself in the walls of stomach, gut and blood vessels; heart muscle is found only in the heart and beats by itself",
+  "pull": "a muscle can only pull; so each joint needs a muscle on either side",
+  "signal": "a nerve brings the signal from the brain; a tendon ties muscle to bone",
+  "still": "muscles also work when nothing moves: they hold you up, hold a book, keep the food moving",
+  "heat": "working muscles make heat; shivering is muscles making heat on purpose",
+  "mixed": "some muscles do both: breathing and blinking run by themselves, and you can take over for a while",
+  "all": "every body's muscles count, strong or not, moving or helped by a wheelchair or a brace"
+ },
+ "can": {
+  "steer": {
+   "claim": "recognize",
+   "does": "tells what one can steer from what runs by itself"
+  },
+  "names": {
+   "claim": "recognize",
+   "does": "links the parts to their jobs"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "gives the reason for what a muscle does"
+  },
+  "still": {
+   "claim": "explain",
+   "does": "finds muscles that work while nothing moves"
+  },
+  "both": {
+   "claim": "transfer",
+   "does": "tests which movements run by themselves and can also be steered"
+  }
+ },
+ "errors": {
+  "thinks-all-muscles-obey": {
+   "looks": "says stomach, heart or gut can be steered",
+   "suggests": "may think of muscles only as arms and legs",
+   "next": "ask: can you tell your stomach to stop?"
+  },
+  "thinks-only-big-moves-count": {
+   "looks": "says a small or quiet movement runs by itself",
+   "suggests": "may think only strong moves are muscle work",
+   "next": "try it: do it now, then stop it. who decided?"
+  },
+  "thinks-muscles-push": {
+   "looks": "lets a muscle push a bone",
+   "suggests": "pushing a door feels like it",
+   "next": "say: muscles only pull; feel the back of the upper arm while you push"
+  },
+  "thinks-still-is-rest": {
+   "looks": "says muscles do nothing while a body is still",
+   "suggests": "may link muscles with moving only",
+   "next": "stand on one foot beside a wall and feel the lower leg"
+  },
+  "picks-an-odd-reason": {
+   "looks": "gives a reason that does not fit the body",
+   "suggests": "may not link muscle, nerve and bone yet",
+   "next": "ask: what pulls here, and what does it pull on?"
+  },
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and say what makes it belong there"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close in place or job",
+   "suggests": "may mix up two neighbors",
+   "next": "say in one sentence what each of the two does"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this one yet",
+   "next": "find it in a picture or a book and say its job aloud"
+  }
+ },
+ "tasks": [
+  {
+   "id": "you-or-by-itself",
+   "can": "steer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "steer",
+    "groups": {
+     "you": "you decide",
+     "auto": "runs by itself"
+    },
+    "items": [
+     {
+      "t": "a foot kicking a ball",
+      "g": "you"
+     },
+     {
+      "t": "raising your eyebrows",
+      "g": "you",
+      "e": {
+       "auto": "thinks-only-big-moves-count"
+      }
+     },
+     {
+      "t": "the jaw chewing a carrot",
+      "g": "you"
+     },
+     {
+      "t": "sticking out your tongue",
+      "g": "you",
+      "e": {
+       "auto": "thinks-only-big-moves-count"
+      }
+     },
+     {
+      "t": "the fingers making a fist",
+      "g": "you"
+     },
+     {
+      "t": "standing up from a chair",
+      "g": "you"
+     },
+     {
+      "t": "a toe wiggling in a sock",
+      "g": "you",
+      "e": {
+       "auto": "thinks-only-big-moves-count"
+      }
+     },
+     {
+      "t": "a hand turning a page",
+      "g": "you"
+     },
+     {
+      "t": "pointing with one finger",
+      "g": "you",
+      "e": {
+       "auto": "thinks-only-big-moves-count"
+      }
+     },
+     {
+      "t": "throwing a snowball",
+      "g": "you"
+     },
+     {
+      "t": "puffing up your cheeks",
+      "g": "you",
+      "e": {
+       "auto": "thinks-only-big-moves-count"
+      }
+     },
+     {
+      "t": "the heart squeezing blood along",
+      "g": "auto",
+      "e": {
+       "you": "thinks-all-muscles-obey"
+      }
+     },
+     {
+      "t": "kneading food in the stomach",
+      "g": "auto",
+      "e": {
+       "you": "thinks-all-muscles-obey"
+      }
+     },
+     {
+      "t": "pushing food onward in the gut",
+      "g": "auto",
+      "e": {
+       "you": "thinks-all-muscles-obey"
+      }
+     },
+     {
+      "t": "the dark dot in the eye getting smaller in bright light",
+      "g": "auto",
+      "e": {
+       "you": "thinks-all-muscles-obey"
+      },
+      "w": "eye"
+     },
+     {
+      "t": "narrowing the blood vessels in cold skin",
+      "g": "auto",
+      "e": {
+       "you": "thinks-all-muscles-obey"
+      }
+     },
+     {
+      "t": "getting goose bumps",
+      "g": "auto",
+      "e": {
+       "you": "thinks-all-muscles-obey"
+      },
+      "w": "goose"
+     },
+     {
+      "t": "moving a swallowed bite down the food pipe",
+      "g": "auto",
+      "e": {
+       "you": "thinks-all-muscles-obey"
+      },
+      "w": "pipe"
+     },
+     {
+      "t": "the heart speeding up when you run",
+      "g": "auto",
+      "e": {
+       "you": "thinks-all-muscles-obey"
+      }
+     },
+     {
+      "t": "blood vessels getting wider in a working leg",
+      "g": "auto",
+      "e": {
+       "you": "thinks-all-muscles-obey"
+      }
+     },
+     {
+      "t": "the gut moving while you sleep",
+      "g": "auto",
+      "e": {
+       "you": "thinks-all-muscles-obey"
+      }
+     },
+     {
+      "t": "tubes in the lungs getting narrower in smoky air",
+      "g": "auto",
+      "e": {
+       "you": "thinks-all-muscles-obey"
+      }
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "muscle-words",
+   "can": "names",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "matchUp",
+   "params": {
+    "ask": "mword",
+    "pairs": [
+     {
+      "q": "Tie a muscle to a bone",
+      "a": "tendon",
+      "near": [
+       "ligament",
+       "nerve"
+      ]
+     },
+     {
+      "q": "Tie one bone to another",
+      "a": "ligament",
+      "near": [
+       "tendon",
+       "nerve"
+      ]
+     },
+     {
+      "q": "Bring the signal from the brain",
+      "a": "nerve",
+      "near": [
+       "tendon",
+       "ligament"
+      ]
+     },
+     {
+      "q": "Pull to bend the elbow",
+      "a": "biceps",
+      "near": [
+       "triceps",
+       "hamstrings"
+      ]
+     },
+     {
+      "q": "Pull to straighten the elbow",
+      "a": "triceps",
+      "near": [
+       "biceps",
+       "front of the thigh"
+      ]
+     },
+     {
+      "q": "Pull to straighten the knee",
+      "a": "front of the thigh",
+      "near": [
+       "hamstrings",
+       "triceps"
+      ]
+     },
+     {
+      "q": "Pull to bend the knee",
+      "a": "hamstrings",
+      "near": [
+       "front of the thigh",
+       "biceps"
+      ]
+     },
+     {
+      "q": "Move down so that air comes into the lungs",
+      "a": "diaphragm",
+      "near": [
+       "heart muscle",
+       "smooth muscle"
+      ]
+     },
+     {
+      "q": "Pump blood day and night",
+      "a": "heart muscle",
+      "near": [
+       "diaphragm",
+       "smooth muscle"
+      ]
+     },
+     {
+      "q": "Move food through the gut",
+      "a": "smooth muscle",
+      "near": [
+       "heart muscle",
+       "diaphragm"
+      ]
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "why-do-they",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "mwhy",
+    "items": [
+     {
+      "id": "pair",
+      "show": "One muscle bends the elbow. Another one sits on the back of the arm.",
+      "a": "To pull the arm straight again",
+      "no": {
+       "To push the first muscle back into its place": "thinks-muscles-push",
+       "To make the arm thicker": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "shiver",
+      "show": "Jo stands in the cold and starts to shiver.",
+      "a": "Making heat",
+      "no": {
+       "Trying to push the cold air away": "thinks-muscles-push",
+       "Getting smaller, so that less of Jo is cold": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "stand",
+      "show": "Mia stands still in line for ten minutes.",
+      "a": "They pull all the time, a little",
+      "no": {
+       "Nothing, as nothing moves": "thinks-still-is-rest",
+       "They rest, the bones hold her": "thinks-still-is-rest"
+      }
+     },
+     {
+      "id": "book",
+      "show": "Raj holds a heavy book out in front of him. His arm does not move.",
+      "a": "The muscles keep pulling",
+      "no": {
+       "The book is pushing his blood back": "picks-an-odd-reason",
+       "The arm gets tired of doing nothing at all": "thinks-still-is-rest"
+      }
+     },
+     {
+      "id": "heart",
+      "show": "A heart beats all day and all night.",
+      "a": "It relaxes between the beats",
+      "no": {
+       "It has a spare one": "picks-an-odd-reason",
+       "It stops for a while when we are asleep": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "brain",
+      "show": "You want to wave. The arm goes up.",
+      "a": "A signal along a nerve",
+      "no": {
+       "The bone moves first": "picks-an-odd-reason",
+       "The tendon pushed it": "thinks-muscles-push"
+      }
+     },
+     {
+      "id": "door",
+      "show": "Sam pushes a door open. But a muscle can only pull.",
+      "a": "Muscles pull the elbow straight",
+      "no": {
+       "Arm muscles are the only ones that push": "thinks-muscles-push",
+       "The door pulls Sam along": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "stomach",
+      "show": "You eat an apple and then forget about it.",
+      "a": "Smooth muscle in the gut",
+      "no": {
+       "The next bite, which pushes from above": "picks-an-odd-reason",
+       "The belly muscles that you use to sit up": "thinks-all-muscles-obey"
+      }
+     },
+     {
+      "id": "wheel",
+      "show": "Eva turns the wheels of her chair up a ramp.",
+      "a": "Arms, chest and shoulders",
+      "no": {
+       "The ones in the wheels": "picks-an-odd-reason",
+       "None, as she sits": "thinks-still-is-rest"
+      }
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "who-holds-me-up",
+   "can": "still",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "a wall to hold on to",
+      "pose": "stand on one foot, one hand near the wall; or sit and lift one foot a little",
+      "work": "foot, lower leg, thigh, hip, belly, back",
+      "fold": "ankle, knee and hip would fold"
+     },
+     {
+      "need": "a chair",
+      "pose": "sit on the front of a chair with your back not touching it",
+      "work": "back, belly, neck",
+      "fold": "the back would round and the head would drop"
+     },
+     {
+      "need": "a light book",
+      "pose": "hold a light book straight out in front of you with one hand",
+      "work": "shoulder, arm, hand, and the back too",
+      "fold": "the arm would drop and the book would fall"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "say: this looks like doing nothing | {pose}",
+   "ask": "ask before: which muscles have work to do here? guess three | do it for about ten slow breaths, breathing as usual, then rest | feel with a hand: where does it get hard? | some that work: {work} | ask: what would happen if all of them let go? answer: {fold}",
+   "watch": [
+    {
+     "see": "finds muscles that work without moving anything",
+     "means": "may see that muscles hold as well as move",
+     "next": "ask: which muscles hold your head up while you read?"
+    },
+    {
+     "see": "says nothing works, as nothing moves",
+     "means": "very common",
+     "next": "say: let us make it a bit longer; where do you feel it first?"
+    },
+    {
+     "see": "holds the breath",
+     "means": "does so when it is hard",
+     "next": "say: breathe and talk while you do it"
+    },
+    {
+     "see": "wants to know who can do it longest",
+     "means": "likes a contest",
+     "next": "say: we only want to find out which muscles work; stop when it feels tired"
+    },
+    {
+     "see": "sways or trembles a little",
+     "means": "usual: muscles on all sides correct all the time",
+     "next": "ask: which side is pulling now?"
+    }
+   ],
+   "safety": "stop when it feels tired or anything hurts; no contest | stand near a wall or a heavy table | clear floor, no socks on a slippery floor | easy pace, your child can still talk in sentences; a sitting version counts just as much | stop if dizzy, unwell, very short of breath or anything hurts | a doctor has set limits: follow that plan | chest pain while moving, or heart racing at rest: stop, call the doctor now | passes out while moving, or struggles for each breath: 911"
+  },
+  {
+   "id": "who-is-in-charge",
+   "can": "both",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "move": "blinking",
+      "answer": "both: you can blink when you want, and your eyes also blink many times a minute without you",
+      "good": "it keeps the eyes wet and clean"
+     },
+     {
+      "move": "breathing",
+      "answer": "both: you can take a slow breath, and it goes on when you sleep",
+      "good": "the body needs air all the time, also when you are busy"
+     },
+     {
+      "move": "the beating of your heart",
+      "answer": "runs by itself: you cannot simply tell it to stop or go; moving or resting changes it",
+      "good": "blood has to go round all the time"
+     },
+     {
+      "move": "smiling",
+      "answer": "you decide, and sometimes it comes by itself when something is funny",
+      "good": "others can see that you are pleased, and you can also smile for a photo"
+     }
+    ]
+   },
+   "materials": "none, or a sheet of paper for a table with three columns",
+   "setup": "make three columns: I decide; runs by itself; both | today: {move}",
+   "ask": "ask before: which column? | test 1: can you do it now, when you want? | test 2: do something else, such as telling me about a book; does it go on without you? | answer: {answer} | ask: what is it good for? some answers: {good}",
+   "watch": [
+    {
+     "see": "uses both tests and finds both",
+     "means": "may see that some muscles have two ways of being run",
+     "next": "look for another one: swallowing, moving the eyes, standing"
+    },
+    {
+     "see": "goes by the first test only",
+     "means": "forgets to look when not thinking of it",
+     "next": "talk about something else for a minute; you watch"
+    },
+    {
+     "see": "cannot stop thinking about the breath",
+     "means": "common, and it passes",
+     "next": "change to another movement, or go and do something else"
+    },
+    {
+     "see": "tries to hold out as long as possible",
+     "means": "takes it for a contest",
+     "next": "stop it kindly: no holding of the breath and no staring contests"
+    }
+   ],
+   "safety": "no holding of the breath, no staring until eyes hurt | ordinary breaths; stop if dizzy or tingly"
+  }
+ ],
+ "left_out": {
+  "which side pulls; a model arm; how we can push": "bones-and-muscles has the games and cards",
+  "muscles under a microscope": "cannot be done at home; the lesson names stripes in one line",
+  "who is stronger": "nobody is compared"
+ },
+ "sources": [
+  "https://kidshealth.org/SeattleCH/en/kids/muscles.html",
+  "https://training.seer.cancer.gov/anatomy/muscular/types.html",
+  "https://www.nemours.org/kidshealth/parents/articles/bones-muscles-joints.html",
+  "https://home.chpc.utah.edu/~u0035056/old_content/oldclass/5550/lecture_5_files/slide0025.htm (summary only: about 18 percent of body heat at rest comes from muscles, far more when moving)",
+  "https://en.wikipedia.org/wiki/Muscle_contraction"
+ ],
+ "lines": {
+  "steer": "do you decide this movement, or does it run by itself?",
+  "steer.you": "most people can start and stop it when they want: skeletal muscle",
+  "steer.auto": "it goes on without a decision from you, asleep or awake: smooth muscle or heart muscle",
+  "steer.eye": "a ring of smooth muscle in the eye does that by itself when light falls in",
+  "steer.goose": "a tiny smooth muscle at each hair pulls by itself when you are cold or get a fright",
+  "steer.pipe": "you decide to swallow; after that the food pipe takes over by itself",
+  "mword": "which one has this job?",
+  "mword.why": "say the job and the name together, and touch the place if it is under your skin",
+  "mwhy.pair": "Why is the second one needed?",
+  "mwhy.pair.why": "a muscle can only pull; to go the other way another one has to pull from the other side",
+  "mwhy.shiver": "What are the muscles doing?",
+  "mwhy.shiver.why": "working muscles give off heat; shivering is quick small pulls that warm the body | shivering with confusion, slurred speech or great sleepiness: tell a grown-up at once and call 911",
+  "mwhy.stand": "What are the leg muscles doing?",
+  "mwhy.stand.why": "bones alone would fold at the joints; muscles pull on both sides and keep them steady",
+  "mwhy.book": "Why does it get tired?",
+  "mwhy.book.why": "a muscle can pull without getting shorter; that uses energy too",
+  "mwhy.heart": "How can it go on?",
+  "mwhy.heart.why": "heart muscle hardly tires, and after each squeeze it lets go for a moment while blood flows in",
+  "mwhy.brain": "What told the muscle to pull?",
+  "mwhy.brain.why": "the brain sends the signal, a nerve brings it, the muscle pulls, the tendon passes the pull on to the bone",
+  "mwhy.door": "How does that go together?",
+  "mwhy.door.why": "a muscle on the back of the upper arm pulls, the arm gets straight, and the hand moves the door",
+  "mwhy.stomach": "What moves it along inside you?",
+  "mwhy.stomach.why": "the walls of stomach and gut have muscle of their own that squeezes in waves, without you",
+  "mwhy.wheel": "Which muscles work hardest?",
+  "mwhy.wheel.why": "her arms bend and straighten again and again, and each way needs muscles that pull"
+ }
+}

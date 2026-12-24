@@ -1,0 +1,188 @@
+{
+ "title": "Showing and telling feelings",
+ "intro": "Expressing a feeling means letting it show in a way that hurts nobody, such as with words, drawing, writing, moving, music or crying. All feelings are allowed, and not all acts are.",
+ "errors": {
+  "names-the-person": {
+   "means": "The child may be thinking of the other person, and not yet of the feeling.",
+   "next": "Ask, \"Which word in it is a feeling?\""
+  },
+  "opinion-dressed-as-feeling": {
+   "means": "The child may take any sentence with \"I feel\" for a feeling.",
+   "next": "After \"I feel\", put in \"cross\" or \"sad.\" Ask, \"Does it still work?\""
+  },
+  "leaves-out-the-reason": {
+   "means": "The child may have stopped at the feeling word.",
+   "next": "Ask, \"Does the other person know now what it was about?\""
+  }
+ },
+ "tasks": {
+  "feeling-and-reason": {
+   "title": "Feeling and reason",
+   "about": "Checks whether the child can pick a sentence that tells a feeling and the reason for it."
+  },
+  "mend-the-sentence": {
+   "title": "Mend the shout",
+   "materials": "Paper and a pencil, if the child likes to write",
+   "setup": "Say: {story}. Then {who} shouts, \"{shout}\"",
+   "say": "Ask, \"What does the other one hear?\" Then, \"Help {who} say it so that the other knows the feeling, the reason and what {who} would like.\" One way: \"{one}\" A strong voice and strong words are fine. It need not sound like a book.",
+   "watch": [
+    {
+     "see": "Says the feeling, the reason and the wish in their own words.",
+     "means": "The child can turn a shout into news.",
+     "next": "Ask, \"How could the other one answer?\""
+    },
+    {
+     "see": "Says only the wish, such as \"Give it back.\"",
+     "means": "That is clear, and often enough.",
+     "next": "Ask, \"Would it help to say why?\""
+    },
+    {
+     "see": "Says \"I feel that you are stupid.\"",
+     "means": "This is a judgment with \"I feel\" in front.",
+     "next": "Ask, \"What is the feeling word in there?\""
+    },
+    {
+     "see": "Says {who} should hit back or break something.",
+     "means": "The feeling is that big.",
+     "next": "Say, \"The feeling is allowed. Hurting is not. What else can be just as strong?\""
+    },
+    {
+     "see": "Says {who} should say nothing.",
+     "means": "That is sometimes wise for a while.",
+     "next": "Ask, \"And whom could {who} tell later?\""
+    }
+   ]
+  },
+  "said-it-and-then": {
+   "title": "Said it, and then?",
+   "materials": "Nothing",
+   "setup": "Say: {who} said it calmly, \"{said}\" The other one answers, \"{back}\"",
+   "say": "Ask, \"What can {who} do now? Find at least two ways.\" It could be: say it once more, wait and try later, walk away, or ask someone to help. Say, \"{who} did it well. How the other one answers is not in our hands.\"",
+   "watch": [
+    {
+     "see": "Finds another try or another person.",
+     "means": "The child does not give up on telling.",
+     "next": "Act one of them out together."
+    },
+    {
+     "see": "Makes {who} shout.",
+     "means": "Not being heard is hard.",
+     "next": "Ask, \"What would happen then? And after that?\""
+    },
+    {
+     "see": "Says it was no use.",
+     "means": "The child may expect that the right words always work.",
+     "next": "Say, \"It can still be good to have said it. Who else would listen?\""
+    },
+    {
+     "see": "Says nobody listens to them either, or that somebody hurts them.",
+     "means": "The child may need help now, not a better sentence.",
+     "next": "Listen, and do not press for details. Say, \"It is not your fault. I will help.\" Talk to the teacher or principal. For threats or violence, call the police."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "If the story is like something that goes on at home or school, stop the game and listen."
+  },
+  "let-it-out-shop": {
+   "title": "Ways to let it out",
+   "materials": "Paper, a pencil and something to make sounds with",
+   "setup": "Choose a calm moment. You join in. You or the child chooses a feeling to try, a small one and not from today.",
+   "say": "Say, \"Let us try two ways of showing it. First, {one}. Then {two}.\" Nobody guesses or explains unless you want to. Ask, \"Would you use one of these?\" Both, neither or your own way are fine.",
+   "watch": [
+    {
+     "see": "Takes to one way.",
+     "means": "The child has something to use.",
+     "next": "Keep the things where they are easy to reach."
+    },
+    {
+     "see": "Does not want to show anything.",
+     "means": "That is allowed.",
+     "next": "Do yours, and leave it there."
+    },
+    {
+     "see": "Draws or writes something dark.",
+     "means": "Drawing holds such things too.",
+     "next": "Say, \"Thank you for showing me. Do you want to tell me about it?\""
+    },
+    {
+     "see": "Gets wound up.",
+     "means": "Loud ways can stir up a feeling as well as let it out.",
+     "next": "End with something slow."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Give no score and no prize. A private page stays private, unless somebody is in danger."
+  },
+  "now-later-who": {
+   "title": "Now or later, and to whom?",
+   "materials": "Nothing",
+   "setup": "Say: {story}.",
+   "say": "Ask, \"Should {who} say it now or later? To whom? Why?\" Think about these: Is anyone in danger? Who is listening? Is it private? Our idea: {idea}. {other}.",
+   "watch": [
+    {
+     "see": "Gives a reason from the story.",
+     "means": "The child weighs the moment and the person.",
+     "next": "Ask, \"What could go wrong with that plan?\""
+    },
+    {
+     "see": "Says \"at once\" every time.",
+     "means": "That is honest and quick.",
+     "next": "Ask, \"Who would hear it there?\""
+    },
+    {
+     "see": "Says to keep it in for good.",
+     "means": "The child may have learned that feelings bother others.",
+     "next": "Say, \"Later is fine. Never, and all alone, is too heavy.\""
+    },
+    {
+     "see": "Chooses a different person than ours.",
+     "means": "The child may know better who listens.",
+     "next": "Ask what makes that person good for it."
+    },
+    {
+     "see": "Says it is like that for them.",
+     "means": "The child may be bullied or afraid.",
+     "next": "Listen, and do not press for details. Say, \"It is not your fault. I will help.\" Talk to the teacher or principal. For threats or violence, call the police."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "values": {
+    "say good trip now, talk on the phone tomorrow": "wish her a good trip now, and talk on the phone tomorrow",
+    "other answers with a good reason are fine": "Other answers with a good reason are fine",
+    "here waiting is not a good answer: it is about safety, so today, to a grown-up who can act; if that one does not help, another": "Here waiting is not a good answer. It is about safety, so tell a grown-up who can act, today. If that one does not help, tell another"
+   }
+  }
+ },
+ "lines": {
+  "tell.turn": "Which one tells a feeling and the reason for it? Tap one. Then tap the check mark.",
+  "tell.turn.why": "Cross is the feeling. The lost turn is the reason.",
+  "tell.late": "Which one tells a feeling and the reason for it? Tap one. Then tap the check mark.",
+  "tell.late.why": "Sad is the feeling. The missed song is the reason.",
+  "tell.paint": "Which one tells a feeling and the reason for it? Tap one. Then tap the check mark.",
+  "tell.paint.why": "Upset is the feeling. The hours of work are the reason.",
+  "tell.help": "Which one tells a feeling and the reason for it? Tap one. Then tap the check mark.",
+  "tell.help.why": "Glad is the feeling. The heavy box is the reason.",
+  "tell.dark": "Which one tells a feeling and the reason for it? Tap one. Then tap the check mark.",
+  "tell.dark.why": "Scared is the feeling. Not seeing the stairs is the reason.",
+  "tell.team": "Which one tells a feeling and the reason for it? Tap one. Then tap the check mark.",
+  "tell.team.why": "Disappointed is the feeling. Wanting to play is the reason.",
+  "tell.joke": "Which one tells a feeling and the reason for it? Tap one. Then tap the check mark.",
+  "tell.joke.why": "Hurt is the feeling. Liking the hair is the reason.",
+  "tell.trip": "Which one tells a feeling and the reason for it? Tap one. Then tap the check mark.",
+  "tell.trip.why": "Excited is the feeling. The first lake ever is the reason.",
+  "tell.noise": "Which one tells a feeling and the reason for it? Tap one. Then tap the check mark.",
+  "tell.noise.why": "Annoyed is the feeling. Not being able to read is the reason."
+ }
+}

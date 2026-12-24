@@ -25,43 +25,54 @@ status: validated
 # Line in Art
 
 ## Core Idea
-Line is one of the most fundamental elements of visual art — a mark that has length and direction but minimal width. Lines can be straight or curved, thick or thin, continuous or broken, and each variation carries expressive weight. Horizontal lines feel calm and stable, vertical lines feel active and strong, and diagonal lines feel dynamic and tense. Artists use line to define edges, suggest movement, and guide the viewer's eye through a composition.
+A line is a mark that is much longer than it is wide. Lines can be straight or curved, thick or thin, whole or broken. Many people feel that flat lines look calm, upright lines strong and slanting lines busy, though not everybody does. Artists use lines to show edges, to show movement and to lead your eyes around a picture.
 
 ## How It's Best Learned
-Practice drawing the same subject using only different types of lines (contour lines, gesture lines, cross-hatching). Compare how the emotional quality of a drawing changes when line weight or character changes.
+1. Find lines at home that stand up, lie flat, bend and lean. Edges count. Your child runs a finger along each.
+2. Draw a big zigzag or other line. Ask, "What is this line up to?" Your child tells, moves or makes its sound. Any answer is fine.
+3. Draw one thing twice, with only straight lines, then only bendy ones. Ask, "What is different?"
+4. In a picture book, find the thickest and thinnest lines. Ask, "Why there?"
+5. Lay five spoons in a curve with gaps. Ask, "Can you see a line? Where would the next one go?"
+
+If your child points to the whole thing, ask, "Where does the line start?" and trace it together. Mixing kinds is fine; talk about which bits are bendy.
+
+Crayon bits, marker caps and other small pieces are a choking risk for a child under 3 or one who mouths things. Use washable, child-safe materials, not for eating. Look at hot, sharp or electric things without touching. Keep windows closed or guarded, with no climbing. Clear the floor after.
 
 ## Common Misconceptions
-- Lines don't only appear as drawn marks; implied lines (a row of dots, a pointing finger) are equally powerful in guiding the eye.
-- Thicker lines don't always mean more important — context and contrast determine emphasis.
+- Your child says there are no lines here, because nobody drew any. Trace the edge of the table with a finger.
+- Your child says a wheel cannot be made from straight lines. Try many short ones.
+- Your child says a line must be a snake or a road. It can be, so ask what it does next.
+- Your child asks whether a zigzag is angry. Say that some people feel that and others see mountains, then ask what your child sees.
+- Your child thinks a wobbly line is wrong. Say what it looks like, such as water or a shaky leaf.
 
 ## Questions
 
 ```yaml
-- question: "An artist draws a horizon with long, unbroken horizontal lines. What emotional quality does this most likely convey?"
+- question: "What do many people say about long, flat lines?"
   type: multiple-choice
-  options: ["Tension and instability", "Calm and stability", "Energy and movement", "Aggression and chaos"]
+  options: ["They look shaky", "They look calm", "They look busy", "They look cross"]
   answer: 1
-  explanation: "Horizontal lines are associated with calm and stability because they echo the horizon and a resting body. Diagonal lines convey tension and movement; vertical lines suggest strength and activity."
+  explanation: "Many people find long flat lines calm, perhaps because they are like the ground or someone lying down. Others feel something else, and that is fine."
 
-- question: "A row of evenly spaced dots creates an implied line that can guide the viewer's eye just as effectively as a drawn line."
+- question: "A row of dots with gaps can make you see a line, though nobody drew one."
   type: true-false
   answer: true
-  explanation: "Implied lines — formed by dots, glances, pointing fingers, or aligned edges — are a real and powerful compositional tool. The eye connects them automatically, making them as directionally effective as explicit drawn marks."
+  explanation: "Your eyes go from dot to dot and see a path. A row of stones or a pointing finger can do this too. Artists call it an implied line."
 
-- question: "Why might an artist vary line weight (thickness) within a single drawing rather than keeping all lines uniform?"
+- question: "Why might an artist draw some lines thick and some thin?"
   type: short-answer
-  answer: "Varying line weight creates hierarchy, depth, and emphasis — thicker lines can bring edges forward or suggest shadow, while thinner lines recede, giving the composition a sense of dimension and guiding the viewer's attention."
-  explanation: "Uniform line weight flattens a drawing. By making outlines heavier where objects overlap or where the artist wants focus, and lighter for background or subtle details, line weight functions like volume and depth cues without any shading."
+  answer: "Thick ones stand out or look closer, and thin ones look light or far away. It shows what matters."
+  explanation: "Changing the thickness helps to show what matters. A drawing with lines of one thickness can be good too."
 ```
 
 ## Explainer
 
-Line is the most elemental mark an artist can make — a point that has moved. Before you can talk about shape, form, or composition, you need to understand line, because everything in visual art traces back to it. A single line already carries information: its direction (horizontal, vertical, diagonal), its character (smooth, jagged, wavering), and its weight (thick, thin, tapering) all communicate feeling before the viewer consciously processes what is depicted.
+A line is a point that went for a walk. Each line has a direction (up, across, slanting), a character (smooth, jagged, wavy) and a thickness. Change one of these and the line looks different. Lines help to make shapes and pictures, though some art has no drawn lines at all.
 
-The expressive character of line is not arbitrary. Horizontal lines feel calm and restful because they echo the horizon and a body lying at ease. Vertical lines feel active and strong — they work against gravity, like a standing figure. Diagonal lines are the most dynamic because they imply motion and imbalance; the eye wants to follow them to where they lead or resolve. When you look at a drawing that feels tense, you will nearly always find dominant diagonals driving that feeling.
+Many people feel something when they look at a line. Flat lines often seem restful, like the horizon or someone lying down. Upright lines often seem strong, like someone standing. Slanting lines often seem to move or fall. People do not all feel the same, so look at a drawing and say what it does for you. Studies of adults found curved shapes linked with calm and angular ones with excitement.
 
-One of the most important things to understand about line is that it does not have to be physically drawn to exist. An implied line — a row of objects, the gaze direction of a figure, the edge where two contrasting values meet — guides the eye just as reliably as a pencil mark. Great painters and designers exploit implied lines constantly. A figure pointing off-canvas creates a line that drags the viewer's eye out of the picture; a sequence of heads turned in the same direction creates a line of motion through a crowd.
+A line need not be drawn. You can see one in a row of things, in a pointing arm, or where two colors meet. This is called an **implied line**. Your eyes tend to go along it, and artists use this to show you where to look.
 
-Finally, notice that line and mark-making are inseparable from touch. A shaking hand, a confident stroke, a hesitant scratch — these qualities survive in the mark. This is why gesture drawing (fast, whole-body marks) feels alive in ways that careful outlines sometimes do not. As you practice, experiment with making the same subject with slow, controlled lines and then with fast, impulsive ones. The subject will be identical; the feeling will be completely different.
+A line can show how it was made: fast, slow or pressed hard. Try drawing the same thing slowly and then fast, and look at what is different. It may feel different to you, or not. Neither fast nor careful drawing is better.
 
 ## Notes

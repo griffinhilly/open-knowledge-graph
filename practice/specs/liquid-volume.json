@@ -1,0 +1,594 @@
+{
+ "topic": "liquid-volume",
+ "understand": {
+  "what": "liquid volume is how much room the liquid takes up; the shape of the container does not change it",
+  "size": "a liter is about 4 cups; 1,000 milliliters make 1 liter; a milliliter is a few drops",
+  "read": "on a jug, find what one small mark is worth, then count on from the number below",
+  "marks": "equal amounts give equal steps on a straight container; where it is narrow the marks lie farther apart",
+  "not-weight": "the same amount of room can weigh much or little",
+  "sense": "check an answer: could that be true for this container?"
+ },
+ "can": {
+  "unit": {
+   "claim": "recognize",
+   "does": "chooses milliliters or liters for an everyday amount"
+  },
+  "liter": {
+   "claim": "produce",
+   "does": "compares amounts with 1 liter, also when they come in parts"
+  },
+  "jug": {
+   "claim": "produce",
+   "does": "reads a jug whose small marks have no numbers"
+  },
+  "scale": {
+   "claim": "explain",
+   "does": "makes a scale on a bottle and explains the distances between the marks"
+  },
+  "drip": {
+   "claim": "transfer",
+   "does": "measures a small amount and works out a large one"
+  },
+  "room-weight": {
+   "claim": "explain",
+   "does": "tells volume and weight apart by trying"
+  }
+ },
+ "errors": {
+  "mixes-ml-and-l": {
+   "looks": "takes milliliters for liters or the other way round",
+   "suggests": "may not have a picture of the two units yet",
+   "next": "a spoon holds a few milliliters, a big bottle a liter or two: which is this more like?"
+  },
+  "forgets-how-many-make-a-liter": {
+   "looks": "puts an amount on the wrong side of 1 liter",
+   "suggests": "may not remember that 1,000 milliliters make a liter, or may have added wrong",
+   "next": "write 1,000 milliliters = 1 liter on a card, then add the parts"
+  },
+  "counts-each-mark-as-one": {
+   "looks": "counts one milliliter for each small mark",
+   "suggests": "may not have looked what a mark is worth",
+   "next": "find two numbers next to each other: how far apart? how many spaces between them?"
+  },
+  "counts-each-mark-as-ten": {
+   "looks": "counts ten milliliters for each small mark, though it is more",
+   "suggests": "may know jugs whose marks go by tens",
+   "next": "count from one number to the next with your step: do you arrive at it?"
+  },
+  "reads-the-nearest-number": {
+   "looks": "gives a printed number, though the water stands between two",
+   "suggests": "may overlook the small marks",
+   "next": "ask: is the water right at the number, or above it?"
+  },
+  "one-mark-off": {
+   "looks": "one small mark too high or too low",
+   "suggests": "may have lost count, or counted the starting line",
+   "next": "put a finger on the number below and hop up"
+  }
+ },
+ "lines": {
+  "unit": "which unit is missing after the number?",
+  "unit.ml": "in liters this would be far too much for it",
+  "unit.l": "in milliliters this would be one cup at most, far too little for it",
+  "liter": "compare with 1 liter; what is right?",
+  "liter.less": "all together it is under 1,000 milliliters",
+  "liter.one": "all together it is 1,000 milliliters, and that is 1 liter",
+  "liter.more": "all together it is over 1,000 milliliters"
+ },
+ "tasks": [
+  {
+   "id": "milliliters-or-liters",
+   "can": "unit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "unit",
+    "groups": {
+     "ml": "milliliters",
+     "l": "liters"
+    },
+    "items": [
+     {
+      "t": "A juice box: about 200",
+      "g": "ml",
+      "e": {
+       "l": "mixes-ml-and-l"
+      }
+     },
+     {
+      "t": "A soda can: about 355",
+      "g": "ml",
+      "e": {
+       "l": "mixes-ml-and-l"
+      }
+     },
+     {
+      "t": "A teaspoon: about 5",
+      "g": "ml",
+      "e": {
+       "l": "mixes-ml-and-l"
+      }
+     },
+     {
+      "t": "A cup of tea: about 240",
+      "g": "ml",
+      "e": {
+       "l": "mixes-ml-and-l"
+      }
+     },
+     {
+      "t": "A bottle of eye drops: about 15",
+      "g": "ml",
+      "e": {
+       "l": "mixes-ml-and-l"
+      }
+     },
+     {
+      "t": "A small water bottle: about 500",
+      "g": "ml",
+      "e": {
+       "l": "mixes-ml-and-l"
+      }
+     },
+     {
+      "t": "A big bowl of soup: about 600",
+      "g": "ml",
+      "e": {
+       "l": "mixes-ml-and-l"
+      }
+     },
+     {
+      "t": "A tablespoon: about 15",
+      "g": "ml",
+      "e": {
+       "l": "mixes-ml-and-l"
+      }
+     },
+     {
+      "t": "A school milk carton: about 240",
+      "g": "ml",
+      "e": {
+       "l": "mixes-ml-and-l"
+      }
+     },
+     {
+      "t": "A coffee mug: about 350",
+      "g": "ml",
+      "e": {
+       "l": "mixes-ml-and-l"
+      }
+     },
+     {
+      "t": "The large bottle on a water cooler: about 19",
+      "g": "l",
+      "e": {
+       "ml": "mixes-ml-and-l"
+      }
+     },
+     {
+      "t": "A big cooking pot: about 8",
+      "g": "l",
+      "e": {
+       "ml": "mixes-ml-and-l"
+      }
+     },
+     {
+      "t": "A rain barrel: about 200",
+      "g": "l",
+      "e": {
+       "ml": "mixes-ml-and-l"
+      }
+     },
+     {
+      "t": "A full bathtub: about 150",
+      "g": "l",
+      "e": {
+       "ml": "mixes-ml-and-l"
+      }
+     },
+     {
+      "t": "A gallon of milk: almost 4",
+      "g": "l",
+      "e": {
+       "ml": "mixes-ml-and-l"
+      }
+     },
+     {
+      "t": "A cleaning bucket: about 10",
+      "g": "l",
+      "e": {
+       "ml": "mixes-ml-and-l"
+      }
+     },
+     {
+      "t": "A large soda bottle: 2",
+      "g": "l",
+      "e": {
+       "ml": "mixes-ml-and-l"
+      }
+     },
+     {
+      "t": "A home fish tank: about 40",
+      "g": "l",
+      "e": {
+       "ml": "mixes-ml-and-l"
+      }
+     },
+     {
+      "t": "The gas tank of a car: about 50",
+      "g": "l",
+      "e": {
+       "ml": "mixes-ml-and-l"
+      }
+     },
+     {
+      "t": "A tall kitchen trash bin: about 50",
+      "g": "l",
+      "e": {
+       "ml": "mixes-ml-and-l"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "less-or-more-than-a-liter",
+   "can": "liter",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "liter",
+    "groups": {
+     "less": "less than 1 liter",
+     "one": "exactly 1 liter",
+     "more": "more than 1 liter"
+    },
+    "items": [
+     {
+      "t": "900 milliliters",
+      "g": "less",
+      "e": {
+       "one": "forgets-how-many-make-a-liter",
+       "more": "forgets-how-many-make-a-liter"
+      }
+     },
+     {
+      "t": "half a liter",
+      "g": "less",
+      "e": {
+       "one": "forgets-how-many-make-a-liter",
+       "more": "forgets-how-many-make-a-liter"
+      }
+     },
+     {
+      "t": "3 cups of 250 milliliters",
+      "g": "less",
+      "e": {
+       "one": "forgets-how-many-make-a-liter",
+       "more": "forgets-how-many-make-a-liter"
+      }
+     },
+     {
+      "t": "500 milliliters and 400 milliliters",
+      "g": "less",
+      "e": {
+       "one": "forgets-how-many-make-a-liter",
+       "more": "forgets-how-many-make-a-liter"
+      }
+     },
+     {
+      "t": "100 milliliters",
+      "g": "less",
+      "e": {
+       "one": "forgets-how-many-make-a-liter",
+       "more": "forgets-how-many-make-a-liter"
+      }
+     },
+     {
+      "t": "1,000 milliliters",
+      "g": "one",
+      "e": {
+       "less": "forgets-how-many-make-a-liter",
+       "more": "forgets-how-many-make-a-liter"
+      }
+     },
+     {
+      "t": "4 cups of 250 milliliters",
+      "g": "one",
+      "e": {
+       "less": "forgets-how-many-make-a-liter",
+       "more": "forgets-how-many-make-a-liter"
+      }
+     },
+     {
+      "t": "600 milliliters and 400 milliliters",
+      "g": "one",
+      "e": {
+       "less": "forgets-how-many-make-a-liter",
+       "more": "forgets-how-many-make-a-liter"
+      }
+     },
+     {
+      "t": "2 bottles of 500 milliliters",
+      "g": "one",
+      "e": {
+       "less": "forgets-how-many-make-a-liter",
+       "more": "forgets-how-many-make-a-liter"
+      }
+     },
+     {
+      "t": "5 cups of 200 milliliters",
+      "g": "one",
+      "e": {
+       "less": "forgets-how-many-make-a-liter",
+       "more": "forgets-how-many-make-a-liter"
+      }
+     },
+     {
+      "t": "250 milliliters and 250 milliliters",
+      "g": "less",
+      "e": {
+       "one": "forgets-how-many-make-a-liter",
+       "more": "forgets-how-many-make-a-liter"
+      }
+     },
+     {
+      "t": "9 cups of 100 milliliters",
+      "g": "less",
+      "e": {
+       "one": "forgets-how-many-make-a-liter",
+       "more": "forgets-how-many-make-a-liter"
+      }
+     },
+     {
+      "t": "10 cups of 100 milliliters",
+      "g": "one",
+      "e": {
+       "less": "forgets-how-many-make-a-liter",
+       "more": "forgets-how-many-make-a-liter"
+      }
+     },
+     {
+      "t": "two half liters",
+      "g": "one",
+      "e": {
+       "less": "forgets-how-many-make-a-liter",
+       "more": "forgets-how-many-make-a-liter"
+      }
+     },
+     {
+      "t": "1 liter and 10 milliliters",
+      "g": "more",
+      "e": {
+       "less": "forgets-how-many-make-a-liter",
+       "one": "forgets-how-many-make-a-liter"
+      }
+     },
+     {
+      "t": "5 cups of 250 milliliters",
+      "g": "more",
+      "e": {
+       "less": "forgets-how-many-make-a-liter",
+       "one": "forgets-how-many-make-a-liter"
+      }
+     },
+     {
+      "t": "1,100 milliliters",
+      "g": "more",
+      "e": {
+       "less": "forgets-how-many-make-a-liter",
+       "one": "forgets-how-many-make-a-liter"
+      }
+     },
+     {
+      "t": "3 bottles of 500 milliliters",
+      "g": "more",
+      "e": {
+       "less": "forgets-how-many-make-a-liter",
+       "one": "forgets-how-many-make-a-liter"
+      }
+     },
+     {
+      "t": "800 milliliters and 300 milliliters",
+      "g": "more",
+      "e": {
+       "less": "forgets-how-many-make-a-liter",
+       "one": "forgets-how-many-make-a-liter"
+      }
+     },
+     {
+      "t": "a liter and a half",
+      "g": "more",
+      "e": {
+       "less": "forgets-how-many-make-a-liter",
+       "one": "forgets-how-many-make-a-liter"
+      }
+     },
+     {
+      "t": "6 cups of 200 milliliters",
+      "g": "more",
+      "e": {
+       "less": "forgets-how-many-make-a-liter",
+       "one": "forgets-how-many-make-a-liter"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "read-the-jug",
+   "can": "jug",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "jug",
+   "params": {
+    "max": 1000,
+    "label": 200,
+    "step": 50,
+    "unit": "milliliters"
+   },
+   "items": 8
+  },
+  {
+   "id": "make-your-own-scale",
+   "can": "scale",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "a clear plastic bottle with straight sides, a liter or larger, wide enough at the top or with a funnel",
+      "r": "the marks are about the same distance apart on the straight part"
+     },
+     {
+      "b": "a clear plastic bottle or jug that is wide at the bottom and narrow at the top, a liter or larger",
+      "r": "the marks get farther apart where it is narrow"
+     }
+    ]
+   },
+   "materials": "{b} | a measuring cup marked 250 milliliters, or a 1-cup measure, which holds about 240 | tape on the outside, a pen | water | a tray",
+   "setup": "empty bottle on the tray | child pours in one cup and draws a line on the tape at the water level",
+   "ask": "ask before each cup: where will the next line be? put a finger there | then pour and draw it, four cups in all, if they fit | ask: are the lines the same distance apart? why? | then: where is half a liter? how would you use it to share a liter of water fairly? | usual result: {r}; two cups are about half a liter, four are about one liter",
+   "watch": [
+    {
+     "see": "puts the finger well and says why",
+     "means": "may see how width and height work together",
+     "next": "ask: how would the lines look in a bowl?"
+    },
+    {
+     "see": "expects equal steps where the bottle gets narrow",
+     "means": "normal",
+     "next": "look at the bottle from the side: is there as much room here as down there?"
+    },
+    {
+     "see": "reads the level from above",
+     "means": "the line then looks too high",
+     "next": "bring the eyes down until the water looks like one line"
+    },
+    {
+     "see": "the first line is off",
+     "means": "many bottles have a bumpy bottom",
+     "next": "ask: what does the bottom do? the next lines will tell"
+    }
+   ],
+   "safety": "stay beside child | plastic, not glass | lukewarm or cool water, never hot | wipe wet floors | empty everything at once after | use a clean bottle that never held a cleaning product"
+  },
+  {
+   "id": "a-small-drip-all-day",
+   "can": "drip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "about one drop each second"
+     },
+     {
+      "d": "about one drop every two seconds"
+     }
+    ]
+   },
+   "materials": "a tap over a sink | a plastic cup | a measuring cup or spoons with milliliters | a clock | paper",
+   "setup": "you set the cold tap so that it drips: {d} | cup under it for ten minutes",
+   "ask": "ask first: how much will be in the cup? a spoonful, half a cup, a full cup? | measure it in milliliters | ask: if nobody turned it off, how much in one hour? in a day? | answer: an hour has six times ten minutes, so 6 times your number; a day is 24 times that | then: how many liters is that? is that much?",
+   "watch": [
+    {
+     "see": "goes from ten minutes to an hour with 6 times",
+     "means": "may use a small measure for a large one",
+     "next": "ask: how sure are we? what if the drip gets faster?"
+    },
+    {
+     "see": "multiplies by 60",
+     "means": "counts minutes, not stretches of ten minutes",
+     "next": "ask: how many times does ten minutes fit into an hour?"
+    },
+    {
+     "see": "stops at milliliters",
+     "means": "a large number of them is hard to picture",
+     "next": "ask: how many liter bottles would that fill?"
+    },
+    {
+     "see": "too little to measure",
+     "means": "a slow drip",
+     "next": "wait another ten minutes, and count that in"
+    }
+   ],
+   "safety": "stay beside child | plastic, not glass | lukewarm or cool water, never hot | wipe wet floors | empty everything at once after | cold tap only | water the plants with it instead of pouring it away | turn the tap off at the end"
+  },
+  {
+   "id": "same-room-not-same-weight",
+   "can": "room-weight",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "water",
+      "b": "puffed or flaked cereal"
+     },
+     {
+      "a": "dry rice",
+      "b": "cotton balls or crumpled tissue"
+     },
+     {
+      "a": "sugar",
+      "b": "popped popcorn"
+     }
+    ]
+   },
+   "materials": "two plastic cups or tubs of the same kind | {a} | {b}",
+   "setup": "you fill one with {a} and one with {b}, both level with the top",
+   "ask": "ask: which one is fuller? which one is heavier? guess, then lift | ask: a friend says: the heavy one holds more; what do you tell this friend? | answer: both take up the same room; the one with {a} is heavier; liters tell the room, grams and pounds tell the weight",
+   "watch": [
+    {
+     "see": "says same room, different weight",
+     "means": "keeps the two apart",
+     "next": "ask: could a small cup of something weigh more than a big cup of something else?"
+    },
+    {
+     "see": "says the heavy one is fuller",
+     "means": "may use one word for both",
+     "next": "put the two tops side by side: which is higher?"
+    },
+    {
+     "see": "says neither, because there is air between the pieces",
+     "means": "a very good thought",
+     "next": "agree: the tub is full to the top; part of what fills it is air"
+    }
+   ],
+   "safety": "cereal, rice, popcorn, cotton: choking risk for a child under 3 or one who mouths things; popcorn is not for children under 4 | check food allergies | nothing in the cups but what the card names, no cleaning products | wipe wet floors"
+  }
+ ],
+ "left_out": {
+  "stories with liters": "no game makes fresh ones yet",
+  "cups, pints, quarts": "measuring-capacity-liquid-containers-3rd",
+  "same water in a new shape": "capacity-and-volume-intro"
+ },
+ "sources": [
+  "https://www.nist.gov/pml/owm/metric-si/everyday-estimation",
+  "https://www.nist.gov/pml/owm/si-units-volume",
+  "https://ncetm.org.uk/classroom-resources/cp-year-2-unit-14-sense-of-measure-capacity-volume-mass/"
+ ]
+}

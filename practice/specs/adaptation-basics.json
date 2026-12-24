@@ -1,0 +1,465 @@
+{
+ "topic": "adaptation-basics",
+ "understand": {
+  "what": "an adaptation is a feature or an inborn behavior that helped its owners to survive and have young, and so became usual",
+  "how": "in every group some differ by chance; those that fit better leave more young; the young inherit it; over many generations it becomes usual",
+  "not": "no animal or plant changes its body because it wants or needs to",
+  "place": "what helps in one place can harm in another",
+  "behavior": "inborn behavior counts too; learned tricks do not",
+  "careful": "not every feature is an adaptation: some just come along"
+ },
+ "can": {
+  "help": {
+   "claim": "recognize",
+   "does": "links a body part with what it is good for"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains how it came about, without wishes"
+  },
+  "rounds": {
+   "claim": "explain",
+   "does": "sees a group change though no single one does"
+  },
+  "beak": {
+   "claim": "transfer",
+   "does": "finds that the best tool depends on the food"
+  },
+  "say": {
+   "claim": "produce",
+   "does": "says it without want and need"
+  }
+ },
+ "errors": {
+  "believes-the-cartoon": {
+   "looks": "thinks a chameleon can match any background",
+   "suggests": "films show it so",
+   "next": "say: its usual color hides it well; the big changes are mostly signals"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name that does not fit the clue",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "read the clue again | look the word up in the lesson together"
+  },
+  "mixes-learning-and-adaptation": {
+   "looks": "mixes up what is learned and what is inborn",
+   "suggests": "the everyday word adapt means getting used to something",
+   "next": "ask: will its young be born knowing it?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two names that belong together",
+   "next": "say both names and what is different about them | then play again"
+  },
+  "thinks-animals-change-on-purpose": {
+   "looks": "says it changed because it wanted, needed or used it",
+   "suggests": "the most common idea about adaptation, in people of all ages",
+   "next": "ask: did one animal change, or were there more of one sort later?"
+  },
+  "thinks-everything-is-an-adaptation": {
+   "looks": "finds a use for everything",
+   "suggests": "may think that each feature must have a purpose",
+   "next": "ask: what is the sound of your heartbeat good for?"
+  },
+  "thinks-helpful-means-helpful-everywhere": {
+   "looks": "says it helps everywhere",
+   "suggests": "may not think of the place",
+   "next": "ask: would you want a fur coat in summer?"
+  },
+  "thinks-only-body-parts-count": {
+   "looks": "leaves out inborn behavior",
+   "suggests": "may think of body parts only",
+   "next": "ask: who taught the turtles?"
+  },
+  "thinks-only-wishing-changes": {
+   "looks": "says nothing changes, since the animal does not know",
+   "suggests": "may think that change needs a plan",
+   "next": "ask: who got eaten more often?"
+  }
+ },
+ "lines": {
+  "what-helps": "which body part is good for this?",
+  "what-helps.flip": "what is this good for?",
+  "what-helps.why": "living things (animals or plants) with this part left more young, so it was passed on over many generations",
+  "adapt-why.sooty-trees": "what will you find after many generations?",
+  "adapt-why.sooty-trees.why": "the pale ones were eaten more often, so the dark ones left more young; no moth changed itself",
+  "adapt-why.long-necks": "how did long necks become usual?",
+  "adapt-why.long-necks.why": "a longer neck reached more food or won more fights; the young got it from their parents, over very many generations",
+  "adapt-why.cold-week": "what will happen to its skin?",
+  "adapt-why.cold-week.why": "needing something does not make it appear",
+  "adapt-why.red-blood": "what is the red color good for?",
+  "adapt-why.red-blood.why": "the iron is useful; the color comes along and does not need a use of its own",
+  "adapt-why.thick-fur-hot": "what about its thick fat now?",
+  "adapt-why.thick-fur-hot.why": "a part helps in one place and can harm in another",
+  "adapt-why.turtle-run": "is that an adaptation?",
+  "adapt-why.turtle-run.why": "it is inborn, and those that did it reached the water; bright lamps on a beach can lead them the wrong way",
+  "adapt-why.trained-dog": "is that an adaptation?",
+  "adapt-why.trained-dog.why": "an adaptation is passed on to the young; a trick is not",
+  "adapt-why.chameleon": "what are its color changes mostly for?",
+  "adapt-why.chameleon.why": "its usual color already hides it well; the big changes are mostly signals to others, and dark skin takes up more warmth",
+  "adapt-why.cave-fish": "how did that come about?",
+  "adapt-why.cave-fish.why": "in the light a fish that sees badly leaves fewer young; in a dark cave it is no loss, and eyes cost food to grow"
+ },
+ "tasks": [
+  {
+   "id": "what-is-it-good-for",
+   "can": "help",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "params": {
+    "ask": "what-helps",
+    "pairs": [
+     {
+      "q": "pushing water back while swimming",
+      "a": "webbed feet",
+      "near": [
+       "strong digging claws"
+      ]
+     },
+     {
+      "q": "losing hardly any water in the desert",
+      "a": "spines in place of leaves",
+      "near": [
+       "a layer of fat"
+      ]
+     },
+     {
+      "q": "picking ants out of deep, narrow holes",
+      "a": "a long sticky tongue",
+      "near": [
+       "a hooked beak"
+      ]
+     },
+     {
+      "q": "staying warm in icy water",
+      "a": "a layer of fat",
+      "near": [
+       "very large ears"
+      ]
+     },
+     {
+      "q": "tearing meat into pieces",
+      "a": "a hooked beak",
+      "near": [
+       "wide flat teeth"
+      ]
+     },
+     {
+      "q": "grinding tough grass",
+      "a": "wide flat teeth",
+      "near": [
+       "a hooked beak"
+      ]
+     },
+     {
+      "q": "getting rid of heat",
+      "a": "very large ears",
+      "near": [
+       "a layer of fat"
+      ]
+     },
+     {
+      "q": "shoveling through soil",
+      "a": "strong digging claws",
+      "near": [
+       "webbed feet"
+      ]
+     },
+     {
+      "q": "seeing hunters from almost all sides",
+      "a": "eyes at the sides of the head",
+      "near": [
+       "very large ears"
+      ]
+     },
+     {
+      "q": "staying whole when somebody bites",
+      "a": "a hard shell",
+      "near": [
+       "spines in place of leaves"
+      ]
+     }
+    ],
+    "flip": true
+   },
+   "items": 10
+  },
+  {
+   "id": "how-it-came-about",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "adapt-why",
+    "items": [
+     {
+      "id": "sooty-trees",
+      "a": "More dark moths than before",
+      "no": {
+       "Pale moths that made themselves dark": "thinks-animals-change-on-purpose",
+       "As many pale ones": "thinks-only-wishing-changes"
+      },
+      "show": "Tree trunks turn dark with soot. Birds eat the moths that they can see. Some moths are pale, some dark."
+     },
+     {
+      "id": "long-necks",
+      "a": "Those giraffes left more young.",
+      "no": {
+       "They stretched, and their necks grew.": "thinks-animals-change-on-purpose",
+       "The trees pulled them longer.": "thinks-animals-change-on-purpose"
+      },
+      "show": "Long ago, some giraffes had slightly longer necks than others, by chance."
+     },
+     {
+      "id": "cold-week",
+      "a": "It stays scaly, without fur.",
+      "no": {
+       "Fur grows on it.": "thinks-animals-change-on-purpose",
+       "Fur grows on its young, since they need it.": "thinks-animals-change-on-purpose"
+      },
+      "show": "A lizard from a hot place is taken to a cold one."
+     },
+     {
+      "id": "red-blood",
+      "a": "Nothing much, it just comes along.",
+      "no": {
+       "It warns off hunters.": "thinks-everything-is-an-adaptation",
+       "It shows how strong an animal is.": "thinks-everything-is-an-adaptation"
+      },
+      "show": "Blood is red because of the iron in it that carries oxygen."
+     },
+     {
+      "id": "thick-fur-hot",
+      "a": "It makes life harder there.",
+      "no": {
+       "It helps there too.": "thinks-helpful-means-helpful-everywhere",
+       "It melts, so that the bear fits in.": "thinks-animals-change-on-purpose"
+      },
+      "show": "A polar bear walks on a hot beach."
+     },
+     {
+      "id": "turtle-run",
+      "a": "Yes, behavior can be one too.",
+      "no": {
+       "No, only parts of the body can be.": "thinks-only-body-parts-count",
+       "No, they have learned it.": "mixes-learning-and-adaptation"
+      },
+      "show": "Sea turtles hatch at night. At once they crawl toward the bright sea. Nobody shows them how."
+     },
+     {
+      "id": "trained-dog",
+      "a": "No, it learned that by itself.",
+      "no": {
+       "Yes, it is useful.": "mixes-learning-and-adaptation",
+       "Yes, and its puppies will do it too.": "mixes-learning-and-adaptation"
+      },
+      "show": "A dog has learned to open a door."
+     },
+     {
+      "id": "chameleon",
+      "a": "Signals and warmth",
+      "no": {
+       "To match any wall behind it": "believes-the-cartoon",
+       "To hide the bright skin of its rival": "believes-the-cartoon"
+      },
+      "show": "A chameleon turns bright when it meets a rival, and darker when it is cold."
+     },
+     {
+      "id": "cave-fish",
+      "a": "In the dark, blind ones did just as well.",
+      "no": {
+       "They did not use their eyes, so these fell off.": "thinks-animals-change-on-purpose",
+       "They closed their eyes, and it stayed that way.": "thinks-animals-change-on-purpose"
+      },
+      "show": "Cave fish live in the dark. Many have no working eyes."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "four-rounds",
+   "can": "rounds",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "cloth": "a cloth or sheet of paper with a busy pattern",
+      "c1": "scraps cut from printed newspaper",
+      "c2": "scraps of plain white paper",
+      "res": "newspaper scraps are often harder to spot on a busy pattern, so their number tends to grow"
+     },
+     {
+      "cloth": "a brown towel or cardboard",
+      "c1": "scraps of brown paper or cardboard",
+      "c2": "scraps of white paper",
+      "res": "brown scraps are harder to spot, so their number tends to grow"
+     },
+     {
+      "cloth": "a green cloth or a lawn",
+      "c1": "scraps of green paper",
+      "c2": "scraps of red or orange paper",
+      "res": "green scraps are harder to spot for most people, so their number tends to grow"
+     }
+    ]
+   },
+   "materials": "{cloth} | thirty {c1} | thirty {c2}, all as big as a thumbnail | a clock with seconds",
+   "setup": "scatter ten of each while the hunter looks away | keep the rest as young ones",
+   "ask": "say: you are the bird. pick up ten as fast as you can, one at a time, always the first you see | then count what is left of each | now every one that is left gets one young of its own color: put those in, mix, scatter again | do this four times and write down the numbers | ask: what happened to the group? did any single scrap change? | usual result: {res} | answer: nobody changed; the group changed, because some were eaten more often | then ask: what if we put them on another cloth now?",
+   "watch": [
+    {
+     "see": "says the group changed, not the single scrap",
+     "means": "may have the main idea of this page",
+     "next": "ask: who decided that this color should win? | nobody"
+    },
+    {
+     "see": "says the scraps learned to hide",
+     "means": "as if they could do something",
+     "next": "pick one up: is it another color than before?"
+    },
+    {
+     "see": "the numbers stay even",
+     "means": "the hunter was too careful, or the colors are too easy to see",
+     "next": "step back, take less time"
+    },
+    {
+     "see": "your child cannot tell some of the colors apart",
+     "means": "some people see red and green alike",
+     "next": "use light and dark scraps"
+    }
+   ],
+   "safety": "paper scraps: choking risk for a child under 3 or one who mouths things; pick them all up after | on a lawn: only plants you know are safe; no climbing plants on trunks (poison ivy, bare ones too); no berries, no mushrooms, nothing in the mouth"
+  },
+  {
+   "id": "which-tool-gets-the-food",
+   "can": "beak",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f1": "rice grains scattered on a towel",
+      "f2": "small wool balls",
+      "best": "tweezers for rice; the clothespin for wool balls"
+     },
+     {
+      "f1": "dry noodles lying apart on a towel",
+      "f2": "water from a bowl, moved to a cup",
+      "best": "clothespin or tweezers for noodles; the spoon for water"
+     },
+     {
+      "f1": "scraps of paper in a tall narrow cup",
+      "f2": "large buttons",
+      "best": "tweezers for the narrow cup; spoon or clothespin for buttons"
+     }
+    ]
+   },
+   "materials": "tweezers with blunt tips, a spoon, a clothespin: three beaks | a cup as a stomach | {f1} | {f2}",
+   "setup": "put out only the first food: {f1}",
+   "ask": "ask first: which beak will get most in twenty seconds? | try all three, count | now a new year: that food is gone, there is only {f2} | try again | usual result: {best} | ask: which bird does well in the first year? in the second? | ask: could a hungry bird with the wrong beak just grow another? what would happen instead? | answer: it eats something else, leaves, or has fewer young; over many generations another beak may become usual",
+   "watch": [
+    {
+     "see": "says that the best beak depends on the food",
+     "means": "may see that helpful always means helpful for something",
+     "next": "ask: which real birds have beaks like these? | thin and pointed: a wren; wide and flat: a duck or a spoonbill; short and strong: a sparrow"
+    },
+    {
+     "see": "says one tool is the best of all",
+     "means": "was quick with it",
+     "next": "try the other food with it"
+    },
+    {
+     "see": "says the bird would change its beak",
+     "means": "very common",
+     "next": "ask: how would it do that? what would have to happen to its young?"
+    },
+    {
+     "see": "holds the clothespin at the wrong end",
+     "means": "needs practice",
+     "next": "practice for a minute before you count"
+    }
+   ],
+   "safety": "small things and dry grains: choking risk for a child under 3 or one who mouths things | tools not near eyes or faces | wipe up water; empty the bowl at once after | food from the test goes in the bin"
+  },
+  {
+   "id": "say-it-right",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "cactuses grew spines because they wanted to be safe",
+      "r": "cactuses with spines lost less water and were eaten less, so they left more young"
+     },
+     {
+      "s": "polar bears turned white so that seals would not see them",
+      "r": "bears with paler fur caught more seals and left more young, until pale fur was usual"
+     },
+     {
+      "s": "ducks needed to swim, so they got webbed feet",
+      "r": "among the ducks' ancestors, those with more skin between the toes swam better and left more young"
+     }
+    ]
+   },
+   "materials": "nothing",
+   "setup": "read the sentence aloud",
+   "ask": "say: this sentence stands in a book: {s} | ask: what is wrong with it? who wanted or decided something here? | then: say it again without want, need, so that or decide | one good way: {r} | ask: how long does that take? | very many generations",
+   "watch": [
+    {
+     "see": "uses some had it, they left more young",
+     "means": "may have the whole chain",
+     "next": "ask: and what if the place changed again?"
+    },
+    {
+     "see": "changes want into try",
+     "means": "the same idea in other words",
+     "next": "ask: did the parent do anything? or did it just have it?"
+    },
+    {
+     "see": "says that nature planned it",
+     "means": "a common way of speaking",
+     "next": "ask: who left more young? is a plan needed for that?"
+    },
+    {
+     "see": "finds it long and clumsy",
+     "means": "true: the short way sounds better",
+     "next": "say: many books use the short way; it helps to know the long one"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "white and brown hares on snow": "covered by how-seasons-affect-animals",
+  "inventing an animal for a place": "easily turns into wishing",
+  "people": "no examples with people"
+ },
+ "sources": [
+  "https://evolution.berkeley.edu/misconceptions-about-natural-selection-and-adaptation/the-straight-story",
+  "https://beyondpenguins.ehe.osu.edu/?p=2417",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC2214816 (summary only)",
+  "https://animaldiversity.org/accounts/Troglodytes_aedon/",
+  "https://animaldiversity.org/accounts/Anas_clypeata/",
+  "https://animaldiversity.org/accounts/Passer_domesticus/"
+ ]
+}

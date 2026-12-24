@@ -1,0 +1,406 @@
+{
+ "topic": "ten-frames-for-addition",
+ "understand": {
+  "see": "a full row is five and a full frame is ten, so the number can be seen without counting each one",
+  "order": "where the counters lie does not change how many there are, only how easy it is to see",
+  "move": "counters that move into the first frame are not new ones; the total stays",
+  "ten": "a full ten and some more is easy to name: ten and three, thirteen"
+ },
+ "can": {
+  "glance": {
+   "claim": "recognize",
+   "does": "tells a number in a frame after a short look"
+  },
+  "tidy": {
+   "claim": "produce",
+   "does": "lays counters so that the number is easy to see"
+  },
+  "move": {
+   "claim": "transfer",
+   "does": "fills the first frame and names ten and the rest"
+  },
+  "once": {
+   "claim": "explain",
+   "does": "tells why moved counters are not added again"
+  },
+  "frame": {
+   "claim": "recognize",
+   "does": "tells how many are in a frame"
+  },
+  "written": {
+   "claim": "recognize",
+   "does": "adds across ten"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "picks one more or one less than the answer",
+   "suggests": "may have miscounted a row, or lost one across ten",
+   "next": "lay it out in a frame: a full row is five; count on from there"
+  },
+  "counts-the-empty-ones": {
+   "looks": "picks how many boxes are empty",
+   "suggests": "may have heard: how many are missing",
+   "next": "put a finger on a dot: how many of these?"
+  },
+  "other-way-round": {
+   "looks": "picks how far apart the two numbers are",
+   "suggests": "may have taken away",
+   "next": "lay out both groups: all of these together"
+  },
+  "repeats-a-number": {
+   "looks": "picks one of the two numbers in the sum",
+   "suggests": "may stop after one group",
+   "next": "fill one frame, then ask: and who is still outside?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "quick-look",
+   "can": "glance",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 6,
+      "k": 1,
+      "f": 4
+     },
+     {
+      "n": 7,
+      "k": 2,
+      "f": 3
+     },
+     {
+      "n": 8,
+      "k": 3,
+      "f": 2
+     },
+     {
+      "n": 9,
+      "k": 4,
+      "f": 1
+     }
+    ]
+   },
+   "materials": "one sheet of paper for each frame: draw two rows of five big boxes | {n} counters too big to swallow, such as paper circles drawn round a cardboard toilet-paper tube | boxes about 2 inches wide, so that five fit on the long side of the sheet | a cloth",
+   "setup": "before child looks: fill the top row, then go on in the bottom row, {n} in all | cloth over it",
+   "ask": "say: look fast | lift the cloth for about two seconds, cover again | ask: how many did you see? how did you see it? | then lift and check | answer: {n}: a full row of five and {k} more; empty boxes: {f}",
+   "watch": [
+    {
+     "see": "says {n}, by five and some more",
+     "means": "may use the full row",
+     "next": "ask: how many boxes were empty?"
+    },
+    {
+     "see": "says {n}, by the empty boxes",
+     "means": "may use the full frame of ten",
+     "next": "ask: how many are in the bottom row?"
+    },
+    {
+     "see": "says {k} or {f}",
+     "means": "may tell the bottom row, or the empty boxes",
+     "next": "ask: and the whole frame? look once more"
+    },
+    {
+     "see": "starts to count and runs out of time",
+     "means": "counting is a right way that needs longer",
+     "next": "leave it open, count, then say together: a row is five"
+    },
+    {
+     "see": "is one off",
+     "means": "a short look is hard",
+     "next": "look again, a little longer"
+    }
+   ],
+   "safety": "small objects are a choking risk under 3 or if child mouths things | use things too big to swallow | cloth: nothing over a face | adult cuts the circles, scissors put away after | paper circles: not in the mouth"
+  },
+  {
+   "id": "tidy-the-frame",
+   "can": "tidy",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 6,
+      "start": "three in the top row, three in the bottom row"
+     },
+     {
+      "n": 7,
+      "start": "three in the top row, four in the bottom row"
+     },
+     {
+      "n": 8,
+      "start": "four in the top row, four in the bottom row"
+     },
+     {
+      "n": 6,
+      "start": "two in the top row, four in the bottom row"
+     }
+    ]
+   },
+   "materials": "one sheet of paper for each frame: draw two rows of five big boxes | {n} counters too big to swallow, such as paper circles drawn round a cardboard toilet-paper tube | boxes about 2 inches wide, so that five fit on the long side of the sheet",
+   "setup": "lay the counters in the frame with gaps between them: {start}",
+   "ask": "ask: can you see at once how many there are? | then: move them so that we could tell without counting. You choose how | ask: how many now? did the number change? | answer: still {n}; one good way: top row full, the others below from the left",
+   "watch": [
+    {
+     "see": "fills one row first",
+     "means": "may use five as something to see at once",
+     "next": "ask: what would nine look like? tell me before you lay it"
+    },
+    {
+     "see": "makes another neat pattern, such as pairs, or sees the number before moving any, such as three and three",
+     "means": "right; a good way too",
+     "next": "test it: you look for two seconds and say the number"
+    },
+    {
+     "see": "counts all again afterwards",
+     "means": "still finding out that the number stays",
+     "next": "ask first: did any come or go?"
+    },
+    {
+     "see": "thinks there are more or fewer now",
+     "means": "may go by how much space they take",
+     "next": "move them back to where they lay, then tidy again; say: the same ones, none came and none left"
+    },
+    {
+     "see": "makes a picture out of them",
+     "means": "the counters invite it",
+     "next": "admire it, then: can the frame tell us how many are in your picture?"
+    }
+   ],
+   "safety": "small objects are a choking risk under 3 or if child mouths things | use things too big to swallow | adult cuts the circles, scissors put away after | paper circles: not in the mouth"
+  },
+  {
+   "id": "how-many-move-over",
+   "can": "move",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 8,
+      "b": 5,
+      "m": 2,
+      "l": 3,
+      "t": 13
+     },
+     {
+      "a": 9,
+      "b": 4,
+      "m": 1,
+      "l": 3,
+      "t": 13
+     },
+     {
+      "a": 7,
+      "b": 5,
+      "m": 3,
+      "l": 2,
+      "t": 12
+     },
+     {
+      "a": 8,
+      "b": 6,
+      "m": 2,
+      "l": 4,
+      "t": 14
+     },
+     {
+      "a": 9,
+      "b": 6,
+      "m": 1,
+      "l": 5,
+      "t": 15
+     },
+     {
+      "a": 7,
+      "b": 4,
+      "m": 3,
+      "l": 1,
+      "t": 11
+     },
+     {
+      "a": 8,
+      "b": 3,
+      "m": 2,
+      "l": 1,
+      "t": 11
+     },
+     {
+      "a": 9,
+      "b": 5,
+      "m": 1,
+      "l": 4,
+      "t": 14
+     }
+    ]
+   },
+   "materials": "two sheets of paper: on each, draw two rows of five big boxes | {a} dark and {b} light counters too big to swallow, such as paper circles drawn round a cardboard toilet-paper tube | boxes about 2 inches wide, so that five fit on the long side of the sheet",
+   "setup": "dark ones in the first frame, light ones in the second frame",
+   "ask": "say: {a} and {b} more | ask for a bet: how many light ones have to move over to fill the first frame? | child moves them | ask: what is in each frame now? how many altogether? | answer: {m} move over, {l} stay; ten and {l}, {t}",
+   "watch": [
+    {
+     "see": "looks at the empty boxes, tells {m} before moving",
+     "means": "may see what is missing to ten",
+     "next": "ask: could you do it with the frames shut away?"
+    },
+    {
+     "see": "moves them one at a time until it is full",
+     "means": "a good way to find out",
+     "next": "ask at the end: how many moved? how many stayed?"
+    },
+    {
+     "see": "moves all {b}, looks for room",
+     "means": "may want to put them together",
+     "next": "say: only ten fit here; the others wait in the second frame"
+    },
+    {
+     "see": "counts all of them from one, says {t}",
+     "means": "right, and a sure way",
+     "next": "ask: could the full frame save you some counting?"
+    },
+    {
+     "see": "says {b} for the ones that stay",
+     "means": "may still think of the number at the start",
+     "next": "count the light ones that are still in the second frame"
+    }
+   ],
+   "safety": "small objects are a choking risk under 3 or if child mouths things | use things too big to swallow | adult cuts the circles, scissors put away after | paper circles: not in the mouth"
+  },
+  {
+   "id": "toy-counts-some-twice",
+   "can": "once",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 8,
+      "b": 5,
+      "m": 2,
+      "l": 3,
+      "t": 13,
+      "says": 15
+     },
+     {
+      "a": 7,
+      "b": 5,
+      "m": 3,
+      "l": 2,
+      "t": 12,
+      "says": 15
+     },
+     {
+      "a": 8,
+      "b": 6,
+      "m": 2,
+      "l": 4,
+      "t": 14,
+      "says": 16
+     },
+     {
+      "a": 7,
+      "b": 4,
+      "m": 3,
+      "l": 1,
+      "t": 11,
+      "says": 14
+     },
+     {
+      "a": 8,
+      "b": 3,
+      "m": 2,
+      "l": 1,
+      "t": 11,
+      "says": 13
+     }
+    ]
+   },
+   "materials": "a soft toy | two sheets of paper: on each, draw two rows of five big boxes | {a} dark and {b} light counters too big to swallow, such as paper circles drawn round a cardboard toilet-paper tube | boxes about 2 inches wide, so that five fit on the long side of the sheet",
+   "setup": "dark ones in the first frame, light ones in the second | Toy moves {m} light ones over, so that the first frame is full; {l} stay in the second",
+   "ask": "Toy says: here is ten. And {b} came to it. So it is {says}! | ask: what do you tell Toy? how can you show it? | answer: {t}; {m} of the {b} are in the ten already, so only {l} more",
+   "watch": [
+    {
+     "see": "shows the light ones inside the full frame",
+     "means": "may see that they are counted already",
+     "next": "ask: how many would it be if one more came?"
+    },
+    {
+     "see": "counts everything, says {t}",
+     "means": "a sure way to test Toy",
+     "next": "ask: which ones did Toy count two times?"
+    },
+    {
+     "see": "agrees with Toy",
+     "means": "ten and {b} sounds right",
+     "next": "put them back as at the start: {a} and {b}; count; move them again: did any come?"
+    },
+    {
+     "see": "says that Toy should not have moved any",
+     "means": "leaving them works too",
+     "next": "count that way, then the other: is it the same number?"
+    }
+   ],
+   "safety": "small objects are a choking risk under 3 or if child mouths things | use things too big to swallow | adult cuts the circles, scissors put away after | paper circles: not in the mouth"
+  },
+  {
+   "id": "how-many-in-the-frame",
+   "can": "frame",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "tenFrame",
+   "params": {
+    "asks": [
+     "full"
+    ],
+    "min": 6,
+    "max": 9
+   },
+   "items": 8
+  },
+  {
+   "id": "over-the-ten",
+   "can": "written",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sumPick",
+   "params": {
+    "kinds": [
+     "cross"
+    ],
+    "min": 11,
+    "max": 18
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "how many more fill the frame": "number-bonds-to-10, fill-the-frame",
+  "adding across ten without a frame": "making-ten-strategy-1st; the frame is its tool, and the two pages could be one",
+  "8 and 4, 7 and 6, 9 and 2 on the moving card": "as many move as stay, so a mix-up would not show",
+  "real egg boxes": "raw egg can leave germs in the box; a drawn frame does the same job"
+ }
+}

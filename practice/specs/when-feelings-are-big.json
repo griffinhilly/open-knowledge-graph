@@ -1,0 +1,421 @@
+{
+ "topic": "when-feelings-are-big",
+ "understand": {
+  "what": "a feeling can get so strong that the body joins in: shaking, crying hard, shouting, going stiff or quite silent | glad and excited ones can be that big too",
+  "not-bad": "a big feeling does not make anyone bad, and nobody is made to stop it at once",
+  "limit": "feeling is allowed; hurting someone or breaking things gets stopped, kindly",
+  "adult": "the grown-up keeps everyone safe and stays; in the middle of it a young child can seldom use a list of steps | few words; talk later",
+  "time": "big feelings mostly get smaller, at their own speed; nobody can say when, and they may come back",
+  "safe": "never hold child face down, lie or sit on child, press on chest, back or neck, or shake child | no locking in, no leaving a young child alone and out of hearing"
+ },
+ "can": {
+  "grow": {
+   "claim": "explain",
+   "does": "shows how a feeling grew in a story and where help could have come in"
+  },
+  "size": {
+   "claim": "produce",
+   "does": "shows how big a feeling was for a toy, or for child if child wants to"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "tells the adult what child would like in a hard moment"
+  },
+  "together": {
+   "claim": "produce",
+   "does": "goes through a hard moment with the adult near"
+  },
+  "see": {
+   "claim": "recognize",
+   "does": "sees a grown-up own up to a big feeling and put things right"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "one-block-more",
+   "can": "grow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Pip slept badly",
+      "b": "the favorite cup is dirty",
+      "c": "the jacket will not close"
+     },
+     {
+      "a": "the room is very loud",
+      "b": "somebody bumps into Pip",
+      "c": "Pip cannot find its grown-up for a moment"
+     },
+     {
+      "a": "tomorrow is a party, and Pip is so excited",
+      "b": "everybody runs and shouts",
+      "c": "Pip is told it is time for bed"
+     },
+     {
+      "a": "Pip is hungry",
+      "b": "Pip lost a game",
+      "c": "somebody laughs"
+     }
+    ]
+   },
+   "materials": "a toy as Pip | about six soft or light blocks, or plastic cups",
+   "setup": "say: this pile is Pip's feeling | tell it slowly, one block for each: 1 {a} | 2 {b} | 3 {c} | after the third Pip shakes and cries so hard that no words come out",
+   "ask": "ask: where in the story could somebody have helped Pip? show me the block | what could they have done? | any place is right, the last one too | then: Pip's grown-up comes and sits down close by | child takes the blocks away again, as fast or as slowly as Pip needs",
+   "watch": [
+    {
+     "see": "points to a place and has an idea for help",
+     "means": "sees that a feeling builds up",
+     "next": "tell it again; this time the help comes there: how high does the pile get?"
+    },
+    {
+     "see": "says help is only for the end",
+     "means": "often it is seen only then",
+     "next": "say: that is all right too; what would Pip like now?"
+    },
+    {
+     "see": "says Pip is naughty",
+     "means": "sees the crying, not the three things before",
+     "next": "touch each block again: this happened, and this, and this"
+    },
+    {
+     "see": "knocks the pile over",
+     "means": "a pile asks for it, or that is how it feels",
+     "next": "build it again if child wants; what did the crash say?"
+    },
+    {
+     "see": "takes all blocks off at once",
+     "means": "wants it to be over for Pip",
+     "next": "fine; and say: some days it takes long"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "pretend only | blocks light and too big to swallow | stop when child wants"
+  },
+  {
+   "id": "how-big-was-it",
+   "can": "size",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "feel": "scared",
+      "thing": "a thunderstorm was coming",
+      "how": "with your arms",
+      "need": "nothing more"
+     },
+     {
+      "feel": "cross",
+      "thing": "it was time to leave the playground",
+      "how": "with steps: walk as far as it is big",
+      "need": "a clear floor"
+     },
+     {
+      "feel": "excited",
+      "thing": "a friend was coming to play",
+      "how": "with a cloth: fold it small or spread it out",
+      "need": "a small cloth"
+     },
+     {
+      "feel": "sad",
+      "thing": "a friend had to go home",
+      "how": "with your voice, no words",
+      "need": "nothing more"
+     }
+    ]
+   },
+   "materials": "a toy as Pip | {need}",
+   "setup": "a calm time | say: {thing}, and Pip was {feel}",
+   "ask": "ask: how big might that have been? show me {how} | no right size: a small thing can bring a big feeling | then adult shows a size of own from this week | then: do you want to show me one of yours? any answer or none",
+   "watch": [
+    {
+     "see": "shows a size",
+     "means": "can tell how strong it was without words",
+     "next": "say: that big; who was with Pip?"
+    },
+    {
+     "see": "makes every one as big as can be",
+     "means": "big is fun, or they are that big",
+     "next": "show a tiny one of yours beside it"
+    },
+    {
+     "see": "shows one of own",
+     "means": "trusts you with it",
+     "next": "say: that big; thank you for showing me | no: that was not so bad"
+    },
+    {
+     "see": "does not want to",
+     "means": "allowed",
+     "next": "leave it at Pip's"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no score, no chart | clear floor | cloth not over a face or round a neck; put it away after"
+  },
+  {
+   "id": "tell-me-what-to-do",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "ask": "a hug, sitting near, or a bit of room with me where you can see me",
+      "need": "nothing more"
+     },
+     {
+      "ask": "talking, singing or no words at all",
+      "need": "nothing more"
+     },
+     {
+      "ask": "where we go: this rug, the couch, or staying where we are",
+      "need": "the rug or couch"
+     },
+     {
+      "ask": "something to hold, something to push against, or nothing",
+      "need": "a cushion"
+     }
+    ]
+   },
+   "materials": "a toy to play the upset one | {need}",
+   "setup": "a calm, good time, never during or right after a hard one | say: when a feeling is very big, talking is hard, so let us plan now",
+   "ask": "say: you are the boss; what shall I do then? show me with the toy | ask about: {ask} | adult does exactly that with the toy, and asks: like this? | child changes it until it is right | adult adds own two: I will not let anyone get hurt, and I will stay near | try the plan first in play",
+   "watch": [
+    {
+     "see": "gives clear orders, such as sit there, no talking",
+     "means": "knows some of what helps",
+     "next": "do it that way next time; ask afterward if it still fits"
+    },
+    {
+     "see": "says something you cannot do, such as let me hit",
+     "means": "is testing, or means it",
+     "next": "say: that one I cannot do; hit no one; what else would your arms like?"
+    },
+    {
+     "see": "says: I do not know",
+     "means": "hard to know from outside",
+     "next": "offer two and show them with the toy"
+    },
+    {
+     "see": "wants something else when it really happens",
+     "means": "plans are made in calm",
+     "next": "follow what child shows now; it is not a broken promise"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no score | the plan is an offer, not a rule child has to keep | cushion not over a face"
+  },
+  {
+   "id": "in-the-middle-of-it",
+   "can": "together",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "does": "hits or kicks you",
+      "act": "move out of reach, or stop the hand with your open hand; turn your body a little to the side",
+      "say": "\"I will not let you hit. I am staying here.\""
+     },
+     {
+      "does": "hits or bites another child",
+      "act": "put yourself between them, take the other child out of reach, and look after the one who is hurt",
+      "say": "\"I will not let you hurt anyone. I will come right back to you.\""
+     },
+     {
+      "does": "throws things",
+      "act": "move other people away, then take hard and heavy things out of reach",
+      "say": "\"I am putting these away. I am staying here.\""
+     },
+     {
+      "does": "throws themselves down and bangs their head on the floor",
+      "act": "slide something soft between the head and the floor, or move your child away from hard edges to a rug; keep the face free",
+      "say": "\"I am keeping you safe. I am here.\""
+     },
+     {
+      "does": "runs off toward stairs or a street",
+      "act": "go after your child at once, pick them up or hold them gently, carry them to a safe place, and then let go",
+      "say": "\"I have to keep you safe. Now we are here together.\""
+     }
+    ]
+   },
+   "materials": "yourself",
+   "setup": "child is in the middle of a very big feeling, and {does} | safety first, then nothing else for now",
+   "ask": "do this: {act} | say once, low and slow: {say} | then few words or none | breathe slowly yourself | stay near, a little to the side, where child can see you | no questions, no lesson, no: stop crying | later, when it is over: a drink, a hug if child wants one, and one sentence about what happened",
+   "watch": [
+    {
+     "see": "lets you come closer",
+     "means": "may be ready for company",
+     "next": "sit; offer a lap; no hurry"
+    },
+    {
+     "see": "pushes you away or gets louder when you talk",
+     "means": "even kind words can be too much",
+     "next": "stop talking; move back a little; stay in sight"
+    },
+    {
+     "see": "goes on with it, and someone could get hurt",
+     "means": "keeping safe comes before all else",
+     "next": "move people and things away; if you must hold child for a moment to stop a danger, hold gently, upright, and let go as soon as it is past | never hold child face down, lie or sit on child, press on chest, back or neck, or shake child"
+    },
+    {
+     "see": "is over it and plays, while you are still shaking",
+     "means": "ordinary; children can switch fast",
+     "next": "let it be; talk about it later in one sentence"
+    },
+    {
+     "see": "you feel you are about to shout, grab hard or hit",
+     "means": "it happens to many parents | time for a break",
+     "next": "put child somewhere safe, step out of reach for a few minutes, breathe, call someone you trust | never shake, hit or squeeze a child"
+    },
+    {
+     "see": "someone may get badly hurt, and you cannot make it safe",
+     "means": "you need help now",
+     "next": "move others away; call 911 or your emergency number"
+    },
+    {
+     "see": "hit the head hard, and after that vomits, is very sleepy, confused, has a seizure or passes out",
+     "means": "may be a head injury",
+     "next": "911 or the emergency room now | after any hard knock: call child's doctor"
+    },
+    {
+     "see": "is upset very often, or for very long",
+     "means": "worth a word with someone who knows children's health",
+     "next": "talk to child's doctor"
+    },
+    {
+     "see": "hurts self or others often, or it gets worse in place of better",
+     "means": "worth a word with someone who knows children's health",
+     "next": "talk to child's doctor | if child did it on purpose to hurt self, or says so: go by the row 'says they want to die, or want to hurt themselves'"
+    },
+    {
+     "see": "cries hard or gets a fright, then holds breath, turns blue or passes out",
+     "means": "not a calming matter",
+     "next": "lay child down, flat or on their side, away from hard and sharp things; do not hold child upright | take out food or objects you can see in the mouth; put nothing in | no shaking | call 911 or your emergency number if not breathing again after 1 minute, if jerking lasts more than 1 minute, or if anything makes you unsure | after: hug, no blame | first time it happens: call child's doctor now"
+    },
+    {
+     "see": "wheezes or struggles for air, or lips look blue or gray with no crying fit just before",
+     "means": "an illness, not a feeling",
+     "next": "call 911 or your emergency number now if any of these: struggles for each breath | very tight wheeze | can barely speak or cry | blue or gray lips or face | hard to wake, passed out or stopped breathing | may have choked on something | began suddenly after a sting, a medicine or a food | go to the emergency room now if the wheeze is loud, the ribs pull in with each breath, or it gets worse | any other wheeze: call child's doctor now | use the medicine plan if child has one"
+    },
+    {
+     "see": "says they want to die, or want to hurt themselves",
+     "means": "some young children do say this; it does not always mean what an adult would mean | always taken seriously, also when it seems a joke",
+     "next": "911 or the emergency room now if child has hurt themselves or is in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if child is hard to wake, has a seizure or struggles to breathe | then: stay calm and keep child with you; do not leave child alone | say: I am glad you told me; I will help you | ask once, calmly, in plain words: what do you mean? what made you feel like that? | do not say: you do not mean that | call or text 988 in the US, day or night, for advice as a parent or carer, and call child's doctor today | with child beside you, or with another grown-up's help, put out of reach: all medicines, cleaning products, sharp things, cords, ropes and belts | guns: out of the home if possible; if not, unloaded, locked, bullets locked apart"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "crying is fine and need not stop | never hold child face down, lie or sit on child, press on chest, back or neck, or shake child | never locked in, never left alone and out of hearing | no punishment for the feeling | no food or drink while child cries hard"
+  },
+  {
+   "id": "that-was-a-big-one-of-mine",
+   "can": "see",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mine": "I shouted when the milk spilled",
+      "mend": "I am sorry I shouted; next time I will breathe out first"
+     },
+     {
+      "mine": "I banged the door because I was so cross",
+      "mend": "I am sorry about the bang; I will check the door, and close it softly"
+     },
+     {
+      "mine": "I cried at a sad song, and you saw it",
+      "mend": "I drank some water and rested, and I am all right"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "later the same day, both calm | use one that is true and small enough to tell, such as: {mine}",
+   "ask": "say what it was: {mine} | say whose it was: that was my feeling, and not your fault | say what you do now: {mend} | then stop; no: but you made me | child need not answer or forgive",
+   "watch": [
+    {
+     "see": "listens, or asks about it",
+     "means": "is interested in how grown-ups do it",
+     "next": "one true, short answer"
+    },
+    {
+     "see": "says: you were loud",
+     "means": "an honest word",
+     "next": "say: yes, I was; it was not all right; I will try to go out for a breath first"
+    },
+    {
+     "see": "comforts you",
+     "means": "cares",
+     "next": "say: thank you; looking after me is not your job"
+    },
+    {
+     "see": "goes on playing",
+     "means": "has heard it all the same",
+     "next": "leave it"
+    },
+    {
+     "see": "is afraid of you at such times, or it happens often, or somebody was hurt",
+     "means": "you need not manage this alone",
+     "next": "tell your own doctor, child's doctor or a parent helpline | if someone may be hurt now: 911"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no grown-up troubles, only what child saw"
+  }
+ ],
+ "left_out": {
+  "words and safe acts for an angry toy, and mending afterward": "feeling-angry has them",
+  "things to try for calming": "calming-down-strategies has them",
+  "what happens in the body": "body-signals-for-emotions has it",
+  "learning a list of four steps for the middle of it": "too much at that moment; the plan is made before, and the grown-up carries it",
+  "score, sticker or chart of outbursts for child to see": "marks a feeling as a failure",
+  "any screen task": "a tablet cannot keep a child safe or know the feeling"
+ }
+}

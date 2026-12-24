@@ -1,0 +1,394 @@
+{
+ "topic": "weather-patterns",
+ "understand": {
+  "what": "a pattern is something that comes back again and again, not something that happened once",
+  "day": "most days are coolest around dawn and warmest in the afternoon | a front, wind or cloud can turn that round on a single day",
+  "year": "the pattern of the year depends on the place: four seasons, or wet and dry, or much the same all year",
+  "chance": "patterns tell what is likely, not what is certain",
+  "record": "one day tells little; many days written down show a pattern"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells a pattern from a single event"
+  },
+  "read": {
+   "claim": "recognize",
+   "does": "reads a graph of rainy days"
+  },
+  "day": {
+   "claim": "produce",
+   "does": "measures at three times of day and finds what comes back"
+  },
+  "guess": {
+   "claim": "explain",
+   "does": "uses a record to say what is likely and how sure to be"
+  },
+  "test": {
+   "claim": "transfer",
+   "does": "tests an old weather saying by keeping score"
+  }
+ },
+ "errors": {
+  "one-day-is-enough": {
+   "looks": "calls a single event a pattern",
+   "suggests": "may think that one striking day shows how things are",
+   "next": "ask: how many times would you want to see it before you count on it?"
+  },
+  "misses-the-pattern": {
+   "looks": "calls something that keeps coming back a single event",
+   "suggests": "may have read past words such as every year or most days",
+   "next": "ask: which words tell you that it happens again?"
+  },
+  "counts-the-lines": {
+   "looks": "gives the number of lines and not what they stand for",
+   "suggests": "may think each line is one day",
+   "next": "put a finger on the numbers at the side and read upward"
+  },
+  "adds-instead": {
+   "looks": "adds the two bars",
+   "suggests": "may have read past the word more",
+   "next": "ask: how far is it from the top of one bar to the top of the other?"
+  },
+  "reads-one-bar": {
+   "looks": "gives the size of one bar only",
+   "suggests": "may have stopped after the first step",
+   "next": "ask: and how high is the other one?"
+  },
+  "one-line-off": {
+   "looks": "is one line, or half a line, away",
+   "suggests": "the eye slips on the way to the numbers",
+   "next": "lay a strip of paper level from the top of the bar to the side"
+  },
+  "leaves-a-bar-out": {
+   "looks": "leaves one bar out",
+   "suggests": "may have lost the place",
+   "next": "touch each bar while adding"
+  },
+  "reads-the-wrong-bar": {
+   "looks": "gives the number of another bar",
+   "suggests": "may lose track of which bar is asked for",
+   "next": "put a finger on the name first, then go from there to the end of the bar"
+  }
+ },
+ "lines": {
+  "pattern-or-once": "is it a pattern, or something that happened once?",
+  "pattern-or-once.pattern": "a pattern: it comes back again and again, so it helps to guess what is likely",
+  "pattern-or-once.once": "it happened once; that alone does not tell what is likely",
+  "rainy-graph.read": "the bars show the rainy days in each month. how many in {a}?",
+  "rainy-graph.more": "the bars show the rainy days in each month. how many more in {a} than in {b}?"
+ },
+ "tasks": [
+  {
+   "id": "pattern-or-just-once",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "pattern-or-once",
+    "groups": {
+     "pattern": "a pattern",
+     "once": "it happened once"
+    },
+    "items": [
+     {
+      "t": "Most afternoons are warmer than the mornings.",
+      "g": "pattern",
+      "e": {
+       "once": "misses-the-pattern"
+      }
+     },
+     {
+      "t": "In all ten years we wrote down, May was wet.",
+      "g": "pattern",
+      "e": {
+       "once": "misses-the-pattern"
+      }
+     },
+     {
+      "t": "The rains come around the same time each year.",
+      "g": "pattern",
+      "e": {
+       "once": "misses-the-pattern"
+      }
+     },
+     {
+      "t": "All last week, afternoons were warmer than mornings.",
+      "g": "pattern",
+      "e": {
+       "once": "misses-the-pattern"
+      }
+     },
+     {
+      "t": "Snow falls on that mountain every winter.",
+      "g": "pattern",
+      "e": {
+       "once": "misses-the-pattern"
+      }
+     },
+     {
+      "t": "In summer, storms often come late in the day.",
+      "g": "pattern",
+      "e": {
+       "once": "misses-the-pattern"
+      }
+     },
+     {
+      "t": "It hailed last Tuesday.",
+      "g": "once",
+      "e": {
+       "pattern": "one-day-is-enough"
+      }
+     },
+     {
+      "t": "This is the first snow here in fifty years.",
+      "g": "once",
+      "e": {
+       "pattern": "one-day-is-enough"
+      }
+     },
+     {
+      "t": "A storm blew down our tree in 2019.",
+      "g": "once",
+      "e": {
+       "pattern": "one-day-is-enough"
+      }
+     },
+     {
+      "t": "Yesterday was the hottest day ever measured here.",
+      "g": "once",
+      "e": {
+       "pattern": "one-day-is-enough"
+      }
+     },
+     {
+      "t": "It snowed on the day we moved house.",
+      "g": "once",
+      "e": {
+       "pattern": "one-day-is-enough"
+      }
+     },
+     {
+      "t": "Today there is a rainbow over the school.",
+      "g": "once",
+      "e": {
+       "pattern": "one-day-is-enough"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "rainy-days-graph",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "barGraph",
+   "params": {
+    "labels": [
+     "March",
+     "April",
+     "May",
+     "June"
+    ],
+    "scale": [
+     2
+    ],
+    "tall": [
+     2,
+     9
+    ],
+    "asks": [
+     "read",
+     "more"
+    ],
+    "keep": true,
+    "line": "rainy-graph"
+   },
+   "items": 8
+  },
+  {
+   "id": "three-times-a-day",
+   "can": "day",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mid": "in the middle of the afternoon",
+      "days": "five days"
+     },
+     {
+      "mid": "when you come home in the afternoon",
+      "days": "a week"
+     }
+    ]
+   },
+   "materials": "a thermometer for outdoors, or a weather page that shows the temperature now for your place | paper and pencil",
+   "setup": "choose three times: soon after getting up, {mid}, and in the evening | always the same place, in the shade | do it for {days}",
+   "ask": "draw a table with a row for each day | after the first day ask: what do you think the numbers will do tomorrow? write a guess | at the end ask: what came back on most days? was there a day that did not fit? what was different on that day? | usual result: lowest in the morning, highest in the afternoon | a change of wind, rain or thick cloud can turn that round",
+   "watch": [
+    {
+     "see": "names what comes back, and the day that did not fit",
+     "means": "may see that a pattern holds most of the time, not always",
+     "next": "ask: what will it be tomorrow afternoon? how sure are you?"
+    },
+    {
+     "see": "says there is no pattern, because the numbers differ",
+     "means": "looks at the exact numbers",
+     "next": "join the numbers of each day with a line: what shape do the lines have?"
+    },
+    {
+     "see": "sees one odd day and drops the idea",
+     "means": "one exception weighs heavily at first",
+     "next": "count: on how many days did it fit, on how many not?"
+    },
+    {
+     "see": "forgets to measure",
+     "means": "it happens to weather stations too",
+     "next": "leave the gap empty, never fill in a guess"
+    }
+   ],
+   "safety": "thermometer without mercury; a broken glass one is a job for an adult | window: closed or guarded, no climbing | not outdoors in a thunderstorm"
+  },
+  {
+   "id": "you-are-the-forecaster",
+   "can": "guess",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "record": "rain, rain, rain, sun, sun, sun, sun, sun",
+      "ask": "what will the ninth day be like?",
+      "answer": "sun is a fair guess, as weather often stays the same for some days; but it is not sure, a change can come any day"
+     },
+     {
+      "record": "rainy days in June, for the last ten years: 8, 9, 7, 8, 9, 8, 9, 8, 7, 9",
+      "ask": "how many rainy days will next June have?",
+      "answer": "about 8, quite likely between 7 and 9; which days they will be, nobody can tell from this"
+     },
+     {
+      "record": "afternoon temperatures on five days: 21, 22, 21, 23, 22 degrees Celsius",
+      "ask": "what will the sixth afternoon be?",
+      "answer": "about 22 is a fair guess; a change of wind could make it quite different"
+     },
+     {
+      "record": "it rained on one school trip last year, and on one the year before",
+      "ask": "will it rain on this year's trip?",
+      "answer": "nobody can tell from this: two trips are too few to show a pattern"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write down this record so that both of you can see it: {record}",
+   "ask": "say: you are the forecaster. {ask} | how sure are you: nearly sure, likely, or a coin toss? why? | a fair answer: {answer} | then ask: what else would you want to know?",
+   "watch": [
+    {
+     "see": "says what is likely, gives a reason, and leaves room for being wrong",
+     "means": "may use a pattern the way forecasters do",
+     "next": "make up a record for me, and I will be the forecaster"
+    },
+    {
+     "see": "says it will surely happen",
+     "means": "a pattern feels like a promise",
+     "next": "ask: would you bet your dessert on it? what could go another way?"
+    },
+    {
+     "see": "says nobody can know",
+     "means": "right that nobody can be certain",
+     "next": "ask: but if you had to choose, which would you pick, and why?"
+    },
+    {
+     "see": "says the other thing is due, because it is time for a change",
+     "means": "a very common idea, also about dice",
+     "next": "say: some dry days in a row do not make rain due | ask: what would really bring a change? | new wind, new clouds"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "test-an-old-saying",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "saying": "a red sky in the evening means a fine day tomorrow",
+      "how": "look at the western sky after sunset, write down red or not red; the next day write down dry or wet",
+      "time": "two weeks",
+      "know": "it works best where the weather mostly comes from the west, such as Britain, much of Europe and much of North America; near the equator it says little; anywhere it is a clue, not a promise"
+     },
+     {
+      "saying": "tomorrow will be like today",
+      "how": "each evening write down dry or wet for today; the next evening see if it was the same",
+      "time": "two weeks",
+      "know": "this simple rule is right quite often, and real forecasts are measured against it"
+     },
+     {
+      "saying": "dark, thick clouds mean rain within a few hours",
+      "how": "when you see such clouds, write down the time, and whether rain came",
+      "time": "two weeks, or as long as it takes to see five such clouds",
+      "know": "often right, but some clouds pass by, or rain falls somewhere else"
+     }
+    ]
+   },
+   "materials": "a calendar or a sheet with boxes | a pencil",
+   "setup": "choose the saying: {saying} | {how}",
+   "ask": "ask before: do you think it is true? how often would it have to be right for you to trust it? | keep score for {time}: right, wrong, or no chance to test it | then ask: what does your score say? | useful to know: {know}",
+   "watch": [
+    {
+     "see": "counts the misses as well as the hits",
+     "means": "tests fairly",
+     "next": "ask: would it be just as good to guess the same thing every day? try that on your score sheet"
+    },
+    {
+     "see": "remembers only the times it was right",
+     "means": "everyone does that; so we write it down",
+     "next": "ask: what happened on the days with no mark?"
+    },
+    {
+     "see": "wants to stop after two days",
+     "means": "two days are few",
+     "next": "ask: how many would be enough to convince me?"
+    },
+    {
+     "see": "the thing never happens",
+     "means": "that is a result too",
+     "next": "choose another saying"
+    }
+   ],
+   "safety": "never look at the sun: wait until it has set | not outdoors in a thunderstorm"
+  }
+ ],
+ "left_out": {
+  "why there are seasons": "covered by what-causes-seasons",
+  "how to use the tools": "covered by measuring-weather",
+  "weather and climate as words": "in the lesson",
+  "how computers make forecasts": "later topic"
+ },
+ "sources": [
+  "https://www.loc.gov/everyday-mysteries/meteorology-climatology/item/is-the-old-adage-red-sky-at-night-sailors-delight-red-sky-in-morning-sailors-warning-true-or-is-it-just-an-old-wives-tale/",
+  "https://weather.metoffice.gov.uk/learn-about/weather/how-weather-works/red-sky-at-night",
+  "https://climate.uw.edu/2025/08/11/our-afternoon-heat-comes-later"
+ ]
+}

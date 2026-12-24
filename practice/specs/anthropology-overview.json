@@ -1,0 +1,511 @@
+{
+ "topic": "anthropology-overview",
+ "understand": {
+  "what": "anthropology = the study of human beings, everywhere and at all times",
+  "four": "four fields: cultural (how people live now), archaeology (things people left behind), biological (bodies, and how humans came to be), linguistic (how people use language)",
+  "whole": "holism: the fields belong together; one habit has a body side, a history, words and a meaning",
+  "where": "any people can be studied: a village, a bank, a hospital, a game on the internet, your own street",
+  "today": "no people living today are left over from the past; all have a history just as long",
+  "fair": "watch, ask, and take time; people must know what the study is for and may say no",
+  "own": "looking at others also shows that own habits are not the only way"
+ },
+ "can": {
+  "field": {
+   "claim": "recognize",
+   "does": "tells which of the four fields asks a question"
+  },
+  "fair": {
+   "claim": "explain",
+   "does": "judges what a study may say and what it owes to people"
+  },
+  "see": {
+   "claim": "produce",
+   "does": "writes what is seen apart from what is thought"
+  },
+  "dig": {
+   "claim": "explain",
+   "does": "works out a story from things left behind, and says how sure it is"
+  },
+  "four": {
+   "claim": "transfer",
+   "does": "asks four kinds of questions about one thing"
+  }
+ },
+ "errors": {
+  "old-things-only": {
+   "looks": "takes anthropology for digging and old things only",
+   "suggests": "diggers are what films show",
+   "next": "ask: who could study a school lunch today?"
+  },
+  "bodies-or-customs": {
+   "looks": "mixes what bodies are like with what people do",
+   "suggests": "both are about humans",
+   "next": "ask: is it in the bones, or is it learned?"
+  },
+  "words-are-customs": {
+   "looks": "puts questions on language with customs in general",
+   "suggests": "talking is a custom too",
+   "next": "ask: is it about how people speak?"
+  },
+  "living-past": {
+   "looks": "takes people living today for people of the past",
+   "suggests": "old films and books said so",
+   "next": "ask: what year is it there?"
+  },
+  "far-away-only": {
+   "looks": "thinks only faraway peoples are studied",
+   "suggests": "faraway looks more interesting",
+   "next": "ask: what would a visitor write about our street?"
+  },
+  "quick-look-is-enough": {
+   "looks": "is satisfied with a quick look, or with one side",
+   "suggests": "it saves time",
+   "next": "ask: whom would you have to ask? how long?"
+  },
+  "forgets-to-ask": {
+   "looks": "forgets that people have a say",
+   "suggests": "research sounds important",
+   "next": "ask: how would you like it?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-field",
+   "can": "field",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "field",
+    "groups": {
+     "c": "cultural: how people live now",
+     "a": "archaeology: things left behind",
+     "b": "biological: human bodies",
+     "l": "linguistic: how people use language"
+    },
+    "items": [
+     {
+      "t": "How do families here share the housework today?",
+      "g": "c"
+     },
+     {
+      "t": "What makes a good neighbor, in the eyes of this street?",
+      "g": "c"
+     },
+     {
+      "t": "How do players in an online game make rules?",
+      "g": "c"
+     },
+     {
+      "t": "What happens at weddings in this town now?",
+      "g": "c"
+     },
+     {
+      "t": "Why do nurses on this ward eat lunch together?",
+      "g": "c",
+      "e": {
+       "b": "bodies-or-customs"
+      }
+     },
+     {
+      "t": "How do traders at a bank decide whom to trust?",
+      "g": "c",
+      "e": {
+       "a": "far-away-only",
+       "b": "far-away-only",
+       "l": "far-away-only"
+      }
+     },
+     {
+      "t": "What did people cook in this pot 2,000 years ago?",
+      "g": "a",
+      "e": {
+       "c": "old-things-only"
+      }
+     },
+     {
+      "t": "How big was the town under this field?",
+      "g": "a"
+     },
+     {
+      "t": "Where did the stone for this old axe come from?",
+      "g": "a"
+     },
+     {
+      "t": "Which rooms of the ruined house had a fire?",
+      "g": "a"
+     },
+     {
+      "t": "What does this old trash heap say about meals?",
+      "g": "a"
+     },
+     {
+      "t": "How did people build this wall 900 years ago?",
+      "g": "a"
+     },
+     {
+      "t": "How do children’s bones grow?",
+      "g": "b",
+      "e": {
+       "a": "old-things-only",
+       "c": "bodies-or-customs"
+      }
+     },
+     {
+      "t": "Which genes help people live high in the mountains?",
+      "g": "b",
+      "e": {
+       "c": "bodies-or-customs"
+      }
+     },
+     {
+      "t": "What does this skull tell about early humans?",
+      "g": "b",
+      "e": {
+       "a": "old-things-only"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "How is a human hand unlike the hand of a chimpanzee?",
+      "g": "b",
+      "e": {
+       "c": "bodies-or-customs"
+      }
+     },
+     {
+      "t": "When did our ancestors begin to walk on two legs?",
+      "g": "b",
+      "e": {
+       "a": "old-things-only"
+      }
+     },
+     {
+      "t": "How does the body get used to cold?",
+      "g": "b",
+      "e": {
+       "c": "bodies-or-customs"
+      }
+     },
+     {
+      "t": "Which words do people use only with their grandparents?",
+      "g": "l",
+      "e": {
+       "c": "words-are-customs"
+      }
+     },
+     {
+      "t": "How do children learn to be polite in two languages?",
+      "g": "l",
+      "e": {
+       "c": "words-are-customs"
+      }
+     },
+     {
+      "t": "Why do friends switch language in the middle of a sentence?",
+      "g": "l",
+      "e": {
+       "c": "words-are-customs"
+      }
+     },
+     {
+      "t": "Which words do people here use to say hello?",
+      "g": "l",
+      "e": {
+       "c": "words-are-customs"
+      }
+     },
+     {
+      "t": "How is this village’s language changing?",
+      "g": "l",
+      "e": {
+       "c": "words-are-customs"
+      }
+     },
+     {
+      "t": "What names for colors does this language have?",
+      "g": "l",
+      "e": {
+       "c": "words-are-customs"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-fair-study",
+   "can": "fair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "fair",
+    "items": [
+     {
+      "id": "time",
+      "show": "A film shows a village where people hunt. The speaker says: “They live as all humans did 10,000 years ago.”",
+      "a": "They live today, and have changed too.",
+      "no": {
+       "Nothing, hunters never change.": "living-past",
+       "The number should be 5,000 years.": "living-past"
+      }
+     },
+     {
+      "id": "bank",
+      "show": "Lin wants to study how people work in a bank in her own city.",
+      "a": "Yes, it is.",
+      "no": {
+       "No, that must be far away.": "far-away-only",
+       "No, it must be long ago.": "old-things-only"
+      }
+     },
+     {
+      "id": "three",
+      "show": "A writer spends three days in a town, then writes a book about how “the people there” think.",
+      "a": "Three days with a few people is too little.",
+      "no": {
+       "None, he has seen the town himself.": "quick-look-is-enough",
+       "He should have dug for old things.": "old-things-only"
+      }
+     },
+     {
+      "id": "ask",
+      "show": "Ida wants to write about a family’s Sunday meals.",
+      "a": "asks them if she may",
+      "no": {
+       "watches them without a word": "forgets-to-ask",
+       "asks only the neighbors": "forgets-to-ask"
+      }
+     },
+     {
+      "id": "rice",
+      "show": "A question: why does this village not eat pigs? One tells of faith, one of the climate, one of old bones, one of the words used for it.",
+      "a": "all four, put together",
+      "no": {
+       "only the first one": "quick-look-is-enough",
+       "only the one with bones": "old-things-only"
+      }
+     },
+     {
+      "id": "dino",
+      "show": "Ben says: “I want to dig up dinosaurs, so I will be an archaeologist.”",
+      "a": "No, archaeologists study people.",
+      "no": {
+       "Yes, all digging is archaeology.": "old-things-only",
+       "Good, people once hunted dinosaurs.": "old-things-only"
+      }
+     },
+     {
+      "id": "lunch",
+      "show": "Mei writes about her own school lunch as if she had never seen one: “They stand in a line and hold flat boards.”",
+      "a": "She sees what she had overlooked.",
+      "no": {
+       "Nothing, she knows it already.": "far-away-only",
+       "It proves that lunch is silly.": "quick-look-is-enough"
+      }
+     },
+     {
+      "id": "map",
+      "show": "A museum holds a drum. The people whose grandparents made it ask to have a say in how it is shown.",
+      "a": "to talk with them and listen",
+      "no": {
+       "to say that it is only a thing": "forgets-to-ask",
+       "to show it and not answer": "forgets-to-ask"
+      }
+     },
+     {
+      "id": "one",
+      "show": "Omar talked with one fisherman. He writes: “Fishermen here do not like the new harbor.”",
+      "a": "One fisherman does not like it.",
+      "no": {
+       "Nobody here likes the harbor.": "quick-look-is-enough",
+       "Fishermen never like anything that is new.": "living-past"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-columns",
+   "can": "see",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "where": [
+      "on a bench in a park",
+      "at the window of a library",
+      "at your own kitchen table",
+      "in a waiting room"
+     ]
+    }
+   },
+   "materials": "paper with two columns: I see | I think | a clock",
+   "setup": "sit {where} for five minutes",
+   "ask": "both write or draw, without talking | left: only what anybody could see or hear | right: what you think it means | no names, no photos, nothing about one particular person that they would not like to read | then compare | ask: did we see the same? | take one thing from the right side: how could we find out whether it is so?",
+   "watch": [
+    {
+     "see": "writes: a man looks at his watch twice | and beside it: he is late?",
+     "means": "keeps seeing and thinking apart",
+     "next": "ask: what else could it mean?"
+    },
+    {
+     "see": "writes on the left: they are bored",
+     "means": "a thought looks like something seen",
+     "next": "ask: what did you see that made you think so?"
+    },
+    {
+     "see": "saw quite other things than you",
+     "means": "each looks in own way",
+     "next": "say: that is why several people watch"
+    },
+    {
+     "see": "feels odd about watching",
+     "means": "a good feeling to have",
+     "next": "talk about it: when is watching fine, and when should one ask?"
+    }
+   ],
+   "safety": "stay with child | people in private moments are left alone; stop if somebody minds | away from the road"
+  },
+  {
+   "id": "left-behind",
+   "can": "dig",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "what": [
+      "clean paper and boxes from the recycling",
+      "five things from one drawer",
+      "five things from a coat pocket or a bag you agreed on",
+      "what is left on the table after a game or some work"
+     ]
+    }
+   },
+   "materials": "{what} | a tray or a sheet of paper | pencil",
+   "setup": "an adult chooses the things first, takes out what is sharp, dirty or private, and does not say who used them | say: we found this; we do not know who left it",
+   "ask": "lay the things out | ask: what was done here? how many people? in which order? | child says for each guess how sure: sure, likely, only maybe | ask: what would we never find out from these things? | then an adult tells what really happened | compare",
+   "watch": [
+    {
+     "see": "gives a reason from a thing for each guess",
+     "means": "works like an archaeologist",
+     "next": "take one thing away: does the story still hold?"
+    },
+    {
+     "see": "tells a whole tale",
+     "means": "enjoys it",
+     "next": "ask: which thing tells you that?"
+    },
+    {
+     "see": "is wrong about something",
+     "means": "usual; diggers are, too",
+     "next": "ask: which find would have helped?"
+    }
+   ],
+   "safety": "nothing sharp, moldy or with leftovers of food; no pill packs, batteries or plastic bags | small things: choking risk for a child under 3 or one who mouths things | wash hands"
+  },
+  {
+   "id": "one-thing-four-questions",
+   "can": "four",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "bread",
+      "hint": "what does bread do in the body?"
+     },
+     {
+      "thing": "sleeping",
+      "hint": "which words do families use for going to bed?"
+     },
+     {
+      "thing": "shoes",
+      "hint": "what would an old shoe tell about the one who wore it?"
+     },
+     {
+      "thing": "greeting somebody",
+      "hint": "who greets first where you live?"
+     }
+    ]
+   },
+   "materials": "paper in four parts: people now | things left behind | bodies | words",
+   "setup": "the thing: {thing}",
+   "ask": "find a question for each part | if you are stuck, here is one: {hint} | ask: which question could we answer today? whom could we ask? | find out one answer | ask: what would we miss with only one of the four?",
+   "watch": [
+    {
+     "see": "finds four different kinds",
+     "means": "sees more than one side",
+     "next": "choose own thing next"
+    },
+    {
+     "see": "all questions are about today",
+     "means": "what we see comes first",
+     "next": "ask: what would be left of it in 500 years?"
+    },
+    {
+     "see": "stuck at bodies",
+     "means": "the hardest one for many things",
+     "next": "ask: what does it do to a body, or need from it?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "famous names": "reading tasks for grown-ups on the page now",
+  "sorting people by looks": "human groups shade into each other; the lesson says so",
+  "study your classmates": "nobody is watched without being asked"
+ },
+ "sources": [
+  "https://openstax.org/books/introduction-anthropology/pages/1-2-the-four-field-approach-four-approaches-within-the-guiding-narrative",
+  "https://openstax.org/books/introduction-sociology-3e/pages/3-1-what-is-culture"
+ ],
+ "lines": {
+  "field": "which kind of anthropologist asks this?",
+  "field.c": "you find out by living with people, watching and asking",
+  "field.a": "you find out from things that people left, in the ground or in ruins",
+  "field.b": "it is about bones, genes, health or how humans came to be",
+  "field.l": "it is about words and ways of talking",
+  "field.r1": "old, but the question is about the human body",
+  "fair.time": "what is wrong with that?",
+  "fair.time.why": "every people has had just as many years to change; they may hunt in the morning and phone in the evening",
+  "fair.bank": "is that anthropology?",
+  "fair.bank.why": "anthropologists have studied banks, hospitals and online games",
+  "fair.three": "what is the trouble?",
+  "fair.three.why": "many anthropologists stay for months or years, learn the language, and still say: these people, at this time",
+  "fair.ask": "what does she do first?",
+  "fair.ask.why": "people have a right to know and to say no; anthropologists call it consent",
+  "fair.rice": "whose answer counts?",
+  "fair.rice.why": "a habit can have many sides; looking at all of them together is called holism",
+  "fair.dino": "what would you tell him?",
+  "fair.dino.why": "dinosaurs are studied in paleontology; they died out many millions of years before there were humans",
+  "fair.lunch": "what is it good for?",
+  "fair.lunch.why": "seen with fresh eyes, own habits turn out to be one way among many",
+  "fair.map": "what is fair?",
+  "fair.map.why": "they know what it means; much was once taken without asking, and many museums now work with such communities",
+  "fair.one": "what would be better?",
+  "fair.one.why": "say whom you asked; one person is one person"
+ }
+}

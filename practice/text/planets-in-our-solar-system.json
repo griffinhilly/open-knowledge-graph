@@ -1,0 +1,151 @@
+{
+ "title": "The eight planets",
+ "intro": "Your child is learning that eight planets go around the sun, four small rocky ones near it and four giants farther out, with huge gaps between them.",
+ "errors": {
+  "starts-at-the-end": {
+   "means": "Your child may have started from the end, or read the task the other way.",
+   "next": "Ask, \"Which of these comes before the others? Put a finger on it.\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may not be sure of this part yet, or may have tapped too fast.",
+   "next": "Tell the whole line in your own words, then have your child place these three."
+  },
+  "mixes-rocky-and-giant": {
+   "means": "Your child may not know this planet well, or may be going by its place in the row.",
+   "next": "Ask, \"Is it one of the first four from the sun, or one of the last four?\""
+  },
+  "counts-it-as-a-planet": {
+   "means": "Your child may think that everything round in space is a planet.",
+   "next": "Ask, \"Does it go around the sun itself? Is it one of the eight?\""
+  },
+  "leaves-a-planet-out": {
+   "means": "Your child may not know the name, or may think Earth is something else.",
+   "next": "Count the eight on your fingers together."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two names that belong together.",
+   "next": "Say both names and what is different about them. Then play again."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or may have tapped too fast.",
+   "next": "Read the clue again, and look the word up in the lesson together."
+  }
+ },
+ "tasks": {
+  "planets-in-order": {
+   "title": "Planets in order",
+   "about": "This checks whether your child can put planets in order, starting nearest the sun."
+  },
+  "rocky-giant-or-neither": {
+   "title": "Rocky, giant or neither",
+   "about": "This checks whether your child can sort rocky planets, giants and things that are not one of the eight."
+  },
+  "which-planet-is-it": {
+   "title": "Which planet",
+   "about": "This checks whether your child knows one sure thing about each planet."
+  },
+  "pace-the-planets": {
+   "title": "How far apart",
+   "materials": "You need {need}. Also {marks}, and a marker for the sun.",
+   "setup": "First, {safe}. Mark the sun at one end. From the sun to Earth is {unit}.",
+   "say": "\"Where do Jupiter and Neptune go? Put down your guess.\" Then mark them, counting from the sun in steps of {unit}: Mercury less than half, Venus a bit less than 1, Earth 1, Mars 1 and a half, Jupiter 5, Saturn 9 and a half, Uranus 19, Neptune 30. Ask, \"What surprises you? Why do books not draw it like this?\"",
+   "watch": [
+    {
+     "see": "Sees that the first four crowd together and the rest are far apart.",
+     "means": "Your child may have a true picture of the gaps.",
+     "next": "Ask, \"Neptune takes 165 years for one trip around the sun, and Earth takes one. Why so much longer?\""
+    },
+    {
+     "see": "Spaces them all the same.",
+     "means": "Most pictures show them that way.",
+     "next": "Measure one more: from Saturn to Uranus alone is as far as from the sun to Saturn."
+    },
+    {
+     "see": "Asks where Pluto goes.",
+     "means": "That is a good question.",
+     "next": "Say that it is a dwarf planet, about 40 steps out on average."
+    },
+    {
+     "see": "Asks how big the planets should be.",
+     "means": "At this size {small}.",
+     "next": "Keep the names on paper. Size has its own card."
+    }
+   ],
+   "safety": "Outdoors, stay away from cars and bikes. Indoors, put nothing on the stairs."
+  },
+  "draw-it-beside-earth": {
+   "title": "Draw it beside Earth",
+   "materials": "You need {sheet}, a pencil, a ruler, and a coin or cap about 2 centimeters wide.",
+   "setup": "Draw around the coin or cap. That is Earth, 2 centimeters wide.",
+   "say": "\"If Earth is this big, how wide is {planet}? Draw your guess.\" Then measure together. The answer: {answer}. Ask, \"What did you expect?\" Also tell your child this: {more}.",
+   "watch": [
+    {
+     "see": "The guess is close.",
+     "means": "Your child has a feeling for the sizes.",
+     "next": "Ask, \"Is a planet twice as wide only twice as big inside?\" The answer is no, much more."
+    },
+    {
+     "see": "Draws {planet} nearly the same size as Earth.",
+     "means": "Most pictures show them that way, to fit the page.",
+     "next": "Put a finger on each and ask, \"How many Earths fit side by side across it?\" The answer: {across}."
+    },
+    {
+     "see": "Asks about the sun.",
+     "means": "That is the best question of all.",
+     "next": "Say that the sun would be more than 2 meters wide, taller than a door."
+    },
+    {
+     "see": "Finds a circle hard to draw.",
+     "means": "That is about hands, not planets.",
+     "next": "Mark only the width with a line."
+    }
+   ],
+   "safety": "Small caps and coins are a choking risk for a child under 3 or one who mouths things."
+  },
+  "a-day-out-on-a-planet": {
+   "title": "A day on a planet",
+   "materials": "Paper and pencil, and the lesson, a book or a space agency web page.",
+   "setup": "Choose the planet: {planet}.",
+   "say": "\"We want to land on {planet} and stay for a day. What would happen to us? What would we need? What could no suit help with?\" Look up what you do not know. Useful facts: {facts}. Then your child writes or tells a short travel warning.",
+   "watch": [
+    {
+     "see": "Uses facts about the place, each with what it would do to a visitor.",
+     "means": "Your child can use what they know in a new place.",
+     "next": "Ask, \"How do we know that, if nobody has been there?\""
+    },
+    {
+     "see": "Lists facts and stops.",
+     "means": "That is a good start.",
+     "next": "Choose one and ask, \"So what would you feel?\""
+    },
+    {
+     "see": "Tells of aliens or an adventure.",
+     "means": "It is fun, and a story is fine.",
+     "next": "Ask, \"Which parts of your story do we know are true?\""
+    },
+    {
+     "see": "Says we could breathe there.",
+     "means": "That is natural, since we never need to think about air.",
+     "next": "Ask, \"Which planet has air that we can breathe?\" Only Earth."
+    }
+   ],
+   "safety": "A parent helps with any search on the internet."
+  }
+ },
+ "lines": {
+  "inner-seven": "Which is closest to the sun? Put that one before the others. Tap them in order. Then tap the check mark.",
+  "inner-seven.why": "From the sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+  "outer-seven": "Which is closest to the sun? Put that one before the others. Tap them in order. Then tap the check mark.",
+  "outer-seven.why": "From the sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+  "planet-kind": "Which kind is it? Tap one. Then tap the check mark.",
+  "planet-kind.rocky": "It is a rocky planet. It is near the sun and has hard ground.",
+  "planet-kind.giant": "It is a giant planet, far from the sun. It has no hard ground.",
+  "planet-kind.none": "It is not one of the eight. It is another kind of thing.",
+  "planet-facts": "Which planet fits the clue? Tap one. Then tap the check mark.",
+  "planet-facts.why": "Each planet has something that no other planet has.",
+  "planet-kind.sun": "It is not a planet. The sun is a star.",
+  "planet-kind.moon": "It is not a planet. The moon goes around Earth.",
+  "planet-kind.pluto": "It is not one of the eight. Pluto is a dwarf planet.",
+  "planet-kind.comet": "It is not a planet. A comet is a lump of ice and dust."
+ }
+}

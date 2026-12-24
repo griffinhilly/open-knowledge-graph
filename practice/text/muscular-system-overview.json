@@ -1,0 +1,143 @@
+{
+ "title": "Muscles",
+ "intro": "Your child is learning that there are three kinds of muscle: the kind you steer, the smooth kind in the stomach, gut and blood vessels, and heart muscle. A muscle can only pull, and muscles work also when nothing moves.",
+ "errors": {
+  "thinks-all-muscles-obey": {
+   "means": "Your child may think of muscles only as arms and legs.",
+   "next": "Ask, \"Can you tell your stomach to stop?\""
+  },
+  "thinks-only-big-moves-count": {
+   "means": "Your child may think only strong moves are muscle work.",
+   "next": "Say, \"Try it. Do it now, then stop it. Who decided?\""
+  },
+  "thinks-muscles-push": {
+   "means": "Pushing a door feels like a muscle pushing.",
+   "next": "Say, \"Muscles only pull.\" Have your child feel the back of the upper arm while pushing."
+  },
+  "thinks-still-is-rest": {
+   "means": "Your child may link muscles with moving only.",
+   "next": "Have your child stand on one foot beside a wall and feel the lower leg."
+  },
+  "picks-an-odd-reason": {
+   "means": "Your child may not link muscle, nerve and bone yet.",
+   "next": "Ask, \"What pulls here, and what does it pull on?\""
+  },
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and say what makes it belong there."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two neighbors.",
+   "next": "Say in one sentence what each of the two does."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet.",
+   "next": "Find it in a picture or a book and say its job aloud."
+  }
+ },
+ "tasks": {
+  "you-or-by-itself": {
+   "title": "You or by itself?",
+   "about": "This checks whether your child can tell what they can steer from what runs by itself."
+  },
+  "muscle-words": {
+   "title": "Muscle words",
+   "about": "This checks whether your child can link the parts to their jobs."
+  },
+  "why-do-they": {
+   "title": "Why do they?",
+   "about": "This checks whether your child can give the reason for what a muscle does."
+  },
+  "who-holds-me-up": {
+   "title": "Who holds me up?",
+   "materials": "You need {need}.",
+   "setup": "Say, \"This looks like doing nothing.\" Then your child does this: {pose}.",
+   "say": "Before you start, ask, \"Which muscles have work to do here? Guess three.\" Do it for about ten slow breaths, breathing as usual, then rest. Feel with a hand and ask, \"Where does it get hard?\" Some that work: {work}. Ask, \"What would happen if all of them let go?\" One answer: {fold}.",
+   "watch": [
+    {
+     "see": "Finds muscles that work without moving anything.",
+     "means": "Your child may see that muscles hold as well as move.",
+     "next": "Ask, \"Which muscles hold your head up while you read?\""
+    },
+    {
+     "see": "Says nothing works, as nothing moves.",
+     "means": "That is very common.",
+     "next": "Say, \"Let us make it a bit longer. Where do you feel it first?\""
+    },
+    {
+     "see": "Holds their breath.",
+     "means": "Your child does so when it is hard.",
+     "next": "Say, \"Breathe and talk while you do it.\""
+    },
+    {
+     "see": "Wants to know who can do it longest.",
+     "means": "Your child likes a contest.",
+     "next": "Say, \"We only want to find out which muscles work. Stop when it feels tired.\""
+    },
+    {
+     "see": "Sways or trembles a little.",
+     "means": "That is usual, since muscles on all sides correct all the time.",
+     "next": "Ask, \"Which side is pulling now?\""
+    }
+   ],
+   "safety": "Stop when it feels tired or anything hurts, and make no contest of it. Stand near a wall or a heavy table. Clear the floor, and wear no socks on a slippery floor. Keep an easy pace, so your child can still talk in sentences. A sitting version counts just as much. Stop if your child is dizzy, unwell, very short of breath or anything hurts. If a doctor has set limits, follow that plan. If there is chest pain while moving, or your child's heart races at rest, stop and call the doctor now. If your child passes out while moving or struggles for each breath, call 911."
+  },
+  "who-is-in-charge": {
+   "title": "Who is in charge?",
+   "materials": "Nothing, or a sheet of paper for a table with three columns.",
+   "setup": "Make three columns: I decide, runs by itself, and both. Today's movement is {move}.",
+   "say": "Ask first, \"Which column?\" Test one: \"Can you do it now, when you want?\" Test two: your child does something else, such as telling you about a book. Ask, \"Does it go on without you?\" One answer: {answer}. Ask, \"What is it good for?\" Some answers: {good}.",
+   "watch": [
+    {
+     "see": "Uses both tests and finds both.",
+     "means": "Your child may see that some muscles have two ways of being run.",
+     "next": "Look for another one, such as swallowing, moving the eyes or standing."
+    },
+    {
+     "see": "Goes by the first test only.",
+     "means": "Your child forgets to look when not thinking of it.",
+     "next": "Talk about something else for a minute while you watch."
+    },
+    {
+     "see": "Cannot stop thinking about the breath.",
+     "means": "That is common, and it passes.",
+     "next": "Change to another movement, or go and do something else."
+    },
+    {
+     "see": "Tries to hold out as long as possible.",
+     "means": "Your child takes it for a contest.",
+     "next": "Stop it kindly. There is no holding of the breath and no staring contest."
+    }
+   ],
+   "safety": "No holding of the breath and no staring until the eyes hurt. Take ordinary breaths, and stop if your child feels dizzy or tingly."
+  }
+ },
+ "lines": {
+  "steer": "Do you decide this movement, or does it run by itself? Tap one. Then tap the check mark.",
+  "steer.you": "Most people can start and stop it when they want. This is skeletal muscle.",
+  "steer.auto": "It goes on without a decision from you, asleep or awake. This is smooth muscle or heart muscle.",
+  "steer.eye": "A ring of smooth muscle in the eye does that by itself when light falls in.",
+  "steer.goose": "A tiny smooth muscle at each hair pulls by itself when you are cold or get a fright.",
+  "steer.pipe": "You decide to swallow. After that the food pipe takes over by itself.",
+  "mword": "Which one has this job? Tap one. Then tap the check mark.",
+  "mword.why": "Say the job and the name together. Touch the place if it is under your skin.",
+  "mwhy.pair": "Why is the second one needed? Tap one. Then tap the check mark.",
+  "mwhy.pair.why": "A muscle can only pull. To go the other way, another one has to pull from the other side.",
+  "mwhy.shiver": "What are the muscles doing? Tap one. Then tap the check mark.",
+  "mwhy.shiver.why": "Working muscles give off heat. Shivering is quick small pulls that warm the body. If somebody who shivers is confused, slurs words or is very sleepy, tell a grown-up at once and call 911.",
+  "mwhy.stand": "What are the leg muscles doing? Tap one. Then tap the check mark.",
+  "mwhy.stand.why": "Bones alone would fold at the joints. Muscles pull on both sides and keep them steady.",
+  "mwhy.book": "Why does it get tired? Tap one. Then tap the check mark.",
+  "mwhy.book.why": "A muscle can pull without getting shorter. That uses energy too.",
+  "mwhy.heart": "How can it go on? Tap one. Then tap the check mark.",
+  "mwhy.heart.why": "Heart muscle hardly tires. After each squeeze it lets go for a moment while blood flows in.",
+  "mwhy.brain": "What told the muscle to pull? Tap one. Then tap the check mark.",
+  "mwhy.brain.why": "The brain sends the signal and a nerve brings it. The muscle pulls, and the tendon passes the pull on to the bone.",
+  "mwhy.door": "How does that go together? Tap one. Then tap the check mark.",
+  "mwhy.door.why": "A muscle on the back of the upper arm pulls. The arm gets straight, and the hand moves the door.",
+  "mwhy.stomach": "What moves it along inside you? Tap one. Then tap the check mark.",
+  "mwhy.stomach.why": "The walls of stomach and gut have muscle of their own. It squeezes in waves, without you.",
+  "mwhy.wheel": "Which muscles work hardest? Tap one. Then tap the check mark.",
+  "mwhy.wheel.why": "Her arms bend and straighten again and again. Each way needs muscles that pull."
+ }
+}

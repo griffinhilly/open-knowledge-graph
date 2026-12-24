@@ -1,0 +1,161 @@
+{
+ "title": "Playdough and clay",
+ "intro": "Your child is learning that soft dough keeps the shape it is pushed into, and that different hand moves make different shapes. Squashing it and starting over is part of the work. Playdough is mostly used again, while some clay dries or is baked hard and can be kept.",
+ "errors": {},
+ "tasks": {
+  "only-this-part": {
+   "title": "Only this part",
+   "materials": "You need playdough or soft clay, a piece as big as your fist, and a table or tray.",
+   "setup": "No tools today. Start with {start}.",
+   "say": "\"I wonder what {part} can do to this.\" Then wait and watch. Your child may bring in the rest of the hand at any time.",
+   "watch": [
+    {
+     "see": "Pokes, presses, drags or pinches.",
+     "means": "Your child is finding out what the dough does.",
+     "next": "Say what you see, such as a hole, a dent or a flat place."
+    },
+    {
+     "see": "Makes a thing with a name.",
+     "means": "Your child has an idea.",
+     "next": "Follow it and forget the game."
+    },
+    {
+     "see": "Only squeezes, again and again.",
+     "means": "The feel may be the best part.",
+     "next": "Leave your child to it. There is nothing else to get to."
+    },
+    {
+     "see": "Does not want to touch it.",
+     "means": "Some children dislike the feel.",
+     "next": "Offer a spoon to press with, or lay a thin cloth over the dough."
+    }
+   ],
+   "safety": "Use shop-bought playdough, or homemade from a recipe that cooks the dough. Never use dough made with raw flour, because it can carry germs and hands go to mouths. Playdough is not for eating, and homemade dough is very salty. Use clay that is ready-mixed, damp and sold for children. Wipe up dried clay with a wet cloth and do not sweep, because the dust is bad to breathe. Keep dough away from pets, because the salt can make them very ill. Many doughs contain wheat, so check for allergy. Small pieces are a choking risk for a child under 3 or one who mouths things. Wash hands after."
+  },
+  "how-do-we-get-there": {
+   "title": "How do we get there",
+   "materials": "You need playdough or soft clay, and a table.",
+   "setup": "Before your child comes, make {form} and put it where they can see it. Give your child a plain lump.",
+   "say": "\"Can you make this lump {form} too?\" Wait and let your child try. If they are stuck, do this slowly with your own lump: {move}. It worked if {test}. Lopsided is fine, and so is another way of getting there.",
+   "watch": [
+    {
+     "see": "Finds a move that works.",
+     "means": "Your child may know what that move does.",
+     "next": "Ask for a tiny one, or a giant one."
+    },
+    {
+     "see": "Tries, and it stays a lump.",
+     "means": "The move may be new.",
+     "next": "Say the move while you both do it."
+    },
+    {
+     "see": "Makes something else.",
+     "means": "Your child has another idea for today.",
+     "next": "Ask nothing and watch."
+    },
+    {
+     "see": "It falls apart.",
+     "means": "The dough may be dry.",
+     "next": "Knead in a few drops of water together."
+    }
+   ],
+   "safety": "Use shop-bought playdough, or homemade from a recipe that cooks the dough. Never use dough made with raw flour, because it can carry germs and hands go to mouths. Playdough is not for eating, and homemade dough is very salty. Use clay that is ready-mixed, damp and sold for children. Wipe up dried clay with a wet cloth and do not sweep, because the dust is bad to breathe. Keep dough away from pets, because the salt can make them very ill. Many doughs contain wheat, so check for allergy. Small pieces are a choking risk for a child under 3 or one who mouths things. Wash hands after.",
+   "values": {
+    "round and round between two flat hands": "roll it around and around between two flat hands",
+    "back and forth on the table under a flat hand": "roll it back and forth on the table under a flat hand",
+    "push a thumb into a ball, then pinch round the edge": "push a thumb into a ball, then pinch around the edge",
+    "it got longer and thinner": "it has become longer and thinner"
+   }
+  },
+  "will-it-hold": {
+   "title": "Will it hold",
+   "materials": "You need playdough or soft clay, and a table.",
+   "setup": "Make these together: {one}, and {two}.",
+   "say": "\"Can you join these so they stay together?\" Let your child join them. Then lift it slowly by {lift}. \"What happened? What could make it stronger?\" One way that works is to press hard, then smooth the dough over the crack all the way around. If it tears somewhere else, the join held, so use less dough. With clay, scratch and wet both sides first.",
+   "watch": [
+    {
+     "see": "Presses, then smooths over the crack.",
+     "means": "Your child has a way to join.",
+     "next": "Add one more part."
+    },
+    {
+     "see": "Sets one on the other and lifts.",
+     "means": "Touching may look like joined.",
+     "next": "Say, \"It was only resting. Press here.\""
+    },
+    {
+     "see": "It falls, and your child laughs or drops it again.",
+     "means": "The falling is a good game.",
+     "next": "Drop it a few times, then ask how to stop it."
+    },
+    {
+     "see": "It falls, and your child is upset.",
+     "means": "Your child may have had a clear plan.",
+     "next": "Ask, \"Shall we fix it together, or leave it?\""
+    }
+   ],
+   "safety": "Use shop-bought playdough, or homemade from a recipe that cooks the dough. Never use dough made with raw flour, because it can carry germs and hands go to mouths. Playdough is not for eating, and homemade dough is very salty. Use clay that is ready-mixed, damp and sold for children. Wipe up dried clay with a wet cloth and do not sweep, because the dust is bad to breathe. Keep dough away from pets, because the salt can make them very ill. Many doughs contain wheat, so check for allergy. Small pieces are a choking risk for a child under 3 or one who mouths things. Wash hands after.",
+   "values": {
+    "a ball small enough to close your fist round": "a ball small enough to close your fist around"
+   }
+  },
+  "stand-up-by-itself": {
+   "title": "Stand up by itself",
+   "materials": "You need playdough or soft clay, and {ruler} to compare with.",
+   "setup": "Work on a table or tray. Use a lump at least as big as your fist, pressed down so that it is lower than {ruler}.",
+   "say": "\"Can you make something that stands up?\" Then: \"Make it as tall as this.\" Show {ruler}. It can be anything. It counts if it stands while you count to five, because soft dough sags after a while. When it leans or falls, ask: \"What could you change?\"",
+   "watch": [
+    {
+     "see": "Makes the bottom wider or the top smaller.",
+     "means": "Your child changed the plan to suit the dough.",
+     "next": "Ask, \"Could it hold something on top?\""
+    },
+    {
+     "see": "Builds the same way each time and it falls.",
+     "means": "Your child has one plan so far.",
+     "next": "Look at it together and ask, \"Which end is thicker?\""
+    },
+    {
+     "see": "Holds it up by hand.",
+     "means": "Your child knows it will fall.",
+     "next": "Say, \"Your hand is helping. What could do that job?\""
+    },
+    {
+     "see": "Says it wants to be lying down.",
+     "means": "A fair answer.",
+     "next": "Agree. It can lie down."
+    }
+   ],
+   "safety": "Use shop-bought playdough, or homemade from a recipe that cooks the dough. Never use dough made with raw flour, because it can carry germs and hands go to mouths. Playdough is not for eating, and homemade dough is very salty. Use clay that is ready-mixed, damp and sold for children. Wipe up dried clay with a wet cloth and do not sweep, because the dust is bad to breathe. Keep dough away from pets, because the salt can make them very ill. Many doughs contain wheat, so check for allergy. Small pieces are a choking risk for a child under 3 or one who mouths things. Wash hands after."
+  },
+  "one-lump-three-lives": {
+   "title": "One lump, many things",
+   "materials": "You need one lump of playdough or soft clay for each of you.",
+   "setup": "You each make anything at all {way}.",
+   "say": "\"This lump can be something else now. What could it turn into?\" Change it without starting from a ball: push, pull, add. Do it once more. Then ask: \"Keep it for today, or squash it?\"",
+   "watch": [
+    {
+     "see": "Changes a bit at a time.",
+     "means": "Your child sees new things in the old shape.",
+     "next": "Say what stayed the same and what changed."
+    },
+    {
+     "see": "Squashes it flat and starts over.",
+     "means": "A good way too.",
+     "next": "Do the same with yours."
+    },
+    {
+     "see": "Does not want to change it.",
+     "means": "This one matters to your child.",
+     "next": "Keep it and use another lump. A photo helps if the dough is needed."
+    },
+    {
+     "see": "Tells what it is as it changes.",
+     "means": "Words and hands are working together.",
+     "next": "Listen."
+    }
+   ],
+   "safety": "Use shop-bought playdough, or homemade from a recipe that cooks the dough. Never use dough made with raw flour, because it can carry germs and hands go to mouths. Playdough is not for eating, and homemade dough is very salty. Use clay that is ready-mixed, damp and sold for children. Wipe up dried clay with a wet cloth and do not sweep, because the dust is bad to breathe. Keep dough away from pets, because the salt can make them very ill. Many doughs contain wheat, so check for allergy. Small pieces are a choking risk for a child under 3 or one who mouths things. Wash hands after."
+  }
+ }
+}

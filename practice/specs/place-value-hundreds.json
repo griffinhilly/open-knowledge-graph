@@ -1,0 +1,265 @@
+{
+ "topic": "place-value-hundreds",
+ "understand": {
+  "ten": "ten tens are one hundred, just as ten ones are one ten",
+  "three": "a number with three digits tells hundreds, tens and ones, from the left",
+  "zero": "an empty place needs a 0: 307 is not 37",
+  "hear": "we say three hundred seven and write 307, not 3007"
+ },
+ "can": {
+  "hear": {
+   "claim": "produce",
+   "does": "writes a three-digit number that is heard"
+  },
+  "join": {
+   "claim": "produce",
+   "does": "puts hundreds, tens and ones together"
+  },
+  "cross": {
+   "claim": "produce",
+   "does": "counts by tens past a hundred"
+  },
+  "build": {
+   "claim": "explain",
+   "does": "builds a hundred from ten tens"
+  },
+  "zero": {
+   "claim": "transfer",
+   "does": "finds all numbers from three digits when one is 0"
+  }
+ },
+ "errors": {
+  "writes-what-it-hears": {
+   "looks": "writes 3007 for three hundred seven",
+   "suggests": "may write each part in full as it is heard",
+   "next": "write 300, then lay the 7 on the last 0"
+  },
+  "turns-two-digits-round": {
+   "looks": "writes the last two digits the other way round",
+   "suggests": "may be a slip, or may write the ones first",
+   "next": "read aloud what is written: is it what you heard?"
+  },
+  "drops-the-empty-place": {
+   "looks": "leaves the 0 out: 37 for 307",
+   "suggests": "may not see that an empty place needs a 0",
+   "next": "draw three boxes: hundreds, tens, ones; what goes in the empty one?"
+  },
+  "mixes-teen-and-ten": {
+   "looks": "mixes up 13 and 30, 14 and 40",
+   "suggests": "may hear -teen and -ty alike",
+   "next": "say both slowly"
+  },
+  "writes-the-parts-in-a-row": {
+   "looks": "writes 30040 for 300 + 40",
+   "suggests": "may write each part in full, one after the other",
+   "next": "lay the 40 on the last two zeros of 300"
+  },
+  "keeps-the-order-it-sees": {
+   "looks": "writes the digits in the order shown",
+   "suggests": "may not look at how large each part is",
+   "next": "ask: which part is the largest? it goes first"
+  },
+  "counts-on-by-one": {
+   "looks": "goes on by one",
+   "suggests": "may not look at how far it is from one number to the next",
+   "next": "ask: how much is added each time?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "goes back where the row goes on, or on where it goes back",
+   "suggests": "may have read the row from the right",
+   "next": "read it aloud from the left"
+  },
+  "gives-the-step": {
+   "looks": "types the step, not the missing number",
+   "suggests": "may have answered: how much is added?",
+   "next": "say: good, that is the step; now use it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "write-the-number-you-hear",
+   "can": "hear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "hearNumber",
+   "params": {
+    "size": [
+     3,
+     3
+    ],
+    "zero": 0.5
+   },
+   "items": 8
+  },
+  {
+   "id": "put-the-parts-together",
+   "can": "join",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "buildNumber",
+   "params": {
+    "size": [
+     3,
+     3
+    ],
+    "mixed": true,
+    "zero": 0.5
+   },
+   "items": 8
+  },
+  {
+   "id": "by-tens-past-the-hundred",
+   "can": "cross",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "numberRule",
+   "params": {
+    "kinds": [
+     "add",
+     "take"
+    ],
+    "step": [
+     10,
+     10
+    ],
+    "max": 400,
+    "missing": true,
+    "turn": 1
+   },
+   "items": 8
+  },
+  {
+   "id": "ten-tens-are-a-hundred",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 120,
+      "s": 12,
+      "m": "1 hundred and 2 tens"
+     },
+     {
+      "n": 150,
+      "s": 15,
+      "m": "1 hundred and 5 tens"
+     },
+     {
+      "n": 210,
+      "s": 21,
+      "m": "2 hundreds and 1 ten"
+     },
+     {
+      "n": 200,
+      "s": 20,
+      "m": "2 hundreds and no tens"
+     }
+    ]
+   },
+   "materials": "squared paper | blunt scissors | pencil",
+   "setup": "cut strips of ten squares together, {s} of them",
+   "ask": "ask first: how many squares are on all these strips? make a guess | child counts by tens and lays ten strips side by side: that is a big square of a hundred | ask: how many hundreds do you get? how many strips are left? | write the number | ask: how many strips would 300 need? | answer: {n}: {m}; 300 needs 30 strips",
+   "watch": [
+    {
+     "see": "counts 90, 100, 110 with no stop",
+     "means": "goes past the hundred safely",
+     "next": "ask: counting by tens, what comes after 190?"
+    },
+    {
+     "see": "says 90, 100, 200",
+     "means": "may jump to hundreds after 100",
+     "next": "lay one more strip beside the big square: how many squares were added?"
+    },
+    {
+     "see": "counts the squares one by one",
+     "means": "sure, but slow",
+     "next": "ask: how many are on one strip? do you have to count each one?"
+    },
+    {
+     "see": "writes a 0 for the ones",
+     "means": "may see that no single squares are left",
+     "next": "ask: what would change with one single square more?"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down | small pieces: choking risk for a child under 3 or one who mouths things; count them out and back in"
+  },
+  {
+   "id": "three-cards-one-is-zero",
+   "can": "zero",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "3, 0 and 7",
+      "a": "307, 370, 703 and 730",
+      "b": "730",
+      "s": "307"
+     },
+     {
+      "d": "5, 0 and 2",
+      "a": "205, 250, 502 and 520",
+      "b": "520",
+      "s": "205"
+     },
+     {
+      "d": "8, 0 and 4",
+      "a": "408, 480, 804 and 840",
+      "b": "840",
+      "s": "408"
+     }
+    ]
+   },
+   "materials": "three small cards with the digits {d}, one on each, a line under each to show which way up | paper and pencil",
+   "setup": "cards face up, mixed",
+   "ask": "say: make numbers with three digits, using all three cards | child writes each one and says it aloud | ask: do you have them all? how do you know? | ask: which is the largest, which the smallest? | ask: what happens when the 0 stands in front? | answer: {a} | largest {b}, smallest {s} | with the 0 in front only two digits count",
+   "watch": [
+    {
+     "see": "goes by the first digit: all with this one, then all with that one",
+     "means": "has a plan for finding them all",
+     "next": "ask: how many would there be with no 0 among the cards?"
+    },
+    {
+     "see": "says that 0 can be left out",
+     "means": "may think that zero does nothing",
+     "next": "take the 0 away from {s}: what do you read now?"
+    },
+    {
+     "see": "reads the number digit by digit",
+     "means": "may not say hundreds yet",
+     "next": "say: read it with the word hundred"
+    },
+    {
+     "see": "finds two or three of them",
+     "means": "may be moving cards at random",
+     "next": "ask: which card can stand first?"
+    }
+   ],
+   "safety": "paper cards: small pieces: choking risk for a child under 3 or one who mouths things; count them out and back in"
+  }
+ ],
+ "left_out": {
+  "what one digit is worth, 24 tens in 245": "place-value-hundreds-2nd",
+  "which of two is more": "comparing-ordering-three-digit-numbers-2nd",
+  "counting by hundreds": "skip-counting-by-100s"
+ },
+ "sources": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4445456 (summary only)",
+  "https://www.oise.utoronto.ca/robertson/blog/using-clinical-interviews-uncover-students-place-value-misconceptions-2022-08-29"
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "title": "Making connections while reading",
+ "intro": "Your child is learning to link what they read to something they know, and to use the link to understand the people and what happens.",
+ "errors": {
+  "mixes-the-kinds": {
+   "means": "Your child may not have asked where the thought goes.",
+   "next": "Ask, \"Did the reader live it, meet it in a story, or learn it about the world?\""
+  },
+  "goes-by-my-and-i": {
+   "means": "Your child may go by one small word.",
+   "next": "Ask, \"Is it about the reader's life, or about a story or a fact?\""
+  },
+  "surface-only": {
+   "means": "Your child may be happy to have found something the same.",
+   "next": "Ask, \"Does it tell you how they feel, or why they do it?\""
+  },
+  "drifts-away": {
+   "means": "Thoughts wander, and that is normal.",
+   "next": "Ask, \"And how does that help with this scene?\""
+  },
+  "own-life-over-the-text": {
+   "means": "Your child may expect others to feel the same.",
+   "next": "Read it again together. Ask, \"What do they do?\""
+  }
+ },
+ "tasks": {
+  "where-does-the-thought-go": {
+   "title": "Where does it go?",
+   "about": "This checks whether your child can tell links to their own life, to another story and to the world apart."
+  },
+  "does-it-help": {
+   "title": "Does it help?",
+   "about": "This checks whether your child can pick the link that explains the scene."
+  },
+  "reminds-me-so": {
+   "title": "Reminds me, so",
+   "materials": "None.",
+   "setup": "Read or tell this: {text} You go first with a light link of your own.",
+   "say": "\"Say: this reminds me of ..., so I think ...\" Your child does one too, from a book, a film, what they know, or their own life if they like. The second half matters: so I think that she ... One that helps: {one}. Then go back to the text. Ask, \"Do the words still fit?\"",
+   "watch": [
+    {
+     "see": "Ends with so I think, and it fits the text.",
+     "means": "Your child may be using a link to understand.",
+     "next": "Try it on the next page of any book."
+    },
+    {
+     "see": "Finds something the same and stops there.",
+     "means": "That is the usual first step.",
+     "next": "Ask, \"So what do you think about the person in the story?\""
+    },
+    {
+     "see": "Tells a long story of their own.",
+     "means": "Your child likes to share. Enjoy it.",
+     "next": "Then ask, \"And what does it tell us about the text?\""
+    },
+    {
+     "see": "Thinks of nothing, or passes.",
+     "means": "That is fine. Not every line links to something.",
+     "next": "Do another one yourself, or ask, \"What would you like to know about it?\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Your child may always pass, or use a book, a film or something they know. Do not ask for more than your child offers. Keep to light things."
+  },
+  "two-readers-one-page": {
+   "title": "Two readers, one page",
+   "materials": "Paper and two pencils.",
+   "setup": "Choose a short piece: {from}. Read it together.",
+   "say": "\"We each write or draw one thing it makes us think of, without showing. Nobody has to write something private.\" Show both. Ask, \"Which kind is it: own life, another story, the world? What does yours explain? What does mine explain? Could we know from the text who is nearer?\" End by reading the piece once more.",
+   "watch": [
+    {
+     "see": "Sees that both links help in different ways.",
+     "means": "Your child may be learning that readers bring different things.",
+     "next": "Ask a third person for theirs."
+    },
+    {
+     "see": "Says that yours is wrong.",
+     "means": "Your child may look for one right answer.",
+     "next": "Ask, \"Which words of the text go against it?\""
+    },
+    {
+     "see": "Copies yours.",
+     "means": "Your child may be unsure.",
+     "next": "Next time your child shows first."
+    },
+    {
+     "see": "You both have the same.",
+     "means": "That is also a nice find.",
+     "next": "Look for a second one of another kind."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Your child may always pass, or use a book, a film or something they know. Do not ask for more than your child offers. Keep to light things."
+  },
+  "not-like-at-home": {
+   "title": "Not like at home",
+   "materials": "None.",
+   "setup": "Read or tell this: {text}",
+   "say": "Ask, \"What would you think or feel there? What do they feel? Which words show it?\" Here: {they}. Ask, \"Why might it be different for them?\" What we would need to know: {know}. Say, \"A link can also be: this is not like my life, so I have to look closely.\"",
+   "watch": [
+    {
+     "see": "Lets the words of the text decide.",
+     "means": "Your child may be able to use their own life without getting stuck in it.",
+     "next": "Ask, \"When did somebody think the wrong thing about you because of their own life?\" Pick a light one, or your child may pass."
+    },
+    {
+     "see": "Says how it is at home and gives that to them.",
+     "means": "That is a natural first step.",
+     "next": "Read the line again that shows it."
+    },
+    {
+     "see": "Finds them strange.",
+     "means": "What is new often is.",
+     "next": "Ask, \"What in our home might seem strange to them?\""
+    },
+    {
+     "see": "Knows something about such a place.",
+     "means": "That is a gift for the talk.",
+     "next": "Let your child explain it to you."
+    }
+   ],
+   "safety": "Your child may always pass, or use a book, a film or something they know. Do not ask for more than your child offers. Keep to light things. Real ice on a river or a lake can break. Nobody steps on it unless a grown-up who knows it says so."
+  }
+ },
+ "lines": {
+  "kind": "While reading, somebody thinks this. What is the story linked to? Tap one. Then tap the check mark.",
+  "kind.s": "The thought goes to something the reader has lived, or to people the reader knows.",
+  "kind.t": "The thought goes to another story: a book, a tale, a film, a comic or a poem.",
+  "kind.w": "The thought goes to something true about the world outside.",
+  "helps.stage": "Which thought helps you most to understand this? Tap one. Then tap the check mark.",
+  "helps.stage.why": "The thought is about cold hands before a race, so Ama is most likely nervous. The curtain and the name tell us nothing about her.",
+  "helps.dog": "Which thought helps you most to understand this? Tap one. Then tap the check mark.",
+  "helps.dog.why": "The waiting cat helps us see that the dog misses Ben.",
+  "helps.bird": "Which thought helps you most to understand this? Tap one. Then tap the check mark.",
+  "helps.bird.why": "Miners once took small birds along. Bad air harmed the birds before the people. So now we know why he shouts.",
+  "helps.bread": "Which thought helps you most to understand this? Tap one. Then tap the check mark.",
+  "helps.bread.why": "Other tales make us expect that the old woman will help him later.",
+  "helps.bench": "Which thought helps you most to understand this? Tap one. Then tap the check mark.",
+  "helps.bench.why": "The slow hands show how alone he feels. That is what this thought is about.",
+  "helps.rain": "Which thought helps you most to understand this? Tap one. Then tap the check mark.",
+  "helps.rain.why": "They dance, so they are glad. What we feel about rain is not what they feel.",
+  "helps.ship": "Which thought helps you most to understand this? Tap one. Then tap the check mark.",
+  "helps.ship.why": "With less weight it floats higher. That is why he gives up the guns.",
+  "helps.letter": "Which thought helps you most to understand this? Tap one. Then tap the check mark.",
+  "helps.letter.why": "It helps us guess that he is thinking of the past.",
+  "helps.plate": "Which thought helps you most to understand this? Tap one. Then tap the check mark.",
+  "helps.plate.why": "It explains why she looks away: she is hiding something."
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "title": "Adaptations",
+ "intro": "Your child is learning that an adaptation is a feature or an inborn behavior that helped its owners survive and have young, so it became usual. No animal or plant changes its body because it wants or needs to.",
+ "errors": {
+  "believes-the-cartoon": {
+   "means": "Your child may think a chameleon can match any background, as films show.",
+   "next": "Say: \"Its usual color hides it well. The big changes are mostly signals.\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or may have tapped too fast.",
+   "next": "Read the clue again. Look the word up in the lesson together."
+  },
+  "mixes-learning-and-adaptation": {
+   "means": "Your child may mix up what is learned and what is inborn. The everyday word adapt means getting used to something.",
+   "next": "Ask, \"Will its young be born knowing it?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two names that belong together.",
+   "next": "Say both names and what is different about them. Then play again."
+  },
+  "thinks-animals-change-on-purpose": {
+   "means": "Your child may think it changed because it wanted, needed or used something. This is the most common idea about adaptation, in people of all ages.",
+   "next": "Ask, \"Did one animal change, or were there more of one sort later?\""
+  },
+  "thinks-everything-is-an-adaptation": {
+   "means": "Your child may think each feature must have a purpose.",
+   "next": "Ask, \"What is the sound of your heartbeat good for?\""
+  },
+  "thinks-helpful-means-helpful-everywhere": {
+   "means": "Your child may not be thinking of the place.",
+   "next": "Ask, \"Would you want a fur coat in summer?\""
+  },
+  "thinks-only-body-parts-count": {
+   "means": "Your child may think of body parts only and leave out inborn behavior.",
+   "next": "Ask, \"Who taught the turtles?\""
+  },
+  "thinks-only-wishing-changes": {
+   "means": "Your child may think that change needs a plan.",
+   "next": "Ask, \"Who got eaten more often?\""
+  }
+ },
+ "lines": {
+  "what-helps": "Which body part is good for this? Tap one. Then tap the check mark.",
+  "what-helps.flip": "What is this body part good for? Tap one. Then tap the check mark.",
+  "what-helps.why": "Living things, animals or plants, with this part left more young. So it was passed on over many generations.",
+  "adapt-why.sooty-trees": "What will you find after many generations? Tap one. Then tap the check mark.",
+  "adapt-why.sooty-trees.why": "The pale moths were eaten more often, so the dark ones left more young. No moth changed itself.",
+  "adapt-why.long-necks": "How did long necks become usual? Tap one. Then tap the check mark.",
+  "adapt-why.long-necks.why": "A longer neck reached more food or won more fights. The young got it from their parents, over very many generations.",
+  "adapt-why.cold-week": "What will happen to its skin? Tap one. Then tap the check mark.",
+  "adapt-why.cold-week.why": "Needing something does not make it appear.",
+  "adapt-why.red-blood": "What is the red color good for? Tap one. Then tap the check mark.",
+  "adapt-why.red-blood.why": "The iron is useful. The red color comes along with it and does not need a use of its own.",
+  "adapt-why.thick-fur-hot": "What about its thick fat now? Tap one. Then tap the check mark.",
+  "adapt-why.thick-fur-hot.why": "A body part can help in one place and harm in another.",
+  "adapt-why.turtle-run": "Is that an adaptation? Tap one. Then tap the check mark.",
+  "adapt-why.turtle-run.why": "They are born doing it, and those that did it reached the water. Bright lamps on a beach can lead them the wrong way.",
+  "adapt-why.trained-dog": "Is that an adaptation? Tap one. Then tap the check mark.",
+  "adapt-why.trained-dog.why": "An adaptation is passed on to the young. A trick is not.",
+  "adapt-why.chameleon": "What are its color changes mostly for? Tap one. Then tap the check mark.",
+  "adapt-why.chameleon.why": "Its usual color already hides it well. The big changes are mostly signals to others, and dark skin takes up more warmth.",
+  "adapt-why.cave-fish": "How did that come about? Tap one. Then tap the check mark.",
+  "adapt-why.cave-fish.why": "In the light, a fish that sees badly leaves fewer young. In a dark cave that is no loss, and eyes cost food to grow."
+ },
+ "tasks": {
+  "what-is-it-good-for": {
+   "title": "Part and purpose",
+   "about": "This checks whether your child can link a body part with what it is good for."
+  },
+  "how-it-came-about": {
+   "title": "How it came about",
+   "about": "This checks whether your child can explain how a feature became usual without saying an animal wished for it."
+  },
+  "four-rounds": {
+   "title": "Be the hungry bird",
+   "materials": "You need {cloth}, thirty {c1}, thirty {c2}, all scraps as big as a thumbnail, and a clock with seconds.",
+   "setup": "Scatter ten of each on the background while your child, the hunter, looks away. Keep the rest as young ones.",
+   "say": "\"You are the bird. Pick up ten as fast as you can, one at a time, always the first you see.\" Count what is left of each. \"Every one that is left gets one young of its own color.\" Put those in, mix and scatter again. Do four rounds and write down the numbers. Ask, \"What happened to the group? Did any single scrap change?\" Usual result: {res}. Answer: nobody changed. The group changed, because some were eaten more often. Then ask, \"What if we put them on another cloth now?\"",
+   "watch": [
+    {
+     "see": "Says the group changed, not the single scrap.",
+     "means": "Your child may have the main idea.",
+     "next": "Ask, \"Who decided that this color should win?\" The answer is nobody."
+    },
+    {
+     "see": "Says the scraps learned to hide.",
+     "means": "Your child may be talking as if the scraps could do something.",
+     "next": "Pick one up and ask, \"Is it another color than before?\""
+    },
+    {
+     "see": "The numbers stay even.",
+     "means": "The hunter was too careful, or the colors are too easy to see.",
+     "next": "Step back and take less time."
+    },
+    {
+     "see": "Your child cannot tell some of the colors apart.",
+     "means": "Some people see red and green alike.",
+     "next": "Use light and dark scraps."
+    }
+   ],
+   "safety": "Paper scraps: choking risk for a child under 3 or one who mouths things; pick them all up after. On a lawn: only plants you know are safe; no climbing plants on trunks (poison ivy, bare ones too); no berries, no mushrooms, nothing in the mouth."
+  },
+  "which-tool-gets-the-food": {
+   "title": "Which beak wins",
+   "materials": "Three beaks: tweezers with blunt tips, a spoon and a clothespin. A cup as a stomach. The first food is {f1}; the second is {f2}.",
+   "setup": "Put out only the first food: {f1}.",
+   "say": "\"Which beak will get most in twenty seconds?\" Try all three and count. \"Now it is a new year. That food is gone. All that is left is this: {f2}.\" Try again. Usual result: {best}. Ask, \"Which bird does well in the first year? In the second?\" Then, \"Could a hungry bird with the wrong beak just grow another? What would happen instead?\" Answer: it eats something else, leaves, or has fewer young. Over many generations another beak may become usual.",
+   "watch": [
+    {
+     "see": "Says that the best beak depends on the food.",
+     "means": "Your child may see that helpful always means helpful for something.",
+     "next": "Ask, \"Which real birds have beaks like these?\" Thin and pointed: a wren. Wide and flat: a duck or a spoonbill. Short and strong: a sparrow."
+    },
+    {
+     "see": "Says one tool is the best of all.",
+     "means": "Your child was quick with that tool.",
+     "next": "Try the other food with it."
+    },
+    {
+     "see": "Says the bird would change its beak.",
+     "means": "This idea is very common.",
+     "next": "Ask, \"How would it do that? What would have to happen to its young?\""
+    },
+    {
+     "see": "Holds the clothespin at the wrong end.",
+     "means": "Your child needs practice.",
+     "next": "Practice for a minute before you count."
+    }
+   ],
+   "safety": "Small things and dry grains: choking risk for a child under 3 or one who mouths things. Keep tools away from eyes and faces. Wipe up water, and empty the bowl at once after. Food from the test goes in the bin."
+  },
+  "say-it-right": {
+   "title": "Fix the sentence",
+   "materials": "Nothing.",
+   "setup": "Read the book sentence aloud.",
+   "say": "\"This sentence stands in a book: {s}. What is wrong with it? Who wanted or decided something here?\" Then, \"Say it again without want, need, so that or decide.\" One good way: {r}. Ask, \"How long does that take?\" The answer is very many generations.",
+   "watch": [
+    {
+     "see": "Uses the chain: some had it, and they left more young.",
+     "means": "Your child may have the whole chain.",
+     "next": "Ask, \"And what if the place changed again?\""
+    },
+    {
+     "see": "Changes want into try.",
+     "means": "This is the same idea in other words.",
+     "next": "Ask, \"Did the parent do anything, or did it just have it?\""
+    },
+    {
+     "see": "Says that nature planned it.",
+     "means": "This is a common way of speaking.",
+     "next": "Ask, \"Who left more young? Is a plan needed for that?\""
+    },
+    {
+     "see": "Finds the new sentence long and clumsy.",
+     "means": "That is true: the short way sounds better.",
+     "next": "Say, \"Many books use the short way. It helps to know the long one.\""
+    }
+   ]
+  }
+ }
+}

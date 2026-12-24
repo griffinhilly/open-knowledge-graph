@@ -1,0 +1,132 @@
+{
+ "title": "Clogged drains",
+ "intro": "Your child is learning why drains clog, what may go down a sink and why a plunger needs a tight ring and water. The practice uses a funnel and a suction cup. A grown-up or a plumber unclogs the real drain.",
+ "errors": {
+  "bins-what-may-go": {
+   "means": "Your child may be careful, or may be guessing.",
+   "next": "Say, \"Thin and watery runs through.\""
+  },
+  "drain-eats-all": {
+   "means": "Your child may think that what is washed away is gone.",
+   "next": "Ask, \"What does it turn into when it is cold, or wet for days?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Look at a picture together and ask what it does."
+  },
+  "skips-a-step": {
+   "means": "Your child may be in a hurry to see the result.",
+   "next": "Ask, \"What should be checked before the next step?\""
+  },
+  "waits-too-long": {
+   "means": "Your child may not know how fast this gets worse.",
+   "next": "Ask, \"What is happening during each minute you wait?\""
+  },
+  "stays-in-danger": {
+   "means": "Your child may not see yet who could get hurt.",
+   "next": "Ask, \"Who could get hurt here, and what moves them away from the danger?\""
+  },
+  "does-too-much": {
+   "means": "Your child may want to help, or may not see the danger.",
+   "next": "Ask, \"What is the worst thing that could happen here, and who is trained or big enough for it?\""
+  },
+  "more-is-better": {
+   "means": "Your child may think more always works better.",
+   "next": "Ask, \"What does the extra do to the thing itself?\""
+  }
+ },
+ "tasks": {
+  "sink-or-trash": {
+   "title": "Sink or trash?",
+   "about": "This checks whether your child knows what may go down a sink."
+  },
+  "drain-sense": {
+   "title": "Drain sense",
+   "about": "This checks whether your child can pick the safe step and give the reason."
+  },
+  "tight-ring": {
+   "title": "The tight ring",
+   "materials": "A suction cup hook, such as one for towels, a smooth plastic plate, a cup of cold water, a thread and a towel.",
+   "setup": "Sit at a table. The suction cup is a small plunger, and the plate is the bottom of a sink. No real sink and no real plunger today.",
+   "say": "\"First try this.\" Your child does it: {first}. \"Now pull. Does it hold?\" Then the second try: {second}. \"What is different?\" Likely: {out}. Ask, \"So what does a grown-up do with a plunger in a real sink?\" (Put in enough water to cover the cup, set it down flat and close the small hole with a wet rag.) \"What does the grown-up ask first?\" (Whether somebody has used drain cleaner. If so, or if nobody knows, nobody plunges.)",
+   "watch": [
+    {
+     "see": "Says that air gets in at the gap.",
+     "means": "Your child may have what counts: the tight ring.",
+     "next": "Ask, \"Where else does a tight ring matter?\" (The lid of a water bottle.)"
+    },
+    {
+     "see": "Presses harder and harder.",
+     "means": "It looks like more work.",
+     "next": "Say, \"The ring decides, not the force.\""
+    },
+    {
+     "see": "Wants to plunge a real sink.",
+     "means": "It does look like fun.",
+     "next": "Say, \"That is my job, because something that burns may be in the water. You can tell me when the water runs slowly.\""
+    }
+   ],
+   "safety": "A small suction cup: choking risk for a child under 3 or one who mouths things."
+  },
+  "clog-in-a-funnel": {
+   "title": "Clog in a funnel",
+   "materials": "A plastic funnel, a plastic jar under it, a cup of cold water, a spoon, and a small piece of net or an old stocking as a strainer. Today in the drain: {mix}.",
+   "setup": "The funnel is the drain. First pour clean water and count the seconds until it is empty.",
+   "say": "\"Bet: which will be slow?\" Put in the mix, then the same cup of water, and count again. Ask, \"What happened?\" Likely: {out}. Then clear it, lay the net on top and do it again. \"Where does the stuff stay now?\" Ask, \"What must stay out of our drains? How do you notice that a drain is getting slow? Whom do you tell?\"",
+   "watch": [
+    {
+     "see": "Says to stop it before it goes in.",
+     "means": "Your child may see that keeping clean beats mending.",
+     "next": "Let your child choose a strainer for the shower."
+    },
+    {
+     "see": "Sees the water still run well.",
+     "means": "There is too little in the neck.",
+     "next": "Push it down a bit with a stick, or use more."
+    },
+    {
+     "see": "Wants to pour hot water on the butter.",
+     "means": "It is a good idea for a funnel, not for a real pipe.",
+     "next": "Say, \"It gets hard again farther down.\""
+    }
+   ],
+   "safety": "Everything goes in the trash after, not in the sink. Nobody eats from it. Wipe the floor.",
+   "values": {
+    "ten short pieces of yarn as hair, and a spoon of liquid soap": "ten short pieces of yarn as hair, and a spoon of liquid soap",
+    "two spoons of cooked rice": "two spoons of cooked rice",
+    "a spoon of soft butter in cold water": "a spoon of soft butter in cold water",
+    "two spoons of coffee grounds and some yarn": "two spoons of coffee grounds and some yarn",
+    "the yarn tangles in the neck and catches the rest": "the yarn tangles in the neck and catches the rest",
+    "it packs in the neck; after an hour in water it is even thicker": "it packs in the neck, and after an hour in water it is even thicker",
+    "it sticks to the wall as a stiff layer and does not mix with water": "it sticks to the wall as a stiff layer and does not mix with water",
+    "the yarn makes a net, and the grounds fill it": "the yarn makes a net, and the grounds fill it"
+   }
+  }
+ },
+ "lines": {
+  "sink": "Where does it go? Tap one. Then tap the check mark.",
+  "sink.sink": "It is thin and runs through.",
+  "sink.trash": "It would stick in the bend. Bits pile up there.",
+  "sink.fat": "Fat is soft when warm and gets stiff in the cold pipe. A grown-up lets it cool and puts it in the trash in a closed box.",
+  "sink.swell": "It swells or turns to glue in the pipe.",
+  "sink.paper": "It does not fall apart in water, and hair winds round it.",
+  "drain.after": "What is wrong with that? Tap one. Then tap the check mark.",
+  "drain.after.why": "Nobody plunges or reaches in after drain cleaner. A plumber is told that it is in there.",
+  "drain.skin": "What do you do? Tap one. Then tap the check mark.",
+  "drain.skin.why": "Rinse for at least 20 minutes, the eyes too. Clothes with cleaner on them come off meanwhile. Then call Poison Help, 1-800-222-1222.",
+  "drain.bottle": "What do you do? Tap one. Then tap the check mark.",
+  "drain.bottle.why": "It burns. It belongs locked up, in its own bottle, or not in the house at all.",
+  "drain.hole": "What helps? Tap one. Then tap the check mark.",
+  "drain.hole.why": "The push goes out through the hole instead of down to the clog.",
+  "drain.dry": "What is missing? Tap one. Then tap the check mark.",
+  "drain.dry.why": "Water makes the ring tight and pushes harder than air.",
+  "drain.two": "Where is the clog? Tap one. Then tap the check mark.",
+  "drain.two.why": "One clog below can stop them all. That is work for a plumber, and nobody uses water until then.",
+  "drain.ring": "What do you do first? Tap one. Then tap the check mark.",
+  "drain.ring.why": "Without water it often lies in the bend, and a grown-up or a plumber can get it out.",
+  "drain.grinder": "What do you do? Tap one. Then tap the check mark.",
+  "drain.grinder.why": "It has parts that crush. A grown-up cuts the power first and uses tongs.",
+  "drain.toilet": "What do you do? Tap one. Then tap the check mark.",
+  "drain.toilet.why": "A second flush adds more water. A grown-up closes the valve behind it."
+ }
+}

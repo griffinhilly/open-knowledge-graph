@@ -1,0 +1,162 @@
+{
+ "title": "Using a classification key",
+ "intro": "Your child is learning that a key leads to a name step by step, with one choice of two at each step. You always start at step 1 and check the result against the real thing.",
+ "errors": {
+  "follows-a-step-it-was-not-sent-to": {
+   "means": "Your child may think that every feature must be used.",
+   "next": "Ask, \"Where did step 1 send you?\""
+  },
+  "miscounts-the-questions": {
+   "means": "Your child may think there is one question for each thing.",
+   "next": "Try it with two things and ask, \"How many questions?\" One."
+  },
+  "misreads-one-choice": {
+   "means": "Your child may have read too fast.",
+   "next": "Read both choices aloud, then look at the animal again."
+  },
+  "misses-a-clear-question": {
+   "means": "Your child may think a clear question is too simple.",
+   "next": "Ask, \"Would you and I give the same answer?\""
+  },
+  "picks-a-matter-of-opinion": {
+   "means": "Your child may know the answer for this one thing.",
+   "next": "Ask, \"Would a stranger say the same?\""
+  },
+  "skips-a-step": {
+   "means": "Your child may be looking for the feature that stands out.",
+   "next": "Put a finger on step 1. Move it only where the key says."
+  },
+  "thinks-only-one-key-is-right": {
+   "means": "Your child may think of a key as a list of facts.",
+   "next": "Ask, \"Do two ways to school both lead to school?\""
+  },
+  "trusts-the-key-blindly": {
+   "means": "Your child may think that a key is always complete.",
+   "next": "Ask, \"Who made it, and what did they leave out?\""
+  }
+ },
+ "lines": {
+  "walk-key.walk1": "Start at step 1. What is it? Tap one. Then tap the check mark.",
+  "walk-key.walk2": "Start at step 1. What is it? Tap one. Then tap the check mark.",
+  "walk-key.walk3": "Start at step 1. What is it? Tap one. Then tap the check mark.",
+  "walk-key.walk4": "Start at step 1. What is it? Tap one. Then tap the check mark.",
+  "walk-key.walk5": "Start at step 1. What is it? Tap one. Then tap the check mark.",
+  "walk-key.walk6": "Start at step 1. What is it? Tap one. Then tap the check mark.",
+  "walk-key.walk7": "Start at step 1. What is it? Tap one. Then tap the check mark.",
+  "walk-key.walk8": "Start at step 1. What is it? Tap one. Then tap the check mark.",
+  "walk-key.walk9": "Start at step 1. What is it? Tap one. Then tap the check mark.",
+  "walk-key.walk10": "Start at step 1. What is it? Tap one. Then tap the check mark.",
+  "walk-key.walk1.why": "Step 1: fur, so go to 2. Step 2: one horn, so it is a Mip. The pattern and the tail do not matter here.",
+  "walk-key.walk2.why": "Step 1: fur, so go to 2. Step 2: one horn, so it is a Mip. The pattern and the tail do not matter here.",
+  "walk-key.walk3.why": "Step 1: fur, so go to 2. Step 2: two horns, so it is a Mup. The pattern and the tail do not matter here.",
+  "walk-key.walk4.why": "Step 1: fur, so go to 2. Step 2: two horns, so it is a Mup. The pattern and the tail do not matter here.",
+  "walk-key.walk5.why": "Step 1: no fur, so go to 3. Step 3: striped, so it is a Zog. Horns and tail do not matter here.",
+  "walk-key.walk6.why": "Step 1: no fur, so go to 3. Step 3: striped, so it is a Zog. Horns and tail do not matter here.",
+  "walk-key.walk7.why": "Step 1: no fur, so go to 3. Step 3: spotted, so go to 4. Step 4: long tail, so it is a Zip. The horns do not matter here.",
+  "walk-key.walk8.why": "Step 1: no fur, so go to 3. Step 3: spotted, so go to 4. Step 4: long tail, so it is a Zip. The horns do not matter here.",
+  "walk-key.walk9.why": "Step 1: no fur, so go to 3. Step 3: spotted, so go to 4. Step 4: short tail, so it is a Zap. The horns do not matter here.",
+  "walk-key.walk10.why": "Step 1: no fur, so go to 3. Step 3: spotted, so go to 4. Step 4: short tail, so it is a Zap. The horns do not matter here.",
+  "key-why.feathers-bat": "What now? Tap one. Then tap the check mark.",
+  "key-why.feathers-bat.why": "A wrong turn or a gap in the key is likelier. Compare the result with the animal.",
+  "key-why.six-shapes": "How many questions must it have? Tap one. Then tap the check mark.",
+  "key-why.six-shapes.why": "Each question splits one group into two. It takes five splits to turn one group into six.",
+  "key-why.two-left": "What does the key still need? Tap one. Then tap the check mark.",
+  "key-why.two-left.why": "A finished path ends at one name only.",
+  "key-why.two-keys": "Which key is right? Tap one. Then tap the check mark.",
+  "key-why.two-keys.why": "A key is good when every path ends at the right name.",
+  "key-why.missing-one": "What will the key do? Tap one. Then tap the check mark.",
+  "key-why.missing-one.why": "A key knows only what its makers put in. That is why you compare at the end.",
+  "key-why.only-size": "Why is that weak? Tap one. Then tap the check mark.",
+  "key-why.only-size.why": "Two people may answer differently. Longer than your hand is clearer, though young ones are smaller.",
+  "key-why.start-middle": "What can go wrong? Tap one. Then tap the check mark.",
+  "key-why.start-middle.why": "Step 4 is meant only for those who were sent there.",
+  "key-why.cannot-see": "What is best? Tap one. Then tap the check mark.",
+  "key-why.cannot-see.why": "One leaf can be damaged. Look at several from the same plant, or follow both paths and compare.",
+  "key-question": "Is this a good question for a key that many people will use? Tap one. Then tap the check mark.",
+  "key-question.good": "Everybody who looks at the thing gives the same answer.",
+  "key-question.weak": "People would answer it differently, or the answer changes from day to day."
+ },
+ "tasks": {
+  "walk-the-key": {
+   "title": "Walk the key",
+   "about": "This checks whether your child can follow a key from step 1 to a name."
+  },
+  "good-key-question": {
+   "title": "Good question or weak",
+   "about": "This checks whether your child can tell clear questions from weak ones."
+  },
+  "key-trouble": {
+   "title": "When keys go wrong",
+   "about": "This checks whether your child knows what to do when a key fails."
+  },
+  "make-a-key": {
+   "title": "Make a key",
+   "materials": "You need {things}. Also paper and a pencil.",
+   "setup": "Lay all six in one heap.",
+   "say": "\"Find a question with two answers that splits the heap in two.\" One possible start: \"{start}\" Write it down as step 1. Go on with each heap until every thing lies alone, and write each question. Then say, \"Give the key to somebody else, or to me. I choose one thing in secret and follow your key.\" Ask, \"Did I get to the right name? Where was I unsure?\" Then mend that question. Five questions are enough for six things.",
+   "watch": [
+    {
+     "see": "Splits the heap into two groups each time.",
+     "means": "Your child may see how a key works.",
+     "next": "Ask, \"Could a key begin with quite another question?\""
+    },
+    {
+     "see": "Asks a question that fits one thing only, again and again.",
+     "means": "This works too, but the way gets long.",
+     "next": "Ask, \"Which question cuts the heap in half?\""
+    },
+    {
+     "see": "Uses big, nice or old.",
+     "means": "Two people may answer differently.",
+     "next": "Ask, \"How big exactly? How could I tell without asking you?\""
+    },
+    {
+     "see": "Wants three answers in one step.",
+     "means": "Good keys exist that do that; ours has two.",
+     "next": "Say, \"Make two questions of it.\""
+    }
+   ],
+   "safety": "Nothing sharp in the heap. Small things: choking risk for a child under 3 or one who mouths things. Real leaves: only plants you know are safe; no climbing plants on trunks (poison ivy, bare ones too); no berries, no mushrooms, nothing in the mouth; wash hands after.",
+   "values": {
+    "is it all metal?": "Is it all metal?",
+    "do you wear two of them at a time?": "Do you wear two of them at a time?",
+    "is the edge smooth or toothed?": "Is the edge smooth or toothed?",
+    "does it have holes in it?": "Does it have holes in it?"
+   }
+  },
+  "mend-the-key": {
+   "title": "Mend the key",
+   "materials": "The key, copied on paper, and a pencil.",
+   "setup": "Copy this key: {key}",
+   "say": "\"This key should name these: {for}. Test it with each of them, one after the other. Who comes out wrong, or nowhere?\" Answer: {bad}. Then say, \"Mend it with as few changes as you can.\" One way: {fix}. Test it again with all of them.",
+   "watch": [
+    {
+     "see": "Tests every one, not only the first.",
+     "means": "Your child checks as a scientist does.",
+     "next": "Ask, \"Which thing could we add that would break it again?\""
+    },
+    {
+     "see": "Mends it by crossing out the thing.",
+     "means": "Then the key is right, but knows less.",
+     "next": "Ask, \"And if somebody finds one?\""
+    },
+    {
+     "see": "Sees nothing wrong.",
+     "means": "Your child may follow it in the head and jump ahead.",
+     "next": "Put a finger on step 1 and be the thing."
+    },
+    {
+     "see": "Writes a quite new key.",
+     "means": "That is fine too.",
+     "next": "Test the new one in the same way."
+    }
+   ],
+   "values": {
+    "1. Wings? Yes: bird. No: go to 2.; 2. Legs? Yes: cat. No: fish.": "1. Wings? Yes: bird. No: go to 2. 2. Legs? Yes: cat. No: fish.",
+    "1. Shell? Yes: snail. No: go to 2.; 2. Fins? Yes: fish. No: frog.": "1. Shell? Yes: snail. No: go to 2. 2. Fins? Yes: fish. No: frog.",
+    "1. Is it big? Yes: horse. No: go to 2.; 2. Fur? Yes: mouse. No: frog.": "1. Is it big? Yes: horse. No: go to 2. 2. Fur? Yes: mouse. No: frog.",
+    "1. Needles? Yes: pine. No: go to 2.; 2. Toothed edge? Yes: birch. No: go to 1.": "1. Needles? Yes: pine. No: go to 2. 2. Toothed edge? Yes: birch. No: go to 1."
+   }
+  }
+ }
+}

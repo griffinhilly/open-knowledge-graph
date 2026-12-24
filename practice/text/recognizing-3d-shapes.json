@@ -1,0 +1,197 @@
+{
+ "title": "Naming solid shapes",
+ "intro": "Your child is learning the names sphere, cube, cylinder and cone for solids that can be held and turned. A solid keeps its name whether it is tall, short, big or small.",
+ "errors": {},
+ "tasks": {
+  "solid-or-flat": {
+   "title": "Solid or flat",
+   "materials": "A ball, a cube-shaped block or box with all sides the same length, a paper circle and a paper square.",
+   "setup": "Put all four on the floor, mixed up. Name each one: sphere, cube, circle, square. Then mix them again.",
+   "say": "\"Give me the {solid}.\" Put it back and mix. \"Give me the {flat}.\" Then, \"How are those two different?\" The {solid} is {sx}, and the {flat} is {fx}.",
+   "watch": [
+    {
+     "see": "Gets both right and says one is flat, or fat, or a ball or a box.",
+     "means": "Your child may tell solid from flat.",
+     "next": "Another day, ask without naming them first."
+    },
+    {
+     "see": "Gives you {fx} when you ask for the {solid}.",
+     "means": "Your child may know only the flat name, which is common.",
+     "next": "Hold {sx}, turn it and say its name again."
+    },
+    {
+     "see": "Calls {sx} a {flat}.",
+     "means": "Your child sees something {look} in it, and is partly right.",
+     "next": "Say, \"It looks {look} from here. The whole thing is a {solid}.\""
+    },
+    {
+     "see": "Gives you one of the other two.",
+     "means": "The names may be new.",
+     "next": "Use two things only, and say each name while your child holds it."
+    }
+   ],
+   "safety": "You do the cutting, and keep the scissors out of reach. The ball and block should be too big to swallow."
+  },
+  "feel-and-match": {
+   "title": "Feel and match",
+   "materials": "A cloth bag or pillowcase and {hid} to go in it. To look at: a big ball, a tall can, a big paper cone and a cube-shaped box.",
+   "setup": "Put {hid} in the bag without your child seeing. Set the other four on the table. Make any cone yourself: roll stiff paper to a point, tape the seam flat, cut the wide end level so it stands and tape on a paper circle.",
+   "say": "\"Feel inside. No looking.\" Then, \"Which one on the table has the same shape? What did your hand find?\" Then look. The answer is {m}, a {name}. The hand can find {parts}.",
+   "watch": [
+    {
+     "see": "Turns it all around, picks {m} and tells what the hand found.",
+     "means": "Your child may be using the parts of the solid.",
+     "next": "Let your child hide one for you."
+    },
+    {
+     "see": "Picks the right one and says only what it is, such as a ball or a can.",
+     "means": "Your child knows the thing and may not have thought about its shape.",
+     "next": "Ask, \"Does it have flat places? Does it have a point?\""
+    },
+    {
+     "see": "Picks after one touch, and picks a different one.",
+     "means": "Your child may stop at the first part they feel.",
+     "next": "Say, \"Feel it all over. What is at the other end?\""
+    },
+    {
+     "see": "Looks into the bag.",
+     "means": "Feeling without looking may seem odd.",
+     "next": "Let your child look, close the bag and then find it again by hand."
+    }
+   ],
+   "safety": "Use a cloth bag only, never plastic, and no bag over a head. Cans must have no sharp edges. Use things too big to swallow, and keep the cone point away from eyes. You do the cutting.",
+   "values": {
+    "no flat place, no point": "no flat place and no point",
+    "flat sides and corners all round": "flat sides and corners all around"
+   }
+  },
+  "roll-or-slide": {
+   "title": "Roll or slide",
+   "materials": "You need {solid}.",
+   "setup": "Find a smooth hard floor with no rug, level enough that things stay where they are put. Then {ready}.",
+   "say": "\"What will it do if you push it gently? Why?\" Then let your child push {how}. What happens: it {res}. The reason: {why}.",
+   "watch": [
+    {
+     "see": "Guesses right and gives a reason about round, flat or pointed parts.",
+     "means": "{o}",
+     "next": "{nx}"
+    },
+    {
+     "see": "Guesses wrong, looks again and gives a reason.",
+     "means": "Your child is learning from the try.",
+     "next": "Find another thing that moves the same way."
+    },
+    {
+     "see": "Gives a reason such as \"because I push it.\"",
+     "means": "That is true, though it is not about the shape.",
+     "next": "Push something with a different shape the same way."
+    },
+    {
+     "see": "Throws it, or pushes hard.",
+     "means": "The movement may be the fun part.",
+     "next": "Play that first with a soft ball, then try one gentle push."
+    }
+   ],
+   "safety": "Push gently, low on the floor. A can must have no sharp edges, and watch toes. Pick things up afterward so nobody trips. For the paper cone, you do the cutting.",
+   "values": {
+    "a closed paper cone lying on its side": "a paper cone, closed at the wide end, lying on its side",
+    "adult makes it: roll stiff paper to a point, tape the seam flat, cut the wide end level so it stands, tape on a paper circle; lay it on its side; try it alone first": "make the cone: roll stiff paper to a point, tape the seam flat, cut the wide end level so it stands and tape on a paper circle. Lay it on its side, and try it alone first",
+    "from its wide end's side": "its side, close to the wide end",
+    "from its long side; then guess again, and push from its end": "from its long side. Then ask for a new guess and let your child push from its end",
+    "rolls, whichever way it is pushed": "rolls, whichever way it is pushed",
+    "rolls when pushed from the long side, slides when pushed from the end": "rolls when pushed from the long side and slides when pushed from the end",
+    "slides, or falls over; it does not roll while it stands": "slides or falls over, and does not roll while it stands",
+    "slides, or tumbles over; does not roll along": "slides or tumbles over, and does not roll along",
+    "rolls round in a curve, the point stays near the middle; a light cone may stop partway": "rolls around in a curve, with the point staying near the middle, though a light cone may stop partway",
+    "round every way": "it is round every way",
+    "curved side, flat ends": "it has a curved side and flat ends",
+    "every side is flat": "every side is flat",
+    "one end is wide, the other is a point": "one end is wide and the other is a point",
+    "may have seen it many times": "Your child may have seen this many times.",
+    "may link round with rolling": "Your child may link round with rolling.",
+    "may link flat with sliding": "Your child may link flat with sliding.",
+    "may see that the two ends differ": "Your child may see that the two ends differ.",
+    "turn it another way: does that change anything?": "Turn it another way and ask, \"Does that change anything?\"",
+    "stand it up, guess again": "Stand it up and guess again.",
+    "lay it down, guess again": "Lay it down and guess again.",
+    "turn it onto another side, guess again": "Turn it onto another side and guess again.",
+    "ask what a can would do instead": "Ask what a can would do instead."
+   }
+  },
+  "what-will-it-draw": {
+   "title": "What shape is left",
+   "materials": "You need {solid}, some paper and a thick crayon.",
+   "setup": "{ready}. It stays off the paper until the guess is made.",
+   "say": "\"If we put it on its {end} and draw around it, what shape will be left?\" Then {guess}. After the guess, draw around it and look. The answer is {flat}.",
+   "watch": [
+    {
+     "see": "Guesses {flat}, or close to it.",
+     "means": "Your child may see the flat shape on the solid.",
+     "next": "Ask which other thing could leave the same shape."
+    },
+    {
+     "see": "Guesses {whole}.",
+     "means": "Your child may be drawing what shows from the side.",
+     "next": "Turn it and look straight at the {end}."
+    },
+    {
+     "see": "Says the name of the thing.",
+     "means": "Your child may not have caught that you mean the mark it leaves.",
+     "next": "Draw around a hand first and ask what is left."
+    },
+    {
+     "see": "Wants to draw around everything.",
+     "means": "That is a good way to find out.",
+     "next": "Try a ball and ask what goes wrong."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. A can must have no sharp edges. For the paper cone, you do the cutting.",
+   "values": {
+    "big front": "big front side",
+    "draw your guess": "ask your child to draw a guess",
+    "trace your guess in the air with a finger": "ask your child to trace a guess in the air with a finger",
+    "a rectangle, longer one way": "a rectangle that is longer one way",
+    "the whole cone, or a triangle": "the whole cone or a triangle",
+    "off the paper, turned so an edge points at the child and two sides show": "set it off the paper, turned so an edge points at your child and two sides show",
+    "stand it off the paper, with its narrow side toward the child": "stand it off the paper, with its narrow side toward your child",
+    "adult makes it: roll stiff paper to a point, tape the seam flat, cut the wide end level so it stands, tape on a paper circle; stand it off the paper on its wide end": "make the cone: roll stiff paper to a point, tape the seam flat, cut the wide end level so it stands and tape on a paper circle. Stand it off the paper on its wide end"
+   }
+  },
+  "same-family": {
+   "title": "Same shape, new size",
+   "materials": "These four: {y1}, {y2}, {n1} and {n2}.",
+   "setup": "Keep {y1} in your hand. Set out {y2}, {n1} and {n2} in a row, in any order. If you use paper cones, make them yourself. For a tall cone, roll stiff paper to a point, tape the seam flat, cut the wide end level so it stands and tape on a paper circle. For a short wide cone, cut a paper circle, slit it to the middle, overlap the edges a little and tape, then close it with a smaller circle.",
+   "say": "Hold up yours and say, \"This is a {name}.\" Ask, \"Which of those is a {name} too? How can you tell?\" The answer is {y2}. The reason: {why}.",
+   "watch": [
+    {
+     "see": "Picks {y2} and tells about its parts.",
+     "means": "Your child may know what gives it the name.",
+     "next": "Look for one more {name} at home."
+    },
+    {
+     "see": "Says none, because the size is different.",
+     "means": "Your child may think the same shape means the same size.",
+     "next": "Hold the two side by side and compare each part."
+    },
+    {
+     "see": "Picks {n1} or {n2}.",
+     "means": "Your child may be going by one part they share, or by the general look.",
+     "next": "Turn both all around and compare each end and each side."
+    },
+    {
+     "see": "Picks by color or by what it is used for.",
+     "means": "That is a fair way to sort, though you asked about shape.",
+     "next": "Ask about the shape only."
+    }
+   ],
+   "safety": "Use things too big to swallow, cans with no sharp edges and a plate that will not break. You do the cutting.",
+   "values": {
+    "a short wide can, such as tuna": "a short wide tuna can",
+    "two round flat ends and a curved side": "it has two round flat ends and a curved side",
+    "one round end and one point": "it has one round end and one point",
+    "every face is a square": "every face is a square",
+    "round every way, no flat part": "it is round every way, with no flat part"
+   }
+  }
+ }
+}

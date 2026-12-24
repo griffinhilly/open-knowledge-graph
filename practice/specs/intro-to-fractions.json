@@ -1,0 +1,337 @@
+{
+ "topic": "intro-to-fractions",
+ "understand": {
+  "names": "one half is one of 2 equal parts, one quarter (one fourth) is one of 4",
+  "write": "the bottom number counts all the equal parts, the top number the parts meant",
+  "smaller": "more equal parts of the same whole: each part is smaller",
+  "which-whole": "half of a big thing is more than half of a small one",
+  "fit": "two quarters fit in one half, four in the whole"
+ },
+ "can": {
+  "write": {
+   "claim": "produce",
+   "does": "writes what part of a shape is colored"
+  },
+  "more": {
+   "claim": "recognize",
+   "does": "tells which of two fractions of the same whole is more or less"
+  },
+  "cups": {
+   "claim": "transfer",
+   "does": "works out how many small measuring cups fill a larger one"
+  },
+  "whole": {
+   "claim": "explain",
+   "does": "tells whether two halves are the same amount"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "judges what somebody says about a fraction and shows it"
+  }
+ },
+ "errors": {
+  "compares-the-two-parts": {
+   "looks": "writes 1/3 for one colored part of 4",
+   "suggests": "may set colored parts against white parts",
+   "next": "count all the parts first, write that number at the bottom"
+  },
+  "counts-the-white-parts": {
+   "looks": "writes the white parts on top",
+   "suggests": "may not see which parts are meant",
+   "next": "touch the colored parts and count them"
+  },
+  "upside-down": {
+   "looks": "writes 4/1 for 1/4",
+   "suggests": "may know both numbers, not their places",
+   "next": "say: bottom, all the equal parts; top, the colored ones"
+  },
+  "bigger-bottom-is-bigger": {
+   "looks": "takes the fraction with the larger bottom number for more",
+   "suggests": "may go by the bottom numbers alone",
+   "next": "draw two bars of the same size, cut one into each number of parts, compare one part of each"
+  },
+  "mixes-more-and-less": {
+   "looks": "gives the other fraction",
+   "suggests": "may have missed the word more or less",
+   "next": "read the question again together"
+  },
+  "counts-the-parts-only": {
+   "looks": "picks a shape with the right number of parts, not all the same size",
+   "suggests": "may count the parts and not look at their size",
+   "next": "ask: would you be happy with any of these pieces?"
+  },
+  "counts-the-cuts": {
+   "looks": "picks one part too many",
+   "suggests": "may count the lines, not the parts",
+   "next": "point to each part and count"
+  },
+  "miscounts-the-parts": {
+   "looks": "picks equal parts, but one too many or too few",
+   "suggests": "may have lost count, or looked only for equal parts",
+   "next": "count the parts aloud, a finger on each"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-much-is-colored",
+   "can": "write",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "shaded",
+   "params": {
+    "parts": [
+     2,
+     4
+    ],
+    "shapes": [
+     "bar",
+     "circle"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "can": "write",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 8,
+   "id": "cut-it-fairly",
+   "gen": "equalCuts",
+   "params": {
+    "parts": [
+     2,
+     6
+    ],
+    "shapes": [
+     "bar",
+     "circle"
+    ]
+   }
+  },
+  {
+   "id": "which-is-more",
+   "can": "more",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "fracMore",
+   "params": {
+    "kinds": [
+     "bottom"
+    ],
+    "max": 6
+   },
+   "items": 8
+  },
+  {
+   "id": "how-many-little-cups",
+   "can": "cups",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "small": "the 1/4 cup",
+      "big": "the 1/2 cup",
+      "n": "2"
+     },
+     {
+      "small": "the 1/4 cup",
+      "big": "the 1 cup",
+      "n": "4"
+     },
+     {
+      "small": "the 1/2 cup",
+      "big": "the 1 cup",
+      "n": "2"
+     },
+     {
+      "small": "the 1/3 cup",
+      "big": "the 1 cup",
+      "n": "3"
+     }
+    ]
+   },
+   "materials": "measuring cups: {small} and {big} | a bowl of water | a tray or a sink",
+   "setup": "cups side by side, empty, on the tray | read the marks aloud: {small}, {big}",
+   "ask": "ask: how many of the small one will fill the big one? guess first, say why | then fill, level each time, count | answer: {n} | then ask: what does the mark on the small cup tell you?",
+   "watch": [
+    {
+     "see": "guesses {n}, tells why",
+     "means": "may already join the name to the number of parts",
+     "next": "ask: and how many would fill two of the big ones?"
+    },
+    {
+     "see": "guess is off, count is right",
+     "means": "trying is the way to find out",
+     "next": "ask: what would you say now, if we did it again?"
+    },
+    {
+     "see": "counts one too many or too few",
+     "means": "small spills and half-full cups do that",
+     "next": "pour once more, each cup just full"
+    },
+    {
+     "see": "thinks the cup with the larger number in its mark holds more",
+     "means": "may go by the number",
+     "next": "stand the cups side by side: which one is smaller?"
+    }
+   ],
+   "safety": "water: stay beside your child, empty the bowl straight after, wipe the floor | plastic or metal cups, not glass"
+  },
+  {
+   "id": "is-it-the-same-amount",
+   "can": "whole",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "two": "a sheet of printer paper and a sheet half that size",
+      "do": "fold and cut each in half",
+      "a": "half of the big sheet",
+      "b": "half of the small sheet",
+      "ans": "no: both are halves, but of different wholes; the half of the big sheet is more",
+      "fair": "a fair remark: the amounts differ",
+      "fairn": "ask: what would make it fair?"
+     },
+     {
+      "two": "two paper squares of the same size",
+      "do": "cut one into two rectangles, the other corner to corner",
+      "a": "half of a square, a rectangle",
+      "b": "half of the other square, a triangle",
+      "ans": "yes: to show it, stand the triangle on one of its two equal sides, cut it straight across, halfway up, and turn the small tip round beside the rest: together they cover the rectangle",
+      "fair": "may go by the look or by the number of parts: the amounts are the same",
+      "fairn": "lay the parts on each other once more: does anything stick out?"
+     },
+     {
+      "two": "two paper strips of the same size",
+      "do": "cut one into halves, the other into quarters",
+      "a": "one half",
+      "b": "two quarters",
+      "ans": "yes: two quarters laid end to end are as long as one half",
+      "fair": "may go by the look or by the number of parts: the amounts are the same",
+      "fairn": "lay the parts on each other once more: does anything stick out?"
+     },
+     {
+      "two": "two paper strips of the same size",
+      "do": "cut one into halves, the other into quarters",
+      "a": "one half",
+      "b": "one quarter",
+      "ans": "no: the quarter is smaller; it takes two to make a half",
+      "fair": "a fair remark: the amounts differ",
+      "fairn": "ask: what would make it fair?"
+     }
+    ]
+   },
+   "materials": "{two} | scissors | two toys",
+   "setup": "{do} | one part to each toy",
+   "ask": "say: one toy got {a}, the other got {b} | ask: did both get the same amount of paper? how can we find out? | lay one part on the other, cut and move bits if need be | answer: {ans}",
+   "watch": [
+    {
+     "see": "looks at the whole sheets as well as the parts",
+     "means": "may see that a fraction belongs to its whole",
+     "next": "ask: when is half of mine as much as half of yours?"
+    },
+    {
+     "see": "goes by the words alone",
+     "means": "may think the word tells the amount",
+     "next": "lay the parts on each other"
+    },
+    {
+     "see": "goes by the look alone",
+     "means": "the look can fool anyone",
+     "next": "cover one part with the other, bit by bit"
+    },
+    {
+     "see": "says it is unfair",
+     "means": "{fair}",
+     "next": "{fairn}"
+    }
+   ],
+   "safety": "scissors: blunt ones, sitting down"
+  },
+  {
+   "id": "right-or-not-show-me",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "says": "One quarter is more than one half, because 4 is more than 2",
+      "ans": "not right: cutting into 4 makes smaller parts than cutting into 2"
+     },
+     {
+      "says": "I cut my strip into two pieces, a long one and a short one. The short one is one half",
+      "ans": "not right: halves are the same size"
+     },
+     {
+      "says": "If four share a strip and not two, each one gets less",
+      "ans": "right: more equal parts, smaller parts"
+     },
+     {
+      "says": "Two quarters are as much as one half",
+      "ans": "right: laid end to end they are as long as one half"
+     },
+     {
+      "says": "When I cut the strip into quarters, there is more paper than before",
+      "ans": "not right: the four parts fit back on the same strip"
+     }
+    ]
+   },
+   "materials": "two paper strips of the same size | scissors | pencil",
+   "setup": "toy or you says it; no hint in your face",
+   "ask": "toy says: {says} | ask: is that right? show it with the strips | if your child says it is not: how would you say it so that it is right? | answer: {ans}",
+   "watch": [
+    {
+     "see": "shows it by folding or cutting, then tells",
+     "means": "may have a reason, not only a rule",
+     "next": "ask your child to make up a sentence for you to judge"
+    },
+    {
+     "see": "says right or wrong, no reason",
+     "means": "could be a guess: only two answers",
+     "next": "ask: how would you show that to somebody who does not believe you?"
+    },
+    {
+     "see": "uses other words, such as fourth for quarter, or bits for parts",
+     "means": "just as right",
+     "next": "go on"
+    },
+    {
+     "see": "is taken in by the numbers",
+     "means": "common at the start",
+     "next": "fold one strip in 2, one in 4, lay one part on the other"
+    }
+   ],
+   "safety": "scissors: blunt ones, sitting down"
+  }
+ ],
+ "left_out": {
+  "folding and testing halves": "halves-and-quarters",
+  "thirds; building the whole from a part": "equal-parts-and-whole-shapes",
+  "comparing 2/3 with 3/4": "comparing-fractions"
+ },
+ "sources": [
+  "https://topdrawer.aamt.edu.au/Fractions/Misunderstandings/Number-of-parts-only",
+  "https://files.eric.ed.gov/fulltext/EJ1139514.pdf"
+ ]
+}

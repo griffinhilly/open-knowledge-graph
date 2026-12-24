@@ -1,0 +1,509 @@
+{
+ "topic": "what-is-gravity",
+ "understand": {
+  "what": "gravity is a pull between all things that have mass; it needs no touch and no air",
+  "down": "down means toward the middle of the Earth, everywhere on Earth",
+  "always": "it pulls all the time: on things that lie, rise or fall",
+  "fall": "heavy and light things fall equally fast when air does not hold them up; a heavier thing is pulled harder, and it is also harder to get moving",
+  "air": "air slows wide, light things such as feathers and flat paper",
+  "space": "gravity reaches into space: at the space station it is still about 90 percent as strong; astronauts float because they and the station fall round the Earth together",
+  "less": "the Moon has less mass than the Earth and pulls less"
+ },
+ "can": {
+  "land": {
+   "claim": "recognize",
+   "does": "predicts which of two things lands first"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "says what gravity does at rest, on the way up, and in space"
+  },
+  "drop": {
+   "claim": "explain",
+   "does": "bets, drops and compares"
+  },
+  "round": {
+   "claim": "explain",
+   "does": "draws down all round the Earth"
+  }
+ },
+ "errors": {
+  "heavier-falls-faster": {
+   "looks": "says the heavier thing lands clearly first",
+   "suggests": "it is the most common idea at all ages, and feathers seem to prove it",
+   "next": "drop a big and a small potato together onto a folded towel, and listen for one sound or two"
+  },
+  "forgets-the-air": {
+   "looks": "misses that air holds one of them up",
+   "suggests": "has learned: all things fall the same",
+   "next": "ask: which one has much air in its way, for how little it weighs?"
+  },
+  "only-when-falling": {
+   "looks": "says gravity acts only while a thing falls",
+   "suggests": "we notice it only then",
+   "next": "hold a bag at arm length: what do you feel, though nothing falls?"
+  },
+  "no-gravity-in-space": {
+   "looks": "says there is no gravity in space or on the Moon",
+   "suggests": "astronauts float in every film",
+   "next": "ask: what keeps the Moon near the Earth?"
+  },
+  "needs-air": {
+   "looks": "says gravity comes from the air, or needs it",
+   "suggests": "air and gravity both seem to belong to the Earth",
+   "next": "ask: the Moon has hardly any air. do things fall there?"
+  },
+  "one-down-for-all": {
+   "looks": "has one down for the whole world",
+   "suggests": "the page and the globe have a bottom",
+   "next": "turn a globe or ball: who is at the bottom now?"
+  },
+  "pulls-all-alike": {
+   "looks": "says gravity pulls on heavy and light things equally hard",
+   "suggests": "mixes up how hard it pulls and how fast things fall",
+   "next": "hold one in each hand: which one presses more?"
+  },
+  "small-things-do-not-pull": {
+   "looks": "says only the Earth pulls",
+   "suggests": "our own pull is far too weak to notice",
+   "next": "ask: when you pull a rope, does the rope pull you?"
+  }
+ },
+ "lines": {
+  "land": "you let both go at table height. how do they land?",
+  "land.t": "air slows neither of them much, so weight makes hardly any difference",
+  "land.o": "air holds up the one that is wide and light",
+  "grav.table": "does gravity pull on it?",
+  "grav.table.why": "the table holds the apple up against the pull",
+  "grav.station": "why do astronauts float in it?",
+  "grav.station.why": "everything in the station falls together, so nothing presses on its floor",
+  "grav.tube": "which one lands first?",
+  "grav.tube.why": "without air nothing holds the feather back",
+  "grav.pull": "on which one does the Earth pull harder?",
+  "grav.pull.why": "more mass means a stronger pull; a scale shows it as weight",
+  "grav.why-same": "why?",
+  "grav.why-same.why": "more pull, and just as much more stone to get moving",
+  "grav.australia": "where do the balls go?",
+  "grav.australia.why": "down means toward the middle of the Earth, wherever you stand",
+  "grav.moon": "what does the ball do?",
+  "grav.moon.why": "the Moon pulls too, about one sixth as hard as the Earth",
+  "grav.orbit": "what holds it?",
+  "grav.orbit.why": "gravity reaches through empty space",
+  "grav.top": "what does gravity do at that moment?",
+  "grav.top.why": "gravity slowed the ball on the way up, and it goes on pulling",
+  "grav.paper": "why?",
+  "grav.paper.why": "it is the same paper with the same weight; only its shape changed",
+  "grav.you": "do you pull on the Earth?",
+  "grav.you.why": "the two pulls are equal; the Earth is so massive that your pull does not move it in any way you could notice",
+  "grav.tunnel": "what is wrong with the drawing?",
+  "grav.tunnel.why": "every place on Earth has the ground below and the sky above"
+ },
+ "tasks": [
+  {
+   "id": "who-lands-first",
+   "can": "land",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "land",
+    "groups": {
+     "t": "at about the same time",
+     "o": "one of them clearly later"
+    },
+    "items": [
+     {
+      "t": "A big orange and a small orange",
+      "g": "t",
+      "e": {
+       "o": "heavier-falls-faster"
+      }
+     },
+     {
+      "t": "A golf ball and a marble",
+      "g": "t",
+      "e": {
+       "o": "heavier-falls-faster"
+      }
+     },
+     {
+      "t": "A full plastic bottle and a half full one",
+      "g": "t",
+      "e": {
+       "o": "heavier-falls-faster"
+      }
+     },
+     {
+      "t": "A thick book, held flat, and a coin",
+      "g": "t",
+      "e": {
+       "o": "heavier-falls-faster"
+      }
+     },
+     {
+      "t": "A steel ball and a wooden ball of the same size",
+      "g": "t",
+      "e": {
+       "o": "heavier-falls-faster"
+      }
+     },
+     {
+      "t": "A tight ball of paper and an eraser",
+      "g": "t",
+      "e": {
+       "o": "heavier-falls-faster"
+      }
+     },
+     {
+      "t": "A basketball and a tennis ball",
+      "g": "t",
+      "e": {
+       "o": "heavier-falls-faster"
+      }
+     },
+     {
+      "t": "A lemon and a grape",
+      "g": "t",
+      "e": {
+       "o": "heavier-falls-faster"
+      }
+     },
+     {
+      "t": "A big apple and a small apple",
+      "g": "t",
+      "e": {
+       "o": "heavier-falls-faster"
+      }
+     },
+     {
+      "t": "A boot and a rolled-up sock",
+      "g": "t",
+      "e": {
+       "o": "heavier-falls-faster"
+      }
+     },
+     {
+      "t": "A flat sheet of paper and a coin",
+      "g": "o",
+      "e": {
+       "t": "forgets-the-air"
+      }
+     },
+     {
+      "t": "A feather and a marble",
+      "g": "o",
+      "e": {
+       "t": "forgets-the-air"
+      }
+     },
+     {
+      "t": "A blown-up balloon and a tennis ball",
+      "g": "o",
+      "e": {
+       "t": "forgets-the-air"
+      }
+     },
+     {
+      "t": "A dry leaf and a pebble",
+      "g": "o",
+      "e": {
+       "t": "forgets-the-air"
+      }
+     },
+     {
+      "t": "A paper tissue, spread out, and a key",
+      "g": "o",
+      "e": {
+       "t": "forgets-the-air"
+      }
+     },
+     {
+      "t": "A flat paper napkin and a spoon",
+      "g": "o",
+      "e": {
+       "t": "forgets-the-air"
+      }
+     },
+     {
+      "t": "A strip of crepe paper and a pen",
+      "g": "o",
+      "e": {
+       "t": "forgets-the-air"
+      }
+     },
+     {
+      "t": "A dandelion seed and a grape",
+      "g": "o",
+      "e": {
+       "t": "forgets-the-air"
+      }
+     },
+     {
+      "t": "A bit of confetti and a button",
+      "g": "o",
+      "e": {
+       "t": "forgets-the-air"
+      }
+     },
+     {
+      "t": "A paper cupcake liner and a key",
+      "g": "o",
+      "e": {
+       "t": "forgets-the-air"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-gravity-does",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "grav",
+    "items": [
+     {
+      "id": "table",
+      "show": "An apple lies on a table.",
+      "a": "Yes, all the time.",
+      "no": {
+       "No, only when it falls.": "only-when-falling",
+       "No, the table switches it off.": "only-when-falling"
+      }
+     },
+     {
+      "id": "station",
+      "show": "The space station is about 250 miles up. Gravity there is about 90 percent as strong as on the ground.",
+      "a": "They fall round the Earth with it.",
+      "no": {
+       "There is no gravity up there.": "no-gravity-in-space",
+       "There is no air there to press them down.": "needs-air"
+      }
+     },
+     {
+      "id": "tube",
+      "show": "All the air is pumped out of a tall glass tube. Inside it, a feather and a steel ball are let go together.",
+      "a": "Both land together.",
+      "no": {
+       "The steel ball": "heavier-falls-faster",
+       "Neither: without air they float.": "needs-air"
+      }
+     },
+     {
+      "id": "pull",
+      "show": "A bowling ball and a tennis ball lie on the floor.",
+      "a": "On the bowling ball",
+      "no": {
+       "On both the same": "pulls-all-alike",
+       "On neither, as they lie still": "only-when-falling"
+      }
+     },
+     {
+      "id": "why-same",
+      "show": "The Earth pulls harder on a big stone than on a small one. Still they fall side by side.",
+      "a": "The big stone is also harder to speed up.",
+      "no": {
+       "The pull is really the same on both.": "pulls-all-alike",
+       "They do not: the big one always wins.": "heavier-falls-faster"
+      }
+     },
+     {
+      "id": "australia",
+      "show": "A girl in Australia and a boy in Canada each let go of a ball.",
+      "a": "Each to the ground at the feet.",
+      "no": {
+       "His falls to the ground, hers falls off the Earth.": "one-down-for-all",
+       "Both fall toward the South Pole.": "one-down-for-all"
+      }
+     },
+     {
+      "id": "moon",
+      "show": "An astronaut on the Moon throws a ball up.",
+      "a": "It comes down, only more slowly.",
+      "no": {
+       "It floats away, since the Moon has no gravity.": "no-gravity-in-space",
+       "It hangs in the sky, as there is no air.": "needs-air"
+      }
+     },
+     {
+      "id": "orbit",
+      "show": "The Moon goes round the Earth and does not fly away.",
+      "a": "The pull of the Earth",
+      "no": {
+       "Nothing": "no-gravity-in-space",
+       "The air between them": "needs-air"
+      }
+     },
+     {
+      "id": "top",
+      "show": "You throw a ball straight up. At the very top it is still for a moment.",
+      "a": "It pulls just as hard as before.",
+      "no": {
+       "It takes a short break.": "only-when-falling",
+       "It is just about to start.": "only-when-falling"
+      }
+     },
+     {
+      "id": "paper",
+      "show": "You drop a flat sheet of paper. Then you crumple the same sheet and drop it again. This time it lands sooner.",
+      "a": "Less air is in its way than before.",
+      "no": {
+       "Crumpled paper is heavier.": "heavier-falls-faster",
+       "Air pushes a ball of paper down.": "needs-air"
+      }
+     },
+     {
+      "id": "you",
+      "show": "The Earth pulls on you.",
+      "a": "Yes, just as hard.",
+      "no": {
+       "No, I do not.": "small-things-do-not-pull",
+       "Yes, but far more weakly.": "small-things-do-not-pull"
+      }
+     },
+     {
+      "id": "tunnel",
+      "show": "Somebody draws rain on the far side of the Earth. It goes from the ground up into the sky.",
+      "a": "The rain should fall to the ground there, too.",
+      "no": {
+       "Nothing, since that side is upside down.": "one-down-for-all",
+       "There is no rain on that side.": "one-down-for-all"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "bet-on-the-drop",
+   "can": "drop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pair": "a big and a small potato, or two other things of the same kind",
+      "result": "they land together, or so close that you cannot tell",
+      "more": "what if the big one were a hundred times as heavy?"
+     },
+     {
+      "pair": "two equal sheets of paper, one flat and one crumpled",
+      "result": "the crumpled one lands well before the flat one",
+      "more": "which one is heavier? how can you check?"
+     },
+     {
+      "pair": "a small flat book and a sheet of paper smaller than the book; first side by side, then with the paper lying on top of the book",
+      "result": "side by side the paper is later; on top of the book it comes down with it",
+      "more": "what did the book do for the paper? it pushed the air out of the way"
+     },
+     {
+      "pair": "two equal small plastic bottles, one full of water and one half full, caps tight",
+      "result": "nearly together, though one is about twice as heavy",
+      "more": "which one made the bigger bump? why?"
+     }
+    ]
+   },
+   "materials": "{pair} | a folded towel on the floor",
+   "setup": "stand beside the towel, not on a chair | hold both things at the same height, their undersides level",
+   "ask": "ask before: which one lands first, or both together? | let go of both at once; listen and look; five goes, and change hands | usual result: {result} | ask: what made the difference, or why was there none? | ask: {more}",
+   "watch": [
+    {
+     "see": "says air held one of them up",
+     "means": "names the thing that really makes the difference",
+     "next": "ask: what would happen on the Moon, with hardly any air? | they land together"
+    },
+    {
+     "see": "says the heavier one won, though the sounds came together",
+     "means": "the idea is stronger than one look",
+     "next": "close your eyes and only listen: one sound or two?"
+    },
+    {
+     "see": "one lands a bit sooner, now one, now the other",
+     "means": "hands do not let go at the same moment",
+     "next": "lay both at the edge of a table and push them off together with a ruler, onto the towel"
+    },
+    {
+     "see": "says the pull is the same on both",
+     "means": "half of it: they fall alike, but they are not pulled alike",
+     "next": "ask: which one is harder to hold up?"
+    }
+   ],
+   "safety": "clear the floor, feet away from the towel | nothing that is heavy, sharp or can break | only drop things you are holding, from your own height | small things: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "down-is-everywhere",
+   "can": "round",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "act": "stands in the rain",
+      "ans": "the rain comes from the sky to the ground at every place, toward the middle of the circle"
+     },
+     {
+      "act": "lets go of a ball",
+      "ans": "each ball goes to the feet of the one who dropped it"
+     },
+     {
+      "act": "pours juice into a cup",
+      "ans": "the open side of each cup points away from the circle, and the juice goes in toward the middle"
+     },
+     {
+      "act": "throws a ball up and catches it again",
+      "ans": "up is away from the circle, and the ball comes back to the same hands"
+     }
+    ]
+   },
+   "materials": "a ball or an orange | paper and pencil",
+   "setup": "child draws a big circle for the Earth, and four tiny people: at the top, at the bottom, left and right, each with feet on the ground",
+   "ask": "say: each of them {act}. draw the way it goes | answer: {ans} | ask: which way is down for each one? draw an arrow for each down | what do the four arrows point at? | then hold up the ball and turn it: who is upside down now? | answer: nobody; every person has the ground below and the sky above",
+   "watch": [
+    {
+     "see": "all four arrows point at the middle",
+     "means": "has down as toward the middle of the Earth",
+     "next": "ask: what if one of them dug a hole through to the middle? which way would down be there? | from every side, toward that point"
+    },
+    {
+     "see": "all arrows point to the bottom of the page",
+     "means": "goes by the paper; very common",
+     "next": "turn the page round: does the ball now fall another way?"
+    },
+    {
+     "see": "draws the lowest person falling off",
+     "means": "the same idea",
+     "next": "ask: people live there; what do they see when they look at their feet?"
+    },
+    {
+     "see": "draws the people inside the Earth, or flat ground",
+     "means": "may have another picture of the Earth",
+     "next": "ask: tell me about your Earth; then look at a globe or a photo from space"
+    }
+   ],
+   "safety": "if you use a small ball or a marble: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "tides and orbits": "later",
+  "weight and mass as two words": "only touched: how hard it is pulled, and how hard it is to get moving"
+ },
+ "sources": [
+  "https://www.sciencelearn.org.nz/resources/294-alternative-conceptions-about-gravity",
+  "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/"
+ ]
+}

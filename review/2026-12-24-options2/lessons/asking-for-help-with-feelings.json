@@ -1,0 +1,17 @@
+{
+ "id": "asking-for-help-with-feelings",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Never, you should always handle it alone\", \"Only when the feeling is really, really big\", \"Anytime the feeling feels too big or you need help\", \"Only when you have done something wrong\"]",
+   "new": "  options: [\"Never, you should always handle it alone\", \"Only when the feeling is really, really, really big\", \"Anytime the feeling feels too big or you need help\", \"Only when you have done something wrong\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"I need help — I feel really sad\", \"I am too angry to calm down by myself\", \"I feel scared and I need a hug\", \"All of these are good ways to ask for help\"]",
+   "new": "  options: [\"I need help — I feel really sad\", \"I am too angry and I cannot calm down by myself\", \"I feel scared and I need a hug\", \"All of these are good ways to ask for help\"]",
+   "why": "Question 3: the right option was clearly the longest."
+  }
+ ]
+}

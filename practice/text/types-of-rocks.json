@@ -1,0 +1,143 @@
+{
+ "title": "Types of rocks",
+ "intro": "Your child is learning that the three rock groups tell how a rock was made, not how it looks.",
+ "errors": {
+  "goes-by-color-or-shape": {
+   "means": "Your child may sort by looks first, as most of us do.",
+   "next": "Ask, \"How was it made? What in the rock tells you that?\""
+  },
+  "mixes-igneous-and-metamorphic": {
+   "means": "Both need great heat, so your child may mix up melted and squeezed.",
+   "next": "Ask, \"Did it melt?\" If yes, it is igneous when it hardens."
+  },
+  "mixes-sedimentary-and-igneous": {
+   "means": "Both can look grainy.",
+   "next": "Ask, \"Are these loose grains stuck together, or crystals grown into each other?\""
+  },
+  "mixes-sedimentary-and-metamorphic": {
+   "means": "Both can look striped.",
+   "next": "Ask, \"Are these layers of sand or mud, or bent bands of crystals?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way round, or started from the end.",
+   "next": "Ask, \"Which one is at the very start?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the start and the end but not the middle.",
+   "next": "Ask, \"Could this step happen if that one had not happened yet?\""
+  },
+  "takes-made-things-for-rock": {
+   "means": "Brick, concrete and glass are hard and lie about like stones.",
+   "next": "Ask, \"Did people make this?\""
+  },
+  "thinks-rocks-stay-the-same": {
+   "means": "A rock never changes while we look at it.",
+   "next": "Ask, \"Where does sand come from?\""
+  }
+ },
+ "tasks": {
+  "how-was-it-made": {
+   "title": "How was it made",
+   "about": "This checks whether your child can find the group from the way a rock was made."
+  },
+  "journey-of-a-grain": {
+   "title": "Journey of a grain",
+   "about": "This checks whether your child can put the journey of a grain of rock in order."
+  },
+  "what-the-rock-tells": {
+   "title": "What the rock tells",
+   "about": "This checks whether your child can read clues in a rock and knows their limits."
+  },
+  "interview-a-rock": {
+   "title": "Interview a rock",
+   "materials": "Three to five rocks from a walk, a garden shop or a gravel path, a magnifying glass if you have one, water and paper.",
+   "setup": "Wash the rocks, since colors show better when wet. Lay them on paper in good light, indoors. Give each a number.",
+   "say": "\"We ask each rock the same questions. The first is about {first}\" \"Is it one color or many? Does anything look like a shell?\" Write the answers beside its number. \"How do you think it was made? What makes you say so?\" What it can mean: {tell}. \"Some rocks do not tell. A question mark is a good answer, and geologists cut rocks open to be sure.\"",
+   "watch": [
+    {
+     "see": "Gives a clue as the reason.",
+     "means": "Your child reads the rock, not the color.",
+     "next": "Ask, \"Which clue would change your mind?\""
+    },
+    {
+     "see": "Goes by pretty or ugly, light or dark.",
+     "means": "This is natural.",
+     "next": "Sort them like that first. Then ask, \"And by how they were made?\""
+    },
+    {
+     "see": "Has a piece of brick, concrete or glass among them.",
+     "means": "This is very common in towns.",
+     "next": "Say, \"People made this one.\" Ask, \"How can you tell?\""
+    },
+    {
+     "see": "Wants to break one open.",
+     "means": "Your child is curious, and it is not safe.",
+     "next": "Say, \"Chips fly into eyes. Find one that is broken already.\""
+    }
+   ],
+   "safety": "Use no hammer, since chips can fly into eyes. Small stones are a choking risk for a child under 3 or one who mouths things. Do not climb on cliffs or dig under an edge, and stay away from roads and water. Take rocks only where it is allowed, not in national parks. Do not lick rocks. Keep the magnifying glass away from the sun. Wash hands after."
+  },
+  "three-ways-with-chocolate": {
+   "title": "Three ways with chocolate",
+   "materials": "You need {stuff}, one small piece of each, a grater, foil, a bowl, warm water, clean hands and a clean table.",
+   "setup": "You grate the chocolate. Make a small pile in foil: dark, light, dark.",
+   "say": "One: press the foil packet hard, then look. \"Which kind of rock is like this?\" (Sedimentary.) Two: close it, warm it in your hands, fold and press until soft, not runny, and look. \"Which kind?\" (Metamorphic.) Three: you set the foil on warm water until runny. Let it cool. \"Which kind?\" (Igneous.) \"{q}\" \"What is different with real rock?\" (Far hotter, deeper and longer.)",
+   "watch": [
+    {
+     "see": "Says soft is not melted, and that this makes the difference.",
+     "means": "Your child may tell metamorphic from igneous.",
+     "next": "Ask, \"If a baked rock melts a little, what then?\" (Then a part of it is on its way to igneous.)"
+    },
+    {
+     "see": "The second one melted at once.",
+     "means": "Hands were warm.",
+     "next": "Say, \"Too hot, now it is magma!\" Start again and press for a shorter time."
+    },
+    {
+     "see": "Wants to eat it.",
+     "means": "That is fine, at the end.",
+     "next": "Name the group of each chocolate rock first, then eat it."
+    },
+    {
+     "see": "Says rocks are not made of chocolate.",
+     "means": "That is quite right.",
+     "next": "Ask, \"What does the model get wrong?\""
+    }
+   ],
+   "safety": "A grater is sharp, and you use it. Only you or another grown-up handles the warm water. Check for allergy: milk, nuts, soy. Chocolate is dangerous for dogs and cats, so keep it away from them. Playdough in two colors does for the first two steps: playdough from a shop, or a recipe that cooks the dough, and never dough made with raw flour. It is not for eating. Many contain wheat, so check for allergy. Keep it from pets (salt).",
+   "values": {
+    "which of the three still shows the layers best? (the first one)": "Which of the three still shows the layers best? (The first one.)",
+    "how could the last one become the first again? (grate it, and press the crumbs together)": "How could the last one become the first again? (Grate it, and press the crumbs together.)",
+    "what would you do to the first to get the last, without stopping at the second? (melt it at once)": "What would you do to the first to get the last, without stopping at the second? (Melt it at once.)"
+   }
+  }
+ },
+ "lines": {
+  "rock-group": "Which group does this rock belong to? Tap one. Then tap the check mark.",
+  "rock-group.ig": "It was melted, and then it cooled and hardened.",
+  "rock-group.sed": "Bits, shells or salts were laid down and became solid. Nothing melted.",
+  "rock-group.met": "An older rock was changed by heat, pressure or both. It did not melt.",
+  "sandstone-story": "This is how a mountain becomes sandstone. Tap them in order. Then tap the check mark.",
+  "sandstone-story.why": "Rock breaks and bits travel. They settle and get covered and pressed. Minerals in the water glue them.",
+  "three-kinds-story": "One bit of rock goes through all three groups. It starts as magma. Tap them in order. Then tap the check mark.",
+  "three-kinds-story.why": "Magma cools to granite. At the surface it breaks into sand. Sand becomes sandstone, and heat and pressure make quartzite.",
+  "rock-why.melted": "Which group is it now? Tap one. Then tap the check mark.",
+  "rock-why.melted.why": "Changed without melting is metamorphic. Melted and hardened is igneous.",
+  "rock-why.black": "What do you say? Tap one. Then tap the check mark.",
+  "rock-why.black.why": "Coal, slate and some limestones are black too. Look at how it is built.",
+  "rock-why.crystals": "Which one cooled more slowly? Tap one. Then tap the check mark.",
+  "rock-why.crystals.why": "In slow cooling the crystals have time to grow.",
+  "rock-why.brick": "Which rock group is it? Tap one. Then tap the check mark.",
+  "rock-why.brick.why": "A brick is clay that people shaped and burned. The sea has only rounded it.",
+  "rock-why.round": "What made the pebbles round? Tap one. Then tap the check mark.",
+  "rock-why.round.why": "The stones bump and grind. The shape tells about the trip, not the group.",
+  "rock-why.shell-rock": "Which group fits best? Tap one. Then tap the check mark.",
+  "rock-why.shell-rock.why": "Shells sank into mud. Melting would have destroyed them, and strong squeezing mostly does too.",
+  "rock-why.how-long": "What is a good answer? Tap one. Then tap the check mark.",
+  "rock-why.how-long.why": "Dried mud gets soft again in the rain. Rock needs pressure, glue and much time.",
+  "rock-why.granite-top": "How can that be? Tap one. Then tap the check mark.",
+  "rock-why.granite-top.why": "Land rises very slowly while rain, ice and rivers take off the top.",
+  "rock-why.mineral": "What are the spots? Tap one. Then tap the check mark.",
+  "rock-why.mineral.why": "A rock is made of one or more minerals. In granite they grew together as crystals."
+ }
+}

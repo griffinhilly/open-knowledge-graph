@@ -1,0 +1,147 @@
+{
+ "title": "Zero means none",
+ "intro": "Zero is the number for none, and \"zero\" and \"none\" tell the same amount. Zero comes just before one and is fewer than one.",
+ "errors": {
+  "one-for-zero": {
+   "means": "Your child may treat one as the smallest amount, or not know the word used.",
+   "next": "Take the one thing off a plate, then name what is left: none, zero."
+  },
+  "some-for-zero": {
+   "means": "Your child may not know the word yet, or may like that plate.",
+   "next": "Use the words at snack time: none left, zero left."
+  },
+  "picks-the-empty-one": {
+   "means": "Your child may be tapping the empty plate every time without listening for the number.",
+   "next": "With real plates, ask for one, then none, then two."
+  },
+  "another-amount": {
+   "means": "Your child may not have that number exact yet.",
+   "next": "Count what is on each plate together."
+  }
+ },
+ "tasks": {
+  "all-gone": {
+   "title": "Until they are gone",
+   "materials": "You need {n} {things}.",
+   "setup": "Line up {n} {things}. Ask your child how many there are.",
+   "say": "\"Put one {where}.\" Ask, \"How many are left here?\" Go on until the last one is gone. Then ask again, \"How many now?\"",
+   "watch": [
+    {
+     "see": "Says zero.",
+     "means": "Your child may know that no things has a number.",
+     "next": "Bring one back and ask again, then take it away."
+    },
+    {
+     "see": "Says none, nothing or all gone.",
+     "means": "The idea is right, though your child may not use the word zero yet.",
+     "next": "Say both: \"None left. That is zero.\""
+    },
+    {
+     "see": "Says one, or says {n}.",
+     "means": "Your child may expect every answer to be at least one, or may remember the number at the start.",
+     "next": "Look at the empty place together and name it zero."
+    },
+    {
+     "see": "Goes to find the hidden ones.",
+     "means": "Where they went may be more interesting, and that is not wrong.",
+     "next": "Pat the empty place and ask about here."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks. Use a paper or cloth bag only, never plastic, because of suffocation risk. No bag goes over a head."
+  },
+  "give-me-zero": {
+   "title": "Fill my hand",
+   "materials": "6 {things}.",
+   "setup": "Put the {things} in a pile by your child. Hold out an open hand, and empty it after each go.",
+   "say": "Ask for these one go at a time: {x}, then {y}, then {z}. Say, \"Put that many in. Then say done.\" Later, ask for none in place of zero.",
+   "watch": [
+    {
+     "see": "Leaves your hand empty for zero and says done.",
+     "means": "Your child may know the word zero.",
+     "next": "Ask, \"How many are in my hand now?\""
+    },
+    {
+     "see": "Gives one for zero.",
+     "means": "Your child may not know the word, or may think a number always means giving something.",
+     "next": "Empty your hand and say, \"Zero. None at all.\""
+    },
+    {
+     "see": "Gets it right for none but not for zero.",
+     "means": "The idea may be there while the word is new.",
+     "next": "Use the two words together all day."
+    },
+    {
+     "see": "Does nothing and does not say done.",
+     "means": "You cannot tell yet. Your child may be waiting, or puzzled.",
+     "next": "Ask for one, then ask for zero again."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "cups-in-order": {
+   "title": "Cups in order",
+   "materials": "3 cups or bowls and some {things}.",
+   "setup": "Put {things} in the cups: none in one, {a} in another and {b} in the last. Mix up the cups.",
+   "say": "\"Put the cups in order, fewest first.\" Point to the empty cup and ask, \"What number is this one?\" Then, \"Why does it go there?\" The order is empty, {a}, {b}.",
+   "watch": [
+    {
+     "see": "Puts the empty cup first and gives a reason.",
+     "means": "Your child may see zero as an amount smaller than the others.",
+     "next": "Ask what number comes just before one."
+    },
+    {
+     "see": "Leaves the empty cup out.",
+     "means": "Your child may think an empty cup has nothing to count, so it has no place in the order.",
+     "next": "Ask where it could go. Put one thing in, then take it out."
+    },
+    {
+     "see": "Orders from most to fewest.",
+     "means": "Your child may have the order right and the word fewest the wrong way around.",
+     "next": "Say \"least, then more, then most\" and try again."
+    },
+    {
+     "see": "Puts it first but says it has no number.",
+     "means": "Your child may know it is the smallest and not yet that zero is a number.",
+     "next": "Count back together: two, one, zero."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "zero-elephants": {
+   "title": "Silly zero questions",
+   "materials": "Nothing to gather.",
+   "setup": "Look around, or think about {place}.",
+   "say": "\"How many {real} are there in {place}?\" Then ask, \"How many real, full-size {silly}?\" Last, say, \"Now you make up a zero one.\"",
+   "watch": [
+    {
+     "see": "Says zero {silly} and makes up another.",
+     "means": "Your child may use zero for things that are not there.",
+     "next": "Ask for something there is only one of."
+    },
+    {
+     "see": "Says none, or \"no {silly}.\"",
+     "means": "The idea is right.",
+     "next": "Say it back with zero: \"Yes, zero {silly}.\""
+    },
+    {
+     "see": "Counts toy or picture {silly}.",
+     "means": "It is a fair answer from a child who looked carefully.",
+     "next": "Agree, then ask about real ones."
+    },
+    {
+     "see": "Laughs or says a silly number.",
+     "means": "Your child may be playing with the joke.",
+     "next": "Say a true one, then a silly one, and let your child fix the silly one."
+    }
+   ]
+  },
+  "plate-with-none": {
+   "title": "Find the plate",
+   "about": "This checks whether your child picks the empty plate when asked for none, and another plate when asked for a number."
+  },
+  "plate-with-zero": {
+   "title": "Find zero",
+   "about": "The same game, asking for \"zero\" instead of \"none.\""
+  }
+ }
+}

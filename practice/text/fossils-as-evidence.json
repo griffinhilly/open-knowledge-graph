@@ -1,0 +1,151 @@
+{
+ "title": "Fossils",
+ "intro": "Your child is learning that a fossil is the remains or a trace of something that lived long ago, and what such a find can and cannot show.",
+ "errors": {
+  "mixes-up-the-layers": {
+   "means": "Your child may think of depth, and not of time.",
+   "next": "Ask, \"In a pile of laundry, which shirt was thrown in first?\""
+  },
+  "mixes-up-the-times": {
+   "means": "Your child may put people and dinosaurs in one time, as films and toys often do.",
+   "next": "Say, \"More than 60 million years lie between the last large dinosaurs and the first people.\""
+  },
+  "says-more-than-the-find-shows": {
+   "means": "Your child may take a good story for proof.",
+   "next": "Ask, \"What do you see, and what do you add?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way round, or started from the end.",
+   "next": "Ask, \"Which one is at the very start?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the start and the end but not the middle.",
+   "next": "Ask, \"Could this step happen if that one had not happened yet?\""
+  },
+  "takes-a-gap-for-proof": {
+   "means": "Your child may think that everything leaves a fossil.",
+   "next": "Ask, \"How many of the leaves of last fall can you still find?\""
+  },
+  "takes-any-old-or-odd-thing": {
+   "means": "Your child may go by looks or age only.",
+   "next": "Ask, \"Was it once alive, or made by something alive? And how long ago?\""
+  },
+  "thinks-one-animal-changed": {
+   "means": "Your child may think of change as something one animal does.",
+   "next": "Ask, \"Can your cat lose a toe because it runs a lot?\""
+  },
+  "thinks-only-bones-are-fossils": {
+   "means": "Your child may think that fossils are bones.",
+   "next": "Ask, \"What else can an animal leave behind?\""
+  },
+  "thinks-the-land-was-always-so": {
+   "means": "Your child may think that land and climate never change.",
+   "next": "Ask, \"What if the ground itself was once under the sea?\""
+  }
+ },
+ "tasks": {
+  "fossil-or-not": {
+   "title": "Fossil or not",
+   "about": "This checks whether your child can tell a fossil from other finds."
+  },
+  "from-fish-to-find": {
+   "title": "From fish to find",
+   "about": "This checks whether your child can put in order how a fossil forms and the story of life."
+  },
+  "what-does-the-find-show": {
+   "title": "What the find shows",
+   "about": "This checks whether your child can say what a find shows and what it does not."
+  },
+  "the-pile-of-days": {
+   "title": "The pile of days",
+   "materials": "Five towels, sweaters or sheets of newspaper. Five small flat things, one for each: a leaf, a drawing, a sock, a spoon, a ticket. Two scraps with dates, one early and one late.",
+   "setup": "You build the pile: a layer, a thing on it, the next layer, and so on, one for each day. Put the dated scraps in the lowest and the top layer. Then {trick}.",
+   "say": "\"You are the scientist, and each layer is one day. Lift the layers one by one from the top.\" \"Which thing lay there first? How do you know?\" Then ask, \"{q}\" What it shows: {learn}. \"How is a cliff like this pile, and how is it not?\"",
+   "watch": [
+    {
+     "see": "Says the lowest is the oldest, and names a case where not.",
+     "means": "Your child can use the rule and knows its limit.",
+     "next": "Ask, \"Two cliffs far apart have the same kind of shell in one layer. What could that tell you?\""
+    },
+    {
+     "see": "Says the top one is oldest.",
+     "means": "Your child may think that what is found first came first.",
+     "next": "Build the pile again together, saying the days."
+    },
+    {
+     "see": "Looks for the date at once.",
+     "means": "This is clever, since scientists do look for something they can date.",
+     "next": "Ask, \"And if only one layer has a date?\" The ones below it are older, and the ones above are younger."
+    },
+    {
+     "see": "Makes up a story for the days.",
+     "means": "It is fun, and it shows thinking about time.",
+     "next": "Ask, \"Which part of the story does the pile prove?\""
+    }
+   ],
+   "safety": "Small things are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "leave the pile as it is": "leave the pile as it is",
+    "which thing came last? (the top one)": "Which thing came last? (The top one.)",
+    "here the scrap with the latest date lies at the bottom. what happened? (somebody turned the pile over; real rock layers can be tipped and folded too)": "Here the scrap with the latest date lies at the bottom. What happened? (Somebody turned the pile over. Real rock layers can be tipped and folded too.)",
+    "there is nothing from one of the days. does that prove that nothing happened on that day? (no, the layer is gone; rock layers get worn away too)": "There is nothing from one of the days. Does that prove that nothing happened on that day? (No, the layer is gone. Rock layers get worn away too.)"
+   }
+  },
+  "what-can-a-print-tell": {
+   "title": "What a print can tell",
+   "materials": "Playdough, rolled flat, {thing}, and another person if you can.",
+   "setup": "One of you presses {thing} into the dough while the other looks away, then hides it.",
+   "say": "\"Here is a trace. Tell me what you can know for sure, and what is only a guess.\" Write two lists. Sure: {sure}. Guess: {unsure}. Then show the thing. \"What was missing in the print?\" \"What would have to happen for this print to last a million years?\" (Quick cover with mud, many layers, time, and luck.)",
+   "watch": [
+    {
+     "see": "Keeps sure and guess apart.",
+     "means": "Your child reads a trace the way scientists do.",
+     "next": "Ask, \"What second find would help you with one of your guesses?\""
+    },
+    {
+     "see": "Puts color or a name on the sure list.",
+     "means": "Your child may fill the gap from memory.",
+     "next": "Ask, \"Where in the print can you see the color?\""
+    },
+    {
+     "see": "The print is not clear.",
+     "means": "The dough may be too dry or too soft, or was pressed twice.",
+     "next": "Knead it, roll it flat and press once."
+    },
+    {
+     "see": "Says it is not a real fossil.",
+     "means": "That is right: it is a model.",
+     "next": "Ask, \"What is the same as in a real one, and what is not?\" (The shape is the same. It is not old and not stone.)"
+    }
+   ],
+   "safety": "Use playdough from a shop, or a recipe that cooks the dough, and never dough made with raw flour. It is not for eating. Many contain wheat, so check for allergy. Keep it from pets (salt). Small things are a choking risk for a child under 3 or one who mouths things. With leaves, use only plants you know are safe, put nothing in the mouth, and wash hands after."
+  }
+ },
+ "lines": {
+  "is-it-a-fossil": "Is this a fossil? Tap one. Then tap the check mark.",
+  "is-it-a-fossil.fossil": "It is left from something that lived very long ago, or a trace it made.",
+  "is-it-a-fossil.not": "It was never alive, or it is far too young.",
+  "fish-to-fossil": "This is how a fish becomes a fossil that somebody finds. Tap them in order. Then tap the check mark.",
+  "fish-to-fossil.why": "Quick burial keeps the bones from being eaten or washed away. Layers press the mud to rock. Much later the rock is lifted and worn away.",
+  "story-of-life": "This is the story of life on Earth, oldest to newest. Tap them in order. Then tap the check mark.",
+  "story-of-life.why": "The oldest rocks with signs of life show only tiny cells. Fish come long before land animals with legs. People come very late.",
+  "fossil-why.shells-up-high": "What is the best explanation? Tap one. Then tap the check mark.",
+  "fossil-why.shells-up-high.why": "The shells are inside the rock. Mud on the sea floor turned to stone, and the land rose.",
+  "fossil-why.two-layers": "What do we know? Tap one. Then tap the check mark.",
+  "fossil-why.two-layers.why": "Layers pile up from below, so the lowest is the oldest.",
+  "fossil-why.horse": "What changed? Tap one. Then tap the check mark.",
+  "fossil-why.horse.why": "No single horse lost its toes. Over millions of years the young were a little different. There were many side branches.",
+  "fossil-why.jellyfish": "Why? Tap one. Then tap the check mark.",
+  "fossil-why.jellyfish.why": "Hard parts last long enough to turn to stone. Soft parts seldom do.",
+  "fossil-why.tracks": "What can we be sure of? Tap one. Then tap the check mark.",
+  "fossil-why.tracks.why": "The prints show size and direction. Who they were to each other, or if they came together, is a guess.",
+  "fossil-why.wings-and-teeth": "What does it show? Tap one. Then tap the check mark.",
+  "fossil-why.wings-and-teeth.why": "Several such skeletons were found. They show features of both groups in one animal.",
+  "fossil-why.film": "What do the rocks say? Tap one. Then tap the check mark.",
+  "fossil-why.film.why": "No human bone or tool was ever found with giant dinosaurs. More than 60 million years lie between them.",
+  "fossil-why.palms": "What does this tell us? Tap one. Then tap the check mark.",
+  "fossil-why.palms.why": "Alligators and turtles need warmth. The climate there has changed a great deal.",
+  "fossil-why.all-gone": "What is right? Tap one. Then tap the check mark.",
+  "fossil-why.all-gone.why": "Birds come from small feathered dinosaurs. Crocodiles are only cousins."
+ }
+}

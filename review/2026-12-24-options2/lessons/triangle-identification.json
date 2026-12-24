@@ -1,0 +1,11 @@
+{
+ "id": "triangle-identification",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"The child is wrong — a triangle only needs three straight sides and three corners, regardless of whether the sides are equal\"",
+   "new": "    - \"The child is wrong — three straight sides and three corners are enough\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

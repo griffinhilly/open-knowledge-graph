@@ -1,0 +1,168 @@
+{
+ "title": "Feeling frustrated, and why",
+ "intro": "Frustrated means annoyed and stuck, because something stands between you and what you want. Naming what is in the way helps, and being stuck says nothing about how smart you are.",
+ "errors": {
+  "blames-the-self": {
+   "means": "The child may think being stuck is always their own fault.",
+   "next": "Ask, \"Could even an expert do it like that, with the thing broken or missing?\""
+  },
+  "blames-the-thing": {
+   "means": "It may be easier to say the thing is broken.",
+   "next": "Ask, \"Could someone else do it with the same thing?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "what-is-in-the-way": {
+   "title": "What is in the way?",
+   "about": "Checks whether the child can tell practice, a broken or missing thing and waiting apart."
+  },
+  "three-ways-on": {
+   "title": "Three ways on",
+   "materials": "Paper and a pencil",
+   "setup": "Say: {story}",
+   "say": "Ask, \"What exactly is in the way?\" Then, \"Find three different ways on: one on your own, one with help, one that changes the plan.\" They could be: {ways}. Ask, \"Which would you try first? Why that one?\"",
+   "watch": [
+    {
+     "see": "Finds three ways that really differ.",
+     "means": "The child has more than \"try harder.\"",
+     "next": "Ask, \"What if none of them works?\""
+    },
+    {
+     "see": "Says \"try again\" three times.",
+     "means": "Sticking to it is one way.",
+     "next": "Ask, \"What could be different the next time?\""
+    },
+    {
+     "see": "Says only to ask someone.",
+     "means": "That is a good way.",
+     "next": "Ask, \"What would you say to them, so that they know where you are stuck?\""
+    },
+    {
+     "see": "Says to throw it away.",
+     "means": "Stopping is a way too.",
+     "next": "Ask, \"How would {who} feel about that tomorrow?\""
+    }
+   ]
+  },
+  "go-on-or-stop": {
+   "title": "Go on or stop?",
+   "materials": "Nothing",
+   "setup": "Say: {story}",
+   "say": "\"One of us speaks for going on and one for stopping, one minute each. Then we swap.\" Ask, \"What would you want to know before you decide?\" Some things to think about: {think}. There is no one right answer.",
+   "watch": [
+    {
+     "see": "Gives a reason for both sides.",
+     "means": "The child can weigh it.",
+     "next": "Ask, \"Is there something in between?\""
+    },
+    {
+     "see": "Says \"Never give up.\"",
+     "means": "The child may have heard it often.",
+     "next": "Ask, \"What if it hurts, or costs too much?\""
+    },
+    {
+     "see": "Says to stop at once.",
+     "means": "Being stuck is unpleasant.",
+     "next": "Ask, \"What would {who} miss?\""
+    },
+    {
+     "see": "Finds a third way.",
+     "means": "That is often the best.",
+     "next": "Ask how it would go."
+    }
+   ]
+  },
+  "a-bit-too-hard": {
+   "title": "A bit too hard",
+   "materials": "{need}",
+   "setup": "Choose a time when the child is rested and fed. You do it too, at the same time. Say, \"This is meant to be tricky. It does not matter if we finish.\"",
+   "say": "Both try for about three minutes: {job}. When one of you is stuck, that one says aloud, \"I am stuck at ...\" Then each says one thing that helped a bit, or made it worse. Stop when either of you wants to.",
+   "watch": [
+    {
+     "see": "Says where they are stuck.",
+     "means": "The child knows what is in the way.",
+     "next": "Ask, \"Do you want an idea, or do you want to find it?\""
+    },
+    {
+     "see": "Gets cross.",
+     "means": "It was meant to be hard.",
+     "next": "Say, \"It is annoying. I find it so too. Shall we take a break, try another way, or stop?\""
+    },
+    {
+     "see": "Gives up at once.",
+     "means": "The child may have had enough hard things today.",
+     "next": "That is fine. Do yours and grumble aloud."
+    },
+    {
+     "see": "Finds it easy.",
+     "means": "Hard is different for everyone.",
+     "next": "Ask the child to show you."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Set no time to beat and do not compare who was better. Also: {safe}.",
+   "values": {
+    "paper and pencil": "Paper and pencil",
+    "a mirror, paper, pencil": "A mirror, paper and a pencil",
+    "a deck of cards": "A deck of cards",
+    "a pair of shoes with laces": "A pair of shoes with laces",
+    "a mirror that stands firmly or hangs": "use a mirror that stands firmly or hangs, and set it up yourself",
+    "on a table, not where small children crawl": "build on a table, not where small children crawl",
+    "shoes on the table or floor, not on feet": "keep the shoes on the table or floor, not on feet"
+   }
+  },
+  "size-of-help": {
+   "title": "What size of help?",
+   "materials": "The work the child is stuck on",
+   "setup": "Use this when the child is really stuck on {what}.",
+   "say": "Ask, \"Which help would you like: small, middle or big? Small: {small}. Middle: {middle}. Big: {big}.\" Give exactly that, then stop. The child may choose again.",
+   "watch": [
+    {
+     "see": "Chooses small.",
+     "means": "The child wants to find it.",
+     "next": "Give it, then sit on your hands."
+    },
+    {
+     "see": "Chooses big.",
+     "means": "The child has had enough for now, or never saw how it goes.",
+     "next": "Do it slowly. Ask if the child wants to do the last bit."
+    },
+    {
+     "see": "Says \"Go away.\"",
+     "means": "The child needs room.",
+     "next": "Say, \"I am in the kitchen. Call me.\""
+    },
+    {
+     "see": "Cries or throws things.",
+     "means": "The child is past the point of choosing.",
+     "next": "Leave the work. Offer food, rest or company first."
+    },
+    {
+     "see": "The same kind of work is a fight almost every day.",
+     "means": "The child may need another way of teaching, glasses, or a check of how they learn.",
+     "next": "Talk to the teacher and to the child's doctor."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Never do it over the child's head, unless there is danger."
+  }
+ },
+ "lines": {
+  "way": "What is in the way? Tap one. Then tap the check mark.",
+  "way.skill": "Nothing is broken and there is no wait. Practice, help or another way is what is needed.",
+  "way.thing": "Nobody could do it like this. Something has to be mended, found or replaced.",
+  "way.time": "Nothing is wrong and nothing is missing. The time has not come yet."
+ }
+}

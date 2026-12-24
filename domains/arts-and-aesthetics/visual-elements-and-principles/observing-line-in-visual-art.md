@@ -22,53 +22,80 @@ status: validated
 # Observing Line in Visual Art
 
 ## Core Idea
-Line is the most basic visual element, created by a mark that extends in space. Lines can be straight, curved, diagonal, or varied in weight and quality, and each type communicates different visual messages—stability, movement, energy, or delicacy. Lines are fundamental to all visual media, from drawing to graphic design.
+A line is the path made by a moving point. It can be long or short, thick or thin, straight or bent. In a picture, lines have jobs. They can show an edge, make a place dark, show what a surface is like or show that something moves. One line can have two jobs at once. Some pictures have hardly any drawn lines. There, the edges come from colors that meet. To read a picture, look at its lines before you judge it.
+
+## How It's Best Learned
+
+1. Choose one picture with many lines: a comic, a woodcut or the Great Wave by Hokusai. A grown-up searches for pictures on a screen.
+2. Look for ten slow breaths and say nothing.
+3. Find a line that shows an edge, a place made dark by lines, and lines that show a surface.
+4. Say, "I see these lines here, and they show this." Point to them.
+5. Copy a piece as big as a stamp. Draw only the lines, not the thing. Keep pens away from library books.
+6. Draw a tree your own way. Then draw it by another rule, such as only short strokes.
+
+Stuck because there is too much? Look through a small hole in a piece of paper.
+
+## Common Misconceptions
+
+- "Lines only go around things." They also make shade, fur and speed. Hunt for those.
+- "There must be an outline." Many paintings have none.
+- "Upright lines mean strength, and level ones mean calm." Many people feel so, but not all. Look at what the line does in this picture.
+- "A dark place is colored in." Go close. It may be many thin lines.
+- "The artist drew what was there." Dürer had never seen a rhinoceros, and gave his an extra small horn.
 
 ## Questions
 
 ```yaml
-- question: "An architect wants to design a building facade that communicates strength, stability, and authority. Which type of line should dominate the design?"
+- question: "In a drawing many thin lines lie close together on the side of a box away from the lamp. What do they do?"
   type: multiple-choice
   options:
-    - "Diagonal lines — they create visual energy and dynamism"
-    - "Curved lines — they suggest organic flow and approachability"
-    - "Vertical lines — they suggest strength and an upright, assertive presence"
-    - "Horizontal lines — they suggest rest and calm"
+    - "They show that the box moves"
+    - "They show an edge"
+    - "They make that side look dark"
+    - "They show that the box is made of hair"
   answer: 2
-  explanation: "Vertical lines suggest strength, alertness, and authority — associations drawn from upright figures, standing columns, and tall structures. Diagonal lines suggest tension or movement, curved lines suggest organic grace, and horizontal lines suggest rest. These associations come from a lifetime of physical experience: standing figures and tall columns are vertical; a resting body or a calm horizon is horizontal."
+  explanation: "From a step back the lines melt together into a gray. The closer they are, the darker it looks."
 
-- question: "A photograph shows a group of dancers all facing and leaning the same direction. Even though no line has been drawn, viewers follow a clear directional path. What creates this?"
+- question: "In a comic there are three dashes behind a running dog. What are they for?"
   type: multiple-choice
   options:
-    - "Color contrast between the dancers and the background"
-    - "An implied line created by the repeated alignment and direction of the figures"
-    - "The rectangular frame of the photograph itself"
-    - "The empty negative space between the dancers"
+    - "They are sticks on the ground"
+    - "They show that the dog is fast"
+    - "They show its fur"
+    - "They are its shadow"
   answer: 1
-  explanation: "An implied line is created when repeated elements, aligned objects, or the direction of a gaze or movement creates a visual path without any literal drawn mark. A row of aligned figures leaning in one direction generates a powerful implied line — the eye follows the implied direction just as readily as it follows a drawn line."
+  explanation: "You would not see such lines on a real street. Readers have learned what they mean."
 
-- question: "A thin, even line and a thick line that varies from thin to thick communicate the same visual message to a viewer."
-  type: true-false
-  answer: false
-  explanation: "Line quality — variation in weight, speed, and character — carries meaning. A thin, uniform line feels mechanical and controlled; a thick, varying line feels bold, energetic, and gesture-driven, suggesting the physical pressure of the hand that made it. The same subject drawn with different line qualities produces completely different emotional responses."
-
-- question: "A diagonal line in a composition tends to create a sense of tension or movement rather than calm stability."
+- question: "A drawing can show a shaggy dog without any outline, only with short strokes."
   type: true-false
   answer: true
-  explanation: "Diagonal lines trigger associations of falling, climbing, or dynamic action — they are inherently unstable compared to horizontals (rest, horizon) or verticals (strength, standing). This is why action scenes and dynamic compositions use diagonals, while formal, peaceful compositions tend toward horizontal and vertical lines."
+  explanation: "Where the strokes stop, we see the edge of the dog."
 
-- question: "What is an implied line, and why is it just as important as a drawn line for organizing a composition?"
+- question: "In every picture, each thing has a drawn line around it."
+  type: true-false
+  answer: false
+  explanation: "In many paintings colors simply meet. The eye finds the edge there."
+
+- question: "Look at a picture with many lines. Name two different jobs that lines do in it, and show where."
   type: short-answer
-  answer: "An implied line is a visual path created by the alignment of objects, an edge between contrasting areas, or the direction something is pointing or looking — without any literal drawn mark. It is equally important because the eye follows implied lines just as strongly as drawn ones. A figure's gaze, a row of objects, or a strong light-dark edge all direct the viewer's attention and structure the composition."
-  explanation: "Students who only look for literal lines miss half the visual structure of any image. Once you learn to see implied lines in photographs, paintings, and designed layouts, you realize that line is operating at every level of visual composition whether or not a mark was ever made."
+  answer: "For example: this line goes around the boat and shows its edge, and these short curved lines show the foam."
+  explanation: "A good answer points to a place in the picture and says what would be missing without the lines."
 ```
 
 ## Explainer
 
-From your introduction to visual fundamentals, you know that line is one of the core elements of art and design. But line is worth studying closely on its own because it is the most versatile and expressive of all the elements — the one you will use first in almost any visual task, and the one that carries the most immediate emotional charge.
+Open a comic and hunt for lines that are not edges. It should not take long to find some.
 
-At its simplest, a **line** is a mark that has length but negligible width — the path a point traces as it moves through space. But this bare definition understates what lines actually do. A horizontal line suggests rest and calm, like a horizon. A vertical line suggests strength and alertness, like a standing figure. A diagonal line introduces tension and movement, as if something is falling or climbing. A curved line suggests organic flow and grace. These associations are not arbitrary — they come from a lifetime of seeing horizons, standing trees, falling objects, and flowing water. When you draw a line, you are activating these associations whether you intend to or not.
+One job of a line is to fence something in, like the curve around a pear. Another is to darken. Pack strokes tightly, or cross them, then step back, and they blur into gray. A third job is to show a surface, with little flicks for fur, waves for wood or hooks for wool. The last is movement, such as streaks trailing behind a runner.
 
-**Line quality** — the variation in a line's weight, speed, and character — is where line moves from geometry into expression. A thin, even line feels mechanical and controlled. A thick, rough line feels bold and energetic. A line that varies from thick to thin within a single stroke suggests pressure, speed, and the physical gesture of the hand that made it. Compare a technical drawing (uniform line weight, precise curves) with a gesture sketch (wild, varied, broken lines): both use line as their primary element, but they communicate completely different things. Learning to observe these qualities in existing artwork — and to control them in your own marks — is the foundation of drawing skill.
+Real art is full of this. Around 1831 the Japanese artist Hokusai made a print called the Great Wave. It has three boats, a small mountain far off and an enormous wave. The foam curls into little hooks, so the big curve comes back again in tiny ones.
 
-Lines also appear where no literal mark exists. The edge where a dark shape meets a light background creates an **implied line**. A row of dots or a series of aligned objects creates a line through visual grouping. The direction a figure's eyes look creates a line of sight that pulls the viewer's gaze. These implied lines are just as powerful as drawn ones for organizing a composition and directing attention. Start looking for them in photographs, paintings, and designed layouts — once you see how implied lines structure an image, you will never unsee them.
+In 1515 Albrecht Dürer made his Rhinoceros. All he had to go on was a description and a sketch. His lines look so certain that people believed them.
+
+To talk about lines, first notice how thick and long they are, how close together and which way they run. Then say what they do. Many people call level lines calm. You might not, so point to what makes you think as you do.
+
+Some paintings have hardly a line to find. Look where one color bumps into another.
+
+You can learn from a line by copying it. Pick a scrap of a picture as small as a stamp and draw only its strokes. Notice where your hand has to slow down.
+
+Ready to try? Draw a tree with any kind of line you like.

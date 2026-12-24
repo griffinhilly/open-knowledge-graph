@@ -1,0 +1,341 @@
+{
+ "topic": "temperature-and-weather",
+ "understand": {
+  "word": "temperature = how hot or cold something is",
+  "sun": "sunshine warms the ground, and the ground warms the air | shade and night are usually cooler",
+  "varies": "two places can differ at the same time; one place can change in a day",
+  "line": "on many thermometers the line goes up when it is warmer",
+  "feel": "skin compares, it does not measure | metal feels colder than wood in the same room"
+ },
+ "can": {
+  "predict": {
+   "claim": "explain",
+   "does": "guesses which of two like things will be warmer after sun and shade, then checks"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts three cups in order from coldest to warmest by touch"
+  },
+  "record": {
+   "claim": "produce",
+   "does": "shows warmer with a longer strip, at two times of day"
+  },
+  "places": {
+   "claim": "recognize",
+   "does": "finds a warmer and a cooler spot in one place"
+  },
+  "melt": {
+   "claim": "transfer",
+   "does": "uses warm and cold places to melt ice sooner or later"
+  },
+  "act": {
+   "claim": "explain",
+   "does": "finds ways to help a toy that is too hot or too cold, with a reason"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "sun-stone-shade-stone",
+   "can": "predict",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "pair": [
+      "two stones of about the same size",
+      "two folded dark socks",
+      "two plastic cups of water"
+     ]
+    }
+   },
+   "materials": "{pair}",
+   "setup": "one in sun, one in shade, for about an hour | begin with both the same",
+   "ask": "before: which will be warmer? why? | after: adult feels first, then child feels both | answer: usually the one in the sun, because sunlight warms it | clear winter sun may do very little",
+   "watch": [
+    {
+     "see": "guesses the sunny one and says why",
+     "means": "may know that sunshine warms things",
+     "next": "ask: what will happen if we swap them?"
+    },
+    {
+     "see": "guesses one because of its look or size",
+     "means": "has another idea",
+     "next": "test it, and let the feel decide"
+    },
+    {
+     "see": "says they feel the same",
+     "means": "may be true on a cool day",
+     "next": "hold each to a cheek, or leave them longer"
+    },
+    {
+     "see": "guesses wrong, then feels it",
+     "means": "is learning from the test",
+     "next": "ask: what did the sun do?"
+    }
+   ],
+   "safety": "adult checks heat first: dark things in strong sun can burn | never look at the sun, even with sunglasses or through cloud | hot day: shade and a short time | water: empty the cups after | small stones: choking risk under 3"
+  },
+  {
+   "id": "cold-to-warm",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "start": [
+      "from coldest to warmest",
+      "from warmest to coldest"
+     ],
+     "touch": [
+      "a clean fingertip dipped in",
+      "a hand held round the cup"
+     ]
+    }
+   },
+   "materials": "three cups that look the same: one with fridge water, one with water that has stood in the room, one with warm water | a towel",
+   "setup": "adult makes the warm one no warmer than a comfortable bath, tests it, wipes the outsides dry and marks each cup on the side turned away | mix them up",
+   "ask": "ask: feel each with {touch}. put them in a row, {start} | then turn the cups round and look at the marks | a row that runs the other way is in order too: ask which end is the coldest",
+   "watch": [
+    {
+     "see": "puts three in order, in either direction",
+     "means": "may compare each one with the others",
+     "next": "add a fourth, in between"
+    },
+    {
+     "see": "finds one end, mixes the other two",
+     "means": "two that are close are harder",
+     "next": "take the middle one away, then bring it back"
+    },
+    {
+     "see": "changes their mind after touching another",
+     "means": "a finger that was just in cold water feels warm water as warmer",
+     "next": "dry hands, wait a little, try again"
+    },
+    {
+     "see": "pours and mixes",
+     "means": "has found how to make a new temperature",
+     "next": "ask: is it warmer or cooler than this one?"
+    }
+   ],
+   "safety": "no hot water, no kettle nearby | adult draws the water and tests it | wipe up spills"
+  },
+  {
+   "id": "long-strip-warm-day",
+   "can": "record",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "first": [
+      "just after waking up",
+      "after breakfast"
+     ],
+     "second": [
+      "just after lunch",
+      "in the middle of the afternoon"
+     ]
+    }
+   },
+   "materials": "a long strip of paper | a pencil or tape",
+   "setup": "feel the air at an open door or window {first} and again {second} | the bottom of the strip is very cold, the top is very hot",
+   "ask": "each time ask: how warm is the air? how high shall we mark it? | then: which time was warmer? how can you tell from the strip? | usual: the afternoon is higher; weather can turn it round | if you have a thermometer, look at its line or number too",
+   "watch": [
+    {
+     "see": "marks the warmer time higher",
+     "means": "may use height to stand for warmth, as many thermometers do",
+     "next": "ask: where would the inside of the fridge go?"
+    },
+    {
+     "see": "marks anywhere",
+     "means": "the strip may be a drawing, not a measure, for now",
+     "next": "agree on two places first: ice down here, bath up here"
+    },
+    {
+     "see": "says warm both times",
+     "means": "may be so",
+     "next": "ask: which would you want a sweater for?"
+    },
+    {
+     "see": "tells it in words, not on the strip",
+     "means": "knows the difference; the strip is the new part",
+     "next": "adult marks, child says up or down"
+    }
+   ],
+   "safety": "open door: stay beside child | open window: adult holds child, no climbing | glass thermometer: adult holds it, no mercury"
+  },
+  {
+   "id": "warmest-spot-hunt",
+   "can": "places",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "at home",
+      "in a yard or park",
+      "along one street"
+     ],
+     "find": [
+      "the warmest spot",
+      "the coolest spot"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "walk around {place}, feel the air and the things with the back of a hand",
+   "ask": "ask: can you find {find}? | then: what makes it so? | useful to know: sun, shade, wind, a heater or an outside wall change it; metal and tile feel colder than wood even in the same room | indoors, the fridge is a fair answer too; then ask for a spot outside it",
+   "watch": [
+    {
+     "see": "compares places before choosing",
+     "means": "may know that one place can hold many temperatures",
+     "next": "find the opposite spot too"
+    },
+    {
+     "see": "gives a cause such as sun, shade or wind",
+     "means": "is looking for a reason",
+     "next": "ask: will it be the same spot tonight?"
+    },
+    {
+     "see": "picks the metal or tile as the coldest",
+     "means": "it does feel so | it pulls warmth from the hand",
+     "next": "feel wood and metal from the same room, one after the other"
+    },
+    {
+     "see": "picks a favorite place, such as the bed or your lap",
+     "means": "for the warmest spot it may well be right: a body warms the place it rests on | or it may only feel good there",
+     "next": "feel it together, ask: is it warm or cool? what made it so?"
+    }
+   ],
+   "safety": "adult checks first: no stoves, heaters, hot metal, hot cars or sun-heated slides | streets: hold hands"
+  },
+  {
+   "id": "ice-race",
+   "can": "melt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "warm": "a window sill with the sun on it",
+      "cool": "a shady shelf"
+     },
+     {
+      "warm": "a kitchen table",
+      "cool": "a shelf in the fridge"
+     },
+     {
+      "warm": "a table indoors",
+      "cool": "a doorstep, on a day much colder than indoors"
+     }
+    ]
+   },
+   "materials": "two ice cubes about the same size | two saucers",
+   "setup": "one on {warm}, one on {cool}",
+   "ask": "ask: which will turn to water first? why? | look again when the first one has a puddle | then: how could we get ice back? | answer: the warmer place, {warm}; ice comes back in the freezer",
+   "watch": [
+    {
+     "see": "chooses the warm place and says it is warm",
+     "means": "may link warmth and melting",
+     "next": "ask: where would ice last longest here?"
+    },
+    {
+     "see": "chooses by which looks bigger",
+     "means": "size does matter too | a fair idea",
+     "next": "use two that match, try again"
+    },
+    {
+     "see": "says the ice has gone or is broken",
+     "means": "the water may not seem to be the same stuff",
+     "next": "pour the water in a cup, freeze it, look tomorrow"
+    },
+    {
+     "see": "would rather hold the ice",
+     "means": "holding is melting too",
+     "next": "ask: what is your hand doing to it?"
+    }
+   ],
+   "safety": "ice cubes: choking risk, adult stays | do not hold ice for long | wipe up water | window: closed or guarded, no climbing | doorstep: stay beside child"
+  },
+  {
+   "id": "help-the-toy-feel-better",
+   "can": "act",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "toy": [
+      "a soft toy",
+      "a doll"
+     ]
+    },
+    "rows": [
+     {
+      "where": "on a beach at noon",
+      "feels": "too hot",
+      "ways": "go into shade, drink water, take off a layer, rest, splash with water",
+      "gone": "shade"
+     },
+     {
+      "where": "at a bus stop in the wind",
+      "feels": "too cold",
+      "ways": "add a layer, stand behind a wall, move about, snuggle close to a friend",
+      "gone": "extra clothes"
+     }
+    ]
+   },
+   "materials": "{toy} | clothes, a cloth, a cup",
+   "setup": "the story: {toy} is {where} and feels {feels}",
+   "ask": "ask: we cannot change the weather. what could {toy} do? show me two ways | why does that help? | possible ways: {ways}",
+   "watch": [
+    {
+     "see": "finds two ways, one with a reason",
+     "means": "may know that people can act on warm and cold",
+     "next": "ask: what if there were no {gone}?"
+    },
+    {
+     "see": "changes clothes only",
+     "means": "the way they know best",
+     "next": "ask: could {toy} go somewhere else?"
+    },
+    {
+     "see": "gives the opposite, such as a coat when hot",
+     "means": "may have missed the word, or is joking",
+     "next": "feel it in pretend: phew, or brrr"
+    },
+    {
+     "see": "says turn on the heater or the fan",
+     "means": "a good answer at home",
+     "next": "ask: and out there, with no switch?"
+    }
+   ],
+   "safety": "cloth: never around the neck or over a face"
+  }
+ ],
+ "left_out": {
+  "reading numbers on a thermometer": "needs numerals past 20, and minus numbers in some places | shown, not scored",
+  "clothes for two kinds of weather": "covered by what is weather",
+  "rain or snow": "depends on the air higher up and how damp it is",
+  "distance of the sun, seasons": "beyond a fair score at this age",
+  "screen task": "a screen cannot be warm or cold"
+ }
+}

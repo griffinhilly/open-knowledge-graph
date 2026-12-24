@@ -1,0 +1,140 @@
+{
+ "title": "Coins and bills",
+ "intro": "Your child is learning to count money by what each piece is worth. 100 cents make a dollar.",
+ "errors": {
+  "counts-each-kind-once": {
+   "means": "Your child may read past the number in front.",
+   "next": "Lay out all the bills."
+  },
+  "counts-the-pieces": {
+   "means": "Your child may go by the number of pieces, not by what they are worth.",
+   "next": "Write the worth on each piece, then add."
+  },
+  "one-bill-off": {
+   "means": "Your child may have lost track.",
+   "next": "Touch each bill and say the running total."
+  },
+  "counts-the-coins": {
+   "means": "Your child may be counting things, not cents.",
+   "next": "Write the cents under each coin, then add."
+  },
+  "one-off": {
+   "means": "Your child may have lost count, or typed the wrong number.",
+   "next": "Count again, with a finger on each step."
+  },
+  "swaps-dime-and-nickel": {
+   "means": "Your child may go by size, since the nickel is larger.",
+   "next": "Lay two nickels beside one dime. That is a fair trade."
+  },
+  "goes-by-the-largest-piece": {
+   "means": "Your child may stop at the first piece.",
+   "next": "Add up the other side to the end."
+  },
+  "adds-wrong": {
+   "means": "Your child may have lost a piece while adding.",
+   "next": "Make both heaps from paper and count again."
+  }
+ },
+ "tasks": {
+  "a-stack-of-bills": {
+   "title": "A stack of bills",
+   "about": "This checks whether your child can find how much a stack of bills is worth."
+  },
+  "coins-without-pennies": {
+   "title": "Count the coins",
+   "about": "This checks whether your child can find the cents in a mixed heap of quarters, dimes and nickels."
+  },
+  "which-heap-is-worth-more": {
+   "title": "Which is worth more?",
+   "about": "This checks whether your child can compare two heaps by what they are worth."
+  },
+  "the-cash-drawer": {
+   "title": "The cash drawer",
+   "materials": "Paper money you make together: slips with $1, $5 and $10, rounds with 25¢, 10¢, 5¢ and 1¢, and paper and a pencil.",
+   "setup": "You two run a play shop. Nobody talks about how much money a real family has. In the drawer put {d}.",
+   "say": "Your child counts the drawer aloud and writes the amount. Say, \"Now trade at the bank until there are as few bills and coins as you can. The bank has only $10, $5 and $1 bills and coins.\" Ask, \"Did the amount change? How could you check?\" Answer: {a}. After trading: {b}.",
+   "watch": [
+    {
+     "see": "Sees that the coins make full dollars.",
+     "means": "Your child joins cents and dollars.",
+     "next": "Ask, \"What if {q} were missing?\""
+    },
+    {
+     "see": "Trades two fives for a ten and goes on.",
+     "means": "Your child works from the worth.",
+     "next": "Ask, \"Is there a trade you can still make?\""
+    },
+    {
+     "see": "Is off after trading.",
+     "means": "A trade was not fair.",
+     "next": "Say what goes in and what comes out at each trade."
+    },
+    {
+     "see": "Counts bills and coins in one go, such as 10, 20, 45 for two tens and a quarter.",
+     "means": "Your child is mixing dollars and cents.",
+     "next": "Make two heaps: dollars and cents."
+    }
+   ],
+   "safety": "Paper rounds are small pieces, a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  },
+  "a-shop-without-pennies": {
+   "title": "A shop without pennies",
+   "materials": "Paper money you make together: slips with $1, $5 and $10, rounds with 25¢, 10¢ and 5¢ but none with 1¢, and paper and a pencil.",
+   "setup": "Say that the US makes no new pennies for everyday use, and old ones stay good money. This shop has none. The bill is {t}.",
+   "say": "Say, \"The shop has agreed to go to the nearest 5 cents when somebody pays cash.\" Ask, \"Which amounts can you pay with no pennies? Which is nearest to {t}?\" Your child pays with paper money. Ask, \"Who wins, the buyer or the shop, and by how much? Is it fair in the long run? What about paying by card?\" Answer: {r}, rounded {w} by {c}. By card it stays {t}. Real shops may have their own rule.",
+   "watch": [
+    {
+     "see": "Counts by fives to the nearest amount.",
+     "means": "Your child may see that nickels are now the smallest step.",
+     "next": "Ask, \"What about an amount that ends in 0 or 5?\""
+    },
+    {
+     "see": "Always goes up.",
+     "means": "Your child may think that rounding means more.",
+     "next": "Ask, \"How many cents up, and how many cents down?\""
+    },
+    {
+     "see": "Says that a penny is worth nothing now.",
+     "means": "It is a common mix-up: new ones are not made, old ones still pay.",
+     "next": "Say, \"Five pennies still pay for 5 cents.\""
+    },
+    {
+     "see": "Says that it is not fair.",
+     "means": "That is a good point to talk about.",
+     "next": "Try ten different totals and ask, \"How often up, and how often down?\""
+    }
+   ],
+   "safety": "Paper rounds are small pieces, a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  }
+ },
+ "lines": {
+  "who": "Which is worth more? Tap one. Then tap the check mark.",
+  "who.a": "Add what every piece is worth. The first comes to more.",
+  "who.b": "Add what every piece is worth. The second comes to more.",
+  "who.same": "Add what every piece is worth. Both come to the same.",
+  "bills.b17": "How much is that? Tap one. Then tap the check mark.",
+  "bills.b17.why": "Add the bills: 10 + 5 + 2 × 1 makes $17.",
+  "bills.b13": "How much is that? Tap one. Then tap the check mark.",
+  "bills.b13.why": "Add the bills: 2 × 5 + 3 × 1 makes $13.",
+  "bills.b21": "How much is that? Tap one. Then tap the check mark.",
+  "bills.b21.why": "Add the bills: 10 + 2 × 5 + 1 makes $21.",
+  "bills.b24": "How much is that? Tap one. Then tap the check mark.",
+  "bills.b24.why": "Add the bills: 2 × 10 + 4 × 1 makes $24.",
+  "bills.b16": "How much is that? Tap one. Then tap the check mark.",
+  "bills.b16.why": "Add the bills: 3 × 5 + 1 makes $16.",
+  "bills.b11": "How much is that? Tap one. Then tap the check mark.",
+  "bills.b11.why": "Add the bills: 5 + 6 × 1 makes $11.",
+  "bills.b28": "How much is that? Tap one. Then tap the check mark.",
+  "bills.b28.why": "Add the bills: 2 × 10 + 5 + 3 × 1 makes $28.",
+  "bills.b25": "How much is that? Tap one. Then tap the check mark.",
+  "bills.b25.why": "Add the bills: 10 + 3 × 5 makes $25.",
+  "bills.b22": "How much is that? Tap one. Then tap the check mark.",
+  "bills.b22.why": "Add the bills: 4 × 5 + 2 × 1 makes $22.",
+  "bills.b35": "How much is that? Tap one. Then tap the check mark.",
+  "bills.b35.why": "Add the bills: 3 × 10 + 5 makes $35.",
+  "bills.b19": "How much is that? Tap one. Then tap the check mark.",
+  "bills.b19.why": "Add the bills: 10 + 9 × 1 makes $19.",
+  "bills.b14": "How much is that? Tap one. Then tap the check mark.",
+  "bills.b14.why": "Add the bills: 2 × 5 + 4 × 1 makes $14."
+ }
+}

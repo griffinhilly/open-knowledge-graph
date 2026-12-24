@@ -1,0 +1,132 @@
+{
+ "title": "Art from nature",
+ "intro": "Your child is learning that a leaf or stick already has a shape, which can give an idea, and that some finds suit a job better than others. Finds can be lined up by one thing that changes a little each time. Art left outdoors with nothing stuck down changes and goes, and that is part of it.",
+ "errors": {},
+ "tasks": {
+  "what-is-it-already": {
+   "title": "What could it be",
+   "materials": "You need {find}. You also need {base}.",
+   "setup": "Lay the find in the middle. Use loose finds only, with nothing picked.",
+   "say": "\"Turn it around slowly. What could it be?\" Wait. If your child is stuck, offer two ideas: \"Could it be {idea1}, or {idea2}?\" Then ask, \"What does it need?\"",
+   "watch": [
+    {
+     "see": "Turns it and sees something in it.",
+     "means": "The shape gave the idea.",
+     "next": "Ask, \"What else does it need?\""
+    },
+    {
+     "see": "Says it is just what it is.",
+     "means": "True, and fair.",
+     "next": "Turn it upside down, say what you see, then wait."
+    },
+    {
+     "see": "Sees something you cannot see.",
+     "means": "It is your child's idea.",
+     "next": "Ask, \"Show me which part is which.\""
+    },
+    {
+     "see": "Would rather go and find more.",
+     "means": "Collecting can be the best part.",
+     "next": "Go along, and look for one with an odd shape."
+    }
+   ],
+   "safety": "Small pieces are a choking risk for a child under 3 or one who mouths things. Use only plants you know are safe, and that goes for fallen and dead leaves too. Poison ivy and its relatives can give a rash even when dead. Look, do not taste: berries, mushrooms, seeds and many plants can make people ill. Pick up no berries or mushrooms, and let nothing go in the mouth. Take no climbing plants from tree trunks, because poison ivy climbs them, dead or alive. Wash hands after. Outdoors, hold hands near streets and stay away from water. Check the ground first for glass and dog mess. Soil near old painted walls or busy roads can hold lead, so choose another place. Do the same where cats and dogs go. Use short sticks, keep the points away from eyes, and do not run with them. After grass, leaf piles or woods, check your child for ticks. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "good-for-the-job": {
+   "title": "Good for the job",
+   "materials": "You need a washable toy too big to fit in a mouth. Extra things for today: {extra}.",
+   "setup": "Go to an outdoor place with loose leaves, sticks or dry grass on the ground. Then {start}.",
+   "say": "\"{wish}. What could we use from the ground?\" Let your child look and try. Test it together. {test} Then ask, \"Why was that a good one?\" For you, things that often work: {works}.",
+   "watch": [
+    {
+     "see": "Tries a find, then changes it for a better one.",
+     "means": "Your child may be thinking about what it can do.",
+     "next": "Ask, \"What was wrong with the first one?\""
+    },
+    {
+     "see": "Chooses one that works but cannot say why.",
+     "means": "Your child may know it by hand before words.",
+     "next": "Hold it next to one that fails. Ask, \"Which is stiffer, wider or softer?\""
+    },
+    {
+     "see": "Chooses the prettiest one.",
+     "means": "Your child may be choosing by looks, which is a fair way to choose for art.",
+     "next": "Say, \"Let us try it, and see what happens.\""
+    },
+    {
+     "see": "Brings one after another without trying them.",
+     "means": "Your child may be enjoying the collecting.",
+     "next": "Ask for just one, and test it at once."
+    }
+   ],
+   "safety": "Small pieces are a choking risk for a child under 3 or one who mouths things. Use only plants you know are safe, and that goes for fallen and dead leaves too. Poison ivy and its relatives can give a rash even when dead. Look, do not taste: berries, mushrooms, seeds and many plants can make people ill. Pick up no berries or mushrooms, and let nothing go in the mouth. Take no climbing plants from tree trunks, because poison ivy climbs them, dead or alive. Wash hands after. Outdoors, hold hands near streets and stay away from water. Check the ground first for glass and dog mess. Soil near old painted walls or busy roads can hold lead, so choose another place. Do the same where cats and dogs go. Use short sticks, keep the points away from eyes, and do not run with them. After grass, leaf piles or woods, check your child for ticks. Wash the toy after.",
+   "values": {
+    "the toy wants to get from one shoe to the other. it needs a bridge": "The toy wants to go from shoe to shoe. It needs a bridge",
+    "the toy is tired of the hard ground. it needs a soft bed": "The toy is tired of the hard ground. It needs a soft bed",
+    "it is going to rain. the toy needs a roof": "It is going to rain. The toy needs a roof",
+    "lay it across the gap and let go. does it stay up?": "Lay it across the gap and let go. Does it stay up?",
+    "press the bed with a flat hand. does it feel softer than the ground?": "Press the bed with a flat hand. Does it feel softer than the ground?",
+    "drip one spoonful of water on top. is the toy still dry underneath?": "Drip one spoonful of water on top. Is the toy still dry underneath?",
+    "one wide leaf, or several that overlap; a few drops may get in": "one wide leaf, or several that overlap. A few drops may get in"
+   }
+  },
+  "a-little-more-each-time": {
+   "title": "A little more each time",
+   "materials": "You need {finds}.",
+   "setup": "Help your child collect them, loose ones only. Mix them up in a heap.",
+   "say": "\"Can you put them in a line that goes {order}?\" Then hand over the one you kept back. \"Where would this one go?\" For you: it fits where the ones on each side of it are close to it.",
+   "watch": [
+    {
+     "see": "Puts them in order and finds a place for the extra one.",
+     "means": "Your child may be comparing each one with its neighbors.",
+     "next": "Make the line curl around like a snail shell."
+    },
+    {
+     "see": "Gets the two ends right and the middle mixed.",
+     "means": "Your child may be thinking in two groups.",
+     "next": "Hold two from the middle side by side. Ask, \"Which goes first?\""
+    },
+    {
+     "see": "Starts from the other end.",
+     "means": "Just as right.",
+     "next": "Read the line both ways together."
+    },
+    {
+     "see": "Makes a pattern or a picture instead.",
+     "means": "A different idea, and fine as art.",
+     "next": "Enjoy it. Try the order another day with only three."
+    }
+   ],
+   "safety": "Small pieces are a choking risk for a child under 3 or one who mouths things. Use only plants you know are safe, and that goes for fallen and dead leaves too. Poison ivy and its relatives can give a rash even when dead. Look, do not taste: berries, mushrooms, seeds and many plants can make people ill. Pick up no berries or mushrooms, and let nothing go in the mouth. Take no climbing plants from tree trunks, because poison ivy climbs them, dead or alive. Wash hands after. Outdoors, hold hands near streets and stay away from water. Check the ground first for glass and dog mess. Soil near old painted walls or busy roads can hold lead, so choose another place. Do the same where cats and dogs go. Use short sticks, keep the points away from eyes, and do not run with them. After grass, leaf piles or woods, check your child for ticks."
+  },
+  "leave-it-and-look": {
+   "title": "Leave it and look",
+   "materials": "You need loose leaves, short sticks and dry grass from the ground.",
+   "setup": "Pick a place off paths and steps, where you may leave things and can come back. Today, make it {place}.",
+   "say": "Your child makes any picture or heap they like, with nothing stuck down. \"If we leave it here, what will it look like tomorrow?\" Come back and look. \"What changed? What might have done that?\" Ideas for you: wind, rain, feet, animals. No change is a finding too.",
+   "watch": [
+    {
+     "see": "Guesses, then looks and tells what changed.",
+     "means": "Your child may be linking what they see with a cause.",
+     "next": "Ask, \"What will it look like after one more night?\""
+    },
+    {
+     "see": "Says it will stay just the same.",
+     "means": "Your child may not have seen things blow away yet.",
+     "next": "Blow on one leaf together, then ask again."
+    },
+    {
+     "see": "Is upset that it has gone.",
+     "means": "It mattered to your child.",
+     "next": "Say so. Look for the pieces, or make a new one."
+    },
+    {
+     "see": "Wants to take it home.",
+     "means": "That is fine. Carry one or two pieces.",
+     "next": "Take a photo or draw it before you go."
+    }
+   ],
+   "safety": "Use only plants you know are safe, and that goes for fallen and dead leaves too. Poison ivy and its relatives can give a rash even when dead. Look, do not taste: berries, mushrooms, seeds and many plants can make people ill. Pick up no berries or mushrooms, and let nothing go in the mouth. Take no climbing plants from tree trunks, because poison ivy climbs them, dead or alive. Wash hands after. Outdoors, hold hands near streets and stay away from water. Check the ground first for glass and dog mess. Soil near old painted walls or busy roads can hold lead, so choose another place. Do the same where cats and dogs go. Use short sticks, keep the points away from eyes, and do not run with them. After grass, leaf piles or woods, check your child for ticks. Small pieces are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

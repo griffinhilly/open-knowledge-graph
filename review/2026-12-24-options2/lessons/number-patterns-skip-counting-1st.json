@@ -1,0 +1,17 @@
+{
+ "id": "number-patterns-skip-counting-1st",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"3, 6, 9, 12 — each number is the running total after adding one more group of 3\"",
+   "new": "    - \"3, 6, 9, 12 — add one more group of 3 each time\"",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"Adding 5 each time — the same as 5+5+5+5... — which is repeated addition\"",
+   "new": "    - \"Adding 5 each time, like 5+5+5+5..., which is repeated addition\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

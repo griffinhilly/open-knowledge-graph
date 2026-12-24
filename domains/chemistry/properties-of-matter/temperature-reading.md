@@ -20,16 +20,26 @@ status: validated
 # Reading a Thermometer
 
 ## Core Idea
-A thermometer measures temperature — how hot or cold something is. Most thermometers use a liquid (like alcohol colored with dye) inside a thin glass tube. When the temperature rises, the liquid expands and moves up the tube. When the temperature drops, the liquid contracts and moves down. You read the temperature by looking at where the top of the liquid lines up with the numbered scale. Temperature is measured in degrees Celsius (used in science and most countries) or degrees Fahrenheit (used in everyday life in the United States).
+**Temperature** is how hot or cold something is, and a thermometer shows it as a number. A digital thermometer shows the number for you. Others have a colored liquid in a thin tube. It climbs when it gets warmer and sinks when it gets colder, and you read the top of the line. The number needs its scale. Science and most countries use degrees Celsius, and daily life in the United States uses degrees Fahrenheit. Wait until the number stands still. Silver liquid may be mercury, which is poison, so do not use that kind.
 
 ## How It's Best Learned
-Give students thermometers and have them measure the temperature of cold water, room-temperature water, and warm water. Record readings and compare. Practice reading the scale with printed diagrams showing thermometers at various levels. Discuss the Celsius scale: 0 degrees is where water freezes, 100 degrees is where water boils.
+1. Find out what one small mark is worth. Count the steps between two numbers. Four marks between 20 and 30 make five steps of 2.
+2. Measure cold tap water. Hold the tip in the middle, stir and wait until the number stands still. Get your eyes level, and read it while the tip is still in the water.
+3. Write the number with Celsius or Fahrenheit.
+4. Do it wrong on purpose: read at once, or lift it out first. How far off is it?
+5. Measure three spots in a room, five minutes each, away from the sun and heaters.
+
+If you are stuck, ask what the tip is touching right now.
+
+Use cold or lukewarm water only, never hot. A grown-up measures in pots. A kitchen thermometer can have a sharp tip, so a grown-up holds it while you read. Use a digital thermometer or one with colored liquid. Silver liquid in a glass one may be mercury, and its fumes are poison. If a thermometer breaks, everyone and all pets leave the room at once, and nobody walks through the drops. Tell a grown-up. Children never help clean up. The grown-up opens a window to the outside, shuts the door to the rest of the home, uses no vacuum and no broom, pours nothing down a drain, and calls Poison Help 1-800-222-1222. A grown-up stays beside you at the water. Use a plastic cup, not glass. Empty every tub, bowl and cup right after, since a small child can drown even in a little water. Wipe the wet floor.
 
 ## Common Misconceptions
-- Reading the thermometer at an angle instead of at eye level, which causes parallax errors.
-- Thinking the thermometer creates heat rather than measuring it.
-- Confusing Celsius and Fahrenheit scales or not knowing which one they are reading.
-- Believing the colored liquid in the thermometer IS the temperature rather than understanding it is an indicator that responds to temperature.
+- Read it at once. (Wait until the line stands still, because the bulb needs time.)
+- Lift it out to read it. (Then it measures the air. Read it in the water.)
+- It does not matter where your eyes are. (At a slant the line seems to stand at another mark.)
+- 30 degrees is warm. (30 Celsius is lukewarm water, and at 30 Fahrenheit water is frozen. Always say which.)
+- The thermometer makes the warmth. (It only shows it.)
+- The one in the sunshine shows how warm the air is. (Sunlight warms the bulb itself. Measure air in the shade.)
 
 ## Questions
 
@@ -37,12 +47,12 @@ Give students thermometers and have them measure the temperature of cold water, 
 - question: "You place a thermometer in a cup of warm water. The liquid inside the thermometer rises. Why?"
   type: multiple-choice
   options:
-    - "The warm water pushed the liquid up through the tube"
-    - "The heat from the water caused the liquid in the thermometer to expand and rise"
-    - "The thermometer is creating its own heat"
-    - "The liquid is boiling inside the tube"
+    - "The warm water pushes it up the tube"
+    - "It gets warmer and needs more room"
+    - "The thermometer makes its own heat"
+    - "It boils inside the tube"
   answer: 1
-  explanation: "When the thermometer is placed in warm water, heat flows from the water into the liquid inside the thermometer. The liquid expands (takes up more space) as it warms, causing it to rise up the narrow tube. This is how thermometers translate temperature into a visible reading you can measure."
+  explanation: "Warmth passes from the water into the liquid. The warm liquid takes up a little more room. The tube is so thin that this shows as a long way up."
 
 - question: "Water freezes at 0 degrees Fahrenheit."
   type: true-false
@@ -51,18 +61,30 @@ Give students thermometers and have them measure the temperature of cold water, 
 
 - question: "Why should you read a thermometer with your eyes level with the top of the liquid?"
   type: short-answer
-  answer: "Reading at eye level gives an accurate measurement. If you look from above or below, the angle makes the liquid appear to be at a different level than it actually is, which gives you a wrong reading. This error is called parallax."
-  explanation: "Parallax is a reading error caused by viewing an instrument from an angle. When your eyes are level with the liquid, you see exactly where it lines up on the scale. From above, it looks lower than it is; from below, it looks higher. Eye-level reading eliminates this error."
+  answer: "So that you read the right mark. From above or below, the line seems to stand at another one."
+  explanation: "Move your head up and down and watch the line seem to move, though the temperature is the same. This kind of mistake is called parallax."
 ```
 
 ## Explainer
 
-Temperature is one of the most important measurements in science, and the **thermometer** is the tool you use to take it. You have used thermometers before — maybe to check the weather or when you were sick. Now it is time to understand exactly how they work and how to read them accurately.
+In a thermometer with liquid, the liquid gets warmer and needs more room, so it climbs in a very thin tube. A digital one feels warmth with electricity.
 
-Most classroom thermometers contain a liquid — usually alcohol dyed red or blue — sealed inside a thin glass tube. At the bottom is a small bulb where most of the liquid sits. When the temperature around the thermometer rises, the liquid **expands** — it takes up a little more space. Since the tube is very narrow, even a tiny expansion pushes the liquid noticeably higher up the tube. When the temperature drops, the liquid **contracts** and slides back down. The height of the liquid tells you the temperature.
+Always say which scale you read, **Celsius** or **Fahrenheit**. Water freezes at 0 degrees Celsius, which is 32 degrees Fahrenheit.
 
-Along the side of the tube is a **numbered scale** marked in degrees. Most science thermometers use the **Celsius scale**, where 0 degrees C is the temperature at which water freezes and 100 degrees C is the temperature at which water boils. Some thermometers also show the **Fahrenheit scale**, where water freezes at 32 degrees F and boils at 212 degrees F. In science class, you will almost always use Celsius.
+Here is a list to keep, in degrees Celsius:
 
-To read a thermometer accurately, hold it upright and bring your **eyes level with the top of the liquid**. Look straight at it, not from above or below. If you look from an angle, the liquid appears to be at a different line than it actually is — this common mistake is called **parallax error**. Once your eyes are level, note where the top of the liquid aligns with the scale. If it is between two lines, estimate the value. For example, if the liquid is halfway between 20 and 22 degrees, the temperature is about 21 degrees.
+- coldest air ever measured on the ground, in Antarctica: about 89 below zero
+- home freezer: 18 below zero
+- melting ice: 0
+- refrigerator: 4
+- comfortable room: 20
+- inside a healthy person: about 37
+- a very hot day in a desert: about 50
+- water that boils by the sea: 100
+- an oven that bakes bread: about 200
 
-Practice makes this feel natural. Try measuring the temperature of tap water, ice water, and water that has been sitting in the sun. You will notice that ice water sits right near 0 degrees Celsius, tap water is usually around 15 to 20 degrees, and sun-warmed water might reach 30 degrees or higher. These reference points help you develop an intuition for what temperature numbers actually feel like — and that intuition will be valuable as you study how temperature affects melting, boiling, and dissolving.
+High up water boils at less: at about 90 in a town 10,000 feet up, and at about 70 on top of Mount Everest.
+
+To read, get your eyes level with the top of the line. Find what one small mark is worth. A line halfway between 20 and 22 means about 21. Wait until it stands still. Keep the tip in the middle of the stuff, not on the bottom of the pot, which is hotter than the soup. Read it in the water, not after you lift it out. Measure air in the shade. A thermometer only shows how hot something is. It does not heat the water.
+
+Use a digital thermometer or one with colored liquid. Silver liquid in a glass one may be mercury, and its fumes are poison. If a thermometer breaks, everyone and all pets leave the room at once, and nobody walks through the drops. Tell a grown-up. Children never help clean up. The grown-up opens a window to the outside, shuts the door to the rest of the home, uses no vacuum and no broom, pours nothing down a drain, and calls Poison Help 1-800-222-1222.

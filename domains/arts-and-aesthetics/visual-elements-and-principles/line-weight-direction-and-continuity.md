@@ -23,57 +23,78 @@ status: validated
 # Line: Weight, Direction, and Continuity
 
 ## Core Idea
-Lines have expressive properties independent of their path: weight (thickness), direction (horizontal, vertical, diagonal), and continuity (unbroken, dotted, dashed, or implied). These properties communicate emotion and guide viewer attention; a thin diagonal line feels different from a thick horizontal line, and an implied line can be as powerful as a drawn one.
+You can change three things about a line. Weight is how thick or thin it is. Direction is how it lies: level, upright or slanting. Continuity is whether it is whole, dashed or dotted. Things in a row can also look like a line, although nobody drew one. This is called an implied line. People often feel something when they look at a line, but they do not all feel the same thing. Change them one at a time and you can see what each change does.
 
 ## How It's Best Learned
-Practice drawing the same line with different weights, directions, and continuities to directly experience how each property changes the feeling and visual impact. Notice how weight can suggest material, direction can suggest movement, and broken lines can suggest distance or discontinuity.
+1. Draw one path, such as a mountain ridge.
+2. Trace it with a thick line, then with dashes, then turned so that it slants. Change only one thing each time.
+3. Ask two people what each one seems to say. Do they agree?
+4. Lay buttons in a row and pull them apart. When does it stop being a line?
+5. Look for line codes on road stripes, maps and folding plans.
+6. Make your own plan with a key: one kind of line for cut and one for fold.
+
+Buttons and beans: choking risk for a child under 3 or one who mouths things. Count them back in. No dry beans in noses or ears. Dry kidney beans are not for eating. Scissors blunt, sitting down. Pencils and pens: point down when walking about.
+
+Stuck because two lines look alike? Make the difference bigger.
 
 ## Common Misconceptions
-All lines in a drawing should have consistent weight. A broken or implied line is less important than a continuous one. Only fully drawn lines count as lines.
+- "All lines in a drawing must be equally thick." Thick and thin can show what matters or what is near.
+- "A dashed line is a line gone wrong." On a road or a plan it means something.
+- "No ink, no line." A row of buttons can lead the eye as well.
+- "A dashed line always means fold." It does only if the key says so.
+- "Thick means near." Often, but not always. Ask somebody how they see it.
 
 ## Questions
 
 ```yaml
-- question: "An artist draws a building using thick outer contour lines and thin lines for interior window details. What effect does this weight variation primarily achieve?"
+- question: "In a drawing of a house the outline is thick and the window bars are thin. What changed between the two kinds of line?"
   type: multiple-choice
   options:
-    - "It makes the drawing harder to read by creating visual noise"
-    - "It creates depth and emphasis — thick lines signal structural importance and foreground, thin lines suggest secondary detail and distance"
-    - "It is purely decorative and has no effect on how the viewer reads the image"
-    - "It makes the building look unstable and uncertain"
+    - "The direction"
+    - "The weight"
+    - "The gaps"
+    - "The length of the pen"
   answer: 1
-  explanation: "Varying line weight is a fundamental technique for creating visual hierarchy and depth. Thick lines demand attention and signal structural importance or closeness; thin lines recede visually, suggesting background or secondary detail. Comic book inking uses this systematically: bold outlines for the hero's silhouette, delicate lines for facial features. The viewer reads the weight difference as a map of what is important and what is far away."
+  explanation: "Weight means thick or thin. Here it helps you to see the whole house first and the small parts after it."
 
-- question: "Three dots arranged diagonally on a blank page will cause most viewers to perceive a diagonal line between them, even though no line is drawn. This demonstrates which property?"
+- question: "Three dots lie in a slanting row. Many people see a line. What is such a line called?"
   type: multiple-choice
   options:
-    - "Line weight — dots have more visual weight than lines"
-    - "Line direction — diagonal arrangements always suggest movement"
-    - "Implied line — aligned elements create a perceived line without being physically drawn"
-    - "Line continuity — dots are simply a form of dashed line"
+    - "A dotted mistake"
+    - "A thick line"
+    - "An implied line"
+    - "A contour"
   answer: 2
-  explanation: "This is implied line — one of the most powerful concepts in visual composition. The eye automatically completes paths suggested by aligned elements, even when nothing is physically drawn between them. Implied lines can direct viewer attention as powerfully as drawn lines, and artists use them deliberately to create movement and guide the eye without cluttering the image with strokes."
+  explanation: "Nobody drew it. The eye joins the dots."
 
-- question: "A thick horizontal line and a thin diagonal line communicate the same emotional quality because they follow different paths."
+- question: "You can make a line thicker without changing its direction."
+  type: true-false
+  answer: true
+  explanation: "Weight, direction and continuity can be changed one at a time."
+
+- question: "A row of buttons looks like a line however far apart the buttons are."
   type: true-false
   answer: false
-  explanation: "False. This is the core misconception the topic addresses. Line weight and direction each carry expressive properties independently of the line's path. A thick horizontal line feels solid, calm, and weighty — like the earth or a resting figure. A thin diagonal line feels energetic, unstable, and movement-oriented. The same path drawn with different weight or direction communicates fundamentally different emotional qualities."
+  explanation: "With small, equal gaps most people see a line. If the gaps get too wide, they see single buttons."
 
-- question: "An implied line — one that is suggested but not physically drawn — is generally less effective at guiding viewer attention than a solid drawn line."
-  type: true-false
-  answer: false
-  explanation: "False. Implied lines can be as powerful as drawn lines. The eye's tendency to complete alignments and fill in gaps means that a well-placed implied line can direct attention along a path that feels almost more active than a drawn line, because the viewer participates in completing it. Overdrawn lines can create visual noise; implied lines guide the eye while keeping the image clean."
-
-- question: "How do weight, direction, and continuity each independently contribute to what a line communicates?"
+- question: "You draw a plan for a paper card. How can lines tell others what to do?"
   type: short-answer
-  answer: "Weight (thickness) signals importance and distance — heavy lines feel close and definitive, thin lines feel distant or delicate. Direction communicates emotion: horizontal lines suggest rest and calm, vertical lines suggest strength and growth, diagonal lines suggest tension and movement. Continuity affects assertiveness — a solid line feels definitive, while a broken or implied line suggests distance, uncertainty, or incompleteness. Each property can be varied independently to shift the emotional quality of a line."
-  explanation: "The key insight is that these three properties are independent of the line's path. A skilled artist uses all three as expressive tools — deciding not just where a line goes, but how thick, how directed, and how continuous it should be. Changing any one property changes what the line communicates, even if the path stays the same."
+  answer: "One kind of line for cutting, another for folding, and a key that says which is which."
+  explanation: "Many folding books use dashes for a fold toward you. Other plans have other codes, so a key is needed."
 ```
 
 ## Explainer
 
-From your observation of lines in nature and art, you know that lines exist everywhere — in the edges of objects, the cracks in pavement, the horizon where sky meets land. Now the question becomes: what makes one line feel different from another, even when they follow the same path? The answer lies in three expressive properties — **weight**, **direction**, and **continuity** — each of which changes how a line communicates and how the viewer responds to it.
+Draw the tops of some mountains with a thin pen. Now draw the same tops with a fat marker. The path is the same, yet the line is different.
 
-**Line weight** is thickness. A heavy, bold line feels confident, solid, and close — it demands attention. A thin, delicate line feels tentative, distant, or refined. Artists use weight variation within a single drawing to create depth and emphasis: thicker lines for foreground objects and contour edges that face the viewer, thinner lines for background details and edges that turn away. Think of a comic book inker who uses thick outlines on the hero's silhouette but thin, light lines for facial details — the weight difference separates what is structurally important from what is secondary. Varying weight within a single continuous stroke (thick-to-thin or thin-to-thick) creates a sense of pressure, speed, and life that uniform weight cannot.
+There are three dials you can turn. The first is weight. Push harder or grab another pen. Comics often give a figure a bold outline and finer lines inside. The second is direction. A shelf lies level, a tree stands upright and a playground slide slants. The third is continuity. A line may run unbroken, turn into dashes or dots, or be nothing but things standing in a row.
 
-**Direction** determines a line's emotional character. Horizontal lines suggest rest, calm, and landscape — the horizon is the most fundamental horizontal line in human experience. Vertical lines suggest strength, growth, and alertness — trees, buildings, standing figures. Diagonal lines introduce tension, movement, and energy because they feel unstable, as though caught mid-fall or mid-ascent. **Continuity** refers to whether the line is unbroken, dashed, dotted, or merely implied — suggested by the alignment of other elements without being physically drawn. An implied line is remarkably powerful: three dots arranged diagonally will make your eye trace a line between them automatically, completing the path that the artist only hinted at. Broken lines can suggest distance, uncertainty, or permeability, while solid continuous lines feel definitive and assertive. Together, these three properties give you precise control over how a line feels, what it communicates, and where it sends the viewer's eye.
+That last one is a neat trick. Your eye hops from dot to dot when the gaps are small and even. Buttons on a table let you test how far it will hop.
+
+Lines can also be a secret language. Road stripes tell drivers things, maps mark borders, and paper plans show where to fold. A key explains the code.
+
+And what do lines seem to say? Many people find flat ones calm and tilted ones full of action, while others do not. You have to ask.
+
+A dashed line shows how this works. On a road it tells drivers one thing, and on a folding plan it can tell you where to crease. It is not a line gone wrong.
+
+Turn just one dial at a time, so you know which change did what. Then play. Give the most important thing a heavy line and the rest thin ones. Try it the other way round and see what happens.

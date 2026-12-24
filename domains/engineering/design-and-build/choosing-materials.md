@@ -25,43 +25,56 @@ status: validated
 # Choosing Materials
 
 ## Core Idea
-Engineers choose materials based on the properties the design requires: strength, weight, flexibility, waterproofness, cost, and appearance. No single material is best for everything — wood is light and easy to cut but rots in water; metal is strong but heavy and expensive; plastic is waterproof and cheap but not as strong as metal. Choosing the right material for each part of a design is a core engineering skill. The same object might use different materials for different parts: a hammer has a steel head (hard, heavy) and a wooden handle (light, absorbs shock, comfortable to grip).
+A property is how a material behaves. Is it heavy or light, stiff or bendy, waterproof or not? Before you choose, ask what this part must do. No material is best for everything. Wood is light and easy to cut, but damp wood can rot. Steel is strong, but it is heavy and can rust. Plastic keeps water out, but many kinds bend or crack sooner than steel. Price and looks count too. One thing can need several materials. Many hammers have a hard, heavy steel head and a tough wooden handle that softens the knock. A steel handle with a rubber grip is another good answer.
 
 ## How It's Best Learned
-Present a design challenge (build a container to keep a plant watered for a week while you are on vacation) and provide a variety of materials: paper, cardboard, plastic bags, aluminum foil, cotton cloth, sponges, tape, rubber bands. Before building, have students list the properties each material has (waterproof? flexible? strong?) and predict which materials would work best for each part of their design. After building and testing, compare predictions to results. This builds the habit of thinking about material properties before reaching for whatever is closest.
+1. Choose a small job. Pack a raw potato so that it gets no dent when the parcel drops from knee height onto the floor, five times, or keep a plant damp for three days.
+2. Write what it must do and what must not happen.
+3. Collect three or four materials from home: paper, cardboard, foil, cotton cloth, a sponge.
+4. Test each one for the thing you need, all in the same way: same size, same water, same time.
+5. Build with the best one and write down why.
+6. Try it for real, then change one material.
+
+If everything seems good, ask what would ruin your job, and take the material that does this least. If no material can do it all, use two, one for each part.
+
+Use no plastic bags: they can cover a face and stop the breath. Scissors with round tips are for you, sitting down, with a grown-up in the room. A grown-up cuts thick cardboard, plastic bottles and wire. Wipe up water at once.
 
 ## Common Misconceptions
-- The most expensive material is the best. (Cost does not equal performance. Cardboard is cheap and perfect for packaging. Marble is expensive and terrible for packaging. The right material matches the task, not the price tag.)
-- One material can do everything. (Every material has weaknesses. Engineers combine materials to get the best properties of each — like reinforced concrete, which combines the compression strength of concrete with the tension strength of steel.)
-- Material choice is just about strength. (Engineers consider many properties: weight, flexibility, water resistance, heat resistance, cost, appearance, and environmental impact. Strength is only one factor.)
+- The dearest is the best. Marble costs more than paper, but try to pack a cup with it. Ask what the job needs.
+- The strongest is the best. A steel raincoat would keep you dry, but you could hardly walk. Look for the property the job needs.
+- Hard, stiff and strong are the same. A drinking glass is hard and stiff, but one knock breaks it. Scratching, bending and pulling are three different tests. Never try them on glass.
+- One material is enough for the whole thing. Look at a shoe and count the materials.
+- The thing and its material are the same. A glass is a thing and glass is a material. Windows are made of it too.
 
 ## Questions
 
 ```yaml
-- question: "A hammer has a steel head and a wooden handle. Why are two different materials used instead of making the whole hammer from one material?"
+- question: "Why are the head and the handle of many hammers made of different materials?"
   type: multiple-choice
-  options: ["Because they ran out of steel", "Because the head needs to be hard and heavy to drive nails, while the handle needs to be light and absorb shock for comfortable gripping", "Because wood is stronger than steel", "Because all tools must use exactly two materials"]
+  options: ["Wood is stronger than steel, so it goes where the hand is", "The two parts have different jobs to do", "Two materials cost less than one", "A hammer of one material could not drive nails"]
   answer: 1
-  explanation: "Each part of the hammer faces different demands. The head must be hard enough not to dent when hitting nails and heavy enough to deliver force. Steel meets those needs. The handle must be light (so the hammer is not too heavy), absorb shock (so your hand does not sting), and provide good grip. Wood meets those needs. Using steel for the handle would make it too heavy and painful to use. Using wood for the head would not drive nails."
+  explanation: "The head must be hard and heavy. The handle must be tough, good to hold and soften the knock. Some hammers are steel all the way with a rubber grip, and that works too."
 
-- question: "The strongest material is generally the best choice for an engineering project."
+- question: "A raincoat of very strong cloth can still be a bad raincoat."
   type: true-false
-  answer: false
-  explanation: "Strength is only one property engineers consider. A bridge needs strong materials, but a rain jacket needs waterproof, flexible materials — strength is secondary. A packaging engineer needs lightweight, cushioning materials. A good engineer matches material properties to the specific needs of each design."
+  answer: true
+  explanation: "Strong cloth may let water through. A raincoat has to keep rain out, bend and be light."
 
-- question: "Name three properties of materials that engineers consider when choosing what to build with."
+- question: "Choose a thing near you. Name one material in it, one property of this material, and what would go wrong without that property."
   type: short-answer
-  answer: "Strength, weight, and water resistance (also acceptable: flexibility, cost, heat resistance, durability, appearance, environmental impact, availability)."
-  explanation: "Material selection requires balancing many properties. A material that is strong but heavy might not work in a design that needs to be carried. A material that is waterproof but brittle might not work in a design that needs to flex. Engineers evaluate materials against the full list of requirements, not just one property."
+  answer: "Example: my boots have rubber soles. Rubber grips and bends. With smooth wooden soles I would slip."
+  explanation: "Many answers are right. A good one links the property with the job. More properties: weight, waterproof, stiff, hard, soft, see-through, slows heat, price."
 ```
 
 ## Explainer
-Before an engineer picks up a single tool, they face a critical question: **what material should I use?** This question might sound simple, but it is actually one of the most important decisions in the entire design process. Pick the wrong material, and even a brilliant design will fail.
+You have a job to do and a pile of stuff in front of you. Which one do you take? First write down what the part must do and what must not happen.
 
-Every material has **properties** — characteristics that describe how it behaves. Strength is the obvious one: how much force can it handle before it breaks? But strength is just the beginning. **Weight** matters — an airplane needs to be light, so aluminum is used instead of steel, even though steel is stronger. **Flexibility** matters — a tent pole needs to bend without breaking, so fiberglass is better than glass. **Water resistance** matters — outdoor furniture must survive rain, so plastic or treated wood is used instead of plain cardboard. **Cost** matters — you might want to use titanium, but if the budget only allows for aluminum, you engineer with aluminum.
+Then ask five questions. How heavy may it be? An airplane must be light, so many airplanes are mostly aluminum, or plastic with carbon fibers, with only a little steel. Does it need to bend? A tent pole must bend without breaking, so it is made of thin aluminum or fiberglass. Will water get in? Garden chairs stand in the rain, so people make them from plastic or treated wood instead of cardboard. How hard is it to scratch? How much does it cost?
 
-The most interesting engineering decisions come when different parts of the same object need different properties. A **hammer** has a steel head and a wooden handle. The head needs to be extremely hard (so it does not dent when it hits nails) and heavy (so it delivers a strong blow). Steel is perfect. The handle needs to be light (so the overall hammer is not exhausting to swing), absorb shock (so your hand does not sting with every hit), and feel comfortable to grip. Wood is perfect. Making the whole hammer from steel would create a tool that is too heavy to use comfortably. Making it from wood would create a tool that cannot drive nails.
+Hard, stiff and strong are three different things. A drinking glass is hard and stiff, yet one knock breaks it. Never try that.
 
-Engineers often combine materials to get properties that no single material provides. **Reinforced concrete** puts steel bars inside concrete: the concrete handles compression (pushing forces) and the steel handles tension (pulling forces). **Plywood** glues thin layers of wood with the grain running in alternating directions, making it strong in every direction instead of only along the grain. **Fiberglass** combines glass fibers with plastic resin to create something that is light, strong, and moldable.
+Two materials can also help each other. Concrete is good at being squeezed, and steel is good at being pulled, so builders put steel bars inside concrete. Plywood is thin sheets of wood glued together. The grain is turned each time, so plywood is strong both ways.
 
-The bottom line: there is no such thing as a "best" material. There is only the **best material for this specific job**. Developing the habit of listing what properties each part of your design needs — and then selecting materials that match those needs — is what separates thoughtful engineering from trial-and-error building.
+A mallet has a wooden head. It is good for tapping wood and bad for nails, because nails dent it.
+
+In the end, there is no best material. There is only the best one for this job. A small test tells you more than a guess.

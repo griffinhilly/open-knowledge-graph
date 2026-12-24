@@ -1,0 +1,179 @@
+{
+ "title": "How sound travels",
+ "intro": "Your child is learning that sound is a shaking passed on from bit to bit through air, water or something solid. The stuff stays about where it is, and only the push travels on.",
+ "errors": {
+  "other-guess": {
+   "means": "This may be a guess, or a word may be new.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "only-air-carries": {
+   "means": "We hear most things through air, so your child may think of air first.",
+   "next": "Ask, \"What lies between the thing that shakes and the ear?\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Ask, \"What made you choose that one?\""
+  },
+  "sound-is-instant": {
+   "means": "In a room sound seems to take no time.",
+   "next": "Ask, \"What comes first in a far storm, the flash or the thunder?\""
+  },
+  "air-flies-along": {
+   "means": "Sound comes to us, so something may seem to fly.",
+   "next": "Ask, \"Do you feel a wind when a friend across the room speaks?\""
+  },
+  "slower-with-distance": {
+   "means": "Your child may be mixing up quieter and slower.",
+   "next": "Ask, \"Does a far-off song sound slowed down?\""
+  },
+  "unheard-means-none": {
+   "means": "We know sounds by hearing them, so an unheard one may seem like none.",
+   "next": "Ask, \"How does a dog know the whistle?\""
+  },
+  "sound-in-empty-space": {
+   "means": "Your child may have seen films where sound crosses empty space.",
+   "next": "Ask, \"What would shake out there?\""
+  },
+  "heavy-means-fast": {
+   "means": "Steel is both heavy and fast, so the two may seem to go together.",
+   "next": "Ask, \"Is a heavy bag of sand good at passing on a tap?\""
+  }
+ },
+ "tasks": {
+  "what-carries-it": {
+   "title": "What carries the sound?",
+   "about": "This checks whether your child can name what a sound goes through on its way."
+  },
+  "what-happens-on-the-way": {
+   "title": "What happens on the way?",
+   "about": "This checks whether your child can explain delay, echo, distance and silence."
+  },
+  "see-it-then-hear-it": {
+   "title": "See it, then hear it",
+   "materials": "A large open park or field far from cars, two pieces of wood or two pot lids, and two grown-ups, or a second grown-up your child knows, so that nobody is alone.",
+   "setup": "One grown-up walks {far} away. Your child stays with the other. Both can see each other.",
+   "say": "The far one claps the wood high over the head, slowly, five times, with a pause after each. First ask, \"Will you see it and hear it together?\" Then ask, \"What came first?\" Usual result: you see the clap first, with {r}. Ask, \"What if they stood twice as far away?\" Light is here at once. Sound needs about one second for 343 meters.",
+   "watch": [
+    {
+     "see": "Says the sound needs time to get here.",
+     "means": "Your child has the reason for the gap.",
+     "next": "Ask, \"How could you use this to tell how far away a storm is?\" Count about 5 seconds for a mile, and go inside as soon as you hear thunder."
+    },
+    {
+     "see": "Notices no gap.",
+     "means": "You may be too close, the place too noisy, or your child looking away.",
+     "next": "Watch the hands, go farther apart and try again."
+    },
+    {
+     "see": "Says the far one claps late.",
+     "means": "Your child trusts eyes and ears to agree.",
+     "next": "Stand side by side and ask, \"Is there a gap now?\""
+    },
+    {
+     "see": "Hears it twice.",
+     "means": "That is an echo from a house or trees.",
+     "next": "Ask, \"Which one came straight to you?\""
+    }
+   ],
+   "safety": "Your child is never alone, with both grown-ups in sight. Stay away from streets and train tracks. No clapping of wood close to an ear. Thunder: go inside at once.",
+   "values": {
+    "a tiny gap, about a quarter of a second: some people miss it": "a tiny gap, about a quarter of a second, which some people miss",
+    "a gap that is easy to notice, about half a second": "a gap of about half a second, which is easy to notice"
+   }
+  },
+  "ear-on-it": {
+   "title": "Ear on it",
+   "materials": "{thing}, and a fingernail.",
+   "setup": "In a quiet room, scratch softly at one spot while your child listens from about an arm span away. Use the same scratch and the same distance for both tries.",
+   "say": "Your child listens with the head up first, then with one ear laid on {thing}. Before that ask, \"Which will be clearer?\" Usual result: {r}. Ask, \"What passed the shaking on this time?\" Your child draws the way from finger to ear. Ask, \"How do we keep this test fair?\"",
+   "watch": [
+    {
+     "see": "Names what lies between finger and ear.",
+     "means": "Your child has the path of the sound.",
+     "next": "Ask, \"What would happen with a sponge in the way?\""
+    },
+    {
+     "see": "Says the sound is louder there because it is closer.",
+     "means": "That is fair: distance matters.",
+     "next": "Measure it together and ask, \"Is the way the same length both times?\""
+    },
+    {
+     "see": "Says the wood makes the sound.",
+     "means": "The finger and the wood both do shake.",
+     "next": "Ask, \"And when no finger scratches?\""
+    },
+    {
+     "see": "Hears no difference.",
+     "means": "The scratch may be too loud, or the room noisy.",
+     "next": "Scratch so softly that it can hardly be heard with the head up."
+    }
+   ],
+   "safety": "Only soft scratching or a fingertip: no knocks or blows near an ear on wood. Never an ear on train tracks or on the ground near a road. Nothing is put into an ear."
+  },
+  "steer-the-sound": {
+   "title": "Steer the sound",
+   "materials": "{tool}, and a radio or phone with the sound low.",
+   "setup": "First try without it. Find where your child can still just hear, or be heard, and remember the place.",
+   "say": "\"Now use {tool}, {place}. Will it change anything?\" Try it with and without, three times. Ask, \"Where does the extra sound come from? Was more sound made?\" No more was made: {why}. Ask, \"Which animals have ears that do this?\"",
+   "watch": [
+    {
+     "see": "Says it is the same sound, only gathered.",
+     "means": "Your child keeps apart how much is made and how much arrives.",
+     "next": "Ask, \"What would hands made of wool do?\""
+    },
+    {
+     "see": "Says it makes the sound bigger.",
+     "means": "That is how it seems.",
+     "next": "Ask, \"Did the radio change?\""
+    },
+    {
+     "see": "Turns the head to find the best spot.",
+     "means": "Your child uses the direction of sound.",
+     "next": "Ask, \"Could you find the radio with your eyes shut?\""
+    },
+    {
+     "see": "Hears no difference.",
+     "means": "The sound may be too loud, or too close.",
+     "next": "Turn it down until it is nearly gone, then try again."
+    }
+   ],
+   "safety": "Nobody shouts through the cone, and it is never held to an ear. Keep the sound low. Nothing is pushed into an ear. Clear the floor."
+  }
+ },
+ "lines": {
+  "carries": "What carries the sound most of the way? Tap one. Then tap the check mark.",
+  "carries.a": "The shaking is passed on by the air in between.",
+  "carries.w": "The shaking is passed on by the water in between.",
+  "carries.s": "The shaking runs through something solid, bit by bit.",
+  "carries.r4": "The sound travels to the cliff through air. It bounces off and comes back through air.",
+  "carries.r11": "The ping goes down through the water. The echo tells how deep it is.",
+  "carries.r16": "The string is tight and passes the shaking on.",
+  "carries.r17": "Your jaw and skull carry it. They are bone.",
+  "carries.r19": "There is no air outside. The shaking goes from helmet to helmet.",
+  "carries.r21": "The bones of your head carry it.",
+  "way.hammer": "Why not together? Tap one. Then tap the check mark.",
+  "way.hammer.why": "Light is here at once. Sound needs about one second for 343 meters.",
+  "way.three": "Where is it fastest? Tap one. Then tap the check mark.",
+  "way.three.why": "Water is about four times as fast as air, and steel fifteen times or more.",
+  "way.dust": "What does the dust do? Tap one. Then tap the check mark.",
+  "way.dust.why": "The air passes the push on and stays about where it is. So does the dust.",
+  "way.away": "Why? Tap one. Then tap the check mark.",
+  "way.away.why": "The same energy is shared out over a bigger and bigger space.",
+  "way.echo": "What happened? Tap one. Then tap the check mark.",
+  "way.echo.why": "Hard rock sends sound back. That is an echo.",
+  "way.closer": "When does the echo come now? Tap one. Then tap the check mark.",
+  "way.closer.why": "The way there and back is shorter.",
+  "way.whistle": "What is true? Tap one. Then tap the check mark.",
+  "way.whistle.why": "It shakes the air, but faster than human ears can follow.",
+  "way.film": "What would its crew really hear? Tap one. Then tap the check mark.",
+  "way.film.why": "Between the ships there is nothing that could pass on the shaking.",
+  "way.room": "Why? Tap one. Then tap the check mark.",
+  "way.room.why": "Bare walls send the sound to and fro. Soft stuff turns the shaking into a little warmth.",
+  "way.metal": "What makes a stuff fast for sound? Tap one. Then tap the check mark.",
+  "way.metal.why": "A push goes on quickly where each bit is held firmly by the next. Weight alone does not do it.",
+  "way.line": "What in this game is like the sound? Tap one. Then tap the check mark.",
+  "way.line.why": "The push gets to the front, though no child does.",
+  "way.corner": "Why? Tap one. Then tap the check mark.",
+  "way.corner.why": "Sound spreads round things in its way. It also bounces off other walls."
+ }
+}

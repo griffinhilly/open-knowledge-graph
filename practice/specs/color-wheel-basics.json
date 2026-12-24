@@ -1,0 +1,320 @@
+{
+ "topic": "color-wheel-basics",
+ "understand": {
+  "between": "each mixed color sits between the two colors it was made from",
+  "ring": "the colors go round and join up, so a ring fits better than a line",
+  "across": "colors across the ring from each other look very different; neighbors look more alike",
+  "real": "paints differ, so everyone's ring looks a little different"
+ },
+ "can": {
+  "place": {
+   "claim": "produce",
+   "does": "puts a mixed color between the two it came from"
+  },
+  "gap": {
+   "claim": "transfer",
+   "does": "works out which color is missing from its neighbors"
+  },
+  "bend": {
+   "claim": "explain",
+   "does": "sees that the two ends of the row belong together"
+  },
+  "new": {
+   "claim": "transfer",
+   "does": "finds a place for a color that is not in the ring yet"
+  },
+  "far": {
+   "claim": "recognize",
+   "does": "says which background makes a scrap stand out"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "three-dabs-in-a-ring",
+   "can": "place",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "tool": [
+      "a brush",
+      "a cotton swab",
+      "a finger"
+     ]
+    },
+    "rows": [
+     {
+      "a": "red",
+      "b": "yellow",
+      "mix": "orange"
+     },
+     {
+      "a": "yellow",
+      "b": "blue",
+      "mix": "green"
+     },
+     {
+      "a": "blue",
+      "b": "red",
+      "mix": "purple; with some paints it comes out dull or brownish"
+     }
+    ]
+   },
+   "materials": "washable paint in red, yellow and blue | a white paper plate | a second plate for mixing | {tool}",
+   "setup": "three dabs near the edge of the plate, far apart, like three people round a table: red, yellow, blue",
+   "ask": "say: mix some {a} and some {b} on the other plate | ask: what did you get? where does it live in our ring, and why there? | answer: between {a} and {b}, because it was made from those two | usual color: {mix} | on other days do the other pairs until the ring is full",
+   "watch": [
+    {
+     "see": "puts it between the two it came from",
+     "means": "may see that a mix belongs with both",
+     "next": "ask before the next pair: where will the new one go?"
+    },
+    {
+     "see": "puts it anywhere there is room",
+     "means": "the empty places all look alike",
+     "next": "ask: which two did we use? put a finger on each, then look between them"
+    },
+    {
+     "see": "puts it on top of one of them",
+     "means": "may see it as a kind of that color",
+     "next": "ask: which other color is in it too?"
+    },
+    {
+     "see": "keeps mixing and it turns brown",
+     "means": "more mixing is fun",
+     "next": "keep the brown on the mixing plate; take fresh dabs"
+    }
+   ],
+   "safety": "washable, child-safe paint, not for eating | wash hands after | wipe up spills | cotton swab: not in ears, nose or mouth | with a finger: fingerpaint, or washable paint whose label allows it on hands; not on sore skin or near eyes; wash off straight after"
+  },
+  {
+   "id": "who-is-missing",
+   "can": "gap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "with": [
+      "patches colored with crayon on six pieces of paper",
+      "six paper pieces cut from magazines"
+     ]
+    },
+    "rows": [
+     {
+      "gone": "orange",
+      "n": "red and yellow"
+     },
+     {
+      "gone": "green",
+      "n": "yellow and blue"
+     },
+     {
+      "gone": "purple",
+      "n": "blue and red"
+     }
+    ]
+   },
+   "materials": "{with}: red, orange, yellow, green, blue, purple | one brown piece",
+   "setup": "before child comes: lay them in a ring in that order, but leave out {gone} and keep it hidden with one other piece, a brown one | leave a gap where {gone} would be",
+   "ask": "say: one color is missing here | ask: what could it be? what makes you think so? | then show the two hidden pieces: which one fits the gap? | answer: {gone}, because it sits between {n}",
+   "watch": [
+    {
+     "see": "says it, or picks it, because of the two beside it",
+     "means": "may be using the rule of the ring",
+     "next": "take out a different one, or two at once"
+    },
+    {
+     "see": "picks it and gives no reason",
+     "means": "with two to choose from, half of all guesses are right",
+     "next": "ask: which two would you mix to get it?"
+    },
+    {
+     "see": "names a favorite, or a color that is there already",
+     "means": "may be naming, not looking at the neighbors",
+     "next": "put a finger on each neighbor and ask what the two make together"
+    },
+    {
+     "see": "mixes up red and green, or blue and purple, again and again",
+     "means": "may see these colors differently; that is not a mistake",
+     "next": "use the color names yourself; ask about an eye check at the next visit"
+    }
+   ],
+   "safety": "small pieces, crayon bits and marker caps: choking risk under 3 or if child mouths things | scissors: blunt, sitting down; adult does the hard cutting"
+  },
+  {
+   "id": "bend-the-row",
+   "can": "bend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "things": [
+      "crayons",
+      "pieces of paper colored with crayon",
+      "socks, lids or blocks, one of each color"
+     ]
+    }
+   },
+   "materials": "one each of red, orange, yellow, green, blue and purple: {things}",
+   "setup": "lay red and yellow a little apart, the rest in a heap",
+   "ask": "ask: which one goes between these two? | then: go on past yellow, each time with the color most like the last one | usual row: red, orange, yellow, green, blue, purple | then ask: look at the two ends. do they have anything to do with each other? | answer: yes, purple is part red | ask: how could we lay it so they sit side by side? | answer: bend it round into a ring",
+   "watch": [
+    {
+     "see": "sees that purple and red go together, and bends the row",
+     "means": "may see why the wheel is round",
+     "next": "ask: where does a ring begin?"
+    },
+    {
+     "see": "makes a good row and sees no link between the ends",
+     "means": "red and purple can look far apart",
+     "next": "lay the two ends side by side, with a green one next to them: which two are more alike?"
+    },
+    {
+     "see": "makes another order, with a reason",
+     "means": "colors can be sorted in other ways, such as light to dark",
+     "next": "hear the reason, then try this one too"
+    },
+    {
+     "see": "puts them anywhere",
+     "means": "six is a lot, or some of these colors look alike to child, which is not a mistake",
+     "next": "use three: red, orange, yellow | mixes up red and green, or blue and purple, again and again: say the color names yourself, ask about an eye check at the next visit"
+    }
+   ],
+   "safety": "small pieces, crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "a-new-one-comes",
+   "can": "new",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "how": [
+      "mix it in paint, and dab it on a scrap of paper",
+      "rub two crayons over each other on a scrap of paper"
+     ]
+    },
+    "rows": [
+     {
+      "new": "yellow with a tiny bit of green in it",
+      "n": "yellow and green"
+     },
+     {
+      "new": "red with some orange in it",
+      "n": "red and orange"
+     },
+     {
+      "new": "blue with some green in it",
+      "n": "blue and green"
+     }
+    ]
+   },
+   "materials": "a ring of six colors: a painted one, or colored paper pieces | a scrap with a new color on it: {new}",
+   "setup": "adult makes the new color while child looks away: {how} | check it against the ring: it should look like neither neighbor",
+   "ask": "say: here is somebody new | ask: where should it live in the ring? | child holds it beside different colors | answer: between {n} | ask: which of the two is it more like?",
+   "watch": [
+    {
+     "see": "holds it here and there before choosing",
+     "means": "is comparing with the eyes",
+     "next": "make one that is closer to the other neighbor: does it move?"
+    },
+    {
+     "see": "puts it on one of the two",
+     "means": "that is close",
+     "next": "ask: is it just the same? hold them edge to edge"
+    },
+    {
+     "see": "puts it far off",
+     "means": "may go by the name, or like it there",
+     "next": "hold it beside a far color and a near one: which is more like it?"
+    },
+    {
+     "see": "wants to give it a name",
+     "means": "names help people see small differences",
+     "next": "write the name on it"
+    }
+   ],
+   "safety": "washable, child-safe paint, not for eating | wash hands after | wipe up spills | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "which-one-jumps-out",
+   "can": "far",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "step": [
+      "from close, then from across the room",
+      "from close, then with eyes nearly shut"
+     ]
+    },
+    "rows": [
+     {
+      "bit": "orange",
+      "far": "blue",
+      "near": "red"
+     },
+     {
+      "bit": "yellow",
+      "far": "purple",
+      "near": "orange"
+     },
+     {
+      "bit": "purple",
+      "far": "yellow",
+      "near": "blue"
+     }
+    ]
+   },
+   "materials": "two sheets, one {far} and one {near}: colored paper, or paper you color in | two scraps of {bit}, the same size",
+   "setup": "one scrap in the middle of each sheet, side by side in good light",
+   "ask": "look {step} | ask: which little scrap jumps out at you more? | any answer is fine | most people say the one on {far}, which sits across the ring; {near} is a neighbor of {bit} | then ask: if you made a sign, which one would you take?",
+   "watch": [
+    {
+     "see": "says the one on {far}",
+     "means": "sees the big difference",
+     "next": "look round the room or street for signs with two very different colors"
+    },
+    {
+     "see": "says the one on {near}",
+     "means": "eyes, papers and light differ, so it can be true",
+     "next": "step back and look once more, no correcting"
+    },
+    {
+     "see": "says both",
+     "means": "up close both are easy",
+     "next": "try from farther away, or with smaller scraps"
+    },
+    {
+     "see": "says which one looks nicer",
+     "means": "that is another good question",
+     "next": "ask: and which one would you see first?"
+    }
+   ],
+   "safety": "small pieces: choking risk under 3 or if child mouths things | crayon bits and marker caps: choking risk under 3 or if child mouths things | clear the floor before stepping back"
+  }
+ ],
+ "left_out": {
+  "guess what two paints make": "covered by mixing-colors",
+  "primary, secondary, tertiary, complementary": "words for the adult; a child can use the ring without them",
+  "mixing on a screen": "screens mix light and give other colors",
+  "warm and cool, calm and lively colors": "later topics",
+  "red against green": "many color-blind people cannot tell them apart"
+ }
+}

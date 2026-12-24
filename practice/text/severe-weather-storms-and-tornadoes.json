@@ -1,0 +1,134 @@
+{
+ "title": "Severe weather and staying safe",
+ "intro": "Your child is learning the kinds of dangerous weather and where to go for each, knowing that most storms pass without harm.",
+ "errors": {
+  "roof-is-not-enough": {
+   "means": "Your child may think that keeping dry is keeping safe.",
+   "next": "Say, \"A safe place has real walls, wires and pipes, or is a closed car with a metal roof.\""
+  },
+  "open-is-not-safe": {
+   "means": "Your child may not know how lightning strikes.",
+   "next": "Read the reason aloud. Say, \"When thunder roars, go indoors.\""
+  },
+  "doubts-a-safe-place": {
+   "means": "Your child may be worried, or may know that lightning can hit houses too.",
+   "next": "Say, \"Lightning can hit a house, but wires and pipes lead it to the ground.\" Stay off taps, plugs and windows."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two names that belong together.",
+   "next": "Say both names and what is different about them. Then play again."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or may have tapped too fast.",
+   "next": "Read the clue again, and look the word up in the lesson together."
+  }
+ },
+ "tasks": {
+  "where-to-wait": {
+   "title": "Where to wait",
+   "about": "This checks whether your child can tell safe places in a thunderstorm from unsafe ones."
+  },
+  "storm-words": {
+   "title": "Storm words",
+   "about": "This checks whether your child links kinds of severe weather to what they are."
+  },
+  "walk-to-the-safe-place": {
+   "title": "Walk to the safe place",
+   "materials": "Your own home.",
+   "setup": "Choose a calm day. Tell your child that most storms pass and do no harm, and that a plan makes it easier to stay calm.",
+   "say": "\"Let us pretend: {alert}. Where do we go? Take me there, then tell me why.\" The answer: {answer}. Then ask, \"What do we bring? Who do we tell? What if I am not at home?\" Write down who your child calls or goes to.",
+   "watch": [
+    {
+     "see": "Goes to a fitting place and gives a reason.",
+     "means": "Your child may be able to do it when it counts.",
+     "next": "Try again from another room, or as if you were at school or the shops."
+    },
+    {
+     "see": "Goes to a place that feels safe, such as a bed or a cupboard by the window.",
+     "means": "Your child wants shelter, which is right.",
+     "next": "Ask, \"How far is it to the nearest window? Is there a lower place?\""
+    },
+    {
+     "see": "Knows the place, not the reason.",
+     "means": "That is good enough to begin.",
+     "next": "Tell the reason in one sentence and have your child say it back."
+    },
+    {
+     "see": "Gets worried.",
+     "means": "Storms can be frightening to think about.",
+     "next": "Stop the pretend game. Say, \"Grown-ups watch the weather for us, and we know what to do.\" Come back another day."
+    }
+   ],
+   "safety": "This is pretend only, so make no real alarm calls. Do not run on stairs. In a real storm, the official advice for your place comes before this card."
+  },
+  "a-friend-got-it-wrong": {
+   "title": "A friend got it wrong",
+   "materials": "Nothing.",
+   "setup": "Read the tip aloud as if a friend had said it.",
+   "say": "\"A friend tells you: {tip} What would you answer, so your friend is safe and does not feel silly?\" An answer: {answer}.",
+   "watch": [
+    {
+     "see": "Says it is wrong, why, and what to do instead.",
+     "means": "Your child may be able to help others too.",
+     "next": "Ask your child to think of another tip that sounds right and is not."
+    },
+    {
+     "see": "Says it is wrong and gives no better plan.",
+     "means": "That is half the help.",
+     "next": "Ask, \"So where should your friend go?\""
+    },
+    {
+     "see": "Agrees with the tip.",
+     "means": "Many grown-ups have heard it too.",
+     "next": "Give the reason, then have your child explain it to someone else."
+    },
+    {
+     "see": "Tells of a time when it went well.",
+     "means": "Luck is real.",
+     "next": "Say, \"It went well then. It can also go badly, and going inside costs nothing.\""
+    }
+   ],
+   "safety": "Only talk about these tips. Try none of them out."
+  },
+  "what-does-the-alert-want": {
+   "title": "What does the alert want",
+   "materials": "Your country's weather service website or app, and paper and pencil.",
+   "setup": "On a calm day, look up together which words or colors your country uses for alerts.",
+   "say": "Read this made-up alert aloud: \"{text}\" Ask, \"Is the danger here now, or could it come? What should we do in the next ten minutes? What can wait?\" The answer: {answer}. Then find your local words or colors for the same thing and write them on a card for the fridge.",
+   "watch": [
+    {
+     "see": "Tells apart what may come and what is here, and acts on it.",
+     "means": "Your child reads for what to do, and not only for the scary word.",
+     "next": "Ask your child to write an alert for tomorrow's real weather."
+    },
+    {
+     "see": "Treats every alert as if it were here now.",
+     "means": "That is careful, but tiring.",
+     "next": "Ask, \"Which word tells you when?\""
+    },
+    {
+     "see": "Says it is only a test or never happens.",
+     "means": "Many alerts do pass without harm.",
+     "next": "Ask, \"What does it cost us to go to the inside room for half an hour?\""
+    },
+    {
+     "see": "Gets worried.",
+     "means": "The words are strong.",
+     "next": "Say, \"This one is made up.\" End with the plan of what you would do together."
+    }
+   ],
+   "safety": "Use made-up alerts only, and send them to nobody. In real danger call your local emergency number (911 in the US) and follow the official advice.",
+   "values": {
+    "it could come (US words): stay near a strong building, keep a phone or radio on, check that the safe room is free; no need to hide yet, but people in a mobile home go to a strong building now": "going by the US words, it could come: stay near a strong building, keep a phone or radio on and check that the safe room is free; no need to hide yet, but people in a mobile home go to a strong building now",
+    "it is here or very close (US words): go to the safe room at once, leave things behind": "going by the US words, it is here or very close: go to the safe room at once and leave things behind"
+   }
+  }
+ },
+ "lines": {
+  "thunder-place": "You hear thunder. Is this a safe place to wait? Tap one. Then tap the check mark.",
+  "thunder-place.safe": "It is safe: a real building with wires and pipes, or a closed metal-roofed car or bus.",
+  "thunder-place.not": "It is not safe. Nothing here leads lightning safely to the ground.",
+  "storm-words": "Which word fits the clue? Tap one. Then tap the check mark.",
+  "storm-words.why": "Each kind of bad weather has its own signs and safety steps."
+ }
+}

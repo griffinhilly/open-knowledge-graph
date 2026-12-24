@@ -1,0 +1,174 @@
+{
+ "title": "How much does it hold",
+ "intro": "Your child is learning that how much a thing holds is about the room inside, not how tall or heavy it is. Filling one to the top and pouring it into the other is a way to find out.",
+ "errors": {},
+ "tasks": {
+  "which-holds-more-socks": {
+   "title": "Which holds more socks",
+   "materials": "You need {a}, {b}, and as many pairs of socks as you have, each pair rolled into a ball.",
+   "setup": "Put both containers on the floor, empty. If you do not have enough socks to fill them, take smaller containers. Agree that full means nothing sticks out above the edge.",
+   "say": "\"Which one will hold more sock balls?\" Your child fills one, counting, then empties it and fills the other. Ask, \"Which one held more? Was that what you thought?\" The one with the bigger count holds more. The numbers depend on your things.",
+   "watch": [
+    {
+     "see": "Fills both the same way, and compares the two counts.",
+     "means": "Your child may see that holding more is about the room inside.",
+     "next": "Find something that would hold only one."
+    },
+    {
+     "see": "Heaps the socks up over the edge of one.",
+     "means": "Your child may not mind yet where full is.",
+     "next": "Lay a flat hand on top and ask, \"Does it lie level?\""
+    },
+    {
+     "see": "Chooses by height or by size, and does not want to fill.",
+     "means": "Looking is quicker, and sometimes right.",
+     "next": "Say, \"Let us check.\""
+    },
+    {
+     "see": "Gets counts that differ by one, or come out the same.",
+     "means": "Close ones are hard to tell, and socks can be squashed.",
+     "next": "Say, \"They hold about the same.\""
+    }
+   ],
+   "safety": "If you use a cooking pot, take a light one, cold and away from the stove. No glass or heavy bowls. No plastic bags."
+  },
+  "guess-then-pour": {
+   "title": "Guess, then pour",
+   "materials": "You need {f}, {t}, {mark}, water, and a tray or the sink.",
+   "setup": "Try the pair out first, alone, so you know what will happen. Put both on the tray, empty. On some days choose a pair in which the taller one holds more, so that short and wide does not become the rule.",
+   "say": "\"Which one holds more? Put {mark} in front of it.\" Your child fills the first one, {f}, up to the top and pours it into the other, {t}. Ask, \"What does the water tell us?\" If it runs over, the first one holds more. If there is room left, the second one holds more. If it is just full, they hold about the same.",
+   "watch": [
+    {
+     "see": "Reads the result from the water, also when the guess was wrong.",
+     "means": "Your child may trust the test more than the look.",
+     "next": "Now fill the second one up to the top. Before you pour it into the first, ask, \"What will happen now?\""
+    },
+    {
+     "see": "Guesses the taller one.",
+     "means": "Your child may go by height. This is very common, and sometimes right. The water decides.",
+     "next": "Ask, \"And how wide is it inside?\""
+    },
+    {
+     "see": "Stays with the guess although the water showed something else.",
+     "means": "This is common. The eye is strong.",
+     "next": "Say what you saw, with no arguing. Try another pair on another day."
+    },
+    {
+     "see": "Thinks that room left means that the second one holds less.",
+     "means": "The result has to be read the other way.",
+     "next": "Ask, \"Is it full? Could more go in?\""
+    },
+    {
+     "see": "Pours beside it, or does not fill to the top.",
+     "means": "Pouring is hard, and the test does not count then.",
+     "next": "Do it again more slowly, over the tray."
+    }
+   ],
+   "safety": "Stay beside your child the whole time. Empty every bowl, cup and bucket at once after. Use plastic, not glass. The water should be cool or lukewarm, never hot. Wipe wet floors, because they get slippery."
+  },
+  "big-cup-small-cup": {
+   "title": "Big cup, small cup",
+   "materials": "You need {c}, a big plastic cup and a clearly smaller one, water, paper and a pencil for tally marks, and a tray or a place outside.",
+   "setup": "Try it first: three to six big cups are right. If it takes more, put a strip of tape inside and fill only up to it, both times. Then your child fills {c} with the big cup, one mark for each cup. Write the number down. Then empty it.",
+   "say": "\"Now with the small cup. Will we need more cups, fewer, or the same number? Why?\" Then try it, one mark for each cup. It takes more of the small cups. Your own numbers are right.",
+   "watch": [
+    {
+     "see": "Says more, because each one brings less.",
+     "means": "Your child may see that the size of the cup changes the number.",
+     "next": "Ask, \"Does it hold more now than before?\" It holds the same."
+    },
+    {
+     "see": "Says fewer, because the cup is small.",
+     "means": "Your child may let small go with small.",
+     "next": "Pour three small cups and look how far the water has come."
+    },
+    {
+     "see": "Says the same number.",
+     "means": "Your child may think of the container, which does hold the same as before. That is true for the container, not for the number of cups.",
+     "next": "Fill the big cup and the small cup side by side and ask, \"Which one brings more water?\""
+    },
+    {
+     "see": "Fills some cups only halfway.",
+     "means": "Your child may not see that each cup has to be the same.",
+     "next": "Ask, \"Is that one as full as the last one?\""
+    },
+    {
+     "see": "Finds that the last cup does not fit in completely.",
+     "means": "That happens nearly always.",
+     "next": "Say, \"Five and a bit,\" or whatever your number is."
+    },
+    {
+     "see": "Loses count.",
+     "means": "Pouring and counting at once is a lot.",
+     "next": "Let your child pour while you make the marks."
+    }
+   ],
+   "safety": "Stay beside your child the whole time. Empty every bowl, cup and bucket at once after. Use plastic, not glass. The water should be cool or lukewarm, never hot. Wipe wet floors, because they get slippery."
+  },
+  "the-toy-tests-it": {
+   "title": "The toy tests it",
+   "materials": "Two plastic bowls of different shapes, a big and a small plastic cup, a tray, water, and {who}.",
+   "setup": "The toy wants to know which bowl holds more. Act it out for the toy, with real water where you need it. Choose two bowls that hold nearly the same, and try it alone first. If the toy pours one bowl into the other, there has to be room left.",
+   "say": "The toy {does} Ask, \"Is that a good way to find out? What should the toy do?\" Your child shows the toy. The answer: {fix}.",
+   "watch": [
+    {
+     "see": "Finds the mistake, and shows a better way.",
+     "means": "Your child may know what makes a test fair.",
+     "next": "Have your child make a mistake on purpose for you to find."
+    },
+    {
+     "see": "Mends it another way that works.",
+     "means": "That is good too. There is more than one fair test.",
+     "next": "Ask, \"How does your way tell which one holds more?\""
+    },
+    {
+     "see": "Says that the toy is wrong, but not why.",
+     "means": "Your child may have learned that toys are wrong in such games.",
+     "next": "Ask, \"What did the toy do first? Was that all right?\""
+    },
+    {
+     "see": "Agrees with the toy.",
+     "means": "The toy did get an answer, so the mistake is easy to miss.",
+     "next": "Do the test the right way beside it and compare."
+    }
+   ],
+   "safety": "Stay beside your child the whole time. Empty every bowl, cup and bucket at once after. Use plastic, not glass. The water should be cool or lukewarm, never hot. Wipe wet floors, because they get slippery.",
+   "values": {
+    "fills the first bowl only halfway, pours it into the second, and says: there is room left, so the second one holds more": "fills the first bowl only halfway, pours it into the second, and says, \"There is room left, so the second one holds more.\"",
+    "fills the first bowl with a big cup, counting, and the second bowl with a small cup, counting, and says: the bigger number holds more": "fills the first bowl with a big cup, counting, and the second bowl with a small cup, counting, and says, \"The bigger number holds more.\"",
+    "fills the first bowl to the top, spills a lot on the tray while pouring, and says: the second one is not full, so it holds more": "fills the first bowl to the top, spills a lot on the tray while pouring, and says, \"The second one is not full, so it holds more.\"",
+    "lifts both empty bowls and says: this one is heavier, so it holds more": "lifts both empty bowls and says, \"This one is heavier, so it holds more.\"",
+    "fill one and pour it into the other; heavy does not tell how much goes in": "fill one and pour it into the other, because heavy does not tell how much goes in"
+   }
+  },
+  "same-water-new-shape": {
+   "title": "Same water, new shape",
+   "materials": "Two plastic cups that look the same, {s}, water and a tray.",
+   "setup": "Fill both cups about halfway, to the same height. Try first that all the water of one cup fits into the new one. Let your child say when they are the same, while you add or take away a little.",
+   "say": "Pour one cup into {s}. Ask, \"If you were very thirsty, would it matter which one you got? What makes you think so?\" Then pour it back into its cup and look again. For you to know: in {s} the water stands {h}, and it is still the same amount.",
+   "watch": [
+    {
+     "see": "Says it is the same water, or that nothing was added.",
+     "means": "Your child may think of the pouring and not only of the look.",
+     "next": "Ask, \"How could we show that to somebody who does not believe it?\""
+    },
+    {
+     "see": "Says that one has more now.",
+     "means": "Most young children think so. It changes with time, and telling does not change it.",
+     "next": "Pour it back, say what you see, and leave it there."
+    },
+    {
+     "see": "Says the same, but gives no reason.",
+     "means": "Your child may know it, or may say what was said before.",
+     "next": "Ask, \"But this one looks different. What happened?\""
+    },
+    {
+     "see": "Wants to pour again and again.",
+     "means": "Pouring is a good way to find out.",
+     "next": "Let your child pour. Ask before each time what it will look like."
+    }
+   ],
+   "safety": "Stay beside your child the whole time. Empty every bowl, cup and bucket at once after. Use plastic, not glass. The water should be cool or lukewarm, never hot. Wipe wet floors, because they get slippery."
+  }
+ }
+}

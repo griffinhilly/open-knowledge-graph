@@ -27,19 +27,32 @@ status: draft
 Counting books use numbers and pictures to help you practice counting. Each page shows a number and that many objects to count -- one sun, two shoes, three bears. Some counting books also tell a story that gets bigger and bigger as the numbers grow. They connect reading with math in a playful way.
 
 ## How It's Best Learned
-Read a counting book and point to each object as you count it on the page. Touch each item with your finger to keep track. After reading, find groups of things around the room and count them the same way. Try counting along without looking at the pictures to test your memory.
+Use a library book, a homemade one or any picture book with things to count.
+
+1. Do a page with two or three things yourself. Say how many, count with a finger, then say how many again: three ducks; one, two, three; three ducks. In one study, young children understood numbers better after an adult both named the total and counted the same things.
+2. Your child counts a page. Cover it and ask how many were there.
+3. Touch the written number: this says three.
+4. Before turning, ask how many will be on the next page.
+5. Later, draw a page gone wrong, a big 4 with three balls, for your child to mend.
+6. Later, in any picture book, count one kind of thing, such as only the wheels.
+7. Make a page. Your child chooses a number and draws that many.
+
+If your child skips or counts twice, use fewer things and keep a finger on each until its number is said. If your child counts again when asked how many, say the total yourself and go to a page with two.
 
 ## Common Misconceptions
-- Thinking counting books are only for learning numbers; they also build vocabulary and observation skills.
-- Believing you need to already know how to count to enjoy a counting book; the book is there to help you learn.
-- Assuming all counting books go from 1 to 10; some go higher, some count backwards, and some count by twos or fives.
+- Your child says the numbers faster than the finger moves. Hold the finger on each picture until its number is said.
+- Your child counts one, two, three, then cannot say how many. The last number tells how many in all, so say it for them: three ducks.
+- Your child recites a known book without looking. Ask about one page out of order.
+- Your child skips the written 3. Touch it, say its name and count the three things.
+- Your child thinks you must count perfectly first. Say that slips are part of it, and count together.
+- You may expect every book to go from one to ten. Some go down, or jump by twos.
 
 ## Questions
 
 ```yaml
 - question: "What does a counting book help you practice?"
   type: multiple-choice
-  options: ["Writing letters", "Counting and numbers", "Singing songs", "Jumping"]
+  options: ["Writing your letters", "Counting and numbers", "Singing songs", "Jumping"]
   answer: 1
   explanation: "A counting book has numbers and objects on each page that you can count and practice with."
 
@@ -50,12 +63,12 @@ Read a counting book and point to each object as you count it on the page. Touch
 
 - question: "How do you count the objects in a counting book? Describe what you do."
   type: short-answer
-  answer: "Example: I point to each object and say the number, like 1, 2, 3, or I touch each one with my finger."
-  explanation: "A good answer shows you understand how to slowly point and count, not rush through the page."
+  answer: "I touch each thing once and say one number for each: one, two, three. The last number tells how many: three."
+  explanation: "A good answer has one number for each thing, with none missed or counted twice, and ends with how many there are."
 
 - question: "All counting books go from number 1 to number 10."
   type: multiple-choice
-  options: ["True, they all go 1 to 10", "False, some count higher, backwards, or by different numbers", "Only for little kids", "Only at school"]
+  options: ["True, they all go from 1 to 10", "False, some count in other ways", "Only for little kids", "Only at school"]
   answer: 1
   explanation: "Counting books can count 1-10, but some go higher, some count backwards, and some count by twos or fives!"
 
@@ -73,4 +86,4 @@ The fun part is that counting books use **pictures** to make counting real. You 
 
 Counting books teach you more than just numbers. They help you learn the **words** for things (like apple, flower, shoe) and they teach you to **look carefully** at pictures. When you slow down and point to each object, you are practicing how to observe the world closely. That is a skill that helps you in reading and in noticing things around you.
 
-Here is something cool: not all counting books go from 1 to 10. Some go higher, some count **backwards**, and some count by twos or fives. There are lots of different kinds! And you do not need to know how to count perfectly before you start. The counting book is there to help you learn. Just point to each object with your finger and say the number, one by one. That is all you need to do.
+Here is something cool: not all counting books go from 1 to 10. Some go higher, some count **backwards**, and some count by twos or fives. You do not need to count perfectly before you start. Touch each thing once and say one number for each. Then say how many there are: it is the last number you said. Slips are fine, and you can count again together.

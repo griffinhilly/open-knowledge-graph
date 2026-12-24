@@ -1,0 +1,11 @@
+{
+ "id": "color-wheel-basics",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Blue, because it sits across the wheel from orange\"",
+   "new": "    - \"Blue, because it is across from orange\"",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

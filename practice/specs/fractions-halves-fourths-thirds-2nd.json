@@ -1,0 +1,296 @@
+{
+ "topic": "fractions-halves-fourths-thirds-2nd",
+ "understand": {
+  "smaller": "the same whole in more equal parts: each part is smaller, so 1/4 is less than 1/3",
+  "whole": "a fraction belongs to its whole: 1/4 of a long strip can be more than 1/3 of a short one",
+  "pile": "a pile can be the whole too: 1/3 of 12 things is one of 3 equal shares, 4 things",
+  "meet": "the middle fold of fourths lies where the fold of halves lies; the folds of thirds lie elsewhere"
+ },
+ "can": {
+  "more": {
+   "claim": "recognize",
+   "does": "tells which of two fractions of the same whole is more or less"
+  },
+  "pile": {
+   "claim": "produce",
+   "does": "finds one half, one third or one fourth of a number of things"
+  },
+  "rather": {
+   "claim": "transfer",
+   "does": "compares parts of two different wholes"
+  },
+  "folds": {
+   "claim": "explain",
+   "does": "predicts which folds of two strips meet, and says why"
+  },
+  "guess": {
+   "claim": "transfer",
+   "does": "marks a part of a real length by eye, then tests it"
+  }
+ },
+ "errors": {
+  "bigger-bottom-is-bigger": {
+   "looks": "takes 1/4 for more than 1/3",
+   "suggests": "may go by the size of the bottom number",
+   "next": "cut one strip into 3 and an equal one into 4, compare one part of each"
+  },
+  "mixes-more-and-less": {
+   "looks": "gives the other fraction",
+   "suggests": "may have missed the word more or less, or may not see that equal parts can simply be counted",
+   "next": "read the question again together, then count the parts"
+  },
+  "gives-the-other-part": {
+   "looks": "gives what is left over instead of the part",
+   "suggests": "may have taken the wrong pile",
+   "next": "ask: which pile did the question want?"
+  },
+  "takes-away-the-bottom": {
+   "looks": "takes the bottom number away: 1/3 of 12 is 9",
+   "suggests": "may read the 3 as three things, not as three equal shares",
+   "next": "deal the things out into that many piles"
+  },
+  "repeats-a-number": {
+   "looks": "types a number that is already in the question",
+   "suggests": "may not know how to begin, or tapped too fast",
+   "next": "draw it, then read the question again"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-part-is-more",
+   "can": "more",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "fracMore",
+   "params": {
+    "kinds": [
+     "bottom",
+     "bottom",
+     "top"
+    ],
+    "max": 4
+   },
+   "items": 10
+  },
+  {
+   "id": "part-of-a-pile",
+   "can": "pile",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "fracOf",
+   "params": {
+    "parts": [
+     2,
+     4
+    ],
+    "one": true,
+    "max": 24
+   },
+   "items": 8
+  },
+  {
+   "id": "which-would-you-rather",
+   "can": "rather",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "la": "24",
+      "fa": "one third",
+      "lb": "12",
+      "fb": "one half",
+      "ans": "one third of the 24 cm strip is 8 cm, one half of the 12 cm strip is 6 cm: one third is more here"
+     },
+     {
+      "la": "12",
+      "fa": "one third",
+      "lb": "20",
+      "fb": "one fourth",
+      "ans": "one third of the 12 cm strip is 4 cm, one fourth of the 20 cm strip is 5 cm: one fourth is more here"
+     },
+     {
+      "la": "24",
+      "fa": "one fourth",
+      "lb": "12",
+      "fb": "one half",
+      "ans": "one fourth of the 24 cm strip is 6 cm, one half of the 12 cm strip is 6 cm: the same amount"
+     },
+     {
+      "la": "18",
+      "fa": "one third",
+      "lb": "20",
+      "fb": "one fourth",
+      "ans": "one third of the 18 cm strip is 6 cm, one fourth of the 20 cm strip is 5 cm: one third is more here"
+     }
+    ]
+   },
+   "materials": "two paper strips, {la} cm and {lb} cm long, the same width | ruler | pencil",
+   "setup": "both strips flat on the table, not folded | say: these are two long treats",
+   "ask": "say: you may have {fa} of the {la} cm strip or {fb} of the {lb} cm strip. Which is more? | your child bets first and says why | then: how can we find out? fold or measure | answer: {ans}",
+   "watch": [
+    {
+     "see": "looks at the length of the strips as well as at the fraction",
+     "means": "may see that a fraction belongs to its whole",
+     "next": "ask: how long would the other strip have to be to change the answer?"
+    },
+    {
+     "see": "goes by the name of the fraction alone",
+     "means": "may think that the word tells the amount",
+     "next": "fold both strips and lay the parts side by side"
+    },
+    {
+     "see": "takes the longer strip without looking at the part",
+     "means": "may go by the whole alone",
+     "next": "ask: do you get all of it, or a part?"
+    },
+    {
+     "see": "is a few millimeters off",
+     "means": "folding and measuring are never exact",
+     "next": "round to whole centimeters"
+    }
+   ],
+   "safety": "paper only, not for eating | small paper pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "do-the-folds-meet",
+   "can": "folds",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "halves",
+      "b": "fourths",
+      "how": "one strip once in the middle, the other twice in the middle",
+      "ans": "the middle fold of the fourths lies on the fold of the halves, because two fourths are as much as one half; the other two folds of the fourths meet nothing"
+     },
+     {
+      "a": "halves",
+      "b": "thirds",
+      "how": "one strip once in the middle, the other in three like a letter (lines at 8 and 16 cm help)",
+      "ans": "no folds meet: the fold of the halves lies between the two folds of the thirds"
+     },
+     {
+      "a": "thirds",
+      "b": "fourths",
+      "how": "one strip in three like a letter (lines at 8 and 16 cm help), the other twice in the middle",
+      "ans": "no folds meet: the first fold of the fourths comes a little before the first fold of the thirds, because a fourth is smaller"
+     }
+    ]
+   },
+   "materials": "two paper strips, each 24 cm long and about 3 cm wide | pencil | ruler",
+   "setup": "your child folds one strip into {a}, the other into {b} | {how} | draw a line along each fold | keep the strips apart for now",
+   "ask": "ask before: when we lay one strip under the other, ends level, which fold lines will meet? why? | then lay them together and look | answer: {ans}",
+   "watch": [
+    {
+     "see": "guesses, then uses the size of the parts to explain",
+     "means": "may compare fractions as amounts",
+     "next": "ask: how many parts fit into the whole strip here, and here?"
+    },
+    {
+     "see": "thinks that every fold will meet, or that none will, without a reason",
+     "means": "may be guessing",
+     "next": "color the first part of each strip and compare those two"
+    },
+    {
+     "see": "folds do not quite match",
+     "means": "folding by hand slips",
+     "next": "fold again on the ruler marks"
+    },
+    {
+     "see": "says two fourths and one half are the same",
+     "means": "right, and it helps later",
+     "next": "ask for the word for all the parts of one strip together"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "guess-the-place",
+   "can": "guess",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "half",
+      "n": "2",
+      "thing": "the edge of a table",
+      "fold": "once in the middle"
+     },
+     {
+      "f": "a third",
+      "n": "3",
+      "thing": "the edge of a table",
+      "fold": "into three equal lengths, like a letter S pulled flat"
+     },
+     {
+      "f": "a fourth",
+      "n": "4",
+      "thing": "the side of a bed",
+      "fold": "in the middle, and in the middle again"
+     },
+     {
+      "f": "a third",
+      "n": "3",
+      "thing": "the side of a bed",
+      "fold": "into three equal lengths, like a letter S pulled flat"
+     }
+    ]
+   },
+   "materials": "string or ribbon | masking tape | {thing}",
+   "setup": "cut or pinch the string so that it is as long as {thing}",
+   "ask": "say: start at one end and go {f} of the way. Put a bit of tape there, just by eye | ask: how did you choose the place? | then test: fold the string {fold}, and hold one part along the edge from the same end | ask: was your tape too far, or not far enough?",
+   "watch": [
+    {
+     "see": "thinks of {n} equal pieces side by side",
+     "means": "may see the part inside its whole",
+     "next": "ask: where would the other marks go?"
+    },
+    {
+     "see": "tape is close, not exact",
+     "means": "very good for a guess by eye",
+     "next": "try once more on something else"
+    },
+    {
+     "see": "tape is far off",
+     "means": "may not think of {n} equal parts",
+     "next": "mark all the parts, then look: are they equal?"
+    },
+    {
+     "see": "starts from the other end",
+     "means": "just as right",
+     "next": "measure from that end"
+    }
+   ],
+   "safety": "string never around a neck; put it away after | tape bits: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "folding thirds; cutting unequal parts": "equal-parts-and-whole-shapes",
+  "writing the fraction for a drawing": "intro-to-fractions",
+  "halves that look different; the number line": "fractions-halves-thirds-fourths"
+ },
+ "sources": [
+  "https://files.eric.ed.gov/fulltext/EJ1139514.pdf",
+  "https://topdrawer.aamt.edu.au/Fractions/Misunderstandings",
+  "https://ies.ed.gov/ncee/WWC/PracticeGuide/15"
+ ]
+}

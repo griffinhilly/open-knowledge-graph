@@ -1,0 +1,191 @@
+{
+ "title": "Solids, liquids and gases",
+ "intro": "Your child is learning that a solid keeps its own shape, a liquid flows and takes the shape of what holds it, and a gas spreads out to fill its space.",
+ "errors": {
+  "pours-means-liquid": {
+   "means": "It pours, and that is the best-known sign of a liquid.",
+   "next": "Tip some salt on a plate and ask, \"Does it lie flat like water, or stay in a heap?\" Look at one grain."
+  },
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Ask, \"What made you choose that one?\""
+  },
+  "soft-means-not-solid": {
+   "means": "Many people think a solid must be hard, so your child may too.",
+   "next": "Let go of it and ask, \"Does it keep a shape of its own, or run flat?\""
+  },
+  "thick-means-solid": {
+   "means": "Slow flow is hard to see.",
+   "next": "Tip the jar and wait. Ask, \"Does it level out?\""
+  },
+  "mixes-gas-and-liquid": {
+   "means": "Both flow, and one often sits inside the other.",
+   "next": "Ask, \"Would it stay in an open cup, or spread through the room?\""
+  },
+  "air-is-nothing": {
+   "means": "Air cannot be seen, so your child may think it is nothing.",
+   "next": "Push an open cup upside down into water. Ask, \"What keeps the water out?\""
+  },
+  "liquid-means-wet": {
+   "means": "Water is the liquid people know best, so your child may decide by wet or dry.",
+   "next": "Ask, \"Does each bit keep its own shape?\""
+  },
+  "shape-or-amount": {
+   "means": "A tall glass looks like more, so shape and amount can get mixed up.",
+   "next": "Pour it back and ask, \"Is it the same as before?\""
+  },
+  "which-can-be-squeezed": {
+   "means": "Water moves out of the way, so it may seem to give in.",
+   "next": "Press a closed bottle full of air, then one full of water to the brim."
+  }
+ },
+ "tasks": {
+  "solid-liquid-or-gas": {
+   "title": "Solid, liquid or gas",
+   "about": "Your child sorts things that fool a quick look."
+  },
+  "what-does-it-show": {
+   "title": "What does it show",
+   "about": "Your child uses shape, amount and room to explain what happens."
+  },
+  "dry-paper-under-water": {
+   "title": "Dry paper under water",
+   "materials": "A clear plastic cup, a dry paper towel, tape, and a bowl or bucket of water deeper than the cup.",
+   "setup": "Press the paper into the bottom of the cup and tape it so it cannot fall out. Try the straight push once with an empty cup.",
+   "say": "\"We will turn the cup upside down and {move}. Will the paper get wet? Why?\" Do it, then feel the paper. What happens: {end}. \"What was in the cup? How do you know, if you cannot see it?\" Then, {then}",
+   "watch": [
+    {
+     "see": "Says air was in the cup and took up the room.",
+     "means": "Your child may see air as real stuff.",
+     "next": "Ask, \"Where else does air hold something up or keep it out?\" A bike tire or an air mattress."
+    },
+    {
+     "see": "Says the cup was empty.",
+     "means": "That is how we talk every day.",
+     "next": "Blow into a paper bag and squeeze it. Ask, \"What pushes back?\""
+    },
+    {
+     "see": "Says the paper got wet at the edge.",
+     "means": "That is a true thing to notice. Water does go in a little way.",
+     "next": "Push the paper farther up and try again."
+    },
+    {
+     "see": "The paper is wet though the cup went straight down.",
+     "means": "The cup tipped, or the paper slipped.",
+     "next": "Tape it better, use fresh paper and go down slowly."
+    },
+    {
+     "see": "Guesses the other way.",
+     "means": "A guess is there to be tested.",
+     "next": "Ask, \"What do you think now, and what changed your mind?\""
+    }
+   ],
+   "safety": "Use plastic, not glass. Stay beside your child. Never leave the water standing alone, because a small child can drown even in a little water. Empty the bucket at once after and wipe the wet floor."
+  },
+  "heap-or-puddle": {
+   "title": "Heap or puddle",
+   "materials": "A cup with some {grain}, a cup with some water, two plates with a rim and a spoon.",
+   "setup": "Your child pours each slowly onto the middle of its own plate, after the first question.",
+   "say": "\"What will each look like on the plate? Draw it from the side.\" Pour. \"How are they alike? How are they different?\" Both pour and take the cup's shape. The {grain} stays in a heap, the water runs flat. \"Look very close. What is one bit like?\" (A phone camera zoom helps.) \"A friend says {grain} is a liquid because it pours. What do you show them?\"",
+   "watch": [
+    {
+     "see": "Shows one grain and says it keeps its shape.",
+     "means": "Your child has the reason, not only the word.",
+     "next": "Ask, \"What about flour in a bag? And a box full of marbles?\""
+    },
+    {
+     "see": "Says liquid, because it pours.",
+     "means": "This is the most usual idea, and pouring is a fair clue.",
+     "next": "Push a small dent into each with the spoon. Ask, \"Which dent stays?\""
+    },
+    {
+     "see": "Says solid, because it is dry or hard.",
+     "means": "That is the right group, but the reason will not always work.",
+     "next": "Ask, \"Is a wet stone a liquid?\""
+    },
+    {
+     "see": "Says the water makes a round bump, too.",
+     "means": "That is sharp noticing. Small drops do bulge.",
+     "next": "Use more water and tip the plate a little."
+    },
+    {
+     "see": "Says it is something of its own, a powder.",
+     "means": "That is a fair word for how it looks.",
+     "next": "Ask, \"What is one single bit of it?\""
+    }
+   ],
+   "safety": "Dry rice is a choking risk for a child under 3 or one who mouths things. Sweep up spills, which are slippery. Keep a big pile of salt out of small mouths."
+  },
+  "the-hard-ones": {
+   "title": "The hard ones",
+   "materials": "You need {thing}, on a plate, and a spoon.",
+   "setup": "Look, press and tip it before you talk.",
+   "say": "\"Is {short} a solid, a liquid or a gas? What test did you use?\" Then you argue for another answer. Your child tries to win you over with a test, not a louder voice. Tests: does it keep its shape, run flat or squeeze? What scientists would say: {answer}. \"The three groups are a help. Some things are mixtures or lie between.\"",
+   "watch": [
+    {
+     "see": "Does a test and then decides.",
+     "means": "Your child uses the rule, not the look.",
+     "next": "Ask, \"What would have changed your mind?\""
+    },
+    {
+     "see": "Says it is two things at once.",
+     "means": "This is often the best answer here.",
+     "next": "Ask, \"Which part is which?\""
+    },
+    {
+     "see": "Says it is a fourth kind.",
+     "means": "That is a fair idea. People have words such as paste and foam.",
+     "next": "Ask, \"What is it made of, if you could look very close?\""
+    },
+    {
+     "see": "Wants to know which is right.",
+     "means": "Your child is used to one right answer.",
+     "next": "Say, \"Here the reason counts. Tell me yours.\""
+    }
+   ],
+   "safety": "Soap and toothpaste are not for eating, and keep soap away from the eyes. Check for allergies before using bread or ketchup."
+  }
+ },
+ "lines": {
+  "state": "What is it: a solid, a liquid or a gas? Tap one. Then tap the check mark.",
+  "state.s": "A solid. It keeps a shape of its own until something bends, breaks or squashes it.",
+  "state.l": "A liquid. It flows, and takes the shape of what holds it.",
+  "state.g": "A gas. It spreads out through all the room it has.",
+  "state.grains": "These are many small solids. Every grain keeps its own shape, and together they stay in a heap.",
+  "state.springs": "A solid. It gives when you pull it, and goes back to its own shape.",
+  "state.empty": "The bottle is full of air, and air is a gas.",
+  "state.bubble": "It is a gas, carbon dioxide. The drink around the bubbles is the liquid.",
+  "state.wind": "Wind is air on the move, and air is a gas.",
+  "state.ball": "Air fills it, and air is a gas.",
+  "matter-why.sand": "What shows that Tim is wrong? Tap one. Then tap the check mark.",
+  "matter-why.sand.why": "Pouring is not the test, and neither is dry or wet. Each grain keeps its shape, so sand is many small solids.",
+  "matter-why.bottle": "Why? Tap one. Then tap the check mark.",
+  "matter-why.bottle.why": "The bottle is full of air, and air takes up room. Tip it, the air bubbles out and water goes in.",
+  "matter-why.honey": "What is it? Tap one. Then tap the check mark.",
+  "matter-why.honey.why": "It flows and takes the shape of the jar. Slow or fast does not matter.",
+  "matter-why.juice": "What stays the same? Tap one. Then tap the check mark.",
+  "matter-why.juice.why": "The juice takes the shape of the bowl and stands lower. Nothing was added or taken.",
+  "matter-why.sweater": "What is the wool? Tap one. Then tap the check mark.",
+  "matter-why.sweater.why": "A solid need not be hard. Wool threads keep their shape. Squashing pushes out the air between them.",
+  "matter-why.ball": "What does the scale show now? Tap one. Then tap the check mark.",
+  "matter-why.ball.why": "Air is stuff and has weight. More air in the ball weighs a little more.",
+  "matter-why.orange": "What has happened? Tap one. Then tap the check mark.",
+  "matter-why.orange.why": "Tiny bits of the orange went into the air as a gas and spread through the room to your nose.",
+  "matter-why.three-tubes": "In which one can you push the rod in a long way? Tap one. Then tap the check mark.",
+  "matter-why.three-tubes.why": "A gas can be squeezed into much less room. Water and wood hardly at all.",
+  "matter-why.salt": "What do you see that shows it is a solid? Tap one. Then tap the check mark.",
+  "matter-why.salt.why": "Every bit of salt is a small solid with its own corners, though the heap pours.",
+  "matter-why.marbles": "Does this make marbles a liquid? Tap one. Then tap the check mark.",
+  "matter-why.marbles.why": "Many small solids can run and spread. Each one keeps its shape.",
+  "matter-why.oil": "What is cooking oil? Tap one. Then tap the check mark.",
+  "matter-why.oil.why": "It flows and takes the shape of its bottle.",
+  "matter-why.foil": "What is foil? Tap one. Then tap the check mark.",
+  "matter-why.foil.why": "It keeps the shape you gave it and does not run.",
+  "matter-why.tire": "What makes it hard? Tap one. Then tap the check mark.",
+  "matter-why.tire.why": "Much air is pushed into little room, and it presses outward on all sides.",
+  "matter-why.milk": "How much milk is on the table? Tap one. Then tap the check mark.",
+  "matter-why.milk.why": "Its shape has changed and its amount has not.",
+  "matter-why.helium": "Where is the helium now? Tap one. Then tap the check mark.",
+  "matter-why.helium.why": "Helium is a gas. It spreads through all the room it has."
+ }
+}

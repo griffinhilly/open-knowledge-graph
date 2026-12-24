@@ -1,0 +1,508 @@
+{
+ "topic": "homes-long-ago-vs-today",
+ "understand": {
+  "slow": "wires and pipes came slowly: in 1940 nearly half of the homes in the United States did not have full plumbing (hot and cold water, a tub or shower, a flush toilet)",
+  "same": "in every time homes keep people warm, dry and safe; only the means differ",
+  "smart": "thick mud walls, floors warmed by smoke, bark houses for many families: each fits its weather, its materials and its people",
+  "who": "rich and poor lived very differently in the same year; in big houses servants or enslaved people often did the work and are seldom named",
+  "now": "some old homes are still lived in, by choice; and some families today have no running water, which is a lack that can be mended, not a way of being old-fashioned"
+ },
+ "can": {
+  "thing": {
+   "claim": "recognize",
+   "does": "names the thing that did a job in the house before pipes and wires"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "gives a reason why a home was built or used in a certain way"
+  },
+  "water": {
+   "claim": "transfer",
+   "does": "finds out by carrying what running water saves"
+  },
+  "before": {
+   "claim": "transfer",
+   "does": "says for a thing at home what did its job before"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "plans a home for a certain weather with certain materials"
+  }
+ },
+ "errors": {
+  "did-not-know-better": {
+   "looks": "thinks that people could not build or think better",
+   "suggests": "small or plain looks like not knowing how",
+   "next": "ask: what was it good for?"
+  },
+  "only-long-ago": {
+   "looks": "takes a home without wires or pipes for the past",
+   "suggests": "may know such homes only from old pictures",
+   "next": "say: millions of people live so today; ask: does the text name a year?"
+  },
+  "all-at-once": {
+   "looks": "thinks that all homes changed in one go",
+   "suggests": "an invention date sounds like a switch",
+   "next": "ask: who got it first? who had to wait?"
+  },
+  "one-picture-is-all": {
+   "looks": "takes one house for all houses of that time",
+   "suggests": "big houses are the ones that were kept",
+   "next": "ask: who else lived in this town?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two neighbors, or may be guessing",
+   "next": "say the two side by side and ask what differs"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this word yet, or may be guessing",
+   "next": "look the word up together and use it in a sentence today"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the little story does not say",
+   "suggests": "may have read fast, or may be guessing",
+   "next": "read the story again together and put a finger on the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-was-it-for",
+   "can": "thing",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "job",
+    "pairs": [
+     {
+      "q": "people let down a bucket and drew water from the ground",
+      "a": "a well",
+      "near": [
+       "a rain barrel",
+       "a root cellar"
+      ],
+      "w": "m1"
+     },
+     {
+      "q": "it caught the water that ran off the roof",
+      "a": "a rain barrel",
+      "near": [
+       "a well",
+       "a washtub"
+      ],
+      "w": "m2"
+     },
+     {
+      "q": "a very small building in the yard, with a seat over a pit",
+      "a": "an outhouse",
+      "near": [
+       "a chamber pot",
+       "a root cellar"
+      ],
+      "w": "m3"
+     },
+     {
+      "q": "it stood under the bed for people who had to go at night",
+      "a": "a chamber pot",
+      "near": [
+       "an outhouse",
+       "a bed warmer"
+      ],
+      "w": "m4"
+     },
+     {
+      "q": "a wick stood in fuel, and a glass kept out the wind",
+      "a": "an oil lamp",
+      "near": [
+       "a candle",
+       "a hearth"
+      ],
+      "w": "m5"
+     },
+     {
+      "q": "a stick of wax that got shorter as it gave light",
+      "a": "a candle",
+      "near": [
+       "an oil lamp",
+       "a hearth"
+      ],
+      "w": "m6"
+     },
+     {
+      "q": "the stone place for the fire, where soup hung in a pot",
+      "a": "a hearth",
+      "near": [
+       "an oil lamp",
+       "a bed warmer"
+      ],
+      "w": "m7"
+     },
+     {
+      "q": "a metal pan with hot coals, pushed between cold sheets",
+      "a": "a bed warmer",
+      "near": [
+       "a hearth",
+       "a flat iron"
+      ],
+      "w": "m8"
+     },
+     {
+      "q": "a wooden cabinet with a big block of ice in it",
+      "a": "an icebox",
+      "near": [
+       "a root cellar",
+       "a rain barrel"
+      ],
+      "w": "m9"
+     },
+     {
+      "q": "a cool room under the ground for potatoes and carrots",
+      "a": "a root cellar",
+      "near": [
+       "an icebox",
+       "a well"
+      ],
+      "w": "m10"
+     },
+     {
+      "q": "a bumpy board for rubbing dirty shirts on",
+      "a": "a washboard",
+      "near": [
+       "a washtub",
+       "a flat iron"
+      ],
+      "w": "m11"
+     },
+     {
+      "q": "a wide bucket in which shirts and people got clean",
+      "a": "a washtub",
+      "near": [
+       "a washboard",
+       "a rain barrel"
+      ],
+      "w": "m12"
+     },
+     {
+      "q": "a heavy piece of metal, heated on the stove, to press shirts smooth",
+      "a": "a flat iron",
+      "near": [
+       "a washboard",
+       "a bed warmer"
+      ],
+      "w": "m13"
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-is-this-home-like-that",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "home",
+    "items": [
+     {
+      "id": "adobe",
+      "show": "At Taos Pueblo in New Mexico the walls are of dried mud and very thick. The days there are hot and the nights are cold.",
+      "a": "They keep the heat out by day.",
+      "no": {
+       "They show that nobody had stone.": "did-not-know-better",
+       "They make the rooms hot at noon.": "did-not-know-better"
+      }
+     },
+     {
+      "id": "taos",
+      "show": "Some houses at Taos Pueblo are about 1,000 years old. Native families live there now. The community keeps electric wires out of the old part.",
+      "a": "It is old and a home of today.",
+      "no": {
+       "It must be a museum with actors.": "only-long-ago",
+       "They have not heard of electric light.": "did-not-know-better"
+      }
+     },
+     {
+      "id": "census",
+      "show": "In 1940 nearly half of the homes in the United States lacked hot and cold water, a tub or a flush toilet.",
+      "a": "Bathrooms came to homes bit by bit.",
+      "no": {
+       "Flush toilets were not yet invented.": "all-at-once",
+       "Everybody got a bathroom in 1940.": "all-at-once"
+      }
+     },
+     {
+      "id": "haul",
+      "show": "Tom’s family lives on the Navajo Nation. This year they still fetch water by truck. About 3 in 10 families there have no running water. The pipes do not reach their house.",
+      "a": "Some homes today are still waiting for pipes.",
+      "no": {
+       "This story must be from long ago.": "only-long-ago",
+       "They are used to it and do not need much water.": "did-not-know-better"
+      }
+     },
+     {
+      "id": "long",
+      "show": "A Haudenosaunee longhouse could be 80 feet long. Many families from one mother’s line lived in it, on both sides of a row of fires.",
+      "a": "Relatives shared warmth and work.",
+      "no": {
+       "They could only build one shape.": "did-not-know-better",
+       "Each family wanted to live all alone.": "not-in-the-story"
+      }
+     },
+     {
+      "id": "floor",
+      "show": "In old Korean houses the smoke of the kitchen fire ran through channels under the stone floor.",
+      "a": "The floor of the room got warm.",
+      "no": {
+       "The smoke cleaned the floor.": "did-not-know-better",
+       "It kept the kitchen fire a secret.": "did-not-know-better"
+      }
+     },
+     {
+      "id": "small",
+      "show": "A cabin on a cold plain had one room for five people and one stove.",
+      "a": "One fire could warm everybody.",
+      "no": {
+       "They did not know larger houses.": "did-not-know-better",
+       "Big houses came later.": "did-not-know-better"
+      }
+     },
+     {
+      "id": "two",
+      "show": "A city in 1880: the Hills have twelve rooms, gas light and a maid. The maid’s family has one room and shares a tap in the yard.",
+      "a": "Homes differed greatly.",
+      "no": {
+       "In 1880 all people had twelve rooms.": "one-picture-is-all",
+       "In 1880 all people had one room.": "one-picture-is-all"
+      }
+     },
+     {
+      "id": "big",
+      "show": "Visitors look at a fine house from 1800 in Virginia. The guide speaks only of the owner. Behind it stood six cabins.",
+      "a": "the enslaved people who worked there",
+      "no": {
+       "the visitors who are looking at it": "one-picture-is-all",
+       "nobody, for the owner lived there": "one-picture-is-all"
+      }
+     },
+     {
+      "id": "ger",
+      "show": "A family in Mongolia moves with its sheep. They take their round felt tent down, load it and put it up again in a few hours.",
+      "a": "moving with the animals",
+      "no": {
+       "staying in one place for life": "not-in-the-story",
+       "playing at living long ago": "only-long-ago"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fetch-the-water",
+   "can": "water",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "job": [
+      "wash hands properly, two people",
+      "wash four plastic plates and four spoons",
+      "wash a pair of socks with a little mild soap"
+     ]
+    }
+   },
+   "materials": "one plastic bottle or jug that holds about a quart or a liter | a plastic bowl | a towel | paper and pencil",
+   "setup": "for the next half hour the tap at the sink is only the well: water comes out of it into the bottle, and from the bottle into the bowl | the job: {job}",
+   "ask": "child bets first: how many bottles will it take? | do the job with water from the bowl only and make a mark for each bottle | then ask: what if the well were as far as the next house? how many walks a day? | a flush of the toilet takes about 1.3 to 1.6 gallons, which is 5 to 6 quart bottles: how many walks is that? | who may have done the carrying long ago, and what could they not do in that time? (often women and children) | in many places people carry water today",
+   "watch": [
+    {
+     "see": "begins to save water",
+     "means": "happens to everybody who carries it",
+     "next": "ask: which water could be used twice?"
+    },
+    {
+     "see": "says it is fun",
+     "means": "for half an hour",
+     "next": "ask: and before breakfast, in winter?"
+    },
+    {
+     "see": "says that people without taps are poor things or dirty",
+     "means": "sees only the lack",
+     "next": "say: they get clean with a few quarts and plan well; and everybody should be able to have clean water"
+    },
+    {
+     "see": "cannot carry the bottle well",
+     "means": "it is too heavy",
+     "next": "fill it half and count halves"
+    }
+   ],
+   "safety": "cold or lukewarm water, never hot | plastic, no glass | stay with the water; empty the bowl at once after | wipe the wet floor"
+  },
+  {
+   "id": "what-did-it-before",
+   "can": "before",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "room": [
+      "the kitchen",
+      "the place where you wash",
+      "the place where you sit in the evening"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "go together to {room} | look only at the things your child picks",
+   "ask": "child picks three things that need a wire, a pipe or a battery | for each ask: what is its job? how was this job done 150 years ago? | write: today, then | ask: which job was hardest then? is anything lost with the new way? | find one thing that does its job the same way as 150 years ago (a broom, a spoon, a chair, a blanket) | not sure? guess first, then ask somebody older or look it up",
+   "watch": [
+    {
+     "see": "names the job, not only the thing",
+     "means": "thinks well",
+     "next": "ask: how may this job be done in 100 years?"
+    },
+    {
+     "see": "says that they had nothing",
+     "means": "no wires looks like nothing",
+     "next": "ask: how did they get light in the evening?"
+    },
+    {
+     "see": "finds the same thing then and now",
+     "means": "change is only half of it",
+     "next": "count how many you can find in one minute"
+    },
+    {
+     "see": "asks how your home was when you were small",
+     "means": "nice",
+     "next": "tell, if you like"
+    }
+   ],
+   "safety": "look and talk only; nobody opens or unplugs anything"
+  },
+  {
+   "id": "build-for-the-weather",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mat": "paper, thin cardboard, a cookie tray, a cup of water",
+      "place": "it rains nearly every day",
+      "test": "set it on the tray and let water drip from your fingers onto the roof for one minute; is the floor dry?",
+      "real": "in rainy places many roofs are steep and reach far out over the walls, and some houses stand on posts",
+      "safe": "wipe up the water at once"
+     },
+     {
+      "mat": "paper, thin cardboard, a sheet of stiff paper as a fan",
+      "place": "strong wind blows over a flat, open plain",
+      "test": "fan hard from all sides; does it stand?",
+      "real": "the felt tents of Mongolia are round and low, so the wind slides around them; some families live in them today",
+      "safe": "no electric fan"
+     },
+     {
+      "mat": "paper, thin cardboard, a flashlight",
+      "place": "the sun burns all day and trees are few",
+      "test": "you hold the flashlight as the sun: from high above for noon, from low at the side for evening; does the figure sit in the shade?",
+      "real": "in hot, dry places walls are often thick and windows small, and streets narrow, for shade",
+      "safe": "you hold the flashlight; never into anybody’s eyes"
+     }
+    ]
+   },
+   "materials": "{mat} | tape | a small figure",
+   "setup": "the place: {place} | the job: a home about as high as a hand for the figure",
+   "ask": "ask first: what does this weather do to people? what must the home keep out? | child builds | then test it: {test} | change one thing and test again | tell: {real} | ask: why did people there not build a log cabin?",
+   "watch": [
+    {
+     "see": "changes the design after the test",
+     "means": "works like a builder",
+     "next": "ask: what would you need for ten people?"
+    },
+    {
+     "see": "builds the usual house with a pointed roof",
+     "means": "that is what pictures show",
+     "next": "ask: what is the roof for in this weather?"
+    },
+    {
+     "see": "it falls over at once",
+     "means": "quite normal",
+     "next": "ask: where does it need to be wide?"
+    },
+    {
+     "see": "says people there are poor or live in the past",
+     "means": "has heard it so",
+     "next": "say: people there today build so, and also build other houses; each has a reason"
+    }
+   ],
+   "safety": "blunt scissors, sitting down | {safe}"
+  }
+ ],
+ "left_out": {
+  "child’s own home": "how many rooms, or what is missing, is private",
+  "candles and open fire": "too dangerous to try",
+  "the slave quarters in detail": "named plainly in one item; older children can read more"
+ },
+ "sources": [
+  "https://www.census.gov/data/tables/time-series/dec/coh-plumbing.html",
+  "https://en.wikipedia.org/wiki/Taos_Pueblo",
+  "https://en.wikipedia.org/wiki/Longhouses_of_the_Indigenous_peoples_of_North_America",
+  "https://en.wikipedia.org/wiki/Ondol",
+  "https://www.navajowaterproject.org/",
+  "https://en.wikipedia.org/wiki/Navajo_Nation",
+  "https://en.wikipedia.org/wiki/Yurt",
+  "https://www.richmondfed.org/publications/research/econ_focus/2020/q1/economic_history"
+ ],
+ "lines": {
+  "job": "long ago, what did this job in the house?",
+  "job.m1": "a well is a deep hole that reaches water in the ground",
+  "job.m2": "the water ran from the roof into it",
+  "job.m3": "it was the toilet; it stood away from the house because of the smell",
+  "job.m4": "nobody had to walk to the outhouse in the dark; in the morning it was emptied",
+  "job.m5": "the wick soaks up the oil and burns slowly",
+  "job.m6": "the wax is the fuel, so it is used up",
+  "job.m7": "it gave warmth, light and hot food",
+  "job.m8": "it warmed the sheets before people got in",
+  "job.m9": "the ice kept milk and butter cold; when it had melted a new block was brought",
+  "job.m10": "the ground stays cool in summer and keeps out frost in winter",
+  "job.m11": "the bumps rub the dirt out of the cloth",
+  "job.m12": "it was filled with warm water by hand",
+  "job.m13": "heat and weight take out the wrinkles",
+  "home.adobe": "what do such walls do?",
+  "home.adobe.why": "thick mud warms up slowly, so the rooms stay cool by day and lose the warmth slowly at night",
+  "home.taos": "what is right?",
+  "home.taos.why": "the community has decided it so; Taos people also have houses with power nearby",
+  "home.census": "what does this show?",
+  "home.census.why": "the other half had them already; by 1990 only about 1 in 100 homes lacked them",
+  "home.haul": "what is right?",
+  "home.haul.why": "long pipes cost a lot, and for a long time too little money was given for them; many people there are working to change it",
+  "home.long": "why one long house?",
+  "home.long.why": "the clan of the mothers belonged together, and the fires were shared",
+  "home.floor": "what was that good for?",
+  "home.floor.why": "stone holds heat for hours; warm floors are many hundreds of years old and are still loved in Korea, now with hot water",
+  "home.small": "what was good about one room?",
+  "home.small.why": "each room more needs more wood, and somebody has to cut it",
+  "home.two": "what does this show?",
+  "home.two.why": "money decided a good deal, then as now",
+  "home.big": "who is missing from the story?",
+  "home.big.why": "enslaved Black families cooked, washed, built and farmed there; they got no pay and were not free to leave; the cabins were their homes",
+  "home.ger": "what is this home made for?",
+  "home.ger.why": "herding families in Mongolia have lived so for thousands of years, and some do today"
+ }
+}

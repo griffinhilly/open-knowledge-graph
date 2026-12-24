@@ -20,61 +20,79 @@ status: validated
 # Backup and Data Protection
 
 ## Core Idea
-Data loss from hardware failure, ransomware, accidental deletion, or theft is a matter of when, not if, for most people. The 3-2-1 backup rule is the standard: keep 3 copies of data, on 2 different media types, with 1 stored offsite (or in the cloud). Backups must be tested by performing a restore — an untested backup is not a backup. Automating backups removes the dependency on remembering to do them manually.
+Files can be lost. A device breaks or is stolen, somebody erases by mistake, or a harmful program scrambles files. A backup is a second copy, kept so that you can get the file back. The 3-2-1 rule says: keep three copies, on two kinds of storage, with one of them in another place. Test your copy by bringing one file back and opening it. Until then you only hope that it works.
 
 ## How It's Best Learned
-Implement a 3-2-1 backup for your most important files: local external drive + cloud. Set backups to run automatically, then practice restoring a file from the backup to confirm it works.
+1. On paper, draw a small picture, copy it twice, and choose three places for the three sheets.
+2. Say some bad luck, such as: the bag is left on a bus. Which sheets are left? Move a sheet until one is always left.
+3. On a computer, with a grown-up beside you and a practice file of one line, make a copy on a USB drive or in another folder. Never plug in a USB drive that you found: give it to a grown-up.
+4. Change the first file, then open the copy. It still says the old line.
+5. With your family, ask which files nobody could give you again. Photos come first. The owner of the device decides what is copied and where.
+
+A program that copies by itself does not forget. Look now and then whether it works. No computer at home? The paper game teaches the same idea. If you are stuck, ask: if this one is at the bottom of a lake, where is the other?
 
 ## Common Misconceptions
-- Having one copy 'in the cloud' is one copy, not a backup strategy on its own.
-- RAID (mirrored drives) is redundancy, not backup — it does not protect against ransomware or accidental deletion.
-- Backups are unnecessary until you experience a loss — by then it is too late.
+- You think a second copy in another folder of the same laptop is safe. It goes when the laptop goes, so ask where the other copy lives.
+- You think a folder that is mirrored online is a backup. A mirror repeats what you do, mistakes too. Many services keep erased files in an online bin for about 30 days, so look there soon.
+- You expect a copy to keep up by itself. It is as new as the day it was made, so copy again after important work.
+- You trust the screen when it says finished. Open one file from the copy to see that it works.
+- You say you will do it when something breaks. By then it is too late for this file.
 
 ## Questions
 
 ```yaml
-- question: "A user stores all important files in Google Drive, which automatically syncs to their laptop. They accidentally delete a critical folder. The deletion syncs to Google Drive within seconds. What does this reveal about their backup strategy?"
+- question: "A folder on your laptop is mirrored online: both always match. You erase a photo on the laptop by mistake. What is true?"
   type: multiple-choice
   options:
-    - "Nothing — Google Drive is a proper backup and can restore the deleted folder"
-    - "Their strategy was sound but they were unlucky; this failure mode is extremely rare"
-    - "Sync services are not backups — accidental deletion propagates to both copies, violating the core goal of having an independent copy"
-    - "They needed a second cloud service, not a different backup method"
+    - "The photo online stays, since it is another copy"
+    - "The photo online is now stored twice, to be safe"
+    - "The photo is taken away online too"
+    - "Nothing can be done, not even in the first minute after that"
   answer: 2
-  explanation: "A sync service mirrors changes instantly — including deletions and corruption. If you delete a file, the sync deletes it everywhere. True backups must be independent: a change or deletion in one location must not automatically propagate to the backup copy. The 3-2-1 rule requires 3 copies, but cloud sync + laptop often counts as just one effectively linked copy, not two independent ones."
+  explanation: "A mirror repeats your mistakes. Many services keep erased files in a bin for some weeks; after that they are gone. A real backup is a copy that does not follow."
 
-- question: "A home server uses RAID 1 (mirrored drives — every write goes to both drives simultaneously). Ransomware encrypts all the data on the server. How does the RAID help recover the data?"
+- question: "A box holds two drives. Whatever you do is done on both at the same moment. Against what does the second drive help?"
   type: multiple-choice
   options:
-    - "RAID fully protects against ransomware because the encrypted data is only on one drive while the mirror holds the clean copy"
-    - "RAID allows rolling back to the state before the attack using the drive that was written to last"
-    - "RAID does not help — both drives receive every write simultaneously, so both are encrypted by the ransomware"
-    - "RAID automatically quarantines suspicious writes before mirroring them"
-  answer: 2
-  explanation: "RAID mirrors every write in real time — that's its purpose. When ransomware encrypts files, those encrypted writes go to both drives simultaneously. The 'mirror' holds identically encrypted data, not a clean backup. RAID protects against hardware failure (if one drive dies, the other is intact), but it provides zero protection against ransomware, accidental deletion, or file corruption, because all changes — including destructive ones — replicate instantly."
+    - "Against one of the two drives breaking"
+    - "Against erasing a film by mistake"
+    - "Against a fire in the room"
+    - "Against a harmful program that scrambles files"
+  answer: 0
+  explanation: "If one drive breaks, the other still works. Mistakes and harmful programs reach both at once, and a fire takes the whole box."
 
-- question: "If backup software runs without errors and reports a successful completion, your data is protected."
+- question: "The backup program says: finished. So you can be sure that the copy works."
   type: true-false
   answer: false
-  explanation: "A successful backup run proves only that the software executed without crashing. It does not prove the archive is readable, complete, or restorable. Backup software can silently produce corrupted archives; cloud sync can replicate corrupted or deleted files; encryption keys can be lost; tape drives can fail on restore even when writes appeared clean. The only proof of a working backup is a successful restore test. An untested backup is a hypothesis, not a guarantee."
+  explanation: "The message says that the program ran to the end. Open one file from the copy: that shows that it works. Do that at the start and then every few months."
 
-- question: "The '1 offsite' requirement in the 3-2-1 backup rule specifically addresses the risk of a physical disaster destroying all local copies at once."
+- question: "One copy should be kept in another place, because a fire or a thief can take everything in one room."
   type: true-false
   answer: true
-  explanation: "A hard drive and a laptop stored in the same room can both be destroyed by a fire, flood, theft, or power surge. The offsite requirement breaks this correlation: if one copy is in a separate physical location (cloud, a relative's home, an office), a single disaster cannot reach it. Each element of the 3-2-1 rule targets a different failure mode: multiple copies guard against accidental deletion; different media guard against media-specific failures; offsite guards against physical colocation risks."
+  explanation: "The other place can be the home of a relative, or online."
 
-- question: "Why is testing your restore the most critical and most commonly skipped step in a backup strategy? What specific failure modes does a successful backup run fail to protect against?"
+- question: "On Sunday you copied your story to a drive. On Tuesday the laptop broke. What do you still have, and what is lost?"
   type: short-answer
-  answer: "Backup software can run successfully while producing unreadable archives (corruption during write), syncing already-deleted or corrupted source files, or creating encrypted archives whose keys are then lost. The only way to know a backup is usable is to actually restore a file from it. A successful backup run confirms that the process ran — it does not confirm that the output is complete, uncorrupted, or accessible."
-  explanation: "This is the most actionable insight in backup strategy. The asymmetry is important: a working backup is proven in seconds by restoring a single test file; a failed backup is discovered at the worst possible moment — when you actually need recovery. Testing restores periodically (when first set up, then every few months) costs almost nothing compared to the catastrophic alternative of discovering silent failures after data loss."
+  answer: "The story as it was on Sunday. All that you wrote after that is lost."
+  explanation: "A copy is as new as the day it was made. So copy again after important work."
 ```
 
 ## Explainer
 
-You know from file system basics that files live in a directory structure on a storage device, and from cloud storage basics that cloud services replicate that structure to remote servers. The problem a backup strategy addresses is that every storage location can fail. Hard drives have moving parts that wear out or fail suddenly. SSDs can fail without warning. Cloud accounts can be locked out, hacked, or deleted. Ransomware encrypts your local files and may propagate to synced cloud copies. Accidental deletion happens in seconds and cannot be undone from the Recycle Bin after it is emptied. No single copy is safe indefinitely, regardless of how reliable it appears today.
+Think of a drawing that took you a whole week. There is only one. Then the laptop breaks.
 
-The **3-2-1 rule** is the engineering response to this reality. Keep **3 copies** of your important data: the original plus two backups. Store them on **2 different media types**: for example, an external hard drive and a cloud service. Keep **1 copy offsite**: a drive at your home and your computer are at the same physical location — a flood, fire, theft, or power surge can destroy both at once. An offsite copy (cloud storage, a drive at a relative's home, an office) breaks this correlation. The rule is designed so that no single event can destroy all three copies simultaneously. Each requirement addresses a different failure mode: multiple copies guard against accidental deletion; different media guard against media-specific failures; offsite guards against physical disasters.
+Files get lost in different ways. A device breaks or is stolen. Somebody erases by mistake. A harmful program scrambles all the files it can reach.
 
-The most important and most commonly skipped step is **testing restores**. An untested backup is a hypothesis, not a guarantee. Backup software can run without errors while producing corrupted archives. Cloud sync can faithfully replicate a deleted or corrupted file. Encryption keys can be lost. The only proof that a backup actually works is successfully restoring a file from it — not the progress bar, not the confirmation email, not the file count. When you first set up a backup system, restore a file immediately to verify it works. Repeat this test periodically (every few months). The few minutes this takes is cheap insurance against discovering, at the worst possible moment, that your backups were silently failing.
+A **backup** is a second copy that you can go back to. The place matters. A copy on the same laptop is gone with it. A drive in the same bag is lost with the bag. So ask where each copy lives.
 
-**Automation** removes the single biggest point of failure in manual backup strategies: human memory. Manual backups are only as fresh as your last session of discipline. Operating system tools (Windows Backup, macOS Time Machine), cloud sync services (OneDrive, Google Drive, iCloud), and dedicated backup applications (Backblaze, Duplicati) all run on a schedule without requiring any action from you. The setup investment is typically under an hour. Once automated and verified with a test restore, the backup runs invisibly in the background — your data is continuously protected without any ongoing effort. The asymmetry is stark: one hour of setup to protect everything indefinitely, versus potential permanent loss of irreplaceable photos, documents, and work.
+The **3-2-1 rule** says: three copies, two kinds of storage, one in another place. For example: the laptop, a USB drive in a drawer, and an online folder.
+
+A mirrored folder is handy, but it repeats what you do. Erase a file here, and it goes there too. So a mirrored folder is not enough alone. A drive that is unplugged after copying cannot be reached by a harmful program.
+
+A copy is as new as the day it was made. Copy again after important work, or let a program do it by itself.
+
+Then test it: bring one file back and open it. Only that shows that the copy works.
+
+Begin with what nobody can give you again, such as family photos and your own stories. A game can be fetched again.
+
+A grown-up decides about real files. You can plan the places and remind them.

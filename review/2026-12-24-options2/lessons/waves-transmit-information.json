@@ -1,0 +1,17 @@
+{
+ "id": "waves-transmit-information",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"The smooth groove on a vinyl record\", \"A flashlight blinking short and long flashes in Morse code\", \"The changing height of a water wave\", \"The sound of a person humming\"]",
+   "new": "  options: [\"The smooth groove on a vinyl record\", \"A flashlight blinking in Morse code\", \"The changing height of a water wave\", \"The sound of a person humming\"]",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"Digital files are made of sound waves\", \"Each copy only has to tell a 1 from a 0, so small errors can be fixed and the copy matches the original\", \"Digital copies are bigger than the original\", \"Computers add extra music to each copy\"]",
+   "new": "  options: [\"Digital files are made of sound waves\", \"Each copy only has to tell a 1 from a 0\", \"Digital copies are bigger than the original\", \"Computers add extra music to each copy\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "title": "Telling a story",
+ "intro": "Your child is learning to let someone know what happened when they were not there. The listener needs to know who it is about and what was going on, and a story can come from your child's own day.",
+ "errors": {},
+ "tasks": {
+  "same-thing-happened": {
+   "title": "It happened to me",
+   "materials": "Nothing needed.",
+   "setup": "Pick a calm moment, such as a meal, a bath or a walk.",
+   "say": "Tell a small true story of your own in three or four sentences, about {mine}. Say who was there, what went wrong and how it ended. Then say, \"I wonder if you have one about {prompt}.\" Wait about ten seconds. Listen, say back a bit of what your child said, then ask, \"And then?\"",
+   "watch": [
+    {
+     "see": "Tells one of their own.",
+     "means": "Your story may have called up theirs.",
+     "next": "Say, \"And then what?\""
+    },
+    {
+     "see": "Tells your story again.",
+     "means": "Your child may have liked it, or be trying out telling.",
+     "next": "Enjoy it, and tell another one tomorrow."
+    },
+    {
+     "see": "Tells something that cannot have happened.",
+     "means": "Real and made up may mix in telling. It is not a lie.",
+     "next": "Go along with it, or say, \"What a story.\""
+    },
+    {
+     "see": "Tells one bit only, such as \"I fell.\"",
+     "means": "One bit is a start.",
+     "next": "Ask one thing: \"Where were you?\""
+    },
+    {
+     "see": "Has nothing to tell.",
+     "means": "Your child may not think of one now.",
+     "next": "Leave it. You can start: \"Remember when we …?\""
+    }
+   ],
+   "safety": "In the bath, stay within reach all the time. Near a road, hold hands."
+  },
+  "they-were-not-there": {
+   "title": "They were not there",
+   "materials": "Nothing needed.",
+   "setup": "Do this soon after {event}. The listener is {who}. Tell the listener first to ask only, \"And then?\"",
+   "say": "Say to your child, \"They were not there. Tell them what happened.\" Wait, and do not tell it for your child. If your child is stuck, ask, \"How did it start?\" You were there, so you know what is missing.",
+   "watch": [
+    {
+     "see": "Says what happened in an order the listener can follow.",
+     "means": "Your child may be keeping the listener in mind.",
+     "next": "Ask, \"What was the best part?\""
+    },
+    {
+     "see": "Starts with the most exciting bit.",
+     "means": "That bit sticks best.",
+     "next": "Say, \"And before that?\""
+    },
+    {
+     "see": "Says \"that one\" or \"he,\" and the listener cannot know who.",
+     "means": "Your child may forget that the listener did not see it.",
+     "next": "Have the listener ask, \"Who?\""
+    },
+    {
+     "see": "Says \"and then, and then.\"",
+     "means": "Your child has an order. The reasons can come later.",
+     "next": "Ask, \"Why did that happen?\""
+    },
+    {
+     "see": "Says one word, or holds something up to show.",
+     "means": "Showing is telling too, though on the phone it cannot be seen.",
+     "next": "Say one sentence yourself, and let your child add one."
+    },
+    {
+     "see": "Does not want to talk to them.",
+     "means": "Talking to someone on the phone, or when asked, can be hard.",
+     "next": "Do not press. Your child can tell it to the toy later."
+    }
+   ],
+   "values": {
+    "something you fixed or cleaned": "fixing or cleaning something"
+   }
+  },
+  "three-things-from-the-walk": {
+   "title": "Three things we found",
+   "materials": "A cloth or paper bag, not plastic, and three safe, clean-looking things found on the way, such as a leaf, a short blunt stick or a stone bigger than your child's fist.",
+   "setup": "On {place}, let your child pick up three things in three different places. At home, {show}.",
+   "say": "Pick up each thing and ask, \"Where were we when we found this? What was happening?\" Then say, \"Tell the whole walk.\" Telling it out of order is fine if your child can say which thing came first.",
+   "watch": [
+    {
+     "see": "Tells what happened at each thing.",
+     "means": "The things may be helping your child remember.",
+     "next": "Put two away and ask for the whole walk."
+    },
+    {
+     "see": "Talks about what the thing is and leaves out the walk.",
+     "means": "The thing itself is interesting.",
+     "next": "Say, \"Yes. And what did we do there?\""
+    },
+    {
+     "see": "Mixes up the order.",
+     "means": "The order of an outing is hard to hold.",
+     "next": "Ask, \"Was that before or after {mark}?\""
+    },
+    {
+     "see": "Makes up something that did not happen.",
+     "means": "Telling and making up run together.",
+     "next": "Say what you remember too. Both can be told."
+    }
+   ],
+   "safety": "Wash hands after. Pick up nothing small enough to swallow, and no berries, mushrooms, glass or litter. Hold hands near roads. Only plants you know are safe."
+  },
+  "and-then-oh-no": {
+   "title": "And then, oh no",
+   "materials": "A soft toy, called Toy.",
+   "setup": "Tell this in a flat voice, moving the toy: \"{plain}\"",
+   "say": "\"That is all true, but nothing went wrong. Tell it again, and put in an oh no.\" Your child picks where. Then ask, \"What did Toy do?\" Any trouble fits, as long as it joins up with the rest. One idea: {eg}.",
+   "watch": [
+    {
+     "see": "Puts in a trouble and says what Toy did.",
+     "means": "Your child may feel what makes a listener want more.",
+     "next": "Ask for another trouble in the same story."
+    },
+    {
+     "see": "Puts in a trouble and stops.",
+     "means": "The trouble is often the fun part.",
+     "next": "Ask, \"How did it turn out?\""
+    },
+    {
+     "see": "Adds more plain events.",
+     "means": "Your child may not see yet what is different.",
+     "next": "You put in the oh no, and your child says what Toy did."
+    },
+    {
+     "see": "Puts in a crash, a monster or a fight.",
+     "means": "Big trouble is a common choice.",
+     "next": "Go along, and ask what Toy did then."
+    },
+    {
+     "see": "Likes it the plain way.",
+     "means": "Some people like a quiet story.",
+     "next": "That is fine. Let your child tell one plain day too."
+    }
+   ]
+  },
+  "what-did-i-forget": {
+   "title": "What did Toy forget?",
+   "materials": "A sock or soft toy to do the telling.",
+   "setup": "Have the toy tell its story very proudly: \"{told}\"",
+   "say": "As the toy, ask, \"Good story?\" Wait. If nothing comes, say, \"I do not get it. What did Toy forget to tell us?\" For you to know, the story is missing {gap}. Then your child tells it with the missing part put in. Any idea that fits is right. One idea: {fix}.",
+   "watch": [
+    {
+     "see": "Asks or says who or what.",
+     "means": "Your child may be noticing what a listener needs.",
+     "next": "Have the toy answer, then ask, \"Anything else?\""
+    },
+    {
+     "see": "Laughs and says it is a good story.",
+     "means": "The funny part is enough for your child.",
+     "next": "Ask the toy yourself, \"Who was it?\""
+    },
+    {
+     "see": "Puts in their own names and things at once.",
+     "means": "Filling a gap is one way of noticing it.",
+     "next": "Say, \"Now I can see it.\""
+    },
+    {
+     "see": "Tells a new story.",
+     "means": "Your child may have been set off by this one.",
+     "next": "Listen, and try the toy again another day."
+    },
+    {
+     "see": "Says \"I don't know.\"",
+     "means": "Your child may think there is one answer.",
+     "next": "Say, \"Nobody knows, so we choose.\""
+    }
+   ]
+  }
+ }
+}

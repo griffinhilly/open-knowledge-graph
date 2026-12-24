@@ -1,0 +1,186 @@
+{
+ "title": "Counting from one to ten",
+ "intro": "Your child is learning that six, seven, eight, nine and ten follow five, always in the same order, and that you can pick up the count partway. Saying the numbers is one skill, and counting how many things there are is another.",
+ "errors": {
+  "missed-skip": {
+   "means": "The list may not be firm past five.",
+   "next": "Say six to ten slowly together, with one finger for each."
+  },
+  "missed-repeat": {
+   "means": "Your child may hear a repeated word as an echo.",
+   "next": "Take one step for each word, together."
+  },
+  "missed-swap": {
+   "means": "The order of those two words may not be fixed yet.",
+   "next": "Practice only the part around the swap."
+  },
+  "tapped-elsewhere": {
+   "means": "Your child may be tapping late, or guessing.",
+   "next": "Play the puppet yourself and go more slowly."
+  },
+  "stopped-a-right-count": {
+   "means": "Your child may expect a mistake every time.",
+   "next": "Listen to a correct count together first."
+  },
+  "skipped-one": {
+   "means": "Your child may be leaving out a word here.",
+   "next": "Say the three words around the gap."
+  },
+  "said-the-last-word": {
+   "means": "Your child may be repeating the last word without going on.",
+   "next": "Take turns: you say one word, your child says the next."
+  },
+  "went-back": {
+   "means": "Your child may be unsure which way the count goes.",
+   "next": "Climb stairs and say one number for each step."
+  },
+  "started-again": {
+   "means": "Your child may know the list only from the start.",
+   "next": "Give a longer start, \"four, five, six,\" and then stop."
+  },
+  "far-off": {
+   "means": "Your child may be guessing.",
+   "next": "Use a shorter part, five to eight only."
+  }
+ },
+ "tasks": {
+  "ready-or-not": {
+   "title": "Ready or not",
+   "materials": "Nothing for hide-and-seek. For the toy-hiding game, a toy.",
+   "setup": "Play {game} in rooms you have both agreed are safe. Your child does the counting. You do the hiding, and stay near enough to hear.",
+   "say": "\"Count to ten {count}. Then come and look.\" Listen without helping.",
+   "watch": [
+    {
+     "see": "Says all ten in order.",
+     "means": "The list may be firm up to ten, though one time is not proof.",
+     "next": "Count in another voice, or go on to twelve."
+    },
+    {
+     "see": "Misses or swaps a word after five.",
+     "means": "That part may be shaky. A slip in the same place twice tells you more.",
+     "next": "Practice only that part: six, seven, eight."
+    },
+    {
+     "see": "Counts fast and skips to ten.",
+     "means": "Your child may want to get to the finding.",
+     "next": "Count together with a clap for each word."
+    },
+    {
+     "see": "Stops, then starts again at one.",
+     "means": "Your child may need the whole run to find the next word.",
+     "next": "Say the next word and let your child go on from there."
+    }
+   ],
+   "safety": "Agree on which rooms to use. No hiding in machines, chests or fridges, or behind curtains with cords.",
+   "values": {
+    "hiding a toy for each other to find": "a toy-hiding game"
+   }
+  },
+  "one-hand-is-five": {
+   "title": "This hand is five",
+   "materials": "Nothing to gather.",
+   "setup": "Look at your child's {first} together with all five fingers up. Say, \"This hand is five.\"",
+   "say": "Hold your child's {first} and say, \"Five.\" Ask, \"What comes next?\" For each new number, ask your child to {up} with the other hand, on to ten. Your child does not have to say five again, and saying five for the whole first hand is fine. The answer: six, seven, eight, nine, ten. If your child's hands do not have five fingers each, use two rows of five socks.",
+   "watch": [
+    {
+     "see": "Says six for the first new finger and goes on to ten.",
+     "means": "Your child may be taking five as done and counting on.",
+     "next": "Start with seven fingers up."
+    },
+    {
+     "see": "Counts the first hand again from one.",
+     "means": "Your child may need to be sure. This is a common first way.",
+     "next": "Hide the first hand behind your child's back and say, \"That one is five.\""
+    },
+    {
+     "see": "Says five for the first new finger.",
+     "means": "Your child may be starting at the number already there.",
+     "next": "Squeeze the whole hand and say \"five,\" then touch the new finger and say \"six.\""
+    },
+    {
+     "see": "Runs out of words before ten.",
+     "means": "The numbers after five may be new.",
+     "next": "Add one word at a time: \"five, six,\" then \"five, six, seven.\""
+    }
+   ]
+  },
+  "the-knock": {
+   "title": "The hidden number",
+   "materials": "Nothing to gather.",
+   "setup": "Tell your child that one number is hiding under {sound}. Where you see \"your sound\" below, make the sound and say no number.",
+   "say": "Say \"{say}.\" Then ask, \"Which number is hiding? What comes just before it, and just after?\" The answer is {gone}, between {lo} and {hi}.",
+   "watch": [
+    {
+     "see": "Says \"{gone}\" at once.",
+     "means": "Your child may know its place without the whole count.",
+     "next": "Let your child hide a number for you."
+    },
+    {
+     "see": "Counts from one to find it.",
+     "means": "It works, and your child may need the whole run.",
+     "next": "Start from the first word you said."
+    },
+    {
+     "see": "Says \"{hi}\" or \"{lo}.\"",
+     "means": "Your child may be repeating a word just heard.",
+     "next": "Say it again more slowly, with \"{gone}\" in a whisper."
+    },
+    {
+     "see": "Says another number.",
+     "means": "That part of the count may not be firm.",
+     "next": "Say \"{lo}, {gone}, {hi}\" together three times."
+    }
+   ],
+   "values": {
+    "four, five, (sound), seven": "four, five, (your sound), seven",
+    "five, six, (sound), eight": "five, six, (your sound), eight",
+    "six, seven, (sound), nine": "six, seven, (your sound), nine",
+    "seven, eight, (sound), ten": "seven, eight, (your sound), ten",
+    "seven, (sound), nine, ten": "seven, (your sound), nine, ten"
+   }
+  },
+  "freeze-and-go-on": {
+   "title": "Freeze and go on",
+   "materials": "Nothing but a clear space.",
+   "setup": "Clear some floor space for {move}.",
+   "say": "\"Count from one while you keep {move}.\" Call \"Freeze!\" right after your child says \"{stop}.\" Ask, \"{question}\" Then, \"Go on from where you stopped.\" It is right when your child carries on with the number after {stop}, up to ten.",
+   "watch": [
+    {
+     "see": "Goes on with the next number.",
+     "means": "Your child may be able to keep a place in the list.",
+     "next": "Try a longer stop, or two stops in one count."
+    },
+    {
+     "see": "Says \"{stop}\" again, then goes on.",
+     "means": "Your child knows the place and is taking a run at it.",
+     "next": "That is fine. Next time, ask what comes after {stop}."
+    },
+    {
+     "see": "Starts again from one.",
+     "means": "The list may still be one long chain, or the stop was too long.",
+     "next": "Make the stop shorter and skip the question."
+    },
+    {
+     "see": "Goes on from a different number.",
+     "means": "Your child lost the place.",
+     "next": "Say the last two numbers and let your child go on."
+    }
+   ],
+   "safety": "Clear the floor and check that feet will not slip.",
+   "values": {
+    "patting the knees": "patting your knees",
+    "what is your name?": "What is your name?",
+    "can you touch your nose?": "Can you touch your nose?",
+    "what color is your shirt?": "What color is your shirt?"
+   }
+  },
+  "puppet-to-ten": {
+   "title": "Catch the puppet",
+   "about": "This checks whether your child notices when a count to ten skips, repeats or swaps a number."
+  },
+  "next-up-to-ten": {
+   "title": "The next number",
+   "about": "This checks whether your child can pick the number that comes next when a count stops partway."
+  }
+ }
+}

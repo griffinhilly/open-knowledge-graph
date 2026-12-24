@@ -1,0 +1,338 @@
+{
+ "topic": "feeling-safe-and-trust",
+ "understand": {
+  "what": "feeling safe can mean: someone looks after me, listens, helps",
+  "who": "child may have one helper or many | any person child names is accepted; no one has to be on the list",
+  "signs": "a safe grown-up listens, respects no, does not ask a child to keep secrets from other grown-ups | someone can be nice and still break these rules, also someone child knows and likes",
+  "no": "child may say no to touch from anyone, family too",
+  "secrets": "a surprise ends soon and makes people glad | a don't-tell secret gets told",
+  "tell": "if one grown-up does not help, tell another, and go on until someone does | never child's fault, never too late to tell",
+  "adult": "grown-ups keep children safe; it is not child's job"
+ },
+ "can": {
+  "helpers": {
+   "claim": "produce",
+   "does": "names or draws people who help, own choice, if child wants to"
+  },
+  "again": {
+   "claim": "transfer",
+   "does": "lets a toy tell again, or tell someone else, until somebody helps"
+  },
+  "no": {
+   "claim": "produce",
+   "does": "says yes, no or stop to a touch, and is listened to"
+  },
+  "secret": {
+   "claim": "explain",
+   "does": "hears and talks about surprises and secrets with an adult"
+  },
+  "body": {
+   "claim": "produce",
+   "does": "hears and uses real words for body parts, and the body rules"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "helper-hand",
+   "can": "helpers",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "when": [
+      "when you are worried",
+      "when something hurts",
+      "when you need a hug or company"
+     ],
+     "place": [
+      "at home",
+      "away from home",
+      "anywhere at all"
+     ]
+    }
+   },
+   "materials": "paper | crayons",
+   "setup": "draw round child's hand, or let child draw",
+   "ask": "say: who helps you {when}, {place}? you can draw someone on a finger | fingers may stay empty; pets and toys may join | adult adds nobody without asking",
+   "watch": [
+    {
+     "see": "names people",
+     "means": "has someone in mind",
+     "next": "ask: what do they do that helps? and leave it there"
+    },
+    {
+     "see": "leaves you out, or leaves out someone you expected",
+     "means": "by itself tells you nothing certain",
+     "next": "do not ask why, do not correct; say: thank you for showing me | if child is also afraid of that person or avoids them, take it seriously and talk to child's doctor"
+    },
+    {
+     "see": "names a pet or a toy",
+     "means": "comfort counts",
+     "next": "draw it; ask: is there a grown-up too, for when you need a big person?"
+    },
+    {
+     "see": "names nobody",
+     "means": "may not feel like it, may not know what you mean, or may feel alone",
+     "next": "say: I would like to be one; spend time together; ask for advice from child's doctor or teacher if it worries you"
+    },
+    {
+     "see": "tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that",
+     "means": "needs you to stay calm, believe and act",
+     "next": "in this order: 1 stay calm, keep your voice low | 2 listen, let child use own words, do not press for details or fill in | 3 say: I believe you; it is not your fault; thank you for telling me | 4 do not promise to keep it secret; say: I will do all I can to keep you safe | 5 keep child away from the person who may have done it | 6 report it at once: 911 if there is danger now; if not, report it to local or state child-protection services or the police; to find the number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof | 7 write down child's own words as soon as you can, away from child | 8 ask child's doctor or a children's advocacy center for care, and get support for yourself"
+    }
+   ],
+   "safety": "no answer is wrong | do not keep a record or show the drawing round without child's yes; if child tells of harm, follow the steps above instead | stop when child wants | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "tell-again",
+   "can": "again",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "Pip's boot is full of water and Pip's foot is cold",
+      "busy": "is on the phone and says: later"
+     },
+     {
+      "event": "a bigger toy keeps taking Pip's snack",
+      "busy": "says: do not make a fuss"
+     },
+     {
+      "event": "Pip's tummy hurts",
+      "busy": "does not hear"
+     },
+     {
+      "event": "Pip feels bad about something and does not know the words",
+      "busy": "says: you are fine"
+     }
+    ]
+   },
+   "materials": "a toy as Pip | three toys or cups as grown-ups",
+   "setup": "say: {event} | Pip tells the first grown-up, who {busy}",
+   "ask": "ask: what can Pip do now? | let Pip tell again or go to the next one | the last grown-up always listens and helps | say: Pip was right to keep telling",
+   "watch": [
+    {
+     "see": "makes Pip tell again, louder or to someone else",
+     "means": "has a way to go on",
+     "next": "ask: what did the last one do well?"
+    },
+    {
+     "see": "makes Pip stop",
+     "means": "may think one try is all",
+     "next": "say: Pip can tell another one; you can always tell me again, even if I was busy"
+    },
+    {
+     "see": "makes Pip solve it alone",
+     "means": "wants Pip to be strong",
+     "next": "say: Pip may; and grown-ups are there to help"
+    },
+    {
+     "see": "is cross with the grown-up who did not help",
+     "means": "fair",
+     "next": "say: yes, that grown-up should have listened | if I do that, tell me again"
+    },
+    {
+     "see": "tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that",
+     "means": "needs you to stay calm, believe and act",
+     "next": "in this order: 1 stay calm, keep your voice low | 2 listen, let child use own words, do not press for details or fill in | 3 say: I believe you; it is not your fault; thank you for telling me | 4 do not promise to keep it secret; say: I will do all I can to keep you safe | 5 keep child away from the person who may have done it | 6 report it at once: 911 if there is danger now; if not, report it to local or state child-protection services or the police; to find the number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof | 7 write down child's own words as soon as you can, away from child | 8 ask child's doctor or a children's advocacy center for care, and get support for yourself"
+    }
+   ],
+   "safety": "small troubles only, no frightening story | always end with help coming"
+  },
+  {
+   "id": "hug-wave-or-nothing",
+   "can": "no",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "ask": [
+      "a hug, a wave or nothing",
+      "a high five, a smile or nothing",
+      "a tickle, a back rub or nothing"
+     ],
+     "when": [
+      "when saying hello",
+      "at bedtime",
+      "when saying goodbye to visitors"
+     ]
+    },
+    "avoid": [
+     {
+      "ask": "a tickle, a back rub or nothing",
+      "when": "when saying hello"
+     },
+     {
+      "ask": "a tickle, a back rub or nothing",
+      "when": "when saying goodbye to visitors"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "{when} | tell visitors before: child chooses",
+   "ask": "ask: would you like {ask}? | do what child chooses, at once | if touching: stop the moment child says stop or pulls away, even when laughing | then say: you said stop, so I stopped",
+   "watch": [
+    {
+     "see": "chooses",
+     "means": "knows own wish today",
+     "next": "do just that"
+    },
+    {
+     "see": "chooses nothing",
+     "means": "a real answer",
+     "next": "say: ok, with a friendly face; no sad looks"
+    },
+    {
+     "see": "changes mind halfway",
+     "means": "allowed",
+     "next": "stop or change at once"
+    },
+    {
+     "see": "says no to care that has to be done, such as a diaper, medicine or a wound",
+     "means": "no can be hard to follow here",
+     "next": "say what you will do and why; let child choose how: sitting or lying, now or after this song"
+    },
+    {
+     "see": "tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that",
+     "means": "needs you to stay calm, believe and act",
+     "next": "in this order: 1 stay calm, keep your voice low | 2 listen, let child use own words, do not press for details or fill in | 3 say: I believe you; it is not your fault; thank you for telling me | 4 do not promise to keep it secret; say: I will do all I can to keep you safe | 5 keep child away from the person who may have done it | 6 report it at once: 911 if there is danger now; if not, report it to local or state child-protection services or the police; to find the number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof | 7 write down child's own words as soon as you can, away from child | 8 ask child's doctor or a children's advocacy center for care, and get support for yourself"
+    }
+   ],
+   "safety": "nobody has to hug or kiss anyone, family too | never use trust or fear as a game"
+  },
+  {
+   "id": "surprise-or-secret",
+   "can": "secret",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "Lulu made a birthday card for Mo and says: do not tell Mo until tomorrow",
+      "kind": "a surprise; it ends tomorrow, and Mo will be glad"
+     },
+     {
+      "event": "a big toy broke a cup and says to Pip: never tell anyone",
+      "kind": "a secret to tell; Pip is not in trouble for telling"
+     },
+     {
+      "event": "the toys hide a drawing under Grandma's plate until supper",
+      "kind": "a surprise; it ends at supper"
+     },
+     {
+      "event": "a grown-up toy says: this is our secret, do not tell your mom or dad or the person who looks after you",
+      "kind": "a secret to tell; grown-ups must not ask that, also ones you like"
+     }
+    ]
+   },
+   "materials": "toys",
+   "setup": "adult-led talk | act out: {event}",
+   "ask": "adult tells the difference, no guessing game: this is {kind} | say: a surprise ends, and people are glad; if someone says never tell, you can tell me or another grown-up | then let child act what the toy does next",
+   "watch": [
+    {
+     "see": "in a story with a secret to tell, makes the toy tell someone",
+     "means": "uses the idea in play",
+     "next": "say: and the grown-up says: thank you for telling me"
+    },
+    {
+     "see": "says a secret must be kept",
+     "means": "may have learned that keeping it is good",
+     "next": "say: that is true for a surprise; not when someone says never tell"
+    },
+    {
+     "see": "worries about being in trouble",
+     "means": "telling can feel risky",
+     "next": "say: you will never be in trouble for telling me a secret"
+    },
+    {
+     "see": "in a story with a surprise, makes the toy tell at once",
+     "means": "surprises are hard to hold",
+     "next": "fine; no telling-off"
+    },
+    {
+     "see": "tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that",
+     "means": "needs you to stay calm, believe and act",
+     "next": "in this order: 1 stay calm, keep your voice low | 2 listen, let child use own words, do not press for details or fill in | 3 say: I believe you; it is not your fault; thank you for telling me | 4 do not promise to keep it secret; say: I will do all I can to keep you safe | 5 keep child away from the person who may have done it | 6 report it at once: 911 if there is danger now; if not, report it to local or state child-protection services or the police; to find the number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof | 7 write down child's own words as soon as you can, away from child | 8 ask child's doctor or a children's advocacy center for care, and get support for yourself"
+    }
+   ],
+   "safety": "adult explains; child is not asked to judge | no story about touch or a real person | in your family say surprise, not secret | stop when child wants"
+  },
+  {
+   "id": "real-names",
+   "can": "body",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "time": [
+      "at bath time",
+      "while getting dressed",
+      "while looking at a book about bodies"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "{time} | short, calm, in the same voice as for elbow or knee",
+   "ask": "adult says one or two things, not all: every part has a real name: elbow, knee, penis, vulva, bottom | the parts under underwear are private | someone may help you wash or a doctor may look, to keep you clean and healthy, with me there | you may say no to anyone | if someone touches them or asks you to touch theirs, or says keep it secret, tell me or another grown-up; tell until someone helps; it is never your fault",
+   "watch": [
+    {
+     "see": "asks a question",
+     "means": "wants to know",
+     "next": "answer in one true sentence"
+    },
+    {
+     "see": "laughs or uses a funny word",
+     "means": "usual",
+     "next": "say the real name once and go on"
+    },
+    {
+     "see": "is not interested",
+     "means": "heard enough",
+     "next": "one sentence another day"
+    },
+    {
+     "see": "says no to being washed or helped",
+     "means": "trying out the rule",
+     "next": "let child wash those parts if child can; say what you do before you do it"
+    },
+    {
+     "see": "tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that",
+     "means": "needs you to stay calm, believe and act",
+     "next": "in this order: 1 stay calm, keep your voice low | 2 listen, let child use own words, do not press for details or fill in | 3 say: I believe you; it is not your fault; thank you for telling me | 4 do not promise to keep it secret; say: I will do all I can to keep you safe | 5 keep child away from the person who may have done it | 6 report it at once: 911 if there is danger now; if not, report it to local or state child-protection services or the police; to find the number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof | 7 write down child's own words as soon as you can, away from child | 8 ask child's doctor or a children's advocacy center for care, and get support for yourself"
+    }
+   ],
+   "safety": "adult teaches; no questions to test what child remembers | bath: stay within reach of child"
+  }
+ ],
+ "left_out": {
+  "any screen task": "no tablet quiz on touch, secrets, strangers or who is safe",
+  "pictures of people to judge as safe or not": "teaches looks; the person who does harm is most often known to child",
+  "what if a stranger ...": "frightening, and misses the usual danger; asking-for-help covers finding a worker when lost",
+  "asking child to rate or explain trust in a real person": "child's own trust or fear is never tested",
+  "being scared": "feeling-scared covers it"
+ }
+}

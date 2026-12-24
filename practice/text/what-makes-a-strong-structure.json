@@ -1,0 +1,154 @@
+{
+ "title": "What makes a structure strong",
+ "intro": "Your child is learning that shape, material and joins decide together how strong a thing is, and that the weakest one gives way first.",
+ "errors": {
+  "squeeze-or-stretch": {
+   "means": "You cannot see squeezing or stretching, only think it.",
+   "next": "Say, \"Be the part. Put your hands together, or pull them apart. What do you feel?\""
+  },
+  "only-the-material": {
+   "means": "This is the most common idea.",
+   "next": "Ask, \"Could the same stuff do it in another shape?\""
+  },
+  "bigger-is-stronger": {
+   "means": "Your child may think of size as strength.",
+   "next": "Ask, \"And who carries the extra weight?\""
+  },
+  "standing-is-enough": {
+   "means": "Your child may not be looking for bending.",
+   "next": "Ask, \"Would you put your best cup on it?\""
+  },
+  "top-heavy": {
+   "means": "Your child may not be thinking of tipping.",
+   "next": "Try it with a paper cup: heavy above, then heavy below."
+  }
+ },
+ "tasks": {
+  "squeezed-or-stretched": {
+   "title": "Squeezed or stretched?",
+   "about": "This checks whether your child can tell squeezed parts from stretched ones."
+  },
+  "one-change": {
+   "title": "One change",
+   "about": "This checks whether your child can find the cause and the best single change."
+  },
+  "one-sheet-many-shapes": {
+   "title": "One sheet, many shapes",
+   "materials": "Sheets of the same thin paper, each cut in half across, and some pages of newspaper cut to the same size, for new tubes if all the books stay up. Tape, a ruler, a square of stiff cardboard as a roof and about ten thin paperback books or magazines, alike.",
+   "setup": "Your child makes A, {a}, and B, {b}. Tape the whole seam. Stand both on a firm table, away from the edge.",
+   "say": "Ask, \"Which one carries more?\" Lay the cardboard on top, then one book at a time, flat and in the middle. Let go slowly and count to five. Write how many it carried. Keep the stack lower than a hand is long. Ask, \"Where did it fold first?\" Build each one again and test again. The usual result: {usual}. Ask, \"Same paper, so what made the difference?\"",
+   "watch": [
+    {
+     "see": "Points at the fold where it began.",
+     "means": "Your child may be looking for the cause.",
+     "next": "Ask, \"How could you help just that place?\""
+    },
+    {
+     "see": "The stack slides off before the tube fails.",
+     "means": "The load stood crooked.",
+     "next": "That test does not count. Go to the middle, slowly."
+    },
+    {
+     "see": "Gets another result than ours.",
+     "means": "Seams, dents and crooked edges matter.",
+     "next": "Test each once more and see if they agree."
+    },
+    {
+     "see": "Wants thicker paper.",
+     "means": "Your child may be thinking of the material.",
+     "next": "Say, \"Same paper is the rule. What else can you change?\""
+    }
+   ],
+   "safety": "Loads low over a table, never over feet; hands and faces to the side, nobody leans over it; stop when it starts to bend. Thin paperbacks or magazines, no heavy or hard-edged books. Scissors with round tips: sitting down, blades closed in the palm when carried, a grown-up in the room. Small brothers and sisters not at the table.",
+   "values": {
+    "a round tube of half a sheet, as high as a hand": "a round tube of half a sheet, as high as a hand",
+    "one round tube of half a sheet, as high as a hand": "one round tube of half a sheet, as high as a hand",
+    "two round tubes, each made of half of the other half, just as high": "two round tubes, each made of half of the other half, just as high",
+    "a wide tube of half a sheet, the paper round only once": "a wide round tube of half a sheet, the paper going around once",
+    "a narrow tube of the other half, just as high, the paper round twice": "a narrow one of the other half, just as high, the paper going around twice",
+    "the narrow one often carries more, since its wall is two layers thick; it tips sooner, so load the middle": "the narrow one often carries more, since its wall is two layers thick. It tips sooner, so load the middle"
+   }
+  },
+  "stop-the-leaning": {
+   "title": "Stop the leaning",
+   "materials": "Strips of stiff cardboard, one finger wide, some longer ones for the slants. Paper fasteners and a sheet of paper to bet on.",
+   "setup": "You make a hole near each end of the strips. Your child joins {frame} with one fastener at each corner, not too tight. The frame stays flat on the table.",
+   "say": "Push gently at a corner and ask, \"Do the strips bend, or do the corners turn? How few strips would stop the leaning, and where?\" Your child bets and draws it. Lay a longer strip from corner to corner and mark where the two fasteners are. You make the holes there, open the fasteners and put them through. Push again. For you: {few}. Ask, \"Where have you seen slanting bars?\" Think of gates, cranes, shelves and bicycles.",
+   "watch": [
+    {
+     "see": "Adds one slant and it is stiff.",
+     "means": "Your child may have found the triangle.",
+     "next": "Ask, \"Does it matter which of the two corners you join?\""
+    },
+    {
+     "see": "Adds strips that lie level or upright.",
+     "means": "That is more strips, but no triangle.",
+     "next": "Push again and ask, \"Which shapes are still four-sided?\""
+    },
+    {
+     "see": "Tightens the fasteners.",
+     "means": "That is clever, since stiff corners help as well.",
+     "next": "Say, \"That is another way, as in a door frame. Now with loose ones.\""
+    },
+    {
+     "see": "The cardboard bends.",
+     "means": "It is too soft.",
+     "next": "Double the strips."
+    }
+   ],
+   "safety": "Paper fasteners: choking risk for a child under 3 or one who mouths things; sharp ends: a grown-up makes the holes, fasteners put away after. Scissors with round tips: sitting down, blades closed in the palm when carried, a grown-up in the room."
+  },
+  "read-the-furniture": {
+   "title": "Read the furniture",
+   "materials": "You need {thing}, paper and a pencil.",
+   "setup": "Your child sits with paper in front of this: {thing}. Nobody sits, leans or climbs on it now.",
+   "say": "\"Draw it with few lines. Use one color for parts that get squeezed, another for parts that get stretched. Mark the joins with dots.\" For you: {look}. Ask, \"Where would it give way first if it were made of cardboard? How would you help that place? What must it do besides not falling?\"",
+   "watch": [
+    {
+     "see": "Finds the place and says why.",
+     "means": "Your child may be thinking of shape, stuff and joins together.",
+     "next": "Ask, \"Which of the three would you change first?\""
+    },
+    {
+     "see": "Says a part does nothing.",
+     "means": "That is a good question.",
+     "next": "Ask, \"What would happen without it?\" Only think."
+    },
+    {
+     "see": "Colors everything as squeezed.",
+     "means": "Stretching is hard to see.",
+     "next": "Be the part: hold your arms out while somebody pulls gently at your hands."
+    },
+    {
+     "see": "Wants to test it.",
+     "means": "Your child wants to know.",
+     "next": "Say, \"We test models of cardboard, never furniture.\""
+    }
+   ],
+   "safety": "Look only: no climbing, hanging, rocking or loading. Tall shelves and chests: a grown-up fastens them to the wall. Folding things pinch: a grown-up opens and closes them. Pencils and pens: point down when walking about."
+  }
+ },
+ "lines": {
+  "force": "What happens to this part? Tap one. Then tap the check mark.",
+  "force.s": "Something presses on it from both ends or both sides.",
+  "force.p": "Something pulls at both ends.",
+  "str.frame": "Which change helps most? Tap one. Then tap the check mark.",
+  "str.frame.why": "The corners can turn, so thick strips lean over just as well. The slanting strip makes two triangles, and a triangle cannot lean.",
+  "str.tube": "What changed? Tap one. Then tap the check mark.",
+  "str.tube.why": "The same sheet, the same weight. In the tube the paper stands all around, far from the middle, and so it is hard to bend.",
+  "str.joins": "What do you make better? Tap one. Then tap the check mark.",
+  "str.joins.why": "The weakest part gives way first, and here it was the tape.",
+  "str.sag": "Is it a good shelf? Tap one. Then tap the check mark.",
+  "str.sag.why": "Things slide to the middle and the board may crack later. Move the supports closer or take a stiffer board.",
+  "str.tip": "What helps most? Tap one. Then tap the check mark.",
+  "str.tip.why": "It does not break, it tips. Wide below and light above makes it stand better.",
+  "str.books": "Where do the heaviest books go? Tap one. Then tap the check mark.",
+  "str.books.why": "Low weight makes it harder to tip. A tall case can still fall on a climbing child, so a grown-up fastens it to the wall.",
+  "str.twice": "Why? Tap one. Then tap the check mark.",
+  "str.twice.why": "Twice as long, wide and thick makes it eight times as heavy. It did not get eight times as strong.",
+  "str.rope": "Could the same rope stand under a roof and hold that up? Tap one. Then tap the check mark.",
+  "str.rope.why": "Push on a rope and it folds. A post under a roof gets squeezed, so it must be stiff.",
+  "str.plank": "How could the same ruler sag less? Tap one. Then tap the check mark.",
+  "str.plank.why": "Higher from top to bottom means harder to bend. That is why beams in floors stand on their narrow side."
+ }
+}

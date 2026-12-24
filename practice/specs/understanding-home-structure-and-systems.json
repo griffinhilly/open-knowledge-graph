@@ -1,0 +1,441 @@
+{
+ "topic": "understanding-home-structure-and-systems",
+ "understand": {
+  "bones": "foundation, walls and roof hold the home up and keep the weather out",
+  "hold": "some walls carry what is above them; nobody takes one out without an expert",
+  "water": "clean water is pushed up through pipes; used water runs down, and air must get in behind it",
+  "linked": "heating, a well pump and many water heaters need electricity",
+  "call": "each trouble has its helper, and some mean out first",
+  "who": "a child draws, builds models, notices trouble and tells; repairs are for grown-ups and trained people"
+ },
+ "can": {
+  "call": {
+   "claim": "recognize",
+   "does": "finds the right helper for a trouble"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains how parts of a home work together"
+  },
+  "wall": {
+   "claim": "transfer",
+   "does": "tests which wall of a model carries the roof"
+  },
+  "vent": {
+   "claim": "explain",
+   "does": "shows that water needs air to run"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses a thing that is close to the right one",
+   "suggests": "may mix up two names",
+   "next": "look at both things side by side"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look at a picture together and ask what it does"
+  },
+  "forgets-the-pull": {
+   "looks": "forgets that water runs down, or where it ends up",
+   "suggests": "may stop at the place where the water leaves the pipe",
+   "next": "ask: and where does it go next?"
+  },
+  "one-wall-is-like-another": {
+   "looks": "thinks any part can go without harm",
+   "suggests": "may not see what rests on it",
+   "next": "ask: what sits on top of this part?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks from outside",
+   "suggests": "may think you can see heat, germs or danger",
+   "next": "ask: what can we not see here? how could we find out safely?"
+  }
+ },
+ "lines": {
+  "help": "whom does a grown-up call?",
+  "help.why": "each helper has learned one part of the home",
+  "help.el": "this is about wires and power | an electrician is trained for it",
+  "help.pl": "this is about pipes, valves or drains | a plumber mends them",
+  "help.ht": "this is about warm or cool air from the machine | a heating technician knows it",
+  "help.rf": "this is about the cover that keeps rain out | a roofer is trained to work up there",
+  "home.power": "why does no water come?",
+  "home.power.why": "one system needs another; homes on city water often still have water",
+  "home.up": "how does it get up there?",
+  "home.up.why": "a pump or a water tower pushes it; used water runs down by its own weight",
+  "home.drain": "how must it lie?",
+  "home.drain.why": "water runs down by itself, never up",
+  "home.vent": "why?",
+  "home.vent.why": "water that runs out needs air behind it, like juice from a can with only one hole",
+  "home.wall": "who must look first?",
+  "home.wall.why": "some walls carry the floor above; without them it can fall",
+  "home.stain": "why?",
+  "home.stain.why": "water follows wood and pipes downhill before it drops",
+  "home.furnace": "why?",
+  "home.furnace.why": "the gas makes the heat, the fan brings it to the rooms",
+  "home.gas": "what do you do?",
+  "home.gas.why": "one spark can light the gas | touch no switch and use no phone inside | the call is made from well away outside",
+  "home.door": "what might be moving?",
+  "home.door.why": "the walls stand on the foundation; when it sinks a little, frames go crooked; a grown-up has it looked at"
+ },
+ "tasks": [
+  {
+   "id": "who-can-help",
+   "can": "call",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "matchUp",
+   "params": {
+    "ask": "help",
+    "pairs": [
+     {
+      "q": "one outlet in the hall has no power, and nothing smells or smokes",
+      "a": "electrician",
+      "near": [
+       "heating technician"
+      ],
+      "w": "el"
+     },
+     {
+      "q": "a wall switch is loose and crackled once",
+      "a": "electrician",
+      "near": [
+       "plumber"
+      ],
+      "w": "el"
+     },
+     {
+      "q": "the family wants a new outlet for a lamp",
+      "a": "electrician",
+      "near": [
+       "heating technician"
+      ],
+      "w": "el"
+     },
+     {
+      "q": "the same breaker switched off again today",
+      "a": "electrician",
+      "near": [
+       "heating technician"
+      ],
+      "w": "el"
+     },
+     {
+      "q": "two drains gurgle, and the tub fills from below",
+      "a": "plumber",
+      "near": [
+       "heating technician"
+      ],
+      "w": "pl"
+     },
+     {
+      "q": "the valve behind the toilet will not turn",
+      "a": "plumber",
+      "near": [
+       "heating technician"
+      ],
+      "w": "pl"
+     },
+     {
+      "q": "drops fall from the pipe under the sink",
+      "a": "plumber",
+      "near": [
+       "roofer"
+      ],
+      "w": "pl"
+     },
+     {
+      "q": "the shower runs only as a thin thread",
+      "a": "plumber",
+      "near": [
+       "heating technician"
+      ],
+      "w": "pl"
+     },
+     {
+      "q": "the furnace blows cold air, and the filter is new",
+      "a": "heating technician",
+      "near": [
+       "electrician"
+      ],
+      "w": "ht"
+     },
+     {
+      "q": "the air conditioner has ice on it",
+      "a": "heating technician",
+      "near": [
+       "plumber"
+      ],
+      "w": "ht"
+     },
+     {
+      "q": "the furnace needs its yearly check",
+      "a": "heating technician",
+      "near": [
+       "electrician"
+      ],
+      "w": "ht"
+     },
+     {
+      "q": "no warm air comes out of any duct",
+      "a": "heating technician",
+      "near": [
+       "plumber"
+      ],
+      "w": "ht"
+     },
+     {
+      "q": "shingles lie on the lawn after the storm",
+      "a": "roofer",
+      "near": [
+       "plumber"
+      ],
+      "w": "rf"
+     },
+     {
+      "q": "a stain on the top ceiling grows after each rain",
+      "a": "roofer",
+      "near": [
+       "plumber"
+      ],
+      "w": "rf"
+     },
+     {
+      "q": "daylight shines through a gap in the attic",
+      "a": "roofer",
+      "near": [
+       "electrician"
+      ],
+      "w": "rf"
+     },
+     {
+      "q": "the metal round the chimney has come loose",
+      "a": "roofer",
+      "near": [
+       "heating technician"
+      ],
+      "w": "rf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-it-hangs-together",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "home",
+    "items": [
+     {
+      "id": "power",
+      "show": "The power is out. A house gets its water from its own well.",
+      "a": "The pump in the well needs power",
+      "no": {
+       "The pipes close by themselves when it is dark": "does-not-know-it-yet",
+       "Water freezes without power": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "up",
+      "show": "The bathroom is upstairs. Clean water comes in at the bottom of the house.",
+      "a": "It is pushed by pressure",
+      "no": {
+       "It runs up because pipes are smooth": "does-not-know-it-yet",
+       "The warm air lifts it": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "drain",
+      "show": "The pipe under the floor carries used water away. No pump helps.",
+      "a": "A little downhill",
+      "no": {
+       "Perfectly level": "forgets-the-pull",
+       "A little uphill, to hold smells back": "forgets-the-pull"
+      }
+     },
+     {
+      "id": "vent",
+      "show": "Leaves cover the pipe that sticks out of the roof. Now the sinks gurgle and drain slowly.",
+      "a": "No air gets in behind the water",
+      "no": {
+       "Rain can no longer get down into the sinks": "does-not-know-it-yet",
+       "The leaves drink the water": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "wall",
+      "show": "A family wants one big room and would like to take a wall out.",
+      "a": "An expert who knows which walls carry",
+      "no": {
+       "Nobody, since a wall inside a house is only a wall": "one-wall-is-like-another",
+       "A painter": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "stain",
+      "show": "It rains in through a hole in the roof. The wet spot on the ceiling is far from the hole.",
+      "a": "Water ran along a beam first",
+      "no": {
+       "The hole has moved": "does-not-know-it-yet",
+       "Rain falls in curves indoors": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "furnace",
+      "show": "A furnace burns gas. The power goes out, and the house gets cold.",
+      "a": "Its fan and controls need power",
+      "no": {
+       "Gas stops burning in the dark": "does-not-know-it-yet",
+       "Gas is made from electricity": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "gas",
+      "show": "It smells of rotten eggs in the kitchen.",
+      "a": "Go out at once and tell everybody on the way",
+      "no": {
+       "Switch the light on to look": "stays-in-danger",
+       "Phone for help from the kitchen, as fast as you can": "stays-in-danger"
+      }
+     },
+     {
+      "id": "door",
+      "show": "Cracks grow in a wall, and three doors begin to stick.",
+      "a": "The ground under the foundation",
+      "no": {
+       "The furniture": "goes-by-the-look",
+       "The electricity": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-wall-carries",
+   "can": "wall",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "plan": "two long outer walls and one wall across the middle that touches the roof",
+      "test": "take the middle one out",
+      "out": "the roof sags in the middle: this wall carried some of it"
+     },
+     {
+      "plan": "two long outer walls and one short wall inside that does not reach the roof",
+      "test": "take the short one out",
+      "out": "nothing changes: it only divided the room"
+     },
+     {
+      "plan": "two long outer walls only",
+      "test": "lay books on the roof one by one, then add a wall in the middle and try again",
+      "out": "with the middle wall it carries more"
+     }
+    ]
+   },
+   "materials": "index cards or cereal-box cardboard, tape | one thin sheet of card or stiff paper as the roof | small light books or a bag of rice",
+   "setup": "build a room as long as your arm from the elbow to the fingers: {plan} | the roof lies on top; a small weight in its middle",
+   "ask": "\"Bet: what happens?\" | then {test} | likely: {out} | ask, \"How can you tell a wall that carries from one that only divides? | can you see it in a real house from the room?\" (Often not, which is why an expert looks first.)",
+   "watch": [
+    {
+     "see": "looks for what lies on top of the wall",
+     "means": "may follow the weight down to the ground",
+     "next": "ask: and what does the foundation carry?"
+    },
+    {
+     "see": "the roof does not sag",
+     "means": "the card is too stiff or the weight too small",
+     "next": "a thinner sheet, or one more book"
+    },
+    {
+     "see": "thinks thick walls carry and thin ones do not",
+     "means": "often true, not always",
+     "next": "say: what sits on it decides"
+    }
+   ],
+   "safety": "light things only | real walls: nobody hits, cuts or drills them"
+  },
+  {
+   "id": "air-behind-the-water",
+   "can": "vent",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a straw full of water, a finger on top",
+      "act": "lift it out of the plastic cup, then take the finger away",
+      "out": "the water stays in until air can come in at the top"
+     },
+     {
+      "thing": "a plastic bottle full of water, held upside down over the sink",
+      "act": "let it run out; then again with a bendy straw from the outside to the air inside",
+      "out": "without the straw it gulps; with the straw it runs smoothly and faster"
+     },
+     {
+      "thing": "a juice or milk carton with a small hole near the bottom, cap on",
+      "act": "open the cap",
+      "out": "with the cap on it soon only drips; with the cap off it runs"
+     }
+    ]
+   },
+   "materials": "{thing} | a sink or a basin | a towel",
+   "setup": "the grown-up makes any hole | bet first",
+   "ask": "do it: {act} | ask, \"What happened?\" | {out} | ask, \"What had to come in before the water could go out?\" | then ask, \"A pipe goes from the drains up through the roof | what is it for?\" (It lets air in, and smells out.) Your child draws a house with that pipe",
+   "watch": [
+    {
+     "see": "says air must get in",
+     "means": "may be able to explain a gurgling sink",
+     "next": "ask: what if a bird built a nest on that pipe?"
+    },
+    {
+     "see": "says the finger holds the water",
+     "means": "close: it holds the air out",
+     "next": "ask: what does the finger really touch?"
+    },
+    {
+     "see": "it does not work",
+     "means": "a leak lets air in",
+     "next": "press the finger flat, or tape the seam"
+    }
+   ],
+   "safety": "wipe the floor | use plastic, not glass"
+  }
+ ],
+ "left_out": {
+  "names of the parts, map, tracing": "the pages on home system components and on understanding home systems have them; this one adds load, vents and helpers",
+  "touching pipes or panel": "look only"
+ },
+ "sources": [
+  "https://portal.ct.gov/pura/gas-pipeline-safety/what-to-do-if--you-smell-natural-gas (from practice/SAFETY-FACTS.md, not opened again)",
+  "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers",
+  "https://www.epa.gov/asbestos/learn-about-asbestos",
+  "https://esasafe.com/safety/storm-safety/flood-safety/ (from practice/SAFETY-FACTS.md, not opened again)",
+  "https://www.thisoldhouse.com/walls/how-to-know-if-a-wall-is-load-bearing (opened)",
+  "https://www.thisoldhouse.com/plumbing/how-to-clear-a-clogged-vent (opened)",
+  "from memory: drain slope, a roof leak that shows far from the hole"
+ ]
+}

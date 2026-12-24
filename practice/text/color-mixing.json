@@ -1,0 +1,157 @@
+{
+ "title": "Color mixing",
+ "intro": "For a child of about 5 to 7 who has mixed two paints and seen a color ring. A color can be made again if you know what went in and how much, and seeing through two colors gives a new color that can be taken apart again.",
+ "errors": {},
+ "tasks": {
+  "make-it-again": {
+   "title": "Make it again",
+   "materials": "{a} and {b} washable paint, one small measuring spoon for each, two white plates, paper and a crayon.",
+   "setup": "Use level spoonfuls, the same each time. Keep a dab of the first mix on the edge of its plate.",
+   "say": "\"Invent a color with these two, by spoonfuls.\" Then ask, \"How can we make just this color again when it is all gone?\" Your child finds a way to keep count, such as {note}. Cover the first plate. Make the color again from the notes on the second plate. Hold the two side by side and ask, \"How near are they?\" Often they are close but not the same.",
+   "watch": [
+    {
+     "see": "Counts and marks each spoonful of both colors.",
+     "means": "Your child may see that the amounts make the color.",
+     "next": "Give the notes to somebody else and see if they can make it."
+    },
+    {
+     "see": "Notes the colors and leaves out how much.",
+     "means": "Your child knows which colors, and not yet how much.",
+     "next": "Follow the notes just as they are, one spoonful of each, and ask, \"Is it the same?\""
+    },
+    {
+     "see": "Gets a different color the second time.",
+     "means": "The spoons were not level, or paint was left behind.",
+     "next": "Ask, \"What was not the same this time?\" It is a good finding, not a mistake."
+    },
+    {
+     "see": "Mixes on and on and loses count.",
+     "means": "The mixing is the fun.",
+     "next": "Keep count yourself this time, and let your child make it again."
+    }
+   ],
+   "safety": "Use washable, child-safe paint. It is not for eating. Wash hands after and wipe up spills. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "twice-as-much": {
+   "title": "Twice as much",
+   "materials": "{first} and {second} washable paint, a small measuring spoon for each, and two white plates.",
+   "setup": "Use level spoonfuls. On the first plate your child mixes {n1} spoonfuls of {first} and {n2} of {second}.",
+   "say": "\"Now a big lot: {d1} of {first} and {d2} of {second}. Same color, stronger or paler?\" Let your child bet, then mix it on the other plate and compare. For you: it is about the same color, only more of it. Next, add one spoonful of each color to the first plate and ask, \"Same or different now?\" It moves a little toward {second}, because {second} grew more compared with what was there.",
+   "watch": [
+    {
+     "see": "Bets that the big lot will be stronger or darker.",
+     "means": "This is very common. More paint seems to mean more color.",
+     "next": "Put a dab of each side by side on white paper."
+    },
+    {
+     "see": "Bets on the same, and says both were doubled.",
+     "means": "Your child may be thinking of the two amounts together.",
+     "next": "Ask, \"How would you make half as much?\""
+    },
+    {
+     "see": "Gets the first one and is surprised by the second.",
+     "means": "One more of each sounds fair, but it is not the same mix.",
+     "next": "Look at the two plates again and ask, \"Which one looks more {second}?\" It is the first: both now hold 2 spoonfuls of {second}, but the first has less {first} with it."
+    },
+    {
+     "see": "Cannot see a change after one more of each.",
+     "means": "The change can be small.",
+     "next": "Add one more spoonful of {second} and look again."
+    }
+   ],
+   "safety": "Use washable, child-safe paint. It is not for eating. Wash hands after and wipe up spills."
+  },
+  "make-it-quieter": {
+   "title": "Make it quieter",
+   "materials": "{loud}, {across} and black washable paint, a white plate, and a brush or cotton swab for each color.",
+   "setup": "Make three small puddles of {loud}, the same size. Leave one as it is.",
+   "say": "\"This {loud} is very loud. Let's make it quieter in two ways.\" Your child adds a tiny bit of {across} to one puddle and a tiny bit of black to another. Before each, ask, \"What will it do?\" Put the three in a row and ask, \"What is different?\" Usually {across} makes it duller, toward brown or gray. With black it is {black}. Ask, \"Which would you take for a shadow, or a rainy day?\" Any choice is good.",
+   "watch": [
+    {
+     "see": "Says duller, darker, browner or muddier.",
+     "means": "Your child sees what the second color did.",
+     "next": "Ask, \"How much would it take until nobody can tell it was {loud}?\""
+    },
+    {
+     "see": "Expects a bright new color.",
+     "means": "That is how the first mixes went.",
+     "next": "Look at the color ring together: these two sit across from each other."
+    },
+    {
+     "see": "Sees it go dark at once.",
+     "means": "Black and dark paints are strong.",
+     "next": "Start a new puddle and touch the paint with only the tip of the brush."
+    },
+    {
+     "see": "Sees little difference between them.",
+     "means": "It may be the paint, or how your child sees colors.",
+     "next": "Ask which is darker. If pairs such as red and green are often mixed up, ask about an eye check."
+    }
+   ],
+   "safety": "Use washable, child-safe paint. It is not for eating. Wash hands after and wipe up spills. Cotton swabs stay out of ears, noses and mouths."
+  },
+  "near-to-a-hand": {
+   "title": "The color of a hand",
+   "materials": "Washable paint in red, yellow, blue and white, a white plate, and scraps of white paper.",
+   "setup": "Mix a brown together first: red and yellow, then a very little blue. Put a spot of it on a scrap of paper.",
+   "say": "Hold the paper beside {whose}. Ask, \"What does it need now? Lighter, darker, more red, more yellow?\" Your child changes the brown and makes a new spot. Go on for as long as your child likes; near enough is enough. Say, \"Nobody has just this color. Everyone's is a mix.\" For you: white makes it lighter, a little more blue makes it darker, and red or yellow makes it warmer.",
+   "watch": [
+    {
+     "see": "Looks, says what is missing and changes that.",
+     "means": "Your child may be steering the mix by eye.",
+     "next": "Keep notes together and ask, \"What went in?\""
+    },
+    {
+     "see": "Adds white again and again.",
+     "means": "That is the way to go while the spot is still darker than the hand, and a light hand needs a lot of white. If the spot is already lighter than the hand, lighter may be the only change your child knows so far.",
+     "next": "Hold the spot beside the hand and ask, \"Is it lighter or darker now? Is it too pink, too gray, too yellow?\""
+    },
+    {
+     "see": "Gets gray or green.",
+     "means": "There is too much blue.",
+     "next": "Add a little red and yellow, or start again with less blue."
+    },
+    {
+     "see": "Says one hand is nicer than another, or asks why skin differs.",
+     "means": "It is usual to notice.",
+     "next": "Say, \"Skin comes in many colors, and every one is a good one.\""
+    },
+    {
+     "see": "Says it is not the same.",
+     "means": "That is true. Paint is never quite the same.",
+     "next": "Ask, \"Which spot is nearest?\""
+    }
+   ],
+   "safety": "Use washable, child-safe paint. It is not for eating. Wash hands after and wipe up spills. The paint stays on paper, not on skin."
+  },
+  "look-through-two": {
+   "title": "Look through two",
+   "materials": "Two clear plastic cups half full of water, food coloring and white paper.",
+   "setup": "Put 2 drops of {a} in one cup and 2 of {b} in the other yourself, pale enough to see through. Stand the paper up behind them in daylight.",
+   "say": "\"We put one cup behind the other and look through both. What will we see?\" Your child guesses, moves the cups and looks low, from the front. The usual result is {see}. If it is too dark to tell, add water. Then move the cups apart and ask, \"What happened to it?\" The two colors are back, because nothing was mixed. Ask, \"Could we do that with paint?\" The answer is no.",
+   "watch": [
+    {
+     "see": "Guesses from what paint does.",
+     "means": "Your child uses what is known, and it works here.",
+     "next": "Ask, \"Does it matter which cup is in front?\" Try it."
+    },
+    {
+     "see": "Thinks the water has mixed.",
+     "means": "It does look like it.",
+     "next": "Look from above together: there are still two cups and two colors."
+    },
+    {
+     "see": "Sees only the front color.",
+     "means": "Your child may be looking from above or from the side, or one color is so strong that it hides the other, as red can hide yellow.",
+     "next": "Get your eyes level with the cups, bring the cups closer together and add water to the stronger one."
+    },
+    {
+     "see": "Wants to pour them together.",
+     "means": "That is a good next test.",
+     "next": "Let your child pour, then ask, \"Is it the same color? Can we get it back now?\""
+    }
+   ],
+   "safety": "Food coloring stains skin and cloth, and these cups are not for drinking. You handle the bottles. Use plastic, not glass. Stay beside your child, empty the cups after and wipe up spills. Use daylight, but never look at the sun."
+  }
+ }
+}

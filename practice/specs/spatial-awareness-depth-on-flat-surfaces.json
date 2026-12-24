@@ -1,0 +1,536 @@
+{
+ "topic": "spatial-awareness-depth-on-flat-surfaces",
+ "understand": {
+  "over": "overlap: what covers is in front",
+  "size": "size: of two things that are really alike, the smaller one looks farther",
+  "up": "place: on the ground, what stands higher on the page looks farther; for clouds in the sky it is the other way round",
+  "flat": "the paper stays flat; the clues only remind the eye of the real world",
+  "agree": "clues can agree or contradict each other; most pictures use several"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "names the clue that is at work"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "says what is nearer, also in hard cases"
+  },
+  "one": {
+   "claim": "produce",
+   "does": "makes depth with one clue at a time"
+  },
+  "real": {
+   "claim": "transfer",
+   "does": "finds the clues in the real world"
+  },
+  "trick": {
+   "claim": "transfer",
+   "does": "lets clues contradict each other on purpose"
+  }
+ },
+ "errors": {
+  "misses-the-overlap": {
+   "looks": "overlooks that one thing covers the other",
+   "suggests": "may see both as whole things",
+   "next": "ask: which one can you see all of?"
+  },
+  "misses-the-size": {
+   "looks": "overlooks the size",
+   "suggests": "may think that one is just a small one",
+   "next": "ask: are they equally big in real life?"
+  },
+  "misses-the-place": {
+   "looks": "overlooks where the feet stand",
+   "suggests": "may look at the whole thing and not at its foot",
+   "next": "put a finger under each foot: which finger is higher?"
+  },
+  "bigger-is-nearer-always": {
+   "looks": "says the bigger one is nearer though something else shows it",
+   "suggests": "may use size for everything",
+   "next": "ask: which one covers the other? how big are they really?"
+  },
+  "higher-is-farther-always": {
+   "looks": "uses the ground rule for the sky",
+   "suggests": "may have learned it as a rule for all",
+   "next": "look at a photo of a wide sky: where are the clouds that are far off?"
+  },
+  "takes-the-page-for-the-place": {
+   "looks": "says that it floats or is small",
+   "suggests": "may read the page like a wall",
+   "next": "hold the paper flat and walk a toy across it"
+  }
+ },
+ "lines": {
+  "clue": "which clue tells you what is nearer?",
+  "clue.over": "one thing hides a part of the other; the one that hides is in front",
+  "clue.size": "the things are equally big in real life, but not on the paper; the smaller one looks farther away",
+  "clue.up": "both stand on the ground and are drawn the same size; the one with its foot higher on the paper looks farther away",
+  "near.small": "which one is in front?",
+  "near.small.why": "what covers is in front, whatever its size",
+  "near.clouds": "which cloud is farther away?",
+  "near.clouds.why": "high up on the page means over your head; in the sky the rule is turned round",
+  "near.mouse": "who seems nearer to the viewer?",
+  "near.mouse.why": "a mouse has to be very close to look as big as an elephant",
+  "near.sheep": "what does the higher one seem to do?",
+  "near.sheep.why": "on the ground, far things have their feet higher in your view",
+  "near.kids": "what is the usual reason?",
+  "near.kids.why": "they are equally tall; far things look smaller",
+  "near.fence": "which one is nearer?",
+  "near.fence.why": "the boards cover parts of the horse",
+  "near.none": "which one is nearer?",
+  "near.none.why": "no overlap, no difference in size, no ground: they simply lie there",
+  "near.against": "what do the two clues say?",
+  "near.against.why": "size says that the big tree is near, place says that it is far; so the picture looks odd",
+  "near.touch": "how deep is the road under your fingers?",
+  "near.touch.why": "the clues work on the eye; the surface stays flat; in a museum we do not touch"
+ },
+ "tasks": [
+  {
+   "id": "which-clue-is-it",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "clue",
+    "groups": {
+     "over": "One covers the other",
+     "size": "One is drawn smaller",
+     "up": "One stands higher on the page"
+    },
+    "items": [
+     {
+      "t": "A cup hides half of a plate.",
+      "g": "over",
+      "e": {
+       "size": "misses-the-overlap",
+       "up": "misses-the-overlap"
+      }
+     },
+     {
+      "t": "A tree cuts off a part of a house.",
+      "g": "over",
+      "e": {
+       "size": "misses-the-overlap",
+       "up": "misses-the-overlap"
+      }
+     },
+     {
+      "t": "The leg of a dog is behind a bush.",
+      "g": "over",
+      "e": {
+       "size": "misses-the-overlap",
+       "up": "misses-the-overlap"
+      }
+     },
+     {
+      "t": "One hill cuts into the next hill.",
+      "g": "over",
+      "e": {
+       "size": "misses-the-overlap",
+       "up": "misses-the-overlap"
+      }
+     },
+     {
+      "t": "You see only the back half of a cat; a box is in the way.",
+      "g": "over",
+      "e": {
+       "size": "misses-the-overlap",
+       "up": "misses-the-overlap"
+      }
+     },
+     {
+      "t": "A sail stands before the moon and takes a bite out of it.",
+      "g": "over",
+      "e": {
+       "size": "misses-the-overlap",
+       "up": "misses-the-overlap"
+      }
+     },
+     {
+      "t": "Of two cards, only one shows all its corners.",
+      "g": "over",
+      "e": {
+       "size": "misses-the-overlap",
+       "up": "misses-the-overlap"
+      }
+     },
+     {
+      "t": "Twin sisters: one as long as a finger, one as long as a nail.",
+      "g": "size",
+      "e": {
+       "over": "misses-the-size",
+       "up": "misses-the-size"
+      }
+     },
+     {
+      "t": "Two buses of one kind: one fills the page, one is like a pea.",
+      "g": "size",
+      "e": {
+       "over": "misses-the-size",
+       "up": "misses-the-size"
+      }
+     },
+     {
+      "t": "Lamp posts of one kind get shorter and shorter.",
+      "g": "size",
+      "e": {
+       "over": "misses-the-size",
+       "up": "misses-the-size"
+      }
+     },
+     {
+      "t": "Two equal doors in a hall: one is drawn half as big.",
+      "g": "size",
+      "e": {
+       "over": "misses-the-size",
+       "up": "misses-the-size"
+      }
+     },
+     {
+      "t": "A row of equal windows shrinks from left to right.",
+      "g": "size",
+      "e": {
+       "over": "misses-the-size",
+       "up": "misses-the-size"
+      }
+     },
+     {
+      "t": "Two geese of one kind: one is drawn three times longer.",
+      "g": "size",
+      "e": {
+       "over": "misses-the-size",
+       "up": "misses-the-size"
+      }
+     },
+     {
+      "t": "Railroad cars, all alike, get tinier toward the tunnel.",
+      "g": "size",
+      "e": {
+       "over": "misses-the-size",
+       "up": "misses-the-size"
+      }
+     },
+     {
+      "t": "Two equal sheep in a meadow. The feet of one are near the top of the grass.",
+      "g": "up",
+      "e": {
+       "over": "misses-the-place",
+       "size": "misses-the-place"
+      }
+     },
+     {
+      "t": "Two rocks of one size on a beach. One lies close to the lower edge of the page.",
+      "g": "up",
+      "e": {
+       "over": "misses-the-place",
+       "size": "misses-the-place"
+      }
+     },
+     {
+      "t": "Two equal cones on a playground, one drawn above the other.",
+      "g": "up",
+      "e": {
+       "over": "misses-the-place",
+       "size": "misses-the-place"
+      }
+     },
+     {
+      "t": "Two equal boats on a lake, one just under the far shore.",
+      "g": "up",
+      "e": {
+       "over": "misses-the-place",
+       "size": "misses-the-place"
+      }
+     },
+     {
+      "t": "Two equal mushrooms on a forest floor, one near the top of the floor.",
+      "g": "up",
+      "e": {
+       "over": "misses-the-place",
+       "size": "misses-the-place"
+      }
+     },
+     {
+      "t": "Two equal shells on the sand, one close to the lower edge of the page.",
+      "g": "up",
+      "e": {
+       "over": "misses-the-place",
+       "size": "misses-the-place"
+      }
+     },
+     {
+      "t": "Two equal buckets on a floor, one just below the back wall.",
+      "g": "up",
+      "e": {
+       "over": "misses-the-place",
+       "size": "misses-the-place"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "who-is-nearer",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "near",
+    "items": [
+     {
+      "id": "small",
+      "show": "A small ball covers a part of a big ball.",
+      "a": "The small one",
+      "no": {
+       "The big one": "bigger-is-nearer-always",
+       "You cannot tell": "misses-the-overlap"
+      }
+     },
+     {
+      "id": "clouds",
+      "show": "A wide sky over flat land. One cloud is high up on the page, one just above the horizon.",
+      "a": "The one near the horizon",
+      "no": {
+       "The one high up": "higher-is-farther-always",
+       "Both are equally far": "misses-the-place"
+      }
+     },
+     {
+      "id": "mouse",
+      "show": "A mouse and an elephant are drawn equally big. Neither covers the other.",
+      "a": "The mouse",
+      "no": {
+       "The elephant": "bigger-is-nearer-always",
+       "Neither: they have the same size": "misses-the-size"
+      }
+     },
+     {
+      "id": "sheep",
+      "show": "Two equal sheep stand on a meadow. One is drawn higher on the page.",
+      "a": "Stand farther away",
+      "no": {
+       "Float above the other": "takes-the-page-for-the-place",
+       "Stand closer": "misses-the-place"
+      }
+     },
+     {
+      "id": "kids",
+      "show": "Two friends of the same height are in a picture. One is a thumb high, one a hand high.",
+      "a": "One is farther away.",
+      "no": {
+       "One is a baby.": "takes-the-page-for-the-place",
+       "One is higher up in the air.": "higher-is-farther-always"
+      }
+     },
+     {
+      "id": "fence",
+      "show": "A fence is drawn in front of a horse. You can see the horse only through the slits.",
+      "a": "The fence",
+      "no": {
+       "The horse, because it is bigger": "bigger-is-nearer-always",
+       "Both the same": "misses-the-overlap"
+      }
+     },
+     {
+      "id": "none",
+      "show": "Two circles, equally big, lie side by side on an empty page, with a gap.",
+      "a": "There is no clue.",
+      "no": {
+       "The left one": "takes-the-page-for-the-place",
+       "The right one": "takes-the-page-for-the-place"
+      }
+     },
+     {
+      "id": "against",
+      "show": "A small tree stands low on the page. A big tree of the same kind stands high on the page, on the same meadow.",
+      "a": "They disagree.",
+      "no": {
+       "Both say: the big tree is nearer.": "bigger-is-nearer-always",
+       "Both say: the small tree is nearer.": "higher-is-farther-always"
+      }
+     },
+     {
+      "id": "touch",
+      "show": "You move your hand over a painting of a long road.",
+      "a": "Not at all: it is flat.",
+      "no": {
+       "A little deeper at the far end": "takes-the-page-for-the-place",
+       "As deep as it looks": "takes-the-page-for-the-place"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-clue-at-a-time",
+   "can": "one",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "clue": "overlap",
+      "rule": "all the same size, all with their feet on one line; they may only cover each other"
+     },
+     {
+      "clue": "size",
+      "rule": "you may use bigger and smaller copies; no one covers another, all feet on one line"
+     },
+     {
+      "clue": "place",
+      "rule": "all the same size, no one covers another; only the feet may stand higher or lower"
+     }
+    ]
+   },
+   "materials": "a sheet with a strip of green or gray as the ground | several copies of one simple tree or animal, cut out: some big, some middle, some small",
+   "setup": "today only one clue counts: {clue}",
+   "ask": "say: make a deep picture with this rule: {rule} | then ask somebody: who is nearest? who is farthest? | did they see it as you planned? | then allow a second clue, and ask another person | ask: which clue worked best alone? what happened with two together?",
+   "watch": [
+    {
+     "see": "keeps to the one clue",
+     "means": "can take the clues apart",
+     "next": "ask: which one will you use most in your next picture?"
+    },
+    {
+     "see": "makes a small one and calls it a young one",
+     "means": "a good story, another meaning",
+     "next": "ask: how could one see that it is the same animal, far away?"
+    },
+    {
+     "see": "the viewer says that one floats",
+     "means": "the ground is missing or too narrow",
+     "next": "make the ground strip higher"
+    },
+    {
+     "see": "uses all three at once",
+     "means": "as good pictures do",
+     "next": "take away one: is it still deep?"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "thumb-and-tree",
+   "can": "real",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "two equal benches or two equal trees, one near, one far",
+      "where": "in a park or a yard"
+     },
+     {
+      "thing": "two equal doors, windows or chairs, one near, one far",
+      "where": "in a long hallway or a big room"
+     },
+     {
+      "thing": "one person, first three steps away and then as far as the place allows",
+      "where": "in a park, a yard or a long hallway"
+     }
+    ]
+   },
+   "materials": "your child's own thumb | a scrap of paper to note it",
+   "setup": "stand {where} | choose {thing}",
+   "ask": "bet first: how many times smaller will the far one look? | arm straight, one eye shut, thumb up: how much of the thumb covers the near one, how much the far one? | ask: did it really shrink? | then look at the lower ends: which one is higher in your view? | look for one thing that hides part of another | ask: which of the three clues do you find right here? | draw the two quickly as they look",
+   "watch": [
+    {
+     "see": "surprised by how small the far one is",
+     "means": "the eye knows the real size and hides it",
+     "next": "ask: do you draw it as you know it or as you see it?"
+    },
+    {
+     "see": "measures with a bent arm",
+     "means": "then the thumb covers more or less",
+     "next": "do it again with the arm straight"
+    },
+    {
+     "see": "says that both are the same size",
+     "means": "right in real life",
+     "next": "ask: and on a photo of this place?"
+    },
+    {
+     "see": "cannot find overlap",
+     "means": "stand a little to the side",
+     "next": "now one thing slips behind the other"
+    }
+   ],
+   "safety": "stand where no cars come | never look at the sun"
+  },
+  {
+   "id": "a-picture-that-cannot-be",
+   "can": "trick",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "lie": "the tiny far-away tree covers a part of the big near one"
+     },
+     {
+      "lie": "a fisherman on the near shore, and his line hooks a boat on the horizon"
+     },
+     {
+      "lie": "a bird sits on a near branch and also behind a far hill"
+     }
+    ]
+   },
+   "materials": "paper | a pencil",
+   "setup": "first a normal picture with near and far",
+   "ask": "say: now a picture that lies: {lie} | your child plans it with a quick sketch and then draws it | show it to somebody: what is strange here? | they point to the place | ask your child: which two clues quarrel? | ask: how could you mend it with one change? | for you: artists have drawn such puzzles for fun; it is not a mistake if it is the plan",
+   "watch": [
+    {
+     "see": "can name the two clues",
+     "means": "knows how they work",
+     "next": "ask: could you hide the quarrel so well that people need a minute?"
+    },
+    {
+     "see": "the picture is odd, but nobody finds where",
+     "means": "too much going on",
+     "next": "take away all but the two things"
+    },
+    {
+     "see": "mends it at once out of habit",
+     "means": "likes it to fit",
+     "next": "fine: lay the two versions side by side"
+    },
+    {
+     "see": "draws something impossible in another way",
+     "means": "also good",
+     "next": "ask: is it about near and far, or about something else?"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "pale and bluish far away": "atmospheric-perspective",
+  "lines that meet in a point": "one-point-perspective",
+  "shadow on the ground": "light-and-shadow"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/formal_analysis.html",
+  "https://en.wikipedia.org/wiki/Depth_perception"
+ ]
+}

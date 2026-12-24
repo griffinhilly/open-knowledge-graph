@@ -1,0 +1,184 @@
+{
+ "title": "Feeling angry",
+ "intro": "Anger is a strong feeling, often set off when something seems unfair, hurts or gets in the way, and there is usually a reason for it. Feeling angry does not make a person bad. The feeling is okay, while hurting people or breaking things is not, and slowing down helps anger settle more than hitting or shouting does.",
+ "errors": {},
+ "tasks": {
+  "what-is-it-about": {
+   "title": "What is Pip angry about",
+   "materials": "Toys or folded paper people.",
+   "setup": "Act out what happens: {event}. Then have Pip stamp and growl.",
+   "say": "\"What is Pip angry about? What does Pip want?\" For you to know, a likely answer: {answer}. Other answers with a reason are fine.",
+   "watch": [
+    {
+     "see": "Says what went wrong and what Pip wants.",
+     "means": "Your child sees the reason under the anger.",
+     "next": "Ask, \"Who could Pip tell?\""
+    },
+    {
+     "see": "Says Pip is just angry, or Pip is naughty.",
+     "means": "Your child may see the stamping and miss what came before.",
+     "next": "Act out the first part again and stop before Pip stamps."
+    },
+    {
+     "see": "Says Pip is sad.",
+     "means": "That could be true too. Anger and sadness often mix.",
+     "next": "Say, \"Maybe both. What would help?\""
+    },
+    {
+     "see": "Wants to act it out again and again.",
+     "means": "Your child may be working something out.",
+     "next": "Let your child be Pip."
+    }
+   ],
+   "values": {
+    "Pip waits a long time for the swing | Lulu runs in and takes it": "Pip waits a long time for the swing, and then Lulu runs in and takes it",
+    "Pip wants to pour the milk | a grown-up pours it first": "Pip wants to pour the milk, but a grown-up pours it first",
+    "Pip pulls and pulls at a zipper | it stays stuck": "Pip pulls and pulls at a zipper, but it stays stuck",
+    "Pip draws a picture | Mo scribbles on it": "Pip draws a picture, and then Mo scribbles on it",
+    "Pip waited and lost the turn | Pip wants the turn": "Pip waited and lost the turn, and Pip wants the turn",
+    "Pip did not get to do it | Pip wants to do it alone": "Pip did not get to do it, and wants to do it alone",
+    "nobody did anything wrong; the zipper is in the way | Pip wants it to work, or help": "nobody did anything wrong, and the zipper is in the way. Pip wants it to work, or wants help",
+    "Pip's work is spoiled | Pip wants it left alone": "Pip's work is spoiled, and Pip wants it left alone"
+   }
+  },
+  "stop-the-hit": {
+   "title": "A safe way for Pip",
+   "materials": "A sock on your hand to be Pip.",
+   "setup": "Tell your child what happened: {event}. Speaking as Pip, say, \"I am so angry. I want to {urge}.\"",
+   "say": "As Pip, ask, \"What can I do? No hurting, no breaking. Show me.\" Have Pip copy what your child shows.",
+   "watch": [
+    {
+     "see": "Shows a safe way, such as saying stop, walking away, getting help, squeezing a cushion or breathing slowly.",
+     "means": "Your child has an idea ready for Pip.",
+     "next": "Have Pip try it, then ask for one more."
+    },
+    {
+     "see": "Says, \"Do not be angry.\"",
+     "means": "Your child may think the feeling is the problem.",
+     "next": "Have Pip say, \"I am angry, and that is okay. What can my hands do?\""
+    },
+    {
+     "see": "Tells Pip to hit, kick, bite or throw.",
+     "means": "This is common at this age. It may be a joke or something your child has seen.",
+     "next": "Have Pip say, \"That could hurt someone or break something. What else?\""
+    },
+    {
+     "see": "Tells Pip to shout.",
+     "means": "A strong voice is allowed. Shouting at a person can scare them.",
+     "next": "Have Pip say in a strong voice, to no one, \"I am so angry!\" Then ask, \"What next?\""
+    },
+    {
+     "see": "Has no idea.",
+     "means": "Ideas are hard to find from nothing.",
+     "next": "Show two ways and let your child choose one for Pip."
+    }
+   ]
+  },
+  "words-for-pip": {
+   "title": "Words for Pip",
+   "materials": "Two toys, or a picture book with people in it.",
+   "setup": "Act out what happens: {event}. Pip growls and has no words yet.",
+   "say": "\"Pip needs words. Can you be Pip's voice?\" A strong voice is fine. For you to know, one way to say it is {words}",
+   "watch": [
+    {
+     "see": "Says what is wrong or what Pip wants.",
+     "means": "Your child is turning anger into words others can use.",
+     "next": "Have the other toy listen and answer."
+    },
+    {
+     "see": "Says only stop or no.",
+     "means": "It is short and clear, and it works well.",
+     "next": "Add, \"Because...\" and let your child finish."
+    },
+    {
+     "see": "Calls names.",
+     "means": "Your child has the anger, but not yet the message.",
+     "next": "Ask, \"What does Pip want them to do?\""
+    },
+    {
+     "see": "Growls along.",
+     "means": "Your child is joining in the feeling first.",
+     "next": "Growl together once, then say one sentence for Pip."
+    },
+    {
+     "see": "Makes Pip grab or hit.",
+     "means": "Hands are faster than words.",
+     "next": "Start again. Have Pip hold both hands still while you both say it."
+    }
+   ],
+   "values": {
+    "I am angry; I was using that; please give it back": "\"I am angry. I was using that. Please give it back.\"",
+    "stop; I do not like that": "\"Stop. I do not like that.\"",
+    "I am angry; I wanted to hear the end": "\"I am angry. I wanted to hear the end.\"",
+    "I am angry; I want to play too": "\"I am angry. I want to play too.\""
+   }
+  },
+  "after-the-storm": {
+   "title": "After the angry moment",
+   "materials": "Two toys, plus blocks or paper for the story.",
+   "setup": "Tell the story: Pip was very angry and {did}. Now Pip is calm, and {now}. Speaking as Pip, ask, \"Am I bad?\"",
+   "say": "\"What can we tell Pip?\" Then ask, \"What could Pip do now?\" Let your child use the toys to show it.",
+   "watch": [
+    {
+     "see": "Tells Pip something kind, or finds a way to mend it.",
+     "means": "Your child sees that a person can put things right.",
+     "next": "Act out the ending."
+    },
+    {
+     "see": "Says Pip is bad.",
+     "means": "Your child may have heard this said, or felt it.",
+     "next": "Tell Pip, \"You are not bad. You did a thing that hurt. You can help now.\""
+    },
+    {
+     "see": "Makes Pip say sorry.",
+     "means": "Saying sorry is one way.",
+     "next": "Ask, \"Is there also something Pip could do?\""
+    },
+    {
+     "see": "Leaves the toys.",
+     "means": "That is enough for now.",
+     "next": "Finish the story in one line: \"Pip came back and helped.\""
+    }
+   ]
+  },
+  "slow-moves": {
+   "title": "Slow moves to try",
+   "materials": "A tissue and a cushion.",
+   "setup": "Pick a calm moment {place}. Do not start this while your child is angry.",
+   "say": "\"Here is something to try when we feel angry.\" Do this together three times: {move}. Then ask, \"Keep this one, or try another?\"",
+   "watch": [
+    {
+     "see": "Likes it.",
+     "means": "Your child has one more thing to use.",
+     "next": "Use it yourself when you feel cross, and say that you are."
+    },
+    {
+     "see": "Does it fast or wildly.",
+     "means": "Your child is having fun.",
+     "next": "That is fine. Do one very slow one at the end."
+    },
+    {
+     "see": "Does not want to.",
+     "means": "Not every idea suits every child.",
+     "next": "Ask what your child would like, such as a drink, a hug or a quiet place."
+    },
+    {
+     "see": "Will not use it when really angry.",
+     "means": "This is normal. It is hard to do in the middle of anger.",
+     "next": "Stay near, keep everyone safe and say little. Talk later."
+    },
+    {
+     "see": "Anger often ends with someone hurt, or you feel you cannot manage.",
+     "means": "You do not have to do this alone.",
+     "next": "If someone may get hurt now, move everyone apart, put your child somewhere safe, step away for a moment and call someone you trust. Call emergency services if anyone is in danger. Later, talk to your child's doctor."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "There is no score. Choose what suits your child, and keep the tissue out of the mouth."
+  }
+ }
+}

@@ -1,0 +1,407 @@
+{
+ "topic": "describing-2d-shapes",
+ "understand": {
+  "words": "side = straight part of the edge | corner = point where two sides meet",
+  "enough": "a good description fits the shape you mean and shuts out the others",
+  "shared": "different shapes can share some parts"
+ },
+ "can": {
+  "words": {
+   "claim": "recognize",
+   "does": "tells a side from a corner while moving round a shape"
+  },
+  "fit": {
+   "claim": "recognize",
+   "does": "finds every shape that fits a clue"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "says one way two shapes are alike and one way they differ"
+  },
+  "ask": {
+   "claim": "explain",
+   "does": "asks for the one fact that settles which shape it is"
+  },
+  "phone": {
+   "claim": "transfer",
+   "does": "describes the outline of a real thing, odd parts too"
+  }
+ },
+ "errors": {
+  "ignores-the-clue": {
+   "looks": "taps a shape that does not fit the clue",
+   "suggests": "may be choosing shapes they like or know, or may have lost the clue",
+   "next": "one shape at a time: say the clue again, touch each side or corner; does it fit?"
+  },
+  "usual-look-only": {
+   "looks": "leaves out a shape that fits, because it is turned, slanted, stretched or an oval",
+   "suggests": "may expect a shape to look the way it does in most books",
+   "next": "put a plain shape and an odd one that fits side by side: does the clue fit both?"
+  },
+  "missed-a-plain-one": {
+   "looks": "leaves out an ordinary shape that fits",
+   "suggests": "may have stopped after finding one or two",
+   "next": "say: every one that fits; look along each row again"
+  }
+ },
+ "tasks": [
+  {
+   "id": "walk-the-shape",
+   "can": "words",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "line": [
+      "paper tape on the floor",
+      "chalk on the ground outside",
+      "scarves or towels rolled into straight lines"
+     ]
+    },
+    "rows": [
+     {
+      "shape": "a triangle",
+      "n": "3"
+     },
+     {
+      "shape": "a square",
+      "n": "4"
+     },
+     {
+      "shape": "a long rectangle",
+      "n": "4"
+     },
+     {
+      "shape": "a shape with five straight sides",
+      "n": "5"
+     }
+    ]
+   },
+   "materials": "{line}",
+   "setup": "{shape} on the floor or ground, big enough for a step or two along each side",
+   "ask": "ask child to walk all the way round | say side while walking along, corner at each turn | then: how many sides? how many corners? | answer: {n} sides, {n} corners",
+   "watch": [
+    {
+     "see": "right word in the right place, both counts right",
+     "means": "may tell the two words apart",
+     "next": "stand on a corner: how many sides meet here?"
+    },
+    {
+     "see": "mixes the two words",
+     "means": "words may be new",
+     "next": "walk with a hand on the side; stop and turn at each corner"
+    },
+    {
+     "see": "one too many",
+     "means": "may have counted the start twice",
+     "next": "put a sock where the walk starts"
+    },
+    {
+     "see": "runs, or jumps across",
+     "means": "movement is the fun part",
+     "next": "one free run, then one slow walk with words"
+    }
+   ],
+   "safety": "clear floor, non-slip feet | tape and chalk pieces: choking risk under 3 or if child mouths things | lift tape afterwards | scarves: never around a neck, put away after | outside: away from cars and driveways; sun can make pavement hot enough to burn: test with the back of your hand"
+  },
+  {
+   "id": "all-that-fit",
+   "can": "fit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "clue": "It has 3 corners",
+      "ans": "both triangles"
+     },
+     {
+      "clue": "It has 4 corners",
+      "ans": "the square and the long rectangle"
+     },
+     {
+      "clue": "It has no corners",
+      "ans": "the circle and the oval"
+     },
+     {
+      "clue": "It has 4 sides, all the same length",
+      "ans": "the square only"
+     },
+     {
+      "clue": "It has more than 3 corners",
+      "ans": "the square, the long rectangle and the one with five sides"
+     }
+    ]
+   },
+   "materials": "seven paper shapes, one color: circle, oval, tall thin triangle, low wide triangle, square, long rectangle, shape with five straight sides",
+   "setup": "all seven spread out, turned all ways",
+   "ask": "say: find every shape that fits. {clue} | wait until child says done | then: how do you know? | answer: {ans}",
+   "watch": [
+    {
+     "see": "finds them all, checks by sides or corners",
+     "means": "may use the clue, not the look",
+     "next": "child gives a clue, adult finds them"
+    },
+    {
+     "see": "finds some, then stops",
+     "means": "may think only one can be right, or go for the usual look",
+     "next": "ask: could any other shape fit too?"
+    },
+    {
+     "see": "takes one that does not fit",
+     "means": "may go by the general look",
+     "next": "test it against the clue: touch each side or corner"
+    },
+    {
+     "see": "takes them all",
+     "means": "may not have caught the clue",
+     "next": "hold up one shape at a time: does it fit?"
+    }
+   ],
+   "safety": "adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "alike-and-not-alike",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a square",
+      "b": "a long rectangle",
+      "same": "4 sides and 4 corners",
+      "diff": "all the sides of the square are the same length",
+      "help": "count the corners on both; what do you find?"
+     },
+     {
+      "a": "a tall thin triangle",
+      "b": "a low wide triangle",
+      "same": "3 sides and 3 corners",
+      "diff": "how long the sides are, how sharp the corners are",
+      "help": "count the corners on both; what do you find?"
+     },
+     {
+      "a": "a circle",
+      "b": "an oval",
+      "same": "curved all round, no corners",
+      "diff": "the oval is longer one way",
+      "help": "feel all round both; any corners?"
+     },
+     {
+      "a": "a triangle",
+      "b": "a square",
+      "same": "straight sides, and corners",
+      "diff": "3 of each on one, 4 of each on the other",
+      "help": "run a finger along the sides of both; straight or curved?"
+     },
+     {
+      "a": "a circle",
+      "b": "a square",
+      "same": "both are closed: the line has no gap",
+      "diff": "the square has straight sides and corners, the circle has none",
+      "help": "run a finger all round both; does the line come back to where it started?"
+     }
+    ]
+   },
+   "materials": "{a} | {b} | both the same color, cut from paper",
+   "setup": "side by side in front of child",
+   "ask": "ask: tell me something that is the same about these two | then: tell me something that is different | many answers are right, such as: same: {same}; different: {diff}",
+   "watch": [
+    {
+     "see": "gives one of each, about sides or corners",
+     "means": "may look at parts of both shapes",
+     "next": "ask for one more of each"
+    },
+    {
+     "see": "gives only differences",
+     "means": "different is easier to see",
+     "next": "ask: {help}"
+    },
+    {
+     "see": "says one is bigger, or looks like a roof or a door",
+     "means": "true, or a good likeness | not yet about the parts",
+     "next": "say yes; then ask about sides"
+    },
+    {
+     "see": "only names them",
+     "means": "may think the name tells it all",
+     "next": "ask: how would you know, if you had no name for it?"
+    }
+   ],
+   "safety": "adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "ask-the-toy",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a triangle",
+      "y": "a square",
+      "vague": "It has corners",
+      "good": "how many corners does it have?"
+     },
+     {
+      "x": "a long rectangle",
+      "y": "an oval",
+      "vague": "It is longer one way",
+      "good": "does it have corners?"
+     },
+     {
+      "x": "a circle",
+      "y": "an oval",
+      "vague": "It is curved all round",
+      "good": "is it longer one way?"
+     },
+     {
+      "x": "a square",
+      "y": "a long rectangle",
+      "vague": "It has 4 corners",
+      "good": "are all the sides the same length?"
+     }
+    ]
+   },
+   "materials": "{x} and {y}, cut from paper of the same color, about the same size | a soft toy",
+   "setup": "both shapes in front of child | adult knows the secret: the toy is thinking of {x}",
+   "ask": "toy says: I am thinking of one of these. {vague} | ask child: does that tell you which? what could you ask the toy? | rule: no pointing, no names of shapes | toy answers truly | a question that works: {good}",
+   "watch": [
+    {
+     "see": "asks about sides, corners, or longer one way",
+     "means": "may know which fact tells them apart",
+     "next": "take away the shapes; toy gives two clues only"
+    },
+    {
+     "see": "picks one straight away",
+     "means": "may not see that the clue fits both",
+     "next": "test the clue on the other shape too"
+    },
+    {
+     "see": "asks is it this one, or does it look like an egg or a door",
+     "means": "finds out | by pointing or by a likeness, not yet by the parts",
+     "next": "answer truly; then ask: what about its sides or its corners?"
+    },
+    {
+     "see": "asks about color or size",
+     "means": "a real question | does not settle it here, because both are cut alike",
+     "next": "toy says: they are alike in that; ask something else"
+    }
+   ],
+   "safety": "adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "shape-on-the-phone",
+   "can": "phone",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a round plate, seen from above",
+      "parts": "curved all round, no corners"
+     },
+     {
+      "thing": "a long envelope, flap closed",
+      "parts": "4 straight sides, 4 corners, longer one way"
+     },
+     {
+      "thing": "a slice of bread",
+      "parts": "usually a flat bottom and curved parts at the top; look at yours"
+     },
+     {
+      "thing": "a phone or tablet, switched off",
+      "parts": "4 straight sides; the corners are often rounded"
+     },
+     {
+      "thing": "a paper pizza slice, cut from a circle",
+      "parts": "2 straight sides, 1 curved part, 3 corners"
+     }
+    ]
+   },
+   "materials": "{thing} | something to use as a pretend phone",
+   "setup": "both look at {thing} | adult turns away with the phone, plays a friend who cannot see it",
+   "ask": "say: tell me about the shape of its outline, so I can draw it | adult draws only what is said | compare | parts: {parts}",
+   "watch": [
+    {
+     "see": "tells sides and corners, or that there are none",
+     "means": "may use the words for real things",
+     "next": "ask which part was hardest to tell"
+    },
+    {
+     "see": "says what it is for, or its name",
+     "means": "telling about the thing, not the shape",
+     "next": "adult: I have never seen one; are there corners?"
+    },
+    {
+     "see": "notices a part that is not like a paper shape",
+     "means": "careful looking | real things often have rounded corners or bumps",
+     "next": "ask for words for that part; any clear words will do"
+    },
+    {
+     "see": "points",
+     "means": "may forget that adult cannot see",
+     "next": "say: I am on the phone; use words"
+    }
+   ],
+   "safety": "thing with no sharp edges | plate that does not break"
+  },
+  {
+   "id": "tap-all-that-fit",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "shapeClue",
+   "params": {
+    "clues": [
+     "corners4",
+     "corners0",
+     "straight"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "all-sides-the-same",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "shapeClue",
+   "params": {
+    "clues": [
+     "equal"
+    ]
+   },
+   "items": 5
+  }
+ ],
+ "left_out": {
+  "counting parts, building, cutting off a corner, a shape in a bag": "shape-attributes-2d",
+  "naming shapes": "recognizing-2d-shapes",
+  "whether a circle has one side or none": "people use the word in different ways | cards say no straight sides"
+ }
+}

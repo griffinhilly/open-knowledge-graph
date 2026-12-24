@@ -1,0 +1,11 @@
+{
+ "id": "caulking-and-weatherstripping",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Yes, if you use silicone caulk\"",
+   "new": "    - \"Yes, if you use a silicone caulk\"",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

@@ -30,11 +30,22 @@ status: validated
 Basic 3D shapes include the sphere, cube, cylinder, and cone. Children learn to name these shapes and identify real-world objects that have these forms (a ball is a sphere, a can is a cylinder). Distinguishing 3D from 2D shapes — solid vs. flat — builds spatial awareness.
 
 ## How It's Best Learned
-Use actual 3D solid blocks or everyday objects. Connect to 2D shapes: 'The flat face of a cylinder is a circle.' Have children roll, stack, and sort solids to explore their properties.
+You need a ball, a full can, a cube-shaped block or box, and a paper cone. To make it, roll stiff paper, tape the seam, cut the wide end level so the cone stands up straight, then tape on a paper circle. An adult does the cutting. Choose things too big to swallow, with no sharp can edges.
+
+1. Hold and turn each solid and say its name: sphere, cylinder, cube, cone. Start with the ball and the block.
+2. Put a paper circle by the ball and a paper square by the block. Ask for one by name.
+3. Guess, then push gently: which rolls and which slides? The can does both, depending on how it lies. The cone rolls around in a curve.
+4. Feel one solid in a cloth bag, never plastic, and find its match on the table.
+5. Draw around one end. A can leaves a circle and a cube leaves a square.
+6. Compare a tall can with a short wide can. Both are cylinders.
+
+If your child says square for the cube, roll or stack it. A square is one side of it, and the whole thing is a cube. If your child puts the cone with the cans because of its round end, feel the other end and ask, flat or point?
 
 ## Common Misconceptions
-- Calling a cube a 'square' — children need explicit vocabulary for 3D vs. 2D.
-- Confusing a sphere with a circle because both look round.
+- Your child calls a cube a square, or a ball a circle, because of the flat shape seen in it. Say that a square is one side and the whole thing is a cube. A flat picture of a cube may fairly be called a square.
+- Your child puts a cone with the cylinders because both have a circle. Compare both ends.
+- Your child thinks a short wide can is not a cylinder because it does not look like a tall one. Count the flat ends on both.
+- Your child calls every box a cube. A cube has the same length every way, and a cereal box does not.
 
 ## Questions
 
@@ -42,7 +53,7 @@ Use actual 3D solid blocks or everyday objects. Connect to 2D shapes: 'The flat 
 - question: "A student picks up a block shaped like a dice and calls it a 'square.' What is the correct name, and why is 'square' wrong?"
   type: multiple-choice
   options:
-    - "Cube — 'square' names a flat 2D shape, but this object is solid and takes up space"
+    - "Cube — a square is flat, but this block is solid"
     - "Rectangle — because it has four sides just like a square"
     - "Circle — because the corners are rounded when you roll it"
     - "Square is fine — 2D and 3D names for the same shape are interchangeable"
@@ -57,12 +68,12 @@ Use actual 3D solid blocks or everyday objects. Connect to 2D shapes: 'The flat 
     - "Cylinder"
     - "Cube"
   answer: 2
-  explanation: "A cylinder has two flat circular ends (top and bottom) connected by a curved side — like a soup can or a toilet paper roll. A cone has only ONE flat circular face (the base) and tapers to a point. A sphere has no flat faces at all. A cube has six flat square faces."
+  explanation: "A cylinder has two flat circular ends (top and bottom) connected by a curved side — like a full soup can or a round block. A tube is a cylinder shape with open ends. A cone has only ONE flat circular face (the base) and tapers to a point. A sphere has no flat faces at all. A cube has six flat square faces."
 
 - question: "A sphere and a circle are the same shape — 'sphere' is just the math word for a perfectly round circle."
   type: true-false
   answer: false
-  explanation: "A sphere and a circle are fundamentally different: a circle is a flat, 2D shape (like a drawing on paper), while a sphere is a solid, 3D object (like a ball) that takes up space. They look similar when you look at a sphere straight on, which is why children often confuse them. The key test: can you hold it and turn it in your hands? A circle cannot be held — it has no depth. A sphere can."
+  explanation: "A sphere and a circle are fundamentally different: a circle is a flat, 2D shape (like a drawing on paper), while a sphere is a solid, 3D object (like a ball) that takes up space. They look similar when you look at a sphere straight on, which is why children often confuse them. The key test: is it round every way, or flat? A paper circle is a thin stand-in for a true circle, which is flat like a drawing. A true circle cannot be round every way — it has no depth. A sphere can."
 
 - question: "A cube has six flat faces, and each face is shaped like a square."
   type: true-false
@@ -79,8 +90,8 @@ Use actual 3D solid blocks or everyday objects. Connect to 2D shapes: 'The flat 
 
 You already know flat shapes like circles, squares, and triangles. Flat shapes have two dimensions — length and width. **3D shapes** are different: they also have height, so they take up space. You can hold them, stack them, and roll them. The word "3D" means three dimensions — length, width, *and* height.
 
-There are four basic 3D shapes to know. A **sphere** is perfectly round in every direction — like a basketball or a marble. Every point on its surface is the same distance from its center. A **cube** has six flat square faces, all the same size — like a dice or a building block. A **cylinder** has two flat circular ends connected by a curved side — like a soup can or a toilet paper roll. A **cone** has one flat circular base at the bottom and comes to a point at the top — like an ice cream cone or a party hat.
+There are four basic 3D shapes to know. A **sphere** is perfectly round in every direction — like a basketball or a marble. Every point on its surface is the same distance from its center. A **cube** has six flat square faces, all the same size — like a die, or a building block that is the same length every way. A **cylinder** has two flat circular ends connected by a curved side — like a full can or a round block. A **cone** has one flat circular base at the bottom and comes to a point at the top — like an ice cream cone or a party hat.
 
 You can connect 3D shapes to the flat shapes you already know. The flat face of a cylinder is a circle. The face of a cube is a square. If you traced the bottom of a cone on paper, you'd draw a circle. 3D shapes have 2D shapes hiding on their surfaces.
 
-The easiest way to learn these shapes is to find them in the real world: a ball is a sphere, a can is a cylinder, a box is a cube, a traffic cone is a cone. When you see one of these objects, name its shape out loud. The more times you practice matching the name to the shape, the easier it becomes to remember.
+The easiest way to learn these shapes is to find them in the real world: a ball is a sphere, a can is a cylinder, a box with six equal square sides is a cube, a party hat is a cone. Most boxes, such as a cereal box, are longer one way, so they are not cubes. When you see one of these objects, name its shape out loud. The more times you practice matching the name to the shape, the easier it becomes to remember.

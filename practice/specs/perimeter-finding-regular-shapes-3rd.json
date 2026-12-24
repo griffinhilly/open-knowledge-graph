@@ -1,0 +1,574 @@
+{
+ "topic": "perimeter-finding-regular-shapes-3rd",
+ "understand": {
+  "twice": "in a rectangle each length comes twice, so 2 × (length + width)",
+  "equal": "when all sides are equal, times does it: 4 × side for a square, 6 × side for a hexagon with equal sides",
+  "joined": "where two shapes touch, the shared sides are inside and no longer count",
+  "grow": "making every side twice as long makes the way around twice as long",
+  "unit": "the way around is a length, not a number of squares"
+ },
+ "can": {
+  "rect": {
+   "claim": "produce",
+   "does": "finds the way around a rectangle with larger numbers"
+  },
+  "equal": {
+   "claim": "recognize",
+   "does": "finds the way around shapes with equal sides"
+  },
+  "back": {
+   "claim": "produce",
+   "does": "finds a side from the way around"
+  },
+  "joined": {
+   "claim": "transfer",
+   "does": "finds the way around shapes that were joined or changed"
+  },
+  "rules": {
+   "claim": "explain",
+   "does": "explains why several ways of working it out give the same answer, and which one does not"
+  },
+  "string": {
+   "claim": "transfer",
+   "does": "shares one string among 3, 4 or 6 equal sides"
+  }
+ },
+ "errors": {
+  "repeats-a-number": {
+   "looks": "types a number that is already in the question",
+   "suggests": "may not know how to begin, or tapped too fast",
+   "next": "draw it, then read the question again"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a choice that does not fit",
+   "suggests": "may be guessing",
+   "next": "work this one out together on paper"
+  },
+  "fills-it-instead": {
+   "looks": "gives the number of squares inside",
+   "suggests": "may mix up the way around and the space inside",
+   "next": "run a finger along the edge, once around"
+  },
+  "adds-two-sides": {
+   "looks": "adds two sides only",
+   "suggests": "may stop halfway around",
+   "next": "put a finger on a corner and go on until you are back there"
+  },
+  "takes-one-side-only": {
+   "looks": "takes the known side away once, not twice",
+   "suggests": "may forget the side across from it",
+   "next": "write the known number on both sides"
+  },
+  "forgets-to-halve": {
+   "looks": "gives both missing sides together",
+   "suggests": "may forget that two sides are missing",
+   "next": "ask: how many sides share what is left?"
+  },
+  "stops-at-half-the-way": {
+   "looks": "gives half the way around",
+   "suggests": "took the first step of two",
+   "next": "half the way is one long and one short side"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a number that is close",
+   "suggests": "may take the wrong number of sides, or slip in multiplying",
+   "next": "count the sides, then add them one by one"
+  },
+  "counts-the-hidden-sides": {
+   "looks": "counts sides that touch inside",
+   "suggests": "may add the ways around of the parts",
+   "next": "draw it, go around the outside with a finger"
+  },
+  "forgets-one-step": {
+   "looks": "stops before the last step, or leaves out a detail of the story",
+   "suggests": "may read too fast",
+   "next": "read the story again and ask: what exactly do we want to know?"
+  },
+  "doubles-one-part-only": {
+   "looks": "changes too few or too many sides",
+   "suggests": "may not see how often a length comes in a rectangle",
+   "next": "draw old and new, mark what was added"
+  },
+  "halves-the-way-around": {
+   "looks": "thinks half the shape has half the way around",
+   "suggests": "may forget the new edge made by the cut",
+   "next": "cut a paper square and measure one half"
+  },
+  "takes-away-instead": {
+   "looks": "takes 4 away instead of sharing by 4",
+   "suggests": "may choose the wrong step",
+   "next": "ask: how many sides share the ribbon?"
+  },
+  "mixes-up-sides-and-length": {
+   "looks": "mixes up how many sides and how long",
+   "suggests": "may swap the two numbers",
+   "next": "divide for each shape and write it down"
+  }
+ },
+ "tasks": [
+  {
+   "id": "larger-rectangles",
+   "can": "rect",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "rect",
+   "params": {
+    "asks": [
+     "around"
+    ],
+    "as": [
+     "sides"
+    ],
+    "side": [
+     8,
+     25
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "all-sides-equal",
+   "can": "equal",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "params": {
+    "ask": "reg",
+    "pairs": [
+     {
+      "q": "a triangle with 3 equal sides of 7 inches",
+      "a": "21 inches",
+      "near": [
+       "28 inches",
+       "35 inches",
+       "42 inches"
+      ]
+     },
+     {
+      "q": "a triangle with 3 equal sides of 5 inches",
+      "a": "15 inches",
+      "near": [
+       "20 inches",
+       "25 inches"
+      ]
+     },
+     {
+      "q": "a triangle with 3 equal sides of 9 inches",
+      "a": "27 inches",
+      "near": [
+       "36 inches",
+       "45 inches",
+       "54 inches"
+      ]
+     },
+     {
+      "q": "a triangle with 3 equal sides of 11 inches",
+      "a": "33 inches",
+      "near": [
+       "44 inches",
+       "66 inches"
+      ]
+     },
+     {
+      "q": "a square with sides of 5 inches",
+      "a": "20 inches",
+      "near": [
+       "15 inches",
+       "25 inches"
+      ]
+     },
+     {
+      "q": "a square with sides of 6 inches",
+      "a": "24 inches",
+      "near": [
+       "36 inches"
+      ]
+     },
+     {
+      "q": "a square with sides of 7 inches",
+      "a": "28 inches",
+      "near": [
+       "21 inches",
+       "35 inches",
+       "42 inches"
+      ]
+     },
+     {
+      "q": "a square with sides of 8 inches",
+      "a": "32 inches",
+      "near": [
+       "24 inches",
+       "48 inches"
+      ]
+     },
+     {
+      "q": "a square with sides of 9 inches",
+      "a": "36 inches",
+      "near": [
+       "27 inches",
+       "45 inches",
+       "54 inches"
+      ]
+     },
+     {
+      "q": "a square with sides of 11 inches",
+      "a": "44 inches",
+      "near": [
+       "33 inches",
+       "66 inches"
+      ]
+     },
+     {
+      "q": "a pentagon with 5 equal sides of 5 inches",
+      "a": "25 inches",
+      "near": [
+       "15 inches",
+       "20 inches"
+      ]
+     },
+     {
+      "q": "a pentagon with 5 equal sides of 9 inches",
+      "a": "45 inches",
+      "near": [
+       "27 inches",
+       "36 inches",
+       "54 inches"
+      ]
+     },
+     {
+      "q": "a pentagon with 5 equal sides of 10 inches",
+      "a": "50 inches",
+      "near": []
+     },
+     {
+      "q": "a pentagon with 5 equal sides of 7 inches",
+      "a": "35 inches",
+      "near": [
+       "21 inches",
+       "28 inches",
+       "42 inches"
+      ]
+     },
+     {
+      "q": "a hexagon with 6 equal sides of 7 inches",
+      "a": "42 inches",
+      "near": [
+       "21 inches",
+       "28 inches",
+       "35 inches"
+      ]
+     },
+     {
+      "q": "a hexagon with 6 equal sides of 8 inches",
+      "a": "48 inches",
+      "near": [
+       "32 inches"
+      ]
+     },
+     {
+      "q": "a hexagon with 6 equal sides of 9 inches",
+      "a": "54 inches",
+      "near": [
+       "27 inches",
+       "36 inches",
+       "45 inches"
+      ]
+     },
+     {
+      "q": "a hexagon with 6 equal sides of 11 inches",
+      "a": "66 inches",
+      "near": [
+       "33 inches",
+       "44 inches"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "back-to-the-side",
+   "can": "back",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "missingSide",
+   "params": {
+    "side": [
+     8,
+     25
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "joined-cut-and-changed",
+   "can": "joined",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "j",
+    "items": [
+     {
+      "id": "two",
+      "show": "Two squares with sides of 5 inches are pushed together to make a rectangle.",
+      "a": "30 inches",
+      "no": {
+       "40 inches": "counts-the-hidden-sides",
+       "50 inches": "fills-it-instead"
+      }
+     },
+     {
+      "id": "gate",
+      "show": "A square garden has sides of 6 feet. A gate 2 feet wide needs no fence.",
+      "a": "22 feet",
+      "no": {
+       "24 feet": "forgets-one-step",
+       "36 feet": "fills-it-instead"
+      }
+     },
+     {
+      "id": "dbl",
+      "show": "A square has sides of 3 inches. Every side is made twice as long.",
+      "a": "24 inches",
+      "no": {
+       "12 inches": "forgets-one-step",
+       "18 inches": "doubles-one-part-only"
+      }
+     },
+     {
+      "id": "laps",
+      "show": "A field is 40 yards long and 20 yards wide. Kim runs around it twice.",
+      "a": "240 yards",
+      "no": {
+       "120 yards": "forgets-one-step",
+       "800 yards": "fills-it-instead"
+      }
+     },
+     {
+      "id": "rib",
+      "show": "A ribbon 28 inches long goes once around a square card, with nothing left over.",
+      "a": "7 inches",
+      "no": {
+       "14 inches": "forgets-one-step",
+       "24 inches": "takes-away-instead"
+      }
+     },
+     {
+      "id": "wide",
+      "show": "A rectangle is 8 inches long and 3 wide. It is made 1 inch longer. The width stays.",
+      "a": "2 inches",
+      "no": {
+       "1 inch": "doubles-one-part-only",
+       "4 inches": "doubles-one-part-only"
+      }
+     },
+     {
+      "id": "three",
+      "show": "Three squares with sides of 2 inches lie in a row and touch, making a rectangle.",
+      "a": "16 inches",
+      "no": {
+       "24 inches": "counts-the-hidden-sides",
+       "12 inches": "fills-it-instead"
+      }
+     },
+     {
+      "id": "cut",
+      "show": "A square with sides of 8 inches is cut into two equal rectangles.",
+      "a": "24 inches",
+      "no": {
+       "16 inches": "halves-the-way-around",
+       "32 inches": "forgets-one-step"
+      }
+     },
+     {
+      "id": "lace",
+      "show": "A tablecloth is 5 feet long and 4 feet wide. Lace goes along the two long sides only.",
+      "a": "10 feet",
+      "no": {
+       "18 feet": "forgets-one-step",
+       "20 feet": "fills-it-instead"
+      }
+     },
+     {
+      "id": "hex",
+      "show": "A hexagon and a square both have a way around of 24 inches. In each one all sides are equal.",
+      "a": "the square, 6 inches each",
+      "no": {
+       "the hexagon, 6 inches each": "mixes-up-sides-and-length",
+       "Both have sides of 4 inches.": "mixes-up-sides-and-length"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-ways-work",
+   "can": "rules",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "way": "7 + 4 + 7 + 4",
+      "ans": "works: every side in order"
+     },
+     {
+      "way": "2 × 7 + 2 × 4",
+      "ans": "works: two long sides and two short ones"
+     },
+     {
+      "way": "2 × (7 + 4)",
+      "ans": "works: one long and one short side are half the way, taken twice"
+     },
+     {
+      "way": "2 × 7 + 4",
+      "ans": "does not work: one short side is missing; it gives 18"
+     },
+     {
+      "way": "7 × 4",
+      "ans": "does not work: that counts the squares inside, 28; it would also be the way around a square with sides of 7"
+     },
+     {
+      "way": "4 × 7",
+      "ans": "does not work: that is the way around a square with sides of 7, 28; it also counts the squares inside"
+     }
+    ]
+   },
+   "materials": "paper | ruler with centimeters | two colors",
+   "setup": "draw a rectangle 7 cm long and 4 cm wide | write beside it: {way}",
+   "ask": "say: somebody finds the way around like this: {way} | ask: does it work for this rectangle? show me on the drawing where each number is | answer: {ans} | the way around is 22 cm | then: would it work for every rectangle?",
+   "watch": [
+    {
+     "see": "points to a side for every number",
+     "means": "may see the sum in the drawing",
+     "next": "ask: and which way is quickest for a square?"
+    },
+    {
+     "see": "works out the number and compares it with 22",
+     "means": "a fair test for this one",
+     "next": "ask: is one rectangle enough to be sure?"
+    },
+    {
+     "see": "says yes or no without the drawing",
+     "means": "may be guessing",
+     "next": "color a side for each number that is used"
+    },
+    {
+     "see": "mixes up the way around and the squares inside",
+     "means": "very common",
+     "next": "run a finger along the edge: that is what we want"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-string-three-shapes",
+   "can": "string",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "24",
+      "a": "8",
+      "b": "6",
+      "c": "4"
+     },
+     {
+      "s": "36",
+      "a": "12",
+      "b": "9",
+      "c": "6"
+     },
+     {
+      "s": "48",
+      "a": "16",
+      "b": "12",
+      "c": "8"
+     },
+     {
+      "s": "60",
+      "a": "20",
+      "b": "15",
+      "c": "10"
+     }
+    ]
+   },
+   "materials": "string | ruler or tape measure with centimeters | tape to hold the corners | felt pen | blunt scissors",
+   "setup": "cut a string {s} cm long",
+   "ask": "say: this string goes once around a shape with all sides equal | ask: how long is each side if the shape has 3 sides? 4? 6? work it out first | then choose one, pull the string straight along the ruler and mark it with a felt pen after every side | 3 or 4 sides: lay it as a shape, a bit of tape at each corner | 6 sides: count the marked pieces, no need to lay it | answer: {a} cm, {b} cm, {c} cm | ask: what happens to the sides when there are more of them?",
+   "watch": [
+    {
+     "see": "divides the string by the number of sides",
+     "means": "may see the way around as equal shares",
+     "next": "ask: how many sides if each is 2 cm long?"
+    },
+    {
+     "see": "tries by laying the string, no reckoning",
+     "means": "a good way to find out",
+     "next": "ask: could you have known before?"
+    },
+    {
+     "see": "takes the same length for all three shapes",
+     "means": "may think that the same string gives the same sides",
+     "next": "count the sides: how many must share the string?"
+    },
+    {
+     "see": "the ends do not quite meet",
+     "means": "string stretches and corners eat a little",
+     "next": "a few millimeters do not matter"
+    }
+   ],
+   "safety": "string never around a neck; put it away after | blunt scissors, used sitting down | marker caps and tape bits: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "squared paper, measuring, cutting bites, same fence": "perimeter-finding-3rd",
+  "edge or inside": "perimeter-finding-3rd"
+ },
+ "sources": [
+  "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=57309&section=3"
+ ],
+ "lines": {
+  "j.two": "How long is the way around the rectangle?",
+  "j.two.why": "six sides of 5 inches are on the outside; the two that touch are inside",
+  "j.gate": "How much fence is needed?",
+  "j.gate.why": "4 × 6 = 24, less 2 for the gate",
+  "j.dbl": "How long is the way around now?",
+  "j.dbl.why": "sides of 6 inches: 4 × 6 = 24, twice the old 12",
+  "j.laps": "How far does Kim run?",
+  "j.laps.why": "once around is 40 + 20 + 40 + 20 = 120; twice is 240",
+  "j.rib": "How long is one side of the card?",
+  "j.rib.why": "four equal sides share 28: 28 ÷ 4 = 7",
+  "j.wide": "How much does the way around grow?",
+  "j.wide.why": "the length comes twice, so 1 inch more on two sides",
+  "j.three": "How long is the way around the rectangle?",
+  "j.three.why": "the rectangle is 6 inches by 2: 6 + 2 + 6 + 2 = 16",
+  "j.cut": "How long is the way around one of them?",
+  "j.cut.why": "each is 8 inches by 4: 8 + 4 + 8 + 4 = 24, more than half of 32",
+  "j.lace": "How much lace is needed?",
+  "j.lace.why": "two sides of 5 feet",
+  "j.hex": "Which has the longer sides?",
+  "j.hex.why": "square: 24 ÷ 4 = 6; hexagon: 24 ÷ 6 = 4; fewer sides, longer ones",
+  "reg": "How long is the way around?",
+  "reg.why": "all sides are equal, so take the number of sides times the length of one"
+ }
+}

@@ -1,0 +1,325 @@
+{
+ "topic": "simple-ab-patterns",
+ "understand": {
+  "choose-two": "to make this kind of pattern: choose two different things, then let them take turns",
+  "hold-the-rule": "the rule holds every time; one slip can be found and mended",
+  "loop": "a loop joins up only when both kinds are there in equal number",
+  "everywhere": "things that take turns are all around: stripes, steps, sounds"
+ },
+ "can": {
+  "make": {
+   "claim": "produce",
+   "does": "chooses two kinds and makes own row that takes turns"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds the slip in a row and mends it"
+  },
+  "lead": {
+   "claim": "produce",
+   "does": "leads a sound pattern and hears when the partner goes wrong"
+  },
+  "spot": {
+   "claim": "transfer",
+   "does": "finds something that takes turns in real life and says which two"
+  },
+  "loop": {
+   "claim": "explain",
+   "does": "finds out when a ring of two things joins up"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "my-own-pattern",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "spoon",
+      "b": "cup",
+      "x": "sock"
+     },
+     {
+      "a": "big sock",
+      "b": "small sock",
+      "x": "spoon"
+     },
+     {
+      "a": "shoe",
+      "b": "book",
+      "x": "cup"
+     },
+     {
+      "a": "paper circle",
+      "b": "paper square",
+      "x": "paper triangle"
+     }
+    ]
+   },
+   "materials": "4 of each kind: {a}, {b}, {x}",
+   "setup": "everything in one mixed pile | adult does not show a pattern first",
+   "ask": "ask child to choose two kinds and make a row where they take turns | then: read your row to me | then: what would come next?",
+   "watch": [
+    {
+     "see": "two kinds, taking turns to the end",
+     "means": "may have made and kept a rule",
+     "next": "make another that starts with the other kind"
+    },
+    {
+     "see": "uses all three in the same order each time",
+     "means": "made a longer pattern | more than was asked",
+     "next": "say it aloud together, then try with only two"
+    },
+    {
+     "see": "starts well, then puts the same kind twice in one place",
+     "means": "may lose the rule as the row gets longer",
+     "next": "read it aloud from the start; child listens for the place"
+    },
+    {
+     "see": "puts two of one kind, two of the other, the same way each time",
+     "means": "made a pattern of pairs | a good rule, kept",
+     "next": "say it aloud together, then try with one of each"
+    },
+    {
+     "see": "makes groups, a picture or a line of favorites",
+     "means": "a different idea | may not know take turns yet",
+     "next": "adult puts one, child puts one, back and forth"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "mend-the-row",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "spoon",
+      "b": "cup",
+      "row": "spoon, cup, spoon, spoon, cup, spoon",
+      "slip": "two spoons come together",
+      "fix": "put a cup between them, or take one of the two away",
+      "need": "5 spoons | 4 cups"
+     },
+     {
+      "a": "big sock",
+      "b": "small sock",
+      "row": "big, small, small, big, big, small",
+      "slip": "the third and fourth are the wrong way round",
+      "fix": "swap the third and the fourth",
+      "need": "4 big socks | 4 small socks"
+     },
+     {
+      "a": "shoe",
+      "b": "book",
+      "row": "shoe, book, shoe, cup, shoe, book",
+      "slip": "a cup is where a book belongs",
+      "fix": "put a book in place of the cup",
+      "need": "4 shoes | 4 books | 1 cup"
+     },
+     {
+      "a": "paper circle",
+      "b": "paper square",
+      "row": "circle, square, circle, square, square, circle, square",
+      "slip": "two squares come together",
+      "fix": "put a circle between them, or take one of the two away",
+      "need": "5 paper circles | 5 paper squares"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "row: {row} | spares beside it",
+   "ask": "say: these two should take turns, {a}, {b}, all along. Something went wrong | ask: where? how can we mend it? | then read the row aloud | slip: {slip} | one way to mend it: {fix} | any change that makes them take turns all along is right",
+   "watch": [
+    {
+     "see": "finds the place, mends it, checks by reading",
+     "means": "may be testing the row against the rule",
+     "next": "child makes a slip for adult to find"
+    },
+    {
+     "see": "finds the place, mending makes a new slip",
+     "means": "may be mending one spot without looking on",
+     "next": "read on aloud from the mended place"
+    },
+    {
+     "see": "starts the whole row again",
+     "means": "works too | may find building easier than mending",
+     "next": "next time only cover the part that is right"
+    },
+    {
+     "see": "sees nothing wrong",
+     "means": "may be looking at the things, not the order",
+     "next": "read it aloud together with a tap for each one"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "follow-my-beat",
+   "can": "lead",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "kind": [
+      "sounds with hands",
+      "sounds with the mouth",
+      "one loud and one quiet sound"
+     ],
+     "slip": [
+      "does the same one twice",
+      "adds a new sound"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "sit facing each other | works in a waiting room if quiet",
+   "ask": "ask child to choose {kind}, two different ones, and make them take turns | adult joins in | after a while adult {slip}, then goes on for a few turns without a word: does the leader stop or correct the partner? | only then ask: what did the partner do wrong?",
+   "watch": [
+    {
+     "see": "keeps the two taking turns, notices the slip before being asked",
+     "means": "may hold the rule while listening",
+     "next": "swap: adult leads, child slips on purpose"
+    },
+    {
+     "see": "keeps going, says nothing until asked",
+     "means": "may be busy with own part | the question gave it away",
+     "next": "slip again, more slowly, child listens only"
+    },
+    {
+     "see": "changes to new sounds each time",
+     "means": "may be enjoying the sounds",
+     "next": "agree on two, do them three times over, then stop"
+    },
+    {
+     "see": "copies the slip",
+     "means": "may be following the partner",
+     "next": "child starts again alone, adult joins later"
+    }
+   ],
+   "safety": "no loud sounds close to ears"
+  },
+  {
+   "id": "things-that-take-turns",
+   "can": "spot",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "where": [
+      "in clothes and blankets",
+      "on a walk",
+      "in a picture book"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "look {where} | for the adult to know: stripes in two colors, fence post and gap, a row of light and dark tiles | look first: there should be at least one",
+   "ask": "ask child to find something where two things take turns | then: which two? | then: does it go on like that to the end?",
+   "watch": [
+    {
+     "see": "finds one, names the two things",
+     "means": "may see the pattern outside the game",
+     "next": "make it in sounds or draw it"
+    },
+    {
+     "see": "finds something with many different parts",
+     "means": "may be seeing pretty, not taking turns | look closer together",
+     "next": "read it aloud: does it go this, that, this, that?"
+    },
+    {
+     "see": "finds stripes in three colors",
+     "means": "a longer pattern | good find",
+     "next": "say all three, then look for one with two"
+    },
+    {
+     "see": "finds nothing",
+     "means": "cannot tell | there may be nothing here",
+     "next": "walk together and say left, right, left, right"
+    }
+   ],
+   "safety": "on a walk: away from traffic"
+  },
+  {
+   "id": "round-the-plate",
+   "can": "loop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "n": [
+      3,
+      4
+     ]
+    },
+    "rows": [
+     {
+      "a": "spoon",
+      "b": "fork"
+     },
+     {
+      "a": "paper circle",
+      "b": "paper square"
+     },
+     {
+      "a": "block",
+      "b": "rolled-up sock"
+     }
+    ]
+   },
+   "materials": "5 of each kind: {a}, {b} | a large plate or a paper circle",
+   "setup": "set {n} of each kind in a ring round the plate, taking turns: {a}, {b}, {a}, {b} | leave a little room at the end",
+   "ask": "ask: go round with your finger, all the way. Do they take turns the whole way? | then add one more {a} next to the last {b}: go round again. What happened? how can we mend it? | answer: before, it joins up; after, two of kind {a} meet; add a {b} between them, or take one {a} away",
+   "watch": [
+    {
+     "see": "sees the two that meet, mends it",
+     "means": "may be checking the whole ring",
+     "next": "ask: how many of each kind are there when it joins up?"
+    },
+    {
+     "see": "checks the row, not the place where it joins",
+     "means": "may think of it as a line with an end",
+     "next": "start the finger from a different place"
+    },
+    {
+     "see": "mends it by moving things about",
+     "means": "trying is a good way",
+     "next": "count each kind when it works: the same number"
+    },
+    {
+     "see": "says it is still fine",
+     "means": "may be reading only from the start",
+     "next": "touch the two that meet and name them"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things"
+  }
+ ],
+ "left_out": {
+  "what comes next in a row someone else made; the same row in new things; splitting into groups; the screen task": "ab-repeating-patterns",
+  "three-part patterns": "abc-repeating-patterns",
+  "judging own art or decoration": "any arrangement a child likes is fine; only the taking-turns game has a right answer"
+ }
+}

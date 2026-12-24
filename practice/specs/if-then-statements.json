@@ -1,0 +1,686 @@
+{
+ "topic": "if-then-statements",
+ "understand": {
+  "rule": "an if-then sentence says: every time the if part is true, the then part is true as well",
+  "silent": "when the if part is not true, the rule says nothing",
+  "back": "turned around it is a new sentence; it can be true or false",
+  "break": "one case with the if part true and the then part false breaks the rule",
+  "only": "in daily life people often mean only if; ask, or say it"
+ },
+ "can": {
+  "follow": {
+   "claim": "recognize",
+   "does": "tells what follows from a rule and what does not"
+  },
+  "turn": {
+   "claim": "recognize",
+   "does": "tells whether the turned-around sentence is true as well"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "finds what would break a rule, and where to look"
+  },
+  "act": {
+   "claim": "transfer",
+   "does": "keeps to an if-then rule in a game, also when the if part does not happen"
+  },
+  "promise": {
+   "claim": "explain",
+   "does": "tells what a promise with if says and what it leaves open"
+  }
+ },
+ "errors": {
+  "reads-it-backward": {
+   "looks": "takes the then part as proof of the if part",
+   "suggests": "may turn the rule around",
+   "next": "ask: could there be another reason for it?"
+  },
+  "reads-if-as-only-if": {
+   "looks": "thinks that no if means no then",
+   "suggests": "may read if as only if, as in many promises",
+   "next": "ask: what does the rule say when the if part does not fit? nothing"
+  },
+  "does-not-follow-the-rule": {
+   "looks": "does not draw what the rule says, or says the opposite",
+   "suggests": "may have lost the rule on the way",
+   "next": "read the rule again and point to the if part: does it fit here?"
+  },
+  "says-cannot-tell-too-soon": {
+   "looks": "says that we cannot tell though the rule settles it",
+   "suggests": "may be careful in the wrong place",
+   "next": "ask: does the rule speak about this one?"
+  },
+  "thinks-it-turns-around": {
+   "looks": "says that the turned-around sentence is true though it is not",
+   "suggests": "may think that both ways say the same",
+   "next": "look for one thing that has the then part and not the if part"
+  },
+  "thinks-it-never-turns-around": {
+   "looks": "says that a turned-around sentence is false though it is true",
+   "suggests": "may have learned that turning is always wrong",
+   "next": "look for one thing that breaks it; is there none? then it is true"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-follows",
+   "can": "follow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "follows",
+    "items": [
+     {
+      "id": "box1",
+      "show": "In this room: if a box is red, then there is a key in it. This box is red.",
+      "a": "yes",
+      "no": {
+       "no": "does-not-follow-the-rule",
+       "we cannot tell": "says-cannot-tell-too-soon"
+      }
+     },
+     {
+      "id": "box2",
+      "show": "In this room: if a box is red, then there is a key in it. There is a key in this box. You cannot see its color.",
+      "a": "we cannot tell",
+      "no": {
+       "yes": "reads-it-backward",
+       "no": "does-not-follow-the-rule"
+      }
+     },
+     {
+      "id": "box3",
+      "show": "In this room: if a box is red, then there is a key in it. This box is blue.",
+      "a": "we cannot tell",
+      "no": {
+       "yes": "does-not-follow-the-rule",
+       "no": "reads-if-as-only-if"
+      }
+     },
+     {
+      "id": "box4",
+      "show": "In this room: if a box is red, then there is a key in it. There is no key in this box.",
+      "a": "no",
+      "no": {
+       "yes": "does-not-follow-the-rule",
+       "we cannot tell": "says-cannot-tell-too-soon"
+      }
+     },
+     {
+      "id": "mus1",
+      "show": "In this town: if it is Monday, then the museum is closed. Today is Monday.",
+      "a": "yes",
+      "no": {
+       "no": "does-not-follow-the-rule",
+       "we cannot tell": "says-cannot-tell-too-soon"
+      }
+     },
+     {
+      "id": "mus2",
+      "show": "In this town: if it is Monday, then the museum is closed. The museum is closed today.",
+      "a": "we cannot tell",
+      "no": {
+       "yes": "reads-it-backward",
+       "no": "does-not-follow-the-rule"
+      }
+     },
+     {
+      "id": "mus3",
+      "show": "In this town: if it is Monday, then the museum is closed. Today is Friday.",
+      "a": "we cannot tell",
+      "no": {
+       "yes": "reads-if-as-only-if",
+       "no": "does-not-follow-the-rule"
+      }
+     },
+     {
+      "id": "mus4",
+      "show": "In this town: if it is Monday, then the museum is closed. The museum is open today.",
+      "a": "no",
+      "no": {
+       "yes": "does-not-follow-the-rule",
+       "we cannot tell": "says-cannot-tell-too-soon"
+      }
+     },
+     {
+      "id": "star1",
+      "show": "In this game: if you land on a star, then you draw a card. Ana landed on a star.",
+      "a": "yes",
+      "no": {
+       "no": "does-not-follow-the-rule",
+       "we cannot tell": "says-cannot-tell-too-soon"
+      }
+     },
+     {
+      "id": "star2",
+      "show": "In this game: if you land on a star, then you draw a card. Ben is drawing a card.",
+      "a": "we cannot tell",
+      "no": {
+       "yes": "reads-it-backward",
+       "no": "does-not-follow-the-rule"
+      }
+     },
+     {
+      "id": "jar1",
+      "show": "In this shop: if a jar has a blue lid, then it holds beans. This jar has a blue lid.",
+      "a": "yes",
+      "no": {
+       "no": "does-not-follow-the-rule",
+       "we cannot tell": "says-cannot-tell-too-soon"
+      }
+     },
+     {
+      "id": "jar2",
+      "show": "In this shop: if a jar has a blue lid, then it holds beans. This jar is full of rice, and there are no beans in it.",
+      "a": "no",
+      "no": {
+       "yes": "does-not-follow-the-rule",
+       "we cannot tell": "says-cannot-tell-too-soon"
+      }
+     },
+     {
+      "id": "jar3",
+      "show": "In this shop: if a jar has a blue lid, then it holds beans. This jar has a green lid.",
+      "a": "we cannot tell",
+      "no": {
+       "yes": "does-not-follow-the-rule",
+       "no": "reads-if-as-only-if"
+      }
+     },
+     {
+      "id": "star3",
+      "show": "In this game: if you land on a star, then you draw a card. It is Cleo’s turn. By the rules she draws no card.",
+      "a": "no",
+      "no": {
+       "yes": "does-not-follow-the-rule",
+       "we cannot tell": "says-cannot-tell-too-soon"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "turn-it-around",
+   "can": "turn",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "turned",
+    "groups": {
+     "yes": "still true",
+     "no": "not true any more"
+    },
+    "items": [
+     {
+      "t": "If it is a dog, then it is an animal.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-turns-around"
+      },
+      "w": "cat"
+     },
+     {
+      "t": "If it is a square, then it has four sides.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-turns-around"
+      },
+      "w": "rect"
+     },
+     {
+      "t": "If a number ends in 5, then it is odd.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-turns-around"
+      },
+      "w": "seven"
+     },
+     {
+      "t": "If it is a robin, then it is a bird.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-turns-around"
+      },
+      "w": "owl"
+     },
+     {
+      "t": "If a number is more than 100, then it is more than 10.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-turns-around"
+      },
+      "w": "fifty"
+     },
+     {
+      "t": "If a number is 12, then it is more than 9.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-turns-around"
+      },
+      "w": "twenty"
+     },
+     {
+      "t": "If you are in Paris, then you are in France.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-turns-around"
+      },
+      "w": "lyon"
+     },
+     {
+      "t": "If a word is cat, then it has three letters.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-turns-around"
+      },
+      "w": "sun"
+     },
+     {
+      "t": "If the month is June, then it has 30 days.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-turns-around"
+      },
+      "w": "april"
+     },
+     {
+      "t": "If a number is 8, then it is even.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-turns-around"
+      },
+      "w": "six"
+     },
+     {
+      "t": "If it is a carrot, then it is a plant.",
+      "g": "no",
+      "e": {
+       "yes": "thinks-it-turns-around"
+      },
+      "w": "tree"
+     },
+     {
+      "t": "If a number ends in 0, then you reach it counting by tens from 0.",
+      "g": "yes",
+      "e": {
+       "no": "thinks-it-never-turns-around"
+      }
+     },
+     {
+      "t": "If today is Monday, then tomorrow is Tuesday.",
+      "g": "yes",
+      "e": {
+       "no": "thinks-it-never-turns-around"
+      }
+     },
+     {
+      "t": "If a flat shape is a triangle, then it has three sides, all straight.",
+      "g": "yes",
+      "e": {
+       "no": "thinks-it-never-turns-around"
+      },
+      "w": "tri"
+     },
+     {
+      "t": "If a whole number is even, then it can be split into two equal whole numbers.",
+      "g": "yes",
+      "e": {
+       "no": "thinks-it-never-turns-around"
+      }
+     },
+     {
+      "t": "If the month is February, then the next month is March.",
+      "g": "yes",
+      "e": {
+       "no": "thinks-it-never-turns-around"
+      }
+     },
+     {
+      "t": "If two times a number is 10, then the number is 5.",
+      "g": "yes",
+      "e": {
+       "no": "thinks-it-never-turns-around"
+      }
+     },
+     {
+      "t": "If a number is 10, then it is one more than 9.",
+      "g": "yes",
+      "e": {
+       "no": "thinks-it-never-turns-around"
+      }
+     },
+     {
+      "t": "If yesterday was Friday, then today is Saturday.",
+      "g": "yes",
+      "e": {
+       "no": "thinks-it-never-turns-around"
+      }
+     },
+     {
+      "t": "If a letter is A, then it is the first of the alphabet.",
+      "g": "yes",
+      "e": {
+       "no": "thinks-it-never-turns-around"
+      }
+     },
+     {
+      "t": "If Ana is older than Ben, then Ben is younger than Ana.",
+      "g": "yes",
+      "e": {
+       "no": "thinks-it-never-turns-around"
+      }
+     },
+     {
+      "t": "If a number is odd, then the next number is even.",
+      "g": "yes",
+      "e": {
+       "no": "thinks-it-never-turns-around"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "break-the-rule",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "If a thing has wheels, then it has a motor.",
+      "a": "false: a wagon, a skateboard or a plain bicycle breaks it"
+     },
+     {
+      "s": "If a number is even, then it ends in 2.",
+      "a": "false: 4, 10 or 38 breaks it"
+     },
+     {
+      "s": "If a thing has pages, then it is a book.",
+      "a": "false: a calendar, a notebook or a newspaper breaks it, if you do not call it a book"
+     },
+     {
+      "s": "If a number is in the count by fours, then it is even.",
+      "a": "true: 4, 8, 12, 16 and so on; each is made of twos, so nothing breaks it"
+     },
+     {
+      "s": "If a thing is in the kitchen, then you can eat it.",
+      "a": "false: a spoon or the table breaks it"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "write the rule: {s}",
+   "ask": "ask: what kind of thing would break it? say what it must have and what it must lack | then look for one, around you or in your head | answer: {a}",
+   "watch": [
+    {
+     "see": "looks for a thing with the if part and without the then part",
+     "means": "may see what can break a rule",
+     "next": "your child makes a rule, and you try to break it"
+    },
+    {
+     "see": "names something where the if part is missing",
+     "means": "that cannot break it: the rule does not speak about it",
+     "next": "point to the if part: does your thing have this?"
+    },
+    {
+     "see": "finds examples that fit and says: true",
+     "means": "fitting ones do not prove a rule; one that breaks it settles it",
+     "next": "ask: where would one hide that does not fit?"
+    },
+    {
+     "see": "cannot break it",
+     "means": "it may be true",
+     "next": "ask: can you say why there can be none?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "which-slips-must-we-turn",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b1": "signed",
+      "b2": "signed",
+      "b3": "no book",
+      "b4": "book",
+      "a": "one visitor broke the rule: behind \"not signed\" there is a book"
+     },
+     {
+      "b1": "signed",
+      "b2": "not signed",
+      "b3": "no book",
+      "b4": "no book",
+      "a": "all four kept to the rule"
+     },
+     {
+      "b1": "not signed",
+      "b2": "signed",
+      "b3": "book",
+      "b4": "no book",
+      "a": "one visitor broke the rule: behind \"book\" it says not signed"
+     }
+    ]
+   },
+   "materials": "four slips of paper | pencil that does not show through",
+   "setup": "out of sight, write on the fronts: book, no book, signed, not signed | on the backs, in the same order: {b1}, {b2}, {b3}, {b4} | lay them down with the fronts up",
+   "ask": "say: each slip is one visitor to a library. One side tells whether the visitor took a book, the other side whether the visitor signed the list | rule: if a visitor takes a book, then the visitor signs | first ask: what would a visitor look like who breaks the rule? | answer: took a book and did not sign | then ask: which slips must you turn to find out whether all four kept to the rule? turn no more than you need | if it is hard: take the slips one at a time and ask: could this one be hiding a visitor who broke the rule? | answer: \"book\" and \"not signed\" | then turn those two: {a} | a hard puzzle for grown-ups too, so finding only one of the two is a good start",
+   "watch": [
+    {
+     "see": "turns \"book\" and \"not signed\"",
+     "means": "may see that only a visitor with a book and no name breaks the rule",
+     "next": "ask: why not \"signed\"? whatever is on its back, the rule is kept | then try the same puzzle with no story: fronts star, moon, circle, square; each slip has a star or a moon on one side, a circle or a square on the other; rule: if there is a star on one side, then there is a circle on the other | answer: star and square"
+    },
+    {
+     "see": "turns \"book\" and \"signed\"",
+     "means": "a common choice, also of grown-ups: it looks for what fits",
+     "next": "ask: what if \"signed\" has \"no book\" on its back? may somebody sign and take nothing? the rule does not forbid it"
+    },
+    {
+     "see": "turns only \"book\"",
+     "means": "half of it; a visitor with a book can also hide behind \"not signed\"",
+     "next": "point to \"not signed\" and ask: what could be on the back that would break the rule?"
+    },
+    {
+     "see": "turns all four",
+     "means": "it finds out for sure, with more work than needed",
+     "next": "ask: which one could not have changed your mind, whatever was on it?"
+    }
+   ],
+   "safety": "slips of paper: away from a child under 3 or one who mouths things"
+  },
+  {
+   "id": "if-i-clap",
+   "can": "act",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "i": "I clap",
+      "t": "you touch your head",
+      "x": "touch your head with nobody clapping"
+     },
+     {
+      "i": "I say a color",
+      "t": "you point to something of that color",
+      "x": "point to something with nobody naming a color"
+     },
+     {
+      "i": "I sit down",
+      "t": "you stand up",
+      "x": "stand up though nobody has sat down"
+     },
+     {
+      "i": "I hold up two fingers",
+      "t": "you say a word with two beats, such as ta-ble",
+      "x": "say such a word with no fingers up"
+     }
+    ]
+   },
+   "materials": "nothing",
+   "setup": "say the rule: if {i}, then {t}",
+   "ask": "play it a few times | then swap: your child does the if part, you follow | once, on purpose: {x} | ask: did I break the rule? | answer: no: the rule tells what to do when it happens; it does not forbid it at other times | then: what would break it?",
+   "watch": [
+    {
+     "see": "says: not broken, the rule only talks about the other case",
+     "means": "may see that if is not only if",
+     "next": "ask: how would we have to say the rule so that I had broken it? with only if"
+    },
+    {
+     "see": "says that you broke it",
+     "means": "hears if as only if, as most people do now and then",
+     "next": "say the rule slowly: does it say anything about when there is no signal?"
+    },
+    {
+     "see": "does the then part all the time to be safe",
+     "means": "never breaks the rule, and is very clever",
+     "next": "ask: how could we change the rule to stop that?"
+    },
+    {
+     "see": "forgets the rule in the fun",
+     "means": "the game is fast",
+     "next": "slow down, or write the rule on paper"
+    }
+   ],
+   "safety": "clear the floor"
+  },
+  {
+   "id": "what-did-the-promise-say",
+   "can": "promise",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "If you help me set the table, then I will read to you tonight.",
+      "n": "nobody helps",
+      "q": "Will you read tonight, also if I do not help?"
+     },
+     {
+      "s": "If it is dry on Saturday, then we will go to the park.",
+      "n": "it rains",
+      "q": "What do we do if it rains?"
+     },
+     {
+      "s": "If you finish the puzzle, then you may choose the music.",
+      "n": "the puzzle is not finished",
+      "q": "Who chooses the music if I do not finish?"
+     },
+     {
+      "s": "If the store is open, then I will buy string.",
+      "n": "the store is closed",
+      "q": "What will you do if it is closed?"
+     }
+    ]
+   },
+   "materials": "nothing",
+   "setup": "say the sentence as if a friend in a made-up story said it: {s}",
+   "ask": "ask: when would this promise be broken? | then: say {n}. What does the sentence tell us now? what do people usually mean? what could you ask? | answer: it is broken only if the first part comes true and the second does not; about the other case it says nothing | many people mean only if here, so ask: {q} | then say it again so that it is clear",
+   "watch": [
+    {
+     "see": "says that the sentence leaves it open",
+     "means": "may tell what is said from what is guessed",
+     "next": "ask: find a rule at home with if; does it mean only if?"
+    },
+    {
+     "see": "says that it means no",
+     "means": "that is often what people mean; it is a fair guess",
+     "next": "ask: did the words say so, or did you add it?"
+    },
+    {
+     "see": "says that the promise is broken if the if part does not happen",
+     "means": "may mix up open and broken",
+     "next": "ask: what exactly was promised, and for when?"
+    },
+    {
+     "see": "tells about a promise that was not kept",
+     "means": "may be sad or angry about it",
+     "next": "listen; you need not solve it as a puzzle"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what makes a sentence true or false": "true-and-false-statements",
+  "why one thing leads to another": "cause-and-effect-in-plots"
+ },
+ "sources": [
+  "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.531640",
+  "https://link.springer.com/content/pdf/10.3758/BF03336061.pdf (summary only)"
+ ],
+ "lines": {
+  "follows.box1": "Is there a key in it?",
+  "follows.box1.why": "the box is red, so the rule speaks about it",
+  "follows.box2": "Is it red?",
+  "follows.box2.why": "the rule does not say that only red boxes hold keys",
+  "follows.box3": "Is there a key in it?",
+  "follows.box3.why": "the rule speaks about red boxes only; a blue one may hold a key or not",
+  "follows.box4": "Is it red?",
+  "follows.box4.why": "if it were red, there would be a key in it",
+  "follows.mus1": "Is the museum closed?",
+  "follows.mus1.why": "it is Monday, so the rule speaks about today",
+  "follows.mus2": "Is it Monday?",
+  "follows.mus2.why": "it may be closed on other days too, such as a holiday",
+  "follows.mus3": "Is the museum open?",
+  "follows.mus3.why": "the rule tells only about Mondays; look at the sign",
+  "follows.mus4": "Is it Monday?",
+  "follows.mus4.why": "on a Monday it would be closed",
+  "follows.star1": "Does she draw a card?",
+  "follows.star1.why": "she landed on a star, so the rule speaks about her",
+  "follows.star2": "Did he land on a star?",
+  "follows.star2.why": "there may be other rules that let a player draw a card",
+  "follows.jar1": "Are there beans in it?",
+  "follows.jar1.why": "the lid is blue, so the rule speaks about this jar",
+  "follows.jar2": "Is its lid blue?",
+  "follows.jar2.why": "with a blue lid it would hold beans",
+  "follows.jar3": "Are there beans in it?",
+  "follows.jar3.why": "the rule says nothing about green lids; look inside",
+  "follows.star3": "Did she land on a star?",
+  "follows.star3.why": "on a star she would draw one",
+  "turned": "This sentence is true. Turn it around: put the then part first. Is the new sentence true too?",
+  "turned.yes": "nothing breaks it: whatever has the one part has the other too",
+  "turned.no": "something has the then part and not the if part",
+  "turned.cat": "a cat is an animal and not a dog",
+  "turned.rect": "a long rectangle has four sides and is not a square",
+  "turned.seven": "7 is odd and does not end in 5",
+  "turned.owl": "an owl is a bird and not a robin",
+  "turned.fifty": "50 is more than 10 and not more than 100",
+  "turned.twenty": "20 is more than 9 and is not 12",
+  "turned.lyon": "Lyon is in France too",
+  "turned.sun": "sun has three letters and is not the word cat",
+  "turned.april": "April has 30 days too",
+  "turned.six": "6 is even and is not 8",
+  "turned.tree": "a tree is a plant and not a carrot",
+  "turned.tri": "a flat shape with three sides, all of them straight, is always a triangle"
+ }
+}

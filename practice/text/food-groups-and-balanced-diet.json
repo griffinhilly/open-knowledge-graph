@@ -1,0 +1,166 @@
+{
+ "title": "Food groups",
+ "intro": "Your child is learning that food groups put together foods that bring similar things to the body, so that you can swap and mix. A balanced diet is a mix from different groups over days, without judging any food or anybody's body.",
+ "errors": {
+  "overlooks-a-hidden-food": {
+   "means": "Your child may not link bread, noodles or tortillas with grain, or yogurt with milk.",
+   "next": "Go through the foods one by one and ask, \"What is it made from?\""
+  },
+  "goes-by-the-name": {
+   "means": "The name hides the parts.",
+   "next": "Ask, \"What would I have to buy to make it?\""
+  },
+  "splits-a-single-food": {
+   "means": "Your child may be thinking of what it is often eaten with.",
+   "next": "Ask, \"If you eat only this, with nothing on it, what is in it?\""
+  },
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and say what makes it belong there."
+  }
+ },
+ "tasks": {
+  "who-is-not-here-yet": {
+   "title": "Who is not here yet?",
+   "about": "This checks whether your child can find the food group that has not turned up yet, also when others are hidden."
+  },
+  "one-group-or-more": {
+   "title": "One group or more?",
+   "about": "This checks whether your child can tell a single food from a dish that holds several groups."
+  },
+  "finish-the-day": {
+   "title": "Finish the day",
+   "materials": "Paper and a pencil.",
+   "setup": "A made-up guest has had this so far today: {sofar}. The guest {guest}.",
+   "say": "Ask, \"Which groups have turned up already? Which not yet?\" Plan the supper for this guest, and perhaps a snack. One idea: {idea}. Then ask, \"What if the shop has no fresh vegetables today?\" Frozen or canned ones do the job too. Ask, \"Does it all have to fit into one day?\" No, the week counts.",
+   "watch": [
+    {
+     "see": "Looks at the whole day and fits the guest.",
+     "means": "Your child may see balance as something that adds up.",
+     "next": "Ask, \"What would you change if the guest had been swimming and is very hungry?\" One answer: more of it, from the same groups."
+    },
+    {
+     "see": "Wants every group at supper.",
+     "means": "Your child takes it for a rule at each meal.",
+     "next": "Ask, \"What came at breakfast? Does it count?\""
+    },
+    {
+     "see": "Plans their own favorite, which does not fit.",
+     "means": "Your child is thinking from their own taste.",
+     "next": "Read about the guest again. Ask, \"What would this guest say?\""
+    },
+    {
+     "see": "Wants to give the same amount of each group.",
+     "means": "Your child takes balanced for equal.",
+     "next": "Say, \"A mix is meant. Most pictures show a lot of vegetables and fruits and less of others.\""
+    },
+    {
+     "see": "Talks about their own body or about getting fat, or skips meals.",
+     "means": "It can be a real worry.",
+     "next": "Make no comment on bodies. Say, \"Your body needs food to grow.\" Ask what your child has heard. If your child skips meals, is afraid of food, or throws up after eating, call your child's doctor this week and do not wait to see. Go to the emergency room now if your child faints, is confused, has chest pain or an uneven heartbeat, throws up blood or cannot stop throwing up. Call 911 if your child is hard to wake, has a seizure or struggles to breathe. Ask the doctor about other worries that stay, too."
+    },
+    {
+     "see": "Says there is not always enough food at home.",
+     "means": "Your child is trusting you with something real.",
+     "next": "Say, \"Thank you for telling me. It happens in many families, and it is not your fault.\" Do not ask in front of others. In the US, call 211 to find food near you. Many schools give meals. Put no blame on the family."
+    }
+   ],
+   "safety": "Use a made-up guest. Do not ask what your child ate, and do not talk about how much anyone eats. If you cook it, check for allergies and have clean hands. A grown-up is at the stove and the knives."
+  },
+  "two-pictures-of-one-idea": {
+   "title": "Two pictures, one idea",
+   "materials": "Paper and colored pencils.",
+   "setup": "Each of you draws from these words, not from a real picture. One of you draws {one}. The other draws {two}. Lay the two side by side.",
+   "say": "Ask, \"What is the same in both? What is different?\" One answer: {answer}. Ask, \"Why might people draw it in different ways?\" Some answers: new studies, other foods at home, and people who judge the studies in different ways. Then say, \"Now draw your own picture that a friend could use.\" Ask, \"What does your picture not tell? How could we check where such advice comes from?\"",
+   "watch": [
+    {
+     "see": "Finds what both share.",
+     "means": "Your child may see the idea behind the picture.",
+     "next": "Ask, \"Which would be easier to use at the table, a plate or a pyramid?\""
+    },
+    {
+     "see": "Asks which one is right.",
+     "means": "That is a fair question.",
+     "next": "Say, \"They agree on a lot. Where they differ, experts argue, and the advice is changed every few years.\""
+    },
+    {
+     "see": "Says, \"Ours at home looks different.\"",
+     "means": "That is so in many homes.",
+     "next": "Say, \"People eat well in many ways.\" Ask which groups are in a dish you both know."
+    },
+    {
+     "see": "Counts and measures the parts.",
+     "means": "Your child takes it for a rule.",
+     "next": "Say, \"It shows roughly how, over days, not an exact amount.\""
+    }
+   ],
+   "safety": "Do not talk about anybody's weight or size."
+  },
+  "is-that-balanced": {
+   "title": "Is that balanced?",
+   "materials": "Nothing.",
+   "setup": "Say, \"Somebody tells you: {claim}.\"",
+   "say": "Ask, \"What is right in it? What is not? What would you answer, kindly?\" One answer: {answer}. Ask, \"What example would help this person to see it?\"",
+   "watch": [
+    {
+     "see": "Explains it with an example.",
+     "means": "Your child may be able to use the idea on something new.",
+     "next": "Let your child make up a claim for you, half right and half wrong."
+    },
+    {
+     "see": "Says it is all wrong.",
+     "means": "That is a quick answer.",
+     "next": "Ask, \"Is there a bit of truth in it?\""
+    },
+    {
+     "see": "Sorts foods into good and bad.",
+     "means": "Your child has heard it so.",
+     "next": "Say, \"No food is bad. Some are for most days, and some for now and then.\""
+    },
+    {
+     "see": "Asks about their own eating or weight.",
+     "means": "Your child may be worried.",
+     "next": "Listen and make no comment on size. For worries that stay, ask your child's doctor."
+    }
+   ],
+   "safety": "Talk only. Start no diets and leave out no foods."
+  }
+ },
+ "lines": {
+  "gap.oat": "Which group is not here yet? Tap one. Then tap the check mark.",
+  "gap.oat.why": "Oats are grain, milk is dairy, banana is fruit and walnuts are a protein food. Vegetables can come at another meal.",
+  "gap.taco": "Which group is not here yet? Tap one. Then tap the check mark.",
+  "gap.taco.why": "Tortilla is grain, beans are a protein food, cheese is dairy and lettuce is a vegetable. A fruit can come later.",
+  "gap.egg": "Which group is not here yet? Tap one. Then tap the check mark.",
+  "gap.egg.why": "Eggs are a protein food, toast is grain, spinach is a vegetable and orange is a fruit. Eggs are not dairy: they come from birds, not from milk.",
+  "gap.yog": "Which group is not here yet? Tap one. Then tap the check mark.",
+  "gap.yog.why": "Yogurt is dairy, berries are fruit, carrots are a vegetable and egg is a protein food. Bread, rice or noodles can come later.",
+  "gap.rice": "Which group is not here yet? Tap one. Then tap the check mark.",
+  "gap.rice.why": "Rice is grain, broccoli is a vegetable, apple is a fruit and milk is dairy. Milk brings protein too, but in this list it has a group of its own.",
+  "gap.soup": "Which group is not here yet? Tap one. Then tap the check mark.",
+  "gap.soup.why": "Chicken is a protein food, noodles are grain, carrots are a vegetable and pear is a fruit. Dairy, or soy milk with added calcium, can come later.",
+  "gap.fish": "Which group is not here yet? Tap one. Then tap the check mark.",
+  "gap.fish.why": "Fish is a protein food, rice is grain, green beans are a vegetable and milk is dairy. A fruit can come later.",
+  "gap.tuna": "Which group is not here yet? Tap one. Then tap the check mark.",
+  "gap.tuna.why": "Tuna is a protein food, bread is grain, grapes are fruit and yogurt is dairy. Vegetables can come at supper.",
+  "gap.stew": "Which group is not here yet? Tap one. Then tap the check mark.",
+  "gap.stew.why": "Lentils are a protein food, spinach is a vegetable, melon is a fruit and cheese is dairy. Rice, bread or noodles can come later.",
+  "gap.pasta": "Which group is not here yet? Tap one. Then tap the check mark.",
+  "gap.pasta.why": "Spaghetti is grain, broccoli is a vegetable, plum is a fruit and milk is dairy. Beans, eggs, fish or meat can come later.",
+  "dish": "Eaten just as it is: one food group, or more than one? Tap one. Then tap the check mark.",
+  "dish.one": "It is a single food with nothing from another group in it.",
+  "dish.more": "Take it apart. Foods from different groups are in it.",
+  "dish.twoveg": "There are two foods, and both are vegetables. That is still one group.",
+  "dish.twofruit": "There are two foods, and both are fruits. That is still one group.",
+  "dish.m1": "The crust is grain, the cheese is dairy and the tomato sauce is vegetable.",
+  "dish.m2": "The macaroni is grain, and the cheese is dairy.",
+  "dish.m3": "The bread is grain, and the ham is a protein food.",
+  "dish.m4": "The yogurt is dairy, and the berries are fruit.",
+  "dish.m5": "The cereal is grain, and the milk is dairy.",
+  "dish.m6": "The toast is grain, and the peanut butter is a protein food.",
+  "dish.m7": "The wrap is dough, which is grain, and the cabbage is a vegetable.",
+  "dish.m8": "The chicken is a protein food, and the noodles are grain.",
+  "dish.m9": "The bun is grain, the meat is a protein food and the cheese is dairy.",
+  "dish.m10": "The egg is a protein food, and the peppers are a vegetable."
+ }
+}

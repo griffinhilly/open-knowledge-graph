@@ -1,0 +1,443 @@
+{
+ "topic": "telling-time-to-hour-half-hour-2nd",
+ "understand": {
+  "short": "the short hand tells the hour; it creeps on all the time, so at half past it is halfway to the next number",
+  "passed": "at half past read the number the short hand has passed; between 12 and 1 that is 12",
+  "long": "long hand on 12: a full hour; long hand on 6: 30 minutes past",
+  "words": "half past four, four thirty and 4:30 are the same time; other languages say it in other ways",
+  "twice": "a clock with hands shows each time twice a day; AM and PM tell which"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads o'clock and half past and types the time"
+  },
+  "forms": {
+   "claim": "recognize",
+   "does": "links words, hands and digits, and goes half an hour on or back"
+  },
+  "together": {
+   "claim": "explain",
+   "does": "tells which pairs of hands a real clock can never show, and why"
+  },
+  "journey": {
+   "claim": "produce",
+   "does": "watches the short hand while the long hand goes round once"
+  },
+  "twice": {
+   "claim": "transfer",
+   "does": "uses AM and PM to tell the two apart"
+  }
+ },
+ "errors": {
+  "takes-the-next-hour": {
+   "looks": "4:30 becomes 5:30",
+   "suggests": "may read the number the short hand is going to",
+   "next": "ask: which number has it already passed?"
+  },
+  "mixes-full-and-half": {
+   "looks": "o'clock for half past, or the other way round",
+   "suggests": "may mix up long hand on 12 and long hand on 6",
+   "next": "start at 12 and move the long hand half of the way round"
+  },
+  "reads-the-number-as-minutes": {
+   "looks": "types 6 minutes for the long hand on the 6",
+   "suggests": "may read the big number, not the minutes",
+   "next": "count by fives from the 12 to the 6"
+  },
+  "swaps-the-hands": {
+   "looks": "reads the long hand as the hour",
+   "suggests": "may not look at which one is long",
+   "next": "say: short is the hour; cover the long one first"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a time that is one hour or half an hour off",
+   "suggests": "may read the number ahead, or miss the half",
+   "next": "set the hands and look which number is passed"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a time that does not fit",
+   "suggests": "may be guessing or tapped too fast",
+   "next": "read the clue again | set it on a clock"
+  }
+ },
+ "lines": {
+  "fit": "which time fits?",
+  "fit.why": "long hand on 12 is a full hour, on 6 it is 30 minutes past; at half past, take the hour the short hand has passed; half an hour later or earlier, the long hand has gone half a trip"
+ },
+ "tasks": [
+  {
+   "id": "type-the-time",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "readClock",
+   "params": {
+    "step": 30
+   },
+   "items": 8
+  },
+  {
+   "id": "words-hands-digits",
+   "can": "forms",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "fit",
+    "pairs": [
+     {
+      "q": "half past four",
+      "a": "4:30",
+      "near": [
+       "5:30",
+       "4:00"
+      ]
+     },
+     {
+      "q": "Short hand between 5 and 6, long hand on 6",
+      "a": "5:30",
+      "near": [
+       "6:30",
+       "5:00"
+      ]
+     },
+     {
+      "q": "Short hand between 6 and 7, long hand on 6",
+      "a": "6:30",
+      "near": [
+       "7:30",
+       "6:00"
+      ]
+     },
+     {
+      "q": "half past seven",
+      "a": "7:30",
+      "near": [
+       "8:00",
+       "7:00"
+      ]
+     },
+     {
+      "q": "Short hand on 6, long hand on 12",
+      "a": "6:00",
+      "near": [
+       "6:30",
+       "5:30"
+      ]
+     },
+     {
+      "q": "Short hand on 7, long hand on 12",
+      "a": "7:00",
+      "near": [
+       "7:30",
+       "6:30"
+      ]
+     },
+     {
+      "q": "half an hour after 3:30",
+      "a": "4:00",
+      "near": [
+       "4:30",
+       "5:00"
+      ]
+     },
+     {
+      "q": "half an hour before 5:30",
+      "a": "5:00",
+      "near": [
+       "4:30",
+       "6:00"
+      ]
+     },
+     {
+      "q": "Short hand between 12 and 1, long hand on 6",
+      "a": "12:30",
+      "near": [
+       "1:30",
+       "1:00"
+      ]
+     },
+     {
+      "q": "half an hour after 12:30",
+      "a": "1:00",
+      "near": [
+       "1:30",
+       "12:30"
+      ]
+     },
+     {
+      "q": "half an hour before 2:00",
+      "a": "1:30",
+      "near": [
+       "1:00",
+       "2:30"
+      ]
+     },
+     {
+      "q": "half past two",
+      "a": "2:30",
+      "near": [
+       "1:30",
+       "3:00"
+      ]
+     },
+     {
+      "q": "half an hour after 2:30",
+      "a": "3:00",
+      "near": [
+       "2:30",
+       "4:00"
+      ]
+     },
+     {
+      "q": "half an hour after 7:30",
+      "a": "8:00",
+      "near": [
+       "7:30",
+       "7:00"
+      ]
+     },
+     {
+      "q": "half past eight",
+      "a": "8:30",
+      "near": [
+       "9:30",
+       "8:00"
+      ]
+     },
+     {
+      "q": "Short hand between 9 and 10, long hand on 6",
+      "a": "9:30",
+      "near": [
+       "10:30",
+       "9:00"
+      ]
+     },
+     {
+      "q": "Short hand on 10, long hand on 12",
+      "a": "10:00",
+      "near": [
+       "10:30",
+       "12:00"
+      ]
+     },
+     {
+      "q": "half an hour after 8:30",
+      "a": "9:00",
+      "near": [
+       "9:30",
+       "8:30"
+      ]
+     },
+     {
+      "q": "half an hour before 11:00",
+      "a": "10:30",
+      "near": [
+       "10:00",
+       "9:30"
+      ]
+     },
+     {
+      "q": "both hands on 12",
+      "a": "12:00",
+      "near": [
+       "12:30",
+       "6:00"
+      ]
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "can-a-clock-do-that",
+   "can": "together",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "long hand on 6, short hand exactly on 3",
+      "a": "no: with the long hand on 6 the short hand is halfway between two numbers",
+      "f": "move the short hand halfway to the 4 for 3:30, or the long hand to 12 for 3 o'clock"
+     },
+     {
+      "d": "long hand on 12, short hand halfway between 8 and 9",
+      "a": "no: with the long hand on 12 the short hand points at a number",
+      "f": "put the short hand on 8 or 9, or the long hand on 6 for half past 8"
+     },
+     {
+      "d": "long hand on 6, short hand halfway between 12 and 1",
+      "a": "yes: half past 12",
+      "f": "nothing to mend"
+     },
+     {
+      "d": "both hands on 12",
+      "a": "yes: 12 o'clock",
+      "f": "nothing to mend"
+     },
+     {
+      "d": "both hands exactly on 6",
+      "a": "no: at half past 6 the short hand is halfway between 6 and 7",
+      "f": "move the short hand halfway to the 7"
+     }
+    ]
+   },
+   "materials": "a paper clock with two loose hands, or draw it: short hand clearly shorter",
+   "setup": "you set the hands: {d}",
+   "ask": "ask: could a real clock look like this? how do you know? | if not: mend it with one move, and say what time it is then | answer: {a}; {f}",
+   "watch": [
+    {
+     "see": "says the two hands do not fit together, and why",
+     "means": "may know that the hands move as one",
+     "next": "ask: make me one that cannot be; I will mend it"
+    },
+    {
+     "see": "says yes when it cannot be",
+     "means": "may look at one hand at a time",
+     "next": "look at a real clock at the next half hour"
+    },
+    {
+     "see": "says no when it can be",
+     "means": "may expect a trick; two of the five are right",
+     "next": "ask: what time would it be?"
+    },
+    {
+     "see": "mends the other hand than the one named here",
+     "means": "there is more than one good way",
+     "next": "ask: what time is it now? does it fit?"
+    }
+   ],
+   "safety": "paper fasteners: choking risk for a child under 3 or one who mouths things; sharp ends, you make the holes"
+  },
+  {
+   "id": "one-trip-around",
+   "can": "journey",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "3",
+      "k": "4"
+     },
+     {
+      "h": "8",
+      "k": "9"
+     },
+     {
+      "h": "12",
+      "k": "1"
+     }
+    ]
+   },
+   "materials": "a paper clock with two hands | an old clock or watch that can be set with a knob, if you have one",
+   "setup": "clock at {h} o'clock | with a paper clock both hands must be moved; with a real one the knob moves both",
+   "ask": "ask: when the long hand goes round once, where will the short hand end? and where is it when the long hand is halfway round? | child points first, then moves the hands slowly, saying the time at the start, halfway and at the end | ask: why is the short hand not on a number at half past? | answer: {h} o'clock, half past {h} with the short hand halfway to {k}, {k} o'clock",
+   "watch": [
+    {
+     "see": "moves the short hand little by little",
+     "means": "may see it as slow, not as jumping",
+     "next": "ask: where is it when the long hand has just left the 12?"
+    },
+    {
+     "see": "leaves the short hand still, then makes it jump",
+     "means": "many clocks for children are used that way",
+     "next": "watch a real clock at three moments in one hour"
+    },
+    {
+     "see": "says the hour changes at half past",
+     "means": "close: the short hand is on its way",
+     "next": "ask: is it {k} o'clock yet? what must the long hand do?"
+    },
+    {
+     "see": "at 12 says half past 1",
+     "means": "the number goes from 12 to 1, so the usual feeling is of no help",
+     "next": "ask: which number did it leave?"
+    }
+   ],
+   "safety": "watch or clock with a small round battery: keep the battery cover closed; a swallowed button battery means the emergency room at once"
+  },
+  {
+   "id": "twice-a-day",
+   "can": "twice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "7:30",
+      "m": "in the morning",
+      "e": "in the evening"
+     },
+     {
+      "t": "3:30",
+      "m": "at night, before the morning",
+      "e": "in the afternoon"
+     },
+     {
+      "t": "12:30",
+      "m": "at night, just after midnight",
+      "e": "at midday, just after noon"
+     },
+     {
+      "t": "10:00",
+      "m": "in the morning",
+      "e": "at night"
+     }
+    ]
+   },
+   "materials": "paper folded in half | pencil",
+   "setup": "child writes {t} on both halves and draws a clock with hands on each",
+   "ask": "ask: this time comes twice a day; what could you be doing at each? draw it | ask: do the two clocks look different? how can a phone or a sign tell them apart? | answer: the hands look the same; AM is {m}, PM is {e}; some clocks count to 24 instead",
+   "watch": [
+    {
+     "see": "draws the same hands and two different things",
+     "means": "may see that one clock face serves both",
+     "next": "ask: a shop sign says open 9 to 9; what is missing?"
+    },
+    {
+     "see": "draws two different clocks",
+     "means": "may think night has its own clock time",
+     "next": "look at one clock in the morning and again in the evening"
+    },
+    {
+     "see": "mixes up AM and PM",
+     "means": "normal, above all at 12",
+     "next": "say: AM ends at noon; 12:30 in the daytime is PM"
+    },
+    {
+     "see": "says half an hour in the way of another language",
+     "means": "in some languages half four means 3:30, in Britain it means 4:30; not an error",
+     "next": "ask: how would you say it so that everyone understands? four thirty"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  }
+ ],
+ "left_out": {
+  "set the hands, early or late, clock with a fault": "telling-time-to-half-hour",
+  "five-minute steps": "telling-time-5-minute-intervals-2nd"
+ },
+ "sources": [
+  "https://etheses.durham.ac.uk/id/eprint/6561",
+  "https://www.cambridgemaths.org/Images/espresso_32_developing_concepts_of_time.pdf"
+ ]
+}

@@ -1,0 +1,440 @@
+{
+ "topic": "measuring-volume",
+ "understand": {
+  "what": "volume is how much room a thing takes up: liquids, solids and gases all have one",
+  "read": "read a marked jug or cylinder with the eyes level, at the lowest part of the curve",
+  "box": "a box: length times width times height",
+  "odd": "an odd shape: put it right under water; the water rises by just as much room as the thing takes",
+  "same": "1 milliliter is just as much room as 1 cubic centimeter",
+  "notweight": "how much the water rises depends on the size of the thing, not on its weight",
+  "keep": "pressing, cutting or bending does not change the volume of a solid lump",
+  "limits": "it does not work as it is for things that float, soak up water or dissolve"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads a marked cylinder between the numbers"
+  },
+  "find": {
+   "claim": "explain",
+   "does": "finds a volume from water levels or sides, and says when it works"
+  },
+  "sink": {
+   "claim": "produce",
+   "does": "finds the volume of an odd shape with water"
+  },
+  "bet": {
+   "claim": "explain",
+   "does": "tests whether weight or size makes water rise"
+  },
+  "box": {
+   "claim": "transfer",
+   "does": "finds the room in a box by sides and by water and compares"
+  }
+ },
+ "errors": {
+  "counts-each-mark-as-one": {
+   "looks": "counts one milliliter for each small mark",
+   "suggests": "may not have looked what a mark is worth",
+   "next": "find two numbers next to each other: how far apart? how many spaces between them?"
+  },
+  "counts-each-mark-as-ten": {
+   "looks": "counts ten milliliters for each small mark, though it is more",
+   "suggests": "may know jugs whose marks go by tens",
+   "next": "count from one number to the next with your step: do you arrive at it?"
+  },
+  "reads-the-nearest-number": {
+   "looks": "gives a printed number, though the water stands between two",
+   "suggests": "may overlook the small marks",
+   "next": "ask: is the water right at the number, or above it?"
+  },
+  "one-mark-off": {
+   "looks": "one small mark too high or too low",
+   "suggests": "may have lost count, or counted the starting line",
+   "next": "put a finger on the number below and hop up"
+  },
+  "takes-the-new-level": {
+   "looks": "gives the new water level as the answer",
+   "suggests": "the last number read is the freshest",
+   "next": "ask: how much was there before the thing went in?"
+  },
+  "takes-the-old-level": {
+   "looks": "gives the first water level",
+   "suggests": "has the water, not the thing",
+   "next": "ask: what did the thing do to the water?"
+  },
+  "adds-the-levels": {
+   "looks": "adds the two levels",
+   "suggests": "two numbers call for a sum",
+   "next": "ask: can a small stone take up more room than all the water in there?"
+  },
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "adds-the-sides": {
+   "looks": "adds the sides of the box",
+   "suggests": "knows that three numbers are needed",
+   "next": "build it from cubes: how many in the bottom layer? how many layers?"
+  },
+  "only-one-layer": {
+   "looks": "multiplies two sides and stops",
+   "suggests": "that is the area of the bottom",
+   "next": "ask: how many layers high is it?"
+  },
+  "heavy-pushes-more": {
+   "looks": "says the heavier thing makes the water rise more",
+   "suggests": "nearly everybody bets on this first",
+   "next": "sink two equal bottles, one with water, one with sand, and compare"
+  },
+  "shape-changes-volume": {
+   "looks": "says a new shape takes up more or less room",
+   "suggests": "long or flat looks like more",
+   "next": "sink the lump before and after pressing it"
+  },
+  "part-not-under": {
+   "looks": "measures a thing that is not right under the water",
+   "suggests": "the water did rise, so it seems done",
+   "next": "ask: what about the part that looks out?"
+  },
+  "reads-from-above": {
+   "looks": "trusts a reading from above, or at the edge of the curve",
+   "suggests": "the eye is above when one stands",
+   "next": "bend down until the water looks like one line"
+  }
+ },
+ "lines": {
+  "room.stone": "what is the volume of the stone?",
+  "room.stone.why": "90 − 20 = 70; the stone takes up as much room as the water rose",
+  "room.out": "what is the volume of the stone?",
+  "room.out.why": "80 − 62 = 18; it also works backward",
+  "room.marbles": "what is the volume of one marble?",
+  "room.marbles.why": "75 − 60 = 15 for three marbles, and 15 ÷ 3 = 5 for one",
+  "room.small-box": "what is its volume?",
+  "room.small-box.why": "4 × 3 = 12 in one layer, and there are 2 layers: 24",
+  "room.long-box": "what is its volume?",
+  "room.long-box.why": "10 × 5 = 50 in one layer, and there are 2 layers: 100",
+  "room.steel-glass": "where does the water rise more?",
+  "room.steel-glass.why": "both take up the same room; the weight does not matter once they are under",
+  "room.clay": "how much does the water rise now?",
+  "room.clay.why": "the same clay takes up the same room",
+  "room.broken": "how much do the pieces raise it together?",
+  "room.broken.why": "three parts of one thing take up as much room as the whole thing did",
+  "room.cork": "what do you do?",
+  "room.cork.why": "all of it must be under water; the pin is so thin that it hardly counts",
+  "room.sugar": "what goes wrong?",
+  "room.sugar.why": "the method needs a thing that stays whole; measure the sides of the cube instead",
+  "room.above": "what will your reading be like?",
+  "room.above.why": "at a slant the water seems to stand at another mark; go down until your eye is level with the water",
+  "room.curve": "what do you write down?",
+  "room.curve.why": "for water one reads the lowest part of the curve, called the meniscus",
+  "room.fill": "how much water fills it?",
+  "room.fill.why": "1 cubic centimeter and 1 milliliter are the same amount of room"
+ },
+ "tasks": [
+  {
+   "id": "read-the-cylinder",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "jug",
+   "params": {
+    "max": 100,
+    "label": 20,
+    "step": 5,
+    "unit": "milliliters"
+   },
+   "items": 8
+  },
+  {
+   "id": "how-much-room",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "room",
+    "items": [
+     {
+      "id": "stone",
+      "show": "A cylinder holds 20 milliliters of water. You slide in a stone, and the water stands at 90.",
+      "a": "70 milliliters",
+      "no": {
+       "90 milliliters": "takes-the-new-level",
+       "20 milliliters": "takes-the-old-level"
+      }
+     },
+     {
+      "id": "out",
+      "show": "Water with a stone in it stands at 80 milliliters. You lift the stone out, and it stands at 62.",
+      "a": "18 milliliters",
+      "no": {
+       "62 milliliters": "takes-the-old-level",
+       "142 milliliters": "adds-the-levels"
+      }
+     },
+     {
+      "id": "marbles",
+      "show": "Water stands at 60 milliliters. Three equal marbles go in, and it stands at 75.",
+      "a": "5 milliliters",
+      "no": {
+       "15 milliliters": "other-guess",
+       "25 milliliters": "other-guess"
+      }
+     },
+     {
+      "id": "small-box",
+      "show": "A box is 4 centimeters long, 3 wide and 2 high.",
+      "a": "24 cubic centimeters",
+      "no": {
+       "9 cubic centimeters": "adds-the-sides",
+       "12 cubic centimeters": "only-one-layer"
+      }
+     },
+     {
+      "id": "long-box",
+      "show": "A box is 10 centimeters long, 5 wide and 2 high.",
+      "a": "100 cubic centimeters",
+      "no": {
+       "50 cubic centimeters": "only-one-layer",
+       "17 cubic centimeters": "adds-the-sides"
+      }
+     },
+     {
+      "id": "steel-glass",
+      "show": "A steel ball and a glass ball are equally big. Steel is heavier. Each is sunk in its own equal jar.",
+      "a": "The same in both",
+      "no": {
+       "In the jar with the steel ball": "heavy-pushes-more",
+       "In the jar with the glass ball": "other-guess"
+      }
+     },
+     {
+      "id": "clay",
+      "show": "A ball of clay raises the water by 30 milliliters. You take it out, press it flat and sink it again.",
+      "a": "By 30 milliliters",
+      "no": {
+       "By more, as it is wider": "shape-changes-volume",
+       "By less, as it is thinner": "shape-changes-volume"
+      }
+     },
+     {
+      "id": "broken",
+      "show": "A little clay star lay under water and raised it by 12 milliliters. It breaks into three pieces, and all lie under water.",
+      "a": "By 12 milliliters",
+      "no": {
+       "By 36 milliliters": "shape-changes-volume",
+       "By 4 milliliters": "shape-changes-volume"
+      }
+     },
+     {
+      "id": "cork",
+      "show": "You want the volume of a cork, but it floats.",
+      "a": "Push it just under with a thin pin.",
+      "no": {
+       "Read the level while it floats.": "part-not-under",
+       "Take a heavier cork, as only heavy things have a volume.": "heavy-pushes-more"
+      }
+     },
+     {
+      "id": "sugar",
+      "show": "Somebody wants to find the volume of a sugar cube by sinking it in water.",
+      "a": "The sugar dissolves.",
+      "no": {
+       "Sugar is far too light to have a volume.": "heavy-pushes-more",
+       "Nothing goes wrong.": "other-guess"
+      }
+     },
+     {
+      "id": "above",
+      "show": "You stand and look down at a clear jug on the table, with its marks on the front.",
+      "a": "Probably a bit wrong",
+      "no": {
+       "Just right": "reads-from-above",
+       "Better than from the front": "reads-from-above"
+      }
+     },
+     {
+      "id": "curve",
+      "show": "In a thin cylinder the water climbs a little at the wall, to 52. In the middle it stands at 50.",
+      "a": "50 milliliters",
+      "no": {
+       "52 milliliters": "reads-from-above",
+       "51 milliliters": "other-guess"
+      }
+     },
+     {
+      "id": "fill",
+      "show": "The inside of a box has a volume of 200 cubic centimeters.",
+      "a": "200 milliliters",
+      "no": {
+       "20 milliliters": "other-guess",
+       "2 liters": "other-guess"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "room-for-an-odd-thing",
+   "can": "sink",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a smooth stone as big as an egg"
+     },
+     {
+      "thing": "an animal made of modeling clay, as big as an egg, in one lump with no gaps"
+     },
+     {
+      "thing": "a potato as big as an egg"
+     }
+    ]
+   },
+   "materials": "a clear plastic measuring cup or jug with milliliters, as narrow as you have, with marks close together | {thing} | water | paper and pencil",
+   "setup": "fill it about half full, up to a line you can read well, deep enough to cover the thing and with room above",
+   "ask": "child reads the level and writes it down | ask before: where will the water stand after? put a finger there | child lets {thing} slide in gently until it is under | read and write again | ask: how much room does it take? how do you know? | answer: new level take away old level | ask: where did the water have to go? | ask: how sure are you? what if you do it three times?",
+   "watch": [
+    {
+     "see": "takes one level from the other and says why",
+     "means": "knows that the rise is the thing",
+     "next": "ask: how could you measure something that is too big for the jug?  a full bowl on a tray: catch and measure what runs over"
+    },
+    {
+     "see": "gives the new level as the answer",
+     "means": "reads well, and forgets the water that was there",
+     "next": "ask: how much was there before?"
+    },
+    {
+     "see": "the thing is not right under",
+     "means": "then only a part is measured",
+     "next": "ask: what does the part that looks out do to the water? take more water or a smaller thing"
+    },
+    {
+     "see": "the water hardly rises",
+     "means": "small thing, wide jug",
+     "next": "use a narrower jug, or several equal things and share"
+    }
+   ],
+   "safety": "stay beside child at the water; empty every tub, bowl and cup at once after | never leave the water standing alone: a small child can drown even in a little water | wipe the wet floor | plastic, not glass; the thing slides in and is not dropped | stones and bits of clay: choking risk for a child under 3 or one who mouths things | wash the stone first, and your hands after | wash the jug well with soap before it is used for food again"
+  },
+  {
+   "id": "heavy-or-big",
+   "can": "bet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a tiny plastic bottle filled to the brim with water",
+      "b": "the same kind of bottle filled to the brim with wet sand",
+      "r": "both raise the water by the same amount"
+     },
+     {
+      "a": "a ball of modeling clay that does not dry out",
+      "b": "the same ball, taken out again and rolled into a snake, bent so that it fits in",
+      "r": "the water rises just as much both times"
+     }
+    ]
+   },
+   "materials": "{a} | {b} | a clear plastic jug of water, only a little wider than the things and deep enough to cover them | tape for marks",
+   "setup": "bottles: lids tight, no air inside | mark the water level with tape",
+   "ask": "child lifts and feels: {a}; {b} | ask before: which one will make the water rise more? why? each of you marks a bet | put one in, all under water; if it floats, push it just under with a pencil tip; mark the level, take it out; check that the water is back at the first mark; then the other | usual result: {r} | ask: what does the water care about, the weight or the room?",
+   "watch": [
+    {
+     "see": "says the water only makes room for its size",
+     "means": "has the idea; most people bet on the weight first",
+     "next": "ask: what if I froze the bottle of water and it swelled a little?"
+    },
+    {
+     "see": "sticks to the heavier one, or the longer one",
+     "means": "a strong idea does not go after one trial",
+     "next": "change places and repeat; let child do the marking"
+    },
+    {
+     "see": "the levels differ by a hair",
+     "means": "drops lost, or a bubble in it",
+     "next": "ask: is the difference as big as you had bet?"
+    },
+    {
+     "see": "the bottle of water only just sinks, or floats",
+     "means": "a bit of air is inside",
+     "next": "fill it under water and close it there"
+    }
+   ],
+   "safety": "stay beside child at the water; empty every tub, bowl and cup at once after | never leave the water standing alone: a small child can drown even in a little water | wipe the wet floor | clay, small bottles and lids: choking risk for a child under 3 or one who mouths things | sand not from near old painted walls, busy roads or places cats use; wash hands"
+  },
+  {
+   "id": "two-ways-one-box",
+   "can": "box",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "box": "a small plastic food box with straight sides"
+     },
+     {
+      "box": "a clean, empty milk or juice carton, its top cut off by you"
+     }
+    ]
+   },
+   "materials": "{box} | a ruler with centimeters | a measuring cup with milliliters | water | paper; a calculator is fine",
+   "setup": "child measures inside: length, width and height, each to the nearest centimeter",
+   "ask": "child works out length times width times height | say: 1 cubic centimeter holds 1 milliliter. so how much water should fit? | fill it to the height you measured, one cup at a time, and add up | ask: how far apart are the two answers? why are they not quite the same? | some reasons: round corners, sides that lean, rounding to whole centimeters | ask: which answer do you trust more? for what?",
+   "watch": [
+    {
+     "see": "finds a reason for the gap",
+     "means": "thinks like a person who measures",
+     "next": "ask: how could we make the gap smaller?"
+    },
+    {
+     "see": "adds the three sides",
+     "means": "knows that all three count",
+     "next": "draw the bottom layer in squares of one centimeter: how many cubes stand on it?"
+    },
+    {
+     "see": "the two answers are far apart",
+     "means": "inches and centimeters mixed, or a cup counted wrongly",
+     "next": "look at the ruler first: which side has centimeters?"
+    },
+    {
+     "see": "the sides lean outward",
+     "means": "many food boxes do",
+     "next": "measure the width halfway up"
+    }
+   ],
+   "safety": "stay beside child at the water; empty every tub, bowl and cup at once after | never leave the water standing alone: a small child can drown even in a little water | wipe the wet floor | you cut the carton; edges can be sharp | the box gets washed before food goes in again"
+  }
+ ],
+ "left_out": {
+  "density": "density-intro",
+  "larger cups and liters": "liquid-volume"
+ },
+ "sources": [
+  "https://inquiryproject.terc.edu/curriculum/teacher/child_and_scientist/carol4_4.cfm.html",
+  "https://www.scientificamerican.com/article/fact-or-fiction-archimede",
+  "https://www.nist.gov/pml/owm/si-units-volume (summary only)",
+  "https://www.nist.gov/document/gmp-3-reading-meniscus-20190507pdf (opened: eye in the same plane as the meniscus, an offset gives a parallax error; the direction is not given)"
+ ]
+}

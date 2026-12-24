@@ -1,0 +1,481 @@
+{
+ "topic": "how-diseases-spread",
+ "understand": {
+  "path": "an illness that spreads needs a germ and a path: out of one body, along a way, into another",
+  "ways": "ways: through the air by coughs, sneezes and talking; by touching skin; from things to hands to mouth, nose or eyes; in food or water; by blood; by the bite of an insect or a tick",
+  "block": "each path has its own block: fresh air, covering a cough and staying home; soap; own towels; repellent and tick checks; vaccines train the body beforehand",
+  "more": "many germs use more than one path, so more than one block helps; no block stops everything",
+  "nott": "many illnesses do not spread at all, such as asthma, allergies, diabetes; nobody can catch them from a friend",
+  "cold": "without a virus there is no cold, wet hair or not; whether cold air makes it easier for a virus is still being studied",
+  "kind": "being ill is nobody's fault, and nobody is dirty"
+ },
+ "can": {
+  "catch": {
+   "claim": "recognize",
+   "does": "tells illnesses that spread from those that do not"
+  },
+  "block": {
+   "claim": "transfer",
+   "does": "picks the block that fits the path"
+  },
+  "chain": {
+   "claim": "explain",
+   "does": "draws the path of one germ and finds places to break it"
+  },
+  "talk": {
+   "claim": "explain",
+   "does": "answers a hurtful or wrong saying about illness"
+  }
+ },
+ "errors": {
+  "thinks-all-illness-spreads": {
+   "looks": "says an allergy, asthma or a broken arm can be caught",
+   "suggests": "may take every illness for a germ illness",
+   "next": "ask: is there a germ in it that could travel?"
+  },
+  "thinks-it-stays-with-one": {
+   "looks": "says a germ illness cannot be passed on",
+   "suggests": "may not know that a germ is behind it",
+   "next": "say: this one comes from a germ, and germs can travel"
+  },
+  "blocks-another-path": {
+   "looks": "picks something that helps against a germ on another path",
+   "suggests": "knows a good habit and uses it everywhere",
+   "next": "ask: how does this germ travel? what stands in that way?"
+  },
+  "goes-by-cold-or-looks": {
+   "looks": "trusts warm clothes, clean looks or a smell",
+   "suggests": "may think that cold or dirt itself is the cause",
+   "next": "ask: where is the germ, and can we see it?"
+  },
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and say what makes it belong there"
+  }
+ },
+ "tasks": [
+  {
+   "id": "can-it-be-caught",
+   "can": "catch",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "catch",
+    "groups": {
+     "yes": "yes, it can spread",
+     "no": "no, it cannot be caught"
+    },
+    "items": [
+     {
+      "t": "a cold",
+      "g": "yes"
+     },
+     {
+      "t": "the flu",
+      "g": "yes"
+     },
+     {
+      "t": "COVID-19",
+      "g": "yes"
+     },
+     {
+      "t": "chickenpox",
+      "g": "yes"
+     },
+     {
+      "t": "measles",
+      "g": "yes"
+     },
+     {
+      "t": "strep throat",
+      "g": "yes"
+     },
+     {
+      "t": "a stomach bug with throwing up",
+      "g": "yes",
+      "e": {
+       "no": "thinks-it-stays-with-one"
+      }
+     },
+     {
+      "t": "ringworm, an itchy ring on the skin",
+      "g": "yes",
+      "e": {
+       "no": "thinks-it-stays-with-one"
+      },
+      "w": "ring"
+     },
+     {
+      "t": "a cold sore on the lip",
+      "g": "yes"
+     },
+     {
+      "t": "whooping cough",
+      "g": "yes"
+     },
+     {
+      "t": "asthma",
+      "g": "no",
+      "e": {
+       "yes": "thinks-all-illness-spreads"
+      }
+     },
+     {
+      "t": "a peanut allergy",
+      "g": "no",
+      "e": {
+       "yes": "thinks-all-illness-spreads"
+      },
+      "w": "nut"
+     },
+     {
+      "t": "diabetes",
+      "g": "no",
+      "e": {
+       "yes": "thinks-all-illness-spreads"
+      }
+     },
+     {
+      "t": "a broken arm",
+      "g": "no",
+      "e": {
+       "yes": "thinks-all-illness-spreads"
+      }
+     },
+     {
+      "t": "hay fever, with sneezing from pollen",
+      "g": "no",
+      "e": {
+       "yes": "thinks-all-illness-spreads"
+      },
+      "w": "hay"
+     },
+     {
+      "t": "feeling sick in a car",
+      "g": "no",
+      "e": {
+       "yes": "thinks-all-illness-spreads"
+      }
+     },
+     {
+      "t": "a sunburn",
+      "g": "no",
+      "e": {
+       "yes": "thinks-all-illness-spreads"
+      }
+     },
+     {
+      "t": "cancer in a grandfather",
+      "g": "no",
+      "e": {
+       "yes": "thinks-all-illness-spreads"
+      }
+     },
+     {
+      "t": "epilepsy, which can cause seizures",
+      "g": "no",
+      "e": {
+       "yes": "thinks-all-illness-spreads"
+      }
+     },
+     {
+      "t": "needing glasses",
+      "g": "no",
+      "e": {
+       "yes": "thinks-all-illness-spreads"
+      }
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "what-stands-in-the-way",
+   "can": "block",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "block",
+    "items": [
+     {
+      "id": "cough",
+      "show": "Flu travels mostly in drops from coughs, sneezes and talking.",
+      "a": "Staying home until you are better",
+      "no": {
+       "Wearing two sweaters to school": "goes-by-cold-or-looks",
+       "Spraying on insect repellent": "blocks-another-path"
+      }
+     },
+     {
+      "id": "stomach",
+      "show": "The germ of a stomach bug gets from hands and things into the mouth.",
+      "a": "Washing hands with soap and water",
+      "no": {
+       "Rubbing on hand sanitizer": "blocks-another-path",
+       "Smelling the food first": "goes-by-cold-or-looks"
+      }
+     },
+     {
+      "id": "tick",
+      "show": "Lyme disease comes from the bite of some ticks in woods and tall grass.",
+      "a": "Looking for ticks on your skin",
+      "no": {
+       "Staying away from friends for a week": "blocks-another-path",
+       "Washing hands before supper": "blocks-another-path"
+      }
+     },
+     {
+      "id": "mosq",
+      "show": "In some countries a mosquito bite can give people malaria.",
+      "a": "A net over the bed at night",
+      "no": {
+       "Coughing into your elbow": "blocks-another-path",
+       "Keeping away from people who have it": "blocks-another-path"
+      }
+     },
+     {
+      "id": "ring",
+      "show": "Ringworm passes by skin and by things that touched the skin.",
+      "a": "Each using their own towel",
+      "no": {
+       "Opening the window in the locker room": "blocks-another-path",
+       "Not looking at it": "goes-by-cold-or-looks"
+      }
+     },
+     {
+      "id": "hair",
+      "show": "Lea goes out with wet hair. There is no virus anywhere near her.",
+      "a": "No, a cold needs a virus",
+      "no": {
+       "Yes, the cold water turns into a cold": "goes-by-cold-or-looks",
+       "Yes, if the wind is strong": "goes-by-cold-or-looks"
+      }
+     },
+     {
+      "id": "room",
+      "show": "Germs that float in the air collect in a full, closed room.",
+      "a": "Opening the windows",
+      "no": {
+       "Wiping the floor": "blocks-another-path",
+       "Dimming the lights, so that they sleep": "goes-by-cold-or-looks"
+      }
+     },
+     {
+      "id": "bottle",
+      "show": "Your friend has a sore throat and holds out a water bottle to you.",
+      "a": "Thanks, I have my own",
+      "no": {
+       "Thanks, I will wipe it with my sleeve": "goes-by-cold-or-looks",
+       "Thanks, but let me smell it first": "goes-by-cold-or-looks"
+      }
+     },
+     {
+      "id": "vac",
+      "show": "A vaccine shows your body a weakened germ, a piece of one, or a plan of a piece.",
+      "a": "The body can fight it faster later",
+      "no": {
+       "Germs can no longer fly": "blocks-another-path",
+       "It keeps mosquitoes off your skin": "blocks-another-path"
+      }
+     },
+     {
+      "id": "fine",
+      "show": "Ben will have the flu tomorrow. Today he feels well.",
+      "a": "Yes, that can happen",
+      "no": {
+       "No, he would have to feel ill": "goes-by-cold-or-looks",
+       "No, only if he looks pale": "goes-by-cold-or-looks"
+      }
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "break-the-chain",
+   "can": "chain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "ill": "a cold",
+      "chain": "virus; a girl with a runny nose; sneeze or hands; air, or a door handle; nose, eyes or mouth of the next one",
+      "blocks": "tissue or elbow, washing hands, fresh air, not touching your face, staying home at the start"
+     },
+     {
+      "ill": "a stomach bug",
+      "chain": "virus; a boy who has thrown up; vomit or stool; hands, a faucet, food; mouth",
+      "blocks": "soap and water, a grown-up with gloves cleans up, not cooking for others, staying home until two days after it stops"
+     },
+     {
+      "ill": "Lyme disease",
+      "chain": "bacteria; a mouse or another wild animal; a tick bites it; the tick waits in the grass; it bites a person",
+      "blocks": "long pants, the middle of the path, repellent, looking for ticks, a grown-up takes the tick off soon"
+     },
+     {
+      "ill": "chickenpox",
+      "chain": "virus; a child with spots; breath or the fluid in the spots; air or skin; nose or mouth",
+      "blocks": "vaccine, staying home until the spots have dried, not touching the spots"
+     }
+    ]
+   },
+   "materials": "five slips of paper, a pencil",
+   "setup": "the illness: {ill} | write one word or picture on each slip and lay them in a row: the germ; who has it now; how it gets out; the way it travels; how it gets in",
+   "ask": "ask: tell me the story of this germ, from slip to slip | answer: {chain} | now take a pencil and lay it between two slips where you could stop it | find a second place | some blocks: {blocks} | ask: which would you do every day? which only when somebody is ill?",
+   "watch": [
+    {
+     "see": "finds two different places to stop it",
+     "means": "may think in paths, not in rules",
+     "next": "ask: which block would be useless here, and why?"
+    },
+    {
+     "see": "says washing hands each time",
+     "means": "a good habit, but not for every path",
+     "next": "ask: does this germ travel on hands?"
+    },
+    {
+     "see": "starts with the person who catches it",
+     "means": "tells it from own side",
+     "next": "ask: where was the germ the day before?"
+    },
+    {
+     "see": "becomes afraid of people or things",
+     "means": "germ talk can do that",
+     "next": "say: your body fights germs every day; a few habits are enough; stop here if you like"
+    },
+    {
+     "see": "wants to know who gave it to whom",
+     "means": "looks for somebody to blame",
+     "next": "say: nobody does it on purpose; germs do not ask"
+    }
+   ],
+   "safety": "no trying out with real germs or somebody's used tissue | insect repellent: a grown-up puts it on, as the label says, never on hands, eyes or mouth | somebody really ill: trouble breathing or speaking, blue or gray lips or face, a seizure, confusion, hard to wake or not responding, stiff neck with bad headache and fever, red or purple rash that spreads fast: 911 | ribs pulling in with each breath: emergency room now | chest pain, no urine for 8 hours, a fever above 104°F (40°C) that medicine does not bring down, any fever in a baby under 12 weeks, or better and then worse again: call the doctor right away; no doctor can help right away: emergency room"
+  },
+  {
+   "id": "what-do-you-say-to-that",
+   "can": "talk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "Do not sit with Mia, she has asthma",
+      "answer": "asthma cannot be caught; sit with her; if she struggles for air: get a grown-up at once, she uses her own medicine, 911 if each breath is a struggle; no grown-up near: you call"
+     },
+     {
+      "claim": "You are ill because you did not wear a hat",
+      "answer": "an illness like a cold comes from a virus; a hat keeps you warm, and that is nice too"
+     },
+     {
+      "claim": "His mother has cancer, you should not hug him",
+      "answer": "cancer cannot be caught; a hug may be just the thing, if he wants one"
+     },
+     {
+      "claim": "They always bring the germs to school",
+      "answer": "germs travel with anyone, also with people who feel fine; nobody does it on purpose; everybody can wash hands and stay home when ill"
+     },
+     {
+      "claim": "Her knee is bleeding, just wipe it with your hand, it is only blood",
+      "answer": "blood is for grown-ups with gloves; tell one; she can press a clean cloth on it herself"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: in a story somebody says: \"{claim}\"",
+   "ask": "ask: is that so? what would you answer, so that nobody is hurt? | answer: {answer} | ask: what could you do for the person they are talking about?",
+   "watch": [
+    {
+     "see": "gives the fact and thinks of the person",
+     "means": "may be able to stand up for somebody",
+     "next": "ask: and if they say: but I am scared all the same?"
+    },
+    {
+     "see": "knows the fact, forgets the person",
+     "means": "is busy with being right",
+     "next": "ask: how is it for the one who hears this?"
+    },
+    {
+     "see": "agrees, to be safe",
+     "means": "being careful feels right",
+     "next": "ask: is there a germ that could travel?"
+    },
+    {
+     "see": "tells of somebody at home who is ill",
+     "means": "may be worried",
+     "next": "listen; answer shortly and truthfully; say: it is not your fault, and you did not cause it"
+    }
+   ],
+   "safety": "nobody is dirty or to blame for being ill | your child need not tell who is ill at home"
+  }
+ ],
+ "left_out": {
+  "washing hands step by step, chalk as pretend germs": "washing-hands-and-hygiene",
+  "what bacteria and viruses are, antibiotics": "germs-bacteria-and-viruses",
+  "how HIV spreads": "corrected in the lesson; no question about it for this age"
+ },
+ "sources": [
+  "https://www.cdc.gov/flu/about/index.html",
+  "https://www.cdc.gov/norovirus/prevention/index.html",
+  "https://www.cdc.gov/common-cold/about/index.html",
+  "https://www.cdc.gov/lyme/causes/index.html",
+  "https://www.cdc.gov/ticks/prevention/index.html",
+  "https://www.cdc.gov/malaria/causes/index.html",
+  "https://www.cdc.gov/ringworm/causes/index.html",
+  "https://www.cdc.gov/mosquitoes/prevention/index.html",
+  "https://www.cdc.gov/hiv/causes/index.html",
+  "https://news.yale.edu/2015/01/05/cold-virus-replicates-better-cooler-temperatures (summary only)",
+  "https://www.cdc.gov/flu/signs-symptoms/index.html",
+  "https://www.cdc.gov/vaccines/basics/explaining-how-vaccines-work.html",
+  "https://www.cdc.gov/lyme/signs-symptoms/index.html",
+  "https://www.cdc.gov/chickenpox/about/index.html",
+  "https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html"
+ ],
+ "lines": {
+  "catch": "can a person catch this from another person?",
+  "catch.yes": "a germ is behind it, and the germ can get from one person to another",
+  "catch.no": "no germ passes from person to person here, so you can sit together, share a game and hug",
+  "catch.ring": "it is not a worm but a fungus, a kind of germ that passes by skin, towels and pets",
+  "catch.hay": "the sneezing is the body's answer to pollen; there is no germ to pass on",
+  "block.cough": "You have the flu. What protects your class most?",
+  "block.cough.why": "the drops cannot reach the class if you are not there; if you must cough near others, cough into your elbow or a tissue",
+  "block.stomach": "What blocks it best?",
+  "block.stomach.why": "soap and water take this germ off; hand sanitizer works badly against it; food can carry it and still smell fine",
+  "block.tick": "What helps after a walk there?",
+  "block.tick.why": "it does not pass from friend to friend; a grown-up takes a tick off soon with tweezers",
+  "block.mosq": "What blocks it?",
+  "block.mosq.why": "the mosquito carries it from one person to the next, not a cough or a hug",
+  "block.ring": "Your teammate has it. What helps?",
+  "block.ring.why": "the germ sits on skin and towels, not in the air; a doctor can treat it",
+  "block.hair": "Can she catch a cold?",
+  "block.hair.why": "a cold comes from a virus; warm clothes are for keeping warm",
+  "block.room": "What helps?",
+  "block.room.why": "fresh air carries many of the tiny drops away",
+  "block.bottle": "What is a good answer?",
+  "block.bottle.why": "germs from the mouth can sit on the bottle; you cannot see or smell them",
+  "block.vac": "What is that good for?",
+  "block.vac.why": "some people still get ill, but often less badly; it is one block among several",
+  "block.fine": "Can he pass it on today?",
+  "block.fine.why": "flu can pass on about a day before a person feels ill; so washing hands and covering coughs help every day",
+  "catch.nut": "the allergy cannot pass to you, so play together; but keep peanuts away from the friend, and wash your hands with soap after eating them"
+ }
+}

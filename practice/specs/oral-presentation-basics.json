@@ -1,0 +1,494 @@
+{
+ "topic": "oral-presentation-basics",
+ "understand": {
+  "one": "one topic, and one thing that people should still know tomorrow",
+  "shape": "say what it is about, tell it with one or two examples, say the main thing again; listeners cannot turn back a page",
+  "heard": "loud enough for the one who sits farthest away, and slower than feels natural; loud is not shouting",
+  "look": "speak toward the people; looking at faces is one way, looking just above them or at the thing you show works too",
+  "notes": "a few key words instead of whole sentences",
+  "nerves": "many people are nervous; knowing the first sentence by heart, breathing out and starting with one listener can help",
+  "test": "the test of a talk is what the listeners can tell afterward"
+ },
+ "can": {
+  "order": {
+   "claim": "recognize",
+   "does": "puts sentences into the start, middle or end of a talk, or leaves them out"
+  },
+  "fix": {
+   "claim": "recognize",
+   "does": "matches a trouble in a talk with what would help"
+  },
+  "heard": {
+   "claim": "produce",
+   "does": "speaks so that somebody far away understands"
+  },
+  "talk": {
+   "claim": "transfer",
+   "does": "plans and gives a one-minute talk that a listener can retell"
+  },
+  "coach": {
+   "claim": "explain",
+   "does": "says what would make a talk better and why"
+  }
+ },
+ "errors": {
+  "detail-too-early": {
+   "looks": "puts a middle part at the start or the end",
+   "suggests": "may think of the first interesting thing",
+   "next": "ask: do the listeners know yet what it is about?"
+  },
+  "mixes-start-and-end": {
+   "looks": "mixes up the start and the end",
+   "suggests": "both speak about the talk as a whole",
+   "next": "ask: does it look ahead or back?"
+  },
+  "keeps-everything": {
+   "looks": "finds a place for something that is off the topic",
+   "suggests": "may think that everything true or nice belongs in",
+   "next": "ask: does it help somebody understand why bread rises?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a close neighbor of the right answer",
+   "suggests": "may be settling on the first one that seems to fit",
+   "next": "read all three, then try each one before choosing"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer the clue does not fit",
+   "suggests": "may be new, or a guess",
+   "next": "read the clue again and say in own words what it tells"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-it-belong",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "place",
+    "groups": {
+     "o": "at the start",
+     "m": "in the middle",
+     "e": "at the end",
+     "x": "not in this talk"
+    },
+    "items": [
+     {
+      "t": "“Today I will tell you why bread rises.”",
+      "g": "o",
+      "e": {
+       "e": "mixes-start-and-end"
+      }
+     },
+     {
+      "t": "“Have you ever wondered where the holes come from?”",
+      "g": "o",
+      "e": {
+       "e": "mixes-start-and-end"
+      }
+     },
+     {
+      "t": "“My talk is about one tiny helper: yeast.”",
+      "g": "o",
+      "e": {
+       "e": "mixes-start-and-end"
+      }
+     },
+     {
+      "t": "“I will show you three things about bread.”",
+      "g": "o",
+      "e": {
+       "e": "mixes-start-and-end"
+      }
+     },
+     {
+      "t": "“Yeast eats sugar and makes tiny bubbles of gas.”",
+      "g": "m",
+      "e": {
+       "o": "detail-too-early",
+       "e": "detail-too-early"
+      }
+     },
+     {
+      "t": "“The bubbles push the dough up.”",
+      "g": "m",
+      "e": {
+       "o": "detail-too-early",
+       "e": "detail-too-early"
+      }
+     },
+     {
+      "t": "“In a warm place, dough rises faster than in the cold.”",
+      "g": "m",
+      "e": {
+       "o": "detail-too-early",
+       "e": "detail-too-early"
+      }
+     },
+     {
+      "t": "“Then the oven makes the dough firm, holes and all.”",
+      "g": "m",
+      "e": {
+       "o": "detail-too-early",
+       "e": "detail-too-early"
+      }
+     },
+     {
+      "t": "“So remember: it is the bubbles that lift the bread.”",
+      "g": "e",
+      "e": {
+       "o": "mixes-start-and-end"
+      }
+     },
+     {
+      "t": "“That was my talk. Do you have questions?”",
+      "g": "e",
+      "e": {
+       "o": "mixes-start-and-end"
+      }
+     },
+     {
+      "t": "“You have now heard all three things.”",
+      "g": "e",
+      "e": {
+       "o": "mixes-start-and-end"
+      }
+     },
+     {
+      "t": "“Thank you for listening.”",
+      "g": "e",
+      "e": {
+       "o": "mixes-start-and-end"
+      }
+     },
+     {
+      "t": "“My cousin has a red bike.”",
+      "g": "x",
+      "e": {
+       "m": "keeps-everything"
+      }
+     },
+     {
+      "t": "“Toast tastes best with jam.”",
+      "g": "x",
+      "e": {
+       "m": "keeps-everything"
+      }
+     },
+     {
+      "t": "“Our cat is called Moss.”",
+      "g": "x",
+      "e": {
+       "m": "keeps-everything"
+      }
+     },
+     {
+      "t": "“My uncle drives a bread truck.”",
+      "g": "x",
+      "e": {
+       "m": "keeps-everything"
+      }
+     },
+     {
+      "t": "“By the end you will know why this slice has holes.”",
+      "g": "o",
+      "e": {
+       "e": "mixes-start-and-end"
+      }
+     },
+     {
+      "t": "“Without yeast there are far fewer bubbles, and the bread stays flat.”",
+      "g": "m",
+      "e": {
+       "o": "detail-too-early",
+       "e": "detail-too-early"
+      }
+     },
+     {
+      "t": "“If you forget all the rest, keep this: gas lifts the dough.”",
+      "g": "e",
+      "e": {
+       "o": "mixes-start-and-end"
+      }
+     },
+     {
+      "t": "“I had bread and cheese on the bus.”",
+      "g": "x",
+      "e": {
+       "m": "keeps-everything"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-would-help",
+   "can": "fix",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "fix",
+    "pairs": [
+     {
+      "q": "The people at the back lean in and cup their ears.",
+      "a": "Speak louder.",
+      "w": "loud"
+     },
+     {
+      "q": "The talk was planned for two minutes. It is over in one, and nobody could follow.",
+      "a": "Slow down and pause.",
+      "w": "slow"
+     },
+     {
+      "q": "It starts with a small detail. Somebody whispers: what is this about?",
+      "a": "Say your topic at the start.",
+      "w": "topic"
+     },
+     {
+      "q": "The speaker reads whole sentences and never looks up.",
+      "a": "Use a card with key words.",
+      "w": "card"
+     },
+     {
+      "q": "Ten people want to see a tiny shell.",
+      "a": "Pass it around or draw it large.",
+      "w": "shell"
+     },
+     {
+      "q": "A listener asks something the speaker does not know.",
+      "a": "Say so, and offer to find out.",
+      "w": "know"
+     },
+     {
+      "q": "It goes from bees to trains to lunch.",
+      "a": "Keep to one topic.",
+      "w": "one"
+     },
+     {
+      "q": "The speaker just stops, and nobody knows if it is over.",
+      "a": "Say the main thing again and thank them.",
+      "w": "end"
+     },
+     {
+      "q": "“Some animals hide well.” Everybody waits to hear which animal, and how.",
+      "a": "Give an example.",
+      "w": "eg"
+     }
+    ]
+   }
+  },
+  {
+   "id": "across-the-room",
+   "can": "heard",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "The library opens at ten, but the side door is open at nine.",
+      "q": "when can I get in, and where?"
+     },
+     {
+      "line": "Bring boots, a hat and something to sit on, but no food.",
+      "q": "what must I bring, and what not?"
+     },
+     {
+      "line": "The blue bus goes to the lake. The green one only goes to the bridge.",
+      "q": "which bus goes to the lake?"
+     },
+     {
+      "line": "Mix two cups of flour with one cup of water, and wait twenty minutes.",
+      "q": "how much of each, and how long?"
+     }
+    ]
+   },
+   "materials": "a long room, a hallway or a quiet place outside",
+   "setup": "stand as far apart as the place allows | child has the line on paper: {line}",
+   "ask": "child looks at it, looks up and says it to you, once | you answer only from what you heard: {q} | then try it three ways: very fast; with the back to you; slowly with a short stop in the middle | ask: which way did I understand best? why? | it is the listener who decides if it was loud enough",
+   "watch": [
+    {
+     "see": "looks up, speaks slowly, and you can answer",
+     "means": "may be thinking of the listener",
+     "next": "try it with some noise, such as a running tap"
+    },
+    {
+     "see": "shouts",
+     "means": "loud can blur the words and hurts the throat",
+     "next": "say: send it to me; open the mouth wide and take a breath first"
+    },
+    {
+     "see": "gets quiet at the end of the sentence",
+     "means": "very common; the breath runs out",
+     "next": "make a short stop in the middle"
+    },
+    {
+     "see": "has a soft voice, or does not like to be loud",
+     "means": "people differ",
+     "next": "come closer, or use a microphone or a rolled paper; being understood is the aim"
+    }
+   ],
+   "safety": "away from the street; not close to an ear"
+  },
+  {
+   "id": "one-minute-talk",
+   "can": "talk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "topic": [
+      "how something in your home works",
+      "an animal you know something about",
+      "how to play a game you like",
+      "something you made or mended",
+      "a place you know well"
+     ]
+    }
+   },
+   "materials": "three small cards, a pencil, and a thing to show if there is one",
+   "setup": "the topic: {topic} | first card: what it is about | second: two things to tell or show | third: the one thing to remember | only a few words on each",
+   "ask": "child practices alone or to a toy, then speaks to you or to a few people | the listeners do not help and do not interrupt | afterward each listener says what they will remember | ask child: is that what you wanted them to remember? | child changes one thing and gives it once more",
+   "watch": [
+    {
+     "see": "the listeners can say the main thing",
+     "means": "the talk did its job",
+     "next": "give it to somebody who knows nothing about it"
+    },
+    {
+     "see": "the listeners remember a side thing",
+     "means": "it was stronger than the main thing",
+     "next": "move the main thing to the start, and say it again at the end"
+    },
+    {
+     "see": "reads from the cards",
+     "means": "may be holding on to them",
+     "next": "fewer words on them; begin with the first sentence by heart"
+    },
+    {
+     "see": "voice shakes, or child does not want to",
+     "means": "being nervous is common and no fault",
+     "next": "one listener, sitting side by side, or a sound recording for you two only"
+    },
+    {
+     "see": "looks at the thing or the floor",
+     "means": "fine if everybody can hear",
+     "next": "say: talk toward us; you need not look into eyes"
+    },
+    {
+     "see": "gets stuck on a word, or stammers",
+     "means": "says nothing about how good the talk is",
+     "next": "wait and listen to what is said; do not finish the word and do not say slow down"
+    }
+   ],
+   "safety": "no recording online; delete it when child wants | the thing to show is not sharp, hot or alive"
+  },
+  {
+   "id": "coach-the-speaker",
+   "can": "coach",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "slip": "mumble into your sleeve",
+      "tip": "hands down, chin up, and speak to the person farthest away"
+     },
+     {
+      "slip": "rush without a single stop",
+      "tip": "stop after each sentence and breathe"
+     },
+     {
+      "slip": "forget to say what it is about",
+      "tip": "say the topic in the first sentence"
+     },
+     {
+      "slip": "wander off to three other things",
+      "tip": "choose one thing and leave the rest out"
+     },
+     {
+      "slip": "stop in the middle and walk away",
+      "tip": "say the main thing once more, then thank them"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you give a half-minute talk about something in the room, and {slip} | do only that one thing wrong",
+   "ask": "say: you are my coach. what worked? what one thing should I change, and why? | do exactly what child says, and give the talk again | ask: better? | one good tip: {tip} | then child gives a talk with a slip, and you find it",
+   "watch": [
+    {
+     "see": "names what was wrong for the listener",
+     "means": "may be able to use it for own talks",
+     "next": "ask: which of these happens to you?"
+    },
+    {
+     "see": "says only: it was bad",
+     "means": "has noticed something",
+     "next": "ask: at which moment did you stop following me?"
+    },
+    {
+     "see": "gives five tips at once",
+     "means": "sees a lot",
+     "next": "say: I can do one; which matters most?"
+    },
+    {
+     "see": "starts with what was good",
+     "means": "a coach people like to listen to",
+     "next": "do the same when child speaks"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "looking people in the eye, as a rule": "differs between people and cultures",
+  "a mark for not being nervous": "nobody can see it, and it is no fault"
+ },
+ "sources": [
+  "https://edutopia.org/article/helping-elementary-students-public-speaking",
+  "https://iris.peabody.vanderbilt.edu/module/beh1/cresource/q1/p03/",
+  "https://www.curriculumonline.ie/getmedia/0a2dce00-84bc-4255-8285-89013de96539/A-Structured-Approach-to-Public-Speaking-Skill.pdf (summary only)",
+  "https://www.nidcd.nih.gov/health/stuttering"
+ ],
+ "lines": {
+  "place": "a short talk about why bread rises. where does this sentence belong?",
+  "place.o": "it tells the listeners what is coming, or makes them want to know",
+  "place.m": "it explains or shows something about rising bread",
+  "place.e": "it closes the talk: it says the main thing once more, thanks people or asks for questions",
+  "place.x": "it does not help anybody understand why bread rises, even if it is true or about bread",
+  "fix": "this happens in a talk. what would help?",
+  "fix.why": "look at what is going wrong for the listeners, or for the speaker, and mend just that",
+  "fix.loud": "they show that they cannot hear; a louder voice reaches them",
+  "fix.slow": "half the time means twice as fast; stops give people time",
+  "fix.topic": "nobody has told them the topic yet",
+  "fix.card": "a few words on a card cannot be read out, so one has to tell it",
+  "fix.shell": "it is too small to see from a seat",
+  "fix.know": "nobody knows everything; an honest answer is a good one",
+  "fix.one": "three topics in one talk; one is enough",
+  "fix.end": "the main thing and thanks tell people that it is the end",
+  "fix.eg": "an example tells which one and how"
+ }
+}

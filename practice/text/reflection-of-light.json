@@ -1,0 +1,184 @@
+{
+ "title": "How light bounces",
+ "intro": "Your child is learning that light bounces off things, and that a very smooth surface keeps it in order, so there is a picture.",
+ "errors": {
+  "dull-means-no-picture": {
+   "means": "Glass, water and dark screens were not made to be mirrors, so your child may not think of them.",
+   "next": "Look at a switched-off phone together and ask, \"What do you see?\""
+  },
+  "other-guess": {
+   "means": "This may be a guess, or a word may be new.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "shiny-means-picture": {
+   "means": "Crumpled foil is shiny too, so any shiny thing may seem a mirror.",
+   "next": "Ask, \"Is it smooth, or full of tiny bumps?\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Ask, \"What made you choose that one?\""
+  },
+  "mirror-makes-light": {
+   "means": "It looks bright, so it may seem to make the light.",
+   "next": "Ask, \"Would you see it in a room with no light at all?\""
+  },
+  "only-mirrors-send-light": {
+   "means": "With mirrors the bounce is easy to see.",
+   "next": "Ask, \"How do you see this page?\""
+  },
+  "wrong-slant": {
+   "means": "Your child may know that light bounces, and not yet where to.",
+   "next": "Roll a ball at a wall at a slant and watch where it goes."
+  },
+  "step-back-shows-more": {
+   "means": "Most grown-ups think so too.",
+   "next": "Mark on the mirror where chin and hair are, then step back."
+  },
+  "sun-play": {
+   "means": "The bright spot is fun to play with.",
+   "next": "Say, \"A mirror can throw sunlight into eyes and harm them. Use a flashlight.\""
+  }
+ },
+ "tasks": {
+  "picture-or-glow": {
+   "title": "Picture or no picture?",
+   "about": "This checks whether your child can tell which surfaces can show a clear picture."
+  },
+  "where-does-the-light-go": {
+   "title": "Where does the light go?",
+   "about": "This checks whether your child can use the bounce to explain what is seen."
+  },
+  "hit-the-target": {
+   "title": "Hit the target",
+   "materials": "A flashlight that throws a narrow beam, a small unbreakable mirror or one with a frame and no sharp edge, and the target: {target}.",
+   "setup": "Dim the room. Lay the flashlight still on a table, shining at the mirror. Your child holds the mirror and stands beside the beam, not in it.",
+   "say": "\"Bring the light to the target: {target}. Only the mirror may move. How will you have to turn it?\" One hint: {hint}. Ask, \"If I turn the mirror a tiny bit, how far does the spot jump? What is your rule? Tell it as if on the phone.\" The light leaves at the same slant, on the other side.",
+   "watch": [
+    {
+     "see": "Turns the mirror first in thought, then by hand.",
+     "means": "Your child can predict the bounce.",
+     "next": "Try two mirrors, one after the other."
+    },
+    {
+     "see": "Moves the mirror about until it hits.",
+     "means": "Trying is a fair start.",
+     "next": "Ask, \"Call out where the spot will be before you turn.\""
+    },
+    {
+     "see": "Has no spot to see.",
+     "means": "The light is too wide or the room too bright.",
+     "next": "Tape a card with a hole as big as a coin in front of the flashlight, and close the curtains."
+    },
+    {
+     "see": "Holds the mirror flat toward the target.",
+     "means": "Your child aims the mirror itself, as one aims a lamp.",
+     "next": "Roll a ball at a wall at a slant and ask, \"Where does it go?\""
+    }
+   ],
+   "safety": "No light into eyes, not by way of a mirror either. No laser, also no laser pointer or laser toy: a beam can harm an eye for good, also when it bounces off something shiny. Clear the floor in the dim room. Never do this with sunlight: a mirror can throw it into eyes, and a magnifying mirror can start a fire. Put mirrors out of the sun after. Glass mirror: you hold it. If it breaks, your child stays away and you clear it up."
+  },
+  "spoil-the-picture": {
+   "title": "Spoil the picture",
+   "materials": "{thing}, and a colored toy or pen to hold above it.",
+   "setup": "Set up near a lamp or a bright window, but out of the sunshine.",
+   "say": "Your child holds the pen close above it and looks for its picture. \"We will {spoil}. What will you see?\" Do it. Ask, \"Did it send back less light, or the same light in other directions?\" Answer: {ans}. Ask, \"Can you bring the picture back?\" {back}.",
+   "watch": [
+    {
+     "see": "Says the light goes all ways now.",
+     "means": "Your child has the reason.",
+     "next": "Ask, \"Why does a wall show no picture, though it is bright?\""
+    },
+    {
+     "see": "Says it is not shiny any more.",
+     "means": "Look closely together: each bit still glints.",
+     "next": "Tilt it slowly under the lamp."
+    },
+    {
+     "see": "Sees hardly any picture in the foil at first.",
+     "means": "Foil is a poor mirror, and the dull side is worse.",
+     "next": "Use the shinier side and hold the pen very close."
+    },
+    {
+     "see": "Says it is broken.",
+     "means": "The picture is broken. The foil or the water is not.",
+     "next": "Ask, \"What exactly has changed, the stuff or its shape?\""
+    }
+   ],
+   "safety": "Stay beside your child at the water. Empty the bowl at once after, and wipe the floor. Foil edges can cut: fold them over. Never look at the sun. Never send sunlight from a mirror or shiny thing into eyes.",
+   "values": {
+    "smoothing with a spoon helps only a little": "Smoothing with a spoon helps only a little",
+    "wait until it is still, and the picture is back": "Wait until it is still, and the picture is back"
+   }
+  },
+  "the-mirror-bet": {
+   "title": "The mirror bet",
+   "materials": "A mirror fixed to a wall at face height, and a bit of soap or small bits of tape for the marks.",
+   "setup": "{who}. The one looking closes one eye, stands about an arm length away and keeps the head still.",
+   "say": "One looks, the other marks on the mirror where the top of the hair and the bottom of the chin appear. \"We will step back three big steps, straight back. Will your face still reach from mark to mark? Will you see more of yourself?\" Write the bet. Step back and look with the head at the same height. Usual result: hair and chin are still at the marks. The marks are about half as far apart as on the real face. Ask, \"How tall must a mirror be to show all of you?\" About half your height.",
+   "watch": [
+    {
+     "see": "Is surprised and tries again.",
+     "means": "So are most grown-ups.",
+     "next": "Change places and do it again."
+    },
+    {
+     "see": "Says you see more from farther away.",
+     "means": "In a room mirror you do see more of the room.",
+     "next": "Ask, \"More of the room, or more of you?\""
+    },
+    {
+     "see": "Finds the marks do not fit after stepping back.",
+     "means": "The head went up, down or to one side.",
+     "next": "Stick a strip of tape on the floor to stand behind, and keep to one height."
+    },
+    {
+     "see": "Draws the way of the light from chin to mirror to eye.",
+     "means": "Your child has the reason.",
+     "next": "Ask, \"Where on the mirror does that light bounce?\""
+    }
+   ],
+   "safety": "Look behind before stepping back, and clear the floor. A glass mirror stays on the wall. Clean the marks off after.",
+   "values": {
+    "your child looks and you mark": "Your child looks and you mark",
+    "you look and your child marks": "You look and your child marks"
+   }
+  }
+ },
+ "lines": {
+  "surface": "In good light, can you see a mirror picture in it? Tap one. Then tap the check mark.",
+  "surface.c": "It is so smooth that the light leaves it in order.",
+  "surface.n": "Tiny bumps or threads scatter the light to all sides. You see the thing itself and no picture.",
+  "surface.r3": "The glass sends back part of the light from the room. By day the light from outside drowns it.",
+  "surface.r5": "It is smooth, so there is a picture. It is bent because the spoon is curved.",
+  "surface.r7": "Black takes in much of the light. The smooth top sends some back in order.",
+  "surface.r15": "Each little face of the foil sends the light another way.",
+  "surface.r16": "The ripples send the light in many directions.",
+  "surface.r17": "Snow sends back nearly all the light, but in all directions.",
+  "surface.r21": "It sparkles, as each bit sends light another way.",
+  "bounce.apple": "Why does it look red? Tap one. Then tap the check mark.",
+  "bounce.apple.why": "It takes in most of the other colors. It sends the red on to your eyes.",
+  "bounce.straight": "Where does it go? Tap one. Then tap the check mark.",
+  "bounce.straight.why": "No slant coming in, so no slant going out.",
+  "bounce.slant": "Where does it go? Tap one. Then tap the check mark.",
+  "bounce.slant.why": "It leaves on the other side at the same slant, like a ball rolled at a wall.",
+  "bounce.eyes": "What does your friend see in the mirror? Tap one. Then tap the check mark.",
+  "bounce.eyes.why": "Light can take the same way in both directions. No mirror in view means the driver cannot see you. Even with the mirror in view the driver may not be looking, so keep well away from a car that may move.",
+  "bounce.back": "How much of yourself do you see now? Tap one. Then tap the check mark.",
+  "bounce.back.why": "You look smaller and so does the mirror. The marks for chin and hair stay put.",
+  "bounce.dark": "What does it show? Tap one. Then tap the check mark.",
+  "bounce.dark.why": "A mirror only sends light on. It makes none.",
+  "bounce.vest": "What does the vest do? Tap one. Then tap the check mark.",
+  "bounce.vest.why": "Its bands are made to send light back where it came from.",
+  "bounce.wall": "Why do you see your face only in the mirror? Tap one. Then tap the check mark.",
+  "bounce.wall.why": "The wall is full of tiny bumps and mixes the light up.",
+  "bounce.truck": "Why? Tap one. Then tap the check mark.",
+  "bounce.truck.why": "The mirror in the car ahead turns it round again.",
+  "bounce.sunspot": "What is best? Tap one. Then tap the check mark.",
+  "bounce.sunspot.why": "Sunlight from a mirror can harm eyes just as the Sun can. A flashlight is good for this game.",
+  "bounce.shirt": "Why? Tap one. Then tap the check mark.",
+  "bounce.shirt.why": "Black takes in most of the light, and not quite all.",
+  "bounce.left": "Which hand goes up in the picture? Tap one. Then tap the check mark.",
+  "bounce.left.why": "The mirror does not swap the sides. It swaps front and back, as if you were pulled through.",
+  "reason.eyes.why": "Light can take the same way in both directions. So if you cannot see a driver in the mirror, the driver cannot see you. Even if you can, the driver may not be looking, so keep well away from a car that may move."
+ }
+}

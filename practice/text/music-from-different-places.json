@@ -1,0 +1,141 @@
+{
+ "title": "Music from different places",
+ "intro": "Your child is learning that people in many places make music, each with its own sounds, instruments and uses, and that music travels and mixes. One song does not stand for a whole country.",
+ "errors": {
+  "one-for-all": {
+   "means": "Your child may take one song for a whole country or continent. It is the only one they have met.",
+   "next": "Look together for a second song from the same place that sounds quite different."
+  },
+  "mine-is-normal": {
+   "means": "Your child may take their own music for the usual one. What we hear every day feels like the rule.",
+   "next": "Ask, \"How may our music sound to them?\""
+  },
+  "other-way-is-less": {
+   "means": "Your child may take another way of learning or playing for a poorer one, and may know only one way.",
+   "next": "Ask, \"What must this player be able to do?\""
+  },
+  "places-never-mix": {
+   "means": "Your child may think music stays where it began. Maps look like that.",
+   "next": "Ask, \"Who took it along, and where to?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be settling on the first answer that seems to fit.",
+   "next": "Read all three together, then try each one before choosing."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Read the clue again and ask your child to say what it tells."
+  }
+ },
+ "tasks": {
+  "who-plays-what": {
+   "title": "Who plays what?",
+   "about": "This checks whether your child knows some instruments and traditions by how they are played and where they come from."
+  },
+  "what-may-we-say": {
+   "title": "What may we say?",
+   "about": "This checks whether your child draws only what an example allows."
+  },
+  "two-listens": {
+   "title": "Two listens",
+   "materials": "A map or globe, and a recording or film from a library or online.",
+   "setup": "Find and check the recording first. Today you listen to {what}, from {place}. Find the place on the map together. Say who is playing, if the page tells it.",
+   "say": "\"The first time, just listen.\" Then say, \"Now listen for {notice}.\" Ask, \"What is new to you? What do you know already?\" Look at a film of the players and ask, \"What do hands and mouth do?\" Then find a second piece of music from the same place that sounds quite different.",
+   "watch": [
+    {
+     "see": "Says, \"That sounds weird.\"",
+     "means": "It is new to your child's ear.",
+     "next": "Say, \"New to us. Somebody else was sung to sleep with it. What makes it sound new?\""
+    },
+    {
+     "see": "Hears something you missed.",
+     "means": "Your child listens well.",
+     "next": "Play it again and look for it together."
+    },
+    {
+     "see": "Does not like it.",
+     "means": "That is allowed.",
+     "next": "Ask for one thing your child heard, and stop there."
+    },
+    {
+     "see": "Says, \"So that is what they all listen to.\"",
+     "means": "One example feels like all.",
+     "next": "Look for the second piece now."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  },
+  "two-parts-one-pattern": {
+   "title": "Two parts, one pattern",
+   "materials": "Nothing, or two boxes that sound different.",
+   "setup": "Count together, slowly and evenly, one to eight, again and again.",
+   "say": "First you both count and one claps on {a}. Then the other claps on {b}. Now both clap at the same time, still counting. Ask, \"What does it sound like together?\" Swap parts. Then count in a whisper, then not at all. Many kinds of music are built from parts like this. Yours is a made-up one.",
+   "watch": [
+    {
+     "see": "Holds their own part against yours.",
+     "means": "Your child can listen and keep to it.",
+     "next": "Drop the counting."
+    },
+    {
+     "see": "Slips into your part.",
+     "means": "Yours pulls.",
+     "next": "Go slower, or turn back to back."
+    },
+    {
+     "see": "Loses count.",
+     "means": "It is two jobs at once.",
+     "next": "One counts, the other claps."
+    }
+   ],
+   "safety": "Clap softly, not close to an ear."
+  },
+  "three-songs-for-a-visitor": {
+   "title": "Three songs for a visitor",
+   "materials": "Paper and a pencil.",
+   "setup": "Say, \"Think of {who}. This visitor has never heard any music from where we live, and will hear only three pieces.\"",
+   "say": "Your child chooses three, from any time, in any language. Ask, \"What does each one show? What would the visitor get wrong after hearing only the first? Which people who live here are still missing?\" Write one sentence for each piece. Then ask, \"What would you like to hear from them?\"",
+   "watch": [
+    {
+     "see": "Chooses three very different ones.",
+     "means": "Your child shows that a place has many sides.",
+     "next": "Ask, \"Which one would a neighbor have chosen?\""
+    },
+    {
+     "see": "Chooses three favorites that sound alike.",
+     "means": "Your child starts from their own taste.",
+     "next": "Ask, \"What would the visitor think of us then?\""
+    },
+    {
+     "see": "Takes a song from another country.",
+     "means": "It may be what people here listen to.",
+     "next": "That is fine. Ask how it came here."
+    }
+   ],
+   "safety": "The visitor is made up. No real messages to people you do not know."
+  }
+ },
+ "lines": {
+  "world": "Which one is it? Tap one. Then tap the check mark.",
+  "world.why": "The clue tells where it comes from and how it is played.",
+  "say.one": "What is a fairer thing to say? Tap one. Then tap the check mark.",
+  "say.one.why": "Africa has more than fifty countries, and each has many kinds of music.",
+  "say.home": "For whom does it sound new? Tap one. Then tap the check mark.",
+  "say.home.why": "New or usual depends on what you grew up with.",
+  "say.slow": "What is going on? Tap one. Then tap the check mark.",
+  "say.slow.why": "Many performances in northern India open with a slow part without a beat, to show the notes of the raga.",
+  "say.gaps": "What happens when both play? Tap one. Then tap the check mark.",
+  "say.gaps.why": "The parts are made to fit into each other, like the teeth of a zipper.",
+  "say.ear": "What is true? Tap one. Then tap the check mark.",
+  "say.ear.why": "To keep hundreds of songs in your head takes a good ear and much practice.",
+  "say.phone": "What does this show? Tap one. Then tap the check mark.",
+  "say.phone.why": "People everywhere listen to more than one kind.",
+  "say.samba": "What does this show? Tap one. Then tap the check mark.",
+  "say.samba.why": "People keep music through terrible times too, and new music can grow from it.",
+  "say.berlin": "What does this show? Tap one. Then tap the check mark.",
+  "say.berlin.why": "They learned it from people who know it, and they say where it comes from.",
+  "say.letter": "What might she think? Tap one. Then tap the check mark.",
+  "say.letter.why": "The orchestra is just as new to her as the gamelan may be to you.",
+  "say.waila": "What does this show? Tap one. Then tap the check mark.",
+  "say.waila.why": "O'odham musicians took up new instruments and dances and played them in their own way. Families dance to it today."
+ }
+}

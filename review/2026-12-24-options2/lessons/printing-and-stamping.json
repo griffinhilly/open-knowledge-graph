@@ -1,0 +1,17 @@
+{
+ "id": "printing-and-stamping",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Draw it with a marker\", \"Press an object into thin paint, then on paper\", \"Fold the paper in half\", \"Blow on the paint\"]",
+   "new": "  options: [\"Draw the shape with a marker on the paper\", \"Press an object into thin paint, then on paper\", \"Fold the paper in half\", \"Blow on the paint\"]",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"A song\", \"Half of a potato\", \"The wind\", \"A shadow\"]",
+   "new": "  options: [\"A song you know\", \"Half of a potato\", \"The wind\", \"A shadow on the wall\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

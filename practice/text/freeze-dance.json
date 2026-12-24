@@ -1,0 +1,201 @@
+{
+ "title": "Freeze dance",
+ "intro": "Your child moves while the music plays, holds still when it stops and moves again when it starts. The practice is in noticing the stop and holding the body still, and breathing, blinking and a wobble are fine.",
+ "errors": {},
+ "tasks": {
+  "do-not-trust-me": {
+   "title": "Do not trust me",
+   "materials": "For the music, use {music}.",
+   "setup": "First play the plain game a few times: dance, stop, dance. Then say, \"Now I may try to trick you. Go by the music, not by me.\" If your child does not hear well, play the card with a stop to see or feel in place of this one.",
+   "say": "Put the music on and say, \"We both {move}.\" Sometimes stop the music and go on moving. Sometimes let the music go on and stand still. In between, do it the right way. After a while ask, \"What told you when to stop?\" Then let your child trick you.",
+   "watch": [
+    {
+     "see": "Goes by the music, and laughs at you.",
+     "means": "Your child may be using ears instead of eyes.",
+     "next": "Make the tricks rarer, so that they come as a surprise."
+    },
+    {
+     "see": "Does what you do.",
+     "means": "Watching others is how most games are learned.",
+     "next": "Play one round with you a few steps behind your child, watching. Then try tricks again."
+    },
+    {
+     "see": "Stops with the music, then starts again because you move.",
+     "means": "Your child heard it. Holding on is the hard part.",
+     "next": "Make the stops very short at first."
+    },
+    {
+     "see": "Stands still to be sure.",
+     "means": "Your child is being careful, or wants to see what you do.",
+     "next": "Say, \"When it plays, we move.\" Start with one trick only."
+    },
+    {
+     "see": "Is cross at being tricked.",
+     "means": "Tricks are not for everybody.",
+     "next": "Play the plain game, or let your child do the tricking."
+    }
+   ],
+   "safety": "Clear the floor, keep away from stairs, hard corners and hot things, and put away rugs that slide. Dance in bare feet or shoes, with no socks on smooth floors. With a wheelchair, walker or unsteady legs, give extra room; sitting down or using hands only is the full game. A child who does not hear well needs to see you or the sign. Never grab your child from behind. Keep music at low to middle volume, with no ear close to a speaker. Watch your child the whole time. If your child spins and gets dizzy, stop and sit down."
+  },
+  "a-stop-you-can-see-or-feel": {
+   "title": "Stop by a sign",
+   "materials": "You need {need}. Add music if you like.",
+   "setup": "This is the sign for stop: {sign}. Show it, and what it means. Stand or sit where your child can see it, or feel it.",
+   "say": "\"This time the sign tells us when to stop. Move any way you like.\" Give the sign at surprising moments and hold it for about two breaths. {again} Then swap: {swap}. If your child hears music, ask, \"Which is easier for you, this one or music that stops?\" Otherwise ask, \"Shall we keep this sign or find another one?\"",
+   "watch": [
+    {
+     "see": "Stops at the sign.",
+     "means": "Your child may be watching, or feeling, for the change.",
+     "next": "See whether your child can still do it when the stop comes sooner, or later, than expected."
+    },
+    {
+     "see": "Misses the sign while dancing.",
+     "means": "Your child may be busy dancing, or did not notice it.",
+     "next": "Move more slowly. {missed}. Use a light tap on the arm, if you have agreed on that."
+    },
+    {
+     "see": "Looks at the sign all the time and hardly moves.",
+     "means": "Your child is being careful.",
+     "next": "Say that the sign stays for a while, so there is no hurry."
+    },
+    {
+     "see": "Starts again too early.",
+     "means": "Holding still is hard.",
+     "next": "Make the stop shorter."
+    },
+    {
+     "see": "Likes this one better than music.",
+     "means": "Seeing or feeling may suit your child.",
+     "next": "Play it this way from now on."
+    }
+   ],
+   "safety": "Clear the floor, keep away from stairs, hard corners and hot things, and put away rugs that slide. Dance in bare feet or shoes, with no socks on smooth floors. With a wheelchair, walker or unsteady legs, give extra room; sitting down or using hands only is the full game. A child who does not hear well needs to see you or the sign. Never grab your child from behind. Keep music at low to middle volume, with no ear close to a speaker. Watch your child the whole time. If your child spins and gets dizzy, stop and sit down. Do not flash lights on and off fast, and do not climb to reach a switch.",
+   "values": {
+    "a wooden table or floor that shakes when you drum on it with your hands; try it first; here the rest of the body moves and the hands stay": "a wooden table or floor that shakes when you drum on it with your hands. Try it first. In this version the hands stay put and the rest of the body moves",
+    "cloth down: go on": "Lowering the cloth means go on.",
+    "light on: go on": "The light coming back on means go on.",
+    "drumming again: go on": "When the drumming starts again, go on.",
+    "arms down: go on": "Lowering your arms means go on.",
+    "stand where child faces you": "Stand where your child faces you",
+    "leave the light off for longer, or play when the room is a little darker": "Leave the light off for longer, or play when the room is a little darker",
+    "drum harder; both of child's hands flat on the table or floor": "Drum harder, with both of your child's hands flat on the table or floor",
+    "child gives the sign and you move": "your child gives the sign and you move",
+    "child says now, and you work the switch": "your child says \"Now\" and you work the switch",
+    "child drums and stops, and you feel it": "your child drums and stops, and you feel it"
+   }
+  },
+  "statue-of-what": {
+   "title": "Which statue",
+   "materials": "A phone or radio, or your voice.",
+   "setup": "Choose the shape before the music starts: {shape}. Try it once with no music. {more}",
+   "say": "\"When the music stops, you are {shape}.\" Put the music on and dance. When you turn it off, hold the shape for about three slow breaths. Then your child names a shape, which can be a funny one, and you both do it.",
+   "watch": [
+    {
+     "see": "Stops and gets into the shape.",
+     "means": "Your child may be keeping the shape in mind while dancing.",
+     "next": "Use two shapes in turn and ask, \"Which one comes now?\""
+    },
+    {
+     "see": "Stops at once and forgets the shape.",
+     "means": "One of the two jobs is done.",
+     "next": "Say the shape again just before the stop."
+    },
+    {
+     "see": "Wobbles, or needs a hand on a wall or chair.",
+     "means": "That is how balance is practiced.",
+     "next": "That is fine. Choose a wider or lower shape."
+    },
+    {
+     "see": "Does the shape all the time.",
+     "means": "Your child likes the shape.",
+     "next": "Ask, \"How does that one dance?\""
+    },
+    {
+     "see": "Holds it and giggles.",
+     "means": "Giggling is allowed.",
+     "next": "Say, \"A laughing statue!\""
+    }
+   ],
+   "safety": "Clear the floor, keep away from stairs, hard corners and hot things, and put away rugs that slide. Dance in bare feet or shoes, with no socks on smooth floors. With a wheelchair, walker or unsteady legs, give extra room; sitting down or using hands only is the full game. A child who does not hear well needs to see you or the sign. Never grab your child from behind. Keep music at low to middle volume, with no ear close to a speaker. Watch your child the whole time. If your child spins and gets dizzy, stop and sit down. No one-legged shapes on or near furniture. Touching a wall for balance is fine. For low shapes, go down slowly. There is no hurry.",
+   "values": {
+    "sitting down or bending the head counts": "Sitting down or bending the head counts.",
+    "arms, legs, fingers or a wide mouth, all of it counts": "Arms, legs, fingers or a wide mouth all count.",
+    "next time a tree in a storm that has just stopped": "Next time, try a tree in a storm that has just stopped.",
+    "next time the other way round": "Next time, do it the other way around.",
+    "on the floor, on a chair or only with the head on the hands": "The cat can sleep on the floor, on a chair or with only the head on the hands."
+   }
+  },
+  "upside-down-rule": {
+   "title": "Upside-down rule",
+   "materials": "A phone or radio, or a pot and a wooden spoon.",
+   "setup": "First play it the usual way for a minute. Then say, \"Now the rule is upside down.\"",
+   "say": "\"When it is quiet, you move. When the music plays, you are a statue.\" Show it once together. This round, {how}. Start with long stretches, then shorter ones. Then ask, \"Which way are we playing now?\" and go back to the usual way.",
+   "watch": [
+    {
+     "see": "Moves in the quiet and stops for the music.",
+     "means": "Your child may be holding a new rule against an old habit.",
+     "next": "Change the rule in the middle, and say so."
+    },
+    {
+     "see": "Dances when the music comes on.",
+     "means": "The old rule is strong. Grown-ups slip as well.",
+     "next": "Say the rule aloud at each change: \"Music: statue!\""
+    },
+    {
+     "see": "Looks at you first, then does the same.",
+     "means": "Your child may be going by you.",
+     "next": "Stand a few steps behind your child, watching, for a round."
+    },
+    {
+     "see": "Gets mixed up and laughs.",
+     "means": "That is the fun of it.",
+     "next": "Go on, without counting mistakes."
+    },
+    {
+     "see": "Does not like it.",
+     "means": "The usual game is good too.",
+     "next": "Go back to it."
+    }
+   ],
+   "safety": "Clear the floor, keep away from stairs, hard corners and hot things, and put away rugs that slide. Dance in bare feet or shoes, with no socks on smooth floors. With a wheelchair, walker or unsteady legs, give extra room; sitting down or using hands only is the full game. A child who does not hear well needs to see you or the sign. Never grab your child from behind. Keep music at low to middle volume, with no ear close to a speaker. Watch your child the whole time. If your child spins and gets dizzy, stop and sit down."
+  },
+  "you-run-the-music": {
+   "title": "You run the music",
+   "materials": "For the music, use {music}.",
+   "setup": "Your child has the music and you dance. Others may join, such as brothers, sisters, or toys in your hands. Before each round, your child looks first to see whether there is room for everybody.",
+   "say": "\"You decide when it stops. The dancers do not know.\" Your child starts and stops as they like. This time, {extra}. After a while ask, \"When was it hardest for me?\" Then, \"How long can you make me wait?\"",
+   "watch": [
+    {
+     "see": "Makes stops, some short and some long.",
+     "means": "Your child is using music and quiet on purpose.",
+     "next": "Ask, \"Can you make one that I do not expect?\""
+    },
+    {
+     "see": "Stops and starts very fast.",
+     "means": "Your child likes the power of it.",
+     "next": "Droop slowly, in a silly way, and say, \"I need a bit more dancing in between.\""
+    },
+    {
+     "see": "Never stops.",
+     "means": "Your child is enjoying the music or watching you.",
+     "next": "Say, \"I am getting tired. What could you do?\""
+    },
+    {
+     "see": "Always stops after the same time.",
+     "means": "Even stops are a start.",
+     "next": "Count aloud and say, \"I know when it comes!\""
+    },
+    {
+     "see": "Wants to dance as well.",
+     "means": "Dancing and running the music at once is hard.",
+     "next": "You run the music, and your child dances and calls \"Stop!\""
+    }
+   ],
+   "safety": "Clear the floor, keep away from stairs, hard corners and hot things, and put away rugs that slide. Dance in bare feet or shoes, with no socks on smooth floors. With a wheelchair, walker or unsteady legs, give extra room; sitting down or using hands only is the full game. A child who does not hear well needs to see you or the sign. Never grab your child from behind. Keep music at low to middle volume, with no ear close to a speaker. Watch your child the whole time. If your child spins and gets dizzy, stop and sit down. Whoever leads looks first to see that there is room for everybody.",
+   "values": {
+    "a phone or radio; show child the one button": "a phone or radio, and show your child the one button to use",
+    "you ask before each round: fast or slow?": "you ask before each round whether to go fast or slow"
+   }
+  }
+ }
+}

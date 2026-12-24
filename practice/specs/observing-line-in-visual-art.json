@@ -1,0 +1,423 @@
+{
+ "topic": "observing-line-in-visual-art",
+ "understand": {
+  "jobs": "lines in a picture have jobs: show an edge, make a place dark, show a surface, show movement; one line can have two jobs",
+  "look": "look before you judge: how many, how long, how thick, which way, how close together",
+  "hand": "each artist has their own way with lines; you can describe it and try it",
+  "none": "some pictures have hardly any drawn lines; colors that meet make edges"
+ },
+ "can": {
+  "job": {
+   "claim": "recognize",
+   "does": "says which job lines have"
+  },
+  "look": {
+   "claim": "explain",
+   "does": "describes the lines in a real picture with proof"
+  },
+  "copy": {
+   "claim": "produce",
+   "does": "tries out a small piece of an artist's lines"
+  },
+  "swap": {
+   "claim": "transfer",
+   "does": "draws the same thing with somebody else's kind of line"
+  }
+ },
+ "errors": {
+  "misses-the-edge": {
+   "looks": "overlooks that the line shows an edge",
+   "suggests": "may look at the thing and not at the line",
+   "next": "ask: what would be gone without this line?"
+  },
+  "misses-the-dark": {
+   "looks": "overlooks that many lines make a dark place",
+   "suggests": "may look at single lines",
+   "next": "step back until the lines melt together"
+  },
+  "misses-the-surface": {
+   "looks": "overlooks that marks show a surface",
+   "suggests": "may take them for an outline or shade",
+   "next": "ask: how would it feel there?"
+  },
+  "misses-the-movement": {
+   "looks": "overlooks that the lines show movement",
+   "suggests": "may take them for real things",
+   "next": "ask: would you see these lines if you stood there?"
+  }
+ },
+ "lines": {
+  "job": "what are these lines doing in the drawing?",
+  "job.edge": "they show where a thing ends",
+  "job.dark": "many lines close together, or crossed, make a place look darker",
+  "job.skin": "marks like these show what a surface is like, such as hair, wood, wool or scales",
+  "job.go": "they show that something moves or shakes; you would not see them in real life"
+ },
+ "tasks": [
+  {
+   "id": "what-is-the-line-for",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "job",
+    "groups": {
+     "edge": "Shows an edge",
+     "dark": "Makes a place dark",
+     "skin": "Shows a surface",
+     "go": "Shows movement"
+    },
+    "items": [
+     {
+      "t": "One line all the way around a pear",
+      "g": "edge",
+      "e": {
+       "dark": "misses-the-edge",
+       "skin": "misses-the-edge",
+       "go": "misses-the-edge"
+      }
+     },
+     {
+      "t": "A line where the hill meets the sky",
+      "g": "edge",
+      "e": {
+       "dark": "misses-the-edge",
+       "skin": "misses-the-edge",
+       "go": "misses-the-edge"
+      }
+     },
+     {
+      "t": "The outline of a hand, empty inside",
+      "g": "edge",
+      "e": {
+       "dark": "misses-the-edge",
+       "skin": "misses-the-edge",
+       "go": "misses-the-edge"
+      }
+     },
+     {
+      "t": "A bold line around the hero of a comic",
+      "g": "edge",
+      "e": {
+       "dark": "misses-the-edge",
+       "skin": "misses-the-edge",
+       "go": "misses-the-edge"
+      }
+     },
+     {
+      "t": "One stroke for the rim of a cup",
+      "g": "edge",
+      "e": {
+       "dark": "misses-the-edge",
+       "skin": "misses-the-edge",
+       "go": "misses-the-edge"
+      }
+     },
+     {
+      "t": "Many close lines on the side of a box away from the lamp",
+      "g": "dark",
+      "e": {
+       "edge": "misses-the-dark",
+       "skin": "misses-the-dark",
+       "go": "misses-the-dark"
+      }
+     },
+     {
+      "t": "Crossed lines under a table",
+      "g": "dark",
+      "e": {
+       "edge": "misses-the-dark",
+       "skin": "misses-the-dark",
+       "go": "misses-the-dark"
+      }
+     },
+     {
+      "t": "Lines packed tighter and tighter toward the back of a cave",
+      "g": "dark",
+      "e": {
+       "edge": "misses-the-dark",
+       "skin": "misses-the-dark",
+       "go": "misses-the-dark"
+      }
+     },
+     {
+      "t": "Rows of close strokes in the shade of a tree",
+      "g": "dark",
+      "e": {
+       "edge": "misses-the-dark",
+       "skin": "misses-the-dark",
+       "go": "misses-the-dark"
+      }
+     },
+     {
+      "t": "Crossed lines inside an open doorway at night",
+      "g": "dark",
+      "e": {
+       "edge": "misses-the-dark",
+       "skin": "misses-the-dark",
+       "go": "misses-the-dark"
+      }
+     },
+     {
+      "t": "Hundreds of short strokes on a hare's back",
+      "g": "skin",
+      "e": {
+       "edge": "misses-the-surface",
+       "dark": "misses-the-surface",
+       "go": "misses-the-surface"
+      }
+     },
+     {
+      "t": "Wavy lines with a knot on a board",
+      "g": "skin",
+      "e": {
+       "edge": "misses-the-surface",
+       "dark": "misses-the-surface",
+       "go": "misses-the-surface"
+      }
+     },
+     {
+      "t": "Tiny loops all over a sweater",
+      "g": "skin",
+      "e": {
+       "edge": "misses-the-surface",
+       "dark": "misses-the-surface",
+       "go": "misses-the-surface"
+      }
+     },
+     {
+      "t": "Little overlapping curves on a fish",
+      "g": "skin",
+      "e": {
+       "edge": "misses-the-surface",
+       "dark": "misses-the-surface",
+       "go": "misses-the-surface"
+      }
+     },
+     {
+      "t": "Short upright strokes all over a lawn",
+      "g": "skin",
+      "e": {
+       "edge": "misses-the-surface",
+       "dark": "misses-the-surface",
+       "go": "misses-the-surface"
+      }
+     },
+     {
+      "t": "Three dashes behind a runner",
+      "g": "go",
+      "e": {
+       "edge": "misses-the-movement",
+       "dark": "misses-the-movement",
+       "skin": "misses-the-movement"
+      }
+     },
+     {
+      "t": "Curves behind a swinging bat",
+      "g": "go",
+      "e": {
+       "edge": "misses-the-movement",
+       "dark": "misses-the-movement",
+       "skin": "misses-the-movement"
+      }
+     },
+     {
+      "t": "Little arcs on both sides of a ringing bell",
+      "g": "go",
+      "e": {
+       "edge": "misses-the-movement",
+       "dark": "misses-the-movement",
+       "skin": "misses-the-movement"
+      }
+     },
+     {
+      "t": "A looping dotted line behind a bee",
+      "g": "go",
+      "e": {
+       "edge": "misses-the-movement",
+       "dark": "misses-the-movement",
+       "skin": "misses-the-movement"
+      }
+     },
+     {
+      "t": "Straight streaks behind a race car",
+      "g": "go",
+      "e": {
+       "edge": "misses-the-movement",
+       "dark": "misses-the-movement",
+       "skin": "misses-the-movement"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "line-detective",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pic": "The Great Wave, also called Under the Wave off Kanagawa, by Katsushika Hokusai, a woodblock print from about 1831",
+      "find": "three boats, a small mountain, and foam that ends in little hooks",
+      "see": "the big curve of the wave comes back in small curves in the foam"
+     },
+     {
+      "pic": "The Rhinoceros by Albrecht Dürer, a woodcut from 1515",
+      "find": "scales on the legs, plates like armor, a small extra horn on the back",
+      "see": "curves and little marks for the skin; he had never seen the animal himself, only a description and a sketch, so some of it is invented"
+     },
+     {
+      "pic": "a page from a comic or a picture book you like",
+      "find": "the thickest line, the thinnest line, and lines that show movement",
+      "see": "often a bolder line around the main figure"
+     }
+    ]
+   },
+   "materials": "a picture of it: {pic}. a grown-up opens it, or a library book | paper to note things",
+   "setup": "look for as long as ten slow breaths without talking",
+   "ask": "ask: can you find {find}? | then hunt for lines: one that shows an edge, a place made dark by lines, lines for a surface | your child says: I see ... lines here, and they show ... ; and points | for you: {see} | cover one group of lines with a finger: what is missing now? | ask: how would you know this artist again by the lines alone?",
+   "watch": [
+    {
+     "see": "says what the lines are like and what they do, and points",
+     "means": "gives proof from the picture",
+     "next": "ask: which line has two jobs?"
+    },
+    {
+     "see": "tells the story of the picture",
+     "means": "a good start",
+     "next": "ask: and which lines made you think so?"
+    },
+    {
+     "see": "says it is not good, or not real",
+     "means": "judges first",
+     "next": "ask: what is the longest line? how many can you count in one place?"
+    },
+    {
+     "see": "the picture is tiny on the screen",
+     "means": "lines get lost",
+     "next": "enlarge one corner and look only there"
+    }
+   ],
+   "safety": "on a screen: a grown-up searches | a borrowed book: no food, clean dry hands"
+  },
+  {
+   "id": "a-stamp-of-lines",
+   "can": "copy",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "from": "a print or a drawing with many lines, such as the foam of the Great Wave"
+     },
+     {
+      "from": "the hair or fur in a picture-book drawing"
+     },
+     {
+      "from": "the shade under something in a drawing"
+     }
+    ]
+   },
+   "materials": "the picture | paper with a frame as big as a big stamp | a pen or a sharp pencil | a scrap with a hole of the same size",
+   "setup": "lay the hole over a place in {from}, so that only a little piece shows; do not draw in the book",
+   "ask": "say: do not draw what it is, only the lines you see | look: which way do they go, how long, how close, thick or thin where? | draw them in the frame, slowly | lay the two side by side: what did you miss? | then fill a second frame with more of the same lines, from your head | ask: what was hard for the hand? | the point is to look, not to make a perfect copy",
+   "watch": [
+    {
+     "see": "slows down and looks up often",
+     "means": "lets the eyes lead",
+     "next": "ask: did the artist push or pull this line? how can you tell?"
+    },
+    {
+     "see": "draws the thing instead of the lines",
+     "means": "sees the meaning first",
+     "next": "make the hole smaller or turn the picture upside down"
+    },
+    {
+     "see": "is cross because it is not the same",
+     "means": "expects a photo",
+     "next": "say: find one line that came out just right"
+    },
+    {
+     "see": "says there are too many",
+     "means": "picked a rich place",
+     "next": "count only the lines that touch the left side"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | library book: pens away from its pages, use a pencil"
+  },
+  {
+   "id": "the-same-tree-in-another-hand",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rule": "only one long line that never leaves the paper"
+     },
+     {
+      "rule": "only short strokes, no outline at all"
+     },
+     {
+      "rule": "only dots and dashes, close together where it is dark"
+     }
+    ]
+   },
+   "materials": "paper | a pen or a marker | a tree outside a window, or a houseplant",
+   "setup": "first draw the tree as you always do",
+   "ask": "say: now the same tree by another rule: {rule} | then lay the two side by side | ask: what does the new one show that the old one does not? what got lost? | show both to somebody: what is different? | ask: which kind of line would you take for a friend, for a stone, for rain? | any answer with a reason is good",
+   "watch": [
+    {
+     "see": "gives a reason for the choice",
+     "means": "sees what a kind of line can do",
+     "next": "ask: and if you mixed two?"
+    },
+    {
+     "see": "breaks the rule after a while",
+     "means": "the old habit is strong",
+     "next": "that is fine: where did you need the other line?"
+    },
+    {
+     "see": "says that the new one is ugly",
+     "means": "a new way feels odd",
+     "next": "ask: which small part of it do you like?"
+    },
+    {
+     "see": "asks how it is done right",
+     "means": "looks for a model",
+     "next": "say: the rule is all there is; the rest is yours"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | window closed or guarded, no climbing | never look at the sun | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "which line is strong, calm or lively": "opinions; line-in-art has it as talk",
+  "edges in nature": "line-observation-in-nature-and-art",
+  "the eye makes a line": "movement-guiding-the-viewer's-eye",
+  "crossed lines as a skill": "hatching-and-cross-hatching"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/formal_analysis.html",
+  "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa",
+  "https://en.wikipedia.org/wiki/D%C3%BCrer%27s_Rhinoceros"
+ ]
+}

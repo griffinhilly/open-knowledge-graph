@@ -24,29 +24,40 @@ status: validated
 # Storytelling Basics
 
 ## Core Idea
-Storytelling basics involve the ability to retell simple stories and sequence events in order: beginning, middle, and end. Young children develop narrative skills by recounting personal experiences ("First we went to the park, then we played on the swings, and then we went home") and retelling familiar stories. Understanding story structure -- that events happen in a meaningful sequence with a problem and resolution -- lays the groundwork for reading comprehension and written composition.
+Storytelling means letting someone know what happened, real or made up. Children often begin with bits of their own day: fell, wet, all gone. A listener needs to know who, where and what happened. Many stories have a trouble and then tell how it turned out, and families and cultures tell stories in different ways. Telling stories is good practice for following stories in books and, later, for writing.
 
 ## How It's Best Learned
-Read stories aloud and pause to ask "What happened first? What happened next? What happened at the end?" Use picture cards that children can arrange in sequence. Encourage children to retell stories in their own words using puppets or drawings. Start with three-event sequences and gradually extend to longer narratives. Prompt with story frames: "Once upon a time... Then... Finally..."
+1. Tell your own small true stories: who was there, what went wrong and how it ended. Then wait about ten seconds. Your child may tell one.
+2. Tell something you did together, taking turns. You say one bit and your child adds the next.
+3. Your child tells someone who was not there, in person or on the phone. The listener asks only, and then?
+4. Keep three things from a walk. At home, each one reminds your child of a part to tell. Wash hands after. Pick up nothing small enough to swallow, and no berries, mushrooms, glass or litter. Only plants you know are safe. Hold hands near roads.
+5. Tell a plain day for a toy. Your child puts in an oh no and what the toy did.
+6. A toy tells a story and forgets who it was about. Your child helps.
+
+Listen to what your child says before how they say it, with no need to fix grammar. If they start with the best bit, ask, and before that? If they are stuck or say one word, say one sentence and let them add one, or show it with toys. Leave picture cards for later: putting them in order is hard for many three-year-olds.
 
 ## Common Misconceptions
-- That storytelling is just entertainment rather than a foundational academic skill -- narrative ability strongly predicts reading comprehension and writing quality in later years.
-- That children naturally know how to organize events into a sequence -- many young children tell stories by jumping between events and need scaffolding to develop chronological structure.
+- Your child tells only the best bit or the end, which sticks most. Ask, how did it start?
+- Your child says he or that one and nobody knows who. They may forget that the listener was not there. Ask, who?
+- Your child says and then, and then. They have an order. Ask, why did that happen?
+- Your child mixes in things that did not happen. Real and made up often run together, and it is not a lie. Say what you remember too.
+- Your child tells the story with hands or toys. That is telling, so put a few words to it.
+- Telling stories is more than fun. In one British study of 716 children, those who understood and told stories better at five tended to read better at fourteen.
 
 ## Questions
 
 ```yaml
-- question: "A child describes her day: 'I woke up. I ate breakfast. I went to school. I came home.' Her teacher says it needs one thing to become a real story. What should she add?"
+- question: "A child describes her day: 'I woke up. I ate breakfast. I went to school. I came home.' Which addition would most make a listener want to know what happens next?"
   type: multiple-choice
   options:
     - "More details about what happened at breakfast and school"
-    - "A problem that arises and a resolution, so the events have a meaningful connection"
+    - "A problem that comes up, and how it gets solved"
     - "More events, since longer sequences make better stories"
     - "A different order — starting with school would make it more interesting"
   answer: 1
-  explanation: "A list of events in order is not a story — it's a sequence. What transforms a sequence into a story is a problem (something that disrupts the normal situation) and a resolution (what happens to that problem). Without this, the listener has no reason to care about the order of events. More details (option A) or more events (option C) would just make a longer list."
+  explanation: "Telling the day in order is good telling. A trouble, such as a lost shoe, makes the listener wonder how it will turn out, and then you tell what came of it. More details or more events can be nice, but on their own they do not raise that question."
 
-- question: "A student retells a story: the dog got lost, the family searched everywhere, and finally found it under the porch. What makes this a story rather than a list?"
+- question: "A student retells a story: the dog got lost, the family searched everywhere, and finally found it under the porch. What makes a listener want to hear how it ends?"
   type: multiple-choice
   options:
     - "The number of events — three events is the right length for a story"
@@ -54,30 +65,30 @@ Read stories aloud and pause to ask "What happened first? What happened next? Wh
     - "A problem (the dog is lost) and a resolution (found under the porch)"
     - "The characters — a family and a dog make it feel like a story"
   answer: 2
-  explanation: "The presence of a problem (lost dog) and its resolution (found under the porch) is what creates narrative structure. Characters help, and sequence words like 'finally' are useful scaffolding, but neither alone makes something a story. The key is the problem–resolution arc that gives the events meaning and makes the ending feel like an ending."
+  explanation: "The dog is lost, so the listener wonders whether it will be found, and finding it answers that. A family and a dog tell us who the story is about, and finally tells us the end is near. Both help, but they do not raise the question."
 
 - question: "Storytelling is mainly an entertainment skill and has little connection to academic reading or writing performance."
   type: true-false
   answer: false
-  explanation: "Research consistently shows that narrative ability — the capacity to organize events into a structured, meaningful sequence — strongly predicts reading comprehension and writing quality in later years. The habits built in storytelling (identifying main events, understanding problem-resolution, sequencing chronologically) are the same cognitive skills that underlie reading and composition."
+  explanation: "In one British study of 716 children, story skills at five were linked with reading at fourteen, though not every study finds such a link. Storytelling may help because a teller and a reader both keep track of who, what happened and why."
 
-- question: "A list of events told in chronological order (first X, then Y, then Z) qualifies as a story as long as the events actually happened to the teller."
+- question: "When you tell someone about your day, they need to know who was there and what happened."
   type: true-false
-  answer: false
-  explanation: "Chronological order is necessary but not sufficient for a story. A list becomes a story when it includes a problem or disruption and shows what happens to that problem — a resolution. Without this arc, a sequence of real events is still a list, regardless of how carefully it is ordered. Young children often need explicit scaffolding to add the problem-resolution layer."
+  answer: true
+  explanation: "The listener did not see it. He fell means little until they know who he is and where. Ask yourself what they know already."
 
-- question: "What is the difference between a list of events and a story? What must a sequence of events have in order to become a story?"
+- question: "What can you add to a plain list of events to make a listener curious?"
   type: short-answer
-  answer: "A list is events placed in order with only time connecting them. A story requires a problem or disruption (something that changes the normal situation) and a resolution (what happens to that problem), organized into a beginning that sets up the situation, a middle where the problem unfolds, and an end where it is resolved."
-  explanation: "This distinction is the core of narrative structure. The problem-resolution arc is what creates meaning and stakes — it answers the listener's question 'why does this matter?' Without it, even a well-ordered sequence of true events is just a report, not a story. Internalizing this structure is foundational to both reading comprehension (understanding what authors are doing) and writing (knowing how to organize your own accounts)."
+  answer: "Add a trouble or a surprise, what someone did about it, and how it turned out. For example: we went to the store, the bag tore and the oranges rolled away, and a dog brought one back."
+  explanation: "A trouble makes the listener wonder what comes next. Many stories work this way, though not all. Quiet stories and true accounts are stories too."
 ```
 
 ## Explainer
 
-You already know how simple sentences work — that they link a subject to an action or description and can be understood on their own. Storytelling takes the next step: it connects sentences across time into a meaningful sequence. The key new idea is that events do not just happen one after another; they happen in a pattern that carries meaning. That pattern is called **story structure**: a beginning that sets up a situation, a middle where something changes or a problem arises, and an end where the problem is resolved or the situation comes to rest. Even the simplest children's stories follow this pattern, and once you can see it, you can use it.
+You already know how simple sentences work. The next step is joining them to tell what happened. Many stories have a beginning where we meet someone, a middle where something changes or goes wrong, and an end where we hear how it turned out. That shape is often called **story structure**. Not all stories go this way.
 
-Think about the difference between a list and a story. "I woke up. I ate breakfast. I went to school. I came home." is a list — events in order, but nothing connects them except time. Now add a problem and resolution: "I woke up and realized I was late. I ran to eat breakfast as fast as I could. I made it to school just in time!" Same events, but now there is a **beginning** (normal morning turned into a problem), a **middle** (trying to solve it), and an **end** (the outcome). That small change — adding a problem and showing what happens to it — is what transforms a list into a story that listeners want to hear.
+Here is a plain telling: "I woke up. I ate breakfast. I went to school. I came home." That is a fine way to tell about a day. Now put in a trouble: "I woke up late. I ran, with toast in my hand. I got there just as the bell rang." The second one makes a listener wonder whether you will get there in time. Then we hear how it turned out.
 
-When you retell a story someone else has told you, you are practicing a skill that requires holding the whole sequence in your head and deciding what is important enough to include. Young children often leave out key steps ("and then he got out") or jump to the exciting part without setting up the situation first. The fix is learning to ask yourself: does my listener know *who* is in this story and *where* they are before I start telling what happens? Does the listener understand the *problem* before I describe the solution? These are the same questions a reader needs answered, so storytelling skill directly builds the habits that make reading and writing easier later.
+When you retell a story someone else has told you, you are practicing a skill that requires holding the whole sequence in your head and deciding what is important enough to include. Young children often leave out key steps ("and then he got out") or jump to the exciting part without setting up the situation first. The fix is learning to ask yourself: does my listener know *who* is in this story and *where* they are before I start telling what happens? Does the listener understand the *problem* before I describe the solution? A reader needs the same questions answered. Storytelling may help with following and writing stories later. This is a link and no proven cause.
 
-The most useful practice is also the simplest: **retelling**. After hearing or reading a story, try to tell it back using three sentences — one for the beginning, one for the middle, one for the end. This forces you to identify which events matter most and to organize them. Over time you can stretch each part into more sentences, adding details and making the sequence richer. The frame "First... Then... Finally..." is a scaffold that makes the structure visible until it becomes natural — eventually you will not need the frame because you will carry the structure inside you.
+An easy way to practice is to tell someone who was not there what you did today. Then tell back a story you heard. The words "first ... then ... in the end ..." can help at the start, and you can drop them when you do not need them. Over time, add bits: who was there, where it was and what it felt like.

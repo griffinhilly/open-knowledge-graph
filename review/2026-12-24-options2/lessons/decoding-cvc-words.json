@@ -1,0 +1,11 @@
+{
+ "id": "decoding-cvc-words",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"To let children apply their decoding skills to authentic reading and build fluency with the patterns they've learned\"",
+   "new": "    - \"So children can practice decoding in real reading\"",
+   "why": "Question 4: the right option was clearly the longest."
+  }
+ ]
+}

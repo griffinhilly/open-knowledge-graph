@@ -1,0 +1,421 @@
+{
+ "topic": "sharing-feelings-with-trusted-adults",
+ "understand": {
+  "what": "telling a feeling = letting someone know how it is inside, in any way: words, a drawing, a toy that speaks, pointing, coming close",
+  "start": "no right words are needed; I feel bad, or something happened, is enough to begin",
+  "may": "child may tell, and may also keep an ordinary feeling private | child may change their mind",
+  "who": "child chooses whom to tell; any grown-up child wants | being family, a teacher or well known does not by itself make a person safe",
+  "again": "if one grown-up does not help, or is the one it is about, tell another, and go on until someone helps | not child's fault",
+  "tattling": "child may always tell a grown-up, also about what someone else did; the grown-up sorts out what to do | calling it tattling can stop a child from telling about harm",
+  "adult": "the grown-up's job: stop, listen, thank, not laugh, not press, not pass it on for fun",
+  "no_promise": "telling may help or not; the feeling may stay"
+ },
+ "can": {
+  "ways": {
+   "claim": "produce",
+   "does": "lets a toy tell a feeling without words"
+  },
+  "listen": {
+   "claim": "explain",
+   "does": "shows a toy grown-up how to listen"
+  },
+  "allowed": {
+   "claim": "explain",
+   "does": "tells a toy that it may tell a grown-up"
+  },
+  "other": {
+   "claim": "transfer",
+   "does": "finds another grown-up for a toy when the first is no use"
+  },
+  "send": {
+   "claim": "produce",
+   "does": "sends the adult a drawing or a mark, if child wants to"
+  },
+  "share": {
+   "claim": "produce",
+   "does": "tells something of the day, if child wants to"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "pip-lost-its-voice",
+   "can": "ways",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "Pip's friend went off with someone else",
+      "way": "paper and a crayon",
+      "need": "paper | a crayon"
+     },
+     {
+      "event": "a dog barked very close to Pip",
+      "way": "acting it out with hands and body",
+      "need": "nothing more"
+     },
+     {
+      "event": "Pip's tower was knocked down",
+      "way": "leading the grown-up there and pointing",
+      "need": "a few big blocks"
+     },
+     {
+      "event": "Pip was left waiting for a long time",
+      "way": "sounds with no words, such as a sigh or a growl",
+      "need": "nothing more"
+     }
+    ]
+   },
+   "materials": "a toy as Pip | a second toy as the grown-up | {need}",
+   "setup": "say: Pip has no words today, not one | act out: {event} | the grown-up toy did not see it and asks: what is it, Pip?",
+   "ask": "ask: how can Pip let the grown-up know, with no words? use this: {way} | child does it for Pip | the grown-up toy guesses, gets one thing wrong, and Pip shows it again | in the end it says: thank you for telling me",
+   "watch": [
+    {
+     "see": "draws, acts, points or makes a face for Pip",
+     "means": "sees that telling can go without words",
+     "next": "ask: is there one more way?"
+    },
+    {
+     "see": "says it in words",
+     "means": "words come easily to child",
+     "next": "say: Pip has none; can its hands say it?"
+    },
+    {
+     "see": "stops when the toy guesses wrong",
+     "means": "not being understood is hard",
+     "next": "say: it wants to know; Pip can try once more, or lead it there by the hand"
+    },
+    {
+     "see": "has Pip only sit close to the grown-up",
+     "means": "that tells something too",
+     "next": "the toy says: I see you came to me; I will sit with you"
+    }
+   ],
+   "safety": "pretend only | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "teach-the-grown-up-to-listen",
+   "can": "listen",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tells": "I feel bad about today",
+      "does": "goes on tapping on a phone",
+      "better": "puts the phone away and looks at Pip"
+     },
+     {
+      "tells": "I am scared of the big slide",
+      "does": "laughs out loud",
+      "better": "says: that slide is high; tell me more if you like"
+     },
+     {
+      "tells": "I am sad",
+      "does": "asks: why? who? when? what did you do?",
+      "better": "asks nothing for a while, and sits with Pip"
+     },
+     {
+      "tells": "I got cross with my friend",
+      "does": "says: well, that was silly of you",
+      "better": "says: thank you for telling me"
+     }
+    ]
+   },
+   "materials": "a toy as Pip | a second toy as the grown-up",
+   "setup": "say: Pip tells its grown-up: {tells} | the grown-up toy {does}",
+   "ask": "ask: is that how Pip wants to be listened to? | then: you be the boss of this grown-up; tell it what to do | do exactly what child says and no more | tell it again with the better listening | one way: {better}",
+   "watch": [
+    {
+     "see": "tells the grown-up to look, wait, ask or be kind",
+     "means": "has a picture of good listening",
+     "next": "ask: do I do that? what could I do better? take the answer as it comes"
+    },
+    {
+     "see": "says the grown-up is fine",
+     "means": "may be used to it, or not have seen it",
+     "next": "play it again, bigger"
+    },
+    {
+     "see": "has Pip go to someone else",
+     "means": "a good answer too",
+     "next": "let that one listen well"
+    },
+    {
+     "see": "says: you do that",
+     "means": "an honest word",
+     "next": "say: you are right; I will try to listen better when you tell me something"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "pretend only | stop when child wants"
+  },
+  {
+   "id": "is-that-tattling",
+   "can": "allowed",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "Mo keeps pulling Pip's hat off, and Pip hates it",
+      "says": "that is tattling!",
+      "alone": "Pip may say: stop! and may also tell"
+     },
+     {
+      "event": "somebody said something mean, and Pip feels small",
+      "says": "do not make a fuss!",
+      "alone": "Pip may try, and may also tell"
+     },
+     {
+      "event": "Mo climbed on the high shelf, and Pip is scared for Mo",
+      "says": "mind your own business!",
+      "alone": "Pip does not climb up after Mo; Pip calls a grown-up at once"
+     },
+     {
+      "event": "Pip broke a cup and feels bad",
+      "says": "do not tell, or you will be in trouble!",
+      "alone": "Pip does not touch the pieces; Pip calls a grown-up"
+     }
+    ]
+   },
+   "materials": "two toys, Pip and Lulu | a third toy as the grown-up",
+   "setup": "say: {event} | Pip wants to tell the grown-up | Lulu says: {says}",
+   "ask": "ask: what would you tell Pip? | answer: Pip may tell | then Pip goes to the grown-up; adult plays a grown-up who listens and says: I am glad you told me; I will see to it | adult tells the rule: you may always tell me, or another grown-up; you do not have to work out first if it is big enough",
+   "watch": [
+    {
+     "see": "lets Pip tell",
+     "means": "holds telling as allowed",
+     "next": "ask: how could Pip begin?"
+    },
+    {
+     "see": "says that is tattling",
+     "means": "may have been told so",
+     "next": "say: with me you may always tell; it is my job to see what to do"
+    },
+    {
+     "see": "has Pip sort it out alone",
+     "means": "may like a Pip who manages, or may not think of telling",
+     "next": "say: {alone}"
+    },
+    {
+     "see": "is afraid someone gets into trouble",
+     "means": "a real worry",
+     "next": "say: Pip is not in trouble for telling; what happens then is for grown-ups to sort out"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "small troubles only, no frightening story | in daily life do not call child a tattler"
+  },
+  {
+   "id": "not-this-one-then-who",
+   "can": "other",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "why": "that is the very one Pip feels bad about",
+      "back": "Pip need not go back there; Pip can tell another one now"
+     },
+     {
+      "why": "that one says: do not be silly",
+      "back": "Pip can try again later, and can tell another one now"
+     },
+     {
+      "why": "that one is not there today",
+      "back": "Pip can try again later, and can tell another one now"
+     },
+     {
+      "why": "that one says: do not tell anyone else",
+      "back": "nobody may make Pip keep it secret; Pip can tell another one now"
+     }
+    ]
+   },
+   "materials": "a toy as Pip | four cups as four different grown-ups, all alike | a small cloth",
+   "setup": "say: Pip feels bad about something and wants to tell it | Pip goes to the first cup | but {why} | lay the cloth over that cup",
+   "ask": "ask: what can Pip do now? | child moves Pip | the second cup may say: not now | the last cup always listens, believes Pip and helps | say: Pip was right to go on | adult tells: you can tell me, and you can tell another grown-up too, more than one; go on until someone helps",
+   "watch": [
+    {
+     "see": "takes Pip to another cup, or to you",
+     "means": "has a way to go on",
+     "next": "if to you: listen to Pip and help | ask: and if that one does not help either?"
+    },
+    {
+     "see": "goes back to the first cup",
+     "means": "may want that one most",
+     "next": "say: {back}"
+    },
+    {
+     "see": "has Pip keep it inside",
+     "means": "one try can feel like enough",
+     "next": "say: Pip was right to try to tell; the next one may be better; walk there together"
+    },
+    {
+     "see": "asks which cup is the good one",
+     "means": "would like to know beforehand",
+     "next": "say: nobody can tell from outside; Pip can go on until someone helps"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "the cups get no names and stand for no real person | no frightening story; always end with help"
+  },
+  {
+   "id": "a-letter-for-you",
+   "can": "send",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "on a low shelf",
+      "by the door",
+      "under the table"
+     ],
+     "mine": [
+      "a small sun, because the walk was nice",
+      "a gray scribble, because I was tired today",
+      "a face with a big mouth, because I liked our singing"
+     ]
+    }
+   },
+   "materials": "a box or a big envelope | paper | crayons",
+   "setup": "set up a letter box together {place} | say how it works: you can put in a drawing or a mark, any time, or nothing | say: I look every evening; I will not show it round; if somebody may be getting hurt, I will get help",
+   "ask": "put the first letter in yourself, for child: {mine} | read it together | after that look every day, and answer each letter: a drawing back, a hug if child wants one, or: thank you, I saw it | ask only: do you want to tell me about it?",
+   "watch": [
+    {
+     "see": "puts something in",
+     "means": "has found a way that suits",
+     "next": "answer the same day, every time"
+    },
+    {
+     "see": "puts in twenty scribbles for fun",
+     "means": "is finding out if it works",
+     "next": "answer with one drawing for all of them"
+    },
+    {
+     "see": "never uses it",
+     "means": "likes other ways, or has nothing to send",
+     "next": "leave a letter for child now and then"
+    },
+    {
+     "see": "does not want to say what it is",
+     "means": "allowed",
+     "next": "say: thank you for sending it"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | do not guess aloud what a drawing means | no score, no count of letters"
+  },
+  {
+   "id": "side-by-side",
+   "can": "share",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "doing": [
+      "walk to somewhere near",
+      "draw",
+      "fold laundry",
+      "wipe the table"
+     ],
+     "mine": [
+      "I was a bit nervous on the phone today",
+      "I liked it when you laughed at breakfast",
+      "I was cross that I lost my list"
+     ]
+    }
+   },
+   "materials": "what you need for it",
+   "setup": "no sitting face to face | {doing}, side by side | phone away",
+   "ask": "adult first says one small true thing of own: {mine} | wait | then once: is there anything from your day you want me to know? big, small or nothing | any answer or none | no: come on, tell me",
+   "watch": [
+    {
+     "see": "tells you something",
+     "means": "it is easier when nobody stares",
+     "next": "listen; say it back in few words; no advice yet"
+    },
+    {
+     "see": "says: nothing",
+     "means": "may be true, or may come later",
+     "next": "say: ok; I am here if something comes"
+    },
+    {
+     "see": "tells it at the worst moment, such as at lights out",
+     "means": "quiet lets things come up",
+     "next": "listen for a little then too; if you must stop, say when, and keep to it"
+    },
+    {
+     "see": "says: do not tell anyone",
+     "means": "wants it kept close",
+     "next": "say: I will not chat about it; if someone may be getting hurt, I will get help"
+    },
+    {
+     "see": "is upset very often, or for very long",
+     "means": "worth a word with someone who knows children's health",
+     "next": "talk to child's doctor"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no score | stop when child wants | your own words are small ones; child is not there to carry your worries | on a walk: hold hands near cars | drawing: crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  }
+ ],
+ "left_out": {
+  "drawing helpers on a hand, surprises and secrets, body names": "feeling-safe-and-trust has them",
+  "a sign for: I need you": "asking-for-help-with-feelings has it",
+  "a list of safe people given by the adult": "nobody can promise that a known person is safe; child chooses",
+  "asking child to tell tattling from telling": "too hard at this age, and it can stop a child from telling",
+  "feelings chart with faces": "one face does not mean one feeling",
+  "any screen task": "no tablet quiz on trust or on telling"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "inclined-planes-and-wedges",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"The ramp removes gravity\", \"The ramp spreads the effort over a longer distance so less force is needed\", \"The box weighs less on a ramp\", \"The ramp pushes the box up automatically\"]",
+   "new": "  options: [\"The ramp removes gravity\", \"It takes less force over a longer way\", \"The box weighs less on a ramp\", \"The ramp pushes the box up automatically\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

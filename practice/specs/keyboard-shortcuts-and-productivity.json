@@ -1,0 +1,347 @@
+{
+ "topic": "keyboard-shortcuts-and-productivity",
+ "understand": {
+  "choose": "worth learning: what you do often and what takes long with the mouse",
+  "add": "the gain adds up, step by step; it does not multiply",
+  "slow": "a new pair of keys is slower at first; many people know shortcuts and still do not use them",
+  "find": "the menus show the keys beside many lines",
+  "other": "another machine, other keys: swapping Ctrl for Command works often, not always"
+ },
+ "can": {
+  "over": {
+   "claim": "transfer",
+   "does": "finds the keys for the same job on another machine"
+  },
+  "race": {
+   "claim": "explain",
+   "does": "measures and says when the keys win"
+  },
+  "tally": {
+   "claim": "transfer",
+   "does": "chooses a few shortcuts from own use"
+  },
+  "menu": {
+   "claim": "produce",
+   "does": "finds unknown keys in a menu and tests them safely"
+  }
+ },
+ "errors": {
+  "swaps-ctrl-only": {
+   "looks": "swaps the first key and keeps the rest",
+   "suggests": "right for copy, paste, save and undo",
+   "next": "say: a good first guess; check it in the menu"
+  },
+  "keeps-the-old-keys": {
+   "looks": "uses the keys of the other machine",
+   "suggests": "the fingers remember them",
+   "next": "put a note at the screen for the first days"
+  },
+  "takes-another-key": {
+   "looks": "takes a key with another job",
+   "suggests": "may be a guess",
+   "next": "look in the menu, or on the help page of the maker"
+  },
+  "closes-too-much": {
+   "looks": "ends the whole program",
+   "suggests": "may not know that a Mac keeps a program open with no window",
+   "next": "look for the dot under the icon"
+  },
+  "closes-too-little": {
+   "looks": "makes a copy and does not move the file",
+   "suggests": "may think of Windows, where the choice comes first",
+   "next": "look: is the file still in the old place?"
+  }
+ },
+ "lines": {
+  "over.redo": "which keys do it there?",
+  "over.redo.why": "Mac redo is mostly undo plus Shift; in a browser Command+Y opens the history; Word on a Mac also takes Command+Y",
+  "over.word": "which keys do it there?",
+  "over.word.why": "on a Mac, Command+Left arrow goes to the start of the line",
+  "over.copy": "which keys do it there?",
+  "over.copy.why": "for most daily jobs Command takes the place of Ctrl",
+  "over.switch": "which keys do it there?",
+  "over.switch.why": "Command+Tab goes through the open programs",
+  "over.close": "which keys do it?",
+  "over.close.why": "Command+Q ends the whole program, with all its windows",
+  "over.chrome": "which keys do it there?",
+  "over.chrome.why": "on a Chromebook, Launcher or Search with an arrow does the work of Home and End; with Ctrl it goes one word",
+  "over.chundo": "which keys do it there?",
+  "over.chundo.why": "Windows and Chromebook share most of the pairs with Ctrl",
+  "over.files": "which keys then move it?",
+  "over.files.why": "on a Mac you decide at the end: Command+V makes a copy, Option+Command+V moves the file",
+  "over.fdel": "how do you take away the next letter there?",
+  "over.fdel.why": "with Fn held down, the key Delete works forward"
+ },
+ "tasks": [
+  {
+   "id": "on-another-machine",
+   "can": "over",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "over",
+    "items": [
+     {
+      "id": "redo",
+      "show": "In a browser on Windows you redo your typing with Ctrl+Y. Now you use a browser on a Mac.",
+      "a": "Shift+Command+Z",
+      "no": {
+       "Command+Y": "swaps-ctrl-only",
+       "Shift+Control+Y": "keeps-the-old-keys"
+      }
+     },
+     {
+      "id": "word",
+      "show": "On Windows Ctrl+Left arrow goes back one word. Now you sit at a Mac.",
+      "a": "Option+Left arrow",
+      "no": {
+       "Command+Left arrow": "swaps-ctrl-only",
+       "Control+Left arrow": "keeps-the-old-keys"
+      }
+     },
+     {
+      "id": "copy",
+      "show": "On Windows you copy with Ctrl+C. Now you sit at a Mac.",
+      "a": "Command+C",
+      "no": {
+       "Option+C": "takes-another-key",
+       "Control+C": "keeps-the-old-keys"
+      }
+     },
+     {
+      "id": "switch",
+      "show": "On Windows you switch programs with Alt+Tab. Now you sit at a Mac.",
+      "a": "Command+Tab",
+      "no": {
+       "Option+Tab": "swaps-ctrl-only",
+       "Control+Tab": "takes-another-key"
+      }
+     },
+     {
+      "id": "close",
+      "show": "On Windows Alt+F4 closes the window in front. On the Mac you want to close one window and keep the program.",
+      "a": "Command+W",
+      "no": {
+       "Command+Q": "closes-too-much",
+       "Command+M": "takes-another-key"
+      }
+     },
+     {
+      "id": "chrome",
+      "show": "On Windows the key Home goes to the start of a line. Your Chromebook has no such key.",
+      "a": "Launcher+Left arrow",
+      "no": {
+       "Ctrl+Left arrow": "takes-another-key",
+       "Launcher+Right arrow": "takes-another-key"
+      }
+     },
+     {
+      "id": "chundo",
+      "show": "On Windows you undo with Ctrl+Z. Now you sit at a Chromebook.",
+      "a": "Ctrl+Z",
+      "no": {
+       "Command+Z": "takes-another-key",
+       "Launcher+Z": "takes-another-key"
+      }
+     },
+     {
+      "id": "files",
+      "show": "On Windows you move a file with Ctrl+X, then Ctrl+V. On a Mac you press Command+C on the file.",
+      "a": "Option+Command+V",
+      "no": {
+       "Command+V": "closes-too-little",
+       "Command+X, then Command+V": "swaps-ctrl-only"
+      }
+     },
+     {
+      "id": "fdel",
+      "show": "On Windows the key Delete takes away the next letter. On a Mac laptop the key Delete takes away the one before.",
+      "a": "Fn+Delete",
+      "no": {
+       "Command+Delete": "takes-another-key",
+       "Shift+Delete": "takes-another-key"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "hand-against-hand",
+   "can": "race",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "copy a word and paste it at the end of the line",
+      "keys": "Ctrl and C, Ctrl and V; on a Mac with Command"
+     },
+     {
+      "job": "save the page",
+      "keys": "Ctrl and S; on a Mac Command and S"
+     },
+     {
+      "job": "find a certain word in a long page",
+      "keys": "Ctrl and F, then type it; on a Mac Command and F"
+     },
+     {
+      "job": "go to another open window and back",
+      "keys": "Alt and Tab; on a Mac Command and Tab, which goes from program to program"
+     }
+    ]
+   },
+   "materials": "a computer | a practice page with some lines of text | a clock that shows seconds",
+   "setup": "job: {job} | with the mouse only: use the menu | with keys only: {keys}",
+   "ask": "guess first: which is quicker, and by how much? | five times with the mouse, take the time | five times with the keys, take the time | five times with the keys again | ask: what changed between the two rounds with keys? | ask: for whom, or when, would the mouse still be better?",
+   "watch": [
+    {
+     "see": "sees that the second round with keys is quicker",
+     "means": "may understand the slow start",
+     "next": "ask: what would ten days do?"
+    },
+    {
+     "see": "the mouse wins",
+     "means": "can happen, above all in the first round",
+     "next": "a true result; ask whether this job comes often enough to go on"
+    },
+    {
+     "see": "says keys are always better",
+     "means": "too much",
+     "next": "ask: and for drawing, or for a program you use once a year?"
+    },
+    {
+     "see": "turns it into a contest with others",
+     "means": "fun, but it hides the point",
+     "next": "each person against their own first time"
+    }
+   ],
+   "safety": "use a file made for practice, with made-up text: no real names, addresses or passwords | loose hand, straight wrist, elbow close to the body | stop and rest if a hand, wrist or arm hurts"
+  },
+  {
+   "id": "which-three-are-worth-it",
+   "can": "tally",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "person": "Ola copies and pastes about forty times a day, prints once a week and changes the wallpaper once a year",
+      "best": "copy and paste",
+      "why": "it comes most often by far"
+     },
+     {
+      "person": "Remy writes one long report and looks for words in it all day; the report was lost twice last month",
+      "best": "find and save",
+      "why": "one saves way, the other saves the work"
+     },
+     {
+      "person": "June uses the computer once a week to read the news",
+      "best": "perhaps the one for find on the page, perhaps none",
+      "why": "with so little use there is little to gain"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read: {person}",
+   "ask": "ask: which shortcuts should this person learn first, and why? | one answer: {best}, since {why} | then learner makes a mark for each thing done on the computer today: copy, save, find, undo, switch | tomorrow: choose one, write it on a small card and put it at the screen | after a week ask: does your hand do it by itself? then choose the next",
+   "watch": [
+    {
+     "see": "counts how often before choosing",
+     "means": "may see what makes a shortcut worth it",
+     "next": "ask: and one that is rare but saves a lot of trouble?"
+    },
+    {
+     "see": "wants to learn a list of a hundred",
+     "means": "eager",
+     "next": "ask: how many of them would you have used today?"
+    },
+    {
+     "see": "goes back to the mouse after two days",
+     "means": "very common, also in people who know the keys",
+     "next": "choose one only, and use it every time for a week"
+    },
+    {
+     "see": "says: I do not need any",
+     "means": "can be true",
+     "next": "respect it; ask again when some job gets tiresome"
+    }
+   ],
+   "safety": "the marks are for the learner alone; nobody checks what was done on the computer"
+  },
+  {
+   "id": "ask-the-menu",
+   "can": "menu",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "the Edit menu of a writing program",
+      "care": "most lines act on what is marked; Undo takes them back"
+     },
+     {
+      "where": "the File menu of a writing program",
+      "care": "Close and Quit are here too; save first"
+     },
+     {
+      "where": "the menu with three dots or lines in a browser",
+      "care": "the pairs for closing a tab and closing the window look alike"
+     }
+    ]
+   },
+   "materials": "a computer | a program with a practice page open | paper and pencil",
+   "setup": "open: {where} | the keys stand at the right end of many lines | no keys there: hold the arrow over a button until its name appears",
+   "ask": "find one pair of keys that is new to you | ask: what do you think it does? is it safe to try here? | good to know: {care} | try it on the practice page | write it down with your own word for it | ask: how would you find the keys in a program you have never seen?",
+   "watch": [
+    {
+     "see": "guesses, tries it on the practice page and checks",
+     "means": "may be able to learn any program this way",
+     "next": "try a program neither of you knows"
+    },
+    {
+     "see": "presses pairs at random",
+     "means": "quick, and sometimes it closes something",
+     "next": "say: read first, then press"
+    },
+    {
+     "see": "a window or a tab closes",
+     "means": "a neighbor key was hit",
+     "next": "open it again; in many browsers Ctrl, Shift and T brings back a tab, on a Mac Command, Shift and T"
+    },
+    {
+     "see": "finds no keys in the menus",
+     "means": "phones, tablets and some programs show none",
+     "next": "look in the help, or hold Command on an iPad with a keyboard"
+    }
+   ],
+   "safety": "use a file made for practice, with made-up text: no real names, addresses or passwords | save other work first"
+  }
+ ],
+ "left_out": {
+  "the first six pairs and what they do": "keyboard-typing-and-shortcuts",
+  "hours saved in a year": "the figures on the page are guesses, not measurements"
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+  "https://support.apple.com/en-us/102650",
+  "https://support.google.com/chromebook/answer/183101",
+  "https://support.google.com/chrome/answer/157179",
+  "https://www.bohrium.com/paper-details/satisficing-and-the-use-of-keyboard-shortcuts-being-good-enough-is-enough/813247484091432961-2808 (summary only: people who know shortcuts often do not use them)"
+ ]
+}

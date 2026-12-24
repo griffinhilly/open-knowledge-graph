@@ -1,0 +1,367 @@
+{
+ "topic": "plants-are-alive-too",
+ "understand": {
+  "alive": "plants are living things: they grow, need water, air and light, and can make new plants",
+  "all": "trees, grass, weeds and moss are plants too",
+  "slow": "plants change and even turn toward light, slowly | too slow to see at once",
+  "not": "a paper or plastic flower does not grow or need water"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "finds a way to tell a real plant from a pretend one"
+  },
+  "change": {
+   "claim": "produce",
+   "does": "keeps a record of a plant and says what changed"
+  },
+  "turn": {
+   "claim": "transfer",
+   "does": "guesses what a plant does when its pot is turned, then checks"
+  },
+  "find": {
+   "claim": "recognize",
+   "does": "counts trees, grass and weeds as living plants"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "answers a toy that says plants are not alive"
+  },
+  "seeds": {
+   "claim": "explain",
+   "does": "finds seeds in food and says what they can become"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "real-or-pretend",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "fake": [
+      "a flower made of paper",
+      "a plastic or cloth plant"
+     ],
+     "real": [
+      "a houseplant",
+      "a pot of herbs",
+      "a pot of seedlings"
+     ]
+    }
+   },
+   "materials": "{fake} | {real} | a little water",
+   "setup": "side by side on a table",
+   "ask": "ask: one is alive and one is pretend. how can we find out? | child looks, smells, feels gently | then: if we come back in two weeks, what might each one have done? | answer: the real one takes up water and can grow; the pretend one stays the same",
+   "watch": [
+    {
+     "see": "says one will grow, or needs water",
+     "means": "may use signs of life",
+     "next": "look at both again in two weeks | a houseplant may show no change so soon and is still alive; seedlings show it best"
+    },
+    {
+     "see": "says one is real because of smell or feel",
+     "means": "good noticing | it shows real, not yet alive",
+     "next": "ask: what will it do that the pretend one never will?"
+    },
+    {
+     "see": "says neither is alive",
+     "means": "alive may mean only animals and people for now | common",
+     "next": "ask instead: which one can grow?"
+    },
+    {
+     "see": "goes by color or prettiness",
+     "means": "some pretend plants look very good",
+     "next": "feel a leaf of each, then ask about water"
+    }
+   ],
+   "safety": "no tasting: some houseplants are poisonous | small things: choking risk under 3 or if child mouths things | wash hands after"
+  },
+  {
+   "id": "same-leaf-later",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "spot": [
+      "near where you eat",
+      "near the bed",
+      "by the door you use most"
+     ]
+    },
+    "rows": [
+     {
+      "plant": "a houseplant with a small new leaf",
+      "things": "paper and a pencil",
+      "how": "draw around the new leaf, and mark which one it is"
+     },
+     {
+      "plant": "a pot of seedlings",
+      "things": "a strip of paper and scissors",
+      "how": "cut the strip as tall as the tallest one"
+     },
+     {
+      "plant": "an onion that has begun to sprout, sitting in a little water",
+      "things": "a strip of paper and scissors",
+      "how": "cut the strip as long as the longest shoot"
+     },
+     {
+      "plant": "a plant you pass every day",
+      "things": "a phone or camera",
+      "how": "take a photo with a hand beside the plant, to show its size"
+     }
+    ]
+   },
+   "materials": "{plant} | {things}",
+   "setup": "today: {how}, and write the date | keep the record {spot} | look again after a week, then after two",
+   "ask": "before the second look ask: what do you think it did? | then compare | ask: what is the same? what is new? | no change in a week is possible, in cold weather above all",
+   "watch": [
+    {
+     "see": "names something new, such as a longer leaf or a bud",
+     "means": "may see growth as a sign of life",
+     "next": "ask: did you see it happen? why not?"
+    },
+    {
+     "see": "says it is the same",
+     "means": "may be true",
+     "next": "hold the record beside the plant and check together"
+    },
+    {
+     "see": "says somebody changed it",
+     "means": "has seen a change and looks for a cause",
+     "next": "ask: could it have done it by itself?"
+    },
+    {
+     "see": "has forgotten the first look",
+     "means": "a week is long",
+     "next": "show the record, tell the story of that day"
+    }
+   ],
+   "safety": "adult uses any sharp scissors | no tasting | wash hands after plants and soil | jar: plastic if you can, change the water every few days"
+  },
+  {
+   "id": "turn-the-pot",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "plant": [
+      "a pot of seedlings",
+      "a pot of basil or another soft herb",
+      "a houseplant that leans to the window"
+     ]
+    }
+   },
+   "materials": "{plant} | a bright window",
+   "setup": "choose one that already leans to the light | turn the pot so it leans into the room | leave it several days, water as usual",
+   "ask": "ask: which way will it lean next week? | then look: what did it do? | usual result: it bends back toward the window; seedlings are quickest, a stiff old plant may hardly move",
+   "watch": [
+    {
+     "see": "guesses it will turn back to the light",
+     "means": "may see that plants respond to what is around them",
+     "next": "ask: how could we make it lean the other way?"
+    },
+    {
+     "see": "guesses it will stay",
+     "means": "sensible, since plants seem still",
+     "next": "take a photo each day and compare"
+    },
+    {
+     "see": "says somebody moved it",
+     "means": "looks for a person who did it",
+     "next": "mark the pot with tape, try again"
+    },
+    {
+     "see": "nothing has changed after a week",
+     "means": "may be a stiff plant, or light from all sides",
+     "next": "try with young seedlings"
+    }
+   ],
+   "safety": "window: closed or guarded, no climbing | no tasting | wash hands after"
+  },
+  {
+   "id": "count-the-plants",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "by the front door",
+      "along one street",
+      "in a park or yard",
+      "from a window"
+     ],
+     "doubt": [
+      "a tree",
+      "the grass",
+      "a weed in a crack",
+      "moss on a wall"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "look around {place}",
+   "ask": "ask: how many different living plants can you find? show me | then, if there is one here and it was left out: what about {doubt}? why, or why not? | answer: trees, grass, weeds and moss are all plants and all alive | a tree without leaves in winter is usually alive too",
+   "watch": [
+    {
+     "see": "finds small and large ones, trees too",
+     "means": "may hold a wide idea of plant",
+     "next": "ask: which is the oldest here, do you think?"
+    },
+    {
+     "see": "names flowers only",
+     "means": "plant may mean flower for now",
+     "next": "ask: does {doubt} grow? does it need water?"
+    },
+    {
+     "see": "says a tree is not a plant, it is a tree",
+     "means": "a common idea | the word is wide",
+     "next": "say it is both, as a dog is a dog and an animal"
+    },
+    {
+     "see": "says {doubt} is not alive",
+     "means": "may see no sign of it",
+     "next": "look closely for new green, or for buds"
+    },
+    {
+     "see": "shows a mushroom",
+     "means": "alive and growing, so good looking | it is not a plant, though many people think so",
+     "next": "say: it is alive, and it is its own kind of living thing | do not touch it"
+    }
+   ],
+   "safety": "streets: hold hands | look, do not taste or pick; some plants sting or are poisonous | wash hands after | window: closed or guarded, no climbing"
+  },
+  {
+   "id": "toy-is-not-sure",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "toy": [
+      "a soft toy",
+      "a sock puppet"
+     ]
+    },
+    "rows": [
+     {
+      "reason": "They cannot walk",
+      "answer": "they stay in one place, and still they grow"
+     },
+     {
+      "reason": "They have no face",
+      "answer": "leaves and roots do the work"
+     },
+     {
+      "reason": "They never eat lunch",
+      "answer": "they make their own food with light, water and air"
+     },
+     {
+      "reason": "They do not talk or make a noise",
+      "answer": "quiet things can be alive; they grow and need water"
+     }
+    ]
+   },
+   "materials": "{toy} | a real plant to look at",
+   "setup": "sit by the plant",
+   "ask": "adult speaks for {toy}: plants are not alive. {reason} | ask child: what would you tell {toy}? | one good answer: {answer}",
+   "watch": [
+    {
+     "see": "tells that it grows, drinks or makes seeds",
+     "means": "may have reasons that fit plants and animals",
+     "next": "{toy} asks: is a carrot in the kitchen alive? enjoy the talk"
+    },
+    {
+     "see": "says it is alive, gives no reason",
+     "means": "the knowing often comes before the words",
+     "next": "ask: what does it need from us?"
+    },
+    {
+     "see": "agrees with {toy}",
+     "means": "alive may mean moving, or having a face, for now | or child is being nice to {toy}",
+     "next": "ask: can it grow? can {toy} grow?"
+    },
+    {
+     "see": "gives a new reason of their own",
+     "means": "thinking",
+     "next": "{toy} asks for more"
+    }
+   ],
+   "safety": "no tasting | wash hands after touching plants"
+  },
+  {
+   "id": "seeds-in-the-kitchen",
+   "can": "seeds",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "food": [
+      "a ripe tomato",
+      "a ripe red bell pepper",
+      "a pumpkin or other hard squash"
+     ],
+     "next": [
+      "plant a few in a pot",
+      "draw what might come up"
+     ]
+    }
+   },
+   "materials": "{food} | a plate | what is needed to {next}",
+   "setup": "adult cuts {food} open",
+   "ask": "ask: what do you find inside? what are they for? | then {next} | answer: seeds; some can grow into new plants of the same kind | seeds from store food do not always sprout",
+   "watch": [
+    {
+     "see": "says a new plant can grow from them",
+     "means": "may know that plants make more plants",
+     "next": "ask: and what will be inside its fruit?"
+    },
+    {
+     "see": "says they are for eating, or to throw away",
+     "means": "some seeds are good to eat, so partly true",
+     "next": "ask: what if one fell on wet ground?"
+    },
+    {
+     "see": "says they are stones or bits",
+     "means": "has not met seeds this way",
+     "next": "put one on wet paper, look each day"
+    },
+    {
+     "see": "wants to taste",
+     "means": "curious",
+     "next": "save the food for a meal, if your child eats it"
+    }
+   ],
+   "safety": "adult uses the knife | check allergies; pepper and squash juice can bother skin and eyes | seeds: choking risk under 3 | bagged potting mix, or soil away from busy roads and old painted walls | wash hands after soil"
+  }
+ ],
+ "left_out": {
+  "which one can grow, on screen": "covered by living and nonliving things",
+  "put the growing plant in order, on screen": "the picture change is easy to solve by height alone, and says little about being alive",
+  "cut flowers, fallen leaves, picked carrots": "between living and dead; for talk, not for right or wrong",
+  "without water, without light": "covered by why water is important and by needs of living things"
+ }
+}

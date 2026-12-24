@@ -1,0 +1,408 @@
+{
+ "topic": "wall-patching-and-repair",
+ "understand": {
+  "ask": "first question: how old is the paint? homes from before 1978 may have lead in it, and old filler or ceilings may hold asbestos",
+  "thin": "thin layers dry evenly; a thick one shrinks and cracks",
+  "flat": "fill, scrape flat, let it dry, smooth it, prime it, paint it",
+  "back": "a big hole needs something behind it or over it to hold the filler",
+  "who": "a child practices on cardboard and asks the questions; all work on real walls is for a grown-up, and on old walls for trained people"
+ },
+ "can": {
+  "order": {
+   "claim": "recognize",
+   "does": "puts the repair in order"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "sees what went wrong or what is dangerous"
+  },
+  "flat": {
+   "claim": "produce",
+   "does": "fills and scrapes flat on a practice board"
+  },
+  "thin": {
+   "claim": "transfer",
+   "does": "tests thick against thin layers"
+  },
+  "ask": {
+   "claim": "explain",
+   "does": "asks the right questions before anybody starts"
+  }
+ },
+ "errors": {
+  "starts-at-the-end": {
+   "looks": "puts the steps in the opposite order",
+   "suggests": "may have tapped from the last to the first, or may be guessing",
+   "next": "ask: what must be there before anything else can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "has two of the three steps the wrong way round",
+   "suggests": "may know the steps but not what each one needs, or may be guessing",
+   "next": "act the steps out once and say each one aloud"
+  },
+  "skips-a-step": {
+   "looks": "goes on before something is ready or checked",
+   "suggests": "may be in a hurry to see the result",
+   "next": "ask: what should be checked before the next step?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that is not theirs",
+   "suggests": "may want to help, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained or big enough for it?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look at a picture together and ask what it does"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks from outside",
+   "suggests": "may think you can see heat, germs or danger",
+   "next": "ask: what can we not see here? how could we find out safely?"
+  },
+  "thick-is-quicker": {
+   "looks": "chooses one thick layer or a short wait",
+   "suggests": "may want to be done sooner",
+   "next": "ask: what dries first, the outside or the middle?"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more heat or more of a thing",
+   "suggests": "may think more always works better",
+   "next": "ask: what does the extra do to the thing itself?"
+  },
+  "silences-the-warning": {
+   "looks": "takes the warning away and leaves the cause",
+   "suggests": "may see the warning as the problem",
+   "next": "ask: what was it trying to tell us?"
+  }
+ },
+ "lines": {
+  "nail-hole": "A grown-up mends a small nail hole in the wall of a home | what is the order?",
+  "nail-hole.why": "the age comes first because old paint can hold lead; then fill, dry, smooth; primer goes under the paint",
+  "big-hole": "a grown-up mends a hole as big as an orange in a new home | what is the order?",
+  "big-hole.why": "filler cannot hang in the air, so the patch comes first; each thin layer dries before the next",
+  "wall.old": "what comes first?",
+  "wall.old.why": "dust from old paint can harm children for life; until it is tested, nobody sands, scrapes or cuts",
+  "wall.flakes": "what do you do?",
+  "wall.flakes.why": "old paint can hold lead; its dust gets on hands and into the mouth",
+  "wall.bumpy": "what is the danger?",
+  "wall.bumpy.why": "nobody can tell by looking; it stays untouched until a trained person has taken a sample",
+  "wall.thick": "why?",
+  "wall.thick.why": "water leaves the filler, and a thick lump shrinks a lot; thin layers crack less",
+  "wall.cool": "what now?",
+  "wall.cool.why": "water in the filler makes it dark and cool",
+  "wall.spot": "what was left out?",
+  "wall.spot.why": "dry filler drinks up paint; primer stops that",
+  "wall.damp": "what must happen first?",
+  "wall.damp.why": "water comes from somewhere: a pipe or the roof; the wall dries only when that is mended",
+  "wall.wires": "what do you do?",
+  "wall.wires.why": "a wire in a wall can be live and can kill; the grown-up calls an electrician",
+  "wall.dust": "what makes the least dust?",
+  "wall.dust.why": "the dust itches in eyes and lungs, in new homes too; you stay out until it is wiped up wet"
+ },
+ "tasks": [
+  {
+   "id": "hole-to-wall",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 6,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "nail-hole",
+      "steps": [
+       "Find out how old the paint is",
+       "Press filler into the hole",
+       "Scrape it flat",
+       "Let it dry all through",
+       "Wipe it smooth with a damp sponge",
+       "Brush primer over the spot",
+       "Paint the spot"
+      ]
+     },
+     {
+      "id": "big-hole",
+      "steps": [
+       "Stick a patch over the hole",
+       "Spread one thin layer of filler",
+       "Wait until it is dry",
+       "Spread a second, wider layer",
+       "Brush primer over the dry filler",
+       "Paint the wall"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "wall-sense",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "wall",
+    "items": [
+     {
+      "id": "old",
+      "show": "The house is from 1950. The grown-up wants to sand a spot on the wall.",
+      "a": "A test for lead in the paint",
+      "no": {
+       "Opening a window, then sanding": "skips-a-step",
+       "Sending you to help, so it goes quickly": "stays-in-danger"
+      }
+     },
+     {
+      "id": "flakes",
+      "show": "Old paint peels off a window frame. Flakes lie on the floor.",
+      "a": "Keep away and tell a grown-up",
+      "no": {
+       "Peel off the rest": "stays-in-danger",
+       "Sweep the flakes up for them": "does-too-much"
+      }
+     },
+     {
+      "id": "bumpy",
+      "show": "A bumpy old ceiling has a scratch. Somebody wants to scrape it smooth.",
+      "a": "It may hold asbestos",
+      "no": {
+       "The bumps could be valuable": "does-not-know-it-yet",
+       "None, if they wear a hat": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "thick",
+      "show": "A deep hole was filled in one go, thick as a thumb. Next day it has cracks.",
+      "a": "It shrank as it dried",
+      "no": {
+       "It dried too slowly to stick": "does-not-know-it-yet",
+       "The paint pulled it apart": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "cool",
+      "show": "The filled spot is white at the edge. In the middle it is gray and feels cool.",
+      "a": "Wait, it is still wet inside",
+      "no": {
+       "Paint it, the edge is dry": "thick-is-quicker",
+       "Put more filler on top": "thick-is-quicker"
+      }
+     },
+     {
+      "id": "spot",
+      "show": "The patch is smooth. After painting you still see a dull spot.",
+      "a": "Primer",
+      "no": {
+       "A second wall": "does-not-know-it-yet",
+       "A bigger brush": "more-is-better"
+      }
+     },
+     {
+      "id": "damp",
+      "show": "A brown spot on the wall is damp. It comes back after each patch.",
+      "a": "Somebody finds the leak",
+      "no": {
+       "A thicker layer goes on": "thick-is-quicker",
+       "A darker paint goes on": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "wires",
+      "show": "The hole in the wall is right beside an outlet. You can see a wire in it.",
+      "a": "Hands off and tell a grown-up",
+      "no": {
+       "Push the wire back with a pencil": "stays-in-danger",
+       "Fill the hole over the wire": "silences-the-warning"
+      }
+     },
+     {
+      "id": "dust",
+      "show": "A grown-up smooths a dry patch in a new home.",
+      "a": "A damp sponge",
+      "no": {
+       "A machine with a round disk": "more-is-better",
+       "Dry sandpaper and a strong arm": "more-is-better"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "practice-board",
+   "can": "flat",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "hole": "a nail hole",
+      "tip": "press, then one stroke with the card nearly flat"
+     },
+     {
+      "hole": "a round dent as big as a coin, pressed in with a spoon",
+      "tip": "fill from the edge to the middle, then scrape twice, once each way"
+     },
+     {
+      "hole": "a long scratch",
+      "tip": "fill along it, scrape across it"
+     }
+    ]
+   },
+   "materials": "a flat piece of thick cardboard with {hole}, made by the grown-up | playdough from a shop as filler | an old plastic card as the scraper | a damp cloth",
+   "setup": "the cardboard is the wall | it lies flat, taped to the table",
+   "ask": "\"Fill the hole with a little more than it needs | scrape | hold the card like this: {tip} | now close your eyes and stroke with one finger | can you feel the edge?\" | then try the card standing up straight, then lying nearly flat | ask, \"What is different? | on a real wall, which steps does the grown-up do next?\" (Let it dry, smooth it, primer, paint.) Ask, \"What must the grown-up know before touching a real wall?\" (How old the paint is.)",
+   "watch": [
+    {
+     "see": "the finger feels no edge",
+     "means": "may have the main skill: fill, then flat",
+     "next": "try the long scratch, or a second board standing upright"
+    },
+    {
+     "see": "scrapes the filler out again",
+     "means": "card too steep or too much push",
+     "next": "lay it flatter, press less"
+    },
+    {
+     "see": "a thick lump stays round the hole",
+     "means": "too much filler",
+     "next": "half as much next time; the edge should fade out to nothing"
+    }
+   ],
+   "safety": "cardboard only, no real wall | playdough: not for eating; many contain wheat, check for allergy; small bits are a choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "thick-or-thin",
+   "can": "thin",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a layer as thick as a pencil",
+      "b": "a layer as thin as a coin",
+      "out": "the thick one usually gets deep cracks and is still wet below when the thin one is dry"
+     },
+     {
+      "a": "one layer as thick as a pencil",
+      "b": "three thin layers, each dry before the next",
+      "out": "the three thin ones together usually have finer cracks; it takes days"
+     },
+     {
+      "a": "a pencil-thick layer on a table in the sun",
+      "b": "a pencil-thick layer on a table in the shade",
+      "out": "the warm one dries sooner on top and often cracks more"
+     }
+    ]
+   },
+   "materials": "cornstarch and water, stirred to a thick paste | two old plates or plastic lids | a spoon | a notebook",
+   "setup": "the paste is our filler; it shrinks as it dries, like real filler | plate A: {a} | plate B: {b}",
+   "ask": "bet: which will crack? which is dry first? | look twice a day, until both are dry; that can take several days, and draw it | touch the middle lightly: cool and dark means wet | likely: {out} | ask: where did the water go? | ask: so what would you tell someone who fills a hole in one go?",
+   "watch": [
+    {
+     "see": "says the outside dries before the inside",
+     "means": "may see why thick layers crack",
+     "next": "ask: where else have you seen this? (mud in a dry puddle)"
+    },
+    {
+     "see": "neither cracks",
+     "means": "too thin, or a damp room",
+     "next": "make A thicker, or wait longer"
+    },
+    {
+     "see": "is impatient",
+     "means": "so are builders",
+     "next": "say: that is exactly why patches crack"
+    }
+   ],
+   "safety": "starch: not for eating, wipe spills, the floor gets slippery | smells bad or grows mold: into the trash at once | into the trash when done, not down the drain | no real filler and no wall in this test"
+  },
+  {
+   "id": "questions-before-the-first-scratch",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "wall": "a nail hole in a home built in 2005, dry wall",
+      "answer": "go: a grown-up can mend it with filler from a pack and smooth it with a damp sponge, and your child stays out until the dust is wiped up"
+     },
+     {
+      "wall": "a dent in a home built in 1960",
+      "answer": "stop: old paint may hold lead; test it, or call a lead-safe contractor; you and the smaller ones stay away"
+     },
+     {
+      "wall": "a crack in a home, and nobody knows how old it is",
+      "answer": "stop: treat it like old paint until somebody finds out"
+     },
+     {
+      "wall": "a hole in a bumpy ceiling from long ago",
+      "answer": "stop: it may hold asbestos; nobody touches or sweeps; a trained person takes a sample"
+     },
+     {
+      "wall": "a soft damp spot under the bathroom window of a new home",
+      "answer": "wait: find the water first, then let it dry, then patch"
+     }
+    ]
+   },
+   "materials": "none | your own home: ask in what year it was built",
+   "setup": "somebody wants to mend this: {wall}",
+   "ask": "your child is the builder with the clipboard and asks before anybody starts: how old? wet or dry? what is behind it? who is near? | then decides: go, wait or stop | answer: {answer} | ask: in what year was our home built? who would know? | outside the US the year is another one: ask there",
+   "watch": [
+    {
+     "see": "asks for the year first",
+     "means": "may have the most important question",
+     "next": "let your child tell somebody else why"
+    },
+    {
+     "see": "decides by the size of the hole",
+     "means": "the size does not show the danger",
+     "next": "ask: what could be in the dust?"
+    },
+    {
+     "see": "is worried about your own wall",
+     "means": "that is fair",
+     "next": "say, \"Old paint that is whole and smooth is usually not a problem | nobody scratches it, and a grown-up asks.\""
+    }
+   ],
+   "safety": "talk only | home built before 1978, or age not known: old paint may hold lead; no sanding, scraping or cutting until it is tested; treat it as lead paint if nobody knows; a lead-safe certified contractor does the work; children and pregnant women stay away from the work and the clean-up; other countries have other years, so ask | bumpy ceilings, old floor tiles, old pipe wrap, old wall filler may hold asbestos; nobody can tell by looking; do not touch, sweep, vacuum, sand, scrape or drill; a trained and accredited professional takes samples"
+  }
+ ],
+ "left_out": {
+  "a real nail hole": "safe only when the age of the paint is known for certain; a grown-up does it",
+  "sanding by a child": "dust in the lungs, and lead in old homes",
+  "cutting out drywall": "knife, wires and pipes: grown-up only"
+ },
+ "sources": [
+  "https://www.epa.gov/lead/lead-safe-renovations-diyers",
+  "https://www.epa.gov/asbestos/learn-about-asbestos",
+  "https://www.cpsc.gov/safety-education/safety-guides/home/asbestos-home (opened: patching compounds and textured paint, banned in 1977)",
+  "https://archive.cdc.gov/www_cdc_gov/niosh/docs/99-113/ (opened: dust irritates eyes, nose, throat and airways)",
+  "https://www.cdc.gov/lead-prevention/prevention/paint.html (from practice/SAFETY-FACTS.md, not opened again)",
+  "https://dap.com/resources-support/how-to-s-tips/wall-repair/spackling-101 (opened: thin layers, let each dry, prime)"
+ ]
+}

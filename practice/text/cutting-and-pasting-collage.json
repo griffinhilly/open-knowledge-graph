@@ -1,0 +1,170 @@
+{
+ "title": "Collage: tearing, cutting and gluing",
+ "intro": "Your child is learning that pieces can be laid out and moved before gluing, and that one can lie over another. Hands can tear many shapes, scissors open and close while the other hand moves the paper, and different stuff needs glue in different places and amounts.",
+ "errors": {},
+ "tasks": {
+  "move-it-first": {
+   "title": "Move it first",
+   "materials": "You need {stuff}, and a big sheet of paper or a flattened box.",
+   "setup": "Keep the glue off the table for now. Cut anything that needs cutting yourself.",
+   "say": "\"Today the pieces can move. {invite}\" Wait. After a while, ask, \"Is there one you want to move?\" When your child says it is ready, bring the glue, or take a photo and leave it loose.",
+   "watch": [
+    {
+     "see": "Moves pieces about, then settles.",
+     "means": "Your child is trying ideas out.",
+     "next": "Say what you see, such as, \"This one is right at the edge now.\""
+    },
+    {
+     "see": "Wants glue at once.",
+     "means": "Sticking is the fun part for many.",
+     "next": "That is fine. Give the glue, and lay the next piece down before gluing it."
+    },
+    {
+     "see": "Piles everything in one place.",
+     "means": "A pile is a way to make a collage.",
+     "next": "Ask, \"Which one is at the bottom?\""
+    },
+    {
+     "see": "Says it does not look like anything.",
+     "means": "It does not need to.",
+     "next": "Point to two pieces that you notice together."
+    }
+   ],
+   "safety": "Small pieces are a choking risk for a child under 3 or one who mouths things. Use washable, child-safe glue, which is not for eating. Check that boxes have no staples. Wash hands after newspaper. Cloth never goes around a neck, so put scraps away after.",
+   "values": {
+    "what would you put next to what?": "What would you put next to what?",
+    "could it be a place you would like to go?": "Could it be a place you would like to go?",
+    "what if some pieces hang over the edge?": "What if some pieces hang over the edge?"
+   }
+  },
+  "who-is-in-front": {
+   "title": "Who is in front",
+   "materials": "You need paper scraps, torn by you or your child: one for {back} and a bigger one for {front}. You also need a sheet of paper.",
+   "setup": "Use no glue. Rough shapes are fine. Say what each one is.",
+   "say": "\"This is {back}, and this is {front}. Can {back} hide behind {front}? Let a bit peek out.\" Then ask, \"Which one is on top?\" For you: {front} lies on top and covers part of the other. Then ask, \"Now can you swap them?\"",
+   "watch": [
+    {
+     "see": "Puts the front piece on top and lets some of the other show.",
+     "means": "Your child may see that covering looks like being behind.",
+     "next": "Ask, \"Can a third one hide too?\""
+    },
+    {
+     "see": "Covers it completely.",
+     "means": "Hidden is right too. Now nobody can see who it is.",
+     "next": "Ask, \"Can it peep out?\""
+    },
+    {
+     "see": "Puts them side by side.",
+     "means": "Your child may be thinking of next to.",
+     "next": "Do it with real things: hide a spoon partly behind a cup."
+    },
+    {
+     "see": "Puts the hiding one on top.",
+     "means": "Your child may be mixing up in front and behind.",
+     "next": "Ask, \"Which one can you see all of?\""
+    }
+   ],
+   "safety": "Small pieces are a choking risk for a child under 3 or one who mouths things."
+  },
+  "tear-it-slowly": {
+   "title": "Tear it slowly",
+   "materials": "You need {paper}.",
+   "setup": "Sit side by side with a piece each. Tear some of your own, without saying how.",
+   "say": "\"No scissors today. Can you tear {form}?\" Wait. If your child is stuck, show it slowly: {help}.",
+   "watch": [
+    {
+     "see": "Pinches close and tears a little at a time.",
+     "means": "Your child may be steering the tear.",
+     "next": "Ask for a wiggly edge."
+    },
+    {
+     "see": "Pulls the paper from both ends.",
+     "means": "Your child may not have found the twist yet.",
+     "next": "Start a small tear at the edge for your child."
+    },
+    {
+     "see": "The tear runs off another way.",
+     "means": "Paper often tears more easily in one direction.",
+     "next": "Turn the paper a quarter turn and try again."
+    },
+    {
+     "see": "Tears it all into bits.",
+     "means": "Tearing feels good.",
+     "next": "Keep the bits in a box for a collage."
+    }
+   ],
+   "safety": "Small pieces are a choking risk for a child under 3 or one who mouths things. Wash hands after touching newspaper or magazine ink."
+  },
+  "open-and-close": {
+   "title": "Open and close",
+   "materials": "You need {stuff}, and child-safe scissors that fit your child's hand.",
+   "setup": "Sit at a table. Your child's thumb goes in one hole and one or two fingers in the other, thumb on top. The other hand holds what is being cut, with fingers away from the blades.",
+   "say": "\"{job}.\" Wait, and let your child find the open and close. Do it beside your child with your own scissors if that helps.",
+   "watch": [
+    {
+     "see": "Opens, closes and moves the other hand along.",
+     "means": "Both hands may be working together.",
+     "next": "Next time try {harder}."
+    },
+    {
+     "see": "It folds between the blades and does not cut.",
+     "means": "It may be too thin or floppy, or the scissors tipped over.",
+     "next": "Hold it tight for your child, keep the blades upright, or use stiffer stuff."
+    },
+    {
+     "see": "Uses two hands on the scissors.",
+     "means": "Your child may not have the strength yet.",
+     "next": "Allow it, while you hold what is being cut by its far end. Or tear instead."
+    },
+    {
+     "see": "The scissors work badly in the left hand.",
+     "means": "Right-handed scissors often do.",
+     "next": "Use left-handed scissors. Do not change the hand."
+    },
+    {
+     "see": "Snips hair, clothes or something else.",
+     "means": "Your child is trying out what scissors do.",
+     "next": "Say calmly, \"Scissors are for this.\" Put them away if it goes on."
+    }
+   ],
+   "safety": "Use child-safe scissors with blunt tips. Your child sits down, you stay beside them, and you put the scissors away after. Give a left-handed child left-handed scissors. Use shop-bought or cooked playdough, never dough made with raw flour. It is not for eating. Check for wheat allergy, and keep it from pets, because of the salt. Small pieces are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "half a sheet of thick paper with one thick straight line drawn on it": "half a sheet of thick paper with one thick straight line drawn on it, which you can call a road",
+    "half a sheet of thick paper with one thick line that bends slowly": "half a sheet of thick paper with one thick line that bends slowly, which you can call a road",
+    "snip the snake into pieces": "Snip the snake into pieces",
+    "cut right across the strip": "Cut right across the strip",
+    "cut along the road, all the way to the end": "Cut along the road, all the way to the end",
+    "cut along the road; turn the paper when the road turns": "Cut along the road. Turn the paper when the road turns"
+   }
+  },
+  "will-it-stay": {
+   "title": "Will it stay",
+   "materials": "You need 3 pieces of {stuff}, one of them spare, each about as big as your child's hand, washable glue and a piece of cardboard.",
+   "setup": "Put a dab of glue in the middle of one piece only. Cover the other with glue, right out to the edges. Press both onto the cardboard and count to twenty. Good to know: {note}.",
+   "say": "\"Which one will be stuck better when it is dry?\" Leave it until the next day. Then your child tries to lift the edges with one finger. \"What is different?\" For you: usually the dab holds the middle and the edges lift, and the other lies flat.",
+   "watch": [
+    {
+     "see": "Says the edges had no glue.",
+     "means": "Your child may link where the glue is with what holds.",
+     "next": "Ask, \"Where would you put glue on a long strip?\""
+    },
+    {
+     "see": "Says more glue is always better.",
+     "means": "Often true for thick stuff. It also makes thin paper wet and wrinkly.",
+     "next": "Try a thin sheet with a big puddle and look the next day."
+    },
+    {
+     "see": "Wants to lift it before it is dry.",
+     "means": "Waiting is hard.",
+     "next": "Glue the spare piece, lift one corner now, and compare tomorrow."
+    },
+    {
+     "see": "Likes the lifting edges.",
+     "means": "Loose edges can be a good idea.",
+     "next": "Use them for wings, leaves or doors."
+    }
+   ],
+   "safety": "Use washable, child-safe glue, which is not for eating. Wash hands after. Small pieces are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "title": "Quick drawings of movement",
+ "intro": "Your child is learning to draw what a body is doing: which way it leans, bends, pushes or rests.",
+ "errors": {},
+ "tasks": {
+  "be-it-then-draw-it": {
+   "title": "Be it, then draw it",
+   "materials": "You need a free floor, large paper, a thick pencil or crayon and a clock.",
+   "setup": "Your child takes this pose first: {pose}.",
+   "say": "Ask during the pose, \"Where is your weight? Which way does your back go? Draw that in the air with one arm.\" Then you take the pose, and your child has thirty seconds: first one line through all of you, then the rest. Swap, and you draw your child. What to look for: {line}. Ask, \"Can you see in the drawing where it is heavy?\"",
+   "watch": [
+    {
+     "see": "Sends the first line through the whole body.",
+     "means": "Your child starts with what the body does.",
+     "next": "Ask, \"Now the same with only three lines.\""
+    },
+    {
+     "see": "Starts with a face or a finger.",
+     "means": "Your child starts with what is interesting.",
+     "next": "Say, \"This time no face. The back first.\""
+    },
+    {
+     "see": "Says the drawing is bad.",
+     "means": "Your child is judging it like a portrait.",
+     "next": "Ask, \"Could I take the pose from it?\" Try it."
+    },
+    {
+     "see": "Does not want to pose or be drawn.",
+     "means": "That is fine.",
+     "next": "Use a toy with movable arms."
+    }
+   ],
+   "safety": "Clear the floor. No chairs or sills to climb. Stop when a pose hurts or wobbles. Only pretend to pull. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "people-and-pets-who-do-not-wait": {
+   "title": "Who will not wait",
+   "materials": "You need a sheet with six spaces, a soft pencil or a crayon and a clock.",
+   "setup": "First ask, \"May I draw you?\" Sit where nobody trips over your child.",
+   "say": "Say, \"Draw {who}, six times. Thirty seconds each. When it moves, start the next one. Do not wait. First the big line, then where it is heavy, then arms and legs or wings if there is time.\" Ask, \"Which of the six moves the most? What did you put down first in that one?\"",
+   "watch": [
+    {
+     "see": "Goes on to the next drawing at once.",
+     "means": "Your child accepts that it moves.",
+     "next": "Say, \"Twenty seconds now.\""
+    },
+    {
+     "see": "Waits until the pose comes back.",
+     "means": "Your child wants to finish.",
+     "next": "Say, \"It will not. Keep the half one and start another.\""
+    },
+    {
+     "see": "Makes all six look alike.",
+     "means": "Your child may be drawing from the head.",
+     "next": "Say, \"Only the back this time.\""
+    },
+    {
+     "see": "Makes only a few lines.",
+     "means": "That may be just what is needed.",
+     "next": "Ask, \"What does this line say?\""
+    }
+   ],
+   "safety": "Ask people first. No strangers. Watch pets from a distance, and keep your face away from a pet that is eating or sleeping. Look at birds, and do not feed or touch them. Keep the window closed or guarded. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "one-line-guess": {
+   "title": "Guess the one line",
+   "materials": "You need paper and a thick crayon.",
+   "setup": "Say or write these three poses: {set}.",
+   "say": "Your child secretly chooses one and draws it with a single line. You guess which one, by taking the pose that the line shows. Then swap: you draw, and your child acts it out. Ask, \"Which one is hardest to tell? What could one more line add?\" Add only that one. More than one line can be right.",
+   "watch": [
+    {
+     "see": "Draws a line that bends or leans like the body.",
+     "means": "Your child has found the main direction.",
+     "next": "Choose three poses that are more alike."
+    },
+    {
+     "see": "Draws a thin figure with a head.",
+     "means": "It is more than one line, but it reads.",
+     "next": "Ask, \"Which one of these lines says the most?\" Keep that one."
+    },
+    {
+     "see": "Hears you guess wrong.",
+     "means": "The pose may look alike from the side.",
+     "next": "Ask your child to stand like the line, then look again."
+    }
+   ],
+   "safety": "Clear the floor. Act slowly and throw nothing. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "thirty-seconds-or-three-minutes": {
+   "title": "Thirty seconds or three minutes",
+   "materials": "You need {thing}, two sheets, a pencil and a clock.",
+   "setup": "If the model is a person, ask first.",
+   "say": "On sheet one your child draws for thirty seconds. On sheet two they draw for three minutes, with care, along the edges. Lay them side by side. Ask, \"What does the quick one show better? What does the slow one show better? Which one would you use to tell somebody how it hangs, moves or sits? Which one to tell what it looks like?\" Then ask, \"A friend says that quick drawings are only bad drawings. What do you say?\"",
+   "watch": [
+    {
+     "see": "Says that each one has its own job.",
+     "means": "Your child has the main idea.",
+     "next": "Ask, \"Which one would you make first for a big picture?\""
+    },
+    {
+     "see": "Likes the slow one better.",
+     "means": "That is taste.",
+     "next": "Ask, \"Is there a line in the quick one that you want to keep?\""
+    },
+    {
+     "see": "Makes the quick one a hurried outline.",
+     "means": "Your child did the same, only faster.",
+     "next": "Say, \"Begin with one line from end to end, then the heavy places.\""
+    },
+    {
+     "see": "Makes both look the same.",
+     "means": "The thing is very still.",
+     "next": "Take something that leans or hangs."
+    }
+   ],
+   "safety": "Pencils and pens point down when walking about."
+  }
+ }
+}

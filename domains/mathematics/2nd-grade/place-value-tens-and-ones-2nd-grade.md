@@ -28,13 +28,22 @@ status: validated
 A two-digit number is composed of tens and ones. The tens digit shows groups of ten; the ones digit shows individual units. In 34, there are 3 tens and 4 ones, totaling 30 + 4 = 34. Place value is essential for understanding addition, subtraction, and number magnitude.
 
 ## How It's Best Learned
-Have learners bundle loose straws or craft sticks into tens with rubber bands, then write the number that matches the bundles and loose sticks. Build 34 and 43 side by side and ask which has more bundles. Then show one amount more than one way, such as 34 as 3 tens and 4 ones or as 2 tens and 14 ones.
+You handle the rubber bands, away from faces. Put sticks, bands and paper money out of reach of a child under 3 or one who mouths things.
+
+1. Count out 34 craft sticks or straws. Put a rubber band round each ten. You get 3 bundles and 4 loose ones.
+2. Write 34 beside them. Ask your child, "Which sticks does the 3 stand for?" It stands for all three bundles, 30 sticks.
+3. Draw 43 beside them, a line for each ten and a dot for each one. Ask which has more tens. 43 is 9 more.
+4. Open one bundle of the 34, leaving 2 bundles and 14 loose ones. Ask, "Is it still 34?"
+5. Change one digit, from 34 to 54. Ask how many more that is: 2 bundles, so 20.
+6. Then use $10 and $1 play money. Pay 47 with 4 tens and 7 ones. Then pay it with only 2 tens, which takes 27 ones.
+
+If your child is stuck, ask to see the sticks for each digit, and use a number under 20.
 
 ## Common Misconceptions
-- The 3 in 34 means 3. (It is in the tens place, so it means 3 tens, or 30.)
-- 43 and 34 are the same amount because they use the same digits. (Position changes value. 43 is 4 tens and 3 ones, 34 is 3 tens and 4 ones, so 43 is 9 more.)
-- Thirty-four is written 304, because you write 30 and then 4. (The 4 takes the ones place where the 0 of 30 would be, so 30 + 4 is written 34.)
-- Fourteen is written 41, because you hear the 4 first. (The teen words name the ones first, but 14 is 1 ten and 4 ones, so the 1 goes in the tens place.)
+- Your child says that the 3 in 34 is worth 3. Ask to see the sticks for it: 3 bundles, 30.
+- Your child says that 34 and 43 are the same, as the digits are the same. Draw both. 43 has one ten more and one single fewer, so it is 9 more.
+- Your child writes 304 for thirty-four. Write 30, then lay a 4 on its 0.
+- Your child writes 41 for fourteen, since the four is heard first. Build it with 1 bundle and 4 loose ones. The bundle goes first.
 
 ## Questions
 
@@ -43,7 +52,7 @@ Have learners bundle loose straws or craft sticks into tens with rubber bands, t
   type: multiple-choice
   options:
     - "The digits are not the same because 43 shows the 4 first and 34 shows the 3 first"
-    - "The numbers are different because position matters: in 43 the 4 means 40, but in 34 the 4 means only 4"
+    - "Position matters: in 43 the 4 means 40, but in 34 it means 4"
     - "The numbers are the same; 4+3 = 3+4 = 7, so they represent the same total"
     - "The student is correct — numbers with the same digits always have the same value"
   answer: 1
@@ -54,7 +63,7 @@ Have learners bundle loose straws or craft sticks into tens with rubber bands, t
   options:
     - "5 more, because 7 − 2 = 5"
     - "7 times as much, because the tens place multiplies by 7"
-    - "68 more, because the tens digit means 70 and the ones digit means 2, and 70 − 2 = 68"
+    - "68 more, because 70 − 2 = 68"
     - "They cannot be compared because they are in different places"
   answer: 2
   explanation: "In 72, the digit 7 is in the tens place, representing 70. The digit 2 is in the ones place, representing 2. The difference is 70 − 2 = 68. Option A (7 − 2 = 5) treats the digits as raw numbers rather than place-value quantities — the most common error. The point of place value is precisely that the same digit means different amounts depending on where it sits."

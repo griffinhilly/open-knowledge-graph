@@ -1,0 +1,536 @@
+{
+ "topic": "what-is-heredity",
+ "understand": {
+  "what": "heredity is the handing on of instructions (DNA) from parents to young",
+  "where": "DNA is in nearly every cell of every living thing, in plants, fungi and bacteria too, not only in blood",
+  "gene": "DNA is a long thread, packed as chromosomes; a gene is a stretch of it",
+  "half": "with two parents, half of the chromosomes come from each side, by chance another half each time",
+  "same": "all the cells of one body carry the same DNA and use different parts of it",
+  "both": "DNA gives instructions; food, light and learning matter too; learned things are not handed on"
+ },
+ "can": {
+  "where": {
+   "claim": "recognize",
+   "does": "tells what has DNA in it"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "orders cell, chromosome and gene, and the steps of handing on"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "reasons with halves, copies and use of DNA"
+  },
+  "copy": {
+   "claim": "explain",
+   "does": "finds out how a change slips in and is handed on"
+  },
+  "friend": {
+   "claim": "transfer",
+   "does": "mends ideas from films and everyday talk"
+  }
+ },
+ "errors": {
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the question the other way round, or started from the end",
+   "next": "ask: which one is at the very start?"
+  },
+  "swaps-two-steps": {
+   "looks": "has one or two steps out of place",
+   "suggests": "may know the start and the end but not the middle",
+   "next": "ask: could this step happen if that one had not happened yet?"
+  },
+  "thinks-dna-is-in-everything": {
+   "looks": "says water, metal or a picture has DNA",
+   "suggests": "may take DNA for a part of all things",
+   "next": "ask: does it have cells?"
+  },
+  "thinks-dna-is-only-in-blood-or-animals": {
+   "looks": "says a fruit, a mushroom or a cheek has no DNA",
+   "suggests": "may know DNA from detective stories",
+   "next": "ask: is it alive? is it built of cells?"
+  },
+  "thinks-each-cell-has-other-dna": {
+   "looks": "thinks each kind of cell has its own DNA",
+   "suggests": "a natural guess",
+   "next": "say: one book, but each cell reads other pages"
+  },
+  "thinks-genes-and-dna-are-two-things": {
+   "looks": "keeps genes and DNA apart",
+   "suggests": "found in many children who have heard both words",
+   "next": "say: the thread is DNA, a piece of it is a gene"
+  },
+  "thinks-learning-goes-into-dna": {
+   "looks": "says learned things are handed on",
+   "suggests": "a common idea",
+   "next": "ask: who taught the first parrot?"
+  },
+  "thinks-one-side-gives-all": {
+   "looks": "gives all to one parent",
+   "suggests": "may think the stronger or the nearer one counts more",
+   "next": "ask: 38 from him and 38 from her: how many would that make?"
+  },
+  "thinks-place-changes-dna": {
+   "looks": "thinks light or food gives new DNA",
+   "suggests": "may mix up how something looks and what is written",
+   "next": "ask: what would its seeds grow into, in the sun?"
+  }
+ },
+ "lines": {
+  "has-dna": "is there DNA in it?",
+  "has-dna.yes": "it is made of cells, or has cells in it, and nearly all cells carry DNA",
+  "has-dna.no": "it never was alive and has no cells, so there is no DNA in it",
+  "zoom-in": "from the largest to the smallest. put these in order",
+  "zoom-in.why": "DNA is packed into long threads, the chromosomes; a gene is a short stretch of one thread",
+  "tomcat-line": "how DNA is handed on. start with two cells that meet",
+  "tomcat-line.why": "the first cell holds DNA from both sides; every division copies it; a grown animal hands on half",
+  "pea-line": "how a pea plant hands on DNA. start in the flower",
+  "pea-line.why": "plants hand on DNA too, by pollen and egg cells",
+  "dna-why.cat-38": "how many came from its father?",
+  "dna-why.cat-38.why": "half from each side: 19 and 19 make 38 again",
+  "dna-why.same-dna": "why are they so different?",
+  "dna-why.same-dna.why": "like one cookbook in two kitchens: each cooks other pages",
+  "dna-why.cuttings": "why?",
+  "dna-why.cuttings.why": "DNA gives the instructions; light, water and food decide what becomes of them",
+  "dna-why.parrot": "how many words does the chick know?",
+  "dna-why.parrot.why": "what is learned is not written into DNA; being able to learn sounds is",
+  "dna-why.cheek": "what can be done?",
+  "dna-why.cheek.why": "nearly every part of the body has cells with DNA",
+  "dna-why.gene-dna": "how do they belong together?",
+  "dna-why.gene-dna.why": "DNA is the long thread; genes are pieces of it with instructions",
+  "dna-why.eat-tomato": "what happens to that DNA?",
+  "dna-why.eat-tomato.why": "people have eaten DNA with every meal, always",
+  "dna-why.strong-one": "who gave it more chromosomes?",
+  "dna-why.strong-one.why": "strength and size do not matter here: half from each",
+  "dna-why.two-litters": "why?",
+  "dna-why.two-litters.why": "which half a young one gets is a matter of chance, every time"
+ },
+ "tasks": [
+  {
+   "id": "is-there-dna-in-it",
+   "can": "where",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "has-dna",
+    "groups": {
+     "yes": "DNA inside",
+     "no": "no DNA"
+    },
+    "items": [
+     {
+      "t": "a banana",
+      "g": "yes",
+      "e": {
+       "no": "thinks-dna-is-only-in-blood-or-animals"
+      }
+     },
+     {
+      "t": "a mushroom",
+      "g": "yes",
+      "e": {
+       "no": "thinks-dna-is-only-in-blood-or-animals"
+      }
+     },
+     {
+      "t": "a living bacterium",
+      "g": "yes",
+      "e": {
+       "no": "thinks-dna-is-only-in-blood-or-animals"
+      }
+     },
+     {
+      "t": "an oak leaf",
+      "g": "yes",
+      "e": {
+       "no": "thinks-dna-is-only-in-blood-or-animals"
+      }
+     },
+     {
+      "t": "a fresh strawberry",
+      "g": "yes",
+      "e": {
+       "no": "thinks-dna-is-only-in-blood-or-animals"
+      }
+     },
+     {
+      "t": "a cat's whisker with its root",
+      "g": "yes",
+      "e": {
+       "no": "thinks-dna-is-only-in-blood-or-animals"
+      }
+     },
+     {
+      "t": "a raw potato",
+      "g": "yes",
+      "e": {
+       "no": "thinks-dna-is-only-in-blood-or-animals"
+      }
+     },
+     {
+      "t": "a living bee",
+      "g": "yes",
+      "e": {
+       "no": "thinks-dna-is-only-in-blood-or-animals"
+      }
+     },
+     {
+      "t": "a grain of baker's yeast",
+      "g": "yes",
+      "e": {
+       "no": "thinks-dna-is-only-in-blood-or-animals"
+      }
+     },
+     {
+      "t": "fresh lettuce",
+      "g": "yes",
+      "e": {
+       "no": "thinks-dna-is-only-in-blood-or-animals"
+      }
+     },
+     {
+      "t": "a pinch of salt",
+      "g": "no",
+      "e": {
+       "yes": "thinks-dna-is-in-everything"
+      }
+     },
+     {
+      "t": "a drop of pure water",
+      "g": "no",
+      "e": {
+       "yes": "thinks-dna-is-in-everything"
+      }
+     },
+     {
+      "t": "a robot dog",
+      "g": "no",
+      "e": {
+       "yes": "thinks-dna-is-in-everything"
+      }
+     },
+     {
+      "t": "a pebble",
+      "g": "no",
+      "e": {
+       "yes": "thinks-dna-is-in-everything"
+      }
+     },
+     {
+      "t": "a drinking glass",
+      "g": "no",
+      "e": {
+       "yes": "thinks-dna-is-in-everything"
+      }
+     },
+     {
+      "t": "an iron nail",
+      "g": "no",
+      "e": {
+       "yes": "thinks-dna-is-in-everything"
+      }
+     },
+     {
+      "t": "a gold ring",
+      "g": "no",
+      "e": {
+       "yes": "thinks-dna-is-in-everything"
+      }
+     },
+     {
+      "t": "a plastic flower",
+      "g": "no",
+      "e": {
+       "yes": "thinks-dna-is-in-everything"
+      }
+     },
+     {
+      "t": "a photo of a cat on a screen",
+      "g": "no",
+      "e": {
+       "yes": "thinks-dna-is-in-everything"
+      }
+     },
+     {
+      "t": "the steel of a bridge",
+      "g": "no",
+      "e": {
+       "yes": "thinks-dna-is-in-everything"
+      }
+     }
+    ]
+   },
+   "items": 12
+  },
+  {
+   "id": "from-cat-to-gene",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "zoom-in",
+      "steps": [
+       "a whole cat",
+       "the cat's ear",
+       "one cell of the ear",
+       "the nucleus of the cell",
+       "a chromosome",
+       "one gene"
+      ]
+     },
+     {
+      "id": "tomcat-line",
+      "steps": [
+       "An egg cell and a sperm cell join.",
+       "The new cell copies its DNA and divides.",
+       "A tiny body forms inside the mother.",
+       "A male kitten is born.",
+       "The kitten becomes a grown tomcat.",
+       "Half of his DNA goes to each of his own kittens."
+      ]
+     },
+     {
+      "id": "pea-line",
+      "steps": [
+       "Pollen lands inside a flower.",
+       "A seed forms with DNA from both sides.",
+       "The seed lies in the soil and sprouts.",
+       "The plant blooms.",
+       "Its own pollen carries half of its DNA."
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "dna-at-work",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "dna-why",
+    "items": [
+     {
+      "id": "cat-38",
+      "a": "19",
+      "no": {
+       "38": "thinks-one-side-gives-all",
+       "0": "thinks-one-side-gives-all"
+      },
+      "show": "A cat has 38 chromosomes in its cells. A kitten also has 38."
+     },
+     {
+      "id": "same-dna",
+      "a": "Each uses other parts of it.",
+      "no": {
+       "One of them has lost its DNA.": "thinks-each-cell-has-other-dna",
+       "The DNA in the eye was made to see.": "thinks-each-cell-has-other-dna"
+      },
+      "show": "An eye cell and a muscle cell of the same cat carry the same DNA."
+     },
+     {
+      "id": "cuttings",
+      "a": "Same DNA, different light",
+      "no": {
+       "The shade gave one of them new DNA.": "thinks-place-changes-dna",
+       "They come from different seeds.": "thinks-place-changes-dna"
+      },
+      "show": "Two plants were grown from cuttings of one plant. One stands in the sun, one in the shade. They look different."
+     },
+     {
+      "id": "parrot",
+      "a": "None yet",
+      "no": {
+       "Forty": "thinks-learning-goes-into-dna",
+       "Twenty, half from each parent": "thinks-learning-goes-into-dna"
+      },
+      "show": "A parrot has learned forty words. Its chick hatches."
+     },
+     {
+      "id": "cheek",
+      "a": "Rub a few cells from its cheek.",
+      "no": {
+       "Nothing, since DNA is only in blood.": "thinks-dna-is-only-in-blood-or-animals",
+       "Take a photo of its fur.": "thinks-dna-is-in-everything"
+      },
+      "show": "A scientist wants a cat's DNA but no blood."
+     },
+     {
+      "id": "gene-dna",
+      "a": "A gene is a stretch of DNA.",
+      "no": {
+       "They are two different things in the cell.": "thinks-genes-and-dna-are-two-things",
+       "DNA is a small part of a gene.": "thinks-genes-and-dna-are-two-things"
+      },
+      "show": "Two words: gene and DNA."
+     },
+     {
+      "id": "eat-tomato",
+      "a": "It is digested, like the rest.",
+      "no": {
+       "You turn a little into a tomato.": "thinks-place-changes-dna",
+       "It moves into your own DNA and stays there.": "thinks-place-changes-dna"
+      },
+      "show": "You eat a tomato. There is DNA in it."
+     },
+     {
+      "id": "strong-one",
+      "a": "Both gave the same number.",
+      "no": {
+       "The father, because he is stronger": "thinks-one-side-gives-all",
+       "The mother, because she carried it": "thinks-one-side-gives-all"
+      },
+      "show": "A foal has a big, strong father and a small mother."
+     },
+     {
+      "id": "two-litters",
+      "a": "Each got its own mix of halves.",
+      "no": {
+       "The food in summer was different.": "thinks-place-changes-dna",
+       "The summer ones have only their mother's DNA.": "thinks-one-side-gives-all"
+      },
+      "show": "A pair of rabbits has a litter in spring and another in summer. None of the young look exactly alike."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "copy-it-five-times",
+   "can": "copy",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "code": "A T G C C A T T G A C G",
+      "slip": "one wrong letter in one copy goes on into all the copies made from it"
+     },
+     {
+      "code": "G G A T C A C T T A G C",
+      "slip": "a letter that is left out moves all the later ones, so the rest reads wrong"
+     },
+     {
+      "code": "T A C G T T C A G G A T",
+      "slip": "a wrong letter may change much, a little or nothing, depending on where it stands"
+     }
+    ]
+   },
+   "materials": "paper cut into five strips | pencil | a clock with seconds",
+   "setup": "write this code on the first strip: {code} | say: DNA is a very long message with only four letters: A, T, G and C",
+   "ask": "say: a cell copies its DNA before it divides. now you are the cell: copy the strip in twenty seconds, then hide the old one and copy the copy, four times in all | if two play, take turns | then lay the first and the last side by side | ask: is it still the same? where did a change begin? | what to see: {slip} | say: a real cell copies billions of letters and checks its own work; now and then a change stays | ask: what would a change in a skin cell of a cat mean for its kittens? | answer: nothing; only changes in egg or sperm cells can be handed on",
+   "watch": [
+    {
+     "see": "finds where the slip began",
+     "means": "may see that copies hand on mistakes too",
+     "next": "ask: is a change always bad? | no: many do nothing, a few even help"
+    },
+    {
+     "see": "no slip at all",
+     "means": "careful work, as cells do most of the time",
+     "next": "use half the time, or a code twice as long"
+    },
+    {
+     "see": "says the change comes because the cell wants it",
+     "means": "as if it could choose",
+     "next": "ask: did you want your slip?"
+    },
+    {
+     "see": "reading and writing the letters is slow",
+     "means": "fine; the point is copying",
+     "next": "use only six letters, or colored dots"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "where-is-the-mix-up",
+   "can": "friend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "idea": "DNA is a drop in the blood, and detectives look for it",
+      "ans": "DNA is in nearly every cell: in skin, hair roots, leaves and seeds; the police use it because it is everywhere",
+      "ask": "where in an apple is there DNA? (in every cell: skin, flesh and seeds)"
+     },
+     {
+      "idea": "genes are for looks, DNA is for something else",
+      "ans": "genes are stretches of DNA",
+      "ask": "what is a gene, if DNA is a very long recipe book? (one recipe)"
+     },
+     {
+      "idea": "a sunflower grown from a tall plant's seed must be tall",
+      "ans": "not if it lacks water, light or room; DNA gives the instructions, the place decides too",
+      "ask": "how could you test it? (seeds of one plant in a big and a small pot)"
+     },
+     {
+      "idea": "a puppy learns to sit faster because its mother could sit",
+      "ans": "her training is not in her DNA; but being quick to learn can partly be inherited",
+      "ask": "what would you compare to find out? (puppies of trained and untrained mothers of the same kind)"
+     }
+    ]
+   },
+   "materials": "nothing",
+   "setup": "read the idea aloud as if a friend had said it",
+   "ask": "say: a friend says: {idea} | ask: what is right about it, and what is not? | answer: {ans} | then ask: {ask}",
+   "watch": [
+    {
+     "see": "keeps what is right and mends the rest",
+     "means": "may have a clear picture",
+     "next": "ask your child to make up a mix-up for you"
+    },
+    {
+     "see": "agrees with the friend",
+     "means": "many people get such ideas from films",
+     "next": "read the idea again slowly | ask: which word in it would you change?"
+    },
+    {
+     "see": "knows the words, but not where things are",
+     "means": "very common: people have heard of genes and DNA without a picture",
+     "next": "put in order: cat, cell, nucleus, chromosome, gene"
+    },
+    {
+     "see": "starts to talk about own looks or family",
+     "means": "a natural link, sometimes a tender one",
+     "next": "listen, do not ask for more; families are made in many ways | go back to the animals and plants"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "comparing anyone with parents or relatives, family trees of looks": "never: some children are adopted, have a donor, or do not know a parent",
+  "tongue rolling, earlobes, widow's peak": "not simple traits",
+  "dominant and recessive": "a later topic",
+  "inherited, learned or happened": "covered by inherited-traits"
+ },
+ "sources": [
+  "https://learn.genetics.utah.edu/content/basics/observable/",
+  "https://www.genome.gov/genetics-glossary/Deoxyribonucleic-Acid-DNA",
+  "https://openresearch-repository.anu.edu.au/items/d4921d8e-12bc-47c2-aa6a-1c48f70b40ed (summary only)",
+  "https://cvm.missouri.edu/research/feline-genetics-and-comparative-medicine-laboratory/feline-genome-project-research-resources/cat-genomic-resources-karyotypes/"
+ ]
+}

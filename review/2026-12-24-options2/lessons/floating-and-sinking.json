@@ -1,0 +1,11 @@
+{
+ "id": "floating-and-sinking",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"The bowl has less clay in it\", \"The bowl takes up more room in the water, so the water pushes up harder\", \"Clay gets lighter when it is flat\", \"Water does not push on a ball\"]",
+   "new": "  options: [\"The bowl has less clay in it\", \"The bowl pushes aside more water\", \"Clay gets lighter when it is flat\", \"Water does not push on a ball\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

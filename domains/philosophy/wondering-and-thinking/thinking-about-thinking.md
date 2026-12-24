@@ -22,61 +22,75 @@ status: draft
 # Thinking About Thinking
 
 ## Core Idea
-Thinking about thinking -- sometimes called metacognition -- means stepping back and noticing how your own mind works. Instead of just thinking, you watch yourself think. You might notice when you are confused, when you changed your mind, or when you are just guessing instead of really knowing. This skill helps you become a better learner and a more careful thinker.
+You can notice what your own mind is doing. Maybe it is guessing, or remembering, or mixing things up. Maybe it has drifted off, or changed. Feeling sure and being right are two different things. You can be very sure and still be wrong. A check shows which it is. Noticing helps when you do something with it. You can slow down. You can ask, look again or try another way. Everybody gets stuck or is wrong sometimes. That is a part of thinking. It does not mean that you are not clever.
 
 ## How It's Best Learned
-After a class discussion or problem-solving activity, have students write or talk about: "What was my brain doing just now? Did I feel confused at any point? Did I change my mind? What helped me understand?" Use think-alouds where the teacher models the inner voice of a thinker.
+1. Catch your mind at work. While you read, stop at the end of a page and ask: what did it say? Where was my mind?
+2. Give it a name: I am guessing, I am mixing up two things, I have drifted off, I have changed my mind.
+3. Test how sure you are. Write three questions that you can check, such as how many steps it is to the door. Write your answer and a number from 0, a pure guess, to 3, completely sure. Then check.
+4. Try a puzzle that tricks. A farmer has 7 ducks, and all but 3 fly away. How many are left? What came to your mind first? Read again: 3 are left.
+5. Learn something by heart. Read it, cover it, say or write it, and look again. Do the same the next day.
+6. Do something with what you noticed. Go back to the last line you remember, ask about one word, draw it, take a break or find a quieter place.
+7. Being wrong is of use when you find the step where it went wrong.
+
+A thought is not a fact. If a thought scares you or keeps coming back, tell a grown-up you trust.
+
+Stuck? Ask yourself: what exactly do I not understand? The first word, or the second step?
 
 ## Common Misconceptions
-- That thinking about thinking is weird or impossible -- everyone can learn to notice their own thought processes.
-- That your first thought is always your best thought -- often your thinking improves when you slow down and examine it.
-- That metacognition is only for grown-ups -- kids can and do reflect on their thinking all the time.
+- You have read it four times and it feels easy, so you think you know it. Cover it and say it.
+- You are sure, so you think you are right. Ask how you could find out.
+- You keep the first answer as the best one. It may be, but read the question once more before you keep it.
+- You say you do not understand anything. Look for the exact place where it stops being clear.
+- You think trying the same thing harder always helps. Change one thing: smaller numbers, a drawing, a question.
+- You think a mistake means you are not clever. Find the step, and the next one comes out better.
+- You think that she is angry, so you say she is. That is your thought about her. Ask.
 
 ## Questions
 
 ```yaml
-- question: "What does 'thinking about thinking' mean?"
+- question: "Which sentence tells that somebody notices their own thinking?"
   type: multiple-choice
   options:
-    - "Thinking really hard about a math problem"
-    - "Noticing and reflecting on how your own mind works when you think"
-    - "Letting someone else do the thinking for you"
-    - "Memorizing facts as fast as possible"
+    - "This page has a picture of a boat."
+    - "I keep mixing up b and d."
+    - "The letter b has a round part."
+    - "The puzzle has 100 pieces."
   answer: 1
-  explanation: "Thinking about thinking (metacognition) means paying attention to your own thought process -- noticing when you are confused, when you changed your mind, or how you figured something out."
+  explanation: "It tells what goes on in the mind. The others tell about a page, a letter and a puzzle."
 
-- question: "Your first thought about something is always your best and most accurate thought."
+- question: "Ben has read a list four times, and it feels easy. That proves that he can say it by heart."
   type: true-false
   answer: false
-  explanation: "First thoughts can be rushed, based on habit, or just guesses. When you slow down and think about your thinking, you often improve your understanding and come up with better ideas."
+  explanation: "Seeing words again makes them feel known. He finds out when he covers the list and writes them down."
 
-- question: "Which of these is a good example of thinking about thinking?"
+- question: "Lea has tried a sum in the same way three times. It does not come out. What would help most now?"
   type: multiple-choice
   options:
-    - "Quickly writing down the first answer that comes to mind"
-    - "Copying what your neighbor wrote"
-    - "Noticing that you feel confused about a topic and asking yourself what exactly is confusing"
-    - "Daydreaming during class"
-  answer: 2
-  explanation: "Noticing your own confusion and trying to pinpoint what is confusing is a perfect example of metacognition. You are observing your own thinking process and using that observation to guide your learning."
+    - "Do the same thing faster"
+    - "Try it with smaller numbers"
+    - "Write any number"
+    - "Read the sum louder"
+  answer: 1
+  explanation: "A new way in can show where the trouble is. The same way once more brings the same result."
 
-- question: "Even young children can learn to think about their own thinking."
+- question: "You can be very sure of something and still be wrong."
   type: true-false
   answer: true
-  explanation: "Metacognition is not just for adults. Kids reflect on their thinking whenever they say things like 'I changed my mind,' 'I was wrong about that,' or 'I do not understand this part.' These are all examples of noticing how your own mind works."
+  explanation: "Feeling sure and being right are two things. It happens to grown-ups too. When it matters, find a way to check."
 
-- question: "Describe a time when you changed your mind about something. What made you change your thinking?"
+- question: "A farmer has 7 ducks. All but 3 fly away. How many are left? Tell what came to your mind first, and what you think after a second reading."
   type: short-answer
-  answer: "A good answer describes a specific situation, explains what the person originally thought, what new information or experience caused them to reconsider, and what they ended up thinking instead. For example: 'I used to think spiders were all dangerous, but after learning that most are harmless and helpful, I changed my mind.'"
-  explanation: "A strong answer shows awareness of one's own thought process and identifies what caused the shift in thinking, demonstrating metacognition in action."
+  answer: "3 are left. Many people think of 4 first, because 7 − 3 is 4. All but 3 means that 3 stay."
+  explanation: "The first thought was quick and took the numbers. The second one took in the words. What counts here is that you can tell the two apart."
 ```
 
 ## Explainer
 
-Right now, you are reading these words and your brain is turning them into ideas. But here is something cool: **you can also watch your brain doing that.** You can notice whether you understand what you are reading, whether you agree with it, whether you feel confused or interested. That ability to step back and observe your own thinking is called **metacognition**, which literally means "thinking about thinking."
+While you read, your mind does things. It makes pictures. It guesses. It drifts off, or it mixes things up. You can notice that. The long word for it is metacognition, which means thinking about thinking.
 
-Why does this matter? Because when you notice how your mind works, you gain a kind of superpower. If you notice you are confused, you can ask a question or re-read something. If you notice you are just guessing, you can slow down and look for real evidence. If you notice you changed your mind, you can ask yourself what new information caused the change. **Metacognition turns you from a passenger in your own brain into the driver.**
+Say you get to the end of a page and do not know what it said. Then you have noticed something. If you notice that you are guessing, slow down and check. If you are confused, find the word where it began. If you changed your mind, ask what changed it.
 
-Try this experiment: think of your favorite animal. Now ask yourself -- how did you pick that one? Did a picture pop into your head? Did you remember a specific experience? Did you choose based on how the animal looks, or how it acts, or something else entirely? By asking those questions, you just practiced metacognition. You thought about how you think.
+Try it: think of an animal. How did you get to that one? Was it a picture, a memory, or the last one you saw?
 
-The best thinkers in the world use this skill constantly. Scientists notice when their assumptions might be wrong. Writers notice when their ideas are not coming across clearly. Friends notice when they are being unfair in an argument. **Everyone's thinking has blind spots**, and metacognition is how you find them. The more you practice watching your own mind at work, the better your thinking becomes -- not because you get smarter, but because you start catching your own mistakes and building on your own strengths.
+Noticing is only the first half. The second half is doing something: ask, go back, draw it or try another way. Say you have read a page twice and it feels known. Cover it and tell it. What is missing shows you what to read again. Some mistakes you cannot see by yourself, and then a check or another person helps. Being stuck or wrong is part of thinking for everybody. A thought that scares you is not a fact, so tell it to a grown-up you trust.

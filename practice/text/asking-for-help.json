@@ -1,0 +1,195 @@
+{
+ "title": "Asking for help",
+ "intro": "Your child is learning to let someone know they need help and what is wrong, by words or by showing. Some things can wait or be tried first, while someone hurt, smoke or fire, being lost, frightened or unsafe need a grown-up now, and grown-ups ask for help too.",
+ "errors": {},
+ "tasks": {
+  "stuck-lid": {
+   "title": "Stuck and asking",
+   "materials": "{stuck}.",
+   "setup": "Try it yourself first. It should be too hard for your child and easy for you. Pick a time when your child wants to use the thing. Sit near, hands in your lap, with a friendly face.",
+   "say": "\"Can you do it?\" Then wait about 10 seconds and do not offer help yet. If your child asks in any way, help at once.",
+   "watch": [
+    {
+     "see": "Says a word, hands it to you, points, or looks at you and back at it.",
+     "means": "All of these can be asking.",
+     "next": "Help straight away. Say the words once: \"{words}.\""
+    },
+    {
+     "see": "Keeps trying and stays calm.",
+     "means": "Your child may not want help yet. Trying is good too.",
+     "next": "Wait. Say, \"I am here if you want me.\""
+    },
+    {
+     "see": "Gets it done without help.",
+     "means": "It was not too hard today.",
+     "next": "Enjoy it. Make it a little harder another day."
+    },
+    {
+     "see": "Gives up and walks off.",
+     "means": "Your child may not have thought of asking.",
+     "next": "Go over with the thing. Say, \"You can tell me: {words}.\""
+    },
+    {
+     "see": "Asks before trying.",
+     "means": "Your child may want company, or may know it is too hard.",
+     "next": "Loosen it a little and let your child finish."
+    },
+    {
+     "see": "Gets upset.",
+     "means": "It is too hard for now.",
+     "next": "Help now. Pick something easier another day."
+    }
+   ],
+   "safety": "Use a big toy only, with nothing small enough to swallow. No plastic bags and no glass.",
+   "values": {
+    "a big toy that child saw you shut inside a box with a tight lid": "a big toy that your child saw you shut in a box with a tight lid",
+    "open, please": "Open, please",
+    "zip, please": "Zip, please",
+    "help me undo it": "Help me undo it",
+    "untie it, please": "Untie it, please"
+   }
+  },
+  "eyes-shut-helper": {
+   "title": "Eyes-shut helper",
+   "materials": "For the game: {job}.",
+   "setup": "The helper is {who}. The helper sits with eyes shut, holds the thing or has it right in front, and does not know what is wrong.",
+   "say": "The helper says, \"My hands do the work. Yours rest. My eyes are shut. What do you need?\" The helper does only what your child says, or moves as your child guides their hands. It helps if your child says {clue}.",
+   "watch": [
+    {
+     "see": "Says what is wrong, or guides the helper's hands to it.",
+     "means": "Your child may see that a helper needs to know the problem.",
+     "next": "Do it. Say which part of the message helped."
+    },
+    {
+     "see": "Says only, \"Help.\"",
+     "means": "It is a good start.",
+     "next": "Ask, \"Help with what?\""
+    },
+    {
+     "see": "Says, \"That one,\" or points.",
+     "means": "Your child may forget that you cannot see.",
+     "next": "Say, \"My eyes are shut. What is it called?\""
+    },
+    {
+     "see": "Does it alone.",
+     "means": "It is solved, and that is fine.",
+     "next": "Swap. Your child shuts their eyes, and you ask for help."
+    }
+   ],
+   "safety": "Stay seated while eyes are shut. Your child may keep their own eyes open.",
+   "values": {
+    "another grown-up or an older child": "another grown-up or an older kid"
+   }
+  },
+  "now-or-later": {
+   "title": "Now or later",
+   "materials": "A toy to be Mo, and a second toy to be a grown-up on the phone.",
+   "setup": "Say, \"The grown-up is busy talking.\" Then act this out: {event}.",
+   "say": "\"Does Mo call right now? Or can it wait? Show me.\" For you to know, the answer is this: {answer}.",
+   "watch": [
+    {
+     "see": "Makes Mo do what fits, such as call at once, wait, or put the shoe on alone.",
+     "means": "Your child may see what makes something urgent.",
+     "next": "Ask, \"Why now?\" or \"Why not now?\""
+    },
+    {
+     "see": "Makes Mo wait though someone is hurt or there is smoke.",
+     "means": "Your child may have learned never to interrupt.",
+     "next": "Say, \"For this, you may always interrupt. Even if I am on the phone, asleep or in the bath.\""
+    },
+    {
+     "see": "Makes Mo call right now for a small thing.",
+     "means": "It is safe, and common.",
+     "next": "Say, \"Calling is fine. A small thing can wait until the talk is over.\""
+    },
+    {
+     "see": "When there is danger, makes Mo fix it, comfort the friend or take the thing out alone.",
+     "means": "Your child may want to be the helper. It is kind, and not enough.",
+     "next": "Say, \"Fetch the grown-up first.\""
+    },
+    {
+     "see": "In the shelf story, makes Mo climb.",
+     "means": "Your child may not see a climb as a danger.",
+     "next": "Say, \"Mo asks first.\" Then move real things your child wants down low."
+    }
+   ],
+   "safety": "Use toys only, with no real smoke and no real small thing. End calmly, and stop if your child is worried. Show your child how to wake you.",
+   "values": {
+    "now; someone is hurt": "now, because someone is hurt",
+    "now; go to the grown-up, do not look for the smoke": "now. Go to the grown-up and do not look for the smoke",
+    "now; call out, a grown-up takes it out": "now. Call out, and a grown-up takes it out",
+    "can wait, or use red for now": "it can wait, or Mo can use red for now",
+    "can wait, or Mo can try first": "it can wait, or Mo can try first",
+    "can wait, but Mo must not climb; ask when the grown-up is free": "it can wait, but Mo must not climb. Mo can ask when the grown-up is free"
+   }
+  },
+  "who-works-here": {
+   "title": "Who works here?",
+   "materials": "A real visit. Your phone number on a card in your child's pocket or written inside a coat.",
+   "setup": "At {place}, keep your child next to you the whole time. Use a calm voice. Take a minute at most.",
+   "say": "\"If you cannot see me, stop. Stay in this place. Call my name.\" Practice the calling once, softly where people need quiet. Then ask, \"Who works here? Show me.\" A likely answer is {person}. Say, \"If one is close, tell them: I cannot find my grown-up.\" Also say, \"Do not leave this place with anyone. I will come for you.\"",
+   "watch": [
+    {
+     "see": "Stops, calls, and shows someone who works there.",
+     "means": "Your child can do the steps with you near.",
+     "next": "Do it again in another place next week."
+    },
+    {
+     "see": "Starts to go looking for you.",
+     "means": "It is a natural thing to do.",
+     "next": "Practice this: feet stop, voice calls."
+    },
+    {
+     "see": "Calls you only Mom, Dad or another family name.",
+     "means": "Your child knows you by that name.",
+     "next": "Teach the name other people use for you."
+    },
+    {
+     "see": "Shows a shopper or another visitor.",
+     "means": "Your child may not see the difference yet.",
+     "next": "Show what tells you: a name tag, a uniform, or standing behind the desk."
+    },
+    {
+     "see": "Is shy to talk to a worker.",
+     "means": "Shyness is usual.",
+     "next": "Ask the worker together where something is. Your child can hand over the card."
+    },
+    {
+     "see": "Looks worried.",
+     "means": "That is enough for today.",
+     "next": "Say, \"I keep watch. This is only practice.\""
+    }
+   ],
+   "safety": "Keep your eyes on your child all the time, and hold hands in crowds and parking lots. At a pool, stay within arm's reach, and add to the words, \"Move away from the water.\" Never hide or pretend to leave as a test. Do not count on a young child to remember this. If your child is lost for real: if there is a pool or other water near, look in the water first and shout for the lifeguard. Tell staff at once. Call 911."
+  },
+  "my-turn-to-ask": {
+   "title": "My turn to ask",
+   "materials": "Things you are using anyway.",
+   "setup": "{when}, pick a job where help is really useful.",
+   "say": "\"I need help. Can you {job}?\" Afterward say what the help did: \"Now it is done.\" Your child may say no.",
+   "watch": [
+    {
+     "see": "Helps.",
+     "means": "Your child likes to be needed.",
+     "next": "Ask again tomorrow with a new job."
+    },
+    {
+     "see": "Helps in their own way.",
+     "means": "That is fine.",
+     "next": "Use it if you can."
+    },
+    {
+     "see": "Says no.",
+     "means": "A real question can get a no.",
+     "next": "Say, \"Okay,\" and do it another way, cheerfully."
+    },
+    {
+     "see": "Asks you for help soon after.",
+     "means": "Your child may have seen that asking is ordinary.",
+     "next": "Help, and say, \"I am glad you asked.\""
+    }
+   ],
+   "safety": "Use light, clean, unbreakable things only."
+  }
+ }
+}

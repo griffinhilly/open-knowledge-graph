@@ -1,0 +1,335 @@
+{
+ "topic": "how-i-have-grown",
+ "understand": {
+  "was": "you were once a small baby, and your body has grown",
+  "slow": "growing is too slow to see | old clothes, photos and outlines show it",
+  "uneven": "growth can come in small spurts with quiet times between",
+  "living": "living bodies grow; shoes and toys do not",
+  "own": "each body grows in its own way and time | compare only with your own past"
+ },
+ "can": {
+  "changed": {
+   "claim": "explain",
+   "does": "says that the body grew and the clothes did not"
+  },
+  "record": {
+   "claim": "produce",
+   "does": "makes an outline now, guesses, and compares with own outline later"
+  },
+  "then": {
+   "claim": "explain",
+   "does": "tells how a baby does something and how they do it now"
+  },
+  "which": {
+   "claim": "transfer",
+   "does": "tells what will grow by next year and what will stay the same size"
+  },
+  "slow": {
+   "claim": "explain",
+   "does": "explains how something grew though nobody saw it"
+  },
+  "order": {
+   "claim": "recognize",
+   "does": "puts pictures of a living thing growing up in order"
+  }
+ },
+ "errors": {
+  "backwards": {
+   "looks": "taps the pictures from last to first",
+   "suggests": "may know the order and have begun at the wrong end, or may have missed the word first",
+   "next": "use two pictures | ask which one came first"
+  },
+  "mixed-order": {
+   "looks": "taps an order that is neither forward nor backward",
+   "suggests": "three pictures may be a lot to hold, or the task itself is new",
+   "next": "tell the story aloud with a toy or your own photos, two steps at a time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "it-used-to-fit",
+   "can": "changed",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "shoe",
+      "hat",
+      "shirt"
+     ],
+     "instead": [
+      "borrow one from a younger child",
+      "use a picture of a baby wearing one"
+     ]
+    }
+   },
+   "materials": "an old {thing} your child has outgrown, and one that fits now | if there is no old one: {instead}",
+   "setup": "lay the two side by side",
+   "ask": "ask: who could wear this one? could you, when you were smaller? why not now? | then: did the {thing} get smaller, or did something else happen? | answer: child's body grew; the {thing} stayed the same | borrowed one or picture: say child once wore one about that small",
+   "watch": [
+    {
+     "see": "says I grew, or names a part: my foot, my head, my body got bigger",
+     "means": "may see that the body changed",
+     "next": "point to the one that fits now, ask: will this one still fit next year?"
+    },
+    {
+     "see": "says the {thing} shrank",
+     "means": "can happen in the wash | a fair idea",
+     "next": "say some clothes do; this one was this small from the start"
+    },
+    {
+     "see": "says it is for babies",
+     "means": "true, and there is more to it",
+     "next": "ask: were you ever that small?"
+    },
+    {
+     "see": "wants to squeeze it on",
+     "means": "a good test",
+     "next": "a real one: let them try, ask what is in the way | a picture: hold own {thing} beside it and talk"
+    }
+   ],
+   "safety": "small things: choking risk under 3 or if child mouths things | no remarks on big or small for their age"
+  },
+  {
+   "id": "my-hand-today",
+   "can": "record",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "part": [
+      "a hand",
+      "a foot in a sock"
+     ],
+     "wait": [
+      "half a year",
+      "a year"
+     ]
+    }
+   },
+   "materials": "paper | a crayon",
+   "setup": "draw round {part}, crayon held upright, write the date, keep it safe | plan to look again in {wait}, and tell child when that is",
+   "ask": "today ask: what will it look like then? show me with your finger | when the time comes: draw again, lay one on the other, ask: what happened? | compare only with their own old outline | little or no change is fine",
+   "watch": [
+    {
+     "see": "guesses a bit bigger",
+     "means": "may expect to go on growing",
+     "next": "ask: which will grow too, your hand or the paper?"
+    },
+    {
+     "see": "guesses enormous",
+     "means": "a wish, or a joke | fun",
+     "next": "draw the giant hand too"
+    },
+    {
+     "see": "guesses the same",
+     "means": "it does feel the same every day",
+     "next": "show an old outline, photo or shoe"
+    },
+    {
+     "see": "wants to compare with a friend or sibling",
+     "means": "natural",
+     "next": "say: everybody grows in their own way; let us find your old one"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | never rank children by size"
+  },
+  {
+   "id": "then-and-now",
+   "can": "then",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "job": [
+      "eat",
+      "ask for something",
+      "get across a room",
+      "go to sleep"
+     ],
+     "look": [
+      "a photo of your child as a baby",
+      "a picture of any baby in a book",
+      "a doll, wrapped up as a baby"
+     ]
+    }
+   },
+   "materials": "{look}",
+   "setup": "look together",
+   "ask": "ask: how does a baby {job}? show me | how do you do it now? show me | every way of doing it now is right, with or without help, wheels, signs or a tube",
+   "watch": [
+    {
+     "see": "shows both ways",
+     "means": "may see that they have changed",
+     "next": "ask: what would you like to learn next?"
+    },
+    {
+     "see": "shows the baby only",
+     "means": "being a baby is fun",
+     "next": "join in, then ask: and now?"
+    },
+    {
+     "see": "says I was never a baby",
+     "means": "hard to picture",
+     "next": "tell one small true story, or say all people start as babies"
+    },
+    {
+     "see": "is sad, or has no baby photos",
+     "means": "the past can be hard, or not known",
+     "next": "use the doll or book baby, stay with now"
+    }
+   ],
+   "safety": "no small food in the pretend | tell only what you know and child may hear"
+  },
+  {
+   "id": "next-year",
+   "can": "which",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "grower": "a puppy",
+      "stays": "a toy dog"
+     },
+     {
+      "grower": "your child's foot",
+      "stays": "your child's shoe"
+     },
+     {
+      "grower": "a young tree",
+      "stays": "a lamp post"
+     },
+     {
+      "grower": "a kitten",
+      "stays": "its food bowl"
+     }
+    ]
+   },
+   "materials": "{grower} and {stays}, real, in a picture or just in talk",
+   "setup": "side by side if you can",
+   "ask": "ask: think of next year. which one will have grown? which one will still be the size it is now? why? | answer: {grower} will most likely grow, {stays} will not | the question is about change, not which of the two is larger",
+   "watch": [
+    {
+     "see": "picks the living one and says it grows",
+     "means": "may know that growing belongs to living things",
+     "next": "ask: what does it need so it can grow?"
+    },
+    {
+     "see": "says both",
+     "means": "may hope so, or may think time makes all things bigger",
+     "next": "ask: has your cup grown since last year?"
+    },
+    {
+     "see": "says neither",
+     "means": "slow growth is hard to picture",
+     "next": "look at a photo from last year"
+    },
+    {
+     "see": "says you get a bigger one from the shop",
+     "means": "true of shoes and cups",
+     "next": "ask: is it the same one?"
+    },
+    {
+     "see": "names the one that is larger now, such as the shoe or the lamp post",
+     "means": "has compared the two sizes | right for that question",
+     "next": "ask: which one will have changed by next year?"
+    }
+   ],
+   "safety": "no touching unknown animals | small toys: choking risk under 3"
+  },
+  {
+   "id": "nobody-saw-it",
+   "can": "slow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "your child's own nails",
+      "do": "trim them and look closely together, then look again after two weeks",
+      "wait": "two weeks"
+     },
+     {
+      "things": "a photo of your child's hair, if it is growing out",
+      "do": "take it from the back, then take another after three months",
+      "wait": "three months"
+     },
+     {
+      "things": "a seedling in a pot and a stick",
+      "do": "mark its height on the stick, then look again every two days for a week",
+      "wait": "about a week"
+     }
+    ]
+   },
+   "materials": "{things} | this one takes {wait}",
+   "setup": "{do}",
+   "ask": "first look, ask: is it growing right now? can you see it? | at the second look ask: is there more? when did that happen? | answer: a tiny bit at a time, too slow to see",
+   "watch": [
+    {
+     "see": "says it grew a bit at a time, or while we slept and played",
+     "means": "may see that slow change adds up",
+     "next": "ask: what else grows like that?"
+    },
+    {
+     "see": "says it happened last night",
+     "means": "it can seem sudden",
+     "next": "look together again tomorrow: can you see any difference in one day?"
+    },
+    {
+     "see": "says it did not grow",
+     "means": "may be true so far",
+     "next": "wait longer"
+    },
+    {
+     "see": "watches hard to catch it growing",
+     "means": "a scientist's idea",
+     "next": "watch for one minute together, then ask what we would need"
+    }
+   ],
+   "safety": "adult trims nails | wash hands after plants and soil | no tasting | seeds: choking risk under 3"
+  },
+  {
+   "id": "growing-up-order",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "orderPics",
+   "params": {
+    "kinds": [
+     "person",
+     "chick",
+     "plant"
+    ]
+   },
+   "items": 6
+  }
+ ],
+ "left_out": {
+  "height chart against other children, weight": "bodies are not ranked",
+  "who is oldest or tallest": "height and age are different, and ranking hurts",
+  "why do we grow, hormones": "later topic",
+  "which one can grow, on screen": "covered by living and nonliving things",
+  "a wrong order on screen": "does not show the child has no idea of growing | putting three pictures in a row is hard for threes in itself"
+ }
+}

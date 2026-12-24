@@ -1,0 +1,17 @@
+{
+ "id": "puppets-and-storytelling-through-art",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"A kind of paint\", \"A character you make and move with your hands to tell stories\", \"A special kind of paper\", \"A musical instrument\"]",
+   "new": "  options: [\"A kind of paint\", \"A character you move to tell stories\", \"A special kind of paper to paint on\", \"A musical instrument\"]",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"A real animal\", \"A sock, paper bag, or stick\", \"A bicycle\", \"A heavy rock\"]",
+   "new": "  options: [\"A real live animal\", \"A sock or a paper bag\", \"A bicycle\", \"A heavy rock\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

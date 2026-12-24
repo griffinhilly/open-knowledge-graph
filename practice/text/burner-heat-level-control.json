@@ -1,0 +1,149 @@
+{
+ "title": "Controlling burner heat",
+ "intro": "Your child is learning that the knob sets how fast heat goes in, and how a cook uses what they see, hear and smell to turn it up or down.",
+ "errors": {
+  "hotter-is-faster": {
+   "means": "Your child may think of the burner as a speed pedal.",
+   "next": "Ask, \"What happens to the outside while the middle warms up?\""
+  },
+  "heat-does-not-match": {
+   "means": "Your child may not yet read the sign, or may be guessing.",
+   "next": "Ask, \"Does this food have too much heat or too little? How can you see it?\""
+  },
+  "misses-the-danger": {
+   "means": "Your child may not know how fast oil can catch fire.",
+   "next": "Say, \"When oil smokes or the cook must leave, the cook turns the burner off, every time.\""
+  },
+  "goes-by-the-look": {
+   "means": "Your child may think hot things always look hot.",
+   "next": "Say, \"We treat every burner as hot. Nobody tests it with a finger.\""
+  }
+ },
+ "tasks": {
+  "up-down-or-off": {
+   "title": "Up, down or off?",
+   "about": "This checks whether your child can choose what a cook does with the heat in a kitchen scene."
+  },
+  "which-knob-is-it": {
+   "title": "Which knob is it?",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw a stove from above: four circles for the burners and four knobs in a row below. Beside each knob draw four small squares, and fill the one that stands for its burner. Write off, low, medium and high round each knob.",
+   "say": "Say, \"The cook wants the {spot} burner at {level} heat. Which knob is it? How do you know? Draw the mark where it must stand. Where is off?\"",
+   "watch": [
+    {
+     "see": "Reads the little squares beside the knob.",
+     "means": "Your child may be using the sign and not a guess.",
+     "next": "Ask, \"Which knob is for the burner behind it?\""
+    },
+    {
+     "see": "Takes the knob that is nearest.",
+     "means": "Stoves are confusing.",
+     "next": "Trace a line on the drawing from knob to burner."
+    },
+    {
+     "see": "Draws the mark in the wrong place for low.",
+     "means": "Dials differ. On many gas stoves low is the last stop after high.",
+     "next": "Say, \"Stoves differ. The cook reads the signs on the stove.\""
+    }
+   ],
+   "safety": "Paper only. A grown-up turns the knobs on a real stove."
+  },
+  "read-the-water": {
+   "title": "Read the water",
+   "materials": "Four slips of paper and a pencil.",
+   "setup": "Write one note on each slip: No bubbles yet. Small bubbles on the bottom, hardly any reach the top. A few small bubbles keep breaking at the top. Large bubbles all over that do not stop when the cook stirs. Mix the slips. In the game, a cook wrote these notes beside a pot and then dropped them.",
+   "say": "Say, \"Put the notes of the cook in order, from cold water to a rolling boil. Then find this one: {goal}.\" Ask, \"What is it called?\" Its name: {name}. The knob for it: {heat}. Then ask, \"{then}\"",
+   "watch": [
+    {
+     "see": "Puts the four notes in order.",
+     "means": "Your child may know how water changes as it heats.",
+     "next": "Ask, \"Which note would come back if the cook turned the knob down?\""
+    },
+    {
+     "see": "Says the first steam means it boils.",
+     "means": "Water steams before it boils.",
+     "next": "Ask, \"Which note talks about bubbles that break at the top?\""
+    },
+    {
+     "see": "Wants high heat, because then it gets hotter.",
+     "means": "That is a common idea.",
+     "next": "Say, \"Boiling water stays at one heat. A higher knob only makes more steam.\""
+    }
+   ],
+   "safety": "Paper only, no pot and no hot water. A grown-up heats the water when you cook."
+  },
+  "turn-it-in-time": {
+   "title": "Orders to a cook",
+   "materials": "A box as the stove, a paper circle as the pan, and a drawn knob with off, low, medium and high.",
+   "setup": "You play the cook at the box, and you know nothing about heat. Your child sits and gives the orders. The pretend food: {food}. The knob stands at {start}.",
+   "say": "Say, \"I see this: {hot}. What do I do?\" Do just what you are told. Then say, \"Now I see this: {low}. What do I do?\" Then say, \"The oil is smoking.\" At the end say, \"The doorbell rings.\" Ask, \"What did you tell me each time, and why?\" Good orders: less heat, more heat, burner off and leave the pan there, burner off.",
+   "watch": [
+    {
+     "see": "Gives a small change and says to wait.",
+     "means": "Your child may know that a pan answers slowly.",
+     "next": "Ask, \"How will I know that it was enough?\""
+    },
+    {
+     "see": "Orders far up, then far down.",
+     "means": "Your child may not think of the time a pan needs.",
+     "next": "Say, \"A small turn, then I count to thirty.\""
+    },
+    {
+     "see": "Tells the cook to go to the door with the burner on.",
+     "means": "Your child may not know how fast oil can catch fire.",
+     "next": "Say, \"When the cook leaves, the burner is off, every time.\""
+    }
+   ],
+   "safety": "A game with a box: no stove, no heat, no food. A grown-up turns the knob on a real stove."
+  },
+  "off-is-not-cool": {
+   "title": "Off is not cool",
+   "materials": "Nothing is needed.",
+   "setup": "Think of {stove}. A cook has just turned it off.",
+   "say": "Ask, \"The knob is at off. Where is there still heat? How can you know without touching?\" Answer: {why}. Then ask, \"What would you say or do, so that nobody burns a hand?\" Some answers are to say \"hot stove\", to tell the next person, or to keep small children out.",
+   "watch": [
+    {
+     "see": "Names the pan as well as the burner.",
+     "means": "Your child may be thinking about where the heat went.",
+     "next": "Ask, \"What about the lid and the spoon?\""
+    },
+    {
+     "see": "Would test it with a quick touch.",
+     "means": "Many people do.",
+     "next": "Say, \"A quick touch can burn. We wait and treat it as hot.\""
+    },
+    {
+     "see": "Says it is safe when the color is normal.",
+     "means": "Hot metal often looks cold.",
+     "next": "Ask, \"Would you put a plastic lid on it?\""
+    },
+    {
+     "see": "Thinks of a warning sign for the others.",
+     "means": "Your child is thinking of other people.",
+     "next": "Make one together and use it."
+    }
+   ],
+   "safety": "Talk only. Nobody touches a burner to find out. Put nothing down on a stove, since a towel or a plastic lid on a hot burner can burn."
+  }
+ },
+ "lines": {
+  "which-heat.boilover": "What does the cook do first? Tap one. Then tap the check mark.",
+  "which-heat.boilover.why": "Less heat makes less foam. A lid traps the steam and the pot boils over faster.",
+  "which-heat.smoke": "What does the cook do first? Tap one. Then tap the check mark.",
+  "which-heat.smoke.why": "Smoking oil is close to catching fire. Water makes hot oil spit and flare.",
+  "which-heat.pancake": "What about the next one? Tap one. Then tap the check mark.",
+  "which-heat.pancake.why": "With less heat the middle has time to cook before the outside burns.",
+  "which-heat.pale": "What helps them brown? Tap one. Then tap the check mark.",
+  "which-heat.pale.why": "Browning starts only when the water is gone, and more heat drives it off.",
+  "which-heat.hard": "What happens to the pasta? Tap one. Then tap the check mark.",
+  "which-heat.hard.why": "Boiling water does not get hotter in an open pot. More heat only makes more steam.",
+  "which-heat.chocolate": "Which heat? Tap one. Then tap the check mark.",
+  "which-heat.chocolate.why": "Chocolate burns easily, so it needs gentle heat and stirring.",
+  "which-heat.off": "Is it safe to touch? Tap one. Then tap the check mark.",
+  "which-heat.off.why": "A burner can burn skin long after it stops glowing.",
+  "which-heat.door": "What does the cook do first? Tap one. Then tap the check mark.",
+  "which-heat.door.why": "A pan that is frying is never left alone.",
+  "which-heat.simmer": "What does the cook do after it boils? Tap one. Then tap the check mark.",
+  "which-heat.simmer.why": "A simmer is a few small bubbles. It needs much less heat than getting there."
+ }
+}

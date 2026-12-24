@@ -22,55 +22,73 @@ status: draft
 # Food and Farming Then and Now
 
 ## Core Idea
-The way people grow, prepare, and eat food has changed a lot over time. Long ago, most families grew their own food or bought it from nearby farms. Farming was done by hand or with the help of animals. Today, large machines do most of the farming, food travels long distances to reach our stores, and we have refrigerators and microwaves to store and cook it. Comparing food and farming then and now shows how technology has changed one of our most basic needs.
+How people grow, keep and share food has changed much, and not everywhere in the same way. Food spoils because tiny living things grow in it. Drying, salting, cooling and closing it in cans slow them down. In 1870 about half of the working people in the United States farmed, and today fewer than 2 in 100 do. People still pick much fruit by hand, and many plow with animals today. Many foods crossed the ocean only after 1492.
 
 ## How It's Best Learned
-Compare images of farming tools from the past (hand plows, scythes) with modern farm equipment (tractors, combines). Plant a small class garden to experience growing food firsthand. Discuss where the food in the school cafeteria comes from and how it got there. Try making butter by shaking cream in a jar — the way it was done long ago. Read stories about farm life in earlier times.
+1. Choose one thing on the table and follow it back: store, truck, factory, field. Who worked at each stop?
+2. Ask a grown-up to cut two thin slices of apple or cucumber. Put one on a plate in the open air and one in a closed box. Look each day for three days. Which dries, and which gets soft or fuzzy?
+3. Make butter. Half fill a plastic jar with pasteurized cream, close it tight and shake for about ten minutes, until a lump forms. Put it in the refrigerator and eat it the same day.
+4. Plan a meal for Italy or Mexico in 1400. Tomatoes were not in Italy yet, and there was no wheat in Mexico.
+
+Stuck? Ask: did this plant first grow in the Americas, or across the ocean?
+
+A grown-up does the cutting. Never taste the test slices. Throw them away with the box closed, and wash your hands after. No butter with a milk allergy. Share no food without asking about allergies.
 
 ## Common Misconceptions
-- Children may think food has always come from grocery stores (stores are relatively modern; people used to grow most of their own food).
-- Some children believe farming is easy because machines do everything (even with modern technology, farming is hard work that depends on weather, soil, and many other factors).
-- Children may not realize that many foods they eat daily were once rare or unavailable in certain parts of the world.
+- You may think Italians always had tomatoes. (Tomatoes came from the Americas after 1492.)
+- You may think people without refrigerators ate spoiled food all winter. (They dried, salted, smoked, pickled and cooled it.)
+- You may think machines do it all now. (On many farms people still pick strawberries by hand.)
+- You may think plowing with oxen is only long ago. (People do it this year, and may check the weather on a phone.)
+- You may think farm owners did the work. (Before 1865 in the American South it was often enslaved people, who were not paid. Their knowledge, for example of growing rice, made owners rich.)
+- You may think nobody grows food at home any more. (Many do.)
 
 ## Questions
 
 ```yaml
-- question: "How did most families get their food long ago?"
+- question: "In 1400 a cook in Italy makes dinner. What can the cook not have?"
   type: multiple-choice
-  options: ["They ordered it online", "They grew it themselves, hunted, or bought it from nearby farms", "They went to large supermarkets", "Food was delivered by drones"]
+  options: ["cheese", "tomatoes", "olive oil"]
   answer: 1
-  explanation: "Long ago, most families grew their own fruits and vegetables, raised animals for meat and milk, or bought food from local farms and markets. Supermarkets and online ordering are modern inventions."
+  explanation: "Tomatoes first grew in the Americas. They came to Europe only after 1492."
 
 - question: "Grocery stores and supermarkets have existed for thousands of years."
   type: true-false
   answer: false
-  explanation: "Large grocery stores and supermarkets are a relatively modern invention, becoming common in the 1900s. Before that, people grew their own food, traded with neighbors, or bought from small local markets and general stores."
+  explanation: "Large stores where you take things from the shelves yourself came in the 1900s. Before that, people grew food, went to markets or asked a clerk behind a counter."
 
-- question: "How has technology changed farming over time?"
+- question: "How have machines changed farming, and what do people still do by hand?"
   type: short-answer
-  answer: "Technology changed farming by replacing hand tools and animals with machines like tractors and combines, which can plant and harvest much faster and allow fewer people to farm more land."
-  explanation: "A good answer explains that machines replaced hand labor, making farming faster and more efficient. This meant fewer people needed to work on farms, and more food could be produced. Other changes include refrigeration for storage and trucks for transportation."
+  answer: "Tractors and combines do the work of many people, so far fewer people farm. Much fruit is still picked by hand."
+  explanation: "A good answer names a change and something that stayed. In 1870 about half of the workers in the United States farmed, today fewer than 2 in 100."
 
-- question: "What did farmers use to plow their fields before tractors were invented?"
+- question: "Why did people dry apple rings in the fall?"
   type: multiple-choice
-  options: ["Robots", "Horses or oxen pulling a plow", "Helicopters", "Lawn mowers"]
-  answer: 1
-  explanation: "Before tractors, farmers used animals like horses and oxen to pull plows through the soil. The animals provided the muscle power needed to prepare the land for planting."
+  options: ["Dry apples weigh more.", "Apples are poisonous in winter.", "Germs need water to grow."]
+  answer: 2
+  explanation: "Without water the tiny living things that spoil food cannot grow. So the rings lasted all winter."
 
 - question: "Since we have modern farms and grocery stores, nobody grows their own food anymore."
   type: true-false
   answer: false
-  explanation: "Many people still grow their own food in gardens, community plots, and small farms. While most people in developed countries buy food from stores, home gardening and small-scale farming are still common and popular around the world."
+  explanation: "Many people grow food in gardens, in shared city gardens and on small farms. Still, most people in the United States buy most of their food."
 ```
 
 ## Explainer
 
-Every day, you eat food that probably came from a **grocery store**. But have you ever thought about where that food was before it reached the store? And have you ever wondered how people got their food before grocery stores existed?
+Think of pizza. Until 500 years ago, nobody in Italy had seen a tomato.
 
-Long ago, most families were **farmers**. They grew their own vegetables, raised chickens for eggs, kept cows for milk, and grew grain to make bread. Almost everyone in the family helped — even children had chores like feeding animals, pulling weeds, and gathering eggs. Farming was done mostly **by hand**, with simple tools like hoes, rakes, and plows pulled by horses or oxen. It was very hard work, and a bad harvest could mean not having enough food for the winter.
+Native peoples of the Americas first grew tomatoes, potatoes, corn, cacao for chocolate, peanuts, pumpkins, chili peppers, sunflowers, avocados and pineapples. Wheat, rice for sushi, apples, onions, oranges, bananas, coffee, peaches, sugar cane and lettuce come from Europe, Asia and Africa. After 1492, ships carried foods both ways. The same ships brought sickness and war, and settlers took land from Native peoples.
 
-Preparing food was different too. Without **refrigerators**, people had to find other ways to keep food from spoiling. They dried meat, salted fish, pickled vegetables, and stored root crops like potatoes in cool cellars underground. Cooking happened over a **fire or wood-burning stove**, and making a meal from scratch — grinding grain into flour, churning cream into butter — could take hours.
+Native farmers plant corn, beans and squash together. The beans climb the corn and feed the soil, and squash leaves shade the ground. Haudenosaunee farmers still grow white corn today.
 
-Everything started changing when new **machines** were invented. The tractor replaced the horse and plow. Combines could harvest an entire field of grain in hours instead of weeks. Refrigerated trucks and trains could carry food long distances without it spoiling. Grocery stores brought food from many different farms into one convenient place. Today, you can eat strawberries in winter and oranges in places where they do not grow, all because of modern transportation and refrigeration.
+Germs need water, so people dried apple rings to keep them. They salted and smoked meat. Ice cut from lakes lasted into July in thick-walled houses packed with sawdust.
 
-Even though food and farming look very different today, the **basic need** has never changed. All people, in every time period, need food to survive. What has changed is **how** we grow it, store it, move it, and prepare it. Understanding that journey — from hand-planted seeds to supermarket shelves — helps us appreciate both the hard work of the past and the technology of today.
+Rice made owners in South Carolina rich. Enslaved people did the work and got no pay. Many of them had been taken by force from rice lands in West Africa. They knew how to grow rice, and the owners did not.
+
+In 1870 about half of the workers in the United States farmed. Today fewer than 2 in 100 do, with machines and new methods.
+
+In stores a clerk fetched everything, until a store in Memphis let people help themselves in 1916.
+
+Strawberries in January are grown where it is warm, picked by hand and kept cold on the way.
+
+Today some farmers plow with oxen. Some steer a tractor by satellite.

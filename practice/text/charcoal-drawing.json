@@ -1,0 +1,116 @@
+{
+ "title": "Drawing with charcoal",
+ "intro": "Your child is learning that charcoal is burnt wood that lies loosely on the paper, so it covers fast, smears and wipes off. An eraser can draw light out of a gray sheet.",
+ "errors": {},
+ "tasks": {
+  "draw-with-the-eraser": {
+   "title": "Draw with the eraser",
+   "materials": "You need soft charcoal (willow or vine) with the AP seal, or any pencil laid on its side (a soft one gets darker, a school pencil gives a paler gray and works too). Also rough paper or printer paper taped down over newspaper, a kneaded eraser or a clean piece of ordinary eraser, and a paper towel.",
+   "setup": "Your child covers the sheet with a middle gray and wipes it softly with the paper towel.",
+   "say": "Say, \"Today light is what you draw. Nothing dark yet.\" Your child takes out {pic} with the eraser. One place to start is {first}. Press, lift, and turn the eraser to a clean side. Only then add the few darkest places. Ask, \"What was different from drawing dark lines on white? The drawing was gray all over at first. What did the eraser do?\"",
+   "watch": [
+    {
+     "see": "Makes light shapes, then darkens beside them.",
+     "means": "Your child is working from both ends.",
+     "next": "Ask, \"Where is the lightest place? Is it next to the darkest?\""
+    },
+    {
+     "see": "Draws an outline first.",
+     "means": "That is the way of a pencil, and it is allowed.",
+     "next": "Say, \"Try the next one with no line at all.\""
+    },
+    {
+     "see": "Only smears with the eraser.",
+     "means": "The eraser is full.",
+     "next": "Fold it over, or cut off the dirty bit."
+    },
+    {
+     "see": "Cannot get it white again.",
+     "means": "The paper keeps some charcoal.",
+     "next": "Say, \"Then leave the whitest places bare from the start.\""
+    }
+   ],
+   "safety": "Use charcoal with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label. Do not blow the dust: tap the sheet over newspaper and wipe the table with a damp cloth. Keep hands off the face and wash them after. A child with asthma or a cough takes a soft pencil, no charcoal. The eraser is a small piece and a choking risk for a child under 3 or one who mouths things. Use no fixative spray and no hairspray: put a clean sheet over the drawing instead.",
+   "values": {
+    "a candle flame, from imagination, not lit": "a candle flame from imagination, with no candle lit"
+   }
+  },
+  "found-and-lost": {
+   "title": "Found and lost edges",
+   "materials": "You need {thing}, one lamp at the side, soft charcoal (willow or vine) with the AP seal or any pencil laid on its side (a soft one gets darker, a school pencil gives a paler gray and works too), paper over newspaper, a paper towel and an eraser.",
+   "setup": "Set {thing} against a dark cloth or a dark box.",
+   "say": "Your child draws it with broad gray areas. Say, \"Now choose one edge that is sharp and one that gets lost. Smudge that one until you can hardly tell where the thing stops.\" One place that suits this is {soft}. Show it to somebody and ask, \"Where do you look first? Can you still tell what it is?\" Ask your child, \"What does the eye do where the edge is lost?\" Then sharpen the lost one and ask, \"Is it better or only different?\" Any answer is right.",
+   "watch": [
+    {
+     "see": "Chooses the edges on purpose.",
+     "means": "Your child is using them to lead the eye.",
+     "next": "Ask, \"What if the sharp one were on the other side?\""
+    },
+    {
+     "see": "Smudges everything.",
+     "means": "Smudging is fun.",
+     "next": "Say, \"Now bring one edge back with the eraser.\""
+    },
+    {
+     "see": "Draws something the other person cannot recognize.",
+     "means": "Too much is lost.",
+     "next": "Add one sharp line at the place that only this thing has."
+    }
+   ],
+   "safety": "Use charcoal with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label. Do not blow the dust: tap the sheet over newspaper and wipe the table with a damp cloth. Keep hands off the face and wash them after. A child with asthma or a cough takes a soft pencil, no charcoal. Use a flashlight or a cool LED lamp, never into eyes. Keep the cord where nobody trips. No candles. The eraser is a small piece and a choking risk for a child under 3 or one who mouths things. Use no fixative spray and no hairspray: put a clean sheet over the drawing instead."
+  },
+  "fog-rescue": {
+   "title": "Fog rescue",
+   "materials": "You need soft charcoal (willow or vine) with the AP seal or any pencil laid on its side (a soft one gets darker, a school pencil gives a paler gray and works too), an eraser, paper over newspaper and a paper towel.",
+   "setup": "Your child draws {pic} quickly. Then you both wipe over it until all is gray fog and things can only be guessed.",
+   "say": "Say, \"It is not lost. You have six strokes: three with the eraser, three with the darkest black.\" Your child thinks first where each one goes. Step back after each stroke. Ask, \"Which stroke brought most back? Would six strokes all over have done the same?\"",
+   "watch": [
+    {
+     "see": "Puts light right beside dark.",
+     "means": "Your child knows what makes a thing stand out.",
+     "next": "Try it with four strokes."
+    },
+    {
+     "see": "Traces the old outlines.",
+     "means": "This brings the lines back, not the light.",
+     "next": "Say, \"Turn the stick on its side.\""
+    },
+    {
+     "see": "Uses up the strokes at once.",
+     "means": "Your child has a fast hand.",
+     "next": "Begin again. Fog is quickly made."
+    },
+    {
+     "see": "Likes the fog better.",
+     "means": "That is taste.",
+     "next": "Keep one like that."
+    }
+   ],
+   "safety": "Use charcoal with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label. Do not blow the dust: tap the sheet over newspaper and wipe the table with a damp cloth. Keep hands off the face and wash them after. A child with asthma or a cough takes a soft pencil, no charcoal. The eraser is a small piece and a choking risk for a child under 3 or one who mouths things. Use no fixative spray and no hairspray: put a clean sheet over the drawing instead."
+  },
+  "can-you-take-it-back": {
+   "title": "Can you take it back?",
+   "materials": "You need a soft pencil, soft charcoal with the AP seal, compressed charcoal or a charcoal pencil with the AP seal, rough or printer paper over newspaper, a paper towel, an eraser and a spoon.",
+   "setup": "This card needs both kinds of charcoal: without them, leave it out. Make a patch of each as big as a coin, all as dark as possible. Write the names under them.",
+   "say": "Ask, \"Which one is the blackest?\" Say, \"Now the test: {test}. Which one will lose the most?\" Your child bets, tests and looks. Usually soft charcoal loses the most, compressed charcoal is blacker and holds on more, and the pencil shines. Ask, \"Which one would you take for the first idea, and which for the last darkest place? What does that mean for where you put your hand while you draw?\"",
+   "watch": [
+    {
+     "see": "Chooses the loose one first and the firm one last.",
+     "means": "Your child is using the difference.",
+     "next": "Ask, \"What happens if you do it the other way round?\""
+    },
+    {
+     "see": "Gets two patches that come out the same.",
+     "means": "Sticks differ.",
+     "next": "Write down what you saw and try another test."
+    },
+    {
+     "see": "Smears it with a sleeve.",
+     "means": "Your child found out by accident.",
+     "next": "Ask, \"How could you protect it?\" A clean sheet under the hand helps."
+    }
+   ],
+   "safety": "Use charcoal with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label. Do not blow the dust: tap the sheet over newspaper and wipe the table with a damp cloth. Keep hands off the face and wash them after. For a child with asthma or a cough, leave this card out. The eraser is a small piece and a choking risk for a child under 3 or one who mouths things. Use no fixative spray and no hairspray: put a clean sheet over the drawing instead."
+  }
+ }
+}

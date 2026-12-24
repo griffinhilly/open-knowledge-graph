@@ -22,10 +22,19 @@ status: validated
 # Measuring Length with Standard Units
 
 ## Core Idea
-Introduction to inches and centimeters as standard units. A ruler is a tool that shows these units marked in a line. Measuring with a ruler requires lining it up correctly and reading where an object ends, skills that develop with practice.
+Inches and centimeters are units of length. They are the same size for everybody. A ruler shows them in a row. Find the 0 on the ruler. Put it at one end of the thing. Keep the ruler straight. Look at the other end. Read the number there. Say the number with its unit. Say 6 inches, or 6 centimeters. Then other people know how long you mean. They can find that length on their own ruler.
 
 ## How It's Best Learned
-Put a 1-inch tile and a 1-centimeter cube side by side so the learner sees the two unit sizes. Pick three classroom objects. For each, the learner guesses the length in inches, measures it, then measures it again in centimeters and records both. Seeing the centimeter count come out larger every time ties the number to the unit size.
+1. Draw one line of 1 inch and one of 1 centimeter on paper with a ruler, and say their names.
+2. Let your child find something in the house that is about as long as each.
+3. Find the 0 on the ruler together. Is it at the edge or a little way in?
+4. Measure a spoon in inches, from the 0, and say the number with its unit.
+5. Before you measure it in centimeters, ask, "Will the number be larger or smaller?" It will be larger, because centimeters are smaller.
+6. Measure the same spoon with another ruler or a tape measure. The number of inches stays the same.
+
+Use no ruler with sharp or broken edges. Keep pencil points away from faces, and put the ruler and tape away after.
+
+If your child is stuck, lay the end of the spoon at the 0 yourself and let your child read only the other end.
 
 ## Common Misconceptions
 - An inch and a centimeter are the same, just with different names. (An inch is longer, about two and a half centimeters, so one object gets a bigger number in centimeters.)
@@ -35,48 +44,58 @@ Put a 1-inch tile and a 1-centimeter cube side by side so the learner sees the t
 ## Questions
 
 ```yaml
-- question: "Ava measures her pencil and gets 5 inches. Ben measures the same pencil with a different ruler and says it is 6 inches. Which explanation best accounts for the difference?"
+- question: "Ava measures her pencil and gets 5 inches. Ben puts the pencil at the 1 on his ruler, not at the 0, and reads 6. How long is the pencil?"
   type: multiple-choice
   options:
-    - "Pencils are not a standard length, so different measurements are expected"
-    - "One of them probably started measuring from the edge of the ruler instead of the zero mark"
-    - "Inches and centimeters give different numbers, and they may have mixed up the units"
-    - "Rulers made by different companies have slightly different inch markings"
+    - "6 inches, because Ben read it last"
+    - "5 inches, because Ben began at the 1"
+    - "11 inches, because you add both"
+    - "Nobody can know, because rulers differ"
   answer: 1
-  explanation: "The most common measuring mistake at this level is starting from the physical edge of the ruler rather than the zero mark. The ruler's edge and zero mark are often not in the same place — there is usually a small gap. Starting from the edge adds that gap to every measurement, consistently producing a number that is too large. Both Ava and Ben are using inches, so unit confusion doesn't apply here. Standard units (inches) are defined to be identical across all rulers."
+  explanation: "From the 1 to the 6 there are 5 inches. A ruler tells the length only if the start is at the 0. An inch is the same on both rulers."
 
-- question: "Why do scientists, builders, and teachers all use standard units like inches or centimeters instead of informal units like paperclip lengths?"
+- question: "Why do builders use inches and not paper clips?"
   type: multiple-choice
   options:
-    - "Standard units are easier to count because they always divide evenly into groups of ten"
-    - "Paperclips are not available everywhere, making them impractical for widespread use"
-    - "Standard units are defined to be exactly the same size everywhere, so measurements can be shared and compared accurately across different people and places"
-    - "Standard units come pre-printed on rulers, which makes them faster to apply"
+    - "Inches are easier to count, in groups of ten"
+    - "Paper clips are too hard to find at work"
+    - "An inch is the same size for everybody"
+    - "Inches come already printed on a ruler"
   answer: 2
-  explanation: "The defining feature of a standard unit is universal consistency — an inch is the same length in your classroom, in another state, and in any context where that standard is used. This consistency is what makes sharing measurements meaningful. If you say your book is '7 paperclips long,' that tells someone else nothing useful, because their paperclips may be a different size than yours. Standard units solve this problem by being agreed upon and fixed."
+  explanation: "Paper clips come in many sizes, but inches do not. Say 7 paper clips, and nobody knows which clips you mean. Say 5 inches, and everybody with a ruler knows how long that is."
 
 - question: "An inch is exactly the same length everywhere it is used, which is what makes it a standard unit."
   type: true-false
   answer: true
-  explanation: "This is precisely the definition of a standard unit. Unlike a paperclip or a hand-width, which vary in size from one person or object to the next, an inch has a fixed, universal definition. That is the whole purpose of standardization — to make measurements that can be reliably shared, compared, and combined regardless of who takes them or where."
+  explanation: "Hands and paper clips have many sizes. An inch has one size. So 5 inches mean the same length to everybody."
 
 - question: "When measuring an object with a ruler, you should line up the edge of the ruler with one end of the object."
   type: true-false
   answer: false
-  explanation: "You should line up the zero mark with one end of the object — not the physical edge of the ruler. The zero mark and the edge are not always the same position; many rulers have a small gap before the zero mark begins. If you start measuring from the ruler's edge, you add that gap to every measurement, resulting in a consistently too-large answer. Aligning the zero mark, not the edge, is the correct technique."
+  explanation: "Line up the 0, not the edge. On many rulers there is a small gap before the 0. If you start at the edge, the bit beside the gap is not counted, and the number is a little too small."
 
-- question: "What is the main problem with measuring in non-standard units like paperclips or hand-widths, and how do standard units like inches or centimeters solve that problem?"
+- question: "You measure a table with your hands, and so do I. Why do we get two numbers, and how do inches help?"
   type: short-answer
-  answer: "Non-standard units vary in size from person to person and object to object — your paperclip may be longer or shorter than mine. This means measurements taken with non-standard units cannot be compared or shared: 'seven paperclips long' gives no useful information to someone who doesn't have your exact paperclips. Standard units solve this by being defined to be exactly the same size for everyone everywhere, so any two people using inches will get the same measurement for the same object and can meaningfully compare results."
-  explanation: "The key insight is that measurement is fundamentally about communication — you measure so you can share, compare, and build on information. Non-standard units break this communication; standard units enable it."
+  answer: "My hand is not as wide as yours, so we get two numbers for one table. An inch is the same on every ruler, so we get the same number."
+  explanation: "With inches or centimeters, you can tell somebody far away how long a thing is. They can draw a line just as long."
 ```
 
 ## Explainer
 
-Before learning about inches and centimeters, you measured length using non-standard units — paperclips, hand-widths, or blocks. You learned that measuring means figuring out how many of one thing fit along the length of another. That idea stays the same now. What changes is *which unit* you use.
+Maybe you have measured with paper clips or hands. Say your desk is 7 paper clips long. Your friend says it is 4 hands long. Both of you can be right. But you cannot compare 7 and 4.
 
-Here's the problem with non-standard units: if you say your desk is "seven paperclips long" and your friend says the same desk is "four hand-widths long," you both might be right — and those numbers are impossible to compare. A **standard unit** is a unit that everyone agrees on and that is always exactly the same size. An inch is always the same length, whether you are in your classroom or in another state. A centimeter is always the same length everywhere in the world. Because everyone uses the same standard, you can share measurements and they will make sense to other people.
+An inch helps with this. An inch is always the same length. It is the same at home and at school. It is the same far away. A centimeter is always the same, too.
 
-A **ruler** is a tool that shows standard units marked out in a line, so you can use it to measure. Using a ruler correctly takes practice and involves a few important steps. First, you line up the zero mark (the very beginning of the ruler) with one end of the object you are measuring — not the edge of the ruler, but the zero mark. Then you look at the number that lines up with the other end of the object. That number is the measurement. If you forget to start at zero, or if you hold the ruler crooked, your measurement will be wrong.
+A ruler shows these units. First, find the 0. On some rulers it is right at the edge. On others it is a little way in.
 
-You might use **inches** when measuring things in everyday American life — the length of a piece of paper, the width of a book. You might use **centimeters** for smaller, more precise measurements. Learning both units gives you two different tools in your measuring toolkit. Over time, you will build a feel for how long an inch is and how long a centimeter is, so you can estimate before you measure — that estimating sense you already practiced will become more accurate as you get more experience with rulers.
+Put the 0 at one end of the thing. Lay the ruler straight. Look at the other end. Read the number there.
+
+Then say the unit. 11 alone does not tell a length. 11 inches does.
+
+An inch is longer than a centimeter. One inch is about two and a half centimeters. So 8 inches is longer than 8 centimeters.
+
+But wait. Many centimeters can be longer than a few inches. 3 inches are about 8 centimeters. So 16 centimeters is longer than 3 inches.
+
+Look at the number. Look at the unit, too.
+
+In the United States, people often use inches. In most other countries, they use centimeters. Your ruler may show both. Check which side you are reading. Then say that unit.

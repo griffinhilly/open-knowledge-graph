@@ -1,0 +1,147 @@
+{
+ "title": "Plant groups",
+ "intro": "Your child is learning to sort plants with three questions: does it have tubes for water, does it have seeds, and are the seeds inside a fruit?",
+ "errors": {
+  "counts-mushrooms-as-plants": {
+   "means": "Your child may be going by the way it stands in the ground.",
+   "next": "Ask, \"Does it make food from light?\""
+  },
+  "forgets-the-tubes": {
+   "means": "Your child may be looking only at the spores and mix up moss and fern.",
+   "next": "Ask, \"Which of the two has veins?\""
+  },
+  "goes-by-size-or-place": {
+   "means": "Your child may be sorting by what is seen first, such as size or place.",
+   "next": "Ask, \"A whale and a shrimp share a place. Are they kin?\""
+  },
+  "misses-plain-flowers": {
+   "means": "Your child may be thinking of bright petals only.",
+   "next": "Say, \"Grass and wheat bloom too, small and green. The wind does the rest.\""
+  },
+  "takes-cones-for-flowers": {
+   "means": "Your child may take a cone for a flower or a fruit.",
+   "next": "Ask, \"Is there anything closed around the seed?\""
+  },
+  "takes-tree-for-a-group": {
+   "means": "Your child may be sorting by shape and making trees a group of their own.",
+   "next": "Ask, \"Are an apple tree and a rose alike in their flowers?\""
+  },
+  "thinks-all-plants-bloom": {
+   "means": "Your child may think of a plant as a thing with a flower.",
+   "next": "Say, \"Ferns grew long before there were any flowers.\""
+  },
+  "thinks-all-plants-have-seeds": {
+   "means": "Your child may not know another way to spread, and may call spores seeds.",
+   "next": "Say, \"A seed holds a tiny plant and food. A spore is one cell.\""
+  },
+  "thinks-every-tree-has-cones": {
+   "means": "Your child may think that all trees are kin.",
+   "next": "Ask, \"What falls from an oak: a cone or an acorn?\""
+  },
+  "thinks-size-comes-from-soil": {
+   "means": "Your child may think that soil feeds the plant and sets its size.",
+   "next": "Ask, \"How would water get up to the roof?\""
+  },
+  "wrong-plant-group": {
+   "means": "Your child may not know this plant yet.",
+   "next": "Ask, \"Have you seen a flower, a cone or brown dots on it?\""
+  }
+ },
+ "lines": {
+  "plant-young": "How does this plant spread? Tap one. Then tap the check mark.",
+  "plant-young.flower": "It is a flowering plant. It blooms, also when the flowers are small and green. Its seeds sit inside a fruit.",
+  "plant-young.cone": "It is a conifer. It has seeds, but no flowers and no fruit. The seeds lie on the scales of cones.",
+  "plant-young.spore": "It never blooms and has no seeds. It spreads by spores as fine as dust.",
+  "plant-why.giant-moss": "What would it lack? Tap one. Then tap the check mark.",
+  "plant-why.giant-moss.why": "Without tubes, water creeps from cell to cell. That is enough only for small plants.",
+  "plant-why.fern-dots": "What are the dots? Tap one. Then tap the check mark.",
+  "plant-why.fern-dots.why": "Ferns have no flowers and no seeds. The dust from the dots can grow into new plants.",
+  "plant-why.cone-scale": "What are they? Tap one. Then tap the check mark.",
+  "plant-why.cone-scale.why": "The seeds lie open on the scale. No fruit closes round them.",
+  "plant-why.oak-tassels": "Which group does it belong to? Tap one. Then tap the check mark.",
+  "plant-why.oak-tassels.why": "The tassels are flowers that use the wind, and an acorn is a fruit. Tree is only a shape.",
+  "plant-why.mushroom": "Does it belong with the ferns? Tap one. Then tap the check mark.",
+  "plant-why.mushroom.why": "It makes no food from light. Mushrooms are fungi.",
+  "plant-why.open-seeds": "Which group fits? Tap one. Then tap the check mark.",
+  "plant-why.open-seeds.why": "It has seeds, but no fruit around them. That is the mark of the conifers.",
+  "plant-why.flat-green": "Which group fits? Tap one. Then tap the check mark.",
+  "plant-why.flat-green.why": "Ferns have tubes, and mosses have none.",
+  "plant-why.duckweed": "Which group fits? Tap one. Then tap the check mark.",
+  "plant-why.duckweed.why": "The flower decides, not the size or the place.",
+  "plant-why.palm-pine": "Which one is closer kin to grass? Tap one. Then tap the check mark.",
+  "plant-why.palm-pine.why": "Palms and grasses both bloom, and their seeds have one first leaf. Pines have cones."
+ },
+ "tasks": {
+  "flower-cone-or-spore": {
+   "title": "Flower, cone or spore",
+   "about": "This checks whether your child can sort plants by how they spread."
+  },
+  "which-group-and-why": {
+   "title": "Which group, and why",
+   "about": "This checks whether your child can use tubes, seeds and fruits as marks."
+  },
+  "three-plants-one-walk": {
+   "title": "Three different plants",
+   "materials": "Paper and a pencil. A phone for photos, if you like.",
+   "setup": "Look {where}. Find three plants that are as different as possible.",
+   "say": "Ask for each: \"Can you see veins in a leaf held up to the light, not to the sun? Does it have flowers, fruits, cones or brown dots under the leaf? So which group may it be?\" A needle hides its vein inside: there, go by needles and cones. Likely: {likely}. Then ask, \"Which of the three are you least sure of? What would you need to see, and in which season?\"",
+   "watch": [
+    {
+     "see": "Uses veins, cones or dots, not size.",
+     "means": "Your child may sort as plant scientists do.",
+     "next": "Ask, \"What would make you change your mind about this one?\""
+    },
+    {
+     "see": "Says grass or a tree is not a plant.",
+     "means": "This is very common: people often say plant only for things in pots.",
+     "next": "Ask, \"Is it alive? Is it green? Does it make its food from light?\""
+    },
+    {
+     "see": "Says it has no flowers, so it is a fern.",
+     "means": "The flowers may be over, or tiny.",
+     "next": "Say, \"Most plants bloom for a short time only.\" Look for old fruits or seeds."
+    },
+    {
+     "see": "Finds no moss, fern or conifer.",
+     "means": "This is normal in some places and seasons.",
+     "next": "Look in a book or at photos for the missing group."
+    }
+   ],
+   "safety": "Only plants you know are safe; no climbing plants on trunks (poison ivy, bare ones too); no berries, no mushrooms, nothing in the mouth. Not beside busy roads. Never look at the sun. Wash hands after."
+  },
+  "is-that-a-plant": {
+   "title": "Is that a plant?",
+   "materials": "Nothing.",
+   "setup": "Read the idea aloud as if a friend had said it.",
+   "say": "\"A friend says that {idea}. What would you tell your friend? How could you show it?\" Answer: {ans}. Then ask: {ask}",
+   "watch": [
+    {
+     "see": "Gives a mark of all plants, such as being green and making food from light.",
+     "means": "Your child may have a rule that works.",
+     "next": "Ask, \"Does your rule let a mushroom in? Should it?\""
+    },
+    {
+     "see": "Agrees with the friend.",
+     "means": "The everyday word plant is narrow.",
+     "next": "Ask, \"What would a scientist need to see to call it a plant?\""
+    },
+    {
+     "see": "Says it is a plant because we water it.",
+     "means": "That fits a pot and not a forest.",
+     "next": "Ask, \"Who waters the forest?\""
+    },
+    {
+     "see": "Finds a plant that breaks the rule, such as one with red leaves.",
+     "means": "A good catch: the green is hidden under the red.",
+     "next": "Say, \"The red covers it. It still makes food from light.\""
+    }
+   ],
+   "values": {
+    "what has an oak in common with a dandelion?": "What has an oak in common with a dandelion?",
+    "why do we hardly ever see grass bloom? (it is cut before)": "Why do we hardly ever see grass bloom? (It is cut before it can.)",
+    "can the same plant be a weed for one person and not for another?": "Can the same plant be a weed for one person and not for another?",
+    "what would grow if we left a carrot in the ground for a second year? (flowers and seeds)": "What would grow if we left a carrot in the ground for a second year? (Flowers and seeds.)"
+   }
+  }
+ }
+}

@@ -1,0 +1,557 @@
+{
+ "topic": "and-or-everyday",
+ "understand": {
+  "and": "and: both parts must be true",
+  "or": "in logic, or means at least one of the two; both is fine too",
+  "daily": "in daily life an offer with or often means choose one; both ways of speaking are right, so ask when it matters",
+  "say": "one or the other, but not both, and one, or both, say it clearly",
+  "parts": "check each part alone, then put them together"
+ },
+ "can": {
+  "truth": {
+   "claim": "recognize",
+   "does": "tells whether a sentence with and or or is true"
+  },
+  "mean": {
+   "claim": "explain",
+   "does": "tells what and or or asks for in a real situation"
+  },
+  "find": {
+   "claim": "transfer",
+   "does": "finds the things that fit an and rule and an or rule"
+  },
+  "clear": {
+   "claim": "produce",
+   "does": "says an offer or a rule so that nobody can misread it"
+  }
+ },
+ "errors": {
+  "or-means-only-one": {
+   "looks": "says an or sentence is false because both parts are true",
+   "suggests": "may use the or of offers: one, not both",
+   "next": "say: that is how offers often go; in this game or means at least one. Are there more than none?"
+  },
+  "or-needs-both": {
+   "looks": "says an or sentence is false because one part is false",
+   "suggests": "may read or as and",
+   "next": "ask: is there at least one true part?"
+  },
+  "and-needs-only-one": {
+   "looks": "says an and sentence is true though one part is false",
+   "suggests": "may stop after the first true part",
+   "next": "check the second part too: and needs both"
+  },
+  "did-not-check-the-parts": {
+   "looks": "misses when both parts are true, or both false, or does not look closely at what is said about each part",
+   "suggests": "may have slipped on one of the facts",
+   "next": "look at each part alone: does it fit, yes or no?"
+  },
+  "takes-and-for-or": {
+   "looks": "reads one of two where both are needed",
+   "suggests": "may hear and as a list to pick from",
+   "next": "ask: if one is missing, is the rule kept?"
+  },
+  "takes-or-for-and": {
+   "looks": "wants both where one is enough",
+   "suggests": "may hear or as and",
+   "next": "ask: is there one of them? is that enough?"
+  },
+  "misses-the-daily-or": {
+   "looks": "misreads what somebody means by or here",
+   "suggests": "may go by the order of the words, or not think of the person who speaks",
+   "next": "ask: what does the person want to be sure of? which answers would be fine with them?"
+  },
+  "forgets-the-no": {
+   "looks": "thinks that no food or drink forbids only one",
+   "suggests": "may not see that no goes with both words",
+   "next": "say it as two sentences: no food; no drink"
+  }
+ },
+ "tasks": [
+  {
+   "id": "at-least-one-or-both",
+   "can": "truth",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "and-or",
+    "groups": {
+     "true": "true",
+     "false": "false"
+    },
+    "items": [
+     {
+      "t": "4 is even and 6 is even.",
+      "g": "true",
+      "e": {
+       "false": "did-not-check-the-parts"
+      },
+      "w": "andboth"
+     },
+     {
+      "t": "A cat is an animal and ice is cold.",
+      "g": "true",
+      "e": {
+       "false": "did-not-check-the-parts"
+      },
+      "w": "andboth"
+     },
+     {
+      "t": "5 is odd and a week has 7 days.",
+      "g": "true",
+      "e": {
+       "false": "did-not-check-the-parts"
+      },
+      "w": "andboth"
+     },
+     {
+      "t": "A triangle has 3 sides and 10 is more than 9.",
+      "g": "true",
+      "e": {
+       "false": "did-not-check-the-parts"
+      },
+      "w": "andboth"
+     },
+     {
+      "t": "4 is even or 7 is even.",
+      "g": "true",
+      "e": {
+       "false": "or-needs-both"
+      },
+      "w": "or1"
+     },
+     {
+      "t": "A square has 3 sides or a square has 4 sides.",
+      "g": "true",
+      "e": {
+       "false": "or-needs-both"
+      },
+      "w": "or1"
+     },
+     {
+      "t": "Snow is hot or snow is cold.",
+      "g": "true",
+      "e": {
+       "false": "or-needs-both"
+      },
+      "w": "or1"
+     },
+     {
+      "t": "2 + 2 = 5 or 3 + 3 = 6.",
+      "g": "true",
+      "e": {
+       "false": "or-needs-both"
+      },
+      "w": "or1"
+     },
+     {
+      "t": "4 is even or 6 is even.",
+      "g": "true",
+      "e": {
+       "false": "or-means-only-one"
+      },
+      "w": "orboth"
+     },
+     {
+      "t": "A dog is an animal or a cat is an animal.",
+      "g": "true",
+      "e": {
+       "false": "or-means-only-one"
+      },
+      "w": "orboth"
+     },
+     {
+      "t": "5 is odd or a week has 7 days.",
+      "g": "true",
+      "e": {
+       "false": "or-means-only-one"
+      },
+      "w": "orboth"
+     },
+     {
+      "t": "10 is more than 9 or 8 is more than 7.",
+      "g": "true",
+      "e": {
+       "false": "or-means-only-one"
+      },
+      "w": "orboth"
+     },
+     {
+      "t": "4 is even and 7 is even.",
+      "g": "false",
+      "e": {
+       "true": "and-needs-only-one"
+      },
+      "w": "and1"
+     },
+     {
+      "t": "A square has 4 sides and a triangle has 4 sides.",
+      "g": "false",
+      "e": {
+       "true": "and-needs-only-one"
+      },
+      "w": "and1"
+     },
+     {
+      "t": "Ice is cold and fire is cold.",
+      "g": "false",
+      "e": {
+       "true": "and-needs-only-one"
+      },
+      "w": "and1"
+     },
+     {
+      "t": "A week has 7 days and 2 + 2 = 5.",
+      "g": "false",
+      "e": {
+       "true": "and-needs-only-one"
+      },
+      "w": "and1"
+     },
+     {
+      "t": "A spoon is an animal and a horse is an animal.",
+      "g": "false",
+      "e": {
+       "true": "and-needs-only-one"
+      },
+      "w": "and1"
+     },
+     {
+      "t": "5 is even or 7 is even.",
+      "g": "false",
+      "e": {
+       "true": "did-not-check-the-parts"
+      },
+      "w": "none"
+     },
+     {
+      "t": "A stone is an animal or a cup is an animal.",
+      "g": "false",
+      "e": {
+       "true": "did-not-check-the-parts"
+      },
+      "w": "none"
+     },
+     {
+      "t": "2 + 2 = 5 or 3 + 3 = 7.",
+      "g": "false",
+      "e": {
+       "true": "did-not-check-the-parts"
+      },
+      "w": "none"
+     },
+     {
+      "t": "A triangle has 5 sides or a square has 5 sides.",
+      "g": "false",
+      "e": {
+       "true": "did-not-check-the-parts"
+      },
+      "w": "none"
+     },
+     {
+      "t": "Ice is hot or fire is cold.",
+      "g": "false",
+      "e": {
+       "true": "did-not-check-the-parts"
+      },
+      "w": "none"
+     },
+     {
+      "t": "5 is even and 7 is even.",
+      "g": "false",
+      "e": {
+       "true": "did-not-check-the-parts"
+      },
+      "w": "nand"
+     },
+     {
+      "t": "A week has 3 days and a cup is an animal.",
+      "g": "false",
+      "e": {
+       "true": "did-not-check-the-parts"
+      },
+      "w": "nand"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-is-asked-for",
+   "can": "mean",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "daily",
+    "items": [
+     {
+      "id": "rain",
+      "show": "A sign for a hike says: “Bring a raincoat or an umbrella.” Kim brings both.",
+      "a": "Yes, she has brought at least one of the two.",
+      "no": {
+       "No, only one of them is allowed.": "or-means-only-one",
+       "We cannot say until it rains.": "did-not-check-the-parts"
+      }
+     },
+     {
+      "id": "menu",
+      "show": "A menu says: “Soup or salad comes with your meal.”",
+      "a": "Choose one, and it comes with the meal.",
+      "no": {
+       "You get both of them.": "takes-or-for-and",
+       "Neither of them comes with the meal.": "misses-the-daily-or"
+      }
+     },
+     {
+      "id": "ride",
+      "show": "A ride is for people who are 48 inches tall and have a ticket. Leo is tall enough. He has no ticket.",
+      "a": "No, one part is missing.",
+      "no": {
+       "Yes, he is tall enough.": "takes-and-for-or",
+       "No, he is not tall enough.": "did-not-check-the-parts"
+      }
+     },
+     {
+      "id": "free",
+      "show": "The pool is free for people under 6 or over 65. Nora is 70.",
+      "a": "Yes, she is over 65.",
+      "no": {
+       "No, she is not under 6.": "takes-or-for-and",
+       "Yes, the pool is free for everybody.": "did-not-check-the-parts"
+      }
+     },
+     {
+      "id": "food",
+      "show": "A sign in the library says: “No food or drink.” Sam has a closed juice box and no food.",
+      "a": "No, a drink is not allowed there either.",
+      "no": {
+       "Yes, he has only one of the two.": "forgets-the-no",
+       "Yes, he may choose one of them.": "forgets-the-no"
+      }
+     },
+     {
+      "id": "gate",
+      "show": "A sign at the gate says: “No bikes or skateboards.”",
+      "a": "neither of them",
+      "no": {
+       "bikes, but no skateboards": "forgets-the-no",
+       "one of the two, but not both": "forgets-the-no"
+      }
+     },
+     {
+      "id": "paint",
+      "show": "A list for art class says: “Old shirt and brushes.” Mia brings the brushes.",
+      "a": "an old shirt",
+      "no": {
+       "nothing, she has one of the two": "takes-and-for-or",
+       "more brushes": "did-not-check-the-parts"
+      }
+     },
+     {
+      "id": "pen",
+      "show": "A form says: “Use a blue or black pen.” Omar has a black pen and no blue one.",
+      "a": "Yes, black is one of the two.",
+      "no": {
+       "No, he needs a blue one too.": "takes-or-for-and",
+       "Yes, a pen of any color will do.": "did-not-check-the-parts"
+      }
+     },
+     {
+      "id": "question",
+      "show": "Ida asks: “Do you have a pencil or a pen?” Tom has a pencil. He says yes.",
+      "a": "Yes, he has at least one of the two.",
+      "no": {
+       "No, he has no pen.": "takes-or-for-and",
+       "Yes, he has a pencil and a pen.": "did-not-check-the-parts"
+      }
+     },
+     {
+      "id": "bus",
+      "show": "Take bus 4 or bus 9 to the zoo. Bus 9 comes first.",
+      "a": "bus 9, now",
+      "no": {
+       "only bus 4, it is named first": "misses-the-daily-or",
+       "bus 4 and bus 9, one after the other": "takes-or-for-and"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "hand-me-everything-that",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "about twelve spoons, forks, cups and bowls that do not break",
+      "x": "is made of metal",
+      "y": "is for eating soup",
+      "sf": "no sharp knives; a grown-up picks out what goes in the pile"
+     },
+     {
+      "m": "about twelve pieces of clean clothing",
+      "x": "has a pocket",
+      "y": "has some blue on it",
+      "sf": "empty the pockets first: coins and other small things are a choking risk for a child under 3 or one who mouths things"
+     },
+     {
+      "m": "about twelve books",
+      "x": "has a number on the front",
+      "y": "has an animal on the front",
+      "sf": "a low pile, so that no heavy book falls on a foot"
+     },
+     {
+      "m": "about twelve crayons and pencils",
+      "x": "is red",
+      "y": "is shorter than your finger",
+      "sf": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+     }
+    ]
+   },
+   "materials": "{m}",
+   "setup": "all in one pile",
+   "ask": "say: give me everything that {x} and {y} | count them, then put all back | say: now everything that {x} or {y}; both is fine too | ask: which pile was larger? could the and pile ever be the larger one? | answer: no: whatever fits both also fits at least one, so the piles can be equal, but and is never larger",
+   "watch": [
+    {
+     "see": "the or pile holds the ones that fit both as well",
+     "means": "may use or as in logic: at least one",
+     "next": "ask: which ones were in both piles? why?"
+    },
+    {
+     "see": "leaves out of the or pile what fits both",
+     "means": "the or of offers: one, not both; common, and no mistake in daily talk",
+     "next": "say: I meant one, or the other, or both; which ones come in now?"
+    },
+    {
+     "see": "the and pile holds things that fit only one rule",
+     "means": "may hear and as: these and also those",
+     "next": "a fair hearing, since bring the cups and the bowls means just that | say: I mean each single thing must fit both"
+    },
+    {
+     "see": "nothing fits both",
+     "means": "then the and pile is empty, and that is an answer",
+     "next": "ask: what would a thing have to be like to go in?"
+    }
+   ],
+   "safety": "{sf}"
+  },
+  {
+   "id": "say-it-so-nobody-can-misread",
+   "can": "clear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "You may have an apple or a pear.",
+      "one": "choose one of them",
+      "both": "you may take one, or both"
+     },
+     {
+      "s": "You can draw or read before dinner.",
+      "one": "pick one and stay with it",
+      "both": "do one, or some of each"
+     },
+     {
+      "s": "Bring a friend or your cousin on Saturday.",
+      "one": "there is room for one",
+      "both": "one of them can come, or both"
+     },
+     {
+      "s": "Read at the table or on the rug.",
+      "one": "choose a place and stay there",
+      "both": "change places whenever you like"
+     },
+     {
+      "s": "Write to Grandma or call her this week.",
+      "one": "one will do",
+      "both": "one is enough, and both would be lovely"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "say or write the sentence: {s}",
+   "ask": "ask: could you do both? what might the speaker mean? how could you find out? | then your child writes it twice: once so that only one is allowed, once so that both are fine | the two meanings: {one}; or: {both} | words that help: either, but not both; one, or both; at least one",
+   "watch": [
+    {
+     "see": "sees that the sentence can be heard in two ways",
+     "means": "may see that neither way is a mistake",
+     "next": "ask: find an or on a sign, a form or a game rule; which way is it meant?"
+    },
+    {
+     "see": "is sure that or always means only one",
+     "means": "the or of offers is the one that is heard most",
+     "next": "ask: a sign says bring a pen or a pencil; would they send you home with both?"
+    },
+    {
+     "see": "is sure that or always lets in both",
+     "means": "right in logic; the speaker may still mean one",
+     "next": "ask: would the speaker be surprised if you took both?"
+    },
+    {
+     "see": "says: I would ask",
+     "means": "the best way when it matters",
+     "next": "ask: what exactly would you ask?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "true, false and no statement": "true-and-false-statements",
+  "and, or and outside in circles": "venn-diagrams-logic"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/disjunction/",
+  "https://ojs.ub.uni-konstanz.de/sub/index.php/sub/article/download/1198/1157",
+  "https://pure.ulster.ac.uk/ws/files/76322046/AcqDisj_R3.pdf (summary only)"
+ ],
+ "lines": {
+  "and-or": "In this game, or means at least one of the two. Is the sentence true or false?",
+  "and-or.true": "the parts are as the little word asks",
+  "and-or.false": "the parts are not as the little word asks",
+  "and-or.andboth": "both parts are true, and that is what and asks for",
+  "and-or.or1": "one part is true; for or, one is enough",
+  "and-or.orboth": "both parts are true, so there is at least one; in logic, or lets in both",
+  "and-or.and1": "the word \"and\" needs both parts to be true; here one part is false",
+  "and-or.none": "both parts are false; the word \"or\" needs at least one true part",
+  "and-or.nand": "both parts are false; the word \"and\" needs both to be true",
+  "daily.rain": "Has Kim done what the sign asks?",
+  "daily.rain.why": "the sign wants people to stay dry; one is enough, and both do no harm",
+  "daily.menu": "What does the menu most likely mean?",
+  "daily.menu.why": "offers often mean one; whoever wants both can ask",
+  "daily.ride": "May Leo ride?",
+  "daily.ride.why": "and asks for both: the height and the ticket",
+  "daily.free": "Does Nora get in free?",
+  "daily.free.why": "one of the two is enough; nobody can be both",
+  "daily.food": "May Sam take a drink of juice there?",
+  "daily.food.why": "no goes with both words: no food, and no drink",
+  "daily.gate": "Which of the two may you bring in?",
+  "daily.gate.why": "no goes with both words, so each one is forbidden",
+  "daily.paint": "What does Mia still need?",
+  "daily.paint.why": "and means both things on the list",
+  "daily.pen": "Can Omar fill in the form?",
+  "daily.pen.why": "or gives two ways, and each is enough",
+  "daily.question": "Is that a true answer?",
+  "daily.question.why": "yes is true, and it would be more helpful to say which one",
+  "daily.bus": "Which bus can you take?",
+  "daily.bus.why": "each of the two goes to the zoo, so one is enough"
+ }
+}

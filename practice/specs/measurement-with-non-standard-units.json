@@ -1,0 +1,351 @@
+{
+ "topic": "measurement-with-non-standard-units",
+ "understand": {
+  "same": "the units in one row have to be the same length, or the count means little",
+  "between": "real things often end between two counts: a bit more than, nearly",
+  "choose": "you choose the unit: small ones for small things, long ones for long ways",
+  "strip": "units drawn on a strip can be used again and again; count the spaces, wherever you start"
+ },
+ "can": {
+  "make": {
+   "claim": "produce",
+   "does": "makes a length from a number and a unit"
+  },
+  "same": {
+   "claim": "explain",
+   "does": "tells why a row of mixed units does not give a fair number"
+  },
+  "between": {
+   "claim": "produce",
+   "does": "says a length that does not come out even"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "chooses a unit that suits the job"
+  },
+  "strip": {
+   "claim": "transfer",
+   "does": "reads a length on a marked strip that does not start at the first mark"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "build-a-road",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 4,
+      "u": "large spoons",
+      "all": 7
+     },
+     {
+      "n": 6,
+      "u": "sheets of paper",
+      "all": 9
+     },
+     {
+      "n": 5,
+      "u": "craft sticks",
+      "all": 8
+     }
+    ]
+   },
+   "materials": "{all} {u}, all the same length | paper tape | a soft toy",
+   "setup": "anything used has its long side along the road | a tape mark on the floor as the start | clear floor in front of it | all the {u} in a heap",
+   "ask": "say: the toy needs a road that is exactly {n} {u} long; put a mark where it ends | then pick up what lies on the road, leave the two marks | ask: how could the toy check that it is {n} long? | right: {n} laid end to end from the start mark, end mark right where the last one stops",
+   "watch": [
+    {
+     "see": "starts at the mark, ends touching, stops after {n}",
+     "means": "may see that a number and a unit make a length",
+     "next": "ask for a road one longer: where will the new mark go?"
+    },
+    {
+     "see": "leaves gaps",
+     "means": "the road comes out too long",
+     "next": "say: the toy steps into a hole here; close them, look where the end is now"
+    },
+    {
+     "see": "lets them overlap",
+     "means": "the road comes out too short",
+     "next": "lay the ones that overlap end to end: where does it stop now?"
+    },
+    {
+     "see": "uses all {all}",
+     "means": "may be using what is there | the number got lost",
+     "next": "ask: how many did the toy want?"
+    },
+    {
+     "see": "makes a bent road",
+     "means": "a fair road too, just as long as a straight one",
+     "next": "ask: how would you check it?"
+    }
+   ],
+   "safety": "small sticks and spoons: not for a child who mouths things | paper on the floor slips: no running over it | paper tape: not for a child who mouths things, lift it after"
+  },
+  {
+   "id": "a-bit-more-or-nearly",
+   "can": "between",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 4,
+      "k": 5,
+      "x": "a small piece, a quarter of a strip",
+      "ans": "a bit more than 4"
+     },
+     {
+      "n": 5,
+      "k": 6,
+      "x": "most of a strip, three quarters",
+      "ans": "nearly 6, or 5 and a big bit"
+     },
+     {
+      "n": 3,
+      "k": 4,
+      "x": "half a strip",
+      "ans": "3 and a half, or between 3 and 4"
+     }
+    ]
+   },
+   "materials": "{k} paper strips, each as long as a new crayon | paper tape",
+   "setup": "before child looks: tape line on the floor, as long as {n} strips and {x}",
+   "ask": "ask: how many strips long is this line? | child lays them and counts | when it does not come out even, wait: what will child say? | then: how could we tell someone about the last piece? | answer: {ans}",
+   "watch": [
+    {
+     "see": "finds own words for the part, such as {ans}",
+     "means": "may see that lengths do not stop at whole numbers",
+     "next": "measure something real: does it come out even?"
+    },
+    {
+     "see": "says {n}, leaves the rest out",
+     "means": "may think only whole ones count",
+     "next": "run a finger over the last piece: is this part of the line?"
+    },
+    {
+     "see": "says {k}, though the last strip goes past the end",
+     "means": "that is how many it takes to cover it | not quite its length",
+     "next": "ask: does the line go all the way under this last one?"
+    },
+    {
+     "see": "pushes strips together or apart to make it fit",
+     "means": "may think it has to come out even",
+     "next": "say: it is fine if it does not; what could we call this piece?"
+    },
+    {
+     "see": "folds or tears the last strip to fit",
+     "means": "a very good way to show the part",
+     "next": "ask: how much of a strip is that?"
+    }
+   ],
+   "safety": "paper pieces: not for a child who mouths things | adult does the cutting | keep scissors out of reach | paper tape: not for a child who mouths things, lift it after"
+  },
+  {
+   "id": "which-one-would-you-use",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a hallway, or the longest way across a room",
+      "u": "big steps or a large spoon",
+      "v": "big steps: few to count, quickly done",
+      "o": "the spoon works too; it has to be moved many times"
+     },
+     {
+      "thing": "a picture book, along its longest edge",
+      "u": "your child's finger widths or a big step",
+      "v": "finger widths fit the book many times",
+      "o": "with a step you can only say: less than one"
+     },
+     {
+      "thing": "a table, along its longest side",
+      "u": "hand spans or your child's finger widths",
+      "v": "hand spans: a number that is easy to count",
+      "o": "finger widths work too; it is easy to lose count"
+     }
+    ]
+   },
+   "materials": "{thing} | a large spoon, only if it is one of the two",
+   "setup": "nothing measured yet | say: you may choose: {u}",
+   "ask": "ask: which one would you use to measure {thing}? why? | child tries it | then try the other one: what was different? | for the adult to know: {v} | {o}",
+   "watch": [
+    {
+     "see": "chooses, gives a reason about the size or the counting",
+     "means": "may see that the unit should suit the job",
+     "next": "ask: what would you use for the way to the front door? for a stamp?"
+    },
+    {
+     "see": "chooses the one that is more fun",
+     "means": "a real reason | trying shows the rest",
+     "next": "try both, then ask which one was easier to count"
+    },
+    {
+     "see": "loses count with the small one",
+     "means": "many small ones are hard to count",
+     "next": "count in tens, or put down a block after each ten"
+    },
+    {
+     "see": "says one of the numbers must be wrong",
+     "means": "may think a thing has only one number",
+     "next": "say both with their names: so many of this, so many of that"
+    }
+   ],
+   "safety": "clear floor | small objects | choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "six-what",
+   "can": "same",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "row": "two long strips and four short ones, ends touching, mixed in order",
+      "c": 6,
+      "short": 8,
+      "long": 4
+     },
+     {
+      "row": "three long strips and two short ones, ends touching, mixed in order",
+      "c": 5,
+      "short": 8,
+      "long": 4
+     },
+     {
+      "row": "one long strip and four short ones, ends touching, mixed in order",
+      "c": 5,
+      "short": 6,
+      "long": 3
+     },
+     {
+      "row": "three long strips and four short ones, ends touching, mixed in order",
+      "c": 7,
+      "short": 10,
+      "long": 5
+     }
+    ]
+   },
+   "materials": "5 long paper strips, as long as a new crayon | 10 short paper strips, exactly half as long | paper tape | a soft toy",
+   "setup": "adult lays one row on the floor: {row} | tape line beside it, exactly as long as the row",
+   "ask": "toy says: I counted; this line is {c} long | ask: {c} what? what would you tell the toy? | then: how could we measure it so that the number is clear? | child may take up the row and use its strips; the tape line stays | answer: use only one kind; {short} short ones, or {long} long ones",
+   "watch": [
+    {
+     "see": "says they are not the same, uses only one kind",
+     "means": "may know that a unit has to stay the same",
+     "next": "ask: could we also say how many long and how many short? does that tell it?"
+    },
+    {
+     "see": "counts again, says {c}",
+     "means": "the count is right | the size is the question",
+     "next": "lay a long one and a short one side by side: do they cover the same?"
+    },
+    {
+     "see": "mends it with short ones, or with long ones",
+     "means": "both are right",
+     "next": "try the other kind too: why is the number different?"
+    },
+    {
+     "see": "says: so many long and so many short",
+     "means": "true and clear too",
+     "next": "ask: what if a friend has only short ones?"
+    }
+   ],
+   "safety": "paper pieces: not for a child who mouths things | adult does the cutting | keep scissors out of reach | paper tape: not for a child who mouths things, lift it after"
+  },
+  {
+   "id": "count-the-spaces",
+   "can": "strip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": 2,
+      "e": 6,
+      "n": 4,
+      "k": 5
+     },
+     {
+      "s": 3,
+      "e": 8,
+      "n": 5,
+      "k": 6
+     },
+     {
+      "s": 3,
+      "e": 9,
+      "n": 6,
+      "k": 7
+     },
+     {
+      "s": 5,
+      "e": 8,
+      "n": 3,
+      "k": 4
+     }
+    ]
+   },
+   "materials": "a long strip of paper, cut along the long side of a sheet | crayon | a ribbon or paper strip, cut to fit",
+   "setup": "adult draws marks on the long strip, a thumb's width apart, and writes 0 to 10 at the marks | the short strip is cut so that it lies exactly from the mark {s} to the mark {e} | adult puts it there",
+   "ask": "say: the measuring strip is stuck to the table and cannot move | ask: how many spaces long is this one? | then: how did you find out? | answer: {n} spaces, from {s} to {e}",
+   "watch": [
+    {
+     "see": "counts the spaces beside it, says {n}",
+     "means": "may see that the length is the spaces, not the number at the end",
+     "next": "put it at another place on the strip: will the number change?"
+    },
+    {
+     "see": "says {e}",
+     "means": "may read the number at the end",
+     "next": "ask: does it start at 0? which spaces are not under it?"
+    },
+    {
+     "see": "says {k}",
+     "means": "may count the marks, with the one at the start",
+     "next": "hop a finger from mark to mark, count the hops"
+    },
+    {
+     "see": "wants to slide it back to 0",
+     "means": "a good idea that works",
+     "next": "say: do it to check; first tell me what you think we will see"
+    }
+   ],
+   "safety": "paper pieces: not for a child who mouths things | adult does the cutting | keep scissors out of reach | crayon bits and marker caps: choking risk under 3 or if child mouths things | ribbon: never around a neck, put away after"
+  }
+ ],
+ "left_out": {
+  "laying units end to end, big and small units, one strip used again and again, your hands and mine": "measuring-length-nonstandard",
+  "gaps and overlaps, a bent road against a straight one": "length-comparison-kindergarten",
+  "comparing two things by their numbers": "comparing-and-measuring-lengths",
+  "inches and centimeters": "measuring-length-with-ruler",
+  "paper clips": "small enough to choke on; strips, sticks and spoons do the same job",
+  "any screen task": "laying and moving the units is the skill"
+ }
+}

@@ -1,0 +1,528 @@
+{
+ "topic": "chemical-weathering",
+ "understand": {
+  "new": "rock is changed into another material or dissolved, not only broken",
+  "who": "water, the weak acid in all rain, and oxygen do most of it",
+  "which": "limestone and marble dissolve, iron rusts, feldspar turns to clay, quartz lasts",
+  "speed": "small pieces, warmth and water speed it up"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells changing from breaking"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains what speeds chemical weathering up or stops it"
+  },
+  "shell": {
+   "claim": "explain",
+   "does": "tests what a weak acid does to a material like limestone"
+  },
+  "rust": {
+   "claim": "explain",
+   "does": "finds out what iron needs to rust"
+  },
+  "hunt": {
+   "claim": "transfer",
+   "does": "finds signs of chemical and mechanical wear outside"
+  }
+ },
+ "errors": {
+  "any-breaking-is-the-same": {
+   "looks": "takes breaking for changing",
+   "suggests": "in both the rock gets less",
+   "next": "ask: is the powder the same material as before, or a new one?"
+  },
+  "change-must-be-fast": {
+   "looks": "thinks a change that slow is no change, or that only strong acid does it",
+   "suggests": "in films acid works in seconds",
+   "next": "ask: how long has it been raining on that hill?"
+  },
+  "all-rock-alike": {
+   "looks": "thinks all rocks dissolve alike, or none does",
+   "suggests": "stone seems to last for ever",
+   "next": "ask: which would you choose for a gravestone, marble or granite?"
+  },
+  "only-dirty-rain": {
+   "looks": "thinks only dirty rain does it",
+   "suggests": "we hear of acid rain from smoke",
+   "next": "ask: who made the caves, long before there were factories?"
+  }
+ },
+ "lines": {
+  "new-or-same": "is the rock or metal turned into a new material, or only broken into smaller bits?",
+  "new-or-same.new": "chemical: a new material is made, or the rock dissolves in water",
+  "new-or-same.same": "mechanical: the bits are the same material as before",
+  "new-or-same.r1": "iron, water and oxygen make rust, and rust is not iron any more",
+  "new-or-same.r2": "the weak acid in rain dissolves marble",
+  "new-or-same.r3": "the limestone dissolves and is carried off in the water",
+  "new-or-same.r4": "clay is another mineral than feldspar",
+  "new-or-same.r5": "copper, air and rain make a new green material",
+  "new-or-same.r6": "the acid dissolves some of the minerals",
+  "new-or-same.r7": "the shell turns into other materials, and one of them is a gas",
+  "new-or-same.r8": "iron in the rock has rusted",
+  "new-or-same.r9": "the rain of many years has dissolved the edges",
+  "new-or-same.r10": "it dissolves: no bits are left, the salt is in the water",
+  "new-or-same.r11": "two halves of the same rock",
+  "new-or-same.r12": "the slab is in pieces, and each piece is still that stone",
+  "new-or-same.r13": "the chips are the same rock, only smaller",
+  "new-or-same.r14": "grinding makes dust of the same rock",
+  "new-or-same.r15": "it looks like flour, but it is ground rock",
+  "new-or-same.r16": "it grew and shrank a little each day until it broke; nothing new was made",
+  "new-or-same.r17": "two sticks of the same chalk",
+  "new-or-same.r18": "the salt only pushes; the grains are the same stone as before",
+  "new-or-same.r19": "the red dust is still brick; it was red before, so this is no rust",
+  "new-or-same.r20": "gravel is granite in small pieces",
+  "chem-why.graves": "which one, and why?",
+  "chem-why.graves.why": "marble is made of the mineral calcite, which weak acid dissolves; granite is mostly quartz and feldspar",
+  "chem-why.crushed": "which is gone first, and what does it show about rock?",
+  "chem-why.crushed.why": "rock that ice has broken up has more outside for water to work on",
+  "chem-why.desert": "which keeps its face longer?",
+  "chem-why.desert.why": "this kind of weathering needs water, and warmth speeds it up",
+  "chem-why.caves": "what made the caves?",
+  "chem-why.caves.why": "rain picks up a gas from air and soil and becomes a very weak acid; smoke makes it stronger",
+  "chem-why.sand": "where did the feldspar go?",
+  "chem-why.sand.why": "quartz hardly changes; feldspar slowly becomes clay, and clay is carried far out as mud",
+  "chem-why.roof": "what does that do for the statue?",
+  "chem-why.roof.why": "without rain there is hardly any acid water to dissolve it",
+  "chem-why.soil": "what would we miss in the garden?",
+  "chem-why.soil.why": "clay is an important part of good soil",
+  "chem-why.sink": "what may have happened?",
+  "chem-why.sink.why": "water had dissolved the rock below for a very long time; the end came fast; keep far away from such a hole and tell a grown-up",
+  "chem-why.paint": "what is the paint for?",
+  "chem-why.paint.why": "without water and oxygen iron does not rust"
+ },
+ "tasks": [
+  {
+   "id": "new-stuff-or-same-stuff",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "new-or-same",
+    "groups": {
+     "new": "changed or dissolved: chemical",
+     "same": "only smaller bits: mechanical"
+    },
+    "items": [
+     {
+      "t": "An iron gate turns red and flaky in the rain.",
+      "g": "new",
+      "e": {
+       "same": "any-breaking-is-the-same"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Rain slowly eats the nose off a marble statue.",
+      "g": "new",
+      "e": {
+       "same": "any-breaking-is-the-same"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Water in the ground hollows out a cave in limestone.",
+      "g": "new",
+      "e": {
+       "same": "any-breaking-is-the-same"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Hard feldspar becomes soft, sticky clay.",
+      "g": "new",
+      "e": {
+       "same": "any-breaking-is-the-same"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A copper roof grows a green skin.",
+      "g": "new",
+      "e": {
+       "same": "any-breaking-is-the-same"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Crusty lichens etch the stone with a weak acid.",
+      "g": "new",
+      "e": {
+       "same": "any-breaking-is-the-same"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "An eggshell bubbles and gets thin in vinegar.",
+      "g": "new",
+      "e": {
+       "same": "any-breaking-is-the-same"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Red stains run down a gray cliff.",
+      "g": "new",
+      "e": {
+       "same": "any-breaking-is-the-same"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The letters on an old marble grave can hardly be read.",
+      "g": "new",
+      "e": {
+       "same": "any-breaking-is-the-same"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A lump of rock salt gets smaller in a stream until it is gone.",
+      "g": "new",
+      "e": {
+       "same": "any-breaking-is-the-same"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Ice pushes a crack open until the boulder splits.",
+      "g": "same",
+      "e": {
+       "new": "any-breaking-is-the-same"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A tree root lifts a slab of stone and breaks it.",
+      "g": "same",
+      "e": {
+       "new": "any-breaking-is-the-same"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Pebbles knock their corners off in a river.",
+      "g": "same",
+      "e": {
+       "new": "any-breaking-is-the-same"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Wind blasts sand against a cliff and grinds it down.",
+      "g": "same",
+      "e": {
+       "new": "any-breaking-is-the-same"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A glacier scratches the rock and leaves fine powder.",
+      "g": "same",
+      "e": {
+       "new": "any-breaking-is-the-same"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A stone cracks after many hot days and cold nights.",
+      "g": "same",
+      "e": {
+       "new": "any-breaking-is-the-same"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A stick of chalk snaps in two.",
+      "g": "same",
+      "e": {
+       "new": "any-breaking-is-the-same"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Salt crystals grow in a wall and push grains off.",
+      "g": "same",
+      "e": {
+       "new": "any-breaking-is-the-same"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Sandpaper turns a corner of a brick into red dust.",
+      "g": "same",
+      "e": {
+       "new": "any-breaking-is-the-same"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A digger crushes granite into gravel.",
+      "g": "same",
+      "e": {
+       "new": "any-breaking-is-the-same"
+      },
+      "w": "r20"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "faster-slower-not-at-all",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "chem-why",
+    "items": [
+     {
+      "id": "graves",
+      "show": "A marble grave and a granite grave stand side by side since 1850. Only one can still be read well.",
+      "a": "The granite; rain dissolves marble.",
+      "no": {
+       "The marble; white stone is stronger.": "all-rock-alike",
+       "Neither; all stone wears at one speed.": "all-rock-alike"
+      }
+     },
+     {
+      "id": "crushed",
+      "show": "One sugar cube and one spoon of sugar crumbs of the same weight go into two cups of water.",
+      "a": "The crumbs; more of them touches water.",
+      "no": {
+       "The cube; it is bigger, so it melts faster.": "any-breaking-is-the-same",
+       "Both together; the weight is the same.": "all-rock-alike"
+      }
+     },
+     {
+      "id": "desert",
+      "show": "Two statues of the same stone: one in a dry desert, one in a warm, rainy town.",
+      "a": "The one in the dry desert",
+      "no": {
+       "The one in the rainy town": "change-must-be-fast",
+       "Both the same, as the stone is the same": "all-rock-alike"
+      }
+     },
+     {
+      "id": "caves",
+      "show": "Big limestone caves are millions of years old. Factories are about 250 years old.",
+      "a": "Rain that is a weak acid by nature",
+      "no": {
+       "Smoke from very old factories": "only-dirty-rain",
+       "People with hammers, long ago": "only-dirty-rain"
+      }
+     },
+     {
+      "id": "sand",
+      "show": "Granite holds quartz and feldspar. Far down the river the sand is nearly all quartz.",
+      "a": "Most of it turned into clay.",
+      "no": {
+       "It floated away on top of the water.": "all-rock-alike",
+       "Water turned it into quartz.": "any-breaking-is-the-same"
+      }
+     },
+     {
+      "id": "roof",
+      "show": "A town moves its old marble statue into a hall and puts a copy outside.",
+      "a": "Rain can no longer reach it.",
+      "no": {
+       "It gets warmer, so it heals.": "change-must-be-fast",
+       "Nothing: stone does not change.": "all-rock-alike"
+      }
+     },
+     {
+      "id": "soil",
+      "show": "Without chemical weathering there would be very little clay.",
+      "a": "Soil that holds water and food for plants",
+      "no": {
+       "Worms that turn stones into sand": "any-breaking-is-the-same",
+       "Stones that are too heavy to lift": "all-rock-alike"
+      }
+     },
+     {
+      "id": "sink",
+      "show": "A field lies on limestone. One morning there is a deep round hole in it.",
+      "a": "The roof of a cave fell in.",
+      "no": {
+       "A river ran up from below.": "change-must-be-fast",
+       "Frost split the grass open.": "any-breaking-is-the-same"
+      }
+     },
+     {
+      "id": "paint",
+      "show": "A bridge of steel is painted again every few years.",
+      "a": "It keeps water and air off the steel.",
+      "no": {
+       "It keeps the steel warm in winter.": "change-must-be-fast",
+       "It glues the rust back on.": "any-breaking-is-the-same"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "shell-in-vinegar",
+   "can": "shell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "half an eggshell in vinegar",
+      "b": "the other half in plain water",
+      "r": "bubbles in the vinegar at once; next day that shell is thin, soft or gone; the one in water is as before",
+      "q": "which cup is more like rain on limestone? (the vinegar, though rain is far, far weaker)"
+     },
+     {
+      "a": "half an eggshell in one piece, in vinegar",
+      "b": "the other half crushed small, also in vinegar",
+      "r": "the crushed one bubbles more and is gone sooner",
+      "q": "why does cracked rock wear away faster?"
+     },
+     {
+      "a": "half an eggshell in vinegar",
+      "b": "a clean quartz pebble or a glass marble in vinegar",
+      "r": "the shell bubbles, the other does not change",
+      "q": "why is so much beach sand quartz?"
+     }
+    ]
+   },
+   "materials": "the shell of a hard-boiled egg, washed, inner skin pulled off as well as you can | two clear plastic cups | white vinegar | plain water",
+   "setup": "cup one: {a} | cup two: {b} | the same depth in both, just enough to cover",
+   "ask": "say: eggshell is made of the same mineral as limestone | ask before: what will be different? | watch for five minutes, then look again the next day | usual result: {r} | ask: where did the shell go? | it changed: part is now in the liquid, part went off as a gas in the bubbles | ask: {q}",
+   "watch": [
+    {
+     "see": "says that something new was made",
+     "means": "tells changing from breaking",
+     "next": "ask: could we get the shell back?"
+    },
+    {
+     "see": "says it melted",
+     "means": "the everyday word for things that vanish in a liquid",
+     "next": "ask: did we heat it? we say dissolved"
+    },
+    {
+     "see": "says rain would do that overnight too",
+     "means": "rain is a far weaker acid",
+     "next": "ask: how long would it take with something thousands of times weaker?"
+    }
+   ],
+   "safety": "you pour the vinegar; it stings: keep it away from eyes and sore skin | in an eye: rinse at once with lukewarm running water for at least 20 minutes and call Poison Help 1-800-222-1222 | never close the cup: the gas would push the lid off | never vinegar near bleach or any other cleaner: together they can make poison gas | nothing from this test is eaten or drunk; wash hands after | shell from a boiled egg: raw egg can carry germs; check for egg allergy | glass marble or pebble: choking risk for a child under 3 or one who mouths things | cups out of reach of small children and pets overnight, with no lid"
+  },
+  {
+   "id": "who-rusts-first",
+   "can": "rust",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "one patted dry with a towel right after the rinse and kept dry",
+      "r": "the damp one has brown spots by the next day, the dry one has none or few",
+      "k": "water is needed"
+     },
+     {
+      "b": "one dipped in salt water",
+      "r": "both rust; the salty one usually sooner and more",
+      "k": "salt speeds it up: think of cars near the sea"
+     },
+     {
+      "b": "one rubbed with a little cooking oil, then made damp",
+      "r": "the oily one stays clean longer",
+      "k": "oil keeps water and air away, as paint does on a bridge"
+     }
+    ]
+   },
+   "materials": "plain steel wool without soap | two plastic lids or plates | water | what the second one needs",
+   "setup": "you pull off two small tufts of the same size and rinse them with dish soap and water, since new steel wool can be oily | tuft one: damp | tuft two: {b}",
+   "ask": "ask before: which one will rust first? | look after a few hours and the next day | usual result: {r} | ask: what does that tell us? | answer: {k} | ask: is the brown powder still iron? | no: it is a new material, made of iron, water and oxygen from the air | ask: where outside have you seen rock this color? | red cliffs and red soil have rusted iron in them",
+   "watch": [
+    {
+     "see": "says rust is a new material",
+     "means": "understands chemical change",
+     "next": "ask: how would you keep a bike from rusting?"
+    },
+    {
+     "see": "says it is dirt",
+     "means": "it does wipe off brown",
+     "next": "rub a tuft that has rusted for a week: ask why it falls apart"
+    },
+    {
+     "see": "nothing by the next day",
+     "means": "the damp one has dried out, or is still oily",
+     "next": "wet it again and leave it in the open air"
+    }
+   ],
+   "safety": "steel wool has fine, sharp threads: you handle it, child looks; not near eyes or mouths; throw it away wrapped in paper | never near a battery, a spark or a flame: it can catch fire | cooking oil: wipe up spills; after the test the oily paper towel and the oily tuft go straight into a zip bag filled with water, shut and not opened again, never crumpled in a bin; then as the town's waste service says | wash hands after"
+  },
+  {
+   "id": "stone-doctor",
+   "can": "hunt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "on a walk past old walls, steps and statues",
+      "look": "soft, rounded letters or faces; black crusts; green under copper; brown streaks under iron"
+     },
+     {
+      "where": "round your own house or block",
+      "look": "rust on railings and nails; white crusts on brick or concrete; flakes, cracks with plants in them"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a camera",
+   "setup": "go together {where} | walk slowly, look with the eyes, touch only what is clean, dull and cool",
+   "ask": "say: you are the stone doctor. each patient gets a card: what is it made of, what is wrong, who did it | look for: {look} | ask for each: was it only broken, or changed into something new? how can you tell? | ask: what would you do to help it last? | often both kinds of wear work together: a crack lets water in",
+   "watch": [
+    {
+     "see": "gives a sign for the answer, such as a new color",
+     "means": "reads traces well",
+     "next": "ask: which of our patients will look worst in a hundred years?"
+    },
+    {
+     "see": "blames people for all of it",
+     "means": "some of it is true, such as bumps and paint",
+     "next": "ask: what if nobody ever came here?"
+    },
+    {
+     "see": "cannot decide",
+     "means": "right: many cases are both",
+     "next": "write both, with an arrow from one to the other"
+    }
+   ],
+   "safety": "streets: stay together, away from traffic; no climbing on walls or graves | sharp rust and broken metal: look only; a cut from it: wash it and show a doctor or nurse | old paint may hold lead: do not scratch or touch flakes, wash hands after | be quiet and kind in a graveyard"
+  }
+ ],
+ "left_out": {
+  "ice, roots, rubbing": "covered by mechanical-weathering",
+  "vinegar on blackboard chalk": "much blackboard chalk is gypsum and does not fizz; eggshell does"
+ },
+ "sources": [
+  "https://education.nationalgeographic.org/resource/weathering",
+  "https://undsci.berkeley.edu/lessons/weathering_erosion.html",
+  "https://beyondpenguins.ehe.osu.edu/?p=1768"
+ ]
+}

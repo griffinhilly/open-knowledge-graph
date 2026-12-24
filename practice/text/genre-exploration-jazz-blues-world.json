@@ -1,0 +1,194 @@
+{
+ "title": "Blues, jazz and music with its own name",
+ "intro": "Your child is learning who made the blues and jazz, how players make music up, and why \"world music\" is a label from outside. It helps to say who made a piece, where and when.",
+ "errors": {
+  "blues-is-only-sad": {
+   "means": "To have the blues means to be sad, so your child may think that the music is always sad.",
+   "next": "Listen to a funny or a proud blues that a grown-up picks."
+  },
+  "improvising-is-random": {
+   "means": "From outside it looks like no plan, so your child may think that anything goes.",
+   "next": "Try the game with three notes and ask, \"What did you listen for?\""
+  },
+  "improvising-is-reading": {
+   "means": "Much music is written down, so your child may think this is too.",
+   "next": "Compare telling a story you know by heart with making one up on a plan."
+  },
+  "one-label-one-sound": {
+   "means": "A shared shelf looks like a family, so your child may think one name means one kind of music.",
+   "next": "Listen to two pieces from that shelf, one after the other."
+  },
+  "strange-is-in-the-music": {
+   "means": "What we grew up with feels like the usual way. Your child may think one listener is right.",
+   "next": "Ask, \"How might your favorite song sound to Aiko’s grandmother?\""
+  },
+  "only-repeats": {
+   "means": "Your child may have caught the repeat, not yet the answer.",
+   "next": "Read all three aloud and ask, \"What does the singer still have to tell?\""
+  },
+  "no-answer-and-no-rhyme": {
+   "means": "The line fits the story, so it may tempt your child.",
+   "next": "Say only the last word of each line."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to your child, or it may be a guess.",
+   "next": "Look at the time and the place in the text, then read about it together."
+  }
+ },
+ "tasks": {
+  "who-made-it-and-why": {
+   "title": "Who made it, and why?",
+   "about": "This checks whether your child can tell who made blues and jazz and what world music means as a label."
+  },
+  "the-third-line": {
+   "title": "The third line",
+   "about": "This checks whether your child can pick the third line of a blues verse."
+  },
+  "three-notes-and-a-rule": {
+   "title": "Three notes and a rule",
+   "materials": "Something with three notes from low to high: a toy xylophone, three keys of a piano, or three notes that you hum.",
+   "setup": "Choose three notes that you both like together. The rule: {rule}.",
+   "say": "Tap a slow even beat. Your child plays for eight beats, anything with these three notes, and keeps the rule. Then you play eight beats. Go on like a talk, without a break. Ask, \"What did you listen for? What did you plan before you began?\" Then your child makes a new rule. Say, \"Jazz players do this with many notes, on chords they have practiced for years.\"",
+   "watch": [
+    {
+     "see": "Keeps the rule and still finds something new.",
+     "means": "Your child may see that freedom and plan go together.",
+     "next": "Add a second rule."
+    },
+    {
+     "see": "Plays all three notes over and over.",
+     "means": "That is a safe start.",
+     "next": "Say, \"Make one of them long.\""
+    },
+    {
+     "see": "Stops and says that it was wrong.",
+     "means": "There is no wrong note here, only the rule.",
+     "next": "Play the odd note again on purpose. Now it is an idea."
+    },
+    {
+     "see": "Waits to be told the notes.",
+     "means": "Your child may never have been asked to make music up.",
+     "next": "You begin, your child copies and changes the end."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over. Small beaters stay out of the mouth and away from faces."
+  },
+  "who-is-playing": {
+   "title": "Who is playing?",
+   "materials": "A recording that a grown-up has found and heard through before. Words of old records can be rough or insulting.",
+   "setup": "Find {what}.",
+   "say": "First find out who plays, where and when. Listen once with nothing to do. The second time, ask, \"{ear}\" Then talk: what may the players’ lives have been like? Many Black musicians could not eat or sleep in the places where they played, because of unfair laws. Write a label for the piece: name, place, year and one thing to listen for.",
+   "watch": [
+    {
+     "see": "Names something they heard.",
+     "means": "Your child may be listening to this piece.",
+     "next": "Look for another record by the same musician."
+    },
+    {
+     "see": "Asks why the laws were like that.",
+     "means": "That is a big and fair question.",
+     "next": "Answer plainly: \"People with power made them to keep Black people down. It was wrong, and many fought it.\""
+    },
+    {
+     "see": "Is sad or upset about it.",
+     "means": "It is upsetting.",
+     "next": "Stay with it, say what you feel too, and talk about people who changed it."
+    },
+    {
+     "see": "Finds the old record scratchy.",
+     "means": "That is true: the machines were simple.",
+     "next": "Listen for the voice behind the noise."
+    }
+   ],
+   "safety": "A grown-up hears the piece first. Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  },
+  "a-verse-of-my-own": {
+   "title": "A verse of my own",
+   "materials": "Paper and pencil.",
+   "setup": "Think of {about}. Nothing secret or painful is needed.",
+   "say": "Line 1 says what happened. Line 2 is the same again. Line 3 is an answer that rhymes. An example: \"The rain found a hole in the top of my tent.\" (twice) \"I moved to the left, and guess where it went.\" Say it, or sing it on any tune with a slow beat. Say where this shape comes from: African American singers in the South made it, and they had far harder things to sing about.",
+   "watch": [
+    {
+     "see": "Gives an answer or a joke in the third line.",
+     "means": "Your child may have caught the shape.",
+     "next": "Write a second verse on the same thing."
+    },
+    {
+     "see": "Finds no rhyme.",
+     "means": "Rhymes can be hard.",
+     "next": "Change the last word of line 1 to one with many rhymes, such as day."
+    },
+    {
+     "see": "Brings out a real trouble.",
+     "means": "Songs can do that.",
+     "next": "Listen, thank them, and ask if they want to talk about it. Get help if it is serious."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  },
+  "better-than-world-music": {
+   "title": "Better than “world music”",
+   "materials": "Paper strips and a pencil. A map if you have one.",
+   "setup": "Say, \"In a shop these three stand on one shelf with the sign World Music: {three}.\"",
+   "say": "Ask, \"What do they share?\" Only that the shop sees them as from somewhere else. Your child writes a label for each: what it is called, where it is from and what you would hear. For example: {own}. Then ask, \"A shop in one of these places sells music from where we live. What would its sign say? Would that be fair to it?\"",
+   "watch": [
+    {
+     "see": "Writes three different labels.",
+     "means": "Your child may see three kinds of music.",
+     "next": "Find one of them with a grown-up and check your label by ear."
+    },
+    {
+     "see": "Says all of them sound foreign.",
+     "means": "They may be new to your child.",
+     "next": "Say, \"For people there it is the usual music, and ours is new.\""
+    },
+    {
+     "see": "Knows one of them from home.",
+     "means": "Your child may be the expert here.",
+     "next": "Let your child tell, if they want to. Nobody has to speak for a whole country."
+    },
+    {
+     "see": "Says the shop needs some sign.",
+     "means": "That is fair: shelves need order.",
+     "next": "Ask, \"How would you order them?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "fact.who": "Which music did Black Americans make in this place and time? Tap one. Then tap the check mark.",
+  "fact.who.why": "African Americans in the Deep South made the blues. By the 1890s it was a music of its own.",
+  "fact.mood": "What does this show? Tap one. Then tap the check mark.",
+  "fact.mood.why": "Blues singers sang about real life: love, trouble, travel, unfair treatment, and jokes too.",
+  "fact.improv": "How does she know what will fit? Tap one. Then tap the check mark.",
+  "fact.improv.why": "To improvise is to make it up while you play, on a plan that all players know.",
+  "fact.orleans": "Which music grew there? Tap one. Then tap the check mark.",
+  "fact.orleans.why": "Jazz grew in New Orleans, mostly among African American musicians. People from many groups there played a part.",
+  "fact.crazy": "Why did it matter so much? Tap one. Then tap the check mark.",
+  "fact.crazy.why": "It was the first blues record by an African American singer. Companies saw many buyers, and more followed.",
+  "fact.shelf": "What do the three share? Tap one. Then tap the check mark.",
+  "fact.shelf.why": "World music is a label from sellers and teachers outside. It does not say how music sounds.",
+  "fact.name": "Why was the name changed? Tap one. Then tap the check mark.",
+  "fact.name.why": "The prize givers said the old name had a ring of colonial times and of not American.",
+  "fact.swing": "What is this called in jazz? Tap one. Then tap the check mark.",
+  "fact.swing.why": "In swing the first note of each pair is longer than the second. How much longer differs.",
+  "fact.home": "Which one hears it right? Tap one. Then tap the check mark.",
+  "fact.home.why": "Strange is not in the music. It depends on what you grew up with.",
+  "third.v1": "The singer sang the line twice. Which third line ends the verse? Tap one. Then tap the check mark.",
+  "third.v1.why": "In a usual blues verse, the third line answers the first two, and its end rhymes.",
+  "third.v2": "The singer sang the line twice. Which third line ends the verse? Tap one. Then tap the check mark.",
+  "third.v2.why": "In a usual blues verse, the third line answers the first two, and its end rhymes.",
+  "third.v3": "The singer sang the line twice. Which third line ends the verse? Tap one. Then tap the check mark.",
+  "third.v3.why": "In a usual blues verse, the third line answers the first two, and its end rhymes.",
+  "third.v4": "The singer sang the line twice. Which third line ends the verse? Tap one. Then tap the check mark.",
+  "third.v4.why": "In a usual blues verse, the third line answers the first two, and its end rhymes.",
+  "third.v5": "The singer sang the line twice. Which third line ends the verse? Tap one. Then tap the check mark.",
+  "third.v5.why": "In a usual blues verse, the third line answers the first two, and its end rhymes.",
+  "third.v6": "The singer sang the line twice. Which third line ends the verse? Tap one. Then tap the check mark.",
+  "third.v6.why": "In a usual blues verse, the third line answers the first two, and its end rhymes.",
+  "third.v7": "The singer sang the line twice. Which third line ends the verse? Tap one. Then tap the check mark.",
+  "third.v7.why": "In a usual blues verse, the third line answers the first two, and its end rhymes.",
+  "third.v8": "The singer sang the line twice. Which third line ends the verse? Tap one. Then tap the check mark.",
+  "third.v8.why": "In a usual blues verse, the third line answers the first two, and its end rhymes."
+ }
+}

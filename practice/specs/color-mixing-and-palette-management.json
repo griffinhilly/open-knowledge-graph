@@ -1,0 +1,339 @@
+{
+ "topic": "color-mixing-and-palette-management",
+ "understand": {
+  "between": "a mixture of two paints usually lies between them in hue and is usually less bright than the brighter one; opposites can come out darker than both; white makes a darker color lighter",
+  "mud": "mud comes from many different hues in one heap, from opposites, from a dirty brush or dirty water",
+  "few": "every step should answer one question: lighter or darker, toward which neighbor, brighter or duller",
+  "order": "colors on the edge, middle free, clean brush, clean water: this keeps the last picture as clean as the first"
+ },
+ "can": {
+  "cause": {
+   "claim": "explain",
+   "does": "finds what made a color dull"
+  },
+  "match": {
+   "claim": "produce",
+   "does": "comes near to a given color in few steps and says why each step"
+  },
+  "plate": {
+   "claim": "transfer",
+   "does": "sets out a plate that stays clean"
+  },
+  "mud": {
+   "claim": "transfer",
+   "does": "finds a use for mud and says why it cannot be undone"
+  }
+ },
+ "errors": {
+  "more-is-brighter": {
+   "looks": "expects more colors to make a color brighter",
+   "suggests": "may think of light or of glitter",
+   "next": "add one color at a time to a test heap and look"
+  },
+  "thinks-paint-can-be-unmixed": {
+   "looks": "wants to stir or add until the old color is back",
+   "suggests": "may not see that the grains stay in there",
+   "next": "ask: could you pick salt out of sugar?"
+  },
+  "blames-the-paint": {
+   "looks": "looks for the fault in the paint",
+   "suggests": "may not have watched the brush",
+   "next": "wipe the brush on white paper before each dip"
+  },
+  "forgets-the-water": {
+   "looks": "thinks that rinse water does no harm",
+   "suggests": "may see water as clean by itself",
+   "next": "paint one stroke with the old water alone"
+  },
+  "starts-from-the-dark": {
+   "looks": "puts white into the dark heap",
+   "suggests": "may not know how strong the dark is",
+   "next": "try both ways with one spoon of each"
+  },
+  "thinks-mixing-always-darkens": {
+   "looks": "says that every mixture gets darker",
+   "suggests": "a rule heard too broadly",
+   "next": "mix white into a dark color"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks something else",
+   "suggests": "may be a guess",
+   "next": "mix it on a plate and look"
+  }
+ },
+ "lines": {
+  "mud.rinse": "what would have helped most?",
+  "mud.rinse.why": "a brush carries color along; rinse, wipe on a cloth, then dip",
+  "mud.opposite": "what happens to the green?",
+  "mud.opposite.why": "red and green lie across the wheel; one dulls the other, toward brown or gray",
+  "mud.middle": "what is the trouble?",
+  "mud.middle.why": "put colors along the edge with gaps, and keep the middle free",
+  "mud.water": "what will the sun look like?",
+  "mud.water.why": "dirty water is thin paint; change it when you can no longer see the bottom",
+  "mud.back": "what is quickest?",
+  "mud.back.why": "mixed paint cannot be taken apart; a new small heap costs less paint than saving the old one",
+  "mud.order": "which way wastes less paint?",
+  "mud.order.why": "dark colors are strong; a little changes much white, while a dark heap needs a mountain of white",
+  "mud.five": "what will most likely come out?",
+  "mud.five.why": "paints of many different hues together dull each other",
+  "mud.lighter": "what happens?",
+  "mud.lighter.why": "white is lighter than the green and covers well; mixed in, it makes the green lighter",
+  "mud.need": "what should you add?",
+  "mud.need.why": "ask what is missing and add only that, a little at a time"
+ },
+ "tasks": [
+  {
+   "id": "who-made-the-mud",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "mud",
+    "items": [
+     {
+      "id": "rinse",
+      "show": "You dip the brush in red, then straight into the yellow pot. The yellow turns orange.",
+      "a": "Rinsing and wiping the brush.",
+      "no": {
+       "Buying a brighter yellow.": "blames-the-paint",
+       "Stirring the pot until the red is gone.": "thinks-paint-can-be-unmixed"
+      }
+     },
+     {
+      "id": "opposite",
+      "show": "You add a little red to a bright green.",
+      "a": "It gets duller and a bit browner.",
+      "no": {
+       "It gets brighter.": "more-is-brighter",
+       "It turns into yellow.": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "middle",
+      "show": "All colors lie in the middle of the plate. After five minutes they touch.",
+      "a": "There is no clean place to mix.",
+      "no": {
+       "Paints dry faster when they touch.": "does-not-know-it-yet",
+       "They need more water.": "blames-the-paint"
+      }
+     },
+     {
+      "id": "water",
+      "show": "The rinse water is dark brown. You rinse the brush in it and paint a yellow sun.",
+      "a": "It looks dull and a bit brown.",
+      "no": {
+       "Clean, since water has no color.": "forgets-the-water",
+       "Brighter than before.": "forgets-the-water"
+      }
+     },
+     {
+      "id": "back",
+      "show": "You mixed too much blue into the orange. It is brown now. You want clean orange.",
+      "a": "Start fresh with a new orange.",
+      "no": {
+       "Add orange until the brown is gone.": "thinks-paint-can-be-unmixed",
+       "Stir in more blue.": "thinks-paint-can-be-unmixed"
+      }
+     },
+     {
+      "id": "order",
+      "show": "You need a pale blue. There is a big heap of white and a big heap of dark blue.",
+      "a": "A dot of blue into white.",
+      "no": {
+       "A dot of white into blue.": "starts-from-the-dark",
+       "Both the same amount, then see.": "starts-from-the-dark"
+      }
+     },
+     {
+      "id": "five",
+      "show": "A green looks nearly right. You add brown, then purple, then red, then gray.",
+      "a": "A dark, dull brown or gray.",
+      "no": {
+       "A green with more sparkle.": "more-is-brighter",
+       "The same green as before.": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "lighter",
+      "show": "You add white to a dark green.",
+      "a": "It gets lighter.",
+      "no": {
+       "It gets darker, like all mixtures.": "thinks-mixing-always-darkens",
+       "It turns yellow.": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "need",
+      "show": "A leaf is yellow-green. Your green is right in lightness, but too blue.",
+      "a": "A little yellow.",
+      "no": {
+       "A little blue.": "does-not-know-it-yet",
+       "A little red and purple.": "more-is-brighter"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "five-steps-to-a-match",
+   "can": "match",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "goal": "a green leaf from a plant you know is safe",
+      "tip": "most leaves need yellow and a little of an opposite, such as red; green from blue and yellow alone is often too bright"
+     },
+     {
+      "goal": "a scrap of brown cardboard",
+      "tip": "orange with a little blue, then white, is one way"
+     },
+     {
+      "goal": "a gray-blue sock or a gray-blue scrap of cloth",
+      "tip": "blue with a little orange, then white, is one way"
+     }
+    ]
+   },
+   "materials": "{goal} | washable paint: red, yellow, blue, white | a white plate | a brush, water, a cloth | scraps of white paper",
+   "setup": "lay the goal beside the plate, in daylight",
+   "ask": "say: you have five steps. before each one, say what is missing: lighter, darker, more toward yellow, red or blue, or duller | after each step a dab on a scrap; let it dry, hold it beside the goal | keep the dabs in a row | for you: {tip} | ask at the end: which step helped most? which one led you away?",
+   "watch": [
+    {
+     "see": "names what is missing before dipping",
+     "means": "mixes with a plan",
+     "next": "try again with four steps"
+    },
+    {
+     "see": "adds a big heap at once",
+     "means": "may not know how strong a color is",
+     "next": "say: as much as a grain of rice"
+    },
+    {
+     "see": "it gets browner with every step",
+     "means": "too many different hues came in",
+     "next": "start fresh from the dab that was nearest"
+    },
+    {
+     "see": "stops early and is content",
+     "means": "near enough is fine",
+     "next": "ask: hold it farther away. can you still tell them apart?"
+    }
+   ],
+   "safety": "paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | leaf: only from a plant you know is safe, none from climbing plants on trunks; not in the mouth; wash hands after | wash hands after"
+  },
+  {
+   "id": "the-last-yellow",
+   "can": "plate",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pic": "a sun over a dark sea"
+     },
+     {
+      "pic": "a yellow bird in a green tree"
+     },
+     {
+      "pic": "yellow windows in a blue house"
+     }
+    ]
+   },
+   "materials": "washable paint: yellow, red, blue, white | two white plates | paper | a brush, water, a cloth",
+   "setup": "plate one: four heaps close together in the middle. plate two: your child decides where the heaps go so that they stay clean",
+   "ask": "your child paints {pic} from plate one, then the same from plate two; about five minutes each | say: now the last stroke: a clean yellow from each plate, on one sheet | compare the two yellows and the two plates | ask: what made the difference? what would you tell somebody who starts tomorrow? | one good way: colors on the edge with gaps, the same order each time, the middle free, yellow far from blue",
+   "watch": [
+    {
+     "see": "the second yellow is cleaner and your child says why",
+     "means": "sees that order keeps color clean",
+     "next": "ask: what about the water? hold both jars up"
+    },
+    {
+     "see": "both yellows are clean",
+     "means": "worked carefully on both",
+     "next": "ask: which plate made that easier?"
+    },
+    {
+     "see": "both are dirty",
+     "means": "may be the brush or the water",
+     "next": "wipe the brush on a white cloth before the yellow; does it leave color?"
+    }
+   ],
+   "safety": "paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands after"
+  },
+  {
+   "id": "mud-has-a-job",
+   "can": "mud",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "use": "tree bark"
+     },
+     {
+      "use": "wet stones"
+     },
+     {
+      "use": "an old brick wall"
+     }
+    ]
+   },
+   "materials": "washable paint in at least four colors, and white | a plate | paper | a brush, water",
+   "setup": "say: mix a really muddy color on purpose. what will you put in?",
+   "ask": "ask: can you get the first color back? try for one minute | answer: no; the grains of color are mixed and stay mixed | then split the mud into three heaps: add white to one, a little blue to one, a little red to one | say: paint {use} with them | last: one stroke of a clean, bright color beside it | ask: how does the bright one look next to the mud?",
+   "watch": [
+    {
+     "see": "says that the mud has different kinds",
+     "means": "sees color in dull tones",
+     "next": "ask: which one is nearer to blue, which nearer to red?"
+    },
+    {
+     "see": "says the bright color looks brighter beside the mud",
+     "means": "many people see that",
+     "next": "ask: how could you use it in your next picture?"
+    },
+    {
+     "see": "keeps adding paint to rescue it",
+     "means": "hopes that it can be undone",
+     "next": "set a small clean heap beside it: which one took less paint?"
+    },
+    {
+     "see": "will not make mud",
+     "means": "may have been told it is wrong",
+     "next": "make it yourself and let your child choose the job"
+    }
+   ],
+   "safety": "paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands after"
+  }
+ ],
+ "left_out": {
+  "warm and cool kinds of each color": "color-temperature",
+  "mixing by counted spoonfuls": "color-mixing",
+  "strong and weak paints, steps mixed ahead": "color-palette-mixing"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Color_mixing",
+  "https://goldenartistcolors.com/justpaint/limited-palettes-a-color-mixing-approach/",
+  "https://www.cpsc.gov/s3fs-public/5015.pdf",
+  "https://acmiart.org/classroom-art-materials-safety",
+  "https://rmit.pressbooks.pub/colourtheory1/chapter/mixing-paint-pigments/ (summary only)"
+ ]
+}

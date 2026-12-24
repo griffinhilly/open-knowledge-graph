@@ -1,0 +1,543 @@
+{
+ "topic": "earthquakes-basics",
+ "understand": {
+  "cause": "rock on both sides of a crack (a fault) is pushed for years; friction holds it; then it slips all at once, and waves run out through the ground",
+  "plates": "most earthquakes happen near the edges of the plates, but they can happen anywhere",
+  "often": "small ones happen all the time and are not felt",
+  "ground": "the sides of a fault slide past each other; the ground does not open and close to swallow people; landslides can leave cracks",
+  "predict": "nobody can say the day; experts can say where strong ones are likely; animals and weather do not tell",
+  "safe": "drop, cover, hold on; stay where you are, do not run out; no doorway; by the sea go to high ground as soon as the shaking stops"
+ },
+ "can": {
+  "act": {
+   "claim": "recognize",
+   "does": "knows what to do and what not to do"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "gives reasons for cause, place and danger"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "feels how pulling slowly gives a sudden jump"
+  },
+  "build": {
+   "claim": "transfer",
+   "does": "changes a tower so that it stands a shake better"
+  },
+  "drill": {
+   "claim": "produce",
+   "does": "finds the safest place in each room and practices"
+  }
+ },
+ "errors": {
+  "does-not-see-the-falling-things": {
+   "looks": "stays near things that can fall",
+   "suggests": "may think of the ground only, not of what stands on it",
+   "next": "look around the room: what could fall there?"
+  },
+  "misses-a-safe-move": {
+   "looks": "takes a safe move for a wrong one",
+   "suggests": "may not have heard of it yet",
+   "next": "talk through why it helps, then act it out"
+  },
+  "thinks-it-can-be-foretold": {
+   "looks": "thinks somebody can tell the day",
+   "suggests": "one hears it often after an earthquake",
+   "next": "say: experts tell where and how often, not when"
+  },
+  "thinks-only-far-away-or-rare": {
+   "looks": "thinks earthquakes are rare, or happen in one country only",
+   "suggests": "only the big ones get into the news",
+   "next": "look at a map of today's earthquakes together"
+  },
+  "thinks-running-out-is-best": {
+   "looks": "wants to run outside, or to use stairs or the elevator, while it shakes",
+   "suggests": "the wish to get out is strong; but most people are hurt by things that fall, often near walls and doors",
+   "next": "practice: drop, cover, hold on, and count to 60"
+  },
+  "thinks-the-ground-opens": {
+   "looks": "thinks the ground opens and swallows people",
+   "suggests": "films show it that way",
+   "next": "rub two books past each other: is there a hole?"
+  },
+  "thinks-the-shaking-starts-everywhere": {
+   "looks": "does not see that waves run out from one place",
+   "suggests": "may think the whole earth shakes at once",
+   "next": "drop a pebble into a bowl of water: where are the rings strongest?"
+  },
+  "thinks-weather-or-wind-does-it": {
+   "looks": "blames weather, wind or something hollow below",
+   "suggests": "a very old idea",
+   "next": "say: it starts many miles down, where no weather reaches"
+  },
+  "trusts-the-doorway": {
+   "looks": "wants to stand in a doorway",
+   "suggests": "old advice, from the time of clay brick houses",
+   "next": "say: in a house of today the doorway is no stronger, and the door can hit you"
+  },
+  "waits-to-see-the-wave": {
+   "looks": "wants to look at the sea after a strong shake",
+   "suggests": "may not know that a big wave can follow",
+   "next": "say: long or strong shaking by the sea means go up high right away"
+  }
+ },
+ "lines": {
+  "quake-move": "there is an earthquake. is this a good move?",
+  "quake-move.good": "it keeps you low and covered, or away from what can fall or flood",
+  "quake-move.bad": "it brings you close to things that can fall, trap you, burn or flood",
+  "quake-why.stuck": "what happened?",
+  "quake-why.stuck.why": "friction held the rock while the push went on; then it slipped all at once",
+  "quake-why.hot-day": "what is right?",
+  "quake-why.hot-day.why": "earthquakes start miles down, where it makes no difference if the sun shines",
+  "quake-why.date": "what do you think?",
+  "quake-why.date.why": "no method can tell the day; experts only say how likely one is in the coming years",
+  "quake-why.hole": "what is wrong with this?",
+  "quake-why.hole.why": "without rock pressing on rock there would be no earthquake; the danger is falling things",
+  "quake-why.today": "how many were there in the world today?",
+  "quake-why.today.why": "instruments record a great many every day",
+  "quake-why.two-towns": "where does it shake more?",
+  "quake-why.two-towns.why": "waves get weaker on their way; soft ground can make them stronger again, so the ground counts too",
+  "quake-why.after": "what is this, most likely?",
+  "quake-why.after.why": "after a big slip the rock settles with smaller slips, for days or longer; drop, cover and hold on again",
+  "quake-why.hurt": "what hurts them most often?",
+  "quake-why.hurt.why": "so get under something strong, and stay away from shelves and windows",
+  "quake-why.where": "what lies along these lines?",
+  "quake-why.where.why": "there the plates rub, push or part; a few dots lie far from any edge"
+ },
+ "tasks": [
+  {
+   "id": "good-move-bad-move",
+   "can": "act",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "quake-move",
+    "groups": {
+     "good": "a good move",
+     "bad": "a bad move"
+    },
+    "items": [
+     {
+      "t": "Drop to your hands and knees.",
+      "g": "good",
+      "e": {
+       "bad": "misses-a-safe-move"
+      }
+     },
+     {
+      "t": "Crawl under a strong table.",
+      "g": "good",
+      "e": {
+       "bad": "misses-a-safe-move"
+      }
+     },
+     {
+      "t": "Hold on to the table leg until it stops.",
+      "g": "good",
+      "e": {
+       "bad": "misses-a-safe-move"
+      }
+     },
+     {
+      "t": "In bed: stay, face down, pillow over your neck.",
+      "g": "good",
+      "e": {
+       "bad": "misses-a-safe-move"
+      }
+     },
+     {
+      "t": "Outdoors: go to an open place, then drop.",
+      "g": "good",
+      "e": {
+       "bad": "misses-a-safe-move"
+      }
+     },
+     {
+      "t": "No table: crouch by an inside wall, arms over your neck.",
+      "g": "good",
+      "e": {
+       "bad": "misses-a-safe-move"
+      }
+     },
+     {
+      "t": "In a wheelchair: lock the wheels, bend, cover your neck.",
+      "g": "good",
+      "e": {
+       "bad": "misses-a-safe-move"
+      }
+     },
+     {
+      "t": "By the sea: go uphill as soon as it stops.",
+      "g": "good",
+      "e": {
+       "bad": "misses-a-safe-move"
+      }
+     },
+     {
+      "t": "Run out of the house while it shakes.",
+      "g": "bad",
+      "e": {
+       "good": "thinks-running-out-is-best"
+      }
+     },
+     {
+      "t": "Upstairs: take the elevator down.",
+      "g": "bad",
+      "e": {
+       "good": "thinks-running-out-is-best"
+      }
+     },
+     {
+      "t": "No table: stand in a doorway.",
+      "g": "bad",
+      "e": {
+       "good": "trusts-the-doorway"
+      }
+     },
+     {
+      "t": "In a shop: stand between the high shelves.",
+      "g": "bad",
+      "e": {
+       "good": "does-not-see-the-falling-things"
+      }
+     },
+     {
+      "t": "Outdoors: lean on the wall of a house.",
+      "g": "bad",
+      "e": {
+       "good": "does-not-see-the-falling-things"
+      }
+     },
+     {
+      "t": "Wait under a street lamp and its wires.",
+      "g": "bad",
+      "e": {
+       "good": "does-not-see-the-falling-things"
+      }
+     },
+     {
+      "t": "Indoors: go to the window to look out.",
+      "g": "bad",
+      "e": {
+       "good": "does-not-see-the-falling-things"
+      }
+     },
+     {
+      "t": "By the sea: go down to watch the water.",
+      "g": "bad",
+      "e": {
+       "good": "waits-to-see-the-wave"
+      }
+     },
+     {
+      "t": "In a car: the driver stops in an open place.",
+      "g": "good",
+      "e": {
+       "bad": "misses-a-safe-move"
+      }
+     },
+     {
+      "t": "Stay low until the shaking stops.",
+      "g": "good",
+      "e": {
+       "bad": "misses-a-safe-move"
+      }
+     },
+     {
+      "t": "In bed: jump up and run for the door.",
+      "g": "bad",
+      "e": {
+       "good": "thinks-running-out-is-best"
+      }
+     },
+     {
+      "t": "Lie down next to a big window.",
+      "g": "bad",
+      "e": {
+       "good": "does-not-see-the-falling-things"
+      }
+     }
+    ]
+   },
+   "items": 12
+  },
+  {
+   "id": "why-does-it-shake",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "quake-why",
+    "items": [
+     {
+      "id": "stuck",
+      "a": "The stuck rock slipped at last.",
+      "no": {
+       "A storm blew through a cave far below.": "thinks-weather-or-wind-does-it",
+       "A hollow place fell in.": "thinks-weather-or-wind-does-it"
+      },
+      "show": "Two huge blocks of rock are pushed past each other. For fifty years nothing moves. Then the ground shakes."
+     },
+     {
+      "id": "hot-day",
+      "a": "Weather has nothing to do with it.",
+      "no": {
+       "Heat makes the ground swell and crack.": "thinks-weather-or-wind-does-it",
+       "That is true, but only in summer.": "thinks-weather-or-wind-does-it"
+      },
+      "show": "It is hot and very still. A neighbor says: this is earthquake weather."
+     },
+     {
+      "id": "date",
+      "a": "Nobody can know that.",
+      "no": {
+       "It is true if enough people share the video.": "thinks-it-can-be-foretold",
+       "Dogs would know.": "thinks-it-can-be-foretold"
+      },
+      "show": "A video says: a strong earthquake will come next Tuesday at noon."
+     },
+     {
+      "id": "hole",
+      "a": "The two sides slide, not open.",
+      "no": {
+       "Nothing, that is what happens in every strong earthquake.": "thinks-the-ground-opens",
+       "The hole is too small.": "thinks-the-ground-opens"
+      },
+      "show": "In a film the ground opens in an earthquake, and a car falls in."
+     },
+     {
+      "id": "today",
+      "a": "Many, most too weak to feel",
+      "no": {
+       "None, or it would have been on the news": "thinks-only-far-away-or-rare",
+       "One at the most": "thinks-only-far-away-or-rare"
+      },
+      "show": "Nobody in your town has felt an earthquake this year."
+     },
+     {
+      "id": "two-towns",
+      "a": "In town A",
+      "no": {
+       "The same in both, since the whole Earth shakes": "thinks-the-shaking-starts-everywhere",
+       "In town B": "thinks-the-shaking-starts-everywhere"
+      },
+      "show": "Town A is close to the place where the rock slipped. Town B is far away, on the same kind of ground."
+     },
+     {
+      "id": "after",
+      "a": "An aftershock",
+      "no": {
+       "The ground closing up again": "thinks-the-ground-opens",
+       "A new storm": "thinks-weather-or-wind-does-it"
+      },
+      "show": "The big shaking is over. An hour later the ground shakes again, a little less."
+     },
+     {
+      "id": "hurt",
+      "a": "Things that fall or break",
+      "no": {
+       "Waves of hot air out of the ground": "thinks-weather-or-wind-does-it",
+       "Cracks": "thinks-the-ground-opens"
+      },
+      "show": "Most people who get hurt in earthquakes do not fall into anything."
+     },
+     {
+      "id": "where",
+      "a": "The edges of the plates",
+      "no": {
+       "The hottest places on Earth, with the least rain": "thinks-weather-or-wind-does-it",
+       "The coasts of all lands": "thinks-only-far-away-or-rare"
+      },
+      "show": "On a world map, thousands of dots show earthquakes. Most of them lie in long narrow lines."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "pull-until-it-jumps",
+   "can": "slip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "ground": "a towel",
+      "change": "put a second book on top. will the jumps get bigger or smaller?",
+      "res": "usually bigger: more weight means more friction, so more pull is stored before it slips"
+     },
+     {
+      "ground": "a carpet or a rug",
+      "change": "now pull it over a smooth table instead. what changes?",
+      "res": "it slips more easily, with small jumps or none: less friction"
+     },
+     {
+      "ground": "a yoga mat or a rubber bath mat",
+      "change": "lay a sheet of paper under the book. what changes?",
+      "res": "it slides sooner and more smoothly: less friction"
+     }
+    ]
+   },
+   "materials": "a heavy book | string and one strong rubber band | {ground} | tape",
+   "setup": "an adult ties the string round the book, and the rubber band to the string, for a handle | lay the book on {ground} | put a strip of tape beside it to mark the start",
+   "ask": "say: the book is a piece of the Earth's crust, and your hand is the slow push of the plates | pull very slowly and steadily, always at the same speed | ask before: will the book move as slowly as your hand? | usual result: it stays, the band gets longer, then the book jumps | ask: where was the push while nothing moved? | answer: stored in the stretched band, as in bent rock | then: {change} | usual result: {res} | ask: could you have told exactly when it would jump? | no, and nobody can for a real one",
+   "watch": [
+    {
+     "see": "says the band stores the pull until it slips",
+     "means": "may have the main idea",
+     "next": "ask: what is long, slow and quiet in the real Earth? and what is quick?"
+    },
+    {
+     "see": "the book glides without jumps",
+     "means": "too smooth or too light, or pulled too fast",
+     "next": "a heavier book, a rougher ground, a slower hand"
+    },
+    {
+     "see": "thinks the hand must jerk",
+     "means": "jerking hides the point",
+     "next": "pull together, hand on hand, as slowly as you can"
+    },
+    {
+     "see": "asks what pushes the real plates",
+     "means": "a good question",
+     "next": "say: the hot rock below moves very slowly, and heavy old plate edges sink and pull"
+    }
+   ],
+   "safety": "rubber band: near no face or eye; an adult checks it for cracks, and puts it away after | string never round a neck, put it away after | keep toes away from the book"
+  },
+  {
+   "id": "a-tower-that-stands",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "start": "a tall, thin tower",
+      "fix": "a wider foot, or a lower tower"
+     },
+     {
+      "start": "a tower with the heaviest thing on top",
+      "fix": "the heavy thing at the bottom"
+     },
+     {
+      "start": "a table made of four paper rolls with a book on top",
+      "fix": "paper strips taped slantwise from roll to roll, or shorter rolls"
+     }
+    ]
+   },
+   "materials": "a tray or a baking sheet | things to build with: blocks, small boxes, paper rolls, tape",
+   "setup": "build {start} on the tray, no higher than your child's knee | shake: slide the tray to and fro, a hand's width, and count ten",
+   "ask": "ask: will it stand ten shakes? where will it break first? point to your bet | shake | then say: change one thing only, and test again with the same shake | what often helps: {fix} | ask: which change helped most? how do you know? | then ask: what stands high and thin in our home, and could fall? tell me, and I will fasten it",
+   "watch": [
+    {
+     "see": "changes one thing at a time and keeps the shake the same",
+     "means": "tests fairly, as engineers do",
+     "next": "ask: does it stand a slow, wide shake as well as a quick, small one? | not always: buildings have the same trouble"
+    },
+    {
+     "see": "changes everything at once",
+     "means": "wants it to stand",
+     "next": "ask: now which change was it that helped?"
+    },
+    {
+     "see": "it never falls",
+     "means": "a good builder, or a gentle shake",
+     "next": "a wider shake, or two more floors"
+    },
+    {
+     "see": "makes it stiff with a lot of tape",
+     "means": "helps up to a point",
+     "next": "say: some tall buildings are made to bend a little on purpose"
+    }
+   ],
+   "safety": "build with light things; nothing of glass, nothing higher than the knee | no climbing on furniture; only an adult moves or fastens shelves | small blocks: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "where-do-we-drop",
+   "can": "drill",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "room": "the kitchen",
+      "spot": "under a strong table, away from the stove and the cupboards",
+      "risk": "pots, glass, the stove; if something is cooking, you turn it off, and only if it can be done at once"
+     },
+     {
+      "room": "the bedroom",
+      "spot": "in bed: stay, face down, pillow over head and neck; out of bed: beside an inside wall",
+      "risk": "shelves and pictures over the bed, windows"
+     },
+     {
+      "room": "the living room",
+      "spot": "under a table, or on the floor by an inside wall, arms over head and neck",
+      "risk": "a television, bookshelves, windows, lamps"
+     },
+     {
+      "room": "a shop or another place away from home",
+      "spot": "low, beside something strong or a full cart, arms over head and neck, away from high shelves",
+      "risk": "things on shelves, signs and lamps that hang"
+     }
+    ]
+   },
+   "materials": "nothing",
+   "setup": "a calm drill, as one does for fire | go to {room}, or think of it | say: strong earthquakes are rare in most places, and it is good to know what to do",
+   "ask": "say: look round. what could fall here? | look for: {risk} | ask: where would you drop? | a good place: {spot} | then practice: drop, cover head and neck, hold on, and count slowly to 30 | change roles: your child calls, and you drop | then ask: when it is over, what next? | look out for broken glass, leave a damaged house with a grown-up, be ready for smaller shakes; by the sea go to high ground at once",
+   "watch": [
+    {
+     "see": "drops, covers and holds on by itself",
+     "means": "knows what to do; a drill makes it quick",
+     "next": "try it in another room without a word of help"
+    },
+    {
+     "see": "runs for the door",
+     "means": "the first wish of nearly everybody",
+     "next": "ask: what could fall on the way? | then practice again"
+    },
+    {
+     "see": "is frightened",
+     "means": "natural",
+     "next": "say: we practice so that our bodies know it; you are safe now | stop, and do something nice; try again another day"
+    },
+    {
+     "see": "cannot kneel or crawl",
+     "means": "many people cannot",
+     "next": "a version that fits: sit or stay in the wheelchair, lock the wheels, bend forward, arms over head and neck"
+    }
+   ],
+   "safety": "clear the floor; no jumping from beds | this is a drill, not a full plan: follow the advice for your place"
+  }
+ ],
+ "left_out": {
+  "numbers on the scale": "a later topic",
+  "pictures of damage": "can frighten",
+  "names of plate edges": "covered by tectonic-boundaries",
+  "safety kit for the family": "in the lesson, as an adult's task"
+ },
+ "sources": [
+  "https://www.usgs.gov/programs/earthquake-hazards/earthquake-facts-earthquake-fantasy",
+  "https://www.ready.gov/earthquakes",
+  "https://serc.carleton.edu/NAGTWorkshops/intro/misconception_list.html"
+ ]
+}

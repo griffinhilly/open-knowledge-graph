@@ -1,0 +1,194 @@
+{
+ "title": "Taking shapes apart",
+ "intro": "Your child is learning that one shape can be taken apart in many ways, and that where the cut goes decides which shapes come out. A shape can also hold smaller shapes inside it.",
+ "errors": {},
+ "tasks": {
+  "what-will-fall-out": {
+   "title": "What shapes come out",
+   "materials": "A pencil, scissors for you, a spare sheet of paper and {shape}.",
+   "setup": "Draw the cutting line: {line}.",
+   "say": "\"When I cut along this line, what shapes will I have?\" Your child may tell you, draw them or show with fingers. Then you cut. Turn the pieces about, name them and put them back together the way they were. The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Tells or draws the right shapes before the cut.",
+     "means": "Your child may see the pieces while they are still together.",
+     "next": "Ask, \"Where else could we cut it? What would we get then?\""
+    },
+    {
+     "see": "{slip}.",
+     "means": "{slipm}.",
+     "next": "Put a finger on one side of the line and trace all around that part."
+    },
+    {
+     "see": "Tells only the number: two.",
+     "means": "That is true, and it is half of the answer.",
+     "next": "Ask, \"Two what? How many corners has each?\""
+    },
+    {
+     "see": "Names the pieces by what they look like, such as a roof or a slide.",
+     "means": "Your child sees the shape and is using their own words.",
+     "next": "Ask, \"How many sides has your roof?\""
+    },
+    {
+     "see": "Cannot put the pieces back.",
+     "means": "The way back can be harder.",
+     "next": "Lay one piece in place. The cut edges go together."
+    }
+   ],
+   "safety": "You do the cutting and put the scissors out of reach after. Small paper pieces are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "half of a paper square with 6-inch sides, cut from corner to corner; long side at the bottom": "half of a paper square with 6-inch sides, cut from corner to corner, with the long side at the bottom",
+    "two squares; a child who says two rectangles is right too, as squares are a kind of rectangle": "two squares. Two rectangles is right too, because squares are a kind of rectangle",
+    "says two squares": "Says two squares",
+    "says two triangles": "Says two triangles",
+    "says two rectangles": "Says two rectangles",
+    "says two squares or two rectangles": "Says two squares or two rectangles",
+    "may think that pieces look like the whole": "Your child may think that pieces look like the whole",
+    "may be thinking of another cut": "Your child may be thinking of another cut",
+    "may be thinking of the straight-down line only": "Your child may be thinking of the straight-down line only"
+   }
+  },
+  "you-place-the-cut": {
+   "title": "You place the cut",
+   "materials": "Two or three of these, all the same: {shape}. A drinking straw or a pencil to show the cut. Scissors for you.",
+   "setup": "Put one shape flat in front of your child with the straw beside it. The straw is the cutting line, and the cut goes on to the edge at both ends.",
+   "say": "\"I need {want}. One straight cut. Lay the straw where I should cut.\" Wait until your child says they are ready. Cut just there, even if it will not work. Ask, \"Is that what I ordered?\" Cuts that work: {where}.",
+   "watch": [
+    {
+     "see": "Places the straw, checks by looking, then says ready.",
+     "means": "Your child may see the pieces before the cut.",
+     "next": "Ask, \"Is there another place that would work too?\""
+    },
+    {
+     "see": "Gets other pieces.",
+     "means": "Now there is something to learn from. {else}.",
+     "next": "Keep the pieces beside a new shape, move the straw and try again."
+    },
+    {
+     "see": "Moves the straw about and asks each time.",
+     "means": "Your child is testing in their mind.",
+     "next": "Wait, then ask, \"What would we get from there?\""
+    },
+    {
+     "see": "Holds back because the cut cannot be undone.",
+     "means": "Your child wants to be right.",
+     "next": "Say, \"We have more paper. Wrong cuts teach us.\""
+    }
+   ],
+   "safety": "You do the cutting and put the scissors out of reach after. The straw and small paper pieces are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "from one corner to the corner across from it; two ways": "from one corner to the corner across from it, which can be done two ways",
+    "a cut in the middle makes them the same size; a slanted cut leaves slanted sides": "A cut in the middle makes them the same size, and a slanted cut leaves slanted sides",
+    "corner to corner gives two triangles; cutting off a corner leaves five sides": "Corner to corner gives two triangles, and cutting off a corner leaves five sides",
+    "a cut that misses all the corners leaves a shape with four sides": "A cut that misses all the corners leaves a shape with four sides",
+    "a cut through a corner gives two triangles": "A cut through a corner gives two triangles",
+    "a cut from a corner that misses the far corner gives one triangle and one shape with four sides; a cut between opposite sides gives two shapes with four sides": "A cut from a corner that misses the far corner gives one triangle and one shape with four sides. A cut between opposite sides gives two shapes with four sides"
+   }
+  },
+  "two-cuts-how-many": {
+   "title": "Two cuts, how many",
+   "materials": "2 straws or 2 lengths of dry spaghetti, and {thing}. The straws or spaghetti need to be longer than it is wide.",
+   "setup": "Lay it flat on the table with the straws or spaghetti beside it. These are the cuts, and both go all the way across.",
+   "say": "\"Two straight cuts, and I want {n} pieces. Where do they go?\" Your child lays down both cuts. Count the pieces together, with a finger in each. Then make the real cuts: {do}. Ask, \"Could two cuts make {m}?\" The answer: {how}, and {how2}.",
+   "watch": [
+    {
+     "see": "Lays them so that it works and can say why.",
+     "means": "Your child may see what crossing does.",
+     "next": "Ask, \"Can two cuts ever make five?\" They cannot. Four is the most."
+    },
+    {
+     "see": "Says two cuts make two pieces.",
+     "means": "A sensible idea: two and two.",
+     "next": "Lay one straw and ask, \"How many?\" Then lay the second."
+    },
+    {
+     "see": "Lays the straws by trying and counting.",
+     "means": "That is a good way to find out.",
+     "next": "Ask, \"What did you change to get {n}?\""
+    },
+    {
+     "see": "Puts both straws in the same place, or not all the way across.",
+     "means": "Your child may not have the rule of the game yet.",
+     "next": "Say, \"Each cut goes from edge to edge, in its own place.\""
+    }
+   ],
+   "safety": "Straws, spaghetti and small pieces are a choking risk for a child under 3 or one who mouths things. {care}",
+   "values": {
+    "adult cuts it": "you cut it",
+    "adult cuts it with a table knife": "you cut it with a table knife",
+    "child presses the edge of a ruler down along each straw": "your child presses the edge of a ruler down along each straw",
+    "adult cuts it: scissors are for the adult": "Only you use the scissors.",
+    "table knife: adult only; check for allergy, sit down to eat, small bites": "Only you use the table knife. Check for allergy, have your child sit down to eat and give small bites.",
+    "playdough: from a shop, or a recipe that cooks the dough; never dough made with raw flour: it can carry germs and hands go to mouths; not for eating; many contain wheat: check for allergy; keep from pets (salt)": "Use playdough from a shop, or a recipe that cooks the dough. Never use dough made with raw flour: it can carry germs, and hands go to mouths. Playdough is not for eating. Many kinds contain wheat, so check for allergy. Keep it away from pets because of the salt."
+   }
+  },
+  "shapes-hiding-in-shapes": {
+   "title": "Shapes hiding inside",
+   "materials": "Paper, a pencil and crayons in a few colors.",
+   "setup": "Draw this, bigger than a hand: {drawn}.",
+   "say": "\"How many {kind} can you find in here? Run a finger around each one.\" Tell your child that small ones can go together to make a bigger one. Your child draws around each new one in another color, or on a new copy. The answer is {n}: {list}.",
+   "watch": [
+    {
+     "see": "Finds bigger ones made of small ones.",
+     "means": "Your child may see parts and whole at the same time.",
+     "next": "Draw one more line together and count again."
+    },
+    {
+     "see": "Finds only the smallest ones: {small}.",
+     "means": "This is very common, as each line looks like a wall.",
+     "next": "Trace around two that lie side by side and ask, \"What shape is that?\""
+    },
+    {
+     "see": "Counts the same one twice.",
+     "means": "It is hard to keep track.",
+     "next": "Make a mark or a small copy for each one found."
+    },
+    {
+     "see": "{miss}.",
+     "means": "{missm}.",
+     "next": "{missn}."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "2 small ones and the whole; squares count too": "2 small ones and the whole. Squares count too",
+    "4 small ones, 4 made of two side by side or one above the other, and the whole; squares count too": "4 small ones, 4 made of two side by side or one above the other, and the whole. Squares count too",
+    "forgets the whole outside shape": "Forgets the whole outside shape",
+    "counts the whole outside too": "Counts the whole outside too",
+    "may be looking only inside": "Your child may be looking only inside",
+    "it is a shape, but not one of these": "It is a shape, but not one of these",
+    "run a finger round the very outside": "Run a finger around the very outside",
+    "ask: how many sides has the outside one? four: a square": "Ask, \"How many sides has the outside one?\" It has four: it is a square"
+   }
+  },
+  "split-things-around-us": {
+   "title": "Split things around us",
+   "materials": "Nothing to gather.",
+   "setup": "Look {place} together. Show one of your own first.",
+   "say": "\"Can you find something that lines split into smaller shapes?\" You might suggest {eg}. For each one, ask, \"What is the big shape? Trace it in the air. What smaller shapes do the lines make?\" Many answers are right, so look at your own things.",
+   "watch": [
+    {
+     "see": "Tells the big shape and the small ones.",
+     "means": "Your child may hold the whole and the parts together.",
+     "next": "Ask, \"Which line would you take away, and what shapes are left then?\""
+    },
+    {
+     "see": "Tells only the small shapes.",
+     "means": "The parts stand out more.",
+     "next": "Step back and trace around the whole outside together."
+    },
+    {
+     "see": "Tells only the big shape.",
+     "means": "Your child may not take the lines for edges.",
+     "next": "Run a finger in the air along one line and ask, \"What is on each side of it?\""
+    },
+    {
+     "see": "Finds pieces with no easy name.",
+     "means": "Real things are like that.",
+     "next": "Count the sides together and make up a name."
+    }
+   ],
+   "safety": "Stay away from cars, driveways and the road. No climbing. Look at wall tiles near a stove only when it is cold. Check for allergy before anyone eats waffles or the foods in the pictures."
+  }
+ }
+}

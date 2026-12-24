@@ -1,0 +1,628 @@
+{
+ "topic": "regrouping-addition-trading-ones-for-tens",
+ "understand": {
+  "trade": "ten ones are one ten; when the ones make ten or more, bundle ten of them",
+  "little": "the little 1 on top is a real ten, not a reminder",
+  "fit": "only one digit fits in a place",
+  "same": "the amount stays the same, it is only packed in another way"
+ },
+ "can": {
+  "see": {
+   "claim": "recognize",
+   "does": "sees whether the ones make a new ten"
+  },
+  "add": {
+   "claim": "produce",
+   "does": "adds a one-digit and a two-digit number past a ten"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds what went wrong in a sum"
+  },
+  "trade": {
+   "claim": "produce",
+   "does": "trades ten ones for a ten with things"
+  },
+  "little": {
+   "claim": "explain",
+   "does": "shows what the little 1 stands for"
+  }
+ },
+ "errors": {
+  "misses-the-new-ten": {
+   "looks": "does not see that the ones make ten or more",
+   "suggests": "may look at the tens first",
+   "next": "cover the tens and add only the ones"
+  },
+  "overlooks-that-nothing-is-left": {
+   "looks": "says that some ones are left when there are none",
+   "suggests": "may think that a new ten always leaves ones",
+   "next": "count the ones: ten exactly"
+  },
+  "overlooks-the-rest": {
+   "looks": "says that no ones are left",
+   "suggests": "may stop at the ten",
+   "next": "ask: how many more than ten?"
+  },
+  "sees-a-ten-too-soon": {
+   "looks": "sees a new ten where the ones make less",
+   "suggests": "may look at the tens, or add wrong",
+   "next": "cover the tens and add only the ones"
+  },
+  "forgets-the-new-ten": {
+   "looks": "one ten too few",
+   "suggests": "may write the ones and leave the new ten out",
+   "next": "build the ones: is there a full ten in them? where did it go?"
+  },
+  "writes-both-digits": {
+   "looks": "writes 612 for 47 + 25",
+   "suggests": "may write all the ones, 12, in the ones place",
+   "next": "ask: how many tens are in those 12 ones?"
+  },
+  "other-sum": {
+   "looks": "takes away instead of adding, or adds instead of taking away",
+   "suggests": "may have read past the sign",
+   "next": "point to the sign and say aloud what it asks"
+  },
+  "misses-the-slip": {
+   "looks": "says that a wrong sum is right",
+   "suggests": "may look at the last digit only",
+   "next": "ask: about how much must it be?"
+  },
+  "takes-one-slip-for-the-other": {
+   "looks": "sees the slip, but names another",
+   "suggests": "may see that it is wrong, not why",
+   "next": "work out the ones first: what should stand there?"
+  },
+  "sees-a-slip-that-is-not-there": {
+   "looks": "finds a slip in a right sum",
+   "suggests": "may expect one every time",
+   "next": "work it out yourself first, then compare"
+  }
+ },
+ "lines": {
+  "ten": "Look at the ones. What happens?",
+  "ten.no": "the ones make nine or fewer, so they fit in the ones place",
+  "ten.even": "the ones make just ten: one new ten, and 0 in the ones place",
+  "ten.more": "the ones make more than ten: ten of them become a new ten, the rest stay",
+  "slip.p47": "Is it right? If not, what went wrong?",
+  "slip.p47.why": "7 and 5 make 12: 1 ten and 2; so 47 + 35 = 82",
+  "slip.p28": "Is it right? If not, what went wrong?",
+  "slip.p28.why": "8 and 6 make 14: 1 ten and 4; so 28 + 36 = 64",
+  "slip.p56": "Is it right? If not, what went wrong?",
+  "slip.p56.why": "6 and 7 make 13: 1 ten and 3; so 56 + 37 = 93",
+  "slip.p19": "Is it right? If not, what went wrong?",
+  "slip.p19.why": "9 and 4 make 13: 1 ten and 3; so 19 + 64 = 83",
+  "slip.p38": "Is it right? If not, what went wrong?",
+  "slip.p38.why": "8 and 5 make 13: 1 ten and 3; so 38 + 25 = 63",
+  "slip.p45": "Is it right? If not, what went wrong?",
+  "slip.p45.why": "5 and 9 make 14: 1 ten and 4; so 45 + 29 = 74",
+  "slip.p67": "Is it right? If not, what went wrong?",
+  "slip.p67.why": "7 and 8 make 15: 1 ten and 5; so 67 + 18 = 85",
+  "slip.p54": "Is it right? If not, what went wrong?",
+  "slip.p54.why": "4 and 8 make 12: 1 ten and 2; so 54 + 38 = 92",
+  "slip.p26": "Is it right? If not, what went wrong?",
+  "slip.p26.why": "6 and 8 make 14: 1 ten and 4; so 26 + 48 = 74",
+  "slip.p39": "Is it right? If not, what went wrong?",
+  "slip.p39.why": "9 and 3 make 12: 1 ten and 2; so 39 + 13 = 52",
+  "slip.p73": "Is it right? If not, what went wrong?",
+  "slip.p73.why": "3 and 9 make 12: 1 ten and 2; so 73 + 19 = 92",
+  "slip.p16": "Is it right? If not, what went wrong?",
+  "slip.p16.why": "6 and 7 make 13: 1 ten and 3; so 16 + 57 = 73"
+ },
+ "tasks": [
+  {
+   "id": "will-there-be-a-new-ten",
+   "can": "see",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "ten",
+    "groups": {
+     "no": "no new ten",
+     "even": "a new ten, no ones left",
+     "more": "a new ten and some ones left"
+    },
+    "items": [
+     {
+      "t": "34 + 52",
+      "g": "no",
+      "e": {
+       "even": "sees-a-ten-too-soon",
+       "more": "sees-a-ten-too-soon"
+      }
+     },
+     {
+      "t": "25 + 17",
+      "g": "more",
+      "e": {
+       "no": "misses-the-new-ten",
+       "even": "overlooks-the-rest"
+      }
+     },
+     {
+      "t": "46 + 24",
+      "g": "even",
+      "e": {
+       "no": "misses-the-new-ten",
+       "more": "overlooks-that-nothing-is-left"
+      }
+     },
+     {
+      "t": "61 + 38",
+      "g": "no",
+      "e": {
+       "even": "sees-a-ten-too-soon",
+       "more": "sees-a-ten-too-soon"
+      }
+     },
+     {
+      "t": "58 + 26",
+      "g": "more",
+      "e": {
+       "no": "misses-the-new-ten",
+       "even": "overlooks-the-rest"
+      }
+     },
+     {
+      "t": "33 + 47",
+      "g": "even",
+      "e": {
+       "no": "misses-the-new-ten",
+       "more": "overlooks-that-nothing-is-left"
+      }
+     },
+     {
+      "t": "72 + 17",
+      "g": "no",
+      "e": {
+       "even": "sees-a-ten-too-soon",
+       "more": "sees-a-ten-too-soon"
+      }
+     },
+     {
+      "t": "39 + 45",
+      "g": "more",
+      "e": {
+       "no": "misses-the-new-ten",
+       "even": "overlooks-the-rest"
+      }
+     },
+     {
+      "t": "15 + 65",
+      "g": "even",
+      "e": {
+       "no": "misses-the-new-ten",
+       "more": "overlooks-that-nothing-is-left"
+      }
+     },
+     {
+      "t": "80 + 16",
+      "g": "no",
+      "e": {
+       "even": "sees-a-ten-too-soon",
+       "more": "sees-a-ten-too-soon"
+      }
+     },
+     {
+      "t": "27 + 68",
+      "g": "more",
+      "e": {
+       "no": "misses-the-new-ten",
+       "even": "overlooks-the-rest"
+      }
+     },
+     {
+      "t": "51 + 29",
+      "g": "even",
+      "e": {
+       "no": "misses-the-new-ten",
+       "more": "overlooks-that-nothing-is-left"
+      }
+     },
+     {
+      "t": "43 + 36",
+      "g": "no",
+      "e": {
+       "even": "sees-a-ten-too-soon",
+       "more": "sees-a-ten-too-soon"
+      }
+     },
+     {
+      "t": "19 + 19",
+      "g": "more",
+      "e": {
+       "no": "misses-the-new-ten",
+       "even": "overlooks-the-rest"
+      }
+     },
+     {
+      "t": "74 + 16",
+      "g": "even",
+      "e": {
+       "no": "misses-the-new-ten",
+       "more": "overlooks-that-nothing-is-left"
+      }
+     },
+     {
+      "t": "92 + 5",
+      "g": "no",
+      "e": {
+       "even": "sees-a-ten-too-soon",
+       "more": "sees-a-ten-too-soon"
+      }
+     },
+     {
+      "t": "66 + 7",
+      "g": "more",
+      "e": {
+       "no": "misses-the-new-ten",
+       "even": "overlooks-the-rest"
+      }
+     },
+     {
+      "t": "38 + 2",
+      "g": "even",
+      "e": {
+       "no": "misses-the-new-ten",
+       "more": "overlooks-that-nothing-is-left"
+      }
+     },
+     {
+      "t": "55 + 44",
+      "g": "no",
+      "e": {
+       "even": "sees-a-ten-too-soon",
+       "more": "sees-a-ten-too-soon"
+      }
+     },
+     {
+      "t": "48 + 49",
+      "g": "more",
+      "e": {
+       "no": "misses-the-new-ten",
+       "even": "overlooks-the-rest"
+      }
+     },
+     {
+      "t": "22 + 58",
+      "g": "even",
+      "e": {
+       "no": "misses-the-new-ten",
+       "more": "overlooks-that-nothing-is-left"
+      }
+     },
+     {
+      "t": "60 + 30",
+      "g": "no",
+      "e": {
+       "even": "sees-a-ten-too-soon",
+       "more": "sees-a-ten-too-soon"
+      }
+     },
+     {
+      "t": "37 + 56",
+      "g": "more",
+      "e": {
+       "no": "misses-the-new-ten",
+       "even": "overlooks-the-rest"
+      }
+     },
+     {
+      "t": "41 + 49",
+      "g": "even",
+      "e": {
+       "no": "misses-the-new-ten",
+       "more": "overlooks-that-nothing-is-left"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "add-past-a-ten",
+   "can": "add",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "+",
+    "a": [
+     15,
+     79
+    ],
+    "b": [
+     4,
+     9
+    ],
+    "trades": [
+     1,
+     1
+    ],
+    "max": 99
+   },
+   "items": 8
+  },
+  {
+   "id": "find-the-slip",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "slip",
+    "items": [
+     {
+      "id": "p47",
+      "show": "47 + 35 = 72",
+      "a": "the new ten was left out",
+      "no": {
+       "all the ones stand in the ones place": "takes-one-slip-for-the-other",
+       "nothing, it is right": "misses-the-slip"
+      }
+     },
+     {
+      "id": "p28",
+      "show": "28 + 36 = 514",
+      "a": "all the ones stand in the ones place",
+      "no": {
+       "the new ten was left out": "takes-one-slip-for-the-other",
+       "nothing, it is right": "misses-the-slip"
+      }
+     },
+     {
+      "id": "p56",
+      "show": "56 + 37 = 93",
+      "a": "nothing, it is right",
+      "no": {
+       "the new ten was left out": "sees-a-slip-that-is-not-there",
+       "all the ones stand in the ones place": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "id": "p19",
+      "show": "19 + 64 = 713",
+      "a": "all the ones stand in the ones place",
+      "no": {
+       "the new ten was left out": "takes-one-slip-for-the-other",
+       "nothing, it is right": "misses-the-slip"
+      }
+     },
+     {
+      "id": "p38",
+      "show": "38 + 25 = 63",
+      "a": "nothing, it is right",
+      "no": {
+       "the new ten was left out": "sees-a-slip-that-is-not-there",
+       "all the ones stand in the ones place": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "id": "p45",
+      "show": "45 + 29 = 64",
+      "a": "the new ten was left out",
+      "no": {
+       "all the ones stand in the ones place": "takes-one-slip-for-the-other",
+       "nothing, it is right": "misses-the-slip"
+      }
+     },
+     {
+      "id": "p67",
+      "show": "67 + 18 = 85",
+      "a": "nothing, it is right",
+      "no": {
+       "the new ten was left out": "sees-a-slip-that-is-not-there",
+       "all the ones stand in the ones place": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "id": "p54",
+      "show": "54 + 38 = 82",
+      "a": "the new ten was left out",
+      "no": {
+       "all the ones stand in the ones place": "takes-one-slip-for-the-other",
+       "nothing, it is right": "misses-the-slip"
+      }
+     },
+     {
+      "id": "p26",
+      "show": "26 + 48 = 614",
+      "a": "all the ones stand in the ones place",
+      "no": {
+       "the new ten was left out": "takes-one-slip-for-the-other",
+       "nothing, it is right": "misses-the-slip"
+      }
+     },
+     {
+      "id": "p39",
+      "show": "39 + 13 = 42",
+      "a": "the new ten was left out",
+      "no": {
+       "all the ones stand in the ones place": "takes-one-slip-for-the-other",
+       "nothing, it is right": "misses-the-slip"
+      }
+     },
+     {
+      "id": "p73",
+      "show": "73 + 19 = 92",
+      "a": "nothing, it is right",
+      "no": {
+       "the new ten was left out": "sees-a-slip-that-is-not-there",
+       "all the ones stand in the ones place": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "id": "p16",
+      "show": "16 + 57 = 613",
+      "a": "all the ones stand in the ones place",
+      "no": {
+       "the new ten was left out": "takes-one-slip-for-the-other",
+       "nothing, it is right": "misses-the-slip"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "never-ten-single-ones",
+   "can": "trade",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 28,
+      "b": 7,
+      "o": 15,
+      "n": 35,
+      "n2": 42,
+      "tr": "trade again"
+     },
+     {
+      "a": 36,
+      "b": 8,
+      "o": 14,
+      "n": 44,
+      "n2": 52,
+      "tr": "trade again"
+     },
+     {
+      "a": 47,
+      "b": 6,
+      "o": 13,
+      "n": 53,
+      "n2": 59,
+      "tr": "no trade this time"
+     },
+     {
+      "a": 15,
+      "b": 5,
+      "o": 10,
+      "n": 20,
+      "n2": 25,
+      "tr": "no trade this time"
+     }
+    ]
+   },
+   "materials": "paper strips of ten squares and single squares, or bundles of ten toothpicks and loose ones | paper and pencil | blunt scissors, if you cut the strips",
+   "setup": "the rule of the bank: nobody may keep ten or more single ones | child lays out {a} in tens and ones",
+   "ask": "say: here are {b} more ones | ask: how many single ones do you have now? may you keep them all? | child trades ten ones for a ten | ask: how many tens and ones now? did you win or lose anything? | go on: add {b} again | answer: {o} ones, trade ten of them: {n} | with {b} more: {n2}, {tr}",
+   "watch": [
+    {
+     "see": "trades without being told",
+     "means": "may see ten ones as a ten",
+     "next": "ask: how many ones may stay at most?"
+    },
+    {
+     "see": "trades, but takes no ten for the ten ones",
+     "means": "may feel it as taking away",
+     "next": "say: give me ten, I give you a ten; is that fair?"
+    },
+    {
+     "see": "puts in more than ten ones for one ten",
+     "means": "may think that the ones have to go",
+     "next": "count out ten; what about the rest?"
+    },
+    {
+     "see": "works it out by going to the next ten first",
+     "means": "a good way too",
+     "next": "ask: how many did you need to fill the ten?"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down, if you cut the strips | toothpicks: a grown-up counts them out and in, not for running about | small pieces: choking risk for a child under 3 or one who mouths things; count them out and back in"
+  },
+  {
+   "id": "what-is-the-little-one",
+   "can": "little",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 28,
+      "b": 35,
+      "o": 13,
+      "r": 3,
+      "s": 63,
+      "w": 53
+     },
+     {
+      "a": 47,
+      "b": 26,
+      "o": 13,
+      "r": 3,
+      "s": 73,
+      "w": 63
+     },
+     {
+      "a": 39,
+      "b": 45,
+      "o": 14,
+      "r": 4,
+      "s": 84,
+      "w": 74
+     },
+     {
+      "a": 56,
+      "b": 18,
+      "o": 14,
+      "r": 4,
+      "s": 74,
+      "w": 64
+     }
+    ]
+   },
+   "materials": "paper strips of ten squares and single squares, or bundles of ten toothpicks and loose ones | paper and pencil | blunt scissors, if you cut the strips",
+   "setup": "write {a} and under it {b}, ones under ones; write the {r} below and a little 1 above the tens",
+   "ask": "ask: where does this little 1 come from? show it to me with strips and squares | ask: is it worth 1 or 10? | then: what would the answer be if we forgot it? how much would be lost? | child finishes the sum | answer: {o} ones are 1 ten and {r} ones; the little 1 is worth 10 | {s}; without it {w}, ten too few",
+   "watch": [
+    {
+     "see": "points to ten squares or a strip",
+     "means": "may see the little 1 as a real ten",
+     "next": "ask: could it ever be a little 2, with two numbers?"
+    },
+    {
+     "see": "says that you just have to write it",
+     "means": "may know the step, not the reason",
+     "next": "lay out the ones and bundle ten"
+    },
+    {
+     "see": "says that it is worth 1",
+     "means": "may read the digit, not the place",
+     "next": "ask: above which place does it stand?"
+    },
+    {
+     "see": "writes the little 1 somewhere else, or adds it in the head",
+     "means": "other ways of writing are fine",
+     "next": "ask: when do you add it?"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down, if you cut the strips | toothpicks: a grown-up counts them out and in, not for running about | small pieces: choking risk for a child under 3 or one who mouths things; count them out and back in"
+  }
+ ],
+ "left_out": {
+  "any two two-digit numbers": "addition-two-digit-regrouping-2nd",
+  "moving a few over to make a ten": "addition-mental-math-strategies-2nd"
+ },
+ "sources": [
+  "https://www.cpalms.org/PreviewStandard/Export/15286 (summary only)",
+  "https://www.oise.utoronto.ca/robertson/blog/using-clinical-interviews-uncover-students-place-value-misconceptions-2022-08-29"
+ ]
+}

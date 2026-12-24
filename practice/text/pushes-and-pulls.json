@@ -1,0 +1,164 @@
+{
+ "title": "Pushes and pulls",
+ "intro": "Your child is learning that a force is a push or a pull of one thing on another. It can start, stop or turn a thing, or change its shape, and still things have forces on them too.",
+ "errors": {
+  "mixes-the-changes": {
+   "means": "Two changes can come close together, or the words may be new.",
+   "next": "Act it out slowly. Ask, \"How was it before, and how after?\""
+  },
+  "runs-out-of-push": {
+   "means": "A ball looks as if it carried its push along, so your child may think it runs out.",
+   "next": "Roll it on a towel and then on a bare floor. Ask, \"Same push, so what differs?\""
+  },
+  "things-want": {
+   "means": "Saying a thing wants to stop or fall is a common way of talking.",
+   "next": "Ask, \"What is touching it or pulling it?\""
+  },
+  "no-motion-no-force": {
+   "means": "Most forces we notice make things move, so your child may miss this one.",
+   "next": "Press both palms together. Nothing moves. Ask, \"Do you feel it?\""
+  },
+  "only-people-push": {
+   "means": "We do most pushing ourselves, so your child may think only people or animals push.",
+   "next": "Ask, \"What does wind do to a door?\""
+  },
+  "more-stuff-same-push": {
+   "means": "Your child may look at the push only.",
+   "next": "Push an empty box, then the same box full of books."
+  }
+ },
+ "tasks": {
+  "what-did-the-force-change": {
+   "title": "What changed",
+   "about": "Your child says what a push or pull changed."
+  },
+  "find-the-push": {
+   "title": "Find the push",
+   "about": "Your child finds the push or pull behind an event."
+  },
+  "nothing-moves-who-pushes": {
+   "title": "Who is pushing",
+   "materials": "What the act needs, plus paper and pencil.",
+   "setup": "Your child does this: {act}. Count slowly to ten.",
+   "say": "\"Does anything move? Is there a push or a pull? Where do you feel it?\" Then, \"Draw it, with an arrow for each push or pull.\" One answer: {pushes}. \"What would happen if the chair, the wall or one hand stopped pushing or pulling?\"",
+   "watch": [
+    {
+     "see": "Draws two arrows that point against each other.",
+     "means": "Your child sees that still things can have forces on them.",
+     "next": "Ask, \"Which arrow shows the push on you, or on the bag? What gives that push?\""
+    },
+    {
+     "see": "Draws one arrow, for their own push.",
+     "means": "Most people find only this one.",
+     "next": "Ask, \"What does the wall, the chair or the Earth do?\""
+    },
+    {
+     "see": "Says there is no force, as nothing moves.",
+     "means": "This is the most common idea.",
+     "next": "Do it once more and ask, \"Where on your body do you feel something press or pull?\""
+    },
+    {
+     "see": "Says a wall or a chair cannot push.",
+     "means": "It does not look busy.",
+     "next": "Press on a soft cushion and feel it push back. A wall does that too, without being seen to give."
+    }
+   ],
+   "safety": "Use a firm wall, not a window or a door, and a chair that stands firmly. Pick a bag your child can hold with ease. Stop if anything hurts."
+  },
+  "same-push-other-floor": {
+   "title": "Same push, new floor",
+   "materials": "A toy car or a ball, a big book on a smaller one as a ramp, a coin or paper strip as a marker, {a} and {b}.",
+   "setup": "Put the ramp at the edge of {a}. Let the car go from the top, with no push.",
+   "say": "\"The ramp gives the same start each time. Where will it stop on {a}? Where on {b}?\" Put a marker at each guess. Try three times on each. Usually it stops much sooner on {b}. \"Why? Who pushed against it? What would a floor be like where it never stopped?\"",
+   "watch": [
+    {
+     "see": "Says the towel or carpet pushes or rubs against it.",
+     "means": "Your child has the slowing down as a force.",
+     "next": "Ask, \"And what slows it on the smooth floor?\" The floor, the wheels and the air, only less."
+    },
+    {
+     "see": "Says it had less push left, or ran out.",
+     "means": "This is a very common picture.",
+     "next": "Ask, \"The ramp was the same, so what was different?\""
+    },
+    {
+     "see": "Gives it a little push on the ramp.",
+     "means": "Your child wants it to go far.",
+     "next": "Ask, \"How do we know it was the floor and not your hand?\""
+    },
+    {
+     "see": "It runs off the table or hits a wall.",
+     "means": "There is too little room.",
+     "next": "Use a lower ramp."
+    }
+   ],
+   "safety": "Marker coins, small balls and loose toy wheels are a choking risk for a child under 3 or one who mouths things. Pick up the car and ball after, so nobody slips."
+  },
+  "move-it-my-way": {
+   "title": "Move it my way",
+   "materials": "A ball of crumpled paper, cardboard, a spoon, tape, a cloth, a tray and books.",
+   "setup": "Mark a start and an end on the table or floor, about as far apart as your arm is long.",
+   "say": "\"Get the paper ball from here to there. The rule: {rule}. Find three ways.\" After each: \"What pushed or pulled the ball? Which way did that force go?\" Ideas if stuck: {ideas}. Then your child makes a rule for you, and you do exactly what it allows.",
+   "watch": [
+    {
+     "see": "Names what did the pushing, such as the air, the cardboard or the book.",
+     "means": "Your child sees that things push, too.",
+     "next": "Ask, \"What stopped the ball at the end?\""
+    },
+    {
+     "see": "Mixes up a push and a pull.",
+     "means": "Some are hard to tell. A hook behind the ball pulls, and a finger behind it pushes.",
+     "next": "Ask, \"Does the force go toward the one who does it, or away?\""
+    },
+    {
+     "see": "Bends the rule in a clever way.",
+     "means": "That is good. It shows where the words are loose.",
+     "next": "Make the rule tighter together."
+    },
+    {
+     "see": "Says gravity did it when the tray is tilted.",
+     "means": "That is right, and not many think of it.",
+     "next": "Ask, \"Does gravity push or pull?\""
+    }
+   ],
+   "safety": "Blow in short goes and stop if dizzy. Pull the cloth only when nothing breakable or hot is on it."
+  }
+ },
+ "lines": {
+  "changed": "What does the push or pull do here? Tap one. Then tap the check mark.",
+  "changed.go": "It was still before, and now it moves.",
+  "changed.slow": "It was moving, and now it is slower or still.",
+  "changed.turn": "It was moving, and now it goes in another direction.",
+  "changed.shape": "It is bent, squashed or stretched.",
+  "force.grass": "Why does it stop? Tap one. Then tap the check mark.",
+  "force.grass.why": "Grass and air push against the ball the whole time. On a smooth floor it rolls much farther.",
+  "force.book": "Which forces act on it? Tap one. Then tap the check mark.",
+  "force.book.why": "Gravity pulls the book down and the table pushes it up just as hard, so it stays.",
+  "force.wall": "Is there a force? Tap one. Then tap the check mark.",
+  "force.wall.why": "A push is a push, whether or not the thing moves.",
+  "force.leaf": "What moves it? Tap one. Then tap the check mark.",
+  "force.leaf.why": "Wind is moving air, and it can push.",
+  "force.puck": "What keeps it going? Tap one. Then tap the check mark.",
+  "force.puck.why": "A moving thing goes on by itself until something slows it. Smooth ice hardly does.",
+  "force.rope": "Why not? Tap one. Then tap the check mark.",
+  "force.rope.why": "Two equal pulls in opposite directions balance.",
+  "force.cart": "What happens? Tap one. Then tap the check mark.",
+  "force.cart.why": "The same push changes the motion of a heavier thing less.",
+  "force.apple": "What pulls it down? Tap one. Then tap the check mark.",
+  "force.apple.why": "The pull of the Earth is called gravity. It needs no hand and no string.",
+  "force.ball-back": "What sent it back? Tap one. Then tap the check mark.",
+  "force.ball-back.why": "The ball pressed on the wall and the wall pushed back.",
+  "force.chair": "What keeps you from falling to the floor? Tap one. Then tap the check mark.",
+  "force.chair.why": "The Earth pulls you down and the chair pushes you up just as hard.",
+  "force.sled": "What is different? Tap one. Then tap the check mark.",
+  "force.sled.why": "The road rubs against the sled much more than the snow does.",
+  "force.truck": "What is different the second time? Tap one. Then tap the check mark.",
+  "force.truck.why": "On the same thing a bigger push makes a bigger change.",
+  "force.stream": "What moves it along? Tap one. Then tap the check mark.",
+  "force.stream.why": "Water that moves can push, just as wind can.",
+  "force.sponge": "Is there still a force? Tap one. Then tap the check mark.",
+  "force.sponge.why": "Let go, and it springs back. Your hand was pressing all the time.",
+  "force.up": "Why? Tap one. Then tap the check mark.",
+  "force.up.why": "Gravity pulls down the whole time: on the way up, at the top and on the way down."
+ }
+}

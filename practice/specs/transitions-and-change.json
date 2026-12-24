@@ -1,0 +1,473 @@
+{
+ "topic": "transitions-and-change",
+ "understand": {
+  "small": "a switch = one thing ends and another begins: play to lunch, home to school",
+  "big": "a big change = something in life becomes different for long: a move, a new baby, two homes, a new class, someone has died",
+  "feel": "a change can be exciting, sad, annoying or all of it at once | not liking it is no fault",
+  "helps": "knowing what comes next, a good stopping point, the same order each time, a small job on the way, somebody to go along",
+  "warning": "a warning such as five more minutes helps some children and not others | in a small diary study of 28 families with children of 1 to 5, screen time ended with more upset when it was announced two minutes before; routine and a natural end went better | minutes mean little to young children: one more slide is clearer",
+  "honest": "for big news: short, true words; say what stays the same and what you do not know yet; nothing you cannot be sure of",
+  "blame": "young children may think that they caused it: say that they did not, more than once"
+ },
+ "can": {
+  "end": {
+   "claim": "produce",
+   "does": "chooses a last thing and moves on, with help"
+  },
+  "plan": {
+   "claim": "explain",
+   "does": "reads a row of things as a plan and changes it when the plan changes"
+  },
+  "lead": {
+   "claim": "transfer",
+   "does": "helps somebody else to stop and switch"
+  },
+  "big": {
+   "claim": "explain",
+   "does": "tells what changes and what stays for a toy in a story"
+  },
+  "bye": {
+   "claim": "produce",
+   "does": "says goodbye to a place or thing in own way"
+  },
+  "news": {
+   "claim": "produce",
+   "does": "hears true news and asks, or not"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "one-last-thing",
+   "can": "end",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "the playground",
+      "last": "one more slide, then wave to it",
+      "next": "we walk home",
+      "job": "look out for three dogs or red things"
+     },
+     {
+      "where": "playing with blocks",
+      "last": "put the roof on and show it to me",
+      "next": "we eat",
+      "job": "carry the spoons to the table"
+     },
+     {
+      "where": "watching something",
+      "last": "watch to the end of this one, then press the button yourself",
+      "next": "we have a bath",
+      "job": "choose the towel"
+     },
+     {
+      "where": "at a friend's home",
+      "last": "put one toy to bed",
+      "next": "we put on shoes",
+      "job": "knock on the door three times from outside"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "soon you have to leave or stop: {where} | go to child, get down low, look at what child is doing first",
+   "ask": "say: we stop soon; what is your last thing? | an idea: {last} | wait while child does it | then: that was the last one; now {next} | give child something to do on the way: {job} | keep to it: no extra five, unless you say so before",
+   "watch": [
+    {
+     "see": "does the last thing and comes along",
+     "means": "a clear end may help today",
+     "next": "do it the same way next time"
+    },
+    {
+     "see": "wants one more, and one more",
+     "means": "the end is hard",
+     "next": "say: you want to stay; it is over for today; take a hand, start with the job"
+    },
+    {
+     "see": "cries or shouts, and comes with you",
+     "means": "may be sad that it is over; that is allowed",
+     "next": "say: it was so nice here; no need to cheer child up"
+    },
+    {
+     "see": "runs away or drops to the floor",
+     "means": "too much at once, or too tired",
+     "next": "keep child safe; few words; leave earlier next time, before child is worn out"
+    },
+    {
+     "see": "is badly upset at nearly every switch, most days",
+     "means": "worth a word with someone who knows children's health",
+     "next": "talk to child's doctor; tell them which switches go well"
+    }
+   ],
+   "safety": "near roads and water hold child's hand | no threat to leave child behind, not even as a joke"
+  },
+  {
+   "id": "plan-in-a-row",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "a bag, a ball, a plate",
+      "plan": "first shopping, then the park, then supper",
+      "change": "it is pouring with rain, no park today",
+      "fix": "take the ball away, or play with it indoors; shopping is over, and supper stays",
+      "extra": "nothing more"
+     },
+     {
+      "things": "a book, a shoe, a cup",
+      "plan": "first a story, then a walk to a friend, then a drink",
+      "change": "the friend is ill and stays in bed",
+      "fix": "take the shoe away, or walk somewhere else; the drink stays",
+      "extra": "nothing more"
+     },
+     {
+      "things": "a towel, a spoon, a pillow",
+      "plan": "first a bath, then supper, then bed",
+      "change": "a visitor comes to supper",
+      "fix": "put one more spoon beside the spoon; bed still comes last",
+      "extra": "a second spoon, put aside"
+     }
+    ]
+   },
+   "materials": "three things that stand for the plan: {things} | {extra} | a bowl for what is over",
+   "setup": "lay them in a row, first thing on the left | say: this is Pip's plan: {plan} | touch each",
+   "ask": "ask: what comes after the first one? | put the first one in the bowl: that is over | then say: oh, {change} | ask: how do we change the row? | child takes away, adds or moves things | then: what stays just as it was? | one way: {fix} | on another day do it with your own real plan",
+   "watch": [
+    {
+     "see": "changes the row and says what stays",
+     "means": "may see that a plan can change in one place",
+     "next": "ask: what will Pip think of that?"
+    },
+    {
+     "see": "puts everything in the bowl",
+     "means": "may think the whole plan is off",
+     "next": "say: only one thing is different; which ones can still happen?"
+    },
+    {
+     "see": "wants the old plan back",
+     "means": "may feel with Pip, or like it orderly",
+     "next": "say: Pip would like that too; then: what could Pip do about it?"
+    },
+    {
+     "see": "plays with the things",
+     "means": "they are nice to play with",
+     "next": "use drawings for the plan in place of real things"
+    }
+   ],
+   "safety": "things too big to swallow"
+  },
+  {
+   "id": "you-stop-me",
+   "can": "lead",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "busy": "drawing stripes",
+      "next": "lunch",
+      "need": "paper and a crayon"
+     },
+     {
+      "busy": "building a tower",
+      "next": "going out",
+      "need": "blocks or plastic cups"
+     },
+     {
+      "busy": "dancing to my song",
+      "next": "brushing teeth",
+      "need": "a clear floor"
+     },
+     {
+      "busy": "folding this pile of socks",
+      "next": "a story",
+      "need": "a pile of socks"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "swap places: you are the one who is busy and does not want to stop | it is nearly time for {next}",
+   "ask": "say: I am {busy}, and I love it; you have to get me to stop; how will you do that? | child tries | grumble a little, in fun | stop as soon as child does something that would help you, and say what it was: you told me what comes next; you let me finish; you took my hand | ask: does that help you too?",
+   "watch": [
+    {
+     "see": "lets you finish, tells you what comes next, or takes you by the hand",
+     "means": "may know what makes it easier",
+     "next": "use that very way with child tomorrow, and say so"
+    },
+    {
+     "see": "orders you about: stop now!",
+     "means": "plays the boss as it can sound",
+     "next": "say, kindly: hm, that makes me want to stay; what else could you try?"
+    },
+    {
+     "see": "takes the thing away from you",
+     "means": "quick, and it stings",
+     "next": "say: oh, I was not done; what could you ask me first?"
+    },
+    {
+     "see": "joins in with what you are doing",
+     "means": "that is fun too",
+     "next": "say: now we both do not want to stop; who helps us?"
+    }
+   ],
+   "safety": "in fun: no real shouting | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "what-changes-what-stays",
+   "can": "big",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "news": "the family will move to another home",
+      "different": "the room, the way to school, the neighbors",
+      "same": "Pip's bed and blanket, the bedtime song, the people Pip lives with",
+      "keep": "who does Pip still live with? what does Pip take along?"
+     },
+     {
+      "news": "a new baby is coming",
+      "different": "it will be louder, the grown-ups will be more tired, some of the time goes to the baby",
+      "same": "Pip's place in the family, Pip's bed, the bedtime story, even if someone else reads it",
+      "keep": "where will Pip sleep? whose child is Pip still?"
+     },
+     {
+      "news": "the parents will live in two homes",
+      "different": "where Pip sleeps on which day, who is there in the morning",
+      "same": "both are still Pip's parents; the favorite toy comes along",
+      "keep": "who are still Pip's parents? which toy comes along to both homes?"
+     },
+     {
+      "news": "Pip will be in a new class",
+      "different": "the room, the teacher, some of the children",
+      "same": "the way home, supper, who picks Pip up",
+      "keep": "who picks Pip up? where does Pip go after class?"
+     }
+    ]
+   },
+   "materials": "a toy as Pip | a second toy as the grown-up | two bowls or two sheets of paper",
+   "setup": "say: Pip has news: {news} | one bowl is for what will be different, one for what stays the same | use blocks as the things you name",
+   "ask": "ask: what will be different for Pip? | then: what stays the same? | drop in a block for each | could be: different: {different}; the same: {same} | then: what might Pip not know yet? whom can Pip ask? | the grown-up toy may say: I do not know that yet; I will tell you when I know",
+   "watch": [
+    {
+     "see": "finds something for both bowls",
+     "means": "may see that a big change leaves some things as they were",
+     "next": "ask: how might that be for Pip? more than one feeling is fine"
+    },
+    {
+     "see": "finds only what is different",
+     "means": "the new part is the loud part",
+     "next": "ask: {keep}"
+    },
+    {
+     "see": "says Pip did something wrong, or could stop it",
+     "means": "young children often look for the cause in themselves",
+     "next": "say: no, grown-ups decided that; it is not because of anything Pip did, said or thought"
+    },
+    {
+     "see": "tells about own family",
+     "means": "the story may have touched something",
+     "next": "leave the story, listen; answer truly and briefly"
+    },
+    {
+     "see": "does not want to play this",
+     "means": "may be too near",
+     "next": "put it away; no asking why"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "not on the day child gets such news | blocks too big to swallow | stop when child wants"
+  },
+  {
+   "id": "goodbye-round",
+   "can": "bye",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "an old home",
+      "idea": "wave to each room and take a photo of it",
+      "need": "a phone for photos, if you like"
+     },
+     {
+      "what": "a class or a group",
+      "idea": "draw a picture to leave there",
+      "need": "paper and washable crayons"
+     },
+     {
+      "what": "a bed or a crib your child has outgrown",
+      "idea": "tuck in a toy there one last time",
+      "need": "a soft toy"
+     },
+     {
+      "what": "a place where you spent a holiday",
+      "idea": "choose one thing to tell someone at home about",
+      "need": "nothing more"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "some days before you leave or give away: {what} | when nobody is in a hurry",
+   "ask": "say: soon we leave this behind; would you like to say goodbye? | go round slowly; child chooses what to wave to, touch, thank or skip | an idea: {idea} | ask: what comes with us? | adult says one thing you will miss yourself, or one you will not | no: the new one will be much better",
+   "watch": [
+    {
+     "see": "says goodbye to odd little things, such as a door handle",
+     "means": "those may be the ones child knows best",
+     "next": "do it too"
+    },
+    {
+     "see": "does not want to",
+     "means": "may not feel like it, or not yet",
+     "next": "say: that is fine; I will say goodbye once; come if you like"
+    },
+    {
+     "see": "is sad or cross",
+     "means": "saying goodbye can bring that",
+     "next": "stay close; say: it was good here"
+    },
+    {
+     "see": "asks: when do we come back?",
+     "means": "forever is hard to grasp",
+     "next": "tell the truth: we will not live here again; or: we can visit; only say it if it is so"
+    },
+    {
+     "see": "asks the same thing again for days",
+     "means": "may need to hear it many times",
+     "next": "give the same short answer each time"
+    }
+   ],
+   "safety": "take child's hand on stairs and near roads | washable, child-safe crayons | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things | small keepsakes not for a child who mouths things"
+  },
+  {
+   "id": "true-words-for-big-news",
+   "can": "news",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "news": "you are going to move",
+      "words": "\"We are going to live in another home. Your bed and your toys come along. We all go together.\" Change it to fit what is true",
+      "leave": "you will love it; you will soon have lots of friends",
+      "when": "a quiet time, not just before bed or school"
+     },
+     {
+      "news": "a baby is coming",
+      "words": "\"There is a baby growing, and it will live with us. It will cry a lot and cannot play yet. I am still your grown-up, and I love you.\" Change it to fit what is true",
+      "leave": "nothing will change; you have to be big now",
+      "when": "a quiet time, not just before bed or school"
+     },
+     {
+      "news": "the parents are separating",
+      "words": "\"We are not going to live together any more. That is between us grown-ups. You did not make it happen, and you cannot fix it. We both love you.\" Leave out anything that is not true for you",
+      "leave": "who is to blame; maybe we will get back together; promises for somebody else",
+      "when": "a quiet time, not just before bed or school"
+     },
+     {
+      "news": "someone has died",
+      "words": "\"Grandpa has died. His body stopped working. He cannot breathe, move or feel any more, and he cannot come back. Nothing you did or thought made it happen.\" Use the name your child knows",
+      "leave": "he went to sleep; he went away; we lost him: such words can frighten or confuse",
+      "when": "as soon as you can, before child hears it from somebody else; somewhere quiet"
+     }
+    ]
+   },
+   "materials": "yourself | child's comfort thing near by, if there is one",
+   "setup": "only when it is really so: {news} | you know the plan as far as it goes; agree on the words with the other grown-ups if you can and if that is safe for you | {when} | sit close",
+   "ask": "say it in two or three short sentences: {words} | stop and wait | answer what child asks, truly and briefly | if you do not know: I do not know yet; I will tell you when I do | say what happens today and tomorrow | leave out: {leave} | talk again another day",
+   "watch": [
+    {
+     "see": "goes off to play, or says nothing",
+     "means": "children often take it in small bits",
+     "next": "stay near; say: you can ask me any time"
+    },
+    {
+     "see": "asks the same question again and again",
+     "means": "may be trying to understand it",
+     "next": "give the same true answer each time"
+    },
+    {
+     "see": "asks: is it because of me?",
+     "means": "many young children think so",
+     "next": "say: no; nothing you did, said or thought made this happen"
+    },
+    {
+     "see": "asks, after a death or about it: will you die too? will I?",
+     "means": "a common worry; child wants to know who will be there",
+     "next": "say: everybody dies one day; most people live until they are very old; I hope to be here with you for a long time | if you or someone close is very ill: change this so that it stays true | name others who look after child too | no promise that you will never die"
+    },
+    {
+     "see": "is angry, cries, or is glad",
+     "means": "all may come, also mixed",
+     "next": "say: that is all right; I am here; no cheering up"
+    },
+    {
+     "see": "acts younger, clings, sleeps badly or wets the bed",
+     "means": "can happen after a big change",
+     "next": "keep meals and bedtime as they were; more closeness, no scolding"
+    },
+    {
+     "see": "it does not ease over some weeks, or child stops playing or eating well",
+     "means": "worth a word with someone who knows children's health",
+     "next": "talk to child's doctor sooner rather than later; ask about help for grieving children if someone has died"
+    },
+    {
+     "see": "says they want to die, or want to hurt themselves",
+     "means": "some young children do say this; it does not always mean what an adult would mean | always taken seriously, also when it seems a joke",
+     "next": "911 or the emergency room now if child has hurt themselves or is in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if child is hard to wake, has a seizure or struggles to breathe | then: stay calm and keep child with you; do not leave child alone | say: I am glad you told me; I will help you | ask once, calmly, in plain words: what do you mean? what made you feel like that? | do not say: you do not mean that | call or text 988 in the US, day or night, for advice as a parent or carer, and call child's doctor today | with child beside you, or with another grown-up's help, put out of reach: all medicines, cleaning products, sharp things, cords, ropes and belts | guns: out of the home if possible; if not, unloaded, locked, bullets locked apart"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no score | child does not carry messages or take sides between grown-ups | get support for yourself too | if you are afraid of the other grown-up: get advice before you tell them or child about a plan to leave: National Domestic Violence Hotline 1-800-799-7233, day or night; 911 if there is danger now"
+  }
+ ],
+ "left_out": {
+  "goodbye at the door in the morning, a changed bedtime": "comfort-objects-and-routines has them",
+  "order of a whole day in pictures": "time-sequencing-daily-events has it",
+  "waiting for the next thing": "waiting-and-patience has it",
+  "reward chart for quick switching": "a child may be upset and still have done well",
+  "what families believe about death": "each family has its own words",
+  "any screen task": "tapping a picture does not show how a real switch goes"
+ }
+}

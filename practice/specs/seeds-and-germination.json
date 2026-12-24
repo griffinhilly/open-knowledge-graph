@@ -1,0 +1,367 @@
+{
+ "topic": "seeds-and-germination",
+ "understand": {
+  "inside": "a seed such as a bean holds a tiny plant and a store of food",
+  "wake": "it needs water, warmth and air to sprout | bean seeds sprout in the dark or in the light",
+  "order": "usually the root comes first, then the shoot, then leaves",
+  "down": "roots grow down and shoots grow up, whichever way the seed lies",
+  "size": "the size of the seed does not tell the size of the plant"
+ },
+ "can": {
+  "open": {
+   "claim": "recognize",
+   "does": "finds the tiny plant in a soaked bean"
+  },
+  "need": {
+   "claim": "explain",
+   "does": "predicts which seeds sprout when one thing is different, then checks"
+  },
+  "test": {
+   "claim": "transfer",
+   "does": "finds out by test whether a thing is a seed"
+  },
+  "tell": {
+   "claim": "produce",
+   "does": "acts out or tells sprouting in order"
+  },
+  "down": {
+   "claim": "transfer",
+   "does": "predicts which way a root goes when the cup is turned"
+  },
+  "size": {
+   "claim": "explain",
+   "does": "finds out that a small seed can make a big plant"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "what-is-in-the-bean",
+   "can": "open",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "bean": [
+      "large dried lima beans",
+      "dried white beans"
+     ]
+    }
+   },
+   "materials": "7 {bean} | a cup of water | a plate | a magnifying glass, if you have one",
+   "setup": "the night before: put six of them in the cup, cover them well with water, and leave them in the refrigerator | use other beans for sprouting: a cold soak can harm them | keep the other one dry to compare | drain and rinse",
+   "ask": "compare first: what did the water do to them? | then child slips off the skin and opens the bean into its two halves; adult starts the split with a thumbnail if it sticks | ask: what is in there? look near the edge, where the halves join | answer: a tiny plant, often with two folded leaves you can just see; the thick halves are food for it | if it broke, open another one",
+   "watch": [
+    {
+     "see": "finds the little plant",
+     "means": "sees that something is ready inside",
+     "next": "ask: what is all the rest for?"
+    },
+    {
+     "see": "says it is empty, or only bean",
+     "means": "it is small and pale, easy to miss",
+     "next": "point near the join, use the magnifying glass, or open one more"
+    },
+    {
+     "see": "squashes it",
+     "means": "slippery and soft",
+     "next": "that is why there are six"
+    },
+    {
+     "see": "says a big plant was folded up in it",
+     "means": "half right: a tiny one that has to grow",
+     "next": "ask: what would it need to get big?"
+    }
+   ],
+   "safety": "beans and seeds, dry or soaked: choking risk under 3 or if child mouths things | no tasting: raw beans can make people ill | dried beans sold as food, not garden packets, which may be coated | wash hands after | throw the beans away, do not eat them | a group or class: ask families about plant, seed and food allergies first | bean or seed in the nose or ear: it swells when damp; do not poke or rinse; get medical help at once"
+  },
+  {
+   "id": "which-cup-wakes-up",
+   "can": "need",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a wet paper towel",
+      "b": "a dry paper towel",
+      "how": "both cups side by side in a warm room",
+      "usual": "the wet beans sprout, the dry ones stay as they were",
+      "then": "what if we give the dry ones water now?"
+     },
+     {
+      "a": "a wet paper towel, in a warm room",
+      "b": "a wet paper towel, in the refrigerator",
+      "how": "cover both with a plate or foil, so both are dark",
+      "usual": "the warm beans sprout first; the cold ones do little or nothing for now, and may sprout late or go soft when you take them out",
+      "then": "what if we take the cold ones out now?"
+     },
+     {
+      "a": "a wet paper towel, in the light",
+      "b": "a wet paper towel, inside a dark cupboard",
+      "how": "keep both warm",
+      "usual": "both sprout; beans do not need light for that, only later, to go on growing",
+      "then": "they have sprouted: what will they need now?"
+     }
+    ]
+   },
+   "materials": "2 clear plastic cups | paper towels | 8 dried beans, for the two tests with wet towels in both cups: soaked overnight, 8 to 12 hours, in water at room temperature, not in the refrigerator, then drained; for the wet and dry test: left dry | cup one: {a} | cup two: {b}",
+   "setup": "line each cup with paper towel, 4 beans between towel and cup so you can see them | {how} | wet towels: damp, no pool at the bottom; add a little water each day",
+   "ask": "ask: what is different about the two cups? | then: in which cup will the beans change? one of them, both, or none? show me | look every day, for about a week | ask: what happened? | usual result: {usual} | then: {then}",
+   "watch": [
+    {
+     "see": "guesses, looks, and changes the idea if it came out another way",
+     "means": "is letting the beans decide",
+     "next": "change one other thing and guess again"
+    },
+    {
+     "see": "says beans need sun, or soil",
+     "means": "plants need light later, so a sensible idea",
+     "next": "test it: one cup in the light, one in the dark"
+    },
+    {
+     "see": "says both, or none",
+     "means": "can be right; it depends on the test",
+     "next": "ask: which one will be first?"
+    },
+    {
+     "see": "nothing happens in either cup",
+     "means": "old beans, a cold room or a towel that dried out",
+     "next": "start again with fresh beans, damp towel, warm place"
+    },
+    {
+     "see": "loses interest",
+     "means": "days are long",
+     "next": "look only at breakfast, one minute"
+    }
+   ],
+   "safety": "beans and seeds, dry or soaked: choking risk under 3 or if child mouths things | no tasting: raw beans can make people ill | dried beans sold as food, not garden packets, which may be coated | throw moldy or smelly ones away, adult does it | wash hands after | plastic cups; pour water away at once | a group or class: ask families about plant, seed and food allergies first | bean or seed in the nose or ear: it swells when damp; do not poke or rinse; get medical help at once"
+  },
+  {
+   "id": "is-it-a-seed",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "seed": [
+      "whole dried beans",
+      "whole dried peas"
+     ]
+    },
+    "rows": [
+     {
+      "other": "a small stone",
+      "does": "it only gets wet"
+     },
+     {
+      "other": "a piece of dry pasta",
+      "does": "it swells and gets soft, but no root comes"
+     },
+     {
+      "other": "a scrap of thick cardboard",
+      "does": "it gets soft, and no root comes"
+     }
+    ]
+   },
+   "materials": "4 {seed} | {other} | a plastic plate | paper towels | water",
+   "setup": "lay them on a damp paper towel on the plate, cover with another damp one | keep damp, in a warm room",
+   "ask": "ask: which of these is a seed? how could we find out without anybody telling us? | then: what will each one do in the water? | look each day for about a week | usual result: {seed} swell, then a root comes out; {other}: {does} | ask: so how do you know a seed?",
+   "watch": [
+    {
+     "see": "says a seed will grow, or a root will come",
+     "means": "knows what makes a seed a seed",
+     "next": "find something else to test, such as a whole brown or green lentil, not a split red one"
+    },
+    {
+     "see": "goes by size, color or shape",
+     "means": "looks help, but do not settle it",
+     "next": "agree to wait and see"
+    },
+    {
+     "see": "says the thing that swelled is a seed too",
+     "means": "swelling looks like growing",
+     "next": "go on looking until the week is over: does anything come out? adult throws it away sooner if slimy or moldy"
+    },
+    {
+     "see": "no seed sprouts",
+     "means": "some seeds are too old",
+     "next": "split peas can not sprout either; use whole ones, or beans"
+    }
+   ],
+   "safety": "beans and seeds, dry or soaked: choking risk under 3 or if child mouths things | no tasting: raw beans can make people ill | dried beans sold as food, not garden packets, which may be coated | the small stone and the dry pasta: choking risk too | pasta contains wheat: check for allergy | throw moldy ones away, adult does it | wash hands after | a group or class: ask families about plant, seed and food allergies first | bean or seed in the nose or ear: it swells when damp; do not poke or rinse; get medical help at once"
+  },
+  {
+   "id": "be-a-bean",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "lead": [
+      "you tell it and your child does it",
+      "your child tells it and you do it"
+     ]
+    },
+    "rows": [
+     {
+      "slip": "first my leaves came out, then my root",
+      "right": "usually the root is first"
+     },
+     {
+      "slip": "I was quite dry, and then I sprouted",
+      "right": "it needs water first"
+     },
+     {
+      "slip": "my root went up and my leaves went down",
+      "right": "the root goes down, the shoot goes up"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "curl up small on the floor",
+   "ask": "the story: a dry bean in the ground; rain comes; it swells; a root goes down (stretch a foot); a shoot goes up (raise an arm); leaves open (open the hands) | {lead} | then you are a bean that remembers it wrong: {slip} | ask: is that how it goes? show me | answer: {right}",
+   "watch": [
+    {
+     "see": "puts it right by showing or telling",
+     "means": "may have the order",
+     "next": "ask: and what does it need now that it has leaves?"
+    },
+    {
+     "see": "laughs or goes along with the slip",
+     "means": "a joke is a joke, or the order is not there yet",
+     "next": "do the true story once more, then the slip again"
+    },
+    {
+     "see": "leaves out the root",
+     "means": "it is hidden in the ground",
+     "next": "ask: how will you drink?"
+    },
+    {
+     "see": "jumps up as a flower at once",
+     "means": "the flower is the best part",
+     "next": "then do it in slow motion"
+    }
+   ],
+   "safety": "clear the floor, no climbing on furniture"
+  },
+  {
+   "id": "turned-on-its-side",
+   "can": "down",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "turn": [
+      "lay the cup on its side, on a plate",
+      "turn the cup upside down on a plate"
+     ]
+    }
+   },
+   "materials": "a clear plastic cup with beans that have just sprouted, held against the side by damp paper towel | a pen",
+   "setup": "roots about as long as a fingernail | stuff more damp towel in, so nothing falls out | choose a root that will be at the side, facing you, after the turn, not underneath or on top | mark on the cup where its tip is | {turn}",
+   "ask": "ask: the root was growing this way. where will it go now? draw it on the cup, or show with a finger | look the next day and the day after | usual result: the root tip bends and grows down again | ask: did we tell it which way is down? | keep the towel damp",
+   "watch": [
+    {
+     "see": "says it will bend down",
+     "means": "may know that roots go down whichever way the seed lies",
+     "next": "ask: and the shoot, where will that go?"
+    },
+    {
+     "see": "says it will go on straight",
+     "means": "a good guess: most things go on as they are",
+     "next": "look at the mark again tomorrow"
+    },
+    {
+     "see": "says it will die now that it is turned",
+     "means": "worries for it",
+     "next": "say: it is tougher than it looks; let us see"
+    },
+    {
+     "see": "turns the cup back",
+     "means": "wants it right",
+     "next": "use a second cup: one turned, one not"
+    }
+   ],
+   "safety": "beans and seeds, dry or soaked: choking risk under 3 or if child mouths things | no tasting: raw beans can make people ill | dried beans sold as food, not garden packets, which may be coated | wash hands after | throw moldy ones away, adult does it | a group or class: ask families about plant, seed and food allergies first | bean or seed in the nose or ear: it swells when damp; do not poke or rinse; get medical help at once"
+  },
+  {
+   "id": "which-gets-bigger",
+   "can": "size",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "show": [
+      "draw both",
+      "show both with your body"
+     ]
+    },
+    "rows": [
+     {
+      "small": "an apple seed",
+      "big": "a bean",
+      "truth": "the apple seed can become a tree, taller than a grown-up; the bean plant is thin, may climb a pole, and lives for a few months"
+     },
+     {
+      "small": "an orange seed",
+      "big": "a large dried lima bean",
+      "truth": "the orange seed can become a tree with a trunk, taller than a room, that lives for many years; the bean plant is thin, may climb a pole, and lives for one summer"
+     }
+    ]
+   },
+   "materials": "{small} and {big}, real or drawn | paper and crayon, if drawing",
+   "setup": "side by side on a plate",
+   "ask": "ask: which of these seeds is bigger? | then: if both are planted and grow as big as they can, what might each one become? {show} | answer: {truth} | ask: so can we tell from the size of the seed?",
+   "watch": [
+    {
+     "see": "says the small one can be the bigger plant",
+     "means": "may know it from a tree or a book",
+     "next": "ask: what else is small and gets very big?"
+    },
+    {
+     "see": "says the bigger seed makes the bigger plant",
+     "means": "a sensible idea that does not hold here",
+     "next": "look at a tree together and tell what its seed is like"
+    },
+    {
+     "see": "says both stay small",
+     "means": "has only seen the seed or the sprout",
+     "next": "tell what each one looks like when it is grown"
+    },
+    {
+     "see": "wants to plant them",
+     "means": "good",
+     "next": "do it; a store seed may not sprout, and a tree takes years"
+    }
+   ],
+   "safety": "seeds: choking risk under 3 or if child mouths things | no tasting: raw beans can make people ill, and apple seeds are not for chewing | crayon bits and marker caps: choking risk under 3 or if child mouths things | wash hands after | a group or class: ask families about plant, seed and food allergies first | bean or seed in the nose or ear: it swells when damp; do not poke or rinse; get medical help at once"
+  }
+ ],
+ "left_out": {
+  "put the growing plant in order, on screen": "the pictures can be solved by height alone",
+  "taking seeds out of food": "covered by plants-are-alive-too",
+  "seeds under water, to show they need air": "results differ too much to promise",
+  "what the plant needs after sprouting": "covered by what-plants-need-to-grow",
+  "why some seeds do need light": "a few small seeds do; for the adult to know"
+ }
+}

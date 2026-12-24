@@ -1,0 +1,682 @@
+{
+ "topic": "coins-and-their-values",
+ "understand": {
+  "values": "US coins: penny 1 cent, nickel 5, dime 10, quarter 25",
+  "size": "size does not tell the value: the dime is the smallest of the four and worth more than a penny or a nickel",
+  "add": "what counts is the value of the coins, not how many there are",
+  "ways": "the same amount can be made in many ways",
+  "agree": "a coin is worth what people have agreed on; other countries have other coins",
+  "now": "the US has stopped making new pennies for everyday use; those we have still count as money"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "knows which coin a clue is about"
+  },
+  "compare": {
+   "claim": "produce",
+   "does": "compares a handful of coins with a quarter"
+  },
+  "total": {
+   "claim": "produce",
+   "does": "adds up a small mixed handful"
+  },
+  "size": {
+   "claim": "explain",
+   "does": "orders by size and by value and says what does not match"
+  },
+  "ways": {
+   "claim": "transfer",
+   "does": "finds different ways to make one amount, and the way with the fewest coins"
+  },
+  "guide": {
+   "claim": "transfer",
+   "does": "explains the coins to someone who has never seen them"
+  }
+ },
+ "errors": {
+  "mixes-nickel-and-dime": {
+   "looks": "takes a nickel for a dime, or the other way round",
+   "suggests": "may go by size: the nickel is larger",
+   "next": "lay two nickels beside one dime: a fair trade"
+  },
+  "names-another-coin": {
+   "looks": "chooses a coin that does not fit",
+   "suggests": "may not know this value yet",
+   "next": "say it with the coin in the hand: name and cents"
+  },
+  "counts-coins-not-cents": {
+   "looks": "takes many coins for much money, or few for little",
+   "suggests": "may count the coins",
+   "next": "write the cents under each coin, then add"
+  },
+  "adds-wrong": {
+   "looks": "puts a handful on the wrong side of a quarter",
+   "suggests": "may have added wrong, or be unsure of a value",
+   "next": "start with the coin that is worth the most and count on"
+  },
+  "counts-the-coins": {
+   "looks": "types how many coins there are",
+   "suggests": "may count the coins, not the cents",
+   "next": "touch each coin and say its cents, not one, two, three"
+  },
+  "swaps-dime-and-nickel": {
+   "looks": "counts dimes as 5 and nickels as 10",
+   "suggests": "may mix up the two",
+   "next": "read the number on each coin on the screen, then find the same coin at home"
+  },
+  "one-off": {
+   "looks": "one cent too many or too few",
+   "suggests": "may have miscounted by one, or typed the wrong number",
+   "next": "count again from the largest coin; pennies last, one by one, if there are any"
+  }
+ },
+ "lines": {
+  "who": "US coins: penny, nickel, dime, quarter; which one is it?",
+  "who.penny": "a penny is worth 1 cent",
+  "who.nickel": "a nickel is worth 5 cents",
+  "who.dime": "a dime is worth 10 cents, though it is the smallest of the four",
+  "who.quarter": "a quarter is worth 25 cents; four make a dollar",
+  "vs": "US coins; compare with one quarter; what is right?",
+  "vs.less": "added up it is under 25 cents",
+  "vs.one": "added up it is 25 cents",
+  "vs.more": "added up it is over 25 cents",
+  "who.copper": "a penny is coated with copper; the other three look silver",
+  "who.largest": "a quarter is the largest of the four; a dime is the smallest"
+ },
+ "tasks": [
+  {
+   "id": "which-coin-is-it",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "who",
+    "groups": {
+     "penny": "penny",
+     "nickel": "nickel",
+     "dime": "dime",
+     "quarter": "quarter"
+    },
+    "items": [
+     {
+      "t": "It is worth the least.",
+      "g": "penny",
+      "e": {
+       "nickel": "names-another-coin",
+       "dime": "names-another-coin",
+       "quarter": "names-another-coin"
+      }
+     },
+     {
+      "t": "It has the color of copper.",
+      "g": "penny",
+      "e": {
+       "nickel": "names-another-coin",
+       "dime": "names-another-coin",
+       "quarter": "names-another-coin"
+      },
+      "w": "copper"
+     },
+     {
+      "t": "Five of them make a nickel.",
+      "g": "penny",
+      "e": {
+       "nickel": "names-another-coin",
+       "dime": "names-another-coin",
+       "quarter": "names-another-coin"
+      }
+     },
+     {
+      "t": "It takes 100 to make a dollar.",
+      "g": "penny",
+      "e": {
+       "nickel": "names-another-coin",
+       "dime": "names-another-coin",
+       "quarter": "names-another-coin"
+      }
+     },
+     {
+      "t": "Ten of them make a dime.",
+      "g": "penny",
+      "e": {
+       "nickel": "names-another-coin",
+       "dime": "names-another-coin",
+       "quarter": "names-another-coin"
+      }
+     },
+     {
+      "t": "It is worth half a dime.",
+      "g": "nickel",
+      "e": {
+       "penny": "names-another-coin",
+       "dime": "mixes-nickel-and-dime",
+       "quarter": "names-another-coin"
+      }
+     },
+     {
+      "t": "Five of them make 50 cents.",
+      "g": "dime",
+      "e": {
+       "penny": "names-another-coin",
+       "nickel": "mixes-nickel-and-dime",
+       "quarter": "names-another-coin"
+      }
+     },
+     {
+      "t": "It is worth two dimes and a nickel.",
+      "g": "quarter",
+      "e": {
+       "penny": "names-another-coin",
+       "nickel": "names-another-coin",
+       "dime": "names-another-coin"
+      }
+     },
+     {
+      "t": "Two of them make a dime.",
+      "g": "nickel",
+      "e": {
+       "penny": "names-another-coin",
+       "dime": "mixes-nickel-and-dime",
+       "quarter": "names-another-coin"
+      }
+     },
+     {
+      "t": "It is worth five pennies.",
+      "g": "nickel",
+      "e": {
+       "penny": "names-another-coin",
+       "dime": "mixes-nickel-and-dime",
+       "quarter": "names-another-coin"
+      }
+     },
+     {
+      "t": "It takes 20 to make a dollar.",
+      "g": "nickel",
+      "e": {
+       "penny": "names-another-coin",
+       "dime": "mixes-nickel-and-dime",
+       "quarter": "names-another-coin"
+      }
+     },
+     {
+      "t": "Five of them make a quarter.",
+      "g": "nickel",
+      "e": {
+       "penny": "names-another-coin",
+       "dime": "mixes-nickel-and-dime",
+       "quarter": "names-another-coin"
+      }
+     },
+     {
+      "t": "It is the smallest and the thinnest.",
+      "g": "dime",
+      "e": {
+       "penny": "names-another-coin",
+       "nickel": "mixes-nickel-and-dime",
+       "quarter": "names-another-coin"
+      }
+     },
+     {
+      "t": "It is worth two nickels.",
+      "g": "dime",
+      "e": {
+       "penny": "names-another-coin",
+       "nickel": "mixes-nickel-and-dime",
+       "quarter": "names-another-coin"
+      }
+     },
+     {
+      "t": "It takes 10 to make a dollar.",
+      "g": "dime",
+      "e": {
+       "penny": "names-another-coin",
+       "nickel": "mixes-nickel-and-dime",
+       "quarter": "names-another-coin"
+      }
+     },
+     {
+      "t": "It is worth ten pennies.",
+      "g": "dime",
+      "e": {
+       "penny": "names-another-coin",
+       "nickel": "mixes-nickel-and-dime",
+       "quarter": "names-another-coin"
+      }
+     },
+     {
+      "t": "Four of them make a dollar.",
+      "g": "quarter",
+      "e": {
+       "penny": "names-another-coin",
+       "nickel": "names-another-coin",
+       "dime": "names-another-coin"
+      }
+     },
+     {
+      "t": "It is the largest of the four.",
+      "g": "quarter",
+      "e": {
+       "penny": "names-another-coin",
+       "nickel": "names-another-coin",
+       "dime": "names-another-coin"
+      },
+      "w": "largest"
+     },
+     {
+      "t": "It is worth five nickels.",
+      "g": "quarter",
+      "e": {
+       "penny": "names-another-coin",
+       "nickel": "names-another-coin",
+       "dime": "names-another-coin"
+      }
+     },
+     {
+      "t": "Two of them make 50 cents.",
+      "g": "quarter",
+      "e": {
+       "penny": "names-another-coin",
+       "nickel": "names-another-coin",
+       "dime": "names-another-coin"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "less-or-more-than-a-quarter",
+   "can": "compare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "vs",
+    "groups": {
+     "less": "less than a quarter",
+     "one": "the same as a quarter",
+     "more": "more than a quarter"
+    },
+    "items": [
+     {
+      "t": "2 dimes",
+      "g": "less",
+      "e": {
+       "one": "adds-wrong",
+       "more": "adds-wrong"
+      }
+     },
+     {
+      "t": "9 pennies",
+      "g": "less",
+      "e": {
+       "one": "adds-wrong",
+       "more": "counts-coins-not-cents"
+      }
+     },
+     {
+      "t": "4 nickels",
+      "g": "less",
+      "e": {
+       "one": "adds-wrong",
+       "more": "counts-coins-not-cents"
+      }
+     },
+     {
+      "t": "1 dime and 2 nickels",
+      "g": "less",
+      "e": {
+       "one": "adds-wrong",
+       "more": "adds-wrong"
+      }
+     },
+     {
+      "t": "10 pennies and 2 nickels",
+      "g": "less",
+      "e": {
+       "one": "adds-wrong",
+       "more": "counts-coins-not-cents"
+      }
+     },
+     {
+      "t": "5 nickels",
+      "g": "one",
+      "e": {
+       "less": "adds-wrong",
+       "more": "counts-coins-not-cents"
+      }
+     },
+     {
+      "t": "2 dimes and 1 nickel",
+      "g": "one",
+      "e": {
+       "less": "adds-wrong",
+       "more": "counts-coins-not-cents"
+      }
+     },
+     {
+      "t": "1 dime and 3 nickels",
+      "g": "one",
+      "e": {
+       "less": "adds-wrong",
+       "more": "counts-coins-not-cents"
+      }
+     },
+     {
+      "t": "2 dimes and 5 pennies",
+      "g": "one",
+      "e": {
+       "less": "adds-wrong",
+       "more": "counts-coins-not-cents"
+      }
+     },
+     {
+      "t": "4 nickels and 5 pennies",
+      "g": "one",
+      "e": {
+       "less": "adds-wrong",
+       "more": "counts-coins-not-cents"
+      }
+     },
+     {
+      "t": "1 dime and 9 pennies",
+      "g": "less",
+      "e": {
+       "one": "adds-wrong",
+       "more": "counts-coins-not-cents"
+      }
+     },
+     {
+      "t": "3 nickels and 5 pennies",
+      "g": "less",
+      "e": {
+       "one": "adds-wrong",
+       "more": "counts-coins-not-cents"
+      }
+     },
+     {
+      "t": "1 dime, 2 nickels and 5 pennies",
+      "g": "one",
+      "e": {
+       "less": "adds-wrong",
+       "more": "counts-coins-not-cents"
+      }
+     },
+     {
+      "t": "15 pennies and 1 dime",
+      "g": "one",
+      "e": {
+       "less": "adds-wrong",
+       "more": "counts-coins-not-cents"
+      }
+     },
+     {
+      "t": "1 dime and 4 nickels",
+      "g": "more",
+      "e": {
+       "less": "adds-wrong",
+       "one": "adds-wrong"
+      }
+     },
+     {
+      "t": "5 nickels and 1 penny",
+      "g": "more",
+      "e": {
+       "less": "adds-wrong",
+       "one": "adds-wrong"
+      }
+     },
+     {
+      "t": "3 dimes",
+      "g": "more",
+      "e": {
+       "less": "counts-coins-not-cents",
+       "one": "adds-wrong"
+      }
+     },
+     {
+      "t": "6 nickels",
+      "g": "more",
+      "e": {
+       "less": "adds-wrong",
+       "one": "adds-wrong"
+      }
+     },
+     {
+      "t": "2 dimes and 2 nickels",
+      "g": "more",
+      "e": {
+       "less": "adds-wrong",
+       "one": "adds-wrong"
+      }
+     },
+     {
+      "t": "30 pennies",
+      "g": "more",
+      "e": {
+       "less": "adds-wrong",
+       "one": "adds-wrong"
+      }
+     },
+     {
+      "t": "2 dimes and 6 pennies",
+      "g": "more",
+      "e": {
+       "less": "adds-wrong",
+       "one": "adds-wrong"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "add-up-a-handful",
+   "can": "total",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "coinSum",
+   "params": {
+    "coins": {
+     "quarter": [
+      0,
+      1
+     ],
+     "dime": [
+      1,
+      2
+     ],
+     "nickel": [
+      1,
+      2
+     ],
+     "penny": [
+      0,
+      3
+     ]
+    },
+    "max": 60,
+    "mixed": true
+   },
+   "items": 8
+  },
+  {
+   "id": "by-size-by-value",
+   "can": "size",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "by size, smallest first",
+      "two": "by value, the least first"
+     },
+     {
+      "one": "by value, the least first",
+      "two": "by size, smallest first"
+     }
+    ]
+   },
+   "materials": "one penny, one nickel, one dime, one quarter, real ones",
+   "setup": "coins mixed on the table",
+   "ask": "say: put them in a row {one} | look at the row together, and draw round the coins to keep it | then: now {two} | ask: which coins had to move? is a bigger coin always worth more? how do you know what a coin is worth? | answer: by size: dime, penny, nickel, quarter; by value: penny, nickel, dime, quarter; only the dime changes its place",
+   "watch": [
+    {
+     "see": "says size does not tell the value, and shows the dime",
+     "means": "has the main point",
+     "next": "ask: then how did people settle it? they agreed on it"
+    },
+    {
+     "see": "puts the dime below the nickel by value",
+     "means": "the most common slip",
+     "next": "trade: would you give me a dime for one nickel? what is a fair trade?"
+    },
+    {
+     "see": "penny and dime mixed up by size",
+     "means": "they are close in size",
+     "next": "lay one on top of the other: which one sticks out?"
+    },
+    {
+     "see": "reads the words on the coin",
+     "means": "a good way",
+     "next": "find them all: one cent, five cents, one dime, quarter dollar"
+    }
+   ],
+   "safety": "coins: choking risk for a child under 3 or one who mouths things | wash coins and hands | count them out and back in | a swallowed coin, or maybe swallowed: call a doctor at once, also when child seems fine | it could have been a button battery: emergency room at once | trouble breathing, or cannot cough or talk: call 911 at once"
+  },
+  {
+   "id": "how-many-ways",
+   "can": "ways",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "10 cents",
+      "n": "4",
+      "w": "one dime; two nickels; one nickel and five pennies; ten pennies",
+      "f": "one dime"
+     },
+     {
+      "a": "15 cents",
+      "n": "6",
+      "w": "dime and nickel; dime and five pennies; three nickels; two nickels and five pennies; nickel and ten pennies; fifteen pennies",
+      "f": "dime and nickel"
+     },
+     {
+      "a": "20 cents",
+      "n": "9",
+      "w": "two dimes; one dime with two nickels, or with one nickel and pennies, or with ten pennies; no dime and four, three, two, one or no nickels, the rest in pennies",
+      "f": "two dimes"
+     }
+    ]
+   },
+   "materials": "two dimes, four nickels, twenty pennies, or paper coins with their value written on them | paper",
+   "setup": "say: a thing in our pretend shop costs {a}",
+   "ask": "ask: how can you pay exactly that? find another way, and another; write or draw each | ask: how do you know you have them all? which one uses the fewest coins? | answer: {n} ways: {w}; fewest: {f}",
+   "watch": [
+    {
+     "see": "trades one coin at a time to get the next way",
+     "means": "has a plan that misses none",
+     "next": "ask: how many ways if there were no pennies?"
+    },
+    {
+     "see": "finds some ways by chance",
+     "means": "a good start",
+     "next": "ask: can you swap one coin for smaller ones?"
+    },
+    {
+     "see": "counts the same coins in another order as a new way",
+     "means": "only the order differs",
+     "next": "lay both side by side: are they the same coins?"
+    },
+    {
+     "see": "the sums do not come out",
+     "means": "may be unsure of a value",
+     "next": "write the cents under each coin"
+    }
+   ],
+   "safety": "coins: choking risk for a child under 3 or one who mouths things | wash coins and hands | count them out and back in | a swallowed coin, or maybe swallowed: call a doctor at once, also when child seems fine | it could have been a button battery: emergency room at once | trouble breathing, or cannot cough or talk: call 911 at once"
+  },
+  {
+   "id": "a-guide-for-a-visitor",
+   "can": "guide",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "cannot read English yet",
+      "h": "color, size and edge, and the value written as a number"
+     },
+     {
+      "v": "cannot see well and goes by touch",
+      "h": "size, thickness and edge: dimes and quarters have ridges, pennies and nickels are smooth"
+     },
+     {
+      "v": "knows only the money of another country",
+      "h": "the value of each, and which ones make a dollar"
+     }
+    ]
+   },
+   "materials": "one of each: penny, nickel, dime, quarter | paper and pencil",
+   "setup": "say: a visitor comes to the US who {v} | look at the coins closely together, both sides and the edge",
+   "ask": "ask: what would you tell or draw so that the visitor can pay with these coins? | child makes a small guide or says it aloud; then you play the visitor and use it: pay 16 cents | good to know: many US coins show the value in words only, no number; what helps this visitor: {h}",
+   "watch": [
+    {
+     "see": "chooses signs that help this visitor",
+     "means": "thinks of the other person's need",
+     "next": "ask: what would you write for a dollar bill?"
+    },
+    {
+     "see": "describes only the pictures",
+     "means": "pictures change: quarters have many backs",
+     "next": "ask: would it still help with a quarter from another year?"
+    },
+    {
+     "see": "leaves out the values",
+     "means": "the names alone do not buy anything",
+     "next": "as the visitor, ask: how many of these for one of those?"
+    },
+    {
+     "see": "says the small one is the cheap one",
+     "means": "goes by size",
+     "next": "as the visitor, offer a nickel for a dime: fair?"
+    }
+   ],
+   "safety": "coins: choking risk for a child under 3 or one who mouths things | wash coins and hands | count them out and back in | a swallowed coin, or maybe swallowed: call a doctor at once, also when child seems fine | it could have been a button battery: emergency room at once | trouble breathing, or cannot cough or talk: call 911 at once | made-up visitor only; never close eyes near a road or in a crowded shop"
+  }
+ ],
+ "left_out": {
+  "sorting and naming coins": "coin-recognition",
+  "coins without their value written on them": "no game shows them yet",
+  "larger mixed handfuls and bills": "counting-coins-and-bills",
+  "making change": "making-change-2nd"
+ },
+ "sources": [
+  "https://coinnews.net/mints/coin-specifications-for-us-circulating-change",
+  "https://www.nist.gov/pml/owm/metric-si/everyday-estimation",
+  "https://www.usmint.gov/news/media-kit/penny (summary only)",
+  "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/learning-about-coins/"
+ ]
+}

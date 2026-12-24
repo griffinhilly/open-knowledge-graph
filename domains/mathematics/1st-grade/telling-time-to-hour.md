@@ -23,7 +23,13 @@ status: validated
 Telling time to the hour means reading an analog clock when the minute hand points to 12 and the hour hand points to a number. Times are expressed as '_____ o'clock'.
 
 ## How It's Best Learned
-Color the short hand of a paper-plate clock red and the long hand blue, and teach one routine: check blue at 12, then read red. Set the clock to times from the learner's day, such as 8 o'clock for school and 12 o'clock for lunch, and have them read each one aloud. Then match each clock face to a card showing the same time in digital form, like 8:00.
+Check first that the child can read the numbers 1 to 12. Write them around a paper plate, and cut out a clearly long hand and a clearly short hand.
+
+Put on the short hand alone. Point it at a number and ask what hour it points to. Then add the long hand at 12. It is the same hour, and now you say o'clock. Teach one routine: is the long hand at 12? Then read the short hand.
+
+Set times from your own day, whatever they are, and have the child read them. Next, match the clock to digits, such as 4 o'clock and 4:00. The two zeros mean no minutes past. Then find real clocks that look different, and name the hands by length, not color. A thin third hand counts seconds, so leave it for now. Save 12 o'clock for later, because the hands overlap.
+
+If the child is stuck, or always says 12, take the long hand off. Read the short hand, then put the long one back.
 
 ## Common Misconceptions
 - When the long hand points to 12, the time is 12 o'clock. (The long hand at 12 only tells you the time is an exact hour. The short hand tells you which hour.)
@@ -37,7 +43,7 @@ Color the short hand of a paper-plate clock red and the long hand blue, and teac
   type: multiple-choice
   options:
     - "12 o'clock — the minute hand is always the most important hand to read"
-    - "4 o'clock — when the minute hand is at 12, you read the hour from the short (hour) hand"
+    - "4 o'clock — the short (hour) hand tells you the hour"
     - "4:12 — you read both hands and put them together"
     - "16 o'clock — you add the two numbers the hands point to"
   answer: 1
@@ -47,7 +53,7 @@ Color the short hand of a paper-plate clock red and the long hand blue, and teac
   type: multiple-choice
   options:
     - "The long hand; look at it whenever you want to know the time"
-    - "The short hand; first confirm that the long (minute) hand is pointing straight up at the 12"
+    - "The short hand; check that the long hand points to 12"
     - "The long hand; it moves more slowly so it shows the hour"
     - "The short hand; it always points to 12 when it is time for a new hour"
   answer: 1
@@ -56,7 +62,7 @@ Color the short hand of a paper-plate clock red and the long hand blue, and teac
 - question: "At 7 o'clock, the short hand on a clock points to 12."
   type: true-false
   answer: false
-  explanation: "At 7 o'clock, the short (hour) hand points to 7, and the long (minute) hand points to 12. The short hand always points to the current hour. The number 12 on the clock is where the minute hand rests when it is exactly an hour — it is not where the hour hand sits unless the time is 12 o'clock."
+  explanation: "At 7 o'clock, the short (hour) hand points to 7, and the long (minute) hand points to 12. Exactly on the hour, the short hand points right at that hour's number. The number 12 on the clock is where the minute hand rests when it is exactly an hour — it is not where the hour hand sits unless the time is 12 o'clock."
 
 - question: "When the minute hand points straight up at the 12, the clock is showing an exact hour — not a half hour or a different number of minutes."
   type: true-false
@@ -75,6 +81,6 @@ A clock has two hands that move around a circle of numbers from 1 to 12. The **s
 
 Once you know the minute hand is at the 12, you look at where the short hand (hour hand) is pointing. Whatever number it points to is the hour. If it points to 3, the time is 3 o'clock. If it points to 7, the time is 7 o'clock. The number the hour hand rests on is the answer — say it followed by "o'clock."
 
-Think of the clock like a scoreboard that updates once every hour. Every time the minute hand makes one full trip around the circle, the hour hand moves forward one number. You already know how to count to 12, which means you already know all the hours a clock can show. The hardest part is learning which hand to read — remember: the **short hand tells the hour**, and right now you only need to look when the long hand is straight up at 12.
+While the long hand goes once around, the short hand moves slowly from one number to the next. It does not jump. It is right on a number only at the exact hour. You already know how to count to 12, which means you already know all the hours a clock can show. The hardest part is learning which hand to read — remember: the **short hand tells the hour**, and right now you only need to look when the long hand is straight up at 12.
 
 To practice, say the hour number out loud and finish with "o'clock." If the short hand is on 9, say "9 o'clock." If it is on 1, say "1 o'clock." When the short hand is between two numbers, the clock is not showing an exact hour yet — that will be something you learn later when you study half hours and minutes.

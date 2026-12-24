@@ -1,0 +1,11 @@
+{
+ "id": "classifying-plants",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Mosses\", \"Ferns\", \"Gymnosperms (conifers)\", \"Angiosperms (flowering plants)\"]",
+   "new": "  options: [\"Mosses\", \"Ferns\", \"Gymnosperms (cone plants)\", \"Angiosperms (flowering plants)\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

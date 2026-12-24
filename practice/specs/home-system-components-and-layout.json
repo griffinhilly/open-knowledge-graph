@@ -1,0 +1,380 @@
+{
+ "topic": "home-system-components-and-layout",
+ "understand": {
+  "four": "structure, electricity, water, heating and cooling",
+  "where": "know main water valve, breaker panel, heater, way out",
+  "valves": "one main valve, and small ones at many fixtures",
+  "slow": "structure usually shows small signs first; change is what counts"
+ },
+ "can": {
+  "parts": {
+   "claim": "recognize",
+   "does": "names a part from its job"
+  },
+  "map": {
+   "claim": "produce",
+   "does": "draws a map of the main parts from a grown-up's words"
+  },
+  "tell": {
+   "claim": "transfer",
+   "does": "guides someone else on a map with words alone"
+  },
+  "signs": {
+   "claim": "explain",
+   "does": "tells an old sign from a growing one in dated notes"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses a thing that is close to the right one",
+   "suggests": "may mix up two names",
+   "next": "look at pictures of both, side by side"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look at a picture together and ask what it does"
+  }
+ },
+ "lines": {
+  "part": "which part of the home is this?",
+  "part.why": "each part has one main job and a usual place | say its name and its job",
+  "part.main": "all the water comes in through the main valve | closed, nothing runs anywhere",
+  "part.small": "this little valve serves one sink | the rest of the home keeps its water",
+  "part.trap": "the trap is the bend that always holds some water | sewer smell cannot pass it",
+  "part.vent": "the vent pipe ends above the roof | air comes in there, so the drains run well",
+  "part.heater": "the water heater is a tank that warms water and keeps it hot",
+  "part.breaker": "a breaker switches off when too much current could overheat the wires",
+  "part.gfci": "a GFCI outlet has TEST and RESET buttons | it cuts the power when current leaks away",
+  "part.meter": "the electric meter counts the power that comes into the home",
+  "part.filter": "the filter holds back dust, so the blower stays clean",
+  "part.thermostat": "the thermostat measures the room and switches the heating on",
+  "part.duct": "ducts are the channels that carry warm or cool air to the rooms",
+  "part.return": "room air goes back through the return grille to be warmed or cooled again",
+  "part.foundation": "the foundation is the lowest part | it passes the weight of the house to the ground",
+  "part.stud": "studs are the upright boards in a wall",
+  "part.joist": "joists lie side by side, flat, and hold up a floor",
+  "part.rafter": "rafters are the sloping boards that hold up the roof"
+ },
+ "tasks": [
+  {
+   "id": "name-that-part",
+   "can": "parts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "matchUp",
+   "params": {
+    "ask": "part",
+    "pairs": [
+     {
+      "q": "shuts off every faucet in the home at once",
+      "a": "main water valve",
+      "near": [
+       "valve under the sink"
+      ],
+      "w": "main"
+     },
+     {
+      "q": "shuts off one faucet only",
+      "a": "valve under the sink",
+      "near": [
+       "main water valve"
+      ],
+      "w": "small"
+     },
+     {
+      "q": "holds a little water so sewer smell stays out",
+      "a": "trap",
+      "near": [
+       "vent pipe"
+      ],
+      "w": "trap"
+     },
+     {
+      "q": "lets air into the drains, up through the roof",
+      "a": "vent pipe",
+      "near": [
+       "trap"
+      ],
+      "w": "vent"
+     },
+     {
+      "q": "keeps a tankful hot for showers and dishes",
+      "a": "water heater",
+      "near": [
+       "thermostat"
+      ],
+      "w": "heater"
+     },
+     {
+      "q": "cuts the power when wires could overheat",
+      "a": "circuit breaker",
+      "near": [
+       "GFCI outlet"
+      ],
+      "w": "breaker"
+     },
+     {
+      "q": "has TEST and RESET buttons near a sink",
+      "a": "GFCI outlet",
+      "near": [
+       "circuit breaker"
+      ],
+      "w": "gfci"
+     },
+     {
+      "q": "counts how much power you use",
+      "a": "electric meter",
+      "near": [
+       "circuit breaker"
+      ],
+      "w": "meter"
+     },
+     {
+      "q": "catches dust before air reaches the blower",
+      "a": "filter",
+      "near": [
+       "return grille"
+      ],
+      "w": "filter"
+     },
+     {
+      "q": "tells the heating when to start",
+      "a": "thermostat",
+      "near": [
+       "water heater"
+      ],
+      "w": "thermostat"
+     },
+     {
+      "q": "carries warm air inside walls and floors",
+      "a": "duct",
+      "near": [
+       "return grille"
+      ],
+      "w": "duct"
+     },
+     {
+      "q": "opening in the wall where room air goes back to the furnace",
+      "a": "return grille",
+      "near": [
+       "filter"
+      ],
+      "w": "return"
+     },
+     {
+      "q": "spreads the weight of the house into the ground",
+      "a": "foundation",
+      "near": [
+       "joist"
+      ],
+      "w": "foundation"
+     },
+     {
+      "q": "stands upright inside a wall and holds it up",
+      "a": "stud",
+      "near": [
+       "joist",
+       "rafter"
+      ],
+      "w": "stud"
+     },
+     {
+      "q": "lies flat in rows and carries a floor",
+      "a": "joist",
+      "near": [
+       "stud",
+       "rafter"
+      ],
+      "w": "joist"
+     },
+     {
+      "q": "slopes and holds up the roof",
+      "a": "rafter",
+      "near": [
+       "stud",
+       "joist"
+      ],
+      "w": "rafter"
+     }
+    ]
+   }
+  },
+  {
+   "id": "map-of-switches-and-valves",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "part": "the main water valve",
+      "hint": "near the place where the water pipe comes in",
+      "mark": "stops all the water"
+     },
+     {
+      "part": "the breaker panel",
+      "hint": "a flat metal door in a hall, closet, garage or basement",
+      "mark": "cuts the power"
+     },
+     {
+      "part": "the heater and its filter",
+      "hint": "in a basement, closet, attic or garage, and some homes have no such filter",
+      "mark": "warms the home"
+     },
+     {
+      "part": "the gas meter, if there is one",
+      "hint": "outside along a wall, or in a basement",
+      "mark": "only the gas company touches it"
+     }
+    ]
+   },
+   "materials": "Paper, a pencil and a red pen.",
+   "setup": "Stay at the table. Draw the home from above as simple boxes, one sheet for each floor. Today's part: {part}. In many homes it is {hint}.",
+   "ask": "Ask, \"Where do you think it is?\" Then a grown-up who knows the home tells where it is, in words only, and the child marks it in red. Write beside it: {mark}. Ask, \"Who touches it, and who only knows where it is?\" A grown-up touches it. Hang the map where a visitor would find it.",
+   "watch": [
+    {
+     "see": "Marks it from your words alone.",
+     "means": "Your child may have a map of the home in mind.",
+     "next": "Ask, \"Which way would a grown-up run from the bedroom?\""
+    },
+    {
+     "see": "You do not know where it is yourself.",
+     "means": "This is common, above all in a rented home.",
+     "next": "A grown-up asks the landlord or the water, gas or power company."
+    },
+    {
+     "see": "Wants to go and try it.",
+     "means": "This is natural.",
+     "next": "Say, \"An old valve can break. A grown-up does that.\""
+    }
+   ],
+   "safety": "This is paper only. Nobody goes to a basement, an attic or a crawl space for it."
+  },
+  {
+   "id": "tell-a-visitor",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "find the main water valve",
+      "hard": "the visitor has never been in the basement or the closet"
+     },
+     {
+      "need": "find the breaker for the kitchen",
+      "hard": "all the switches in the panel look the same, so the number matters"
+     },
+     {
+      "need": "get out at night with no lights",
+      "hard": "the visitor sleeps in the room farthest from the door"
+     },
+     {
+      "need": "find the small valve for the toilet",
+      "hard": "the visitor thinks all valves look the same"
+     }
+    ]
+   },
+   "materials": "Your map of the home and a small toy. One person plays the visitor.",
+   "setup": "The visitor is a grown-up who does not know the home and has to {need}. What makes it hard: {hard}. Use words only, with no pointing.",
+   "ask": "Say, \"Tell the visitor the way.\" Name the door, how far, how high and what color. The visitor repeats it and moves the toy on the map. Then swap and ask, \"Can you explain it back to me?\" Better the map with what was unclear.",
+   "watch": [
+    {
+     "see": "The toy gets there at once.",
+     "means": "The words are good.",
+     "next": "Shorten them to two lines and write them on the map."
+    },
+    {
+     "see": "The visitor stops at a fork.",
+     "means": "Left and right depend on where you stand.",
+     "next": "Use things that stay: the red door, the window, the stairs."
+    },
+    {
+     "see": "The toy ends at the wrong thing.",
+     "means": "Valves look alike.",
+     "next": "Add a label on the map."
+    }
+   ],
+   "safety": "The toy walks on paper, and nobody goes to the real place."
+  },
+  {
+   "id": "early-signs",
+   "can": "signs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sign": "a crack in a wall",
+      "notes": "March, as long as a hand. June, as long as a hand. September, as long as a hand",
+      "call": "it is not growing, so look again in some months"
+     },
+     {
+      "sign": "a door that sticks",
+      "notes": "July, damp weather, one door sticks. October, dry weather, three doors stick and a crack runs above one",
+      "call": "it is changing, so the grown-up calls a professional"
+     },
+     {
+      "sign": "a floor that slopes",
+      "notes": "last year, a ball rolled slowly. This year, it rolls fast and the floor feels soft",
+      "call": "it is changing, so everyone keeps off that floor and the grown-up calls a professional at once"
+     },
+     {
+      "sign": "lights that dim",
+      "notes": "Monday, once, when the vacuum cleaner started. Friday, five times, and an outlet cover has turned brown",
+      "call": "it is getting worse, so everyone keeps hands off and the grown-up calls an electrician the same day"
+     }
+    ]
+   },
+   "materials": "Paper and a pencil.",
+   "setup": "A grown-up in a story saw {sign} and wrote notes with dates. Copy them: {notes}.",
+   "ask": "Ask, \"Is it an old sign, or is it changing? How do you know?\" Then ask, \"What should the grown-up do?\" The answer: {call}. Ask, \"Which system does it belong to: structure, electricity, water, or heating and cooling?\"",
+   "watch": [
+    {
+     "see": "Compares the first note with the last.",
+     "means": "Your child may be able to tell change from age.",
+     "next": "Ask, \"When would you look again?\""
+    },
+    {
+     "see": "Is alarmed by every crack.",
+     "means": "Small cracks are common in plaster.",
+     "next": "Say, \"Change is what counts.\""
+    },
+    {
+     "see": "Shrugs it off.",
+     "means": "It has always been there, perhaps.",
+     "next": "Ask, \"How would you know if it had grown?\""
+    }
+   ],
+   "safety": "This is paper only. If you see such a sign at home, touch nothing and tell a grown-up. If there is smoke or fire, if sparks or sizzling go on, or if a burning smell stays or has no clear source, everyone gets out and calls 911 from outside."
+  }
+ ],
+ "left_out": {
+  "how systems affect each other": "understanding-home-systems",
+  "turning valves": "plumbing-basics"
+ },
+ "sources": [
+  "https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos",
+  "https://portal.ct.gov/pura/gas-pipeline-safety/what-to-do-if--you-smell-natural-gas",
+  "https://www.energystar.gov/saveathome/heating-cooling",
+  "https://www.cpsc.gov/s3fs-public/513.pdf",
+  "https://www.rotorooter.com/plumbing-videos/flooding/fixing-stuck-water-shut-off-valves/",
+  "https://ehs.washington.edu/system/files/resources/resetting-circuit-breakers.pdf"
+ ]
+}

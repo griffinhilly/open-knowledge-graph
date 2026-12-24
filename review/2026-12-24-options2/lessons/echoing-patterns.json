@@ -1,0 +1,11 @@
+{
+ "id": "echoing-patterns",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"To ignore the pattern\", \"To copy what someone did, in the same way\", \"To make the pattern faster\", \"To sing a song loudly\"]",
+   "new": "  options: [\"To ignore the pattern\", \"To copy it the same way\", \"To make the pattern faster\", \"To sing a song loudly\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

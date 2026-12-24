@@ -22,13 +22,26 @@ status: validated
 # Comparing Lengths: Longer and Shorter
 
 ## Core Idea
-Children use visual comparison or direct measurement to determine which of two objects is longer or shorter. Comparing lengths develops spatial awareness and measurement sense.
+Children find out which of two things is longer or shorter by putting them side by side and looking at both ends. When the two cannot be put together, a string can help. Comparing lengths develops spatial awareness and measurement sense.
 
 ## How It's Best Learned
-Compare ribbons, pencils, or straws by laying them side-by-side. Use body comparisons ("Who is taller?"). Measure classroom objects using string or other nonstandard units.
+1. Start with two things that differ a lot, such as a spoon and a towel. Use both words in one turn: this is longer, this is shorter.
+2. Move to things closer in length. To make it fair, put one end of each level against a wall or a book and look at the other ends.
+3. Put them down uneven and ask how to find out. Let your child slide them.
+4. Ask real questions. Will this ribbon go around the box? Is this paper long enough for the shoe?
+
+With three things, the middle one is longer than one and shorter than the other. For things that cannot be put together, hold a string along one, pinch the end and carry it to the other. When you count equal things end to end, leave no gaps or overlaps. For heights, compare toys, since height can be a tender subject for children.
+
+If your child is stuck, go back to two very different things. Start both at the same line and run a finger from end to end of each.
+
+String and ribbon can strangle. Never put them around a neck, stay close and put them away afterwards. Small objects are a choking risk for a child under 3 or one who mouths things.
 
 ## Common Misconceptions
-Not aligning objects at the same endpoint for accurate comparison. Confusing wider with longer or thicker with longer.
+- Your child picks the one that sticks out, though it started further along. Look at the other ends too, and make one end level.
+- Your child hears shorter as longer. Use both words in one turn, with a big difference.
+- Your child uses longer for bigger or fatter. Run a finger along the long way of each.
+- Your child thinks a bent string and a straight one are the same length because their ends match. Pull the bent one straight and look again.
+- Your child leaves gaps or overlaps when laying things end to end. Make the things just touch.
 
 ## Questions
 
@@ -37,17 +50,17 @@ Not aligning objects at the same endpoint for accurate comparison. Confusing wid
   type: multiple-choice
   options:
     - "The second pencil, because it sticks out further at the right end"
-    - "We cannot tell which is longer without aligning both pencils at the same starting point"
+    - "We cannot tell until both start at the same point"
     - "The first pencil, because it starts at the left edge"
     - "They are the same length because pencils come in standard sizes"
   answer: 1
-  explanation: "When objects are not aligned at the same starting point, the comparison is invalid. The second pencil sticks out further partly because it was placed further along — not necessarily because it is longer. To compare accurately, both pencils must start at the same endpoint. This is the most common error young children make with length comparison."
+  explanation: "The second pencil started further along, so sticking out at the far end does not tell which is longer. The second pencil sticks out further partly because it was placed further along — not necessarily because it is longer. The easy way to be sure is to make one end of each level, then look at the other ends. Looking at only one end is a common slip."
 
 - question: "A wide, thick book and a long, thin pencil are placed side by side from the same starting point. The pencil extends 2 inches past the end of the book. What can we conclude?"
   type: multiple-choice
   options:
     - "The book is bigger, because it is wider and thicker overall"
-    - "The pencil is longer in one direction, even though the book takes up more total space"
+    - "The pencil is longer, even though the book is bigger"
     - "The book is longer because it contains more total material"
     - "You cannot compare them because they are completely different objects"
   answer: 1
@@ -58,23 +71,23 @@ Not aligning objects at the same endpoint for accurate comparison. Confusing wid
   answer: false
   explanation: "Size and weight are different from length. A thick, heavy book might be longer in some directions and shorter in others compared to a thin pencil. Length only measures distance in one specific direction. A large rock can be shorter than a long, thin twig."
 
-- question: "To compare the lengths of two objects directly, both objects must start from the same endpoint."
+- question: "Two sticks lie side by side, with one end of each level. The stick that reaches further at the other end is the longer one."
   type: true-false
   answer: true
-  explanation: "Aligning both objects at the same starting line is what makes the visual comparison valid. The object that extends further past the other's endpoint is longer. Without this alignment, the eye can be fooled — an object placed further ahead will appear longer even if it is actually shorter."
+  explanation: "Both start at the same place, so the one that reaches further is longer. When no ends are level, look at both ends, or slide the sticks until one end of each is level."
 
 - question: "Why is it important to align objects at the same endpoint when comparing their lengths? What could go wrong if you don't?"
   type: short-answer
   answer: "If objects don't start from the same point, you're comparing how far each extends from different starting positions — not their actual lengths. An object that starts further along will appear to end further away even if it's actually shorter. Alignment creates a fair, accurate basis for comparison."
-  explanation: "This is the core procedural insight of length comparison: the measurement is only valid when conditions are controlled. Even if the visual result looks convincing, an unaligned comparison can give the wrong answer. This is the same principle that underlies all measurement — you need a consistent starting reference point."
+  explanation: "This is the core procedural insight of length comparison: looking at one end only can give a wrong answer, even when it looks sure. Lining up one end of each makes the other ends tell the answer."
 ```
 
 ## Explainer
 
 When we compare lengths, we are asking a simple question: which of two things takes up more space in one direction? This is one of the first measurement ideas children encounter, and it builds on the natural observation that some things stretch farther than others.
 
-The most direct way to compare lengths is to place two objects side by side, lining up one end of each at the same starting point. This **direct comparison** is the most reliable method — you can see with your eyes which one sticks out farther at the other end. A pencil is longer than an eraser. A table is longer than a book. The key rule is that both objects must start from the same line. If you start one pencil an inch ahead of the other, you will get a wrong answer even if your eyes are working perfectly.
+The most direct way to compare lengths is to place two objects side by side, lining up one end of each at the same starting point. This **direct comparison** is the most reliable method — you can see with your eyes which one sticks out farther at the other end. A pencil is longer than an eraser. A table is longer than a book. Start both objects from the same line. If one pencil starts an inch ahead and you look only at the far end, you may get a wrong answer.
 
-**Longer** and **shorter** are the words we use to name what we see. The object that sticks out farther is longer; the object that ends sooner is shorter. These words describe a relationship between two specific things — an object is not "long" or "short" by itself, it is longer or shorter than something else. This relational thinking is an important early idea in mathematics.
+**Longer** and **shorter** are the words we use to name what we see. When both start at the same line, the one that sticks out farther is longer and the one that ends sooner is shorter. These words describe a relationship between two specific things — an object is not "long" or "short" by itself, it is longer or shorter than something else. This relational thinking is an important early idea in mathematics.
 
-Sometimes two objects cannot be placed next to each other — maybe one is too heavy to move, or they are in different rooms. In those cases, you can use a piece of string or a strip of paper as an indirect comparison tool. Measure one object with the string, then hold the string against the second object. This is the first step toward the idea of using a standard measuring tool, which you will explore in later lessons on measurement with nonstandard and then standard units.
+Sometimes two objects cannot be placed next to each other — maybe one is too heavy to move, or they are in different rooms. In those cases, you can use a piece of string or a strip of paper as an indirect comparison tool. Hold the string along one object, pinch it where the object ends, then hold that much string against the second object. An adult stays close when a child uses string and puts it away afterwards. This is the first step toward the idea of using a standard measuring tool, which you will explore in later lessons on measurement with nonstandard and then standard units.

@@ -1,0 +1,322 @@
+{
+ "topic": "major-body-parts",
+ "understand": {
+  "inside": "some parts are inside, where we cannot see them | brain in the head, heart and lungs in the chest, stomach high in the belly",
+  "jobs": "brain: thinking, and telling the body what to do | heart: pumps blood round the body | lungs: take in air | stomach: holds food and starts to break it down",
+  "bones": "hard bones protect soft parts inside",
+  "team": "parts work together, even in a small job | bodies differ, and people do jobs in different ways"
+ },
+ "can": {
+  "notice": {
+   "claim": "recognize",
+   "does": "notices a change in own heartbeat or breath, and says where it is felt"
+  },
+  "place": {
+   "claim": "produce",
+   "does": "shows on own body where an inside part is"
+  },
+  "bone": {
+   "claim": "explain",
+   "does": "feels where the body is hard, and says what soft part is kept safe there"
+  },
+  "team": {
+   "claim": "transfer",
+   "does": "names two or more parts, one of them inside, that helped with a job"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "heart-before-and-after",
+   "can": "notice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "move": [
+      "dance to one song",
+      "march your arms and legs, standing or sitting",
+      "punch the air again and again"
+     ],
+     "listen": [
+      "a hand flat on the chest",
+      "an ear on your chest, listening to your heart"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "sit quietly for a minute first | feel for a heartbeat with {listen} | then {move} together, then feel again the same way",
+   "ask": "ask: what can you feel or hear now? what is different from before? where is it? | answer: the heart, in the middle of the chest, beats faster and harder after moving | whoever's heart is checked must do the moving | if nothing can be noticed at first, that is common",
+   "watch": [
+    {
+     "see": "says or shows it is faster or stronger",
+     "means": "may notice a heart working harder",
+     "next": "ask: why might a moving body want a faster heart? then say: it sends more blood to the muscles"
+    },
+    {
+     "see": "notices nothing before, something after",
+     "means": "usual | a resting heartbeat is hard to feel",
+     "next": "rest together, feel it slow down"
+    },
+    {
+     "see": "talks only about being hot or puffed",
+     "means": "has noticed something else that is true",
+     "next": "say: and the heart? feel or listen again"
+    },
+    {
+     "see": "wants to keep dancing",
+     "means": "moving is the best part",
+     "next": "dance, then try one quick feel at the end"
+    }
+   ],
+   "safety": "clear floor space | stop if child is unwell, dizzy or short of breath | if a doctor has limited exercise, follow that and only listen"
+  },
+  {
+   "id": "breath-in-breath-out",
+   "can": "notice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "mover": [
+      "a strip of tissue",
+      "a thin scarf",
+      "a scrap of paper on the table"
+     ],
+     "hands": [
+      "on the front of the chest",
+      "on the sides of the ribs"
+     ]
+    }
+   },
+   "materials": "{mover}",
+   "setup": "adult holds or places {mover} in front of child | child puts both own hands {hands}, takes a big breath in, then blows",
+   "ask": "ask: what did your hands feel? where did the air go when you breathed in? | answer: the chest gets bigger; air goes into two lungs, one on each side of the chest",
+   "watch": [
+    {
+     "see": "says the chest got bigger, or that air is in there",
+     "means": "may link breath with the chest",
+     "next": "ask: and when the air goes out, what does the chest do?"
+    },
+    {
+     "see": "says the air goes in the tummy",
+     "means": "the belly moves with breath too, so a fair idea",
+     "next": "feel belly and ribs together, say the lungs are up here"
+    },
+    {
+     "see": "blows, does not notice own chest",
+     "means": "the moving thing is more interesting",
+     "next": "let child feel your ribs while you breathe"
+    },
+    {
+     "see": "breathes many times fast",
+     "means": "excited",
+     "next": "rest, then one slow breath each"
+    }
+   ],
+   "safety": "one or two big breaths at a time | stop if dizzy | tissue and paper scraps: not for a child who mouths things | scarf: hold it, never around the neck"
+  },
+  {
+   "id": "where-does-it-live",
+   "can": "place",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "token": [
+      "a scrap of paper",
+      "a clean sock",
+      "a flat hand"
+     ]
+    },
+    "rows": [
+     {
+      "part": "a brain",
+      "home": "in the head, under the hard skull",
+      "job": "it thinks, and tells the body what to do"
+     },
+     {
+      "part": "a heart",
+      "home": "in the middle of the chest, a little to the left",
+      "job": "it pumps blood round the body"
+     },
+     {
+      "part": "two lungs",
+      "home": "in the chest, one on each side",
+      "job": "they take in air when we breathe"
+     },
+     {
+      "part": "a stomach",
+      "home": "high in the belly, just under the ribs, a little to the left",
+      "job": "it holds food and starts to break it down"
+     }
+    ]
+   },
+   "materials": "{token}",
+   "setup": "sit or stand facing each other | adult does not point or look at the place",
+   "ask": "say: you have {part} inside you | ask: where is it? hold {token} there on yourself | then: what does it do? | answer: {home}; {job} | for lungs, either side of the chest is right",
+   "watch": [
+    {
+     "see": "holds it close to the right place and tells a job",
+     "means": "may know both the place and the job",
+     "next": "ask for another inside part, or the same one on a doll"
+    },
+    {
+     "see": "right place, no job",
+     "means": "place often comes first",
+     "next": "do something that uses it: think of a rhyme, breathe, feel the heartbeat, take a sip"
+    },
+    {
+     "see": "if it was the stomach: placed low, or over the whole belly",
+     "means": "tummy often means the whole front",
+     "next": "say the belly is all of this; the stomach is one part, up here under the ribs"
+    },
+    {
+     "see": "does not know",
+     "means": "inside parts cannot be seen, so somebody has to tell us",
+     "next": "tell and show on yourself, ask again another day"
+    }
+   ],
+   "safety": "paper scrap: not for a child who mouths things, use a sock or a hand"
+  },
+  {
+   "id": "hard-and-soft",
+   "can": "bone",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "first": [
+      "your own",
+      "your child's, if they like"
+     ]
+    },
+    "rows": [
+     {
+      "hard": "the top of the head",
+      "inside": "the brain"
+     },
+     {
+      "hard": "the ribs",
+      "inside": "the heart and lungs"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "feel two places gently with fingertips, beginning with {first}: {hard}, then the soft middle of the belly",
+   "ask": "ask: which is hard? what might the hard part be for? what is inside, under the hard part, that it keeps safe? | answer: feel {hard}: there is bone just under the skin; it protects {inside}",
+   "watch": [
+    {
+     "see": "says it keeps something safe, and names it",
+     "means": "may see why bones are where they are",
+     "next": "ask: what do people wear to help the skull on a bike? why?"
+    },
+    {
+     "see": "knows hard and soft, not what is inside",
+     "means": "has felt the bone; the inside is new",
+     "next": "tell it, then ask child to teach a toy"
+    },
+    {
+     "see": "says bones are for standing up",
+     "means": "true too",
+     "next": "say yes, and these ones also keep something safe"
+    },
+    {
+     "see": "giggles or pulls away",
+     "means": "it tickles, or touch is not welcome now",
+     "next": "child feels only their own"
+    },
+    {
+     "see": "says it keeps the belly safe",
+     "means": "the belly was the soft place just felt, so a fair answer | the lowest ribs do cover the top of the belly",
+     "next": "put the hand back on {hard}: what is inside, right under here?"
+    }
+   ],
+   "safety": "gentle fingers, no pressing | no touching a child who does not want it"
+  },
+  {
+   "id": "who-helped",
+   "can": "team",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "early": [
+      "the parts we can see",
+      "the parts hidden inside"
+     ]
+    },
+    "rows": [
+     {
+      "things": "a cup of water each",
+      "job": "take a drink of water",
+      "helpers": "hand, arm, lips, tongue, throat, stomach, brain"
+     },
+     {
+      "things": "a ball",
+      "job": "roll a ball to each other and stop it",
+      "helpers": "eyes, arms, hands, back, heart, brain"
+     },
+     {
+      "things": "nothing",
+      "job": "sing a song you both know",
+      "helpers": "lungs, throat, mouth, ears, brain"
+     },
+     {
+      "things": "a pile of socks",
+      "job": "carry a pile of socks to another room",
+      "helpers": "arms, hands, legs, eyes, heart, brain"
+     }
+    ]
+   },
+   "materials": "{things}",
+   "setup": "do it together: {job}",
+   "ask": "ask: which parts of you helped? think first of {early} | any more? | possible answers: {helpers} | parts a child does not have or use are left out; ask what did the job for them",
+   "watch": [
+    {
+     "see": "names two or more, one of them inside",
+     "means": "may see that parts work together | if you named inside parts first, part of that was your hint",
+     "next": "ask: what did your brain do?"
+    },
+    {
+     "see": "names one part",
+     "means": "names the part that did most",
+     "next": "do it again slowly: and what else moved?"
+    },
+    {
+     "see": "names only outside parts",
+     "means": "inside parts give few signs",
+     "next": "feel the heart or the breath and ask again"
+    },
+    {
+     "see": "names a thing, such as the ball or the cup",
+     "means": "may be telling the story, not the body part",
+     "next": "ask: and which part of you?"
+    }
+   ],
+   "safety": "clear floor space | sit to drink"
+  }
+ ],
+ "left_out": {
+  "names of outside parts, joints": "covered by naming my body parts",
+  "tap the part on a figure on screen": "young children do less well on a flat figure than on a real body | no pictures of inside parts",
+  "heart shape": "the drawn heart is a sign, not the shape of a real heart | say so if it comes up",
+  "digestion, blood vessels": "later topics",
+  "one right way to use a body": "bodies differ"
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "title": "Drawing what you see",
+ "intro": "Your child is learning to draw what the eye sees from one seat, comparing sizes, slants and gaps.",
+ "errors": {
+  "draws-what-it-knows": {
+   "means": "This is very common at every age.",
+   "next": "Shut one eye and trace the edge in the air."
+  },
+  "bends-the-arm": {
+   "means": "The arm gets tired, and then the measures cannot be compared.",
+   "next": "Lock the elbow, both times."
+  },
+  "forgets-to-compare": {
+   "means": "Your child may think that the drawing must be as big as the thing.",
+   "next": "Ask, \"How many times does the short side go into the long one?\""
+  },
+  "trusts-the-drawing": {
+   "means": "The drawing took work.",
+   "next": "Measure once more. If both say the same, change the line."
+  },
+  "moves-the-seat": {
+   "means": "Your child may not notice how much changes.",
+   "next": "Look at one cup from two chairs."
+  }
+ },
+ "tasks": {
+  "measure-with-a-pencil": {
+   "title": "Measure with a pencil",
+   "about": "This checks whether your child knows how to measure with a pencil and what the measure says."
+  },
+  "the-pencil-as-a-ruler": {
+   "title": "The pencil as a ruler",
+   "materials": "You need {thing}, paper on a board, a soft pencil and a bit of tape to mark the chair.",
+   "setup": "Your child sits with {thing} in full view. Nobody stands within reach of the arm with the pencil.",
+   "say": "\"Arm straight, one eye shut, blunt end up. Slide your thumb along until the width fits. Turn the pencil upright. How often does it go into the height?\" Then ask this: {q} Say a guess first, then measure. Your child draws the whole height and width as two light marks, then the parts, and measures again halfway through. Ask, \"Where were your eyes most wrong?\"",
+   "watch": [
+    {
+     "see": "Measures, draws, measures again.",
+     "means": "Your child may be letting the thing decide.",
+     "next": "Ask, \"Which measure do you need least now?\""
+    },
+    {
+     "see": "Bends the arm.",
+     "means": "Nearly everybody does.",
+     "next": "Say, \"Like a broomstick, both times.\""
+    },
+    {
+     "see": "Wants the drawing as big as the pencil measure.",
+     "means": "Your child may be mixing size with comparison.",
+     "next": "Ask, \"Twice as high as wide: how does that look twice as big?\""
+    },
+    {
+     "see": "Would rather draw freely.",
+     "means": "Measuring breaks the flow.",
+     "next": "Let your child draw freely first, then use the pencil for one check only."
+    }
+   ],
+   "safety": "Blunt end up, point away from all faces, arm’s length clear on every side. Pencils and pens: point down when walking about. Nobody walks with the pencil held out."
+  },
+  "draw-the-holes": {
+   "title": "Draw the holes",
+   "materials": "You need {thing}, a plain wall or a sheet behind it, paper and a pencil.",
+   "setup": "Put {thing} in front of the plain wall and draw a frame on the paper.",
+   "say": "\"Today you do not draw the thing. You draw the holes.\" Your child shuts one eye, chooses one gap and draws its shape like a puzzle piece, then the gap next to it. Gaps to look for: {gaps}. Color the gaps and leave the rest white. Ask, \"What has turned up in the white?\" Compare with a drawing done the usual way and ask, \"What is better in which one?\"",
+   "watch": [
+    {
+     "see": "The thing turns up by itself.",
+     "means": "Your child may have seen shapes, not names.",
+     "next": "Ask, \"Which gap was the biggest surprise?\""
+    },
+    {
+     "see": "Draws the thing after all.",
+     "means": "The usual way is strong.",
+     "next": "Name each gap, such as a boot, a sail or a tooth."
+    },
+    {
+     "see": "The gaps do not fit together.",
+     "means": "Each one was drawn alone.",
+     "next": "Measure the first gap with the pencil and compare the others."
+    },
+    {
+     "see": "Finds it confusing.",
+     "means": "Many people do at first.",
+     "next": "Do only one gap today, or go back to drawing it as you see it."
+    }
+   ],
+   "safety": "Pencils and pens: point down when walking about. Plant: nothing in the mouth, wash hands after. Chair: nobody climbs on it. Sheet: fixed so that nobody trips; never round a neck."
+  },
+  "whose-seat-was-it": {
+   "title": "Whose seat was it?",
+   "materials": "You need {thing}, paper and a pencil for each person, and three or four chairs.",
+   "setup": "Put {thing} in the middle of the table. Everybody sits on another side and draws for ten minutes without talking about it.",
+   "say": "Mix the drawings on the floor. \"Find out who sat where, only from the drawings.\" Then sit in each seat and check. For you, the clue: {clue}. Ask, \"All of them show the same thing, so which drawing is right?\" All are, each from its own seat. Then your child draws it as it would look from an empty seat, and checks.",
+   "watch": [
+    {
+     "see": "Points at what is hidden or turned.",
+     "means": "Your child may be reading the place from the drawing.",
+     "next": "Ask, \"How high were their eyes?\""
+    },
+    {
+     "see": "Goes by whose drawing is like whose.",
+     "means": "Your child knows each person's hand.",
+     "next": "Cover the names and ask for a clue in the thing."
+    },
+    {
+     "see": "Somebody drew the handle though it was hidden.",
+     "means": "That person drew what they know.",
+     "next": "Sit there together and ask, \"Can you see it?\""
+    },
+    {
+     "see": "Compares who draws better.",
+     "means": "It happens in families.",
+     "next": "Say, \"Today we look for seats, not for the best.\""
+    }
+   ],
+   "safety": "Pencils and pens: point down when walking about. Small pieces: choking risk for a child under 3 or one who mouths things. Sturdy things, no glass."
+  },
+  "three-visits": {
+   "title": "Three visits",
+   "materials": "You need {thing}, three sheets of paper, one pencil and a clock.",
+   "setup": "Draw on three days, ten minutes each, from the same seat.",
+   "say": "Day one: \"Draw {thing}.\" Put the sheet away and do not show it. Day two: a new sheet, and your child first looks for one whole minute with empty hands, then draws. Then ask this: {look} Day three is the same. Lay all three side by side. Ask, \"What do you know now that you did not see on day one?\" Ten minutes are enough, longer if your child wants to.",
+   "watch": [
+    {
+     "see": "Finds something new each time.",
+     "means": "Your child may be looking longer and longer.",
+     "next": "Ask, \"What would you look for on day four?\""
+    },
+    {
+     "see": "The third looks like the first.",
+     "means": "Your child may be drawing from memory of the drawing.",
+     "next": "Turn the thing round, or look at one small part only."
+    },
+    {
+     "see": "Day three is less pretty.",
+     "means": "Looking hard can make lines stiff.",
+     "next": "Say, \"It shows more. Which line do you like?\""
+    },
+    {
+     "see": "There is no time for three days.",
+     "means": "It happens.",
+     "next": "Three times in one day also works."
+    }
+   ],
+   "safety": "Only you use the knife; cut food stays in the refrigerator between the days and is thrown away after, not eaten; seeds: choking risk for a child under 3 or one who mouths things. Window closed, no climbing on the sill; never look at the sun. Pencils and pens: point down when walking about."
+  }
+ },
+ "lines": {
+  "sight.arm": "How do you hold your arm? Tap one. Then tap the check mark.",
+  "sight.arm.why": "Closer to the eye the pencil covers more. Only with the same distance can two measures be compared.",
+  "sight.twice": "How high must you draw it? Tap one. Then tap the check mark.",
+  "sight.twice.why": "Two times as high as wide, so 2 × 3 = 6. The drawing may be bigger than the mug.",
+  "sight.legs": "How many do you draw? Tap one. Then tap the check mark.",
+  "sight.legs.why": "The fourth one hides behind another. Move your chair and it may come out.",
+  "sight.wrong": "What do you change? Tap one. Then tap the check mark.",
+  "sight.wrong.why": "Two measures agree. Light lines are easy to change.",
+  "sight.coin": "Which shape does your eye see? Tap one. Then tap the check mark.",
+  "sight.coin.why": "You look at it from the side. From straight above it would be a circle.",
+  "sight.tree": "Which one is bigger in your drawing? Tap one. Then tap the check mark.",
+  "sight.tree.why": "Far things look small. The pencil shows it: measure both.",
+  "sight.seat": "What do you do? Tap one. Then tap the check mark.",
+  "sight.seat.why": "From another place every edge moves. Mark your chair with tape next time.",
+  "sight.eye": "What helps? Tap one. Then tap the check mark.",
+  "sight.eye.why": "Each eye looks from its own place. One eye gives one picture.",
+  "sight.slant": "How can the pencil help? Tap one. Then tap the check mark.",
+  "sight.slant.why": "Then move your arm to the paper and keep the tilt. That is how you carry a slant over."
+ }
+}

@@ -27,49 +27,66 @@ status: validated
 # Light and Shadow
 
 ## Core Idea
-Light and shadow are the visual tools by which flat shapes are perceived as three-dimensional forms. A lit object displays a consistent vocabulary: highlight (brightest point of direct light), light area, mid-tone, form shadow (shadow on the object itself), core shadow (darkest part of the form shadow), reflected light (secondary light bouncing back into shadow), and cast shadow (the shadow the object throws onto surrounding surfaces). Understanding this vocabulary allows an artist to convincingly render any object under any lighting condition.
+Light and shadow show that a thing is solid. There are two shadows. The form shadow is on the thing itself, on the side away from the light. The cast shadow is the one the thing throws on the table or ground. A shiny thing has a brightest spot, the highlight. The darkest band on the thing is the core shadow. Near the table, a little light comes back, called reflected light. The thin line where thing and table touch is often darkest of all. Books differ a little in these names.
 
 ## How It's Best Learned
-Set up a single strong light source (a lamp) and draw simple objects — sphere, cube, cylinder — following the full shadow vocabulary. Vary the light angle and redraw to internalize how shadow shifts with light position.
+1. Set a plain white ball or a small box on white paper. Put one lamp at the side, higher than the thing, and dim the room. Clear the floor first. Use a flashlight or a cool LED lamp, never into eyes. Keep the cord where nobody trips. No candles.
+2. Point to the light side, the dark side, the shadow on the table, the darkest line and the glow near the table.
+3. Draw a map of these parts with their names. Do not shade yet.
+4. Move the lamp. Which parts move with it?
+5. Swap the white paper for black. What happens to the dark side?
+6. Lift the thing. When does the shadow let go of it?
+7. Now shade, using your map.
+
+Never look at the sun. Stuck because everything looks one gray? Use a stronger lamp, a darker room and only one light.
 
 ## Common Misconceptions
-- Shadows are simply black or dark gray — shadows contain reflected light and often show color.
-- The darkest dark is always in the shadow — the core shadow is darkest, but reflected light lifts values within the shadow zone.
+- "A shadow is black all over." Light comes back from the table and near things. Hold white paper close and watch.
+- "There is one shadow." There are two: one on the thing and one that it throws.
+- "A shadow always touches its thing." Lift a ball and see.
+- "The shadow lies on the side of the lamp." The thing is in the way, so the shadow lies on the far side.
+- "The dark band on the ball must be the darkest place." Look at the line where the ball touches the table.
 
 ## Questions
 
 ```yaml
-- question: "Which term describes the shadow an object throws onto surrounding surfaces — distinct from the shadow on the object itself?"
+- question: "A ball lies under a lamp. What is the dark shape on the table called?"
   type: multiple-choice
   options:
+    - "Highlight"
     - "Form shadow"
-    - "Core shadow"
-    - "Reflected light"
     - "Cast shadow"
-  answer: 3
-  explanation: "A cast shadow is the shadow projected by an object onto another surface (the table beneath a sphere, the floor beside a cylinder). It is distinct from the form shadow, which is the shadow on the object itself. Cast shadows typically have harder edges near the object and softer edges further away, and their shape is determined by the light source direction and the geometry of the receiving surface."
+    - "Reflected light"
+  answer: 2
+  explanation: "The ball throws, or casts, it onto the table. The form shadow is on the ball itself."
 
-- question: "Shadows in a well-observed drawing should typically be rendered as flat, dark gray areas with no variation in value."
+- question: "White paper beside a ball can make the dark side of the ball lighter."
   type: true-false
-  answer: false
-  explanation: "This is one of the most common errors in beginner drawings. Shadows contain reflected light — secondary illumination bouncing from surrounding surfaces back into the shadow zone. This means the shadow is not uniformly dark: the core shadow (the area least reached by any light) is darkest, but reflected light lifts the values in the rest of the shadow area. Additionally, shadows often contain color from the surrounding environment."
+  answer: true
+  explanation: "The paper sends some of the lamp light back. So a shadow is seldom equally dark all over."
 
-- question: "What is the difference between a form shadow and a cast shadow, and why does the distinction matter for drawing?"
+- question: "You draw a ball. How can the shadow show whether the ball lies on the table or floats?"
   type: short-answer
-  answer: "A form shadow is on the object itself — the area turned away from the light source. A cast shadow is projected onto an external surface. The distinction matters because they have different visual properties: form shadows are gradual and follow the object's surface; cast shadows have more definite edges and shapes determined by the geometry of light, object, and receiving surface."
-  explanation: "Confusing the two leads to drawings where all shadow areas look the same — flat and undifferentiated. Form shadows model the three-dimensional volume of the object; cast shadows anchor objects to their environment and communicate light direction. Treating them with different edge qualities and value gradations is what makes a drawing read as spatially convincing."
+  answer: "Lying: ball and shadow touch. Floating: there is a gap between them."
+  explanation: "You can try it with a real ball and a lamp. The shadow lets go when you lift the ball."
 ```
 
 ## Explainer
 
-From your study of value and tone, you know that lighter values advance and darker values recede — that value contrast is the primary means by which a flat drawing reads as three-dimensional. Light and shadow is the system that generates those value differences: it is the vocabulary that translates how light actually falls on objects into a consistent set of terms you can observe, name, and render.
+Put a plain white ball near a lamp. It is white all over, and still your eyes find many grays on it.
 
-Every object under a single light source displays a predictable sequence of values. Starting from the brightest: the **highlight** is the point of most direct reflection, appearing nearly white on shiny surfaces. Moving away from the light, the **light area** and **mid-tone** describe the gradual transition as the surface turns away. At the boundary where the light stops reaching, the **form shadow** begins — this is shadow on the object itself, distinct from anything around it. Within the form shadow, the **core shadow** is the darkest value: the zone most sheltered from both the primary light and any secondary light sources. Beyond the core shadow, **reflected light** — secondary illumination bouncing from nearby surfaces — lifts the values at the far edge of the shadow, meaning the shadow is not uniformly dark. Finally, the **cast shadow** is what the object projects onto surrounding surfaces.
+The side that faces the lamp is bright. If the thing is shiny, one tiny spot there is brightest, called the highlight. As the surface turns away, it darkens. On a ball this happens little by little. On a box it jumps at the edge.
 
-This vocabulary matters because it gives you a checklist. When drawing a sphere, you are not guessing at values — you are locating each zone systematically. Where is the core shadow? Where does reflected light enter? Where does the cast shadow begin and how does its edge quality change with distance from the object? Rendering each zone with its correct relative value, and each transition with its correct edge quality (hard or soft), produces a drawing that reads as three-dimensional without requiring perfect technique.
+The part turned away from the light is the form shadow, and the deepest band in it is the core shadow. Look low down, near the table. Often it gets a bit lighter there, because the table bounces light back up.
 
-The two most common beginner errors both involve simplification. The first is painting or drawing shadows as flat, uniform dark gray — ignoring the value variation within the shadow zone caused by reflected light. A form shadow that is uniformly dark looks pasted on rather than wrapped around a form. The second is treating all edges as equally hard — when in reality, the edge between the light area and form shadow (the terminator) is often soft and gradual on rounded forms, while the edge of a cast shadow is often crisper near the object and softens with distance.
+The ball also throws a shadow onto the table, away from the lamp. This is the cast shadow. Move the lamp and it slides. Raise the lamp and it shrinks. Lower the lamp and it stretches.
 
-Because you already understand value and form from those prerequisite topics, you have the tools to apply this vocabulary immediately. Set up a single lamp, place a simple object — a ball, a mug, a crumpled piece of paper — and work through the full shadow vocabulary systematically. Vary the light angle and redraw. The goal is not to produce a finished drawing but to develop the habit of seeing these distinct zones rather than seeing undifferentiated "dark areas."
+Peek where ball meets table. That skinny line is often the darkest place of all. Some books name it the contact shadow or occlusion shadow.
+
+When you draw, first decide where your light is. Then every bright and dark part has to agree with it. Draw a ball apart from its shadow and it seems to float.
+
+Try the parts on a real thing. Point to each one before you draw anything, and then move the lamp. Which parts move along with it? The names may be a little different in another book, but you can still find each spot.
+
+These parts are a map, not a law. Two lamps, a cloudy sky or a dark table can change what you see.
 
 

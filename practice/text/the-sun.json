@@ -1,0 +1,159 @@
+{
+ "title": "The sun",
+ "intro": "The sun gives light and warmth, and plants use its light to grow. A shadow forms on the side away from the light, and the sun seems to move across the sky, though really Earth is turning. The sun is a star, a huge ball of hot glowing gas, and your child should never look at it.",
+ "errors": {},
+ "tasks": {
+  "shadow-in-front": {
+   "title": "Shadow in front",
+   "materials": "A sunny day and open ground. Morning or late afternoon gives long shadows.",
+   "setup": "Everyone looks at the ground. Turn until your child's own shadow is in front of them.",
+   "say": "\"We never look at the sun. Which side of you is the sunlight on, your front or your back? Which side is your shadow?\" For you: the light is on the back and the shadow is in front. Then say, \"Now try to {trick}.\"",
+   "watch": [
+    {
+     "see": "Says the light comes from behind.",
+     "means": "Your child may link the shadow with the light, on opposite sides.",
+     "next": "Ask your child to turn so the shadow is at their side, then ask, \"Where is the light now?\""
+    },
+    {
+     "see": "Feels which side is warm.",
+     "means": "That is a fine way to know.",
+     "next": "Ask, \"Does the warm side ever have the shadow?\""
+    },
+    {
+     "see": "Says the shadow follows because it wants to.",
+     "means": "Your child may be playing, or may see it as alive.",
+     "next": "Stop still together and ask, \"What does it do?\""
+    },
+    {
+     "see": "Turns to look for the sun.",
+     "means": "That is natural.",
+     "next": "Turn your child back to the ground at once. Say, \"The shadow tells us. Our eyes stay safe.\""
+    }
+   ],
+   "safety": "Never look at the sun, even with sunglasses or through cloud. In strong sun, use hats and shade and keep it short. Play on clear ground, away from the street.",
+   "values": {
+    "make it wave": "make it wave",
+    "hide it inside a bigger shadow": "hide it inside a bigger shadow"
+   }
+  },
+  "where-did-it-go": {
+   "title": "Where did it go",
+   "materials": "You need {thing}, and paper and a pencil, or chalk.",
+   "setup": "Put {thing} in the sun, on the ground or a sunny floor. Draw around its shadow. Do not move it after that.",
+   "say": "\"We never look at the sun. Where will the shadow be {wait}? Put your finger there.\" Look again, then ask, \"What moved?\" For you: the shadow moved and the object did not. From the ground the sun seems to cross the sky, because Earth turns.",
+   "watch": [
+    {
+     "see": "Guesses a new place.",
+     "means": "Your child may expect shadows to change.",
+     "next": "Mark it a third time and ask, \"Is it going the same way?\""
+    },
+    {
+     "see": "Guesses it will stay.",
+     "means": "That is sensible, since the object stays.",
+     "next": "Look, then ask what else could have changed."
+    },
+    {
+     "see": "Says somebody moved the object.",
+     "means": "Your child is looking for a cause.",
+     "next": "Draw around the foot of the object too, and try again."
+    },
+    {
+     "see": "The shadow has gone.",
+     "means": "Cloud or a building is in the way, or the sunny patch has moved on.",
+     "next": "Ask, \"What is missing now?\""
+    }
+   ],
+   "safety": "Never look at the sun, even with sunglasses or through cloud. On a hot day use hats and shade. Ground in the sun can burn, so test it with the back of your hand. Chalk is not for a child who mouths things."
+  },
+  "long-shadow-short-shadow": {
+   "title": "Long and short shadows",
+   "materials": "A flashlight and {toy}.",
+   "setup": "Dim the room and stand {toy} on the floor. Your child holds the flashlight and keeps it pointed there.",
+   "say": "\"Make its shadow {want}.\" Then ask, \"What did you do with the light?\" For you: a light held low makes it long, and a light held high above makes it short. Then ask, \"Outside, when are shadows long?\" It is in the morning and evening, when the sun is low.",
+   "watch": [
+    {
+     "see": "Moves the light up or down on purpose.",
+     "means": "Your child may link the height of the light and the shadow.",
+     "next": "Ask for the other kind of shadow."
+    },
+    {
+     "see": "Moves the light nearer or farther.",
+     "means": "That changes the shadow too.",
+     "next": "Ask your child to now try high and low."
+    },
+    {
+     "see": "Moves the object.",
+     "means": "Your child has found another way.",
+     "next": "Say that the object stays, and only the light may move."
+    },
+    {
+     "see": "Makes shadow animals.",
+     "means": "Your child is exploring.",
+     "next": "Play first, and ask later."
+    }
+   ],
+   "safety": "Do not shine the flashlight in eyes. Use a flashlight only, with no hot lamp. Never use the real sun for this one, and keep eyes on the shadow."
+  },
+  "drying-race": {
+   "title": "Drying race",
+   "materials": "A cup of water, and dry paving with a sunny spot and a shady spot close together.",
+   "setup": "Have your child dip one hand and make a wet print on the first spot, {make}. Then dip the same hand again and make the second print at once, so both start equally wet.",
+   "say": "\"We never look at the sun. Which will dry first? Why?\" Look every minute or two, since a print on warm ground dries fast. Then ask, \"What did the sun do?\" For you: usually the sunny one dries first, though wind can change it.",
+   "watch": [
+    {
+     "see": "Chooses the sunny one and says it is warm.",
+     "means": "Your child may know that sunshine warms things.",
+     "next": "Ask, \"What else around here is the sun drying?\""
+    },
+    {
+     "see": "Chooses by which print looks smaller.",
+     "means": "That is a fair idea.",
+     "next": "Make both again with the same hand, dipped each time."
+    },
+    {
+     "see": "Says the water has gone, with no reason.",
+     "means": "This is usual. The water has gone into the air, which cannot be seen.",
+     "next": "Feel the ground and ask, \"Warm or cool?\""
+    },
+    {
+     "see": "Makes more handprints.",
+     "means": "That is good testing.",
+     "next": "Ask for one in the shade too."
+    }
+   ],
+   "safety": "Never look at the sun, even with sunglasses or through cloud. Ground in the sun can burn, so test it with the back of your hand first. If it is hot, drip water from a cup and do not press a hand on it. Use hats and shade. Stay away from cars."
+  },
+  "sun-at-work": {
+   "title": "The sun at work",
+   "materials": "Nothing to gather.",
+   "setup": "Go {where} in the daytime. On a cloudy day, warming and drying are hard to find, so pick again or choose light or growing.",
+   "say": "\"The sun is doing jobs. We never look at it. Can you find it {job}? Show me.\" Possible finds: {finds}.",
+   "watch": [
+    {
+     "see": "Shows one and tells what the sun does there.",
+     "means": "Your child may know what the sun gives us.",
+     "next": "Ask, \"How would this be different with no sun at all?\""
+    },
+    {
+     "see": "Shows a lamp or a heater.",
+     "means": "Those give light or warmth too.",
+     "next": "Ask, \"Who turns that one on? And the other?\""
+    },
+    {
+     "see": "Says there is no sun today because it is cloudy.",
+     "means": "Your child may think a hidden sun does nothing.",
+     "next": "Ask, \"Is it dark like night? Then where is the light from?\""
+    },
+    {
+     "see": "Wants to look up at the sun.",
+     "means": "That is natural.",
+     "next": "Say, \"We look at what it does, never at it.\""
+    }
+   ],
+   "safety": "Never look at the sun, even with sunglasses or through cloud. Hold hands near streets. At a window, keep it closed or guarded, with no climbing. Things in strong sun can be hot.",
+   "values": {
+    "at home by the windows": "to the windows at home"
+   }
+  }
+ }
+}

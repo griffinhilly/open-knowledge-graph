@@ -1,0 +1,139 @@
+{
+ "title": "Animals and the seasons",
+ "intro": "Your child is learning that animals get through a hard season in different ways: they travel, hibernate, or stay active and cope.",
+ "errors": {
+  "thinks-only-birds-travel": {
+   "means": "Your child may link migration with birds only.",
+   "next": "Ask, \"How could it travel far, by swimming or on its own wings?\""
+  },
+  "thinks-all-birds-travel": {
+   "means": "Your child may think all birds leave for winter.",
+   "next": "Ask, \"Which birds do you see here in the cold months?\""
+  },
+  "thinks-it-sleeps-all-winter": {
+   "means": "Your child may think that animals we rarely see are asleep.",
+   "next": "Ask, \"Have you seen its tracks in snow?\""
+  },
+  "misses-a-hibernator": {
+   "means": "Your child may not know the animal.",
+   "next": "Look it up together and ask, \"Where is it in January?\""
+  },
+  "wrong-way": {
+   "means": "Your child may not know this animal yet.",
+   "next": "Ask, \"What does it eat, and can it find that in winter?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two names that belong together.",
+   "next": "Say both names and what is different about them. Then play again."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or may have tapped too fast.",
+   "next": "Read the clue again, and look the word up in the lesson together."
+  }
+ },
+ "tasks": {
+  "where-does-it-go-in-winter": {
+   "title": "What it does in winter",
+   "about": "This checks whether your child knows how an animal gets through winter."
+  },
+  "whose-trick-is-it": {
+   "title": "Whose trick is it",
+   "about": "This checks whether your child links an animal to its own way through the seasons."
+  },
+  "a-coat-for-a-cup": {
+   "title": "A coat for a cup",
+   "materials": "Two matching plastic cups with lids, lukewarm water, {coat}, and clean fingers or a thermometer made for water, such as a bath one. Not a room thermometer.",
+   "setup": "Fill both cups with the same warm water and close them. Wrap one in {coat}. Then {where}.",
+   "say": "Ask, \"Which will still be warm in half an hour? Does the cover make warmth? How could we find out?\" Later open both. The wrapped one is warmer, but both have cooled. Ask, \"Will a wrapped cup of cold water get warm?\" Only as warm as the room. The cover makes no warmth. It only slows how fast warmth gets in or out. Ask, \"What does thick winter fur do for a deer?\"",
+   "watch": [
+    {
+     "see": "Says the cover keeps the warmth of the water or the body in.",
+     "means": "Your child may know what fur does.",
+     "next": "Ask, \"Why do birds puff up their feathers in the cold?\" It holds more air between them."
+    },
+    {
+     "see": "Says the cover makes it warm.",
+     "means": "This is the most usual idea, since a coat feels warm.",
+     "next": "Do the cold water test and look again after half an hour."
+    },
+    {
+     "see": "Feels no difference.",
+     "means": "The cover may be thin, the cups small or the wait too short.",
+     "next": "Use more layers and wait longer."
+    },
+    {
+     "see": "Says animals put on a coat.",
+     "means": "Your child may be picturing clothes.",
+     "next": "Say, \"The hairs grow longer and closer together in the weeks before winter.\""
+    }
+   ],
+   "safety": "Keep the water lukewarm, never hot, and test it on your wrist. Use plastic, not glass. Wipe up spills, stay near water with a small child about, and empty the cups after."
+  },
+  "plan-for-a-new-animal": {
+   "title": "Plan for a new animal",
+   "materials": "Paper and pencil.",
+   "setup": "Say that a new animal has been discovered. It is made up.",
+   "say": "\"This animal {animal}. The hard season is coming: {season}. How could it get through? Choose a way, draw it, and tell me why it fits. What could go wrong?\" Ways that fit: {fits}.",
+   "watch": [
+    {
+     "see": "Chooses a way that fits what the animal eats and can do.",
+     "means": "Your child can use the idea for a new case.",
+     "next": "Change one thing: now it cannot fly, or it is as small as a mouse."
+    },
+    {
+     "see": "Chooses a way but gives no reason.",
+     "means": "Your child knows the ways.",
+     "next": "Ask, \"What will it eat there?\""
+    },
+    {
+     "see": "Mixes two ways.",
+     "means": "Real animals do too: bears get fat and then sleep in a den.",
+     "next": "Ask, \"Which one does it do first?\""
+    },
+    {
+     "see": "Gives it a heater or a shop.",
+     "means": "It may be a joke, or thinking of people.",
+     "next": "Laugh, then ask, \"And with only its own body and what lies around?\""
+    }
+   ]
+  },
+  "white-hare-brown-ground": {
+   "title": "White hare, brown ground",
+   "materials": "Scraps of white and brown paper, a white and a brown cloth or sheet, and a clock that shows seconds.",
+   "setup": "Tear ten white and ten brown thumb-sized scraps as hares. For the ground, {scene}. Scatter the hares while your child looks away.",
+   "say": "\"You are the owl. Pick up hares one at a time until I say stop.\" Stop after ten seconds and count what is left of each color. Ask, \"Which color was safer, and why?\" Usually {result}. Then ask, \"Shorter days, more than snow, start the coat change. What if snow comes late?\"",
+   "watch": [
+    {
+     "see": "Says the color helps only when it fits the ground.",
+     "means": "Your child may understand what a white coat is for.",
+     "next": "Ask, \"What else could the hare do on a day without snow?\" Keep still in the shade, hide or run."
+    },
+    {
+     "see": "Says the hare will just change back.",
+     "means": "That is natural, since we can change a coat in a minute.",
+     "next": "Say, \"A new coat takes weeks to grow.\""
+    },
+    {
+     "see": "Picks up equal numbers.",
+     "means": "A slow, careful owl sees them all.",
+     "next": "Give less time, or start from farther back."
+    },
+    {
+     "see": "Says the hare wants to be white.",
+     "means": "Your child may think it can choose.",
+     "next": "Ask, \"Does your hair ask you before it grows?\""
+    }
+   ],
+   "safety": "Paper scraps are a choking risk for a child under 3 or one who mouths things, so pick them all up."
+  }
+ },
+ "lines": {
+  "winter-way": "What does this animal do when cold winter comes? Tap one. Then tap the check mark.",
+  "winter-way.travels": "It migrates: it travels far, and it or its young return.",
+  "winter-way.hibernates": "It hibernates: heart and breath slow, its body cools, and fat feeds it.",
+  "winter-way.stays": "It stays and finds food, with thick fur, feathers or stores.",
+  "animal-trick": "Which animal fits the clue? Tap one. Then tap the check mark.",
+  "animal-trick.flip": "Which clue fits this animal? Tap one. Then tap the check mark.",
+  "animal-trick.why": "Each animal has its own way through the hard season."
+ }
+}

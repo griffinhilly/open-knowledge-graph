@@ -1,0 +1,660 @@
+{
+ "topic": "healthy-foods-and-nutrition",
+ "understand": {
+  "different": "different foods bring different things the body needs, so a mix over days matters more than any one meal",
+  "groups": "groups are a tool made by people; countries draw them differently",
+  "swap": "nobody needs one certain food: people with allergies, other customs or little money can get the same helpers elsewhere",
+  "taste": "taste does not tell what a food does for the body",
+  "words": "no food is good or bad; some are for most days, some for now and then"
+ },
+ "can": {
+  "group": {
+   "claim": "recognize",
+   "does": "puts foods in common groups, tricky ones too"
+  },
+  "job": {
+   "claim": "recognize",
+   "does": "links a helper in food with its job"
+  },
+  "swap": {
+   "claim": "transfer",
+   "does": "finds another food for the same job"
+  },
+  "apart": {
+   "claim": "produce",
+   "does": "takes a mixed dish apart into groups"
+  },
+  "meal": {
+   "claim": "produce",
+   "does": "makes a meal that fits a made-up person"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "answers a saying about food"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and ask what it does or where it belongs"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two neighbors, or may be guessing",
+   "next": "say the two side by side and ask what differs"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this word yet, or may be guessing",
+   "next": "look the word up together and use it in a sentence today"
+  },
+  "goes-by-the-shelf": {
+   "looks": "groups by where it is sold or how it looks",
+   "suggests": "may think of the shop: eggs lie by the milk, popcorn by the chips",
+   "next": "ask: what is it made from? plant, animal, milk?"
+  },
+  "does-not-know-the-source": {
+   "looks": "does not know what the food is made of",
+   "suggests": "may never have seen it made",
+   "next": "look at the first word in the list on the package"
+  },
+  "picks-another-helper": {
+   "looks": "picks a food that brings something else",
+   "suggests": "may think all healthy foods do the same",
+   "next": "ask: what job did the missing food do?"
+  }
+ },
+ "lines": {
+  "food-group": "which group is this food put in?",
+  "food-group.fv": "it is a part of a plant such as a fruit, a leaf or a root, so it goes with fruits and vegetables",
+  "food-group.gr": "it is made from the seeds of a grass such as wheat, rice, oats or corn, so it is a grain food",
+  "food-group.pr": "it brings a lot of protein and is not made from milk, so it goes with the protein foods",
+  "food-group.da": "it is made from milk, so it is a dairy food",
+  "does-what": "what in food does this job?",
+  "does-what.why": "foods hold different helpers, and each has its own jobs | no single food holds all of them in the right amount",
+  "swap-food.milk": "which can bring calcium instead?",
+  "swap-food.milk.why": "calcium makes bones hard, and the soft bones of canned sardines are eaten too | soy drinks with calcium added are another way",
+  "swap-food.meat": "which brings plenty of protein?",
+  "swap-food.meat.why": "lentils, beans and peas are full of protein | the other two are mostly water",
+  "swap-food.bread": "which can be the main fuel instead?",
+  "swap-food.bread.why": "potatoes are full of starch, as bread is",
+  "swap-food.orange": "which brings plenty of vitamin C too?",
+  "swap-food.orange.why": "red pepper has a lot of vitamin C",
+  "swap-food.nuts": "which brings protein without any nuts?",
+  "swap-food.nuts.why": "chicken is full of protein | almonds are nuts, also when ground, and melon has little protein",
+  "swap-food.fiber": "which brings fiber too?",
+  "swap-food.fiber.why": "fiber comes from plants | milk and eggs have none",
+  "swap-food.fish": "which brings plenty of protein too?",
+  "swap-food.fish.why": "eggs are full of protein | the other two have very little",
+  "swap-food.spinach": "which is a good choice?",
+  "swap-food.spinach.why": "the orange color shows the stuff from which the body makes vitamin A",
+  "food-group.raisins": "raisins are dried grapes, so they go with fruits",
+  "food-group.onions": "an onion is a part of a plant that grows in the soil, and it goes with vegetables",
+  "food-group.popcorn": "popcorn is whole seeds of corn, and corn seeds count as a grain when dried",
+  "food-group.eggs": "eggs come from hens, not from milk, and bring a lot of protein",
+  "food-group.almonds": "almonds are nuts, and nuts bring protein, so they go with protein foods",
+  "food-group.tofu": "tofu is made from soybeans and brings a lot of protein"
+ },
+ "tasks": [
+  {
+   "id": "which-group",
+   "can": "group",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "food-group",
+    "groups": {
+     "fv": "fruits and vegetables",
+     "gr": "grains",
+     "pr": "protein foods",
+     "da": "dairy foods"
+    },
+    "items": [
+     {
+      "t": "raisins",
+      "g": "fv",
+      "e": {
+       "gr": "goes-by-the-shelf",
+       "pr": "goes-by-the-shelf",
+       "da": "goes-by-the-shelf"
+      },
+      "w": "raisins"
+     },
+     {
+      "t": "spinach",
+      "g": "fv",
+      "e": {
+       "gr": "does-not-know-the-source",
+       "pr": "does-not-know-the-source",
+       "da": "does-not-know-the-source"
+      }
+     },
+     {
+      "t": "canned peaches",
+      "g": "fv",
+      "e": {
+       "gr": "goes-by-the-shelf",
+       "pr": "goes-by-the-shelf",
+       "da": "goes-by-the-shelf"
+      }
+     },
+     {
+      "t": "onions",
+      "g": "fv",
+      "e": {
+       "gr": "does-not-know-the-source",
+       "pr": "does-not-know-the-source",
+       "da": "does-not-know-the-source"
+      },
+      "w": "onions"
+     },
+     {
+      "t": "oatmeal",
+      "g": "gr",
+      "e": {
+       "fv": "does-not-know-the-source",
+       "pr": "does-not-know-the-source",
+       "da": "does-not-know-the-source"
+      }
+     },
+     {
+      "t": "spaghetti made from wheat",
+      "g": "gr",
+      "e": {
+       "fv": "does-not-know-the-source",
+       "pr": "does-not-know-the-source",
+       "da": "does-not-know-the-source"
+      }
+     },
+     {
+      "t": "brown rice",
+      "g": "gr",
+      "e": {
+       "fv": "does-not-know-the-source",
+       "pr": "does-not-know-the-source",
+       "da": "does-not-know-the-source"
+      }
+     },
+     {
+      "t": "plain popcorn",
+      "g": "gr",
+      "e": {
+       "fv": "goes-by-the-shelf",
+       "pr": "goes-by-the-shelf",
+       "da": "goes-by-the-shelf"
+      },
+      "w": "popcorn"
+     },
+     {
+      "t": "eggs",
+      "g": "pr",
+      "e": {
+       "fv": "goes-by-the-shelf",
+       "gr": "goes-by-the-shelf",
+       "da": "goes-by-the-shelf"
+      },
+      "w": "eggs"
+     },
+     {
+      "t": "fish",
+      "g": "pr",
+      "e": {
+       "fv": "does-not-know-the-source",
+       "gr": "does-not-know-the-source",
+       "da": "does-not-know-the-source"
+      }
+     },
+     {
+      "t": "almonds",
+      "g": "pr",
+      "e": {
+       "fv": "goes-by-the-shelf",
+       "gr": "goes-by-the-shelf",
+       "da": "goes-by-the-shelf"
+      },
+      "w": "almonds"
+     },
+     {
+      "t": "tofu",
+      "g": "pr",
+      "e": {
+       "fv": "goes-by-the-shelf",
+       "gr": "goes-by-the-shelf",
+       "da": "goes-by-the-shelf"
+      },
+      "w": "tofu"
+     },
+     {
+      "t": "cheese",
+      "g": "da",
+      "e": {
+       "fv": "does-not-know-the-source",
+       "gr": "does-not-know-the-source",
+       "pr": "does-not-know-the-source"
+      }
+     },
+     {
+      "t": "plain yogurt",
+      "g": "da",
+      "e": {
+       "fv": "does-not-know-the-source",
+       "gr": "does-not-know-the-source",
+       "pr": "does-not-know-the-source"
+      }
+     },
+     {
+      "t": "a glass of cow's milk",
+      "g": "da",
+      "e": {
+       "fv": "goes-by-the-shelf",
+       "gr": "goes-by-the-shelf",
+       "pr": "goes-by-the-shelf"
+      }
+     },
+     {
+      "t": "cottage cheese",
+      "g": "da",
+      "e": {
+       "fv": "goes-by-the-shelf",
+       "gr": "goes-by-the-shelf",
+       "pr": "goes-by-the-shelf"
+      }
+     },
+     {
+      "t": "applesauce",
+      "g": "fv",
+      "e": {
+       "gr": "does-not-know-the-source",
+       "pr": "does-not-know-the-source",
+       "da": "does-not-know-the-source"
+      }
+     },
+     {
+      "t": "corn tortillas",
+      "g": "gr",
+      "e": {
+       "fv": "does-not-know-the-source",
+       "pr": "does-not-know-the-source",
+       "da": "does-not-know-the-source"
+      }
+     },
+     {
+      "t": "chicken",
+      "g": "pr",
+      "e": {
+       "fv": "does-not-know-the-source",
+       "gr": "does-not-know-the-source",
+       "da": "does-not-know-the-source"
+      }
+     },
+     {
+      "t": "a slice of cheddar",
+      "g": "da",
+      "e": {
+       "fv": "does-not-know-the-source",
+       "gr": "does-not-know-the-source",
+       "pr": "does-not-know-the-source"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-job",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 9,
+   "gen": "matchUp",
+   "params": {
+    "ask": "does-what",
+    "pairs": [
+     {
+      "q": "the main fuel in bread, rice and potatoes",
+      "a": "carbohydrate",
+      "near": [
+       "fat"
+      ]
+     },
+     {
+      "q": "building stuff for muscles, in beans, fish and eggs",
+      "a": "protein",
+      "near": [
+       "calcium"
+      ]
+     },
+     {
+      "q": "it makes bones hard; there is much of it in milk",
+      "a": "calcium",
+      "near": [
+       "vitamin D"
+      ]
+     },
+     {
+      "q": "red blood cells need it to carry oxygen; it is in beans and red meat",
+      "a": "iron",
+      "near": [
+       "calcium"
+      ]
+     },
+     {
+      "q": "it helps food move through the gut; whole grains and peas have it",
+      "a": "fiber",
+      "near": [
+       "carbohydrate"
+      ]
+     },
+     {
+      "q": "a store of energy, in oil, butter and nuts",
+      "a": "fat",
+      "near": [
+       "carbohydrate"
+      ]
+     },
+     {
+      "q": "it helps cuts heal; oranges and peppers have it",
+      "a": "vitamin C",
+      "near": [
+       "vitamin A",
+       "vitamin D"
+      ]
+     },
+     {
+      "q": "it helps bones get what they need; skin makes it in sunlight",
+      "a": "vitamin D",
+      "near": [
+       "calcium",
+       "vitamin C"
+      ]
+     },
+     {
+      "q": "it helps eyes see in dim light; the body makes it from carrots",
+      "a": "vitamin A",
+      "near": [
+       "vitamin C",
+       "vitamin D"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "another-way",
+   "can": "swap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "swap-food",
+    "items": [
+     {
+      "id": "milk",
+      "show": "Ari's family does not drink cow's milk.",
+      "a": "Canned sardines with their bones",
+      "no": {
+       "Apple juice from the refrigerator": "picks-another-helper",
+       "A big bowl of plain white rice": "picks-another-helper"
+      }
+     },
+     {
+      "id": "meat",
+      "show": "Tess's family eats no meat.",
+      "a": "Lentils",
+      "no": {
+       "Cucumbers": "picks-another-helper",
+       "Watermelon": "picks-another-helper"
+      }
+     },
+     {
+      "id": "bread",
+      "show": "There is no bread in the house.",
+      "a": "Potatoes",
+      "no": {
+       "Lettuce leaves": "picks-another-helper",
+       "A glass of water": "picks-another-helper"
+      }
+     },
+     {
+      "id": "orange",
+      "show": "Oranges cost too much this week.",
+      "a": "Red pepper",
+      "no": {
+       "White bread": "picks-another-helper",
+       "Cooked chicken": "picks-another-helper"
+      }
+     },
+     {
+      "id": "nuts",
+      "show": "Omar must not eat nuts.",
+      "a": "Cooked chicken",
+      "no": {
+       "Almond butter": "does-not-know-the-source",
+       "Pieces of melon": "picks-another-helper"
+      }
+     },
+     {
+      "id": "fiber",
+      "show": "Jill does not like whole-grain bread.",
+      "a": "Peas",
+      "no": {
+       "Cheese": "picks-another-helper",
+       "Eggs": "picks-another-helper"
+      }
+     },
+     {
+      "id": "fish",
+      "show": "Noah's family does not eat fish.",
+      "a": "Eggs",
+      "no": {
+       "Tomatoes": "picks-another-helper",
+       "Grapes": "picks-another-helper"
+      }
+     },
+     {
+      "id": "spinach",
+      "show": "Lina wants vitamin A but no carrots.",
+      "a": "Sweet potato",
+      "no": {
+       "Plain white rice": "picks-another-helper",
+       "Olive oil": "picks-another-helper"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "take-the-dish-apart",
+   "can": "apart",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dish": "a cheese pizza with tomato",
+      "parts": "crust: grain; tomato: vegetable, or fruit to a plant scientist; cheese: dairy"
+     },
+     {
+      "dish": "vegetable soup with noodles and egg",
+      "parts": "vegetables; noodles: grain; egg: protein food"
+     },
+     {
+      "dish": "a bean burrito",
+      "parts": "wrap: grain; beans: protein food or vegetable; salsa: vegetable; cheese, if there is some: dairy"
+     },
+     {
+      "dish": "fried rice with peas and shrimp",
+      "parts": "rice: grain; peas: vegetable or protein food; shrimp: protein food; oil: fat"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or the real dish at mealtime",
+   "setup": "choose {dish}, real or just in talk",
+   "ask": "say: this is many foods in one. take it apart: what is in it, and which group does each part go in? | possible answer: {parts} | then: what could you add or change so that another group joins in? | an odd answer can be right: recipes differ",
+   "watch": [
+    {
+     "see": "finds the hidden parts, such as flour in a crust",
+     "means": "may think about what food is made of",
+     "next": "ask: which part would you not have found by looking?"
+    },
+    {
+     "see": "names the dish as one thing",
+     "means": "it does come as one thing",
+     "next": "ask: how would you cook it? what goes in first?"
+    },
+    {
+     "see": "puts beans with vegetables, or with protein foods",
+     "means": "both are used",
+     "next": "say: beans can sit in both; groups are made by people"
+    },
+    {
+     "see": "puts potatoes with grains",
+     "means": "some countries do that",
+     "next": "say: right there; in the US they count as a vegetable"
+    }
+   ],
+   "safety": "if it is real food: clean hands, allergies checked, a grown-up handles hot dishes and knives | no remarks about how much or how little anyone eats"
+  },
+  {
+   "id": "a-meal-for-somebody",
+   "can": "meal",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "guest": "someone who cannot have milk",
+      "idea": "rice, beans, peppers, an orange, soy drink with added calcium"
+     },
+     {
+      "guest": "someone who eats no meat or fish",
+      "idea": "pasta with lentil sauce, carrots, yogurt"
+     },
+     {
+      "guest": "someone with a small budget and only one pot",
+      "idea": "potatoes, eggs, frozen peas, an apple"
+     },
+     {
+      "guest": "someone who cannot have wheat",
+      "idea": "corn tortillas, chicken, tomato, cheese, melon"
+     }
+    ]
+   },
+   "materials": "paper and pencil | cooking magazines or shop leaflets if you have them",
+   "setup": "make up a guest: {guest}",
+   "ask": "say: plan one meal that this guest can eat and would enjoy | ask: what does each food do for the body? what is still missing, and could it come at another meal? | one answer: {idea} | one meal need not have everything",
+   "watch": [
+    {
+     "see": "fits the guest and mixes the groups",
+     "means": "may be able to use what they know",
+     "next": "change the guest a little: now there is no stove"
+    },
+    {
+     "see": "plans their own favorite",
+     "means": "of course",
+     "next": "ask: can the guest eat it? which part has to change?"
+    },
+    {
+     "see": "says the guest cannot be healthy without milk, meat or bread",
+     "means": "has heard a rule",
+     "next": "ask: what is it in there that the body wants? where else is it?"
+    },
+    {
+     "see": "talks about being fat, thin or on a diet",
+     "means": "picks it up from others",
+     "next": "say: food is for growing, playing and thinking, and bodies come in many sizes; do not go into anybody's weight"
+    }
+   ],
+   "safety": "a made-up guest | no counting, no talk of good or bad foods, nobody's own plate is judged | a child who worries a lot about eating, or stops eating many foods: talk with their doctor"
+  },
+  {
+   "id": "is-that-so",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "If it tastes good, it must be healthy",
+      "answer": "taste only tells what your tongue likes; some tasty foods bring a lot, others little besides sugar or salt"
+     },
+     {
+      "claim": "If it tastes awful, it must be very healthy",
+      "answer": "no: taste is no sign either way; many foods that bring a lot taste great to someone"
+     },
+     {
+      "claim": "This one berry has everything a body needs",
+      "answer": "no single food does; a mix over the week does the work"
+     },
+     {
+      "claim": "I take vitamin pills, so I need no vegetables",
+      "answer": "plants also bring fiber, water and more; and too much of some vitamins can harm"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: someone tells you: \"{claim}\"",
+   "ask": "ask: what would you answer, kindly? why? | answer: {answer}",
+   "watch": [
+    {
+     "see": "explains with what foods do for the body",
+     "means": "may see why a mix matters",
+     "next": "ask: what would you tell a small brother or sister?"
+    },
+    {
+     "see": "says which foods are bad",
+     "means": "hears it often",
+     "next": "say: no food is bad; we eat some on most days and some now and then"
+    },
+    {
+     "see": "agrees, it sounds healthy",
+     "means": "a clever-sounding claim",
+     "next": "ask: what would be missing after a week?"
+    },
+    {
+     "see": "asks why people say such things",
+     "means": "a good question",
+     "next": "ask: does somebody want to sell something?"
+    }
+   ],
+   "safety": "talk only: no trying out of diets | vitamins and pills only from a grown-up"
+  }
+ ],
+ "left_out": {
+  "servings and portions": "numbers differ by country and by child, and counting is not for this page",
+  "ranking foods": "no good or bad foods",
+  "what each person here ate today": "nobody's plate is judged"
+ },
+ "sources": [
+  "https://medlineplus.gov/ency/article/002093.htm",
+  "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/",
+  "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-a/",
+  "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-c/",
+  "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/",
+  "https://www.nhs.uk/conditions/vitamins-and-minerals/calcium/",
+  "https://www.nhs.uk/conditions/vitamins-and-minerals/iron/",
+  "https://medlineplus.gov/vitamins.html",
+  "https://www.aafp.org/pubs/afp/issues/2026/0700/practice-guidelines-dietary-guidelines.html"
+ ]
+}

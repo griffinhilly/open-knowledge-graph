@@ -1,0 +1,416 @@
+{
+ "topic": "transportation-then-and-now",
+ "understand": {
+  "order": "each new way built on older ones: trains ran behind horses before they ran on steam; bicycles had no pedals at first",
+  "stay": "old ways stay in use: walking, boats, bicycles, animals; big ships carry most goods between countries today",
+  "early": "some new things are old: in 1900 about a third of the cars in the United States were electric; the first underground trains ran in 1863, pulled by steam engines",
+  "who": "who may ride, and who can, was and is not the same for all: Black riders had to give up seats until 1956 in Montgomery; steps keep people with wheelchairs or strollers out",
+  "cost": "tracks and roads helped many and harmed some: railroads crossed Native land without a fair say; cars bring speed, noise and dirty air"
+ },
+ "can": {
+  "line": {
+   "claim": "recognize",
+   "does": "orders the forms of one kind of vehicle"
+  },
+  "think": {
+   "claim": "recognize",
+   "does": "says what a new way to travel changed, and for whom"
+  },
+  "time": {
+   "claim": "transfer",
+   "does": "works out how long a real trip takes in different ways"
+  },
+  "roll": {
+   "claim": "explain",
+   "does": "shows what wheels and rollers change"
+  },
+  "look": {
+   "claim": "transfer",
+   "does": "counts how people travel and asks who is left out"
+  }
+ },
+ "errors": {
+  "only-long-ago": {
+   "looks": "thinks that an old way is no longer used",
+   "suggests": "pictures of old carts look like the past",
+   "next": "ask: who travels like this today, and why?"
+  },
+  "newer-than-it-is": {
+   "looks": "thinks that an old invention is new",
+   "suggests": "it is in the news now",
+   "next": "ask: when was the first one?"
+  },
+  "good-for-all": {
+   "looks": "sees only what was won",
+   "suggests": "speed is easy to see",
+   "next": "ask: who paid for it, and who could not ride?"
+  },
+  "by-itself": {
+   "looks": "leaves out the people who did the work or changed the rule",
+   "suggests": "they are not named",
+   "next": "ask: who laid the tracks? who asked for the ramp?"
+  },
+  "starts-at-the-end": {
+   "looks": "gives the order back to front",
+   "suggests": "may have mixed up which end to start from",
+   "next": "read the question again: what comes first?"
+  },
+  "swaps-two-steps": {
+   "looks": "has the three in a mixed order",
+   "suggests": "may not have compared each pair, or may be guessing",
+   "next": "take two at a time and ask: which of these comes first?"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the little story does not say",
+   "suggests": "may have read fast, or may be guessing",
+   "next": "read the story again together and put a finger on the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-kind-through-time",
+   "can": "line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 9,
+   "params": {
+    "lines": [
+     {
+      "id": "rail",
+      "steps": [
+       "horses pull a coach on rails",
+       "a steam engine pulls a passenger train",
+       "an underground train runs on electricity",
+       "a high-speed train races from Tokyo to Osaka"
+      ]
+     },
+     {
+      "id": "air",
+      "steps": [
+       "a hot-air balloon with people in it",
+       "a glider made of cloth and willow",
+       "the Wright brothers’ airplane with an engine",
+       "a jet full of passengers",
+       "a rocket with people for the space station"
+      ]
+     },
+     {
+      "id": "sea",
+      "steps": [
+       "a hollowed-out log with a paddle",
+       "a wooden ship with sails",
+       "a steamboat with paddle wheels",
+       "a huge ship full of steel containers"
+      ]
+     },
+     {
+      "id": "bike",
+      "steps": [
+       "a wooden one without pedals, pushed with the feet",
+       "one with pedals on the front wheel",
+       "one with a chain to the back wheel",
+       "one with a battery and a small motor for steep hills"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-did-it-change",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "trip",
+    "items": [
+     {
+      "id": "elec",
+      "show": "In 1900 about a third of the cars in the United States were electric. Later nearly all ran on gasoline. Now electric cars are coming back.",
+      "a": "An idea can go away and come back.",
+      "no": {
+       "Electric cars were first made after 2000.": "newer-than-it-is",
+       "In 1900 there were no cars at all.": "newer-than-it-is"
+      }
+     },
+     {
+      "id": "tube",
+      "show": "In 1863 people in London rode in a train under the streets. A steam engine pulled it.",
+      "a": "smoke in the tunnels",
+      "no": {
+       "no wind to push the train along": "not-in-the-story",
+       "nothing, for it was so quick": "good-for-all"
+      }
+     },
+     {
+      "id": "ship",
+      "show": "Your shoes were made in Vietnam. They are in a shop in Ohio.",
+      "a": "in a steel box on a ship",
+      "no": {
+       "in a small plane, one pair at a time": "not-in-the-story",
+       "by train, all of the way": "not-in-the-story"
+      }
+     },
+     {
+      "id": "rail",
+      "show": "The railroad across the United States was ready in 1869. A trip that had taken months now took about a week. More than 10,000 Chinese workers did much of the hardest work. In the photos of the celebration no Chinese faces can be seen.",
+      "a": "many of those who built it",
+      "no": {
+       "the steam engines that met there": "by-itself",
+       "nobody, for it was a happy day": "good-for-all"
+      }
+     },
+     {
+      "id": "land",
+      "show": "The new railroad ran across land where Native nations lived and hunted. Trains brought settlers and soldiers.",
+      "a": "It helped some people and harmed others.",
+      "no": {
+       "It was good, for it was fast.": "good-for-all",
+       "It made no difference to the people who lived there.": "good-for-all"
+      }
+     },
+     {
+      "id": "bus",
+      "show": "In 1955 a rule in Montgomery, Alabama, made Black riders give up seats to white riders. For over a year they walked, shared cars and went to court.",
+      "a": "many people who stood together",
+      "no": {
+       "new buses that had more seats": "by-itself",
+       "the bus company’s own good idea": "by-itself"
+      }
+     },
+     {
+      "id": "ramp",
+      "show": "A city bus has three high steps. Kim uses a wheelchair. Mr. Roy pushes a stroller. The new bus has a ramp.",
+      "a": "both, and people with heavy bags",
+      "no": {
+       "only Kim, for it was built for wheelchairs": "good-for-all",
+       "nobody, for the old bus drove as well": "good-for-all"
+      }
+     },
+     {
+      "id": "donkey",
+      "show": "In a mountain village a donkey carries the mail this week. The path is steep, and no car fits on it.",
+      "a": "An old way can be the best one here.",
+      "no": {
+       "The village must be 200 years behind.": "only-long-ago",
+       "The people there do not know about cars.": "only-long-ago"
+      }
+     },
+     {
+      "id": "town",
+      "show": "People got cars. They could live far from work. The town built wide roads. Now the bakery is too far to walk to.",
+      "a": "where homes, shops and roads are",
+      "no": {
+       "only how fast people can travel to work": "good-for-all",
+       "nothing that one could see": "good-for-all"
+      }
+     },
+     {
+      "id": "walk",
+      "show": "In a big city, a trip of half a mile takes ten minutes on foot. By car it takes fifteen, with parking.",
+      "a": "The oldest way is sometimes the fastest.",
+      "no": {
+       "Walking is for people without cars.": "only-long-ago",
+       "A car is the faster way here.": "good-for-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-long-would-it-take",
+   "can": "time",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "far": [
+      "3 miles (5 kilometers)",
+      "12 miles (20 kilometers)",
+      "60 miles (100 kilometers)"
+     ],
+     "speeds": [
+      "walking 3 miles (5 km) an hour, a bicycle 10 miles (16 km), a car in traffic 30 miles (50 km)",
+      "walking 3 miles (5 km) an hour, a horse and wagon about 4 miles (6 km), a train 60 miles (100 km)"
+     ]
+    }
+   },
+   "materials": "paper and pencil | a map or a map program that you use together",
+   "setup": "choose a place about {far} away; you look up the distance on the road | how fast: {speeds}",
+   "ask": "child guesses first: how long by each way? | then works it out: how many hours or minutes? (example: 12 miles on foot at 3 miles an hour is 4 hours) | write a table | then ask: what do you need on each trip: food, sleep, money, a road? | which way would you choose for a letter, for a piano, for a friend who is ill? | where in the world would people take the slowest way today, and why?",
+   "watch": [
+    {
+     "see": "works out the times",
+     "means": "can use speed",
+     "next": "ask: and there and back?"
+    },
+    {
+     "see": "forgets that people have to rest",
+     "means": "the numbers do not say it",
+     "next": "ask: can you walk 20 hours without a stop?"
+    },
+    {
+     "see": "says nobody would walk that far",
+     "means": "people did, and some do",
+     "next": "ask: who, and why? leave room for: because they had to"
+    },
+    {
+     "see": "takes the fastest each time",
+     "means": "speed is one reason of many",
+     "next": "ask: what does it cost?"
+    }
+   ],
+   "safety": "on paper only | a real walk: together, on a safe way"
+  },
+  {
+   "id": "slide-it-or-roll-it",
+   "can": "roll",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "under": [
+      "eight round pencils",
+      "four empty paper towel tubes, stuffed with paper so that they do not collapse"
+     ]
+    }
+   },
+   "materials": "a shoebox or small carton with books in it | {under} | a rubber band and a ruler, or your own hands as the measure",
+   "setup": "on a smooth floor or table | the box is the load",
+   "ask": "child pushes the box slowly with one finger: how hard is it? | with a rubber band: you hook it on; pull slowly and measure how long the band gets | then put under the box: {under} | push again | ask: what has changed? what happens to the things under the box as it moves? | what must somebody do all the time? (carry the last one to the front) | so what is clever about a wheel on an axle? | when is a sled better than a wheel? (snow, mud, sand)",
+   "watch": [
+    {
+     "see": "sees that rollers come out at the back",
+     "means": "has found why wheels need an axle",
+     "next": "ask: how would you hold them in place?"
+    },
+    {
+     "see": "the box moves askew",
+     "means": "rollers lie crooked",
+     "next": "lay them side by side, all in one direction"
+    },
+    {
+     "see": "hardly any difference",
+     "means": "the load is too light, or the floor very smooth",
+     "next": "put in more books"
+    },
+    {
+     "see": "thinks that the wheel is new",
+     "means": "it is everywhere",
+     "next": "say: carts with wheels are more than 5,000 years old"
+    }
+   ],
+   "safety": "you handle the rubber band, away from faces and eyes | box no heavier than child can lift; fingers and toes not under it | pick up all rollers after: somebody could slip"
+  },
+  {
+   "id": "who-goes-by",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "spot": "a window over the street",
+      "safe": "window closed or guarded, no climbing on the sill; you are beside your child"
+     },
+     {
+      "spot": "the sidewalk in front of your house or a shop",
+      "safe": "you stay beside your child, well back from the edge of the road; write standing still"
+     }
+    ]
+   },
+   "materials": "paper and pencil | a clock",
+   "setup": "stand with your child at {spot} for ten minutes",
+   "ask": "child makes a tally: walking, wheelchair or stroller, bicycle, bus, car, truck, other | before you start, child bets which will win | after: which ways are more than 200 years old? which could not have been here in 1900? | how many people were in most cars? | then ask: who could not get along here easily: somebody with a wheelchair, a small child, somebody who cannot see? what would help? | whom could you tell about it?",
+   "watch": [
+    {
+     "see": "counts people as well as vehicles",
+     "means": "sees more",
+     "next": "ask: how many people in all?"
+    },
+    {
+     "see": "finds a spot that is hard to pass",
+     "means": "real research",
+     "next": "write a letter together to the town"
+    },
+    {
+     "see": "says only cars count",
+     "means": "cars are what traffic means to many",
+     "next": "ask: how did you get to the corner?"
+    },
+    {
+     "see": "very few go by",
+     "means": "a quiet place",
+     "next": "say: write it down; try another time of the day"
+    }
+   ],
+   "safety": "{safe}"
+  }
+ ],
+ "left_out": {
+  "accidents and shipwrecks": "frightening, not needed",
+  "carriage, train, car, airplane, rocket in one line": "long-ago-vs-today has it",
+  "horse carriages as a treat": "not needed"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/History_of_transport",
+  "https://en.wikipedia.org/wiki/History_of_the_bicycle",
+  "https://en.wikipedia.org/wiki/Otto_Lilienthal",
+  "https://en.wikipedia.org/wiki/Steamboat",
+  "https://en.wikipedia.org/wiki/Jet_aircraft",
+  "https://en.wikipedia.org/wiki/High-speed_rail",
+  "https://en.wikipedia.org/wiki/London_Underground",
+  "https://en.wikipedia.org/wiki/History_of_the_electric_vehicle",
+  "https://en.wikipedia.org/wiki/Montgomery_bus_boycott",
+  "https://en.wikipedia.org/wiki/First_transcontinental_railroad",
+  "https://www.nps.gov/articles/archeology-of-chinese-laborers-connected-country.htm",
+  "https://home.nps.gov/gosp/learn/historyculture/chinese-labor-and-the-iron-road.htm",
+  "https://www.ndstudies.gov/gr8/node/198"
+ ],
+ "lines": {
+  "rail": "on rails: put them in order, from the oldest to the newest",
+  "rail.why": "passengers rode behind horses on rails in 1807; steam trains followed in the 1820s, electric underground trains in 1890, the high-speed line in Japan in 1964",
+  "air": "in the air: put them in order, from the oldest to the newest",
+  "air.why": "balloon 1783, Lilienthal’s gliders 1891, the Wright brothers 1903, the first jet for passengers 1952, a space station with people in the 1970s",
+  "sea": "on the water: put them in order, from the oldest to the newest",
+  "sea.why": "log boats are many thousands of years old; ships with sails came after them, steamboats for passengers in 1807, container ships in the 1950s",
+  "bike": "on two wheels: put them in order, from the oldest to the newest",
+  "bike.why": "without pedals in 1817, with pedals in the 1860s, with a chain like ours in 1885; bikes with a battery became common only after 1990",
+  "trip.elec": "what does this show?",
+  "trip.elec.why": "about one car in three was electric in 1900; gasoline was cheap and took cars farther, so it won for a long time",
+  "trip.tube": "what may have been a problem down there?",
+  "trip.tube.why": "steam engines burn coal; electric trains came later and made no smoke",
+  "trip.ship": "how did they most likely cross the ocean?",
+  "trip.ship.why": "ships are slow and cheap for heavy loads; most goods between countries go by sea",
+  "trip.rail": "what is missing from the photo?",
+  "trip.rail.why": "Chinese workers cut tunnels through rock and were paid less than white workers; eight of them laid the last rail, and still the photos of the party leave them out",
+  "trip.land": "what is a fair way to put it?",
+  "trip.land.why": "soldiers and settlers forced many Native nations off their land; hunters who came by train killed most of the buffalo; these nations live today",
+  "trip.bus": "what ended the rule?",
+  "trip.bus.why": "the court said that the rule was against the law, and it ended in December 1956",
+  "trip.ramp": "whom does the ramp help?",
+  "trip.ramp.why": "people who use wheelchairs fought for ramps, and many others now use them",
+  "trip.donkey": "what is right?",
+  "trip.donkey.why": "the way of travel fits the place; it is today",
+  "trip.town": "what did cars change?",
+  "trip.town.why": "a new way to travel changes the shape of towns",
+  "trip.walk": "what follows?",
+  "trip.walk.why": "it depends on the trip"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "naming-your-feelings",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Pretend that nothing is going on\", \"Say 'I feel bad' or 'I feel yucky', or show it another way\", \"Wait until you know the perfect word\", \"Be cross with yourself\"]",
+   "new": "  options: [\"Pretend that nothing is going on\", \"Say 'I feel bad' or 'I feel yucky', or show it another way\", \"Say nothing at all until you know the perfect word\", \"Be cross with yourself\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

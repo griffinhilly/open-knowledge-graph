@@ -1,0 +1,227 @@
+{
+ "title": "Comfort things and routines",
+ "intro": "Your child is learning that a person may like to have something near when tired, sad or in a new place, and that a routine is a few things done in much the same order. Many children have a comfort thing and many never do, and both are ordinary.",
+ "errors": {},
+ "tasks": {
+  "what-do-we-do-now": {
+   "title": "What do we do now?",
+   "materials": "Whatever the routine needs.",
+   "values": {
+    "coming home and through the door": "coming in through the door at home"
+   },
+   "setup": "Choose a real, ordinary day and this routine: {routine}. Do the first two steps just as you always do. Then stop, with nothing in your hands. Do not look toward the next thing.",
+   "say": "\"Now I am stuck. What do we do now?\" Wait for about five slow breaths. Your child may say it, fetch it or do it. The answer is what you do in your home, and no other order is better. Then go on with it at once.",
+   "watch": [
+    {
+     "see": "Says or does your usual next step.",
+     "means": "Your child may hold the order in mind.",
+     "next": "Tomorrow, stop one step later, or ask, \"And what comes after that?\""
+    },
+    {
+     "see": "Says a step that comes later.",
+     "means": "Your child knows a part of it, and may not know its place yet.",
+     "next": "Say, \"Yes, that comes too. First this, then that.\""
+    },
+    {
+     "see": "Looks at you and waits.",
+     "means": "Your child may be used to you leading, or may not see what you ask.",
+     "next": "Put out two real things and ask, \"Which one now?\""
+    },
+    {
+     "see": "Says nothing fits or it is different every day, or tells how it goes in another home or at preschool.",
+     "means": "Your child may be quite right.",
+     "next": "Choose two or three steps you could keep the same from now on."
+    },
+    {
+     "see": "Wants to skip a step.",
+     "means": "Your child knows the order well enough to bargain.",
+     "next": "Say, \"You know it well. This one stays.\" \"You may choose the next song or book.\""
+    }
+   ],
+   "safety": "Stop only where it is safe to wait: no running water, your child not in or near a bath, the street door shut, nothing hot in reach."
+  },
+  "tonight-is-different": {
+   "title": "Tonight is different",
+   "materials": "A toy to be Pip, a small dry cloth to wash Pip, an empty cup as the wash bowl, a book and a cushion as the bed.",
+   "setup": "Say, \"Every evening Pip has a wash, a story, a song and bed.\" Act it out once, quickly.",
+   "say": "\"But tonight {change}.\" Then ask, \"What can still be the same for Pip?\" \"What could we do another way?\" Let your child act it out. Many answers fit. One idea is this: {idea}.",
+   "watch": [
+    {
+     "see": "Keeps something the same, or finds another way to do a step.",
+     "means": "Your child sees that a routine can bend.",
+     "next": "Ask, \"Who should tell Pip before it starts?\""
+    },
+    {
+     "see": "Says Pip cannot go to bed now.",
+     "means": "It may feel as if one missing part breaks the whole.",
+     "next": "Say, \"Pip feels that too.\" Then start: \"What could Pip do first?\""
+    },
+    {
+     "see": "Says Pip is sad or cross about it.",
+     "means": "That is a true part of the story.",
+     "next": "Say, \"Yes, Pip wanted it the old way. What might help?\""
+    },
+    {
+     "see": "Makes a wild new evening.",
+     "means": "Your child is enjoying the change.",
+     "next": "Play it. Then ask, \"Which bit would Pip know from before?\""
+    }
+   ],
+   "safety": "Keep the cloth away from faces and necks. Toy bedding is for the toy. A baby under 12 months sleeps with nothing soft in the crib: no toy, blanket or pillow. If an older child lays a toy or blanket beside a baby, take it out."
+  },
+  "blanket-is-not-here": {
+   "title": "Pip's blanket is gone",
+   "materials": "A toy to be Pip, a small cloth to be Pip's blanket, and a second toy to be the grown-up.",
+   "setup": "Say, \"Pip loves this little blanket.\" \"But now {event}.\" Hide the cloth. Have Pip say, \"I want my blanket.\"",
+   "say": "\"How might that be for Pip?\" Then ask, \"What could help Pip now? Show me.\" \"It could help till the blanket is back.\" \"Or if it does not come back.\" Your child plays Pip or the grown-up. One idea is this: {idea}. Do not bring the blanket back by magic. Your child may bring it back.",
+   "watch": [
+    {
+     "see": "Finds something that might help, such as another cloth, a hug, a song or going to look.",
+     "means": "Your child has an idea for a time without it.",
+     "next": "Have Pip try it and say, \"I still miss it. This helps a bit.\""
+    },
+    {
+     "see": "Says to get a new one.",
+     "means": "That is one way.",
+     "next": "Ask, \"Would it be the same to Pip?\" Both answers are fine."
+    },
+    {
+     "see": "Says Pip does not need it.",
+     "means": "Your child may have heard that said.",
+     "next": "Have Pip say, \"I would like it all the same. What could I do?\""
+    },
+    {
+     "see": "Brings the blanket back.",
+     "means": "Your child wants a good end.",
+     "next": "That is fine. Pip hugs it. Ask, \"What did Pip do while it was away?\""
+    },
+    {
+     "see": "Gets upset, or runs for their own comfort thing.",
+     "means": "The story is close to home.",
+     "next": "Stop the story. Let your child hold it."
+    }
+   ],
+   "safety": "Keep the cloth away from faces and necks. Choose another card if your child has just lost their own comfort thing."
+  },
+  "mo-says-that-is-for-babies": {
+   "title": "Is that for babies?",
+   "materials": "Two toys, Pip and Mo.",
+   "setup": "Tell your child this: {scene}. Then have Mo say, {says}",
+   "say": "\"What would you tell the two of them?\" Your child may tell them, or let the toys do it. One answer is this: {answer}",
+   "values": {
+    "only babies carry a blanket about!": "\"Only babies carry a blanket about.\"",
+    "something is wrong with you, everybody has one!": "\"Something is wrong with you. Everybody has one.\"",
+    "that is not soft, so it does not count!": "\"That is not soft, so it does not count.\"",
+    "a song is not a thing, that is silly!": "\"A song is not a thing. That is silly.\"",
+    "no; people of any age may have something they like to hold": "\"No. People of any age may have something they like to hold.\"",
+    "no; many people have none, and they are fine": "\"No. Many people have none, and they are fine.\"",
+    "it counts if Pip likes it": "\"It counts if Pip likes it.\"",
+    "a song can do the same job, and you have it with you": "\"A song can do the same job, and you have it with you.\""
+   },
+   "watch": [
+    {
+     "see": "Lets Pip and Mo each have it their own way.",
+     "means": "Your child accepts that people differ.",
+     "next": "Ask, \"What could Mo say instead?\""
+    },
+    {
+     "see": "Agrees with Mo.",
+     "means": "Your child may have heard it from someone.",
+     "next": "Say, \"I know grown-ups who have one too.\" Tell a true one of your own if you have it."
+    },
+    {
+     "see": "Is cross with Mo.",
+     "means": "Your child stands by Pip.",
+     "next": "Ask, \"What does Pip want to tell Mo?\""
+    },
+    {
+     "see": "Tells about their own thing.",
+     "means": "It is close to your child.",
+     "next": "Listen, and leave the toys."
+    }
+   ],
+   "safety": "If your child copies the story: a blanket or cloth never goes round a neck or over a face. No wooden spoon in the mouth, and no walking or running with it."
+  },
+  "meet-my-special-thing": {
+   "title": "Meet my special thing",
+   "materials": "Your child's own special thing, if there is one. For a call, a phone.",
+   "setup": "Ask your child first, \"Would you like to?\" Stay with the things your child wants to show or name.",
+   "say": "\"Would you like to tell about something?\" \"Something you like to have near.\" \"A thing, a place, a song or a person.\" \"Or nothing at all.\" \"Who will hear it? {who}.\" Then ask, {ask} Tell about your own first if your child likes that. Nobody touches it unless your child says yes.",
+   "values": {
+    "me": "Me",
+    "a soft toy that has just moved in": "A soft toy that has just moved in",
+    "someone you both like, on the phone": "Someone we both like, on the phone",
+    "what is it like when it is near?": "\"What is it like when it is near?\"",
+    "how did you come to like it?": "\"How did you come to like it?\"",
+    "when do you like to have it near?": "\"When do you like to have it near?\""
+   },
+   "watch": [
+    {
+     "see": "Tells or shows.",
+     "means": "Your child is letting you see what is dear.",
+     "next": "Say back one thing you heard. Do not hand anything round."
+    },
+    {
+     "see": "Has nothing like that.",
+     "means": "This is ordinary.",
+     "next": "Say, \"Some people do, some do not.\" \"Is there a spot you like to sit?\""
+    },
+    {
+     "see": "Hides it or says no.",
+     "means": "It is private.",
+     "next": "Say, \"Okay, that is yours.\""
+    },
+    {
+     "see": "Suddenly clings to it far more than before, for many days.",
+     "means": "Something may be new or hard, or your child may be getting ill.",
+     "next": "Let your child have it, and stay near. Talk to your child's doctor if it goes on or worries you."
+    },
+    {
+     "see": "Names a person who is away or has died.",
+     "means": "Your child may be missing them.",
+     "next": "Say, \"You like them near.\" Stay close. Promise no visit you cannot keep."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Keep no score. A comfort thing should have no cord, ribbon, button battery or part that could come off. Mend or put away a torn one. Nothing goes round a neck, and no long strap. A baby under 12 months sleeps with nothing soft in the crib: no toy, blanket or pillow. If an older child lays a toy or blanket beside a baby, take it out."
+  },
+  "our-little-routine": {
+   "title": "Our little routine",
+   "materials": "Nothing.",
+   "setup": "Choose a calm time, ahead of the moment the routine is for. Keep it short, with three small parts.",
+   "say": "\"Let us make up something just for us.\" \"We will always do it {moment}.\" \"One part is a move. One is a word.\" \"The last one is up to you.\" \"Here is an idea for the move: {move}.\" Your child is the boss and says what you do, and in which order. Try it twice. Then do it for real, the same way for some days. Your child may change it.",
+   "watch": [
+    {
+     "see": "Makes up parts and leads you.",
+     "means": "Your child likes having a hand in what comes next.",
+     "next": "Do it just as your child said, every time you can."
+    },
+    {
+     "see": "Makes it very long.",
+     "means": "It is a fine game.",
+     "next": "Say, \"Which three are for every day?\" \"The rest is for weekends.\""
+    },
+    {
+     "see": "Wants you to make it up.",
+     "means": "That is fine.",
+     "next": "Make it up, and let your child choose the last part."
+    },
+    {
+     "see": "Is still sad or cross at the real moment.",
+     "means": "The routine does not take a feeling away.",
+     "next": "Do it anyway, gently, and stay a moment."
+    },
+    {
+     "see": "Has had enough of it after some days.",
+     "means": "It has done its work, or never fitted.",
+     "next": "Change it or drop it."
+    }
+   ],
+   "safety": "Ask before any touch. Your child may always choose a move without touch. Tell the truth about when you will be back, and do not slip away."
+  }
+ }
+}

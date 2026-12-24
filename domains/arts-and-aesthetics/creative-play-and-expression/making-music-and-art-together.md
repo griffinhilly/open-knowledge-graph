@@ -25,50 +25,59 @@ status: draft
 Music and art go hand in hand! You can paint while listening to music and let the sounds guide your brush. You can shake a maraca while dancing. You can draw what a song makes you feel. When you combine music and art, you use your ears, eyes, hands, and whole body at once.
 
 ## How It's Best Learned
-Play music while children paint or draw. Ask "What colors does this song make you think of?" Provide simple instruments (shakers, drums, bells) alongside art materials. Let children move and make art at the same time. Explore how fast music leads to different marks than slow music.
+1. Your child taps an upturned plastic bowl or claps. Move your crayon only while they play. Ask, "What makes my crayon go?" Then swap.
+2. Hum while your child draws a line for as long as the sound lasts. Try long, then short.
+3. Fold a paper in half. Listen first, then draw on one side to a slow song and the other to a fast one. Ask, "What did your hand do?"
+4. Make marks for sounds, such as a dot for a tap and a long line for a hum. Play the row together.
+
+No color or shape is right for a song. If your child does not follow the sound, try a finger in the air first, or sway together.
+
+Clear the floor before you dance. Dance first and draw after, with no crayon, brush or marker in the hand while dancing. Keep sounds soft, not close to an ear. Crayon bits, marker caps and other small pieces are a choking risk for a child under 3 or one who mouths things. Use washable, child-safe materials, not for eating.
 
 ## Common Misconceptions
-- Music and visual art are completely separate; they share rhythm, pattern, expression, and emotion.
-- You need to be musical to combine music with art; anyone can listen and respond creatively.
-- Painting to music is just background noise; actively listening while creating changes the artwork.
+- Your child draws a house while the song plays. Their own idea is stronger. Ask, "What music would fit that house?"
+- Your child's two sides look the same. That is fine, since music does not have to change a picture.
+- Your child asks which color is right for this song. None is. Say what you thought of, and that theirs can differ.
+- Your child fills the page after the sound has stopped. Stopping is hard, so make the end clearer.
+- Your child says, "I cannot play music." Tell them that tapping and humming are enough.
 
 ## Questions
 
 ```yaml
 - question: "What is one way to combine music and art?"
   type: multiple-choice
-  options: ["Only listen to music with your eyes closed", "Paint or draw while listening to music and letting the sounds guide you", "Turn the music off before you start painting", "Only play music after art is finished"]
+  options: ["Only listen to music with your eyes closed", "Paint or draw while music plays and let it guide you", "Turn the music off before you start painting", "Only play music after art is finished"]
   answer: 1
   explanation: "You can paint while listening to music! The sounds, rhythms, and feelings in the music can inspire the colors and shapes you create."
 
-- question: "If you hear fast, exciting music while painting, what might your art look like?"
+- question: "You draw while fast music plays, and then while slow music plays. What can happen to your drawing?"
   type: multiple-choice
-  options: ["Small, careful dots", "Big, fast, swirly marks with bright colors", "A blank page", "Very neat straight lines"]
+  options: ["It must have bright colors for both kinds of music", "The two parts may look different, or much the same", "It must have big swirls", "You have to stop drawing"]
   answer: 1
-  explanation: "Fast, exciting music often makes us paint with big, fast, energetic marks and bright colors. The music moves through your hand onto the paper!"
+  explanation: "Your hand may go faster or slower with the music, or your own idea may be stronger. No kind of mark is the right one."
 
 - question: "Music can change the way you make art."
   type: true-false
   answer: true
-  explanation: "Yes! Slow music might make you paint gently with soft colors. Fast music might make you use bold strokes and bright colors. The music you hear affects what your hands create."
+  explanation: "Music can change what you do. Some people make long, gentle strokes to slow music and quick marks to fast music, but it does not have to happen. In one small study, 25 preschoolers aged 5 to 6 in Turkey painted to fast and to slow music. With fast music they used a few more colors, and with slow music they covered more of the paper. It was one small study, so do not expect this from your child."
 
 - question: "You have to be a good musician to make art while listening to music."
   type: true-false
   answer: false
-  explanation: "Not at all! You just need ears to listen and hands to create. Everyone can respond to music through art, no musical training needed."
+  explanation: "No training is needed. A beat can also be felt, with a hand on the table or on a drum. Draw in any way that works for you."
 
-- question: "Listen to a song and draw or paint what it makes you feel. What did you create?"
+- question: "Draw or paint while a song plays. What did you make, and what did your hand do?"
   type: short-answer
-  answer: "Example: 'The song was calm and slow, so I painted blue and purple waves. It felt peaceful and my lines were smooth and wavy.'"
-  explanation: "A good answer connects the music to the art, describing how the sounds influenced the colors, shapes, or mood of the artwork."
+  answer: "Example: 'I drew my dog. My hand went slowly while the song played.'"
+  explanation: "Any picture is a good answer, also one that has nothing to do with the song. Ask what their hand did."
 ```
 
 ## Explainer
 
-**Music and art are like best friends.** They both use rhythm, patterns, and feelings. When you listen to music and make art at the same time, something wonderful happens. The music flows through your ears and into your hands, and it changes the art you make!
+**Music and art** both use rhythm, patterns and feelings. When you listen while you draw, your hand may begin to go with the music. Sometimes your picture follows its own idea, and that is fine.
 
 **Try painting while listening to different kinds of music.** Put on a fast, happy song and see what your paintbrush wants to do. You might make big, bouncy circles and bright colors! Now put on a slow, gentle song. Your brush might start to glide slowly and use soft, quiet colors. The music is like a partner who dances with your paintbrush.
 
-**You can also make music while making art.** Shake a maraca while you dance and draw. Tap a drum to the rhythm of your stamping. Hum a song while you sculpt with clay. When you use music and art together, your whole body is creating. Your ears hear, your hands make, your body moves, and your heart feels.
+**You can make music and art** in turns, or together with someone. One person taps a drum while the other draws. Hum a song while you shape playdough. Grown-ups: use playdough from a shop or a cooked recipe, never dough made with raw flour. It is not for eating, and many kinds contain wheat, so check for an allergy. Keep it from pets. Dance first with empty hands, then sit down and draw how it felt. Your ears, eyes and hands are all at work.
 
-**Some artists listen to music every time they create.** They say the music helps them feel more creative and free. You might find that music helps you too! Try different kinds of music and see which ones inspire your best art. There is no right answer. Some children love painting to loud, energetic songs, and others prefer quiet, dreamy music. The important thing is that you are creating with your whole self.
+**Some people like music** while they draw or paint, and others like it quiet. Try both, and try different kinds of music. You may like lively songs, or quiet, slow ones. Keep the sound low enough to talk over. There is no right answer.

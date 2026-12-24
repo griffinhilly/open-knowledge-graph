@@ -1,0 +1,347 @@
+{
+ "topic": "data-and-graphs-intro",
+ "understand": {
+  "order": "sort first, then count, then show",
+  "rule": "the groups come from a rule; another rule gives another graph of the same things",
+  "one": "one square stands for one thing or one day",
+  "total": "however you sort, nothing gets lost: the total stays"
+ },
+ "can": {
+  "fill": {
+   "claim": "produce",
+   "does": "colors one square for each thing and reads the number back"
+  },
+  "place": {
+   "claim": "recognize",
+   "does": "finds the thing that is in the wrong group and says what changes"
+  },
+  "again": {
+   "claim": "explain",
+   "does": "sorts the same things by another rule and compares the two graphs"
+  },
+  "rule": {
+   "claim": "explain",
+   "does": "gives a rule that tells where each thing goes"
+  },
+  "days": {
+   "claim": "produce",
+   "does": "adds one square a day and says what the graph shows"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "one-square-each",
+   "can": "fill",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "5 spoons, 3 socks, 2 books",
+      "first": "spoons",
+      "f1": 6,
+      "ans": "spoons 5, socks 3, books 2",
+      "most": "spoons"
+     },
+     {
+      "things": "2 large blocks, 4 spoons, 6 socks",
+      "first": "large blocks",
+      "f1": 3,
+      "ans": "large blocks 2, spoons 4, socks 6",
+      "most": "socks"
+     },
+     {
+      "things": "4 socks, 1 book, 5 large blocks",
+      "first": "socks",
+      "f1": 5,
+      "ans": "socks 4, books 1, large blocks 5",
+      "most": "large blocks"
+     }
+    ]
+   },
+   "materials": "{things} | big sheet of paper | crayon | a cloth or blanket",
+   "setup": "adult draws three columns of seven squares, all starting at the same bottom line, a small picture under each | things in one mixed pile",
+   "ask": "child sorts the pile, then colors one square for each thing, from the bottom up | cover the things with the cloth | ask: how many {first} are under there? which kind has most? how do you know? | answer: {ans}; most: {most}",
+   "watch": [
+    {
+     "see": "one square for each thing, reads the numbers from the squares",
+     "means": "may see what a square stands for",
+     "next": "take one thing out from under the cloth: what has to change on the paper?"
+    },
+    {
+     "see": "colors a whole column, or squares beyond the number",
+     "means": "coloring may be the fun part",
+     "next": "take one thing, color one square, put that thing aside; then the next one"
+    },
+    {
+     "see": "says one, because it is one tower",
+     "means": "may see the column as one thing",
+     "next": "touch the squares one by one: this spoon, sock, block or book, and this one"
+    },
+    {
+     "see": "says {f1} for {first}",
+     "means": "may count the little picture below too",
+     "next": "cover the picture: that is the name, not one of them"
+    },
+    {
+     "see": "tells from memory, not from the squares",
+     "means": "remembering is good too",
+     "next": "ask: how could someone who never saw the pile find out?"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | crayon bits and marker caps: choking risk under 3 or if child mouths things | nothing over a face: the cloth stays on the things"
+  },
+  {
+   "id": "who-is-in-the-wrong-place",
+   "can": "place",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k1": "things to eat with",
+      "in1": "two spoons and a sock",
+      "k2": "things to wear",
+      "in2": "a hat and a sock",
+      "odd": "the sock that lies with the spoons",
+      "b1": 3,
+      "b2": 2,
+      "a1": 2,
+      "a2": 3,
+      "say": "first the things to eat with had more, now the things to wear do"
+     },
+     {
+      "k1": "things to wear",
+      "in1": "a hat, a sock, a shoe and a book",
+      "k2": "things to read",
+      "in2": "two books",
+      "odd": "the book that lies with the clothes",
+      "b1": 4,
+      "b2": 2,
+      "a1": 3,
+      "a2": 3,
+      "say": "now both columns have the same"
+     },
+     {
+      "k1": "toys",
+      "in1": "a soft toy, a ball and a wooden spoon",
+      "k2": "things for the kitchen",
+      "in2": "a plastic cup, a plastic bowl and a spoon",
+      "odd": "the wooden spoon",
+      "b1": 3,
+      "b2": 3,
+      "a1": 2,
+      "a2": 4,
+      "say": "first both had the same, now the kitchen things have more"
+     }
+    ]
+   },
+   "materials": "{in1} | {in2}",
+   "setup": "two columns on the floor, both starting at the same line, one thing behind the other, same spacing | column one, {k1}: {in1} | column two, {k2}: {in2}",
+   "ask": "say: one column is for {k1}, one for {k2}; something is not where it belongs | ask: what has to move? | after the move: how many now in each? what is different? | answer: {odd}; from {b1} and {b2} to {a1} and {a2}; {say}",
+   "watch": [
+    {
+     "see": "moves {odd}, tells the new numbers",
+     "means": "may see that one wrong place changes two groups",
+     "next": "child puts something in the wrong place for adult to find"
+    },
+    {
+     "see": "moves it, tells only one new number",
+     "means": "may not notice that the other column changed too",
+     "next": "ask: and the column it came from?"
+    },
+    {
+     "see": "has a good reason to leave it, such as: we play with it",
+     "means": "a different rule | it can be right too",
+     "next": "ask: what is the rule for this column, then? does it fit all the others?"
+    },
+    {
+     "see": "moves many things around",
+     "means": "may be sorting by a rule of their own",
+     "next": "ask what the new columns are for, count those"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | a ball only if it is too big for the mouth | no glass, no sharp things"
+  },
+  {
+   "id": "same-things-another-graph",
+   "can": "again",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pile": "3 red circles, 2 blue circles, 1 red square, 1 blue square",
+      "one": "by shape: 5 circles, 2 squares",
+      "two": "by color: 4 red, 3 blue",
+      "n": 7
+     },
+     {
+      "pile": "2 red circles, 1 blue circle, 4 red squares, 1 blue square",
+      "one": "by shape: 3 circles, 5 squares",
+      "two": "by color: 6 red, 2 blue",
+      "n": 8
+     },
+     {
+      "pile": "1 big cat, 4 small cats, 1 big dog, 2 small dogs",
+      "one": "by animal: 5 cats, 3 dogs",
+      "two": "by size: 2 big, 6 small",
+      "n": 8
+     }
+    ]
+   },
+   "materials": "{n} paper cards, all the same size | crayons",
+   "setup": "adult draws one picture on each card: {pile} | simple drawings will do | cards mixed up",
+   "ask": "say: put these in two columns, so that the ones in a column belong together | then: what does your graph tell us? | then: could you sort the same cards another way? | ask: what is different now? what is still the same? | answer: {one}; {two}; still {n} cards",
+   "watch": [
+    {
+     "see": "finds two ways, tells what each graph shows",
+     "means": "may see that the rule makes the graph",
+     "next": "ask: which graph tells how many circles, or cats, there are?"
+    },
+    {
+     "see": "sorts one way, does not find another",
+     "means": "seeing a second rule is hard at first",
+     "next": "hold up two cards from different columns that share the color, the shape, the animal or the size: how are these two alike?"
+    },
+    {
+     "see": "makes four small groups",
+     "means": "a finer rule | right too",
+     "next": "ask: could two of these groups live together? why?"
+    },
+    {
+     "see": "says there are more cards in one of the graphs",
+     "means": "a taller column may look like more in all",
+     "next": "count all the cards both times"
+    },
+    {
+     "see": "makes a picture or a pattern with the cards",
+     "means": "another way to use them",
+     "next": "look at it together, then ask for two columns"
+    }
+   ],
+   "safety": "paper pieces: not for a child who mouths things | crayon bits and marker caps: choking risk under 3 or if child mouths things | adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "a-square-a-day",
+   "can": "days",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "what is the weather like at breakfast?",
+      "cols": "sun, clouds, rain or snow"
+     },
+     {
+      "q": "how did we go out today?",
+      "cols": "on foot, on wheels, not at all"
+     },
+     {
+      "q": "what was the story at bedtime about?",
+      "cols": "an animal, a person, something else"
+     }
+    ]
+   },
+   "materials": "paper | crayon | paper tape",
+   "setup": "sheet on a wall or door at child height | three columns of five squares, same bottom line, a small picture under each: {cols} | the question: {q}",
+   "ask": "ask before day one: which column will be tallest after five days, or will two be the same? | each day child colors one square | after five days: what does it show? how many squares should there be? | right: 5 squares, one for each day; if two things were true on one day, decide together which one counts",
+   "watch": [
+    {
+     "see": "one square each day, tells what the week was like",
+     "means": "may see how a graph grows out of days",
+     "next": "ask: what might the next five days look like? could we know?"
+    },
+    {
+     "see": "wants two squares for a very good day",
+     "means": "the square may stand for how good it was",
+     "next": "say: one day, one square; you can draw how good it was on another sheet"
+    },
+    {
+     "see": "wants own guess to win",
+     "means": "very natural",
+     "next": "say: a guess can be wrong; what did the days say?"
+    },
+    {
+     "see": "a day was forgotten",
+     "means": "that happens | four squares are honest too",
+     "next": "ask: do we still know? if not, leave it out and say so"
+    }
+   ],
+   "safety": "never look at the sun | crayon bits and marker caps: choking risk under 3 or if child mouths things | no climbing to reach the sheet | paper tape: not for a child who mouths things"
+  },
+  {
+   "id": "you-give-the-rule",
+   "can": "rule",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "pile": [
+      "shoes and socks of different people",
+      "soft toys and picture books",
+      "clean clothes from the wash"
+     ]
+    }
+   },
+   "materials": "eight things from this pile: {pile} | paper tape for a start line",
+   "setup": "things in a heap, two or three empty columns starting at the tape",
+   "ask": "say: you are the boss; you tell me the rule for each column, I put the things there | adult does exactly what was said and no more | when a thing fits two columns or none, hold it up: where does the rule put this one? | then: what does our graph tell?",
+   "watch": [
+    {
+     "see": "gives a rule that settles each thing, such as big and small",
+     "means": "may see that a rule works without pointing",
+     "next": "ask for a rule that makes both columns equal: can it be done?"
+    },
+    {
+     "see": "points: this one here, that one there",
+     "means": "may have a rule and no words for it yet",
+     "next": "ask: what is the same about all of these?"
+    },
+    {
+     "see": "changes the rule halfway",
+     "means": "may have seen something more interesting",
+     "next": "ask: do the first ones still fit? move those that do not"
+    },
+    {
+     "see": "a group for every single thing",
+     "means": "every thing is different, that is true",
+     "next": "ask: which two are most alike? could they share a column?"
+    },
+    {
+     "see": "enjoys being the boss more than the graph",
+     "means": "telling others what to do is fun",
+     "next": "carry on with the orders; count the columns at the end"
+    }
+   ],
+   "safety": "no shoes with loose small parts | small objects | choking risk under 3 or if child mouths things | paper tape: lift it after"
+  }
+ ],
+ "left_out": {
+  "one picture for each person asked, how many more, what a graph cannot tell": "picture-graph-simple",
+  "a picture that stands for two, reading three rows": "picture-graphs",
+  "labels, start line, same size, from marks to pictures": "organizing-data-picture-graphs",
+  "bars with a number scale": "later topics",
+  "any screen task": "sorting and building are the skill here"
+ }
+}

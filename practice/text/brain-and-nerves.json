@@ -1,0 +1,157 @@
+{
+ "title": "Brain and nerves",
+ "intro": "Your child is learning that nerves carry news from the body to the brain and orders from the brain to the muscles. Messages are fast, but they take time.",
+ "errors": {
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Ask, \"Is the body telling, or is it being told?\""
+  },
+  "news-taken-for-order": {
+   "means": "Your child may hear a word about moving, or may think all messages start in the brain.",
+   "next": "Ask, \"Who knew it first, the skin or the brain?\""
+  },
+  "order-taken-for-news": {
+   "means": "Your child may be thinking of what the move feels like, which is also sent back.",
+   "next": "Ask, \"What has to happen in the muscle?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may be starting from the end, or may have read the question the other way round.",
+   "next": "Ask, \"What had to happen before anything else could?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the steps and not yet what leads to what. With three steps it can also be a guess.",
+   "next": "Act it out with a finger moving along your own bodies."
+  }
+ },
+ "tasks": {
+  "news-or-order": {
+   "title": "News or order",
+   "about": "Your child tells news going to the brain from orders going to the muscles."
+  },
+  "message-in-order": {
+   "title": "Message in order",
+   "about": "Your child puts the steps of a message in order, including a reflex."
+  },
+  "trace-the-message": {
+   "title": "Trace the message",
+   "materials": "Paper, two colored pencils and {thing}.",
+   "setup": "Draw a body outline with a brain and a line down the back for the spinal cord. Do this for real, slowly: {event}.",
+   "say": "\"Draw the news in one color and the orders in the other, with arrows. Tell the whole trip aloud. How do you know the brain decided?\" One good drawing shows {route}.",
+   "watch": [
+    {
+     "see": "Draws both ways and says what each one carries.",
+     "means": "Your child may see nerves as a road with two directions.",
+     "next": "Ask, \"What news came back while you did it?\""
+    },
+    {
+     "see": "Draws only from the brain out.",
+     "means": "Your child may think the brain knows by itself.",
+     "next": "Ask, \"How did the brain find out?\""
+    },
+    {
+     "see": "Draws a line that does not pass the brain.",
+     "means": "Your child may think the hand decides, or may have a reflex in mind.",
+     "next": "Ask, \"Who chose to do it?\""
+    },
+    {
+     "see": "Sends the message through blood or bones.",
+     "means": "Your child may be thinking of tubes in the body.",
+     "next": "Say, \"Nerves are bundles of very thin fibers. Blood vessels run next to them.\""
+    }
+   ],
+   "values": {
+    "eyes to brain; brain down the spinal cord to the arm and hand; touch news from the fingers back up to the brain": "eyes to brain, brain down the spinal cord to arm and hand, then touch news from the fingers back up",
+    "ears to brain; brain down the spinal cord to the arm and hand; touch news from the finger back up": "ears to brain, brain down the spinal cord to arm and hand, then touch news from the finger back up",
+    "touch news from the fingers up the arm and the spinal cord to the brain; the brain sends the order to close the hand": "touch news from the fingers up the arm and spinal cord to the brain, which orders the hand to close"
+   }
+  },
+  "falling-ruler": {
+   "title": "Falling ruler",
+   "materials": "A light plastic or wooden ruler, 12 inches (30 cm) or longer, paper, pencil and a helper.",
+   "setup": "Your child rests a forearm on the table, hand past the edge, fingers open at the 0 mark. The helper lets go without warning. Note the catch mark. Do five usual tries, then five {change}.",
+   "say": "\"Will it fall farther, less far or the same? Why?\" Compare the two middle numbers. \"Why can nobody catch it at 0? What makes it fair?\" The message takes time: eyes, brain, arm, hand. Common result: {result}. This is a fast choice, unlike a reflex from a hot pan, which does not wait for the brain.",
+   "watch": [
+    {
+     "see": "Says the ruler falls while the message is on its way.",
+     "means": "Your child may see that thinking takes time.",
+     "next": "Ask, \"Which part of the trip did we make longer or shorter?\""
+    },
+    {
+     "see": "Grabs before it falls.",
+     "means": "Your child is guessing the moment.",
+     "next": "Wait longer, and do not count that try."
+    },
+    {
+     "see": "Misses it every time.",
+     "means": "That is common. A 12-inch ruler falls past in a quarter of a second.",
+     "next": "Use a longer light ruler, or set the gap between the fingers to about one inch."
+    },
+    {
+     "see": "Results jump about.",
+     "means": "That is usual with so few tries.",
+     "next": "Do more tries and look at the middle one."
+    },
+    {
+     "see": "Wants to know who is fastest.",
+     "means": "Your child has turned it into a contest.",
+     "next": "Say, \"We compare two ways of doing it, both yours.\""
+    }
+   ],
+   "safety": "Use a light ruler with no metal, with nothing breakable below. The helper sits or stands steady.",
+   "values": {
+    "while counting backward aloud from 50": "while counting backward aloud from 50",
+    "with eyes shut; helper says \"now\" at the moment of letting go": "with eyes shut, while the helper says now on letting go",
+    "after ten extra practice tries": "after ten extra practice tries",
+    "it falls farther, since the brain has two jobs": "it falls farther, since the brain has two jobs",
+    "differs from person to person; the ear has to do the eyes' job, and the helper is never exactly on time": "it differs from person to person, since ears do the eyes' job and the helper is never exactly on time",
+    "often a little less far; sometimes no change": "often a little less far, sometimes no change"
+   }
+  },
+  "no-news-today": {
+   "title": "No news gets through",
+   "materials": "Nothing needed.",
+   "setup": "Tell this story: {story}.",
+   "say": "\"Which news or order is not getting through? What could go wrong? What would be sensible?\" One answer: {answer}.",
+   "watch": [
+    {
+     "see": "Says the news from the part does not arrive.",
+     "means": "Your child may see what nerves are for.",
+     "next": "Ask, \"Why is it useful that things can hurt?\""
+    },
+    {
+     "see": "Says the finger, lip or foot is broken.",
+     "means": "Your child looks at the part, not at the messages.",
+     "next": "Ask, \"What if the news is just not getting through?\""
+    },
+    {
+     "see": "Says it is nice when nothing hurts.",
+     "means": "That is understandable.",
+     "next": "Ask, \"How would you notice a hot plate?\""
+    },
+    {
+     "see": "Tells of a time this happened.",
+     "means": "Your child knows it from the inside.",
+     "next": "Ask, \"What did the news feel like when it came back?\""
+    }
+   ],
+   "safety": "Do not try to make a part numb: no ice left on the skin, and no sitting on a leg on purpose. Get medical help for numbness or weakness that comes suddenly, comes after an injury or does not go away.",
+   "values": {
+    "after the dentist, Sam's lip is numb, and Sam is hungry": "after the dentist, Sam's lip is numb, and Sam is hungry",
+    "news about touch and pain from the lip does not get through; Sam could bite it without knowing; wait to eat until the feeling is back": "touch and pain news from the lip does not get through, so Sam could bite it without knowing and should wait to eat until the feeling is back",
+    "the nerve was pressed; news from the foot and orders to it are weak; she could fall; sit, move the foot, wait until the tingling stops": "a nerve was pressed, so news and orders are weak and Mia could fall; Mia should sit, move the foot and wait until the tingling stops",
+    "news about heat from the fingers is weak, so he could burn them without noticing; go inside and tell a grown-up; use warm, not hot, water that the grown-up tests, or warm hands; no heater, no rubbing; skin that is pale, gray, yellowish, hard or waxy, or fingers that stay numb: may be frostbite, get medical help now": "heat news is weak, so Leo could burn the fingers unnoticed. Leo should go inside, tell a grown-up, and use warm hands or warm, not hot, water that the grown-up tests, with no heater and no rubbing. Skin that is pale, gray, yellowish, hard or waxy, or fingers that stay numb, may mean frostbite: get medical help now"
+   }
+  }
+ },
+ "lines": {
+  "way": "Which way does this message go? Tap one. Then tap the check mark.",
+  "way.in": "This is news from the body for the brain.",
+  "way.out": "This is an order from the brain to muscles.",
+  "catch": "You catch a ball. Tap them in order. Then tap the check mark.",
+  "catch.why": "Eyes, brain, muscles, hand. The news goes in and the order comes out.",
+  "hot": "You touch a hot pan. Tap them in order. Then tap the check mark.",
+  "hot.why": "The spinal cord answers first. Your hand is away before you fully feel the pain.",
+  "name": "Someone calls your name. Tap them in order. Then tap the check mark.",
+  "name.why": "Sound, ear, nerve, brain, muscle. Your brain knows your name before your head turns."
+ }
+}

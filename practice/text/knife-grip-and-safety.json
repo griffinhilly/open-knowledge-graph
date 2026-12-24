@@ -1,0 +1,173 @@
+{
+ "title": "Holding a knife safely",
+ "intro": "Your child is learning to keep fingertips out of the way and to cut soft food with control. The practice uses a ruler, then a table knife with a grown-up beside your child. Sharp knives are for a grown-up.",
+ "errors": {
+  "stays-in-danger": {
+   "means": "Your child may not see yet who could get hurt.",
+   "next": "Ask, \"Who could get hurt here, and what moves them away from the danger?\""
+  },
+  "goes-by-the-look": {
+   "means": "Your child may think you can see heat, germs or danger.",
+   "next": "Ask, \"What can we not see here? How could we find out safely?\""
+  },
+  "skips-a-step": {
+   "means": "Your child may be in a hurry to see the result.",
+   "next": "Ask, \"What should be checked before the next step?\""
+  },
+  "more-is-better": {
+   "means": "Your child may think more always works better.",
+   "next": "Ask, \"What does the extra do to the thing itself?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Look at a picture together and ask what it does."
+  },
+  "waits-too-long": {
+   "means": "Your child may not know how fast this gets worse.",
+   "next": "Ask, \"What is happening during each minute you wait?\""
+  },
+  "does-too-much": {
+   "means": "Your child may want to help, or may not see the danger.",
+   "next": "Ask, \"What is the worst thing that could happen here, and who is trained or big enough for it?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have tapped from the last step to the first, or may be guessing.",
+   "next": "Ask, \"What must be there before anything else can happen?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the steps but not what each one needs, or may be guessing.",
+   "next": "Act the steps out once and say each one aloud."
+  }
+ },
+ "tasks": {
+  "knife-sense": {
+   "title": "Knife sense",
+   "about": "This checks whether your child can pick the step that keeps fingers whole."
+  },
+  "before-the-first-cut": {
+   "title": "Before the first cut",
+   "about": "This checks whether your child can put the setting up in order."
+  },
+  "can-the-blade-see-you": {
+   "title": "Can the blade see you?",
+   "materials": "{thing}, a ruler as the knife, a washable marker, a board and a damp cloth.",
+   "setup": "No blade today. Draw a dot on each fingernail of your child's hand that holds the food. The hold to practice: {hold}.",
+   "say": "Look from the side of the ruler, where the blade would be, and ask, \"Can I see a dot?\" How it should look: {good}. Your child makes ten slow pretend cuts with the ruler. Then swap, and your child looks for your dots.",
+   "watch": [
+    {
+     "see": "Shows no dots in ten cuts.",
+     "means": "Your child may have a safe hand, at least when slow.",
+     "next": "Try the next hold with the ruler."
+    },
+    {
+     "see": "Shows a dot when the hand moves back.",
+     "means": "The moving is the hard part.",
+     "next": "Make two cuts, stop, look, then two more."
+    },
+    {
+     "see": "Sticks the thumb out.",
+     "means": "That is very common.",
+     "next": "Say, \"Tuck the thumb behind its friends.\""
+    },
+    {
+     "see": "Holds the ruler in the left hand.",
+     "means": "That is fine: use whichever hand feels right.",
+     "next": "The other hand makes the claw."
+    }
+   ],
+   "safety": "A ruler and no knife. Marker washed off after."
+  },
+  "soft-food-first": {
+   "title": "Soft food first",
+   "materials": "{food}, a table knife with a round tip and no teeth, and a board on a damp cloth.",
+   "setup": "You are beside your child and stay the whole time. Sit at a table, away from sharp knives, with nobody else at the board. Today: {next}.",
+   "say": "\"Claw. Eyes on the knife. Slide it forward and back.\" One cut, then stop and look. The hand goes round the handle, and the first finger stays off the top edge. Five good cuts are enough. Then the knife lies flat on the board and you take it away.",
+   "watch": [
+    {
+     "see": "Cuts slowly, with the tips in and the food lying still.",
+     "means": "Your child may have the claw and the saw together.",
+     "next": "Ask, \"What will you check first next time?\""
+    },
+    {
+     "see": "Pushes straight down.",
+     "means": "Most children do at first.",
+     "next": "Say, \"Saw, like a violin. Let the knife do it.\""
+    },
+    {
+     "see": "Lays the free hand on top of the knife.",
+     "means": "It feels strong, and it slips.",
+     "next": "Stop, then go back to claw and saw."
+    },
+    {
+     "see": "Speeds up or jokes.",
+     "means": "Your child may be tired, or proud.",
+     "next": "The board closes for today."
+    },
+    {
+     "see": "Asks for a sharp knife.",
+     "means": "Your child may feel ready for more.",
+     "next": "Say, \"Sharp knives are for grown-ups. Your claw is what we practice.\""
+    }
+   ],
+   "safety": "A child cuts only with a grown-up beside them. Pieces of food: choking risk for a child under 4. Playdough is not for eating, and many kinds contain wheat, so check for allergy."
+  },
+  "fix-my-hands": {
+   "title": "Fix my hands",
+   "materials": "A ruler as the knife, and a board with a sock or a cucumber.",
+   "setup": "Play a cook who does this: {bad}. Do not say what is wrong, or whether anything is.",
+   "say": "Ask, \"Would you let me go on? What would you change, and why?\" Answer: {why}. Your child puts your hands right. Then swap roles.",
+   "watch": [
+    {
+     "see": "Names what the blade could reach.",
+     "means": "Your child may see the danger and not only the rule.",
+     "next": "Ask, \"Which of these happens in our kitchen?\""
+    },
+    {
+     "see": "Says only that it is wrong.",
+     "means": "Your child may have seen it, or may be guessing.",
+     "next": "Ask, \"Show me with your hand.\""
+    },
+    {
+     "see": "Finds a fault when there was none.",
+     "means": "Your child expects a trick.",
+     "next": "Say, \"Good that you looked. What did I do right?\""
+    }
+   ],
+   "safety": "A ruler, never a real knife, also not for the grown-up who plays it wrong.",
+   "values": {
+    "flat fingers on the food, tips toward the ruler": "flat fingers on the food with the tips toward the ruler",
+    "looking at your child and talking while the ruler goes on": "looks at your child and talks while the ruler goes on",
+    "a board on a bare counter that slides at each cut": "a board on a bare counter that slides at each cut",
+    "the ruler drops, and the hand grabs for it": "lets the ruler drop and grabs for it",
+    "nothing wrong: claw, still board, slow saw": "nothing wrong, with a claw, a still board and a slow saw",
+    "the eyes left the blade": "the eyes left the blade",
+    "a hand can meet the blade; feet back, let it fall": "a hand can meet the blade, so move your feet back and let it fall",
+    "some cooks do it right; look twice": "some cooks do it right, so look twice"
+   }
+  }
+ },
+ "lines": {
+  "knife.fall": "What do you do? Tap one. Then tap the check mark.",
+  "knife.fall.why": "Nobody can be sure to catch the handle. A knife on the floor hurts nobody.",
+  "knife.sink": "Where does the grown-up put the knife? Tap one. Then tap the check mark.",
+  "knife.sink.why": "Nobody can see a blade under the foam. A grown-up washes it.",
+  "knife.roll": "What helps? Tap one. Then tap the check mark.",
+  "knife.roll.why": "Food that lies flat cannot roll away under the blade.",
+  "knife.slide": "What helps? Tap one. Then tap the check mark.",
+  "knife.slide.why": "A damp cloth grips the board and the counter.",
+  "knife.dull": "Why is a dull knife a danger? Tap one. Then tap the check mark.",
+  "knife.dull.why": "A sharp knife goes in with little force and stays where the cook puts it. It cuts skin easily too, so it is for a grown-up.",
+  "knife.call": "What comes first? Tap one. Then tap the check mark.",
+  "knife.call.why": "Eyes stay on the blade as long as it is in your hand.",
+  "knife.tips": "What do you change? Tap one. Then tap the check mark.",
+  "knife.tips.why": "Then the knuckles are in front and the tips are behind.",
+  "knife.blood": "What do you do? Tap one. Then tap the check mark.",
+  "knife.blood.why": "Pressing slows the bleeding. Nobody is cross about a cut.",
+  "knife.alone": "What is best? Tap one. Then tap the check mark.",
+  "knife.alone.why": "You use no knife when you are alone.",
+  "set-up": "You cut a banana with a table knife. A grown-up is beside you and stays. What is the order? Tap them in order. Then tap the check mark.",
+  "set-up.why": "First the board must lie still, then the food. Then the hand is safe, and only then the knife moves.",
+  "make-claw": "How do you make the claw? Tap them in order. Then tap the check mark.",
+  "make-claw.why": "The open hand closes, the tips curl in, and only then does it hold the food."
+ }
+}

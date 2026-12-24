@@ -1,0 +1,420 @@
+{
+ "topic": "telling-time-to-the-hour",
+ "understand": {
+  "jobs": "the short hand names the hour, the long hand at 12 says that it is exactly the hour",
+  "place": "each hour has its place in the ring, also when no number is written there",
+  "same": "4 knocks of a bell, 4:00 on a phone and a clock with hands can all say the same",
+  "moment": "exactly the hour is one moment; just before and just after are near it"
+ },
+ "can": {
+  "hear": {
+   "claim": "transfer",
+   "does": "hears an hour as knocks and shows it on a clock"
+  },
+  "both": {
+   "claim": "produce",
+   "does": "goes from clock to phone time and from phone time to clock"
+  },
+  "plain": {
+   "claim": "transfer",
+   "does": "reads a clock that has no numbers"
+  },
+  "jobs": {
+   "claim": "explain",
+   "does": "tells what can still be known when one hand is missing"
+  },
+  "moment": {
+   "claim": "transfer",
+   "does": "says what both hands will do just before the hour, then checks on a real clock"
+  },
+  "read": {
+   "claim": "recognize",
+   "does": "reads an hour on a clock"
+  }
+ },
+ "errors": {
+  "reads-the-long-hand": {
+   "looks": "picks twelve o'clock",
+   "suggests": "may be reading the long hand, which points to 12",
+   "next": "cover the long hand, read the short one first"
+  },
+  "one-hour-off": {
+   "looks": "picks the hour before or after",
+   "suggests": "may have looked quickly",
+   "next": "run a finger along the short hand to its number"
+  },
+  "another-hour": {
+   "looks": "picks an hour that no hand shows",
+   "suggests": "may be guessing, or some numbers may be new",
+   "next": "read the numbers round the clock together"
+  }
+ },
+ "tasks": [
+  {
+   "id": "knocks-tell-the-hour",
+   "can": "hear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "h": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+     ],
+     "where": [
+      "on the table",
+      "on a door",
+      "on a pan with a spoon, softly"
+     ]
+    }
+   },
+   "materials": "paper plate or paper circle with 1 to 12 | a clearly long hand and a clearly short hand cut from paper",
+   "setup": "clock in front of child | say: some big clocks ring to tell the hour: six rings at 6 o'clock",
+   "ask": "adult knocks {h} times {where}, slowly and evenly | ask: what time is it? set the clock | then child knocks an hour for adult to set | answer: {h} o'clock: short hand on {h}, long hand on 12",
+   "watch": [
+    {
+     "see": "counts the knocks, short hand on {h}, long hand on 12",
+     "means": "may link the count with the hour",
+     "next": "knock while child looks out of the window: only ears"
+    },
+    {
+     "see": "short hand one number off",
+     "means": "a knock may have been missed",
+     "next": "knock again, one finger up for each"
+    },
+    {
+     "see": "long hand on {h}",
+     "means": "may have the hands swapped",
+     "next": "ask: which hand tells the hour? the short one"
+    },
+    {
+     "see": "says {h}, does not set the clock",
+     "means": "the hour is clear | setting is another step",
+     "next": "adult puts the long hand on 12, child does the short one"
+    }
+   ],
+   "safety": "paper hands: not for a child who mouths things | not close to an ear"
+  },
+  {
+   "id": "phone-and-clock",
+   "can": "both",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "give": "The phone card shows 2:00.",
+      "do": "make the paper clock show the same time",
+      "ans": "short hand on 2, long hand on 12",
+      "odd": "puts the long hand on 2",
+      "oddm": "may match the number to the first hand taken",
+      "oddn": "say: the two zeros mean no minutes past; long hand on 12"
+     },
+     {
+      "give": "The phone card shows 4:00.",
+      "do": "make the paper clock show the same time",
+      "ans": "short hand on 4, long hand on 12",
+      "odd": "puts the long hand on 4",
+      "oddm": "may match the number to the first hand taken",
+      "oddn": "say: the two zeros mean no minutes past; long hand on 12"
+     },
+     {
+      "give": "The phone card shows 8:00.",
+      "do": "make the paper clock show the same time",
+      "ans": "short hand on 8, long hand on 12",
+      "odd": "puts the long hand on 8",
+      "oddm": "may match the number to the first hand taken",
+      "oddn": "say: the two zeros mean no minutes past; long hand on 12"
+     },
+     {
+      "give": "The phone card shows 11:00.",
+      "do": "make the paper clock show the same time",
+      "ans": "short hand on 11, long hand on 12",
+      "odd": "puts the long hand on 11",
+      "oddm": "may match the number to the first hand taken",
+      "oddn": "say: the two zeros mean no minutes past; long hand on 12"
+     },
+     {
+      "give": "The paper clock shows 3 o'clock.",
+      "do": "lay the cards so that they show what a phone would show",
+      "ans": "3:00",
+      "odd": "lays 3:12",
+      "oddm": "may read both hands as numbers",
+      "oddn": "say: long hand at 12 means no minutes past, so two zeros"
+     },
+     {
+      "give": "The paper clock shows 5 o'clock.",
+      "do": "lay the cards so that they show what a phone would show",
+      "ans": "5:00",
+      "odd": "lays 5:12",
+      "oddm": "may read both hands as numbers",
+      "oddn": "say: long hand at 12 means no minutes past, so two zeros"
+     },
+     {
+      "give": "The paper clock shows 7 o'clock.",
+      "do": "lay the cards so that they show what a phone would show",
+      "ans": "7:00",
+      "odd": "lays 7:12",
+      "oddm": "may read both hands as numbers",
+      "oddn": "say: long hand at 12 means no minutes past, so two zeros"
+     },
+     {
+      "give": "The paper clock shows 10 o'clock.",
+      "do": "lay the cards so that they show what a phone would show",
+      "ans": "10:00",
+      "odd": "lays 10:12",
+      "oddm": "may read both hands as numbers",
+      "oddn": "say: long hand at 12 means no minutes past, so two zeros"
+     }
+    ]
+   },
+   "materials": "paper clock with 1 to 12, a clearly long and a clearly short hand | paper cards with the numbers 1 to 12, and one card with :00",
+   "setup": "adult gets one ready, out of sight, then shows it: {give} | the other is empty: no hands set, or cards mixed up",
+   "ask": "say: {do} | then look at a real phone: are there two zeros after the dots now? when will there be? (only at the exact hour) | answer: {ans}",
+   "watch": [
+    {
+     "see": "gets {ans}",
+     "means": "may see the same time in two ways",
+     "next": "swap jobs: child gets one ready for adult"
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "{oddn}"
+    },
+    {
+     "see": "takes another number for the hour",
+     "means": "the number may be new, or read in a hurry",
+     "next": "say the number aloud together, then find it on the other one"
+    },
+    {
+     "see": "asks what the two dots are for",
+     "means": "a good question",
+     "next": "say: they keep the hour and the minutes apart"
+    }
+   ],
+   "safety": "paper hands: not for a child who mouths things | cards: not for a child who mouths things"
+  },
+  {
+   "id": "clock-without-numbers",
+   "can": "plain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": 3,
+      "way": "a quarter of the way round from the top: one, two, three"
+     },
+     {
+      "h": 9,
+      "way": "back from 12: eleven, ten, nine"
+     },
+     {
+      "h": 2,
+      "way": "on from 12: one, two"
+     },
+     {
+      "h": 4,
+      "way": "on from 12, or one past 3"
+     },
+     {
+      "h": 5,
+      "way": "one before 6, which is right at the bottom"
+     },
+     {
+      "h": 7,
+      "way": "one past 6, which is right at the bottom"
+     },
+     {
+      "h": 8,
+      "way": "two past 6, which is right at the bottom"
+     },
+     {
+      "h": 10,
+      "way": "back from 12: eleven, ten"
+     },
+     {
+      "h": 11,
+      "way": "one before 12"
+     }
+    ]
+   },
+   "materials": "paper plate with 12 dots in a ring, evenly spaced, and only the 12 at the top written | a clearly long hand and a clearly short hand cut from paper",
+   "setup": "long hand on 12, short hand on the dot where {h} would be | do not say the hour | have you got a clock with no numbers? use it next",
+   "ask": "say: somebody forgot the numbers | ask: what time is it? how can you find out? | answer: {h} o'clock; one way: {way}",
+   "watch": [
+    {
+     "see": "finds {h}, tells how",
+     "means": "may know the ring of hours, not only the signs",
+     "next": "move the short hand on, child tells the new hour"
+    },
+    {
+     "see": "counts, and calls the dot at the top one",
+     "means": "a small slip at the start",
+     "next": "say: the top is 12; the next dot is one"
+    },
+    {
+     "see": "counts round the other way",
+     "means": "may not know yet which way a clock goes",
+     "next": "trace the way with a finger: from the top toward the right"
+    },
+    {
+     "see": "wants to write the numbers first",
+     "means": "a good way to solve it",
+     "next": "write them together, then turn to a plain one another day"
+    }
+   ],
+   "safety": "paper hands: not for a child who mouths things"
+  },
+  {
+   "id": "one-hand-fell-off",
+   "can": "jobs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "set": "only the long hand, on 12",
+      "ans": "it is exactly some hour, nobody can tell which",
+      "odd": "says 12 o'clock",
+      "oddm": "may be reading the long hand",
+      "oddn": "add the short hand at 4, then at 9: what does the long one tell us?"
+     },
+     {
+      "set": "only the short hand, right on 4",
+      "ans": "4 o'clock, or very close to it",
+      "odd": "says that nobody can tell",
+      "oddm": "may think both hands are needed",
+      "oddn": "ask: which number is it on? so which hour is it near?"
+     },
+     {
+      "set": "only the short hand, right on 9",
+      "ans": "9 o'clock, or very close to it",
+      "odd": "says that nobody can tell",
+      "oddm": "may think both hands are needed",
+      "oddn": "ask: which number is it on? so which hour is it near?"
+     },
+     {
+      "set": "only the short hand, halfway between 7 and 8",
+      "ans": "after 7 o'clock and before 8 o'clock; half past 7 is right too",
+      "odd": "says 7 o'clock or 8 o'clock",
+      "oddm": "may look for the nearest number",
+      "oddn": "ask: is it right on the number, or on its way?"
+     }
+    ]
+   },
+   "materials": "paper plate or paper circle with 1 to 12 | a clearly long hand and a clearly short hand cut from paper",
+   "setup": "clock shows {set} | the other hand has fallen off, out of sight",
+   "ask": "say: one hand fell off this clock | ask: what can we still tell about the time? what can we not tell? | then: if a clock could keep only one hand, which one would you want? | answer: {ans} | the short hand tells more",
+   "watch": [
+    {
+     "see": "tells what the hand that is left can say",
+     "means": "may know what each hand is for",
+     "next": "swap: child takes a hand off, adult tells"
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "{oddn}"
+    },
+    {
+     "see": "asks for the other hand",
+     "means": "sees that something is missing",
+     "next": "say: we have to manage; what does this one tell us?"
+    },
+    {
+     "see": "chooses the long hand to keep",
+     "means": "it moves faster and is easier to see | a reason counts",
+     "next": "try it: long hand only, at 12; is it time for lunch?"
+    }
+   ],
+   "safety": "paper hands: not for a child who mouths things"
+  },
+  {
+   "id": "catch-the-hour",
+   "can": "moment",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sign": [
+      "ring a pretend bell",
+      "call it out like someone on the radio",
+      "do a little dance"
+     ]
+    }
+   },
+   "materials": "a real clock with hands, or a clock app with hands | a phone or oven clock with digits",
+   "setup": "begin about five minutes before a full hour | both clocks where child can see them",
+   "ask": "ask: which hour is coming? what will the long hand do? and the short hand? | go on with something quiet nearby, look back now and then | child decides when it is exactly the hour, and may {sign} | then: what does the phone show? | right: long hand reaches 12, short hand comes right to its number, phone shows two zeros | two clocks may be a minute or two apart",
+   "watch": [
+    {
+     "see": "says what both hands will do, catches the moment",
+     "means": "may know that the hour is one point in time",
+     "next": "look again five minutes later: what has moved?"
+    },
+    {
+     "see": "watches only the long hand",
+     "means": "it is the one that seems to move",
+     "next": "ask: and where is the short hand now? was it there before?"
+    },
+    {
+     "see": "calls it too early",
+     "means": "near the hour looks a lot like the hour",
+     "next": "ask: is the long hand right at the top?"
+    },
+    {
+     "see": "gets tired of waiting",
+     "means": "five minutes is long",
+     "next": "begin one minute before the hour next time"
+    }
+   ],
+   "safety": "no climbing to reach a clock"
+  },
+  {
+   "id": "read-the-hour",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "clockHour",
+   "params": {
+    "as": "read"
+   },
+   "items": 6
+  }
+ ],
+ "left_out": {
+  "finding clocks, matching a card to a clock out of three": "telling-time-to-hour",
+  "setting a spoken hour, how the hands move in one hour": "telling-time-to-hour-1st",
+  "the ring of numbers, hours of the day, early and late": "telling-time-to-hour-kindergarten",
+  "half past": "telling-time-to-half-hour-1st",
+  "12 o'clock on the screen": "both hands overlap, hard to see"
+ }
+}

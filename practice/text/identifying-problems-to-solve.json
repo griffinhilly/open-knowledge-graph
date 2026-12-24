@@ -1,0 +1,151 @@
+{
+ "title": "Finding problems to solve",
+ "intro": "Your child is learning to say who has a trouble, what happens, when and where, and to look for the cause before mending it.",
+ "errors": {
+  "answer-in-disguise": {
+   "means": "This is very common, because ideas come fast.",
+   "next": "Ask, \"What goes wrong if we do not get it?\""
+  },
+  "too-foggy": {
+   "means": "Your child may feel the trouble and not have the words yet.",
+   "next": "Ask, \"What would I see if I stood there?\""
+  },
+  "skips-the-cause": {
+   "means": "Your child may be in a hurry to help.",
+   "next": "Ask, \"What happens just before?\""
+  },
+  "asks-the-wrong-person": {
+   "means": "Your child may think that the builder knows best.",
+   "next": "Ask, \"Who gets stuck there?\""
+  },
+  "mixes-limit-and-goal": {
+   "means": "A limit and a goal are both on the list, but they differ.",
+   "next": "Ask, \"Is it something we want, or something we must keep to?\""
+  },
+  "too-big": {
+   "means": "Your child cares about it, which is good.",
+   "next": "Ask, \"Which small piece of it happens near us?\""
+  }
+ },
+ "tasks": {
+  "clear-foggy-or-answer": {
+   "title": "Clear, foggy or answer?",
+   "about": "This checks whether your child can tell a clear problem from a foggy one and from a ready-made answer."
+  },
+  "look-before-you-build": {
+   "title": "Look before you build",
+   "about": "This checks whether your child looks for the cause, the person and the measure of success."
+  },
+  "ten-quiet-minutes": {
+   "title": "Ten quiet minutes",
+   "materials": "Paper with three columns (who, what happened, how often), a pencil and a clock.",
+   "setup": "Tell the family that you are watching the place, not them. Sit where you are in nobody's way, at {place}.",
+   "say": "\"For ten minutes we only look and write. No ideas yet.\" Write what you see, such as somebody put the bag on the floor twice, and not the hall is bad. Afterward ask, \"Which thing came up most? Whom does it trouble?\" Look for this: {more} Then choose one and say it so clearly that somebody in another town could picture it.",
+   "watch": [
+    {
+     "see": "Writes what happened, with who and how often.",
+     "means": "Your child may be seeing facts before opinions.",
+     "next": "Ask, \"What happened just before that?\""
+    },
+    {
+     "see": "Writes ideas for things to build.",
+     "means": "Ideas come fast.",
+     "next": "Say, \"Put those on the back for later.\""
+    },
+    {
+     "see": "Writes foggy words, such as messy.",
+     "means": "That is a start.",
+     "next": "Ask, \"What exactly lay where?\""
+    },
+    {
+     "see": "Nothing happens.",
+     "means": "The place is at rest.",
+     "next": "Come back at a busy time."
+    }
+   ],
+   "safety": "Not in the way of a door, a stove or hot drinks. No names and no blame when the list is read aloud; ask before you show it to anybody else."
+  },
+  "watch-then-ask": {
+   "title": "Watch, then ask",
+   "materials": "Paper, a pencil and somebody who is glad to be asked.",
+   "setup": "Somebody {job}, just as always. You and your child only watch.",
+   "say": "Your child notes three things: {notice}. Then your child asks, \"What is the hardest part? What do you do when it does not work? What have you tried?\" No yes-or-no questions and no ideas for them yet. Your child says it back: \"So the trouble is … Is that right?\" Ask your child, \"What did you see that they did not say?\"",
+   "watch": [
+    {
+     "see": "Says something back that the person had not noticed.",
+     "means": "Your child may be joining looking and listening.",
+     "next": "Ask the person, \"Is it so?\""
+    },
+    {
+     "see": "Offers an answer at once, such as you need one of these.",
+     "means": "Your child wants to help.",
+     "next": "Say, \"Keep it. First ask one more question.\""
+    },
+    {
+     "see": "Asks only yes-or-no questions.",
+     "means": "This is usual.",
+     "next": "Help your child start with what, when or how."
+    },
+    {
+     "see": "The person says it is no trouble at all.",
+     "means": "It happens, as people get used to things.",
+     "next": "Ask, \"And what would a guest say?\""
+    }
+   ],
+   "safety": "Nothing hot, sharp or heavy in the job while your child stands by. Nobody has to answer; no questions on health or on the body."
+  },
+  "the-problem-in-four-lines": {
+   "title": "Four lines",
+   "materials": "Paper and a pencil.",
+   "setup": "Read this aloud: \"{foggy}.\" Say, \"That is all the customer said. You may make up the rest.\"",
+   "say": "Your child writes four lines: who has it; what happens, when and where; it is solved when …; we must keep to … For you, one way: {one}. Solved when: {good}. Limit: {limit}. Then ask, \"Can you name two quite different ways to solve it? Must one of them be a thing? Could it be a new habit?\"",
+   "watch": [
+    {
+     "see": "Line three can be checked by counting or looking.",
+     "means": "Your child may know how to tell that it works.",
+     "next": "Ask, \"How long must we watch to be sure?\""
+    },
+    {
+     "see": "Line three says it is nicer.",
+     "means": "It is still foggy.",
+     "next": "Ask, \"What would I count?\""
+    },
+    {
+     "see": "The answer is already in line two.",
+     "means": "This is an answer in disguise.",
+     "next": "Ask, \"And what goes wrong without it?\""
+    },
+    {
+     "see": "Tells quite another story than ours.",
+     "means": "That is fine if the four lines fit together.",
+     "next": "Ask, \"Which limit makes it hardest?\""
+    }
+   ],
+   "safety": "Plan only; whatever is built later: sharp and hot tools and drills are for a grown-up."
+  }
+ },
+ "lines": {
+  "prob": "What kind of sentence is this? Tap one. Then tap the check mark.",
+  "prob.clear": "You could go there and see it happen.",
+  "prob.foggy": "Something is wrong, but nobody can tell what happens, when, or to whom.",
+  "prob.answer": "It says what to get or to do. The trouble behind it is not named.",
+  "look.can": "What do you find out first? Tap one. Then tap the check mark.",
+  "look.can.why": "Wind, a raccoon or a full, top-heavy can each need another answer.",
+  "look.ramp": "Who can best say if it is too steep? Tap one. Then tap the check mark.",
+  "look.ramp.why": "The person who has to use it knows best what is hard about it.",
+  "look.lamp": "Which one keeps to both limits? Tap one. Then tap the check mark.",
+  "look.lamp.why": "One limit is money, the other is safety. Both must be kept.",
+  "look.eggs": "How will you know that the box works? Tap one. Then tap the check mark.",
+  "look.eggs.why": "Two hours and one roll are limits. Whole eggs are the success.",
+  "look.lunch": "Which sentence helps a designer more? Tap one. Then tap the check mark.",
+  "look.lunch.why": "Now we know what happens and when. Very bad is still foggy.",
+  "look.bottles": "What went wrong? Tap one. Then tap the check mark.",
+  "look.bottles.why": "They do not break now, but the trouble began with the slope.",
+  "look.shoes": "What does the list tell you? Tap one. Then tap the check mark.",
+  "look.shoes.why": "Counting shows which cause comes up most.",
+  "look.sea": "Which piece could you and a friend work on? Tap one. Then tap the check mark.",
+  "look.sea.why": "It is small, near and clear. Small pieces of a big trouble count.",
+  "look.bench": "What do you do now? Tap one. Then tap the check mark.",
+  "look.bench.why": "Both can be right. Maybe it takes two heights."
+ }
+}

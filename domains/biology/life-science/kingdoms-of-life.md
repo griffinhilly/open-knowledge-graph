@@ -24,10 +24,19 @@ status: validated
 # Kingdoms of Life
 
 ## Core Idea
-Scientists organize all living things into broad groups called kingdoms based on fundamental characteristics like cell type, number of cells, and how the organism gets energy. The most commonly taught system includes six kingdoms: Bacteria (single-celled, no nucleus), Archaea (single-celled, no nucleus, often live in extreme environments), Protista (mostly single-celled with a nucleus), Fungi (multi-celled decomposers that absorb nutrients), Plantae (multi-celled, make food through photosynthesis), and Animalia (multi-celled, consume other organisms for food). These kingdoms are grouped into three domains: Bacteria, Archaea, and Eukarya.
+A kingdom is one of the widest groups of living things. To choose one, you ask three questions. How many cells does the living thing have? Does the cell have a nucleus, the part that holds the DNA? How does it get its food? Many schools teach six kingdoms: bacteria, archaea, protists, fungi, plants and animals. Food tells three of them apart. Plants make their own food from light. Animals eat. Fungi soak up food from what they grow on. Other books count five or seven kingdoms, since scientists draw the borders differently.
 
 ## How It's Best Learned
-Create a comparison chart with columns for each kingdom and rows for key traits: number of cells, nucleus (yes/no), how it gets energy, and examples. Use images of representative organisms from each kingdom — students are often surprised to learn that mushrooms are not plants, or that seaweed is a protist rather than a plant. Sorting activities (given 20 organism cards, place each in the correct kingdom) reinforce the classification criteria. Emphasize the logic: the kingdoms are defined by fundamental biology, not by appearance.
+1. Start with two questions about anything alive: how many cells, and how does it get its food?
+2. Try easy ones. A dog eats. Grass makes food from light. A mushroom soaks up food from dead wood. A bacterium is one cell without a nucleus.
+3. Then try the ones that fool people. A coral, a sponge, a sea anemone and a barnacle are animals though they sit still. A Venus flytrap is a plant. Yeast is one cell but a fungus. Bacteria make yogurt, live in the gut (E. coli) and on teeth, and a few cause illness, such as strep throat, cholera and Salmonella sickness. Fungi include mushrooms, truffles, bread mold, the blue in blue cheese and hard shelves on dead trunks.
+4. Make columns: animals, plants, fungi, bacteria, and hard to place.
+5. Hard to place: amoebas and other single cells with a nucleus (often called protists), slime molds, seaweed. Books sort them in different ways.
+6. Say for each one how you know.
+
+Mold: look with the bag or box closed, do not open, sniff or taste; then a grown-up throws it away. Only plants you know are safe; no climbing plants on trunks (poison ivy, bare ones too); no berries, no mushrooms, nothing in the mouth. Wash hands after. Never touch or eat wild mushrooms.
+
+If you are stuck, ask only this: does it make food, eat it or soak it up?
 
 ## Common Misconceptions
 - Thinking mushrooms and other fungi are plants — fungi do not photosynthesize; they absorb nutrients from dead or living organic matter.
@@ -37,29 +46,41 @@ Create a comparison chart with columns for each kingdom and rows for key traits:
 ## Questions
 
 ```yaml
-- question: "A mushroom is often mistaken for a plant. Which kingdom does it actually belong to, and why?"
+- question: "In which kingdom does a mushroom belong, and why?"
   type: multiple-choice
-  options: ["Plantae, because it grows in soil", "Animalia, because it consumes nutrients", "Fungi, because it absorbs nutrients from dead matter and does not photosynthesize", "Protista, because it is simple in structure"]
+  options: ["Plants, because it grows out of the ground", "Animals, because it cannot make its food", "Fungi, because it soaks up its food", "Protists, because it is small and simple"]
   answer: 2
-  explanation: "Mushrooms belong to kingdom Fungi. Unlike plants, fungi cannot photosynthesize — they have no chloroplasts or chlorophyll. Instead, fungi release enzymes that break down dead organic matter (or parasitize living organisms) and absorb the nutrients. Growing in soil does not make something a plant — the key distinction is how the organism obtains energy."
+  explanation: "A mushroom has nothing green and makes no food from light. It lets out juices, breaks down dead wood or leaves, and soaks up the food. Some fungi live on living things. Growing out of the ground does not make it a plant. Animals take food into the body first, but fungi break it down outside."
 
-- question: "Bacteria and archaea are both single-celled organisms without a nucleus, so they belong to the same kingdom."
+- question: "In the system of six kingdoms, bacteria and archaea share one kingdom, because both are single cells without a nucleus."
   type: true-false
   answer: false
-  explanation: "Although bacteria and archaea share some features (single-celled, no nucleus), they are fundamentally different at the molecular level — their cell membranes, cell walls, and genetic machinery differ significantly. They are placed in separate kingdoms AND separate domains (Domain Bacteria and Domain Archaea), reflecting the depth of their differences."
+  explanation: "They look alike, but their outer layers and working parts differ a great deal. So they get two groups. What is inside tells more than looks."
 
 - question: "Name two characteristics that separate kingdom Plantae from kingdom Animalia."
   type: short-answer
   answer: "Plants make their own food through photosynthesis using chloroplasts, while animals must consume other organisms for food. Plants have cell walls made of cellulose, while animal cells have only a cell membrane and no cell wall."
-  explanation: "These two differences — energy source (photosynthesis vs. consumption) and cell structure (cell wall vs. no cell wall) — are among the most fundamental distinctions between the two kingdoms. They reflect entirely different survival strategies: plants are stationary producers; animals are mobile consumers."
+  explanation: "These two differences — energy source (photosynthesis vs. consumption) and cell structure (cell wall vs. no cell wall) — are among the most fundamental distinctions between the two kingdoms. Plants make their food, and animals eat. Most plants stand still and most animals move, but some animals, such as corals, stay in one place all their grown life."
 ```
 
 ## Explainer
 
-With millions of species on Earth, scientists need a way to organize them into manageable groups. The broadest useful grouping is the kingdom — a level of classification that sorts all living things by their most fundamental biological features: what kind of cells they have, how many cells they have, and how they get energy.
+Meet the six one by one.
 
-The six kingdoms are Bacteria, Archaea, Protista, Fungi, Plantae, and Animalia. Bacteria and Archaea are both made of simple cells without a nucleus (prokaryotic cells), and both are single-celled, but they differ in their cell chemistry so significantly that they are placed in separate kingdoms and even separate domains. Archaea are famous for living in extreme environments — boiling hot springs, super-salty lakes, deep-ocean vents — though they are also found in ordinary environments. Domain Eukarya (organisms with a nucleus) contains the remaining four kingdoms.
+Bacteria are each one tiny cell with no nucleus. Most do no harm.
 
-Protista is a diverse grab-bag kingdom that includes mostly single-celled organisms with a nucleus — amoebas, paramecia, algae, and others. Some protists photosynthesize, some eat other organisms, and some do both. Fungi include mushrooms, molds, and yeasts. They look like plants to the untrained eye, but they cannot photosynthesize. Instead, fungi decompose dead organic matter or parasitize living organisms, absorbing nutrients directly. They play a critical role in ecosystems by breaking down dead plants and animals, recycling nutrients back into the soil.
+Archaea are also one tiny cell without a nucleus. But their outer layers and working parts are quite different, so they get a group of their own. Many live in hot springs or very salty lakes. Others live in ordinary places.
 
-Plantae and Animalia are the kingdoms most familiar from everyday life. Plants are multi-celled organisms that make their own food through photosynthesis — they capture sunlight with chlorophyll in their chloroplasts and convert carbon dioxide and water into glucose and oxygen. Animals are multi-celled organisms that consume other organisms (plants, animals, or fungi) for food. Animals have nervous systems and can move voluntarily, while plants are generally stationary and lack nervous systems. These six kingdoms represent six fundamentally different strategies for being alive — from the simplest bacterium to the most complex whale, every organism fits within this framework.
+Protists are mostly single cells that do have a nucleus, such as amoebas. Some make food from light, some eat, and some do both. This group is a mixed box, and many books sort it differently.
+
+Fungi include mushrooms, molds and yeast. They let juices out, break down what they grow on and soak it up. Most have many cells, but yeast has one. Their cells have a nucleus. Fungi clear away dead leaves and wood, and minerals go back to the soil.
+
+Plants have many cells. They make their own food from light, air and water, in their green parts. A Venus flytrap is a plant. It lives on food it makes from light, and insects give it minerals.
+
+Animals have many cells and must eat other living things or what they leave. Most move about. Corals, sponges and grown barnacles stay in one place. They are still animals, because they take in food.
+
+Why do books differ? The living things are the same. People change the groups when they learn more. The single cells with a nucleus are the hardest to place.
+
+Wider still than kingdoms are three domains. They are bacteria, archaea, and the living things whose cells have a nucleus.
+
+Try this: something in a pond is a single cell. It has a nucleus, and it eats bacteria. Which kingdom is it? It is one of the protists.

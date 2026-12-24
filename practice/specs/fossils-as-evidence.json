@@ -1,0 +1,527 @@
+{
+ "topic": "fossils-as-evidence",
+ "understand": {
+  "what": "fossil: remains or traces of something that lived long ago (a common rule: more than 10,000 years), kept in rock, amber, tar or ice",
+  "kinds": "bones, teeth, shells, wood, leaf prints, footprints, burrows, droppings",
+  "rare": "most dead things rot or are eaten; only a few are buried fast enough; so there are gaps",
+  "layers": "where layers have not been turned over, the lower one is the older one",
+  "change": "kinds change over many generations; one animal does not",
+  "branches": "a fossil with features of two groups is most often a cousin of the later animals, not their direct ancestor",
+  "birds": "dinosaurs did leave living relatives: birds come from small feathered dinosaurs",
+  "limits": "a fossil shows some things for sure (size, shape), others only as a guess (color, sound, friendship)"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells a fossil from other finds"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts the making of a fossil, and the story of life, in order"
+  },
+  "read": {
+   "claim": "explain",
+   "does": "says what a find shows and what it does not"
+  },
+  "layers": {
+   "claim": "transfer",
+   "does": "works out ages from a pile of layers, also when it was disturbed"
+  },
+  "prints": {
+   "claim": "explain",
+   "does": "makes prints and finds out what a print can and cannot tell"
+  }
+ },
+ "errors": {
+  "mixes-up-the-layers": {
+   "looks": "takes the lower layer for the younger one",
+   "suggests": "may think of depth, not of time",
+   "next": "ask: in a pile of laundry, which shirt was thrown in first?"
+  },
+  "mixes-up-the-times": {
+   "looks": "puts people and dinosaurs in one time",
+   "suggests": "films and toys often show that",
+   "next": "say: more than 60 million years lie between the last large dinosaurs and the first people"
+  },
+  "says-more-than-the-find-shows": {
+   "looks": "tells a story that the find does not prove",
+   "suggests": "a good story feels like proof",
+   "next": "ask: what do you see, and what do you add?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the question the other way round, or started from the end",
+   "next": "ask: which one is at the very start?"
+  },
+  "swaps-two-steps": {
+   "looks": "has one or two steps out of place",
+   "suggests": "may know the start and the end but not the middle",
+   "next": "ask: could this step happen if that one had not happened yet?"
+  },
+  "takes-a-gap-for-proof": {
+   "looks": "thinks that not found means not there",
+   "suggests": "may think that everything leaves a fossil",
+   "next": "ask: how many of the leaves of last fall can you still find?"
+  },
+  "takes-any-old-or-odd-thing": {
+   "looks": "calls a stone, a tool or a fresh bone a fossil",
+   "suggests": "may go by looks or age only",
+   "next": "ask: was it once alive, or made by something alive? and how long ago?"
+  },
+  "thinks-one-animal-changed": {
+   "looks": "says that one animal changed its body in its life",
+   "suggests": "may think of change as something one animal does",
+   "next": "ask: can your cat lose a toe because it runs a lot?"
+  },
+  "thinks-only-bones-are-fossils": {
+   "looks": "does not count a print, dropping or insect as a fossil",
+   "suggests": "may think that fossils are bones",
+   "next": "ask: what else can an animal leave behind?"
+  },
+  "thinks-the-land-was-always-so": {
+   "looks": "says that sea animals were carried to the mountain",
+   "suggests": "may think that land and climate never change",
+   "next": "ask: what if the ground itself was once under the sea?"
+  }
+ },
+ "lines": {
+  "is-it-a-fossil": "is this a fossil?",
+  "is-it-a-fossil.fossil": "it is what is left of something that lived very long ago, or a trace that it made",
+  "is-it-a-fossil.not": "it was never alive, or it is far too young",
+  "fish-to-fossil": "how a fish becomes a fossil that somebody finds. put these in order",
+  "fish-to-fossil.why": "quick burial keeps the bones from being eaten or washed away; layers press the mud to rock; much later the rock is lifted and worn away",
+  "story-of-life": "the story of life on Earth, from the oldest to the newest. put these in order",
+  "story-of-life.why": "the oldest rocks with signs of life show only tiny cells; fish come long before land animals with legs; people come very late",
+  "fossil-why.shells-up-high": "what is the best explanation?",
+  "fossil-why.shells-up-high.why": "the shells are inside the rock: mud on the sea floor turned to stone, and the land rose",
+  "fossil-why.two-layers": "what do we know?",
+  "fossil-why.two-layers.why": "layers pile up from below, so the lowest is the oldest",
+  "fossil-why.horse": "what changed?",
+  "fossil-why.horse.why": "no single horse lost its toes; over millions of years the young were a little different, and there were many side branches",
+  "fossil-why.jellyfish": "why?",
+  "fossil-why.jellyfish.why": "hard parts last long enough to turn to stone; soft parts seldom do",
+  "fossil-why.tracks": "what can we be sure of?",
+  "fossil-why.tracks.why": "the prints show size and direction; who they were to each other, or if they came at the same time, is a guess",
+  "fossil-why.wings-and-teeth": "what does it show?",
+  "fossil-why.wings-and-teeth.why": "several such skeletons were found; they show features of both groups in one animal",
+  "fossil-why.film": "what do the rocks say?",
+  "fossil-why.film.why": "no human bone or tool was ever found with giant dinosaurs; more than 60 million years lie between them",
+  "fossil-why.palms": "what does this tell us?",
+  "fossil-why.palms.why": "alligators and turtles cannot live in ice; about 50 million years ago a swamp forest grew there",
+  "fossil-why.all-gone": "what is right?",
+  "fossil-why.all-gone.why": "birds come from small feathered dinosaurs; crocodiles are only cousins"
+ },
+ "tasks": [
+  {
+   "id": "fossil-or-not",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "is-it-a-fossil",
+    "groups": {
+     "fossil": "a fossil",
+     "not": "not a fossil"
+    },
+    "items": [
+     {
+      "t": "a dinosaur footprint in stone",
+      "g": "fossil",
+      "e": {
+       "not": "thinks-only-bones-are-fossils"
+      }
+     },
+     {
+      "t": "a mosquito in old, hard amber",
+      "g": "fossil",
+      "e": {
+       "not": "thinks-only-bones-are-fossils"
+      }
+     },
+     {
+      "t": "wood that turned to stone",
+      "g": "fossil",
+      "e": {
+       "not": "thinks-only-bones-are-fossils"
+      }
+     },
+     {
+      "t": "dinosaur droppings, now hard as rock",
+      "g": "fossil",
+      "e": {
+       "not": "thinks-only-bones-are-fossils"
+      }
+     },
+     {
+      "t": "the print of a fern in black rock",
+      "g": "fossil",
+      "e": {
+       "not": "thinks-only-bones-are-fossils"
+      }
+     },
+     {
+      "t": "worm tunnels in rock from an ancient sea",
+      "g": "fossil",
+      "e": {
+       "not": "thinks-only-bones-are-fossils"
+      }
+     },
+     {
+      "t": "a shark's tooth from a cliff, millions of years old",
+      "g": "fossil",
+      "e": {
+       "not": "thinks-only-bones-are-fossils"
+      }
+     },
+     {
+      "t": "a seashell shape inside a limestone block",
+      "g": "fossil",
+      "e": {
+       "not": "thinks-only-bones-are-fossils"
+      }
+     },
+     {
+      "t": "a gray stone shaped like an egg",
+      "g": "not",
+      "e": {
+       "fossil": "takes-any-old-or-odd-thing"
+      }
+     },
+     {
+      "t": "a chicken bone from last Sunday",
+      "g": "not",
+      "e": {
+       "fossil": "takes-any-old-or-odd-thing"
+      }
+     },
+     {
+      "t": "an arrowhead that people chipped from stone",
+      "g": "not",
+      "e": {
+       "fossil": "takes-any-old-or-odd-thing"
+      }
+     },
+     {
+      "t": "a shiny purple crystal",
+      "g": "not",
+      "e": {
+       "fossil": "takes-any-old-or-odd-thing"
+      }
+     },
+     {
+      "t": "a clay pot from ancient Rome",
+      "g": "not",
+      "e": {
+       "fossil": "takes-any-old-or-odd-thing"
+      }
+     },
+     {
+      "t": "a dog's paw print in wet cement",
+      "g": "not",
+      "e": {
+       "fossil": "takes-any-old-or-odd-thing"
+      }
+     },
+     {
+      "t": "a shell washed up this morning",
+      "g": "not",
+      "e": {
+       "fossil": "takes-any-old-or-odd-thing"
+      }
+     },
+     {
+      "t": "a crystal pattern in rock that looks like a fern",
+      "g": "not",
+      "e": {
+       "fossil": "takes-any-old-or-odd-thing"
+      }
+     },
+     {
+      "t": "a mammoth tooth from the Ice Age",
+      "g": "fossil",
+      "e": {
+       "not": "thinks-only-bones-are-fossils"
+      }
+     },
+     {
+      "t": "a leaf print in old, hard volcanic ash",
+      "g": "fossil",
+      "e": {
+       "not": "thinks-only-bones-are-fossils"
+      }
+     },
+     {
+      "t": "a very old gold coin",
+      "g": "not",
+      "e": {
+       "fossil": "takes-any-old-or-odd-thing"
+      }
+     },
+     {
+      "t": "a snake skin found in the grass",
+      "g": "not",
+      "e": {
+       "fossil": "takes-any-old-or-odd-thing"
+      }
+     }
+    ]
+   },
+   "items": 12
+  },
+  {
+   "id": "from-fish-to-find",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "fish-to-fossil",
+      "steps": [
+       "A dead fish sinks to the bottom.",
+       "Mud soon covers it.",
+       "Many more layers press down.",
+       "Mud and bones have become stone.",
+       "The old sea floor rises to dry land.",
+       "Rain wears the rock away, and a bone shows."
+      ]
+     },
+     {
+      "id": "story-of-life",
+      "steps": [
+       "Only tiny single cells live in the sea.",
+       "The first fish swim.",
+       "The first animals with four legs walk on land.",
+       "The first dinosaurs live.",
+       "The last giant dinosaurs die out.",
+       "The first people make stone tools."
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-does-the-find-show",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "fossil-why",
+    "items": [
+     {
+      "id": "shells-up-high",
+      "a": "This rock was once a sea floor.",
+      "no": {
+       "Birds carried shells up here for thousands of years.": "thinks-the-land-was-always-so",
+       "Sea snails climbed up.": "thinks-the-land-was-always-so"
+      },
+      "show": "Fossil seashells stick in the rock near the top of a mountain, far from the coast."
+     },
+     {
+      "id": "two-layers",
+      "a": "A was buried before B.",
+      "no": {
+       "B was buried long before A.": "mixes-up-the-layers",
+       "Both are the same age.": "mixes-up-the-layers"
+      },
+      "show": "Shell A lies in the lowest layer. Shell B lies three layers higher. Nothing has turned the layers over."
+     },
+     {
+      "id": "horse",
+      "a": "The kind, over many generations",
+      "no": {
+       "Each horse, as it grew older and ran more": "thinks-one-animal-changed",
+       "One horse that lost toes": "thinks-one-animal-changed"
+      },
+      "show": "Old horse fossils are as small as dogs and have several toes. Later ones are larger. Horses today have one hoof on each foot."
+     },
+     {
+      "id": "jellyfish",
+      "a": "Soft bodies rot fast.",
+      "no": {
+       "There were hardly any jellyfish then.": "takes-a-gap-for-proof",
+       "Jellyfish are new animals.": "takes-a-gap-for-proof"
+      },
+      "show": "Rocks from an old sea hold thousands of shells and only a few prints of jellyfish."
+     },
+     {
+      "id": "tracks",
+      "a": "Two animals walked here.",
+      "no": {
+       "A mother walked with her child.": "says-more-than-the-find-shows",
+       "They were friends.": "says-more-than-the-find-shows"
+      },
+      "show": "Two lines of footprints run side by side in stone, one large and one small."
+     },
+     {
+      "id": "wings-and-teeth",
+      "a": "Birds and dinosaurs are related.",
+      "no": {
+       "A bird had swallowed a small dinosaur.": "says-more-than-the-find-shows",
+       "Somebody mixed up two animals.": "says-more-than-the-find-shows"
+      },
+      "show": "One fossil has feathers and wings like a bird. It has teeth and a long bony tail, like a small dinosaur."
+     },
+     {
+      "id": "film",
+      "a": "They never met.",
+      "no": {
+       "They met, but only on a few islands.": "mixes-up-the-times",
+       "They lived together.": "mixes-up-the-times"
+      },
+      "show": "In a film people run away from a giant dinosaur."
+     },
+     {
+      "id": "palms",
+      "a": "It was much warmer there once.",
+      "no": {
+       "Alligators once liked ice and snow.": "thinks-the-land-was-always-so",
+       "Somebody carried the bones there.": "thinks-the-land-was-always-so"
+      },
+      "show": "In the icy far north of Canada, rocks hold bones of alligators and turtles."
+     },
+     {
+      "id": "all-gone",
+      "a": "Birds come from one dinosaur branch.",
+      "no": {
+       "Yes, they all died out, every branch.": "says-more-than-the-find-shows",
+       "Crocodiles are the last ones.": "says-more-than-the-find-shows"
+      },
+      "show": "A child says: dinosaurs left nobody behind."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "the-pile-of-days",
+   "can": "layers",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "trick": "leave the pile as it is",
+      "q": "which thing came last? (the top one)",
+      "learn": "the lower, the older"
+     },
+     {
+      "trick": "turn the whole pile upside down while your child looks away",
+      "q": "here the scrap with the latest date lies at the bottom. what happened? (somebody turned the pile over; real rock layers can be tipped and folded too)",
+      "learn": "lower means older only if nothing was turned over; one thing with a date helps"
+     },
+     {
+      "trick": "pull out one middle layer while your child looks away",
+      "q": "there is nothing from one of the days. does that prove that nothing happened on that day? (no, the layer is gone; rock layers get worn away too)",
+      "learn": "a gap is not a proof"
+     }
+    ]
+   },
+   "materials": "five towels, sweaters or sheets of newspaper | five small flat things, one for each: a leaf, a drawing, a sock, a spoon, a ticket | two scraps with dates written on them, one early and one late",
+   "setup": "you build the pile: a layer, a thing on it, the next layer, and so on, as if one were added each day | put the dated scraps in the lowest and the top layer | {trick}",
+   "ask": "say: you are the scientist, and each layer is one day. lift the layers one by one from the top | ask: which thing lay there first? how do you know? | then ask: {q} | what it shows: {learn} | then ask: how is a cliff like this pile, and how is it not?",
+   "watch": [
+    {
+     "see": "says the lowest is the oldest, and names a case where not",
+     "means": "can use the rule and knows its limit",
+     "next": "ask: two cliffs far apart have the same kind of shell in one layer. what could that tell you?"
+    },
+    {
+     "see": "says the top one is oldest",
+     "means": "may think that what is found first came first",
+     "next": "build the pile again together, saying the days"
+    },
+    {
+     "see": "looks for the date at once",
+     "means": "clever: scientists do look for something they can date",
+     "next": "ask: and if only one layer has a date? | then the ones below are older, the ones above younger"
+    },
+    {
+     "see": "makes up a story for the days",
+     "means": "fun, and it shows thinking about time",
+     "next": "ask: which part of the story does the pile prove?"
+    }
+   ],
+   "safety": "small things: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "what-can-a-print-tell",
+   "can": "prints",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a shell, a nut shell or a bottle cap",
+      "sure": "shape, size, ridges",
+      "unsure": "color, weight, what lived in it"
+     },
+     {
+      "thing": "a leaf with thick veins",
+      "sure": "outline and veins",
+      "unsure": "color, smell, how tall the plant was"
+     },
+     {
+      "thing": "the foot of a toy animal, pressed in three times as if it were walking",
+      "sure": "size of the foot, number of toes, length of the step",
+      "unsure": "color, sound, whether it was alone or afraid"
+     }
+    ]
+   },
+   "materials": "playdough, rolled flat | {thing} | another person, if you can",
+   "setup": "one of you presses {thing} into the dough while the other looks away, then hides it",
+   "ask": "say: here is a trace. tell me what you can know for sure, and what is only a guess | write two lists: sure, and guess | sure: {sure} | guess: {unsure} | then show the thing | ask: what was missing in the print? | then ask: what would have to happen for this print to last a million years? | quick cover with mud, many layers, time, and luck",
+   "watch": [
+    {
+     "see": "keeps sure and guess apart",
+     "means": "reads a trace the way scientists do",
+     "next": "ask: what second find would help you with one of your guesses?"
+    },
+    {
+     "see": "puts color or a name on the sure list",
+     "means": "fills the gap from memory",
+     "next": "ask: where in the print can you see the color?"
+    },
+    {
+     "see": "the print is not clear",
+     "means": "dough too dry, too soft, or pressed twice",
+     "next": "knead it, roll it flat, press once"
+    },
+    {
+     "see": "says it is not a real fossil",
+     "means": "right: it is a model",
+     "next": "ask: what is the same as in a real one, and what is not? | the shape is the same; it is not old and not stone"
+    }
+   ],
+   "safety": "playdough from a shop, or a recipe that cooks the dough; never dough made with raw flour; not for eating; many contain wheat: check for allergy; keep from pets (salt) | small things: choking risk for a child under 3 or one who mouths things | leaves: only plants you know are safe, nothing in the mouth, wash hands after"
+  }
+ ],
+ "left_out": {
+  "how old in numbers": "large numbers mean little yet; order comes first",
+  "natural selection": "another topic",
+  "digging for real fossils": "rules differ by place; in many parks nothing may be taken"
+ },
+ "sources": [
+  "https://evolution.berkeley.edu/what-are-evograms/the-origin-of-birds/",
+  "https://ucmp.berkeley.edu/ncte/twb/misconceptions.html",
+  "https://amnh.org/exhibitions/permanent/advanced-mammals/evolution-of-horses (summary only)"
+ ]
+}

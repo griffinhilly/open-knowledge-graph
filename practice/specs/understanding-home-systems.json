@@ -1,0 +1,381 @@
+{
+ "topic": "understanding-home-systems",
+ "understand": {
+  "systems": "electricity, plumbing, heating and cooling, structure and shell",
+  "link": "one fault can show up in another system",
+  "cause": "one sign can have several causes: rule out, do not guess",
+  "tell": "say what, where, since when, when worse",
+  "danger": "gas, smoke, carbon monoxide: out first"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "puts parts into their system"
+  },
+  "cause": {
+   "claim": "explain",
+   "does": "names several causes and uses notes to rule some out"
+  },
+  "link": {
+   "claim": "transfer",
+   "does": "says what else stops when one system stops"
+  },
+  "tell": {
+   "claim": "produce",
+   "does": "describes a fault clearly"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud and ask what it does or what could go wrong"
+  },
+  "mixes-up-near-ones": {
+   "looks": "chooses a thing that is close to the right one",
+   "suggests": "may mix up two names",
+   "next": "look at pictures of both, side by side"
+  }
+ },
+ "lines": {
+  "sys": "which system does this belong to?",
+  "sys.power": "it carries, switches or guards electricity",
+  "sys.water": "it brings water in, holds it or lets it out",
+  "sys.air": "it warms, cools, cleans or moves the air",
+  "sys.frame": "it holds the house up or keeps the weather out",
+  "sys.vent": "it lets air into the drains, so that used water runs off well",
+  "sys.flue": "it belongs to the furnace and takes its smoke and poison gas out of the house",
+  "sys.thermostat": "it runs on electricity, but its job is to tell the heating and cooling when to start"
+ },
+ "tasks": [
+  {
+   "id": "which-system",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "sys",
+    "groups": {
+     "power": "electricity",
+     "water": "plumbing",
+     "air": "heating and cooling",
+     "frame": "structure and shell"
+    },
+    "items": [
+     {
+      "t": "breaker panel",
+      "g": "power"
+     },
+     {
+      "t": "wall switch",
+      "g": "power"
+     },
+     {
+      "t": "outlet with a TEST button",
+      "g": "power"
+     },
+     {
+      "t": "wires inside a wall",
+      "g": "power"
+     },
+     {
+      "t": "socket for a light bulb",
+      "g": "power"
+     },
+     {
+      "t": "cable to the doorbell",
+      "g": "power"
+     },
+     {
+      "t": "trap under the sink",
+      "g": "water"
+     },
+     {
+      "t": "toilet tank",
+      "g": "water"
+     },
+     {
+      "t": "valve that stops every faucet",
+      "g": "water"
+     },
+     {
+      "t": "outdoor faucet",
+      "g": "water"
+     },
+     {
+      "t": "pipe that vents the drains through the roof",
+      "g": "water",
+      "e": {
+       "air": "mixes-up-near-ones",
+       "frame": "mixes-up-near-ones"
+      },
+      "w": "vent"
+     },
+     {
+      "t": "bathtub drain",
+      "g": "water"
+     },
+     {
+      "t": "thermostat",
+      "g": "air",
+      "e": {
+       "power": "mixes-up-near-ones"
+      },
+      "w": "thermostat"
+     },
+     {
+      "t": "furnace filter",
+      "g": "air"
+     },
+     {
+      "t": "grille where air goes back",
+      "g": "air"
+     },
+     {
+      "t": "metal duct in the attic",
+      "g": "air",
+      "e": {
+       "frame": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "box with a big fan beside the house",
+      "g": "air",
+      "e": {
+       "water": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "pipe that carries furnace smoke out",
+      "g": "air",
+      "e": {
+       "water": "mixes-up-near-ones"
+      },
+      "w": "flue"
+     },
+     {
+      "t": "floor joist",
+      "g": "frame"
+     },
+     {
+      "t": "foundation wall",
+      "g": "frame"
+     },
+     {
+      "t": "roof shingles",
+      "g": "frame"
+     },
+     {
+      "t": "stud inside a wall",
+      "g": "frame"
+     },
+     {
+      "t": "siding",
+      "g": "frame"
+     },
+     {
+      "t": "beam in the basement",
+      "g": "frame"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-sign-three-causes",
+   "can": "cause",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sign": "a damp patch low on a basement wall",
+      "causes": "rain that stands beside the house, a leaking pipe, or damp air on a cold wall",
+      "check": "the patch grows after each rain, and the water meter does not move when no water is used",
+      "points": "rain from outside"
+     },
+     {
+      "sign": "a bedroom that stays cold",
+      "causes": "a clogged filter, a covered air outlet, or a draft at the window",
+      "check": "the filter is new, the other rooms are warm, and the bed stands on the air outlet",
+      "points": "the covered air outlet"
+     },
+     {
+      "sign": "a door that sticks",
+      "causes": "wood swollen by damp air, a loose hinge, or a frame that has moved",
+      "check": "it sticks only in damp months, the hinge is tight, and there are no new cracks",
+      "points": "wood swollen by damp air"
+     },
+     {
+      "sign": "a high water bill",
+      "causes": "a toilet that leaks inside, a dripping faucet, or a pipe leak nobody can see",
+      "check": "no faucet drips, and coloring from the toilet tank showed up in the bowl",
+      "points": "the toilet"
+     }
+    ]
+   },
+   "materials": "Paper and a pencil.",
+   "setup": "Play detective. The sign: {sign}. Nobody says the cause yet.",
+   "ask": "Ask, \"Can you write three possible causes, each from another system if you can?\" Some answers: {causes}. Then read out the notes that a grown-up in a story made: {check}. Ask, \"Which cause fits now? Which one can you cross out?\" The notes point to {points}. Ask, \"What would you tell a professional: what, where, since when, and when it gets worse?\"",
+   "watch": [
+    {
+     "see": "Has more than one cause.",
+     "means": "Your child may see that systems touch each other.",
+     "next": "Ask, \"What note would you still like to have?\""
+    },
+    {
+     "see": "Is sure of the first idea.",
+     "means": "Everyone does this.",
+     "next": "Ask, \"What would you expect to see if you were wrong?\""
+    },
+    {
+     "see": "Finds a cause that is not listed.",
+     "means": "That is good.",
+     "next": "Ask for the note that would show it."
+    },
+    {
+     "see": "Wants to open the wall.",
+     "means": "Your child is in a hurry to know.",
+     "next": "Say, \"Walls hold wires and pipes. That is for a trained person.\""
+    }
+   ],
+   "safety": "This is paper only. At home, touch nothing and tell a grown-up what you see."
+  },
+  {
+   "id": "if-this-one-stops",
+   "can": "link",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "stop": "the electricity",
+      "then": "lights, refrigerator and most heating stop, a gas furnace too, since its blower needs power; faucets run on city water, but not from a well with an electric pump",
+      "need": "flashlight, blankets, water; refrigerator door shut; a generator only outdoors, 20 feet or more from the house"
+     },
+     {
+      "stop": "the water supply",
+      "then": "no shower; a full toilet tank flushes once; the drains still work; a boiler may need checking",
+      "need": "bottled water; close the faucets, or they run when it comes back"
+     },
+     {
+      "stop": "the main drain, blocked by a clog,",
+      "then": "clean water still comes, but each use adds to the flood; the lowest drain overflows first",
+      "need": "use no water at all, washing machine too; call a plumber"
+     },
+     {
+      "stop": "the heating, in a hard frost",
+      "then": "pipes in outside walls can freeze and burst, so one system harms another",
+      "need": "a grown-up lets a faucet drip and opens the cabinet under the sink with cleaners moved out of reach; warm clothes; no grill or stove to heat the room"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "nothing is switched off for this | say: {stop} stops for a day",
+   "ask": "guess: what else stops? what goes on? | draw arrows from one system to the next | answer: {then} | what would you need? answer: {need} | then find one arrow that is true for your own home only",
+   "watch": [
+    {
+     "see": "finds a second system that is hit",
+     "means": "may see how they hang together",
+     "next": "ask for a third"
+    },
+    {
+     "see": "thinks gas heat goes on without power",
+     "means": "very common",
+     "next": "say: something has to blow the air and light the flame"
+    },
+    {
+     "see": "thinks of comfort only",
+     "means": "natural",
+     "next": "ask: what could be damaged if nobody acts?"
+    },
+    {
+     "see": "does not know what the home has",
+     "means": "common",
+     "next": "find out: city water or well? gas or electric heat? write it on your map"
+    }
+   ],
+   "safety": "think and draw; nothing is switched off | carbon monoxide has no smell: grill, generator and camp stove never indoors; alarm sounds: everyone out to fresh air at once, also when nobody feels ill; then 911 from outside; back only when the responders say so"
+  },
+  {
+   "id": "tell-the-repair-person",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "fault": "a brown ring on the ceiling below the bath",
+      "best": "where it is, how big, since when, whether it is wet now, whether it grows after a shower"
+     },
+     {
+      "fault": "the furnace starts and stops every few minutes",
+      "best": "how often, since when, how old the filter is, what the thermostat says, any smell or noise"
+     },
+     {
+      "fault": "half the outlets in the kitchen are dead",
+      "best": "which ones, what was running, whether a breaker or a TEST button has tripped, whether anything looks brown or smells burnt, with no touching"
+     },
+     {
+      "fault": "a crack that runs like stairs through the brick wall",
+      "best": "how long, how wide, since when, photos with dates, whether doors have begun to stick"
+     }
+    ]
+   },
+   "materials": "a second person as the one who answers | paper",
+   "setup": "you call about: {fault} | the other person has never seen your home and may ask only three questions",
+   "ask": "tell it in one minute, facts first, no guess about the cause | the listener draws or repeats it | a good report has: {best} | then ask: is it urgent? what would make it urgent tonight? some answers: smell of gas or burning, smoke, water near electricity, a ceiling that bulges",
+   "watch": [
+    {
+     "see": "gives place, time and change",
+     "means": "may get the right help the first time",
+     "next": "add a photo with a coin or a ruler beside it"
+    },
+    {
+     "see": "starts with the cause",
+     "means": "common",
+     "next": "say: the cause is the expert's part; what did you see?"
+    },
+    {
+     "see": "says: it is broken",
+     "means": "too little to act on",
+     "next": "ask: what did it do before, what does it do now?"
+    },
+    {
+     "see": "the listener draws something else",
+     "means": "words were not clear enough",
+     "next": "say it again from the door inward"
+    }
+   ],
+   "safety": "pretend call | in real danger do not describe, act: out for gas, smoke or a carbon monoxide alarm, then call from outside | coin: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "where the parts are": "home-system-components-and-layout",
+  "care on a schedule": "home-maintenance-fundamentals"
+ },
+ "sources": [
+  "https://www.energystar.gov/saveathome/heating-cooling",
+  "https://www.cpsc.gov/s3fs-public/468_WhattoKnowGenerators_2022_v5.pdf",
+  "https://portal.ct.gov/pura/gas-pipeline-safety/what-to-do-if--you-smell-natural-gas",
+  "https://www.outagamie.gov/files/assets/county/v/1/hhs-ph/documents/preventing-and-thawing-frozen-pipes.pdf",
+  "https://www.epa.gov/watersense/fix-leak-week",
+  "https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos",
+  "https://cpsc.gov/Newsroom/News-Releases/2026/As-Winter-Storms-Threaten-Millions-in-the-US-CPSC-Issues-Safety-Tips-to-Help-Families-Prevent-Carbon-Monoxide-Poisoning-and-Fires"
+ ]
+}

@@ -1,0 +1,679 @@
+{
+ "topic": "screenshot-and-screen-capture-basics",
+ "understand": {
+  "what": "a screenshot is a picture of what the screen shows now; it cannot be clicked or searched like the page itself",
+  "where": "it goes to a folder, to the clipboard, or to both: know which on your device",
+  "cover": "a screenshot shows more than you think: look at the edges before you send it",
+  "choose": "picture for one moment, video for steps, copied words for text"
+ },
+ "can": {
+  "keys": {
+   "claim": "recognize",
+   "does": "knows the way to a screenshot on several devices"
+  },
+  "cover": {
+   "claim": "recognize",
+   "does": "sees what must be covered before sharing"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "finds a lost screenshot and chooses the right kind of capture"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "takes a screenshot and finds it again"
+  },
+  "guide": {
+   "claim": "produce",
+   "does": "makes a short guide with pictures"
+  }
+ },
+ "errors": {
+  "shows-too-much": {
+   "looks": "would send it as it is",
+   "suggests": "the eye goes to the middle and misses the edges",
+   "next": "ask: what could a stranger learn from this?"
+  },
+  "covers-what-is-needed": {
+   "looks": "would cover the part that helps",
+   "suggests": "caution is good",
+   "next": "ask: does it say who or where you are?"
+  },
+  "thinks-it-failed": {
+   "looks": "thinks that no picture was taken",
+   "suggests": "nothing pops up in some cases",
+   "next": "paste into an empty page and look"
+  },
+  "wrong-kind": {
+   "looks": "chooses a capture that does not fit",
+   "suggests": "a screenshot is quick and known",
+   "next": "ask: what must the other person be able to do with it?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks one that is close",
+   "suggests": "the two are easy to confuse",
+   "next": "put the two side by side: what does one do that the other does not?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that is far off",
+   "suggests": "the word may be new",
+   "next": "show it once on a real screen"
+  },
+  "another-guess": {
+   "looks": "picks something that does not fit",
+   "suggests": "may be a guess",
+   "next": "read it again together: which words matter?"
+  }
+ },
+ "lines": {
+  "keys": "how do you do it?",
+  "keys.why": "each system has its own keys; when you forget them, look them up with the name of the device",
+  "cover": "this can be seen in your screenshot; a grown-up will send it to a help desk; what do you do with it?",
+  "cover.cover": "it tells who or where you are, how to get in, or something that belongs to another person",
+  "cover.show": "the helper needs it, and it tells nothing about you",
+  "shot.clip": "where is the picture?",
+  "shot.clip.why": "these keys put it on the clipboard; paste shows it",
+  "shot.mac": "where do you look first?",
+  "shot.mac.why": "a Mac puts it on the desktop unless somebody has changed that",
+  "shot.phone": "where do you look first?",
+  "shot.phone.why": "phones put screenshots with the photos",
+  "shot.steps": "what shows it best?",
+  "shot.steps.why": "a video shows the order and the speed",
+  "shot.address": "what is best to send?",
+  "shot.address.why": "a picture of an address cannot be tapped, and copying it by eye makes mistakes",
+  "shot.blind": "what do you add?",
+  "shot.blind.why": "a screen reader cannot be sure of the words in a picture",
+  "shot.long": "what does the picture hold?",
+  "shot.long.why": "a plain screenshot takes only what the screen shows",
+  "shot.chat": "what comes first?",
+  "shot.chat.why": "the words of others belong to them",
+  "shot.black": "what is the likely reason?",
+  "shot.black.why": "some programs, such as those for films or banks, do not let the screen be captured",
+  "keys.wfile": "with Print Screen the Windows key stores the whole screen in the folder Screenshots",
+  "keys.wpart": "S stands for a snip: you drag over the part you want",
+  "keys.walt": "Alt and Print Screen copy only the window you are using",
+  "keys.wrec": "R stands for record; S would take a still picture",
+  "keys.mac": "on a Mac 3 is the whole screen, 4 a part, 5 the panel with all choices",
+  "keys.inew": "with no round button, the side button works together with volume up",
+  "keys.iold": "the round button is the Home button; it works together with the side button",
+  "keys.andr": "most Android phones take volume down, not up",
+  "keys.cros": "Show windows is a key in the top row of a Chromebook"
+ },
+ "tasks": [
+  {
+   "id": "which-keys-for-it",
+   "can": "keys",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "matchUp",
+   "params": {
+    "ask": "keys",
+    "pairs": [
+     {
+      "q": "Windows: the whole screen, stored as a file",
+      "a": "Windows key and Print Screen",
+      "near": [
+       "Alt and Print Screen",
+       "Windows key, Shift and S"
+      ],
+      "w": "wfile"
+     },
+     {
+      "q": "Windows: choose a part of the screen",
+      "a": "Windows key, Shift and S",
+      "near": [
+       "Windows key and Print Screen",
+       "Windows key, Shift and R"
+      ],
+      "w": "wpart"
+     },
+     {
+      "q": "Windows: only the window you are working in",
+      "a": "Alt and Print Screen",
+      "near": [
+       "Windows key and Print Screen",
+       "Windows key, Shift and S"
+      ],
+      "w": "walt"
+     },
+     {
+      "q": "Windows 11: record a video of the screen",
+      "a": "Windows key, Shift and R",
+      "near": [
+       "Windows key, Shift and S",
+       "Windows key and Print Screen"
+      ],
+      "w": "wrec"
+     },
+     {
+      "q": "Mac: the whole screen",
+      "a": "Shift, Command and 3",
+      "near": [
+       "Shift, Command and 4",
+       "Shift, Command and 5"
+      ],
+      "w": "mac"
+     },
+     {
+      "q": "Mac: choose a part of the screen",
+      "a": "Shift, Command and 4",
+      "near": [
+       "Shift, Command and 3",
+       "Shift, Command and 5"
+      ],
+      "w": "mac"
+     },
+     {
+      "q": "Mac: a small panel with all choices, also video",
+      "a": "Shift, Command and 5",
+      "near": [
+       "Shift, Command and 3",
+       "Shift, Command and 4"
+      ],
+      "w": "mac"
+     },
+     {
+      "q": "iPhone without a round button below the screen",
+      "a": "side button and volume up",
+      "near": [
+       "power button and volume down",
+       "side button and Home button"
+      ],
+      "w": "inew"
+     },
+     {
+      "q": "iPhone with a round button below the screen and one at the side",
+      "a": "side button and Home button",
+      "near": [
+       "side button and volume up",
+       "power button and volume down"
+      ],
+      "w": "iold"
+     },
+     {
+      "q": "Most Android phones",
+      "a": "power button and volume down",
+      "near": [
+       "side button and volume up",
+       "side button and Home button"
+      ],
+      "w": "andr"
+     },
+     {
+      "q": "Chromebook: open the panel for pictures and video",
+      "a": "Shift, Ctrl and Show windows",
+      "near": [
+       "Shift, Command and 5",
+       "Windows key, Shift and S"
+      ],
+      "w": "cros"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cover-it-first",
+   "can": "cover",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "cover",
+    "groups": {
+     "cover": "cover it or cut it off",
+     "show": "leave it, it helps"
+    },
+    "items": [
+     {
+      "t": "Your home address",
+      "g": "cover",
+      "e": {
+       "show": "shows-too-much"
+      }
+     },
+     {
+      "t": "A list of your other emails",
+      "g": "cover",
+      "e": {
+       "show": "shows-too-much"
+      }
+     },
+     {
+      "t": "A password that you just typed",
+      "g": "cover",
+      "e": {
+       "show": "shows-too-much"
+      }
+     },
+     {
+      "t": "The money in your bank account",
+      "g": "cover",
+      "e": {
+       "show": "shows-too-much"
+      }
+     },
+     {
+      "t": "The name and photo of a friend",
+      "g": "cover",
+      "e": {
+       "show": "shows-too-much"
+      }
+     },
+     {
+      "t": "Your phone number",
+      "g": "cover",
+      "e": {
+       "show": "shows-too-much"
+      }
+     },
+     {
+      "t": "A code that was sent to you",
+      "g": "cover",
+      "e": {
+       "show": "shows-too-much"
+      }
+     },
+     {
+      "t": "The name of your school",
+      "g": "cover",
+      "e": {
+       "show": "shows-too-much"
+      }
+     },
+     {
+      "t": "A message from a friend, in the corner",
+      "g": "cover",
+      "e": {
+       "show": "shows-too-much"
+      }
+     },
+     {
+      "t": "The dot on a map where you live",
+      "g": "cover",
+      "e": {
+       "show": "shows-too-much"
+      }
+     },
+     {
+      "t": "The full name at the top",
+      "g": "cover",
+      "e": {
+       "show": "shows-too-much"
+      }
+     },
+     {
+      "t": "An error message: Disk is full",
+      "g": "show",
+      "e": {
+       "cover": "covers-what-is-needed"
+      }
+     },
+     {
+      "t": "A button that does nothing",
+      "g": "show",
+      "e": {
+       "cover": "covers-what-is-needed"
+      }
+     },
+     {
+      "t": "The name of the program",
+      "g": "show",
+      "e": {
+       "cover": "covers-what-is-needed"
+      }
+     },
+     {
+      "t": "Error number 404",
+      "g": "show",
+      "e": {
+       "cover": "covers-what-is-needed"
+      }
+     },
+     {
+      "t": "An empty part of the page",
+      "g": "show",
+      "e": {
+       "cover": "covers-what-is-needed"
+      }
+     },
+     {
+      "t": "A menu that you opened",
+      "g": "show",
+      "e": {
+       "cover": "covers-what-is-needed"
+      }
+     },
+     {
+      "t": "The version of the program",
+      "g": "show",
+      "e": {
+       "cover": "covers-what-is-needed"
+      }
+     },
+     {
+      "t": "The picture that is upside down",
+      "g": "show",
+      "e": {
+       "cover": "covers-what-is-needed"
+      }
+     },
+     {
+      "t": "A sign that says: offline",
+      "g": "show",
+      "e": {
+       "cover": "covers-what-is-needed"
+      }
+     },
+     {
+      "t": "The arrow on the wrong place",
+      "g": "show",
+      "e": {
+       "cover": "covers-what-is-needed"
+      }
+     },
+     {
+      "t": "A bar that stops at half",
+      "g": "show",
+      "e": {
+       "cover": "covers-what-is-needed"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-is-it-and-which-kind",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "shot",
+    "items": [
+     {
+      "id": "clip",
+      "show": "On Windows you press Alt and Print Screen. Nothing seems to happen.",
+      "a": "on the clipboard, ready to paste",
+      "no": {
+       "nowhere, it did not work": "thinks-it-failed",
+       "in the printer, since the key says Print": "another-guess"
+      }
+     },
+     {
+      "id": "mac",
+      "show": "On a Mac you press Shift, Command and 3. You hear a click.",
+      "a": "on the desktop",
+      "no": {
+       "in the bin, with the old files": "another-guess",
+       "nowhere, only the sound was taken": "thinks-it-failed"
+      }
+     },
+     {
+      "id": "phone",
+      "show": "You took a screenshot on the phone. The small picture at the edge has gone.",
+      "a": "among the photos",
+      "no": {
+       "nowhere, it went with the small picture": "thinks-it-failed",
+       "among the emails you sent": "another-guess"
+      }
+     },
+     {
+      "id": "steps",
+      "show": "Something odd happens only when you press three buttons one after the other.",
+      "a": "a short video of the screen",
+      "no": {
+       "one screenshot at the end": "wrong-kind",
+       "a photo of your hand on the mouse, from above": "wrong-kind"
+      }
+     },
+     {
+      "id": "address",
+      "show": "A friend wants the long address of a web page.",
+      "a": "the address, copied and pasted",
+      "no": {
+       "a screenshot of it": "wrong-kind",
+       "a video in which you read all of it aloud": "wrong-kind"
+      }
+     },
+     {
+      "id": "blind",
+      "show": "You send a screenshot of a notice to a friend who uses a screen reader.",
+      "a": "the words of the notice, typed",
+      "no": {
+       "nothing, the picture says it all": "wrong-kind",
+       "a frame": "another-guess"
+      }
+     },
+     {
+      "id": "long",
+      "show": "A web page is very long. You see the top. You take a plain screenshot.",
+      "a": "what you can see now",
+      "no": {
+       "the whole page down to the end": "another-guess",
+       "the page and all pages it leads to": "another-guess"
+      }
+     },
+     {
+      "id": "chat",
+      "show": "A friend wrote something funny only to you. You want to show a screenshot to others.",
+      "a": "ask the friend",
+      "no": {
+       "send it, but only to three people": "shows-too-much",
+       "send it and erase it": "shows-too-much"
+      }
+     },
+     {
+      "id": "black",
+      "show": "You take a screenshot of a film. The picture is black.",
+      "a": "the program does not allow it",
+      "no": {
+       "the screen is broken": "thinks-it-failed",
+       "you pressed the keys much too fast, so try again": "thinks-it-failed"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "take-it-and-find-it",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dev": "a Windows 11 computer",
+      "way": "Windows key, Shift and S, then drag over a part of the screen",
+      "where": "in the folder Screenshots inside Pictures, if saving by itself is on, and on the clipboard: paste with Ctrl and V"
+     },
+     {
+      "dev": "a Mac",
+      "way": "Shift, Command and 4, then drag over a part of the screen",
+      "where": "on the desktop"
+     },
+     {
+      "dev": "a Chromebook",
+      "way": "Shift, Ctrl and Show windows, choose a part, capture",
+      "where": "in Downloads"
+     },
+     {
+      "dev": "an iPhone without a round button below the screen",
+      "way": "press the side button and volume up together, let go quickly, then cut the picture down to one part",
+      "where": "in Photos; tap the small picture or save it if the phone asks"
+     },
+     {
+      "dev": "an Android phone",
+      "way": "press the power button and volume down together, then cut the picture down to one part",
+      "where": "in Photos, among the folders on the device; some makers use another place"
+     }
+    ]
+   },
+   "materials": "{dev} | a harmless page, such as the weather",
+   "setup": "open the page | learner first tries without help",
+   "ask": "learner makes a picture that shows only one part of the page | the way: {way} | then finds it: {where} | gives it a name that says what it is, or puts it in an album | ask: what is in the picture that you did not mean to show? | erase it if nobody needs it",
+   "watch": [
+    {
+     "see": "looks at the edges before anything else",
+     "means": "may think of what others will see",
+     "next": "ask: how do you cut the edge off?"
+    },
+    {
+     "see": "says that nothing happened",
+     "means": "some ways give no sign",
+     "next": "paste into an empty page"
+    },
+    {
+     "see": "presses the keys one after the other",
+     "means": "they must be down together",
+     "next": "hold the first ones, then tap the last"
+    },
+    {
+     "see": "turns the phone off or changes the loudness",
+     "means": "the timing is hard",
+     "next": "both at the same moment, short"
+    },
+    {
+     "see": "takes ten pictures",
+     "means": "it is fun",
+     "next": "ask: which one would you keep? erase the others"
+    }
+   ],
+   "safety": "a child uses only a machine and an account that a grown-up has allowed; a grown-up decides about settings | no pictures of chats, people or accounts for practice"
+  },
+  {
+   "id": "three-pictures-one-guide",
+   "can": "guide",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "task": "how to make the letters on a page bigger"
+     },
+     {
+      "task": "how to make a new folder"
+     },
+     {
+      "task": "how to find the weather for tomorrow"
+     },
+     {
+      "task": "how to rename a file"
+     }
+    ]
+   },
+   "materials": "a computer or tablet | a page to put pictures in, or a printer",
+   "setup": "somebody should learn this from you: {task}",
+   "ask": "learner takes three or four pictures, one for each step, only of the part that counts | under each: one short sentence with what to press | somebody who does not know it follows the guide while learner stays silent | then learner mends the guide where the person got stuck | ask: could it be used without seeing the pictures?",
+   "watch": [
+    {
+     "see": "cuts each picture down to what counts",
+     "means": "may guide the eye",
+     "next": "ask: how else could you point to the button?"
+    },
+    {
+     "see": "writes: then do the thing here",
+     "means": "clear only to the maker",
+     "next": "ask: what is it called on the screen?"
+    },
+    {
+     "see": "leaves out a step that is a habit",
+     "means": "happens to every expert",
+     "next": "watch the reader: where does the hand stop?"
+    },
+    {
+     "see": "explains by voice when the reader is stuck",
+     "means": "helpful, but the guide stays unfinished",
+     "next": "write down what you just said"
+    }
+   ],
+   "safety": "a child uses only a machine and an account that a grown-up has allowed; a grown-up decides about settings | names, faces and messages are not in the pictures"
+  },
+  {
+   "id": "spot-what-slipped-in",
+   "can": "cover",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "scene": "a weather page; in the corner a message: Mom: the door key is under the pot",
+      "slip": "the message"
+     },
+     {
+      "scene": "a game with a high score; at the top the full name of the player",
+      "slip": "the name"
+     },
+     {
+      "scene": "an error message; behind it an open letter to a doctor",
+      "slip": "the letter"
+     },
+     {
+      "scene": "a map with the way to a pool; the start is a home address",
+      "slip": "the address"
+     }
+    ]
+   },
+   "materials": "paper and a pencil | a strip of paper to cover things",
+   "setup": "draw a simple screen: {scene} | say: I want to post this for everybody. is it fine?",
+   "ask": "learner searches the whole picture, edges first | covers or cuts | answer: {slip} | ask: is it enough to scribble over it? for real pictures: cut it off, or cover it with a full, solid box and save it anew | then learner draws a screen with something hidden in it for you",
+   "watch": [
+    {
+     "see": "goes along the edges",
+     "means": "has a method",
+     "next": "ask: what do the open tabs tell?"
+    },
+    {
+     "see": "finds more than one thing",
+     "means": "there may well be more",
+     "next": "count them all"
+    },
+    {
+     "see": "covers the thing the helper needs",
+     "means": "then the picture is no use",
+     "next": "ask: what was the picture for?"
+    },
+    {
+     "see": "scribbles thinly over it",
+     "means": "sometimes one can still read it",
+     "next": "hold it against the light: can you read it?"
+    }
+   ],
+   "safety": "made-up examples only: no real names, addresses, passwords or accounts | if a real message worries the learner: do not answer it and do not erase it; show it to a grown-up or somebody trusted"
+  }
+ ],
+ "left_out": {
+  "shortcuts of other kinds": "keyboard-shortcuts-and-productivity",
+  "what the clipboard does": "copy-paste-and-drag-drop-operations",
+  "who may see shared files": "secure-file-sharing-and-access-control"
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/windows/use-snipping-tool-to-capture-screenshots-00246869-1843-655f-f220-97299b865f6b",
+  "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+  "https://support.apple.com/en-us/102646",
+  "https://support.apple.com/en-us/102616",
+  "https://support.google.com/android/answer/9075928",
+  "https://support.google.com/chromebook/answer/10474268",
+  "black pictures from film and bank programs: from memory"
+ ]
+}

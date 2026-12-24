@@ -1,0 +1,564 @@
+{
+ "topic": "geometric-form-and-spatial-construction",
+ "understand": {
+  "forms": "many things can be begun as a few simple solids: box, ball, cylinder, cone",
+  "light": "the solids are drawn lightly, as a help; the real edges come on top",
+  "through": "draw them as if they were of glass: then the back and the bottom fit",
+  "oval": "a round rim looks like an oval, narrow near eye level and rounder the farther it is above or below the eyes",
+  "short": "a thing that points at you looks shorter than it is",
+  "way": "it is one way among several; some artists leave the help lines in, some never use them"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "finds the simple solid in a thing"
+  },
+  "think": {
+   "claim": "explain",
+   "does": "knows what a solid looks like from another side"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds with solids and draws the building"
+  },
+  "glass": {
+   "claim": "produce",
+   "does": "draws round rims that fit"
+  },
+  "animal": {
+   "claim": "transfer",
+   "does": "puts an animal together from solids and turns it"
+  }
+ },
+ "errors": {
+  "sees-only-the-outline": {
+   "looks": "goes by the flat outline",
+   "suggests": "from one side a can looks like a rectangle",
+   "next": "turn the thing: what does it look like from above?"
+  },
+  "round-is-a-ball": {
+   "looks": "calls every round thing a ball",
+   "suggests": "round has two meanings",
+   "next": "ask: does it roll in all directions or only in one?"
+  },
+  "wrong-group": {
+   "looks": "chooses a solid that does not fit",
+   "suggests": "may be a slip or a new word",
+   "next": "hold the thing, or feel it with closed eyes"
+  },
+  "draws-what-it-knows": {
+   "looks": "takes what is true of the thing for what the eye sees",
+   "suggests": "very common at every age; a rim is a circle, but it does not look like one",
+   "next": "hold a cup at eye level, then lower it slowly"
+  },
+  "details-first": {
+   "looks": "begins with small things",
+   "suggests": "they are the fun part",
+   "next": "ask: where would they sit if the big form were wrong?"
+  },
+  "thinks-there-is-a-rule": {
+   "looks": "takes a habit for a rule",
+   "suggests": "lessons often say it so",
+   "next": "look at drawings by two artists"
+  }
+ },
+ "lines": {
+  "solid": "which solid would you begin with?",
+  "solid.ball": "it is round from every side",
+  "solid.box": "it has flat sides that meet at edges",
+  "solid.cyl": "round when you look at its end, and equally thick all along",
+  "solid.cone": "round at one end, and it runs to a point",
+  "solid.r1": "flat and low, but it has six flat sides and edges: a box",
+  "solid.r2": "very short, but round at the end and with a straight edge round it: a flat cylinder, not a ball",
+  "see.level": "what does the rim look like?",
+  "see.level.why": "you look neither into the cup nor under it | lower it a little and the line opens into an oval",
+  "see.above": "what does the rim look like?",
+  "see.above.why": "from straight above nothing is squeezed together",
+  "see.two": "which oval looks rounder?",
+  "see.two.why": "the farther below your eyes, the more you look down on it | so the lower oval is more open",
+  "see.point": "how do you draw its length?",
+  "see.point.why": "you see mostly the round end and little of the side | this is called foreshortening",
+  "see.sides": "how many of its six sides can you see at once?",
+  "see.sides.why": "the top and two walls | the others face away, whatever way you turn it",
+  "see.mug": "what do you draw first?",
+  "see.mug.why": "the big form tells you where the handle and the flower sit",
+  "see.press": "how do you hold the pencil?",
+  "see.press.why": "they are a help to find the place | light lines vanish under the real ones",
+  "see.cat": "which solids would you try first?",
+  "see.cat.why": "body and head | an egg is a ball that somebody pulled long",
+  "see.rest": "is it spoiled?",
+  "see.rest.why": "they show how it was made | rub them out if you like it better"
+ },
+ "tasks": [
+  {
+   "id": "which-solid-is-inside",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "solid",
+    "groups": {
+     "ball": "A ball",
+     "box": "A box",
+     "cyl": "A cylinder",
+     "cone": "A cone"
+    },
+    "items": [
+     {
+      "t": "An orange",
+      "g": "ball",
+      "e": {
+       "box": "wrong-group",
+       "cyl": "round-is-a-ball",
+       "cone": "wrong-group"
+      }
+     },
+     {
+      "t": "A marble",
+      "g": "ball",
+      "e": {
+       "box": "wrong-group",
+       "cyl": "round-is-a-ball",
+       "cone": "wrong-group"
+      }
+     },
+     {
+      "t": "The round part of a snow globe",
+      "g": "ball",
+      "e": {
+       "box": "wrong-group",
+       "cyl": "round-is-a-ball",
+       "cone": "wrong-group"
+      }
+     },
+     {
+      "t": "A scoop of ice cream",
+      "g": "ball",
+      "e": {
+       "box": "wrong-group",
+       "cyl": "round-is-a-ball",
+       "cone": "wrong-group"
+      }
+     },
+     {
+      "t": "A pom-pom",
+      "g": "ball",
+      "e": {
+       "box": "wrong-group",
+       "cyl": "round-is-a-ball",
+       "cone": "wrong-group"
+      }
+     },
+     {
+      "t": "A brick",
+      "g": "box",
+      "e": {
+       "ball": "wrong-group",
+       "cyl": "sees-only-the-outline",
+       "cone": "wrong-group"
+      }
+     },
+     {
+      "t": "A suitcase",
+      "g": "box",
+      "e": {
+       "ball": "wrong-group",
+       "cyl": "sees-only-the-outline",
+       "cone": "wrong-group"
+      }
+     },
+     {
+      "t": "A refrigerator",
+      "g": "box",
+      "e": {
+       "ball": "wrong-group",
+       "cyl": "sees-only-the-outline",
+       "cone": "wrong-group"
+      }
+     },
+     {
+      "t": "A thick, closed book",
+      "g": "box",
+      "e": {
+       "ball": "wrong-group",
+       "cyl": "sees-only-the-outline",
+       "cone": "wrong-group"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A mattress",
+      "g": "box",
+      "e": {
+       "ball": "wrong-group",
+       "cyl": "sees-only-the-outline",
+       "cone": "wrong-group"
+      }
+     },
+     {
+      "t": "A soup can",
+      "g": "cyl",
+      "e": {
+       "ball": "round-is-a-ball",
+       "box": "sees-only-the-outline",
+       "cone": "wrong-group"
+      }
+     },
+     {
+      "t": "A rolled-up rug",
+      "g": "cyl",
+      "e": {
+       "ball": "round-is-a-ball",
+       "box": "sees-only-the-outline",
+       "cone": "wrong-group"
+      }
+     },
+     {
+      "t": "A coin",
+      "g": "cyl",
+      "e": {
+       "ball": "round-is-a-ball",
+       "box": "sees-only-the-outline",
+       "cone": "wrong-group"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A drinking straw",
+      "g": "cyl",
+      "e": {
+       "ball": "round-is-a-ball",
+       "box": "sees-only-the-outline",
+       "cone": "wrong-group"
+      }
+     },
+     {
+      "t": "A roll of paper towels",
+      "g": "cyl",
+      "e": {
+       "ball": "round-is-a-ball",
+       "box": "sees-only-the-outline",
+       "cone": "wrong-group"
+      }
+     },
+     {
+      "t": "A pointed party hat",
+      "g": "cone",
+      "e": {
+       "ball": "round-is-a-ball",
+       "box": "sees-only-the-outline",
+       "cyl": "wrong-group"
+      }
+     },
+     {
+      "t": "A pile of dry sand",
+      "g": "cone",
+      "e": {
+       "ball": "round-is-a-ball",
+       "box": "sees-only-the-outline",
+       "cyl": "wrong-group"
+      }
+     },
+     {
+      "t": "The tip of a sharpened pencil",
+      "g": "cone",
+      "e": {
+       "ball": "round-is-a-ball",
+       "box": "sees-only-the-outline",
+       "cyl": "wrong-group"
+      }
+     },
+     {
+      "t": "The pointed roof of a round tower",
+      "g": "cone",
+      "e": {
+       "ball": "round-is-a-ball",
+       "box": "sees-only-the-outline",
+       "cyl": "wrong-group"
+      }
+     },
+     {
+      "t": "The top of a witch’s hat",
+      "g": "cone",
+      "e": {
+       "ball": "round-is-a-ball",
+       "box": "sees-only-the-outline",
+       "cyl": "wrong-group"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-would-you-see",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "see",
+    "items": [
+     {
+      "id": "level",
+      "show": "You hold a cup so that its rim is exactly as high as your eyes.",
+      "a": "A straight line",
+      "no": {
+       "A full circle, because a rim is round": "draws-what-it-knows",
+       "A wide, open oval": "draws-what-it-knows"
+      }
+     },
+     {
+      "id": "above",
+      "show": "The cup stands on the floor. You look straight down into it.",
+      "a": "A full circle",
+      "no": {
+       "A line": "draws-what-it-knows",
+       "A narrow oval, because cups are drawn with ovals": "thinks-there-is-a-rule"
+      }
+     },
+     {
+      "id": "two",
+      "show": "A tall, clear glass stands on the table, below your eyes. You see the rim and the bottom.",
+      "a": "The bottom",
+      "no": {
+       "The rim, because it is closer to the eyes": "draws-what-it-knows",
+       "Both are the same, as the glass is the same": "draws-what-it-knows"
+      }
+     },
+     {
+      "id": "point",
+      "show": "A cardboard tube points nearly straight at your eye.",
+      "a": "Much shorter than it really is",
+      "no": {
+       "As long as it really is": "draws-what-it-knows",
+       "Longer": "draws-what-it-knows"
+      }
+     },
+     {
+      "id": "sides",
+      "show": "You look at a shut box from one corner, a little from above.",
+      "a": "Three",
+      "no": {
+       "Four, because a box has four walls": "draws-what-it-knows",
+       "All six": "draws-what-it-knows"
+      }
+     },
+     {
+      "id": "mug",
+      "show": "You draw a mug with a handle and a flower on it.",
+      "a": "The big cylinder",
+      "no": {
+       "The flower": "details-first",
+       "The handle, because it is the hardest part of it": "details-first"
+      }
+     },
+     {
+      "id": "press",
+      "show": "You put down the first solids of a drawing.",
+      "a": "Lightly, to change them later",
+      "no": {
+       "Firmly, for good dark lines": "thinks-there-is-a-rule",
+       "With a ruler for each line": "thinks-there-is-a-rule"
+      }
+     },
+     {
+      "id": "cat",
+      "show": "A sleeping cat lies curled up.",
+      "a": "A big egg and a smaller ball",
+      "no": {
+       "Whiskers, claws, stripes": "details-first",
+       "A box": "wrong-group"
+      }
+     },
+     {
+      "id": "rest",
+      "show": "In a finished drawing you still see some of the light help lines.",
+      "a": "No, some artists leave them in",
+      "no": {
+       "Yes, it is not finished until every line is gone": "thinks-there-is-a-rule",
+       "Yes, it should look quite clean now": "thinks-there-is-a-rule"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "build-it-then-draw-it",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "model": "a robot",
+      "stuff": "a small box, two paper tubes, a ball of paper",
+      "look": "where does a tube go into the box? the place looks like an oval"
+     },
+     {
+      "model": "a castle tower with a roof",
+      "stuff": "a paper tube, a paper cone, a small box",
+      "look": "the cone is wider than the tube: its rim hides a bit of it"
+     },
+     {
+      "model": "a truck",
+      "stuff": "two small boxes, four bottle caps or round slices of a paper tube",
+      "look": "the wheels are flat cylinders: from the side circles, from the front thin strips"
+     }
+    ]
+   },
+   "materials": "{stuff} | tape or a glue stick | paper and a soft pencil",
+   "setup": "your child builds {model} from the solids; five minutes, no decoration",
+   "ask": "put it a little below the eyes | first draw only the solids, lightly, the biggest one first; draw them as if they were of glass | check: {look} | then draw the real edges darker | now turn the model a quarter and draw it again, small | ask: which solid changed its shape on the paper most? | then add what you like: windows, eyes, stripes that go round the form",
+   "watch": [
+    {
+     "see": "the solids sit in each other, not side by side",
+     "means": "thinks in space",
+     "next": "ask: could you draw it from below without looking?"
+    },
+    {
+     "see": "draws the front only, as a flat pattern",
+     "means": "very common",
+     "next": "ask: which other side can you see? put a finger on it"
+    },
+    {
+     "see": "shows sides that cannot be seen together",
+     "means": "draws what the box has",
+     "next": "say: draw only what you see from this chair"
+    },
+    {
+     "see": "presses hard at once",
+     "means": "the light lines need practice",
+     "next": "hold the pencil farther back"
+    }
+   ],
+   "safety": "white school glue or glue stick only, washable, not for eating; no super glue and no hot glue gun here: those are for a grown-up only | scissors with round tips: sitting down, blades closed in the palm when carried, a grown-up in the room; tubes are hard to cut: a grown-up does it | bottle caps: choking risk for a child under 3 or one who mouths things | pencils and pens: point down when walking about"
+  },
+  {
+   "id": "as-if-it-were-glass",
+   "can": "glass",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a mug of plastic or another sturdy one",
+      "extra": "the handle: where does it start, where does it end, seen from here?"
+     },
+     {
+      "thing": "a closed can, standing",
+      "extra": "the bottom: does it stand on a straight line or on a curve?"
+     },
+     {
+      "thing": "a roll of tape, lying flat",
+      "extra": "four ovals: two outside, two in the hole"
+     }
+    ]
+   },
+   "materials": "{thing} | paper, a pencil | a stack of books",
+   "setup": "put {thing} on the table, below your child’s eyes",
+   "ask": "hold a pencil flat across the rim: how wide is the oval, and how high is it? | draw the whole thing as if it were of glass, with the hidden edges too, lightly | an oval has no corners at its ends: go round twice in the air first | {extra} | now raise it on the books until the rim is at eye level, and draw it again beside the first | ask: what happened to the oval? what will it do above your eyes?",
+   "watch": [
+    {
+     "see": "the lower oval is rounder than the upper one",
+     "means": "sees how far below the eyes it is",
+     "next": "ask: what about a tower high above you?"
+    },
+    {
+     "see": "a flat line at the bottom under a round rim",
+     "means": "the commonest trouble: it stands on a flat table",
+     "next": "trace the bottom with a finger; is it round there too?"
+    },
+    {
+     "see": "the oval has points like a lemon",
+     "means": "two curves put together",
+     "next": "draw it in one swing, several times, lightly"
+    },
+    {
+     "see": "a full circle on top",
+     "means": "knows that it is round",
+     "next": "close one eye and hold the pencil across"
+    }
+   ],
+   "safety": "plastic or sturdy things, empty | can: closed, no sharp lid | books: a grown-up lifts the heavy ones, over the table | no climbing on chairs | pencils and pens: point down when walking about"
+  },
+  {
+   "id": "animal-from-solids",
+   "can": "animal",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "animal": "an elephant",
+      "solids": "a big egg, four thick cylinders, a ball, a long bent cone for the trunk",
+      "pose": "it kneels down to drink"
+     },
+     {
+      "animal": "a duck",
+      "solids": "an egg, a ball, a short cylinder for the neck, a flat cone for the bill",
+      "pose": "its head is under a wing"
+     },
+     {
+      "animal": "a cat",
+      "solids": "an egg, a ball, two small cones for ears, a long bent cylinder for the tail",
+      "pose": "it sits with its back to you"
+     }
+    ]
+   },
+   "materials": "paper, a soft pencil | a photo of {animal} if you like",
+   "setup": "no eraser for the first minutes; light lines are allowed to be wrong",
+   "ask": "your child finds the solids in {animal}: biggest first, then how they are joined | one way: {solids} | draw them lightly, then the real edge around them | now the harder one: {pose}. which solids move, which ones stay the same? draw it again | show both to somebody: what is it doing? | ask: what did the solids help with, and where were they in your way?",
+   "watch": [
+    {
+     "see": "moves the solids and keeps their size",
+     "means": "uses them as a model in the head",
+     "next": "ask: now from above, as a bird would see it"
+    },
+    {
+     "see": "copies the outline of the photo",
+     "means": "can look very good",
+     "next": "say: now turn it round; the photo cannot help you there"
+    },
+    {
+     "see": "the figure looks stiff",
+     "means": "normal at first",
+     "next": "bend the middle line of the body before you put the solids on"
+    },
+    {
+     "see": "says it does not look real",
+     "means": "it need not",
+     "next": "ask: can one tell what it is doing?"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | draw from a photo or from memory; keep away from animals you do not know"
+  }
+ ],
+ "left_out": {
+  "light and dark on solids": "shape-and-form, pencil-shading",
+  "lines that run together far away": "one-point-perspective",
+  "people": "proportions of the body come later; no comparing of bodies"
+ },
+ "sources": [
+  "https://www.frontiersin.org/articles/10.3389/fpsyg.2022.968918/full",
+  "https://www.stir.ac.uk/research/hub/publication/668651 (summary only)"
+ ]
+}

@@ -1,0 +1,471 @@
+{
+ "topic": "length-comparison",
+ "understand": {
+  "ends": "length is how far it is from one end to the other; both ends count, not only the tip that sticks out",
+  "level": "put one end of each level, both straight, then look at the other ends",
+  "between": "a string or strip can carry a length to a thing that cannot be moved",
+  "chain": "red longer than green, green longer than blue: then red is longer than blue; red and blue both longer than green says nothing about red and blue",
+  "part": "the difference is itself a length: the piece that is missing"
+ },
+ "can": {
+  "judge": {
+   "claim": "recognize",
+   "does": "tells from facts which one is longer, or that the facts are not enough"
+  },
+  "carry": {
+   "claim": "transfer",
+   "does": "uses a string to find out whether something will fit"
+  },
+  "round": {
+   "claim": "explain",
+   "does": "compares a way around with a way up, and says how the string shows it"
+  },
+  "difference": {
+   "claim": "explain",
+   "does": "shows how much longer, and that moving the strips does not change it"
+  },
+  "tell": {
+   "claim": "produce",
+   "does": "gives rules for a fair comparison that someone else can follow"
+  }
+ },
+ "errors": {
+  "forgets-the-other-end": {
+   "looks": "chooses the one whose tip sticks out, though nothing is known about its other end",
+   "suggests": "may look at one end only",
+   "next": "lay two pencils with tips level and slide one back: did it get longer?"
+  },
+  "says-we-cannot-tell": {
+   "looks": "says we cannot tell, though the facts are enough",
+   "suggests": "may be careful, or may not join the two facts",
+   "next": "draw it: one line for each, with the ends where the facts put them"
+  },
+  "mixes-longer-and-shorter": {
+   "looks": "chooses the shorter one",
+   "suggests": "may mix up longer and shorter, or miss which one stopped first",
+   "next": "draw both lines, then run a finger along each"
+  },
+  "goes-by-thickness": {
+   "looks": "chooses the thicker one",
+   "suggests": "may take big for long",
+   "next": "compare a fat short crayon with a long thin straw"
+  },
+  "joins-facts-that-do-not-join": {
+   "looks": "chooses one though both were only compared with the green one",
+   "suggests": "may think two facts always give an answer",
+   "next": "draw a short green line; draw red and blue both longer: can you draw it both ways?"
+  },
+  "goes-by-the-bend": {
+   "looks": "decides by the curl alone",
+   "suggests": "may think that bending changes the length",
+   "next": "lay a string straight, curl it, straighten it again: did it get longer or shorter?"
+  }
+ },
+ "lines": {
+  "longer": "two straight straws, one red, one blue; the red one and the blue one are never bent unless it says so; which is longer?",
+  "longer.red": "with one end of each level, the red one reaches farther",
+  "longer.blue": "with one end of each level, the blue one reaches farther",
+  "longer.open": "it could go either way: nothing here tells how far it is from end to end on both",
+  "longer.both": "each was compared only with the green one; that does not tell which of the two is longer"
+ },
+ "tasks": [
+  {
+   "id": "red-blue-or-not-yet",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "longer",
+    "groups": {
+     "red": "the red one",
+     "blue": "the blue one",
+     "open": "we cannot tell yet"
+    },
+    "items": [
+     {
+      "t": "Both start level. The red one reaches farther.",
+      "g": "red",
+      "e": {
+       "blue": "mixes-longer-and-shorter",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "Both start level. The blue one stops first.",
+      "g": "red",
+      "e": {
+       "blue": "mixes-longer-and-shorter",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "Both end level. The red one starts farther back.",
+      "g": "red",
+      "e": {
+       "blue": "mixes-longer-and-shorter",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "A string as long as blue is too short for red.",
+      "g": "red",
+      "e": {
+       "blue": "mixes-longer-and-shorter",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "Red is longer than green. Green is longer than blue.",
+      "g": "red",
+      "e": {
+       "blue": "mixes-longer-and-shorter",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "The string matches red. The string is longer than blue.",
+      "g": "red",
+      "e": {
+       "blue": "mixes-longer-and-shorter",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "Blue is shorter than green. Green is shorter than red.",
+      "g": "red",
+      "e": {
+       "blue": "mixes-longer-and-shorter",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "The string matches blue. The string is longer than red.",
+      "g": "blue",
+      "e": {
+       "red": "mixes-longer-and-shorter",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "Red is shorter than green. Green is shorter than blue.",
+      "g": "blue",
+      "e": {
+       "red": "mixes-longer-and-shorter",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "Both start level. The other ends are hidden.",
+      "g": "open",
+      "e": {
+       "red": "forgets-the-other-end",
+       "blue": "forgets-the-other-end"
+      }
+     },
+     {
+      "t": "Red and blue are both shorter than green.",
+      "g": "open",
+      "e": {
+       "red": "joins-facts-that-do-not-join",
+       "blue": "joins-facts-that-do-not-join"
+      },
+      "w": "both"
+     },
+     {
+      "t": "Both start level. The blue one reaches farther.",
+      "g": "blue",
+      "e": {
+       "red": "mixes-longer-and-shorter",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "Both start level. The red one stops first.",
+      "g": "blue",
+      "e": {
+       "red": "mixes-longer-and-shorter",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "Both end level. The blue one starts farther back.",
+      "g": "blue",
+      "e": {
+       "red": "mixes-longer-and-shorter",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "A string as long as red is too short for blue.",
+      "g": "blue",
+      "e": {
+       "red": "mixes-longer-and-shorter",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "Blue is longer than green. Green is longer than red.",
+      "g": "blue",
+      "e": {
+       "red": "mixes-longer-and-shorter",
+       "open": "says-we-cannot-tell"
+      }
+     },
+     {
+      "t": "The red tip sticks out. The other ends are hidden.",
+      "g": "open",
+      "e": {
+       "red": "forgets-the-other-end",
+       "blue": "mixes-longer-and-shorter"
+      }
+     },
+     {
+      "t": "The blue tip sticks out. The other ends are hidden.",
+      "g": "open",
+      "e": {
+       "red": "mixes-longer-and-shorter",
+       "blue": "forgets-the-other-end"
+      }
+     },
+     {
+      "t": "The blue one is thicker.",
+      "g": "open",
+      "e": {
+       "red": "mixes-longer-and-shorter",
+       "blue": "goes-by-thickness"
+      }
+     },
+     {
+      "t": "Red and blue are both longer than green.",
+      "g": "open",
+      "e": {
+       "red": "joins-facts-that-do-not-join",
+       "blue": "joins-facts-that-do-not-join"
+      },
+      "w": "both"
+     },
+     {
+      "t": "The red one is curled up. The blue one is straight.",
+      "g": "open",
+      "e": {
+       "red": "goes-by-the-bend",
+       "blue": "goes-by-the-bend"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "up-or-around",
+   "can": "round",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a mug",
+      "ans": "for most mugs once around is much longer"
+     },
+     {
+      "thing": "a can of food",
+      "ans": "for most cans once around is much longer"
+     },
+     {
+      "thing": "a roll of toilet paper",
+      "ans": "once around is longer: much longer for a full roll, and still a little longer for the bare tube"
+     },
+     {
+      "thing": "the empty cardboard tube of a paper towel roll",
+      "ans": "from bottom to top is longer: the tube is thin and tall"
+     }
+    ]
+   },
+   "materials": "{thing} | string, about as long as an arm",
+   "setup": "try it alone first, so that you know how yours comes out | stand it up on the table",
+   "ask": "ask: which is longer, from the bottom to the top, or once around? guess first | child lays the string once around, pinches it where it meets, then holds that piece straight up beside it, one end on the table | then: why does it look different from what the string says? | usual answer: {ans}; the string decides",
+   "watch": [
+    {
+     "see": "guesses wrong, is surprised, and trusts the string",
+     "means": "normal; the eye is poor at lengths that bend round",
+     "next": "ask: can you find a thing at home where it comes out the other way?"
+    },
+    {
+     "see": "winds the string around more than once or leaves a gap",
+     "means": "the string no longer shows once around",
+     "next": "mark the start with a finger and stop exactly there"
+    },
+    {
+     "see": "holds the string up, but not from the table",
+     "means": "may not keep one end level yet",
+     "next": "ask: where does the bottom of the thing start? where must the string start?"
+    },
+    {
+     "see": "guesses right at once",
+     "means": "may have seen it before",
+     "next": "ask: how could you be sure without the string being the same color, size or thickness? or go to a thinner or fatter thing"
+    }
+   ],
+   "safety": "string never around a neck; put it away after | empty mug, nothing hot | hands off sharp edges of an opened can: use a full, closed one"
+  },
+  {
+   "id": "will-it-fit",
+   "can": "carry",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "the laundry basket, by its height",
+      "place": "under a bed or a couch"
+     },
+     {
+      "thing": "a large book, by its longer side",
+      "place": "into a kitchen drawer, laid flat"
+     },
+     {
+      "thing": "a chair, by its widest part",
+      "place": "through the narrowest door at home"
+     }
+    ]
+   },
+   "materials": "string or a long strip of paper | tape or a pen for a mark | the thing: {thing}",
+   "setup": "thing and place stay apart; nothing is carried there yet",
+   "ask": "ask: will it fit {place}? how can the string tell us? | child marks the length on the string, takes only the string to the place, and says yes or no | then try it with the real thing, together | answer: it fits if the marked piece is shorter than the opening; your own things decide",
+   "watch": [
+    {
+     "see": "marks one end and the other, walks over, compares, decides",
+     "means": "may use the string as a go-between",
+     "next": "ask: what if we had two things and only one string?"
+    },
+    {
+     "see": "holds the string loosely or on a slant",
+     "means": "it then shows another length",
+     "next": "ask: was it straight there? is it straight here?"
+    },
+    {
+     "see": "measures the wrong side of the thing",
+     "means": "choosing the side that matters is the hard part",
+     "next": "put the thing in front of its place: which side meets the edge?"
+    },
+    {
+     "see": "wants to carry the thing over and try",
+     "means": "also a good test",
+     "next": "say: the thing is too heavy today; only the string may travel"
+    }
+   ],
+   "safety": "string never around a neck; put it away after | child does not lift or climb on furniture; you carry the chair or basket | fingers clear of the drawer and the door"
+  },
+  {
+   "id": "the-missing-piece",
+   "can": "difference",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "change": "slide the short strip toward the far end, so that the other ends are level"
+     },
+     {
+      "change": "move the short strip to the other side of the table"
+     },
+     {
+      "change": "turn the long strip so that it points another way"
+     }
+    ]
+   },
+   "materials": "a paper strip about as long as a hand and one about twice as long | a third strip to cut | scissors",
+   "setup": "both strips flat, one end of each level",
+   "ask": "ask: how much longer is the long one? cut a piece that shows it | put the piece at the end of the short strip: now both are the same length | take the piece away, then {change} | ask: would the same piece still fit, or a longer or a shorter one? why? | answer: the same piece; moving a strip does not make it longer or shorter",
+   "watch": [
+    {
+     "see": "says it is the same piece, because nothing was cut or added",
+     "means": "may see that place does not change length",
+     "next": "ask: what would change the piece?"
+    },
+    {
+     "see": "says the piece must change",
+     "means": "may judge by where the ends lie",
+     "next": "do not explain yet: try the piece, then ask again"
+    },
+    {
+     "see": "cuts a piece as long as the whole long strip",
+     "means": "may answer how long, not how much longer",
+     "next": "lay the short one on the long one: which part is not covered?"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down"
+  },
+  {
+   "id": "do-only-what-i-say",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "trick": "lay them so that the tips are level but do not look at the other ends",
+      "miss": "both ends of each one matter"
+     },
+     {
+      "trick": "put one of them slanted",
+      "miss": "both must lie straight, side by side"
+     },
+     {
+      "trick": "leave one starting a hand's width farther along",
+      "miss": "one end of each must be level"
+     }
+    ]
+   },
+   "materials": "two pencils or straws that differ by a finger's width",
+   "setup": "say: I have never done this; tell me how to find out which is longer; I do only what you say | you have both in your hands",
+   "ask": "child gives the rules in words, hands off | when a rule leaves room for it: {trick} | ask: is it fair now? what do I still need to be told? | point that must come out: {miss}",
+   "watch": [
+    {
+     "see": "adds the missing rule in words",
+     "means": "may know what makes it fair",
+     "next": "swap roles: you give the rules, with one left out"
+    },
+    {
+     "see": "grabs the pencils and does it",
+     "means": "knows it with the hands; words are harder",
+     "next": "say: hands on your back; what did you just do?"
+    },
+    {
+     "see": "laughs and says it is wrong, but not why",
+     "means": "sees it, has no words yet",
+     "next": "ask: which end is in the wrong place?"
+    }
+   ],
+   "safety": "points of pencils away from faces"
+  }
+ ],
+ "left_out": {
+  "longer or shorter by eye": "measurement-comparison-length and length-comparison-kindergarten",
+  "counting units": "measuring-length-nonstandard-units-1st"
+ },
+ "sources": [
+  "https://ncetm.org.uk/classroom-resources/cp-year-2-unit-14-sense-of-measure-capacity-volume-mass/",
+  "https://files.eric.ed.gov/fulltext/EJ1093323.pdf",
+  "https://eric.ed.gov/?id=EJ953410 (summary only)"
+ ]
+}

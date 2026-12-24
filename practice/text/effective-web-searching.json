@@ -1,0 +1,200 @@
+{
+ "title": "Searching the web well",
+ "intro": "The learner is practicing to search with the words that a good page would use, to change a search that does not work, and to read the results with care.",
+ "errors": {
+  "too-wide": {
+   "means": "The learner may think that the search knows what is meant.",
+   "next": "Ask, \"What else could these words mean?\""
+  },
+  "too-chatty": {
+   "means": "This is how one would ask a person.",
+   "next": "Cross out every word that a good page would not have."
+  },
+  "wrong-target": {
+   "means": "The learner may have caught one word only.",
+   "next": "Ask, \"What exactly do you want to have at the end?\""
+  },
+  "believes-the-top": {
+   "means": "First often feels like best.",
+   "next": "Look for the word Sponsored, and ask who wrote it."
+  },
+  "believes-the-line": {
+   "means": "The short line reads like an answer.",
+   "next": "Open the page and find the sentence."
+  },
+  "gives-up-early": {
+   "means": "The learner may not know what to change.",
+   "next": "Change one word, then look."
+  },
+  "mixes-up-near-ones": {
+   "means": "The two may be easy to confuse.",
+   "next": "Put the two side by side and ask, \"What does one do that the other does not?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "The word may be new.",
+   "next": "Show it once on a real screen."
+  },
+  "another-guess": {
+   "means": "This may be a guess.",
+   "next": "Read it again together and ask, \"Which words matter?\""
+  }
+ },
+ "tasks": {
+  "which-search-fits": {
+   "title": "Which search fits?",
+   "about": "This checks whether the learner can choose the search that fits what is wanted."
+  },
+  "what-does-the-sign-do": {
+   "title": "What does the sign do?",
+   "about": "This checks whether the learner knows what a search sign does."
+  },
+  "read-the-list": {
+   "title": "Read the list",
+   "about": "This checks whether the learner can read a results page with care."
+  },
+  "three-ways-to-ask": {
+   "title": "Three ways to ask",
+   "materials": "A computer or tablet with a search page, and paper.",
+   "setup": "Say, \"You want to know {want}.\"",
+   "say": "The learner writes three searches on paper first: one word, a whole question, and only the most important words. Ask, \"Which will do best?\" Try all three. Look at the first five results of each without opening them. Ask, \"Which list was best, and which word made the difference?\"",
+   "watch": [
+    {
+     "see": "Changes one word at a time and compares.",
+     "means": "The learner may be searching like a tester.",
+     "next": "Ask, \"Which word would the best page use?\""
+    },
+    {
+     "see": "Finds that the whole question does best.",
+     "means": "That happens often now, as search engines try to understand questions.",
+     "next": "Say, \"Good. When would few words be better?\""
+    },
+    {
+     "see": "Types long talk with greetings.",
+     "means": "The learner is talking to it as to a person.",
+     "next": "Cross out what the page would not say."
+    },
+    {
+     "see": "Opens the first result at once.",
+     "means": "That is quick, and the place is often paid for.",
+     "next": "Ask, \"Who wrote it? Does it say Sponsored?\""
+    },
+    {
+     "see": "Spells a word wrong and it still works.",
+     "means": "The program guesses the spelling.",
+     "next": "Look together and ask, \"Did it search for the word you meant?\""
+    }
+   ],
+   "safety": "A child uses only a machine and an account that a grown-up has allowed. A grown-up decides about settings. A child searches beside a grown-up, with safe search on. If something upsetting appears, close it and talk about it. Nobody is in trouble."
+  },
+  "mend-the-search": {
+   "title": "Mend the search",
+   "materials": "A computer or tablet with a search page, or paper only.",
+   "setup": "Say, \"You want to find {want}. Somebody searched for: {bad}.\"",
+   "say": "Ask, \"What will come, and why does it not fit?\" The learner changes one thing, tries it, looks, and changes the next. After three tries, one way was: {good}. Ask, \"Which change did most?\"",
+   "watch": [
+    {
+     "see": "Finds a better word on one of the pages and uses it.",
+     "means": "That is the best trick there is.",
+     "next": "Ask, \"Where did you see that word?\""
+    },
+    {
+     "see": "Adds more and more words.",
+     "means": "Each word can shut out good pages.",
+     "next": "Take the last two away and ask, \"What happens?\""
+    },
+    {
+     "see": "Puts a space after site: or after the minus.",
+     "means": "Then the sign does not work.",
+     "next": "Try it both ways and compare."
+    },
+    {
+     "see": "Has another search that works.",
+     "means": "Many ways lead there.",
+     "next": "Compare the two lists."
+    }
+   ],
+   "safety": "A child uses only a machine and an account that a grown-up has allowed. A grown-up decides about settings. A child searches beside a grown-up, with safe search on. If something upsetting appears, close it and talk about it. Nobody is in trouble.",
+   "values": {
+    "how bats, the animals, find their way in the dark": "how bats, the animals, find their way in the dark",
+    "\"the moon forgot its hat\" lyrics; the line is made up, so nothing exact may come, and that is a result too": "\"the moon forgot its hat\" lyrics. The line is made up, so nothing exact may come, and that is a result too",
+    "bat animal find way dark, or bat echolocation; bat -baseball also helps": "bat animal find way dark, or bat echolocation. Writing bat -baseball also helps"
+   }
+  },
+  "find-it-twice": {
+   "title": "Find it twice",
+   "materials": "A computer or tablet with a search page, and paper.",
+   "setup": "Read aloud: \"{claim}.\" Ask, \"True, false or not sure?\"",
+   "say": "Say, \"Find two pages that do not copy from each other. For each, write who wrote it, how they know, and what day. Then decide.\" One view: {view}. Ask, \"Which page would you show to a friend who does not believe you?\"",
+   "watch": [
+    {
+     "see": "Asks how the page knows.",
+     "means": "The learner may be looking for reasons, not for more voices.",
+     "next": "Ask, \"What would count as a test?\""
+    },
+    {
+     "see": "Searches only for pages that agree.",
+     "means": "That is easy to do without noticing.",
+     "next": "Search for the claim and the word myth, then compare."
+    },
+    {
+     "see": "Counts pages.",
+     "means": "Many can copy one mistake.",
+     "next": "Ask, \"Who said it first?\""
+    },
+    {
+     "see": "Stays unsure.",
+     "means": "That is a fair result if the pages are weak.",
+     "next": "Write down what would settle it."
+    }
+   ],
+   "safety": "A child uses only a machine and an account that a grown-up has allowed. A grown-up decides about settings. A child searches beside a grown-up, with safe search on. If something upsetting appears, close it and talk about it. Nobody is in trouble."
+  }
+ },
+ "lines": {
+  "better.bike": "The chain of your bike keeps coming off. Which search fits best? Tap one. Then tap the check mark.",
+  "better.bike.why": "It names the thing and what happens to it.",
+  "better.crane": "You want to know what crane birds eat. Which search fits best? Tap one. Then tap the check mark.",
+  "better.crane.why": "A crane is also a machine, so say bird.",
+  "better.head": "Your grandfather's head hurts. Which search finds pages by doctors best? Tap one. Then tap the check mark.",
+  "better.head.why": "Health pages use the word headache. If the pain is very bad or sudden, do not search. Tell a grown-up or call for help at once.",
+  "better.pool": "You want to know when the pool in Milltown opens on Sunday. Which search fits best? Tap one. Then tap the check mark.",
+  "better.pool.why": "The place, the thing and the day narrow it down.",
+  "better.poem": "You know one line of a poem, and want the rest. Which search fits best? Tap one. Then tap the check mark.",
+  "better.poem.why": "Quotation marks keep the words together, in this order.",
+  "better.volcano": "You want a drawing of the inside of a volcano, with names. Which search fits best? Tap one. Then tap the check mark.",
+  "better.volcano.why": "Such a drawing is called a labeled diagram.",
+  "better.shoes": "You want to get grass stains out of white shoes. Which search fits best? Tap one. Then tap the check mark.",
+  "better.shoes.why": "It names the stain, the thing and the wish.",
+  "better.owl": "You want to know how far an owl can turn its head. Which search fits best? Tap one. Then tap the check mark.",
+  "better.owl.why": "A page with the answer would use these words.",
+  "better.none": "Your search has nine words and shows nothing that fits. What now? Tap one. Then tap the check mark.",
+  "better.none.why": "Each word narrows the list, so the least important one can go.",
+  "op": "Which search does this? Tap one. Then tap the check mark.",
+  "op.why": "On Google and many others, quotation marks keep words together. A minus leaves a word out, and site: stays on one site. Put no space after the sign.",
+  "list.ad": "Why does it stand there? Tap one. Then tap the check mark.",
+  "list.ad.why": "Places marked Sponsored or Ad are paid for.",
+  "list.line": "What do you do next? Tap one. Then tap the check mark.",
+  "list.line.why": "The line is cut out of the page. The words around it may change its meaning.",
+  "list.robot": "What do you do with it? Tap one. Then tap the check mark.",
+  "list.robot.why": "Such answers can be wrong in a sure voice. The pages behind it are the source.",
+  "list.two": "What do you know? Tap one. Then tap the check mark.",
+  "list.two.why": "Two pages may have copied from each other. Look for one that says how it was measured.",
+  "list.old": "Which one helps you? Tap one. Then tap the check mark.",
+  "list.old.why": "The hours can change, so the newest page of the pool itself is best.",
+  "list.sell": "What do you keep in mind? Tap one. Then tap the check mark.",
+  "list.sell.why": "A seller seldom writes what is bad about the thing.",
+  "list.first": "Who chose the order? Tap one. Then tap the check mark.",
+  "list.first.why": "A program guesses what fits and what helps. It does not know what is true.",
+  "list.help": "What is safest? Tap one. Then tap the check mark.",
+  "list.help.why": "Scammers put false help lines into search results.",
+  "op.quote": "Quotation marks keep the words together, in this order.",
+  "op.minus": "A minus right before a word leaves that word out.",
+  "op.site": "The sign site: stays on one website. Put no space after it.",
+  "op.kind": "The sign filetype: finds one kind of file. Put no space after it.",
+  "op.after": "The sign after: with a year finds pages updated later.",
+  "op.before": "The sign before: with a year finds pages updated earlier.",
+  "op.plain": "Without a sign, the words may stand anywhere on the page.",
+  "op.notsite": "A minus before site: leaves out that website.",
+  "op.both": "Two signs can work together: one for the kind of file, one for the website."
+ }
+}

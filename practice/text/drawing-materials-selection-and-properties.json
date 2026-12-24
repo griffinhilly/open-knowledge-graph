@@ -1,0 +1,92 @@
+{
+ "title": "Choosing a drawing tool",
+ "intro": "Your child is learning that drawing tools differ in how hard, dark and smeary they are and whether they rub out, and that the job decides which one to take.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "The two tools share one property.",
+   "next": "Try both on one sheet: wipe, press and rub out."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may never have used it.",
+   "next": "Look for it in a shop or at school."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may be mixing up H and B.",
+   "next": "Say, \"H as in hard, B as in black.\""
+  },
+  "swaps-two-steps": {
+   "means": "Two grades changed places. Numbers on the H side run the other way.",
+   "next": "Say, \"The bigger the H number, the paler. The bigger the B number, the darker.\""
+  }
+ },
+ "tasks": {
+  "which-tool-is-it": {
+   "title": "Which tool is it?",
+   "about": "This checks whether your child can match a drawing tool to what it is made of and what it does."
+  },
+  "palest-to-darkest": {
+   "title": "Palest to darkest",
+   "about": "This checks whether your child can put pencil grades in order from pale to dark."
+  },
+  "mark-detective": {
+   "title": "Mark detective",
+   "materials": "You need four tools from home, such as a pencil, a ballpoint pen, a felt-tip pen and a wax crayon, plus paper, an eraser and a drop of water.",
+   "setup": "Your child makes a chart: each tool draws a line and a filled patch, with its name. Then you secretly make four new marks, all in the same or a similar color if you can, and number them.",
+   "say": "Say, \"Which tool made which mark? Look first, then use a test: {test}.\" Your child writes the answers and the clue for each. Then show what you used. Good to know: {tip}. Ask, \"Which test told you the most? Which two are still hard to tell apart?\"",
+   "watch": [
+    {
+     "see": "Uses the chart to compare.",
+     "means": "Your child works from evidence.",
+     "next": "Let your child set up a case for you."
+    },
+    {
+     "see": "Knows all by looking.",
+     "means": "Your child has a sharp eye.",
+     "next": "Ask, \"What did you see? Shine, dots, edges?\""
+    },
+    {
+     "see": "Finds a felt-tip pen that does not run.",
+     "means": "Some inks are waterproof.",
+     "next": "Say, \"So this test fails here. Which other one works?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Pencils and pens point down when walking about. Use water-based felt-tip pens with no strong smell. Wash hands after."
+  },
+  "wrong-tool-on-purpose": {
+   "title": "The wrong tool on purpose",
+   "materials": "You need all the drawing tools for children in the house and paper.",
+   "setup": "Lay the tools in a row.",
+   "say": "Say, \"You want to draw {job}. Which tool, and why that one? What must it be able to do?\" Your child draws it small, for five minutes. Then say, \"Now the same with {odd}.\" Ask, \"What could it not do? What did it do that surprised you?\" No choice is wrong. What counts is a reason such as thin, dark, soft or can be rubbed out.",
+   "watch": [
+    {
+     "see": "Gives a reason from what the tool does.",
+     "means": "Your child chooses with knowledge.",
+     "next": "Ask, \"Which tool would you save up for, and what for?\""
+    },
+    {
+     "see": "Chooses the favorite tool.",
+     "means": "That is a real reason too.",
+     "next": "Ask, \"What will be hard with it?\""
+    },
+    {
+     "see": "Changes the picture to suit the odd tool.",
+     "means": "Your child is thinking like an artist.",
+     "next": "Ask, \"What else would this tool like to draw?\""
+    },
+    {
+     "see": "Thinks that an expensive pencil would draw better.",
+     "means": "Your child may be trusting the price.",
+     "next": "Draw one line with each and ask, \"Can you tell which is which?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Pencils and pens point down when walking about."
+  }
+ },
+ "lines": {
+  "tool": "Which drawing tool is this? Tap one. Then tap the check mark.",
+  "tool.flip": "What is true of this tool? Tap one. Then tap the check mark.",
+  "tool.why": "Each tool has its own core and binder, the stuff that holds it together. They decide how it marks, smears and comes off.",
+  "grades": "Put these pencils in order, from the palest marks to the darkest. Tap them in order. Then tap the check mark.",
+  "grades.why": "H pencils are hard and pale, more so with a bigger number. B pencils are soft and dark, more so with a bigger number. HB lies between."
+ }
+}

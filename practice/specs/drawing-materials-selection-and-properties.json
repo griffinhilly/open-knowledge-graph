@@ -1,0 +1,298 @@
+{
+ "topic": "drawing-materials-selection-and-properties",
+ "understand": {
+  "props": "tools differ in hardness, darkness, smearing, whether they come off, and how long they last",
+  "grades": "pencils go from H, hard and pale, to B, soft and dark; HB lies between; makers differ a little",
+  "choose": "the job decides the tool; there is no best one, and price does not draw",
+  "commit": "what cannot be rubbed out makes you plan; what wipes off lets you search"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "knows a tool by what it does"
+  },
+  "grade": {
+   "claim": "recognize",
+   "does": "puts pencil grades in order"
+  },
+  "detect": {
+   "claim": "explain",
+   "does": "finds out by tests which tool made a mark"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "picks a tool for a job and gives a reason"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes a tool that is like it",
+   "suggests": "they share one property",
+   "next": "try both on one sheet: wipe, press, rub out"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a very different tool",
+   "suggests": "may never have used it",
+   "next": "look for it in a shop or at school"
+  },
+  "starts-at-the-end": {
+   "looks": "has the order from dark to pale",
+   "suggests": "may mix up H and B",
+   "next": "H as in hard, B as in black"
+  },
+  "swaps-two-steps": {
+   "looks": "two grades changed places",
+   "suggests": "numbers on the H side run the other way",
+   "next": "say: the bigger the H number, the paler; the bigger the B number, the darker"
+  }
+ },
+ "lines": {
+  "tool": "which drawing tool is this?",
+  "tool.flip": "what is true of this tool?",
+  "tool.why": "each tool has its own core and binder, and they decide how it marks, smears and comes off",
+  "grades": "put these pencils in order, from the palest marks to the darkest",
+  "grades.why": "H pencils are hard and pale, more so with a bigger number; B pencils are soft and dark, more so with a bigger number; HB lies between"
+ },
+ "tasks": [
+  {
+   "id": "which-tool-is-it",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "params": {
+    "ask": "tool",
+    "flip": true,
+    "pairs": [
+     {
+      "q": "Loose burnt twig. One wipe with a cloth takes most of it off.",
+      "a": "Willow or vine charcoal",
+      "near": [
+       "Compressed charcoal",
+       "Soft pastel"
+      ]
+     },
+     {
+      "q": "Black powder held together by a binder. Deepest black, hard to rub out.",
+      "a": "Compressed charcoal",
+      "near": [
+       "Willow or vine charcoal",
+       "6B pencil"
+      ]
+     },
+     {
+      "q": "Gray and hard. Stays sharp long, and its lines stay pale.",
+      "a": "4H pencil",
+      "near": [
+       "6B pencil",
+       "Colored pencil"
+      ]
+     },
+     {
+      "q": "Gray and soft. Blunt soon, dark, with a slight shine.",
+      "a": "6B pencil",
+      "near": [
+       "4H pencil",
+       "Compressed charcoal"
+      ]
+     },
+     {
+      "q": "Flows from a metal nib. Thicker lines when you press.",
+      "a": "Dip pen and ink",
+      "near": [
+       "Felt-tip pen",
+       "Ballpoint pen"
+      ]
+     },
+     {
+      "q": "A soaked, soft tip. Dries out when the cap stays off.",
+      "a": "Felt-tip pen",
+      "near": [
+       "Dip pen and ink",
+       "Ballpoint pen"
+      ]
+     },
+     {
+      "q": "A tiny metal bead rolls sticky ink onto the paper.",
+      "a": "Ballpoint pen",
+      "near": [
+       "Felt-tip pen",
+       "Dip pen and ink"
+      ]
+     },
+     {
+      "q": "Chalky stick in many colors. Leaves colored dust.",
+      "a": "Soft pastel",
+      "near": [
+       "Oil pastel",
+       "Willow or vine charcoal"
+      ]
+     },
+     {
+      "q": "Greasy, creamy stick in many colors. Smears without dust.",
+      "a": "Oil pastel",
+      "near": [
+       "Soft pastel",
+       "Wax crayon"
+      ]
+     },
+     {
+      "q": "Firm, waxy stick. Hard to smear with a finger.",
+      "a": "Wax crayon",
+      "near": [
+       "Oil pastel",
+       "Colored pencil"
+      ]
+     },
+     {
+      "q": "A red or blue core in a wooden case that you sharpen.",
+      "a": "Colored pencil",
+      "near": [
+       "Wax crayon",
+       "4H pencil"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "palest-to-darkest",
+   "can": "grade",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "grades",
+      "steps": [
+       "A 6H pencil",
+       "A 2H pencil",
+       "An HB pencil",
+       "A 2B pencil",
+       "A 4B pencil",
+       "An 8B pencil"
+      ]
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "mark-detective",
+   "can": "detect",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "test": "rub each once with a dry finger",
+      "tip": "crayon and ballpoint hardly move, soft pencil smears"
+     },
+     {
+      "test": "three strokes with an eraser",
+      "tip": "pencil goes, pens and crayon mostly stay"
+     },
+     {
+      "test": "one drop of water on each, wait a minute",
+      "tip": "many felt-tip pens run; pencil and crayon stay"
+     }
+    ]
+   },
+   "materials": "four tools from home, such as a pencil, a ballpoint pen, a felt-tip pen, a wax crayon | paper | an eraser | a drop of water",
+   "setup": "your child makes a chart: each tool draws a line and a filled patch, with its name | then you secretly make four new marks, all in the same or a similar color if you can, numbered",
+   "ask": "say: which tool made which mark? look first, then use a test: {test} | your child writes the answers and the clue for each | then show what you used | for you: {tip} | ask: which test told you the most? which two are still hard to tell apart?",
+   "watch": [
+    {
+     "see": "uses the chart to compare",
+     "means": "works from evidence",
+     "next": "let your child set up a case for you"
+    },
+    {
+     "see": "knows all by looking",
+     "means": "sharp eye",
+     "next": "ask: what did you see? shine, dots, edges?"
+    },
+    {
+     "see": "a felt-tip pen does not run",
+     "means": "some inks are waterproof",
+     "next": "say: so this test fails here; which other one works?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things | pencils and pens: point down when walking about | felt-tip pens: water-based ones, no strong smell | wash hands after"
+  },
+  {
+   "id": "wrong-tool-on-purpose",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "a spider web with drops",
+      "odd": "the fattest crayon you have"
+     },
+     {
+      "job": "a thunderstorm at night",
+      "odd": "the hardest, sharpest pencil you have"
+     },
+     {
+      "job": "a sleeping cat",
+      "odd": "a ballpoint pen"
+     }
+    ]
+   },
+   "materials": "all drawing tools for children in the house | paper",
+   "setup": "lay the tools in a row",
+   "ask": "say: you want to draw {job}. which tool, and why that one? what must it be able to do? | your child draws it small, five minutes | then: now the same with {odd} | ask: what could it not do? what did it do that surprised you? | for you: no choice is wrong; what counts is a reason such as thin, dark, soft, can be rubbed out",
+   "watch": [
+    {
+     "see": "gives a reason from what the tool does",
+     "means": "chooses with knowledge",
+     "next": "ask: which tool would you save up for, and what for?"
+    },
+    {
+     "see": "chooses the favorite tool",
+     "means": "a real reason too",
+     "next": "ask: what will be hard with it?"
+    },
+    {
+     "see": "changes the picture to suit the odd tool",
+     "means": "thinks like an artist",
+     "next": "ask: what else would this tool like to draw?"
+    },
+    {
+     "see": "thinks that an expensive pencil would draw better",
+     "means": "may trust the price",
+     "next": "you draw one line with each: can your child tell which is which?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things | pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "papers": "paper-selection-for-drawing",
+  "fading in the light": "paper-selection-for-drawing has the test",
+  "pressure and tilt": "drawing-with-pencil-point-and-pressure",
+  "pastel sticks and charcoal on cards": "dust; only named in the game"
+ },
+ "sources": [
+  "https://www.winsornewton.com/blogs/guides/how-to-understand-pencil-grades",
+  "https://www.umass.edu/ehs/drawing-safety-arts",
+  "https://en.wikipedia.org/wiki/Charcoal_(art)",
+  "https://www.cpsc.gov/s3fs-public/5015.pdf"
+ ]
+}

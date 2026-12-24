@@ -1,0 +1,173 @@
+{
+ "title": "Collecting and sorting data",
+ "intro": "Your child is learning to run a small study: ask a question, make rows, collect, total, then make a table and a graph. Every answer goes somewhere, and the total must match.",
+ "errors": {
+  "starts-at-the-end": {
+   "means": "Your child may be starting from the graph, the part people see.",
+   "next": "Ask, \"What do you need before you can do this one?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may not have a picture of the whole job yet.",
+   "next": "Do it for real with one die and paper."
+  },
+  "counts-everything": {
+   "means": "Your child may lose the question while counting.",
+   "next": "Cross out what does not belong, then count the rest."
+  },
+  "misses-one": {
+   "means": "Your child may slip in a long list.",
+   "next": "Have your child tick each answer while counting it."
+  },
+  "leaves-an-answer-out": {
+   "means": "Your child may think that the rows cannot change.",
+   "next": "Ask, \"How will the person feel who gave it? Does the total still match?\""
+  },
+  "forces-a-fit": {
+   "means": "Your child may want to use the rows that are there.",
+   "next": "Read the row aloud. Ask, \"Is that what the person said?\""
+  },
+  "mixes-up-too-many-and-too-few": {
+   "means": "Your child may see that the numbers do not fit, but not which way.",
+   "next": "Act it out with three toys."
+  },
+  "lets-it-go": {
+   "means": "Your child may not have added.",
+   "next": "Add the numbers and compare."
+  },
+  "largest-means-most-of-them": {
+   "means": "Your child may use \"most\" for both the largest group and more than half.",
+   "next": "Split the people into two camps: dog and not dog."
+  },
+  "reads-the-wrong-row": {
+   "means": "Your child may be losing the row.",
+   "next": "Lay a ruler under it."
+  },
+  "overlooks-the-conditions": {
+   "means": "Your child may be trusting the number alone.",
+   "next": "Ask, \"How long did each one count?\""
+  },
+  "guesses-here": {
+   "means": "This may be a guess.",
+   "next": "Ask, \"What in the story says that?\""
+  },
+  "counts-a-bundle-as-one": {
+   "means": "Your child may not see the five in the bundle.",
+   "next": "Write 5 above the bundle."
+  },
+  "does-not-trust-the-table": {
+   "means": "Your child may not see what a table keeps.",
+   "next": "Read the table aloud."
+  },
+  "counts-every-spelling": {
+   "means": "Your child may take different spellings for different answers. A computer would do that too.",
+   "next": "Ask, \"Do these people travel in different ways?\""
+  },
+  "order-is-free": {
+   "means": "Your child may think that data are just there.",
+   "next": "Try it. Ask three people something, then think of a question."
+  },
+  "counts-one-group": {
+   "means": "Your child may be counting the people in the largest group.",
+   "next": "Ask, \"Which different ways to travel are in the list?\""
+  }
+ },
+ "tasks": {
+  "what-comes-first": {
+   "title": "What comes first?",
+   "about": "This checks whether your child can put the steps of a small study in order."
+  },
+  "what-would-you-do": {
+   "title": "What would you do?",
+   "about": "This checks whether your child can solve the usual troubles of a survey."
+  },
+  "clean-up-this-list": {
+   "title": "Clean up this list",
+   "materials": "Paper and a pencil.",
+   "setup": "Write the list down, just as it is: {l}.",
+   "say": "Say, \"These are the answers to the question: {q} Make a table out of this, so that somebody can see quickly how it came out.\" Wait while your child decides which groups to make. Then ask, \"How did you decide where {o} goes? Does your total match the {n} answers?\" One way: {a}. Other groups are fine if every answer has a place and the total is {n}.",
+   "watch": [
+    {
+     "see": "Makes groups, says what belongs in them and checks the total.",
+     "means": "Your child may see that sorting is a decision.",
+     "next": "Ask, \"Who might want smaller groups than yours? Why?\""
+    },
+    {
+     "see": "Gives every word a row of its own.",
+     "means": "Nothing is lost, but nobody can see quickly how it came out.",
+     "next": "Ask, \"Which of these mean nearly the same?\""
+    },
+    {
+     "see": "Leaves an answer out because it is odd.",
+     "means": "Your child may think that odd answers do not count.",
+     "next": "Count all the answers in the list first. Then ask, \"Where is the missing one?\""
+    },
+    {
+     "see": "Puts {o} somewhere you would not.",
+     "means": "There may be a good reason.",
+     "next": "Ask for the rule. Check whether your child keeps it for all the others."
+    }
+   ]
+  },
+  "a-study-without-people": {
+   "title": "A study without people",
+   "materials": "You need {m}. Also paper and a pencil.",
+   "setup": "Tell your child the question: {q}",
+   "say": "Ask first, \"What do you think will come out? What will you count, how many times, and what must stay the same each time?\" Your child makes the rows, does the study and makes a table. Then ask, \"What does your table say? Were you right? Would it come out the same if you did it again? How could you find out?\"",
+   "watch": [
+    {
+     "see": "Plans the rows and keeps everything else the same.",
+     "means": "Your child may see what makes a fair count.",
+     "next": "Ask, \"What would you change if a friend had to repeat it exactly?\""
+    },
+    {
+     "see": "Starts at once and makes rows on the way.",
+     "means": "It can work, with some repair.",
+     "next": "Ask, \"What would you prepare next time?\""
+    },
+    {
+     "see": "Stops after three tries.",
+     "means": "Three tries can come out almost any way.",
+     "next": "Ask, \"Would you bet on it?\" Do 20."
+    },
+    {
+     "see": "Is unhappy that the guess was wrong.",
+     "means": "A wrong guess is how one finds things out.",
+     "next": "Say what you had guessed yourself."
+    }
+   ],
+   "safety": "Clear the floor, toss low and stay away from lamps and windows. Dice are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "survey-steps": "You want to know something from many people. What comes first, next and last? Tap them in order. Then tap the check mark.",
+  "survey-steps.why": "The question decides everything. You make marks while people answer. Totals come before a graph.",
+  "dice-steps": "Which number does a die show most often? What comes first, next and last? Tap them in order. Then tap the check mark.",
+  "dice-steps.why": "Make the rows before you roll. You can make the totals only when the rolling is over.",
+  "bird-steps": "You want to show which birds come to a window. What comes first, next and last? Tap them in order. Then tap the check mark.",
+  "bird-steps.why": "Make the rows before you watch. The totals come after that, and the graph shows the totals.",
+  "data-talk.list": "How many people chose apple? Tap one. Then tap the check mark.",
+  "data-talk.list.why": "Apple is in the list three times. Six is the number of all the answers.",
+  "data-talk.rabbit": "What is best? Tap one. Then tap the check mark.",
+  "data-talk.rabbit.why": "Every answer counts, or the total will not match the number of people.",
+  "data-talk.asked-25": "What does this show? Tap one. Then tap the check mark.",
+  "data-talk.asked-25.why": "10 + 8 + 6 = 24. That is one fewer than 25.",
+  "data-talk.half-dogs": "Did more than half of the people say dog? Tap one. Then tap the check mark.",
+  "data-talk.half-dogs.why": "8 + 6 + 3 + 4 = 21, and half of that is more than 10. The largest group can be less than half.",
+  "data-talk.two-windows": "Do more birds come to Ben? Tap one. Then tap the check mark.",
+  "data-talk.two-windows.why": "Ben had six times as long. You can compare two counts only when they were made in the same way.",
+  "data-talk.to-table": "Which number goes in the table? Tap one. Then tap the check mark.",
+  "data-talk.to-table.why": "5 + 3 = 8.",
+  "data-talk.thrown-away": "What can nobody find out now? Tap one. Then tap the check mark.",
+  "data-talk.thrown-away.why": "A table keeps how many and drops who. For most questions that is enough.",
+  "data-talk.spelling": "How many groups are there? Tap one. Then tap the check mark.",
+  "data-talk.spelling.why": "Bus is one answer, however it is written. Walk is the other.",
+  "data-talk.thirteen": "What may have happened? Tap one. Then tap the check mark.",
+  "data-talk.thirteen.why": "There is one mark too many for 12 people.",
+  "data-talk.late-question": "What can go wrong? Tap one. Then tap the check mark.",
+  "data-talk.late-question.why": "The question decides what to ask and which rows to make.",
+  "cup-steps": "You want to know how a dropped paper cup lands most often. What comes first, next and last? Tap them in order. Then tap the check mark.",
+  "cup-steps.why": "Name the ways to land before you drop the cup, so every drop has a row. The totals come when the dropping is over.",
+  "book-steps": "You want to show which kinds of books are on a shelf. What comes first, next and last? Tap them in order. Then tap the check mark.",
+  "book-steps.why": "Choose the kinds before you count. Make the marks while you count. The graph shows the totals."
+ }
+}

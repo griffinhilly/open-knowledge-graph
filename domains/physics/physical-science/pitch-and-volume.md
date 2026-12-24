@@ -19,10 +19,19 @@ status: validated
 # Pitch and Volume
 
 ## Core Idea
-Pitch and volume are two different properties of sound. Pitch is how high or low a sound is — a whistle has a high pitch and a drum has a low pitch. Pitch depends on how fast something vibrates: faster vibrations make higher sounds. Volume is how loud or soft a sound is. Volume depends on how big the vibrations are: bigger vibrations make louder sounds. You can change pitch and volume independently.
+You can hear two things in every sound: how high it is and how loud it is. The words for these are **pitch** and **volume**. Pitch depends on how fast a thing shakes, and faster means higher. Volume depends on how big the shaking is, and bigger means louder. You can change one and keep the other. One note can be sung softly or loudly, and a high note can be just as soft as a low one. In science, volume can also mean how much room a thing takes up. Here it means loudness.
 
 ## How It's Best Learned
-Fill glasses with different amounts of water and tap them to hear different pitches. Pluck a rubber band gently (soft) and hard (loud) to hear volume change. Use a ruler hanging off a desk edge — change the overhang length to change pitch, and pluck harder or softer to change volume.
+1. Sing "la". First sing one note loud and then soft. Next sing high and low, just as loud.
+2. Hold a ruler flat on a table with part of it sticking out, and flick the end. Less sticking out sounds higher. A bigger flick sounds louder.
+3. Stretch a rubber band round an open box. Tighter is higher, and a bigger pluck is louder.
+4. A grown-up fills three equal glasses to different heights and holds them. Tap the side gently with a pencil. More water gives a lower note.
+5. Blow across three equal bottles. More water gives a higher note, since now the air is what shakes.
+6. Draw sounds: tall waves for loud, close waves for high.
+
+If you are stuck, ask only one thing: is it faster, or is it bigger?
+
+Nothing loud close to an ear. A sound that hurts or makes your ears ring is too loud: move away and tell a grown-up. With headphones on, you should still hear a person beside you, or turn it down. Keep the ruler and rubber band away from faces. Tap glasses gently. If one breaks, step back, and a grown-up cleans up. Everyone has their own bottle, clean, never one that held a cleaning product. Stop blowing when dizzy. A grown-up handles glass bottles.
 
 ## Common Misconceptions
 - Pitch and volume are the same thing. (Pitch is how high or low; volume is how loud or soft. They are independent.)
@@ -37,12 +46,12 @@ Fill glasses with different amounts of water and tap them to hear different pitc
   type: multiple-choice
   options: ["How big the vibrations are", "How fast the vibrations are", "How far the sound travels", "How long the sound lasts"]
   answer: 1
-  explanation: "Pitch depends on the frequency (speed) of vibrations. Faster vibrations produce a higher pitch, and slower vibrations produce a lower pitch."
+  explanation: "Fast shaking sounds high, and slow shaking sounds low. How big the shaking is makes a sound loud or soft, not high or low."
 
 - question: "A louder sound is made by bigger vibrations."
   type: true-false
   answer: true
-  explanation: "The size (amplitude) of the vibration determines the volume. Bigger vibrations push more air and create louder sounds."
+  explanation: "A big shaking pushes the air harder, and we hear that as loud. The note stays the same."
 
 - question: "How could you make a guitar string produce a higher pitch sound?"
   type: short-answer
@@ -51,10 +60,18 @@ Fill glasses with different amounts of water and tap them to hear different pitc
 ```
 
 ## Explainer
-When you listen to music, you hear some notes that are high, like a flute, and some that are low, like a bass drum. That difference is called **pitch**. Pitch is determined by how fast something vibrates. Scientists call the speed of vibration **frequency**. An object vibrating 440 times per second produces the musical note A, which is the note orchestras tune to. Vibrate faster, and the pitch goes up. Vibrate slower, and it goes down.
+Every sound comes from something that shakes.
 
-You can change pitch in several ways. A short guitar string vibrates faster than a long one, so it produces a higher pitch. A tight rubber band vibrates faster than a loose one. A small bell vibrates faster than a big one. In every case, the thing that changes pitch is the speed of the vibration. Think of a ruler sticking off the edge of a desk — push the short end down and let it go. A short overhang vibrates quickly and sounds high-pitched. A long overhang vibrates slowly and sounds low-pitched.
+A thing that shakes 300 times a second sounds higher than one that shakes 100 times.
 
-**Volume** is completely different from pitch. Volume is how loud or soft a sound is, and it depends on the size of the vibrations, called **amplitude**. Hit a drum gently, and the drum skin vibrates a small amount — quiet sound. Hit the drum hard, and the skin vibrates a big amount — loud sound. Both hits can have the same pitch because the speed of vibration has not changed, only the size.
+Pitch and volume do not depend on each other. A mosquito is high and soft. A truck is low and loud.
 
-Volume also changes with distance. Sound waves spread out as they travel, so the farther you are from the source, the quieter it sounds. This is why someone shouting from far away sounds quieter than someone whispering right next to you. Pitch and volume together describe most of what you notice about any sound — whether it is the high, soft chirp of a bird or the low, booming rumble of thunder. They are the two independent knobs that nature uses to create the incredible variety of sounds in the world.
+To get a higher note, make the thing that shakes shorter, tighter, thinner or smaller. A double bass has long, thick strings and sounds low. A tiny bell sounds higher than a big one. When you cover one more hole on a recorder, the air inside gets longer and the note gets lower.
+
+With glasses you tap, more water gives a lower note, because the glass has to move the water. With bottles you blow across, more water gives a higher note, because there is less air to shake.
+
+To get a louder sound, hit, pluck or blow harder. When you turn up the knob, the speaker moves farther in and out. Press a music box on a table, and the table shakes along.
+
+Far away or behind a door, a sound is softer, and its note stays the same.
+
+Sound that is too loud for too long harms your hearing for good, and it often does not hurt at first. Turn it down, move away and take breaks.

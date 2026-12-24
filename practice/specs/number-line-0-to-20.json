@@ -1,0 +1,460 @@
+{
+ "topic": "number-line-0-to-20",
+ "understand": {
+  "space": "on a number line all the steps between neighbors are the same size",
+  "hop": "count the hops, not the marks: the number you stand on is not a hop",
+  "far": "how far apart two numbers are is the number of hops between them",
+  "place": "a number has its own spot: 10 lies halfway between 0 and 20",
+  "dir": "toward the greater numbers for adding, toward 0 for taking away"
+ },
+ "can": {
+  "mend": {
+   "claim": "explain",
+   "does": "finds what is wrong with a line and mends it"
+  },
+  "hop": {
+   "claim": "produce",
+   "does": "bets where some hops will land, then hops and checks"
+  },
+  "far": {
+   "claim": "explain",
+   "does": "tells how many hops lie between two numbers"
+  },
+  "place": {
+   "claim": "transfer",
+   "does": "places a number on a line that has only its ends"
+  },
+  "near": {
+   "claim": "explain",
+   "does": "tells which of two numbers is nearer to 10"
+  },
+  "land": {
+   "claim": "recognize",
+   "does": "finds where some hops land on a number line on the screen"
+  }
+ },
+ "errors": {
+  "counts-the-start": {
+   "looks": "lands one mark short",
+   "suggests": "may count the starting mark as the first hop",
+   "next": "put a finger on the start, say nothing, and count one only when the finger lands on the next mark"
+  },
+  "one-hop-too-many": {
+   "looks": "lands one mark too far",
+   "suggests": "may have gone on after the last hop",
+   "next": "say the number of hops first, then count them aloud and stop"
+  },
+  "hops-the-wrong-way": {
+   "looks": "hops the other way",
+   "suggests": "may not know yet which side holds the bigger numbers, or may have missed the way",
+   "next": "ask first: will the number get bigger or smaller?"
+  },
+  "repeats-a-number": {
+   "looks": "picks the number of hops",
+   "suggests": "may give the number heard last and not the place",
+   "next": "ask where the finger stands now"
+  }
+ },
+ "tasks": [
+  {
+   "id": "toy-drew-a-line",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "how": "0 to 10 in order, but the space between 4 and 5 twice as wide as all the others",
+      "ans": "one step is too long; every step has to be the same size"
+     },
+     {
+      "how": "0 to 10 with even spaces, but 7 and 8 in each other's place",
+      "ans": "7 and 8 changed places"
+     },
+     {
+      "how": "0 to 10 with even spaces, but no 6: 7 stands where 6 should be, 8 where 7 should be, and so on",
+      "ans": "6 is missing, and the numbers after it all stand one mark too early"
+     },
+     {
+      "how": "0 to 10 in order, but the marks from 7 on squeezed close together",
+      "ans": "the last steps are too short; every step has to be the same size"
+     }
+    ]
+   },
+   "materials": "long paper, pencil, crayon | a slip of paper as wide as one step",
+   "setup": "before child looks, draw a straight line with a mark for each number, first number at the left, and write: {how}",
+   "ask": "say: Toy made a number line and something went wrong | ask: what is it? how can you check? | the paper slip is there to measure the steps | then draw a better one together below | answer: {ans}",
+   "watch": [
+    {
+     "see": "finds it, says or shows why it matters",
+     "means": "may know that a line needs both order and even steps",
+     "next": "child draws a line with a mistake for you"
+    },
+    {
+     "see": "reads the numbers, says all is well",
+     "means": "may look at the names only, not at the spaces or at each number",
+     "next": "hop a finger along: is every hop the same size? is any number missing? does each number come in its turn?"
+    },
+    {
+     "see": "finds something else, such as a wobbly line",
+     "means": "a fair remark, though the order and the steps matter more",
+     "next": "say: true; now look at the numbers and the steps"
+    },
+    {
+     "see": "draws new marks as they come, not evenly",
+     "means": "even steps are hard to make by eye",
+     "next": "use the paper slip for each step"
+    },
+    {
+     "see": "says that the line should go on past 10",
+     "means": "lines can go on; true",
+     "next": "say: yes, it could; now look between 0 and 10"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "where-will-you-land",
+   "can": "hop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "7",
+      "h": "4 hops toward 20",
+      "e": "11",
+      "off": "10"
+     },
+     {
+      "s": "9",
+      "h": "5 hops toward 20",
+      "e": "14",
+      "off": "13"
+     },
+     {
+      "s": "13",
+      "h": "3 hops toward 0",
+      "e": "10",
+      "off": "11"
+     },
+     {
+      "s": "12",
+      "h": "5 hops toward 0",
+      "e": "7",
+      "off": "8"
+     },
+     {
+      "s": "0",
+      "h": "6 hops toward 20",
+      "e": "6",
+      "off": "5"
+     },
+     {
+      "s": "16",
+      "h": "4 hops toward 20",
+      "e": "20",
+      "off": "19"
+     }
+    ]
+   },
+   "materials": "paper tape or a long strip of paper with the numbers 0 to 20, all steps the same size | a small sock for the bet",
+   "setup": "room for it: a floor line, each step as long as child's foot or a little more, child hops or steps | little room: a strip on the table, a finger hops, or a toy too big to swallow, each step two fingers wide; there your finger marks the bet, since a sock would hide the numbers | start: stand on {s}",
+   "ask": "say: {h} | ask first: where will you land? put the sock there | then hop, count each hop aloud, say the number you land on | ask: did the bet hold? | answer: {e}",
+   "watch": [
+    {
+     "see": "the bet is right, tells how",
+     "means": "may see the hops before making them",
+     "next": "your child picks the start and which way to hop"
+    },
+    {
+     "see": "lands on {off}",
+     "means": "may have counted the start as one",
+     "next": "stand on {s}, both feet still: zero hops so far; the first hop is one"
+    },
+    {
+     "see": "goes toward the wrong end",
+     "means": "may not know yet which way is which",
+     "next": "walk the whole line once, say the numbers: getting more, getting less"
+    },
+    {
+     "see": "says the numbers on the line instead of one, two, three",
+     "means": "keeps the place, loses the number of hops",
+     "next": "you count the hops on your fingers while your child hops"
+    },
+    {
+     "see": "the bet is wrong, the hops are right",
+     "means": "the hopping is there; the picture in the head comes later",
+     "next": "say: now you know; bet once more from another start"
+    },
+    {
+     "see": "wants to hop up and down the line",
+     "means": "moving is the fun part",
+     "next": "let it be; call out a number to land on"
+    }
+   ],
+   "safety": "tape flat, loose ends stuck down | clear floor, bare feet or non-slip socks, not near stairs | small objects are a choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "how-far-from-here-to-there",
+   "can": "far",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "6",
+      "b": "11",
+      "d": "5",
+      "w": "6",
+      "pair": "1 and 6"
+     },
+     {
+      "a": "14",
+      "b": "8",
+      "d": "6",
+      "w": "7",
+      "pair": "2 and 8"
+     },
+     {
+      "a": "15",
+      "b": "11",
+      "d": "4",
+      "w": "5",
+      "pair": "0 and 4"
+     },
+     {
+      "a": "3",
+      "b": "10",
+      "d": "7",
+      "w": "8",
+      "pair": "10 and 17"
+     },
+     {
+      "a": "20",
+      "b": "17",
+      "d": "3",
+      "w": "4",
+      "pair": "5 and 8"
+     }
+    ]
+   },
+   "materials": "a strip of paper with the numbers 0 to 20, all steps the same size | two spoons",
+   "setup": "one spoon pointing at {a}, one at {b}",
+   "ask": "ask: how many hops from {a} to {b}? bet first, then find out | then: is it as far on the way back? | then: find two other numbers that are just as far apart | answer: {d} hops, there and back; one of many such pairs: {pair}",
+   "watch": [
+    {
+     "see": "says {d}, finds another pair",
+     "means": "may see that a distance can be moved along the line",
+     "next": "ask: could one of the two numbers be 0?"
+    },
+    {
+     "see": "says {w}",
+     "means": "may count both numbers and all the marks between",
+     "next": "draw each hop as a little bow, count the bows"
+    },
+    {
+     "see": "says {b}",
+     "means": "may tell where the second spoon points, not how far it is",
+     "next": "ask: that is where you land; how many hops did it take?"
+    },
+    {
+     "see": "finds {d}, but not another pair",
+     "means": "a new question, harder",
+     "next": "move both spoons one step the same way: what happens to the space?"
+    },
+    {
+     "see": "thinks the way back is longer or shorter",
+     "means": "going down can feel different",
+     "next": "hop it back together and count"
+    }
+   ],
+   "safety": "small objects | choking risk for a child under 3 or one who mouths things | use spoons, not small toys"
+  },
+  {
+   "id": "only-two-ends",
+   "can": "place",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "10",
+      "cm": "20",
+      "inch": "10",
+      "hint": "just in the middle",
+      "tol": "two fingers to one side is close enough"
+     },
+     {
+      "n": "5",
+      "cm": "10",
+      "inch": "5",
+      "hint": "halfway between 0 and the middle",
+      "tol": "two fingers to one side is close enough"
+     },
+     {
+      "n": "15",
+      "cm": "30",
+      "inch": "15",
+      "hint": "halfway between the middle and 20",
+      "tol": "two fingers to one side is close enough"
+     },
+     {
+      "n": "19",
+      "cm": "38",
+      "inch": "19",
+      "hint": "just before 20",
+      "tol": "one finger to one side is close enough, but not on the end itself"
+     },
+     {
+      "n": "2",
+      "cm": "4",
+      "inch": "2",
+      "hint": "near 0",
+      "tol": "one finger to one side is close enough, but not on the end itself"
+     }
+    ]
+   },
+   "materials": "a paper strip 20 inches or 40 centimeters long: tape two sheets together | pencil | ruler for you",
+   "setup": "write 0 at the left end and 20 at the right end, nothing between",
+   "ask": "say: all the other numbers are hiding on this strip | ask: where does {n} live? put a mark; what helped you? | then check by folding the strip end to end: the fold is 10; fold again: 5 and 15 | answer: {hint}; that is {inch} inches from 0 on a 20-inch strip, or {cm} centimeters on a 40-centimeter one; {tol}",
+   "watch": [
+    {
+     "see": "marks close by, talks about the middle or an end",
+     "means": "may see how big a number is as a place",
+     "next": "ask for a number next to it, then one far away"
+    },
+    {
+     "see": "starts at 0 and makes tiny steps up to {n}",
+     "means": "may think of the count, not of the whole space to 20",
+     "next": "ask: if {n} is here, is there just enough room for the others up to 20?"
+    },
+    {
+     "see": "marks somewhere, far off",
+     "means": "a line with only two ends is hard; common",
+     "next": "fold first, write 10 on the fold, then try another number, such as 11"
+    },
+    {
+     "see": "asks for the other numbers",
+     "means": "knows that they would help",
+     "next": "ask: which one number would help you most? write that one in; if it is {n} itself, ask for a different helper"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "nearer-to-ten",
+   "can": "near",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "7",
+      "b": "14",
+      "ans": "7 is nearer: 3 hops, and 4 from 14"
+     },
+     {
+      "a": "5",
+      "b": "12",
+      "ans": "12 is nearer: 2 hops, and 5 from 5"
+     },
+     {
+      "a": "8",
+      "b": "13",
+      "ans": "8 is nearer: 2 hops, and 3 from 13"
+     },
+     {
+      "a": "6",
+      "b": "14",
+      "ans": "it is the same: 4 hops from each"
+     },
+     {
+      "a": "3",
+      "b": "16",
+      "ans": "16 is nearer: 6 hops, and 7 from 3"
+     }
+    ]
+   },
+   "materials": "a strip of paper with the numbers 0 to 20, all steps the same size, rolled up at first",
+   "setup": "say: 10 is home | two friends live at {a} and at {b}",
+   "ask": "ask, strip still rolled up: who has the shorter way home, or is it the same? why do you think so? | then unroll it, count the hops for each | answer: {ans}",
+   "watch": [
+    {
+     "see": "tells it before looking, gives the hops",
+     "means": "may hold the line in mind",
+     "next": "new home: 12"
+    },
+    {
+     "see": "says the smaller number is nearer, every time",
+     "means": "may take small for near",
+     "next": "ask: near to what? put a finger on 10, then hop to each"
+    },
+    {
+     "see": "forgets that one friend comes from the other side",
+     "means": "may count on from 10 in one way only",
+     "next": "walk both ways home with two fingers"
+    },
+    {
+     "see": "counts the start as a hop",
+     "means": "common; both ways come out one too many, so the answer can still be right",
+     "next": "say: the first hop lands on the next number"
+    },
+    {
+     "see": "wants the strip first",
+     "means": "seeing is surer",
+     "next": "a bet, then unroll it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "where-do-the-hops-end",
+   "gen": "hopLand",
+   "params": {
+    "max": 20,
+    "ways": [
+     "on",
+     "back"
+    ],
+    "hops": [
+     2,
+     5
+    ]
+   },
+   "can": "land",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "a card for each number, going on to 0": "number-zero-concept",
+  "order of cards without spaces": "the ordering topics",
+  "sums written with + and -": "addition-within-20 and subtraction-within-20",
+  "hops of two, five and ten": "the skip counting topics",
+  "a gap in a row of numbers or the next number, on the screen": "shows the order of the count, nothing about spaces or hops"
+ }
+}

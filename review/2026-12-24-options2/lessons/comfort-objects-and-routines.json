@@ -1,0 +1,17 @@
+{
+ "id": "comfort-objects-and-routines",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"A rule that everyone must follow\", \"Something like a favorite blanket or soft toy that a person likes to have near when tired or sad\", \"The newest toy in a store\", \"Something that makes you upset\"]",
+   "new": "  options: [\"A rule that everyone has to follow\", \"Something you like to have near when sad\", \"The newest toy in a store\", \"Something that makes you upset\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"Things that change every day\", \"Things you do in the same order, like a bedtime story or morning song\", \"Something you do just sometimes\", \"None of these\"]",
+   "new": "  options: [\"Things that change every day\", \"Things you do in the same order\", \"Something you do just sometimes\", \"None of these\"]",
+   "why": "Question 3: the right option was clearly the longest."
+  }
+ ]
+}

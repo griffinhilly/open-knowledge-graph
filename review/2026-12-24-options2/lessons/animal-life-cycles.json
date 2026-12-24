@@ -1,0 +1,11 @@
+{
+ "id": "animal-life-cycles",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Egg, baby, death\", \"Hatched or born, growing, adult, young\", \"Born, eating, sleeping\", \"Baby, playing, working\"]",
+   "new": "  options: [\"Egg, baby, death\", \"Hatched or born, growing, adult, young\", \"Born, eating, sleeping\", \"Baby, playing, working, then a baby again\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

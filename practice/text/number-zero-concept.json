@@ -1,0 +1,157 @@
+{
+ "title": "Zero as a number",
+ "intro": "Your child is learning that zero is a number that tells how many, just as two or five do. It comes just before one in the count, it is written 0, and it is the smallest number we count things with.",
+ "errors": {},
+ "tasks": {
+  "all-the-way-down": {
+   "title": "Count down to zero",
+   "materials": "Nothing to gather.",
+   "setup": "Say, \"We count back from {n}.\" Do it together, {how}.",
+   "say": "\"Count back with me.\" When your child reaches one, wait. Ask, \"What comes after one, counting back?\" The answer is zero. Then jump up together.",
+   "watch": [
+    {
+     "see": "Says \"zero\" after one.",
+     "means": "Your child may have zero in the count.",
+     "next": "Ask which number comes just before one when you count up."
+    },
+    {
+     "see": "Says \"nothing\" or \"none.\"",
+     "means": "That is the right idea. Your child may not know that this amount has a number word.",
+     "next": "Say, \"Yes, none. The number for none is zero.\" Count back again with zero at the end."
+    },
+    {
+     "see": "Stops at one.",
+     "means": "Your child may think numbers end at one.",
+     "next": "Hold up one finger, fold it down and ask, \"How many now?\""
+    },
+    {
+     "see": "Says \"go\" or \"blast off\" after one.",
+     "means": "Your child knows the rocket game, and zero may be new there.",
+     "next": "Say both: \"Zero,\" then \"blast off.\""
+    },
+    {
+     "see": "Loses the way while counting back.",
+     "means": "Counting back is hard, and the trouble may not be about zero.",
+     "next": "Count back from two only: two, one, zero."
+    }
+   ],
+   "safety": "Clear some floor space first."
+  },
+  "count-the-pockets": {
+   "title": "How many are there",
+   "materials": "For this round: {none}, and {some}.",
+   "setup": "Put both on the floor and let your child touch and turn them. Check first that {none} has no {what}.",
+   "say": "Point to the thing with {what} and ask, \"How many {what}?\" Then ask the same about {none}. Then, \"Which number is smaller?\" The answer is zero {what} on {none}, and zero is the smaller number.",
+   "watch": [
+    {
+     "see": "Says \"zero\" and picks it as the smaller number.",
+     "means": "Your child may be treating zero as an amount.",
+     "next": "Think of something else at home with zero {what}."
+    },
+    {
+     "see": "Says \"none\" or \"it doesn't have any.\"",
+     "means": "Your child has the right idea.",
+     "next": "Say it back: \"Yes, zero {what}.\""
+    },
+    {
+     "see": "Says that is a silly question.",
+     "means": "Your child may think \"how many\" needs something to count.",
+     "next": "Agree that it is funny. Zero is still the answer."
+    },
+    {
+     "see": "Says \"one.\"",
+     "means": "Your child may be counting the thing itself.",
+     "next": "Point to the {what} on the other one and ask how many of those are here."
+    }
+   ],
+   "safety": "Small loose parts are a choking risk for a child under 3 or one who mouths things."
+  },
+  "missed-them-all": {
+   "title": "Keeping score",
+   "materials": "{n} pairs of rolled-up socks, {target}, paper and a pencil.",
+   "setup": "Your child stands close to the target, and you stand far away. Your child keeps score.",
+   "say": "Throw your {n} pairs at the target first and miss every one on purpose. Ask, \"What is my score? How will you write it?\" After your child's turn, ask, \"Whose score is smaller?\" Your score is zero. If your child gets none in, the scores are the same. Any mark that means zero is fine, and 0 is the usual one.",
+   "watch": [
+    {
+     "see": "Says \"zero\" and marks it in some way.",
+     "means": "Your child may see zero as a score like any other.",
+     "next": "Ask, \"If I get one in next time, what is my score?\""
+    },
+    {
+     "see": "Leaves it empty, or says you have no score.",
+     "means": "Your child may think nothing needs no number. You did take a turn.",
+     "next": "Ask how others will know that you had a turn."
+    },
+    {
+     "see": "Gives you a point for trying.",
+     "means": "Your child is being kind, and that is fine.",
+     "next": "Keep two scores: tries, and socks that went in."
+    },
+    {
+     "see": "Writes a letter O or a circle.",
+     "means": "0 and O look much the same, and the mark is right here.",
+     "next": "Say, \"With numbers we call it zero.\""
+    }
+   ],
+   "safety": "Throw soft things only, away from anything breakable. If you use string, pick it up afterward and never put it around a neck. No pencils for a child who mouths things."
+  },
+  "signs-for-tubs": {
+   "title": "Number cards for tubs",
+   "materials": "Three tubs or bowls, eight {thing}, and three paper cards marked 0, {a} and {b}. Also one spare card marked 1, kept out of sight until the last question.",
+   "setup": "Put none of the {thing} in one tub, {a} in another and {b} in the third. Mix up the tubs and the cards.",
+   "say": "\"Put the right card by each tub.\" Point to the empty one: \"What does its card say?\" Then drop one into the empty tub and put the spare 1 card down beside the 0 card. \"Which card is right for it now?\" The answer is 0 by the empty tub, and after that 1.",
+   "watch": [
+    {
+     "see": "Puts 0 by the empty tub and reads it as zero.",
+     "means": "Your child may be linking the sign, the word and the amount.",
+     "next": "Let your child make a new tub for the 0 card."
+    },
+    {
+     "see": "Matches the others and has 0 left over.",
+     "means": "Your child may have found it from what was left.",
+     "next": "Use only the {a} and 0 cards, and ask for the 0 tub first."
+    },
+    {
+     "see": "Calls it O, or a circle.",
+     "means": "It has the same shape as the letter, and its name depends on where you see it.",
+     "next": "Say, \"On number cards it is zero.\""
+    },
+    {
+     "see": "Mixes up {a} and {b}.",
+     "means": "Those written numbers may be new.",
+     "next": "Practice those first, then bring 0 back."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things."
+  },
+  "hop-back": {
+   "title": "Hop toward zero",
+   "materials": "Five paper cards marked 0, 1, 2, 3 and 4.",
+   "setup": "Lay cards 1 to 4 in order in a row on the floor. Ask where 0 should go, which is before the 1. Then {who}, starting on card {s} and turned to face the 0 end.",
+   "say": "\"Hop toward zero, one card each time. Stop when you count {h}. Which number will you land on?\" Let your child guess first and then hop. The answer is {e}.",
+   "watch": [
+    {
+     "see": "Says \"{e}\" before hopping.",
+     "means": "Your child may see the row in their mind, zero included.",
+     "next": "Start on another card and ask how many hops to 0."
+    },
+    {
+     "see": "Counts the starting card as the first hop.",
+     "means": "This is a common slip, and it lands one too high.",
+     "next": "Say, \"The first hop is when the feet move.\""
+    },
+    {
+     "see": "Puts 0 after the 4, or leaves it out.",
+     "means": "Zero may not have a place in the row yet.",
+     "next": "Count back together: \"two, one, and then?\""
+    },
+    {
+     "see": "Hops first and then reads the card.",
+     "means": "Your child is finding out by doing.",
+     "next": "Start on another card, cover the numbers with socks and guess again."
+    }
+   ],
+   "safety": "Tape the cards down so they do not slip, and clear the floor. Your child faces the way of the hops, with no hopping backward. Steps are as good as hops."
+  }
+ }
+}

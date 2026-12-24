@@ -27,16 +27,28 @@ status: validated
 # The Sun
 
 ## Core Idea
-The sun is a star -- a giant ball of hot, glowing gas. It is the closest star to Earth, which is why it looks so big and bright compared to other stars. The sun provides the light and heat that make life on Earth possible. It warms the land and water, drives the weather, helps plants grow, and creates the cycle of day and night. Without the sun, Earth would be a frozen, dark, lifeless planet.
+The sun is a star: a giant ball of hot, glowing gas. It is the closest star to Earth, so it looks much bigger and brighter than the others. It gives the light and warmth that nearly all life on Earth depends on. It warms land and water, drives the weather and helps plants grow. Day is when our side of the turning Earth faces the sun. Without the sun, Earth would be dark and frozen. Never look at the sun.
 
 ## How It's Best Learned
-Discuss what the sun does for us: light, heat, energy for plants. Compare the sun to other stars -- it looks big because it is close, not because it is the biggest star. NEVER look directly at the sun -- use shadow activities instead (shadow tracing, sundials). Measure shadows at different times of day to show how the sun's apparent position changes as Earth rotates.
+Safety comes first, every time. Never look at the sun, even with sunglasses or through cloud, because it can damage your eyes. Look at shadows and at what the sun does.
+
+1. Find signs of the sun at work: a bright patch on the floor, a warm step, a plant growing, washing drying. On a cloudy day, look for daylight and plants.
+2. Outdoors, eyes on the ground, turn until your shadow is in front of you. Is the light on your back or your front?
+3. Draw around the shadow of a toy. Guess where it will be an hour from now, then look again. The toy stayed and the shadow moved.
+4. Make two wet handprints on paving, one in sun and one in shade. Which dries first? Test the ground with the back of your hand first, because it can burn.
+5. In a dim room, a flashlight held low makes a long shadow and one held high above makes a short one. Outdoors, shadows are long in the morning and evening.
+
+Then tell your child that the sun is a star. It looks big because it is so much closer than other stars.
+
+If your child turns to look for the sun, turn them gently back and ask which side feels warm. If they say there is no sun today, ask where the daylight comes from. Use hats and shade and keep time in strong sun short. Do not shine the flashlight in eyes.
 
 ## Common Misconceptions
-- The sun is not a star. The sun IS a star -- it is just the closest one to Earth.
-- The sun is the biggest star. The sun is a medium-sized star. Many stars are much larger.
-- The sun is on fire. The sun is not burning fuel like a campfire -- it produces energy through nuclear reactions that fuse hydrogen atoms together.
-- The sun is yellow. From space, the sun appears white. It looks yellow from Earth's surface because our atmosphere scatters blue light.
+- A child says the sun is not there on a cloudy day. Say it is above the clouds, and it is still light.
+- A child says the sun goes far away, hides or switches off at night, which is common. Say the sun keeps shining, and our side of Earth has turned away.
+- A child says the shadow follows them because it wants to. Stop and move together, and ask what it does.
+- A child says the sun is a big fire. It is hot and bright like one, but it is a ball of very hot glowing gas, and nothing is burning as wood does.
+- A child says the sun is not a star because stars come at night. Explain that it is the closest star, so it looks big and bright. The others are so far away that we cannot see them in the bright day sky.
+- A child paints the sun yellow, which is a fine choice. Seen from space it looks white.
 
 ## Questions
 
@@ -45,7 +57,7 @@ Discuss what the sun does for us: light, heat, energy for plants. Compare the su
   type: multiple-choice
   options:
     - "A giant ball of fire floating in the sky"
-    - "A star -- a huge ball of hot, glowing gas that produces light and heat through nuclear reactions"
+    - "A star: a huge ball of hot, glowing gas"
     - "A planet that gives off light"
     - "A bright lamp placed in space"
   answer: 1
@@ -58,16 +70,16 @@ Discuss what the sun does for us: light, heat, energy for plants. Compare the su
 
 - question: "Why is the sun important for life on Earth?"
   type: short-answer
-  answer: "The sun provides light and heat that make life possible. It warms Earth's surface and atmosphere, creating weather. Plants use sunlight to make food through photosynthesis, and almost all living things depend on plants for food or oxygen. The sun drives the water cycle by evaporating water from oceans. Without the sun, Earth would be dark, frozen, and lifeless."
-  explanation: "Virtually every source of energy on Earth's surface traces back to the sun. Food, warmth, weather, and even fossil fuels are all products of solar energy. Understanding the sun's central role in Earth's systems is foundational to all earth and life sciences."
+  answer: "The sun provides light and heat that make life possible. It warms Earth's surface and atmosphere, creating weather. Plants use sunlight to make food through photosynthesis, and almost all living things depend on plants for food or oxygen. The sun drives the water cycle by evaporating water from oceans. Without the sun, Earth would be dark and frozen, with almost no life."
+  explanation: "Food, warmth and weather depend on the sun. Plants use its light to make food, and animals eat plants or other animals. A few living things deep in the sea live without sunlight."
 ```
 
 ## Explainer
 
-The **sun** is the most important thing in our sky. It gives us light to see by during the day. It gives us warmth that keeps our planet at a temperature where water can be liquid and life can thrive. Without the sun, Earth would be a dark, frozen ball of rock drifting through space.
+The **sun** is the most important thing in our sky. It gives us light to see by during the day. It gives us the warmth that lets water be liquid and life thrive. Without the sun, Earth would be a dark, frozen ball of rock drifting through space. Never look at the sun, even with sunglasses or through cloud, because its light can hurt your eyes. Look at what it does instead: light, shadows and warm places.
 
 But what IS the sun? The sun is a **star** -- the very same kind of object as the tiny twinkling points of light you see in the night sky. It does not look like those distant stars because it is enormously **closer** to us. The sun is about 150 million kilometers from Earth. That sounds far, but the next closest star, Proxima Centauri, is about 40 **trillion** kilometers away -- more than 250,000 times farther. That is why the sun looks like a big, bright disk while other stars look like tiny dots.
 
 The sun is a huge ball of extremely hot, glowing gas -- mostly hydrogen and helium. It is NOT on fire like a campfire or a match. Instead, the sun produces energy through a process called **nuclear fusion**. Deep in the sun's core, where the temperature is about 15 million degrees Celsius, hydrogen atoms are squeezed together so tightly that they fuse (combine) to form helium, releasing tremendous amounts of energy. This energy works its way to the surface and radiates out into space as light and heat.
 
-That light and heat are what make Earth livable. Sunlight warms the land and ocean, creating the temperature differences that drive **weather**. Plants capture sunlight and use it to make food -- and nearly every animal on Earth, including humans, depends on plants for food. The sun heats ocean water, causing **evaporation** that starts the water cycle and brings rain to the land. The sun's energy is behind almost everything that happens on Earth's surface. It is, quite literally, the source of life.
+Sunlight warms the land and ocean, and this drives **weather**. Plants capture sunlight to make food, and nearly every animal, people too, depends on plants. The sun's warmth makes water from the ocean go into the air, which is called **evaporation**, and that water later falls as rain. Much of what happens on Earth's surface depends on the sun.

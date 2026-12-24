@@ -1,0 +1,136 @@
+{
+ "title": "Pattern and repetition",
+ "intro": "Your child is learning that a pattern repeats one piece, the motif. It can be slid (translation), turned (rotation), flipped (reflection) or made bigger and smaller (scaling). Sliding, turning and flipping keep its size and shape, and scaling changes the size. One break in an even pattern is easy to see, because all the rest is alike.",
+ "errors": {
+  "mixes-turn-and-flip": {
+   "means": "Turning and flipping both change which way a thing points, so they are easy to mix up.",
+   "next": "Cut a shape out of paper. Turn it on the table, then turn it over like a pancake."
+  },
+  "does-not-see-the-slide": {
+   "means": "Your child may be looking at the row and not at the single piece.",
+   "next": "Ask, \"Does the second one point just the same way as the first?\""
+  },
+  "takes-a-flipped-one": {
+   "means": "A turned shape and a flipped one look much alike.",
+   "next": "Cut the shape out of paper and turn it on the table without lifting it."
+  },
+  "takes-a-turned-one": {
+   "means": "A flipped shape and a turned one look much alike.",
+   "next": "Cut the shape out of paper and turn it over like a pancake."
+  },
+  "takes-another-figure": {
+   "means": "Your child may be looking at the rough shape only.",
+   "next": "Count the squares in each arm and compare them with the top figure."
+  }
+ },
+ "tasks": {
+  "turned-or-flipped": {
+   "title": "Turned or flipped?",
+   "about": "This checks whether your child can tell a turned shape from a flipped one."
+  },
+  "slide-turn-or-flip": {
+   "title": "Slide, turn or flip?",
+   "about": "This checks whether your child can name the move that makes one piece into the next."
+  },
+  "one-piece-one-rule": {
+   "title": "One piece, one rule",
+   "materials": "Stiff card such as a cereal box, scissors, a pencil, two sheets of paper and crayons.",
+   "setup": "Your child cuts out one lopsided shape as big as a thumb, such as a flag, a boot or a leaf with a bent stalk, and marks one side with a dot.",
+   "say": "\"Trace it again and again by one rule. On the first sheet, {r1}. On the second sheet, {r2}. Color both as you like.\" Then somebody else looks: \"Can you tell the rule?\" Ask your child, \"It is the same piece, so why do the sheets look so different?\"",
+   "watch": [
+    {
+     "see": "Keeps to the rule, and another person finds it.",
+     "means": "The rule can be seen in the result.",
+     "next": "Invent a third rule together."
+    },
+    {
+     "see": "Ends up with the dot face down, though the rule was not a flip.",
+     "means": "The piece turned over by accident.",
+     "next": "Say, \"Dot up means slide or turn. Dot down means flipped.\""
+    },
+    {
+     "see": "Gets the same look whichever rule is used.",
+     "means": "The shape is too even, such as a circle or a square.",
+     "next": "Snip off one corner."
+    },
+    {
+     "see": "Leaves the rule halfway.",
+     "means": "Your child may have seen something nicer.",
+     "next": "Ask, \"Is that your new rule?\" Then go on with it."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Small pieces, crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "turn it a little each time around one fixed corner": "turn it a little each time around one fixed corner",
+    "the same rows, but push every second row half a step to the side": "make the same rows, but push every second row half a step to the side"
+   }
+  },
+  "find-the-smallest-piece": {
+   "title": "Find the smallest piece",
+   "materials": "The pattern to look at ({thing}), two L-shaped strips of paper that make a window you can widen and narrow, and paper and pencil.",
+   "setup": "If it does not repeat, choose another one. Go to things that hang, and do not take them down.",
+   "say": "\"Somebody made this from one piece, again and again. What is the smallest piece you would need?\" Put the window around it, then draw or trace it. Ask, \"Was it slid, turned or flipped? How far until it comes again, sideways and downward?\" Test it: \"Would copies of your piece, laid side by side, give the whole thing?\" More than one piece can be right.",
+   "watch": [
+    {
+     "see": "Checks the piece by laying it on in thought, sideways and down.",
+     "means": "Your child has the idea of the unit, the piece that makes the whole.",
+     "next": "Ask, \"Could half of it be enough if you may flip it?\""
+    },
+    {
+     "see": "Picks one flower and leaves out the space between.",
+     "means": "Your child sees the picture, not the gap.",
+     "next": "Ask, \"How far is it to the next one?\" The gap belongs to the piece."
+    },
+    {
+     "see": "Frames a piece that is too big.",
+     "means": "It does work, only it is not the smallest.",
+     "next": "Ask, \"Is anything in your window there twice?\""
+    },
+    {
+     "see": "Cannot find a repeat.",
+     "means": "Some prints repeat only after a long way, or not at all.",
+     "next": "Say so, and try a smaller print."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. On paths and streets a grown-up stays beside your child, away from cars. Keep away from curtain cords, with no climbing.",
+   "values": {
+    "a picture of old tiles with stars and polygons, from a library book on Islamic art": "a picture of old tiles with stars and polygons, from a library book on Islamic art"
+   }
+  },
+  "break-it-once": {
+   "title": "Break it once",
+   "materials": "About twenty paper pieces, all alike and not round, seven odd pieces for the row that needs them (another color, or twice as big), and a sheet as a background.",
+   "setup": "Your child lays an even pattern, five in a row and four rows, with equal gaps. Somebody who will look at it later stays out of sight.",
+   "say": "Ask first, \"Where will people look? Point.\" Then change just one thing, {brk}, in a place your child chooses. Call the viewer and ask, \"What do you see first?\" Then break six more places and call another viewer. Ask your child, \"What happened to the first break?\" Often one break is noticed at once and seven are not. Ask, \"Which one would you hang on a wall?\" Any answer is fine.",
+   "watch": [
+    {
+     "see": "Says that the even part makes the odd one stand out.",
+     "means": "Your child sees both sides of the idea.",
+     "next": "Ask, \"What is the smallest break that people still notice?\""
+    },
+    {
+     "see": "Finds that the viewer does not notice it.",
+     "means": "The change is small, or the shape looks the same turned round.",
+     "next": "Choose a bigger change, or pieces with a clear top."
+    },
+    {
+     "see": "Likes the even one better.",
+     "means": "That is a good answer. Many patterns are loved because they are even.",
+     "next": "Ask, \"Where would you use it?\""
+    },
+    {
+     "see": "Breaks it all over at once.",
+     "means": "It is fun, and a test of its own.",
+     "next": "Ask, \"Is there still a rule to break?\""
+    }
+   ],
+   "safety": "Small pieces are a choking risk for a child under 3 or one who mouths things. Use blunt scissors, sitting down."
+  }
+ },
+ "lines": {
+  "which-move": "How do you get from one to the next? Tap one. Then tap the check mark.",
+  "which-move.sl": "It points the same way as before. It has only moved along.",
+  "which-move.tu": "It goes round a middle point.",
+  "which-move.fl": "The two are mirror pictures of each other."
+ }
+}

@@ -1,0 +1,568 @@
+{
+ "topic": "energy-forms-heat-light-sound",
+ "understand": {
+  "light": "light is energy that travels; it can cross empty space, and it lets us see",
+  "sound": "sound is energy passed on by shaking; it needs air, water or something solid on the way",
+  "warmth": "warmth passes from the warmer thing to the cooler one, never cold the other way",
+  "temperature": "temperature tells how hot something is; how much warmth energy it holds also depends on how much of it there is",
+  "change": "one form turns into another: motion into warmth, light into warmth, electrical energy into light, sound and warmth",
+  "stay": "nothing is used up; in the end nearly all of it is a little warmth, spread out"
+ },
+ "can": {
+  "spot": {
+   "claim": "recognize",
+   "does": "tells whether light, sound or warmth does the work in a scene"
+  },
+  "follow": {
+   "claim": "explain",
+   "does": "follows light, sound and warmth as they travel and change"
+  },
+  "through": {
+   "claim": "explain",
+   "does": "tests which form of energy gets through a lid"
+  },
+  "change": {
+   "claim": "produce",
+   "does": "turns one form of energy into another and says what became what"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "says in terms of energy what an everyday sentence really means"
+  }
+ },
+ "errors": {
+  "light-and-warmth-one": {
+   "looks": "takes light for warmth, or warmth for light",
+   "suggests": "the Sun, fire and old bulbs give both at once",
+   "next": "ask: would this still work in the dark? would it still work if everything were equally warm?"
+  },
+  "sound-is-no-energy": {
+   "looks": "does not see that a sound can do something",
+   "suggests": "sound seems to be only something for the ears",
+   "next": "lay paper bits on a box and tap beside them: what made them jump?"
+  },
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "wrong-group": {
+   "looks": "puts it in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "ask: what made you choose that one?"
+  },
+  "sound-crosses-nothing": {
+   "looks": "lets sound travel through empty space",
+   "suggests": "films do it",
+   "next": "ask: what would pass the shaking on out there?"
+  },
+  "used-up": {
+   "looks": "says the energy is gone",
+   "suggests": "everyday talk says so",
+   "next": "ask: where could it be now? what got a little warmer?"
+  },
+  "same-temperature-same-warmth": {
+   "looks": "says equal temperature means equal warmth energy",
+   "suggests": "one word is used for both",
+   "next": "ask: which would melt more ice, a cup or a tub?"
+  },
+  "cold-is-a-thing": {
+   "looks": "says cold moves, or gets in",
+   "suggests": "that is how people talk every day",
+   "next": "ask: which of the two gets warmer? which gets cooler? so what moved?"
+  },
+  "light-needs-heat": {
+   "looks": "says light always comes from something hot",
+   "suggests": "fire and old bulbs are hot",
+   "next": "ask: does a glow stick burn your hand?"
+  },
+  "one-form-only": {
+   "looks": "names one form where there are more",
+   "suggests": "the main job of a thing hides the rest",
+   "next": "ask: what would you notice with your eyes shut? and on your skin, from a step away?"
+  },
+  "makes-warmth-itself": {
+   "looks": "says a coat, a hat or a color makes warmth",
+   "suggests": "it feels like that",
+   "next": "ask: would the hat warm a stone that lies in it all night?"
+  }
+ },
+ "lines": {
+  "at-work": "which form of energy does this?",
+  "at-work.l": "light does this: in the dark it would not happen",
+  "at-work.s": "something shakes, and the shaking is passed on",
+  "at-work.w": "energy passes from something warmer to something cooler",
+  "at-work.r3": "a plant uses light to make its food; warmth alone, in the dark, would not do",
+  "at-work.r4": "the little dark strip turns light into electrical energy",
+  "at-work.r6": "light changes the dye bit by bit; in a dark closet the cloth keeps its color",
+  "at-work.r9": "the bat calls and listens for the echo",
+  "at-work.r18": "warmth passes from your hand into the ice",
+  "energy-form.sun": "what reaches us from the Sun?",
+  "energy-form.sun.why": "light can cross empty space; sound needs something that passes the shaking on",
+  "energy-form.hands": "what does the motion turn into?",
+  "energy-form.hands.why": "rubbing turns motion into warmth; you can feel it",
+  "energy-form.cup-tub": "which holds more warmth energy?",
+  "energy-form.cup-tub.why": "both are equally hot, but there is far more water in the tub",
+  "energy-form.ice": "what moves?",
+  "energy-form.ice.why": "cold is not a stuff; your hand loses warmth, and that is what you feel",
+  "energy-form.firefly": "what does this show?",
+  "energy-form.firefly.why": "a firefly, a glow stick and an LED give light without being hot like fire",
+  "energy-form.tv": "which forms of energy come out of it?",
+  "energy-form.tv.why": "the back of a TV gets warm; most devices give off some warmth that nobody asked for",
+  "energy-form.string": "where is the energy now?",
+  "energy-form.string.why": "the shaking is passed to the air and walls and warms them by a tiny bit",
+  "energy-form.alarm": "how does its energy reach you?",
+  "energy-form.alarm.why": "the shaking goes through air, door and wall to your ear; when a real alarm beeps again and again, everybody gets out at once",
+  "energy-form.shirts": "why?",
+  "energy-form.shirts.why": "the black shirt takes in more of the light; the white one sends more of it back",
+  "energy-form.hat": "what does the hat do?",
+  "energy-form.hat.why": "the warmth comes from your body; the hat keeps it from leaving fast",
+  "energy-form.lake": "does the lake have any warmth energy?",
+  "energy-form.lake.why": "it could get colder still, and then it would give some away",
+  "energy-form.thunder": "why later?",
+  "energy-form.thunder.why": "both start together; light is here at once, and sound takes about 5 seconds for a mile. when you hear thunder, go inside"
+ },
+ "tasks": [
+  {
+   "id": "which-form-is-at-work",
+   "can": "spot",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "at-work",
+    "groups": {
+     "l": "light",
+     "s": "sound",
+     "w": "warmth"
+    },
+    "items": [
+     {
+      "t": "A camera takes a picture.",
+      "g": "l"
+     },
+     {
+      "t": "You read a page beside a lamp.",
+      "g": "l"
+     },
+     {
+      "t": "A green plant makes its food.",
+      "g": "l",
+      "e": {
+       "w": "light-and-warmth-one"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A solar calculator works beside a window.",
+      "g": "l",
+      "e": {
+       "w": "light-and-warmth-one"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A glow star is charged up under a lamp.",
+      "g": "l",
+      "e": {
+       "w": "light-and-warmth-one"
+      }
+     },
+     {
+      "t": "Curtains slowly fade in a sunny window.",
+      "g": "l",
+      "e": {
+       "w": "light-and-warmth-one"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Glass beads throw colored spots on a wall.",
+      "g": "l"
+     },
+     {
+      "t": "Thin paper trembles in front of a loud speaker.",
+      "g": "s",
+      "e": {
+       "w": "sound-is-no-energy"
+      }
+     },
+     {
+      "t": "A bat finds a moth in the dark.",
+      "g": "s",
+      "e": {
+       "l": "other-guess"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A doctor listens to your heart.",
+      "g": "s"
+     },
+     {
+      "t": "A window rattles as thunder rolls.",
+      "g": "s",
+      "e": {
+       "l": "other-guess"
+      }
+     },
+     {
+      "t": "A whale calls to a whale far away.",
+      "g": "s"
+     },
+     {
+      "t": "A dog wakes up when a key turns.",
+      "g": "s"
+     },
+     {
+      "t": "Rice jumps on a drum when another drum is hit.",
+      "g": "s",
+      "e": {
+       "w": "sound-is-no-energy"
+      }
+     },
+     {
+      "t": "Butter melts in a pan.",
+      "g": "w"
+     },
+     {
+      "t": "Wet socks dry on a radiator.",
+      "g": "w"
+     },
+     {
+      "t": "Eggs turn firm in a pan.",
+      "g": "w"
+     },
+     {
+      "t": "An ice cube shrinks in your hand.",
+      "g": "w",
+      "e": {
+       "l": "other-guess"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Bread turns brown in a toaster.",
+      "g": "w",
+      "e": {
+       "l": "light-and-warmth-one"
+      }
+     },
+     {
+      "t": "The line in a thermometer climbs.",
+      "g": "w"
+     },
+     {
+      "t": "A mug of cocoa warms your fingers.",
+      "g": "w"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "where-does-the-energy-go",
+   "can": "follow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "energy-form",
+    "items": [
+     {
+      "id": "sun",
+      "show": "The Sun is far away. Between the Sun and us there is almost nothing, not even air.",
+      "a": "Its light, and no sound",
+      "no": {
+       "Its sound, and no light": "other-guess",
+       "Its light and also its sound": "sound-crosses-nothing"
+      }
+     },
+     {
+      "id": "hands",
+      "show": "You rub your hands together fast.",
+      "a": "Mostly warmth",
+      "no": {
+       "Mostly light": "light-and-warmth-one",
+       "Nothing, it is used up": "used-up"
+      }
+     },
+     {
+      "id": "cup-tub",
+      "show": "A cup of water and a tub of water are both 30 degrees Celsius.",
+      "a": "The tub",
+      "no": {
+       "The cup": "other-guess",
+       "Both hold the same": "same-temperature-same-warmth"
+      }
+     },
+     {
+      "id": "ice",
+      "show": "You hold an ice cube, and your hand gets cold.",
+      "a": "Warmth, from the hand into the ice",
+      "no": {
+       "Cold, from the ice into the hand": "cold-is-a-thing",
+       "Nothing moves": "other-guess"
+      }
+     },
+     {
+      "id": "firefly",
+      "show": "A firefly glows, and it stays cool.",
+      "a": "Light can come with hardly any warmth.",
+      "no": {
+       "A glow without fire is not real light.": "light-needs-heat",
+       "It must be hot inside, or it could not glow.": "light-needs-heat"
+      }
+     },
+     {
+      "id": "tv",
+      "show": "A TV is on in the living room.",
+      "a": "Light, sound and warmth",
+      "no": {
+       "Light and sound, and nothing else": "one-form-only",
+       "Only light": "one-form-only"
+      }
+     },
+     {
+      "id": "string",
+      "show": "A guitar string is plucked. Its sound fades away.",
+      "a": "In the air and the walls, as a little warmth",
+      "no": {
+       "It is gone for good": "used-up",
+       "Back in the finger that plucked": "other-guess"
+      }
+     },
+     {
+      "id": "alarm",
+      "show": "A smoke alarm beeps in another room. The door is shut, and you hear it.",
+      "a": "As sound",
+      "no": {
+       "As light that nobody can see": "other-guess",
+       "As warmth in the air": "other-guess"
+      }
+     },
+     {
+      "id": "shirts",
+      "show": "A black shirt and a white shirt lie in the sunshine. After an hour the black one is warmer.",
+      "a": "Black turns more light into warmth.",
+      "no": {
+       "Black makes warmth, and white makes cold.": "makes-warmth-itself",
+       "White shirts are always thinner than black ones.": "other-guess"
+      }
+     },
+     {
+      "id": "hat",
+      "show": "You wear a wool hat outside in winter.",
+      "a": "It slows down warmth that is leaving.",
+      "no": {
+       "It makes warmth, as wool is a warm stuff.": "makes-warmth-itself",
+       "It holds back the cold that wants to get in.": "cold-is-a-thing"
+      }
+     },
+     {
+      "id": "lake",
+      "show": "An icy lake is much colder than a cup of tea.",
+      "a": "Yes, even cold things have some.",
+      "no": {
+       "No, it has only cold.": "cold-is-a-thing",
+       "No, because only things that feel hot have it.": "other-guess"
+      }
+     },
+     {
+      "id": "thunder",
+      "show": "Far away, lightning flashes. You hear the thunder a few seconds later.",
+      "a": "Light is much faster than sound.",
+      "no": {
+       "The thunder starts later than the flash.": "other-guess",
+       "Ears are slower than eyes.": "other-guess"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "what-gets-through",
+   "can": "through",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "lid": "a thick piece of cardboard",
+      "r": "no light, and the music is quieter"
+     },
+     {
+      "lid": "a sheet of clear stiff plastic, or a clear lid",
+      "r": "nearly all the light, and the music is a little quieter"
+     },
+     {
+      "lid": "a folded blanket",
+      "r": "no light, and the music is much quieter and duller"
+     }
+    ]
+   },
+   "materials": "a phone with a light and quiet music | a deep box, deeper than the phone is long | {lid}, big enough to cover the box",
+   "setup": "phone at the bottom, light on and pointing up, quiet music on | dim the room",
+   "ask": "say: two forms of energy come out of this box | ask before: which will get through {lid}, light, sound, both or none? | lay it on top; look and listen from the side | usual result: {r} | ask: how did the sound get out? what became of the light that did not get out? | answer: the lid and the sides of the box are made to shake and pass sound on; light that is stopped bounces back or turns into a little warmth",
+   "watch": [
+    {
+     "see": "says the lid shakes and passes the sound on",
+     "means": "sees sound as a shaking that is handed on",
+     "next": "ask: what lid would stop the sound best? try it"
+    },
+    {
+     "see": "sees a thin line of light at the edge",
+     "means": "there is a gap; that light did not go through the lid",
+     "next": "press the edge down and look again"
+    },
+    {
+     "see": "says sound comes only through gaps",
+     "means": "a common idea",
+     "next": "press the lid down all round: is the music gone?"
+    },
+    {
+     "see": "says the stopped light is gone",
+     "means": "it cannot be seen any more, so that is fair to say",
+     "next": "ask: what does a dark seat feel like after an hour in the sunshine?"
+    }
+   ],
+   "safety": "no light into eyes: look from the side, not straight into the box | music low | phone covered for only a few minutes: it gets warm"
+  },
+  {
+   "id": "turn-one-into-another",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "from": "motion",
+      "to": "warmth",
+      "way": "rub your palms together, or rub one finger fast on a sleeve",
+      "cool": "after a minute the warmth has spread into skin, cloth and air"
+     },
+     {
+      "from": "motion",
+      "to": "sound",
+      "way": "clap, tap a box, or hum with two fingers on your throat",
+      "cool": "the shaking spreads out until nobody can hear it"
+     },
+     {
+      "from": "light",
+      "to": "warmth",
+      "way": "lay a sheet of black paper and a sheet of white paper side by side on a sunny windowsill; feel both after 20 minutes",
+      "cool": "the warm paper passes its warmth on to the air"
+     }
+    ]
+   },
+   "materials": "your hands | for light into warmth: black paper, white paper and a sunny place",
+   "setup": "say the job, and no more: turn {from} into {to}",
+   "ask": "child finds a way | one way: {way} | ask: what did you have first? what did you have after? how do you know? | ask: is it still there a minute later? where did it go? | answer: {cool} | then child sets a job for you: turn one form into another",
+   "watch": [
+    {
+     "see": "finds a way that is not named here",
+     "means": "as good as the one on the card",
+     "next": "ask: which form was first, and which came out?"
+    },
+    {
+     "see": "names three forms in a row, such as food, motion, warmth",
+     "means": "follows the energy further than was asked",
+     "next": "ask: and what comes after the last one?"
+    },
+    {
+     "see": "says: I made energy",
+     "means": "it feels like that",
+     "next": "ask: what did your arms need so that they could move?"
+    },
+    {
+     "see": "says it is used up when it is over",
+     "means": "the everyday way of saying it",
+     "next": "hold a palm on your cheek straight after rubbing: where did the warmth go now?"
+    }
+   ],
+   "safety": "you set up any lamp and move it; nobody touches a lamp or a bulb: some get hot enough to burn | never look at the sun; no magnifying glass in the sunshine: it can start a fire | no rubber band near a face"
+  },
+  {
+   "id": "mend-the-everyday-sentence",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "Close the door, you are letting the cold in!",
+      "good": "warm air goes out and cooler air comes in, so the room loses warmth; cold is not a stuff of its own",
+      "test": "hold a hand near a window on a cold day: where does the warmth of your hand go?"
+     },
+     {
+      "claim": "This coat is warm.",
+      "good": "the coat keeps your own warmth from leaving fast; it makes none",
+      "test": "put a thermometer into a coat that nobody wears: is it warmer in there than in the room?"
+     },
+     {
+      "claim": "The flashlight battery is empty, the energy is used up.",
+      "good": "the energy went out as light and warmth and spread through the room",
+      "test": "ask what sunshine does to a dark car seat"
+     },
+     {
+      "claim": "It is quiet in here, so there is no energy.",
+      "good": "light and warmth make no sound; a warm, bright room is full of energy",
+      "test": "name what you notice in the room with your eyes, and then with your skin"
+     }
+    ]
+   },
+   "materials": "none, or what the test needs | {test}",
+   "setup": "read it out, just as people say it: {claim}",
+   "ask": "say: everybody talks like that, and we all know what is meant | ask: how would a scientist say it? | one good answer: {good} | another true way is just as good | ask: when does the difference matter?",
+   "watch": [
+    {
+     "see": "says which way the energy goes",
+     "means": "has the idea behind the words",
+     "next": "ask for one more everyday sentence that could be mended"
+    },
+    {
+     "see": "says the sentence is fine",
+     "means": "it is fine in everyday talk",
+     "next": "ask: what really moves, and which way?"
+    },
+    {
+     "see": "mends only a word and keeps the idea",
+     "means": "the picture behind it is still there",
+     "next": "ask for a drawing with arrows: from where to where?"
+    },
+    {
+     "see": "wants to correct everyone at home now",
+     "means": "has seen something new",
+     "next": "say: keep the everyday words for every day; know what is behind them"
+    }
+   ],
+   "safety": "no thermometer with silver liquid | nobody leans out of a window"
+  }
+ ],
+ "left_out": {
+  "how each thing makes electrical energy into something else": "electrical-energy-intro",
+  "stored energy and motion": "what-is-energy"
+ },
+ "sources": [
+  "https://www.cpp.edu/respect/resources/documents_4th/gr4.et_common_student_ideas.pdf",
+  "https://www.eia.gov/energyexplained/what-is-energy/forms-of-energy.php",
+  "https://www.weather.gov/safety/lightning-science-thunder"
+ ]
+}

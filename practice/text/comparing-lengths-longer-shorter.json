@@ -1,0 +1,156 @@
+{
+ "title": "Longer and shorter",
+ "intro": "Your child is learning that length is how far it is from one end of a thing to the other, which is different from how big, fat or heavy it is. Longer and shorter compare one thing with another, and to check, you line up one end of each and look at the other ends.",
+ "errors": {
+  "mixed-up-lengths": {
+   "means": "Your child may be guessing, or may not be comparing from end to end.",
+   "next": "Lay two straws with one end of each level, and look at the other ends."
+  },
+  "picks-longer-always": {
+   "means": "Your child may hear \"shorter\" as \"longer.\" This is common.",
+   "next": "Use both words in one turn: \"This one is longer. This one is shorter.\""
+  },
+  "looks-at-one-end": {
+   "means": "Your child may be looking at one end only.",
+   "next": "Slide the ends level and look again."
+  }
+ },
+ "tasks": {
+  "pick-longer-shorter": {
+   "title": "Longer or shorter",
+   "about": "This checks whether your child can pick the longer or the shorter of two bars."
+  },
+  "long-or-big": {
+   "title": "Long or big",
+   "materials": "You need two things: {long}, and also {big}.",
+   "setup": "Lay both flat on the table with one end of each level. For you to know: the longer one is {long}. The shorter one is {big}, though it is fatter.",
+   "say": "\"Which one is {one}?\" Then, \"Which one is {two}?\" Then, \"Show me with your finger how long it is.\"",
+   "watch": [
+    {
+     "see": "Gets both words right and runs a finger from end to end.",
+     "means": "Your child may know the words and what length is.",
+     "next": "Try two things closer in length."
+    },
+    {
+     "see": "Calls {big} the longer one.",
+     "means": "Your child may be using \"longer\" to mean bigger.",
+     "next": "Run a finger along each, from one end to the other."
+    },
+    {
+     "see": "For both words, picks {long}.",
+     "means": "\"Shorter\" may be heard as \"longer,\" or may not be known yet. This is common.",
+     "next": "Point and say both words in one turn: \"longer, shorter.\""
+    },
+    {
+     "see": "Runs a finger around or across.",
+     "means": "Your child may not know which way length goes.",
+     "next": "Stretch out your arms and say, \"From here to here.\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. A shoelace is a strangling risk, so put it away afterward."
+  },
+  "toys-mistake": {
+   "title": "The toy's mistake",
+   "materials": "You need {long}, {short} and a soft toy.",
+   "setup": "Lay the two objects side by side. Push the shorter one forward so its tip reaches further. Have the toy point to it and say, \"This one sticks out, so it is longer.\"",
+   "say": "\"What would you tell the toy?\" Then ask, \"How could the toy find out for sure?\"",
+   "watch": [
+    {
+     "see": "Slides the ends level, or says they must start together.",
+     "means": "Your child may know what makes it fair.",
+     "next": "Have the toy line them up, then turn one to point another way. Ask, \"What now?\""
+    },
+    {
+     "see": "Agrees with the toy.",
+     "means": "Your child may be looking at one end only.",
+     "next": "Look at the back ends too and ask if they started together."
+    },
+    {
+     "see": "Says {long} is longer but not how to check.",
+     "means": "The difference may be clear, and the words come later.",
+     "next": "Ask your child to move them so the toy can see."
+    },
+    {
+     "see": "Tells the toy it is silly, and stops.",
+     "means": "Your child may know something is wrong.",
+     "next": "Ask what the toy should do instead."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Keep pencil points away from faces."
+  },
+  "longer-than-mine": {
+   "title": "Longer than mine",
+   "materials": "You need {need}.",
+   "setup": "Make {stuff}, about as long as your hand. This is the model. Leave room on both sides of it.",
+   "say": "Point to the model and say, \"Make one {one} than mine.\" Point to it again and say, \"Now make one {two} than mine.\" Then ask, \"How can we check?\"",
+   "watch": [
+    {
+     "see": "Gets both right and compares the ends.",
+     "means": "Your child may have both words and length.",
+     "next": "Make one just the same length."
+    },
+    {
+     "see": "Makes a longer one both times.",
+     "means": "\"Shorter\" may be heard as \"longer.\" This is common.",
+     "next": "Show a tiny one, say \"shorter\" and make it together."
+    },
+    {
+     "see": "{wide}",
+     "means": "Your child may be thinking of bigger, not longer.",
+     "next": "{widenext}"
+    },
+    {
+     "see": "Makes one that looks longer only because it starts further along.",
+     "means": "Your child may not have noticed where it starts.",
+     "next": "Start the next one level with the first."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Playdough is not for eating. Use dough from a shop, or a recipe that cooks it. Raw-flour dough can carry germs, so it is not for play.",
+   "values": {
+    "makes a fatter snake, no longer than the model": "Makes a fatter snake, no longer than the model.",
+    "makes a taller or wider train, no longer than the model": "Makes a taller or wider train, no longer than the model.",
+    "makes a thicker line, no longer than the model": "Makes a thicker line, no longer than the model.",
+    "roll that same piece out: longer, with no more dough": "Roll that same piece out. It gets longer, with no more dough.",
+    "lay those same blocks in one line, look at the ends again": "Lay those same blocks in one line and look at the ends again.",
+    "run a finger from end to end of both lines": "Run a finger from end to end of both lines."
+   }
+  },
+  "longer-than-my-foot": {
+   "title": "Longer than my foot",
+   "materials": "Nothing to gather.",
+   "setup": "Look around {place}. Many answers are right.",
+   "say": "\"Find something {word} than your {part}.\" Then, \"Show me how you know.\"",
+   "watch": [
+    {
+     "see": "Holds it against the {part} with one end level.",
+     "means": "Your child can compare without being told how.",
+     "next": "Find something almost the same length."
+    },
+    {
+     "see": "Holds it up with the ends not level.",
+     "means": "Your child is comparing, but has not noticed the start.",
+     "next": "Ask where the {part} starts, and put the thing there."
+    },
+    {
+     "see": "Picks by looking and does not check.",
+     "means": "Your child may be right by eye, which is fine for big differences.",
+     "next": "Find one that is hard to judge by eye."
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddmeans}",
+     "next": "{oddnext}"
+    }
+   ],
+   "safety": "Small things are a choking risk for a child under 3 or one who mouths things. Stay with your child. Keep to safe, low things: no knives, glass or hot things. Nothing found outside goes in the mouth. Outside, wash hands afterward and keep sticks away from faces.",
+   "values": {
+    "brings something big that really is longer": "Brings something big that really is longer.",
+    "brings something thin or light that is not shorter": "Brings something thin or light that is not shorter.",
+    "a right answer; may be going by long, or by big": "That is a right answer. Your child may be going by long, or by big.",
+    "may be mixing up length with size or weight": "Your child may be mixing up length with size or weight.",
+    "ask which part is the long way, run a finger from end to end": "Ask which way is the long way, and run a finger from end to end.",
+    "hold it with one end level, look at the other ends": "Hold it with one end level and look at the other ends."
+   }
+  }
+ }
+}

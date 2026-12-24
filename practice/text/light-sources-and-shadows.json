@@ -1,0 +1,199 @@
+{
+ "title": "Light and shadows",
+ "intro": "Your child is learning what makes its own light and what only sends it on. They are also learning that a shadow is a place that gets less light because something is in the way.",
+ "errors": {
+  "small-source-missed": {
+   "means": "Your child may think of lamps only.",
+   "next": "Ask, \"Can you see it in the dark, with no other light?\""
+  },
+  "moon-is-a-lamp": {
+   "means": "It may be because the Moon is the brightest thing in the night sky. In one study's written test, only 3 in 100 fourth graders picked the Moon as the one that is not a light source.",
+   "next": "Ask, \"Which side of the Moon is bright?\" It is the side that faces the Sun."
+  },
+  "shiny-means-source": {
+   "means": "A shiny thing does send light into our eyes, so it may seem to make it.",
+   "next": "Ask, \"Would it still shine in a room with no light at all?\""
+  },
+  "size-turned-round": {
+   "means": "Your child may mix up moving the lamp and moving the thing.",
+   "next": "Try it with a hand and a phone light."
+  },
+  "shadow-is-a-picture": {
+   "means": "A shadow may look to your child like a dark copy.",
+   "next": "Ask, \"Does light come through where your eyes are?\""
+  },
+  "shadow-always-there": {
+   "means": "Your child may see the shadow as a thing that belongs to the object.",
+   "next": "Turn off the lamp and ask, \"Where is the shadow now?\""
+  },
+  "toward-the-light": {
+   "means": "Shadow and light may belong together in your child's mind.",
+   "next": "Stand a cup beside a lamp and look."
+  },
+  "eyes-get-used-to-it": {
+   "means": "At home there is always a little light, and eyes do get used to that.",
+   "next": "Try the box with the hole."
+  },
+  "eyes-send-light": {
+   "means": "We say \"look at it\", as if something went out from the eye.",
+   "next": "Ask, \"Where does the light start?\" Follow it with a finger."
+  },
+  "forgets-light-goes-through": {
+   "means": "Your child may think of size or shape only, and not of how much light gets through.",
+   "next": "Hold up a clear cup and a wooden board. Ask, \"Which one is darker behind?\""
+  }
+ },
+ "tasks": {
+  "does-it-make-light": {
+   "title": "Does it make light",
+   "about": "Your child tells what makes light from what only sends it on."
+  },
+  "what-will-the-shadow-do": {
+   "title": "What will shadows do",
+   "about": "Your child says what a shadow will do and why."
+  },
+  "make-the-shadow-obey": {
+   "title": "Boss the shadow",
+   "materials": "A flashlight or a phone light, {thing}, and a bare wall in a dim room.",
+   "setup": "Put the light on a table or hold it, pointing at the wall. Your child holds the thing between.",
+   "say": "\"Here is your job: {goal}.\" Before each try ask, \"What will you move, and what will happen?\" Move one thing at a time. One way: {way}. Then, \"What is your rule? Tell it so someone on the phone could do it.\"",
+   "watch": [
+    {
+     "see": "Says a rule with near or far in it.",
+     "means": "Your child may be able to predict, and not only to try.",
+     "next": "Ask, \"What if the light and the thing both move back?\""
+    },
+    {
+     "see": "Moves everything at once.",
+     "means": "Your child is busy, and cannot tell what did it.",
+     "next": "Say, \"This time only your hand may move.\""
+    },
+    {
+     "see": "The shadow is blurry.",
+     "means": "The light is wide, or the thing is far from the wall.",
+     "next": "Use one small light, and go closer to the wall."
+    },
+    {
+     "see": "There are two shadows.",
+     "means": "Another lamp is on.",
+     "next": "Ask, \"Which lamp makes which?\""
+    },
+    {
+     "see": "Finds another way that works.",
+     "means": "It is as good as the one named here.",
+     "next": "Ask, \"Are there still more ways?\""
+    }
+   ],
+   "safety": "Shine no light into anyone's eyes. Clear the floor in the dim room. Use no small light with button batteries, unless its battery lid is screwed shut. If someone has swallowed a button battery, or may have, go to the emergency room at once. Do not wait for signs. National Battery Ingestion Hotline 1-800-498-8666."
+  },
+  "look-into-the-dark-box": {
+   "title": "The dark box",
+   "materials": "A shoebox with a lid, {thing}, tape, scissors and a dark cloth or jacket.",
+   "setup": "You cut a pea-sized hole in one short side and a stamp-sized flap in the lid near the far end. Put the thing at the far end. Close the lid, tape the gaps, lay the cloth over the flap.",
+   "say": "\"Something bright is in here. What will you see with the flap closed? After a whole minute?\" Flap closed, your child cups both hands round hole and eye, so no light slips in, and looks (usually only black). Then open it. \"What came in? How did it get to your eye? Draw arrows.\" (Light goes in the flap, bounces off the thing and out the hole. {why}, and makes none.)",
+   "watch": [
+    {
+     "see": "Draws arrows from the flap to the thing to the eye.",
+     "means": "Your child has the path of light.",
+     "next": "Ask, \"Where would the arrows start in this room?\""
+    },
+    {
+     "see": "Draws arrows from the eye.",
+     "means": "This is a very common idea.",
+     "next": "Ask, \"Your eye was there before the flap opened. What was missing?\""
+    },
+    {
+     "see": "Says, \"My eyes had to get used to it.\"",
+     "means": "That is true in a dim room.",
+     "next": "Close the flap again and wait longer. Does it come back?"
+    },
+    {
+     "see": "Sees a little with the flap closed.",
+     "means": "Light is leaking in.",
+     "next": "Find the leak together, which is a good find. The gap round the eye is the likeliest, so close it with the hands. Tape the others and look again."
+    },
+    {
+     "see": "Does not want to put an eye to the hole.",
+     "means": "Your child may not like the dark.",
+     "next": "You look and tell, or cut the hole bigger and let your child look from farther away."
+    }
+   ],
+   "safety": "You cut the holes and put the scissors away after. Smooth the edge of the hole. The eye goes near it, not pressed on it. Shine no light in at the hole while someone looks, and never look at the sun through it.",
+   "values": {
+    "white is only good at sending light on": "White is only good at sending light on",
+    "foil is only good at sending light on": "Foil is only good at sending light on"
+   }
+  },
+  "mend-the-light-sentence": {
+   "title": "Mend the sentence",
+   "materials": "Nothing, or what the test needs.",
+   "setup": "Read this out as if it came from a book: \"{claim}\"",
+   "say": "\"Is that right? How would you mend it? What could we do to test it?\" One good answer: {good}. One test: {show}.",
+   "watch": [
+    {
+     "see": "Mends it and gives a test.",
+     "means": "Your child can check an idea and not only say it.",
+     "next": "Your child writes a wrong sentence for you to mend."
+    },
+    {
+     "see": "Says it is right.",
+     "means": "It sounds right, and many grown people think so.",
+     "next": "Do the test, then read it again."
+    },
+    {
+     "see": "Mends it in another true way.",
+     "means": "That is just as good.",
+     "next": "Say so, and compare the two."
+    },
+    {
+     "see": "Says shadows are black light.",
+     "means": "Your child has a word for something that needs a name.",
+     "next": "Ask, \"What is missing in the shadow?\""
+    }
+   ],
+   "safety": "Never look at the sun. Shine no light into anyone's eyes. Clear the floor in a dim room.",
+   "values": {
+    "shine a light on a ball in a dim room: one side is bright, the ball makes no light": "shine a light on a ball in a dim room. One side is bright, yet the ball makes no light",
+    "jump: does it still stick?": "jump and see whether it still sticks"
+   }
+  }
+ },
+ "lines": {
+  "own-light": "Does it make its own light, or only send on light from somewhere else? Tap one. Then tap the check mark.",
+  "own-light.y": "Light starts here. You could see it in the dark, with no other light.",
+  "own-light.n": "It makes no light. You can only see it when light from something else falls on it.",
+  "own-light.moon": "The Moon is rock. It sends on light from the Sun.",
+  "own-light.cat": "A cat's eyes send back the light of the headlights.",
+  "own-light.venus": "A planet makes no light that we can see. It sends on light from the Sun.",
+  "shadow.lamp-closer": "What does the shadow do? Tap one. Then tap the check mark.",
+  "shadow.lamp-closer.why": "From close up, the hand blocks a wider spread of light.",
+  "shadow.hand-to-wall": "What does the shadow do? Tap one. Then tap the check mark.",
+  "shadow.hand-to-wall.why": "Farther from the lamp, the hand blocks less of the light. Near the wall the shadow is nearly hand size.",
+  "shadow.red-ball": "What does its shadow look like? Tap one. Then tap the check mark.",
+  "shadow.red-ball.why": "A shadow is only a place with less light. It does not take the color of the thing.",
+  "shadow.face": "What can you see in it? Tap one. Then tap the check mark.",
+  "shadow.face.why": "Your whole body stops the light, so only the edge shows.",
+  "shadow.two-lamps": "How many shadows does it have? Tap one. Then tap the check mark.",
+  "shadow.two-lamps.why": "Each lamp makes a shadow on the side away from it.",
+  "shadow.left-sun": "Where is your shadow? Tap one. Then tap the check mark.",
+  "shadow.left-sun.why": "The shadow lies on the side away from the light.",
+  "shadow.post": "Where is the light? Tap one. Then tap the check mark.",
+  "shadow.post.why": "A shadow points away from the light. So the light, the post and you stand in one line.",
+  "shadow.no-light": "What do you see of a white shirt? Tap one. Then tap the check mark.",
+  "shadow.no-light.why": "White cloth makes no light. With no light in the room, none can reach your eyes.",
+  "shadow.path": "Which way does the light go? Tap one. Then tap the check mark.",
+  "shadow.path.why": "Light starts at the lamp, bounces off the page and goes into your eye.",
+  "shadow.glass": "Which one has the darker shadow? Tap one. Then tap the check mark.",
+  "shadow.glass.why": "Most light goes through clear glass. Wood stops it.",
+  "shadow.behind-wall": "Why can you not see the lamp? Tap one. Then tap the check mark.",
+  "shadow.behind-wall.why": "Light travels in straight lines, and the wall stops it.",
+  "shadow.midday": "What is it like around midday? Tap one. Then tap the check mark.",
+  "shadow.midday.why": "The higher the Sun, the shorter the shadow.",
+  "shadow.lamp-off": "Where is the shadow now? Tap one. Then tap the check mark.",
+  "shadow.lamp-off.why": "A shadow is a darker place beside a lit one. With no light there is no difference.",
+  "shadow.moonlight": "Where did this light begin? Tap one. Then tap the check mark.",
+  "shadow.moonlight.why": "Sunlight falls on the Moon, and the Moon sends some of it on to us.",
+  "shadow.spoon": "Where does the glint, the little flash, come from? Tap one. Then tap the check mark.",
+  "shadow.spoon.why": "The spoon makes no light. It sends on light from the lamp."
+ }
+}

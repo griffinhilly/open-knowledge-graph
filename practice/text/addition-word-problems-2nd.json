@@ -1,0 +1,192 @@
+{
+ "title": "Story problems with two-digit numbers",
+ "intro": "Your child is learning that the whole story decides whether to add or subtract, not one word. The answer goes back into the story.",
+ "errors": {
+  "follows-the-word": {
+   "means": "Your child may go by a word such as more or left and not by the story.",
+   "next": "Draw the story as bars. Ask, \"Which part is not known?\""
+  },
+  "other-way-round": {
+   "means": "Your child may not have followed what happens in the story.",
+   "next": "Ask your child to tell the story again. Then ask, \"Do we look for all, a part, or a difference?\""
+  },
+  "one-off": {
+   "means": "Your child may have the right sum and a slip in counting.",
+   "next": "Count it again with drawn dots."
+  },
+  "repeats-a-number": {
+   "means": "Your child may not have caught the question.",
+   "next": "Read only the question again."
+  },
+  "small-first": {
+   "means": "Your child may have mixed up the order of a minus, or may be guessing.",
+   "next": "Act the story out with small numbers. Ask, \"Does anything go away? What do we start from?\""
+  },
+  "uses-every-number": {
+   "means": "Your child may think every number must be used.",
+   "next": "Ask of each number, \"Does the question need it?\""
+  }
+ },
+ "tasks": {
+  "which-sum-fits": {
+   "title": "Which sum fits?",
+   "about": "This checks whether your child can choose the sum that fits a story with two-digit numbers."
+  },
+  "hear-it-work-it-out": {
+   "title": "Hear it, work it out",
+   "about": "This checks whether your child can find the number asked for in a story."
+  },
+  "two-stories-with-more": {
+   "title": "Two stories with more",
+   "materials": "Paper and pencil.",
+   "setup": "Read or write these. One: {A} has {a} {th}. {B} has {d} more than {A}. How many does {B} have? Two: {B} has {b} {th}. {B} has {d} more than {A}. How many does {A} have?",
+   "say": "Ask, \"What is the same in the two stories? What is not?\" Your child draws one bar per person in each story and puts a question mark on the unknown part. Ask, \"Which sum fits each? Why not the same?\" One: {a} + {d} = {b}. Two: {b} − {d} = {a}.",
+   "watch": [
+    {
+     "see": "Draws the longer bar for {B} both times, then chooses.",
+     "means": "Your child may be going by the story and not by the word more.",
+     "next": "Ask, \"Can you say story two with the word fewer?\""
+    },
+    {
+     "see": "Adds in story two and says {big}.",
+     "means": "Your child may take more as a sign to add.",
+     "next": "Ask, \"Who has more, {A} or {B}? Can {A} have {big}?\""
+    },
+    {
+     "see": "Draws two bars of the same length.",
+     "means": "Your child may not have caught who has more.",
+     "next": "Read only the sentence with more and ask, \"Whose bar is longer?\""
+    },
+    {
+     "see": "Solves both without drawing.",
+     "means": "That is right. No need to draw.",
+     "next": "Ask, \"How would you show it to someone who added both times?\""
+    }
+   ]
+  },
+  "same-sum-another-kind-of-story": {
+   "title": "One sum, many stories",
+   "materials": "Paper and pencil.",
+   "setup": "Write 36 + 27.",
+   "say": "Say, \"Tell a story that this sum answers. In your story {k}. End with a question.\" Then ask, \"What is the answer? Does it fit your story?\" Next, try one with a number that nobody needs. The answer is 63. An example: {ex}",
+   "watch": [
+    {
+     "see": "Tells a story of the kind you asked for, with a question.",
+     "means": "Your child may know this kind of story.",
+     "next": "Take turns: you tell one, your child says which kind it is."
+    },
+    {
+     "see": "Tells a good story of another kind.",
+     "means": "It is right for the sum. The kinds are easy to mix up.",
+     "next": "Ask, \"What happens in your story?\" Then try the other kind."
+    },
+    {
+     "see": "Tells a story that needs 36 − 27.",
+     "means": "Your child may have thought of the difference.",
+     "next": "Draw it and ask, \"Does the answer come out larger or smaller than 36?\""
+    },
+    {
+     "see": "Tells a story that gives the answer away.",
+     "means": "That is easy to do.",
+     "next": "Ask, \"Which number should I find out?\""
+    },
+    {
+     "see": "Gets 53.",
+     "means": "Your child may be leaving out the ten that 6 and 7 make.",
+     "next": "Add 6 and 7 first and ask, \"How many?\""
+    }
+   ]
+  },
+  "a-real-question-with-two-digits": {
+   "title": "A real question",
+   "materials": "You need {k}. Also paper and pencil.",
+   "setup": "Choose what to do together, so that both numbers have two digits.",
+   "say": "Say the question: {q} Ask, \"What do we know? What do we want to find out? Which sum fits?\" Your child works it out. To check, {h}",
+   "watch": [
+    {
+     "see": "Says what is asked, chooses the sum and checks it.",
+     "means": "Your child may be using the steps on a real question.",
+     "next": "Ask, \"What question about the same numbers would need minus?\""
+    },
+    {
+     "see": "Works it out and stops.",
+     "means": "Your child may take the number as the end.",
+     "next": "Ask, \"Can that be? How could we find out?\""
+    },
+    {
+     "see": "Gets a different number in the check.",
+     "means": "{dm}",
+     "next": "{dn}"
+    },
+    {
+     "see": "Adds the digits without looking at tens and ones.",
+     "means": "Your child may need help with the adding, not with the story.",
+     "next": "Write one number under the other, ones under ones."
+    }
+   ],
+   "safety": "When walking, use a clear floor or path, away from traffic. Measure light things only, on the floor or a table. No furniture is moved.",
+   "values": {
+    "you are on one page and read on for as many pages as you choose, between 15 and 40: which page then?": "You are on one page. You read on for 15 to 40 pages, you choose how many. Which page are you on then?",
+    "you do one thing for as many minutes as you choose, between 15 and 40, and then another: how many minutes altogether?": "You do one thing for 15 to 40 minutes, and then another. How many minutes is that altogether?",
+    "you count your steps to one place and then on to another: how many is that?": "Count your steps to one place, and then on to another. How many is that?",
+    "add the parts another way: tens first, or ones first": "add the parts another way, tens first or ones first.",
+    "walk it again and count right through: is it close?": "walk it again and count right through. Is it close?",
+    "go back to the page where you began and count on page by page: do you land on the page you said?": "go back to the page where you began and count on page by page. Do you land on the page you said?",
+    "you measure two things and lay them end to end: how long are they together?": "Measure two things and lay them end to end. How long are they together?",
+    "lay them end to end and measure both in one go: is it close?": "lay them end to end and measure both in one go. Is it close?",
+    "the numbers here are exact, so there is a slip in one of the two": "The numbers here are exact, so there is a slip in one of the two.",
+    "steps and measuring are never quite the same twice": "Steps and measuring are never quite the same twice.",
+    "work out both again, tens first": "Work out both again, tens first.",
+    "ask: is it close enough? why is it not the same?": "Ask, \"Is it close enough? Why is it not the same?\""
+   }
+  }
+ },
+ "lines": {
+  "fits.cards": "Which sum fits the story? Tap one. Then tap the check mark.",
+  "fits.cards.why": "Jake has more, so Sam has fewer. Take the 11 off.",
+  "fits.pens": "Which sum fits the story? Tap one. Then tap the check mark.",
+  "fits.pens.why": "Jake has as many pens as Sam, and 11 on top.",
+  "fits.birds": "Which sum fits the story? Tap one. Then tap the check mark.",
+  "fits.birds.why": "The birds that left and the birds that stayed make all of them.",
+  "fits.bus": "Which sum fits the story? Tap one. Then tap the check mark.",
+  "fits.bus.why": "42 is everybody. 18 get off, and the rest stay.",
+  "fits.books": "Which sum fits the story? Tap one. Then tap the check mark.",
+  "fits.books.why": "60 is all the pages. 26 are done, and the rest is still to come.",
+  "fits.shells": "Which sum fits the story? Tap one. Then tap the check mark.",
+  "fits.shells.why": "Lina has more than Omar: as many as Omar, and 14 on top.",
+  "fits.apples": "Which sum fits the story? Tap one. Then tap the check mark.",
+  "fits.apples.why": "Red and green together are all the apples. The price does not count apples.",
+  "fits.rope": "Which sum fits the story? Tap one. Then tap the check mark.",
+  "fits.rope.why": "How much longer is the difference between the two ropes.",
+  "fits.stickers": "Which sum fits the story? Tap one. Then tap the check mark.",
+  "fits.stickers.why": "45 is all she has now. 19 were there before, and the rest is new.",
+  "fits.marbles": "Which sum fits the story? Tap one. Then tap the check mark.",
+  "fits.marbles.why": "The marbles given away and the marbles left make all of them.",
+  "fits.class": "Which sum fits the story? Tap one. Then tap the check mark.",
+  "fits.class.why": "Count both rooms together. The hats do not change how many children there are.",
+  "fits.farm": "Which sum fits the story? Tap one. Then tap the check mark.",
+  "fits.farm.why": "48 is all the animals. Take off the sheep, and the goats are left.",
+  "fits.steps": "Which sum fits the story? Tap one. Then tap the check mark.",
+  "fits.steps.why": "Both parts of the walk go together.",
+  "fits.seats": "Which sum fits the story? Tap one. Then tap the check mark.",
+  "fits.seats.why": "80 is all the seats. 53 are taken, and the rest are empty.",
+  "fits.coins": "Which sum fits the story? Tap one. Then tap the check mark.",
+  "fits.coins.why": "Sam has more than Ana: as many as Ana, and 17 on top.",
+  "fits.height": "Which sum fits the story? Tap one. Then tap the check mark.",
+  "fits.height.why": "The bush is taller, so the flower is shorter. Take 13 off.",
+  "fits.fewer": "Which sum fits the story? Tap one. Then tap the check mark.",
+  "fits.fewer.why": "Omar has fewer than Lina. Take 12 off 45.",
+  "fits.wall": "Which sum fits the story? Tap one. Then tap the check mark.",
+  "fits.wall.why": "The wall is as tall as the fence, and 14 inches on top.",
+  "fits.stamps": "Which sum fits the story? Tap one. Then tap the check mark.",
+  "fits.stamps.why": "52 is all the stamps. 17 go, and the rest stay.",
+  "fits.cars": "Which sum fits the story? Tap one. Then tap the check mark.",
+  "fits.cars.why": "The cars that were there and the cars that came are all parked.",
+  "fits.ribbon": "Which sum fits the story? Tap one. Then tap the check mark.",
+  "fits.ribbon.why": "The string is shorter than the ribbon. Take 25 off 64.",
+  "fits.beads": "Which sum fits the story? Tap one. Then tap the check mark.",
+  "fits.beads.why": "The beads she had and the beads she found are all hers.",
+  "fits.paper": "Which sum fits the story? Tap one. Then tap the check mark.",
+  "fits.paper.why": "70 is the whole pack. 43 are used, and the rest is left."
+ }
+}

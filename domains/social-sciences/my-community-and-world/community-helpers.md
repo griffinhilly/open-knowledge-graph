@@ -21,63 +21,72 @@ status: draft
 # Community Helpers
 
 ## Core Idea
-Community helpers are people who do jobs that keep a community safe, healthy, and running smoothly. Firefighters put out fires and rescue people. Doctors and nurses help sick and injured people get better. Teachers help children learn. Mail carriers deliver letters and packages. Every community depends on these helpers doing their important work.
+Many people keep a place safe, healthy and running, and most of them work where nobody looks. Most are paid for it. Some are volunteers, among them more than half of the firefighters in the United States. Each knows one thing well, so go to the one whose work fits. Helpers need other helpers too. If there is danger now, get to a safe place, call 911 or your emergency number, and say where you are. If you do not know the address, say what you can see.
 
 ## How It's Best Learned
-Invite community helpers (a firefighter, nurse, or police officer) to visit the classroom and talk about their jobs. Take a field trip to a fire station, library, or post office. Have children role-play different community helper jobs. Create a class book where each child writes about a community helper they admire.
+1. Practice the emergency call with a grown-up. Use a toy phone or your hand, never a real call, and no old phone either, because it can still reach 911. Get out or away first. Press 911. Say what has happened and where. Stay on the line until they say you may hang up.
+2. Learn your address and one phone number by heart. If you have two homes or move often, practice saying what you can see: street signs, a shop, the name of the school.
+3. Sort these. Is this one for 911? Smoke, somebody who does not wake up and a bad crash: yes. A cat in a tree and lost homework: no.
+4. Imagine that nobody takes away the trash for one week. What happens on days 1, 3 and 7?
+5. Ask somebody you both know and see at work anyway: what do you do that nobody sees?
+
+Stuck? If you are not sure whether it is an emergency, call. They will help you decide. If somebody hurts you or you are afraid at home, that counts too. It is not your fault. Tell a teacher, a school nurse or another grown-up you trust. If the first one does not help, tell the next. In the United States you can also call 1-800-422-4453, day or night. If there is danger now, call 911.
+
+If you called by mistake, stay on and say so. Stay far away from a torn power line and call. In a fire, get out, stay out and call from outside. If you are lost, stay where you are, or ask somebody who works there or a parent with children.
 
 ## Common Misconceptions
-- Children may think community helpers only include police, firefighters, and doctors, not realizing that librarians, bus drivers, and janitors are helpers too.
-- Some children believe community helpers work for free out of kindness rather than being paid for their jobs.
-- Children may think community helpers are only needed during emergencies.
+- You may think helpers are the ones with a siren. (Clean water, trash, power, buses and books need people every day.)
+- You may think helpers get no money, for they are kind. (Most are paid, and one can be kind and be paid.)
+- You may think all firefighters are paid. (More than half in the United States are volunteers.)
+- You may think you may hang up if you have called 911 by mistake. (Stay on and say it was a mistake.)
+- You may think everybody feels the same about the police. (Some felt helped. Others were treated unfairly or are afraid. Both can be true.)
+- You may think only grown-ups help. (Children help too. You need not be a hero. To get out, to call and to tell is helping.)
 
 ## Questions
 
 ```yaml
-- question: "Which of these people is a community helper?"
+- question: "Smoke comes from under a door. Everybody is outside now. What next?"
   type: multiple-choice
-  options:
-    - "Only firefighters"
-    - "Only doctors and nurses"
-    - "Anyone whose job helps keep the community safe, healthy, or running smoothly"
-    - "Only police officers"
-  answer: 2
-  explanation: "A community helper is anyone whose job helps the community. That includes firefighters, doctors, nurses, police officers, teachers, librarians, mail carriers, bus drivers, sanitation workers, and many more. The community needs all of them."
+  options: ["Go back in for your bag.", "Call 911 from outside.", "Open the door and look."]
+  answer: 1
+  explanation: "Say what has happened and where: the address, or what you can see. Stay on the line. Nobody goes back in."
 
 - question: "Community helpers are only needed during emergencies."
   type: true-false
   answer: false
-  explanation: "While some community helpers respond to emergencies (like firefighters and paramedics), most do their important work every single day. Teachers teach every school day, mail carriers deliver mail daily, and bus drivers drive their routes rain or shine. Communities need helpers all the time, not just in emergencies."
+  explanation: "Most helpers work every day, not only in an emergency. People look after clean water, buses and schools all the time."
 
-- question: "Pick a community helper and explain how their job helps people."
+- question: "Choose a job that few people notice. What would happen if nobody did it for a week?"
   type: short-answer
-  answer: "A teacher helps by teaching children to read, write, and solve problems. This helps children grow up to be smart and capable adults. A firefighter helps by putting out fires and rescuing people from dangerous situations. A librarian helps by organizing books and helping people find information."
-  explanation: "A good answer names a specific community helper and explains clearly how their work makes the community better. The key idea is that each helper fills a specific need that the community depends on."
+  answer: "Nobody takes away the trash. After some days it smells, and rats come."
+  explanation: "Good answers name a job and what would really go wrong: no clean water, no buses, no bread."
 
-- question: "What does a mail carrier do for the community?"
+- question: "A storm has torn down a power line. Whose work is it to mend it?"
   type: multiple-choice
-  options:
-    - "Puts out fires"
-    - "Delivers letters and packages to homes and businesses"
-    - "Arrests people who break the law"
-    - "Drives children to school"
-  answer: 1
-  explanation: "A mail carrier delivers letters and packages to homes and businesses. This is an important job because it connects people — helping them receive bills, birthday cards, medicine, and things they ordered. Without mail carriers, people would have to pick up everything themselves."
+  options: ["a paramedic's with an ambulance", "a plumber's", "an electric line worker's"]
+  answer: 2
+  explanation: "Only trained line workers go near it. Stay far away and call."
 
 - question: "A bus driver who takes people to work and school is a community helper."
   type: true-false
   answer: true
-  explanation: "A bus driver is absolutely a community helper. By driving a bus safely and on time, they help people get to school, work, doctor appointments, and other important places. Many people depend on bus drivers every single day."
+  explanation: "Many people have no car and need the bus to get to work, to school or to a doctor. A safe driver helps all of them."
 ```
 
 ## Explainer
 
-Every day, people in your community wake up and go to work doing jobs that help everyone around them. These people are called **community helpers**, and your community could not function without them.
+This morning nobody called for help. Who helped you all the same? Somebody looked after the water, the light, the bus and the bread.
 
-Some community helpers keep people **safe**. **Firefighters** rush to put out fires and rescue people from dangerous situations. **Police officers** help enforce laws and protect people. **Paramedics** arrive in ambulances to help people who are hurt or very sick. These helpers are often the first people to show up when there is an emergency.
+Who does what? A paramedic treats people on the spot and in the ambulance. A nurse cares for patients day and night. A pharmacist knows medicines. A veterinarian is a doctor for animals. A firefighter puts out fires. An electric line worker repairs power lines, and a plumber repairs water pipes. A librarian finds books, and a mail carrier brings letters. A sanitation worker takes away trash. A crossing guard stops cars, and a bus driver takes people to work. A custodian keeps a school clean and in order. A teacher teaches, and a farmer grows food. An interpreter helps people who speak different languages understand each other.
 
-Other community helpers keep people **healthy** and **learning**. **Doctors** figure out what is wrong when you are sick and help you get better. **Nurses** take care of patients and give medicine. **Teachers** spend their days helping you learn to read, write, do math, and understand the world. **Librarians** organize books and help you find information about anything you are curious about.
+Most helpers are paid. Volunteer firefighters leave their work when the siren sounds. A neighbor may shop for another.
 
-There are also community helpers who keep everyday life **running smoothly**. **Mail carriers** deliver letters and packages to your door. **Bus drivers** take people safely to school and work. **Sanitation workers** collect trash and recycling so your neighborhood stays clean. **Grocery store workers** make sure shelves are stocked with food for your family. You might not always notice these helpers, but imagine what would happen if they all stopped working for a week — things would fall apart quickly.
+Helpers need helpers. A fire truck needs a mechanic, water and a road without snow.
 
-The important thing to remember is that every job that serves the community matters. Whether someone is a doctor saving lives or a crossing guard helping children walk to school safely, they are all community helpers. And someday, whatever job you have, you will be a community helper too.
+The job of the police is to help and to see that laws are kept. Some people were helped. Officers must treat everybody fairly. That has not always happened, and Black people and Native people, among others, have often been treated unfairly. That is wrong. People can complain, and rules for the police can be changed.
+
+In an emergency, get away from the danger. Call 911 or the emergency number where you live. Say what has happened and where. No address? Name street signs, a shop or a school that you can see. Answer the questions and stay on the line. Never go back into a fire. If you are alone with an ill person, you call.
+
+Called by mistake? Do not hang up. Say so.
+
+Not an emergency? Ask somebody at home, at school or next door.

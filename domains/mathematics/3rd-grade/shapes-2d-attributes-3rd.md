@@ -20,15 +20,27 @@ status: validated
 # 2D Shapes and Their Attributes
 
 ## Core Idea
-2D shapes have measurable attributes: number of sides, angles, pairs of parallel sides, symmetry. A rectangle has 4 right angles, 2 pairs of parallel sides, and 2 lines of symmetry. Comparing shapes by attributes deepens geometric reasoning.
+2D shapes have measurable attributes: number of sides, angles, pairs of parallel sides, symmetry. A rectangle has 4 right angles and 2 pairs of parallel sides. A rectangle that is not a square has 2 lines of symmetry, and a square has 4. Comparing shapes by attributes deepens geometric reasoning.
 
 ## How It's Best Learned
-Have learners sort a set of paper shapes by one attribute at a time (right angles, pairs of parallel sides, lines of symmetry) and record each shape in a table. They fold the cut-outs to test symmetry and use a paper corner to test right angles. Then play "guess my shape" with attribute clues only, such as "four sides, four right angles, sides not all equal" for a rectangle.
+You need paper, blunt scissors, a sheet with a square corner, 4 cardboard strips of the same length and paper fasteners. Use the scissors sitting down. Small paper pieces and paper fasteners are a choking risk for a child under 3 or one who mouths things. Fasteners have sharp ends, so a grown-up makes the holes and puts them away after.
+
+Cut out a square, a long rectangle, a leaning shape with 4 equal sides (a rhombus) and two triangles. Make a table of sides, equal sides, right angles, pairs of parallel sides and fold lines. Parallel sides would never meet, however far you drew them on. Test right angles with the paper corner and fold lines by folding.
+
+A parallelogram is any 4-sided shape with 2 pairs of parallel sides. A leaning rhombus has 2 fold lines, both from corner to corner. What does the square share with the rectangle, and with the rhombus? The square is the only rectangle with 4 equal sides, the only rhombus with a right angle, and the only 4-sided shape with 4 fold lines.
+
+Join the strips into a square and lean it over, keeping fingers out of the corners. The sides stay equal and the right angles go.
+
+Then describe a shape without its name. Your listener draws something that fits your words but is not your shape, if they can. Add a clue.
+
+If you are stuck, check one thing at a time: sides, then corners, then folding.
 
 ## Common Misconceptions
-- A square is not a rectangle. (A square has 4 right angles and 2 pairs of parallel sides, which is everything a rectangle needs. It also has 4 equal sides.)
-- Folding a rectangle corner to corner gives a line of symmetry. (For a rectangle that is not a square, the two halves do not match along a diagonal. It has 2 lines of symmetry, both through the middles of opposite sides.)
-- A shape is a triangle only if it looks like the usual pointed-up triangle. (Any closed shape with three straight sides is a triangle, including long, thin ones and ones with a right angle.)
+- You think a square is not a rectangle. It has 4 right angles, which is all a rectangle needs, and it has equal sides as well.
+- You expect a corner-to-corner fold of a rectangle to show a line of symmetry. Fold a sheet of paper that way: the edges do not meet. Among rectangles only a square does it.
+- You think a triangle must point up and have equal sides. Any closed shape with 3 straight sides will do.
+- You think a hexagon must look like a honeycomb cell. Any closed shape with 6 straight sides will do.
+- You stop at one clue. 4 equal sides fit a square and also a leaning rhombus.
 
 ## Questions
 
@@ -36,45 +48,55 @@ Have learners sort a set of paper shapes by one attribute at a time (right angle
 - question: "Is every square also a rectangle?"
   type: multiple-choice
   options:
-    - "No — squares and rectangles are completely different shapes with different names"
-    - "No — a rectangle requires sides of unequal length, which a square does not have"
-    - "Yes — a square has 4 right angles and 2 pairs of parallel sides, satisfying all the requirements for a rectangle"
-    - "Yes — but only if the square's sides are longer than 1 unit"
+    - "No, a shape can have only one name"
+    - "No, a rectangle needs two longer sides"
+    - "Yes, it has the 4 right angles needed"
+    - "Yes, but only if it is not turned"
   answer: 2
-  explanation: "A rectangle is defined by its attributes: 4 right angles and 2 pairs of parallel sides. A square has all of those attributes, plus one additional one — all 4 sides are equal. Because a square satisfies every rectangle attribute, it is a rectangle. Option A treats shape names as completely separate categories; option B invents a false requirement. Geometric categories are defined by attributes, not by names, so they can nest inside each other."
+  explanation: "A rectangle needs 4 right angles, and a square has them. A square has 4 equal sides as well, which a rectangle may have. A shape can have more than one name, and turning it changes nothing."
 
-- question: "A quadrilateral has 4 right angles, 2 pairs of parallel sides, but its length and width are different. What shape is it?"
+- question: "A shape has 4 sides and 4 right angles. Two sides are long and two are short. What is it?"
   type: multiple-choice
   options:
-    - "A square"
+    - "A square standing on one corner"
     - "A rectangle that is not a square"
-    - "A rhombus"
-    - "A parallelogram that is not a rectangle"
+    - "A rhombus that is not a square"
+    - "A triangle with a right angle"
   answer: 1
-  explanation: "A rectangle requires 4 right angles and 2 pairs of parallel sides — both are present. The fact that length ≠ width rules out a square, since a square requires all 4 sides to be equal. A rhombus has equal sides but not necessarily right angles. A parallelogram has parallel sides but not necessarily right angles. The described shape matches rectangle exactly."
+  explanation: "4 right angles make it a rectangle. A square and a rhombus need 4 equal sides, and here two sides are longer. A triangle has only 3 sides."
 
-- question: "A non-square rectangle has exactly 2 lines of symmetry: one horizontal and one vertical."
+- question: "A rectangle that is not a square has exactly 2 lines of symmetry, each through the middles of two opposite sides."
   type: true-false
   answer: true
   explanation: "A non-square rectangle can be folded in half horizontally (top half matches bottom) or vertically (left half matches right), giving 2 lines of symmetry. A diagonal fold does NOT work because a rectangle's length and width are different — folding along a diagonal leaves the two triangles not lining up. This distinguishes it from a square, which also has diagonal symmetry because all its sides are equal."
 
-- question: "Every rectangle is also a square because all rectangles have 4 equal angles."
+- question: "Every rectangle is also a square, because every rectangle has 4 right angles."
   type: true-false
   answer: false
-  explanation: "While all rectangles do have 4 equal right angles, that alone does not make them squares. A square additionally requires all 4 sides to be equal in length. A rectangle where the length and width differ satisfies the angle requirement but not the equal-sides requirement. The relationship is one-directional: every square is a rectangle, but not every rectangle is a square."
+  explanation: "False. A square needs 4 right angles and also 4 equal sides. A rectangle 5 inches long and 3 inches wide has the right angles, but its sides are not all equal. Every square is a rectangle, but not every rectangle is a square."
 
-- question: "What makes geometric attribute-based classification more useful than simply recognizing shapes by their names?"
+- question: "A shape is turned and looks strange. Why is it better to check its sides and angles than to go by how it looks?"
   type: short-answer
-  answer: "Attribute-based classification lets you describe, compare, and reason about shapes you may never have seen before — any shape with 4 right angles and 2 pairs of parallel sides is a rectangle, regardless of its specific dimensions. It also reveals relationships between categories: a square is a special rectangle, not a completely separate thing. Naming by sight only works for familiar shapes and gives no insight into their properties or relationships."
-  explanation: "This is the conceptual shift the topic is trying to build. Name-based reasoning hits a wall the moment a student encounters an unfamiliar shape or needs to compare two shapes systematically. Attribute-based reasoning is composable: you can combine attributes (right angles + equal sides + parallel sides) to precisely identify any quadrilateral and understand how the categories relate. This is foundational for all of geometry."
+  answer: "Turning can make a shape look strange, but you can still count the sides, compare their lengths and test the corners. For example, a square standing on one corner still has 4 equal sides and 4 right angles, so it is still a square."
+  explanation: "A look can fool you, but a test does not. Turning keeps sides and angles as they are. Checking also shows what shapes share: a square and a long rectangle both have 4 right angles."
 ```
 
 ## Explainer
 
-In 2nd grade you learned to name 2D shapes by sight — triangles, squares, rectangles, hexagons. Now you're going a level deeper: instead of just naming a shape, you're describing it by its **attributes**, which are measurable or definable features that a shape either has or doesn't have. This shift from naming to analyzing is the heart of geometric reasoning.
+An attribute is something you can check on a shape: how many sides, how long they are, right angles, parallel sides and fold lines (lines of symmetry). Turning a shape changes none of them. Color and size do not name a shape.
 
-The key attributes to examine are: the number of **sides** (and their relative lengths), the number and type of **angles** (especially whether any are right angles, which are exactly 90°), whether any sides are **parallel** (lines that would never cross if extended), and whether the shape has **lines of symmetry** (fold lines where the two halves match). A triangle has 3 sides and 3 angles. A quadrilateral has 4 sides and 4 angles. But within quadrilaterals, the specific combination of attributes is what distinguishes a square from a rectangle from a rhombus from a trapezoid.
+Each name is a rule for shapes with 4 sides. A parallelogram has 2 pairs of parallel sides. A rectangle has 4 right angles. A rhombus has 4 equal sides. A square has 4 equal sides and 4 right angles.
 
-Consider rectangles and squares. Both have 4 right angles and 2 pairs of parallel sides. What makes a square special is that all 4 sides are equal in length. So a square is a special kind of rectangle — every square satisfies all the rectangle attributes plus one more. This is why in geometry, the categories overlap rather than being mutually exclusive: a square is always a rectangle, but a rectangle is not always a square. Thinking about attributes helps you see these relationships instead of treating every shape as a completely separate category.
+A shape can keep more than one rule and have more than one name. A square is a rectangle, a rhombus and a parallelogram. Every rectangle and every rhombus is a parallelogram too.
 
-Symmetry is also an attribute you can check systematically. A rectangle (non-square) has exactly 2 lines of symmetry — the horizontal midline and the vertical midline. A square has 4. An equilateral triangle has 3. A scalene triangle has 0. Checking symmetry by asking "could I fold this so both halves match?" gives you a precise test that works for any shape, familiar or unfamiliar. The ability to classify by attributes — not just name — is what lets you handle shapes you've never seen before.
+Think of a clue game. Which clues leave only the square? '4 equal sides' is not enough, because a leaning rhombus fits. '4 right angles' is not enough, because a long rectangle fits. '4 right angles and 2 pairs of parallel sides' sounds like more, but every rectangle has both.
+
+'4 equal sides and 4 right angles' is enough. So is 'a rhombus with a right angle'. When one corner of a rhombus is right, all four are.
+
+To test a clue, try to draw another shape that fits it. If you can, the clue is not enough. A 4-sided shape can have exactly 2 right angles and one slanting side. It is not a square.
+
+On a fold line, the two halves match. A long rectangle has 2, through the middles of opposite sides. A leaning rhombus has 2, from corner to corner. A square has 4, both kinds. A triangle with 3 equal sides has 3. With only 2 equal sides it has 1, and with no equal sides it has 0.
+
+A leaning parallelogram with long and short sides has no fold lines. A corner-to-corner cut gives equal halves, but they do not match when folded.
+
+Try it: which shape has 4 equal sides but no right angle? Answer: a rhombus that is not a square.

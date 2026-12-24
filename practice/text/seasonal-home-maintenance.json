@@ -1,0 +1,147 @@
+{
+ "title": "Home care through the year",
+ "intro": "Your child is learning when each home care job is due, because weather puts the same strain on a home each year. Alarms and filters are checked every month, and roofs are looked at from the ground.",
+ "errors": {
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Read it aloud and ask what it does or what could go wrong."
+  },
+  "does-too-much": {
+   "means": "Your child may want to help or to save money, or may not know the danger.",
+   "next": "Ask, \"What is the worst thing that could happen here, and who is trained for it?\""
+  },
+  "waits-too-long": {
+   "means": "Your child may not know how fast this gets worse.",
+   "next": "Ask, \"What is happening during each minute you wait?\""
+  },
+  "stays-in-danger": {
+   "means": "Your child may not see yet who could get hurt.",
+   "next": "Ask, \"Who could get hurt here, and what moves them away from the danger?\""
+  },
+  "more-is-better": {
+   "means": "Your child may think more always works better.",
+   "next": "Ask, \"What could a hard blow do to the pipe?\""
+  },
+  "blames-one-cause": {
+   "means": "Your child may not know that systems affect each other.",
+   "next": "Ask, \"What else could make the same sign?\""
+  },
+  "old-rule": {
+   "means": "Your child has probably heard this rule often.",
+   "next": "Look at the label or the page for this very case."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Look at a picture together and ask what it does."
+  }
+ },
+ "tasks": {
+  "when-is-it-due": {
+   "title": "When is it due?",
+   "about": "This checks whether your child can put tasks at the right time."
+  },
+  "winter-trouble": {
+   "title": "Winter trouble",
+   "about": "This checks whether your child can name the cause or first step in winter trouble."
+  },
+  "look-up-from-the-ground": {
+   "title": "Inspect the drawing",
+   "materials": "Paper and a pencil.",
+   "setup": "It is {time}. Draw a house from outside with roof, chimney, gutter, downspout, a tree and a wall vent. Put in these faults: {look}.",
+   "say": "Say, \"You are the inspector. What is wrong? What could it do to the house or to people?\" Then ask, \"Who does something about it?\" The answer: {act}. Ask, \"Why does nobody climb up to look?\" A camera sees enough from the ground, and falls are the main danger.",
+   "watch": [
+    {
+     "see": "Finds every fault and says what comes of it.",
+     "means": "Your child may see how weather works on a house.",
+     "next": "Ask, \"Which one cannot wait?\""
+    },
+    {
+     "see": "Sends somebody up a ladder.",
+     "means": "This is very common.",
+     "next": "Say, \"The roof is a job for trained people.\""
+    },
+    {
+     "see": "Finds only the big one.",
+     "means": "The eye stops at the first find.",
+     "next": "Go from the top of the drawing to the ground."
+    }
+   ],
+   "safety": "This is paper only. Outside, keep well away from ice, loose gutters and any wire that hangs or lies, and tell a grown-up."
+  },
+  "one-season-job": {
+   "title": "A job in the right order",
+   "materials": "Paper slips and a pencil.",
+   "setup": "A grown-up in a story does this job: {job}. Write each step on a slip: {steps}. That is the right order. Mix the slips.",
+   "say": "Say, \"The slips fell down. Put them in order for the grown-up.\" Then ask, \"What goes wrong if this is left out: {step}?\" The answer: {why}. Ask, \"In which season is it due?\"",
+   "watch": [
+    {
+     "see": "Gives a reason for the order.",
+     "means": "Your child may be picturing the job.",
+     "next": "Ask, \"Which two steps could change places?\""
+    },
+    {
+     "see": "Starts with the last step.",
+     "means": "It is the one that looks like the job.",
+     "next": "Ask, \"What must be ready before that?\""
+    },
+    {
+     "see": "Wants to do the real job.",
+     "means": "Your child wants to help.",
+     "next": "Say, \"A grown-up does it. You write the date in the log.\""
+    }
+   ],
+   "safety": "This is paper only. A grown-up does the real job."
+  },
+  "a-calendar-for-this-home": {
+   "title": "A calendar for this home",
+   "materials": "Paper with twelve boxes, or a phone calendar, and colored pencils.",
+   "setup": "Make a year for {home}. In the southern half of the world, winter is in June, July and August.",
+   "say": "Fill in things for every month and things for once a year. Ideas: {ideas}. Put no more than two tasks in a box. Ask, \"Who does this one: a grown-up here, someone we call, or the landlord?\" Mark it. Hang it up and set one reminder. A child may draw a small picture for each month.",
+   "watch": [
+    {
+     "see": "Every box is full.",
+     "means": "This is a keen start.",
+     "next": "Strike half, and choose what keeps people safe first."
+    },
+    {
+     "see": "Everything is in spring and fall.",
+     "means": "Many lists do this.",
+     "next": "Spread it out. Ask, \"Which jobs do not care about weather?\""
+    },
+    {
+     "see": "Jobs that others do are marked.",
+     "means": "You know your own limits.",
+     "next": "Add the phone number beside each."
+    },
+    {
+     "see": "The finished calendar gets put away.",
+     "means": "This is natural.",
+     "next": "Ask, \"Where will you see it next month?\""
+    }
+   ],
+   "safety": "Paper only. For roof, gas, chimney and high gutters, write the name of someone trained."
+  }
+ },
+ "lines": {
+  "time": "A grown-up plans the year. When does this job belong on the calendar? Tap one. Then tap the check mark.",
+  "time.frost": "This has to be ready when the cold comes. A grown-up does it while it is still mild.",
+  "time.heat": "Hot weather is when you need it. A grown-up gets it ready before.",
+  "time.month": "This can fail at any time of year. So it is checked all year round.",
+  "winter.dam": "What is the main cause? Tap one. Then tap the check mark.",
+  "winter.dam.why": "Warmth from inside melts snow higher up, and it freezes at the cold edge. Sealing and insulating the attic cures it.",
+  "winter.ice": "What do you do? Tap one. Then tap the check mark.",
+  "winter.ice.why": "Ice and a wet roof throw people off, and hacking breaks shingles. Ice can fall on whoever is below. Trained people have the gear.",
+  "winter.gen": "Where does it stand? Tap one. Then tap the check mark.",
+  "winter.gen.why": "The exhaust kills in minutes and has no smell. Open doors do not help.",
+  "winter.grill": "What do you say? Tap one. Then tap the check mark.",
+  "winter.grill.why": "Burning charcoal gives off carbon monoxide. It is for outdoors only.",
+  "winter.pipe": "What helps? Tap one. Then tap the check mark.",
+  "winter.pipe.why": "Slow warmth is safe: a grown-up uses hot, wet towels. A hair dryer only if floor is dry and nothing drips. Flames can burst pipes.",
+  "winter.vent": "What does a grown-up clear first? Tap one. Then tap the check mark.",
+  "winter.vent.why": "Blocked vents can push carbon monoxide, a poison gas, indoors. A grown-up clears them, and the doorway too.",
+  "winter.away": "What do you leave on? Tap one. Then tap the check mark.",
+  "winter.away.why": "At 55 degrees or more, the pipes stay safe. Off, they can freeze and burst.",
+  "winter.heater": "What is wrong? Tap one. Then tap the check mark.",
+  "winter.heater.why": "Cloth catches fire close to a heater. A grown-up keeps 3 feet clear all round and plugs it into the wall."
+ }
+}

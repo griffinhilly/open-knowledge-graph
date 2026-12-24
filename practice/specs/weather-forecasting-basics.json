@@ -1,0 +1,539 @@
+{
+ "topic": "weather-forecasting-basics",
+ "understand": {
+  "what": "a forecast says what is likely, from measurements and known patterns",
+  "far": "the nearer the day, the surer the forecast: about 90 of 100 right for five days ahead, only about half for ten days",
+  "percent": "70 percent chance of rain: on 10 days like this, about 7 bring rain at your place",
+  "use": "what you do depends on the chance and on how bad it would be to be wrong"
+ },
+ "can": {
+  "clue": {
+   "claim": "recognize",
+   "does": "tells a useful weather clue from one that says nothing"
+  },
+  "means": {
+   "claim": "explain",
+   "does": "reads a forecast for what it says and does not say"
+  },
+  "slips": {
+   "claim": "explain",
+   "does": "finds out by drawing slips what a chance of rain means"
+  },
+  "score": {
+   "claim": "explain",
+   "does": "tests real forecasts for near and far days"
+  },
+  "decide": {
+   "claim": "transfer",
+   "does": "decides what to do from a chance and from what is at stake"
+  }
+ },
+ "errors": {
+  "any-sign-will-do": {
+   "looks": "takes something that has nothing to do with the weather as a sign",
+   "suggests": "it came true once, and that sticks",
+   "next": "ask: how could that change the clouds?"
+  },
+  "misses-a-real-clue": {
+   "looks": "turns down a clue that forecasters really use",
+   "suggests": "may not know yet how it is linked to the weather",
+   "next": "ask: what does that tell about the air right now?"
+  },
+  "percent-is-how-long": {
+   "looks": "reads the percent as how long or how hard it rains, or how much land gets wet",
+   "suggests": "a percent of something is usually a share of it",
+   "next": "draw ten boxes for ten days like this and color the rainy ones"
+  },
+  "forecast-is-a-promise": {
+   "looks": "takes a forecast as certain",
+   "suggests": "it is said by experts",
+   "next": "ask: what does the word chance do in that sentence?"
+  },
+  "wrong-once-wrong-always": {
+   "looks": "thinks a miss shows that forecasts are just guesses",
+   "suggests": "misses are remembered, hits are not",
+   "next": "keep score for ten days"
+  },
+  "slips-in-the-sum": {
+   "looks": "uses the speed but gets the time wrong",
+   "suggests": "may have guessed, or slipped in the sum",
+   "next": "ask: how far does the rain get in one hour? and in two?"
+  }
+ },
+ "lines": {
+  "weather-clue": "does this help to tell tomorrow's weather?",
+  "weather-clue.yes": "a real clue: it tells what the air is doing now or what it did before",
+  "weather-clue.no": "no clue: it has no link to what the air will do",
+  "weather-clue.r1": "the wind carries the clouds toward you",
+  "weather-clue.r2": "fast falling pressure often means that wind and rain are on the way",
+  "weather-clue.r3": "radar shows where rain falls now and which way it moves",
+  "weather-clue.r4": "high streaks of ice cloud often come ahead of a change",
+  "weather-clue.r5": "from space you can see clouds long before they arrive",
+  "weather-clue.r6": "in Europe or North America air from the north is mostly colder",
+  "weather-clue.r7": "upwind means where your wind comes from, so its weather is on the way to you",
+  "weather-clue.r8": "damp air is what clouds and rain are made from",
+  "weather-clue.r9": "if nothing changes, tomorrow is often like today",
+  "weather-clue.r10": "computers work out what the measured air will do next",
+  "weather-clue.r11": "clouds do not know about cars; we only remember the times when rain came",
+  "weather-clue.r12": "plans do not move air",
+  "weather-clue.r13": "a game cannot change the air",
+  "weather-clue.r14": "one day a year ago says almost nothing about one day now",
+  "weather-clue.r15": "the air does not follow our week",
+  "weather-clue.r16": "a dream comes from what is in your head, not from the air",
+  "weather-clue.r17": "rain on such days is simply remembered longer",
+  "weather-clue.r18": "a story says nothing about the real sky",
+  "weather-clue.r19": "socks and clouds have nothing to do with each other",
+  "weather-clue.r20": "always is not true of any day; ask what the sky is doing now",
+  "forecast-means.seventy": "what does that mean?",
+  "forecast-means.seventy.why": "it is the chance of rain at a place, not how long or how much",
+  "forecast-means.dry": "was the forecast bad?",
+  "forecast-means.dry.why": "to judge a forecast you need many days, not one",
+  "forecast-means.days": "which would you trust more?",
+  "forecast-means.days.why": "small changes in the air grow from day to day; ten days ahead, a forecast is right only about half the time",
+  "forecast-means.update": "what should you use?",
+  "forecast-means.update.why": "each day brings new measurements, and Saturday is closer",
+  "forecast-means.hard": "on which day will more water fall?",
+  "forecast-means.hard.why": "a high chance can be a light drizzle; a low chance can be one heavy shower",
+  "forecast-means.radar": "when may it reach you?",
+  "forecast-means.radar.why": "40 miles at 20 miles an hour take 2 hours; rain can also fade or turn on the way",
+  "forecast-means.sea": "how do forecasters see them?",
+  "forecast-means.sea.why": "satellites look down on the whole Earth, also on the open sea",
+  "forecast-means.zero": "can that be a real forecast?",
+  "forecast-means.zero.why": "for the next few hours, careful eyes can do well",
+  "forecast-means.trip": "what is wise?",
+  "forecast-means.trip.why": "2 in 10 is not rare, and lightning on open water can kill; how bad a miss would be counts too"
+ },
+ "tasks": [
+  {
+   "id": "clue-or-not",
+   "can": "clue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "weather-clue",
+    "groups": {
+     "yes": "a real clue",
+     "no": "no clue"
+    },
+    "items": [
+     {
+      "t": "I see dark clouds come closer with the wind.",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-real-clue"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The air pressure is falling fast.",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-real-clue"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Radar shows rain moving toward the town.",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-real-clue"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Thin, high clouds spread.",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-real-clue"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A satellite sees a band of cloud coming.",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-real-clue"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "At my house the wind now blows from the north.",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-real-clue"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "It is raining upwind.",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-real-clue"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "My window is open, and the air feels very damp.",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-real-clue"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "We had three dry days, and the air is the same.",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-real-clue"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A computer worked with new measurements.",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-real-clue"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "I washed the car today, and now it shines.",
+      "g": "no",
+      "e": {
+       "yes": "any-sign-will-do"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "We have planned a picnic with all our cousins.",
+      "g": "no",
+      "e": {
+       "yes": "any-sign-will-do"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The home team won the game.",
+      "g": "no",
+      "e": {
+       "yes": "any-sign-will-do"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "It rained on this date last year.",
+      "g": "no",
+      "e": {
+       "yes": "any-sign-will-do"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "It is a Monday.",
+      "g": "no",
+      "e": {
+       "yes": "any-sign-will-do"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "I dreamed of deep snow last night.",
+      "g": "no",
+      "e": {
+       "yes": "any-sign-will-do"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "I forgot my umbrella.",
+      "g": "no",
+      "e": {
+       "yes": "any-sign-will-do"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The moon looked very pretty in a story I read.",
+      "g": "no",
+      "e": {
+       "yes": "any-sign-will-do"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The lucky socks are in the wash.",
+      "g": "no",
+      "e": {
+       "yes": "any-sign-will-do"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Somebody on the bus said it always rains here.",
+      "g": "no",
+      "e": {
+       "yes": "any-sign-will-do"
+      },
+      "w": "r20"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-does-the-forecast-mean",
+   "can": "means",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "forecast-means",
+    "items": [
+     {
+      "id": "seventy",
+      "show": "The forecast for your town says: 70 percent chance of rain tomorrow.",
+      "a": "On 10 such days, about 7 have rain here.",
+      "no": {
+       "It will rain for 70 percent of the day.": "percent-is-how-long",
+       "70 percent of the town will get wet.": "percent-is-how-long"
+      }
+     },
+     {
+      "id": "dry",
+      "show": "The forecast said 80 percent chance of rain. It stayed dry.",
+      "a": "Not for sure: 2 in 10 such days stay dry.",
+      "no": {
+       "Yes, 80 percent means it must rain.": "forecast-is-a-promise",
+       "Not at all: it was about how long.": "percent-is-how-long"
+      }
+     },
+     {
+      "id": "days",
+      "show": "A forecast for tomorrow and one for ten days ahead both say sun.",
+      "a": "The one for tomorrow",
+      "no": {
+       "The one for ten days ahead": "forecast-is-a-promise",
+       "Both the same, as both say sun": "forecast-is-a-promise"
+      }
+     },
+     {
+      "id": "update",
+      "show": "On Monday the forecast for Saturday was rain. On Friday it says dry.",
+      "a": "Friday's, as it knows more",
+      "no": {
+       "Monday's, as it came first": "forecast-is-a-promise",
+       "Neither, since they disagree": "wrong-once-wrong-always"
+      }
+     },
+     {
+      "id": "hard",
+      "show": "Monday: 90 percent chance of rain. Tuesday: 30 percent.",
+      "a": "The percent does not tell.",
+      "no": {
+       "On Monday, three times as much": "percent-is-how-long",
+       "Monday, as it rains longer": "percent-is-how-long"
+      }
+     },
+     {
+      "id": "radar",
+      "show": "Radar shows rain 40 miles west. It moves east at 20 miles an hour. You live right in its way.",
+      "a": "In about two hours",
+      "no": {
+       "In about twenty hours": "slips-in-the-sum",
+       "In about ten minutes": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "sea",
+      "show": "Weather stations stand mostly on land. Storms often form over the sea.",
+      "a": "With pictures from satellites",
+      "no": {
+       "They wait until ships sink.": "misses-a-real-clue",
+       "Nobody can, so they guess.": "wrong-once-wrong-always"
+      }
+     },
+     {
+      "id": "zero",
+      "show": "A grandmother looks at the sky, feels the wind and says: rain by evening. She has no computer.",
+      "a": "Yes, clouds and wind are good clues.",
+      "no": {
+       "No, only machines can do that.": "misses-a-real-clue",
+       "Yes, grandmothers are always right.": "any-sign-will-do"
+      }
+     },
+     {
+      "id": "trip",
+      "show": "A 20 percent chance of thunderstorms. You plan a day in a small boat with a grown-up.",
+      "a": "Stay near a building, or pick another day.",
+      "no": {
+       "Go: 20 percent means it cannot happen.": "forecast-is-a-promise",
+       "Stay home all week: storms will surely come.": "forecast-is-a-promise"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "ten-slips",
+   "can": "slips",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "7",
+      "m": "3",
+      "say": "70 percent chance of rain"
+     },
+     {
+      "n": "2",
+      "m": "8",
+      "say": "20 percent chance of rain"
+     },
+     {
+      "n": "5",
+      "m": "5",
+      "say": "50 percent chance of rain"
+     }
+    ]
+   },
+   "materials": "ten equal slips of paper | a bag or a hat | paper and pencil",
+   "setup": "write rain on {n} slips and dry on {m} | mix them in the bag",
+   "ask": "say: the forecast is {say}. each slip is one day | ask before: if we draw ten times and put the slip back each time, how many rainy days will we get? | draw ten times, write each one down | ask: did it come out just as the forecast said? was the forecast wrong? | then draw ten more and add them up | usual result: near the number, seldom exactly it; more draws come closer",
+   "watch": [
+    {
+     "see": "says one dry day does not make the forecast wrong",
+     "means": "has understood what a chance is",
+     "next": "ask: how many days would you need to test a real forecaster?"
+    },
+    {
+     "see": "expects exactly {n} rainy days",
+     "means": "a percent looks like a promise",
+     "next": "draw another ten and compare the two rounds"
+    },
+    {
+     "see": "says after some dry slips that rain is due",
+     "means": "a very common idea, also about dice",
+     "next": "ask: does the bag remember what we drew?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "score-the-forecast",
+   "can": "score",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "far": "five days ahead"
+     },
+     {
+      "far": "seven days ahead"
+     }
+    ]
+   },
+   "materials": "a weather page or app that a grown-up opens, for your own town | a table on paper with three columns: forecast for tomorrow, forecast for {far}, what came",
+   "setup": "every day for two weeks, at the same time, write down both forecasts: dry or rain, and the highest temperature",
+   "ask": "ask before: which of the two will be right more often? why? | on each day write what really came | at the end count the hits for each | usual result: tomorrow's forecast wins; two weeks are few, so the score can surprise you | ask: how far off was the temperature, on average? | ask: if you were a farmer, for which plans would you use each one?",
+   "watch": [
+    {
+     "see": "counts hits and misses for both",
+     "means": "tests fairly",
+     "next": "ask: would the guess \"same as today\" have done as well?"
+    },
+    {
+     "see": "one miss, and forecasts are nonsense",
+     "means": "misses stand out",
+     "next": "read out the whole column, hits too"
+    },
+    {
+     "see": "some days are missing",
+     "means": "it happens",
+     "next": "leave the box empty; do not fill it in later from memory"
+    }
+   ],
+   "safety": "a grown-up opens the page; give a town, not your address | looking at the sky: never look at the sun, also not through cloud or sunglasses"
+  },
+  {
+   "id": "would-you-go",
+   "can": "decide",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "plan": "a walk to the library, 40 percent chance of light rain",
+      "good": "go, with a raincoat: getting a bit wet does no harm",
+      "twist": "what if you carry a paper model for school?"
+     },
+     {
+      "plan": "a swim in the lake, 30 percent chance of thunderstorms",
+      "good": "choose another day, or stay close to a building and leave the water at the first thunder or dark tower of cloud",
+      "twist": "what if it were 30 percent for light rain and no thunder?"
+     },
+     {
+      "plan": "a birthday party in the park next Saturday, ten days ahead, forecast sunny",
+      "good": "plan it, but have a second plan: ten days ahead, forecasts are right only about half the time",
+      "twist": "when would you look again? (two days before, and on the day)"
+     },
+     {
+      "plan": "washing to dry on a line, 60 percent chance of rain",
+      "good": "dry it inside, or hang it where you can bring it in fast",
+      "twist": "what if the same chance were for a farmer's hay?"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "read the plan as if it were yours",
+   "ask": "say: here is the plan: {plan} | ask: do you go, change it, or drop it? why? | a fair answer: {good} | other answers are fine with a good reason | then ask: {twist} | ask: which matters more here, the chance or what could go wrong?",
+   "watch": [
+    {
+     "see": "weighs the chance and the harm",
+     "means": "decides as sailors and farmers do",
+     "next": "ask for a plan where even 10 percent is too much"
+    },
+    {
+     "see": "looks only at the number",
+     "means": "the number is easy to see",
+     "next": "ask: what is the worst that could happen?"
+    },
+    {
+     "see": "says it will be all right",
+     "means": "hope is not a forecast",
+     "next": "ask: and if it is not? what then?"
+    }
+   ],
+   "safety": "a talk only | thunder or lightning: go in at once, into a building or a closed car with a metal roof, and wait until 30 minutes after the last thunder; never under a tree; indoors stay away from windows, doors, taps, bath and plugged-in things"
+  }
+ ],
+ "left_out": {
+  "using your own record to guess": "covered by weather-patterns",
+  "which tool measures what": "covered by measuring-weather",
+  "tornado and flood alerts": "covered by severe-weather-storms-and-tornadoes"
+ },
+ "sources": [
+  "https://www.nesdis.noaa.gov/about/k-12-education/weather-forecasting/how-reliable-are-weather-forecasts",
+  "https://www.weather.gov/lmk/pops",
+  "https://www.weather.gov/safety/lightning-safety-overview"
+ ]
+}

@@ -1,0 +1,639 @@
+{
+ "topic": "phishing-and-scams",
+ "understand": {
+  "pull": "a scam pulls at a feeling: joy, fear, trust, or the wish to keep a promise",
+  "way": "check by your own way: the number you always use, or the person face to face",
+  "looks": "a scam can look perfect; a right name, logo or spelling proves nothing",
+  "tell": "clicked, paid or sent something? tell a trusted grown-up at once: it helps, and it is not your fault",
+  "never": "nobody honest asks for a password, a code, a private picture, gift cards or silence"
+ },
+ "can": {
+  "pull": {
+   "claim": "recognize",
+   "does": "names the pull in a message"
+  },
+  "step": {
+   "claim": "transfer",
+   "does": "chooses the next step, also after a mistake"
+  },
+  "check": {
+   "claim": "produce",
+   "does": "finds a safe way to check a message"
+  },
+  "after": {
+   "claim": "explain",
+   "does": "makes a plan with a grown-up after something went wrong"
+  },
+  "fool": {
+   "claim": "explain",
+   "does": "says why anybody can be fooled"
+  }
+ },
+ "errors": {
+  "mixes-the-pulls": {
+   "looks": "names another pull",
+   "suggests": "a real message can use two at once",
+   "next": "ask: what do I feel when I read it: joy, fear, trust, or that I must be silent?"
+  },
+  "uses-their-way": {
+   "looks": "would answer, or use the link or number in the message",
+   "suggests": "it is right there",
+   "next": "ask: how would you reach this person without the message?"
+  },
+  "looks-prove-it": {
+   "looks": "trusts the logo, the name or the good spelling",
+   "suggests": "in the past false ones often looked bad",
+   "next": "say: a picture of a badge is not a badge"
+  },
+  "keeps-it-secret": {
+   "looks": "would say nothing",
+   "suggests": "may feel ashamed or fear trouble",
+   "next": "say: telling helps, today or later; you are not in trouble"
+  },
+  "pays-to-end-it": {
+   "looks": "would pay or do it once more",
+   "suggests": "it feels like the quickest way out",
+   "next": "say: it rarely ends there; a grown-up helps to stop it"
+  },
+  "sees-traps-everywhere": {
+   "looks": "takes an ordinary message for a scam",
+   "suggests": "caution is good",
+   "next": "ask: does it want a secret, money, hurry or silence?"
+  },
+  "another-guess": {
+   "looks": "picks something that does not help",
+   "suggests": "may be a guess",
+   "next": "read it again together"
+  }
+ },
+ "lines": {
+  "pull": "how does this message pull at you?",
+  "pull.gift": "it holds out something nice, so that you do not ask what it costs",
+  "pull.fright": "it frightens you, so that you act before you think",
+  "pull.hush": "it keeps you away from the people who would help you; tell a grown-up at once",
+  "pull.mask": "it pretends to be somebody you trust; ask this person in another way",
+  "next.number": "how do you find out whether it is Grandpa?",
+  "next.number.why": "the old number is one you know; whoever wrote can answer anything",
+  "next.perfect": "what do logo and spelling prove?",
+  "next.perfect.why": "a logo can be copied, and good spelling is easy; do not use the link, ask a grown-up",
+  "next.pressed": "what now?",
+  "next.pressed.why": "you did well to stop; a grown-up looks whether something was loaded onto the device",
+  "next.typed": "what helps most?",
+  "next.typed.why": "the sooner it is changed on the real site, and everywhere else it was used, the less can happen; Lee is not in trouble",
+  "next.card": "what is the best next step?",
+  "next.card.why": "sometimes the money can be stopped; keep card and receipt; the one who tricked Sam did wrong, not Sam",
+  "next.refund": "what is this?",
+  "next.refund.why": "cheats write again to people who have paid once; nobody honest wants money first",
+  "next.mia": "what do you do?",
+  "next.mia.why": "somebody else may be using her account; she will be glad that you told her",
+  "next.homework": "what do you do?",
+  "next.homework.why": "it comes the usual way, wants no secret, no money and no silence",
+  "next.threat": "what does Kim do?",
+  "next.threat.why": "it is not the fault of Kim; keep the messages; if the first grown-up does not help, tell another; paying rarely ends it",
+  "next.picture": "what does Kim do?",
+  "next.picture.why": "nobody may ask a child for that, not even somebody Kim knows; Kim has done nothing wrong, also if one was already sent; keep the messages; if the first grown-up does not help, tell another"
+ },
+ "tasks": [
+  {
+   "id": "which-pull",
+   "can": "pull",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "pull",
+    "groups": {
+     "gift": "with a gift",
+     "fright": "with fear",
+     "hush": "with silence",
+     "mask": "with a false friend"
+    },
+    "items": [
+     {
+      "t": "You won a bicycle, just pay for sending it",
+      "g": "gift",
+      "e": {
+       "fright": "mixes-the-pulls",
+       "hush": "mixes-the-pulls",
+       "mask": "mixes-the-pulls"
+      }
+     },
+     {
+      "t": "Free coins for your game, sign in here",
+      "g": "gift",
+      "e": {
+       "fright": "mixes-the-pulls",
+       "hush": "mixes-the-pulls",
+       "mask": "mixes-the-pulls"
+      }
+     },
+     {
+      "t": "You are visitor number one million",
+      "g": "gift",
+      "e": {
+       "fright": "mixes-the-pulls",
+       "hush": "mixes-the-pulls",
+       "mask": "mixes-the-pulls"
+      }
+     },
+     {
+      "t": "Send ten dollars and get a hundred back",
+      "g": "gift",
+      "e": {
+       "fright": "mixes-the-pulls",
+       "hush": "mixes-the-pulls",
+       "mask": "mixes-the-pulls"
+      }
+     },
+     {
+      "t": "This phone costs one dollar today",
+      "g": "gift",
+      "e": {
+       "fright": "mixes-the-pulls",
+       "hush": "mixes-the-pulls",
+       "mask": "mixes-the-pulls"
+      }
+     },
+     {
+      "t": "You get a present, only type your address",
+      "g": "gift",
+      "e": {
+       "fright": "mixes-the-pulls",
+       "hush": "mixes-the-pulls",
+       "mask": "mixes-the-pulls"
+      }
+     },
+     {
+      "t": "Your computer is sick, press here",
+      "g": "fright",
+      "e": {
+       "gift": "mixes-the-pulls",
+       "hush": "mixes-the-pulls",
+       "mask": "mixes-the-pulls"
+      }
+     },
+     {
+      "t": "Your account will be closed tonight",
+      "g": "fright",
+      "e": {
+       "gift": "mixes-the-pulls",
+       "hush": "mixes-the-pulls",
+       "mask": "mixes-the-pulls"
+      }
+     },
+     {
+      "t": "Pay the fine today or the police will come",
+      "g": "fright",
+      "e": {
+       "gift": "mixes-the-pulls",
+       "hush": "mixes-the-pulls",
+       "mask": "mixes-the-pulls"
+      }
+     },
+     {
+      "t": "Your parcel goes in the trash unless you pay",
+      "g": "fright",
+      "e": {
+       "gift": "mixes-the-pulls",
+       "hush": "mixes-the-pulls",
+       "mask": "mixes-the-pulls"
+      }
+     },
+     {
+      "t": "Someone is using your account right now",
+      "g": "fright",
+      "e": {
+       "gift": "mixes-the-pulls",
+       "hush": "mixes-the-pulls",
+       "mask": "mixes-the-pulls"
+      }
+     },
+     {
+      "t": "You will lose all your photos in ten minutes",
+      "g": "fright",
+      "e": {
+       "gift": "mixes-the-pulls",
+       "hush": "mixes-the-pulls",
+       "mask": "mixes-the-pulls"
+      }
+     },
+     {
+      "t": "Do not tell your parents that I wrote",
+      "g": "hush",
+      "e": {
+       "gift": "mixes-the-pulls",
+       "fright": "mixes-the-pulls",
+       "mask": "mixes-the-pulls"
+      }
+     },
+     {
+      "t": "This stays between the two of us",
+      "g": "hush",
+      "e": {
+       "gift": "mixes-the-pulls",
+       "fright": "mixes-the-pulls",
+       "mask": "mixes-the-pulls"
+      }
+     },
+     {
+      "t": "Erase this chat when you have read it",
+      "g": "hush",
+      "e": {
+       "gift": "mixes-the-pulls",
+       "fright": "mixes-the-pulls",
+       "mask": "mixes-the-pulls"
+      }
+     },
+     {
+      "t": "If somebody asks, say it is for school",
+      "g": "hush",
+      "e": {
+       "gift": "mixes-the-pulls",
+       "fright": "mixes-the-pulls",
+       "mask": "mixes-the-pulls"
+      }
+     },
+     {
+      "t": "Ask nobody, just do it",
+      "g": "hush",
+      "e": {
+       "gift": "mixes-the-pulls",
+       "fright": "mixes-the-pulls",
+       "mask": "mixes-the-pulls"
+      }
+     },
+     {
+      "t": "Promise me that you will not talk about it",
+      "g": "hush",
+      "e": {
+       "gift": "mixes-the-pulls",
+       "fright": "mixes-the-pulls",
+       "mask": "mixes-the-pulls"
+      }
+     },
+     {
+      "t": "Hi, it is Grandpa, this is my new number",
+      "g": "mask",
+      "e": {
+       "gift": "mixes-the-pulls",
+       "fright": "mixes-the-pulls",
+       "hush": "mixes-the-pulls"
+      }
+     },
+     {
+      "t": "I am in your class, send me your code",
+      "g": "mask",
+      "e": {
+       "gift": "mixes-the-pulls",
+       "fright": "mixes-the-pulls",
+       "hush": "mixes-the-pulls"
+      }
+     },
+     {
+      "t": "Coach here, can you buy me a gift card?",
+      "g": "mask",
+      "e": {
+       "gift": "mixes-the-pulls",
+       "fright": "mixes-the-pulls",
+       "hush": "mixes-the-pulls"
+      }
+     },
+     {
+      "t": "It is Mia! Vote for me with this link",
+      "g": "mask",
+      "e": {
+       "gift": "mixes-the-pulls",
+       "fright": "mixes-the-pulls",
+       "hush": "mixes-the-pulls"
+      }
+     },
+     {
+      "t": "This is your school, what is your password?",
+      "g": "mask",
+      "e": {
+       "gift": "mixes-the-pulls",
+       "fright": "mixes-the-pulls",
+       "hush": "mixes-the-pulls"
+      }
+     },
+     {
+      "t": "Cousin Leo here, I need money for a ticket",
+      "g": "mask",
+      "e": {
+       "gift": "mixes-the-pulls",
+       "fright": "mixes-the-pulls",
+       "hush": "mixes-the-pulls"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-the-next-step",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "next",
+    "items": [
+     {
+      "id": "number",
+      "show": "A message: hi, it is Grandpa, this is my new number. Please send money today.",
+      "a": "with a grown-up, call his old number",
+      "no": {
+       "write back: is it really you?": "uses-their-way",
+       "ask the new number for his birthday": "uses-their-way"
+      }
+     },
+     {
+      "id": "perfect",
+      "show": "A message about an account has the right logo and no spelling mistake. It wants you to sign in by its link.",
+      "a": "nothing",
+      "no": {
+       "that it is real": "looks-prove-it",
+       "that a clever person has checked it before": "looks-prove-it"
+      }
+     },
+     {
+      "id": "pressed",
+      "show": "You pressed a link in a message. A page asks for a password. You have typed nothing.",
+      "a": "close it and tell a grown-up",
+      "no": {
+       "type something false and see what happens": "uses-their-way",
+       "say nothing, since nothing was typed": "keeps-it-secret"
+      }
+     },
+     {
+      "id": "typed",
+      "show": "Lee typed the family password into a page. Now Lee sees that the page was false.",
+      "a": "telling a grown-up right now",
+      "no": {
+       "waiting a week to see if anything happens": "keeps-it-secret",
+       "erasing the message": "keeps-it-secret"
+      }
+     },
+     {
+      "id": "card",
+      "show": "Sam bought a gift card for somebody online and sent them the numbers from the back.",
+      "a": "a grown-up calls the card company at once",
+      "no": {
+       "Sam sends one more, then asks for the money": "pays-to-end-it",
+       "Sam throws the card and the receipt away": "keeps-it-secret"
+      }
+     },
+     {
+      "id": "refund",
+      "show": "Aunt Lin was cheated last month. Now somebody writes: pay a small fee and we get your money back.",
+      "a": "a second scam",
+      "no": {
+       "a helpful office": "uses-their-way",
+       "the first cheat, who is sorry and pays back": "another-guess"
+      }
+     },
+     {
+      "id": "mia",
+      "show": "From the account of your friend Mia comes: look what I found! and a link. Mia never writes like that.",
+      "a": "ask Mia herself, not in this chat",
+      "no": {
+       "open it, Mia is nice": "looks-prove-it",
+       "answer: is that a trick? and wait for the reply": "uses-their-way"
+      }
+     },
+     {
+      "id": "homework",
+      "show": "On the page of your class your teacher writes, as every Monday: bring your red book tomorrow.",
+      "a": "bring the book",
+      "no": {
+       "tell the police": "sees-traps-everywhere",
+       "answer nothing and leave the book at home": "sees-traps-everywhere"
+      }
+     },
+     {
+      "id": "threat",
+      "show": "Somebody online writes to Kim: send me money, or I will show everybody a picture of you.",
+      "a": "pay nothing and tell a grown-up now",
+      "no": {
+       "pay once, so that it ends": "pays-to-end-it",
+       "erase the chat and hope that it stops by itself": "keeps-it-secret"
+      }
+     },
+     {
+      "id": "picture",
+      "show": "Somebody Kim knows only from a game asks for a private picture, and says: it is our secret.",
+      "a": "send nothing, tell a grown-up now",
+      "no": {
+       "send one, or they will be sad": "another-guess",
+       "keep the secret, a promise is a promise": "keeps-it-secret"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "raise-your-hand-at-the-pull",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "Hello! Your parcel could not be delivered. Pay two dollars within an hour, or it goes back. Press here.",
+      "pull": "fear and hurry; two dollars sounds harmless, but the page wants a card number",
+      "way": "ask in the family who is waiting for a parcel; a grown-up looks at the page where it was ordered"
+     },
+     {
+      "text": "Hi, it is your cousin. My phone fell into water, this is my new number. Do not call, the sound is broken. Can you lend me money?",
+      "pull": "a false friend, and a reason why you should not call",
+      "way": "a grown-up calls the old number, or another person in that family"
+     },
+     {
+      "text": "Super player! We choose five children for a secret team. Tell nobody yet, and send us a photo and your address.",
+      "pull": "a gift and silence",
+      "way": "there is nothing to check: do not answer, show it to a grown-up at once"
+     },
+     {
+      "text": "Dear family, the swimming class on Thursday begins at four and not at three. If you have a question, ask us at the pool.",
+      "pull": "none",
+      "way": "it is ordinary; whoever wonders asks at the pool"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you read a made-up message aloud, slowly | learner raises a hand at the word where it begins to pull",
+   "ask": "read: {text} | ask: what did you feel there? | what pulls: {pull} | ask: how could we check that without answering and without its link? | a good way: {way} | then read it once more and leave the pull out: what is left?",
+   "watch": [
+    {
+     "see": "raises the hand at the first word",
+     "means": "may expect a trap each time",
+     "next": "read the ordinary one next"
+    },
+    {
+     "see": "says: I would call back the number in it",
+     "means": "very natural",
+     "next": "ask: who would pick up?"
+    },
+    {
+     "see": "finds the reason for not calling",
+     "means": "sees how the way out is blocked",
+     "next": "ask: which other people could we ask?"
+    },
+    {
+     "see": "gets worried",
+     "means": "it can remind somebody of a real message",
+     "next": "stop, and ask kindly whether something like this has come; no blame"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "made-up messages without names of real companies; nothing is typed, sent or opened | a real message like this: do not answer it and do not erase it; show it to a grown-up"
+  },
+  {
+   "id": "when-it-has-happened",
+   "can": "after",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "pressed a link and typed a password",
+      "plan": "the owner of the account changes it on the real site, and everywhere else it was used; second step on; look whether anything was changed"
+     },
+     {
+      "case": "given the number of the bank card of a parent",
+      "plan": "the parent calls the bank with the number on the card at once and reports it; looks at the last payments"
+     },
+     {
+      "case": "sent gift card numbers to somebody",
+      "plan": "the grown-up calls the company of the card at once, with card and receipt; reports it in the US at ReportFraud.ftc.gov"
+     },
+     {
+      "case": "told somebody online the name of the school, and this person wants to meet",
+      "plan": "nobody goes; no more answers; keep the chat; the grown-up reports the person to the site and the police, then blocks them, and tells the school; 911 if there is danger now; in the US also report.cybertip.org or 1-800-843-5678, day and night"
+     },
+     {
+      "case": "sent somebody a private picture, and this person now threatens to show it",
+      "plan": "no more pictures, no money, no more answers; keep account and messages; do not leave Kim alone with it; nobody copies the picture or sends it on; the grown-up reports the person to the site, then blocks them; in the US report.cybertip.org or 1-800-843-5678, day and night, and 911 if there is danger now; free help to take pictures down without uploading them: takeitdown.ncmec.org"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "for the grown-up: read this card alone first; the last two cases are for you, and for a talk only if you think it fits | a made-up person: Kim has {case} | in other countries: the police, or the child helpline there",
+   "ask": "say to learner: Kim is afraid to tell. what would you say to Kim? | whom could Kim tell? and if this person does not help? | the plan for the grown-up: {plan} | end with: if something like that ever happens to you, come to me, also if you clicked, paid or sent something; you will not be in trouble, and I will help",
+   "watch": [
+    {
+     "see": "says: Kim did something stupid",
+     "means": "many people think so, and that keeps others silent",
+     "next": "say: somebody tricked Kim; the one who tricks does wrong"
+    },
+    {
+     "see": "names two people Kim could tell",
+     "means": "knows a second door if the first is shut",
+     "next": "ask: how could Kim begin the talk?"
+    },
+    {
+     "see": "asks many exact questions",
+     "means": "curious, or it has come close",
+     "next": "answer briefly, and ask: did something make you think of this?"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "says they want to die, or want to hurt themselves",
+     "means": "some young children do say this; it does not always mean what an adult would mean | always taken seriously, also when it seems a joke",
+     "next": "911 or the emergency room now if child has hurt themselves or is in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if child is hard to wake, has a seizure or struggles to breathe | then: stay calm and keep child with you; do not leave child alone | say: I am glad you told me; I will help you | ask once, calmly, in plain words: what do you mean? what made you feel like that? | do not say: you do not mean that | call or text 988 in the US, day or night, for advice as a parent or carer, and call child's doctor today | with child beside you, or with another grown-up's help, put out of reach: all medicines, cleaning products, sharp things, cords, ropes and belts | guns: out of the home if possible; if not, unloaded, locked, bullets locked apart"
+    }
+   ],
+   "safety": "made-up cases; do not press for a story | it has really happened to learner: stop the game, stay calm, thank them for telling, no blame, do the plan now | do not take the device away as a punishment: children who fear that say nothing"
+  },
+  {
+   "id": "who-can-be-fooled",
+   "can": "fool",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "says": "Only stupid people fall for this.",
+      "view": "it works with feelings, and everybody has them; clever people are fooled when they are tired or in a hurry"
+     },
+     {
+      "says": "I would see it by the spelling mistakes.",
+      "view": "many false messages have none"
+     },
+     {
+      "says": "It came from the account of my friend, so it is safe.",
+      "view": "an account can be taken over; ask the friend in another way"
+     },
+     {
+      "says": "I just answer and ask whether they are real.",
+      "view": "they say yes; and now they know that somebody reads there"
+     },
+     {
+      "says": "I always wait a moment and ask somebody at home.",
+      "view": "that is a very good habit; whoever is honest can wait"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you play somebody who says: {says}",
+   "ask": "learner answers with a reason and a small example | one view: {view} | ask: which feeling would work best on you: a gift, fear, trust, or a promise? tell yours first | ask: what is our rule at home when a message wants something quickly?",
+   "watch": [
+    {
+     "see": "agrees that only others are fooled",
+     "means": "it feels safe to think so",
+     "next": "tell of a time when you were nearly fooled"
+    },
+    {
+     "see": "names a feeling of their own",
+     "means": "an honest answer that helps",
+     "next": "make a rule for just that feeling"
+    },
+    {
+     "see": "wants to test others with false messages",
+     "means": "a joke can frighten or cost trust",
+     "next": "say: we do that only with made-up ones, at this table"
+    }
+   ],
+   "safety": "nobody has to tell a story of their own; if one comes, listen and do not blame"
+  }
+ ],
+ "left_out": {
+  "reading web addresses": "internet-safety-basics",
+  "calls from false computer companies": "internet-safety-basics",
+  "looking after accounts": "online-account-management"
+ },
+ "sources": [
+  "https://ojjdp.ojp.gov/publications/sextortion-victim-resource-sheet.pdf",
+  "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams",
+  "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed",
+  "https://consumer.ftc.gov/articles/what-know-about-romance-scams",
+  "https://www.missingkids.org/theissues/sextortion",
+  "https://ncmec.org/netsmartz/onlineenticement",
+  "https://takeitdown.ncmec.org/"
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "title": "Ramps and wedges",
+ "intro": "Your child is learning that a ramp lets you raise a thing with less force over a longer way. A wedge is a ramp that moves: pushed in, it pushes things apart.",
+ "errors": {
+  "ramp-or-wedge": {
+   "means": "Your child may be mixing up a ramp and a wedge, since they have the same shape.",
+   "next": "Ask, \"Does it stay put while things move over it, or does it get pushed in?\""
+  },
+  "sees-no-slope": {
+   "means": "Your child may be missing the slope in a thing people use every day. Things used so often go unnoticed.",
+   "next": "Run a finger along it and ask, \"Is one end thinner or lower?\""
+  },
+  "every-tool-is-one": {
+   "means": "Your child may take any handy tool for a ramp or a wedge, since both make work easier.",
+   "next": "Ask, \"Where is the slope?\""
+  },
+  "machine-saves-work": {
+   "means": "Your child may think the ramp saves work or takes weight away, because it feels easier.",
+   "next": "Ask, \"How far did you push this time?\""
+  },
+  "steep-is-better": {
+   "means": "Your child may think short and steep is easier, since short sounds like less work.",
+   "next": "Try both with a rubber band."
+  },
+  "friction-is-forgotten": {
+   "means": "Your child may be leaving out rubbing, as clean sums leave it out.",
+   "next": "Ask, \"What would a rough board change?\""
+  },
+  "thick-goes-easier": {
+   "means": "Your child may think a thick or blunt wedge goes in more easily, because thick looks strong.",
+   "next": "Press the edge and then the broad side of a ruler into dough."
+  },
+  "divides-or-not": {
+   "means": "Your child may not be sharing the force over the longer way, or may go the wrong way. This step is new.",
+   "next": "Ask, \"Three times as far: is the push bigger or smaller?\""
+  }
+ },
+ "lines": {
+  "inc": "What does it work as? Tap one. Then tap the check mark.",
+  "inc.r": "It is a slope that stays put while something moves up or down on it.",
+  "inc.w": "It is pushed in, and its slanted sides push things apart or hold them.",
+  "inc.n": "It has no slope that does the job.",
+  "ramp.three": "How much force does the ramp need? Tap one. Then tap the check mark.",
+  "ramp.three.why": "The ramp is 3 times as far, so you need a third of the force: 60 ÷ 3.",
+  "ramp.two": "Which one needs less force? Tap one. Then tap the check mark.",
+  "ramp.two.why": "The same lift is spread over a longer way.",
+  "ramp.work": "Who does more work on the box? Tap one. Then tap the check mark.",
+  "ramp.work.why": "Less force times more distance comes to the same.",
+  "ramp.rough": "What does that do to the work, compared with lifting straight up? Tap one. Then tap the check mark.",
+  "ramp.rough.why": "You raise the box, and you also rub against the ramp.",
+  "ramp.weigh": "How heavy is the box there? Tap one. Then tap the check mark.",
+  "ramp.weigh.why": "Gravity pulls on it just as hard. The ramp holds up part of it for you.",
+  "ramp.road": "Why does the road wind round? Tap one. Then tap the check mark.",
+  "ramp.road.why": "It makes a longer, gentler slope. Straight up would be too steep for engines and tires.",
+  "ramp.axe": "Which way does the blade push the wood? Tap one. Then tap the check mark.",
+  "ramp.axe.why": "The slanted sides turn a push down into pushes to the sides.",
+  "ramp.thin": "Which one needs less push? Tap one. Then tap the check mark.",
+  "ramp.thin.why": "The thin one moves the clay less far apart.",
+  "ramp.stop": "What is missing now? Tap one. Then tap the check mark.",
+  "ramp.stop.why": "The slope presses the stop down hard, and friction does the holding.",
+  "ramp.higher": "What happens to the push you need? Tap one. Then tap the check mark.",
+  "ramp.higher.why": "The same length for more height makes a steeper slope.",
+  "ramp.stairs": "Which ramp is best to use? Tap one. Then tap the check mark.",
+  "ramp.stairs.why": "The usual US rule for wheelchair ramps is 12 feet for each foot of height. Shorter ones are too steep and unsafe.",
+  "ramp.dull": "Why is it harder to cut with? Tap one. Then tap the check mark.",
+  "ramp.dull.why": "A broad edge must push more food aside at once."
+ },
+ "tasks": {
+  "ramp-wedge-or-neither": {
+   "title": "Ramp, wedge or neither?",
+   "about": "This checks whether your child can tell ramps, wedges and other things apart."
+  },
+  "force-or-distance": {
+   "title": "Force or distance?",
+   "about": "This checks whether your child can weigh force against distance."
+  },
+  "how-hard-is-the-pull": {
+   "title": "How hard to pull?",
+   "values": {
+    "will the band be longer or shorter than when we lifted?": "\"Will the band be longer or shorter than when we lifted?\"",
+    "first with the stack as it is, then with a stack half as high: what will change?": "\"We try the stack as it is, then half as high. What will change?\"",
+    "first on the bare board, then with a towel on it: what will change?": "\"We try the bare board, then a towel on it. What will change?\""
+   },
+   "materials": "A stiff board at least three times as long as the stack is high, a stack of books, one thick rubber band and a ruler. A toy truck that rolls easily, with a load taped in, heavy enough to stretch the band clearly.",
+   "setup": "Hook the band to the front of the load. Make a stack and lay the board on it.",
+   "say": "First hang the load from the band and measure the band: that is lifting. Now use the board. Ask before, {q} Your child pulls the load slowly up, and you measure the band while it moves. Usual result: {r}. Ask, \"What did we pay for the easier pull?\" Measure both ways to the same height.",
+   "watch": [
+    {
+     "see": "Says less pull, but farther.",
+     "means": "Your child has the trade.",
+     "next": "Ask, \"What if the board were ten times as long?\""
+    },
+    {
+     "see": "Says the load got lighter.",
+     "means": "It feels like that.",
+     "next": "Hang it from the band again and ask, \"Did it change?\""
+    },
+    {
+     "see": "Sees hardly any difference between two slopes.",
+     "means": "The slopes are too alike, or there is much rubbing.",
+     "next": "Use a much flatter one and a much steeper one."
+    },
+    {
+     "see": "The band jumps about.",
+     "means": "It was pulled in jerks.",
+     "next": "Pull slowly, straight along the board, and read the band in the middle of the pull."
+    }
+   ],
+   "safety": "Keep rubber bands away from every face and eye. You put them on and take them off, and put them away after. Use a load the band can hold without stretching to more than twice its length. Keep it low over the table, and keep feet away. Small things are a choking risk for a child under 3 or one who mouths things."
+  },
+  "thin-edge-thick-edge": {
+   "title": "Thin edge, thick edge",
+   "materials": "Playdough from a shop, or dough that was cooked, and a plastic board. Also {tools}.",
+   "setup": "Roll a log as thick as two thumbs.",
+   "say": "Ask before, \"Which one goes through more easily? Which one pushes the dough farther apart?\" Press each straight down, slowly, with no sawing. Usual result: {r}. Ask, \"Which way did you push? Which way did the dough go?\" Then ask, \"Where are the wedges in your mouth?\"",
+   "watch": [
+    {
+     "see": "Says the push went down and the dough went sideways.",
+     "means": "Your child sees what a wedge does.",
+     "next": "Ask, \"What would a log do that cannot squash?\" It splits."
+    },
+    {
+     "see": "Says the thin one is sharper.",
+     "means": "That is right.",
+     "next": "Ask, \"What does sharp mean? Look at the edge from the side.\""
+    },
+    {
+     "see": "The dough only squashes.",
+     "means": "The dough is too soft, or the log too thick.",
+     "next": "Cool the dough a little or roll it thinner."
+    }
+   ],
+   "safety": "Use nothing sharp: no real knife. Never use dough made with raw flour. It is not for eating, and many kinds contain wheat, so check for allergy. Keep it from pets."
+  },
+  "plan-the-ramp": {
+   "title": "Plan the ramp",
+   "materials": "Paper, a pencil and a ruler. Books and a board to try it small, if you want.",
+   "setup": "The job: {job}.",
+   "say": "Say, \"Draw a ramp for it from the side. How long is it, how steep, and what is it made of?\" Ask, \"What is good about yours, and what does it cost?\" Things to think of: {think}. Then ask, \"Make it twice as long. What gets better, and what gets worse?\"",
+   "watch": [
+    {
+     "see": "Weighs less force against more room or more way.",
+     "means": "Your child has the trade in a real use.",
+     "next": "Ask, \"When would you choose the steep one?\""
+    },
+    {
+     "see": "Makes it as short as it can be.",
+     "means": "That saves room and forgets the push.",
+     "next": "Ask, \"Would you like to be the one who pushes?\""
+    },
+    {
+     "see": "Thinks of rain, brakes or edges.",
+     "means": "Your child thinks like a builder.",
+     "next": "Ask, \"Who might use it that you have not thought of?\""
+    }
+   ],
+   "safety": "Draw it and build it small. Do not load or ride a real ramp for this."
+  }
+ }
+}

@@ -26,55 +26,66 @@ status: draft
 # Comfort Objects and Routines
 
 ## Core Idea
-A comfort object — like a favorite blanket, stuffed animal, or special toy — can help you feel safe and calm. Routines, like a bedtime story or a morning song, also help you feel secure because you know what to expect. These are tools that help your body and mind feel steady.
+A comfort object is something a person likes to have near when tired, sad or in a new place, such as a blanket or a soft toy. Some children have one and many do not, and both are ordinary. A routine is a few things done in much the same order, such as a story and then a song at bedtime. Knowing what comes next can help a person feel more at ease. A comfort object or a routine may help or not, and a feeling may stay.
 
 ## How It's Best Learned
-Invite children to bring a comfort object from home and share what makes it special. Talk about daily routines and how knowing what comes next helps us feel safe. Create a simple classroom routine chart with pictures so children can see the plan for the day.
+1. Keep a few steps the same each day, such as wash, story, song, bed. Regular bedtime routines go together with better sleep.
+2. Once your child knows the steps, stop before the next one and ask, "What do we do now?" Stop only where it is safe to wait: no running water, your child not in or near a bath, the street door shut, nothing hot in reach.
+3. Tell your child about a change before it comes, and say what stays the same.
+4. Let your child have the comfort thing when they want it. Never take it away as a punishment, never use it as a prize and never laugh at it. Your child decides who may hold it. Nobody touches it unless your child says yes.
+5. Play that a toy has lost its blanket. What could help until it is back? Keep the play cloth away from faces and necks. Skip this game if your child has just lost their own comfort thing.
+6. Make up a small goodbye together: one move, one word, and one thing your child chooses. Do it the same way each time. Ask before any touch; your child may always choose a move without touch. Tell the truth about when you will be back, and do not slip away.
+
+A comfort thing should have no cord, ribbon, button battery or part that could come off. Mend or put away a torn one. Nothing goes round a neck, and no long strap. A baby under 12 months sleeps with nothing soft in the crib: no toy, blanket or pillow. If an older child lays a toy or blanket beside a baby, take it out.
+
+If your child is upset by a change, say, "You wanted it the old way," and keep one small step the same. If the comfort thing is gone, do not say it was only a toy. Look for it together, offer something else and stay near. If your child has no comfort thing, there is nothing to fix.
 
 ## Common Misconceptions
-- Thinking that needing a comfort object means you are a baby; many people of all ages have things that help them feel calm.
-- Believing routines have to be exactly the same every single time; small changes are normal and OK.
-- Assuming that everyone finds comfort in the same things; some children like soft things, others like music or movement.
+- Your child says, or has heard, that only babies have a comfort thing. Say, "People of any age may have something they like to hold."
+- Your child thinks something is wrong with having none. Say, "Many people have none, and that is fine."
+- Your child thinks one changed step spoils the whole evening. Say what is still the same, and do that step first.
+- Your child gives their own favorite toy to a sad friend, sure that it will help. That is kind. Help your child ask the friend what they would like.
+- A grown-up may think a child must give up a comfort thing by some age. No date is right for all.
 
 ## Questions
 
 ```yaml
 - question: "What is a comfort object?"
   type: multiple-choice
-  options: ["Something you have to have", "Something like a favorite blanket or stuffed animal that helps you feel safe and calm", "A toy you play with all day", "Something that makes you feel upset"]
+  options: ["A rule that everyone has to follow", "Something you like to have near when sad", "The newest toy in a store", "Something that makes you upset"]
   answer: 1
-  explanation: "A comfort object is something special that helps your body and mind feel calm and safe. It might be soft, or warm, or something special that you love."
+  explanation: "A comfort object may help a person feel calmer or safer. It can be soft, or not. Some people have one and some do not."
 
 - question: "If you need a comfort object, it means you are a baby."
   type: true-false
   answer: false
-  explanation: "This is not true. Many people of all ages have things that help them feel calm — even grown-ups! Comfort objects are for everyone."
+  explanation: "This is not true. Many people of all ages have things that help them feel calm — even grown-ups! People of any age may have one, and many people have none."
 
 - question: "What is a routine?"
   type: multiple-choice
-  options: ["Things that change every day", "Things you do in the same order, like a bedtime story or morning song", "Something you do just sometimes", "None of these"]
+  options: ["Things that change every day", "Things you do in the same order", "Something you do just sometimes", "None of these"]
   answer: 1
-  explanation: "A routine is a set of things you do in the same order. Knowing what comes next helps you feel safe because you know what to expect."
+  explanation: "A routine is a few things done in the same order. Knowing what comes next can help a person feel more at ease."
 
 - question: "Routines have to be exactly the same every single time."
   type: true-false
   answer: false
-  explanation: "This is not true. Small changes are normal and okay. The routine does not have to be perfect — it just needs to help you feel safe and calm."
+  explanation: "This is not true. Small changes are normal and okay. The routine does not have to be perfect — it can change a little and still be your routine."
 
-- question: "What is a comfort object or routine that helps YOU feel safe?"
+- question: "Is there a thing or a routine you like to have when you are tired or sad?"
   type: short-answer
-  answer: "My stuffed animal, my blanket, my bedtime story, or singing a morning song"
-  explanation: "Good answers name something real that brings you comfort. Different things comfort different people, and that is perfect."
+  answer: "Any answer, such as a blanket, a story, a song, a person or a place; or nothing"
+  explanation: "There is no right answer, and you may keep it private. People like different things."
 ```
 
 ## Explainer
 
-A **comfort object** is something special — like a favorite blanket, stuffed animal, or special toy — that helps you feel safe and calm. When you hold your comfort object, something wonderful happens inside your body. Your heart slows down. Your breathing becomes calmer. You feel like everything is going to be okay. Comfort objects are powerful tools.
+A **comfort object** is something special, such as a favorite blanket or soft toy. You may like to hold it when you are tired, sad or in a new place. It may help you feel calmer. It may also not help today, and that is fine. Some children have one, and some do not.
 
-**Routines** are also very comforting. A routine is doing things in the same order, like a bedtime story or a morning song or a special handshake. When you know what comes next, your body relaxes because there are no surprises. **Knowing what to expect helps you feel secure.** Your brain says "I know this. I know what comes next. I am safe." And that calm feeling spreads through your whole body.
+A **routine** is doing things in the same order, such as a bedtime story and then a song, or a special goodbye. You can tell what comes next. Many people like that. It can make a busy day or a new place easier.
 
-Here is something important: **needing a comfort object does NOT mean you are a baby.** Many people of all ages have things that help them feel calm. Your big sister might have a favorite sweatshirt. Your dad might have a special coffee mug. Even grown-ups have things that comfort them. There is nothing babyish about knowing what helps you feel better.
+Here is something important: **needing a comfort object does NOT mean you are a baby.** Many people of all ages have things that help them feel calm. Your big sister might have a favorite sweatshirt. A grown-up you know might have a special coffee mug. Even grown-ups have things that comfort them. There is nothing babyish about knowing what helps you feel better.
 
-Another wonderful truth: **everyone finds comfort in different things.** Some children love soft, cuddly things. Other children like music, or movement, or being rocked. Some children like their favorite colors or their special blanket. There is no one right way to be comfortable. **What works for you is what matters.**
+People find comfort in **different things**, and some have no special thing at all. Some children love soft, cuddly things. Other children like music, or movement, or being rocked. Some children like their favorite colors or their special blanket. There is no one right way to be comfortable. **You may like one thing today and another tomorrow, or none.**
 
-And here is one more beautiful thing: **routines do not have to be exactly perfect.** Sometimes you might not have the exact same bedtime story. Sometimes your morning song might be a little different. Small changes are normal and okay. The important thing is that you know roughly what to expect. That knowing keeps you feeling safe and calm inside.
+Routines **need not be the same every time.** The story may be another one, or the song a little different. Small changes are ordinary. A grown-up can tell you before something changes, and what will stay the same. You may be sad or cross about a change.

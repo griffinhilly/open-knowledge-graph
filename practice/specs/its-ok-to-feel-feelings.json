@@ -1,0 +1,350 @@
+{
+ "topic": "its-ok-to-feel-feelings",
+ "understand": {
+  "what": "having a feeling is ok, every kind, also one that feels bad or that others do not have",
+  "do": "what a person does can hurt someone, and that may need to stop; the feeling is still allowed",
+  "hide": "some people hide a feeling; nobody has to tell, and nobody has to hide",
+  "words": "don't cry, you're fine, big kids are not scared: these can tell a child that a feeling is wrong"
+ },
+ "can": {
+  "answer": {
+   "claim": "transfer",
+   "does": "finds something kind to say or do in place of: stop feeling that"
+  },
+  "allowed": {
+   "claim": "explain",
+   "does": "tells a worried toy that a feeling does not make it bad"
+  },
+  "sort": {
+   "claim": "recognize",
+   "does": "tells a feeling from an action that hurts"
+  },
+  "hidden": {
+   "claim": "explain",
+   "does": "sees that a toy may feel something it does not show"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "has own feeling met with company"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "what-else-could-mo-say",
+   "can": "answer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "Pip's cup broke, and Pip cries",
+      "told": "don't cry, it is only a cup"
+     },
+     {
+      "event": "Pip hides from a buzzing fly",
+      "told": "you are too big to be scared"
+     },
+     {
+      "event": "Pip lost a game and stamps a foot",
+      "told": "don't be such a bad loser"
+     },
+     {
+      "event": "Pip got a present and does not like it",
+      "told": "you should be happy"
+     }
+    ]
+   },
+   "materials": "two toys, Pip and Mo",
+   "setup": "act out: {event} | Mo says: {told}",
+   "ask": "ask: how might that be for Pip, to hear that? | then: what could Mo say or do instead? show me | could be: that was hard; do you want a hug?; I will sit with you",
+   "watch": [
+    {
+     "see": "gives Mo something kind to say or do",
+     "means": "knows company can help more than telling off",
+     "next": "ask Pip: is that better?"
+    },
+    {
+     "see": "says what Mo said is right",
+     "means": "may have heard it often | it is often meant kindly",
+     "next": "let Pip answer: but I do feel it"
+    },
+    {
+     "see": "fixes the problem",
+     "means": "often a help too",
+     "next": "say: good; and what could Mo say while you fix it?"
+    },
+    {
+     "see": "makes Pip feel better at once",
+     "means": "would like it so",
+     "next": "let Pip still feel it a little, and have company"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "am-i-bad",
+   "can": "allowed",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "secret": "I am cross with the new baby"
+     },
+     {
+      "secret": "I am scared of the swings, and nobody else is"
+     },
+     {
+      "secret": "I was glad when my friend went home"
+     },
+     {
+      "secret": "I am jealous of Mo's new shoes"
+     }
+    ]
+   },
+   "materials": "a toy as Lulu",
+   "setup": "Lulu whispers: {secret} | Lulu asks: am I bad for feeling that?",
+   "ask": "ask: what would you tell Lulu? | answer: no, a feeling does not make you bad; you can tell someone | then: who could Lulu tell? what might help?",
+   "watch": [
+    {
+     "see": "tells Lulu it is ok",
+     "means": "knows that a feeling is allowed",
+     "next": "ask: what could Lulu do that is kind to Lulu and to others?"
+    },
+    {
+     "see": "says: yes, bad",
+     "means": "may think some feelings are wrong, or mean the thing Lulu might do",
+     "next": "say: Lulu has hurt nobody; Lulu only feels it"
+    },
+    {
+     "see": "tells Lulu to feel something else",
+     "means": "feelings do not change on order",
+     "next": "let Lulu try: I tried, and it is still there"
+    },
+    {
+     "see": "says: me too",
+     "means": "this touches something of own",
+     "next": "listen; say: I am glad you told me"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "leave out the baby row's story if it is sore at home right now | stop when child wants"
+  },
+  {
+   "id": "which-one-has-to-stop",
+   "can": "sort",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "feel": "angry",
+      "hurts": "kicks Mo",
+      "safe": "says: I am angry!"
+     },
+     {
+      "feel": "scared",
+      "hurts": "pushes Lulu over to get away",
+      "safe": "holds on to a grown-up"
+     },
+     {
+      "feel": "sad",
+      "hurts": "tears up Mo's picture",
+      "safe": "cries on a cushion"
+     },
+     {
+      "feel": "excited",
+      "hurts": "squeezes the cat too hard",
+      "safe": "jumps up and down on the rug"
+     },
+     {
+      "feel": "jealous",
+      "hurts": "breaks Lulu's new toy",
+      "safe": "says: I want one too"
+     }
+    ]
+   },
+   "materials": "a toy as Pip | three cups or blocks in a row",
+   "setup": "tell three things about Pip and touch a cup for each, in mixed order | Pip feels {feel} | Pip {hurts} | Pip {safe}",
+   "ask": "ask: which one hurts somebody or breaks something? take that cup away | answer: Pip {hurts} | then: the feeling cup stays; Pip may feel {feel} | put the places in a new order each time",
+   "watch": [
+    {
+     "see": "takes the hurting one",
+     "means": "tells a feeling from an act",
+     "next": "ask: what could Pip do in its place?"
+    },
+    {
+     "see": "takes the feeling",
+     "means": "may think the feeling is the trouble",
+     "next": "say: does feeling {feel} hurt anybody? act out both"
+    },
+    {
+     "see": "takes the safe one",
+     "means": "may not like it, or lost the place",
+     "next": "act out all three again, slowly"
+    },
+    {
+     "see": "takes all three",
+     "means": "taking is fun, or all sound bad",
+     "next": "put them back; ask who got hurt, and by what"
+    }
+   ],
+   "safety": "pretend only | plastic cups"
+  },
+  {
+   "id": "lulu-says-i-am-fine",
+   "can": "hidden",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "everybody else got picked for the game first",
+      "maybe": "left out, sad or cross"
+     },
+     {
+      "event": "Lulu fell in front of everybody",
+      "maybe": "sore, or shy because all look"
+     },
+     {
+      "event": "Lulu's grown-up just left for the day",
+      "maybe": "sad, worried or missing someone"
+     },
+     {
+      "event": "Lulu's friend got the prize",
+      "maybe": "jealous, sad, and glad for the friend as well"
+     }
+    ]
+   },
+   "materials": "two toys, Lulu and Mo",
+   "setup": "act out: {event} | Mo asks: are you ok? | Lulu smiles and says: I am fine",
+   "ask": "ask: what might be going on inside Lulu? | could be: {maybe}; or Lulu is really fine | then: what could Mo do that is kind? | could be: say you can tell me later; stay near; ask if Lulu wants to play",
+   "watch": [
+    {
+     "see": "says Lulu may feel something and not show it",
+     "means": "knows that a face does not tell all",
+     "next": "ask: why might Lulu not say it?"
+    },
+    {
+     "see": "says Lulu is fine",
+     "means": "may be true | Lulu said so",
+     "next": "say: could be; what if there is something else too?"
+    },
+    {
+     "see": "wants Mo to make Lulu tell",
+     "means": "wants to help",
+     "next": "say: Lulu can choose; how can Mo let Lulu know that Mo will listen?"
+    },
+    {
+     "see": "says this happens to child too",
+     "means": "wants to tell you",
+     "next": "listen; no need to ask for more"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "stop when child wants"
+  },
+  {
+   "id": "room-for-yours",
+   "can": "own",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "moment": "the banana broke in two",
+      "say": "it broke, and you wanted it whole"
+     },
+     {
+      "moment": "it is time to turn off a show",
+      "say": "it is over, and you wanted more"
+     },
+     {
+      "moment": "a friend cannot come after all",
+      "say": "you were waiting for your friend, and now it is off"
+     },
+     {
+      "moment": "your child falls and is scared but not hurt",
+      "say": "that was a bump; I am here"
+     }
+    ]
+   },
+   "materials": "yourself",
+   "setup": "a small real moment: {moment} | get down low",
+   "ask": "say what happened and stay: {say} | then be quiet for a bit | no: you are fine, no: stop crying, no cheering up at once | if somebody could get hurt, stop the act kindly: I will not let you hit; you can be cross",
+   "watch": [
+    {
+     "see": "cries more, then leans on you",
+     "means": "may feel safe to let it show",
+     "next": "stay; no hurry"
+    },
+    {
+     "see": "says it is something else",
+     "means": "child knows best",
+     "next": "say: oh, it is that; thank you for telling me"
+    },
+    {
+     "see": "wants to be left alone",
+     "means": "needs space",
+     "next": "say: I am over here"
+    },
+    {
+     "see": "goes back to play quickly",
+     "means": "it was small, or it passed",
+     "next": "let it be"
+    },
+    {
+     "see": "is upset most days, or often says: I am bad",
+     "means": "worth a word with someone who knows children's health",
+     "next": "talk to child's doctor"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no score | never tell child what child feels; say what you see"
+  }
+ ],
+ "left_out": {
+  "what Pip could do in place of hitting": "feeling-angry and happy-sad-angry-scared have it",
+  "all feelings are good": "some feel bad; they are allowed all the same",
+  "scoring what child says own feelings are": "marking a feeling right or wrong can teach hiding it",
+  "any screen task": "same reason"
+ }
+}

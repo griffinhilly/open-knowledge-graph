@@ -25,10 +25,22 @@ status: validated
 Children create patterns with two alternating elements (red-blue-red-blue or clap-stomp-clap-stomp). AB patterns are the simplest repeating patterns and develop pattern thinking.
 
 ## How It's Best Learned
-Use two colors of blocks or beads. Act out patterns with movements. Extend prepared AB patterns with blocks or paper shapes.
+Gather 4 or 5 each of two or three things that differ in more than color, such as spoons, cups and socks. Small objects are a choking risk under 3 or for a child who mouths things, so use large ones.
+
+1. Build a row together. You put a spoon, your child puts a cup, back and forth. Read the row aloud.
+2. Let your child choose two kinds and make a row alone, read it aloud and say what would come next.
+3. Make a row with one slip, such as two spoons together, for your child to find and mend.
+4. Try a pattern in two sounds, with your child as leader while you join in.
+5. Look for two things that take turns, such as stripes in two colors, or left foot and right foot.
+6. For something harder, set the pattern in a ring around a plate. It joins up only with the same number of each kind.
+
+If your child is stuck, go back to taking turns, one thing each. Read the row from the start before each new thing.
 
 ## Common Misconceptions
-Creating a different pattern instead of repeating AB. Adding elements randomly rather than maintaining the pattern rule.
+- Your child puts the same kind down twice and may lose the rule as the row grows. Read the row aloud from the start and listen for the place.
+- Your child uses three kinds in the same order each time. That is a longer pattern and is fine. Say it aloud, then try with two.
+- Your child sorts, putting all the spoons and then all the cups. That is a different good idea. Take turns placing one each.
+- Your child changes the pattern partway and may have had a new idea. Ask your child to read the row and say where it changed.
 
 ## Questions
 
@@ -48,12 +60,12 @@ Creating a different pattern instead of repeating AB. Adding elements randomly r
   options:
     - "Yes — it mostly alternates, so it counts"
     - "Yes — it uses shapes, which AB patterns can use"
-    - "No — a true AB pattern uses exactly two alternating items; this uses three different shapes"
+    - "No — an AB pattern has only two items; this has three"
     - "No — AB patterns must use colors, not shapes"
   answer: 2
-  explanation: "An AB pattern requires exactly two items that alternate without exception. Maya's sequence introduces 'triangle' as a third element, breaking the rule. 'Mostly alternating' is not a pattern — a pattern is defined by a rule that holds every time, not most of the time. The items can be anything (colors, shapes, sounds), but there must be exactly two of them, strictly alternating."
+  explanation: "An AB pattern requires exactly two items that alternate without exception. Maya's sequence introduces 'triangle' as a third element, breaking the rule. An AB pattern keeps its rule every time, not most of the time. This row could be the start of a different, longer pattern. The items can be anything (colors, shapes, sounds), but there must be exactly two of them, strictly alternating."
 
-- question: "Red-blue-red-blue and clap-stomp-clap-stomp are different patterns because they use different items."
+- question: "Red-blue-red-blue and clap-stomp-clap-stomp are different kinds of pattern because they use different items."
   type: true-false
   answer: false
   explanation: "Both sequences follow the same underlying rule: two things, alternating, repeating. The specific items (colors vs. movements) don't define the pattern type — the rule does. This is a key insight: the same AB pattern can show up in completely different forms. Recognizing that different-looking things share the same rule is early mathematical abstraction."
@@ -77,4 +89,4 @@ The key idea is that a pattern is about what comes *next* being *predictable*. I
 
 To create your own AB pattern, pick two different things — two colors of beads, two body movements, two sounds — and take turns with them, repeating. The hardest part at first is staying consistent: once you pick your two items, only those two, and they must always alternate. A common slip is adding a third item or repeating one item twice. If your pattern is circle-square-circle-square and you accidentally place circle-circle, the pattern rule has been broken. Notice it, name it, fix it — that self-correction is the same mathematical reasoning you'll use to check your work for the rest of your life.
 
-AB patterns also live in the world around you — stripes on clothing, the black and white keys of a piano, alternating floor tiles, the beat in simple songs. Once you start noticing AB patterns, you see them everywhere. And recognizing that two very different-looking things (one in colors, one in sounds) can share the same underlying AB rule is your first experience with mathematical abstraction: the idea that the same pattern can show up in many different forms.
+AB patterns also live in the world around you — stripes in two colors, fence posts and gaps, light and dark floor tiles, left foot and right foot when you walk. Once you start noticing AB patterns, you see them everywhere. And recognizing that two very different-looking things (one in colors, one in sounds) can share the same underlying AB rule is your first experience with mathematical abstraction: the idea that the same pattern can show up in many different forms.

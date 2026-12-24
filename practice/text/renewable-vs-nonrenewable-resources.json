@@ -1,0 +1,161 @@
+{
+ "title": "Renewable and nonrenewable resources",
+ "intro": "Your child is learning to ask how fast something comes back, and how fast we use it.",
+ "errors": {
+  "calls-flowing-things-limited": {
+   "means": "Your child may think of a tank that gets empty.",
+   "next": "Ask, \"Does the sun shine less tomorrow because we dried the laundry today?\""
+  },
+  "does-not-see-it-renew": {
+   "means": "Your child may not think of planting, growing or rain.",
+   "next": "Ask, \"What would have to happen for more of it to come?\""
+  },
+  "goes-by-the-name": {
+   "means": "A word such as natural or clean can mislead, and \"natural gas\" misleads many people.",
+   "next": "Ask, \"Where does it come from? How long did it take?\""
+  },
+  "mixes-recycled-and-renewable": {
+   "means": "Both have to do with using again, so your child may mix them up.",
+   "next": "Ask, \"Does the ore grow back, or do we use the same metal again?\""
+  },
+  "takes-electricity-for-a-source": {
+   "means": "It comes out of the wall, so your child may think it is found in nature.",
+   "next": "Ask, \"What turns the machine that makes it?\""
+  },
+  "thinks-it-grows-back": {
+   "means": "Natural things seem to renew themselves to your child.",
+   "next": "Say, \"It took millions of years. We use it up in hundreds.\""
+  },
+  "thinks-it-never-runs-out": {
+   "means": "There seems to be so much of it.",
+   "next": "Ask, \"How long does it take to grow back? How fast do we take it?\""
+  }
+ },
+ "tasks": {
+  "does-it-come-back": {
+   "title": "Does it come back",
+   "about": "This checks whether your child can sort resources by how they come back."
+  },
+  "think-in-rates": {
+   "title": "Think in rates",
+   "about": "This checks whether your child can reason with rates, names and recycling."
+  },
+  "the-lake-with-twenty-fish": {
+   "title": "The lake with twenty fish",
+   "materials": "Twenty-four dry beans, buttons or paper fish, a bowl for the lake, and pencil and paper.",
+   "setup": "Put 20 in the lake. The rule: each year the fisher takes some. Then for every 4 that are left, 1 young one is added. Parts of 4 do not count, and there is room for 20 and no more.",
+   "say": "\"You are the fisher. In this village people want {take} fish each year.\" \"How long will that go well? Write down your guess.\" Play it year by year and write the number. Result: {res}. \"Fish are renewable. So why can they run out?\" (What counts is how fast they are taken and how fast they come back.) Then ask, \"{next}\"",
+   "watch": [
+    {
+     "see": "Says it depends on how much is taken.",
+     "means": "Your child has the main idea of the topic.",
+     "next": "Ask, \"Where else is it like that?\" (Wood, groundwater, soil.)"
+    },
+    {
+     "see": "Blames the fisher.",
+     "means": "People needed the food.",
+     "next": "Ask, \"What could the village eat, or do, in the meantime?\""
+    },
+    {
+     "see": "The numbers do not fit.",
+     "means": "Often there is a young one too many or too few.",
+     "next": "Count the groups of 4 out loud, after the catch."
+    },
+    {
+     "see": "Wants to change the rules.",
+     "means": "This is very good.",
+     "next": "Change one thing: young ones for every 3, or two fishers who do not talk to each other."
+    }
+   ],
+   "safety": "Beans and buttons are a choking risk for a child under 3 or one who mouths things. A bean in the nose or ear swells when damp: do not poke or rinse, and get medical help at once. Count them back into the box.",
+   "values": {
+    "what is the largest catch that can go on for ever here? (4)": "What is the largest catch that can go on for ever here? (4)",
+    "when would you have noticed the trouble? (early: 18 looks like nearly nothing lost)": "When would you have noticed the trouble? (Early on, though 18 looks like nearly nothing lost.)",
+    "how could the lake get well again? (stop for some years, or take very few)": "How could the lake get well again? (Stop for some years, or take very few.)"
+   }
+  },
+  "where-did-this-come-from": {
+   "title": "Where did this come from",
+   "materials": "You need {thing}, and paper and pencil.",
+   "setup": "Put it on the table. Draw an arrow backward from it: what was it before? And before that?",
+   "say": "\"What is it made of? Where was that before anybody made it into this?\" Answer: {path}. \"Does that come back? How fast?\" Answer: {kind}. \"What else was needed to make it?\" (Power, water, a truck.) \"What could happen to it after us?\" For example: {life}.",
+   "watch": [
+    {
+     "see": "Goes back to a plant, an animal or the ground.",
+     "means": "Your child sees that all things come from somewhere.",
+     "next": "Ask, \"Can you find one thing in this room that comes from none of these?\""
+    },
+    {
+     "see": "Stops at the shop.",
+     "means": "The shop is where things seem to begin.",
+     "next": "Ask, \"And who brought it to the shop? Out of what?\""
+    },
+    {
+     "see": "Calls one thing bad.",
+     "means": "There are often two sides.",
+     "next": "Ask, \"What would we use in its place, and where would that come from?\""
+    },
+    {
+     "see": "Asks for a fact that you do not know.",
+     "means": "Many paths are long.",
+     "next": "Write it down as a question, and look it up together."
+    }
+   ],
+   "safety": "You hold any glass. Use nothing sharp."
+  },
+  "power-for-an-island": {
+   "title": "Power for an island",
+   "materials": "Paper and pencils.",
+   "setup": "Draw the island. It is {isle}. 500 people live there. Until now a ship brings diesel fuel for a generator.",
+   "say": "\"The people ask you where their power should come from. You may mix sources. What would you build? What speaks for it, what against it?\" One good idea: {good}. The other side: {but}. For diesel: it works day and night and is there already, but the fuel is bought and brought, makes smoke and does not come back. \"What do they do on a day when your source gives nothing?\" \"Who on the island might disagree? What would they say?\"",
+   "watch": [
+    {
+     "see": "Names a good side and a bad side.",
+     "means": "Your child weighs, and does not only cheer.",
+     "next": "Ask, \"Which side counts most for you, and why?\""
+    },
+    {
+     "see": "Chooses one source for everything.",
+     "means": "This is simple and clear.",
+     "next": "Ask, \"What happens at night, or when there is no wind?\""
+    },
+    {
+     "see": "Chooses the diesel.",
+     "means": "It is a possible choice, with reasons.",
+     "next": "Ask, \"What is your plan for the year when the fuel costs twice as much?\""
+    },
+    {
+     "see": "Says it is renewable, so no problem.",
+     "means": "Your child may take the word for a promise.",
+     "next": "Ask, \"What is a turbine made of? Where does it stand?\""
+    }
+   ],
+   "safety": "This is a drawing game only, with no work with real electricity."
+  }
+ },
+ "lines": {
+  "resource-kind": "Does it come back when we use it? Tap one. Then tap the check mark.",
+  "resource-kind.flows": "Using it today leaves just as much for tomorrow. This is renewable.",
+  "resource-kind.grows": "Living things must grow, and water must refill. Taken too fast, it runs out.",
+  "resource-kind.fixed": "It was made in the Earth over millions of years or more. This is nonrenewable.",
+  "resource-kind.ore": "The ore does not grow back. The metal can be melted and used again and again.",
+  "resource-why.forest": "What happens in the long run? Tap one. Then tap the check mark.",
+  "resource-why.forest.why": "Renewable means it can come back, not that it always does. 50 more go than come.",
+  "resource-why.gas-name": "What is true about it? Tap one. Then tap the check mark.",
+  "resource-why.gas-name.why": "Natural only says that it was found in nature. Coal and oil are natural too.",
+  "resource-why.can": "What about the metal ore? Tap one. Then tap the check mark.",
+  "resource-why.can.why": "Recycling uses the same metal again, so less has to be dug out.",
+  "resource-why.burned": "What is true about that fuel now? Tap one. Then tap the check mark.",
+  "resource-why.burned.why": "Burning turns it into gases and heat. Metal can be used again, burned fuel cannot.",
+  "resource-why.plug": "What should one ask next? Tap one. Then tap the check mark.",
+  "resource-why.plug.why": "Electricity is made from something: wind, sun, water, coal, gas or uranium.",
+  "resource-why.wind-mill": "What about the wind for tomorrow? Tap one. Then tap the check mark.",
+  "resource-why.wind-mill.why": "The sun warms the Earth unevenly every day, and that moves the air.",
+  "resource-why.well": "What happens to the well? Tap one. Then tap the check mark.",
+  "resource-why.well.why": "Three times as much goes out as comes in.",
+  "resource-why.coal-new": "What about new coal for our grandchildren? Tap one. Then tap the check mark.",
+  "resource-why.coal-new.why": "Coal needs swamps, deep burial, heat, pressure and a very long time.",
+  "resource-why.plastic": "What is it? Tap one. Then tap the check mark.",
+  "resource-why.plastic.why": "Most plastic is made from fossil material. Some is made from plants."
+ }
+}

@@ -21,61 +21,82 @@ status: draft
 # Different Points of View
 
 ## Core Idea
-Different people can look at the same situation and see it in very different ways. This is not because one person is right and the other is wrong -- it is because everyone brings their own experiences, feelings, and knowledge to what they see. Understanding that other people have different points of view is one of the most important thinking skills you can develop. It helps you be a better friend, a fairer decision-maker, and a wiser thinker.
+People can see the same thing in different ways. There are three common causes: they stand in different places, they know different things, or they want or like different things. Often each is right from where they are: from one side it is a 6, from the other a 9. But not every difference is like that. How many eggs are in a box can be counted, and then somebody is mistaken. To understand why somebody thinks or acts in some way is not the same as to agree. A reason can explain why somebody hurt another person. It does not make it all right.
 
 ## How It's Best Learned
-Read a short story and then retell it from different characters' perspectives. Act out a playground disagreement and have students take turns being each person involved. Use optical illusions or ambiguous pictures (like the duck-rabbit) to show that the same thing can genuinely look different to different people.
+1. Write a large 6 on paper, lay it on the table and sit across from somebody. What does each of you read?
+2. Put a cup and a book on the table. Draw what the other person sees, then change seats and look.
+3. One of you packs a box and the other does not look. Who is surprised?
+4. It rains. Who is glad, and who is not?
+5. Take a quarrel from a book, or make one up. Tell it as the first person, saying "I", then as the other.
+6. A telling is fair if that person would say: yes, that is how it was for me.
+7. What somebody thinks is a guess until you ask: is it that you...?
+8. Can the quarrel be counted, measured or looked up? Then do that.
+9. If somebody was hurt, help them first. The reasons can wait.
+
+If somebody hurts or scares you, touches you in a way you do not want, or asks you to keep a secret about it, tell a grown-up you trust. Go on telling until one helps. It is not your fault, and you need no proof.
+
+Stuck? Begin with: I only wanted...
 
 ## Common Misconceptions
-- That if someone sees things differently, they must be wrong -- two people can both have valid but different perspectives.
-- That understanding someone's point of view means you have to agree with it -- you can understand without agreeing.
-- That your own point of view is the "normal" one and everyone else's is unusual -- everyone thinks their own view is normal.
+- We see it differently, so you think one of us must be wrong. Ask where each one stands, what each one knows and what each one wants.
+- You think everybody has a point of view, so nobody can be wrong. 7 + 5 is 12, whatever anybody feels.
+- You think to understand is to agree. Say: I see why you think so, and I think something else.
+- You think you know what the other person thinks. Ask.
+- There was a reason, so you say it was all right. Being angry is allowed. Hurting somebody is not.
+- You think whoever was hurt has to understand the other one first. No: they get help first.
 
 ## Questions
 
 ```yaml
-- question: "Why do different people sometimes see the same situation differently?"
+- question: "Lea reads a 6 on the floor. Tom, across from her, reads a 9. Why?"
   type: multiple-choice
   options:
-    - "Because some people are smarter than others"
-    - "Because everyone brings their own experiences, feelings, and knowledge to what they see"
-    - "Because some people are not paying attention"
-    - "Because only one person can be right"
+    - "Tom cannot read yet."
+    - "They stand on different sides."
+    - "One of them is joking."
+    - "The number changes all the time."
   answer: 1
-  explanation: "People's backgrounds, experiences, and feelings shape how they see the world. Two people can look at the same situation and honestly see different things, without either being wrong."
+  explanation: "Nothing on the floor has changed. Change places, and you see what the other one saw."
 
-- question: "Understanding someone's point of view means you have to agree with them."
+- question: "Leo was angry because his tower fell. That makes it all right that he hit Sam."
   type: true-false
   answer: false
-  explanation: "You can understand why someone thinks what they think without agreeing with their conclusion. Understanding a perspective and accepting it are two different things."
+  explanation: "The reason explains why it happened. It does not make it all right. Everybody may be angry, nobody may hurt somebody. Sam gets help first."
 
-- question: "Two friends see a kid trip and fall. One laughs, the other runs to help. What best explains the difference?"
+- question: "Ana says: 'There are 12 eggs in the box.' Ben says: 'There are 10.' What is the best thing to do?"
   type: multiple-choice
   options:
-    - "One friend is a bad person and the other is a good person"
-    - "They have different experiences and perspectives -- one might have been laughed at before and knows how it feels"
-    - "Only one of them actually saw what happened"
-    - "The friend who laughed does not have any feelings"
-  answer: 1
-  explanation: "People react differently based on their own experiences and perspectives. Someone who has been in a similar situation may respond with more empathy, while others may react without thinking about how it feels."
+    - "Agree that both are right"
+    - "Let the older one decide"
+    - "Open the box and count"
+    - "Take a number in between"
+  answer: 2
+  explanation: "This can be counted, so it is not a matter of point of view. Whether eggs taste good would be one."
 
-- question: "Everyone thinks their own point of view is the 'normal' one."
+- question: "You can understand why somebody thinks something and still think otherwise."
   type: true-false
   answer: true
-  explanation: "This is a natural human tendency. We all see the world from inside our own head, so our perspective feels like the default. Recognizing this is the first step to understanding other viewpoints."
+  explanation: "You can say: I see why you want the window open, and I am still cold. Then you can look for a way together."
 
-- question: "Think of a disagreement you have seen or been part of. Describe both sides -- what did each person think, and why might they have seen it that way?"
+- question: "In a story, Ida turns the music up and Tom turns it off. Tell it once as Ida and once as Tom."
   type: short-answer
-  answer: "A good answer describes a specific disagreement and explains both perspectives with genuine understanding. For example: 'My sister wanted to watch her show, and I wanted to play a game. She thought it was her turn because she had waited all morning. I thought it was my turn because I had less screen time that week. Both of us had a reason.'"
-  explanation: "A strong answer shows the ability to fairly represent both sides of a disagreement, demonstrating perspective-taking without declaring one side the winner."
+  answer: "For example: Ida: I was practicing my dance and needed the music. Tom: I was doing my homework and could not think. Neither of them knew what the other was doing."
+  explanation: "A fair telling is one that the person would agree with. Then ask what each could have asked the other."
 ```
 
 ## Explainer
 
-Have you ever had an argument with a friend where you were both absolutely sure you were right? That happens all the time, and here is why: each of you was seeing the situation from your own **point of view**. Your point of view is shaped by everything you have experienced, everything you know, and everything you feel. It is like looking at a mountain from different sides -- the mountain is the same, but it looks completely different depending on where you are standing.
+A number lies on the floor. Lea reads a 6. Tom, across from her, reads a 9. Both read well. They just stand in different places.
 
-This is not just about arguments. **Every single person you meet sees the world a little differently from you.** Your teacher sees the classroom differently from how you see it. Your parent sees bedtime differently from how you see it. A kid who just moved to your school sees the playground differently from someone who has been there for years. None of these people are seeing it "wrong" -- they are seeing it from where they stand.
+A point of view can come from where you are, from what you know, or from what you like or want. Ana laughs at a box because she packed it. Ben wonders what is so funny. Tell him, and the difference is gone. When it rains, one person is glad for the garden and another is sad about a game. Both know the same, and no one is mistaken.
 
-Here is the really powerful part: **you can learn to see things from other people's points of view**, even when you disagree with them. This is called **perspective-taking**, and it is one of the most valuable skills a person can have. It does not mean you have to change your mind. It means you try to understand why someone else thinks what they think. When you do this, something amazing happens: your own understanding gets bigger. You start seeing parts of the situation you missed before.
+How do you find out? Ask: is it because you...? Your guess may be wrong. When you quarrel, try telling the other side first, until the other person says: yes, that is it. You may still go on thinking what you think. To understand is not to agree.
 
-The next time you disagree with someone, try this: before you explain why you are right, try to explain their side first. Say, "I think you believe X because of Y -- is that right?" You might be surprised at how much that changes the conversation. Understanding different points of view does not make you weaker. It makes you wiser.
+Points of view have two limits. First, some things can be counted, measured or looked up. The bus left at 4:00, or it did not.
+
+Second, there is hurting. Somebody may have been angry, tired or sad when they hurt another person. That explains it. It does not allow it. If you were the one who was hurt, you do not have to understand that person.
+
+If somebody hurts or scares you, touches you in a way you do not want, or asks you to keep a secret about it, tell a grown-up you trust. Go on telling until one helps. It is not your fault, and you need no proof.
+
+Try it: put a cup and a book on the table and draw them from the other side.

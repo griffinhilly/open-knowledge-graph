@@ -1,0 +1,17 @@
+{
+ "id": "square-identification",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Yes — it still has four equal sides and four right-angle corners, so it is a square\"",
+   "new": "    - \"Yes — turning it does not change its sides or corners\"",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"A shape with two long sides and two shorter sides, and four right-angle corners\"",
+   "new": "    - \"A shape with two long, two short sides and four right-angle corners\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

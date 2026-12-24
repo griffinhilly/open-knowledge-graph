@@ -1,0 +1,255 @@
+{
+ "topic": "patterns-in-art",
+ "understand": {
+  "unit": "in a repeating pattern the same part comes back in the same order",
+  "turn": "one shape alone can make a pattern, by turning it, or by size or space",
+  "sheet": "rows under rows make a new pattern: how each row starts changes the whole sheet",
+  "missing": "if you know the rule, you can tell what is hidden"
+ },
+ "can": {
+  "turn": {
+   "claim": "produce",
+   "does": "makes a repeating border from one kind of thing by changing how it lies"
+  },
+  "hidden": {
+   "claim": "explain",
+   "does": "tells what is under a cover in a printed pattern, and how they know"
+  },
+  "sheet": {
+   "claim": "explain",
+   "does": "finds out what happens when the next row starts differently"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "makes up a part and repeats it to fill a space"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "one-shape-two-ways",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "paper triangles, all one size and color",
+      "a": "point up",
+      "b": "point down"
+     },
+     {
+      "thing": "spoons",
+      "a": "handle toward you",
+      "b": "handle away"
+     },
+     {
+      "thing": "paper strips, all one size and color",
+      "a": "standing",
+      "b": "lying"
+     },
+     {
+      "thing": "plastic cups",
+      "a": "open end up",
+      "b": "open end down"
+     }
+    ]
+   },
+   "materials": "8 of the same thing: {thing}",
+   "setup": "lay four along the edge of a table: {a}, {b}, {a}, {b} | spares beside them",
+   "ask": "say it along the row together: {a}, {b}, {a}, {b} | ask: can you carry it on along the edge? | then ask: they are all the same thing, so what is changing? | answer: how each one lies",
+   "watch": [
+    {
+     "see": "carries on and says or shows the turn",
+     "means": "may see that turning makes the pattern",
+     "next": "ask: can you make a different one with the same things?"
+    },
+    {
+     "see": "lays them all the same way",
+     "means": "may see that the things are the same and not see the turning",
+     "next": "touch each one and say how it lies"
+    },
+    {
+     "see": "turns them, not in order",
+     "means": "may enjoy turning; the order is not there yet",
+     "next": "say it aloud and lay one each, in turns"
+    },
+    {
+     "see": "turns a piece some third way",
+     "means": "may be mixing up, or starting a longer pattern",
+     "next": "ask: read me your row"
+    }
+   ],
+   "safety": "small pieces: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "under-my-hand",
+   "can": "hidden",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "a striped or checked piece of clothing",
+      "a tiled floor or wall",
+      "a knitted sock or a patterned blanket",
+      "wrapping paper or a printed kitchen towel"
+     ]
+    }
+   },
+   "materials": "{thing} | your hand or a piece of paper as a cover",
+   "setup": "look first and find the part that comes again and again | then cover one place in the middle, with the pattern showing all round it",
+   "ask": "ask: what is under here? how do you know? | child tells, points to one like it or draws it | then look",
+   "watch": [
+    {
+     "see": "tells what is there and points to the same part elsewhere",
+     "means": "may be using the rule",
+     "next": "cover a bigger piece"
+    },
+    {
+     "see": "names one thing from it, not the right one",
+     "means": "may know what is in the pattern but not the order",
+     "next": "run a finger along the row and say each part aloud, up to the cover"
+    },
+    {
+     "see": "says I cannot see it",
+     "means": "true; the question is about working it out",
+     "next": "lift the cover, look, and cover the next one"
+    },
+    {
+     "see": "finds a place where the pattern goes wrong or is cut off",
+     "means": "a sharp find; seams and edges do that",
+     "next": "ask: what should be there?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-next-row",
+   "can": "sheet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a paper circle",
+      "b": "a paper square",
+      "start": "a paper circle",
+      "see": "each column has only one kind, like stripes going down"
+     },
+     {
+      "a": "a paper circle",
+      "b": "a paper square",
+      "start": "a paper square",
+      "see": "they take turns going down too, like a checkerboard"
+     },
+     {
+      "a": "a spoon",
+      "b": "a fork",
+      "start": "a spoon",
+      "see": "each column has only one kind, like stripes going down"
+     },
+     {
+      "a": "a spoon",
+      "b": "a fork",
+      "start": "a fork",
+      "see": "they take turns going down too, like a checkerboard"
+     }
+    ]
+   },
+   "materials": "8 of each: {a} and {b}",
+   "setup": "lay a row of four: {a}, {b}, {a}, {b}",
+   "ask": "say: now we make a row right under it. it starts with {start} and takes turns too | child lays it | then two more rows in the same way: the third like the first, the fourth like the second | ask: what do you see if you look down instead of across? | answer: {see}",
+   "watch": [
+    {
+     "see": "sees what happens in the columns",
+     "means": "may be looking two ways at once",
+     "next": "ask: what if the row starts with the other one?"
+    },
+    {
+     "see": "keeps each row right and does not see the columns",
+     "means": "one direction at a time is usual",
+     "next": "run a finger down one column and say what it touches"
+    },
+    {
+     "see": "starts a row with the other one",
+     "means": "may not have kept the start in mind",
+     "next": "say the start aloud together, then lay the row"
+    },
+    {
+     "see": "makes a picture of it",
+     "means": "a grid can become anything",
+     "next": "take a photo, then ask what it is"
+    }
+   ],
+   "safety": "small pieces: choking risk under 3 or if child mouths things | forks: blunt ones, sit down, not near faces, put away after; paper shapes for a very young child"
+  },
+  {
+   "id": "my-own-wrapping-paper",
+   "can": "own",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sheet": [
+      "old newspaper",
+      "a paper bag cut open",
+      "plain paper"
+     ],
+     "part": [
+      "a cross and a dot",
+      "two short lines and a loop",
+      "a big spot and a small spot"
+     ]
+    }
+   },
+   "materials": "{sheet} | crayons, washable markers, or something to print with and washable paint",
+   "setup": "if a pattern is wanted, start with {part}",
+   "ask": "say: let us make paper that goes on and on. you can use my little part, or make up your own | ask: what comes after it? | wait | then use it to wrap something",
+   "watch": [
+    {
+     "see": "repeats a part over the sheet",
+     "means": "is making a pattern",
+     "next": "cover one place and ask: what is under here?"
+    },
+    {
+     "see": "starts a pattern, then changes",
+     "means": "a new idea came",
+     "next": "fine; it is their paper"
+    },
+    {
+     "see": "scatters marks all over",
+     "means": "decoration without a rule is good wrapping paper too",
+     "next": "no need to call it a pattern; say what you see"
+    },
+    {
+     "see": "fills one corner and stops",
+     "means": "done is for child to say",
+     "next": "wrap something small"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | washable, child-safe materials, not for eating | wash hands after paint"
+  }
+ ],
+ "left_out": {
+  "taking turns with two kinds; what comes next": "covered by simple-ab-patterns and ab-repeating-patterns",
+  "three-part patterns and the screen task": "covered by abc-repeating-patterns",
+  "colors as the only change": "some children see colors differently",
+  "clapping a pattern": "covered by ab-repeating-patterns",
+  "beads": "choking risk, and paper does as well"
+ }
+}

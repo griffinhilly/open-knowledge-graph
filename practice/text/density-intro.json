@@ -1,0 +1,270 @@
+{
+ "title": "Density: heavy for its size",
+ "intro": "Your child is learning that density tells how heavy something is for its size. To find it, you share the mass out over the volume, which is the room the thing takes up.",
+ "errors": {
+  "big-means-sinks": {
+   "means": "Your child may go by the weight in the hand, which is the most common rule.",
+   "next": "Ask, \"Is it heavy for its size?\""
+  },
+  "small-means-floats": {
+   "means": "It may be the same rule turned around.",
+   "next": "Ask, \"What does one tiny pebble do in water?\""
+  },
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Ask, \"What made you choose that one?\""
+  },
+  "repeats-a-number": {
+   "means": "Your child may not have worked anything out yet.",
+   "next": "Ask, \"Is that for one, or for all of them?\""
+  },
+  "goes-the-wrong-way": {
+   "means": "Both numbers are there, and times is well practiced, so your child may have multiplied instead of sharing.",
+   "next": "Ask, \"Should one cubic centimeter have more grams than the whole lump?\""
+  },
+  "adds-or-takes-instead": {
+   "means": "Your child may see two numbers and no story.",
+   "next": "Draw as many boxes as the second number and share the first number out among them."
+  },
+  "one-off": {
+   "means": "It may be a small slip in the times table.",
+   "next": "Check together: your child's answer times the second number."
+  },
+  "goes-by-one-number": {
+   "means": "Your child may look at how heavy it is, and not at how much room it takes.",
+   "next": "Work out how much for one, for both."
+  },
+  "mixes-up-the-two-numbers": {
+   "means": "Your child may have divided the wrong way around, or guessed.",
+   "next": "Ask, \"How much for one?\""
+  },
+  "calls-them-equal": {
+   "means": "Your child may not have worked out both.",
+   "next": "Write the answer for one under A and under B."
+  },
+  "cutting-changes-density": {
+   "means": "The cut piece is lighter, and that is true. Your child may think its density changed too.",
+   "next": "Say, \"Half the mass, and also half the size.\" Divide again together."
+  },
+  "mixes-up-the-division": {
+   "means": "The division may still be new to your child.",
+   "next": "Ask, \"How many grams does one cubic centimeter have?\""
+  },
+  "steel-changed": {
+   "means": "Your child may be looking for the change in the wrong place.",
+   "next": "Ask, \"What was changed, the thing, or what is around it and inside it?\""
+  },
+  "shape-only": {
+   "means": "Flat boats are common, so the flat shape may seem to be the reason.",
+   "next": "Ask, \"Does a flat sheet of steel with no rim float?\""
+  },
+  "heavier-is-denser": {
+   "means": "Your child may mix up weight and density.",
+   "next": "Ask, \"And how much room does it take up?\""
+  },
+  "salt-pushes": {
+   "means": "Salt was the thing that was added, so it may seem to do the pushing.",
+   "next": "Ask, \"Which is heavier, a cup of fresh water or a cup of salt water?\""
+  },
+  "bigger-is-denser": {
+   "means": "Your child may mix up size and density.",
+   "next": "Make them equal in your heads: \"How many grams are in one cubic centimeter of each?\""
+  },
+  "same-weight-same-density": {
+   "means": "Your child may be looking at only one of the two numbers.",
+   "next": "Ask, \"Which one is packed into less room?\""
+  },
+  "size-decides": {
+   "means": "Your child may have taken one case for a rule.",
+   "next": "Ask, \"Does a big rock float?\""
+  },
+  "forgets-the-air": {
+   "means": "Air is easy to forget.",
+   "next": "Ask, \"What fills the room inside? And after it leaks?\""
+  },
+  "forgets-the-water": {
+   "means": "Your child may be looking only at the thing.",
+   "next": "Ask, \"What is different about the water?\""
+  }
+ },
+ "tasks": {
+  "float-or-sink": {
+   "title": "Float or sink",
+   "about": "Your child predicts what floats in fresh water, without going by size or weight alone."
+  },
+  "grams-in-one": {
+   "title": "Grams in one",
+   "about": "Your child finds the mass of one cubic centimeter from the mass and the volume."
+  },
+  "which-lump-is-denser": {
+   "title": "Which is denser",
+   "about": "Your child compares two densities using mass and volume."
+  },
+  "why-does-it-float": {
+   "title": "Why does it float",
+   "about": "Your child explains floating and sinking with the idea of heavy for its size."
+  },
+  "three-bottles": {
+   "title": "Three bottles",
+   "materials": "Three small plastic bottles of the same kind with lids, {fill}, and a tub of water.",
+   "setup": "Fill one bottle to the brim with {fill} and shake it down. Fill one half full of water. Leave one with only air. Close them tightly.",
+   "say": "\"These are all the same size. Put them in order, {look}. Which is densest?\" Mark a guess on paper: which will float? Then test. \"Which is heavy for its size? Why did we need bottles of the same size?\" (The {fill} bottle sinks, the air one floats high, the half water one floats low.)",
+   "watch": [
+    {
+     "see": "Says they take up the same room, so the heaviest is the densest.",
+     "means": "Your child has the idea of heavy for its size.",
+     "next": "Ask, \"What could we put in to make one that only just floats?\""
+    },
+    {
+     "see": "Says the empty bottle is not dense because nothing is in it.",
+     "means": "This is close. There is air in it.",
+     "next": "Ask, \"What is in it? How could you show that?\""
+    },
+    {
+     "see": "The full bottle floats.",
+     "means": "It was not full to the brim, or not shaken down.",
+     "next": "Top it up and close it again."
+    },
+    {
+     "see": "Says heavy things sink.",
+     "means": "That works here, because the sizes are equal.",
+     "next": "Ask, \"Which is heavier, a pumpkin or a pebble? Which one floats?\""
+    }
+   ],
+   "safety": "Stay beside your child at the water. Never leave the water standing alone, because a small child can drown even in a little water. Empty the tub at once after, and wipe the wet floor. Small lids are a choking risk for a child under 3 or one who mouths things. Nobody eats the salt, since a few spoons can harm a small child. Keep it from small children and pets, and pour it away after. Use no sand from near old painted walls, busy roads or places cats use. Wash hands after."
+  },
+  "bring-it-up-with-salt": {
+   "title": "Bring it up with salt",
+   "materials": "You need {thing}, two clear plastic cups with the same amount of water, deep enough to cover it, table salt and a tablespoon.",
+   "setup": "Lay it in the first cup, where it sinks. Note: {look}. Lift it out.",
+   "say": "\"I will not change this thing, and yet it shall float. What could we change? How many spoons of salt?\" Stir into the second cup a spoonful at a time until it is gone, trying after each. It often takes 3 to 6 tablespoons to a cup. \"Did the thing change, or the water?\" (The water. Equal cups of it on a scale: salty is heavier.)",
+   "watch": [
+    {
+     "see": "Says the water got heavier for its size.",
+     "means": "Your child has moved from the thing to the water around it.",
+     "next": "Ask, \"Is it easier for you to float in a lake or in the sea?\""
+    },
+    {
+     "see": "Says the salt holds it up or makes it light.",
+     "means": "Your child sees that salt did it, but not yet how.",
+     "next": "Weigh equal amounts of both waters."
+    },
+    {
+     "see": "It still lies at the bottom.",
+     "means": "There is not enough salt yet, or it was not stirred until gone.",
+     "next": "Stir until the salt is gone, then go on, one spoonful at a time."
+    },
+    {
+     "see": "It hangs in the middle.",
+     "means": "A lucky find: the densities are nearly equal.",
+     "next": "Ask, \"What will a little plain water on top do?\""
+    }
+   ],
+   "safety": "Do not drink the salt water, because so much salt is harmful. Pour it away after, and keep it from pets and small children. Also: {wash}."
+  },
+  "sinks-then-floats": {
+   "title": "Sinks, then floats",
+   "materials": "You need {stuff}, a tub of water, and paper clips or dry beans as a load.",
+   "setup": "First, {first}.",
+   "say": "\"Same stuff, just as much of it. Make it float.\" Your child changes one thing at a time. A hint: {tip}. When it floats: \"How many clips will it carry?\" Guess, then load one by one. \"Did the stuff become lighter? What else is inside the boat now?\" (It is as dense as before. Boat and air together are light for their size.)",
+   "watch": [
+    {
+     "see": "Says the air inside counts.",
+     "means": "Your child can explain a steel ship.",
+     "next": "Ask, \"What happens when water gets in? Why?\""
+    },
+    {
+     "see": "Says it floats because it is flat.",
+     "means": "Flat helps only when a rim keeps water out.",
+     "next": "Lay the flat piece on the water and push it under. Does it come back up?"
+    },
+    {
+     "see": "The ball or packet floats.",
+     "means": "Air is still folded in.",
+     "next": "Press it under water again with the spoon."
+    },
+    {
+     "see": "Gives up after it sinks.",
+     "means": "It takes most people several tries.",
+     "next": "Ask, \"Where did the water come in?\" Mend only that place."
+    }
+   ],
+   "safety": "Stay beside your child at the water. Never leave the water standing alone, because a small child can drown even in a little water. Empty the tub at once after, and wipe the floor. Clay, clips and beans are a choking risk for a child under 3 or one who mouths things. No bean goes in a nose or ear. Foil edges can cut, so fold them over."
+  },
+  "mend-the-density-sentence": {
+   "title": "Mend the sentence",
+   "materials": "For a test: a tub of water and {show}.",
+   "setup": "Read this out as if it came from a book: \"{claim}\"",
+   "say": "\"Is that right? How would you mend it, changing as little as you can? How could we test it?\" One good answer: {good}. Mending it in another true way is just as good.",
+   "watch": [
+    {
+     "see": "Finds one thing that breaks the rule.",
+     "means": "One case against is enough.",
+     "next": "Ask for one more, the strangest your child can think of."
+    },
+    {
+     "see": "Says it is right.",
+     "means": "It sounds right, and often works.",
+     "next": "Do the test at the side, then read it again."
+    },
+    {
+     "see": "Uses \"heavy for its size\" in their own words.",
+     "means": "That is density.",
+     "next": "Say the word once: density."
+    },
+    {
+     "see": "Says only, \"It depends.\"",
+     "means": "That is right so far.",
+     "next": "Ask, \"On what?\""
+    }
+   ],
+   "safety": "Stay beside your child at the water. Never leave the water standing alone, because a small child can drown even in a little water. Empty the tub at once after. Coins and candle bits are a choking risk for a child under 3 or one who mouths things. Do not light the candle.",
+   "values": {
+    "a pebble and an apple in a tub": "a pebble and an apple",
+    "lift a pillow and a coin": "a pillow and a coin to lift",
+    "a metal pot floats until it fills with water": "a metal pot, which floats until it fills with water",
+    "float a whole candle stub and then a small piece of it": "a whole candle stub and a small piece of it to float"
+   }
+  }
+ },
+ "lines": {
+  "in-water": "You put it into a tub of fresh water. Does it float or sink? Tap one. Then tap the check mark.",
+  "in-water.f": "It floats. It is light for its size, lighter than the same amount of water.",
+  "in-water.k": "It sinks. It is heavy for its size, heavier than the same amount of water.",
+  "in-water.pumpkin": "It floats. It is big and heavy, but hollow, with much air inside.",
+  "in-water.ice": "It floats. Ice is a little less dense than water.",
+  "in-water.apple": "It floats. About a quarter of an apple is air.",
+  "in-water.grain": "It sinks. It is tiny and light, but heavy for its size.",
+  "in-water.potato": "It sinks. It is a little denser than water.",
+  "denser.cut": "What is the density of one half? Tap one. Then tap the check mark.",
+  "denser.cut.why": "Each half has half the mass in half the room. Dividing gives the same number.",
+  "denser.slice": "What does the slice do? Tap one. Then tap the check mark.",
+  "denser.slice.why": "The slice is the same wood as the log, so it has the same density.",
+  "denser.bowl": "Why does the bowl float? Tap one. Then tap the check mark.",
+  "denser.bowl.why": "Steel and air together are light for their size. Fill the bowl with water and it sinks.",
+  "denser.stone": "What does the stone do in water? Tap one. Then tap the check mark.",
+  "denser.stone.why": "50 ÷ 20 = 2.5. That is more than 1 gram in each cubic centimeter, so it sinks.",
+  "denser.wax": "What does the wax do in water? Tap one. Then tap the check mark.",
+  "denser.wax.why": "45 ÷ 50 is less than 1. So the wax is lighter than the same amount of water.",
+  "denser.pillow": "Which one is denser, heavier for its size? Tap one. Then tap the check mark.",
+  "denser.pillow.why": "The pillow is bigger by far. A spoon as big as the pillow would be much heavier.",
+  "denser.egg": "What has changed? Tap one. Then tap the check mark.",
+  "denser.egg.why": "Salty water is heavier than the same amount of fresh water. Now the egg is light for its size next to it.",
+  "denser.same-size": "Which one is denser, heavier for its size? Tap one. Then tap the check mark.",
+  "denser.same-size.why": "In the same room there is more mass in the iron cube.",
+  "denser.same-weight": "Which one is denser, heavier for its size? Tap one. Then tap the check mark.",
+  "denser.same-weight.why": "The same mass is packed into much less room in the stone.",
+  "denser.gold": "Which one has the higher density? Tap one. Then tap the check mark.",
+  "denser.gold.why": "Density belongs to the material. Twice the mass takes twice the room.",
+  "denser.grape": "Why? Tap one. Then tap the check mark.",
+  "denser.grape.why": "A grape is lighter than an apple. But it is denser than water, and the apple is not.",
+  "denser.ship-hole": "What happens? Tap one. Then tap the check mark.",
+  "denser.ship-hole.why": "Steel and air together were light for their size. Steel and water are not.",
+  "denser.sea": "Where do people float more easily? Tap one. Then tap the check mark.",
+  "denser.sea.why": "Salty water is heavier than the same amount of fresh water, so it holds things up better.",
+  "denser.ice": "What does that do to its density? Tap one. Then tap the check mark.",
+  "denser.ice.why": "The same mass in more room is less dense.",
+  "denser.sand-bottle": "What does it do now? Tap one. Then tap the check mark.",
+  "denser.sand-bottle.why": "The size is the same and the mass is much bigger."
+ }
+}

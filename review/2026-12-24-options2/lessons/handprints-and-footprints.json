@@ -1,0 +1,17 @@
+{
+ "id": "handprints-and-footprints",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Nothing, it is just a handprint\", \"A flower, a butterfly, a tree, or many other things\", \"Only a hand shape\", \"A perfect circle\"]",
+   "new": "  options: [\"Nothing, it is just a handprint\", \"A flower, a tree and much more\", \"Only a hand shape\", \"A perfect circle\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"They are all exactly the same\", \"Because everyone's hands are a different size and shape\", \"Because paint always looks the same\", \"They are not different at all\"]",
+   "new": "  options: [\"They are all exactly the same\", \"Hands differ in size and shape\", \"Because paint always looks the same\", \"They are not different at all\"]",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

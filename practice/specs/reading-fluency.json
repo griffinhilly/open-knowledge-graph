@@ -1,0 +1,527 @@
+{
+ "topic": "reading-fluency",
+ "understand": {
+  "parts": "smooth reading: the right words, a pace that suits the text, and a voice that shows the meaning",
+  "voice": "a pause or one strong word can change what a sentence means",
+  "pace": "the pace belongs to the text and the listener: directions go slowly, a chase goes quickly",
+  "notrace": "reading is no race; nobody is timed against others",
+  "stammer": "a reader who stammers can read and understand very well; a timed test aloud does not show it",
+  "practice": "reading a short text again for a new reason helps, and so does reading much",
+  "accent": "a word said in your own accent is said right"
+ },
+ "can": {
+  "strong": {
+   "claim": "recognize",
+   "does": "picks the strong word that answers a listener’s mistake"
+  },
+  "pause": {
+   "claim": "recognize",
+   "does": "uses the pauses to tell what a sentence means"
+  },
+  "pace": {
+   "claim": "transfer",
+   "does": "reads directions so that a listener can follow them"
+  },
+  "voice": {
+   "claim": "produce",
+   "does": "reads one line in ways that change its meaning"
+  },
+  "tell": {
+   "claim": "explain",
+   "does": "says what smooth reading is and is not"
+  }
+ },
+ "errors": {
+  "nearest-name": {
+   "looks": "picks the other name",
+   "suggests": "may go by the name that stands next to the word",
+   "next": "read it aloud twice, stopping long at each line /"
+  },
+  "does-not-use-the-pauses": {
+   "looks": "picks what the same words would mean with other pauses",
+   "suggests": "may read the words without their groups",
+   "next": "read it aloud both ways and listen for the difference"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks the same sentence with another strong word",
+   "suggests": "may look at the words, not at the capitals",
+   "next": "say it aloud and lean on the word in capitals"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "may be new, or a guess",
+   "next": "act it out: who speaks, and to whom?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "lean-on-one-word",
+   "can": "strong",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "strong",
+    "pairs": [
+     {
+      "q": "Somebody thought that Ben took it.",
+      "a": "MIA took the red bike.",
+      "near": [
+       "Mia TOOK the red bike.",
+       "Mia took the RED bike.",
+       "Mia took the red BIKE."
+      ]
+     },
+     {
+      "q": "Somebody thought that she only looked at it.",
+      "a": "Mia TOOK the red bike.",
+      "near": [
+       "MIA took the red bike.",
+       "Mia took the RED bike.",
+       "Mia took the red BIKE."
+      ]
+     },
+     {
+      "q": "Somebody thought it was the blue one.",
+      "a": "Mia took the RED bike.",
+      "near": [
+       "MIA took the red bike.",
+       "Mia TOOK the red bike.",
+       "Mia took the red BIKE."
+      ]
+     },
+     {
+      "q": "Somebody thought it was the red scooter.",
+      "a": "Mia took the red BIKE.",
+      "near": [
+       "MIA took the red bike.",
+       "Mia TOOK the red bike.",
+       "Mia took the RED bike."
+      ]
+     },
+     {
+      "q": "Somebody thought that Mom did it.",
+      "a": "DAD lost two black socks.",
+      "near": [
+       "Dad LOST two black socks.",
+       "Dad lost TWO black socks.",
+       "Dad lost two BLACK socks.",
+       "Dad lost two black SOCKS."
+      ]
+     },
+     {
+      "q": "Somebody thought that he washed them.",
+      "a": "Dad LOST two black socks.",
+      "near": [
+       "DAD lost two black socks.",
+       "Dad lost TWO black socks.",
+       "Dad lost two BLACK socks.",
+       "Dad lost two black SOCKS."
+      ]
+     },
+     {
+      "q": "Somebody thought it was only one.",
+      "a": "Dad lost TWO black socks.",
+      "near": [
+       "DAD lost two black socks.",
+       "Dad LOST two black socks.",
+       "Dad lost two BLACK socks.",
+       "Dad lost two black SOCKS."
+      ]
+     },
+     {
+      "q": "Somebody thought they were white.",
+      "a": "Dad lost two BLACK socks.",
+      "near": [
+       "DAD lost two black socks.",
+       "Dad LOST two black socks.",
+       "Dad lost TWO black socks.",
+       "Dad lost two black SOCKS."
+      ]
+     },
+     {
+      "q": "Somebody thought it was a pair of gloves.",
+      "a": "Dad lost two black SOCKS.",
+      "near": [
+       "DAD lost two black socks.",
+       "Dad LOST two black socks.",
+       "Dad lost TWO black socks.",
+       "Dad lost two BLACK socks."
+      ]
+     },
+     {
+      "q": "Somebody thought that the dog sleeps there.",
+      "a": "The CAT sleeps on my bed.",
+      "near": [
+       "The cat SLEEPS on my bed.",
+       "The cat sleeps ON my bed.",
+       "The cat sleeps on MY bed.",
+       "The cat sleeps on my BED."
+      ]
+     },
+     {
+      "q": "Somebody thought that it only plays there.",
+      "a": "The cat SLEEPS on my bed.",
+      "near": [
+       "The CAT sleeps on my bed.",
+       "The cat sleeps ON my bed.",
+       "The cat sleeps on MY bed.",
+       "The cat sleeps on my BED."
+      ]
+     },
+     {
+      "q": "Somebody looked for it under there.",
+      "a": "The cat sleeps ON my bed.",
+      "near": [
+       "The CAT sleeps on my bed.",
+       "The cat SLEEPS on my bed.",
+       "The cat sleeps on MY bed.",
+       "The cat sleeps on my BED."
+      ]
+     },
+     {
+      "q": "Somebody thought it was your brother’s.",
+      "a": "The cat sleeps on MY bed.",
+      "near": [
+       "The CAT sleeps on my bed.",
+       "The cat SLEEPS on my bed.",
+       "The cat sleeps ON my bed.",
+       "The cat sleeps on my BED."
+      ]
+     },
+     {
+      "q": "Somebody looked for it on the chair.",
+      "a": "The cat sleeps on my BED.",
+      "near": [
+       "The CAT sleeps on my bed.",
+       "The cat SLEEPS on my bed.",
+       "The cat sleeps ON my bed.",
+       "The cat sleeps on MY bed."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-pause-does",
+   "can": "pause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pauses",
+    "items": [
+     {
+      "id": "late1",
+      "show": "The teacher, / said Omar, / was late.",
+      "a": "the teacher",
+      "no": {
+       "Omar": "nearest-name",
+       "both of them": "does-not-use-the-pauses"
+      }
+     },
+     {
+      "id": "late2",
+      "show": "The teacher said / Omar was late.",
+      "a": "Omar",
+      "no": {
+       "the teacher": "does-not-use-the-pauses",
+       "both of them": "does-not-use-the-pauses"
+      }
+     },
+     {
+      "id": "paint1",
+      "show": "Let us paint, / Grandpa!",
+      "a": "to paint with Grandpa",
+      "no": {
+       "to make a picture of Grandpa": "does-not-use-the-pauses",
+       "to paint without Grandpa": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "paint2",
+      "show": "Let us paint Grandpa!",
+      "a": "to make a picture of Grandpa",
+      "no": {
+       "to paint with Grandpa": "does-not-use-the-pauses",
+       "to paint without a picture": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "snow1",
+      "show": "No, / more snow is coming.",
+      "a": "It will snow again.",
+      "no": {
+       "The snow is over.": "does-not-use-the-pauses",
+       "It will be hot.": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "snow2",
+      "show": "No more snow / is coming.",
+      "a": "The snow is over.",
+      "no": {
+       "It will snow again.": "does-not-use-the-pauses",
+       "It will snow all week.": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "ana",
+      "show": "“Ana,” / said Ben, / “is asleep.”",
+      "a": "Ana",
+      "no": {
+       "Ben": "nearest-name",
+       "both of them": "does-not-use-the-pauses"
+      }
+     },
+     {
+      "id": "ben",
+      "show": "Ana said, / “Ben is asleep.”",
+      "a": "Ben",
+      "no": {
+       "Ana": "does-not-use-the-pauses",
+       "both of them": "does-not-use-the-pauses"
+      }
+     },
+     {
+      "id": "stop1",
+      "show": "Do not go! / Wait here!",
+      "a": "stay",
+      "no": {
+       "go now": "does-not-use-the-pauses",
+       "go, then wait there": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "stop2",
+      "show": "Do not wait here! / Go!",
+      "a": "go now",
+      "no": {
+       "stay": "does-not-use-the-pauses",
+       "stay, then go": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-so-i-can-draw",
+   "can": "pace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "Draw a big circle. Put a small square on top of it. Draw two dots side by side inside the circle. Under the dots draw a long curved line.",
+      "look": "a face with a hat"
+     },
+     {
+      "text": "Draw a long line from side to side. Put a tall triangle on the line. Draw a small circle at the very top of the triangle. Add three wavy lines under the long line.",
+      "look": "something like a sail with a ball on top, above waves"
+     },
+     {
+      "text": "Draw a square. Draw a triangle on its top side. Put a small rectangle inside the square, at the bottom. Draw a cloud above it all.",
+      "look": "a house with a door, and a cloud"
+     },
+     {
+      "text": "Draw three circles in a tower: the biggest below, the smallest above. Give the smallest one two dots and a hat. Put two thin lines at the sides of the middle one.",
+      "look": "a snowman"
+     }
+    ]
+   },
+   "materials": "paper and pencil for you | the text on another sheet",
+   "setup": "write this out and give it to child, so that you do not see it while you draw: {text}",
+   "ask": "child looks through it first, then reads it aloud to you | you draw just what you hear, and say nothing | compare with the text: it may look like {look} | ask: where did I need more time? which word did I need louder? | child reads it once more, with that in mind, and you draw again | then swap: you read a new one that you make up",
+   "watch": [
+    {
+     "see": "waits until you have drawn each part",
+     "means": "may read for the listener",
+     "next": "ask: how did you know when to go on?"
+    },
+    {
+     "see": "rushes, and you cannot keep up",
+     "means": "may think that fast is good",
+     "next": "let your drawing show it; ask what would help me?"
+    },
+    {
+     "see": "reads slowly, one word at a time",
+     "means": "for directions that can work well",
+     "next": "let child say each line in the head first, then aloud"
+    },
+    {
+     "see": "stammers or gets stuck",
+     "means": "nothing is wrong with the reading",
+     "next": "wait, look friendly, do not finish the word; or read it in one voice together"
+    },
+    {
+     "see": "your drawing is odd",
+     "means": "may come from the drawing, not from the reading",
+     "next": "read the line again together"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-line-many-ways",
+   "can": "voice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "You found my hat.",
+      "ways": "glad | cross, because it was hidden | not sure that it is yours"
+     },
+     {
+      "line": "There is one cookie left.",
+      "ways": "hoping to get it | sad | telling a secret"
+     },
+     {
+      "line": "Is that your dog?",
+      "ways": "scared | pleased | puzzled, since it looks like a goat"
+     },
+     {
+      "line": "We are going home now.",
+      "ways": "tired | excited | as if you had said it five times already"
+     }
+    ]
+   },
+   "materials": "",
+   "setup": "write the line: {line}",
+   "ask": "child reads it in one of these ways, without saying which: {ways} | you guess | take turns | then each of you leans on another word: how does the meaning change? | ask: what did your voice do: pause, slower, higher, stronger? | no clock and no score",
+   "watch": [
+    {
+     "see": "you can tell the way at once",
+     "means": "may be reading the meaning, not only the words",
+     "next": "use it on a line of a real story"
+    },
+    {
+     "see": "changes only the loudness",
+     "means": "a start",
+     "next": "try the same feeling in a whisper"
+    },
+    {
+     "see": "guesses are often wrong",
+     "means": "a voice can fit two feelings",
+     "next": "say what you heard, and let child tell what was meant"
+    },
+    {
+     "see": "does not like acting",
+     "means": "fine",
+     "next": "let child be the one who guesses, or use a puppet"
+    }
+   ],
+   "safety": "no shouting close to an ear"
+  },
+  {
+   "id": "what-would-you-say",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "says": "I finished first, so I am the best reader.",
+      "view": "speed alone shows little; can you tell what it was about? did the listener enjoy it?"
+     },
+     {
+      "says": "I read that page already. Reading it again is for babies.",
+      "view": "actors and news readers go over a text many times; each time you can look for something new"
+     },
+     {
+      "says": "My friend stammers, so she cannot read well.",
+      "view": "not so: stammering is about speaking, not about understanding; give her time, and do not finish her words"
+     },
+     {
+      "says": "He says some words not like me, so he reads them wrong.",
+      "view": "accents differ; the word is right when it is the word on the page"
+     },
+     {
+      "says": "A good reader never slows down.",
+      "view": "good readers slow down for hard parts, for directions and for lovely lines"
+     }
+    ]
+   },
+   "materials": "",
+   "setup": "say: somebody told me: {says}",
+   "ask": "ask: what would you answer? | one view: {view} | ask: what is good reading for you? | you tell one thing you find hard about reading aloud",
+   "watch": [
+    {
+     "see": "gives a reason or an example",
+     "means": "may see what smooth reading is for",
+     "next": "ask: who do you like to listen to? why?"
+    },
+    {
+     "see": "agrees with the saying",
+     "means": "many people think so",
+     "next": "try it: you read a story as fast as you can; ask what it was like to listen"
+    },
+    {
+     "see": "tells about own trouble with reading",
+     "means": "a sign of trust",
+     "next": "listen, thank them, and ask what would help; if reading aloud is often a worry, talk with the teacher"
+    },
+    {
+     "see": "says nothing",
+     "means": "may need time",
+     "next": "give your own answer and ask: is that so?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "words per minute": "a clock teaches racing, and for a child who stammers a timed test aloud does not show the reading",
+  "pauses that chop a sentence, and picking a voice": "reading-fluency-basics has them",
+  "reading aloud to the screen": "the page cannot listen"
+ },
+ "sources": [
+  "https://inte.asha.org/siteassets/practice-portal/fluency-disorders/reading-fluency-parents.pdf",
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8699115/ (summary only)",
+  "https://www.readingrockets.org/classroom/classroom-strategies/choral-reading (summary only)"
+ ],
+ "lines": {
+  "strong": "somebody got it wrong: which answer puts them right?",
+  "strong.why": "lean on the word that puts the mistake right; the capital letters show the strong word",
+  "pauses.late1": "who was late?",
+  "pauses.late1.why": "the pauses set said Omar apart; what is left is: the teacher was late",
+  "pauses.late2": "who was late?",
+  "pauses.late2.why": "the pause comes after said; what the teacher said is: Omar was late",
+  "pauses.paint1": "what does the speaker want?",
+  "pauses.paint1.why": "the pause shows that the speaker is talking to Grandpa",
+  "pauses.paint2": "what does the speaker want?",
+  "pauses.paint2.why": "no pause: Grandpa is what they will paint, so he will be in the picture",
+  "pauses.snow1": "what will the weather do?",
+  "pauses.snow1.why": "no answers a question; then comes the news: more snow is coming",
+  "pauses.snow2": "what will the weather do?",
+  "pauses.snow2.why": "no more snow belongs together here",
+  "pauses.ana": "who is asleep?",
+  "pauses.ana.why": "the marks show the words that are spoken: Ana is asleep; Ben is the one who speaks",
+  "pauses.ben": "who is asleep?",
+  "pauses.ben.why": "the marks show the words that are spoken: Ben is asleep; Ana is the one who speaks",
+  "pauses.stop1": "what should you do?",
+  "pauses.stop1.why": "the stop comes after go: do not go; then: wait here",
+  "pauses.stop2": "what should you do?",
+  "pauses.stop2.why": "the stop comes after here: do not wait here; then: go"
+ }
+}

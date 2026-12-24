@@ -24,42 +24,66 @@ status: validated
 # Why Scientists Classify Living Things
 
 ## Core Idea
-Scientists have identified millions of species, and new ones are discovered every year. To make sense of this enormous diversity, scientists organize living things into groups based on shared characteristics — a practice called classification (or taxonomy). Classification helps scientists communicate clearly (every species has a unique scientific name), see relationships between organisms, and make predictions about newly discovered species based on their closest relatives. The modern classification system was started by Carl Linnaeus in the 1700s and has been refined ever since.
+Scientists have named about two million species, and new ones are discovered every year. To make sense of this enormous diversity, scientists organize living things into groups based on shared characteristics — a practice called classification (or taxonomy). Classification helps scientists communicate clearly (every species has a unique scientific name), see relationships between organisms, and make predictions about newly discovered species based on their closest relatives. The modern classification system was started by Carl Linnaeus in the 1700s and has been refined ever since.
 
 ## How It's Best Learned
-Start with a sorting activity using everyday objects (buttons, shoes, or candy) to show that there are many valid ways to group things but that some groupings are more useful than others. Then apply the same logic to living things: you could sort animals by color, but sorting by body structure (backbone vs. no backbone) reveals more about how they live. Introduce Linnaeus and the idea of a shared naming system — tell the story of why common names (like "robin," which refers to different birds in America and Europe) create confusion that scientific names solve.
+1. Sort 15 things from a kitchen drawer in two ways. Which way helps you find one? Which way tells you what a new thing can do?
+2. Do the same with ten animals: by color, by where they live, and by body (backbone, feathers, hair).
+3. Test the groups. A new animal has feathers: what else can you guess? Now it is brown: what can you guess?
+4. Try hard cases: bat, whale, penguin, eel and spider. Which group, and what tells you?
+5. Look up "robin". It is one everyday name for two birds, one in America and one in Europe. Find their two scientific names.
+
+Keep knives and sharp tools out of the things you sort. Small things are a choking risk for a child under 3 or one who mouths things.
+
+Stuck? Begin with two animals. What do both have inside or outside, whatever they do and wherever they live?
 
 ## Common Misconceptions
-- Thinking classification is just memorizing group names — it is really about understanding relationships and shared characteristics.
-- Believing the classification system is fixed and never changes — it is updated as scientists learn more, especially through DNA analysis.
-- Assuming all organisms in a group look alike — organisms are grouped by shared characteristics, which may be internal (like bone structure) rather than external appearance.
+- "An animal is something furry with four legs." Insects, worms, fish and people are animals too.
+- "What lives in water is a fish, and what flies is a bird." Look at the body: a dolphin breathes air, and a bat has hair.
+- "There is one right way to sort." Many ways are possible. Scientists use descent since it tells the most.
+- "The groups are finished." They change with new finds and DNA.
+- "What looks alike is related." A shark and a dolphin look alike since both swim fast.
+- "Looks show who is closest." Birds are closer to crocodiles than lizards are. A pill bug belongs with the crabs, and a bat is closer to a horse than to an owl.
+- "Each animal's name stands alone." A coyote and a wolf share the first scientific name, since they are close relatives.
 
 ## Questions
 
 ```yaml
-- question: "Why is it important that every species has a unique scientific name?"
+- question: "Why does every kind of living thing need its own scientific name?"
   type: multiple-choice
-  options: ["Because Latin sounds more official", "Because common names can refer to different organisms in different places, causing confusion", "Because scientists want to make biology harder to learn", "Because organisms do not have common names"]
+  options:
+    - "Latin names sound much more grand"
+    - "One everyday name can mean different animals"
+    - "It makes the study of living things harder"
+    - "Most living things live far away"
   answer: 1
-  explanation: "Common names vary by language and region — the word 'robin' describes different bird species in North America and Europe. Scientific names (like Turdus migratorius for the American robin) are the same worldwide, so scientists everywhere know exactly which organism is being discussed. This eliminates confusion."
+  explanation: "A robin in America and a robin in Europe are two different birds. A scientific name is the same in every language. So all scientists know which animal is meant."
 
-- question: "Scientists classify organisms to make them easier to memorize, not to show relationships."
+- question: "Groups of living things can tell us who is related to whom."
   type: true-false
-  answer: false
-  explanation: "While classification does help organize knowledge, its main purpose is to reveal evolutionary relationships between organisms. Organisms grouped together share common ancestors and similar characteristics. This allows scientists to make predictions — if a newly discovered animal is classified with mammals, scientists can predict it is warm-blooded, has hair, and feeds its young milk."
+  answer: true
+  explanation: "Animals in one group share parts that they got from the same animals long ago. So a group helps you guess. A new animal in the mammal group probably has hair and feeds its young milk."
 
-- question: "Give an example of why sorting organisms by physical appearance alone can be misleading."
+- question: "A dolphin and a shark look alike. Why are they not put in the same group?"
   type: short-answer
-  answer: "A dolphin and a shark look similar — both have streamlined bodies, fins, and live in the ocean — but a dolphin is a mammal (warm-blooded, breathes air, feeds young milk) and a shark is a fish (cold-blooded, breathes through gills). Grouping them together based on appearance would hide the fact that they are very different types of animals."
-  explanation: "This illustrates why classification uses structural and genetic characteristics rather than superficial appearance. Organisms can look similar due to living in the same environment (convergent evolution) without being closely related."
+  answer: "The dolphin is a mammal: it breathes air and feeds its young milk. The shark is a fish: it breathes with gills and gives no milk."
+  explanation: "Both swim fast, and a smooth shape with fins is good for that. Animals can look alike because they live in the same way, not because they are related. So scientists look at the body inside and at DNA, not only at the shape."
 ```
 
 ## Explainer
 
-There are an estimated 8.7 million species of living things on Earth, and scientists have formally described only about 1.5 million of them so far. With that many organisms, you need a system to keep track of them — otherwise, biology would be chaos. Classification is that system. It organizes living things into groups based on shared characteristics, creating a hierarchy from very broad groups (like "animals") down to very specific ones (like a particular species of beetle).
+Nobody could study millions of kinds of living things in one big heap. So scientists sort them. Most kinds may not even have a name yet.
 
-The modern classification system was developed by Swedish scientist Carl Linnaeus in the 1750s. Linnaeus introduced the practice of giving every species a two-part scientific name in Latin — a system called binomial nomenclature. Humans are Homo sapiens, domestic dogs are Canis lupus familiaris, and the common house cat is Felis catus. These names are used by scientists worldwide, regardless of what language they speak, which eliminates the confusion caused by common names. (The animal Americans call a "buffalo" is actually a bison — the true buffalo lives in Africa and Asia. Scientific names prevent exactly this kind of mix-up.)
+Groups lie inside groups, like a street in a town in a country. A gray wolf is in the dog family. That family is inside the mammals. Mammals are animals with a backbone, inside all animals. An apple tree is in the rose family, inside the flowering plants.
 
-Classification also reveals relationships. The hierarchy goes: Domain, Kingdom, Phylum, Class, Order, Family, Genus, Species — from broadest to most specific. Two organisms in the same genus are more closely related than two organisms that only share a kingdom. A dog (Canis lupus familiaris) and a wolf (Canis lupus) share a genus — and in fact they are closely related enough to interbreed. A dog and a cat (Felis catus) share a family (Carnivora), but are less closely related. The classification system maps these relationships.
+Some clues help a lot, since they belong to the plan of the body. Look for a backbone, hair, feathers, or milk for the young. A beak and eggs with hard shells help too. Insects have six legs and three body parts. Spiders and their relatives have eight legs and no feelers. Some animals have jointed legs and a hard outer skin.
 
-Today, classification relies heavily on DNA analysis, not just physical characteristics. Two organisms might look very different on the outside but have very similar DNA, revealing a close relationship that appearance alone would never suggest. Conversely, organisms that look alike may turn out to be only distantly related — they look similar because they adapted to similar environments, not because they share a recent ancestor. Classification is not a static list to memorize; it is a living framework that scientists continuously update as new evidence emerges.
+Other clues tell little. Color, size, flying, running fast, food, being awake at night, or living in a cave or the sea can be shared by animals that are not related.
+
+DNA holds the instructions in every cell. Close relatives have much of it alike.
+
+There are surprises, and the body can explain them. A bat flies like an owl, but long finger bones hold up its wing, and it has hair and milk. A pill bug looks like an insect, but it has fourteen legs and a kind of gills, as crabs have. A crocodile and a chicken share old relatives that a lizard does not share. A dolphin looks like a tuna, but it is closer to a cow.
+
+In the 1750s Carl Linnaeus gave each kind he knew a name of two words. The first word is the narrow group, and the second is the kind. The gray wolf is Canis lupus and the coyote is Canis latrans. People are Homo sapiens.
+
+Groups can change. Mushrooms were once counted as plants. But they make no food from light, and their DNA is closer to that of animals. Now they have their own group.

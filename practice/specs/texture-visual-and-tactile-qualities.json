@@ -1,0 +1,406 @@
+{
+ "topic": "texture-visual-and-tactile-qualities",
+ "understand": {
+  "words": "texture is how a surface feels or looks as if it feels; good words say it exactly: gritty, ridged, fluffy",
+  "two": "fingers feel it, eyes guess it; a guess can be wrong",
+  "light": "light from the side makes small bumps throw small shadows, so the eye sees them",
+  "marks": "on flat paper the way of the marks makes the eye think of a surface",
+  "change": "the same material can get another surface: crumpled, folded, scratched"
+ },
+ "can": {
+  "words": {
+   "claim": "recognize",
+   "does": "finds the exact word"
+  },
+  "feel": {
+   "claim": "explain",
+   "does": "describes a surface so that somebody finds it"
+  },
+  "light": {
+   "claim": "explain",
+   "does": "shows how light makes bumps visible"
+  },
+  "marks": {
+   "claim": "produce",
+   "does": "makes marks for a texture word"
+  },
+  "change": {
+   "claim": "transfer",
+   "does": "gives one material new surfaces"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes a word that is close to the right one",
+   "suggests": "may not yet see what sets the two apart",
+   "next": "ask: what is the same about the two, and what is different?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes a word far from the right one",
+   "suggests": "may not know the word yet, or may be guessing",
+   "next": "show the thing itself and say its name"
+  }
+ },
+ "lines": {
+  "word": "which word fits this surface best?",
+  "word.why": "the word says what your fingers notice first; other words may fit a bit as well",
+  "word.gritty": "tiny hard grains make a surface gritty",
+  "word.ridged": "raised lines side by side make a surface ridged",
+  "word.prickly": "many small points that poke make a surface prickly",
+  "word.bumpy": "round lumps make a surface bumpy",
+  "word.fluffy": "light, loose stuff with much air in it is fluffy",
+  "word.sticky": "what holds your finger fast is sticky",
+  "word.slippery": "what lets your finger slide away is slippery",
+  "word.silky": "fine, smooth and soft at once is silky",
+  "word.wrinkled": "small folds that run every way make it wrinkled",
+  "word.spongy": "what gives way and comes back is spongy",
+  "word.splintery": "thin sharp bits of wood that stand up make it splintery",
+  "word.glassy": "hard, even and shiny is glassy"
+ },
+ "tasks": [
+  {
+   "id": "the-exact-word",
+   "can": "words",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "params": {
+    "ask": "word",
+    "pairs": [
+     {
+      "q": "Tiny grains roll under your fingers, as on wet sand",
+      "a": "gritty",
+      "near": [
+       "bumpy",
+       "prickly"
+      ],
+      "w": "gritty"
+     },
+     {
+      "q": "Straight raised lines, one beside the other, as on corduroy",
+      "a": "ridged",
+      "near": [
+       "wrinkled",
+       "bumpy"
+      ],
+      "w": "ridged"
+     },
+     {
+      "q": "Many small points poke you a little, as with a stiff hairbrush",
+      "a": "prickly",
+      "near": [
+       "splintery",
+       "gritty"
+      ],
+      "w": "prickly"
+     },
+     {
+      "q": "Round lumps, as on a gourd or a bubble sheet",
+      "a": "bumpy",
+      "near": [
+       "ridged",
+       "gritty"
+      ],
+      "w": "bumpy"
+     },
+     {
+      "q": "Light, loose down with much air between them, as on a chick",
+      "a": "fluffy",
+      "near": [
+       "silky",
+       "spongy"
+      ],
+      "w": "fluffy"
+     },
+     {
+      "q": "Your finger does not want to come off, as with honey",
+      "a": "sticky",
+      "near": [
+       "slippery",
+       "spongy"
+      ],
+      "w": "sticky"
+     },
+     {
+      "q": "Your finger slides away by itself, as on wet soap",
+      "a": "slippery",
+      "near": [
+       "silky",
+       "sticky"
+      ],
+      "w": "slippery"
+     },
+     {
+      "q": "Fine and smooth, and it runs through your hand like a ribbon",
+      "a": "silky",
+      "near": [
+       "slippery",
+       "fluffy"
+      ],
+      "w": "silky"
+     },
+     {
+      "q": "Little folds run in all directions, as on a raisin",
+      "a": "wrinkled",
+      "near": [
+       "ridged",
+       "bumpy"
+      ],
+      "w": "wrinkled"
+     },
+     {
+      "q": "You press it in, and it comes back, as with a soft, fresh cake",
+      "a": "spongy",
+      "near": [
+       "fluffy",
+       "sticky"
+      ],
+      "w": "spongy"
+     },
+     {
+      "q": "Thin sharp bits of wood stand up along an old board",
+      "a": "splintery",
+      "near": [
+       "prickly",
+       "ridged"
+      ],
+      "w": "splintery"
+     },
+     {
+      "q": "Hard, shiny and quite even, as on a clean mirror",
+      "a": "glassy",
+      "near": [
+       "silky",
+       "slippery"
+      ],
+      "w": "glassy"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-word-bag",
+   "can": "feel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pairs": "cotton ball and yarn, coin and button, sponge and crumpled paper, two things of your own"
+     },
+     {
+      "pairs": "orange peel and a paper towel, wrapping paper and a plastic lid, a sock and a towel, two things of your own"
+     },
+     {
+      "pairs": "a pine cone and a smooth stone, corrugated cardboard and printer paper, a wooden spoon and a metal one, two things of your own"
+     }
+    ]
+   },
+   "materials": "a bag or a pillowcase | eight things: {pairs}",
+   "setup": "nothing sharp, wet or alive; your child has not seen what is in the bag",
+   "ask": "your child reaches in with one hand, holds one thing and says two words for its surface, not its name, not its use, not its size | you guess which kind of thing it could be | then take it out: do the eyes agree with the fingers? | after four turns swap | ask: which word helped most? which one fits nearly everything, such as soft or hard? find a better one | write the good words on a list",
+   "watch": [
+    {
+     "see": "finds a word that fits only this",
+     "means": "has an exact eye in the fingers",
+     "next": "ask: what is the opposite of that word?"
+    },
+    {
+     "see": "says soft or smooth for all",
+     "means": "these are the first words we learn",
+     "next": "ask: smooth like soap, or smooth like a ribbon?"
+    },
+    {
+     "see": "makes up a word",
+     "means": "good, if you can feel it",
+     "next": "add it to the list"
+    },
+    {
+     "see": "does not want to reach in",
+     "means": "not seeing can be unpleasant",
+     "next": "use an open bag and shut eyes, or let your child choose the things"
+    }
+   ],
+   "safety": "small pieces: choking risk for a child under 3 or one who mouths things | never a bag over a head; plastic bags stay away | wash hands after"
+  },
+  {
+   "id": "light-from-the-side",
+   "can": "light",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a towel",
+      "see": "each loop throws a little shadow"
+     },
+     {
+      "thing": "a coin with a head on it",
+      "see": "the head stands out, the edge gets a dark side"
+     },
+     {
+      "thing": "an orange",
+      "see": "small dark dimples near the edge of the lit part"
+     },
+     {
+      "thing": "a wall or a sheet of drawing paper",
+      "see": "small bumps that were not to be seen before"
+     }
+    ]
+   },
+   "materials": "{thing} | a flashlight | a room that can be made a bit dark",
+   "setup": "first shine from the front, close to where you look from",
+   "ask": "ask: how rough does {thing} look? | bet: what changes if the light comes from the side? | hold the flashlight low, so that the light just skims over it | usual finding: {see} | then move the light slowly from front to side and back | ask: did the surface change? what makes the bumps visible? | then draw a small patch as it looked with the light from the side: put a light side and a dark side on each bump",
+   "watch": [
+    {
+     "see": "says that small shadows show the bumps",
+     "means": "has found the reason",
+     "next": "ask: how would you photograph a sandy beach?"
+    },
+    {
+     "see": "sees no difference",
+     "means": "the light is too high or the room too bright",
+     "next": "lay the flashlight nearly on the surface"
+    },
+    {
+     "see": "draws all bumps as circles",
+     "means": "thinks of the thing, not of light",
+     "next": "ask: on which side is it dark?"
+    },
+    {
+     "see": "says it has become rougher",
+     "means": "goes by the look",
+     "next": "feel it with the light on and off"
+    }
+   ],
+   "safety": "a flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles | clear the floor in a dim room | coin: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "marks-for-a-word",
+   "can": "marks",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "fluffy",
+      "b": "prickly",
+      "c": "glassy"
+     },
+     {
+      "a": "gritty",
+      "b": "silky",
+      "c": "ridged"
+     },
+     {
+      "a": "wrinkled",
+      "b": "bumpy",
+      "c": "splintery"
+     }
+    ]
+   },
+   "materials": "paper with three boxes as big as a palm | a soft pencil, a pen, a crayon | an eraser",
+   "setup": "write the three words on slips and turn them over: {a}, {b}, {c}",
+   "ask": "say: fill each box with marks that look like the word. no things, no outline, only surface | try on a scrap first: long, short, close, far apart, pressed, light, wiped | then lay the slips beside the boxes, mixed | somebody matches them | ask: which one was easy to guess? what in the marks told it? | feel the paper: is it {a}?",
+   "watch": [
+    {
+     "see": "uses quite different marks for each",
+     "means": "thinks about the surface",
+     "next": "ask: how would you show two of them side by side?"
+    },
+    {
+     "see": "draws a feather or a cactus",
+     "means": "thinks of a thing",
+     "next": "cover the outline: does the surface alone still say it?"
+    },
+    {
+     "see": "two boxes get mixed up",
+     "means": "the marks are too alike",
+     "next": "ask the guesser what they saw; change one thing: length, space, pressure"
+    },
+    {
+     "see": "presses until the paper is really rough",
+     "means": "clever: now it is real texture",
+     "next": "ask: which one is only for the eyes?"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "one-sheet-many-skins",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mat": "shiny wrapping paper",
+      "ways": "crumpled and opened, pressed over a coin, folded like a fan, rubbed flat with a spoon"
+     },
+     {
+      "mat": "plain paper",
+      "ways": "crumpled and opened, folded like a fan, torn along the edge, pressed over a coin"
+     },
+     {
+      "mat": "modeling dough",
+      "ways": "pressed with a fork, rolled over a towel, smoothed with a wet finger, pinched"
+     }
+    ]
+   },
+   "materials": "{mat} in pieces as big as a hand",
+   "setup": "lay one piece aside, untouched",
+   "ask": "say: the stuff stays the same, only its skin may change | some ways: {ways} | make at least four, as different as can be | your child finds a word for each | shut eyes: can you tell them apart with one finger? | lay them near a window: which one shines, which one looks dull? | ask: which one looks rough and feels smooth, or the other way round?",
+   "watch": [
+    {
+     "see": "finds a way of their own",
+     "means": "has seen that surface can be made",
+     "next": "ask: how would you make it look old?"
+    },
+    {
+     "see": "makes four that feel alike",
+     "means": "changes the look only",
+     "next": "try with eyes shut"
+    },
+    {
+     "see": "crumples everything",
+     "means": "fun, and one way",
+     "next": "ask: and without crumpling?"
+    },
+    {
+     "see": "finds one that looks different from how it feels",
+     "means": "keeps eye and hand apart",
+     "next": "ask: which of the two would a photo show?"
+    }
+   ],
+   "safety": "dough: child-safe with the AP seal, not for eating; store-bought or cooked dough, no raw flour dough | small pieces: choking risk for a child under 3 or one who mouths things | wash hands after"
+  }
+ ],
+ "left_out": {
+  "real or only seen": "texture-in-art",
+  "which stuff is drawn here": "texture-types-and-visual-communication",
+  "rough means old, smooth means new": "opinions"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/formal_analysis.html",
+  "https://www.cpsc.gov/s3fs-public/5015.pdf (from practice/SAFETY-FACTS.md, not opened again)"
+ ]
+}

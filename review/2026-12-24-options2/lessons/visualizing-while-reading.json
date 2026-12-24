@@ -1,0 +1,11 @@
+{
+ "id": "visualizing-while-reading",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"To look at the pictures in the book\", \"To picture in your mind what the words tell\", \"To read the words aloud\", \"To guess how the story ends\"]",
+   "new": "  options: [\"To look at all the pictures in the book\", \"To picture in your mind what the words tell\", \"To read the words aloud\", \"To guess how the story ends\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

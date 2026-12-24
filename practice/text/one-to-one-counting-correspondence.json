@@ -1,0 +1,186 @@
+{
+ "title": "One number for each thing",
+ "intro": "Your child is learning to give one number word to each thing and one thing to each word, with a way of knowing which ones are already counted. Only then does the last word tell how many.",
+ "errors": {
+  "missed-one": {
+   "means": "Your child may have stopped too soon or missed one.",
+   "next": "Mark the first one and go all the way around to it."
+  },
+  "counted-one-twice": {
+   "means": "Your child may have counted the first one again at the end.",
+   "next": "Put a finger or a toy at the start."
+  },
+  "far-off": {
+   "means": "Your child may have gone around again, or be guessing.",
+   "next": "Count things that can be moved into a bowl."
+  }
+ },
+ "tasks": {
+  "one-for-each": {
+   "title": "One each, no numbers",
+   "materials": "{n} {who} and {have} {what}.",
+   "setup": "Set the {who} in a line or a ring. Put all the {what} in one pile, more than are needed.",
+   "say": "\"Give each of the {who} one {what1}. Just one.\" No counting is needed. Then, \"Does each one have one? What about these that are left?\"",
+   "watch": [
+    {
+     "see": "Gives one each and leaves the rest.",
+     "means": "Your child may see what one each means.",
+     "next": "Take one away from the middle and ask who has none."
+    },
+    {
+     "see": "Goes on until all are given out.",
+     "means": "Your child may be sharing out everything, which is a different good idea.",
+     "next": "Ask for only one each, and which ones are extra."
+    },
+    {
+     "see": "Misses one, or gives one two.",
+     "means": "Your child may have lost track of who has one.",
+     "next": "Go along the line together, touching each one."
+    },
+    {
+     "see": "Plays at feeding or dressing them.",
+     "means": "The story is the fun part.",
+     "next": "Join in, then ask who still has none."
+    }
+   ],
+   "safety": "Use things too big to swallow."
+  },
+  "one-word-one-move": {
+   "title": "One word, one move",
+   "materials": "{n} {things} and {into}.",
+   "setup": "Put the {things} in a loose pile in front of your child, with {into} beside it.",
+   "say": "\"Move them into {into} one at a time. Say one number for each.\" Say nothing while your child counts. Then, \"How many went in?\" The answer is {n}.",
+   "watch": [
+    {
+     "see": "Says one word with each move, all the way.",
+     "means": "Voice and hand may be working together.",
+     "next": "Next, try the same things in a row, touching without moving them."
+    },
+    {
+     "see": "The words run ahead of the hand.",
+     "means": "Saying is faster than moving, which is common.",
+     "next": "Make each thing land with a tap, and say the word on the tap."
+    },
+    {
+     "see": "Picks up two at once.",
+     "means": "Your child may be in a hurry, and one word went to two things.",
+     "next": "Tip them out and hold out a flat hand for one at a time."
+    },
+    {
+     "see": "Leaves out a number word.",
+     "means": "The list of words may be the shaky part, more than the matching.",
+     "next": "Say that part of the list together, then count again."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use big blocks, socks or spoons."
+  },
+  "cannot-be-moved": {
+   "title": "Count what stays put",
+   "materials": "You need {need}.",
+   "setup": "Count {what} yourself first, without saying how many. Keep it to about ten.",
+   "say": "\"Count {what}.\" If your child is unsure what is done, ask, \"What could help you remember?\" One way: {trick}.",
+   "watch": [
+    {
+     "see": "Has a plan: starts at one place and goes in order.",
+     "means": "Your child may know that order helps in keeping track.",
+     "next": "Start from another place and ask if it will come out the same."
+    },
+    {
+     "see": "Jumps about, and misses or repeats some.",
+     "means": "There is no plan yet.",
+     "next": "Agree on a start and put a finger there."
+    },
+    {
+     "see": "Gets a different number the second time.",
+     "means": "Your child may not have kept track one of the times.",
+     "next": "Count together slowly, with one touch or one point each."
+    },
+    {
+     "see": "Gets it right without touching.",
+     "means": "Your child may be keeping track by eye.",
+     "next": "Ask how they knew where to go next."
+    }
+   ],
+   "safety": "No climbing, and watch fingers in doors. Buttons must be sewn on firmly and kept out of mouths. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "paper with nine big dots, not in rows; a crayon": "a crayon and paper with nine big dots that are not in rows",
+    "a shirt or coat with at least four buttons, laid flat": "a shirt or coat with at least four buttons, laid flat",
+    "start at the top button, go down": "start at the top button and go down",
+    "put a crayon line through each dot when it is counted": "put a crayon line through each dot once it is counted",
+    "start by the door, go round one way": "start by the door and go around one way",
+    "start at the top, go along like reading": "start at the top and go along as in reading"
+   }
+  },
+  "round-the-ring": {
+   "title": "Around the ring",
+   "materials": "{n} {things} and a small toy.",
+   "setup": "Set the {things} in a ring, a hand apart. Keep the toy back.",
+   "say": "\"How many are in this ring? Touch them. Don't move them.\" If your child goes around and around, ask, \"How could this toy help you know where you began?\" The answer is {n}.",
+   "watch": [
+    {
+     "see": "Stops at the one before the start and says {n}.",
+     "means": "Your child may keep the starting place in mind.",
+     "next": "Start from a different one and ask if it is the same number."
+    },
+    {
+     "see": "Says one more than {n}.",
+     "means": "Your child may have counted the first one again.",
+     "next": "Put the toy by the first one and count again."
+    },
+    {
+     "see": "Goes around again and again.",
+     "means": "Your child may see no end to a ring.",
+     "next": "Open the ring into a line, count, then close it again."
+    },
+    {
+     "see": "Pulls one out to mark the start.",
+     "means": "It is a clever way.",
+     "next": "Ask what the mark is for."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use big blocks, socks or spoons."
+  },
+  "watch-the-toy-count": {
+   "title": "Check the toy's count",
+   "materials": "5 big blocks and a soft toy or sock puppet.",
+   "setup": "Set five blocks in a row. Your child is the checker.",
+   "say": "Move the toy's paw slowly. The toy {does}. It says: {said}. Ask, \"What did the toy do? Would you change anything?\" Then let your child show the toy. What happened: {truth}.",
+   "watch": [
+    {
+     "see": "Tells what the toy did, as it was.",
+     "means": "Your child may be watching both the words and the touches.",
+     "next": "Ask what number the toy should end on."
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "{oddn}"
+    },
+    {
+     "see": "Looks only at the last number.",
+     "means": "Your child may be checking the total, which is a fair test.",
+     "next": "Ask how that number came out."
+    },
+    {
+     "see": "Says nothing, or wants to be the toy.",
+     "means": "Watching may be harder than doing.",
+     "next": "Let your child move the paw while you say the words."
+    }
+   ],
+   "safety": "Blocks should be too big to swallow.",
+   "values": {
+    "a right count: any end will do": "it was a right count, since any end will do",
+    "says it was wrong because of the paw, or the voice, or it was too slow": "Says it was wrong because of the paw or the voice, or it was too slow.",
+    "listening closely | not yet about one word for each": "Your child is listening closely, though not yet for one word for each.",
+    "do it again: watch only the paw": "Do it again and watch only the paw.",
+    "says it was wrong, because it started at the far end": "Says it was wrong because it started at the far end.",
+    "may expect a count to start at the usual end": "Your child may expect a count to start at the usual end.",
+    "count from each end together and compare the two numbers": "Count from each end together and compare the two numbers."
+   }
+  },
+  "dots-in-a-ring": {
+   "title": "Dots in a ring",
+   "about": "Your child counts 5 to 9 dots set in a ring, where it is easy to go past the start, then picks the number they hear."
+  }
+ }
+}

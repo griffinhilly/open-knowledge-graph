@@ -1,0 +1,483 @@
+{
+ "topic": "how-things-change-over-time",
+ "understand": {
+  "speed": "some changes take a minute, some a thousand years; big does not mean slow",
+  "both": "in nearly every change something stays the same: look for both",
+  "mixed": "a change can be good for some and bad for others; ask: for whom?",
+  "bend": "change does not run in one straight line: things grow and shrink, get lost and come back",
+  "why": "people cause much of it: they invent, vote, move, protest and mend"
+ },
+ "can": {
+  "speed": {
+   "claim": "recognize",
+   "does": "tells quick changes from slow ones"
+  },
+  "think": {
+   "claim": "recognize",
+   "does": "says what a change shows, for whom it is good, and what stayed"
+  },
+  "stay": {
+   "claim": "explain",
+   "does": "finds what stayed the same in a thing that has changed"
+  },
+  "undo": {
+   "claim": "explain",
+   "does": "thinks through what follows when one change is taken away"
+  }
+ },
+ "errors": {
+  "big-means-slow": {
+   "looks": "takes a big change for a slow one",
+   "suggests": "big things feel as if they need time",
+   "next": "ask: how long did it take from start to end?"
+  },
+  "small-means-quick": {
+   "looks": "takes a small change for a quick one",
+   "suggests": "one hardly sees it",
+   "next": "ask: could you see it change if you waited one day?"
+  },
+  "always-better": {
+   "looks": "thinks that every change is a step forward",
+   "suggests": "new things are sold as better",
+   "next": "ask: who lost something?"
+  },
+  "always-worse": {
+   "looks": "thinks that change only takes away",
+   "suggests": "may feel sad about something lost",
+   "next": "ask: who gained something?"
+  },
+  "straight-line": {
+   "looks": "thinks that a change goes on in one direction for ever",
+   "suggests": "the first part of the story goes that way",
+   "next": "draw it as a line with ups and downs"
+  },
+  "by-itself": {
+   "looks": "thinks that change simply happens",
+   "suggests": "nobody is named in the story",
+   "next": "ask: who did something?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the little story does not say",
+   "suggests": "may have read fast, or may be guessing",
+   "next": "read the story again together and put a finger on the words that show it"
+  },
+  "all-at-once": {
+   "looks": "thinks that a change reached everybody at the same time",
+   "suggests": "an invention sounds like a switch",
+   "next": "ask: who got it first? who had to wait?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "quick-or-slow",
+   "can": "speed",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "speed",
+    "groups": {
+     "q": "a day or less",
+     "s": "many years"
+    },
+    "items": [
+     {
+      "t": "A storm blows down a 200-year-old oak.",
+      "g": "q",
+      "e": {
+       "s": "big-means-slow"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A bridge is opened, and cars drive over the river.",
+      "g": "q",
+      "e": {
+       "s": "big-means-slow"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "An earthquake makes a wall of rock ten feet high.",
+      "g": "q",
+      "e": {
+       "s": "big-means-slow"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A family moves from the farm to the city.",
+      "g": "q",
+      "e": {
+       "s": "big-means-slow"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A country switches from driving left to driving right.",
+      "g": "q",
+      "e": {
+       "s": "big-means-slow"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A volcano covers a village with ash.",
+      "g": "q",
+      "e": {
+       "s": "big-means-slow"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A town’s clocks go forward one hour in spring.",
+      "g": "q",
+      "w": "r7"
+     },
+     {
+      "t": "The shop on the corner gets a new sign.",
+      "g": "q",
+      "w": "r8"
+     },
+     {
+      "t": "The last ice on the pond melts.",
+      "g": "q",
+      "w": "r9"
+     },
+     {
+      "t": "A power cut makes the whole city dark.",
+      "g": "q",
+      "e": {
+       "s": "big-means-slow"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A river cuts a deep valley into rock.",
+      "g": "s",
+      "w": "r11"
+     },
+     {
+      "t": "Stone steps get hollow from people’s feet.",
+      "g": "s",
+      "e": {
+       "q": "small-means-quick"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A new forest grows tall after a fire.",
+      "g": "s",
+      "w": "r13"
+     },
+     {
+      "t": "A village of 300 people becomes a city.",
+      "g": "s",
+      "w": "r14"
+     },
+     {
+      "t": "Phones go from the wall into the pocket.",
+      "g": "s",
+      "w": "r15"
+     },
+     {
+      "t": "People stop saying “thou” and say “you”.",
+      "g": "s",
+      "e": {
+       "q": "small-means-quick"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A penny in use loses its picture.",
+      "g": "s",
+      "e": {
+       "q": "small-means-quick"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Women win the vote in one country after another.",
+      "g": "s",
+      "w": "r18"
+     },
+     {
+      "t": "An iron ship on the sea floor rusts away.",
+      "g": "s",
+      "e": {
+       "q": "small-means-quick"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Moss covers an old stone wall.",
+      "g": "s",
+      "e": {
+       "q": "small-means-quick"
+      },
+      "w": "r20"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-this-change-show",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "chg",
+    "items": [
+     {
+      "id": "car",
+      "show": "Cars came to a town. The doctor reached sick people faster. The streets got loud, and children could no longer play in them.",
+      "a": "It helped some and hurt others.",
+      "no": {
+       "It was good for the whole town.": "always-better",
+       "It was bad for the whole town.": "always-worse"
+      }
+     },
+     {
+      "id": "creek",
+      "show": "In 1950 a factory made the creek dirty, and the fish died. Neighbors complained for years. A law stopped the factory. Today there are fish again.",
+      "a": "People can turn a change around.",
+      "no": {
+       "Creeks always get dirtier.": "straight-line",
+       "The creek cleaned itself, nobody did a thing.": "by-itself"
+      }
+     },
+     {
+      "id": "people",
+      "show": "A mining town had 800 people in 1900, 5,000 in 1930 and 900 in 1980.",
+      "a": "It grew and then shrank again.",
+      "no": {
+       "It grew a little more each year.": "straight-line",
+       "It hardly changed in 80 years.": "not-in-the-story"
+      }
+     },
+     {
+      "id": "words",
+      "show": "For more than 100 years nobody had grown up speaking the language of the Wampanoag. Jessie Little Doe Baird and others learned it from old papers. Now some children speak it from birth.",
+      "a": "Something lost can come back.",
+      "no": {
+       "What is lost is lost for ever.": "straight-line",
+       "Old papers are of no use.": "not-in-the-story"
+      }
+     },
+     {
+      "id": "shop",
+      "show": "A huge store opens outside town. Food gets cheaper. Three small shops on Main Street close.",
+      "a": "Shoppers gained, and shop owners lost.",
+      "no": {
+       "The town gained, for food got cheaper.": "always-better",
+       "The town lost, for shops had to close.": "always-worse"
+      }
+     },
+     {
+      "id": "tag",
+      "show": "In 1900 children played tag in the yard after school. Today children play tag in the yard after school.",
+      "a": "Some things stay, and nobody writes about them.",
+      "no": {
+       "Nothing has changed since 1900.": "not-in-the-story",
+       "Children in 1900 had only dull games.": "always-better"
+      }
+     },
+     {
+      "id": "bus",
+      "show": "In 1955 Black riders in Montgomery, Alabama, had to give up bus seats to white riders. They stopped riding the buses for over a year and went to court. The rule fell.",
+      "a": "People who acted together.",
+      "no": {
+       "Time, for rules get better on their own.": "by-itself",
+       "The bus drivers, who grew tired of it.": "by-itself"
+      }
+     },
+     {
+      "id": "letter",
+      "show": "Long ago Mia’s great-grandmother waited two weeks for a letter from her sister. Mia sends her sister a message and has an answer in a minute.",
+      "a": "Sisters want to hear from each other.",
+      "no": {
+       "The paper and the stamps.": "not-in-the-story",
+       "The time that an answer takes.": "not-in-the-story"
+      }
+     },
+     {
+      "id": "radio",
+      "show": "In 1926 some homes had a radio and electric light. The farm next door had neither.",
+      "a": "A change reaches people at different times.",
+      "no": {
+       "In 1926 nobody had electric light.": "all-at-once",
+       "In 1926 every home in the country got a radio.": "all-at-once"
+      }
+     },
+     {
+      "id": "wolf",
+      "show": "Wolves were gone from a park for 70 years. People brought some back in 1995. Hikers are glad, some ranchers are not.",
+      "a": "People see the same change differently.",
+      "no": {
+       "All must be glad, for wolves belong there.": "always-better",
+       "It is a mistake, for ranchers are worried.": "always-worse"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-stayed",
+   "can": "stay",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "a telephone",
+      "a pair of shoes",
+      "a kitchen stove",
+      "a book",
+      "a ball"
+     ]
+    }
+   },
+   "materials": "paper and pencil | {thing}, if you have one",
+   "setup": "the thing: {thing}",
+   "ask": "child makes three columns: changed, stayed, for whom better or worse | changed: how did it look when you were small, and when a person of 80 was small? tell what you know | stayed: what is it for? what do people still do with it? | for whom: who is glad of the change, who is not? | ask: what will stay in 50 years? how could you check one of your answers? (old photo, old catalog, somebody older)",
+   "watch": [
+    {
+     "see": "finds the job that stayed",
+     "means": "sees below the surface",
+     "next": "ask: is there anything whose job has changed too?"
+    },
+    {
+     "see": "fills only the first column",
+     "means": "change jumps to the eye",
+     "next": "ask: what would a person from 100 years ago still know about it?"
+    },
+    {
+     "see": "says that the new one is always better",
+     "means": "sounds right at first",
+     "next": "ask: which lasts longer? which can you mend?"
+    },
+    {
+     "see": "you do not know how it was",
+     "means": "happens",
+     "next": "write: we need to ask; and ask somebody this week"
+    }
+   ],
+   "safety": "look and talk only: nothing hot, sharp or plugged in is handled"
+  },
+  {
+   "id": "take-one-change-back",
+   "can": "undo",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "gone": [
+      "car",
+      "electric light",
+      "refrigerator",
+      "internet",
+      "plastic"
+     ]
+    }
+   },
+   "materials": "paper, pencil",
+   "setup": "say: tomorrow we wake up, and all over the world there is no {gone} | nobody is hurt; it is simply not there",
+   "ask": "child tells the day from morning to night: what is different? | write three things that are harder and three that may be nicer | for each ask: and what follows from that? go on two steps | ask: who misses it most? who hardly notices? | last: would you bring it back? all of it, or with one rule? | there is no right answer; the reasons count",
+   "watch": [
+    {
+     "see": "goes two or three steps",
+     "means": "can see one thing lead to the next",
+     "next": "ask: and in ten years?"
+    },
+    {
+     "see": "finds only bad things",
+     "means": "is used to it",
+     "next": "ask: what was there more of before?"
+    },
+    {
+     "see": "gets worried about sick people",
+     "means": "thinks of others",
+     "next": "say: good that we have it; this is only a game in our minds; then take a lighter thing"
+    },
+    {
+     "see": "says people would find another way",
+     "means": "they always have",
+     "next": "ask: which one? try to draw it"
+    }
+   ],
+   "safety": "a thinking game; nothing in the house is switched off"
+  }
+ ],
+ "left_out": {
+  "changes in the child’s own life": "moving, parting and death can hurt; child may bring them up",
+  "light bulbs and carriages": "long-ago-vs-today has the inventions"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Massachusett_language",
+  "https://www.historians.org/perspectives-article/preparing-history-teachers-to-develop-young-peoples-historical-thinking-may-2012/",
+  "https://www.richmondfed.org/publications/research/econ_focus/2020/q1/economic_history",
+  "https://en.wikipedia.org/wiki/Montgomery_bus_boycott",
+  "https://en.wikipedia.org/wiki/Dagen_H"
+ ],
+ "lines": {
+  "speed": "how long does this change take?",
+  "speed.r1": "the tree grew for 200 years and fell in a minute",
+  "speed.r2": "building it took long, but on the day it opens the way is changed",
+  "speed.r3": "the ground can jump within a minute",
+  "speed.r4": "a big change for them, done in a day",
+  "speed.r5": "Sweden did it on one Sunday morning in 1967, at five o’clock",
+  "speed.r6": "it can happen in hours",
+  "speed.r7": "it is done in one night",
+  "speed.r8": "one ladder, one afternoon",
+  "speed.r9": "the last bit goes on one mild day",
+  "speed.r10": "it takes a second",
+  "speed.r11": "it takes many thousands of years",
+  "speed.r12": "each foot rubs off next to nothing",
+  "speed.r13": "trees need many years",
+  "speed.r14": "people come year after year",
+  "speed.r15": "it took more than 100 years, in many small steps",
+  "speed.r16": "a word fades over many years",
+  "speed.r17": "it rubs off a tiny bit at a time",
+  "speed.r18": "it took more than 100 years, from New Zealand in 1893 on; in many countries some women, such as Native or Black women, had to wait longer",
+  "speed.r19": "rust eats iron bit by bit",
+  "speed.r20": "moss creeps on by less than an inch a year",
+  "chg.car": "what is a fair way to put it?",
+  "chg.car.why": "quick help and lost play streets are both in the story",
+  "chg.creek": "what does this show?",
+  "chg.creek.why": "neighbors spoke up and a law was made; then the creek could recover",
+  "chg.people": "what happened to it?",
+  "chg.people.why": "900 is close to 800, but there were 5,000 in between",
+  "chg.words": "what does this show?",
+  "chg.words.why": "it took many years of work by Wampanoag people",
+  "chg.shop": "who gained and who lost?",
+  "chg.shop.why": "the same change means different things to different people",
+  "chg.tag": "what does this show?",
+  "chg.tag.why": "the game stayed while much around it changed",
+  "chg.bus": "what changed the rule?",
+  "chg.bus.why": "about a year of walking and a court case ended it in December 1956",
+  "chg.letter": "what stayed the same?",
+  "chg.letter.why": "the means changed and the wish stayed",
+  "chg.radio": "what does this show?",
+  "chg.radio.why": "towns mostly got power long before farms did",
+  "chg.wolf": "what is a fair way to put it?",
+  "chg.wolf.why": "this is Yellowstone; hikers and ranchers want different things"
+ }
+}

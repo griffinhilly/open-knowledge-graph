@@ -1,0 +1,152 @@
+{
+ "title": "Chemical weathering",
+ "intro": "Your child is learning that rock can be changed into another material or dissolved, not only broken. Water, the weak acid in all rain, and oxygen do most of it.",
+ "errors": {
+  "any-breaking-is-the-same": {
+   "means": "In both cases the rock gets less, so breaking and changing may seem alike.",
+   "next": "Ask, \"Is the powder the same material as before, or a new one?\""
+  },
+  "change-must-be-fast": {
+   "means": "In films acid works in seconds, so a very slow change may not seem like one.",
+   "next": "Ask, \"How long has it been raining on that hill?\""
+  },
+  "all-rock-alike": {
+   "means": "Stone seems to last for ever.",
+   "next": "Ask, \"Which would you choose for a gravestone, marble or granite?\""
+  },
+  "only-dirty-rain": {
+   "means": "We hear of acid rain from smoke, so your child may think only dirty rain does it.",
+   "next": "Ask, \"Who made the caves, long before there were factories?\""
+  }
+ },
+ "tasks": {
+  "new-stuff-or-same-stuff": {
+   "title": "New material or same?",
+   "about": "This checks whether your child can tell changing from breaking."
+  },
+  "faster-slower-not-at-all": {
+   "title": "Faster, slower, never?",
+   "about": "This checks whether your child can explain what speeds chemical weathering up or stops it."
+  },
+  "shell-in-vinegar": {
+   "title": "Shell in vinegar",
+   "materials": "The shell of a hard-boiled egg, washed, with the inner skin pulled off as well as you can, two clear plastic cups, white vinegar and plain water.",
+   "setup": "Cup one gets {a}. Cup two gets {b}. Pour the same depth in both, just enough to cover.",
+   "say": "Say, \"Eggshell is made of the same mineral as limestone.\" Ask, \"What will be different?\" Watch for five minutes, then look again the next day. Usual result: {r}. Ask, \"Where did the shell go?\" It changed: part is now in the liquid, and part went off as a gas in the bubbles. Ask, {q}.",
+   "values": {
+    "which cup is more like rain on limestone? (the vinegar, though rain is far, far weaker)": "\"Which cup is more like rain on limestone?\" (The vinegar, though rain is far, far weaker)",
+    "why does cracked rock wear away faster?": "\"Why does cracked rock wear away faster?\"",
+    "why is so much beach sand quartz?": "\"Why is so much beach sand quartz?\""
+   },
+   "watch": [
+    {
+     "see": "Says that something new was made.",
+     "means": "Your child tells changing from breaking.",
+     "next": "Ask, \"Could we get the shell back?\""
+    },
+    {
+     "see": "Says it melted.",
+     "means": "This is the everyday word for things that vanish in a liquid.",
+     "next": "Ask, \"Did we heat it?\" We say dissolved."
+    },
+    {
+     "see": "Says rain would do that overnight too.",
+     "means": "Rain is a far weaker acid.",
+     "next": "Ask, \"How long would it take with something thousands of times weaker?\""
+    }
+   ],
+   "safety": "You pour the vinegar; it stings: keep it away from eyes and sore skin. In an eye: rinse at once with lukewarm running water for at least 20 minutes and call Poison Help 1-800-222-1222. Never close the cup: the gas would push the lid off. Never vinegar near bleach or any other cleaner: together they can make poison gas. Nothing from this test is eaten or drunk. Wash hands after. Use shell from a boiled egg: raw egg can carry germs. Check for egg allergy. Glass marble or pebble: choking risk for a child under 3 or one who mouths things. Keep the cups out of reach of small children and pets overnight, with no lid."
+  },
+  "who-rusts-first": {
+   "title": "Who rusts first?",
+   "materials": "Plain steel wool without soap, two plastic lids or plates, water and whatever the second tuft needs.",
+   "setup": "You pull off two small tufts of the same size and rinse them with dish soap and water, since new steel wool can be oily. Tuft one is damp. Tuft two is {b}.",
+   "say": "Ask, \"Which one will rust first?\" Look after a few hours and the next day. Usual result: {r}. Ask, \"What does that tell us?\" Answer: {k}. Ask, \"Is the brown powder still iron?\" No, it is a new material, made of iron, water and oxygen from the air. Ask, \"Where outside have you seen rock this color?\" Red cliffs and red soil have rusted iron in them.",
+   "watch": [
+    {
+     "see": "Says rust is a new material.",
+     "means": "Your child understands chemical change.",
+     "next": "Ask, \"How would you keep a bike from rusting?\""
+    },
+    {
+     "see": "Says it is dirt.",
+     "means": "It does wipe off brown.",
+     "next": "Rub a tuft that has rusted for a week yourself. Ask why it falls apart."
+    },
+    {
+     "see": "Nothing has happened by the next day.",
+     "means": "The damp one has dried out, or is still oily.",
+     "next": "Wet it again and leave it in the open air."
+    }
+   ],
+   "safety": "Steel wool has fine, sharp threads: you handle it, and your child looks. Keep it away from eyes and mouths. Throw it away wrapped in paper. Never near a battery, a spark or a flame: it can catch fire. Cooking oil: wipe up spills. You put the oily paper towel at once, and the oily tuft after the test, into a zip bag filled with water. Shut it and do not open it again. Never crumple them in a bin. Then do as the town's waste service says. Wash hands after."
+  },
+  "stone-doctor": {
+   "title": "Stone doctor",
+   "materials": "Paper and a pencil, or a camera.",
+   "setup": "Go together {where}. Walk slowly, look with the eyes, and touch only what is clean, dull and cool.",
+   "say": "Say, \"You are the stone doctor. Each patient gets a card: what is it made of, what is wrong, and who did it.\" Look for: {look}. Ask for each, \"Was it only broken, or changed into something new? How can you tell?\" Ask, \"What would you do to help it last?\" Often both kinds of wear work together: a crack lets water in.",
+   "watch": [
+    {
+     "see": "Gives a sign for the answer, such as a new color.",
+     "means": "Your child reads traces well.",
+     "next": "Ask, \"Which of our patients will look worst in a hundred years?\""
+    },
+    {
+     "see": "Blames people for all of it.",
+     "means": "Some of it is true, such as bumps and paint.",
+     "next": "Ask, \"What if nobody ever came here?\""
+    },
+    {
+     "see": "Cannot decide.",
+     "means": "That is right: many cases are both.",
+     "next": "Write both, with an arrow from one to the other."
+    }
+   ],
+   "safety": "Streets: stay together, away from traffic. No climbing on walls or graves. Sharp rust and broken metal: look only. A cut from it: wash it and show a doctor or nurse. Old paint may hold lead: do not scratch or touch flakes, and wash hands after. Be quiet and kind in a graveyard."
+  }
+ },
+ "lines": {
+  "new-or-same": "Is the rock or metal turned into a new material, or only broken into smaller bits? Tap one. Then tap the check mark.",
+  "new-or-same.new": "This is chemical: a new material is made, or the rock dissolves in water.",
+  "new-or-same.same": "This is mechanical: the bits are the same material as before.",
+  "new-or-same.r1": "Iron, water and oxygen make rust, and rust is not iron any more.",
+  "new-or-same.r2": "The weak acid in rain dissolves marble.",
+  "new-or-same.r3": "The limestone dissolves and is carried off in the water.",
+  "new-or-same.r4": "Clay is another mineral than feldspar.",
+  "new-or-same.r5": "Copper, air and rain make a new green material.",
+  "new-or-same.r6": "The acid dissolves some of the minerals.",
+  "new-or-same.r7": "The shell turns into other materials, and one of them is a gas.",
+  "new-or-same.r8": "Iron in the rock has rusted.",
+  "new-or-same.r9": "The rain of many years has dissolved the edges.",
+  "new-or-same.r10": "It dissolves. No bits are left, and the salt is in the water.",
+  "new-or-same.r11": "These are two halves of the same rock.",
+  "new-or-same.r12": "The slab is in pieces, and each piece is still that stone.",
+  "new-or-same.r13": "The chips are the same rock, only smaller.",
+  "new-or-same.r14": "Grinding makes dust of the same rock.",
+  "new-or-same.r15": "It looks like flour, but it is ground rock.",
+  "new-or-same.r16": "It grew and shrank a little each day until it broke. Nothing new was made.",
+  "new-or-same.r17": "These are two sticks of the same chalk.",
+  "new-or-same.r18": "The salt only pushes. The grains are the same stone as before.",
+  "new-or-same.r19": "The red dust is still brick. It was red before, so this is no rust.",
+  "new-or-same.r20": "Gravel is granite in small pieces.",
+  "chem-why.graves": "Which one, and why? Tap one. Then tap the check mark.",
+  "chem-why.graves.why": "Marble is made of the mineral calcite, which weak acid dissolves. Granite is mostly quartz and feldspar.",
+  "chem-why.crushed": "Which is gone first, and what does it show about rock? Tap one. Then tap the check mark.",
+  "chem-why.crushed.why": "Rock that ice has broken up has more outside for water to work on.",
+  "chem-why.desert": "Which keeps its face longer? Tap one. Then tap the check mark.",
+  "chem-why.desert.why": "This kind of weathering needs water, and warmth speeds it up.",
+  "chem-why.caves": "What made the caves? Tap one. Then tap the check mark.",
+  "chem-why.caves.why": "Rain picks up a gas from air and soil and becomes a very weak acid. Smoke makes it stronger.",
+  "chem-why.sand": "Where did the feldspar go? Tap one. Then tap the check mark.",
+  "chem-why.sand.why": "Quartz hardly changes. Feldspar slowly becomes clay, and clay is carried far out as mud.",
+  "chem-why.roof": "What does that do for the statue? Tap one. Then tap the check mark.",
+  "chem-why.roof.why": "Without rain there is hardly any acid water to dissolve it.",
+  "chem-why.soil": "What would we miss in the garden? Tap one. Then tap the check mark.",
+  "chem-why.soil.why": "Clay is an important part of good soil.",
+  "chem-why.sink": "What may have happened? Tap one. Then tap the check mark.",
+  "chem-why.sink.why": "Water had dissolved the rock below for a very long time, and the end came fast. Keep far away from such a hole and tell a grown-up.",
+  "chem-why.paint": "What is the paint for? Tap one. Then tap the check mark.",
+  "chem-why.paint.why": "Without water and oxygen iron does not rust."
+ }
+}

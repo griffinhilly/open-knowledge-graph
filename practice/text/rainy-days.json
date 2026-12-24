@@ -1,0 +1,184 @@
+{
+ "title": "Rainy days",
+ "intro": "Rain is water that falls from clouds, when tiny drops or bits of ice join and grow heavy, and it can be light or heavy, short or long. Afterward it soaks in, runs off, makes puddles or dries into the air; living things need the water, and thunder means go indoors.",
+ "errors": {},
+ "tasks": {
+  "did-it-rain": {
+   "title": "Did it rain",
+   "materials": "Nothing to gather.",
+   "setup": "{when}, go out together. Do not say that it rained.",
+   "say": "\"What happened out here while we were inside? How can you tell?\" Look at {look}, then ask, \"What else shows it?\" For you: clues may be puddles, dark wet ground, drops or a fresh earthy smell.",
+   "watch": [
+    {
+     "see": "Finds one or more clues and says it rained.",
+     "means": "Your child may be working out what happened from what it left.",
+     "next": "Ask, \"Was it a little rain or a lot? How can we tell?\""
+    },
+    {
+     "see": "Says somebody watered it.",
+     "means": "That is a good idea, since watering makes things wet too.",
+     "next": "Ask, \"Would they have watered the roof and the street?\""
+    },
+    {
+     "see": "Says it is wet, and no more.",
+     "means": "Your child has seen the clue.",
+     "next": "Ask, \"Where could all this water have come from?\""
+    },
+    {
+     "see": "Goes straight to the puddles.",
+     "means": "Puddles are the best clue.",
+     "next": "Play first, then ask, \"How did this get here?\""
+    }
+   ],
+   "safety": "If there is thunder, stay indoors until 30 minutes after the last thunder, and do not use the tap, bath or shower while it thunders. Puddles must be shallow and clean, with you within reach. Never go into flood water, ditches or storm drains. No puddles in streets or driveways. Hold hands near streets. Wet ground is slippery. Wash hands after."
+  },
+  "rain-on-the-table": {
+   "title": "Make it rain",
+   "materials": "Use {with}.",
+   "setup": "Listen to real rain first if there is some. Sit side by side.",
+   "say": "Tell the weather slowly, as {story}. Your child makes it with {with}. For you, it sounds {sound}. Then your child tells or makes the rain and you follow.",
+   "watch": [
+    {
+     "see": "Changes how loud and how many.",
+     "means": "Your child may hear that rain comes in kinds.",
+     "next": "Ask, \"Which kind would soak you fastest?\""
+    },
+    {
+     "see": "Gets louder but not quicker, or quicker but not louder.",
+     "means": "Two changes at once are hard.",
+     "next": "Do one change: only a few drops, then many."
+    },
+    {
+     "see": "Drums hard the whole time.",
+     "means": "Drumming is fun.",
+     "next": "Do the stop first: \"Rain, rain, and stop.\""
+    },
+    {
+     "see": "Does not like the noise.",
+     "means": "Some children feel sound strongly.",
+     "next": "Make it with one finger, or in the air with no sound."
+    }
+   ],
+   "safety": "Keep it gentle near ears."
+  },
+  "two-cups-out": {
+   "title": "Two cups outside",
+   "materials": "Two clear plastic cups of the same shape, and a few stones too big to swallow to stop them tipping. Put the same number of stones in each.",
+   "setup": "Choose a day with rain on the way and no thunder. Stand one cup {a} and one {b}. Leave them {long}. If no rain comes, pour from a watering can over both places.",
+   "say": "Before, ask, \"Which cup will catch more? Why?\" After, stand them side by side and ask, \"Which has more? How can you tell?\" For you: usually {usual}.",
+   "watch": [
+    {
+     "see": "Guesses the open one, because rain falls from above.",
+     "means": "Your child may picture rain coming down from the sky.",
+     "next": "Ask, \"Where could we put a cup to get none at all?\""
+    },
+    {
+     "see": "Guesses with no reason.",
+     "means": "A guess is a start.",
+     "next": "Look up from each spot and ask what is over the cup."
+    },
+    {
+     "see": "Compares by looking at the water level.",
+     "means": "That is a fair way, since the cups and stones match.",
+     "next": "Ask, \"How much more? Show me with your fingers.\""
+    },
+    {
+     "see": "Wants to drink it.",
+     "means": "It looks clean.",
+     "next": "Say, \"Rain can pick up germs and dirt. We give it to a plant.\""
+    }
+   ],
+   "safety": "If there is thunder or lightning, stay indoors until 30 minutes after the last thunder. Do not drink the water. Empty both cups the same day, because standing water is a drowning risk for small children. Keep the cups where people do not walk. Use only a bush you know is safe, and nothing from it goes in the mouth."
+  },
+  "raincoat-test": {
+   "title": "The raincoat test",
+   "materials": "Two covers to compare: {a}, and {b}. Also {toy}, a tray, two small plastic tubs to turn upside down, a cup of water and a teaspoon.",
+   "setup": "Turn the tubs upside down on the tray and set one thing on each, above any water that runs off. Cover one with {a} and the other with {b}. The covers lie flat and reach past the edges.",
+   "say": "\"Rain is coming. Which one will stay dry? Why?\" Your child drips five teaspoons of rain on each cover, slowly. Wait a minute, lift the covers and feel underneath. For you: {good} keeps water off better, and the other lets it soak through.",
+   "watch": [
+    {
+     "see": "Guesses, tests, and says what happened.",
+     "means": "Your child is learning from the test.",
+     "next": "Ask, \"What else at home would make a good raincoat?\""
+    },
+    {
+     "see": "Chooses the thicker or prettier cover.",
+     "means": "That is a sensible first idea.",
+     "next": "Test it, and let the feel decide."
+    },
+    {
+     "see": "Pours it all at once.",
+     "means": "Pouring is fun.",
+     "next": "Dry the tray and start again with a spoon. Water that runs in from the side spoils the test."
+    },
+    {
+     "see": "Both are wet.",
+     "means": "Water may have run in at the edge.",
+     "next": "Use bigger covers and fewer spoonfuls."
+    }
+   ],
+   "safety": "If you use foil, you tear it, because edges can scratch. No plastic bags near faces. Wipe up spills, and empty the cup and tray after. Small toys, tissue balls and foil bits are a choking risk for a child under 3 or one who mouths things. Use toys too big to swallow, and pick up every bit after."
+  },
+  "ring-round-the-puddle": {
+   "title": "Ring round a puddle",
+   "materials": "You need {mark}.",
+   "setup": "Stay away from cars and bikes. Find or make {ground}. Draw or lay a line round its edge. Go back {back}.",
+   "say": "First ask, \"What will the puddle do?\" When you come back ask, \"What is different? Where do you think the water went?\" For you: some soaks into cracks and soil and some dries into the air, and more rain makes the puddle grow. In the shade or on a damp day it changes slowly.",
+   "watch": [
+    {
+     "see": "Says it got smaller and the ring stayed.",
+     "means": "Your child is comparing two times.",
+     "next": "Draw a new ring and ask, \"Where will the edge be next time?\""
+    },
+    {
+     "see": "Says the water has gone or disappeared.",
+     "means": "Nearly every young child puts it this way, because where it went cannot be seen.",
+     "next": "Say, \"Some went into the ground and some into the air, in bits too small to see.\""
+    },
+    {
+     "see": "Says the ground or the sun drank it.",
+     "means": "That is a good picture of part of it.",
+     "next": "Ask, \"How could we test that?\" Try one puddle in the sun and one in the shade."
+    },
+    {
+     "see": "Jumps in and splashes it away.",
+     "means": "That is another way for a puddle to go.",
+     "next": "Ask, \"Where is that water now?\" Draw a new ring."
+    }
+   ],
+   "safety": "If there is thunder, stay indoors until 30 minutes after the last thunder, and do not use the tap, bath or shower while it thunders. The puddle must be shallow, with you within reach. Never go into flood water, ditches or storm drains. No puddles in streets or driveways. Pick up any string after, and never put it around the neck. Bits of chalk are a choking risk for a child under 3 or one who mouths things. Wash hands after. On a dry path in the sun, test the ground with the back of your hand, because it can burn. On a balcony, stay beside your child, with nothing to climb on near the rail.",
+   "values": {
+    "a puddle you pour yourself on a dry path or balcony, about two cups of water": "a puddle on a dry path or balcony by pouring about two cups of water"
+   }
+  },
+  "drops-join-up": {
+   "title": "Drops join up",
+   "materials": "You need {plate}, a little water in a cup, {tool} and a towel.",
+   "setup": "Set {plate} down flat. Dip {tool} in the water and dot many tiny drops on it.",
+   "say": "\"Can you push the little drops until they meet? What do they do?\" Then slowly tip {plate} and ask, \"Which ones run down first? Why?\" For you: drops join when they touch, and the big heavy ones run first. Then say, \"In a cloud, tiny drops join too, until they are heavy enough to fall. That is rain.\"",
+   "watch": [
+    {
+     "see": "Says little ones made a big one, and it fell or ran.",
+     "means": "Your child may see why big drops come down.",
+     "next": "Ask, \"So why do some clouds bring no rain?\""
+    },
+    {
+     "see": "Pushes drops together for a long time.",
+     "means": "Your child is finding out how water behaves.",
+     "next": "Stay with that, and tip the plate later."
+    },
+    {
+     "see": "Says the cloud breaks open or has a tap.",
+     "means": "This is a common picture.",
+     "next": "Say, \"No hole is needed. The drops get heavy and fall.\""
+    },
+    {
+     "see": "The drops spread flat and will not roll.",
+     "means": "The surface is worn, or has soap on it.",
+     "next": "Rinse and dry it, or use foil."
+    }
+   ],
+   "safety": "No poking with a straw near eyes, ears or nose. Wipe up spills. Use a plastic plate, not glass or china."
+  }
+ }
+}

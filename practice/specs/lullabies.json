@@ -1,0 +1,126 @@
+{
+ "topic": "lullabies",
+ "understand": {
+  "what": "a lullaby = a song sung to help someone, often a baby, rest or fall asleep",
+  "sound": "many are slow, quiet and smooth, and repeat a lot | they are not all alike",
+  "words": "the words may be about anything, also a fire truck",
+  "voice": "any voice and any language will do; a hum is enough",
+  "limit": "no song can make anyone sleep; it is for resting",
+  "sleep": "a baby under one sleeps in its own flat, firm sleep place, on the back, with nothing soft in it"
+ },
+ "can": {
+  "sing": {"claim": "produce", "does": "sings or hums something slow while rocking a toy"},
+  "hear": {"claim": "recognize", "does": "hears which of two ways of singing would suit a tired toy, and shows why"},
+  "mend": {"claim": "explain", "does": "tells or shows what to change in a lullaby that went wrong"},
+  "turn": {"claim": "transfer", "does": "turns a lively song into a sleepy one"},
+  "make": {"claim": "produce", "does": "makes up a sleepy song about something"}
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "rock-a-toy",
+   "can": "sing", "mode": "MAKE", "judge": "nobody", "medium": "adult", "level": 1, "gen": "adultCard",
+   "params": {"slots": {
+    "song": ["hum any slow tune", "sing a song you both know, slowly", "sing only \"loo, loo, loo\""],
+    "rock": ["hold it in your arms and sway", "lay it across your knees and rock them a little", "lay it on a cushion and pat it softly"]
+   }},
+   "materials": "a soft toy | a cushion if you like",
+   "setup": "sit down together, on the floor or a rug | say: this toy has had a long day",
+   "ask": "the toy: {rock} | adult begins: {song} | say: come in when you like, or only rock | get slower and softer | then child sings and you do the rocking",
+   "watch": [
+    {"see": "rocks and sings, or hums", "means": "is putting the song and the slow move together", "next": "you stop singing; does child go on alone?"},
+    {"see": "only rocks", "means": "listening and rocking are a full part", "next": "you keep singing"},
+    {"see": "says: I am not a baby", "means": "may think lullabies are only for babies", "next": "say: anyone may like one; this one is for the toy, or for me"},
+    {"see": "gets louder and wilder", "means": "may not be in a quiet mood", "next": "laugh, sing the wild song too, and try this another time"},
+    {"see": "falls asleep", "means": "was tired", "next": "carry child to own bed | a baby under one: onto the back in own sleep place, nothing soft in it"}
+   ],
+   "safety": "the cushion is for the toy | a real baby sleeps in its own flat, firm sleep place, on the back, with nothing soft in it: no toy, pillow or loose blanket | never fall asleep with a baby on a sofa or in an armchair | a real baby is never shaken or swung about"
+  },
+  {
+   "id": "which-one-for-the-tired-toy",
+   "can": "hear", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"slots": {}, "swap": ["a", "b"], "rows": [
+    {"a": "softly and slowly", "b": "just as softly, but very fast", "answer": "the slow one"},
+    {"a": "slowly and quietly", "b": "just as slowly, but loud and strong", "answer": "the quiet one"},
+    {"a": "softly, with the notes gliding into each other", "b": "just as softly, but with short, hopping notes", "answer": "the gliding one"}
+   ]},
+   "materials": "a soft toy",
+   "setup": "choose one short tune and use it both times, hummed with no words | loud means strong, not shouting",
+   "ask": "say: the toy is tired; I hum a tune in two ways | first way: {a} | second way: {b} | ask: which way shall I hum for the toy? rock the toy to that one | then: and what could the toy do to the other one? show me | most people would take {answer} | then child hums, any way child likes, and you move the toy to it",
+   "watch": [
+    {"see": "rocks to one and hops or marches to the other", "means": "may hear what makes the two ways different", "next": "ask: what did my voice do in the one for sleeping?"},
+    {"see": "takes the other one, with a reason", "means": "people like different things at bedtime", "next": "say: that could be; try it on the toy and see how you rock"},
+    {"see": "takes the one that came last", "means": "may remember it best", "next": "hum both again in the other order"},
+    {"see": "rocks the same way to both", "means": "may like rocking, or not hear the difference yet", "next": "make the difference much bigger"},
+    {"see": "wants only the lively one", "means": "is wide awake", "next": "dance to it first; the tired toy can wait"}
+   ],
+   "safety": "loud never near an ear | clear floor for hopping"
+  },
+  {
+   "id": "oh-no-wide-awake",
+   "can": "mend", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"slots": {}, "rows": [
+    {"flaw": "much too fast", "fix": "slower"},
+    {"flaw": "in a big, loud voice", "fix": "softer"},
+    {"flaw": "with a stop and a hop after every word", "fix": "smoother, one word flowing into the next"},
+    {"flaw": "softly, but with a silly \"beep!\" in the middle of each line", "fix": "without the surprise"}
+   ]},
+   "materials": "a soft toy",
+   "setup": "choose a slow song you both know, or hum a tune | child holds the toy | adult sings it wrong on purpose: {flaw}",
+   "ask": "say, as the toy: I am wide awake! | ask: what is wrong with my lullaby? tell me how to sing it | adult does exactly what child says, and no more | child goes on giving orders until the toy can rest | one way to mend it: {fix} | then child sings it wrong, and you mend it",
+   "watch": [
+    {"see": "names or shows what to change", "means": "may know what makes a song restful", "next": "put two slips in at once"},
+    {"see": "says only: sing it nicely", "means": "hears that something is off, not yet what", "next": "sing one line each way and ask: which part of my voice changed?"},
+    {"see": "changes something else, such as the words", "means": "words can wake one up too", "next": "do it, then ask: is the toy asleep now, or is there more?"},
+    {"see": "loves the wrong one and wants it again", "means": "the joke is good", "next": "do it once more, then let the toy get tired"}
+   ],
+   "safety": "loud is strong, not shouting, never near an ear"
+  },
+  {
+   "id": "put-the-bus-to-bed",
+   "can": "turn", "mode": "DO", "judge": "adult", "medium": "adult", "level": 3, "gen": "adultCard",
+   "params": {"slots": {}, "rows": [
+    {"song": "The Wheels on the Bus", "lively": "the horn that goes beep, beep, beep", "idea": "a long, soft beep, like a yawn"},
+    {"song": "Old MacDonald Had a Farm", "lively": "the animals and their sounds", "idea": "each animal whispers its sound and lies down"},
+    {"song": "If You're Happy and You Know It", "lively": "the claps", "idea": "a slow pat on the toy in place of each clap, or new words: if you're sleepy and you know it, close your eyes"},
+    {"song": "Pop Goes the Weasel", "lively": "the pop", "idea": "a tiny pop with the lips, or a yawn"}
+   ]},
+   "materials": "a soft toy",
+   "setup": "sing it first the usual, lively way: {song} | another lively song your family knows is just as good; then find its liveliest part",
+   "ask": "say: now it is night, and this song wants to go to bed too; how can we sing it? | try child's way together | then ask: and what about {lively}? | one idea: {idea} | rock the toy to the new song | does it fit the rocking?",
+   "watch": [
+    {"see": "makes it slower, softer or smoother", "means": "may know how to turn a song into a lullaby", "next": "ask for another song child would like to put to bed"},
+    {"see": "makes it very soft, but as fast as before", "means": "may think soft is all it takes", "next": "rock the toy slowly and sing to the rocking"},
+    {"see": "begins slowly and speeds up", "means": "the old way pulls", "next": "let the rocking lead; sing only one line"},
+    {"see": "says that song is not for sleeping", "means": "knows what it is for", "next": "say: right; that is what makes it funny; shall we try one line?"}
+   ],
+   "safety": ""
+  },
+  {
+   "id": "good-night-pancake",
+   "can": "make", "mode": "MAKE", "judge": "nobody", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"slots": {
+    "thing": ["a pancake", "a fire truck", "a left shoe", "a noisy dinosaur", "a wet umbrella"],
+    "end": ["sing it again, smaller each time, until only your lips move", "sing it to somebody else at home, if your child wants to", "keep it for tonight and sing it at bedtime"]
+   }},
+   "materials": "none",
+   "setup": "a quiet moment | the one who cannot sleep today: {thing}",
+   "ask": "adult sings slowly, on any two notes: good night, good night | say: this song is for {thing}; what does it need to hear? | child gives a word or a line, you sing it; or child sings | nonsense is fine; it need not rhyme | what is the oddest thing we can put to bed? | at the end: {end}",
+   "watch": [
+    {"see": "gives a line, a word or a sound", "means": "is making the song with you", "next": "sing it straight away, just as it came"},
+    {"see": "tells a long story", "means": "has a lot for it to say", "next": "take one bit of it and sing it over and over"},
+    {"see": "says: I do not know", "means": "an open question can be hard", "next": "ask: is it cold, hungry or not tired at all? sing the answer"},
+    {"see": "makes the words loud and wild", "means": "enjoys the joke", "next": "sing the wild words very softly"}
+   ],
+   "safety": "nothing real goes to bed: no food, no umbrella and no hard toy in a sleep place | nothing soft in a baby's sleep place"
+  }
+ ],
+ "left_out": {
+  "telling a story for sleeping time": "bedtime-stories has it",
+  "putting a toy to bed step by step": "sleep-and-rest has it",
+  "asking someone for a song from when they were small": "familiar-songs has it, and the lesson",
+  "where a song comes from": "the lesson has it",
+  "does a lullaby make you sleepy": "a child's own feeling, never marked",
+  "any screen task": "a screen near bedtime works against it"
+ }
+}

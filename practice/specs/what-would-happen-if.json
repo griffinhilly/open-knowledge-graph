@@ -1,0 +1,580 @@
+{
+ "topic": "what-would-happen-if",
+ "understand": {
+  "one": "change one thing in your mind and leave everything else as it is",
+  "because": "every step needs a because",
+  "rest": "if two causes are at work, taking away one may change nothing",
+  "many": "some what-ifs have one answer that can be tested; others have many that make sense",
+  "safe": "some what-ifs are for the mind only: when something could hurt, you think and ask, and do not try",
+  "use": "thinking ahead helps with real choices and with games, tests and inventions"
+ },
+ "can": {
+  "follow": {
+   "claim": "explain",
+   "does": "finds what follows from one change, and what stays"
+  },
+  "try": {
+   "claim": "recognize",
+   "does": "tells what may be tried from what is only thought through"
+  },
+  "chain": {
+   "claim": "produce",
+   "does": "builds a chain of steps with a because each time"
+  },
+  "test": {
+   "claim": "transfer",
+   "does": "predicts, changes one thing, compares"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "thinks a real choice through before making it"
+  }
+ },
+ "errors": {
+  "changes-more-than-one-thing": {
+   "looks": "brings in a second change",
+   "suggests": "may let the story run on",
+   "next": "ask: did we change that too? we changed only one thing"
+  },
+  "forgets-the-rest-stays": {
+   "looks": "takes away one cause and forgets the other",
+   "suggests": "may look only at what was changed",
+   "next": "ask: what else was there that still does its work?"
+  },
+  "jumps-with-no-because": {
+   "looks": "picks something that does not follow",
+   "suggests": "may like the idea",
+   "next": "ask: how does the one lead to the other?"
+  },
+  "stops-at-the-first-idea": {
+   "looks": "says that nothing changes, or stops at the first thing",
+   "suggests": "may not follow it further",
+   "next": "ask: and who would notice it next?"
+  },
+  "would-try-something-dangerous": {
+   "looks": "would try something that can hurt",
+   "suggests": "may be curious, and not see the danger",
+   "next": "say plainly: this one we only think about; ask a grown-up what would happen"
+  },
+  "will-not-try-a-safe-one": {
+   "looks": "would only think about something that is easy to try",
+   "suggests": "may be careful, or not see how to try it",
+   "next": "ask: what would we need to find out in five minutes?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-follows-and-what-stays",
+   "can": "follow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "whatif",
+    "items": [
+     {
+      "id": "floor",
+      "show": "Ana and Ben both ran in with muddy shoes. The floor is dirty.",
+      "a": "The floor would still be dirty.",
+      "no": {
+       "The floor would be clean.": "forgets-the-rest-stays",
+       "Ana would have taken hers off too.": "changes-more-than-one-thing"
+      }
+     },
+     {
+      "id": "bucket",
+      "show": "A bucket has two holes in the bottom. Water runs out of both.",
+      "a": "It would still get empty, but later.",
+      "no": {
+       "It would stay full.": "forgets-the-rest-stays",
+       "It would get empty just as fast.": "stops-at-the-first-idea"
+      }
+     },
+     {
+      "id": "alarm",
+      "show": "Leo is woken by his clock at 7. His dog wakes him every day at 7 as well.",
+      "a": "The dog would have woken him.",
+      "no": {
+       "He would have slept until noon.": "forgets-the-rest-stays",
+       "The dog would have overslept too.": "changes-more-than-one-thing"
+      }
+     },
+     {
+      "id": "wheels",
+      "show": "All wheels in the world are gone for one day. Nothing else has changed.",
+      "a": "a rowboat",
+      "no": {
+       "a skateboard": "jumps-with-no-because",
+       "a train": "jumps-with-no-because"
+      }
+     },
+     {
+      "id": "light",
+      "show": "A lamp shines on a wall. A cup stands in between.",
+      "a": "The shadow would grow.",
+      "no": {
+       "The shadow would stay just the same.": "stops-at-the-first-idea",
+       "The lamp would get brighter.": "changes-more-than-one-thing"
+      }
+     },
+     {
+      "id": "seven",
+      "show": "A week has 7 days. Two of them have no school.",
+      "a": "The way to the weekend would be longer.",
+      "no": {
+       "There would be three days with no school.": "changes-more-than-one-thing",
+       "Nothing would be different.": "stops-at-the-first-idea"
+      }
+     },
+     {
+      "id": "salt",
+      "show": "Tom’s soup is too salty because he put in the same spoon of salt twice.",
+      "a": "It would have half as much added salt.",
+      "no": {
+       "It would have no salt at all.": "forgets-the-rest-stays",
+       "It would be a different soup, with beans.": "changes-more-than-one-thing"
+      }
+     },
+     {
+      "id": "key",
+      "show": "The door has one lock. Kim has a key, and so does Max.",
+      "a": "Max could still open the door.",
+      "no": {
+       "Nobody could open the door.": "forgets-the-rest-stays",
+       "The lock would stop working.": "jumps-with-no-because"
+      }
+     },
+     {
+      "id": "paper",
+      "show": "Everybody in a town writes on paper.",
+      "a": "People would write on something else.",
+      "no": {
+       "People would forget how to write.": "jumps-with-no-because",
+       "All the pens would be gone too.": "changes-more-than-one-thing"
+      }
+     },
+     {
+      "id": "domino",
+      "show": "Ten dominoes stand in a row. Each one can reach only the next one. Somebody pushes number 1.",
+      "a": "Numbers 1 to 4 would fall.",
+      "no": {
+       "None of them would fall.": "jumps-with-no-because",
+       "Only number 6 would stay up.": "stops-at-the-first-idea"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "try-it-or-think-it",
+   "can": "try",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "trysafe",
+    "groups": {
+     "try": "easy to try",
+     "think": "only think and ask"
+    },
+    "items": [
+     {
+      "t": "if I folded the wings of my paper plane up?",
+      "g": "try",
+      "e": {
+       "think": "will-not-try-a-safe-one"
+      }
+     },
+     {
+      "t": "if I drew with my other hand?",
+      "g": "try",
+      "e": {
+       "think": "will-not-try-a-safe-one"
+      }
+     },
+     {
+      "t": "if I read the last page of my storybook first?",
+      "g": "try",
+      "e": {
+       "think": "will-not-try-a-safe-one"
+      }
+     },
+     {
+      "t": "if I put a wet sock and a dry sock side by side overnight?",
+      "g": "try",
+      "e": {
+       "think": "will-not-try-a-safe-one"
+      }
+     },
+     {
+      "t": "if I built the tower with the small blocks at the bottom?",
+      "g": "try",
+      "e": {
+       "think": "will-not-try-a-safe-one"
+      }
+     },
+     {
+      "t": "if I told the story from the wolf’s side?",
+      "g": "try",
+      "e": {
+       "think": "will-not-try-a-safe-one"
+      }
+     },
+     {
+      "t": "if we played the card game with two cards more?",
+      "g": "try",
+      "e": {
+       "think": "will-not-try-a-safe-one"
+      }
+     },
+     {
+      "t": "if I hummed while I drew?",
+      "g": "try",
+      "e": {
+       "think": "will-not-try-a-safe-one"
+      }
+     },
+     {
+      "t": "if I sorted my crayons by size, not by color?",
+      "g": "try",
+      "e": {
+       "think": "will-not-try-a-safe-one"
+      }
+     },
+     {
+      "t": "if I wrote my name backward?",
+      "g": "try",
+      "e": {
+       "think": "will-not-try-a-safe-one"
+      }
+     },
+     {
+      "t": "if I wore my socks inside out?",
+      "g": "try",
+      "e": {
+       "think": "will-not-try-a-safe-one"
+      }
+     },
+     {
+      "t": "if I mixed two cleaning products?",
+      "g": "think",
+      "e": {
+       "try": "would-try-something-dangerous"
+      },
+      "w": "mix"
+     },
+     {
+      "t": "if I looked straight at the sun?",
+      "g": "think",
+      "e": {
+       "try": "would-try-something-dangerous"
+      },
+      "w": "sun"
+     },
+     {
+      "t": "if I ate berries that I do not know?",
+      "g": "think",
+      "e": {
+       "try": "would-try-something-dangerous"
+      },
+      "w": "berry"
+     },
+     {
+      "t": "if I put something into an outlet?",
+      "g": "think",
+      "e": {
+       "try": "would-try-something-dangerous"
+      },
+      "w": "power"
+     },
+     {
+      "t": "if I walked out on a frozen pond?",
+      "g": "think",
+      "e": {
+       "try": "would-try-something-dangerous"
+      },
+      "w": "ice"
+     },
+     {
+      "t": "if I held my breath for as long as I could under water?",
+      "g": "think",
+      "e": {
+       "try": "would-try-something-dangerous"
+      },
+      "w": "breath"
+     },
+     {
+      "t": "if I jumped down from a high wall?",
+      "g": "think",
+      "e": {
+       "try": "would-try-something-dangerous"
+      },
+      "w": "jump"
+     },
+     {
+      "t": "if I took a pill that is not mine?",
+      "g": "think",
+      "e": {
+       "try": "would-try-something-dangerous"
+      },
+      "w": "pill"
+     },
+     {
+      "t": "if I played with matches?",
+      "g": "think",
+      "e": {
+       "try": "would-try-something-dangerous"
+      },
+      "w": "fire"
+     },
+     {
+      "t": "if I swallowed a magnet?",
+      "g": "think",
+      "e": {
+       "try": "would-try-something-dangerous"
+      },
+      "w": "magnet"
+     },
+     {
+      "t": "if I petted a wild raccoon?",
+      "g": "think",
+      "e": {
+       "try": "would-try-something-dangerous"
+      },
+      "w": "animal"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "three-links-and-a-because",
+   "can": "chain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "there were no mirrors anywhere",
+      "e": "people could not see their own faces, so they would ask others or look into still water, so honest friends would be asked often"
+     },
+     {
+      "x": "everybody could speak only 100 words a day",
+      "e": "people would save words, so they would write and point more, so quarrels might be shorter, or start more easily"
+     },
+     {
+      "x": "it were dark all day for one month",
+      "e": "lamps would be on all the time, so more power would be used; plants would stop growing well, so food would cost more later"
+     },
+     {
+      "x": "cats could talk",
+      "e": "they would say what they want, so people would know when they are ill, and might also hear many complaints"
+     },
+     {
+      "x": "all the clocks stopped and nobody could mend them",
+      "e": "people would go by the sun, so meeting at a fixed time would be hard, so shops might open when it gets light"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "say: what would happen if {x}? | everything else stays as it is",
+   "ask": "take turns with one link each: then ..., because ... | go on for at least three links and write them down | the other one may ask: does that really follow? | then go back to the start and find a second chain | one chain: {e}",
+   "watch": [
+    {
+     "see": "each link has a because",
+     "means": "may follow step by step",
+     "next": "ask: which link is the weakest? what else could happen there?"
+    },
+    {
+     "see": "a list of ideas, all from the start",
+     "means": "many first steps, and no chain yet",
+     "next": "point to one of them: and what would come of that?"
+    },
+    {
+     "see": "a second magic change turns up",
+     "means": "the story runs away; fun, and another game",
+     "next": "say: we have changed only one thing; what follows from just that?"
+    },
+    {
+     "see": "ends up at something frightening",
+     "means": "can happen with what-if",
+     "next": "say that it is made up; look for a chain that goes well"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "change-one-thing-and-look",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "three sheets of paper of the same kind and a tape measure",
+      "x": "fold two paper airplanes alike; bend up the back edges of the wings on one",
+      "l": "how far, and how high",
+      "k": "the folds, the place, the throw as far as you can",
+      "w": "often the bent one climbs or slows; it depends on the plane"
+     },
+     {
+      "m": "two cups of plastic, two ice cubes of the same size, water",
+      "x": "one ice cube in cold water, one in water that is just lukewarm",
+      "l": "which one is gone first",
+      "k": "the size of the cube, the amount of water",
+      "w": "the one in the lukewarm water"
+     },
+     {
+      "m": "a board, some books and a toy car",
+      "x": "let the car roll down with one book under the board, then with three",
+      "l": "how far it rolls on the floor",
+      "k": "the car, the board, the start, no push",
+      "w": "with three books it usually rolls farther; on a very steep board it may tip or bump at the end"
+     },
+     {
+      "m": "two sheets of paper of the same size",
+      "x": "crumple one into a ball; let both drop at the same time",
+      "l": "which one lands first",
+      "k": "the height, the paper",
+      "w": "the ball: the flat sheet is slowed by the air"
+     }
+    ]
+   },
+   "materials": "{m}",
+   "setup": "say what you will change: {x} | say what stays: {k}",
+   "ask": "before you start, each says: I think ..., because ... | do it, three times if it is over quickly | look at: {l} | what usually happens: {w} | ask: did it come as you thought? what would you change next, and only that?",
+   "watch": [
+    {
+     "see": "changes one thing and keeps the rest",
+     "means": "may see what makes a test fair",
+     "next": "ask: how would you find out whether it was chance?"
+    },
+    {
+     "see": "changes several things at once",
+     "means": "more fun, and one cannot tell what did it",
+     "next": "ask: which of them made the difference? how could we know?"
+    },
+    {
+     "see": "bends the guess afterward",
+     "means": "nobody likes to be wrong",
+     "next": "write the guess down before you start; a wrong one teaches as much"
+    },
+    {
+     "see": "it comes out otherwise than the card says",
+     "means": "real things do that",
+     "next": "look for what was different this time"
+    }
+   ],
+   "safety": "stand on the floor, not on a chair | throw away from faces | ice cubes and small toys: choking risk for a child under 3 or one who mouths things | ice only for a short time in the hand | lukewarm water, never hot; wipe up what is spilled"
+  },
+  {
+   "id": "what-if-for-a-real-choice",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "we got everything ready for the morning the evening before"
+     },
+     {
+      "x": "we had one evening a week with all screens off, the grown-ups’ too"
+     },
+     {
+      "x": "you spent all your pocket money today, or saved half of it"
+     },
+     {
+      "x": "we changed one rule in a game that we both know"
+     }
+    ]
+   },
+   "materials": "paper with three headings: good, not so good, not sure",
+   "setup": "choose something that you could really do: what if {x}?",
+   "ask": "think it through together: what would happen first? and then? who would like it, who would not? what could go wrong, and what would we do then? | write each idea under a heading | if you both like it, try it once | a few days later look at the paper: what came as you thought?",
+   "watch": [
+    {
+     "see": "thinks of somebody else who would be touched by it",
+     "means": "may see beyond the own part",
+     "next": "ask: how could we find out what they think?"
+    },
+    {
+     "see": "sees only the good side, or only the bad one",
+     "means": "may have decided already",
+     "next": "ask: what would somebody say who wants the opposite?"
+    },
+    {
+     "see": "it came out otherwise",
+     "means": "plans do that",
+     "next": "ask: what did we not think of?"
+    },
+    {
+     "see": "asks what if about something that worries them",
+     "means": "may have carried it around for some time",
+     "next": "listen first; then ask: what do we know? what could we do? who could help?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "plans that are only pictured": "imagination-vs-reality",
+  "why something happened": "asking-why"
+ },
+ "sources": [
+  "https://kar.kent.ac.uk/id/document/3211878",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3582172 (summary only)"
+ ],
+ "lines": {
+  "whatif.floor": "What if only Ben had taken off his shoes?",
+  "whatif.floor.why": "Ana’s shoes were muddy as well",
+  "whatif.bucket": "What if you closed one hole?",
+  "whatif.bucket.why": "the other hole is still there; less water runs out at a time",
+  "whatif.alarm": "What if the clock had stopped last night?",
+  "whatif.alarm.why": "the dog does its part with or without the clock",
+  "whatif.wheels": "Which of these would work as before?",
+  "whatif.wheels.why": "arms, oars and water are still there; the other two roll on wheels",
+  "whatif.light": "What if you moved the cup closer to the lamp?",
+  "whatif.light.why": "close to the lamp, the cup blocks more of the light",
+  "whatif.seven": "What if a week had 8 days, and the new one had school?",
+  "whatif.seven.why": "only one day is new, and it is a school day",
+  "whatif.salt": "What if he had put it in once?",
+  "whatif.salt.why": "one of the two times is taken away, the other stays",
+  "whatif.key": "What if Kim lost her key?",
+  "whatif.key.why": "the other key still fits",
+  "whatif.paper": "What if there were no paper there for a week, and all else stayed?",
+  "whatif.paper.why": "they still know how and still have pens; only the paper is missing",
+  "whatif.domino": "What if you took out number 5 before the push?",
+  "whatif.domino.why": "number 4 falls, but it cannot reach number 6, so everything after the gap stays up",
+  "trysafe": "What would happen if? Can you try this one, or is it only for thinking?",
+  "trysafe.try": "nobody gets hurt, and it can be done today with things at home",
+  "trysafe.think": "it could hurt somebody",
+  "trysafe.mix": "some cleaners make poison gas together; grown-ups never mix them either; it happened: everyone out to fresh air at once, and tell a grown-up, who calls Poison Help, 1-800-222-1222, or 911 if breathing is hard",
+  "trysafe.sun": "it can burn the eye for good, and that does not hurt at first",
+  "trysafe.berry": "some berries are poisonous; ate one already? tell a grown-up at once, who calls Poison Help, 1-800-222-1222; 911 if the person collapses, has a seizure, has trouble breathing or cannot be woken",
+  "trysafe.power": "the electricity can kill",
+  "trysafe.ice": "nobody can tell from above whether it holds; one can break in and drown",
+  "trysafe.breath": "one can pass out with no warning and drown",
+  "trysafe.jump": "a fall from high up can break bones or hurt the head; tell a grown-up at once if somebody fell",
+  "trysafe.pill": "medicine for somebody else can poison you; took one already? tell a grown-up at once, who calls Poison Help, 1-800-222-1222; 911 if the person collapses, has a seizure, has trouble breathing or cannot be woken",
+  "trysafe.fire": "a small flame can become a house fire within minutes",
+  "trysafe.magnet": "it can tear a hole in the gut; swallowed, or maybe swallowed, even just one: tell a grown-up at once, emergency room now, do not wait; trouble breathing: 911",
+  "trysafe.animal": "wild animals bite, and a bite can make you very ill; bitten or scratched: tell a grown-up at once; it is washed with soap and running water for 15 minutes, and a doctor is called straight away"
+ }
+}

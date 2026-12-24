@@ -33,15 +33,24 @@ status: validated
 # Measurement Conversions (Metric)
 
 ## Core Idea
-The metric system is built on powers of 10, making conversions straightforward: kilo- means 1,000 of the base unit, centi- means 1/100, and milli- means 1/1,000. So 1 kilometer = 1,000 meters, 1 meter = 100 centimeters = 1,000 millimeters. The same prefixes apply to grams (mass) and liters (capacity). Converting between metric units is essentially multiplying or dividing by powers of 10 -- a direct application of place value understanding. The regularity of the metric system makes it far easier to convert within than the customary system.
+Metric units go up and down by 10, 100 and 1,000. The first part of a name tells you the size. Kilo means 1,000. Centi means a hundredth, and milli means a thousandth. This works the same way for meters, which measure length, for grams, which measure weight, and for liters, which measure liquid. When you change to a smaller unit, you multiply. When you change to a larger unit, you divide.
 
 ## How It's Best Learned
-Introduce metric prefixes as a consistent naming system rather than isolated facts. Use a place-value-style chart with metric prefixes (kilo, hecto, deka, base, deci, centi, milli). Practice with physical measurement: measure the same object in centimeters and millimeters to see the factor-of-10 relationship directly. Compare metric conversions to customary conversions to appreciate the simplicity.
+1. Learn the first parts of the names: kilo is 1,000, centi is a hundredth, milli is a thousandth.
+2. Measure one table in centimeters. Say what it will be in millimeters and in meters, then check with the tape. Let a metal tape run back slowly, since its edge and end can cut or pinch.
+3. Before each change, ask yourself: will the number get larger or smaller? A smaller unit needs a larger number.
+4. Then ask how many: 10 millimeters in a centimeter, 100 centimeters in a meter, 1,000 meters in a kilometer.
+5. Do the same with grams and kilograms, and with milliliters and liters. Each takes 1,000.
+6. Check that your answer can be true. Is a table 8 meters long?
+
+If you are stuck, draw one large unit and write into it how many small ones it holds.
 
 ## Common Misconceptions
-- Confusing the direction of the decimal point when converting (moving it left vs. right).
-- Mixing up the relative sizes of prefixes (thinking centi- is bigger than milli-).
-- Applying customary conversion factors to metric units or vice versa.
+- You go the wrong way. 3 kilometers are not 0.003 meters, because the smaller unit needs the larger number.
+- You think milli is larger than centi because 1,000 is larger than 100. A thousandth is smaller than a hundredth, and a millimeter is a tenth of a centimeter.
+- You take 10 for every step. From centimeters to meters it is 100, and from meters to kilometers 1,000.
+- You take 12 or 3. Those belong to feet and yards, not to meters.
+- You add the number instead of multiplying. 6 centimeters are 60 millimeters, not 16.
 
 ## Questions
 
@@ -55,22 +64,28 @@ Introduce metric prefixes as a consistent naming system rather than isolated fac
 - question: "Converting 450 centimeters to meters requires dividing by 100 because meters are larger than centimeters."
   type: true-false
   answer: true
-  explanation: "Since you are converting to a larger unit (meters), each meter contains more centimeters, so you need fewer meters — you divide. 450 ÷ 100 = 4.5 meters. A common error is multiplying when you should divide; the rule is: converting to a larger unit means dividing."
+  explanation: "100 centimeters make 1 meter, so there are fewer meters than centimeters. 450 ÷ 100 = 4.5. To change to a larger unit, you divide."
 
 - question: "What makes converting within the metric system easier than converting within the customary system (inches, feet, yards, miles)?"
   type: short-answer
-  answer: "Metric conversions always involve multiplying or dividing by powers of 10, which aligns with place value. Customary conversions use irregular factors like 12 (inches to feet), 3 (feet to yards), and 5,280 (feet to miles)."
-  explanation: "The metric system was designed around decimal regularity — each prefix is exactly 10 times the next. This means converting is equivalent to moving the decimal point, a direct application of place-value understanding. No such pattern exists in the customary system."
+  answer: "In the metric system you always multiply or divide by 10, 100 or 1,000, and that is easy with our numbers. With inches, feet, yards and miles, each step has another number: 12, 3 and 5,280."
+  explanation: "Each step in the chain kilo, hecto, deka, meter, deci, centi, milli is ten times the next one. The ones used most lie farther apart: 10 from millimeter to centimeter, 100 from centimeter to meter and 1,000 from meter to kilometer."
 ```
 
 ## Explainer
 
-You've probably measured things in centimeters or heard of kilometers and kilograms. What makes the metric system powerful is that all of its units connect through the number 10 — the same number that organizes your place-value system. Once you learn the prefixes, converting between metric units is simply a matter of moving the decimal point.
+Here are pairs to know. 1 kilometer is 1,000 meters. 1 meter is 100 centimeters, or 1,000 millimeters. 1 centimeter is 10 millimeters. 1 kilogram is 1,000 grams, and 1 gram is 1,000 milligrams. 1 liter is 1,000 milliliters. A metric ton is 1,000 kilograms.
 
-The three prefixes you need most are: **kilo-** (1,000 times the base unit), **centi-** (1/100 of the base unit), and **milli-** (1/1,000 of the base unit). The base units are meters for length, grams for mass, and liters for capacity. So: 1 kilometer = 1,000 meters; 1 meter = 100 centimeters = 1,000 millimeters; 1 kilogram = 1,000 grams.
+Before you change a number, ask: will it get larger or smaller? A smaller unit needs a larger number.
 
-To convert, you multiply or divide by the right power of 10. Going from a larger unit to a smaller one — like kilometers to meters — you multiply (by 1,000), so the decimal moves three places to the right and the number grows. Going from a smaller unit to a larger one — like centimeters to meters — you divide (by 100), so the decimal moves two places to the left and the number shrinks. A useful memory check: if you end up with a much smaller number after converting to a smaller unit, something went wrong.
+Say you want 4 kilometers in meters. Meters are smaller, so you multiply: 4 × 1,000 = 4,000. Now change 650 centimeters to meters. Meters are larger, so you divide: 650 ÷ 100 = 6.5.
 
-A visual aid: arrange the prefixes from largest to smallest — kilo, hecto, deka, (base), deci, centi, milli. Each step to the right is ×10 (more, smaller units); each step to the left is ÷10 (fewer, larger units). Count how many steps you're moving and shift the decimal that many places in the same direction.
+With a decimal number, the point moves as many places as there are zeros. So 3.5 kilograms are 3,500 grams.
 
-Compare this to the customary system: 1 foot = 12 inches, 1 yard = 3 feet, 1 mile = 5,280 feet. There's no consistent pattern — each conversion requires a different factor you have to memorize. The metric system's elegance comes from that single design principle: everything connects through 10.
+Here is the whole chain, from large to small: kilo, hecto, deka, the unit itself, deci, centi, milli. Each step is ten times the next. One step is 10, so 10 deciliters make a liter and 10 hectometers make a kilometer. Two steps are 100, so 100 grams make a hectogram. Three steps are 1,000, so 1,000 liters make a kiloliter.
+
+Before you add or compare, bring all the numbers to one unit. 5 km and 200 m are 5,200 m.
+
+Units matter a lot. In 1999 a spacecraft was lost at Mars. One team used metric units and another used US units, and nobody noticed.
+
+With feet and yards, each step has its own number. There are 12 inches in a foot, 3 feet in a yard and 5,280 feet in a mile.

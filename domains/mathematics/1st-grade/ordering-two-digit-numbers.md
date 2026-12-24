@@ -28,12 +28,21 @@ status: validated
 Ordering two-digit numbers means arranging a set of numbers from least to greatest or greatest to least. Students first sort by tens digit, then by ones digit within ties. This extends pairwise comparison to sequences and prepares students for reasoning about number position on a number line.
 
 ## How It's Best Learned
-Give students sets of number cards to physically sort and re-sort in both directions. Start with three numbers, then build to larger sets. Require students to explain reasoning using place value language (tens first, then ones).
+You need number cards made from paper. Draw a line under each number to show which way up it goes. Paper cards and small pieces are a choking risk for a child under 3 or one who mouths things.
+
+1. Start with three numbers that have different tens, such as 64, 28 and 45. The tens settle the order: 28, 45, 64.
+2. Try five numbers, some with the same tens, such as 36, 72, 31, 58 and 75. Put cards with the same tens together, then order each group by the ones: 31, 36, 58, 72, 75. Ask, "Where did you have to look at the ones?"
+3. Use the same digits turned around: 24, 42 and 23 go 23, 24, 42.
+4. Go the other way, greatest to least. It is the same row read from the other end.
+5. Use real numbers: page numbers, a calendar, packets in the kitchen. You lift down the packets. Include nothing sharp, no cleaning products and no medicine.
+
+Ask your child how they decided. If your child is stuck, go back to three numbers. Cover the right digits with a strip of paper and order by tens. Then uncover only cards with the same tens.
 
 ## Common Misconceptions
-- Ordering by ones digit rather than tens digit.
-- Difficulty when multiple numbers share the same tens digit.
-- Reversing the meaning of 'least to greatest' and 'greatest to least.'
+- Goes by the right digit and lays 12, 21 and 13 as 21, 12, 13. Cover the right digits and ask, "How many tens has each?"
+- Gets the tens right, then leaves cards with the same tens in any order. Take out just those cards and ask, "The tens are the same, so what now?"
+- Checks just one pair, or only the first and the last, and not every step. Read the whole row aloud together and ask, "Does it go up at every step?"
+- Lays greatest first when you asked for least first. It is a true order from the other end. Ask, "Which is the least?" and start there.
 
 ## Questions
 
@@ -42,7 +51,7 @@ Give students sets of number cards to physically sort and re-sort in both direct
   type: multiple-choice
   options:
     - "31, 37, 39, 45"
-    - "31, 39, 37, 45 — order by ones digit (1, 9, 7, 5)"
+    - "31, 45, 37, 39 — order by ones digit (1, 5, 7, 9)"
     - "45, 39, 37, 31 — that is greatest to least"
     - "37, 31, 39, 45 — put the smaller 30s first in any order"
   answer: 0
@@ -54,9 +63,9 @@ Give students sets of number cards to physically sort and re-sort in both direct
     - "47 — it has the smallest tens digit"
     - "54 — it is between 47 and 58"
     - "58 — it has the largest ones digit"
-    - "51 — it is halfway between 47 and 58"
+    - "52 — it is about halfway between 47 and 58"
   answer: 1
-  explanation: "47 has a tens digit of 4; 54 and 58 both have tens digits of 5. So 47 is least. Between 54 and 58, compare ones: 4 < 8, so 54 < 58. The order is 47, 54, 58 — and 54 is in the middle. Option D names a number not even in the set, which is a common error when students try to calculate a middle rather than ordering what they were given."
+  explanation: "47 has a tens digit of 4; 54 and 58 both have tens digits of 5. So 47 is least. Between 54 and 58, compare ones: 4 < 8, so 54 < 58. The order is 47, 54, 58 — and 54 is in the middle. The last option, 52, is not one of the three numbers; the middle position belongs to one of the numbers you were given."
 
 - question: "When two numbers share the same tens digit, you compare their ones digits to determine which is smaller."
   type: true-false

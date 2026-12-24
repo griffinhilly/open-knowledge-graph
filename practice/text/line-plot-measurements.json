@@ -1,0 +1,191 @@
+{
+ "title": "Line plots with measurements",
+ "intro": "Your child is learning to show measured lengths as X marks above a number line. The line tells how long each thing is, and the stack of X tells how many.",
+ "errors": {
+  "one-off": {
+   "means": "Your child may have lost count, or typed the wrong key.",
+   "next": "Count again, with a finger on each."
+  },
+  "counts-the-places": {
+   "means": "Your child may be taking a stack for one thing.",
+   "next": "Touch each X once."
+  },
+  "counts-the-marks-on-the-line": {
+   "means": "Your child may be taking a mark for a thing that was measured.",
+   "next": "Ask, \"Was anything measured here?\""
+  },
+  "one-mark-off": {
+   "means": "Your child may be slipping sideways on the way up from the line.",
+   "next": "Lay a pencil upright on the number."
+  },
+  "reads-the-number-below": {
+   "means": "Your child may be mixing up how long and how many.",
+   "next": "Ask, \"Is that in inches, or how many?\""
+  },
+  "counts-every-cross": {
+   "means": "Your child may have missed the number in the question.",
+   "next": "Cover all but that place."
+  },
+  "reads-one-end": {
+   "means": "Your child may stop after one number.",
+   "next": "Ask, \"How far is it from the one to the other?\""
+  },
+  "reads-the-crosses": {
+   "means": "Your child may be mixing up the stack and the line.",
+   "next": "Read the numbers below the two outer X."
+  },
+  "uses-the-whole-line": {
+   "means": "Your child may be looking at the ends of the line, not at the outer X.",
+   "next": "Put a finger on the first X and one on the last."
+  },
+  "counts-the-wrong-number": {
+   "means": "Your child may have missed one in the list.",
+   "next": "Cross each one off as you count it."
+  },
+  "one-x-for-each-length": {
+   "means": "Your child may take the X for the number, not for the thing.",
+   "next": "Lay the real things above the line."
+  },
+  "skips-an-empty-place": {
+   "means": "Your child may not be looking for what is missing.",
+   "next": "Say the numbers in order and look for each in the list."
+  }
+ },
+ "tasks": {
+  "leaves-in-whole-inches": {
+   "title": "Read the line plot",
+   "about": "This checks whether your child can read a plot in whole inches: how many, how many in all, and how far from shortest to longest."
+  },
+  "from-the-list-to-the-plot": {
+   "title": "From list to plot",
+   "about": "This checks whether your child knows from a list how the plot will look."
+  },
+  "how-far-does-it-go": {
+   "title": "How far does it go?",
+   "materials": "You need {x}, a tape measure or ruler, paper and a pencil.",
+   "setup": "Mark a start line or a spot. Try it once or twice first.",
+   "say": "Say, \"Ten times: {d}.\" Measure each time, to the nearest whole number of {u}, and write it down. Ask, \"Which is the shortest, which the longest? So where should the line begin and end?\" Your child draws a number line with even steps, one X for each try, a title and the unit. Ask, \"Which came most often? How far is it from the shortest to the longest?\" A right plot has ten X.",
+   "watch": [
+    {
+     "see": "Writes all numbers on the line, also those that never came up.",
+     "means": "Your child is keeping the steps even.",
+     "next": "Ask, \"What does the empty place tell?\""
+    },
+    {
+     "see": "Writes only the numbers that came up.",
+     "means": "The plot then hides gaps.",
+     "next": "Ask, \"How far is it from 3 to 4, and from 4 to 9? Does the line show it?\""
+    },
+    {
+     "see": "Makes fewer or more than ten X.",
+     "means": "One try was missed or drawn twice.",
+     "next": "Cross off each number in the list as its X is drawn."
+    },
+    {
+     "see": "Two or more lengths have the highest stack.",
+     "means": "That can happen. Then all of them are the most common.",
+     "next": "Ask, \"What would one more try do?\""
+    }
+   ],
+   "safety": "Use a clear floor with nothing nearby that breaks. Stay away from stairs."
+  },
+  "one-more-leaf": {
+   "title": "One more leaf",
+   "materials": "You need paper and a pencil.",
+   "setup": "Draw this plot on a line with even steps: {p}. The numbers are inches, and each X is one leaf.",
+   "say": "Say, \"{c}.\" Before drawing, ask, \"What changes? What stays as it is?\" Think of the most common length, how many there are, and the way from shortest to longest. Your child changes the plot and checks. Answer: {a}.",
+   "watch": [
+    {
+     "see": "Tells for each of the three what happens to it.",
+     "means": "Your child may see that they are three different things.",
+     "next": "Ask, \"What new leaf would change only how many there are?\""
+    },
+    {
+     "see": "Thinks the most common length must change with each new leaf.",
+     "means": "Your child may be mixing up longest and most common.",
+     "next": "Count the stacks and ask, \"Which one is highest now?\""
+    },
+    {
+     "see": "Puts the new X at the end of the line, wherever that is.",
+     "means": "Your child may see the line as a row to fill.",
+     "next": "Ask, \"Which number does it belong to?\""
+    },
+    {
+     "see": "Forgets the numbers in between when the line grows, or leaves an empty number out.",
+     "means": "Your child may be writing only what is needed.",
+     "next": "Lay a ruler under the line and ask, \"Is each step the same?\""
+    }
+   ],
+   "values": {
+    "one more leaf is 9 inches long": "One more leaf is 9 inches long",
+    "two more leaves are 5 inches long": "Two more leaves are 5 inches long",
+    "the 2 was a mistake; that leaf is 6 inches long": "The 2 was a mistake. That leaf is 6 inches long"
+   }
+  },
+  "a-plot-with-no-words": {
+   "title": "A plot with no words",
+   "materials": "You need paper, a pencil and a ruler.",
+   "setup": "Draw this plot without a title and without a unit: {p}.",
+   "say": "Ask, \"What could somebody have measured here? In what unit?\" Then, \"What would you write under the line and above the plot?\" Then, \"Could it be {n}? Why not?\" One that fits is {f}. Others fit too, if the numbers make sense.",
+   "watch": [
+    {
+     "see": "Names a thing and a unit that go with the numbers, and one X for each.",
+     "means": "Your child may see that a plot without words tells nothing for certain.",
+     "next": "Ask, \"What is the longest one like?\""
+    },
+    {
+     "see": "Names a thing, but no unit.",
+     "means": "Your child may think the number is enough.",
+     "next": "Point to one number on the line. Ask, \"That many what? Show me with your hands or arms.\""
+    },
+    {
+     "see": "Names a thing that cannot have such lengths.",
+     "means": "Your child may not picture the size.",
+     "next": "Show the length on the ruler or with your arms."
+    },
+    {
+     "see": "Says how many, such as nine people.",
+     "means": "Your child may be reading the X only.",
+     "next": "Ask, \"And what do the numbers on the line stand for?\""
+    }
+   ],
+   "values": {
+    "numbers 5 to 8 | 5: one X, 6: two X, 7: five X, 8: one X": "numbers 5 to 8, with 5: one X, 6: two X, 7: five X, 8: one X",
+    "numbers 1 to 5 | 1: two X, 2: four X, 3: three X, 4: none, 5: one X": "numbers 1 to 5, with 1: two X, 2: four X, 3: three X, 4: none, 5: one X",
+    "numbers 14 to 18 | 14: one X, 15: none, 16: three X, 17: two X, 18: one X": "numbers 14 to 18, with 14: one X, 15: none, 16: three X, 17: two X, 18: one X"
+   }
+  }
+ },
+ "lines": {
+  "plan.x1": "How many X will stand above the 7? Tap one. Then tap the check mark.",
+  "plan.x2": "How many X will stand above the 5? Tap one. Then tap the check mark.",
+  "plan.x3": "How many X will stand above the 6? Tap one. Then tap the check mark.",
+  "plan.x4": "How many X will stand above the 8? Tap one. Then tap the check mark.",
+  "plan.x5": "How many X will stand above the 4? Tap one. Then tap the check mark.",
+  "plan.x6": "How many X will stand above the 8? Tap one. Then tap the check mark.",
+  "plan.x7": "How many X will stand above the 5? Tap one. Then tap the check mark.",
+  "plan.x1.why": "7 comes 4 times in the list, and each leaf gets an X of its own.",
+  "plan.x2.why": "5 comes 3 times in the list, and each leaf gets an X of its own.",
+  "plan.x3.why": "6 comes 5 times in the list, and each leaf gets an X of its own.",
+  "plan.x4.why": "8 comes 3 times in the list, and each leaf gets an X of its own.",
+  "plan.x5.why": "4 comes 6 times in the list, and each leaf gets an X of its own.",
+  "plan.x6.why": "8 comes 4 times in the list, and each leaf gets an X of its own.",
+  "plan.x7.why": "5 comes 3 times in the list, and each leaf gets an X of its own.",
+  "plan.n1": "How many X will the whole plot have? Tap one. Then tap the check mark.",
+  "plan.n3": "How many X will the whole plot have? Tap one. Then tap the check mark.",
+  "plan.n5": "How many X will the whole plot have? Tap one. Then tap the check mark.",
+  "plan.n7": "How many X will the whole plot have? Tap one. Then tap the check mark.",
+  "plan.n1.why": "There is one X for each number in the list, also when a number comes again.",
+  "plan.n3.why": "There is one X for each number in the list, also when a number comes again.",
+  "plan.n5.why": "There is one X for each number in the list, also when a number comes again.",
+  "plan.n7.why": "There is one X for each number in the list, also when a number comes again.",
+  "plan.e4": "Which number on the line gets no X? Tap one. Then tap the check mark.",
+  "plan.e5": "Which number on the line gets no X? Tap one. Then tap the check mark.",
+  "plan.e6": "Which number on the line gets no X? Tap one. Then tap the check mark.",
+  "plan.e7": "Which number on the line gets no X? Tap one. Then tap the check mark.",
+  "plan.e4.why": "No leaf has that length. The number still stands on the line, so that the steps stay even.",
+  "plan.e5.why": "No leaf has that length. The number still stands on the line, so that the steps stay even.",
+  "plan.e6.why": "No leaf has that length. The number still stands on the line, so that the steps stay even.",
+  "plan.e7.why": "No leaf has that length. The number still stands on the line, so that the steps stay even."
+ }
+}

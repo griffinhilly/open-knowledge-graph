@@ -1,0 +1,130 @@
+{
+ "title": "How illnesses spread",
+ "intro": "Your child is learning that an illness that spreads needs a germ and a path out of one body and into another, and that each path has its own block. Many illnesses do not spread at all, and being ill is nobody's fault.",
+ "errors": {
+  "thinks-all-illness-spreads": {
+   "means": "Your child may take every illness for a germ illness.",
+   "next": "Ask, \"Is there a germ in it that could travel?\""
+  },
+  "thinks-it-stays-with-one": {
+   "means": "Your child may not know that a germ is behind it.",
+   "next": "Say, \"This one comes from a germ, and germs can travel.\""
+  },
+  "blocks-another-path": {
+   "means": "Your child knows a good habit and uses it everywhere.",
+   "next": "Ask, \"How does this germ travel? What stands in that way?\""
+  },
+  "goes-by-cold-or-looks": {
+   "means": "Your child may think that cold or dirt itself is the cause.",
+   "next": "Ask, \"Where is the germ, and can we see it?\""
+  },
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and say what makes it belong there."
+  }
+ },
+ "tasks": {
+  "can-it-be-caught": {
+   "title": "Can it be caught?",
+   "about": "This checks whether your child can tell illnesses that spread from those that do not."
+  },
+  "what-stands-in-the-way": {
+   "title": "What stands in the way?",
+   "about": "This checks whether your child can pick the block that fits the path."
+  },
+  "break-the-chain": {
+   "title": "Break the chain",
+   "materials": "Five slips of paper and a pencil.",
+   "setup": "The illness is {ill}. Write one word or picture on each slip and lay them in a row: the germ, who has it now, how it gets out, the way it travels and how it gets in.",
+   "say": "Say, \"Tell me the story of this germ, from slip to slip.\" One answer: {chain}. Now take a pencil and say, \"Lay it between two slips where you could stop it.\" Then find a second place. Some blocks: {blocks}. Ask, \"Which would you do every day? Which only when somebody is ill?\"",
+   "watch": [
+    {
+     "see": "Finds two different places to stop it.",
+     "means": "Your child may think in paths, not in rules.",
+     "next": "Ask, \"Which block would be useless here, and why?\""
+    },
+    {
+     "see": "Says washing hands each time.",
+     "means": "It is a good habit, but not for every path.",
+     "next": "Ask, \"Does this germ travel on hands?\""
+    },
+    {
+     "see": "Starts with the person who catches it.",
+     "means": "Your child tells it from their own side.",
+     "next": "Ask, \"Where was the germ the day before?\""
+    },
+    {
+     "see": "Becomes afraid of people or things.",
+     "means": "Germ talk can do that.",
+     "next": "Say, \"Your body fights germs every day. A few habits are enough.\" Stop here if you like."
+    },
+    {
+     "see": "Wants to know who gave it to whom.",
+     "means": "Your child looks for somebody to blame.",
+     "next": "Say, \"Nobody does it on purpose. Germs do not ask.\""
+    }
+   ],
+   "safety": "Do not try it out with real germs or somebody's used tissue. A grown-up puts insect repellent on, as the label says, and never on hands, eyes or mouth. If somebody is really ill, call 911 for trouble breathing or speaking, blue or gray lips or face, a seizure, confusion, being hard to wake or not responding, a stiff neck with a bad headache and fever, or a red or purple rash that spreads fast. Go to the emergency room now if the ribs pull in with each breath. For chest pain, no urine for 8 hours, a fever above 104°F (40°C) that medicine does not bring down, any fever in a baby under 12 weeks, or getting better and then worse again, call the doctor right away. If no doctor can help right away, go to the emergency room."
+  },
+  "what-do-you-say-to-that": {
+   "title": "What do you say to that?",
+   "materials": "Nothing.",
+   "setup": "Say, \"In a story somebody says: {claim}.\"",
+   "say": "Ask, \"Is that so? What would you answer, so that nobody is hurt?\" One answer: {answer}. Ask, \"What could you do for the person they are talking about?\"",
+   "watch": [
+    {
+     "see": "Gives the fact and thinks of the person.",
+     "means": "Your child may be able to stand up for somebody.",
+     "next": "Ask, \"And if they say, 'But I am scared all the same'?\""
+    },
+    {
+     "see": "Knows the fact and forgets the person.",
+     "means": "Your child is busy with being right.",
+     "next": "Ask, \"How is it for the one who hears this?\""
+    },
+    {
+     "see": "Agrees, to be safe.",
+     "means": "Being careful feels right.",
+     "next": "Ask, \"Is there a germ that could travel?\""
+    },
+    {
+     "see": "Tells of somebody at home who is ill.",
+     "means": "Your child may be worried.",
+     "next": "Listen and answer shortly and truthfully. Say, \"It is not your fault, and you did not cause it.\""
+    }
+   ],
+   "safety": "Nobody is dirty or to blame for being ill. Your child need not tell who is ill at home.",
+   "values": {
+    "asthma cannot be caught; sit with her; if she struggles for air: get a grown-up at once, she uses her own medicine, 911 if each breath is a struggle; no grown-up near: you call": "asthma cannot be caught, so sit with her. If she struggles for air, get a grown-up at once. She uses her own medicine. Call 911 if each breath is a struggle, and call yourself if no grown-up is near"
+   }
+  }
+ },
+ "lines": {
+  "catch": "Can a person catch this from another person? Tap one. Then tap the check mark.",
+  "catch.yes": "A germ is behind it, and the germ can get from one person to another.",
+  "catch.no": "No germ passes from person to person here, so you can sit together, share a game and hug.",
+  "catch.ring": "It is not a worm but a fungus, a kind of germ that passes by skin, towels and pets.",
+  "catch.hay": "The sneezing is the body's answer to pollen. There is no germ to pass on.",
+  "block.cough": "You have the flu. What protects your class most? Tap one. Then tap the check mark.",
+  "block.cough.why": "The drops cannot reach the class if you are not there. If you must cough near others, cough into your elbow or a tissue.",
+  "block.stomach": "What blocks it best? Tap one. Then tap the check mark.",
+  "block.stomach.why": "Soap and water take this germ off. Hand sanitizer works badly against it. Food can carry it and still smell fine.",
+  "block.tick": "What helps after a walk there? Tap one. Then tap the check mark.",
+  "block.tick.why": "It does not pass from friend to friend. A grown-up takes a tick off soon with tweezers.",
+  "block.mosq": "What blocks it? Tap one. Then tap the check mark.",
+  "block.mosq.why": "The mosquito carries it from one person to the next, not a cough or a hug.",
+  "block.ring": "Your teammate has it. What helps? Tap one. Then tap the check mark.",
+  "block.ring.why": "The germ sits on skin and towels, not in the air. A doctor can treat it.",
+  "block.hair": "Can she catch a cold? Tap one. Then tap the check mark.",
+  "block.hair.why": "A cold comes from a virus. Warm clothes are for keeping warm.",
+  "block.room": "What helps? Tap one. Then tap the check mark.",
+  "block.room.why": "Fresh air carries many of the tiny drops away.",
+  "block.bottle": "What is a good answer? Tap one. Then tap the check mark.",
+  "block.bottle.why": "Germs from the mouth can sit on the bottle. You cannot see or smell them.",
+  "block.vac": "What is that good for? Tap one. Then tap the check mark.",
+  "block.vac.why": "Some people still get ill, but often less badly. It is one block among several.",
+  "block.fine": "Can he pass it on today? Tap one. Then tap the check mark.",
+  "block.fine.why": "Flu can pass on about a day before a person feels ill. So washing hands and covering coughs help every day.",
+  "catch.nut": "The allergy cannot pass to you, so play together. But keep peanuts away from the friend, and wash your hands with soap after eating them."
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "title": "Gutters and rain",
+ "intro": "Your child is learning what a gutter does and what the signs of a clog are. The practice uses a drawing and a cardboard gutter. Ladder work is for grown-ups, and roofs and high gutters are for trained people.",
+ "errors": {
+  "too-careful": {
+   "means": "Your child may not know yet how simple it is.",
+   "next": "Do it once together and see that nothing in it can hurt."
+  },
+  "does-too-much": {
+   "means": "Your child may want to help, or may not see the danger.",
+   "next": "Ask, \"What is the worst thing that could happen here, and who is trained or big enough for it?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Look at a picture together and ask what it does."
+  },
+  "forgets-the-pull": {
+   "means": "Your child may stop at the place where the water leaves the pipe.",
+   "next": "Ask, \"And where does it go next?\""
+  },
+  "guard-means-never": {
+   "means": "Your child may have heard in an advertisement that one thing bought once does the job for ever.",
+   "next": "Ask, \"What is small enough to get through?\""
+  },
+  "goes-by-the-look": {
+   "means": "Your child may think you can see heat, germs or danger.",
+   "next": "Ask, \"What can we not see here? How could we find out safely?\""
+  },
+  "stays-in-danger": {
+   "means": "Your child may not see yet who could get hurt.",
+   "next": "Ask, \"Who could get hurt here, and what moves them away from the danger?\""
+  }
+ },
+ "tasks": {
+  "whose-gutter-job": {
+   "title": "Whose gutter job?",
+   "about": "This checks whether your child knows who does which gutter job."
+  },
+  "where-does-it-go": {
+   "title": "Where does it go?",
+   "about": "This checks whether your child can follow the water when something is wrong."
+  },
+  "gutter-on-a-tray": {
+   "title": "Gutter on a tray",
+   "materials": "A strip of cereal-box cardboard as long as an arm, folded into an open channel and covered with wide tape so that water runs on it, a tray with a rim, a cup of water, a spoon, leaves, sand, a piece of net from a fruit bag, a sponge, and a straw.",
+   "setup": "The taped cardboard is the gutter, and the spoon makes rain. Today: {change}.",
+   "say": "\"Bet: where will the water go?\" Rain with ten spoons, slowly. Ask, \"What happened?\" Likely: {out}. Ask, \"What would that be on a real house? Who would get wet?\" Change one more thing and try again.",
+   "watch": [
+    {
+     "see": "Says where the water goes next, and next.",
+     "means": "Your child may follow the whole way of the rain.",
+     "next": "Ask, \"What would that look like on a real wall?\""
+    },
+    {
+     "see": "Gets water running under the cardboard.",
+     "means": "The tape has a gap.",
+     "next": "Tape it again, or fold a new one."
+    },
+    {
+     "see": "Pours it all at once and makes a flood.",
+     "means": "It is a lot of water at one time.",
+     "next": "Say, \"That is a storm. Now try a drizzle.\""
+    }
+   ],
+   "safety": "Wipe the floor. Wash hands after playing with leaves and sand.",
+   "values": {
+    "lay it flat, then lift one end by the thickness of a finger": "lay it flat, then lift one end by the thickness of a finger",
+    "low end down, a ball of wet leaves in the middle": "with the low end down, put a ball of wet leaves in the middle",
+    "low end down, a piece of net on top, then sprinkle leaves and sand": "with the low end down, put a piece of net on top, then sprinkle leaves and sand",
+    "flat: water stands; lifted: it runs to the low end": "flat, the water stands, and lifted, it runs to the low end",
+    "with the short end the sponge, our wall, gets wet; with the long one it stays dry": "with the short end the sponge, our wall, gets wet, and with the long one it stays dry"
+   }
+  },
+  "house-detective": {
+   "title": "House detective",
+   "materials": "Paper and pencils.",
+   "setup": "Draw a simple house with a roof, a gutter and a downspout. Add this clue without a word: {clue}.",
+   "say": "\"You are the house detective. What is wrong here?\" What it means: {means}. Your child draws the way of the water with arrows. \"Where would the water like to go? What stops it?\" Then your child writes one sentence for a report: what, where, since when. Ask, \"Who can mend it?\" Answer: {who}. Ask, \"You notice something like this on a real house. What do you do?\" (Stay away from it, and tell a grown-up.)",
+   "watch": [
+    {
+     "see": "Tells what and where in one sentence.",
+     "means": "Your child may give a report that someone can use.",
+     "next": "Ask, \"What would the grown-up want to know next?\""
+    },
+    {
+     "see": "Finds nothing.",
+     "means": "The clue may be too small in the drawing.",
+     "next": "Follow one raindrop with your finger from the roof to the ground."
+    },
+    {
+     "see": "Wants to go up and look at our own gutter.",
+     "means": "Your child is curious.",
+     "next": "Say, \"Nobody has to climb to find out. Rain shows it, and a grown-up looks.\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "gutter": "Who does this? Tap one. Then tap the check mark.",
+  "gutter.you": "This is done at a table or by telling somebody. Nobody has to climb or lift.",
+  "gutter.grown": "It is heavy, sharp, or a short climb. A grown-up knows when to stop.",
+  "gutter.pro": "It is high, on the roof, or near wires. A fall or a shock can kill.",
+  "rain.over": "What is the most likely reason? Tap one. Then tap the check mark.",
+  "rain.over.why": "Water that cannot get to the downspout runs over the edge.",
+  "rain.base": "What can happen? Tap one. Then tap the check mark.",
+  "rain.base.why": "Wet soil presses against the wall under the ground, and water finds cracks.",
+  "rain.guard": "What do they forget? Tap one. Then tap the check mark.",
+  "rain.guard.why": "A guard helps with leaves. Somebody still has to check.",
+  "rain.end": "What would help? Tap one. Then tap the check mark.",
+  "rain.end.why": "Water let out some five feet from the wall does not soak the foundation.",
+  "rain.slope": "What is wrong? Tap one. Then tap the check mark.",
+  "rain.slope.why": "Water runs only downhill. A gutter leans a little, so little that you hardly see it.",
+  "rain.plant": "What does that tell you? Tap one. Then tap the check mark.",
+  "rain.plant.why": "Old leaves turned to soil. Seeds need that. The water has no room.",
+  "rain.spring": "Why look again in spring? Tap one. Then tap the check mark.",
+  "rain.spring.why": "A look in fall and one in spring suits many homes. Homes under trees need it more often.",
+  "rain.friend": "What do you do? Tap one. Then tap the check mark.",
+  "rain.friend.why": "A child does not go on a ladder, also not a little way. A ball is not worth a fall."
+ }
+}

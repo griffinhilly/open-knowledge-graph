@@ -1,0 +1,546 @@
+{
+ "topic": "writing-letters-and-words",
+ "understand": {
+  "two": "writing a word takes two things at once: which letters, and how to make them",
+  "sounds": "say the word slowly, hear each sound, write something for each one; that makes a word others can often read",
+  "book": "then compare with the book spelling and keep it; both steps count",
+  "path": "going the same way each time makes writing quicker, so there is room to think about what to say; schools teach different paths",
+  "turn": "b, d, p and q are one shape turned around; mixing them up is common in beginners of any age; practice one well before the other",
+  "clear": "the aim is that others can read it, not that it looks like print; some people write better by typing, and that is writing too"
+ },
+ "can": {
+  "read": {
+   "claim": "recognize",
+   "does": "reads words that are written by their sounds"
+  },
+  "check": {
+   "claim": "recognize",
+   "does": "tells book spelling, sound spelling and a missing sound apart"
+  },
+  "path": {
+   "claim": "produce",
+   "does": "makes letters along a steady path and picks the clearest"
+  },
+  "real": {
+   "claim": "transfer",
+   "does": "writes something real that another person can read"
+  },
+  "hear": {
+   "claim": "explain",
+   "does": "finds the sounds in a word and explains the letters chosen"
+  }
+ },
+ "errors": {
+  "misses-the-gap": {
+   "looks": "does not see that a sound is missing",
+   "suggests": "the sound beside another consonant is easy to miss",
+   "next": "say the word slowly and put down a finger for each sound"
+  },
+  "sound-spelling-is-book": {
+   "looks": "takes a spelling by sound for the book spelling",
+   "suggests": "may not have met the word in print often",
+   "next": "find the word in a book and compare"
+  },
+  "other-is-missing": {
+   "looks": "says a sound is missing where only the letters differ",
+   "suggests": "may know the book spelling and miss a letter, not a sound",
+   "next": "say each sound and point to its letter: is any sound left over?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a close neighbor of the right answer",
+   "suggests": "may be settling on the first one that seems to fit",
+   "next": "read all three, then try each one before choosing"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer the clue does not fit",
+   "suggests": "may be new, or a guess",
+   "next": "read the clue again and say in own words what it tells"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-did-they-want-to-write",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "read",
+    "pairs": [
+     {
+      "q": "SPIDR",
+      "a": "spider"
+     },
+     {
+      "q": "KASL",
+      "a": "castle",
+      "near": [
+       "candle"
+      ]
+     },
+     {
+      "q": "BUTRFLI",
+      "a": "butterfly"
+     },
+     {
+      "q": "ELUFINT",
+      "a": "elephant"
+     },
+     {
+      "q": "JIRAF",
+      "a": "giraffe"
+     },
+     {
+      "q": "KANDUL",
+      "a": "candle",
+      "near": [
+       "castle"
+      ]
+     },
+     {
+      "q": "PEEPUL",
+      "a": "people"
+     },
+     {
+      "q": "SKWURL",
+      "a": "squirrel"
+     },
+     {
+      "q": "FONE",
+      "a": "phone"
+     },
+     {
+      "q": "TODE",
+      "a": "toad"
+     },
+     {
+      "q": "SIRKUL",
+      "a": "circle",
+      "near": [
+       "circus"
+      ]
+     },
+     {
+      "q": "SIRKUS",
+      "a": "circus",
+      "near": [
+       "circle"
+      ]
+     },
+     {
+      "q": "LETUR",
+      "a": "letter",
+      "near": [
+       "ladder"
+      ]
+     },
+     {
+      "q": "LADUR",
+      "a": "ladder",
+      "near": [
+       "letter"
+      ]
+     }
+    ],
+    "silent": true
+   }
+  },
+  {
+   "id": "is-every-sound-there",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "check",
+    "groups": {
+     "b": "spelled as in a book",
+     "s": "every sound, not the book spelling",
+     "m": "a sound is missing"
+    },
+    "items": [
+     {
+      "t": "ship → SHIP",
+      "g": "b",
+      "e": {
+       "m": "other-is-missing"
+      }
+     },
+     {
+      "t": "frog → FROG",
+      "g": "b"
+     },
+     {
+      "t": "plant → PLANT",
+      "g": "b"
+     },
+     {
+      "t": "jump → JUMP",
+      "g": "b"
+     },
+     {
+      "t": "milk → MILK",
+      "g": "b"
+     },
+     {
+      "t": "cat → KAT",
+      "g": "s",
+      "e": {
+       "b": "sound-spelling-is-book",
+       "m": "other-is-missing"
+      }
+     },
+     {
+      "t": "duck → DUK",
+      "g": "s",
+      "e": {
+       "b": "sound-spelling-is-book",
+       "m": "other-is-missing"
+      }
+     },
+     {
+      "t": "queen → KWEEN",
+      "g": "s",
+      "e": {
+       "b": "sound-spelling-is-book",
+       "m": "other-is-missing"
+      }
+     },
+     {
+      "t": "phone → FONE",
+      "g": "s",
+      "e": {
+       "b": "sound-spelling-is-book",
+       "m": "other-is-missing"
+      }
+     },
+     {
+      "t": "box → BOKS",
+      "g": "s",
+      "e": {
+       "b": "sound-spelling-is-book",
+       "m": "other-is-missing"
+      }
+     },
+     {
+      "t": "frog → FOG",
+      "g": "m",
+      "e": {
+       "b": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "lamp → LAP",
+      "g": "m",
+      "e": {
+       "b": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "stop → SOP",
+      "g": "m",
+      "e": {
+       "b": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "milk → MIK",
+      "g": "m",
+      "e": {
+       "b": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "plant → PLAT",
+      "g": "m",
+      "e": {
+       "b": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "duck → DUCK",
+      "g": "b",
+      "e": {
+       "m": "other-is-missing"
+      }
+     },
+     {
+      "t": "nest → NEST",
+      "g": "b",
+      "e": {
+       "m": "other-is-missing"
+      }
+     },
+     {
+      "t": "six → SIKS",
+      "g": "s",
+      "e": {
+       "b": "sound-spelling-is-book",
+       "m": "other-is-missing"
+      }
+     },
+     {
+      "t": "make → MAYK",
+      "g": "s",
+      "e": {
+       "b": "sound-spelling-is-book",
+       "m": "other-is-missing"
+      }
+     },
+     {
+      "t": "nest → NET",
+      "g": "m",
+      "e": {
+       "b": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     },
+     {
+      "t": "jump → JUP",
+      "g": "m",
+      "e": {
+       "b": "misses-the-gap",
+       "s": "misses-the-gap"
+      }
+     }
+    ],
+    "silent": true
+   }
+  },
+  {
+   "id": "same-way-every-time",
+   "can": "path",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "b",
+      "path": "start at the top, straight down, back up halfway, around to the right",
+      "mix": "d, which begins with the round part",
+      "w": "bed"
+     },
+     {
+      "l": "d",
+      "path": "start with the round part, as for a c, go up tall, then straight down",
+      "mix": "b, which begins with the tall line",
+      "w": "dad"
+     },
+     {
+      "l": "g",
+      "path": "the round part first, as for a c, close it, then down below the line and hook to the left",
+      "mix": "q, whose tail goes the other way",
+      "w": "gift"
+     },
+     {
+      "l": "n",
+      "path": "start at the middle height, straight down, back up, over and down",
+      "mix": "h, which starts at the top",
+      "w": "nine"
+     },
+     {
+      "l": "s",
+      "path": "start near the top right, curve left, swing across the middle, curve back to the left",
+      "mix": "the number 5, which has a corner",
+      "w": "sister"
+     }
+    ]
+   },
+   "materials": "lined paper, pencil",
+   "setup": "the letter: {l} | draw it large, small letter, not capital | one way that works: {path} | another path is fine if your school or country teaches it",
+   "ask": "child makes it once in the air with the whole arm, once as large as a hand, then a row of five on the line | child puts a dot under the clearest one and says why | easy to mix up with: {mix} | then child writes the word {w}, and a word of their own with that letter | stop after about ten minutes",
+   "watch": [
+    {
+     "see": "makes it the same way each time and picks a clear one",
+     "means": "the hand may be learning the path",
+     "next": "use it in a real note today"
+    },
+    {
+     "see": "turns it around",
+     "means": "common; it does not mean poor eyesight or little effort",
+     "next": "do this one for some days, before the one it is mixed up with"
+    },
+    {
+     "see": "the hand hurts or cramps",
+     "means": "may be pressing or gripping hard",
+     "next": "pause, shake the hand, try a softer pencil; if it goes on, ask the teacher or the doctor"
+    },
+    {
+     "see": "uses another path and it is quick and clear",
+     "means": "fine",
+     "next": "leave it"
+    },
+    {
+     "see": "takes the left hand",
+     "means": "just as good",
+     "next": "turn the paper a little so that the hand does not cover the line"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-real-reader",
+   "can": "real",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "job": [
+      "labels for three boxes or drawers",
+      "a shopping list with five things",
+      "a note for somebody who comes home later",
+      "the names of the parts on a drawing of a bike or a boat",
+      "a sign that tells people what to do with the door"
+     ]
+    }
+   },
+   "materials": "paper, pencil or a keyboard",
+   "setup": "the job: {job}",
+   "ask": "child writes it alone, by sound where the spelling is not known | then somebody who was not there reads it aloud and does what it says | ask: which word was hard for the reader? | child mends that word first, with a book, a word list or your help | keep the thing in use for a week",
+   "watch": [
+    {
+     "see": "writes on without asking for every word",
+     "means": "may trust the sounds",
+     "next": "choose one or two words together and learn the book spelling"
+    },
+    {
+     "see": "stops at each word and asks",
+     "means": "may be afraid of mistakes",
+     "next": "say: write what you hear; we look at it afterward"
+    },
+    {
+     "see": "the reader cannot read it",
+     "means": "the letters or a missing sound may be the reason",
+     "next": "ask the reader: which bit? then work on only that"
+    },
+    {
+     "see": "wants every word right",
+     "means": "good, that is the next step",
+     "next": "look the words up together after the first try"
+    },
+    {
+     "see": "writes one word, or draws",
+     "means": "writing is hard work",
+     "next": "you write some of it, and child writes the most important word"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-finger-for-each-sound",
+   "can": "hear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "ship",
+      "n": "three",
+      "s": "sh, i, p",
+      "say": "two letters, s and h, work together for the first sound"
+     },
+     {
+      "w": "frog",
+      "n": "four",
+      "s": "f, r, o, g",
+      "say": "the r is easy to miss, because it sits right behind the f"
+     },
+     {
+      "w": "night",
+      "n": "three",
+      "s": "n, long i, t",
+      "say": "five letters for three sounds: i, g and h work together"
+     },
+     {
+      "w": "jump",
+      "n": "four",
+      "s": "j, u, m, p",
+      "say": "the m is easy to miss, because it sits right in front of the p"
+     },
+     {
+      "w": "duck",
+      "n": "three",
+      "s": "d, u, k",
+      "say": "c and k work together for the last sound"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "do not show the word | say it as you usually do, then slowly: {w}",
+   "ask": "child puts up a finger for each sound | then draws one box for each sound and writes in the box the letter or letters for it | ask: why did you choose these letters? | sounds: {n}: {s} | then show the book spelling and look at what is different | say: {say} | child does the same with a word of their own",
+   "watch": [
+    {
+     "see": "has a box for every sound and can explain the letters",
+     "means": "may hear the word from inside",
+     "next": "take a longer word, one beat at a time"
+    },
+    {
+     "see": "writes one letter where the book has two",
+     "means": "heard it right",
+     "next": "say: you have the sound; in books these two letters share the job"
+    },
+    {
+     "see": "counts letters from memory",
+     "means": "knows the word from print",
+     "next": "ask: which letters do you not hear?"
+    },
+    {
+     "see": "leaves out a sound beside another",
+     "means": "the hardest ones to hear",
+     "next": "say the word slowly and feel the mouth move"
+    },
+    {
+     "see": "hears it another way than given here",
+     "means": "accents differ",
+     "next": "go by how child says it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "tracing on a screen": "a finger on glass does not show how a pencil goes",
+  "marks for neatness": "the aim is to be read",
+  "numbers": "numeral-writing-0-10 covers them"
+ },
+ "sources": [
+  "https://www.readingrockets.org/topics/writing/articles/importance-teaching-handwriting",
+  "https://www.edweek.org/teaching-learning/invented-spelling-leads-to-better-reading-study-says/2017/05",
+  "https://ies.ed.gov/ncee/WWC/Study/82934 (summary only)"
+ ],
+ "lines": {
+  "read": "somebody wrote a word by its sounds. which word is it?",
+  "read.why": "say the sound of each letter and join them; you hear the word, though a book spells it in another way",
+  "check": "look at the word and at what was written. what do you see?",
+  "check.b": "it is written as in a book",
+  "check.s": "you can hear every sound in it, so people can read it; books spell it in another way",
+  "check.m": "say the word slowly: there is a sound with no letter for it"
+ }
+}

@@ -25,10 +25,16 @@ status: validated
 # Coins and Their Values
 
 ## Core Idea
-U.S. coins have fixed values: a penny = 1¢, nickel = 5¢, dime = 10¢, quarter = 25¢. Students identify coins by appearance and know their values. Understanding coin values enables counting money and making change.
+U.S. coins have fixed values: a penny = 1¢, nickel = 5¢, dime = 10¢, quarter = 25¢. The U.S. has stopped making new pennies for everyday use, but the ones we have still count as money. Half dollars and dollar coins exist too, but are rarely seen. Students identify coins by appearance and know their values. Understanding coin values enables counting money and making change.
 
 ## How It's Best Learned
-Work with real or realistic coins and line them up by value rather than size: penny, nickel, dime, quarter. Practice trades that show the values, such as 5 pennies for a nickel and 2 nickels for a dime. Feeling the edges also helps: dimes and quarters have ridged edges, while pennies and nickels are smooth.
+1. Use real US coins, washed: a few pennies, nickels and dimes, and one or two quarters. Coins are a choking risk for a child under 3 or one who mouths things. Count them out and back in, and wash hands. If a coin is swallowed, or may have been, call a doctor at once, even if your child seems fine. If it could have been a button battery, go to the emergency room at once. If there is trouble breathing, or your child cannot cough or talk, call 911 at once.
+2. Take one coin at a time. Say its name and its cents. Feel the edge: dimes and quarters have ridges, and pennies and nickels are smooth.
+3. Put one of each in order by size, then by value. The dime moves. It is small but worth more than a penny or a nickel.
+4. Trade fairly: 5 pennies for a nickel, 2 nickels for a dime, and 2 dimes and a nickel for a quarter.
+5. Make 10 cents in every way you can find, then 15.
+
+If your child is stuck, write the cents on a small paper under each coin and leave it there for some days. If your child counts coins instead of cents, have them touch each coin and say its value, starting with the largest.
 
 ## Common Misconceptions
 - A bigger coin is worth more. (A dime is smaller than both a penny and a nickel but is worth 10¢, more than either.)
@@ -42,9 +48,9 @@ Work with real or realistic coins and line them up by value rather than size: pe
   type: multiple-choice
   options:
     - "The child is right — larger coins are always worth more"
-    - "A dime (10¢) is worth more than a nickel (5¢) even though a dime is physically smaller — coin size and coin value are not related"
+    - "A dime is worth more (10¢) than a nickel (5¢); size does not set value"
     - "Nickels and dimes are worth the same amount — it is their color that differs"
-    - "The child should compare the writing on the coins to determine value, not size"
+    - "The child should weigh both coins — the heavier one is worth more"
   answer: 1
   explanation: "The most common coin misconception is assuming physical size reflects monetary value. A dime is the smallest of the four common coins yet is worth 10¢ — more than both the penny (1¢) and nickel (5¢). Coin values are fixed by agreement, not by the coin's physical dimensions. Recognizing this disconnect between size and value is the key insight for this topic."
 
@@ -76,7 +82,7 @@ Work with real or realistic coins and line them up by value rather than size: pe
 
 ## Explainer
 
-You've already practiced recognizing numbers up to 100. Now those numbers connect to something concrete: the coins you might find in a pocket or a piggy bank. Each U.S. coin has a fixed, unchanging value — this is one of the first times you'll encounter a mathematical fact that came from a real-world agreement rather than from counting or measuring. The value is stamped in, not something you calculate each time.
+You've already practiced recognizing numbers up to 100. Now those numbers connect to something concrete: the coins you might find in a pocket or a piggy bank. Each U.S. coin has a fixed, unchanging value — this is one of the first times you'll encounter a mathematical fact that came from a real-world agreement rather than from counting or measuring. The value is fixed. You learn it once and do not work it out each time.
 
 The four coins form a system worth memorizing: **penny** = 1¢, **nickel** = 5¢, **dime** = 10¢, **quarter** = 25¢. You identify them by appearance: pennies are copper-colored; nickels are larger than dimes but worth less; dimes are the smallest and thinnest coin; quarters are the largest of the four. The mismatch between a dime's small size and relatively high value (10¢) is the most common source of confusion — size and value are independent in the world of coins.
 

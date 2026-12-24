@@ -21,15 +21,28 @@ status: validated
 # Using a Computer Keyboard
 
 ## Core Idea
-A keyboard is a tool with many buttons (keys) that let you type letters, numbers, and special characters. Each key shows what will appear on screen when you press it. The Spacebar adds spaces between words, and Enter moves to a new line.
+A keyboard is a tool with many buttons (keys) that let you type letters, numbers, and special characters. A letter key gives a small letter; hold Shift for the capital. Keys with two signs give the lower one; hold Shift for the upper one. Which sign is on which key differs from country to country. The Spacebar adds spaces between words, and Enter moves to a new line.
 
 ## How It's Best Learned
-Have children practice pressing different letter keys and watching the letters appear. Then practice typing simple words or sentences in a document.
+Open an empty practice page and click on it. A thin line blinks, and your letters appear there. Tap a key shortly. Then hold one down and see it repeat. On a Mac a small list of accents may open instead; press Esc to close it. Take extra letters away with Backspace, which a Mac calls Delete.
+
+Type your first name. Hold Shift for the first letter, tap the letter, then let go of both. Next type a line with signs, such as: Is the shop open at 9:30? On a US keyboard the question mark and the colon need Shift.
+
+Make a mistake on purpose in the middle. Click behind it, press Backspace and type it again. The rest can stay.
+
+On a phone or tablet, find the same signs. The up arrow gives capitals, and the key 123 or ?123 shows numbers and signs.
+
+Use made-up text, with no address and no password.
+
+If all your letters are capitals, press Caps Lock once, on a Chromebook Alt and Launcher. If two keys at once are hard for you, turn on Sticky Keys in the accessibility settings, then press one key after the other.
 
 ## Common Misconceptions
-- Not knowing there are two ways to type numbers (number keys on top or number pad).
-- Pressing multiple keys at once when trying to type one letter.
-- Not knowing the Shift key changes letters to capitals.
+- "Caps Lock and Shift do the same." Caps Lock changes letters only. For ! or ? you need Shift.
+- "Letters land where the mouse arrow is." They land at the blinking line. Click first.
+- "A key must be pressed long and hard." A short tap is enough. A held key often repeats.
+- "I press Enter at the end of every line." The text goes on by itself. Enter begins a new paragraph, and in many chat programs it sends the message.
+- "I use Backspace all the way back to the mistake." Click behind it and take out only what is wrong.
+- "The number pad types no numbers." Num Lock may be off.
 
 ## Questions
 
@@ -62,7 +75,7 @@ Have children practice pressing different letter keys and watching the letters a
 - question: "The Spacebar, Enter, and Backspace keys all produce a visible character on screen when pressed."
   type: true-false
   answer: false
-  explanation: "These three keys control the behavior of text rather than typing visible characters. Spacebar inserts a blank space between words (invisible character). Enter moves the cursor to a new line. Backspace deletes the character to the left of the cursor. None of them produce a letter, number, or symbol that you can see as printed text — they shape how text is laid out and edited."
+  explanation: "None of the three types a sign you can see. The space bar makes an empty place, and Backspace takes away what is before the blinking line. Enter begins a new line in a text. In a form or a chat, Enter may send what you wrote, so look first."
 
 - question: "What is the difference between the Shift key and the Caps Lock key? When would you use each?"
   type: short-answer
@@ -74,8 +87,8 @@ Have children practice pressing different letter keys and watching the letters a
 
 You already know how to turn a computer on. Once it's running, the **keyboard** is one of your main tools for talking to it — it lets you enter text, numbers, and commands. Think of the keyboard like a very organized set of stamps: each key is one stamp, and pressing it plants that character on the screen wherever the cursor is blinking.
 
-The letter keys are arranged in a pattern called **QWERTY** (named after the first six letters on the top row). When you press the "A" key, a lowercase "a" appears. To make a capital letter, you hold down the **Shift key** at the same time. Shift does not type anything by itself — it just modifies the next key you press, like holding Ctrl on a volume knob. There is also a **Caps Lock** key that keeps all letters capitalized without holding Shift; a small light on the keyboard usually tells you when it is on.
+On US keyboards the top row of letters begins with **Q W E R T Y**; other countries have other orders. The A key gives a small a. Hold the **Shift key** and tap A for the capital. Shift alone types nothing. **Caps Lock** keeps all letters capital until you press it again. It does not change the number keys. Many keyboards show a small light when it is on.
 
-A few keys don't type visible characters but control how text behaves. The **Spacebar** — the long bar at the bottom — adds a blank space between words. The **Enter** (or Return) key moves the cursor to a new line, like pressing Return on a typewriter. The **Backspace** key deletes the character to the left of the cursor, which is how you fix a typo. These three keys — Space, Enter, and Backspace — are the ones you will use most often alongside the letter keys.
+The **space bar**, the long one at the bottom, makes the empty place between words. **Enter**, on some keyboards Return, begins a new line; in some programs it sends or confirms. **Backspace** takes away what is before the blinking line. On a Mac this key is called Delete. These three keys and the letters do most of the work.
 
-Numbers can be typed using the row of keys along the top of the keyboard, or on the separate **number pad** on the right side (if your keyboard has one). Special characters like ?, !, @, and # share keys with the number keys: the symbol shown above the number appears when you hold Shift. With just these basics — letters, Space, Enter, Backspace, Shift, and the number row — you can type anything: words, sentences, email addresses, and messages.
+Numbers are on the row above the letters, or on the **number pad** on the right if there is one. Num Lock must be on for the pad. On a US keyboard ! @ # % share keys with numbers and need Shift. The question mark shares a key with the slash, and the colon with the semicolon; they need Shift too. On keyboards of other countries the signs lie elsewhere, so look at the keys.

@@ -1,0 +1,431 @@
+{
+ "topic": "mindfulness-and-relaxation",
+ "understand": {
+  "what": "mindfulness = noticing what is here now, and coming back when you have drifted off",
+  "relax": "relaxing = letting the body settle: slower breath out, loose muscles, a quiet place",
+  "drift": "everyone drifts off; noticing it is part of it",
+  "body": "in one study, children of about seven who watched a one-minute video of four slow breaths had a slower heart; they were not upset at the time",
+  "limits": "it is not a cure; a large British trial with pupils of 11 to 13 found that mindfulness lessons at school did not help more than usual lessons, and pupils already at risk did slightly worse",
+  "choice": "some people feel worse when they sit still, close their eyes or watch their breath; they may stop and do something else",
+  "problem": "it does not mend what is wrong around you: a problem needs help, not a calmer child",
+  "hold": "no holding of breath, no contest"
+ },
+ "can": {
+  "notice": {
+   "claim": "recognize",
+   "does": "tells noticing from judging and from drifting off"
+  },
+  "back": {
+   "claim": "produce",
+   "does": "listens, drifts, comes back"
+  },
+  "loose": {
+   "claim": "produce",
+   "does": "tightens and lets go"
+  },
+  "bet": {
+   "claim": "transfer",
+   "does": "tests what a quiet minute does to own pulse"
+  },
+  "fit": {
+   "claim": "explain",
+   "does": "finds when a quiet exercise fits and when something else is needed"
+  }
+ },
+ "errors": {
+  "takes-a-verdict-for-news": {
+   "looks": "takes good or bad for something noticed",
+   "suggests": "a verdict comes so fast that it feels like a fact",
+   "next": "ask: what do you hear or feel, with no good or bad?"
+  },
+  "takes-a-signal-for-a-verdict": {
+   "looks": "takes a plain signal of the body for a complaint",
+   "suggests": "may sound like complaining",
+   "next": "ask: does it say good or bad?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "here-verdict-or-away",
+   "can": "notice",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "about": "story",
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "mind",
+    "groups": {
+     "notice": "notices something now",
+     "judge": "says good or bad",
+     "away": "has gone to another time"
+    },
+    "items": [
+     {
+      "t": "My left foot is cold.",
+      "g": "notice"
+     },
+     {
+      "t": "A car is going by.",
+      "g": "notice"
+     },
+     {
+      "t": "The air smells of soap.",
+      "g": "notice"
+     },
+     {
+      "t": "My shoulders are pulled up.",
+      "g": "notice"
+     },
+     {
+      "t": "My stomach is rumbling.",
+      "g": "notice",
+      "e": {
+       "judge": "takes-a-signal-for-a-verdict"
+      }
+     },
+     {
+      "t": "I am bad at this.",
+      "g": "judge",
+      "e": {
+       "notice": "takes-a-verdict-for-news"
+      }
+     },
+     {
+      "t": "This is a stupid exercise.",
+      "g": "judge",
+      "e": {
+       "notice": "takes-a-verdict-for-news"
+      }
+     },
+     {
+      "t": "That is a silly song.",
+      "g": "judge",
+      "e": {
+       "notice": "takes-a-verdict-for-news"
+      }
+     },
+     {
+      "t": "I am doing this better than you.",
+      "g": "judge"
+     },
+     {
+      "t": "Sitting like this is wrong.",
+      "g": "judge",
+      "e": {
+       "notice": "takes-a-verdict-for-news"
+      }
+     },
+     {
+      "t": "What will we have for supper?",
+      "g": "away"
+     },
+     {
+      "t": "Yesterday I lost my key.",
+      "g": "away"
+     },
+     {
+      "t": "On Friday we go to the pool.",
+      "g": "away"
+     },
+     {
+      "t": "I wonder what he meant last night.",
+      "g": "away"
+     },
+     {
+      "t": "Later I must feed the cat.",
+      "g": "away"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-many-times-back",
+   "can": "back",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "none",
+      "do": "listen to all sounds, the near ones and the far ones"
+     },
+     {
+      "thing": "a leaf, a stone or a shell too big to swallow",
+      "do": "look at it as if you had to draw it from memory later"
+     },
+     {
+      "thing": "a cup of cool water",
+      "do": "feel how the cup is in your hand: cold, smooth, heavy"
+     },
+     {
+      "thing": "none, on a clear floor",
+      "do": "walk very slowly and feel which part of the foot comes down first"
+     }
+    ]
+   },
+   "materials": "{thing}",
+   "setup": "sit, stand or lie as you like | eyes open or closed | you do it too | about one minute",
+   "ask": "{do} | when you notice that you are thinking of something else, put out one finger and come back | afterward each may say how many fingers, or not | say: many fingers mean that you noticed many times; that is not worse than few",
+   "watch": [
+    {
+     "see": "drifted off often",
+     "means": "as minds do",
+     "next": "say: and each time you came back"
+    },
+    {
+     "see": "says it was boring",
+     "means": "a verdict, and allowed",
+     "next": "say: ok; enough, or another one?"
+    },
+    {
+     "see": "noticed something new",
+     "means": "was all ear, or all eye",
+     "next": "ask what it was"
+    },
+    {
+     "see": "giggles or fidgets",
+     "means": "being quiet together is odd",
+     "next": "walk slowly instead, feeling the feet"
+    },
+    {
+     "see": "gets uneasy, sad or frightened",
+     "means": "quiet can bring that up",
+     "next": "stop at once; open eyes, move, talk, do something else; if it happens often, ask child's doctor"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no score, no longest-sitting contest | stop when child wants"
+  },
+  {
+   "id": "squeeze-and-let-go",
+   "can": "loose",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "a bed or a mat",
+      "place": "lying down in the evening",
+      "parts": "feet, legs, belly, hands, shoulders, face"
+     },
+     {
+      "need": "a chair",
+      "place": "sitting, before homework or a test",
+      "parts": "hands, shoulders, feet on the floor"
+     },
+     {
+      "need": "none",
+      "place": "standing in a line or at a bus stop",
+      "parts": "hands in pockets, toes in shoes"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "{place} | loose clothes | eyes as child likes",
+   "ask": "one part at a time: tighten it a little, not as hard as you can, while I count slowly to three, and keep breathing; then let go and wait two breaths | parts: {parts} | ask: what feels different? nothing is an answer too",
+   "watch": [
+    {
+     "see": "notices a difference",
+     "means": "feels tight against loose",
+     "next": "ask: is there a part that is often tight?"
+    },
+    {
+     "see": "feels nothing special",
+     "means": "the difference is small, or it is new",
+     "next": "fine; another day"
+    },
+    {
+     "see": "holds breath while squeezing",
+     "means": "comes by itself",
+     "next": "say: breathe on, or hum"
+    },
+    {
+     "see": "it hurts or cramps",
+     "means": "too hard, or a sore part",
+     "next": "stop with that part; softer; leave out hurt parts"
+    },
+    {
+     "see": "falls asleep",
+     "means": "was tired",
+     "next": "let child sleep"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "softly, never where something is hurt or after an operation | child who has seizures, pain or a muscle illness: ask child's doctor first"
+  },
+  {
+   "id": "does-it-slow-down",
+   "can": "bet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "first": "walk briskly round the room for a minute",
+      "quiet": "slow breathing"
+     },
+     {
+      "first": "sit still for two minutes",
+      "quiet": "slow breathing"
+     },
+     {
+      "first": "walk briskly round the room for a minute",
+      "quiet": "sitting and looking out of the window"
+     }
+    ]
+   },
+   "materials": "a clock with a second hand or a timer | paper and pencil",
+   "setup": "sit | find the beat at the side of the neck, on one side, softly, or with a hand on the chest | {first}",
+   "ask": "count beats for 30 seconds and write it down | bet: after a minute of {quiet}, will it be fewer, more or the same? | do it, breathing as slowly as is pleasant, out a bit longer than in, no holding | count again | ask: does one try prove it? what else could be the reason? how could we test it better? | such as: do it on three days, and once with just sitting",
+   "watch": [
+    {
+     "see": "fewer beats",
+     "means": "may be the slow breath, may be the sitting",
+     "next": "ask: how could we tell the two apart?"
+    },
+    {
+     "see": "same or more",
+     "means": "happens; counting is not exact, and betting is exciting",
+     "next": "write it down as it is"
+    },
+    {
+     "see": "cannot find the beat",
+     "means": "hard to find",
+     "next": "use the hand on the chest after ten jumps"
+    },
+    {
+     "see": "says it is proved",
+     "means": "one try can mislead",
+     "next": "do it again tomorrow"
+    },
+    {
+     "see": "gets dizzy or tingly",
+     "means": "breathed too deep or too fast",
+     "next": "stop; breathe as usual; sit until it is over"
+    }
+   ],
+   "safety": "press only one side of the neck, softly | ordinary slow breaths, never holding, never a contest | a heart that races at rest: call child's doctor now | a child whose doctor limits activity skips the walking and jumping"
+  },
+  {
+   "id": "breathe-or-do",
+   "can": "fit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Ana",
+      "story": "Ana has to go on stage in five minutes. She knows her part. Her hands shake.",
+      "idea": "a few slow breaths may help here, or shaking out the hands"
+     },
+     {
+      "who": "Ben",
+      "story": "Two children take Ben's lunch every day.",
+      "idea": "grown-ups who stop it; a breath can help him to go and tell"
+     },
+     {
+      "who": "Mia",
+      "story": "Mia smells smoke in the hallway.",
+      "idea": "get out at once, then call for help"
+     },
+     {
+      "who": "Leo",
+      "story": "Leo has had nothing to eat since morning and cries over a sum.",
+      "idea": "food first, then the sum"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: {story} | someone says: just take a deep breath!",
+   "ask": "ask: would that help? what else does {who} need? | our idea: {idea} | then: is there a story where a quiet minute would be just the thing? tell one",
+   "watch": [
+    {
+     "see": "sees that something has to be done as well",
+     "means": "knows that calm does not mend everything",
+     "next": "ask: what first, the breath or the doing?"
+    },
+    {
+     "see": "says the breath is enough",
+     "means": "may have heard that it always helps",
+     "next": "ask: what will be there when {who} opens the eyes again?"
+    },
+    {
+     "see": "says a breath is useless",
+     "means": "may have been told to calm down once too often",
+     "next": "say: it is one tool, and nobody must use it"
+    },
+    {
+     "see": "finds a use for both",
+     "means": "sees an order",
+     "next": "ask: what comes first here, and why?"
+    },
+    {
+     "see": "says that something like this happens to them",
+     "means": "needs help, and not only calm",
+     "next": "listen, do not press for details | say: it is not your fault; I will help | talk to the teacher or principal; threats or violence: call the police | hungry often: find out why, ask the school about meals"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "body scan with closed eyes as a must": "some children feel worse with closed eyes",
+  "holding breath for four counts": "no gain shown for it here, and holding is a risk near water and as a contest",
+  "how calm are you, from 1 to 10": "not scored",
+  "the long story of nerves and hormones": "more than a child needs, and partly not shown"
+ },
+ "sources": [
+  "https://ed.stanford.edu/node/16428?print=all",
+  "https://pubmed.ncbi.nlm.nih.gov/35820993/ (summary only; the page refused the fetch)",
+  "https://ojp.gov/library/publications/effectiveness-and-cost-effectiveness-universal-school-based-mindfulness (summary only)",
+  "https://news.osu.edu/breathe-dont-vent-turning-down-the-heat-is-key-to-managing-anger/",
+  "https://www.kcl.ac.uk/news/schools-based-mindfulness-programme-improves-school-culture-and-reduces-teacher-burnout"
+ ],
+ "lines": {
+  "mind": "what is this thought doing?",
+  "mind.notice": "it tells what is here right now, with no good or bad",
+  "mind.judge": "it says good or bad, right or wrong, better or worse",
+  "mind.away": "it is about yesterday, tonight or some other day"
+ }
+}

@@ -1,0 +1,726 @@
+{
+ "topic": "intro-to-decimals",
+ "understand": {
+  "places": "right of the point come tenths, then hundredths, each a tenth as much as the place before",
+  "fraction": "0.47 is 47/100; 0.6 is 6/10, or 60/100",
+  "length": "how many digits there are does not tell the size: 0.6 is more than 0.47, and 0.47 is more than 0.3",
+  "zero": "0.3 and 0.30 are the same amount, 0.3 and 0.03 are not",
+  "between": "there are always more numbers between two decimals"
+ },
+ "can": {
+  "more": {
+   "claim": "recognize",
+   "does": "tells which of two decimals is more, short or long"
+  },
+  "words": {
+   "claim": "recognize",
+   "does": "joins a decimal to its name in tenths and hundredths"
+  },
+  "shade": {
+   "claim": "explain",
+   "does": "shows two decimals on a square of 100 and explains which is more"
+  },
+  "meter": {
+   "claim": "transfer",
+   "does": "writes a length in meters"
+  },
+  "between": {
+   "claim": "produce",
+   "does": "finds a number between two decimals"
+  }
+ },
+ "errors": {
+  "does-not-know-it-yet": {
+   "looks": "picks a choice that does not fit",
+   "suggests": "may be guessing",
+   "next": "work this one out together on paper"
+  },
+  "longer-is-larger": {
+   "looks": "takes 0.47 for more than 0.6",
+   "suggests": "may read the digits after the point as a whole number",
+   "next": "say both in hundredths: 47 hundredths and 60 hundredths"
+  },
+  "shorter-is-larger": {
+   "looks": "takes 0.3 for more than 0.47",
+   "suggests": "may think that tenths always beat hundredths, or think of 1/3 and 1/47",
+   "next": "shade both on a square of 100"
+  },
+  "calls-them-equal": {
+   "looks": "calls two different decimals the same",
+   "suggests": "may look at the first places only, or may be guessing",
+   "next": "fill the empty place with a 0 and compare again"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks 0.3 for three hundredths",
+   "suggests": "may mix up the first and the second place",
+   "next": "write the places over the digits: ones, tenths, hundredths"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-decimal-is-more",
+   "can": "more",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "more",
+    "groups": {
+     "a": "the first is more",
+     "same": "the same amount",
+     "b": "the second is more"
+    },
+    "items": [
+     {
+      "t": "0.47 and 0.6",
+      "g": "b",
+      "e": {
+       "a": "longer-is-larger",
+       "same": "calls-them-equal"
+      }
+     },
+     {
+      "t": "0.8 and 0.35",
+      "g": "a",
+      "e": {
+       "b": "longer-is-larger",
+       "same": "calls-them-equal"
+      }
+     },
+     {
+      "t": "0.125 and 0.5",
+      "g": "b",
+      "e": {
+       "a": "longer-is-larger",
+       "same": "calls-them-equal"
+      }
+     },
+     {
+      "t": "0.2 and 0.19",
+      "g": "a",
+      "e": {
+       "b": "longer-is-larger",
+       "same": "calls-them-equal"
+      }
+     },
+     {
+      "t": "2.15 and 2.4",
+      "g": "b",
+      "e": {
+       "a": "longer-is-larger",
+       "same": "calls-them-equal"
+      }
+     },
+     {
+      "t": "0.1 and 0.09",
+      "g": "a",
+      "e": {
+       "b": "longer-is-larger",
+       "same": "calls-them-equal"
+      }
+     },
+     {
+      "t": "1.08 and 1.3",
+      "g": "b",
+      "e": {
+       "a": "longer-is-larger",
+       "same": "calls-them-equal"
+      }
+     },
+     {
+      "t": "0.41 and 0.375",
+      "g": "a",
+      "e": {
+       "b": "longer-is-larger",
+       "same": "calls-them-equal"
+      }
+     },
+     {
+      "t": "0.3 and 0.47",
+      "g": "b",
+      "e": {
+       "a": "shorter-is-larger",
+       "same": "calls-them-equal"
+      }
+     },
+     {
+      "t": "0.72 and 0.5",
+      "g": "a",
+      "e": {
+       "b": "shorter-is-larger",
+       "same": "calls-them-equal"
+      }
+     },
+     {
+      "t": "0.4 and 0.45",
+      "g": "b",
+      "e": {
+       "a": "shorter-is-larger",
+       "same": "calls-them-equal"
+      }
+     },
+     {
+      "t": "1.35 and 1.2",
+      "g": "a",
+      "e": {
+       "b": "shorter-is-larger",
+       "same": "calls-them-equal"
+      }
+     },
+     {
+      "t": "0.45 and 0.453",
+      "g": "b",
+      "e": {
+       "a": "shorter-is-larger",
+       "same": "calls-them-equal"
+      }
+     },
+     {
+      "t": "3.68 and 3.6",
+      "g": "a",
+      "e": {
+       "b": "shorter-is-larger",
+       "same": "calls-them-equal"
+      }
+     },
+     {
+      "t": "0.7 and 0.81",
+      "g": "b",
+      "e": {
+       "a": "shorter-is-larger",
+       "same": "calls-them-equal"
+      }
+     },
+     {
+      "t": "0.213 and 0.2",
+      "g": "a",
+      "e": {
+       "b": "shorter-is-larger",
+       "same": "calls-them-equal"
+      }
+     },
+     {
+      "t": "0.3 and 0.30",
+      "g": "same",
+      "e": {
+       "b": "longer-is-larger",
+       "a": "shorter-is-larger"
+      }
+     },
+     {
+      "t": "0.80 and 0.8",
+      "g": "same",
+      "e": {
+       "a": "longer-is-larger",
+       "b": "shorter-is-larger"
+      }
+     },
+     {
+      "t": "1.5 and 1.50",
+      "g": "same",
+      "e": {
+       "b": "longer-is-larger",
+       "a": "shorter-is-larger"
+      }
+     },
+     {
+      "t": "0.6 and 0.60",
+      "g": "same",
+      "e": {
+       "b": "longer-is-larger",
+       "a": "shorter-is-larger"
+      }
+     },
+     {
+      "t": "2.0 and 2",
+      "g": "same",
+      "e": {
+       "a": "longer-is-larger",
+       "b": "shorter-is-larger"
+      }
+     },
+     {
+      "t": "0.900 and 0.9",
+      "g": "same",
+      "e": {
+       "a": "longer-is-larger",
+       "b": "shorter-is-larger"
+      }
+     },
+     {
+      "t": "4.10 and 4.1",
+      "g": "same",
+      "e": {
+       "a": "longer-is-larger",
+       "b": "shorter-is-larger"
+      }
+     },
+     {
+      "t": "0.7 and 0.70",
+      "g": "same",
+      "e": {
+       "b": "longer-is-larger",
+       "a": "shorter-is-larger"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "tenths-or-hundredths",
+   "can": "words",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "params": {
+    "ask": "words",
+    "flip": true,
+    "pairs": [
+     {
+      "q": "three tenths",
+      "a": "0.3",
+      "near": [
+       "0.03",
+       "3.3",
+       "3.03",
+       "0.33"
+      ]
+     },
+     {
+      "q": "three hundredths",
+      "a": "0.03",
+      "near": [
+       "0.3",
+       "3.3",
+       "3.03",
+       "0.33"
+      ]
+     },
+     {
+      "q": "three and three tenths",
+      "a": "3.3",
+      "near": [
+       "0.3",
+       "0.03",
+       "3.03",
+       "0.33"
+      ]
+     },
+     {
+      "q": "three and three hundredths",
+      "a": "3.03",
+      "near": [
+       "0.3",
+       "0.03",
+       "3.3",
+       "0.33"
+      ]
+     },
+     {
+      "q": "thirty-three hundredths",
+      "a": "0.33",
+      "near": [
+       "0.3",
+       "0.03",
+       "3.3",
+       "3.03"
+      ]
+     },
+     {
+      "q": "seven tenths",
+      "a": "0.7",
+      "near": [
+       "0.07",
+       "7.7",
+       "7.07",
+       "0.77"
+      ]
+     },
+     {
+      "q": "seven hundredths",
+      "a": "0.07",
+      "near": [
+       "0.7",
+       "7.7",
+       "7.07",
+       "0.77"
+      ]
+     },
+     {
+      "q": "seven and seven tenths",
+      "a": "7.7",
+      "near": [
+       "0.7",
+       "0.07",
+       "7.07",
+       "0.77"
+      ]
+     },
+     {
+      "q": "seven and seven hundredths",
+      "a": "7.07",
+      "near": [
+       "0.7",
+       "0.07",
+       "7.7",
+       "0.77"
+      ]
+     },
+     {
+      "q": "seventy-seven hundredths",
+      "a": "0.77",
+      "near": [
+       "0.7",
+       "0.07",
+       "7.7",
+       "7.07"
+      ]
+     },
+     {
+      "q": "five tenths",
+      "a": "0.5",
+      "near": [
+       "0.05",
+       "5.5",
+       "5.05",
+       "0.55"
+      ]
+     },
+     {
+      "q": "five hundredths",
+      "a": "0.05",
+      "near": [
+       "0.5",
+       "5.5",
+       "5.05",
+       "0.55"
+      ]
+     },
+     {
+      "q": "five and five tenths",
+      "a": "5.5",
+      "near": [
+       "0.5",
+       "0.05",
+       "5.05",
+       "0.55"
+      ]
+     },
+     {
+      "q": "five and five hundredths",
+      "a": "5.05",
+      "near": [
+       "0.5",
+       "0.05",
+       "5.5",
+       "0.55"
+      ]
+     },
+     {
+      "q": "fifty-five hundredths",
+      "a": "0.55",
+      "near": [
+       "0.5",
+       "0.05",
+       "5.5",
+       "5.05"
+      ]
+     },
+     {
+      "q": "two and four tenths",
+      "a": "2.4",
+      "near": [
+       "2.04",
+       "0.24",
+       "0.42",
+       "4.2",
+       "4.02"
+      ]
+     },
+     {
+      "q": "two and four hundredths",
+      "a": "2.04",
+      "near": [
+       "2.4",
+       "0.24",
+       "0.42",
+       "4.2",
+       "4.02"
+      ]
+     },
+     {
+      "q": "twenty-four hundredths",
+      "a": "0.24",
+      "near": [
+       "2.4",
+       "2.04",
+       "0.42",
+       "4.2",
+       "4.02"
+      ]
+     },
+     {
+      "q": "forty-two hundredths",
+      "a": "0.42",
+      "near": [
+       "2.4",
+       "2.04",
+       "0.24",
+       "4.2",
+       "4.02"
+      ]
+     },
+     {
+      "q": "four and two tenths",
+      "a": "4.2",
+      "near": [
+       "2.4",
+       "2.04",
+       "0.24",
+       "0.42",
+       "4.02"
+      ]
+     },
+     {
+      "q": "four and two hundredths",
+      "a": "4.02",
+      "near": [
+       "2.4",
+       "2.04",
+       "0.24",
+       "0.42",
+       "4.2"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "fill-the-square-of-a-hundred",
+   "can": "shade",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "0.4",
+      "b": "0.37",
+      "na": "40",
+      "nb": "37",
+      "ans": "0.4 is more"
+     },
+     {
+      "a": "0.6",
+      "b": "0.47",
+      "na": "60",
+      "nb": "47",
+      "ans": "0.6 is more"
+     },
+     {
+      "a": "0.5",
+      "b": "0.50",
+      "na": "50",
+      "nb": "50",
+      "ans": "both are the same"
+     },
+     {
+      "a": "0.09",
+      "b": "0.1",
+      "na": "9",
+      "nb": "10",
+      "ans": "0.1 is more, by one little square"
+     },
+     {
+      "a": "0.3",
+      "b": "0.35",
+      "na": "30",
+      "nb": "35",
+      "ans": "0.35 is more"
+     }
+    ]
+   },
+   "materials": "squared paper with two squares drawn on it, each 10 by 10 little squares | pencil",
+   "setup": "agree: the big square is 1 | ask: how much is one full row? (one tenth, 0.1) | how much is one little square? (one hundredth, 0.01)",
+   "ask": "ask before: which is more, {a} or {b}, or are they the same? why? | then shade {a} on one square, {b} on the other | ask: does it fit what you thought? | answer: {na} and {nb} little squares: {ans}",
+   "watch": [
+    {
+     "see": "shades full rows for the tenths, then single squares",
+     "means": "may see what each place is worth",
+     "next": "ask: what would 0.375 look like?"
+    },
+    {
+     "see": "says that more digits always mean more",
+     "means": "may read the digits after the point as a whole number",
+     "next": "say both in hundredths: {na} hundredths, {nb} hundredths"
+    },
+    {
+     "see": "gives as the reason that fewer digits, or tenths, always mean more",
+     "means": "may think that hundredths are always tiny, or think of 1/3 and 1/47",
+     "next": "count the shaded little squares"
+    },
+    {
+     "see": "shades as many little squares as the digits say, for example 4 for 0.4",
+     "means": "may miss that the first place counts rows",
+     "next": "ask: how many little squares are one tenth?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-many-meters",
+   "can": "meter",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "1 meter and 5 centimeters",
+      "dec": "1.05",
+      "slip": "1.5",
+      "sl": "1 meter and 50 centimeters"
+     },
+     {
+      "l": "1 meter and 40 centimeters",
+      "dec": "1.4 or 1.40",
+      "slip": "1.04",
+      "sl": "1 meter and 4 centimeters"
+     },
+     {
+      "l": "8 centimeters",
+      "dec": "0.08",
+      "slip": "0.8",
+      "sl": "80 centimeters"
+     },
+     {
+      "l": "2 meters and 30 centimeters",
+      "dec": "2.3 or 2.30",
+      "slip": "2.03",
+      "sl": "2 meters and 3 centimeters"
+     }
+    ]
+   },
+   "materials": "measuring tape with centimeters | masking tape | paper and pencil",
+   "setup": "find 1 meter on the tape: 100 centimeters, so one centimeter is one hundredth of a meter",
+   "ask": "say: mark a line on the floor, {l} long | ask: how do you write that in meters, with a point? | then: somebody wrote {slip}. How long would that line be? | answer: {dec} meters; {slip} meters would be {sl}",
+   "watch": [
+    {
+     "see": "uses the first place for 10 centimeters and the second for single ones",
+     "means": "may see tenths and hundredths in a real thing",
+     "next": "measure the table and write it in meters"
+    },
+    {
+     "see": "writes {slip}",
+     "means": "may mix up the first and the second place after the point",
+     "next": "ask: how many centimeters are one tenth of a meter?"
+    },
+    {
+     "see": "writes the length in centimeters",
+     "means": "right, but in another unit",
+     "next": "ask: and how many meters is that?"
+    },
+    {
+     "see": "leaves out or adds a zero at the very end",
+     "means": "both are right",
+     "next": "ask: does that zero change the length?"
+    }
+   ],
+   "safety": "tape on the floor: take it up after, so that nobody trips | tape measure: let it slide back slowly, away from faces | tape bits: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "is-there-one-between",
+   "can": "between",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "0.4",
+      "b": "0.5",
+      "eg": "0.45 or 0.41",
+      "z": "0.40 and 0.50"
+     },
+     {
+      "a": "0.7",
+      "b": "0.71",
+      "eg": "0.705",
+      "z": "0.700 and 0.710"
+     },
+     {
+      "a": "1.9",
+      "b": "2",
+      "eg": "1.95",
+      "z": "1.90 and 2.00"
+     },
+     {
+      "a": "0.09",
+      "b": "0.1",
+      "eg": "0.095",
+      "z": "0.090 and 0.100"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw a line, write {a} at one end and {b} at the other",
+   "ask": "ask: is there a number between these two? write one | then: one between {a} and that one | then: how many could we find? | answer: for example {eg}; there is always another one",
+   "watch": [
+    {
+     "see": "adds a place to find more room",
+     "means": "may see that the places go on",
+     "next": "ask: is there a last one?"
+    },
+    {
+     "see": "says that nothing fits between",
+     "means": "very common: the last digits follow each other like whole numbers",
+     "next": "write them as {z}, the same numbers, then look again"
+    },
+    {
+     "see": "writes a fraction that lies between",
+     "means": "right",
+     "next": "ask: how would it look with a point?"
+    },
+    {
+     "see": "writes a number outside",
+     "means": "may go by the digits alone",
+     "next": "ask: is it to the left or to the right of {b}?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "adding decimals; rounding": "later topics",
+  "thousandths in games": "the page shows them; the games stop at three places only for comparing"
+ },
+ "sources": [
+  "https://merga.net.au/wp-content/uploads/DOCS/common/Uploaded%20files/Annual%20Conference%20Proceedings/2004%20Annual%20Conference%20Proceedings/RP652004%20Steinle%20Stacey.pdf",
+  "https://eprints.whiterose.ac.uk/103138/1/Decimal_DOE_MS_with_tables_7_14_16.pdf",
+  "https://ies.ed.gov/ncee/WWC/PracticeGuide/15"
+ ],
+ "lines": {
+  "more": "Which number is more?",
+  "more.a": "compare place by place from the left: ones, tenths, hundredths, thousandths; an empty place counts as 0",
+  "more.b": "compare place by place from the left: ones, tenths, hundredths, thousandths; an empty place counts as 0",
+  "more.same": "a zero at the very end, after the point, changes nothing: three tenths are thirty hundredths, 2.0 is 2",
+  "words": "Which number is it?",
+  "words.why": "the first place after the point is for tenths, the second for hundredths; an empty place needs a 0",
+  "words.flip": "How do you say it in tenths or hundredths?"
+ }
+}

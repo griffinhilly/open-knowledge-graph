@@ -1,0 +1,17 @@
+{
+ "id": "numeral-recognition-and-matching-0-10",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Knowing what the written 7 looks like\", \"Saying the word seven\", \"Linking the written 7 to an amount of seven things\", \"Writing the number 7\"]",
+   "new": "  options: [\"Knowing what the written 7 looks like\", \"Saying the word seven\", \"Linking the 7 to seven real things\", \"Writing the number 7\"]",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"The 6 has its round part at the bottom and the 9 has its round part at the top\"",
+   "new": "    - \"The 6 is round at the bottom and the 9 is round at the top\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

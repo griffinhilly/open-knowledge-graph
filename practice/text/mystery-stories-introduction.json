@@ -1,0 +1,170 @@
+{
+ "title": "Mystery stories",
+ "intro": "Your child is learning that a mystery has a question at its heart, such as who, what, where, how or why, and that clues lead to the answer.",
+ "errors": {
+  "skips-a-clue": {
+   "means": "Your child may have stopped at the first idea.",
+   "next": "Go through the clues one by one and ask, \"Who does this one rule out?\""
+  },
+  "goes-by-a-feeling": {
+   "means": "Your child may go by who sounds suspicious.",
+   "next": "Ask, \"Which words show it?\""
+  },
+  "picks-what-fits": {
+   "means": "Your child may have looked for something true.",
+   "next": "Ask, \"Which clue speaks against it?\""
+  },
+  "follows-the-false-trail": {
+   "means": "That is what a false trail is for. It catches grown-ups, too.",
+   "next": "Ask, \"Which clue is still unexplained?\""
+  },
+  "one-clue-is-proof": {
+   "means": "Your child may want an answer.",
+   "next": "Ask, \"Who else does this clue fit?\""
+  },
+  "not-in-the-text": {
+   "means": "Your child may be filling a gap with their own ideas.",
+   "next": "Ask, \"Which words say so?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be settling on the first answer that seems to fit.",
+   "next": "Read all three answers, then try each one before choosing."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to your child, or a guess.",
+   "next": "Read the clue again. Your child says in their own words what it tells."
+  }
+ },
+ "tasks": {
+  "read-the-clue": {
+   "title": "Read the clue",
+   "about": "This checks whether your child can say what a clue most likely shows."
+  },
+  "small-cases": {
+   "title": "Small cases",
+   "about": "This checks whether your child can solve a small case, or say that it cannot be solved yet."
+  },
+  "something-has-changed": {
+   "title": "Something has changed",
+   "materials": "One room, paper and pencil.",
+   "setup": "Your child looks at the room for a minute and goes out. You do this: {act}. Leave two traces of it: {traces}. Add one false trail: {false}.",
+   "say": "\"Come in as the detective. Make a table: what I see, what it may show, what else could explain it. Then say what happened, and which clue counts most.\" Say if it is so. Ask, \"Which trail led you off?\" Swap: your child changes something and you search.",
+   "watch": [
+    {
+     "see": "Gives a second explanation for a clue.",
+     "means": "Your child may be thinking like a careful detective.",
+     "next": "Next time leave only one trace."
+    },
+    {
+     "see": "Guesses quickly.",
+     "means": "Guessing is allowed. Now for the reasons.",
+     "next": "Ask, \"Which clue made you think so? Does another one fit it?\""
+    },
+    {
+     "see": "Finds nothing.",
+     "means": "The traces are too well hidden.",
+     "next": "Say warm or cold, or point to one corner."
+    },
+    {
+     "see": "Says that somebody in the family did it, for real.",
+     "means": "The game has slipped into blame.",
+     "next": "Say, \"Only the one who set it up did it, for the game.\""
+    }
+   ],
+   "safety": "Pen caps and other small things are a choking risk for a child under 3 or one who mouths things. Wipe up drops. Hide nothing near a stove, an outlet, medicine or cleaners."
+  },
+  "start-with-the-answer": {
+   "title": "Start with the answer",
+   "materials": "Paper and pencil.",
+   "setup": "Write the secret answer at the bottom of the page: {answer}. Write the question at the top: {question}",
+   "say": "\"Fill the middle with two or three clues that point to the answer, and one false trail that points to something else. Each clue must be in the story before the end. Nothing new at the last moment.\" Your child tells it and stops before the answer. You guess and say why. Then ask, \"Were the clues fair? Too easy, too hard?\"",
+   "watch": [
+    {
+     "see": "You could have found it, and nearly did not.",
+     "means": "Your child may know how a fair mystery is built.",
+     "next": "Your child adds a second person who could have done it."
+    },
+    {
+     "see": "The answer comes out of the blue.",
+     "means": "The clues are still in your child's head.",
+     "next": "Ask, \"Where could a listener have noticed that?\""
+    },
+    {
+     "see": "The first clue tells all.",
+     "means": "Hiding is hard.",
+     "next": "Ask, \"How could you put it among other things, in a list perhaps?\""
+    },
+    {
+     "see": "The story turns scary.",
+     "means": "Some like that, some do not.",
+     "next": "Ask, \"How would it go with a funny answer?\""
+    }
+   ]
+  },
+  "stop-before-the-end": {
+   "title": "Stop before the end",
+   "materials": "Paper and pencil.",
+   "setup": "Choose {from}. Stop at about the middle and once more just before the end.",
+   "say": "Your child keeps a list: what I noticed, what it may show. At each stop ask, \"Who or what do you suspect? Which clue speaks for it, and which against? How sure are you: a little, quite, very?\" After the end go back. Ask, \"Which clue did you pass by? Was there a false trail? Was the answer fair?\"",
+   "watch": [
+    {
+     "see": "Changes the guess when a new clue comes.",
+     "means": "Your child may be letting the clues lead.",
+     "next": "Ask, \"Which clue changed your mind?\""
+    },
+    {
+     "see": "Holds on to the first guess.",
+     "means": "A guess is easy to love.",
+     "next": "Ask, \"What would have to happen for you to let go of it?\""
+    },
+    {
+     "see": "Did not solve it.",
+     "means": "Many readers do not. That is part of it.",
+     "next": "Look for the first clue together."
+    },
+    {
+     "see": "Finds it too scary.",
+     "means": "Stop. There are friendly ones.",
+     "next": "Choose one about a lost thing or a riddle."
+    }
+   ],
+   "safety": "For a film or recording, you choose it with your child. In real life nobody follows people, searches their things or goes into empty houses. A real worry goes to a grown-up."
+  }
+ },
+ "lines": {
+  "clue": "You find this. What does it most likely tell you? Tap one. Then tap the check mark.",
+  "clue.why": "Ask what must have happened just before, so that this is here now.",
+  "clue.rain": "The umbrella is still wet, so it was used a short time ago.",
+  "clue.candle": "Wax gets hard as it cools. Warm wax means that the flame has only just gone out.",
+  "clue.dust": "A foot would leave a mark in thick dust.",
+  "clue.bowls": "There is hot soup and clean bowls, so people will soon sit down.",
+  "clue.ink": "The same ink points to the same pen. It does not yet say whose hand held it.",
+  "clue.plates": "Plates on the floor, licked clean: that is how a cat or a dog eats.",
+  "clue.wall": "Behind the pictures the wall kept its color.",
+  "clue.bath": "Steam goes away soon, so the hot water ran a short time ago.",
+  "clue.snow": "The person came to the wall and did not turn around.",
+  "clue.name": "There are boxes and a missing name, so a person is leaving or has just come.",
+  "clue.clock": "Two agree against one, so do not trust the hour on that wall.",
+  "case.cake": "Who most likely took the cake? Tap one. Then tap the check mark.",
+  "case.cake.why": "The print is small, so it was not Dad. The cat was outside. Lia is left.",
+  "case.book": "Who knows more than they say? Tap one. Then tap the check mark.",
+  "case.book.why": "Only someone who has opened the book could know about page 30. It does not prove yet that Cho took it.",
+  "case.bell": "Who rang the bell? Tap one. Then tap the check mark.",
+  "case.bell.why": "Nobody was in the tower, but the rope hung outside, chewed. The goat had pulled at it.",
+  "case.ladder": "Which part of his story does not fit? Tap one. Then tap the check mark.",
+  "case.ladder.why": "The web shows that nobody has moved the ladder, and his hands have no paint on them.",
+  "case.watch": "Where was the watch? Tap one. Then tap the check mark.",
+  "case.watch.why": "The ticking gives it away. The stranger was only there to lead you off the track.",
+  "case.noise": "What most likely makes the noise? Tap one. Then tap the check mark.",
+  "case.noise.why": "With no heating there is no knock, so the two go together. That is a good test.",
+  "case.three": "Where is the cup? Tap one. Then tap the check mark.",
+  "case.three.why": "Two boxes cannot be the one, so it is the third, though we have not looked inside.",
+  "case.muddy": "Who brought in the mud? Tap one. Then tap the check mark.",
+  "case.muddy.why": "All three have muddy boots, so this clue does not choose between them. A good detective says so.",
+  "case.hen": "Who could have got in? Tap one. Then tap the check mark.",
+  "case.hen.why": "The door was locked, but a small animal fits through a hole like that.",
+  "case.light": "What was the light? Tap one. Then tap the check mark.",
+  "case.light.why": "It came only with the bus, and she saw the headlights on the glass.",
+  "clue.shelf": "A tall person would not need the chair. Somebody climbed on it to get at the jar."
+ }
+}

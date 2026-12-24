@@ -1,0 +1,132 @@
+{
+ "title": "Reading an email",
+ "intro": "Your child is learning that the head of an email tells who, when and what about, so read it before the text. Ask of each email what it wants from you, and by when.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may pick a neighbor of the right one, since the two may do nearly the same job.",
+   "next": "Ask, \"What does this one do that the other does not?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met this word yet, and may pick one that does something else.",
+   "next": "Look for it together, on a screen or on a drawing."
+  },
+  "reads-only-the-top": {
+   "means": "Your child may answer from the subject and leave the text out, since the top line is quick to read.",
+   "next": "Ask, \"Which line of the text says it?\""
+  },
+  "mixes-up-facts": {
+   "means": "Your child may pick something else from the email after reading quickly.",
+   "next": "Put a finger on the line that answers the question."
+  },
+  "trusts-the-name": {
+   "means": "Your child may go by the name that is shown, since it stands in large letters.",
+   "next": "Ask, \"What stands after the @?\""
+  },
+  "unknown-looks-false": {
+   "means": "Your child may think that a fitting address is false, since addresses look strange at first.",
+   "next": "Read only the part after the @ aloud."
+  },
+  "another-guess": {
+   "means": "This may be a guess.",
+   "next": "Read the email aloud once."
+  }
+ },
+ "lines": {
+  "fit": "Does the name fit the address behind it? Tap one. Then tap the check mark.",
+  "fit.yes": "The part after the @ belongs to the name shown. That is a good sign, but no proof.",
+  "fit.no": "The part after the @ is something else than the name says. Do not answer; ask a grown-up.",
+  "fit.person": "A person can use an address at a mail service. The part before the @ fits here. That is a good sign, but no proof: anybody can make up that part.",
+  "part": "Which part of an email program is it? Tap one. Then tap the check mark.",
+  "part.why": "Say aloud what you want to do, then look for the word that does just that.",
+  "mail.lake": "What has changed? Tap one. Then tap the check mark.",
+  "mail.lake.why": "The text says: still on Sunday, but at the lake.",
+  "mail.cup": "What does Rosa want from you? Tap one. Then tap the check mark.",
+  "mail.cup.why": "Please bring a cup. The word please often shows what somebody wants.",
+  "mail.choir": "What should you do before next Thursday? Tap one. Then tap the check mark.",
+  "mail.choir.why": "The last sentence says what to do.",
+  "mail.who": "Who wrote this email? Tap one. Then tap the check mark.",
+  "mail.who.why": "The head and the last line name the writer. Omar is the one it is about.",
+  "mail.answer": "By when does Ben need an answer? Tap one. Then tap the check mark.",
+  "mail.answer.why": "By Friday stands beside the question. Saturday is the day of the film.",
+  "mail.none": "What do you have to send back? Tap one. Then tap the check mark.",
+  "mail.none.why": "The text says that no answer is needed.",
+  "mail.re": "What does Re: tell you? Tap one. Then tap the check mark.",
+  "mail.re.why": "Most programs put Re: before the subject when somebody answers.",
+  "mail.clip": "What does the paper clip show? Tap one. Then tap the check mark.",
+  "mail.clip.why": "The paper clip stands for a file. Open it only if you know who sent it and expect it, and ask a grown-up.",
+  "mail.date": "When is the game? Tap one. Then tap the check mark.",
+  "mail.date.why": "The later email corrects the first. So look at the day it was sent.",
+  "mail.bold": "What do thick letters mostly mean? Tap one. Then tap the check mark.",
+  "mail.bold.why": "Most programs show unread emails in thick letters."
+ },
+ "tasks": {
+  "what-does-it-say": {
+   "title": "What does it say?",
+   "about": "This checks whether your child can find what an email says and what it wants."
+  },
+  "does-the-name-fit": {
+   "title": "Does the name fit?",
+   "about": "This checks whether your child can compare the name shown with the address."
+  },
+  "what-is-it-called": {
+   "title": "What is it called?",
+   "about": "This checks whether your child knows the words for the parts of an email program."
+  },
+  "a-mailbox-on-the-table": {
+   "title": "A mailbox on paper",
+   "materials": "Six slips of paper. Write on each who it is from, the day, the subject, and one or two sentences.",
+   "setup": "Write six made-up emails: a coach asks who comes tomorrow, answer by tonight. The bus leaves at eight, sent Monday. Sorry, the bus leaves at nine, sent Tuesday. The library has new times. A friend sends a photo of a cat. You won, send us your phone number. Fold the text under, so only sender and subject show.",
+   "say": "Your child bets from the outside, then unfolds and reads. Say, \"Find {seek}.\" Answer: {view}. Ask, \"What told you: the sender, the day, or the text?\" Then your child writes a seventh email that fits in.",
+   "values": {
+    "the two that belong together; which one counts?": "the two that belong together, and say which one counts"
+   },
+   "watch": [
+    {
+     "see": "Decides without unfolding.",
+     "means": "The outside promises a lot.",
+     "next": "Ask, \"What could the text say that changes this?\""
+    },
+    {
+     "see": "Takes the first bus email.",
+     "means": "Your child may not look at the day.",
+     "next": "Ask, \"Which was sent later?\""
+    },
+    {
+     "see": "Is glad about the prize.",
+     "means": "That is what it is made for.",
+     "next": "Ask, \"Which game did we play for it?\""
+    },
+    {
+     "see": "Reads slowly.",
+     "means": "Reading is the hard part here, and not the email.",
+     "next": "Read the text aloud and let your child decide."
+    }
+   ],
+   "safety": "Use paper and made-up names only. No child signs in to a real mailbox alone."
+  },
+  "tell-me-what-it-wants": {
+   "title": "Tell me its wish",
+   "materials": "Paper and a pencil, or a real email that a grown-up has chosen from their own mailbox and opened.",
+   "setup": "Write or choose {mail}. A second person has not seen it and waits in another room, or turns around.",
+   "say": "Your child reads it, puts it away and tells the other person who wrote, what it is about, what to do and by when. Easy to leave out: {miss}. The other person repeats it. Then compare with the email and ask, \"Which line would you mark?\"",
+   "watch": [
+    {
+     "see": "Tells the whole email word by word.",
+     "means": "Your child may not have chosen yet.",
+     "next": "Ask, \"If you could only say two sentences?\""
+    },
+    {
+     "see": "Leaves out by when.",
+     "means": "That is the most common gap.",
+     "next": "Ask, \"When is it too late?\""
+    },
+    {
+     "see": "Adds something that is not there.",
+     "means": "Your child may have guessed from the subject.",
+     "next": "Look for the line together."
+    }
+   ],
+   "safety": "A grown-up opens the mailbox and chooses the email. A child does not press links or open files in it without asking."
+  }
+ }
+}

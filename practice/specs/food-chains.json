@@ -1,0 +1,572 @@
+{
+ "topic": "food-chains",
+ "understand": {
+  "arrow": "an arrow shows where the food goes: from the one that is eaten into the one that eats",
+  "start": "the first living link makes its own food: plants, or algae in water; the energy comes from sunlight",
+  "end": "fungi and bacteria break down what is dead, at every link",
+  "less": "at each link most of the energy is used up, so there are few hunters at the end",
+  "web": "most animals eat several things, so chains join into a web",
+  "length": "chains have different lengths"
+ },
+ "can": {
+  "roles": {
+   "claim": "recognize",
+   "does": "tells makers, eaters and decomposers apart"
+  },
+  "chain": {
+   "claim": "produce",
+   "does": "puts a chain in order"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "reads arrows and follows a change"
+  },
+  "trace": {
+   "claim": "transfer",
+   "does": "traces a meal back to light"
+  },
+  "energy": {
+   "claim": "explain",
+   "does": "shows why there are few hunters"
+  }
+ },
+ "errors": {
+  "forgets-the-decomposers": {
+   "looks": "thinks dead things just vanish",
+   "suggests": "small workers cannot be seen",
+   "next": "ask: why is the forest floor not full of last year's dead things?"
+  },
+  "reads-the-arrow-backward": {
+   "looks": "reads the arrow as eats",
+   "suggests": "many children draw it from the eater to the food",
+   "next": "say the arrow aloud: goes into"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the question the other way round, or started from the end",
+   "next": "ask: which one is at the very start?"
+  },
+  "swaps-two-steps": {
+   "looks": "has one or two steps out of place",
+   "suggests": "may know the start and the end but not the middle",
+   "next": "ask: could this step happen if that one had not happened yet?"
+  },
+  "thinks-fungi-make-food": {
+   "looks": "puts fungi with the plants",
+   "suggests": "may go by growing in one place",
+   "next": "ask: does it need light?"
+  },
+  "thinks-hunters-need-no-plants": {
+   "looks": "says hunters do not need plants",
+   "suggests": "may look at one link only",
+   "next": "ask: what did its food eat?"
+  },
+  "thinks-one-chain-is-all": {
+   "looks": "thinks each animal has just one food, or that chains have a fixed length",
+   "suggests": "drawings often show one chain of three",
+   "next": "ask: what else does a fox eat?"
+  },
+  "thinks-plants-eat-soil": {
+   "looks": "thinks plants take their food from soil",
+   "suggests": "very common; the word plant food adds to it",
+   "next": "ask: why does the pot not get empty?"
+  },
+  "thinks-the-last-one-gets-it-all": {
+   "looks": "thinks the last one has the most energy",
+   "suggests": "may mix up strength and energy",
+   "next": "ask: how much grass does one hawk need, by way of the others?"
+  },
+  "wrong-role": {
+   "looks": "chooses another way of getting food",
+   "suggests": "may not know this one",
+   "next": "ask: does it need light, does it eat, or does it live on dead things?"
+  }
+ },
+ "lines": {
+  "role": "how does it get its food?",
+  "role.maker": "it makes its own food from light, water and air",
+  "role.eater": "it eats plants or other animals",
+  "role.rotter": "it breaks down dead things and lives on them; minerals go back to soil or water",
+  "meadow": "a food chain in a meadow. start with the one that makes food",
+  "meadow.why": "each one is eaten by the next; the arrows point the same way, to the eater",
+  "lake": "a food chain in a lake. start with the one that makes food",
+  "lake.why": "tiny algae make food from light and feed all the rest",
+  "cold-sea": "a food chain in a cold sea. start with the one that makes food",
+  "cold-sea.why": "tiny algae are the grass of the sea",
+  "desert": "a food chain in an American desert. start with the one that makes food",
+  "desert.why": "the rat eats the seeds, the snake eats the rat, the hawk eats the snake",
+  "chain-why.arrow": "what does the second arrow say?",
+  "chain-why.arrow.why": "the arrow shows where the food goes: into the one that eats",
+  "chain-why.backward": "what is wrong?",
+  "chain-why.backward.why": "the food goes from the grain into the mouse and from the mouse into the owl",
+  "chain-why.no-algae": "what about the whales?",
+  "chain-why.no-algae.why": "without makers there is nothing at the start of the chain",
+  "chain-why.top": "what then?",
+  "chain-why.top.why": "beetles, fungi and bacteria live on it, and minerals go back to the plants",
+  "chain-why.why-few": "why only one hawk?",
+  "chain-why.why-few.why": "each animal uses up most of its food for moving, warmth and living; only a small part is passed on",
+  "chain-why.fewer-rabbits": "what will the foxes do?",
+  "chain-why.fewer-rabbits.why": "most animals eat more than one thing, so real chains are joined into a web",
+  "chain-why.soil-food": "where did most of its food come from?",
+  "chain-why.soil-food.why": "leaves make sugar from air and water with the help of light; the soil gives water and minerals, and the minerals weigh only a little",
+  "chain-why.two-links": "what do you say?",
+  "chain-why.two-links.why": "some have two links, some five; very long ones are rare",
+  "chain-why.sun-first": "what does the first arrow mean?",
+  "chain-why.sun-first.why": "the sun is not a living link; it brings the energy, and grass is the first living one"
+ },
+ "tasks": [
+  {
+   "id": "maker-eater-decomposer",
+   "can": "roles",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "role",
+    "groups": {
+     "maker": "makes its own food",
+     "eater": "eats living things",
+     "rotter": "breaks down dead things"
+    },
+    "items": [
+     {
+      "t": "grass",
+      "g": "maker",
+      "e": {
+       "eater": "thinks-plants-eat-soil",
+       "rotter": "wrong-role"
+      }
+     },
+     {
+      "t": "seaweed",
+      "g": "maker",
+      "e": {
+       "eater": "thinks-plants-eat-soil",
+       "rotter": "wrong-role"
+      }
+     },
+     {
+      "t": "tiny algae drifting in the sea",
+      "g": "maker",
+      "e": {
+       "eater": "thinks-plants-eat-soil",
+       "rotter": "wrong-role"
+      }
+     },
+     {
+      "t": "an oak in a park",
+      "g": "maker",
+      "e": {
+       "eater": "thinks-plants-eat-soil",
+       "rotter": "wrong-role"
+      }
+     },
+     {
+      "t": "moss",
+      "g": "maker",
+      "e": {
+       "eater": "thinks-plants-eat-soil",
+       "rotter": "wrong-role"
+      }
+     },
+     {
+      "t": "clover in a meadow",
+      "g": "maker",
+      "e": {
+       "eater": "thinks-plants-eat-soil",
+       "rotter": "wrong-role"
+      }
+     },
+     {
+      "t": "a cactus in the desert",
+      "g": "maker",
+      "e": {
+       "eater": "thinks-plants-eat-soil",
+       "rotter": "wrong-role"
+      }
+     },
+     {
+      "t": "a grasshopper",
+      "g": "eater",
+      "e": {
+       "maker": "wrong-role",
+       "rotter": "wrong-role"
+      }
+     },
+     {
+      "t": "a blue whale in a cold sea",
+      "g": "eater",
+      "e": {
+       "maker": "wrong-role",
+       "rotter": "wrong-role"
+      }
+     },
+     {
+      "t": "an eagle on a rock",
+      "g": "eater",
+      "e": {
+       "maker": "wrong-role",
+       "rotter": "wrong-role"
+      }
+     },
+     {
+      "t": "a spider in its web",
+      "g": "eater",
+      "e": {
+       "maker": "wrong-role",
+       "rotter": "wrong-role"
+      }
+     },
+     {
+      "t": "a cow in a field",
+      "g": "eater",
+      "e": {
+       "maker": "wrong-role",
+       "rotter": "wrong-role"
+      }
+     },
+     {
+      "t": "a frog",
+      "g": "eater",
+      "e": {
+       "maker": "wrong-role",
+       "rotter": "wrong-role"
+      }
+     },
+     {
+      "t": "a sardine",
+      "g": "eater",
+      "e": {
+       "maker": "wrong-role",
+       "rotter": "wrong-role"
+      }
+     },
+     {
+      "t": "the blue mold on bread",
+      "g": "rotter",
+      "e": {
+       "maker": "thinks-fungi-make-food",
+       "eater": "wrong-role"
+      }
+     },
+     {
+      "t": "bacteria in a compost heap",
+      "g": "rotter",
+      "e": {
+       "maker": "wrong-role",
+       "eater": "wrong-role"
+      }
+     },
+     {
+      "t": "a button mushroom from the store",
+      "g": "rotter",
+      "e": {
+       "maker": "thinks-fungi-make-food",
+       "eater": "wrong-role"
+      }
+     },
+     {
+      "t": "an oyster mushroom on a log",
+      "g": "rotter",
+      "e": {
+       "maker": "thinks-fungi-make-food",
+       "eater": "wrong-role"
+      }
+     },
+     {
+      "t": "bacteria at work in a pile of leaves",
+      "g": "rotter",
+      "e": {
+       "maker": "wrong-role",
+       "eater": "wrong-role"
+      }
+     },
+     {
+      "t": "the fungi in a tree stump",
+      "g": "rotter",
+      "e": {
+       "maker": "thinks-fungi-make-food",
+       "eater": "wrong-role"
+      }
+     },
+     {
+      "t": "the mold on an orange peel",
+      "g": "rotter",
+      "e": {
+       "maker": "thinks-fungi-make-food",
+       "eater": "wrong-role"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "who-feeds-whom",
+   "can": "chain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "meadow",
+      "steps": [
+       "grass",
+       "a grasshopper",
+       "a frog",
+       "a snake",
+       "a hawk"
+      ]
+     },
+     {
+      "id": "lake",
+      "steps": [
+       "drifting algae",
+       "water fleas",
+       "a small minnow",
+       "a large pike",
+       "an osprey"
+      ]
+     },
+     {
+      "id": "cold-sea",
+      "steps": [
+       "drifting algae",
+       "krill",
+       "a small fish",
+       "a seal",
+       "an orca"
+      ]
+     },
+     {
+      "id": "desert",
+      "steps": [
+       "a seed-bearing plant",
+       "a kangaroo rat",
+       "a rattlesnake",
+       "a red-tailed hawk"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "read-the-arrows",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "chain-why",
+    "items": [
+     {
+      "id": "arrow",
+      "a": "The rabbit is food for the fox.",
+      "no": {
+       "The rabbit eats the fox.": "reads-the-arrow-backward",
+       "The rabbit runs away to the fox.": "reads-the-arrow-backward"
+      },
+      "show": "Clover → rabbit → fox"
+     },
+     {
+      "id": "backward",
+      "a": "The arrows run the wrong way.",
+      "no": {
+       "An owl does not belong there.": "reads-the-arrow-backward",
+       "Nothing, for the owl comes first.": "reads-the-arrow-backward"
+      },
+      "show": "Somebody drew: owl → mouse → grain"
+     },
+     {
+      "id": "no-algae",
+      "a": "They lose their food too.",
+      "no": {
+       "Nothing, whales do not eat algae.": "thinks-hunters-need-no-plants",
+       "They switch over to sunlight.": "thinks-hunters-need-no-plants"
+      },
+      "show": "The drifting algae in a part of the sea die. Krill eat algae, and whales eat krill."
+     },
+     {
+      "id": "top",
+      "a": "It becomes food as well.",
+      "no": {
+       "The food in it is lost.": "forgets-the-decomposers",
+       "It turns into soil by itself.": "forgets-the-decomposers"
+      },
+      "show": "A hawk is the last in its chain. Nobody hunts it. One day it dies."
+     },
+     {
+      "id": "why-few",
+      "a": "Little is left at the end.",
+      "no": {
+       "Hawks are shy.": "thinks-the-last-one-gets-it-all",
+       "The strongest one gets all the energy.": "thinks-the-last-one-gets-it-all"
+      },
+      "show": "A meadow has thousands of grasshoppers, dozens of frogs and one hawk."
+     },
+     {
+      "id": "fewer-rabbits",
+      "a": "Eat more of the other things",
+      "no": {
+       "All die within a day.": "thinks-one-chain-is-all",
+       "Eat grass, as the rabbits did.": "thinks-one-chain-is-all"
+      },
+      "show": "A sickness kills most rabbits. Foxes ate them, but also mice, birds and berries."
+     },
+     {
+      "id": "soil-food",
+      "a": "It made it from air and water.",
+      "no": {
+       "It ate the soil under it.": "thinks-plants-eat-soil",
+       "People gave it plant food each year.": "thinks-plants-eat-soil"
+      },
+      "show": "A tree weighs a thousand kilograms."
+     },
+     {
+      "id": "two-links",
+      "a": "Yes, chains can be short.",
+      "no": {
+       "No, there must always be three.": "thinks-one-chain-is-all",
+       "No, there must be a hunter.": "thinks-one-chain-is-all"
+      },
+      "show": "Grain → sparrow. Can that be a whole food chain?"
+     },
+     {
+      "id": "sun-first",
+      "a": "The light gives the energy.",
+      "no": {
+       "The grass eats the sun.": "reads-the-arrow-backward",
+       "The sun is the first living thing.": "reads-the-arrow-backward"
+      },
+      "show": "A child writes: sun → grass → cow."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "dinner-back-to-the-sun",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "food": "a slice of bread with cheese",
+      "ans": "bread: flour from wheat, which made it from light; cheese: milk, from a cow that ate grass"
+     },
+     {
+      "food": "a plate of spaghetti with tomato sauce",
+      "ans": "spaghetti: wheat; sauce: tomatoes; both made their food from light"
+     },
+     {
+      "food": "a tuna sandwich",
+      "ans": "tuna ate smaller fish, these ate tiny animals, those ate drifting algae; bread: wheat"
+     },
+     {
+      "food": "scrambled eggs with mushrooms",
+      "ans": "eggs: a hen that ate corn and insects, and the insects ate plants; mushrooms: fungi that lived on straw or dead wood, which once was a plant"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "talk about this meal, real or drawn: {food}",
+   "ask": "ask: what is each part made of? where did that get its food? go back until you reach something that makes its own food | draw it with arrows that point to the one who eats; you stand at the end | answer: {ans} | ask: where does the energy come from at the very start? | light from the sun | then ask: find a food that does not go back to a plant or to algae | hard: water and salt do not, but they give no energy",
+   "watch": [
+    {
+     "see": "goes back to a plant and to light",
+     "means": "may see that all of us live on makers",
+     "next": "ask: which part had the longest chain?"
+    },
+    {
+     "see": "stops at the store or the refrigerator",
+     "means": "that is where food is seen",
+     "next": "ask: and before it came to the store?"
+    },
+    {
+     "see": "points the arrows from the eater to the food",
+     "means": "the usual mistake: it follows who does something",
+     "next": "say: the arrow means: goes into"
+    },
+    {
+     "see": "a food in the row is not eaten in your home",
+     "means": "fine",
+     "next": "take what you ate today"
+    }
+   ],
+   "safety": "talk about where food comes from; no food is good or bad"
+  },
+  {
+   "id": "ten-cups-one-drop",
+   "can": "energy",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "chain": "grass, grasshoppers, a frog, a snake"
+     },
+     {
+      "chain": "drifting algae, krill, small fish, a seal"
+     },
+     {
+      "chain": "leaves, caterpillars, small birds, a hawk"
+     }
+    ]
+   },
+   "materials": "a big bowl and three plastic cups | a measuring cup | one liter of water, or four cups | a spoon | a teaspoon",
+   "setup": "the water is the energy in the food | the chain: {chain}",
+   "ask": "put one liter in the bowl: that is in the first link | say: about one tenth goes on to the next one; the rest is used up for living, lost as warmth or never eaten | your child measures: 100 milliliters into the first cup, then 10 milliliters (two teaspoons) into the second, then about 1 milliliter (a fifth of a teaspoon, about twenty drops) into the third | ask: how much is left for the last one? | then ask: why are there so few big hunters? what would happen with a fifth link? | say: one tenth is a rough number; it differs a lot",
+   "watch": [
+    {
+     "see": "says there is too little left for many hunters",
+     "means": "may see why chains are short",
+     "next": "ask: if there were two of the last one, how much more of the first one would they need? | twice as much"
+    },
+    {
+     "see": "says the last one is strongest, so it has the most",
+     "means": "may mix up strength and amount of food",
+     "next": "compare bowl and cup again"
+    },
+    {
+     "see": "thinks the lost part is gone from the world",
+     "means": "a good question",
+     "next": "say: it became warmth and movement"
+    },
+    {
+     "see": "the water does not come out right",
+     "means": "fine: it is a rough picture",
+     "next": "use drops: a hundred, ten, one"
+    }
+   ],
+   "safety": "plastic, not glass | wipe up spills | with a small child about stay beside the water | empty the bowl at once after"
+  }
+ ],
+ "left_out": {
+  "plant eater, meat eater or both": "covered by carnivores-herbivores-omnivores",
+  "life without sunlight at hot vents": "in the lesson; the one big exception",
+  "what to eat": "a family's own matter"
+ },
+ "sources": [
+  "https://www.cpp.edu/respect/resources/documents_5th/gr5.fw_common_student_ideas.pdf",
+  "https://www.noaa.gov/education/resource-collections/marine-life/aquatic-food-webs",
+  "https://beyondpenguins.ehe.osu.edu/?p=2417",
+  "https://education.nationalgeographic.org/resource/energy-transfer-ecosystems/"
+ ]
+}

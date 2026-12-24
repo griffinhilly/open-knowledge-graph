@@ -1,0 +1,426 @@
+{
+ "topic": "parts-of-a-plant",
+ "understand": {
+  "parts": "many plants have roots, a stem, leaves and, at some time, flowers | the parts look different on different plants",
+  "roots": "roots take up water and hold the plant in place | usually under the soil",
+  "stem": "the stem holds leaves and flowers up, and water travels through it | a tree has a woody stem called a trunk",
+  "leaves": "leaves use light, air and water to make food for the plant",
+  "flowers": "flowers can become fruit with seeds inside | some plants, such as moss and ferns, never flower"
+ },
+ "can": {
+  "play": {
+   "claim": "recognize",
+   "does": "uses a different part of the pretend plant for each happening"
+  },
+  "find": {
+   "claim": "transfer",
+   "does": "finds the same parts on plants that look different"
+  },
+  "hidden": {
+   "claim": "produce",
+   "does": "shows a part below the ground without being told"
+  },
+  "water": {
+   "claim": "explain",
+   "does": "says how colored water got to the top"
+  },
+  "lost": {
+   "claim": "explain",
+   "does": "says what is hard for a plant when one part is gone"
+  },
+  "eat": {
+   "claim": "transfer",
+   "does": "works out which part of a plant a food is, from clues"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "be-the-plant",
+   "can": "play",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "standing on the floor",
+      "sitting down",
+      "lying in bed"
+     ]
+    },
+    "rows": [
+     {
+      "event": "It rains, and the ground gets wet. Where do you drink?",
+      "part": "roots, down below: they take up the water",
+      "move": "wiggle what is lowest: toes, or fingers pointing down"
+     },
+     {
+      "event": "A strong wind blows. What holds you in the ground?",
+      "part": "roots: they hold on in the soil",
+      "move": "press down and sway"
+     },
+     {
+      "event": "The sun comes out. What catches the light?",
+      "part": "leaves: they use light to make food",
+      "move": "spread arms or hands wide"
+     },
+     {
+      "event": "A bee is looking for a flower. Where does it go?",
+      "part": "the flower: later it can make seeds",
+      "move": "open hands around your face"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "{place} | make a plant with your bodies: lowest part = roots, body = stem, arms or hands = leaves, face = flower | any body can do it, choose together what each part will be",
+   "ask": "say: {event} show me | answer: {part} | one way to show it: {move} | then child makes up what happens next",
+   "watch": [
+    {
+     "see": "uses the part that does that job",
+     "means": "may link the part with its job",
+     "next": "ask: what does that part do for the whole plant?"
+    },
+    {
+     "see": "copies you",
+     "means": "a way of learning it",
+     "next": "let child answer first next time, with you keeping still"
+    },
+    {
+     "see": "uses another part",
+     "means": "the pretend plant may be new",
+     "next": "say what you see and name the job: this part did it"
+    },
+    {
+     "see": "moves with the whole body",
+     "means": "is feeling the wind or rain",
+     "next": "ask: which bit of you does it?"
+    }
+   ],
+   "safety": "clear the floor; no standing on a bed or chair"
+  },
+  {
+   "id": "same-parts-new-plant",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "first": [
+      "the leaves",
+      "the part that holds it up",
+      "where the roots must be"
+     ]
+    },
+    "rows": [
+     {
+      "plant": "a tree",
+      "where": "outdoors",
+      "tricky": "the trunk",
+      "truth": "the trunk is its stem; roots are below and sometimes show at the bottom; in winter there may be no leaves"
+     },
+     {
+      "plant": "a tuft of grass",
+      "where": "outdoors",
+      "tricky": "a green blade",
+      "truth": "the blades are its leaves; the stem is hidden low down until a flower stalk comes; roots are below"
+     },
+     {
+      "plant": "a dandelion or another weed in flower",
+      "where": "outdoors",
+      "tricky": "the stalk that holds the flower up",
+      "truth": "stem is a right answer: the stalk is the stem of the flower; leaves sit around the bottom on a dandelion; roots are below"
+     },
+     {
+      "plant": "a potted plant",
+      "where": "at home or in a shop",
+      "tricky": "a branch or a leaf stalk",
+      "truth": "stem is a good answer: stems and leaf stalks hold the leaves up; roots are inside the pot"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "{where}, find {plant} | look, nothing is picked or pulled up",
+   "ask": "ask: show me {first} | then: where are its other parts? | then point to {tricky}: which part could this be? how can you tell? | answer: {truth} | if this one has no flower, saying so is a right answer",
+   "watch": [
+    {
+     "see": "finds leaves, stem and where roots must be",
+     "means": "may know the parts though this plant looks different",
+     "next": "find a plant as unlike it as you can"
+    },
+    {
+     "see": "leaves out the roots",
+     "means": "they cannot be seen",
+     "next": "ask: what keeps it from falling over?"
+    },
+    {
+     "see": "says it has no stem, or no leaves",
+     "means": "may be waiting for the shape in picture books, or it may be true in winter",
+     "next": "say what you see: {truth}"
+    },
+    {
+     "see": "is more taken with an ant or a stone",
+     "means": "good noticing",
+     "next": "look at that, then ask once: what is it sitting on?"
+    }
+   ],
+   "safety": "streets: hold hands | look, do not pick or taste; some plants sting or are poisonous | wash hands after | only plants you know are safe; keep off climbing plants on trunks, dead ones too (poison ivy); no berries or mushrooms; nothing in the mouth; if child eats an unknown plant or mushroom: Poison Help 1-800-222-1222, day or night; 911 if child collapses, has a seizure, has trouble breathing or cannot be woken"
+  },
+  {
+   "id": "under-the-line",
+   "can": "hidden",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "how": [
+      "your child draws",
+      "your child tells you what to draw"
+     ]
+    },
+    "rows": [
+     {
+      "plant": "a flower",
+      "truth": "roots go below the line, stem and leaves above"
+     },
+     {
+      "plant": "a tree",
+      "truth": "roots go below the line; the trunk is the stem"
+     },
+     {
+      "plant": "a carrot plant",
+      "truth": "roots go below the line; the orange part of a carrot is a root"
+     }
+    ]
+   },
+   "materials": "paper with a line drawn straight across the middle | crayons",
+   "setup": "say: this line is the top of the ground | {how}",
+   "ask": "say: we need a whole plant here, {plant}, with nothing left out | wait until child says it is done | only then, if nothing is below the line, ask: how does it drink? what is down here? | answer: {truth}",
+   "watch": [
+    {
+     "see": "puts something below the line without being asked",
+     "means": "may think of roots as part of the plant",
+     "next": "ask: what are they doing down there?"
+    },
+    {
+     "see": "draws only what is above",
+     "means": "roots are easy to forget, since they are hidden",
+     "next": "pull a small weed you know is harmless, or look at the roots of a green onion, then add to the picture if child likes"
+    },
+    {
+     "see": "leaves out a part above the line, such as the leaves",
+     "means": "may think of a plant as a flower",
+     "next": "ask: which part catches the light?"
+    },
+    {
+     "see": "fills the page with other things",
+     "means": "is making a picture | fine",
+     "next": "enjoy it; try another day with you holding the crayon"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | how well it is drawn does not matter | weed or soil: none from beside old painted walls or busy roads (lead), or places cats and dogs use; nothing in the mouth; wash hands after"
+  },
+  {
+   "id": "colored-drink",
+   "can": "water",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "color": [
+      "blue",
+      "red"
+     ]
+    },
+    "rows": [
+     {
+      "stem": "a pale inner stalk of celery with leaves",
+      "where": "the leaves",
+      "tell": "a celery stalk is really the stalk of a leaf, and it carries water in the same way",
+      "when": "by the next day"
+     },
+     {
+      "stem": "a white flower on its stem, such as a daisy or carnation from a shop",
+      "where": "the petals",
+      "tell": "the stem carries water up to the petals",
+      "when": "in a day or two"
+     }
+    ]
+   },
+   "materials": "{stem} | a clear plastic cup, a third full of water | a big squirt of {color} food coloring | an old cloth",
+   "setup": "adult cuts a thin slice off the bottom end | stand it in the colored water on the cloth | look every few hours, and {when}",
+   "ask": "at the start ask: what do you think will happen? | later ask: where is the color now? how did it get up there? | usual result: color shows in {where}, often at the edges first | adult note: {tell} | celery: cut it across to see colored dots, the little tubes",
+   "watch": [
+    {
+     "see": "says it went up inside, or it drank it",
+     "means": "may see that water travels through the stem",
+     "next": "ask: what happens in a plant with roots: where does the water start?"
+    },
+    {
+     "see": "says somebody painted it",
+     "means": "looks for a person who did it",
+     "next": "do it again and look every hour"
+    },
+    {
+     "see": "says the color climbed up the outside",
+     "means": "a fair idea",
+     "next": "wipe the outside: is the color still there?"
+    },
+    {
+     "see": "no color shows",
+     "means": "may need longer, more coloring or a fresher stem",
+     "next": "cut the end again, add more coloring, wait another day"
+    }
+   ],
+   "safety": "adult uses the knife | food coloring stains | not for eating or drinking afterwards; shop flowers may have been sprayed | wash hands after | pour the water away | it looks like juice: stand it where child can see it but not reach it"
+  },
+  {
+   "id": "one-part-gone",
+   "can": "lost",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "teller": [
+      "a toy gardener",
+      "you, speaking as the plant,"
+     ]
+    },
+    "rows": [
+     {
+      "how": "a digger has cut off all its roots",
+      "hard": "it cannot take up enough water, and it tips over"
+     },
+     {
+      "how": "caterpillars have eaten all its leaves",
+      "hard": "it cannot make much food; many plants can grow new leaves"
+     },
+     {
+      "how": "a ball has snapped its stem right through",
+      "hard": "nothing holds the top up, and water cannot get to it; some plants sprout again from below"
+     },
+     {
+      "how": "somebody has picked all its flowers",
+      "hard": "no fruit or seeds from those flowers; the plant itself can go on living"
+     }
+    ]
+   },
+   "materials": "none, or a toy | a plant to look at, if there is one near",
+   "setup": "{teller} tells the story | the story of one plant: {how}",
+   "ask": "ask: what will be hard for the plant now? why? | answer: {hard}",
+   "watch": [
+    {
+     "see": "names the job that is not being done",
+     "means": "may know what this part is for",
+     "next": "ask: could it get better? what would it need?"
+    },
+    {
+     "see": "says it will die",
+     "means": "may be so, or not",
+     "next": "ask: what is it missing first?"
+    },
+    {
+     "see": "says it hurts or is sad",
+     "means": "kind | plants have no feelings that we know of",
+     "next": "say: it needs help all the same; what could it not do?"
+    },
+    {
+     "see": "wants to mend it",
+     "means": "caring for it",
+     "next": "ask: which job does your mending do?"
+    }
+   ],
+   "safety": "pretend only, nothing is pulled off a real plant"
+  },
+  {
+   "id": "which-part-is-lunch",
+   "can": "eat",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "when": [
+      "while you cook",
+      "before you eat",
+      "while you put the shopping away"
+     ]
+    },
+    "rows": [
+     {
+      "food": "a carrot",
+      "part": "a root",
+      "clue": "it grew down in the soil; the leaves were on top",
+      "seen": "the top end, where the leaves were"
+     },
+     {
+      "food": "lettuce or spinach",
+      "part": "leaves",
+      "clue": "thin, flat and green, with lines like a tree leaf",
+      "seen": "the lines in a leaf"
+     },
+     {
+      "food": "broccoli",
+      "part": "a stem with flower buds",
+      "clue": "the bumpy top is hundreds of small closed buds; the thick part held it up",
+      "seen": "the tiny buds on the top"
+     },
+     {
+      "food": "a tomato",
+      "part": "a fruit, made by a flower",
+      "clue": "it has seeds inside",
+      "seen": "the seeds, once it is cut"
+     }
+    ]
+   },
+   "materials": "{food}, real or in a picture",
+   "setup": "{when}, hold and look at it together | adult does any cutting | look for {seen}",
+   "ask": "ask: this came from a plant. which part was it? what makes you think so? | answer: {part} | clue: {clue}",
+   "watch": [
+    {
+     "see": "names the part and gives a clue",
+     "means": "may be reading the parts from how they look",
+     "next": "ask: what job did it do for the plant?"
+    },
+    {
+     "see": "says it is a vegetable, or it is food",
+     "means": "true, and it was part of a plant too",
+     "next": "ask: was it under the ground or above it?"
+    },
+    {
+     "see": "says it came from the shop",
+     "means": "true",
+     "next": "ask: and before the shop?"
+    },
+    {
+     "see": "guesses with no clue",
+     "means": "may be liking the game",
+     "next": "look for {seen} together, then ask again"
+    }
+   ],
+   "safety": "adult uses the knife | wash food before eating | raw carrot and other hard pieces, and small whole tomatoes: choking risk for young children; adult cuts small tomatoes lengthwise in quarters | check allergies"
+  }
+ ],
+ "left_out": {
+  "pull up a weed and rinse its roots": "covered by what is soil",
+  "potato, celery and onion as a quiz": "a potato is a swollen stem, celery a leaf stalk, an onion mostly leaves; these fool adults",
+  "plants with and without water or light": "covered by needs of living things and why water is important",
+  "tap the part on screen": "needs a picture of a plant that can be tapped by part; none yet"
+ }
+}

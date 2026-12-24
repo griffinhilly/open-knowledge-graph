@@ -1,0 +1,193 @@
+{
+ "title": "Kindness and compassion",
+ "intro": "Your child is learning that kindness means doing something that helps or comforts somebody, and compassion means noticing that somebody has it hard and wanting to help. Kind help fits the other person, and being kind never means putting up with somebody who hurts you.",
+ "errors": {
+  "does-it-for-them": {
+   "means": "Your child wants to help fast.",
+   "next": "Ask, \"What would they like to do themselves?\""
+  },
+  "goes-by-own-taste": {
+   "means": "Your child takes their own wish for everybody's wish.",
+   "next": "Ask, \"How do you know that they like that too?\""
+  },
+  "walks-past": {
+   "means": "Your child may be shy, or think that it is not allowed to help.",
+   "next": "Say, \"A question is enough: Shall I help?\""
+  }
+ },
+ "tasks": {
+  "help-that-helps": {
+   "title": "Help that helps",
+   "about": "This checks whether your child can pick the help that fits the person."
+  },
+  "a-kind-no": {
+   "title": "A kind no",
+   "materials": "Nothing.",
+   "setup": "You are {who}, and you ask: {ask}",
+   "say": "Your child says no in their own words: friendly, short and clear. You ask once more: \"Oh, please!\" Your child says it again without a new reason. One way: {way} Then swap, so your child asks and you say no. Ask, \"How can you hear that it is a no, and that the person still likes you?\"",
+   "watch": [
+    {
+     "see": "Says a clear no in a friendly way.",
+     "means": "Your child may see that both go together.",
+     "next": "Ask, \"And if the other one is let down?\" That is all right, and it is not your child's fault."
+    },
+    {
+     "see": "Gives five reasons.",
+     "means": "Your child wants to make up for it.",
+     "next": "Say, \"One is enough, or none.\""
+    },
+    {
+     "see": "Says yes though they do not want to.",
+     "means": "Your child finds a no hard.",
+     "next": "Say, \"With me you can try it out. I will not be cross.\""
+    },
+    {
+     "see": "Says it very sharply.",
+     "means": "Your child is tired of being asked, or is playing it.",
+     "next": "Ask, \"How would you say it to somebody you like?\""
+    },
+    {
+     "see": "Says, \"Kind people do not say no.\"",
+     "means": "Your child has learned it so.",
+     "next": "Say, \"A no to one thing is not a no to the person.\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Your child may say no to a hug or a kiss from anybody, also from family. This is for people who mean well. To somebody who hurts, scares or touches you in a way you do not want, a no need not be kind or short. Shout, go, tell a grown-up, and tell the next one if the first does not help.",
+   "values": {
+    "can I have your new pencils for the weekend?": "\"Can I have your new pencils for the weekend?\"",
+    "come, give me a big kiss!": "\"Come, give me a big kiss!\"",
+    "can you do my part of the poster too?": "\"Can you do my part of the poster too?\"",
+    "play horse with me, again, again!": "\"Play horse with me, again, again!\"",
+    "no, I need them; you can use them here with me": "\"No, I need them. You can use them here with me.\"",
+    "no, thank you; I will wave to you": "\"No, thank you. I will wave to you.\"",
+    "no, I have my own part; I can look at yours with you": "\"No, I have my own part. I can look at yours with you.\"",
+    "no, my back is tired; I will read to you": "\"No, my back is tired. I will read to you.\""
+   }
+  },
+  "kind-does-not-mean-putting-up": {
+   "title": "Kind is not putting up",
+   "materials": "Nothing.",
+   "setup": "You tell and your child thinks along. This is no quiz. Say, \"{story}\"",
+   "say": "Ask, \"What could somebody think who says 'Just be kind'? What is wrong with that?\" Say, \"{who} does not have to be nice, wait or forgive.\" Then tell what helped: {end} Say, \"If somebody hurts or scares you, you may leave, say no and tell. If nobody listens, tell the next one.\" Ask, \"Whom would {who} have at school, and whom at home?\"",
+   "watch": [
+    {
+     "see": "Says that {who} may go and get help.",
+     "means": "Your child may know where kindness ends.",
+     "next": "Ask, \"Can {who} still be a kind person?\" Yes."
+    },
+    {
+     "see": "Says {who} should be extra nice, and then it stops.",
+     "means": "That is often told to children.",
+     "next": "Say, \"It is not {who}'s job to make somebody stop by being nice.\""
+    },
+    {
+     "see": "Wants to hurt back.",
+     "means": "Your child is angry about what is unfair.",
+     "next": "Say, \"Being angry is right. Hitting back can hurt you too. A grown-up has to step in.\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use made-up children. If it is so for your child now, listen, believe and act yourself. Do not leave it to your child.",
+   "values": {
+    "Leo told the teacher; she stopped it and also looked into why Sam does it": "Leo told the teacher. She stopped it and also looked into why Sam does it.",
+    "Mia told her father; he said: thank you for telling me, and saw to it that it stopped": "Mia told her father. He said, \"Thank you for telling me,\" and saw to it that it stopped.",
+    "Omar told another grown-up, the school nurse; that one listened and got help": "Omar told another grown-up, the school nurse. That one listened and got help."
+   }
+  },
+  "was-it-welcome": {
+   "title": "Was it welcome?",
+   "materials": "Nothing.",
+   "setup": "Say, \"{story}\"",
+   "say": "Ask, \"What did {giver} want? How was it for {who}? How could {giver} have noticed?\" Some signs: {signs}. Ask, \"What could {giver} say or do now?\" One way: {now}",
+   "watch": [
+    {
+     "see": "Sees the good wish and the trouble.",
+     "means": "Your child may hold two sides at once.",
+     "next": "Ask, \"How do you like to be helped?\""
+    },
+    {
+     "see": "Says {who} should be thankful.",
+     "means": "Your child has been taught to say thank you.",
+     "next": "Say, \"One can say thanks and still not want it.\""
+    },
+    {
+     "see": "Says {giver} was mean.",
+     "means": "Your child sees only what came out.",
+     "next": "Ask, \"What might {giver} have been thinking?\""
+    },
+    {
+     "see": "Says, \"Then I had better not help anybody.\"",
+     "means": "Your child fears doing it wrong.",
+     "next": "Say, \"Asking first is nearly all you need.\""
+    }
+   ],
+   "safety": "Use stories only.",
+   "values": {
+    "say: sorry, I will wait; you say it": "say, \"Sorry, I will wait. You say it.\"",
+    "say: I should have asked you first; I am sorry": "say, \"I should have asked you first. I am sorry.\"",
+    "say: I will help you look; next time I will ask which things may move": "say, \"I will help you look. Next time I will ask which things may move.\""
+   }
+  },
+  "one-kind-thing": {
+   "title": "One kind thing",
+   "materials": "Nothing.",
+   "setup": "Do this only if your child likes, and do one too. A time could be {when}.",
+   "say": "Ask, \"Is there somebody you would like to do something kind for, big or small, seen or unseen? Yourself counts too.\" Your child chooses alone. If your child wants an idea: {idea}. Nobody has to tell about it. Later, only if your child wants to talk, ask, \"How was it?\"",
+   "watch": [
+    {
+     "see": "Does something and tells you.",
+     "means": "Your child likes to share it.",
+     "next": "Ask, \"How did you come upon that?\""
+    },
+    {
+     "see": "Does something and says nothing.",
+     "means": "That counts just the same.",
+     "next": "Leave it at that."
+    },
+    {
+     "see": "Does not want to.",
+     "means": "Your child has no room for it today.",
+     "next": "That is fine. Do not come back to it."
+    },
+    {
+     "see": "Always gives and never keeps anything.",
+     "means": "Your child may be afraid of not being liked.",
+     "next": "Say, \"You are liked also when you say no.\" Watch it, and talk to somebody if it goes on."
+    }
+   ],
+   "safety": "No money, no going to strangers, and no meeting anyone your child knows only online."
+  }
+ },
+ "lines": {
+  "fithelp.jacket": "What is kind help here? Tap one. Then tap the check mark.",
+  "fithelp.jacket.why": "He wants to do it. You are there if he asks.",
+  "fithelp.hug": "What is kind help here? Tap one. Then tap the check mark.",
+  "fithelp.hug.why": "A question lets Kim choose what helps.",
+  "fithelp.wheel": "What is kind help here? Tap one. Then tap the check mark.",
+  "fithelp.wheel.why": "The chair is like a part of him. Ask before you touch it.",
+  "fithelp.books": "What is kind help here? Tap one. Then tap the check mark.",
+  "fithelp.books.why": "It can be seen what is needed: many hands.",
+  "fithelp.math": "What is kind help here? Tap one. Then tap the check mark.",
+  "fithelp.math.why": "Then she can do the next one alone.",
+  "fithelp.ill": "What is kind help here? Tap one. Then tap the check mark.",
+  "fithelp.ill.why": "It fits him, not you.",
+  "fithelp.new": "What is kind help here? Tap one. Then tap the check mark.",
+  "fithelp.new.why": "She may say yes, or, \"I would rather look on for now.\"",
+  "fithelp.talk": "What is kind help here? Tap one. Then tap the check mark.",
+  "fithelp.talk.why": "Nothing has to be mended here. It is good not to be alone with it.",
+  "fithelp.tower": "What is kind help here? Tap one. Then tap the check mark.",
+  "fithelp.tower.why": "It stays her tower, and she is not alone with it."
+ },
+ "words": {
+  "Walk round them carefully": "Walk around them carefully"
+ }
+}

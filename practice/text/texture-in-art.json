@@ -1,0 +1,117 @@
+{
+ "title": "Texture in art",
+ "intro": "Your child is learning that actual texture is the surface itself, rough or smooth, which fingers can feel, while visual texture is marks on a flat surface that make the eye think of rough or smooth. A pattern is something repeated, so a smooth cloth can have a loud pattern. Art in museums is for eyes only, because skin leaves oil and wears it down.",
+ "errors": {
+  "takes-the-look-for-the-feel": {
+   "means": "Good marks fool the eye, so your child may say a flat thing could be felt.",
+   "next": "Feel a photo of a wall, then a wall."
+  },
+  "misses-the-real-one": {
+   "means": "Your child may think of art as something flat, to look at only.",
+   "next": "Drop thick school paint on card, let it dry, and feel it."
+  }
+ },
+ "tasks": {
+  "fingers-or-eyes": {
+   "title": "Fingers or eyes?",
+   "about": "This checks whether your child can tell real texture from texture that is only seen."
+  },
+  "rub-it-then-draw-it": {
+   "title": "Rub it, then draw it",
+   "materials": "Two surfaces ({a}, and {b}), thin paper, a crayon without its wrapper and a pencil.",
+   "setup": "Your child makes a rubbing of each with the side of the crayon while you hold the paper still. Then put the things and the rubbings out of sight.",
+   "say": "\"Now draw both surfaces freehand, a patch as big as a hand. No outline of the thing, only its surface.\" Show the drawings to somebody and ask, \"Which is which? How can you tell?\" For you: {tip}. Lay the rubbings beside them and ask, \"What is still missing in the drawing?\" Last, feel the drawing: is it rough or smooth?",
+   "watch": [
+    {
+     "see": "Draws so that the other person can tell them apart.",
+     "means": "The marks carry the surface.",
+     "next": "Ask your child to draw a surface that nobody has rubbed, such as fur."
+    },
+    {
+     "see": "Draws the whole thing with its outline.",
+     "means": "Your child is drawing the thing, not its skin.",
+     "next": "Cut a small window in paper, lay it on the rubbing and draw only what is in there."
+    },
+    {
+     "see": "Fills the patch with the same lines everywhere.",
+     "means": "Real surfaces change from place to place.",
+     "next": "Ask, \"Where is your rubbing darker? Where are gaps?\""
+    },
+    {
+     "see": "Gets only a gray smear from the rubbing.",
+     "means": "The paper slipped or is too thick.",
+     "next": "Tape it down, use the flat side of the crayon and press lightly."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. After handling a leaf, wash hands, and take none from climbing plants on trunks. Check a board for splinters first. A shoe must be clean and dry."
+  },
+  "feel-first-then-look": {
+   "title": "Feel first, then look",
+   "materials": "Two things ({a}, and {b}), and a big paper bag or a box, or just closed eyes.",
+   "setup": "Put both on the table, covered.",
+   "say": "\"Close your eyes and feel both. Which one has a pattern? Which one has more texture?\" Your child bets before looking, then looks. The answer for texture: {b}. The answer for pattern: {a}. Ask, \"What did your fingers miss? What did your eyes miss?\" Then find one thing here that has both, and one that has neither.",
+   "watch": [
+    {
+     "see": "Says that fingers find the texture and only eyes find the print.",
+     "means": "Your child is keeping the two apart.",
+     "next": "Ask, \"Could a blind person enjoy a pattern? How?\" One way is when it is raised or carved."
+    },
+    {
+     "see": "Guesses that the rough one has the pattern.",
+     "means": "A rough weave does repeat, so it is not silly.",
+     "next": "Ask, \"Is it the same bump again and again?\" If so, it has both."
+    },
+    {
+     "see": "Feels the edge of a print.",
+     "means": "Some prints do stand up a little.",
+     "next": "Then it has a little of both. Choose another one."
+    },
+    {
+     "see": "Does not want closed eyes.",
+     "means": "Many children do not.",
+     "next": "Put the things in a paper bag and let your child reach in."
+    }
+   ],
+   "safety": "Lay nothing over the face or head, and tie nothing round it. A grown-up holds a plate, or use a plastic one.",
+   "values": {
+    "a smooth plate with a painted rim": "a smooth plate with a painted rim",
+    "a plain wool sock or a plain knitted hat": "a plain wool sock or knitted hat",
+    "plain corrugated cardboard, wavy side up": "plain corrugated cardboard, wavy side up",
+    "a plain towel, one color": "a plain towel of one color"
+   }
+  },
+  "the-busy-corner": {
+   "title": "The busy corner",
+   "materials": "Two sheets with the same light pencil drawing ({scene}), and a dark pencil or pen.",
+   "setup": "Trace the drawing at a table, with thin paper on top. The three things should be alike except in size.",
+   "say": "\"On the first sheet, fill only {busy} with many small marks, such as bricks, moss or cracks. The rest stays empty. On the second, do the same, but only {then}.\" Show each sheet to one person who has not seen it and ask, \"What did you look at first?\" Ask your child, \"Did the marks pull the eye?\" Often they do, but not with everybody, since size and place pull too. Ask, \"What happens if you fill all three?\"",
+   "watch": [
+    {
+     "see": "Says that empty places help the full one.",
+     "means": "Your child sees the contrast at work.",
+     "next": "Ask, \"Where would you leave it quiet on purpose?\""
+    },
+    {
+     "see": "Finds that the viewer looks somewhere else first.",
+     "means": "A big thing or the middle can win.",
+     "next": "Make the marks darker or the thing bigger, and test again."
+    },
+    {
+     "see": "Fills everything, because empty looks unfinished.",
+     "means": "It is a common wish.",
+     "next": "Finish one copy fully and compare the two."
+    },
+    {
+     "see": "Makes one kind of mark only.",
+     "means": "One is enough for the test.",
+     "next": "Ask, \"Which mark would say wet? Which would say old?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "feel-or-see": "If you were allowed to touch it, could your fingers feel this texture? Tap one. Then tap the check mark.",
+  "feel-or-see.real": "The surface itself goes up and down, or is rough. It is more than a picture of that.",
+  "feel-or-see.seen": "The surface is flat. Only the marks or the picture look that way."
+ }
+}

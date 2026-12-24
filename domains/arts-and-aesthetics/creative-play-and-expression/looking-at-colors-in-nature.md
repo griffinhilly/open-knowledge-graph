@@ -26,12 +26,23 @@ status: draft
 Nature is full of beautiful colors! Green leaves, blue sky, brown dirt, red berries, yellow flowers, and orange sunsets. When you look closely at nature, you can find more colors than you ever imagined. Artists look at nature to get ideas for their art.
 
 ## How It's Best Learned
-Take nature walks and play color-spotting games. Collect leaves, flowers, and stones and sort them by color. Bring nature items inside and try to match them with crayons or paints. Keep a nature color journal or collage.
+1. Carry a one-color scrap of cloth or paper. Find something outdoors nearly that color. Hold them side by side and ask, "Lighter, darker or the same?"
+2. Get close to one thing, such as a loose leaf, a stone or a tree trunk. Take turns finding one more color in it. Made-up color names are welcome.
+3. Indoors, guess what color the sky or a tree trunk is right now, then go and look. Expect gray, green or white as well as blue and brown.
+4. Later, rub a crayon patch of the color you see. Come back after rain or near sunset, add a second patch and ask what changed.
+
+If your child is stuck, point to one small spot and ask, "What color is just this bit?"
+
+Look, do not taste: berries, mushrooms and many plants can make people ill. Pick up loose things only, and leaves only from plants you know. Poison ivy and its relatives can give a rash even when dead. Choose a tree trunk with no climbing plant on it. Wash hands after. Hold hands near streets, stay away from water and never look straight at the sun. Small stones and seeds are a choking risk for a child under 3 or one who mouths things.
+
+If red and green, or green and brown, are mixed up on different days while blue and yellow are easy, ask about it at an eye check.
 
 ## Common Misconceptions
-- Leaves are always green; leaves can be yellow, red, orange, brown, or even purple depending on the season and type.
-- The sky is always blue; the sky changes color throughout the day and with the weather.
-- Nature only has a few colors; nature has more colors and shades than any crayon box.
+- Your child says a tree trunk is brown or the sky is blue without looking. Pictures often show it that way, so hold something brown against the trunk and compare.
+- Your child gives one color for a whole leaf. Point to an edge or a vein and ask about just that spot.
+- Your child says there are no colors outside in winter or in rain. Look near the ground, at bark, moss or stones.
+- Your child expects a place to look the same every time. Compare two crayon patches from two different times.
+- Your child wants to pick or taste bright berries. Say, "We look at those. We do not eat or pick them."
 
 ## Questions
 
@@ -42,11 +53,11 @@ Take nature walks and play color-spotting games. Collect leaves, flowers, and st
   answer: 2
   explanation: "Most leaves are green in spring and summer. But some leaves can be other colors too!"
 
-- question: "What happens to the colors of the sky during a sunset?"
+- question: "Which colors can you sometimes see in the sky at sunset?"
   type: multiple-choice
-  options: ["The sky stays blue", "The sky turns pink, orange, and red", "The sky turns green", "The sky has no color"]
+  options: ["Only blue", "Pink, orange and red", "Bright green all over", "Black and white stripes"]
   answer: 1
-  explanation: "During a sunset, the sky can turn beautiful pinks, oranges, reds, and purples. It is like nature is painting!"
+  explanation: "Near sunset the sky can turn pink, orange, red or purple. On a cloudy day it may just turn gray and dark. Look at the sky, never straight at the sun."
 
 - question: "You can find many different colors outside in nature."
   type: true-false
@@ -56,7 +67,7 @@ Take nature walks and play color-spotting games. Collect leaves, flowers, and st
 - question: "All flowers are the same color."
   type: true-false
   answer: false
-  explanation: "Flowers come in many colors! Roses can be red or pink, daisies can be white or yellow, and violets are purple. Nature loves variety."
+  explanation: "Flowers come in many colors. Roses can be red, pink, white or yellow. Even one kind of flower can come in several colors."
 
 - question: "Go outside or look out a window. What colors do you see in nature?"
   type: short-answer
@@ -66,10 +77,10 @@ Take nature walks and play color-spotting games. Collect leaves, flowers, and st
 
 ## Explainer
 
-**Nature is the biggest art gallery in the world.** Every time you step outside, you are surrounded by colors. The grass is green, the sky is blue, dirt is brown, and flowers come in every color you can imagine. Nature does not need crayons or paint to be colorful!
+**Outside there are colors all around, without any crayons or paint.** Grass is often green, but it can be yellow or brown. The sky can be blue, gray, white or pink. Soil can be brown, black, red or yellow, and flowers come in a great many colors. Look before you say what color something is.
 
 **If you look closely, you will see that nature has many shades of each color.** A leaf is not just green. It might be light green, dark green, or yellowish green. The bark of a tree is not just brown. It might be grayish brown, reddish brown, or almost black. Nature uses way more colors than a crayon box!
 
-**The colors in nature change all the time.** In spring, you see bright greens and colorful flowers. In summer, the colors are bold and strong. In fall, leaves turn yellow, orange, and red. In winter, you might see white snow, gray skies, and the dark brown of bare branches. Even the sky changes from blue to pink to orange during a sunset.
+**Colors outdoors change with the season, the weather and the time of day.** In places with four seasons, new green leaves come in spring, and many trees have yellow, orange or red leaves in fall. Winter brings bare branches and perhaps snow. In other places the change comes with rain and dry weather. Near sunset the sky can change from blue to pink and orange, but do not look straight at the sun.
 
-**Artists love to look at nature for color ideas.** You can do this too! Next time you are outside, try to find as many different colors as you can. Pick up a leaf and try to match its exact color with your crayons. You might be surprised that you need to mix colors to get it just right. Nature is the best teacher when it comes to color!
+**Artists love to look at nature for color ideas.** You can do this too! Next time you are outside, try to find as many different colors as you can. Pick up a leaf from a plant you know and try to match its exact color with your crayons. You might be surprised that you need to mix colors to get it just right. Nature is the best teacher when it comes to color!

@@ -1,0 +1,329 @@
+{
+ "topic": "art-as-gifts",
+ "understand": {
+  "person": "a gift is made with one person in mind",
+  "like": "people like and need different things, and not always what you like",
+  "own": "the maker decides what to make, and whether to give it away or keep it",
+  "theirs": "once given, it belongs to the other person",
+  "thanks": "thanks are for the gift and the thought | no mark for how the art looks"
+ },
+ "can": {
+  "suit": {
+   "claim": "transfer",
+   "does": "uses what is told about a person to think of something to make for them"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes something with one person in mind"
+  },
+  "words": {
+   "claim": "produce",
+   "does": "says what should be written with the gift"
+  },
+  "hide": {
+   "claim": "explain",
+   "does": "wraps a thing so that its shape does not give it away, and tests it"
+  },
+  "hand": {
+   "claim": "produce",
+   "does": "plays giving and getting a gift, also when it goes in an unexpected way"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "what-would-suit",
+   "can": "suit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "about": "Grandpa Joe loves fish. He cannot see small things well.",
+      "idea": "a big picture of a fish with thick, dark lines"
+     },
+     {
+      "about": "Aunt Rosa reads every night. She has no room left on her walls.",
+      "idea": "a paper strip with a drawing, to keep her place in the book"
+     },
+     {
+      "about": "Baby Lou puts everything in the mouth. Lou likes to look at faces.",
+      "idea": "a big picture of a face to hang on a wall, out of reach and not over the crib, with nothing small glued on"
+     },
+     {
+      "about": "Kim lives far away and likes cats. The gift has to go in an envelope.",
+      "idea": "a flat drawing of a cat, or a card"
+     },
+     {
+      "about": "Mr. Bell forgets where he put his keys. He likes the color blue.",
+      "idea": "a small box decorated in blue, to keep keys in"
+     }
+    ]
+   },
+   "materials": "none | paper and a crayon if child would rather draw the idea",
+   "setup": "tell it in your own voice: {about}",
+   "ask": "ask: what could we make for them? | then: why would that suit them? | any idea that fits what you told is right | one idea: {idea}",
+   "watch": [
+    {
+     "see": "idea fits what you told, and child says why",
+     "means": "may be thinking of what the other person likes or needs",
+     "next": "change one thing about the person: does the gift still suit?"
+    },
+    {
+     "see": "names what child likes best",
+     "means": "a usual start; people often begin with what they like themselves",
+     "next": "say: you would like that. listen again to what I said about them"
+    },
+    {
+     "see": "names a thing to buy",
+     "means": "thinking of gifts from a shop, also a gift",
+     "next": "ask: could we make something like it?"
+    },
+    {
+     "see": "idea is lovely but too hard to make",
+     "means": "has the person in mind; the making comes later",
+     "next": "ask: which part of it could we make today?"
+    },
+    {
+     "see": "says nothing",
+     "means": "may need something to choose from",
+     "next": "offer two ideas, one that suits and one that does not: which one, and why?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "for-this-one-person",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "someone who lives with you",
+      "a friend or a neighbor",
+      "someone who is far away"
+     ],
+     "thing": [
+      "a folded card",
+      "a long strip to keep a place in a book",
+      "a picture to hang on a wall"
+     ]
+    }
+   },
+   "materials": "paper or card | crayons or washable markers | scraps of colored paper and glue, if you like",
+   "setup": "choose the person together: {who} | have a photo of them near, if you have one",
+   "ask": "ask: what do they like? what makes them laugh? | say: we could make {thing} | child decides what goes on it and when it is done | at the end ask: do you want to give it, or keep it?",
+   "watch": [
+    {
+     "see": "puts in something the person likes",
+     "means": "has them in mind",
+     "next": "ask: which part is just for them? you can tell them about it"
+    },
+    {
+     "see": "makes what child likes to make",
+     "means": "that is a gift from child too",
+     "next": "leave it; no lesson about it"
+    },
+    {
+     "see": "wants to keep it",
+     "means": "likes what was made, which is fine",
+     "next": "let child keep it; take a photo to send, or make another one day"
+    },
+    {
+     "see": "asks you: is it good?",
+     "means": "may want to hear that it is right",
+     "next": "say what you see: you used a lot of green. ask: is it how you want it?"
+    },
+    {
+     "see": "asks you to draw it",
+     "means": "may worry that it will not look right",
+     "next": "draw on your own paper, or say: tell me the first line, you do that one"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | washable, child-safe materials, not for eating | scissors: blunt, sitting down; adult does the hard cutting | for a baby or a child who mouths things: nothing small glued on"
+  },
+  {
+   "id": "you-say-i-write",
+   "can": "words",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "why": [
+      "for a birthday",
+      "to say thank you",
+      "for someone who is sick at home",
+      "for no special day at all"
+     ]
+    }
+   },
+   "materials": "the card or picture, or a piece of paper to go with it | a pen",
+   "setup": "the gift is {why} | you do the writing",
+   "ask": "ask: what do you want it to say? | write just what child says, word for word, also if it is odd | read it back, finger under the words | ask: is that it, or shall we change something? | child can add a name, a mark or a drawing at the end",
+   "watch": [
+    {
+     "see": "tells you a whole line",
+     "means": "knows that writing can carry words to someone",
+     "next": "ask: what do you think they will do when they read it?"
+    },
+    {
+     "see": "says one word or a name",
+     "means": "that is a message too",
+     "next": "write it, read it back, stop there"
+    },
+    {
+     "see": "says something funny or not very polite",
+     "means": "is playing, or means it",
+     "next": "ask: how would that sound to them? child decides, unless it would hurt"
+    },
+    {
+     "see": "has no words for it",
+     "means": "drawing may be easier",
+     "next": "ask: is there a picture that says it?"
+    },
+    {
+     "see": "wants to write it alone",
+     "means": "likes to make marks or letters",
+     "next": "let child; you write the words small underneath if child agrees"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "can-they-guess",
+   "can": "hide",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a wooden spoon"
+     },
+     {
+      "thing": "a ball"
+     },
+     {
+      "thing": "a shoe"
+     },
+     {
+      "thing": "a banana"
+     }
+    ]
+   },
+   "materials": "{thing} | old newspaper or used gift paper | tape | an empty box and spare paper for padding",
+   "setup": "just practice, with something from home | choose who will guess: you, someone else, or a toy you speak for | a guesser who saw it plays along as if it were new",
+   "ask": "say: wrap this so that nobody can tell what it is | child wraps; help with the tape | then the guesser looks, and next feels it from outside | ask: what gave it away? how could we hide it better? | one more try | ways that work: put it in the box, pad it with crumpled paper, wrap something else in with it",
+   "watch": [
+    {
+     "see": "covers it, and the shape still shows",
+     "means": "covering it up may be the whole idea so far",
+     "next": "ask: close your eyes and feel it. what does your hand say?"
+    },
+    {
+     "see": "changes the shape with padding or a box",
+     "means": "is thinking of what the guesser can find out",
+     "next": "you wrap one: child guesses"
+    },
+    {
+     "see": "tells the guesser what it is",
+     "means": "a secret is hard to keep, or telling is the fun",
+     "next": "laugh; wrap another"
+    },
+    {
+     "see": "tape sticks everywhere",
+     "means": "tape is hard for small hands",
+     "next": "stick torn bits on the edge of the table, ready to use"
+    },
+    {
+     "see": "would rather unwrap",
+     "means": "that is the best part for many",
+     "next": "take turns: you wrap, child unwraps"
+    }
+   ],
+   "safety": "scissors: blunt, sitting down; adult does the hard cutting | no plastic bags; nothing over a face | tape: adult cuts it | ribbon and string: leave them off"
+  },
+  {
+   "id": "giving-to-bear",
+   "can": "hand",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "your child gives, you speak for the toy that gets it",
+      "you give, your child speaks for the toy that gets it: whisper what the toy does"
+     ]
+    },
+    "rows": [
+     {
+      "does": "takes it, says nothing and looks at the floor",
+      "way": "wait; some people are shy; say: I made it for you"
+     },
+     {
+      "does": "asks: what is it?",
+      "way": "tell what it is, or say: what do you see?"
+     },
+     {
+      "does": "puts it on a shelf and goes on playing",
+      "way": "let it be; it is Bear's now, and Bear can look later"
+     },
+     {
+      "does": "says: oh, I have a picture like that already",
+      "way": "say: now you have two; or: this one is from me"
+     }
+    ]
+   },
+   "materials": "a toy | any drawing or piece of paper as the pretend gift",
+   "setup": "{who} | then swap",
+   "ask": "the one who gets the gift: {does} | ask: what could we say or do now? | try it out | one way: {way} | in the next round the toy says thank you and one true thing about the gift, not that it is the best",
+   "watch": [
+    {
+     "see": "finds something to say or do",
+     "means": "may be ready for the real thing",
+     "next": "play it with another ending"
+    },
+    {
+     "see": "is cross with the toy",
+     "means": "it can hurt when a gift is not noticed",
+     "next": "say: you wanted Bear to look. then play it again with a kinder Bear"
+    },
+    {
+     "see": "takes the gift back",
+     "means": "giving it away for good is hard",
+     "next": "say: a gift is theirs now. with real gifts you can choose to keep it before you give it"
+    },
+    {
+     "see": "hides or goes quiet",
+     "means": "being looked at can be too much",
+     "next": "real gifts can be left on the table, or you can hand it over together"
+    }
+   ],
+   "safety": "no making child kiss, hug or perform for thanks"
+  }
+ ],
+ "left_out": {
+  "decorating so that it shows whose it is": "covered by decorating-and-design",
+  "doing something kind that is not a thing": "covered by being-kind-to-others",
+  "how good the gift looks": "belongs to the child, never scored",
+  "painted stones, beads, salt dough and hanging ornaments": "need more safety care; paper does the same job",
+  "real giving as a test": "nobody should be watched while they give"
+ }
+}

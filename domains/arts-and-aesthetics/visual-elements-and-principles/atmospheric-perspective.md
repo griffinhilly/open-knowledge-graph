@@ -26,43 +26,59 @@ status: validated
 # Atmospheric Perspective
 
 ## Core Idea
-Atmospheric (or aerial) perspective is the phenomenon — and the artistic technique derived from it — in which objects appear lighter, less saturated, and cooler in color as they recede into the distance. This occurs because air and moisture scatter light between the viewer and distant objects. Artists replicate this effect to create convincing depth in landscape painting: foreground objects are dark, saturated, and warm; distant objects are pale, desaturated, and cool.
+Far hills often look paler, bluer and less sharp than near ones. This is called atmospheric perspective, or aerial perspective. It happens because there is a lot of air between you and the hills, and that air sends light toward your eyes. The weather changes the color. In fog, things fade toward white or gray. In an orange evening haze, they fade toward orange. Painters can use this. They make near things dark, clear and full of detail. They make far things paler, simpler and closer to the color of the sky.
 
 ## How It's Best Learned
-Study landscape photographs or paintings and note the value and saturation shift from foreground to background. Practice painting a simple landscape in three distinct planes (foreground, middle, background) with deliberate atmospheric shifts between them.
+1. Look for a dark thing near you and a dark thing very far away. Which one looks darker from where you stand? Never look at the sun while you study a view.
+2. Lay strips of the same dark paper under thin tracing paper. Put more layers over the strips that stand for far hills.
+3. Now paint. Paint the sky first and keep a puddle of its color.
+4. Paint three rows of hills. Make the nearest dark. Add some sky color for the next, and much sky color for the last.
+5. Leave small things out of the far row.
+6. Ask somebody which hill is far.
+
+Later, look at the same view in fog or in the evening, and paint it again.
+
+Washable, child-safe paint with the AP seal and no warning on the label, not for eating. Brush never in the mouth. No food or drink on the table. Wash hands after.
+
+Stuck because the far hill jumps forward? Make it paler and take the dark lines out.
 
 ## Common Misconceptions
-- Only linear perspective (vanishing points) creates depth — atmospheric perspective is equally powerful and often more natural-looking in landscape work.
-- This effect only applies to outdoor or landscape art — interior spaces with long depth also benefit from subtle atmospheric handling.
+- "Far things are darker." Dark things far away look paler, because more air lies in front. Compare a near dark thing with a far one.
+- "The hill is really blue." Walk there, and you find it green. Only the look was blue.
+- "Far always means blue." In fog, far things turn gray or white. In an evening haze, they can turn orange. Check the sky first.
+- "Only lines that meet in a point show depth." Paleness can show it too, and so can size and things that cover each other.
+- "The chair across the room must be paler." A few steps of clean air change nothing that you can see.
 
 ## Questions
 
 ```yaml
-- question: "In a landscape painting using atmospheric perspective, how should a distant mountain range typically appear compared to a nearby tree in the foreground?"
+- question: "You paint a dark forest close by and the same kind of forest on far hills, on a hazy day. How do you paint the far one?"
   type: multiple-choice
-  options: ["Darker, more saturated, and warmer in color", "Lighter, less saturated, and cooler in color", "Lighter, more saturated, and warmer in color", "Darker, less saturated, and cooler in color"]
-  answer: 1
-  explanation: "Atmospheric perspective produces a consistent set of changes as objects recede: value rises (objects get lighter), saturation drops (colors go gray), and hue shifts toward cool blue-gray as scattered sky light dominates. Foreground objects show their true dark, saturated, warm local color; distant objects are washed out and cool."
+  options: ["Darker, because it is far", "With more leaves than the near one", "Paler, with some sky color in it", "Exactly like the near one"]
+  answer: 2
+  explanation: "Much more air lies in front of the far forest. The air sends light toward you, so the dark trees look paler and closer to the color of the sky."
 
-- question: "Atmospheric perspective is only effective in outdoor landscape paintings and cannot meaningfully be applied to interior scenes."
+- question: "In thick white fog, a black post far away looks pale gray."
   type: true-false
-  answer: false
-  explanation: "While the effect is most dramatic in open landscapes, any scene with significant depth — a long cathedral nave, a tunnel, a deep forest interior — benefits from subtle atmospheric handling. The principle is physical (air scatters light over distance), so it applies wherever depth exists."
+  answer: true
+  explanation: "The post is still black. The white fog in front of it sends light to your eyes, so things in fog fade toward white or gray and not toward blue."
 
-- question: "What physical phenomenon causes atmospheric perspective, and how does it alter the appearance of distant objects?"
+- question: "A far hill looks pale blue. You walk up to it and it is green. What made it look blue?"
   type: short-answer
-  answer: "Air molecules and water vapor scatter and absorb light between the viewer and distant objects. This scattering desaturates colors, reduces value contrast, and shifts hues toward cooler blue-gray tones the farther an object recedes."
-  explanation: "The key mechanism is light scattering by the atmosphere itself. Shorter (blue) wavelengths scatter more readily, so the scattered light veiling distant objects has a cool, bluish cast. At the same time, less of the object's own reflected light reaches the eye, reducing both its value contrast and its color saturation."
+  answer: "The air in between. It sends some light toward you, and more blue light than red."
+  explanation: "The hill did not change. You only had a lot of air in front of it. On a very clear day the change is smaller."
 ```
 
 ## Explainer
 
-Atmospheric perspective is grounded in a simple physical fact: there is always air between you and anything you look at. Over short distances this doesn't matter much, but over the distances involved in a landscape — hundreds or thousands of meters — the air, dust, and moisture scatter and absorb light. The result is that distant objects lose contrast, lose color saturation, and take on a bluish-gray cast from the scattered sky light that fills the space between you and them.
+Picture hills standing one behind another. The first row looks dark. Each row after it is paler than the one before, until the last one nearly melts into the sky. Why?
 
-Artists use this as a powerful depth cue, often more convincing than geometric (linear) perspective alone. The recipe is straightforward: divide your scene into planes — foreground, middle ground, background — and apply systematic shifts between them. Foreground objects show their full local color: dark shadows, saturated hues, warm tones. As objects recede, raise their values (make darks lighter), drop their saturation (add gray), and cool their temperature (shift toward blue-violet). By the time you reach the horizon, distant hills may be only slightly darker than the sky itself.
+There is always air between you and the things you see. Close by, you do not notice it. Between you and a far hill there is a great deal of it, with tiny drops of water and bits of dust floating in it. All of this catches sunlight and sends some of it into your eyes. So you see the hill through a thin, bright curtain. Its dark places turn lighter. Little things on it vanish. Its color slides toward the color of the sky.
 
-Because you've studied value and tone, you know how much visual weight value differences carry. Here those skills translate directly: the strongest value contrasts belong in the foreground, where the eye reads them as closest. If you allow a background element to have a dark shadow as rich as a foreground shadow, it will visually jump forward and destroy the sense of depth. Atmospheric perspective is essentially a rule about value hierarchy across space.
+That color is often blue, because clean air throws blue light around more than red. In white fog or an orange evening haze, the curtain has another color. The hill itself stays just as it was.
 
-Color temperature (if you've explored it) reinforces this further. Warm colors advance and cool colors recede — atmospheric perspective aligns perfectly with this principle. The scattered sky light that desaturates distant objects also cools them, so the atmospheric shift is doing double duty: desaturating and cooling at the same time.
+Painters use this. Leonardo da Vinci did so for the land far behind the Mona Lisa. You can mix some sky color into far things, more for the ones farther away, and keep your darkest darks in front.
 
-A useful exercise is to paint the same simple scene — a row of trees or hills — three times in three distinct value/saturation/temperature zones without any linear perspective at all. You will find that depth is entirely convincing from atmospheric cues alone. This is why plein air painters who work in open landscapes often rely on atmospheric perspective as their primary spatial tool, reserving geometric construction for architecture and still life.
+There are other clues for depth too, such as one thing covering another, size, and place on the page. And a picture does not have to look deep at all. Many good pictures stay flat.
+
+Want to see the curtain at work? Stack strips of dark paper with sheets of tracing paper between them.

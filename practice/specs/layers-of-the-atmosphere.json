@@ -1,0 +1,619 @@
+{
+ "topic": "layers-of-the-atmosphere",
+ "understand": {
+  "layers": "from the ground: troposphere to about 12 km, stratosphere to about 50, mesosphere to about 80, thermosphere to about 700, then the exosphere; the heights change with place and season",
+  "temp": "colder, then warmer, then colder, then hotter: what heats the air is different in each",
+  "weather": "nearly all weather is in the lowest layer; the tops of the largest storms reach a little higher",
+  "ozone": "the ozone layer is in the stratosphere; it takes up much of the sun's harmful ultraviolet light and is warmed by it",
+  "thin": "air gets thinner and thinner; most of it is in the lowest layer; there is no lid and no sharp end",
+  "hot": "the thermosphere is very hot by the thermometer of science, but so thin that it would not warm you",
+  "drawing": "on most drawings the layers look equally thick; they are not"
+ },
+ "can": {
+  "where": {
+   "claim": "recognize",
+   "does": "puts things into the right layer"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "orders things by height"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "gives reasons for warm and cold, thick and thin"
+  },
+  "scale": {
+   "claim": "transfer",
+   "does": "draws the layers to scale"
+  },
+  "press": {
+   "claim": "explain",
+   "does": "finds out why most of the air is at the bottom"
+  },
+  "friend": {
+   "claim": "explain",
+   "does": "puts a wrong idea right"
+  }
+ },
+ "errors": {
+  "does-not-see-what-ozone-does": {
+   "looks": "does not know what the ozone layer does",
+   "suggests": "may mix it up with clouds or with warming",
+   "next": "say: ozone takes up ultraviolet light, the kind that burns skin"
+  },
+  "mixes-hot-and-warming": {
+   "looks": "thinks that hot thin air would burn at once",
+   "suggests": "for us hot means that it warms us",
+   "next": "ask: hand in a hot oven's air, or on the hot tray: which burns at once?"
+  },
+  "puts-it-too-high": {
+   "looks": "puts it in a layer above the right one",
+   "suggests": "may think that everything up there is space",
+   "next": "ask: is there weather there? do birds fly there?"
+  },
+  "puts-it-too-low": {
+   "looks": "puts it in a layer below the right one",
+   "suggests": "may think that all sky is near us",
+   "next": "ask: could an airplane get there?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the question the other way round, or started from the end",
+   "next": "ask: which one is at the very start?"
+  },
+  "swaps-two-steps": {
+   "looks": "has one or two steps out of place",
+   "suggests": "may know the start and the end but not the middle",
+   "next": "ask: could this step happen if that one had not happened yet?"
+  },
+  "thinks-air-is-the-same-everywhere": {
+   "looks": "thinks there is as much air high up as down here",
+   "suggests": "we cannot see air",
+   "next": "ask: why do climbers carry bottles?"
+  },
+  "thinks-higher-is-warmer": {
+   "looks": "says it gets warmer because the sun is nearer",
+   "suggests": "very natural; but a few miles are nothing on the way to the sun",
+   "next": "ask: what lies on top of high mountains?"
+  },
+  "thinks-there-is-a-lid": {
+   "looks": "thinks the air has a sharp end",
+   "suggests": "drawings show lines",
+   "next": "say: the lines are drawn by people; the air just gets thinner"
+  }
+ },
+ "lines": {
+  "air-layer": "in which layer of the air is this?",
+  "air-layer.tropo": "the lowest layer holds most of the air, nearly all the clouds and nearly all the weather",
+  "air-layer.strato": "above the weather; here the ozone layer takes up ultraviolet light",
+  "air-layer.meso": "the third layer: the air is very thin, but thick enough to make most shooting stars glow",
+  "air-layer.thermo": "the air here is so thin that a space station can fly through it",
+  "up-and-up": "from the lowest to the highest. put these in order",
+  "up-and-up.why": "Everest is about 9 kilometers high, the ozone layer lies about 15 to 35 up, most shooting stars burn at 50 to 100, the space station flies at about 400, the Moon is about 384,000 away",
+  "layer-names": "the layers of the air, from the ground up. put these in order",
+  "layer-names.why": "weather below, then ozone, then shooting stars, then northern lights, then the thin edge of space",
+  "air-why.mountain": "why is it colder up there?",
+  "air-why.mountain.why": "the sun warms the ground, and the ground warms the low air; when air rises it spreads out, since less air presses on it, and so it cools",
+  "air-why.ozone-warm": "what warms it?",
+  "air-why.ozone-warm.why": "ozone takes up ultraviolet light and turns it into heat",
+  "air-why.hot-thin": "how can that be?",
+  "air-why.hot-thin.why": "each bit of gas is very fast, which counts as hot, but so few hit the thermometer that they bring hardly any warmth",
+  "air-why.edge": "what is wrong with it?",
+  "air-why.edge.why": "people chose about 100 kilometers as the start of space; the air itself has no edge there",
+  "air-why.jet": "what is good about that height?",
+  "air-why.jet.why": "thin air slows the plane less; the cabin is filled with pressed air, since people could not breathe outside",
+  "air-why.everest": "why?",
+  "air-why.everest.why": "the mix is nearly the same as down here, but each breath holds only about a third as much",
+  "air-why.no-ozone": "what would reach the ground more?",
+  "air-why.no-ozone.why": "more sunburn and harm to eyes, skin and plants; the ozone layer does not make weather",
+  "air-why.shooting-star": "why does it glow?",
+  "air-why.shooting-star.why": "the air in front of it is squeezed and gets very hot; most bits are gone before they come lower",
+  "air-why.most-air": "where is most of it?",
+  "air-why.most-air.why": "about three quarters is in the troposphere: the air above presses the air below together"
+ },
+ "tasks": [
+  {
+   "id": "in-which-layer",
+   "can": "where",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "air-layer",
+    "groups": {
+     "tropo": "troposphere, up to 12 km",
+     "strato": "stratosphere, 12 to 50 km",
+     "meso": "mesosphere, 50 to 80 km",
+     "thermo": "thermosphere, 80 to 700 km"
+    },
+    "items": [
+     {
+      "t": "rain clouds",
+      "g": "tropo",
+      "e": {
+       "strato": "puts-it-too-high",
+       "meso": "puts-it-too-high",
+       "thermo": "puts-it-too-high"
+      }
+     },
+     {
+      "t": "the top of Mount Everest",
+      "g": "tropo",
+      "e": {
+       "strato": "puts-it-too-high",
+       "meso": "puts-it-too-high",
+       "thermo": "puts-it-too-high"
+      }
+     },
+     {
+      "t": "a snow shower",
+      "g": "tropo",
+      "e": {
+       "strato": "puts-it-too-high",
+       "meso": "puts-it-too-high",
+       "thermo": "puts-it-too-high"
+      }
+     },
+     {
+      "t": "a flock of geese",
+      "g": "tropo",
+      "e": {
+       "strato": "puts-it-too-high",
+       "meso": "puts-it-too-high",
+       "thermo": "puts-it-too-high"
+      }
+     },
+     {
+      "t": "the air that you breathe",
+      "g": "tropo",
+      "e": {
+       "strato": "puts-it-too-high",
+       "meso": "puts-it-too-high",
+       "thermo": "puts-it-too-high"
+      }
+     },
+     {
+      "t": "the ozone layer",
+      "g": "strato",
+      "e": {
+       "tropo": "puts-it-too-low",
+       "meso": "puts-it-too-high",
+       "thermo": "puts-it-too-high"
+      }
+     },
+     {
+      "t": "a weather balloon 30 km up",
+      "g": "strato",
+      "e": {
+       "tropo": "puts-it-too-low",
+       "meso": "puts-it-too-high",
+       "thermo": "puts-it-too-high"
+      }
+     },
+     {
+      "t": "a skydiver who jumped from 39 km",
+      "g": "strato",
+      "e": {
+       "tropo": "puts-it-too-low",
+       "meso": "puts-it-too-high",
+       "thermo": "puts-it-too-high"
+      }
+     },
+     {
+      "t": "the first layer above nearly all storms",
+      "g": "strato",
+      "e": {
+       "tropo": "puts-it-too-low",
+       "meso": "puts-it-too-high",
+       "thermo": "puts-it-too-high"
+      }
+     },
+     {
+      "t": "most shooting stars, when they glow",
+      "g": "meso",
+      "e": {
+       "tropo": "puts-it-too-low",
+       "strato": "puts-it-too-low",
+       "thermo": "puts-it-too-high"
+      }
+     },
+     {
+      "t": "the coldest air of all, near its top",
+      "g": "meso",
+      "e": {
+       "tropo": "puts-it-too-low",
+       "strato": "puts-it-too-low",
+       "thermo": "puts-it-too-high"
+      }
+     },
+     {
+      "t": "a point 65 km above the ground",
+      "g": "meso",
+      "e": {
+       "tropo": "puts-it-too-low",
+       "strato": "puts-it-too-low",
+       "thermo": "puts-it-too-high"
+      }
+     },
+     {
+      "t": "a small rocket that turns back at 70 km",
+      "g": "meso",
+      "e": {
+       "tropo": "puts-it-too-low",
+       "strato": "puts-it-too-low",
+       "thermo": "puts-it-too-high"
+      }
+     },
+     {
+      "t": "the International Space Station",
+      "g": "thermo",
+      "e": {
+       "tropo": "puts-it-too-low",
+       "strato": "puts-it-too-low",
+       "meso": "puts-it-too-low"
+      }
+     },
+     {
+      "t": "most northern lights",
+      "g": "thermo",
+      "e": {
+       "tropo": "puts-it-too-low",
+       "strato": "puts-it-too-low",
+       "meso": "puts-it-too-low"
+      }
+     },
+     {
+      "t": "thin gas, hotter than an oven",
+      "g": "thermo",
+      "e": {
+       "tropo": "puts-it-too-low",
+       "strato": "puts-it-too-low",
+       "meso": "puts-it-too-low"
+      }
+     },
+     {
+      "t": "a satellite 500 km up",
+      "g": "thermo",
+      "e": {
+       "tropo": "puts-it-too-low",
+       "strato": "puts-it-too-low",
+       "meso": "puts-it-too-low"
+      }
+     },
+     {
+      "t": "a rainbow",
+      "g": "tropo",
+      "e": {
+       "strato": "puts-it-too-high",
+       "meso": "puts-it-too-high",
+       "thermo": "puts-it-too-high"
+      }
+     },
+     {
+      "t": "the highest clouds of all, thin and icy",
+      "g": "meso",
+      "e": {
+       "tropo": "puts-it-too-low",
+       "strato": "puts-it-too-low",
+       "thermo": "puts-it-too-high"
+      }
+     },
+     {
+      "t": "a spacecraft 300 km up",
+      "g": "thermo",
+      "e": {
+       "tropo": "puts-it-too-low",
+       "strato": "puts-it-too-low",
+       "meso": "puts-it-too-low"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "from-the-ground-to-space",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "up-and-up",
+      "steps": [
+       "the top of a tall tree",
+       "the top of Mount Everest",
+       "the ozone layer",
+       "most shooting stars",
+       "the International Space Station",
+       "the Moon"
+      ]
+     },
+     {
+      "id": "layer-names",
+      "steps": [
+       "troposphere",
+       "stratosphere",
+       "mesosphere",
+       "thermosphere",
+       "exosphere"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "why-is-it-so-up-there",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "air-why",
+    "items": [
+     {
+      "id": "mountain",
+      "a": "Rising air spreads out and cools.",
+      "no": {
+       "It is not; the snow is very old.": "thinks-higher-is-warmer",
+       "The sun is farther away.": "thinks-higher-is-warmer"
+      },
+      "show": "It is summer in the valley. There is snow on the high mountain."
+     },
+     {
+      "id": "ozone-warm",
+      "a": "Ozone that takes up sunlight",
+      "no": {
+       "Being a few kilometers closer to the sun": "thinks-higher-is-warmer",
+       "Warm rain": "does-not-see-what-ozone-does"
+      },
+      "show": "In the stratosphere it gets warmer as you go up."
+     },
+     {
+      "id": "hot-thin",
+      "a": "There are very few bits of air.",
+      "no": {
+       "The thermometer melted in the great heat.": "mixes-hot-and-warming",
+       "It is night there.": "mixes-hot-and-warming"
+      },
+      "show": "In the thermosphere it can be over 1,000 degrees Celsius. A thermometer in the shade would get cold there."
+     },
+     {
+      "id": "edge",
+      "a": "The air thins out bit by bit.",
+      "no": {
+       "Nothing, the air ends at that line.": "thinks-there-is-a-lid",
+       "The ring should be green.": "thinks-there-is-a-lid"
+      },
+      "show": "A drawing shows a blue ring round the Earth with a sharp line at its end."
+     },
+     {
+      "id": "jet",
+      "a": "Thin air and little weather",
+      "no": {
+       "Warm air, so near to the sun": "thinks-higher-is-warmer",
+       "More air to breathe": "thinks-air-is-the-same-everywhere"
+      },
+      "show": "Many jets fly near the bottom of the stratosphere, or just below it."
+     },
+     {
+      "id": "everest",
+      "a": "There is much less air up there.",
+      "no": {
+       "The air there is made of quite another gas.": "thinks-air-is-the-same-everywhere",
+       "Snow eats air.": "thinks-air-is-the-same-everywhere"
+      },
+      "show": "Climbers near the top of Mount Everest often carry bottles of oxygen."
+     },
+     {
+      "id": "no-ozone",
+      "a": "Ultraviolet light",
+      "no": {
+       "Rain, since the ozone layer holds back the clouds": "does-not-see-what-ozone-does",
+       "Cold": "does-not-see-what-ozone-does"
+      },
+      "show": "Suppose the ozone layer were gone."
+     },
+     {
+      "id": "shooting-star",
+      "a": "It hits the air very fast.",
+      "no": {
+       "It was already burning in space.": "thinks-there-is-a-lid",
+       "It touches the sun.": "thinks-higher-is-warmer"
+      },
+      "show": "A bit of space rock as small as a pea races into the air, 80 kilometers up."
+     },
+     {
+      "id": "most-air",
+      "a": "In the lowest layer",
+      "no": {
+       "The same amount in each one of the layers": "thinks-air-is-the-same-everywhere",
+       "At the top": "thinks-air-is-the-same-everywhere"
+      },
+      "show": "Take all the air of the Earth."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "one-millimeter-per-kilometer",
+   "can": "scale",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "first": "the top of Mount Everest: 9",
+      "last": "the top of the stratosphere: 50",
+      "q": "how thick is the layer with all our weather, compared with the whole strip? (a finger's width of 70 centimeters)"
+     },
+     {
+      "first": "a jet plane: 11",
+      "last": "a shooting star: about 80",
+      "q": "how far would you have to go for the Moon? (about 384 meters: a few streets away)"
+     },
+     {
+      "first": "the highest clouds of a great storm: up to about 18",
+      "last": "the start of space, as people agreed: 100",
+      "q": "how big would the Earth be on this scale? (nearly 13 meters across: as long as a bus)"
+     }
+    ]
+   },
+   "materials": "a strip of paper about 75 centimeters long, or sheets taped together | ruler | pencils in several colors",
+   "setup": "one millimeter on the paper is one kilometer in the air | the bottom edge is the ground",
+   "ask": "ask first: where will the Space Station be? where does the weather end? put small marks for your bets | then measure and mark: {first} | the top of the troposphere: 12 | {last} | the top of the mesosphere: 80 | the Space Station: about 400 | the top of the thermosphere: about 700 | ask: what surprises you? | then ask: {q}",
+   "watch": [
+    {
+     "see": "sees how thin the layer with weather is",
+     "means": "reads a scale, not only a drawing",
+     "next": "ask: why do most books draw the layers equally thick? | the lowest would be too thin to write in"
+    },
+    {
+     "see": "marks are far from the bets",
+     "means": "that is the point",
+     "next": "compare with a drawing in a book: which one tells what?"
+    },
+    {
+     "see": "mixes up millimeters and centimeters",
+     "means": "easy to do",
+     "next": "say: ten kilometers are one centimeter"
+    },
+    {
+     "see": "asks where the sky stops",
+     "means": "a good question",
+     "next": "fade the color toward the top: there is no line"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-squeezed-pile",
+   "can": "press",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "stuff": "six soft pillows or folded blankets",
+      "measure": "the bottom one is the flattest, the top one is still puffy"
+     },
+     {
+      "stuff": "ten slices of soft bread that will be eaten later, or ten soft sponges",
+      "measure": "the lowest ones are pressed thinner; with sponges the difference is small, so lay a book on top"
+     },
+     {
+      "stuff": "a pile of eight sweaters",
+      "measure": "the lowest ones are pressed together, the top one is loose"
+     }
+    ]
+   },
+   "materials": "{stuff} | a ruler",
+   "setup": "measure how thick one of them is when it lies alone | then make a pile",
+   "ask": "say: each one is a part of the air, and the bottom is where we live | ask: which one is squeezed the most? why? | measure the lowest and the highest, or feel with a hand between them | usual result: {measure} | ask: what presses on the lowest? and on the top one? | answer: all the others; nothing | ask: so where is the air thickest? what is it like for a climber who goes up the pile?",
+   "watch": [
+    {
+     "see": "says the air above presses on the air below",
+     "means": "may know why it thins out",
+     "next": "ask: does the pile have a sharp top? does the air? | the pile yes, the air no: a limit of the model"
+    },
+    {
+     "see": "says air weighs nothing",
+     "means": "nearly everybody thinks so",
+     "next": "say: the air in an ordinary room weighs about as much as a grown person"
+    },
+    {
+     "see": "asks why we are not squashed",
+     "means": "a very good question",
+     "next": "say: the air inside us presses back just as strongly"
+    },
+    {
+     "see": "jumps on the pile",
+     "means": "of course",
+     "next": "fine on the floor, one at a time; then build it again"
+    }
+   ],
+   "safety": "keep the pile on the floor, no higher than the hip; nobody under it, nothing over a face | not with a baby near | clear the floor round it"
+  },
+  {
+   "id": "mend-the-sky-idea",
+   "can": "friend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "idea": "the higher you go, the warmer it gets, because you come closer to the sun",
+      "ans": "no: in the lowest layer it gets colder; the sun is 150 million kilometers away, so a few kilometers do not count",
+      "ask": "in which layers does it get warmer all the same? what warms them? (the stratosphere, by ozone; the thermosphere, by the strongest rays of the sun)"
+     },
+     {
+      "idea": "astronauts in the Space Station float because there is no pull from the Earth up there",
+      "ans": "no: the pull there is still about nine tenths as strong; they float because they and the station are falling round the Earth together",
+      "ask": "what would happen if the station stopped moving sideways? (it would fall straight down)"
+     },
+     {
+      "idea": "the thermosphere is over a thousand degrees, so a hand there would catch fire",
+      "ans": "no: there is hardly any gas to pass on the heat; other things would be dangerous: no air to breathe, no pressure, strong sunlight",
+      "ask": "where do you know something very hot that hardly warms you? (a tiny spark is very hot, but holds little heat; do not try it)"
+     },
+     {
+      "idea": "the ozone hole is a hole in the sky through which air gets out",
+      "ans": "no: it is a place, mostly over Antarctica in its spring, where there is less ozone; no air gets out, but more ultraviolet light gets in",
+      "ask": "what have countries done about it? (they stopped making most of the gases that harm ozone, and it is slowly getting better)"
+     }
+    ]
+   },
+   "materials": "nothing, or paper to draw on",
+   "setup": "read the idea aloud as if a friend had said it",
+   "ask": "say: a friend says: {idea} | ask: is that right? what would you tell your friend? | answer: {ans} | then ask: {ask}",
+   "watch": [
+    {
+     "see": "answers with a reason or a drawing",
+     "means": "can use the idea, not only the names",
+     "next": "ask: how could one test that? | with a balloon and a thermometer, for example"
+    },
+    {
+     "see": "agrees with the friend",
+     "means": "most people do; the ideas sound right",
+     "next": "ask: what do you know that does not fit? snow on mountains, for example"
+    },
+    {
+     "see": "says no, but not why",
+     "means": "has heard it",
+     "next": "draw the layers together and find the place"
+    }
+   ],
+   "safety": "never look at the sun, also not through a telescope or a camera"
+  }
+ ],
+ "left_out": {
+  "heights as numbers to learn": "they vary; the order and the reasons matter",
+  "climate change and the ozone hole": "two different matters; a later topic",
+  "exosphere in the sorting game": "many pages leave it out"
+ },
+ "sources": [
+  "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/",
+  "https://scied.ucar.edu/learning-zone/atmosphere/thermosphere"
+ ]
+}

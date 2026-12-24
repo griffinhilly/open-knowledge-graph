@@ -1,0 +1,137 @@
+{
+ "title": "Turning a computer on and off",
+ "intro": "Learning to turn a computer on with one press, wait while it starts, and turn it off from the menu.",
+ "errors": {
+  "screen-taken-for-the-computer": {
+   "means": "The learner may see the screen as the computer.",
+   "next": "Listen for the fan together, and look for a light on the case."
+  },
+  "presses-again": {
+   "means": "Waiting may feel like doing nothing.",
+   "next": "Count slowly to sixty before the next press."
+  },
+  "fears-the-worst": {
+   "means": "Beginners often blame themselves, and may think something is broken.",
+   "next": "Say: \"One press of this button will not break anything.\""
+  },
+  "opens-it": {
+   "means": "The learner may be curious or handy.",
+   "next": "Say: \"Inside is not for us. The plug and the lights tell us enough.\""
+  },
+  "sleep-taken-for-off": {
+   "means": "Sleep and off both look dark.",
+   "next": "Ask: \"Was there a logo, or was your page back at once?\""
+  },
+  "another-guess": {
+   "means": "It may be a guess.",
+   "next": "Read it again together. Ask: \"What lights up, and what hums?\""
+  },
+  "starts-at-the-end": {
+   "means": "The learner may have tapped the last step first.",
+   "next": "Ask: \"What must be done before anything appears?\""
+  },
+  "swaps-two-steps": {
+   "means": "The order may be new.",
+   "next": "Do it once on a real machine and say each step."
+  }
+ },
+ "lines": {
+  "day": "You use a computer for a while. Tap them in order. Then tap the check mark.",
+  "day.why": "It must be on before you sign in. Save before you shut down.",
+  "dark.screen": "What is going on? Tap one. Then tap the check mark.",
+  "dark.screen.why": "On a desktop computer, the screen and the case each have a button.",
+  "dark.strip": "What do you do first? Tap one. Then tap the check mark.",
+  "dark.strip.why": "With no power from the wall, no button can start it.",
+  "dark.logo": "What do you do? Tap one. Then tap the check mark.",
+  "dark.logo.why": "A logo or turning circle means it is loading. Another press may stop it.",
+  "dark.flat": "What is worth trying first? Tap one. Then tap the check mark.",
+  "dark.flat.why": "The battery may be empty. After some minutes charging, it can start again.",
+  "dark.pin": "What does it want? Tap one. Then tap the check mark.",
+  "dark.pin.why": "Signing in opens your own files and settings, and keeps others out.",
+  "dark.button": "What have you turned off? Tap one. Then tap the check mark.",
+  "dark.button.why": "Programs keep running behind a dark screen.",
+  "dark.asleep": "What was the matter? Tap one. Then tap the check mark.",
+  "dark.asleep.why": "A computer that was off needs time to start and shows a logo.",
+  "dark.done": "What now? Tap one. Then tap the check mark.",
+  "dark.done.why": "After Shut down, the computer turns its own power off.",
+  "dark.caps": "What is the likely reason? Tap one. Then tap the check mark.",
+  "dark.caps.why": "Big and small letters count in a password. Press Caps Lock once and retry."
+ },
+ "tasks": {
+  "why-is-it-dark": {
+   "title": "Why is it dark",
+   "about": "This checks whether the learner can tell what is going on from lights, sounds and the screen."
+  },
+  "one-day-with-it": {
+   "title": "One use, in order",
+   "about": "This checks whether the learner can put one use of a computer in order."
+  },
+  "on-and-off-on-yours": {
+   "title": "On and off",
+   "materials": "You need {dev}.",
+   "setup": "If it is on, save everything first and begin by turning it off. To turn it off: {off}. To turn it on: {on}.",
+   "say": "The learner does it, and you keep your hands off. Before each step ask: \"What do you expect to see?\" While it starts ask: \"What do you see and hear?\" Look away for a PIN or password. At the end ask: \"How do you know it is really off?\" Then do it once more without help.",
+   "watch": [
+    {
+     "see": "Does it alone and waits for the logo.",
+     "means": "May have the routine.",
+     "next": "Next time, let the learner show it to somebody else."
+    },
+    {
+     "see": "Presses again after a few seconds.",
+     "means": "The wait feels long.",
+     "next": "Count together, and look for a light or listen for a hum."
+    },
+    {
+     "see": "Presses the button on the screen.",
+     "means": "Two buttons look alike.",
+     "next": "Follow the cable from the screen to the case together."
+    },
+    {
+     "see": "Presses the power button to turn it off.",
+     "means": "On many laptops one press only means sleep.",
+     "next": "Ask: \"Is it off, or asleep?\" Then go through the menu."
+    },
+    {
+     "see": "Cannot find the button.",
+     "means": "It hides at the edge, at the back or among the keys.",
+     "next": "Look for a circle with a short line at the top."
+    }
+   ],
+   "safety": "On a phone, do not press the power button many times quickly: five presses can call the emergency number. If a call starts by mistake, do not hang up; say it was an accident. Keep cords away from feet, and keep drinks away from the machine. The learner types their own password alone, and nobody says it aloud. A child uses only a machine and an account that a grown-up has allowed.",
+   "values": {
+    "open the Apple menu at the top left and choose Shut Down; a small window asks once more: click Shut Down there": "open the Apple menu at the top left and choose Shut Down. A small window asks once more: click Shut Down there",
+    "hold a volume button together with the side or top button; let go as soon as the sliders appear, since holding on can start a call to the emergency number; then drag the power-off slider, not the SOS one": "hold a volume button together with the side or top button. Let go as soon as the sliders appear, since holding on can start a call to the emergency number. Then drag the power-off slider, not the SOS one"
+   }
+  },
+  "help-on-the-phone": {
+   "title": "Help by phone",
+   "materials": "Nothing is needed.",
+   "setup": "You play a person on the phone, and the learner helps. Keep this secret, it is what is wrong: {cause}.",
+   "say": "Say only: \"Help! My computer does not work.\" When asked, tell what you see: {sees}. The learner asks questions until the cause is clear, then says what to do. Do exactly what is said, and no more. At the end ask: \"Which question helped most?\"",
+   "watch": [
+    {
+     "see": "Asks about lights, sounds and the plug before giving advice.",
+     "means": "May know the signs that matter.",
+     "next": "Next time change parts, and let the learner hide the cause."
+    },
+    {
+     "see": "Gives advice at once.",
+     "means": "May be guessing from their own experience.",
+     "next": "Say: \"I did that, and nothing changed. What else do you want to know?\""
+    },
+    {
+     "see": "Says to turn it off and on.",
+     "means": "Often good advice, but the cause is not found yet.",
+     "next": "Ask: \"How do I see whether it is on?\""
+    },
+    {
+     "see": "Asks for the password.",
+     "means": "The password is not needed for this.",
+     "next": "Say: \"I never tell my password, not even to a helper.\""
+    }
+   ],
+   "safety": "This is a game, and nobody real is called. A real stranger who calls about your computer is not a helper: hang up."
+  }
+ }
+}

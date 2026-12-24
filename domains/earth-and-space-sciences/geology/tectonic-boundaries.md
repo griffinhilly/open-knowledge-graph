@@ -26,63 +26,85 @@ status: validated
 # Tectonic Plate Boundaries
 
 ## Core Idea
-Three boundary types—divergent, convergent, and transform—describe all plate interactions and each produces a characteristic suite of geological features. At divergent boundaries, plates separate and new oceanic crust forms at mid-ocean ridges, or continents rift apart (e.g., East African Rift). At convergent boundaries, one plate subducts beneath another, producing deep ocean trenches, volcanic arcs, and mountain ranges; continent-continent collision creates the highest mountain belts (e.g., Himalayas). Transform boundaries, where plates slide horizontally past each other (e.g., San Andreas Fault), produce shallow earthquakes but little volcanism. The type of boundary depends on whether oceanic or continental lithosphere is involved, because oceanic lithosphere is denser and more prone to subduction.
+Plates move in three ways where they meet: apart (**divergent**), toward each other (**convergent**) or past each other (**transform**). Some edges are a mix. Where plates move apart, hot rock rises and new sea floor forms, as in the middle of the Atlantic, and on land a rift valley opens, as in East Africa. Where they push together with sea floor on one side, the heavier sea floor sinks below the other plate (**subduction**), with a deep trench, volcanoes and strong earthquakes. Where land pushes against land, neither sinks far, and high mountains rise, as in the Himalayas. Where plates slide past each other there are earthquakes but hardly any volcanoes, as at the San Andreas Fault. A plate can carry both land and sea floor.
 
 ## How It's Best Learned
-Case studies linking each boundary type to a real-world feature (Mid-Atlantic Ridge = divergent; Cascadia subduction zone = oceanic-continental convergent; Himalayan orogen = continent-continent convergent) prevent the three types from becoming abstract categories. Cross-sectional diagrams that show crust, lithospheric mantle, asthenosphere, and the direction of plate motion at each boundary are essential.
+1. Lay two towels side by side as plates. Push them together, pull them apart over a bright cloth, and slide one along the other. Say the three names.
+2. Put a strip of tape across the line, cut it there and slide. A fence at a fault looks like that.
+3. For each movement, write down: is new crust made? Does crust go down? Are there volcanoes, earthquakes, mountains or a trench?
+4. On a world map, guess for Japan, Iceland, Chile and Brazil: many earthquakes or few? Check with the USGS earthquake map.
+5. Measure ten years of movement of the Atlantic on the floor: 25 centimeters, at about 2 and a half centimeters a year.
+6. Say what the towels do not show: heat, melting, a plate sinking for hundreds of miles.
+
+An adult uses the scissors. Clear the floor, and do not run on the towels: they slip.
+
+Stuck? Ask only two things. How do they move? Is there sea floor on one side?
 
 ## Common Misconceptions
-- Subduction always involves oceanic lithosphere on at least one side; two continental plates cannot easily subduct because they are too buoyant.
-- Transform faults are not simply strike-slip faults; they are kinematically linked to ridge segments and terminate at triple junctions, not at random.
-- Mountain ranges do not require continental collision; volcanic arcs above subduction zones also build significant topography.
+- "The coast is the edge of the plate." Many plates carry land and sea floor, and the Atlantic coasts lie far from any edge.
+- "Plates float on a sea of lava." The rock below is hot and solid, and creeps slowly.
+- "When two land plates meet, one must go under." Both are too light to sink far, so mountains rise.
+- "All edges have volcanoes." Where plates slide past each other there are hardly any.
+- "All volcanoes are at edges." Hawaii's are not.
+- "Plates have stopped." They move a few centimeters a year, about as fast as fingernails grow.
 
 ## Questions
 
 ```yaml
-- question: "The Indian plate collides with the Eurasian plate. Both are continental lithosphere. What is the most likely geological outcome?"
+- question: "India pushes against Asia. Both are land. What do you find there?"
   type: multiple-choice
   options:
-    - "A massive mountain belt — neither plate subducts, so the crust crumples and thickens"
-    - "A deep ocean trench and volcanic arc as one plate subducts beneath the other"
-    - "A mid-ocean ridge where new oceanic crust is continuously produced"
-    - "A transform fault system with frequent shallow earthquakes but no volcanism"
-  answer: 0
-  explanation: "Continental lithosphere is made of granite, which is less dense than oceanic basalt. When two continental plates collide, neither is heavy enough to sink into the mantle — both are too buoyant to subduct. Instead, the collision crumples and thickens the crust, building high mountain ranges. The Himalayas formed exactly this way. Options B and D describe features of other boundary types; option C describes a divergent boundary."
+    - "A deep trench in the sea"
+    - "A new ocean"
+    - "Very high mountains"
+    - "A flat plain with no earthquakes"
+  answer: 2
+  explanation: "Land is too light to sink far. So the crust folds and gets thicker. This made the Himalayas, and they are still being pushed up."
 
-- question: "A geologist surveys a region and finds: a deep ocean trench offshore, a chain of active volcanoes on the adjacent continent, and frequent large earthquakes at depth. Which boundary type best explains all three features simultaneously?"
+- question: "You find a deep trench in the sea. On the land beside it stands a row of volcanoes. Strong earthquakes happen there. What are the plates doing?"
   type: multiple-choice
   options:
-    - "Convergent (oceanic plate subducting beneath continental plate)"
-    - "Divergent (plates pulling apart, new crust forming)"
-    - "Transform (plates sliding horizontally past each other)"
-    - "Convergent (two continental plates colliding)"
-  answer: 0
-  explanation: "All three features are diagnostic of oceanic-continental subduction. The trench forms where the denser oceanic plate dives beneath the continent. Volcanism inland is produced when water released from the descending slab lowers the mantle wedge's melting point. Deep earthquakes follow the subducting slab. Transform boundaries (C) produce shallow earthquakes but no volcanism or trenches. Continental collision (D) produces mountains but not ocean trenches or volcanic arcs."
+    - "They move apart"
+    - "Sea floor sinks under land"
+    - "They slide past each other"
+    - "Two lands push together"
+  answer: 1
+  explanation: "The heavier sea floor goes down under the land, and the trench is where it goes down. Deep below, water from it helps hot rock to melt, and that feeds the volcanoes. The plates stick and slip, which makes strong earthquakes. The Andes in South America are an example. Plates that slide past each other make no trench and hardly any volcanoes. Two lands that push together make high mountains."
 
-- question: "Transform boundaries produce frequent shallow earthquakes but little to no volcanism."
+- question: "Where two plates slide past each other, there are earthquakes but hardly any volcanoes."
   type: true-false
   answer: true
-  explanation: "At transform boundaries, plates slide horizontally past each other — no plate is created or destroyed, and no mantle material is brought to the surface. Without new magma reaching the surface, there is no mechanism for volcanism. The grinding motion does generate frequent earthquakes, but these are shallow because the motion occurs within the lithosphere rather than at depth. The San Andreas Fault is the classic example."
+  explanation: "The sides stick, then slip, and the ground shakes. Nothing opens and nothing sinks, and hardly any rock melts. Crust is neither made nor lost. The San Andreas Fault in California is an example."
 
-- question: "At any convergent boundary, one plate always subducts beneath the other, forming ocean trenches and volcanic arcs."
+- question: "When two plates push together, one always sinks deep down under the other."
   type: true-false
   answer: false
-  explanation: "Subduction requires at least one plate of dense oceanic lithosphere. When two continental plates converge, neither is dense enough to subduct — both are buoyant relative to the underlying mantle. Instead of subduction, the crust crumples upward into mountain belts. The Himalayas, Alps, and Appalachians all formed this way. Ocean trenches and volcanic arcs are produced only at convergent boundaries where oceanic lithosphere is involved."
+  explanation: "Sea floor is heavy enough to sink, but land is too light. When land meets land, neither sinks far. The crust folds and piles up. The Himalayas were made like that."
 
-- question: "Why can't two colliding continental plates easily subduct, and what happens to the crust instead?"
+- question: "Two plates with land push against each other. Why does neither sink deep down, and what happens instead?"
   type: short-answer
-  answer: "Continental lithosphere is composed mainly of granite, which is less dense than the mantle below. Because it is buoyant, it resists sinking into the denser mantle — unlike oceanic lithosphere (basalt), which is dense enough to subduct when it collides with lighter crust. When two continental plates collide, neither sinks; instead, the collision compresses and thickens the crust. Material that cannot go down is forced upward and sideways, building mountain ranges. This is why the highest mountain belts on Earth — the Himalayas, formed by India colliding with Eurasia — occur at continent-continent boundaries rather than subduction zones."
-  explanation: "This also explains why subduction always involves oceanic lithosphere on at least one side. The buoyancy contrast between oceanic and continental lithosphere is the underlying driver of which plate subducts and which rides over — the rule is not about which plate is 'on top' geographically, but about which is denser."
+  answer: "Land is too light to sink far. The crust folds, gets thicker and rises as high mountains, such as the Himalayas."
+  explanation: "Sea floor is made of heavier rock, so it can sink under another plate. That is why trenches are found where sea floor meets another plate, not where land meets land."
 ```
 
 ## Explainer
 
-Earth's outer shell is not a single unbroken surface — it is divided into roughly a dozen major plates of rigid lithosphere that float on the slowly flowing asthenosphere beneath. Everything interesting in plate tectonics happens where these plates meet. There are exactly three ways two plates can interact: they can move apart, push together, or slide past each other. These three interactions — **divergent**, **convergent**, and **transform** boundaries — account for the global distribution of earthquakes, volcanoes, and mountain belts.
+Earth has a hard outer shell. It is broken into big pieces that fit together. These pieces are called plates. They carry land and sea floor.
 
-At a **divergent boundary**, plates pull away from each other and hot mantle material wells up to fill the gap. Beneath the ocean this process builds **mid-ocean ridges** — the longest mountain chain on Earth, running over 65,000 km along the Atlantic, Pacific, and Indian ocean floors. As magma cools at the ridge crest, it solidifies into new oceanic crust, so divergent boundaries are literally where new Earth surface is born. When divergence occurs beneath a continent, it stretches and thins the crust, creating a **rift valley** like the East African Rift. If rifting continues long enough, the continent splits and a new ocean basin opens — this is how the Atlantic Ocean formed as Africa and South America separated.
+The rock under the plates is hot and softer, but it is still solid. It creeps very slowly. It is not a sea of lava.
 
-At a **convergent boundary**, plates collide, and what happens next depends on the type of lithosphere involved. Oceanic lithosphere is denser than continental lithosphere because it is made of basalt rather than granite. When oceanic crust meets continental crust, the denser oceanic plate dives beneath the lighter continental plate in a process called **subduction**. The descending slab generates deep ocean trenches at the surface and triggers volcanism inland as water released from the slab lowers the melting point of the overlying mantle wedge — this is what produces volcanic arcs like the Andes and the Cascades. When two oceanic plates converge, one still subducts, forming island arcs like Japan and the Marianas. But when two continental plates collide, neither is dense enough to subduct easily; instead, the crust crumples and thickens, pushing up massive mountain belts like the Himalayas, which formed when the Indian plate rammed into Eurasia.
+The place where two plates meet is called an edge, or a **boundary**. Many earthquakes and volcanoes are near edges. Plates can do three things there.
 
-At a **transform boundary**, plates slide horizontally past each other without creating or destroying lithosphere. The San Andreas Fault in California is the most famous example: the Pacific Plate moves northwest relative to the North American Plate at roughly 5 cm per year. Transform boundaries produce frequent shallow earthquakes as the plates grind past each other, but they lack the volcanism associated with divergent and convergent boundaries because no mantle material is being brought to the surface. In the ocean, transform faults connect offset segments of mid-ocean ridges, acting as the geometric connectors that allow the spreading system to work on a spherical Earth.
+They can move apart (**divergent**). In the middle of the Atlantic, melted rock comes up and hardens into new sea floor. This makes a long chain of mountains under the sea. On land, a valley opens, as in East Africa. If that goes on, a new sea may form there. The Red Sea began like that, and it is still getting wider.
 
-The key to classifying any boundary is asking two questions: what is the relative motion of the plates, and what type of lithosphere is on each side? Relative motion determines whether the boundary is divergent, convergent, or transform. Lithosphere type — oceanic versus continental — determines the specific geological features produced. This framework explains why subduction trenches, volcanic arcs, rift valleys, and strike-slip earthquake zones all occur in predictable locations rather than randomly across Earth's surface.
+They can push together (**convergent**). When sea floor meets land, the heavier sea floor sinks under the land. This is called subduction. It makes a deep trench, volcanoes and strong earthquakes, as along the Andes in South America. Where two sea floors meet, one sinks under the other, as at the Mariana Trench, the deepest place in the sea.
+
+When land meets land, both are too light to sink far. The crust folds and piles up into high mountains. The Himalayas rise where India pushes against Asia.
+
+They can slide past each other (**transform**). The plates stick and then slip. This makes earthquakes but hardly any volcanoes. Crust is neither made nor lost. The San Andreas Fault in California and the North Anatolian Fault in Turkey are like this.
+
+Not everything fits. Hawaii has volcanoes far from any edge. Its plate moves over a very hot place deep below.
+
+Plates move about as fast as your fingernails grow, a few centimeters a year. Some are faster and some are slower. Satellites (GPS) measure how far places on the plates move.
+
+Ask two things about any edge. How do the plates move? Is there sea floor on one side? This tells you where earthquakes are likely, but not when they will come.

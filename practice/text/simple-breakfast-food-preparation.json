@@ -1,0 +1,187 @@
+{
+ "title": "Making a simple breakfast",
+ "intro": "Your cook is learning to make breakfast from a few parts, with or without heat, and to tell by color, smell and thickness when it is ready.",
+ "errors": {
+  "forgets-the-current": {
+   "means": "Your cook may see only the bread.",
+   "next": "Say, \"A grown-up pulls the plug first, every time.\""
+  },
+  "goes-by-habit": {
+   "means": "Your cook may not have pictured the scene, or may be guessing.",
+   "next": "Ask, \"What would you see happening?\""
+  },
+  "looks-cool-is-cool": {
+   "means": "Food from the microwave shows little steam, so your cook may think it is cool.",
+   "next": "Say, \"Treat it like a pan.\""
+  },
+  "risks-raw-food": {
+   "means": "Your cook may trust smell or habit.",
+   "next": "Ask, \"How long was it warm? Is it cooked through?\""
+  },
+  "mixes-up-the-baby-rule": {
+   "means": "Your cook may not know the honey rule.",
+   "next": "Say, \"No honey before the first birthday, not even baked in.\""
+  },
+  "one-right-breakfast": {
+   "means": "Your cook has often heard that breakfast must be big, or must be now.",
+   "next": "Ask, \"When does Tim get hungry?\""
+  }
+ },
+ "tasks": {
+  "breakfast-sense": {
+   "title": "Breakfast sense",
+   "about": "This checks whether your cook can pick the sensible step in a breakfast scene."
+  },
+  "your-toast-number": {
+   "title": "Read the toast notes",
+   "materials": "Paper and a pencil.",
+   "setup": "A cook made toast three times and wrote notes, one number on the dial at a time. The bread was {bread}. It {tip}. Write the notes down: {notes}.",
+   "say": "Ask, \"Which number would you tell this cook to use for crisp toast that is not burnt? Why?\" The answer from the notes: {best}. Then ask, \"Why did the cook change the number by one step and not by three? Would it be the same number for other bread?\"",
+   "watch": [
+    {
+     "see": "Reads all three notes before choosing.",
+     "means": "Your child may see that a cook finds the number by testing.",
+     "next": "Ask, \"Which test would you do next?\""
+    },
+    {
+     "see": "Picks a number whose note says burnt or black.",
+     "means": "Your child may think more heat is better.",
+     "next": "Ask, \"What does the note for that number say?\""
+    },
+    {
+     "see": "Says it is the same number for every bread.",
+     "means": "That is a common idea.",
+     "next": "Read the notes on another bread and compare."
+    }
+   ],
+   "safety": "This is paper only. A grown-up works the toaster."
+  },
+  "oatmeal-as-you-like-it": {
+   "title": "Cold oats as you like them",
+   "materials": "Half a cup of rolled oats (about 45 g), a measuring cup, cold milk or a soy drink, a spoon, and a plastic box with a lid.",
+   "setup": "The goal is oats that are {style}. For a first try, use {water}. Nothing is heated. Stir, close the box and leave it in the refrigerator overnight.",
+   "say": "Ask, \"What does it look like now? What will it be like tomorrow?\" In the morning stir and look. Ask, \"What changed? Is it {style}? If not, what do you add or do?\"",
+   "watch": [
+    {
+     "see": "Waits until morning before adding more oats.",
+     "means": "Your child may know that oats go on soaking up milk.",
+     "next": "Ask, \"What would it be like after ten minutes only?\""
+    },
+    {
+     "see": "Adds a lot of milk at once.",
+     "means": "Your child wants it thinner in one go.",
+     "next": "Say, \"A spoonful, stir, look.\""
+    },
+    {
+     "see": "Likes it quite different from the goal.",
+     "means": "Taste is free.",
+     "next": "Say, \"Write down your own number.\""
+    }
+   ],
+   "safety": "Wash hands first. The box stays in the refrigerator until you eat, because milk needs the cold. No honey for a baby under 1 year. Check allergies: milk, nuts, soy, and oats may contain wheat. Whole nuts and dried fruit are choking foods for a child under 4."
+  },
+  "soft-heat-eggs": {
+   "title": "Orders for the egg cook",
+   "materials": "Seven slips of paper and a pencil.",
+   "setup": "Write one order on each slip: Crack the eggs into a bowl. Wash your hands with soap. Beat the eggs. Set the burner to medium-low. Push slowly from the edge to the middle. Take the pan off when nothing is runny or shiny. Turn the burner off. Mix the slips. The cook is a grown-up in a story.",
+   "say": "Say, \"The cook dropped the slips. Put them in order.\" The order above is one that works. Then say, \"The cook also has {extra}. Where does it go in?\" The answer: {when}. Ask, \"Why must nothing be runny? How do the eggs stay soft all the same?\" Raw egg can carry germs, and low heat and more time keep them soft.",
+   "watch": [
+    {
+     "see": "Puts hand washing right after the eggs are cracked.",
+     "means": "Your child may know that raw egg can carry germs.",
+     "next": "Ask, \"What else has touched raw egg?\""
+    },
+    {
+     "see": "Lets the cook stop while the eggs are runny.",
+     "means": "Many people like them like that.",
+     "next": "Say, \"With raw parts they can make people ill.\""
+    },
+    {
+     "see": "Forgets to have the burner turned off.",
+     "means": "The food looks like the end of the job.",
+     "next": "Ask, \"What is still hot when the eggs are on the plate?\""
+    }
+   ],
+   "safety": "This is paper only. A grown-up handles raw eggs and the stove."
+  },
+  "breakfast-with-a-limit": {
+   "title": "Breakfast with a limit",
+   "materials": "What is in the kitchen now, and a clock.",
+   "setup": "A grown-up is beside the cook and stays. The limit today is this: {limit}.",
+   "say": "Say, \"Make a breakfast with no heat that keeps to the limit: something that fills, something fresh. Supper food is allowed too.\" One idea: {idea}. Ask, \"How do you know that it keeps to the limit?\"",
+   "watch": [
+    {
+     "see": "Uses leftovers from yesterday.",
+     "means": "Your cook may be free of the idea of breakfast food.",
+     "next": "Ask, \"Were they in the cold in time?\""
+    },
+    {
+     "see": "Says it is not a real breakfast.",
+     "means": "Customs differ.",
+     "next": "Say, \"Many people eat soup, rice or fish in the morning.\""
+    },
+    {
+     "see": "Leaves out the fresh part.",
+     "means": "Perhaps there is none.",
+     "next": "Ask, \"What about frozen or canned fruit?\""
+    }
+   ],
+   "safety": "The guest is made up. For a real allergy, ask the person. Cut soft things with a table knife that has no teeth. A grown-up cuts anything firm. Small children eat sitting down, never while walking, because they can choke. For a child under 4, cut berries into small pieces. Make no remarks on how much anybody eats.",
+   "values": {
+    "yogurt, oats and a banana": "yogurt, oats and a banana",
+    "cereal, milk and berries": "cereal, milk and berries",
+    "bread with mashed banana, an orange; read the label on the bread": "bread with mashed banana and an orange, after reading the label on the bread",
+    "a roll, a banana, a closed drink; with cheese or yogurt it needs a cold pack": "a roll, a banana and a closed drink (cheese or yogurt would need a cold pack)"
+   }
+  },
+  "ready-the-night-before": {
+   "title": "Ready the night before",
+   "materials": "What you need for a breakfast with no heat, paper and a clock.",
+   "setup": "In the evening the cook sets out this: {set}. On another day nothing is set out.",
+   "say": "Ask, \"What may stand out all night, and what may not? Why?\" In the morning note how many minutes it takes. On the other day note it again. Ask, \"What changed? Is it worth it for you?\"",
+   "watch": [
+    {
+     "see": "Keeps milk, yogurt and cut fruit in the cold.",
+     "means": "Your cook may know what needs it.",
+     "next": "Ask, \"What else could be done in the evening?\""
+    },
+    {
+     "see": "There is no difference in minutes.",
+     "means": "That is also a result.",
+     "next": "Ask, \"Was it easier, even if not faster?\""
+    },
+    {
+     "see": "Forgets to set it out.",
+     "means": "Evenings are full.",
+     "next": "Ask, \"What could remind you?\""
+    }
+   ],
+   "safety": "Nothing that needs the cold stands out overnight: milk, yogurt, eggs, meat, cut fruit.",
+   "values": {
+    "bowl, spoon and the box of cereal on the table; milk stays in the refrigerator": "bowl, spoon and the box of cereal on the table, while the milk stays in the refrigerator",
+    "bread in its bag, plate and table knife on the table; butter stays in the refrigerator": "bread in its bag, plate and table knife on the table, while the butter stays in the refrigerator",
+    "oats measured into the bowl, spoon beside it; yogurt stays in the refrigerator": "oats measured into the bowl with a spoon beside it, while the yogurt stays in the refrigerator"
+   }
+  }
+ },
+ "lines": {
+  "morning.stuck": "What first? Tap one. Then tap the check mark.",
+  "morning.stuck.why": "A metal fork in a plugged-in toaster can give a deadly shock. Then the toaster cools before anyone takes the bread out.",
+  "morning.overflow": "What is likely? Tap one. Then tap the check mark.",
+  "morning.overflow.why": "Oats foam up while they cook, so they need a bowl twice as high.",
+  "morning.hotbowl": "How does it come out safely? Tap one. Then tap the check mark.",
+  "morning.hotbowl.why": "The bowl can be as hot as a pan, and thick oatmeal can still spit.",
+  "morning.egg": "What now? Tap one. Then tap the check mark.",
+  "morning.egg.why": "Eggs are cooked until nothing is runny, because raw egg can carry germs.",
+  "morning.baby": "What stays out of the baby's bowl? Tap one. Then tap the check mark.",
+  "morning.baby.why": "Honey can hold germs that make a baby under one year very ill. This counts for cooked food too.",
+  "morning.milk": "What now? Tap one. Then tap the check mark.",
+  "morning.milk.why": "Milk needs the cold. After a night outside it can make you ill, even when it smells fine.",
+  "morning.must": "What could Tim do? Tap one. Then tap the check mark.",
+  "morning.must.why": "Some people like to eat later. Food in the bag is ready when hunger comes, and coffee is not for children.",
+  "morning.cook": "Which breakfast works? Tap one. Then tap the check mark.",
+  "morning.cook.why": "Nothing in it has to be cooked.",
+  "morning.juice": "Where does it go? Tap one. Then tap the check mark.",
+  "morning.juice.why": "Once it is cut, germs can grow on it. It goes into the cold within 2 hours."
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "being-proud-of-yourself",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Always hot and angry\", \"A good feeling about something you did, and maybe a warm or tall one\", \"The same for everybody\", \"Something you must show to others\"]",
+   "new": "  options: [\"Always hot and angry\", \"A good feeling about something you did\", \"The same for everybody\", \"Something you must show to others\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

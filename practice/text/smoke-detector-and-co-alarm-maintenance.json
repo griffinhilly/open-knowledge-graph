@@ -1,0 +1,135 @@
+{
+ "title": "Smoke and carbon monoxide alarms",
+ "intro": "Your child is learning what each alarm sound means and how to get out. A grown-up presses the test button, changes batteries and climbs. Your child listens, writes dates and practices the way out.",
+ "errors": {
+  "too-calm": {
+   "means": "Your child may have heard many false alarms.",
+   "next": "Say, \"Loud beeps mean out first, questions outside.\""
+  },
+  "runs-from-a-chirp": {
+   "means": "That is fair, since the chirp is loud and strange.",
+   "next": "Say, \"One chirp now and then is the battery. Tell a grown-up today.\""
+  },
+  "silences-the-warning": {
+   "means": "Your child may see the warning as the problem.",
+   "next": "Ask, \"What was it trying to tell us?\""
+  },
+  "waits-too-long": {
+   "means": "Your child may not know how fast this gets worse.",
+   "next": "Ask, \"What is happening during each minute you wait?\""
+  },
+  "goes-by-the-look": {
+   "means": "Your child may think you can see heat, germs or danger.",
+   "next": "Ask, \"What can we not see here? How could we find out safely?\""
+  },
+  "stays-in-danger": {
+   "means": "Your child may not see yet who could get hurt.",
+   "next": "Ask, \"Who could get hurt here, and what moves them away from the danger?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Look at a picture together and ask what it does."
+  },
+  "skips-a-step": {
+   "means": "Your child may be in a hurry to see the result.",
+   "next": "Ask, \"What should be checked before the next step?\""
+  }
+ },
+ "tasks": {
+  "out-now-or-tell": {
+   "title": "Out now, or tell?",
+   "about": "This checks whether your child can tell an alarm for now from a job for today."
+  },
+  "alarm-sense": {
+   "title": "Alarm sense",
+   "about": "This checks whether your child can pick the right step and knows the reason."
+  },
+  "the-alarm-plan": {
+   "title": "The alarm plan",
+   "materials": "Paper, a pencil and a calendar.",
+   "setup": "Your child draws the rooms of your home at the table. You go round alone, press TEST on each alarm and read the date on its back. Tell everybody first that it is only a test. Then come back with what you found. Today look above all at {place}.",
+   "say": "\"Where do alarms belong?\" Your child marks the places on the plan. The rule: {rule}. Tell your child what each alarm did: beeped or silent, and its date. Your child writes it on the plan and decides: \"Which one needs care today?\" (Silent, older than 10 years, or past its date.) \"Did you hear the beeps in here with the door shut?\" \"What does the button not tell us?\" (Whether the alarm still notices smoke.) Mark the next month on the calendar.",
+   "watch": [
+    {
+     "see": "Finds a place with no alarm.",
+     "means": "Your child may use the plan and not only the list.",
+     "next": "Put an alarm on the shopping list today. Some fire departments give alarms away."
+    },
+    {
+     "see": "Asks what happens with the silent one.",
+     "means": "The battery is empty, or the alarm is dead.",
+     "next": "Say, \"I change the battery now. If it stays silent, we get a new alarm today.\""
+    },
+    {
+     "see": "Is frightened by the noise.",
+     "means": "It is made to be loud.",
+     "next": "Say when the next test comes, and let your child wait farther away."
+    },
+    {
+     "see": "Wants to press the button.",
+     "means": "That is a fair wish.",
+     "next": "Say, \"The button is my part. The plan is yours.\""
+    }
+   ],
+   "safety": "In a rented home the landlord may be the one to replace alarms, so ask today."
+  },
+  "two-ways-out": {
+   "title": "Two ways out",
+   "materials": "A drawing of your home with two ways out of each room and a meeting place.",
+   "setup": "Do this by day with the lights on, and go along with your child the whole time. Say, \"This is practice, there is no fire.\" The scene: {scene}. Call out three loud beeps yourself.",
+   "say": "Walk out together, take nothing, shut doors behind you and go to the meeting place. Then ask about the twist: \"What if {twist}?\" Answer: {answer}. A second way through a window is only pointed at, never used in practice. At the meeting place ask, \"Who counts us? Who calls 911, and what do they say?\" (The address, that there is a fire, and who is missing.) \"What stood in the way?\" Clear it today.",
+   "watch": [
+    {
+     "see": "Goes straight out and stays out.",
+     "means": "Your child may do it without thinking when it counts.",
+     "next": "Next time, take a different scene."
+    },
+    {
+     "see": "Goes back for a toy or a shoe.",
+     "means": "That is a strong wish.",
+     "next": "Say, \"Things stay. You are what we want.\""
+    },
+    {
+     "see": "Would crawl through the smoke first.",
+     "means": "Your child may have heard: get low and go.",
+     "next": "Say, \"Another way out comes first. Low under smoke only if that is the only way out.\""
+    },
+    {
+     "see": "Is afraid afterward.",
+     "means": "Fire is a big thought.",
+     "next": "Say, \"Alarms and practice are what keep us safe.\" End with something nice."
+    }
+   ],
+   "safety": "Smoke or fire: Everybody gets out at once, takes nothing and shuts doors behind them. Feel a shut door with the back of your hand. If it is hot or has smoke behind it, it stays shut: use another way out. If there is no other way out, stay behind the shut door, call 911 and signal at the window. Crawl low under smoke only if that is the only way out. Go to the meeting place, call 911 from outside and never go back in."
+  }
+ },
+ "lines": {
+  "beep": "What do you do? Tap one. Then tap the check mark.",
+  "beep.out": "This can mean fire or poison gas. Out first, questions outside.",
+  "beep.tell": "Nothing burns, and this alarm needs care. Without it the alarm may stay silent in a fire.",
+  "beep.co": "You cannot smell or see this gas, and it can kill before people feel ill.",
+  "beep.gas": "Gas can explode. Touch no switch, and use no phone inside.",
+  "alarm.toast": "What does the grown-up do with the alarm? Tap one. Then tap the check mark.",
+  "alarm.toast.why": "An alarm with no battery is silent in the next fire too.",
+  "alarm.unsure": "What does the family do? Tap one. Then tap the check mark.",
+  "alarm.unsure.why": "A fire grows fast. From outside you can still find out that it was nothing.",
+  "alarm.old": "Is it good? Tap one. Then tap the check mark.",
+  "alarm.old.why": "The button tests the horn. The part that notices smoke gets old. After 10 years a new one goes up.",
+  "alarm.cat": "What do you do? Tap one. Then tap the check mark.",
+  "alarm.cat.why": "Smoke can knock you out in a few breaths. Nobody goes back in.",
+  "alarm.hide": "Where do you go? Tap one. Then tap the check mark.",
+  "alarm.hide.why": "Firefighters look for people who hide, and that costs time.",
+  "alarm.door": "What do you do? Tap one. Then tap the check mark.",
+  "alarm.door.why": "Fire may be behind it, and a shut door holds back smoke. No other way out: stay behind the shut door, call 911, signal at the window.",
+  "alarm.one": "What is missing? Tap one. Then tap the check mark.",
+  "alarm.one.why": "Behind shut doors you may not hear it.",
+  "alarm.both": "What else does it need? Tap one. Then tap the check mark.",
+  "alarm.both.why": "Carbon monoxide is not smoke. It has no color and no smell.",
+  "alarm.wake": "What does that mean? Tap one. Then tap the check mark.",
+  "alarm.wake.why": "Most children sleep deeply. It is nobody's fault, and the plan must say who wakes you.",
+  "alarm.alone": "What do you do? Tap one. Then tap the check mark.",
+  "alarm.alone.why": "A fire grows fast, and a call from inside costs time. Call from outside, or let a neighbor call. Never go back in.",
+  "alarm.window": "What do you do? Tap one. Then tap the check mark.",
+  "alarm.window.why": "A shut door holds back smoke. At the window firefighters can see you, so wave a light cloth or a flashlight."
+ }
+}

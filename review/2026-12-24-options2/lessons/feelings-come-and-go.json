@@ -1,0 +1,11 @@
+{
+ "id": "feelings-come-and-go",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Something is wrong with you\", \"You are confused\", \"That happens to people, and it is ok\", \"You should only feel one feeling\"]",
+   "new": "  options: [\"Something is wrong with you\", \"You are confused\", \"That happens to people, and it is ok\", \"You should only ever feel one feeling\"]",
+   "why": "Question 3: the right option was clearly the longest."
+  }
+ ]
+}

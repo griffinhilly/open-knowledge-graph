@@ -1,0 +1,386 @@
+{
+ "topic": "lungs-and-breathing",
+ "understand": {
+  "mix": "air is a mix: about 78 parts in 100 nitrogen, 21 oxygen, 1 other gases",
+  "out": "breathed-out air is not all waste gas: about 78 nitrogen, 16 to 17 oxygen, 4 to 5 carbon dioxide, and it is damp",
+  "swap": "in the lungs oxygen goes into the blood and carbon dioxide comes out",
+  "fog": "fog on a mirror is water, not carbon dioxide",
+  "others": "many living things take in oxygen, but not all with lungs"
+ },
+ "can": {
+  "gas": {
+   "claim": "recognize",
+   "does": "tells oxygen, carbon dioxide and nitrogen apart by what they do"
+  },
+  "parts": {
+   "claim": "explain",
+   "does": "colors the shares of a breath in and a breath out and says what changed"
+  },
+  "fog": {
+   "claim": "explain",
+   "does": "finds out what breath leaves on a cold surface"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "mends a wrong sentence about breathing"
+  },
+  "elsewhere": {
+   "claim": "transfer",
+   "does": "works out how somebody gets oxygen in an unusual place"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "make three small cards, one for each gas, with two facts on each"
+  },
+  "oxygen-is-most": {
+   "looks": "says that oxygen is the biggest part of air",
+   "suggests": "oxygen is the gas people talk about",
+   "next": "look at the hundred squares: 78 for nitrogen, 21 for oxygen"
+  },
+  "breath-out-is-all-waste": {
+   "looks": "says carbon dioxide is the biggest part of the air we breathe out",
+   "suggests": "may have learned oxygen in, carbon dioxide out, as if everything were swapped",
+   "next": "color a hundred squares for a breath out: only 4 or 5 are carbon dioxide"
+  },
+  "mixes-waste-and-need": {
+   "looks": "mixes up oxygen and carbon dioxide",
+   "suggests": "may know both names and not yet which is which",
+   "next": "say: the body needs oxygen; carbon dioxide is what is left over"
+  }
+ },
+ "lines": {
+  "which-gas": "which gas is it?",
+  "which-gas.o": "this is oxygen, the gas our bodies need",
+  "which-gas.c": "this is carbon dioxide, a small part of the air, and a waste gas for us",
+  "which-gas.n": "this is nitrogen, the biggest part of the air | it goes in and out, and the body does not use it"
+ },
+ "tasks": [
+  {
+   "id": "which-gas",
+   "can": "gas",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "which-gas",
+    "groups": {
+     "o": "oxygen",
+     "c": "carbon dioxide",
+     "n": "nitrogen"
+    },
+    "items": [
+     {
+      "t": "Your body needs it to get energy from food",
+      "g": "o",
+      "e": {
+       "c": "mixes-waste-and-need"
+      }
+     },
+     {
+      "t": "It passes from the lungs into the blood",
+      "g": "o",
+      "e": {
+       "c": "mixes-waste-and-need"
+      }
+     },
+     {
+      "t": "About one fifth of the air",
+      "g": "o"
+     },
+     {
+      "t": "A candle flame goes out without it",
+      "g": "o",
+      "e": {
+       "c": "mixes-waste-and-need"
+      }
+     },
+     {
+      "t": "Plants give it off in sunlight",
+      "g": "o",
+      "e": {
+       "c": "mixes-waste-and-need"
+      }
+     },
+     {
+      "t": "Blood carries it to the lungs as waste",
+      "g": "c",
+      "e": {
+       "o": "mixes-waste-and-need"
+      }
+     },
+     {
+      "t": "Fresh air has much less of it than breath",
+      "g": "c",
+      "e": {
+       "o": "mixes-waste-and-need"
+      }
+     },
+     {
+      "t": "It makes the bubbles in soda",
+      "g": "c"
+     },
+     {
+      "t": "Plants take it in to make their food",
+      "g": "c",
+      "e": {
+       "o": "mixes-waste-and-need"
+      }
+     },
+     {
+      "t": "Your muscles make it when they work",
+      "g": "c",
+      "e": {
+       "o": "mixes-waste-and-need"
+      }
+     },
+     {
+      "t": "The biggest part of the air around you",
+      "g": "n",
+      "e": {
+       "o": "oxygen-is-most"
+      }
+     },
+     {
+      "t": "The biggest part of the air you breathe out",
+      "g": "n",
+      "e": {
+       "c": "breath-out-is-all-waste",
+       "o": "oxygen-is-most"
+      }
+     },
+     {
+      "t": "As much of it goes out as came in",
+      "g": "n"
+     },
+     {
+      "t": "About 78 parts in every 100 of air",
+      "g": "n",
+      "e": {
+       "o": "oxygen-is-most"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "hundred-squares",
+   "can": "parts",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "first": [
+      "your child draws a guess for both in light pencil",
+      "your child draws a guess for the breath out in light pencil; you color the breath in together"
+     ]
+    }
+   },
+   "materials": "squared paper, two blocks of 10 by 10 | four colors",
+   "setup": "one block is a breath in, one a breath out | {first}",
+   "ask": "ask before: how many squares of each gas do you think are in a breath out? | then color. in: 78 nitrogen, 21 oxygen, 1 other. out: 78 nitrogen, 17 oxygen, 4 carbon dioxide, 1 other | ask: what changed? what did not? | is it true that we breathe out only waste gas? | answer: about 4 squares change from oxygen to carbon dioxide; most of the air goes in and out as it was | the numbers are rounded, and the water in breath is left out",
+   "watch": [
+    {
+     "see": "says only a few squares change",
+     "means": "may let go of the idea that all the oxygen is used",
+     "next": "ask: so could two people share the air in a big room for a while? why should we still open a window?"
+    },
+    {
+     "see": "guessed that a breath out is nearly all carbon dioxide",
+     "means": "the most common idea, and many books sound like that",
+     "next": "look at the 17 squares of oxygen that are left"
+    },
+    {
+     "see": "counts do not add up to 100",
+     "means": "counting slip",
+     "next": "count in rows of ten"
+    },
+    {
+     "see": "asks where the carbon dioxide was in the first block",
+     "means": "sharp: it is there, far less than one square",
+     "next": "say: it hides in the one square of other gases"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-is-the-fog",
+   "can": "fog",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "order": [
+      "the cold one, then the warm one",
+      "the warm one, then the cold one"
+     ]
+    }
+   },
+   "materials": "two metal spoons, the same kind | a cup of cold water | a dry cloth or paper towel",
+   "setup": "put one spoon in cold water for two minutes, then dry it well | warm the other in your hands | breathe softly on the back of {order}",
+   "ask": "ask before: on which spoon will the fog stay longer? | after: wipe the fog with a dry finger or look very closely: what is it? | where did it come from? | answer: tiny drops of water; breath is damp, and the water turns to drops on something cold; it stays longer on the cold spoon | you cannot see carbon dioxide: it has no color",
+   "watch": [
+    {
+     "see": "says it is water from inside the body",
+     "means": "may see that breath carries water too",
+     "next": "ask: where else have you seen this? | a window in winter, a cold bottle"
+    },
+    {
+     "see": "says it is carbon dioxide, or smoke",
+     "means": "the breath out is known for that",
+     "next": "wipe it: is your finger damp?"
+    },
+    {
+     "see": "no fog, or the same on both",
+     "means": "the room is very warm and dry, or the spoons are too alike",
+     "next": "leave one spoon longer in cold water, dry it, breathe at once"
+    },
+    {
+     "see": "says the cold spoon was still wet",
+     "means": "a fair doubt",
+     "next": "dry it again, look, then breathe"
+    }
+   ],
+   "safety": "ordinary breaths, a few only; stop if dizzy | each person own spoons; wash them after | cold water only; wipe up drops"
+  },
+  {
+   "id": "mend-the-sentence",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sentence": "We breathe in oxygen and breathe out carbon dioxide",
+      "good": "we breathe in air and use some of its oxygen; the air we breathe out has less oxygen and more carbon dioxide"
+     },
+     {
+      "sentence": "When we run we breathe faster because we are hot",
+      "good": "we breathe faster because muscles use more oxygen and make more carbon dioxide"
+     },
+     {
+      "sentence": "Oxygen stays in the lungs",
+      "good": "oxygen passes into the blood, and the heart pumps it to the whole body"
+     },
+     {
+      "sentence": "If you forget to breathe, you stop",
+      "good": "the brain keeps breathing going by itself, also in sleep"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write this for child: \"{sentence}\"",
+   "ask": "ask: what is wrong or missing? change as few words as you can to make it true | how do you know? | one good answer: {good}",
+   "watch": [
+    {
+     "see": "changes it and gives a reason",
+     "means": "may be able to test a sentence against what they know",
+     "next": "child writes one for you to mend"
+    },
+    {
+     "see": "says it is just wrong",
+     "means": "sees it, needs words",
+     "next": "ask: which word would you cross out?"
+    },
+    {
+     "see": "thinks it is true",
+     "means": "it sounds like what people say",
+     "next": "look at the hundred squares or a page about lungs together"
+    },
+    {
+     "see": "mends it in another way that is also true",
+     "means": "as good as the one here",
+     "next": "say so"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "oxygen-far-from-home",
+   "can": "elsewhere",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a whale that swims in the sea",
+      "answer": "from the air: it has lungs and comes up to breathe through the blowhole; it cannot take oxygen from water as a fish does"
+     },
+     {
+      "who": "a trout in a stream",
+      "answer": "from the water: oxygen is dissolved in it and passes through the gills into the blood; out of the water the gills stick together"
+     },
+     {
+      "who": "an earthworm in the soil",
+      "answer": "from the air between bits of soil: oxygen passes through its damp skin; it has no lungs, and a dry skin does not work"
+     },
+     {
+      "who": "an astronaut outside a spaceship",
+      "answer": "from a tank in the suit; there is no air to breathe in space, and the suit must also take away the carbon dioxide"
+     },
+     {
+      "who": "a climber on a very high mountain",
+      "answer": "from the air, which is thinner up there: each breath brings less oxygen, so the climber breathes faster and goes slowly"
+     }
+    ]
+   },
+   "materials": "none | a book or a web page to check, with an adult",
+   "setup": "tell child about: {who}",
+   "ask": "ask: where does the oxygen come from? how does it get in? what would be a problem? | answer: {answer} | how could you check?",
+   "watch": [
+    {
+     "see": "follows the oxygen from outside to the blood",
+     "means": "may use the idea in a new place",
+     "next": "ask: who else lives in an odd place for breathing?"
+    },
+    {
+     "see": "says a fish breathes water",
+     "means": "half right",
+     "next": "say: it takes oxygen out of the water; the water goes out again"
+    },
+    {
+     "see": "says there is no air there",
+     "means": "may be so, or nearly",
+     "next": "ask: then where could the oxygen come from?"
+    },
+    {
+     "see": "asks to try it",
+     "means": "curious",
+     "next": "say: we only think about this one"
+    }
+   ],
+   "safety": "a thinking card: no breath holding, no water, nothing over a face"
+  }
+ ],
+ "left_out": {
+  "how the chest moves": "my-lungs-breathe",
+  "counting breaths after exercise": "my-heart-beats has the same test with the pulse",
+  "smoking, asthma": "other topics",
+  "how long can you hold your breath": "dangerous as a game"
+ },
+ "sources": [
+  "https://www.nhlbi.nih.gov/health/lungs/breathing-benefits",
+  "https://www.nhlbi.nih.gov/health/lungs/body-controls-breathing",
+  "https://med.libretexts.org (A Closer Look at the Air We Breathe, search summary: in 21 percent oxygen; out about 16 to 17 percent oxygen, about 4 percent carbon dioxide)",
+  "https://askdruniverse.wsu.edu/2021/02/26/mirrors-fog-breathe/ (search summary)"
+ ]
+}

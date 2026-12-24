@@ -1,0 +1,11 @@
+{
+ "id": "coins-and-their-values",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"A dime (10¢) is worth more than a nickel (5¢) even though a dime is physically smaller — coin size and coin value are not related\"",
+   "new": "    - \"A dime is worth more (10¢) than a nickel (5¢); size does not set value\"",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

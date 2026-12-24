@@ -1,0 +1,552 @@
+{
+ "topic": "levers",
+ "understand": {
+  "what": "a lever is a stiff bar that turns about a point, the fulcrum",
+  "trade": "what counts is the distance from the fulcrum: twice as far out, half the force and twice the way",
+  "two": "some levers gain force: crowbar, nutcracker, wheelbarrow; others lose force and gain reach and speed: tweezers, broom, fishing rod",
+  "balance": "it balances when weight times distance is equal on both sides",
+  "none": "no lever gives something for nothing",
+  "where": "the fulcrum need not be in the middle, and it may be at an end"
+ },
+ "can": {
+  "gain": {
+   "claim": "recognize",
+   "does": "says what a lever gains"
+  },
+  "think": {
+   "claim": "explain",
+   "does": "predicts what happens when a distance changes"
+  },
+  "balance": {
+   "claim": "produce",
+   "does": "balances unequal weights"
+  },
+  "lift": {
+   "claim": "explain",
+   "does": "feels how the place of the fulcrum changes the push"
+  },
+  "hunt": {
+   "claim": "transfer",
+   "does": "finds the parts of a lever in a tool"
+  }
+ },
+ "errors": {
+  "always-gains-force": {
+   "looks": "thinks every lever makes the work of the hand lighter",
+   "suggests": "books often show only the ones that do",
+   "next": "ask: what moves farther: your hand or the other end?"
+  },
+  "misses-the-gain": {
+   "looks": "does not see that the hand is farther from the turning point than the load",
+   "suggests": "the turning point can be hard to find",
+   "next": "ask: which point stays put while it moves?"
+  },
+  "near-is-easier": {
+   "looks": "thinks close to the fulcrum is easier",
+   "suggests": "close feels like more control",
+   "next": "push a door with a flat hand near its hinges, then at its other edge; no fingers in the gap"
+  },
+  "weight-only": {
+   "looks": "looks at the weights and not at the distances",
+   "suggests": "common up to the teens",
+   "next": "move one coin closer to the middle and watch"
+  },
+  "distance-only": {
+   "looks": "looks at the distances and not at the weights",
+   "suggests": "one thing at a time is easier",
+   "next": "ask: what if the far one is very light?"
+  },
+  "middle-only": {
+   "looks": "thinks the fulcrum must be in the middle",
+   "suggests": "seesaws look like that",
+   "next": "ask: where does a wheelbarrow turn?"
+  },
+  "force-from-nothing": {
+   "looks": "says the lever makes extra force or work for free",
+   "suggests": "it feels like it",
+   "next": "ask: how far did your hand go, how far the load?"
+  },
+  "wrong-way-round": {
+   "looks": "turns the rule round",
+   "suggests": "two things change at once",
+   "next": "say: farther out, less push"
+  }
+ },
+ "lines": {
+  "lev": "what do you gain with this lever?",
+  "lev.f": "your hand is farther from the turning point than the load is, so a small push does a hard job",
+  "lev.d": "the working end is farther from the turning point than your hand is, so it moves farther and faster, and your hand must push harder",
+  "lev.arm": "the muscle pulls close to the elbow and the apple is far out: the muscle pulls hard, and the hand moves far and fast",
+  "ful.close": "what changes for you?",
+  "ful.close.why": "your end is now longer compared with the end under the rock",
+  "ful.price": "what is the price?",
+  "ful.price.why": "less force always comes with more distance",
+  "ful.door": "where is it easier?",
+  "ful.door.why": "the hinges are the turning point: farther out, less push",
+  "ful.sixty": "how far from the middle must it go?",
+  "ful.sixty.why": "60 × 2 = 120, and 40 × 3 = 120",
+  "ful.equal": "what happens?",
+  "ful.equal.why": "equal weight, and the one farther out turns the board more",
+  "ful.far": "what happens?",
+  "ful.far.why": "10 × 5 = 50 and 50 × 1 = 50",
+  "ful.barrow": "where are they easier to lift?",
+  "ful.barrow.why": "the wheel is the turning point; the closer the load is to it, the less you lift",
+  "ful.branch": "where should the branch be?",
+  "ful.branch.why": "near the turning point the same squeeze gives far more force",
+  "ful.tweezers": "compared with your squeeze, how strong is the grip at the tips?",
+  "ful.tweezers.why": "you squeeze closer to the closed end than the tips are; that is good for small, soft things",
+  "ful.nut": "where is the turning point?",
+  "ful.nut.why": "the nut lies between the turning point and your hand",
+  "ful.double": "how much push do you need?",
+  "ful.double.why": "4 times as far out, a quarter of the force: 80 ÷ 4",
+  "ful.work": "what do you say?",
+  "ful.work.why": "small force times long way: the same work as lifting the car a little, and more with rubbing"
+ },
+ "tasks": [
+  {
+   "id": "force-or-reach",
+   "can": "gain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "lev",
+    "groups": {
+     "f": "force",
+     "d": "reach and speed"
+    },
+    "items": [
+     {
+      "t": "A claw hammer that pulls out a nail",
+      "g": "f",
+      "e": {
+       "d": "misses-the-gain"
+      }
+     },
+     {
+      "t": "A nutcracker",
+      "g": "f",
+      "e": {
+       "d": "misses-the-gain"
+      }
+     },
+     {
+      "t": "A wheelbarrow full of soil",
+      "g": "f",
+      "e": {
+       "d": "misses-the-gain"
+      }
+     },
+     {
+      "t": "A bottle opener",
+      "g": "f",
+      "e": {
+       "d": "misses-the-gain"
+      }
+     },
+     {
+      "t": "A crowbar that lifts a heavy crate",
+      "g": "f",
+      "e": {
+       "d": "misses-the-gain"
+      }
+     },
+     {
+      "t": "A garlic press",
+      "g": "f",
+      "e": {
+       "d": "misses-the-gain"
+      }
+     },
+     {
+      "t": "A screwdriver that pries open a paint can",
+      "g": "f",
+      "e": {
+       "d": "misses-the-gain"
+      }
+     },
+     {
+      "t": "A long wrench on a tight nut",
+      "g": "f",
+      "e": {
+       "d": "misses-the-gain"
+      }
+     },
+     {
+      "t": "Pliers that squeeze a wire",
+      "g": "f",
+      "e": {
+       "d": "misses-the-gain"
+      }
+     },
+     {
+      "t": "A hole punch for paper",
+      "g": "f",
+      "e": {
+       "d": "misses-the-gain"
+      }
+     },
+     {
+      "t": "Tweezers",
+      "g": "d",
+      "e": {
+       "f": "always-gains-force"
+      }
+     },
+     {
+      "t": "A broom",
+      "g": "d",
+      "e": {
+       "f": "always-gains-force"
+      }
+     },
+     {
+      "t": "A fishing rod that swings the hook up",
+      "g": "d",
+      "e": {
+       "f": "always-gains-force"
+      }
+     },
+     {
+      "t": "A baseball bat",
+      "g": "d",
+      "e": {
+       "f": "always-gains-force"
+      }
+     },
+     {
+      "t": "Tongs for salad",
+      "g": "d",
+      "e": {
+       "f": "always-gains-force"
+      }
+     },
+     {
+      "t": "Your arm, lifting an apple",
+      "g": "d",
+      "e": {
+       "f": "always-gains-force"
+      },
+      "w": "arm"
+     },
+     {
+      "t": "A hockey stick",
+      "g": "d",
+      "e": {
+       "f": "always-gains-force"
+      }
+     },
+     {
+      "t": "A pair of chopsticks",
+      "g": "d",
+      "e": {
+       "f": "always-gains-force"
+      }
+     },
+     {
+      "t": "A fly swatter",
+      "g": "d",
+      "e": {
+       "f": "always-gains-force"
+      }
+     },
+     {
+      "t": "A rake",
+      "g": "d",
+      "e": {
+       "f": "always-gains-force"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "move-the-middle",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "ful",
+    "items": [
+     {
+      "id": "close",
+      "show": "A long board lies over a stone. One end is under a heavy rock. You move the stone closer to the rock.",
+      "a": "Lifting gets easier.",
+      "no": {
+       "Lifting gets harder.": "near-is-easier",
+       "Nothing, since the rock is as heavy as before.": "weight-only"
+      }
+     },
+     {
+      "id": "price",
+      "show": "You lift a rock with a long lever, using a small push.",
+      "a": "Your hand must move farther than the rock.",
+      "no": {
+       "There is none.": "force-from-nothing",
+       "The rock must move farther than your hand.": "wrong-way-round"
+      }
+     },
+     {
+      "id": "door",
+      "show": "You push a heavy door open, first close to the hinges, then at the edge far from them.",
+      "a": "Far from the hinges",
+      "no": {
+       "Close to the hinges": "near-is-easier",
+       "It is the same everywhere": "weight-only"
+      }
+     },
+     {
+      "id": "sixty",
+      "show": "A 60 pound box sits 2 feet from the middle of a seesaw. A 40 pound box must balance it.",
+      "a": "3 feet",
+      "no": {
+       "2 feet": "weight-only",
+       "1 foot": "wrong-way-round"
+      }
+     },
+     {
+      "id": "equal",
+      "show": "Two bags of the same weight lie on a seesaw. One is 4 feet from the middle, the other 3 feet.",
+      "a": "The bag at 4 feet goes down.",
+      "no": {
+       "It balances, since the bags are equal.": "weight-only",
+       "The bag at 3 feet goes down.": "near-is-easier"
+      }
+     },
+     {
+      "id": "far",
+      "show": "A bag of 10 pounds lies 5 feet from the middle of a seesaw, a bag of 50 pounds 1 foot from the middle.",
+      "a": "They balance.",
+      "no": {
+       "The bag of 50 pounds goes down.": "weight-only",
+       "The bag of 10 pounds goes down, being so far out.": "distance-only"
+      }
+     },
+     {
+      "id": "barrow",
+      "show": "You load a wheelbarrow with bricks. You can pile them near the wheel or near the handles.",
+      "a": "Near the wheel",
+      "no": {
+       "Near the handles": "near-is-easier",
+       "It makes no difference": "weight-only"
+      }
+     },
+     {
+      "id": "branch",
+      "show": "A gardener cuts a thick branch with garden shears.",
+      "a": "Deep in, near the turning point",
+      "no": {
+       "At the very tips": "near-is-easier",
+       "Anywhere, as the blades are sharp": "weight-only"
+      }
+     },
+     {
+      "id": "tweezers",
+      "show": "You hold a tiny seed with tweezers.",
+      "a": "Weaker than your squeeze",
+      "no": {
+       "Stronger, as every lever adds force": "always-gains-force",
+       "Just as strong": "force-from-nothing"
+      }
+     },
+     {
+      "id": "nut",
+      "show": "In a nutcracker both arms are joined at one end.",
+      "a": "At the joined end",
+      "no": {
+       "In the middle, as in all levers": "middle-only",
+       "It has none": "middle-only"
+      }
+     },
+     {
+      "id": "double",
+      "show": "You push 4 times as far from the fulcrum as the load is. The load weighs 80. Leave out the weight of the bar.",
+      "a": "20",
+      "no": {
+       "320": "wrong-way-round",
+       "80": "force-from-nothing"
+      }
+     },
+     {
+      "id": "work",
+      "show": "Tom says: with a long enough lever I can lift a car and do no work.",
+      "a": "You push little, but very far.",
+      "no": {
+       "Right, levers do it for you.": "force-from-nothing",
+       "No lever could ever lift a car.": "weight-only"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "balance-the-coins",
+   "can": "balance",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "task": "2 coins at 2 marks from the middle on one side, 1 coin for the other side",
+      "ans": "1 coin at 4 marks"
+     },
+     {
+      "task": "2 coins at 3 marks from the middle on one side, 3 coins for the other side",
+      "ans": "3 coins at 2 marks"
+     },
+     {
+      "task": "3 coins at 1 mark from the middle on one side, 1 coin for the other side",
+      "ans": "1 coin at 3 marks"
+     },
+     {
+      "task": "4 coins at 2 marks from the middle on one side, 2 coins for the other side",
+      "ans": "2 coins at 4 marks"
+     }
+    ]
+   },
+   "materials": "a stiff ruler | a six-sided pencil, taped to the table with a flat side up | equal heavy coins, such as quarters | tape",
+   "setup": "lay the ruler across the pencil so that it balances; that line is the middle | {task}",
+   "ask": "say: make it balance. where do the coins go? | ask before you let go: what will it do? | use whole inches, or steps of 2 centimeters, as marks and count from the middle; the middle of each stack sits on its mark | answer: {ans} | ask: do you see a rule? can you guess the next one before you try? | child sets one for you",
+   "watch": [
+    {
+     "see": "uses both number of coins and distance",
+     "means": "has the rule of the lever",
+     "next": "ask: 6 coins at 1 mark: where could 2 coins go?"
+    },
+    {
+     "see": "puts equal numbers at equal places",
+     "means": "a safe way, and it works",
+     "next": "ask: can it balance with different numbers?"
+    },
+    {
+     "see": "moves the pencil under the ruler",
+     "means": "clever: then the ruler itself weighs more on one side",
+     "next": "say: that works too; now keep the pencil still"
+    },
+    {
+     "see": "it nearly balances and tips slowly",
+     "means": "a pencil is a narrow place to balance on",
+     "next": "near enough counts: which side is a tiny bit too heavy?"
+    }
+   ],
+   "safety": "coins: choking risk for a child under 3 or one who mouths things | press or let go gently: a ruler can throw things; faces away from above it"
+  },
+  {
+   "id": "one-finger-lift",
+   "can": "lift",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "first": "close to the books",
+      "second": "close to your finger"
+     },
+     {
+      "first": "close to your finger",
+      "second": "close to the books"
+     },
+     {
+      "first": "in the middle",
+      "second": "close to the books"
+     }
+    ]
+   },
+   "materials": "a stiff, strong wooden ruler or flat stick, not a plastic one | a thick marker | a book or two | tape",
+   "setup": "ruler over the marker, one end a little way under the edge of the books | marker {first}",
+   "ask": "say: lift the books with one finger; press slowly, and hold on until they are down again | ask before: what if the marker goes {second}? easier or harder? higher or not so high? | try | answer: with the marker near the books it is easy, and they rise only a little; far from the books it is hard, and they rise more | ask: what did you get, and what did you give for it?",
+   "watch": [
+    {
+     "see": "says easier but not so high",
+     "means": "sees both sides of the trade",
+     "next": "ask: where would you put it for a very heavy box?"
+    },
+    {
+     "see": "says only: easier here",
+     "means": "half of it",
+     "next": "lay a pencil upright beside the books: how high do they get each time?"
+    },
+    {
+     "see": "presses hard and the ruler bends",
+     "means": "not a stiff bar, or the marker too far from the books",
+     "next": "fewer books, a thicker stick"
+    }
+   ],
+   "safety": "press slowly, never hit the end: a ruler can fly up or break | keep faces away from above it, and fingers out from under the books"
+  },
+  {
+   "id": "find-the-fulcrum",
+   "can": "hunt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tool": "a pair of blunt scissors and thick paper",
+      "ans": "the screw in the middle; near the screw they gain force, at the tips reach"
+     },
+     {
+      "tool": "salad or kitchen tongs and a sponge",
+      "ans": "the closed end; the hand squeezes between it and the tips; they gain reach, not force"
+     },
+     {
+      "tool": "a stapler, closed and empty",
+      "ans": "the hinge at the back; the hand presses at the front end or near it, about above the place where the staple comes out, so it gains little or no force there"
+     },
+     {
+      "tool": "a broom",
+      "ans": "the upper hand, if it stays still; the lower hand pushes, and the brush travels farther: it gains reach"
+     }
+    ]
+   },
+   "materials": "{tool} | paper and pencil",
+   "setup": "you show how it is used, slowly, or child uses it on something soft",
+   "ask": "ask: which point stays put? that is the fulcrum | ask: where does the hand push? where does the work happen? | draw it with three marks | ask: which moves farther, hand or working end? so what does it gain? | answer: {ans}",
+   "watch": [
+    {
+     "see": "finds the point that stays put first",
+     "means": "a good way to start with any lever",
+     "next": "ask: could you hold it in another place? what would change?"
+    },
+    {
+     "see": "says the fulcrum is in the middle, because it always is",
+     "means": "goes by the seesaw",
+     "next": "move it slowly again and look for the spot that does not travel"
+    },
+    {
+     "see": "says it gains force, though the working end moves farther",
+     "means": "thinks all levers do",
+     "next": "ask: is it hard or easy for your hand?"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down; nothing sharp | fingers out of the hinge"
+  }
+ ],
+ "left_out": {
+  "the three classes by number": "the page names them; what a lever gains matters more",
+  "children on a seesaw": "no comparing of weights of people"
+ },
+ "sources": [
+  "https://teachersinstitute.yale.edu/curriculum/units/2012/4/12.04.02.x.html",
+  "https://www.education.vic.gov.au/school/teachers/teachingresources/discipline/science/continuum/Pages/simpmachines.aspx (summary only)"
+ ]
+}

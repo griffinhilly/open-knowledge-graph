@@ -1,0 +1,253 @@
+{
+ "topic": "art-cleanup-and-care-of-materials",
+ "understand": {
+  "why": "some things spoil if left: paint dries hard on a brush, playdough dries out in the air",
+  "how": "each job has its own way: rinse, shut, wipe, put back",
+  "home": "when a thing has a place, anyone can find it next time"
+ },
+ "can": {
+  "wash": {
+   "claim": "produce",
+   "does": "washes a tool and tests whether it is clean"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "tells or shows what being left open did, and uses that for another thing"
+  },
+  "place": {
+   "claim": "transfer",
+   "does": "chooses a place for each thing and finds it there later"
+  },
+  "pick": {
+   "claim": "transfer",
+   "does": "chooses a way to clean up a certain mess, tries it, changes it if it does not work"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "is-it-clean-yet",
+   "can": "wash",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tool": "a paintbrush",
+      "dry": "lay it flat, not standing on its bristles",
+      "how": "wiggle the bristles in the water and press them on the bottom of the bowl"
+     },
+     {
+      "tool": "a sponge used for painting",
+      "dry": "squeeze it out and stand it on its edge",
+      "how": "squeeze it under the water several times; a sponge holds a lot of paint, so a little color may keep coming"
+     },
+     {
+      "tool": "a jar lid used for printing",
+      "dry": "lean it against something",
+      "how": "rub it under the water with your fingers"
+     }
+    ]
+   },
+   "materials": "{tool} with washable paint still wet on it | a bowl with a little lukewarm water | an old white cloth or paper towel",
+   "setup": "bowl on a towel, at child height",
+   "ask": "say: this has paint on it. can you get it out? | if stuck, show: {how} | when child says it is done, ask: how can we find out if it is clean? | the test: press it on the white cloth. little or no color comes off = clean, even if the thing itself stays a bit stained | use a clean corner of the cloth each time, change the water when it is colored | then put it to dry: {dry}",
+   "watch": [
+    {
+     "see": "washes, tests, washes again",
+     "means": "uses the cloth to check",
+     "next": "ask: what else here needs a wash?"
+    },
+    {
+     "see": "dips it once and says done",
+     "means": "once may be enough, or paint may still be on it",
+     "next": "press it on the cloth together and look: color or no color?"
+    },
+    {
+     "see": "goes on playing in the water",
+     "means": "water is worth playing with",
+     "next": "let it run on a while; name the last rinse before it comes"
+    },
+    {
+     "see": "test shows color, child says it is clean",
+     "means": "may be tired of it, or may think one wash is enough",
+     "next": "one more rinse each, then stop"
+    }
+   ],
+   "safety": "stay beside child with any water, empty the bowl right after | lukewarm, never hot | wipe drips: wet floors are slippery | brush: no running with it | brush and sponge: not in the mouth, no biting off bits"
+  },
+  {
+   "id": "left-open-overnight",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "stuff": "playdough, two flat pieces as big as your palm",
+      "happens": "the open one has a dry skin or is hard right through; the shut one is still soft"
+     },
+     {
+      "stuff": "two wet scraps of cloth, spread out flat",
+      "happens": "the open one is dry or nearly dry; the shut one is still wet"
+     },
+     {
+      "stuff": "washable paint, a spoonful in each of two jar lids",
+      "happens": "the open one has a skin on top or has dried; the shut one is still wet"
+     }
+    ]
+   },
+   "materials": "{stuff} | a tub with a tight lid, big enough for one of them | a plate",
+   "setup": "put one in the tub and shut it | leave the other out on the plate | both out of reach until tomorrow",
+   "ask": "today ask: what do you think each one will be like tomorrow? | tomorrow: feel both. what happened? why? | adult note: {happens} | if they are still alike, leave them one more day | then ask: so what should we do with a marker when we stop drawing? | answer: cap pushed on firmly, because the ink dries out too",
+   "watch": [
+    {
+     "see": "tells or shows that the open one dried",
+     "means": "links drying to being left open",
+     "next": "ask what else at home has a lid, and why"
+    },
+    {
+     "see": "says how they differ, not why",
+     "means": "has seen the change; the cause can come later",
+     "next": "open and shut the lid together: which one was left out in the open?"
+    },
+    {
+     "see": "guessed wrong yesterday",
+     "means": "a guess is for finding out",
+     "next": "ask: what surprised you?"
+    },
+    {
+     "see": "has lost interest by the next day",
+     "means": "a day is a long wait",
+     "next": "feel them yourself and say what you notice"
+    }
+   ],
+   "safety": "small pieces: choking risk under 3 or if child mouths things | playdough: shop-bought, or homemade from a recipe that cooks the dough; never dough with raw flour | playdough and paint are not for eating, wash hands after feeling them | many playdoughs contain wheat: check for allergy | keep dough away from pets: the salt in it can make them ill"
+  },
+  {
+   "id": "where-does-it-live",
+   "can": "place",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "crayons and paper",
+      "when": "after making something together"
+     },
+     {
+      "things": "washable markers and scrap paper",
+      "when": "after making something together"
+     },
+     {
+      "things": "playdough and the tools used with it",
+      "when": "after making something together"
+     },
+     {
+      "things": "clean, dry brushes and closed paint pots",
+      "when": "the day after painting, once the washed brushes are dry"
+     }
+    ]
+   },
+   "materials": "{things} | two or three empty boxes or plastic tubs",
+   "setup": "{when} | everything on the table",
+   "ask": "ask: where should these live, so that we can find them next time? | child decides which go together | next time you make something, before any box is opened, ask: which box is the one we need?",
+   "watch": [
+    {
+     "see": "has own rule, such as by color or by favorite",
+     "means": "any rule works if it can be remembered",
+     "next": "ask child to tell you the rule, and use it yourself"
+    },
+    {
+     "see": "next time goes straight to the right box",
+     "means": "may remember the place; with two or three boxes one right pick can be luck",
+     "next": "add one new thing: where should this one live?"
+    },
+    {
+     "see": "next time looks everywhere",
+     "means": "the place may not be learned yet",
+     "next": "let child draw or stick a picture on each box"
+    },
+    {
+     "see": "walks off",
+     "means": "may be finished for today",
+     "next": "ask for one thing only, do the rest yourself"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | playdough goes in something with a lid, away from pets | scissors: adult puts these away, out of reach"
+  },
+  {
+   "id": "what-would-work",
+   "can": "pick",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mess": "a smear of washable paint on the table",
+      "works": "the damp cloth, before the paint dries"
+     },
+     {
+      "mess": "paper scraps on the floor",
+      "works": "hands, or the brush and dustpan"
+     },
+     {
+      "mess": "crumbs of playdough",
+      "works": "now: press a lump of the same dough on the crumbs, or pick them up by hand; later: let them dry, then the brush and dustpan; a wet cloth smears them"
+     },
+     {
+      "mess": "a puddle of clean water",
+      "works": "a dry cloth soaks up most; a damp one works if you wring it out"
+     }
+    ]
+   },
+   "materials": "a damp cloth | a dry cloth | a small brush and dustpan | for playdough crumbs, also a lump of the same dough",
+   "setup": "use a real mess of this kind when one turns up: {mess} | the three things side by side",
+   "ask": "ask: what could we use for this? | let child try own choice first | ask: did it work? | adult note: {works}. other ways can work too",
+   "watch": [
+    {
+     "see": "picks one that works",
+     "means": "may be thinking about what this mess is like",
+     "next": "ask: how did you know?"
+    },
+    {
+     "see": "picks one that does not work, then changes",
+     "means": "learning from what happened",
+     "next": "say what you saw: what stayed behind, what came away"
+    },
+    {
+     "see": "keeps on with one that does not work",
+     "means": "may enjoy the wiping",
+     "next": "after a while, put another one next to it and say nothing"
+    },
+    {
+     "see": "says I do not want to",
+     "means": "cleaning up is not always welcome",
+     "next": "offer a choice of two jobs, do the other yourself"
+    }
+   ],
+   "safety": "plain water only, no cleaning sprays | wipe wet floors dry | anything sharp or broken: adult only | wash hands after"
+  }
+ ],
+ "left_out": {
+  "a score for helping or for being tidy": "cleaning up is a shared routine, not a test of character",
+  "racing the clock": "rushing goes badly with water, scissors and paint pots",
+  "what each art tool can do": "covered by art materials"
+ }
+}

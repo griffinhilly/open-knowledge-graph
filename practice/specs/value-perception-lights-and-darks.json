@@ -1,0 +1,340 @@
+{
+ "topic": "value-perception-lights-and-darks",
+ "understand": {
+  "see": "value is how light or dark a place looks; you can see it apart from color and name",
+  "name": "a color name does not tell it: pale blue and navy are both blue; a vivid color need not be light",
+  "place": "one thing has many values: a white cup has a dark side, a black shoe a light spot",
+  "fooled": "the eye compares with the neighbors and thinks of the shadow; so two equal grays can look quite different",
+  "tools": "nearly shut eyes, two holes in a sheet, or a black-and-white photo help"
+ },
+ "can": {
+  "apart": {
+   "claim": "explain",
+   "does": "judges light and dark apart from hue, name and strength"
+  },
+  "holes": {
+   "claim": "recognize",
+   "does": "compares two spots without being fooled by what they belong to"
+  },
+  "inside": {
+   "claim": "transfer",
+   "does": "finds light spots on dark things and dark spots on light things"
+  },
+  "dim": {
+   "claim": "explain",
+   "does": "sees what is left when there is little light"
+  }
+ },
+ "errors": {
+  "goes-by-the-name": {
+   "looks": "goes by the name of the color or the thing",
+   "suggests": "may answer from what is known",
+   "next": "ask: if it were a gray photo, how gray would this place be?"
+  },
+  "vivid-means-light": {
+   "looks": "takes a strong color for a light one",
+   "suggests": "the word bright is used for both",
+   "next": "nearly shut your eyes: which one is closer to white?"
+  },
+  "fooled-by-the-shadow": {
+   "looks": "thinks that what looks darker is darker",
+   "suggests": "the eye counts in the neighbors",
+   "next": "cover all but the two spots"
+  },
+  "thinks-it-changed-its-color": {
+   "looks": "says the thing itself changed",
+   "suggests": "may take light for paint",
+   "next": "ask: what would it be at the window?"
+  },
+  "swaps-light-and-dark": {
+   "looks": "names the light one when asked for the dark one, or the other way round",
+   "suggests": "may have read the question the other way round",
+   "next": "ask: which one is closer to black? and which to white?"
+  }
+ },
+ "lines": {
+  "val.blues": "which one has the darker value?",
+  "val.blues.why": "the hue is blue in both, but navy is much closer to black",
+  "val.egg": "which one is lighter?",
+  "val.egg.why": "a strong color can still be fairly dark; in a gray photo the tomato is darker than the egg",
+  "val.marker": "which patch is darker?",
+  "val.marker.why": "pale gray is close to white; strong blue is not",
+  "val.cat": "what has made the spot light?",
+  "val.cat.why": "shiny black fur sends some light back, so the spot looks lighter; the fur stays black",
+  "val.cup": "how light is that side?",
+  "val.cup.why": "the paint is the same all around, but less light gets to that side",
+  "val.checker": "how do they look to most people?",
+  "val.checker.why": "the eye counts in the shadow and the neighbors; cover everything else and they match",
+  "val.reds": "which is darker in a gray photo?",
+  "val.reds.why": "a gray photo shows only light and dark, and there they are the same",
+  "val.sun": "which one sends more light to your eyes?",
+  "val.sun.why": "so much sunlight falls on the shoe that even the little it sends back is more",
+  "val.pink": "which one is lighter?",
+  "val.pink.why": "hue tells which color, value how light; pink is much closer to white"
+ },
+ "tasks": [
+  {
+   "id": "light-or-dark",
+   "can": "apart",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "val",
+    "items": [
+     {
+      "id": "blues",
+      "show": "One sock is navy blue. One sock is sky blue.",
+      "a": "The navy blue one",
+      "no": {
+       "Neither: both are blue": "goes-by-the-name",
+       "The sky blue one": "swaps-light-and-dark"
+      }
+     },
+     {
+      "id": "egg",
+      "show": "A ripe red tomato lies beside a white egg, in the same light.",
+      "a": "The white egg",
+      "no": {
+       "The tomato": "vivid-means-light",
+       "Neither of them": "goes-by-the-name"
+      }
+     },
+     {
+      "id": "marker",
+      "show": "One patch is made with a strong blue marker, one with a pale gray pencil.",
+      "a": "The blue one",
+      "no": {
+       "The gray one, because gray is dark": "goes-by-the-name",
+       "Neither": "goes-by-the-name"
+      }
+     },
+     {
+      "id": "cat",
+      "show": "A black cat lies in the sun. One spot on its back looks light gray.",
+      "a": "The sunshine on its shiny coat",
+      "no": {
+       "White hairs that grew there": "thinks-it-changed-its-color",
+       "Nothing: black is always black": "goes-by-the-name"
+      }
+     },
+     {
+      "id": "cup",
+      "show": "A white cup stands beside a lamp. You look at the side away from the lamp.",
+      "a": "Darker than the lit side",
+      "no": {
+       "White, like the rest": "goes-by-the-name",
+       "Lighter than the lit side": "swaps-light-and-dark"
+      }
+     },
+     {
+      "id": "checker",
+      "show": "In a famous picture of a checkerboard, a dark square in the light and a light square in the shadow are printed in the same gray.",
+      "a": "Quite different",
+      "no": {
+       "Exactly the same": "goes-by-the-name",
+       "Both black": "fooled-by-the-shadow"
+      }
+     },
+     {
+      "id": "reds",
+      "show": "Two reds are equally dark. One is vivid, the other is dull and grayish.",
+      "a": "Neither",
+      "no": {
+       "The dull one": "vivid-means-light",
+       "Nobody can tell: both are red": "goes-by-the-name"
+      }
+     },
+     {
+      "id": "sun",
+      "show": "A black shoe stands in bright sunshine. A white sheet hangs in a cellar that is nearly dark.",
+      "a": "The shoe in the sunshine",
+      "no": {
+       "The sheet: it is white": "goes-by-the-name",
+       "Both the same": "fooled-by-the-shadow"
+      }
+     },
+     {
+      "id": "pink",
+      "show": "Pink and dark red have the same hue.",
+      "a": "Pink",
+      "no": {
+       "Dark red": "swaps-light-and-dark",
+       "Neither: same hue, same value": "goes-by-the-name"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "two-holes",
+   "can": "holes",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a white sheet in the deep shade of a big standing book, by day",
+      "b": "a gray or colored thing close beside it, turned to the window",
+      "usual": "the colored thing in the window light comes out lighter, if the shade is deep"
+     },
+     {
+      "a": "a plain blue or red book, its cover turned half to the lamp and half to you, in a dim room",
+      "b": "a white box close beside it, seen from its shadow side",
+      "usual": "the two come much closer together than you thought"
+     },
+     {
+      "a": "a white page at the back of an open box that lies on its side, its opening toward you",
+      "b": "a piece of gray cardboard lying flat on the table beside the box, on the side where the lamp is",
+      "usual": "the gray cardboard comes out lighter"
+     }
+    ]
+   },
+   "materials": "a sheet of dark gray or black paper with two holes as big as a pea, two fingers apart | the things named here | only one light: a window by day, or one lamp in a dim room",
+   "setup": "place: {a}, and {b}, side by side, a hand apart, with the light from one side; stand about three steps back, where you see both",
+   "ask": "ask first, without the sheet: which one is lighter? | then hold the sheet at arm's length, one eye shut, and move until one spot shows in each hole | you must not know any more what they are | ask: which hole is lighter now? | usual finding: {usual}; it depends on the light, so any honest answer counts | take the sheet away and look again: does the first answer come back? | ask: what did the holes take away?",
+   "watch": [
+    {
+     "see": "is surprised that the answer changes",
+     "means": "has separated value from the thing",
+     "next": "ask: which one would you paint darker?"
+    },
+    {
+     "see": "still says white is lighter",
+     "means": "knows what it is",
+     "next": "move the sheet until no edge can be seen in the hole"
+    },
+    {
+     "see": "cannot get both into the holes",
+     "means": "the things are too far apart",
+     "next": "step back until both fit, or push the two things closer together"
+    },
+    {
+     "see": "the answer does not change",
+     "means": "the shade is not deep enough; the child has looked rightly",
+     "next": "turn off all other lights and make the shady one darker with a big book; then look again"
+    }
+   ],
+   "safety": "window closed or guarded, no climbing | never look at the sun | never through the holes at the sun or a lamp | a flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles | clear the floor in a dim room"
+  },
+  {
+   "id": "light-spot-dark-spot",
+   "can": "inside",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dark": "a shiny black shoe",
+      "light": "a white sock"
+     },
+     {
+      "dark": "a shiny dark blue plastic cup or lid",
+      "light": "a white paper cup"
+     },
+     {
+      "dark": "a black plastic lid or folder that shines",
+      "light": "a crumpled sheet of white paper"
+     }
+    ]
+   },
+   "materials": "{dark} | {light} | a lamp at the side or a window",
+   "setup": "dim the room, one light only, from one side; set both side by side; nothing that can break",
+   "ask": "bet: is there any spot on {dark} that is lighter than some spot on {light}? | your child looks for the lightest spot on the dark one and the darkest spot on the light one | nearly shut eyes help | point to both and compare | no such pair yet? move the lamp until the dark one glints, and look for the deepest fold or the inside of the white one | still none: also a true finding, then the light is too even | ask: so what does white mean, and what does light mean? | draw only these two spots in gray, side by side",
+   "watch": [
+    {
+     "see": "finds or makes such a pair",
+     "means": "knows that light decides too",
+     "next": "ask: where on your own sleeve is it darkest?"
+    },
+    {
+     "see": "says it cannot be",
+     "means": "goes by the names",
+     "next": "use a shiny dark thing and move the lamp until it glints"
+    },
+    {
+     "see": "finds the glint, but not the dark spot",
+     "means": "the white thing is lit from all sides",
+     "next": "look inside the cup or into a fold"
+    },
+    {
+     "see": "moves the lamp without being told",
+     "means": "experiments",
+     "next": "ask: what is your rule?"
+    }
+   ],
+   "safety": "a flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles | window closed or guarded, no climbing | never look at the sun"
+  },
+  {
+   "id": "when-the-light-goes",
+   "can": "dim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "set": "six socks or T-shirts in different colors"
+     },
+     {
+      "set": "six crayons in different colors, on a white sheet"
+     },
+     {
+      "set": "six books with different covers"
+     }
+    ]
+   },
+   "materials": "{set} | a room in the evening | a lamp that can be turned low, or a door that can be closed bit by bit",
+   "setup": "lay the six in a row; sit down beside them; clear the floor",
+   "ask": "ask: which color will be lost first when it gets dark? bet | make it darker step by step and wait two or three minutes each time | at each step: which colors can you still name? which things can you still tell apart? | when it is nearly dark: point to the lightest and the darkest one | lights on: check | usual finding: the names of colors get lost first, light and dark stay longer; reds often look very dark | ask: which of the six would you find first in a dark room? why?",
+   "watch": [
+    {
+     "see": "tells light from dark when the names are gone",
+     "means": "sees value alone",
+     "next": "ask: which two were the same in the dark?"
+    },
+    {
+     "see": "names the colors all the same",
+     "means": "remembers them",
+     "next": "mix the row in the dark and ask again"
+    },
+    {
+     "see": "does not like the dark",
+     "means": "that is all right",
+     "next": "stop at half dark; it works there too"
+    },
+    {
+     "see": "says white or light things show best",
+     "means": "a good use",
+     "next": "true in a dim room; light clothes do not make anybody safe on a road at night: a child goes there only with a grown-up"
+    }
+   ],
+   "safety": "nobody walks about in the dark; clear the floor first | no candles; no light into eyes | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "a row of things and a gray photo": "value-and-tone has the card",
+  "a ruler with five or nine grays": "value-and-tone; light-to-dark-value-scale",
+  "three tones for a scene": "compositional-sketching"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/formal_analysis.html",
+  "https://en.wikipedia.org/wiki/Checker_shadow_illusion",
+  "https://en.wikipedia.org/wiki/Relative_luminance",
+  "https://en.wikipedia.org/wiki/Purkinje_effect"
+ ]
+}

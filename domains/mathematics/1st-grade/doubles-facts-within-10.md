@@ -30,11 +30,22 @@ status: validated
 Doubles facts are equations where both addends are the same: 1+1, 2+2, 3+3, etc., up to 5+5. These facts appear frequently in problems and are often easier for students to remember because of their pattern. Doubles are a bridge to understanding even numbers and near-doubles.
 
 ## How It's Best Learned
-Use visual patterns like dominoes, dot cards, or ten-frames arranged in pairs. Sing doubles songs or use rhymes to help memorization.
+Your child holds up 3 fingers on each hand. Ask, "How many altogether?" Then try 1, 2, 4 and 5.
+
+Next, draw dots on both pages of a folded sheet, or lay two equal rows of blocks. Say it together: "4 and 4 is 8." Find doubles at home, such as 4 legs on each of two chairs. Then go backward: "There are 8 dots altogether, the same on both pages. How many on each?"
+
+With a rhyme or chant, ask for fingers or dots too: words can be said without the meaning.
+
+Every way that gives the right number is right. Counting all from one only takes more counting. Use no clock: a child who takes long may be working it out.
+
+If stuck, build the number twice, side by side, and count. If your child names one hand only, wiggle the fingers of both.
+
+Small objects, crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Keep to large blocks or socks. Use the pencil or crayon sitting down. No climbing on furniture, and keep knives and hot things out of reach.
 
 ## Common Misconceptions
-- Confusing doubles with near-doubles (e.g., thinking 3 + 4 is a 'double').
-- Not seeing the connection between doubles and even numbers.
+- Calls 3 and 4 a double because they are close. Lay two rows and ask, "Does each block have a partner?"
+- Takes double 4 to mean 4 and 2 more, and says 6. Make the same row again under the first.
+- Says 4 for 4 and 4, and may be telling one part only. Move a finger around both rows.
 
 ## Questions
 
@@ -57,7 +68,7 @@ Use visual patterns like dominoes, dot cards, or ten-frames arranged in pairs. S
     - "4 + 4 = 8"
     - "5 + 6 = 11"
   answer: 2
-  explanation: "A doubles fact requires both addends to be exactly the same number. Only 4 + 4 = 8 fits — both numbers added are 4. The other options (3+4, 2+3, 5+6) are near-doubles, where the addends differ by 1. Mixing up doubles and near-doubles is the most common misconception for this topic."
+  explanation: "A doubles fact requires both addends to be exactly the same number. Only 4 + 4 = 8 fits — both numbers added are 4. The other options (3+4, 2+3, 5+6) are near-doubles, where the addends differ by 1. Some children mix up doubles and near-doubles."
 
 - question: "3 + 4 is a doubles fact because both 3 and 4 are small numbers close together."
   type: true-false

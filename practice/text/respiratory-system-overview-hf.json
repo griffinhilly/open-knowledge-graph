@@ -1,0 +1,163 @@
+{
+ "title": "Lungs and breathing",
+ "intro": "Your child is learning the way air takes from the nose or mouth to tiny air sacs in the lungs, where oxygen goes into the blood and carbon dioxide comes out. Muscles make the chest bigger to let air in, and the brain sets the speed by itself.",
+ "errors": {
+  "thinks-lungs-are-empty-bags": {
+   "means": "A balloon is the usual picture.",
+   "next": "Ask, \"What would you see if you could look into a sponge?\""
+  },
+  "thinks-lungs-pull-themselves": {
+   "means": "It feels like that.",
+   "next": "With a hand on the belly, ask, \"What moves when you breathe in?\""
+  },
+  "swaps-all-the-air": {
+   "means": "Your child has learned it as a short rule.",
+   "next": "Say, \"Of a hundred parts, only four or five change.\""
+  },
+  "picks-an-odd-reason": {
+   "means": "Your child may not link the part and its job yet.",
+   "next": "Ask, \"What would go wrong without this part?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may be starting from the end, or may have read the question the other way round.",
+   "next": "Ask, \"Where does the question begin?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the steps and not yet what leads to what. With three steps this can also be a guess.",
+   "next": "Draw the way on paper and follow it with a finger."
+  }
+ },
+ "tasks": {
+  "way-of-the-air": {
+   "title": "The way of the air",
+   "about": "This checks whether your child can put the way of the air in order."
+  },
+  "built-for-its-job": {
+   "title": "Built for its job",
+   "about": "This checks whether your child can give the reason for how a part is built."
+  },
+  "one-big-or-many-small": {
+   "title": "One big or many small?",
+   "materials": "You need {need}. Also paper and a pencil.",
+   "setup": "Build one block out of the cubes, {build}. This is one big air sac.",
+   "say": "Ask, \"How many small squares can you touch on the outside, the bottom too? Count them.\" Now pull the cubes apart. Ask, \"How many squares can air touch now? Work it out. Each cube has 6.\" The answer: {answer}. Ask, \"It is the same stuff, just in small pieces. What does that have to do with lungs?\" Oxygen gets into the blood through the walls of the air sacs. Many small sacs have much more wall in the same space.",
+   "watch": [
+    {
+     "see": "Explains it with the wall that air can touch.",
+     "means": "Your child may see why lungs are not two bags.",
+     "next": "Ask, \"Where else is a lot of surface useful?\" Some answers: a towel with loops, the roots of a plant."
+    },
+    {
+     "see": "Counts only what is in sight.",
+     "means": "Your child forgets the back and the bottom.",
+     "next": "Turn the block round and tick off each side."
+    },
+    {
+     "see": "Says there is more stuff now.",
+     "means": "Your child mixes up amount and surface.",
+     "next": "Ask, \"Did we add a cube?\""
+    },
+    {
+     "see": "Says the big one is bigger, so it takes in more.",
+     "means": "Your child goes by size.",
+     "next": "Ask, \"Where can the oxygen get through, in the middle or at the wall?\""
+    }
+   ],
+   "safety": "Small cubes and dice are a choking risk for a child under 3 or one who mouths things. Count them back into the box."
+  },
+  "breaths-before-and-after": {
+   "title": "Breaths before and after",
+   "materials": "A clock that shows seconds, paper and a pencil.",
+   "setup": "One of you moves and the other counts. The move: {move}. The one who counts watches the shoulders or the belly from the side. Do not say when the counting starts, since we breathe differently when we think of it. One breath is in and out.",
+   "say": "First ask, \"Guess: more breaths after moving, or fewer? About how many?\" Count for 30 seconds at rest and double it. Then do the move at an easy pace for one minute. Count again at once, and again after two minutes. Ask, \"What has changed? Why? What stops you from breathing fast for ever?\" Working muscles need more oxygen and make more carbon dioxide. The brain notices and speeds breathing up. After a rest it slows down again.",
+   "watch": [
+    {
+     "see": "Links the numbers with what the muscles need.",
+     "means": "Your child may understand what breathing faster is for.",
+     "next": "Ask, \"How could we make it a fairer test?\""
+    },
+    {
+     "see": "Gets numbers that hardly differ.",
+     "means": "An easy move may be too easy, or the count came late.",
+     "next": "Count straight after stopping."
+    },
+    {
+     "see": "Wants to know what is normal.",
+     "means": "Your child may worry about the number.",
+     "next": "Say, \"It differs a lot with age and from person to person, and children breathe faster than grown-ups. This is a counting job, not a health check.\""
+    },
+    {
+     "see": "Breathes on purpose while being counted.",
+     "means": "Your child knows about it now.",
+     "next": "Count while your child looks at a picture book."
+    },
+    {
+     "see": "Wheezes or struggles for air, or has lips that look blue or gray with no crying fit just before.",
+     "means": "This is an illness rather than a feeling.",
+     "next": "Call 911 or your emergency number now for any of these: struggling for each breath; a very tight wheeze; barely able to speak or cry; blue or gray lips or face; hard to wake, passed out or stopped breathing; may have choked on something; or it began suddenly after a sting, a medicine or a food. Go to the emergency room now if the wheeze is loud, the ribs pull in with each breath, or it gets worse. For any other wheeze, call your child's doctor now. Use the medicine plan if your child has one."
+    }
+   ],
+   "safety": "Clear the floor, and wear no socks on a slippery floor. Keep an easy pace, so your child can still talk in sentences. A sitting version counts just as much. Stop if your child is dizzy, unwell, very short of breath or anything hurts. If a doctor has set limits, follow that plan. If there is chest pain while moving, or your child's heart races at rest, stop and call the doctor now. If your child passes out while moving or struggles for each breath, call 911. There is no holding of the breath and no contest.",
+   "values": {
+    "march on the spot": "march in place"
+   }
+  },
+  "good-model-bad-model": {
+   "title": "Good model, bad model",
+   "materials": "You need {need}.",
+   "setup": "Say, \"People use things to show how lungs work. Today: {model}.\"",
+   "say": "Ask, \"What does it show well? What is wrong with it?\" Then ask, \"What would you change or add, so that it is a bit less wrong?\" Good: {good}. Wrong: {bad}.",
+   "watch": [
+    {
+     "see": "Finds something good and something wrong.",
+     "means": "Your child may use a model with open eyes.",
+     "next": "Ask, \"Which two models together would tell the most?\""
+    },
+    {
+     "see": "Says it is right, as it is in a book.",
+     "means": "Your child trusts pictures.",
+     "next": "Ask, \"Is there a sponge or a tree inside you?\""
+    },
+    {
+     "see": "Says it is useless.",
+     "means": "Your child sees only the mistakes.",
+     "next": "Ask, \"What did you understand better because of it?\""
+    },
+    {
+     "see": "Asks what a real lung looks like.",
+     "means": "That is a good question.",
+     "next": "Look together at a picture on the page of a health service."
+    }
+   ],
+   "safety": "Only talk and draw. No balloon is needed, and balloons are a choking danger for children under 8.",
+   "values": {
+    "paper, pencil": "paper and a pencil",
+    "paper, pencil; a bunch of grapes if you have one; for a child under 4 cut each grape lengthwise into quarters before anyone eats": "paper and a pencil, and a bunch of grapes if you have one. For a child under 4, cut each grape lengthwise into quarters"
+   }
+  }
+ },
+ "lines": {
+  "airin": "Air is on its way in. Put the places in order, from the outside to the deepest place. Tap them in order. Then tap the check mark.",
+  "airin.why": "Air goes through the nose, the throat, the windpipe, two big branches and thin branches to the air sacs. From there oxygen goes into the blood.",
+  "airout": "Carbon dioxide is on its way out. Put the places in order, beginning in a leg muscle. Tap them in order. Then tap the check mark.",
+  "airout.why": "It goes from the muscle into the blood, then to the air sacs, the branches and the windpipe, and out through the nose or mouth.",
+  "lung.sacs": "What is that good for? Tap one. Then tap the check mark.",
+  "lung.sacs.why": "Many small sacs have far more wall than two big bags. Through that wall oxygen gets into the blood.",
+  "lung.rings": "Why? Tap one. Then tap the check mark.",
+  "lung.rings.why": "A soft tube could fall flat when air is drawn in. Food goes down another tube behind it.",
+  "lung.work": "What makes the room for the air? Tap one. Then tap the check mark.",
+  "lung.work.why": "The diaphragm moves down and muscles between the ribs lift them. The chest gets bigger, and air flows in.",
+  "lung.out": "What makes the air leave? Tap one. Then tap the check mark.",
+  "lung.out.why": "The muscles let go, and the stretched lungs shrink back like a rubber band.",
+  "lung.left": "What about the air you breathe out? Tap one. Then tap the check mark.",
+  "lung.left.why": "Air going in has about 21 parts oxygen in a hundred, and air coming out about 16 or 17. Most of the air is nitrogen, which goes in and out.",
+  "lung.run": "Why not stop at once? Tap one. Then tap the check mark.",
+  "lung.run.why": "Muscles have used a lot of oxygen and made much carbon dioxide. Fast breathing goes on until that is put right.",
+  "lung.nose": "What does the nose do to it? Tap one. Then tap the check mark.",
+  "lung.nose.why": "Hairs and mucus catch dust and germs, and the air gets warm and damp.",
+  "lung.sleep": "Who sees to it that you breathe? Tap one. Then tap the check mark.",
+  "lung.sleep.why": "A part of the brain sends the signal day and night.",
+  "lung.cough": "What is the cough for? Tap one. Then tap the check mark.",
+  "lung.cough.why": "A cough is a strong push of air. Somebody who cannot cough, talk or breathe is choking. Shout for a grown-up and call the emergency number at once."
+ }
+}

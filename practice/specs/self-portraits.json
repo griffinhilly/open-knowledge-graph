@@ -1,0 +1,267 @@
+{
+ "topic": "self-portraits",
+ "understand": {
+  "who": "a self-portrait is a picture you make of yourself, in any way",
+  "look": "looking closely at one part shows things you had not noticed",
+  "not-photo": "it need not look like you; you choose what goes in",
+  "change": "you change, and so do your pictures of yourself"
+ },
+ "can": {
+  "look": {
+   "claim": "explain",
+   "does": "looks at one part of own face and says or shows what it is like"
+  },
+  "notice": {
+   "claim": "explain",
+   "does": "compares a drawn face with a real one and finds what was left out"
+  },
+  "choose": {
+   "claim": "produce",
+   "does": "makes a picture of self and chooses what goes in"
+  },
+  "color": {
+   "claim": "explain",
+   "does": "finds colors that are close to own hand"
+  },
+  "change": {
+   "claim": "explain",
+   "does": "says what is different in two pictures of self"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "look-at-one-part",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "part": [
+      "eyes",
+      "ears",
+      "eyebrows",
+      "lips"
+     ]
+    }
+   },
+   "materials": "a mirror, or the front camera of a phone | paper and crayons, if wanted",
+   "setup": "side by side, both looking in",
+   "ask": "say: let us look only at our {part} | ask: what do you see? what is it like? | say what you see in your own, too | then: do you want to draw just that?",
+   "watch": [
+    {
+     "see": "tells or shows something about it",
+     "means": "may be looking closely",
+     "next": "ask: is the other side the same?"
+    },
+    {
+     "see": "pulls faces",
+     "means": "faces are fun to move",
+     "next": "pull some too; then go back to looking"
+    },
+    {
+     "see": "draws a whole face as usual",
+     "means": "may be drawing what they know, as many people do",
+     "next": "fine; ask: where are your {part} in it?"
+    },
+    {
+     "see": "does not want to look",
+     "means": "some people do not like mirrors",
+     "next": "look at hands, or at your face"
+    }
+   ],
+   "safety": "glass mirror: fixed to a wall, or held by you | crayon bits and marker caps: choking risk under 3 or if child mouths things | no words about pretty, big or small noses, or weight"
+  },
+  {
+   "id": "what-did-i-leave-out",
+   "can": "notice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "part": [
+      "the ears",
+      "the hair, or whatever covers your head",
+      "the eyebrows",
+      "the neck"
+     ]
+    }
+   },
+   "materials": "paper and a crayon",
+   "setup": "you sit where child can see your face well | draw your own face, quick and simple, but leave out {part}",
+   "ask": "say: this is me | ask: what did I leave out? | child looks at you and at the drawing | answer: {part}; anything else you left out counts too | ask: where does it go? child may draw it in | say: I could also leave it like that, it is still me",
+   "watch": [
+    {
+     "see": "looks back and forth and finds it",
+     "means": "may be comparing part by part",
+     "next": "leave out something smaller next time"
+    },
+    {
+     "see": "finds something else you left out",
+     "means": "just as right",
+     "next": "say: true; add that too"
+    },
+    {
+     "see": "says it does not look like you",
+     "means": "also true",
+     "next": "ask: what would make it more like me? then do what they say"
+    },
+    {
+     "see": "sees nothing missing",
+     "means": "the drawing may be enough of a face for them",
+     "next": "cover that part of yourself with a hand, then take it away"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "me-without-a-face",
+   "can": "choose",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "stuff": [
+      "paper and crayons",
+      "things from around the room that are safe to carry",
+      "pictures torn from old magazines and food packets"
+     ],
+     "start": [
+      "what belongs in it?",
+      "what do you like to do?",
+      "what would tell people it is you?"
+     ]
+    }
+   },
+   "materials": "{stuff}",
+   "setup": "a big sheet or a clear place on the floor",
+   "ask": "say: this picture is about you, and it needs no face. {start} | wait | then: do you want to tell me about it?",
+   "watch": [
+    {
+     "see": "chooses things and tells why",
+     "means": "a picture of what matters to them",
+     "next": "ask: what would you put in the middle?"
+    },
+    {
+     "see": "draws a face anyway",
+     "means": "their picture, their choice",
+     "next": "fine; say what you see"
+    },
+    {
+     "see": "asks what to put in",
+     "means": "the choice is wide",
+     "next": "ask: what do your hands like to do?"
+    },
+    {
+     "see": "puts in someone else",
+     "means": "other people can be part of who we are",
+     "next": "ask: where are you in it?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | small pieces: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "close-to-my-hand",
+   "can": "color",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "stuff": [
+      "crayons, mostly browns, pinks, tans and yellows",
+      "brown, red, yellow, blue and white washable paint, and a plate to mix on",
+      "bits of cardboard, paper bag, cloth and magazine"
+     ]
+    }
+   },
+   "materials": "{stuff} | paper",
+   "setup": "lay both your hands and child's hands on the table, backs up | daylight if you can",
+   "ask": "say: skin has lots of colors in it. can we find one close to the back of your hand? | hold each one beside the hand | ask: is this one lighter, darker, or close? | do the same for yours | answer: any that you both think is close; there may be no exact one | every skin color is a good one to have",
+   "watch": [
+    {
+     "see": "holds things side by side and chooses",
+     "means": "may be comparing with care",
+     "next": "ask: is your palm the same color as the back?"
+    },
+    {
+     "see": "chooses a favorite color instead",
+     "means": "liking and matching are different, both fine",
+     "next": "say: a blue you is allowed; now which is closest?"
+    },
+    {
+     "see": "says skin color is the name of one crayon",
+     "means": "some people call one color that",
+     "next": "say: skin comes in many colors; look at our two hands"
+    },
+    {
+     "see": "says they do not like their color, or wish for another",
+     "means": "a remark to take seriously",
+     "next": "stay calm, ask what made them think of it, say that you like them as they are; tell them people sometimes say unfair things about skin"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | washable, child-safe paint, not for eating | keep hands away from eyes until washed | cuts or sore skin: wait until healed | wash hands after | stay close to any bowl of water, empty it after | hold things beside the hand, do not rub them on skin; put a mixed color on paper first"
+  },
+  {
+   "id": "me-then-and-me-now",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "pair": [
+      "one from before and one from today",
+      "one made with a mirror and one made without"
+     ]
+    }
+   },
+   "materials": "two pictures child made of self at different times: {pair}",
+   "setup": "side by side, on the floor or a table | only child's own pictures, nobody else's",
+   "ask": "ask: what is different? | then: what did you put in both times? | then: what would you put in today? | no word on which is better",
+   "watch": [
+    {
+     "see": "finds differences and tells about them",
+     "means": "may be looking at own work with interest",
+     "next": "keep both, with dates; make another when they like"
+    },
+    {
+     "see": "says the old one is bad or babyish",
+     "means": "sees that something has changed",
+     "next": "say: that is how you did it then; look at this line"
+    },
+    {
+     "see": "does not remember making it",
+     "means": "a long time ago for a small child",
+     "next": "tell a little about that day"
+    },
+    {
+     "see": "wants to draw on the old one",
+     "means": "it is theirs",
+     "next": "take a photo first, then let them"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "any score, or a count of parts": "there is no correct self-portrait, and drawing is not a test of the child",
+  "a drawing that looks like child": "not the aim",
+  "how a feeling looks in a face": "covered by making-faces",
+  "drawing round the whole body": "needs a very big sheet; fine if you have one",
+  "a screen task": "the looking and choosing are the point"
+ }
+}

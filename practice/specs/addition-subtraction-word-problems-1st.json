@@ -1,0 +1,372 @@
+{
+ "topic": "addition-subtraction-word-problems-1st",
+ "understand": {
+  "happens": "a story tells of joining, taking away, putting together or comparing; the sum comes from what happens, not from one word",
+  "gap": "the number that is not known can be at the start, in the middle or at the end",
+  "role": "before working it out one can tell if the answer is the whole, a part or a difference"
+ },
+ "can": {
+  "act": {
+   "claim": "produce",
+   "does": "plays a story with blocks and finds the number, wherever it is missing"
+  },
+  "match": {
+   "claim": "produce",
+   "does": "compares two groups by pairing, and lays out a group that is so many more or fewer"
+  },
+  "before": {
+   "claim": "explain",
+   "does": "tells what is looked for, and if it is the whole, a part or a difference, before hearing any number"
+  },
+  "hear": {
+   "claim": "recognize",
+   "does": "hears a story and picks the number that is missing"
+  }
+ },
+ "errors": {
+  "follows-the-word": {
+   "looks": "picks the answer of the other sum in a story where a word such as more or left points the wrong way",
+   "suggests": "may go by one word and not by the story",
+   "next": "play the story with blocks, and ask what is not known yet"
+  },
+  "other-way-round": {
+   "looks": "picks the answer of the other sum",
+   "suggests": "may not have followed what happens in the story, or may just have picked a sum",
+   "next": "tell the story again slowly, and ask: do we want all of them, only a part, or how many more or fewer one has?"
+  },
+  "repeats-a-number": {
+   "looks": "picks a number heard in the story",
+   "suggests": "may not have caught the question",
+   "next": "ask only the question again, and let the child say it back"
+  },
+  "one-off": {
+   "looks": "picks the number one too big or one too small",
+   "suggests": "may have the right sum and a slip in counting",
+   "next": "count it again with blocks, touching each one once"
+  }
+ },
+ "tasks": [
+  {
+   "id": "play-the-story",
+   "can": "act",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "7 ducks are on a pond. 2 more ducks swim up. How many ducks are on the pond now?",
+      "t": 9,
+      "w": 5,
+      "sum": "7 + 2 = 9",
+      "did": "taken one number from the other",
+      "tip": "lay out 7, push 2 more to them, count all"
+     },
+     {
+      "story": "Ana has 5 shells. Then Ana finds some more. Now Ana has 9 shells. How many did Ana find?",
+      "t": 4,
+      "w": 14,
+      "sum": "9 − 5 = 4",
+      "did": "added the two numbers",
+      "tip": "lay out 5, add blocks one by one until there are 9; how many came?"
+     },
+     {
+      "story": "Some birds sit in a tree. 4 more birds fly in. Now 11 birds sit in the tree. How many were there at first?",
+      "t": 7,
+      "w": 15,
+      "sum": "11 − 4 = 7",
+      "did": "added the two numbers",
+      "tip": "lay out all 11, let the 4 that came fly off again"
+     },
+     {
+      "story": "10 cars are parked. 3 cars drive away. How many cars are still parked?",
+      "t": 7,
+      "w": 13,
+      "sum": "10 − 3 = 7",
+      "did": "added the two numbers",
+      "tip": "lay out 10, drive 3 away, count the rest"
+     },
+     {
+      "story": "12 children are in the yard. Some go in. Now 8 are in the yard. How many went in?",
+      "t": 4,
+      "w": 20,
+      "sum": "12 − 8 = 4",
+      "did": "added the two numbers",
+      "tip": "lay out 12, take some away until 8 are left; how many went?"
+     },
+     {
+      "story": "Some frogs sit on a log. 5 frogs hop off. Now 3 frogs sit on the log. How many were there at first?",
+      "t": 8,
+      "w": 2,
+      "sum": "3 + 5 = 8",
+      "did": "taken one number from the other",
+      "tip": "lay out the 3 that stayed, let the 5 come back"
+     },
+     {
+      "story": "4 red cups and 7 blue cups are on a shelf. How many cups are on the shelf?",
+      "t": 11,
+      "w": 3,
+      "sum": "4 + 7 = 11",
+      "did": "taken one number from the other",
+      "tip": "lay out 4 and 7, push them together, count all"
+     },
+     {
+      "story": "9 balls are in a box. 2 of them are red, all the others are blue. How many are blue?",
+      "t": 7,
+      "w": 11,
+      "sum": "9 − 2 = 7",
+      "did": "added the two numbers",
+      "tip": "lay out 9, move the 2 red ones aside; which are the blue ones?"
+     }
+    ]
+   },
+   "materials": "12 large blocks | paper, crayon",
+   "setup": "blocks in a pile | say: these can be anything we want",
+   "ask": "tell slowly, twice: {story} | child plays it with the blocks and says the answer | then say it as a sum | answer: {t}; one sum that fits: {sum} | another sum that uses the same numbers and the answer can be right too",
+   "watch": [
+    {
+     "see": "plays the story as it is told and finds {t}",
+     "means": "may follow what happens",
+     "next": "ask: which of the numbers did we not know at first?"
+    },
+    {
+     "see": "finds {t} without the blocks",
+     "means": "may see it in the mind, or know the sum",
+     "next": "ask for the story in the words of your child"
+    },
+    {
+     "see": "says {w}",
+     "means": "may have {did}, without looking at what happens",
+     "next": "tell it once more, stop after each sentence; {tip}"
+    },
+    {
+     "see": "says a number that was in the story",
+     "means": "may not have caught the question",
+     "next": "say only the question again; {tip}"
+    },
+    {
+     "see": "lays out the first number and does not know how to go on",
+     "means": "some stories do not tell the first number, or ask for the middle",
+     "next": "help: {tip}"
+    },
+    {
+     "see": "finds {t}, says another sum than {sum}",
+     "means": "may think of it in another way: adding up to a number is right too",
+     "next": "ask: where is each number of your sum in the story?"
+    }
+   ],
+   "safety": "large blocks, too big to swallow | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "one-spoon-for-each-cup",
+   "can": "match",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "put": "8 cups in a row, 5 spoons in a heap",
+      "say": "Each cup wants one spoon. How many cups get no spoon? So how many more cups than spoons are there?",
+      "ans": 3,
+      "w": 8,
+      "why": "8 is all the cups",
+      "m": "8 plastic cups | 5 spoons"
+     },
+     {
+      "put": "4 cups in a row, 9 spoons in a heap",
+      "say": "Each cup gets one spoon. How many spoons are left over? So how many fewer cups than spoons are there?",
+      "ans": 5,
+      "w": 9,
+      "why": "9 is all the spoons",
+      "m": "4 plastic cups | 9 spoons"
+     },
+     {
+      "put": "5 spoons in a row, a heap of 10 cups beside them",
+      "say": "There are 2 more cups than spoons at our party. Put out the cups. How many cups?",
+      "ans": 7,
+      "w": 2,
+      "why": "2 is only how many more there are",
+      "m": "10 plastic cups | 5 spoons"
+     },
+     {
+      "put": "4 cups in a row, a heap of 10 spoons beside them",
+      "say": "There are 3 fewer cups than spoons at our party. Put out the spoons. How many spoons?",
+      "ans": 7,
+      "w": 1,
+      "why": "1 comes from taking 3 away from 4, but here the cups are the fewer ones",
+      "m": "4 plastic cups | 10 spoons"
+     },
+     {
+      "put": "8 spoons in a row, a heap of 10 cups beside them",
+      "say": "There are 2 fewer cups than spoons at our party. Put out the cups. How many cups?",
+      "ans": 6,
+      "w": 10,
+      "why": "10 is all the cups in the heap, or comes from adding 2; the cups are the fewer ones",
+      "m": "10 plastic cups | 8 spoons"
+     },
+     {
+      "put": "9 cups in a row, a heap of 12 spoons beside them",
+      "say": "There are 3 more cups than spoons at our party. Put out the spoons. How many spoons?",
+      "ans": 6,
+      "w": 12,
+      "why": "12 is all the spoons in the heap, or comes from adding 3; the cups are the ones with more",
+      "m": "9 plastic cups | 12 spoons"
+     }
+    ]
+   },
+   "materials": "{m} | not enough cups: paper circles do as well",
+   "setup": "{put}",
+   "ask": "say: {say} | child moves the real things, one spoon beside each cup | ask: how can you see it? | answer: {ans}",
+   "watch": [
+    {
+     "see": "says or lays out {ans}, and shows the pairs and the ones without a partner",
+     "means": "may see a comparison as pairs and a rest",
+     "next": "ask it the other way: how many fewer, or how many more?"
+    },
+    {
+     "see": "says or lays out {w}",
+     "means": "{why}",
+     "next": "make the pairs together; which ones have no partner?"
+    },
+    {
+     "see": "counts one of the groups and stops",
+     "means": "may not have caught that two groups are compared",
+     "next": "hold up one cup and one spoon: these two are a pair; who has no partner?"
+    },
+    {
+     "see": "does it right with the things, but does not understand the words more than or fewer than",
+     "means": "words for comparing are often harder than the comparing",
+     "next": "say it as: which ones have no partner?"
+    },
+    {
+     "see": "starts to set the table or to play",
+     "means": "a fine use of cups",
+     "next": "ask it as part of the game"
+    }
+   ],
+   "safety": "plastic cups, no glass | teaspoons, no sharp things | child sits or stands still with a spoon, not in the mouth while walking"
+  },
+  {
+   "id": "a-story-with-no-numbers",
+   "can": "before",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "blank": "Some children are on a bus. Some more get on.",
+      "what": "how many are on the bus now",
+      "like": "all of them together: more than at the start",
+      "full": "7 children are on a bus. 4 more get on. How many are on the bus now?",
+      "ans": "7 + 4 = 11"
+     },
+     {
+      "blank": "Leo has some stickers. Leo gives some of them away and keeps the rest.",
+      "what": "how many Leo keeps",
+      "like": "a part: fewer than at the start",
+      "full": "Leo has 13 stickers. Leo gives away 6. How many does Leo keep?",
+      "ans": "13 − 6 = 7"
+     },
+     {
+      "blank": "Mia has some marbles. Mia wins some more. Now Mia has a lot.",
+      "what": "how many Mia won",
+      "like": "a part: fewer than Mia has now, since Mia had some before",
+      "full": "Mia has 8 marbles. Mia wins some more. Now Mia has 14. How many did Mia win?",
+      "ans": "14 − 8 = 6"
+     },
+     {
+      "blank": "A baker has some rolls. People buy some. A few are still there.",
+      "what": "how many the baker had in the morning",
+      "like": "all of them together: more than are still there",
+      "full": "People buy 9 rolls. 4 rolls are still there. How many rolls were there in the morning?",
+      "ans": "9 + 4 = 13"
+     },
+     {
+      "blank": "There are cats and dogs in a yard. We know how many animals there are, and how many are cats.",
+      "what": "how many are dogs",
+      "like": "a part: fewer than all the animals",
+      "full": "12 animals are in a yard. 5 are cats, the others are dogs. How many dogs are there?",
+      "ans": "12 − 5 = 7"
+     },
+     {
+      "blank": "Ben has a long row of cars. Ana has a short row.",
+      "what": "how many more cars Ben has than Ana",
+      "like": "the piece that sticks out: fewer than all of the cars Ben has, since Ana has some too",
+      "full": "Ben has 11 cars. Ana has 8 cars. How many more cars does Ben have than Ana?",
+      "ans": "11 − 8 = 3"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "cooking, walking or in the bus | say: this story has no numbers yet",
+   "ask": "say: {blank} | ask: what is happening? | say: I would like to know {what} | ask: will that be all of them, only a part, or what one has more than the other? how do you know? | {like} | then with numbers: {full} | answer: {ans}",
+   "watch": [
+    {
+     "see": "tells what happens and what the answer has to be like",
+     "means": "may have the story in mind before any sum",
+     "next": "child tells a story with no numbers, you say what the answer is like"
+    },
+    {
+     "see": "says: you cannot know that without numbers",
+     "means": "right about the number",
+     "next": "say: true; what can we say about it all the same?"
+    },
+    {
+     "see": "makes up numbers",
+     "means": "a good way to think",
+     "next": "ask: would it also be so with other numbers?"
+    },
+    {
+     "see": "tells what happens, cannot say what the answer is like",
+     "means": "may be a new sort of question",
+     "next": "show with your hands: all of this, or just this bit?"
+    },
+    {
+     "see": "right without numbers, wrong with them",
+     "means": "the story is clear, the sum is still hard",
+     "next": "use small numbers, or fingers"
+    }
+   ],
+   "safety": "cooking: child away from stove and knife | walking: stop at every street"
+  },
+  {
+   "id": "hear-a-story-pick-the-number",
+   "can": "hear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "storySum",
+   "params": {
+    "max": 10,
+    "only": [
+     "away-end",
+     "away-middle",
+     "away-start",
+     "both-whole",
+     "compare-fewer",
+     "compare-more",
+     "gave-start",
+     "join-end",
+     "one-each"
+    ]
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "drawing a story, words that point the wrong way, stories with something missing": "word-problems-addition-subtraction-1st",
+  "merge": "three pages teach story sums; one would do"
+ }
+}

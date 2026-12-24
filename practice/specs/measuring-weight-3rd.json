@@ -1,0 +1,445 @@
+{
+ "topic": "measuring-weight-3rd",
+ "understand": {
+  "units": "16 ounces make 1 pound; an ounce is about 28 grams; 1 kilogram is about 2.2 pounds",
+  "size": "size does not tell weight",
+  "bowl": "a scale weighs all that is on it, the bowl too",
+  "stand": "standing or lying down, a thing weighs the same",
+  "guess": "a guess gets better when you compare with something whose weight you know"
+ },
+ "can": {
+  "same": {
+   "claim": "produce",
+   "does": "changes pounds into ounces and back"
+  },
+  "pound": {
+   "claim": "produce",
+   "does": "compares weights with 1 pound, also when they come in parts"
+  },
+  "bowl": {
+   "claim": "transfer",
+   "does": "finds the weight of what is in a bowl"
+  },
+  "pose": {
+   "claim": "explain",
+   "does": "says why the scale shows the same however the thing lies"
+  },
+  "guess": {
+   "claim": "produce",
+   "does": "guesses with the help of a known weight, and gets closer over some rounds"
+  }
+ },
+ "errors": {
+  "goes-the-wrong-way": {
+   "looks": "multiplies where sharing out is needed, or the other way round",
+   "suggests": "may not picture which unit is larger",
+   "next": "ask: which unit is smaller? of the smaller one it takes more"
+  },
+  "keeps-the-number": {
+   "looks": "gives the same number with the new unit",
+   "suggests": "may think that only the word changes",
+   "next": "1 pound is 16 ounces: draw it as four rows of 4"
+  },
+  "adds-or-takes-instead": {
+   "looks": "adds or takes away the number that links the units",
+   "suggests": "may know the number, not what to do with it",
+   "next": "draw one large unit filled with small ones, then a second one"
+  },
+  "thinks-a-pound-is-10-ounces": {
+   "looks": "takes 10 or 12 ounces for a pound or more",
+   "suggests": "may think that units always go by tens",
+   "next": "draw a pound as four rows of 4 ounces"
+  },
+  "forgets-16-ounces": {
+   "looks": "puts a weight on the wrong side of a pound",
+   "suggests": "may not remember 16 yet, or may have added wrong",
+   "next": "write: 16 ounces = 1 pound, then add the parts"
+  },
+  "goes-by-the-number": {
+   "looks": "takes a big number of grams or ounces for a big weight, or 1 of a large unit for a small one",
+   "suggests": "may look at the number before the unit",
+   "next": "ask: grams or ounces? how heavy is one of them?"
+  }
+ },
+ "lines": {
+  "pound": "compare with 1 pound; what is right?",
+  "pound.less": "a pound is 16 ounces, or about 454 grams; this is under that",
+  "pound.one": "together that makes 16 ounces, and 16 ounces are 1 pound",
+  "pound.more": "a pound is 16 ounces, or about 454 grams; this is over that"
+ },
+ "tasks": [
+  {
+   "id": "ounces-and-pounds",
+   "can": "same",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "changeUnits",
+   "params": {
+    "pairs": [
+     {
+      "big": "pounds",
+      "small": "ounces",
+      "k": 16
+     }
+    ],
+    "max": 5
+   },
+   "items": 8
+  },
+  {
+   "id": "less-or-more-than-a-pound",
+   "can": "pound",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "pound",
+    "groups": {
+     "less": "less than 1 pound",
+     "one": "exactly 1 pound",
+     "more": "more than 1 pound"
+    },
+    "items": [
+     {
+      "t": "10 ounces",
+      "g": "less",
+      "e": {
+       "one": "thinks-a-pound-is-10-ounces",
+       "more": "thinks-a-pound-is-10-ounces"
+      }
+     },
+     {
+      "t": "12 ounces",
+      "g": "less",
+      "e": {
+       "one": "thinks-a-pound-is-10-ounces",
+       "more": "thinks-a-pound-is-10-ounces"
+      }
+     },
+     {
+      "t": "15 ounces",
+      "g": "less",
+      "e": {
+       "one": "forgets-16-ounces",
+       "more": "thinks-a-pound-is-10-ounces"
+      }
+     },
+     {
+      "t": "8 ounces and 4 ounces",
+      "g": "less",
+      "e": {
+       "one": "thinks-a-pound-is-10-ounces",
+       "more": "thinks-a-pound-is-10-ounces"
+      }
+     },
+     {
+      "t": "100 grams",
+      "g": "less",
+      "e": {
+       "one": "forgets-16-ounces",
+       "more": "goes-by-the-number"
+      }
+     },
+     {
+      "t": "16 ounces",
+      "g": "one",
+      "e": {
+       "less": "forgets-16-ounces",
+       "more": "thinks-a-pound-is-10-ounces"
+      }
+     },
+     {
+      "t": "two half pounds",
+      "g": "one",
+      "e": {
+       "less": "forgets-16-ounces",
+       "more": "forgets-16-ounces"
+      }
+     },
+     {
+      "t": "4 sticks of butter, 4 ounces each",
+      "g": "one",
+      "e": {
+       "less": "forgets-16-ounces",
+       "more": "forgets-16-ounces"
+      }
+     },
+     {
+      "t": "12 ounces and 4 ounces",
+      "g": "one",
+      "e": {
+       "less": "forgets-16-ounces",
+       "more": "forgets-16-ounces"
+      }
+     },
+     {
+      "t": "8 ounces and 8 ounces",
+      "g": "one",
+      "e": {
+       "less": "forgets-16-ounces",
+       "more": "forgets-16-ounces"
+      }
+     },
+     {
+      "t": "6 ounces and 8 ounces",
+      "g": "less",
+      "e": {
+       "one": "forgets-16-ounces",
+       "more": "forgets-16-ounces"
+      }
+     },
+     {
+      "t": "3 bags of 5 ounces",
+      "g": "less",
+      "e": {
+       "one": "forgets-16-ounces",
+       "more": "forgets-16-ounces"
+      }
+     },
+     {
+      "t": "10 ounces and 6 ounces",
+      "g": "one",
+      "e": {
+       "less": "forgets-16-ounces",
+       "more": "forgets-16-ounces"
+      }
+     },
+     {
+      "t": "8 bars of 2 ounces",
+      "g": "one",
+      "e": {
+       "less": "forgets-16-ounces",
+       "more": "forgets-16-ounces"
+      }
+     },
+     {
+      "t": "3 bags of 6 ounces",
+      "g": "more",
+      "e": {
+       "less": "forgets-16-ounces",
+       "one": "forgets-16-ounces"
+      }
+     },
+     {
+      "t": "half a pound and 10 ounces",
+      "g": "more",
+      "e": {
+       "less": "forgets-16-ounces",
+       "one": "forgets-16-ounces"
+      }
+     },
+     {
+      "t": "1 kilogram",
+      "g": "more",
+      "e": {
+       "less": "goes-by-the-number",
+       "one": "forgets-16-ounces"
+      }
+     },
+     {
+      "t": "20 ounces",
+      "g": "more",
+      "e": {
+       "less": "forgets-16-ounces",
+       "one": "forgets-16-ounces"
+      }
+     },
+     {
+      "t": "three half pounds",
+      "g": "more",
+      "e": {
+       "less": "forgets-16-ounces",
+       "one": "forgets-16-ounces"
+      }
+     },
+     {
+      "t": "10 ounces and 10 ounces",
+      "g": "more",
+      "e": {
+       "less": "forgets-16-ounces",
+       "one": "forgets-16-ounces"
+      }
+     },
+     {
+      "t": "17 ounces",
+      "g": "more",
+      "e": {
+       "less": "forgets-16-ounces",
+       "one": "forgets-16-ounces"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-bowl-weighs-too",
+   "can": "bowl",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "apples or potatoes"
+     },
+     {
+      "x": "building blocks"
+     },
+     {
+      "x": "pieces of dry pasta"
+     }
+    ]
+   },
+   "materials": "a kitchen scale, ounces or grams, the same all the way | a bowl | {x}",
+   "setup": "scale at 0 | put the bowl with {x} on it; child reads the number and the unit",
+   "ask": "ask: is that how much the {x} weigh? how can we find out? | child tries a way | then: is there another way? | answer: weigh the empty bowl and take it away; or put the empty bowl on first and press the button that sets the scale back to 0, often called tare or zero",
+   "watch": [
+    {
+     "see": "weighs the bowl alone and takes it away",
+     "means": "may see that the scale adds everything up",
+     "next": "ask: what if the scale said 3 before we put anything on?"
+    },
+    {
+     "see": "knows the button",
+     "means": "knows the machine",
+     "next": "ask: what does the button do with the bowl's weight? take the bowl off and look: the number goes below 0"
+    },
+    {
+     "see": "says the number is the weight of the {x}",
+     "means": "forgets the bowl",
+     "next": "lift the empty bowl: is that nothing?"
+    },
+    {
+     "see": "reads no unit",
+     "means": "the number alone does not tell",
+     "next": "ask: 20 what? find the letters: g, oz, lb"
+    }
+   ],
+   "safety": "kitchen scale on a flat, dry table | weigh things, not people or pets | plastic or metal bowl | small things: choking risk for a child under 3 or one who mouths things; dry pasta counts"
+  },
+  {
+   "id": "standing-lying",
+   "can": "pose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a thick book",
+      "p": "lying flat, then standing up"
+     },
+     {
+      "x": "a closed box of cereal",
+      "p": "lying down, then standing up"
+     },
+     {
+      "x": "a shoe with a clean sole",
+      "p": "on its sole, then on its side"
+     }
+    ]
+   },
+   "materials": "a kitchen scale | {x}",
+   "setup": "child weighs {x} one way and writes down the number | the scale must not be covered so far that you cannot read it",
+   "ask": "ask: we will weigh it {p}; will the number change? why? | then do it | then: a friend says standing on a small edge presses harder, so it weighs more; what do you say? | answer: the number stays; the same thing rests on the scale; on a smaller spot it presses harder there, but all together it is just as heavy",
+   "watch": [
+    {
+     "see": "says the same thing is still on it",
+     "means": "may see that weight belongs to the thing",
+     "next": "ask: what if you hold it with one finger?"
+    },
+    {
+     "see": "says lying down is lighter, because it is spread out",
+     "means": "common",
+     "next": "weigh again and let the scale answer"
+    },
+    {
+     "see": "the number differs a little",
+     "means": "a finger touched it, or it hung over and leaned on the table",
+     "next": "check: does it rest on the scale only?"
+    },
+    {
+     "see": "asks about people and scales",
+     "means": "a fair question",
+     "next": "say it is the same for all things, and go on with things"
+    }
+   ],
+   "safety": "kitchen scale on a flat, dry table | weigh things, not people or pets | nothing heavy that can fall on toes | wash hands after a shoe"
+  },
+  {
+   "id": "closer-each-time",
+   "can": "guess",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "a bag or thin box of food that says 1 pound or 16 ounces",
+      "u": "ounces",
+      "t": "a banana, a mug, a paperback book, a full water bottle"
+     },
+     {
+      "k": "a stick of butter: 4 ounces",
+      "u": "ounces",
+      "t": "an apple, a phone, a wooden spoon, a pair of socks"
+     },
+     {
+      "k": "a one-liter bottle of water: about 1 kilogram, 1,000 grams",
+      "u": "grams",
+      "t": "a shoe, a banana, a book, a full lunch box"
+     }
+    ]
+   },
+   "materials": "a kitchen scale set to {u} | known weight: {k} | things such as: {t}",
+   "setup": "child holds the known weight in one hand | paper with three columns: thing, guess, scale",
+   "ask": "for each thing: hold it in the other hand, compare, write a guess in {u}, then weigh it | after four things ask: are the guesses getting closer? what helped? was there a thing that fooled you? why?",
+   "watch": [
+    {
+     "see": "uses the known weight: about half of that",
+     "means": "may have a feeling for the unit",
+     "next": "ask: guess something without lifting it, then lift, then change the guess"
+    },
+    {
+     "see": "guesses far off at first",
+     "means": "so does nearly everyone",
+     "next": "keep going; look at the last guesses, not the first"
+    },
+    {
+     "see": "changes the guess after weighing",
+     "means": "wants to be right",
+     "next": "say: a far guess is useful too; it shows what fooled us"
+    },
+    {
+     "see": "takes big things to be heavy",
+     "means": "size fools the hand and the eye",
+     "next": "choose a big light thing and a small heavy one next"
+    }
+   ],
+   "safety": "kitchen scale on a flat, dry table | weigh things, not people or pets | nothing sharp | you lift glass and hot things stay away"
+  }
+ ],
+ "left_out": {
+  "grams and kilograms": "mass-grams-kilograms",
+  "heavier or lighter by hand": "measurement-comparison-weight"
+ },
+ "sources": [
+  "https://www.nist.gov/pml/owm/metric-si/metric-kitchen/metric-kitchen-cooking-measurement-equivalencies",
+  "https://www.nist.gov/pml/owm/metric-si/everyday-estimation",
+  "https://ncetm.org.uk/classroom-resources/cp-year-2-unit-14-sense-of-measure-capacity-volume-mass/"
+ ]
+}

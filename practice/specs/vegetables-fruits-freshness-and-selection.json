@@ -1,0 +1,481 @@
+{
+ "topic": "vegetables-fruits-freshness-and-selection",
+ "understand": {
+  "alive": "picked fruit and vegetables still change",
+  "ripen": "some fruits ripen after picking (bananas, avocados, pears, peaches); others do not (strawberries, grapes, oranges)",
+  "day": "choose for the day you will eat it",
+  "places": "different plants want different places",
+  "wash": "wash just before eating, under running water, no soap; peel and melon rind too"
+ },
+ "can": {
+  "keep": {
+   "claim": "recognize",
+   "does": "puts each in the place where it keeps best"
+  },
+  "day": {
+   "claim": "transfer",
+   "does": "chooses for a certain day"
+  },
+  "race": {
+   "claim": "explain",
+   "does": "tests what speeds up ripening"
+  },
+  "sense": {
+   "claim": "produce",
+   "does": "describes and judges produce with eyes, hands and nose"
+  },
+  "wash": {
+   "claim": "produce",
+   "does": "washes different kinds the right way"
+  }
+ },
+ "errors": {
+  "forgets-the-cold": {
+   "looks": "leaves something out that spoils fast",
+   "suggests": "may think fruit bowl for all fruit",
+   "next": "ask: how does it look after two warm days?"
+  },
+  "does-not-wait-for-ripe": {
+   "looks": "does not see that it still has to ripen",
+   "suggests": "may not know which fruits go on ripening",
+   "next": "press gently: is it ready to eat today?"
+  },
+  "cold-for-all": {
+   "looks": "puts it in the cold",
+   "suggests": "a refrigerator seems best for everything",
+   "next": "put one tomato in the cold and one on the counter and taste both"
+  },
+  "cut-is-whole": {
+   "looks": "treats a cut fruit like a whole one",
+   "suggests": "may think the rind still protects it",
+   "next": "ask: where can germs get in now?"
+  }
+ },
+ "lines": {
+  "where-to-keep": "just bought. where does it keep its taste best?",
+  "where-to-keep.fridge": "it wilts, spoils or molds fast when it is warm",
+  "where-to-keep.first": "it goes on ripening at room temperature; the cold then holds it for a few days",
+  "where-to-keep.room": "the cold spoils its taste or its flesh",
+  "where-to-keep.cut": "once it is cut, germs can grow on it, so it goes into the cold within 2 hours"
+ },
+ "tasks": [
+  {
+   "id": "where-does-it-live",
+   "can": "keep",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "where-to-keep",
+    "groups": {
+     "fridge": "refrigerator right away",
+     "first": "counter until ripe, then refrigerator",
+     "room": "room temperature"
+    },
+    "items": [
+     {
+      "t": "strawberries",
+      "g": "fridge",
+      "e": {
+       "first": "forgets-the-cold",
+       "room": "forgets-the-cold"
+      }
+     },
+     {
+      "t": "lettuce",
+      "g": "fridge",
+      "e": {
+       "first": "forgets-the-cold",
+       "room": "forgets-the-cold"
+      }
+     },
+     {
+      "t": "firm broccoli",
+      "g": "fridge",
+      "e": {
+       "first": "forgets-the-cold",
+       "room": "forgets-the-cold"
+      }
+     },
+     {
+      "t": "green beans",
+      "g": "fridge",
+      "e": {
+       "first": "forgets-the-cold",
+       "room": "forgets-the-cold"
+      }
+     },
+     {
+      "t": "fresh mushrooms",
+      "g": "fridge",
+      "e": {
+       "first": "forgets-the-cold",
+       "room": "forgets-the-cold"
+      }
+     },
+     {
+      "t": "grapes",
+      "g": "fridge",
+      "e": {
+       "first": "forgets-the-cold",
+       "room": "forgets-the-cold"
+      }
+     },
+     {
+      "t": "half a cut melon",
+      "g": "fridge",
+      "e": {
+       "first": "cut-is-whole",
+       "room": "cut-is-whole"
+      },
+      "w": "cut"
+     },
+     {
+      "t": "hard avocados",
+      "g": "first",
+      "e": {
+       "fridge": "does-not-wait-for-ripe",
+       "room": "does-not-wait-for-ripe"
+      }
+     },
+     {
+      "t": "firm peaches",
+      "g": "first",
+      "e": {
+       "fridge": "does-not-wait-for-ripe",
+       "room": "does-not-wait-for-ripe"
+      }
+     },
+     {
+      "t": "hard pears",
+      "g": "first",
+      "e": {
+       "fridge": "does-not-wait-for-ripe",
+       "room": "does-not-wait-for-ripe"
+      }
+     },
+     {
+      "t": "kiwis",
+      "g": "first",
+      "e": {
+       "fridge": "does-not-wait-for-ripe",
+       "room": "does-not-wait-for-ripe"
+      }
+     },
+     {
+      "t": "plums",
+      "g": "first",
+      "e": {
+       "fridge": "does-not-wait-for-ripe",
+       "room": "does-not-wait-for-ripe"
+      }
+     },
+     {
+      "t": "nectarines",
+      "g": "first",
+      "e": {
+       "fridge": "does-not-wait-for-ripe",
+       "room": "does-not-wait-for-ripe"
+      }
+     },
+     {
+      "t": "bananas",
+      "g": "room",
+      "e": {
+       "fridge": "cold-for-all",
+       "first": "cold-for-all"
+      }
+     },
+     {
+      "t": "tomatoes",
+      "g": "room",
+      "e": {
+       "fridge": "cold-for-all",
+       "first": "cold-for-all"
+      }
+     },
+     {
+      "t": "hard winter squash",
+      "g": "room",
+      "e": {
+       "fridge": "cold-for-all",
+       "first": "cold-for-all"
+      }
+     },
+     {
+      "t": "dry onions",
+      "g": "room",
+      "e": {
+       "fridge": "cold-for-all",
+       "first": "cold-for-all"
+      }
+     },
+     {
+      "t": "garlic",
+      "g": "room",
+      "e": {
+       "fridge": "cold-for-all",
+       "first": "cold-for-all"
+      }
+     },
+     {
+      "t": "firm sweet potatoes",
+      "g": "room",
+      "e": {
+       "fridge": "cold-for-all",
+       "first": "cold-for-all"
+      }
+     },
+     {
+      "t": "a whole watermelon",
+      "g": "room",
+      "e": {
+       "fridge": "cold-for-all",
+       "first": "cold-for-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "for-which-day",
+   "can": "day",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "fruit": "avocados",
+      "day": "in three days",
+      "pick": "firm ones, not hard as stone; they ripen on the counter"
+     },
+     {
+      "fruit": "bananas",
+      "day": "in four or five days",
+      "pick": "rather green ones, kept out of the refrigerator"
+     },
+     {
+      "fruit": "strawberries",
+      "day": "tomorrow",
+      "pick": "red to the top, dry, no mold: they do not ripen any more"
+     },
+     {
+      "fruit": "peaches",
+      "day": "today",
+      "pick": "ones that smell of peach and give a little"
+     }
+    ]
+   },
+   "materials": "a shop or market, or pictures of {fruit} | money or a list",
+   "setup": "you want to eat {fruit} {day}",
+   "ask": "ask: which ones do you take? how can you tell without squeezing them all? | one answer: {pick} | what would you take if the day were another one? | where do they stay until then?",
+   "watch": [
+    {
+     "see": "thinks of the day before the look",
+     "means": "may plan backwards",
+     "next": "ask: and if you need some today and some on Sunday?"
+    },
+    {
+     "see": "takes the prettiest",
+     "means": "shops want us to",
+     "next": "ask: pretty today, or pretty on the day we eat it?"
+    },
+    {
+     "see": "presses hard with a thumb",
+     "means": "wants to be sure",
+     "next": "say: the whole hand, gently; bruises spoil it for the next person"
+    },
+    {
+     "see": "waits for grapes or strawberries to ripen",
+     "means": "it works with bananas",
+     "next": "say: these stay as they were picked; they only get older"
+    }
+   ],
+   "safety": "hands washed before eating anything | nothing is eaten unwashed or unpaid in the shop | fruit away from raw meat in the cart and in the bag"
+  },
+  {
+   "id": "ripening-race",
+   "can": "race",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "fruit": "two hard avocados",
+      "days": "2 to 5 days"
+     },
+     {
+      "fruit": "two green bananas",
+      "days": "2 to 5 days"
+     },
+     {
+      "fruit": "two hard kiwis",
+      "days": "3 to 7 days"
+     }
+    ]
+   },
+   "materials": "{fruit}, as alike as you can find | one ripe apple | two paper bags, a pencil",
+   "setup": "bag 1: one of the fruits alone | bag 2: the other one with the ripe apple | both bags closed loosely, side by side on the counter, out of the sun",
+   "ask": "ask: which will be ripe first? why? | once a day: open, look, press gently with the whole hand, write one word | it takes about {days} | what comes out of the apple? (a gas, ethylene, that makes some fruits ripen) | why two bags, and not one fruit in the bowl?",
+   "watch": [
+    {
+     "see": "says why both need a bag",
+     "means": "may understand a fair test",
+     "next": "ask: what would happen with two apples?"
+    },
+    {
+     "see": "no difference",
+     "means": "some apples, such as Granny Smith and Fuji, give off little of the gas",
+     "next": "try a ripe banana instead"
+    },
+    {
+     "see": "one fruit was riper at the start",
+     "means": "hard to avoid",
+     "next": "say: write it down; next time two pairs"
+    },
+    {
+     "see": "forgets to look",
+     "means": "days are long",
+     "next": "tie it to a meal: look at breakfast"
+    }
+   ],
+   "safety": "paper bags, no plastic bags near small children | moldy fruit goes in the trash, no sniffing at it | wash before cutting | an avocado is cut by a grown-up"
+  },
+  {
+   "id": "ask-your-senses",
+   "can": "sense",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a head of lettuce",
+      "good": "crisp, leaves stand up, cut end not slimy"
+     },
+     {
+      "thing": "a cucumber",
+      "good": "firm from end to end, no soft or sunken spots"
+     },
+     {
+      "thing": "a potato",
+      "good": "firm, dry, no green skin, no long sprouts"
+     },
+     {
+      "thing": "a melon",
+      "good": "heavy for its size, no soft spots; many ripe ones smell sweet at the end"
+     }
+    ]
+   },
+   "materials": "{thing} from your kitchen, or two of them if you have them",
+   "setup": "look, touch, smell; nothing is tasted yet | this one: {thing}",
+   "ask": "say: tell me about it as if I were on the phone and could not see it | eyes, fingers, nose | would you buy it? eat it today? cook it? throw it away? | signs of a good one: {good} | what is only ugly, and what is spoiled?",
+   "watch": [
+    {
+     "see": "tells an odd shape from a spoiled one",
+     "means": "may see that ugly is not bad",
+     "next": "ask: what would you cook from a crooked one?"
+    },
+    {
+     "see": "goes by color only",
+     "means": "color is the loudest sign",
+     "next": "close your eyes: what do your fingers say?"
+    },
+    {
+     "see": "would cut off a bad spot",
+     "means": "fine for a small bruise on a firm vegetable",
+     "next": "say: soft, slimy or moldy fruit goes away as a whole; damaged spots are cut out with room to spare"
+    },
+    {
+     "see": "finds a green or sprouted potato",
+     "means": "light and warmth did it",
+     "next": "say: throw it away; the green part can hold a poison that cooking does not remove"
+    }
+   ],
+   "safety": "nothing is tasted before it is washed | no nose close to mold | wash hands after | someone feels ill after green or bitter potatoes: Poison Help 1-800-222-1222 in the US"
+  },
+  {
+   "id": "wash-it-right",
+   "can": "wash",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a head of lettuce",
+      "way": "take off the outer leaves, rinse each leaf, shake or pat dry"
+     },
+     {
+      "thing": "a melon",
+      "way": "scrub the rind with a clean brush before you cut: the knife would carry dirt inside"
+     },
+     {
+      "thing": "strawberries",
+      "way": "rinse in a sieve under a soft stream, just before eating, leaves still on"
+     },
+     {
+      "thing": "an orange",
+      "way": "rub it under the tap, though you will peel it: hands carry dirt from peel to fruit"
+     },
+     {
+      "thing": "a bag of salad that says ready to eat",
+      "way": "needs no washing; keep it cold and off dirty boards"
+     }
+    ]
+   },
+   "materials": "{thing} | running cold water, a clean towel; a clean brush for hard rinds",
+   "setup": "you want to eat this soon: {thing}",
+   "ask": "ask: does it need washing? how would you do it? | one good way: {way} | then: why no soap? (it can soak in, and it is not made for eating) | why not wash it all on shopping day? (wet things mold faster)",
+   "watch": [
+    {
+     "see": "washes the outside of things that get peeled",
+     "means": "may think of the way germs travel",
+     "next": "ask: what else touches the inside? knife, board, hands"
+    },
+    {
+     "see": "reaches for the dish soap",
+     "means": "wants to do it well",
+     "next": "say: water and rubbing do it"
+    },
+    {
+     "see": "soaks it all in a full sink",
+     "means": "it looks thorough",
+     "next": "say: running water; in a full sink the dirt goes from one to the other"
+    }
+   ],
+   "safety": "wash hands with soap for 20 seconds before and after | clean sink, not one where raw meat was | a melon is cut by a grown-up | raw sprouts, washed or not, are not for children, older people, pregnant women or people who are ill easily | for a child under 4: soft or very small pieces | wipe up wet floors"
+  }
+ ],
+ "left_out": {
+  "which plants are healthiest": "the page on nutrition has the groups",
+  "potatoes in the refrigerator": "advice differs: the UK now allows it, US pages say a cool dark cupboard; so it is not in the game"
+ },
+ "sources": [
+  "https://ucanr.edu/sites/MGWTest/Gardening/files/115275.pdf",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely",
+  "https://www.fda.gov/consumers/consumer-updates/7-tips-cleaning-fruits-vegetables",
+  "https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker",
+  "https://www.poison.org/articles/are-green-potatoes-safe-to-eat-191",
+  "https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely",
+  "https://bookstore.ksre.ksu.edu/pubs/mf3594.pdf (not readable)",
+  "from memory: strawberries, grapes and citrus do not ripen after picking"
+ ]
+}

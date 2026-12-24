@@ -1,0 +1,133 @@
+{
+ "title": "Instruments with strings",
+ "intro": "Some instruments have strings. To strum is to brush across several, and to pluck is to pull one and let go. The string wobbles fast and makes the sound, and on the same string a shorter free part sounds higher.",
+ "errors": {},
+ "tasks": {
+  "air-strings": {
+   "title": "Strum the air",
+   "materials": "Your voices, or music played quietly.",
+   "setup": "Show the move once: a loose hand brushing down across pretend strings.",
+   "say": "\"Here is {pretend}.\" Sing {song} while your child strums along. Then change the speed of the song without saying so. Last, your child strums and you sing at your child's speed.",
+   "watch": [
+    {
+     "see": "Makes a light brushing move that changes with the song.",
+     "means": "Your child may have the strumming move and be listening.",
+     "next": "Try down and up, as well as down."
+    },
+    {
+     "see": "Pokes or bangs.",
+     "means": "Your child may be thinking of a drum or keys.",
+     "next": "Brush your own sleeve with loose fingers to feel how light it is."
+    },
+    {
+     "see": "Strums at one speed.",
+     "means": "Your child is busy with the move, which is new.",
+     "next": "Follow your child's speed."
+    },
+    {
+     "see": "Sings and dances and forgets the strings.",
+     "means": "The song wins.",
+     "next": "Join the dance and strum at the end."
+    }
+   ]
+  },
+  "one-or-all": {
+   "title": "One or all?",
+   "materials": "An open box or a loaf pan, and three or four wide rubber bands that fit around it without a hard stretch.",
+   "setup": "Put the bands on yourself, a little apart, across the open side. Let your child pluck one, then brush across all.",
+   "say": "Turn the box so your child cannot see the bands. Play one at a time, in this order: {sounds}. After each, your child will {tell}. Then your child plays and you answer.",
+   "watch": [
+    {
+     "see": "Tells one from all with the bands out of sight.",
+     "means": "Your child may be hearing one note against several.",
+     "next": "Try two bands against all of them."
+    },
+    {
+     "see": "Is right only when able to see.",
+     "means": "Eyes may be doing the work.",
+     "next": "Play both ways in sight, then hide only the last one."
+    },
+    {
+     "see": "Says \"all\" when it is loud.",
+     "means": "Your child may be going by loudness.",
+     "next": "Pluck one band firmly, then brush all very lightly."
+    },
+    {
+     "see": "Wants to play and not to guess.",
+     "means": "Exploring first is good.",
+     "next": "Take turns: your child plays two, you play one."
+    }
+   ],
+   "safety": "Rubber bands can snap, so you put them on with eyes well back, and use no old or cracked bands. This is not for a child who mouths things. Keep bands off fingers, wrists and necks. Count them and put them away afterward.",
+   "values": {
+    "play the same on the box": "play the same thing back on the box"
+   }
+  },
+  "make-it-stop": {
+   "title": "Make it stop",
+   "materials": "An open box or a loaf pan with one or two wide rubber bands around it, a cool metal pot lid with a knob, and a wooden spoon.",
+   "setup": "Put the band on yourself. Try the lid first: hold it up by the knob and tap it once. It should ring while you count to three. If not, try another lid.",
+   "say": "You or your child plucks the band gently, once. Then {look}. Ask, \"What is the band doing?\" Your child may show it with a finger or their body. The band goes quiet too fast to be stopped in time, so use the lid for the stopping game. The lid shakes too, with movements too small to see. Hold it up by the knob and tap once. Say, \"Make it stop quickly.\" When your child finds a way, ask, \"How do we make it start again?\"",
+   "watch": [
+    {
+     "see": "Lays a hand on the lid and the ringing stops.",
+     "means": "Your child may be finding that a touch stops the shaking and the sound.",
+     "next": "Tap again, let your child touch the edge with one fingertip and ask, \"What do you feel?\""
+    },
+    {
+     "see": "Covers their own ears, or takes the spoon away.",
+     "means": "It is a fair try at stopping a sound.",
+     "next": "Tap, lay your own hand on the lid and listen."
+    },
+    {
+     "see": "The ringing is over before your child gets there.",
+     "means": "The lid rings too briefly. It is not a mistake by your child.",
+     "next": "Start with your child's hand close to the lid, or try a bigger lid."
+    },
+    {
+     "see": "Sees the band wobble but does not link it to the sound.",
+     "means": "It is over quickly.",
+     "next": "Pluck, and both wiggle a finger until it is quiet."
+    },
+    {
+     "see": "Pulls the band hard.",
+     "means": "Your child may want a bigger sound.",
+     "next": "Hook one finger, pull a little and let go."
+    }
+   ],
+   "safety": "Rubber bands can snap, so you put them on, allow small pulls only and keep faces and eyes well back. This is not for a child who mouths things. Keep bands off fingers, wrists and necks. Put the bands away afterward. Tap the lid softly, away from ears."
+  },
+  "pinch-the-band": {
+   "title": "Pinch the band",
+   "materials": "An open box or a loaf pan with one wide rubber band around it.",
+   "setup": "Try it yourself first. The shorter, pinched part sounds higher than the whole band. Stretching a band tighter often changes the sound very little, so use the pinch.",
+   "say": "Your child plucks the whole band. Pinch it {spot} and hold it still while your child plucks {part}. Ask, \"What happened to the sound?\" Your child can show it with {show}. Go back and forth a few times. Then play one of the two out of sight and ask, \"Whole or pinched?\"",
+   "watch": [
+    {
+     "see": "Shows higher for the short part, also when it is hidden.",
+     "means": "Your child may be hearing the change in pitch.",
+     "next": "Pinch in a new place and guess before you pluck."
+    },
+    {
+     "see": "Says louder, or bigger.",
+     "means": "High and loud may go together for now.",
+     "next": "Sing the two sounds together."
+    },
+    {
+     "see": "Says it is different and no more.",
+     "means": "Hearing the difference comes first, and the word high comes later.",
+     "next": "Slide your voice from one sound to the other."
+    },
+    {
+     "see": "There is no clear sound when pinched.",
+     "means": "The pinch may be loose. It is not a mistake by your child.",
+     "next": "Press the band onto the edge of the box, or onto a pencil laid under it."
+    }
+   ],
+   "safety": "Rubber bands can snap, so you put them on and do the pinching, with eyes well back. Use no old or cracked bands. This is not for a child who mouths things. Keep bands off fingers, wrists and necks. Put them away afterward.",
+   "values": {
+    "your voice": "their voice"
+   }
+  }
+ }
+}

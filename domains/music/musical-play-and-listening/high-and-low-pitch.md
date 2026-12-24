@@ -30,27 +30,36 @@ status: draft
 Sounds can be high like a bird chirping or low like thunder rumbling. Pitch is how high or low a sound is. Music mixes high and low sounds together to create melodies that go up and down.
 
 ## How It's Best Learned
-Slide a finger up and down while singing to show pitch going higher and lower. Listen to a xylophone or piano and identify which sounds are high and which are low. Play a game where children reach up high for high sounds and crouch down for low sounds.
+High and low are words borrowed from space, so show your child what they mean for sound. Slide your voice from low to high and back on "oo" while a finger goes up and down. Your child copies. Then your child moves a finger and your voice follows. Say squeaky and growly too.
+
+Next, face each other and reach up for high and crouch for low, with a big jump between the notes. Then stand behind your child, keep still and sing high or low, equally loud. Does your child still reach or crouch?
+
+Set out matching glasses, one nearly empty and one nearly full. Hold and tap them yourself, softly and away from ears. The one with less water sounds higher, and your child points. Later, sing a high quiet sound and a low loud one and ask which was the high one. A keyboard or xylophone works too.
+
+If your child is right only while seeing you, move together, then hide. If they pick the loud one, sing one high note quietly, then loudly: still high. If unsure, use two sounds, further apart. Hearing that two sounds differ often comes before saying which is high.
 
 ## Common Misconceptions
-- Confusing pitch with volume; a high sound is not the same as a loud sound.
-- Thinking "high" and "low" refer to physical height rather than the quality of the sound.
-- Believing only certain instruments can make high or low sounds; most instruments can produce a range of pitches.
+- Your child calls the loud sound high. Hum one high note quietly, then loudly, and say "high" both times.
+- Your child looks up, or picks the thing on the top shelf, for a high sound. The word has another meaning for sound, so slide your voice up and down with your hand.
+- Your child says the big thing or the full glass is high. Close your eyes and listen to both again.
+- Your child gets louder when asked to go higher. Slide up in a tiny voice.
+- Your child follows your body and not the sound. Stand behind them and sing.
+- Your child can tell two sounds are different but not which is higher. Hearing a difference often comes first, so keep playing with the words.
 
 ## Questions
 
 ```yaml
 - question: "What is a high sound?"
   type: multiple-choice
-  options: ["A sound that is very loud", "A sound that goes up high in your ears, like a bird singing", "A sound that comes from big instruments", "A sound that lasts a long time"]
+  options: ["A sound that is very loud", "A squeaky sound, like a mouse", "A sound that comes from something big", "A sound that lasts a long time"]
   answer: 1
-  explanation: "A high sound is one that is up in your ears, like a bird singing, a whistle, or a small bell. Your voice goes high when you squeak!"
+  explanation: "High sounds are like a squeak, a small whistle or a little bell. Your voice goes high when you squeak. A high sound can be loud or quiet."
 
 - question: "What is a low sound?"
   type: multiple-choice
-  options: ["A sound that is quiet", "A sound that goes down low, like a big drum or a growl", "A sound that is short", "A sound that is sad"]
+  options: ["A sound that is quiet", "A deep sound, like thunder", "A sound that is short", "A sound that is sad"]
   answer: 1
-  explanation: "A low sound is deep and down in your ears, like a big drum, a foghorn, or a growl. When you make your voice low, it sounds like you are in a big cave!"
+  explanation: "Low sounds are deep, like a big drum, a foghorn or thunder. Make your voice as deep as you can. A low sound can be loud or quiet."
 
 - question: "A high sound and a low sound can be equally loud."
   type: true-false
@@ -60,22 +69,22 @@ Slide a finger up and down while singing to show pitch going higher and lower. L
 - question: "Only big instruments can make low sounds."
   type: true-false
   answer: false
-  explanation: "You can make low sounds with your own voice by making it deep and growly! Small instruments can also make low sounds depending on how you play them."
+  explanation: "A voice can go low without being big. Bigger instruments often sound lower than small ones of the same kind, and most instruments can make both higher and lower sounds."
 
 - question: "Make a high sound with your voice and then a low sound. Can you make them at different volumes?"
   type: short-answer
   answer: "Make a high squeak quietly and a high squeak loudly. Make a deep growl quietly and a deep growl loudly."
-  explanation: "Good answers show that you can control pitch and volume separately. The same pitch can be loud or quiet, or high or low."
+  explanation: "A good answer shows a high sound and a low sound, each once quietly and once loudly. The same pitch can be loud or quiet. High and low are different pitches. Use a strong voice with no screaming, and not near ears."
 
 ```
 
 ## Explainer
 
-**High and low pitch** are about where a sound sits in your ears. High sounds go "up" in your ears, and low sounds go "down" in your ears. This is called the **pitch** of a sound. Every sound has a pitch, whether it is music or just something you hear in the world!
+**Pitch** is how high or low a sound is. High and low are words we borrow, and nothing goes up or down in your ears. Notes that are sung or played on many instruments have a clear pitch. Some sounds, such as "shhh" or crumpling paper, have no clear pitch.
 
-A **high sound** feels like it is reaching up into your ears. When you hear a bird singing or a whistle blowing, that is a high sound! If you make your voice very squeaky or squeak like a mouse, that is a high pitch. A small bell or a xylophone often makes high sounds. High sounds seem bright and sparkly to your ears. When you go "eeeee" with your voice, you are making a high sound.
+A small whistle, many bird songs, a little bell and a mouse squeak are **high sounds**. Make your voice squeaky: that is a high pitch. Any word or vowel can be sung high or low, so try "ee" high, then "ee" low. Many people call high sounds bright.
 
-A **low sound** feels deep and down in your ears. A big drum makes a low sound. A foghorn is low. When you growl or make your voice very deep and rumbling, you are making a low sound. Bass singers have very low voices. A tuba in a band makes low sounds. Low sounds seem warm and rich to your ears. When you go "ooooo" in the deepest voice you can, you are making a low sound.
+A big drum, a foghorn, a tuba and thunder make **low sounds**, and bass singers have very low voices. Make your voice as deep as you can: that is a low pitch. Try "oo" low, then "oo" high. Many people call low sounds warm or deep.
 
 **Here is an important idea: pitch and volume are different!** You can make a high sound that is loud, or a high sound that is quiet. You can make a low sound that is loud, or a low sound that is quiet. A tiny bell might be high and quiet. A trumpet might be high and loud. A distant drum might be low and quiet. A bass drum might be low and loud. All these combinations are possible!
 

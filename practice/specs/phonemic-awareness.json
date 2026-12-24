@@ -1,0 +1,672 @@
+{
+ "topic": "phonemic-awareness",
+ "understand": {
+  "parts": "a spoken word is made of smaller sounds",
+  "sound-not-meaning": "words can be alike in sound and have nothing else in common | cat and hat",
+  "where": "words can match at the start (sun, sock) or at the end (cat, hat)",
+  "not-letters": "sounds are heard, letters are seen | ship has three sounds and four letters"
+ },
+ "can": {
+  "rhyme": {
+   "claim": "recognize",
+   "does": "picks the word that rhymes, not one that only starts the same"
+  },
+  "first": {
+   "claim": "recognize",
+   "does": "picks or sorts words by their first sound"
+  },
+  "join": {
+   "claim": "produce",
+   "does": "hears a word in two parts, puts it together"
+  },
+  "apart": {
+   "claim": "produce",
+   "does": "breaks a short word into its single sounds"
+  }
+ },
+ "errors": {
+  "same-start-only": {
+   "looks": "asked for a rhyme, picks a word that only starts the same, such as cup for cat",
+   "suggests": "may hear that the words are alike, but not listen to the end yet",
+   "next": "say both words slowly and lean on the ends: cat, hat; cat, cup"
+  },
+  "same-end-only": {
+   "looks": "asked for the same start, picks a word that rhymes, such as hat for cat",
+   "suggests": "may hear the rhyme more strongly than the first sound",
+   "next": "stretch only the start of each word: mmmoon, mmmountain"
+  },
+  "linked-by-meaning": {
+   "looks": "picks something that goes with the word, such as dog for cat",
+   "suggests": "may be thinking of what the things are, not how the words sound",
+   "next": "say: listen to the word, not the thing; play with silly made-up rhymes"
+  },
+  "other-word": {
+   "looks": "picks a word that is not alike in sound or meaning",
+   "suggests": "may be guessing, or not know the game yet",
+   "next": "play talking hands aloud with one rhyme and one very different word"
+  }
+ },
+ "tasks": [
+  {
+   "id": "talking-hands",
+   "can": "rhyme",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "word": "cat",
+      "a": "hat",
+      "b": "cap",
+      "answer": "hat"
+     },
+     {
+      "word": "bed",
+      "a": "red",
+      "b": "bell",
+      "answer": "red"
+     },
+     {
+      "word": "sock",
+      "a": "clock",
+      "b": "soap",
+      "answer": "clock"
+     },
+     {
+      "word": "cake",
+      "a": "lake",
+      "b": "cage",
+      "answer": "lake"
+     }
+    ],
+    "swap": [
+     "a",
+     "b"
+    ]
+   },
+   "materials": "your two hands",
+   "setup": "make each hand a mouth that talks | face child | show the game once with moon: one hand says spoon, the other says dog; spoon wins, moon and spoon end the same",
+   "ask": "say: my word is {word} | one hand says: {a} | other hand says: {b} | say all three words once more, both hands moving the same way | child touches the hand whose word ends like {word} | answer: {answer} | then ask: can you think of one more? silly made-up words are fine",
+   "watch": [
+    {
+     "see": "touches the {answer} hand",
+     "means": "may hear how words end | one turn can be luck",
+     "next": "play three more words; change which hand has the rhyme"
+    },
+    {
+     "see": "touches the hand that starts like {word}",
+     "means": "hears that words are alike, may not listen to the end yet",
+     "next": "say both words slowly, listen only to how they end"
+    },
+    {
+     "see": "touches the same hand every time, or always the last one that spoke",
+     "means": "may be following the hand, not the words",
+     "next": "use a very different wrong word, such as banana"
+    },
+    {
+     "see": "makes up a silly rhyme",
+     "means": "hears the rhyme very well | nonsense counts",
+     "next": "take turns until you both run out"
+    },
+    {
+     "see": "says nothing or walks off",
+     "means": "may be tired, or the game may be too long",
+     "next": "stop there | another day, do one turn yourself first"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "first-sound-spots",
+   "can": "first",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sound": "sss",
+      "yes": "a sock, a spoon and some soap"
+     },
+     {
+      "sound": "mmm",
+      "yes": "a magazine, a mitten and an empty milk carton"
+     },
+     {
+      "sound": "fff",
+      "yes": "a flashlight, a folder and some foil"
+     }
+    ]
+   },
+   "materials": "{yes} | a cup, a book, a towel | two spots on the floor, such as two sheets of paper",
+   "setup": "name each thing aloud with child, use the names in this list; if your family calls one by another name, swap it for something else | do one of each kind together and leave them on the spots | hold the sound, do not say its letter name",
+   "ask": "ask child to put things that start with {sound} on one spot, the rest on the other | say each name again in your usual voice when child picks it up, without leaning on the first sound | answer: {yes}",
+   "watch": [
+    {
+     "see": "sorts by the first sound",
+     "means": "may hear first sounds",
+     "next": "child finds one more thing in the room that starts the same"
+    },
+    {
+     "see": "sorts by what things are for, or by color",
+     "means": "a sensible way to sort | the sound game may be new",
+     "next": "show two again; stretch only the first sound"
+    },
+    {
+     "see": "says a letter name",
+     "means": "knows something about letters",
+     "next": "say: yes, that is a letter; what sound do you hear at the start?"
+    },
+    {
+     "see": "waits for your face to tell",
+     "means": "may be guessing",
+     "next": "look at the thing, not at child; fewer things"
+    },
+    {
+     "see": "says nothing or walks off",
+     "means": "may be tired, or the game may be too long",
+     "next": "stop there | another day, do one turn yourself first"
+    }
+   ],
+   "safety": "nothing small enough to swallow for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "robot-asks",
+   "can": "join",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "parts": "c ... up",
+      "word": "cup",
+      "thing": "a cup",
+      "alike": "a comb"
+     },
+     {
+      "parts": "s ... ock",
+      "word": "sock",
+      "thing": "a sock",
+      "alike": "some soap"
+     },
+     {
+      "parts": "b ... ook",
+      "word": "book",
+      "thing": "a book",
+      "alike": "a ball"
+     },
+     {
+      "parts": "b ... all",
+      "word": "ball",
+      "thing": "a ball",
+      "alike": "a book"
+     }
+    ]
+   },
+   "materials": "{thing} | {alike} | a shoe",
+   "setup": "all three things in front of child | name each one | talk like a slow robot",
+   "ask": "robot says: please pass the {parts} | leave about one second in the gap | keep your eyes on child, not on the thing | then child says the whole word | answer: {word}",
+   "watch": [
+    {
+     "see": "passes the {word} and says it",
+     "means": "may be able to join two parts",
+     "next": "robot asks with the things out of sight; child only says the word"
+    },
+    {
+     "see": "passes the {word} but does not say it",
+     "means": "may have joined it silently",
+     "next": "ask: what is that called?"
+    },
+    {
+     "see": "passes {alike}",
+     "means": "may use only the first sound",
+     "next": "say both parts again with a smaller gap"
+    },
+    {
+     "see": "says the two parts back",
+     "means": "copies well, not joined yet",
+     "next": "start with two whole words that make one: tooth ... brush (toothbrush), cow ... boy (cowboy) | keep the gap between the parts"
+    },
+    {
+     "see": "wants to be the robot",
+     "means": "a harder and good job",
+     "next": "let child ask you, any way it comes out"
+    },
+    {
+     "see": "says nothing or walks off",
+     "means": "may be tired, or the game may be too long",
+     "next": "stop there | another day, do one turn yourself first"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "sound-steps",
+   "can": "apart",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "word": "me",
+      "sounds": "m, ee",
+      "n": "two",
+      "good": "two steps can also be the first sound and then all the rest, so a word with three sounds tells more",
+      "few": "may hear the word as one piece, usual on the way",
+      "fewnext": "say the first sound together, step; then say the last sound together, step",
+      "more": "may be stepping twice on one long sound, or just enjoying the steps"
+     },
+     {
+      "word": "shoe",
+      "sounds": "sh, oo",
+      "n": "two",
+      "good": "two steps can also be the first sound and then all the rest, so a word with three sounds tells more",
+      "few": "may hear the word as one piece, usual on the way",
+      "fewnext": "say the first sound together, step; then say the last sound together, step",
+      "more": "may be thinking of letters, or just enjoying the steps"
+     },
+     {
+      "word": "sun",
+      "sounds": "s, u, n",
+      "n": "three",
+      "good": "may hear the single sounds in this word",
+      "few": "may hear bigger pieces, such as the whole word, or the first sound and then the rest; usual on the way",
+      "fewnext": "say the first sound together, step; then stretch what is left",
+      "more": "may be stepping twice on one long sound, or just enjoying the steps"
+     },
+     {
+      "word": "ship",
+      "sounds": "sh, i, p",
+      "n": "three",
+      "good": "may hear the single sounds in this word",
+      "few": "may hear bigger pieces, such as the whole word, or the first sound and then the rest; usual on the way",
+      "fewnext": "say the first sound together, step; then stretch what is left",
+      "more": "may be thinking of letters, or just enjoying the steps"
+     },
+     {
+      "word": "feet",
+      "sounds": "f, ee, t",
+      "n": "three",
+      "good": "may hear the single sounds in this word",
+      "few": "may hear bigger pieces, such as the whole word, or the first sound and then the rest; usual on the way",
+      "fewnext": "say the first sound together, step; then stretch what is left",
+      "more": "may be thinking of letters, or just enjoying the steps"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "stand side by side with room to walk | show one: no is n, oh, two steps",
+   "ask": "say: take one step for each sound in {word} | say the word at normal speed, then once stretched out in one breath, with no gaps | child says a sound with each step | answer: {sounds}, {n} steps",
+   "watch": [
+    {
+     "see": "takes {n} steps, one sound with each",
+     "means": "{good}",
+     "next": "change between words with two sounds and words with three"
+    },
+    {
+     "see": "takes fewer than {n} steps",
+     "means": "{few}",
+     "next": "{fewnext}"
+    },
+    {
+     "see": "takes more than {n} steps",
+     "means": "{more}",
+     "next": "say: only listen; say it slowly together, a new step only when the sound changes"
+    },
+    {
+     "see": "takes the same number of steps for every word",
+     "means": "may have found a habit, not the sounds",
+     "next": "put no (two sounds) next to sun (three sounds)"
+    },
+    {
+     "see": "adds an uh to a sound",
+     "means": "fine | counts as the sound",
+     "next": "you say it short; no need to correct"
+    }
+   ],
+   "safety": "clear floor, nothing to trip on"
+  },
+  {
+   "id": "rhyme-pictures",
+   "can": "rhyme",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "pickOne",
+   "params": {
+    "sets": [
+     {
+      "id": "rhyme-cat",
+      "yes": [
+       "hat"
+      ],
+      "no": {
+       "cup": "same-start-only",
+       "cow": "same-start-only",
+       "dog": "linked-by-meaning",
+       "fish": "linked-by-meaning",
+       "sun": "other-word",
+       "moon": "other-word",
+       "spoon": "other-word",
+       "key": "same-start-only",
+       "clock": "same-start-only",
+       "chair": "other-word",
+       "bell": "other-word",
+       "shell": "other-word"
+      }
+     },
+     {
+      "id": "rhyme-moon",
+      "yes": [
+       "spoon"
+      ],
+      "no": {
+       "mountain": "same-start-only",
+       "star": "linked-by-meaning",
+       "cloud": "linked-by-meaning",
+       "dog": "other-word",
+       "cat": "other-word",
+       "hat": "other-word",
+       "key": "other-word",
+       "bell": "other-word",
+       "shell": "other-word"
+      }
+     },
+     {
+      "id": "rhyme-bee",
+      "yes": [
+       "tree",
+       "key"
+      ],
+      "no": {
+       "ball": "same-start-only",
+       "bed": "same-start-only",
+       "bus": "same-start-only",
+       "flower": "linked-by-meaning",
+       "sock": "other-word",
+       "cat": "other-word",
+       "hat": "other-word",
+       "moon": "other-word",
+       "spoon": "other-word",
+       "clock": "other-word",
+       "rock": "other-word",
+       "chair": "other-word",
+       "bell": "same-start-only",
+       "shell": "other-word"
+      }
+     },
+     {
+      "id": "rhyme-sock",
+      "yes": [
+       "clock",
+       "rock"
+      ],
+      "no": {
+       "sun": "same-start-only",
+       "shoe": "linked-by-meaning",
+       "bee": "other-word",
+       "star": "same-start-only",
+       "cat": "other-word",
+       "hat": "other-word",
+       "moon": "other-word",
+       "spoon": "same-start-only",
+       "tree": "other-word",
+       "chair": "other-word",
+       "bell": "other-word",
+       "shell": "other-word"
+      }
+     },
+     {
+      "id": "rhyme-bear",
+      "yes": [
+       "chair"
+      ],
+      "no": {
+       "ball": "same-start-only",
+       "bus": "same-start-only",
+       "dog": "linked-by-meaning",
+       "cow": "linked-by-meaning",
+       "cat": "other-word",
+       "hat": "other-word",
+       "moon": "other-word",
+       "spoon": "other-word",
+       "tree": "other-word",
+       "key": "other-word",
+       "clock": "other-word",
+       "rock": "other-word",
+       "bell": "same-start-only",
+       "shell": "other-word"
+      }
+     },
+     {
+      "id": "rhyme-hat",
+      "yes": [
+       "cat"
+      ],
+      "no": {
+       "scarf": "linked-by-meaning",
+       "sock": "linked-by-meaning",
+       "dog": "other-word",
+       "moon": "other-word",
+       "spoon": "other-word",
+       "tree": "other-word",
+       "key": "other-word",
+       "clock": "other-word",
+       "rock": "other-word",
+       "chair": "other-word",
+       "bell": "other-word",
+       "shell": "other-word"
+      }
+     },
+     {
+      "id": "rhyme-spoon",
+      "yes": [
+       "moon"
+      ],
+      "no": {
+       "cup": "linked-by-meaning",
+       "star": "same-start-only",
+       "cat": "other-word",
+       "hat": "other-word",
+       "tree": "other-word",
+       "key": "other-word",
+       "clock": "other-word",
+       "rock": "other-word",
+       "chair": "other-word",
+       "bell": "other-word",
+       "shell": "other-word"
+      }
+     },
+     {
+      "id": "rhyme-bell",
+      "yes": [
+       "shell"
+      ],
+      "no": {
+       "ball": "same-start-only",
+       "bed": "same-start-only",
+       "drum": "linked-by-meaning",
+       "cat": "other-word",
+       "hat": "other-word",
+       "moon": "other-word",
+       "spoon": "other-word",
+       "tree": "other-word",
+       "clock": "other-word",
+       "chair": "other-word"
+      }
+     },
+     {
+      "id": "rhyme-shell",
+      "yes": [
+       "bell"
+      ],
+      "no": {
+       "shoe": "same-start-only",
+       "fish": "linked-by-meaning",
+       "snail": "linked-by-meaning",
+       "cat": "other-word",
+       "hat": "other-word",
+       "moon": "other-word",
+       "spoon": "other-word",
+       "tree": "other-word",
+       "key": "other-word",
+       "rock": "other-word",
+       "chair": "other-word"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "first-sound-pictures",
+   "can": "first",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "pickOne",
+   "params": {
+    "sets": [
+     {
+      "id": "start-moon",
+      "yes": [
+       "mountain"
+      ],
+      "no": {
+       "dog": "other-word",
+       "key": "other-word",
+       "star": "linked-by-meaning",
+       "cloud": "linked-by-meaning",
+       "spoon": "same-end-only",
+       "cup": "other-word",
+       "kite": "other-word",
+       "sun": "linked-by-meaning"
+      }
+     },
+     {
+      "id": "start-cat",
+      "yes": [
+       "cow",
+       "key",
+       "cup",
+       "kite"
+      ],
+      "no": {
+       "dog": "linked-by-meaning",
+       "bird": "linked-by-meaning",
+       "hat": "same-end-only",
+       "moon": "other-word",
+       "tree": "other-word",
+       "mountain": "other-word",
+       "ball": "other-word",
+       "bed": "other-word",
+       "bus": "other-word",
+       "bell": "other-word",
+       "book": "other-word",
+       "sun": "other-word",
+       "spoon": "other-word",
+       "star": "other-word"
+      }
+     },
+     {
+      "id": "start-bee",
+      "yes": [
+       "ball",
+       "bed",
+       "bus",
+       "bell",
+       "book"
+      ],
+      "no": {
+       "tree": "same-end-only",
+       "key": "same-end-only",
+       "flower": "linked-by-meaning",
+       "sock": "other-word",
+       "moon": "other-word",
+       "mountain": "other-word",
+       "cow": "other-word",
+       "sun": "other-word",
+       "star": "other-word"
+      }
+     },
+     {
+      "id": "start-sock",
+      "yes": [
+       "sun",
+       "spoon",
+       "star"
+      ],
+      "no": {
+       "clock": "same-end-only",
+       "rock": "same-end-only",
+       "hat": "linked-by-meaning",
+       "ball": "other-word",
+       "dog": "other-word",
+       "mountain": "other-word",
+       "cow": "other-word",
+       "cup": "other-word",
+       "kite": "other-word",
+       "bed": "other-word",
+       "bus": "other-word",
+       "bell": "other-word",
+       "book": "other-word"
+      }
+     }
+    ]
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "joining and splitting words in full": "phonological-awareness-blending and phonological-awareness-segmenting go further",
+  "single sounds spoken by a screen": "a browser voice cannot say them reliably; screen tasks use whole words only",
+  "clapping word parts as a test": "it shows beats in a word, not single sounds; a good warm-up, named in the lesson",
+  "taking a sound away (cat without its first sound)": "one of the hardest sound games; the lesson questions have one",
+  "matching sounds to letters": "letter-sound-correspondence covers it"
+ },
+ "lines": {
+  "rhyme-cat": "which one rhymes with cat?",
+  "rhyme-cat.why": "cat and hat end with the same sounds",
+  "rhyme-moon": "which one rhymes with moon?",
+  "rhyme-moon.why": "moon and spoon end with the same sounds",
+  "rhyme-bee": "which one rhymes with bee?",
+  "rhyme-bee.why": "bee, tree and key end with the same sound",
+  "rhyme-sock": "which one rhymes with sock?",
+  "rhyme-sock.why": "sock, clock and rock end with the same sounds",
+  "rhyme-bear": "which one rhymes with bear?",
+  "rhyme-bear.why": "bear and chair end with the same sounds",
+  "start-moon": "which one starts with the same sound as moon?",
+  "start-moon.why": "moon and mountain start with the same sound",
+  "start-cat": "which one starts with the same sound as cat?",
+  "start-cat.why": "cat, cow, cup, key and kite all start with the same sound",
+  "start-bee": "which one starts with the same sound as bee?",
+  "start-bee.why": "bee, ball, bed, bus, bell and book all start with the same sound",
+  "start-sock": "which one starts with the same sound as sock?",
+  "start-sock.why": "sock, sun, spoon and star all start with the same sound",
+  "rhyme-hat": "Which one rhymes with hat?",
+  "rhyme-hat.why": "Hat and cat end with the same sounds.",
+  "rhyme-spoon": "Which one rhymes with spoon?",
+  "rhyme-spoon.why": "Spoon and moon end with the same sounds.",
+  "rhyme-bell": "Which one rhymes with bell?",
+  "rhyme-bell.why": "Bell and shell end with the same sounds.",
+  "rhyme-shell": "Which one rhymes with shell?",
+  "rhyme-shell.why": "Shell and bell end with the same sounds."
+ }
+}

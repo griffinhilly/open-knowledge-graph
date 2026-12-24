@@ -1,0 +1,582 @@
+{
+ "topic": "internet-connectivity-basics",
+ "understand": {
+  "chain": "device, router, modem, provider, internet: each piece can fail alone",
+  "wifi": "Wi-Fi is the last short piece, between device and router",
+  "find": "find the broken piece by asking: what still works?",
+  "kinds": "fiber, cable, DSL, a phone network or a satellite can bring the internet to a house",
+  "lock": "a Wi-Fi password keeps strangers off your network; it does not check websites and messages"
+ },
+ "can": {
+  "order": {
+   "claim": "recognize",
+   "does": "puts the way to a website in order"
+  },
+  "piece": {
+   "claim": "transfer",
+   "does": "says on which side of the router the fault is"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "knows the ways into a house"
+  },
+  "people": {
+   "claim": "explain",
+   "does": "acts out the chain and a fault in it"
+  },
+  "home": {
+   "claim": "explain",
+   "does": "finds the pieces at home and names them"
+  },
+  "speed": {
+   "claim": "explain",
+   "does": "measures, and finds out what makes it slower"
+  }
+ },
+ "errors": {
+  "router-does-it-all": {
+   "looks": "puts the fault in the home although other signs speak against it",
+   "suggests": "the box at home is the only piece one sees",
+   "next": "ask: which devices are affected? what still works?"
+  },
+  "blames-outside": {
+   "looks": "puts the fault outside although only one device or one room has it",
+   "suggests": "it is easy to say: the internet is down",
+   "next": "ask: does it work on another device?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in the opposite order",
+   "suggests": "may have tapped the last one first",
+   "next": "ask: what must be there before anything else can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "swaps two steps",
+   "suggests": "the order may be new",
+   "next": "do it once for real and say each step"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks one that is close",
+   "suggests": "the two are easy to confuse",
+   "next": "put the two side by side: what does one do that the other does not?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that is far off",
+   "suggests": "the word may be new",
+   "next": "show it once on a real screen"
+  }
+ },
+ "lines": {
+  "way": "you open a website on a laptop at home. which way does your request go? put it in order.",
+  "way.why": "Wi-Fi only reaches as far as the router; the modem passes it on to the provider, and the provider to the internet",
+  "back": "the page is on its way to your laptop. put the way in order.",
+  "back.why": "it is the same chain in the other direction",
+  "side": "where is the fault, most likely?",
+  "side.near": "only one device or one spot is affected, so the rest of the chain works",
+  "side.far": "the devices still reach the router, or all of them fail at once; look at the modem and the provider",
+  "come": "which one is it?",
+  "come.why": "each way uses another carrier: light, a TV line, a phone line, radio from a tower or from space",
+  "side.other": "the laptop is on another router; choose your own network",
+  "come.fiber": "fiber carries light through glass",
+  "come.cable": "cable internet uses the TV line",
+  "come.dsl": "DSL uses the telephone line",
+  "come.mobile": "mobile data goes by radio between the phone and a tower",
+  "come.sat": "a satellite in space needs no line and no tower nearby",
+  "come.wifi": "Wi-Fi is the radio piece inside the home, between device and router",
+  "come.ether": "Ethernet is the cable inside the home, between computer and router"
+ },
+ "tasks": [
+  {
+   "id": "the-way-to-a-website",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 8,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "way",
+      "steps": [
+       "Your laptop",
+       "The router",
+       "The modem",
+       "Your internet provider",
+       "The computer that stores the website"
+      ]
+     },
+     {
+      "id": "back",
+      "steps": [
+       "The computer that stores the website",
+       "Your internet provider",
+       "The modem",
+       "The router",
+       "Your laptop"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-side-of-the-router",
+   "can": "piece",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "side",
+    "groups": {
+     "near": "between the device and the router",
+     "far": "beyond the router"
+    },
+    "items": [
+     {
+      "t": "Only the tablet is offline, all others work",
+      "g": "near",
+      "e": {
+       "far": "blames-outside"
+      }
+     },
+     {
+      "t": "It fails in the attic, beside the router it works",
+      "g": "near",
+      "e": {
+       "far": "blames-outside"
+      }
+     },
+     {
+      "t": "Airplane mode is on",
+      "g": "near",
+      "e": {
+       "far": "blames-outside"
+      }
+     },
+     {
+      "t": "The laptop says: wrong Wi-Fi password",
+      "g": "near",
+      "e": {
+       "far": "blames-outside"
+      }
+     },
+     {
+      "t": "The phone does not find the home Wi-Fi",
+      "g": "near",
+      "e": {
+       "far": "blames-outside"
+      }
+     },
+     {
+      "t": "The Wi-Fi switch of the laptop is off",
+      "g": "near",
+      "e": {
+       "far": "blames-outside"
+      }
+     },
+     {
+      "t": "It works by cable, but not by Wi-Fi",
+      "g": "near",
+      "e": {
+       "far": "blames-outside"
+      }
+     },
+     {
+      "t": "The new tablet was never joined to the Wi-Fi",
+      "g": "near",
+      "e": {
+       "far": "blames-outside"
+      }
+     },
+     {
+      "t": "The Wi-Fi drops when the metal door is closed",
+      "g": "near",
+      "e": {
+       "far": "blames-outside"
+      }
+     },
+     {
+      "t": "Every device says: Connected, no internet",
+      "g": "far",
+      "e": {
+       "near": "router-does-it-all"
+      }
+     },
+     {
+      "t": "Laptop on the cable, phone on Wi-Fi: both load nothing",
+      "g": "far",
+      "e": {
+       "near": "router-does-it-all"
+      }
+     },
+     {
+      "t": "The whole street is offline",
+      "g": "far",
+      "e": {
+       "near": "router-does-it-all"
+      }
+     },
+     {
+      "t": "The provider writes: we are repairing a line",
+      "g": "far",
+      "e": {
+       "near": "router-does-it-all"
+      }
+     },
+     {
+      "t": "Wi-Fi bars are full everywhere, no page loads",
+      "g": "far",
+      "e": {
+       "near": "router-does-it-all"
+      }
+     },
+     {
+      "t": "The printer on the Wi-Fi works, no website does",
+      "g": "far",
+      "e": {
+       "near": "router-does-it-all"
+      }
+     },
+     {
+      "t": "A digger has cut the line outside",
+      "g": "far",
+      "e": {
+       "near": "router-does-it-all"
+      }
+     },
+     {
+      "t": "The cable from the wall to the modem is out",
+      "g": "far",
+      "e": {
+       "near": "router-does-it-all"
+      }
+     },
+     {
+      "t": "The modem has no power, the router has",
+      "g": "far",
+      "e": {
+       "near": "router-does-it-all"
+      }
+     },
+     {
+      "t": "Only the phone in the cellar loses its bars",
+      "g": "near",
+      "e": {
+       "far": "blames-outside"
+      }
+     },
+     {
+      "t": "The laptop joined the Wi-Fi of the neighbors",
+      "g": "near",
+      "e": {
+       "far": "blames-outside"
+      },
+      "w": "other"
+     },
+     {
+      "t": "A storm has cut the line to the town",
+      "g": "far",
+      "e": {
+       "near": "router-does-it-all"
+      }
+     },
+     {
+      "t": "The provider says that the bill was not paid",
+      "g": "far",
+      "e": {
+       "near": "router-does-it-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-does-it-come-in",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "matchUp",
+   "params": {
+    "ask": "come",
+    "pairs": [
+     {
+      "q": "Light runs through thin glass threads",
+      "a": "fiber",
+      "near": [
+       "cable internet",
+       "DSL"
+      ],
+      "w": "fiber"
+     },
+     {
+      "q": "It uses the kind of line that brings TV into the house",
+      "a": "cable internet",
+      "near": [
+       "fiber",
+       "DSL"
+      ],
+      "w": "cable"
+     },
+     {
+      "q": "It uses the old telephone line",
+      "a": "DSL",
+      "near": [
+       "cable internet",
+       "fiber"
+      ],
+      "w": "dsl"
+     },
+     {
+      "q": "A phone reaches a tower in town, no router needed",
+      "a": "mobile data",
+      "near": [
+       "satellite",
+       "Wi-Fi"
+      ],
+      "w": "mobile"
+     },
+     {
+      "q": "A dish outside looks up to space",
+      "a": "satellite",
+      "near": [
+       "mobile data",
+       "fiber"
+      ],
+      "w": "sat"
+     },
+     {
+      "q": "Radio between your laptop and the router in the hall",
+      "a": "Wi-Fi",
+      "near": [
+       "mobile data",
+       "Ethernet"
+      ],
+      "w": "wifi"
+     },
+     {
+      "q": "A network cable between your computer and the router",
+      "a": "Ethernet",
+      "near": [
+       "cable internet",
+       "Wi-Fi"
+      ],
+      "w": "ether"
+     },
+     {
+      "q": "The usual way for a cabin far from any line or tower",
+      "a": "satellite",
+      "near": [
+       "DSL",
+       "mobile data"
+      ],
+      "w": "sat"
+     },
+     {
+      "q": "It works on a bus ride and may use up a monthly amount",
+      "a": "mobile data",
+      "near": [
+       "Wi-Fi",
+       "DSL"
+      ],
+      "w": "mobile"
+     },
+     {
+      "q": "Often the fastest of the lines, where it has been laid",
+      "a": "fiber",
+      "near": [
+       "DSL",
+       "cable internet"
+      ],
+      "w": "fiber"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-chain-of-people",
+   "can": "people",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "fault": "the router and the modem no longer touch",
+      "sign": "every device still says it is connected, but no page comes"
+     },
+     {
+      "fault": "the laptop walks too far from the router",
+      "sign": "only the laptop loses it; the others go on"
+     },
+     {
+      "fault": "the provider goes on a break",
+      "sign": "nobody in the street gets a page"
+     },
+     {
+      "fault": "the website goes to sleep",
+      "sign": "one site does not open, all others do"
+     }
+    ]
+   },
+   "materials": "cards with the names laptop, router, modem, provider, website | people, toys or cups to hold them | a ball of paper as the message",
+   "setup": "stand the cards in a row | the message goes from hand to hand to the website and back with a drawing on it",
+   "ask": "play it once without a fault | then this happens: {fault} | ask: what does the person at the laptop see? | answer: {sign} | ask: what would you test to find out which piece it is? | then learner chooses a fault in secret and you ask questions",
+   "watch": [
+    {
+     "see": "asks what the other devices do",
+     "means": "may know the best question",
+     "next": "ask: what does the answer tell you?"
+    },
+    {
+     "see": "says: the Wi-Fi is broken, for every fault",
+     "means": "Wi-Fi is the word people use for all of it",
+     "next": "point: which two hands are the Wi-Fi?"
+    },
+    {
+     "see": "has the message jump over a piece",
+     "means": "the pieces are new",
+     "next": "say what each one passes on"
+    },
+    {
+     "see": "says: at our house the router and the modem are one box",
+     "means": "often true",
+     "next": "hold both cards in one hand"
+    }
+   ],
+   "safety": "clear floor; paper only is thrown"
+  },
+  {
+   "id": "find-it-at-home",
+   "can": "home",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "seek": "the place where the line comes into the home",
+      "tip": "near a TV or phone socket, a box on the wall, or a dish outside"
+     },
+     {
+      "seek": "the modem and the router, or the one box that is both",
+      "tip": "a box with small lights; the lights often have names such as Power, Internet and Wi-Fi"
+     },
+     {
+      "seek": "everything in the home that uses the Wi-Fi",
+      "tip": "not only phones: perhaps a TV, a printer, a loudspeaker, a doorbell"
+     },
+     {
+      "seek": "anything that goes online without the home Wi-Fi",
+      "tip": "a phone with mobile data; a computer on a cable"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "walk through the home together; if there is no internet at home, look at a library or draw a made-up house",
+   "ask": "look for: {seek} | tip: {tip} | learner draws it into a map with lines between the pieces | ask: if this piece stopped, what else would stop? | write on the map whom to call if it is out",
+   "watch": [
+    {
+     "see": "draws the Wi-Fi as waves and the cables as lines",
+     "means": "may see two kinds of links",
+     "next": "ask: where does the Wi-Fi end?"
+    },
+    {
+     "see": "finds only one box",
+     "means": "very common",
+     "next": "write: modem and router in one"
+    },
+    {
+     "see": "finds no box",
+     "means": "some homes use only phones or a shared network",
+     "next": "draw that; it is a chain too"
+    },
+    {
+     "see": "wants to press the small buttons",
+     "means": "one of them can erase all settings",
+     "next": "say: look, do not press"
+    }
+   ],
+   "safety": "look only: no plug, cable or button is touched | no wall box is opened | nobody climbs to a dish or a roof"
+  },
+  {
+   "id": "how-fast-is-it",
+   "can": "speed",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "beside the router",
+      "two": "in the farthest room"
+     },
+     {
+      "one": "early in the morning",
+      "two": "in the evening, when many people are online"
+     },
+     {
+      "one": "while nothing else runs",
+      "two": "while somebody watches a film on another device"
+     },
+     {
+      "one": "by Wi-Fi",
+      "two": "by network cable, if the computer has a socket for it"
+     }
+    ]
+   },
+   "materials": "a phone or a computer at home | a speed test; many search pages show one if you search for: speed test | paper",
+   "setup": "a grown-up or the owner starts the test page | on mobile data a test uses up some of the monthly amount: use the Wi-Fi",
+   "ask": "learner bets: where or when is it faster? | measure three times: {one} | then three times: {two} | write the numbers down; the middle one of three is a fair one | ask: does this explain the difference? what else changed?",
+   "watch": [
+    {
+     "see": "repeats a test because the numbers jump",
+     "means": "may know that one test is not enough",
+     "next": "ask: how far apart were they?"
+    },
+    {
+     "see": "finds no difference",
+     "means": "a true result; the slowest piece may be the line",
+     "next": "ask: which piece of the chain sets the limit?"
+    },
+    {
+     "see": "says: twice the speed, twice as fast websites",
+     "means": "not so; small pages depend on other things too",
+     "next": "try it: does a simple page open faster?"
+    },
+    {
+     "see": "finds the bigger number in the far room",
+     "means": "it happens; it jumps",
+     "next": "measure again, one right after the other"
+    }
+   ],
+   "safety": "a child uses only a machine and an account that a grown-up has allowed; a grown-up decides about settings | eyes on the way, not on the screen | cables out of the way of feet"
+  }
+ ],
+ "left_out": {
+  "joining a network": "connecting-to-the-internet",
+  "setting the password": "securing-home-wifi-password-and-encryption",
+  "traps in messages": "internet-safety-basics"
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/windows/fix-wi-fi-connection-issues-in-windows-9424a1f7-6a3b-65a6-4d78-7f07eee84d2c",
+  "https://support.apple.com/en-us/111786",
+  "https://consumer.ftc.gov/articles/are-public-wi-fi-networks-safe-what-you-need-know",
+  "https://docta.ucm.es/entities/publication/313dbb0d-bee3-4bc7-b24f-3792ce047bf3 (summary only)",
+  "connection types: from memory"
+ ]
+}

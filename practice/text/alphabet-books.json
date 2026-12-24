@@ -1,0 +1,163 @@
+{
+ "title": "Alphabet books",
+ "intro": "Your child is learning that an alphabet book gives each letter a turn, usually with a picture of a word that begins with it. The letter is the mark and the picture is one thing that goes with it. You can start on any page, and nobody needs to know the letters first.",
+ "errors": {},
+ "tasks": {
+  "whose-page": {
+   "title": "Whose letter page",
+   "materials": "An alphabet book, from a library or homemade, that has the letter. Paper and a pen.",
+   "setup": "Write the first letter of {who} large, as a capital or small letter to match the book. Say the letter's name.",
+   "say": "\"Can you find the page with this letter?\" Look at the page together, then ask, \"What would you put here instead?\"",
+   "watch": [
+    {
+     "see": "Matches the shape and stops there.",
+     "means": "Your child may know the letter by its look.",
+     "next": "Ask for the letter's name, then try someone else's letter."
+    },
+    {
+     "see": "Stops at a letter that looks a little like it.",
+     "means": "This is close. Your child is comparing shapes.",
+     "next": "Lay your paper beside the page and ask what is the same and what is not."
+    },
+    {
+     "see": "Sings the alphabet to get there.",
+     "means": "Your child is using the order as a map, which is clever.",
+     "next": "Open the book near the place and sing from there."
+    },
+    {
+     "see": "Stops at a picture they like.",
+     "means": "The pictures are the best part for your child.",
+     "next": "Talk about the picture, show its letter and go on."
+    }
+   ]
+  },
+  "hidden-picture": {
+   "title": "What is hiding",
+   "materials": "An alphabet book and a sheet of paper.",
+   "setup": "Before your child sees the {letter} page, cover its picture and word so that only the big letter shows.",
+   "say": "Ask, \"What is this mark called?\" If your child does not say its sound, say it: {sound}. Say the sound itself, not the letter's name. Ask, \"What could be hiding?\" Then uncover it. For you to know: anything that starts with that sound is a good guess, such as {more}.",
+   "watch": [
+    {
+     "see": "Names the letter and guesses a word that fits.",
+     "means": "Your child may be linking the letter to its sound.",
+     "next": "Hide the picture on a page your child chooses."
+    },
+    {
+     "see": "Remembers the picture from last time.",
+     "means": "Your child knows the book. This is memory and may not be the letter yet.",
+     "next": "Ask what else could hide there, or use a new book."
+    },
+    {
+     "see": "Names a thing when asked for the letter.",
+     "means": "Your child may think the letter is another name for the picture.",
+     "next": "Touch each in turn: \"This is the letter. This is the thing.\""
+    },
+    {
+     "see": "Guesses something that does not fit.",
+     "means": "Your child may be guessing, or thinking of how the word is spelled.",
+     "next": "Say the first sound of each slowly, then uncover the picture together."
+    }
+   ],
+   "values": {
+    "a short b": "the short first sound of \"ball\"",
+    "a short t": "the short first sound of \"table\""
+   }
+  },
+  "one-more-word": {
+   "title": "One more word",
+   "materials": "Nothing. It works after the book is shut.",
+   "setup": "Tell your child, \"In an alphabet book, {letter} could be for {word}.\"",
+   "say": "Say, \"{letter} is for {word}. {letter} is for ...\" and wait. Take turns {place}. For you to know: good answers include {more}.",
+   "watch": [
+    {
+     "see": "Gives a word with the same first sound.",
+     "means": "Your child may hear first sounds.",
+     "next": "Ask for one more, then try a new letter."
+    },
+    {
+     "see": "Gives a word that goes with \"{word}\" in life.",
+     "means": "Your child is linking by meaning instead of sound.",
+     "next": "Say the first sound in \"{word}\" twice, not the letter's name, and look for something near you."
+    },
+    {
+     "see": "Gives a word with the same sound that is written with another first letter, such as \"{near}\".",
+     "means": "Your child has a good ear. Spelling comes later.",
+     "next": "Say, \"Yes, it sounds the same. It is written with another letter.\""
+    },
+    {
+     "see": "Gives a word that begins with the same letter but has another sound, such as \"cheese\" for C or \"shoe\" for S.",
+     "means": "Your child is right by the letter, and alphabet books do this too. Your child may know some spelling.",
+     "next": "Say, \"Yes, that starts with the letter too. Now one with the same first sound as {word}.\""
+    },
+    {
+     "see": "Says \"{word}\" again.",
+     "means": "It is a safe answer. Your child may not see that other words fit.",
+     "next": "Give two words yourself, one of them silly and wrong, and let your child choose."
+    },
+    {
+     "see": "Says nothing or walks off.",
+     "means": "Your child may be tired, or the game may be too long.",
+     "next": "Stop there. Another day, do one turn yourself first."
+    }
+   ],
+   "safety": "On a walk, stop away from traffic."
+  },
+  "printer-mistake": {
+   "title": "The printer's mistake",
+   "materials": "Paper and a pen.",
+   "setup": "Draw two alphabet pages. Put a big {letter} with {right} on one, and a big {letter} with {wrong} on the other. Simple drawings are fine. Name both pictures.",
+   "say": "\"The printer got one page wrong. Which one?\" Then, \"How can we mend it?\" For you to know: the page with {wrong} is wrong. You can draw a new picture, or write a new letter so it says {fix}.",
+   "watch": [
+    {
+     "see": "Finds it and mends it.",
+     "means": "Your child may know the rule of the book as well as its pages. Picking one can be luck, so the mending tells you more.",
+     "next": "Let your child make a wrong page for you."
+    },
+    {
+     "see": "Finds it, but cannot say why.",
+     "means": "Your child hears that something is off.",
+     "next": "Slowly say the letter's sound and then the picture's name."
+    },
+    {
+     "see": "Picks the page with the worse drawing.",
+     "means": "That is fair. Your child is judging the art.",
+     "next": "Draw it again and name both pictures once more."
+    },
+    {
+     "see": "Says both are fine.",
+     "means": "Your child may not be listening for the first sound yet.",
+     "next": "Go back to one page and ask, \"What does it start with?\""
+    }
+   ]
+  },
+  "our-own-page": {
+   "title": "Our own letter page",
+   "materials": "Paper, crayons, old packets and flyers, and glue.",
+   "setup": "Write one big letter that your child chooses. Look together for things that go with it.",
+   "say": "Let your child fill the page. This time your child {how}. You write the words your child tells you. Keep the pages together and add one when you like, in any order.",
+   "watch": [
+    {
+     "see": "Fills it with things that start with the letter.",
+     "means": "Your child may be using the sound.",
+     "next": "Read the page to someone else."
+    },
+    {
+     "see": "Adds things that do not fit.",
+     "means": "It is your child's own page.",
+     "next": "Write their names anyway, and notice together how each one begins."
+    },
+    {
+     "see": "Decorates the letter.",
+     "means": "Your child is spending time with its shape.",
+     "next": "Say the letter's name while your child works."
+    },
+    {
+     "see": "Stops after one thing.",
+     "means": "One thing makes a page.",
+     "next": "Keep it, and make another on another day."
+    }
+   ],
+   "safety": "You do the cutting, or your child uses blunt scissors with you beside them. Keep tiny bits away from a child who puts things in their mouth."
+  }
+ }
+}

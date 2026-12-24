@@ -1,0 +1,11 @@
+{
+ "id": "shape-geometric-versus-organic",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"One of the squares in a corner\"",
+   "new": "    - \"One of the small squares in a corner\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

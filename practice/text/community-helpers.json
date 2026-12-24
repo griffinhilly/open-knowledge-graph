@@ -1,0 +1,194 @@
+{
+ "title": "Community helpers",
+ "intro": "Your child is learning that many people, seen and unseen, keep a town running, and whose work fits which need. It also covers how to get help when there is danger now.",
+ "errors": {
+  "only-the-heroes": {
+   "means": "Your child may be counting only fire, police and doctors, since books and toys show those.",
+   "next": "Ask, \"Who made sure that water comes out of the tap this morning?\""
+  },
+  "works-for-free": {
+   "means": "Your child may think that helpers live from kindness, because helping sounds like a gift.",
+   "next": "Ask, \"How does this person buy bread?\""
+  },
+  "one-experience-for-all": {
+   "means": "Your child may be taking one person's experience for everybody's, since it is the one they know.",
+   "next": "Say, \"Both told what happened to them.\""
+  },
+  "any-problem-is-911": {
+   "means": "Your child may think every trouble is one for 911, since it is the number one learns.",
+   "next": "Ask, \"Is somebody in danger right now?\""
+  },
+  "must-hang-up": {
+   "means": "Your child may want to hang up after a wrong call, for fear of trouble.",
+   "next": "Say, \"Stay on and say that it was a mistake. That is the right thing to do, and it helps them.\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child picked a name close to the right one. They may mix up two neighboring jobs, or may be guessing.",
+   "next": "Say the two side by side and ask what differs."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child picked a name far from the clue. They may not know this word yet, or may be guessing.",
+   "next": "Look the word up together and use it in a sentence today."
+  },
+  "not-in-the-story": {
+   "means": "Your child picked something that the little story does not say. They may have read fast, or may be guessing.",
+   "next": "Read the story again together and put a finger on the words that show it."
+  },
+  "out-stay-out-call": {
+   "means": "Your child left out one of the three steps in a fire: get out, stay out, call. They may be thinking of things, or that somebody else calls.",
+   "next": "Say the three steps together: out, stay out, call from outside."
+  }
+ },
+ "tasks": {
+  "whose-work-fits": {
+   "title": "Whose work fits?",
+   "about": "This checks whether your child can match a need with the helper whose work fits."
+  },
+  "how-does-helping-work": {
+   "title": "How does helping work?",
+   "about": "This checks how your child reasons about pay, volunteers, helpers who need each other and different experiences."
+  },
+  "one-job-stands-still": {
+   "title": "One job stands still",
+   "materials": "Paper and a pencil.",
+   "setup": "Ask your child to imagine that for one week nobody does this work: {job}.",
+   "say": "Say, \"Tell me what happens on day one, day three and day seven. Write or draw the three days.\" Ask, \"Who notices it first? Who is in most trouble? Who would try to fill in? Which other helpers can then not do their work?\" Last ask, \"When did you last see somebody do this work? What could one say to them? How could you check whether you are right?\" One way is to ask somebody who does the work.",
+   "watch": [
+    {
+     "see": "Sees that one thing leads to the next.",
+     "means": "Your child sees the chain.",
+     "next": "Ask, \"And after a month?\""
+    },
+    {
+     "see": "Says nothing would happen.",
+     "means": "The work may be unseen.",
+     "next": "Ask, \"Where does it go? Who takes it over?\""
+    },
+    {
+     "see": "Worries that it will come true.",
+     "means": "Your child is thinking it through.",
+     "next": "Say, \"People take turns, and there are plans for that.\""
+    },
+    {
+     "see": "Says that anybody could do it.",
+     "means": "It sounds easy.",
+     "next": "Ask, \"What does one have to know for it?\""
+    }
+   ]
+  },
+  "practice-the-call": {
+   "title": "Practice the call",
+   "materials": "A toy phone, a block or a banana. Never a real phone, and no old phone either, because it can still reach 911.",
+   "setup": "You play the voice at 911. The scene: {scene}.",
+   "say": "First ask, \"Is this one for 911?\" If it is, your child says it is safe to stand here, then \"calls\". Ask, \"911, where are you? What happened? Is anybody hurt? What is your name?\" Your child answers and stays on until you say, \"You may hang up now.\" If it is not one for 911, ask, \"Whom would you ask?\" Then practice a call made by mistake: stay on and say it was a mistake. Last ask, \"Do you know your address? How do you say it?\" If your child has no fixed address, two homes or a new one, practice what to say instead: street signs, a shop, the school, what they can see.",
+   "watch": [
+    {
+     "see": "Says the place first.",
+     "means": "That is just right. Help can then come even if the line breaks.",
+     "next": "Say, \"That is the most important thing.\""
+    },
+    {
+     "see": "Does not know the address.",
+     "means": "Many children do not.",
+     "next": "Write it on a card near the door or the phone and practice it as a rhyme. If the place changes often, practice naming what your child can see from there."
+    },
+    {
+     "see": "Calls for the small problem too.",
+     "means": "That is better once too often.",
+     "next": "Say, \"If you are in doubt, call. For a lost toy, ask me.\""
+    },
+    {
+     "see": "Gets frightened.",
+     "means": "The scene is too near.",
+     "next": "Stop. Say, \"Grown-ups look after this. We only practice.\""
+    },
+    {
+     "see": "Is afraid of the police or of trouble at home.",
+     "means": "Some have reasons.",
+     "next": "Say, \"The person at 911 sends help for whoever is hurt.\" Ask nothing more. Your child may tell or not."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Never dial for practice. In real danger, get out or away first, then call, and never go back in. A child who is alone with an ill person calls. If hearing or speech is hard, ask your town whether one can text to 911.",
+   "values": {
+    "thick smoke comes out of the kitchen (one for 911: out first, then call from outside)": "thick smoke comes out of the kitchen (this one is for 911: out first, then call from outside)",
+    "the cat sits in a tree and looks down (not one for 911: ask a grown-up)": "the cat sits in a tree and looks down (this is not one for 911: ask a grown-up)",
+    "somebody has been hit by a car, and you stand on the sidewalk (one for 911: stay on the sidewalk)": "somebody has been hit by a car, and you stand on the sidewalk (this one is for 911: stay on the sidewalk)",
+    "the homework is lost (not one for 911: ask at home or at school)": "the homework is lost (this is not one for 911: ask at home or at school)",
+    "a grown-up at home has fallen and does not answer (one for 911)": "a grown-up at home has fallen and does not answer (this one is for 911)"
+   }
+  },
+  "ask-a-helper": {
+   "title": "Ask a helper",
+   "materials": "Paper and a pencil.",
+   "setup": "Choose a helper you both meet anyway, when there is a quiet minute: {who}. Stay with your child.",
+   "say": "Your child asks two questions: \"What do most people not know about your work?\" and \"Who helps you with it?\" Then your child says thank you. At home, draw this person's chain of helpers. If you do not meet anybody this week, write a short thank-you note without your address and hand it over together.",
+   "watch": [
+    {
+     "see": "The helper has no time.",
+     "means": "They are at work.",
+     "next": "Say thank you and ask when it suits."
+    },
+    {
+     "see": "Your child does not dare.",
+     "means": "This is quite usual.",
+     "next": "You ask and your child listens. Next time your child asks one question."
+    },
+    {
+     "see": "Learns something new.",
+     "means": "That is what it is for.",
+     "next": "Tell it to somebody tonight."
+    },
+    {
+     "see": "Would rather not talk to somebody in uniform.",
+     "means": "Respect that.",
+     "next": "Take another helper and ask nothing."
+    }
+   ],
+   "safety": "Stay beside your child. Your child goes nowhere with anybody."
+  }
+ },
+ "lines": {
+  "help": "Whose work is this? Tap one. Then tap the check mark.",
+  "help.m1": "Paramedics treat people on the spot and on the way to the hospital.",
+  "help.m2": "Nurses look after patients by day and by night.",
+  "help.m3": "Pharmacists know medicines and how they mix.",
+  "help.m4": "Veterinarians are doctors for animals.",
+  "help.m5": "Firefighters put out fires and get people out.",
+  "help.m6": "Only trained line workers go near it. All others stay far away and call.",
+  "help.m7": "Plumbers repair water pipes.",
+  "help.m8": "Librarians find books and answers.",
+  "help.m9": "Mail carriers bring letters and packages to each address.",
+  "help.m10": "Sanitation workers take away trash, so rats and sickness stay away.",
+  "help.m11": "Crossing guards stop the cars.",
+  "help.m12": "One bus takes them all.",
+  "help.m13": "Custodians keep a school clean, warm and in order.",
+  "help.m14": "Teachers explain things and practice them with a class.",
+  "help.m15": "Farmers grow crops and keep animals.",
+  "help.m16": "Interpreters say in one language what was said in another.",
+  "hlp.vol": "What are they? Tap one. Then tap the check mark.",
+  "hlp.vol.why": "More than half of the firefighters in the United States are volunteers. They have other jobs too.",
+  "hlp.pay": "What do you say? Tap one. Then tap the check mark.",
+  "hlp.pay.why": "Nursing is her job, and she lives from it.",
+  "hlp.water": "How many helpers had worked? Tap one. Then tap the check mark.",
+  "hlp.water.why": "When their work goes well, nobody notices it.",
+  "hlp.chain": "What does this show? Tap one. Then tap the check mark.",
+  "hlp.chain.why": "Mechanics, water workers and snowplow drivers are part of the rescue.",
+  "hlp.police": "What is right? Tap one. Then tap the check mark.",
+  "hlp.police.why": "People have different experiences. Officers must treat everybody fairly. That has not always happened, and Black people and Native people, among others, have often been treated unfairly. People can complain, and rules for the police can be changed.",
+  "hlp.lib": "What is the best plan? Tap one. Then tap the check mark.",
+  "hlp.lib.why": "Nobody is in danger. 911 is for danger now.",
+  "hlp.wrong": "What should Mo do? Tap one. Then tap the check mark.",
+  "hlp.wrong.why": "If Mo hangs up, they may call back or send somebody to look. That takes time from other people.",
+  "hlp.home": "Is he a helper? Tap one. Then tap the check mark.",
+  "hlp.home.why": "A community lives from both, paid jobs and neighbors.",
+  "hlp.night": "What would happen without them? Tap one. Then tap the check mark.",
+  "hlp.night.why": "Much help happens while others sleep.",
+  "hlp.smoke": "What now? Tap one. Then tap the check mark.",
+  "hlp.smoke.why": "Get out first and stay out. Then call and say where you are: the address, or what you can see."
+ }
+}

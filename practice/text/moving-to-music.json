@@ -1,0 +1,157 @@
+{
+ "title": "Moving to music",
+ "intro": "Your child is learning to let the body answer what the ears hear: sway, clap, stamp or dance. Big, small, sitting down and still are all fine. Moving exactly on the beat comes slowly and is easier with a partner.",
+ "errors": {},
+ "tasks": {
+  "copy-me-dancing": {
+   "title": "Dance leader",
+   "materials": "{music}.",
+   "setup": "Make room to move. Your child leads and you follow.",
+   "say": "\"You are the dance leader. I do what you do. Move with {part}.\" After a while, swap. Then nobody copies, and each of you does your own dance.",
+   "watch": [
+    {
+     "see": "Makes up moves.",
+     "means": "Your child has ideas of their own.",
+     "next": "Copy the moves closely and name one: \"You are rocking.\""
+    },
+    {
+     "see": "Stands still and watches or listens.",
+     "means": "Listening counts.",
+     "next": "Sway gently yourself, without asking your child to."
+    },
+    {
+     "see": "Copies you instead.",
+     "means": "Your child may want company, or a first idea.",
+     "next": "Do two small moves and let your child pick."
+    },
+    {
+     "see": "Runs wildly.",
+     "means": "Your child is excited.",
+     "next": "Change to a slow song, or to a sitting dance."
+    }
+   ],
+   "safety": "Keep the floor clear. Use bare feet or shoes, not socks. Keep music at low to middle volume. Never lift or swing a child by the hands or arms."
+  },
+  "rock-together": {
+   "title": "Move in time together",
+   "materials": "Your voice.",
+   "setup": "Stand or sit facing each other. Let your child start to {move}, and join in at your child's speed.",
+   "say": "Sing {song} at the speed your child is moving, for ten or more moves together. Then stop moving but keep singing, and see whether your child goes on. After that, move again a tiny bit slower.",
+   "watch": [
+    {
+     "see": "Stays with you.",
+     "means": "Your child is moving in time with a person.",
+     "next": "Sing on and let your child keep it going alone."
+    },
+    {
+     "see": "Moves evenly at their own speed.",
+     "means": "Your child has a beat of their own, and it is not yours yet.",
+     "next": "Go back to your child's speed and join it."
+    },
+    {
+     "see": "Moves in bursts.",
+     "means": "Your child is having fun, or the beat is hard to hold.",
+     "next": "March or rock side by side, touching."
+    },
+    {
+     "see": "Stops when you stop.",
+     "means": "Your child is following with eyes as well as ears.",
+     "next": "Sing with your body still, a little stronger on the beat."
+    },
+    {
+     "see": "Follows when you slow down.",
+     "means": "Your child is listening or watching for change. Slowing down is hard.",
+     "next": "Change the move and keep the speed."
+    }
+   ],
+   "safety": "Keep the floor clear. Use bare feet or shoes, not socks. Keep music at low to middle volume. Never lift or swing a child by the hands or arms."
+  },
+  "three-dances-one-song": {
+   "title": "Three dances, one song",
+   "materials": "A phone or radio and one song.",
+   "setup": "Play the same song, or the same part of it, each time.",
+   "say": "\"First, {one}.\" Then, \"Now {two}.\" Then, \"Now a dance nobody has seen before, your own.\" Ask, \"Which one do you want to do again?\"",
+   "watch": [
+    {
+     "see": "Finds a different move each time.",
+     "means": "Your child can answer one song in many ways.",
+     "next": "Let your child set three dances for you."
+    },
+    {
+     "see": "Does the same move three times.",
+     "means": "Your child likes that one, or has no new idea yet.",
+     "next": "Change only one thing: do the same move, but tiny."
+    },
+    {
+     "see": "Goes against the music, such as slow to a fast song.",
+     "means": "That is a fair choice.",
+     "next": "Ask, \"Shall I try it your way too?\""
+    },
+    {
+     "see": "Sits down.",
+     "means": "Your child is tired, or done.",
+     "next": "Stop. Let the hands dance if your child wants."
+    }
+   ],
+   "safety": "Keep the floor clear. Use bare feet or shoes, not socks. Keep music at low to middle volume. Never lift or swing a child by the hands or arms."
+  },
+  "it-comes-back": {
+   "title": "When it comes back",
+   "materials": "Your voice, or a recorded song your child knows.",
+   "setup": "Choose a song with a part that comes back, such as a chorus, and know where it comes. Sing or play it once first.",
+   "say": "\"Every time this part comes back, {move}.\" Sing that part so your child knows it. In the other parts your child moves any way or rests. Play or sing it all. The second time, do not start first.",
+   "watch": [
+    {
+     "see": "Does the move when the part comes.",
+     "means": "Your child hears that the part is back.",
+     "next": "Let your child pick a second move for the other part."
+    },
+    {
+     "see": "Waits for you to start.",
+     "means": "Your child is following with eyes, and not with ears yet.",
+     "next": "Look away or sit behind your child for the next turn."
+    },
+    {
+     "see": "Does the move all the time.",
+     "means": "Your child likes it, or the part is hard to pick out.",
+     "next": "Sing only the end of the other part and then the part that comes back."
+    },
+    {
+     "see": "Starts a bit late.",
+     "means": "Your child needs a moment to know it, and that is fine.",
+     "next": "Sing the first word a bit stronger."
+    }
+   ],
+   "safety": "Keep the floor clear. Use bare feet or shoes, not socks. Keep music at low to middle volume. Never lift or swing a child by the hands or arms."
+  },
+  "let-it-dance": {
+   "title": "Let it dance",
+   "materials": "{thing}.",
+   "setup": "This is good for a child who does not want to dance or be looked at.",
+   "say": "Play or sing something {kind}. Say, \"Let us see how this one dances.\" Make another thing dance alongside. Your child decides when the dance ends.",
+   "watch": [
+    {
+     "see": "Moves the thing with the music.",
+     "means": "Your child is listening through their hands.",
+     "next": "Change the music and wait."
+    },
+    {
+     "see": "Moves it any way at all.",
+     "means": "Your child is playing, and that is fine.",
+     "next": "Join in without a word."
+    },
+    {
+     "see": "Drops it and dances too.",
+     "means": "Your child is ready to move.",
+     "next": "Dance along."
+    },
+    {
+     "see": "Watches yours dance.",
+     "means": "Your child is taking part by looking.",
+     "next": "Keep going, and put your child's thing within reach."
+    }
+   ],
+   "safety": "Keep a towel in the hands, not over the face or round the neck. Keep the floor clear and the volume low."
+  }
+ }
+}

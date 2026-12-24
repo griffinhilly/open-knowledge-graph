@@ -1,0 +1,513 @@
+{
+ "topic": "authors-we-know",
+ "understand": {
+  "style": "authors have habits: the words, the length of sentences, the kind of people, the jokes, the endings; together they are called style",
+  "some": "one book is not enough to know a style; two or three give a good guess, never a promise",
+  "person": "the one who tells the story is not the author, and a book does not show what the author is like at home",
+  "name": "a name on a cover can be a pen name; sometimes several people share it",
+  "taste": "you may love an author nobody knows and dislike a famous one; both are fine",
+  "find": "to find more, use the last name and say what you liked and why",
+  "voices": "people who tell stories aloud have a style too, so a home without books has it as well"
+ },
+ "can": {
+  "habit": {
+   "claim": "recognize",
+   "does": "names the habit of writing that a line shows"
+  },
+  "sure": {
+   "claim": "recognize",
+   "does": "says what a few books can and cannot tell about an author"
+  },
+  "blind": {
+   "claim": "explain",
+   "does": "tells which pieces come from the same author or teller, and by what"
+  },
+  "borrow": {
+   "claim": "produce",
+   "does": "tells the same small event in two styles"
+  },
+  "facts": {
+   "claim": "transfer",
+   "does": "tests a belief about authors on real ones"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "picks a close neighbor of the right answer",
+   "suggests": "may be settling on the first one that seems to fit",
+   "next": "read all three, then try each one before choosing"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer the clue does not fit",
+   "suggests": "may be new, or a guess",
+   "next": "read the clue again and say in own words what it tells"
+  },
+  "not-in-the-text": {
+   "looks": "picks something the text does not say",
+   "suggests": "may be filling a gap with own ideas",
+   "next": "ask: which words say so?"
+  },
+  "one-is-all": {
+   "looks": "is sure about all books after one or a few",
+   "suggests": "may turn a good guess into a rule",
+   "next": "ask: could the next one be different?"
+  },
+  "book-is-the-person": {
+   "looks": "takes the author for the people in the book",
+   "suggests": "may not keep the writer and the story apart",
+   "next": "ask: does somebody who writes about dragons keep one?"
+  },
+  "looks-up-the-first-name": {
+   "looks": "looks under the first name",
+   "suggests": "names in lists often start with the last name",
+   "next": "ask: which part of the name does the family share?"
+  },
+  "looks-up-the-title": {
+   "looks": "looks under the title",
+   "suggests": "may not know how this shelf is ordered",
+   "next": "read again how the books stand"
+  },
+  "fame-decides": {
+   "looks": "goes by fame or by size",
+   "suggests": "may think others know better what suits you",
+   "next": "ask: what would tell you if you like it?"
+  },
+  "taste-is-a-grade": {
+   "looks": "takes liking or not liking for good or bad",
+   "suggests": "may see taste as a test",
+   "next": "ask: is there a food you do not like that is still good food?"
+  },
+  "misses-the-reason": {
+   "looks": "overlooks the reason that was given",
+   "suggests": "may listen for the title only",
+   "next": "ask: which words come after because?"
+  },
+  "one-name-one-person": {
+   "looks": "takes the name on the book for one person",
+   "suggests": "that is so for most books, but not here",
+   "next": "read the letter again"
+  }
+ },
+ "tasks": [
+  {
+   "id": "hear-the-habit",
+   "can": "habit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "habit",
+    "pairs": [
+     {
+      "q": "The moon was thin, the night was deep, and no one in the house could sleep.",
+      "a": "writing in rhyme",
+      "w": "rhyme",
+      "near": [
+       "full of noises"
+      ]
+     },
+     {
+      "q": "The flibbet zworped twice and ran up the quonkle.",
+      "a": "inventing words",
+      "w": "words",
+      "near": [
+       "full of noises"
+      ]
+     },
+     {
+      "q": "You there, holding this page: have you ever lost a goat?",
+      "a": "talking to the reader",
+      "w": "reader",
+      "near": [
+       "telling it in letters"
+      ]
+     },
+     {
+      "q": "It rained. He ran. He fell. He got up.",
+      "a": "very short sentences",
+      "w": "short",
+      "near": [
+       "the same line again and again"
+      ]
+     },
+     {
+      "q": "The gate went clang, the pipe went drip, and the wind went whoo.",
+      "a": "full of noises",
+      "w": "sounds",
+      "near": [
+       "inventing words"
+      ]
+     },
+     {
+      "q": "Her hair was like a nest, and her laugh was like an old gate.",
+      "a": "comparing one thing with another",
+      "w": "like",
+      "near": [
+       "stretching the truth"
+      ]
+     },
+     {
+      "q": "In his bag he had string, a spoon, two keys, a plum, a map and a bell.",
+      "a": "long lists",
+      "w": "list",
+      "near": [
+       "smells and tastes"
+      ]
+     },
+     {
+      "q": "Dear Aunt Bo, the goat is back. I will write more soon. Your Pim",
+      "a": "telling it in letters",
+      "w": "letters",
+      "near": [
+       "talking to the reader"
+      ]
+     },
+     {
+      "q": "He was so tall that clouds got stuck in his ears.",
+      "a": "stretching the truth",
+      "w": "stretch",
+      "near": [
+       "comparing one thing with another"
+      ]
+     },
+     {
+      "q": "“Not today,” said the cook. “Not today,” said the queen. “Not today,” said the twins.",
+      "a": "the same line again and again",
+      "w": "again",
+      "near": [
+       "very short sentences"
+      ]
+     },
+     {
+      "q": "The bread was warm, the butter ran, and the whole street was garlic and soup.",
+      "a": "smells and tastes",
+      "w": "taste",
+      "near": [
+       "long lists"
+      ]
+     },
+     {
+      "q": "“I am tired of feet,” sighed the left shoe.",
+      "a": "letting things talk",
+      "w": "things",
+      "near": [
+       "stretching the truth"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-can-you-say",
+   "can": "sure",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "sure",
+    "items": [
+     {
+      "id": "one",
+      "show": "Kai has read one book by Mo Finch. It made him laugh on every page.",
+      "a": "this one book made him laugh",
+      "no": {
+       "all Finch’s books are funny": "one-is-all",
+       "Mo Finch laughs a lot at home": "book-is-the-person"
+      }
+     },
+     {
+      "id": "three",
+      "show": "Ana has read three books by Lena Rook. All three happen at sea. Now she picks up a fourth one.",
+      "a": "it may happen at sea, too",
+      "no": {
+       "it must happen at sea": "one-is-all",
+       "the author lives on a ship": "book-is-the-person"
+      }
+     },
+     {
+      "id": "bear",
+      "show": "Ira Stone writes as a bear. In every book the bear says “I”.",
+      "a": "he likes to let a bear tell it",
+      "no": {
+       "he is as wild as a bear": "book-is-the-person",
+       "he owns a big bear": "not-in-the-text"
+      }
+     },
+     {
+      "id": "shelf",
+      "show": "Ben loved The Lost Bell by Ana Reyes. In his library, stories stand in order of the author’s last name.",
+      "a": "on the shelf with R",
+      "no": {
+       "on the shelf with A": "looks-up-the-first-name",
+       "on the shelf with L": "looks-up-the-title"
+      }
+     },
+     {
+      "id": "new",
+      "show": "Jo loves the books of a famous author. Her friend Nia hands her a book by somebody Jo has never heard of.",
+      "a": "read the first few pages",
+      "no": {
+       "look at how famous the author is": "fame-decides",
+       "count how many pages it has": "fame-decides"
+      }
+     },
+     {
+      "id": "dislike",
+      "show": "Everybody in Max’s class loves the books of Pia Holt. Max has tried two of them, and he does not enjoy them.",
+      "a": "her books are not for him now",
+      "no": {
+       "he is a bad reader": "taste-is-a-grade",
+       "her books are bad": "taste-is-a-grade"
+      }
+     },
+     {
+      "id": "changed",
+      "show": "Tom Birch wrote ten funny books. His new one is quiet and sad. On the back it says: by the author of The Singing Pig.",
+      "a": "it is not like his other books",
+      "no": {
+       "somebody else must have written it": "one-is-all",
+       "the funny books are gone": "not-in-the-text"
+      }
+     },
+     {
+      "id": "friend",
+      "show": "Lu tells the librarian: “I liked this book because the brothers argue and still help each other.”",
+      "a": "it says what Lu liked in it",
+      "no": {
+       "it tells who wrote the book": "misses-the-reason",
+       "it proves that the book is the best": "taste-is-a-grade"
+      }
+     },
+     {
+      "id": "name",
+      "show": "On ten mystery books stands the name C. West. In a letter one of the writers says: “Four of us wrote as C. West.”",
+      "a": "four people who used one name",
+      "no": {
+       "one person called C. West": "one-name-one-person",
+       "nobody can ever know": "not-in-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-hand",
+   "can": "blind",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "three books, two of them by the same author"
+     },
+     {
+      "things": "three songs, two of them by the same singer or band"
+     },
+     {
+      "things": "three short true stories that you tell, two the way one person in your family tells things, and one the way somebody else does"
+     },
+     {
+      "things": "three comics or cartoons, two of them made by the same person"
+     }
+    ]
+   },
+   "materials": "{things}",
+   "setup": "choose in secret: two pieces from the same one, and a third from somebody else | cover the names",
+   "ask": "read or play a short piece of each, without saying who it is | ask: which two come from the same one? what gave it away? | listen for reasons such as words, length of sentences, jokes, what it is about, how it ends | then show the names | ask: what would the next one by the same person probably have? what might surprise you?",
+   "watch": [
+    {
+     "see": "names something in the words or the sound",
+     "means": "may be hearing a style",
+     "next": "swap: child chooses three and you guess"
+    },
+    {
+     "see": "goes by the topic only, such as both have dogs",
+     "means": "a fair clue, but somebody else can write about dogs",
+     "next": "ask: how do they say it?"
+    },
+    {
+     "see": "picks the wrong two and gives a reason",
+     "means": "styles can be close, and people change theirs",
+     "next": "look for one thing that all three share"
+    },
+    {
+     "see": "has no idea",
+     "means": "the pieces may be too short or too alike",
+     "next": "take three that are very different, such as one that rhymes"
+    }
+   ],
+   "safety": "online: you choose the pieces and sit beside your child"
+  },
+  {
+   "id": "two-ways-to-say-it",
+   "can": "borrow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "a man looked for his glasses, and they were on his nose",
+      "one": "very short sentences",
+      "two": "one long sentence with many ands"
+     },
+     {
+      "event": "a hen walked into a shop",
+      "one": "talking to the listener: you will not believe this",
+      "two": "as a letter to an aunt"
+     },
+     {
+      "event": "the soup boiled over",
+      "one": "full of noises",
+      "two": "very calm, like the news"
+     },
+     {
+      "event": "it snowed, and the bus did not come",
+      "one": "as if it were the best day ever",
+      "two": "grumpy about every single thing"
+     }
+    ]
+   },
+   "materials": "none; paper if you like",
+   "setup": "what happened: {event}",
+   "ask": "child tells it in the first style: {one} | then again in the second: {two} | ask after each: how did you do that? | then ask: which was more fun to tell? which would you like to read for a whole book? | last: do you have a habit of your own? you may tell child a kind one that you have noticed",
+   "watch": [
+    {
+     "see": "the two sound different, and what happened stays the same",
+     "means": "may see that style is how, not what",
+     "next": "child thinks of a third style for you to try"
+    },
+    {
+     "see": "changes what happens instead",
+     "means": "may mix up the story and the way of telling it",
+     "next": "say the event again and ask: how else could somebody say that?"
+    },
+    {
+     "see": "finds one of them hard",
+     "means": "habits need practice",
+     "next": "you do the first sentence"
+    },
+    {
+     "see": "tells it in own way",
+     "means": "that is a style too",
+     "next": "say what you heard in it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "is-that-so",
+   "can": "facts",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "The name on the cover is always the real name.",
+      "fact": "Dr. Seuss was called Theodor Seuss Geisel. For some books that others illustrated he took the name Theo LeSieg. LeSieg is Geisel written backward.",
+      "better": "a name on a cover can be a pen name"
+     },
+     {
+      "claim": "One name on the cover means one writer.",
+      "fact": "Carolyn Keene stands on the Nancy Drew mysteries. She never lived. Several people wrote the books under that name; Mildred Wirt Benson wrote many of the early ones.",
+      "better": "sometimes a group shares one name"
+     },
+     {
+      "claim": "An author always writes the same kind of book.",
+      "fact": "A. A. Milne wrote Winnie-the-Pooh. He also wrote plays, poems and a murder mystery for grown-ups.",
+      "better": "an author may write very different things, and not all of it for young readers"
+     }
+    ]
+   },
+   "materials": "none; a library or a trusted site if you want to look further",
+   "setup": "say: somebody told me: {claim}",
+   "ask": "ask: what do you think? how could we find out? | then tell: {fact} | ask: so what is a better way to say it? | one better way: {better} | if you have a book here, look for the name of the author, and for a line about them at the back",
+   "watch": [
+    {
+     "see": "makes the claim smaller: some, many, not always",
+     "means": "may be learning to be careful with rules",
+     "next": "ask: how many books would you want to see before you say many?"
+    },
+    {
+     "see": "is surprised",
+     "means": "most readers are",
+     "next": "ask: does it change how you like the books?"
+    },
+    {
+     "see": "asks how anybody knows",
+     "means": "a very good question",
+     "next": "look together: letters, interviews, a library page"
+    },
+    {
+     "see": "does not know the books",
+     "means": "no need to; the fact stands without them",
+     "next": "ask the same about a singer or a maker of cartoons"
+    }
+   ],
+   "safety": "online only with you beside your child; an author may also write books for grown-ups: look at a new one first"
+  }
+ ],
+ "left_out": {
+  "who is the best author": "taste; never marked",
+  "telling author and illustrator apart": "author-and-illustrator-roles covers it",
+  "naming real authors in a game": "it would test which books a home has",
+  "writing to an author": "needs an address; a grown-up can do it with child"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dr._Seuss",
+  "https://en.wikipedia.org/wiki/Carolyn_Keene",
+  "https://en.wikipedia.org/wiki/A._A._Milne",
+  "https://www.education.ne.gov/wp-content/uploads/2019/03/Improving-Reading-Comprehension-in-Kindergarten-through-3rd-Grade-Recommendation-2.pdf"
+ ],
+ "lines": {
+  "habit": "which habit of writing do you hear in this line?",
+  "habit.why": "look at how it is said, not only at what it is about",
+  "habit.rhyme": "deep and sleep end with the same sound",
+  "habit.words": "flibbet, zworped and quonkle are made up for fun",
+  "habit.reader": "the line speaks to you, who are reading it",
+  "habit.short": "no sentence has more than three words",
+  "habit.sounds": "clang, drip and whoo let you hear the place",
+  "habit.like": "hair like a nest, a laugh like a gate: one thing helps you see another",
+  "habit.list": "the sentence names one thing after another",
+  "habit.letters": "it starts with Dear and ends with the name of the one who writes",
+  "habit.stretch": "nobody is as tall as that; it is made much bigger for fun",
+  "habit.again": "not today comes back three times",
+  "habit.taste": "bread, butter, garlic, soup: you could almost eat it",
+  "habit.things": "a shoe speaks as if it were a person",
+  "sure.one": "what does Kai know for sure?",
+  "sure.one.why": "he has read one book; the others may be different, and a book does not tell what the author is like at home",
+  "sure.three": "what is a good guess about the fourth book?",
+  "sure.three.why": "three books make a good guess, not a promise; authors try new things",
+  "sure.bear": "what do we know about Ira Stone?",
+  "sure.bear.why": "the one who tells the story is made up by the author; the author is a person",
+  "sure.shelf": "where does Ben look for more books by her?",
+  "sure.shelf.why": "Reyes is the last name, and it begins with R",
+  "sure.new": "how can Jo find out if she likes it?",
+  "sure.new.why": "famous or thick says nothing about whether it suits her; the first pages do",
+  "sure.dislike": "what does that tell us?",
+  "sure.dislike.why": "readers have different tastes; it is no fault of his or hers",
+  "sure.changed": "why might a reader be surprised?",
+  "sure.changed.why": "it is the same author; writers can change their style",
+  "sure.friend": "why does that help the librarian?",
+  "sure.friend.why": "with the reason the librarian can look for other books with such brothers",
+  "sure.name": "who wrote the books?",
+  "sure.name.why": "the letter says that four wrote them; a made-up name on a book is called a pen name"
+ }
+}

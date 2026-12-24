@@ -1,0 +1,175 @@
+{
+ "title": "Calming down with counting",
+ "intro": "Counting slowly together gives a short pause before doing something. The feeling and the problem may still be there afterward, so the next step matters. It is an offer, and some children do not like it.",
+ "errors": {},
+ "tasks": {
+  "count-the-slow-thing": {
+   "title": "Slow counting game",
+   "materials": "Nothing but you.",
+   "setup": "Pick a calm moment {when}, not while your child is upset.",
+   "say": "\"Let us count something slowly.\" Together, {move}. Count to {n}, one number for each. Leave a breath of quiet after each number. Then ask, \"Do you want another one, or a different way?\"",
+   "watch": [
+    {
+     "see": "Counts along slowly.",
+     "means": "Your child likes the slow beat.",
+     "next": "Let your child choose what to count next."
+    },
+    {
+     "see": "Rushes.",
+     "means": "Counting fast is more fun. This is common.",
+     "next": "Make each move bigger and slower, or count in a sleepy voice."
+    },
+    {
+     "see": "Mixes up the numbers.",
+     "means": "The slow part matters here, and the numbers do not.",
+     "next": "Go on, and you say the numbers."
+    },
+    {
+     "see": "Does not want to.",
+     "means": "It is not for your child, or not now.",
+     "next": "Leave it, and try something else another day."
+    }
+   ],
+   "safety": "This is a game, with no score. Keep the floor clear when walking."
+  },
+  "count-with-pip": {
+   "title": "Count with Pip",
+   "materials": "Two toys, Pip and Mo.",
+   "setup": "Act out: {event}. Pip says, \"I want to {urge}!\"",
+   "say": "\"Wait, Pip. Let us count with you, slowly.\" Count to five together, holding Pip gently back from Mo. Then ask, \"What does Pip want? What can Pip do now that hurts nobody? Show me.\" One way is to {then} Other safe ways are fine.",
+   "watch": [
+    {
+     "see": "Shows Pip a safe thing to do.",
+     "means": "Your child is linking the pause to a next step.",
+     "next": "Play it on. What does Mo do?"
+    },
+    {
+     "see": "Counts and stops there.",
+     "means": "Counting has become the end of the story.",
+     "next": "Say, \"Pip is still here. What now?\""
+    },
+    {
+     "see": "Lets Pip {urge}.",
+     "means": "Trying it out in play is common.",
+     "next": "Keep it pretend. Have Mo say, \"Ow, that hurt.\" Count again and find another way."
+    },
+    {
+     "see": "Says that Mo should make it right.",
+     "means": "Your child sees what is fair.",
+     "next": "Ask, \"What could Pip say to Mo?\""
+    }
+   ],
+   "safety": "Pretend only, with nothing thrown.",
+   "values": {
+    "say: I was building that; please help me fix it": "say, \"I was building that. Please help me fix it.\"",
+    "say: I was using that; can I have it back?": "say, \"I was using that. Can I have it back?\"",
+    "say: it was my turn; I go next": "say, \"It was my turn. I go next.\"",
+    "tell Mo: do not laugh, I hurt myself; or go to a grown-up for a cuddle": "tell Mo, \"Do not laugh, I hurt myself,\" or go to a grown-up for a cuddle."
+   }
+  },
+  "still-cross": {
+   "title": "The feeling stays",
+   "materials": "A toy as Pip, a cushion and an empty cup.",
+   "setup": "Tell this story: {event}. Pip counted slowly to five. Pip is still {feel}.",
+   "say": "Speak for Pip: \"I counted, and it is not gone. Did I do it wrong?\" Ask, \"What would you tell Pip?\" The answer is no, Pip did nothing wrong. Counting is a little wait, and the feeling may stay. Then ask, \"What else could Pip try?\" It could be counting again, a cuddle, a quiet place, a drink or telling a grown-up.",
+   "watch": [
+    {
+     "see": "Tells Pip it is ok, or offers something.",
+     "means": "Your child knows counting is one thing among many.",
+     "next": "Let Pip try it and say if it helped a bit."
+    },
+    {
+     "see": "Tells Pip to count more.",
+     "means": "That is fair. More time can help.",
+     "next": "Count again, then ask what else."
+    },
+    {
+     "see": "Says Pip did it wrong.",
+     "means": "Your child may think it should always work.",
+     "next": "Say, \"Sometimes it helps. Sometimes it does not.\""
+    },
+    {
+     "see": "Is not sure.",
+     "means": "It is a hard question.",
+     "next": "Show a cushion to cuddle and a cup to drink from, and let your child choose for Pip."
+    }
+   ]
+  },
+  "i-need-five": {
+   "title": "Let them hear you",
+   "materials": "Nothing but you.",
+   "setup": "Wait for something true and small, such as this: \"{mine}.\"",
+   "say": "Say aloud, \"{mine}, and I feel cross. I will count to five.\" Count slowly so your child hears. Then say what you do next: \"{next}.\" Your child need not do anything.",
+   "watch": [
+    {
+     "see": "Counts with you.",
+     "means": "Your child is joining in.",
+     "next": "Say thank you and go on."
+    },
+    {
+     "see": "Asks if you are cross at them.",
+     "means": "Your child wants to know if all is well.",
+     "next": "Say what it is about, and that it is not your child's fault."
+    },
+    {
+     "see": "Tells you to count another time, when you are cross.",
+     "means": "Your child has seen how you use it.",
+     "next": "Take it in good part and count."
+    },
+    {
+     "see": "Goes on playing.",
+     "means": "Your child has heard you, and that is enough.",
+     "next": "Leave it."
+    }
+   ],
+   "safety": "Use this for small things only, nothing hot, sharp or broken. Deal with those at once. Never count at your child as a warning, such as a count to three before a punishment, or counting stops being a comfort.",
+   "values": {
+    "the lid will not come off": "The lid will not come off"
+   }
+  },
+  "when-it-is-real": {
+   "title": "In a hard moment",
+   "materials": "Yourself.",
+   "setup": "When your child is upset, first make it safe and stop any hitting. Get down low, stay near and use few words.",
+   "say": "Say what you see, such as, \"That was hard. I am here.\" If your child seems open to it, {offer}. Your child need not join. After a while, offer a cuddle, or ask, \"Shall I sit here?\" Talk about what happened later.",
+   "watch": [
+    {
+     "see": "Gets a little quieter or leans on you.",
+     "means": "Your company may help, counting or not.",
+     "next": "Stay, and wait before you talk."
+    },
+    {
+     "see": "Cries or shouts louder.",
+     "means": "Counting may be too much now.",
+     "next": "Stop counting. Stay close and quiet."
+    },
+    {
+     "see": "Says stop, or pushes you away.",
+     "means": "Your child wants space.",
+     "next": "Step back, stay in sight and say, \"I am over here.\""
+    },
+    {
+     "see": "Is upset for very long or very often, or gets hurt or hurts others.",
+     "means": "It is worth a word with someone who knows children's health.",
+     "next": "Talk to your child's doctor."
+    },
+    {
+     "see": "Cries hard or gets a fright, then holds their breath, turns blue or passes out.",
+     "means": "This is not a calming matter.",
+     "next": "Lay your child down, flat or on their side, away from hard and sharp things. Do not hold your child upright. Take out any food or objects you can see in the mouth, and put nothing in. Do not shake your child. Call 911 or your emergency number if your child is not breathing again after 1 minute, if jerking lasts more than 1 minute, or if anything makes you unsure. Afterward, give a hug and no blame. The first time it happens, call your child's doctor now."
+    },
+    {
+     "see": "Wheezes or struggles for air, or has lips that look blue or gray with no crying fit just before.",
+     "means": "This is an illness rather than a feeling.",
+     "next": "Call 911 or your emergency number now for any of these: struggling for each breath; a very tight wheeze; barely able to speak or cry; blue or gray lips or face; hard to wake, passed out or stopped breathing; may have choked on something; or it began suddenly after a sting, a medicine or a food. Go to the emergency room now if the wheeze is loud, the ribs pull in with each breath, or it gets worse. For any other wheeze, call your child's doctor now. Use the medicine plan if your child has one."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "There is no score and no order to calm down. Crying is fine and need not stop. Hold your child only if your child wants it, or to stop someone getting hurt."
+  }
+ }
+}

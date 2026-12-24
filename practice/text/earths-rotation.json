@@ -1,0 +1,129 @@
+{
+ "title": "Earth's spin, day and night",
+ "intro": "Your child is learning that Earth spins once in about 24 hours, which gives us day and night, and that this spin is different from the yearly trip around the sun.",
+ "errors": {
+  "calls-it-the-yearly-trip": {
+   "means": "Your child may mix up spinning with going around the sun.",
+   "next": "Ask, \"Does this come back every day, or once a year?\" Spin a ball, then carry it around a lamp."
+  },
+  "calls-it-the-daily-spin": {
+   "means": "Your child may mix up spinning with going around the sun.",
+   "next": "Ask, \"How long do you wait until it comes back?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two names that belong together.",
+   "next": "Say both names and what is different about them. Then play again."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or may have tapped too fast.",
+   "next": "Read the clue again, and look the word up in the lesson together."
+  }
+ },
+ "tasks": {
+  "spin-or-trip": {
+   "title": "Spin or trip",
+   "about": "This checks whether your child can tell what comes from the daily spin and what comes from the yearly trip."
+  },
+  "where-are-we-facing": {
+   "title": "Words about Earth",
+   "about": "This checks whether your child links where we face, and a few other ideas, to the right words."
+  },
+  "be-the-earth": {
+   "title": "Be the Earth",
+   "materials": "A lamp with a shade.",
+   "setup": "The lamp is the pretend sun and stays put. Your child stands two or three steps away as Earth. The top of the head is the North Pole, and tiny people live on the nose. The left hand side is east.",
+   "say": "\"Turn slowly on the spot, toward your left hand. Stop when it is {when} for the people on your nose. How do you know?\" The answer: {answer}. Then ask, \"Which hand saw the light come first?\" The left one, on the east side.",
+   "watch": [
+    {
+     "see": "Stops in the right place, or close to it.",
+     "means": "Your child may link the time of day to where we face.",
+     "next": "Ask, \"How far around until it is the same time tomorrow?\" The answer is one whole turn."
+    },
+    {
+     "see": "Moves toward or away from the lamp.",
+     "means": "Your child may think the sun is far away at night and near by day.",
+     "next": "Say, \"Earth stays here. It only turns.\" Try again on one spot."
+    },
+    {
+     "see": "Asks you to move or switch off the lamp.",
+     "means": "Your child may still think of the sun as the thing that moves.",
+     "next": "Ask, \"Can you do it while the lamp stays on and stays there?\""
+    },
+    {
+     "see": "Turns the other way around.",
+     "means": "Left and right are easy to lose here.",
+     "next": "Put a sticker on the left hand. Then explain why: {way}."
+    }
+   ],
+   "safety": "No looking straight at the lamp or at the real sun. Clear the floor. Turn slowly, one or two turns, and stop at the first wobble."
+  },
+  "mend-the-idea": {
+   "title": "Mend an idea",
+   "materials": "A ball with a sticker on it and a flashlight.",
+   "setup": "Dim the room. Your child holds the ball and you hold the flashlight.",
+   "say": "\"Somebody tells you: {idea} What is right about that, and what is not? Show me with the ball.\" An answer: {answer}. Then ask, \"How could we check?\" One way is to {check}.",
+   "watch": [
+    {
+     "see": "Turns the ball, leaves the light alone, and says why.",
+     "means": "Your child may understand that the spin makes day and night.",
+     "next": "Ask, \"What if Earth stopped spinning but still went around the sun?\" One day would last a whole year."
+    },
+    {
+     "see": "Says it is wrong but not why.",
+     "means": "Your child knows the right words, and the reason is still coming.",
+     "next": "Ask, \"What would we see if it were true?\""
+    },
+    {
+     "see": "Agrees with the idea.",
+     "means": "Many people think so at first, because it looks that way from here.",
+     "next": "Hold the ball still and move the light. Then hold the light still and turn the ball. The sticker sees the same thing both times. Say that people found out in other ways that it is Earth that turns."
+    },
+    {
+     "see": "Says the sun does move.",
+     "means": "A fair point: the sun moves through space and seems to cross the sky.",
+     "next": "Ask, \"Does that make our day and night?\""
+    }
+   ],
+   "safety": "Never shine the flashlight into eyes. Never look at the sun.",
+   "values": {
+    "walk once round a lamp and count on a calendar: that was a birthday to a birthday": "walk once around a lamp, then find two birthdays on a calendar, because one trip lasts from a birthday to the next"
+   }
+  },
+  "midday-here-what-there": {
+   "title": "The far side of the world",
+   "materials": "A ball or a globe, two stickers, and a flashlight or a lamp.",
+   "setup": "Find both places on a globe or map and mark them. With no globe, put the stickers on opposite sides of the ball.",
+   "say": "\"It is the middle of the day in {here}. What are people doing in {there} right now? Show me with the light, then tell me why.\" The answer: {answer}. To check, search for the time now in both places and count the hours between them.",
+   "watch": [
+    {
+     "see": "Says it is night there, because that side is turned away.",
+     "means": "Your child may be able to use the spin for a new place.",
+     "next": "Ask, \"It is still dark there. Who sees the sunrise first, a town a bit east of that place or a bit west?\" The one to the east."
+    },
+    {
+     "see": "Says it is the same time everywhere.",
+     "means": "Never having had to think about it is normal.",
+     "next": "Light one side of the ball and ask, \"Can both stickers be in the light?\""
+    },
+    {
+     "see": "Says it is night because it is winter there, or far from the sun.",
+     "means": "Your child may mix up the daily spin with the seasons.",
+     "next": "Ask, \"And in twelve hours, what will it be there?\""
+    },
+    {
+     "see": "Says some people are up at night.",
+     "means": "That is true of nurses, bakers and drivers.",
+     "next": "Ask, \"Is it light or dark outside for them?\""
+    }
+   ],
+   "safety": "Never shine the flashlight into eyes."
+  }
+ },
+ "lines": {
+  "spin-or-trip": "Is it from Earth's daily spin or its yearly trip? Tap one. Then tap the check mark.",
+  "spin-or-trip.spin": "This is from the spin. Earth turns once in about 24 hours.",
+  "spin-or-trip.trip": "This is from the trip. Earth goes around the sun in about 365 days.",
+  "earth-words": "Which one fits the clue? Tap one. Then tap the check mark.",
+  "earth-words.why": "Earth spins once a day, toward the east. It goes around the sun once a year."
+ }
+}

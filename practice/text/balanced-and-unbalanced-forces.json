@@ -1,0 +1,153 @@
+{
+ "title": "Balanced and unbalanced forces",
+ "intro": "Your child is learning that what counts is what is left over when all the pushes and pulls are put together. If nothing is left over, a thing stays still or goes straight on at the same speed.",
+ "errors": {
+  "motion-needs-force": {
+   "means": "Your child may think the forward push must be bigger because the thing moves, as at home nearly everything stops unless it is pushed.",
+   "next": "Ask, \"Does it get faster? If not, is anything left over?\""
+  },
+  "no-motion-no-force": {
+   "means": "Your child may think there is no force, or that it must balance, because stillness looks like nothing going on.",
+   "next": "Ask, \"What would happen if the floor or the string were gone?\""
+  },
+  "steady-means-balanced": {
+   "means": "Your child may say balanced although the thing turns, since the speed stays the same and nothing seems to change.",
+   "next": "Ask, \"Does it still go in the same direction?\""
+  },
+  "misses-the-change": {
+   "means": "Your child may not notice that the thing speeds up or slows down, as the words are new.",
+   "next": "Ask, \"Is it faster, slower or the same a moment later?\""
+  },
+  "adds-all-forces": {
+   "means": "Your child may be adding pushes that go against each other, since adding is well practiced.",
+   "next": "Draw both arrows and ask, \"Do they help each other?\""
+  },
+  "wrong-side": {
+   "means": "Your child may think it goes toward the weaker side, or may have mixed up left and right.",
+   "next": "Draw the arrows and cross off equal parts."
+  },
+  "counts-the-pushers": {
+   "means": "Your child may go by how many push, or by the biggest single push, since more people often do win.",
+   "next": "Add up each side first."
+  },
+  "winner-needed": {
+   "means": "Your child may think the push up must be bigger to hold a thing up, because holding looks like winning.",
+   "next": "Ask, \"What would the book do if the table pushed harder than gravity?\""
+  }
+ },
+ "lines": {
+  "bal": "Are the forces on it balanced? Tap one. Then tap the check mark.",
+  "bal.b": "It stays still, or it goes straight on at the same speed, so nothing is left over.",
+  "bal.u": "It speeds up, slows down or turns, so something is left over.",
+  "bal.bend": "It keeps changing direction, so something is left over that pulls it round.",
+  "bal.top": "Only gravity pulls on the ball, and nothing balances that. So the ball does not stay up there.",
+  "net.sides": "What is left over? Tap one. Then tap the check mark.",
+  "net.sides.why": "20 of the 30 are balanced by the push from the other side, so 10 are left.",
+  "net.three": "What does the cart do? Tap one. Then tap the check mark.",
+  "net.three.why": "20 and 15 make 35, and 35 the other way balances that.",
+  "net.steady": "Which is bigger, the push forward or the push of air and road backward? Tap one. Then tap the check mark.",
+  "net.steady.why": "The car gets no faster and no slower, so nothing is left over.",
+  "net.gas": "Which is bigger now? Tap one. Then tap the check mark.",
+  "net.gas.why": "The car gets slower, so something is left over that points backward.",
+  "net.chute": "What is true about the forces? Tap one. Then tap the check mark.",
+  "net.chute.why": "A steady speed means nothing is left over, on the way down as well.",
+  "net.table": "How hard does the table push up? Tap one. Then tap the check mark.",
+  "net.table.why": "If the table pushed harder, the book would start to rise.",
+  "net.second": "What does the table do now? Tap one. Then tap the check mark.",
+  "net.second.why": "Both books stay still, so the push up must match the pull on both.",
+  "net.probe": "What does the probe do? Tap one. Then tap the check mark.",
+  "net.probe.why": "Nothing is there to change its motion, and it does not need a push to keep going.",
+  "net.lamp": "What do you answer? Tap one. Then tap the check mark.",
+  "net.lamp.why": "Take the cord away, and you see at once that gravity was pulling.",
+  "net.join": "What does the rope do? Tap one. Then tap the check mark.",
+  "net.join.why": "It is 340 against 300. 40 are left over, and that is enough.",
+  "net.arrows": "How do you change the drawing so that the box starts to rise? Tap one. Then tap the check mark.",
+  "net.arrows.why": "Something must be left over that points up.",
+  "net.puck": "What does the puck do? Tap one. Then tap the check mark.",
+  "net.puck.why": "The two pushes balance, so its motion does not change."
+ },
+ "tasks": {
+  "balanced-or-not": {
+   "title": "Balanced or not?",
+   "about": "This checks whether your child can say from the motion whether the forces balance."
+  },
+  "what-is-left-over": {
+   "title": "What is left over?",
+   "about": "This checks whether your child can put pushes together and say what is left over."
+  },
+  "arrows-that-tell": {
+   "title": "Arrows that tell",
+   "values": {
+    "a second cat lies down on top of the first one: what happens to both arrows? they both grow": "Ask, \"A second cat lies down on top of the first one. What happens to both arrows?\" They both grow.",
+    "the rider stops pedaling: which arrow goes? the forward one, and the bike slows down": "Ask, \"The rider stops pedaling. Which arrow goes?\" The forward one, and the bike slows down.",
+    "now it rises at a steady speed: gravity and the drag of the air down, together as long as the arrow up": "Say, \"Now it rises at a steady speed. Show me the arrows.\" Gravity and the drag of the air point down, together as long as the arrow up.",
+    "someone pulls the sled along at a steady speed: an arrow forward, as long as the one backward": "Say, \"Someone pulls the sled along at a steady speed. Show me the arrows.\" There is an arrow forward, as long as the one backward."
+   },
+   "materials": "Paper and a pencil. Strips of paper, or craft sticks, as arrows.",
+   "setup": "Your child draws the thing in the middle of a page: {scene}.",
+   "say": "Say, \"Lay one arrow for each push or pull. A longer arrow means a bigger force.\" Your child lays them, then explains. Answer: {ans}. Ask, \"Are they balanced? How do you know from what the thing does?\" Then go on. {change}",
+   "watch": [
+    {
+     "see": "Lays arrows of the length that fits, and says why from the motion.",
+     "means": "Your child reads the forces from what the thing does.",
+     "next": "Ask, \"Which arrow would you change to make it turn?\""
+    },
+    {
+     "see": "Lays a longer arrow in the direction of motion, though the speed is steady.",
+     "means": "This is the most common idea about motion.",
+     "next": "Ask, \"Is it getting faster? What would a longer arrow do to it?\""
+    },
+    {
+     "see": "Forgets the ground, the table or the air.",
+     "means": "Things that do not look busy are easy to forget.",
+     "next": "Ask, \"What is touching it? Take that away in your mind. What happens?\""
+    },
+    {
+     "see": "Draws an arrow for the motion itself.",
+     "means": "Motion is shown with arrows in many books.",
+     "next": "Ask, \"Who or what gives this push?\" With no answer, it is not a force."
+    },
+    {
+     "see": "Adds more arrows than the answer names, each with something that pushes.",
+     "means": "That can be right: most things have many forces on them.",
+     "next": "Ask, \"Which ones cancel?\""
+    }
+   ],
+   "safety": "Use no pointed sticks."
+  },
+  "two-bands-one-box": {
+   "title": "Two bands, one box",
+   "values": {
+    "both bands stretched to the same length": "Stretch both bands to the same length.",
+    "your band clearly longer than the other one": "Make your band clearly longer than mine.",
+    "first both the same, then one of you slowly eases off": "First we both pull the same. Then one of us slowly eases off."
+   },
+   "materials": "A light, empty shoebox, two equal rubber bands, two short pencils that have never been sharpened, tape, a ruler and a smooth table.",
+   "setup": "Make a hole in the middle of each short end of the box. Push a loop of a band through from outside, put a pencil through the loop inside the box and tape it, so that nothing can come loose. Your child holds one band and you hold the other, with the ruler laid beside them.",
+   "say": "Say, \"Pull slowly and gently. {pull}\" Ask before, \"What will the box do?\" Then do it. Usual result: {result}. Ask, \"What tells you how hard each of us pulls?\" Answer: the stretch. The bands are equal, so an equal stretch means an equal pull. Ask, \"Can you move the box and then have both bands equally long again?\"",
+   "watch": [
+    {
+     "see": "Uses the stretch to say which pull is bigger.",
+     "means": "Your child has a way to see a force.",
+     "next": "Ask, \"How could you show a force of two and a force of one?\""
+    },
+    {
+     "see": "Says there is no force when the box stays.",
+     "means": "Your child goes by the motion.",
+     "next": "Ask, \"What are the two bands doing?\" Then ease one off slowly until it is slack, still holding it."
+    },
+    {
+     "see": "The box stays although one band is a bit longer.",
+     "means": "Your child is right to see that: the table rubs and helps the weaker side.",
+     "next": "Ask, \"Who else is holding the box?\" Put a smooth sheet of paper under it."
+    },
+    {
+     "see": "Pulls hard and fast.",
+     "means": "Your child wants to win.",
+     "next": "Say, \"The slowest hand wins this one.\" Stop if a band is stretched far."
+    }
+   ],
+   "safety": "Keep rubber bands away from every face and eye. You put them on and take them off, and put them away after. Pull slowly, never let go of a stretched band, and stretch to twice its length at most. Keep heads well back, with no face in line with the bands. Small things are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

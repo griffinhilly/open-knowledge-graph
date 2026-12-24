@@ -20,53 +20,73 @@ status: validated
 # Assembling Balanced Lunches and Sandwiches
 
 ## Core Idea
-Sandwiches and wraps are self-assembled meals that children can make independently. A balanced lunch includes protein (meat, cheese, beans), grain (bread), and vegetables or fruit.
+A sandwich or wrap is a good first meal to make by yourself. It has something that fills (beans, egg, cheese, fish, meat), something that holds it (bread, tortilla) and something fresh (vegetables or fruit). Use sharp knives with a grown-up beside you, and ask about allergies. Meat, fish, egg and milk foods stay cold until you eat.
+
+## How It's Best Learned
+Wash your hands with soap for 20 seconds.
+
+1. Build one from what is in the kitchen. What fills, what holds, what is fresh?
+2. Roll a wrap. Leave two fingers free all round, with dry leaves below and wet things in the middle. Fold the sides in, then roll snugly. Cut soft wraps with a table knife, and use sharp knives with a grown-up.
+3. Do a soggy test: tomato straight on bread, and tomato on lettuce or cheese. Look after 30 minutes.
+4. Make a lunch for someone else who has no milk, no meat or no wheat. Read the labels.
+5. Pack it with two frozen packs or a frozen water bottle in an insulated bag. Test the bag with a cup of water: it should be 40°F (4°C) or lower after four hours.
+
+Check allergies: wheat, milk, fish, and the sesame in hummus. Eat it now, or put it in the refrigerator within 2 hours.
+
+If a wrap bursts, take a third out. If it is dry, add a spread. If it is dull, add something crunchy or sour.
+
+## Common Misconceptions
+- You may think a sandwich needs meat. Beans, egg, cheese, hummus or fish fill too.
+- You may think more filling is better. The wrap bursts.
+- You may think only meat needs the cold. Egg, yogurt, cooked rice, hummus and cut fruit do too.
+- You may think raw sprouts are only healthy. They can carry germs, so children, older people, pregnant women and people who are ill easily leave them out.
+- You may share or swap lunches at school. Someone may have an allergy.
 
 ## Questions
 
 ```yaml
-- question: "You make a wrap with only deli turkey and a tortilla. Compared to a wrap that also includes lettuce, tomato, and mustard, what is most likely missing from your meal?"
+- question: "Your wrap has only turkey and a tortilla. Which part of the plan is missing?"
   type: multiple-choice
   options:
-    - "A grain — the tortilla is not a sufficient base for a wrap"
-    - "A protein — turkey is not substantial enough on its own"
-    - "Something fresh (vegetables) for crunch, moisture, and nutritional variety, plus a spread for flavor and moisture"
-    - "Nothing — turkey and tortilla form a perfectly complete and balanced lunch"
-  answer: 2
-  explanation: "Turkey and tortilla cover protein and base — two of the four components — but the wrap is missing something fresh (like lettuce and tomato) and a spread (like mustard or hummus). Something fresh adds crunch, moisture, and vitamins; a spread adds fat and flavor while preventing the bread from tasting dry. Without these, the wrap is functional but one-note and less nutritionally complete. Understanding the four roles — protein, base, fresh, spread — lets you identify gaps in any meal."
+    - "Something that holds it"
+    - "Something fresh"
+    - "Something that fills"
+    - "Nothing, that is every part"
+  answer: 1
+  explanation: "The tortilla holds and the turkey fills. Lettuce, tomato, cucumber or apple would add crunch and juice, and vitamins and fiber too. A spread is an extra."
 
-- question: "When assembling a wrap, where should wet or large fillings be placed?"
+- question: "You make a wrap. Where do the wet things go?"
   type: multiple-choice
   options:
-    - "Along the edges, so the filling is visible after the wrap is cut"
-    - "Spread evenly all the way to the edges so every bite has equal filling"
-    - "Near the center, away from the edges, so they don't leak out when the wrap is rolled"
-    - "At one end only, folded inside like a pocket"
+    - "All along the edge, so you can see them"
+    - "Spread out flat, right up to the edge"
+    - "In the middle, on top of dry leaves"
+    - "At one end, tucked in like a pocket"
   answer: 2
-  explanation: "Wraps hold their contents by rolling, not stacking. Wet or large fillings near the edge will push outward as you roll and leak from the open ends. Placing them in the center — with a margin near the edges — keeps everything contained when you roll and press. This is a structural principle: the form of the container (rolling vs. stacking) determines how you arrange the contents. Pressing firmly and cutting on the diagonal further bonds the layers."
+  explanation: "When you roll, the filling is pushed outward. Near the edge it leaks out. Leave two fingers free all round, fold in the sides, then roll."
 
-- question: "A sandwich made on whole-grain bread with turkey, vegetables, and a spread will sustain energy longer than one made on plain white bread with processed meat only."
+- question: "Whole-grain bread, beans or meat and vegetables bring more fiber than white bread with ham alone."
   type: true-false
   answer: true
-  explanation: "Whole-grain bread has more fiber than white bread, which slows digestion and moderates blood sugar rise. Adding vegetables provides additional fiber, and including a protein with fat (like turkey plus a spread) further slows digestion. Plain white bread with only processed meat delivers fast carbohydrates and sodium but little fiber or fat to slow absorption, causing a quicker blood sugar spike and drop. The component-based thinking — protein + fiber-rich base + fresh vegetables + spread — is a practical formula for building a meal that sustains rather than spikes."
+  explanation: "Whole grains, beans and vegetables have fiber, and white bread and ham have little. Fiber and protein help many people feel full longer. How long differs from person to person."
 
-- question: "A balanced sandwich requires at least six different components to be nutritious and satisfying."
+- question: "A good sandwich needs at least six different things in it."
   type: true-false
   answer: false
-  explanation: "A balanced sandwich needs only three essential components — protein, a base (bread/wrap), and something fresh — plus optionally a spread as a fourth. Six is not a rule; more components can make a sandwich enjoyable but are not required for balance. The key is that each functional role is filled: something sustaining (protein), something that holds the meal together (base), and something that adds freshness and nutrients (vegetables or fruit). Quality and variety within a few components matter more than sheer number."
+  explanation: "Three parts are enough: something that fills, something that holds it and something fresh. A spread is an extra. More is fine if you like it, but too much makes a wrap burst."
 
-- question: "What are the three essential components of a balanced sandwich, and what role does each play in the meal?"
+- question: "Which three parts make a good sandwich, and what does each one do?"
   type: short-answer
-  answer: "Protein (meat, cheese, beans, peanut butter) — provides staying power and satiety. Base (bread, tortilla, pita) — holds everything together and provides carbohydrates. Something fresh (vegetables, fruit, sprouts) — adds crunch, moisture, vitamins, and fiber. A fourth optional component, a spread, adds fat and flavor."
-  explanation: "Thinking in components rather than following a recipe is the core skill here. Once you understand what each component does, you can substitute freely: no turkey? Use canned tuna or beans for protein. No lettuce? Use sliced cucumber or apple for something fresh. This flexibility means you can always build a balanced meal from whatever is available — a far more durable skill than memorizing specific recipes."
+  answer: "Something that fills, such as beans, egg, cheese, fish, meat or nut butter. Something that holds it, such as bread or a tortilla. Something fresh, such as vegetables or fruit, for crunch and juice."
+  explanation: "You can swap each part for what is in the kitchen: beans for turkey, cucumber for lettuce. Ask about allergies first."
 ```
 
 ## Explainer
 
-You already know how to put together simple breakfast foods — basic combinations that need little preparation. A sandwich or wrap extends those same assembly skills into a more structured meal. The key shift is thinking in **components**: every satisfying sandwich balances a few functional roles, and understanding those roles means you can build a good lunch from almost any ingredients you find in the refrigerator, without needing a recipe.
+You already know how to put together simple breakfast foods — basic combinations that need little preparation. A sandwich or wrap extends those same assembly skills into a more structured meal. The key shift is thinking in **components**: every satisfying sandwich balances a few functional roles, and if you know the jobs, you can build a lunch from what is there, without a recipe. Look at how old it is: cooked leftovers keep 3 to 4 days.
 
-The three essential components are **protein** (something filling and sustaining — deli meat, canned tuna, cheese, peanut butter, beans, or a boiled egg), a **base** (bread, tortilla, pita, or even large lettuce leaves that hold everything together), and **something fresh** (vegetables, fruit, sprouts, or pickles that provide crunch, moisture, and brightness). A fourth component — a **spread** like mayo, mustard, hummus, or mashed avocado — adds fat and flavor while keeping the bread from feeling dry or plain. When all four are present, the sandwich feels complete; when any is missing, it tends to taste one-note or leave you hungry an hour later.
+The three essential components are **protein** (something filling and sustaining — deli meat, canned tuna, cheese, peanut butter, beans, or a boiled egg), a **base** (bread, tortilla, pita, or even large lettuce leaves that hold everything together), and **something fresh** (vegetables, fruit or pickles, for crunch, juice and a sour note). Raw sprouts can carry germs that washing does not remove, so children, older people, pregnant women and people who are ill easily leave them out or cook them until steaming. A fourth component — a **spread** like mayo, mustard, hummus, or mashed avocado — adds fat and flavor while keeping the bread from feeling dry or plain. When all four are present, the sandwich feels complete; if one is missing, add it on the side, or leave it out: it is your lunch.
 
-Wraps and tortillas work a little differently from sliced bread. Because a wrap holds its contents by rolling rather than stacking, ingredients must be spread evenly across the whole surface, and wetter or larger fillings belong near the center — away from the edges — so they do not leak when rolled. Press the assembled wrap firmly before cutting it on the diagonal so the layers bond together, and the first bite stays intact. These are the same structural considerations that apply to packing a bag or stacking items — form determines assembly method.
+Wraps and tortillas work a little differently from sliced bread. Because a wrap holds its contents by rolling rather than stacking, the filling lies in a strip across the middle, with two fingers free all round, dry leaves below and wet things on top of them. Fold in both sides, then roll snugly. Press the assembled wrap firmly before cutting it on the diagonal so the layers bond together, and the first bite stays intact. These are the same structural considerations that apply to packing a bag or stacking items — form determines assembly method.
 
-A balanced lunch does more than satisfy hunger in the moment; it sustains energy through the afternoon. A sandwich made on plain white bread with only processed meat will raise and drop blood sugar quickly, leaving you tired before dinner. Swapping in whole-grain bread, adding vegetables with fiber, and including a protein with some fat slows digestion and keeps energy steady. Including a piece of fruit or a handful of vegetables alongside the sandwich rounds out the meal. These small choices, repeated daily, build lasting habits around nutrition that carry forward into all of your meal planning.
+A lunch that waits must stay safe. Meat, fish, egg, milk foods, cooked rice and beans, hummus and cut fruit need the cold, 40°F (4°C) or lower. Use an insulated bag with two frozen packs, one above and one below, or a frozen water bottle. With no cold pack, take peanut butter if the school allows it, a closed can or pouch of fish that a grown-up opens, crackers or whole fruit. A plain roll, pretzels, popcorn, dried fruit and a cereal bar are dry foods too. Popcorn and dried fruit are choking foods for a child under 4. Throw away perishable food that was warm for more than 2 hours, or 1 hour above 90°F (32°C). Whole-grain bread, beans and vegetables bring fiber, which helps many people feel full longer. What you like and what your family eats counts too.

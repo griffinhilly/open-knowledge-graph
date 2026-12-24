@@ -1,0 +1,118 @@
+{
+ "title": "Geometric and organic shapes",
+ "intro": "Your child is learning that geometric shapes are even and regular, and you could give a rule for them, such as a circle or a hexagon. Organic shapes are irregular, often curved, with no simple rule, such as a puddle. It is about the outline, not who made it. Many shapes lie in between, and in art a wobbly hand-drawn square still counts as geometric.",
+ "errors": {
+  "goes-by-who-made-it": {
+   "means": "Things from nature are often organic and made things often geometric, and many books begin that way.",
+   "next": "Cover the name of the thing and ask, \"What does the outline alone look like?\""
+  },
+  "mixes-up-the-two-words": {
+   "means": "Your child may not know the two words well yet, or may have tapped too fast.",
+   "next": "Say, \"Geometric follows a rule, like a circle. Organic does not, like a puddle.\" Then find one of each in the room."
+  }
+ },
+ "tasks": {
+  "look-at-the-outline": {
+   "title": "Look at the outline",
+   "about": "This checks whether your child goes by the outline, not by who made the thing."
+  },
+  "draw-what-i-say": {
+   "title": "Draw what I say",
+   "materials": "Paper and two pencils, and somewhere to sit back to back.",
+   "setup": "Secretly draw two things on a sheet: {one}, and also {two}. Show them only to your child.",
+   "say": "Sit back to back. \"Describe the first one so that I can draw it. No pointing and no names of things, only shape words, size and place.\" Then do the second one and compare with the secret sheet. Ask, \"Which one was easier to tell? Why?\" Usually it is the first: a few words such as square say it all, while the other needs a word for every bump. Then your child draws a secret pair.",
+   "watch": [
+    {
+     "see": "Says that the first has a rule and the second has not.",
+     "means": "Your child has found the difference.",
+     "next": "Ask, \"What would be the hardest shape of all to tell?\""
+    },
+    {
+     "see": "Uses a comparison, such as \"like a potato.\"",
+     "means": "It is a clever way to tell an organic shape.",
+     "next": "Ask, \"And where is your potato different?\""
+    },
+    {
+     "see": "Gets both drawings to come out wrong.",
+     "means": "The words left things open: how big, where, which way.",
+     "next": "Ask, \"Which one word would have helped me?\""
+    },
+    {
+     "see": "Gets the second one to come out well.",
+     "means": "Your child told it step by step along the edge.",
+     "next": "Ask, \"How many words did each one take?\""
+    }
+   ]
+  },
+  "a-row-between-two-ends": {
+   "title": "A row between two ends",
+   "materials": "Things to sort ({set}) and a long strip of paper, geometric at one end and organic at the other.",
+   "setup": "Put each one on its own piece of paper.",
+   "say": "\"Lay them in a row between the two ends.\" Your child does it first, without you. Then you move only one, and say why. Ask, \"Which two were hardest? What would you change on this one to push it toward the other end? Draw that.\" The ends are clear and the middle is open, so more than one row is right.",
+   "watch": [
+    {
+     "see": "Gives reasons from the outline, such as straight here, irregular there.",
+     "means": "Your child is going by what can be seen.",
+     "next": "Ask, \"Which one is regular in one part only?\""
+    },
+    {
+     "see": "Puts the leaf at one end because it grew.",
+     "means": "Your child is going by where it comes from.",
+     "next": "Cover all but the outline and ask, \"Is it even on both sides?\""
+    },
+    {
+     "see": "Puts curved ones at the organic end, circles too.",
+     "means": "Curves and organic often go together.",
+     "next": "Ask, \"Could you draw this one with a compass?\""
+    },
+    {
+     "see": "Makes only two heaps.",
+     "means": "That is a start.",
+     "next": "Ask, \"Which one in this heap is closest to the other heap?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Small pieces are a choking risk for a child under 3 or one who mouths things. After handling a leaf or stone, wash hands.",
+   "values": {
+    "outlines traced from things: a plate, a book, a leaf you know is safe, a glove, a spoon, a stone": "outlines traced from a plate, a book, a leaf you know is safe, a glove, a spoon and a stone"
+   }
+  },
+  "cut-it-then-tear-it": {
+   "title": "Cut it, then tear it",
+   "materials": "Old magazines or colored paper, scissors, a glue stick and two sheets.",
+   "setup": "Make the same picture twice: {pic}.",
+   "say": "\"On the first sheet use shapes {first}. On the second use shapes {second}.\" Lay them side by side and ask, \"What did each way make easy? What did it make hard?\" Then ask, \"Which one would you put on a machine shop, and which on a flower stand? Or the other way round?\" No answer is wrong. Then try one piece of the other kind in each.",
+   "watch": [
+    {
+     "see": "Finds a trick, such as many small straight cuts for a curve.",
+     "means": "Your child is working with the limit.",
+     "next": "Ask, \"Is that still geometric? What do you say?\""
+    },
+    {
+     "see": "Says one looks calmer or livelier.",
+     "means": "Shapes can seem that way, and people differ.",
+     "next": "Ask somebody else before you tell them."
+    },
+    {
+     "see": "Is cross that tearing does not obey.",
+     "means": "It does not, and that is what makes it organic.",
+     "next": "Tear slowly, with fingertips close together."
+    },
+    {
+     "see": "Wants to use both.",
+     "means": "Most pictures do.",
+     "next": "Go ahead, and ask, \"Which kind leads?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Small pieces are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "cut with scissors, straight cuts and circles only": "cut with scissors, in straight cuts and circles only",
+    "torn by hand, no scissors": "torn by hand, with no scissors"
+   }
+  }
+ },
+ "lines": {
+  "outline-kind": "Think of the outline only. Is it geometric or organic? Tap one. Then tap the check mark.",
+  "outline-kind.geo": "The outline is regular. You could say it in a few words or draw it by a rule.",
+  "outline-kind.org": "The outline is irregular. No simple rule gives it."
+ }
+}

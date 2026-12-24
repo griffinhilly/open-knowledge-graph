@@ -1,0 +1,124 @@
+{
+ "title": "Why a faucet drips",
+ "intro": "Your child is learning why a closed faucet can drip and in what order it is mended. The repair is for a grown-up who knows how, or for a plumber. Your child notices the drip, tells about it and practices with a paper cup and pictures.",
+ "errors": {
+  "starts-at-the-end": {
+   "means": "Your child may have tapped from the last step to the first, or may be guessing.",
+   "next": "Ask, \"What must be there before anything else can happen?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the steps but not what each one needs, or may be guessing.",
+   "next": "Act the steps out once and say each one aloud."
+  },
+  "more-is-better": {
+   "means": "Your child may think more always works better.",
+   "next": "Ask, \"What does the extra do to the thing itself?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Look at a picture together and ask what it does."
+  },
+  "skips-a-step": {
+   "means": "Your child may be in a hurry to see the result.",
+   "next": "Ask, \"What should be checked before the next step?\""
+  },
+  "forgets-the-pull": {
+   "means": "Your child may stop at the place where the water leaves the pipe.",
+   "next": "Ask, \"And where does it go next?\""
+  },
+  "stays-in-danger": {
+   "means": "Your child may not see yet who could get hurt.",
+   "next": "Ask, \"Who could get hurt here, and what moves them away from the danger?\""
+  },
+  "silences-the-warning": {
+   "means": "Your child may see the warning as the problem.",
+   "next": "Ask, \"What was it trying to tell us?\""
+  }
+ },
+ "tasks": {
+  "drip-steps": {
+   "title": "Drip steps",
+   "about": "This checks whether your child can put the repair and the way of the water in order."
+  },
+  "drip-sense": {
+   "title": "Drip sense",
+   "about": "This checks whether your child can find the cause and the right next step."
+  },
+  "how-much-does-it-drip": {
+   "title": "How much drips?",
+   "materials": "A paper cup with a hole made with a pin, so small that the cup only drips, a plastic measuring cup, cold water, a clock, paper and pencil.",
+   "setup": "Make the pinhole yourself, and put the pin away. The paper cup is the bad faucet. Set it over the measuring cup, fill it with cold water and keep it filled. Let it drip for {min}.",
+   "say": "\"Bet first. How much will be in the measuring cup? In a whole day?\" Your child counts the drops in one minute while waiting, then reads the cup. Work it out: times {hour} for one hour, times 24 for a day, and 16 cups are one gallon. Example: {ex}. Water the plants with it. Then ask, \"You notice a real faucet that drips. What do you tell, and to whom?\" (Which faucet, since when, and how fast, to a grown-up. In a rented home the grown-up tells the landlord.)",
+   "watch": [
+    {
+     "see": "Gets from the cup to the day by steps.",
+     "means": "Your child may see how small things add up.",
+     "next": "Ask, \"And in a year?\" (Times 365.)"
+    },
+    {
+     "see": "Is off by a lot in the bet.",
+     "means": "Nearly everybody is.",
+     "next": "Say, \"That is why drips are left alone.\""
+    },
+    {
+     "see": "Finds less than the first line in the cup.",
+     "means": "It is a slow drip.",
+     "next": "Use a tablespoon: 16 of them are one cup."
+    }
+   ],
+   "safety": "Cold water only, and wipe the floor.",
+   "values": {
+    "half a cup in 5 minutes makes 6 cups in an hour and 144 cups in a day: 9 gallons": "half a cup in 5 minutes makes 6 cups in an hour and 144 cups in a day, which is 9 gallons",
+    "one cup in 10 minutes makes 6 cups in an hour and 144 cups in a day: 9 gallons": "one cup in 10 minutes makes 6 cups in an hour and 144 cups in a day, which is 9 gallons",
+    "half a cup in 15 minutes makes 2 cups in an hour and 48 cups in a day: 3 gallons": "half a cup in 15 minutes makes 2 cups in an hour and 48 cups in a day, which is 3 gallons",
+    "one cup in 30 minutes makes 2 cups in an hour and 48 cups in a day: 3 gallons": "one cup in 30 minutes makes 2 cups in an hour and 48 cups in a day, which is 3 gallons"
+   }
+  },
+  "trail-of-parts": {
+   "title": "Trail of parts",
+   "materials": "{thing}, a towel as the work place, paper and pencil or a phone camera, and a bowl for small parts.",
+   "setup": "Look first yourself: does it come apart by hand, with no force and no tool? Your child takes it apart on the towel, one part at a time.",
+   "say": "Before each step, your child takes a picture or makes a drawing. \"Lay the parts in a row from left to right as they come off. Now put it together from right to left, with your pictures. Does it work?\" The tricky spot: {hard}. Ask, \"How would this help a grown-up who mends a faucet?\" Harder: another person puts it together with your child's pictures only.",
+   "watch": [
+    {
+     "see": "Looks back at a picture before the next part.",
+     "means": "Your child may use the pictures and not only memory.",
+     "next": "Ask, \"Which picture was the most useful? Why?\""
+    },
+    {
+     "see": "Has one part left over.",
+     "means": "This happens to everybody.",
+     "next": "Go back through the row and ask, \"Which picture shows it?\""
+    },
+    {
+     "see": "Pulls harder when it is stuck.",
+     "means": "Your child wants to go on.",
+     "next": "Say, \"Stop. Is there a thread, a clip, a turn?\""
+    }
+   ],
+   "safety": "Small parts: choking risk for a child under 3 or one who mouths things. Count the parts before and after."
+  }
+ },
+ "lines": {
+  "repair": "A grown-up mends a dripping faucet. What is the order? Tap them in order. Then tap the check mark.",
+  "repair.why": "The water is shut off and tested before anything is opened. It is turned on again only when all is closed.",
+  "way-of-a-drop": "How does a drop get out of a closed faucet? What is the order? Tap them in order. Then tap the check mark.",
+  "way-of-a-drop.why": "The water waits under pressure all the time. The worn washer is the weak place.",
+  "drip.tight": "What will likely happen? Tap one. Then tap the check mark.",
+  "drip.tight.why": "The washer is worn. Squeezing wears it out faster.",
+  "drip.spray": "What was forgotten? Tap one. Then tap the check mark.",
+  "drip.spray.why": "Water pushes in the pipe day and night. The valve holds it back.",
+  "drip.stiff": "What is best? Tap one. Then tap the check mark.",
+  "drip.stiff.why": "An old valve can snap, and then nothing holds the water.",
+  "drip.size": "How does the grown-up get it? Tap one. Then tap the check mark.",
+  "drip.size.why": "Only the same size seals.",
+  "drip.hole": "What should come first? Tap one. Then tap the check mark.",
+  "drip.hole.why": "A screw that falls in is gone.",
+  "drip.warm": "Which side is worn? Tap one. Then tap the check mark.",
+  "drip.warm.why": "The drops come from the side that leaks.",
+  "drip.cabinet": "What do you do? Tap one. Then tap the check mark.",
+  "drip.cabinet.why": "Wet outlets can kill. Nobody steps in, and the power company cuts the power.",
+  "drip.still": "Why? Tap one. Then tap the check mark.",
+  "drip.still.why": "The rest of the water runs out. If it goes on dripping for long, the valve does not close."
+ }
+}

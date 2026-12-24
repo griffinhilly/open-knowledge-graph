@@ -1,0 +1,220 @@
+{
+ "title": "Hearing sounds in words",
+ "intro": "Your child is learning that a spoken word is made of smaller sounds. Words can sound alike at the start or at the end, even when the things they name have nothing to do with each other.",
+ "errors": {
+  "same-start-only": {
+   "means": "Your child may hear that the words are alike, but may not listen to the end yet.",
+   "next": "Say both words slowly and lean on the ends: cat, hat. Then cat, cup."
+  },
+  "same-end-only": {
+   "means": "Your child may hear the rhyme more strongly than the first sound.",
+   "next": "Stretch only the start of each word: mmmoon, mmmountain."
+  },
+  "linked-by-meaning": {
+   "means": "Your child may be thinking of what the things are instead of how the words sound.",
+   "next": "Say, \"Listen to the word, not the thing.\" Play with silly made-up rhymes."
+  },
+  "other-word": {
+   "means": "Your child may be guessing, or may not know the game yet.",
+   "next": "Play talking hands aloud with one rhyme and one very different word."
+  }
+ },
+ "tasks": {
+  "talking-hands": {
+   "title": "Talking hands",
+   "materials": "Your two hands.",
+   "setup": "Make each hand a mouth that talks, and face your child. Show the game once with \"moon\": one hand says \"spoon\", the other says \"dog\". Spoon wins, because moon and spoon end the same.",
+   "say": "Say, \"My word is {word}.\" One hand says \"{a}\" and the other says \"{b}\". Say all three words once more, moving both hands the same way. Ask your child to touch the hand whose word ends like \"{word}\". For you to know: the answer is \"{answer}\". Then ask, \"Can you think of one more?\" Silly made-up words are fine.",
+   "watch": [
+    {
+     "see": "Touches the hand that said \"{answer}\".",
+     "means": "Your child may hear how words end. One turn can be luck.",
+     "next": "Play three more words, and change which hand has the rhyme."
+    },
+    {
+     "see": "Touches the hand whose word starts like \"{word}\".",
+     "means": "Your child hears that words are alike, but may not listen to the end yet.",
+     "next": "Say both words slowly and listen only to how they end."
+    },
+    {
+     "see": "Touches the same hand every time, or always the last one that spoke.",
+     "means": "Your child may be following the hand instead of the words.",
+     "next": "Use a very different wrong word, such as \"banana\"."
+    },
+    {
+     "see": "Makes up a silly rhyme.",
+     "means": "Your child hears the rhyme very well. Nonsense words count.",
+     "next": "Take turns until you both run out."
+    },
+    {
+     "see": "Says nothing or walks off.",
+     "means": "Your child may be tired, or the game may be too long.",
+     "next": "Stop there. Another day, do one turn yourself first."
+    }
+   ]
+  },
+  "first-sound-spots": {
+   "title": "First sound spots",
+   "materials": "You need {yes}. Add a cup, a book and a towel, and two spots on the floor, such as two sheets of paper.",
+   "setup": "Name each thing aloud with your child, using the names on this card. If your family calls one by another name, swap it for something else. Put one thing that starts with the sound {sound} on one spot and one that does not on the other, and leave them there. Say the sound itself and hold it. Do not say the letter's name.",
+   "say": "\"Which things start with {sound}? Put them here.\" Then, \"Put the others over there.\" Each time your child picks a thing up, say its name again in your usual voice, without leaning on the first sound. For you to know: the matches are {yes}.",
+   "watch": [
+    {
+     "see": "Sorts by the first sound.",
+     "means": "Your child may hear first sounds.",
+     "next": "Ask your child to find one more thing in the room that starts the same way."
+    },
+    {
+     "see": "Sorts by what things are for, or by color.",
+     "means": "It is a sensible way to sort. The sound game may be new.",
+     "next": "Show two things again and stretch only the first sound."
+    },
+    {
+     "see": "Says a letter name.",
+     "means": "Your child knows something about letters.",
+     "next": "Say, \"Yes, that is a letter. What sound do you hear at the start?\""
+    },
+    {
+     "see": "Waits for your face to tell the answer.",
+     "means": "Your child may be guessing.",
+     "next": "Look at the thing instead of at your child, and use fewer things."
+    },
+    {
+     "see": "Says nothing or walks off.",
+     "means": "Your child may be tired, or the game may be too long.",
+     "next": "Stop there. Another day, do one turn yourself first."
+    }
+   ],
+   "safety": "Use nothing small enough to swallow with a child under 3 or one who puts things in their mouth."
+  },
+  "robot-asks": {
+   "title": "The robot asks",
+   "materials": "You need {thing}, {alike} and a shoe.",
+   "setup": "Put all three things in front of your child and name each one. Then talk like a slow robot. Each part of the split word is a sound as you hear it in the word, never a letter's name.",
+   "say": "As the robot, say \"Please pass the\", then the word in two parts: {parts}. Leave about one second in the gap, and keep your eyes on your child instead of the thing. Let your child say the whole word. For you to know: it is \"{word}\".",
+   "watch": [
+    {
+     "see": "Passes the {word} and says it.",
+     "means": "Your child may be able to join two parts.",
+     "next": "Ask again as the robot with the things out of sight, so your child only says the word."
+    },
+    {
+     "see": "Passes the {word} but does not say it.",
+     "means": "Your child may have joined it silently.",
+     "next": "Ask, \"What is that called?\""
+    },
+    {
+     "see": "Passes {alike}.",
+     "means": "Your child may be using only the first sound.",
+     "next": "Say both parts again with a smaller gap."
+    },
+    {
+     "see": "Says the two parts back.",
+     "means": "Your child copies well and has not joined them yet.",
+     "next": "Start with two whole words that make one, keeping a gap between them: \"tooth\" … \"brush\" makes \"toothbrush\", and \"cow\" … \"boy\" makes \"cowboy\"."
+    },
+    {
+     "see": "Wants to be the robot.",
+     "means": "That is a good job to take on, and a harder one.",
+     "next": "Let your child ask you, however it comes out."
+    },
+    {
+     "see": "Says nothing or walks off.",
+     "means": "Your child may be tired, or the game may be too long.",
+     "next": "Stop there. Another day, do one turn yourself first."
+    }
+   ],
+   "values": {
+    "c ... up": "the short first sound of \"cup\" … \"up\"",
+    "s ... ock": "\"sss\" … \"ock\"",
+    "b ... ook": "the short first sound of \"book\" … \"ook\"",
+    "b ... all": "the short first sound of \"ball\" … \"all\""
+   }
+  },
+  "sound-steps": {
+   "title": "A step for each sound",
+   "materials": "Just room to walk.",
+   "setup": "Stand side by side. Show one turn first: the word \"no\" has the sounds \"nnn\" and \"oh\", so take two steps. Say sounds, not letter names.",
+   "say": "\"The word is {word}. Take one step for each sound.\" Say the word at normal speed, then once stretched out in one breath, with no gaps. Your child says a sound with each step. For you to know: the sounds are {sounds}, so {n} steps.",
+   "watch": [
+    {
+     "see": "Takes {n} steps, with one sound for each.",
+     "means": "{good}",
+     "next": "Change between words with two sounds and words with three."
+    },
+    {
+     "see": "Takes fewer than {n} steps.",
+     "means": "{few}",
+     "next": "{fewnext}"
+    },
+    {
+     "see": "Takes more than {n} steps.",
+     "means": "{more}",
+     "next": "Say, \"Only listen.\" Then say the word slowly together, with a new step only when the sound changes."
+    },
+    {
+     "see": "Takes the same number of steps for every word.",
+     "means": "Your child may have found a habit instead of the sounds.",
+     "next": "Try \"no\" (two sounds) next to \"sun\" (three sounds)."
+    },
+    {
+     "see": "Adds an \"uh\" to a sound.",
+     "means": "That is fine and counts as the sound.",
+     "next": "Say it short yourself. There is no need to correct your child."
+    }
+   ],
+   "safety": "Keep the floor clear, with nothing to trip on.",
+   "values": {
+    "m, ee": "\"mmm\", \"ee\"",
+    "sh, oo": "\"shh\", \"oo\"",
+    "s, u, n": "\"sss\", \"uh\" (as in \"up\"), \"nnn\"",
+    "sh, i, p": "\"shh\", \"ih\" (as in \"it\"), the short last sound of \"ship\"",
+    "f, ee, t": "\"fff\", \"ee\", the short last sound of \"feet\"",
+    "two steps can also be the first sound and then all the rest, so a word with three sounds tells more": "Two steps can also be the first sound and then all the rest, so a word with three sounds tells you more.",
+    "may hear the single sounds in this word": "Your child may hear the single sounds in this word.",
+    "may hear the word as one piece, usual on the way": "Your child may hear the word as one piece. This is usual on the way.",
+    "may hear bigger pieces, such as the whole word, or the first sound and then the rest; usual on the way": "Your child may hear bigger pieces, such as the whole word, or the first sound and then the rest. This is usual on the way.",
+    "say the first sound together, step; then say the last sound together, step": "Say the first sound together and step. Then say the last sound together and step.",
+    "say the first sound together, step; then stretch what is left": "Say the first sound together and step. Then stretch what is left.",
+    "may be stepping twice on one long sound, or just enjoying the steps": "Your child may be stepping twice on one long sound, or just enjoying the steps.",
+    "may be thinking of letters, or just enjoying the steps": "Your child may be thinking of letters, or just enjoying the steps."
+   }
+  },
+  "rhyme-pictures": {
+   "title": "Which one rhymes",
+   "about": "This checks whether your child can pick the picture whose name rhymes with a spoken word."
+  },
+  "first-sound-pictures": {
+   "title": "Same first sound",
+   "about": "Can your child pick the picture whose name starts with the same sound as a spoken word?"
+  }
+ },
+ "lines": {
+  "rhyme-cat": "Which one rhymes with cat? Tap it.",
+  "rhyme-cat.why": "Cat and hat end with the same sounds.",
+  "rhyme-moon": "Which one rhymes with moon? Tap it.",
+  "rhyme-moon.why": "Moon and spoon end with the same sounds.",
+  "rhyme-bee": "Which one rhymes with bee? Tap it.",
+  "rhyme-bee.why": "Bee, tree and key end with the same sound.",
+  "rhyme-sock": "Which one rhymes with sock? Tap it.",
+  "rhyme-sock.why": "Sock, clock and rock end with the same sounds.",
+  "rhyme-bear": "Which one rhymes with bear? Tap it.",
+  "rhyme-bear.why": "Bear and chair end with the same sounds.",
+  "start-moon": "Which one starts like moon? Tap it.",
+  "start-moon.why": "Moon and mountain start with the same sound.",
+  "start-cat": "Which one starts like cat? Tap it.",
+  "start-cat.why": "Cat, cow, cup, key and kite. They start alike.",
+  "start-bee": "Which one starts like bee? Tap it.",
+  "start-bee.why": "Bee, ball, bed, bus, bell and book. They start alike.",
+  "start-sock": "Which one starts like sock? Tap it.",
+  "start-sock.why": "Sock, sun, spoon and star. They start alike.",
+  "rhyme-hat": "Which one rhymes with hat? Tap it.",
+  "rhyme-hat.why": "Hat and cat end with the same sounds.",
+  "rhyme-spoon": "Which one rhymes with spoon? Tap it.",
+  "rhyme-spoon.why": "Spoon and moon end with the same sounds.",
+  "rhyme-bell": "Which one rhymes with bell? Tap it.",
+  "rhyme-bell.why": "Bell and shell end with the same sounds.",
+  "rhyme-shell": "Which one rhymes with shell? Tap it.",
+  "rhyme-shell.why": "Shell and bell end with the same sounds."
+ }
+}

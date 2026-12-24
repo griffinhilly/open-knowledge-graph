@@ -1,0 +1,610 @@
+{
+ "topic": "comparing-two-digit-numbers-2nd-grade",
+ "understand": {
+  "tens": "a written two-digit number: the tens digit decides, the ones digit only when the tens are the same",
+  "full": "the tens digit wins because the ones digit is never more than 9; loose ones can be more than 9, then trade first",
+  "sign": "the wide end of < and > opens toward the larger number",
+  "both": "a number can be between two others: more than one and less than the other",
+  "use": "more is not always better: think of what the numbers count"
+ },
+ "can": {
+  "sign": {
+   "claim": "produce",
+   "does": "puts <, = or > between two numbers"
+  },
+  "bags": {
+   "claim": "explain",
+   "does": "compares tens and ones that are not traded yet"
+  },
+  "between": {
+   "claim": "recognize",
+   "does": "finds a number between two others"
+  },
+  "rule": {
+   "claim": "explain",
+   "does": "tests a rule with examples"
+  },
+  "life": {
+   "claim": "transfer",
+   "does": "uses larger and smaller in real cases"
+  }
+ },
+ "errors": {
+  "sign-the-other-way": {
+   "looks": "the sign points the wrong way",
+   "suggests": "may know which is larger and mix up the signs, or may go by the ones digit",
+   "next": "ask first: which is larger? then: where does the wide end go?"
+  },
+  "calls-them-equal": {
+   "looks": "uses = for two different numbers",
+   "suggests": "may have compared only one digit",
+   "next": "compare tens with tens, then ones with ones"
+  },
+  "misses-equal": {
+   "looks": "uses < or > for two equal numbers",
+   "suggests": "may think that one side must be larger",
+   "next": "read both numbers aloud"
+  },
+  "looks-at-the-tens-only": {
+   "looks": "goes by the number of tens, though there are more than nine loose ones",
+   "suggests": "may use the rule without asking if there is a ten among the ones",
+   "next": "ring ten of the ones: now how many tens?"
+  },
+  "stops-before-the-end": {
+   "looks": "calls them the same",
+   "suggests": "may have traded, but not compared the ones",
+   "next": "write both as plain numbers and compare again"
+  },
+  "looks-at-the-ones-only": {
+   "looks": "goes by the number of ones",
+   "suggests": "may see the larger number of pieces",
+   "next": "write both as plain numbers"
+  },
+  "turns-the-digits-round": {
+   "looks": "takes the number with the same digits turned round",
+   "suggests": "may read the ones first",
+   "next": "say it aloud: how many tens?"
+  },
+  "takes-the-end-itself": {
+   "looks": "takes one of the two numbers at the ends",
+   "suggests": "may read less than as up to",
+   "next": "put your number in the empty place, read it aloud: is it true?"
+  }
+ },
+ "lines": {
+  "bag": "Which is more?",
+  "bag.first": "trade ten ones for one ten where you can, then look at the tens first",
+  "bag.second": "trade ten ones for one ten where you can, then look at the tens first",
+  "bag.same": "ten ones are one ten, so both are the same number",
+  "gap.g47": "Which number fits in the empty place?",
+  "gap.g47.why": "48 is more than 47 and less than 52; the wide end of each sign opens toward the larger number",
+  "gap.g38": "Which number fits in the empty place?",
+  "gap.g38.why": "40 is more than 38 and less than 41; the wide end of each sign opens toward the larger number",
+  "gap.g65": "Which number fits in the empty place?",
+  "gap.g65.why": "69 is more than 65 and less than 71; the wide end of each sign opens toward the larger number",
+  "gap.g26": "Which number fits in the empty place?",
+  "gap.g26.why": "31 is more than 26 and less than 32; the wide end of each sign opens toward the larger number",
+  "gap.g54": "Which number fits in the empty place?",
+  "gap.g54.why": "55 is more than 54 and less than 60; the wide end of each sign opens toward the larger number",
+  "gap.g79": "Which number fits in the empty place?",
+  "gap.g79.why": "82 is more than 79 and less than 83; the wide end of each sign opens toward the larger number",
+  "gap.g18": "Which number fits in the empty place?",
+  "gap.g18.why": "19 is more than 18 and less than 22; the wide end of each sign opens toward the larger number",
+  "gap.g43": "Which number fits in the empty place?",
+  "gap.g43.why": "46 is more than 43 and less than 47; the wide end of each sign opens toward the larger number",
+  "gap.g87": "Which number fits in the empty place?",
+  "gap.g87.why": "90 is more than 87 and less than 92; the wide end of each sign opens toward the larger number",
+  "gap.g30": "Which number fits in the empty place?",
+  "gap.g30.why": "34 is more than 30 and less than 35; the wide end of each sign opens toward the larger number",
+  "gap.g58": "Which number fits in the empty place?",
+  "gap.g58.why": "61 is more than 58 and less than 63; the wide end of each sign opens toward the larger number",
+  "gap.g69": "Which number fits in the empty place?",
+  "gap.g69.why": "73 is more than 69 and less than 74; the wide end of each sign opens toward the larger number",
+  "gap.g24": "Which number fits in the empty place?",
+  "gap.g24.why": "25 is more than 24 and less than 31; the wide end of each sign opens toward the larger number",
+  "gap.g46": "Which number fits in the empty place?",
+  "gap.g46.why": "47 is more than 46 and less than 51; the wide end of each sign opens toward the larger number"
+ },
+ "tasks": [
+  {
+   "id": "which-sign",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "compareSign",
+   "params": {
+    "size": [
+     2,
+     2
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "more-than-nine-ones",
+   "can": "bags",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "bag",
+    "groups": {
+     "first": "the first",
+     "second": "the second",
+     "same": "both the same"
+    },
+    "items": [
+     {
+      "t": "First: 3 tens and 14 ones. Second: 4 tens and 2 ones.",
+      "g": "first",
+      "e": {
+       "second": "looks-at-the-tens-only",
+       "same": "stops-before-the-end"
+      }
+     },
+     {
+      "t": "First: 5 tens and 1 one. Second: 4 tens and 9 ones.",
+      "g": "first",
+      "e": {
+       "second": "looks-at-the-ones-only",
+       "same": "stops-before-the-end"
+      }
+     },
+     {
+      "t": "First: 2 tens and 15 ones. Second: 3 tens and 1 one.",
+      "g": "first",
+      "e": {
+       "second": "looks-at-the-tens-only",
+       "same": "stops-before-the-end"
+      }
+     },
+     {
+      "t": "First: 6 tens and 0 ones. Second: 5 tens and 8 ones.",
+      "g": "first",
+      "e": {
+       "second": "looks-at-the-ones-only",
+       "same": "stops-before-the-end"
+      }
+     },
+     {
+      "t": "First: 4 tens and 12 ones. Second: 5 tens and 1 one.",
+      "g": "first",
+      "e": {
+       "second": "looks-at-the-tens-only",
+       "same": "stops-before-the-end"
+      }
+     },
+     {
+      "t": "First: 7 tens and 2 ones. Second: 2 tens and 7 ones.",
+      "g": "first",
+      "e": {
+       "second": "looks-at-the-ones-only",
+       "same": "stops-before-the-end"
+      }
+     },
+     {
+      "t": "First: 3 tens and 9 ones. Second: 2 tens and 16 ones.",
+      "g": "first",
+      "e": {
+       "second": "looks-at-the-ones-only",
+       "same": "stops-before-the-end"
+      }
+     },
+     {
+      "t": "First: 5 tens and 13 ones. Second: 6 tens and 2 ones.",
+      "g": "first",
+      "e": {
+       "second": "looks-at-the-tens-only",
+       "same": "stops-before-the-end"
+      }
+     },
+     {
+      "t": "First: 2 tens and 19 ones. Second: 4 tens and 1 one.",
+      "g": "second",
+      "e": {
+       "first": "looks-at-the-ones-only",
+       "same": "stops-before-the-end"
+      }
+     },
+     {
+      "t": "First: 4 tens and 8 ones. Second: 5 tens and 1 one.",
+      "g": "second",
+      "e": {
+       "first": "looks-at-the-ones-only",
+       "same": "stops-before-the-end"
+      }
+     },
+     {
+      "t": "First: 3 tens and 2 ones. Second: 2 tens and 14 ones.",
+      "g": "second",
+      "e": {
+       "first": "looks-at-the-tens-only",
+       "same": "stops-before-the-end"
+      }
+     },
+     {
+      "t": "First: 2 tens and 9 ones. Second: 4 tens and 0 ones.",
+      "g": "second",
+      "e": {
+       "first": "looks-at-the-ones-only",
+       "same": "stops-before-the-end"
+      }
+     },
+     {
+      "t": "First: 6 tens and 1 one. Second: 5 tens and 12 ones.",
+      "g": "second",
+      "e": {
+       "first": "looks-at-the-tens-only",
+       "same": "stops-before-the-end"
+      }
+     },
+     {
+      "t": "First: 5 tens and 2 ones. Second: 4 tens and 15 ones.",
+      "g": "second",
+      "e": {
+       "first": "looks-at-the-tens-only",
+       "same": "stops-before-the-end"
+      }
+     },
+     {
+      "t": "First: 1 ten and 18 ones. Second: 3 tens and 1 one.",
+      "g": "second",
+      "e": {
+       "first": "looks-at-the-ones-only",
+       "same": "stops-before-the-end"
+      }
+     },
+     {
+      "t": "First: 3 tens and 6 ones. Second: 6 tens and 3 ones.",
+      "g": "second",
+      "e": {
+       "first": "looks-at-the-ones-only",
+       "same": "stops-before-the-end"
+      }
+     },
+     {
+      "t": "First: 3 tens and 12 ones. Second: 4 tens and 2 ones.",
+      "g": "same",
+      "e": {
+       "first": "looks-at-the-ones-only",
+       "second": "looks-at-the-tens-only"
+      }
+     },
+     {
+      "t": "First: 2 tens and 13 ones. Second: 3 tens and 3 ones.",
+      "g": "same",
+      "e": {
+       "first": "looks-at-the-ones-only",
+       "second": "looks-at-the-tens-only"
+      }
+     },
+     {
+      "t": "First: 5 tens and 10 ones. Second: 6 tens and 0 ones.",
+      "g": "same",
+      "e": {
+       "first": "looks-at-the-ones-only",
+       "second": "looks-at-the-tens-only"
+      }
+     },
+     {
+      "t": "First: 4 tens and 5 ones. Second: 3 tens and 15 ones.",
+      "g": "same",
+      "e": {
+       "first": "looks-at-the-tens-only",
+       "second": "looks-at-the-ones-only"
+      }
+     },
+     {
+      "t": "First: 7 tens and 1 one. Second: 6 tens and 11 ones.",
+      "g": "same",
+      "e": {
+       "first": "looks-at-the-tens-only",
+       "second": "looks-at-the-ones-only"
+      }
+     },
+     {
+      "t": "First: 2 tens and 4 ones. Second: 1 ten and 14 ones.",
+      "g": "same",
+      "e": {
+       "first": "looks-at-the-tens-only",
+       "second": "looks-at-the-ones-only"
+      }
+     },
+     {
+      "t": "First: 3 tens and 20 ones. Second: 5 tens and 0 ones.",
+      "g": "same",
+      "e": {
+       "first": "looks-at-the-ones-only",
+       "second": "looks-at-the-tens-only"
+      }
+     },
+     {
+      "t": "First: 6 tens and 7 ones. Second: 5 tens and 17 ones.",
+      "g": "same",
+      "e": {
+       "first": "looks-at-the-tens-only",
+       "second": "looks-at-the-ones-only"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "in-between",
+   "can": "between",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "gap",
+    "items": [
+     {
+      "id": "g47",
+      "show": "47 < ⬚ < 52",
+      "a": "48",
+      "no": {
+       "52": "takes-the-end-itself",
+       "74": "turns-the-digits-round"
+      }
+     },
+     {
+      "id": "g38",
+      "show": "38 < ⬚ < 41",
+      "a": "40",
+      "no": {
+       "14": "turns-the-digits-round",
+       "38": "takes-the-end-itself"
+      }
+     },
+     {
+      "id": "g65",
+      "show": "65 < ⬚ < 71",
+      "a": "69",
+      "no": {
+       "56": "turns-the-digits-round",
+       "71": "takes-the-end-itself"
+      }
+     },
+     {
+      "id": "g26",
+      "show": "26 < ⬚ < 32",
+      "a": "31",
+      "no": {
+       "23": "turns-the-digits-round",
+       "26": "takes-the-end-itself"
+      }
+     },
+     {
+      "id": "g54",
+      "show": "54 < ⬚ < 60",
+      "a": "55",
+      "no": {
+       "45": "turns-the-digits-round",
+       "60": "takes-the-end-itself"
+      }
+     },
+     {
+      "id": "g79",
+      "show": "79 < ⬚ < 83",
+      "a": "82",
+      "no": {
+       "28": "turns-the-digits-round",
+       "79": "takes-the-end-itself"
+      }
+     },
+     {
+      "id": "g18",
+      "show": "18 < ⬚ < 22",
+      "a": "19",
+      "no": {
+       "22": "takes-the-end-itself",
+       "91": "turns-the-digits-round"
+      }
+     },
+     {
+      "id": "g43",
+      "show": "43 < ⬚ < 47",
+      "a": "46",
+      "no": {
+       "43": "takes-the-end-itself",
+       "64": "turns-the-digits-round"
+      }
+     },
+     {
+      "id": "g87",
+      "show": "87 < ⬚ < 92",
+      "a": "90",
+      "no": {
+       "78": "turns-the-digits-round",
+       "87": "takes-the-end-itself"
+      }
+     },
+     {
+      "id": "g30",
+      "show": "30 < ⬚ < 35",
+      "a": "34",
+      "no": {
+       "30": "takes-the-end-itself",
+       "43": "turns-the-digits-round"
+      }
+     },
+     {
+      "id": "g58",
+      "show": "58 < ⬚ < 63",
+      "a": "61",
+      "no": {
+       "16": "turns-the-digits-round",
+       "58": "takes-the-end-itself"
+      }
+     },
+     {
+      "id": "g69",
+      "show": "69 < ⬚ < 74",
+      "a": "73",
+      "no": {
+       "37": "turns-the-digits-round",
+       "69": "takes-the-end-itself"
+      }
+     },
+     {
+      "id": "g24",
+      "show": "24 < ⬚ < 31",
+      "a": "25",
+      "no": {
+       "31": "takes-the-end-itself",
+       "52": "turns-the-digits-round"
+      }
+     },
+     {
+      "id": "g46",
+      "show": "46 < ⬚ < 51",
+      "a": "47",
+      "no": {
+       "51": "takes-the-end-itself",
+       "74": "turns-the-digits-round"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "always-or-only-sometimes",
+   "can": "rule",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "The number with the larger ones digit is the larger number.",
+      "a": "only sometimes",
+      "y": "29 and 24",
+      "n": "29 and 41"
+     },
+     {
+      "r": "The number with the larger tens digit is the larger number.",
+      "a": "always, for numbers from 10 to 99",
+      "y": "51 and 48",
+      "n": "there is none: one ten is more than nine ones"
+     },
+     {
+      "r": "If you add the two digits, the larger sum belongs to the larger number.",
+      "a": "only sometimes",
+      "y": "45 and 32",
+      "n": "19 and 40"
+     },
+     {
+      "r": "If you turn the digits of a number round, it gets larger.",
+      "a": "only sometimes",
+      "y": "27, then 72",
+      "n": "72, then 27; and 44 stays the same"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write the rule: {r}",
+   "ask": "say: this is about numbers from 10 to 99; somebody says this rule is always true | ask: can you find two numbers where it works? can you find two where it fails? | then: so is it true always, or only sometimes? | answer: {a} | it works for {y} | it fails for: {n}",
+   "watch": [
+    {
+     "see": "looks for a case where it fails",
+     "means": "may know that one such case is enough",
+     "next": "ask: how could you change the rule so that it is always true?"
+    },
+    {
+     "see": "tries one pair and is content",
+     "means": "may think that one example proves a rule",
+     "next": "say: now try to break it"
+    },
+    {
+     "see": "says that it is always true, and gives a reason with tens",
+     "means": "right for the tens digit",
+     "next": "ask: would it hold for 8 and 41 too?"
+    },
+    {
+     "see": "finds other numbers than these",
+     "means": "right if they fit",
+     "next": "read both aloud and check together"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "is-more-better",
+   "can": "life",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Two runners: Ana needs 58 seconds, Ben needs 61.",
+      "q": "who was faster?",
+      "a": "Ana: 58 is less, and less time is faster"
+     },
+     {
+      "s": "The same ball costs $41 in one shop and $39 in another.",
+      "q": "where do you pay less?",
+      "a": "in the second shop: 39 has only 3 tens"
+     },
+     {
+      "s": "You are on page 67. A picture is on page 72, another on page 59.",
+      "q": "which one have you passed already?",
+      "a": "the one on page 59: 59 is less than 67"
+     },
+     {
+      "s": "A bridge carries carts of up to 85 pounds. One cart weighs 79, one weighs 91.",
+      "q": "which cart may cross?",
+      "a": "the cart of 79 pounds: 79 is less than 85"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read it out: {s}",
+   "ask": "ask: {q} | how did you find out? | write it with < or > | then: tell a story in which the larger number is the one you want | answer: {a}",
+   "watch": [
+    {
+     "see": "compares the numbers and then thinks what they count",
+     "means": "keeps the two questions apart",
+     "next": "ask: what would change if it were points in a game?"
+    },
+    {
+     "see": "picks the larger number because it is larger",
+     "means": "may take more for better",
+     "next": "ask: what does this number count?"
+    },
+    {
+     "see": "compares the ones first",
+     "means": "may read the digits one by one",
+     "next": "ask: how many tens has each?"
+    },
+    {
+     "see": "has the right answer, and the sign the other way",
+     "means": "the thinking is right, the sign is not yet",
+     "next": "say: the wide end opens toward the larger number"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "building both numbers, covered digits": "comparing-two-digit-numbers",
+  "putting many numbers in order": "ordering-two-digit-numbers"
+ },
+ "sources": [
+  "https://www.oise.utoronto.ca/robertson/blog/using-clinical-interviews-uncover-students-place-value-misconceptions-2022-08-29"
+ ]
+}

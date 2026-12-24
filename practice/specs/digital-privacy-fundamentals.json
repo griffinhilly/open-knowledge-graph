@@ -1,0 +1,551 @@
+{
+ "topic": "digital-privacy-fundamentals",
+ "understand": {
+  "choose": "private does not mean bad or secret: you choose who may know what",
+  "job": "an app should get only what it needs for its job; a grown-up decides with you",
+  "window": "a private window forgets on this device; the site and the network can still see the visit",
+  "less": "what others have you cannot surely get back, so give less from the start",
+  "others": "a photo of somebody else needs their yes, too"
+ },
+ "can": {
+  "need": {
+   "claim": "recognize",
+   "does": "tells what an app needs from what it only asks for"
+  },
+  "know": {
+   "claim": "transfer",
+   "does": "says who can still know something"
+  },
+  "rings": {
+   "claim": "explain",
+   "does": "decides who needs to know a thing, and why"
+  },
+  "form": {
+   "claim": "produce",
+   "does": "finds the questions in a form that go too far"
+  },
+  "look": {
+   "claim": "produce",
+   "does": "looks at what an app may use, with the owner"
+  }
+ },
+ "errors": {
+  "yes-to-everything": {
+   "looks": "would let the program have it",
+   "suggests": "the question looks like a part of the start",
+   "next": "ask: what would stop working if you said no?"
+  },
+  "no-to-everything": {
+   "looks": "would refuse what the job needs",
+   "suggests": "caution is good",
+   "next": "ask: how could it do this job without it?"
+  },
+  "private-means-invisible": {
+   "looks": "thinks that nobody can know",
+   "suggests": "the word private promises a lot",
+   "next": "ask: who had to send you the page?"
+  },
+  "erased-everywhere": {
+   "looks": "thinks that closing or erasing removes it everywhere",
+   "suggests": "it is gone from your own screen",
+   "next": "ask: who else had it before?"
+  },
+  "only-a-game": {
+   "looks": "sees no harm in the question",
+   "suggests": "it is fun and looks harmless",
+   "next": "ask: what would a stranger learn from the answers?"
+  },
+  "private-means-bad": {
+   "looks": "thinks that only bad things are private",
+   "suggests": "many people say so",
+   "next": "ask: do you close the door when you change your clothes? is that bad?"
+  },
+  "another-guess": {
+   "looks": "picks something that does not fit",
+   "suggests": "may be a guess",
+   "next": "ask: who knows what, after this?"
+  }
+ },
+ "lines": {
+  "need": "does the program need this for its job?",
+  "need.need": "without it the program could not do this job; still, a grown-up decides",
+  "need.extra": "the program can do its job without it; say no, or ask a grown-up",
+  "know.window": "who can still know about the visit?",
+  "know.window.why": "the private window forgets on this computer; the site sent you the page, so it knows of a visit, and the network can see it too",
+  "know.saved": "where is the picture now?",
+  "know.saved.why": "files you download stay until somebody erases them",
+  "know.star": "what do you do?",
+  "know.star.why": "a drawing program can draw without that; a grown-up decides, or you take another program",
+  "know.quiz": "what is going on?",
+  "know.quiz.why": "the fun is on top; the answers can be stored and sold, or help somebody to pretend to be you",
+  "know.sam": "whose yes do you need?",
+  "know.sam.why": "the face belongs to Sam; what is online can be copied, so ask before and not after",
+  "know.closed": "is everything that the shop knew erased now?",
+  "know.closed.why": "a company may keep some things for a time, or has passed them on; it says so in its rules",
+  "know.diary": "what is a good answer?",
+  "know.diary.why": "everybody has things that are only for some people; that is not bad; something that hurts or frightens you is different: tell a grown-up",
+  "know.boots": "what is the likely reason?",
+  "know.boots.why": "sites and their partners can remember a browser and choose advertisements by it; a grown-up can clear and limit that in the settings",
+  "know.place": "what helps before you send it?",
+  "know.place.why": "the hidden place stays with a new name or new colors; the phone can leave it out when sharing",
+  "know.cleared": "what do the sites know about your visits?",
+  "know.cleared.why": "the list is on your tablet; the sites have their own"
+ },
+ "tasks": [
+  {
+   "id": "does-it-need-that",
+   "can": "need",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "need",
+    "groups": {
+     "need": "yes, for this job",
+     "extra": "no, not for this job"
+    },
+    "items": [
+     {
+      "t": "Map that guides you: where you are",
+      "g": "need",
+      "e": {
+       "extra": "no-to-everything"
+      }
+     },
+     {
+      "t": "Video call: the camera",
+      "g": "need",
+      "e": {
+       "extra": "no-to-everything"
+      }
+     },
+     {
+      "t": "Sound recorder: the microphone",
+      "g": "need",
+      "e": {
+       "extra": "no-to-everything"
+      }
+     },
+     {
+      "t": "Photo editor: the photo you picked",
+      "g": "need",
+      "e": {
+       "extra": "no-to-everything"
+      }
+     },
+     {
+      "t": "Voice message: the microphone",
+      "g": "need",
+      "e": {
+       "extra": "no-to-everything"
+      }
+     },
+     {
+      "t": "Reader for square codes: the camera",
+      "g": "need",
+      "e": {
+       "extra": "no-to-everything"
+      }
+     },
+     {
+      "t": "Song finder that listens: the microphone",
+      "g": "need",
+      "e": {
+       "extra": "no-to-everything"
+      }
+     },
+     {
+      "t": "Rain warning for this very spot: where you are",
+      "g": "need",
+      "e": {
+       "extra": "no-to-everything"
+      }
+     },
+     {
+      "t": "Phone, to call people by name: your contacts",
+      "g": "need",
+      "e": {
+       "extra": "no-to-everything"
+      }
+     },
+     {
+      "t": "Racing game steered by tilting: the movement part",
+      "g": "need",
+      "e": {
+       "extra": "no-to-everything"
+      }
+     },
+     {
+      "t": "Baby monitor that shows a picture: the camera",
+      "g": "need",
+      "e": {
+       "extra": "no-to-everything"
+      }
+     },
+     {
+      "t": "Flashlight: your contacts",
+      "g": "extra",
+      "e": {
+       "need": "yes-to-everything"
+      }
+     },
+     {
+      "t": "Calculator: where you are",
+      "g": "extra",
+      "e": {
+       "need": "yes-to-everything"
+      }
+     },
+     {
+      "t": "Coloring game: your birthday",
+      "g": "extra",
+      "e": {
+       "need": "yes-to-everything"
+      }
+     },
+     {
+      "t": "Kitchen timer: the camera",
+      "g": "extra",
+      "e": {
+       "need": "yes-to-everything"
+      }
+     },
+     {
+      "t": "Puzzle game: your contacts",
+      "g": "extra",
+      "e": {
+       "need": "yes-to-everything"
+      }
+     },
+     {
+      "t": "Ruler on the screen: your phone number",
+      "g": "extra",
+      "e": {
+       "need": "yes-to-everything"
+      }
+     },
+     {
+      "t": "Chess against the computer: where you are",
+      "g": "extra",
+      "e": {
+       "need": "yes-to-everything"
+      }
+     },
+     {
+      "t": "Dictionary: your photos",
+      "g": "extra",
+      "e": {
+       "need": "yes-to-everything"
+      }
+     },
+     {
+      "t": "Drum game: your school",
+      "g": "extra",
+      "e": {
+       "need": "yes-to-everything"
+      }
+     },
+     {
+      "t": "Moon calendar: the microphone",
+      "g": "extra",
+      "e": {
+       "need": "yes-to-everything"
+      }
+     },
+     {
+      "t": "Story reader: your home address",
+      "g": "extra",
+      "e": {
+       "need": "yes-to-everything"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-can-still-know",
+   "can": "know",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "know",
+    "items": [
+     {
+      "id": "window",
+      "show": "On the family computer you read about owls in a private window. Then you close it.",
+      "a": "the site with the owls",
+      "no": {
+       "nobody in the whole world": "private-means-invisible",
+       "the next person here, by the list of visited pages": "another-guess"
+      }
+     },
+     {
+      "id": "saved",
+      "show": "In a private window you download a picture. You close the window.",
+      "a": "still on this computer",
+      "no": {
+       "erased with the window": "erased-everywhere",
+       "back on the site it came from, and nowhere else": "erased-everywhere"
+      }
+     },
+     {
+      "id": "star",
+      "show": "A drawing program wants your birthday, school and full name. It says: you must fill this in.",
+      "a": "stop and ask a grown-up",
+      "no": {
+       "fill it in, since you must": "yes-to-everything",
+       "fill in the name of a friend and that school": "yes-to-everything"
+      }
+     },
+     {
+      "id": "quiz",
+      "show": "A quiz says: which animal are you? It asks for your first pet, your street and your birthday.",
+      "a": "it collects facts about you",
+      "no": {
+       "it is only a game, so nothing is stored": "only-a-game",
+       "the animal really does depend on your street": "only-a-game"
+      }
+     },
+     {
+      "id": "sam",
+      "show": "You took a photo of Sam with a funny face. You would like to show it online.",
+      "a": "that of Sam, and of a grown-up",
+      "no": {
+       "nobody’s, you took the photo": "another-guess",
+       "only that of your best friend": "another-guess"
+      }
+     },
+     {
+      "id": "closed",
+      "show": "Mom closes an old account of a shop.",
+      "a": "not surely; Mom can ask the shop",
+      "no": {
+       "yes, in the same second": "erased-everywhere",
+       "yes, and at all other shops too": "erased-everywhere"
+      }
+     },
+     {
+      "id": "diary",
+      "show": "Kim says: only bad people have something to hide. So let me read your diary!",
+      "a": "no, I choose who reads it",
+      "no": {
+       "yes, or you think that I am bad": "private-means-bad",
+       "a diary is not private at all": "private-means-bad"
+      }
+     },
+     {
+      "id": "boots",
+      "show": "You looked at red boots on one site. Now another site shows you the same boots.",
+      "a": "your visit was noted and used for the ad",
+      "no": {
+       "somebody watches you by the camera": "another-guess",
+       "all people see these boots today": "another-guess"
+      }
+     },
+     {
+      "id": "place",
+      "show": "A photo from a phone can carry the place where it was taken, hidden inside.",
+      "a": "a grown-up takes the place out",
+      "no": {
+       "making the photo black and white": "another-guess",
+       "giving it a new name": "another-guess"
+      }
+     },
+     {
+      "id": "cleared",
+      "show": "You clear the list of visited pages on your tablet.",
+      "a": "as much as before",
+      "no": {
+       "nothing any more": "erased-everywhere",
+       "only the last visit": "another-guess"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rings-of-people",
+   "can": "rings",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a doctor who treats Kim",
+      "view": "the birthday and the sore ear: yes, they are needed to help; what Kim likes to draw: only if Kim wants"
+     },
+     {
+      "who": "a drawing app",
+      "view": "none of it, or only a made-up name"
+     },
+     {
+      "who": "a new classmate",
+      "view": "what Kim likes, a first name; the street only after a grown-up has agreed to a visit"
+     },
+     {
+      "who": "a player in an online game whom nobody knows",
+      "view": "nothing that leads to Kim: no school, street, photo, phone number or full name"
+     },
+     {
+      "who": "a grandparent",
+      "view": "nearly everything, if Kim wants; a sore ear, yes; a secret of a friend only if somebody may be in danger"
+     }
+    ]
+   },
+   "materials": "paper with three rings inside one another, eight slips of paper",
+   "setup": "Kim is made up | write on the slips: first name, birthday, street, school, phone number, sore ear, likes to draw owls, photo of the face | the middle ring means: yes; the next: only if a grown-up agrees; outside: no",
+   "ask": "this one asks Kim: {who} | learner puts each slip into a ring for this one | one view: {view} | families may differ | ask: which slip did you move, compared with somebody else? why? | ask: what could happen if this slip got outside?",
+   "watch": [
+    {
+     "see": "puts everything outside for everybody",
+     "means": "may take private for never",
+     "next": "ask: how will the doctor help Kim?"
+    },
+    {
+     "see": "decides by whether the person is nice",
+     "means": "nice is easy to pretend online",
+     "next": "ask: does this one need it to do something for Kim?"
+    },
+    {
+     "see": "asks what they want it for",
+     "means": "may judge by the purpose",
+     "next": "ask: who could you ask if you are not sure?"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "only the made-up Kim, no real street, number or birthday | say once: if anybody asks a child for a private photo or for a secret that feels bad, the child sends nothing, keeps the message and tells a grown-up they trust, and it is never the fault of the child"
+  },
+  {
+   "id": "the-form-that-asks-too-much",
+   "can": "form",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "form": "a form for a library card",
+      "asks": "name, address, birthday, favorite food, what your parents earn",
+      "view": "name, address and perhaps birthday are usual, and a grown-up fills them in; the food and the money are not needed"
+     },
+     {
+      "form": "a coloring game",
+      "asks": "nickname, school, phone number, photo of your face",
+      "view": "a made-up nickname is enough"
+     },
+     {
+      "form": "a swimming class",
+      "asks": "name, birthday, whom to call in an emergency, allergies, name of your pet",
+      "view": "all but the pet; a grown-up fills it in"
+     },
+     {
+      "form": "a prize draw on a web page",
+      "asks": "full name, street, phone number, birthday, names of three friends",
+      "view": "the best answer is to leave it; nobody gives away the names of friends"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "write this form on paper: {form} | it asks for: {asks}",
+   "ask": "for each line learner asks: what do they need this for? | cross out what they do not need | one view: {view} | then learner writes a form for a club of their own, with as few questions as possible | ask: which question was hard to leave out?",
+   "watch": [
+    {
+     "see": "crosses out everything",
+     "means": "may see each question as a trap",
+     "next": "ask: how will the class call your family if you are ill?"
+    },
+    {
+     "see": "fills in the own real address",
+     "means": "forms invite you to fill them in",
+     "next": "say: only made-up answers here; and in real life a grown-up fills it in"
+    },
+    {
+     "see": "asks who will read the form",
+     "means": "thinks one step further",
+     "next": "ask: and where will it lie in a year?"
+    }
+   ],
+   "safety": "made-up answers only | a real form with a name or an address is filled in by a grown-up; in the US a site for children must ask a parent before it collects facts about a child under 13 (rule in force, checked December 2026)"
+  },
+  {
+   "id": "what-may-this-app-use",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dev": "an iPhone or an iPad, with its owner",
+      "way": "Settings, then Privacy and Security, then a line such as Microphone"
+     },
+     {
+      "dev": "an Android phone or tablet, with its owner",
+      "way": "Settings, then Security and privacy, then Privacy, then Permission manager; words differ from maker to maker"
+     },
+     {
+      "dev": "paper, with no device",
+      "way": "write five made-up apps and, for each, two things it may use; one of them should be too much"
+     }
+    ]
+   },
+   "materials": "{dev}",
+   "setup": "get the list of apps ready: {way} | with a device: the owner has it in the hand the whole time",
+   "ask": "choose one thing, such as the microphone | learner reads which apps may use it and says for each: needed, not needed, or let us ask | the owner decides and changes the setting, or not | ask: how will we notice if an app needed it after all? | say: a choice can be changed back",
+   "watch": [
+    {
+     "see": "wants to switch off everything",
+     "means": "may not see that some apps need it",
+     "next": "ask: which app would stop working?"
+    },
+    {
+     "see": "asks why a game may hear sound",
+     "means": "the right kind of question",
+     "next": "look at what the game does; some let players talk"
+    },
+    {
+     "see": "the owner does not know the app",
+     "means": "happens to many people",
+     "next": "look together when it was last used; the owner may remove it"
+    }
+   ],
+   "safety": "a child does not change the settings alone; the owner of the device decides | leave alone what the family uses to find each other or to get help"
+  }
+ ],
+ "left_out": {
+  "which details give you away": "digital-literacy-fundamentals",
+  "tricks that steal": "phishing-and-scams",
+  "feeds and posts": "social-media-literacy",
+  "cookies in detail": "understanding-website-cookies-and-tracking"
+ },
+ "sources": [
+  "https://consumer.ftc.gov/articles/how-websites-and-apps-collect-and-use-your-information",
+  "https://support.google.com/chrome/answer/9845881",
+  "https://support.google.com/android/answer/9431959",
+  "https://consumer.ftc.gov/articles/protecting-your-childs-privacy-online",
+  "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions",
+  "https://www.govinfo.gov/content/pkg/FR-2025-04-22/html/2025-05904.htm",
+  "https://source.android.com/docs/core/camera/torch-strength-control (summary only)"
+ ]
+}

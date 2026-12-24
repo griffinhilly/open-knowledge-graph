@@ -1,0 +1,355 @@
+{
+ "topic": "families-in-stories",
+ "understand": {
+  "many": "story families come in many shapes and sizes",
+  "care": "what they do for each other tells you a lot about them",
+  "trouble": "story families have troubles and arguments, and find ways through some of them",
+  "both": "two families can be different and alike at once"
+ },
+ "can": {
+  "care": {
+   "claim": "recognize",
+   "does": "tells how people in a story family look after each other"
+  },
+  "fix": {
+   "claim": "explain",
+   "does": "tells what went wrong in a story family and what they did about it"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "finds something alike and something different in two story families"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes up a family for a story"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "how-they-helped",
+   "can": "care",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "names": "Grandpa Bear, Big Bear and Little Bear",
+      "little": "Little Bear",
+      "one": "Grandpa Bear",
+      "two": "Big Bear",
+      "story": "Little Bear had a cough. Big Bear went out in the snow for wood and made a fire. Grandpa Bear sat by the bed and sang.",
+      "did_one": "sat by the bed and sang",
+      "did_two": "brought wood and made a fire"
+     },
+     {
+      "names": "Mama Duck, Auntie Duck and Duckling",
+      "little": "Duckling",
+      "one": "Mama Duck",
+      "two": "Auntie Duck",
+      "story": "Duckling slipped in the mud. Auntie Duck carried Duckling home on her back. Mama Duck filled the tub with warm water.",
+      "did_one": "filled the tub",
+      "did_two": "carried Duckling home"
+     },
+     {
+      "names": "Dad Mouse, Papa Mouse and Pip",
+      "little": "Pip",
+      "one": "Dad Mouse",
+      "two": "Papa Mouse",
+      "story": "Pip could not find the blue blanket. Dad Mouse looked under all the beds. Papa Mouse gave Pip his own scarf to hold.",
+      "did_one": "looked under the beds",
+      "did_two": "gave Pip his scarf"
+     },
+     {
+      "names": "Old Goat, Hen and Kid",
+      "little": "Kid",
+      "one": "Old Goat",
+      "two": "Hen",
+      "story": "Kid lives with Old Goat, and Hen lives upstairs. Kid could not sleep. Old Goat left the lamp on. Hen came down with a warm bun.",
+      "did_one": "left the lamp on",
+      "did_two": "brought a warm bun"
+     }
+    ]
+   },
+   "materials": "three toys or cups to be {names}",
+   "setup": "say each name twice as you touch its toy | tell it with the toys: {story}",
+   "ask": "say: you make them do it now | then: how did {one} help? | then: how did {two} help? | answers: {one} {did_one}; {two} {did_two} | showing with the toys counts as much as telling",
+   "watch": [
+    {
+     "see": "shows or tells what each one did",
+     "means": "may be seeing care in what people do",
+     "next": "ask: what else could they do for {little}?"
+    },
+    {
+     "see": "tells about only one of them",
+     "means": "one helper may fill the story",
+     "next": "touch the other toy: and this one?"
+    },
+    {
+     "see": "mixes up who is who",
+     "means": "three names may be a lot",
+     "next": "say the names again; tell it with only two of them"
+    },
+    {
+     "see": "asks where a mom or a dad is",
+     "means": "may expect a family they know",
+     "next": "say: in this story it is these three; families are not all alike"
+    },
+    {
+     "see": "tells about own family",
+     "means": "the story touched something of their own",
+     "next": "listen, say thank you, ask nothing more; go back to the story when child does"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "toys and things too big to fit in a mouth"
+  },
+  {
+   "id": "find-the-helping",
+   "can": "care",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "find": [
+      "someone who is helping",
+      "someone who is being looked after",
+      "two who are doing something together"
+     ]
+    }
+   },
+   "materials": "a picture book with more than one person or animal in it | library, borrowed or your own",
+   "setup": "before child sees it, find two or three pages that show {find}",
+   "ask": "read or tell the book | stop at one of those pages | say: show me {find} | then: what are they doing? | nobody has to be called a mother, father or anything else",
+   "watch": [
+    {
+     "see": "points and tells what they do",
+     "means": "may see it in the picture",
+     "next": "turn to another page: who is it here?"
+    },
+    {
+     "see": "points, says nothing",
+     "means": "found it | the words can come later",
+     "next": "say what you see them doing, and go on"
+    },
+    {
+     "see": "points to someone you did not think of",
+     "means": "there can be more than one",
+     "next": "ask: what are they doing?"
+    },
+    {
+     "see": "tells about own family",
+     "means": "the story touched something of their own",
+     "next": "listen, say thank you, ask nothing more; go back to the story when child does"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-did-they-sort-it-out",
+   "can": "fix",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "Three little rabbits had one blanket, and each of them pulled at it. It started to tear. Gran Rabbit spread it on the floor, and they all sat on it together.",
+      "wrong": "they all pulled at one blanket and it began to tear",
+      "fixed": "spread it out and shared it"
+     },
+     {
+      "story": "The frogs were late. Sister Frog could not find her boot, and Brother Frog shouted at her. Then he stopped, said sorry and looked under the bed. There it was.",
+      "wrong": "a boot was lost and Brother Frog shouted",
+      "fixed": "he said sorry and helped to look"
+     },
+     {
+      "story": "Dad Badger burned the supper, and nobody could eat it. It was very quiet. Then the smallest badger fetched the bread, and they had a picnic on the floor.",
+      "wrong": "supper was burned",
+      "fixed": "had bread as a picnic on the floor"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "tell it once: {story}",
+   "ask": "ask: what went wrong? | then: what did they do about it? | answers: {wrong}; {fixed} | last: what else could they have tried? many answers fit",
+   "watch": [
+    {
+     "see": "tells the trouble and what they did",
+     "means": "may be following how one led to the other",
+     "next": "ask: how do you think they felt after?"
+    },
+    {
+     "see": "tells only the end",
+     "means": "the end is easiest to keep",
+     "next": "ask: why did they need to do that?"
+    },
+    {
+     "see": "says someone was bad",
+     "means": "may be looking for who is to blame",
+     "next": "say: that went wrong; then what did they do?"
+    },
+    {
+     "see": "has a better idea than the family",
+     "means": "thinking inside the story",
+     "next": "tell it again with that idea in it"
+    },
+    {
+     "see": "tells about own family",
+     "means": "the story touched something of their own",
+     "next": "listen, say thank you, ask nothing more; go back to the story when child does"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-story-families",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Grandma Owl and Little Owl live in a tree. At supper each of them tells one good thing.",
+      "b": "Six rabbits live under a hill. At supper they sing so loudly that the ground shakes.",
+      "same": "both eat together and have something they do at supper",
+      "diff": "two of them or six, tree or hill, telling or singing"
+     },
+     {
+      "a": "Dad Bear and the twins wash their clothes in the river. They splash more than they wash.",
+      "b": "Uncle Crow, Auntie Crow and Little Crow wash their clothes on a roof. They hang them all on one long string.",
+      "same": "both wash their clothes together",
+      "diff": "river or roof, who is in the family"
+     },
+     {
+      "a": "Mama Cat is tired. Big Kitten brings her a pillow.",
+      "b": "Old Dog has a sore paw. Pup carries his bag for him.",
+      "same": "a young one helps an older one",
+      "diff": "who needs help, and what the young one does"
+     }
+    ]
+   },
+   "materials": "two cups, one for each family",
+   "setup": "touch one cup: {a} | touch the other: {b}",
+   "ask": "ask: what is the same about them? | then: what is different? | same: {same} | different, for example: {diff} | other true answers count | keep it to these two families; do not ask about child's own",
+   "watch": [
+    {
+     "see": "finds one thing alike and one different",
+     "means": "may hold two families in mind at once",
+     "next": "ask: what would they do if they met?"
+    },
+    {
+     "see": "finds only what is different",
+     "means": "differences show more easily",
+     "next": "ask: what do they both do?"
+    },
+    {
+     "see": "says one is not a real family",
+     "means": "may expect families to be like the ones they know",
+     "next": "say: they look after each other; in this story they are a family"
+    },
+    {
+     "see": "says which one they like better",
+     "means": "taste, not a mistake",
+     "next": "say yours; then ask about something they both do"
+    },
+    {
+     "see": "tells about own family",
+     "means": "the story touched something of their own",
+     "next": "listen, say thank you, ask nothing more; go back to the story when child does"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-family-of-spoons",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "things": [
+      "wooden or plastic spoons and cups",
+      "a pile of socks",
+      "soft toys, or shoes with clean soles"
+     ],
+     "event": [
+      "it is raining and they are all indoors",
+      "there is only one pancake left",
+      "the smallest one has a big idea",
+      "something bumps in the cupboard"
+     ]
+    }
+   },
+   "materials": "{things}",
+   "setup": "put them in a heap | adult plays along, does not lead",
+   "ask": "say: these want to be in a story. who is in this family? | any number, any mix | then: {event}. what do they do? | do not ask whether it is child's own family",
+   "watch": [
+    {
+     "see": "makes a family and plays it",
+     "means": "own story",
+     "next": "be one of them and do what child tells you"
+    },
+    {
+     "see": "lines them up by size or color",
+     "means": "another good game",
+     "next": "ask one of them: who are you?"
+    },
+    {
+     "see": "leaves someone out, or says someone has gone",
+     "means": "may be a story, may be more",
+     "next": "follow the play; ask nothing about home"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "play can bring real things up",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "things too big to fit in a mouth; nothing sharp or breakable"
+  }
+ ],
+ "left_out": {
+  "any question about a child's own family": "a child may have lost or left someone, and nobody should have to explain a family",
+  "drawing my family": "the same reason; a child may choose to, unasked",
+  "any screen task": "pictures would have to show what a family looks like",
+  "stories about losing someone": "for a grown-up who knows the child to choose, not for a card",
+  "who did what in a story": "characters-we-love covers it"
+ }
+}

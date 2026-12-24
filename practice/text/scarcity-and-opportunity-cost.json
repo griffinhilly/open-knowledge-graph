@@ -1,0 +1,181 @@
+{
+ "title": "Scarcity and choices",
+ "intro": "Your child is learning that when there is not enough for everything, somebody must choose. The one best thing given up is called the opportunity cost.",
+ "errors": {
+  "only-money": {
+   "means": "Cost and money belong together in everyday talk, so your child may think of money first.",
+   "next": "Ask, \"Would more money help here?\""
+  },
+  "names-something-else": {
+   "means": "More than one thing may seem short to your child.",
+   "next": "Ask, \"More of what would solve it?\""
+  },
+  "adds-all": {
+   "means": "It was all given up, in a way, so your child may add it up.",
+   "next": "Ask, \"Could both have been done in that time?\" Only one could."
+  },
+  "names-the-choice": {
+   "means": "The chosen thing is what the story talks about most.",
+   "next": "Ask, \"What did not happen because of it?\""
+  },
+  "names-the-worse-one": {
+   "means": "Your child may take the first one mentioned.",
+   "next": "Ask, \"What would they have done if the first choice were not there?\""
+  },
+  "free-costs-nothing": {
+   "means": "The price is zero, so your child may think there is no cost.",
+   "next": "Ask, \"What else could that hour have been used for?\""
+  },
+  "scarce-means-rare": {
+   "means": "In everyday talk, scarce is used to mean rare or poor.",
+   "next": "Ask, \"Is there enough for everything we would like to do with it?\""
+  },
+  "cost-same-for-all": {
+   "means": "The price is the same, so the cost may seem the same.",
+   "next": "Ask, \"What would each of them have done next?\""
+  }
+ },
+ "tasks": {
+  "what-runs-short": {
+   "title": "What runs short",
+   "about": "Your child says what is short in a story."
+  },
+  "what-did-it-cost": {
+   "title": "What did it cost",
+   "about": "Your child finds the one best thing given up."
+  },
+  "your-own-next-best": {
+   "title": "Your next best",
+   "materials": "Four slips of paper and a pencil.",
+   "setup": "Think of {when}. {who}. Write or draw one thing you would really like to do on each slip.",
+   "say": "\"Only one of these fits. Put them in order, the best on top. Which will you do? Which comes right after?\" Then: \"That one is what your choice costs, the opportunity cost. Do the other two count as well? Why not?\" (With the best gone, you would do the next one, not all three.) The other person does the same. Orders may differ, and nobody's is wrong.",
+   "watch": [
+    {
+     "see": "Names the second slip and says why the others do not count.",
+     "means": "Your child has the idea of the one best thing given up.",
+     "next": "Ask, \"What if the first one took only half the time?\""
+    },
+    {
+     "see": "Says all the other slips.",
+     "means": "This is the most usual answer.",
+     "next": "Take the top slip away and ask, \"Which one would you do now?\" Only one."
+    },
+    {
+     "see": "Cannot decide between two.",
+     "means": "Then the cost is high, since the two are worth nearly the same.",
+     "next": "Say, \"That is why it feels hard.\""
+    },
+    {
+     "see": "Wants to do all of them.",
+     "means": "That is what scarce means.",
+     "next": "Ask, \"What would we need more of?\""
+    },
+    {
+     "see": "Wants something that cannot happen today.",
+     "means": "A wish is fine. This needs things that could really happen.",
+     "next": "Ask, \"Which of these could we do as things are?\""
+    }
+   ],
+   "safety": "This is about ideas, and a slip is not a promise. Say at the start whether one of them will really be done.",
+   "values": {
+    "your child goes first": "Your child goes first",
+    "you go first and show how": "You go first and show how"
+   }
+  },
+  "free-is-not-free": {
+   "title": "Free, but not free",
+   "materials": "Nothing needed.",
+   "setup": "Tell the story: somebody is offered {thing}.",
+   "say": "\"What does it cost?\" If the answer is nothing: \"What will they have less of afterward?\" What may come up: {costs}. \"Would you take it anyway? When yes, when no?\" Then your child finds something free at home and tells what it costs.",
+   "watch": [
+    {
+     "see": "Finds time, space or work as a cost.",
+     "means": "Your child has seen that cost is more than money.",
+     "next": "Ask, \"Which of these costs is the biggest, for you?\""
+    },
+    {
+     "see": "Says nothing, it is free.",
+     "means": "That is the everyday meaning of the word.",
+     "next": "Ask, \"What else could they have done that day?\""
+    },
+    {
+     "see": "Says then nobody should take it.",
+     "means": "This is one step too far.",
+     "next": "Say, \"A cost does not make it bad. It helps you to compare.\""
+    },
+    {
+     "see": "Says it depends on the person.",
+     "means": "That is quite right.",
+     "next": "Ask, \"For whom would it be a good deal?\""
+    }
+   ],
+   "safety": "Talk only: no download, no sign-up and no pet on trial. Do not discuss what your family can or cannot pay unless you want to."
+  },
+  "who-gets-it": {
+   "title": "Who gets it",
+   "materials": "Paper and pencil.",
+   "setup": "Read this out: {scarce}.",
+   "say": "\"Find at least three ways to decide.\" Ways people use: taking turns, first come, drawing lots, who needs it most, paying, doing it together. For each way ask, \"Who likes it? Who does not? What will people do to get it?\" Then, \"Which would you choose here? Would you choose the same way for a seat at the doctor's?\" There is no one right way.",
+   "watch": [
+    {
+     "see": "Says how each way changes what people do, such as coming very early.",
+     "means": "Your child thinks like an economist, someone who studies choices.",
+     "next": "Ask, \"How could somebody cheat with this way?\""
+    },
+    {
+     "see": "Says, \"Just get more of it.\"",
+     "means": "Sometimes that works.",
+     "next": "Ask, \"What would that cost? And until then?\""
+    },
+    {
+     "see": "Takes the way that is best for them.",
+     "means": "That is honest.",
+     "next": "Ask, \"Would you say the same if you came last?\""
+    },
+    {
+     "see": "Says that only one way is fair.",
+     "means": "Many people feel so.",
+     "next": "Argue for another way as well as you can."
+    }
+   ],
+   "safety": "If it touches a real quarrel at home, take another story."
+  }
+ },
+ "lines": {
+  "short": "What is there not enough of here? Tap one. Then tap the check mark.",
+  "short.t": "There are not enough hours or minutes for everything.",
+  "short.m": "The things together cost more than there is to spend.",
+  "short.s": "Not everything fits in the place there is.",
+  "short.k": "There is not enough stuff to make everything.",
+  "cost.swim": "What is her opportunity cost, the best thing given up? Tap one. Then tap the check mark.",
+  "cost.swim.why": "Without swimming Lena would have been drawing. Both others would not fit in that hour.",
+  "cost.soup": "What is his opportunity cost, the best thing given up? Tap one. Then tap the check mark.",
+  "cost.soup.why": "Soup is the best of the meals Omar gave up.",
+  "cost.order": "What is his opportunity cost, the best thing given up? Tap one. Then tap the check mark.",
+  "cost.order.why": "The best of the clubs Kai did not join is choir.",
+  "cost.money": "What is her opportunity cost, the best thing given up? Tap one. Then tap the check mark.",
+  "cost.money.why": "With those 8 dollars Pia would have bought the book next.",
+  "cost.free-ticket": "What does the show cost him? Tap one. Then tap the check mark.",
+  "cost.free-ticket.why": "Ben paid no money, but the evening is gone. What he gave up is the card game.",
+  "cost.rich": "What is scarce, or not enough, for her? Tap one. Then tap the check mark.",
+  "cost.rich.why": "Money cannot put her in two places at once.",
+  "cost.good-choice": "Did his choice have an opportunity cost, something given up? Tap one. Then tap the check mark.",
+  "cost.good-choice.why": "A good choice gives something up as well. It was only worth it.",
+  "cost.why-choose": "Why must people choose? Tap one. Then tap the check mark.",
+  "cost.why-choose.why": "Time, money, space and materials run out before wishes do. So everybody has to choose.",
+  "cost.land": "What is the opportunity cost, the best thing given up? Tap one. Then tap the check mark.",
+  "cost.land.why": "The lot can be only one thing. The best one given up is the library.",
+  "cost.bag": "What is her opportunity cost, the best thing given up? Tap one. Then tap the check mark.",
+  "cost.bag.why": "Without the ball Ivy would have packed the book, and only the book.",
+  "cost.flour": "What is her opportunity cost, the best thing given up? Tap one. Then tap the check mark.",
+  "cost.flour.why": "Muffins are the best of what the baker did not bake.",
+  "cost.swing": "What is scarce, or not enough? Tap one. Then tap the check mark.",
+  "cost.swing.why": "There is not enough swing time for all who want it. There is plenty of sand.",
+  "cost.line": "What did the pancake cost her? Tap one. Then tap the check mark.",
+  "cost.line.why": "Jo paid with the hour, and skating was the best other use of it.",
+  "cost.max-eva": "Is their opportunity cost, the best thing given up, the same? Tap one. Then tap the check mark.",
+  "cost.max-eva.why": "Opportunity cost depends on what this person would have done next.",
+  "cost.fourth": "Does her opportunity cost, the best thing given up, change? Tap one. Then tap the check mark.",
+  "cost.fourth.why": "Only the best thing given up counts, however long the list."
+ }
+}

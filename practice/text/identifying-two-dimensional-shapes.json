@@ -1,0 +1,164 @@
+{
+ "title": "Naming flat shapes",
+ "intro": "Your child is learning that a shape gets its name from a rule you can check: its sides, its corners, straight or curved, and closed. Size and turning do not change the name, a square is also a rectangle, and real things are often only close to a shape.",
+ "errors": {
+  "oval-is-round": {
+   "means": "Your child may think that round is enough.",
+   "next": "Measure across it both ways with a strip of paper."
+  },
+  "ignores-gap": {
+   "means": "Your child may not be looking for a closed line.",
+   "next": "Trace it with a finger and ask, \"Can an ant walk out?\""
+  },
+  "ignores-corners": {
+   "means": "Your child may count four sides and not test the corners.",
+   "next": "Hold a corner of a sheet of paper in each corner."
+  },
+  "ignores-side-lengths": {
+   "means": "Your child may be looking at the corners only.",
+   "next": "Compare two sides with a strip of paper."
+  },
+  "only-flat-ones": {
+   "means": "Your child may think that a shape must sit flat.",
+   "next": "Turn the page until the shape sits flat, then turn it back."
+  },
+  "missed-a-plain-one": {
+   "means": "Your child may have gone too fast.",
+   "next": "Look at each shape once more before the check mark."
+  },
+  "any-shape": {
+   "means": "Your child may be guessing.",
+   "next": "Say the rule aloud first."
+  },
+  "mixes-two-names": {
+   "means": "Your child may mix up two names, or two rules.",
+   "next": "Say the rule aloud and check sides and corners one by one."
+  },
+  "goes-by-the-look": {
+   "means": "Your child may be going by the look.",
+   "next": "Hold a paper corner in the shape's corners and compare its sides."
+  }
+ },
+ "tasks": {
+  "find-them-all": {
+   "title": "Find them all",
+   "about": "This checks whether your child can find every shape of one name among near misses."
+  },
+  "a-square-counts-too": {
+   "title": "A square counts too",
+   "about": "This checks whether your child can pick a rectangle or square, knowing that a square is a rectangle too."
+  },
+  "nearly-a-shape": {
+   "title": "Nearly a shape",
+   "materials": "A sheet of paper, to test corners and straight edges, and a strip of paper, to compare lengths.",
+   "setup": "Look {place} together.",
+   "say": "\"Find something that is nearly a {shape}, and tell me what is not quite right about it.\" Then ask, \"How would you change it to make it a real one?\" Often seen: {eg}.",
+   "watch": [
+    {
+     "see": "Names the difference: a round corner, a curved side or a bulge.",
+     "means": "Your child may be checking the rule as well as the look.",
+     "next": "Ask, \"Can you find one that is even closer?\""
+    },
+    {
+     "see": "Finds one that is just right.",
+     "means": "That is fine too.",
+     "next": "Test it with the paper together."
+    },
+    {
+     "see": "Says that it simply is one.",
+     "means": "Your child may be going by the look.",
+     "next": "{test}"
+    },
+    {
+     "see": "Cannot find any.",
+     "means": "Real things vary from home to home.",
+     "next": "Start with a thing named above, or draw one {odd}."
+    }
+   ],
+   "values": {
+    "a phone, a pillow or a book cover with rounded corners": "a phone, a pillow or a book cover with rounded corners",
+    "a slice of pizza or pie with a curved crust, a coat hanger": "a slice of pizza or pie with a curved crust, or a coat hanger",
+    "an oval dish, a bitten cookie, a potato slice": "an oval dish, a bitten cookie or a potato slice",
+    "a sofa cushion, a napkin a little longer one way, a slice of bread": "a sofa cushion, a napkin a little longer one way or a slice of bread",
+    "run a finger round it: does it stop at four sharp corners?": "Run a finger around it and ask, \"Does it stop at four sharp corners?\"",
+    "run a finger round it: are all three sides straight, and are the corners sharp?": "Run a finger around it and ask, \"Are all three sides straight, and are the corners sharp?\"",
+    "measure across it both ways with the strip: is it the same?": "Measure across it both ways with the strip and ask, \"Is it the same?\"",
+    "test the corners with the paper, then compare two sides with the strip: are they the same?": "Test the corners with the paper, then compare two sides with the strip and ask, \"Are they the same?\""
+   }
+  },
+  "draw-only-what-i-say": {
+   "title": "Draw what I hear",
+   "materials": "A card with {shape} drawn on it, paper and a pencil.",
+   "setup": "Your child looks at the card, and you do not see it while drawing. The name of the shape is not allowed.",
+   "say": "\"Tell me what to draw.\" Draw just what was said, choosing the oddest thing that still fits. Compare and ask, \"What was missing? Say it again.\" Words that are enough: {words}.",
+   "watch": [
+    {
+     "see": "Adds sides, corners or lengths until only one kind of shape fits.",
+     "means": "Your child may know the rule for the shape.",
+     "next": "Change places: you tell, and your child draws the oddest one that fits."
+    },
+    {
+     "see": "Says what it looks like, such as a door or a roof.",
+     "means": "It is a start, and not yet a rule.",
+     "next": "Draw a door with a round top and ask what to change."
+    },
+    {
+     "see": "Sees a drawing that differs only in size or turn.",
+     "means": "That is a match: size and turning do not count.",
+     "next": "Ask, \"Is it still the same shape?\""
+    },
+    {
+     "see": "Forgets to say straight or closed.",
+     "means": "Most people do.",
+     "next": "Draw a wiggly or an open one, laugh and try again."
+    }
+   ],
+   "values": {
+    "closed, four straight sides, all the same length, four square corners": "closed, with four straight sides, all the same length, and four square corners",
+    "closed, four straight sides, four square corners, two sides longer than the others": "closed, with four straight sides, four square corners and two sides longer than the others",
+    "closed, three straight sides, one much shorter": "closed, with three straight sides, one much shorter",
+    "one closed curved line, the same width every way, no corners": "one closed curved line, the same width every way, with no corners"
+   }
+  },
+  "wrong-name-tag": {
+   "title": "Wrong name tag",
+   "materials": "Paper shapes ({all}) and small paper name tags.",
+   "setup": "Lay the shapes out, turned all ways, each with a tag. In the same order, the tags say {tags}.",
+   "say": "\"I put on the tags, and I may have made a mistake. Which tags are right? How do you know?\" Your child moves or rewrites a tag. The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Counts sides and looks at corners, then decides.",
+     "means": "Your child may be going by the rule.",
+     "next": "Ask, \"Can you draw a shape that has two right names?\" A square is one, since it is a rectangle too."
+    },
+    {
+     "see": "Goes by the look and is right for the plain ones.",
+     "means": "That works until a shape is odd.",
+     "next": "Turn the odd one and ask again."
+    },
+    {
+     "see": "Changes a tag that was right.",
+     "means": "For a square, square in place of rectangle is right too. Otherwise a turned or thin shape may seem to be something else.",
+     "next": "Say the rule and count together."
+    },
+    {
+     "see": "Says all are right when one is not.",
+     "means": "Your child may trust you more than the rule.",
+     "next": "Ask your child to test one with a paper corner."
+    }
+   ],
+   "safety": "Small paper pieces are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "a tall thin triangle, a square standing on one corner, a leaning shape with four equal sides": "a tall thin triangle, a square standing on one corner and a leaning shape with four equal sides",
+    "a circle, an oval, a triangle with its point down": "a circle, an oval and a triangle with its point down",
+    "a square, a long rectangle, a very thin rectangle": "a square, a long rectangle and a very thin rectangle",
+    "triangle; square; square": "\"triangle\", \"square\" and \"square\"",
+    "circle; circle; triangle": "\"circle\", \"circle\" and \"triangle\"",
+    "rectangle; rectangle; rectangle": "\"rectangle\" on all three",
+    "the leaning one is no square: its corners are not square corners": "the leaning one is no square, because its corners are not square corners",
+    "the oval is no circle: it is longer one way": "the oval is no circle, because it is longer one way",
+    "all three are right: a square has four square corners too, so it is a rectangle; square is its other name": "all three are right. A square has four square corners too, so it is a rectangle, and square is its other name"
+   }
+  }
+ }
+}

@@ -1,0 +1,871 @@
+{
+ "topic": "associative-property-addition-1st",
+ "understand": {
+  "any-two": "when three numbers are added, any two that stand side by side may be put together first; the total stays the same",
+  "why": "nothing is added and nothing is lost, only the first step is another",
+  "ten": "look for two that make ten",
+  "swap": "to put the first and the last together, the numbers also change places; for adding that is fine too",
+  "minus": "it does not hold for taking away"
+ },
+ "can": {
+  "ten": {
+   "claim": "recognize",
+   "does": "sees a ten in three numbers and what is left to add"
+  },
+  "same": {
+   "claim": "recognize",
+   "does": "tells if two sums with brackets are the same amount"
+  },
+  "choose": {
+   "claim": "produce",
+   "does": "chooses which two numbers to add first and says why"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains why the total stays the same"
+  },
+  "limits": {
+   "claim": "explain",
+   "does": "shows that it does not hold for taking away"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "makes ten and then adds one of the two numbers again",
+   "suggests": "may lose track of which number is not used yet",
+   "next": "cross out the two that made ten; what is left?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not belong",
+   "suggests": "may be guessing",
+   "next": "work out what is asked, then look for it"
+  },
+  "wrong-group": {
+   "looks": "puts it in the wrong group",
+   "suggests": "may be a slip, or a guess between two",
+   "next": "work out both sides, or test it with an example"
+  },
+  "overlooks-a-changed-number": {
+   "looks": "says the same, though one number has changed",
+   "suggests": "may go by the look of the brackets",
+   "next": "put a finger on each number and find its partner on the other side"
+  },
+  "wants-the-same-numbers": {
+   "looks": "says not the same, because the numbers differ",
+   "suggests": "may think that only the same numbers give the same amount",
+   "next": "work out both sides"
+  }
+ },
+ "tasks": [
+  {
+   "id": "ten-and-how-many-more",
+   "can": "ten",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "params": {
+    "ask": "ten",
+    "pairs": [
+     {
+      "q": "2 + 8 + 1",
+      "a": "10 + 1",
+      "near": [
+       "10 + 2",
+       "10 + 8"
+      ]
+     },
+     {
+      "q": "3 + 7 + 1",
+      "a": "10 + 1",
+      "near": [
+       "10 + 3",
+       "10 + 7"
+      ]
+     },
+     {
+      "q": "6 + 4 + 1",
+      "a": "10 + 1",
+      "near": [
+       "10 + 4",
+       "10 + 6"
+      ]
+     },
+     {
+      "q": "2 + 1 + 9",
+      "a": "10 + 2",
+      "near": [
+       "10 + 1",
+       "10 + 9"
+      ]
+     },
+     {
+      "q": "7 + 3 + 2",
+      "a": "10 + 2",
+      "near": [
+       "10 + 3",
+       "10 + 7"
+      ]
+     },
+     {
+      "q": "6 + 2 + 4",
+      "a": "10 + 2",
+      "near": [
+       "10 + 4",
+       "10 + 6"
+      ]
+     },
+     {
+      "q": "1 + 3 + 9",
+      "a": "10 + 3",
+      "near": [
+       "10 + 1",
+       "10 + 9"
+      ]
+     },
+     {
+      "q": "3 + 8 + 2",
+      "a": "10 + 3",
+      "near": [
+       "10 + 2",
+       "10 + 8"
+      ]
+     },
+     {
+      "q": "6 + 4 + 3",
+      "a": "10 + 3",
+      "near": [
+       "10 + 4",
+       "10 + 6"
+      ]
+     },
+     {
+      "q": "9 + 1 + 4",
+      "a": "10 + 4",
+      "near": [
+       "10 + 1",
+       "10 + 9"
+      ]
+     },
+     {
+      "q": "8 + 4 + 2",
+      "a": "10 + 4",
+      "near": [
+       "10 + 2",
+       "10 + 8"
+      ]
+     },
+     {
+      "q": "3 + 4 + 7",
+      "a": "10 + 4",
+      "near": [
+       "10 + 3",
+       "10 + 7"
+      ]
+     },
+     {
+      "q": "5 + 9 + 1",
+      "a": "10 + 5",
+      "near": [
+       "10 + 1",
+       "10 + 9"
+      ]
+     },
+     {
+      "q": "8 + 5 + 2",
+      "a": "10 + 5",
+      "near": [
+       "10 + 2",
+       "10 + 8"
+      ]
+     },
+     {
+      "q": "5 + 7 + 3",
+      "a": "10 + 5",
+      "near": [
+       "10 + 3",
+       "10 + 7"
+      ]
+     },
+     {
+      "q": "6 + 5 + 4",
+      "a": "10 + 5",
+      "near": [
+       "10 + 4",
+       "10 + 6"
+      ]
+     },
+     {
+      "q": "9 + 6 + 1",
+      "a": "10 + 6",
+      "near": [
+       "10 + 1",
+       "10 + 9"
+      ]
+     },
+     {
+      "q": "8 + 6 + 2",
+      "a": "10 + 6",
+      "near": [
+       "10 + 2",
+       "10 + 8"
+      ]
+     },
+     {
+      "q": "7 + 6 + 3",
+      "a": "10 + 6",
+      "near": [
+       "10 + 3",
+       "10 + 7"
+      ]
+     },
+     {
+      "q": "1 + 7 + 9",
+      "a": "10 + 7",
+      "near": [
+       "10 + 1",
+       "10 + 9"
+      ]
+     },
+     {
+      "q": "8 + 7 + 2",
+      "a": "10 + 7",
+      "near": [
+       "10 + 2",
+       "10 + 8"
+      ]
+     },
+     {
+      "q": "6 + 7 + 4",
+      "a": "10 + 7",
+      "near": [
+       "10 + 4",
+       "10 + 6"
+      ]
+     },
+     {
+      "q": "1 + 8 + 9",
+      "a": "10 + 8",
+      "near": [
+       "10 + 1",
+       "10 + 9"
+      ]
+     },
+     {
+      "q": "8 + 7 + 3",
+      "a": "10 + 8",
+      "near": [
+       "10 + 3",
+       "10 + 7"
+      ]
+     },
+     {
+      "q": "8 + 4 + 6",
+      "a": "10 + 8",
+      "near": [
+       "10 + 4",
+       "10 + 6"
+      ]
+     },
+     {
+      "q": "9 + 8 + 2",
+      "a": "10 + 9",
+      "near": [
+       "10 + 2",
+       "10 + 8"
+      ]
+     },
+     {
+      "q": "9 + 7 + 3",
+      "a": "10 + 9",
+      "near": [
+       "10 + 3",
+       "10 + 7"
+      ]
+     },
+     {
+      "q": "9 + 4 + 6",
+      "a": "10 + 9",
+      "near": [
+       "10 + 4",
+       "10 + 6"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "same-amount-or-not",
+   "can": "same",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "same",
+    "groups": {
+     "yes": "the same amount",
+     "no": "not the same"
+    },
+    "items": [
+     {
+      "t": "(6 + 2) + 5 = 6 + (2 + 5)",
+      "g": "yes",
+      "w": "same"
+     },
+     {
+      "t": "6 + (3 + 8) = (6 + 3) + 8",
+      "g": "yes",
+      "w": "same"
+     },
+     {
+      "t": "(8 + 3) + 1 = 8 + (3 + 1)",
+      "g": "yes",
+      "w": "same"
+     },
+     {
+      "t": "5 + (1 + 6) = (5 + 1) + 6",
+      "g": "yes",
+      "w": "same"
+     },
+     {
+      "t": "(7 + 1) + 9 = 7 + (1 + 9)",
+      "g": "yes",
+      "w": "same"
+     },
+     {
+      "t": "3 + (4 + 2) = (3 + 4) + 2",
+      "g": "yes",
+      "w": "same"
+     },
+     {
+      "t": "(4 + 8) + 6 = 4 + (8 + 6)",
+      "g": "yes",
+      "w": "same"
+     },
+     {
+      "t": "(5 + 8) + 2 = 2 + (8 + 5)",
+      "g": "yes",
+      "w": "same"
+     },
+     {
+      "t": "6 + (5 + 1) = (1 + 5) + 6",
+      "g": "yes",
+      "w": "same"
+     },
+     {
+      "t": "(7 + 2) + 4 = 4 + (2 + 7)",
+      "g": "yes",
+      "w": "same"
+     },
+     {
+      "t": "3 + (6 + 5) = (5 + 6) + 3",
+      "g": "yes",
+      "w": "same"
+     },
+     {
+      "t": "(9 + 2) + 5 = 5 + (2 + 9)",
+      "g": "yes",
+      "w": "same"
+     },
+     {
+      "t": "6 + (5 + 3) = (3 + 5) + 6",
+      "g": "yes",
+      "w": "same"
+     },
+     {
+      "t": "(2 + 3) + 5 = (4 + 1) + 5",
+      "g": "yes",
+      "w": "moved",
+      "e": {
+       "no": "wants-the-same-numbers"
+      }
+     },
+     {
+      "t": "(2 + 9) + 7 = (4 + 7) + 7",
+      "g": "yes",
+      "w": "moved",
+      "e": {
+       "no": "wants-the-same-numbers"
+      }
+     },
+     {
+      "t": "(1 + 4) + 6 = (3 + 2) + 6",
+      "g": "yes",
+      "w": "moved",
+      "e": {
+       "no": "wants-the-same-numbers"
+      }
+     },
+     {
+      "t": "(2 + 3) + 7 = (4 + 1) + 7",
+      "g": "yes",
+      "w": "moved",
+      "e": {
+       "no": "wants-the-same-numbers"
+      }
+     },
+     {
+      "t": "(6 + 3) + 1 = (8 + 1) + 1",
+      "g": "yes",
+      "w": "moved",
+      "e": {
+       "no": "wants-the-same-numbers"
+      }
+     },
+     {
+      "t": "(7 + 5) + 3 = (9 + 3) + 3",
+      "g": "yes",
+      "w": "moved",
+      "e": {
+       "no": "wants-the-same-numbers"
+      }
+     },
+     {
+      "t": "(2 + 7) + 9 = (4 + 5) + 9",
+      "g": "yes",
+      "w": "moved",
+      "e": {
+       "no": "wants-the-same-numbers"
+      }
+     },
+     {
+      "t": "(3 + 8) + 6 = 4 + (8 + 6)",
+      "g": "no",
+      "w": "changed",
+      "e": {
+       "yes": "overlooks-a-changed-number"
+      }
+     },
+     {
+      "t": "3 + (2 + 8) = (3 + 3) + 8",
+      "g": "no",
+      "w": "changed",
+      "e": {
+       "yes": "overlooks-a-changed-number"
+      }
+     },
+     {
+      "t": "(9 + 6) + 2 = 9 + (6 + 1)",
+      "g": "no",
+      "w": "changed",
+      "e": {
+       "yes": "overlooks-a-changed-number"
+      }
+     },
+     {
+      "t": "6 + (1 + 5) = (5 + 1) + 5",
+      "g": "no",
+      "w": "changed",
+      "e": {
+       "yes": "overlooks-a-changed-number"
+      }
+     },
+     {
+      "t": "(6 + 3) + 1 = 6 + (4 + 1)",
+      "g": "no",
+      "w": "changed",
+      "e": {
+       "yes": "overlooks-a-changed-number"
+      }
+     },
+     {
+      "t": "7 + (6 + 3) = (7 + 6) + 4",
+      "g": "no",
+      "w": "changed",
+      "e": {
+       "yes": "overlooks-a-changed-number"
+      }
+     },
+     {
+      "t": "(3 + 4) + 6 = 2 + (4 + 6)",
+      "g": "no",
+      "w": "changed",
+      "e": {
+       "yes": "overlooks-a-changed-number"
+      }
+     },
+     {
+      "t": "8 + (5 + 2) = (8 + 4) + 2",
+      "g": "no",
+      "w": "changed",
+      "e": {
+       "yes": "overlooks-a-changed-number"
+      }
+     },
+     {
+      "t": "(5 + 1) + 4 = 5 + (1 + 5)",
+      "g": "no",
+      "w": "changed",
+      "e": {
+       "yes": "overlooks-a-changed-number"
+      }
+     },
+     {
+      "t": "4 + (3 + 1) = (5 + 3) + 1",
+      "g": "no",
+      "w": "changed",
+      "e": {
+       "yes": "overlooks-a-changed-number"
+      }
+     },
+     {
+      "t": "(8 + 4) + 3 = 3 + (4 + 3)",
+      "g": "no",
+      "w": "twice",
+      "e": {
+       "yes": "overlooks-a-changed-number"
+      }
+     },
+     {
+      "t": "1 + (3 + 2) = (1 + 2) + 2",
+      "g": "no",
+      "w": "twice",
+      "e": {
+       "yes": "overlooks-a-changed-number"
+      }
+     },
+     {
+      "t": "(6 + 3) + 8 = 8 + (3 + 8)",
+      "g": "no",
+      "w": "twice",
+      "e": {
+       "yes": "overlooks-a-changed-number"
+      }
+     },
+     {
+      "t": "4 + (9 + 1) = (4 + 1) + 1",
+      "g": "no",
+      "w": "twice",
+      "e": {
+       "yes": "overlooks-a-changed-number"
+      }
+     },
+     {
+      "t": "(7 + 2) + 4 = 4 + (2 + 4)",
+      "g": "no",
+      "w": "twice",
+      "e": {
+       "yes": "overlooks-a-changed-number"
+      }
+     },
+     {
+      "t": "(4 + 6) + 1 = (6 + 6) + 1",
+      "g": "no",
+      "w": "moved-not",
+      "e": {
+       "yes": "overlooks-a-changed-number"
+      }
+     },
+     {
+      "t": "(6 + 7) + 5 = (8 + 7) + 5",
+      "g": "no",
+      "w": "moved-not",
+      "e": {
+       "yes": "overlooks-a-changed-number"
+      }
+     },
+     {
+      "t": "(5 + 6) + 3 = (7 + 6) + 3",
+      "g": "no",
+      "w": "moved-not",
+      "e": {
+       "yes": "overlooks-a-changed-number"
+      }
+     },
+     {
+      "t": "(6 + 8) + 3 = (8 + 8) + 3",
+      "g": "no",
+      "w": "moved-not",
+      "e": {
+       "yes": "overlooks-a-changed-number"
+      }
+     },
+     {
+      "t": "(3 + 7) + 8 = (5 + 7) + 8",
+      "g": "no",
+      "w": "moved-not",
+      "e": {
+       "yes": "overlooks-a-changed-number"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "which-two-first",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 7,
+      "b": 5,
+      "c": 3,
+      "p": "7 and 3",
+      "r": 5,
+      "t": 15,
+      "s": 12
+     },
+     {
+      "a": 4,
+      "b": 8,
+      "c": 6,
+      "p": "4 and 6",
+      "r": 8,
+      "t": 18,
+      "s": 12
+     },
+     {
+      "a": 9,
+      "b": 6,
+      "c": 1,
+      "p": "9 and 1",
+      "r": 6,
+      "t": 16,
+      "s": 15
+     },
+     {
+      "a": 8,
+      "b": 7,
+      "c": 2,
+      "p": "8 and 2",
+      "r": 7,
+      "t": 17,
+      "s": 15
+     },
+     {
+      "a": 5,
+      "b": 9,
+      "c": 5,
+      "p": "5 and 5",
+      "r": 9,
+      "t": 19,
+      "s": 14
+     }
+    ]
+   },
+   "materials": "three paper slips | paper and pencil",
+   "setup": "write {a}, {b} and {c} on the slips, one number on each; a line under 6 and 9 shows which way up | lay them in a row in this order",
+   "ask": "say: we want the total of all three | ask: which two would you put together first? why those? | child may move the slips | work it out | then: try it with another two first; is the total the same? | answer: {t}; one easy way: {p} make ten, and {r}",
+   "watch": [
+    {
+     "see": "picks {p} and says that they make ten",
+     "means": "may look for a ten before starting",
+     "next": "ask for three new numbers with a ten hidden in them"
+    },
+    {
+     "see": "starts with {a} and {b}, gets {t}",
+     "means": "right | another way that works",
+     "next": "ask: are there two that would be quicker?"
+    },
+    {
+     "see": "picks a different pair and has a reason",
+     "means": "right if the total is {t} | what is easy differs",
+     "next": "ask: how did that help you?"
+    },
+    {
+     "see": "says that you must go from left to right",
+     "means": "may take the reading order for a rule",
+     "next": "do it both ways and compare the totals"
+    },
+    {
+     "see": "stops at ten, or at {s}",
+     "means": "may lose the third number",
+     "next": "ask: which slip have we not used yet?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "three-bags-two-steps",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 4,
+      "b": 3,
+      "c": 5,
+      "t": 12,
+      "ab": 7,
+      "bc": 8
+     },
+     {
+      "a": 6,
+      "b": 2,
+      "c": 4,
+      "t": 12,
+      "ab": 8,
+      "bc": 6
+     },
+     {
+      "a": 3,
+      "b": 5,
+      "c": 6,
+      "t": 14,
+      "ab": 8,
+      "bc": 11
+     },
+     {
+      "a": 2,
+      "b": 7,
+      "c": 4,
+      "t": 13,
+      "ab": 9,
+      "bc": 11
+     },
+     {
+      "a": 5,
+      "b": 4,
+      "c": 3,
+      "t": 12,
+      "ab": 9,
+      "bc": 7
+     }
+    ]
+   },
+   "materials": "three paper bags | {t} spoons, large blocks or socks",
+   "setup": "put {a} things in the first bag, {b} in the second, {c} in the third, in a row, folded shut | write the number on each bag",
+   "ask": "say: I tip the first two bags together, then the third comes in: ({a} + {b}) + {c}. The brackets show what goes together first | you may tip the last two together first: {a} + ({b} + {c}) | ask before tipping: will you get more than I do, fewer, or the same? how do you know? | then try it both ways | answer: {t} both ways; {ab} and {c}, or {a} and {bc}",
+   "watch": [
+    {
+     "see": "says the same, since nothing is added or taken out",
+     "means": "may have the reason, not only the rule",
+     "next": "ask: would it still be so with a million things in a bag?"
+    },
+    {
+     "see": "says the same, no reason",
+     "means": "may know it as a rule",
+     "next": "ask: what would have to happen to get one more?"
+    },
+    {
+     "see": "expects more from the larger first pile",
+     "means": "may look at the first step only",
+     "next": "ask: which things are not in the pile yet?"
+    },
+    {
+     "see": "adds correctly, gets two totals",
+     "means": "a slip in one of them",
+     "next": "tip all out and count once"
+    }
+   ],
+   "safety": "paper bags only, no plastic bags | large things only; small ones are a choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "does-it-work-with-minus",
+   "can": "limits",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 9,
+      "b": 4,
+      "c": 2,
+      "x": 3,
+      "y": 7,
+      "d": 2
+     },
+     {
+      "a": 10,
+      "b": 5,
+      "c": 3,
+      "x": 2,
+      "y": 8,
+      "d": 2
+     },
+     {
+      "a": 12,
+      "b": 6,
+      "c": 2,
+      "x": 4,
+      "y": 8,
+      "d": 4
+     },
+     {
+      "a": 8,
+      "b": 5,
+      "c": 2,
+      "x": 1,
+      "y": 5,
+      "d": 3
+     },
+     {
+      "a": 11,
+      "b": 6,
+      "c": 4,
+      "x": 1,
+      "y": 9,
+      "d": 2
+     }
+    ]
+   },
+   "materials": "{a} spoons or other large things | paper and pencil",
+   "setup": "write ({a} − {b}) − {c} | below it {a} − ({b} − {c})",
+   "ask": "tell: in the first story you have {a}. {b} go, then {c} more go | in the second you have {a}. {b} should go, but {c} of those come back to you before they leave, so only {d} go | ask: do both stories end the same? guess, then act them out | ask: what does this say about brackets when we take away? | answer: {x} and {y}: not the same; with plus it does not matter which two go first, with minus it does",
+   "watch": [
+    {
+     "see": "finds {x} and {y} and says that brackets matter here",
+     "means": "may see where the rule stops",
+     "next": "ask: why does it not matter with plus?"
+    },
+    {
+     "see": "expects the same, is surprised",
+     "means": "a very common guess",
+     "next": "ask: how many things left in each story?"
+    },
+    {
+     "see": "gets {x} both times",
+     "means": "may read from left to right and pass over the brackets",
+     "next": "do the part in brackets first, write its answer under it"
+    },
+    {
+     "see": "says that you may never use brackets with minus",
+     "means": "goes too far | brackets are fine, moving them changes the answer",
+     "next": "read both lines aloud with their stories"
+    }
+   ],
+   "safety": "large things only; small ones are a choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "filling a ten by breaking a number": "making-ten-strategy-1st",
+  "turning two numbers round": "commutative-property-addition-1st",
+  "the name of the property": "no need to say it at this age"
+ },
+ "sources": [
+  "https://achievethecore.org/peersandpedagogy/misunderstood-math-standards-grade-1/",
+  "https://frontlinelearningresearch.org/index.php/journal/article/download/37/80"
+ ],
+ "lines": {
+  "ten": "Which one is the same amount?",
+  "ten.why": "two of the three numbers make ten; the third is still to be added",
+  "same": "Is it the same amount on both sides?",
+  "same.yes": "both sides come to the same total",
+  "same.no": "the two sides come to different totals",
+  "same.same": "the same three numbers are added on both sides; only which two go first, or their order, is different",
+  "same.moved": "one number is 2 larger, the next is 2 smaller; so the total stays the same",
+  "same.changed": "one of the three numbers is not the same on both sides, so the totals differ",
+  "same.twice": "one number stands there twice and another is missing, so the totals differ",
+  "same.moved-not": "one number is 2 larger and nothing else is smaller, so the totals differ"
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "title": "Loud and quiet",
+ "intro": "Loud and quiet describe how strong a sound is, apart from how high, fast or long it is. The same song or instrument can be played either way.",
+ "errors": {
+  "high-means-loud": {
+   "means": "Your child may be mixing up high and loud.",
+   "next": "Play the same note once loud and once quiet."
+  },
+  "picks-louder-always": {
+   "means": "Your child may not know the word quieter yet.",
+   "next": "Use the word quiet in play, with quiet feet and a quiet voice."
+  },
+  "picks-quieter-always": {
+   "means": "Your child may not know the word louder yet.",
+   "next": "Make one sound together, then make it louder and say the word."
+  },
+  "mixed-up": {
+   "means": "Your child may have the words loud and quiet the wrong way around.",
+   "next": "On a drum, make a big bang and a tiny tap, and name each one."
+  }
+ },
+ "tasks": {
+  "two-sounds": {
+   "title": "Which is louder",
+   "about": "This checks whether your child can tell which of two sounds is louder or quieter."
+  },
+  "two-sounds-crossed": {
+   "title": "Trickier sound pairs",
+   "about": "The two sounds now differ more in pitch, may differ in length and are a little closer in loudness. Can your child still pick the louder or quieter one?"
+  },
+  "same-song": {
+   "title": "Sing it two ways",
+   "materials": "Just your voices.",
+   "setup": "Sit together.",
+   "say": "Choose {song}. Sing it together {first}. Then sing it together the other way: loud if it was quiet, quiet if it was loud. Ask, \"Which way next? You choose.\"",
+   "watch": [
+    {
+     "see": "Changes loudness and keeps the speed.",
+     "means": "Your child can control loudness by itself.",
+     "next": "Grow slowly from quiet to loud."
+    },
+    {
+     "see": "Gets faster when louder.",
+     "means": "Loud and fast go together for your child for now.",
+     "next": "Clap a slow beat and sing loudly over it."
+    },
+    {
+     "see": "Shouts.",
+     "means": "Loud means shouting for your child for now.",
+     "next": "Ask for a big singing voice instead of a shout."
+    }
+   ],
+   "values": {
+    "a song the child knows": "a song your child knows"
+   }
+  },
+  "long-and-short": {
+   "title": "Long, short, loud, quiet",
+   "materials": "Just your voices.",
+   "setup": "Sit facing each other.",
+   "say": "Sing \"{sound}\" {a}, then \"{sound}\" {b}. Ask, \"Which one was loud? Show me with your voice.\" Then say, \"You make one. I will copy.\"",
+   "watch": [
+    {
+     "see": "Copies the short loud one.",
+     "means": "Your child may be hearing loudness apart from length, or copying the last sound if this one came last.",
+     "next": "Try the same two in the other order. Then try long and loud, then short and quiet."
+    },
+    {
+     "see": "Picks the long one as loud.",
+     "means": "Long and loud may go together for your child for now, or this was the last sound they heard.",
+     "next": "Try the same two in the other order. Then sing the same length twice, once loud and once quiet."
+    },
+    {
+     "see": "Copies both and does not choose.",
+     "means": "Your child enjoys the copying. The question may be too long.",
+     "next": "Make one sound at a time and name it."
+    },
+    {
+     "see": "Copies whichever came last, in both orders.",
+     "means": "Your child is echoing and not choosing yet.",
+     "next": "Make one sound at a time and ask, \"Is this one loud or quiet?\""
+    }
+   ],
+   "safety": "No shouting near ears."
+  },
+  "walk-it": {
+   "title": "Walk the sound",
+   "materials": "You need {pot}.",
+   "setup": "Have your child stand in a clear space.",
+   "say": "\"Loud means big high steps. Quiet means tiptoe. Feet go fast or slow like the sound.\" Play {a} on {pot}, then play {b}. Then swap: \"You play. I will walk.\"",
+   "watch": [
+    {
+     "see": "Steps match both the loudness and the speed.",
+     "means": "Your child may be hearing two things at once, or may be following only loudness. One pair cannot show which.",
+     "next": "Play the other pair: {other}."
+    },
+    {
+     "see": "{slip}.",
+     "means": "{why}.",
+     "next": "{help}."
+    },
+    {
+     "see": "Runs whatever you play.",
+     "means": "Your child may be excited, or the game is new.",
+     "next": "Start with quiet and slow."
+    }
+   ],
+   "safety": "Clear the floor space. Use bare feet or shoes, not socks. Keep loud sounds away from ears.",
+   "values": {
+    "a box as a drum": "a box drum",
+    "goes fast when it is loud, slow when it is quiet": "Goes fast when it is loud, and slow when it is quiet",
+    "goes slow when it is loud, fast when it is quiet": "Goes slow when it is loud, and fast when it is quiet",
+    "loud and fast may go together for now": "Loud and fast may go together for your child for now",
+    "big steps may feel slow and tiptoe quick, whatever the beat": "Big steps may feel slow to your child, and tiptoe quick, whatever the beat",
+    "play loud and slow, take slow giant steps together": "Play loud and slow, and take slow giant steps together",
+    "play loud and fast, take quick high steps on the spot together": "Play loud and fast, and take quick high steps on the spot together"
+   }
+  }
+ }
+}

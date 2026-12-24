@@ -1,0 +1,182 @@
+{
+ "title": "Being kind to others",
+ "intro": "Being kind means noticing what someone needs or feels and doing something that may help, and small things count. People like different things, so asking or looking first is part of it, and a kind person may say no or be angry.",
+ "errors": {},
+ "tasks": {
+  "hands-full": {
+   "title": "My hands are full",
+   "materials": "Things you are using anyway.",
+   "setup": "Use real or nearly real trouble: {trouble}. Do not pretend to cry.",
+   "say": "Say nothing for about 10 seconds. Then say, \"{line}.\" Say no more than that.",
+   "watch": [
+    {
+     "see": "Comes to help, before or after you speak.",
+     "means": "Your child noticed and did something.",
+     "next": "Say thanks and what it did: \"{effect}.\""
+    },
+    {
+     "see": "Looks and does not move.",
+     "means": "Noticing comes first. Your child may not know what to do.",
+     "next": "Say what would help, once. Then do it yourself if need be."
+    },
+    {
+     "see": "Goes on playing.",
+     "means": "Your child is busy or did not see. It says nothing about being kind.",
+     "next": "Carry on. Try again when your child is free."
+    },
+    {
+     "see": "Helps in a way that makes more work.",
+     "means": "The wish was there.",
+     "next": "Say thanks and do it together."
+    }
+   ],
+   "safety": "Use nothing breakable, hot, sharp or heavy. At a door, keep fingers away from the hinge side. Give no stickers, points or prizes.",
+   "values": {
+    "my socks fell": "My socks fell",
+    "there is no room to wipe": "There is no room to wipe",
+    "now I can put the socks away": "Now I can put the socks away",
+    "now I can get through": "Now I can get through",
+    "now the table is clean": "Now the table is clean",
+    "now we can go out": "Now we can go out"
+   }
+  },
+  "what-would-mo-like": {
+   "title": "What would Mo like?",
+   "materials": "Two toys, Mo and Lulu, and a cloth or a picture for the story.",
+   "setup": "Say, \"{sad}.\" Lulu comes to help with {not}. Mo turns away.",
+   "say": "\"Lulu meant well. How could Lulu find out what Mo would like?\" Let your child be Lulu. When Lulu asks, Mo answers. For you to know: {likes}.",
+   "watch": [
+    {
+     "see": "Makes Lulu ask, or watch Mo.",
+     "means": "Your child may see that people differ.",
+     "next": "Act it out to a good ending."
+    },
+    {
+     "see": "Goes straight to an idea, such as a bandage, a new balloon or a hug.",
+     "means": "It is a kind wish. It may be just right, or it may be what your child would like.",
+     "next": "Say, \"Good idea. Let Lulu ask Mo first.\" Then Mo answers."
+    },
+    {
+     "see": "Says Mo is rude.",
+     "means": "It can feel bad when help is turned down.",
+     "next": "Say, \"Mo can say no. Lulu can still be a friend.\""
+    },
+    {
+     "see": "Has Lulu try {not} again.",
+     "means": "It may be funny, or your child may think more is better.",
+     "next": "Let Mo say no again. Then you play Lulu and ask."
+    }
+   ],
+   "values": {
+    "Mo misses Mo's grandma": "Mo is missing Grandma",
+    "Mo wants to look at her picture together": "Mo wants to look at Grandma's picture together"
+   }
+  },
+  "kind-no": {
+   "title": "A kind no",
+   "materials": "Two toys.",
+   "setup": "Say, \"{ask}.\" Lulu does not want to, and is not sure how to say it.",
+   "say": "\"What can Lulu say? Say something true, with no mean words.\" Let your child speak for Lulu. One way is, \"{no}.\" Lulu could add, \"{also}.\"",
+   "watch": [
+    {
+     "see": "Finds words for no.",
+     "means": "Your child keeps the no and leaves out the hurt.",
+     "next": "You play Mo: \"Okay, thank you for telling me.\""
+    },
+    {
+     "see": "Makes Lulu give in.",
+     "means": "Your child may think kind means always yes.",
+     "next": "Say, \"Lulu may say no. Try again.\""
+    },
+    {
+     "see": "Makes Lulu shout, push or call names.",
+     "means": "Your child has the no, and that matters.",
+     "next": "{reply}"
+    },
+    {
+     "see": "Says only, \"No.\"",
+     "means": "That is clear and fine.",
+     "next": "Ask if Lulu wants to add anything. Lulu need not."
+    }
+   ],
+   "safety": "If your child says no in real life the same day, respect it when you can.",
+   "values": {
+    "not this one; it is special to me": "Not this one. It is special to me",
+    "no hug, please": "No hug, please",
+    "not now; I am tired": "Not now. I am tired",
+    "you can play with the truck": "You can play with the truck",
+    "we can wave": "We can wave",
+    "we can look at a book": "We can look at a book",
+    "you can have it when I am done": "You can have it when I am done",
+    "say: the no is fine; try it in words, without pushing or names": "Say, \"No is fine. Try it in words, with no pushing or names.\"",
+    "say: a loud no to a hug is fine, and Lulu may move away; no need for names": "Say, \"A loud no to a hug is fine. Lulu may move away. There is no need for names.\""
+   }
+  },
+  "for-someone": {
+   "title": "Something for someone",
+   "materials": "For drawing, paper and crayons. For a leaf or stone, a walk. For a song, nothing.",
+   "setup": "Choose the person together: {who}.",
+   "say": "\"What does this person like?\" Then say, \"Let's {thing}.\" Let your child decide how, and whether to give it.",
+   "watch": [
+    {
+     "see": "Chooses something with the person in mind.",
+     "means": "Your child is thinking about what another likes.",
+     "next": "Ask what made your child think of it."
+    },
+    {
+     "see": "Makes it and wants to keep it.",
+     "means": "Your child likes what was made. That is fine.",
+     "next": "Let your child keep it."
+    },
+    {
+     "see": "Chooses what they would like themselves.",
+     "means": "This is a usual start.",
+     "next": "Ask, \"And what makes this person laugh?\""
+    },
+    {
+     "see": "Does not want to.",
+     "means": "Not today.",
+     "next": "Leave it, with no lesson about it."
+    }
+   ],
+   "safety": "Outside, keep your child near you, let them eat no plants or berries, and wash hands after. Do not give small stones to a child who puts things in the mouth.",
+   "values": {
+    "draw a picture of something that person likes": "draw a picture of something they like",
+    "find a nice leaf or stone for that person": "find a nice leaf or stone for them",
+    "think of a song to sing or hum for that person": "think of a song to sing or hum for them"
+   }
+  },
+  "one-is-left-out": {
+   "title": "One is left out",
+   "materials": "Three or four toys, or spoons and cups. Add a few blocks for the tower story, or a cloth as a scarf for the cold story.",
+   "setup": "Act this out: {event}.",
+   "say": "\"Is anyone here having a hard time? What could the others do? Show me.\" For you to know, one idea is to {idea}.",
+   "watch": [
+    {
+     "see": "Makes a toy do something for the one left out.",
+     "means": "Your child finds a way to help.",
+     "next": "Ask the toy, \"Was that good? Or do you want something else?\""
+    },
+    {
+     "see": "Does not notice.",
+     "means": "There is a lot to watch.",
+     "next": "Bring that toy to the front and let it sigh. Ask again."
+    },
+    {
+     "see": "Makes the toys be mean.",
+     "means": "Your child may be trying out how it feels. This is common in play.",
+     "next": "Let the left-out toy say how it is. Ask what happens next."
+    },
+    {
+     "see": "Tells of a time they were left out.",
+     "means": "Your child wants to share it.",
+     "next": "Listen first and leave the toys."
+    }
+   ],
+   "values": {
+    "say hello, show it around": "say hello and show it around",
+    "tell a grown-up, stay close, find a scarf": "tell a grown-up, stay close and find a scarf"
+   }
+  }
+ }
+}

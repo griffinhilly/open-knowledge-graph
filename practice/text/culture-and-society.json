@@ -1,0 +1,138 @@
+{
+ "title": "Culture and society",
+ "intro": "Your child is learning that a society is people who live together and share rules, and that culture is the ideas, habits and things they share. Culture is learned, people within it differ, and it changes.",
+ "errors": {
+  "thing-or-meaning": {
+   "means": "Your child may be mixing a thing with what it means. Both come together in life.",
+   "next": "Ask, \"Could you put it in a box?\""
+  },
+  "all-the-same": {
+   "means": "Your child may think all people of a group think and act alike. One word for a group makes it sound so.",
+   "next": "Ask, \"Do all in our family?\""
+  },
+  "own-way-is-the-measure": {
+   "means": "Your child may be taking their own way for the right one. It is what one knows best.",
+   "next": "Ask, \"How would they explain it?\""
+  },
+  "never-changes": {
+   "means": "Your child may think culture stays as it is. Change is slow and hard to see.",
+   "next": "Ask an older person together, \"What was not allowed once?\""
+  },
+  "born-with-it": {
+   "means": "Your child may think people are born with their culture. It feels like a part of us.",
+   "next": "Ask, \"What if this baby grew up somewhere else?\""
+  },
+  "understanding-is-agreeing": {
+   "means": "Your child may think that whoever asks for reasons must agree. The two get mixed in quarrels.",
+   "next": "Say, \"I can know why, and still say no.\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be settling on the first answer that seems to fit.",
+   "next": "Read all three together, then try each one before choosing."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Read the clue again and ask your child to say what it tells."
+  }
+ },
+ "tasks": {
+  "thing-or-idea": {
+   "title": "Thing or idea?",
+   "about": "This checks whether your child can tell a thing from an idea, a rule or a belief."
+  },
+  "which-term": {
+   "title": "Which word fits?",
+   "about": "This checks whether your child knows the main words for talking about culture."
+  },
+  "what-would-you-say": {
+   "title": "What would you say?",
+   "about": "This checks whether your child can explain why people do things in different ways, without quick conclusions."
+  },
+  "rules-nobody-wrote": {
+   "title": "Rules nobody wrote",
+   "materials": "Paper and a pencil.",
+   "setup": "Think of this place: {place}.",
+   "say": "Ask, \"What does everybody do there, though no sign says so?\" Find five. For each ask, \"How do you learn it? What happens if somebody does not do it? Is it the same for children, grown-ups and guests?\" Choose one and ask, \"Whom does it help? Is it hard for anybody? How would you explain it to a visitor in one sentence?\"",
+   "watch": [
+    {
+     "see": "Finds rules you had never noticed.",
+     "means": "Your child sees what is taken for granted.",
+     "next": "Your child may ask you, \"Was it so when you were small?\" Or ask it yourself and answer together."
+    },
+    {
+     "see": "Names rules from a sign or a law.",
+     "means": "Those come to mind first.",
+     "next": "Ask, \"And what is not on any sign?\""
+    },
+    {
+     "see": "Says, \"That is just normal.\"",
+     "means": "That is what a norm feels like.",
+     "next": "Ask, \"How might it be otherwise?\""
+    },
+    {
+     "see": "Says that a rule is unfair.",
+     "means": "Your child is thinking about it.",
+     "next": "Ask, \"Who could change it, and how?\""
+    }
+   ],
+   "safety": "Only talk about it. Do not break rules on strangers to see what happens."
+  },
+  "more-than-one-reason": {
+   "title": "More than one reason",
+   "materials": "Paper and a pencil.",
+   "setup": "The habit is {habit}.",
+   "say": "Say, \"Find as many good reasons as you can why people do it, as they would say themselves. Here is one: {one}.\" Then find reasons of people who do it the other way: {other}. Ask, \"Do you know what they would say, or do you only guess? Whom could we ask?\" Mark guesses with a question mark. Ask, \"What do both sides care about?\"",
+   "watch": [
+    {
+     "see": "Finds reasons for both sides.",
+     "means": "Your child can take another view.",
+     "next": "Ask, \"Which reason is new to you?\""
+    },
+    {
+     "see": "Says, \"Because they are like that.\"",
+     "means": "Your child is stopping at the people.",
+     "next": "Ask, \"What would they say it is good for?\""
+    },
+    {
+     "see": "Says, \"Our way is better.\"",
+     "means": "One's own way feels right.",
+     "next": "Say, \"Maybe for us. What would they miss with our way?\""
+    },
+    {
+     "see": "Wants to know about a real family.",
+     "means": "That is a good question.",
+     "next": "If you know the family, ask them kindly together. One family is one answer."
+    }
+   ],
+   "safety": "Speak of some people, never of all people in a country."
+  }
+ },
+ "lines": {
+  "cult": "Which kind of culture is it? Tap one. Then tap the check mark.",
+  "cult.m": "You could touch it, or put it in a museum.",
+  "cult.n": "You cannot touch it. People share it in their minds and in what they do.",
+  "cult.r1": "The sign is a thing. The rule it stands for is not.",
+  "cult.r2": "The paper is a thing. The law would hold without this sheet.",
+  "word": "Which word fits? Tap one. Then tap the check mark.",
+  "word.why": "The clue says what the word means or gives a case of it.",
+  "word.flip": "What does this word mean? Tap one. Then tap the check mark.",
+  "why.left": "What is fair to say? Tap one. Then tap the check mark.",
+  "why.left.why": "The rule helps people to act together. Which side it is matters less.",
+  "why.one": "What does Ben overlook? Tap one. Then tap the check mark.",
+  "why.one.why": "A country has millions of people with their own likes.",
+  "why.adopt": "Which language will the baby learn first? Tap one. Then tap the check mark.",
+  "why.adopt.why": "Language and habits are learned from the people one lives with. Later the child may want to learn Korean too.",
+  "why.women": "What does this show? Tap one. Then tap the check mark.",
+  "why.women.why": "People argued and worked for it for many years.",
+  "why.slurp": "What would you do as a guest? Tap one. Then tap the check mark.",
+  "why.slurp.why": "The same sound can mean different things.",
+  "why.harm": "Is that possible? Tap one. Then tap the check mark.",
+  "why.harm.why": "First find out what it meant and who was hurt. Then you can judge better.",
+  "why.two": "Which culture is Amal's? Tap one. Then tap the check mark.",
+  "why.two.why": "People belong to more than one group. Amal can say what matters to Amal.",
+  "why.guest": "What does this show? Tap one. Then tap the check mark.",
+  "why.guest.why": "The rule makes guests welcome, and it costs something.",
+  "why.elevator": "What is it? Tap one. Then tap the check mark.",
+  "why.elevator.why": "Such everyday norms are learned by watching. You notice them when somebody breaks them."
+ }
+}

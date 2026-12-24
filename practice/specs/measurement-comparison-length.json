@@ -1,0 +1,69 @@
+{
+ "topic": "measurement-comparison-length",
+ "understand": {
+  "stays-the-same": "moving, turning or bending a thing does not change its length",
+  "same": "same length = both ends match when one end is level",
+  "order": "each next one is longer than all before it",
+  "go-between": "a string can carry a length from one place to another"
+ },
+ "can": {
+  "close": {"claim":"recognize","does":"picks the longer or shorter of two close ones, ends not level"},
+  "same": {"claim":"recognize","does":"finds the one with the same length by matching both ends"},
+  "order": {"claim":"produce","does":"puts three in order, fits in a fourth"},
+  "stays": {"claim":"explain","does":"says what moving did and did not change"},
+  "carry": {"claim":"transfer","does":"compares two things that cannot be put together"}
+ },
+ "errors": {
+  "mixed-up-lengths": {"looks":"picks the wrong bar","suggests":"may be guessing, or not comparing end to end","next":"lay two straws with ends level, look at the other end"},
+  "picks-longer-always": {"looks":"picks the longer one when asked for the shorter","suggests":"may hear shorter as longer | common in younger children","next":"use both words in one turn: this one longer, this one shorter"},
+  "looks-at-one-end": {"looks":"picks the bar that reaches further on one side, though it is shorter","suggests":"may look at one end only","next":"slide the ends level, look again"}
+ },
+ "tasks": [
+  {"id":"close-pairs","can":"close","mode":"CHECK","judge":"screen","medium":"screen","level":3,"gen":"longer","params":{"ratio":[0.75,0.85],"aligned":0},"items":8},
+  {"id":"find-its-twin","can":"same","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard",
+   "params": {"slots":{"stuff":["paper strips","drinking straws","strips of cardboard"],"lie":["pointing different ways","in a row with uneven ends","spread far apart"]}},
+   "materials": "six {stuff}: a model, one just as long, one a finger-width longer, one a finger-width shorter, two exactly half as long", "setup": "model in front of child | the other five {lie}",
+   "ask": "ask child to find the one that is the same length as this one | then: how can you be sure?",
+   "watch": [
+    {"see":"puts them side by side, checks both ends","means":"may know what same length means","next":"find two short ones that together, end to end, match the model"},
+    {"see":"matches one end only, takes a longer or shorter one","means":"may check one end only","next":"feel both ends with a finger: do they stop together?"},
+    {"see":"picks by eye","means":"may not see a need to check","next":"put it next to the model, ask what child notices"},
+    {"see":"finds it by trying each one","means":"a good plan","next":"ask which ones could be left out without trying"}],
+   "safety": "small objects | choking risk under 3 or if child mouths things | adult does the cutting | stay close"},
+  {"id":"line-them-up","can":"order","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard",
+   "params": {"slots":{"stuff":["paper strips","drinking straws","smooth twigs"]},"rows":[{"extra":"one that belongs in the middle","where":"between two others"},{"extra":"one longer than all three","where":"at the long end"},{"extra":"one shorter than all three","where":"at the short end"}]},
+   "materials": "three {stuff} of clearly different lengths | {extra}, kept hidden", "setup": "three mixed up in front of child | for the adult to know: the fourth goes {where}",
+   "ask": "ask child to put them in order, shortest to longest | then bring out the fourth: where does this one go? how do you know?",
+   "watch": [
+    {"see":"ends level, each longer than the last, fourth fits first time","means":"may compare each one with its neighbors","next":"five to put in order"},
+    {"see":"tops look like stairs, but the other ends are not level","means":"may be making the look of an order","next":"slide them all to the edge of a book, look again"},
+    {"see":"two in order, third anywhere","means":"may compare only two at a time","next":"find the shortest first, then the shortest of what is left"},
+    {"see":"starts again to fit the fourth","means":"still finding out | works well","next":"ask whether it is longer than this one, then the next"}],
+   "safety": "small objects | choking risk under 3 or if child mouths things | twigs: no sharp ends, wash hands afterwards | adult does the cutting"},
+  {"id":"did-it-change","can":"stays","mode":"DO","judge":"adult","medium":"adult","level":3,"gen":"adultCard",
+   "params": {"slots":{},"rows":[{"pair":"two paper strips of the same length","change":"slides one along so it sticks out","truth":"Still the same length: one end sticks out here, the other falls short there."},{"pair":"two paper strips, one a finger-width longer","change":"slides the shorter one along so it sticks out","truth":"The same strip is still the longer one."},{"pair":"two strings of the same length","change":"pushes one into a wiggle, so its ends come closer together","truth":"Still the same length: pull it straight to see."},{"pair":"two paper strips of the same length","change":"turns one to point another way","truth":"Still the same length: turn it back to see."}]},
+   "materials": "{pair}", "setup": "side by side, one end of each level | child looks and says how the lengths compare | then adult {change}, while child watches | for the adult to know, not to read out: {truth}",
+   "ask": "ask: what can you tell me about their lengths now? | after the answer, right or wrong: how do you know?",
+   "watch": [
+    {"see":"says the lengths are just as before, only the place or the bend changed","means":"may know that length stays the same","next":"try it with a bigger move"},
+    {"see":"says one is longer now because it sticks out, or shorter because it is bent","means":"look may decide for this child | common","next":"put it back as it was, look, move it again slowly"},
+    {"see":"puts them back to check","means":"a good way to find out","next":"ask for a guess before checking"},
+    {"see":"tells about the move, not the length","means":"may not know what is being asked","next":"ask: if we put them back straight, side by side, with one end level, what would we see at the other ends?"}],
+   "safety": "string | strangling risk | stay close, put it away afterwards"},
+  {"id":"ask-the-string","can":"carry","mode":"DO","judge":"adult","medium":"adult","level":3,"gen":"adultCard",
+   "params": {"slots":{},"rows":[{"a":"the width of a door","b":"the width of a window"},{"a":"the height of a kitchen counter","b":"the width of a bed"},{"a":"the width of a fridge","b":"the width of a bed"},{"a":"the width of a gate outside","b":"the length of a bench outside"}]},
+   "materials": "a string longer than both", "setup": "show child {a} and {b} | the adult checks too: the answer depends on the real things near you",
+   "ask": "ask: which is longer, {a} or {b}? | we cannot bring them together. How could this string help?",
+   "watch": [
+    {"see":"holds string along one, marks or pinches the end, carries it to the other","means":"may see that a string can carry a length","next":"child picks two new places, guesses, checks with the string"},
+    {"see":"stretches string along one, lets go, starts afresh on the other","means":"may see how to measure, not yet how to keep it","next":"adult pinches the end, asks what to do next"},
+    {"see":"decides by looking","means":"may not see a need to check","next":"guess first, then find out with the string"},
+    {"see":"plays with the string","means":"may be a new use for string","next":"adult does the first one, child holds the end"}],
+   "safety": "string | strangling risk | stay close, put it away afterwards | outside: away from traffic | window closed"}
+ ],
+ "left_out": {
+  "the words longer and shorter, and longer against bigger": "covered in comparing-lengths-longer-shorter",
+  "rulers and counting units": "later topics",
+  "sticks all starting at the same edge on screen": "child could look at one end only and still be right"
+ }
+}

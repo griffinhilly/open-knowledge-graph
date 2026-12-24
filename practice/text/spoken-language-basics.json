@@ -1,0 +1,172 @@
+{
+ "title": "Talking and listening",
+ "intro": "Your child is learning that talking goes two ways: one tells, the other listens and answers with something that fits. Words can tell someone about a thing they cannot see. Any language counts, and so do signs, gestures and pictures.",
+ "errors": {},
+ "tasks": {
+  "sound-swap": {
+   "title": "Your turn, my turn",
+   "materials": "Nothing to gather.",
+   "setup": "Face each other, {place}.",
+   "say": "No words are needed. First, {how}. Then stop and look at your child with interest, and wait about five seconds. Whatever your child does, copy it, then add a little.",
+   "watch": [
+    {
+     "see": "Answers with a sound, a move or a look.",
+     "means": "Your child is taking turns, even without words.",
+     "next": "Keep going and let your child lead."
+    },
+    {
+     "see": "Copies you exactly.",
+     "means": "That is a real turn.",
+     "next": "Change one small thing and see what your child does."
+    },
+    {
+     "see": "Goes on without stopping.",
+     "means": "Your child is enjoying it, and turns can come later.",
+     "next": "Join in, then stop together and laugh."
+    },
+    {
+     "see": "Looks away or watches.",
+     "means": "Your child may need more time, or a rest.",
+     "next": "Wait longer and follow what your child is looking at."
+    }
+   ],
+   "safety": "If you play in the bath, stay within reach the whole time. If you are waiting for a bus, stand well back from the curb, with your child on the side away from the road, within reach."
+  },
+  "odd-jobs": {
+   "title": "Odd little jobs",
+   "materials": "A spoon, a sock, a plastic cup and a light book.",
+   "setup": "Put all four things in front of your child.",
+   "say": "Say this once, in the language your child knows best: \"{job}.\" Keep your eyes and hands still. If that is easy, put things back and say both at once: \"{job}, and then {more}.\"",
+   "watch": [
+    {
+     "see": "Does just what the words say.",
+     "means": "Your child may understand the words without other clues. One job can be a lucky guess.",
+     "next": "Try one more job. Then let your child give you an odd job."
+    },
+    {
+     "see": "Uses the right things in a different place, such as side by side.",
+     "means": "Your child may know the names, but not yet the place word.",
+     "next": "Show it while saying the place word, then try with another thing."
+    },
+    {
+     "see": "Uses the right things the other way around, with the wrong one on top.",
+     "means": "Your child may know the names, but not yet which thing goes where. On and under may also be mixed.",
+     "next": "Do both ways together, saying each one. Then ask again."
+    },
+    {
+     "see": "Does only the last part of two.",
+     "means": "It may be a lot to hold in mind.",
+     "next": "Give one job at a time."
+    },
+    {
+     "see": "Does something else, or plays.",
+     "means": "Your child may not have heard, or has a better idea.",
+     "next": "Join the play, and say one short job later."
+    }
+   ],
+   "values": {
+    "put the spoon under the book": "Put the spoon under the book",
+    "put the sock under the cup": "Put the sock under the cup",
+    "put the book on the cup": "Put the book on the cup",
+    "put the cup on the book": "Put the cup on the book"
+   }
+  },
+  "puppet-news": {
+   "title": "News from a puppet",
+   "materials": "Your puppet: {puppet}.",
+   "setup": "Make the puppet talk to your child.",
+   "say": "Have the puppet say, \"{news}.\" Then the puppet stops and waits about ten seconds. If your child asks something, make up an answer and go on.",
+   "watch": [
+    {
+     "see": "Asks about it, or says something that fits.",
+     "means": "Your child listened and answered.",
+     "next": "Have the puppet answer, tell one more bit and wait again."
+    },
+    {
+     "see": "Tells news of their own that is linked.",
+     "means": "Your child is linking it to their own life, which is a good turn.",
+     "next": "Have the puppet ask one question about your child's news."
+    },
+    {
+     "see": "Talks about something quite different.",
+     "means": "Your child may have an idea of their own to share, or did not follow.",
+     "next": "Listen first. Then have the puppet say its news again, shorter."
+    },
+    {
+     "see": "Says nothing.",
+     "means": "Your child may be shy, or enjoying the show.",
+     "next": "Have the puppet whisper to you, and you ask the first question aloud."
+    }
+   ]
+  },
+  "what-is-in-the-bag": {
+   "title": "What is in the bag",
+   "materials": "A bag that cannot be seen through, and {things}.",
+   "setup": "Set out {things}. The guesser is {who}. Anyone in the room who guesses looks away, you too if you are the guesser. Your child picks one in secret and hides it in the bag.",
+   "say": "When it is hidden, say, \"Tell about it. Don't say its name.\" The guesser makes a guess, or asks one question. Then look in the bag together.",
+   "watch": [
+    {
+     "see": "Tells what it looks like, what it feels like or what it is for.",
+     "means": "Your child is using words to help someone who cannot see.",
+     "next": "Swap. Your child looks away while you hide one and tell."
+    },
+    {
+     "see": "Says the name at once.",
+     "means": "Your child wants to tell. The no-name rule is hard.",
+     "next": "Laugh and choose a new thing, or drop the rule and ask what it is for."
+    },
+    {
+     "see": "Says \"It is this,\" or shows it.",
+     "means": "Your child may not yet think about what the other person cannot see.",
+     "next": "Have the guesser say, \"I cannot see it. What do you do with it?\""
+    },
+    {
+     "see": "Uses gestures.",
+     "means": "That is telling in another way, and it counts if the guesser can see.",
+     "next": "Put words to the gesture."
+    }
+   ],
+   "safety": "Use a cloth or paper bag, never plastic. Use nothing small, sharp or breakable."
+  },
+  "real-question": {
+   "title": "Ask a real question",
+   "materials": "Whatever is in your hands or around you.",
+   "setup": "Choose a time {when}, close enough to hear each other, with no phone or TV on.",
+   "say": "Say what you are doing in one full sentence. Then ask: \"{ask}\" Wait about ten seconds. Answer what your child says and add a little.",
+   "watch": [
+    {
+     "see": "Answers in one word.",
+     "means": "That is a full turn.",
+     "next": "Say it back a little longer. For \"Dog!\" you could say, \"Yes, a big wet dog.\""
+    },
+    {
+     "see": "Says a word in their own way, such as \"goed.\"",
+     "means": "Your child has worked out a rule of the language.",
+     "next": "Do not correct it. Answer with the usual word: \"Yes, you went there.\""
+    },
+    {
+     "see": "Asks you something else.",
+     "means": "Your child wants to lead.",
+     "next": "Follow your child's question."
+    },
+    {
+     "see": "Does not answer.",
+     "means": "Your child may be busy or thinking.",
+     "next": "Tell your own answer and ask again another day."
+    },
+    {
+     "see": "Often does not react to voices or sounds, or you are worried about talking.",
+     "means": "A game cannot judge this.",
+     "next": "Ask your child's doctor about a hearing check."
+    }
+   ],
+   "safety": "While you cook, keep your child away from the stove, hot pans and knives.",
+   "values": {
+    "what do you think will happen next?": "What do you think will happen next?",
+    "what was the funniest thing today?": "What was the funniest thing today?",
+    "what do you see that I have not seen?": "What do you see that I have not seen?",
+    "while you cook or lay the table": "while you cook or set the table"
+   }
+  }
+ }
+}

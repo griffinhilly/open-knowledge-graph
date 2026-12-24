@@ -1,0 +1,141 @@
+{
+ "title": "Holidays and traditions",
+ "intro": "Your child is learning that a holiday is a day people keep for a reason, and that a tradition is something people do again and again because it means something to them. People keep different days in different ways, and these change.",
+ "errors": {
+  "must-be-old": {
+   "means": "Your child may not count something new as a tradition. The word sounds old.",
+   "next": "Ask, \"How did the oldest ones begin?\""
+  },
+  "old-is-enough": {
+   "means": "Your child may take something old, or done only once, for a tradition. Old and tradition go together in talk.",
+   "next": "Ask, \"Do people do it again and again?\""
+  },
+  "all-keep-it": {
+   "means": "Your child may think that everybody keeps the day, or keeps it in the same way. One's own way can feel like the rule.",
+   "next": "Ask, \"What do we know about others who keep it?\""
+  },
+  "never-changes": {
+   "means": "Your child may think holidays stay as they are, because one sees only today.",
+   "next": "Ask an older person together how the day was when they were small."
+  },
+  "one-meaning": {
+   "means": "Your child may see only one meaning in a day. Most talk is about the glad side.",
+   "next": "Ask, \"For whom may this day be hard?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be settling on the first answer that seems to fit.",
+   "next": "Read all three together, then try each one before choosing."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Read the clue again and ask your child to say what it tells."
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear to your child yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "again-is-enough": {
+   "means": "Your child may take everything done again and again for a tradition. Repeating is the easiest sign to see.",
+   "next": "Ask, \"What does it stand for, for the people who do it?\""
+  }
+ },
+ "tasks": {
+  "what-is-the-day-about": {
+   "title": "What is the day about?",
+   "about": "This checks whether your child knows what some holidays are about."
+  },
+  "tradition-or-not": {
+   "title": "Tradition or not?",
+   "about": "This checks whether your child can tell a tradition by repeating and meaning, not by age."
+  },
+  "why-is-it-so": {
+   "title": "Why is it so?",
+   "about": "This checks whether your child can explain why holidays differ, move and change."
+  },
+  "start-a-small-tradition": {
+   "title": "Start a small tradition",
+   "materials": "Whatever your idea needs.",
+   "setup": "Say, \"We will start something of our own.\" The occasion is {when}.",
+   "say": "Each of you says one idea. Small, cheap and fast is best. Agree on one. Ask, \"What should it stand for?\" Do it now or on the next such day, and again the next two times. After the third time, decide together: \"Keep it, change it or drop it?\" Nobody marks it.",
+   "watch": [
+    {
+     "see": "Has an idea that means something to them.",
+     "means": "Your child knows what makes a tradition.",
+     "next": "Ask, \"What would we tell a guest about it?\""
+    },
+    {
+     "see": "Wants presents or sweets.",
+     "means": "That is what many days are like.",
+     "next": "Ask, \"What else could make it special?\""
+    },
+    {
+     "see": "Copies something from another family.",
+     "means": "That is how many traditions travel.",
+     "next": "That is fine. Say from whom you have it."
+    },
+    {
+     "see": "Forgets it the second time.",
+     "means": "Most new ones do not last.",
+     "next": "Ask, \"Was it too much work, or not dear enough to us?\""
+    }
+   ],
+   "safety": "Candles and fire are only in an adult's hands. Check for food allergies."
+  },
+  "ask-about-a-day": {
+   "title": "Ask about a day",
+   "materials": "A person who keeps the day and likes to tell, or a book or film by somebody who does.",
+   "setup": "Choose a day that neither of you keeps. Today you want to know {about}.",
+   "say": "Write three questions first. Kind ones begin: \"How do you\", \"What do you like about\" or \"What does it mean to you\". Leave out \"Why do you not\" and \"That is odd\". Ask, listen and say thank you. Then say, \"This is how one family does it.\" Ask, \"What could be otherwise in the next house?\"",
+   "watch": [
+    {
+     "see": "Says \"this family\", not \"those people\".",
+     "means": "Your child knows that one is not all.",
+     "next": "Ask, \"How could we find a second one?\""
+    },
+    {
+     "see": "Compares with their own days.",
+     "means": "Your child is looking for what is shared.",
+     "next": "Ask, \"And what is quite different?\""
+    },
+    {
+     "see": "Says, \"That is weird.\"",
+     "means": "It is new to your child.",
+     "next": "Ask, \"Which of our days would need a long explanation?\""
+    },
+    {
+     "see": "Meets a person who does not want to tell.",
+     "means": "That is the person's right.",
+     "next": "Say thank you and take a book."
+    }
+   ],
+   "safety": "Ask only people you know, with an adult there. Check for food allergies."
+  }
+ },
+ "lines": {
+  "day": "Which day is it? Tap one. Then tap the check mark.",
+  "day.why": "The clue tells who keeps it and what for.",
+  "trad": "Is it a tradition? Tap one. Then tap the check mark.",
+  "trad.y": "People do it again and again, and it means something to them.",
+  "trad.n": "It happened once, or it is only old or useful.",
+  "trad.r1": "It is new, but they do it again and again and look forward to it.",
+  "trad.r2": "It is old. A tradition is something people do.",
+  "trad.r3": "An old thing is not a tradition. Playing it every year could be.",
+  "hol.eid": "Why did the day come earlier? Tap one. Then tap the check mark.",
+  "hol.eid.why": "Twelve months by the Moon are about eleven days shorter than the year on most wall calendars.",
+  "hol.france": "Why does she go to school? Tap one. Then tap the check mark.",
+  "hol.france.why": "On that day the United States celebrates its independence. Other countries have days of their own.",
+  "hol.thanks": "What does this show? Tap one. Then tap the check mark.",
+  "hol.thanks.why": "Dates, meals and meanings of many days have changed.",
+  "hol.mourn": "What does this show? Tap one. Then tap the check mark.",
+  "hol.mourn.why": "For them the coming of the settlers was the start of great losses. That is part of the day's history.",
+  "hol.two": "What does this show? Tap one. Then tap the check mark.",
+  "hol.two.why": "Food and habits depend on country, family and taste.",
+  "hol.none": "What is a kind thing to do? Tap one. Then tap the check mark.",
+  "hol.none.why": "Some families keep few days or none. They need not explain it.",
+  "hol.new": "What does this show? Tap one. Then tap the check mark.",
+  "hol.new.why": "Every holiday was new once.",
+  "hol.old": "What does this show? Tap one. Then tap the check mark.",
+  "hol.old.why": "The day is the same, the habits are not.",
+  "trad.r4": "It comes again and again, but it is only a job to get done or a timetable. A tradition stands for something to the people who do it."
+ }
+}

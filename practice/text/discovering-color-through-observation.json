@@ -1,0 +1,118 @@
+{
+ "title": "Seeing the color that is there",
+ "intro": "Your child is learning that a color name tells the usual color, and that the eyes may see another one here and now, because of the light or a colored thing near by.",
+ "errors": {
+  "thinks-the-thing-changed": {
+   "means": "Your child may take each new look for a new color of the thing.",
+   "next": "Ask, \"What will it look like tomorrow at noon?\""
+  },
+  "blames-the-light": {
+   "means": "Your child may have learned that light changes everything.",
+   "next": "Say, \"Carry it to the window in your mind. Is the old color back?\""
+  }
+ },
+ "tasks": {
+  "the-thing-or-the-light": {
+   "title": "The thing or the light?",
+   "about": "Your child tells a change in the thing from a change in the light."
+  },
+  "through-the-peephole": {
+   "title": "Through the peephole",
+   "materials": "You need a sheet of white paper with a hole as big as a pea, and crayons or colored pencils.",
+   "setup": "Ask first, \"What color is {spot}?\" Write down the answer.",
+   "say": "Look at it through the hole at arm's length, so that you see only a spot of color. Ask, \"If this were a crayon, which one would it be? Lighter or darker?\" Find the nearest crayon, or mix two. Compare with the first answer. Many people say {name}. Through the hole it is {look}. Ask, \"What did the hole hide from you?\"",
+   "watch": [
+    {
+     "see": "Names a color that surprised them.",
+     "means": "Your child sees the spot, not the name.",
+     "next": "Ask, \"Where else could a name fool us?\""
+    },
+    {
+     "see": "Says the usual name again.",
+     "means": "Your child may know the thing too well.",
+     "next": "Move the hole so that no edge can be seen."
+    },
+    {
+     "see": "No crayon fits.",
+     "means": "That is normal.",
+     "next": "Lay two over each other lightly."
+    },
+    {
+     "see": "Mixes up the same colors again and again, such as red and green.",
+     "means": "Some people see these colors differently. That is not a mistake.",
+     "next": "Go by lighter and darker, and ask about an eye check at the next visit."
+    }
+   ],
+   "safety": "Window closed or guarded, no climbing. Never look at the sun. Outside: stand where no cars come. Crayon bits and marker caps: choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "a shadow on a white sheet or a white wall": "a shadow on a white sheet or wall",
+    "often bluish, yellowish or brownish, by the light in the room": "often bluish, yellowish or brownish, depending on the light in the room",
+    "the darkest and the lightest place on one banana or one orange": "the darkest and lightest place on one banana or orange",
+    "the dark place leans toward brown or green, the light place may be nearly white": "often brown or greenish in the dark place, and maybe nearly white in the light place"
+   }
+  },
+  "one-thing-three-lights": {
+   "title": "One thing, three lights",
+   "materials": "You need {thing}, crayons, paper with three boxes, a lamp and sheets of red, green and blue paper.",
+   "setup": "Choose three places: at the window by day, under a lamp in the evening, and close beside colored paper in bright light.",
+   "say": "Say, \"Bet first. In which place will it look most different?\" At each place say, \"Color one box with its brightest side and its shadow side.\" Later lay the boxes side by side and ask, \"Did the thing change? What did? What color would you tell a friend it is?\" The usual color and the one seen there can both be right. If there is hardly a difference, move the colored paper closer.",
+   "watch": [
+    {
+     "see": "Tells the light from the thing.",
+     "means": "Your child sees two reasons for a color.",
+     "next": "Ask, \"What would a blue lamp do?\""
+    },
+    {
+     "see": "Colors all three boxes alike.",
+     "means": "The brain evens the difference out. That happens to everybody.",
+     "next": "Look through a small paper hole at each."
+    },
+    {
+     "see": "Says that one of the boxes is wrong.",
+     "means": "Your child may be looking for the one true color.",
+     "next": "Ask, \"Which light is the right one, then?\""
+    },
+    {
+     "see": "Sees no glow from the paper.",
+     "means": "The light is too weak.",
+     "next": "Stand the paper close to the thing, where the light falls on it."
+    }
+   ],
+   "safety": "A flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles. Window closed or guarded, no climbing. Never look at the sun. Crayon bits and marker caps: choking risk for a child under 3 or one who mouths things."
+  },
+  "how-many-crayons-in-an-orange": {
+   "title": "How many crayons?",
+   "materials": "You need {thing}, all the crayons you have, and paper.",
+   "setup": "Set a lamp or a window at the side.",
+   "say": "Ask, \"How many crayons do you need for it?\" Then go over it slowly: the lightest spot, the darkest, a spot near the edge and one next to the table. For each, hold crayons beside it until one is near enough, and make a small patch. Ask, \"How many now? Which one surprised you?\" Say, \"Draw it with those patches, and once more with one crayon only.\" Lay the two side by side and ask what each one tells. Neither is wrong.",
+   "watch": [
+    {
+     "see": "Finds four or more.",
+     "means": "Your child looks at spots.",
+     "next": "Ask, \"Which patch is farthest from the name?\""
+    },
+    {
+     "see": "Says it is all one color.",
+     "means": "Your child goes by the name.",
+     "next": "Cover all but two spots and ask, \"Are these really the same?\""
+    },
+    {
+     "see": "Picks black for the shadow.",
+     "means": "This may be a habit.",
+     "next": "Hold the black crayon there and ask, \"Is it that dark?\""
+    },
+    {
+     "see": "Likes the one-crayon drawing better.",
+     "means": "That is a good way to draw too.",
+     "next": "Ask, \"What is it good for?\" Signs, comics or a quick note are some uses."
+    }
+   ],
+   "safety": "Food: do not eat it after crayons or dirty hands touched it. Small pieces: choking risk for a child under 3 or one who mouths things. A flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles."
+  }
+ },
+ "lines": {
+  "why": "The color you see has changed. Did the thing itself change, or only the light on it? Tap one. Then tap the check mark.",
+  "why.self": "Its stuff has changed, or something new is on it. It looks different in any light.",
+  "why.light": "The thing is as it was. Other light falls on it, or light bounces onto it from something near by."
+ }
+}

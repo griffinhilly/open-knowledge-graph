@@ -1,0 +1,147 @@
+{
+ "title": "Video call basics",
+ "intro": "Your child is learning that the microphone and the camera are two switches: one off does not switch the other off. A grown-up sets up the call and knows who is in it.",
+ "errors": {
+  "one-switch-for-both": {
+   "means": "Your child may think that muting also hides the picture, or the other way round, since both are small buttons side by side.",
+   "next": "Cover the ears, then the eyes, and ask which one is off."
+  },
+  "forgets-they-notice": {
+   "means": "Your child may think that nobody notices, since one sees only the own room.",
+   "next": "Ask, \"What does the camera point at? Is the microphone on?\""
+  },
+  "blames-the-wrong-piece": {
+   "means": "Your child may look for the fault in the wrong place, since in a call many things can be the reason.",
+   "next": "Ask, \"Is it the sound or the picture? For one or for all?\""
+  },
+  "stays-out-of-politeness": {
+   "means": "Your child may want to stay, answer or do as told, since leaving feels rude.",
+   "next": "Say, \"You may always leave a call and fetch a grown-up.\""
+  },
+  "another-guess": {
+   "means": "This may be a guess.",
+   "next": "Ask, \"What would the others hear or see then?\""
+  }
+ },
+ "lines": {
+  "notice": "Do the others in the call notice it? Tap one. Then tap the check mark.",
+  "notice.yes": "Sound goes out with the microphone on, and pictures with camera or sharing on. What you type to all is read.",
+  "notice.no": "The way it would take is closed. The microphone, camera or call is off, or it is out of the picture.",
+  "mend.echo": "What helps? Tap one. Then tap the check mark.",
+  "mend.echo.why": "One microphone hears the loudspeaker of the other. Turn the sound of one device off, or use headphones.",
+  "mend.dark": "What should Grandpa do? Tap one. Then tap the check mark.",
+  "mend.dark.why": "The camera sets itself for the bright window, and the face gets dark.",
+  "mend.silent": "What is most likely? Tap one. Then tap the check mark.",
+  "mend.silent.why": "You see her, so her camera works. Look for the sign of a crossed-out microphone.",
+  "mend.frozen": "What is worth trying first? Tap one. Then tap the check mark.",
+  "mend.frozen.why": "All share one line. With the camera off the sound often holds.",
+  "mend.share": "What is better? Tap one. Then tap the check mark.",
+  "mend.share.why": "With one window the rest mostly stays private. Look at the preview, and ask somebody what they see.",
+  "mend.unknown": "What do you do? Tap one. Then tap the check mark.",
+  "mend.unknown.why": "The grown-up can ask, or put the person out of the call. You may leave at any time.",
+  "mend.camera": "What do you do? Tap one. Then tap the check mark.",
+  "mend.camera.why": "Nobody may ask a child for that. Keep the messages. You have done nothing wrong, also if it was on already. If that grown-up does not listen, tell another.",
+  "mend.record": "What does that mean? Tap one. Then tap the check mark.",
+  "mend.record.why": "Ask who will see it. A grown-up decides whether you take part. Without any sign somebody can still record.",
+  "mend.late": "What is kind? Tap one. Then tap the check mark.",
+  "mend.late.why": "The picture says hello for you. Sound would cut in on the speaker.",
+  "mend.leave": "What should you do? Tap one. Then tap the check mark.",
+  "mend.leave.why": "Until you leave, sound and picture may still go out."
+ },
+ "tasks": {
+  "do-they-notice": {
+   "title": "Do they notice?",
+   "about": "This checks whether your child can tell what reaches the others in a call."
+  },
+  "what-is-the-trouble": {
+   "title": "What is the trouble?",
+   "about": "This checks whether your child can find what is wrong in a call and what to do."
+  },
+  "a-call-across-the-room": {
+   "title": "A call across the room",
+   "materials": "Two chairs, a spoon, and a picture or a toy to talk about.",
+   "setup": "Say, \"This is our call.\" The rule: {rule}. Your child has a picture that you do not know.",
+   "say": "Your child explains the picture, and you draw it or guess what it is. Then ask, \"What was hard? What helped?\" What many people find: {find}. Ask, \"What in a real call is like that?\" Make up one rule that would help all calls in this family.",
+   "watch": [
+    {
+     "see": "Points, although you cannot see it.",
+     "means": "One forgets what the other lacks.",
+     "next": "Ask, \"What do I have of you now: your voice, your picture, or both?\""
+    },
+    {
+     "see": "Says, \"Can you hear me?\"",
+     "means": "That is what people do in real calls.",
+     "next": "Ask, \"And what if I cannot answer?\""
+    },
+    {
+     "see": "Speaks while you speak.",
+     "means": "Late sound does that to everybody.",
+     "next": "Use a raised hand."
+    }
+   ]
+  },
+  "where-is-the-light": {
+   "title": "Where is the light?",
+   "materials": "A grown-up's device that shows its own camera picture, with no call open, or a hand mirror. A lamp that a grown-up sets up and moves.",
+   "setup": "A grown-up opens the camera and holds or props up the device; nothing is recorded or sent. First place: {place}.",
+   "say": "Ask first, \"What will the face look like?\" Look. What usually happens: {view}. Move only one thing and look again. Then a grown-up puts the device on a pile of books, until the camera is as high as the eyes. Ask, \"What changes? What stands behind you that nobody needs to see?\"",
+   "watch": [
+    {
+     "see": "Wants the lamp nearer and nearer.",
+     "means": "More light seems better.",
+     "next": "Ask, \"What do your eyes say to it?\""
+    },
+    {
+     "see": "Sees less difference in the mirror than expected.",
+     "means": "Eyes even out light better than a camera does.",
+     "next": "Half close your eyes, or use the camera."
+    },
+    {
+     "see": "Notices a letter with the address in the background.",
+     "means": "Your child sees what a stranger would see.",
+     "next": "Put it away, and ask what else could be read."
+    }
+   ],
+   "safety": "No looking into the lamp or the sun. A child does not touch a hot lamp or a cord. No pictures are stored. Stay fully dressed, in a room of the family and not alone behind a closed door."
+  },
+  "a-job-in-the-family-call": {
+   "title": "A job in the call",
+   "materials": "A device and a call that a grown-up has set up with people the family knows well, or four people at a table who play it.",
+   "setup": "The grown-up starts the call and stays in the room. Your child has this job: {job}. Before it begins, ask where mute, the camera switch and leave are.",
+   "say": "Your child does the job for ten minutes. Then ask, \"{look}\" Ask one person in the call, \"What was good? What could you not hear or see?\" Next time, another job.",
+   "values": {
+    "does nobody sit there unnoticed?": "Does nobody sit there unnoticed?",
+    "did the quietest one get a turn?": "Did the quietest one get a turn?",
+    "can the others say what they saw?": "Can the others say what they saw?",
+    "is the call window gone?": "Is the call window gone?"
+   },
+   "watch": [
+    {
+     "see": "Forgets the job and just talks.",
+     "means": "That means that it is a good call.",
+     "next": "Remind once with a sign, no more."
+    },
+    {
+     "see": "Shows things too fast.",
+     "means": "Holding still feels long.",
+     "next": "Count to five together."
+    },
+    {
+     "see": "Does not want to be seen.",
+     "means": "Nobody has to be.",
+     "next": "Camera off is fine; say it at the start."
+    },
+    {
+     "see": "Goes on waiting while a face stays frozen.",
+     "means": "One cannot tell who has gone.",
+     "next": "Agree on a sign, or call by phone."
+    }
+   ],
+   "safety": "Only people the grown-up has invited. A child does not pass on the link and joins no call alone. Your child may switch the camera off or leave at any time, without a reason."
+  }
+ },
+ "words": {
+  "she is muted": "her microphone is turned off",
+  "one window": "only the one window with it"
+ }
+}

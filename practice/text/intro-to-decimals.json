@@ -1,0 +1,130 @@
+{
+ "title": "Decimals: tenths and hundredths",
+ "intro": "Your child is learning that the places right of the point are tenths, then hundredths. The number of digits does not tell the size: 0.6 is more than 0.47.",
+ "errors": {
+  "does-not-know-it-yet": {
+   "means": "Your child may be guessing.",
+   "next": "Work this one out together on paper."
+  },
+  "longer-is-larger": {
+   "means": "Your child may be reading the digits after the point as a whole number.",
+   "next": "Say both in hundredths: 47 hundredths and 60 hundredths."
+  },
+  "shorter-is-larger": {
+   "means": "Your child may think that tenths always beat hundredths, or may be thinking of 1/3 and 1/47.",
+   "next": "Shade both on a square of 100."
+  },
+  "calls-them-equal": {
+   "means": "Your child may be looking at the first places only, or may be guessing.",
+   "next": "Fill the empty place with a 0 and compare again."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be mixing up the first and the second place.",
+   "next": "Write the places over the digits: ones, tenths, hundredths."
+  }
+ },
+ "tasks": {
+  "which-decimal-is-more": {
+   "title": "Which decimal is more?",
+   "about": "This checks whether your child can tell which of two decimals is more, short or long."
+  },
+  "tenths-or-hundredths": {
+   "title": "Tenths or hundredths?",
+   "about": "This checks whether your child can join a decimal to its name in tenths and hundredths."
+  },
+  "fill-the-square-of-a-hundred": {
+   "title": "Fill the square of 100",
+   "materials": "Squared paper with two squares drawn on it, each 10 by 10 little squares, and a pencil.",
+   "setup": "Agree that the big square is 1. Ask how much one full row is (one tenth, 0.1) and how much one little square is (one hundredth, 0.01).",
+   "say": "Before shading, ask, \"Which is more, {a} or {b}, or are they the same? Why?\" Then your child shades {a} on one square and {b} on the other. Ask, \"Does it fit what you thought?\" Answer: {na} and {nb} little squares, so {ans}.",
+   "watch": [
+    {
+     "see": "Shades full rows for the tenths, then single squares.",
+     "means": "Your child may see what each place is worth.",
+     "next": "Ask, \"What would 0.375 look like?\""
+    },
+    {
+     "see": "Says that more digits always mean more.",
+     "means": "Your child may be reading the digits after the point as a whole number.",
+     "next": "Say both in hundredths: {na} hundredths and {nb} hundredths."
+    },
+    {
+     "see": "Gives as the reason that fewer digits, or tenths, always mean more.",
+     "means": "Your child may think hundredths are always tiny, or may be thinking of 1/3 and 1/47.",
+     "next": "Count the shaded little squares."
+    },
+    {
+     "see": "Shades as many little squares as the digits say, for example 4 for 0.4.",
+     "means": "Your child may be missing that the first place counts rows.",
+     "next": "Ask, \"How many little squares are one tenth?\""
+    }
+   ]
+  },
+  "how-many-meters": {
+   "title": "How many meters?",
+   "materials": "A measuring tape with centimeters, masking tape, paper and pencil.",
+   "setup": "Find 1 meter on the tape. It is 100 centimeters, so one centimeter is one hundredth of a meter.",
+   "say": "Say, \"Mark a line on the floor, {l} long.\" Ask, \"How do you write that in meters, with a point?\" Then ask, \"Somebody wrote {slip}. How long would that line be?\" Answer: {dec} meters. {slip} meters would be {sl}.",
+   "watch": [
+    {
+     "see": "Uses the first place for 10 centimeters and the second for single ones.",
+     "means": "Your child may see tenths and hundredths in a real thing.",
+     "next": "Measure the table and write it in meters."
+    },
+    {
+     "see": "Writes {slip}.",
+     "means": "Your child may be mixing up the first and the second place after the point.",
+     "next": "Ask, \"How many centimeters are one tenth of a meter?\""
+    },
+    {
+     "see": "Writes the length in centimeters.",
+     "means": "That is right, but in another unit.",
+     "next": "Ask, \"And how many meters is that?\""
+    },
+    {
+     "see": "Leaves out or adds a zero at the very end.",
+     "means": "Both are right.",
+     "next": "Ask, \"Does that zero change the length?\""
+    }
+   ],
+   "safety": "Take the tape up from the floor after, so that nobody trips. Let the tape measure slide back slowly, away from faces. Tape bits are a choking risk for a child under 3 or one who mouths things."
+  },
+  "is-there-one-between": {
+   "title": "Is there one between?",
+   "materials": "Paper and pencil.",
+   "setup": "Draw a line. Write {a} at one end and {b} at the other.",
+   "say": "Ask, \"Is there a number between these two? Write one.\" Then ask for one between {a} and that one. Then ask, \"How many could we find?\" Answer: for example {eg}. There is always another one.",
+   "watch": [
+    {
+     "see": "Adds a place to find more room.",
+     "means": "Your child may see that the places go on.",
+     "next": "Ask, \"Is there a last one?\""
+    },
+    {
+     "see": "Says that nothing fits between.",
+     "means": "This is very common, since the last digits follow each other like whole numbers.",
+     "next": "Write them as {z}, the same numbers, then look again."
+    },
+    {
+     "see": "Writes a fraction that lies between.",
+     "means": "That is right.",
+     "next": "Ask, \"How would it look with a point?\""
+    },
+    {
+     "see": "Writes a number outside.",
+     "means": "Your child may be going by the digits alone.",
+     "next": "Ask, \"Is it to the left or to the right of {b}?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "more": "Which number is more? Tap one. Then tap the check mark.",
+  "more.a": "Compare place by place from the left: ones, tenths, hundredths, thousandths. An empty place counts as 0.",
+  "more.b": "Compare place by place from the left: ones, tenths, hundredths, thousandths. An empty place counts as 0.",
+  "more.same": "A zero at the very end, after the point, changes nothing. Three tenths are thirty hundredths, and 2.0 is 2.",
+  "words": "Which number is it? Tap one. Then tap the check mark.",
+  "words.why": "The first place after the point is for tenths, the second for hundredths. An empty place needs a 0.",
+  "words.flip": "How do you say it in tenths or hundredths? Tap one. Then tap the check mark."
+ }
+}

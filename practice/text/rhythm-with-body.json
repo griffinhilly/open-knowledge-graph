@@ -1,0 +1,186 @@
+{
+ "title": "Rhythm with your body",
+ "intro": "A body can make rhythm: clap, pat, stamp, tap, rub or click the tongue. A beat is even, like steps, and a pattern has its own order, such as pat, pat, clap.",
+ "errors": {},
+ "tasks": {
+  "body-shop": {
+   "title": "The sound shop",
+   "materials": "Nothing.",
+   "setup": "Sit on the floor, or on chairs that do not roll.",
+   "say": "\"What sounds can we make with {part}?\" Your child finds one and you copy it. Then you find one, and your child may copy. Go on until you have three or more. Then ask, \"Can you find {more}?\"",
+   "watch": [
+    {
+     "see": "Finds several.",
+     "means": "Your child is exploring what the body can do.",
+     "next": "Put two of them in a row."
+    },
+    {
+     "see": "Makes one sound again and again.",
+     "means": "Your child likes it, or it is becoming a rhythm.",
+     "next": "Join in with it."
+    },
+    {
+     "see": "Says, \"I cannot snap.\"",
+     "means": "Snapping is hard. Many grown-ups cannot.",
+     "next": "Rub finger and thumb together, which has a sound too."
+    },
+    {
+     "see": "Watches you.",
+     "means": "Your child is collecting ideas.",
+     "next": "Do two, slowly, and wait."
+    }
+   ],
+   "safety": "Pat gently, and not on the head, ears or neck. Do not pat other people unless they say yes. For feet, use soft shoes, or bare feet on a clean floor.",
+   "values": {
+    "only your hands": "just your hands",
+    "only your feet, while you sit": "just your feet, while you sit",
+    "only your mouth, with no words": "just your mouth, with no words",
+    "your hands on your legs": "your hands on your legs",
+    "the quietest one you can find": "the quietest one",
+    "one that is short and one that goes on": "a short one and a long one",
+    "one nobody at home has thought of": "a brand new one"
+   }
+  },
+  "my-turn-your-turn": {
+   "title": "My turn, your turn",
+   "materials": "Nothing.",
+   "setup": "Sit facing each other, low enough that both feet reach the floor. For stamping, stand if that is easier. A pat means both hands on your own knees.",
+   "say": "Say, \"My turn.\" Then do this: {pattern}. Stop and put your hands down. Say, \"Your turn,\" and open a hand toward your child. Wait. Do the same one three times before you change it. Then your child makes one and you copy.",
+   "watch": [
+    {
+     "see": "Does it after you, with the same sounds and the same number.",
+     "means": "Your child can hold a short pattern in mind.",
+     "next": "Try this one: {harder}."
+    },
+    {
+     "see": "Plays at the same time as you.",
+     "means": "Joining in comes before taking turns.",
+     "next": "Whisper, \"Listen first.\" Hold up a flat hand until you have finished."
+    },
+    {
+     "see": "Goes on and on.",
+     "means": "The start is there. The end is not clear yet.",
+     "next": "Say the sounds as you do them, and close your hands at the end."
+    },
+    {
+     "see": "Gets the number but not the sounds, the sounds but not the number, or both but not the slow and quick.",
+     "means": "Your child has kept part of it.",
+     "next": "Say it aloud with the moves, or go to this one: {easier}."
+    },
+    {
+     "see": "Makes up another one.",
+     "means": "Your child wants to lead.",
+     "next": "Copy your child's, then do yours again."
+    }
+   ],
+   "safety": "Use a soft floor or shoes for stamping. No hard stamping with bare heels."
+  },
+  "the-beat-goes-inside": {
+   "title": "The quiet beat",
+   "materials": "Nothing.",
+   "setup": "Sit facing each other. Go at a comfortable walking speed.",
+   "say": "Together, {loud} four times, saying {word} on each. Then do four in the air with no sound, at the same speed, with only your lips moving. Then do four with sound again. Go round three or four times. Then stop moving in the silent part, and see if your child comes back in about when you do. Close is close enough.",
+   "watch": [
+    {
+     "see": "Comes back in with you.",
+     "means": "Your child is keeping the beat going without hearing it.",
+     "next": "Make the silent part longer, or let your child lead."
+    },
+    {
+     "see": "Goes on with sound in the silent part.",
+     "means": "Stopping the sound and not the beat is hard.",
+     "next": "Make big, slow air pats together, and whisper in the silent part."
+    },
+    {
+     "see": "Comes back early.",
+     "means": "Silence feels long. This is usual.",
+     "next": "Do two loud and two silent."
+    },
+    {
+     "see": "Waits for your hands.",
+     "means": "Your child is using their eyes too.",
+     "next": "That is fine. Now try it side by side."
+    },
+    {
+     "see": "Stops.",
+     "means": "It is too much at once.",
+     "next": "Just pat together, at your child's speed."
+    }
+   ],
+   "values": {
+    "\"here\"": "\"here\"",
+    "a number, one to four": "a number from one to four"
+   }
+  },
+  "two-jobs": {
+   "title": "Two jobs",
+   "materials": "Nothing.",
+   "setup": "Sit side by side, low enough that both feet reach the floor. Your job: {mine}. You start and keep going.",
+   "say": "Say, \"I keep mine going.\" Then give your child this job: {yours}. Wait until your child is ready to come in. Do about ten rounds, then change jobs.",
+   "watch": [
+    {
+     "see": "Keeps their own part for a while.",
+     "means": "Your child can hold a part next to another.",
+     "next": "Change jobs, or look away from each other."
+    },
+    {
+     "see": "Slides over to your part.",
+     "means": "The other part pulls. This is common for grown-ups too.",
+     "next": "Make it easier: {easy}."
+    },
+    {
+     "see": "Speeds up.",
+     "means": "Your child is excited, or the gaps feel long.",
+     "next": "Follow your child's speed first, then slow down together."
+    },
+    {
+     "see": "Stops to listen to you.",
+     "means": "Hearing how it fits comes first.",
+     "next": "Go on softly, and let your child come in when ready."
+    }
+   ],
+   "safety": "Clear the floor. Stamp softly.",
+   "values": {
+    "one clap each time I pat": "clap once each time you pat",
+    "say \"soup\" each time I stamp": "say \"soup\" each time you stamp",
+    "rub your hands together all the time": "rub your hands together all the time",
+    "one clap in the gap after each pat": "clap once in the gap after each of your pats",
+    "one says \"me\", the other says \"you\", taking turns, with no hands": "one of you says \"me\" and the other says \"you\", taking turns, with no hands"
+   }
+  },
+  "play-the-socks": {
+   "title": "Play the socks",
+   "materials": "Three socks, three spoons and a sheet of paper for a rest.",
+   "setup": "Agree that a sock means stamp and a spoon means clap. Try each a few times. Sit side by side, so the row looks the same to both of you. Sit low with both feet on the floor, or stand. Keep the row in front of you, not underfoot. Lay them in a row, with spaces: {row}.",
+   "say": "\"This is our music. Play from this end.\" Point to the left end. Your child plays it, and you may touch each thing in turn. It goes like this: {plays}. Then your child lays a new row and you play it just as it lies.",
+   "watch": [
+    {
+     "see": "Plays one sound for each thing, in order.",
+     "means": "Your child is reading the row as music.",
+     "next": "Lay a sheet of paper in the row. It means a rest."
+    },
+    {
+     "see": "Claps for everything.",
+     "means": "The meaning of the sock slipped away.",
+     "next": "Play only the socks, then only the spoons, then both."
+    },
+    {
+     "see": "Starts from the other end.",
+     "means": "No rule says which end, until you agree on one.",
+     "next": "Put a toy at the starting end."
+    },
+    {
+     "see": "Lays a very long row.",
+     "means": "Your child likes making.",
+     "next": "Play it all, or as far as you can, and ask your child to help."
+    },
+    {
+     "see": "Plays with the socks and spoons.",
+     "means": "That is fine for today.",
+     "next": "Sit by, and use the spoons as sticks on a cushion."
+    }
+   ],
+   "safety": "Spoons are for laying out, not for running with. Stamp softly, not on the row."
+  }
+ }
+}

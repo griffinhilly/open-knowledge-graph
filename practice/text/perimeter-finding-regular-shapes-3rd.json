@@ -1,0 +1,169 @@
+{
+ "title": "Perimeter: the way around a shape",
+ "intro": "Your child is learning to work out the way around rectangles and shapes with equal sides, using the fact that lengths repeat. The way around (perimeter) is a length, not a number of squares.",
+ "errors": {
+  "repeats-a-number": {
+   "means": "Your child may not know how to begin, or tapped too fast.",
+   "next": "Draw it, then read the question again."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be guessing.",
+   "next": "Work this one out together on paper."
+  },
+  "fills-it-instead": {
+   "means": "Your child may be mixing up the way around and the space inside.",
+   "next": "Run a finger along the edge, once around."
+  },
+  "adds-two-sides": {
+   "means": "Your child may be stopping halfway around.",
+   "next": "Put a finger on a corner and go on until you are back there."
+  },
+  "takes-one-side-only": {
+   "means": "Your child may be forgetting the side across from the known one.",
+   "next": "Write the known number on both sides."
+  },
+  "forgets-to-halve": {
+   "means": "Your child may be forgetting that two sides are missing.",
+   "next": "Ask, \"How many sides share what is left?\""
+  },
+  "stops-at-half-the-way": {
+   "means": "Your child took the first step of two.",
+   "next": "Say that half the way is one long and one short side."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be taking the wrong number of sides, or slipping in multiplying.",
+   "next": "Count the sides, then add them one by one."
+  },
+  "counts-the-hidden-sides": {
+   "means": "Your child may be adding the ways around of the parts.",
+   "next": "Draw it and go around the outside with a finger."
+  },
+  "forgets-one-step": {
+   "means": "Your child may be reading too fast.",
+   "next": "Read the story again and ask, \"What exactly do we want to know?\""
+  },
+  "doubles-one-part-only": {
+   "means": "Your child may not see how often a length comes in a rectangle.",
+   "next": "Draw old and new, and mark what was added."
+  },
+  "halves-the-way-around": {
+   "means": "Your child may be forgetting the new edge made by the cut.",
+   "next": "Cut a paper square and measure one half."
+  },
+  "takes-away-instead": {
+   "means": "Your child may be choosing the wrong step.",
+   "next": "Ask, \"How many sides share the ribbon?\""
+  },
+  "mixes-up-sides-and-length": {
+   "means": "Your child may be swapping how many sides and how long they are.",
+   "next": "Divide for each shape and write it down."
+  }
+ },
+ "tasks": {
+  "larger-rectangles": {
+   "title": "Larger rectangles",
+   "about": "This checks whether your child can find the way around a rectangle with larger numbers."
+  },
+  "all-sides-equal": {
+   "title": "All sides equal",
+   "about": "This checks whether your child can find the way around shapes with equal sides."
+  },
+  "back-to-the-side": {
+   "title": "Back to the side",
+   "about": "This checks whether your child can find a side from the way around."
+  },
+  "joined-cut-and-changed": {
+   "title": "Joined, cut and changed",
+   "about": "This checks whether your child can find the way around shapes that were joined or changed."
+  },
+  "which-ways-work": {
+   "title": "Which ways work?",
+   "materials": "Paper, a ruler with centimeters and two colors.",
+   "setup": "Draw a rectangle 7 cm long and 4 cm wide. Write beside it: {way}.",
+   "say": "Say, \"Somebody finds the way around like this: {way}. Does it work for this rectangle? Show me on the drawing where each number is.\" Answer: {ans}. The way around is 22 cm. Then ask, \"Would it work for every rectangle?\"",
+   "watch": [
+    {
+     "see": "Points to a side for every number.",
+     "means": "Your child may see the sum in the drawing.",
+     "next": "Ask, \"Which way is quickest for a square?\""
+    },
+    {
+     "see": "Works out the number and compares it with 22.",
+     "means": "That is a fair test for this one.",
+     "next": "Ask, \"Is one rectangle enough to be sure?\""
+    },
+    {
+     "see": "Says yes or no without the drawing.",
+     "means": "Your child may be guessing.",
+     "next": "Color a side for each number that is used."
+    },
+    {
+     "see": "Mixes up the way around and the squares inside.",
+     "means": "This is very common.",
+     "next": "Run a finger along the edge and say that this is what we want."
+    }
+   ],
+   "values": {
+    "works: every side in order": "It works. Every side in order",
+    "works: two long sides and two short ones": "It works. Two long sides and two short ones",
+    "works: one long and one short side are half the way, taken twice": "It works. One long and one short side are half the way, taken twice",
+    "does not work: one short side is missing; it gives 18": "It does not work. One short side is missing; it gives 18",
+    "does not work: that counts the squares inside, 28; it would also be the way around a square with sides of 7": "It does not work. That counts the squares inside, 28; it would also be the way around a square with sides of 7",
+    "does not work: that is the way around a square with sides of 7, 28; it also counts the squares inside": "It does not work. That is the way around a square with sides of 7, 28; it also counts the squares inside"
+   }
+  },
+  "one-string-three-shapes": {
+   "title": "One string, three shapes",
+   "materials": "String, a ruler or tape measure with centimeters, tape to hold the corners, a felt pen and blunt scissors.",
+   "setup": "Cut a string {s} cm long.",
+   "say": "Say, \"This string goes once around a shape with all sides equal. How long is each side if the shape has 3 sides? 4? 6? Work it out first.\" Your child chooses one, pulls the string straight along the ruler and marks it with the felt pen after every side. For 3 or 4 sides, lay it as a shape with a bit of tape at each corner. For 6 sides, count the marked pieces. Answer: {a} cm, {b} cm, {c} cm. Ask, \"What happens to the sides when there are more of them?\"",
+   "watch": [
+    {
+     "see": "Divides the string by the number of sides.",
+     "means": "Your child may see the way around as equal shares.",
+     "next": "Ask, \"How many sides if each is 2 cm long?\""
+    },
+    {
+     "see": "Tries by laying the string, with no reckoning.",
+     "means": "That is a good way to find out.",
+     "next": "Ask, \"Could you have known before?\""
+    },
+    {
+     "see": "Takes the same length for all three shapes.",
+     "means": "Your child may think the same string gives the same sides.",
+     "next": "Count the sides and ask, \"How many must share the string?\""
+    },
+    {
+     "see": "Finds the ends do not quite meet.",
+     "means": "String stretches and corners eat a little.",
+     "next": "A few millimeters do not matter."
+    }
+   ],
+   "safety": "String never goes around a neck. Put it away after. Use blunt scissors, sitting down. Marker caps and tape bits are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "j.two": "How long is the way around the rectangle? Tap one. Then tap the check mark.",
+  "j.two.why": "Six sides of 5 inches are on the outside. The two that touch are inside.",
+  "j.gate": "How much fence is needed? Tap one. Then tap the check mark.",
+  "j.gate.why": "4 × 6 = 24. Take away 2 for the gate.",
+  "j.dbl": "How long is the way around now? Tap one. Then tap the check mark.",
+  "j.dbl.why": "The sides are 6 inches, so 4 × 6 = 24. That is twice the old 12.",
+  "j.laps": "How far does Kim run? Tap one. Then tap the check mark.",
+  "j.laps.why": "Once around is 40 + 20 + 40 + 20 = 120. Twice is 240.",
+  "j.rib": "How long is one side of the card? Tap one. Then tap the check mark.",
+  "j.rib.why": "Four equal sides share 28, and 28 ÷ 4 = 7.",
+  "j.wide": "How much does the way around grow? Tap one. Then tap the check mark.",
+  "j.wide.why": "The length comes twice, so two sides each get 1 inch more.",
+  "j.three": "How long is the way around the rectangle? Tap one. Then tap the check mark.",
+  "j.three.why": "The rectangle is 6 inches by 2. So 6 + 2 + 6 + 2 = 16.",
+  "j.cut": "How long is the way around one of them? Tap one. Then tap the check mark.",
+  "j.cut.why": "Each is 8 inches by 4. So 8 + 4 + 8 + 4 = 24. That is more than half of 32.",
+  "j.lace": "How much lace is needed? Tap one. Then tap the check mark.",
+  "j.lace.why": "The lace covers two sides of 5 feet.",
+  "j.hex": "Which has the longer sides? Tap one. Then tap the check mark.",
+  "j.hex.why": "Square: 24 ÷ 4 = 6. Hexagon: 24 ÷ 6 = 4. Fewer sides are longer ones.",
+  "reg": "How long is the way around? Tap one. Then tap the check mark.",
+  "reg.why": "All sides are equal. So take the number of sides times the length of one."
+ }
+}

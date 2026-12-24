@@ -1,0 +1,192 @@
+{
+ "title": "Seeds that sprout",
+ "intro": "A seed such as a bean holds a tiny plant and a store of food, and with water, warmth and air it sprouts, usually root first, then shoot, then leaves. Roots grow down and shoots grow up, and a small seed can make a big plant.",
+ "errors": {},
+ "tasks": {
+  "what-is-in-the-bean": {
+   "title": "Inside a bean",
+   "materials": "You need 7 {bean}, a cup of water and a plate. Add a magnifying glass if you have one.",
+   "setup": "The night before, put six beans in the cup, cover them well with water, and leave them in the refrigerator. Use other beans for sprouting, because a cold soak can harm them. Keep the other one dry to compare. Drain and rinse the soaked ones.",
+   "say": "First compare them and ask, \"What did the water do to them?\" Then your child slips off the skin and opens the bean into its two halves. If it sticks, start the split with your thumbnail. Ask, \"What is in there? Look near the edge, where the halves join.\" For you: a tiny plant, often with two folded leaves you can just see. The thick halves are food for it. If it broke, open another one.",
+   "watch": [
+    {
+     "see": "Finds the little plant.",
+     "means": "Your child sees that something is ready inside.",
+     "next": "Ask, \"What is all the rest for?\""
+    },
+    {
+     "see": "Says it is empty, or only bean.",
+     "means": "The plant is small and pale, so it is easy to miss.",
+     "next": "Point near the join, use the magnifying glass, or open one more."
+    },
+    {
+     "see": "Squashes it.",
+     "means": "The bean is slippery and soft.",
+     "next": "That is why there are six."
+    },
+    {
+     "see": "Says a big plant was folded up in it.",
+     "means": "That is half right: it is a tiny one that has to grow.",
+     "next": "Ask, \"What would it need to get big?\""
+    }
+   ],
+   "safety": "Beans and seeds, dry or soaked, are a choking risk for a child under 3 or one who mouths things. No tasting: raw beans can make people ill. Use dried beans sold as food, not garden packets, which may be coated. Wash hands after. Throw the beans away, and do not eat them. With a group or class, ask families about plant, seed and food allergies first. A bean or seed in the nose or ear swells when damp. Do not poke or rinse. Get medical help at once."
+  },
+  "which-cup-wakes-up": {
+   "title": "Which cup will change",
+   "materials": "You need 2 clear plastic cups, paper towels and 8 dried beans. For the two tests with wet towels in both cups, soak them overnight, 8 to 12 hours, in water at room temperature, not in the refrigerator, then drain them. For the wet and dry test, leave them dry. Cup one gets {a}. Cup two gets {b}.",
+   "setup": "Line each cup with paper towel and put 4 beans between the towel and the cup, so you can see them. Then {how}. Wet towels should be damp, with no pool at the bottom. Add a little water to them each day.",
+   "say": "Ask, \"What is different about the two cups?\" Then ask, \"In which cup will the beans change? One of them, both, or none? Show me.\" Look every day for about a week and ask, \"What happened?\" For you, the usual result: {usual}. After that, ask this. \"{then}\"",
+   "watch": [
+    {
+     "see": "Guesses, looks, and changes the idea if it came out another way.",
+     "means": "Your child is letting the beans decide.",
+     "next": "Change one other thing and guess again."
+    },
+    {
+     "see": "Says beans need sun, or soil.",
+     "means": "Plants need light later, so this is a sensible idea.",
+     "next": "Test it with one cup in the light and one in the dark."
+    },
+    {
+     "see": "Says both, or none.",
+     "means": "This can be right, depending on the test.",
+     "next": "Ask, \"Which one will be first?\""
+    },
+    {
+     "see": "Nothing happens in either cup.",
+     "means": "The beans may be old, the room cold or the towel dried out.",
+     "next": "Start again with fresh beans and a damp towel, in a warm place."
+    },
+    {
+     "see": "Loses interest.",
+     "means": "Days are long.",
+     "next": "Look only at breakfast, for one minute."
+    }
+   ],
+   "safety": "Beans and seeds, dry or soaked, are a choking risk for a child under 3 or one who mouths things. No tasting: raw beans can make people ill. Use dried beans sold as food, not garden packets, which may be coated. You throw away moldy or smelly ones. Wash hands after. Use plastic cups, and pour water away at once. With a group or class, ask families about plant, seed and food allergies first. A bean or seed in the nose or ear swells when damp. Do not poke or rinse. Get medical help at once.",
+   "values": {
+    "both cups side by side in a warm room": "put both cups side by side in a warm room",
+    "what if we give the dry ones water now?": "What if we give the dry ones water now?",
+    "what if we take the cold ones out now?": "What if we take the cold ones out now?",
+    "they have sprouted: what will they need now?": "They have sprouted. What will they need now?"
+   }
+  },
+  "is-it-a-seed": {
+   "title": "Is it a seed",
+   "materials": "You need 4 {seed}, {other}, a plastic plate, paper towels and water.",
+   "setup": "Lay them on a damp paper towel on the plate and cover them with another damp one. Keep them damp, in a warm room.",
+   "say": "Ask, \"Which of these is a seed? How could we find out without anybody telling us?\" Then ask, \"What will each one do in the water?\" Look each day for about a week. For you, the usual result: {seed} swell, then a root comes out. As for {other}, {does}. Then ask, \"So how do you know a seed?\"",
+   "watch": [
+    {
+     "see": "Says a seed will grow, or a root will come.",
+     "means": "Your child knows what makes a seed a seed.",
+     "next": "Find something else to test, such as a whole brown or green lentil, not a split red one."
+    },
+    {
+     "see": "Goes by size, color or shape.",
+     "means": "Looks help, but do not settle it.",
+     "next": "Agree to wait and see."
+    },
+    {
+     "see": "Says the thing that swelled is a seed too.",
+     "means": "Swelling looks like growing.",
+     "next": "Go on looking until the week is over and ask, \"Does anything come out?\" Throw it away sooner if it gets slimy or moldy."
+    },
+    {
+     "see": "No seed sprouts.",
+     "means": "Some seeds are too old.",
+     "next": "Split peas cannot sprout either, so use whole ones, or beans."
+    }
+   ],
+   "safety": "Beans and seeds, dry or soaked, are a choking risk for a child under 3 or one who mouths things. No tasting: raw beans can make people ill. Use dried beans sold as food, not garden packets, which may be coated. The small stone and the dry pasta are a choking risk too. Pasta contains wheat, so check for allergy. You throw away moldy ones. Wash hands after. With a group or class, ask families about plant, seed and food allergies first. A bean or seed in the nose or ear swells when damp. Do not poke or rinse. Get medical help at once."
+  },
+  "be-a-bean": {
+   "title": "Be a bean",
+   "materials": "Nothing to gather.",
+   "setup": "Curl up small on the floor.",
+   "say": "Tell the story: a dry bean is in the ground; rain comes; the bean swells; a root goes down (stretch a foot); a shoot goes up (raise an arm); leaves open (open your hands). This time {lead}. Then you are a bean that remembers it wrong. \"{slip}. Is that how it goes? Show me.\" For you: {right}.",
+   "watch": [
+    {
+     "see": "Puts it right by showing or telling.",
+     "means": "Your child may have the order.",
+     "next": "Ask, \"And what does it need now that it has leaves?\""
+    },
+    {
+     "see": "Laughs or goes along with the slip.",
+     "means": "A joke may be just a joke, or the order is not there yet.",
+     "next": "Do the true story once more, then the slip again."
+    },
+    {
+     "see": "Leaves out the root.",
+     "means": "The root is hidden in the ground.",
+     "next": "Ask, \"How will you drink?\""
+    },
+    {
+     "see": "Jumps up as a flower at once.",
+     "means": "The flower is the best part.",
+     "next": "Then do it in slow motion."
+    }
+   ],
+   "safety": "Clear the floor. No climbing on furniture."
+  },
+  "turned-on-its-side": {
+   "title": "Turn the sprout",
+   "materials": "You need a clear plastic cup with beans that have just sprouted, held against the side by damp paper towel, and a pen.",
+   "setup": "Wait until the roots are about as long as a fingernail. Stuff in more damp towel so nothing falls out. Choose a root that will be at the side, facing you, after the turn, not underneath or on top. Mark on the cup where its tip is. Then {turn}.",
+   "say": "Ask, \"The root was growing this way. Where will it go now? Draw it on the cup, or show me with your finger.\" Look the next day and the day after. The root tip usually bends and grows down again. Ask, \"Did we tell it which way is down?\" Keep the towel damp.",
+   "watch": [
+    {
+     "see": "Says it will bend down.",
+     "means": "Your child may know that roots go down whichever way the seed lies.",
+     "next": "Ask, \"And the shoot, where will that go?\""
+    },
+    {
+     "see": "Says it will go on straight.",
+     "means": "This is a good guess, since most things go on as they are.",
+     "next": "Look at the mark again tomorrow."
+    },
+    {
+     "see": "Says it will die now that it is turned.",
+     "means": "Your child is worried for it.",
+     "next": "Say, \"It is tougher than it looks. Let us see.\""
+    },
+    {
+     "see": "Turns the cup back.",
+     "means": "Your child wants it right.",
+     "next": "Use a second cup, with one turned and one not."
+    }
+   ],
+   "safety": "Beans and seeds, dry or soaked, are a choking risk for a child under 3 or one who mouths things. No tasting: raw beans can make people ill. Use dried beans sold as food, not garden packets, which may be coated. Wash hands after. You throw away moldy ones. With a group or class, ask families about plant, seed and food allergies first. A bean or seed in the nose or ear swells when damp. Do not poke or rinse. Get medical help at once."
+  },
+  "which-gets-bigger": {
+   "title": "Which gets bigger",
+   "materials": "You need {small} and {big}, real or drawn. Add paper and a crayon if drawing.",
+   "setup": "Put them side by side on a plate.",
+   "say": "Ask, \"Which of these seeds is bigger?\" Then ask, \"Both are planted and grow as big as they can. What might each one become?\" Your child can {show}. For you: {truth}. Ask, \"So can we tell from the size of the seed?\"",
+   "watch": [
+    {
+     "see": "Says the small one can be the bigger plant.",
+     "means": "Your child may know it from a tree or a book.",
+     "next": "Ask, \"What else is small and gets very big?\""
+    },
+    {
+     "see": "Says the bigger seed makes the bigger plant.",
+     "means": "This is a sensible idea that does not hold here.",
+     "next": "Look at a tree together and tell what its seed is like."
+    },
+    {
+     "see": "Says both stay small.",
+     "means": "Your child has only seen the seed or the sprout.",
+     "next": "Tell what each one looks like when it is grown."
+    },
+    {
+     "see": "Wants to plant them.",
+     "means": "That is a good wish.",
+     "next": "Plant them. A seed from the store may not sprout, and a tree takes years."
+    }
+   ],
+   "safety": "Seeds are a choking risk for a child under 3 or one who mouths things. No tasting: raw beans can make people ill, and apple seeds are not for chewing. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Wash hands after. With a group or class, ask families about plant, seed and food allergies first. A bean or seed in the nose or ear swells when damp. Do not poke or rinse. Get medical help at once."
+  }
+ }
+}

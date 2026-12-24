@@ -1,0 +1,387 @@
+{
+ "topic": "furniture-assembly-and-repair",
+ "understand": {
+  "first": "count the parts and read all the pictures before the first screw",
+  "loose": "put it together loosely, check that it is square, then tighten",
+  "feel": "a hand screwdriver lets you feel when to stop",
+  "tip": "tall furniture is fastened to the wall by a grown-up; nobody climbs it",
+  "who": "a grown-up builds, lifts, tightens, glues and fastens real furniture; a child reads the pictures, knows the order, tells what wobbles and keeps off"
+ },
+ "can": {
+  "order": {
+   "claim": "recognize",
+   "does": "puts building and mending in order"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "finds what went wrong and what to do"
+  },
+  "read": {
+   "claim": "produce",
+   "does": "gives and follows instructions with pictures only"
+  },
+  "wobble": {
+   "claim": "transfer",
+   "does": "finds out on a model whether leg or floor is to blame"
+  },
+  "tip": {
+   "claim": "explain",
+   "does": "shows why heavy things go low"
+  }
+ },
+ "errors": {
+  "starts-at-the-end": {
+   "looks": "puts the steps in the opposite order",
+   "suggests": "may have tapped from the last to the first, or may be guessing",
+   "next": "ask: what must be there before anything else can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "has two of the three steps the wrong way round",
+   "suggests": "may know the steps but not what each one needs, or may be guessing",
+   "next": "act the steps out once and say each one aloud"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more heat or more of a thing",
+   "suggests": "may think more always works better",
+   "next": "ask: what does the extra do to the thing itself?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look at a picture together and ask what it does"
+  },
+  "skips-a-step": {
+   "looks": "goes on before something is ready or checked",
+   "suggests": "may be in a hurry to see the result",
+   "next": "ask: what should be checked before the next step?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks from outside",
+   "suggests": "may think you can see heat, germs or danger",
+   "next": "ask: what can we not see here? how could we find out safely?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "forgets-the-pull": {
+   "looks": "forgets that water runs down, or where it ends up",
+   "suggests": "may stop at the place where the water leaves the pipe",
+   "next": "ask: and where does it go next?"
+  }
+ },
+ "lines": {
+  "shelf": "a family builds a tall shelf from a box | what is the order?",
+  "shelf.why": "missing parts are found before the start; screws stay a little loose until all is square; it is fastened before anything stands on it",
+  "chair": "a grown-up mends a loose chair leg with glue | what is the order?",
+  "chair.why": "new glue holds only on clean wood, and only when it has dried under pressure",
+  "build.missing": "what would have shown it earlier?",
+  "build.missing.why": "then nothing half built has to stand about while you wait for a screw",
+  "build.drill": "what happened?",
+  "build.drill.why": "with a hand screwdriver you feel when it is tight and stop",
+  "build.crooked": "what helps?",
+  "build.crooked.why": "loose screws let the boards move into place",
+  "build.dresser": "what does it need?",
+  "build.dresser.why": "a heavy dresser can tip when drawers are open or somebody climbs; a grown-up fastens it",
+  "build.climb": "how do you get it?",
+  "build.climb.why": "the shelf can fall on you, also a heavy one",
+  "build.books": "where do the books go?",
+  "build.books.why": "weight near the floor keeps the shelf standing",
+  "build.left": "what is right?",
+  "build.left.why": "some boxes have spares, and the list says so; if not, a joint is missing its bolt",
+  "build.dry": "may anybody sit on it?",
+  "build.dry.why": "inside the joint the glue is still soft",
+  "build.small": "what comes first?",
+  "build.small.why": "a baby puts things in the mouth; small parts can choke"
+ },
+ "tasks": [
+  {
+   "id": "build-and-mend",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 6,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "shelf",
+      "steps": [
+       "Count all the parts",
+       "Join the sides and boards loosely",
+       "Check that the corners are square",
+       "Tighten all the screws",
+       "Fasten the shelf to the wall",
+       "Put the books on it"
+      ]
+     },
+     {
+      "id": "chair",
+      "steps": [
+       "Pull the loose leg out",
+       "Scrape off the old glue",
+       "Put new glue in the hole",
+       "Push the leg in and clamp it",
+       "Leave it until the glue is hard",
+       "Sit on the chair"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-went-wrong",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "build",
+    "items": [
+     {
+      "id": "missing",
+      "show": "A grown-up has built half of the shelf. Now one screw is missing.",
+      "a": "Counting the parts first",
+      "no": {
+       "Working faster": "more-is-better",
+       "A bigger screwdriver": "more-is-better"
+      }
+     },
+     {
+      "id": "drill",
+      "show": "A power drill turned a screw into soft pressed board. Now the screw spins and holds nothing.",
+      "a": "It turned too far and tore the hole",
+      "no": {
+       "The screw got hot and melted inside the board": "does-not-know-it-yet",
+       "The drill was too weak": "more-is-better"
+      }
+     },
+     {
+      "id": "crooked",
+      "show": "One side was screwed on very tight. Now the other side does not fit.",
+      "a": "Loosen the first side and line both up",
+      "no": {
+       "Push the second side with your foot": "more-is-better",
+       "Leave the second side off": "skips-a-step"
+      }
+     },
+     {
+      "id": "dresser",
+      "show": "A new dresser stands in a room where children play.",
+      "a": "A strap or bracket that holds it to the wall",
+      "no": {
+       "Nothing, it is heavy": "goes-by-the-look",
+       "A heavy lamp on top of it that holds it down well": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "climb",
+      "show": "Your ball lies on top of a tall shelf.",
+      "a": "Ask a grown-up to reach it",
+      "no": {
+       "Climb the shelves like a ladder": "stays-in-danger",
+       "Pull out the drawers as steps": "stays-in-danger"
+      }
+     },
+     {
+      "id": "books",
+      "show": "A grown-up has fastened a shelf to the wall. Now it is filled with heavy books, light boxes and soft toys.",
+      "a": "On the lowest board",
+      "no": {
+       "On the highest board": "forgets-the-pull",
+       "It makes no difference": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "left",
+      "show": "The chair is finished. One bolt is left in the bag.",
+      "a": "Nobody sits on it until its place is found",
+      "no": {
+       "It is thrown away, because every box has a spare": "skips-a-step",
+       "Somebody sits down on it to see whether it holds": "stays-in-danger"
+      }
+     },
+     {
+      "id": "dry",
+      "show": "The glue on the chair was put on ten minutes ago. It looks dry.",
+      "a": "No, wait as long as the bottle says",
+      "no": {
+       "Yes, it looks dry": "goes-by-the-look",
+       "Yes, if they sit very still": "skips-a-step"
+      }
+     },
+     {
+      "id": "small",
+      "show": "Forty small screws lie on the rug. A baby crawls about in the room.",
+      "a": "A grown-up puts them up high",
+      "no": {
+       "Tell the baby no": "stays-in-danger",
+       "Build quickly before the baby gets there": "more-is-better"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pictures-only",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "model": "a tower with a window in it",
+      "rule": "no words, no numbers"
+     },
+     {
+      "model": "an animal with four legs and a tail",
+      "rule": "five pictures at most"
+     },
+     {
+      "model": "a bridge that a toy car can pass under",
+      "rule": "each picture shows only what is new, with an arrow"
+     },
+     {
+      "model": "a chair for a small toy",
+      "rule": "the first picture shows all the parts, counted"
+     }
+    ]
+   },
+   "materials": "about 12 building blocks, or boxes and tape | paper and pencil | a second set of the same blocks if you have one",
+   "setup": "your child builds {model}, out of sight, and draws instructions for it | rule: {rule}",
+   "ask": "then the grown-up builds from the pictures alone and does exactly what they show, no more | your child may not help with words | compare the two | ask: where did I go wrong? which picture has to change? | mend it and try again | then look at the pictures from a real box of furniture: what do they do well?",
+   "watch": [
+    {
+     "see": "changes a picture after seeing the mistake",
+     "means": "may see through the eyes of the builder",
+     "next": "ask: how could you show which side is up?"
+    },
+    {
+     "see": "explains with words after all",
+     "means": "hard not to",
+     "next": "say: my ears are closed; draw it"
+    },
+    {
+     "see": "the grown-up builds it right at once",
+     "means": "good pictures",
+     "next": "a harder model with two colors"
+    }
+   ],
+   "safety": "small blocks: choking risk for a child under 3 or one who mouths things; count the parts before and after"
+  },
+  {
+   "id": "wobble-detective",
+   "can": "wobble",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "fault": "make one leg a little shorter than the others",
+      "test": "turn the toy table a quarter round on the same spot: the same leg is in the air again, so the leg is to blame"
+     },
+     {
+      "fault": "make all four legs the same, and hide a folded slip of paper under one corner of the floor sheet",
+      "test": "turn the toy table a quarter round on the same spot: now another leg is in the air, so the floor is to blame"
+     },
+     {
+      "fault": "give the toy table only three legs, one of them shorter",
+      "test": "it does not rock on any floor, it only leans, because three feet always find the floor"
+     }
+    ]
+   },
+   "materials": "A shoebox lid as the table top, short tubes of rolled paper as legs, tape, a sheet of paper as the floor, and scissors for the grown-up",
+   "setup": "build a toy table, no higher than a hand | do this in secret: {fault}",
+   "ask": "\"This toy table is not right | is it the leg or the floor?\" | your child presses gently on the corners, looks from the side and bets | then your child tests: {test} | next your child slides folded paper under the leg that is in the air | \"How thick must the pad be?\" | ask, \"A real chair wobbles | what do you do?\" (Get off, tell a grown-up and let nobody sit on it.) \"Why does the grown-up look for the cause first?\"",
+   "watch": [
+    {
+     "see": "changes only one thing at a time",
+     "means": "your child may test like a scientist",
+     "next": "ask, \"What else could you turn or move?\""
+    },
+    {
+     "see": "blames the leg at once",
+     "means": "most people do",
+     "next": "ask, \"How would it look if the floor were crooked?\""
+    },
+    {
+     "see": "sees nothing wobble",
+     "means": "the paper legs may have bent",
+     "next": "roll them tighter, or fold the slip once more"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "tip-the-carton",
+   "can": "tip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "load": "the bag of rice at the bottom",
+      "out": "it can lean far before it falls"
+     },
+     {
+      "load": "the bag of rice at the top, on crumpled paper",
+      "out": "it falls soon, at a small lean"
+     },
+     {
+      "load": "the bag at the bottom, and a second small bag taped to the front as an open drawer",
+      "out": "it falls forward sooner than with no drawer"
+     }
+    ]
+   },
+   "materials": "an empty tall milk or juice carton, dry, with the top open | a small bag with half a cup of rice, a second one half as big | crumpled paper, tape | a tray and books",
+   "setup": "the carton is a tall shelf | load it: {load} | stand it on the tray with its front toward the low side",
+   "ask": "\"Bet: when will it fall?\" | lift the far end of the tray slowly, and your child calls stop when the carton falls | mark how high the tray was on a book standing beside it | likely: {out} | try all three loads and compare | ask, \"What keeps a real tall shelf from falling?\" (Heavy things low, and a strap or bracket that a grown-up fastens to the wall.)",
+   "watch": [
+    {
+     "see": "says that heavy goes low",
+     "means": "may see what holds a shelf up",
+     "next": "ask: and what does a child who climbs do? (moves the weight up and forward)"
+    },
+    {
+     "see": "the carton slides and does not fall",
+     "means": "the tray is too smooth",
+     "next": "lay a cloth or a rubber mat on the tray"
+    },
+    {
+     "see": "says our dresser is too heavy to fall",
+     "means": "sounds right, and is not",
+     "next": "say: drawers open, somebody on them: heavy ones fall too"
+    }
+   ],
+   "safety": "the model only; nobody tests real furniture | tall furniture and TVs are fastened to the wall by a grown-up | nobody climbs or hangs on furniture | bags stay closed; keep them from small children"
+  }
+ ],
+ "left_out": {
+  "turning screws in real furniture": "panels fall, edges pinch, drivers slip; a grown-up builds",
+  "drilling, glue and clamps": "a grown-up job"
+ },
+ "sources": [
+  "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/AnchorItgov?language=en",
+  "https://www.anchorit.gov/",
+  "https://www.cpsc.gov/Newsroom/News-Releases/2015/Anchor-It-CPSC-Launches-Nations-Largest-Campaign-to-Prevent-Furniture-and-TV-Tip-Over-Deaths-and-Injuries (summary only)",
+  "from memory: loose first, then tighten; wood glue needs clamping and time; heavy things on the lowest shelf"
+ ]
+}

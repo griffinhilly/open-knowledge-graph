@@ -1,0 +1,158 @@
+{
+ "title": "Noun phrases",
+ "intro": "Your child is learning that a noun phrase, also called a noun group, is a noun with all the words that belong to it, and that one of its nouns is the main one.",
+ "errors": {
+  "stops-too-early": {
+   "means": "Your child may think the group ends at the noun.",
+   "next": "Say it with she: \"She by the gate waved.\" Ask, \"What is left over?\""
+  },
+  "takes-too-much": {
+   "means": "Your child may be taking the first half of the sentence.",
+   "next": "Ask, \"Which word tells what is done?\" It does not belong."
+  },
+  "leaves-the-front-out": {
+   "means": "Your child may be looking at the noun and what follows it.",
+   "next": "Say it with it: \"My it broke.\""
+  },
+  "takes-the-nearest-noun": {
+   "means": "Your child may be taking the last noun, or the one that catches the eye.",
+   "next": "Ask, for example, \"What is it: a box or toys?\""
+  },
+  "takes-the-helper-noun": {
+   "means": "The word can name a thing by itself. Here it only tells which cake or which gate.",
+   "next": "Ask, \"Which kind of thing is it?\""
+  },
+  "taps-another-word": {
+   "means": "Your child may be guessing, or may not know the test yet.",
+   "next": "Say the test for each word in turn."
+  }
+ },
+ "tasks": {
+  "which-words-belong": {
+   "title": "Which words belong?",
+   "about": "This checks whether your child can find where a noun phrase begins and ends."
+  },
+  "the-main-noun": {
+   "title": "The main noun",
+   "about": "This checks whether your child can find the main noun of a group."
+  },
+  "grow-it-and-shrink-it": {
+   "title": "Grow it, shrink it",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {n} in the middle of a line. Write {v} after it.",
+   "say": "Say, \"Let us take turns. Add one word or group that belongs to the {n}, in front or behind.\" Read it aloud each time. The word {v} stays at the end. One that is grown up: {ex}. Then say, \"Cover the whole group with a finger and say one small word for it: it or they.\" Stop when it is too long to say in one breath.",
+   "watch": [
+    {
+     "see": "Adds in front and behind.",
+     "means": "Your child may know that the group goes on after the noun.",
+     "next": "Ask, \"Which part helps most to find the right one?\""
+    },
+    {
+     "see": "Adds only in front.",
+     "means": "Adjectives often come to mind first.",
+     "next": "Start one for your child: \"the {n} with ...\" or \"the {n} that ...\""
+    },
+    {
+     "see": "Adds something to {v}, such as loudly.",
+     "means": "That makes a good sentence, but the word belongs to the verb.",
+     "next": "Ask, \"Does it tell about the {n} or about what happens?\""
+    },
+    {
+     "see": "Covers too little.",
+     "means": "The group may seem to end at the noun.",
+     "next": "Read it with it or they and ask, \"What is left over?\""
+    }
+   ]
+  },
+  "find-the-one-i-mean": {
+   "title": "Find my one",
+   "materials": "Five {things}, all a little different.",
+   "setup": "Lay the five {things} side by side. Your child picks one in secret.",
+   "say": "Say, \"Name it with one group of words. No pointing, and no word for its place in the row, such as first or left.\" Pick it up. For example: {ex}. Then name one and have your child find it. Ask, \"What is the shortest group that still finds it?\"",
+   "watch": [
+    {
+     "see": "Gives just enough for one to fit.",
+     "means": "Your child may see what the added words are for.",
+     "next": "Add two more {things} that are nearly the same."
+    },
+    {
+     "see": "Gives too little, and two fit.",
+     "means": "Your child may not be looking at the others.",
+     "next": "Pick up both and say, \"I found two.\""
+    },
+    {
+     "see": "Gives far more than needed.",
+     "means": "A full picture is fine.",
+     "next": "Ask, \"Which words could go?\""
+    },
+    {
+     "see": "Uses \"that one\" or \"this one\".",
+     "means": "That is pointing with words.",
+     "next": "Say, \"My eyes are shut.\""
+    }
+   ],
+   "safety": "With leaves, use only plants you know. Nothing goes in the mouth, and wash hands after."
+  },
+  "two-stories-in-one": {
+   "title": "Two stories in one",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this sentence: {line}",
+   "say": "Ask, \"Can you draw two different pictures for this?\" The two: {two}. Ask, \"In which picture do the last words belong to the {n}?\" Then test it by putting one small word in place of the group: {test}. Last, have your child write the sentence again so that only one picture fits.",
+   "watch": [
+    {
+     "see": "Draws both and says what the last words belong to.",
+     "means": "Your child may see how groups make meaning.",
+     "next": "Look for a headline that can be read in two ways."
+    },
+    {
+     "see": "Sees one picture only.",
+     "means": "Most readers do at first.",
+     "next": "Draw the other one and ask, \"Does that fit too?\""
+    },
+    {
+     "see": "Says one of the two is silly.",
+     "means": "That may be so, but the words still allow it.",
+     "next": "Ask, \"Which word would you change?\""
+    },
+    {
+     "see": "Mends it by turning it around.",
+     "means": "That is a fine way.",
+     "next": "Read it to somebody else as a test."
+    }
+   ],
+   "values": {
+    "Sami tickled it with the feather; or: Sami tickled it": "\"Sami tickled it with the feather\", or \"Sami tickled it\"",
+    "Lena drew her with the crayon; or: Lena drew her": "\"Lena drew her with the crayon\", or \"Lena drew her\"",
+    "we waved at him with the flag; or: we waved at him": "\"We waved at him with the flag\", or \"We waved at him\""
+   }
+  }
+ },
+ "lines": {
+  "swap.gate": "Which words does she stand for? Tap one. Then tap the check mark.",
+  "swap.bikes": "Which words does they stand for? Tap one. Then tap the check mark.",
+  "swap.dog": "Which words does it stand for? Tap one. Then tap the check mark.",
+  "swap.soup": "Which words does it stand for? Tap one. Then tap the check mark.",
+  "swap.men": "Which words does they stand for? Tap one. Then tap the check mark.",
+  "swap.hill": "Which words does it stand for? Tap one. Then tap the check mark.",
+  "swap.ana": "Which words does she stand for? Tap one. Then tap the check mark.",
+  "swap.cat": "Which words does it stand for? Tap one. Then tap the check mark.",
+  "swap.cup": "Which words does it stand for? Tap one. Then tap the check mark.",
+  "swap.kids": "Which words does they stand for? Tap one. Then tap the check mark.",
+  "swap.key": "Which words does it stand for? Tap one. Then tap the check mark.",
+  "swap.bird": "Which words does it stand for? Tap one. Then tap the check mark.",
+  "swap.gate.why": "By the gate tells which girl, so it belongs to the group. Waved is what she did.",
+  "swap.bikes.why": "My and two belong to the bikes. Broke is what happened.",
+  "swap.dog.why": "That bit me tells which dog, so it belongs to the group.",
+  "swap.soup.why": "Hot tells what kind of soup. Burns is what it does.",
+  "swap.men.why": "Two and in red hats tell how many and which men. Sang is what they did.",
+  "swap.hill.why": "Behind our school tells which hill. On is still there in the second sentence.",
+  "swap.ana.why": "One name can do the job of a whole group.",
+  "swap.cat.why": "His tells whose cat it is, so it belongs to the group.",
+  "swap.cup.why": "The belongs in front, and with a blue rim tells which cup.",
+  "swap.kids.why": "Slept is what they did. The rest tells where.",
+  "swap.key.why": "For this door tells what kind of key. A opens the group.",
+  "swap.bird.why": "That tells which bird. Sings is what it does.",
+  "head": "This is one group of words. What kind of thing does it name? Find the main noun. Tap one. Then tap the check mark.",
+  "head.why": "Ask: what is it? One noun answers. The words around it tell which one, whose or how many."
+ }
+}

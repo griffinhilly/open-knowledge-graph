@@ -1,0 +1,181 @@
+{
+ "title": "Measuring with everyday things",
+ "intro": "Your child is learning to measure by filling a length from end to end with same-size units, with no gaps or overlaps, and to say the number with the name of the unit. Small units give a bigger number and big units a smaller one, while the length stays the same.",
+ "errors": {},
+ "tasks": {
+  "cover-the-line": {
+   "title": "Cover the line",
+   "materials": "{all} {unit}, all the same length, and paper tape.",
+   "setup": "Before your child looks, lay {n} {unit} end to end, run tape along them and take them away. The tape on the floor is exactly {n} {unit} long.",
+   "say": "\"How many {unit} long is this line? How can you find out?\" Your child lays them and counts. The answer: {n} {unit}.",
+   "watch": [
+    {
+     "see": "Starts at one end, finishes with them touching and says {n}.",
+     "means": "Your child may know how units fill a length.",
+     "next": "Ask, \"How long is it? {n} what?\""
+    },
+    {
+     "see": "Leaves gaps and gets {less} or fewer.",
+     "means": "Your child may be counting things and not yet filling the line.",
+     "next": "Slide them together and ask, \"Is there room for more now?\""
+    },
+    {
+     "see": "Lets them overlap and gets more than {n}.",
+     "means": "Your child may want to use them all.",
+     "next": "Look at each place where two meet and ask, \"Does each one start where the last one stopped?\""
+    },
+    {
+     "see": "Starts away from the end, or goes past it.",
+     "means": "Your child may not yet see that the line has a start and a stop.",
+     "next": "Put a finger on each end of the line and ask, \"Is all of it covered?\""
+    }
+   ],
+   "safety": "Paper pieces and sticks are not for a child who mouths things. Lift the tape afterward."
+  },
+  "long-strips-short-strips": {
+   "title": "Long strips, short strips",
+   "materials": "5 long paper strips, each as long as a new crayon. 10 short paper strips, exactly half as long: fold long strips in half and cut on the fold. Paper tape.",
+   "setup": "Put tape on the floor, exactly as long as {a} {first} strips end to end. Your child covers it with {first} strips and finds {a}.",
+   "say": "Hold up a {second} strip. \"Will we need more of these? Fewer? The same? How many?\" Your child guesses, then covers the line again. Ask, \"Did the line change? Why is the number different?\" The answer: {b} {second} strips, {dir}, because {why}.",
+   "watch": [
+    {
+     "see": "Says {dir} and talks about the size of the strips.",
+     "means": "Your child may see how size and number work together.",
+     "next": "Fold a short strip in half and ask, \"How many of these?\""
+    },
+    {
+     "see": "Says {opp}.",
+     "means": "A bigger strip giving a bigger number is a sensible first idea.",
+     "next": "Lay one long strip and two short ones side by side."
+    },
+    {
+     "see": "Says the same number.",
+     "means": "Your child may think the number belongs to the line.",
+     "next": "Cover the line, then look at both rows together."
+    },
+    {
+     "see": "Says {dir} but gives no reason.",
+     "means": "It may be a guess.",
+     "next": "Ask, \"Show me with one long and one short strip.\""
+    }
+   ],
+   "safety": "Paper pieces are not for a child who mouths things. You do the cutting and keep scissors out of reach. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Lift the tape afterward."
+  },
+  "your-hands-my-hands": {
+   "title": "Your hands, my hands",
+   "materials": "Something to mark the start.",
+   "setup": "Choose {thing}. You will both measure with {how}.",
+   "say": "Your child measures and says the number. \"Now I use mine. Will I get more or fewer?\" Measure the same way. Ask, \"Who is right? Why are the numbers different?\" The answer: both are right, and the smaller {part} gives the bigger number.",
+   "watch": [
+    {
+     "see": "Tells that the bigger {part} covers more each time.",
+     "means": "Your child may see why the numbers differ.",
+     "next": "Ask, \"How could we get the same number?\" Then use one {part} for both."
+    },
+    {
+     "see": "Expects the bigger person to get the bigger number.",
+     "means": "It is sensible: big goes with big.",
+     "next": "Put both side by side and ask, \"Which one covers more?\""
+    },
+    {
+     "see": "Says one of you must be wrong.",
+     "means": "Your child may think a length has only one number.",
+     "next": "Measure again slowly, both starting at the same end."
+    },
+    {
+     "see": "Finds that it does not come out even.",
+     "means": "Real things rarely do.",
+     "next": "Say \"a bit more than\" or \"nearly\" with the number."
+    }
+   ],
+   "safety": "Use a clear, dry floor with room to walk. No climbing."
+  },
+  "only-one-strip": {
+   "title": "Only one strip",
+   "materials": "You need {unit}, a crayon, and a long sheet of paper or several taped together.",
+   "setup": "Draw a straight line on the paper, exactly {n} strips long, with a short stroke at each end. The one strip is all there is.",
+   "say": "\"How many of this strip fit along the line? We have only one. What could we do?\" Wait for an idea. If none comes, mark where the strip ends, move it and start at the mark. The answer: {n}.",
+   "watch": [
+    {
+     "see": "Marks each end, starts at the mark and gets {n}.",
+     "means": "Your child may see that one unit can be used over and over.",
+     "next": "Measure the table with the same strip."
+    },
+    {
+     "see": "Moves it along without a mark and gets another number.",
+     "means": "Your child may have the idea, but the place gets lost.",
+     "next": "Ask, \"How will you know where it stopped?\""
+    },
+    {
+     "see": "Counts the marks, with the one at the start, and says {more}.",
+     "means": "Marks are easy to see and lengths are not.",
+     "next": "Run a finger along each piece and count the pieces."
+    },
+    {
+     "see": "Asks for more strips.",
+     "means": "That would work too.",
+     "next": "Say, \"That works. And if there are no more?\""
+    }
+   ],
+   "safety": "Paper pieces are not for a child who mouths things. You do the cutting and keep scissors out of reach. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Keep the crayon on paper only."
+  },
+  "bigger-number-longer-line": {
+   "title": "Bigger number, longer line?",
+   "materials": "Short paper strips: {a}. Long paper strips, exactly twice as long: {b}. Cut all long strips the same length. Make the short ones by folding long strips in half and cutting on the fold. Paper tape and a soft toy.",
+   "setup": "Put two tape lines on the floor, far apart and not side by side. Beside line one lay {a} short strips end to end. Beside line two lay {b} long strips end to end.",
+   "say": "In the toy's voice: \"Line one is {a}. Line two is {b}. The bigger number is longer.\" Ask, \"What do you tell the toy? How could we find out?\" Your child may move the strips. The answer: {ans} Line one would be only {al} long strips, so {odd}.",
+   "watch": [
+    {
+     "see": "Looks at the size of the strips.",
+     "means": "Your child may know that numbers compare only when the units match.",
+     "next": "Ask, \"How many short strips would line two need?\""
+    },
+    {
+     "see": "Goes by the bigger number.",
+     "means": "A number feels like the answer.",
+     "next": "Put one short and one long strip side by side, then look at the lines again."
+    },
+    {
+     "see": "Wants to see the lines side by side, or carries a strip across.",
+     "means": "It is a fair way to find out.",
+     "next": "Do it, then ask, \"Could the two numbers alone have told us?\""
+    },
+    {
+     "see": "Counts all the strips again.",
+     "means": "The counts are right. The size is the question.",
+     "next": "Ask, \"Are all these strips the same?\""
+    }
+   ],
+   "safety": "Paper pieces are not for a child who mouths things. You do the cutting and keep scissors out of reach. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Lift the tape afterward."
+  },
+  "five-what": {
+   "title": "Five what?",
+   "materials": "Paper tape, a string, {unit} for both rooms and {other} for yours. All of one kind must be the same length.",
+   "setup": "Put a tape line on the floor, exactly {n} {unit} long. Leave {unit} with your child. Say that you have {unit} and {other}. Go to another room with the tape and play someone on the phone.",
+   "say": "\"I need a line as long as yours. Measure it. Tell me how long.\" If your child tells only a number, use {other} and say so only afterward. Bring your child to look, and hold a string or a strip along both lines. Ask, \"Did we get the same? What should you tell me?\" The answer: {n}, and what was used, {unit}.",
+   "watch": [
+    {
+     "see": "Tells the number and what was used.",
+     "means": "Your child may know that a number alone is not enough.",
+     "next": "Ask for a line twice as long."
+    },
+    {
+     "see": "Tells only a number.",
+     "means": "The unit is plain to the one who sees it.",
+     "next": "Say, \"Mine came out different. I used {other}. What did I need to know?\""
+    },
+    {
+     "see": "Shows with hands how long.",
+     "means": "It is a real way to tell, though not over the phone.",
+     "next": "Say, \"I cannot see you. What could you count?\""
+    },
+    {
+     "see": "Wants to bring the thing along.",
+     "means": "That would work.",
+     "next": "Say, \"The line cannot move. What can you tell me?\""
+    }
+   ],
+   "safety": "String never goes around a neck. Put it away afterward. Paper pieces and sticks are not for a child who mouths things. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Lift the tape afterward."
+  }
+ }
+}

@@ -28,35 +28,51 @@ status: draft
 # Expressing Needs with Words
 
 ## Core Idea
-Using words to say what you need — like 'I need a hug,' 'I want a turn,' or 'Please stop' — helps other people understand you. When you use words instead of grabbing, pushing, or crying, it is easier for people to help you get what you need.
+Saying what you need, such as I need a hug, my turn please, or stop, helps other people understand. Signs, pointing and pictures tell them too. Words are easier for others to answer than grabbing or pushing. Crying also tells that something is wrong, and is always allowed.
 
 ## How It's Best Learned
-Teach simple scripts like 'I need ___,' 'I want ___,' 'Please stop,' and 'Can I have a turn?' Role-play common situations where children practice using words. When a child grabs or pushes, gently redirect by asking 'What words can you use?'
+Never hold back food, drink, the toilet, comfort or help to get words out of your child.
+
+1. Say words for your child as you give the thing, such as, more, please, or, the other sock, please.
+2. Leave short pauses in play with a friendly face. Stop the ball and wait a few seconds. A look, a point or a sign counts.
+3. Act out a toy that needs something. Pip holds an empty cup. What could Pip say? Use pretend food and drink.
+4. Two toys want one car. Try, can I have it when you are done? Use a thing without small loose parts.
+5. Play a stop game. When your child says stop or raises a hand, stop at once, every time. Keep the floor clear. Never pull or swing by the arms. No tickling as a test.
+6. Later, Pip asks nicely and the answer is not now. What can Pip do?
+
+If your child grabs or pushes, stop the hand kindly and say the words yourself: you want the car, my turn, please. Ask your child for them later, when calm.
+
+If your child is stuck, offer two short sentences to choose from, or say it together. Another language, signs or pictures are as good as words.
+
+If your child says something that worries you, stay calm and listen. Do not press for details. Say, "Thank you for telling me." If someone may have hurt your child, or your child may be unsafe, say, "I believe you. It is not your fault." Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. For their number or advice, call Childhelp at 1-800-422-4453, day or night, or text GO to it. Childhelp gives advice but takes no reports. You do not need proof. The lesson on feeling safe and trust has the full steps.
 
 ## Common Misconceptions
-- Thinking that using words always gets you what you want right away; sometimes the answer is 'not right now' or 'no,' and that is OK.
-- Believing that only quiet, polite words count; it is OK to say 'I'm angry!' in a loud voice as long as you are not hurting anyone.
-- Assuming that adults should already know what you need without you saying it; even trusted adults need you to tell them.
+- Your child asks nicely and thinks the answer must be yes. Say you asked well, it is no for now, and you can be sad about it.
+- Your child screams or cries and has no words. Help first and leave words for later, saying one short sentence for them.
+- Your child says want and pulls. That is a start. Add one word, such as want juice.
+- Your child thinks you know already. Say, I can see something is up, show me.
+- You want to say use your words to an upset child. Give the words in place of asking for them.
+- Your child says stop and someone laughs or carries on. Stop at once, which teaches that words work.
 
 ## Questions
 
 ```yaml
 - question: "Instead of grabbing a toy from someone, what words could you use?"
   type: multiple-choice
-  options: ["Say nothing and grab it anyway", "Say 'I want a turn' or 'Can I have that next?'", "Hit them to get it", "Just cry until you get it"]
+  options: ["Say nothing and grab it anyway", "Say 'I want a turn'", "Hit them to get it", "Hide the toy so nobody has it"]
   answer: 1
-  explanation: "Using words like 'I want a turn' helps people understand what you need and makes it more likely they will help. Words are much better than grabbing."
+  explanation: "Words tell the other child what you want, and nobody gets hurt. The other child may still say not yet."
 
 - question: "When you use words to ask for something, you always get it right away."
   type: true-false
   answer: false
   explanation: "This is not true. Sometimes the answer is 'no' or 'not right now,' and that is okay. Using words helps, but you do not always get what you want, and that is part of life."
 
-- question: "What words can you use to ask for a hug?"
+- question: "Which words tell someone that you want a hug?"
   type: multiple-choice
-  options: ["Nothing, just grab the person", "I need a hug or Can I have a hug?", "Cry and hope someone gives you one", "Scream until you get it"]
-  answer: 1
-  explanation: "Saying 'I need a hug' or 'Can I have a hug?' tells people exactly what you need and gives them a chance to help you feel better."
+  options: ["I need a hug, please", "The bus is big and red", "Go away", "Good night"]
+  answer: 0
+  explanation: "These words tell what you want. Holding out your arms or crying can tell it too. The other person may say yes or no."
 
 - question: "It is wrong to say 'I am angry!' in a loud voice."
   type: true-false
@@ -65,18 +81,18 @@ Teach simple scripts like 'I need ___,' 'I want ___,' 'Please stop,' and 'Can I 
 
 - question: "What could you say if a friend is bothering you?"
   type: short-answer
-  answer: "Stop, please, or I do not like that"
-  explanation: "Good words include 'Stop,' 'Please stop,' 'I do not like that,' or 'Please move away.' These words help people know what you need."
+  answer: "Stop, I do not like that. And I can go to a grown-up"
+  explanation: "Good answers use clear words or a raised hand. If it goes on, move away and tell a grown-up. Keep telling until someone helps."
 ```
 
 ## Explainer
 
-Using words to say what you need is one of the most powerful tools you have. When you say things like **"I need a hug,"** **"I want a turn,"** **"Please stop,"** or **"Can I have that?"** people can understand you much better. When you use words instead of grabbing, pushing, or crying, it is easier for people to help you get what you really need.
+Words tell people what you need: **I need a hug,** **my turn please,** **stop,** or **can I have that?** Words work better than grabbing or pushing, and nobody gets hurt. When you cry, people can see something is wrong, and words can come later.
 
-Here is an important thing to know: **using words does not always mean you get what you want right away.** Sometimes the answer is "not right now" or "no," and that is okay. But using words is still the best way because it helps people understand you. Even when the answer is no, at least they know what you wanted and can explain why they said no.
+Here is an important thing to know: **using words does not always mean you get what you want right away.** Sometimes the answer is "not right now" or "no," and that is okay. Telling with words, signs, pointing or pictures helps people understand you. Even when the answer is no, at least they know what you wanted and can explain why they said no.
 
-Something special about expressing your needs: **all words count, even loud ones.** You do not have to use a quiet, whispery voice to have your words matter. If you are angry and you say "I am angry!" in a loud voice, that is using your words and expressing your needs. You are telling people the truth about what is inside you. Using words — whether loud or soft, fancy or simple — is always better than hitting, pushing, or staying silent.
+**Loud words count too.** Saying I am angry! is telling. So are quiet words, signs and pointing. You may also wait and tell later, or tell someone else.
 
-Here is something to remember: **even the people who love you most cannot read your mind.** Your mom, your dad, your teacher — they cannot know what you need unless you tell them. They might guess, but they do not know for sure. When you use words to say what you need, you give people a gift. You give them the chance to understand you and help you.
+**Even people who love you cannot always guess.** Telling or showing helps them. If somebody does not listen, tell again or tell someone else. Grown-ups also have the job of looking and asking.
 
-**Practice saying your needs out loud.** The more you practice, the easier it becomes. Start with simple words like "I need," "I want," "Please," and "Stop." Soon you will be able to tell people exactly what you need, and your life will be easier and happier.
+**Start with short words** such as more, stop, help or my turn. It gets easier with use. Some days words are hard to find, and that is ok.

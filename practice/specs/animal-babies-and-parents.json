@@ -1,0 +1,516 @@
+{
+ "topic": "animal-babies-and-parents",
+ "understand": {
+  "kind": "an animal's young are the same kind of animal as the parents, whoever looks after them",
+  "look": "some young look like small grown ones, such as a foal; others look quite different, such as a tadpole",
+  "care": "animals that look after their young do it in many ways: milk, bringing food, warmth, carrying, guarding; it may be the mother, the father, both or a group",
+  "alone": "many kinds, such as sea turtles and most butterflies, lay eggs and leave; their young manage by themselves; nothing went wrong, that is how these animals live",
+  "people": "people make families in many ways: adopted children, one parent, two mothers, two fathers, grandparents, foster families; looking alike is not what makes a family"
+ },
+ "can": {
+  "kind": {
+   "claim": "transfer",
+   "does": "says what a young animal will grow into when another kind of animal looks after it"
+  },
+  "care": {
+   "claim": "produce",
+   "does": "shows with the body how a parent animal looks after its young"
+  },
+  "ready": {
+   "claim": "explain",
+   "does": "tells what a newborn can do and what it needs from others"
+  },
+  "alone": {
+   "claim": "explain",
+   "does": "explains how a young animal manages with no parent there"
+  },
+  "look": {
+   "claim": "recognize",
+   "does": "finds in photos how a young animal is like its parent and how it is not"
+  },
+  "name": {
+   "claim": "recognize",
+   "does": "picks the parent when a young one is named, or the animal that gives a kind of care"
+  }
+ },
+ "errors": {
+  "goes-by-place": {
+   "looks": "picks a fish or a whale for the tadpole",
+   "suggests": "may think that a small swimmer must grow into a big swimmer",
+   "next": "look at photos of a tadpole growing legs, in a book"
+  },
+  "care-mixed-up": {
+   "looks": "picks an animal that does not give milk, or does not sit on eggs",
+   "suggests": "may not know yet how this animal looks after its young",
+   "next": "say the two facts together and act them: a cow gives milk; a duck sits on her eggs"
+  },
+  "other-animal": {
+   "looks": "picks an animal that does not go with the name of the young one",
+   "suggests": "the name of the young one may be new, or it may be a guess",
+   "next": "say the pair together: calf and cow, duckling and duck"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-will-it-grow-into",
+   "can": "kind",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "A hen sits on an egg that a duck laid. The egg hatches",
+      "who": "the hen",
+      "grown": "a duck",
+      "proof": "it has webbed feet and swims",
+      "wrong": "a chicken"
+     },
+     {
+      "story": "A tiny kitten has no mother cat. A mother dog feeds it along with her own puppies",
+      "who": "the mother dog",
+      "grown": "a cat",
+      "proof": "it meows and climbs",
+      "wrong": "a dog"
+     },
+     {
+      "story": "A cowbird, a kind of small dark bird, lays her egg in a yellow warbler's nest. The warblers hatch it and feed the chick",
+      "who": "the warblers",
+      "grown": "a cowbird",
+      "proof": "it looks like other cowbirds and joins them",
+      "wrong": "a warbler"
+     },
+     {
+      "story": "A hen sits on an egg that a goose laid. The egg hatches",
+      "who": "the hen",
+      "grown": "a goose",
+      "proof": "it has webbed feet and a long neck, and it honks",
+      "wrong": "a chicken"
+     }
+    ]
+   },
+   "materials": "none | small toys or quick drawings help",
+   "setup": "tell it like a story: {story} | such things do happen",
+   "ask": "ask: when the baby is all grown up, what animal will it be? show me how it moves or sounds | then: who looked after it? | answer: {grown}: it was that kind from the start | how you can tell when it is grown: {proof} | {who} looked after it | both are true: it was born one kind, and somebody else took good care of it",
+   "watch": [
+    {
+     "see": "says or acts {grown}",
+     "means": "may know that the kind of animal does not change with who looks after it",
+     "next": "ask: and what will its own babies be?"
+    },
+    {
+     "see": "says {wrong}",
+     "means": "may think that the one who takes care of it decides | many children do",
+     "next": "ask: what was inside the egg or the baby from the start? tell what it does when grown: {proof}"
+    },
+    {
+     "see": "says a bit of both",
+     "means": "a thoughtful idea: it can learn some things from the one who raised it",
+     "next": "say: it can learn from them; its body grows into {grown}"
+    },
+    {
+     "see": "calls {who} its mother or parent",
+     "means": "right in the way that matters every day",
+     "next": "say: yes, that is who takes care of it. and what animal will it be?"
+    },
+    {
+     "see": "talks about own family: adopted, foster, a step-parent, a parent who is not there",
+     "means": "a real thought, bigger than the game",
+     "next": "leave the game, listen | say: families are made in many ways. the people who care for you are family, and someone who is not with you can be family too"
+    }
+   ],
+   "safety": "no wild eggs, nests or young animals: only the story"
+  },
+  {
+   "id": "who-is-this-parent",
+   "can": "care",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "parent": "a father emperor penguin",
+      "act": "put the rolled socks on top of your feet and shuffle without letting them fall",
+      "gets": "warmth: the egg stays off the ice",
+      "try": "both feet close together",
+      "other": "say: this one is still an egg. what does an egg need?",
+      "oops": "say: we play that the egg is fine; try once more"
+     },
+     {
+      "parent": "a mother kangaroo",
+      "act": "tuck the rolled socks into the front of your shirt or waistband and take small, careful jumps",
+      "gets": "a safe, warm place, milk and a ride",
+      "try": "hold the socks with one hand",
+      "other": "say: yes, she gives milk too, inside the pouch. what else does the pouch do?",
+      "oops": "say: the baby is fine; back into the pouch, and hold on with one hand"
+     },
+     {
+      "parent": "a robin with chicks",
+      "act": "fly off, come back with a pretend worm, and drop it into the open mouth of a sock or a cup",
+      "gets": "food, brought again and again by both parents",
+      "try": "one worm at a time",
+      "other": "say: a robin brings food in its beak. show me that",
+      "oops": "say: fly back and fetch another worm"
+     },
+     {
+      "parent": "a mother crocodile",
+      "act": "make big jaws with your two hands, pick up the rolled socks very gently and carry them to the water",
+      "gets": "a safe ride to the water",
+      "try": "soft hands",
+      "other": "say: crocodiles give no milk. show me what she does with her mouth",
+      "oops": "say: the baby is fine; pick it up softly"
+     },
+     {
+      "parent": "a mother duck with ducklings",
+      "act": "walk slowly ahead, look back, and wait until everyone has caught up",
+      "gets": "someone to follow, and warmth under her at night; ducklings find their own food",
+      "try": "toys in a line behind",
+      "other": "say: ducks give no milk. show me how she looks after a line of ducklings",
+      "oops": "say: go back and fetch it"
+     }
+    ]
+   },
+   "materials": "a pair of rolled socks | a cup and some toys if you like",
+   "setup": "clear the floor | whisper to child: you are {parent}. {act} | a tip: {try} | no words while acting",
+   "ask": "child acts; you, or somebody who did not hear, guess who it is | then ask: what does the baby get from that? | answer: {gets} | then you act another one and child guesses",
+   "watch": [
+    {
+     "see": "shows the care, and tells what the baby gets",
+     "means": "may link what the parent does with what the young one needs",
+     "next": "ask: what else could this parent do for its baby?"
+    },
+    {
+     "see": "shows how the animal moves, not the care",
+     "means": "the moving is the first thing we notice",
+     "next": "ask: and where is your baby? what are you doing for it?"
+    },
+    {
+     "see": "gives it milk or a kiss, like people do",
+     "means": "starts from what child knows",
+     "next": "{other}"
+    },
+    {
+     "see": "asks where the mother or father is",
+     "means": "a good question: with some animals it is one, with some both, with some a whole group",
+     "next": "say: every kind has its own way, and so do people"
+    },
+    {
+     "see": "something drops or gets left behind, and child laughs",
+     "means": "the hard part is the fun part",
+     "next": "{oops}"
+    }
+   ],
+   "safety": "clear floor, away from stairs; small jumps only, none from furniture"
+  },
+  {
+   "id": "brand-new",
+   "can": "ready",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a foal, a baby horse",
+      "b": "a kitten",
+      "adoes": "it stands up within an hour or two and soon walks beside its mother",
+      "bdoes": "its eyes are shut and it can only crawl",
+      "aneeds": "milk, and its mother close by",
+      "bneeds": "milk, warmth, washing and carrying"
+     },
+     {
+      "a": "a duckling",
+      "b": "a baby robin",
+      "adoes": "after a day or so it walks, swims and finds its own food",
+      "bdoes": "it has almost no feathers, its eyes are shut and it cannot leave the nest",
+      "aneeds": "a mother to follow, and warmth under her",
+      "bneeds": "warmth, and food put into its mouth"
+     },
+     {
+      "a": "a baby sea turtle",
+      "b": "a baby kangaroo",
+      "adoes": "it crawls to the sea and swims off by itself",
+      "bdoes": "it is as small as a bean and stays in the pouch for months",
+      "aneeds": "nobody; it manages alone",
+      "bneeds": "milk, warmth and the pouch"
+     }
+    ]
+   },
+   "materials": "none | a cushion or blanket as a nest",
+   "setup": "clear the floor | say: these two are brand new: {a}, and {b}",
+   "ask": "say: be {a}. what can you do already? | then: be {b}. what can you do? | then: what does each one need somebody to do for it? | answer: {a}: {adoes}; needs {aneeds} | {b}: {bdoes}; needs {bneeds} | tell what child does not know, then let child act it",
+   "watch": [
+    {
+     "see": "acts the two differently and says what each needs",
+     "means": "may see that newborns are not all equally ready",
+     "next": "ask: and a new human baby: more like which one? answer: more like {b}, since it needs a lot of care"
+    },
+    {
+     "see": "has both walk and eat alone",
+     "means": "may think that all young can manage from the start, or does not know this animal",
+     "next": "tell one fact and act it again: {bdoes}"
+    },
+    {
+     "see": "has both lie down and cry",
+     "means": "may think of a human baby",
+     "next": "tell the other fact: {adoes}"
+    },
+    {
+     "see": "likes being the baby and stays in the nest",
+     "means": "being looked after feels good",
+     "next": "you are the parent for a while; ask: what do you need now?"
+    }
+   ],
+   "safety": "clear floor, no jumping from furniture | cushion or blanket: never over a face"
+  },
+  {
+   "id": "nobody-is-there",
+   "can": "alone",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "toy": [
+      "a soft toy",
+      "a sock puppet"
+     ]
+    },
+    "rows": [
+     {
+      "baby": "a baby sea turtle, just out of its egg",
+      "before": "the mother dug a hole in the warm sand, laid her eggs and covered them",
+      "how": "it digs out, crawls to the sea and finds its own food"
+     },
+     {
+      "baby": "a tiny caterpillar, just out of its egg",
+      "before": "the butterfly looked for the right plant and laid her eggs on it",
+      "how": "it starts to eat the leaf it is sitting on"
+     },
+     {
+      "baby": "a small tadpole, just out of its egg",
+      "before": "the frog laid her eggs in the water, in soft jelly",
+      "how": "at first it holds on to the jelly or a plant and lives on food left from its egg; after some days it swims and nibbles tiny green bits; some kinds of frogs do stay and help"
+     }
+    ]
+   },
+   "materials": "{toy}",
+   "setup": "make {toy} speak | sit close together",
+   "ask": "{toy} says: oh no, here is {baby}, and nobody is there! who will feed it? | ask: what can you tell {toy}? | answer: it can manage: {how} | then: did the mother do anything for it before she left? | answer: {before} | say: that is how these animals live; nothing went wrong",
+   "watch": [
+    {
+     "see": "says it can feed itself, or that it knows how",
+     "means": "may see that some young are ready from the start",
+     "next": "ask: which animal babies could not do that?"
+    },
+    {
+     "see": "wants to take it home and feed it",
+     "means": "kind, and it is what people do",
+     "next": "say: a wild one does best where it is. what does it find there?"
+    },
+    {
+     "see": "says the mother is bad or does not love it",
+     "means": "is judging by how people live",
+     "next": "say: turtles, butterflies and most frogs do it this way; people babies need years of care, and get it from people"
+    },
+    {
+     "see": "is sad, or asks who would look after them",
+     "means": "may be thinking of own family",
+     "next": "stop the game | name the people who look after child, truly and simply"
+    },
+    {
+     "see": "does not know",
+     "means": "this is something to learn, not to guess",
+     "next": "tell it, then child tells {toy}"
+    }
+   ],
+   "safety": "skip this card if child has lately lost a parent or been parted from one | a young wild animal alone, such as a fawn, rabbit or bird: do not touch, feed or move it; a parent is often near | if it is hurt, a cat or dog has had it, or its parent lies dead near: call a wildlife rehabilitator and ask before you touch it | never touch a bat, alive or dead; after any touch call a doctor straight away, also with no bite to see | bite or scratch: wash at once with soap and running water for 15 minutes, then call a doctor straight away"
+  },
+  {
+   "id": "same-and-not-the-same",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pair": "a foal and a horse",
+      "between": "it grows taller and heavier; its color may change"
+     },
+     {
+      "pair": "a duckling and a grown duck",
+      "between": "the soft down falls out and real feathers grow; then it can fly"
+     },
+     {
+      "pair": "a cygnet, a young swan, and a grown swan",
+      "between": "gray or brown down gives way to feathers, white in most swans you see in books"
+     },
+     {
+      "pair": "a fawn and a grown deer",
+      "between": "it grows, and most fawns lose their white spots"
+     },
+     {
+      "pair": "a tadpole and a frog",
+      "between": "it grows back legs, then front legs; the tail shrinks away; it starts to breathe air with lungs"
+     }
+    ]
+   },
+   "materials": "a photo of each: {pair} | from a library book or found by you beforehand",
+   "setup": "lay the photos side by side, and name both animals",
+   "ask": "ask: what is the same on the baby and the grown one? | then: what will have to change as it grows? | then: what kind of animal will it be when it is grown? how could you know? | looking is not always enough: nobody could tell it from a tadpole; we learn it by watching one grow | what happens in between: {between} | look and tell what you both see | any true difference counts: size, color, spots, feathers, legs, tail",
+   "watch": [
+    {
+     "see": "finds something the same and something that changes",
+     "means": "may see that young ones are the same kind and need not look the same",
+     "next": "look for a baby that looks even less like its parent"
+    },
+    {
+     "see": "says only: it is smaller",
+     "means": "true, and the first thing to see",
+     "next": "ask: look at the legs and the color. are they the same?"
+    },
+    {
+     "see": "says they cannot belong together",
+     "means": "a fair idea when they look so different",
+     "next": "tell what happens in between: {between}; it is one animal all the way"
+    },
+    {
+     "see": "says: I do not look like my mom or dad",
+     "means": "true for many children",
+     "next": "say: many people do not. people in a family can look alike or not"
+    }
+   ],
+   "safety": "look at photos, not at nests or dens | a mother animal with young: keep well away, also from a dog or cat you know"
+  },
+  {
+   "id": "find-the-parent",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "pickOne",
+   "items": 8,
+   "params": {
+    "sets": [
+     {
+      "id": "tadpole",
+      "yes": [
+       "frog"
+      ],
+      "no": {
+       "fish": "goes-by-place",
+       "whale": "goes-by-place",
+       "duck": "other-animal",
+       "snail": "other-animal",
+       "worm": "other-animal"
+      }
+     },
+     {
+      "id": "duckling",
+      "yes": [
+       "duck"
+      ],
+      "no": {
+       "fish": "other-animal",
+       "frog": "other-animal",
+       "cow": "other-animal",
+       "cat": "other-animal"
+      }
+     },
+     {
+      "id": "calf",
+      "yes": [
+       "cow"
+      ],
+      "no": {
+       "dog": "other-animal",
+       "duck": "other-animal",
+       "cat": "other-animal",
+       "frog": "other-animal"
+      }
+     },
+     {
+      "id": "kitten",
+      "yes": [
+       "cat"
+      ],
+      "no": {
+       "dog": "other-animal",
+       "cow": "other-animal",
+       "duck": "other-animal",
+       "fish": "other-animal"
+      }
+     },
+     {
+      "id": "milk",
+      "yes": [
+       "cow",
+       "dog",
+       "cat",
+       "whale",
+       "camel"
+      ],
+      "no": {
+       "duck": "care-mixed-up",
+       "frog": "care-mixed-up",
+       "snail": "care-mixed-up",
+       "fish": "care-mixed-up",
+       "worm": "care-mixed-up"
+      }
+     },
+     {
+      "id": "sits-on-eggs",
+      "yes": [
+       "duck"
+      ],
+      "no": {
+       "frog": "care-mixed-up",
+       "dog": "care-mixed-up",
+       "cow": "care-mixed-up",
+       "snail": "care-mixed-up",
+       "whale": "care-mixed-up"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "acting out how a tadpole or caterpillar changes": "covered by growth-and-change",
+  "matching children to their own parents by looks": "hurts some children and shows nothing about the skill",
+  "why brothers and sisters differ": "later",
+  "chicks that die or push others out": "true of cowbirds and others; answer simply if child asks",
+  "a list of baby names to learn": "names help talk, and the screen game uses four; the idea matters more"
+ },
+ "lines": {
+  "tadpole": "a tadpole is growing up | which animal will it be?",
+  "tadpole.why": "a tadpole grows into a frog or a toad",
+  "duckling": "which animal has ducklings?",
+  "duckling.why": "a duck has ducklings",
+  "calf": "which of these has a calf?",
+  "calf.why": "a young cow is called a calf",
+  "kitten": "which of these has kittens?",
+  "kitten.why": "a cat has kittens",
+  "milk": "which one feeds its babies milk from its body?",
+  "milk.why": "cows, dogs, cats, camels and whales feed their babies milk",
+  "sits-on-eggs": "which one sits on its eggs to keep them warm?",
+  "sits-on-eggs.why": "a mother duck sits on her eggs and keeps them warm"
+ }
+}

@@ -1,0 +1,659 @@
+{
+ "topic": "family-structures",
+ "understand": {
+  "many": "families are made up in many ways: one parent, two parents, two mothers, two fathers, stepparents, grandparents or other relatives, foster parents, adoptive parents; with children or without; in one home or in several",
+  "not": "the same last name, the same looks, blood or one house do not decide who is family",
+  "change": "a family can change: people are born, die, move out, move in",
+  "care": "families are where people should be looked after; not every family manages it all the time, and when somebody is hurt it is right to tell and to get help",
+  "words": "words such as cousin, stepparent and foster parent say how people are tied to each other; families may use their own names",
+  "respect": "nobody has to explain their family; you may ask kindly, and the other one may say no"
+ },
+ "can": {
+  "care": {
+   "claim": "recognize",
+   "does": "tells what people do for each other from facts about names, looks and houses"
+  },
+  "word": {
+   "claim": "recognize",
+   "does": "knows words for people in a family"
+  },
+  "story": {
+   "claim": "recognize",
+   "does": "finds out who does what from the text, not from habit"
+  },
+  "form": {
+   "claim": "transfer",
+   "does": "mends a form or a letter so that it fits every family"
+  },
+  "reply": {
+   "claim": "explain",
+   "does": "answers a wrong claim about families kindly and with a reason"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "makes a family picture, real or made up"
+  }
+ },
+ "errors": {
+  "house-or-blood-is-care": {
+   "looks": "takes a shared house, name or look for looking after each other",
+   "suggests": "children often define family by who lives there and by blood",
+   "next": "ask: what does somebody do here?"
+  },
+  "care-not-seen": {
+   "looks": "does not see something people do as looking after",
+   "suggests": "may look for hugs and big words",
+   "next": "ask: who is better off because of it?"
+  },
+  "goes-by-habit": {
+   "looks": "names the person who often does it in stories, not the one in this text",
+   "suggests": "may be answering from habit",
+   "next": "ask: which words tell who did it?"
+  },
+  "must-be-one-kind": {
+   "looks": "thinks that something must be missing or wrong in a family",
+   "suggests": "may know one kind best",
+   "next": "ask: what does the text say about how they manage?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a close neighbor of the right answer",
+   "suggests": "may be settling on the first one that seems to fit",
+   "next": "read all three, then try each one before choosing"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer the clue does not fit",
+   "suggests": "may be new, or a guess",
+   "next": "read the clue again and say in own words what it tells"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-people-do",
+   "can": "care",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "cares",
+    "groups": {
+     "c": "how they look after each other",
+     "w": "only who or where they are"
+    },
+    "items": [
+     {
+      "t": "Grandpa cooks when Mom works late.",
+      "g": "c"
+     },
+     {
+      "t": "His stepdad practices spelling with him.",
+      "g": "c"
+     },
+     {
+      "t": "Her two dads take turns when the baby cries.",
+      "g": "c"
+     },
+     {
+      "t": "The big sister ties her brother’s shoes.",
+      "g": "c",
+      "e": {
+       "w": "care-not-seen"
+      }
+     },
+     {
+      "t": "Aunt May phones every night to ask how he is.",
+      "g": "c",
+      "e": {
+       "w": "care-not-seen"
+      }
+     },
+     {
+      "t": "Their foster mom keeps a light on for them.",
+      "g": "c",
+      "e": {
+       "w": "care-not-seen"
+      }
+     },
+     {
+      "t": "The grandchildren carry the wood for Grandma.",
+      "g": "c",
+      "e": {
+       "w": "care-not-seen"
+      }
+     },
+     {
+      "t": "They all have the same last name.",
+      "g": "w",
+      "e": {
+       "c": "house-or-blood-is-care"
+      }
+     },
+     {
+      "t": "They all have curly hair.",
+      "g": "w",
+      "e": {
+       "c": "house-or-blood-is-care"
+      }
+     },
+     {
+      "t": "The two brothers live in one house.",
+      "g": "w",
+      "e": {
+       "c": "house-or-blood-is-care"
+      }
+     },
+     {
+      "t": "He has five cousins.",
+      "g": "w",
+      "e": {
+       "c": "house-or-blood-is-care"
+      }
+     },
+     {
+      "t": "She is his sister by blood.",
+      "g": "w",
+      "e": {
+       "c": "house-or-blood-is-care"
+      }
+     },
+     {
+      "t": "There are seven people in this family.",
+      "g": "w",
+      "e": {
+       "c": "house-or-blood-is-care"
+      }
+     },
+     {
+      "t": "Their home is on the third floor.",
+      "g": "w",
+      "e": {
+       "c": "house-or-blood-is-care"
+      }
+     },
+     {
+      "t": "When he is sad, his brother sits down beside him.",
+      "g": "c",
+      "e": {
+       "w": "care-not-seen"
+      }
+     },
+     {
+      "t": "Her uncle waits with her until the bus comes.",
+      "g": "c",
+      "e": {
+       "w": "care-not-seen"
+      }
+     },
+     {
+      "t": "His foster dad asks how his day was.",
+      "g": "c",
+      "e": {
+       "w": "care-not-seen"
+      }
+     },
+     {
+      "t": "She laughs just like her aunt.",
+      "g": "w",
+      "e": {
+       "c": "house-or-blood-is-care"
+      }
+     },
+     {
+      "t": "All of them were born in May.",
+      "g": "w",
+      "e": {
+       "c": "house-or-blood-is-care"
+      }
+     },
+     {
+      "t": "Father and son have the same shoe size.",
+      "g": "w",
+      "e": {
+       "c": "house-or-blood-is-care"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-words",
+   "can": "word",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "word",
+    "pairs": [
+     {
+      "q": "a sister of one of your parents",
+      "a": "aunt",
+      "near": [
+       "cousin"
+      ]
+     },
+     {
+      "q": "a brother of one of your parents",
+      "a": "uncle",
+      "near": [
+       "cousin"
+      ]
+     },
+     {
+      "q": "a child of your aunt or uncle",
+      "a": "cousin",
+      "near": [
+       "nephew"
+      ],
+      "w": "cousin"
+     },
+     {
+      "q": "a son of your brother or sister",
+      "a": "nephew",
+      "near": [
+       "cousin"
+      ],
+      "w": "nephew"
+     },
+     {
+      "q": "the mother of one of your parents",
+      "a": "grandmother",
+      "near": [
+       "aunt"
+      ]
+     },
+     {
+      "q": "somebody who joins your family by marrying your mother or father",
+      "a": "stepparent",
+      "near": [
+       "foster parent",
+       "adoptive parent"
+      ],
+      "w": "step"
+     },
+     {
+      "q": "somebody who gives you a home for a time, when yours cannot",
+      "a": "foster parent",
+      "near": [
+       "adoptive parent",
+       "stepparent"
+      ],
+      "w": "foster"
+     },
+     {
+      "q": "somebody who takes you as their own child by law, for good",
+      "a": "adoptive parent",
+      "near": [
+       "foster parent",
+       "stepparent"
+      ],
+      "w": "adopt"
+     },
+     {
+      "q": "a boy with the same mother as you but another father",
+      "a": "half brother",
+      "near": [
+       "cousin"
+      ],
+      "w": "half"
+     },
+     {
+      "q": "a daughter of your brother or sister",
+      "a": "niece",
+      "near": [
+       "cousin",
+       "aunt"
+      ],
+      "w": "niece"
+     },
+     {
+      "q": "the father of one of your parents",
+      "a": "grandfather",
+      "near": [
+       "uncle",
+       "great-grandmother"
+      ],
+      "w": "grandfather"
+     },
+     {
+      "q": "the mother of your grandmother or grandfather",
+      "a": "great-grandmother",
+      "near": [
+       "grandmother",
+       "aunt"
+      ],
+      "w": "great"
+     },
+     {
+      "q": "a boy who joins your family when his parent marries yours",
+      "a": "stepbrother",
+      "near": [
+       "half brother",
+       "cousin"
+      ],
+      "w": "stepbrother"
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-did-it",
+   "can": "story",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "who",
+    "items": [
+     {
+      "id": "soup",
+      "show": "Ola lives with her two grandfathers. When she was ill, Grandpa Per made soup. Grandpa Jim read to her until she slept.",
+      "a": "Grandpa Per",
+      "no": {
+       "her mother": "goes-by-habit",
+       "Grandpa Jim": "care-not-seen"
+      }
+     },
+     {
+      "id": "bike",
+      "show": "The chain came off Ben’s bike. Dad held the lamp. Mom turned the bike over and put the chain back on.",
+      "a": "Mom",
+      "no": {
+       "Dad": "goes-by-habit",
+       "Ben": "care-not-seen"
+      }
+     },
+     {
+      "id": "two-homes",
+      "show": "Lia is with her mom on school days and with her dad on weekends. Her toothbrush is in both homes. So is her cat, who travels in a basket.",
+      "a": "Lia has two homes.",
+      "no": {
+       "Lia has no real home.": "must-be-one-kind",
+       "Lia sees only her mom.": "goes-by-habit"
+      }
+     },
+     {
+      "id": "three",
+      "show": "It is just Dad, Noor and little Sami. On Saturdays they wash the clothes. Noor sorts, Dad carries, and Sami finds the lost socks.",
+      "a": "Each of them has a job.",
+      "no": {
+       "They cannot manage alone.": "must-be-one-kind",
+       "Their mother does the wash.": "goes-by-habit"
+      }
+     },
+     {
+      "id": "foster",
+      "show": "Tariq has been with his foster parents since spring. They learned to cook his favorite rice. Every Sunday he phones his mother.",
+      "a": "More than one home cares for him.",
+      "no": {
+       "He has forgotten his mother and never calls.": "must-be-one-kind",
+       "His mother cooks his rice every day.": "goes-by-habit"
+      }
+     },
+     {
+      "id": "couple",
+      "show": "Ruth and Sam have no children. They have each other, an old dog, and dinner with Sam’s sister on Fridays.",
+      "a": "They are a family of two and a dog.",
+      "no": {
+       "They are not a family without any children.": "must-be-one-kind",
+       "Their children visit on Fridays.": "goes-by-habit"
+      }
+     },
+     {
+      "id": "hair",
+      "show": "Both of Kofi’s moms were busy. So his big brother cut his hair. It came out a little crooked, and Kofi loved it.",
+      "a": "his brother",
+      "no": {
+       "one of his moms": "goes-by-habit",
+       "his dad": "must-be-one-kind"
+      }
+     },
+     {
+      "id": "night",
+      "show": "Grandma works at night. In the morning, when she comes home, Eva makes her tea, and Grandma makes Eva’s breakfast.",
+      "a": "They look after each other.",
+      "no": {
+       "Only Grandma looks after Eva.": "goes-by-habit",
+       "Nobody looks after Eva.": "must-be-one-kind"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-the-form",
+   "can": "form",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "form": "School form: Name of mother ____ Name of father ____",
+      "who": "a child with two dads, with one parent, with grandparents, with foster parents",
+      "fix": "Grown-ups who look after you: ____ (as many lines as you need)"
+     },
+     {
+      "form": "Invitation: Dear moms and dads, come and see our play!",
+      "who": "a child who comes with an aunt, a grandfather, a big sister or a neighbor",
+      "fix": "Dear families and friends"
+     },
+     {
+      "form": "Worksheet: This is my family in our house. Below: one house with a mother, a father and two children to color.",
+      "who": "a child with two homes, in an apartment, or with more or fewer people",
+      "fix": "Draw the people who belong to you, and where you live, if you like. An empty box."
+     },
+     {
+      "form": "Family tree: two parents, four grandparents, all boxes must be filled.",
+      "who": "a child who is adopted, has stepparents, or does not know somebody",
+      "fix": "boxes you can add or leave empty, with your own words under them"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write it out: {form}",
+   "ask": "ask: who could not fill this in, or would feel left out? | for example: {who} | child changes it so that everybody can use it | then test it with three made-up families | one way: {fix} | ask: where have you seen something like this?",
+   "watch": [
+    {
+     "see": "finds a wording that needs no special case",
+     "means": "may see the form from other places than their own",
+     "next": "offer it to somebody who really makes such forms"
+    },
+    {
+     "see": "adds one more box for one more kind",
+     "means": "a good first step",
+     "next": "test it with the next family: does it fit now?"
+    },
+    {
+     "see": "says: they can just leave it empty",
+     "means": "one way; ask what it feels like",
+     "next": "ask: which would you rather get, that one or a new one?"
+    },
+    {
+     "see": "starts to tell about own family",
+     "means": "their choice",
+     "next": "listen; ask nothing that child did not bring up"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-would-you-say",
+   "can": "reply",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "You are adopted, so she is not your real mom.",
+      "view": "she is: adoptive parents are parents, by law and in daily life; somebody may also have birth parents they think of"
+     },
+     {
+      "claim": "You live in two houses, so you have no real home.",
+      "view": "one can have two homes; home is not a count of houses"
+     },
+     {
+      "claim": "Every family is different, and that is fine.",
+      "view": "right; what counts is that people are safe and looked after"
+     },
+     {
+      "claim": "You and your brother have different skin, so you cannot be brothers.",
+      "view": "they can: people in one family can look very different, and looks do not decide it"
+     },
+     {
+      "claim": "He has only a dad. Something is missing.",
+      "view": "not so: a family with one parent is a whole family; he may miss somebody, or not; that is his to say"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: on the playground somebody said: {claim}",
+   "ask": "ask: is that right? what could one say, kindly and clearly? | one view: {view} | play it: you say the sentence, child answers | then ask: what could a friend who stands beside them do?",
+   "watch": [
+    {
+     "see": "answers with a reason and without being mean",
+     "means": "may be able to use it for real",
+     "next": "swap parts"
+    },
+    {
+     "see": "agrees with the wrong claim",
+     "means": "may have heard it often",
+     "next": "tell of a real or a storybook family that shows the opposite"
+    },
+    {
+     "see": "goes against every claim",
+     "means": "one of them is right; they are mixed",
+     "next": "ask: is there anything true in it?"
+    },
+    {
+     "see": "is quiet or upset",
+     "means": "it may be close to home",
+     "next": "stop, and say: you do not have to explain your family to anybody"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-family-picture",
+   "can": "own",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "way": [
+      "at breakfast",
+      "on a rainy afternoon",
+      "on the way somewhere",
+      "at a party"
+     ]
+    }
+   },
+   "materials": "paper, pencils; or clay, buttons, cut paper",
+   "setup": "say: make a picture of a family {way}. it can be yours, a part of yours, or one you make up; you need not tell me which",
+   "ask": "child makes it | you make one too | if child wants to tell, ask: what are they doing for each other?",
+   "watch": [
+    {
+     "see": "makes up a family",
+     "means": "as good as any other",
+     "next": "ask what they are called, if child likes"
+    },
+    {
+     "see": "puts in a pet, a friend, or somebody who is far away or has died",
+     "means": "they count for child",
+     "next": "say: I see they belong here"
+    },
+    {
+     "see": "leaves somebody out",
+     "means": "can mean nothing at all, such as no room on the paper",
+     "next": "do not ask about it"
+    },
+    {
+     "see": "does not want to",
+     "means": "nobody has to",
+     "next": "offer the made-up one, or leave it"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "buttons are a choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "who is in your family, as a question": "private; child may tell or not",
+  "which family is normal": "there is no one right kind",
+  "caring family as the test of a real one": "would tell a badly treated child that they have no family; care is what families owe, and help is what to look for when it is missing"
+ },
+ "sources": [
+  "https://census.gov/newsroom/press-releases/2022/living-arrangements-of-chldren.html",
+  "https://eric.ed.gov/?id=ED140980",
+  "https://informahealthcare.com/doi/abs/10.1080/00221325.1990.9914642 (summary only)"
+ ],
+ "lines": {
+  "cares": "does this tell how people in a family look after each other, or only who or where they are?",
+  "cares.c": "somebody does something for somebody else; looking after each other is something people do",
+  "cares.w": "it tells who they are, what they are like or where they live; it does not tell yet what they do for each other",
+  "word": "which word fits?",
+  "word.why": "the clue tells how the two are tied to each other",
+  "who.soup": "who made the soup?",
+  "who.soup.why": "the text says that Grandpa Per made it; a mother is not named",
+  "who.bike": "who mended the bike?",
+  "who.bike.why": "Dad held the lamp; Mom put the chain back",
+  "who.two-homes": "which is true?",
+  "who.two-homes.why": "she lives with one parent on some days and with the other on the rest",
+  "who.three": "what does the text say about them?",
+  "who.three.why": "sorting, carrying and finding socks: three people, three jobs",
+  "who.foster": "which is true?",
+  "who.foster.why": "his foster parents cook for him, and he keeps in touch with his mother",
+  "who.couple": "which is true?",
+  "who.couple.why": "a family does not need children; it is Sam’s sister who comes on Fridays",
+  "who.hair": "who cut his hair?",
+  "who.hair.why": "the text says that his big brother did it",
+  "who.night": "who looks after whom?",
+  "who.night.why": "each does something for the other",
+  "word.niece": "the daughter of a brother or sister is a niece; a son is a nephew",
+  "word.grandfather": "the father of a parent is a grandfather",
+  "word.great": "one step further back than a grandmother: great-grandmother",
+  "word.stepbrother": "a stepbrother has other parents than you; a half brother shares one parent with you",
+  "word.half": "one parent the same: half brother; no parent the same, but the parents married: stepbrother",
+  "word.step": "a stepparent comes in by marrying a parent",
+  "word.foster": "for a time: foster; for good and by law: adoptive",
+  "word.adopt": "by law and for good: adoptive; for a time: foster",
+  "word.cousin": "a child of an aunt or uncle is a cousin; a child of a brother or sister is a niece or nephew",
+  "word.nephew": "a son of a brother or sister is a nephew"
+ }
+}

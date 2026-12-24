@@ -20,59 +20,71 @@ status: validated
 # Copy, Paste, and Drag-Drop Operations
 
 ## Core Idea
-Copy (Ctrl+C), cut (Ctrl+X), and paste (Ctrl+V) are fundamental operations for moving content between programs and locations. Drag-and-drop is an alternative visual method for moving files and content. Understanding when to use each method improves your efficiency and prevents accidental data loss.
+Copy, cut and paste carry text, pictures and files from one place to another. On Windows and a Chromebook hold Ctrl with C, X or V; on a Mac hold Command with C, X or V. On a phone or tablet, hold a finger on the text and choose from the small menu. Drag-and-drop is an alternative visual method for moving files and content. Understanding when to use each method improves your efficiency and prevents accidental data loss.
 
 ## How It's Best Learned
-Practice copying text from a website and pasting it into a document. Then try cutting a file and pasting it in a different folder. Finally, try dragging a file instead to compare.
+Start on a practice page with the words sun and moon. Copy sun and paste it twice. Then copy moon and paste, and see that only the last one comes. Cut a word and paste it at once. Then lose one on purpose: cut sun, copy moon, and bring sun back with Undo.
+
+Next try files. Make a practice file and two empty folders on the desktop, on a Chromebook in the Files app. Put the file into one folder. Copy it into the other and look in both. Erase the copy, then move the file and look in both. On Windows and a Chromebook cut with Ctrl and X and paste with Ctrl and V. On a Mac press Command and C, then Option, Command and V.
+
+Then drag the file with the mouse, and look at the small sign beside the pointer before you let go.
+
+For anything you must not lose, copy it, open the copy, and only then erase the old one.
+
+If a file is not where you thought, undo at once with Ctrl and Z on Windows, Command and Z on a Mac. On a Chromebook, look in both folders and pull it back.
 
 ## Common Misconceptions
-- Cut and copy are the same (cut removes the original, copy leaves it). - Dragging always moves files (it depends on whether you're on the same drive). - You can only paste what you just copied (the clipboard holds only the most recent item).
+- "Copy and cut are the same." Copy leaves the old one, cut takes it away.
+- "Copying shows something." It does not. Paste to see it.
+- "The clipboard collects things." Plain paste gives the last one. Some computers can show a history, on Windows with the Windows key and V, if it is turned on.
+- "Dragging always moves." Inside one drive it moves; to another drive it copies.
+- "A cut text that I lost is gone for good." Undo brings it back, as long as the page is still open.
 
 ## Questions
 
 ```yaml
-- question: "You cut a paragraph from a document, then copy a different sentence before pasting. What happened to the cut paragraph?"
+- question: "You cut a paragraph, then copy another sentence before pasting. You press paste. What happens, and how do you get the paragraph back?"
   type: multiple-choice
   options:
-    - "It is still available — the clipboard stores both the cut and the copied items"
-    - "It is gone — the new copy overwrote the clipboard, and the paragraph no longer exists in the document or the clipboard"
-    - "It was automatically pasted at the original location when you copied the new sentence"
-    - "It is recoverable from the Recycle Bin"
+    - "Both are pasted, one after the other"
+    - "Only the sentence is pasted; undo brings the paragraph back"
+    - "Only the paragraph is pasted; the sentence is lost"
+    - "Nothing is pasted; the paragraph is in the recycle bin"
   answer: 1
-  explanation: "The clipboard holds only the most recent item. When you cut a paragraph, it exists only in the clipboard — it has been removed from the document. Copying a new sentence replaces the clipboard contents, so the cut paragraph is permanently gone from both locations. This is the most dangerous sequence in clipboard operations: cut → copy → paste loses the cut content. The safe habit is cut → paste immediately, with nothing in between."
+  explanation: "Plain paste gives the last thing you cut or copied, here the sentence. The paragraph is no longer in the page, but the page remembers its last steps, so undo until it is back. Do it soon and before you close the page. If a clipboard history was turned on, it may be there too. It is safest to paste right after cutting."
 
 - question: "You drag a file from your C: drive to an external USB drive. By default, what happens to the original file?"
   type: multiple-choice
   options:
-    - "It is moved — drag-and-drop always moves files to prevent accidental duplication"
-    - "It is deleted — dragging to external media archives the file"
-    - "It remains in place — dragging between different drives copies by default, leaving the original"
-    - "It is compressed and transferred to save space"
+    - "It moves, since dragging always moves files"
+    - "It is erased once the copy has been checked"
+    - "It stays; dragging to another drive makes a copy"
+    - "It is made smaller and then moved to the drive"
   answer: 2
-  explanation: "Drag-and-drop behavior depends on whether you are dragging within the same drive or across different drives. Dragging within one drive performs a move (equivalent to cut-paste). Dragging between different drives performs a copy by default — the original stays and a duplicate appears at the destination. This surprises many users who expect their file to have moved. You can override this: hold Shift while dragging to force a move across drives, or Ctrl to force a copy within the same drive."
+  explanation: "Inside one drive dragging moves; to another drive it copies. On Windows hold Shift to move or Ctrl to copy. A Mac does the same without keys, and there Command moves to another drive and Option copies. Look in both places afterwards."
 
 - question: "Pressing Ctrl+C immediately creates a visible duplicate of the selected content on screen."
   type: true-false
   answer: false
   explanation: "Ctrl+C places the selected content into the clipboard — an invisible, temporary memory area — but creates no visible copy anywhere on screen. The content appears to be unchanged; the copy exists only in this hidden intermediate storage. Ctrl+V then retrieves the clipboard contents and inserts them at the cursor location. Understanding this invisible intermediate step is the core mental model for all copy-paste operations."
 
-- question: "Cutting content and then immediately pasting it (without doing anything else in between) is a safe operation that will not result in data loss."
+- question: "Pasting right after cutting is safer than doing other things in between."
   type: true-false
   answer: true
-  explanation: "The risk in cut operations comes from interrupting the cut→paste sequence — specifically, copying or cutting something else before pasting, which overwrites the clipboard. If you cut and then immediately paste without any intervening copy or cut operation, the content transfers safely. The safe habit is simply: cut, then paste immediately."
+  explanation: "After cutting, the text is only on the clipboard, and the next copy or cut takes its place. So paste at once. If it did get lost, undo."
 
 - question: "Why does pasting the same text sometimes produce different results depending on which program you paste into?"
   type: short-answer
   answer: "When you copy text, the clipboard stores not just the characters but also the rich formatting — fonts, colors, size, and other styling embedded in the original source. Different programs interpret clipboard contents differently: a plain text editor strips all formatting and accepts only characters; a word processor may preserve the full rich formatting; a terminal may include or misinterpret hidden formatting characters. This context-sensitivity is why copying code from a website into a document can introduce invisible formatting characters that cause errors."
-  explanation: "This is the context-sensitivity of paste: the clipboard stores a rich representation, but each receiving application decides how much of that representation to accept. Most programs offer 'Paste Special' or 'Paste and Match Formatting' (often Ctrl+Shift+V) to force plain-text paste and discard formatting — useful when you want the text but not the styling from the original source."
+  explanation: "This is the context-sensitivity of paste: the clipboard stores a rich representation, but each receiving application decides how much of that representation to accept. Many programs have a paste without formatting in the menu (often Ctrl, Shift and V, on a Mac Option, Shift, Command and V), which takes only the letters — useful when you want the text but not the styling from the original source."
 ```
 
 ## Explainer
 
-When you press Ctrl+C to copy something, the computer doesn't make a visual copy on screen — it places the content into a temporary, invisible storage area in memory called the **clipboard**. The clipboard persists until you replace it by copying or cutting something else, or until you shut down. Ctrl+V (paste) retrieves whatever is currently in the clipboard and inserts it wherever your cursor is. This invisible intermediate step is the core mental model: copy/cut moves content *into* the clipboard; paste moves it *out*.
+Copying puts the content in a place you do not see, the **clipboard**. Nothing changes on the screen. It stays there until you copy or cut something else, or the computer is turned off, and you can paste it as often as you like. Hold Ctrl on Windows and a Chromebook, Command on a Mac. Some computers can also show the last things you copied: the Windows key and V on Windows, Launcher or Search and V on a Chromebook. This may have to be turned on. Do not leave passwords on the clipboard of a computer you share.
 
-**Copy** (Ctrl+C) and **cut** (Ctrl+X) differ in one critical way. Copy leaves the original in place and puts a duplicate in the clipboard. Cut removes the original and puts it in the clipboard — the content now exists only in the clipboard, nowhere else, until you paste. This is why the sequence cut → copy something else → paste is a data loss risk: the new copy overwrites the clipboard, and the cut content is gone from both its original location and the clipboard. The safe habit for cut operations is cut, then paste immediately without doing anything else in between.
+**Copy** leaves the original, and **cut** takes it away. Cut text is only on the clipboard until you paste it. If you copy something else first, plain paste will not bring it back, but Undo will, while the page is open. A cut file on Windows only turns pale and leaves its folder when you paste it. On a Mac you copy the file and move it with Option, Command and V. A good habit is to paste right after cutting.
 
-Pasting is context-sensitive in a way that often surprises new users. When you copy text from a webpage, you capture **rich text** — text with fonts, colors, and formatting embedded. When you paste into a plain text editor or a terminal, only the characters transfer, stripped of all formatting. When you paste into a word processor, you may get the full formatted version. If you want to paste plain text and discard formatting, most programs offer "Paste Special" or "Paste and Match Formatting," often accessible with Ctrl+Shift+V or through a right-click menu. This also explains why copy-pasting code from the web into a document can go wrong: hidden formatting characters sometimes come along for the ride.
+Text from a web page can bring its size, color and type along. A plain text program keeps only the letters, while a writing program may keep the look. To leave the look behind, choose paste without formatting in the menu, or press Ctrl, Shift and V in many programs, on a Mac Option, Shift, Command and V. When you copy words from somebody else, write down where they come from.
 
-**Drag-and-drop** is an alternative to cut-paste for visual, spatial tasks — moving files between folders, rearranging items in a list. The behavior of drag-and-drop depends on where you're dragging *to*. Dragging a file between two locations **on the same drive** performs a move by default (equivalent to cut-paste — the original is removed). Dragging between **different drives** performs a copy by default (the original stays, a duplicate appears at the destination). You can override this: hold Ctrl while dragging to force a copy, or Shift to force a move, regardless of drives. This distinction is the source of many "I thought I moved it" moments — the file you expected to move is still in the original location because you dragged across drives without realizing it.
+To **drag and drop**, hold the button down, pull the thing to its new place and let go. Inside the same drive this moves a file. To another drive, such as a USB drive, it makes a copy. On Windows, holding Ctrl copies and Shift moves. On a Mac, Option copies and Command moves to another drive. A small sign beside the pointer shows what will happen, so look before you let go, then look in both places. Before you pull a USB drive out, wait until the copying has ended and choose Eject. On a touchscreen, hold a finger on the thing first.

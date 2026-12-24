@@ -1,0 +1,636 @@
+{
+ "topic": "solids-liquids-gases",
+ "understand": {
+  "solid": "a solid keeps its own shape until something bends, breaks or squashes it; soft things count",
+  "grains": "sand, salt and sugar pour, but each grain is a small solid; they stay in a heap",
+  "liquid": "a liquid flows and takes the shape of what holds it; the amount stays the same; thick ones flow slowly",
+  "gas": "a gas spreads out to fill the space it is in, and can be squeezed into much less room",
+  "air": "air is something: it takes up room and has weight",
+  "hard": "some things are mixtures or lie between: foam, toothpaste, jelly"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "sorts things that fool a quick look into solid, liquid and gas"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "uses shape, amount and room to explain what happens"
+  },
+  "air": {
+   "claim": "explain",
+   "does": "shows that air takes up room"
+  },
+  "heap": {
+   "claim": "explain",
+   "does": "says how a heap of grains is like a liquid and how it is not"
+  },
+  "argue": {
+   "claim": "transfer",
+   "does": "uses the tests on something hard to place"
+  }
+ },
+ "errors": {
+  "pours-means-liquid": {
+   "looks": "calls grains or powder a liquid",
+   "suggests": "it pours, and that is the best-known sign of a liquid",
+   "next": "tip some salt on a plate: does it lie flat like water, or stay in a heap? look at one grain"
+  },
+  "wrong-group": {
+   "looks": "puts it in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "ask: what made you choose that one?"
+  },
+  "soft-means-not-solid": {
+   "looks": "says a soft or thin thing is not a solid",
+   "suggests": "many people think a solid must be hard",
+   "next": "let go of it: does it keep a shape of its own, or run flat?"
+  },
+  "thick-means-solid": {
+   "looks": "calls a thick liquid a solid",
+   "suggests": "slow flow is hard to see",
+   "next": "tip the jar and wait: does it level out?"
+  },
+  "mixes-gas-and-liquid": {
+   "looks": "mixes up a gas and a liquid",
+   "suggests": "both flow, and one often sits inside the other",
+   "next": "ask: would it stay in an open cup, or spread through the room?"
+  },
+  "air-is-nothing": {
+   "looks": "treats air or gas as nothing, or as having no weight",
+   "suggests": "it cannot be seen",
+   "next": "push an open cup upside down into water: what keeps the water out?"
+  },
+  "liquid-means-wet": {
+   "looks": "decides by dry or wet",
+   "suggests": "water is the liquid people know best",
+   "next": "ask: does each bit keep its own shape?"
+  },
+  "shape-or-amount": {
+   "looks": "mixes up the shape or height of a liquid with how much there is",
+   "suggests": "a tall glass looks like more",
+   "next": "pour it back: is it the same as before?"
+  },
+  "which-can-be-squeezed": {
+   "looks": "picks a solid or a liquid as the one that is easy to squeeze into less room",
+   "suggests": "water moves out of the way, so it may seem to give in",
+   "next": "press a closed bottle full of air, then one full of water to the brim"
+  }
+ },
+ "lines": {
+  "state": "what is it: a solid, a liquid or a gas?",
+  "state.s": "a solid: it keeps a shape of its own until something bends, breaks or squashes it",
+  "state.l": "a liquid: it flows, and takes the shape of what holds it",
+  "state.g": "a gas: it spreads out through all the room it has",
+  "state.grains": "many small solids: every grain keeps its own shape, and together they stay in a heap",
+  "state.springs": "a solid: it gives when you pull it, and goes back to its own shape",
+  "state.empty": "the bottle is full of air, and air is a gas",
+  "state.bubble": "a gas, carbon dioxide; the drink around the bubbles is the liquid",
+  "state.wind": "wind is air on the move, and air is a gas",
+  "state.ball": "air fills it, and air is a gas",
+  "matter-why.sand": "what shows that Tim is wrong?",
+  "matter-why.sand.why": "pouring is not the test and neither is dry or wet; every grain keeps its own shape, so sand is many small solids",
+  "matter-why.bottle": "why?",
+  "matter-why.bottle.why": "the bottle is full of air, and air takes up room; tip it, the air bubbles out and water goes in",
+  "matter-why.honey": "what is it?",
+  "matter-why.honey.why": "it flows and takes the shape of the jar; slow or fast does not matter",
+  "matter-why.juice": "what stays the same?",
+  "matter-why.juice.why": "the juice takes the shape of the bowl and stands lower, but nothing was added or taken",
+  "matter-why.sweater": "what is the wool?",
+  "matter-why.sweater.why": "a solid need not be hard; wool threads keep their shape and do not run flat; the squashing pushes out the air between them",
+  "matter-why.ball": "what does the scale show now?",
+  "matter-why.ball.why": "air is stuff and has weight; more air in the ball weighs a little more",
+  "matter-why.orange": "what has happened?",
+  "matter-why.orange.why": "tiny bits of the orange went into the air as a gas and spread through the room to your nose",
+  "matter-why.three-tubes": "in which one can you push the rod in a long way?",
+  "matter-why.three-tubes.why": "a gas can be squeezed into much less room; water and wood hardly at all",
+  "matter-why.salt": "what do you see that shows it is a solid?",
+  "matter-why.salt.why": "every bit of salt is a small solid with its own corners, though the heap pours",
+  "matter-why.marbles": "does this make marbles a liquid?",
+  "matter-why.marbles.why": "many small solids can run and spread; each one keeps its shape",
+  "matter-why.oil": "what is cooking oil?",
+  "matter-why.oil.why": "it flows and takes the shape of its bottle",
+  "matter-why.foil": "what is foil?",
+  "matter-why.foil.why": "it keeps the shape you gave it and does not run",
+  "matter-why.tire": "what makes it hard?",
+  "matter-why.tire.why": "much air is pushed into little room, and it presses outward on all sides",
+  "matter-why.milk": "how much milk is on the table?",
+  "matter-why.milk.why": "its shape has changed and its amount has not",
+  "matter-why.helium": "where is the helium now?",
+  "matter-why.helium.why": "helium is a gas; it spreads through all the room it has"
+ },
+ "tasks": [
+  {
+   "id": "solid-liquid-or-gas",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "state",
+    "groups": {
+     "s": "solid",
+     "l": "liquid",
+     "g": "gas"
+    },
+    "items": [
+     {
+      "t": "One grain of sand",
+      "g": "s",
+      "e": {
+       "l": "pours-means-liquid"
+      }
+     },
+     {
+      "t": "Dry sugar in a bowl",
+      "g": "s",
+      "e": {
+       "l": "pours-means-liquid"
+      },
+      "w": "grains"
+     },
+     {
+      "t": "A sheet of paper",
+      "g": "s",
+      "e": {
+       "g": "soft-means-not-solid",
+       "l": "soft-means-not-solid"
+      }
+     },
+     {
+      "t": "A wool sweater",
+      "g": "s",
+      "e": {
+       "g": "soft-means-not-solid",
+       "l": "soft-means-not-solid"
+      }
+     },
+     {
+      "t": "Aluminum foil",
+      "g": "s",
+      "e": {
+       "g": "soft-means-not-solid",
+       "l": "soft-means-not-solid"
+      }
+     },
+     {
+      "t": "A rubber band",
+      "g": "s",
+      "e": {
+       "g": "soft-means-not-solid",
+       "l": "soft-means-not-solid"
+      },
+      "w": "springs"
+     },
+     {
+      "t": "Runny honey",
+      "g": "l",
+      "e": {
+       "s": "thick-means-solid",
+       "g": "mixes-gas-and-liquid"
+      }
+     },
+     {
+      "t": "Cooking oil",
+      "g": "l",
+      "e": {
+       "s": "thick-means-solid",
+       "g": "mixes-gas-and-liquid"
+      }
+     },
+     {
+      "t": "Milk",
+      "g": "l",
+      "e": {
+       "g": "mixes-gas-and-liquid"
+      }
+     },
+     {
+      "t": "Maple syrup",
+      "g": "l",
+      "e": {
+       "s": "thick-means-solid",
+       "g": "mixes-gas-and-liquid"
+      }
+     },
+     {
+      "t": "Vinegar",
+      "g": "l",
+      "e": {
+       "g": "mixes-gas-and-liquid"
+      }
+     },
+     {
+      "t": "Rain",
+      "g": "l",
+      "e": {
+       "g": "mixes-gas-and-liquid"
+      }
+     },
+     {
+      "t": "The air in a bike tire",
+      "g": "g",
+      "e": {
+       "l": "mixes-gas-and-liquid",
+       "s": "air-is-nothing"
+      }
+     },
+     {
+      "t": "The helium in a balloon",
+      "g": "g",
+      "e": {
+       "l": "mixes-gas-and-liquid"
+      }
+     },
+     {
+      "t": "What is inside an \"empty\" bottle",
+      "g": "g",
+      "e": {
+       "l": "air-is-nothing",
+       "s": "air-is-nothing"
+      },
+      "w": "empty"
+     },
+     {
+      "t": "What is inside the bubbles in soda",
+      "g": "g",
+      "e": {
+       "l": "mixes-gas-and-liquid"
+      },
+      "w": "bubble"
+     },
+     {
+      "t": "The oxygen we breathe",
+      "g": "g",
+      "e": {
+       "l": "mixes-gas-and-liquid"
+      }
+     },
+     {
+      "t": "Wind",
+      "g": "g",
+      "e": {
+       "l": "mixes-gas-and-liquid"
+      },
+      "w": "wind"
+     },
+     {
+      "t": "What is inside a full salt shaker",
+      "g": "s",
+      "e": {
+       "l": "pours-means-liquid"
+      },
+      "w": "grains"
+     },
+     {
+      "t": "What is inside a full juice bottle",
+      "g": "l",
+      "e": {
+       "g": "mixes-gas-and-liquid"
+      }
+     },
+     {
+      "t": "What is inside a blown-up beach ball",
+      "g": "g",
+      "e": {
+       "l": "mixes-gas-and-liquid",
+       "s": "air-is-nothing"
+      },
+      "w": "ball"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-does-it-show",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "matter-why",
+    "items": [
+     {
+      "id": "sand",
+      "show": "Sand pours out of a bucket. Tim says: so sand is a liquid.",
+      "a": "Each grain keeps its shape.",
+      "no": {
+       "Sand is dry, and liquids are wet.": "liquid-means-wet",
+       "Nothing. All things that pour are liquids.": "pours-means-liquid"
+      }
+     },
+     {
+      "id": "bottle",
+      "show": "An open, empty bottle is pushed upside down, straight into a tub of water. Hardly any water goes in.",
+      "a": "There is air in the way.",
+      "no": {
+       "Water can never go up into things.": "air-is-nothing",
+       "The bottle is empty, so nothing happens.": "air-is-nothing"
+      }
+     },
+     {
+      "id": "honey",
+      "show": "You tip a jar of runny honey. Very slowly the honey moves until its top is level again.",
+      "a": "A liquid, only a slow one.",
+      "no": {
+       "A solid, since it is so very thick.": "thick-means-solid",
+       "A gas, since it can move by itself.": "mixes-gas-and-liquid"
+      }
+     },
+     {
+      "id": "juice",
+      "show": "You pour all the juice from a tall thin glass into a wide bowl.",
+      "a": "How much juice there is.",
+      "no": {
+       "How high the juice stands.": "shape-or-amount",
+       "Its shape.": "shape-or-amount"
+      }
+     },
+     {
+      "id": "sweater",
+      "show": "You can squash a wool sweater into a small bag. On a chair it lies there, soft and folded.",
+      "a": "A solid, though a soft one.",
+      "no": {
+       "A gas.": "soft-means-not-solid",
+       "None of the three, since it is not hard.": "soft-means-not-solid"
+      }
+     },
+     {
+      "id": "ball",
+      "show": "A soccer ball is weighed on a very good scale. Then more air is pumped in, and it is weighed again.",
+      "a": "A little more.",
+      "no": {
+       "The same.": "air-is-nothing",
+       "A little less, since air makes it light.": "air-is-nothing"
+      }
+     },
+     {
+      "id": "orange",
+      "show": "Somebody peels an orange at one end of a room. Soon you smell it at the other end.",
+      "a": "A gas has spread out.",
+      "no": {
+       "The smell came, but it is not made of anything.": "air-is-nothing",
+       "Juice ran across.": "mixes-gas-and-liquid"
+      }
+     },
+     {
+      "id": "three-tubes",
+      "show": "Three closed tubes, each with a push rod: one is full of water, one of air, one of wood.",
+      "a": "The one with air.",
+      "no": {
+       "The one with water.": "which-can-be-squeezed",
+       "All three.": "which-can-be-squeezed"
+      }
+     },
+     {
+      "id": "salt",
+      "show": "You look at table salt through a magnifier.",
+      "a": "Bits with a shape of their own.",
+      "no": {
+       "Tiny round drops that are very dry.": "pours-means-liquid",
+       "Nothing. It pours, so it must be a liquid.": "pours-means-liquid"
+      }
+     },
+     {
+      "id": "marbles",
+      "show": "A box of marbles is tipped over. They run out and spread all over the floor.",
+      "a": "No, each marble keeps its shape.",
+      "no": {
+       "Yes.": "pours-means-liquid",
+       "No, but only because marbles are dry.": "liquid-means-wet"
+      }
+     },
+     {
+      "id": "oil",
+      "show": "Cooking oil flows more slowly than water.",
+      "a": "A liquid, just as water is.",
+      "no": {
+       "A solid.": "thick-means-solid",
+       "Half solid, since it is so much thicker.": "thick-means-solid"
+      }
+     },
+     {
+      "id": "foil",
+      "show": "You bend a sheet of aluminum foil with one finger. It stays bent.",
+      "a": "A solid that is easy to bend.",
+      "no": {
+       "A liquid.": "soft-means-not-solid",
+       "Not a solid, since a solid can never bend.": "soft-means-not-solid"
+      }
+     },
+     {
+      "id": "tire",
+      "show": "You pump up a flat bike tire until it is hard.",
+      "a": "Air squeezed into a small space.",
+      "no": {
+       "Nothing is in it.": "air-is-nothing",
+       "A solid that has formed out of the air.": "air-is-nothing"
+      }
+     },
+     {
+      "id": "milk",
+      "show": "A cup of milk is knocked over. The milk spreads out over the table.",
+      "a": "As much as was in the cup.",
+      "no": {
+       "More.": "shape-or-amount",
+       "Less, since the milk lies so flat now.": "shape-or-amount"
+      }
+     },
+     {
+      "id": "helium",
+      "show": "A balloon full of helium bursts in a closed room.",
+      "a": "Spread out through the room.",
+      "no": {
+       "It is gone.": "air-is-nothing",
+       "In a small heap on the floor below.": "mixes-gas-and-liquid"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "dry-paper-under-water",
+   "can": "air",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "move": "push it straight down, open end first, and lift it straight up again",
+      "end": "the paper stays dry: air fills the cup and keeps the water out",
+      "then": "tip the cup a little under water: what comes out?"
+     },
+     {
+      "move": "push it straight down, open end first, then tip it slowly under water",
+      "end": "bubbles come out, water goes in and the paper gets wet: the air has left",
+      "then": "can you catch the bubbles in a second cup held upside down in the water?"
+     }
+    ]
+   },
+   "materials": "a clear plastic cup | a dry paper towel | tape | a deep bowl or bucket of water, deeper than the cup",
+   "setup": "press the paper into the bottom of the cup and tape it, so that it cannot fall out | try the straight push once yourself with an empty cup",
+   "ask": "say: we will turn the cup upside down and {move} | ask before: will the paper get wet? why? | do it, then feel the paper | what happens: {end} | ask: what was in the cup? how do you know, if you cannot see it? | then: {then}",
+   "watch": [
+    {
+     "see": "says air was in the cup and took up the room",
+     "means": "may see air as real stuff",
+     "next": "ask: where else does air hold something up or keep it out? | a bike tire, an air mattress"
+    },
+    {
+     "see": "says the cup was empty",
+     "means": "that is how we talk every day",
+     "next": "blow into a bag and squeeze it: what pushes back?"
+    },
+    {
+     "see": "says the paper got wet at the edge",
+     "means": "a true thing to notice: water does go in a little way",
+     "next": "push the paper farther up and try again"
+    },
+    {
+     "see": "the paper is wet though the cup went straight down",
+     "means": "it tipped, or the paper slipped",
+     "next": "tape it better, use fresh paper, go down slowly"
+    },
+    {
+     "see": "guesses the other way",
+     "means": "a guess is there to be tested",
+     "next": "ask: what do you think now, and what changed your mind?"
+    }
+   ],
+   "safety": "plastic, not glass | stay beside child; empty the bucket at once after | never leave the water standing alone: a small child can drown even in a little water | wipe the wet floor"
+  },
+  {
+   "id": "heap-or-puddle",
+   "can": "heap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "grain": [
+      "salt",
+      "sugar",
+      "dry rice"
+     ]
+    }
+   },
+   "materials": "a cup with some {grain} | a cup with some water | two plates with a rim | a spoon",
+   "setup": "child pours each slowly onto the middle of its own plate",
+   "ask": "ask before: what will each look like on the plate? draw it from the side | pour | ask: how are they alike? how are they different? | both pour, and both take the shape of the cup; the {grain} stays in a heap, the water runs flat | look very close, or through the zoom of a phone camera: what is one bit like? | ask: a friend says {grain} is a liquid because it pours. what do you show them?",
+   "watch": [
+    {
+     "see": "shows one grain and says it keeps its shape",
+     "means": "has the reason, not only the word",
+     "next": "ask: what about flour in a bag? and a box full of marbles?"
+    },
+    {
+     "see": "says liquid, because it pours",
+     "means": "the most usual idea, and pouring is a fair clue",
+     "next": "push a small dent into each with the spoon: which dent stays?"
+    },
+    {
+     "see": "says solid, because it is dry or hard",
+     "means": "right group; the reason will not always work",
+     "next": "ask: is a wet stone a liquid?"
+    },
+    {
+     "see": "the water makes a round bump, too",
+     "means": "sharp: small drops do bulge",
+     "next": "use more water and tip the plate a little"
+    },
+    {
+     "see": "says it is something of its own, a powder",
+     "means": "a fair word for how it looks",
+     "next": "ask: what is one single bit of it?"
+    }
+   ],
+   "safety": "dry rice: choking risk for a child under 3 or one who mouths things | sweep up spills: slippery | keep a big pile of salt out of small mouths"
+  },
+  {
+   "id": "the-hard-ones",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a blob of toothpaste",
+      "short": "the toothpaste",
+      "answer": "in between: a small blob keeps its shape, a push makes it flow; it is tiny solid bits in a liquid"
+     },
+     {
+      "thing": "a dry sponge",
+      "short": "the sponge",
+      "answer": "a solid full of holes, and in the holes is air, a gas"
+     },
+     {
+      "thing": "a spoonful of foam from dish soap",
+      "short": "the foam",
+      "answer": "a mix: air, a gas, in thin walls of soapy water, a liquid"
+     },
+     {
+      "thing": "a slice of bread",
+      "short": "the bread",
+      "answer": "a soft solid with many small holes full of air"
+     },
+     {
+      "thing": "a spoonful of ketchup",
+      "short": "the ketchup",
+      "answer": "in between: it sits there like a solid until you shake or push it, then it flows; it is tiny solid bits in a liquid"
+     }
+    ]
+   },
+   "materials": "{thing}, on a plate | a spoon",
+   "setup": "look, press and tip it before you talk",
+   "ask": "ask: is {short} a solid, a liquid or a gas? what test did you use? | then you argue for another answer; child tries to win you over with a test, not with a louder voice | tests: does it keep its own shape? does it run flat? can it be squeezed? | what scientists would say: {answer} | say: the three groups are a help; some things are mixtures or lie between",
+   "watch": [
+    {
+     "see": "does a test and then decides",
+     "means": "uses the rule, not the look",
+     "next": "ask: what would have changed your mind?"
+    },
+    {
+     "see": "says it is two things at once",
+     "means": "often the best answer here",
+     "next": "ask: which part is which?"
+    },
+    {
+     "see": "says it is a fourth kind",
+     "means": "a fair idea; people have words such as paste and foam",
+     "next": "ask: what is it made of, if you could look very close?"
+    },
+    {
+     "see": "wants to know which is right",
+     "means": "is used to one right answer",
+     "next": "say: here the reason counts; tell me yours"
+    }
+   ],
+   "safety": "soap and toothpaste: not for eating; soap away from the eyes | bread and ketchup: check for allergies"
+  }
+ ],
+ "left_out": {
+  "melting and freezing": "covered by water-as-solid-liquid-gas",
+  "particles": "named in the lesson; a later topic",
+  "raw flour as the powder": "can carry germs"
+ },
+ "sources": [
+  "https://edu.rsc.org/resources/states-of-matter-beyond-appearances/4017762.article",
+  "https://www.education.vic.gov.au/school/teachers/teachingresources/discipline/science/continuum/Pages/classifying.aspx (summary only)"
+ ]
+}

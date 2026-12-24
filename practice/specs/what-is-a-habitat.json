@@ -1,0 +1,464 @@
+{
+ "topic": "what-is-a-habitat",
+ "understand": {
+  "what": "habitat: the natural place where a living thing finds all it needs: food (or light for a plant), water, shelter, space, and the right conditions",
+  "nothome": "a nest or a burrow is one part of it",
+  "size": "it can be as small as the damp space under a log, or a whole ocean",
+  "many": "one place is the habitat of many kinds; each uses it in its own way",
+  "change": "when a habitat changes, some leave, some manage, many die; one animal cannot change its body because it needs to",
+  "match": "living things fit where they live because those that did not fit left fewer young, over a very long time"
+ },
+ "can": {
+  "missing": {
+   "claim": "explain",
+   "does": "finds what a place lacks for a living thing, and tells habitat from nest"
+  },
+  "place": {
+   "claim": "recognize",
+   "does": "knows habitats by their conditions"
+  },
+  "compare": {
+   "claim": "transfer",
+   "does": "measures two tiny habitats and explains who lives where"
+  },
+  "change": {
+   "claim": "explain",
+   "does": "predicts what a change does to those who live there"
+  },
+  "map": {
+   "claim": "produce",
+   "does": "draws the whole habitat of an animal nearby"
+  }
+ },
+ "errors": {
+  "does-not-know-it-yet": {
+   "looks": "picks a name that does not fit the clue",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "read the clue again | look the word up in the lesson together"
+  },
+  "forgets-a-need": {
+   "looks": "does not see what is missing",
+   "suggests": "may think of food first and forget water, shelter or space",
+   "next": "count the needs on your fingers: food, water, shelter, space"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two names that belong together",
+   "next": "say both names and what is different about them | then play again"
+  },
+  "takes-the-nest-for-the-habitat": {
+   "looks": "says the nest or burrow is the habitat",
+   "suggests": "may use habitat as another word for home",
+   "next": "ask: where does it find food and water? add that place"
+  },
+  "thinks-animals-change-at-will": {
+   "looks": "says the animal grows or changes what it needs",
+   "suggests": "one of the most common ideas: that animals change because they need to",
+   "next": "ask: could you grow fur by next week?"
+  },
+  "thinks-one-place-fits-all": {
+   "looks": "says the place is good for every living thing",
+   "suggests": "may think that a nice place is good for all",
+   "next": "ask: what would a fish say about this meadow?"
+  },
+  "thinks-only-big-places-count": {
+   "looks": "says a small place cannot be a habitat",
+   "suggests": "may think of forests and oceans only",
+   "next": "with a rake or a stout stick, you lift the far edge of a flat stone toward you both, child behind you, no fingers under the edge; look together, then lay it back; only where no snakes, scorpions or poisonous spiders live"
+  }
+ },
+ "lines": {
+  "habitat-why.frog-lawn": "what would a frog miss most here?",
+  "habitat-why.frog-lawn.why": "food alone is not enough: a frog's skin must stay damp, and most frogs lay their eggs in water",
+  "habitat-why.owl-field": "what would a barn owl miss?",
+  "habitat-why.owl-field.why": "there is food and water, but no shelter for nest and rest",
+  "habitat-why.nest": "what is the robin's habitat?",
+  "habitat-why.nest.why": "the habitat is the whole area that gives it food, water, shelter and space; the nest is one part",
+  "habitat-why.log": "can this be a habitat?",
+  "habitat-why.log.why": "size does not matter; what counts is that the living things find what they need",
+  "habitat-why.hot-summer": "what will this rabbit do?",
+  "habitat-why.hot-summer.why": "one animal cannot remake its body by wishing; it can move, hide or suffer",
+  "habitat-why.pond-dry": "who is in the greatest danger?",
+  "habitat-why.pond-dry.why": "the dragonflies can fly to other water; the fish cannot leave",
+  "habitat-why.cactus": "what will probably happen?",
+  "habitat-why.cactus.why": "a cactus is made for dry ground; more of a good thing can be too much",
+  "habitat-why.road": "what do the deer have less of?",
+  "habitat-why.road.why": "space is a need too: room to move, to find food and to meet others",
+  "habitat-why.two-in-one": "do they need the same things there?",
+  "habitat-why.two-in-one.why": "one place can be the habitat of many kinds, each in its own way",
+  "which-habitat": "which habitat fits the description?",
+  "which-habitat.why": "each habitat has its own water, light, warmth and ground",
+  "which-habitat.flip": "which description fits this habitat?"
+ },
+ "tasks": [
+  {
+   "id": "what-does-this-place-lack",
+   "can": "missing",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "habitat-why",
+    "items": [
+     {
+      "id": "frog-lawn",
+      "a": "Water and damp places",
+      "no": {
+       "Food": "forgets-a-need",
+       "Nothing, since there are many insects": "forgets-a-need"
+      },
+      "show": "A wide lawn with many insects. No pond, no stream, no shade. The soil is dry."
+     },
+     {
+      "id": "owl-field",
+      "a": "A place to nest and hide",
+      "no": {
+       "Food": "forgets-a-need",
+       "Nothing, since mice are all it needs": "forgets-a-need"
+      },
+      "show": "A field full of mice, with a stream. There is no tree, no barn and no fence post."
+     },
+     {
+      "id": "nest",
+      "a": "Hedge, lawn and puddle",
+      "no": {
+       "The nest, because it lives in it": "takes-the-nest-for-the-habitat",
+       "The nest and its eggs": "takes-the-nest-for-the-habitat"
+      },
+      "show": "A robin has a nest in a hedge. It hunts worms on the lawn and drinks from a puddle."
+     },
+     {
+      "id": "log",
+      "a": "They find all they need here.",
+      "no": {
+       "A habitat has to be much bigger.": "thinks-only-big-places-count",
+       "This is only a home.": "takes-the-nest-for-the-habitat"
+      },
+      "show": "Under a rotting log it is dark and damp. Pill bugs eat the soft wood there."
+     },
+     {
+      "id": "hot-summer",
+      "a": "Look for shade, or suffer",
+      "no": {
+       "Get bare skin, because it needs it": "thinks-animals-change-at-will",
+       "Learn to like the heat": "thinks-animals-change-at-will"
+      },
+      "show": "The summers in a valley get hotter and hotter. A rabbit there has thick fur."
+     },
+     {
+      "id": "pond-dry",
+      "a": "The fish",
+      "no": {
+       "The dragonflies, since they are smaller": "thinks-one-place-fits-all",
+       "Nobody, because they get used to it": "thinks-animals-change-at-will"
+      },
+      "show": "A pond dries out in one week. Small fish live in it, and dragonflies fly over it."
+     },
+     {
+      "id": "cactus",
+      "a": "Its roots rot in the wet soil.",
+      "no": {
+       "It grows better, since water is good.": "thinks-one-place-fits-all",
+       "It turns into a swamp plant.": "thinks-animals-change-at-will"
+      },
+      "show": "Somebody plants a desert cactus at the edge of a wet swamp."
+     },
+     {
+      "id": "road",
+      "a": "Space",
+      "no": {
+       "Nothing, since the trees are still there": "forgets-a-need",
+       "Shelter from rain": "forgets-a-need"
+      },
+      "show": "A new road cuts a wood in half. Food, water and hiding places are still there."
+     },
+     {
+      "id": "two-in-one",
+      "a": "Each uses its own part.",
+      "no": {
+       "The garden is the same for both.": "thinks-one-place-fits-all",
+       "All small animals need the same.": "thinks-one-place-fits-all"
+      },
+      "show": "A squirrel and a mole live in the same garden. One lives up in the trees, one under the lawn."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "which-habitat-is-it",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "params": {
+    "ask": "which-habitat",
+    "pairs": [
+     {
+      "q": "Hot days, cool nights, and hardly ever any rain.",
+      "a": "desert",
+      "near": [
+       "grassland"
+      ]
+     },
+     {
+      "q": "Warm all year, wet, with tall trees over trees.",
+      "a": "rainforest",
+      "near": [
+       "grassland"
+      ]
+     },
+     {
+      "q": "Long icy winter. Deep down the soil never thaws.",
+      "a": "tundra",
+      "near": [
+       "deep sea"
+      ]
+     },
+     {
+      "q": "Still, fresh water with plants at the edge.",
+      "a": "pond",
+      "near": [
+       "fast stream",
+       "tide pool"
+      ]
+     },
+     {
+      "q": "Fresh water that rushes over stones.",
+      "a": "fast stream",
+      "near": [
+       "pond"
+      ]
+     },
+     {
+      "q": "Warm, clear, shallow salt water full of living builders.",
+      "a": "coral reef",
+      "near": [
+       "tide pool",
+       "deep sea"
+      ]
+     },
+     {
+      "q": "Salt water, icy cold, where no sunlight comes.",
+      "a": "deep sea",
+      "near": [
+       "cave",
+       "coral reef"
+      ]
+     },
+     {
+      "q": "Covered by the sea, then left behind, day after day.",
+      "a": "tide pool",
+      "near": [
+       "coral reef",
+       "pond"
+      ]
+     },
+     {
+      "q": "Rock on all sides, dark, the same coolness all year.",
+      "a": "cave",
+      "near": [
+       "deep sea"
+      ]
+     },
+     {
+      "q": "Zebras or bison graze; too dry for a forest.",
+      "a": "grassland",
+      "near": [
+       "desert",
+       "tundra"
+      ]
+     }
+    ],
+    "flip": true
+   },
+   "items": 9
+  },
+  {
+   "id": "two-spots-two-worlds",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "under a flat stone, a pot or a log that you can lift",
+      "b": "the open ground one step beside it",
+      "exp": "under it: darker, damper and cooler; often pill bugs, worms or slugs"
+     },
+     {
+      "a": "the shady side of a wall or a hedge",
+      "b": "the sunny side",
+      "exp": "shady side: damper and cooler; often moss, ferns, snails; sunny side: drier and warmer, often ants, or a butterfly in the sun"
+     },
+     {
+      "a": "under a thick bush, on fallen leaves",
+      "b": "the open lawn or path",
+      "exp": "under the bush: darker, softer, damper; many small animals hide there"
+     }
+    ]
+   },
+   "materials": "two pieces of paper towel, the same size | paper and pencil",
+   "setup": "choose two spots: {a}, and {b} | if there is a stone or log to lift, you do it, child stands behind you: hook a rake or a stout stick over the far edge and pull it slowly toward you both; it opens on the far side, and the stone or log stays between you and what is under it",
+   "ask": "ask first: who would like it here, and who there? | compare: light (can you read here?), damp (press a towel on the ground and count to 20: which one is wetter?), warmth (hold the back of your hand near) | then look who is there | usual result: {exp} | ask: why does a pill bug live here and not there? | answer: it dries out quickly and breathes through damp gills | put everything back as it was",
+   "watch": [
+    {
+     "see": "links an animal to damp, dark or cool",
+     "means": "can explain a place by its conditions",
+     "next": "ask: what would happen if we took the stone away for good?"
+    },
+    {
+     "see": "finds nobody",
+     "means": "cold, dry or trampled ground, or they were quick",
+     "next": "look for signs, or come back after rain"
+    },
+    {
+     "see": "says they like it there",
+     "means": "true in a way",
+     "next": "ask: what would happen to its body in the sun?"
+    },
+    {
+     "see": "both towels stay dry",
+     "means": "dry weather",
+     "next": "try early in the morning, or a day after rain"
+    }
+   ],
+   "safety": "lift the far edge first, toward you, with a rake or a stick, no fingers under the edge; never reach under where you cannot see; feet back; lower it slowly; where snakes, scorpions or poisonous spiders live, look only, lift nothing | look, do not touch or keep animals | only plants you know are safe; no climbing plants on trunks (poison ivy, bare ones too); no berries, no mushrooms, nothing in the mouth | wash hands after | throw the towels away"
+  },
+  {
+   "id": "the-place-changes",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "a pond with frogs, fish and water plants",
+      "chg": "it dries out a little more every summer",
+      "truth": "frogs may move to other water if it is near; fish cannot leave; land plants come in from the edge",
+      "long": "over many, many generations"
+     },
+     {
+      "place": "a dark meadow with moths, bats and hedgehogs",
+      "chg": "bright street lamps now burn all night",
+      "truth": "many moths fly round the lamps and feed less; some bats hunt there, others stay away; hedgehogs go round the light if they can",
+      "long": "over many, many generations"
+     },
+     {
+      "place": "an old wood with woodpeckers, beetles and mushrooms",
+      "chg": "people take away every dead tree",
+      "truth": "those who live in dead wood lose food and shelter; some find another wood, many die out there; birds that nest in bushes notice less",
+      "long": "over many, many generations"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: here is {place} | draw it quickly together, with three who live there | now it changes: {chg}",
+   "ask": "ask: who can leave? who can stay? who is in trouble? why? | what is likely: {truth} | then ask: could one of them just change its body, to fit the new place? | answer: no, not in its own life and not by wanting; {long} a kind can change, because the ones that happen to fit better leave more young | then ask: what could people do to help here?",
+   "watch": [
+    {
+     "see": "sees that it depends on what each one needs",
+     "means": "may understand that habitat and living thing belong together",
+     "next": "ask: who might be glad about the change?"
+    },
+    {
+     "see": "says they will get used to it",
+     "means": "the most common idea",
+     "next": "ask: used to it in which way? what exactly would be different in its body tomorrow?"
+    },
+    {
+     "see": "says all of them die",
+     "means": "too strong: some cope, some new ones come",
+     "next": "ask: who could walk or fly away?"
+    },
+    {
+     "see": "is worried or sad",
+     "means": "it matters to many children",
+     "next": "look for one thing to do nearby: a dish of water, a corner left wild"
+    }
+   ],
+   "safety": "talk and draw only"
+  },
+  {
+   "id": "draw-its-whole-habitat",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a pigeon",
+      "food": "crumbs and seeds on squares and fields",
+      "rest": "ledges, roofs and bridges"
+     },
+     {
+      "who": "a gray squirrel, or another squirrel that lives near you",
+      "food": "nuts, seeds, buds, sometimes eggs",
+      "rest": "trees with holes or a ball of twigs high up"
+     },
+     {
+      "who": "an earthworm",
+      "food": "dead leaves and soil",
+      "rest": "tunnels in damp soil"
+     },
+     {
+      "who": "a cat without an owner",
+      "food": "mice, birds, scraps",
+      "rest": "sheds, bushes, the space under steps"
+     }
+    ]
+   },
+   "materials": "a large sheet of paper | pencils | a window or a short walk, to look at the real place",
+   "setup": "draw your street, block or garden from above, as a bird sees it",
+   "ask": "say: {who} lives here. where in this place does it find food? water? shelter? put a mark for each | food may be: {food}; shelter: {rest} | then draw one line around everything it needs | say: all of this is its habitat | ask: is its sleeping place the same as its habitat? | then ask: what would you change here to make life easier for it, or harder?",
+   "watch": [
+    {
+     "see": "draws a line round food, water, shelter and space",
+     "means": "may see that a habitat is more than a home",
+     "next": "ask: how big would the line be for a hawk?"
+    },
+    {
+     "see": "marks only where it sleeps",
+     "means": "takes home for habitat",
+     "next": "ask: it wakes up hungry. where does it go?"
+    },
+    {
+     "see": "forgets the water",
+     "means": "often forgotten",
+     "next": "ask: where is there water when it has not rained? | puddles, dew, gutters, damp soil"
+    },
+    {
+     "see": "does not know what it eats",
+     "means": "a chance to find out",
+     "next": "watch one for five minutes, or look it up"
+    }
+   ],
+   "safety": "outdoors stay away from cars | do not feed, touch or follow the animals | at a window: keep it closed, no climbing on the sill"
+  }
+ ],
+ "left_out": {
+  "which animal lives in which habitat": "covered by animal-homes-and-habitats",
+  "food webs": "a later topic",
+  "dioramas": "in the lesson; making one does not show the idea by itself"
+ },
+ "sources": [
+  "https://www.nsta.org/lesson-plan/habitat-change-0",
+  "https://www.cpp.edu/respect/resources/documents_1st/vpa/gr1.vpa_common_student_ideas.pdf (summary only)"
+ ]
+}

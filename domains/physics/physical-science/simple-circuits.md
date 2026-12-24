@@ -51,7 +51,7 @@ If it stays dark, the grown-up takes the battery out first. Then check that the 
 ```yaml
 - question: "What must be true for electric current to flow through a circuit?"
   type: multiple-choice
-  options: ["The wires must be thick", "The loop must be complete with no gaps", "There must be two batteries", "The bulb must be large"]
+  options: ["The wires must be thick", "The loop must be complete with no gaps", "There must be at least two batteries", "The bulb must be large"]
   answer: 1
   explanation: "Current needs a complete, unbroken loop. Any gap stops it everywhere at once. To light a lamp, the loop must also go through the lamp."
 

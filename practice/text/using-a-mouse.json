@@ -1,0 +1,176 @@
+{
+ "title": "Using a mouse",
+ "intro": "Learning to move the arrow with the mouse, and when to click once, click twice or hold and move.",
+ "errors": {
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Do two together, and say the reason aloud each time."
+  },
+  "double-clicks-everything": {
+   "means": "The learner may have learned with icons first, where two clicks are needed.",
+   "next": "Say: \"On a web page and on buttons, click once.\""
+  },
+  "one-click-to-open-an-icon": {
+   "means": "One click is right on a phone and on web pages, so it may be expected here too.",
+   "next": "Ask: \"Is it on a web page, or an icon on the desktop?\""
+  },
+  "clicks-instead-of-pulling": {
+   "means": "The learner may let go too early.",
+   "next": "Say: \"Press, keep it down, move, let go.\""
+  },
+  "pulls-instead-of-clicking": {
+   "means": "The learner may press too long.",
+   "next": "Try a short tap of the finger."
+  },
+  "does-not-lift": {
+   "means": "The learner may think the mouse has its own place on the desk.",
+   "next": "Lift it, move it in the air and look at the arrow together."
+  },
+  "force-instead-of-timing": {
+   "means": "A real button does react to force, so pressing harder may seem right.",
+   "next": "Ask: \"Did the mouse stay still?\""
+  },
+  "wrong-button": {
+   "means": "Left and right may still be mixed.",
+   "next": "Put a small sticker on the left button."
+  },
+  "blames-the-file": {
+   "means": "The learner may not feel what the hand did.",
+   "next": "Do it again slowly and watch the hand."
+  }
+ },
+ "lines": {
+  "clicks": "With the usual settings: one click, two quick clicks, or hold and move? Tap one. Then tap the check mark.",
+  "clicks.one": "One click presses a button, follows a link or chooses a place.",
+  "clicks.two": "Two quick clicks open an icon, or mark one whole word.",
+  "clicks.drag": "To pull something along, hold the button down until it is there.",
+  "hand.edge": "What do you do? Tap one. Then tap the check mark.",
+  "hand.edge.why": "The arrow stays still while the mouse is in the air.",
+  "hand.slow": "What helps? Tap one. Then tap the check mark.",
+  "hand.slow.why": "Two clicks far apart count as two single clicks.",
+  "hand.slide": "What went wrong? Tap one. Then tap the check mark.",
+  "hand.slide.why": "The arrow must stay on the same spot for both clicks.",
+  "hand.menu": "What happened? Tap one. Then tap the check mark.",
+  "hand.menu.why": "The right button shows a list. Escape closes it, and nothing changed.",
+  "hand.glass": "What helps? Tap one. Then tap the check mark.",
+  "hand.glass.why": "Most mice see with a light. Clear glass gives little to see.",
+  "hand.turned": "What is wrong? Tap one. Then tap the check mark.",
+  "hand.turned.why": "The buttons point away from you, toward the screen.",
+  "hand.drop": "What now? Tap one. Then tap the check mark.",
+  "hand.drop.why": "The file goes with the arrow only while the button is down.",
+  "hand.text": "You want to write there. What do you do now? Tap one. Then tap the check mark.",
+  "hand.text.why": "The thin line fits between two letters, so you can choose the place."
+ },
+ "tasks": {
+  "once-twice-or-hold": {
+   "title": "Once, twice or hold",
+   "about": "This checks whether the learner can choose one click, two clicks or pulling."
+  },
+  "what-did-the-hand-do": {
+   "title": "What did the hand do",
+   "about": "This checks whether the learner can work out what the hand did when something went wrong."
+  },
+  "three-files-one-folder": {
+   "title": "Files into a folder",
+   "materials": "A computer with a mouse, and an empty folder and three empty practice files on the desktop.",
+   "setup": "First make the folder and files and call them test. Three empty folders will do instead of files. On a Chromebook, work in the Files app. Sit with the elbow close and the wrist straight.",
+   "say": "The learner does this: {job}. Do three rounds, slowly. After each round ask: \"What went well? What did your hand do when it went wrong?\" Look at one thing only: {look}",
+   "watch": [
+    {
+     "see": "Stops, aims, then clicks.",
+     "means": "May control the mouse.",
+     "next": "Try smaller targets, or make the icons smaller."
+    },
+    {
+     "see": "The icon slides when clicking twice.",
+     "means": "The mouse moves between the clicks. This is very common.",
+     "next": "Rest the heel of the hand on the desk, or click once and press Enter on Windows."
+    },
+    {
+     "see": "The two clicks come too slowly.",
+     "means": "The rhythm is new.",
+     "next": "Clap it: tap-tap. The time allowed can be made longer in the mouse settings. A box round the name means renaming has begun: press Escape, and aim at the picture, not the name."
+    },
+    {
+     "see": "Lets go half-way.",
+     "means": "The finger gets tired or forgets.",
+     "next": "Try shorter ways first."
+    },
+    {
+     "see": "The icon jumps back into a row.",
+     "means": "The desktop is set to keep icons in order.",
+     "next": "It is not a mistake of the hand. Use the open space in a paint program, or change the setting."
+    },
+    {
+     "see": "The hand shakes or is stiff.",
+     "means": "This happens to many people.",
+     "next": "Slow the arrow down in the settings. A larger mouse or a trackball may suit better."
+    }
+   ],
+   "safety": "Keep a loose hand, a straight wrist and the elbow close to the body. Stop and rest if a hand, wrist or arm hurts. Use only the practice files. Files let go in the wrong place can be found again with Undo."
+  },
+  "draw-a-house": {
+   "title": "Draw with the mouse",
+   "materials": "A computer with a mouse, and a paint program or any page to draw on.",
+   "setup": "Choose a thick pencil in the program. Nobody rates the picture.",
+   "say": "Say: \"Draw {thing}.\" First ask: \"Where will you press, and where will you let go?\" When the desk is too short, lift the mouse and go on. At the end ask: \"Which lines were hardest: up, down, across or round?\"",
+   "watch": [
+    {
+     "see": "Plans where to press and let go.",
+     "means": "May have the button under control.",
+     "next": "Color it in, or draw it smaller."
+    },
+    {
+     "see": "Lines break off.",
+     "means": "The finger lifts a little.",
+     "next": "That is fine for a drawing. Try one long line slowly."
+    },
+    {
+     "see": "Wants to rub it all out.",
+     "means": "The line looks shakier than with a pencil.",
+     "next": "Say: \"Everybody draws like this with a mouse.\" Use Undo for the last line only."
+    },
+    {
+     "see": "Moves the whole arm, or only the fingers.",
+     "means": "Both work.",
+     "next": "Take what feels loose."
+    }
+   ],
+   "safety": "Keep a loose hand, a straight wrist and the elbow close to the body. Stop and rest if a hand, wrist or arm hurts."
+  },
+  "walk-the-mouse": {
+   "title": "Walk the mouse",
+   "materials": "A computer with a mouse, and a sheet of paper as a very small desk.",
+   "setup": "The mouse must stay on the paper, or be lifted.",
+   "say": "Ask: \"What will the arrow do if you {try}?\" Then try it. The answer: {answer}. Then ask: \"How can you cross the whole screen on this little sheet? Why does that work?\"",
+   "watch": [
+    {
+     "see": "Says that only sliding counts, not the place on the desk.",
+     "means": "May understand how the mouse works.",
+     "next": "Ask: \"So could you use it on your knee or on a book?\""
+    },
+    {
+     "see": "Looks at the mouse, not at the arrow.",
+     "means": "It is new, and the eye wants to help the hand.",
+     "next": "Say: \"Eyes on the arrow. The hand will find it.\""
+    },
+    {
+     "see": "Carries the mouse but also slides it back.",
+     "means": "The lift is too low.",
+     "next": "Lift it an inch."
+    },
+    {
+     "see": "The arrow does move a little in the air.",
+     "means": "Some mice still see the desk when lifted low.",
+     "next": "Lift it higher."
+    }
+   ],
+   "safety": "Keep a loose hand, a straight wrist and the elbow close to the body. Stop and rest if a hand, wrist or arm hurts.",
+   "values": {
+    "the arrow stays where it was; nothing under the mouse moves while it is in the air": "the arrow stays where it was. Nothing moves while the mouse is in the air",
+    "on many computers the quick one goes farther; there is a setting for it": "on many computers the quick one goes farther, and there is a setting for it",
+    "the arrow goes sideways; the mouse only knows its own front and side": "the arrow goes sideways, because the mouse only knows its own front and side"
+   }
+  }
+ }
+}

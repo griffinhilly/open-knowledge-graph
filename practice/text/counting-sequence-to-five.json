@@ -1,0 +1,186 @@
+{
+ "title": "Saying one to five",
+ "intro": "The goal here is to say one, two, three, four, five in the same order every time, and to pick the list up from the middle. Saying the list is a different skill from knowing how many things there are.",
+ "errors": {
+  "missed-skip": {
+   "means": "Your child may not have the list firm yet, or was not listening for slips.",
+   "next": "Say the count together slowly, raising one finger for each word."
+  },
+  "missed-repeat": {
+   "means": "Your child may think saying a word twice is fine, or heard it as an echo.",
+   "next": "Say the count together, taking one step for each word."
+  },
+  "missed-swap": {
+   "means": "The order of those two words may not be fixed for your child yet.",
+   "next": "Practice only the part around the swap."
+  },
+  "tapped-elsewhere": {
+   "means": "Your child may be guessing, or tapping late.",
+   "next": "Play the puppet yourself, more slowly, with real pauses."
+  },
+  "stopped-a-right-count": {
+   "means": "Your child may enjoy tapping, or expect a mistake every time.",
+   "next": "Count together first, then listen to a correct count."
+  },
+  "skipped-one": {
+   "means": "Your child may leave a word out of the list here.",
+   "next": "Say the two words around the gap together."
+  },
+  "said-the-last-word": {
+   "means": "Your child may be repeating the last word instead of going on.",
+   "next": "Take turns: you say one word and your child says the next."
+  },
+  "went-back": {
+   "means": "Your child may be unsure which way the count goes.",
+   "next": "Walk forward one step for each number word."
+  },
+  "started-again": {
+   "means": "Your child may only know the list from the start.",
+   "next": "Give a longer running start: say \"one, two, three\" and stop."
+  },
+  "far-off": {
+   "means": "Your child may be guessing.",
+   "next": "Count to three only, then ask for the next word."
+  }
+ },
+ "tasks": {
+  "steps-and-voices": {
+   "title": "Count with a move",
+   "materials": "Nothing to gather.",
+   "setup": "Clear a space. Stand {stand}.",
+   "say": "\"Count to five in {voice}. Do {action} for each number.\" Leave the numbers to your child, and skip counting songs.",
+   "watch": [
+    {
+     "see": "Says all five in order, with one movement for each word.",
+     "means": "The list may be firm up to five.",
+     "next": "Start from two, or go one number further."
+    },
+    {
+     "see": "Leaves out or swaps a word.",
+     "means": "That part of the list may be shaky. A slip in the same place twice tells you more than one.",
+     "next": "Say only the words around that spot together, then try again."
+    },
+    {
+     "see": "Says the words right, but the movements run ahead or behind.",
+     "means": "Your child may know the list. Matching words to movements is a separate skill.",
+     "next": "Slow down. Move along with your child, still saying nothing."
+    },
+    {
+     "see": "Moves but does not speak.",
+     "means": "Your child may be shy, or busy moving.",
+     "next": "Count together, then go quiet on the last word."
+    }
+   ],
+   "safety": "Clear the floor space and make sure feet will not slip."
+  },
+  "carry-on": {
+   "title": "Finish the count",
+   "materials": "Nothing needed. It works while walking, waiting or in the bath.",
+   "setup": "You will start the count and stop, and your child finishes it.",
+   "say": "Say \"{said},\" then stop and wait. Your child carries on to five. The answer is {rest}.",
+   "watch": [
+    {
+     "see": "Goes on with {rest}.",
+     "means": "{shows}",
+     "next": "{then}"
+    },
+    {
+     "see": "Starts again from one.",
+     "means": "The list may still be one chain that starts at one.",
+     "next": "Let your child do that, then give a longer start."
+    },
+    {
+     "see": "Says your last word back.",
+     "means": "Your child may think it is a copying game.",
+     "next": "Show the game once with a toy as your partner."
+    },
+    {
+     "see": "Goes on but misses a word.",
+     "means": "That part may be shaky.",
+     "next": "Say that pair of words together a few times."
+    },
+    {
+     "see": "Says nothing.",
+     "means": "Your child may not know it is their turn.",
+     "next": "Point to your child for their turn and give a longer start."
+    }
+   ],
+   "safety": "In the bath, stay within reach the whole time. On a walk, stay clear of traffic.",
+   "values": {
+    "may be able to carry on a count that began at one": "Your child may be able to carry on a count that began at one.",
+    "may be able to join the list part way": "Your child may be able to join the list part way.",
+    "start from two instead: two, three": "Start from two instead: \"two, three.\"",
+    "give one starting word only, a different one": "Give one starting word only, a different one."
+   }
+  },
+  "ball-count": {
+   "title": "Pass and count",
+   "materials": "You need {thing}.",
+   "setup": "Sit or stand a little apart.",
+   "say": "\"Say the next number when you pass it.\" Pass back and forth. The one who starts with one is {first}. Stop at five. Your child's numbers are {words}.",
+   "watch": [
+    {
+     "see": "Says the next word on each turn.",
+     "means": "Your child may be listening and holding a place in the list.",
+     "next": "Let the other person start, so your child gets the other numbers."
+    },
+    {
+     "see": "Says every number, on your turns too.",
+     "means": "Your child may know the list best as one run, and still counts well.",
+     "next": "Whisper together, \"My turn, your turn.\""
+    },
+    {
+     "see": "Copies the number you said.",
+     "means": "Your child may not yet move on to the next word.",
+     "next": "Say two numbers on each of your turns and let your child say one."
+    },
+    {
+     "see": "Only wants to throw.",
+     "means": "The ball may be the fun part.",
+     "next": "Pass a few times with no numbers, then add \"one, two.\""
+    }
+   ],
+   "safety": "Use a soft thing only. Play in a clear space, away from anything breakable.",
+   "values": {
+    "adult": "you",
+    "child": "your child"
+   }
+  },
+  "toy-mixes-up": {
+   "title": "Teach the toy",
+   "materials": "A soft toy or sock puppet.",
+   "setup": "The toy is learning to count and your child is the teacher. For you to know: {slip}.",
+   "say": "In a toy voice, count \"{a}.\" Then count again, \"{b}.\" Ask, \"Which one needs fixing, first or second?\" Then say, \"Show the toy how it goes.\"",
+   "watch": [
+    {
+     "see": "Finds the count with the slip and says it right.",
+     "means": "Your child may know that the order is fixed.",
+     "next": "Ask what the toy did, then make a slip in a new place."
+    },
+    {
+     "see": "Finds it but cannot put it right.",
+     "means": "Your child may hear that something is off before being able to say it.",
+     "next": "Say the correct count together."
+    },
+    {
+     "see": "Chooses the correct count.",
+     "means": "It may be a guess, or two counts may be a lot to hold.",
+     "next": "Do one count only, slower, raising a finger for each word."
+    },
+    {
+     "see": "Laughs and makes a silly count.",
+     "means": "Your child may be enjoying the joke.",
+     "next": "Ask for the real count next."
+    }
+   ]
+  },
+  "puppet-count": {
+   "title": "Catch the puppet",
+   "about": "This checks whether your child notices a skipped, repeated or swapped number as a puppet counts to five."
+  },
+  "what-comes-next": {
+   "title": "What comes next",
+   "about": "A count stops partway. Can your child pick the next number?"
+  }
+ }
+}

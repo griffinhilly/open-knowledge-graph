@@ -1,0 +1,160 @@
+{
+ "title": "Choosing and making snacks",
+ "intro": "Your cook is learning to put together snacks that fit the person who eats them, their age, allergies and teeth, and to keep them safe.",
+ "errors": {
+  "misses-the-choking-risk": {
+   "means": "Your cook may go by whether it is healthy.",
+   "next": "Ask, \"Is it round, hard or sticky? How many teeth does a two-year-old have for it?\""
+  },
+  "soft-means-safe": {
+   "means": "Your cook may think soft is safe, but soft things can stick or swell.",
+   "next": "Press a bit of it between two fingers. Ask, \"Does it fall apart or stay a lump?\""
+  },
+  "careful-with-everything": {
+   "means": "Your cook is careful, or may be guessing.",
+   "next": "Ask, \"Could you crush it with your tongue?\""
+  }
+ },
+ "tasks": {
+  "for-a-two-year-old": {
+   "title": "For a two-year-old",
+   "about": "This checks whether your cook can tell which snacks are too risky for a child of two."
+  },
+  "make-it-fit-a-small-guest": {
+   "title": "Make it fit a small guest",
+   "materials": "You need {food}, or a drawing, a board, and a small knife or a grater for the grown-up.",
+   "setup": "A made-up guest of two years is coming. On the table: {food}.",
+   "say": "Ask, \"Could this guest choke on it? Why? What can we do, so that it is safe?\" One answer: {way}. Ask, \"How should the guest sit?\" Upright at the table, with a grown-up watching, and no running or laughing with a full mouth. Then say, \"Show it to me, or show what you would give instead.\"",
+   "watch": [
+    {
+     "see": "Changes the shape, not only the size.",
+     "means": "Your cook may see that round and hard is the trouble.",
+     "next": "Ask, \"Which other food has that shape?\" Cherry tomatoes do."
+    },
+    {
+     "see": "Cuts grapes into round slices.",
+     "means": "The pieces are small, but still round.",
+     "next": "Say, \"Lengthwise, then lengthwise again.\""
+    },
+    {
+     "see": "Says they ate it at the age of two.",
+     "means": "That may be true.",
+     "next": "Say, \"Most times it goes well. We plan for the other time.\""
+    },
+    {
+     "see": "Would leave the food out.",
+     "means": "That is a safe answer too.",
+     "next": "Say, \"Good. What would you give?\""
+    }
+   ],
+   "safety": "The sharp knife and grater are for a grown-up. An older child uses them only with a grown-up beside them. Ask about nuts, milk and wheat allergies before any food is out. If somebody chokes and cannot cough, talk or breathe, call for help and 911 or your emergency number at once. Back blows and belly thrusts are for someone who has learned them."
+  },
+  "two-together": {
+   "title": "Two together",
+   "materials": "You need {have}, or what you have, a plate and a table knife.",
+   "setup": "This is in the kitchen: {have}.",
+   "say": "Say, \"Make a small snack from two or three of these. Think of one part that is fresh and one part that fills. Taste it. Does it need crunch, or something soft?\" An hour later, if you like, ask, \"Would you make it again?\"",
+   "watch": [
+    {
+     "see": "Chooses for a reason, such as crunch with soft.",
+     "means": "Your cook may be using the senses.",
+     "next": "Ask, \"What would you swap if one was missing?\""
+    },
+    {
+     "see": "Takes only one thing.",
+     "means": "One thing is a snack too.",
+     "next": "Ask, \"What would go well with it?\""
+    },
+    {
+     "see": "Says it must be healthy.",
+     "means": "Your cook has heard that word a lot.",
+     "next": "Say, \"It must taste good to you and suit you. All foods can have a place.\""
+    }
+   ],
+   "safety": "Wash hands with soap for 20 seconds before and after. Rinse fruit and vegetables under running water, without soap. Check allergies: milk, wheat, egg, sesame. Use a sharp knife only with a grown-up beside. Put cut fruit, yogurt, cheese and egg back into the cold within 2 hours. Make no remarks on how much anybody eats."
+  },
+  "the-ready-box": {
+   "title": "The ready box",
+   "materials": "A clear box with a lid, {food}, and paper for a tally.",
+   "setup": "Day 1: put out {food}, whole and uncut, in the drawer or on the counter. Day 2: the same food, washed and cut into {cut}, in a clear box at eye level in the refrigerator. Use the same amount on both days. Tell the family it is for everybody, and say no more.",
+   "say": "Ask first, \"On which day will more be eaten?\" In the evening count what is left. Ask, \"What made the difference, the work or the seeing? How could you test only one of them? What do you want to find ready next week?\"",
+   "watch": [
+    {
+     "see": "Plans a test that changes only one thing.",
+     "means": "Your cook may think like a researcher.",
+     "next": "Do it: cut, but behind the milk."
+    },
+    {
+     "see": "There is no difference.",
+     "means": "Two days are few, and hunger changes.",
+     "next": "Say, \"That is a result. Let's try a week.\""
+    },
+    {
+     "see": "Talks people into eating it.",
+     "means": "Your cook wants to win.",
+     "next": "Say, \"Then we test your talking, not the box.\""
+    }
+   ],
+   "safety": "Cut fruit and vegetables stay in the refrigerator. Use them within a few days. A grown-up cuts a melon. Use sharp knives for the rest only with a grown-up beside. For a child under 4, cook hard vegetables soft or grate them finely, and give fruit in very small, soft pieces. Nobody is praised or blamed for eating."
+  },
+  "taste-and-change": {
+   "title": "Taste and change",
+   "materials": "You need half a cup of the base ({base}), a bowl, a fork, clean teaspoons, and these: {extra}.",
+   "setup": "The cook starts with {base} only and adds one thing at a time: {extra}.",
+   "say": "Say, \"Taste it plain. What is missing: sour, salty, fresh?\" Then, \"Add a very little of one thing, stir, and taste with a clean spoon.\" Ask, \"How can you tell that it is enough? What could you do if there is too much salt?\" Adding more of the base helps.",
+   "watch": [
+    {
+     "see": "Adds a pinch and tastes again.",
+     "means": "Your cook may cook by tasting.",
+     "next": "Say, \"Write the recipe down for me.\""
+    },
+    {
+     "see": "Pours it all in.",
+     "means": "Your cook is impatient, or used to recipes.",
+     "next": "Start a second, small bowl and compare."
+    },
+    {
+     "see": "Uses the same spoon again.",
+     "means": "That is easy to forget.",
+     "next": "Say, \"A clean one each time. Others will eat from it.\""
+    }
+   ],
+   "safety": "Check allergies: milk, sesame, garlic. A can's edge is sharp, so a grown-up opens it. Put the dip into the cold within 2 hours and eat it within a few days. Wash hands with soap for 20 seconds before and after."
+  },
+  "is-that-true-about-snacks": {
+   "title": "Is that true about snacks?",
+   "materials": "Nothing is needed.",
+   "setup": "Say, \"You hear this: {claim}.\"",
+   "say": "Ask, \"What is right in it, and what is not? What would you answer?\" One answer: {answer}. Then ask, \"How could you check it?\"",
+   "watch": [
+    {
+     "see": "Answers that it depends, and says on what.",
+     "means": "Your cook may be thinking about the person and the food.",
+     "next": "Ask, \"For whom would it be true?\""
+    },
+    {
+     "see": "Names good foods and bad foods.",
+     "means": "Your cook hears it often.",
+     "next": "Say, \"No food is bad. Some we eat on most days, some now and then.\""
+    },
+    {
+     "see": "Agrees, because it sounds right.",
+     "means": "It is a clever sentence.",
+     "next": "Ask, \"Who says it, and do they sell something?\""
+    }
+   ],
+   "safety": "This is talk only. Nobody's eating or body is a topic. If a child worries a lot about eating, or stops eating many foods, talk with their doctor."
+  }
+ },
+ "lines": {
+  "small-guest": "A guest of two years sits at the table. What about this snack? Tap one. Then tap the check mark.",
+  "small-guest.no": "It is round, hard, sticky or tough, so it can block a small throat.",
+  "small-guest.ok": "It is soft or runny and needs hardly any chewing.",
+  "small-guest.sticky": "A thick lump sticks in the throat. A thin layer spread on soft bread is another thing.",
+  "small-guest.sticky2": "They swell and stick, and a small throat can close around them.",
+  "small-guest.lump": "A firm lump of cheese can block a small throat. Grated finely it is fine.",
+  "small-guest.chewy": "It is soft but sticky and hard to chew, so a lump can block a small throat.",
+  "small-guest.shape": "Cut lengthwise it is no longer round, so it does not fill a small throat.",
+  "small-guest.thin": "Spread thinly it does not make a lump."
+ }
+}

@@ -1,0 +1,405 @@
+{
+ "topic": "waiting-and-patience",
+ "understand": {
+  "what": "waiting = something you want is not here yet | you can wait and be cross, sad or wriggly all the same",
+  "patience": "patience = getting through the wait, not liking it",
+  "help": "short waits, an end child can see or hear, something to do, and a grown-up who keeps the promise all make it easier",
+  "grows": "it often gets easier as children grow and as they practise; some find it harder than others, and that is no fault",
+  "time": "some things need time and cannot be hurried",
+  "not-wait": "some things must not wait: hurt, scared, needs the toilet, danger, someone is being hurt | call at once, also when a grown-up is busy",
+  "how_sure": "in one study children waited far less when the grown-up had broken a promise before, so not waiting can make sense | waiting for a sweet at 4 was once said to foretell later life; larger later studies found a much weaker link to school results at 15 and no reliable one to life at 26, and researchers still argue about it: draw no conclusion about child's future"
+ },
+ "can": {
+  "pass": {
+   "claim": "transfer",
+   "does": "gives a toy something to do while it waits"
+  },
+  "real": {
+   "claim": "produce",
+   "does": "spends a short, real wait with the adult, any way child likes"
+  },
+  "boss": {
+   "claim": "produce",
+   "does": "makes the adult wait, and says when it is over"
+  },
+  "time": {
+   "claim": "explain",
+   "does": "sees that some things need time"
+  },
+  "call": {
+   "claim": "explain",
+   "does": "tells what need not wait from what can"
+  },
+  "feel": {
+   "claim": "produce",
+   "does": "notices what a wait is like with and without something to do"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "i-keep-my-word",
+   "can": "real",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "want": [
+      "I will read you the book",
+      "we will play the game together",
+      "we will go outside together"
+     ],
+     "end": [
+      "when I have put away these five things",
+      "when this song is over",
+      "when I have wiped the table"
+     ],
+     "do": [
+      "find three things that are red",
+      "sing with me",
+      "help me"
+     ]
+    }
+   },
+   "materials": "none, or what the wait needs",
+   "setup": "choose a real wait, a short one, for something child wants | what you promise: {want} | promise only what you know for sure will come",
+   "ask": "say what comes and when, with an end child can see or hear: {want}, {end} | offer something to do, such as: {do} | then keep your word, at once, also if child was loud | say: that was a wait, and here it is | no praise needed for being quiet",
+   "watch": [
+    {
+     "see": "sings, talks, wriggles or looks away",
+     "means": "has found a way through",
+     "next": "leave it be"
+    },
+    {
+     "see": "asks again and again",
+     "means": "the end is hard to picture",
+     "next": "show what is left: two plates more, one verse more"
+    },
+    {
+     "see": "cannot do it, cries or grabs",
+     "means": "too long for today",
+     "next": "make it shorter; next time half as long"
+    },
+    {
+     "see": "did not trust that it would come",
+     "means": "may have waited in vain before; it happens to us all",
+     "next": "small promises for some days, each one kept"
+    },
+    {
+     "see": "you could not keep your word",
+     "means": "life",
+     "next": "say so: I said it, and it did not work out; I am sorry; say when it will be"
+    }
+   ],
+   "safety": "no score, no prize for waiting | not for food when child is really hungry, nor for the toilet, a hurt or a fright: these come at once"
+  },
+  {
+   "id": "what-can-pip-do-meanwhile",
+   "can": "pass",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "in a line at the store",
+      "could": "count hats, lean on its grown-up, carry something"
+     },
+     {
+      "place": "in the waiting room at the doctor's",
+      "could": "look at a book, play I spy, draw on paper"
+     },
+     {
+      "place": "at the table, and the food is not ready",
+      "could": "fold napkins, tell a story, sing softly"
+     },
+     {
+      "place": "beside the swing, and someone else is on it",
+      "could": "ask for a turn, dig nearby, choose another thing to play"
+     }
+    ]
+   },
+   "materials": "a toy as Pip",
+   "setup": "say: Pip is {place} | it takes a long, long time | Pip says: I cannot wait any more!",
+   "ask": "ask: what could Pip do in the meantime, right there? show me with Pip | then ask for one more | could be: {could}",
+   "watch": [
+    {
+     "see": "finds something that can be done there",
+     "means": "sees that a wait can be filled",
+     "next": "ask: which one would you take along for yourself?"
+    },
+    {
+     "see": "says: nothing, just wait",
+     "means": "true, and long",
+     "next": "say: Pip tries, and it is hard; what could its eyes do? its voice?"
+    },
+    {
+     "see": "has Pip push to the front, shout or run off",
+     "means": "wants it to be over",
+     "next": "ask: what happens then? play it; then find another way"
+    },
+    {
+     "see": "says Pip is bad at waiting because it is cross",
+     "means": "may think patient means glad",
+     "next": "say: Pip may be cross and still wait"
+    },
+    {
+     "see": "has Pip ask how long it takes",
+     "means": "a good idea",
+     "next": "the grown-up tells Pip, or says: I do not know, I will tell you when I do"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "you-say-go",
+   "can": "boss",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "building something out of blocks",
+      "want": "knock on the finished house and visit"
+     },
+     {
+      "job": "drawing a picture",
+      "want": "see the picture"
+     },
+     {
+      "job": "setting out a pretend meal",
+      "want": "come and eat the pretend soup"
+     }
+    ]
+   },
+   "materials": "something for child to do: {job}",
+   "setup": "swap places: today you are the one who has to wait | child does: {job} | you want to {want}",
+   "ask": "say: I would like to {want}; you tell me when, I have to wait | wait and let it show, kindly: wriggle, hum, ask once: is it soon? | say what you do about it: I will hum, that makes it easier | when child says go, say: thank you, and do it | ask: how was it, to be the one who says when?",
+   "watch": [
+    {
+     "see": "enjoys it and makes you wait long",
+     "means": "being the boss is a treat",
+     "next": "wait as long as you can; if you have to stop, say why"
+    },
+    {
+     "see": "says go at once",
+     "means": "likes to give, or finds it hard to look on",
+     "next": "say: that was kind; try again and let me hum one song"
+    },
+    {
+     "see": "gives you something to do",
+     "means": "knows what helps",
+     "next": "do it; use the same idea for child another day"
+    },
+    {
+     "see": "takes no notice",
+     "means": "is deep in own work",
+     "next": "sit by; that is what waiting is like"
+    }
+   ],
+   "safety": "no teasing, no pretend crying | block towers no higher than child's chest"
+  },
+  {
+   "id": "it-will-not-be-hurried",
+   "can": "time",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "cardboard | a little water | three spoons",
+      "start": "press a wet hand on dry cardboard, so that a dark print shows",
+      "done": "the print is gone",
+      "see": "the print fades slowly and in the end is gone; thick cardboard takes longer"
+     },
+     {
+      "need": "a clear plastic cup of cold water | food color | three spoons",
+      "start": "let one drop of food color fall into still water, and do not stir",
+      "done": "all the water has the same color",
+      "see": "the color spreads by itself, also while nobody looks; how long it takes is different each time"
+     },
+     {
+      "need": "a washcloth | water | three spoons",
+      "start": "wring out a wet washcloth and hang it over a chair that may get damp",
+      "done": "the washcloth is dry",
+      "see": "it is still wet after a song, and dry only much later, perhaps tomorrow"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "set it up together: {start} | it is done when {done} | lay three spoons in a row and say what each one means: after one song, after the next meal, not before tomorrow",
+   "ask": "say: let us bet: when will it be done? | child turns over the spoon for own bet; you may bet too | ask: can we make it hurry by calling to it? try | then go away and do something else | look again after a song, then after the next meal, and tomorrow if it is not done | what you will see: {see}",
+   "watch": [
+    {
+     "see": "goes off to play and comes back to look",
+     "means": "can leave a slow thing alone",
+     "next": "ask: what did it do while we were gone?"
+    },
+    {
+     "see": "wants to stay and watch",
+     "means": "likes to see it happen",
+     "next": "stay for one song; tell each other what you see"
+    },
+    {
+     "see": "has an idea to help it along, such as wind or stirring",
+     "means": "sees that some things do speed it up",
+     "next": "try it on a second one and compare"
+    },
+    {
+     "see": "bets wrong",
+     "means": "nobody can know it the first time",
+     "next": "say: now we know; what else takes that long?"
+    },
+    {
+     "see": "forgets it",
+     "means": "the wait was no trouble",
+     "next": "call child when it is done"
+    }
+   ],
+   "safety": "wipe up drips | food color stains; adult handles it | empty the water after"
+  },
+  {
+   "id": "call-or-can-it-wait",
+   "can": "call",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "wants to show a drawing",
+      "two": "has fallen, and its knee is bleeding",
+      "answer": "Lulu",
+      "calm": "the drawing",
+      "urgent": "the bleeding knee",
+      "after": "then ask: and what can Pip do meanwhile?"
+     },
+     {
+      "one": "smells smoke",
+      "two": "wants to know what is for supper",
+      "answer": "Pip",
+      "calm": "supper",
+      "urgent": "the smoke",
+      "after": "then all three toys go outside at once and take nothing; supper can wait"
+     },
+     {
+      "one": "needs the toilet very badly",
+      "two": "has finished a puzzle",
+      "answer": "Pip",
+      "calm": "the puzzle",
+      "urgent": "the toilet",
+      "after": "then ask: and what can Lulu do meanwhile?"
+     },
+     {
+      "one": "wants a story",
+      "two": "sees the baby put a coin in its mouth",
+      "answer": "Lulu",
+      "calm": "the story",
+      "urgent": "the coin in the baby's mouth",
+      "after": "then ask: and what can Pip do meanwhile?"
+     }
+    ]
+   },
+   "materials": "two toys, Pip and Lulu | a third toy as the grown-up, on the phone",
+   "setup": "say: the grown-up is busy on the phone | Pip: {one} | Lulu: {two}",
+   "ask": "ask: who must call the grown-up right now? | answer: the one who is hurt, scared, needs the toilet or sees danger; here: {answer} | child lets that one call, loudly | the grown-up drops the phone and comes | {after} | adult says: with a thing like that you never wait for me, also when I am busy",
+   "watch": [
+    {
+     "see": "lets the right one call",
+     "means": "tells a thing that cannot wait from one that can",
+     "next": "ask: what else would you call me for at once?"
+    },
+    {
+     "see": "lets both call",
+     "means": "calling is always allowed",
+     "next": "say: yes, both may; who does the grown-up go to first?"
+    },
+    {
+     "see": "has both wait",
+     "means": "may have learned: never interrupt",
+     "next": "say: not when somebody is hurt, scared, needs the toilet or sees danger; let us hear a loud call"
+    },
+    {
+     "see": "says that {calm} cannot wait",
+     "means": "it matters a lot to child",
+     "next": "say: yes, that matters too; and {urgent}? what happens if nobody comes for that?"
+    }
+   ],
+   "safety": "pretend only | show the loud call away from ears"
+  },
+  {
+   "id": "the-same-minute-twice",
+   "can": "feel",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "do": [
+      "sing as many songs as fit in",
+      "hop, wave and stretch",
+      "tell each other what you see in the room"
+     ]
+    }
+   },
+   "materials": "a timer or a phone clock | what you need for the second minute",
+   "setup": "say: we wait for one minute, two times, and find out if it is the same | set the timer where child does not watch it",
+   "ask": "first minute: sit and do nothing at all | second minute: {do} | ask: which one was longer for you? | both were the same on the clock | it can seem different to each of you; any answer is right | tell your own",
+   "watch": [
+    {
+     "see": "says the empty one was longer",
+     "means": "many people find that",
+     "next": "say: then we know a trick for the next line"
+    },
+    {
+     "see": "says the busy one was longer",
+     "means": "so it was for child",
+     "next": "say: for me it was the other way, or the same; take it as it is"
+    },
+    {
+     "see": "cannot tell",
+     "means": "comparing two times is hard",
+     "next": "ask only: which one would you like to do again?"
+    },
+    {
+     "see": "does not sit through the first",
+     "means": "a minute of nothing is long",
+     "next": "stop there; that tells you something too; try it with ten slow breaths"
+    }
+   ],
+   "safety": "no score | clear floor, no socks on a slippery floor | stop at the first wobble | battery cover of a timer shut tight"
+  }
+ ],
+ "left_out": {
+  "score, chart or sticker for waiting": "a short wait can be the sensible choice, and waiting is never marked",
+  "the sweet-now-or-two-later game": "known as a test; tells nothing sure about a child",
+  "taking turns with an instrument": "taking-turns-with-music has it",
+  "freeze when the music stops": "sound-and-silence has it; it is stopping, not waiting",
+  "any screen task": "a tablet cannot tell why a child did not wait"
+ }
+}

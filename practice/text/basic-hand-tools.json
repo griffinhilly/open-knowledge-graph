@@ -1,0 +1,116 @@
+{
+ "title": "Basic hand tools",
+ "intro": "Your child is learning that each hand tool does one kind of job: driving, turning, gripping, measuring or checking. The tip or the jaws must fit, and a tool that slips is the wrong fit.",
+ "errors": {
+  "more-is-better": {
+   "means": "Your child may think more always works better.",
+   "next": "Ask, \"What does the extra push do to the nail, the screw or the nut?\""
+  },
+  "wrong-tool": {
+   "means": "Your child may only be looking at whether the tool touches.",
+   "next": "Ask, \"Does the tool fill the slot, or hold two flat sides?\""
+  },
+  "skips-a-step": {
+   "means": "Your child may be in a hurry to see a result.",
+   "next": "Ask, \"What should you find out before you start?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be mixing up two names.",
+   "next": "Look at pictures of both, side by side."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Look at a picture together and ask what it does."
+  }
+ },
+ "tasks": {
+  "which-tool": {
+   "title": "Which tool?",
+   "about": "This checks whether your child can pick the tool for a job."
+  },
+  "what-went-wrong": {
+   "title": "What went wrong?",
+   "about": "This checks whether your child can find why a job went wrong."
+  },
+  "first-tries-on-scrap": {
+   "title": "Does it fit?",
+   "materials": "You need {things}. The dough is shop-bought or made from a recipe that cooks it.",
+   "setup": "This is a model on a table: {model}.",
+   "say": "Do it slowly: {steps}. Then look. Ask, \"What happened, and why?\" The answer: {look}. Then ask, \"Which real tool is this about, and what would a grown-up do when it slips?\" The grown-up stops and changes the size or the angle, and does not push harder.",
+   "watch": [
+    {
+     "see": "Says that the one that fits does the job.",
+     "means": "Your child may see that fit matters more than force.",
+     "next": "Ask, \"Which other tool has to fit?\""
+    },
+    {
+     "see": "Pushes harder when it slips.",
+     "means": "Most people do that.",
+     "next": "Ask, \"What did the extra push do to the dough?\""
+    },
+    {
+     "see": "The piece is spoiled.",
+     "means": "This is what a model is for.",
+     "next": "Smooth the dough and start again."
+    }
+   ],
+   "safety": "Use child-safe scissors with blunt tips, sitting down. The dough is not for eating. Never use dough made with raw flour, because it can carry germs. Check for wheat allergy, keep the dough from pets, because of the salt, and wash hands after. Small pieces are a choking risk for a child under 3 or one who mouths things. Real tools are for a grown-up."
+  },
+  "read-the-bubble": {
+   "title": "Read the bubble",
+   "materials": "A level. A phone app will do for a first look, though less exactly. Paper and a pencil.",
+   "setup": "Guess first by eye: is it straight, and which end is high? Then set the level on {place}, {how}.",
+   "say": "Read the bubble. Turn the level end for end in the same place and read again. A good level says the same both times. Then, {judge}. Say, \"The bubble goes to the high side. How do you know?\" Answer: it is lighter than the liquid around it.",
+   "watch": [
+    {
+     "see": "It reads the same after turning it round.",
+     "means": "You may be able to trust the reading and the tool.",
+     "next": "Use it before the next shelf or picture goes up."
+    },
+    {
+     "see": "The two readings differ.",
+     "means": "The level itself is off, or it moved.",
+     "next": "Wipe both faces and try again. If they still differ, use another level."
+    },
+    {
+     "see": "The low side is said to be where the bubble is.",
+     "means": "This is very common.",
+     "next": "Tilt the level in your hand and watch which way the bubble runs."
+    },
+    {
+     "see": "The eye and the bubble disagree.",
+     "means": "Walls and floors nearby can fool the eye.",
+     "next": "Trust the bubble, and look at what the eye compared it with."
+    }
+   ],
+   "safety": "Keep your feet on the floor, with no ladder and no chair for this. Take loose things off a shelf before you measure it."
+  }
+ },
+ "lines": {
+  "tool": "Which tool does this job? Tap one. Then tap the check mark.",
+  "tool.why": "Each tool is shaped for one kind of push, turn, grip or reading. Pick the one made for this job.",
+  "wrong.slip": "What is the likely cause? Tap one. Then tap the check mark.",
+  "wrong.slip.why": "A tip that is too small, or the other kind, cannot fill the slot. It slips and chews the metal.",
+  "wrong.nut": "What should have been used? Tap one. Then tap the check mark.",
+  "wrong.nut.why": "Pliers touch only small parts of the nut and slide over its corners. A wrench holds two flat sides.",
+  "wrong.split": "What would help most? Tap one. Then tap the check mark.",
+  "wrong.split.why": "A thick nail near an end pushes the wood apart. A thinner one, farther in, puts less strain on it.",
+  "wrong.bent": "What is the better next step? Tap one. Then tap the check mark.",
+  "wrong.bent.why": "More blows bend a bent nail further. A grown-up pulls it out and starts straight with light taps.",
+  "wrong.knife": "What is the main danger? Tap one. Then tap the check mark.",
+  "wrong.knife.why": "A blade is not made to be twisted. It can slip or snap close to the other hand.",
+  "wrong.bubble": "Which end should go up? Tap one. Then tap the check mark.",
+  "wrong.bubble.why": "The bubble is lighter than the liquid and goes to the higher end. So the other end is low.",
+  "wrong.wall": "What should the grown-up do? Tap one. Then tap the check mark.",
+  "wrong.wall.why": "Wires often run up or down from an outlet, and a nail can hit one. Choose another place.",
+  "wrong.chip": "What was missing? Tap one. Then tap the check mark.",
+  "wrong.chip.why": "Chips fly from nails, screws and wood, and an eye has no second chance.",
+  "tool.hammer": "A hammer has a heavy head to drive nails and a claw to pull them.",
+  "tool.flat": "One straight slot needs one flat blade that fills it.",
+  "tool.cross": "A cross in the screw needs a cross-shaped tip: a Phillips screwdriver.",
+  "tool.wrench": "A nut or a hex bolt has flat sides. A wrench's jaws hold two of them.",
+  "tool.pliers": "Long thin jaws reach into narrow places and hold or bend small things.",
+  "tool.tape": "This asks how long or how wide. A tape measure gives the number.",
+  "tool.level": "This asks whether something is straight. The bubble in a level shows it."
+ }
+}

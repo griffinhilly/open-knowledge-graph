@@ -1,0 +1,195 @@
+{
+ "title": "Kinds of families",
+ "intro": "Your child is learning that families are made up in many ways, and that names, looks, blood or one house do not decide who is family. People in a family should look after each other.",
+ "errors": {
+  "house-or-blood-is-care": {
+   "means": "Children often define family by who lives there and by blood.",
+   "next": "Ask, \"What does somebody do here?\""
+  },
+  "care-not-seen": {
+   "means": "Your child may be looking for hugs and big words.",
+   "next": "Ask, \"Who is better off because of it?\""
+  },
+  "goes-by-habit": {
+   "means": "Your child may be answering from habit.",
+   "next": "Ask, \"Which words tell who did it?\""
+  },
+  "must-be-one-kind": {
+   "means": "Your child may know one kind of family best.",
+   "next": "Ask, \"What does the text say about how they manage?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be settling on the first one that seems to fit.",
+   "next": "Read all three, then try each one before choosing."
+  },
+  "does-not-know-it-yet": {
+   "means": "The word or idea may be new, or it may be a guess.",
+   "next": "Read the clue again and say in your own words what it tells."
+  }
+ },
+ "tasks": {
+  "what-people-do": {
+   "title": "What people do",
+   "about": "Your child tells what people do for each other from facts about names, looks and houses."
+  },
+  "family-words": {
+   "title": "Family words",
+   "about": "Your child matches words such as cousin and foster parent to what they mean."
+  },
+  "who-did-it": {
+   "title": "Who did it",
+   "about": "Your child finds out from the text who does what."
+  },
+  "mend-the-form": {
+   "title": "Mend the form",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this out: {form}",
+   "say": "\"Who could not fill this in, or would feel left out?\" For example, {who}. Your child changes it so everybody can use it. Test it with three made-up families. One way: {fix}. Ask, \"Where have you seen something like this?\"",
+   "watch": [
+    {
+     "see": "Finds wording that needs no special case.",
+     "means": "Your child may see the form from places other than their own.",
+     "next": "Offer it to somebody who really makes such forms."
+    },
+    {
+     "see": "Adds one more box for one more kind.",
+     "means": "That is a good first step.",
+     "next": "Test it with the next family. Ask, \"Does it fit now?\""
+    },
+    {
+     "see": "Says, \"They can just leave it empty.\"",
+     "means": "That is one way.",
+     "next": "Ask, \"Would you rather get that one or a new one?\""
+    },
+    {
+     "see": "Starts to tell about their own family.",
+     "means": "That is their choice.",
+     "next": "Listen. Ask nothing your child did not bring up."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child may need a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "values": {
+    "School form: Name of mother ____ Name of father ____": "School form: Name of mother ____ Name of father ____",
+    "Draw the people who belong to you, and where you live, if you like. An empty box.": "an empty box marked \"Draw the people who belong to you, and where you live, if you like\"",
+    "boxes you can add or leave empty, with your own words under them": "boxes you can add or leave empty, with your own words under them",
+    "Grown-ups who look after you: ____ (as many lines as you need)": "\"Grown-ups who look after you: ____\" with as many lines as needed",
+    "Dear families and friends": "\"Dear families and friends\""
+   }
+  },
+  "what-would-you-say": {
+   "title": "What would you say",
+   "materials": "Nothing needed.",
+   "setup": "Say, \"Here is make-believe. On the playground somebody said: {claim}\"",
+   "say": "\"Is that right? What could you say, kindly and clearly?\" One view: {view}. Play it: you say the sentence and your child answers. Then ask, \"What could a friend who stands beside them do?\"",
+   "watch": [
+    {
+     "see": "Answers with a reason and without being mean.",
+     "means": "Your child may be able to use it for real.",
+     "next": "Swap parts."
+    },
+    {
+     "see": "Agrees with the wrong claim.",
+     "means": "Your child may have heard it often.",
+     "next": "Tell of a real or storybook family that shows the opposite."
+    },
+    {
+     "see": "Argues against every claim.",
+     "means": "One of them is right. They are mixed.",
+     "next": "Ask, \"Is there anything true in it?\""
+    },
+    {
+     "see": "Is quiet or upset.",
+     "means": "It may be close to home.",
+     "next": "Stop, and say, \"You do not have to explain your family to anybody.\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child may need a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "values": {
+    "she is: adoptive parents are parents, by law and in daily life; somebody may also have birth parents they think of": "she is, because adoptive parents are parents by law and in daily life, and somebody may also think of birth parents",
+    "one can have two homes; home is not a count of houses": "one can have two homes, and home is not a count of houses",
+    "right; what counts is that people are safe and looked after": "that is right, and what counts is that people are safe and looked after",
+    "they can: people in one family can look very different, and looks do not decide it": "they can be brothers, since people in one family can look very different",
+    "not so: a family with one parent is a whole family; he may miss somebody, or not; that is his to say": "a family with one parent is a whole family, and only he can say if he misses somebody"
+   }
+  },
+  "a-family-picture": {
+   "title": "A family picture",
+   "materials": "Paper and pencils, or clay, buttons and cut paper.",
+   "setup": "\"Make a picture of a family {way}. It can be yours, part of yours or made up. You need not tell me which.\"",
+   "say": "Your child makes it, and you make one too. If your child wants to talk about it, ask, \"What are they doing for each other?\"",
+   "watch": [
+    {
+     "see": "Makes up a family.",
+     "means": "A made-up family is as good as any other.",
+     "next": "If your child likes, ask what they are called."
+    },
+    {
+     "see": "Puts in a pet, a friend, or somebody far away or who has died.",
+     "means": "They count for your child.",
+     "next": "Say, \"I see they belong here.\""
+    },
+    {
+     "see": "Leaves somebody out.",
+     "means": "It can mean nothing at all, such as no room on the paper.",
+     "next": "Do not ask about it."
+    },
+    {
+     "see": "Does not want to.",
+     "means": "Nobody has to.",
+     "next": "Offer the made-up one, or leave it."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child may need a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Buttons are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "cares": "Is this how they look after each other, or only who or where? Tap one. Then tap the check mark.",
+  "cares.c": "Somebody does something for someone else. Looking after is something people do.",
+  "cares.w": "It tells who they are, how they are alike or where they live. It does not tell what they do for each other.",
+  "word": "Which word fits? Tap one. Then tap the check mark.",
+  "word.why": "The clue tells how the two people are tied to each other.",
+  "who.soup": "Who made the soup? Tap one. Then tap the check mark.",
+  "who.soup.why": "The text says Grandpa Per made it. No mother is named.",
+  "who.bike": "Who mended the bike? Tap one. Then tap the check mark.",
+  "who.bike.why": "Dad held the lamp. Mom put the chain back on.",
+  "who.two-homes": "Which one is true? Tap one. Then tap the check mark.",
+  "who.two-homes.why": "She lives with one parent some days and the other the rest.",
+  "who.three": "What does the story tell about them? Tap one. Then tap the check mark.",
+  "who.three.why": "Sorting, carrying and finding socks make three jobs for three people.",
+  "who.foster": "Which one is true? Tap one. Then tap the check mark.",
+  "who.foster.why": "His foster parents cook for him, and he still phones his mother.",
+  "who.couple": "Which one is true? Tap one. Then tap the check mark.",
+  "who.couple.why": "A family does not need children. It is Sam's sister they see on Fridays.",
+  "who.hair": "Who cut his hair? Tap one. Then tap the check mark.",
+  "who.hair.why": "The story says his big brother did it.",
+  "who.night": "Who looks after whom? Tap one. Then tap the check mark.",
+  "who.night.why": "Each of them does something for the other.",
+  "word.niece": "A daughter of your brother or sister is your niece. A son is your nephew.",
+  "word.grandfather": "Your parent's father is your grandfather. Your parent's brother is your uncle.",
+  "word.great": "A grandparent's mother is one step further back. She is your great-grandmother.",
+  "word.stepbrother": "A stepbrother comes in by a marriage. A half brother shares one parent with you.",
+  "word.half": "You share one parent, so he is your half brother. A stepbrother shares none.",
+  "word.step": "A stepparent comes into the family by marrying your parent.",
+  "word.foster": "For a time means a foster parent. An adoptive parent is a parent for good.",
+  "word.adopt": "By law and for good means an adoptive parent. A foster parent cares for you for a time.",
+  "word.cousin": "A child of your aunt or uncle is your cousin.",
+  "word.nephew": "A son of your brother or sister is your nephew. A daughter is your niece."
+ }
+}

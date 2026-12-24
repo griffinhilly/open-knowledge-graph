@@ -1,0 +1,527 @@
+{
+ "topic": "flowers-and-pollination",
+ "understand": {
+  "job": "a flower is where a plant makes its seeds",
+  "what": "pollination: pollen gets from the parts that make it to the sticky top of the part where seeds form, in the same flower or another one of the same kind",
+  "who": "insects, birds, bats, wind and sometimes water carry it; some flowers use their own pollen",
+  "aim": "the visitor comes for food; bees also gather pollen to eat; helping the plant is not their aim",
+  "after": "then a tiny tube grows from the pollen to the egg cells, seeds form, and the part around them becomes the fruit",
+  "notsame": "pollen is not a seed, and carrying pollen is not the same as spreading seeds"
+ },
+ "can": {
+  "order": {
+   "claim": "produce",
+   "does": "puts the way from flower to fruit in order"
+  },
+  "carrier": {
+   "claim": "transfer",
+   "does": "works out from the look of a flower who carries its pollen"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "gives reasons about pollen, visitors and seeds"
+  },
+  "parts": {
+   "claim": "recognize",
+   "does": "finds the parts of a real flower that make and catch pollen"
+  },
+  "model": {
+   "claim": "explain",
+   "does": "tests with a model why a fuzzy visitor carries more"
+  }
+ },
+ "errors": {
+  "expects-an-animal": {
+   "looks": "says an animal carries this pollen, but it is the wind",
+   "suggests": "may think that every flower needs a bee",
+   "next": "ask: what would a bee come for? is there color, smell, or something to drink?"
+  },
+  "expects-the-wind": {
+   "looks": "says the wind carries this pollen, but it is an animal",
+   "suggests": "may think that only bright flowers have visitors",
+   "next": "ask: who is awake at night? who likes that smell?"
+  },
+  "mixes-pollen-and-seeds": {
+   "looks": "takes pollen for a seed, or burrs for pollen",
+   "suggests": "may mix up two kinds of traveling",
+   "next": "say: pollen travels from flower to flower, before there is a seed; a seed travels away from the plant when it is ready"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the question the other way round, or started from the end",
+   "next": "ask: which one is at the very start?"
+  },
+  "swaps-two-steps": {
+   "looks": "has one or two steps out of place",
+   "suggests": "may know the start and the end but not the middle",
+   "next": "ask: could this step happen if that one had not happened yet?"
+  },
+  "thinks-any-pollen-will-do": {
+   "looks": "says pollen from another kind works",
+   "suggests": "may think that pollen is all the same",
+   "next": "ask: could a tulip have daisy seeds?"
+  },
+  "thinks-flowers-are-for-show": {
+   "looks": "says the flower is only there to be pretty",
+   "suggests": "may think of flowers in a vase",
+   "next": "ask: what is left on the plant when the petals are gone?"
+  },
+  "thinks-fruit-comes-anyway": {
+   "looks": "says there is fruit without pollen",
+   "suggests": "may not link flower, pollen and fruit",
+   "next": "ask: what was the apple before it was an apple?"
+  },
+  "thinks-it-must-travel-by-bee": {
+   "looks": "says a flower can never use its own pollen",
+   "suggests": "may have learned one way as the only way",
+   "next": "say: many do need another plant; peas, for example, do not"
+  },
+  "thinks-visitors-want-to-help": {
+   "looks": "says the bee comes to help the plant",
+   "suggests": "the most usual idea: insects are thought to do it on purpose",
+   "next": "ask: what does the bee get there?"
+  }
+ },
+ "lines": {
+  "apple-story": "from a bud to an apple. put these in order",
+  "apple-story.why": "pollen must reach the flower before seeds can form; the part around the seeds then swells into the apple",
+  "bee-trip": "follow a bee. put these in order",
+  "bee-trip.why": "the pollen sticks by accident, rides along, and rubs off at the next flower",
+  "carrier": "who or what carries the pollen of this flower?",
+  "carrier.wind": "the wind needs no colors, no scent and no sweet drink; such flowers are small and plain, and make a lot of light dust",
+  "carrier.visitor": "color, smell or something to eat calls visitors; bees, flies, moths, birds or bats carry the pollen",
+  "pollen-why.bee-aim": "why did the bee go there?",
+  "pollen-why.bee-aim.why": "bees come for nectar and pollen to eat; the plant gets help without the bee knowing",
+  "pollen-why.cold-spring": "what will you see in summer?",
+  "pollen-why.cold-spring.why": "most cherry flowers need pollen from another tree, and bees carry it; no pollen, no cherry",
+  "pollen-why.daisy-tulip": "will the tulip make seeds from it?",
+  "pollen-why.daisy-tulip.why": "pollen works in flowers of the same kind, or a very close one",
+  "pollen-why.pea": "what is true of this pea flower?",
+  "pollen-why.pea.why": "some flowers, such as peas, can use their own pollen; many others need it from another plant",
+  "pollen-why.burrs": "what is traveling here?",
+  "pollen-why.burrs.why": "pollination comes before the seed; carrying ripe seeds away is a later step",
+  "pollen-why.petals-fall": "what may the bump become?",
+  "pollen-why.petals-fall.why": "the petals have done their work; the part with the young seeds grows into the fruit",
+  "pollen-why.dust": "what is the dust for?",
+  "pollen-why.dust.why": "pollen is needed so that seeds can form; it is not a seed itself",
+  "pollen-why.grass": "why does it need no bright petals?",
+  "pollen-why.grass.why": "petals are signals for animals; grass pollen flies on the wind",
+  "pollen-why.vase": "what is their job on the plant?",
+  "pollen-why.vase.why": "flowers bloomed long before there were people; seeds are made in them"
+ },
+ "tasks": [
+  {
+   "id": "from-flower-to-fruit",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "apple-story",
+      "steps": [
+       "A closed bud sits on the twig.",
+       "White petals open wide.",
+       "A bee leaves pollen on the sticky middle.",
+       "Seeds start to form deep inside.",
+       "A big red apple hangs there."
+      ]
+     },
+     {
+      "id": "bee-trip",
+      "steps": [
+       "A bee smells something sweet.",
+       "It crawls into a flower and drinks.",
+       "Yellow dust sticks to its hair.",
+       "It lands on a second flower.",
+       "Some of the dust rubs off there."
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "who-carries-the-pollen",
+   "can": "carrier",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "carrier",
+    "groups": {
+     "wind": "the wind",
+     "visitor": "an animal"
+    },
+    "items": [
+     {
+      "t": "meadow grass",
+      "g": "wind",
+      "e": {
+       "visitor": "expects-an-animal"
+      }
+     },
+     {
+      "t": "an oak tree",
+      "g": "wind",
+      "e": {
+       "visitor": "expects-an-animal"
+      }
+     },
+     {
+      "t": "a corn plant",
+      "g": "wind",
+      "e": {
+       "visitor": "expects-an-animal"
+      }
+     },
+     {
+      "t": "a birch, with long hanging tassels",
+      "g": "wind",
+      "e": {
+       "visitor": "expects-an-animal"
+      }
+     },
+     {
+      "t": "a rye plant",
+      "g": "wind",
+      "e": {
+       "visitor": "expects-an-animal"
+      }
+     },
+     {
+      "t": "a flower with much light, dry dust",
+      "g": "wind",
+      "e": {
+       "visitor": "expects-an-animal"
+      }
+     },
+     {
+      "t": "a flower with no petals and no nectar",
+      "g": "wind",
+      "e": {
+       "visitor": "expects-an-animal"
+      }
+     },
+     {
+      "t": "an apple blossom",
+      "g": "visitor",
+      "e": {
+       "wind": "expects-the-wind"
+      }
+     },
+     {
+      "t": "a pumpkin flower",
+      "g": "visitor",
+      "e": {
+       "wind": "expects-the-wind"
+      }
+     },
+     {
+      "t": "clover",
+      "g": "visitor",
+      "e": {
+       "wind": "expects-the-wind"
+      }
+     },
+     {
+      "t": "a pale flower that smells sweet at night",
+      "g": "visitor",
+      "e": {
+       "wind": "expects-the-wind"
+      }
+     },
+     {
+      "t": "a brown flower that smells of bad meat",
+      "g": "visitor",
+      "e": {
+       "wind": "expects-the-wind"
+      }
+     },
+     {
+      "t": "a long red flower with nectar deep inside",
+      "g": "visitor",
+      "e": {
+       "wind": "expects-the-wind"
+      }
+     },
+     {
+      "t": "a flower with sticky, heavy pollen",
+      "g": "visitor",
+      "e": {
+       "wind": "expects-the-wind"
+      }
+     },
+     {
+      "t": "a hazel bush, with hanging catkins",
+      "g": "wind",
+      "e": {
+       "visitor": "expects-an-animal"
+      }
+     },
+     {
+      "t": "ragweed",
+      "g": "wind",
+      "e": {
+       "visitor": "expects-an-animal"
+      }
+     },
+     {
+      "t": "a cattail at the edge of a pond",
+      "g": "wind",
+      "e": {
+       "visitor": "expects-an-animal"
+      }
+     },
+     {
+      "t": "a sunflower",
+      "g": "visitor",
+      "e": {
+       "wind": "expects-the-wind"
+      }
+     },
+     {
+      "t": "a snapdragon",
+      "g": "visitor",
+      "e": {
+       "wind": "expects-the-wind"
+      }
+     },
+     {
+      "t": "lavender",
+      "g": "visitor",
+      "e": {
+       "wind": "expects-the-wind"
+      }
+     }
+    ]
+   },
+   "items": 12
+  },
+  {
+   "id": "what-happens-to-the-seeds",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "pollen-why",
+    "items": [
+     {
+      "id": "bee-aim",
+      "a": "To get food",
+      "no": {
+       "To help the flower": "thinks-visitors-want-to-help",
+       "To plant the dust in the ground": "mixes-pollen-and-seeds"
+      },
+      "show": "A bee leaves a flower with yellow dust on its legs."
+     },
+     {
+      "id": "cold-spring",
+      "a": "Fewer cherries than usual",
+      "no": {
+       "More flowers": "thinks-fruit-comes-anyway",
+       "As many cherries as in other years": "thinks-fruit-comes-anyway"
+      },
+      "show": "The cherry trees bloom. It is cold and wet, and hardly any bees fly."
+     },
+     {
+      "id": "daisy-tulip",
+      "a": "It is the wrong kind of pollen.",
+      "no": {
+       "Any pollen will do.": "thinks-any-pollen-will-do",
+       "It will make daisy-tulips.": "thinks-any-pollen-will-do"
+      },
+      "show": "Pollen from a daisy lands in a tulip."
+     },
+     {
+      "id": "pea",
+      "a": "It can make seeds alone.",
+      "no": {
+       "It still needs a bee to bring pollen.": "thinks-it-must-travel-by-bee",
+       "Its pollen only works in another garden.": "thinks-it-must-travel-by-bee"
+      },
+      "show": "A pea flower is still closed. Its own pollen falls on its own sticky part."
+     },
+     {
+      "id": "burrs",
+      "a": "Ripe seeds",
+      "no": {
+       "Pollen, since an animal carries it": "mixes-pollen-and-seeds",
+       "Pollen that has dried": "mixes-pollen-and-seeds"
+      },
+      "show": "Prickly burrs ride home in a dog's fur. There are seeds inside."
+     },
+     {
+      "id": "petals-fall",
+      "a": "An apple",
+      "no": {
+       "A new flower with petals": "thinks-flowers-are-for-show",
+       "Nothing, the flower was sick": "thinks-flowers-are-for-show"
+      },
+      "show": "The petals of an apple blossom fall. A small green bump is left."
+     },
+     {
+      "id": "dust",
+      "a": "It helps to make seeds.",
+      "no": {
+       "It is the seed of a new flower.": "mixes-pollen-and-seeds",
+       "It colors the flower.": "thinks-flowers-are-for-show"
+      },
+      "show": "You touch the inside of a flower. Yellow dust sticks to your finger."
+     },
+     {
+      "id": "grass",
+      "a": "The wind needs no signals.",
+      "no": {
+       "It is too young.": "thinks-flowers-are-for-show",
+       "It does not need any pollen for its seeds.": "thinks-fruit-comes-anyway"
+      },
+      "show": "Grass has flowers too. They are tiny and green."
+     },
+     {
+      "id": "vase",
+      "a": "Making seeds",
+      "no": {
+       "Making the garden look pretty": "thinks-flowers-are-for-show",
+       "Making honey for the bees": "thinks-visitors-want-to-help"
+      },
+      "show": "A child says: flowers are there to look nice for us."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "open-a-flower",
+   "can": "parts",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "flower": "a tulip",
+      "mid": "a thick green post in the middle with a sticky, three-part top",
+      "dusty": "six stalks around it with dark or yellow dust",
+      "note": "the green post is where the seeds would form"
+     },
+     {
+      "flower": "a large garden flower that you know is safe to touch, such as a hibiscus or a pumpkin blossom",
+      "mid": "one stalk or knob in the middle, often sticky at the tip",
+      "dusty": "tips with yellow dust; a pumpkin plant has some flowers with dust and others with a sticky knob and a tiny pumpkin below",
+      "note": "look below the petals: a swelling there is where seeds form"
+     },
+     {
+      "flower": "a dandelion",
+      "mid": "two tiny curls at the top of each yellow strip",
+      "dusty": "yellow dust all over the curls and strips",
+      "note": "each yellow strip is a whole small flower; you hold more than a hundred of them"
+     }
+    ]
+   },
+   "materials": "{flower}, from a shop or your own garden | white paper | a magnifying glass if you have one",
+   "setup": "lay the flower on the white paper indoors, in good light | open it gently, petal by petal | keep all the parts",
+   "ask": "ask: where is the dust made? where could dust stick? point first, then touch with a fingertip | answer: the dust is on {dusty}; the sticky place is {mid} | {note} | ask: how could dust get from here to there, or to another flower? | then ask your child to draw it and mark the two places",
+   "watch": [
+    {
+     "see": "finds dust and sticky place, and links them",
+     "means": "may see what the parts are for",
+     "next": "ask: what would a bee touch first on its way to the sweet drink?"
+    },
+    {
+     "see": "finds no dust",
+     "means": "the flower is young or old, or bred without much pollen",
+     "next": "try a fresher flower, or rub a white tissue gently inside"
+    },
+    {
+     "see": "says the dust is seeds",
+     "means": "often mixed up",
+     "next": "open the thick lower part together: the seeds would form in there"
+    },
+    {
+     "see": "likes the petals best",
+     "means": "they are made to be noticed",
+     "next": "ask: who else is supposed to notice them?"
+    }
+   ],
+   "safety": "only flowers you know are safe; not lilies if a cat lives with you (all of the plant, the pollen too, can kill a cat), no lily of the valley or foxglove (poisonous) | nothing in the mouth | pollen allergy or asthma: look, do not sniff or touch | pollen stains clothes | magnifying glass away from the sun | wash hands after"
+  },
+  {
+   "id": "fuzzy-bee-smooth-bee",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dust": "cocoa powder",
+      "other": "the back of a spoon",
+      "third": "press the cotton ball only once, then visit three empty plates in a row. what happens to the dust? (less on each one)"
+     },
+     {
+      "dust": "cornstarch, on dark plates or dark paper",
+      "other": "a smooth button or coin",
+      "third": "visit a flower of another kind in between: a third plate. what is lost there? (dust that never reaches the right flower)"
+     },
+     {
+      "dust": "dry breadcrumbs, crushed very fine",
+      "other": "a pencil with no fuzz",
+      "third": "make the bee's body bigger with a second cotton ball. what changes? (more dust is carried)"
+     }
+    ]
+   },
+   "materials": "two plates | {dust} | a cotton ball: the fuzzy bee | {other}: the smooth bee",
+   "setup": "one plate is a flower with dust: a thin ring of {dust}, with an empty middle where the sweet drink would be | the other plate is an empty flower",
+   "ask": "say: the bee only wants the drink in the middle. it must cross the dust | ask: which bee will carry more dust, the cotton ball or {other}? say your bet | try both the same way: touch the dust once, then touch the empty flower | usual result: the cotton ball picks up more, though it does not always let go of all of it | ask: did the bee want to carry dust? | then: {third}",
+   "watch": [
+    {
+     "see": "says fuzz carries more, and the bee did not mean to",
+     "means": "may have the main idea",
+     "next": "ask: what would a flower for hummingbirds have to do to dust the bird?"
+    },
+    {
+     "see": "rolls the bee in the dust on purpose",
+     "means": "fun, but it hides the point",
+     "next": "say: our bee only came for a drink"
+    },
+    {
+     "see": "the smooth one carries as much",
+     "means": "it was damp or pressed harder",
+     "next": "dry it, and touch lightly both times"
+    },
+    {
+     "see": "asks if this makes seeds",
+     "means": "a good question about the model",
+     "next": "say: no, it only shows the ride; seeds need living flowers of the same kind"
+    }
+   ],
+   "safety": "do not blow the powder or breathe it in; keep it away from eyes; not with asthma, or use tiny paper crumbs instead | cotton balls, buttons and coins: choking risk for a child under 3 or one who mouths things | wipe up after, wash hands"
+  }
+ ],
+ "left_out": {
+  "names of all flower parts": "only what the child can find: petals, pollen tips, sticky middle",
+  "watching bees": "in the lesson, with safety",
+  "bees dying out": "numbers differ by kind and place; not needed here",
+  "moving pollen with a cotton swab": "in the lesson"
+ },
+ "sources": [
+  "https://www.nps.gov/subjects/pollinators/what-is-a-pollinator.htm",
+  "https://utheses-gateway.univie.ac.at/api/document/get/file/56097 (summary only)",
+  "https://library.iated.org/view/LIMINANAMORCILLO2017SCI (summary only)"
+ ]
+}

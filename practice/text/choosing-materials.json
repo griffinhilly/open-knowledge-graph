@@ -1,0 +1,163 @@
+{
+ "title": "Choosing materials",
+ "intro": "Your child is learning to start with the job a part must do, and then pick a material whose behavior fits. Every choice gives something up.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up hard and stiff, or light and bendy.",
+   "next": "Try both on one thing. Ask, \"Can you scratch it? Can you bend it?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "The word may be new, or the tap may be a guess.",
+   "next": "Find something in the room that has this property."
+  },
+  "strongest-is-best": {
+   "means": "Your child may think that strong always wins.",
+   "next": "Ask, \"What does this part have to do? Does it need strength at all?\""
+  },
+  "costly-is-best": {
+   "means": "Your child may think that price shows quality.",
+   "next": "Ask, \"What would the money buy here?\""
+  },
+  "misses-a-need": {
+   "means": "Your child may have looked at one need only.",
+   "next": "Read the needs again and check each one."
+  }
+ },
+ "tasks": {
+  "which-property": {
+   "title": "Name the property",
+   "about": "This checks whether your child can name the property that does the job."
+  },
+  "pick-for-the-job": {
+   "title": "Pick for the job",
+   "about": "This checks whether your child can pick a material for a need and see why the others fail."
+  },
+  "three-small-tests": {
+   "title": "Three small tests",
+   "materials": "You need {things}. Also paper and a pencil, and for the test cups and a spoon, or books, an eraser and a ruler, or plates and ice.",
+   "setup": "The job is to {need}. Lay everything out.",
+   "say": "Your child touches each one and bets which is best, middle and worst. The test: {how}. Ask, \"What did we keep the same, so that it is fair?\" The usual result: {usual}. Compare it with the bet. Then go on: {more}",
+   "watch": [
+    {
+     "see": "Says which property did it, not only which one won.",
+     "means": "Your child may be linking a material with a job.",
+     "next": "Ask, \"For which other job would the winner be a bad choice?\""
+    },
+    {
+     "see": "Bets on the one that looks best or costs most.",
+     "means": "Your child may be going by looks.",
+     "next": "Ask, \"What does the job need?\" Then feel for that."
+    },
+    {
+     "see": "Changes two things at once.",
+     "means": "Your child cannot yet tell what made the difference.",
+     "next": "Say, \"Only the material may change.\""
+    },
+    {
+     "see": "Gets another result than usual.",
+     "means": "Tears, thickness and folds matter.",
+     "next": "Look for the reason together and do it once more."
+    }
+   ],
+   "safety": "Small pieces: choking risk for a child under 3 or one who mouths things. Ice: from the freezer with a dry cloth or a spoon, not with a wet hand; ice cubes are a choking risk too. Scissors with round tips: sitting down, blades closed in the palm when carried, a grown-up in the room; thick cardboard: a grown-up cuts it. Foil edges are sharp: fold them in. Wipe wet floors, empty the cups after.",
+   "values": {
+    "lay each one across the same gap between two books, as wide as a hand; the ends rest a finger’s width on each book; put a small eraser in the middle, measure how far the middle sinks": "lay each one across the same gap between two books, as wide as a hand, with the ends resting a finger’s width on each book. Put a small eraser in the middle and measure how far the middle sinks",
+    "paper sinks most and often falls through; box cardboard sinks least; it is stiffer along its ridges than across them": "paper sinks most and often falls through. Box cardboard sinks least, and it is stiffer along its ridges than across them",
+    "wrap one ice cube in each, all the same size, put each on its own plate in the same place, look every ten minutes and wrap it up again quickly; it can take an hour or two": "wrap one ice cube in each, all the same size, and put each on its own plate in the same place. Look every ten minutes and wrap it up again quickly. It can take an hour or two"
+   }
+  },
+  "one-thing-many-parts": {
+   "title": "One thing, many parts",
+   "materials": "You need {thing}, paper and a pencil.",
+   "setup": "Lay {thing} in front of you. Nothing is taken apart.",
+   "say": "Your child draws it and points an arrow at each different material. For each arrow ask, \"What is the job of this part? Which property helps?\" For you: {parts}. Then cover one arrow and ask, \"What could you use there if this material did not exist?\" Ask, \"What is the name of the thing, and what are the names of its materials?\"",
+   "watch": [
+    {
+     "see": "Gives a job and a property for each part.",
+     "means": "Your child may see that one thing is made of several materials.",
+     "next": "Ask, \"Which part will wear out first? What would you change?\""
+    },
+    {
+     "see": "Calls the thing and the material by the same name.",
+     "means": "This is a common mix-up: a glass is a thing, glass is a material.",
+     "next": "Ask, \"Which other things are made of it?\""
+    },
+    {
+     "see": "Says strong for every part.",
+     "means": "Your child may have one word for many properties.",
+     "next": "Ask, \"Does it have to bend? Be light? Keep water out?\""
+    },
+    {
+     "see": "Finds a part that is not on your list.",
+     "means": "Your child may well be right.",
+     "next": "Ask how you both could check."
+    }
+   ],
+   "safety": "The umbrella stays closed near faces. Pencils and pens: point down when walking about. Small pieces: choking risk for a child under 3 or one who mouths things."
+  },
+  "made-of-the-wrong-stuff": {
+   "title": "The wrong stuff",
+   "materials": "Paper and a pencil.",
+   "setup": "Say, \"A shop sells {odd}.\"",
+   "say": "Your child draws it in use and says what happens. Ask, \"Which property is missing?\" One answer: {bad}. Then turn it round: \"Who could be glad of it, and when?\" One answer: {good}. Then your child invents the next odd thing, and you say what goes wrong.",
+   "watch": [
+    {
+     "see": "Names the property, not only that it is silly.",
+     "means": "Your child may be able to use the idea on a new thing.",
+     "next": "Ask, \"What is the smallest change that would mend it?\""
+    },
+    {
+     "see": "Laughs and says it cannot work.",
+     "means": "That is a start.",
+     "next": "Ask, \"What exactly happens first? And then?\""
+    },
+    {
+     "see": "Finds a good use of their own.",
+     "means": "It is as good as the one on the card.",
+     "next": "Ask, \"What would you write in the ad?\""
+    }
+   ],
+   "safety": "Talk and drawing only: nothing is built to wear or to eat with. Pencils and pens: point down when walking about."
+  }
+ },
+ "lines": {
+  "prop": "Which property does the job here? Tap one. Then tap the check mark.",
+  "prop.why": "Find what the thing has to do, then name how the material behaves.",
+  "prop.p0": "The lake must not get through: that is waterproof.",
+  "prop.p1": "The socks stay dry because the puddle cannot get through the rubber.",
+  "prop.p2": "Stiff means that it hardly bends under a load.",
+  "prop.p3": "The top must not bend: that is stiff.",
+  "prop.p4": "It has to change its shape and not break.",
+  "prop.p5": "The foot rolls, so the sole must roll with it.",
+  "prop.p6": "Hard means that other things scarcely scratch it.",
+  "prop.p7": "The harder one scratches and cuts the softer one.",
+  "prop.p8": "It weighs little for its size.",
+  "prop.p9": "A heavy kite would stay on the ground.",
+  "prop.p10": "The drops go into the gaps between the threads.",
+  "prop.p11": "The spill is inside the sponge now.",
+  "prop.p12": "Light goes through the wall of the jar.",
+  "prop.p13": "It also keeps the sea out, but looking needs light to come through.",
+  "prop.p14": "Heat goes only slowly through the thick, dry cloth. Lifting a hot pan is a job for a grown-up.",
+  "prop.p15": "The wall lets heat out only slowly.",
+  "pick.handle": "What would you make the handle of? Tap one. Then tap the check mark.",
+  "pick.handle.why": "Glass would shatter and cardboard would fold. Wood is tough and takes up some of the shaking. Many good handles are steel with a rubber grip.",
+  "pick.parcel": "What goes around the cup? Tap one. Then tap the check mark.",
+  "pick.parcel.why": "Crumpled paper is mostly air: light, and it gives way. Marble and steel are heavy and hard.",
+  "pick.plant": "What do you tie it with? Tap one. Then tap the check mark.",
+  "pick.plant.why": "The cloth bends and spreads the pull. A thin wire would cut into the stem, and a dry twig snaps.",
+  "pick.sign": "Which sign lasts longest? Tap one. Then tap the check mark.",
+  "pick.sign.why": "Paper and cardboard get soft when wet. Paint keeps water away from the metal.",
+  "pick.bowl": "Which bowl do you take? Tap one. Then tap the check mark.",
+  "pick.bowl.why": "Glass can break and iron is heavy to carry. The label must say that it is made for food and for heat.",
+  "pick.curtain": "What should the curtain be like? Tap one. Then tap the check mark.",
+  "pick.curtain.why": "The job is to stop light. Thick, dark cloth stops more of it. The price does not.",
+  "pick.pan": "What is a good plan? Tap one. Then tap the check mark.",
+  "pick.pan.why": "Heat runs fast through metal and slowly through wood. Two parts, two jobs, two materials.",
+  "pick.fair": "Which test is fair? Tap one. Then tap the check mark.",
+  "pick.fair.why": "Only the cloth may be different. Then the difference comes from the cloth.",
+  "pick.bridge": "What must the new material be? Tap one. Then tap the check mark.",
+  "pick.bridge.why": "It does not break, so it is strong enough. It bends too much: it is not stiff enough.",
+  "pick.window": "Which would suit it best? Tap one. Then tap the check mark.",
+  "pick.window.why": "Steel would stop the ball and the light too. Clear, tough plastic lets light in and does not shatter easily."
+ }
+}

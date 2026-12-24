@@ -23,10 +23,23 @@ status: validated
 Children separate a mixed set of objects into groups based on one chosen attribute (color, size, or shape). Sorting develops categorization skills and logical thinking.
 
 ## How It's Best Learned
-Provide objects (buttons, blocks, pictures) and ask to sort by color, size, or shape. Use hula hoops or boxes to create groups. Sort real classroom items (red/not red).
+1. Sort by one easy difference, with everything else the same, such as big and small spoons.
+2. Ask one yes-or-no question of every thing: does it have a handle? The "no" things make a group too.
+3. Ask the same question with things that differ in many ways. Size and color do not matter now.
+4. Sort by hand only, soft or hard, from a cloth bag with no looking.
+5. Let your child give the rule while you sort. Near the end put one in the wrong place and see whether your child notices.
+6. Try something in between, such as a middle-sized sock or a sock with one stripe. Talk about where it goes. A third group is fine.
+
+Color is one rule among others, and some children see colors differently. If your child is stuck, use four things and one difference, and say the question again for each one.
+
+Use a cloth bag only, never plastic, and no bag over a head. Use nothing breakable or sharp. Small objects are a choking risk for a child under 3 or one who mouths things. Use socks, spoons, lids or large blocks in place of buttons.
 
 ## Common Misconceptions
-Creating multiple groups based on different attributes rather than one consistent rule. Misidentifying the attribute.
+- Starts by one rule and drifts to another: red, red, big red, big blue. Say the rule for each thing and use fewer things.
+- Sorts only the things that fit and leaves the rest. Say the others are a group too: the "not" ones.
+- Puts together things that are used together, such as a spoon with a cup. It is a sensible link; then ask the rule's question again.
+- Sorts by color when asked for size. Show one of each, big and small, name them, then start.
+- Thinks the groups have to be the same size. Count them; six and two is fine.
 
 ## Questions
 
@@ -35,7 +48,7 @@ Creating multiple groups based on different attributes rather than one consisten
   type: multiple-choice
   options:
     - "She should have sorted by size instead of color from the beginning"
-    - "She changed her sorting rule in the middle, so the group no longer follows one consistent attribute"
+    - "She changed her sorting rule from color to size in the middle"
     - "She put too many crayons in one group — groups should be equal in size"
     - "Blue and red are similar colors, so placing them together is acceptable"
   answer: 1
@@ -54,7 +67,7 @@ Creating multiple groups based on different attributes rather than one consisten
 - question: "When you sort objects correctly by one attribute, every object in your collection can be placed into exactly one group."
   type: true-false
   answer: true
-  explanation: "A well-defined single attribute creates clear, non-overlapping groups — every object belongs somewhere and no object belongs in two places at once. If you sort by color, every object is some color and belongs to exactly one color group. This property (called exhaustiveness and mutual exclusivity) is what makes the sort logically sound."
+  explanation: "With one clear rule, such as has a handle or has no handle, each thing goes in one group. Some things do not fit neatly, such as a sock that is half red and half blue. Then people agree on something, such as a group for mixed ones or a rule that any red at all counts. After that, each thing has one place again."
 
 - question: "A correct sort typically produces groups that are equal in size."
   type: true-false
@@ -71,7 +84,7 @@ Creating multiple groups based on different attributes rather than one consisten
 
 Look around the room right now. There are probably many different objects near you — some are big, some are small. Some are red, some are blue, some are yellow. Some are round, some are square. **Sorting** means putting things into groups so that the objects in each group share something in common. That shared thing is called an **attribute**.
 
-When you sort by *one* attribute, you pick just one way that things can be alike or different — color, or size, or shape — and you use only that rule to make your groups. If you sort by color, every red thing goes in one group and every non-red thing goes somewhere else. You don't also think about size at the same time. Just color. One rule, all the way through.
+When you sort by *one* attribute, you pick just one way that things can be alike or different — color, or size, or shape — and you use only that rule to make your groups. If the rule is red or not red, each red thing goes in one group and each thing that is not red goes in the other. If a sock is half red, decide first where such socks go, and keep to it. You don't also think about size at the same time. Just color. One rule, all the way through.
 
 Here's why the "one rule" part matters: if you change your rule in the middle, your groups won't make sense. Imagine sorting crayons by color and putting all the red ones together — then suddenly you also move a big blue crayon into that group because it's big. Now the group has a mix of red crayons *and* a blue one, and no one can tell what the rule was. Keeping one consistent rule is what makes the groups meaningful.
 

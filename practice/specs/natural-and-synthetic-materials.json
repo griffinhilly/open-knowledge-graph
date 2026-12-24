@@ -1,0 +1,796 @@
+{
+ "topic": "natural-and-synthetic-materials",
+ "understand": {
+  "nat": "a natural material was made by plants, animals or the earth; people may cut, spin, tan or polish it",
+  "syn": "a synthetic material was made by people, who used chemistry to turn substances into new ones; plastics, nylon, polyester",
+  "from": "synthetic materials start from things out of the earth too, mostly oil and gas",
+  "between": "paper, glass, steel and pottery start natural and are changed a lot; people do not all sort them the same way; a good sorting says what was changed",
+  "both": "one thing can be a mix: cotton with polyester",
+  "good": "natural does not mean safe or better, synthetic does not mean bad; it depends on the job and on what happens to it later"
+ },
+ "can": {
+  "origin": {
+   "claim": "recognize",
+   "does": "says whether a material came from a plant or an animal, or is synthetic"
+  },
+  "which": {
+   "claim": "recognize",
+   "does": "knows a material from how it is made"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "judges a claim about natural and synthetic things"
+  },
+  "label": {
+   "claim": "transfer",
+   "does": "guesses from the feel, then reads the label"
+  },
+  "dry": {
+   "claim": "explain",
+   "does": "plans a fair test with two cloths"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "chooses a material for a job and argues for the other one too"
+  }
+ },
+ "errors": {
+  "plant-or-animal": {
+   "looks": "mixes up plant and animal",
+   "suggests": "may not know yet where it comes from",
+   "next": "ask: did it grow on a plant, or did an animal make it?"
+  },
+  "looks-synthetic": {
+   "looks": "calls a smooth, shiny or thin natural thing synthetic",
+   "suggests": "many smooth and shiny things are plastic",
+   "next": "ask: did a plant or an animal make the stuff itself?"
+  },
+  "feels-like-wool": {
+   "looks": "calls a soft synthetic cloth natural",
+   "suggests": "it feels like wool or cotton",
+   "next": "read the label inside: the feel cannot tell you"
+  },
+  "wrong-group": {
+   "looks": "puts it in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "ask: what made you choose that one?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "chooses a name that is close to the right one",
+   "suggests": "may know the group and not yet the difference",
+   "next": "say one thing that is true of only one of the two"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses a name that does not fit the clue",
+   "suggests": "the name or the clue may be new",
+   "next": "look at the clue again together: which word in it helps most?"
+  },
+  "natural-means-good": {
+   "looks": "takes natural as safe or better",
+   "suggests": "ads use the word that way",
+   "next": "ask: would you eat any mushroom you find?"
+  },
+  "job-and-material": {
+   "looks": "chooses a cloth that does not suit the job",
+   "suggests": "may choose by name or feel",
+   "next": "ask: what does the job need most?"
+  },
+  "shaped-means-synthetic": {
+   "looks": "says cutting, painting or a factory makes it synthetic",
+   "suggests": "a factory made the thing, though not the wood",
+   "next": "ask: is it still wood inside?"
+  },
+  "not-real": {
+   "looks": "says plastic is not real matter",
+   "suggests": "people say a plastic flower is not real",
+   "next": "ask: does it weigh something? does it take up room?"
+  },
+  "one-plastic": {
+   "looks": "takes all plastics for one and the same stuff",
+   "suggests": "one word is used for all of them",
+   "next": "bend a bag, a bottle and a bucket: are they alike?"
+  },
+  "one-answer-for-rubber": {
+   "looks": "is sure without a clue",
+   "suggests": "many materials do have one answer",
+   "next": "ask: what would you need to read to know?"
+  },
+  "all-one-kind": {
+   "looks": "gives one kind for a mix",
+   "suggests": "may think a thing must be one or the other",
+   "next": "read the numbers on the label together"
+  },
+  "both-last": {
+   "looks": "does not expect cotton to rot faster than plastic",
+   "suggests": "both look the same for the first weeks",
+   "next": "ask: what happens to old leaves? and to an old bag by the road?"
+  }
+ },
+ "lines": {
+  "made-from": "where does this material come from?",
+  "made-from.p": "a plant grew it; people only cleaned, cut, spun or pressed it",
+  "made-from.a": "an animal made it, or it was part of an animal",
+  "made-from.s": "no plant or animal made this stuff; people used chemistry to make it",
+  "made-from.cork": "it is the bark of a tree, the cork oak",
+  "made-from.linen": "linen is spun from the stems of flax, a plant",
+  "made-from.silk": "silkworms, which are caterpillars, spin the silk",
+  "made-from.leather": "leather is the skin of an animal, treated so that it lasts",
+  "made-from.down": "down is the soft under-feathers of ducks and geese",
+  "made-from.wax": "bees make the wax for their combs",
+  "which-material": "which material is this?",
+  "which-material.why": "the clue tells what it started as and what was done to it",
+  "material-claim.ad": "what is wrong with this ad?",
+  "material-claim.ad.why": "poison ivy and many mushrooms are natural; the word does not tell whether something is safe",
+  "material-claim.tent": "which cloth would you take?",
+  "material-claim.tent.why": "coated nylon is thin, light and lets no rain through; plain cotton and wool soak water up",
+  "material-claim.chair": "what is the wood in the chair?",
+  "material-claim.chair.why": "sawing and painting change the shape and the outside; the wood itself was made by a tree",
+  "material-claim.matter": "what do you answer?",
+  "material-claim.matter.why": "whatever has weight and takes up room is matter, whoever made it",
+  "material-claim.plastics": "what does this show?",
+  "material-claim.plastics.why": "plastic is a family name; each kind has its own strengths",
+  "material-claim.eraser": "is its rubber natural or synthetic?",
+  "material-claim.eraser.why": "there are both kinds, and both bounce; you need to know how this rubber was made",
+  "material-claim.shirt": "what is the cloth?",
+  "material-claim.shirt.why": "cotton threads are natural and polyester threads are synthetic; this shirt has both",
+  "material-claim.soil": "what will you find?",
+  "material-claim.soil.why": "tiny living things in soil can feed on cotton; they can do hardly anything with the plastic of a bag",
+  "material-claim.mushroom": "does that make it safe to eat?",
+  "material-claim.mushroom.why": "natural only tells where it comes from; never eat one you found",
+  "material-claim.raincoat": "what would you make it of?",
+  "material-claim.raincoat.why": "the plastic coat keeps the rain out; paper and plain cotton soak it up",
+  "material-claim.spun": "what is the cloth?",
+  "material-claim.spun.why": "the machines gave it a shape; the cotton plant made the stuff",
+  "material-claim.two-cups": "which of the two is matter?",
+  "material-claim.two-cups.why": "both have weight and take up room",
+  "material-claim.fleece": "what is it made of?",
+  "material-claim.fleece.why": "polyester is synthetic; soft and warm does not tell you where a thread comes from",
+  "material-claim.helmet": "how can that be?",
+  "material-claim.helmet.why": "plastics are a big family, and helmets are made thick, too",
+  "material-claim.leaf-cup": "what is most likely left?",
+  "material-claim.leaf-cup.why": "tiny living things in the soil eat the leaf; most plastic lasts for a very long time"
+ },
+ "tasks": [
+  {
+   "id": "plant-animal-or-synthetic",
+   "can": "origin",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "made-from",
+    "groups": {
+     "p": "a plant",
+     "a": "an animal",
+     "s": "synthetic: made with chemistry"
+    },
+    "items": [
+     {
+      "t": "Cotton balls",
+      "g": "p",
+      "e": {
+       "a": "plant-or-animal",
+       "s": "looks-synthetic"
+      }
+     },
+     {
+      "t": "A pin board of real cork",
+      "g": "p",
+      "e": {
+       "a": "plant-or-animal",
+       "s": "looks-synthetic"
+      },
+      "w": "cork"
+     },
+     {
+      "t": "A linen towel",
+      "g": "p",
+      "e": {
+       "a": "plant-or-animal",
+       "s": "looks-synthetic"
+      },
+      "w": "linen"
+     },
+     {
+      "t": "A bamboo stick",
+      "g": "p",
+      "e": {
+       "a": "plant-or-animal",
+       "s": "looks-synthetic"
+      }
+     },
+     {
+      "t": "A hat woven from wheat straw",
+      "g": "p",
+      "e": {
+       "a": "plant-or-animal",
+       "s": "looks-synthetic"
+      }
+     },
+     {
+      "t": "A shiny silk scarf",
+      "g": "a",
+      "e": {
+       "p": "plant-or-animal",
+       "s": "looks-synthetic"
+      },
+      "w": "silk"
+     },
+     {
+      "t": "A sheep wool sock",
+      "g": "a",
+      "e": {
+       "p": "plant-or-animal",
+       "s": "looks-synthetic"
+      }
+     },
+     {
+      "t": "A leather belt",
+      "g": "a",
+      "e": {
+       "p": "plant-or-animal",
+       "s": "looks-synthetic"
+      },
+      "w": "leather"
+     },
+     {
+      "t": "Down in a warm jacket",
+      "g": "a",
+      "e": {
+       "p": "plant-or-animal",
+       "s": "looks-synthetic"
+      },
+      "w": "down"
+     },
+     {
+      "t": "Beeswax",
+      "g": "a",
+      "e": {
+       "p": "plant-or-animal",
+       "s": "looks-synthetic"
+      },
+      "w": "wax"
+     },
+     {
+      "t": "A soft polyester fleece",
+      "g": "s",
+      "e": {
+       "p": "feels-like-wool",
+       "a": "feels-like-wool"
+      }
+     },
+     {
+      "t": "Acrylic yarn for knitting",
+      "g": "s",
+      "e": {
+       "p": "feels-like-wool",
+       "a": "feels-like-wool"
+      }
+     },
+     {
+      "t": "A nylon rope",
+      "g": "s",
+      "e": {
+       "p": "feels-like-wool",
+       "a": "feels-like-wool"
+      }
+     },
+     {
+      "t": "A plastic flower",
+      "g": "s",
+      "e": {
+       "p": "feels-like-wool",
+       "a": "feels-like-wool"
+      }
+     },
+     {
+      "t": "A foam cup",
+      "g": "s",
+      "e": {
+       "p": "feels-like-wool",
+       "a": "feels-like-wool"
+      }
+     },
+     {
+      "t": "A basket of willow twigs",
+      "g": "p",
+      "e": {
+       "a": "plant-or-animal",
+       "s": "looks-synthetic"
+      }
+     },
+     {
+      "t": "A wooden spoon",
+      "g": "p"
+     },
+     {
+      "t": "A felt hat of rabbit hair",
+      "g": "a",
+      "e": {
+       "p": "plant-or-animal",
+       "s": "looks-synthetic"
+      }
+     },
+     {
+      "t": "Goose feathers in a pillow",
+      "g": "a",
+      "e": {
+       "p": "plant-or-animal",
+       "s": "looks-synthetic"
+      }
+     },
+     {
+      "t": "A polyester scarf that shines like silk",
+      "g": "s",
+      "e": {
+       "p": "feels-like-wool",
+       "a": "feels-like-wool"
+      }
+     },
+     {
+      "t": "Clear plastic wrap",
+      "g": "s",
+      "e": {
+       "p": "feels-like-wool",
+       "a": "feels-like-wool"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-material",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "which-material",
+    "pairs": [
+     {
+      "q": "Threads that a caterpillar spins",
+      "a": "silk",
+      "near": [
+       "wool",
+       "cotton"
+      ]
+     },
+     {
+      "q": "Fluff that grows around the seeds of a plant",
+      "a": "cotton",
+      "near": [
+       "wool",
+       "silk"
+      ]
+     },
+     {
+      "q": "Hair that is cut from a sheep",
+      "a": "wool",
+      "near": [
+       "cotton",
+       "silk"
+      ]
+     },
+     {
+      "q": "Animal skin, treated so that it lasts",
+      "a": "leather",
+      "near": [
+       "wool",
+       "paper"
+      ]
+     },
+     {
+      "q": "Sand and other minerals, melted together",
+      "a": "glass",
+      "near": [
+       "pottery",
+       "steel"
+      ]
+     },
+     {
+      "q": "Clay, shaped and baked hard",
+      "a": "pottery",
+      "near": [
+       "glass",
+       "steel"
+      ]
+     },
+     {
+      "q": "Iron with a little carbon mixed in",
+      "a": "steel",
+      "near": [
+       "glass",
+       "pottery"
+      ]
+     },
+     {
+      "q": "Wood pulp, spread thin, pressed and dried",
+      "a": "paper",
+      "near": [
+       "cotton",
+       "leather"
+      ]
+     },
+     {
+      "q": "Strong threads that chemists first made in the 1930s",
+      "a": "nylon",
+      "near": [
+       "silk",
+       "cotton"
+      ]
+     },
+     {
+      "q": "The bark of an oak tree, peeled off and light as a feather",
+      "a": "cork",
+      "near": [
+       "bamboo",
+       "leather"
+      ]
+     },
+     {
+      "q": "Threads from the stems of the flax plant",
+      "a": "linen",
+      "near": [
+       "cotton",
+       "silk"
+      ]
+     },
+     {
+      "q": "Hollow stems of a giant grass",
+      "a": "bamboo",
+      "near": [
+       "cork",
+       "straw"
+      ]
+     },
+     {
+      "q": "Dry stalks that are left when wheat is cut",
+      "a": "straw",
+      "near": [
+       "bamboo",
+       "linen"
+      ]
+     },
+     {
+      "q": "Cement, sand, stones and water, set hard",
+      "a": "concrete",
+      "near": [
+       "pottery",
+       "glass"
+      ]
+     },
+     {
+      "q": "Copper with some tin mixed in",
+      "a": "bronze",
+      "near": [
+       "steel",
+       "glass"
+      ]
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "is-the-claim-right",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "material-claim",
+    "items": [
+     {
+      "id": "ad",
+      "show": "An ad says: 100 percent natural, so it cannot harm you.",
+      "a": "Natural things can harm too.",
+      "no": {
+       "Nothing in a shop is ever natural.": "natural-means-good",
+       "Nothing. What is natural is always safe.": "natural-means-good"
+      }
+     },
+     {
+      "id": "tent",
+      "show": "A tent roof must be thin and light and keep the rain out.",
+      "a": "Nylon with a coating.",
+      "no": {
+       "Thick wool from a sheep.": "job-and-material",
+       "Plain, thin cotton cloth.": "job-and-material"
+      }
+     },
+     {
+      "id": "chair",
+      "show": "A factory saws wood, sands it, makes a chair and paints it blue.",
+      "a": "Still a natural material.",
+      "no": {
+       "Synthetic, since it came from a factory.": "shaped-means-synthetic",
+       "Synthetic, since it has been painted blue.": "shaped-means-synthetic"
+      }
+     },
+     {
+      "id": "matter",
+      "show": "Kim says: plastic is not real matter, since people made it.",
+      "a": "It has weight and takes up room.",
+      "no": {
+       "Right: only natural things are real matter.": "not-real",
+       "Right: plastic is much too light for that.": "not-real"
+      }
+     },
+     {
+      "id": "plastics",
+      "show": "A thin bag, a clear bottle and a hard toy brick are all plastic.",
+      "a": "There are many kinds of plastic.",
+      "no": {
+       "All plastic is one and the same stuff.": "one-plastic",
+       "Only one of the three is really plastic.": "one-plastic"
+      }
+     },
+     {
+      "id": "eraser",
+      "show": "Some rubber comes from the sap of a tree. Some is made from oil. An old ball says only: rubber.",
+      "a": "The word alone does not tell.",
+      "no": {
+       "Natural, since rubber comes from a tree.": "one-answer-for-rubber",
+       "Synthetic, since it bounces so very well.": "one-answer-for-rubber"
+      }
+     },
+     {
+      "id": "shirt",
+      "show": "A shirt label says: 60 percent cotton, 40 percent polyester.",
+      "a": "A mix of both kinds.",
+      "no": {
+       "Natural, since most of it is cotton.": "all-one-kind",
+       "Synthetic, since there is polyester in it.": "all-one-kind"
+      }
+     },
+     {
+      "id": "soil",
+      "show": "A cotton rag and a plastic bag lie in damp garden soil for a year.",
+      "a": "The rag has rotted much more.",
+      "no": {
+       "The bag has rotted much more.": "both-last",
+       "Neither has changed in any way.": "both-last"
+      }
+     },
+     {
+      "id": "mushroom",
+      "show": "A wild mushroom is 100 percent natural.",
+      "a": "No, some mushrooms can kill.",
+      "no": {
+       "Yes.": "natural-means-good",
+       "Yes, what grows in the woods is safe.": "natural-means-good"
+      }
+     },
+     {
+      "id": "raincoat",
+      "show": "A raincoat must bend easily and let no water through.",
+      "a": "Cloth with a plastic coat.",
+      "no": {
+       "Paper.": "job-and-material",
+       "Thick cotton cloth that feels very nice.": "job-and-material"
+      }
+     },
+     {
+      "id": "spun",
+      "show": "Machines pick cotton, clean it, spin it and weave it into cloth.",
+      "a": "Natural cotton, shaped by machines.",
+      "no": {
+       "Synthetic.": "shaped-means-synthetic",
+       "Synthetic, since so many machines worked on it.": "shaped-means-synthetic"
+      }
+     },
+     {
+      "id": "two-cups",
+      "show": "One cup is made of plastic, the other of wood.",
+      "a": "Both, the plastic one too.",
+      "no": {
+       "Neither.": "not-real",
+       "Only the wooden one, since a tree made it.": "not-real"
+      }
+     },
+     {
+      "id": "fleece",
+      "show": "A soft, warm sweater has a label: 100 percent polyester.",
+      "a": "A synthetic, however soft it is.",
+      "no": {
+       "A mix.": "all-one-kind",
+       "Something natural, since it is as soft as wool.": "feels-like-wool"
+      }
+     },
+     {
+      "id": "helmet",
+      "show": "A plastic bag tears easily. A plastic helmet is very tough.",
+      "a": "There are many kinds of plastic.",
+      "no": {
+       "Helmets are not plastic.": "one-plastic",
+       "The helmet has turned from plastic into metal.": "one-plastic"
+      }
+     },
+     {
+      "id": "leaf-cup",
+      "show": "A dry leaf and a plastic cup lie under a hedge for five years.",
+      "a": "The cup, a bit dirty.",
+      "no": {
+       "The leaf.": "both-last",
+       "Both of them, just as they were at first.": "both-last"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "feel-guess-read",
+   "can": "label",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "your child's own drawer",
+      "the laundry basket, clean clothes only",
+      "the coats and hats by the door"
+     ],
+     "guess": [
+      "your child guesses first",
+      "you guess first, then your child"
+     ]
+    }
+   },
+   "materials": "four or five clothes from {place}, with their labels still in",
+   "setup": "labels turned in, so that nobody can read them | {guess}",
+   "ask": "for each one: feel, stretch, look close. natural, synthetic or a mix? | then read the label | natural fibers: cotton, linen, wool, silk, cashmere | synthetic: polyester, nylon, acrylic, elastane or spandex | in between: viscose, rayon, modal: made from wood, changed with chemistry | count how often the guess was right | ask: what fooled us? can the fingers tell?",
+   "watch": [
+    {
+     "see": "finds that soft cloth can be either kind",
+     "means": "sees that feel is a weak clue",
+     "next": "ask: why would a maker mix two kinds in one sock?"
+    },
+    {
+     "see": "says it is natural because it is soft or warm",
+     "means": "fits wool, and fits fleece as well",
+     "next": "feel a fleece and read its label"
+    },
+    {
+     "see": "stops at rayon or viscose",
+     "means": "good: it does not fit either group well",
+     "next": "ask: what would you call the group between?"
+    },
+    {
+     "see": "no label, or too worn to read",
+     "means": "happens often",
+     "next": "put it in a group called: we do not know"
+    }
+   ],
+   "safety": "long cords and belts out of reach of small children"
+  },
+  {
+   "id": "which-cloth-dries-first",
+   "can": "dry",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "two socks about equally thick, one mostly cotton, one mostly polyester or nylon"
+     },
+     {
+      "what": "two T-shirts about equally thick, one all cotton, one all polyester"
+     }
+    ]
+   },
+   "materials": "{what} | a bowl of cool water | a place to hang them",
+   "setup": "child reads the labels and plans: what must be the same for both? | same water, same wringing, same place, hung the same way",
+   "ask": "ask before: which will be dry first? why? | dip, wring, hang; feel both every half hour | what often happens: the synthetic one is dry sooner, as its threads soak up less water; the thicker one takes longer whatever it is made of | ask: which would you take on a rainy hike? which on a hot day? does everybody have to agree?",
+   "watch": [
+    {
+     "see": "keeps water, wringing and place the same",
+     "means": "knows what makes a test fair",
+     "next": "ask: what did we not keep the same? | the thickness, perhaps"
+    },
+    {
+     "see": "says one test is enough to know it of all cloth",
+     "means": "one pair tells about that pair",
+     "next": "ask: what would you test next?"
+    },
+    {
+     "see": "the cotton one dries first",
+     "means": "can happen: thinner, or wrung harder",
+     "next": "ask: what else was different? try again"
+    },
+    {
+     "see": "says wool or cotton must win because natural is better",
+     "means": "the word sounds like praise",
+     "next": "ask: better at what?"
+    }
+   ],
+   "safety": "empty the bowl at once after, wipe up drips | hang on a rack or chair, no loose cord"
+  },
+  {
+   "id": "argue-for-the-other-one",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "a rope for a swing",
+      "a": "cotton or hemp: easy to hold, rots when it stays wet",
+      "b": "nylon or polyester: strong and does not rot, may slip in the hand"
+     },
+     {
+      "job": "a cup for a picnic",
+      "a": "pottery or bamboo: lasts long; pottery can break",
+      "b": "plastic: light, does not break, takes very long to rot away"
+     },
+     {
+      "job": "a winter sweater",
+      "a": "wool: warm even when damp; can itch or shrink",
+      "b": "polyester fleece: light, dries fast; sheds tiny plastic threads in the wash"
+     },
+     {
+      "job": "a bag for the shopping",
+      "a": "cotton: strong, can be washed; growing it takes much water",
+      "b": "plastic: light and keeps out rain; litter that lasts for a very long time"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "the job: {job} | one kind natural, one kind synthetic",
+   "ask": "ask: which would you choose, and for whom? | then change sides: child makes the best case for the other one | points that may come up: {a} | and: {b} | ask: what would you have to know about the person who will use it? | there is no one right choice",
+   "watch": [
+    {
+     "see": "gives a real plus for each kind",
+     "means": "weighs the job, not the word",
+     "next": "ask: could you mix the two?"
+    },
+    {
+     "see": "says natural is always better, or plastic is always bad",
+     "means": "heard often",
+     "next": "ask: is there a job where the other one wins? | a bike helmet, a raincoat"
+    },
+    {
+     "see": "thinks about what happens when it is thrown away",
+     "means": "looks at the whole life of a thing",
+     "next": "ask: how could it be used longer?"
+    },
+    {
+     "see": "cannot argue for the side they do not like",
+     "means": "hard at any age",
+     "next": "start for them: well, it does not break ..."
+    }
+   ],
+   "safety": "talk only: do not hang up a swing or test a rope with a person"
+  }
+ ],
+ "left_out": {
+  "sorting glass, metal and paper as natural or synthetic": "books do not agree; they are in the matching game by how they are made"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Natural_fiber",
+  "https://en.wikipedia.org/wiki/Cork_(material)",
+  "https://en.wikipedia.org/wiki/Straw_hat",
+  "https://edu.rsc.org/download?ac=15178",
+  "https://www.acs.org/middleschoolchemistry/lessonplans/chapter6/lesson12.html (summary only)",
+  "https://www.education.vic.gov.au/school/teachers/teachingresources/discipline/science/continuum/Pages/naturalproc.aspx (summary only)",
+  "https://www.guinnessworldrecords.com/world-records/636857-first-fully-synthetic-plastic (summary only)"
+ ]
+}

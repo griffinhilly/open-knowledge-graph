@@ -1,0 +1,11 @@
+{
+ "id": "building-and-constructing",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Making the top bigger than the bottom\", \"Putting bigger, heavier blocks on the bottom\", \"Stacking blocks as fast as possible\", \"Using only one block\"]",
+   "new": "  options: [\"Making the top bigger than the bottom\", \"Putting bigger, heavier blocks on the bottom\", \"Stacking the blocks as fast as you possibly can\", \"Using only one block\"]",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

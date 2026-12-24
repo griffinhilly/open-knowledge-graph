@@ -1,0 +1,143 @@
+{
+ "title": "Naming colors",
+ "intro": "Your child is learning that a color word names a color on any object and covers many shades, light and dark. Colors have no sharp edges, so people may disagree about where red stops and orange starts.",
+ "errors": {
+  "other-color": {
+   "means": "The word may be new, or this was a guess. Mixing up red and green can also come from how the eyes see color.",
+   "next": "Use only two colors for a while, such as blue and yellow. If the same mix-up comes back on different days while blue and yellow are easy, ask about it at an eye check."
+  },
+  "neighbor-color": {
+   "means": "Your child may stretch a known word over close colors. This is common.",
+   "next": "Put the two side by side and name each. If the same mix-up comes back on different days while blue and yellow are easy, ask about it at an eye check."
+  }
+ },
+ "tasks": {
+  "what-color-is-it": {
+   "title": "What color is it",
+   "materials": "You need {thing} that is {color} all over.",
+   "setup": "Hold it up {when}.",
+   "say": "\"What color is this?\" Wait for an answer. The color is {color}. If your child says nothing, put the thing out of sight. Then ask, \"Can you find me something {color}?\" Do not point.",
+   "watch": [
+    {
+     "see": "Says {color}.",
+     "means": "Your child may have the word. One try cannot show it.",
+     "next": "Ask about another {color} thing another day."
+    },
+    {
+     "see": "Says a different color word.",
+     "means": "Your child knows you are asking about color, and the exact word is still coming.",
+     "next": "Say, \"This is {color}.\" Then find one more {color} thing together."
+    },
+    {
+     "see": "Uses one color word for everything.",
+     "means": "This is a usual step.",
+     "next": "Put something {color} beside something in the color your child keeps saying, and name both."
+    },
+    {
+     "see": "Says nothing, then finds something {color} when asked.",
+     "means": "Your child may understand the word before saying it. This is usual.",
+     "next": "Keep naming colors while you play."
+    },
+    {
+     "see": "Says nothing, and finds nothing or another color.",
+     "means": "The word may be new, or your child may not feel like it.",
+     "next": "Say, \"This is {color}.\" Go on playing."
+    }
+   ],
+   "safety": "Small toys are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "while tidying up": "while cleaning up"
+   }
+  },
+  "same-color-other-thing": {
+   "title": "Same color, new thing",
+   "materials": "You need a {a} {kind}, a {b} {kind}, a {a} {other} and one more thing in a third color.",
+   "setup": "Hold up the {a} {kind}. Put the other three in front of your child.",
+   "say": "\"Which one is the same color as this?\" Do not say the color word. The match is the {a} {other}. The {b} {kind} is the same kind of thing in another color.",
+   "watch": [
+    {
+     "see": "Picks the {a} {other}.",
+     "means": "Your child may see color apart from the kind of thing.",
+     "next": "Take turns, and let your child hold one up."
+    },
+    {
+     "see": "Picks the {b} {kind}.",
+     "means": "Your child matched the kind of thing. Matching different things by color can come later than naming.",
+     "next": "Say, \"Same kind. Now look at the color: {a}, {a}.\""
+    },
+    {
+     "see": "Picks the third thing.",
+     "means": "Your child may be guessing, or may like it.",
+     "next": "Take one away and ask again with two."
+    }
+   ],
+   "safety": "Crayons, lids, blocks and small toys are a choking risk for a child under 3 or one who mouths things."
+  },
+  "many-kinds-of-one-color": {
+   "title": "Many shades of one",
+   "materials": "Nothing to gather.",
+   "setup": "Look together {place}.",
+   "say": "\"Find three {color} things. Find different kinds of {color}.\" Then ask, \"Which is the lightest? Which is the darkest?\" Any shade that people would call {color} counts.",
+   "watch": [
+    {
+     "see": "Finds light ones and dark ones.",
+     "means": "Your child may know that one word covers many shades.",
+     "next": "Ask for a made-up name for each shade."
+    },
+    {
+     "see": "Finds only one shade of {color}.",
+     "means": "For now, the word may mean one strong shade.",
+     "next": "Show a lighter or darker one and say, \"This is {color} too.\""
+    },
+    {
+     "see": "Brings a close color, such as orange for red.",
+     "means": "Colors that are close share an edge.",
+     "next": "Hold them side by side and ask what your child would call each."
+    },
+    {
+     "see": "Mixes red with green, green with brown, or blue with purple.",
+     "means": "This can happen while learning, and can also come from how the eyes see color.",
+     "next": "If the same mix-up comes back on different days while blue and yellow are easy, ask about it at an eye check."
+    }
+   ],
+   "safety": "On a walk, hold hands near streets. Look at plants, but do not taste them."
+  },
+  "named-color-easy": {
+   "title": "Find that color",
+   "about": "This checks whether your child can pick a named color when the choices look very different."
+  },
+  "named-color-close": {
+   "title": "Close colors",
+   "about": "Here some choices are close to the named color. Can your child still pick it?"
+  },
+  "where-does-it-change": {
+   "title": "Where does it change",
+   "materials": "You need {stuff}, about 6 in all, in colors running from {a} through {mid} to {b}.",
+   "setup": "Put the most {a} one at one end and the most {b} one at the other.",
+   "say": "\"Put the rest in between, any way that looks right.\" Then ask, \"Where does it stop being {a}?\" Say your own idea too. There is no wrong answer.",
+   "watch": [
+    {
+     "see": "Makes a slow change from one end to the other.",
+     "means": "Your child sees small steps between colors.",
+     "next": "Find one more that fits in a gap."
+    },
+    {
+     "see": "Makes groups.",
+     "means": "Your child is sorting by color name, which is fair too.",
+     "next": "Ask which one in a group is nearly the next color."
+    },
+    {
+     "see": "You and your child disagree.",
+     "means": "People do. Color words have soft edges.",
+     "next": "Ask a third person."
+    },
+    {
+     "see": "Makes a pattern or a picture.",
+     "means": "Your child has another idea.",
+     "next": "Look at it together and name colors as you go."
+    }
+   ],
+   "safety": "Crayons and small scraps are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

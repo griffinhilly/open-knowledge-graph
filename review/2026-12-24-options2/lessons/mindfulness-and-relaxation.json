@@ -1,0 +1,11 @@
+{
+ "id": "mindfulness-and-relaxation",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"No -- mindfulness doesn't require any attention at all\"",
+   "new": "    - \"No -- mindfulness does not ask you to pay any attention at all\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

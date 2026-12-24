@@ -1,0 +1,518 @@
+{
+ "topic": "belonging-to-groups",
+ "understand": {
+  "what": "a group is people who share something and see themselves as belonging together: a thing they do, a goal, a tie, a place they care for",
+  "not": "people who only stand at the same bus stop are not a group in this sense; if they begin to do something together, they can become one",
+  "many": "you can belong to many groups at once, join new ones and leave old ones",
+  "same": "members share something; they do not have to be alike in everything",
+  "out": "being left out of one group hurts, and it does not mean that no group wants you; a group can also change its rules so that more people can join",
+  "good": "a group that hurts people or makes you do wrong things is one you may leave; tell a grown-up you trust"
+ },
+ "can": {
+  "what": {
+   "claim": "recognize",
+   "does": "tells a group from people who are only in one place"
+  },
+  "many": {
+   "claim": "recognize",
+   "does": "works out who belongs where when groups overlap"
+  },
+  "job": {
+   "claim": "explain",
+   "does": "does something that takes more than one and says what each one gave"
+  },
+  "door": {
+   "claim": "transfer",
+   "does": "thinks up a club and changes its rules so that more people can join"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "shows groups that matter to them, if they like"
+  }
+ },
+ "errors": {
+  "same-place-is-enough": {
+   "looks": "calls people in one place a group",
+   "suggests": "may be using the everyday sense, a group of people standing there; that is a fair use of the word",
+   "next": "ask: do they know each other? what will be left of it in an hour?"
+  },
+  "must-be-in-one-place": {
+   "looks": "says people who are far apart are not a group",
+   "suggests": "may think that a group must be seen together",
+   "next": "ask: what do they share, even from far away?"
+  },
+  "one-group-only": {
+   "looks": "thinks that being in one group rules out another",
+   "suggests": "may take belonging for a place one can only be in once",
+   "next": "count together: family, class, choir; all on the same day"
+  },
+  "must-be-alike": {
+   "looks": "thinks that members must be the same in other ways too",
+   "suggests": "may be looking at what people are like, not at what they share",
+   "next": "ask: what do they need to share for this group?"
+  },
+  "left-out-everywhere": {
+   "looks": "takes one no for a no from everybody",
+   "suggests": "may know the feeling",
+   "next": "look at the other groups in the story"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "group-or-just-there",
+   "can": "what",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "together",
+    "groups": {
+     "g": "they belong together",
+     "p": "only in the same place"
+    },
+    "items": [
+     {
+      "t": "A choir that sings every Monday",
+      "g": "g"
+     },
+     {
+      "t": "Chess players who meet only online",
+      "g": "g",
+      "e": {
+       "p": "must-be-in-one-place"
+      }
+     },
+     {
+      "t": "Cousins in four countries who write to each other",
+      "g": "g",
+      "e": {
+       "p": "must-be-in-one-place"
+      }
+     },
+     {
+      "t": "The crew of a ferry",
+      "g": "g"
+     },
+     {
+      "t": "Neighbors who look after one garden",
+      "g": "g"
+     },
+     {
+      "t": "Friends who trade books by mail",
+      "g": "g",
+      "e": {
+       "p": "must-be-in-one-place"
+      }
+     },
+     {
+      "t": "A rescue team, each asleep in their own home",
+      "g": "g",
+      "e": {
+       "p": "must-be-in-one-place"
+      }
+     },
+     {
+      "t": "People waiting for the same bus",
+      "g": "p",
+      "e": {
+       "g": "same-place-is-enough"
+      }
+     },
+     {
+      "t": "People in an elevator who have never met",
+      "g": "p",
+      "e": {
+       "g": "same-place-is-enough"
+      }
+     },
+     {
+      "t": "Drivers who stop at one red light",
+      "g": "p",
+      "e": {
+       "g": "same-place-is-enough"
+      }
+     },
+     {
+      "t": "People under one roof until the rain stops",
+      "g": "p",
+      "e": {
+       "g": "same-place-is-enough"
+      }
+     },
+     {
+      "t": "People who pay at the same shop today",
+      "g": "p",
+      "e": {
+       "g": "same-place-is-enough"
+      }
+     },
+     {
+      "t": "People who rest on one bench, one after another",
+      "g": "p",
+      "e": {
+       "g": "same-place-is-enough"
+      }
+     },
+     {
+      "t": "Everybody who walks over the bridge at noon",
+      "g": "p",
+      "e": {
+       "g": "same-place-is-enough"
+      }
+     },
+     {
+      "t": "Everybody on the night shift at one bakery",
+      "g": "g"
+     },
+     {
+      "t": "People who meet every morning to walk their dogs",
+      "g": "g"
+     },
+     {
+      "t": "Everybody in line for ice cream",
+      "g": "p",
+      "e": {
+       "g": "same-place-is-enough"
+      }
+     },
+     {
+      "t": "Two friends with a secret handshake",
+      "g": "g"
+     },
+     {
+      "t": "Swimmers at one beach on a hot day",
+      "g": "p",
+      "e": {
+       "g": "same-place-is-enough"
+      }
+     },
+     {
+      "t": "People who sit in the same row at the movies",
+      "g": "p",
+      "e": {
+       "g": "same-place-is-enough"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-belongs-where",
+   "can": "many",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "belong",
+    "items": [
+     {
+      "id": "choir",
+      "show": "Ana is in the choir, the chess club and the Reed family. Bo is in the choir and on the swim team.",
+      "a": "the choir",
+      "no": {
+       "the chess club": "one-group-only",
+       "the swim team": "one-group-only"
+      }
+     },
+     {
+      "id": "monday",
+      "show": "Kim is in the paint club and in a band. This Monday both meet at the same time. Kim goes to the band.",
+      "a": "Yes, Kim only missed one day.",
+      "no": {
+       "No, a person can have just one group.": "one-group-only",
+       "Yes, but not in the band.": "one-group-only"
+      }
+     },
+     {
+      "id": "jokes",
+      "show": "Two people want to join the chess club. One loves jokes and loud music. The other likes it quiet.",
+      "a": "Yes, they both like to play chess.",
+      "no": {
+       "No, they are too different.": "must-be-alike",
+       "Yes, if both like jokes.": "must-be-alike"
+      }
+     },
+     {
+      "id": "player",
+      "show": "A new player joins the soccer team. She speaks another language, but she knows how to play.",
+      "a": "the game",
+      "no": {
+       "nothing": "must-be-alike",
+       "only the shirt": "must-be-alike"
+      }
+     },
+     {
+      "id": "beach",
+      "show": "Six people clean the beach every spring. They live in six different towns.",
+      "a": "a goal they all have",
+      "no": {
+       "a street": "must-be-alike",
+       "nothing at all": "must-be-alike"
+      }
+     },
+     {
+      "id": "book-club",
+      "show": "The book club is full, so Ivy cannot join this year. She sings in the choir and plays with her cousins.",
+      "a": "Ivy still belongs to other groups.",
+      "no": {
+       "Nobody wants Ivy in a group.": "left-out-everywhere",
+       "Ivy can never join a book club.": "left-out-everywhere"
+      }
+     },
+     {
+      "id": "boat",
+      "show": "Eight people row together every week. Today one is ill, and a friend takes the empty seat.",
+      "a": "Yes, with a guest today.",
+      "no": {
+       "No, it ends when one is missing.": "one-group-only",
+       "Yes, if the guest is like the others.": "must-be-alike"
+      }
+     },
+     {
+      "id": "band",
+      "show": "Mia plays in the school band. Her brother does not. Both are part of the Lopez family.",
+      "a": "the family",
+      "no": {
+       "the band": "one-group-only",
+       "no group at all": "one-group-only"
+      }
+     },
+     {
+      "id": "stop",
+      "show": "Strangers wait at a bus stop. The bus does not come. They talk, share a taxi, and now they meet every Friday.",
+      "a": "When they did things together.",
+      "no": {
+       "When they stood at the same stop.": "same-place-is-enough",
+       "Never, because they were strangers.": "must-be-alike"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "more-than-one-can-do",
+   "can": "job",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "fold a big blanket or sheet neatly, without letting it touch the floor",
+      "alone": "one person has too few hands",
+      "mat": "a blanket or a sheet, two or more people",
+      "safe": "nobody under the blanket; clear floor"
+     },
+     {
+      "job": "sing a round, such as Row, Row, Row Your Boat, the second voice one line later",
+      "alone": "one voice cannot sing two lines at once",
+      "mat": "two or more people",
+      "safe": "not loud close to an ear"
+     },
+     {
+      "job": "build a bridge of books and paper that holds a cup, while each may use only one hand",
+      "alone": "one hand cannot hold and build at once",
+      "mat": "books, stiff paper, a plastic cup, two or more people",
+      "safe": "light books, away from the table edge"
+     },
+     {
+      "job": "draw one animal together, each holding the same pencil",
+      "alone": "alone it would be one person’s animal",
+      "mat": "paper and a pencil, two people",
+      "safe": "pencil point down"
+     }
+    ]
+   },
+   "materials": "{mat}",
+   "setup": "the job: {job}",
+   "ask": "try it, first without a plan | stop and ask: what made it hard? who did what? | make a plan and do it again | ask: could one person do it? | {alone} | then: what did each of us give? where else does it take more than one?",
+   "watch": [
+    {
+     "see": "names what each one did",
+     "means": "may see that a group is more than many people",
+     "next": "look for the same in a real group, such as a crew or a team"
+    },
+    {
+     "see": "does it all alone",
+     "means": "may be quicker that way, or proud",
+     "next": "ask: which part can I do for you?"
+    },
+    {
+     "see": "gives orders to everybody",
+     "means": "a group often needs a plan",
+     "next": "ask: how can the others have a say?"
+    },
+    {
+     "see": "it fails and there is laughing or anger",
+     "means": "that is part of groups too",
+     "next": "ask: what one thing do we change?"
+    }
+   ],
+   "safety": "{safe}"
+  },
+  {
+   "id": "a-club-with-an-open-door",
+   "can": "door",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "club": "a running club",
+      "rule": "only fast runners may join",
+      "who": "Sol uses a wheelchair and loves races",
+      "idea": "everybody goes their own way and speed over the same course"
+     },
+     {
+      "club": "a secret-hut club",
+      "rule": "the others must all say yes",
+      "who": "Ren has asked three times and gets no answer",
+      "idea": "say how one can join, and give an answer each time"
+     },
+     {
+      "club": "a story club",
+      "rule": "everybody reads aloud",
+      "who": "Mo has great ideas and does not like to read aloud",
+      "idea": "a story can be told, drawn or read by a friend"
+     },
+     {
+      "club": "a kitchen club",
+      "rule": "everybody eats everything",
+      "who": "Ada gets ill from nuts",
+      "idea": "cook without nuts, and write on a label what is in it"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: here is {club} | its rule: {rule} | {who}",
+   "ask": "ask: what does the club share? does it need this rule? | what may this feel like for the one outside? | child changes the rule so that the club keeps what it is for and the door is open | one idea: {idea} | then child thinks up a club: name, what we share, how one joins",
+   "watch": [
+    {
+     "see": "keeps what the club is for and changes the rest",
+     "means": "may see what a group needs to share and what not",
+     "next": "ask who might still be left out by the new rule"
+    },
+    {
+     "see": "says: then they should find another club",
+     "means": "one way out",
+     "next": "ask: and if this is the only one in town?"
+    },
+    {
+     "see": "lets the club give up what it is for",
+     "means": "kind, and then it is another club",
+     "next": "ask: what must stay?"
+    },
+    {
+     "see": "tells about being left out",
+     "means": "it may have hurt",
+     "next": "listen first; do not ask for names or details"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "a game in the mind only; if child really cooks with others, ask about allergies first"
+  },
+  {
+   "id": "a-map-of-my-groups",
+   "can": "own",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "shape": [
+      "circles that may overlap",
+      "islands with bridges",
+      "a tree with branches",
+      "stones along a path"
+     ]
+    }
+   },
+   "materials": "paper, pencils",
+   "setup": "draw {shape} | each one stands for a group | it can be small: two friends, me and the dog, people who like the same song",
+   "ask": "child draws only the groups they want to show | you draw your own | if child likes, ask: what do you share there? what do you do there? | nobody has to have many",
+   "watch": [
+    {
+     "see": "shows a few, or many",
+     "means": "both are fine; the number says nothing about how well somebody is liked",
+     "next": "say one thing you like about a group on your own map"
+    },
+    {
+     "see": "wants to leave one out, or cross one out",
+     "means": "groups change, and some end",
+     "next": "let it be; do not ask why"
+    },
+    {
+     "see": "says: I have none",
+     "means": "may feel alone, or not think of small ones",
+     "next": "say: you and I are one; if child often feels alone, talk with somebody at school or with the doctor"
+    },
+    {
+     "see": "draws a pet, a game or a book hero",
+     "means": "belonging can feel like that",
+     "next": "ask nothing; smile"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which group is best": "no right answer",
+  "how many groups one has": "would make some children feel poor"
+ },
+ "sources": [
+  "https://eprints.whiterose.ac.uk/id/eprint/96278/",
+  "https://cogsci.yale.edu/sites/default/files/files/2020ThesisSEO.pdf (summary only)"
+ ],
+ "lines": {
+  "together": "do these people belong together as a group, or are they only in the same place?",
+  "together.g": "they share something and know it: a thing they do, a goal or a tie between them; they need not be in one place",
+  "together.p": "they happen to be in one place at one time; when they leave, nothing holds them together",
+  "belong.choir": "which group do both belong to?",
+  "belong.choir.why": "look for the one that is named for Ana and for Bo",
+  "belong.monday": "is Kim still in the paint club?",
+  "belong.monday.why": "missing one day does not end it; you can belong to both",
+  "belong.jokes": "can they be in the same club?",
+  "belong.jokes.why": "for a chess club they need to share chess, not music or jokes",
+  "belong.player": "what does she share with the team?",
+  "belong.player.why": "she plays the same game with them; a shared language can come later",
+  "belong.beach": "what do they share?",
+  "belong.beach.why": "they want a clean beach and work for it together",
+  "belong.book-club": "which is true?",
+  "belong.book-club.why": "one club is full; the choir and her cousins are still there; it may hurt all the same",
+  "belong.boat": "is it still the same rowing group?",
+  "belong.boat.why": "a group can go on when somebody is away, and people can join or leave",
+  "belong.band": "which group are both in?",
+  "belong.band.why": "only Mia is in the band; the family holds both",
+  "belong.stop": "when did they become a group?",
+  "belong.stop.why": "standing in one place did not make them a group; doing something together did"
+ }
+}

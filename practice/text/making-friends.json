@@ -1,0 +1,179 @@
+{
+ "title": "Making friends",
+ "intro": "Friendships often start small: doing the same thing nearby, asking about it, offering something or saying hello. Friends grow over many meetings, and one friend can be plenty.",
+ "errors": {
+  "puts-it-down": {
+   "means": "It may be meant as a joke or as help.",
+   "next": "Ask, \"How would the ones who built it hear that?\""
+  },
+  "changes-their-game": {
+   "means": "The child has their own idea, which is fine later.",
+   "next": "Ask, \"What are they in the middle of?\""
+  },
+  "takes-over": {
+   "means": "The child may want to show what they can do.",
+   "next": "Ask, \"What is left for them to do?\""
+  }
+ },
+ "tasks": {
+  "fits-in-with-the-game": {
+   "title": "Fits in with the game",
+   "about": "Checks whether the child can pick words that join in with what others are doing."
+  },
+  "yes-later-or-no": {
+   "title": "Yes, later or no",
+   "materials": "Things for the game: {need}",
+   "setup": "You are another child playing {game}. The child wants to join you. Act it three times: once you say \"{yes}\", once \"{later}\", once \"{no}\".",
+   "say": "The child tries a start, in any way: with words, by sitting down near you, or by holding something out. Each time ask, \"What could you do now?\" Then swap, so that the child is the one who is asked.",
+   "watch": [
+    {
+     "see": "Starts without words.",
+     "means": "That is a real way to start.",
+     "next": "Say, \"I noticed you. That worked.\""
+    },
+    {
+     "see": "Asks and waits for the answer.",
+     "means": "The child leaves room for the other.",
+     "next": "Try a shy one: the other one only shrugs."
+    },
+    {
+     "see": "Walks away after \"later.\"",
+     "means": "\"Later\" can sound like \"no.\"",
+     "next": "Ask, \"How long is later? How could you find out?\""
+    },
+    {
+     "see": "Pushes on after \"no.\"",
+     "means": "The child wants it very much.",
+     "next": "Say, \"No is no for today. What else could you do in this break?\""
+    },
+    {
+     "see": "Does not want to act.",
+     "means": "Acting is not for everyone.",
+     "next": "Do it with toys, or write it as a comic."
+    }
+   ]
+  },
+  "why-a-no": {
+   "title": "Why a no?",
+   "materials": "Nothing",
+   "setup": "Say: {who} asks, \"{ask}\" {other} says no. {who} thinks, \"{thought}.\"",
+   "say": "Ask, \"Does {who} know that for sure? Find four other reasons for the no.\" They could be that {other} {why}. Then ask, \"How can {who} find out? What could {who} do right now?\"",
+   "watch": [
+    {
+     "see": "Finds several reasons.",
+     "means": "The child does not take the first thought for a fact.",
+     "next": "Ask, \"Which one can {who} do something about?\""
+    },
+    {
+     "see": "Finds only reasons against {who}.",
+     "means": "A no can feel like that.",
+     "next": "Say, \"Count the reasons that have nothing to do with {who}.\""
+    },
+    {
+     "see": "Says {other} is mean.",
+     "means": "That may be, but one no does not tell.",
+     "next": "Ask, \"What would you have to see to know?\""
+    },
+    {
+     "see": "Says that everybody always says no to them.",
+     "means": "The child may be left out.",
+     "next": "Listen. Say, \"It is not your fault. I will help.\" Ask the teacher what they see, and help with one small meeting."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "values": {
+    "she does not like me": "She does not like me",
+    "I am too slow for them": "I am too slow for them",
+    "I said something wrong yesterday": "I said something wrong yesterday",
+    "has to go home, is tired, is not allowed, has another plan": "has to go home, is tired, is not allowed or has another plan",
+    "teams are full, the game is nearly over, he did not hear well, he wants to play with only one friend today": "has full teams, sees the game is nearly over, did not hear well or wants to play with only one friend today",
+    "promised the seat, wants to be by the window, wants quiet, has a headache": "promised the seat, wants to be by the window, wants quiet or has a headache"
+   }
+  },
+  "three-the-same": {
+   "title": "Three the same",
+   "materials": "Paper and a pencil",
+   "setup": "Ask {who} to join, if they agree. Explain the game to both: find three things you share and one that is different.",
+   "say": "They take turns asking. It may be done in writing or while drawing. Things you can see, such as hair, do not count. Start with \"{ask}\" At the end ask, \"Which of the three could we do together?\"",
+   "watch": [
+    {
+     "see": "Finds something to do together.",
+     "means": "It may be the start of something.",
+     "next": "Ask if they want to set a day."
+    },
+    {
+     "see": "Asks and forgets to answer.",
+     "means": "The child is nervous, or curious.",
+     "next": "Say, \"Now it is your turn to tell.\""
+    },
+    {
+     "see": "Finds nothing in common.",
+     "means": "They need other questions.",
+     "next": "Try \"What do you both not like?\""
+    },
+    {
+     "see": "Gets tired of talking.",
+     "means": "Talking is work.",
+     "next": "Let them do something side by side."
+    }
+   ],
+   "safety": "Give no address, school name or phone number to people the child does not know."
+  },
+  "one-good-hour": {
+   "title": "One good hour",
+   "materials": "A calendar",
+   "setup": "Do this only if the child would like to meet someone. The child chooses the person.",
+   "say": "Plan it together: who, when and how long. An hour or two is enough. Choose something to do that both like, such as this: {what}. Ask, \"What if it goes badly?\" Agree on a sign and a break. Afterward ask only, \"Was there a good moment? Would you do it again?\"",
+   "watch": [
+    {
+     "see": "Knows whom to ask.",
+     "means": "The child has someone in mind.",
+     "next": "Ask the other family. Help with the first words if the child wants."
+    },
+    {
+     "see": "Knows nobody.",
+     "means": "The child may be new or left out.",
+     "next": "Ask the teacher who would fit. Look for a group that does what the child likes."
+    },
+    {
+     "see": "Does not want to.",
+     "means": "The child may be content as it is.",
+     "next": "That is fine. Ask again some other time."
+    },
+    {
+     "see": "Wants to meet someone from the internet.",
+     "means": "The person may not be who they say.",
+     "next": "Not without you. You check first, and meet only in a public place with you there."
+    },
+    {
+     "see": "They quarrel.",
+     "means": "That is usual.",
+     "next": "Wait a bit. If nobody gets hurt, ask both, \"What do you need?\""
+    }
+   ],
+   "safety": "Ask about food allergies. A grown-up is near. For this one: {safe}."
+  }
+ },
+ "lines": {
+  "join.dam": "Which one joins in with what they are doing? Tap one. Then tap the check mark.",
+  "join.dam.why": "Water is part of what they are doing.",
+  "join.cards": "Which one joins in with what they are doing? Tap one. Then tap the check mark.",
+  "join.cards.why": "It gives something to the trading.",
+  "join.rope": "Which one joins in with what they are doing? Tap one. Then tap the check mark.",
+  "join.rope.why": "It helps their game go on.",
+  "join.draw": "Which one joins in with what they are doing? Tap one. Then tap the check mark.",
+  "join.draw.why": "It asks about what she is making.",
+  "join.ball": "Which one joins in with what they are doing? Tap one. Then tap the check mark.",
+  "join.ball.why": "It asks to come into the game they have.",
+  "join.cook": "Which one joins in with what they are doing? Tap one. Then tap the check mark.",
+  "join.cook.why": "It adds to their soup.",
+  "join.chess": "Which one joins in with what they are doing? Tap one. Then tap the check mark.",
+  "join.chess.why": "It lets them go on and shows interest.",
+  "join.hut": "Which one joins in with what they are doing? Tap one. Then tap the check mark.",
+  "join.hut.why": "It adds to what they are building."
+ }
+}

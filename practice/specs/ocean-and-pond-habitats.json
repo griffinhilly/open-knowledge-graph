@@ -1,0 +1,554 @@
+{
+ "topic": "ocean-and-pond-habitats",
+ "understand": {
+  "salt": "ocean water holds about 35 grams of salt in a liter; pond water has very little",
+  "body": "most water animals can live in one of the two only; salmon and eels can switch",
+  "size": "the ocean is huge, deep and always moving; a pond is small, shallow and still",
+  "light": "light reaches only the upper part of the sea; in most ponds much of the bottom gets some",
+  "both": "in both, algae make food, animals eat, bacteria break down the dead",
+  "leave": "many pond animals leave the water when grown",
+  "pets": "pets never go into ponds or the sea"
+ },
+ "can": {
+  "place": {
+   "claim": "recognize",
+   "does": "tells what is true of ocean, pond or both"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "reasons with salt, light and ice"
+  },
+  "salt": {
+   "claim": "explain",
+   "does": "finds the salt that stays behind"
+  },
+  "depth": {
+   "claim": "explain",
+   "does": "shows how light fades with depth"
+  },
+  "watch": {
+   "claim": "transfer",
+   "does": "watches who lives where in real water"
+  }
+ },
+ "errors": {
+  "forgets-the-light": {
+   "looks": "does not think of light",
+   "suggests": "we live in the light",
+   "next": "ask: how does seaweed make its food?"
+  },
+  "misses-what-they-share": {
+   "looks": "thinks it is true of one only",
+   "suggests": "may look only for differences",
+   "next": "ask: do both have algae? who eats them?"
+  },
+  "thinks-a-pond-is-a-small-ocean": {
+   "looks": "puts an ocean thing into a pond, or the other way",
+   "suggests": "may think only the size differs",
+   "next": "ask: is it salty? is it deep? are there tides?"
+  },
+  "thinks-all-water-is-alike": {
+   "looks": "overlooks the salt",
+   "suggests": "water looks the same",
+   "next": "ask: what does salt do to a slice of cucumber?"
+  },
+  "thinks-any-water-is-a-home": {
+   "looks": "thinks a water animal can live in any water",
+   "suggests": "may go by water only",
+   "next": "ask: what does it eat, and how much salt can it stand?"
+  },
+  "thinks-corals-are-plants": {
+   "looks": "calls corals plants",
+   "suggests": "they stand still and have branches",
+   "next": "ask: how do they get food?"
+  }
+ },
+ "lines": {
+  "which-water": "where is this true?",
+  "which-water.ocean": "the ocean is salty, very large and deep, and always moving",
+  "which-water.pond": "a pond is small, shallow and still, with fresh water",
+  "which-water.both": "this is so in salt water and in fresh water",
+  "water-why.goldfish-sea": "what would sea water do to it?",
+  "water-why.goldfish-sea.why": "salt outside pulls water out through its gills; its body cannot stop that, and it dies",
+  "water-why.salmon": "how can they do that?",
+  "water-why.salmon.why": "gills and kidneys change their work; only some fish can do this",
+  "water-why.let-go": "what is right?",
+  "water-why.let-go.why": "in a pond it can grow big, stir up the mud and eat what others need; a pet store or another owner can help",
+  "water-why.deep-dark": "what do most animals there live on?",
+  "water-why.deep-dark.why": "food made in the light at the top sinks down as scraps",
+  "water-why.under-ice": "why do they not freeze?",
+  "water-why.under-ice.why": "the ice lies on top and shields the water; fish move little then. never step on pond ice",
+  "water-why.coral": "who builds it?",
+  "water-why.coral.why": "each coral polyp catches food and builds a cup of stone; algae living in many of them add sugar",
+  "water-why.thirsty-sea": "why not?",
+  "water-why.thirsty-sea.why": "the body needs more water to get rid of the salt than it has drunk",
+  "water-why.tadpole-leaves": "where are most of the living ones?",
+  "water-why.tadpole-leaves.why": "many pond animals leave the water when they are grown: frogs, toads, dragonflies, mosquitoes",
+  "water-why.kelp-light": "what is missing down there?",
+  "water-why.kelp-light.why": "seaweed makes its food from light, and that reaches only the upper part of the sea"
+ },
+ "tasks": [
+  {
+   "id": "ocean-pond-or-both",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "which-water",
+    "groups": {
+     "ocean": "in the ocean",
+     "pond": "in a pond",
+     "both": "in both"
+    },
+    "items": [
+     {
+      "t": "Tides rise and fall on the shore.",
+      "g": "ocean",
+      "e": {
+       "pond": "thinks-a-pond-is-a-small-ocean",
+       "both": "thinks-a-pond-is-a-small-ocean"
+      }
+     },
+     {
+      "t": "Corals build reefs.",
+      "g": "ocean",
+      "e": {
+       "pond": "thinks-a-pond-is-a-small-ocean",
+       "both": "thinks-a-pond-is-a-small-ocean"
+      }
+     },
+     {
+      "t": "Blue whales feed there.",
+      "g": "ocean",
+      "e": {
+       "pond": "thinks-a-pond-is-a-small-ocean",
+       "both": "thinks-a-pond-is-a-small-ocean"
+      }
+     },
+     {
+      "t": "Some parts lie many kilometers deep.",
+      "g": "ocean",
+      "e": {
+       "pond": "thinks-a-pond-is-a-small-ocean",
+       "both": "thinks-a-pond-is-a-small-ocean"
+      }
+     },
+     {
+      "t": "Octopuses hunt there.",
+      "g": "ocean",
+      "e": {
+       "pond": "thinks-a-pond-is-a-small-ocean",
+       "both": "thinks-a-pond-is-a-small-ocean"
+      }
+     },
+     {
+      "t": "Clownfish hide among stinging arms.",
+      "g": "ocean",
+      "e": {
+       "pond": "thinks-a-pond-is-a-small-ocean",
+       "both": "thinks-a-pond-is-a-small-ocean"
+      }
+     },
+     {
+      "t": "The water holds a lot of salt.",
+      "g": "ocean",
+      "e": {
+       "pond": "thinks-a-pond-is-a-small-ocean",
+       "both": "thinks-a-pond-is-a-small-ocean"
+      }
+     },
+     {
+      "t": "Tadpoles grow legs there.",
+      "g": "pond",
+      "e": {
+       "ocean": "thinks-a-pond-is-a-small-ocean",
+       "both": "thinks-a-pond-is-a-small-ocean"
+      }
+     },
+     {
+      "t": "Cattails stand at the edge.",
+      "g": "pond",
+      "e": {
+       "ocean": "thinks-a-pond-is-a-small-ocean",
+       "both": "thinks-a-pond-is-a-small-ocean"
+      }
+     },
+     {
+      "t": "It may dry up in a hot summer.",
+      "g": "pond",
+      "e": {
+       "ocean": "thinks-a-pond-is-a-small-ocean",
+       "both": "thinks-a-pond-is-a-small-ocean"
+      }
+     },
+     {
+      "t": "Water lilies cover the top.",
+      "g": "pond",
+      "e": {
+       "ocean": "thinks-a-pond-is-a-small-ocean",
+       "both": "thinks-a-pond-is-a-small-ocean"
+      }
+     },
+     {
+      "t": "In a hard winter it can freeze over in a week.",
+      "g": "pond",
+      "e": {
+       "ocean": "thinks-a-pond-is-a-small-ocean",
+       "both": "thinks-a-pond-is-a-small-ocean"
+      }
+     },
+     {
+      "t": "Dragonfly young hunt at the bottom.",
+      "g": "pond",
+      "e": {
+       "ocean": "thinks-a-pond-is-a-small-ocean",
+       "both": "thinks-a-pond-is-a-small-ocean"
+      }
+     },
+     {
+      "t": "You could walk around it in minutes.",
+      "g": "pond",
+      "e": {
+       "ocean": "thinks-a-pond-is-a-small-ocean",
+       "both": "thinks-a-pond-is-a-small-ocean"
+      }
+     },
+     {
+      "t": "Tiny algae make food from light.",
+      "g": "both",
+      "e": {
+       "ocean": "misses-what-they-share",
+       "pond": "misses-what-they-share"
+      }
+     },
+     {
+      "t": "Fish take oxygen from the water.",
+      "g": "both",
+      "e": {
+       "ocean": "misses-what-they-share",
+       "pond": "misses-what-they-share"
+      }
+     },
+     {
+      "t": "Snails crawl over stones.",
+      "g": "both",
+      "e": {
+       "ocean": "misses-what-they-share",
+       "pond": "misses-what-they-share"
+      }
+     },
+     {
+      "t": "Bacteria break down dead things.",
+      "g": "both",
+      "e": {
+       "ocean": "misses-what-they-share",
+       "pond": "misses-what-they-share"
+      }
+     },
+     {
+      "t": "The top gets more light than the bottom.",
+      "g": "both",
+      "e": {
+       "ocean": "misses-what-they-share",
+       "pond": "misses-what-they-share"
+      }
+     },
+     {
+      "t": "Some animals eat other animals.",
+      "g": "both",
+      "e": {
+       "ocean": "misses-what-they-share",
+       "pond": "misses-what-they-share"
+      }
+     },
+     {
+      "t": "Worms live in the mud.",
+      "g": "both",
+      "e": {
+       "ocean": "misses-what-they-share",
+       "pond": "misses-what-they-share"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "salt-depth-and-ice",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "water-why",
+    "items": [
+     {
+      "id": "goldfish-sea",
+      "a": "Draw water out of its body",
+      "no": {
+       "Nothing, for water is water": "thinks-all-water-is-alike",
+       "Make it grow faster": "thinks-all-water-is-alike"
+      },
+      "show": "A goldfish is a fish of fresh water."
+     },
+     {
+      "id": "salmon",
+      "a": "Their bodies can switch over.",
+      "no": {
+       "The sea near rivers has no salt.": "thinks-all-water-is-alike",
+       "They hold their breath in the sea.": "thinks-all-water-is-alike"
+      },
+      "show": "Salmon hatch in rivers, grow in the ocean and come back to rivers."
+     },
+     {
+      "id": "let-go",
+      "a": "Find it a new home indoors.",
+      "no": {
+       "The pond, for it will be free there.": "thinks-any-water-is-a-home",
+       "The sea, for there is more room.": "thinks-any-water-is-a-home"
+      },
+      "show": "Somebody cannot keep a goldfish any more and wants to put it into a pond nearby."
+     },
+     {
+      "id": "deep-dark",
+      "a": "Scraps from above",
+      "no": {
+       "The salt in the water": "thinks-any-water-is-a-home",
+       "Plants that need no light": "forgets-the-light"
+      },
+      "show": "Deep down in the ocean it is black all day. No plants grow there."
+     },
+     {
+      "id": "under-ice",
+      "a": "Ice floats, with water below.",
+      "no": {
+       "They leave in the fall.": "thinks-any-water-is-a-home",
+       "Ice keeps them as warm as in summer.": "thinks-all-water-is-alike"
+      },
+      "show": "A pond is covered with ice. Fish are alive under it."
+     },
+     {
+      "id": "coral",
+      "a": "Tiny animals",
+      "no": {
+       "Sea plants": "thinks-corals-are-plants",
+       "Waves that pile up stones": "thinks-corals-are-plants"
+      },
+      "show": "A coral reef looks like a garden of stone plants."
+     },
+     {
+      "id": "thirsty-sea",
+      "a": "It makes the body lose water.",
+      "no": {
+       "It is too cold.": "thinks-all-water-is-alike",
+       "It has been used by the fish in it.": "thinks-all-water-is-alike"
+      },
+      "show": "Sailors in a lifeboat have only sea water. They must not drink it."
+     },
+     {
+      "id": "tadpole-leaves",
+      "a": "On land, as small frogs",
+      "no": {
+       "In the sea": "thinks-any-water-is-a-home",
+       "Deep in the mud, as fish": "thinks-any-water-is-a-home"
+      },
+      "show": "In May a pond is full of tadpoles. In August there is none."
+     },
+     {
+      "id": "kelp-light",
+      "a": "Light",
+      "no": {
+       "Salt": "forgets-the-light",
+       "Water that moves": "forgets-the-light"
+      },
+      "show": "Seaweed grows thick near the coast but not on the deep sea floor."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-the-sea-leaves-behind",
+   "can": "salt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "on a sunny sill",
+      "time": "two to four days",
+      "more": "what would happen in a sea bay that is cut off from the ocean and dries out? (a crust of salt)"
+     },
+     {
+      "where": "on a table in a warm room",
+      "time": "two to five days",
+      "more": "rivers bring a little salt to the sea every day, and water leaves the sea as vapor. what happens to the salt? (it stays)"
+     },
+     {
+      "where": "outdoors in the sun, away from rain",
+      "time": "one to three days",
+      "more": "rain comes from the sea. why is it not salty? (only the water goes up)"
+     }
+    ]
+   },
+   "materials": "two dark plastic plates | table salt | a cup | a teaspoon | water",
+   "setup": "sea: one cup of water with one and a half teaspoons of salt, stirred until clear | pond: one cup of tap water | put two spoons of each on its own plate, mark them, let them stand {where}",
+   "ask": "ask: both look the same. how could we find out which is which without tasting? | wait {time} | ask: what is left on each plate? | usual result: white crystals on the sea plate; nothing or a thin film on the pond plate | ask: where did the water go? why did the salt not go with it? | then ask: {more} | ask: who can live in which water, and why does it matter to them?",
+   "watch": [
+    {
+     "see": "says the water went into the air and the salt stayed",
+     "means": "may see why the sea is salty",
+     "next": "ask: would the last drops be more or less salty than the first?"
+    },
+    {
+     "see": "finds a little white on the pond plate too",
+     "means": "right: tap and pond water hold a little of many salts",
+     "next": "say: fresh does not mean none, only very little"
+    },
+    {
+     "see": "wants to taste",
+     "means": "natural",
+     "next": "say: we find out without the mouth, as scientists do"
+    },
+    {
+     "see": "the plates are still wet",
+     "means": "cool or damp air",
+     "next": "wait, or use fewer drops"
+    }
+   ],
+   "safety": "no tasting, and never drink salt water or pond water | plastic, not glass | at a window: keep it closed, no climbing on the sill | wash the plates and hands after"
+  },
+  {
+   "id": "light-going-down",
+   "can": "depth",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "cloth": "thin white tissues",
+      "who": "top: algae, seaweed, most fish; middle: hunters with big eyes; below: animals that make their own light"
+     },
+     {
+      "cloth": "sheets of thin white paper",
+      "who": "top: algae and the animals that eat them; middle: fish that go up to feed at night; below: those that wait for scraps"
+     },
+     {
+      "cloth": "layers of a thin cotton cloth, folded over and over",
+      "who": "top: sea turtles, corals, seaweed; middle: squids; below: fish with huge mouths, since meals are rare"
+     }
+    ]
+   },
+   "materials": "a flashlight | {cloth} | paper and pencil",
+   "setup": "make the room dim, not dark | lay the lit flashlight on the table, pointing at a wall or a sheet of paper",
+   "ask": "say: each layer is a stretch of sea water | ask: how many layers until no light comes through? guess | add one after the other in front of the light and count | ask: where in the sea could seaweed grow? where not? | then draw three zones: bright, dim, black, and put animals in | possible: {who} | ask: and in a pond? | answer: most ponds are so shallow that light reaches much of the bottom, unless the water is murky | ask: what do those in the black part live on?",
+   "watch": [
+    {
+     "see": "links light with who can live there",
+     "means": "may see that depth matters as salt does",
+     "next": "ask: what would you eat in the black zone?"
+    },
+    {
+     "see": "says it is dark because it is night down there",
+     "means": "may think of time, not of water",
+     "next": "ask: what happens to light in each layer?"
+    },
+    {
+     "see": "the light never gets dark",
+     "means": "strong lamp",
+     "next": "use a weaker one or thicker layers"
+    },
+    {
+     "see": "puts plants at the bottom",
+     "means": "pictures often show it",
+     "next": "ask: what do they need to make food?"
+    }
+   ],
+   "safety": "do not shine it into anybody's eyes | nothing over a lamp that gets hot; use a small battery flashlight | keep batteries shut in | clear the floor in dim light"
+  },
+  {
+   "id": "ten-quiet-minutes",
+   "can": "watch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "at the edge of a pond, on firm, dry ground",
+      "look": "pond skaters on top, dragonflies in the air, snails and beetles below, frogs at the edge",
+      "q": "who lives on the water, who in it, who only visits?",
+      "x": "which three would be gone if this water were salty? and which would be gone if it dried up for a month?"
+     },
+     {
+      "where": "from a bridge or a deck with a railing",
+      "look": "ducks, fish shadows, plants that float, plants that stand",
+      "q": "where is it shallow, and how can you tell from up here?",
+      "x": "which three would be gone if this water were salty? and which would be gone if it dried up for a month?"
+     },
+     {
+      "where": "at home, with a film or live camera from the sea or from a pond",
+      "look": "who passes by, and what they do",
+      "q": "how would this look if the water were still, or if there were waves?",
+      "x": "is this water salty or fresh? which three of them could not live in the other kind?"
+     }
+    ]
+   },
+   "materials": "paper and pencil | something to sit on",
+   "setup": "choose the place: {where} | sit still for ten minutes",
+   "ask": "say: write or draw everybody who comes, and where: above, on top, in the water, at the edge | look for: {look} | ask: {q} | then ask: {x} | how can you check? | look them up",
+   "watch": [
+    {
+     "see": "sorts by place in the water",
+     "means": "may see that a pond has several places to live",
+     "next": "ask: who moves from one to another?"
+    },
+    {
+     "see": "sees nobody",
+     "means": "noise, cold or midday",
+     "next": "sit longer, or come back in the evening with a grown-up"
+    },
+    {
+     "see": "wants to catch or feed them",
+     "means": "natural",
+     "next": "say: we are guests; bread is no food for ducks"
+    },
+    {
+     "see": "gets restless",
+     "means": "ten minutes are long",
+     "next": "look for one thing only: who moves next?"
+    }
+   ],
+   "safety": "at a pond, a stream or the sea: a grown-up stays beside your child the whole time, close enough to touch, and does nothing else | look from firm, dry ground or a bridge with a railing; no wading, no wet stones, never onto ice | water that looks like green paint, has foam or scum, smells bad or has dead fish: stay away, pets too | rinse hands with clean water after | wild animals: look, never touch, chase, feed or pick up; a bat above all, alive or dead: a bat bite may not show and can give rabies, so call a doctor or health department after any contact | an animal bite: wash at once with soap and running water for 15 minutes, then call a doctor straight away | droppings, nests and feathers: do not touch | only plants you know are safe; no climbing plants on trunks (poison ivy, bare ones too); no berries, no mushrooms, nothing in the mouth"
+  }
+ ],
+ "left_out": {
+  "who lives in which habitat": "covered by which-habitat-is-it in what-is-a-habitat",
+  "wading, netting and touching": "not needed; see the safety rows",
+  "tide pools": "rules differ by coast; a visit needs local advice"
+ },
+ "sources": [
+  "https://oceanservice.noaa.gov/facts/whysalty.html",
+  "https://www.cdc.gov/harmful-algal-blooms/prevention/index.html",
+  "https://extension.psu.edu/keeping-your-family-safe-around-your-pond",
+  "https://www.fws.gov/story/how-break-your-goldfish (summary only)",
+  "https://www.sciencefocus.com/nature/why-cant-marine-animals-survive-in-fresh-water/ (summary only)",
+  "https://hgic.clemson.edu/factsheet/sodium/"
+ ]
+}

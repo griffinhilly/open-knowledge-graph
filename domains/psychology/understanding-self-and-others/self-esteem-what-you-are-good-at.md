@@ -22,57 +22,66 @@ status: draft
 # Self-Esteem: Knowing What You Are Good At
 
 ## Core Idea
-Self-esteem is how you feel about yourself overall — do you believe you are a worthwhile, capable person? Healthy self-esteem does not mean thinking you are perfect or the best at everything. It means knowing your strengths, accepting your weaknesses, and believing you deserve to be treated well. Self-esteem grows when you are seen, appreciated, and given chances to succeed through effort.
+Self-esteem is how you think and feel about yourself on the whole. It goes up and down, and it can grow. You are worth something without having to earn it, also on a day when nothing works. Self-esteem can grow when somebody likes you as you are, when you get better at something and when you help somebody. One thing that goes wrong tells about that thing, not about you as a whole person. You deserve to be treated well. If somebody keeps putting you down, also a grown-up or somebody at home, it is not the truth about you. Tell a grown-up you trust, and the next one if the first does not help.
 
 ## How It's Best Learned
-Create 'strength spotting' activities where children identify what their classmates are good at and share compliments. Make a personal strengths list and update it throughout the year. Discuss that everyone has different strengths — being good at sports does not make you better than someone who is good at art or kindness.
+1. With sentences from stories, ask: about one thing, or about the whole person? "I lost this game," or "I am a loser"?
+2. Make a harsh sentence truer. Do not turn it into the opposite; find something one can believe, such as "Fractions are hard for me right now."
+3. Look at what somebody did and say what you saw: "You noticed that Ben had no card."
+4. Take a job and ask what different strengths are good for in it.
+5. If your child likes, they can make a page of their own: what I can do now, what I like doing, whom I have helped.
+
+Say what you saw, not "You are amazing." In studies, very big praise made children with low self-esteem choose easier tasks. If your child runs themselves down for weeks, or talks of not wanting to live, contact your child's doctor or call or text 988. Call 911 if there is danger now. If your child is stuck, ask, "How would you say it to a friend?"
 
 ## Common Misconceptions
-- Thinking self-esteem means believing you are better than others; healthy self-esteem is about valuing yourself, not ranking yourself.
-- Believing you either have self-esteem or you do not; self-esteem is something that can grow and change over time.
-- Assuming self-esteem comes from praise alone; lasting self-esteem comes from real effort, real challenges, and genuine accomplishment.
+- Your child thinks you have to be good at something to be worth something. Say that you do not.
+- Your child thinks self-esteem means finding yourself better than others. Say that nobody is worth more.
+- Your child thinks one mistake shows what kind of person you are. It shows one thing on one day.
+- Your child thinks strengths are only sport, school and art. Point out that noticing, waiting, asking and calming count too.
+- Your child thinks more praise is always better. A true small thing helps more than a huge word.
+- Your child thinks you have to feel good about yourself all the time. Say that it goes up and down for everybody.
 
 ## Questions
 
 ```yaml
-- question: "What is healthy self-esteem?"
+- question: "Which sentence sounds like healthy self-esteem?"
   type: multiple-choice
-  options: ["Thinking you are better than everyone else", "Knowing your strengths, accepting your weaknesses, and believing you deserve to be treated well", "Never admitting anything is hard for you", "Only valuing yourself if you are the best at everything"]
+  options: ["I am better than the rest of the class", "I can make a mistake and be all right", "I only count on days when I win", "There is nothing that is hard for me"]
   answer: 1
-  explanation: "Healthy self-esteem means knowing what you are good at, accepting what is hard for you, and believing you are a worthwhile, capable person."
+  explanation: "Self-esteem is about being all right as a person. It needs no ranking and no winning. It can be low on some days, and it can grow."
 
 - question: "Self-esteem means you are perfect at everything."
   type: true-false
   answer: false
-  explanation: "Healthy self-esteem is not about being perfect. It is about knowing your strengths and accepting your weaknesses. Everyone is good at some things and not good at others."
+  explanation: "Nobody is perfect. Self-esteem is about being all right as a person. Everybody finds some things easy and some hard."
 
 - question: "True or false: You either have self-esteem or you do not, and it cannot change."
   type: true-false
   answer: false
-  explanation: "Self-esteem grows and changes over time. As you accomplish things, try new challenges, and receive genuine appreciation, your self-esteem can grow stronger."
+  explanation: "It goes up and down. It can grow when somebody likes you as you are, when you get better at something, when you help somebody. On a low day you are worth just as much."
 
-- question: "What builds real self-esteem?"
+- question: "Kim got four of ten right and says: I am too stupid for math. Which sentence is truer and helps?"
   type: multiple-choice
-  options: ["People telling you that you are amazing at everything", "Doing things that are easy so you never fail", "Trying hard at challenges, making progress, and accomplishing real goals", "Comparing yourself to others and making sure you are better"]
+  options: ["You are the best at math in the world", "It does not matter, nobody needs math", "Fractions are hard; who can help me?", "Yes, some people are just like that"]
   answer: 2
-  explanation: "Real self-esteem comes from genuine effort, real challenges, and accomplishment. When you work hard and succeed, you truly believe in yourself."
+  explanation: "It is about one thing, it is true, and it has a next step. Big praise that is not true is hard to believe."
 
-- question: "What are three things you are good at?"
+- question: "Omar saw that little Ben had no card in the game, and passed him one. What did Omar do well?"
   type: short-answer
-  answer: "I am good at helping my friends, drawing pictures, and riding my bike. I am not good at math yet, but I am getting better."
-  explanation: "A good answer shows awareness of actual strengths and demonstrates that self-esteem includes accepting areas for growth. It shows balanced self-perception."
+  answer: "He noticed that somebody was left without a card, and did something about it."
+  explanation: "A good answer tells what Omar did, not just that he is nice. Strengths like this one win no medal and still matter. You may think of one of your own. You need not tell it."
 ```
 
 ## Explainer
 
-**Self-esteem is how you feel about yourself overall — do you believe you are a worthwhile, capable person?** Healthy self-esteem does not mean thinking you are perfect or the best at everything. It means knowing your strengths, accepting your weaknesses, and believing you deserve to be treated well. It means feeling good about who you are, even though you are still learning and growing.
+**Self-esteem is how you think and feel about yourself on the whole.** It goes up and down, for everybody. It does not mean being the best. You are worth something also on a day when you do not feel it. You deserve to be treated well.
 
-**Everyone has different strengths**. Some people are athletic. Some are creative. Some are kind. Some are funny. Some are smart. Some are brave. Usually people are good at several things and weaker in other areas. That is completely normal and okay. Being good at sports does not make you better than someone who is good at art or music. Everyone's strengths matter.
+**People are not of one kind**. Somebody can be brave at the pool and shy in class. Strengths show in what one does: noticing, waiting, asking, building, making others laugh. They can grow, and different jobs need different ones. None of them makes a person worth more.
 
-**Real self-esteem comes from genuine accomplishment**, not just praise. If someone says 'You are amazing!' but you did not actually do anything hard, that does not really build self-esteem. But when you **try something challenging, struggle, keep trying, and finally accomplish it**, that builds real confidence. You know deep down 'I did that. I worked hard and I succeeded.' That belief in yourself stays with you.
+Getting better at something can make you glad and more sure of yourself. But **you do not have to earn being worth something**. Try things that are a little hard, get help, take a break and go on. If it does not work out, you are just as much worth as before.
 
-**Self-esteem grows when you are genuinely seen and appreciated**. It is not about getting compliments for everything. It is about having people notice what you actually did, understand your effort, and appreciate who you are. When your teacher says 'You kept trying even when that was hard,' or your friend says 'I feel safe with you because you are so kind,' those genuine acknowledgments build real esteem.
+**It can help when somebody says what they saw:** "You kept trying when that was hard." You can also say it to yourself, or to somebody else. If nobody around you says such things, that tells nothing about your worth. A teacher or school counselor can be somebody to talk to.
 
-**You can accept your weaknesses and still have healthy self-esteem**. In fact, accepting that you are not good at something (yet) is part of healthy self-esteem. Instead of thinking 'I am bad at math, I am stupid,' healthy self-esteem sounds like 'I am struggling with math right now, but I am learning and getting better.' The word 'yet' is powerful — it means you can grow.
+**Everybody finds some things hard**. Say it about the one thing, not about yourself: "Fractions are hard for me right now." Practice and good help often make it easier, and it need not become your best subject. If learning stays very hard, tell a grown-up. There can be a reason, and there is help.
 
-**Self-esteem is not about ranking yourself above others**. It is about valuing yourself as a worthwhile person who deserves respect, kindness, and opportunities to learn and grow. When you have healthy self-esteem, you are happy for others when they succeed instead of feeling threatened. You believe there is enough good stuff to go around — your worth does not depend on being better than someone else.
+**Nobody is worth more than somebody else**. You may be envious when a friend wins. That happens to everybody and does not make you a bad person. If somebody keeps saying mean things to you, it is not the truth about you. Tell a grown-up you trust, and tell the next one if nobody listens. If you ever feel so bad that you want to hurt yourself or not be alive, tell a grown-up at once. In the US you can call or text 988, day or night. Call 911 if you are in danger now.

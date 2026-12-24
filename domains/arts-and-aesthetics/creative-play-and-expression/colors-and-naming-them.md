@@ -31,12 +31,24 @@ status: draft
 Colors are everywhere! Red, blue, yellow, green, orange, purple, black, white, brown, and pink are some colors you can learn to name. When you know the names of colors, you can talk about your art and the world around you.
 
 ## How It's Best Learned
-Point out colors during everyday activities. Sort objects by color. Use color names while painting and drawing. Play color-matching games. Sing color songs. Read books that feature colors prominently.
+Picking a named color, saying a color, and matching different things by color are separate skills. In a study of 2-year-olds, children usually first answered 'What color?' with some color word. Then they picked the named color, then named it correctly. Matching came last, so a red sock with a red lid is not the easy version.
+
+1. Use things with no usual color, such as socks, cups and blocks. A banana tests what your child knows about bananas.
+2. Start with two very different colors, such as red and blue: 'Give me the red one.'
+3. Hold up a plain-colored thing and ask, 'What color is this?'
+4. Add colors that are far apart, then close ones such as red and orange, or blue and purple.
+5. Try light and dark shades of one color. Then find something of a different kind in the same color.
+
+If your child is stuck, go back to two colors, side by side, and name each. Fetching a color without being able to say it is normal; keep naming it in play.
+
+If red and green, green and brown, or blue and purple are mixed on different days while blue and yellow are easy, ask about it at an eye check. It may be how their eyes see color rather than a lack of learning.
 
 ## Common Misconceptions
-- Children must learn all color names at once; learning colors is gradual and happens at different rates.
-- There is one correct shade for each color name; red can be light red, dark red, orangey red, and more.
-- If a child calls orange "red," they are wrong; color boundaries are fuzzy and learning takes time.
+- Your child answers every 'What color?' with the same word, such as blue. They know it is a color question, and the exact words are still coming. Put two very different colors side by side and name both.
+- Your child calls orange 'red'. Stretching a known word to a near color is a common error. In one study of 29 children in Japan, with a mean age just over 3, 78% of the color errors that could be coded were of this stretching kind. Hold the two together and name each.
+- Asked for the same color, your child picks the same kind of thing, such as another cup. Say, 'Same kind. Now look at the color, red and red.'
+- Your child thinks red means one strong red only. Show light and dark ones and call each red.
+- Your child and you differ on whether something is red or orange. Color words have no sharp edges, and people disagree where red stops and orange starts.
 
 ## Questions
 
@@ -49,14 +61,14 @@ Point out colors during everyday activities. Sort objects by color. Use color na
 
 - question: "How many colors are there?"
   type: multiple-choice
-  options: ["Only 5", "Only 8", "Too many to count", "Just 2"]
+  options: ["Only about five", "Only 8", "Too many to count", "Just 2"]
   answer: 2
   explanation: "There are so many colors! We can name many of them, but there are more shades and tints than anyone can count."
 
-- question: "The sky and a blueberry are both blue."
+- question: "A clear sky in the daytime and a blueberry can both be called blue."
   type: true-false
   answer: true
-  explanation: "Yes! They are both blue, even though they might be slightly different shades of blue. Blue comes in many versions."
+  explanation: "Yes. They are different shades, and one word, blue, covers many shades. At other times the sky can look gray, orange or black."
 
 - question: "Every red thing in the world is exactly the same shade of red."
   type: true-false
@@ -71,7 +83,7 @@ Point out colors during everyday activities. Sort objects by color. Use color na
 
 ## Explainer
 
-**Colors** are one of the first things you notice about the world. When you look at a flower, you see that it might be yellow or pink or purple. When you look at the sky, you see blue. Colors make the world beautiful and interesting!
+**Colors** are one of the first things you notice about the world. When you look at a flower, you see that it might be yellow or pink or purple. On a clear day the sky looks blue, and at other times it can look gray, orange or black. Colors make the world beautiful and interesting!
 
 **Learning the names of colors** helps you talk about what you see. When you say "I want the red crayon," people know exactly which one you mean. When you say "I painted a green tree," people can picture it. Color names are words that help you share what you see and what you create.
 

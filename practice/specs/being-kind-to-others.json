@@ -1,0 +1,328 @@
+{
+ "topic": "being-kind-to-others",
+ "understand": {
+  "what": "being kind = noticing what someone needs or feels, and doing something that may help",
+  "small": "small things count: carrying, waiting beside, saying a friendly word, leaving someone in peace",
+  "ask": "people like different things | asking or looking first is part of it",
+  "no": "kind people may say no and may be angry | you can say no in a kind way",
+  "adult": "say what the help did rather than give a prize: rewards made toddlers help less later in one study"
+ },
+ "can": {
+  "notice": {
+   "claim": "transfer",
+   "does": "sees that someone needs a hand, does something about it or not"
+  },
+  "fit": {
+   "claim": "explain",
+   "does": "finds out what this person would like, not what child would like"
+  },
+  "no": {
+   "claim": "produce",
+   "does": "finds words to say no without hurting"
+  },
+  "give": {
+   "claim": "produce",
+   "does": "makes or does a small thing with a certain person in mind"
+  },
+  "join": {
+   "claim": "transfer",
+   "does": "finds something a toy could do for one who is left out or sad"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "hands-full",
+   "can": "notice",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "trouble": "you drop some socks while your arms are full",
+      "line": "my socks fell",
+      "effect": "now I can put the socks away"
+     },
+     {
+      "trouble": "a door is nearly shut, and your arms are full of laundry",
+      "line": "I cannot push the door",
+      "effect": "now I can get through"
+     },
+     {
+      "trouble": "you are wiping the table and there are toys all over it",
+      "line": "there is no room to wipe",
+      "effect": "now the table is clean"
+     },
+     {
+      "trouble": "you are looking for your other shoe, which is in plain sight",
+      "line": "I cannot find my shoe",
+      "effect": "now we can go out"
+     }
+    ]
+   },
+   "materials": "things you are using anyway",
+   "setup": "real or nearly real trouble: {trouble} | do not pretend to cry",
+   "ask": "say nothing for about 10 seconds | then: {line} | no more than that",
+   "watch": [
+    {
+     "see": "comes to help, before or after you speak",
+     "means": "noticed and did something",
+     "next": "say thanks and what it did: {effect}"
+    },
+    {
+     "see": "looks, does not move",
+     "means": "noticing comes first | may not know what to do",
+     "next": "say what would help, once; then do it yourself if need be"
+    },
+    {
+     "see": "goes on playing",
+     "means": "busy, or did not see | says nothing about being kind",
+     "next": "carry on; try when child is free"
+    },
+    {
+     "see": "helps in a way that makes more work",
+     "means": "the wish was there",
+     "next": "say thanks; do it together"
+    }
+   ],
+   "safety": "nothing breakable, hot, sharp or heavy | door: fingers away from the hinge side | no stickers, points or prizes"
+  },
+  {
+   "id": "what-would-mo-like",
+   "can": "fit",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sad": "Mo's balloon has flown away",
+      "likes": "Mo likes to sit next to someone and say nothing",
+      "not": "a noisy song"
+     },
+     {
+      "sad": "Mo has bumped a knee",
+      "likes": "Mo wants a cloth to hold, and no touching",
+      "not": "a big hug"
+     },
+     {
+      "sad": "Mo misses Mo's grandma",
+      "likes": "Mo wants to look at her picture together",
+      "not": "a joke"
+     }
+    ]
+   },
+   "materials": "two toys, Mo and Lulu | a cloth or a picture for the story",
+   "setup": "say: {sad} | Lulu comes to help with {not} | Mo turns away",
+   "ask": "ask: Lulu meant well; how could Lulu find out what Mo would like? | child tries, being Lulu | when Lulu asks, Mo answers: {likes}",
+   "watch": [
+    {
+     "see": "makes Lulu ask, or watch Mo",
+     "means": "may see that people differ",
+     "next": "act it out to a good ending"
+    },
+    {
+     "see": "goes straight to an idea, such as a bandage, a new balloon or a hug",
+     "means": "a kind wish | may be just right, may be what child would like",
+     "next": "say: good idea; let Lulu ask Mo first; Mo answers"
+    },
+    {
+     "see": "says Mo is rude",
+     "means": "it can feel bad when help is turned down",
+     "next": "say: Mo can say no; Lulu can still be a friend"
+    },
+    {
+     "see": "makes Lulu do {not} again",
+     "means": "may be funny, or may think more is better",
+     "next": "let Mo say no again; then you play Lulu and ask"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "kind-no",
+   "can": "no",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "ask": "Mo wants Lulu's special bear",
+      "no": "not this one; it is special to me",
+      "also": "you can play with the truck",
+      "reply": "say: the no is fine; try it in words, without pushing or names"
+     },
+     {
+      "ask": "Mo wants to hug Lulu",
+      "no": "no hug, please",
+      "also": "we can wave",
+      "reply": "say: a loud no to a hug is fine, and Lulu may move away; no need for names"
+     },
+     {
+      "ask": "Mo wants Lulu to play chase, and Lulu is tired",
+      "no": "not now; I am tired",
+      "also": "we can look at a book",
+      "reply": "say: the no is fine; try it in words, without pushing or names"
+     },
+     {
+      "ask": "Mo wants a turn with the crayon Lulu is using",
+      "no": "I am still using it",
+      "also": "you can have it when I am done",
+      "reply": "say: the no is fine; try it in words, without pushing or names"
+     }
+    ]
+   },
+   "materials": "two toys",
+   "setup": "say: {ask} | Lulu does not want to | Lulu is not sure how to say it",
+   "ask": "ask: what can Lulu say that is true, with no mean words? | child speaks for Lulu | one way: {no} | could add: {also}",
+   "watch": [
+    {
+     "see": "finds words for no",
+     "means": "keeps the no, leaves out the hurt",
+     "next": "you play Mo: ok, thank you for telling me"
+    },
+    {
+     "see": "makes Lulu give in",
+     "means": "may think kind means always yes",
+     "next": "say: Lulu may say no; try again"
+    },
+    {
+     "see": "makes Lulu shout, push or call names",
+     "means": "has the no, and that matters",
+     "next": "{reply}"
+    },
+    {
+     "see": "says only: no",
+     "means": "clear and fine",
+     "next": "ask if Lulu wants to add anything | need not"
+    }
+   ],
+   "safety": "if child says no in real life the same day, respect it when you can"
+  },
+  {
+   "id": "for-someone",
+   "can": "give",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "someone who lives with you",
+      "a neighbor or friend",
+      "someone who is far away"
+     ],
+     "thing": [
+      "draw a picture of something that person likes",
+      "find a nice leaf or stone for that person",
+      "think of a song to sing or hum for that person"
+     ]
+    }
+   },
+   "materials": "drawing: paper and crayons | leaf or stone: a walk | song: nothing",
+   "setup": "choose the person together: {who}",
+   "ask": "say: what does this person like? | then: {thing} | child decides how, and whether to give it",
+   "watch": [
+    {
+     "see": "chooses something with the person in mind",
+     "means": "thinking about what another likes",
+     "next": "ask what made child think of it"
+    },
+    {
+     "see": "makes it and wants to keep it",
+     "means": "likes what was made | fine",
+     "next": "let child keep it"
+    },
+    {
+     "see": "chooses what child would like",
+     "means": "a usual start",
+     "next": "ask: and what makes this person laugh?"
+    },
+    {
+     "see": "does not want to",
+     "means": "not today",
+     "next": "leave it; no lesson about it"
+    }
+   ],
+   "safety": "outside: near you, no eating plants or berries, wash hands after | small stones not for a child who puts things in the mouth"
+  },
+  {
+   "id": "one-is-left-out",
+   "can": "join",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "three toys build together, and one stands by and watches",
+      "idea": "ask it to join, or sit down beside it"
+     },
+     {
+      "event": "one toy's tower fell, and it is very quiet",
+      "idea": "help build, or ask what it wants"
+     },
+     {
+      "event": "one toy is new and knows nobody",
+      "idea": "say hello, show it around"
+     },
+     {
+      "event": "one toy forgot its mittens and is cold",
+      "idea": "tell a grown-up, stay close, find a scarf"
+     }
+    ]
+   },
+   "materials": "three or four toys, or spoons and cups | a few blocks for the tower story | a cloth as scarf for the cold story",
+   "setup": "act out: {event}",
+   "ask": "ask: is anyone here having a hard time? what could the others do? show me | one idea: {idea}",
+   "watch": [
+    {
+     "see": "makes a toy do something for the one left out",
+     "means": "finds a way to help",
+     "next": "ask the toy: was that good, or do you want something else?"
+    },
+    {
+     "see": "does not notice",
+     "means": "a lot to watch",
+     "next": "bring that toy to the front; let it sigh; ask again"
+    },
+    {
+     "see": "makes the toys be mean",
+     "means": "trying out how it feels | common in play",
+     "next": "let the left-out toy say how it is; ask what happens next"
+    },
+    {
+     "see": "tells of a time child was left out",
+     "means": "wants to share it",
+     "next": "listen first; leave the toys"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "any score or picture quiz": "picking the kind picture shows that the rule is known, not that a child is kind",
+  "charts, stickers, points": "rewards can lower the wish to help",
+  "making child share or say sorry on demand": "shows obeying, not kindness; feeling-angry has a card on mending things",
+  "sharing food": "allergies; food goes through a grown-up"
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "title": "Thinking about thinking",
+ "intro": "Your child is learning to notice what their mind is doing, such as guessing or drifting off, and to do something with it. Feeling sure and being right are two things.",
+ "errors": {
+  "thing-for-thinking": {
+   "means": "Your child may go by a word such as hard or right.",
+   "next": "Ask, \"Does it tell what is going on in the mind?\""
+  },
+  "thinking-for-thing": {
+   "means": "Your child may be looking for the word \"think\".",
+   "next": "Ask, \"What has this person found out about their own mind?\""
+  },
+  "does-the-same-again": {
+   "means": "Your child may think that trying harder always helps.",
+   "next": "Ask, \"What would be different this time?\""
+  },
+  "trusts-the-feeling-of-knowing": {
+   "means": "Your child may be taking feeling sure for knowing. This is common at every age.",
+   "next": "Ask, \"How could you find out before it matters?\""
+  },
+  "gives-it-away": {
+   "means": "Your child may feel stuck.",
+   "next": "Ask, \"What is the smallest thing you could ask or try?\""
+  }
+ },
+ "tasks": {
+  "noticing-or-not": {
+   "title": "Noticing or not?",
+   "about": "This checks whether your child can tell noticing one's own thinking from other remarks."
+  },
+  "what-would-help": {
+   "title": "What would help?",
+   "about": "This checks whether your child can pick a step that fits the trouble."
+  },
+  "how-sure-are-you": {
+   "title": "How sure are you?",
+   "materials": "You need paper, a pencil and what the questions name.",
+   "setup": "Write three questions: {a} {b} {c}",
+   "say": "For each, you both write an answer and how sure you are: 0 for a pure guess, 1 for a bit sure, 2 for quite sure, 3 for completely sure. Then check all three. Ask, \"Were you right more often where you were surer? Where did the feeling fool you?\"",
+   "watch": [
+    {
+     "see": "Was sure and right, unsure and wrong.",
+     "means": "The feeling of being sure fits well today.",
+     "next": "Ask, \"How did you know that you did not know?\""
+    },
+    {
+     "see": "Was very sure and wrong.",
+     "means": "That happens to everybody. It is the most useful line on the paper.",
+     "next": "Ask, \"Where did that feeling come from?\""
+    },
+    {
+     "see": "Writes 3 everywhere.",
+     "means": "Your child may think that being unsure is bad.",
+     "next": "Write an honest 0 yourself and say it aloud."
+    },
+    {
+     "see": "Writes 0 everywhere, though right.",
+     "means": "Your child may not trust their own thinking yet.",
+     "next": "Ask, \"What made you write just this number?\" Then it was not a pure guess."
+    }
+   ],
+   "safety": "{s}",
+   "values": {
+    "none": "These questions need no special safety step.",
+    "a grown-up looks into the drawer first and takes out knives": "A grown-up looks into the drawer first and takes out knives.",
+    "cup and bowl of plastic; wipe up spilled water; look out of the window with both feet on the floor": "Use a plastic cup and bowl. Wipe up spilled water. Look out of the window with both feet on the floor.",
+    "coins: choking risk for a child under 3 or one who mouths things": "Coins are a choking risk for a child under 3 or one who mouths things."
+   }
+  },
+  "the-first-answer-and-the-second": {
+   "title": "First answer, second look",
+   "materials": "You need paper and a pencil.",
+   "setup": "Read it aloud, just once: \"{p}\"",
+   "say": "Ask, \"What popped into your head first? Just say it, it need not be right.\" Many people say {f}. Then say, \"Read it again slowly, or draw it. Do you stay with it?\" Answer: {a}. Ask, \"What in the words led you there? How could you notice that the next time?\"",
+   "watch": [
+    {
+     "see": "Finds what fooled the first idea.",
+     "means": "Your child may be watching their own thinking.",
+     "next": "Ask, \"Can you make a puzzle of your own that fools me?\""
+    },
+    {
+     "see": "Has it right at once.",
+     "means": "Your child may know it, or read with care.",
+     "next": "Ask, \"Which wrong answer would many people give, and why?\""
+    },
+    {
+     "see": "Is cross about being fooled.",
+     "means": "The puzzle is made for that.",
+     "next": "Say that these catch grown-ups as well, and tell of one that caught you."
+    },
+    {
+     "see": "Stays with the first answer.",
+     "means": "Your child may not see yet what the words say.",
+     "next": "Act it out or draw it, one step at a time."
+    }
+   ]
+  },
+  "close-the-book": {
+   "title": "Close the book",
+   "materials": "You need paper and a pencil.",
+   "setup": "Choose something to remember: {w}. First your child says how much of it will be left: a lot, half or a little.",
+   "say": "Put it away. Say, \"Tell or draw all that comes to mind.\" Give no help. Then look again and ask, \"What was there? What was missing? What had changed? How close was your guess?\" Try the same again tomorrow, without looking first.",
+   "watch": [
+    {
+     "see": "Remembers less than expected.",
+     "means": "That is what looking away is good for: now it is clear what to look at again.",
+     "next": "Ask, \"Which part do you want to look at once more?\""
+    },
+    {
+     "see": "Uses a trick: a picture, a rhyme, the order.",
+     "means": "Your child may know what helps their memory.",
+     "next": "Ask, \"When does this trick work, and when not?\""
+    },
+    {
+     "see": "Says, \"I know it, I just cannot say it.\"",
+     "means": "It is a true feeling, and a sign to try once more.",
+     "next": "Say, \"Say only the first bit. What comes after it?\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "notice": "Is this person noticing their own thinking? Tap one. Then tap the check mark.",
+  "notice.yes": "It tells what the mind is doing: guessing, mixing up, remembering, drifting off or changing.",
+  "notice.no": "It tells about a thing, a plan or something done, not about what the mind is doing.",
+  "help.dream": "What would help most now? Tap one. Then tap the check mark.",
+  "help.dream.why": "She noticed it. Now she can repair it at the place where it broke.",
+  "help.words": "What would help most now? Tap one. Then tap the check mark.",
+  "help.words.why": "Seeing a word again feels like knowing it. Writing it without the list shows whether he does.",
+  "help.stuck": "What would help most now? Tap one. Then tap the check mark.",
+  "help.stuck.why": "Another way in shows where the trouble is.",
+  "help.fast": "What would help most now? Tap one. Then tap the check mark.",
+  "help.fast.why": "A fast answer may be right. A trick puzzle is made to catch it.",
+  "help.mix": "What would help most now? Tap one. Then tap the check mark.",
+  "help.mix.why": "She knows what she mixes up, so she can put a sign there.",
+  "help.ask": "What would help most now? Tap one. Then tap the check mark.",
+  "help.ask.why": "He knows exactly what is missing, and that makes a good question.",
+  "help.friend": "What would help most now? Tap one. Then tap the check mark.",
+  "help.friend.why": "It is her idea about him. Only he can tell.",
+  "help.sleep": "What would help most now? Tap one. Then tap the check mark.",
+  "help.sleep.why": "He noticed that he is tired. A rested mind takes in more.",
+  "help.noise": "What would help most now? Tap one. Then tap the check mark.",
+  "help.noise.why": "She knows what pulls her away and can change that.",
+  "help.wrong": "What would help most now? Tap one. Then tap the check mark.",
+  "help.wrong.why": "A mistake that has been looked at is of use. It says nothing about how clever he is."
+ }
+}

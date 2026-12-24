@@ -1,0 +1,146 @@
+{
+ "title": "Inside a computer",
+ "intro": "Learning which part does the work, which holds what is in use now (the memory) and which keeps files (the storage drive).",
+ "errors": {
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Do two together, and say the reason aloud each time."
+  },
+  "memory-is-thought-to-keep": {
+   "means": "The learner may think that everything on the screen is already stored.",
+   "next": "Ask: \"When did it go to the drive?\""
+  },
+  "drive-is-thought-to-empty": {
+   "means": "The learner may think that a power cut wipes the computer.",
+   "next": "Ask: \"Are your photos there every morning?\""
+  },
+  "mixes-memory-and-storage": {
+   "means": "Both are often called memory in daily talk, and both are counted in gigabytes (GB). They may be mixed up.",
+   "next": "Ask: \"Is this about what is open now, or about what is kept?\""
+  },
+  "faster-means-better": {
+   "means": "The learner may think that a better part always helps.",
+   "next": "Ask: \"What is too slow or too small today?\""
+  },
+  "another-part": {
+   "means": "The jobs of the parts may not be clear yet.",
+   "next": "Say what each part does, then read the question again."
+  },
+  "mixes-up-near-ones": {
+   "means": "Two parts that sit close, or do similar jobs, may be mixed up.",
+   "next": "Ask: \"Does it work, hold for now, or keep?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "This part may be new.",
+   "next": "Go through the parts together with a drawing."
+  }
+ },
+ "lines": {
+  "cut": "The power fails right now. Is this still there afterwards? Nothing saves by itself. There is no battery. Tap one. Then tap the check mark.",
+  "cut.stay": "It was on the drive. The drive keeps things without power.",
+  "cut.gone": "It was only in memory. Memory empties when the power goes.",
+  "job": "Which part inside the computer does this? Tap one. Then tap the check mark.",
+  "job.why": "Each part has its own job: work, hold, keep, cool, join or power.",
+  "need.photos": "What does this computer need? Tap one. Then tap the check mark.",
+  "need.photos.why": "Storage is the place where files are kept.",
+  "need.tabs": "What would help most, if closing tabs is no choice? Tap one. Then tap the check mark.",
+  "need.tabs.why": "Memory holds what is open now. When full, the slower drive helps out.",
+  "need.video": "Which part is holding it back? Tap one. Then tap the check mark.",
+  "need.video.why": "A meter stuck at 100 percent shows the part with no time to spare.",
+  "need.hour": "Which part is worn? Tap one. Then tap the check mark.",
+  "need.hour.why": "The battery gives the power when there is no plug.",
+  "need.letters": "What does she need? Tap one. Then tap the check mark.",
+  "need.letters.why": "A new part helps only where the old one holds you back.",
+  "need.tag256": "What does the 256 GB tell you? Tap one. Then tap the check mark.",
+  "need.tag256.why": "Storage counts what stays there when the power is off.",
+  "need.tag8": "What does the 8 GB tell you? Tap one. Then tap the check mark.",
+  "need.tag8.why": "Memory is the room for what is in use now.",
+  "need.closed": "Is there more room on the disk for photos now? Tap one. Then tap the check mark.",
+  "need.closed.why": "Closing a program takes it out of memory. It stays on the drive.",
+  "need.click": "What should come first? Tap one. Then tap the check mark.",
+  "need.click.why": "A failing drive can take the files with it. Copy them first."
+ },
+ "words": {
+  "Is the board that joins all the parts": "Holds and joins all the other parts",
+  "Turns power from the wall into what the parts can use": "Changes wall electricity into what parts can use"
+ },
+ "tasks": {
+  "after-the-power-cut": {
+   "title": "After a power cut",
+   "about": "This checks whether the learner knows what is kept and what is lost when the power goes."
+  },
+  "who-does-this-job": {
+   "title": "Which part does it",
+   "about": "This checks whether the learner can name a part inside the computer from its job."
+  },
+  "what-would-help": {
+   "title": "What would help",
+   "about": "This checks whether the learner can choose the part that would help, or see that nothing new is needed."
+  },
+  "desk-and-drawer": {
+   "title": "Tray and box",
+   "materials": "A small tray or place mat that holds three sheets, a box, six sheets of paper and a pencil.",
+   "setup": "The tray is the memory, holding what is open now. The box is the storage drive, keeping things. The learner is the processor. Write a word on three sheets. Put copies of two in the box, and lay the three on the tray.",
+   "say": "Say: \"Now this happens: {event}.\" Ask first: \"What is on the tray, and in the box, afterwards?\" Do it, then compare. The answer: {answer}. Ask: \"When did something like this happen on a real computer?\"",
+   "watch": [
+    {
+     "see": "Says what stays and why.",
+     "means": "May see that memory holds and storage keeps.",
+     "next": "Ask: \"Why not make the tray as big as the box?\""
+    },
+    {
+     "see": "Moves the sheet into the box when saving.",
+     "means": "A natural picture, since we say \"move\".",
+     "next": "Ask: \"Can you still see your letter after you press Save?\""
+    },
+    {
+     "see": "Says a real program saved it by itself.",
+     "means": "That is right. Many programs now do that.",
+     "next": "Say: \"Then the program put a copy in the box for you, every few moments.\""
+    },
+    {
+     "see": "Asks where the internet is.",
+     "means": "A good question.",
+     "next": "Say: \"Online files lie in a box in another building.\""
+    }
+   ],
+   "values": {
+    "you close one program: take its sheet off the tray": "you close one program, so take its sheet off the tray",
+    "the power fails: tip the tray empty": "the power fails, so tip the tray empty"
+   }
+  },
+  "read-your-own-tag": {
+   "title": "Read the numbers",
+   "materials": "You need {dev}, and paper and a pencil.",
+   "setup": "Look only, and change nothing. You find the numbers here: {path}. Names can differ a little between versions.",
+   "say": "Let the learner write down the numbers for memory and storage. Ask: \"Which one is for open things, and which for kept things? How full is the storage? What do you use the machine for, and is any of it slow?\" Only then ask: \"Would another part help, or not?\"",
+   "watch": [
+    {
+     "see": "Says what each number is for.",
+     "means": "May tell the two apart in real life.",
+     "next": "Ask: \"Which number would you check first for a person with many films?\""
+    },
+    {
+     "see": "Takes the bigger number to mean a faster computer.",
+     "means": "A common mix-up.",
+     "next": "Ask: \"Does a bigger cupboard make you work faster?\""
+    },
+    {
+     "see": "Finds only one number.",
+     "means": "A phone or a tablet often shows only storage.",
+     "next": "That is fine. Say which of the two it is."
+    },
+    {
+     "see": "Wants to buy something at once.",
+     "means": "Advertisements work like that.",
+     "next": "Ask: \"What is too slow or too small today?\""
+    }
+   ],
+   "safety": "Look only, and do not press buttons that delete or reset. Do not open any machine: a damaged battery can burn, and a power supply can hold a dangerous charge. Repairs inside are for a trained person.",
+   "values": {
+    "the lines called memory or RAM, and storage, SSD or drive": "in the lines called memory or RAM, and storage, SSD or drive",
+    "in the Launcher, search for Diagnostics to see the memory; for the drive, Settings, System preferences, Storage management": "in the Launcher, search for Diagnostics to see the memory. For the drive, go to Settings, System preferences, Storage management"
+   }
+  }
+ }
+}

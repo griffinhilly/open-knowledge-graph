@@ -1,0 +1,441 @@
+{
+ "topic": "how-my-body-moves",
+ "understand": {
+  "joint": "bones do not fold; the body bends at joints, where bones meet",
+  "kinds": "elbow and knee work mostly like a hinge; shoulder and hip can swing round in many directions",
+  "team": "when one joint is kept still, others do extra work",
+  "self": "some muscles wait for you to decide; others work by themselves"
+ },
+ "can": {
+  "where": {
+   "claim": "recognize",
+   "does": "knows which joint lies between two parts"
+  },
+  "self": {
+   "claim": "recognize",
+   "does": "tells moves made on purpose from moves the body makes by itself"
+  },
+  "still": {
+   "claim": "explain",
+   "does": "finds out what one joint does by keeping it still"
+  },
+  "finger": {
+   "claim": "produce",
+   "does": "builds a finger that bends only where the joints are"
+  },
+  "redesign": {
+   "claim": "transfer",
+   "does": "works out what another kind of joint would change"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "ask: could you stop doing it right now if you wanted?"
+  },
+  "by-itself-called-choice": {
+   "looks": "says a move the body makes by itself is made on purpose",
+   "suggests": "may think a person is in charge of every move",
+   "next": "try to stop your heart by wishing: it goes on"
+  },
+  "choice-called-by-itself": {
+   "looks": "says a move made on purpose happens by itself",
+   "suggests": "may go by how easy it feels | walking and chewing need little thought, but you start and stop them",
+   "next": "ask: can you decide to stop it now?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close in place or job",
+   "suggests": "may mix up two neighbors",
+   "next": "bend both joints and say which two parts each one joins"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this one yet",
+   "next": "find the place on your own body and bend it"
+  }
+ },
+ "lines": {
+  "joins": "which joint is it?",
+  "joins.flip": "what does this joint join?",
+  "joins.why": "a joint is the place where bones meet | feel the two parts and move them gently",
+  "purpose": "do you make this move on purpose, or does the body do it by itself?",
+  "purpose.on": "a person decides to start this and can decide to stop",
+  "purpose.self": "the body does this without waiting for a decision"
+ },
+ "tasks": [
+  {
+   "id": "name-that-joint",
+   "can": "where",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "matchUp",
+   "params": {
+    "ask": "joins",
+    "flip": true,
+    "pairs": [
+     {
+      "q": "upper arm and forearm",
+      "a": "elbow",
+      "near": [
+       "wrist",
+       "shoulder"
+      ]
+     },
+     {
+      "q": "thigh and lower leg",
+      "a": "knee",
+      "near": [
+       "ankle",
+       "hip"
+      ]
+     },
+     {
+      "q": "forearm and hand",
+      "a": "wrist",
+      "near": [
+       "elbow",
+       "ankle"
+      ]
+     },
+     {
+      "q": "lower leg and foot",
+      "a": "ankle",
+      "near": [
+       "knee",
+       "wrist"
+      ]
+     },
+     {
+      "q": "arm and body",
+      "a": "shoulder",
+      "near": [
+       "hip",
+       "elbow"
+      ]
+     },
+     {
+      "q": "leg and body",
+      "a": "hip",
+      "near": [
+       "shoulder",
+       "knee"
+      ]
+     },
+     {
+      "q": "finger and palm",
+      "a": "knuckle",
+      "near": [
+       "wrist"
+      ]
+     },
+     {
+      "q": "skull and the bone with the lower teeth",
+      "a": "jaw joint",
+      "near": [
+       "shoulder",
+       "elbow"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-is-in-charge",
+   "can": "self",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "purpose",
+    "groups": {
+     "on": "on purpose",
+     "self": "by itself"
+    },
+    "items": [
+     {
+      "t": "your hand waving to a friend",
+      "g": "on",
+      "e": {
+       "self": "choice-called-by-itself"
+      }
+     },
+     {
+      "t": "your foot kicking a ball",
+      "g": "on",
+      "e": {
+       "self": "choice-called-by-itself"
+      }
+     },
+     {
+      "t": "your tongue sticking out for fun",
+      "g": "on",
+      "e": {
+       "self": "choice-called-by-itself"
+      }
+     },
+     {
+      "t": "your face looking funny for a photo",
+      "g": "on",
+      "e": {
+       "self": "choice-called-by-itself"
+      }
+     },
+     {
+      "t": "your hand writing your name",
+      "g": "on",
+      "e": {
+       "self": "choice-called-by-itself"
+      }
+     },
+     {
+      "t": "your jaw chewing a carrot",
+      "g": "on",
+      "e": {
+       "self": "choice-called-by-itself"
+      }
+     },
+     {
+      "t": "your legs walking to the door",
+      "g": "on",
+      "e": {
+       "self": "choice-called-by-itself"
+      }
+     },
+     {
+      "t": "your heart squeezing",
+      "g": "self",
+      "e": {
+       "on": "by-itself-called-choice"
+      }
+     },
+     {
+      "t": "your stomach mixing your lunch",
+      "g": "self",
+      "e": {
+       "on": "by-itself-called-choice"
+      }
+     },
+     {
+      "t": "goosebumps coming up in the cold",
+      "g": "self",
+      "e": {
+       "on": "by-itself-called-choice"
+      }
+     },
+     {
+      "t": "shivering when you are cold",
+      "g": "self",
+      "e": {
+       "on": "by-itself-called-choice"
+      }
+     },
+     {
+      "t": "your pupils getting smaller in bright light",
+      "g": "self",
+      "e": {
+       "on": "by-itself-called-choice"
+      }
+     },
+     {
+      "t": "your gut moving food along",
+      "g": "self",
+      "e": {
+       "on": "by-itself-called-choice"
+      }
+     },
+     {
+      "t": "jumping at a sudden bang",
+      "g": "self",
+      "e": {
+       "on": "by-itself-called-choice"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-joint-on-holiday",
+   "can": "still",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "an empty cup",
+      "joint": "one elbow",
+      "job": "bring the cup to your mouth with that arm",
+      "result": "the cup does not reach; some people bend the neck and body toward it, or tip the cup from above"
+     },
+     {
+      "need": "a steady chair without wheels, with you close by",
+      "joint": "one knee",
+      "job": "sit down and stand up again",
+      "result": "the leg sticks out in front; the other knee, hips and arms do the work"
+     },
+     {
+      "need": "a pencil on a table",
+      "joint": "all fingers of one hand",
+      "job": "pick up the pencil with that hand",
+      "result": "very hard; some people press it between two straight fingers"
+     },
+     {
+      "need": "two objects, one on each side of you",
+      "joint": "the neck",
+      "job": "look at one object, then the other",
+      "result": "the eyes move, or the whole upper body turns"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "pick a part that child can bend easily: {joint} | it has a day off: keep it straight, or still, without tying it",
+   "ask": "ask before: could you still {job}? | try it slowly | ask: what did the rest of your body do instead? | what does that part do for you all day? | usual result: {result}",
+   "watch": [
+    {
+     "see": "says which other joints helped",
+     "means": "may see movement as teamwork",
+     "next": "ask: which joint would be hardest to do without today? why?"
+    },
+    {
+     "see": "bends the resting joint",
+     "means": "habit; we do not notice joints until we stop them",
+     "next": "ask for a slow second try, and watch the joint together"
+    },
+    {
+     "see": "says it was impossible",
+     "means": "fine as a finding",
+     "next": "ask: is there an odd way that works?"
+    },
+    {
+     "see": "says someone they know moves like that",
+     "means": "many people do their day with a stiff or missing joint",
+     "next": "listen; say: people find their own good ways"
+    }
+   ],
+   "safety": "nothing tied on, nothing hot or sharp, no stairs | stop if it hurts | leave out a joint that is sore or already stiff | speak with respect of bodies that move in other ways"
+  },
+  {
+   "id": "straw-finger",
+   "can": "finger",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "two",
+      "extra": "compare with your thumb: two bends you can see above the palm"
+     },
+     {
+      "n": "three",
+      "extra": "compare with your first finger: it bends at three places, counting where it joins the hand"
+     }
+    ]
+   },
+   "materials": "a wide paper straw | child-safe scissors | string, longer than the straw | tape",
+   "setup": "flatten the straw a little | cut {n} small notches in a line on one side, not right through | thread the string through the straw, tape its end to one tip",
+   "ask": "ask before: where will it bend when you pull? | hold the bottom end, pull the string | then: which part is like bone, like a joint, like the string that pulls a real finger? | answer: it bends at the notches, toward them; the stiff parts between are bones, the notches are joints, the string is the cord that a muscle pulls | {extra}",
+   "watch": [
+    {
+     "see": "says it bends at the notches because the rest is stiff",
+     "means": "may see why bodies bend at joints",
+     "next": "ask: what if the notches were on the other side?"
+    },
+    {
+     "see": "says the bones bend",
+     "means": "the whole finger does look curved",
+     "next": "lay your own finger beside it: find the straight parts"
+    },
+    {
+     "see": "the straw folds or tears",
+     "means": "cut too deep",
+     "next": "cut less than halfway; use a fresh straw"
+    },
+    {
+     "see": "wants to build a whole hand",
+     "means": "good",
+     "next": "tape several straws to a card"
+    }
+   ],
+   "safety": "sit down to cut, blunt scissors | string never around a neck, put it away after | straw bits: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "new-kind-of-joint",
+   "can": "redesign",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "change": "your elbow could swing round in every direction, like your shoulder",
+      "ideas": "easier: scratch your back; harder: lift a heavy bag or lean on your hands, since the arm would give way"
+     },
+     {
+      "change": "your knees could bend forward as well as back",
+      "ideas": "easier: odd ways to sit; harder: standing still, since a knee could fold either way"
+     },
+     {
+      "change": "your fingers had no joints at all",
+      "ideas": "easier: pushing a button; harder: holding a pencil, a spoon or a hand"
+     },
+     {
+      "change": "your neck could not turn",
+      "ideas": "easier: hardly anything; harder: crossing a road, since you must turn your whole body to look"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "imagine: {change} | child draws or acts it, without forcing any joint",
+   "ask": "ask: what would be easier? what would be harder? would you want it? why might real bodies not be built that way? | no single right answer | some ideas: {ideas}",
+   "watch": [
+    {
+     "see": "finds something easier and something harder",
+     "means": "may see that a joint is a trade: more ways to move, or more steadiness",
+     "next": "ask: which real joint moves most freely? which is steadier?"
+    },
+    {
+     "see": "finds only fun things",
+     "means": "starts with the fun part",
+     "next": "ask: now carry a full glass with it"
+    },
+    {
+     "see": "says that is impossible",
+     "means": "true for us",
+     "next": "say: we only imagine it; how do an owl's neck or an elephant's trunk do it?"
+    },
+    {
+     "see": "tries to push a joint that way",
+     "means": "wants to feel it",
+     "next": "stop; use a drawing or a doll"
+    }
+   ],
+   "safety": "never bend a joint farther than it goes by itself, never bend someone else's"
+  }
+ ],
+ "left_out": {
+  "breathing, blinking and coughing as a quiz item": "they run by themselves and on purpose too: my-lungs-breathe uses that",
+  "muscles in pairs": "bones-and-muscles",
+  "how fast or how strong": "no contests"
+ },
+ "sources": [
+  "https://www.nemours.org/kidshealth/parents/articles/bones-muscles-joints.html",
+  "https://my.clevelandclinic.org/health/body/reflexes"
+ ]
+}

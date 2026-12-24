@@ -1,0 +1,193 @@
+{
+ "title": "Carroll diagrams (yes-and-no grids)",
+ "intro": "Your child is learning to sort with a grid of boxes, where the rows ask one yes-or-no question and the columns ask another. The second label is always the \"not\" of the first, so nothing is left out.",
+ "errors": {
+  "checks-one-label": {
+   "means": "Your child may stop after one label.",
+   "next": "Have your child put one finger on the row and one on the column, and slide them together."
+  },
+  "both-labels-the-wrong-way": {
+   "means": "Your child may have mixed up yes and not.",
+   "next": "Read both labels of the box aloud, with the number."
+  },
+  "more-than-lets-in-the-same": {
+   "means": "Your child may take \"more than\" to mean this much or more.",
+   "next": "Ask, \"Is 10 more than 10?\""
+  },
+  "opposite-for-not": {
+   "means": "Your child may read \"not red\" as blue.",
+   "next": "Ask, \"Where would a green one go?\""
+  },
+  "fits-but-is-not-the-not": {
+   "means": "Your child may be looking only at what is there.",
+   "next": "Ask, \"Does this label catch everything that the first one leaves out?\""
+  },
+  "mixes-up-boxes-and-circles": {
+   "means": "Your child may not see that the boxes and the circles ask the same two questions.",
+   "next": "Say it as yes or not for each question."
+  },
+  "more-than-one-box": {
+   "means": "Your child may think of one box for each property.",
+   "next": "Ask, \"Which box says both things about it?\""
+  },
+  "fitting-one-taken-for-wrong": {
+   "means": "Your child may have checked one label, or read past \"not\".",
+   "next": "Check each thing against both labels."
+  },
+  "leaves-somebody-without-a-box": {
+   "means": "Your child may not see that a grid needs a place for everything.",
+   "next": "Ask, \"Which label would catch everything that is not red?\""
+  }
+ },
+ "tasks": {
+  "which-box": {
+   "title": "Which box?",
+   "about": "This checks whether your child can find the one box that fits both labels."
+  },
+  "mend-the-grid": {
+   "title": "Mend the grid",
+   "about": "This checks whether your child can find a wrong label or a thing in the wrong box."
+  },
+  "a-grid-on-the-table": {
+   "title": "A grid on the table",
+   "materials": "You need large paper with a cross drawn on it, so that there are four boxes. Also a pencil and {m}.",
+   "setup": "Write the labels. Beside the rows write {a}. Above the columns write {b}.",
+   "say": "Your child asks both questions of each thing, then puts it in its box, or writes its name there if it is too large. Ask, \"Which box is fullest? Is one empty?\" Take one thing and ask, \"What does its box tell me about it, if I do not see it?\"",
+   "watch": [
+    {
+     "see": "Slides one finger along the row and one down the column.",
+     "means": "Your child may be using both labels at once.",
+     "next": "Ask, \"Now you name a box, and I look for one more thing for it.\""
+    },
+    {
+     "see": "Sorts all by the first question, then again by the second.",
+     "means": "This is a sound way, and easier to keep track of.",
+     "next": "Let it be. It gives the same boxes."
+    },
+    {
+     "see": "Looks only at one label.",
+     "means": "Your child may be sorting by the one that is easy to see.",
+     "next": "Cover the columns and sort the rows. Then uncover them."
+    },
+    {
+     "see": "Finds a thing that is hard to decide.",
+     "means": "The label may need sharper words.",
+     "next": "Agree on the words, then check the things that are already placed."
+    }
+   ],
+   "safety": "{sf}",
+   "values": {
+    "comes in a pair, does not come in a pair": "\"comes in a pair\" and \"does not come in a pair\"",
+    "has more than one color, does not have more than one color": "\"has more than one color\" and \"does not have more than one color\"",
+    "has photos inside, has no photos inside": "\"has photos inside\" and \"has no photos inside\"",
+    "taller than this pencil, not taller than this pencil": "\"taller than this pencil\" and \"not taller than this pencil\"",
+    "has a moving part, has no moving part": "\"has a moving part\" and \"has no moving part\"",
+    "all one color, not all one color": "\"all one color\" and \"not all one color\"",
+    "can roll, cannot roll": "\"can roll\" and \"cannot roll\"",
+    "has a picture of food, has no picture of food": "\"has a picture of food\" and \"has no picture of food\"",
+    "loose buttons: choking risk for a child under 3 or one who mouths things": "Loose buttons are a choking risk for a child under 3 or one who mouths things.",
+    "a low pile, so that no heavy book falls on a foot": "Make a low pile, so that no heavy book falls on a foot.",
+    "small things: choking risk for a child under 3 or one who mouths things": "Small things are a choking risk for a child under 3 or one who mouths things.",
+    "cans are heavy: keep them away from the edge; a grown-up picks what may be used, no cleaning products": "Cans are heavy: keep them away from the edge. A grown-up picks what may be used. Use no cleaning products."
+   }
+  },
+  "who-is-left-out": {
+   "title": "Who is left out?",
+   "materials": "You need paper and a pencil.",
+   "setup": "Write these two labels: {l}.",
+   "say": "Ask, \"Can you think of something that finds no place here, or two places?\" If none comes, ask about {w}. Then say, \"Change the labels so that everything has exactly one place.\" One way: {a}.",
+   "watch": [
+    {
+     "see": "Uses \"not\".",
+     "means": "Your child may see that \"not\" catches all the rest.",
+     "next": "Ask, \"What are three very different things that are in the not group?\""
+    },
+    {
+     "see": "Adds more labels.",
+     "means": "It can work, if nothing is left out.",
+     "next": "Ask, \"How many labels would you need for everything?\""
+    },
+    {
+     "see": "Says that nothing is left out.",
+     "means": "Your child may think only of the things named.",
+     "next": "Ask about {w}: \"Where does that go?\""
+    },
+    {
+     "see": "Thinks the not group is the bad or unimportant one.",
+     "means": "\"Not\" only says that the first label does not fit.",
+     "next": "Turn it around: make the not group the one you are looking for."
+    }
+   ],
+   "values": {
+    "red / blue": "red and blue",
+    "cats / dogs": "cats and dogs",
+    "more than 10 / less than 10": "more than 10 and less than 10",
+    "morning / evening": "morning and evening",
+    "has a hat / has a scarf": "has a hat and has a scarf",
+    "red / not red": "red and not red",
+    "cats / not cats, or dogs / not dogs": "cats and not cats, or dogs and not dogs",
+    "more than 10 / not more than 10": "more than 10 and not more than 10",
+    "morning / not morning": "morning and not morning",
+    "these are two questions: hat / no hat for the rows, scarf / no scarf for the columns": "these are two questions, so use hat and no hat for the rows, and scarf and no scarf for the columns"
+   }
+  },
+  "from-circles-to-boxes": {
+   "title": "From circles to boxes",
+   "materials": "You need paper and a pencil.",
+   "setup": "Draw two circles that overlap, and beside them a grid of four boxes. Left circle: {l}. Right circle: {r}. Your child writes the four labels of the grid: each rule and its not.",
+   "say": "Say, \"Sort these in the circles: {s}. Then sort them again in the grid.\" Ask, \"Which box is the middle? Which box is the outside?\" Answer: {a}. Ask, \"When would you rather use circles, and when boxes?\"",
+   "watch": [
+    {
+     "see": "Matches each place with its box.",
+     "means": "Your child may see that both ask the same two questions.",
+     "next": "Hide one of the drawings and ask, \"Can you make it again from the other?\""
+    },
+    {
+     "see": "Forgets the things outside the circles.",
+     "means": "The grid shows a box for them, and the circles do not.",
+     "next": "Count the things in both drawings. Ask, \"Is it the same number?\""
+    },
+    {
+     "see": "Puts something in a different group the second time.",
+     "means": "One of the two is a slip.",
+     "next": "Ask the two questions aloud for that one."
+    },
+    {
+     "see": "Likes one drawing better.",
+     "means": "Both are right.",
+     "next": "Ask, \"What does yours show more easily?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "number-box": "Which box does this number go in? Tap one. Then tap the check mark.",
+  "number-box.em": "It is even, and it is more than 10.",
+  "number-box.el": "It is even, and it is not more than 10.",
+  "number-box.om": "It is not even, and it is more than 10.",
+  "number-box.ol": "It is not even, and it is not more than 10.",
+  "number-box.ten": "10 is even. It is exactly 10, so it is not more than 10.",
+  "grid.label": "What must the bottom row be called? Tap one. Then tap the check mark.",
+  "grid.label.why": "The second label is the not of the first, so every number has a row.",
+  "grid.red": "What is the other row for? Tap one. Then tap the check mark.",
+  "grid.red.why": "Not red takes in blue, green, white and everything else.",
+  "grid.fifteen": "Which one is in the wrong box? Tap one. Then tap the check mark.",
+  "grid.fifteen.why": "15 is less than 20, but it is not even.",
+  "grid.seventeen": "Which one is in the wrong box? Tap one. Then tap the check mark.",
+  "grid.seventeen.why": "17 is not even, but it is less than 20.",
+  "grid.robin": "Which one is in the wrong box? Tap one. Then tap the check mark.",
+  "grid.robin.why": "A robin can fly, but it is a bird. A bat and a butterfly are not birds.",
+  "grid.dog": "Which one is in the wrong box? Tap one. Then tap the check mark.",
+  "grid.dog.why": "A dog has legs, but it is an animal.",
+  "grid.outside": "Which box is that in the grid? Tap one. Then tap the check mark.",
+  "grid.outside.why": "Outside both circles means that both answers are no.",
+  "grid.middle": "Which box is that in the grid? Tap one. Then tap the check mark.",
+  "grid.middle.why": "The middle is in both circles, so both answers are yes.",
+  "grid.empty": "Which box must stay empty? Tap one. Then tap the check mark.",
+  "grid.empty.why": "Every square has four sides. A long rectangle is not a square, and it has four sides too.",
+  "grid.button": "How many boxes does it go in? Tap one. Then tap the check mark.",
+  "grid.button.why": "The box red, round says both things at once.",
+  "grid.car": "How can you mend the grid? Tap one. Then tap the check mark.",
+  "grid.car.why": "Red and not red leave nobody out. Red and blue do."
+ }
+}

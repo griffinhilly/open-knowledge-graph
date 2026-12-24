@@ -1,0 +1,381 @@
+{
+ "topic": "positional-vocabulary-beside",
+ "understand": {
+  "side": "beside = at the side of something, close to it | next to says the same",
+  "either": "left side and right side both count",
+  "not-others": "on, in, under are other places, even when the things touch",
+  "neighbors": "a thing in the middle of a row is beside two things"
+ },
+ "can": {
+  "pick": {
+   "claim": "recognize",
+   "does": "hears the word, picks the picture that fits"
+  },
+  "be": {
+   "claim": "recognize",
+   "does": "puts own body beside something, on more than one side"
+  },
+  "contrast": {
+   "claim": "explain",
+   "does": "moves a thing from beside to not beside while the two still touch"
+  },
+  "tell": {
+   "claim": "produce",
+   "does": "tells a partner who cannot see where things go"
+  },
+  "row": {
+   "claim": "explain",
+   "does": "says who is beside whom in a row, and who is not"
+  },
+  "find": {
+   "claim": "transfer",
+   "does": "finds things beside something in real places"
+  }
+ },
+ "errors": {
+  "opposite-place": {
+   "looks": "picks above for below, or below for above",
+   "suggests": "may know up and down, not which word is which",
+   "next": "both words in one turn, hand above and below own chin"
+  },
+  "another-place": {
+   "looks": "picks a picture with another place than the one asked",
+   "suggests": "word may be new, or may mean only near",
+   "next": "stand beside, then hold a hand above and below something: name each"
+  }
+ },
+ "tasks": [
+  {
+   "id": "both-sides",
+   "can": "be",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "how": [
+      "sit",
+      "stand"
+     ],
+     "word": [
+      "beside",
+      "next to"
+     ]
+    },
+    "rows": [
+     {
+      "anchor": "a chair",
+      "right": "to the left or the right of it, close by",
+      "ms": "goes in front of it or behind it",
+      "mm": "may hear the word as near | many people would call this next to",
+      "mn": "stand shoulder to shoulder: this is beside; the chair has two sides like you"
+     },
+     {
+      "anchor": "a big cushion on the floor",
+      "right": "any side of it, close by: it has no front or back",
+      "ms": "stands far away from it",
+      "mm": "may hear the word as somewhere over there",
+      "mn": "close enough to touch: now you are beside it"
+     },
+     {
+      "anchor": "a laundry basket",
+      "right": "any side of it, close by: it has no front or back",
+      "ms": "stands far away from it",
+      "mm": "may hear the word as somewhere over there",
+      "mn": "close enough to touch: now you are beside it"
+     }
+    ]
+   },
+   "materials": "{anchor}",
+   "setup": "clear floor all round {anchor} | adult keeps hands and eyes still",
+   "ask": "ask child to {how} {word} {anchor} | then: show me another place that is {word} it too | right: {right}",
+   "watch": [
+    {
+     "see": "goes to one side, then to another",
+     "means": "may know that more than one side counts",
+     "next": "child sends adult: beside it, then a new place"
+    },
+    {
+     "see": "comes back to the same side",
+     "means": "may think only one side is right",
+     "next": "adult takes that side: where else could you go?"
+    },
+    {
+     "see": "{ms}",
+     "means": "{mm}",
+     "next": "{mn}"
+    },
+    {
+     "see": "gets on it or in it",
+     "means": "may be doing the usual thing with it",
+     "next": "say the word for that place, then beside, moving each time"
+    }
+   ],
+   "safety": "sturdy chair, no standing on it"
+  },
+  {
+   "id": "still-touching",
+   "can": "contrast",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "spoon",
+      "anchor": "cup",
+      "eg": "in the cup, across the top of it, under it"
+     },
+     {
+      "thing": "sock",
+      "anchor": "shoe",
+      "eg": "in the shoe, on it, under it"
+     },
+     {
+      "thing": "block",
+      "anchor": "bowl",
+      "eg": "in the bowl, or under it"
+     }
+    ]
+   },
+   "materials": "{thing} | {anchor}",
+   "setup": "{anchor} on the table or floor | child has the {thing} | adult keeps hands and eyes still",
+   "ask": "ask child to put the {thing} beside the {anchor}, touching it | then: move it so they still touch, but it is not beside any more | ask: where is it now? | many answers, such as: {eg}",
+   "watch": [
+    {
+     "see": "does both, names the new place",
+     "means": "may know beside from other places that touch",
+     "next": "ask for one more place that is not beside"
+    },
+    {
+     "see": "puts it in the {anchor} for beside",
+     "means": "may be doing the usual thing",
+     "next": "say in, then beside, moving it each time"
+    },
+    {
+     "see": "slides it round to another side of the {anchor}",
+     "means": "still side by side | may know that every side counts",
+     "next": "ask for a place higher up, or lower down"
+    },
+    {
+     "see": "moves it away from the {anchor}",
+     "means": "right that it is not beside | missed that they must touch",
+     "next": "try again: this time they stay touching"
+    }
+   ],
+   "safety": "block too big to swallow | cup and bowl empty, not breakable"
+  },
+  {
+   "id": "build-what-i-say",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "word": [
+      "beside",
+      "next to"
+     ]
+    },
+    "rows": [
+     {
+      "a": "cup",
+      "b": "spoon",
+      "c": "sock"
+     },
+     {
+      "a": "bowl",
+      "b": "block",
+      "c": "spoon"
+     },
+     {
+      "a": "shoe",
+      "b": "sock",
+      "c": "cup"
+     }
+    ]
+   },
+   "materials": "two of each: {a}, {b}, {c} | a big cardboard box to stand up as a wall",
+   "setup": "sit on either side of the wall, each with one {a}, one {b}, one {c} | wall high enough that neither sees the other's things",
+   "ask": "child places own three things, at least one {word} another | child tells adult where each goes | adult does just what is said | lift the wall and compare | adult can ask: where does the {b} go?",
+   "watch": [
+    {
+     "see": "uses beside or next to, and other place words",
+     "means": "may be able to put places into words",
+     "next": "swap: adult tells, child builds"
+    },
+    {
+     "see": "says here, there, or points",
+     "means": "may know the place, not yet the words",
+     "next": "say: I cannot see your finger; is it on it, in it or beside it?"
+    },
+    {
+     "see": "names things only",
+     "means": "may be halfway there",
+     "next": "ask: where is it, compared with the {a}?"
+    },
+    {
+     "see": "tells well, but adult's copy has it on the other side",
+     "means": "not a mistake | beside can be either side",
+     "next": "ask what we could say to make them match"
+    }
+   ],
+   "safety": "block too big to swallow | cup and bowl not breakable | light wall that hurts nobody if it falls"
+  },
+  {
+   "id": "who-is-beside",
+   "can": "row",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "spoon",
+      "m": "cup",
+      "r": "shoe"
+     },
+     {
+      "l": "shoe",
+      "m": "spoon",
+      "r": "cup"
+     },
+     {
+      "l": "sock",
+      "m": "book",
+      "r": "spoon"
+     },
+     {
+      "l": "book",
+      "m": "spoon",
+      "r": "sock"
+     }
+    ]
+   },
+   "materials": "{l} | {m} | {r}",
+   "setup": "row, left to right as child sees it, a hand's width apart: {l}, {m}, {r}",
+   "ask": "ask: what is beside the {m}? | wait, then: anything else? | then: what is beside the {l}? | wait, then: anything else? | only if child named just the {m}: how do you know the {r} is not? | answer: {m} has two, the {l} and the {r}; {l} has only the {m}, because the {m} is between",
+   "watch": [
+    {
+     "see": "names both for the middle, only one for the end",
+     "means": "may know a thing can have two neighbors, and no jumping over",
+     "next": "ask child to move one so that the {r} is beside the {l}"
+    },
+    {
+     "see": "names one for the middle and stops",
+     "means": "may think a thing has one neighbor",
+     "next": "touch its other side: and what is here?"
+    },
+    {
+     "see": "says the {r} is beside the {l}",
+     "means": "may hear the word as in the same row",
+     "next": "put a finger between them: what is in the way?"
+    },
+    {
+     "see": "points without words",
+     "means": "may know it",
+     "next": "adult says it in words, child fixes any mistake"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "neighbor-hunt",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "word": [
+      "beside",
+      "next to"
+     ],
+     "ref": [
+      "the bed",
+      "a door",
+      "the table",
+      "a tree"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "where you can both see {ref} | adult has checked that something is beside it | many answers are right",
+   "ask": "ask child to find things {word} {ref} | then child asks adult | then: what else could we put {word} it?",
+   "watch": [
+    {
+     "see": "names things at the side of it, also higher up, such as a picture or a window",
+     "means": "may use the word in new places",
+     "next": "ask what is beside that, and beside that: a chain"
+    },
+    {
+     "see": "names things on, under or far from it",
+     "means": "may hear the word as near, or in the same place",
+     "next": "ask: at its side, or somewhere else?"
+    },
+    {
+     "see": "names something in front of it or behind it",
+     "means": "not wrong | many people call that next to",
+     "next": "stand shoulder to shoulder: this is the clearest beside; what is at its side like that?"
+    },
+    {
+     "see": "names things on one side only",
+     "means": "may be looking from one place",
+     "next": "walk to the other side together"
+    },
+    {
+     "see": "goes and stands beside it",
+     "means": "a good answer with the body",
+     "next": "say it: you are beside {ref}"
+    }
+   ],
+   "safety": "outside: away from traffic | doors: watch fingers | no climbing"
+  },
+  {
+   "id": "pick-the-place",
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "place",
+   "params": {
+    "words": [
+     "beside",
+     "above",
+     "below"
+    ],
+    "things": [
+     "duck",
+     "ball",
+     "key"
+    ],
+    "anchors": [
+     "tree",
+     "chair",
+     "bus"
+    ]
+   },
+   "items": 9
+  }
+ ],
+ "left_out": {
+  "above and below with real things": "positional-vocabulary-above-below",
+  "in front of, behind, between": "positional-words | front depends on where you stand or which way a thing faces",
+  "left and right as words": "later",
+  "in front or behind as a wrong answer for next to": "many people use next to that way, so it is not marked wrong"
+ }
+}

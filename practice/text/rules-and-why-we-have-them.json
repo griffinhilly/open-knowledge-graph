@@ -1,0 +1,192 @@
+{
+ "title": "Rules and why we have them",
+ "intro": "Your child is learning that good rules keep people safe, make things fair or help people do something together. Rules can be unfair, and they can be changed.",
+ "errors": {
+  "other-reason": {
+   "means": "Your child picked another good reason. Many rules have two.",
+   "next": "Ask, \"What would go wrong first without it?\""
+  },
+  "rule-is-rule": {
+   "means": "Your child may think a rule holds in each case, whatever happens, having learned that rules are to be kept.",
+   "next": "Ask, \"What is this rule for? Does that still fit here?\""
+  },
+  "grown-ups-need-none": {
+   "means": "Your child may think rules are only for children, since children hear rules all day.",
+   "next": "Ask, \"What may a driver not do?\""
+  },
+  "no-rule-is-best": {
+   "means": "Your child may think it would be nicer without rules, because a rule feels like a fence.",
+   "next": "Ask, \"And if the strongest one wants your turn?\""
+  },
+  "unfair-is-fine": {
+   "means": "Your child may accept a rule that shuts people out, because it was the rule.",
+   "next": "Ask, \"Who may not come in, and why?\""
+  },
+  "just-break-it": {
+   "means": "Your child may think one simply breaks a rule one does not like, as the quick way.",
+   "next": "Ask, \"What else could one do first?\""
+  },
+  "wrong-group": {
+   "means": "Your child picked another group, with no clear pattern. The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "not-in-the-story": {
+   "means": "Your child picked something that the little story does not say. They may have read fast, or may be guessing.",
+   "next": "Read the story again together and put a finger on the words that show it."
+  }
+ },
+ "tasks": {
+  "what-is-it-for": {
+   "title": "What is it for?",
+   "about": "This checks whether your child can name the main reason for a rule."
+  },
+  "does-the-rule-fit": {
+   "title": "Does the rule fit?",
+   "about": "This checks how your child judges exceptions, unfair rules and who must keep them."
+  },
+  "the-game-with-a-hole": {
+   "title": "The game with a hole",
+   "materials": "Paper and a pencil, or what the game needs.",
+   "setup": "Take a game you both know: {game}. This time one rule is missing: {gone}.",
+   "say": "Play it two or three times without that rule, and say, \"Use the hole as well as you can.\" Then ask, \"What happened? Who had more fun? Was it fair? What was this rule for?\" Now your child may put another rule in its place, and you play again. Ask, \"Is it better, worse or only different?\" For you: {tip}.",
+   "watch": [
+    {
+     "see": "Says what the rule is for.",
+     "means": "Your child has understood it by doing.",
+     "next": "Ask, \"Which rule of the game could one leave out without harm?\""
+    },
+    {
+     "see": "Uses the hole and laughs.",
+     "means": "That is the idea.",
+     "next": "Ask, \"And if I had done it to you?\""
+    },
+    {
+     "see": "Is upset that it is unfair.",
+     "means": "The rule is dear to your child now.",
+     "next": "Say, \"That is what it is for.\" Play once more with all rules."
+    },
+    {
+     "see": "Invents a new rule.",
+     "means": "Rules are made by people.",
+     "next": "Write it down as if for the box of the game."
+    }
+   ],
+   "safety": "Use cards and pencils only, sitting down.",
+   "values": {
+    "one takes turns: today each may draw as many as they like": "taking turns, so today each may draw as many marks as they like",
+    "one has to tell the truth about higher and lower": "telling the truth about higher and lower"
+   }
+  },
+  "write-a-rule-that-works": {
+   "title": "Write a rule that works",
+   "materials": "Paper and a pencil.",
+   "setup": "There is a problem in a made-up place: {problem}.",
+   "say": "Say, \"Write one short rule that says what to do, not what not to do.\" Then test it with three people: a very small child, somebody in a hurry and somebody who cannot see or walk well. Ask for each, \"Can they keep it? Is it fair to them?\" Ask, \"Is there a case in which one should not follow it?\" Your child writes it again. Last ask, \"Who should have been asked before?\"",
+   "watch": [
+    {
+     "see": "Changes the rule after the test.",
+     "means": "Your child works like a law maker.",
+     "next": "Ask, \"How would people get to know of it?\""
+    },
+    {
+     "see": "Writes \"be nice\".",
+     "means": "Your child means well.",
+     "next": "Ask, \"How can one see whether somebody keeps it?\""
+    },
+    {
+     "see": "Thinks of a punishment first.",
+     "means": "Your child has heard it so.",
+     "next": "Ask, \"What would make it easy to keep?\""
+    },
+    {
+     "see": "Makes ten rules.",
+     "means": "Your child wants to be sure.",
+     "next": "Ask, \"Which one does the most?\""
+    }
+   ]
+  },
+  "change-a-rule": {
+   "title": "Change a rule",
+   "materials": "Paper and a pencil.",
+   "setup": "First choose which rules may be talked about. Rules for safety stay. Then your child chooses one: {kind}.",
+   "say": "Say, \"Tell me: this is the rule, this is what it is for, this is what does not work about it, and this is my proposal.\" Say honestly what you fear. Find something that you try for one week. Write down from when, until when and how you will see whether it works. After the week, talk again and ask, \"Keep, change or go back?\" A no is allowed. Then say why.",
+   "watch": [
+    {
+     "see": "Gives the reason for the old rule as well.",
+     "means": "Your child can see your side.",
+     "next": "Say so. It is the best start for a talk."
+    },
+    {
+     "see": "Only says it is dumb.",
+     "means": "Your child is cross.",
+     "next": "Ask, \"What happens because of it that bothers you?\""
+    },
+    {
+     "see": "Proposes something that costs others something.",
+     "means": "Your child sees only their own side.",
+     "next": "Ask, \"Who has more work then?\""
+    },
+    {
+     "see": "The trial goes wrong.",
+     "means": "That is what a trial is for.",
+     "next": "Put no blame. Ask, \"What have we learned?\""
+    },
+    {
+     "see": "Does not dare to ask for anything.",
+     "means": "Your child may expect trouble.",
+     "next": "Begin with one of your own rules and let your child find what does not work."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Rules about safety, medicine, streets, fire and the internet are not up for change."
+  }
+ },
+ "lines": {
+  "for": "What is the main reason for this rule? Tap one. Then tap the check mark.",
+  "for.r1": "In a crash the belt holds you.",
+  "for.r2": "Your head could hit the bottom.",
+  "for.r3": "Germs can make people ill.",
+  "for.r4": "Cars from the side would hit you.",
+  "for.r5": "Burns happen fast.",
+  "for.r6": "If you trip, nobody gets cut.",
+  "for.r7": "A life jacket keeps your head above water.",
+  "for.r8": "Nobody gets more than the others.",
+  "for.r9": "The slow ones get one as well.",
+  "for.r10": "So the pieces come out equal.",
+  "for.r11": "More players would be an advantage.",
+  "for.r12": "Luck does not prefer anybody.",
+  "for.r13": "One who peeks knows more.",
+  "for.r14": "Nobody gets a head start.",
+  "for.r15": "The next person has to find them.",
+  "for.r16": "Others want to read.",
+  "for.r17": "The others cannot see who it is.",
+  "for.r18": "If not, the voices do not come together.",
+  "for.r19": "Then everybody can find the right page.",
+  "for.r20": "The truck comes on Wednesday and takes all at once.",
+  "for.r21": "All want to hear the film.",
+  "rul.amb": "What is right? Tap one. Then tap the check mark.",
+  "rul.amb.why": "The law allows it, and the driver still has to look. Everybody else stops.",
+  "rul.hush": "What is right? Tap one. Then tap the check mark.",
+  "rul.hush.why": "The rule is for quiet reading, not for danger.",
+  "rul.lib": "What was wrong? Tap one. Then tap the check mark.",
+  "rul.lib.why": "A rule that keeps people out for the color of their skin is unjust. The students were brave and paid a price for it.",
+  "rul.boss": "What is right? Tap one. Then tap the check mark.",
+  "rul.boss.why": "Germs do not ask who is the boss.",
+  "rul.tall": "What would be a good step? Tap one. Then tap the check mark.",
+  "rul.tall.why": "If it is for safety there may be a lower swing. If there is no reason, the rule can be changed.",
+  "rul.free": "What do they need? Tap one. Then tap the check mark.",
+  "rul.free.why": "Without rules the strongest one often decides.",
+  "rul.asked": "Why may that be? Tap one. Then tap the check mark.",
+  "rul.asked.why": "Those whom a rule touches know things that others do not.",
+  "rul.secret": "What should one do? Tap one. Then tap the check mark.",
+  "rul.secret.why": "No rule may make you keep such a secret. It is not your fault. If the secret is about somebody at home, tell a teacher, a school nurse or another grown-up you trust. If one does not help, tell the next. In the United States you can also call 1-800-422-4453, day or night.",
+  "rul.shoes": "What is right? Tap one. Then tap the check mark.",
+  "rul.shoes.why": "As a guest you look and ask.",
+  "rul.drive": "What is right? Tap one. Then tap the check mark.",
+  "rul.drive.why": "Where to park, paying and the badge are all rules."
+ }
+}

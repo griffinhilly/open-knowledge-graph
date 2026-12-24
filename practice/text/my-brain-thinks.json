@@ -1,0 +1,159 @@
+{
+ "title": "What the brain does",
+ "intro": "Your child is learning that the brain does far more than schoolwork. It senses, moves, remembers, chooses, feels and dreams, and it changes with practice.",
+ "errors": {
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Say what each part does in one sentence, then try the thing again."
+  },
+  "feelings-in-the-heart": {
+   "means": "Songs and cards with hearts may suggest it, and a scared heart does beat fast.",
+   "next": "Say, \"The brain makes the feeling, and it tells the heart to speed up.\""
+  },
+  "body-news-not-brain": {
+   "means": "Your child may think the brain is only for thinking and school.",
+   "next": "Ask, \"Who makes sense of what the eyes send?\""
+  }
+ },
+ "tasks": {
+  "whose-job-is-it": {
+   "title": "Whose job is it",
+   "about": "Your child sorts jobs among the brain, heart, lungs and stomach."
+  },
+  "what-was-your-brain-up-to": {
+   "title": "Busy brain",
+   "materials": "Paper and pencil.",
+   "setup": "Start right after your child has {did}.",
+   "say": "\"Your brain was busy just then. Find a job it did for each word: sense, move, remember, choose, feel. Write a line for each.\" Some ideas: {ideas}. Then ask, \"Which of these did you not notice at the time?\"",
+   "watch": [
+    {
+     "see": "Fills most of the five words.",
+     "means": "Your child may see the brain as more than thinking.",
+     "next": "Ask, \"Which one could a robot do?\""
+    },
+    {
+     "see": "Writes only thinking.",
+     "means": "Thinking is the job we notice.",
+     "next": "Ask, \"How did your hand know where to go?\""
+    },
+    {
+     "see": "Puts a feeling in the heart or the belly.",
+     "means": "Feelings are often noticed there.",
+     "next": "Say, \"The brain makes the feeling, and the body joins in.\""
+    },
+    {
+     "see": "Cannot find a feeling.",
+     "means": "It may have been a calm moment.",
+     "next": "Say, \"Calm or bored is a feeling too.\""
+    }
+   ],
+   "values": {
+    "sense: saw the water rise; move: tipped the jug; remember: where the cups are; choose: when to stop; feel: thirsty, or proud": "saw the water rise, tipped the jug, remembered where the cups are, chose when to stop, felt thirsty or proud",
+    "sense: read the cards; move: put one down; remember: the rules; choose: which card; feel: excited or cross": "read the cards, put one down, remembered the rules, chose a card, felt excited or cross",
+    "sense: saw the listener's face; move: lips and tongue; remember: what happened; choose: what to leave out; feel: funny or tired": "saw the listener's face, moved lips and tongue, remembered what happened, chose what to leave out, felt funny or tired",
+    "sense: felt which way round the sleeve was; move: buttons; remember: where the shoes are; choose: which jacket; feel: hurried or glad": "felt which way round the sleeve was, did up buttons, remembered where the shoes are, chose a jacket, felt hurried or glad"
+   }
+  },
+  "two-ways-to-remember": {
+   "title": "Two ways to remember",
+   "materials": "Paper and pencil, a clock and a helper.",
+   "setup": "The helper writes two hidden lists of ten things, equally hard. List one: look for one minute and only read it again and again. List two: look for one minute and {way}. After each, cover it, chat for one minute, then write all you can.",
+   "say": "First ask, \"Which way will work better for you?\" After, compare only your child's two results. \"Was it a fair test? What else was different? How could you check again?\" Many people remember more the second way, but not every time.",
+   "watch": [
+    {
+     "see": "Says one try is not enough, or that one list was easier.",
+     "means": "Your child may be thinking like a tester.",
+     "next": "Swap: use new lists and do the other way first."
+    },
+    {
+     "see": "The second list does no better.",
+     "means": "It happens. Your child may be tired by then, or the way was new.",
+     "next": "Try again tomorrow with the order changed."
+    },
+    {
+     "see": "Wants to beat the helper.",
+     "means": "Your child has turned it into a contest.",
+     "next": "Say, \"We test two ways, not two people.\""
+    },
+    {
+     "see": "Is upset about forgetting.",
+     "means": "Everyone forgets.",
+     "next": "Say, \"Ten is a lot. Try six.\""
+    }
+   ]
+  },
+  "ten-tries": {
+   "title": "Ten tries",
+   "materials": "You need {need}.",
+   "setup": "The task: {do}. Do one try, then keep it or note how it went. Do four more today and five on another day. Keep them in order.",
+   "say": "Before the first try, ask, \"How will the tenth look?\" After ten, put first and last side by side. \"What changed? What changed inside your head?\" The brain makes links between its cells stronger when we do a thing again and again. Compare only with your child's own first try.",
+   "watch": [
+    {
+     "see": "Points to a real change and says practice did it.",
+     "means": "Your child may see learning as something the brain does.",
+     "next": "Ask, \"What else did your brain learn like this?\""
+    },
+    {
+     "see": "Says, \"I am just bad at it.\"",
+     "means": "Your child takes the first try for the final word.",
+     "next": "Look at try one and try ten together, or give it two more days."
+    },
+    {
+     "see": "Sees no change.",
+     "means": "Ten tries can be too few.",
+     "next": "Look for something small: faster, smoother or less thinking."
+    },
+    {
+     "see": "Gives up after three.",
+     "means": "It is odd and tiring.",
+     "next": "Stop and go on tomorrow. A rest between is good for learning."
+    }
+   ],
+   "safety": "Toss only soft things, away from lamps and glass."
+  },
+  "helmet-argument": {
+   "title": "Helmet argument",
+   "materials": "Nothing needed. A bike helmet to look at, if you have one.",
+   "setup": "Say, \"Someone at the park says: {claim}.\"",
+   "say": "\"Is that true? What would you say back?\" One answer: {answer}. Then, \"Write one line for a poster at the park.\"",
+   "watch": [
+    {
+     "see": "Gives a reason with the brain in it.",
+     "means": "Your child may link the soft brain, the hard skull and the helmet.",
+     "next": "Ask, \"For what else do people wear helmets?\""
+    },
+    {
+     "see": "Says only that it is a rule.",
+     "means": "Your child knows the rule, not yet the reason.",
+     "next": "Ask, \"What is the rule for?\""
+    },
+    {
+     "see": "Agrees with the speaker.",
+     "means": "The argument sounds sensible.",
+     "next": "Ask, \"{hint}\""
+    },
+    {
+     "see": "Says a helmet is not cool or not comfortable.",
+     "means": "It is an honest reason people have.",
+     "next": "Look at the fit together: level, snug, strap closed."
+    }
+   ],
+   "safety": "After a hard knock to the head, stop playing and tell an adult at once. Call 911 or go to the emergency room now for any of these: a headache that gets worse and does not go away, vomiting again and again, a seizure, not knowing people or places, confusion or odd behavior, slurred speech, weakness, numbness or poor coordination, one pupil larger or double vision, passing out, or being very sleepy or hard to wake.",
+   "values": {
+    "the brain is soft and can be hurt inside a skull that is not broken; the foam in a helmet takes up part of the hit": "the brain is soft and can be hurt even if the skull does not break, and helmet foam takes up part of the hit",
+    "a helmet makes a bad head injury less likely; no helmet stops every injury, so ride carefully too": "a helmet makes a bad head injury less likely, but no helmet stops every injury, so ride carefully too",
+    "bike helmets are made for one serious hit; the foam may be crushed where you cannot see it; get another one": "bike helmets are made for one serious hit, and the foam may be crushed out of sight, so get another one",
+    "what is inside the hard skull?": "What is inside the hard skull?",
+    "is any helmet perfect?": "Is any helmet perfect?",
+    "what happened to the foam in that crash?": "What happened to the foam in that crash?"
+   }
+  }
+ },
+ "lines": {
+  "whose-job": "Which part of the body does this job? Tap one. Then tap the check mark.",
+  "whose-job.brain": "The brain does this. It senses, feels, moves, remembers and dreams.",
+  "whose-job.heart": "The heart does this. It is a pump for blood.",
+  "whose-job.lungs": "The lungs do this. They bring oxygen in and let waste gas out.",
+  "whose-job.stomach": "The stomach does this. It holds food, squeezes it and mixes in juices."
+ }
+}

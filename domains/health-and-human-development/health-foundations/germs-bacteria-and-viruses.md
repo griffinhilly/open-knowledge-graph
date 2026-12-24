@@ -20,17 +20,33 @@ status: validated
 
 ## Core Idea
 
-Germs are microscopic organisms or particles that can cause disease. The two most important types are bacteria and viruses. Bacteria are single-celled living organisms -- most are harmless or even helpful (your gut contains trillions of beneficial bacteria), but some cause infections like strep throat, ear infections, and food poisoning. Viruses are much smaller than bacteria and are not technically alive -- they are genetic material wrapped in a protein coat that can only reproduce by hijacking a living cell. Viruses cause colds, flu, COVID-19, and chickenpox. Understanding the difference between bacteria and viruses matters because they require different treatments: antibiotics work against bacteria but not against viruses.
+Germs are microscopic organisms or particles that can cause disease. The two most important types are bacteria and viruses. Bacteria are single-celled living organisms -- most are harmless or even helpful (your gut contains trillions of beneficial bacteria), but some cause infections, such as strep throat. Ear infections and food poisoning can come from bacteria or from viruses. Viruses are much smaller: they are genetic material in a protein coat. They can make copies only inside a living cell, so many scientists do not call them alive, and others do. Viruses cause colds, flu, COVID-19, and chickenpox. Understanding the difference between bacteria and viruses matters because they require different treatments: antibiotics work against bacteria but not against viruses.
 
 ## How It's Best Learned
 
-Use size comparisons: if a human cell were the size of a school, a bacterium would be the size of a person, and a virus would be the size of a basketball. Show microscope images of bacteria (rod-shaped, sphere-shaped, spiral-shaped) and electron microscope images of viruses. Emphasize that most bacteria are not harmful -- discuss the beneficial bacteria in yogurt, cheese, and the digestive system. Focus the practical lesson on the antibiotic distinction: antibiotics for bacteria, rest and prevention (vaccines) for viruses.
+First draw the sizes. A dot 1 millimeter wide is a virus. A shape about ten times as wide is a bacterium. A cell of your body is ten times wider again, or more.
+
+Then play how each becomes many. For bacteria, use dots that split in two each round: 1, 2, 4, 8, 16, 32. For a virus, use a dot that does nothing until it gets into a circle that stands for a cell. Small scraps are not for a child under 3 or one who mouths things.
+
+Next, look for helpers. Find the words live cultures on a yogurt cup.
+
+Now sort facts. Is it a living cell of its own, or does it need somebody else's cell? Do antibiotics work on it, or not?
+
+Last, try it on real talk. A friend offers you leftover antibiotics for a cold. What do you say, and why?
+
+Do not try growing germs from hands or doors at home.
+
+Stuck? Ask one question: can it split by itself, or does it need a cell?
 
 ## Common Misconceptions
 
-- Thinking all bacteria are harmful -- the vast majority of bacteria are harmless or beneficial; only a small fraction cause disease.
-- Believing antibiotics can treat viral infections like colds or flu -- antibiotics only work against bacteria, and misusing them contributes to antibiotic resistance.
-- Confusing bacteria and viruses as the same thing -- they differ fundamentally in size, structure, whether they're alive, and how they're treated.
+- You may think all bacteria are bad. Most kinds do no harm, and some help.
+- You may think antibiotics help with a cold or flu. These come from viruses, and antibiotics work only on bacteria. They can have side effects, and using them without need helps bacteria become resistant.
+- You may think it is fine to take or share leftover pills. Only a doctor decides.
+- You may think bacteria and viruses are the same. One is a living cell, and the other needs a cell.
+- You may think hands that look clean are free of germs. Germs are far too small to see.
+- You may think cold air makes a cold. Without a virus there is no cold.
+- You may think a virus multiplies on a door handle. It needs a living cell, though it can still be carried from there to your nose.
 
 ## Questions
 
@@ -38,22 +54,22 @@ Use size comparisons: if a human cell were the size of a school, a bacterium wou
 - question: "A student has the flu and asks their doctor for antibiotics. Why would a good doctor refuse this request?"
   type: multiple-choice
   options:
-    - "Antibiotics are too expensive for the flu"
-    - "The flu is caused by a virus, and antibiotics only work against bacteria"
-    - "Doctors prefer to let all illnesses heal naturally"
-    - "Antibiotics would make the flu worse"
+    - "Antibiotics cost too much for the flu"
+    - "A virus causes it, not bacteria"
+    - "Doctors want every illness to heal by itself"
+    - "The flu has already made the body too weak"
   answer: 1
-  explanation: "Influenza (flu) is caused by a virus. Antibiotics are designed to kill or inhibit bacteria by targeting structures (like cell walls) that bacteria have but viruses lack. Since viruses are fundamentally different from bacteria -- they're not even technically alive -- antibiotics have no effect on them. Prescribing antibiotics for viral infections is not just useless; it contributes to antibiotic resistance, making bacterial infections harder to treat in the future."
+  explanation: "Antibiotics attack parts that bacteria have and viruses do not, so they do nothing against the flu. They can have side effects, and using them without need helps bacteria become resistant. For some people with flu a doctor may give a medicine made for viruses."
 
-- question: "Most bacteria are germs that make you sick."
+- question: "Most kinds of bacteria make people sick."
   type: true-false
   answer: false
-  explanation: "Only a small percentage of bacteria species cause disease in humans. Your body contains trillions of beneficial bacteria, especially in your digestive system (gut flora), that help you digest food, produce vitamins, and crowd out harmful bacteria. Bacteria are also used to make yogurt, cheese, and certain medicines. The word 'germ' specifically refers to microorganisms that cause disease, and most bacteria do not qualify."
+  explanation: "Only a small part of all kinds do. Many live in and on you without harm, and those in your gut help you digest food. Some are used to make yogurt and cheese."
 
 - question: "Explain two key differences between bacteria and viruses."
   type: short-answer
-  answer: "1) Bacteria are living, single-celled organisms that can reproduce on their own, while viruses are not technically alive and can only reproduce by invading a living cell and hijacking its machinery. 2) Bacteria are much larger than viruses. 3) Bacterial infections can be treated with antibiotics, while viral infections cannot."
-  explanation: "These differences have practical importance. Because bacteria are living cells with their own structures (cell walls, ribosomes), antibiotics can target those structures to kill the bacteria. Viruses lack these structures -- they're just genetic material in a protein shell -- so antibiotics have nothing to target. This is why the bacterial vs. viral distinction matters beyond academic biology: it determines what treatment will actually work."
+  answer: "Any two of these: bacteria are living cells, and viruses are not cells at all. Bacteria can split by themselves, and a virus needs a living cell to make copies. Bacteria are much larger. Antibiotics can work on bacteria and not on viruses."
+  explanation: "The difference matters when someone is ill. A doctor has to know which kind it is, and only then can the right medicine be chosen."
 ```
 
 ## Explainer
@@ -62,10 +78,10 @@ You learned in earlier grades about washing your hands and keeping clean to avoi
 
 The two most important types of disease-causing germs are **bacteria** and **viruses**, and they're very different from each other.
 
-**Bacteria** are single-celled **living organisms** -- each one is a tiny, self-contained life form. They eat, produce waste, and reproduce by dividing in half. Under a microscope, they come in different shapes: spheres (cocci), rods (bacilli), and spirals (spirilla). Most bacteria are **not harmful**. Your body hosts roughly 38 trillion bacteria -- about as many bacterial cells as human cells -- and most of them are beneficial. The bacteria in your gut help you digest food and produce certain vitamins. Bacteria in soil break down dead matter into nutrients that plants can use. Only a small fraction of bacterial species cause disease in humans: streptococcus (strep throat), salmonella (food poisoning), and E. coli (certain infections) are examples.
+**Bacteria** are single-celled **living organisms** -- each one is a tiny, self-contained life form. They eat, produce waste, and reproduce by dividing in half. Under a microscope, they come in different shapes: spheres (cocci), rods (bacilli), and spirals (spirilla). Most bacteria are **not harmful**. In and on your body live trillions of bacteria, by some estimates about as many as your own cells. Most do no harm, and many help. The bacteria in your gut help you digest food and produce certain vitamins. Bacteria in soil break down dead matter into nutrients that plants can use. Only a small fraction of bacterial species cause disease in humans: streptococcus (strep throat), salmonella (food poisoning), and E. coli (certain infections) are examples.
 
-**Viruses** are fundamentally different. They're much **smaller** than bacteria -- about 100 times smaller on average. They're not technically **alive**: they're just a piece of genetic material (DNA or RNA) wrapped in a protein coat. They can't eat, produce waste, or reproduce on their own. What they can do is invade a living cell, hijack its internal machinery, and force it to make copies of the virus. These copies then burst out and invade more cells. This is how viral infections like the common cold, influenza (flu), COVID-19, and chickenpox work.
+**Viruses** are fundamentally different. They're much **smaller** than bacteria, often about ten times smaller across. A virus is a piece of genetic material (DNA or RNA) in a protein coat. It does not eat and cannot make copies by itself, which is why many scientists do not count it as alive. What they can do is invade a living cell, hijack its internal machinery, and force it to make copies of the virus. These copies then burst out and invade more cells. This is how viral infections like the common cold, influenza (flu), COVID-19, and chickenpox work.
 
-The most practically important difference is in **treatment**. **Antibiotics** are medicines designed to kill bacteria or stop them from reproducing. They work by targeting structures that bacterial cells have -- like cell walls or protein-making machinery -- that human cells don't. But viruses don't have cell walls or their own protein-making machinery, so antibiotics can't touch them. Taking antibiotics for a viral infection does nothing to fight the virus and can actually cause harm by killing beneficial bacteria in your body and contributing to **antibiotic resistance** -- the dangerous phenomenon where bacteria evolve to survive antibiotics.
+The most practically important difference is in **treatment**. **Antibiotics** are medicines designed to kill bacteria or stop them from reproducing. They work by targeting structures that bacterial cells have -- like cell walls or protein-making machinery -- that human cells don't. But viruses have none of these parts, so antibiotics do nothing to them. Taking them anyway can cause side effects, kill helpful bacteria and help **antibiotic resistance**: bacteria that antibiotics no longer stop. So take antibiotics only when a doctor says so, never leftovers and never someone else's.
 
 For viral infections, your body's own **immune system** is the primary defense. Vaccines help by training your immune system to recognize specific viruses before you encounter them. Rest, fluids, and symptom management help you feel better while your immune system does the heavy lifting. Antiviral medications exist for some viruses, but they work very differently from antibiotics and are specific to particular viruses.

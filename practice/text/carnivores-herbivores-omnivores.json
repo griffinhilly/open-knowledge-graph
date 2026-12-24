@@ -1,0 +1,169 @@
+{
+ "title": "Plant eaters, meat eaters and both",
+ "intro": "Your child is learning that herbivores live on plants, carnivores on other animals and omnivores on both. The word goes by what the body lives on, whatever the size of the animal.",
+ "errors": {
+  "calls-hunting-mean": {
+   "means": "Your child may judge animals as people are judged.",
+   "next": "Ask, \"What would happen to its young if it caught nothing?\""
+  },
+  "forgets-the-second-food": {
+   "means": "Your child may know only one thing that this animal eats.",
+   "next": "Ask, \"What else have you seen it eat?\""
+  },
+  "goes-by-the-place": {
+   "means": "Your child may think that every animal in the water eats fish.",
+   "next": "Ask, \"What do its teeth do to a tree?\""
+  },
+  "thinks-big-means-meat": {
+   "means": "Your child may think that size shows what an animal eats.",
+   "next": "Ask, \"What does an elephant eat all day?\""
+  },
+  "thinks-hunters-need-no-plants": {
+   "means": "Your child may not see that the prey lives on plants.",
+   "next": "Ask, \"What does the zebra eat? And who eats the zebra?\""
+  },
+  "thinks-small-means-plants": {
+   "means": "Your child may think that hunters must be big.",
+   "next": "Ask, \"What is the spider waiting for?\""
+  },
+  "thinks-they-can-switch": {
+   "means": "Your child may think animals can choose any food.",
+   "next": "Ask, \"Could you live on grass?\""
+  },
+  "trusts-one-clue": {
+   "means": "Your child may think that sharp teeth prove a meat eater.",
+   "next": "Ask, \"What else could sharp teeth be good for?\" (Fighting, digging, peeling.)"
+  },
+  "wrong-group": {
+   "means": "Your child may not know this animal's food yet.",
+   "next": "Look it up together: what is found in its stomach or droppings?"
+  }
+ },
+ "tasks": {
+  "what-does-it-live-on": {
+   "title": "What it lives on",
+   "about": "This checks whether your child can put an animal in the right group, also when its size or home misleads."
+  },
+  "what-does-the-clue-show": {
+   "title": "What the clue shows",
+   "about": "This checks whether your child can judge what a clue about food shows and what it does not."
+  },
+  "what-do-your-teeth-do": {
+   "title": "What your teeth do",
+   "materials": "You need {food}, cut by you, or another food that your child eats. Also a mirror and clean hands.",
+   "setup": "Sit down at a table. Look at the teeth in the mirror first.",
+   "say": "\"Take one bite, slowly. Which teeth cut it off?\" Then, \"Chew slowly. Which teeth are working now?\" Usual result: {rip}; {grind}. \"If an animal had only wide, flat back teeth, what could it eat well? And one with only blades?\" (Flat ones: tough plants. Blades: meat.) \"Do your teeth prove what you eat?\" No, they show what you can eat. People can live on many foods, and families choose.",
+   "watch": [
+    {
+     "see": "Says that people have teeth for cutting and for grinding.",
+     "means": "Your child may see why people are called omnivores.",
+     "next": "Ask, \"A horse has cutting teeth too. What are they for?\" (Biting off grass.)"
+    },
+    {
+     "see": "Says, \"We do not eat meat.\"",
+     "means": "That is right, and no contradiction: many people live without it.",
+     "next": "Say, \"The word tells what a human body can use, not what you must eat.\""
+    },
+    {
+     "see": "Has gaps or wobbly teeth.",
+     "means": "This is normal, since new teeth come at different ages.",
+     "next": "Chew on the other side, or look at your teeth instead, if you both like."
+    },
+    {
+     "see": "Says pointed teeth mean meat.",
+     "means": "This is a usual idea, and pointed teeth are only a clue.",
+     "next": "Tell your child that a hippo and a gorilla have huge pointed teeth and live mostly on plants."
+    }
+   ],
+   "safety": "Sit down to eat, with no talking with a full mouth. Use small soft pieces. Raw apple can choke a young child, so cut it thin. Leave out any food your child is allergic to or does not eat. Rub nothing on the teeth, and pull at none."
+  },
+  "who-ate-here": {
+   "title": "Who ate here",
+   "materials": "Outdoor clothes or a window, and paper and pencil.",
+   "setup": "Go and look {where}. Search for {sign}. If there is none, look for any other sign of eating, or draw what you would expect to find.",
+   "say": "\"Who may have eaten here? What makes you think so?\" Likely: {who}. Then ask, \"{more}\" Then, \"What would you need to see to be sure?\"",
+   "watch": [
+    {
+     "see": "Tells clue and guess apart: \"I see holes, so I think...\"",
+     "means": "Your child can reason from a sign.",
+     "next": "Ask, \"What else could have made that?\""
+    },
+    {
+     "see": "Is sure at once.",
+     "means": "This is a guess with no doubt yet.",
+     "next": "Ask, \"Who else has a mouth that size?\""
+    },
+    {
+     "see": "Calls the animal a kind of eater after one meal.",
+     "means": "One sign shows one meal only.",
+     "next": "Say, \"And tomorrow it may eat something else. What would that make it?\""
+    },
+    {
+     "see": "Wants to pick it up.",
+     "means": "Your child is curious.",
+     "next": "Keep hands behind backs and look closer, or take a photo."
+    }
+   ],
+   "safety": "Look only: touch no droppings, feathers, nests, webs or animals, and feed no wild animals. Use only plants you know are safe: no berries, no mushrooms, nothing in the mouth, and no climbing plants on trunks (poison ivy, bare ones too). Wash hands after. At a window, keep it closed, with no climbing on the sill.",
+   "values": {
+    "is somebody sitting under the leaf? look, do not touch": "Is somebody sitting under the leaf? Look, do not touch.",
+    "what would the spider do if no insects came?": "What would the spider do if no insects came?",
+    "tooth marks or beak marks? (teeth leave narrow grooves, a beak leaves holes and chips)": "Tooth marks or beak marks? (Teeth leave narrow grooves. A beak leaves holes and chips.)",
+    "what does the shape of its beak make easy?": "What does the shape of its beak make easy?"
+   }
+  },
+  "one-hunt-told-twice": {
+   "title": "One hunt told twice",
+   "materials": "Nothing, or two toys to hold.",
+   "setup": "Tell it like a short news report, one minute each. One of you speaks for {hunter}, the other for {prey}. Then change places.",
+   "say": "\"It is evening, and out looking for food is {hunter}. Here comes {prey}. What happens? You decide the end.\" After both reports ask, \"Was one of them bad?\" Then, \"What would happen to the hunter's kind if it never caught anything? And if it caught every single one?\" With no food it dies out. With none left it has no food either.",
+   "watch": [
+    {
+     "see": "Says that both only want to live.",
+     "means": "Your child may see that eating meat is not mean.",
+     "next": "Ask, \"Does the grass have a side in this story too?\""
+    },
+    {
+     "see": "Is sad for the prey.",
+     "means": "This is a kind feeling, and no mistake.",
+     "next": "Say, \"I can feel that too.\" Let the prey get away this time. Many hunts fail."
+    },
+    {
+     "see": "Says the hunter could eat grass.",
+     "means": "Your child may think animals can choose.",
+     "next": "Ask, \"What would its teeth, or its beak, and its stomach do with grass?\""
+    },
+    {
+     "see": "Makes the hunter evil.",
+     "means": "Stories often do that.",
+     "next": "Ask, \"Is it angry, or is it hungry? How could you tell?\""
+    }
+   ],
+   "safety": "Talk and pretend only. If your child is upset by the end, change it or stop."
+  }
+ },
+ "lines": {
+  "lives-on": "What does this animal live on? Tap one. Then tap the check mark.",
+  "lives-on.plants": "It is a herbivore. Its body lives on plants, such as grass, leaves, bark or fruit.",
+  "lives-on.animals": "It is a carnivore. Its body lives on other animals, large or very small.",
+  "lives-on.both": "It is an omnivore. Plants and animals are both a regular part of its food.",
+  "food-clue.tusks": "What kind of eater is it? Tap one. Then tap the check mark.",
+  "food-clue.tusks.why": "What it eats decides, not its size or its tusks.",
+  "food-clue.panda": "Which clue tells you best what it eats? Tap one. Then tap the check mark.",
+  "food-clue.panda.why": "Droppings show what really went in. Teeth only show what could be bitten.",
+  "food-clue.dry-land": "What does this mean for the lions? Tap one. Then tap the check mark.",
+  "food-clue.dry-land.why": "Zebras live on grass and lions live on zebras. So the lions need the grass too.",
+  "food-clue.hawk": "Why does it do that? Tap one. Then tap the check mark.",
+  "food-clue.hawk.why": "A hawk's body can only live on meat. That is not good or bad.",
+  "food-clue.cat-grass": "What kind of eater is the cat? Tap one. Then tap the check mark.",
+  "food-clue.cat-grass.why": "The word goes by what the body lives on, not by one nibble.",
+  "food-clue.hippo": "What are the long teeth most likely for? Tap one. Then tap the check mark.",
+  "food-clue.hippo.why": "A hippo eats grass with its lips. The long teeth are weapons.",
+  "food-clue.no-teeth": "What might the beak be good for? Tap one. Then tap the check mark.",
+  "food-clue.no-teeth.why": "Birds have no teeth. The shape of the beak is a clue to the food.",
+  "food-clue.more-deer": "What may happen to the young trees there? Tap one. Then tap the check mark.",
+  "food-clue.more-deer.why": "Deer eat young trees, so more deer can mean fewer trees. Hunters matter to plants too.",
+  "food-clue.tiny": "What kind of eater is it? Tap one. Then tap the check mark.",
+  "food-clue.tiny.why": "It lives on the insects in its net. Small animals can be hunters."
+ }
+}

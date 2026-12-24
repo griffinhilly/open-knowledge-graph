@@ -1,0 +1,203 @@
+{
+ "title": "Media and news",
+ "intro": "Your child is learning to tell what can be checked from what somebody thinks, and to ask how a person knows. News mostly shows what is unusual, so much bad news in one evening does not mean it is near.",
+ "errors": {
+  "sounds-sure-so-fact": {
+   "means": "Your child may be taking a strong opinion for something one can check, since it is said without \"I think\".",
+   "next": "Ask, \"How would you measure it?\""
+  },
+  "not-true-so-opinion": {
+   "means": "Your child may be taking a sentence that may be wrong for an opinion, thinking that checkable means true.",
+   "next": "Ask, \"Could somebody go and look?\""
+  },
+  "many-say-so": {
+   "means": "Your child may go by how many share it, because it sounds like many witnesses.",
+   "next": "Ask, \"Where did they get it from?\""
+  },
+  "looks-real": {
+   "means": "Your child may go by the look, such as a photo, a logo or a grown-up voice. Looks used to be a good sign.",
+   "next": "Ask, \"Who made this, and when?\""
+  },
+  "trusts-nothing": {
+   "means": "Your child may think all news is false, having heard of false news.",
+   "next": "Ask, \"How did this reporter find out?\""
+  },
+  "rare-means-near": {
+   "means": "Your child may think that what is in the news happens often and near, seeing it again and again.",
+   "next": "Ask, \"How far is it? How many days go by without it?\""
+  },
+  "ad-is-news": {
+   "means": "Your child may be taking an ad for a report, since ads can look like news.",
+   "next": "Look together for the words \"ad\", \"sponsored\" or \"buy\"."
+  },
+  "wrong-group": {
+   "means": "Your child picked another group, with no clear pattern. The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "not-in-the-story": {
+   "means": "Your child picked something that the little story does not say. They may have read fast, or may be guessing.",
+   "next": "Read the story again together and put a finger on the words that show it."
+  },
+  "was-not-there": {
+   "means": "Your child picked somebody who did not see it. Each of the three has something to tell.",
+   "next": "Ask, \"Who stood there and saw it? Who only heard or smelled something?\""
+  }
+ },
+ "tasks": {
+  "can-one-check-it": {
+   "title": "Can one check it?",
+   "about": "This checks whether your child can tell what can be checked from what somebody thinks."
+  },
+  "how-do-they-know": {
+   "title": "How do they know?",
+   "about": "This checks whether your child can judge a report by who says it, how they know and when."
+  },
+  "two-reporters-one-event": {
+   "title": "Two reporters, one event",
+   "materials": "Paper and pencils for two.",
+   "setup": "Something small will happen, five minutes long: {event}. You both watch it and do not talk.",
+   "say": "Say, \"Now each of us writes or tells a report of four sentences, without looking at the other's.\" Compare: what is in both, and what is only in one? Mark each sentence \"can be checked\" or \"what I think\". Ask, \"Did one of us tell a lie? Why do the reports differ?\" Then write one report together with who, what, where and when, and a headline that is true. Last, write one headline that is true and unfair, and see how it feels.",
+   "watch": [
+    {
+     "see": "Finds that both are true and different.",
+     "means": "Your child has seen how news is made.",
+     "next": "Ask, \"Who else could we have asked?\""
+    },
+    {
+     "see": "Says yours is wrong.",
+     "means": "It feels like a contest.",
+     "next": "Ask, \"Which sentence? How could we check it?\""
+    },
+    {
+     "see": "Mixes thinking and seeing.",
+     "means": "Everybody does.",
+     "next": "Underline words like \"silly\", \"great\" and \"too\"."
+    },
+    {
+     "see": "Makes something up for fun.",
+     "means": "Stories are fun.",
+     "next": "Say, \"Good story. For a report we take it out.\""
+    }
+   ],
+   "safety": "Safety: {safe}.",
+   "values": {
+    "you use the knife; check for allergies": "you use the knife, and check for allergies",
+    "window closed or guarded; no climbing on the sill": "keep the window closed or guarded, with no climbing on the sill",
+    "nothing heavy, nothing made of glass; toes out of the way": "nothing heavy, nothing made of glass, and toes out of the way"
+   }
+  },
+  "is-that-really-so": {
+   "title": "Is that really so?",
+   "materials": "A library book or a computer that you use together, paper and a pencil.",
+   "setup": "Say, \"Many people say that {claim}.\"",
+   "say": "Say, \"Bet first: true, partly true or false?\" Your child writes it down. Ask, \"Who says so, and how could they know?\" Look together in two places that know about it, such as a museum, a university, a space or weather office, or a book by people who study it. Ask, \"What do they say? Do they agree? Did one copy from the other?\" The answer for you: {answer}. Ask, \"Why do so many people believe it? How would you tell a friend without making them feel silly?\"",
+   "watch": [
+    {
+     "see": "Looks who wrote the page.",
+     "means": "That is a very good habit.",
+     "next": "Ask, \"What else have they written?\""
+    },
+    {
+     "see": "Takes the first line on the screen.",
+     "means": "This is the usual way.",
+     "next": "Say, \"That is one place. Who made it? Find a second.\""
+    },
+    {
+     "see": "Says that all of it is a lie, then.",
+     "means": "Your child swings to the other side.",
+     "next": "Say, \"This one is wrong. The next may be right. We check.\""
+    },
+    {
+     "see": "Is sorry that it is not true.",
+     "means": "A nice story is gone.",
+     "next": "Ask, \"Is the true one good, too?\""
+    }
+   ],
+   "safety": "Sit beside your child. Give no names, use no accounts and write no comments. Close what frightens.",
+   "values": {
+    "false; the space agency NASA says that it cannot be seen from the Moon, and even from much nearer it is hardly ever seen without a strong lens": "false. The space agency NASA says that it cannot be seen from the Moon, and even from much nearer it is hardly ever seen without a strong lens",
+    "false; the weather service of the United States says that it often does; the Empire State Building is hit about 23 times a year": "false. The weather service of the United States says that it often does, and the Empire State Building is hit about 23 times a year",
+    "false; tests show that goldfish remember things for months": "false. Tests show that goldfish remember things for months"
+   }
+  },
+  "when-news-is-frightening": {
+   "title": "When news is frightening",
+   "materials": "Nothing needed.",
+   "setup": "Pick a calm day, not right after a frightening report.",
+   "say": "Begin like this: \"{start}\" Let your child talk first. Ask, \"What have you heard? What do you think about it?\" Put right what is wrong in one or two plain sentences, without pictures. Say, \"Many people are working on it.\" Tell one thing that keeps you safe here, and promise only what you know. Then make a plan together. 1: switch it off or go out of the room. 2: tell a grown-up, day or night. 3: do something with your hands or your body. Your child draws the three steps and hangs them up.",
+   "watch": [
+    {
+     "see": "Asks the same thing again and again.",
+     "means": "Your child is still looking for safety.",
+     "next": "Answer calmly in the same words."
+    },
+    {
+     "see": "Says, \"I do not care.\"",
+     "means": "That can mean anything.",
+     "next": "Leave it. Say, \"You can always come to me.\""
+    },
+    {
+     "see": "Sleeps badly, has stomachaches or clings for more than a few days.",
+     "means": "It may be too much for your child.",
+     "next": "Talk to your child's doctor or somebody at school."
+    },
+    {
+     "see": "It has happened to your family or to people you love.",
+     "means": "Then it is not far away.",
+     "next": "Do not say it is far. Say what you do to keep your child safe, and get help for both of you."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Show no pictures or videos of it. Turn the news off when small children are in the room."
+  }
+ },
+ "lines": {
+  "chk": "Can somebody check this, or is it what somebody thinks? Tap one. Then tap the check mark.",
+  "chk.r1": "You can count them or look at the list.",
+  "chk.r2": "You can measure it.",
+  "chk.r3": "Weather records show it.",
+  "chk.r4": "A paper shows it, whether yes or no.",
+  "chk.r5": "Somebody can look up the times.",
+  "chk.r6": "You can ask the people who sold tickets.",
+  "chk.r7": "You can look or ask.",
+  "chk.r8": "You can weigh both. It is not true of most trucks, and still it can be checked.",
+  "chk.r9": "The result is written down.",
+  "chk.r10": "Somebody can go and look. It may be wrong.",
+  "chk.r11": "It is false, and that has been checked. People brought back moon rock.",
+  "chk.r12": "Others like summer best. No tool can measure it.",
+  "chk.r13": "Too small for whom? The length can be measured, but \"too small\" cannot.",
+  "chk.r14": "\"Should\" says what somebody wants.",
+  "chk.r15": "Others may have loved it.",
+  "chk.r16": "It depends on what one likes.",
+  "chk.r17": "Ugly is a matter of taste.",
+  "chk.r18": "\"Too much\" is a judgment.",
+  "chk.r19": "What is fun differs from person to person.",
+  "chk.r20": "A bridge has no feelings. The writer says how it seems.",
+  "chk.r21": "That it closed can be checked. That it is a pity is a feeling.",
+  "chk.r22": "\"Finest\" is what somebody thinks.",
+  "news.ten": "How many sources are there? Tap one. Then tap the check mark.",
+  "news.ten.why": "Copies do not know more than the first one.",
+  "news.photo": "What is wrong? Tap one. Then tap the check mark.",
+  "news.photo.why": "A real photo can come with a false story. Ask when and where it was taken.",
+  "news.ad": "What is it? Tap one. Then tap the check mark.",
+  "news.ad.why": "It wants to sell. It has no names and no proof, but it has a price.",
+  "news.fix": "What does this show? Tap one. Then tap the check mark.",
+  "news.fix.why": "Mistakes happen. It is a good sign when they are put right in the open.",
+  "news.who": "Who can say best how it began? Tap one. Then tap the check mark.",
+  "news.who.why": "Cy was there. One would still ask the firefighters.",
+  "news.storm": "What should you do? Tap one. Then tap the check mark.",
+  "news.storm.why": "Headlines want to catch the eye.",
+  "news.share": "What is the best check? Tap one. Then tap the check mark.",
+  "news.share.why": "The school knows. People who share it only pass it on.",
+  "news.ai": "What is a good thought? Tap one. Then tap the check mark.",
+  "news.ai.why": "Looks are no proof any more. Ask who made it and who else saw the cat.",
+  "news.far": "What helps her? Tap one. Then tap the check mark.",
+  "news.far.why": "News mostly shows what is unusual. About 100,000 airline flights take off every day, nearly all land safely, and nobody reports it.",
+  "news.two": "Can both be true? Tap one. Then tap the check mark.",
+  "news.two.why": "The result can be checked: 2 to 1. \"Plays well\" is what somebody thinks."
+ }
+}

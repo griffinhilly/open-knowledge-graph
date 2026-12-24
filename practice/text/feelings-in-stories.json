@@ -1,0 +1,152 @@
+{
+ "title": "Feelings in stories",
+ "intro": "Your child is learning to guess how someone in a story feels from what happens, what they say and do, their body and their face. A feeling can change, and it can be why someone does something. A face can say one thing and the story another, so say maybe. Your child can feel something different from the character.",
+ "errors": {},
+ "tasks": {
+  "one-line-many-ways": {
+   "title": "One line, many ways",
+   "materials": "Nothing needed. Use a sock or toy to speak through if wanted.",
+   "setup": "The line is always \"I am going home now.\" Say it once in a plain voice.",
+   "say": "Say, \"This is Pip. {spot}. How would Pip say it?\" Your child says the line as Pip. Say it another way that could fit too. Then swap: your child makes up what happened, and you say the line.",
+   "watch": [
+    {
+     "see": "Changes voice or body.",
+     "means": "Your child may be playing how Pip feels.",
+     "next": "Ask, \"What would Pip do next?\""
+    },
+    {
+     "see": "Says it in a plain voice.",
+     "means": "Some people do say it plainly.",
+     "next": "Try it two ways and let your child pick one for Pip."
+    },
+    {
+     "see": "Tells you how Pip feels but does not act.",
+     "means": "Telling is good too.",
+     "next": "Act it the way your child says."
+    },
+    {
+     "see": "Turns it into something silly.",
+     "means": "Your child is enjoying the game.",
+     "next": "Let Pip be silly. Then try another spot."
+    }
+   ]
+  },
+  "how-about-now": {
+   "title": "How about now?",
+   "materials": "A toy or a cup to be {who}.",
+   "setup": "Tell the story in three parts and stop after each. Use an even voice and do not name a feeling.",
+   "say": "Part one: \"{p1}\" Ask, \"How might {who} feel now?\" It could be {f1}. Part two: \"{p2}\" Ask, \"And now?\" It could be {f2}. Part three: \"{p3}\" Ask, \"And now? What changed it?\" It could be {f3}. Other words with a reason are right too.",
+   "watch": [
+    {
+     "see": "Gives a new feeling and says what changed it.",
+     "means": "Your child may be following the feeling through the story.",
+     "next": "Ask, \"Could {who} still feel a bit of the first one?\""
+    },
+    {
+     "see": "Uses good and bad, or happy and sad, each time.",
+     "means": "That is a fair start.",
+     "next": "Offer one closer word and use it when you tell it again."
+    },
+    {
+     "see": "Keeps the same feeling all through.",
+     "means": "Your child may hold on to the first part, or {who} may truly still feel it.",
+     "next": "Ask, \"What just happened?\" Then ask, \"Did that change anything?\""
+    },
+    {
+     "see": "Says how they would feel.",
+     "means": "Your child is putting themselves there.",
+     "next": "Say, \"You would. Would {who} feel that too, or something else?\""
+    },
+    {
+     "see": "Only wants to hear the end.",
+     "means": "The story pulls.",
+     "next": "Tell it all, then go back and ask once."
+    }
+   ]
+  },
+  "why-do-that": {
+   "title": "Why did they do that?",
+   "materials": "Nothing needed.",
+   "setup": "Tell it once: \"{story}\"",
+   "say": "Ask, \"Why did {who} do that?\" If your child gives only what happened, ask, \"So how might {who} feel?\" One answer: {why}. Also fits: {also}. Any feeling with a cause from the story is right.",
+   "watch": [
+    {
+     "see": "Gives a feeling and what caused it.",
+     "means": "Your child may be seeing the feeling behind the act.",
+     "next": "Ask, \"What could a friend do now?\""
+    },
+    {
+     "see": "Gives only what happened before.",
+     "means": "Your child has the cause. The feeling is one step more.",
+     "next": "Say, \"Yes, that happened. How might that be for {who}?\""
+    },
+    {
+     "see": "Says {who} is silly or naughty.",
+     "means": "Your child is judging the act.",
+     "next": "Say, \"Maybe. What happened just before?\""
+    },
+    {
+     "see": "Has an idea that is not in the story.",
+     "means": "Your child made up a good reason, or missed a part.",
+     "next": "Ask, \"Which part tells us?\" Tell it again."
+    }
+   ]
+  },
+  "what-the-face-did-not-say": {
+   "title": "Behind the face",
+   "materials": "Nothing needed.",
+   "setup": "Tell it once: {story}",
+   "say": "Ask, \"What did we see {who} do?\" Then ask, \"How might {who} feel inside? What makes you say that?\" Then ask, \"How could we find out?\" It could be {inside}. A clue: {clue}. To find out, you can ask, or wait and see. Nobody can be sure, so maybe is a good word here.",
+   "watch": [
+    {
+     "see": "Goes past the face to the clue.",
+     "means": "Your child may be weighing the face with the story.",
+     "next": "Ask, \"Why might {who} not show it?\""
+    },
+    {
+     "see": "Goes by the face or by what {who} said.",
+     "means": "That is often a good clue. Here the story adds something.",
+     "next": "Say, \"And then what did {who} do?\""
+    },
+    {
+     "see": "Says {who} is lying.",
+     "means": "Your child sees that the two do not match.",
+     "next": "Say, \"Maybe {who} had a reason. What could it be?\""
+    },
+    {
+     "see": "Says, \"I don't know.\"",
+     "means": "It is a true answer. Nobody can see inside.",
+     "next": "Ask, \"How could we find out?\""
+    }
+   ]
+  },
+  "my-part-your-part": {
+   "title": "My part, your part",
+   "materials": "Any story, from a book or told.",
+   "setup": "Read or tell it. Go back to {part}.",
+   "say": "Go first: tell how that part was for you, in one sentence. Then ask, \"How was it for you?\" Any word, a face or no answer is fine. Then ask, \"And for the one in the story?\"",
+   "watch": [
+    {
+     "see": "Feels something other than the character.",
+     "means": "A listener and a character can differ.",
+     "next": "Say, \"You felt one thing and they felt another.\""
+    },
+    {
+     "see": "Says the same as you.",
+     "means": "Your child may agree, or may be joining you.",
+     "next": "That is fine. Let your child go first next time."
+    },
+    {
+     "see": "Does not want that part.",
+     "means": "It may be too much.",
+     "next": "Skip it. Choose another part or another story."
+    },
+    {
+     "see": "Shrugs.",
+     "means": "Your child may have no word for it, or nothing to say.",
+     "next": "Leave it and read on."
+    }
+   ]
+  }
+ }
+}

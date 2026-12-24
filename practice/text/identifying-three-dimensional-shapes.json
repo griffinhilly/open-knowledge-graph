@@ -1,0 +1,166 @@
+{
+ "title": "Naming solid shapes",
+ "intro": "Your child is learning the names sphere, cube, rectangular prism (a box shape), cylinder and cone, and sorting them by flat and curved surfaces. A solid keeps its name however it lies, and real things are often only close to the shape, as an orange is nearly a sphere.",
+ "errors": {},
+ "tasks": {
+  "three-places": {
+   "title": "Flat, curved or both",
+   "materials": "{things}, and three sheets of paper. For a paper cone, roll stiff paper to a point, tape the seam flat, cut the wide end level so it stands, and tape on a paper circle.",
+   "setup": "Lay the sheets on the floor: one for flat surfaces only, one for curved surface only, one for both. To start, put one thing on each: {start}.",
+   "say": "Your child picks up the others one at a time, runs a hand all over each and puts it on a sheet. Each time ask, \"What did your hand find?\" The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Puts them right and tells what is flat and what is curved.",
+     "means": "Your child may be sorting by the surfaces.",
+     "next": "Ask, \"Which ones could you stack? Which could roll?\""
+    },
+    {
+     "see": "Puts the can or the cone with the ball.",
+     "means": "Your child may have noticed only that it can roll.",
+     "next": "Stand it up and ask, \"Which part is it standing on?\""
+    },
+    {
+     "see": "Puts the can or the cone with the boxes.",
+     "means": "Your child may have noticed only the flat end.",
+     "next": "Lay a hand around the side and ask, \"Is that flat?\""
+    },
+    {
+     "see": "Sorts by size, color or use.",
+     "means": "It is a fair way to sort, though not the one in this game.",
+     "next": "Play that sort first, then come back to hands."
+    }
+   ],
+   "safety": "Use things too big to swallow. Cans must be full and unopened, with no sharp edges, and mind toes. Keep the cone point away from eyes. You do the cutting."
+  },
+  "still-the-same-shape": {
+   "title": "Still the same shape",
+   "materials": "{solid}, and a sock or soft toy to be Toy.",
+   "setup": "{first}. Say its name together: {name}. Then {turn}.",
+   "say": "Toy says, \"Look at it now. It is not a {name} any more!\" Ask, \"What would you tell Toy? What is it now?\" The answer: it is still a {name}, with {why}.",
+   "watch": [
+    {
+     "see": "Says it is still a {name}.",
+     "means": "Your child may know that lying another way changes nothing.",
+     "next": "Let your child turn it the oddest way and ask you."
+    },
+    {
+     "see": "Agrees with Toy.",
+     "means": "Your child may tie the name to the way it usually stands.",
+     "next": "Turn it slowly back and forth, saying the name all the way."
+    },
+    {
+     "see": "Names the thing, such as a can or a box.",
+     "means": "That is true too.",
+     "next": "Say, \"Yes, and its shape is called a {name}.\""
+    },
+    {
+     "see": "Uses a flat name, such as circle, square or triangle.",
+     "means": "Your child may be naming the side that shows.",
+     "next": "Say, \"From here it looks like that. Turn it, and it looks different. The whole thing is a {name}.\""
+    }
+   ],
+   "safety": "Use a thing too big to swallow. A can must be full and unopened, with no sharp edges, and mind toes. Keep a cone point away from eyes. You do any cutting.",
+   "values": {
+    "stand it on its wide end; to make one, roll stiff paper to a point, tape the seam flat, cut the wide end level, tape on a paper circle": "stand it on its wide end. To make a cone, roll stiff paper to a point, tape the seam flat, cut the wide end level and tape on a paper circle",
+    "rectangular prism, or box shape": "rectangular prism (a box shape)"
+   }
+  },
+  "only-your-hand-knows": {
+   "title": "Only your hand knows",
+   "materials": "A cloth bag or pillowcase, and {hid}.",
+   "setup": "While your child looks away, put {hid} in the bag. Then turn your back, so only your child knows it by feel. On another turn, your child can put in a surprise for you.",
+   "say": "\"Feel inside and do not look. Tell me only what your hand finds, not what it is or what it is for.\" Draw it in the air or guess, using only what your child says. If stuck, ask, \"Is there a flat place? A point?\" Worth telling: {clues}.",
+   "watch": [
+    {
+     "see": "Tells flat, round or pointed parts, enough to guess from.",
+     "means": "Your child may be thinking in parts of a shape.",
+     "next": "Ask for one more clue that would make you quite sure."
+    },
+    {
+     "see": "Says what it is.",
+     "means": "Your child knows it by touch.",
+     "next": "Say, \"Do not tell me. What makes your hand think so?\""
+    },
+    {
+     "see": "Tells the size, or that it is cold or smooth.",
+     "means": "These are true clues about the stuff it is made of, more than its shape.",
+     "next": "Ask, \"If it were made of wood, what would stay the same?\""
+    },
+    {
+     "see": "Says only that it is round.",
+     "means": "Many solids are round somewhere.",
+     "next": "Ask, \"Round all over, or is there a flat place?\""
+    }
+   ],
+   "safety": "Use a cloth bag only, never plastic, and never over a head. Use a thing too big to swallow. A can must have no sharp edges. Keep a cone point away from eyes. You do any cutting.",
+   "values": {
+    "a closed paper cone, made from stiff paper with a paper circle taped on the wide end": "a closed paper cone (stiff paper, with a paper circle taped on the wide end)"
+   }
+  },
+  "hunt-and-prove": {
+   "title": "Hunt and prove",
+   "materials": "Things at home or on a walk. To show first, {show}.",
+   "setup": "Show the first thing, turn it around and name it: {name}.",
+   "say": "\"Find something else with this shape.\" Then, \"Prove it to me. What makes it one?\" Look for {proof}. It could be {eg}. A near miss is {miss}.",
+   "watch": [
+    {
+     "see": "Finds one and shows the parts.",
+     "means": "Your child may be checking the shape as well as the look.",
+     "next": "Find one that is nearly right and tell what spoils it."
+    },
+    {
+     "see": "Finds a near miss.",
+     "means": "It is close. Real things are often only nearly the shape.",
+     "next": "Put it beside the first and ask what is the same and what is not."
+    },
+    {
+     "see": "Brings a flat picture or a paper shape.",
+     "means": "Your child may be matching one side only.",
+     "next": "Ask, \"Can you put your hand around it?\""
+    },
+    {
+     "see": "Brings the same kind of thing again.",
+     "means": "It is a safe choice and it is right.",
+     "next": "Ask for one that is much bigger, or used for something else."
+    }
+   ],
+   "safety": "Your child asks before touching. Nothing hot, heavy, sharp, breakable or up high. Hold hands near roads.",
+   "values": {
+    "rectangular prism, or box shape": "rectangular prism (a box shape)",
+    "a playing die (adult holds it), some tissue boxes, some gift boxes": "a playing die (you hold it), some tissue boxes or some gift boxes",
+    "a drinking cup: often wider at the top": "a drinking cup, which is often wider at the top",
+    "an egg: longer one way": "an egg, which is longer one way",
+    "a tissue packet with soft, round edges": "a tissue packet with soft, round edges"
+   }
+  },
+  "is-it-a-cube-yet": {
+   "title": "Is it a cube yet?",
+   "materials": "8 cube-shaped blocks, all the same size.",
+   "setup": "Show one block and say, \"This is a cube. Every edge is the same length.\" One of you pushes {n} together: {how}.",
+   "say": "\"Is the whole thing a cube, or another box shape? How could we check?\" One way is to compare how long, wide and tall it is with a finger or a strip of paper. The answer: {ans}. Both kinds are rectangular prisms, and a cube is a special one.",
+   "watch": [
+    {
+     "see": "Compares long, wide and tall, then decides.",
+     "means": "Your child may be using what makes a cube a cube.",
+     "next": "Ask, \"What is the next bigger cube? How many blocks might it take?\" After 1 block comes 8. After 8 comes 27, three long, wide and tall: more than you have here, so only guess."
+    },
+    {
+     "see": "Says it is a cube because it is made of cubes.",
+     "means": "It is a fair thought but not a reason, because things made of cubes can have other shapes. With 8 blocks the answer is right all the same.",
+     "next": "Lay four blocks in one long row. They are cubes too. Ask, \"Is the whole row a cube?\""
+    },
+    {
+     "see": "Says it is a square.",
+     "means": "Your child may be looking at one face.",
+     "next": "Say, \"That face is a square. Now turn it.\""
+    },
+    {
+     "see": "Goes on building.",
+     "means": "Building is a good way to find out.",
+     "next": "Ask for a cube at the end."
+    }
+   ],
+   "safety": "Use blocks too big to swallow."
+  }
+ }
+}

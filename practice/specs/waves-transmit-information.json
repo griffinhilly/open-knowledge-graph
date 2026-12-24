@@ -1,0 +1,644 @@
+{
+ "topic": "waves-transmit-information",
+ "understand": {
+  "pattern": "a wave carries a message when somebody puts a pattern into it: the pattern is the message, the wave only carries it",
+  "key": "sender and receiver must know the same code",
+  "digital": "digital: only a few set values, such as on and off or 1 and 0",
+  "analog": "analog: changes smoothly and can take any value in between",
+  "noise": "noise is anything that disturbs the signal; a digital signal can be cleaned up, since each piece only has to be told apart from a few others",
+  "radio": "radio, Wi-Fi and phones use radio waves, a kind of light we cannot see, not sound",
+  "good": "a good code uses patterns that are very different"
+ },
+ "can": {
+  "decode": {
+   "claim": "produce",
+   "does": "reads a row of 1s and 0s as a row of black and white squares, and back"
+  },
+  "sort": {
+   "claim": "recognize",
+   "does": "tells signals with a few set values from smooth ones"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "explains codes, noise, copies and radio waves"
+  },
+  "send": {
+   "claim": "produce",
+   "does": "sends and rebuilds a picture as 1s and 0s"
+  },
+  "copy": {
+   "claim": "explain",
+   "does": "compares how a smooth line and a row of 1s and 0s survive copying"
+  },
+  "design": {
+   "claim": "transfer",
+   "does": "designs a code for a purpose and tests it with noise"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "picks one that is nearly right",
+   "suggests": "may mix up two that lie close together",
+   "next": "lay the two side by side: what is different?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that is far off",
+   "suggests": "may be a guess, or something new",
+   "next": "look it up in the lesson together, then try again"
+  },
+  "digital-means-screen": {
+   "looks": "takes digital for anything with a screen or a battery",
+   "suggests": "that is how the word is used every day",
+   "next": "ask: can it take every value in between, or only a few?"
+  },
+  "in-between-missed": {
+   "looks": "does not see that it can take values in between",
+   "suggests": "one looks at the ends only",
+   "next": "ask: could it stop anywhere on the way?"
+  },
+  "wrong-group": {
+   "looks": "puts it in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "ask: what made you choose that one?"
+  },
+  "radio-is-sound": {
+   "looks": "says sound flies from the station to the radio",
+   "suggests": "sound comes out of the radio",
+   "next": "ask: could you hear the station by opening the window?"
+  },
+  "wave-is-the-message": {
+   "looks": "takes the wave for the message",
+   "suggests": "both arrive together",
+   "next": "ask: what would a steady light tell you?"
+  },
+  "no-shared-key": {
+   "looks": "thinks a code is clear by itself",
+   "suggests": "one’s own code seems plain",
+   "next": "send a tap code without telling the key: what does the other person understand?"
+  },
+  "codes-too-alike": {
+   "looks": "chooses signals that are nearly the same",
+   "suggests": "they look different to the one who made them",
+   "next": "shake the lamp a little: can you still tell them apart?"
+  },
+  "copies-wear-out": {
+   "looks": "says every copy gets worse, or none does",
+   "suggests": "paper copies do get worse",
+   "next": "copy a wavy line five times by hand, and then a row of 1 and 0"
+  },
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  }
+ },
+ "lines": {
+  "decode": "1 means black, 0 means white. which row of squares is it?",
+  "decode.why": "read from left to right: each 1 is black, each 0 is white",
+  "decode.flip": "1 means black, 0 means white. which code is it?",
+  "steps": "can it take any value in between, or only a few set ones?",
+  "steps.a": "it slides smoothly and can stop anywhere on the way",
+  "steps.d": "there are only a few set values and nothing between them",
+  "steps.r11": "each place is raised or flat, and nothing between; no screen needed",
+  "steps.r20": "people used it long before there were screens: short, long, and gaps",
+  "signal.radio": "what travels from the station to your radio?",
+  "signal.radio.why": "sound would fade long before; the radio turns the pattern back into sound",
+  "signal.steady": "what message does it carry?",
+  "signal.steady.why": "without a change or an agreement there is light, and no message",
+  "signal.key": "what is missing?",
+  "signal.key.why": "both must know the same key",
+  "signal.alike": "which pair is best?",
+  "signal.alike.why": "the signals must stay different, even with a flicker",
+  "signal.copy": "what is the last copy like?",
+  "signal.copy.why": "each sign is clearly a 1 or a 0, so a shaky 1 is still written as a clean 1",
+  "signal.curve": "what is the last copy like?",
+  "signal.curve.why": "small slips add up, and nobody can tell a slip from the real line",
+  "signal.screen": "what is right?",
+  "signal.screen.why": "digital is about set values, not about screens",
+  "signal.remote": "what carried the message?",
+  "signal.remote.why": "most remotes blink with infrared light; some use radio waves",
+  "signal.wind": "what has the wind done?",
+  "signal.wind.why": "noise is whatever disturbs a signal, also when it is not a sound",
+  "signal.check": "what can the receiver tell?",
+  "signal.check.why": "there are three 1s and the count says two; ask for the row again"
+ },
+ "tasks": [
+  {
+   "id": "picture-code",
+   "can": "decode",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "params": {
+    "ask": "decode",
+    "pairs": [
+     {
+      "q": "1 0 0 0",
+      "a": "black, white, white, white",
+      "near": [
+       "white, black, black, black",
+       "white, white, white, black"
+      ]
+     },
+     {
+      "q": "0 1 0 0",
+      "a": "white, black, white, white",
+      "near": [
+       "black, white, black, black",
+       "white, white, black, white"
+      ]
+     },
+     {
+      "q": "0 0 1 0",
+      "a": "white, white, black, white",
+      "near": [
+       "black, black, white, black",
+       "white, black, white, white"
+      ]
+     },
+     {
+      "q": "0 0 0 1",
+      "a": "white, white, white, black",
+      "near": [
+       "black, black, black, white",
+       "black, white, white, white"
+      ]
+     },
+     {
+      "q": "1 1 0 0",
+      "a": "black, black, white, white",
+      "near": [
+       "white, white, black, black",
+       "black, white, black, white"
+      ]
+     },
+     {
+      "q": "0 0 1 1",
+      "a": "white, white, black, black",
+      "near": [
+       "black, black, white, white",
+       "white, black, white, black"
+      ]
+     },
+     {
+      "q": "1 0 1 0",
+      "a": "black, white, black, white",
+      "near": [
+       "white, black, white, black",
+       "black, black, white, white"
+      ]
+     },
+     {
+      "q": "0 1 0 1",
+      "a": "white, black, white, black",
+      "near": [
+       "black, white, black, white",
+       "white, white, black, black"
+      ]
+     },
+     {
+      "q": "1 1 1 0",
+      "a": "black, black, black, white",
+      "near": [
+       "white, white, white, black",
+       "white, black, black, black"
+      ]
+     },
+     {
+      "q": "0 1 1 1",
+      "a": "white, black, black, black",
+      "near": [
+       "black, white, white, white",
+       "black, black, black, white"
+      ]
+     },
+     {
+      "q": "1 0 1 1",
+      "a": "black, white, black, black",
+      "near": [
+       "white, black, white, white",
+       "black, black, white, black"
+      ]
+     },
+     {
+      "q": "1 1 0 1",
+      "a": "black, black, white, black",
+      "near": [
+       "white, white, black, white",
+       "black, white, black, black"
+      ]
+     }
+    ],
+    "flip": true
+   },
+   "items": 6
+  },
+  {
+   "id": "steps-or-slide",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "steps",
+    "groups": {
+     "a": "any value: analog",
+     "d": "a few set ones: digital"
+    },
+    "items": [
+     {
+      "t": "The wiggling groove of a record",
+      "g": "a",
+      "e": {
+       "d": "digital-means-screen"
+      }
+     },
+     {
+      "t": "A clock hand that glides round",
+      "g": "a",
+      "e": {
+       "d": "in-between-missed"
+      }
+     },
+     {
+      "t": "A lamp slowly dimmed with a slider",
+      "g": "a",
+      "e": {
+       "d": "digital-means-screen"
+      }
+     },
+     {
+      "t": "The line in a glass thermometer",
+      "g": "a",
+      "e": {
+       "d": "in-between-missed"
+      }
+     },
+     {
+      "t": "A voice that slowly gets louder",
+      "g": "a"
+     },
+     {
+      "t": "The shadow on a sundial",
+      "g": "a"
+     },
+     {
+      "t": "The needle of an old speedometer",
+      "g": "a",
+      "e": {
+       "d": "in-between-missed"
+      }
+     },
+     {
+      "t": "The height of a wave on a lake",
+      "g": "a"
+     },
+     {
+      "t": "A slide whistle gliding up",
+      "g": "a"
+     },
+     {
+      "t": "The sound of a person humming",
+      "g": "a"
+     },
+     {
+      "t": "Raised and flat dots in braille",
+      "g": "d",
+      "e": {
+       "a": "digital-means-screen"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A flashlight code: long and short flashes",
+      "g": "d",
+      "e": {
+       "a": "digital-means-screen"
+      }
+     },
+     {
+      "t": "Black and white squares of a QR code",
+      "g": "d"
+     },
+     {
+      "t": "A message in 1s and 0s",
+      "g": "d"
+     },
+     {
+      "t": "A traffic light: red, yellow or green",
+      "g": "d",
+      "e": {
+       "a": "digital-means-screen"
+      }
+     },
+     {
+      "t": "One flash for yes, two for no",
+      "g": "d",
+      "e": {
+       "a": "digital-means-screen"
+      }
+     },
+     {
+      "t": "A tap code: one tap or two taps",
+      "g": "d",
+      "e": {
+       "a": "digital-means-screen"
+      }
+     },
+     {
+      "t": "A flag that is either up or down",
+      "g": "d",
+      "e": {
+       "a": "digital-means-screen"
+      }
+     },
+     {
+      "t": "A light switch: on or off",
+      "g": "d"
+     },
+     {
+      "t": "Morse code: dots and dashes",
+      "g": "d",
+      "e": {
+       "a": "digital-means-screen"
+      },
+      "w": "r20"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "will-the-message-arrive",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "signal",
+    "items": [
+     {
+      "id": "radio",
+      "show": "A radio station is 30 miles away. You hear its music at home.",
+      "a": "Radio waves with a pattern in them",
+      "no": {
+       "The sound of the music": "radio-is-sound",
+       "Air that is blown across": "radio-is-sound"
+      }
+     },
+     {
+      "id": "steady",
+      "show": "A lamp on a hill shines all night without a change. You agreed on no signal.",
+      "a": "None",
+      "no": {
+       "As much as a blinking lamp": "wave-is-the-message",
+       "Yes, as light always says yes": "wave-is-the-message"
+      }
+     },
+     {
+      "id": "key",
+      "show": "Mia taps: one, one, two. Leo hears each tap well, but does not know what they mean.",
+      "a": "They have not agreed on a code.",
+      "no": {
+       "The taps are too soft.": "no-shared-key",
+       "Taps can never carry a message.": "wave-is-the-message"
+      }
+     },
+     {
+      "id": "alike",
+      "show": "You need two light signals for yes and no. The lamp sometimes flickers.",
+      "a": "One long flash, or three short ones",
+      "no": {
+       "A flash of 2 seconds, or one of 3 seconds": "codes-too-alike",
+       "A bright flash, or a slightly brighter one": "codes-too-alike"
+      }
+     },
+     {
+      "id": "copy",
+      "show": "A row of 1s and 0s is copied by hand 50 times, each copy from the last. Each time somebody checks every sign.",
+      "a": "The same as the first",
+      "no": {
+       "Much more blurred": "copies-wear-out",
+       "Longer": "other-guess"
+      }
+     },
+     {
+      "id": "curve",
+      "show": "A wavy line is copied by hand 50 times, each copy from the last.",
+      "a": "A good deal different from the first",
+      "no": {
+       "Exactly the same": "copies-wear-out",
+       "A row of 1s and 0s": "other-guess"
+      }
+     },
+     {
+      "id": "screen",
+      "show": "Sam says: a flashlight cannot be digital, it has no screen.",
+      "a": "It can, if it uses only a few set flashes.",
+      "no": {
+       "Sam is right.": "digital-means-screen",
+       "It can, but only if it has a new battery inside.": "digital-means-screen"
+      }
+     },
+     {
+      "id": "remote",
+      "show": "You press a button on a TV remote. Nothing is seen or heard, and the TV changes.",
+      "a": "Light that our eyes cannot see",
+      "no": {
+       "Nothing at all": "wave-is-the-message",
+       "A sound that is too soft for us": "radio-is-sound"
+      }
+     },
+     {
+      "id": "wind",
+      "show": "You shout a word to a friend in a strong wind. The friend understands another word.",
+      "a": "It added noise.",
+      "no": {
+       "It changed the code.": "no-shared-key",
+       "It made the message longer.": "other-guess"
+      }
+     },
+     {
+      "id": "check",
+      "show": "Before each row of a picture you also send how many 1s it has. The row arrives as 1 0 1 1, with the count 2.",
+      "a": "Something went wrong on the way.",
+      "no": {
+       "The row is fine.": "other-guess",
+       "Which sign it is that has changed.": "other-guess"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "send-a-picture",
+   "can": "send",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "how": "say 1 and 0 aloud",
+      "slip": "read one 1 as a 0"
+     },
+     {
+      "how": "tap on the table: two taps for black, one tap for white, with a pause between",
+      "slip": "leave out one tap"
+     },
+     {
+      "how": "show a hand: fist for black, flat hand for white",
+      "slip": "show one sign wrong"
+     }
+    ]
+   },
+   "materials": "squared paper, or a grid of 5 by 5 drawn on paper, for each of you | pencils | a book as a screen between you",
+   "setup": "child fills some squares in secret: a letter, a face, a pattern",
+   "ask": "say: send me your picture row by row, so that I can draw it without seeing it. {how} | compare the two pictures | then change places, and when you send, {slip} | ask: how can we notice a slip next time? | one way: also send how many black squares are in each row | ask: would this work through a wall? by lamp? by phone?",
+   "watch": [
+    {
+     "see": "agrees first where to start and which way to go",
+     "means": "knows that a code needs a shared key",
+     "next": "ask: what else must we agree on?"
+    },
+    {
+     "see": "the picture comes out turned or in mirror writing",
+     "means": "the starting corner was not agreed on",
+     "next": "that is a true result: ask what the key must say"
+    },
+    {
+     "see": "invents a check for slips",
+     "means": "that is what real devices do",
+     "next": "ask: could two slips fool your check?"
+    },
+    {
+     "see": "shows the picture to help",
+     "means": "wants you to get it right",
+     "next": "say: pretend I am on the Moon"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "copy-the-copy",
+   "can": "copy",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "a wavy line with five humps of different heights"
+     },
+     {
+      "line": "a slanted line that bends twice"
+     }
+    ]
+   },
+   "materials": "thin blank paper | a pencil | a strip to cover the older copies",
+   "setup": "you draw at the top: {line} | below it write a row of ten signs: 1 0 0 1 1 0 1 0 1 1",
+   "ask": "take turns: each one copies only the last copy, by eye, and covers all the older ones; six copies of both | ask before: which will change more, the line or the signs? | uncover | ask: which one is still right? why? | answer: each sign can only be a 1 or a 0, so a shaky one is still read right; in a line nobody can tell a slip from the real thing | ask: which one is like a record, and which is like a music file?",
+   "watch": [
+    {
+     "see": "says a shaky 1 is still a 1",
+     "means": "has the reason why digital copies last",
+     "next": "ask: how shaky may it get before this fails?"
+    },
+    {
+     "see": "the signs have a slip too",
+     "means": "that happens when nobody checks",
+     "next": "ask: how could the next person have noticed?"
+    },
+    {
+     "see": "says the line is nicer",
+     "means": "it may well be: smooth signals can sound and look very good",
+     "next": "ask: which would you send through a storm?"
+    },
+    {
+     "see": "copies the line by tracing",
+     "means": "a clever way out",
+     "next": "put the paper farther away: a far-off receiver cannot trace"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-code-that-survives",
+   "can": "design",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "four messages from room to room: come, wait, yes, no",
+      "noise": "you tap at random on something else",
+      "way": "a different number of slow knocks for each message"
+     },
+     {
+      "job": "yes and no across a dark room, with a flashlight",
+      "noise": "you move a hand slowly through the beam now and then, no more than once a second",
+      "way": "one long flash and three slow short ones"
+     },
+     {
+      "job": "left, right and stop for someone with closed eyes who stands still and turns only the head",
+      "noise": "a radio plays softly",
+      "way": "one clap, two claps, a long hiss"
+     }
+    ]
+   },
+   "materials": "what the code needs: a spoon and a box, a flashlight or your hands | paper to write the key",
+   "setup": "the job: {job}",
+   "ask": "child invents the code and writes the key; you learn it | send five messages without a word; the other writes them down | then with noise: {noise} | ask: how many of five got through? which two were mixed up? | mend the code and test again | one code that often works: {way} | ask: what made it better?",
+   "watch": [
+    {
+     "see": "makes the signals more different after the test",
+     "means": "has the rule for a good code",
+     "next": "ask: how would you add one more message?"
+    },
+    {
+     "see": "makes it longer and harder",
+     "means": "more seems safer",
+     "next": "ask: how long does one message take now?"
+    },
+    {
+     "see": "mixes it up without noise as well",
+     "means": "the two do not share the key yet",
+     "next": "read the key aloud together, then send again"
+    },
+    {
+     "see": "speaks or nods to help",
+     "means": "wants to be understood",
+     "next": "say: the wave is all we have"
+    }
+   ],
+   "safety": "point the flashlight at a wall, never into eyes; no laser | slow flashes only, no more than one in a second: fast flashing can bring on a seizure in some people | soft sounds, not close to an ear | clear the floor in a dark room"
+  }
+ ],
+ "left_out": {
+  "names and lengths of waves": "later",
+  "how a phone turns sound into numbers": "later"
+ },
+ "sources": [
+  "https://www.cde.ca.gov/ta/TG/ca/documents/itemspecs-4-ps4-3.docx",
+  "https://en.wikipedia.org/wiki/Morse_code",
+  "https://www.sciencebuddies.org/teacher-resources/lesson-plans/analog-vs-digital-signals (summary only)",
+  "https://epilepsysociety.org.uk/about-epilepsy/epileptic-seizures/seizure-triggers/photosensitive-epilepsy"
+ ]
+}

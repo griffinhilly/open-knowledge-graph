@@ -28,15 +28,25 @@ status: validated
 # Line Plots with Measurement Data
 
 ## Core Idea
-A line plot displays measurement data along a number line, with an X (or dot) placed above a value each time it appears in the data set. To create a line plot from measurements: measure each object, record the measurements, draw a number line spanning the range, and plot one X per measurement. Line plots make it easy to see the most common measurement (the tallest stack of X's) and the spread of the data.
+A line plot shows measured lengths as X marks above a number line. Each thing you measured gets one X, placed above its length. The number on the line tells you how long. The stack of X marks above it tells you how many things have that length. So you can see at once which length came most often. You can also find the shortest length and the longest one without reading through a whole list.
 
 ## How It's Best Learned
-Have students measure several similar objects (pencils, crayons, leaf lengths) in whole inches, then create a line plot from their own data. Ask interpretation questions: 'What length was most common? What was the difference between the shortest and longest?'
+1. Have your child slide a rolled-up pair of socks along the floor ten times and measure each slide to the nearest foot. Or measure ten crayons, pencils and pens to the nearest inch.
+2. Write the ten numbers in a list.
+3. Find the shortest and the longest. Draw a number line from one to the other with even steps, also for numbers that never came up.
+4. Put one X above its number for each measurement, and cross the number off the list.
+5. Count the X. There must be ten. Write a title and the unit.
+6. Ask which length came most often. Then ask how far it is from the shortest to the longest: longest take away shortest.
+
+Use a clear floor with nothing nearby that breaks, and stay away from stairs. Crayon bits are a choking risk for a child under 3 or one who mouths things.
+
+If your child is stuck, lay the real pencils above the line, each at its number, then draw an X for each.
 
 ## Common Misconceptions
-- Drawing the number line without a scale or with inconsistent intervals.
-- Plotting the count of a measurement rather than each individual measurement.
-- Not labeling the axis with the unit of measurement.
+- Writes only the numbers that came up, so the line hides gaps. Give each whole number between the shortest and longest its place, also with no X.
+- Writes 3 above a length, or a single X, when it came three times. Show that each thing gets its own X.
+- Takes the highest stack for the longest thing. Point out that the longest is farthest to the right, and the highest stack is the most common.
+- Leaves out the unit. Ask, "6 what?"
 
 ## Questions
 
@@ -49,40 +59,50 @@ Have students measure several similar objects (pencils, crayons, leaf lengths) i
     - "One X, because 6 inches is just one measurement value"
     - "A bar reaching up to 3, like a bar graph"
   answer: 1
-  explanation: "In a line plot, each X represents one individual object or measurement — not a count. Three pencils measured 6 inches, so you place three separate X's above the 6, stacked on top of each other. This is the most common confusion when building line plots: students want to write the number '3' instead of three X marks. The height of the stack shows the count; each X itself represents one data point."
+  explanation: "In a line plot, each X represents one individual object or measurement — not a count. Three pencils measured 6 inches, so you place three separate X's above the 6, stacked on top of each other. It is easy to write the number '3' instead, but then the picture is gone. The height of the stack shows the count; each X itself represents one data point."
 
-- question: "A class measures 10 crayons and gets these lengths in inches: 4, 5, 4, 6, 5, 4, 5, 6, 4, 5. What does the tallest stack of X's on their line plot show?"
+- question: "Ten used pencils are measured in inches: 4, 5, 4, 6, 5, 4, 5, 6, 4, 4. What does the tallest stack of X's on the line plot show?"
   type: multiple-choice
   options:
-    - "The longest crayon in the set"
-    - "The total number of crayons measured"
-    - "The most common crayon length (the mode)"
-    - "The average crayon length"
+    - "The longest pencil in the set"
+    - "The total number of pencils measured"
+    - "The most common pencil length (the mode)"
+    - "The average pencil length"
   answer: 2
-  explanation: "The tallest column of X's marks the value that appears most often in the data — the mode. In this data set, 4 inches appears 4 times and 5 inches appears 4 times, so those two values would tie for tallest column. The tallest stack does NOT show the longest measurement (that's the rightmost value on the number line) or the total count (that's all X's added together)."
+  explanation: "4 inches comes five times, 5 inches three times and 6 inches twice, so the stack above 4 is the tallest. The longest pencil is at the right end. The total is all X's together."
 
 - question: "On a line plot, the number line must begin at zero."
   type: true-false
   answer: false
-  explanation: "The number line on a line plot should span from the smallest value in the data set to the largest — it does not need to start at zero. If the shortest measurement is 4 inches and the longest is 7 inches, the number line should run from 4 to 7. Starting at zero would waste space and make the data harder to read. What matters is that the intervals between tick marks are consistent."
+  explanation: "The line only has to hold all your lengths. If the shortest is 4 inches and the longest is 7, a line from 4 to 7 is enough. The steps must all be the same size."
 
 - question: "In a line plot displaying measurement data, each X represents exactly one object that was measured."
   type: true-false
   answer: true
-  explanation: "This is the defining rule of a line plot: one X per data point, placed above the matching value on the number line. If you measured 10 pencils, your finished line plot will have exactly 10 X's total, no matter how the measurements are distributed. This one-to-one correspondence between marks and measurements is what distinguishes a line plot from other displays."
+  explanation: "Each thing you measured gets one X, above its length. Ten pencils make ten X, whatever their lengths are. So you can count the X to check that none is missing."
 
-- question: "Why is it important that the intervals between numbers on a line plot's number line are equally spaced?"
+- question: "Why must the steps on the number line all be the same size?"
   type: short-answer
-  answer: "Because unequal spacing distorts the visual picture of the data. If the gap between 4 and 5 is twice as wide as the gap between 5 and 6, the display makes those values look farther apart than they really are, which misleads anyone reading the graph. Equal spacing ensures that distances on the number line accurately represent the numerical differences in the measurements."
-  explanation: "The scale is the backbone of the graph; if it's inconsistent, the visual patterns it shows are unreliable. Students who understand this can identify when a display is misleading, not just when it is technically correct."
+  answer: "The gaps show how much longer one thing is than another. From 4 to 5 is 1 inch, and from 5 to 6 is 1 inch, so both gaps must be the same. With a wide gap between 4 and 5, those things would look farther apart than they are."
+  explanation: "Even gaps let you trust the picture. Use a ruler and make every step the same size."
 ```
 
 ## Explainer
 
-You already know two things that come together here: how to read a line plot, and how to measure lengths with a ruler. A **line plot with measurement data** simply uses the number line to show all the measurements you collected, so you can see patterns at a glance.
+Say you measure ten used pencils to the nearest inch. You get 4, 5, 4, 6, 5, 4, 5, 6, 4, 4. A list like that is hard to take in. A line plot turns it into a picture.
 
-Here is how the two skills connect. Suppose you measure the length of 10 crayons to the nearest inch and get these values: 4, 5, 4, 6, 5, 4, 5, 6, 4, 5. You now have a list of numbers — but a list is hard to interpret. A line plot turns that list into a picture. Draw a number line from 4 to 6 (your smallest to largest measurement), then go through your list and place one X above the matching number for each measurement. When you're done, you can immediately see that 4 inches and 5 inches were the most common crayon lengths because those columns of X's are tallest.
+First, draw a number line from the shortest length to the longest. Here it goes from 4 to 6. Make every step the same size. Write below it: length in inches.
 
-The number line must have a consistent **scale** — equally spaced intervals that match your unit of measurement. If you measured in whole inches, each tick mark is one inch apart. Label the axis with the unit ("length in inches") so anyone reading the plot knows what the numbers mean. Each X represents exactly one object you measured, not a count — this is the most common confusion. If three crayons were 5 inches long, there are three X's above the 5, not the number 3.
+Next, go through your list. For each pencil, put one X above its number. You get five X above 4, three above 5 and two above 6.
 
-Once your line plot is built, you can answer questions about the data directly from the picture. The tallest stack of X's shows the **most common measurement** (the mode). The distance from the leftmost X to the rightmost X shows the **spread** — how much variation there is in your measurements. Line plots make data visible, which is exactly what a good display is supposed to do.
+Count the X. You measured ten pencils, so there must be ten X.
+
+Three pencils of 5 inches are three X above the 5. The number 3 is not what you plot.
+
+Sometimes a number between the shortest and the longest never comes up. It still keeps its place on the line, with no X above it.
+
+Now read your plot. The highest stack shows the most common length. Here that is 4 inches. This length is also called the mode.
+
+You can also find how far the lengths spread. Take the shortest away from the longest. Here 6 take away 4 is 2 inches. Use the outer X marks for this. The ends of the line may reach farther than your pencils do.
+
+Be careful with the highest stack. It does not show the longest pencil. The longest one is the X farthest to the right.

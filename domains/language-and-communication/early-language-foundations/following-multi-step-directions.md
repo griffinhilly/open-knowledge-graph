@@ -22,49 +22,59 @@ status: validated
 Following multi-step directions requires listening comprehension, working memory, and sequencing skills. A child must attend to multiple instructions, remember the order, and execute them correctly. The progression starts with one-step directions ("Pick up your toys") and advances to multi-step directions ("Pick up your toys, put them in the box, and close the box"). Following directions is a practical skill essential for learning and functioning in classroom and home settings.
 
 ## How It's Best Learned
-Start with one-step directions that are clear and doable. Gradually increase to two-step and three-step directions. Use visual supports (picture cards showing each step) to scaffold. Model following directions yourself, thinking aloud about remembering the steps. Repeat directions before expecting execution. Use consistent language and predictable structures. Celebrate successful direction-following with praise. Practice in real situations (classroom routines, transitions, activities) where directions are meaningful.
+Use a real job, such as making a snack or getting ready to go out.
+
+1. Make it quiet, and let your child see your face. Say what the job is before you give the steps.
+2. Start with as many steps as your child holds easily, then add one.
+3. Show the steps while you say them. Let your child try a small move for each step, and see if it helps. The studies do not agree.
+4. Ask your child to say or show what comes first.
+5. For longer jobs, use pictures or a written list and tick off what is done.
+6. For written steps, have your child read all of them first and underline before, after, except, until and only if.
+7. Then swap. Your child gives you directions, and you do exactly what is said. Your child gives no steps for a stove, knives, medicine or electricity.
+
+Say that asking again is a good move.
+
+If your child gets stuck, do not say it louder. Cut it in two, show it or ask which bit was lost. If your child has trouble with this in many places, talk with the teacher, and ask the doctor for a hearing test. A child who does not hear well can look as if they do not listen.
 
 ## Common Misconceptions
-- Thinking that all children automatically develop direction-following skills — some children need explicit instruction and practice.
-- Assuming a child who doesn't follow directions is being defiant — often, the child truly didn't understand or remember the complex instructions.
+- Your child may hear that whoever forgets a step was not listening. Ask what comes first, and give fewer steps.
+- Your child may do first what is said first. Listen together for before and after.
+- Your child may think asking again is a bother. Ask them to ask, because a direction may leave something out.
+- You may expect every child of one age to hold the same number of steps. Go by this child on this day.
 
 ## Questions
 
 ```yaml
-- question: "A teacher gives the direction: 'Line up at the door, put on your jackets, and wait quietly.' A child lines up but forgets the next two steps. What might be the reason?"
+- question: "A teacher says, 'Get your jacket, line up and wait for me.' A child lines up but forgets the jacket and the waiting. What is the best first step for the teacher?"
   type: multiple-choice
-  options:
-    - "The child was not listening"
-    - "The child is being defiant or rude"
-    - "The child's working memory has limitations; three steps is too many to hold and execute"
-    - "The child doesn't understand English"
-  answer: 2
-  explanation: "While the child may have been listening, working memory limitations are a common reason multi-step directions are difficult. Young children can typically remember and execute 1-2 steps reliably; 3+ steps exceed many children's working memory capacity. The solution is to break directions into chunks or provide visual supports, not to assume the child wasn't listening or was being defiant."
+  options: ["Say all three steps again, louder", "Ask what the child remembers", "Send the child to the end of the line", "Do the other steps for the child"]
+  answer: 1
+  explanation: "From outside you cannot see why a step was lost. It may have been noise, a word not understood or too much to hold. Asking tells you. Then give the next step alone."
 
 - question: "What strategy would help a child remember and execute a three-step direction?"
   type: multiple-choice
   options:
-    - "Repeat the direction once and expect the child to remember and execute"
-    - "Provide picture cards showing each step in sequence, which the child can refer to while executing"
-    - "Write the directions on the board (for children who can read)"
-    - "Both B and C are effective strategies"
-  answer: 3
-  explanation: "Multiple strategies support direction-following: visual supports (pictures or icons), written directions (for readers), chunking directions (saying them one at a time), and repeating. Using whatever supports work for the child is more effective than assuming they should be able to follow without help."
+    - "Say it once and wait"
+    - "Show a picture for each step"
+    - "Say it faster, so that it is shorter"
+    - "Add a reason after every step"
+  answer: 1
+  explanation: "A picture stays and can be looked at again. A written list does the same for those who read."
 
-- question: "The ability to follow multi-step directions requires working memory (the ability to hold multiple pieces of information in mind at once) in addition to listening comprehension."
+- question: "The ability to follow multi-step directions requires working memory (holding a few things in mind while you use them) in addition to listening comprehension."
   type: true-false
   answer: true
   explanation: "True. A child must listen and comprehend each step, hold all steps in working memory, remember the order, and then execute them. This requires both comprehension and memory. Children with limited working memory capacity may struggle even if they understand each individual step."
 
-- question: "Following directions accurately should be punished if the child fails, as a way to motivate better performance."
+- question: "In the direction 'Before you sit down, hang up your coat', sitting down comes first."
   type: true-false
   answer: false
-  explanation: "Punishment is not effective and can increase anxiety and avoidance. When a child struggles with directions, the response should be investigative: Why did they struggle? Do they need clearer language? Fewer steps? Visual supports? More repetition? Addressing the underlying cause through scaffolding is far more effective than punishment."
+  explanation: "The words before you sit down tell you that the coat comes first, though sitting is said first."
 
-- question: "Explain why practicing following directions in meaningful, real contexts (classroom routines, activities) is more effective than practicing with isolated, artificial directions."
+- question: "Write three steps for washing a cup. Then say which small detail somebody who has never done it would miss."
   type: short-answer
-  answer: "Real-world contexts provide motivation and meaning. When a child follows directions to begin an activity she wants to do, there's authentic motivation. She also sees the purpose of following directions — not just to be obedient, but to accomplish something she cares about. Meaningful practice builds both skill and understanding of why directions are important."
-  explanation: "Context and motivation matter. A child practicing isolation drills on directions may not transfer that skill to real situations. But a child who practices following directions in meaningful contexts develops both the mechanical skill and the understanding of why it matters."
+  answer: "For example: 1. Fill the bowl halfway with warm water and a drop of soap. 2. Rub the cup inside and outside. 3. Rinse it and put it upside down on a towel. Somebody new might not know how much soap."
+  explanation: "A good answer has one action in each step, in a working order, and names a missing how much, which one or where."
 ```
 
 ## Explainer
@@ -76,17 +86,18 @@ Directions come in increasing levels of complexity:
 - **Two-step**: "Get your backpack and put it on." The child must remember two actions in sequence.
 - **Three-step**: "Get your backpack, put it on, and wait at the door." Three actions to remember and execute.
 
-What makes multi-step directions challenging? **Working memory** — the temporary storage space in your brain. Your working memory has limited capacity. Think of it like a mental post-it note that can hold only so much information before it fills up. Young children's working memory is still developing. A typical four-year-old can reliably follow one-step directions; by age five or six, most children can handle two-step directions; by age seven, three-step directions are more manageable. But there's significant individual variation.
+What makes multi-step directions challenging? **Working memory** — the temporary storage space in your brain. Your working memory has limited capacity. Think of it like a small sticky note that can hold only so much information before it fills up. Young children's working memory is still developing. This grows through childhood, and children of one age differ a lot. In a class of 30 children aged 7 to 8, one can expect about three with the capacity of an average 4-year-old and three with that of an average 11-year-old. How much a person can hold also depends on the day, the noise and whether the job is known.
 
-This is important: **if a child struggles with multi-step directions, it doesn't mean she's not listening or being defiant**. She might genuinely struggle to hold multiple pieces of information in mind. The solution is **scaffolding**, not punishment.
+This is important: **if a child struggles with multi-step directions, it doesn't mean she's not listening or being defiant**. She might genuinely struggle to hold multiple pieces of information in mind. She may also not have heard it well, or may still be learning the language. The solution is **scaffolding**, not punishment.
 
 Effective scaffolds include:
 - **Picture cards**: A series of illustrations showing each step. The child can refer to them as she works.
 - **Chunking**: Instead of giving all three steps at once, give them one at a time. "First, get your backpack." (child does it) "Next, put it on." (child does it) "Finally, wait at the door." (child does it)
-- **Repetition**: Repeat the directions before expecting execution.
+- **Say it again**: When asked, say it again in the same words.
+- **Showing and moving**: Show the steps while you say them. In one study with children aged 7 to 9, a small movement for each step while listening helped, and repeating the words aloud did not. In another, with children aged 6 to 10, moving along made recall worse when there was much to keep in mind, and watching somebody show the steps helped. So try moving along and see if it helps this child.
 - **Written directions**: For children who can read, writing the steps allows them to refer back.
 - **Clear, simple language**: Use words the child understands and minimize unnecessary words.
 
 With development and practice, children's working memory capacity increases, and they can handle more complex directions. But even in adulthood, we all appreciate clear, well-organized directions. A complex set of directions delivered once at high speed is difficult for anyone. Effective communication of directions includes repetition, clarity, visual supports, and opportunities for questions.
 
-The practical lesson: teach children to follow directions explicitly, provide scaffolds, and gradually increase complexity as their capacity grows. Following directions is not about blind obedience; it's about understanding communication and being able to take action based on spoken or written information.
+The practical lesson: teach children to follow directions explicitly, provide scaffolds, and gradually increase complexity as their capacity grows. Following directions is not about obeying. It is about understanding what somebody means. A child may ask why, and may say no to something unsafe.

@@ -1,0 +1,166 @@
+{
+ "title": "Picturing what you read",
+ "intro": "Your child is learning to build a picture or idea from the words. The words set limits, and what they leave open a reader may fill in.",
+ "errors": {
+  "usual-picture": {
+   "means": "Your child may be using what they know and not these words.",
+   "next": "Read the words again and point to the one that surprises you."
+  },
+  "misses-one-detail": {
+   "means": "Your child may have stopped after the first match.",
+   "next": "Check the picture against the words one by one."
+  },
+  "open-taken-as-told": {
+   "means": "Your child may have a clear picture and forget where it came from.",
+   "next": "Say, \"Put a finger on the word that says so.\""
+  },
+  "open-taken-as-wrong": {
+   "means": "Your child may think there is one right picture.",
+   "next": "Ask, \"Which word would it break?\""
+  },
+  "against-the-words": {
+   "means": "Your child may think that any picture is fine.",
+   "next": "Ask, \"What do the words say about that?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "which-picture-fits": {
+   "title": "Which picture fits",
+   "about": "Your child tells which picture fits all the words."
+  },
+  "told-open-or-against": {
+   "title": "Told, open or against",
+   "about": "Your child tells what the words say, leave open or rule out."
+  },
+  "build-it-from-the-words": {
+   "title": "Build from the words",
+   "materials": "{need}",
+   "setup": "Write or read this aloud: {text}",
+   "say": "\"Build it with the things. Go back to the words as often as you like.\" Compare with the words, one sentence at a time. Check: {key}. Then ask, \"{q}\" (Answer: {a}.) Ask, \"Did building it show you something you had not understood?\"",
+   "watch": [
+    {
+     "see": "Goes back to the words and moves a thing.",
+     "means": "Your child may be checking understanding, which is the point.",
+     "next": "Your child writes a place for you to build."
+    },
+    {
+     "see": "Builds from the first sentence only.",
+     "means": "Long descriptions are hard to hold.",
+     "next": "Read one sentence, place one thing and go on."
+    },
+    {
+     "see": "Mirrors left and right.",
+     "means": "That depends on where one sits.",
+     "next": "Sit side by side and look from the same place."
+    },
+    {
+     "see": "Builds it another way that also fits the words.",
+     "means": "That is right too.",
+     "next": "Ask, \"Which word would decide it?\""
+    }
+   ],
+   "safety": "Small things are a choking risk for a child under 3 or one who mouths things. Never put string around a neck, and put it away after.",
+   "values": {
+    "four small things for well, barn, house and dog; a string or strip of paper for the path": "You need four small things for a well, barn, house and dog, and string or a paper strip for the path.",
+    "four small things, each with a letter: A, B, C, D": "You need four small things, marked A, B, C and D.",
+    "a sheet with two long boxes, and three small things for jam, bread and tea": "You need a sheet with two long boxes, and three small things for jam, bread and tea.",
+    "in a line: barn, dog beside the path, well, house": "the barn, the dog beside the path, the well and the house, in one line",
+    "from the left: Ana, Cy, Ben, Dee": "Ana, Cy, Ben and Dee, starting from the left",
+    "top: empty place, jam; below: tea, bread": "an empty place and jam on top, with tea and bread below",
+    "Mia walks from the house to the barn. what does she pass first, the dog or the well?": "Mia walks from the house to the barn. What does she pass first, the dog or the well?",
+    "who sits on the right end?": "Who sits on the right end?",
+    "where would you put a jar so that it stands left of the jam?": "Where would you put a jar so that it stands left of the jam?"
+   }
+  },
+  "collect-what-the-words-give": {
+   "title": "What the words give",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this large, or read it aloud twice, slowly: {text}",
+   "say": "\"Some people see a picture, some hear or feel it, and some just know what is there. All of these are fine.\" Your child draws it, acts it, makes the sounds or lists what is there. Ask, \"Which words gave you that? What did you add yourself? What is still open?\"",
+   "watch": [
+    {
+     "see": "Points to words for some things and says others are their own.",
+     "means": "Your child may see what the text gives and what the reader brings.",
+     "next": "Do it with a page of their own book."
+    },
+    {
+     "see": "Says, \"I see nothing.\"",
+     "means": "Some people do not see pictures in their mind. It is not a failure.",
+     "next": "Say, \"That is fine.\" Then ask, \"Who is there? What is happening? What would you hear?\""
+    },
+    {
+     "see": "Tells only what can be seen.",
+     "means": "The word visualize points that way.",
+     "next": "Ask, \"If you closed your eyes there, what would you notice?\""
+    },
+    {
+     "see": "Adds things that break the words.",
+     "means": "A story of their own has started.",
+     "next": "Ask, \"Do the words allow that?\""
+    }
+   ]
+  },
+  "no-pictures-in-my-head": {
+   "title": "No pictures, no problem",
+   "materials": "Nothing needed.",
+   "setup": "Say, \"Somebody told me this: {says}\"",
+   "say": "\"What would you say to them?\" One view: {view}. Something they could do: {idea}. Ask, \"How is it for you when you read? Any answer is fine.\" You tell how it is for you, too.",
+   "watch": [
+    {
+     "see": "Sees that readers differ and that the words still count.",
+     "means": "Your child may have both halves.",
+     "next": "Ask two other people how it is for them."
+    },
+    {
+     "see": "Says one of them must be right.",
+     "means": "Your child may think there is one picture.",
+     "next": "Read the words again and ask, \"What do they really say?\""
+    },
+    {
+     "see": "Tells you they see nothing, or a lot.",
+     "means": "Both are ways people are.",
+     "next": "Say thank you, and do not call it better or worse."
+    },
+    {
+     "see": "Does not want to tell about themselves.",
+     "means": "Nobody has to.",
+     "next": "Stay with the person on the card."
+    }
+   ],
+   "values": {
+    "not so: some people see none, and in a study they remembered a story as well as others and liked it as much": "that is not so, since some people see none, and in a study they remembered a story as well as others and liked it as much",
+    "both can be right, if the words do not say how many towers there are": "both can be right, if the words do not say how many towers there are",
+    "the picture is yours, but the words say old, so it does not fit this story": "the picture is yours, but the words say old, so it does not fit this story",
+    "the film is one reader’s picture; see if the words are against it": "the film is one reader’s picture, so see if the words are against it"
+   }
+  }
+ },
+ "lines": {
+  "free": "Does the picture fit the words? Tap one. Then tap the check mark.",
+  "free.w": "The words tell us this, so every picture should have it.",
+  "free.o": "The words leave this open. Each reader may fill it in.",
+  "free.x": "The words say something else, so this picture does not fit.",
+  "fits.tower": "Which picture fits the words? Tap one. Then tap the check mark.",
+  "fits.hat": "Which picture fits the words? Tap one. Then tap the check mark.",
+  "fits.hen": "Which picture fits the words? Tap one. Then tap the check mark.",
+  "fits.chairs": "Which picture fits the words? Tap one. Then tap the check mark.",
+  "fits.path": "Which picture fits the words? Tap one. Then tap the check mark.",
+  "fits.shy": "Which picture fits the words? Tap one. Then tap the check mark.",
+  "fits.hill": "Which picture fits the words? Tap one. Then tap the check mark.",
+  "fits.door": "Which picture fits the words? Tap one. Then tap the check mark.",
+  "fits.ends": "Which picture fits the words? Tap one. Then tap the check mark.",
+  "fits.tower.why": "The words say a thin slice of moon and one lamp.",
+  "fits.hat.why": "It is on her head, so big that it sits on her ears.",
+  "fits.hen.why": "The boat is on grass, upside down, and a hen lives under it.",
+  "fits.chairs.why": "Only the middle one is broken, so the others are whole.",
+  "fits.path.why": "The rain is over and the sun shines. The path is still wet.",
+  "fits.shy.why": "A thin tree cannot hide a giant. That is the joke.",
+  "fits.hill.why": "Trudged means slow, hard steps, and the bag drags along.",
+  "fits.door.why": "A mouse needs only a small gap.",
+  "fits.ends.why": "The middle is gone and the ends still stand."
+ }
+}

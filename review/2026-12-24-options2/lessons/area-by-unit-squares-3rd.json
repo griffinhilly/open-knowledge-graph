@@ -1,0 +1,17 @@
+{
+ "id": "area-by-unit-squares-3rd",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"12 units — count the squares but use length units\"",
+   "new": "    - \"12 units — count the squares, but measure them as a length\"",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"No — a 1×5 rectangle has perimeter 12 and area 5; a 2×4 rectangle also has perimeter 12 but area 8\"",
+   "new": "    - \"No — 1×5 and 2×4 both have perimeter 12, but areas 5 and 8\"",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

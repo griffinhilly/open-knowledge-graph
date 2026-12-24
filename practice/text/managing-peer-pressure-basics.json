@@ -1,0 +1,189 @@
+{
+ "title": "Peer pressure",
+ "intro": "Your child is learning that peer pressure is when others of about their age get them to do something, by words, by laughing, or only because all do it. Somebody who asks and can take a no leaves your child free, and somebody who scares, shames or hurries them presses.",
+ "errors": {
+  "hears-only-the-words": {
+   "means": "Your child may be listening to one word only.",
+   "next": "Ask, \"What happens in this sentence if you say no?\""
+  },
+  "goes-along-a-little": {
+   "means": "Your child may hope that it will pass.",
+   "next": "Ask, \"Is the person out of it now?\""
+  },
+  "fights-back": {
+   "means": "Your child is angry.",
+   "next": "Ask, \"What is likely to come next?\""
+  },
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and say what makes it belong there."
+  }
+ },
+ "tasks": {
+  "free-or-pressed": {
+   "title": "Free or pressed?",
+   "about": "This checks whether your child can hear whether a sentence leaves them free or presses them."
+  },
+  "which-way-out": {
+   "title": "Which way out?",
+   "about": "This checks whether your child can pick a way out that really gets somebody out."
+  },
+  "no-again-and-gone": {
+   "title": "No, again, and gone",
+   "materials": "A little room to walk.",
+   "setup": "You play {who} who will not let go. Do not play it too well, so that your child can win. You say, {press}",
+   "say": "Your child says a short no and one plan of their own, such as this: {way} You ask twice more: {more} Your child says the same words again and walks to the other side of the room. Then ask, \"Where did you go? Who could be there?\" Swap, so that you say no and your child presses. Say, \"If somebody holds you, follows you or threatens you, shout, get away and find a grown-up.\"",
+   "watch": [
+    {
+     "see": "Says it short, repeats it and goes.",
+     "means": "Your child may have a way ready.",
+     "next": "Try it another time with a softer kind of pressing, such as \"Oh, please.\""
+    },
+    {
+     "see": "Explains for a long time.",
+     "means": "Your child wants to be understood.",
+     "next": "Say, \"You owe nobody a reason. What is the shortest way to say it?\""
+    },
+    {
+     "see": "Laughs or gives in.",
+     "means": "It is hard, also in play.",
+     "next": "Say, \"That happens to grown-ups too. Shall we try it with 'My mom says no'?\""
+    },
+    {
+     "see": "Becomes upset or silent.",
+     "means": "Your child may know it for real.",
+     "next": "Stop the play. Ask, \"Does that ever happen?\" Listen."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use no real insults, no holding and no pushing in the play.",
+   "values": {
+    "come on, ring that doorbell and run!": "\"Come on, ring that doorbell and run!\"",
+    "give me your homework, just quickly!": "\"Give me your homework, just quickly!\"",
+    "we will not tell the grown-ups that we go to the river!": "\"We will not tell the grown-ups that we go to the river!\"",
+    "no, I am off to the swings": "\"No, I am off to the swings.\"",
+    "no, I am going in now": "\"No, I am going in now.\"",
+    "no, I am going home, and I will tell them": "\"No, I am going home, and I will tell them.\"",
+    "are you scared? and then: everyone has done it!": "\"Are you scared?\" and then \"Everyone has done it!\"",
+    "do not be so mean! and then: I would do it for you!": "\"Do not be so mean!\" and then \"I would do it for you!\"",
+    "you will spoil it all! and then: only five minutes!": "\"You will spoil it all!\" and then \"Only five minutes!\""
+   }
+  },
+  "our-code-word": {
+   "title": "Our code word",
+   "materials": "Paper and a pencil.",
+   "setup": "Say, \"If you are somewhere and want to get away, you can call or write me something that sounds harmless, and I will come or call you back.\" Together find a sentence nobody would notice. An idea: {idea}",
+   "say": "Agree who can be reached. Ask, \"What if I do not answer? Who is next?\" Say, \"I will not scold you on the way home for having called, whatever has happened.\" Try it now: your child calls from the next room, and you answer, {answer} Ask, \"When would you use it?\" Say, \"In danger no code is needed. Call 911.\"",
+   "watch": [
+    {
+     "see": "Wants to change the sentence.",
+     "means": "Your child is making it their own.",
+     "next": "Good. It must be easy to remember."
+    },
+    {
+     "see": "Asks, \"And if I had done something wrong?\"",
+     "means": "That is an important question.",
+     "next": "Say, \"Call then too. First you are safe, then we talk.\""
+    },
+    {
+     "see": "Thinks it is not needed.",
+     "means": "Your child feels safe, or does not want to look small.",
+     "next": "Say, \"It is like a seat belt. Mostly you do not need it.\""
+    },
+    {
+     "see": "Asks for a code at home against somebody there.",
+     "means": "This can be serious.",
+     "next": "Stay calm and listen. Do not press for a name. Say, \"You may always tell me what scares you, also if it is somebody we both like, or me.\" Then do as the next row says. Name somebody outside your home whom your child can go to, and 911 in danger."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Promise only what you can keep. Say truthfully when you cannot be reached.",
+   "values": {
+    "have you fed the fish?": "\"Have you fed the fish?\"",
+    "my tooth hurts again": "\"My tooth hurts again.\"",
+    "is Grandma coming today?": "\"Is Grandma coming today?\"",
+    "oh no, I forgot something; you have to come home, I will pick you up": "\"Oh no, I forgot something. You have to come home. I will pick you up.\"",
+    "then I will come at once; put your shoes on": "\"Then I will come at once. Put your shoes on.\"",
+    "yes, and she is waiting for you; I am on my way": "\"Yes, and she is waiting for you. I am on my way.\""
+   }
+  },
+  "i-went-along": {
+   "title": "I went along",
+   "materials": "Nothing.",
+   "setup": "Say, \"{story}\"",
+   "say": "Ask, \"What made it hard to say no?\" Then ask, \"What can {who} do now? Find two things.\" One way: {way} Say, \"You can stop in the middle, and you can tell afterward. Telling is right, also if somebody is cross about it.\" Ask, \"What would you want a grown-up to say first?\" Often the answer is, \"Good that you told me.\"",
+   "watch": [
+    {
+     "see": "Sees why it was hard and what can be done now.",
+     "means": "Your child may separate the deed from the person.",
+     "next": "Ask, \"What could {who} have ready for next time?\""
+    },
+    {
+     "see": "Says {who} is bad.",
+     "means": "Your child is strict, perhaps with themselves too.",
+     "next": "Say, \"One deed is not the whole person. It still needs putting right.\""
+    },
+    {
+     "see": "Says, \"I would never do that.\"",
+     "means": "Your child sees it from outside.",
+     "next": "Say, \"Many think so. When all are looking at you it feels different.\""
+    },
+    {
+     "see": "Tells of something of their own.",
+     "means": "Your child trusts you.",
+     "next": "Say first, \"Good that you told me.\" Then work out together what needs to be put right and who helps."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use made-up stories. Do not ask \"Why did you do that?\" as the first sentence.",
+   "values": {
+    "tell Kim: I laughed, and it was mean; I am sorry; and tell a teacher what is going on": "tell Kim, \"I laughed, and it was mean. I am sorry.\" Then tell a teacher what is going on.",
+    "tell a grown-up today, also about keeping watch; give back what can be given back": "tell a grown-up today, also about keeping watch. Give back what can be given back.",
+    "tell a grown-up at once, and another one if nobody listens; Poison Help 1-800-222-1222 day and night; 911 if somebody collapses, has a seizure, has trouble breathing or cannot be woken": "tell a grown-up at once, and another one if nobody listens. Call Poison Help at 1-800-222-1222, day or night. Call 911 if somebody collapses, has a seizure, has trouble breathing or cannot be woken."
+   }
+  }
+ },
+ "lines": {
+  "free": "A sentence from somebody your age: does it leave you free to say no? Tap one. Then tap the check mark.",
+  "free.free": "You can say no, and nothing bad is threatened.",
+  "free.press": "It makes a no hard, by fear, shame, hurry or guilt.",
+  "free.ev": "It says that all go, but it leaves the choice to you.",
+  "free.once": "It plays the thing down and asks you to keep it hidden. That is a reason to stop and tell somebody.",
+  "free.guilt": "It makes you feel that you owe something. You do not.",
+  "free.guilt2": "It makes you answer for the other one's mood. That is not your job.",
+  "wayout.tease": "What gets Mia out of it? Tap one. Then tap the check mark.",
+  "wayout.tease.why": "She has not done it, and she is no longer standing there. If they do it to somebody, she can tell a grown-up.",
+  "wayout.store": "What gets Raj out of it? Tap one. Then tap the check mark.",
+  "wayout.store.why": "Near a grown-up it is over, and he can tell what happened.",
+  "wayout.roof": "What gets Kim out of it? Tap one. Then tap the check mark.",
+  "wayout.roof.why": "No long reason is needed. Then she tells a grown-up, as somebody might fall.",
+  "wayout.film": "What gets Leo out of it? Tap one. Then tap the check mark.",
+  "wayout.film.why": "Somebody at home then comes or calls. Leo need not explain it to the others.",
+  "wayout.again": "What gets Ida out of it? Tap one. Then tap the check mark.",
+  "wayout.again.why": "New reasons give him something to argue about.",
+  "wayout.photo": "What gets Ana out of it? Tap one. Then tap the check mark.",
+  "wayout.photo.why": "Each one who sends it on hurts Finn again. A grown-up can report it and help to stop it.",
+  "wayout.skip": "What gets Zoe out of it? Tap one. Then tap the check mark.",
+  "wayout.skip.why": "It is short, and it is about what she does herself.",
+  "wayout.half": "What gets Omar out of it? Tap one. Then tap the check mark.",
+  "wayout.half.why": "You may stop at any time. Then he can tell a grown-up, also about his own part.",
+  "wayout.lunch": "What gets Ben out of it? Tap one. Then tap the check mark.",
+  "wayout.lunch.why": "He does what he thinks is right. If they keep leaving Eva out, a grown-up should know."
+ },
+ "words": {
+  "The group wants to send round a silly photo of Finn. Ana does not.": "The group wants to send around Finn's silly photo. Ana does not.",
+  "Send round a photo of the others": "Send around a photo of the others"
+ }
+}

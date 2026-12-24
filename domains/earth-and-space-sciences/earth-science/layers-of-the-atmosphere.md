@@ -25,20 +25,29 @@ status: validated
 # Layers of the Atmosphere
 
 ## Core Idea
-Earth's atmosphere is divided into layers based on how temperature changes with altitude. The troposphere (0-12 km) is where all weather happens and temperature drops as you go up. The stratosphere (12-50 km) contains the ozone layer and gets warmer with altitude because ozone absorbs UV radiation. The mesosphere (50-80 km) gets cold again. The thermosphere (80-700 km) is where auroras occur and temperatures rise dramatically. Each layer has different characteristics, but together they protect life on Earth by blocking harmful radiation, regulating temperature, and providing the air we breathe.
+Earth's atmosphere is divided into layers based on how temperature changes with altitude. The heights are about, and change with place and season. The troposphere reaches to about 12 km. Nearly all weather happens there, and it gets colder as you go up. The stratosphere, to about 50 km, holds the ozone layer and gets warmer as you go up, since ozone takes up ultraviolet light. In the mesosphere, to about 80 km, it gets colder again. The thermosphere, to about 700 km, is where most auroras appear. It is very hot, but extremely thin. Beyond it the exosphere thins out into space. Each layer has different characteristics, but together they protect life on Earth by blocking harmful radiation, regulating temperature, and providing the air we breathe.
 
 ## How It's Best Learned
-Create a large wall diagram showing the atmosphere's layers to scale, with temperature plotted on one axis and altitude on the other. Label key features in each layer (clouds and weather in the troposphere, ozone in the stratosphere, meteors burning up in the mesosphere, auroras in the thermosphere). Comparing the atmosphere to a layered cake helps students remember the structure. Discuss why airplane cabins need pressurization — the air thins rapidly with altitude.
+1. Take a paper strip 75 centimeters long. One millimeter stands for 1 kilometer, and the bottom edge is the ground.
+2. Bet first, then measure: Mount Everest at 9 millimeters, the end of the weather layer at 12, the stratosphere at 50, the mesosphere at 80, the space station at about 400, the thermosphere at about 700.
+3. Beside it, draw a line for warm and cold: colder, warmer, colder, hotter. Write what heats the air: the ground, ozone, the strongest sun rays.
+4. Pile up six pillows. Which is pressed flattest? So where is the air thickest?
+5. Explain to somebody why mountains are cold although they are nearer to the sun.
+
+Never look at the sun, also not through a telescope or a camera. Keep the pile on the floor, no higher than the hip, with nobody under it and nothing over a face. Do not do it with a baby near. Clear the floor round it.
+
+Stuck? First learn the four things that go with the layers: clouds, ozone, shooting stars, northern lights.
 
 ## Common Misconceptions
 - The atmosphere has a sharp boundary with space. The atmosphere gradually thins out — there is no clear edge where it ends and space begins.
+- Higher means warmer, since the sun is nearer. The sun is 150 million kilometers away, so a few kilometers more or less do not count. The ground warms the low air. When that air rises, less air presses on it. It spreads out and cools, about 6 degrees Celsius for each kilometer.
 - The ozone layer is in the troposphere. It is in the stratosphere, well above where weather occurs.
-- The thermosphere must feel very hot. Despite extreme temperatures (up to 2,000 degrees Celsius), the air is so thin that there are almost no molecules to transfer heat — an astronaut there would not feel warm.
+- The thermosphere must feel very hot. Despite extreme temperatures (up to 2,000 degrees Celsius), the air is so thin that there are almost no molecules to transfer heat — the air there would not warm you, though direct sunlight still does.
 
 ## Questions
 
 ```yaml
-- question: "In which layer of the atmosphere does all weather (rain, snow, clouds, storms) occur?"
+- question: "In which layer of the air does nearly all weather happen?"
   type: multiple-choice
   options:
     - "Stratosphere"
@@ -46,26 +55,30 @@ Create a large wall diagram showing the atmosphere's layers to scale, with tempe
     - "Troposphere"
     - "Thermosphere"
   answer: 2
-  explanation: "The troposphere is the lowest layer (0-12 km) and contains about 75% of the atmosphere's mass and almost all of its water vapor. All clouds, rain, snow, wind, and storms occur here. This is the layer we live in and interact with every day."
+  explanation: "The troposphere is the lowest layer, up to about 12 kilometers. Nearly all the water in the air is there, so clouds, rain and snow are there too. The tops of the largest storms can reach a little higher. We live in this layer."
 
-- question: "Why does the stratosphere get warmer with increasing altitude, unlike the troposphere which gets colder?"
+- question: "In the stratosphere it gets warmer as you go up. What warms the air there?"
   type: short-answer
-  answer: "The stratosphere contains the ozone layer. Ozone molecules absorb ultraviolet (UV) radiation from the Sun, converting it to heat. The more UV that is absorbed, the warmer the air becomes. Since UV comes from above, the upper stratosphere absorbs the most and is the warmest."
-  explanation: "This temperature inversion (warming with altitude) is why the stratosphere is very stable — warm air sitting above cool air does not rise. This stability is also why commercial airplanes fly in the lower stratosphere: it is above the weather and the air is calm."
+  answer: "Ozone. It takes up ultraviolet light from the sun and turns it into heat."
+  explanation: "Ultraviolet light is light we cannot see, and it can burn skin. It comes from above, so the upper part of this layer is the warmest. In the lowest layer it is the other way round: the ground warms the air from below."
 
-- question: "The atmosphere has a clear, sharp boundary where it ends and outer space begins."
+- question: "There is a sharp line where the air ends and space begins."
   type: true-false
   answer: false
-  explanation: "The atmosphere does not have a sharp edge. It gradually thins out with altitude — there are fewer and fewer air molecules per unit of volume. The Karman line (100 km altitude) is often used as a conventional boundary for space, but it is a human-defined line, not a physical boundary. Some atmospheric molecules extend thousands of kilometers above Earth's surface."
+  explanation: "The air gets thinner and thinner, bit by bit. Many people count space from 100 kilometers up, but there is no edge in the air there."
 ```
 
 ## Explainer
-You live at the bottom of an ocean — an ocean of air. Earth's **atmosphere** extends hundreds of kilometers above the surface, but it is not uniform. It is organized into distinct layers, each with its own personality, and the boundaries between them are defined by how temperature changes with altitude.
+You live at the bottom of a sea of air. The air above presses on the air below, so it is thickest at the ground. About three quarters of all air is in the lowest layer.
 
-The **troposphere** is the bottom layer — from the surface up to about 12 kilometers (roughly 7 miles). This is where you live, where birds fly, and where all weather happens. The troposphere contains about 75% of all the atmosphere's mass and nearly all of its water vapor. Temperature decreases as you go up — roughly 6.5 degrees Celsius per kilometer — which is why mountaintops are cold and snow-capped even in summer. This temperature pattern creates convection: warm air rises, cool air sinks, and weather is born from the churning.
+That layer is the **troposphere**. Here you breathe, geese fly, and rain, snow and rainbows happen. Even the top of Mount Everest is in it. Climbers there often carry oxygen, since each breath holds much less.
 
-Above the troposphere is the **stratosphere**, extending to about 50 kilometers. Here, something unusual happens — temperature increases with altitude instead of decreasing. The reason is the **ozone layer**, a concentration of ozone (O3) molecules that absorbs the Sun's harmful ultraviolet radiation and converts it to heat. This ozone shield is essential for life on land — without it, UV radiation would cause widespread skin cancer and destroy surface ecosystems. The stratosphere is also extremely calm and dry, which is why commercial jets fly here to avoid turbulence.
+Next is the **stratosphere**, above nearly all storms. Jets often fly near its bottom, where the thin air slows them less. Their cabins hold pressed air. Weather balloons rise into this layer, and two skydivers have jumped from about 40 kilometers up. The ozone layer is here. It takes up much of the ultraviolet light, the light we cannot see that burns skin and harms eyes and plants. Without ozone more of it would reach us.
 
-The **mesosphere** (50-80 km) is the middle layer, where temperatures drop again — down to about -90 degrees Celsius, making it the coldest layer. This is where most meteors burn up when they enter the atmosphere, creating the "shooting stars" you see at night. Above that is the **thermosphere** (80-700 km), where temperatures skyrocket to over 2,000 degrees Celsius because molecules absorb high-energy solar radiation. But here is the paradox: despite these extreme temperatures, you would not feel warm in the thermosphere because the air is incredibly thin — there are so few molecules that they cannot transfer meaningful amounts of heat to your body. This is also where the **auroras** (northern and southern lights) occur, as solar particles collide with atmospheric gases.
+In the **mesosphere** most shooting stars glow. They are small bits of space rock that hit the air very fast, get very hot and burn up. The coldest air of all is near its top. Thin, icy clouds, the highest of all, form there too. Small rockets can reach this layer.
 
-Together, these layers form a shield that makes Earth habitable. The troposphere gives us breathable air and weather. The stratosphere's ozone blocks lethal UV radiation. The mesosphere incinerates most incoming space debris. And Earth's magnetic field deflects the most dangerous solar particles before they even reach the thermosphere. Without this layered defense system, Earth's surface would be as lifeless as Mars.
+The **thermosphere** holds the space station, many satellites and most northern lights. Its gas can be hotter than an oven. But there is so little of it that it could hardly warm you. A thermometer in the shade would get cold.
+
+Last comes the **exosphere**, where the thin gas fades into space. The Moon is about a thousand times as far away as the space station.
+
+People drew the lines between the layers. The heights differ from place to place. The lowest layer is higher over the equator than over the poles.

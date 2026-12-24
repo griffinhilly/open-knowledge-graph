@@ -1,0 +1,124 @@
+{
+ "title": "Inches, centimeters and the ruler",
+ "intro": "Your child is learning to measure with a ruler in inches and in centimeters. A length is the end mark minus the start mark, wherever it starts.",
+ "errors": {
+  "reads-only-the-end": {
+   "means": "Your child may be reading one end only.",
+   "next": "Ask, \"Where does it start?\" Count the steps from there."
+  },
+  "counts-the-marks": {
+   "means": "Your child may be counting the marks, with the first mark as one.",
+   "next": "Slide a finger from mark to mark and say \"one step, two steps.\""
+  },
+  "one-off": {
+   "means": "Your child may have lost a step, or typed the wrong key.",
+   "next": "Count again, one hop for each space."
+  },
+  "mixes-the-two-units": {
+   "means": "Your child may not have a picture of the two units yet, or may have tapped too fast.",
+   "next": "An inch is about as wide as a quarter. A centimeter is less than half of that."
+  }
+ },
+ "tasks": {
+  "inches-or-centimeters": {
+   "title": "Which unit?",
+   "about": "This checks whether your child can tell from a size which unit was used."
+  },
+  "start-anywhere": {
+   "title": "Start anywhere",
+   "about": "This checks whether your child can find a length that starts anywhere on the ruler."
+  },
+  "one-thing-two-numbers": {
+   "title": "One thing, two numbers",
+   "materials": "A ruler with inches on one side and centimeters on the other, and {thing}.",
+   "setup": "Your child measures {thing} in inches, to the nearest whole number, and writes it down with the unit.",
+   "say": "Ask, \"Now in centimeters: will the number be bigger, smaller or the same? About what will it be?\" Then measure and write it down. Ask, \"Did the thing change? Why two numbers?\" Answer: the centimeter number is about two and a half times as big. A centimeter is a shorter step, so more of them fit.",
+   "watch": [
+    {
+     "see": "Says bigger, because centimeters are shorter.",
+     "means": "Your child may see how the unit makes the number.",
+     "next": "Say, \"Somebody writes only: it is 20 long. What do you want to ask?\""
+    },
+    {
+     "see": "Says smaller, because centimeters are smaller.",
+     "means": "Thinking a small unit gives a small number is very common.",
+     "next": "Draw one inch and lay centimeters into it."
+    },
+    {
+     "see": "Reads both numbers from the same side of the ruler.",
+     "means": "Many rulers have the two scales close together.",
+     "next": "Find the letters \"in\" and \"cm\" and put a finger on that edge."
+    },
+    {
+     "see": "Gives a number without a unit.",
+     "means": "The number alone does not say how long.",
+     "next": "Ask, \"7 what?\""
+    }
+   ],
+   "safety": "If you use a shoe, its sole should be clean. Wash hands after."
+  },
+  "it-ends-between": {
+   "title": "It ends between",
+   "materials": "You need {things}, a ruler and two pieces of paper. Say whether you both use inches or centimeters.",
+   "setup": "Each of you measures all three alone and writes the numbers so that the other cannot see.",
+   "say": "Ask, \"How do you write it when it ends between two marks?\" Then compare the two papers. Ask, \"Where do we differ? Who is right, or could both be?\" Measure those again together. Answer: the nearer whole number, or about halfway. A small difference is normal. A whole unit or more calls for another look.",
+   "watch": [
+    {
+     "see": "Says \"nearer to 5 than to 6,\" or \"5 and a half.\"",
+     "means": "Your child may read between marks sensibly.",
+     "next": "Ask, \"How could a ruler be made to show it better?\" It would need smaller steps."
+    },
+    {
+     "see": "Always takes the lower number.",
+     "means": "Your child is dropping the rest.",
+     "next": "Ask, \"Which mark is it closer to?\""
+    },
+    {
+     "see": "Gets one more than you, each time.",
+     "means": "Your child may start at 1 or at the edge.",
+     "next": "Ask, \"Show me where you put the 0.\""
+    },
+    {
+     "see": "Thinks one of you must be wrong.",
+     "means": "Measuring is never perfect.",
+     "next": "Measure the same thing three times and ask, \"Do you always agree with yourself?\""
+    }
+   ],
+   "safety": "Use nothing sharp. Small things are a choking risk for a child under 3 or one who mouths things. Take a leaf only from a plant you know is safe, and wash hands."
+  },
+  "longer-than-the-ruler": {
+   "title": "Longer than the ruler",
+   "materials": "One ruler, pencil and paper, small bits of tape, and a tape measure to check, if you have one.",
+   "setup": "Give your child only one ruler to measure {what}.",
+   "say": "Ask, \"How can one short ruler measure this?\" Your child does it and writes the numbers. Ask, \"Where did you put the 0 each time? What did you do with the last bit?\" Then check with the tape measure, or do it again from the other end. Answer: your own number. A difference of an inch or two over a long thing is normal.",
+   "watch": [
+    {
+     "see": "Marks the 12 or the 30, puts the 0 there, and adds the pieces.",
+     "means": "Your child may see the ruler as one long unit that can be used again.",
+     "next": "Ask, \"How many whole rulers was it, and how much more?\""
+    },
+    {
+     "see": "Puts the edge of the ruler, not the 0, at the mark.",
+     "means": "This leaves a small gap each time, so the number comes out too small.",
+     "next": "Ask, \"What lies between the edge and the 0? Is it counted?\""
+    },
+    {
+     "see": "Counts rulers and forgets the last bit.",
+     "means": "That is close.",
+     "next": "Ask, \"Are we at the end?\""
+    },
+    {
+     "see": "Adds wrong, though the measuring was right.",
+     "means": "That is a slip in adding, not in measuring.",
+     "next": "Write the pieces one below the other."
+    }
+   ],
+   "safety": "Let a metal tape measure back slowly, with fingers away from the slot. No climbing. Choose things you can reach from the floor."
+  }
+ },
+ "lines": {
+  "unit": "Which unit is missing after the number? Tap one. Then tap the check mark.",
+  "unit.in": "In centimeters the number would be about two and a half times as big.",
+  "unit.cm": "In inches the number would be less than half as big."
+ }
+}

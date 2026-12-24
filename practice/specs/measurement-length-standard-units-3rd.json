@@ -1,0 +1,623 @@
+{
+ "topic": "measurement-length-standard-units-3rd",
+ "understand": {
+  "way": "each slip has a direction: what is counted but not there makes the number too big, what is left out makes it too small",
+  "edge": "with a gap before the 0, starting at the edge makes the number too small, not too big",
+  "path": "length is the straight way from end to end; a slanting tape is longer, a bent thing needs a string",
+  "unit": "choose the unit so that the number is easy to use: centimeters, meters, kilometers, or inches, feet, miles",
+  "tool": "some lengths no ruler can reach: measure a part, or many together, and work it out"
+ },
+ "can": {
+  "slip": {
+   "claim": "explain",
+   "does": "says which way a slip pushes the number"
+  },
+  "unit": {
+   "claim": "recognize",
+   "does": "finds the unit that belongs to a number"
+  },
+  "bend": {
+   "claim": "produce",
+   "does": "measures round a bend"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "uses measured numbers to decide something without moving the things"
+  },
+  "reach": {
+   "claim": "transfer",
+   "does": "finds a way to measure what a ruler cannot reach"
+  }
+ },
+ "errors": {
+  "mixes-too-big-and-too-small": {
+   "looks": "sees the slip but turns it round",
+   "suggests": "may know that something is wrong, not which way it goes",
+   "next": "ask: did I count a bit where nothing lies, or leave a bit out?"
+  },
+  "misses-the-slip": {
+   "looks": "calls it right",
+   "suggests": "may look only at the number",
+   "next": "act it out with a pencil and a ruler"
+  },
+  "sees-a-slip-that-is-not-there": {
+   "looks": "finds a fault where there is none",
+   "suggests": "may expect a trick",
+   "next": "act it out: does the number change?"
+  },
+  "mixes-up-the-units": {
+   "looks": "chooses a unit that does not fit the number",
+   "suggests": "may not picture how long one of them is",
+   "next": "show one of that unit with your hands, or on a map; then count that many"
+  }
+ },
+ "lines": {
+  "slip": "You want to know how long it is, straight from end to end. What does this do to your number?",
+  "slip.big": "something is counted where the thing is not, or on a longer way: the number gets too big",
+  "slip.small": "a bit of the thing is not counted: the number gets too small",
+  "slip.right": "the 0 is at one end, the way is straight, the number is read at the other end: this changes nothing",
+  "unit": "Which unit belongs to this number?",
+  "unit.cm": "about as wide as a fingernail: centimeters are for things you can hold or reach across",
+  "unit.m": "about one very big step: meters are for things you can walk along or across, such as rooms, buses, roads from side to side and sports fields",
+  "unit.km": "a thousand meters: kilometers are for roads and maps",
+  "unit.hoop": "a hoop is about 3 meters high, and each meter is 100 centimeters: about 305 centimeters",
+  "unit.peak": "the top of Mount Everest is about 8,850 meters above the sea; that is almost 9 kilometers",
+  "unit.deep": "11 meters is about as long as a bus; the deepest place in the ocean lies 11 kilometers down"
+ },
+ "tasks": [
+  {
+   "id": "too-big-or-too-small",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "slip",
+    "groups": {
+     "big": "too big",
+     "small": "too small",
+     "right": "it stays right"
+    },
+    "items": [
+     {
+      "t": "The pencil starts at the 1. You read the number at its far end.",
+      "g": "big",
+      "e": {
+       "small": "mixes-too-big-and-too-small",
+       "right": "misses-the-slip"
+      }
+     },
+     {
+      "t": "The tape hangs down in the middle, over a flat table.",
+      "g": "big",
+      "e": {
+       "small": "mixes-too-big-and-too-small",
+       "right": "misses-the-slip"
+      }
+     },
+     {
+      "t": "The tape runs slantwise across the board, not straight along it.",
+      "g": "big",
+      "e": {
+       "small": "mixes-too-big-and-too-small",
+       "right": "misses-the-slip"
+      }
+     },
+     {
+      "t": "Moving the ruler on, you start a bit before your pencil mark.",
+      "g": "big",
+      "e": {
+       "small": "mixes-too-big-and-too-small",
+       "right": "misses-the-slip"
+      }
+     },
+     {
+      "t": "You read the first mark after the end, not the nearest one.",
+      "g": "big",
+      "e": {
+       "small": "mixes-too-big-and-too-small",
+       "right": "misses-the-slip"
+      }
+     },
+     {
+      "t": "You count the 0 mark as one, then every inch mark.",
+      "g": "big",
+      "e": {
+       "small": "mixes-too-big-and-too-small",
+       "right": "misses-the-slip"
+      }
+     },
+     {
+      "t": "You measure round the bump instead of straight past it.",
+      "g": "big",
+      "e": {
+       "small": "mixes-too-big-and-too-small",
+       "right": "misses-the-slip"
+      }
+     },
+     {
+      "t": "The ruler has a gap before the 0. You start at its edge.",
+      "g": "small",
+      "e": {
+       "big": "mixes-too-big-and-too-small",
+       "right": "misses-the-slip"
+      }
+     },
+     {
+      "t": "A bit of the pencil sticks out before the 0.",
+      "g": "small",
+      "e": {
+       "big": "mixes-too-big-and-too-small",
+       "right": "misses-the-slip"
+      }
+     },
+     {
+      "t": "Moving the ruler on, you leave a gap.",
+      "g": "small",
+      "e": {
+       "big": "mixes-too-big-and-too-small",
+       "right": "misses-the-slip"
+      }
+     },
+     {
+      "t": "You stop measuring just before the end.",
+      "g": "small",
+      "e": {
+       "big": "mixes-too-big-and-too-small",
+       "right": "misses-the-slip"
+      }
+     },
+     {
+      "t": "You count the inches, but forget one full ruler.",
+      "g": "small",
+      "e": {
+       "big": "mixes-too-big-and-too-small",
+       "right": "misses-the-slip"
+      }
+     },
+     {
+      "t": "The table is longer than the tape. You write down where the tape stops.",
+      "g": "small",
+      "e": {
+       "big": "mixes-too-big-and-too-small",
+       "right": "misses-the-slip"
+      }
+     },
+     {
+      "t": "You always take the mark before the end, never the nearer one.",
+      "g": "small",
+      "e": {
+       "big": "mixes-too-big-and-too-small",
+       "right": "misses-the-slip"
+      }
+     },
+     {
+      "t": "The pencil lies with its point at the 0.",
+      "g": "right",
+      "e": {
+       "big": "sees-a-slip-that-is-not-there",
+       "small": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "You measure from right to left, with the 0 at the right end.",
+      "g": "right",
+      "e": {
+       "big": "sees-a-slip-that-is-not-there",
+       "small": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "You use a tape measure instead of a ruler.",
+      "g": "right",
+      "e": {
+       "big": "sees-a-slip-that-is-not-there",
+       "small": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "Somebody else measures it, from 0, in the same unit.",
+      "g": "right",
+      "e": {
+       "big": "sees-a-slip-that-is-not-there",
+       "small": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "You measure it in the evening, not in the morning.",
+      "g": "right",
+      "e": {
+       "big": "sees-a-slip-that-is-not-there",
+       "small": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "The ruler lies above the pencil, not below it, close beside it.",
+      "g": "right",
+      "e": {
+       "big": "sees-a-slip-that-is-not-there",
+       "small": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "The ruler is much longer than the pencil.",
+      "g": "right",
+      "e": {
+       "big": "sees-a-slip-that-is-not-there",
+       "small": "sees-a-slip-that-is-not-there"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "centimeters-meters-kilometers",
+   "can": "unit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "unit",
+    "groups": {
+     "cm": "centimeters",
+     "m": "meters",
+     "km": "kilometers"
+    },
+    "items": [
+     {
+      "t": "A new pencil: about 19",
+      "g": "cm",
+      "e": {
+       "m": "mixes-up-the-units",
+       "km": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A dollar bill, long side: about 16",
+      "g": "cm",
+      "e": {
+       "m": "mixes-up-the-units",
+       "km": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A soda can, from bottom to top: about 12",
+      "g": "cm",
+      "e": {
+       "m": "mixes-up-the-units",
+       "km": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "Letter paper, long side: about 28",
+      "g": "cm",
+      "e": {
+       "m": "mixes-up-the-units",
+       "km": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A basketball hoop, from the floor: about 305",
+      "g": "cm",
+      "e": {
+       "m": "mixes-up-the-units",
+       "km": "mixes-up-the-units"
+      },
+      "w": "hoop"
+     },
+     {
+      "t": "A long school ruler: about 30",
+      "g": "cm",
+      "e": {
+       "m": "mixes-up-the-units",
+       "km": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A credit card, long side: about 9",
+      "g": "cm",
+      "e": {
+       "m": "mixes-up-the-units",
+       "km": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A football field, between the goal lines: about 90",
+      "g": "m",
+      "e": {
+       "cm": "mixes-up-the-units",
+       "km": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "An Olympic swimming pool, from end to end: 50",
+      "g": "m",
+      "e": {
+       "cm": "mixes-up-the-units",
+       "km": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A basketball hoop, from the floor: about 3",
+      "g": "m",
+      "e": {
+       "cm": "mixes-up-the-units",
+       "km": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "One lap on a running track: 400",
+      "g": "m",
+      "e": {
+       "cm": "mixes-up-the-units",
+       "km": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "Mount Everest, from sea level: about 8,850",
+      "g": "m",
+      "e": {
+       "cm": "mixes-up-the-units",
+       "km": "mixes-up-the-units"
+      },
+      "w": "peak"
+     },
+     {
+      "t": "One lane of a highway, across: almost 4",
+      "g": "m",
+      "e": {
+       "cm": "mixes-up-the-units",
+       "km": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A city bus, from front to back: about 12",
+      "g": "m",
+      "e": {
+       "cm": "mixes-up-the-units",
+       "km": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "Once around the Earth: about 40,000",
+      "g": "km",
+      "e": {
+       "cm": "mixes-up-the-units",
+       "m": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A marathon race: about 42",
+      "g": "km",
+      "e": {
+       "cm": "mixes-up-the-units",
+       "m": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "The deepest place in the ocean, straight down: about 11",
+      "g": "km",
+      "e": {
+       "cm": "mixes-up-the-units",
+       "m": "mixes-up-the-units"
+      },
+      "w": "deep"
+     },
+     {
+      "t": "A car on the highway in one hour: about 100",
+      "g": "km",
+      "e": {
+       "cm": "mixes-up-the-units",
+       "m": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "Mount Everest, from sea level: almost 9",
+      "g": "km",
+      "e": {
+       "cm": "mixes-up-the-units",
+       "m": "mixes-up-the-units"
+      },
+      "w": "peak"
+     },
+     {
+      "t": "Washington to New York by road: about 360",
+      "g": "km",
+      "e": {
+       "cm": "mixes-up-the-units",
+       "m": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A long day of hiking: about 20",
+      "g": "km",
+      "e": {
+       "cm": "mixes-up-the-units",
+       "m": "mixes-up-the-units"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "round-the-bend",
+   "can": "bend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "the rim of a cup or bowl, once around",
+      "s": "straight across the top"
+     },
+     {
+      "x": "the edge of a shoe sole, once around",
+      "s": "from heel to toe"
+     },
+     {
+      "x": "a big capital S that you draw on a sheet of paper, along the line",
+      "s": "straight from the top of the S to the bottom"
+     }
+    ]
+   },
+   "materials": "string that does not stretch | a ruler | what you need for this: {x}",
+   "setup": "measure cold, empty things on the table",
+   "ask": "ask: how can we find the length of this with a straight ruler: {x}? | wait for an idea before you show the string | child lays the string along it, marks where it ends, pulls it straight on the ruler, reads the number with the unit | then measure {s} | ask: how much longer is the bent way? | answer: your own numbers; the bent way is longer",
+   "watch": [
+    {
+     "see": "comes up with string, a strip of paper or rolling it along the ruler",
+     "means": "all three work",
+     "next": "ask: which one would you trust most? why?"
+    },
+    {
+     "see": "measures many short straight bits and adds them",
+     "means": "works too, and comes out a little too small",
+     "next": "ask: what happens if the bits get shorter?"
+    },
+    {
+     "see": "bends the ruler or guesses",
+     "means": "may think that only rulers measure",
+     "next": "ask: what is as bendy as this and can be made straight again?"
+    },
+    {
+     "see": "pulls the string tight across the bend, or leaves it loose",
+     "means": "the string must follow the line exactly",
+     "next": "hold it down with fingers every little way"
+    }
+   ],
+   "safety": "string never around a neck; put it away after | no glass with chips | string: choking and tangling risk for small children"
+  },
+  {
+   "id": "will-it-stand-there",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a bookcase or a chest of drawers",
+      "p": "another wall"
+     },
+     {
+      "t": "a table",
+      "p": "under a window"
+     },
+     {
+      "t": "a bed",
+      "p": "the other way round in the room"
+     }
+    ]
+   },
+   "materials": "tape measure | paper | pencil",
+   "setup": "nothing is moved | pick a real one in your home: {t}, and a place for it: {p}",
+   "ask": "say: could we put it there? find out without moving it | child decides what has to be measured, writes each number with its unit | child draws a small plan with the numbers on it | ask: does it fit? how much room is left? what did we forget: a door that opens, an outlet, a heater? | answer: your own numbers decide",
+   "watch": [
+    {
+     "see": "measures the thing and the place in the same unit and compares",
+     "means": "uses numbers in place of the things themselves",
+     "next": "ask: how much room is left on each side if it stands in the middle?"
+    },
+    {
+     "see": "measures one of the two only",
+     "means": "may think that one number is enough",
+     "next": "ask: what does it have to fit into?"
+    },
+    {
+     "see": "one in inches, one in centimeters",
+     "means": "two units cannot be compared by number",
+     "next": "ask: which unit shall we keep to?"
+    },
+    {
+     "see": "wants to push the furniture and try",
+     "means": "natural, but the plan is the point",
+     "next": "say: imagine it is far too heavy; what do the numbers say?"
+    }
+   ],
+   "safety": "child climbs on nothing and moves no furniture | let the metal tape run back slowly; its edge and end can cut or pinch | heater and outlets: look only"
+  },
+  {
+   "id": "no-ruler-can-do-this",
+   "can": "reach",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "how thick is one sheet of paper?",
+      "h": "measure a stack, such as 100 sheets of a book, that is 200 page numbers, in millimeters; divide by the number of sheets",
+      "a": "about a tenth of a millimeter for most paper"
+     },
+     {
+      "q": "how long is the way from your door to the nearest corner?",
+      "h": "count big steps, measure one step, multiply",
+      "a": "your own number; two tries should come close to each other"
+     },
+     {
+      "q": "how long is all the paper on a full roll of toilet paper?",
+      "h": "measure one sheet, multiply by the number of sheets on the pack",
+      "a": "your own number; the pack often says it too"
+     }
+    ]
+   },
+   "materials": "ruler and tape measure | paper and pencil | what you need to find out: {q}",
+   "setup": "you ask, then you wait; do not tell the way",
+   "ask": "ask: {q} | say: the ruler alone cannot do it; what could we do? | child plans, measures, works it out; a calculator is fine | ask: how sure are you? how could we check? | one way: {h} | answer: {a}",
+   "watch": [
+    {
+     "see": "measures many and divides, or one and multiplies",
+     "means": "uses a number that can be measured to get one that cannot",
+     "next": "ask: what else could you find out in this way?"
+    },
+    {
+     "see": "tries it with the ruler and gives up",
+     "means": "a good start: now it is clear why another way is needed",
+     "next": "ask: what if we took a lot of them, or only a small part?"
+    },
+    {
+     "see": "multiplies when it should divide, or the other way round",
+     "means": "the plan is right, the last step slips",
+     "next": "ask: should the answer be larger or smaller than what we measured?"
+    },
+    {
+     "see": "wants an exact answer",
+     "means": "this can only be about right",
+     "next": "ask: what makes our number a bit too large or too small?"
+    }
+   ],
+   "safety": "outdoors: a grown-up comes along; stay on the sidewalk"
+  }
+ ],
+ "left_out": {
+  "reading a ruler, a ruler with its front covered": "measuring-length-with-ruler",
+  "a thing longer than the ruler": "measuring-length-with-ruler-2nd-grade",
+  "feet and meters, first steps": "measuring-in-feet-and-meters",
+  "working out how many inches or centimeters": "the topics on changing units"
+ },
+ "sources": [
+  "https://www.nist.gov/pml/owm/metric-si/everyday-estimation",
+  "https://files.eric.ed.gov/fulltext/EJ1093323.pdf",
+  "https://archive.org/download/ERIC_EJ747865/ERIC_EJ747865.pdf",
+  "https://www.aljazeera.com/news/2020/12/8/mt-everest-nepal-china-announce-revised-height-at-8848-metres",
+  "https://worldathletics.org/disciplines/road-running/marathon",
+  "https://en.wikipedia.org/wiki/All-weather_running_track",
+  "https://www.dimensions.com/element/city-transit-buses"
+ ]
+}

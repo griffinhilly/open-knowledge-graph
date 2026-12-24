@@ -1,0 +1,446 @@
+{
+ "topic": "simple-breakfast-food-preparation",
+ "understand": {
+  "simple": "a good breakfast can take five minutes and no stove",
+  "mix": "something that fills, something fresh, something to drink; any food may be breakfast",
+  "signs": "color, smell and thickness say when it is ready",
+  "when": "many children think a bit better after breakfast in tests; people differ in when they get hungry",
+  "who": "spreading, mixing, pouring cold things: a child; toaster, microwave and stove are a grown-up's job"
+ },
+ "can": {
+  "sense": {
+   "claim": "transfer",
+   "does": "picks the sensible step in a breakfast scene"
+  },
+  "toast": {
+   "claim": "produce",
+   "does": "picks the toaster setting from a cook's notes"
+  },
+  "oats": {
+   "claim": "produce",
+   "does": "makes cold oats to a chosen thickness"
+  },
+  "eggs": {
+   "claim": "produce",
+   "does": "puts the orders for cooking eggs in the right order and gives the reasons"
+  },
+  "limit": {
+   "claim": "transfer",
+   "does": "makes a breakfast under a limit"
+  },
+  "ready": {
+   "claim": "produce",
+   "does": "sets things out the night before and sees what it changes"
+  }
+ },
+ "errors": {
+  "forgets-the-current": {
+   "looks": "uses metal, or tries again, with the plug in",
+   "suggests": "may see only the bread",
+   "next": "say: a grown-up pulls the plug first, every time"
+  },
+  "goes-by-habit": {
+   "looks": "picks what is usual, not what fits the scene",
+   "suggests": "may not have pictured it, or may be guessing",
+   "next": "ask: what would you see happening?"
+  },
+  "looks-cool-is-cool": {
+   "looks": "trusts the look of a hot bowl",
+   "suggests": "microwave food shows little steam",
+   "next": "say: treat it like a pan"
+  },
+  "risks-raw-food": {
+   "looks": "keeps or serves food that can carry germs",
+   "suggests": "may trust smell or habit",
+   "next": "ask: how long was it warm? is it cooked through?"
+  },
+  "mixes-up-the-baby-rule": {
+   "looks": "leaves out something harmless",
+   "suggests": "may not know the honey rule",
+   "next": "say: no honey before the first birthday, not even baked in"
+  },
+  "one-right-breakfast": {
+   "looks": "thinks breakfast must be big, or must be now",
+   "suggests": "has heard it often",
+   "next": "ask: when does Tim get hungry?"
+  }
+ },
+ "lines": {
+  "morning.stuck": "what first?",
+  "morning.stuck.why": "a metal fork in a plugged-in toaster can give a deadly shock | then the toaster cools before anyone takes the bread out",
+  "morning.overflow": "what is likely?",
+  "morning.overflow.why": "oats foam up while they cook, so they need a bowl twice as high",
+  "morning.hotbowl": "how does it come out safely?",
+  "morning.hotbowl.why": "the bowl can be as hot as a pan, and thick oatmeal can still spit",
+  "morning.egg": "what now?",
+  "morning.egg.why": "eggs are cooked until nothing is runny, because raw egg can carry germs",
+  "morning.baby": "what stays out of the baby's bowl?",
+  "morning.baby.why": "honey can hold germs that make a baby under one year very ill; this counts for cooked food too",
+  "morning.milk": "what now?",
+  "morning.milk.why": "milk needs the cold; after a night outside it can make you ill, even when it smells fine",
+  "morning.must": "what could he do?",
+  "morning.must.why": "some people like to eat later; food in the bag is ready when hunger comes, and coffee is not for children",
+  "morning.cook": "which breakfast works?",
+  "morning.cook.why": "nothing in it has to be cooked",
+  "morning.juice": "where does it go?",
+  "morning.juice.why": "once it is cut, germs can grow on it; into the cold within 2 hours"
+ },
+ "tasks": [
+  {
+   "id": "breakfast-sense",
+   "can": "sense",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "morning",
+    "items": [
+     {
+      "id": "stuck",
+      "show": "A slice of bread is stuck in the toaster.",
+      "a": "A grown-up pulls the plug",
+      "no": {
+       "Fish it out with a fork": "forgets-the-current",
+       "Push the lever down once more": "forgets-the-current"
+      }
+     },
+     {
+      "id": "overflow",
+      "show": "Oats and water fill a small bowl to the rim. A grown-up puts it into the microwave.",
+      "a": "The oats boil over the rim",
+      "no": {
+       "It cooks very fast": "goes-by-habit",
+       "It cooks better than in a big bowl": "goes-by-habit"
+      }
+     },
+     {
+      "id": "hotbowl",
+      "show": "The microwave has stopped. The oatmeal looks calm.",
+      "a": "A grown-up lifts it with dry mitts",
+      "no": {
+       "With bare fingertips": "looks-cool-is-cool",
+       "With a damp towel, right away": "looks-cool-is-cool"
+      }
+     },
+     {
+      "id": "egg",
+      "show": "The scrambled eggs are still shiny and runny in places.",
+      "a": "A grown-up cooks them a little more",
+      "no": {
+       "Serve them now": "risks-raw-food",
+       "Put them in the refrigerator to set": "risks-raw-food"
+      }
+     },
+     {
+      "id": "baby",
+      "show": "A grown-up makes oatmeal for everyone, also for a baby of ten months.",
+      "a": "Honey",
+      "no": {
+       "Mashed ripe banana": "mixes-up-the-baby-rule",
+       "A little more water": "mixes-up-the-baby-rule"
+      }
+     },
+     {
+      "id": "milk",
+      "show": "The milk stood out all night.",
+      "a": "Throw it away",
+      "no": {
+       "Use it, but only for cooking": "risks-raw-food",
+       "Smell it and taste a drop": "risks-raw-food"
+      }
+     },
+     {
+      "id": "must",
+      "show": "Tim is never hungry before school.",
+      "a": "Take something along for later",
+      "no": {
+       "Force down a bowl": "one-right-breakfast",
+       "Drink coffee to wake up": "one-right-breakfast"
+      }
+     },
+     {
+      "id": "cook",
+      "show": "There is no stove today.",
+      "a": "Yogurt, oats and fruit",
+      "no": {
+       "Pancakes": "goes-by-habit",
+       "Boiled eggs, soft or hard, with salt": "goes-by-habit"
+      }
+     },
+     {
+      "id": "juice",
+      "show": "A grown-up cut a melon for breakfast. Half is left.",
+      "a": "Covered, in the refrigerator",
+      "no": {
+       "On the counter, with the cut side down": "risks-raw-food",
+       "Back in the fruit bowl": "risks-raw-food"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "your-toast-number",
+   "can": "toast",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "bread": "soft white bread",
+      "tip": "browns fast",
+      "notes": "2: still pale. 3: golden and crisp. 4: black at the edges",
+      "best": "3"
+     },
+     {
+      "bread": "dark whole-grain bread",
+      "tip": "is brown before it is toasted, so the cook went by smell and by crunch",
+      "notes": "3: warm but soft. 4: crisp. 5: smells burnt",
+      "best": "4"
+     },
+     {
+      "bread": "bread from the freezer",
+      "tip": "needs longer",
+      "notes": "3: cold in the middle. 4: warm but soft. 5: golden and crisp",
+      "best": "5"
+     }
+    ]
+   },
+   "materials": "Paper and a pencil.",
+   "setup": "A cook made toast three times and wrote notes, one number on the dial at a time. The bread was {bread}. It {tip}. Write the notes down: {notes}.",
+   "ask": "Ask, \"Which number would you tell this cook to use for crisp toast that is not burnt? Why?\" The answer from the notes: {best}. Then ask, \"Why did the cook change the number by one step and not by three? Would it be the same number for other bread?\"",
+   "watch": [
+    {
+     "see": "Reads all three notes before choosing.",
+     "means": "Your child may see that a cook finds the number by testing.",
+     "next": "Ask, \"Which test would you do next?\""
+    },
+    {
+     "see": "Picks a number whose note says burnt or black.",
+     "means": "Your child may think more heat is better.",
+     "next": "Ask, \"What does the note for that number say?\""
+    },
+    {
+     "see": "Says it is the same number for every bread.",
+     "means": "That is a common idea.",
+     "next": "Read the notes on another bread and compare."
+    }
+   ],
+   "safety": "This is paper only. A grown-up works the toaster."
+  },
+  {
+   "id": "oatmeal-as-you-like-it",
+   "can": "oats",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "style": "thick and creamy",
+      "water": "as much milk as oats"
+     },
+     {
+      "style": "a little thinner",
+      "water": "one and a half times as much milk as oats"
+     },
+     {
+      "style": "thin enough to pour slowly",
+      "water": "twice as much milk as oats"
+     }
+    ]
+   },
+   "materials": "Half a cup of rolled oats (about 45 g), a measuring cup, cold milk or a soy drink, a spoon, and a plastic box with a lid.",
+   "setup": "The goal is oats that are {style}. For a first try, use {water}. Nothing is heated. Stir, close the box and leave it in the refrigerator overnight.",
+   "ask": "Ask, \"What does it look like now? What will it be like tomorrow?\" In the morning stir and look. Ask, \"What changed? Is it {style}? If not, what do you add or do?\"",
+   "watch": [
+    {
+     "see": "Waits until morning before adding more oats.",
+     "means": "Your child may know that oats go on soaking up milk.",
+     "next": "Ask, \"What would it be like after ten minutes only?\""
+    },
+    {
+     "see": "Adds a lot of milk at once.",
+     "means": "Your child wants it thinner in one go.",
+     "next": "Say, \"A spoonful, stir, look.\""
+    },
+    {
+     "see": "Likes it quite different from the goal.",
+     "means": "Taste is free.",
+     "next": "Say, \"Write down your own number.\""
+    }
+   ],
+   "safety": "Wash hands first. The box stays in the refrigerator until you eat, because milk needs the cold. No honey for a baby under 1 year. Check allergies: milk, nuts, soy, and oats may contain wheat. Whole nuts and dried fruit are choking foods for a child under 4."
+  },
+  {
+   "id": "soft-heat-eggs",
+   "can": "eggs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "extra": "a pinch of salt",
+      "when": "into the bowl, before the eggs are beaten"
+     },
+     {
+      "extra": "a spoon of grated cheese",
+      "when": "at the end, when the eggs are nearly set"
+     },
+     {
+      "extra": "a handful of washed spinach",
+      "when": "into the pan first, because it gives off water that has to dry off"
+     }
+    ]
+   },
+   "materials": "Seven slips of paper and a pencil.",
+   "setup": "Write one order on each slip: Crack the eggs into a bowl. Wash your hands with soap. Beat the eggs. Set the burner to medium-low. Push slowly from the edge to the middle. Take the pan off when nothing is runny or shiny. Turn the burner off. Mix the slips. The cook is a grown-up in a story.",
+   "ask": "Say, \"The cook dropped the slips. Put them in order.\" The order above is one that works. Then say, \"The cook also has {extra}. Where does it go in?\" The answer: {when}. Ask, \"Why must nothing be runny? How do the eggs stay soft all the same?\" Raw egg can carry germs, and low heat and more time keep them soft.",
+   "watch": [
+    {
+     "see": "Puts hand washing right after the eggs are cracked.",
+     "means": "Your child may know that raw egg can carry germs.",
+     "next": "Ask, \"What else has touched raw egg?\""
+    },
+    {
+     "see": "Lets the cook stop while the eggs are runny.",
+     "means": "Many people like them like that.",
+     "next": "Say, \"With raw parts they can make people ill.\""
+    },
+    {
+     "see": "Forgets to have the burner turned off.",
+     "means": "The food looks like the end of the job.",
+     "next": "Ask, \"What is still hot when the eggs are on the plate?\""
+    }
+   ],
+   "safety": "This is paper only. A grown-up handles raw eggs and the stove."
+  },
+  {
+   "id": "breakfast-with-a-limit",
+   "can": "limit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "limit": "no stove, no toaster, no microwave",
+      "idea": "yogurt, oats and a banana"
+     },
+     {
+      "limit": "only five minutes and one bowl",
+      "idea": "cereal, milk and berries"
+     },
+     {
+      "limit": "no milk and no egg for the guest",
+      "idea": "bread with mashed banana, an orange; read the label on the bread"
+     },
+     {
+      "limit": "it is eaten two hours later, at school or at work",
+      "idea": "a roll, a banana, a closed drink; with cheese or yogurt it needs a cold pack"
+     }
+    ]
+   },
+   "materials": "what is in the kitchen now | a clock",
+   "setup": "a grown-up is beside the cook and stays | the limit today: {limit}",
+   "ask": "say: make a breakfast with no heat that keeps to the limit | something that fills, something fresh | one idea: {idea} | supper food is allowed too | how do you know that it keeps to the limit?",
+   "watch": [
+    {
+     "see": "uses leftovers from yesterday",
+     "means": "may be free of the idea of breakfast food",
+     "next": "ask: was it in the cold in time?"
+    },
+    {
+     "see": "says it is not a real breakfast",
+     "means": "customs differ",
+     "next": "say: many people eat soup, rice or fish in the morning"
+    },
+    {
+     "see": "leaves out the fresh part",
+     "means": "perhaps there is none",
+     "next": "ask: frozen or canned fruit?"
+    }
+   ],
+   "safety": "a made-up guest; for a real allergy ask the person | cutting: a table knife with no teeth for soft things; a grown-up cuts anything firm | small children eat sitting down, never while walking: they can choke | berries for a child under 4: cut into small pieces | no remarks on how much anybody eats"
+  },
+  {
+   "id": "ready-the-night-before",
+   "can": "ready",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "set": "bowl, spoon and the box of cereal on the table; milk stays in the refrigerator"
+     },
+     {
+      "set": "bread in its bag, plate and table knife on the table; butter stays in the refrigerator"
+     },
+     {
+      "set": "oats measured into the bowl, spoon beside it; yogurt stays in the refrigerator"
+     }
+    ]
+   },
+   "materials": "what you need for a breakfast with no heat | paper and a clock",
+   "setup": "in the evening the cook sets out: {set} | on another day nothing is set out",
+   "ask": "ask: what may stand out all night, and what may not? why? | in the morning note how many minutes it takes | on the other day note it again | what changed? is it worth it for you?",
+   "watch": [
+    {
+     "see": "keeps milk, yogurt and cut fruit in the cold",
+     "means": "may know what needs it",
+     "next": "ask: what else could be done in the evening?"
+    },
+    {
+     "see": "no difference in minutes",
+     "means": "also a result",
+     "next": "ask: was it easier, even if not faster?"
+    },
+    {
+     "see": "forgets to set it out",
+     "means": "evenings are full",
+     "next": "ask: what could remind you?"
+    }
+   ],
+   "safety": "nothing that needs the cold stands out overnight: milk, yogurt, eggs, meat, cut fruit"
+  }
+ ],
+ "left_out": {
+  "eating more or less": "nobody is told how hungry to be",
+  "proof that breakfast makes better grades": "the studies do not agree on that"
+ },
+ "sources": [
+  "https://eprints.whiterose.ac.uk/id/eprint/100495/",
+  "https://www.cdc.gov/diabetes/diabetes-testing/index.html",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
+  "https://www.cdc.gov/botulism/prevention/index.html",
+  "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx",
+  "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+  "https://hgic.clemson.edu/factsheet/kids-in-the-kitchen/",
+  "https://www.nhs.uk/conditions/burns-and-scalds/treatment/",
+  "https://www.uaex.uada.edu/life-skills-wellness/at-home-with-uaex/posts/food/overnight_oats.aspx (opened: half a cup of oats, half a cup of milk, in the refrigerator overnight)",
+  "https://www.tastingtable.com/1412339/how-much-milk-overnight-oats/ (opened: start with equal parts, more milk makes it runnier)",
+  "cold oats with 1.5 or 2 times as much milk: a first try, no page opened",
+  "from memory: no metal in a plugged-in toaster; oats foam in the microwave"
+ ]
+}

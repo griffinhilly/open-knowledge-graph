@@ -1,0 +1,161 @@
+{
+ "title": "Helping verbs",
+ "intro": "Your child is learning that a main verb can have helping verbs, and that they work together.",
+ "errors": {
+  "main-verb-only": {
+   "means": "Your child has found what is done. The helpers belong to it too.",
+   "next": "Ask, \"When? Is it done? Which words tell?\""
+  },
+  "helpers-only": {
+   "means": "Your child may be stopping at the small words.",
+   "next": "Ask, for example, \"Has been what?\""
+  },
+  "leaves-a-helper-out": {
+   "means": "The first helper stands farther away or looks small.",
+   "next": "Read it without that word and ask, \"Does it still work?\""
+  },
+  "takes-other-words-in": {
+   "means": "The word stands between the verbs or next to them.",
+   "next": "Ask of each word, \"Is it a verb?\""
+  },
+  "describing-word-as-verb": {
+   "means": "The word comes from a verb, but here it tells which one.",
+   "next": "Ask, for example, \"What happened to the chair in this sentence?\""
+  },
+  "always-a-helper": {
+   "means": "Your child may know has from a list of helpers.",
+   "next": "Ask, \"Which verb does it help?\""
+  },
+  "never-a-helper": {
+   "means": "Your child may not have seen the second verb.",
+   "next": "Read on and ask, \"Is there another verb?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or may be going by the word alone.",
+   "next": "Read the whole sentence aloud and ask what the word does there."
+  }
+ },
+ "tasks": {
+  "all-the-verbs": {
+   "title": "All the verbs",
+   "about": "This checks whether your child can find all the verbs that work together."
+  },
+  "helper-or-only-verb": {
+   "title": "Helper or only verb?",
+   "about": "This checks whether your child can tell a helper from an only verb."
+  },
+  "the-plate-tells-the-time": {
+   "title": "Draw the moment",
+   "materials": "Paper and pencils.",
+   "setup": "Write these three lines, one under the other: \"{a}\" \"{b}\" \"{c}\"",
+   "say": "Say, \"Draw {thing} for each line. How does it look at that moment?\" A fair drawing: {ans}. Ask, \"Which small word told you?\" Then you draw one and your child writes the line for it.",
+   "watch": [
+    {
+     "see": "Draws three different moments and points to the helper.",
+     "means": "Your child may see that helpers carry the time.",
+     "next": "Ask, \"And if {thing} might be ... what then?\""
+    },
+    {
+     "see": "Draws the same picture each time.",
+     "means": "Your child may be looking only at the main verb.",
+     "next": "Cover the main verb and ask, \"What do is, has and will tell?\""
+    },
+    {
+     "see": "Mixes up is and has.",
+     "means": "They look small and alike.",
+     "next": "Act it out: going on now, or done."
+    },
+    {
+     "see": "Leaves the helper out when talking, as in \"he eating\".",
+     "means": "Some ways of speaking English do that, by a rule of their own.",
+     "next": "Draw first, then say how school writing puts it."
+    }
+   ]
+  },
+  "how-sure-are-you": {
+   "title": "How sure are you?",
+   "materials": "Paper, a pencil and six slips.",
+   "setup": "Write on the slips: will, might, can, should, must, cannot.",
+   "say": "Say, \"Picture this: {scene}. Make a sentence about it with each slip that fits.\" Then say, \"Lay them in a row from least sure to most sure, or from free to choose to no choice.\" Ask, \"Which one would you use if you had seen it yourself?\" For example: \"{ex}.\"",
+   "watch": [
+    {
+     "see": "Says how two of them differ.",
+     "means": "Your child may feel what the helper adds.",
+     "next": "Look at a weather report and ask which helpers are there."
+    },
+    {
+     "see": "Puts might and can together.",
+     "means": "They are close: can says it is possible at all, and might says perhaps this time.",
+     "next": "Ask for a sentence with each."
+    },
+    {
+     "see": "Says \"might could\" or \"used to could\".",
+     "means": "This is said in parts of the American South. School writing takes one of them.",
+     "next": "Say so. Both have a place."
+    },
+    {
+     "see": "Lays them in another order than you would.",
+     "means": "Must can mean no choice, or I am nearly sure.",
+     "next": "Ask what the sentence means."
+    }
+   ]
+  },
+  "make-it-a-question": {
+   "title": "Make it a question",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this sentence: {s}",
+   "say": "Say, \"Turn it into a question that one can answer with yes or no. Then turn it into a sentence with not.\" The answer: \"{q}\" and \"{n}.\" Ask, \"Which word went to the front? Was the word \"{h}\" there before, or did it come in to help?\"",
+   "watch": [
+    {
+     "see": "Moves the helper to the front.",
+     "means": "Your child may have a test that finds the helper.",
+     "next": "Try \"She has a kite.\" People ask that in two ways."
+    },
+    {
+     "see": "Puts do in front and changes the verb back.",
+     "means": "Your child does what speakers of English do without thinking.",
+     "next": "Ask, \"Why do and not another word?\""
+    },
+    {
+     "see": "Says \"Plays she chess?\"",
+     "means": "Many languages ask that way, and English once did.",
+     "next": "Say it with does and go on."
+    },
+    {
+     "see": "Only lifts the voice, as in \"They play chess?\"",
+     "means": "That is a real way to ask when talking.",
+     "next": "Ask how to write it for school."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "all.wait": "Which words are the verbs that work together? Tap one. Then tap the check mark.",
+  "all.stay": "Which words are the verbs that work together? Tap one. Then tap the check mark.",
+  "all.call": "Which words are the verbs that work together? Tap one. Then tap the check mark.",
+  "all.lock": "Which words are the verbs that work together? Tap one. Then tap the check mark.",
+  "all.sleep": "Which words are the verbs that work together? Tap one. Then tap the check mark.",
+  "all.lunch": "Which words are the verbs that work together? Tap one. Then tap the check mark.",
+  "all.walk": "Which words are the verbs that work together? Tap one. Then tap the check mark.",
+  "all.eat": "Which words are the verbs that work together? Tap one. Then tap the check mark.",
+  "all.kite": "Which word or words are the verb? Tap one. Then tap the check mark.",
+  "all.home": "Which word or words are the verb? Tap one. Then tap the check mark.",
+  "all.fell": "Which word or words are the verb? Tap one. Then tap the check mark.",
+  "all.broke": "Which word or words are the verb? Tap one. Then tap the check mark.",
+  "all.wait.why": "Waiting is the main verb. Has and been help it.",
+  "all.stay.why": "Will helps stay. Not stands in between and is no verb. Hot tells about the soup.",
+  "all.call.why": "Did helps call. In a question, the name stands in between.",
+  "all.lock.why": "Should helps lock. Always tells how often.",
+  "all.fell.why": "Broken tells which chair. The chair fell.",
+  "all.broke.why": "Here somebody broke it. Was helps broken.",
+  "all.sleep.why": "Sleeping is the main verb. Three helpers stand before it.",
+  "all.lunch.why": "Are helps having. Lunch is what we have.",
+  "all.kite.why": "Has is the only verb here. It helps nobody.",
+  "all.walk.why": "Can helps walk. The baby stands in between, because it is a question.",
+  "all.eat.why": "Have helps eaten. Already tells about the time.",
+  "all.home.why": "Do is the only verb here. Homework is a noun.",
+  "help": "What does the verb in capitals do in this sentence? Tap one. Then tap the check mark.",
+  "help.h": "Another verb belongs with it. The two work together, and this one is the helper.",
+  "help.o": "No other verb works with it. It does the whole job itself."
+ }
+}

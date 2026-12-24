@@ -24,42 +24,55 @@ status: validated
 # Vertebrates vs. Invertebrates
 
 ## Core Idea
-Animals are divided into two major groups based on whether they have a backbone (vertebral column). Vertebrates — including fish, amphibians, reptiles, birds, and mammals — have an internal skeleton with a backbone that protects the spinal cord. Invertebrates — including insects, spiders, worms, jellyfish, and snails — do not have a backbone. About 97% of all animal species are invertebrates, making them the overwhelming majority. Despite being the minority, vertebrates include many of the largest and most familiar animals.
+You can sort animals into two groups with one question: does it have a backbone? A backbone is a row of small pieces down the back, inside the body. Animals with a backbone are called vertebrates. Fish, frogs, snakes, birds and cats are vertebrates. Animals without one are called invertebrates. Insects, spiders, snails, worms and jellyfish are invertebrates. About 97 of every 100 known kinds of animals have no backbone. You may notice the others more, because many of them are large.
 
 ## How It's Best Learned
-Start by having students sort animal picture cards into "has a backbone" and "does not have a backbone" groups. Then introduce the five classes of vertebrates (fish, amphibians, reptiles, birds, mammals) with examples and key traits. For invertebrates, show the incredible diversity: insects, arachnids, crustaceans, mollusks, worms, jellyfish, starfish. The "97% stat" is eye-opening — most students assume most animals are vertebrates because those are the most visible. Use a pie chart to show the actual proportions.
+1. Feel the row of small bumps on the back of your own neck. That is part of your backbone.
+2. Make a model. Cut paper straws into many short pieces and thread them on a string. It bends and still pushes back, like a snake. String never round a neck; put it away after. Short pieces of straw: choking risk for a child under 3 or one who mouths things. Nobody presses on anybody's back or neck.
+3. Sort. Backbone: snake, eel, seahorse, turtle, shark, ray, frog, bird, bat. None: octopus, squid, crab, lobster, beetle, snail, spider, jellyfish, starfish, earthworm.
+4. Check the hard ones. A crab's cover is outside. A turtle's shell is grown together with its backbone. A shark's backbone is cartilage.
+5. Write down the first ten animals that come to your mind and count. Most have a backbone. Yet of all known kinds, more than nine in ten have none. Why the difference?
+
+If you are stuck, ask: is there a skull, and a row of bones behind it?
 
 ## Common Misconceptions
-- Thinking all invertebrates are small — giant squid can be over 40 feet long, and some jellyfish have tentacles over 100 feet.
+- Thinking all invertebrates are small. A giant squid can grow much longer than a car, and a lion's mane jellyfish can have tentacles of about 100 feet.
+- Taking a hard cover for a backbone. Crabs, beetles and snails are hard outside but have no bones. A turtle has both a shell and a backbone.
 - Believing invertebrates are less "advanced" — invertebrates include incredibly complex organisms like octopuses, which are among the most intelligent animals.
 - Thinking snakes are invertebrates because they are flexible — snakes have a backbone with many vertebrae, which is why they are so flexible.
 
 ## Questions
 
 ```yaml
-- question: "Approximately what percentage of all animal species are invertebrates?"
+- question: "Think of 100 kinds of animals, chosen by lot from all known kinds. About how many have no backbone?"
   type: multiple-choice
-  options: ["About 25%", "About 50%", "About 75%", "About 97%"]
+  options: ["About 25", "About 50", "About 75", "About 97"]
   answer: 3
-  explanation: "About 97% of all known animal species are invertebrates. Insects alone account for a huge proportion — there are more species of beetles than there are species of all vertebrates combined. Vertebrates (fish, amphibians, reptiles, birds, mammals) make up only about 3% of animal species, though they tend to be the most visible and familiar."
+  explanation: "About 97 have none, and most are insects. There are more kinds of beetles than kinds of fish, frogs, reptiles, birds and mammals together. We notice animals with a backbone more, since many are large."
 
 - question: "Snakes are invertebrates because they do not have legs."
   type: true-false
   answer: false
-  explanation: "Having legs is not the defining characteristic of a vertebrate — having a backbone is. Snakes have a backbone (spine) with many vertebrae, making them vertebrates. In fact, snakes are so flexible precisely because they have many vertebrae (up to 400 in some species), each connected by flexible joints."
+  explanation: "Having legs is not the defining characteristic of a vertebrate — having a backbone is. Snakes have a backbone with very many small bones, making them vertebrates. There are several hundred in some kinds, each joined to the next, so they can bend very well."
 
-- question: "Name the five main classes of vertebrates and give one example of each."
+- question: "Name the five groups of animals with a backbone, with one example of each."
   type: short-answer
-  answer: "Fish (salmon), Amphibians (frog), Reptiles (lizard), Birds (eagle), Mammals (dog). Each class is defined by specific characteristics like body temperature regulation, body covering, and how they reproduce."
-  explanation: "These five classes represent the major divisions within vertebrates. Fish breathe with gills and live in water. Amphibians live in water and on land. Reptiles have scaly skin and lay hard-shelled eggs. Birds have feathers and most can fly. Mammals have hair or fur and feed young with milk."
+  answer: "Fish (salmon), amphibians (frog), reptiles (lizard), birds (eagle) and mammals (dog)."
+  explanation: "Fish have gills all their life, and most have fins. Amphibians have damp skin, and most hatch in water. Reptiles have dry skin with scales. Most lay eggs, and some give birth. Birds have feathers. Mammals have hair and feed their young with milk."
 ```
 
 ## Explainer
 
-If you were asked to name ten animals, you would probably list creatures like dogs, cats, eagles, frogs, and sharks — all vertebrates. But if you could see every animal species on Earth at once, vertebrates would be a tiny sliver. About 97% of all animal species are invertebrates: insects, spiders, crabs, worms, snails, jellyfish, starfish, and many more. The animal kingdom is overwhelmingly an invertebrate kingdom.
+The small pieces of a backbone are called vertebrae. The backbone holds the body up and protects the thick nerve that runs from the brain. In most animals that have one, it is made of bone. In sharks and rays it is cartilage, the bendy stuff in your ears. Many small pieces with joints can bend. Some snakes have several hundred.
 
-The dividing line between the two groups is simple: vertebrates have a backbone (a column of bones called vertebrae that runs down the center of the back), and invertebrates do not. The backbone is part of an internal skeleton called an endoskeleton, which supports the body from the inside and protects the spinal cord — the main nerve highway between the brain and the rest of the body. Vertebrates are divided into five classes: fish (gills, scales, live in water), amphibians (moist skin, live in water and on land), reptiles (dry scales, lay eggs on land), birds (feathers, most fly, warm-blooded), and mammals (hair or fur, produce milk, warm-blooded).
+Five groups have a backbone. Fish have gills all their life, and most have fins. Amphibians, such as frogs and salamanders, have damp, bare skin, and most hatch in water. Reptiles, such as snakes, lizards and turtles, have dry skin with scales. Most lay eggs, and some give birth. Birds have feathers. Mammals have hair and make milk for their young.
 
-Invertebrates are far more diverse. Insects alone make up more species than all vertebrates combined — there are over a million known insect species. Other major invertebrate groups include arachnids (spiders, scorpions), crustaceans (crabs, lobsters), mollusks (snails, clams, octopuses), annelids (earthworms, leeches), cnidarians (jellyfish, corals), and echinoderms (starfish, sea urchins). Some invertebrates, like arthropods (insects, spiders, crustaceans), have an exoskeleton — a hard outer covering that provides support and protection. Others, like jellyfish and worms, have no skeleton at all.
+Beetles alone have more kinds than all the animals with a backbone together. Here are marks to look for in animals without one. Insects have six legs and three body parts. Spiders and scorpions have eight legs and no feelers. Crabs and shrimps have two pairs of feelers, and most live in water. Snails and squids have a soft body, often a shell, and no legs with joints. Jellyfish and corals have stinging cells and one opening for food. Starfish and sea urchins have spiny skin, and many have five arms. Earthworms are long and soft, with no legs.
 
-It is tempting to think of invertebrates as "simpler" or "less important" than vertebrates, but that would be a mistake. Insects pollinate most of the world's flowering plants, including many crops that humans depend on for food. Earthworms aerate and enrich soil. Coral reefs — built by tiny invertebrate coral polyps — support some of the most biodiverse ecosystems on Earth. Octopuses can solve puzzles, use tools, and escape from sealed containers. The invertebrate world is vast, diverse, and essential to life on this planet.
+What holds them up without bones? Crabs and insects have a hard cover outside, and they shed it to grow. Water holds up a jellyfish. An earthworm is filled with fluid. An octopus has no bones and can slip through a narrow gap.
+
+A hard cover is not a backbone. A turtle has both. Its shell is grown together with its backbone and ribs, so it cannot leave it.
+
+These animals matter. Insects carry pollen for very many plants, earthworms loosen soil, and coral polyps build reefs.
+
+Try this: a seahorse and a lobster both look armored. Which one has a backbone? The seahorse does, because it is a fish.

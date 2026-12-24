@@ -26,10 +26,24 @@ status: validated
 Your body has many parts that all work together. Your head, arms, legs, and trunk (the middle part of your body) each have an important job to do.
 
 ## How It's Best Learned
-Have children point to and name body parts on themselves and on a partner. Sing songs like "Head, Shoulders, Knees, and Toes." Use a mirror so children can see and touch each body part as they name it.
+Work outward in this order: face, hands, feet and tummy first; then big parts such as arms, legs and back; then joints such as knee, elbow, wrist and ankle. Inside parts are another topic. Bath time and getting dressed are good moments.
+
+1. Ask your child to touch their own nose, then foot, one part at a time. Keep your hands still and do not look at the part.
+2. Point to your own part and ask what it is called. Your family's own word, in any language, is fine.
+3. Find the same part on a doll or another person, then in a picture. A flat picture is harder.
+4. Ask them to bring two parts together, such as elbow to knee.
+5. Talk about jobs. Carry a cushion without using hands. Which part did the work?
+
+If your child touches a nearby part, touch both and name both: 'This is the knee, this is the foot.' If they are copying you, hide your hands and ask again later.
+
+Leave out any part your child does not have or use. Bodies differ.
 
 ## Common Misconceptions
-Young children may confuse the names of body parts that are close together (like wrist and ankle). Some children think the trunk is only the tummy and forget about the back and chest.
+- Your child touches a nearby part, such as the chin for the cheek. Touch and name both.
+- Your child mixes up matching joints, elbow and knee or wrist and ankle. They do the same kind of job in arm and leg. Bend each and name it.
+- Your child says 'arm' for elbow. That is true but not exact. Say, 'Yes, and this bendy bit is the elbow.'
+- Your child thinks the trunk is only the tummy. Pat the chest, tummy and back while saying 'trunk'.
+- Your child knows a part on their own body but not on a picture. This is usual; try a doll or a person first.
 
 ## Questions
 
@@ -47,7 +61,7 @@ Young children may confuse the names of body parts that are close together (like
 - question: "Your arms and legs are connected to your trunk."
   type: true-false
   answer: true
-  explanation: "Your trunk is the center of your body. Your arms attach at the shoulders and your legs attach at the hips — both are parts of the trunk. The trunk is like the main part that holds everything together."
+  explanation: "Your trunk is the middle part of your body. Your arms join it at the shoulders, and your legs join it at the hips."
 
 - question: "Name three parts of your body and tell what each one helps you do."
   type: short-answer

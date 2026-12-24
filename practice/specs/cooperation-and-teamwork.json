@@ -1,0 +1,420 @@
+{
+ "topic": "cooperation-and-teamwork",
+ "understand": {
+  "what": "cooperating = people work toward the same thing, and each one's part counts",
+  "parts": "it helps when all know the goal, who does what, and what to do when somebody is stuck",
+  "not_always": "a group is not always better: some jobs go better alone, and in a group one or two may end up doing everything",
+  "differ": "you may disagree: say what you think and why, listen, then decide together",
+  "blame": "when it goes wrong, look first at what happened, then at who can change what",
+  "limit": "you may leave a group that hurts somebody or does something dangerous, and tell a grown-up",
+  "ways": "a part can be small, quiet or done in another way; not everybody likes to talk in a group"
+ },
+ "can": {
+  "keep": {
+   "claim": "transfer",
+   "does": "finds the next step that keeps a team going"
+  },
+  "hands": {
+   "claim": "produce",
+   "does": "does a job that needs both people"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "shares out a job by what each can and wants to do"
+  },
+  "after": {
+   "claim": "explain",
+   "does": "talks about a failure without putting it on one person"
+  },
+  "fit": {
+   "claim": "explain",
+   "does": "decides what goes better together and what alone"
+  }
+ },
+ "errors": {
+  "takes-over": {
+   "looks": "picks doing it alone or deciding for the others",
+   "suggests": "may want it to be good, or fast",
+   "next": "ask: what is left for the others to do?"
+  },
+  "keeps-it-inside": {
+   "looks": "picks saying nothing and waiting",
+   "suggests": "may not want to upset anybody",
+   "next": "ask: how could the others find out what you think?"
+  },
+  "looks-for-someone-to-blame": {
+   "looks": "picks finding the guilty one",
+   "suggests": "is let down, or was blamed before",
+   "next": "ask: what broke, and what would help now?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-keeps-it-going",
+   "can": "keep",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "team",
+    "items": [
+     {
+      "id": "robot",
+      "show": "Two want to paint the robot red. Kim wants blue.",
+      "a": "Try red with blue arms",
+      "no": {
+       "Paint it red while Kim is out of the room": "takes-over",
+       "Kim stops helping": "keeps-it-inside"
+      }
+     },
+     {
+      "id": "late",
+      "show": "Raj has not begun his part. The poster is due tomorrow.",
+      "a": "Ask Raj what is holding him up",
+      "no": {
+       "Do his part and tell all": "looks-for-someone-to-blame",
+       "Wait and hope it gets done": "keeps-it-inside"
+      }
+     },
+     {
+      "id": "bridge",
+      "show": "The model bridge falls. Zoe was the last to glue it.",
+      "a": "Look together where it broke",
+      "no": {
+       "Ask Zoe why she spoiled it": "looks-for-someone-to-blame",
+       "Build a new one alone": "takes-over"
+      }
+     },
+     {
+      "id": "loud",
+      "show": "All four talk at the same time.",
+      "a": "One minute each, in turn",
+      "no": {
+       "The loudest one decides": "takes-over",
+       "You give up and think of something else": "keeps-it-inside"
+      }
+     },
+     {
+      "id": "quiet",
+      "show": "Finn begins to say something. Nobody hears it.",
+      "a": "Finn, what were you saying?",
+      "no": {
+       "Finn, talk louder or do not talk": "looks-for-someone-to-blame",
+       "Go on, there are enough ideas already": "takes-over"
+      }
+     },
+     {
+      "id": "stuck",
+      "show": "You do not know how to do your part.",
+      "a": "Say so and ask for help",
+      "no": {
+       "Hope that nobody will notice it": "keeps-it-inside",
+       "Swap parts with Ida while she is away": "takes-over"
+      }
+     },
+     {
+      "id": "done",
+      "show": "Eva has finished. Tom is still working on his half.",
+      "a": "Ask Tom if he wants a hand",
+      "no": {
+       "Take his half away and finish it": "takes-over",
+       "Note down who was the slow one": "looks-for-someone-to-blame"
+      }
+     },
+     {
+      "id": "worry",
+      "show": "The others begin to build. You think the plan will not hold.",
+      "a": "Say what worries you, and why",
+      "no": {
+       "Tell them later you knew": "keeps-it-inside",
+       "Pull it down and start over": "takes-over"
+      }
+     },
+     {
+      "id": "praise",
+      "show": "The four of you have won. Somebody asks: who did it?",
+      "a": "Tell what each one did",
+      "no": {
+       "Say it was mostly you": "takes-over",
+       "Tell who was not much help": "looks-for-someone-to-blame"
+      }
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "one-hand-each",
+   "can": "hands",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "a small towel or a T-shirt",
+      "job": "fold it neatly",
+      "tip": "one is the clamp and holds, the other one moves",
+      "safe": "clear floor"
+     },
+     {
+      "need": "paper and an envelope, or two sheets of paper",
+      "job": "fold a letter and get it into the envelope, or into a folded sheet",
+      "tip": "say aloud what comes next",
+      "safe": "edges of paper can cut: go slowly"
+     },
+     {
+      "need": "a pillow and a pillowcase",
+      "job": "get the pillow into its case",
+      "tip": "one holds the case open, the other one pushes",
+      "safe": "nothing over a face or head"
+     },
+     {
+      "need": "a soft ball and a small towel",
+      "job": "carry the ball on the towel to the next room without touching it",
+      "tip": "walk at the same speed and look at the ball together",
+      "safe": "walk, do not run; not on stairs"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "each of you uses one hand only; the other hand stays behind your back; if one hand is not possible or does not suit one of you, choose another rule together, such as: one holds, the other moves | the job: {job}",
+   "ask": "before you begin: plan it in two sentences | do it | stop halfway and ask: what does your partner need from you now? | when it is done, or when you have had enough: what helped? what got in the way? | do it once more with one change | something that often helps: {tip}",
+   "watch": [
+    {
+     "see": "says what is needed: hold it there, wait, now",
+     "means": "may see that a partner cannot read thoughts",
+     "next": "swap: the one who followed now gives the words"
+    },
+    {
+     "see": "does it all with own hand while you hold nothing",
+     "means": "is quick and likes to finish",
+     "next": "hold your hand out and ask: what shall I do?"
+    },
+    {
+     "see": "gets cross when it slips",
+     "means": "wants it to work",
+     "next": "say: it is meant to be awkward; shall we go on or stop?"
+    },
+    {
+     "see": "finds a trick, such as using the table or an elbow",
+     "means": "solves the problem in own way",
+     "next": "say: good; how did you get the idea?"
+    }
+   ],
+   "safety": "{safe} | no clock and no other pair to beat"
+  },
+  {
+   "id": "who-does-what",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "a picnic for four",
+      "people": "Ana likes lists, Ben is four and wants to help, Mia cannot carry heavy things, Raj does not like talking to strangers",
+      "who": "Mia",
+      "twist": "then something changes: it looks like rain"
+     },
+     {
+      "job": "a short play with puppets",
+      "people": "Leo loves being on stage, Kim would rather not be seen, Omar draws well, Eva has only one hour",
+      "who": "Kim",
+      "twist": "then something changes: Leo has a cold and no voice"
+     },
+     {
+      "job": "tidying the room after a party",
+      "people": "Zoe is tired, Tom uses a wheelchair, Ida is quick, Sam hates sticky things",
+      "who": "Sam",
+      "twist": "then something changes: there is only half an hour left"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a real job, or a make-believe one: {job} | {people}",
+   "ask": "ask: what has to be done? make a list of small jobs | who does which? ask each one: what can you do, what would you like, what do you not like? | {twist} | say how we notice that each part is done | ask: is that fair? why, even if the parts are not the same size?",
+   "watch": [
+    {
+     "see": "gives parts that fit the people",
+     "means": "may see that parts need not be alike",
+     "next": "ask: who has the part nobody wanted? how can we make up for that?"
+    },
+    {
+     "see": "gives itself the best parts",
+     "means": "knows what it likes",
+     "next": "ask: what would {who} say to this list?"
+    },
+    {
+     "see": "gives everybody exactly the same",
+     "means": "takes equal for fair",
+     "next": "ask: what if one of them is four years old?"
+    },
+    {
+     "see": "forgets one person",
+     "means": "easy to do with quiet ones",
+     "next": "ask: who has nothing to do yet?"
+    }
+   ],
+   "safety": "jobs with stove, oven, knives, ladders or cleaning products are for grown-ups; write their names there"
+  },
+  {
+   "id": "it-went-wrong-and-now",
+   "can": "after",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "A relay team drops the stick. Nia and Finn both say: that was you!",
+      "way": "call out when you let go, and practice the handing over",
+      "one": "no: two hands were on it"
+     },
+     {
+      "story": "For the poster, three wrote about frogs and nobody about birds.",
+      "way": "write down at the start who does what, and look at it halfway",
+      "one": "no: nobody had written the plan down"
+     },
+     {
+      "story": "Jo had promised to bring the music and forgot. The dance was called off.",
+      "way": "ask the day before; have a second way to play the music",
+      "one": "yes: Jo can say, I forgot, I am sorry, and offer to do something about it"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: {story}",
+   "ask": "ask: what went wrong? say it without a name in the sentence | what could the team change next time? | one way: {way} | then: is there something one person should put right? {one} | act out the first two sentences of the talk: you are one of them",
+   "watch": [
+    {
+     "see": "talks about what happened and what to change",
+     "means": "may keep person and problem apart",
+     "next": "ask: what could be said to the one who feels worst now?"
+    },
+    {
+     "see": "names the guilty one at once",
+     "means": "is used to that question",
+     "next": "say: maybe that is part of it; what else had to happen for it to go wrong?"
+    },
+    {
+     "see": "says nobody did anything wrong",
+     "means": "wants peace",
+     "next": "ask: if we say that, what will be different next time?"
+    },
+    {
+     "see": "says it is always my fault",
+     "means": "may have been blamed a lot",
+     "next": "say: one person is hardly ever the whole reason; tell me more; watch whether this goes on"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "made-up teams, not a real child's mistake"
+  },
+  {
+   "id": "alone-or-together",
+   "can": "fit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "writing a story",
+      "think": "alone you hear your own idea; together you get more ideas and must agree on one"
+     },
+     {
+      "job": "carrying a mattress to another room",
+      "think": "one person cannot hold both ends; two must walk in step"
+     },
+     {
+      "job": "learning a page of times tables",
+      "think": "you have to know them by yourself; a partner can quiz you"
+     },
+     {
+      "job": "finding a lost key in the park",
+      "think": "more eyes see more, if each one takes a different corner"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: here is a job: {job}",
+   "ask": "one of you speaks for doing it alone, the other one for doing it together; then swap | ask: what is gained and what is lost each way? | some thoughts: {think} | ask: could part of it be alone and part of it together? which part? | there is no one right answer",
+   "watch": [
+    {
+     "see": "finds good points on both sides",
+     "means": "may choose by the job, not by habit",
+     "next": "ask: which jobs at school would you put on each side?"
+    },
+    {
+     "see": "says together is always better",
+     "means": "has often heard it",
+     "next": "ask: what about thinking, when everybody talks?"
+    },
+    {
+     "see": "says alone is always better",
+     "means": "may have had to do all the work once, or finds groups tiring",
+     "next": "say: that happens; ask: what would have to be different?"
+    },
+    {
+     "see": "says a mix",
+     "means": "sees a third way",
+     "next": "ask: in which order?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "taking turns and dividing things": "sharing-and-turn-taking",
+  "did the child cooperate well?": "never scored",
+  "leaving friends who press": "managing-peer-pressure-basics"
+ },
+ "sources": [
+  "https://files.ascd.org/staticfiles/ascd/pdf/journals/ed_lead/el_198810_slavin.pdf"
+ ],
+ "lines": {
+  "team.robot": "What helps the team to go on?",
+  "team.robot.why": "both ideas get a place, and nobody was tricked",
+  "team.late": "What helps the team to go on?",
+  "team.late.why": "there may be a reason, such as not knowing how; then the team can plan what is still possible",
+  "team.bridge": "What helps the team to go on?",
+  "team.bridge.why": "the break shows what to change; the last hand on it need not be the cause",
+  "team.loud": "What helps the team to go on?",
+  "team.loud.why": "then each idea is heard once before you choose",
+  "team.quiet": "What helps the team to go on?",
+  "team.quiet.why": "an idea that nobody heard cannot help; asking opens the door",
+  "team.stuck": "What helps the team to go on?",
+  "team.stuck.why": "the others can only help when they know",
+  "team.done": "What helps the team to go on?",
+  "team.done.why": "help is good when the other one wants it",
+  "team.worry": "What helps the team to go on?",
+  "team.worry.why": "said early, it can still change the plan",
+  "team.praise": "What is fair to the team?",
+  "team.praise.why": "each part gets its name, the small ones too"
+ }
+}

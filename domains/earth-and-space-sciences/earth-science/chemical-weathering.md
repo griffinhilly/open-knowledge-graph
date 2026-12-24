@@ -25,47 +25,64 @@ status: validated
 # Chemical Weathering
 
 ## Core Idea
-Chemical weathering breaks down rocks by changing their chemical composition — the minerals in the rock react with water, oxygen, or acids and are transformed into new, weaker minerals or dissolved entirely. Unlike mechanical weathering, which just makes smaller pieces of the same stuff, chemical weathering creates new substances. Rainwater is naturally slightly acidic (it absorbs CO2 from the air to form weak carbonic acid), and this acid dissolves limestone and other carbonate rocks. Oxidation (rusting) weakens iron-bearing rocks. Chemical weathering is strongest in warm, wet climates where water and chemical reactions are most active.
+**Chemical weathering** changes rock into another material or dissolves it. **Mechanical weathering** only makes smaller pieces of the same rock. All rain is a very weak acid, because it takes up a gas, carbon dioxide, from the air. Over a long time it dissolves limestone and marble. Oxygen and water turn iron in rock to rust. Chemical weathering works fastest where it is warm and wet.
 
 ## How It's Best Learned
-Drop vinegar (a weak acid) on limestone or chalk and watch it fizz — the acid is dissolving the calcium carbonate. Show rusted nails or iron objects to demonstrate oxidation. Compare a fresh piece of granite with a deeply weathered piece where the feldspar has turned to soft clay while the quartz grains remain hard. Discuss why statues and old buildings in humid climates deteriorate faster than those in dry deserts.
+1. With a grown-up, who pours the vinegar, put half an eggshell from a hard-boiled egg in vinegar and half in water. Look at once and again the next day.
+2. Crush a shell and compare. Small pieces go faster.
+3. With a grown-up, put damp and dry steel wool side by side. Which one rusts?
+4. Go out with a grown-up and look for old stone letters, green copper and red-brown streaks.
+
+Chalk from the classroom may not fizz, because much of it is another mineral. A sea shell or eggshell will.
+
+Stuck? Ask: is it still the same material? If not, the change is chemical.
+
+**Vinegar.** A grown-up pours it: it stings: keep it away from eyes and sore skin. In an eye: rinse at once with lukewarm running water for at least 20 minutes and call Poison Help 1-800-222-1222. Never close the cup: the gas would push the lid off. Never vinegar near bleach or any other cleaner: together they can make poison gas. Nothing from this test is eaten or drunk; wash hands after. Shell from a boiled egg: raw egg can carry germs; check for egg allergy. Cups out of reach of small children and pets overnight, with no lid.
+
+**Steel wool.** A grown-up handles it: sharp fine threads; never near a battery, spark or flame: it can catch fire.
+
+**Outside.** Streets: stay together, away from traffic; no climbing on walls or graves. Sharp rust and broken metal: look only. Old paint may hold lead: do not scratch or touch flakes, wash hands after.
 
 ## Common Misconceptions
-- Chemical weathering only happens with acid rain from pollution. Normal rainwater is naturally slightly acidic (pH about 5.6) because CO2 dissolves in it. Acid rain from pollution accelerates the process but did not create it.
-- Chemical weathering and mechanical weathering are completely separate. They work together — mechanical weathering creates cracks and surfaces that expose more rock to chemical attack, speeding up chemical weathering.
-- Chemical weathering dissolves all rocks equally. Different minerals have very different resistance to chemical weathering. Quartz is very resistant; feldspar and calcite are much more vulnerable.
+- Only dirty rain does it. (No. All rain is a very weak acid, since it takes up carbon dioxide from the air. Smoke makes it stronger.)
+- Breaking and changing have nothing to do with each other. (No. Cracks let water in, so rock that is broken up changes faster.)
+- All rock dissolves alike. (Marble and limestone dissolve slowly in rain, feldspar turns to clay, and quartz hardly changes.)
 
 ## Questions
 
 ```yaml
-- question: "Why does limestone dissolve in rainwater even without pollution?"
+- question: "Clean rain slowly dissolves limestone. Why?"
   type: multiple-choice
   options:
-    - "Rainwater is naturally slightly acidic because it absorbs carbon dioxide from the air, forming carbonic acid that dissolves calcium carbonate in limestone"
-    - "Rainwater is pure H2O, which is a natural solvent for all rocks"
-    - "Limestone is not actually rock — it is a soft material that dissolves in any liquid"
-    - "Only polluted rain can dissolve limestone"
+    - "It takes up carbon dioxide and is a very weak acid"
+    - "It hits the rock so hard that the rock breaks apart"
+    - "Limestone dissolves in any liquid"
+    - "It is colder than the rock"
   answer: 0
-  explanation: "Rainwater absorbs CO2 from the atmosphere, forming weak carbonic acid (H2CO3). This acid reacts with calcium carbonate (CaCO3) in limestone, dissolving it slowly. This natural process created caves, sinkholes, and karst landscapes long before industrial pollution existed."
+  explanation: "Rain takes up the gas carbon dioxide from air and soil. That makes a very weak acid, and limestone slowly dissolves in it. This made caves long before there were factories. Smoke makes rain a stronger acid and speeds it up."
 
 - question: "How do mechanical weathering and chemical weathering work together to break down rock faster than either could alone?"
   type: short-answer
-  answer: "Mechanical weathering cracks rock and breaks it into smaller pieces, increasing the total surface area exposed to water and air. More exposed surface means more area for chemical reactions to occur, speeding up chemical weathering. In turn, chemical weathering weakens the rock along grain boundaries, making it easier for mechanical forces to break it apart further."
-  explanation: "They form a positive feedback loop. A solid boulder has limited surface area for chemical attack. Break it into a thousand pieces and you have vastly more surface area — same total rock, but much more exposure to chemicals. This is why weathering accelerates once it begins."
+  answer: "Ice and roots break a rock into pieces. Now rain and air can reach far more of it, so it changes faster. The rock gets weak and breaks more easily again."
+  explanation: "The same rock in a thousand pieces has far more outside for water to work on, as sugar crumbs dissolve faster than a cube."
 
 - question: "Chemical weathering produces the same minerals as the original rock, just in smaller pieces."
   type: true-false
   answer: false
-  explanation: "This describes mechanical weathering, not chemical weathering. Chemical weathering transforms minerals into different substances through chemical reactions. For example, feldspar in granite reacts with water and becomes clay minerals — an entirely different substance with different properties. This is the key distinction between the two types of weathering."
+  explanation: "This is mechanical weathering. Chemical weathering makes a new material or dissolves the rock. Feldspar in granite turns to clay, and iron turns to rust."
 ```
 
 ## Explainer
-Mechanical weathering breaks rocks into smaller pieces of the same stuff. **Chemical weathering** goes further — it actually transforms the minerals in a rock into new, different substances through chemical reactions. The original minerals are destroyed and replaced by weaker, softer ones, or they are dissolved away entirely.
+Frost splits a stone, and what is left? Small stones of the same material. That is mechanical weathering. Now think of an iron gate in the rain. It gets rust, and rust is not iron. A new material has been made. That is **chemical weathering**.
 
-The most common agent of chemical weathering is **water** — specifically, water that has become slightly acidic. All rainwater is naturally a weak acid because it absorbs carbon dioxide (CO2) from the atmosphere as it falls. CO2 plus water creates **carbonic acid**, which is strong enough to slowly dissolve **limestone** and other rocks containing calcium carbonate. This is how caves form: over thousands of years, acidic groundwater dissolves limestone underground, carving out tunnels and chambers. Sinkholes form when the roof of an underground cave collapses. Entire landscapes shaped by this process are called **karst** topography — characterized by caves, sinkholes, disappearing streams, and exposed rocky terrain.
+It has three helpers: water, weak acid and oxygen.
 
-**Oxidation** is another form of chemical weathering — essentially, rock rusting. When minerals containing iron are exposed to oxygen and water, the iron reacts to form iron oxide (rust). You see this as the reddish-brown staining on many rock surfaces. The rust is weaker than the original mineral, so the rock crumbles more easily. This is why many cliff faces and rock exposures have a reddish color — the surface iron minerals have oxidized.
+Rain takes up carbon dioxide, the gas that is also in soda bubbles. It turns into a very weak acid, far weaker than vinegar. Still, limestone and marble slowly dissolve in it. Letters on old marble graves fade, and statues lose their noses. Under the ground, whole caves are hollowed out. If a cave roof falls in, there is a **sinkhole**. Keep far away from such a hole and tell a grown-up.
 
-One of the most important examples of chemical weathering involves **feldspar**, which is the most abundant mineral in Earth's crust. When feldspar reacts with water and carbonic acid, it gradually transforms into **clay minerals**. This matters enormously because clay is a key ingredient in **soil**. Without chemical weathering turning hard feldspar into soft clay, the fertile soil that plants grow in would not exist. Chemical weathering is literally the process that creates the foundation for nearly all terrestrial life.
+People make it worse. Smoke from burning coal and oil makes rain a stronger acid. But the caves are far older than any factory.
 
-Chemical weathering works fastest in **warm, wet climates** — heat speeds up chemical reactions, and water is the essential ingredient for most of them. Tropical rainforests have some of the deepest chemically weathered zones on Earth, where bedrock has been transformed into thick layers of clay-rich soil. In contrast, cold, dry climates favor mechanical weathering over chemical weathering because there is less water and lower temperatures slow chemical reactions.
+Oxygen and water rust the iron in rock. That gives red cliffs and brown stains. Rust is weak and crumbles. Paint keeps water and air off a steel bridge.
+
+**Feldspar**, a common mineral in granite, slowly turns to clay. Clay is part of good soil. Quartz hardly changes, so much beach sand is quartz.
+
+Warmth and water speed things up. So do small pieces. Ice cracks a rock, and then water gets at more of it. In this way the two kinds of weathering help each other. In a dry desert, a statue can keep its face for thousands of years.

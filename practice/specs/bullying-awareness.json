@@ -1,0 +1,561 @@
+{
+ "topic": "bullying-awareness",
+ "understand": {
+  "what": "bullying = someone hurts, scares or shuts out another person on purpose, has more power (bigger, older, more people, more popular), and it goes on or is likely to go on",
+  "help_first": "nobody has to prove that it is bullying: a person who is hurt or afraid gets help after one time too",
+  "kinds": "hurting the body or things; hurting with words; leaving out and spreading stories; any of the last two can also come through a phone or a game",
+  "fault": "it is never the fault of the one who is hurt, and it is not their job to stop it",
+  "see": "someone who sees it can help in small, safe ways: do not laugh, do not pass it on, go to the one who was hurt, fetch a grown-up",
+  "again": "if the first grown-up does not help, tell the next one, until somebody does",
+  "doer": "a person who bullies can stop, and needs a grown-up too; it is something they do, not what they are"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "names the kind, also the quiet kinds"
+  },
+  "step": {
+   "claim": "transfer",
+   "does": "picks a safe next step for someone who is hurt or who sees it"
+  },
+  "tell": {
+   "claim": "produce",
+   "does": "tells it so that a grown-up can act: who, what, where, how often"
+  },
+  "near": {
+   "claim": "produce",
+   "does": "finds small safe things an onlooker can do"
+  },
+  "say": {
+   "claim": "explain",
+   "does": "answers a common saying about bullying"
+  }
+ },
+ "errors": {
+  "misses-the-quiet-kind": {
+   "looks": "does not see leaving out or whispering as a kind of its own",
+   "suggests": "may think bullying is only hitting or shouting",
+   "next": "ask: does it hurt when nobody will let you sit down, day after day?"
+  },
+  "thinks-only-touch-counts": {
+   "looks": "puts words, or damage to things, in the wrong place",
+   "suggests": "may go by how loud or rough it sounds",
+   "next": "ask: what was hurt here: a body or a thing, or was it done with words?"
+  },
+  "leaves-them-alone-with-it": {
+   "looks": "picks waiting, ignoring or settling it alone",
+   "suggests": "may have heard: just ignore it",
+   "next": "say: one person against more power needs a grown-up; who could that be here?"
+  },
+  "hits-or-pays-back": {
+   "looks": "picks fighting or paying back",
+   "suggests": "may want it to be fair again",
+   "next": "say: that can get someone hurt; stay with others, walk away, tell"
+  },
+  "helps-it-along": {
+   "looks": "picks laughing, watching or passing it on",
+   "suggests": "may think it is only a joke, or be afraid to be next",
+   "next": "ask: what does the one who is hurt see when they look at us?"
+  },
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and say what makes it belong there"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-kind",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "body": "hurts a body or things",
+     "word": "hurts with words",
+     "out": "leaves out or spreads stories"
+    },
+    "items": [
+     {
+      "t": "tripping someone in the hallway",
+      "g": "body"
+     },
+     {
+      "t": "pushing someone into the lockers",
+      "g": "body"
+     },
+     {
+      "t": "throwing someone's bag in the mud",
+      "g": "body",
+      "e": {
+       "word": "thinks-only-touch-counts",
+       "out": "thinks-only-touch-counts"
+      }
+     },
+     {
+      "t": "breaking someone's pencils",
+      "g": "body",
+      "e": {
+       "word": "thinks-only-touch-counts",
+       "out": "thinks-only-touch-counts"
+      }
+     },
+     {
+      "t": "pinching someone on the bus",
+      "g": "body"
+     },
+     {
+      "t": "taking someone's lunch money",
+      "g": "body",
+      "e": {
+       "word": "thinks-only-touch-counts",
+       "out": "thinks-only-touch-counts"
+      }
+     },
+     {
+      "t": "pulling someone's hair",
+      "g": "body"
+     },
+     {
+      "t": "calling someone stupid",
+      "g": "word"
+     },
+     {
+      "t": "saying: I will get you after school",
+      "g": "word",
+      "e": {
+       "body": "thinks-only-touch-counts"
+      }
+     },
+     {
+      "t": "making fun of how someone talks",
+      "g": "word"
+     },
+     {
+      "t": "sending someone the message: you are ugly",
+      "g": "word",
+      "e": {
+       "body": "thinks-only-touch-counts"
+      }
+     },
+     {
+      "t": "shouting a mean name across the yard",
+      "g": "word"
+     },
+     {
+      "t": "mocking someone's clothes to their face",
+      "g": "word"
+     },
+     {
+      "t": "writing an insult on a note for someone",
+      "g": "word",
+      "e": {
+       "body": "thinks-only-touch-counts"
+      }
+     },
+     {
+      "t": "telling everybody not to sit with someone",
+      "g": "out",
+      "e": {
+       "word": "misses-the-quiet-kind",
+       "body": "misses-the-quiet-kind"
+      }
+     },
+     {
+      "t": "telling a lie about someone to the whole class",
+      "g": "out",
+      "e": {
+       "word": "misses-the-quiet-kind",
+       "body": "misses-the-quiet-kind"
+      }
+     },
+     {
+      "t": "making a group chat for all but one",
+      "g": "out",
+      "e": {
+       "word": "misses-the-quiet-kind",
+       "body": "misses-the-quiet-kind"
+      }
+     },
+     {
+      "t": "walking off together whenever one person comes",
+      "g": "out",
+      "e": {
+       "word": "misses-the-quiet-kind",
+       "body": "misses-the-quiet-kind"
+      }
+     },
+     {
+      "t": "getting others to stop being someone's friend",
+      "g": "out",
+      "e": {
+       "word": "misses-the-quiet-kind",
+       "body": "misses-the-quiet-kind"
+      }
+     },
+     {
+      "t": "saying: all may play, except that one",
+      "g": "out",
+      "e": {
+       "word": "misses-the-quiet-kind",
+       "body": "misses-the-quiet-kind"
+      }
+     },
+     {
+      "t": "passing a made-up story about someone around",
+      "g": "out",
+      "e": {
+       "word": "misses-the-quiet-kind",
+       "body": "misses-the-quiet-kind"
+      }
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "a-safe-next-step",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "step",
+    "items": [
+     {
+      "id": "bus",
+      "show": "Two older children take Omar's seat and shove him, every morning.",
+      "a": "Sit by the driver and tell a grown-up",
+      "no": {
+       "Get on early and shove them first": "hits-or-pays-back",
+       "Say nothing, they will get bored": "leaves-them-alone-with-it"
+      }
+     },
+     {
+      "id": "chat",
+      "show": "A mean picture of Nora goes round. It comes to your phone too.",
+      "a": "Show it to a grown-up",
+      "no": {
+       "Send it on to only one friend": "helps-it-along",
+       "Make a meaner one of whoever began": "hits-or-pays-back"
+      }
+     },
+     {
+      "id": "table",
+      "show": "Every day the same three say: this seat is taken, when Kim comes.",
+      "a": "Wave to Kim: come and sit here",
+      "no": {
+       "Look down, so that nobody notices you": "leaves-them-alone-with-it",
+       "Watch what Kim will do": "helps-it-along"
+      }
+     },
+     {
+      "id": "first",
+      "show": "Ben tells the teacher. She says: just ignore them. It goes on.",
+      "a": "Tell another grown-up, today",
+      "no": {
+       "Stop telling": "leaves-them-alone-with-it",
+       "Trip them the next time": "hits-or-pays-back"
+      }
+     },
+     {
+      "id": "laugh",
+      "show": "Some children laugh when Raj is called a name. They look at you.",
+      "a": "Not laugh, and walk off with Raj",
+      "no": {
+       "Laugh a bit with them": "helps-it-along",
+       "Call them a worse name": "hits-or-pays-back"
+      }
+     },
+     {
+      "id": "fight",
+      "show": "A bigger boy is hitting a smaller one behind the gym.",
+      "a": "Run and get a grown-up",
+      "no": {
+       "Jump in between the two of them": "hits-or-pays-back",
+       "Film it and then post it online": "helps-it-along"
+      }
+     },
+     {
+      "id": "secret",
+      "show": "Mia whispers: they do it every day, but do not tell anyone.",
+      "a": "Go with Mia to someone who can help",
+      "no": {
+       "Keep quiet and just hope that it stops": "leaves-them-alone-with-it",
+       "Ask her what she did wrong": "leaves-them-alone-with-it"
+      }
+     },
+     {
+      "id": "game",
+      "show": "In an online game somebody writes to Leo each day: quit, or else.",
+      "a": "Keep a picture, block, tell a grown-up",
+      "no": {
+       "Write back something much worse every time": "hits-or-pays-back",
+       "Turn the sound off and go on": "leaves-them-alone-with-it"
+      }
+     },
+     {
+      "id": "friend",
+      "show": "Your own friend trips Eva each day and says it is only a joke.",
+      "a": "Help Eva up and get a grown-up",
+      "no": {
+       "Keep out of it, as it is your friend": "leaves-them-alone-with-it",
+       "Trip your friend, as a joke": "hits-or-pays-back"
+      }
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "tell-it-so-that-it-helps",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a teacher",
+      "story": "Every break three bigger girls block the way to the toilet and make Ana pay to get through.",
+      "way": "three girls from the sixth grade, by the toilets, at every break this week; Ana had to pay; Tom saw it"
+     },
+     {
+      "who": "a coach",
+      "story": "At soccer the others hide Sam's shoes each Tuesday and tell him he does not belong there.",
+      "way": "four of the team, in the changing room, every Tuesday for a month; they hide his shoes and say he should leave"
+     },
+     {
+      "who": "an aunt or uncle",
+      "story": "Somebody writes to Zoe every evening in a game: nobody likes you, go away.",
+      "way": "somebody called Bolt99, in the game, every evening since last week; I kept a picture of the messages"
+     }
+    ]
+   },
+   "materials": "none; paper if you like",
+   "setup": "you are {who}, busy, but you listen in the end | your child tells what happened to somebody in a story: {story}",
+   "ask": "ask your child to tell you in own words | then find the parts that help a grown-up to act: who, what, where, when, how often, who saw it | one way: {way} | now make it harder: look at your papers and say: not now | your child tries again, or goes to the next person; you play that one too and you listen | end every time with: thank you for telling me; that must stop, and I will help; the one who was hurt did nothing wrong | ask: what if nobody listens? answer: tell again, somebody else, until someone helps",
+   "watch": [
+    {
+     "see": "tells who, what, where and how often",
+     "means": "may be able to get help for somebody",
+     "next": "ask: which two people could you go to at school, and which two outside it?"
+    },
+    {
+     "see": "tells only: they are mean",
+     "means": "a start, and enough to begin",
+     "next": "ask: what would I have seen, if I had stood there?"
+    },
+    {
+     "see": "gives up when you are busy",
+     "means": "many people would",
+     "next": "say: a grown-up should have listened the first time; let us find words that stop me, such as: this is important, somebody is being hurt"
+    },
+    {
+     "see": "says it is telling tales",
+     "means": "has perhaps been told so",
+     "next": "say: telling tales is to get somebody into trouble; this is to get somebody out of trouble"
+    },
+    {
+     "see": "says it happens to them, or has worries about going to school",
+     "means": "needs you now, not the game",
+     "next": "stop the game; listen; say: thank you for telling me; it is not your fault; I will help | write down what was said | ask what would help your child feel safe, and tell your child what you will do before you do it | talk to the school today or on the next school day | if the school does not act: write to the principal, then to the school district, and keep copies; it may take more than one try | for a threat or violence also the police | if the one who hurts is a grown-up or somebody at home: the next row"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "says they want to die, or want to hurt themselves",
+     "means": "some young children do say this; it does not always mean what an adult would mean | always taken seriously, also when it seems a joke",
+     "next": "911 or the emergency room now if child has hurt themselves or is in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if child is hard to wake, has a seizure or struggles to breathe | then: stay calm and keep child with you; do not leave child alone | say: I am glad you told me; I will help you | ask once, calmly, in plain words: what do you mean? what made you feel like that? | do not say: you do not mean that | call or text 988 in the US, day or night, for advice as a parent or carer, and call child's doctor today | with child beside you, or with another grown-up's help, put out of reach: all medicines, cleaning products, sharp things, cords, ropes and belts | guns: out of the home if possible; if not, unloaded, locked, bullets locked apart"
+    }
+   ],
+   "safety": "made-up stories only; your child need not tell anything real | your child never has to talk to the one who bullies in order to make it stop"
+  },
+  {
+   "id": "small-things-that-count",
+   "can": "near",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "scene": "At lunch some children move their chairs away each time Finn sits down.",
+      "ideas": "move over next to Finn; ask Finn to come to your table; say hello tomorrow too; tell the lunch helper"
+     },
+     {
+      "scene": "In the class chat they vote for the worst haircut, and everybody knows who is meant.",
+      "ideas": "do not vote; write to that person: that was mean, I am sorry; show it to a grown-up"
+     },
+     {
+      "scene": "On the way home older children throw a girl's hat back and forth. She is crying.",
+      "ideas": "go into the nearest shop and get help; walk with her afterward; tell her parents or the teacher what you saw"
+     }
+    ]
+   },
+   "materials": "three slips of paper, a pencil",
+   "setup": "read the scene: {scene} | you both stand near and see it",
+   "ask": "each writes or draws on slips what somebody who stands near could do; nothing that is dangerous | lay out the slips: which ones can be done at once? which ones afterward? which one brings a grown-up? | some ideas: {ideas} | then act out only the helping part | say: nobody has to be brave alone; fetching a grown-up is enough, and it counts",
+   "watch": [
+    {
+     "see": "finds things for now and for afterward",
+     "means": "may see that there are many ways to help",
+     "next": "ask: which would be easiest on a day when you feel shy?"
+    },
+    {
+     "see": "only wants to fight or shout at them",
+     "means": "wants it to stop",
+     "next": "say: I see why; that can get you hurt; what helps the one who was hurt?"
+    },
+    {
+     "see": "says: I would do nothing, I would be scared",
+     "means": "honest, and common",
+     "next": "say: being scared makes sense; what could you do later, when it is safe? one kind word and telling a grown-up"
+    },
+    {
+     "see": "says it is not my business",
+     "means": "may not want to be next",
+     "next": "say: it is a grown-up's job to stop it; you can be the one who lets them know"
+    },
+    {
+     "see": "tells of a time they did nothing, or laughed along",
+     "means": "trusts you with it",
+     "next": "say: thank you for telling me; many people freeze; ask: is there something kind you could do now?"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "you do not act out the hurting | somebody hits, has a weapon or threatens: nobody steps in, get away and get a grown-up, 911 if there is danger"
+  },
+  {
+   "id": "what-would-you-answer",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "Just ignore it and it will stop",
+      "answer": "walking away can help for a moment; but if somebody has more power and goes on, waiting does not end it; tell a grown-up, and tell again if nobody listens"
+     },
+     {
+      "claim": "It is only online, so it is not real",
+      "answer": "the hurt is real; it can come at any hour, and many people can see it; keep a picture of it, block it, show a grown-up"
+     },
+     {
+      "claim": "She must have done something to deserve it",
+      "answer": "nobody deserves to be bullied; the one who hurts is the one who has to stop"
+     },
+     {
+      "claim": "Hit back once, and you will have peace",
+      "answer": "fighting can get somebody badly hurt and make it worse; get away, stay with others, tell"
+     },
+     {
+      "claim": "It happened only once, so I may not tell",
+      "answer": "you may tell after one time, and about anything that hurts or scares you; nobody has to wait until it counts as bullying"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: somebody tells you: \"{claim}\"",
+   "ask": "ask: is there anything right in it? what is wrong with it? what would you say to them? | answer: {answer} | ask: what could somebody do who hears this at school?",
+   "watch": [
+    {
+     "see": "says who has the power and who has to help",
+     "means": "may see why one alone cannot stop it",
+     "next": "ask: what is a thing the whole class could do?"
+    },
+    {
+     "see": "agrees with it",
+     "means": "it is said a lot",
+     "next": "ask: how would that be on the tenth day?"
+    },
+    {
+     "see": "says bullies are just bad",
+     "means": "is angry about it",
+     "next": "say: what they do is wrong and has to stop; people can change, and a grown-up has to help with that too"
+    },
+    {
+     "see": "says: I have done that to somebody",
+     "means": "is telling you something important",
+     "next": "stay calm; say: I am glad you tell me; ask what happened; then plan together how it stops and how to put it right; no: you are a bully"
+    },
+    {
+     "see": "says somebody does that to them",
+     "means": "needs you now",
+     "next": "listen; say: it is not your fault, I will help; ask what would help your child feel safe | talk to the school today or on the next school day | if the school does not act: write to the principal, then to the school district, and keep copies; it may take more than one try | for a threat or violence also the police | if the one who hurts is a grown-up or somebody at home: the next row"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "talk only; no list of who in class is a bully | a picture of a child without clothes, or partly without: different from other pictures: nobody copies it, keeps a picture of it or sends it on; keep the other messages; a grown-up reports it: in the US report.cybertip.org or 1-800-843-5678, day and night; takeitdown.ncmec.org helps to take it down, free"
+  }
+ ],
+ "left_out": {
+  "is this bullying or a quarrel?": "healthy-friendships has the game and the card for it",
+  "acting out the bullying itself": "nobody has to play the one who hurts or the one who is hurt",
+  "asking whether it has happened to the child": "never asked for practice; the child may tell"
+ },
+ "sources": [
+  "https://www.cdc.gov/youth-violence/about/about-bullying.html",
+  "https://www.nemours.org/kidshealth/parents/articles/bullies.html",
+  "https://www.stopbullying.gov/bullying/what-is-bullying (page refused the fetch; not read)",
+  "https://zendy.io/title/10.1111/1467-9507.00178 (summary only: 58 children stepped in, 57 percent of the times it stopped)",
+  "https://www.pacer.org/info/told-an-adult",
+  "https://takeitdown.ncmec.org/"
+ ],
+ "lines": {
+  "kind": "this happens to somebody again and again. which kind is it?",
+  "kind.body": "it hurts a body, or takes or breaks somebody's things | a grown-up needs to know",
+  "kind.word": "the words themselves are meant to hurt or scare | a grown-up needs to know",
+  "kind.out": "it turns others away from somebody, often where that person cannot see it | a grown-up needs to know",
+  "step.bus": "What can Omar do?",
+  "step.bus.why": "near a grown-up is safer, and a grown-up who knows can act; if the first one does not help, tell the next | it is not his fault and not his job to stop it",
+  "step.chat": "What can you do?",
+  "step.chat.why": "each time it is passed on, it hurts again | a grown-up can report it and ask to have it taken down",
+  "step.table": "You sit at the next table. What helps?",
+  "step.table.why": "a seat and a friendly face help at once | then a grown-up should hear about it, since it goes on",
+  "step.first": "What now?",
+  "step.first.why": "the first one did not help enough, and that was not right | go on to the next one until somebody does",
+  "step.laugh": "What can you do?",
+  "step.laugh.why": "not laughing takes some of the fun out of it, and Raj is not alone | then tell a grown-up together",
+  "step.fight": "What do you do?",
+  "step.fight.why": "it is dangerous to get in between | a grown-up can stop it",
+  "step.secret": "What do you do?",
+  "step.secret.why": "this is too big for two children | telling is not telling tales when somebody is being hurt | Mia did nothing wrong",
+  "step.game": "What can Leo do?",
+  "step.game.why": "a picture of the message helps a grown-up to see what happened | a threat is always a reason to tell",
+  "step.friend": "What helps?",
+  "step.friend.why": "a friend may be told to stop, if you feel safe | when it goes on every day, a grown-up has to know"
+ }
+}

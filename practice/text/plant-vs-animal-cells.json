@@ -1,0 +1,130 @@
+{
+ "title": "Plant cells and animal cells",
+ "intro": "Your child is learning what plant cells and animal cells share, what only plant cells have, and what that means for standing up and moving.",
+ "errors": {
+  "misses-a-clue": {
+   "means": "Your child may not know this part yet.",
+   "next": "Read the lesson part on walls, green grains and water sacs again."
+  },
+  "mixes-wall-and-water": {
+   "means": "Your child may not know the job of each part: wall or water.",
+   "next": "Say, \"The wall is the box. The water sac presses from inside.\""
+  },
+  "thinks-a-wall-replaces-the-membrane": {
+   "means": "Your child may take the wall for the outside skin.",
+   "next": "Say, \"The wall is a box. The membrane is the skin just inside it.\""
+  },
+  "thinks-all-plant-cells-are-green": {
+   "means": "Your child may be thinking of leaves only.",
+   "next": "Ask, \"What color is the inside of a potato?\""
+  },
+  "thinks-plants-have-bones": {
+   "means": "Your child may know hold only from bones.",
+   "next": "Ask, \"What holds a wooden chair up?\""
+  },
+  "thinks-plants-only-use-light": {
+   "means": "Your child may think that light takes the place of sugar for energy.",
+   "next": "Ask, \"What does a plant live on at night?\""
+  },
+  "thinks-shared-parts-are-special": {
+   "means": "Your child may only remember the differences.",
+   "next": "Ask, \"Could the other one live without it?\""
+  },
+  "thinks-soil-is-food": {
+   "means": "Your child may think that all food comes from outside.",
+   "next": "Say, \"Roots bring water and minerals. The sugar is made in the leaves.\""
+  }
+ },
+ "lines": {
+  "cell-clue": "You see one cell in the microscope. What does this clue tell you? Tap one. Then tap the check mark.",
+  "cell-clue.plant": "Plant cells have a stiff wall, most have a large water sac, and those in green parts have green grains. Animal cells have none of these.",
+  "cell-clue.both": "Plant cells and animal cells both have this. So it does not help you to decide.",
+  "cell-clue.animal": "Without a stiff wall a cell can bend, creep, pull or squeeze through. That is how animal cells live.",
+  "cellpart-why.onion": "Is it a plant cell? Tap one. Then tap the check mark.",
+  "cellpart-why.onion.why": "Green grains are only in parts that get light. The wall is in all of them.",
+  "cellpart-why.wilted": "What has changed in its cells? Tap one. Then tap the check mark.",
+  "cellpart-why.wilted.why": "Full water sacs press against the walls and keep a leaf firm. After watering, it often stands up again.",
+  "cellpart-why.night": "How do its cells get energy in the dark? Tap one. Then tap the check mark.",
+  "cellpart-why.night.why": "Plant cells have mitochondria too and use sugar all day and all night.",
+  "cellpart-why.gate": "What decides what gets in and out of the cell? Tap one. Then tap the check mark.",
+  "cellpart-why.gate.why": "Every living cell has a membrane. The wall gives hold.",
+  "cellpart-why.celery": "What breaks when celery crunches? Tap one. Then tap the check mark.",
+  "cellpart-why.celery.why": "Plants have no bones. Many stiff walls together give hold.",
+  "cellpart-why.stiff-muscle": "What if its cells had stiff walls? Tap one. Then tap the check mark.",
+  "cellpart-why.stiff-muscle.why": "A stiff wall is good for standing, not for moving.",
+  "cellpart-why.root-label": "Which label is wrong? Tap one. Then tap the check mark.",
+  "cellpart-why.root-label.why": "No light gets to a root, so the grains that catch light would be no use.",
+  "cellpart-why.salty-potato": "What happened? Tap one. Then tap the check mark.",
+  "cellpart-why.salty-potato.why": "Salty water draws water out through the membranes, and the cells go limp.",
+  "cellpart-why.no-grains": "How do animals manage without them? Tap one. Then tap the check mark.",
+  "cellpart-why.no-grains.why": "Plants make sugar themselves. Animals take it in with their food."
+ },
+ "tasks": {
+  "plant-animal-or-no-clue": {
+   "title": "Which cell is it",
+   "about": "This checks whether your child can tell which clues decide between a plant cell and an animal cell."
+  },
+  "cells-explain-things": {
+   "title": "Cells explain things",
+   "about": "This checks whether your child can explain crunching, wilting and moving by cells."
+  },
+  "firm-and-floppy": {
+   "title": "Firm and floppy",
+   "materials": "You need {veg}, cut by a grown-up, two plastic cups of water, two tablespoons of salt and a paper towel.",
+   "setup": "Stir the salt into one cup and mark that cup. Put half of the pieces in each cup. Wait one to two hours.",
+   "say": "Ask first, \"What will happen in each cup?\" After the wait, dry the pieces, bend them gently and compare. Usual result: from plain water stiff, from salty water limp. Ask, \"Where did the water go?\" It went out of the cells into the salty water; the water sacs shrank, and the walls stayed. Then try this: {new}. Ask, \"Why does a plant hang its leaves when it is thirsty?\"",
+   "watch": [
+    {
+     "see": "Explains it with water in the cells.",
+     "means": "Your child may see what the water sac does for a plant.",
+     "next": "Ask, \"Why does a tree trunk stay stiff also when it is dry?\" It has thick wooden walls."
+    },
+    {
+     "see": "Says the salt made it soft, like cooking.",
+     "means": "This is a sensible guess.",
+     "next": "Say, \"Cooking breaks the cells. Here plain water can bring some firmness back. What does that show?\""
+    },
+    {
+     "see": "Feels no difference.",
+     "means": "The time may be too short, the salt too little or the pieces too thick.",
+     "next": "Wait another hour, or cut thinner."
+    },
+    {
+     "see": "Wants to eat them.",
+     "means": "It is fine to ask.",
+     "next": "Say, \"Not these, they have been in our test.\" Cut a fresh piece of cucumber or carrot, never raw potato."
+    }
+   ],
+   "safety": "A grown-up does the cutting. Not for eating after the test; raw potato is not for eating at all. The salty water is not for drinking: pour it away after. Keep salt out of eyes and cuts. Wash hands after."
+  },
+  "wall-or-no-wall": {
+   "title": "Wall or no wall",
+   "materials": "You need {soft}. You also need {box}.",
+   "setup": "The soft things are cells with only a membrane. The same soft thing inside a box is a cell with a membrane and a wall.",
+   "say": "\"Which ones can we pile up into a stem? Bet first.\" Try to pile the four soft ones, then put each into its box and pile those. Usual result: the boxes stand, the soft ones slide or sag. Then make a gap between two books, narrower than the box. Ask, \"Who gets through?\" The soft one does. Ask, \"So what is a wall good for, and what is it bad for?\" Then, \"Where is the membrane of a plant cell in our model?\" It is inside the box: the plant cell has both.",
+   "watch": [
+    {
+     "see": "Says stiff helps to stand and soft helps to move.",
+     "means": "Your child may link the part with the way of life.",
+     "next": "Ask, \"Which cells in your body must squeeze through narrow places?\" Blood cells."
+    },
+    {
+     "see": "Says a plant cell has a wall instead of a membrane.",
+     "means": "This is the usual mix-up.",
+     "next": "Open the box and ask, \"What is around the soft part?\""
+    },
+    {
+     "see": "The soft ones stay up.",
+     "means": "Short, wide things can.",
+     "next": "Add one more, or push the table gently."
+    },
+    {
+     "see": "Asks for the green grains or the water sac.",
+     "means": "Your child wants the whole cell.",
+     "next": "Draw them on slips and put them in the right model. The water sac goes in the middle."
+    }
+   ],
+   "safety": "No plastic bags. Small things: choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

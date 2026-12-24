@@ -1,0 +1,131 @@
+{
+ "topic": "echoing-patterns",
+ "understand": {
+  "what": "echo = listen to a short pattern first, then give it back",
+  "keep": "three things to keep: how many sounds, which sounds, and where the slow and quick ones are",
+  "speed": "a little slower or faster is still an echo | a pause to think is fine",
+  "words": "words can carry a rhythm: pear is one slow clap, ap-ple is two quick ones",
+  "how-sure": "in one study children copied a rhythm better with words and claps than with claps alone | nobody has found how long a pattern a child of a given age can echo"
+ },
+ "can": {
+  "voice": {"claim": "produce", "does": "gives back a short sound made with the voice"},
+  "rhythm": {"claim": "produce", "does": "gives back slow and quick claps in the same order"},
+  "hear": {"claim": "recognize", "does": "hears which of two answers was the echo, and what was different in the other"},
+  "lead": {"claim": "transfer", "does": "makes a pattern for the adult and notices a slip in the echo"},
+  "carry": {"claim": "produce", "does": "keeps a short pattern in mind on the way to somebody else"}
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "echo-in-the-hills",
+   "can": "voice", "mode": "DO", "judge": "adult", "medium": "adult", "level": 1, "gen": "adultCard",
+   "params": {"slots": {}, "rows": [
+    {"call": "\"yoo-hoo\", high, then low", "listen": "first high, then low", "more": "\"yoo-hoo-hoo\", high, low, low"},
+    {"call": "\"mmm, mm\", a long hum, then a short one", "listen": "first long, then short", "more": "a long hum, then two short ones"},
+    {"call": "\"psst, psst\", two whispers", "listen": "two whispers, then nothing", "more": "\"psst, psst, shhh\""},
+    {"call": "\"ooh-up\", one sound that slides from low to high", "listen": "a slide that goes up", "more": "a slide up, then a slide down"}
+   ]},
+   "materials": "none",
+   "setup": "face each other | say: we are in the hills; I call, and the hills call back; you are the hills",
+   "ask": "adult does: {call} | stop, open a hand toward child, wait about five seconds | listen for: {listen} | three times the same, then a new one | then swap: child calls, you are the hills | exact notes do not matter",
+   "watch": [
+    {"see": "gives it back after you have stopped", "means": "may be listening first, then answering", "next": "try: {more}"},
+    {"see": "makes the sound together with you", "means": "joining in often comes before echoing", "next": "whisper: the hills listen first; lower your hand when it is their turn"},
+    {"see": "answers with another sound or with words", "means": "may have heard a talk, not an echo", "next": "say: that was an answer; can the hills say just what I said?"},
+    {"see": "gives it back much louder", "means": "calling out is fun", "next": "say: now the hills are asleep; do it in a whisper"},
+    {"see": "says nothing", "means": "may be shy, or need time", "next": "let a toy be the hills; you speak for it once, then wait again"}
+   ],
+   "safety": "no shouting, not near an ear"
+  },
+  {
+   "id": "clap-the-fruit",
+   "can": "rhythm", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"slots": {}, "rows": [
+    {"fruit": "pear, ap-ple", "claps": "one slow clap, then two quick ones", "easier": "pear", "harder": "pear, ap-ple, pear"},
+    {"fruit": "ap-ple, pear", "claps": "two quick claps, then a slow one", "easier": "ap-ple", "harder": "ap-ple, pear, pear"},
+    {"fruit": "pear, pear, ap-ple", "claps": "two slow claps, then two quick ones", "easier": "pear, ap-ple", "harder": "pear, pear, ap-ple, pear"},
+    {"fruit": "ap-ple, ap-ple, pear", "claps": "two quick, two quick, then a slow one", "easier": "ap-ple, pear", "harder": "ap-ple, ap-ple, pear, pear"}
+   ]},
+   "materials": "paper and a crayon: draw three pears and three apples, each on its own piece",
+   "setup": "practise first: say pear with one slow clap, ap-ple with two quick claps | keep the drawings beside you",
+   "ask": "1 adult says and claps: {fruit} | child gives it back with words and claps | 2 adult claps it with no words: {claps} | child claps it back | 3 say: which fruit did I clap? | child lays the drawings in a row, from left to right: {fruit} | then child claps a row for you to guess",
+   "watch": [
+    {"see": "slow and quick ones come back in the same order", "means": "may be keeping the rhythm, not only the number", "next": "try: {harder}"},
+    {"see": "right number, but every clap the same", "means": "may have heard how many, not yet slow and quick", "next": "say the words again and stretch the word pear"},
+    {"see": "goes on clapping", "means": "the end may not be clear", "next": "close your fists at the end and say: stop"},
+    {"see": "has the words right and loses the claps", "means": "two jobs at once are hard", "next": "adult claps while child says it; then try only: {easier}"},
+    {"see": "lays the drawings in another order", "means": "may read the row from the other end, or have lost one", "next": "clap once more and touch a drawing for each word"}
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | clap softly, not near ears"
+  },
+  {
+   "id": "which-toy-was-the-echo",
+   "can": "hear", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"slots": {}, "swap": ["a", "b"], "rows": [
+    {"mine": "tap, tap, tap", "a": "tap, tap, tap", "b": "tap, tap", "diff": "one tap was missing"},
+    {"mine": "tap, tap, scratch", "a": "tap, tap, scratch", "b": "tap, scratch, tap", "diff": "the scratch came too early"},
+    {"mine": "one slow tap, then two quick ones", "a": "one slow tap, then two quick ones", "b": "three taps, all the same speed", "diff": "three taps are right, but the slow and quick got lost"},
+    {"mine": "tap, tap", "a": "tap, tap", "b": "tap, scratch", "diff": "the last sound was another one"}
+   ]},
+   "materials": "two toys, Pip and Lulu | a cardboard box or a table to tap on",
+   "setup": "adult plays for both toys, with a toy's paw or own finger | same loudness for both",
+   "ask": "say: one toy gives me an echo, the other makes a slip | adult plays: {mine} | Pip plays: {a} | Lulu plays: {b} | ask: who gave me the echo? put your hand on that one | then: show the other one how it goes | the slip: {diff} | three rounds; change which toy slips",
+   "watch": [
+    {"see": "picks the echo and plays it for the other toy", "means": "may hear the difference and know how to mend it", "next": "child plays the toys, you say who was the echo"},
+    {"see": "picks the echo, but cannot play it", "means": "the ear may be ahead of the hand", "next": "do it together, slowly, and say the sounds aloud"},
+    {"see": "picks the same toy each round", "means": "may like that toy best", "next": "use two cushions in place of the toys"},
+    {"see": "picks the one that played last", "means": "the last sound stays in the ear", "next": "play yours again between the two"},
+    {"see": "points to the slip and laughs", "means": "may have heard it, and slips are fun", "next": "ask: what was funny about it?"}
+   ],
+   "safety": "tap softly, not near ears"
+  },
+  {
+   "id": "i-am-your-echo",
+   "can": "lead", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"slots": {
+    "with": ["your voices", "hands on your own knees", "fingers on a cardboard box"],
+    "slip": ["add one sound at the end", "make the last sound a very different one", "do it much, much too slowly"]
+   }},
+   "materials": "for the box version, a cardboard box; otherwise none",
+   "setup": "child is the leader | today you both use {with}",
+   "ask": "say: you make a short one, and I am your echo | give two good echoes | the third time, slip on purpose: {slip} | keep a normal face and wait | ask only if nothing happens: was that yours? show me how it goes | then echo it well",
+   "watch": [
+    {"see": "stops you, laughs or does it again for you", "means": "may be comparing your echo with own pattern", "next": "make a smaller slip next time"},
+    {"see": "does not mind the slip", "means": "may not have noticed, or lets it pass", "next": "make the slip bigger and funnier"},
+    {"see": "says a slow echo is an echo too", "means": "a good point: speed may change a little", "next": "say: true; and this one? leave one sound out"},
+    {"see": "plays something very long", "means": "enjoys leading", "next": "say: my ears hold only a few; echo the last bit"},
+    {"see": "plays another one each time and cannot say how it went", "means": "making new ones is easier than doing the same twice", "next": "ask for a tiny one: two sounds"}
+   ],
+   "safety": "not loud near an ear"
+  },
+  {
+   "id": "bring-it-to-someone",
+   "can": "carry", "mode": "DO", "judge": "adult", "medium": "adult", "level": 3, "gen": "adultCard",
+   "params": {"slots": {
+    "who": ["a toy on the other side of the room", "a toy on a chair just outside the room", "another person at home who did not hear it"]
+   }, "rows": [
+    {"pattern": "pat, clap", "help": "say the names of the sounds on the way"},
+    {"pattern": "clap, clap, pat", "help": "whisper it on the way"},
+    {"pattern": "one slow clap, then two quick ones", "help": "whisper on the way: pear, ap-ple"}
+   ]},
+   "materials": "{who}",
+   "setup": "pat = both hands on own knees | the one who gets it: {who}",
+   "ask": "say: this is a message with no words; {pattern} | child gives it back to you once | then: walk over and play it there | listen from where you are | then child brings back a new one for you",
+   "watch": [
+    {"see": "plays the same sounds there", "means": "may have kept it in mind on the way", "next": "go a longer way, or add one sound"},
+    {"see": "taps or whispers it while walking", "means": "has found a way to keep it", "next": "say: you took it along with you; I do that too"},
+    {"see": "arrives and plays something else", "means": "it got lost on the way", "next": "say: messages get lost; let us try this: {help}"},
+    {"see": "comes back to hear it again", "means": "a sensible thing to do", "next": "play it again, as often as child likes"},
+    {"see": "stays there to play", "means": "the trip was the fun", "next": "go along and echo what child plays"}
+   ],
+   "safety": "clear floor, walk, no running, away from stairs"
+  }
+ ],
+ "left_out": {
+  "copying pats, claps and stamps face to face": "rhythm-with-body has it",
+  "an answer that is not a copy": "call-and-response has it",
+  "a pattern that goes round and round": "repeating-sounds-and-patterns has it",
+  "singing the exact notes": "never marked; singing grows over years",
+  "any screen task": "needs a partner who waits and listens; no game for hearing a rhythm slip yet"
+ }
+}

@@ -1,0 +1,505 @@
+{
+ "topic": "copy-paste-and-drag-drop-operations",
+ "understand": {
+  "clip": "copy and cut put something on a clipboard you do not see; paste brings it out, as often as you like",
+  "last": "plain paste gives the last thing; some computers can also show a history, if it is turned on",
+  "cut": "after cutting text, paste soon; if it is lost, undo first",
+  "drag": "dragging inside one drive moves; dragging to another drive copies",
+  "look": "before you let go, look at the small sign beside the arrow"
+ },
+ "can": {
+  "orig": {
+   "claim": "recognize",
+   "does": "says whether the old one stays"
+  },
+  "clip": {
+   "claim": "transfer",
+   "does": "follows what is on the clipboard"
+  },
+  "files": {
+   "claim": "produce",
+   "does": "copies and moves practice files and checks both places"
+  },
+  "slips": {
+   "claim": "explain",
+   "does": "shows with paper what cut, copy and paste do"
+  },
+  "which": {
+   "claim": "explain",
+   "does": "chooses a way and gives a reason"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "copy-moves-it": {
+   "looks": "thinks a copy takes the old one away",
+   "suggests": "copy and cut feel alike",
+   "next": "ask: is the first one still there? look"
+  },
+  "move-leaves-one": {
+   "looks": "thinks the old one stays",
+   "suggests": "may expect the computer to keep one to be safe",
+   "next": "look in the old place"
+  },
+  "drag-rule-is-new": {
+   "looks": "does not know what dragging does here",
+   "suggests": "the rule cannot be seen; it depends on the drive and on held keys",
+   "next": "ask: is it the same drive or another one?"
+  },
+  "keeps-the-first": {
+   "looks": "thinks the first copy stays",
+   "suggests": "may think the second one must wait",
+   "next": "copy two words and paste"
+  },
+  "keeps-both": {
+   "looks": "thinks it collects things",
+   "suggests": "some computers do show a history, plain paste does not use it",
+   "next": "copy two words and paste"
+  },
+  "paste-empties-it": {
+   "looks": "thinks pasting uses it up",
+   "suggests": "a real thing in the hand would be gone",
+   "next": "paste three times"
+  },
+  "erase-taken-for-cut": {
+   "looks": "takes erasing for cutting",
+   "suggests": "the word vanishes in both",
+   "next": "cut one word, erase another, paste after each"
+  },
+  "looks-in-the-bin": {
+   "looks": "looks for text in the bin",
+   "suggests": "files go there, text does not",
+   "next": "ask: was it a file?"
+  },
+  "pastes-beside": {
+   "looks": "thinks the marked word stays",
+   "suggests": "may not know that it is replaced",
+   "next": "try it and undo it"
+  },
+  "style-comes-along": {
+   "looks": "expects the look to come too",
+   "suggests": "it does with plain paste in many programs",
+   "next": "paste once with and once without formatting"
+  },
+  "one-program-only": {
+   "looks": "thinks a program keeps its own copies",
+   "suggests": "may think of programs as closed boxes",
+   "next": "copy in one, paste in another"
+  },
+  "expects-to-see-it": {
+   "looks": "waits for a sign",
+   "suggests": "copying gives none",
+   "next": "paste, then undo"
+  },
+  "another-guess": {
+   "looks": "picks something that does not fit",
+   "suggests": "may be a guess",
+   "next": "try it on a practice page"
+  }
+ },
+ "lines": {
+  "orig": "afterwards, is there still one in the old place?",
+  "orig.stay": "this makes a copy: one in the old place and one in the new",
+  "orig.leave": "this moves it: the old place is empty",
+  "clip.two": "what appears?",
+  "clip.two.why": "plain paste gives the last thing you copied",
+  "clip.twice": "what appears?",
+  "clip.twice.why": "pasting does not use it up; it stays until you copy something else",
+  "clip.erase": "what appears?",
+  "clip.erase.why": "Backspace takes away without keeping; only copy and cut put something on the clipboard",
+  "clip.lost": "what brings it back?",
+  "clip.lost.why": "the page remembers its last steps; undo soon, and before you close it",
+  "clip.mark": "what happens?",
+  "clip.mark.why": "what is marked is replaced, by pasting as well as by typing",
+  "clip.style": "how does it look in your letter?",
+  "clip.style.why": "without formatting, only the letters come along",
+  "clip.other": "what appears?",
+  "clip.other.why": "the clipboard belongs to the computer, not to one program",
+  "clip.unseen": "did it work?",
+  "clip.unseen.why": "copying shows nothing; pasting is the test",
+  "orig.other": "dragging to another drive makes a copy, so one stays",
+  "orig.same": "dragging inside the same drive moves the file, so the old place is empty",
+  "orig.keycopy": "Ctrl on Windows and Option on a Mac turn dragging into copying",
+  "orig.keymove": "Shift on Windows and Command on a Mac turn dragging to another drive into moving"
+ },
+ "tasks": [
+  {
+   "id": "does-the-old-one-stay",
+   "can": "orig",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "orig",
+    "groups": {
+     "stay": "yes, one stays",
+     "leave": "no, it has moved"
+    },
+    "items": [
+     {
+      "t": "Copy a word, then paste it",
+      "g": "stay",
+      "e": {
+       "leave": "copy-moves-it"
+      }
+     },
+     {
+      "t": "Copy a file, then paste it in another folder",
+      "g": "stay",
+      "e": {
+       "leave": "copy-moves-it"
+      }
+     },
+     {
+      "t": "Windows: drag a file to a USB drive",
+      "g": "stay",
+      "e": {
+       "leave": "drag-rule-is-new"
+      },
+      "w": "other"
+     },
+     {
+      "t": "Mac: drag a file to a USB drive",
+      "g": "stay",
+      "e": {
+       "leave": "drag-rule-is-new"
+      },
+      "w": "other"
+     },
+     {
+      "t": "Windows: drag to a folder, Ctrl held down",
+      "g": "stay",
+      "e": {
+       "leave": "drag-rule-is-new"
+      },
+      "w": "keycopy"
+     },
+     {
+      "t": "Mac: drag to a folder, Option held down",
+      "g": "stay",
+      "e": {
+       "leave": "drag-rule-is-new"
+      },
+      "w": "keycopy"
+     },
+     {
+      "t": "Cut a word, then paste it",
+      "g": "leave",
+      "e": {
+       "stay": "move-leaves-one"
+      }
+     },
+     {
+      "t": "Windows: cut a file, then paste it elsewhere",
+      "g": "leave",
+      "e": {
+       "stay": "move-leaves-one"
+      }
+     },
+     {
+      "t": "Windows: drag to a folder on the same drive",
+      "g": "leave",
+      "e": {
+       "stay": "drag-rule-is-new"
+      },
+      "w": "same"
+     },
+     {
+      "t": "Mac: drag to a folder on the same disk",
+      "g": "leave",
+      "e": {
+       "stay": "drag-rule-is-new"
+      },
+      "w": "same"
+     },
+     {
+      "t": "Windows: drag to a USB drive, Shift held down",
+      "g": "leave",
+      "e": {
+       "stay": "drag-rule-is-new"
+      },
+      "w": "keymove"
+     },
+     {
+      "t": "Mac: drag to a USB drive, Command held down",
+      "g": "leave",
+      "e": {
+       "stay": "drag-rule-is-new"
+      },
+      "w": "keymove"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-will-paste-give",
+   "can": "clip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "clip",
+    "items": [
+     {
+      "id": "two",
+      "show": "You copy sun. Then you copy moon. Then you paste.",
+      "a": "moon",
+      "no": {
+       "sun": "keeps-the-first",
+       "sun moon": "keeps-both"
+      }
+     },
+     {
+      "id": "twice",
+      "show": "You copy sun. You paste, and paste again.",
+      "a": "sunsun",
+      "no": {
+       "sun": "paste-empties-it",
+       "nothing": "paste-empties-it"
+      }
+     },
+     {
+      "id": "erase",
+      "show": "You copy sun. Then you mark moon and erase it with Backspace. Then you paste.",
+      "a": "sun",
+      "no": {
+       "moon": "erase-taken-for-cut",
+       "nothing": "paste-empties-it"
+      }
+     },
+     {
+      "id": "lost",
+      "show": "You cut sun. Before pasting you copy moon. Now sun is nowhere on the page.",
+      "a": "undo, until sun is there again",
+      "no": {
+       "paste two times, one after the other": "keeps-both",
+       "look for sun in the recycle bin": "looks-in-the-bin"
+      }
+     },
+     {
+      "id": "mark",
+      "show": "You copy sun. You mark moon in the text and paste.",
+      "a": "sun takes the place of moon",
+      "no": {
+       "sun stands beside moon, and both are there": "pastes-beside",
+       "moon is copied too": "keeps-both"
+      }
+     },
+     {
+      "id": "style",
+      "show": "On a web page a word is big and red. You copy it and choose to paste without formatting.",
+      "a": "like the rest of your letter",
+      "no": {
+       "big and red, as on the page": "style-comes-along",
+       "as a small picture of the word": "another-guess"
+      }
+     },
+     {
+      "id": "other",
+      "show": "You copy sun in the browser. You go to your letter and paste.",
+      "a": "sun",
+      "no": {
+       "the whole web page": "another-guess",
+       "nothing, it is another program": "one-program-only"
+      }
+     },
+     {
+      "id": "unseen",
+      "show": "You mark sun and press the keys for copy. Nothing on the screen changes.",
+      "a": "it may have; paste to see",
+      "no": {
+       "no, or you would see two": "expects-to-see-it",
+       "no, copying only works with files": "another-guess"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-boxes-one-slip",
+   "can": "slips",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "steps": "copy cat, paste it on sheet two, paste it once more",
+      "end": "cat on sheet one, twice on sheet two"
+     },
+     {
+      "steps": "cut dog, paste it on sheet two",
+      "end": "dog only on sheet two"
+     },
+     {
+      "steps": "cut cat, copy dog, paste on sheet two",
+      "end": "dog on both sheets; cat is gone, and only undo would bring it back"
+     }
+    ]
+   },
+   "materials": "two sheets of paper as two pages | paper slips and a pencil | a small plate as the clipboard",
+   "setup": "write cat and dog on two slips and lay them on sheet one | the plate holds one word only; a new one takes the place of the old",
+   "ask": "learner plays the computer and does exactly this: {steps} | copy: write a second slip for the plate | cut: put the slip itself on the plate | paste: write a slip like the one on the plate and lay it down; the plate stays full | ask: what lies where now? | answer: {end} | then do the same on a computer and compare",
+   "watch": [
+    {
+     "see": "keeps the plate full after pasting",
+     "means": "may understand that paste does not use it up",
+     "next": "ask: when does the plate change?"
+    },
+    {
+     "see": "takes the slip from the plate to paste",
+     "means": "natural with real things",
+     "next": "ask: what happens on the computer if you paste twice?"
+    },
+    {
+     "see": "says: my computer remembers more than one",
+     "means": "true when a history is turned on",
+     "next": "say: plain paste still gives the last one"
+    },
+    {
+     "see": "wants a bin beside the plate",
+     "means": "a good question",
+     "next": "say: for files there is a bin; for text there is undo"
+    }
+   ],
+   "safety": "paper slips: keep small bits away from a child under 3 or one who mouths things"
+  },
+  {
+   "id": "one-file-two-folders",
+   "can": "files",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dev": "a Windows computer or a Chromebook",
+      "way": "copy with Ctrl and C, paste with Ctrl and V",
+      "result": "a file in both folders"
+     },
+     {
+      "dev": "a Windows computer or a Chromebook",
+      "way": "cut with Ctrl and X, paste with Ctrl and V",
+      "result": "a file in the second folder only; it leaves the first at the moment of pasting"
+     },
+     {
+      "dev": "a Mac",
+      "way": "copy with Command and C, then Option, Command and V",
+      "result": "a file in the second folder only; with Command and V alone it would be in both"
+     },
+     {
+      "dev": "a Windows computer or a Mac",
+      "way": "drag it into the second folder with the mouse",
+      "result": "a file in the second folder only, since both folders are on the same drive"
+     }
+    ]
+   },
+   "materials": "{dev} | a practice file | two empty folders, called one and two, on the desktop, on a Chromebook in the Files app",
+   "setup": "put the practice file into folder one; folder two is empty | open both folders beside each other",
+   "ask": "way: {way} | ask first: where will the file be afterwards, in one, in two or in both? | do it | look in both | answer: {result} | ask: how could you do it so that it comes out the other way?",
+   "watch": [
+    {
+     "see": "looks in both folders before saying it worked",
+     "means": "checks, which is the best habit here",
+     "next": "ask: which way for a photo you must not lose?"
+    },
+    {
+     "see": "lets go on the wrong folder",
+     "means": "happens to everybody",
+     "next": "undo works for files too: Ctrl and Z on Windows, Command and Z on a Mac; on a Chromebook pull it back"
+    },
+    {
+     "see": "expects cut to erase the file at once",
+     "means": "true for text",
+     "next": "look: on Windows the file only turns pale until it is pasted"
+    },
+    {
+     "see": "thinks both files change together",
+     "means": "two copies go their own ways",
+     "next": "write a word in one and open the other"
+    }
+   ],
+   "safety": "practice files only | a child uses only a machine and an account that a grown-up has allowed"
+  },
+  {
+   "id": "which-way-would-you-take",
+   "can": "which",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "the only photos of a journey should also be on a USB drive",
+      "view": "copy, choose Eject before pulling the drive out, and check that they open there before anything is erased"
+     },
+     {
+      "case": "a sentence should stand three lines higher in your letter",
+      "view": "cut and paste at once, or drag it; undo if it goes wrong"
+     },
+     {
+      "case": "forty files in the wrong folder of the same drive",
+      "view": "mark them all, then drag, or cut and paste; look in both folders"
+     },
+     {
+      "case": "one sentence from a web page goes into a letter about a sea animal",
+      "view": "copy, paste without formatting, and write down where it comes from"
+     }
+    ]
+   },
+   "materials": "none, or practice files to try it on",
+   "setup": "case: {case}",
+   "ask": "ask: copy, cut or drag? why? what could go wrong? | one view: {view} | ask: how would you check that nothing is lost?",
+   "watch": [
+    {
+     "see": "thinks of what could be lost",
+     "means": "may choose by risk, not by habit",
+     "next": "ask: what if the power failed half-way?"
+    },
+    {
+     "see": "always takes the same way",
+     "means": "one safe way is fine",
+     "next": "ask: when would it be a nuisance?"
+    },
+    {
+     "see": "copies text without saying where it is from",
+     "means": "often not thought about",
+     "next": "say: name the page or the writer, so that others can look"
+    }
+   ],
+   "safety": "real photos and files: grown-up or owner decides; practice files for trying out"
+  }
+ ],
+ "left_out": {
+  "which keys, on which machine": "keyboard-typing-and-shortcuts and keyboard-shortcuts-and-productivity",
+  "clipboard history step by step": "differs by maker and version; off at first on Windows",
+  "right-click list": "right-click-menus-and-context-actions"
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+  "https://support.apple.com/en-us/102650",
+  "https://support.google.com/chromebook/answer/183101",
+  "https://devblogs.microsoft.com/oldnewthing/20041112-00/?p=37323",
+  "https://support.microsoft.com/en-us/windows/using-the-clipboard-30375039-ce71-9fe4-5b30-21b7aab6b13f",
+  "https://support.apple.com/guide/mac-help/mchl40d5b86b/mac (summary only)"
+ ]
+}

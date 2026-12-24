@@ -1,0 +1,292 @@
+{
+ "topic": "mark-making-fundamentals",
+ "understand": {
+  "press": "pressing harder makes a darker or thicker mark with a crayon or pencil",
+  "speed": "fast and slow lines look different",
+  "body": "fingers, elbow and shoulder make marks of different sizes",
+  "purpose": "you can choose a mark for what you want it to do"
+ },
+ "can": {
+  "press": {
+   "claim": "produce",
+   "does": "changes how hard they press while drawing a line"
+  },
+  "again": {
+   "claim": "produce",
+   "does": "makes a mark, then makes one like it, or an opposite one"
+  },
+  "body": {
+   "claim": "explain",
+   "does": "finds out how the mark changes when a different part of the arm moves"
+  },
+  "how": {
+   "claim": "explain",
+   "does": "works out how a mark was made by trying"
+  },
+  "choose": {
+   "claim": "produce",
+   "does": "chooses marks to suggest a surface or a place"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "whisper-line",
+   "can": "press",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sheet": [
+      "plain paper",
+      "a paper bag cut open",
+      "the inside of a flattened box"
+     ],
+     "story": [
+      "starts as a whisper and ends as a shout",
+      "starts as a shout and ends as a whisper"
+     ]
+    }
+   },
+   "materials": "a dark crayon with the wrapper off, or a soft pencil | {sheet}",
+   "setup": "taped down | something firm underneath",
+   "ask": "say: this line {story} | do one in the air together | ask: can you make one? how do you make it change? | answer: press harder for darker, more lightly for paler",
+   "watch": [
+    {
+     "see": "presses more or less on the way and the line changes",
+     "means": "may be steering the pressure",
+     "next": "ask: can it get loud and quiet three times?"
+    },
+    {
+     "see": "makes the whole line equally dark",
+     "means": "light pressing is hard for a small hand",
+     "next": "draw one yourself, holding it loosely and hardly touching the paper"
+    },
+    {
+     "see": "makes it louder with the voice, not the hand",
+     "means": "has the idea in another way",
+     "next": "do both together, voice and hand"
+    },
+    {
+     "see": "tears the paper or breaks the tip",
+     "means": "found out how hard is too hard",
+     "next": "use cardboard next, and take any broken bits away"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | pencil: sit down to use it, not near eyes"
+  },
+  {
+   "id": "one-more-just-like-it",
+   "can": "again",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "tool": [
+      "a crayon",
+      "a pencil",
+      "a washable marker"
+     ],
+     "notice": [
+      "how long it is",
+      "whether it bends or goes straight",
+      "where it starts and where it stops"
+     ]
+    }
+   },
+   "materials": "paper and {tool}",
+   "setup": "child makes any mark first; it need not be a picture of anything",
+   "ask": "say what you see in it: {notice} | ask: can you make another one just like it? | then: now one that is as different as can be? | ask: what did your hand do this time?",
+   "watch": [
+    {
+     "see": "makes one much like it, then one clearly different",
+     "means": "may be making marks on purpose",
+     "next": "you make one, child makes its opposite"
+    },
+    {
+     "see": "makes a new mark each time",
+     "means": "inventing, or it was hard to repeat",
+     "next": "ask: which two are most alike?"
+    },
+    {
+     "see": "makes them alike but cannot say how",
+     "means": "hands often know before words",
+     "next": "watch, and say it for them: round and round, slowly"
+    },
+    {
+     "see": "is cross that it is not exactly the same",
+     "means": "no two marks are exactly the same",
+     "next": "make two of your own and look for the difference"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | washable, child-safe materials, not for eating | pencil: sit down to use it, not near eyes"
+  },
+  {
+   "id": "small-arm-big-arm",
+   "can": "body",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sheet": [
+      "newspaper sheets on the floor",
+      "a paper bag cut open, on a table",
+      "a flattened box against a wall"
+     ]
+    }
+   },
+   "materials": "{sheet}, taped down | a thick crayon in a strong color that shows on it",
+   "setup": "room for the whole arm to swing | same mark every time: round and round",
+   "ask": "say: go round and round with only your fingers moving | then: now from your elbow | then: now your whole arm, from the shoulder | ask: what happened to the circles? | what usually happens: they get bigger as more of the arm moves | any wobbly loop is fine",
+   "watch": [
+    {
+     "see": "makes bigger loops and says so",
+     "means": "may link the arm to the mark",
+     "next": "ask: which one is easiest to do slowly?"
+    },
+    {
+     "see": "moves the whole arm for all three",
+     "means": "a small finger movement is hard",
+     "next": "rest the arm on the table, floor or wall for the first one"
+    },
+    {
+     "see": "makes small loops with a big arm",
+     "means": "that can be done too",
+     "next": "ask: how big can it go?"
+    },
+    {
+     "see": "goes off the paper",
+     "means": "the arm is bigger than the sheet",
+     "next": "tape on more paper, or do it with a wet sponge on dry pavement"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | wall: cover it well, crayon may go over the edge | clear space round the elbow | sponge: no biting off bits | water: a little, stay close, empty it at once after | pavement: away from cars, cool to the back of your hand"
+  },
+  {
+   "id": "how-was-it-made",
+   "can": "how",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "order": [
+      "put the first one higher up on the page",
+      "put the first one lower down on the page"
+     ]
+    },
+    "rows": [
+     {
+      "one": "pressing hard",
+      "two": "hardly pressing",
+      "tell": "pressing hard is darker and covers more; hardly pressing is pale with paper showing through"
+     },
+     {
+      "one": "with the tip",
+      "two": "with the crayon lying on its side",
+      "tell": "the tip makes a thin line; the side makes a wide, pale band"
+     },
+     {
+      "one": "as fast as I could",
+      "two": "as slowly as I could",
+      "tell": "the slow one often has small wobbles; the fast one is often smoother and may run past the place where it was meant to stop"
+     }
+    ]
+   },
+   "materials": "a crayon with the wrapper off | paper",
+   "setup": "child looks away while you make two lines, about as long as your hand: {one}; {two} | {order} | hum while you draw, so that the sound does not tell",
+   "ask": "ask: I made one {one}, and one {two}. which is which? | let child try both ways on the paper before choosing | ask: how did you find out? | how to tell: {tell}",
+   "watch": [
+    {
+     "see": "tries both ways, then compares",
+     "means": "may be testing instead of guessing",
+     "next": "swap: child makes two, you find out"
+    },
+    {
+     "see": "picks the right one at once",
+     "means": "with two to choose from it can be luck",
+     "next": "ask for the clue, then try another pair"
+    },
+    {
+     "see": "picks the other one",
+     "means": "the clue may be hard to see",
+     "next": "make both again while child watches"
+    },
+    {
+     "see": "wants to make lines, not guess",
+     "means": "making is how you learn to see it",
+     "next": "make many of both kinds together"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "marks-for-a-place",
+   "can": "choose",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "tool": [
+      "one dark crayon",
+      "a stick of chalk, on dark paper or a flattened brown box",
+      "a washable marker"
+     ],
+     "place": [
+      "long grass in the wind",
+      "a stony path",
+      "a night with heavy rain",
+      "the sea on a windy day"
+     ]
+    }
+   },
+   "materials": "paper | {tool}",
+   "setup": "no outlines first, only marks",
+   "ask": "say: what marks would make {place}? | wait | if stuck, ask what it would be like to touch or to walk through | child decides when it is full enough",
+   "watch": [
+    {
+     "see": "tries different marks and keeps some",
+     "means": "is choosing marks for a purpose",
+     "next": "ask: which mark did the most work?"
+    },
+    {
+     "see": "draws a thing that lives there",
+     "means": "a place can start with who is in it",
+     "next": "ask: what is all around it?"
+    },
+    {
+     "see": "uses one mark over the whole sheet",
+     "means": "one mark can make a place",
+     "next": "ask: is it the same near and far away?"
+    },
+    {
+     "see": "stops after a few marks",
+     "means": "that may be enough",
+     "next": "ask: is it finished? and take the answer"
+    }
+   ],
+   "safety": "caps, chalk and crayon bits and marker caps: choking risk under 3 or if child mouths things | washable, child-safe materials, not for eating"
+  }
+ ],
+ "left_out": {
+  "how to hold the pencil": "grip changes with time; not the skill here",
+  "rows of equal lines as an exercise": "dull at this age, and tests hand control",
+  "trying many tools": "covered by art-materials-exploration",
+  "moving like a snail or like rain": "covered by drawing-and-scribbling",
+  "shading": "a later topic"
+ }
+}

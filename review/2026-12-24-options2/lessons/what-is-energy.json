@@ -1,0 +1,11 @@
+{
+ "id": "what-is-energy",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Energy is a type of matter\", \"Energy is the ability to cause change or do work\", \"Energy is only found in batteries\", \"Energy is the same as force\"]",
+   "new": "  options: [\"Energy is a type of matter\", \"Energy is the ability to cause change or do work\", \"Energy is only found inside of batteries\", \"Energy is the same as force\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "topic": "square-identification",
+ "understand": {
+  "both-rules": "square = four sides the same length AND four square corners",
+  "any-way": "a square standing on a point is still a square",
+  "any-size": "big or small makes no difference",
+  "not-enough": "four equal sides can lean over into a slanted diamond | four square corners can belong to a longer rectangle"
+ },
+ "can": {
+  "find": {"claim":"recognize","does":"finds every square, turned ones too, among rectangles and slanted diamonds"},
+  "build": {"claim":"produce","does":"picks four equal sides and sets square corners"},
+  "turn": {"claim":"explain","does":"says why it is the same shape seen from another side"},
+  "test": {"claim":"explain","does":"checks sides by folding and corners with a paper corner"},
+  "spot": {"claim":"transfer","does":"checks whether a real thing is a square or only close"}
+ },
+ "errors": {
+  "missed-a-plain-one": {"looks":"leaves out an ordinary square","suggests":"may have stopped early, or name not known yet","next":"name two together, then look again"},
+  "only-flat-ones": {"looks":"leaves out one standing on a point","suggests":"may think turning makes it a different shape","next":"turn a paper square slowly, ask at each stop"},
+  "ignores-side-lengths": {"looks":"picks a longer rectangle","suggests":"may go by four corners only","next":"fold corner to corner: do the edges meet?"},
+  "ignores-corners": {"looks":"picks a slanted diamond","suggests":"may go by equal sides only","next":"hold the corner of a sheet of paper against each corner"},
+  "any-shape": {"looks":"picks a clearly different shape","suggests":"name not known yet, or picking everything","next":"two shapes only: one square, one circle"}
+ },
+ "tasks": [
+  {"id":"find-easy","can":"find","mode":"CHECK","judge":"screen","medium":"screen","level":1,"gen":"findShapes","params":{"targets":["square"],"no":["circle","triangle"],"count":5,"turnRate":0.3},"items":6},
+  {"id":"find-near-misses","can":"find","mode":"CHECK","judge":"screen","medium":"screen","level":3,"gen":"findShapes","params":{"targets":["square"],"no":["rectangle","diamond"],"turnRate":0.6},"items":6},
+  {"id":"choose-four-sides","can":"build","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard",
+   "params": {"slots":{"stuff":["straws","strips of stiff paper","craft sticks"]}},
+   "materials": "{stuff}: four of one length, two clearly shorter | tape", "setup": "all six pieces mixed up on the table",
+   "ask": "ask child to make a square, choosing any pieces | then: how did you choose? | then adult puts one small piece of tape over each corner, holds the bottom still and pushes the top gently sideways so it leans | if a corner comes loose, move the sides by hand and keep the ends touching | ask: what changed, what stayed the same?",
+   "watch": [
+    {"see":"picks four the same and makes square corners","means":"may know both rules","next":"use the two short ones too: what shape can you make now?"},
+    {"see":"uses long and short pieces","means":"may be thinking of any four-sided shape","next":"lay the sides next to each other: do they match?"},
+    {"see":"after the push, says the sides are the same but the corners lean","means":"sees that equal sides are not enough","next":"push it back until a paper corner fits"},
+    {"see":"after the push, says it is still a square","means":"may go by equal sides only","next":"hold a paper corner in one corner: does it fit?"}],
+   "safety": "small objects and tape bits | choking risk under 3 or if child mouths things | poking risk: no running with sticks | stay close"},
+  {"id":"walk-around-it","can":"turn","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard",
+   "params": {"slots":{"made":["strips of tape on the floor","four towels or scarves of the same length, folded thin","chalk on the ground outside"]},"rows":[{"from":"at one corner","to":"in the middle of one side"},{"from":"in the middle of one side","to":"at one corner"}]},
+   "materials": "{made}", "setup": "adult makes a big square with {made} | child stands {from}, looking in",
+   "ask": "ask: what shape do you see? | child walks round and stops {to}: what shape is it now? | then: did the shape change, or did you move? how do you know?",
+   "watch": [
+    {"see":"same name from both places, says only the child moved","means":"may know that turning does not change a shape","next":"turn a small paper square on the table instead"},
+    {"see":"calls it a diamond when looking from a corner","means":"position may count as part of the shape | diamond is a common everyday word","next":"walk back slowly, stop often, name it each time; count sides"},
+    {"see":"uses another name from both places","means":"name square may not be known yet","next":"say square while walking along each side"},
+    {"see":"jumps in and out, will not talk","means":"moving first is fine","next":"count the corners by jumping on each one"}],
+   "safety": "no slipping: tape flat, cloths on carpet only | outside: away from traffic | chalk: not for a child who puts it in the mouth; draw away from traffic"},
+  {"id":"two-tests","can":"test","mode":"DO","judge":"adult","medium":"adult","level":3,"gen":"adultCard",
+   "params": {"slots": {}, "rows": [
+     {"shape": "a square turned to stand on a point", "fact": "It is a square: folded edges meet, and every corner fits.", "good": "does both tests, then says square", "good_means": "may be using both rules together", "half": "says square after one test", "half_means": "right name, but one test is not enough to be sure", "half_next": "do the other test, ask what it adds", "look": "says it is a diamond, not a square, whatever the tests show", "look_next": "turn it slowly until one side is at the bottom; ask: did the shape change?"},
+     {"shape": "a rectangle only a little longer than it is wide", "fact": "It is not a square: every corner fits, but folded edges do not meet.", "good": "says it is not a square because the folded edges do not meet, even after one test", "good_means": "right | one failed test settles it", "half": "tests only the corners, and says square", "half_means": "may hold one rule at a time | two is a lot", "half_next": "do the fold, ask what it adds", "look": "says square because it looks like one, whatever the tests show", "look_next": "adult cuts a true square; lay one on top of the other, see what sticks out"},
+     {"shape": "a slanted diamond with four equal sides", "fact": "It is not a square: folded edges meet, but the corners do not fit.", "good": "says it is not a square because the corners do not fit, even after one test", "good_means": "right | one failed test settles it", "half": "does only the fold, and says square", "half_means": "may hold one rule at a time | two is a lot", "half_next": "do the corner test, ask what it adds", "look": "says square because it looks like one, whatever the tests show", "look_next": "adult cuts a true square; lay one on top of the other, see what sticks out"}]},
+   "materials": "{shape}, cut from paper | a sheet of printer paper to test corners", "setup": "put {shape} in front of child | show both tests on another piece of paper: fold corner to opposite corner, do the edges meet? hold the sheet corner in each corner, does it fit? | for the adult to know, not to read out: {fact}",
+   "ask": "ask: what do you think it is? | then child does the tests | ask: what did you find out? is one test enough? | for the adult to know: one failed test is enough to say not a square; to say square, both must pass",
+   "watch": [
+    {"see": "{good}", "means": "{good_means}", "next": "find a paper napkin or sticky note, test that"},
+    {"see": "{half}", "means": "{half_means}", "next": "{half_next}"},
+    {"see": "{look}", "means": "look may count for more than the tests", "next": "{look_next}"},
+    {"see": "folding goes crooked", "means": "a hand skill, not a shape mistake", "next": "adult folds, child says meets or does not meet"}],
+   "safety": "adult does the cutting | keep scissors out of reach"},
+  {"id":"square-or-close","can":"spot","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard",
+   "params": {"slots":{"thing":["a floor or wall tile","a paper napkin","a book cover","a window pane","a sofa cushion"]}},
+   "materials": "{thing} | a strip of paper longer than one side; tape strips together for a long side | pencil | a sheet of printer paper", "setup": "adult marks the length of one side of {thing} on the paper strip | the adult checks too: real things vary | for the adult to know: the strip only shows whether the sides match; a square also needs square corners; a thing with rounded corners is only close to a square",
+   "ask": "ask: do you think all the sides of {thing} are the same length? How can this strip help us find out? | child holds the strip along the next side | if the sides match: hold a corner of the sheet in each corner, does it fit?",
+   "watch": [
+    {"see":"moves the strip to the next side and compares with the mark","means":"can test a real thing, not only look","next":"guess first with another thing, then test"},
+    {"see":"decides by looking only","means":"may not see a need to check yet","next":"adult says it looks close, tries the strip on one side"},
+    {"see":"holds the strip anywhere along the side","means":"lining up the end is the hard part","next":"show starting right at the corner"},
+    {"see":"finds one longer side and says it is not a square","means":"uses the side rule","next":"what is it called, then?"}],
+   "safety": "closed window only, within reach from the floor"}
+ ],
+ "left_out": {
+  "yes/no: is this one?": "young children may lean to one answer whatever the question",
+  "is a square also a rectangle?": "taught in rectangle-identification"
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "title": "Neighborhoods and communities",
+ "intro": "Your child is learning that a neighborhood is part of a town or city, and that a community is people who share something. They need not all know each other.",
+ "errors": {
+  "either-or": {
+   "means": "Young children often draw town and country side by side, since part and whole are hard.",
+   "next": "Draw one circle inside the other and put a dot in both."
+  },
+  "must-know-everybody": {
+   "means": "Your child may be thinking of friends or family.",
+   "next": "Ask, \"Do all the people in your town know each other?\""
+  },
+  "buildings-make-it": {
+   "means": "Buildings are what a person sees, so your child may go by them.",
+   "next": "Ask, \"What is left if everybody moves away?\""
+  },
+  "one-kind-of-place": {
+   "means": "Your child may know one kind of neighborhood best.",
+   "next": "Ask, \"Who lives near whom here?\""
+  },
+  "place-for-everything": {
+   "means": "Your child may take community for another word for town.",
+   "next": "Ask, \"Do they live near each other? What do they share?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have mixed up which end to start from.",
+   "next": "Read the question again and ask, \"What comes first?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may not have compared each pair.",
+   "next": "Take two at a time and ask, \"Which of these comes first?\""
+  }
+ },
+ "tasks": {
+  "place-in-a-place": {
+   "title": "Places inside places",
+   "about": "Your child orders places that lie inside each other."
+  },
+  "what-holds-them-together": {
+   "title": "What holds them together",
+   "about": "Your child tells what a community shares."
+  },
+  "in-both-at-once": {
+   "title": "In both at once",
+   "about": "Your child reasons about being part of several places at once."
+  },
+  "map-it-then-walk-it": {
+   "title": "Map it, then walk",
+   "materials": "Paper and a pencil.",
+   "setup": "Your child draws from memory the way from your door to a place nearby, as far as they can. On the walk, look for {look}.",
+   "say": "\"Take your drawing, and let's walk that way.\" Mark what was missing or in another place, and add {look}. At home ask, \"What had you never noticed? Why? Who uses this place who was not there today?\" If you cannot go out, look from a window or have somebody tell you the way.",
+   "watch": [
+    {
+     "see": "Changes the map after looking.",
+     "means": "Your child may see that a map can be checked.",
+     "next": "Draw the way again as a bird would see it."
+    },
+    {
+     "see": "Draws only your home and one other place.",
+     "means": "These may be the ones that count for your child.",
+     "next": "Ask, \"What do we pass on the way?\""
+    },
+    {
+     "see": "Draws buildings with nobody in them.",
+     "means": "That is common.",
+     "next": "Ask, \"Who did we meet? Where would you put them?\""
+    },
+    {
+     "see": "The map and the way do not match in size.",
+     "means": "Distances are hard to draw.",
+     "next": "Count steps between two places and compare."
+    }
+   ],
+   "safety": "An adult goes along. Stay on the sidewalk or the edge facing traffic, away from cars. Draw only when you stand still. Put no address or full name on a map you show to others or put online."
+  },
+  "where-does-it-end": {
+   "title": "Where does it end",
+   "materials": "Two sheets of paper and pencils.",
+   "setup": "Your child draws the neighborhood with a line around it. Ask {who}, whom you know, to do the same or tell where it ends.",
+   "say": "Compare the two. Ask, \"Where are the lines different? Why might that be? Is one of you wrong?\" No, because most neighborhoods have no sharp edge, though a town may draw one on a map for its own use. Then ask, \"What is just outside your line? What would make you count it in?\"",
+   "watch": [
+    {
+     "see": "Finds a reason why the lines differ.",
+     "means": "Your child may see that people know a place in their own ways.",
+     "next": "Ask a third person."
+    },
+    {
+     "see": "Says their own line is the right one.",
+     "means": "It is right for your child.",
+     "next": "Ask, \"Where would the mail carrier draw it?\""
+    },
+    {
+     "see": "Draws only one street, or the whole town.",
+     "means": "Both can be somebody's neighborhood.",
+     "next": "Ask, \"Which people do you meet there?\""
+    },
+    {
+     "see": "Is shy with the other person.",
+     "means": "That is fine.",
+     "next": "Your child writes the question, and you ask it."
+    }
+   ],
+   "safety": "Ask only people you know, with an adult there."
+  },
+  "make-it-better-for-whom": {
+   "title": "Better for whom",
+   "materials": "Paper and a pencil.",
+   "setup": "Make-believe: a neighborhood has this problem: {p}.",
+   "say": "\"Whom does it help if this changes?\" For example, {who}. \"Who may have doubts?\" For example: {but} Your child plans what to do, who does it, whom to ask first and how to check after a month. You speak for a doubter, and your child answers. Ask, \"Is there something like this where we live?\"",
+   "watch": [
+    {
+     "see": "Plans for people unlike themselves.",
+     "means": "Your child may see a community and not only their own street.",
+     "next": "Write a real letter together about something small."
+    },
+    {
+     "see": "Says, \"The mayor should do it.\"",
+     "means": "That is often part of the answer.",
+     "next": "Ask, \"How would the mayor find out? What could neighbors do?\""
+    },
+    {
+     "see": "Brushes the doubts aside.",
+     "means": "Your child is sure of the good idea.",
+     "next": "Ask, \"What would they need to say yes?\""
+    },
+    {
+     "see": "Has an idea that costs nothing.",
+     "means": "That is good to try first.",
+     "next": "Ask, \"Who would start?\""
+    }
+   ],
+   "safety": "Your child does not pick up trash without an adult, gloves and a safe place. No broken glass, no needles and no work near traffic.",
+   "values": {
+    "who pays for a bench? will it be loud under my window?": "Who pays for a bench? Will it be loud under my window?",
+    "drivers who are late, the bus that has to pass, the shop that gets its goods by truck": "What about late drivers, the bus that has to pass and the shop that gets goods by truck?",
+    "who owns it? what should it become, and who will look after it in winter?": "Who owns it? What should it become, and who will look after it in winter?"
+   }
+  }
+ },
+ "lines": {
+  "inCity": "Each place lies inside the next. Order them from smallest to largest. Tap them in order. Then tap the check mark.",
+  "inCity.why": "Kitchen, building, neighborhood, city, country: each one is inside the next.",
+  "inLand": "Each place lies inside the next. Order them from smallest to largest. Tap them in order. Then tap the check mark.",
+  "inLand.why": "The barn is on the farm, then the valley, the country and the continent.",
+  "inTown": "Each place lies inside the next. Order them from smallest to largest. Tap them in order. Then tap the check mark.",
+  "inTown.why": "The shelf is in the bakery, then the street, neighborhood and town.",
+  "hold": "Every one of these is a community. What holds it together? Tap one. Then tap the check mark.",
+  "hold.p": "They share the place where they live.",
+  "hold.i": "They share something they love to do, wherever they live.",
+  "hold.g": "They want to get one job done, and they work for it.",
+  "both.oak": "Does Lin live in Dale? Tap one. Then tap the check mark.",
+  "both.oak.why": "A neighborhood lies inside its town, so Lin is in both at once.",
+  "both.big": "Which has more people? Tap one. Then tap the check mark.",
+  "both.big.why": "Dale counts the people of all six, Oak Hill among them.",
+  "both.know": "Are the others part of Lin's community? Tap one. Then tap the check mark.",
+  "both.know.why": "People can share a place without knowing each other.",
+  "both.empty": "What is missing for a community? Tap one. Then tap the check mark.",
+  "both.empty.why": "The buildings are there. A community is people.",
+  "both.farms": "Are they neighbors? Tap one. Then tap the check mark.",
+  "both.farms.why": "They live nearest to each other and look after the road together.",
+  "both.works": "Is he part of Oak Hill's community in some way? Tap one. Then tap the check mark.",
+  "both.works.why": "People can be part of a place by living, working or helping there.",
+  "both.fence": "What does this show? Tap one. Then tap the check mark.",
+  "both.fence.why": "They did not agree at first and still found a plan.",
+  "both.online": "Can they be a community? Tap one. Then tap the check mark.",
+  "both.online.why": "A community can share an interest and need not share a place.",
+  "inSchool": "Each place lies inside the next. Order them from smallest to largest. Tap them in order. Then tap the check mark.",
+  "inSchool.why": "The desk is in the classroom, then the school, town and country.",
+  "inPort": "Each place lies inside the next. Order them from smallest to largest. Tap them in order. Then tap the check mark.",
+  "inPort.why": "The cabin is on the ship, then the harbor, city and continent."
+ }
+}

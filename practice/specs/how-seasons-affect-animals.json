@@ -1,0 +1,466 @@
+{
+ "topic": "how-seasons-affect-animals",
+ "understand": {
+  "why": "food runs short, or cold or dry weather comes; animals have different ways to get through",
+  "ways": "travel (migrate) | hibernate: heart, breath and body warmth sink | stay active with thicker fur, a new color or stored food",
+  "food": "many birds leave because the food goes, not only because of the cold",
+  "signal": "shorter or longer days, warmth, rain and food tell them; they do not plan with a calendar",
+  "place": "in the south winter is June to August; near the equator it is often rain and dry season that matter",
+  "bears": "bears sleep in dens for months with a slow heart, but their body stays quite warm; experts differ on the word hibernate"
+ },
+ "can": {
+  "way": {
+   "claim": "recognize",
+   "does": "tells how an animal gets through winter"
+  },
+  "who": {
+   "claim": "recognize",
+   "does": "links an animal to its own trick"
+  },
+  "fur": {
+   "claim": "explain",
+   "does": "finds that a cover keeps warmth in and does not make it"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "chooses a way through the hard season for a made-up animal and gives the reason"
+  },
+  "color": {
+   "claim": "explain",
+   "does": "works out when a white coat helps and when it does not"
+  }
+ },
+ "errors": {
+  "thinks-only-birds-travel": {
+   "looks": "does not count a whale or a butterfly as a traveler",
+   "suggests": "may link migration with birds only",
+   "next": "ask: how could it travel far, by swimming or on its own wings?"
+  },
+  "thinks-all-birds-travel": {
+   "looks": "sends a bird away that stays",
+   "suggests": "may think all birds leave for winter",
+   "next": "ask: which birds do you see here in the cold months?"
+  },
+  "thinks-it-sleeps-all-winter": {
+   "looks": "says that an active animal hibernates",
+   "suggests": "may think that animals we rarely see are asleep",
+   "next": "ask: have you seen its tracks in snow?"
+  },
+  "misses-a-hibernator": {
+   "looks": "does not know that this animal hibernates",
+   "suggests": "may not know the animal",
+   "next": "look it up together: where is it in January?"
+  },
+  "wrong-way": {
+   "looks": "picks another way to get through winter",
+   "suggests": "may not know this animal yet",
+   "next": "ask: what does it eat, and can it find that in winter?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two names that belong together",
+   "next": "say both names and what is different about them | then play again"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name that does not fit the clue",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "read the clue again | look the word up in the lesson together"
+  }
+ },
+ "lines": {
+  "winter-way": "what does this animal do when the cold winter comes?",
+  "winter-way.travels": "it migrates: it travels far to a place with food or with better conditions for its young, and comes back later; for some, their young make the trip back",
+  "winter-way.hibernates": "it hibernates: heart and breath get very slow, its body gets cold, and it lives on stored fat",
+  "winter-way.stays": "it stays and looks for food all winter, with thick fur or feathers or with stored food",
+  "animal-trick": "which animal fits the clue?",
+  "animal-trick.flip": "which clue fits this animal?",
+  "animal-trick.why": "each animal has its own way through the hard season"
+ },
+ "tasks": [
+  {
+   "id": "where-does-it-go-in-winter",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "winter-way",
+    "groups": {
+     "travels": "travels far away",
+     "hibernates": "hibernates",
+     "stays": "stays, and stays active"
+    },
+    "items": [
+     {
+      "t": "a barn swallow in Norway",
+      "g": "travels",
+      "e": {
+       "hibernates": "wrong-way",
+       "stays": "wrong-way"
+      }
+     },
+     {
+      "t": "a monarch butterfly in Canada",
+      "g": "travels",
+      "e": {
+       "hibernates": "thinks-only-birds-travel",
+       "stays": "thinks-only-birds-travel"
+      }
+     },
+     {
+      "t": "a gray whale about to have her calf",
+      "g": "travels",
+      "e": {
+       "hibernates": "thinks-only-birds-travel",
+       "stays": "thinks-only-birds-travel"
+      }
+     },
+     {
+      "t": "an Arctic tern",
+      "g": "travels",
+      "e": {
+       "hibernates": "wrong-way",
+       "stays": "wrong-way"
+      }
+     },
+     {
+      "t": "a ruby-throated hummingbird in Canada",
+      "g": "travels",
+      "e": {
+       "hibernates": "wrong-way",
+       "stays": "wrong-way"
+      }
+     },
+     {
+      "t": "a groundhog",
+      "g": "hibernates",
+      "e": {
+       "travels": "wrong-way",
+       "stays": "misses-a-hibernator"
+      }
+     },
+     {
+      "t": "a hedgehog in Britain",
+      "g": "hibernates",
+      "e": {
+       "travels": "wrong-way",
+       "stays": "misses-a-hibernator"
+      }
+     },
+     {
+      "t": "an alpine marmot",
+      "g": "hibernates",
+      "e": {
+       "travels": "wrong-way",
+       "stays": "misses-a-hibernator"
+      }
+     },
+     {
+      "t": "an Arctic ground squirrel",
+      "g": "hibernates",
+      "e": {
+       "travels": "wrong-way",
+       "stays": "misses-a-hibernator"
+      }
+     },
+     {
+      "t": "a meadow jumping mouse",
+      "g": "hibernates",
+      "e": {
+       "travels": "wrong-way",
+       "stays": "misses-a-hibernator"
+      }
+     },
+     {
+      "t": "a gray squirrel in the park",
+      "g": "stays",
+      "e": {
+       "travels": "wrong-way",
+       "hibernates": "thinks-it-sleeps-all-winter"
+      }
+     },
+     {
+      "t": "a red fox",
+      "g": "stays",
+      "e": {
+       "travels": "wrong-way",
+       "hibernates": "thinks-it-sleeps-all-winter"
+      }
+     },
+     {
+      "t": "a snowshoe hare",
+      "g": "stays",
+      "e": {
+       "travels": "wrong-way",
+       "hibernates": "thinks-it-sleeps-all-winter"
+      }
+     },
+     {
+      "t": "a chickadee, a small bird of cold forests",
+      "g": "stays",
+      "e": {
+       "travels": "thinks-all-birds-travel",
+       "hibernates": "wrong-way"
+      }
+     },
+     {
+      "t": "a musk ox in the Arctic",
+      "g": "stays",
+      "e": {
+       "travels": "wrong-way",
+       "hibernates": "thinks-it-sleeps-all-winter"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "whose-trick-is-it",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "animal-trick",
+    "pairs": [
+     {
+      "q": "It flies from one end of Earth to the other and back.",
+      "a": "Arctic tern",
+      "near": [
+       "monarch butterfly",
+       "emperor penguin"
+      ]
+     },
+     {
+      "q": "Its brown fur turns white for winter.",
+      "a": "snowshoe hare",
+      "near": [
+       "gray squirrel"
+      ]
+     },
+     {
+      "q": "It buries nuts and digs them up later.",
+      "a": "gray squirrel",
+      "near": [
+       "snowshoe hare"
+      ]
+     },
+     {
+      "q": "Curled up in leaves, its body gets cold.",
+      "a": "hedgehog",
+      "near": [
+       "black bear"
+      ]
+     },
+     {
+      "q": "Months in a den, but its body stays warm.",
+      "a": "black bear",
+      "near": [
+       "hedgehog"
+      ]
+     },
+     {
+      "q": "Hundreds stand packed together through the dark, icy winter.",
+      "a": "emperor penguin",
+      "near": [
+       "Arctic tern"
+      ]
+     },
+     {
+      "q": "It flies from Canada to Mexico for the winter.",
+      "a": "monarch butterfly",
+      "near": [
+       "Arctic tern"
+      ]
+     },
+     {
+      "q": "Its herds follow the rain in East Africa.",
+      "a": "wildebeest",
+      "near": [
+       "snowshoe hare"
+      ]
+     }
+    ],
+    "flip": true
+   },
+   "items": 8
+  },
+  {
+   "id": "a-coat-for-a-cup",
+   "can": "fur",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "coat": "a thick wool sock",
+      "where": "leave both in a cool place"
+     },
+     {
+      "coat": "a towel folded twice",
+      "where": "leave both in a cool place"
+     },
+     {
+      "coat": "a knitted hat",
+      "where": "stand both on a table, away from the sun and the heater"
+     }
+    ]
+   },
+   "materials": "two plastic cups with lids, both the same | lukewarm water | {coat} | clean fingers, or a thermometer made for water, such as a bath thermometer; not one for rooms",
+   "setup": "fill both cups with the same warm water, lids on | wrap one in {coat} | {where}",
+   "ask": "ask: which will still be warm in half an hour? does the cover make warmth? how could we find out? | after half an hour open both and compare | result: the wrapped one is warmer, but both have cooled | then ask: wrap a cup of cold water. will it get warm? | answer: only as warm as the room; the cover makes no warmth; it only slows how fast warmth gets in or out | ask: what does thick winter fur do for a deer?",
+   "watch": [
+    {
+     "see": "says the cover keeps the warmth of the water or the body in",
+     "means": "may know what fur does",
+     "next": "ask: why do birds puff up their feathers when it is cold? | more air between the feathers"
+    },
+    {
+     "see": "says the cover makes it warm",
+     "means": "the most usual idea, since a coat feels warm",
+     "next": "do the cold water test and look again after half an hour"
+    },
+    {
+     "see": "feels no difference",
+     "means": "thin cover, small cups, or too short a wait",
+     "next": "use more layers, wait longer"
+    },
+    {
+     "see": "says animals put on a coat",
+     "means": "may picture clothes",
+     "next": "say: the hairs grow, longer and closer together, in the weeks before winter"
+    }
+   ],
+   "safety": "water lukewarm, never hot: test it on your wrist | plastic, not glass | wipe up spills | stay near water with a small child about | empty after"
+  },
+  {
+   "id": "plan-for-a-new-animal",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "animal": "catches flying insects and is a strong flyer",
+      "season": "a cold winter, no insects in the air",
+      "fits": "travel to where insects fly; or find a hiding place and hibernate, as some bats do"
+     },
+     {
+      "animal": "eats seeds that stay good for months, and digs well",
+      "season": "a long winter with deep snow",
+      "fits": "store seeds and stay; or grow fat and hibernate in its burrow"
+     },
+     {
+      "animal": "eats fresh grass, is large and walks far",
+      "season": "a dry season, the grass turns brown and the water holes dry up",
+      "fits": "walk to where it has rained, as wildebeest do; or live on fat and visit the last water at night"
+     },
+     {
+      "animal": "is a small frog that needs damp skin",
+      "season": "a dry season of five months",
+      "fits": "dig in and rest until the rain comes, as some frogs do; it is too small to walk far"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a new animal has been discovered; it is made up",
+   "ask": "say: this animal {animal} | the hard season is coming: {season} | ask: how could it get through? choose a way, draw it, and tell me why it fits | then: what could go wrong with that plan? | ways that fit: {fits}",
+   "watch": [
+    {
+     "see": "chooses a way that fits what the animal eats and can do",
+     "means": "can use the idea for a new case",
+     "next": "change one thing: now it cannot fly, or it is as small as a mouse"
+    },
+    {
+     "see": "chooses a way but not a reason",
+     "means": "knows the ways",
+     "next": "ask: what will it eat there?"
+    },
+    {
+     "see": "mixes two ways",
+     "means": "real animals do too: bears get fat and then sleep in a den",
+     "next": "ask: which one does it do first?"
+    },
+    {
+     "see": "gives it a heater or a shop",
+     "means": "a joke, or thinking of people",
+     "next": "laugh, then ask: and with only its own body and what lies around?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "white-hare-brown-ground",
+   "can": "color",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "scene": "use the white cloth: a winter with snow",
+      "result": "more white ones are left"
+     },
+     {
+      "scene": "use the brown cloth: the snow is late",
+      "result": "more brown ones are left, so the white coat is no help now"
+     }
+    ]
+   },
+   "materials": "scraps of white paper and brown paper | a white cloth or sheet of paper, and a brown one | a clock that shows seconds",
+   "setup": "tear ten white and ten brown scraps, about as big as a thumb: they are hares | {scene} | you scatter them while your child looks away",
+   "ask": "say: you are the owl. pick up as many hares as you can, one at a time, until I say stop, after ten seconds | count what is left of each color | ask: which color was safer? why? | usual result: {result} | then ask: it is mostly the shorter days that start the change of coat, not the snow. what if the snow comes late one year?",
+   "watch": [
+    {
+     "see": "says the color helps only when it fits the ground",
+     "means": "may understand what a white coat is for",
+     "next": "ask: what else could the hare do on a day without snow? | keep still in the shade, hide, run"
+    },
+    {
+     "see": "says the hare will just change back",
+     "means": "natural: we can change a coat in a minute",
+     "next": "say: a new coat takes weeks to grow"
+    },
+    {
+     "see": "picks up equal numbers",
+     "means": "a slow, careful owl sees them all",
+     "next": "less time, or step farther back"
+    },
+    {
+     "see": "says the hare wants to be white",
+     "means": "as if it could choose",
+     "next": "ask: does your hair ask you before it grows?"
+    }
+   ],
+   "safety": "paper scraps: choking risk for a child under 3 or one who mouths things; pick them all up"
+  }
+ ],
+ "left_out": {
+  "animals to look for outside": "in the lesson; differs from place to place",
+  "which animals live where": "covered by animal-homes-and-habitats",
+  "kinds of covering": "covered by animal-coverings",
+  "is a bear a real hibernator, as right or wrong": "experts use the word in two ways"
+ },
+ "sources": [
+  "https://www.nps.gov/articles/the-science-of-hibernation.htm",
+  "https://www.nps.gov/katm/blogs/Hibernation-in-Bears.htm",
+  "https://www.nps.gov/articles/000/winter-survival-strategies.htm",
+  "https://science.nasa.gov/?p=1049501"
+ ]
+}

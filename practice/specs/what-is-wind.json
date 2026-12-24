@@ -1,0 +1,341 @@
+{
+ "topic": "what-is-wind",
+ "understand": {
+  "is": "wind is moving air",
+  "air": "air is all around us, though we cannot see it",
+  "know": "we see, hear and feel what wind does",
+  "strength": "a light wind moves leaves; a strong wind can move bigger things",
+  "way": "wind has a direction, and it can change"
+ },
+ "can": {
+  "blow": {
+   "claim": "recognize",
+   "does": "picks the light thing that a gust could carry off"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "moves a thing with made wind, without touching it, and says what pushed it"
+  },
+  "air": {
+   "claim": "explain",
+   "does": "finds that an empty-looking bag holds air"
+  },
+  "strength": {
+   "claim": "produce",
+   "does": "shows calm, light and strong wind, then says which it is now"
+  },
+  "way": {
+   "claim": "transfer",
+   "does": "works out which way the wind is going"
+  },
+  "order": {
+   "claim": "explain",
+   "does": "guesses what a small, a bigger and a big push of air will move, then tests"
+  }
+ },
+ "errors": {
+  "big-so-it-moves": {
+   "looks": "picks a big heavy thing, such as a mountain or a bus",
+   "suggests": "may think big things are easy to move, or may have seen a bus drive or a tree sway",
+   "next": "lift a tissue and a book | blow on each"
+  },
+  "small-so-it-moves": {
+   "looks": "picks a small heavy thing, such as a key or a rock",
+   "suggests": "may go by size, not by weight",
+   "next": "put a key beside a leaf | blow on both"
+  }
+ },
+ "tasks": [
+  {
+   "id": "blow-away",
+   "can": "blow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "pickOne",
+   "params": {
+    "sets": [
+     {
+      "id": "gust",
+      "yes": [
+       "leaf",
+       "kite",
+       "hat",
+       "umbrella"
+      ],
+      "no": {
+       "bus": "big-so-it-moves",
+       "mountain": "big-so-it-moves",
+       "tree": "big-so-it-moves",
+       "rock": "small-so-it-moves",
+       "key": "small-so-it-moves",
+       "bell": "small-so-it-moves"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "no-hands",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "light": [
+      "a tissue",
+      "a dry leaf",
+      "a scrap of paper"
+     ],
+     "fan": [
+      "a piece of cardboard",
+      "a thin book",
+      "a folded newspaper"
+     ]
+    }
+   },
+   "materials": "{light} | {fan}",
+   "setup": "{light} on a table or a smooth floor | mark a finish line",
+   "ask": "say: get it over the line, no touching, no mouth | ask: what pushed it? nothing touched it, or did something? | answer: moving air, which is wind",
+   "watch": [
+    {
+     "see": "says air or wind pushed it",
+     "means": "may know that wind is moving air",
+     "next": "ask: can you make a gentle wind? a strong one?"
+    },
+    {
+     "see": "says {fan} pushed it",
+     "means": "half the story",
+     "next": "ask: did it touch? what is between them?"
+    },
+    {
+     "see": "says I did it",
+     "means": "true",
+     "next": "ask: how did your push get across?"
+    },
+    {
+     "see": "fans hard with no aim",
+     "means": "is finding out",
+     "next": "try slow and low"
+    }
+   ],
+   "safety": "fan away from faces | tissue and scraps: not for a child who mouths things"
+  },
+  {
+   "id": "catch-some-air",
+   "can": "air",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "bag": [
+      "a small paper bag",
+      "a large paper bag"
+     ],
+     "where": [
+      "indoors",
+      "outdoors"
+     ]
+    }
+   },
+   "materials": "{bag}",
+   "setup": "{where} | open {bag} wide, sweep it through the air, close the top with your hands",
+   "ask": "ask: what is in there? press it. now let it out near your hand: what do you feel? | answer: air; when it rushes out it is a tiny wind",
+   "watch": [
+    {
+     "see": "says there is air in it",
+     "means": "may know air is there, though it cannot be seen",
+     "next": "ask: is there air in this cup? under the bed?"
+    },
+    {
+     "see": "says nothing is in it",
+     "means": "it looks empty | common",
+     "next": "press again: what is pushing back?"
+    },
+    {
+     "see": "says there is wind in it",
+     "means": "close: wind is air on the move",
+     "next": "hold still: is it moving now?"
+    },
+    {
+     "see": "swings the bag about",
+     "means": "fun",
+     "next": "ask: what makes it puff up?"
+    }
+   ],
+   "safety": "paper only, no plastic bags | nothing over a head or face"
+  },
+  {
+   "id": "be-the-tree",
+   "can": "strength",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "be": [
+      "be a tree with your arms",
+      "be a flag",
+      "move a scarf in your hand"
+     ],
+     "look": [
+      "leaves",
+      "flags or washing",
+      "people's hair and clothes"
+     ]
+    }
+   },
+   "materials": "a scarf if it is needed",
+   "setup": "stand with space around you",
+   "ask": "say: {be}. no wind. a light wind. a strong wind. no wind again | then look out at {look}, or whatever is there, and ask: which one is it now? how can you tell?",
+   "watch": [
+    {
+     "see": "shows three strengths and matches today",
+     "means": "may read how strong the wind is from what it moves",
+     "next": "ask: what would a strong wind move that this one cannot?"
+    },
+    {
+     "see": "shows only strong",
+     "means": "the exciting one",
+     "next": "ask for a wind so small that only a leaf would know"
+    },
+    {
+     "see": "says no wind because nothing big moves",
+     "means": "light wind has small signs",
+     "next": "look for one trembling leaf, or feel with a wet finger"
+    },
+    {
+     "see": "makes the sound of wind",
+     "means": "a true sign too",
+     "next": "listen for it outside"
+    }
+   ],
+   "safety": "clear floor space | scarf: hold it, never around the neck | indoors in a storm | window: closed or guarded, no climbing"
+  },
+  {
+   "id": "which-way",
+   "can": "way",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "tell": [
+      "a ribbon",
+      "a strip of tissue",
+      "a pinch of dry grass"
+     ],
+     "place": [
+      "beside a wall",
+      "round a corner",
+      "behind a hedge or a fence"
+     ]
+    }
+   },
+   "materials": "{tell}",
+   "setup": "a breezy day | begin in the open | hold up the ribbon or tissue by one end, or let the grass fall",
+   "ask": "ask: which way is the air going? point | where is it coming from? turn until you feel it on your nose | answer: the ribbon, tissue or grass goes the way the air goes; the air comes from the other side | then try {place}",
+   "watch": [
+    {
+     "see": "points to both sides rightly",
+     "means": "may know that wind comes from somewhere and goes somewhere",
+     "next": "ask: which way would a lost hat go?"
+    },
+    {
+     "see": "mixes up from and to",
+     "means": "the words are hard",
+     "next": "walk with the wind, then against it: which is easier?"
+    },
+    {
+     "see": "finds it different in another place",
+     "means": "walls turn the wind | good noticing",
+     "next": "ask what might be in its way"
+    },
+    {
+     "see": "there is no wind",
+     "means": "a fine result",
+     "next": "make some with cardboard, try again another day"
+    }
+   ],
+   "safety": "ribbon: string can go round a neck, adult keeps it after | streets: hold hands, do not run after things that blow away | grass: no tasting, wash hands | keep away from parked cars and driveways"
+  },
+  {
+   "id": "soft-puff-big-puff",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a tissue",
+      "b": "an empty paper cup lying on its side",
+      "c": "a full water bottle"
+     },
+     {
+      "a": "a dry leaf",
+      "b": "a sheet of paper",
+      "c": "a book"
+     },
+     {
+      "a": "a scrap of paper",
+      "b": "an empty paper bag",
+      "c": "a pair of shoes"
+     }
+    ]
+   },
+   "materials": "{a}, {b} and {c} | a big piece of cardboard",
+   "setup": "the three in a row on a smooth floor",
+   "ask": "ask: which will move with a small puff of breath? which needs more? which will stay whatever we do? | guess, then test | likely: {a} goes with a puff, {c} stays, {b} is the one to find out; what you see is the answer",
+   "watch": [
+    {
+     "see": "guesses by weight or shape, then tests",
+     "means": "may see that light, wide things catch the wind",
+     "next": "ask for one more thing to test, child chooses"
+    },
+    {
+     "see": "guesses that the biggest goes first",
+     "means": "big may mean easy to push",
+     "next": "lift each one: which feels light?"
+    },
+    {
+     "see": "is surprised and tries again",
+     "means": "is learning from the test",
+     "next": "ask: what does that one have that this one does not?"
+    },
+    {
+     "see": "wants to blow everything",
+     "means": "let them",
+     "next": "make two piles: moved, did not move"
+    }
+   ],
+   "safety": "one or two puffs at a time, stop if dizzy | fan away from faces | small things: choking risk under 3 or if child mouths things"
+  }
+ ],
+ "lines": {
+  "gust": "a big gust of wind comes along | which one could it carry away?",
+  "gust.why": "light things that catch the air can blow away | heavy things, and things fixed in the ground, stay"
+ },
+ "left_out": {
+  "is there wind here": "covered by is the air moving, in what is weather",
+  "why air moves": "high and low pressure are beyond a fair score at this age",
+  "names for wind strength": "breeze and gust can be used in talk, not tested",
+  "going out in a storm": "unsafe",
+  "plastic bags": "suffocation risk | paper or cloth instead"
+ }
+}

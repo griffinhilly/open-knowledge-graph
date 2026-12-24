@@ -1,0 +1,11 @@
+{
+ "id": "day-and-night",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Earth spins, and at night your part of Earth faces away from the sun, so you are in the shadow\"",
+   "new": "    - \"Earth spins, so your side turns away from the sun\"",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

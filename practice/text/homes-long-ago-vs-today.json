@@ -1,0 +1,178 @@
+{
+ "title": "Homes long ago and today",
+ "intro": "Your child is learning that homes have always been meant to keep people warm, dry and safe, by different means. Wires and pipes came slowly, and some families today still wait for them.",
+ "errors": {
+  "did-not-know-better": {
+   "means": "Your child may think people could not build or think better, because small or plain looks like not knowing how.",
+   "next": "Ask, \"What was it good for?\""
+  },
+  "only-long-ago": {
+   "means": "Your child may take a home without wires or pipes for the past, knowing such homes only from old pictures.",
+   "next": "Say, \"Millions of people live so today.\" Then ask, \"Does the text name a year?\""
+  },
+  "all-at-once": {
+   "means": "Your child may think all homes changed in one go, since an invention date sounds like a switch.",
+   "next": "Ask, \"Who got it first? Who had to wait?\""
+  },
+  "one-picture-is-all": {
+   "means": "Your child may take one house for all houses of that time, because big houses are the ones that were kept.",
+   "next": "Ask, \"Who else lived in this town?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child picked a name close to the right one. They may mix up two neighboring things, or may be guessing.",
+   "next": "Say the two side by side and ask what differs."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child picked a name far from the clue. They may not know this word yet, or may be guessing.",
+   "next": "Look the word up together and use it in a sentence today."
+  },
+  "not-in-the-story": {
+   "means": "Your child picked something that the little story does not say. They may have read fast, or may be guessing.",
+   "next": "Read the story again together and put a finger on the words that show it."
+  }
+ },
+ "tasks": {
+  "what-was-it-for": {
+   "title": "What was it for?",
+   "about": "This checks whether your child can name the thing that did a job in the house before pipes and wires."
+  },
+  "why-is-this-home-like-that": {
+   "title": "Why is this home like that?",
+   "about": "This checks whether your child can give a reason why a home was built or used in a certain way."
+  },
+  "fetch-the-water": {
+   "title": "Fetch the water",
+   "materials": "One plastic bottle or jug that holds about a quart or a liter, a plastic bowl, a towel, paper and a pencil.",
+   "setup": "For the next half hour the tap at the sink is only the well. Water goes from it into the bottle, and from the bottle into the bowl. The job: {job}.",
+   "say": "First ask, \"How many bottles will it take?\" Your child does the job with water from the bowl only and makes a mark for each bottle. Then ask, \"What if the well were as far as the next house? How many walks a day?\" Say, \"A toilet flush takes about 1.3 to 1.6 gallons, which is 5 to 6 quart bottles. How many walks is that?\" Ask, \"Who may have done the carrying long ago, and what could they not do in that time?\" Often it was women and children. In many places people carry water today.",
+   "watch": [
+    {
+     "see": "Begins to save water.",
+     "means": "This happens to everybody who carries it.",
+     "next": "Ask, \"Which water could be used twice?\""
+    },
+    {
+     "see": "Says it is fun.",
+     "means": "It is, for half an hour.",
+     "next": "Ask, \"And before breakfast, in winter?\""
+    },
+    {
+     "see": "Says that people without taps are poor things or dirty.",
+     "means": "Your child sees only the lack.",
+     "next": "Say, \"They get clean with a few quarts and plan well. Everybody should be able to have clean water.\""
+    },
+    {
+     "see": "Cannot carry the bottle well.",
+     "means": "It is too heavy.",
+     "next": "Fill it half and count halves."
+    }
+   ],
+   "safety": "Use cold or lukewarm water, never hot. Use plastic, no glass. Stay with the water and empty the bowl at once after. Wipe the wet floor.",
+   "values": {
+    "wash hands properly, two people": "two people wash their hands properly"
+   }
+  },
+  "what-did-it-before": {
+   "title": "What did it before?",
+   "materials": "Paper and a pencil.",
+   "setup": "Go together to {room}. Look only at the things your child picks.",
+   "say": "Say, \"Pick three things that need a wire, a pipe or a battery.\" For each ask, \"What is its job? How was this job done 150 years ago?\" Your child writes \"today\" and \"then\". Ask, \"Which job was hardest then? Is anything lost with the new way?\" Then say, \"Find one thing that does its job the same way as 150 years ago,\" such as a broom, a spoon, a chair or a blanket. If you are not sure, guess first, then ask somebody older or look it up.",
+   "watch": [
+    {
+     "see": "Names the job, not only the thing.",
+     "means": "Your child thinks well.",
+     "next": "Ask, \"How may this job be done in 100 years?\""
+    },
+    {
+     "see": "Says that they had nothing.",
+     "means": "No wires looks like nothing.",
+     "next": "Ask, \"How did they get light in the evening?\""
+    },
+    {
+     "see": "Finds the same thing then and now.",
+     "means": "Change is only half of it.",
+     "next": "Count how many you can find in one minute."
+    },
+    {
+     "see": "Asks how your home was when you were small.",
+     "means": "That is a nice question.",
+     "next": "Tell, if you like."
+    }
+   ],
+   "safety": "Look and talk only. Nobody opens or unplugs anything."
+  },
+  "build-for-the-weather": {
+   "title": "Build for the weather",
+   "materials": "You need {mat}. Also tape and a small figure.",
+   "setup": "The place: {place}. The job is a home about as high as a hand for the figure.",
+   "say": "First ask, \"What does this weather do to people? What must the home keep out?\" Your child builds. Then test it: {test}. Change one thing and test again. Then tell this: {real}. Ask, \"Why did people there not build a log cabin?\"",
+   "watch": [
+    {
+     "see": "Changes the design after the test.",
+     "means": "Your child works like a builder.",
+     "next": "Ask, \"What would you need for ten people?\""
+    },
+    {
+     "see": "Builds the usual house with a pointed roof.",
+     "means": "That is what pictures show.",
+     "next": "Ask, \"What is the roof for in this weather?\""
+    },
+    {
+     "see": "It falls over at once.",
+     "means": "This is quite normal.",
+     "next": "Ask, \"Where does it need to be wide?\""
+    },
+    {
+     "see": "Says people there are poor or live in the past.",
+     "means": "Your child has heard it so.",
+     "next": "Say, \"People there today build so, and also build other houses. Each has a reason.\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Also {safe}.",
+   "values": {
+    "set it on the tray and let water drip from your fingers onto the roof for one minute; is the floor dry?": "set it on the tray, let water drip from your fingers onto the roof for one minute, and check whether the floor is dry",
+    "fan hard from all sides; does it stand?": "fan hard from all sides and see whether it stands",
+    "you hold the flashlight as the sun: from high above for noon, from low at the side for evening; does the figure sit in the shade?": "you hold the flashlight as the sun, from high above for noon and from low at the side for evening, and see whether the figure sits in the shade",
+    "the felt tents of Mongolia are round and low, so the wind slides around them; some families live in them today": "the felt tents of Mongolia are round and low, so the wind slides around them, and some families live in them today",
+    "in hot, dry places walls are often thick and windows small, and streets narrow, for shade": "in hot, dry places walls are often thick, windows small and streets narrow, for shade",
+    "you hold the flashlight; never into anybody’s eyes": "you hold the flashlight, never into anybody’s eyes"
+   }
+  }
+ },
+ "lines": {
+  "job": "Long ago, what did this job in the house? Tap one. Then tap the check mark.",
+  "job.m1": "A well is a deep hole that reaches water in the ground.",
+  "job.m2": "The water ran from the roof into the rain barrel.",
+  "job.m3": "The outhouse was the toilet. It stood away from the house because of the smell.",
+  "job.m4": "With a chamber pot, nobody had to walk to the outhouse in the dark. In the morning it was emptied.",
+  "job.m5": "The wick soaks up the oil and burns slowly.",
+  "job.m6": "The wax is the fuel, so it gets used up.",
+  "job.m7": "The hearth gave warmth, light and hot food.",
+  "job.m8": "A bed warmer warmed the sheets before people got in.",
+  "job.m9": "The ice kept milk and butter cold. When it had melted, a new block was brought.",
+  "job.m10": "The ground stays cool in summer and keeps out frost in winter.",
+  "job.m11": "The bumps rub the dirt out of the cloth.",
+  "job.m12": "A washtub was filled with warm water by hand.",
+  "job.m13": "Heat and weight take out the wrinkles.",
+  "home.adobe": "What do such walls do? Tap one. Then tap the check mark.",
+  "home.adobe.why": "Thick mud warms up slowly, so the rooms stay cool by day. At night it loses the warmth slowly.",
+  "home.taos": "What is right? Tap one. Then tap the check mark.",
+  "home.taos.why": "The community has decided it so. Taos people also have houses with power nearby.",
+  "home.census": "What does this show? Tap one. Then tap the check mark.",
+  "home.census.why": "The other half had them already. By 1990 only about 1 in 100 homes lacked them.",
+  "home.haul": "What is right? Tap one. Then tap the check mark.",
+  "home.haul.why": "Long pipes cost a lot, and for a long time too little money was given for them. Many people there are working to change it.",
+  "home.long": "Why one long house? Tap one. Then tap the check mark.",
+  "home.long.why": "The clan of the mothers belonged together, and the fires were shared.",
+  "home.floor": "What was that good for? Tap one. Then tap the check mark.",
+  "home.floor.why": "Stone holds heat for hours. Warm floors are many hundreds of years old and are still loved in Korea, now with hot water.",
+  "home.small": "What was good about one room? Tap one. Then tap the check mark.",
+  "home.small.why": "Each extra room needs more wood, and somebody has to cut it.",
+  "home.two": "What does this show? Tap one. Then tap the check mark.",
+  "home.two.why": "Money decided a good deal, then as now.",
+  "home.big": "Who is missing from the story? Tap one. Then tap the check mark.",
+  "home.big.why": "Enslaved Black families cooked, washed, built and farmed there. They got no pay and were not free to leave. The cabins were their homes.",
+  "home.ger": "What is this home made for? Tap one. Then tap the check mark.",
+  "home.ger.why": "Herding families in Mongolia have lived so for thousands of years, and some do today."
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "title": "Copy, move and drag",
+ "intro": "Learning what copy, cut, paste and dragging do, and whether the old one stays where it was.",
+ "errors": {
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Do two together, and say the reason aloud each time."
+  },
+  "copy-moves-it": {
+   "means": "Copy and cut may feel alike.",
+   "next": "Ask: \"Is the first one still there?\" Look together."
+  },
+  "move-leaves-one": {
+   "means": "The learner may expect the computer to keep one, to be safe.",
+   "next": "Look in the old place together."
+  },
+  "drag-rule-is-new": {
+   "means": "The rule cannot be seen. It depends on the drive and on held keys.",
+   "next": "Ask: \"Is it the same drive or another one?\""
+  },
+  "keeps-the-first": {
+   "means": "The learner may think the second copy must wait.",
+   "next": "Copy two words and paste."
+  },
+  "keeps-both": {
+   "means": "Some computers do show a history, but plain paste does not use it.",
+   "next": "Copy two words and paste."
+  },
+  "paste-empties-it": {
+   "means": "A real thing in the hand would be gone after using it.",
+   "next": "Paste three times."
+  },
+  "erase-taken-for-cut": {
+   "means": "The word vanishes in both, so erasing and cutting may be mixed up.",
+   "next": "Cut one word, erase another, and paste after each."
+  },
+  "looks-in-the-bin": {
+   "means": "Files go to the bin, but text does not.",
+   "next": "Ask: \"Was it a file?\""
+  },
+  "pastes-beside": {
+   "means": "The learner may not know that the marked word is replaced.",
+   "next": "Try it and undo it."
+  },
+  "style-comes-along": {
+   "means": "The look does come with plain paste in many programs.",
+   "next": "Paste once with and once without formatting."
+  },
+  "one-program-only": {
+   "means": "The learner may think of programs as closed boxes.",
+   "next": "Copy in one program and paste in another."
+  },
+  "expects-to-see-it": {
+   "means": "Copying gives no sign.",
+   "next": "Paste, then undo."
+  },
+  "another-guess": {
+   "means": "It may be a guess.",
+   "next": "Try it on a practice page."
+  }
+ },
+ "lines": {
+  "orig": "Afterwards, is there still one in the old place? Tap one. Then tap the check mark.",
+  "orig.stay": "This makes a copy: one in the old place, one in the new.",
+  "orig.leave": "This moves it. The old place is empty.",
+  "clip.two": "What appears? Tap one. Then tap the check mark.",
+  "clip.two.why": "Plain paste gives the last thing you copied.",
+  "clip.twice": "What appears? Tap one. Then tap the check mark.",
+  "clip.twice.why": "Pasting does not use it up. It stays until you copy something else.",
+  "clip.erase": "What appears? Tap one. Then tap the check mark.",
+  "clip.erase.why": "Backspace does not keep. Only copy and cut fill the clipboard.",
+  "clip.lost": "What brings it back? Tap one. Then tap the check mark.",
+  "clip.lost.why": "The page remembers its last steps. Undo soon, before closing it.",
+  "clip.mark": "What happens? Tap one. Then tap the check mark.",
+  "clip.mark.why": "What is marked is replaced, by pasting as well as by typing.",
+  "clip.style": "How does it look in your letter? Tap one. Then tap the check mark.",
+  "clip.style.why": "Without formatting, only the letters come along.",
+  "clip.other": "What appears? Tap one. Then tap the check mark.",
+  "clip.other.why": "The clipboard belongs to the computer, not to one program.",
+  "clip.unseen": "Did it work? Tap one. Then tap the check mark.",
+  "clip.unseen.why": "Copying shows nothing. Pasting is the test.",
+  "orig.other": "Dragging to another drive makes a copy, so one stays.",
+  "orig.same": "Dragging inside the same drive moves the file. The old place empties.",
+  "orig.keycopy": "Ctrl on Windows and Option on a Mac turn dragging into copying.",
+  "orig.keymove": "To another drive, Shift on Windows or Command on a Mac moves."
+ },
+ "tasks": {
+  "does-the-old-one-stay": {
+   "title": "Does the old one stay",
+   "about": "This checks whether the learner knows if the old one is still there after copying, cutting or dragging."
+  },
+  "what-will-paste-give": {
+   "title": "What will paste give",
+   "about": "This checks whether the learner can follow what is on the clipboard."
+  },
+  "two-boxes-one-slip": {
+   "title": "Paper clipboard",
+   "materials": "Two sheets of paper, paper slips, a pencil and a small plate as the clipboard.",
+   "setup": "Write cat and dog on two slips on sheet one. The plate holds one word. A new one replaces the old.",
+   "say": "The learner plays the computer: {steps}. Copy: write a second slip for the plate. Cut: put the slip itself on the plate. Paste: write a matching slip and lay it down. The plate stays full. Ask: \"What lies where now?\" Answer: {end}. Then compare on a computer.",
+   "watch": [
+    {
+     "see": "Keeps the plate full after pasting.",
+     "means": "May understand that paste does not use it up.",
+     "next": "Ask: \"When does the plate change?\""
+    },
+    {
+     "see": "Takes the slip from the plate to paste.",
+     "means": "This is natural with real things.",
+     "next": "Ask: \"What happens on the computer if you paste twice?\""
+    },
+    {
+     "see": "Says their computer remembers more than one.",
+     "means": "That is true when a history is turned on.",
+     "next": "Say: \"Plain paste still gives the last one.\""
+    },
+    {
+     "see": "Wants a bin beside the plate.",
+     "means": "A good question.",
+     "next": "Say: \"For files there is a bin. For text there is Undo.\""
+    }
+   ],
+   "safety": "Paper slips are small: keep them away from a child under 3 or one who mouths things."
+  },
+  "one-file-two-folders": {
+   "title": "Two folders",
+   "materials": "You need {dev}, a practice file and two empty folders on the desktop, called one and two. On a Chromebook, make them in the Files app.",
+   "setup": "Put the practice file into folder one, and leave folder two empty. Open both folders beside each other.",
+   "say": "Way: {way}. Ask: \"Where will the file be afterwards, in one, in two or in both?\" Do it, and look in both. The answer: {result}. Ask: \"How could you make it come out the other way?\"",
+   "watch": [
+    {
+     "see": "Looks in both folders before saying it worked.",
+     "means": "Checks, which is the best habit here.",
+     "next": "Ask: \"Which way for a photo you must not lose?\""
+    },
+    {
+     "see": "Lets go on the wrong folder.",
+     "means": "This happens to everybody.",
+     "next": "Undo works for files too: Ctrl and Z on Windows, Command and Z on a Mac. On a Chromebook, pull it back."
+    },
+    {
+     "see": "Expects cut to erase the file at once.",
+     "means": "That is true for text.",
+     "next": "Look together: on Windows the file only turns pale until it is pasted."
+    },
+    {
+     "see": "Thinks both files change together.",
+     "means": "Two copies go their own ways.",
+     "next": "Write a word in one and open the other."
+    }
+   ],
+   "safety": "Use practice files only. A child uses only a machine and an account that a grown-up has allowed.",
+   "values": {
+    "a file in the second folder only; it leaves the first at the moment of pasting": "a file in the second folder only. It leaves the first at the moment of pasting",
+    "a file in the second folder only; with Command and V alone it would be in both": "a file in the second folder only. With Command and V alone it would be in both"
+   }
+  },
+  "which-way-would-you-take": {
+   "title": "Which way",
+   "materials": "Nothing is needed, or practice files to try it on.",
+   "setup": "Say: \"Here is the case: {case}.\"",
+   "say": "Ask: \"Copy, cut or drag? Why? What could go wrong?\" One view: {view}. Ask: \"How would you check that nothing is lost?\"",
+   "watch": [
+    {
+     "see": "Thinks of what could be lost.",
+     "means": "May choose by risk, not by habit.",
+     "next": "Ask: \"What if the power failed half-way?\""
+    },
+    {
+     "see": "Always takes the same way.",
+     "means": "One safe way is fine.",
+     "next": "Ask: \"When would it be a nuisance?\""
+    },
+    {
+     "see": "Copies text without saying where it is from.",
+     "means": "This is often not thought about.",
+     "next": "Say: \"Name the page or the writer, so that others can look.\""
+    }
+   ],
+   "safety": "For real photos and files, the owner or a grown-up decides. Use practice files for trying out.",
+   "values": {
+    "cut and paste at once, or drag it; undo if it goes wrong": "cut and paste at once, or drag it, and undo if it goes wrong",
+    "mark them all, then drag, or cut and paste; look in both folders": "mark them all, then drag, or cut and paste, and look in both folders"
+   }
+  }
+ }
+}

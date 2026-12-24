@@ -28,30 +28,41 @@ status: draft
 # Musical Moods
 
 ## Core Idea
-Music can make you feel different things. Some music feels happy and bouncy, some feels calm and peaceful, some feels scary or mysterious. The speed, volume, pitch, and instruments used all work together to create the mood of a piece of music.
+Music can bring up feelings and pictures: lively, calm, sad, spooky or silly. Speed, loudness, high or low notes and the instruments all help to give a mood. People can feel different things from the same music, and that is fine.
 
 ## How It's Best Learned
-Play short clips of music with contrasting moods and ask children to name the feeling they get. Draw faces or use emotion cards to match with each piece. Ask: What in the music made it feel that way? Was it fast, slow, loud, quiet, high, or low?
+Keep the volume low. No shouting near ears. Keep sounds soft, not near ears. Turn the music off at once if it upsets your child.
+
+1. Play a minute of music and ask, what do you think of when you hear this? Your child may tell, draw or move. Let your child go first and you after. Never mark it right or wrong, because two answers can both be true.
+2. Sing a song your child knows the usual way, then much slower or quieter. Ask, what did I change? This one has an answer.
+3. Ask how you should sing it for a sleepy bear, and for a bear in a parade.
+4. Later, choose sounds for a moment in a story, such as tiptoeing in the dark or the sun coming up.
+
+You can offer words such as spooky, calm or silly, without asking for them. Skip faces to match, since one face does not mean one feeling. Speed is the easiest clue for young children. Whether threes and fours hear happy or sad in music is not settled.
+
+If your child is stuck, listen again, move to it, or stop.
 
 ## Common Misconceptions
-- Thinking music can only feel happy or sad; there are many subtle moods like mysterious, excited, peaceful, or silly.
-- Believing everyone feels the same mood from the same music; different people can have different responses.
-- Assuming the mood of music is random; composers and musicians make deliberate choices to create specific feelings.
+- Your child says only happy or sad. That is a fine start. Offer one more word and ask, is it a bit spooky, or silly?
+- Your child asks which answer is right. Say there is none, and tell yours after.
+- Your child says you are wrong about your feeling. Say that the two of you hear it differently.
+- Your child calls all loud music angry, or all slow music sad. Sing something loud and jolly, or slow and cozy.
+- You pick music to calm your child or make them happy. It may work and it may not, so ask what your child wants to hear.
 
 ## Questions
 
 ```yaml
 - question: "What is a musical mood?"
   type: multiple-choice
-  options: ["How loud a song is", "The feeling or atmosphere that music creates", "How long a song lasts", "The name of a song"]
+  options: ["How loud or soft a song is", "The feeling that music creates", "How long a song lasts", "The name of a song"]
   answer: 1
   explanation: "A musical mood is the feeling or atmosphere that music creates. Happy, sad, calm, energetic, playful, and mysterious are all musical moods."
 
-- question: "Which describes a playful mood in music?"
+- question: "Which music would many people call playful?"
   type: multiple-choice
-  options: ["Slow and serious", "Fast, bouncy, and fun with silly or teasing sounds", "Very quiet and still", "Dark and scary"]
+  options: ["Slow, low and heavy", "Quick, bouncy and full of surprises", "One long note that never changes", "The sound of an empty room"]
   answer: 1
-  explanation: "Playful music is fast and bouncy with fun sounds that make you want to smile, laugh, or dance. It is lighthearted and silly!"
+  explanation: "Many people hear quick, bouncy music as playful. You might hear it another way, and quiet music can be playful too."
 
 - question: "The same song can create different moods depending on how fast or slow it is played."
   type: true-false
@@ -65,20 +76,20 @@ Play short clips of music with contrasting moods and ask children to name the fe
 
 - question: "Listen to a piece of music and describe the mood you feel. What in the music created that mood?"
   type: short-answer
-  answer: "Example: 'The music sounds mysterious because it is slow with low sounds and there are long pauses that make me wonder what will happen next.'"
-  explanation: "Good answers name a mood and explain what musical elements created it (speed, pitch, volume, instruments, or other qualities)."
+  answer: "Example: 'It sounds spooky, because it is slow and low and then it stops.'"
+  explanation: "Any mood is a good answer. If your child can also point to something in the music, such as slow, loud, low or stops, that is one step more. Drawing or moving counts too."
 
 ```
 
 ## Explainer
 
-**Musical moods are the feelings or atmosphere that music creates.** Happy, sad, calm, energetic, playful, mysterious, scary, and loving are all different musical moods. The same piece of music might create different moods for different people, but every song has a mood that the composer and musicians create.
+**Music can bring up moods such as happy, sad, calm, playful, mysterious or scary.** One piece may feel different to different people, or to you on another day. People who make music often aim for a mood, and listeners may hear something else.
 
-**Composers and musicians create moods using different musical elements.** They choose the tempo (fast or slow). They choose the pitch (high or low sounds). They choose the volume (loud or soft). They choose the instruments. They choose the rhythm and patterns. All of these choices work together to create a specific mood. It is like painting with sound!
+**Composers and musicians create moods using different musical elements.** They choose the tempo (fast or slow). They choose the pitch (high or low sounds). They choose the volume (loud or soft). They choose the instruments. They choose the rhythm and patterns. These choices help to give a mood, and different people may hear a different one. It is like painting with sound!
 
-**Happy, energetic moods use fast tempos and bright sounds.** When you hear happy music, it often uses quick beats, high pitches, and major scales that sound cheerful. Your body responds by wanting to move and smile. The music is like sunshine in your ears!
+**Many people hear quick, bouncy music as happy or lively.** Some quick music sounds scary or angry instead, so speed is only one clue. You may hear it your own way.
 
-**Calm, peaceful moods use slow tempos and gentle sounds.** When you hear calm music, it often uses slow beats, soft volume, and soothing instruments. Your body responds by relaxing and your mind becomes quiet. The music is like a warm blanket around you.
+**Many people hear slow, soft music as calm.** Some hear it as sad, or a bit boring. A lullaby is often slow and soft.
 
-**It is amazing to discover that the same song can create different moods depending on how it is played.** A lullaby played with a fast, bouncy tempo would not sound like a lullaby anymore! A celebration song played very slowly would not feel like a celebration. Tempo and mood are deeply connected. As you listen to more music, you will become better at recognizing moods. You will notice what in the music creates the feeling you experience. You might even want to create your own moods by playing instruments or singing in different ways!
+**The same song can seem different when you play it another way.** Try a lullaby fast and bouncy, or a party song very slowly. What is it like now? Listen for what changed: speed, loudness, high or low. You can make moods of your own with your voice or things that make sounds.
 

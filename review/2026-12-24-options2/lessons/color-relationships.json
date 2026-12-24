@@ -1,0 +1,11 @@
+{
+ "id": "color-relationships",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Triadic\"",
+   "new": "    - \"Double-complementary\"",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

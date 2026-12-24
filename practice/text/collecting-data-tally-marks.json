@@ -1,0 +1,194 @@
+{
+ "title": "Counting with tally marks",
+ "intro": "Your child is learning to settle what to find out before starting, then to make one line for each answer and tell others the numbers. Two people who count the same thing by the same rule should get the same.",
+ "errors": {
+  "bundle-as-one": {
+   "means": "Your child may see a bundle as one mark.",
+   "next": "Lay five sticks, the fifth across. Count the sticks in it, then say five for the whole bundle."
+  },
+  "skips-the-crossing-line": {
+   "means": "Your child may not count the line that lies across, or may miss one line.",
+   "next": "Make a bundle together and count each stick as it goes down, with the crossing one as five."
+  },
+  "crossing-line-is-extra": {
+   "means": "Your child may count the crossing line twice, or as one on top of five. It may also be one line too many in counting.",
+   "next": "Count the lines of one bundle, touching each once."
+  }
+ },
+ "tasks": {
+  "mark-what-you-hear": {
+   "title": "Mark what you hear",
+   "materials": "Paper and a crayon.",
+   "setup": "Draw two rows with a small picture for each: {two}. For your eyes only, the list is {list}.",
+   "say": "\"I will read a list. Make one line for each word you hear, in its row.\" Read {n} words, about one every two seconds. Then ask, \"How many in each row?\" The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Makes one line for each word as it comes, with the fifth across the four.",
+     "means": "Your child may be able to collect while things are still going on.",
+     "next": "Swap: your child reads or makes up a list, and you mark."
+    },
+    {
+     "see": "Draws only standing lines, with the right number.",
+     "means": "That is right. The bundles only make it quicker to read.",
+     "next": "Say, \"The fifth one goes across the four.\" Try it in the next list."
+    },
+    {
+     "see": "Falls behind, and lines are missing.",
+     "means": "Listening and drawing at once is hard.",
+     "next": "Read the list again more slowly and wait for each line."
+    },
+    {
+     "see": "Has the right number altogether, with some in the wrong row.",
+     "means": "Your child may be losing the row rather than the count.",
+     "next": "Point to the two pictures first and ask, \"Where does this word go?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "cats 6 (one bundle and 1 single line); dogs 3 (3 single lines)": "cats 6 (one bundle and 1 single line), dogs 3 (3 single lines)",
+    "cars 7 (one bundle and 2 single lines); buses 3 (3 single lines)": "cars 7 (one bundle and 2 single lines), buses 3 (3 single lines)",
+    "pears 5 (one bundle); apples 4 (4 single lines)": "pears 5 (one bundle), apples 4 (4 single lines)"
+   }
+  },
+  "ask-the-whole-crowd": {
+   "title": "Ask the whole crowd",
+   "materials": "{n} soft toys, or cups with a face drawn on paper and taped on. Paper and a crayon.",
+   "setup": "Put the toys {sit}. Draw two rows with a small picture for each answer. You speak for the toys, and some say one thing, some the other.",
+   "say": "\"Ask each toy: would you rather {q}? Make one line for each answer.\" When your child has asked, say, \"How can we be sure that everyone was asked, and nobody twice?\" It is right with {n} lines altogether, one for each toy.",
+   "watch": [
+    {
+     "see": "Has a plan, such as going in order or moving each toy aside once it has answered.",
+     "means": "Your child may see that keeping track of who was asked is part of the job.",
+     "next": "Ask, \"What could you do with people, who walk about?\""
+    },
+    {
+     "see": "Makes more than {n} lines.",
+     "means": "Someone may have been asked twice, or got two lines.",
+     "next": "Do it again. Each toy sits on the other side once it has answered."
+    },
+    {
+     "see": "Makes fewer than {n} lines.",
+     "means": "Someone may have been missed.",
+     "next": "Ask, \"Who has not had a turn yet?\""
+    },
+    {
+     "see": "Has {n} lines, but asked here and there with no plan.",
+     "means": "The number fits. One asked twice and one missed would give {n} too.",
+     "next": "Ask, \"How do you know this one was asked?\""
+    },
+    {
+     "see": "Wants to play with the toys.",
+     "means": "The asking may be over for today.",
+     "next": "The toys can tell why they chose. The chart can wait."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Paper pieces and tape are not for a child who mouths things."
+  },
+  "an-answer-with-no-row": {
+   "title": "An answer with no row",
+   "materials": "Five soft toys, paper and a crayon.",
+   "setup": "Draw two rows with a small picture for each: {r}. You speak for the toys, in this order: {a}, {b}, {a}, {odd}, {a}.",
+   "say": "\"Ask each toy: {q}\" Your child makes the lines. At the fourth answer, wait and see what your child does. Then ask, \"What could we do with that answer?\" A new row for it and a row for something else are both good. At the end there are 3 lines, 1 line and 1 in the new row, 5 altogether.",
+   "watch": [
+    {
+     "see": "Makes a new row, or a row for something else.",
+     "means": "Your child may see that every answer has to be counted somewhere.",
+     "next": "Ask, \"What if the next one says something new again?\""
+    },
+    {
+     "see": "Puts the line in one of the two rows.",
+     "means": "Your child may think an answer has to go in a row that is there.",
+     "next": "Say, \"Now it looks as if this toy said {a} or {b}. Did it?\""
+    },
+    {
+     "see": "Leaves it out.",
+     "means": "Your child may think it does not count.",
+     "next": "Count the toys, count the lines and ask, \"Who is missing?\""
+    },
+    {
+     "see": "Tells the toy to choose one of the two.",
+     "means": "That is a fair rule, if everyone hears it before the start.",
+     "next": "Ask, \"Should we start again and tell everyone first?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "two-counters": {
+   "title": "Two counters",
+   "materials": "Two sheets of paper, two crayons and a closed window, or a bench well away from the road.",
+   "setup": "Sit where you both see the same things, with your sheets hidden from each other. For five minutes you will count the {what} that go by.",
+   "say": "Ask first, \"What counts?\" Talk it over. {rule} Agree on it, then you both make one line each time, without talking. Then lay the sheets side by side and ask, \"Are they the same? If not, how could that happen?\"",
+   "watch": [
+    {
+     "see": "Agrees on a rule, keeps to it and looks for a reason when the numbers differ.",
+     "means": "Your child may see that what counts must be settled first.",
+     "next": "Try again for five minutes and see whether the two sheets come closer."
+    },
+    {
+     "see": "Says the grown-up must be right.",
+     "means": "Either one of you can miss something.",
+     "next": "Ask, \"What could I have missed? Where was I looking?\""
+    },
+    {
+     "see": "Changes their own lines to match.",
+     "means": "Your child may want to agree more than to know.",
+     "next": "Say, \"Leave it as it was. The two sheets tell us something.\""
+    },
+    {
+     "see": "Sees very few or none go by.",
+     "means": "That is a result too: an empty row means none.",
+     "next": "Say what was found, such as none in five minutes, and choose something else."
+    },
+    {
+     "see": "Tires before the time is up.",
+     "means": "Five minutes is long.",
+     "next": "Two minutes will do. Both of you stop at the same moment."
+    }
+   ],
+   "safety": "Keep the window closed, with no climbing on the sill, and keep away from cords. Outside, stay well away from the road, with an adult beside your child. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "does a truck count? does a parked car count?": "Does a truck count? Does a parked car count?",
+    "does a baby in a stroller count? does someone count again on the way back?": "Does a baby in a stroller count? Does someone count again on the way back?",
+    "does a bird count again when it comes back?": "Does a bird count again when it comes back?"
+   }
+  },
+  "tell-it-without-the-lines": {
+   "title": "Tell it without lines",
+   "materials": "Paper, a crayon, and someone in another room or on the phone, or a toy that slept.",
+   "setup": "Draw a chart with three rows and a small picture for each. Fill it in: {chart}. Say, \"People were asked to choose {about}, one answer each.\"",
+   "say": "\"They cannot see our chart. Tell them what we found.\" Then ask, \"How many people were asked?\" The answer: {ans}. Most chose {top}, and {t} people were asked.",
+   "watch": [
+    {
+     "see": "Tells a number for each, or which was chosen most and by how many.",
+     "means": "Your child may know what a listener needs.",
+     "next": "Ask, \"What would you get ready, from what they chose?\""
+    },
+    {
+     "see": "Tells how the lines look.",
+     "means": "The one who hears it has to do the counting.",
+     "next": "Ask, \"How many is that? Say the number.\""
+    },
+    {
+     "see": "Tells only that {top} won.",
+     "means": "That is true. The rest is lost.",
+     "next": "The listener asks, \"Was it close?\""
+    },
+    {
+     "see": "Tells their own favorite.",
+     "means": "The subject may bring that to mind.",
+     "next": "Say, \"That is yours. What did these people say?\""
+    },
+    {
+     "see": "Gives a wrong number for one row.",
+     "means": "A bundle may have been read as one, four or six.",
+     "next": "Count that bundle: four standing, one across."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "read-the-tally": {
+   "title": "How many marks?",
+   "about": "This checks whether your child can read one row of tally marks, with bundles of five and single lines, and tap the number it shows."
+  }
+ }
+}

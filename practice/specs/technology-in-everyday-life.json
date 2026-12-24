@@ -1,0 +1,549 @@
+{
+ "topic": "technology-in-everyday-life",
+ "understand": {
+  "what": "technology is what people make, or plan, to get something done: a spoon, a zipper, a road, a phone",
+  "plug": "it needs no plug and need not be new; stone tools are among the oldest",
+  "problem": "behind each thing stands a problem that somebody had",
+  "price": "most things solve one problem and bring others: noise, trash, cost, or people who are left out",
+  "choice": "the newest is not always the best for the job",
+  "inside": "you can find out a lot by looking and asking, and take nothing apart"
+ },
+ "can": {
+  "match": {
+   "claim": "recognize",
+   "does": "names the thing that solved a problem"
+  },
+  "weigh": {
+   "claim": "explain",
+   "does": "sees what a technology solves and what it costs"
+  },
+  "without": {
+   "claim": "transfer",
+   "does": "thinks through a day without one technology"
+  },
+  "ages": {
+   "claim": "explain",
+   "does": "compares two ways to do one job"
+  },
+  "look": {
+   "claim": "produce",
+   "does": "finds out how a thing works by looking and trying"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses a thing for a similar job",
+   "suggests": "may have read only half of the clue",
+   "next": "ask: which word in the clue rules it out?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses a thing that does not fit",
+   "suggests": "may be a new word, or a guess",
+   "next": "find the thing or a picture of it"
+  },
+  "only-with-a-plug": {
+   "looks": "counts only electric things as technology, or forgets that they need power",
+   "suggests": "very common: children often circle things with a plug",
+   "next": "ask: who planned the shape of a spoon?"
+  },
+  "newest-is-best": {
+   "looks": "takes the newest thing without looking at the job",
+   "suggests": "new things look better in ads",
+   "next": "ask: what does it need to work? what if that is missing?"
+  },
+  "only-good-sides": {
+   "looks": "sees no cost",
+   "suggests": "ads tell only one side",
+   "next": "ask: who hears it, pays for it, throws it away?"
+  },
+  "misses-the-person": {
+   "looks": "forgets who has to use it",
+   "suggests": "may think of themselves only",
+   "next": "ask: and somebody who cannot see, or walk, or read?"
+  }
+ },
+ "lines": {
+  "solve": "which thing solved this problem?",
+  "solve.why": "somebody had this trouble and planned a thing against it",
+  "solve.p0": "little teeth on both sides hook into each other when the slider passes",
+  "solve.p1": "the gray core leaves a layer on the paper that an eraser lifts off",
+  "solve.p2": "a roof that folds up",
+  "solve.p3": "the wheel carries much of the weight, and long handles help you lift",
+  "solve.p4": "it shows days and weeks; a clock shows hours",
+  "solve.p5": "the curved glass bends the light before it gets into the eye",
+  "solve.p6": "both look at the same kind of numbers",
+  "solve.p7": "everybody knows what red and green mean",
+  "solve.p8": "germs grow more slowly in the cold",
+  "solve.p9": "steps that can be carried; only for grown-ups",
+  "solve.p10": "soap holds on to grease and to water, so both go down the drain",
+  "solve.p11": "the streets, drawn small, as a bird would see them",
+  "solve.p12": "a closed cover that shows if somebody opened it",
+  "solve.p13": "the chain and the wheels turn one push into a long way",
+  "solve.p14": "the wick draws up melted wax, and the wax burns; a flame is for grown-ups",
+  "solve.p15": "a high, loud sound carries far",
+  "tech.outage": "which of these still works?",
+  "tech.outage.why": "your hand gives the power | things with a plug stand still",
+  "tech.spoon": "what would you answer?",
+  "tech.spoon.why": "its long handle keeps the hand away from the heat, and its bowl lifts the soup | that was planned",
+  "tech.hike": "what would have been a good second plan?",
+  "tech.hike.why": "paper needs no power | two different ways are safer than one",
+  "tech.fan": "what does the blower cost, apart from money?",
+  "tech.fan.why": "it wins time and costs quiet, and it needs fuel or power | who decides which counts more?",
+  "tech.stairs": "what did the builders forget?",
+  "tech.stairs.why": "a ramp helps wheelchairs, strollers and suitcases too",
+  "tech.burr": "what did he copy?",
+  "tech.burr.why": "a burr has no glue; it hooks into fur | one side of the tape has hooks, the other has loops",
+  "tech.cord": "which problem did this solve?",
+  "tech.cord.why": "now you can call from the road | it also brought a new trouble: calls at every hour",
+  "tech.bottle": "which one is better?",
+  "tech.bottle.why": "after a flood, light bottles bring clean water fast | for school every day, one that lasts makes less trash",
+  "tech.door": "whom does it help the most?",
+  "tech.door.why": "also people with a wheelchair or a stroller | it needs power all day for that"
+ },
+ "tasks": [
+  {
+   "id": "which-thing-solved-it",
+   "can": "match",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "matchUp",
+   "params": {
+    "ask": "solve",
+    "pairs": [
+     {
+      "q": "Close a jacket in one pull, and open it again",
+      "a": "zipper",
+      "near": [
+       "whistle",
+       "umbrella"
+      ],
+      "w": "p0"
+     },
+     {
+      "q": "Write something down that can be rubbed out",
+      "a": "pencil",
+      "near": [
+       "envelope",
+       "calendar"
+      ],
+      "w": "p1"
+     },
+     {
+      "q": "Keep rain off while you walk",
+      "a": "umbrella",
+      "near": [
+       "bicycle",
+       "zipper"
+      ],
+      "w": "p2"
+     },
+     {
+      "q": "Move a heavy heap of soil alone",
+      "a": "wheelbarrow",
+      "near": [
+       "ladder",
+       "bicycle"
+      ],
+      "w": "p3"
+     },
+     {
+      "q": "Know how many days are left until the party",
+      "a": "calendar",
+      "near": [
+       "clock",
+       "map"
+      ],
+      "w": "p4"
+     },
+     {
+      "q": "Make blurry letters sharp",
+      "a": "eyeglasses",
+      "near": [
+       "candle",
+       "pencil"
+      ],
+      "w": "p5"
+     },
+     {
+      "q": "Meet a friend at the very same minute",
+      "a": "clock",
+      "near": [
+       "calendar",
+       "whistle"
+      ],
+      "w": "p6"
+     },
+     {
+      "q": "Tell drivers by color whose turn it is",
+      "a": "traffic light",
+      "near": [
+       "whistle",
+       "clock"
+      ],
+      "w": "p7"
+     },
+     {
+      "q": "Keep milk from going sour for some days",
+      "a": "refrigerator",
+      "near": [
+       "envelope",
+       "candle"
+      ],
+      "w": "p8"
+     },
+     {
+      "q": "Get up to the gutter of a house and down again",
+      "a": "ladder",
+      "near": [
+       "wheelbarrow",
+       "bicycle"
+      ],
+      "w": "p9"
+     },
+     {
+      "q": "Get grease off your hands",
+      "a": "soap",
+      "near": [
+       "refrigerator",
+       "umbrella"
+      ],
+      "w": "p10"
+     },
+     {
+      "q": "Find the way in a town that you do not know",
+      "a": "map",
+      "near": [
+       "calendar",
+       "traffic light"
+      ],
+      "w": "p11"
+     },
+     {
+      "q": "Send words so that nobody reads them on the way",
+      "a": "envelope",
+      "near": [
+       "map",
+       "pencil"
+      ],
+      "w": "p12"
+     },
+     {
+      "q": "Go faster than on foot, with only your own legs",
+      "a": "bicycle",
+      "near": [
+       "wheelbarrow",
+       "ladder"
+      ],
+      "w": "p13"
+     },
+     {
+      "q": "See at night where there are no wires",
+      "a": "candle",
+      "near": [
+       "refrigerator",
+       "traffic light"
+      ],
+      "w": "p14"
+     },
+     {
+      "q": "Be heard across a wide field with one breath",
+      "a": "whistle",
+      "near": [
+       "zipper",
+       "eyeglasses"
+      ],
+      "w": "p15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-it-solve-and-cost",
+   "can": "weigh",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "tech",
+    "items": [
+     {
+      "id": "outage",
+      "show": "A storm has cut off the power in the whole town.",
+      "a": "A can opener that you turn by hand",
+      "no": {
+       "A kitchen clock with a plug": "only-with-a-plug",
+       "The electric can opener": "only-with-a-plug"
+      }
+     },
+     {
+      "id": "spoon",
+      "show": "Jo says: a wooden spoon is not technology.",
+      "a": "It is. Somebody planned it for a job",
+      "no": {
+       "Right. It has no electricity in it": "only-with-a-plug",
+       "Right. It is much too old": "newest-is-best"
+      }
+     },
+     {
+      "id": "hike",
+      "show": "On a long hike the phone with the map runs out of power.",
+      "a": "A map on paper",
+      "no": {
+       "A newer phone with a much better picture": "newest-is-best",
+       "No plan, because phones hardly ever fail": "only-good-sides"
+      }
+     },
+     {
+      "id": "fan",
+      "show": "A leaf blower clears the path in five minutes. A rake takes twenty.",
+      "a": "Noise for the whole street",
+      "no": {
+       "Nothing, because it is quicker": "only-good-sides",
+       "More of your time than the rake": "only-good-sides"
+      }
+     },
+     {
+      "id": "stairs",
+      "show": "The library has beautiful new stairs. Mr. Lee comes in a wheelchair.",
+      "a": "A way in without steps",
+      "no": {
+       "A sign that shows where the stairs begin": "misses-the-person",
+       "A brighter color on the walls": "misses-the-person"
+      }
+     },
+     {
+      "id": "burr",
+      "show": "An inventor saw burrs stuck to his dog and looked at them up close. Later he made a tape that closes shoes.",
+      "a": "Tiny hooks that catch in loops",
+      "no": {
+       "The brown color of the burr": "does-not-know-it-yet",
+       "A glue from the burr": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "cord",
+      "show": "Old phones hung on the wall by a cord. Then came phones for the pocket.",
+      "a": "You had to stay in one place to talk",
+      "no": {
+       "Nobody could hear the other": "does-not-know-it-yet",
+       "Phones had no numbers": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "bottle",
+      "show": "Water bottles that are used once are light and cheap. A steel bottle is heavy and dear, and lasts for years.",
+      "a": "It depends on what you need it for",
+      "no": {
+       "The steel one, because it costs more": "newest-is-best",
+       "The light one": "only-good-sides"
+      }
+     },
+     {
+      "id": "door",
+      "show": "A shop door opens by itself when somebody comes near.",
+      "a": "People with both hands full",
+      "no": {
+       "People who like to push doors open": "misses-the-person",
+       "The person who built the door": "misses-the-person"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-day-without",
+   "can": "without",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "gone": "anything that rolls",
+      "think": "the bus, a suitcase, a drawer on rollers, a bicycle, a pizza cutter, an office chair"
+     },
+     {
+      "gone": "glass",
+      "think": "windows, eyeglasses, light bulbs, jars, many phone screens, mirrors"
+     },
+     {
+      "gone": "paper and cardboard",
+      "think": "toilet paper, books, milk cartons, money in some countries, parcels, tissues"
+     },
+     {
+      "gone": "thread and rope",
+      "think": "clothes, shoelaces, sewn seams, a kite, bandages, a hammock"
+     }
+    ]
+   },
+   "materials": "none, or paper to draw the day",
+   "setup": "say: tomorrow {gone} is gone. everything else stays",
+   "ask": "your child goes through the day aloud from waking up: what is missing first? what do you do in its place? | you ask only: and then? | for you, easily overlooked: {think} | ask: what would people invent first to replace it? | ask: is there anything that would be better without it?",
+   "watch": [
+    {
+     "see": "finds things that hide it",
+     "means": "sees technology in the background",
+     "next": "ask: who made that, and how did it get here?"
+    },
+    {
+     "see": "stops after two things",
+     "means": "the first ones are easy",
+     "next": "go room by room; look about you"
+    },
+    {
+     "see": "replaces it with something that needs it too",
+     "means": "funny and useful",
+     "next": "ask: and what is that made of?"
+    },
+    {
+     "see": "finds something good about it",
+     "means": "sees both sides",
+     "next": "ask: so why do we keep it?"
+    }
+   ],
+   "safety": "only in the head: nobody gives up eyeglasses, medicine or shoes for this"
+  },
+  {
+   "id": "two-ways-one-job",
+   "can": "ages",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "mix pancake batter without lumps",
+      "old": "a fork or a whisk",
+      "now": "an electric mixer",
+      "ask1": "which one is quicker for one egg? which one for a big party?",
+      "sides": "the mixer is fast, loud, needs power and washing up; the whisk is quiet and never breaks down",
+      "safe": "cold, no stove; the electric mixer stays unplugged and is only looked at; no tasting of raw batter: raw flour and raw egg can carry germs; wash hands, bowls and counter with soap after"
+     },
+     {
+      "job": "dry a wet dish towel",
+      "old": "a line or a chair",
+      "now": "a clothes dryer",
+      "ask1": "what does each one need: time, power, sun, space?",
+      "sides": "the dryer is quick on a rainy day and uses much power; the line costs nothing and takes long",
+      "safe": "only a grown-up runs the dryer; no line at the height of a neck; put the line away after"
+     },
+     {
+      "job": "tell a friend some news",
+      "old": "a letter",
+      "now": "a message on a phone",
+      "ask1": "which one would you keep for ten years? which one is for help at once?",
+      "sides": "the message is there in a second and is soon forgotten; the letter takes days and can be kept",
+      "safe": "no message is really sent; no real address in the example"
+     }
+    ]
+   },
+   "materials": "{old} | {now}, or a picture of it | paper and pencil",
+   "setup": "the job: {job}",
+   "ask": "your child guesses: how long does each way take? what does each one need? | try the old way for real, if you can; the new one you show or tell | ask: {ask1} | make two lists for each: good, not so good | for you: {sides} | ask: which would you choose on a normal day, in a power cut, for somebody with sore hands?",
+   "watch": [
+    {
+     "see": "the choice changes with the person and the day",
+     "means": "weighs instead of ranking",
+     "next": "ask: what could make the old way as good as the new one?"
+    },
+    {
+     "see": "new is better, that is all",
+     "means": "usual",
+     "next": "ask: what must be there so that it works?"
+    },
+    {
+     "see": "old was better, that is all",
+     "means": "usual too",
+     "next": "ask: who had to do all that work then?"
+    },
+    {
+     "see": "asks who invented it",
+     "means": "wants the story",
+     "next": "look it up together; many people had a part in most inventions"
+    }
+   ],
+   "safety": "{safe}"
+  },
+  {
+   "id": "find-out-by-looking",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a ballpoint pen that clicks",
+      "parts": "a button, a spring, a tiny ball at the tip that rolls the ink on",
+      "why": "the tip hides so that it does not dry out and does not mark your pocket"
+     },
+     {
+      "thing": "a clothespin with a spring",
+      "parts": "two levers, a spring that pushes the ends shut",
+      "why": "long ends make it easy to open; the spring does the holding"
+     },
+     {
+      "thing": "a hand whisk with a crank",
+      "parts": "a handle, a big wheel with teeth that turns two small ones",
+      "why": "one turn of your hand makes many turns of the whisk"
+     },
+     {
+      "thing": "a zipper on a jacket that nobody is wearing",
+      "parts": "two rows of teeth, a slider with a wedge inside",
+      "why": "the slider pushes the teeth together on the way up and pries them apart on the way down"
+     }
+    ]
+   },
+   "materials": "{thing} | paper and pencil",
+   "setup": "you use {thing} three times, slowly, and say nothing",
+   "ask": "your child tries it and draws what moves, with arrows | ask: which problem does it solve? how was it done before? | ask: what happens inside, where you cannot see? draw a guess | for you: {parts}; {why} | ask: which part would break first? what would you change, and for whom?",
+   "watch": [
+    {
+     "see": "the drawing shows what pushes what",
+     "means": "thinks about how it works",
+     "next": "ask: what if this part were twice as long?"
+    },
+    {
+     "see": "says it just does it",
+     "means": "no wonder, it is hidden",
+     "next": "do it very slowly and listen"
+    },
+    {
+     "see": "wants to open it",
+     "means": "curious",
+     "next": "say: draw your guess first; opening is for another day, with a grown-up, and never for a thing with a plug"
+    },
+    {
+     "see": "the guess differs from what is inside",
+     "means": "a guess is good when it could be tested",
+     "next": "ask: how could we check without opening it?"
+    }
+   ],
+   "safety": "nothing is taken apart; never open or poke anything with a plug or a battery | whisk: fingers and hair away from the wheels | clothespin not on skin | small pieces: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "designed or from nature": "what-is-engineering",
+  "long ago in one family": "long-ago-vs-today and the then-and-now topics"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Technology",
+  "https://peer.asee.org/14836.pdf (opened by the writer of what-is-engineering; the site was down for me)",
+  "https://pure.psu.edu/en/publications/what-is-technology-development-and-evaluation-of-a-simple-instrum/ (summary only)"
+ ]
+}

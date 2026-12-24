@@ -1,0 +1,172 @@
+{
+ "title": "Heavier and lighter",
+ "intro": "Your child is learning that weight is the pull you feel in your hand and arm. Heavier and lighter compare two things, or one bag before and after you change what is in it.",
+ "errors": {},
+ "tasks": {
+  "the-bag-changes": {
+   "title": "One bag changes",
+   "materials": "A strong cloth bag and three matching things. Each one is a {thing}.",
+   "setup": "Put two in the bag to start: a {thing} and another {thing}. Your child holds the bag by the handles, feels it and gives it back.",
+   "say": "While your child watches, {act}. Give the bag back and ask, \"How does it feel now?\" The answer is {word}.",
+   "watch": [
+    {
+     "see": "Says \"{word}.\"",
+     "means": "Your child may have the word for the change they felt.",
+     "next": "Do the opposite, so that now it is {other}."
+    },
+    {
+     "see": "Says \"heavy\" or \"not so heavy.\"",
+     "means": "That is right. It tells how the bag feels without comparing yet.",
+     "next": "Say, \"It is {word} than before.\""
+    },
+    {
+     "see": "Says \"fuller,\" \"bigger\" or \"emptier.\"",
+     "means": "That is true, and it is about what can be seen.",
+     "next": "Ask what the arm feels, and offer the word \"{word}.\""
+    },
+    {
+     "see": "Says \"{other}.\"",
+     "means": "Your child feels a change, and the two words may be mixed up.",
+     "next": "Use both words in one turn: \"Now {word},\" then \"Now {other}.\""
+    },
+    {
+     "see": "Shows it with the arm and says nothing.",
+     "means": "Your child may feel it before having the word.",
+     "next": "Say \"{word}\" for your child, then change the bag again."
+    }
+   ],
+   "safety": "Nothing heavier than your child can lift easily. Sit on the floor, since dropped things hurt toes. Cans must have no sharp edges. Use a cloth bag only, never plastic. No bag goes over a head.",
+   "values": {
+    "puts one more in": "put one more in",
+    "takes one out": "take one out"
+   }
+  },
+  "be-the-balance": {
+   "title": "Arms like a balance",
+   "materials": "Two matching small cloth or paper bags with handles. In the bags: {one}, and {two}.",
+   "setup": "First play the balance with your own arms: the side with more pull sinks and the other rises. Then your child stands with arms low and a little out from the body, and elbows may bend. Hang a bag on each hand, with {one} in one and {two} in the other.",
+   "say": "\"You are the balance. Let your arms show me.\" Then, \"Tell me about the two sides. Heavier, lighter, or the same?\" What to expect: {result}.",
+   "watch": [
+    {
+     "see": "Says the right thing about both sides, whether or not the arms move.",
+     "means": "Your child may be linking the feeling and the words.",
+     "next": "Change what is in one bag."
+    },
+    {
+     "see": "{ms}",
+     "means": "{mm}",
+     "next": "{mn}"
+    },
+    {
+     "see": "Gets \"heavier\" right and mixes up \"lighter.\"",
+     "means": "\"Lighter\" may be the harder word.",
+     "next": "Point to one side at a time and say \"heavier\" or \"lighter.\""
+    }
+   ],
+   "safety": "Nothing heavier than your child can lift easily. Keep feet clear in case a bag drops. Cans must have no sharp edges. Use cloth or paper bags only, never plastic.",
+   "values": {
+    "the side with the can is heavier, the side with the sock lighter; the arm with the can may sink, or stay level if the child holds it up": "the side with the can is heavier and the side with the sock is lighter. The arm with the can may sink, or stay level if your child holds it up",
+    "the side with the potato is heavier, the side with the paper lighter; the arm with the potato may sink, or stay level if the child holds it up": "the side with the potato is heavier and the side with the paper is lighter. The arm with the potato may sink, or stay level if your child holds it up",
+    "about the same; the arms stay about level": "the two feel about the same and the arms stay about level",
+    "keeps both arms level, says the right side is heavier": "Keeps both arms level and says the right side is heavier.",
+    "right | strong arms hold still; the words are the answer": "That is right. Strong arms hold still, and the words are the answer.",
+    "let the arms go loose: which one gets pulled down?": "Say, \"Let your arms go loose. Which one gets pulled down?\"",
+    "says one side must be heavier": "Says one side must be heavier.",
+    "may think there is always a heavier one": "Your child may think one side is always heavier.",
+    "swap the bags over: did anything change? say about the same": "Swap the bags over and ask if anything changed. Say, \"About the same.\""
+   }
+  },
+  "wet-and-dry": {
+   "title": "Wet and dry",
+   "materials": "Two matching {cloth}, a bowl of cool water and a towel for drips.",
+   "setup": "Your child holds both while they are dry and finds they are about the same. This time {who} one in the water. Lift it out and let the big drips fall off, without squeezing.",
+   "say": "Your child holds the wet one and the dry one. \"Which one is {word} now?\" Then, \"They were the same before. What happened?\" The wet one is heavier and the dry one is lighter, because the water in it adds weight.",
+   "watch": [
+    {
+     "see": "Says the water makes it heavier.",
+     "means": "Your child may see that something was added.",
+     "next": "Ask how to make it lighter again. Squeeze it, feel it and hang it up."
+    },
+    {
+     "see": "Picks the right one but gives no reason.",
+     "means": "Your child may feel it well, and the reason can come later.",
+     "next": "Squeeze it over the bowl and look at what was in there."
+    },
+    {
+     "see": "Talks about wet and cold.",
+     "means": "That is true, and it may be the strongest feeling.",
+     "next": "Put each one in a small bowl and lift the bowls."
+    },
+    {
+     "see": "Picks the other one for \"{word}.\"",
+     "means": "Your child may be mixing up the two words.",
+     "next": "Lift one at a time and say \"heavier\" or \"lighter.\""
+    }
+   ],
+   "safety": "Stay within reach of the water and empty the bowl afterward. Wipe up drips, because floors get slippery.",
+   "values": {
+    "face cloths": "washcloths",
+    "your child": "your child dips",
+    "you": "you dip"
+   }
+  },
+  "pack-me-a-bag": {
+   "title": "Pack a bag",
+   "materials": "Two matching cloth bags, {ref}, and a pile to choose from: more cans, potatoes, a sponge, socks and a paperback book.",
+   "setup": "Put {ref} in your bag and let your child hold it first. Your child's bag starts empty.",
+   "say": "\"Make your bag {word} than mine.\" Ask for at least one thing in it. Then, \"How can you check?\" It is right when your child's bag feels {word} while both are held. Many ways are right.",
+   "watch": [
+    {
+     "see": "Packs, holds both and changes the bag if needed.",
+     "means": "Your child may be using both hands to check.",
+     "next": "Ask for a bag that feels about the same."
+    },
+    {
+     "see": "Goes by how full the bags look and does not lift them.",
+     "means": "Your child may be going by looks, though the bag can still be right.",
+     "next": "Hold both to check. Then fill one bag with socks and hold both again."
+    },
+    {
+     "see": "Makes it the other way around.",
+     "means": "Your child may be mixing up the two words.",
+     "next": "Hold both and name each one: \"heavier,\" \"lighter.\""
+    },
+    {
+     "see": "Packs favorite things.",
+     "means": "Your child may be playing store.",
+     "next": "Ask your child to hold both bags and tell you what they notice."
+    }
+   ],
+   "safety": "Nothing heavier than your child can lift easily. Sit on the floor, since dropped things hurt toes. Cans must have no sharp edges. Use cloth bags only, never plastic. No bag goes over a head."
+  },
+  "think-of-something": {
+   "title": "Think of one",
+   "materials": "Nothing to gather.",
+   "setup": "Play this {where}, with nothing to hold.",
+   "say": "\"Can you think of something {word} than {ref}?\" Then, \"How do you know?\" Some answers are {eg}. Take turns and make them sillier each time.",
+   "watch": [
+    {
+     "see": "Names one that fits and says what lifting it is like.",
+     "means": "Your child may be remembering how things feel.",
+     "next": "Ask for something even {word} than that."
+    },
+    {
+     "see": "Names something bigger or smaller that is not {word}.",
+     "means": "Size may be standing in for weight.",
+     "next": "Later at home, hold a big empty cereal box and a small full can and ask, \"Which is heavier?\""
+    },
+    {
+     "see": "Names something very much {word} than {ref}.",
+     "means": "That is true, and it is a safe answer.",
+     "next": "Ask for one that is only a little {word}."
+    },
+    {
+     "see": "Says, \"I don't know.\"",
+     "means": "This is hard without the things there.",
+     "next": "Offer two to choose from, and try again another day."
+    }
+   ],
+   "safety": "On a walk, stay away from traffic. In the bath, stay within reach the whole time."
+  }
+ }
+}

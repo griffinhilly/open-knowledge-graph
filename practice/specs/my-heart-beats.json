@@ -1,0 +1,368 @@
+{
+ "topic": "my-heart-beats",
+ "understand": {
+  "pump": "the heart is a muscle that squeezes and lets go; each squeeze pushes blood on",
+  "pulse": "the pulse at the wrist is the push of that squeeze",
+  "adjust": "it speeds up when the body needs more, and also when we are scared or have a fever; it slows down again with rest",
+  "always": "it goes on day and night; between two beats it relaxes for a moment",
+  "place": "about in the middle of the chest, a little to the left; shaped more like a fist than like a card heart"
+ },
+ "can": {
+  "change": {
+   "claim": "recognize",
+   "does": "tells what makes a heart speed up and what lets it slow down"
+  },
+  "count": {
+   "claim": "produce",
+   "does": "finds and counts a pulse, and works out a minute"
+  },
+  "tell": {
+   "claim": "explain",
+   "does": "shows from own counts how the heart follows the body"
+  },
+  "work": {
+   "claim": "explain",
+   "does": "feels what pumping without a pause means"
+  },
+  "myth": {
+   "claim": "transfer",
+   "does": "corrects a common saying about the heart"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "ask: does the body need more blood now, or less than a moment ago?"
+  },
+  "only-moving-speeds-it-up": {
+   "looks": "says a scare, excitement or a fever slows the heart",
+   "suggests": "may link a fast heart only with running",
+   "next": "ask: have you ever felt your heart after a fright?"
+  },
+  "rest-speeds-it-up": {
+   "looks": "says resting after moving makes the heart go faster",
+   "suggests": "may still feel the heart pounding and go by that",
+   "next": "count right after moving, then again after two minutes of rest"
+  }
+ },
+ "lines": {
+  "speed": "what does the heart usually do now?",
+  "speed.up": "the body or the brain asks for more blood, so the heart speeds up",
+  "speed.down": "the body needs less blood now, so the heart slows down"
+ },
+ "tasks": [
+  {
+   "id": "faster-or-slower",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "speed",
+    "groups": {
+     "up": "speeds up",
+     "down": "slows down"
+    },
+    "items": [
+     {
+      "t": "You start to climb the stairs",
+      "g": "up"
+     },
+     {
+      "t": "A door bangs and gives you a fright",
+      "g": "up",
+      "e": {
+       "down": "only-moving-speeds-it-up"
+      }
+     },
+     {
+      "t": "You lie in bed and get a fever",
+      "g": "up",
+      "e": {
+       "down": "only-moving-speeds-it-up"
+      }
+     },
+     {
+      "t": "You wait to go on stage, very excited",
+      "g": "up",
+      "e": {
+       "down": "only-moving-speeds-it-up"
+      }
+     },
+     {
+      "t": "You begin to dance",
+      "g": "up"
+     },
+     {
+      "t": "You run for the bus",
+      "g": "up"
+     },
+     {
+      "t": "You carry a heavy bag uphill",
+      "g": "up"
+     },
+     {
+      "t": "You rest on a bench after a run",
+      "g": "down",
+      "e": {
+       "up": "rest-speeds-it-up"
+      }
+     },
+     {
+      "t": "You fall into a deep sleep",
+      "g": "down"
+     },
+     {
+      "t": "You feel calm again after a scare",
+      "g": "down"
+     },
+     {
+      "t": "You stop dancing and lie on the floor",
+      "g": "down",
+      "e": {
+       "up": "rest-speeds-it-up"
+      }
+     },
+     {
+      "t": "You get off your bike and rest",
+      "g": "down",
+      "e": {
+       "up": "rest-speeds-it-up"
+      }
+     },
+     {
+      "t": "Your fever goes away",
+      "g": "down"
+     },
+     {
+      "t": "The game is over and you sit quietly",
+      "g": "down",
+      "e": {
+       "up": "rest-speeds-it-up"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-beat",
+   "can": "count",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "where": [
+      "find the pulse on your own wrist, on the inside, below the thumb",
+      "find the pulse on a grown-up's wrist, on the inside, below the thumb, if they say yes"
+     ],
+     "check": [
+      "a count of 30 seconds, times two",
+      "a count of a whole minute"
+     ]
+    }
+   },
+   "materials": "a clock or timer that shows seconds",
+   "setup": "sit quietly for some minutes | {where} | feel with the pads of two fingers, not the thumb, press lightly",
+   "ask": "count the beats for 15 seconds, then work out one minute | ask: how do you do that? | answer: four times the count, since four times 15 seconds is 60 | count again: do you get the same? why not quite? | then check it with {check}",
+   "watch": [
+    {
+     "see": "counts and gets to a minute",
+     "means": "may be able to measure a pulse",
+     "next": "ask: why is the pulse the same thing as the heartbeat?"
+    },
+    {
+     "see": "feels nothing",
+     "means": "pressing too hard or in the wrong place is common",
+     "next": "press more lightly, move a little toward the thumb side; or feel yours, or an ear on your chest"
+    },
+    {
+     "see": "two counts differ by a few beats",
+     "means": "usual: one beat more in 15 seconds is four more in a minute, and hearts change all the time",
+     "next": "count for a whole minute"
+    },
+    {
+     "see": "worries that the number is wrong",
+     "means": "numbers differ a lot from person to person",
+     "next": "say: this is counting practice, not a test of health"
+    }
+   ],
+   "safety": "wrist only; leave the neck alone | if the heart races while child is resting, or child feels faint: call child's doctor now"
+  },
+  {
+   "id": "heart-line",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "move": [
+      "march on the spot",
+      "step from side to side",
+      "make big arm circles, sitting on a chair"
+     ]
+    }
+   },
+   "materials": "a clock or timer | paper and pencil | squared paper if you have it",
+   "setup": "count the pulse for 15 seconds while sitting | then {move} for one minute at an easy pace | count at once, then after 1, 2 and 3 minutes of sitting | make a dot for each count and join the dots",
+   "ask": "before: draw with a light pencil how you think the line will go | after: where does it go up, where down? | why does it not drop at once? | answer: muscles that work need more oxygen, brought by blood; after moving, the body still has some catching up to do | what would make it a fairer test?",
+   "watch": [
+    {
+     "see": "reads the line and links it with muscles and oxygen",
+     "means": "may see the heart as a pump that adjusts",
+     "next": "ask: how might the line look for a slower move?"
+    },
+    {
+     "see": "line hardly changes",
+     "means": "an easy move can be too easy, or the count came late",
+     "next": "count straight away next time, or march with arms too"
+    },
+    {
+     "see": "wants to go harder and harder",
+     "means": "likes to see it climb",
+     "next": "say: easy pace is the test; try another easy move"
+    },
+    {
+     "see": "compares with someone else's numbers",
+     "means": "every heart has its own speed",
+     "next": "compare only the dots on one line"
+    },
+    {
+     "see": "is out of breath for a while after moving, but can still talk",
+     "means": "usual: the body is catching up",
+     "next": "sit and rest together, no more counting until it eases | next time a slower move, or the sitting one | not easier after some minutes of rest: call child's doctor now | struggles for air: the row about wheezing"
+    },
+    {
+     "see": "wheezes or struggles for air, or lips look blue or gray with no crying fit just before",
+     "means": "an illness, not a feeling",
+     "next": "call 911 or your emergency number now if any of these: struggles for each breath | very tight wheeze | can barely speak or cry | blue or gray lips or face | hard to wake, passed out or stopped breathing | may have choked on something | began suddenly after a sting, a medicine or a food | go to the emergency room now if the wheeze is loud, the ribs pull in with each breath, or it gets worse | any other wheeze: call child's doctor now | use the medicine plan if child has one"
+    }
+   ],
+   "safety": "clear floor, no socks on a slippery floor | easy pace: child can still talk in sentences | sitting version counts just as much | stop if dizzy, unwell, very short of breath, or anything hurts | child whose doctor limits activity: follow the doctor's plan | chest pain while moving, or heart racing at rest: stop, call child's doctor now | passes out while moving, or struggles for breath: 911"
+  },
+  {
+   "id": "fist-as-a-heart",
+   "can": "work",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "how": "use the hand you write with",
+      "extra": "then: about how many squeezes in one minute? 60"
+     },
+     {
+      "how": "use the other hand and listen to someone read aloud",
+      "extra": "then: did you forget to squeeze? the heart does not need reminding"
+     }
+    ]
+   },
+   "materials": "a clock or timer",
+   "setup": "open and close one hand, gently, about once a second | {how}",
+   "ask": "before: how long until the hand gets tired? | stop as soon as it does | ask: your heart has done this since before you were born; how can it go on? | answer: it is a special kind of muscle that hardly tires, and it relaxes for a moment between two beats | {extra}",
+   "watch": [
+    {
+     "see": "says the heart rests between beats, or is a special muscle",
+     "means": "may have a reason for how it goes on",
+     "next": "ask: what might happen if it did not relax in between?"
+    },
+    {
+     "see": "says the heart never rests",
+     "means": "nearly: it never stops for long, and it relaxes between squeezes",
+     "next": "open the hand slowly: this is when it fills up"
+    },
+    {
+     "see": "squeezes as hard as possible",
+     "means": "takes it for a contest",
+     "next": "say: soft and steady"
+    },
+    {
+     "see": "asks: what if it stops?",
+     "means": "a real worry",
+     "next": "say calmly: hearts keep going by themselves, also when you sleep; you do not have to think about it"
+    }
+   ],
+   "safety": "stop when the hand feels tired or sore | not for a hand that is hurt"
+  },
+  {
+   "id": "what-people-say-about-hearts",
+   "can": "myth",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "say": "My heart is on the left side",
+      "answer": "it lies about in the middle, a little to the left; the beat is often felt best on the left",
+      "check": "what does a picture in a body book show?"
+     },
+     {
+      "say": "A heart looks like the one on a card",
+      "answer": "the card heart is a sign; a real heart is about as big as its owner's fist and looks more like a lumpy cone",
+      "check": "what does a picture in a body book show?"
+     },
+     {
+      "say": "My heart was broken",
+      "answer": "a way to say very sad; feelings are made in the brain, and the heart goes on pumping",
+      "check": "did the pumping stop?"
+     },
+     {
+      "say": "My heart stopped when I saw that spider",
+      "answer": "it did not stop; a fright makes it beat faster and harder, so we notice it",
+      "check": "what would you feel at your wrist after a fright?"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: people often say: \"{say}\"",
+   "ask": "ask: what is true in it, and what is not? how could you find out? | answer: {answer}",
+   "watch": [
+    {
+     "see": "finds what is true and what is not",
+     "means": "may be able to weigh a saying",
+     "next": "ask child for another saying about the body"
+    },
+    {
+     "see": "says it is all wrong",
+     "means": "hears only the mistake",
+     "next": "ask: why might people say it, though?"
+    },
+    {
+     "see": "says it is all true",
+     "means": "it is a common way of speaking",
+     "next": "ask: {check}"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the way blood goes round": "heart-and-blood",
+  "pulse at the neck": "pressing there can make some people faint; wrist is enough",
+  "what number is normal": "no chart for a child to be measured against",
+  "pulse math on screen": "no game fits; see report"
+ },
+ "sources": [
+  "https://medlineplus.gov/ency/article/003399.htm",
+  "https://my.clevelandclinic.org/health/body/21704-heart",
+  "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+  "https://www.seattlechildrens.org/conditions/a-z/chest-pain/"
+ ]
+}

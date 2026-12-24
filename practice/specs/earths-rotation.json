@@ -1,0 +1,490 @@
+{
+ "topic": "earths-rotation",
+ "understand": {
+  "spin": "Earth spins once in about 24 hours | that spin gives day and night",
+  "still": "the sun does not go round us; we turn",
+  "east": "Earth turns toward the east, so the sun comes up on the east side of the sky and goes down on the west side | true in both halves of the world",
+  "two": "the spin (a day) is not the trip round the sun (a year)",
+  "feel": "we do not feel the spin: it is steady, and ground, sea and air turn with us",
+  "poles": "close to the poles the sun can stay up, or stay down, for weeks or months"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells what comes from the daily spin from what comes from the yearly trip"
+  },
+  "words": {
+   "claim": "recognize",
+   "does": "links where we face to morning, midday, evening and midnight"
+  },
+  "turn": {
+   "claim": "produce",
+   "does": "turns own body as Earth and shows sunrise, midday, sunset and midnight"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "tells what is wrong in another idea about night, and shows it with a ball and a light"
+  },
+  "far": {
+   "claim": "transfer",
+   "does": "works out what time of day it is on the far side of the world"
+  }
+ },
+ "errors": {
+  "calls-it-the-yearly-trip": {
+   "looks": "puts something from every day with the yearly trip",
+   "suggests": "may mix up spinning and going round the sun",
+   "next": "ask: does this come back every day, or once a year? | spin a ball, then carry it round a lamp"
+  },
+  "calls-it-the-daily-spin": {
+   "looks": "puts something yearly with the daily spin",
+   "suggests": "may mix up spinning and going round the sun",
+   "next": "ask: how long do you wait until it comes back?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two names that belong together",
+   "next": "say both names and what is different about them | then play again"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name that does not fit the clue",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "read the clue again | look the word up in the lesson together"
+  }
+ },
+ "lines": {
+  "spin-or-trip": "does this come from Earth's daily spin, or from Earth's yearly trip around the sun?",
+  "spin-or-trip.spin": "this belongs to the spin: Earth turns right round once in about 24 hours",
+  "spin-or-trip.trip": "this belongs to the trip: Earth goes once around the sun in about 365 days",
+  "earth-words": "which one fits the clue?",
+  "earth-words.why": "Earth spins once a day, toward the east; it goes around the sun once a year"
+ },
+ "tasks": [
+  {
+   "id": "spin-or-trip",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "spin-or-trip",
+    "groups": {
+     "spin": "the daily spin",
+     "trip": "the yearly trip"
+    },
+    "items": [
+     {
+      "t": "the sun comes up",
+      "g": "spin",
+      "e": {
+       "trip": "calls-it-the-yearly-trip"
+      }
+     },
+     {
+      "t": "night falls",
+      "g": "spin",
+      "e": {
+       "trip": "calls-it-the-yearly-trip"
+      }
+     },
+     {
+      "t": "a shadow moves between breakfast and lunch",
+      "g": "spin",
+      "e": {
+       "trip": "calls-it-the-yearly-trip"
+      }
+     },
+     {
+      "t": "it takes about 24 hours",
+      "g": "spin",
+      "e": {
+       "trip": "calls-it-the-yearly-trip"
+      }
+     },
+     {
+      "t": "noon comes round again",
+      "g": "spin",
+      "e": {
+       "trip": "calls-it-the-yearly-trip"
+      }
+     },
+     {
+      "t": "the stars seem to cross the night sky",
+      "g": "spin",
+      "e": {
+       "trip": "calls-it-the-yearly-trip"
+      }
+     },
+     {
+      "t": "it is morning here and evening far away",
+      "g": "spin",
+      "e": {
+       "trip": "calls-it-the-yearly-trip"
+      }
+     },
+     {
+      "t": "it takes about 365 days",
+      "g": "trip",
+      "e": {
+       "spin": "calls-it-the-daily-spin"
+      }
+     },
+     {
+      "t": "your birthday comes round again",
+      "g": "trip",
+      "e": {
+       "spin": "calls-it-the-daily-spin"
+      }
+     },
+     {
+      "t": "summer comes round again",
+      "g": "trip",
+      "e": {
+       "spin": "calls-it-the-daily-spin"
+      }
+     },
+     {
+      "t": "the shortest day of winter comes again",
+      "g": "trip",
+      "e": {
+       "spin": "calls-it-the-daily-spin"
+      }
+     },
+     {
+      "t": "Earth travels right around the sun",
+      "g": "trip",
+      "e": {
+       "spin": "calls-it-the-daily-spin"
+      }
+     },
+     {
+      "t": "Orion is back in the evening after months away",
+      "g": "trip",
+      "e": {
+       "spin": "calls-it-the-daily-spin"
+      }
+     },
+     {
+      "t": "January comes round again",
+      "g": "trip",
+      "e": {
+       "spin": "calls-it-the-daily-spin"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "where-are-we-facing",
+   "can": "words",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "earth-words",
+    "pairs": [
+     {
+      "q": "Our side is just turning into the sunlight.",
+      "a": "sunrise",
+      "near": [
+       "sunset",
+       "midnight"
+      ]
+     },
+     {
+      "q": "Our side is just turning out of the sunlight.",
+      "a": "sunset",
+      "near": [
+       "sunrise",
+       "midday"
+      ]
+     },
+     {
+      "q": "Our side faces the sun most directly.",
+      "a": "midday",
+      "near": [
+       "midnight",
+       "sunrise"
+      ]
+     },
+     {
+      "q": "Our side is turned the farthest from the sun.",
+      "a": "midnight",
+      "near": [
+       "midday",
+       "sunset"
+      ]
+     },
+     {
+      "q": "the time Earth takes to spin once",
+      "a": "a day",
+      "near": [
+       "a year",
+       "a month"
+      ]
+     },
+     {
+      "q": "the time Earth takes to go around the sun",
+      "a": "a year",
+      "near": [
+       "a day",
+       "a month"
+      ]
+     },
+     {
+      "q": "the line through Earth that it spins around",
+      "a": "the axis",
+      "near": [
+       "the equator",
+       "the orbit"
+      ]
+     },
+     {
+      "q": "the line around Earth's middle, halfway between the poles",
+      "a": "the equator",
+      "near": [
+       "the axis",
+       "the orbit"
+      ]
+     },
+     {
+      "q": "the side where the sun comes up",
+      "a": "east",
+      "near": [
+       "west",
+       "north"
+      ]
+     },
+     {
+      "q": "the side where the sun goes down",
+      "a": "west",
+      "near": [
+       "east",
+       "north"
+      ]
+     },
+     {
+      "q": "about the time from one full moon to the next",
+      "a": "a month",
+      "near": [
+       "a day",
+       "a year"
+      ]
+     },
+     {
+      "q": "the side at the top of most maps",
+      "a": "north",
+      "near": [
+       "east",
+       "west"
+      ]
+     },
+     {
+      "q": "the path Earth follows around the sun",
+      "a": "the orbit",
+      "near": [
+       "the axis",
+       "the equator"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "be-the-earth",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "when": "sunrise",
+      "answer": "the light just comes into view at the left edge",
+      "way": "turning right, the light would come from the west side first"
+     },
+     {
+      "when": "midday",
+      "answer": "the nose points at the light",
+      "way": "midday looks the same whichever way you turn; the order before it is what changes"
+     },
+     {
+      "when": "sunset",
+      "answer": "the light is just going out of view at the right edge",
+      "way": "turning right, the light would go down on the east side"
+     },
+     {
+      "when": "midnight",
+      "answer": "the light is right behind the back",
+      "way": "midnight looks the same whichever way you turn; the order before it is what changes"
+     }
+    ]
+   },
+   "materials": "a lamp with a shade",
+   "setup": "this is the pretend sun; it stays where it is | child stands two or three steps away and is Earth: the top of the head is the North Pole, the nose is a tiny place where people live | show left hand: that side is east",
+   "ask": "say: turn slowly on the spot, toward your left hand | stop when it is {when} for the people on your nose | how do you know? | answer: {answer} | then ask: which hand saw the light come first? | answer: the left one, the east side",
+   "watch": [
+    {
+     "see": "stops in the right place, or close to it",
+     "means": "may link the time of day to where we face",
+     "next": "ask: how far round until it is the same time tomorrow? | answer: one whole turn"
+    },
+    {
+     "see": "moves toward or away from the lamp",
+     "means": "may think the sun is far at night and near by day",
+     "next": "say: Earth stays; it only turns | try again on one spot"
+    },
+    {
+     "see": "asks you to move or switch off the lamp",
+     "means": "may still think of the sun as the thing that moves",
+     "next": "ask: can you do it while the lamp stays on and stays there?"
+    },
+    {
+     "see": "turns the other way round",
+     "means": "left and right are easy to lose here",
+     "next": "put a sticker on the left hand | {way}"
+    }
+   ],
+   "safety": "no looking straight at the lamp or at the real sun | clear floor | slowly, one or two turns, stop at the first wobble"
+  },
+  {
+   "id": "mend-the-idea",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "idea": "The sun travels around us every day.",
+      "answer": "it looks like that, but we turn past the sun; from a turning place, still things seem to move",
+      "check": "stand on the spot, turn slowly once and watch the room seem to move the other way"
+     },
+     {
+      "idea": "At night the sun is hidden behind clouds.",
+      "answer": "clouds hide the sun by day too, and it is still light; at night our side is turned away",
+      "check": "look for stars on a clear night: no clouds, and still dark"
+     },
+     {
+      "idea": "It gets dark because the moon covers the sun.",
+      "answer": "night comes because our side is turned away; the moon covers the sun only in a solar eclipse, which is rare and short",
+      "check": "look up tonight's sunset, and the times the moon rises and sets this week: they do not go together"
+     },
+     {
+      "idea": "Earth goes around the sun once every day.",
+      "answer": "going around takes a year; it is the spin that takes a day",
+      "check": "walk once round a lamp and count on a calendar: that was a birthday to a birthday"
+     }
+    ]
+   },
+   "materials": "a ball with a sticker on it | a flashlight",
+   "setup": "child holds the ball, you hold the flashlight | dim room",
+   "ask": "say: somebody tells you: {idea} | ask: what is right about that, and what is not? show me with the ball | answer: {answer} | then: how could we check? | {check}",
+   "watch": [
+    {
+     "see": "turns the ball and leaves the light alone, and says why",
+     "means": "may understand that the spin makes day and night",
+     "next": "ask: what would happen if Earth stopped spinning, but still went round the sun? | one day would last a whole year"
+    },
+    {
+     "see": "says it is wrong but not why",
+     "means": "knows the right words, the reason is still coming",
+     "next": "ask: what would we see if it were true?"
+    },
+    {
+     "see": "agrees with the idea",
+     "means": "many people think so at first; it looks that way from here",
+     "next": "hold the ball still, move the light | then hold the light still, turn the ball | the sticker sees the same thing both times | say: people found out in other ways that it is Earth that turns"
+    },
+    {
+     "see": "says the sun does move",
+     "means": "a fair point: the sun moves through space, and seems to cross the sky",
+     "next": "ask: does that make our day and night?"
+    }
+   ],
+   "safety": "flashlight never into eyes | never look at the sun"
+  },
+  {
+   "id": "midday-here-what-there",
+   "can": "far",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "here": "London",
+      "there": "New Zealand",
+      "answer": "it is about midnight there; most people are asleep"
+     },
+     {
+      "here": "New York",
+      "there": "Perth, in the west of Australia",
+      "answer": "it is about midnight there; most people are asleep"
+     },
+     {
+      "here": "São Paulo, in Brazil",
+      "there": "Tokyo",
+      "answer": "it is midnight there; most people are asleep"
+     },
+     {
+      "here": "Delhi, in India",
+      "there": "Mexico City",
+      "answer": "it is a little after midnight there; most people are asleep"
+     }
+    ]
+   },
+   "materials": "a ball or a globe | two stickers | a flashlight or a lamp",
+   "setup": "find both places on a map or a globe | no globe: put the stickers on opposite sides of the ball",
+   "ask": "say: it is the middle of the day in {here} | ask: what are people doing in {there} right now? show me with the light, then tell me why | answer: {answer} | check: search for the time now in both places and count the hours between them",
+   "watch": [
+    {
+     "see": "says it is night there, because that side is turned away",
+     "means": "may be able to use the spin for a new place",
+     "next": "ask: over there it is still dark. who will see the sunrise first, a town a bit to the east of that place or a bit to the west? | answer: the one to the east"
+    },
+    {
+     "see": "says it is the same time everywhere",
+     "means": "never having had to think about it is normal",
+     "next": "light one side of the ball: can both stickers be in the light?"
+    },
+    {
+     "see": "says it is night because it is winter there, or far from the sun",
+     "means": "may mix up the daily spin with the seasons",
+     "next": "ask: and in twelve hours, what will it be there?"
+    },
+    {
+     "see": "says some people are up at night",
+     "means": "true: nurses, bakers, drivers",
+     "next": "ask: is it light or dark outside for them?"
+    }
+   ],
+   "safety": "flashlight never into eyes"
+  }
+ ],
+ "left_out": {
+  "how shadows move": "covered by the-sun",
+  "make it night with a lamp, any way you like": "covered by day-and-night",
+  "wind and sea currents": "later topic",
+  "23 hours 56 minutes": "the spin measured against the stars; about 24 hours is right for the sun"
+ },
+ "sources": [
+  "https://beyondpenguins.ehe.osu.edu/?p=524",
+  "https://spaceplace.nasa.gov/seasons/en/"
+ ]
+}

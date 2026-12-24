@@ -1,0 +1,179 @@
+{
+ "title": "Counting to 20",
+ "intro": "Your child is learning to count past ten: eleven to nineteen are one ten and some more, and twenty is two tens. A count can stop and go on from where it was.",
+ "errors": {
+  "skips-the-gap": {
+   "means": "Your child may be going on from the end of the row, and not looking at the gap.",
+   "next": "Say the row aloud together and clap once for the gap."
+  },
+  "repeats-a-neighbor": {
+   "means": "Your child may be reading the row and not yet saying what is missing.",
+   "next": "Read the number before the gap, then say the one that comes after it."
+  },
+  "far-off": {
+   "means": "Your child may be guessing.",
+   "next": "Go back to numbers your child counts easily."
+  }
+ },
+ "tasks": {
+  "ten-in-the-bowl": {
+   "title": "Ten in the bowl",
+   "materials": "{n} {things} and a bowl that holds ten of them.",
+   "setup": "Leave the {things} in a loose pile. Do not say how many there are.",
+   "say": "\"Count ten into the bowl and stop.\" Then say, \"Ten in here.\" Ask, \"How many altogether, with the ones outside?\" The answer is {n}, ten and {more}.",
+   "watch": [
+    {
+     "see": "Says ten for the bowl, and goes on with eleven.",
+     "means": "Your child may see ten as one group.",
+     "next": "Next time ask for a guess before counting the rest."
+    },
+    {
+     "see": "Counts them all again from one, and gets {n}.",
+     "means": "It is a sure way to find out.",
+     "next": "Next, say ten with a hand on the bowl, and go on from there."
+    },
+    {
+     "see": "Says {more}.",
+     "means": "Your child may be telling only the ones outside.",
+     "next": "Tip your head to the bowl and say, \"These ones too.\""
+    },
+    {
+     "see": "Puts more or fewer than ten in the bowl.",
+     "means": "Your child may lose track, or not stop at ten.",
+     "next": "Count the bowl again together, then go on."
+    },
+    {
+     "see": "Says ten and {more}, not {n}.",
+     "means": "Your child has the idea, and the usual word is missing.",
+     "next": "Say, \"Yes, and we call it {n}.\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use big blocks, socks or spoons."
+  },
+  "the-phone-rings": {
+   "title": "The phone rings",
+   "materials": "{total} {things} and a basket.",
+   "setup": "Put the {things} in a pile beside the basket. Count along silently, so that you know the place.",
+   "say": "\"Put them in the basket one at a time, and count out loud.\" When your child has said {stop}, say, \"Ring ring! It is for you.\" Chat for a moment with no numbers in it. Then, \"Go on with your counting.\" It is right to go on with {next} and end at {total}.",
+   "watch": [
+    {
+     "see": "Goes on with {next}.",
+     "means": "Your child may hold the place in the count.",
+     "next": "Ring twice in one count another day."
+    },
+    {
+     "see": "Starts at one with the next thing.",
+     "means": "Your child may treat a break as a new start. This is common.",
+     "next": "Say, \"There are {stop} in the basket already. What comes next?\""
+    },
+    {
+     "see": "Tips everything out and counts from one.",
+     "means": "It is a sure way.",
+     "next": "Let it be. Next time ask if there is a quicker way."
+    },
+    {
+     "see": "Asks, \"Where was I?\"",
+     "means": "Your child knows that the place matters.",
+     "next": "Say {stop}, and wait."
+    },
+    {
+     "see": "Stops counting and wants to stay on the phone.",
+     "means": "The pretend call may be more fun.",
+     "next": "Let your child ring you while you count."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use big blocks, socks or spoons."
+  },
+  "first-to-twenty": {
+   "title": "First to twenty",
+   "materials": "20 {things} and a big bowl.",
+   "setup": "Make one pile of 20, with the empty bowl between you. This time {who} starts.",
+   "say": "\"On your turn, put in one or two. You choose. Then say how many are in the bowl now.\" Play too, and say your own numbers clearly. \"Whoever puts in number twenty wins.\" The new total should be one or two more than the last one said. Saying only the total is fine. So is counting each one in, or counting the whole bowl again.",
+   "watch": [
+    {
+     "see": "Goes on from the number you said.",
+     "means": "Your child may hear the count as one shared count.",
+     "next": "Before a turn ask, \"How many will there be if you put in two?\""
+    },
+    {
+     "see": "Puts in two, but the number goes up by only one.",
+     "means": "Your child may count the turn and not the things.",
+     "next": "Put them in one after the other, one word each."
+    },
+    {
+     "see": "Says one, or one, two, for what they just put in.",
+     "means": "Your child may be counting only their own things.",
+     "next": "Say the last number again, slowly, and wait."
+    },
+    {
+     "see": "Is upset at losing.",
+     "means": "Winning may matter more than the count.",
+     "next": "Play as one team and fill the bowl to twenty together."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use big blocks, socks or spoons."
+  },
+  "one-moves-under": {
+   "title": "One goes in or out",
+   "materials": "{all} {things} and a cloth.",
+   "setup": "Your child counts {n} {things}. Cover them all with the cloth. If one is going in, keep a spare beside the cloth.",
+   "say": "While your child watches, {act}. Ask, \"How many are under the cloth now? How do you know?\" Then lift and count. The answer is {ans}.",
+   "watch": [
+    {
+     "see": "Says {ans} without counting.",
+     "means": "Your child may know the next number, or the one before, without starting again.",
+     "next": "Do it with two at a time."
+    },
+    {
+     "see": "Says {n} again.",
+     "means": "Your child may still be holding on to the first count.",
+     "next": "Ask, \"Is there more under there now, or less?\""
+    },
+    {
+     "see": "Says {wrong}.",
+     "means": "Your child may have the direction the other way around.",
+     "next": "Show it with three things first."
+    },
+    {
+     "see": "Wants to lift the cloth and count.",
+     "means": "It is a sure way to find out.",
+     "next": "Ask for a guess, then lift."
+    }
+   ],
+   "safety": "The cloth stays on the table or floor, never around a neck or over a face. Small objects are a choking risk for a child under 3 or one who mouths things. Use big blocks, socks or spoons."
+  },
+  "teen-or-ty": {
+   "title": "Teen or ty",
+   "materials": "Two sheets of paper and a crayon.",
+   "setup": "Draw dots in rows of ten. On one sheet draw {tdraw}, for {teen}. On the other draw {ydraw}, for {ty}. Show each sheet and say its name twice.",
+   "say": "\"I will say a number. Touch its sheet.\" Say {teen} or {ty} clearly, looking at your child and not at the sheets. Take four turns in mixed order. Then ask, \"What did you listen for?\" The clue is teen or ty at the end.",
+   "watch": [
+    {
+     "see": "Is right each time, over several days.",
+     "means": "Your child may hear the ending.",
+     "next": "Let your child say one while you touch the sheet."
+    },
+    {
+     "see": "Is right some of the times and wrong at others.",
+     "means": "With two sheets, some will be right by luck.",
+     "next": "Say both names slowly, side by side, stretching the end."
+    },
+    {
+     "see": "Always touches the fuller sheet.",
+     "means": "Your child may like the big one, or not hear the ending yet.",
+     "next": "Say only the two endings a few times, teen and ty, then play again."
+    },
+    {
+     "see": "Starts to count the dots.",
+     "means": "Your child is being careful. The game is about hearing.",
+     "next": "Say, \"I counted them already. Just listen.\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "gap-between-ten-and-twenty": {
+   "title": "The missing number",
+   "about": "Your child picks the number missing from a short row between 10 and 20."
+  }
+ }
+}

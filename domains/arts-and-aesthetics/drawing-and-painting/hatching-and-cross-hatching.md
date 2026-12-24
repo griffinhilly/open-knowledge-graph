@@ -25,59 +25,78 @@ status: validated
 # Hatching and Cross-Hatching
 
 ## Core Idea
-Hatching and cross-hatching are tonal drawing techniques that build value and texture through parallel or interlocking lines. By varying line density, spacing, and direction, artists create the illusion of form and shadow without blending. This technique is foundational to classical drawing and works with any linear medium.
+Hatching means shading with lines side by side. Cross-hatching means adding a second layer of lines that crosses the first. Lines close together look dark, and lines far apart look light. You do not smudge them, so the lines stay lines. It works with a pen, a pencil and anything else that draws a line. The way the lines run can help a thing look round or flat.
 
 ## How It's Best Learned
-Start with single-direction hatching on simple forms, then graduate to cross-hatching. Practice on spheres and cylinders to understand how line direction can suggest form.
+1. Hatch three small boxes with a pen, which means lines side by side: light, gray and dark. Change only the gaps, not the pressure.
+2. Hold them at the end of your arm. Do the lines turn into gray?
+3. Make one box change slowly from light to dark.
+4. Write a letter and hide it with layers in different directions. Count them.
+5. Wind a strip of paper around a can. Draw the can twice, with straight lines and with lines bent like the strip. Which one looks rounder?
+
+Then hatch something real beside a lamp. Turn the paper so that your hand can pull the lines toward you. If you are stuck because it turns to scribble, use shorter lines and a smaller picture.
+
+Look at the fine lines on a paper bill or a stamp with a magnifying glass, only indoors and out of the sun. Put the glass away after, and never look at the sun. Use a cool lamp, never into eyes, with the cord where nobody trips, and no candles. Pencils and pens point down when you walk about. Pen caps are a choking risk for a child under 3 or one who mouths things.
 
 ## Common Misconceptions
-Not varying line spacing and density enough, resulting in flat appearance. Using too much pressure and creating muddy, overworked marks.
+- Darker means pressing harder. With a pen, pressing harder hardly helps; closer lines or another layer do it with any tool.
+- All lines go the same distance apart. Then the whole thing is one gray, so open them toward the light.
+- The lines should vanish. They are allowed to show.
+- There is one right direction. Bent lines can make a round thing rounder, and straight ones work too.
 
 ## Questions
 
 ```yaml
-- question: "An artist draws a shaded sphere using perfectly uniform parallel lines with equal spacing across the entire surface. What is the likely result, and what should they do differently?"
+- question: "You shade a ball with straight lines that are all the same distance apart. It looks flat. What would help most?"
   type: multiple-choice
   options:
-    - "The sphere will look three-dimensional — parallel lines are the correct hatching technique"
-    - "The sphere will look flat because uniform spacing creates uniform tone; the artist should vary spacing (closer in shadows, farther in highlights) and curve the lines to follow the sphere's surface"
-    - "The sphere will look too dark; the artist should use lighter pressure throughout"
-    - "The technique is fine — visual depth will improve automatically once cross-hatching is added on top"
+    - "More lines, all with the same gaps"
+    - "Closer lines on the dark side only"
+    - "Lighter lines, all over the ball"
+    - "A thicker outline around the ball"
   answer: 1
-  explanation: "Flat, uniform hatching creates a uniform gray — no sense of light or shadow, and no sense of three-dimensional form. Two things are missing: (1) varying line spacing to create a tonal gradient from light to dark, and (2) following the sphere's cross-contour with curved lines so the marks describe the rounded surface. Both are needed to make the sphere look solid and lit."
+  explanation: "The same gaps everywhere give one flat gray. Open gaps toward the light and close ones in the dark make it look round. Lines that bend around the ball can help too."
 
-- question: "What is the main advantage of cross-hatching (layering lines at a second angle) over single-direction hatching alone?"
+- question: "You have one layer of lines. Now you draw a second layer across it. What changes?"
   type: multiple-choice
   options:
-    - "It creates surface texture only — tonal value stays the same as with single-direction hatching"
-    - "It provides access to darker tones, since overlapping line sets darken the area beyond what one direction can achieve"
-    - "It eliminates the need to vary line spacing, because angle variation alone controls tone"
-    - "It is primarily decorative with no functional tonal purpose"
-  answer: 1
-  explanation: "Each layer of lines darkens the area further. A single set of lines creates a certain tone; a second set at a different angle intersects the first, reducing the white paper visible between marks, producing a darker value. This gives artists a wider tonal range — from light (sparse single hatching) through mid-tones (denser hatching or light cross-hatching) to dark (dense cross-hatching)."
+    - "The gray gets darker"
+    - "The gray gets lighter"
+    - "The lines get thinner"
+    - "The paper gets smoother"
+  answer: 0
+  explanation: "The new lines cover some of the white that was left. Less white means a darker gray."
 
-- question: "Hatching achieves the appearance of tone by blending lines together so they merge into a smooth, uniform dark area."
+- question: "For shading with lines you have to smudge the lines into each other."
   type: true-false
   answer: false
-  explanation: "Hatching is fundamentally different from blending. The lines remain discrete — they are never smudged or merged. The tonal effect happens perceptually: your eye averages the dark lines and the white paper between them into a perceived tone. Closely spaced lines look darker; widely spaced lines look lighter. The medium's marks stay intact; the tone exists in the eye of the viewer."
+  explanation: "The lines stay as they are. From farther away your eye takes the lines and the white between them together and sees gray."
 
-- question: "In hatching, the direction of lines can simultaneously create tonal value and describe the three-dimensional shape of a surface."
+- question: "Lines can make a thing darker and also show whether it is round or flat."
   type: true-false
   answer: true
-  explanation: "Line direction is one of hatching's most powerful features. Lines that follow cross-contours — curving around a sphere, following the planes of a cube — do double duty: they build value through density and also reinforce the form by moving with the surface. Master draftsmen like Dürer used this technique to make surfaces feel solid and spatial, not just gray."
+  explanation: "On a can the lines bend around it, on a box they run straight. Close lines make it darker at the same time. You can see this on paper money."
 
-- question: "How does varying line spacing in hatching create the illusion of light and shadow without any blending?"
+- question: "You shade with a pen, and the pen has only one black. How can you still make a light gray and a dark gray?"
   type: short-answer
-  answer: "Closely spaced lines cover more of the paper's surface with ink, leaving little white showing — the eye perceives this as dark. Widely spaced lines leave more white paper between them — the eye perceives this as light. By gradually changing the spacing from tight to loose across a surface, the artist creates a smooth tonal gradient. The individual lines remain discrete; the gradient exists as a perceptual average."
-  explanation: "This optical averaging is the mechanism behind all line-based tonal techniques — hatching, engraving, and even halftone printing. Understanding it reveals why the technique works with any linear medium: pencil, pen, engraving, woodcut. The physical marks are always discrete; the perceived tone is always constructed by the viewer's eye."
+  answer: "I change the gaps. Lines far apart leave much white, so it looks light. Close lines leave little white, so it looks dark."
+  explanation: "Your eye takes black and white together. A second layer across makes it darker still."
 ```
 
 ## Explainer
 
-You already understand that lines carry expressive potential from your study of mark-making and line in art, and you know from working with value and tone that the range from light to dark is how artists create the illusion of form and depth. **Hatching** and **cross-hatching** are the techniques that connect these two ideas — using lines to build tonal value without blending or smudging.
+A pen has only one color, black. Still, you can make many grays with it, because the paper is white. From far away your eye cannot see each line any more. It takes black and white together and sees gray. A zebra far away on the plain looks gray too.
 
-**Hatching** in its simplest form is a series of parallel lines placed close together. The closer the lines, the darker the area appears; the further apart, the lighter. This works because your eye averages the dark lines and the light paper between them into a perceived tone. A patch of widely spaced lines reads as a light gray; tightly packed lines read as near-black. By varying spacing gradually across a surface, you can create smooth tonal transitions — a gradient from light to shadow — using nothing but discrete lines. This is fundamentally different from blending techniques like smudging or washing, and it preserves the energy and clarity of individual marks.
+Try three boxes. With gaps as wide as a finger, the box looks nearly white. With gaps as wide as a pencil line, it looks gray. With lines nearly touching, it looks almost black.
 
-**Cross-hatching** layers a second (or third, or fourth) set of lines over the first, typically at a different angle. The intersection of two sets of lines darkens the tone further than either set alone, giving you access to a wider value range. A common approach is to start with one direction of hatching for the lightest shadows, add a second direction at roughly 30–60 degrees for mid-tones, and add a third for the darkest darks. The angle between layers matters: lines crossing at near-right angles create a mesh-like texture, while lines crossing at shallow angles create a smoother, more woven appearance. Experiment with both to see which suits the form you're describing.
+A second layer covers some of the white that was left. A third covers a little more. Each new layer changes less than the one before. Lines that cross straight look like a net or a window screen. A small slant looks smoother. Try both on a scrap.
 
-The most powerful aspect of hatching is that **line direction can describe form**. On a cylinder, hatching lines that curve around the form — following the cross-contour — make the surface feel round. On a flat plane, straight parallel lines maintain the sense of flatness. Master draftsmen like Dürer and Rembrandt used hatching lines that simultaneously built value and described the three-dimensional surface they covered. Start by practicing on simple geometric forms: hatch a sphere with curved lines that follow its surface, a cube with straight lines that follow its planes. Once you can make hatching do double duty — creating tone while describing form — you have a technique that works in pencil, pen, engraving, and any other linear medium.
+Which way should lines bend? On a can, like its label. On a box, straight. On an apple, from the stalk to the bottom.
+
+Try a mug. Leave the bright side white. Put one layer over the middle. Cross it with a second layer on the dark side. Add a third only under the handle and at the foot. Bend your lines a little around the mug.
+
+You meet these lines on paper money, on old stamps and in old books. Printers cut the lines into metal, and fine lines are hard to copy.
+
+If your hand gets tired, make the picture as small as a playing card and take breaks.
+
+Use a magnifying glass only indoors and out of the sun. Put it away after, and never look at the sun.

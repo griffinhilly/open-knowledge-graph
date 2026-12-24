@@ -21,54 +21,71 @@ status: draft
 # Authors We Know
 
 ## Core Idea
-As you read more books, you start to notice that certain authors write stories you especially enjoy. You might love how one author creates funny characters, how another builds exciting plots, or how another writes about feelings in a way that rings true. Following an author whose work you enjoy is one of the best ways to find your next great book.
+As you read more books, you start to notice that certain authors write stories you especially enjoy. You might love how one author creates funny characters, how another builds exciting plots, or how another writes about feelings in a way that rings true. If you like one book by an author, another by the same person is a good one to try. It is a good guess, not a promise.
 
 ## How It's Best Learned
-After finishing a book you loved, note the author's name and look for other books by the same person. Compare two books by the same author -- what is similar about their style, characters, or themes? Create a list of your favorite authors and share it with a friend. Research an author and learn about how they got their ideas.
+Take a book you liked. A story that somebody tells you works too. Reading, being read to and listening to a recording all count.
+
+1. Find the name of the author on the front or on the title page.
+2. Read one page aloud and listen for habits: short or long sentences, rhyme, invented words, noises, lists, talking to the reader.
+3. Write down two habits.
+4. Try another book by the same author. Which habits are there again? What is new?
+5. Say what you liked with because: I liked it because ... Tell this to a librarian or a friend.
+6. Look for more under the last name. Many libraries put stories in order of the author's last name.
+
+If you hear no habit, put a page by somebody else beside it. Differences are easier to hear. If you do not like the second book, put it back. That is no fault of yours.
+
+Look an author up online only with a grown-up beside you.
 
 ## Common Misconceptions
-- Thinking all books by the same author will be identical; authors often experiment with different styles, topics, and characters.
-- Believing you should only read authors your teacher recommends; discovering your own favorite authors is part of becoming an independent reader.
-- Assuming famous authors are always better; some of the best books for you might be by authors you have never heard of.
+- You think that after one book you know an author. Read two or three before you say "usually."
+- You think the author is like the hero. Ask what was made up.
+- You think the name on the cover is always one real person. Look it up, because some authors use a pen name and some share one.
+- You think famous means good for you. Read the first pages and decide.
+- You think that if you do not like what the others love, you read badly. Say what you like instead.
 
 ## Questions
 
 ```yaml
-- question: "What is an author's **style**?"
+- question: "What do we mean by an author's style?"
   type: multiple-choice
-  options: ["The clothes they wear when writing", "The special way they use words and tell stories", "The type of paper they write on", "How fast they write books"]
-  answer: 1
-  explanation: "An author's style is their unique way of using words, describing things, and telling stories."
+  options: ["What the author looks like in a photo", "Which prizes the author has won", "How the author likes to tell things", "How many books the author has sold"]
+  answer: 2
+  explanation: "Style is how something is told: the words, the length of the sentences, the jokes, the kind of people."
 
-- question: "If you have read books by the same author before, you will recognize their style in a new book."
-  type: true-false
-  answer: true
-  explanation: "True. Authors have recognizable styles—the way they write, the kinds of jokes they make, and the feelings they create stay similar across books."
-
-- question: "Which author might you choose if you want to read a funny book?"
-  type: multiple-choice
-  options: ["An author you have never heard of", "An author known for making people laugh (like Roald Dahl)", "An author with a very long name", "It doesn't matter who writes it"]
-  answer: 1
-  explanation: "Reading books by authors you know makes it more likely you will enjoy the book, because you already like their style."
-
-- question: "You should read each author's books in the order they were written."
+- question: "If you have read one book by an author, you know what all the others are like."
   type: true-false
   answer: false
-  explanation: "False. You can start with any book by an author you like. Reading them in order is not required."
+  explanation: "One book gives you an idea. Authors can write very different things, such as a funny book and then a sad one."
 
-- question: "Think of an author you like. What do you notice about how they write or the kinds of stories they tell?"
+- question: "You liked a book and want another one like it. What helps a librarian most?"
+  type: multiple-choice
+  options: ["What you liked in it, and why", "What color the cover of the book was", "How many days you needed for it", "Which of your friends has it at home"]
+  answer: 0
+  explanation: "With the reason, the librarian can look for the same thing in other books, by this author or by somebody else."
+
+- question: "The person who says 'I' in a story is always the author."
+  type: true-false
+  answer: false
+  explanation: "The author makes up somebody who tells the story. It can be a girl, a bear or a ghost. Only in a true story about the writer's own life are they the same."
+
+- question: "Think of an author or a storyteller you like; somebody in your family counts. What do they often do when they tell a story?"
   type: short-answer
-  answer: "Examples: J.K. Rowling uses magical worlds and friendship themes. Dr. Seuss uses rhyming and made-up words. Other good answers describe humor, character types, or story patterns."
-  explanation: "Good responses show you have noticed patterns in the author's work—this is the beginning of understanding an author's style."
+  answer: "Example: My uncle always starts in the middle, makes the noises, and stops just before the end."
+  explanation: "A good answer names a habit you could hear or see, and not only that it is good."
 
 ```
 
 ## Explainer
 
-Authors are storytellers, and just like every person has their own way of talking and acting, every author has their own way of writing. This special way is called their **style**. When you read many books by the same author, you begin to recognize their fingerprint in the words—the jokes they make, the kinds of characters they create, and the feelings the stories give you.
+Everybody has a way of telling things. Think of two people you know who tell the same story differently. An author has a way of telling too, and it is called **style**.
 
-Think of authors you might know: Dr. Seuss writes with bouncy rhymes and funny made-up words that make you smile. Roald Dahl writes about clever children who outsmart mean adults, often with dark humor. J.K. Rowling creates rich magical worlds with friendship and adventure. Once you have read one book by each, you could recognize their styles even if their names weren't on the cover.
+Listen for habits. Some authors rhyme: *The cat in the hall had a very red ball.* Some invent words: *He ate a plimsy sandwich.* Some write very short sentences: *He ran. He hid. He waited.* You may also hear long lists, noises, a voice that talks to you, the same line again and again, or one thing compared with another.
 
-Getting to know favorite authors is like making reading **friends**. When you find an author you love, you know their next book will probably make you happy too. You learn what to expect from them. You look forward to reading more of their work. You might even follow what they write next in your life. This is different from just reading random books—you are building a **reading relationship**.
+One book gives you a first idea. Two or three show what comes back. Even then the next one may surprise you. A. A. Milne wrote *Winnie-the-Pooh* and also plays and a murder mystery for grown-ups.
 
-You can keep a list of authors you like, the books they have written, and what you loved about them. This helps you remember which authors to pick when you want a funny book, or an exciting book, or a scary book. As your reading grows, you discover authors who match your tastes. You might get recommendations from friends or librarians and think, "Oh, that author writes like someone I already love!" This is how your reading life grows richer over time.
+The author is not the hero. The one who says "I" in a story is usually made up. Names can surprise you too. Dr. Seuss was Theodor Seuss Geisel, and a made-up name on a book is called a pen name. Carolyn Keene, on the Nancy Drew books, was never one person. Several people wrote under that name.
+
+You may like somebody nobody has heard of, and dislike somebody famous. To find more, look under the last name, ask a librarian, or check the list at the front or back of the book. Say what you liked and why. That helps more than the title.
+
+If you like lists, keep one: author, book, what I liked. If there are no books at home, listen to people who tell stories. They have a style too.

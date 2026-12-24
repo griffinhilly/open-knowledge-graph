@@ -1,0 +1,11 @@
+{
+ "id": "music-and-feelings",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Music has no connection to feelings\", \"Music can make you feel happy, sad, calm, or energized\", \"Music only affects your ears\", \"Feelings and music are completely separate\"]",
+   "new": "  options: [\"Music has no connection to feelings\", \"Music can make you feel happy, sad, calm, or energized\", \"Music only affects your ears\", \"Feelings and music are two completely separate things\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

@@ -1,0 +1,384 @@
+{
+ "topic": "place-value-tens-and-ones",
+ "understand": {
+  "place": "the left digit of a two-digit number counts tens, the right one counts ones",
+  "both": "47 is 4 tens and 7 ones, and also 47 ones",
+  "zero": "the 0 in 40 says: no ones besides the tens",
+  "change": "one more ten changes the tens digit; one more changes the ones digit, and after 9 the tens digit too"
+ },
+ "can": {
+  "read": {
+   "claim": "recognize",
+   "does": "tells how many in rods and single blocks"
+  },
+  "ten": {
+   "claim": "recognize",
+   "does": "adds tens and leaves the ones alone"
+  },
+  "guess": {
+   "claim": "transfer",
+   "does": "guesses a pile in tens, then counts it by tens"
+  },
+  "next": {
+   "claim": "explain",
+   "does": "tells which digit changes for one more and for ten more"
+  },
+  "money": {
+   "claim": "transfer",
+   "does": "uses dimes and pennies as tens and ones"
+  },
+  "swap": {
+   "claim": "explain",
+   "does": "makes two numbers from the same digits and shows which is more"
+  }
+ },
+ "errors": {
+  "each-ten-as-one": {
+   "looks": "counts each rod as one",
+   "suggests": "may not see a rod as ten yet",
+   "next": "count the squares in one rod together"
+  },
+  "counts-ones-by-ten": {
+   "looks": "counts the single blocks by tens too",
+   "suggests": "may carry on counting by tens",
+   "next": "point at the change: tens stop here, now ones"
+  },
+  "swaps-the-digits": {
+   "looks": "picks 42 for 24",
+   "suggests": "may mix up the places",
+   "next": "say it in words first: two tens, four ones"
+  },
+  "adds-tens-to-the-ones": {
+   "looks": "adds the new rods to the ones",
+   "suggests": "may count each new rod as one",
+   "next": "count the new rods by tens"
+  },
+  "loses-the-ones": {
+   "looks": "leaves out the single blocks",
+   "suggests": "may count the rods only",
+   "next": "touch the single blocks: do they still count?"
+  },
+  "adds-to-both-digits": {
+   "looks": "changes both digits",
+   "suggests": "may add the new rods twice",
+   "next": "ask: did any single blocks come in?"
+  },
+  "one-ten-off": {
+   "looks": "one ten too many or too few",
+   "suggests": "may have skipped a rod",
+   "next": "touch each rod while counting by tens"
+  }
+ },
+ "tasks": [
+  {
+   "id": "rods-and-blocks",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "tensOnes",
+   "params": {
+    "tens": [
+     3,
+     9
+    ],
+    "ones": [
+     1,
+     9
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "some-more-rods",
+   "can": "ten",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "blocksAdd",
+   "params": {
+    "kinds": [
+     "tens"
+    ],
+    "max": 99
+   },
+   "items": 10
+  },
+  {
+   "id": "guess-the-pile-in-tens",
+   "can": "guess",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "paper clips",
+      "how": "one big handful"
+     },
+     {
+      "thing": "dry pasta tubes",
+      "how": "three big handfuls"
+     },
+     {
+      "thing": "building bricks",
+      "how": "four big handfuls"
+     },
+     {
+      "thing": "cotton swabs",
+      "how": "one thick bunch"
+     }
+    ]
+   },
+   "materials": "{thing}: {how} | small cups or bowls | paper and pencil",
+   "setup": "a loose pile of {thing} on the table, between 20 and 99 | if it looks like more, take some away",
+   "ask": "say: do not count yet. How many tens do you think are in there? write your guess | your child makes one group of ten, then may change the guess | then: groups of ten, and the ones left over | ask: how many tens, how many ones? so what number do we write? | ask: where in the number can you see the groups?",
+   "watch": [
+    {
+     "see": "writes the number from the groups, without counting all over",
+     "means": "may read tens and ones as one number",
+     "next": "put one more group of ten beside it: what number now?"
+    },
+    {
+     "see": "counts everything one by one to be sure",
+     "means": "right, only slower",
+     "next": "compare: is it the same number as from the groups?"
+    },
+    {
+     "see": "writes the number of groups and leftovers added together",
+     "means": "may count each ten as one",
+     "next": "ask: how many are in this cup?"
+    },
+    {
+     "see": "guess is far off",
+     "means": "nobody is good at this at first",
+     "next": "after one group of ten, guess again"
+    }
+   ],
+   "safety": "small things: choking risk for a child under 3 or one who mouths things; big blocks or socks instead | dry pasta: not for eating raw"
+  },
+  {
+   "id": "one-more-ten-more",
+   "can": "next",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "34",
+      "o": "35",
+      "t": "44",
+      "w": "one more changes the 4, ten more changes the 3"
+     },
+     {
+      "n": "52",
+      "o": "53",
+      "t": "62",
+      "w": "one more changes the 2, ten more changes the 5"
+     },
+     {
+      "n": "29",
+      "o": "30",
+      "t": "39",
+      "w": "one more fills a new ten, so both digits change; ten more changes the 2"
+     },
+     {
+      "n": "40",
+      "o": "41",
+      "t": "50",
+      "w": "one more changes the 0, ten more changes the 4"
+     },
+     {
+      "n": "69",
+      "o": "70",
+      "t": "79",
+      "w": "one more fills a new ten, so both digits change; ten more changes the 6"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "agree: a long line is ten, a dot is one | your child draws {n} that way and writes the number under it",
+   "ask": "ask: if I draw one more dot, what is the new number? which digit changes? | draw it and look | go back to {n} | ask: and if I draw one more long line? | answer: {o}, and {t} | {w} | then: what about one less, ten less?",
+   "watch": [
+    {
+     "see": "tells the new number and points to the line or dot that did it",
+     "means": "may link each digit to its place",
+     "next": "ask: how many times can I add a dot before the tens digit changes?"
+    },
+    {
+     "see": "counts on by ones to find ten more",
+     "means": "right, only slower",
+     "next": "draw the long line and ask what is there now"
+    },
+    {
+     "see": "changes the wrong digit",
+     "means": "may mix up the two places",
+     "next": "write a small line over the tens digit and a dot over the ones digit"
+    },
+    {
+     "see": "draws ten dots instead of a line",
+     "means": "right amount",
+     "next": "ring the ten dots and swap them for a line"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "dimes-and-pennies",
+   "can": "money",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "2",
+      "p": "7",
+      "n": "27",
+      "d2": "7",
+      "p2": "2",
+      "n2": "72"
+     },
+     {
+      "d": "2",
+      "p": "9",
+      "n": "29",
+      "d2": "9",
+      "p2": "2",
+      "n2": "92"
+     },
+     {
+      "d": "3",
+      "p": "5",
+      "n": "35",
+      "d2": "5",
+      "p2": "3",
+      "n2": "53"
+     },
+     {
+      "d": "4",
+      "p": "6",
+      "n": "46",
+      "d2": "6",
+      "p2": "4",
+      "n2": "64"
+     }
+    ]
+   },
+   "materials": "dimes and pennies, or paper rounds marked 10 and 1",
+   "setup": "lay out two rows | first: {d} dimes, {p} pennies | second: {d2} dimes, {p2} pennies | say: a dime is worth ten pennies",
+   "ask": "say: both rows have the same number of coins | ask: are they worth the same? which one would you like to have? why? | then: how many cents in each? write it | answer: {n} cents and {n2} cents, so the second is more | ask: where can you see the dimes in the number?",
+   "watch": [
+    {
+     "see": "goes by the dimes, then the pennies",
+     "means": "may use tens and ones on money",
+     "next": "ask: how many pennies would you give me for the second row?"
+    },
+    {
+     "see": "says they are the same, since there are as many coins",
+     "means": "may count things, not worth",
+     "next": "lay ten pennies beside one dime"
+    },
+    {
+     "see": "thinks a penny is worth more, because it is larger",
+     "means": "coins mislead the eye",
+     "next": "read the coins together: ten cents, one cent"
+    },
+    {
+     "see": "counts dimes as one each",
+     "means": "may not see a dime as ten yet",
+     "next": "count the dimes aloud by tens"
+    }
+   ],
+   "safety": "coins: choking risk for a child under 3 or one who mouths things; keep button batteries well away, they look like coins"
+  },
+  {
+   "id": "two-digits-two-numbers",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "2",
+      "b": "7",
+      "hi": "72",
+      "lo": "27",
+      "w": "7 tens are more than 2 tens"
+     },
+     {
+      "a": "1",
+      "b": "9",
+      "hi": "91",
+      "lo": "19",
+      "w": "9 tens are more than 1 ten"
+     },
+     {
+      "a": "3",
+      "b": "5",
+      "hi": "53",
+      "lo": "35",
+      "w": "5 tens are more than 3 tens"
+     },
+     {
+      "a": "4",
+      "b": "0",
+      "hi": "40",
+      "lo": "04, which is just 4",
+      "w": "4 tens against 4 ones"
+     }
+    ]
+   },
+   "materials": "two slips of paper with the digits {a} and {b} | a few long and short things: straws for tens, buttons for ones, or lines and dots on paper",
+   "setup": "both slips on the table",
+   "ask": "say: make a number with both slips. Now make another one with the same slips | ask: which one is more? how can it be more, with the same digits? show me with tens and ones | answer: {hi} is more than {lo}: {w}",
+   "watch": [
+    {
+     "see": "explains with tens and ones",
+     "means": "may know that the place gives the worth",
+     "next": "ask: which two digits would make the largest number of all?"
+    },
+    {
+     "see": "says that they are the same, since the digits are the same",
+     "means": "may not look at the place",
+     "next": "lay out both with tens and ones and look"
+    },
+    {
+     "see": "reads the number from right to left",
+     "means": "may still mix up the places",
+     "next": "say it in words: tens first, then ones"
+    },
+    {
+     "see": "picks the larger one, cannot say why",
+     "means": "may know it by heart from counting",
+     "next": "ask: how many tens are in this one, and in that one?"
+    }
+   ],
+   "safety": "buttons and cut straws: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "bundling, which things a digit stands for, more than nine ones": "tens-and-ones-place-value",
+  "trading a rod, a digit card on top": "tens-and-ones-base-ten",
+  "paying with bills, changing one digit": "place-value-tens-and-ones-2nd-grade"
+ },
+ "sources": [
+  "https://par.nsf.gov/servlets/purl/10506169 (from practice/research/math.md, not opened again)"
+ ]
+}

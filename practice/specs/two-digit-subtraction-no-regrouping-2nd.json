@@ -1,0 +1,434 @@
+{
+ "topic": "two-digit-subtraction-no-regrouping-2nd",
+ "understand": {
+  "like": "take tens from tens and ones from ones",
+  "one": "only the first number is there; the second tells how much goes away",
+  "zero": "when no ones are left, a 0 holds the place: 46 − 6 is 40",
+  "look": "first look at the ones: are there enough? only then can each place be done alone"
+ },
+ "can": {
+  "take": {
+   "claim": "produce",
+   "does": "takes away with no ten opened"
+  },
+  "gap": {
+   "claim": "produce",
+   "does": "finds a missing number in a take-away"
+  },
+  "look": {
+   "claim": "recognize",
+   "does": "sees whether a ten has to be opened"
+  },
+  "one": {
+   "claim": "explain",
+   "does": "shows why only the first number is laid out"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds and mends a slip and checks with plus"
+  }
+ },
+ "errors": {
+  "other-sum": {
+   "looks": "takes away instead of adding, or adds instead of taking away",
+   "suggests": "may have read past the sign",
+   "next": "point to the sign and say aloud what it asks"
+  },
+  "one-off": {
+   "looks": "one too few or one too many",
+   "suggests": "may have lost count, or typed the wrong number",
+   "next": "count again, a finger on each step"
+  },
+  "uses-the-sign-it-sees": {
+   "looks": "does the sign in sight with the two numbers in sight",
+   "suggests": "may not see that a part is missing",
+   "next": "put your answer in the empty place and read the whole line aloud: is it true?"
+  },
+  "opens-a-ten-for-nothing": {
+   "looks": "wants to open a ten when there are enough ones",
+   "suggests": "may look at the tens, or think that a 0 needs it",
+   "next": "cover the tens: can you take these ones away?"
+  },
+  "does-not-look-at-the-ones": {
+   "looks": "does not see that there are too few ones",
+   "suggests": "may see only that the first number is larger",
+   "next": "cover the tens: can you take these ones away?"
+  }
+ },
+ "lines": {
+  "open": "Do you have to open a ten?",
+  "open.no": "look at the ones: there are enough to take away",
+  "open.yes": "look at the ones: there are too few to take away"
+ },
+ "tasks": [
+  {
+   "id": "two-digit-take-aways",
+   "can": "take",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "-",
+    "a": [
+     45,
+     98
+    ],
+    "b": [
+     12,
+     76
+    ],
+    "trades": [
+     0,
+     0
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-number-is-gone",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "calc",
+   "params": {
+    "op": "-",
+    "a": [
+     45,
+     98
+    ],
+    "b": [
+     12,
+     65
+    ],
+    "trades": [
+     0,
+     0
+    ],
+    "empty": "any"
+   },
+   "items": 8
+  },
+  {
+   "id": "look-at-the-ones-first",
+   "can": "look",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "open",
+    "groups": {
+     "no": "no, there are enough ones",
+     "yes": "yes, there are too few ones"
+    },
+    "items": [
+     {
+      "t": "57 − 23",
+      "g": "no",
+      "e": {
+       "yes": "opens-a-ten-for-nothing"
+      }
+     },
+     {
+      "t": "68 − 5",
+      "g": "no",
+      "e": {
+       "yes": "opens-a-ten-for-nothing"
+      }
+     },
+     {
+      "t": "92 − 41",
+      "g": "no",
+      "e": {
+       "yes": "opens-a-ten-for-nothing"
+      }
+     },
+     {
+      "t": "46 − 6",
+      "g": "no",
+      "e": {
+       "yes": "opens-a-ten-for-nothing"
+      }
+     },
+     {
+      "t": "75 − 35",
+      "g": "no",
+      "e": {
+       "yes": "opens-a-ten-for-nothing"
+      }
+     },
+     {
+      "t": "89 − 27",
+      "g": "no",
+      "e": {
+       "yes": "opens-a-ten-for-nothing"
+      }
+     },
+     {
+      "t": "34 − 20",
+      "g": "no",
+      "e": {
+       "yes": "opens-a-ten-for-nothing"
+      }
+     },
+     {
+      "t": "63 − 12",
+      "g": "no",
+      "e": {
+       "yes": "opens-a-ten-for-nothing"
+      }
+     },
+     {
+      "t": "98 − 90",
+      "g": "no",
+      "e": {
+       "yes": "opens-a-ten-for-nothing"
+      }
+     },
+     {
+      "t": "51 − 40",
+      "g": "no",
+      "e": {
+       "yes": "opens-a-ten-for-nothing"
+      }
+     },
+     {
+      "t": "77 − 14",
+      "g": "no",
+      "e": {
+       "yes": "opens-a-ten-for-nothing"
+      }
+     },
+     {
+      "t": "29 − 18",
+      "g": "no",
+      "e": {
+       "yes": "opens-a-ten-for-nothing"
+      }
+     },
+     {
+      "t": "32 − 15",
+      "g": "yes",
+      "e": {
+       "no": "does-not-look-at-the-ones"
+      }
+     },
+     {
+      "t": "61 − 8",
+      "g": "yes",
+      "e": {
+       "no": "does-not-look-at-the-ones"
+      }
+     },
+     {
+      "t": "94 − 27",
+      "g": "yes",
+      "e": {
+       "no": "does-not-look-at-the-ones"
+      }
+     },
+     {
+      "t": "50 − 21",
+      "g": "yes",
+      "e": {
+       "no": "does-not-look-at-the-ones"
+      }
+     },
+     {
+      "t": "83 − 46",
+      "g": "yes",
+      "e": {
+       "no": "does-not-look-at-the-ones"
+      }
+     },
+     {
+      "t": "72 − 9",
+      "g": "yes",
+      "e": {
+       "no": "does-not-look-at-the-ones"
+      }
+     },
+     {
+      "t": "45 − 38",
+      "g": "yes",
+      "e": {
+       "no": "does-not-look-at-the-ones"
+      }
+     },
+     {
+      "t": "90 − 63",
+      "g": "yes",
+      "e": {
+       "no": "does-not-look-at-the-ones"
+      }
+     },
+     {
+      "t": "66 − 17",
+      "g": "yes",
+      "e": {
+       "no": "does-not-look-at-the-ones"
+      }
+     },
+     {
+      "t": "21 − 12",
+      "g": "yes",
+      "e": {
+       "no": "does-not-look-at-the-ones"
+      }
+     },
+     {
+      "t": "80 − 4",
+      "g": "yes",
+      "e": {
+       "no": "does-not-look-at-the-ones"
+      }
+     },
+     {
+      "t": "53 − 36",
+      "g": "yes",
+      "e": {
+       "no": "does-not-look-at-the-ones"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-belongs-on-the-table",
+   "can": "one",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 84,
+      "b": 41,
+      "r": 43,
+      "s": 125
+     },
+     {
+      "a": 57,
+      "b": 23,
+      "r": 34,
+      "s": 80
+     },
+     {
+      "a": 68,
+      "b": 36,
+      "r": 32,
+      "s": 104
+     },
+     {
+      "a": 49,
+      "b": 15,
+      "r": 34,
+      "s": 64
+     }
+    ]
+   },
+   "materials": "paper strips of ten squares and single squares, or bundles of ten toothpicks and loose ones | paper and pencil | blunt scissors, if you cut the strips",
+   "setup": "write {a} − {b} | before child works, lay out {a} and also {b}, side by side",
+   "ask": "say: Mia laid this out and says: now I see {s} | ask: what went wrong? what has to be on the table at the start? | child puts it right, takes {b} away and lays it out of sight | ask: what is left? where can you see the {b} now? | answer: only {a} is there; {b} is what goes away; {r} are left",
+   "watch": [
+    {
+     "see": "takes the second pile off the table at once",
+     "means": "may see that it is not there twice",
+     "next": "tell a story: you have {a} stickers and give {b} away"
+    },
+    {
+     "see": "pushes both piles together",
+     "means": "may add when there are two piles",
+     "next": "ask: does it get more or less when you give some away?"
+    },
+    {
+     "see": "lays the one below the other to see the difference",
+     "means": "a right way too: how many more",
+     "next": "ask: which part is the answer then?"
+    },
+    {
+     "see": "takes away the tens first",
+     "means": "fine, the order does not matter here",
+     "next": "ask: would the other order give the same?"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down, if you cut the strips | toothpicks: a grown-up counts them out and in, not for running about | small pieces: choking risk for a child under 3 or one who mouths things; count them out and back in"
+  },
+  {
+   "id": "mend-it-and-check-with-plus",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "46 − 6 = 4",
+      "a": "40: 4 tens are left and no ones, the 0 holds the place",
+      "p": "40 + 6 = 46"
+     },
+     {
+      "w": "68 − 5 = 18",
+      "a": "63: the 5 is ones, so it comes off the 8",
+      "p": "63 + 5 = 68"
+     },
+     {
+      "w": "79 − 34 = 45",
+      "a": "nothing to mend",
+      "p": "45 + 34 = 79"
+     },
+     {
+      "w": "57 − 23 = 80",
+      "a": "34: this was added, not taken away",
+      "p": "34 + 23 = 57"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {w}",
+   "ask": "say: before you work it out: can that be? why, or why not? | then child checks: put the answer and what was taken away together; do you get the first number? | child mends it if needed | ask: what may this person have been thinking? | answer: {a} | check: {p}",
+   "watch": [
+    {
+     "see": "sees that the answer is far too small or too large before working it out",
+     "means": "thinks about size first",
+     "next": "ask: about how much should be left?"
+    },
+    {
+     "see": "works it out again in the same way",
+     "means": "a check, but a slip can come back",
+     "next": "show the check with plus"
+    },
+    {
+     "see": "checks with plus",
+     "means": "may see that plus undoes minus",
+     "next": "ask: does that work for every take-away?"
+    },
+    {
+     "see": "says wrong at once",
+     "means": "may expect a slip every time",
+     "next": "say: prove it with plus"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "opening a ten": "regrouping-subtraction-trading-tens-for-ones",
+  "in the head, near a ten": "mental-math-two-digit-subtraction-2nd"
+ },
+ "sources": [
+  "https://www.ncetm.org.uk/media/govdobx4/pska-add-q7.pdf"
+ ]
+}

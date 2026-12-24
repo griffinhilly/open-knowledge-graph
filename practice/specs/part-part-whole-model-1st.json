@@ -1,0 +1,394 @@
+{
+ "topic": "part-part-whole-model-1st",
+ "understand": {
+  "roles": "in a story about parts, some numbers count a part and one counts everybody",
+  "one-net": "the same three numbers answer both kinds of question: how many altogether, and how many in the other part",
+  "change": "one coming in or going out changes a part and the whole; one moving across changes both parts and leaves the whole",
+  "many": "the same group can be split in many ways; the whole stays"
+ },
+ "can": {
+  "split": {
+   "claim": "produce",
+   "does": "splits one group in two different ways"
+  },
+  "roles": {
+   "claim": "explain",
+   "does": "tells what each number in a drawing counts"
+  },
+  "change": {
+   "claim": "explain",
+   "does": "tells which numbers change and which one stays"
+  },
+  "story": {
+   "claim": "transfer",
+   "does": "tells whether everybody or a part is missing, then finds it"
+  },
+  "both": {
+   "claim": "recognize",
+   "does": "answers sums where the whole or a part is missing"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "picks one more or one less than the answer",
+   "suggests": "may have counted the number it starts from, lost one, or counted one twice",
+   "next": "say the first number, then put up a finger for each number after it"
+  },
+  "other-way-round": {
+   "looks": "both parts are given, picks how far apart they are",
+   "suggests": "may be looking for a part when all of them are asked for",
+   "next": "draw a ring round both parts: this is what we are looking for"
+  },
+  "repeats-a-number": {
+   "looks": "picks a number that is already in the sum",
+   "suggests": "may not see yet what is missing",
+   "next": "draw the house: two rooms and a roof; which place is empty?"
+  },
+  "adds-what-it-sees": {
+   "looks": "a part is missing, picks both written numbers added",
+   "suggests": "may add whatever numbers there are",
+   "next": "ask: which number is everybody? put it on the roof of the house"
+  }
+ },
+ "tasks": [
+  {
+   "id": "split-it-twice",
+   "can": "split",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "group": [
+      "shoes from by the door",
+      "clean clothes from the wash",
+      "thin books"
+     ]
+    }
+   },
+   "materials": "{group}: six to nine of them, a mix, some large and some small, some dark and some light",
+   "setup": "all in one heap | child counts them",
+   "ask": "ask: can you make two parts, so that each one belongs somewhere? you choose how | then: how many in this part? in that part? altogether? | push them together, ask for quite another way to make two parts | ask: what is different now? what is still the same? | right: the whole is the same each time; the parts may be different, or by chance the same",
+   "watch": [
+    {
+     "see": "says that there are just as many altogether as before",
+     "means": "may see that the whole does not depend on how it is split",
+     "next": "cover one part: how can you find out how many are under my arm?"
+    },
+    {
+     "see": "counts everything again the second time",
+     "means": "a sure way",
+     "next": "ask first: did any come or go?"
+    },
+    {
+     "see": "makes three parts or more",
+     "means": "that works too: parts can be more than two",
+     "next": "ask: do all the parts still make the whole?"
+    },
+    {
+     "see": "one does not fit in either part",
+     "means": "happens when the rule is not clear for all",
+     "next": "child decides where it goes, or finds a new rule"
+    },
+    {
+     "see": "sees no second way",
+     "means": "the first rule may still be in the way",
+     "next": "lay a big one and a small one side by side: how are these different?"
+    }
+   ],
+   "safety": "small objects are a choking risk under 3 or if child mouths things | use things too big to swallow | shoes: wash hands after | clothes: none with cords or strings, nothing over a face | books: thin ones, not heavy enough to hurt a foot"
+  },
+  {
+   "id": "toy-mixed-up-the-house",
+   "can": "roles",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 5,
+      "b": 3,
+      "w": 8
+     },
+     {
+      "a": 4,
+      "b": 2,
+      "w": 6
+     },
+     {
+      "a": 6,
+      "b": 3,
+      "w": 9
+     },
+     {
+      "a": 2,
+      "b": 5,
+      "w": 7
+     },
+     {
+      "a": 3,
+      "b": 4,
+      "w": 7
+     }
+    ]
+   },
+   "materials": "{a} spoons | {b} socks | paper, crayon | a soft toy",
+   "setup": "spoons and socks lie on the table in one row, spoons first | draw a house with two rooms and a roof | say: each room is for one kind; the roof is for everything on the table | Toy writes: roof {a}, one room {w}, other room {b}",
+   "ask": "say: Toy put the numbers in, and something got mixed up | ask: what does this number count? point to each in turn | ask: which numbers should change places? how do you know? | answer: roof {w}, everything on the table; rooms {a} for the spoons and {b} for the socks; either room for either kind",
+   "watch": [
+    {
+     "see": "shows on the table what each number counts",
+     "means": "may see parts and whole in the same things",
+     "next": "take one sock away: which numbers have to change now?"
+    },
+    {
+     "see": "puts the biggest number on the roof, cannot say why",
+     "means": "works, because a whole is never smaller than its parts | may be a rule without its reason",
+     "next": "ask: what does the roof number count? show me with your arm"
+    },
+    {
+     "see": "wants to swap the two rooms only",
+     "means": "may think that each room belongs to one side",
+     "next": "fine about the rooms; ask: and what is the roof for?"
+    },
+    {
+     "see": "cannot read the numbers",
+     "means": "reading numbers is another skill",
+     "next": "put dots in place of the numbers"
+    },
+    {
+     "see": "says that Toy is right",
+     "means": "may trust Toy, or not know yet what the roof is for",
+     "next": "draw an arm round everything: how many? where does that number live?"
+    }
+   ],
+   "safety": "small objects are a choking risk under 3 or if child mouths things | use things too big to swallow | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "which-numbers-change",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 3,
+      "b": 4,
+      "w": 7,
+      "event": "one block walks from the left room to the right room",
+      "ans": "left room 2, right room 5, roof 7; the roof stays",
+      "see": "changes the number on the roof",
+      "means": "may think that walking makes more or fewer blocks",
+      "next": "count everybody in the house again"
+     },
+     {
+      "a": 5,
+      "b": 2,
+      "w": 7,
+      "event": "one block walks from the left room to the right room",
+      "ans": "left room 4, right room 3, roof 7; the roof stays",
+      "see": "changes the number on the roof",
+      "means": "may think that walking makes more or fewer blocks",
+      "next": "count everybody in the house again"
+     },
+     {
+      "a": 3,
+      "b": 2,
+      "w": 5,
+      "event": "a new block comes to live in the right room",
+      "ans": "left room 3, right room 3, roof 6; one room stays",
+      "see": "changes the number of the room, leaves the roof",
+      "means": "may think of that room only, not of the whole house",
+      "next": "ask: how many live in the whole house now?"
+     },
+     {
+      "a": 4,
+      "b": 3,
+      "w": 7,
+      "event": "a new block comes to live in the right room",
+      "ans": "left room 4, right room 4, roof 8; one room stays",
+      "see": "changes the number of the room, leaves the roof",
+      "means": "may think of that room only, not of the whole house",
+      "next": "ask: how many live in the whole house now?"
+     },
+     {
+      "a": 5,
+      "b": 3,
+      "w": 8,
+      "event": "one block moves out of the left room and leaves the house",
+      "ans": "left room 4, right room 3, roof 7; one room stays",
+      "see": "changes the number of the room, leaves the roof",
+      "means": "may think of that room only, not of the whole house",
+      "next": "ask: how many live in the whole house now?"
+     },
+     {
+      "a": 6,
+      "b": 2,
+      "w": 8,
+      "event": "one block moves out of the left room and leaves the house",
+      "ans": "left room 5, right room 2, roof 7; one room stays",
+      "see": "changes the number of the room, leaves the roof",
+      "means": "may think of that room only, not of the whole house",
+      "next": "ask: how many live in the whole house now?"
+     }
+    ]
+   },
+   "materials": "nine large blocks | paper, crayon",
+   "setup": "draw a house with two rooms and a roof, rooms big enough for the blocks | left room: {a} blocks; right room: {b} blocks, as child sees it | write the numbers by the rooms and {w} on the roof",
+   "ask": "say: watch: {event} | move that block | ask: which numbers on the house are wrong now? what should I write? | child tells, you cross out and write only what you are told | then check by counting | answer: {ans}",
+   "watch": [
+    {
+     "see": "names the right numbers to change",
+     "means": "may see how parts and whole hang together",
+     "next": "ask: what could happen so that all three numbers change?"
+    },
+    {
+     "see": "{see}",
+     "means": "{means}",
+     "next": "{next}"
+    },
+    {
+     "see": "changes all three numbers",
+     "means": "may think that everything is new when something moves",
+     "next": "point to each place in turn: did anyone come in here or go out?"
+    },
+    {
+     "see": "counts everything again, then tells",
+     "means": "a sure way",
+     "next": "ask for a guess before the next move"
+    }
+   ],
+   "safety": "large blocks, too big to swallow | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "everybody-or-a-part",
+   "can": "story",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "There are 7 birds. 5 sit in the tree. The others are on the grass. How many are on the grass?",
+      "miss": "one part",
+      "ans": 2,
+      "lure": 12,
+      "why": "may add every two numbers in a story",
+      "next": "ask: which number tells about all the birds?",
+      "gm": "a good start; one of the groups belongs inside the other",
+      "gn": "ask of each group: who are these? are some of them the same ones?"
+     },
+     {
+      "story": "5 birds sit in the tree and 2 are on the grass. How many birds are there?",
+      "miss": "all of them",
+      "ans": 7,
+      "lure": 3,
+      "why": "may be looking for a part, not for all of them",
+      "next": "ask: do the 5 and the 2 sit in the same place? who is everybody?",
+      "gm": "right: these are the two parts of the story",
+      "gn": "ask: and how many are there altogether?"
+     },
+     {
+      "story": "3 children wear a hat. There are 8 children. The others have no hat. How many have no hat?",
+      "miss": "one part",
+      "ans": 5,
+      "lure": 11,
+      "why": "may add every two numbers in a story",
+      "next": "ask: are the 3 with a hat some of the 8, or other children?",
+      "gm": "a good start; one of the groups belongs inside the other",
+      "gn": "ask of each group: who are these? are some of them the same ones?"
+     },
+     {
+      "story": "6 spoons are clean and 2 are dirty. How many spoons are there?",
+      "miss": "all of them",
+      "ans": 8,
+      "lure": 4,
+      "why": "may be looking for a part, not for all of them",
+      "next": "ask: are the dirty ones spoons too? then how many spoons?",
+      "gm": "right: these are the two parts of the story",
+      "gn": "ask: and how many are there altogether?"
+     },
+     {
+      "story": "4 socks are on the floor. The others are in the basket. There are 9 socks. How many are in the basket?",
+      "miss": "one part",
+      "ans": 5,
+      "lure": 13,
+      "why": "may add every two numbers in a story",
+      "next": "ask: are the 4 on the floor some of the 9, or other socks?",
+      "gm": "a good start; one of the groups belongs inside the other",
+      "gn": "ask of each group: who are these? are some of them the same ones?"
+     }
+    ]
+   },
+   "materials": "thirteen large blocks, more than the story needs",
+   "setup": "no blocks out yet",
+   "ask": "tell the story: {story} | ask: what is it that we do not know: how many there are in all, or how many in one part? | then: show me the story with blocks and find out | answer: what is missing is {miss}; the number is {ans}",
+   "watch": [
+    {
+     "see": "tells what is missing, builds it, finds {ans}",
+     "means": "may see which number is everybody",
+     "next": "child tells you a story with a number missing"
+    },
+    {
+     "see": "finds {ans}, does not say what was missing",
+     "means": "has the answer | the words for it may be new",
+     "next": "ask: so what does {ans} count?"
+    },
+    {
+     "see": "says {lure}",
+     "means": "{why}",
+     "next": "{next}"
+    },
+    {
+     "see": "puts out a group of blocks for each number in the story",
+     "means": "{gm}",
+     "next": "{gn}"
+    },
+    {
+     "see": "loses the story",
+     "means": "three facts are a lot to hold",
+     "next": "tell it again, one sentence at a time, a block or a finger for each"
+    }
+   ],
+   "safety": "large blocks, too big to swallow"
+  },
+  {
+   "id": "whole-or-part",
+   "can": "both",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sumPick",
+   "params": {
+    "kinds": [
+     "add",
+     "missing"
+    ],
+    "min": 5,
+    "max": 10
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "covering one corner of a three-number card": "fact-families",
+  "all four sums from three numbers": "fact-families",
+  "an equation with a number under a cup": "finding-missing-addends",
+  "more dogs or more animals": "the question itself sounds odd to young children, so a wrong answer would not show what they understand",
+  "how many more in one group than another": "subtraction-within-10"
+ }
+}

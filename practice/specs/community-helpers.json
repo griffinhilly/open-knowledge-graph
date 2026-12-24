@@ -1,0 +1,554 @@
+{
+ "topic": "community-helpers",
+ "understand": {
+  "many": "the helpers one sees at a fire are few; most work every day where nobody looks: clean water, trash, power, medicine, buses, books",
+  "paid": "most are paid for their work; some do it unpaid: more than half of the firefighters in the United States are volunteers; neighbors and families help too",
+  "chain": "helpers need other helpers",
+  "match": "each one knows one thing well: go to the one whose work fits",
+  "differ": "people have different experiences with helpers, police too: one felt safe, another was treated unfairly or was frightened; both can be true, and rules for helpers can be changed",
+  "call": "danger now: get to a safe place, call 911 or your emergency number, say where you are, stay on the line; not in danger: ask somebody else"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "matches a need with the helper whose work fits"
+  },
+  "think": {
+   "claim": "recognize",
+   "does": "reasons about pay, volunteers, chains of helpers and different experiences"
+  },
+  "week": {
+   "claim": "explain",
+   "does": "follows what happens when one job stands still"
+  },
+  "call": {
+   "claim": "produce",
+   "does": "practices what to say to 911, without a real phone"
+  },
+  "thank": {
+   "claim": "transfer",
+   "does": "asks a helper nearby about the work"
+  }
+ },
+ "errors": {
+  "only-the-heroes": {
+   "looks": "counts only fire, police and doctors",
+   "suggests": "books and toys show those",
+   "next": "ask: who made sure that water comes out of the tap this morning?"
+  },
+  "works-for-free": {
+   "looks": "thinks that helpers live from kindness",
+   "suggests": "helping sounds like a gift",
+   "next": "ask: how does this person buy bread?"
+  },
+  "one-experience-for-all": {
+   "looks": "takes one person’s experience for everybody’s",
+   "suggests": "it is the one we know",
+   "next": "say: both told what happened to them"
+  },
+  "any-problem-is-911": {
+   "looks": "thinks that every trouble is one for 911",
+   "suggests": "it is the number one learns",
+   "next": "ask: is somebody in danger right now?"
+  },
+  "must-hang-up": {
+   "looks": "wants to hang up after a wrong call",
+   "suggests": "afraid of trouble",
+   "next": "say: stay on and say that it was a mistake; that is the right thing to do, and it helps them"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two neighbors, or may be guessing",
+   "next": "say the two side by side and ask what differs"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this word yet, or may be guessing",
+   "next": "look the word up together and use it in a sentence today"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the little story does not say",
+   "suggests": "may have read fast, or may be guessing",
+   "next": "read the story again together and put a finger on the words that show it"
+  },
+  "out-stay-out-call": {
+   "looks": "leaves out one of the three steps in a fire: get out, stay out, call",
+   "suggests": "may think of things, or that somebody else calls",
+   "next": "say the three steps together: out, stay out, call from outside"
+  }
+ },
+ "tasks": [
+  {
+   "id": "whose-work-fits",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "help",
+    "pairs": [
+     {
+      "q": "A man lies on the sidewalk and cannot get up. An ambulance comes.",
+      "a": "a paramedic",
+      "near": [
+       "a nurse",
+       "a pharmacist"
+      ],
+      "w": "m1"
+     },
+     {
+      "q": "A patient in a hospital bed needs care all night.",
+      "a": "a nurse",
+      "near": [
+       "a paramedic",
+       "a pharmacist"
+      ],
+      "w": "m2"
+     },
+     {
+      "q": "Mr. Diaz asks which of his pills go together.",
+      "a": "a pharmacist",
+      "near": [
+       "a nurse",
+       "a paramedic"
+      ],
+      "w": "m3"
+     },
+     {
+      "q": "The dog limps and will not eat.",
+      "a": "a veterinarian",
+      "near": [
+       "a nurse",
+       "a farmer"
+      ],
+      "w": "m4"
+     },
+     {
+      "q": "A shed is burning.",
+      "a": "a firefighter",
+      "near": [
+       "a paramedic",
+       "an electric line worker"
+      ],
+      "w": "m5"
+     },
+     {
+      "q": "A storm has torn down a power line.",
+      "a": "an electric line worker",
+      "near": [
+       "a firefighter",
+       "a plumber"
+      ],
+      "w": "m6"
+     },
+     {
+      "q": "A pipe in the wall leaks.",
+      "a": "a plumber",
+      "near": [
+       "an electric line worker",
+       "a school custodian"
+      ],
+      "w": "m7"
+     },
+     {
+      "q": "A family needs books about whales and does not know where to look.",
+      "a": "a librarian",
+      "near": [
+       "a teacher",
+       "a mail carrier"
+      ],
+      "w": "m8"
+     },
+     {
+      "q": "A letter has to get to a farm by the river.",
+      "a": "a mail carrier",
+      "near": [
+       "a bus driver",
+       "a librarian"
+      ],
+      "w": "m9"
+     },
+     {
+      "q": "After a street party full trash bags stand all along the road.",
+      "a": "a sanitation worker",
+      "near": [
+       "a school custodian",
+       "a plumber"
+      ],
+      "w": "m10"
+     },
+     {
+      "q": "Small children have to get across a busy road to school.",
+      "a": "a crossing guard",
+      "near": [
+       "a bus driver",
+       "a teacher"
+      ],
+      "w": "m11"
+     },
+     {
+      "q": "Forty people without cars have to get to work.",
+      "a": "a bus driver",
+      "near": [
+       "a mail carrier",
+       "a crossing guard"
+      ],
+      "w": "m12"
+     },
+     {
+      "q": "Somebody spilled soup in the school hall, and the lights there are out.",
+      "a": "a school custodian",
+      "near": [
+       "a sanitation worker",
+       "a teacher"
+      ],
+      "w": "m13"
+     },
+     {
+      "q": "A class wants to learn how to divide.",
+      "a": "a teacher",
+      "near": [
+       "a librarian",
+       "a crossing guard"
+      ],
+      "w": "m14"
+     },
+     {
+      "q": "A town needs wheat, milk and eggs.",
+      "a": "a farmer",
+      "near": [
+       "a veterinarian",
+       "a bus driver"
+      ],
+      "w": "m15"
+     },
+     {
+      "q": "Mrs. Ivanova and her doctor do not speak the same language.",
+      "a": "an interpreter",
+      "near": [
+       "a teacher",
+       "a librarian"
+      ],
+      "w": "m16"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-does-helping-work",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "hlp",
+    "items": [
+     {
+      "id": "vol",
+      "show": "In a small town a siren sounds. The baker, a teacher and a farmer leave their work and drive to the fire station.",
+      "a": "volunteer firefighters",
+      "no": {
+       "people who run away from the fire": "not-in-the-story",
+       "firefighters who lost their jobs": "works-for-free"
+      }
+     },
+     {
+      "id": "pay",
+      "show": "“Nurse Kim helps people because she is kind,” says Leo. “So she needs no money.”",
+      "a": "She can be kind and be paid.",
+      "no": {
+       "Right, kind people work for free.": "works-for-free",
+       "Then she is not kind.": "works-for-free"
+      }
+     },
+     {
+      "id": "water",
+      "show": "This morning nobody in Elm Town called for help. Water came from the tap, the bus was on time and the trash was gone.",
+      "a": "a great many, unseen",
+      "no": {
+       "none, for nothing had happened": "only-the-heroes",
+       "one, the bus driver": "only-the-heroes"
+      }
+     },
+     {
+      "id": "chain",
+      "show": "A firefighter needs a truck that runs, water in the pipes and a road without snow.",
+      "a": "Helpers need other helpers.",
+      "no": {
+       "They are too weak.": "not-in-the-story",
+       "They should do all of it alone.": "only-the-heroes"
+      }
+     },
+     {
+      "id": "police",
+      "show": "A police officer found Ana’s lost brother, and Ana likes the police. Ben is afraid of them, because his uncle was once stopped for no reason.",
+      "a": "Both have their reasons.",
+      "no": {
+       "Ben must be wrong, for officers help.": "one-experience-for-all",
+       "Ana must be wrong, for officers scare.": "one-experience-for-all"
+      }
+     },
+     {
+      "id": "lib",
+      "show": "The library is closed, and Jo has to give back a book today.",
+      "a": "Use the return box or come tomorrow.",
+      "no": {
+       "Call 911, for it is urgent.": "any-problem-is-911",
+       "Call the fire station and ask for a key.": "any-problem-is-911"
+      }
+     },
+     {
+      "id": "wrong",
+      "show": "Mo pressed 911 by mistake. A voice says: “911, what is your emergency?”",
+      "a": "Stay on the line and explain.",
+      "no": {
+       "Hang up fast, before they know.": "must-hang-up",
+       "Say nothing until they hang up.": "must-hang-up"
+      }
+     },
+     {
+      "id": "home",
+      "show": "Mr. Tran shops for the old lady next door every week. Nobody pays him.",
+      "a": "Yes, helping does not need a uniform.",
+      "no": {
+       "No, only jobs with pay really count.": "works-for-free",
+       "No, he puts out no fires.": "only-the-heroes"
+      }
+     },
+     {
+      "id": "night",
+      "show": "At three in the morning a baker, a nurse and a truck driver are at work.",
+      "a": "No bread, no care and empty shelves.",
+      "no": {
+       "Nothing, for all people are asleep then.": "not-in-the-story",
+       "The firefighters would do it all.": "only-the-heroes"
+      }
+     },
+     {
+      "id": "smoke",
+      "show": "Smoke comes from under a door. Eva runs outside with everybody. She has a phone.",
+      "a": "Call 911 from outside and say where.",
+      "no": {
+       "Go back in for the shoes first.": "out-stay-out-call",
+       "Wait outside, for others will surely call.": "out-stay-out-call"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-job-stands-still",
+   "can": "week",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "job": [
+      "taking away the trash",
+      "cleaning the drinking water",
+      "driving buses and trucks",
+      "cleaning a hospital",
+      "repairing the power lines"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "imagine: for one week nobody does this work: {job}",
+   "ask": "child tells what happens on day one, day three and day seven | writes or draws the three days | ask: who notices it first? who is in most trouble? who would try to fill in? | which other helpers can then not do their work? | last: when did you last see somebody do this work? what could one say to them? | how could you check whether you are right? (ask somebody who does it)",
+   "watch": [
+    {
+     "see": "sees that one thing leads to the next",
+     "means": "sees the chain",
+     "next": "ask: and after a month?"
+    },
+    {
+     "see": "says nothing would happen",
+     "means": "the work is unseen",
+     "next": "ask: where does it go? who takes it over?"
+    },
+    {
+     "see": "worries that it will come true",
+     "means": "thinks it through",
+     "next": "say: people take turns, and there are plans for that"
+    },
+    {
+     "see": "says that anybody could do it",
+     "means": "sounds easy",
+     "next": "ask: what does one have to know for it?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "practice-the-call",
+   "can": "call",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "scene": "thick smoke comes out of the kitchen (one for 911: out first, then call from outside)"
+     },
+     {
+      "scene": "a grown-up at home has fallen and does not answer (one for 911)"
+     },
+     {
+      "scene": "the cat sits in a tree and looks down (not one for 911: ask a grown-up)"
+     },
+     {
+      "scene": "somebody has been hit by a car, and you stand on the sidewalk (one for 911: stay on the sidewalk)"
+     },
+     {
+      "scene": "the homework is lost (not one for 911: ask at home or at school)"
+     }
+    ]
+   },
+   "materials": "a toy phone, a block or a banana: never a real phone, and no old phone either, because it can still reach 911",
+   "setup": "you play the voice at 911 | the scene: {scene}",
+   "ask": "first ask: is this one for 911? | if yes: child says it is safe to stand here, then “calls” | you ask: 911, where are you? what happened? is anybody hurt? what is your name? | child answers and stays on until you say: you may hang up now | if it is not one for 911: whom would you ask? | then practice: called by mistake: stay on, say that it was a mistake | last: does child know the address and how to say it? no fixed address, two homes or a new one: practice what to say instead: street signs, a shop, the school, what one can see",
+   "watch": [
+    {
+     "see": "says the place first",
+     "means": "just right: then help can come even if the line breaks",
+     "next": "say: that is the most important thing"
+    },
+    {
+     "see": "does not know the address",
+     "means": "many do not",
+     "next": "write it on a card near the door or the phone and practice it as a rhyme; if the place changes often: name what one can see from there"
+    },
+    {
+     "see": "calls for the small problem too",
+     "means": "better once too often",
+     "next": "say: in doubt call; for a lost toy ask me"
+    },
+    {
+     "see": "gets frightened",
+     "means": "the scene is too near",
+     "next": "stop; say: grown-ups look after this; we only practice"
+    },
+    {
+     "see": "is afraid of the police or of trouble at home",
+     "means": "some have reasons",
+     "next": "say: the person at 911 sends help for whoever is hurt; ask nothing more; child may tell or not"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "never dial for practice | real danger: get out or away first, then call; never go back in | a child who is alone with an ill person calls | hearing or speech is hard: ask your town whether one can text to 911"
+  },
+  {
+   "id": "ask-a-helper",
+   "can": "thank",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "a bus driver at the last stop",
+      "somebody at the library desk",
+      "a cashier in an empty store",
+      "the person who cleans at school or in your building",
+      "a neighbor who helps others"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "choose a helper you both meet anyway, when there is a quiet minute: {who} | you are there",
+   "ask": "child asks two questions: what do most people not know about your work? who helps you with it? | says thank you | at home draw this person’s chain of helpers | if you do not meet anybody this week: write a short thank-you note without your address and hand it over together",
+   "watch": [
+    {
+     "see": "the helper has no time",
+     "means": "at work",
+     "next": "say thank you and ask when it suits"
+    },
+    {
+     "see": "child does not dare",
+     "means": "quite usual",
+     "next": "you ask, child listens; next time one question"
+    },
+    {
+     "see": "learns something new",
+     "means": "that is what it is for",
+     "next": "tell it to somebody tonight"
+    },
+    {
+     "see": "child would rather not talk to somebody in uniform",
+     "means": "respect it",
+     "next": "take another helper; ask nothing"
+    }
+   ],
+   "safety": "you are beside child; child goes nowhere with anybody"
+  }
+ ],
+ "left_out": {
+  "who is a safe person": "no quiz on that; stranger-safety has the rules: check first, nobody asks you to keep a secret from your grown-up",
+  "uniform means always right": "not true, and a uniform can be bought",
+  "what a family has gone through with the police": "private; child may tell or not",
+  "police raids, arrests": "frightening"
+ },
+ "sources": [
+  "https://kingcounty.gov/en/dept/sheriff/courts-jails-legal-system/sheriff-services/911-communications-center/kids-and-911",
+  "https://en.wikipedia.org/wiki/Volunteer_fire_department",
+  "https://ri911.ri.gov/resources/families (summary only)",
+  "https://www-prd.calgary.ca/safety-contacts/accidental-911-calls.html (summary only)"
+ ],
+ "lines": {
+  "help": "whose work is this?",
+  "help.m1": "paramedics treat people on the spot and on the way to the hospital",
+  "help.m2": "nurses look after patients by day and by night",
+  "help.m3": "pharmacists know medicines and how they mix",
+  "help.m4": "veterinarians are doctors for animals",
+  "help.m5": "firefighters put out fires and get people out",
+  "help.m6": "only trained line workers go near it; all others stay far away and call",
+  "help.m7": "plumbers repair pipes for water",
+  "help.m8": "librarians find books and answers",
+  "help.m9": "mail carriers bring letters and packages to each address",
+  "help.m10": "sanitation workers take away trash, so rats and sickness stay away",
+  "help.m11": "crossing guards stop the cars",
+  "help.m12": "one bus takes them all",
+  "help.m13": "custodians keep a school clean, warm and in order",
+  "help.m14": "teachers explain and practice with a class",
+  "help.m15": "farmers grow crops and keep animals",
+  "help.m16": "interpreters say in one language what was said in another",
+  "hlp.vol": "what are they?",
+  "hlp.vol.why": "more than half of the firefighters in the United States are volunteers who have other jobs",
+  "hlp.pay": "what do you say?",
+  "hlp.pay.why": "it is her job; she lives from it",
+  "hlp.water": "how many helpers had worked?",
+  "hlp.water.why": "when their work goes well, nobody notices it",
+  "hlp.chain": "what does this show?",
+  "hlp.chain.why": "mechanics, water workers and snowplow drivers are part of the rescue",
+  "hlp.police": "what is right?",
+  "hlp.police.why": "people have different experiences; officers must treat everybody fairly; that has not always happened, and Black people and Native people, among others, have often been treated unfairly; people can complain, and rules for the police can be changed",
+  "hlp.lib": "what is the best plan?",
+  "hlp.lib.why": "nobody is in danger; 911 is for danger now",
+  "hlp.wrong": "what should Mo do?",
+  "hlp.wrong.why": "if one hangs up, they may call back or send somebody to look, and that takes time from others",
+  "hlp.home": "is he a helper?",
+  "hlp.home.why": "a community lives from both, paid jobs and neighbors",
+  "hlp.night": "what would happen without them?",
+  "hlp.night.why": "much help happens while others sleep",
+  "hlp.smoke": "what now?",
+  "hlp.smoke.why": "get out first and stay out; then call and say where you are: the address, or what you can see"
+ }
+}

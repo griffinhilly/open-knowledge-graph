@@ -1,0 +1,134 @@
+{
+ "title": "Minerals and how to test them",
+ "intro": "Your child is learning that rocks are made of minerals, and that hardness, streak, luster and the way it breaks tell more than color. Several tests together narrow it down.",
+ "errors": {
+  "trusts-the-color": {
+   "means": "Color is seen first, so your child may go by the outside.",
+   "next": "Ask, \"Which color would its powder have?\""
+  },
+  "turns-the-scale-round": {
+   "means": "First often means best, so a low number may sound harder.",
+   "next": "Ask, \"Diamond is 10. Can it be scratched by talc, which is 1?\""
+  },
+  "hard-means-unbreakable": {
+   "means": "Hard and strong mean the same in daily talk.",
+   "next": "Ask, \"A glass marble is hard to scratch. What does a hammer do to it?\" Just talk about it, since chips fly."
+  },
+  "mixes-the-tests": {
+   "means": "There are many new words.",
+   "next": "Ask, \"What do you do in this test: scratch, rub on a plate, look at the shine, or look at a broken side?\""
+  }
+ },
+ "tasks": {
+  "which-test": {
+   "title": "Which test?",
+   "about": "This checks whether your child can say which test a remark comes from."
+  },
+  "scratch-numbers": {
+   "title": "Scratch numbers",
+   "about": "This checks whether your child can use the numbers of the hardness scale."
+  },
+  "name-the-mineral": {
+   "title": "Name the mineral",
+   "about": "This checks whether your child can put several clues together."
+  },
+  "kitchen-minerals": {
+   "title": "Kitchen minerals",
+   "materials": "You need {need}. Also paper and a pencil for a table.",
+   "setup": "This time, {do}.",
+   "say": "Before each test ask, \"What do you expect?\" Your child writes what they see, then what it may mean. Usual result: {find}. Ask, \"{ask2}\" Ask, \"Is one test enough to name a mineral? Why not?\"",
+   "values": {
+    "crush one salt crystal with the back of a spoon: what shape are the crumbs?": "Crush one salt crystal with the back of a spoon: what shape are the crumbs?",
+    "why is the powder a better clue than the outside? (dirt and wear change only the outside)": "Why is the powder a better clue than the outside? (dirt and wear change only the outside)",
+    "where would a pebble that scratches the coin stand on the scale? (above 3.5)": "Where would a pebble that scratches the coin stand on the scale? (above 3.5)"
+   },
+   "watch": [
+    {
+     "see": "Writes what was seen first, and only then a name.",
+     "means": "Your child works carefully.",
+     "next": "Ask, \"Which test should come next, and why that one?\""
+    },
+    {
+     "see": "Names it by color at once.",
+     "means": "Color is the quickest clue.",
+     "next": "Ask for a thing of the same color that is something else."
+    },
+    {
+     "see": "Sees no difference.",
+     "means": "The crumbs are tiny, or the tile is glazed.",
+     "next": "Use better light, or a rougher place."
+    }
+   ],
+   "safety": "Magnifying glass away from the sun, also when put away: it can start a fire. Never look at the sun through it. A swallowed coin, or maybe swallowed: call a doctor at once, also when your child seems fine. If it could have been a button battery: emergency room at once. Trouble breathing: 911. Scratch away from fingers and face. No knives, nails, glass or hammer. Test salt and sugar are not eaten after. Small things: choking risk for a child under 3 or one who mouths things. Count them and put them away after. A mug or tile with a sharp or broken edge: do not use it."
+  },
+  "mineral-detective": {
+   "title": "Mineral detective",
+   "materials": "Paper with a list of five names (pyrite, quartz, mica, talc, calcite), and what is known of each, from the lesson.",
+   "setup": "Keep this one secret: {secret}. Your child may ask for the result of one test at a time.",
+   "say": "Say, \"I have a mineral in my head. Which test do you want?\" Answer only from this: {facts}. After each answer ask, \"Which names can you cross out now?\" Count the tests until only one is left. Then swap: your child hides one. Ask, \"Which first question crosses out the most?\"",
+   "watch": [
+    {
+     "see": "Asks for hardness or streak first.",
+     "means": "Your child has seen which tests tell most.",
+     "next": "Ask, \"Could you do it with two tests?\""
+    },
+    {
+     "see": "Asks for the color first.",
+     "means": "Often two or three names stay.",
+     "next": "Ask, \"How many names did that cross out?\""
+    },
+    {
+     "see": "Guesses a name at once.",
+     "means": "Guessing is more fun than asking.",
+     "next": "Make a rule: a wrong guess costs two tests."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "mineral-test": "Which test gave this result? Tap one. Then tap the check mark.",
+  "mineral-test.hard": "This is hardness: what scratches it, and what does it scratch?",
+  "mineral-test.str": "This is streak: the color of its powder on a rough white tile.",
+  "mineral-test.lus": "This is luster: how light comes back from its surface.",
+  "mineral-test.brk": "This is the broken side: flat and smooth is cleavage, uneven or curved is fracture.",
+  "mineral-test.r6": "The line is its powder. Fool's gold does this.",
+  "mineral-test.r7": "The mineral hematite can look like silver, and its powder is red-brown.",
+  "mineral-test.r17": "Salt breaks along flat planes, so even its crumbs are little boxes.",
+  "mohs.nail": "What can the fingernail scratch? Tap one. Then tap the check mark.",
+  "mohs.nail.why": "2.5 is more than 2 and less than 3.",
+  "mohs.between": "What is its hardness? Tap one. Then tap the check mark.",
+  "mohs.between.why": "It is softer than the coin and harder than the nail.",
+  "mohs.glass": "Which one can scratch the glass? Tap one. Then tap the check mark.",
+  "mohs.glass.why": "Only a number above 5.5 scratches glass.",
+  "mohs.two": "Which is harder? Tap one. Then tap the check mark.",
+  "mohs.two.why": "The one with the groove is the softer one.",
+  "mohs.dust": "Why does sand in a pocket spoil the screen? Tap one. Then tap the check mark.",
+  "mohs.dust.why": "7 is more than 6, so the grains leave fine grooves.",
+  "mohs.talc": "What can scratch it? Tap one. Then tap the check mark.",
+  "mohs.talc.why": "1 is the softest. Everything above leaves a mark.",
+  "mohs.hammer": "What may happen? Tap one. Then tap the check mark.",
+  "mohs.hammer.why": "Hard means hard to scratch. A diamond is brittle and can split.",
+  "mohs.same": "What do you know? Tap one. Then tap the check mark.",
+  "mohs.same.why": "Equal hardness is only one thing that they share.",
+  "mohs.unknown": "Which of the two can it be? Tap one. Then tap the check mark.",
+  "mohs.unknown.why": "Calcite is softer than glass and cannot scratch it.",
+  "mineral-clues.gold": "What is it? Tap one. Then tap the check mark.",
+  "mineral-clues.gold.why": "Real gold leaves a golden line and is so soft that it bends.",
+  "mineral-clues.mica": "What is it? Tap one. Then tap the check mark.",
+  "mineral-clues.mica.why": "Mica splits in one flat direction. Quartz does not split flat, and salt breaks into boxes.",
+  "mineral-clues.halite": "What is it? Tap one. Then tap the check mark.",
+  "mineral-clues.halite.why": "Quartz and diamond do not dissolve in water. No tasting is needed.",
+  "mineral-clues.purple": "What are they, most likely? Tap one. Then tap the check mark.",
+  "mineral-clues.purple.why": "Tiny traces of other stuff change the color of quartz.",
+  "mineral-clues.talc": "What fits? Tap one. Then tap the check mark.",
+  "mineral-clues.talc.why": "Talc is the softest mineral on the scale.",
+  "mineral-clues.graphite": "Where is it used? Tap one. Then tap the check mark.",
+  "mineral-clues.graphite.why": "The mineral graphite is mixed with clay to make pencil leads.",
+  "mineral-clues.drill": "Which mineral do you put on its tip? Tap one. Then tap the check mark.",
+  "mineral-clues.drill.why": "Only something harder than the rock can cut it.",
+  "mineral-clues.candy": "Is it a mineral? Tap one. Then tap the check mark.",
+  "mineral-clues.candy.why": "A mineral forms in nature and does not come from living things. Sugar comes from plants.",
+  "mineral-clues.granite": "What are the grains? Tap one. Then tap the check mark.",
+  "mineral-clues.granite.why": "A rock is mostly a mix of minerals. Here they are quartz, feldspar and mica."
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "title": "Colors outdoors",
+ "intro": "Your child is learning to look at what is really there, which can differ from what we expect: a tree trunk may be gray or green. One leaf or stone usually holds several colors and shades, and the same place changes color with light, weather and time.",
+ "errors": {},
+ "tasks": {
+  "carry-a-color": {
+   "title": "Carry a color",
+   "materials": "You need a scrap of cloth or paper, or a sock, in {color}.",
+   "setup": "Play this {place}. Look first yourself to see if anything near this color is there today. If not, take another color. Give your child the scrap to carry.",
+   "say": "\"Can you find anything nearly this color?\" Hold the scrap right next to it, or up toward it if it is far away. \"Is it lighter, darker or about the same?\" Leave out things people made, if your child likes that rule.",
+   "watch": [
+    {
+     "see": "Holds the scrap against things and compares.",
+     "means": "Your child is using their eyes as well as the color word.",
+     "next": "Ask for one lighter and one darker."
+    },
+    {
+     "see": "Points to a different color.",
+     "means": "Your child may have forgotten the scrap, or be showing you a find.",
+     "next": "Enjoy the find, then hold the scrap up beside it."
+    },
+    {
+     "see": "Says there is none.",
+     "means": "Your child may be right today.",
+     "next": "Look close to the ground, then under a leaf."
+    },
+    {
+     "see": "Mixes green with brown on several days, while yellow is easy.",
+     "means": "This can happen while learning, and can also come from how the eyes see color.",
+     "next": "Ask about it at an eye check."
+    }
+   ],
+   "safety": "Outdoors, hold hands near streets and stay away from water. Look, do not taste: berries, mushrooms and many plants can make people ill. Only touch plants you know are safe. Wash hands after."
+  },
+  "how-many-in-one": {
+   "title": "How many in one",
+   "materials": "You need {thing}.",
+   "setup": "Get close, in good light.",
+   "say": "\"How many colors are in this one? Show me.\" Take turns, one color each. Any color you can both see counts, and made-up names are welcome.",
+   "watch": [
+    {
+     "see": "Finds small or hidden colors.",
+     "means": "Your child is looking closely.",
+     "next": "Look at another side, or closer still."
+    },
+    {
+     "see": "Names one color and stops.",
+     "means": "One word may seem enough.",
+     "next": "Point to one small spot and ask, \"What color is just this bit?\""
+    },
+    {
+     "see": "Says light and dark of one color.",
+     "means": "Your child is seeing shades.",
+     "next": "Ask for a name for each, such as frog green."
+    },
+    {
+     "see": "Is more interested in a bug on it.",
+     "means": "A good reason to look closely.",
+     "next": "Ask, \"What colors is the bug?\" Look, do not touch."
+    }
+   ],
+   "safety": "Outdoors, hold hands near streets and stay away from water. Look, do not taste: berries, mushrooms and many plants can make people ill. Only touch plants you know are safe. Wash hands after. Small stones are a choking risk for a child under 3 or one who mouths things. Check the ground first for glass and dog mess. Soil near old painted walls or busy roads can hold lead, so look and do not dig. Use leaves only from plants you know, fallen and dead ones too. Poison ivy and its relatives can give a rash even when dead. Choose a tree trunk with no climbing plant on it.",
+   "values": {
+    "a stone, first dry, then with water on it": "a stone, to look at dry and then with water on it"
+   }
+  },
+  "guess-then-look": {
+   "title": "Guess, then look",
+   "materials": "You need nothing extra.",
+   "setup": "Do this in daylight. Start indoors, where you cannot see out. Think of {thing}. If you pick a puddle and there is none today, choose something else.",
+   "say": "\"What color do you think it is now?\" Name the thing: {thing}. Then go and look for as long as you like. \"What color is it really? Any other colors?\" For you: it {may}.",
+   "watch": [
+    {
+     "see": "Says it is different from the guess.",
+     "means": "Your child trusts their eyes over the usual answer.",
+     "next": "Ask, \"Could it be another color on another day?\""
+    },
+    {
+     "see": "Says the usual color without really looking.",
+     "means": "Many people do. Pictures often show it that way.",
+     "next": "Hold something of that color up beside it and compare."
+    },
+    {
+     "see": "The guess was right.",
+     "means": "Today it matched.",
+     "next": "Look for one part that is another color."
+    },
+    {
+     "see": "Says it has no color.",
+     "means": "Your child may mean gray, clear or pale. It is a fair thing to say.",
+     "next": "Hold something white beside it and ask, \"The same or different?\""
+    }
+   ],
+   "safety": "Outdoors, hold hands near streets and stay away from ponds, streams and pools. For a puddle, choose a shallow one off the road, hold hands and look only. Look, do not taste: berries, mushrooms and many plants can make people ill. Only touch plants you know are safe. Wash hands after. Never look straight at the sun.",
+   "values": {
+    "can be gray, white, blue or pink, and is often paler near the bottom": "can be gray, white, blue or pink, and is often paler near the bottom",
+    "often gray or greenish, not plain brown": "is often gray or greenish rather than plain brown",
+    "often more than one green; some plants have red, purple, yellow or striped leaves": "often has more than one green, and some plants have red, purple, yellow or striped leaves",
+    "shows the colors of the sky and things around it, or of the mud below": "shows the colors of the sky and things around it, or of the mud below"
+   }
+  },
+  "same-place-twice": {
+   "title": "Same place twice",
+   "materials": "You need white paper and a few crayons.",
+   "setup": "Choose one thing you can see from home: {view}. Your child rubs a patch of its color on the paper. For white, draw a ring and leave it empty. Come back {when} and add a second patch beside it.",
+   "say": "Look out with the room light off, or from the doorstep. \"What is different from last time?\" Then: \"What might have changed it?\" Ideas for you: light, clouds, wet or dry, time of day, leaves or flowers. If nothing changed, that is a finding too.",
+   "watch": [
+    {
+     "see": "Uses the first patch to compare.",
+     "means": "Your child is relying on the record as well as memory.",
+     "next": "Add a third patch another day."
+    },
+    {
+     "see": "Gives a reason, such as it rained.",
+     "means": "Your child is linking a change to a cause.",
+     "next": "Ask, \"How could we check?\""
+    },
+    {
+     "see": "Says it is the same when it looks different to you.",
+     "means": "The change may be small, or your child sees it another way.",
+     "next": "Point to one spot on the paper and one outside."
+    },
+    {
+     "see": "Would rather draw the whole thing.",
+     "means": "Your child has found a better use for the paper.",
+     "next": "Let your child lead."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Keep windows closed or guarded, allow no climbing to see out, and keep blind cords out of reach. Never look straight at the sun."
+  },
+  "color-collection": {
+   "title": "Color collection",
+   "materials": "You need {way}.",
+   "setup": "Do this after a walk, or while sitting outside.",
+   "say": "\"Let's keep some of the colors we saw.\" Your child chooses which ones and where they go. Ask one open question: \"Which one do you want to remember?\"",
+   "watch": [
+    {
+     "see": "Puts colors in an order or in groups.",
+     "means": "Your child has their own idea of what goes together.",
+     "next": "Ask your child to tell you about it."
+    },
+    {
+     "see": "With crayons, layers two to get closer to a color.",
+     "means": "Your child is looking and adjusting.",
+     "next": "Say what you see: \"It changed when you added that one.\""
+    },
+    {
+     "see": "With crayons, uses colors that were not there.",
+     "means": "The picture belongs to your child.",
+     "next": "Enjoy it."
+    },
+    {
+     "see": "Wants to bring everything home.",
+     "means": "It is hard to choose.",
+     "next": "Pick a few loose things and leave the rest for the animals."
+    }
+   ],
+   "safety": "Outdoors, hold hands near streets and stay away from water. Look, do not taste: berries, mushrooms and many plants can make people ill. Only touch plants you know are safe. Wash hands after. Crayon bits and small finds are a choking risk for a child under 3 or one who mouths things. Use leaves only from plants you know, fallen and dead ones too. Poison ivy and its relatives can give a rash even when dead. Check the ground first for glass and dog mess. Soil near old painted walls or busy roads can hold lead, so choose another place. Use washable, child-safe glue, which is not for eating."
+  }
+ }
+}

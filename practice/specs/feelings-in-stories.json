@@ -1,0 +1,318 @@
+{
+ "topic": "feelings-in-stories",
+ "understand": {
+  "clues": "what happens, what they say and do, their body and their face are all clues to how someone in a story feels",
+  "change": "a feeling can change when something new happens",
+  "why-act": "a feeling can be the reason for what someone does",
+  "maybe": "the face can say one thing and the story another, so say maybe",
+  "mine": "you can feel something different from the character"
+ },
+ "can": {
+  "voice": {
+   "claim": "produce",
+   "does": "says a line the way a character in that spot might"
+  },
+  "change": {
+   "claim": "explain",
+   "does": "tells how a character might feel at each part and what changed it"
+  },
+  "act": {
+   "claim": "explain",
+   "does": "links what a character did to a feeling and its cause"
+  },
+  "maybe": {
+   "claim": "transfer",
+   "does": "uses the story when the face shows something else"
+  },
+  "mine": {
+   "claim": "produce",
+   "does": "tells how a part of the story was for them, if they want to"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "one-line-many-ways",
+   "can": "voice",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "spot": [
+      "Pip has had the best day ever",
+      "Pip has lost a shoe in the mud",
+      "Pip hears a strange noise in the trees",
+      "Pip waited all day for a turn and did not get one"
+     ]
+    }
+   },
+   "materials": "none | a sock or toy to speak through if wanted",
+   "setup": "the line is always: I am going home now. | adult says it once in a plain voice",
+   "ask": "say: this is Pip. {spot}. how would Pip say it? | child says the line as Pip | adult says it another way that could fit too | then swap: child makes up what happened, adult says the line",
+   "watch": [
+    {
+     "see": "changes voice or body",
+     "means": "may be playing how Pip feels",
+     "next": "ask: what would Pip do next?"
+    },
+    {
+     "see": "says it in a plain voice",
+     "means": "some people do say it plainly",
+     "next": "adult tries it two ways; child picks one for Pip"
+    },
+    {
+     "see": "tells you how Pip feels, does not act",
+     "means": "telling is good too",
+     "next": "adult acts it the way child says"
+    },
+    {
+     "see": "turns it into something silly",
+     "means": "enjoying the game",
+     "next": "let Pip be silly; then try another spot"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-about-now",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Mouse",
+      "p1": "Mouse heard a growl under the stairs.",
+      "f1": "scared, worried or curious",
+      "p2": "She looked. It was only the old dog, snoring.",
+      "f2": "surprised, less scared, or amused",
+      "p3": "She sat down beside him and ate her cheese.",
+      "f3": "calm, safe or happy"
+     },
+     {
+      "who": "Toad",
+      "p1": "Toad made a kite, and it flew higher than the trees.",
+      "f1": "proud, happy or excited",
+      "p2": "The string broke, and the kite was gone.",
+      "f2": "sad, cross or worried",
+      "p3": "In the morning Toad found it in a tree. A bird was sitting on it, with three eggs.",
+      "f3": "surprised, glad, or still a bit sad"
+     },
+     {
+      "who": "Hen",
+      "p1": "Hen baked a cake and set the table for her friends.",
+      "f1": "happy or excited",
+      "p2": "It got dark, and nobody came.",
+      "f2": "sad, lonely, cross or worried",
+      "p3": "There was a knock. They had all been lost in the fog.",
+      "f3": "glad, or still a bit cross"
+     }
+    ]
+   },
+   "materials": "a toy or a cup to be {who}",
+   "setup": "tell the story in three parts and stop after each | use an even voice; do not name a feeling",
+   "ask": "part one: {p1} | ask: how might {who} feel now? | could be: {f1} | part two: {p2} | ask: and now? | could be: {f2} | part three: {p3} | ask: and now? what changed it? | could be: {f3} | other words with a reason are right too",
+   "watch": [
+    {
+     "see": "gives a new feeling and says what changed it",
+     "means": "may be following the feeling through the story",
+     "next": "ask: could {who} still feel a bit of the first one?"
+    },
+    {
+     "see": "uses good and bad, or happy and sad, each time",
+     "means": "a fair start",
+     "next": "offer one closer word and use it when you tell it again"
+    },
+    {
+     "see": "keeps the same feeling all through",
+     "means": "may hold on to the first part, or {who} may truly still feel it",
+     "next": "ask: what just happened? then: did that change anything?"
+    },
+    {
+     "see": "says how they would feel",
+     "means": "putting themselves there",
+     "next": "say: you would; would {who} feel that too, or something else?"
+    },
+    {
+     "see": "only wants to hear the end",
+     "means": "the story pulls",
+     "next": "tell it all, then go back and ask once"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "why-do-that",
+   "can": "act",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Bo",
+      "story": "Bo took his new red boat to the pond. A big dog ran up, barking. Bo put the boat back in his bag and walked home.",
+      "why": "the dog scared him",
+      "also": "he was worried that the dog would take the boat"
+     },
+     {
+      "who": "Ana",
+      "story": "Ana waved to her friend across the street. Her friend did not wave back. Ana kicked a stone all the way home.",
+      "why": "she was sad or cross that her friend did not wave",
+      "also": "she felt left out"
+     },
+     {
+      "who": "Little Frog",
+      "story": "Little Frog was going to sing for everyone. He came out and saw all the faces. He ran behind the curtain.",
+      "why": "he felt shy or nervous with everyone looking",
+      "also": "he was scared of getting it wrong"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "tell it once: {story}",
+   "ask": "ask: why did {who} do that? | if child gives only what happened, ask: so how might {who} feel? | one answer: {why} | also fits: {also} | any feeling with a cause from the story is right",
+   "watch": [
+    {
+     "see": "gives a feeling and what caused it",
+     "means": "may be seeing the feeling behind the act",
+     "next": "ask: what could a friend do now?"
+    },
+    {
+     "see": "gives only what happened before",
+     "means": "has the cause; the feeling is one step more",
+     "next": "say: yes, that happened; how might that be for {who}?"
+    },
+    {
+     "see": "says {who} is silly or naughty",
+     "means": "judging the act",
+     "next": "say: maybe; what happened just before?"
+    },
+    {
+     "see": "has an idea that is not in the story",
+     "means": "made up a good reason, or missed a part",
+     "next": "ask: which part tells us? tell it again"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-the-face-did-not-say",
+   "can": "maybe",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Fox",
+      "story": "Grandma made Fox a hat. Fox smiled and said thank you. Outside, he took it off and scratched and scratched his ears.",
+      "inside": "glad of the present, and not happy with the itchy hat",
+      "clue": "he took it off and scratched"
+     },
+     {
+      "who": "Mole",
+      "story": "Mole fell off a log, and everybody looked. Mole laughed and said, \"I am fine.\" Then he sat by himself and rubbed his knee for a long time.",
+      "inside": "hurt, or embarrassed",
+      "clue": "he sat alone and rubbed his knee"
+     },
+     {
+      "who": "Hare",
+      "story": "Hare won the race. His face did not move at all. That night he told the moon all about it, twice.",
+      "inside": "proud, happy or excited",
+      "clue": "he told the moon about it, twice"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "tell it once: {story}",
+   "ask": "ask: what did we see {who} do? | then: how might {who} feel inside? what makes you say that? | then: how could we find out? | could be: {inside} | clue: {clue} | to find out: ask, or wait and see | nobody can be sure, so maybe is a good word here",
+   "watch": [
+    {
+     "see": "goes past the face to the clue",
+     "means": "may be weighing the face with the story",
+     "next": "ask: why might {who} not show it?"
+    },
+    {
+     "see": "goes by the face or by what {who} said",
+     "means": "often a good clue | here the story adds something",
+     "next": "say: and then what did {who} do?"
+    },
+    {
+     "see": "says {who} is lying",
+     "means": "sees that the two do not match",
+     "next": "say: maybe {who} had a reason; what could it be?"
+    },
+    {
+     "see": "says: I don't know",
+     "means": "a true answer, nobody can see inside",
+     "next": "ask: how could we find out?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "my-part-your-part",
+   "can": "mine",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "part": [
+      "the part where something goes wrong",
+      "the last page or the very end",
+      "a part that made one of you laugh or jump"
+     ]
+    }
+   },
+   "materials": "any story, from a book or told",
+   "setup": "read or tell it | go back to {part}",
+   "ask": "adult goes first: tells how that part was for them, in one sentence | then: how was it for you? | any word, a face, or no answer is fine | then: and for the one in the story?",
+   "watch": [
+    {
+     "see": "feels something other than the character",
+     "means": "listener and character can differ",
+     "next": "say: you felt one thing and they felt another"
+    },
+    {
+     "see": "says the same as you",
+     "means": "may agree, or may be joining you",
+     "next": "fine; let child go first next time"
+    },
+    {
+     "see": "does not want that part",
+     "means": "it may be too much",
+     "next": "skip it; choose another part or another story"
+    },
+    {
+     "see": "shrugs",
+     "means": "may have no word for it, or nothing to say",
+     "next": "leave it and read on"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "match a face to a feeling": "one face does not mean one feeling",
+  "any screen task": "marking feelings from a picture teaches that faces give the answer",
+  "words for feelings, and a cause for each": "happy-sad-angry-scared and naming-your-feelings cover them",
+  "a child's own feelings, scored": "never marked"
+ }
+}

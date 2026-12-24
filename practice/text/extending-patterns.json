@@ -1,0 +1,165 @@
+{
+ "title": "Carrying on a pattern",
+ "intro": "Your child is learning that one group repeats again and again, and that finding it comes first. A row can stop partway through a group, and the same rule tells what came before and what comes much later.",
+ "errors": {
+  "repeats-the-last": {
+   "means": "Your child may lose the place in the group, or expect one more of the same.",
+   "next": "Say the row aloud from the start, tapping once for each."
+  },
+  "takes-turns": {
+   "means": "Your child may treat every pattern as one, other, one, other.",
+   "next": "Say the group with its double: same, same, other. Pause, then say it again."
+  }
+ },
+ "tasks": {
+  "finish-the-group": {
+   "title": "Finish the group",
+   "materials": "You need {need}.",
+   "setup": "Sit side by side. Lay this row from left to right: {row}. Mix the rest in a pile beside it.",
+   "say": "Say the row aloud together from the start. \"Put the next four, at this end.\" Point to the right-hand end. The answer: {next}. The group that repeats is {unit}.",
+   "watch": [
+    {
+     "see": "Puts the four in order.",
+     "means": "Your child may hold the group in mind, and the place in it.",
+     "next": "Ask how they knew, then make a new row that stops somewhere else."
+    },
+    {
+     "see": "Makes the two kinds take turns.",
+     "means": "Your child may treat every pattern as a two-part one, which is common.",
+     "next": "Say the group three times with a pause after each."
+    },
+    {
+     "see": "Starts a new whole group, though the last one is not finished.",
+     "means": "Your child may see the group but not where the row stopped.",
+     "next": "Leave a small gap after each full group and ask what the last one still needs."
+    },
+    {
+     "see": "Puts all of one kind.",
+     "means": "Your child may be sorting.",
+     "next": "Build one whole group together, then let your child make the next."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use cups that do not break."
+  },
+  "keep-the-moves-going": {
+   "title": "Keep the moves going",
+   "materials": "Nothing to gather.",
+   "setup": "Stand facing each other on a clear floor. You will do the moves slowly, say each one and stop partway.",
+   "say": "Do these: {moves}. Stop with your hands still. \"You keep it going.\" Let your child go on alone for as long as they like. The next two moves are {next}.",
+   "watch": [
+    {
+     "see": "Goes on in the right place, several times around.",
+     "means": "Your child may hold the pattern without seeing it.",
+     "next": "Let your child make one up and stop partway, then you go on."
+    },
+    {
+     "see": "Starts from the first move again.",
+     "means": "Your child may know the group and not the place.",
+     "next": "Do it again, say the last move louder and ask what comes after that."
+    },
+    {
+     "see": "Takes turns with the two moves.",
+     "means": "Your child may be dropping the double.",
+     "next": "Say it as words only: {words}."
+    },
+    {
+     "see": "Waits for you.",
+     "means": "Your child may be used to copying.",
+     "next": "Do one group together, then drop out."
+    }
+   ],
+   "safety": "Clear the floor, check that feet will not slip and stamp softly."
+  },
+  "what-lands-here": {
+   "title": "What lands here",
+   "materials": "You need {need}. You also need {spots} sheets of paper.",
+   "setup": "Sit side by side. Lay this row from left to right: {row}. Put {spots} empty sheets in a line after it, with the spare things in a pile.",
+   "say": "Point to the last sheet. \"When we keep going, what will land here? How do you know?\" Then fill the sheets and see. The answer is {ans}.",
+   "watch": [
+    {
+     "see": "Says {ans} and tells how it was worked out.",
+     "means": "Your child may be using the group to look ahead.",
+     "next": "Add one more sheet and ask what lands there."
+    },
+    {
+     "see": "Says or points through each sheet in turn and gets {ans}.",
+     "means": "It is a good way.",
+     "next": "Ask, \"Could you jump a whole group at once?\""
+    },
+    {
+     "see": "Says what comes straight after the row.",
+     "means": "Your child may be answering for the first sheet.",
+     "next": "Touch each empty sheet, then the last."
+    },
+    {
+     "see": "Names one and cannot say why.",
+     "means": "It may be a guess, a favorite, or the thing at the end of the row.",
+     "next": "Fill the first sheet together and ask why that one goes there."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use only leaves you know are safe, keep them out of mouths and wash hands after. Keep sticks and forks away from faces. Use cups that do not break."
+  },
+  "what-was-before": {
+   "title": "What was before",
+   "materials": "You need {need}.",
+   "setup": "Sit side by side. Lay this row from left to right: {row}. Keep the spares in a pile.",
+   "say": "\"This row used to start sooner. It went the same way all along.\" Point to the empty place at the left-hand end. \"What was here? And before that? How do you know?\" The answer: {one}, and before that {two}.",
+   "watch": [
+    {
+     "see": "Puts {one}, then {two}.",
+     "means": "Your child may be using the group in both directions.",
+     "next": "Make the row longer at both ends."
+    },
+    {
+     "see": "Puts the same thing the row starts with.",
+     "means": "Your child may be going forward, as at the other end. Looking back is a new question.",
+     "next": "Find that thing inside the row and ask what comes just before it there."
+    },
+    {
+     "see": "Takes turns with two kinds where that does not fit.",
+     "means": "Your child may expect every pattern to take turns.",
+     "next": "Say the whole row from the new first thing and ask if it still goes the same way."
+    },
+    {
+     "see": "Puts the right one and cannot say why.",
+     "means": "Your child may see it before telling it.",
+     "next": "Find the same two side by side inside the row."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use only leaves you know are safe, keep them out of mouths and wash hands after. Keep sticks and forks away from faces. Use cups that do not break."
+  },
+  "two-ways-on": {
+   "title": "Two ways to go on",
+   "materials": "6 of each: {a} and {b}.",
+   "setup": "Put out only two things in a row: {a}, {b}. Leave the rest in a pile.",
+   "say": "\"This is the start of a pattern. Make it go on.\" Let your child say the part that repeats. Put the row back to the same two. \"Now make it go on another way.\" Many answers are right, such as {a}, {b}, {a}, {b}, or {a}, {b}, {b}, {a}, {b}, {b}.",
+   "watch": [
+    {
+     "see": "Makes two different rows, each with a part that repeats.",
+     "means": "Your child may know that a short start leaves it open.",
+     "next": "Ask how many things you need to see before you can be sure."
+    },
+    {
+     "see": "Makes the taking-turns row both times.",
+     "means": "Your child may know one kind of pattern best.",
+     "next": "Ask, \"What if one of them came twice each time?\""
+    },
+    {
+     "see": "Makes a second row with no part that repeats.",
+     "means": "It is a new row and not a pattern yet.",
+     "next": "Read it aloud and ask which bit comes again."
+    },
+    {
+     "see": "Says there is only one way.",
+     "means": "It is a sensible answer, since that way is the usual one.",
+     "next": "Show another way and let your child find the part that repeats."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use cups that do not break."
+  },
+  "next-with-a-double": {
+   "title": "A row with a double",
+   "about": "One thing comes twice in each repeating group, and this checks whether your child can pick what comes next."
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "id": "3d-shape-properties-1st",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"The cylinder rolls because it has a curved surface; the cube slides or stops because all its faces are flat\"",
+   "new": "    - \"The cylinder, because its side is curved; the cube's faces are all flat\"",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"It depends on the size of each shape, not on their surfaces\"",
+   "new": "    - \"It depends only on the size of each shape, not on whether its surfaces are curved\"",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

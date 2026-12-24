@@ -1,0 +1,158 @@
+{
+ "title": "Smartphone basics",
+ "intro": "Your child is learning that a phone is a small computer with a radio, a camera and many sensors. A phone has an owner: ask before you take it, change it, buy or install.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may pick a neighbor of the right one, since the two may do nearly the same job.",
+   "next": "Ask, \"What does this one do that the other does not?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met this word yet, and may pick one that does something else.",
+   "next": "Look for it together, on a screen or on a drawing."
+  },
+  "closing-saves-battery": {
+   "means": "Your child may think that closing every app helps the battery, since it looks tidy and many people say so.",
+   "next": "Look together at the battery page in the settings."
+  },
+  "mixes-the-ways": {
+   "means": "Your child may mix up Wi-Fi, mobile data and Bluetooth, since all three work without a cable.",
+   "next": "Ask, \"How far does it reach, and who pays for it?\""
+  },
+  "locked-means-useless": {
+   "means": "Your child may think that a locked phone can do nothing, since one cannot open the apps.",
+   "next": "Look at the lock screen together and find the way to an emergency call. Do not press it."
+  },
+  "acts-without-the-owner": {
+   "means": "Your child may want to press, buy or change it alone, since it is only one tap.",
+   "next": "Ask, \"Whose phone is it, and who pays?\""
+  },
+  "heat-does-no-harm": {
+   "means": "Your child may leave the phone in the heat or under something, since it feels only warm.",
+   "next": "Say, \"A battery does not like heat. Warm is a sign to give it air.\""
+  },
+  "another-guess": {
+   "means": "This may be a guess.",
+   "next": "Ask, \"What would happen then?\""
+  }
+ },
+ "lines": {
+  "sign": "Which part of a phone does this? Tap one. Then tap the check mark.",
+  "sign.why": "Say what you want to change, then look for the switch that does only that.",
+  "wise.swipe": "What do phone makers say about that? Tap one. Then tap the check mark.",
+  "wise.swipe.why": "The phone puts resting apps to sleep by itself. Starting them anew takes power too.",
+  "wise.locked": "Can you call for help with it? Tap one. Then tap the check mark.",
+  "wise.locked.why": "A locked phone has a way to an emergency call. In the US the number is 911. Stay with her and do what they say.",
+  "wise.mistake": "What do you do? Tap one. Then tap the check mark.",
+  "wise.mistake.why": "If you just hang up, they may think that somebody is in danger and call back. You are not in trouble.",
+  "wise.gems": "What do you do? Tap one. Then tap the check mark.",
+  "wise.gems.why": "4.99 is real money. If it has happened already, tell Dad, so he can ask for it back. It is no reason to be afraid.",
+  "wise.car": "What does a battery dislike most here? Tap one. Then tap the check mark.",
+  "wise.car.why": "Heat can harm a battery for good. A grown-up takes the phone into the shade and does not charge it while it is hot.",
+  "wise.night": "Which place is best? Tap one. Then tap the check mark.",
+  "wise.night.why": "It gets warm while it charges and needs air. Charge it while a grown-up is awake, and unplug it when it is full.",
+  "wise.light": "What is the best plan? Tap one. Then tap the check mark.",
+  "wise.light.why": "A lamp does not need the names of your friends. Nearly every phone has a light built in.",
+  "wise.full": "What mostly takes up the most room? Tap one. Then tap the check mark.",
+  "wise.full.why": "Your aunt can look in the settings. She copies what matters before she erases anything.",
+  "wise.bulge": "What do you do? Tap one. Then tap the check mark.",
+  "wise.bulge.why": "A swollen battery can catch fire. Nobody presses, charges or carries it about. A grown-up asks where to hand it in, never in the trash. Hissing, a strong smell, great heat, smoke or fire: nobody picks it up. Everybody gets out at once, then calls 911 from outside.",
+  "wise.home": "What was different on the bus? Tap one. Then tap the check mark.",
+  "wise.home.why": "At home it came by Wi-Fi. Mobile data is often counted."
+ },
+ "tasks": {
+  "which-switch": {
+   "title": "Which switch?",
+   "about": "This checks whether your child can find the part of a phone that does a job."
+  },
+  "what-is-wise-here": {
+   "title": "What is wise?",
+   "about": "This checks whether your child can choose a wise step with a phone."
+  },
+  "call-for-help-on-a-pretend-phone": {
+   "title": "Pretend call for help",
+   "materials": "A phone made of cardboard or drawn on paper, with a lock screen: a clock, and the word Emergency at the bottom.",
+   "setup": "Never use a real phone: a practice call would keep the helpers from somebody else. You play the helper who asks, \"What is your emergency?\" First look up how the phones in this home make an emergency call while they are locked.",
+   "say": "Say, \"Now {case}.\" Your child shows on the paper phone what to touch and what to say. Ask, \"Where are you? What has happened? Is anybody hurt?\" What matters: {view}. Your child hangs up only when the helper says so. Outside the US, put in the number of your country.",
+   "watch": [
+    {
+     "see": "Does not know the address.",
+     "means": "That is very common.",
+     "next": "Learn street, number and town together, and put a note beside the door."
+    },
+    {
+     "see": "Wants to unlock the phone first.",
+     "means": "Your child may think that nothing works while it is locked.",
+     "next": "Show the word Emergency on the paper phone."
+    },
+    {
+     "see": "Hangs up after one sentence.",
+     "means": "Your child may think that all is said.",
+     "next": "Say, \"They may have a question, or tell you what to do.\""
+    },
+    {
+     "see": "Gets frightened.",
+     "means": "It is a serious thought.",
+     "next": "Stop. Say, \"This hardly ever happens, and now you know how.\""
+    }
+   ],
+   "safety": "Dial no real emergency number for practice. In a fire, everybody gets out first, never goes back in, and calls from outside. An old phone without a contract can often still call 911 in the US, and the helpers cannot call it back. Say first where you are, and call again if the line breaks. A grown-up puts old phones away; they are no toys."
+  },
+  "a-tour-with-the-owner": {
+   "title": "A tour with the owner",
+   "materials": "The phone of somebody who agrees and stays beside your child, or a drawing of a phone with a page of settings.",
+   "setup": "With a phone, the owner unlocks it; your child does not ask for the number code. With a drawing, point and tell. Look at one thing: {seek}. Places and words differ between phones.",
+   "say": "Your child says where it could be, then looks. Tip: {tip}. If it is not found, use the search box of the settings. Set everything back as it was. Ask, \"How did you find it? Where would you look on another phone?\" Ask the owner, \"What do you wish you had known about this phone?\"",
+   "watch": [
+    {
+     "see": "Taps quickly here and there.",
+     "means": "Your child learns by trying, and may change something.",
+     "next": "Say aloud what you will tap before you tap it."
+    },
+    {
+     "see": "Uses the search box.",
+     "means": "That way works on any phone.",
+     "next": "Ask, \"Which other word could it be?\""
+    },
+    {
+     "see": "Opens messages or photos.",
+     "means": "Your child is curious.",
+     "next": "Say, \"Those belong to the owner. Back to the settings.\""
+    },
+    {
+     "see": "Shows the owner something new.",
+     "means": "That happens often.",
+     "next": "Let your child teach it once more, slowly."
+    }
+   ],
+   "safety": "A child installs and buys nothing; the owner decides about each change. Leave emergency calls, the lock and the sharing of the place as they are."
+  },
+  "is-that-so": {
+   "title": "Is that so?",
+   "materials": "Nothing.",
+   "setup": "Say, \"{says}\" Do not say whether it is true.",
+   "say": "Your child says true, false, or it depends, and why. One view: {view}. Ask, \"How could we check it?\" Good ways are the page of the maker, the settings, or a small test with the owner.",
+   "watch": [
+    {
+     "see": "Says false each time.",
+     "means": "Your child may expect a trick.",
+     "next": "Use the one about the stored book."
+    },
+    {
+     "see": "Wants to test it.",
+     "means": "That is the best way where it is harmless.",
+     "next": "Plan it: \"What do we change, what do we look at?\""
+    },
+    {
+     "see": "Says, \"My friend told me.\"",
+     "means": "Most phone beliefs travel like that.",
+     "next": "Ask, \"How would the friend know?\""
+    }
+   ],
+   "safety": "Do no tests with heat, water, opened phones or emergency calls."
+  }
+ },
+ "words": {
+  "the heat": "the heat inside the car",
+  "yes, from the lock screen": "yes, there is a way on the lock screen"
+ }
+}

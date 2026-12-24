@@ -1,0 +1,415 @@
+{
+ "topic": "making-friends",
+ "understand": {
+  "start": "small starts: do the same thing nearby, ask about it, offer something, say hello",
+  "ways": "talking is one way; playing side by side, writing or trading things are ways too; no need to look anyone in the eye",
+  "no": "a no may have many reasons: enough players, tired, in the middle of something; you may ask again another day",
+  "like": "after a first meeting many children think the other liked them less than was true; found in a study with US children from about five up",
+  "time": "friends grow over many meetings",
+  "one": "one friend can be plenty; how many is right differs",
+  "self": "you need not pretend; you need not be friends with someone who hurts you",
+  "grown": "some children want help with it, and a grown-up can arrange a meeting around something both like",
+  "online": "meeting people online only with a grown-up who knows"
+ },
+ "can": {
+  "join": {
+   "claim": "recognize",
+   "does": "finds the words that fit in with what others are doing"
+  },
+  "start": {
+   "claim": "produce",
+   "does": "tries out starts and meets yes, later and no"
+  },
+  "no": {
+   "claim": "explain",
+   "does": "finds several reasons for a no"
+  },
+  "common": {
+   "claim": "transfer",
+   "does": "finds something shared with another person by asking"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "plans one real meeting, if child wants it"
+  }
+ },
+ "errors": {
+  "puts-it-down": {
+   "looks": "picks words that run the game down",
+   "suggests": "may be meant as a joke or as help",
+   "next": "ask: how would the ones who built it hear that?"
+  },
+  "changes-their-game": {
+   "looks": "picks words that call them away to something else",
+   "suggests": "has an own idea, which is fine later",
+   "next": "ask: what are they in the middle of?"
+  },
+  "takes-over": {
+   "looks": "picks words that take the lead",
+   "suggests": "may want to show what it can do",
+   "next": "ask: what is left for them to do?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "fits-in-with-the-game",
+   "can": "join",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "about": "story",
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "join",
+    "items": [
+     {
+      "id": "dam",
+      "show": "Two children are building a dam in the sand.",
+      "a": "I will fetch some water for it.",
+      "no": {
+       "Your dam is leaking. It will never hold.": "puts-it-down",
+       "Hello! Shall we all play tag now?": "changes-their-game"
+      }
+     },
+     {
+      "id": "cards",
+      "show": "Three children trade animal cards on the steps.",
+      "a": "I have a spare owl. Does anyone need it?",
+      "no": {
+       "Animal cards are only for babies, you know.": "puts-it-down",
+       "Let me have them all, I will sort them for you.": "takes-over"
+      }
+     },
+     {
+      "id": "rope",
+      "show": "Two are turning the long rope and counting jumps.",
+      "a": "I can turn for a bit, so you can jump.",
+      "no": {
+       "You count wrong, that was only nine.": "puts-it-down",
+       "Shall we all go to the swings now?": "changes-their-game"
+      }
+     },
+     {
+      "id": "draw",
+      "show": "A girl is drawing a dragon with six legs.",
+      "a": "What does your dragon eat?",
+      "no": {
+       "Six legs? Who draws such a silly dragon?": "puts-it-down",
+       "Let me finish it for you, I draw well.": "takes-over"
+      }
+     },
+     {
+      "id": "ball",
+      "show": "Four children pass a ball in a circle.",
+      "a": "Is there room for one more?",
+      "no": {
+       "I will be the captain and tell you when to pass.": "takes-over",
+       "Who would like to play cards with me?": "changes-their-game"
+      }
+     },
+     {
+      "id": "cook",
+      "show": "Two are making soup from leaves and mud.",
+      "a": "I found some pine cones for the soup.",
+      "no": {
+       "Yuck, nobody would ever eat that soup.": "puts-it-down",
+       "I will be the cook, and you two can help me.": "takes-over"
+      }
+     },
+     {
+      "id": "chess",
+      "show": "Two boys play chess on a bench.",
+      "a": "May I watch your game?",
+      "no": {
+       "Would you two like to run a race with me?": "changes-their-game",
+       "Let me make the next move for you.": "takes-over"
+      }
+     },
+     {
+      "id": "hut",
+      "show": "Three children lean branches against a tree.",
+      "a": "This branch is long. Where could it go?",
+      "no": {
+       "Is that a hut? It will fall down anyway.": "puts-it-down",
+       "Would you like to come and see my bike?": "changes-their-game"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "yes-later-or-no",
+   "can": "start",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "building blocks or boxes",
+      "game": "with blocks",
+      "yes": "Yes, you can do the roof",
+      "later": "When this wall is done",
+      "no": "No, I want to finish it alone"
+     },
+     {
+      "need": "a ball",
+      "game": "with a ball",
+      "yes": "Sure, stand over there",
+      "later": "After ten more throws",
+      "no": "Not today"
+     },
+     {
+      "need": "paper and pencils",
+      "game": "at drawing a comic",
+      "yes": "Yes, draw the bad guy",
+      "later": "Next page",
+      "no": "I would like to do this one by myself"
+     }
+    ]
+   },
+   "materials": "things for the game: {need}",
+   "setup": "you play {game} and are the other child | child wants to join you | act it three times: once you say {yes}, once {later}, once {no}",
+   "ask": "child tries a start, in any way: with words, by sitting down near you, by holding something out | each time ask: what could you do now? | then swap, so that child is the one who is asked",
+   "watch": [
+    {
+     "see": "starts without words",
+     "means": "a real way to start",
+     "next": "say: I noticed you; that worked"
+    },
+    {
+     "see": "asks and waits for the answer",
+     "means": "leaves room for the other",
+     "next": "try a shy one: the other only shrugs"
+    },
+    {
+     "see": "walks away after later",
+     "means": "later can sound like no",
+     "next": "ask: how long is later? how could you find out?"
+    },
+    {
+     "see": "pushes on after no",
+     "means": "wants it very much",
+     "next": "say: no is no for today; what else could you do in this break?"
+    },
+    {
+     "see": "does not want to act",
+     "means": "acting is not for everyone",
+     "next": "do it with toys, or write it as a comic"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "why-a-no",
+   "can": "no",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Ana",
+      "other": "Kim",
+      "ask": "Do you want to come over today?",
+      "thought": "she does not like me",
+      "why": "has to go home, is tired, is not allowed, has another plan"
+     },
+     {
+      "who": "Ben",
+      "other": "Leo",
+      "ask": "Can I play too?",
+      "thought": "I am too slow for them",
+      "why": "teams are full, the game is nearly over, he did not hear well, he wants to play with only one friend today"
+     },
+     {
+      "who": "Eva",
+      "other": "Raj",
+      "ask": "Shall we sit together?",
+      "thought": "I said something wrong yesterday",
+      "why": "promised the seat, wants to be by the window, wants quiet, has a headache"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: {who} asks: {ask} | {other} says: no | {who} thinks: {thought}",
+   "ask": "ask: does {who} know that for sure? | find four other reasons for the no | could be: {why} | then: how can {who} find out? what could {who} do right now?",
+   "watch": [
+    {
+     "see": "finds several reasons",
+     "means": "does not take the first thought for a fact",
+     "next": "ask: which can {who} do something about?"
+    },
+    {
+     "see": "finds only reasons against {who}",
+     "means": "a no can feel like that",
+     "next": "say: count the reasons that have nothing to do with {who}"
+    },
+    {
+     "see": "says {other} is mean",
+     "means": "may be; one no does not tell",
+     "next": "ask: what would you have to see to know?"
+    },
+    {
+     "see": "says that everybody always says no to child",
+     "means": "may be left out",
+     "next": "listen; say: it is not your fault, I will help; ask the teacher what they see; help with one small meeting"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "three-the-same",
+   "can": "common",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "a child from the class or the street",
+      "a cousin",
+      "an older person you both know well"
+     ],
+     "ask": [
+      "What do you do when it rains?",
+      "What would you never eat?",
+      "What do you know a lot about?"
+     ]
+    }
+   },
+   "materials": "paper and pencil | {who}, who agrees",
+   "setup": "explain the game to both: find three things you share and one that is different",
+   "ask": "they take turns asking; may be done in writing or while drawing | not allowed: things you can see, such as hair | start with: {ask} | at the end: which of the three could we do together?",
+   "watch": [
+    {
+     "see": "finds something to do together",
+     "means": "may be the seed of something",
+     "next": "ask if they want to set a day"
+    },
+    {
+     "see": "asks and forgets to answer",
+     "means": "nervous, or curious",
+     "next": "say: now it is your turn to tell"
+    },
+    {
+     "see": "finds nothing in common",
+     "means": "needs other questions",
+     "next": "try: what do you both not like?"
+    },
+    {
+     "see": "gets tired of talking",
+     "means": "talking is work",
+     "next": "let them do something side by side"
+    }
+   ],
+   "safety": "no address, school name or phone number to people child does not know"
+  },
+  {
+   "id": "one-good-hour",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "build something from boxes",
+      "safe": "a grown-up does the cutting"
+     },
+     {
+      "what": "cook something simple with you",
+      "safe": "you handle the hot pan, the stove and the sharp knife; check allergies first"
+     },
+     {
+      "what": "kick a ball in the park",
+      "safe": "away from the street; a ball that rolls onto the road is fetched by a grown-up"
+     },
+     {
+      "what": "look for bugs with a jar and let them go",
+      "safe": "a clear plastic jar, not glass, with air holes; no bees, wasps, spiders or hairy caterpillars; wash hands after"
+     }
+    ]
+   },
+   "materials": "a calendar",
+   "setup": "only if child would like to meet someone | child chooses the person",
+   "ask": "plan it together: who, when, how long: an hour or two is enough | something to do that both like: {what} | what if it goes badly? agree on a sign and a break | afterward ask only: was there a good moment? would you do it again?",
+   "watch": [
+    {
+     "see": "knows whom to ask",
+     "means": "has someone in mind",
+     "next": "ask the other family; help with the first words if child wants"
+    },
+    {
+     "see": "knows nobody",
+     "means": "may be new or left out",
+     "next": "ask the teacher who would fit; look for a group that does what child likes"
+    },
+    {
+     "see": "does not want to",
+     "means": "may be content as it is",
+     "next": "fine; ask again some other time"
+    },
+    {
+     "see": "wants to meet someone from the internet",
+     "means": "it may not be who they say",
+     "next": "not without you; you check first, and meet only in a public place with you there"
+    },
+    {
+     "see": "they quarrel",
+     "means": "usual",
+     "next": "wait a bit; if nobody gets hurt, ask both: what do you need?"
+    }
+   ],
+   "safety": "ask about food allergies | a grown-up is near | {safe}"
+  }
+ ],
+ "left_out": {
+  "how to be liked": "no recipe exists, and it puts a no on the child",
+  "do they like you?": "cannot be known by a screen"
+ },
+ "sources": [
+  "https://www.bps.org.uk/research-digest/kids-young-five-underestimate-how-much-their-peers-them",
+  "https://www.healthychildren.org/English/family-life/power-of-play/Pages/what-parents-can-do-to-support-friendships.aspx"
+ ],
+ "lines": {
+  "join.dam": "which one joins in with what they are doing?",
+  "join.dam.why": "water is part of what they are doing",
+  "join.cards": "which one joins in with what they are doing?",
+  "join.cards.why": "it gives something to the trading",
+  "join.rope": "which one joins in with what they are doing?",
+  "join.rope.why": "it helps their game go on",
+  "join.draw": "which one joins in with what they are doing?",
+  "join.draw.why": "it asks about what she is making",
+  "join.ball": "which one joins in with what they are doing?",
+  "join.ball.why": "it asks to come into the game they have",
+  "join.cook": "which one joins in with what they are doing?",
+  "join.cook.why": "it adds to their soup",
+  "join.chess": "which one joins in with what they are doing?",
+  "join.chess.why": "it lets them go on and shows interest",
+  "join.hut": "which one joins in with what they are doing?",
+  "join.hut.why": "it adds to what they are building"
+ }
+}

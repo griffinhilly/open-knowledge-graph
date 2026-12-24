@@ -1,0 +1,532 @@
+{
+ "topic": "layers-of-soil",
+ "understand": {
+  "layers": "from the top: often dead leaves, then dark topsoil, lighter subsoil, broken rock or other loose material, solid bedrock",
+  "topsoil": "dark from rotted plants and animals (humus); most roots and most life; often only about a hand or two deep",
+  "subsoil": "lighter, often red, yellow or brown; more clay and minerals that water carried down; some deep roots",
+  "bedrock": "solid rock; it is not soil",
+  "vary": "not every place has every layer; thickness differs; builders, ploughs and floods mix or take layers",
+  "origin": "the soil may come from the rock below, or its material came with a river, wind or ice",
+  "slow": "a finger's width can need hundreds of years; rain can wash it off in one day"
+ },
+ "can": {
+  "order": {
+   "claim": "produce",
+   "does": "puts the layers, and the making of soil, in order"
+  },
+  "where": {
+   "claim": "recognize",
+   "does": "says which layer a sign belongs to"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "gives reasons about color, life, loss and time"
+  },
+  "look": {
+   "claim": "transfer",
+   "does": "finds layers in a real place"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "mends a wrong drawing of the ground"
+  }
+ },
+ "errors": {
+  "mixes-top-and-subsoil": {
+   "looks": "mixes up topsoil and subsoil",
+   "suggests": "both are soil, one above the other",
+   "next": "ask: where do the dead leaves fall? so where is the humus?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the question the other way round, or started from the end",
+   "next": "ask: which one is at the very start?"
+  },
+  "swaps-two-steps": {
+   "looks": "has one or two steps out of place",
+   "suggests": "may know the start and the end but not the middle",
+   "next": "ask: could this step happen if that one had not happened yet?"
+  },
+  "takes-rock-for-soil": {
+   "looks": "puts signs of soil into the rock, or the other way round",
+   "suggests": "may think soil goes down for ever",
+   "next": "ask: could a worm get in there?"
+  },
+  "thinks-color-comes-from-dirt-or-water": {
+   "looks": "explains the color with dirt, sun or wetness",
+   "suggests": "may not know humus",
+   "next": "rub a rotten leaf between fingers: what color is it?"
+  },
+  "thinks-soil-is-all-the-same": {
+   "looks": "thinks soil is one stuff all the way down",
+   "suggests": "we mostly see only the top",
+   "next": "look at a photo of a road cut together"
+  },
+  "thinks-soil-is-made-fast": {
+   "looks": "thinks new soil comes quickly",
+   "suggests": "may think of a bag from the shop",
+   "next": "say: a finger's width can take hundreds of years"
+  },
+  "thinks-soil-stays-where-it-was-made": {
+   "looks": "thinks the soil must come from the rock below",
+   "suggests": "true for some places only",
+   "next": "ask: what does a flood leave behind?"
+  }
+ },
+ "lines": {
+  "layers-down": "you dig in a wood where nobody has dug before. from the top down, put these in order",
+  "layers-down.why": "life and dead leaves are at the top; the deeper you go, the more it is like rock",
+  "soil-is-born": "how soil forms on bare rock. put these in order",
+  "soil-is-born.why": "rock crumbles, small plants hold on, their dead parts mix with the crumbs, and larger plants can follow",
+  "soil-layer": "think of the ground in a wood or a meadow. which layer is this?",
+  "soil-layer.top": "the top layer is darkest and fullest of life, because dead plants and animals rot there",
+  "soil-layer.sub": "it lies under the dark layer; it has little humus, and water has carried clay and minerals down into it",
+  "soil-layer.rock": "this is solid rock under all the loose layers; it is not soil",
+  "soil-why.building": "what happened on the site?",
+  "soil-why.building.why": "builders push the dark layer aside; what you see is the subsoil",
+  "soil-why.dark": "what makes it dark?",
+  "soil-why.dark.why": "this dark stuff is called humus; it feeds the plants",
+  "soil-why.dig": "what comes in the end?",
+  "soil-why.dig.why": "the loose layers are a thin skin on the rock: in some places a finger deep, in others deeper than a tall building is high",
+  "soil-why.slope": "when will it be back by itself?",
+  "soil-why.slope.why": "it builds up far more slowly than a grass blade grows; plants on the field would have held it",
+  "soil-why.river": "where did the soil come from?",
+  "soil-why.river.why": "floods leave mud; wind and ice also carry material from far away",
+  "soil-why.hilltop": "are any layers missing here?",
+  "soil-why.hilltop.why": "many places lack one layer or more; on steep, bare or young ground there is little soil",
+  "soil-why.worms": "why?",
+  "soil-why.worms.why": "they live on dead plants, and those are at the top; some worms do dig deep, but come up to eat",
+  "soil-why.jar": "what is missing?",
+  "soil-why.jar.why": "it shows how layers lie, not how they form: that needs rotting, seeping water and a very long time"
+ },
+ "tasks": [
+  {
+   "id": "from-the-top-down",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "layers-down",
+      "steps": [
+       "fallen leaves",
+       "dark topsoil full of roots",
+       "lighter subsoil with more clay",
+       "loose, broken rock",
+       "solid bedrock"
+      ]
+     },
+     {
+      "id": "soil-is-born",
+      "steps": [
+       "The rock lies bare.",
+       "Frost and rain loosen small crumbs.",
+       "Mosses live and die there.",
+       "Rotted bits make a thin dark layer.",
+       "Trees grow with deep roots."
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-layer-is-it",
+   "can": "where",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "soil-layer",
+    "groups": {
+     "top": "topsoil",
+     "sub": "subsoil",
+     "rock": "bedrock"
+    },
+    "items": [
+     {
+      "t": "It is the darkest layer.",
+      "g": "top",
+      "e": {
+       "sub": "mixes-top-and-subsoil",
+       "rock": "takes-rock-for-soil"
+      }
+     },
+     {
+      "t": "Most of the earthworms live here.",
+      "g": "top",
+      "e": {
+       "sub": "mixes-top-and-subsoil",
+       "rock": "takes-rock-for-soil"
+      }
+     },
+     {
+      "t": "Rotted leaves are mixed into it.",
+      "g": "top",
+      "e": {
+       "sub": "mixes-top-and-subsoil",
+       "rock": "takes-rock-for-soil"
+      }
+     },
+     {
+      "t": "Seeds are sown in it.",
+      "g": "top",
+      "e": {
+       "sub": "mixes-top-and-subsoil",
+       "rock": "takes-rock-for-soil"
+      }
+     },
+     {
+      "t": "Most of the thin roots are here.",
+      "g": "top",
+      "e": {
+       "sub": "mixes-top-and-subsoil",
+       "rock": "takes-rock-for-soil"
+      }
+     },
+     {
+      "t": "It lies just under the dark layer.",
+      "g": "sub",
+      "e": {
+       "top": "mixes-top-and-subsoil",
+       "rock": "takes-rock-for-soil"
+      }
+     },
+     {
+      "t": "Clay from above has gathered in it.",
+      "g": "sub",
+      "e": {
+       "top": "mixes-top-and-subsoil",
+       "rock": "takes-rock-for-soil"
+      }
+     },
+     {
+      "t": "Often red or yellow; only deep roots reach it.",
+      "g": "sub",
+      "e": {
+       "top": "mixes-top-and-subsoil",
+       "rock": "takes-rock-for-soil"
+      }
+     },
+     {
+      "t": "It is still soil, but with little humus.",
+      "g": "sub",
+      "e": {
+       "top": "mixes-top-and-subsoil",
+       "rock": "takes-rock-for-soil"
+      }
+     },
+     {
+      "t": "It shows when the dark layer has washed away.",
+      "g": "sub",
+      "e": {
+       "top": "mixes-top-and-subsoil",
+       "rock": "takes-rock-for-soil"
+      }
+     },
+     {
+      "t": "You would need a drill to go on.",
+      "g": "rock",
+      "e": {
+       "top": "takes-rock-for-soil",
+       "sub": "takes-rock-for-soil"
+      }
+     },
+     {
+      "t": "It has no loose bits; it is one solid mass.",
+      "g": "rock",
+      "e": {
+       "top": "takes-rock-for-soil",
+       "sub": "takes-rock-for-soil"
+      }
+     },
+     {
+      "t": "It is not soil at all.",
+      "g": "rock",
+      "e": {
+       "top": "takes-rock-for-soil",
+       "sub": "takes-rock-for-soil"
+      }
+     },
+     {
+      "t": "Everything else lies on top of it.",
+      "g": "rock",
+      "e": {
+       "top": "takes-rock-for-soil",
+       "sub": "takes-rock-for-soil"
+      }
+     },
+     {
+      "t": "Many tall towers stand on it.",
+      "g": "rock",
+      "e": {
+       "top": "takes-rock-for-soil",
+       "sub": "takes-rock-for-soil"
+      }
+     },
+     {
+      "t": "Gardeners dig compost into it.",
+      "g": "top",
+      "e": {
+       "sub": "mixes-top-and-subsoil",
+       "rock": "takes-rock-for-soil"
+      }
+     },
+     {
+      "t": "Mushrooms and beetles find most food here.",
+      "g": "top",
+      "e": {
+       "sub": "mixes-top-and-subsoil",
+       "rock": "takes-rock-for-soil"
+      }
+     },
+     {
+      "t": "Rain washes minerals down into it from above.",
+      "g": "sub",
+      "e": {
+       "top": "mixes-top-and-subsoil",
+       "rock": "takes-rock-for-soil"
+      }
+     },
+     {
+      "t": "Few animals live here, but it is soil.",
+      "g": "sub",
+      "e": {
+       "top": "mixes-top-and-subsoil",
+       "rock": "takes-rock-for-soil"
+      }
+     },
+     {
+      "t": "No worm can dig into it.",
+      "g": "rock",
+      "e": {
+       "top": "takes-rock-for-soil",
+       "sub": "takes-rock-for-soil"
+      }
+     },
+     {
+      "t": "Roots stop here, except in cracks.",
+      "g": "rock",
+      "e": {
+       "top": "takes-rock-for-soil",
+       "sub": "takes-rock-for-soil"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-the-ground-tells",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "soil-why",
+    "items": [
+     {
+      "id": "building",
+      "a": "The topsoil was scraped off.",
+      "no": {
+       "The sun has burned the soil there orange.": "thinks-color-comes-from-dirt-or-water",
+       "Somebody painted it.": "thinks-color-comes-from-dirt-or-water"
+      },
+      "show": "On a building site the ground is bright orange. In the garden next door it is dark brown."
+     },
+     {
+      "id": "dark",
+      "a": "Rotted plants and animals",
+      "no": {
+       "The rain, which always wets the top layer first": "thinks-color-comes-from-dirt-or-water",
+       "Dirt from the air": "thinks-color-comes-from-dirt-or-water"
+      },
+      "show": "Topsoil is darker than the soil below it, also when both are dry."
+     },
+     {
+      "id": "dig",
+      "a": "Solid rock",
+      "no": {
+       "Soil and more soil, right to the center": "thinks-soil-is-all-the-same",
+       "Water, and then air": "thinks-soil-is-all-the-same"
+      },
+      "show": "A child wants to dig straight down as far as it goes."
+     },
+     {
+      "id": "slope",
+      "a": "In hundreds of years or more",
+      "no": {
+       "By next spring, when the plants begin to grow": "thinks-soil-is-made-fast",
+       "After the next rain": "thinks-soil-is-made-fast"
+      },
+      "show": "Rain has washed the topsoil off a bare field on a hill."
+     },
+     {
+      "id": "river",
+      "a": "The river brought it.",
+      "no": {
+       "It is made of the rock below.": "thinks-soil-stays-where-it-was-made",
+       "A shop": "thinks-soil-is-made-fast"
+      },
+      "show": "Beside a river lies deep, stone-free soil. The rock under it is of quite another kind."
+     },
+     {
+      "id": "hilltop",
+      "a": "Some are, and that is normal.",
+      "no": {
+       "None, since all soils have all layers": "thinks-soil-is-all-the-same",
+       "None, they are only hard to see": "thinks-soil-is-all-the-same"
+      },
+      "show": "On a rocky hilltop there is only a thin dark layer. Right under it is solid rock."
+     },
+     {
+      "id": "worms",
+      "a": "Their food is near the top.",
+      "no": {
+       "Worms need to see the light of the sun.": "thinks-color-comes-from-dirt-or-water",
+       "Worms are afraid of rock.": "thinks-soil-is-all-the-same"
+      },
+      "show": "In the top layer you count twenty worms, a hand's depth lower only one."
+     },
+     {
+      "id": "jar",
+      "a": "Time, water and living things",
+      "no": {
+       "Only a lid, to keep it from drying out": "thinks-soil-is-made-fast",
+       "Nothing at all": "thinks-soil-is-made-fast"
+      },
+      "show": "You put clay at the bottom of a jar and garden soil on top. A child says: now I have made real soil layers."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "find-real-layers",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "a stream bank or a road cut, seen from the path",
+      "how": "look from a safe distance, or take a photo and zoom in",
+      "exp": "often a dark strip under the grass and lighter ground below, sometimes stones or rock at the foot"
+     },
+     {
+      "where": "a garden bed or a corner of lawn where you may dig",
+      "how": "you cut a small hole, one hand deep, with a trowel; look at one side of it together, then put everything back",
+      "exp": "mostly topsoil only; perhaps the color gets lighter near the bottom"
+     },
+     {
+      "where": "photos of soil cuts, in a book or online: search for soil profile",
+      "how": "choose two from different places and compare them",
+      "exp": "layers of different thickness; red, black, gray or white; some with no clear layers"
+     }
+    ]
+   },
+   "materials": "{where} | paper, pencil, colored pencils",
+   "setup": "{how} | draw a tall narrow box for the slice of ground",
+   "ask": "ask: where does the color change? draw the lines there | ask: where are roots? stones? animals? mark them | usual: {exp} | write the names beside it: topsoil, subsoil, broken rock, bedrock; leave out what is not there | then ask: which layer would you miss most if it washed away? why?",
+   "watch": [
+    {
+     "see": "draws lines where color or stones change",
+     "means": "looks like a soil scientist",
+     "next": "ask: what do you think comes below the end of your drawing?"
+    },
+    {
+     "see": "draws all four layers although two can be seen",
+     "means": "draws the book, not the ground",
+     "next": "say: draw only what you see, and put a question mark below"
+    },
+    {
+     "see": "sees no layers",
+     "means": "ploughed, dug or built on: the layers were mixed",
+     "next": "ask: who may have mixed this?"
+    },
+    {
+     "see": "says it is just dirt",
+     "means": "the usual word",
+     "next": "ask: what is the darkest bit made of? smell it from a little way off"
+    }
+   ],
+   "safety": "never climb on, dig into or stand under a steep bank, and never get into a hole: it can fall in | small hand holes only; before any deeper digging an adult has the pipes and cables marked (in the US call 811) | no soil from beside old painted walls or busy roads (lead), or places cats and dogs use; wash hands after | stay away from water and cars | cover cuts on hands"
+  },
+  {
+   "id": "mend-the-ground",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "wrong": "from the top: solid rock, broken rock, subsoil, dark topsoil",
+      "fix": "turn it round: dark topsoil at the top, solid rock at the bottom",
+      "q": "could you ever see rock at the top? (yes, where the soil has washed off or never formed)"
+     },
+     {
+      "wrong": "from the top: orange subsoil full of worms, dark topsoil, solid rock",
+      "fix": "change the first two: dark topsoil with the worms on top, and loose broken rock may be missing above the solid rock",
+      "q": "where could orange lie on top all the same? (on a building site, or where rain took the dark layer)"
+     },
+     {
+      "wrong": "brown soil, all the same, down to the bottom of the page",
+      "fix": "dark topsoil, lighter subsoil, broken rock, solid rock",
+      "q": "where is soil really the same for a good way down? (in a ploughed field or a flower pot, where people mixed it)"
+     }
+    ]
+   },
+   "materials": "paper and brown, orange, black and gray crayons or pencils",
+   "setup": "you draw a slice of ground with a mistake in it: {wrong}",
+   "ask": "say: a friend drew this. what would a worm say about it? what would a tree say? | let your child mend it, or draw it again | answer: {fix} | ask: how do you know what is on top? | dead leaves fall on the top and rot there | then ask: {q}",
+   "watch": [
+    {
+     "see": "mends it and says why the dark layer is on top",
+     "means": "may know how the layers come about",
+     "next": "ask: what would the slice look like in a desert? | hardly any dark layer: few plants, so little to rot"
+    },
+    {
+     "see": "mends the order without a reason",
+     "means": "remembers a picture",
+     "next": "ask: where do the leaves land?"
+    },
+    {
+     "see": "draws roots only in the top",
+     "means": "mostly right",
+     "next": "say: most are there, but some trees go down several yards"
+    },
+    {
+     "see": "draws a layer of lava or fire at the bottom",
+     "means": "thinks of the inside of the Earth",
+     "next": "say: that is much, much deeper, and it is mostly solid rock there too"
+    }
+   ],
+   "safety": "crayon bits: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "letters of the horizons": "O, A, B, C, R: in the lesson for those who like them",
+  "sand, silt and clay": "another topic",
+  "digging a deep hole": "dangerous: walls fall in; pipes and cables"
+ },
+ "sources": [
+  "https://soils4teachers.org/node/126",
+  "https://www.nrcs.usda.gov/sites/default/files/2022-11/from-the-surface-down.pdf (summary only)"
+ ]
+}

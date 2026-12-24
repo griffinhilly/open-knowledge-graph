@@ -1,0 +1,322 @@
+{
+ "topic": "cutting-and-pasting-collage",
+ "understand": {
+  "move": "in a collage you can lay pieces, look, and move them before you glue",
+  "over": "pieces can lie on top of each other, so one thing can look as if it is behind another",
+  "tear": "hands can tear many shapes; no scissors needed",
+  "cut": "scissors open and close, and the other hand moves the paper",
+  "stick": "different stuff needs glue in different places and amounts"
+ },
+ "can": {
+  "make": {
+   "claim": "produce",
+   "does": "chooses, lays out and moves pieces to make something"
+  },
+  "over": {
+   "claim": "explain",
+   "does": "puts one piece partly over another and says which is in front"
+  },
+  "tear": {
+   "claim": "produce",
+   "does": "tears paper in more than one way"
+  },
+  "cut": {
+   "claim": "produce",
+   "does": "snips and cuts with safe scissors"
+  },
+  "stick": {
+   "claim": "explain",
+   "does": "finds out where glue is needed"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "move-it-first",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "stuff": [
+      "torn newspaper and pieces of one plain color",
+      "cloth scraps and pieces of paper bag",
+      "big pieces cut from empty food boxes"
+     ],
+     "invite": [
+      "what would you put next to what?",
+      "could it be a place you would like to go?",
+      "what if some pieces hang over the edge?"
+     ]
+    }
+   },
+   "materials": "{stuff} | a big sheet of paper or a flattened box",
+   "setup": "no glue on the table yet | you cut anything that needs cutting",
+   "ask": "say: today the pieces can move. {invite} | wait | after a while: is there one you want to move? | when child says it is ready, bring the glue, or take a photo and leave it loose",
+   "watch": [
+    {
+     "see": "moves pieces about, then settles",
+     "means": "trying ideas out",
+     "next": "say what you see: this one is right at the edge now"
+    },
+    {
+     "see": "wants glue at once",
+     "means": "sticking is the fun part for many",
+     "next": "fine; give the glue, and lay the next piece down before gluing it"
+    },
+    {
+     "see": "piles everything in one place",
+     "means": "a pile is a way to make a collage",
+     "next": "ask: which one is at the bottom?"
+    },
+    {
+     "see": "says it does not look like anything",
+     "means": "it does not need to",
+     "next": "point to two pieces that you notice together"
+    }
+   ],
+   "safety": "small pieces: choking risk under 3 or if child mouths things | glue: washable, child-safe, not for eating | boxes: no staples | wash hands after newspaper | cloth: never around a neck, put scraps away after"
+  },
+  {
+   "id": "who-is-in-front",
+   "can": "over",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "back": "a cat",
+      "front": "a box"
+     },
+     {
+      "back": "the sun",
+      "front": "a cloud"
+     },
+     {
+      "back": "a fish",
+      "front": "some seaweed"
+     },
+     {
+      "back": "a car",
+      "front": "a hill"
+     }
+    ]
+   },
+   "materials": "paper scraps, torn by you or child: one for {back}, a bigger one for {front} | a sheet of paper",
+   "setup": "no glue | rough shapes are fine, say what each one is",
+   "ask": "say: this is {back}, and this is {front}. can you make it look as if {back} is hiding behind {front}? a bit of it should still show | then ask: which one is on top? | answer: {front} lies on top and covers part of the other | ask: now can you swap them?",
+   "watch": [
+    {
+     "see": "puts the front piece on top and lets some of the other show",
+     "means": "may see that covering looks like being behind",
+     "next": "ask: can a third one hide too?"
+    },
+    {
+     "see": "covers it completely",
+     "means": "hidden is right too; now nobody can see who it is",
+     "next": "ask: can it peep out?"
+    },
+    {
+     "see": "puts them side by side",
+     "means": "may be thinking of next to",
+     "next": "do it with real things: hide a spoon partly behind a cup"
+    },
+    {
+     "see": "puts the hiding one on top",
+     "means": "may be mixing up in front and behind",
+     "next": "ask: which one can you see all of?"
+    }
+   ],
+   "safety": "small pieces: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "tear-it-slowly",
+   "can": "tear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "paper": [
+      "old newspaper",
+      "thin plain paper",
+      "pages from an old magazine, staples taken out"
+     ]
+    },
+    "rows": [
+     {
+      "form": "a long strip",
+      "help": "pinch with both hands close together, one hand comes toward you, one goes away"
+     },
+     {
+      "form": "a round shape like a cloud",
+      "help": "pinch with both hands close together, one hand comes toward you, one goes away; turn the paper a little after each tear"
+     },
+     {
+      "form": "a shape with a hole in the middle",
+      "help": "fold the paper, tear a small bite out of the fold, open it"
+     }
+    ]
+   },
+   "materials": "{paper}",
+   "setup": "sit side by side with a piece each | tear some of your own, without saying how",
+   "ask": "say: no scissors today. can you tear {form}? | wait | if stuck, show it slowly: {help}",
+   "watch": [
+    {
+     "see": "pinches close and tears a little at a time",
+     "means": "may be steering the tear",
+     "next": "ask for a wiggly edge"
+    },
+    {
+     "see": "pulls the paper from both ends",
+     "means": "may not have found the twist yet",
+     "next": "start a small tear at the edge for them"
+    },
+    {
+     "see": "the tear runs off another way",
+     "means": "paper often tears more easily in one direction",
+     "next": "turn the paper a quarter turn and try again"
+    },
+    {
+     "see": "tears it all into bits",
+     "means": "tearing feels good",
+     "next": "keep the bits in a box for a collage"
+    }
+   ],
+   "safety": "small pieces: choking risk under 3 or if child mouths things | wash hands after newspaper or magazine ink"
+  },
+  {
+   "id": "open-and-close",
+   "can": "cut",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "stuff": "a long, thin snake of playdough",
+      "job": "snip the snake into pieces",
+      "harder": "a strip of thin card"
+     },
+     {
+      "stuff": "strips of thin card two fingers wide",
+      "job": "cut right across the strip",
+      "harder": "a sheet with one thick line to follow"
+     },
+     {
+      "stuff": "half a sheet of thick paper with one thick straight line drawn on it",
+      "job": "cut along the road, all the way to the end",
+      "harder": "a road with one slow bend"
+     },
+     {
+      "stuff": "half a sheet of thick paper with one thick line that bends slowly",
+      "job": "cut along the road; turn the paper when the road turns",
+      "harder": "a big round shape"
+     }
+    ]
+   },
+   "materials": "{stuff} | child-safe scissors that fit child's hand",
+   "setup": "sit at a table | thumb in one hole, one or two fingers in the other, thumb on top | the other hand holds what is being cut, fingers away from the blades",
+   "ask": "say: {job} | wait, let child find the open and close | do it beside them with your own if that helps",
+   "watch": [
+    {
+     "see": "opens, closes and moves the other hand along",
+     "means": "both hands may be working together",
+     "next": "next time try {harder}"
+    },
+    {
+     "see": "it folds between the blades and does not cut",
+     "means": "it may be too thin or floppy, or the scissors tipped over",
+     "next": "hold it tight for them, keep the blades upright, or use stiffer stuff"
+    },
+    {
+     "see": "uses two hands on the scissors",
+     "means": "may not have the strength yet",
+     "next": "let them, while you hold what is being cut by its far end; or tear instead"
+    },
+    {
+     "see": "scissors work badly in the left hand",
+     "means": "right-handed scissors often do",
+     "next": "use left-handed scissors; do not change the hand"
+    },
+    {
+     "see": "snips hair, clothes or something else",
+     "means": "trying out what scissors do",
+     "next": "calmly: scissors are for this; put them away if it goes on"
+    }
+   ],
+   "safety": "scissors: child-safe, blunt tips, sit down, you beside, put away after | left-handed child: left-handed scissors | playdough: shop-bought or cooked, no raw flour dough, not for eating, check for wheat allergy, keep from pets (salt) | small pieces: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "will-it-stay",
+   "can": "stick",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "stuff": "thin paper",
+      "note": "the one with more glue may wrinkle"
+     },
+     {
+      "stuff": "cloth",
+      "note": "cloth soaks up glue, so it needs more than paper does"
+     },
+     {
+      "stuff": "thin card from a food box",
+      "note": "card springs back, so put a book on both while they dry, with a sheet of baking paper between"
+     }
+    ]
+   },
+   "materials": "3 pieces of {stuff}, one of them spare, about as big as child's hand | washable glue | a piece of cardboard",
+   "setup": "glue one piece with a dab in the middle only; the other with glue all over, out to the edges | press both and count to twenty",
+   "ask": "ask: which one will be stuck better when it is dry? | leave it until next day | then child tries to lift the edges with one finger | ask: what is different? | what usually happens: the dab holds the middle and the edges lift; the other lies flat | {note}",
+   "watch": [
+    {
+     "see": "says the edges had no glue",
+     "means": "may link where the glue is with what holds",
+     "next": "ask: where would you put glue on a long strip?"
+    },
+    {
+     "see": "says more glue is always better",
+     "means": "often true for thick stuff; it also makes thin paper wet and wrinkly",
+     "next": "try a thin sheet with a big puddle and look next day"
+    },
+    {
+     "see": "wants to lift it before it is dry",
+     "means": "waiting is hard",
+     "next": "glue the spare piece, lift one corner now, and compare tomorrow"
+    },
+    {
+     "see": "likes the lifting edges",
+     "means": "loose edges can be a good idea",
+     "next": "use them: wings, leaves, doors"
+    }
+   ],
+   "safety": "glue: washable, child-safe, not for eating | wash hands after | small pieces: choking risk under 3 or if child mouths things"
+  }
+ ],
+ "left_out": {
+  "any score for the collage": "there is no correct one",
+  "cutting neatly on a line as proof of art": "cutting is a hand skill, apart from art",
+  "faces from loose parts": "covered by making-faces",
+  "stiff or curved shapes to copy": "copying is not the point",
+  "what a collage is, as a question": "child shows it by making one"
+ }
+}

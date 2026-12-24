@@ -1,0 +1,295 @@
+{
+ "topic": "weaving-and-threading-basics",
+ "understand": {
+  "weave": "weaving: a strip goes over one, under the next, over, under",
+  "turn": "the next strip starts the other way, so what was over is now under",
+  "thread": "threading: a lace goes through a hole and is pulled along",
+  "side": "after each hole the lace is on the other side"
+ },
+ "can": {
+  "over": {
+   "claim": "produce",
+   "does": "takes a strip over and under all the way across"
+  },
+  "next": {
+   "claim": "produce",
+   "does": "starts the second strip the other way from the first"
+  },
+  "holes": {
+   "claim": "produce",
+   "does": "brings a lace through holes and knows which side it is on"
+  },
+  "last": {
+   "claim": "explain",
+   "does": "works out which threaded thing can come off first"
+  },
+  "free": {
+   "claim": "produce",
+   "does": "weaves in a way of their own"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "over-the-bridge",
+   "can": "over",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "strip": [
+      "a strip of colored paper, two fingers wide",
+      "a strip cut from a cereal box, two fingers wide"
+     ],
+     "talk": [
+      "over, under",
+      "over the bridge, through the tunnel"
+     ]
+    }
+   },
+   "materials": "a sheet of thick paper | {strip}, longer than the sheet is wide | scissors for the adult",
+   "setup": "adult folds the sheet in half, cuts 5 slits in from the fold, two fingers apart, stops two fingers before the edge, and opens it | tape its corners to the table | adult weaves one strip first, saying: {talk}",
+   "ask": "say: now yours. where does it go first? | child pushes the strip along, both say: {talk} | ask at each step: was it over or under just now? so what comes next?",
+   "watch": [
+    {
+     "see": "takes turns over and under to the end",
+     "means": "may have the rule in the hand",
+     "next": "say nothing on the next one, only watch"
+    },
+    {
+     "see": "goes over two in a row",
+     "means": "easy to do when the slit lies flat",
+     "next": "lift the paper there so child can see the gap; pull back one step"
+    },
+    {
+     "see": "goes over everything",
+     "means": "may be putting the strip on top, as in gluing",
+     "next": "ask: pull it a little: is anything holding it in? then lift every second one for child"
+    },
+    {
+     "see": "pushes and the strip bends",
+     "means": "a soft strip is hard to push",
+     "next": "use the box card, or fold the end over to make it stiff"
+    }
+   ],
+   "safety": "scissors: blunt, sitting down; adult does the hard cutting | small pieces: choking risk under 3 or if child mouths things | card edges can scratch"
+  },
+  {
+   "id": "start-the-other-way",
+   "can": "next",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "start": "the same way as the first one",
+      "see": "the strips lie over and under in the same places, so you get stripes",
+      "third": "the same way again"
+     },
+     {
+      "start": "the other way from the first one",
+      "see": "the places take turns, so you get a checkerboard",
+      "third": "the way the first one started"
+     }
+    ]
+   },
+   "materials": "the slit sheet from the first weaving card, or a new one | 3 strips in another color than the sheet",
+   "setup": "adult weaves the first strip and pushes it up",
+   "ask": "ask: did the first strip start over or under? | say: start this one {start} | child weaves it, adult helps lift | ask: what do you see when you look at both? | answer: {see} | then: how should the third one start to go on with that? | answer: {third} | child who wants another look can choose it",
+   "watch": [
+    {
+     "see": "starts it as asked and sees what comes of it",
+     "means": "may be linking the start to the pattern",
+     "next": "ask: what if we did it the other way?"
+    },
+    {
+     "see": "weaves well, but starts the wrong way",
+     "means": "two rules at once: the start, and taking turns",
+     "next": "put a finger on the first start, say it aloud, then begin"
+    },
+    {
+     "see": "begins right, loses the turns halfway",
+     "means": "needs the words",
+     "next": "say over, under together, slowly"
+    },
+    {
+     "see": "sees no difference",
+     "means": "strips may be far apart or close in color",
+     "next": "push them close together and look from a step away"
+    }
+   ],
+   "safety": "scissors: blunt, sitting down; adult does the hard cutting | small pieces: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "where-is-the-lace-now",
+   "can": "holes",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "shape": [
+      "a boot",
+      "a big leaf",
+      "a plain circle"
+     ]
+    },
+    "rows": [
+     {
+      "path": "down through one hole and up through the next",
+      "see": "the lace shows, hides and shows again, like a dotted line"
+     },
+     {
+      "path": "always up from below, and over the edge to the next",
+      "see": "the lace wraps around the edge"
+     }
+    ]
+   },
+   "materials": "a cereal box | a shoelace about as long as your child's arm | a hole punch or a pointed tool for the adult",
+   "setup": "adult cuts {shape} from the box, as big as a hand, and makes 8 holes near the edge, a thumb apart, wide enough for the lace | knot the lace at one end",
+   "ask": "show two stitches: {path} | say: now you | stop now and then and ask: which side is the end of your lace on, front or back? how do you get to the next hole? | what you get: {see}",
+   "watch": [
+    {
+     "see": "turns the card over to find the lace",
+     "means": "may know that it goes through and out behind",
+     "next": "ask before turning: where will it come out?"
+    },
+    {
+     "see": "goes a different path from yours",
+     "means": "a true stitch too",
+     "next": "ask: what does yours look like from the back?"
+    },
+    {
+     "see": "pulls the lace right out again",
+     "means": "the pulling is strong",
+     "next": "check the knot; say: pull until it stops"
+    },
+    {
+     "see": "cannot get the end through",
+     "means": "end may be frayed, or the hole too small",
+     "next": "wrap the end in tape; make the holes wider"
+    }
+   ],
+   "safety": "lace or string: never round a neck; adult stays, and puts it away after | adult makes the holes and cuts | card edges can scratch"
+  },
+  {
+   "id": "last-one-on",
+   "can": "last",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "from": [
+      "the end that is free",
+      "the end with the tied-on ring"
+     ]
+    },
+    "rows": [
+     {
+      "mark": "a dot, a line and a cross"
+     },
+     {
+      "mark": "red, blue and yellow"
+     },
+     {
+      "mark": "an eye, a mouth and an ear"
+     }
+    ]
+   },
+   "materials": "4 wide rings cut from cardboard tubes: three with a different mark on each, {mark}, and one plain | a shoelace about as long as your child's arm",
+   "setup": "adult ties the plain ring to one end, so nothing slips off there",
+   "ask": "child threads the three marked rings, one after another, and says each mark | ask: I want to take one off without untying anything. which one can come off first? point first, then try | then: look from {from}: which marked ring is nearest to it? | answer: the last one on comes off first; it is nearest to the free end. the first one on is nearest to the tied-on ring",
+   "watch": [
+    {
+     "see": "points to the last one before trying",
+     "means": "may see the order in the row",
+     "next": "ask: and which comes off after that?"
+    },
+    {
+     "see": "points to the first one",
+     "means": "first on, first off fits a line of people",
+     "next": "try it: what is in the way?"
+    },
+    {
+     "see": "points to a favorite",
+     "means": "wishing, not working out",
+     "next": "say: let us see what has to move so that one can come off"
+    },
+    {
+     "see": "has trouble threading",
+     "means": "two hands, two jobs",
+     "next": "hold the lace stiff for child, or lay the ring flat and poke down through it"
+    }
+   ],
+   "safety": "lace or string: never round a neck; adult stays, and puts it away after | rings: wide pieces of tube only, no beads or pasta: choking risk under 3 or if child mouths things | adult cuts"
+  },
+  {
+   "id": "weave-anything",
+   "can": "free",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "frame": [
+      "a plastic basket with holes",
+      "a cooling rack",
+      "the bars of a chair back"
+     ],
+     "stuff": [
+      "strips of old cloth",
+      "strips of paper",
+      "strips cut from a clean plastic carton"
+     ]
+    }
+   },
+   "materials": "{frame} | {stuff}, each about as long as your child's arm",
+   "setup": "frame steady, at child's height",
+   "ask": "say: what could you do with these and this? | wait | if stuck, put one in and out yourself | it need not be over, under; any way is fine | child says when it is full",
+   "watch": [
+    {
+     "see": "goes in and out in turns",
+     "means": "is using the weaving rule",
+     "next": "ask: what does it look like from behind?"
+    },
+    {
+     "see": "ties, stuffs or hangs the strips",
+     "means": "another way to fill a frame",
+     "next": "say what you see"
+    },
+    {
+     "see": "pulls them out and begins again",
+     "means": "undoing is part of it",
+     "next": "let it run; no need to keep it"
+    },
+    {
+     "see": "gets cross because it slips out",
+     "means": "smooth strips slide",
+     "next": "use cloth, or tuck the end back in"
+    }
+   ],
+   "safety": "strips: never round a neck; adult stays, and puts them away after | adult cuts; carton edges can scratch | frame where nobody walks into it | chair: steady against a table, adult holds it; no climbing"
+  }
+ ],
+ "left_out": {
+  "red, blue, red, blue on a lace": "covered by the pattern topics",
+  "beads and dry pasta": "choking risk; wide rings do the same job",
+  "necklace to wear": "string round a neck is a strangling risk",
+  "cardboard loom with yarn": "long and fiddly; named in the lesson for later",
+  "how fast or how neat": "tests the hands, not the idea"
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "title": "Telling time to the half hour",
+ "intro": "Your child is learning that at half past, the long hand has gone halfway around to the 6 and the short hand is halfway to the next number. Half past four and 4:30 are the same time.",
+ "errors": {
+  "takes-the-next-hour": {
+   "means": "Your child may be reading the number the short hand is heading for.",
+   "next": "Start at the o'clock, move both hands slowly, stop halfway and ask which number the short hand left."
+  },
+  "takes-the-hour-before": {
+   "means": "Your child may be going one number too far back, or misreading the numbers.",
+   "next": "Touch the two numbers on either side of the short hand and say which one it left last."
+  },
+  "reads-the-long-hand": {
+   "means": "Your child may be reading the number at the long hand.",
+   "next": "Cover the long hand and read the short one first."
+  },
+  "says-the-whole-hour": {
+   "means": "Your child may be reading the short hand only.",
+   "next": "Ask, \"Where is the long hand, at the top or at the bottom?\""
+  }
+ },
+ "tasks": {
+  "fold-the-clock": {
+   "title": "Fold the clock",
+   "materials": "A paper circle with 1 to 12 written around the edge.",
+   "setup": "Your child folds the circle in half along a line from 12 to 6, then opens it flat. Start with {pointer} pointing at 12.",
+   "say": "\"Move around the way a clock hand goes. Stop at the bottom.\" Ask, \"How much of the trip is done?\" Then, \"It was {h} o'clock at the start. What time now?\" The answer is half the trip, and half past {h}.",
+   "watch": [
+    {
+     "see": "Says \"half\" and \"half past {h}.\"",
+     "means": "Your child may be linking the 6 with halfway around.",
+     "next": "Ask what is left before the next o'clock. It is the other half."
+    },
+    {
+     "see": "Says \"thirty\" or \"half an hour.\"",
+     "means": "That is right, since it is the same amount in minutes.",
+     "next": "Ask for the time in words: half past {h}."
+    },
+    {
+     "see": "Says \"six\" or \"6 o'clock.\"",
+     "means": "Your child may be reading the number at the hand.",
+     "next": "Fold the circle again and look at the half already done."
+    },
+    {
+     "see": "Goes around the other way.",
+     "means": "Your child may not know yet which way clock hands go.",
+     "next": "Trace 1, 2, 3 in order together."
+    },
+    {
+     "see": "Knows it is half but not the words \"half past.\"",
+     "means": "The idea may be there, with the words still new.",
+     "next": "Say, \"Half of the trip past {h}. Half past {h}.\""
+    }
+   ],
+   "safety": "You do the cutting, and keep the scissors out of reach."
+  },
+  "set-half-past": {
+   "title": "Set the hands",
+   "materials": "A paper plate or paper circle with 1 to 12, and a clearly long hand and a clearly short hand cut from paper.",
+   "setup": "Set the clock to {h} o'clock, with the short hand on {h} and the long hand on 12.",
+   "say": "\"Change it to half past {h}.\" Then, \"Tell me where each hand went.\" The long hand goes to 6 and the short hand goes halfway between {h} and {k}. Roughly halfway is right.",
+   "watch": [
+    {
+     "see": "Puts the long hand on 6 and the short hand between {h} and {k}.",
+     "means": "Your child may know that both hands move.",
+     "next": "Ask for {k} o'clock next and ask what moves now."
+    },
+    {
+     "see": "Puts the long hand on 6 and leaves the short hand on {h}.",
+     "means": "Your child may think the short hand waits for the next hour.",
+     "next": "Look at a real clock at half past and find the short hand."
+    },
+    {
+     "see": "Puts the short hand on 6.",
+     "means": "Your child may have the two hands swapped.",
+     "next": "Lay the hands side by side. The short one names the hour."
+    },
+    {
+     "see": "Puts the short hand on the other side of {h}.",
+     "means": "Your child may know it goes between two numbers and not which two.",
+     "next": "Ask, \"Which number is coming after {h}?\""
+    }
+   ]
+  },
+  "three-clocks": {
+   "title": "Three clocks in order",
+   "materials": "Three clocks drawn on paper, each with 1 to 12.",
+   "setup": "Draw the hands. On one, the short hand is on {h} and the long hand on 12. On another, the short hand is halfway between {h} and {k} and the long hand is on 6. On the last, the short hand is on {k} and the long hand on 12. Put them down mixed up.",
+   "say": "\"Put them in order of time, {start}.\" Then, \"What time does each one show? Why does this one go in the middle?\" From earliest to latest they are {h} o'clock, half past {h}, {k} o'clock.",
+   "watch": [
+    {
+     "see": "Puts half past in the middle and tells why.",
+     "means": "Your child may see half past as on the way from one hour to the next.",
+     "next": "Ask what a clock a little before {k} o'clock would look like."
+    },
+    {
+     "see": "Gets the order right and calls the middle one half past {k}.",
+     "means": "Your child may be reading the number that is coming.",
+     "next": "Point to the hour the hand has left, then the one it is coming to."
+    },
+    {
+     "see": "Puts the clock with the long hand on 6 last.",
+     "means": "Your child may be ordering by the long hand.",
+     "next": "Cover the long hands and order by the short ones."
+    },
+    {
+     "see": "Orders them the opposite way from what you asked.",
+     "means": "Your child may have the order and have missed which end to start from.",
+     "next": "Ask which one happens first in the day."
+    }
+   ]
+  },
+  "which-card": {
+   "title": "Clock and card",
+   "materials": "A paper plate or paper circle with 1 to 12, a clearly long hand and a clearly short hand cut from paper, and three paper cards.",
+   "setup": "Set the clock to half past {h}, with the long hand on 6 and the short hand halfway between {h} and {k}. Write {h}:30, {k}:30 and {h}:06 on the cards and mix them up.",
+   "say": "\"Which card shows the same time? How do you know?\" Then, \"What does the 30 tell us?\" The answer is {h}:30, which means 30 minutes past {h}.",
+   "watch": [
+    {
+     "see": "Picks {h}:30 and explains the hour or the 30.",
+     "means": "Your child may be reading both hands, each with its own job.",
+     "next": "Let your child write a card while you set the clock to match."
+    },
+    {
+     "see": "Picks {k}:30.",
+     "means": "Your child may be taking the hour that is coming.",
+     "next": "Move both hands back to {h} o'clock, then forward again."
+    },
+    {
+     "see": "Picks {h}:06.",
+     "means": "Your child may be reading the 6 as six minutes.",
+     "next": "Count around by fives from 12: 5, 10, 15, 20, 25, 30."
+    },
+    {
+     "see": "Picks by the number {h} only.",
+     "means": "Two cards share that number, so your child needs to look further.",
+     "next": "Ask what is different on the two cards that start with {h}."
+    }
+   ]
+  },
+  "catch-half-past": {
+   "title": "Catch half past",
+   "materials": "You need {clock}.",
+   "setup": "Start about ten minutes before a half past, while your child is {during}. The clock should be in view from where your child sits.",
+   "say": "\"It will soon be half past. Look now and then. Tell me when.\" Then, \"How did you know?\" On a clock with hands, the long hand is on 6. On a clock with digits, the time ends in 30.",
+   "watch": [
+    {
+     "see": "Calls it at or near half past and points to the 6 or the 30.",
+     "means": "Your child may know the sign to look for.",
+     "next": "Watch for the next o'clock."
+    },
+    {
+     "see": "Calls it as soon as you ask, or again and again.",
+     "means": "Your child may be eager, and ten minutes is a long wait.",
+     "next": "Ask what the clock shows now and what it has to show."
+    },
+    {
+     "see": "Waits for 12, or for two zeros.",
+     "means": "Your child may be looking for o'clock.",
+     "next": "Say both: long hand at the top, or :00, is o'clock. Long hand at the bottom, or :30, is half past."
+    },
+    {
+     "see": "Forgets.",
+     "means": "Play may matter more just then. This says nothing about clocks.",
+     "next": "Look together when it is half past."
+    }
+   ],
+   "safety": "No climbing to reach a clock. Stay away from a hot stove."
+  },
+  "read-half-past": {
+   "title": "Read the half past",
+   "about": "This checks whether your child can read a half past time from a clock with two hands."
+  }
+ }
+}

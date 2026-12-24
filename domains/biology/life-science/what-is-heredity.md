@@ -25,42 +25,50 @@ status: validated
 # What Is Heredity?
 
 ## Core Idea
-Heredity is the passing of traits from parents to offspring through genetic information. Every organism inherits DNA from its parent(s), and that DNA contains instructions that influence characteristics like eye color, hair texture, height, and blood type. This is why children resemble their parents but are not identical to them — they receive a mix of genetic instructions from both parents. Heredity explains both the similarities within families and the variation between individuals. Understanding heredity is the foundation of genetics, the science of inheritance.
+Heredity is the passing of traits from parents to offspring through genetic information. Every living thing gets DNA from its parent or parents. DNA holds instructions that help to shape features such as fur color, leaf shape or size. With two parents, the young get about half of their DNA from each, so kittens of one litter have much in common and still differ. Heredity explains both: what is alike and what differs. Understanding heredity is the foundation of genetics, the science of inheritance.
 
 ## How It's Best Learned
-Start with what students can observe: family resemblances. Have students survey traits in the class (attached vs. free earlobes, tongue rolling, widow's peak) and notice that these traits vary. Then introduce the idea that traits are passed down through DNA — a molecule inside every cell. Connect to cell division: when a cell divides, it copies its DNA, so every new cell gets the instructions. Use simple pedigree charts (family trees showing traits) to trace how a trait appears in multiple generations.
+Never compare people or ask who looks like whom.
+
+1. Zoom in with drawings, one inside the other: a cat, its ear, one cell, the nucleus, a chromosome (a long packed thread of DNA), one gene (a stretch of it).
+2. Ask what has DNA. A banana, a mushroom, a leaf, a bee and yeast do. Salt, water, a stone and a robot do not. Blood is only one of many places.
+3. Try halves. A cat has 38 chromosomes, 19 from each parent. Draw a strip for each parent in its own color and give the kitten half of each. Then give a second kitten another half.
+4. Write twelve letters from A, T, G and C. Copy the copy four times and compare the first with the last. Slips are handed on.
+5. Ask what DNA does not do. Grow two cuttings of one plant, one in the sun and one in the shade. A parrot's words are not in its chick.
+
+If you are stuck, think of DNA as a cookbook and a gene as one recipe. Each kind of cell cooks other pages.
 
 ## Common Misconceptions
-- Thinking offspring are exact copies of one parent — in sexual reproduction, each offspring inherits a unique combination of genes from both parents.
+- Thinking offspring are exact copies of one parent — with two parents, nearly every young one gets its own mix of DNA from both. Only identical twins share one.
 - Believing that only physical traits are inherited — behaviors, disease susceptibility, and other characteristics also have genetic components.
-- Confusing inherited traits with learned behaviors — you inherit your eye color, but you learn to ride a bike; heredity only passes genetic information.
+- Confusing inherited traits with learned behaviors — a kitten inherits the color of its eyes, but it learns to open a door. Learned things are not in the DNA.
 
 ## Questions
 
 ```yaml
-- question: "Why do children resemble their parents but are not identical to them?"
+- question: "Why are kittens of one litter alike in some ways and different in others?"
   type: multiple-choice
-  options: ["Because children eat different food than their parents", "Because children receive a mix of DNA from both parents, creating a unique combination", "Because children's traits are determined by the environment, not genes", "Because DNA changes completely every generation"]
+  options: ["Because they eat different food", "Because each gets another mix of its parents' DNA", "Because the place they live in decides it all", "Because DNA is made new for every kitten"]
   answer: 1
-  explanation: "In sexual reproduction, each child receives half of their DNA from their mother and half from their father. The specific combination of genes each child gets is unique (except in identical twins), which is why siblings share family resemblances but look different from each other. The mixing of parental DNA creates variation."
+  explanation: "Each kitten gets half of its DNA from its mother and half from its father, but not the same half as the others. So they share a lot and still differ; only identical twins get the same mix."
 
 - question: "Learned behaviors like speaking a language are passed from parents to children through DNA."
   type: true-false
   answer: false
-  explanation: "DNA passes on inherited traits like eye color, blood type, and hair texture — not learned behaviors. A child born to English-speaking parents but raised by Spanish-speaking parents will speak Spanish. Language is learned from the environment, not inherited through genes. However, the capacity for language (the ability of the brain to learn language) is inherited."
+  explanation: "DNA passes on inherited traits, such as the length of a cat's fur or the shape of a leaf. It does not pass on what was learned. A parrot that knows forty words does not pass them on; its chick must learn its own. Language is learned from the environment, not inherited through genes. However, the capacity for language (the ability of the brain to learn language) is inherited."
 
-- question: "What is DNA, and what role does it play in heredity?"
+- question: "What is DNA, and what does it do when animals or plants have young?"
   type: short-answer
-  answer: "DNA is a molecule found in the nucleus of every cell that contains the genetic instructions for building and running the organism. In heredity, DNA is passed from parents to offspring, carrying the instructions that determine the offspring's traits. Each parent contributes DNA, and the combination of instructions creates a unique individual."
-  explanation: "DNA is the physical basis of heredity — it is the molecule that stores genetic information and gets copied and passed on during reproduction. Understanding that traits are carried by a physical molecule (not by blood, spirit, or abstract 'inheritance') is a key conceptual shift in learning biology."
+  answer: "DNA is a very long, thin thread in nearly every cell. It holds instructions for building and running the living thing. Parents hand it on, and with two parents each gives about half."
+  explanation: "A gene is a stretch of DNA with one instruction. Each cell copies its DNA before it divides. DNA is a real thing that scientists can look at and read. What an animal has learned is not in it."
 ```
 
 ## Explainer
 
-Have you ever been told you have your mother's eyes or your father's smile? These observations reflect heredity — the biological process by which traits are passed from parents to their children. Heredity is not magic or mystery; it is chemistry. The instructions for your traits are stored in a molecule called DNA, which exists inside the nucleus of almost every cell in your body.
+A cat has kittens, never puppies, and a bean grows into a bean plant. The reason is heredity: parents hand on instructions to their young. The instructions are stored in a molecule called DNA. In animals and plants most of it is in the nucleus of nearly every cell. Fruits, mushrooms, yeast and bacteria have DNA too.
 
-DNA is like an instruction manual written in a chemical code. The instructions are organized into sections called genes, and each gene influences one or more traits. You have genes that influence your eye color, your hair type, your height, your blood type, and thousands of other characteristics. In sexual reproduction — the type of reproduction that involves two parents — each parent contributes half of their DNA to the offspring. You received about half your genes from your mother (through the egg cell) and half from your father (through the sperm cell). The specific combination you received is unique, which is why you resemble your parents but are not identical to either one.
+DNA is like an instruction manual written in a chemical code. The instructions are organized into sections called genes, and each gene influences one or more traits. Genes are stretches of the DNA thread, and the threads are packed as chromosomes. A cat has genes that help to shape its fur, its ears, its size and thousands of other features. With two parents, each gives half: a cat has 38 chromosomes, 19 from the egg cell and 19 from the sperm cell. Nearly all cells of the cat carry the same DNA, but an eye cell uses other parts of it than a muscle cell.
 
-This also explains why siblings look similar to each other but not identical (unless they are identical twins). Each sibling receives a different random combination of genes from the same two parents. One sibling might get the gene variant for brown eyes from the mother and the gene variant for tall height from the father, while another sibling might get different variants of those same genes. The shuffling of genetic material during reproduction creates variation — differences among individuals — which is crucial for the survival of species.
+Each kitten of a litter gets another half from each parent, by chance. So one may be striped and long-haired and another black and short-haired. When the young differ, it is likelier that some of them cope if their place changes.
 
-It is important to distinguish inherited traits from learned traits. Your eye color, blood type, and natural hair color are inherited — they were determined by your DNA before you were born. But the language you speak, the sports you play, and the skills you develop are learned from your environment. Heredity gives you the raw material (your DNA), and your environment shapes how that material is expressed. A sunflower seed contains the DNA to grow into a sunflower, but whether it grows tall or short depends partly on the soil, water, and sunlight it receives. Nature and nurture both matter — heredity is the "nature" side of the equation.
+It is important to distinguish inherited traits from learned traits. The length of a cat's fur, a pea's flower color and a person's blood type are inherited — they are set by DNA from the start. But the language you speak, the sports you play, and the skills you develop are learned from your environment. DNA gives the instructions, and the place decides what becomes of them. A sunflower seed contains the DNA to grow into a sunflower, but whether it grows tall or short depends partly on the soil, water, and sunlight it receives. Both matter.

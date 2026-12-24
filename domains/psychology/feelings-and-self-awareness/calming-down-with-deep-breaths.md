@@ -26,55 +26,86 @@ status: draft
 # Calming Down with Deep Breaths
 
 ## Core Idea
-Taking slow, deep breaths is one of the best ways to help your body calm down when feelings get big. When you breathe in slowly through your nose and out through your mouth, it tells your body that you are safe and helps your heart slow down and your muscles relax.
+Slow, easy breaths, long on the way out, can help a body slow down. The feeling may still be there, and that is ok. An adult offers it and breathes too. It is one choice among several, such as a cuddle, water or a quiet place.
 
 ## How It's Best Learned
-Practice belly breathing by having children place a stuffed animal on their tummy and watching it rise and fall. Teach 'smell the flower, blow out the candle' breathing. Use breathing exercises during transitions or after active play so children get comfortable with the technique before they need it during big feelings.
+Practice when calm. Take three or four breaths, then a rest, and stop if dizzy. Never hold the breath. Have nothing small enough to breathe in near the mouth. If your child has asthma or another breathing illness, do what the doctor advised.
+
+1. Start with something to see: a light soft toy rides up and down on the tummy.
+2. Smell the flower and blow out the candle, both pretend, or hiss like a snake, long and quiet. Say slow or soft rather than deep, because young children often take a big gulp and lift their shoulders.
+3. Let your child teach a toy that huffs too fast. For the wrong way, you do it through the toy, once or twice only.
+4. Let your child see you do it in a long line.
+5. In a real upset, make it safe, sit near and breathe slowly yourself. Say once, you can breathe with me, or not.
+
+Never make it an order. Never make it a condition for a hug, a turn or going back to play. Crying may go on. If your child is stuck or cross about it, leave it and offer a cuddle, water, a quiet place or company.
+
+**Two dangers need more than comfort.** If your child was crying hard or had a fright just before, use the first list. If your child wheezes or struggles for air, crying or not, use the second. If you are not sure, call 911 or your emergency number.
+
+**Cries hard or gets a fright, then holds their breath, turns blue or passes out:**
+- Lay your child down, flat or on their side, away from hard and sharp things. Do not hold your child upright.
+- Take out any food or objects you can see in the mouth, and put nothing in. Do not shake your child.
+- Call 911 or your emergency number if your child is not breathing again after 1 minute, if jerking lasts more than 1 minute, or if anything makes you unsure.
+- Afterward, give a hug and no blame. The first time it happens, call your child's doctor now.
+
+**Wheezes or struggles for air, or has lips that look blue or gray with no crying fit just before:** your child is ill, not upset. Call 911 or your emergency number now for any of these:
+- struggling for each breath
+- a very tight wheeze
+- barely able to speak or cry
+- blue or gray lips or face
+- hard to wake, passed out or stopped breathing
+- may have choked on something
+- it began suddenly after a sting, a medicine or a food
+
+Go to the emergency room now if the wheeze is loud, the ribs pull in with each breath, or it gets worse. For any other wheeze, call your child's doctor now. Use the medicine plan if your child has one.
+
+In a trial of 342 children, about 7 years old on average and calm at the time, a one-minute video of four slow breaths lowered heart rate. No trial with upset children of 2 to 6 was found. An undergraduate thesis with fifty children of 4 and 5 tried a short session that mixed deep breathing with other mindfulness exercises. It did not find a clear gain on a frustrating task.
 
 ## Common Misconceptions
-- Thinking deep breaths will make your feelings disappear instantly; breathing helps you calm your body, but the feeling might still be there — and that is OK.
-- Believing you have to take deep breaths perfectly for them to work; any slow breathing helps, even if it is not perfect.
-- Assuming deep breathing is only for when you are upset; breathing exercises can help anytime, even when you just want to feel peaceful.
+- Your child huffs hard and fast. This is usual. Say, so softly that nobody hears it.
+- Your child gulps air, lifts their shoulders and holds it. Drop the word deep and only do the long way out.
+- Your child says it did not work. That may be true, and the feeling can stay. Ask what else you could try.
+- Your child shouts, I do not want to breathe. It was heard as an order, so say, ok, I am here.
+- A quiet child seems calm. Calming down is different from hiding a feeling, so say, you can still be sad.
 
 ## Questions
 
 ```yaml
-- question: "When you take slow, deep breaths, what happens to your body?"
+- question: "When you take slow, soft breaths, what may happen in your body?"
   type: multiple-choice
-  options: ["Your heart slows down and your muscles relax", "Nothing happens", "You get more upset", "You cannot breathe anymore"]
+  options: ["It may slow down", "It turns blue", "You grow taller", "You stop hearing"]
   answer: 0
-  explanation: "Deep breaths tell your body that you are safe. Your heart slows down, your muscles relax, and your whole body feels calmer."
+  explanation: "Slow breaths may help the heart slow down a little. You may still feel sad or cross, and that is ok."
 
 - question: "Deep breathing will make your bad feeling disappear instantly."
   type: true-false
   answer: false
-  explanation: "This is not true. Deep breathing helps calm your body, but the feeling might still be there. And that is okay! The breathing helps, and the feeling will get smaller over time."
+  explanation: "Slow breaths may help the body settle. The feeling may stay for a while. That is ok, and someone can stay with you."
 
 - question: "What does 'smell the flower, blow out the candle' mean?"
   type: multiple-choice
-  options: ["You need flowers and candles nearby", "You breathe in slowly, then breathe out slowly", "You cannot do deep breathing without them", "It is not a real breathing exercise"]
+  options: ["You need flowers and candles nearby", "You breathe in slowly, then breathe out slowly", "You cannot do deep breathing without these two", "It is not a real breathing exercise"]
   answer: 1
-  explanation: "It is a fun way to remember how to breathe! You breathe in slowly through your nose (like smelling a flower) and out slowly through your mouth (like blowing out a candle)."
+  explanation: "It is a fun way to remember, and both are pretend. You breathe in slowly through your nose, as if you smell a flower, and out slowly through your mouth, as if you blow at a candle."
 
-- question: "You have to take deep breaths perfectly for them to work."
+- question: "You have to breathe in one perfect way."
   type: true-false
   answer: false
-  explanation: "This is not true. You do not have to do it perfectly! Any slow breathing helps your body calm down, even if it is not perfect."
+  explanation: "There is no perfect way. Slow and easy is enough. If it feels bad or makes you dizzy, stop."
 
 - question: "When could you use deep breathing?"
   type: short-answer
-  answer: "When I feel upset, when I feel scared, or even when I just want to feel peaceful and calm"
-  explanation: "Good answers show that you can use breathing anytime — not just when you are upset. You can breathe anytime you want to feel calm."
+  answer: "When I am upset, before something new, or at bedtime"
+  explanation: "Any time a child would like to. Also right: I do not want to, I like a cuddle better."
 ```
 
 ## Explainer
 
-**Deep breathing** is one of the best tools you have to help your body calm down. When you breathe in slowly through your nose and out slowly through your mouth, something magical happens inside your body. **Your heart slows down. Your muscles relax. Your body feels safe.** It is like telling your whole body, "Everything is okay. You are safe right now."
+**Slow breathing** is one thing that can help a body settle. Breathe in easily, then let the air out long and soft. Your heart may slow down a little, and your shoulders may drop. It is easier with someone who does it with you.
 
-One fun way to remember how to do deep breathing is to think **"smell the flower, blow out the candle."** You breathe in slowly through your nose like you are smelling a beautiful flower. Then you breathe out slowly through your mouth like you are gently blowing out a birthday candle. That is it! That is deep breathing, and it is so powerful.
+One way to remember is **smell the flower, blow out the candle.** Both are pretend. Breathe in through your nose as if you smell a flower. Breathe out softly through your mouth, so the pretend candle only flickers. Three or four times is enough.
 
-Here is something important: **deep breathing helps calm your body, but your feeling might still be there.** You might still feel angry or sad after you breathe deeply, and that is perfectly okay! The deep breathing does not make the feeling disappear like magic. What it does is help your body feel calmer and more ready to handle the big feeling. Your body becomes more peaceful, and that helps you think more clearly.
+Here is something important: **slow breaths may help your body settle, but the feeling may still be there.** You may still be angry or sad, and that is ok. You do not have to hide it. Someone can stay with you while it lasts.
 
-Another wonderful thing: **you do not have to breathe perfectly for it to work.** Some people breathe in for four counts and out for six. Some people just breathe slowly without counting. Some people even forget to count perfectly but their breathing still helps. Any slow, calm breathing helps your body. You do not need to be perfect. You just need to slow down and breathe.
+**There is no perfect way.** Some people count, some hum, and some hiss like a snake. Slow and easy is enough. Never hold your breath, and stop if you feel dizzy.
 
-And here is a special secret: **deep breathing is not just for when you are upset.** You can use breathing exercises anytime! When you wake up in the morning, when you want to feel peaceful, when you are sitting quietly, when you want to feel brave before trying something new. Breathing is always with you, and it always helps. The more you practice when you are calm, the easier it becomes when you need it.
+**You can play with slow breaths when nothing is wrong**, at bedtime, on a rug or in a long line. Trying it when you are calm makes it easier to remember later. Some days it helps and some days something else helps more. You can say no thanks.

@@ -1,0 +1,11 @@
+{
+ "id": "sunny-and-cloudy-days",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"The sun's light carries warmth, and shade blocks that light from reaching you\"",
+   "new": "    - \"Shade blocks the sunlight that brings warmth to you\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

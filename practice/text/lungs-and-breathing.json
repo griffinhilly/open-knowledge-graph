@@ -1,0 +1,163 @@
+{
+ "title": "What is in a breath",
+ "intro": "Your child is learning that air is a mix of gases. In the lungs some oxygen goes into the blood and carbon dioxide comes out, and most of the air goes back out.",
+ "errors": {
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Make three small cards together, one for each gas, with two facts on each."
+  },
+  "oxygen-is-most": {
+   "means": "Your child may think so because oxygen is the gas people talk about.",
+   "next": "Look at a hundred squares: 78 are nitrogen and 21 are oxygen."
+  },
+  "breath-out-is-all-waste": {
+   "means": "Your child may have learned oxygen in, carbon dioxide out, as if everything were swapped.",
+   "next": "Color a hundred squares for a breath out. Only 4 or 5 are carbon dioxide."
+  },
+  "mixes-waste-and-need": {
+   "means": "Your child may know both names and not yet which is which.",
+   "next": "Say, \"The body needs oxygen. Carbon dioxide is what is left over.\""
+  }
+ },
+ "tasks": {
+  "which-gas": {
+   "title": "Which gas",
+   "about": "Your child tells oxygen, carbon dioxide and nitrogen apart by what they do."
+  },
+  "hundred-squares": {
+   "title": "A hundred squares",
+   "materials": "Squared paper with two blocks of 10 by 10, and four colors.",
+   "setup": "One block is a breath in and one a breath out. Then {first}.",
+   "say": "\"How many squares of each gas are in a breath out?\" Then color. Breath in: 78 nitrogen, 21 oxygen, 1 other. Breath out: 78 nitrogen, 17 oxygen, 4 carbon dioxide, 1 other. \"What changed? Is it true that we breathe out only waste gas?\" About 4 squares change. The numbers are rounded, and water is left out.",
+   "watch": [
+    {
+     "see": "Says only a few squares change.",
+     "means": "Your child may be letting go of the idea that all the oxygen is used.",
+     "next": "Ask, \"So could two people share the air in a big room for a while? Why should we still open a window?\""
+    },
+    {
+     "see": "Guessed that a breath out is nearly all carbon dioxide.",
+     "means": "This is the most common idea, and many books sound like that.",
+     "next": "Look at the 17 squares of oxygen that are left."
+    },
+    {
+     "see": "The counts do not add up to 100.",
+     "means": "A counting slip.",
+     "next": "Count in rows of ten."
+    },
+    {
+     "see": "Asks where the carbon dioxide was in the first block.",
+     "means": "Sharp. It is there, far less than one square.",
+     "next": "Say, \"It hides in the one square of other gases.\""
+    }
+   ],
+   "values": {
+    "your child draws a guess for both in light pencil": "your child lightly draws a guess for both blocks",
+    "your child draws a guess for the breath out in light pencil; you color the breath in together": "you color the breath in together and your child lightly draws a guess for the breath out"
+   }
+  },
+  "what-is-the-fog": {
+   "title": "What is the fog",
+   "materials": "Two metal spoons of the same kind, a cup of cold water, and a dry cloth or paper towel.",
+   "setup": "Put one spoon in cold water for two minutes, then dry it well. Warm the other in your hands. Your child breathes softly on the back of {order}.",
+   "say": "\"On which spoon will the fog stay longer?\" After, \"Wipe it with a dry finger or look closely. What is it? Where did it come from?\" It is tiny drops of water. Breath is damp, and the water turns to drops on something cold. Carbon dioxide has no color, so you cannot see it.",
+   "watch": [
+    {
+     "see": "Says it is water from inside the body.",
+     "means": "Your child may see that breath carries water too.",
+     "next": "Ask, \"Where else have you seen this?\" A window in winter, a cold bottle."
+    },
+    {
+     "see": "Says it is carbon dioxide, or smoke.",
+     "means": "The breath out is known for that.",
+     "next": "Wipe it and ask, \"Is your finger damp?\""
+    },
+    {
+     "see": "No fog, or the same on both.",
+     "means": "The room is very warm and dry, or the spoons are too alike.",
+     "next": "Leave one spoon longer in cold water, dry it and breathe at once."
+    },
+    {
+     "see": "Says the cold spoon was still wet.",
+     "means": "A fair doubt.",
+     "next": "Dry it again, look, then breathe."
+    }
+   ],
+   "safety": "Take a few ordinary breaths only, and stop if dizzy. Each person has their own spoons; wash them after. Use cold water only and wipe up drops."
+  },
+  "mend-the-sentence": {
+   "title": "Mend the sentence",
+   "materials": "Paper and pencil.",
+   "setup": "Write this for your child: \"{sentence}.\"",
+   "say": "\"What is wrong or missing? Change as few words as you can to make it true. How do you know?\" One good answer: {good}.",
+   "watch": [
+    {
+     "see": "Changes it and gives a reason.",
+     "means": "Your child may be able to test a sentence against what they know.",
+     "next": "Ask your child to write one for you to mend."
+    },
+    {
+     "see": "Says it is just wrong.",
+     "means": "Your child sees it and needs words.",
+     "next": "Ask, \"Which word would you cross out?\""
+    },
+    {
+     "see": "Thinks it is true.",
+     "means": "It sounds like what people say.",
+     "next": "Look at the hundred squares or a page about lungs together."
+    },
+    {
+     "see": "Mends it in another way that is also true.",
+     "means": "It is as good as the one here.",
+     "next": "Say so."
+    }
+   ],
+   "values": {
+    "we breathe in air and use some of its oxygen; the air we breathe out has less oxygen and more carbon dioxide": "we breathe in air and use some of its oxygen, and the air we breathe out has less oxygen and more carbon dioxide",
+    "oxygen passes into the blood, and the heart pumps it to the whole body": "oxygen passes into the blood, and the heart pumps it to the whole body"
+   }
+  },
+  "oxygen-far-from-home": {
+   "title": "Oxygen in odd places",
+   "materials": "Nothing needed. A book or web page to check together.",
+   "setup": "Tell your child about {who}.",
+   "say": "\"Where does the oxygen come from? How does it get in? What would be a problem?\" One answer: {answer}. \"How could you check?\"",
+   "watch": [
+    {
+     "see": "Follows the oxygen from outside to the blood.",
+     "means": "Your child may be using the idea in a new place.",
+     "next": "Ask, \"Who else lives in an odd place for breathing?\""
+    },
+    {
+     "see": "Says a fish breathes water.",
+     "means": "Half right.",
+     "next": "Say, \"It takes oxygen out of the water. The water goes out again.\""
+    },
+    {
+     "see": "Says there is no air there.",
+     "means": "That may be so, or nearly.",
+     "next": "Ask, \"Then where could the oxygen come from?\""
+    },
+    {
+     "see": "Asks to try it.",
+     "means": "Your child is curious.",
+     "next": "Say, \"We only think about this one.\""
+    }
+   ],
+   "safety": "This is a thinking card: no breath holding, no water, and nothing over a face.",
+   "values": {
+    "from the air: it has lungs and comes up to breathe through the blowhole; it cannot take oxygen from water as a fish does": "from the air, since it has lungs and comes up to breathe through its blowhole, and cannot take oxygen from water as a fish does",
+    "from the water: oxygen is dissolved in it and passes through the gills into the blood; out of the water the gills stick together": "from the water, where dissolved oxygen passes through the gills into the blood, and out of water the gills stick together",
+    "from the air between bits of soil: oxygen passes through its damp skin; it has no lungs, and a dry skin does not work": "from air between bits of soil, through its damp skin, since it has no lungs and dry skin does not work",
+    "from a tank in the suit; there is no air to breathe in space, and the suit must also take away the carbon dioxide": "from a tank in the suit, since there is no air in space, and the suit must also take away the carbon dioxide",
+    "from the air, which is thinner up there: each breath brings less oxygen, so the climber breathes faster and goes slowly": "from the thinner air up there, where each breath brings less oxygen, so the climber breathes faster and goes slowly"
+   }
+  }
+ },
+ "lines": {
+  "which-gas": "Which gas is it? Tap one. Then tap the check mark.",
+  "which-gas.o": "This is oxygen, the gas our bodies need.",
+  "which-gas.c": "This is carbon dioxide, a waste gas for us and a tiny part of air.",
+  "which-gas.n": "This is nitrogen, most of the air. Our bodies breathe it but do not use it."
+ }
+}

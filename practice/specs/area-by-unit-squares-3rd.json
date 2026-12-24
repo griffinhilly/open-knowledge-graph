@@ -1,0 +1,279 @@
+{
+ "topic": "area-by-unit-squares-3rd",
+ "understand": {
+  "cover": "area tells how much flat surface a shape covers, counted in squares of one size, no gaps, no overlaps",
+  "rows": "in a rectangle every row has the same number of squares, so rows times squares in a row gives the area",
+  "why-squares": "squares of one size fit together and leave no holes; circles do not",
+  "same": "cutting a shape and moving the pieces does not change its area; the way around can change",
+  "half": "two half squares cover as much as one whole square"
+ },
+ "can": {
+  "count": {
+   "claim": "produce",
+   "does": "finds the area of a rectangle on squared paper"
+  },
+  "tell-apart": {
+   "claim": "recognize",
+   "does": "does what the question asks: squares inside, or steps around"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "says why squares are used and not circles"
+  },
+  "keep": {
+   "claim": "explain",
+   "does": "knows that moving the squares keeps the area, and sees that the way around changes"
+  },
+  "mixed": {
+   "claim": "transfer",
+   "does": "finds the area of a shape with half squares or steps"
+  }
+ },
+ "errors": {
+  "goes-around-instead": {
+   "looks": "counts the way around, not the squares inside",
+   "suggests": "may mix up area and perimeter",
+   "next": "color every square inside while counting"
+  },
+  "adds-two-sides": {
+   "looks": "adds the two sides, so 4 by 3 is 7",
+   "suggests": "may add the two numbers in sight",
+   "next": "ask: do we want the squares inside or the way around? then do only that"
+  },
+  "one-row-off": {
+   "looks": "one row or column too many or too few",
+   "suggests": "may lose track of the rows",
+   "next": "write the total so far at the end of each row"
+  },
+  "fills-it-instead": {
+   "looks": "counts the squares inside",
+   "suggests": "may mix up perimeter and area",
+   "next": "run a finger along the edge, once around: that is what we count"
+  },
+  "counts-corners-once": {
+   "looks": "four too few on squared paper",
+   "suggests": "may count squares along the edge, and each corner square only once, though two of its sides lie on the edge",
+   "next": "trace the line itself, side by side, and count its steps"
+  },
+  "counts-squares-outside": {
+   "looks": "four too many on squared paper",
+   "suggests": "may count a ring of squares outside, corners too",
+   "next": "trace the line itself and count its steps"
+  }
+ },
+ "lines": {},
+ "tasks": [
+  {
+   "id": "squares-inside",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "rect",
+   "params": {
+    "asks": [
+     "area"
+    ],
+    "as": [
+     "grid"
+    ],
+    "side": [
+     2,
+     8
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "inside-or-around",
+   "can": "tell-apart",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "rect",
+   "params": {
+    "asks": [
+     "area",
+     "around"
+    ],
+    "as": [
+     "grid"
+    ],
+    "side": [
+     2,
+     7
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "why-not-circles",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "round": "pennies or other coins of one kind"
+     },
+     {
+      "round": "paper circles, all cut around the same bottle cap"
+     },
+     {
+      "round": "round stickers of one size"
+     }
+    ]
+   },
+   "materials": "{round}, about 24 of them | paper squares about as wide as the circles, as many as cover the card: 24 if they are as wide as a penny, fewer if wider | an index card, 3 by 5 inches",
+   "setup": "child covers the card with circles, side by side, none on top of another, and counts | then takes them off and covers it with squares, side by side",
+   "ask": "ask: which one tells better how much the card covers? what do you see between the circles? | then: could we use triangles? what must a shape do to be good for this? | answer: squares leave no holes between them; circles do; other shapes that fit without holes work too, all of one size",
+   "watch": [
+    {
+     "see": "points to the holes between the circles",
+     "means": "may know that area means all of the surface",
+     "next": "ask: does the hole count as card? who counts it?"
+    },
+    {
+     "see": "lets circles overlap to close the holes",
+     "means": "sees the problem; now some card is counted twice",
+     "next": "ask: how many times is this spot covered?"
+    },
+    {
+     "see": "the squares do not come out even at the edge",
+     "means": "normal",
+     "next": "ask: how much of a square is left? what could we say: about so many"
+    },
+    {
+     "see": "says the circles are better because there are fewer",
+     "means": "may look at the number only",
+     "next": "ask: is the whole card covered?"
+    }
+   ],
+   "safety": "coins: choking risk for a child under 3 or one who mouths things | wash coins and hands | count them out and back in | a swallowed coin, or maybe swallowed: call a doctor at once, also when child seems fine | it could have been a button battery: emergency room at once | trouble breathing, or cannot cough or talk: call 911 at once | the same for bottle caps, stickers and paper bits | blunt scissors, used sitting down"
+  },
+  {
+   "id": "same-squares-new-shape",
+   "can": "keep",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "12",
+      "r": "1 by 12, 2 by 6, 3 by 4",
+      "p": "26, 16 and 14"
+     },
+     {
+      "n": "16",
+      "r": "1 by 16, 2 by 8, 4 by 4",
+      "p": "34, 20 and 16"
+     },
+     {
+      "n": "18",
+      "r": "1 by 18, 2 by 9, 3 by 6",
+      "p": "38, 22 and 18"
+     }
+    ]
+   },
+   "materials": "{n} paper squares of one size | squared paper and a pencil",
+   "setup": "child lays all {n} squares into a rectangle, whole sides touching, no holes, and draws it on the squared paper",
+   "ask": "ask: now make a different rectangle with all {n}; before you start: will the area change? will the way around change? | child builds, draws, counts both | then: find them all | ask: which one would need the longest fence? | answer: area always {n} squares; rectangles {r}; the way around, in the same order: {p}",
+   "watch": [
+    {
+     "see": "says the area must stay because no square came or went",
+     "means": "may hold on to area while the shape changes",
+     "next": "ask: what if it is not a rectangle, but a snake with a bend?"
+    },
+    {
+     "see": "thinks the long one covers more",
+     "means": "may judge by length",
+     "next": "count both again, or lay one set on the other"
+    },
+    {
+     "see": "counts squares along the edge for the way around",
+     "means": "the corner squares have two sides on the edge",
+     "next": "trace the line with a finger, one step for each side"
+    },
+    {
+     "see": "calls the same rectangle, turned round, a second one",
+     "means": "fair; turned round, one is the other",
+     "next": "agree whether turned ones count"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down | small paper squares: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "halves-and-steps",
+   "can": "mixed",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "a house: a square 4 by 4, on it a roof with a flat bottom 4 long and a point 2 high above the middle",
+      "a": "20: 16 in the square, 4 in the roof",
+      "h": "the roof is made of two slanted halves; each is half of a 2 by 2 square"
+     },
+     {
+      "d": "a staircase: 1 square on top, then rows of 2, 3 and 4 under it, all starting at the same left edge",
+      "a": "10: 1 + 2 + 3 + 4",
+      "h": "there are no half squares; the rows are not alike"
+     },
+     {
+      "d": "a ramp: a triangle with a flat bottom 4 long, a straight side 4 high and a slanted line from corner to corner",
+      "a": "8: half of 16",
+      "h": "the slanted line cuts 4 squares in half; 6 are whole"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil and a color",
+   "setup": "you draw on the lines: {d}",
+   "ask": "ask: how many squares does it cover? how did you count? are there parts that are not whole, and what do you do with them? | then: draw one of your own with the same area and another shape | answer: {a} | good to know: {h}",
+   "watch": [
+    {
+     "see": "puts two halves together, or cuts it into easy parts",
+     "means": "may use what stays the same",
+     "next": "ask: is there a second way, to check?"
+    },
+    {
+     "see": "counts each half as one",
+     "means": "number too big",
+     "next": "color one half: is this as much as a whole one?"
+    },
+    {
+     "see": "leaves the halves out",
+     "means": "number too small",
+     "next": "ask: is this bit inside the shape?"
+    },
+    {
+     "see": "multiplies the longest side by the height",
+     "means": "works for a rectangle, not for this shape",
+     "next": "ask: does every row have the same number?"
+    }
+   ],
+   "safety": "points of pencils away from faces"
+  }
+ ],
+ "left_out": {
+  "stories with fences and floors": "perimeter-finding-3rd",
+  "length times width without squares": "area-of-rectangles-3rd"
+ },
+ "sources": [
+  "https://par.nsf.gov/servlets/purl/10122861",
+  "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=57309&section=3"
+ ]
+}

@@ -1,0 +1,375 @@
+{
+ "topic": "number-bonds-to-10",
+ "understand": {
+  "partner": "every number up to ten has just one partner that makes ten with it",
+  "grow": "when one part gets one bigger, the other gets one smaller",
+  "both": "if you know that 7 and 3 make ten, you know what 7 needs and what 3 needs",
+  "why": "ten is worth knowing well because our numbers are built in tens"
+ },
+ "can": {
+  "fingers": {
+   "claim": "produce",
+   "does": "shows what is missing to ten without a word"
+  },
+  "on": {
+   "claim": "produce",
+   "does": "goes on to ten and tells how many it took"
+  },
+  "hidden": {
+   "claim": "recognize",
+   "does": "tells how many of ten are folded away"
+  },
+  "pairs": {
+   "claim": "transfer",
+   "does": "pairs up numbers and tells which one is missing"
+  },
+  "frame": {
+   "claim": "recognize",
+   "does": "tells how many more fill a frame of ten"
+  },
+  "written": {
+   "claim": "recognize",
+   "does": "finds the partner in a written sum"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "picks one more or one less than the partner",
+   "suggests": "may have lost count of the empty places, or counted the first number too",
+   "next": "fingers: hold up the first number, then count the folded ones"
+  },
+  "counts-the-full-ones": {
+   "looks": "picks how many dots there are",
+   "suggests": "may have heard: how many, and not: how many more",
+   "next": "put a finger on an empty box: how many of these?"
+  },
+  "adds-what-it-sees": {
+   "looks": "picks the written number and ten added together",
+   "suggests": "may add whatever numbers there are",
+   "next": "say: ten is all of them; hold up ten fingers and fold some"
+  },
+  "repeats-a-number": {
+   "looks": "picks a number that is already in the sum",
+   "suggests": "picked the number at the start: may not know yet what the question mark stands for | picked the total: may be saying where the count ended",
+   "next": "say: seven, and how many more, until we have ten? do it with fingers"
+  }
+ },
+ "tasks": [
+  {
+   "id": "silent-tens",
+   "can": "fingers",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 9,
+      "b": 1
+     },
+     {
+      "a": 8,
+      "b": 2
+     },
+     {
+      "a": 7,
+      "b": 3
+     },
+     {
+      "a": 6,
+      "b": 4
+     },
+     {
+      "a": 4,
+      "b": 6
+     },
+     {
+      "a": 3,
+      "b": 7
+     },
+     {
+      "a": 2,
+      "b": 8
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "sit facing each other | a thumb is a finger here | show once how it goes: you hold up five on one hand, nod, then put up the other five",
+   "ask": "say: we make ten together, without a word. I show some, you show what is missing | hold up {a} fingers and keep them up | child holds up fingers | then count all that are up, yours and child's | answer: {b} | then child begins and you finish",
+   "watch": [
+    {
+     "see": "shows {b}",
+     "means": "may know the partner, or read it off your folded fingers; both are right",
+     "next": "next time hold your folded fingers under the table"
+    },
+    {
+     "see": "shows {a}",
+     "means": "may be copying you",
+     "next": "count them all: is this ten? too many? not enough?"
+    },
+    {
+     "see": "puts fingers up one at a time while counting to ten",
+     "means": "a good way",
+     "next": "ask at the end: so how many did you need?"
+    },
+    {
+     "see": "talks or laughs",
+     "means": "being silent is part of the fun, not of the counting",
+     "next": "fine; whisper"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "you-start-i-finish",
+   "can": "on",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "move": [
+      "claps",
+      "knee taps",
+      "stamps"
+     ]
+    },
+    "rows": [
+     {
+      "a": 7,
+      "b": 3
+     },
+     {
+      "a": 8,
+      "b": 2
+     },
+     {
+      "a": 6,
+      "b": 4
+     },
+     {
+      "a": 4,
+      "b": 6
+     },
+     {
+      "a": 3,
+      "b": 7
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "stand or sit facing each other | say: we want ten {move} altogether",
+   "ask": "do {a} {move}, counting aloud, and stop | say: you finish | child goes on to ten | ask: how many did you do? | answer: {b} | then child starts and you finish; stop one too early and see if child notices",
+   "watch": [
+    {
+     "see": "goes on with the next number, tells {b}",
+     "means": "may keep track of two counts at once",
+     "next": "ask before you start: if I do this many, how many will be yours?"
+    },
+    {
+     "see": "goes on to ten, then says ten",
+     "means": "may give the last number said",
+     "next": "ask: ten together; and only yours? do them again, a finger for each"
+    },
+    {
+     "see": "starts again at one",
+     "means": "stops at {b}: right, may know the partner | goes on past {b}: may not yet go on from another number",
+     "next": "do it together: you whisper the first ones, child joins in after"
+    },
+    {
+     "see": "does ten more",
+     "means": "may have heard: do ten",
+     "next": "say: we share the ten; mine count too"
+    },
+    {
+     "see": "is carried away and goes past ten",
+     "means": "moving is fun",
+     "next": "count again, stop together at ten"
+    }
+   ],
+   "safety": "clear floor for stamping, not near stairs, no smooth socks | claps not close to an ear"
+  },
+  {
+   "id": "fold-the-strip",
+   "can": "hidden",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 8,
+      "b": 2
+     },
+     {
+      "a": 7,
+      "b": 3
+     },
+     {
+      "a": 9,
+      "b": 1
+     },
+     {
+      "a": 6,
+      "b": 4
+     }
+    ]
+   },
+   "materials": "a strip of paper as long as the sheet | crayon | thick paper is best",
+   "setup": "draw lines to make ten boxes in a row | child counts them: ten | make a cross in each box | fold only on the lines",
+   "ask": "fold {b} boxes to the back while child looks away; lay it flat, folded part underneath | say: ten boxes in all | ask: how many are folded under? how do you know? | then unfold and count | answer: {b}; {a} can be seen | then child folds five boxes or fewer, and you tell",
+   "watch": [
+    {
+     "see": "says {b}, tells how",
+     "means": "may know the partner of {a}",
+     "next": "fold one more under: what now?"
+    },
+    {
+     "see": "counts on from {a} to ten on fingers",
+     "means": "a good way",
+     "next": "ask: did you know it, or did you count? both are fine"
+    },
+    {
+     "see": "says {a}",
+     "means": "may tell the boxes that can be seen",
+     "next": "slide a finger underneath: and down here?"
+    },
+    {
+     "see": "measures by eye: a bit, a lot",
+     "means": "may go by length | a sensible start",
+     "next": "say: so a small number or a big one? then find it"
+    },
+    {
+     "see": "unfolds it to look",
+     "means": "seeing is surer",
+     "next": "let it be; then guess first at the next fold"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "the-stolen-slip",
+   "can": "pairs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": 3,
+      "l": 7
+     },
+     {
+      "m": 8,
+      "l": 2
+     },
+     {
+      "m": 6,
+      "l": 4
+     },
+     {
+      "m": 1,
+      "l": 9
+     },
+     {
+      "m": 4,
+      "l": 6
+     },
+     {
+      "m": 7,
+      "l": 3
+     },
+     {
+      "m": 2,
+      "l": 8
+     },
+     {
+      "m": 9,
+      "l": 1
+     }
+    ]
+   },
+   "materials": "ten slips of paper | crayon",
+   "setup": "write 1, 2, 3, 4, 5, 5, 6, 7, 8, 9 on the slips, a line under the 6 and the 9 to show which way up | first, all face up: together take away two at a time that make ten, until none are left | then lay all ten out again, mixed",
+   "ask": "say: shut your eyes, a slip gets stolen | take the {m}, hide it | child takes away pairs that make ten; the {l} stays over | ask: which slip did I steal? how do you know? | answer: {m} | then child steals one",
+   "watch": [
+    {
+     "see": "looks at the {l}, says {m}",
+     "means": "may know that each number has one partner",
+     "next": "next time take two slips that are not partners: what now?"
+    },
+    {
+     "see": "goes through the numbers in order to see which is not there",
+     "means": "a clever way too, and right",
+     "next": "ask: could the slip that is left tell you?"
+    },
+    {
+     "see": "says {l}",
+     "means": "may name the one that is left over",
+     "next": "ask: this one is here; who should be with it?"
+    },
+    {
+     "see": "takes pairs that do not make ten",
+     "means": "may not know them all yet",
+     "next": "draw ten boxes in a row; for the slip 7 cover seven boxes; the three still open are its partner; do the same with your slip"
+    },
+    {
+     "see": "peeks",
+     "means": "stealing is exciting",
+     "next": "let child steal first"
+    }
+   ],
+   "safety": "slips of paper: not in the mouth | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "fill-the-frame",
+   "can": "frame",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "tenFrame",
+   "params": {
+    "asks": [
+     "more"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-makes-ten",
+   "can": "written",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sumPick",
+   "params": {
+    "kinds": [
+     "missing"
+    ],
+    "min": 10,
+    "max": 10
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "fingers folding down as birds": "separating-sets-pre-subtraction, ten-birds-on-a-fence",
+  "finding every way in order": "number-bonds-within-5, caterpillar-stairs; the same steps work for ten",
+  "crossing ten, 8 and 5": "ten-frames-for-addition",
+  "twenty": "number-bonds-to-20",
+  "5 and 5 on the cards": "a child who only copies would look right"
+ }
+}

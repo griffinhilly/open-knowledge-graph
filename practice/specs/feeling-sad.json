@@ -1,0 +1,71 @@
+{
+ "topic": "feeling-sad",
+ "understand": {
+  "what": "sad = a feeling that can come after losing something or something going wrong",
+  "ok": "being sad and crying are ok",
+  "passes": "sad feelings usually ease with time and comfort",
+  "people-differ": "people show sadness in different ways"
+ },
+ "can": {
+  "word": {"claim": "produce", "does": "uses sad or a near word for a story character"},
+  "cause": {"claim": "explain", "does": "links a story event to a character's sadness, gives a reason"},
+  "passing": {"claim": "explain", "does": "says a sad feeling can change with time and comfort, and that people show it differently"},
+  "comfort": {"claim": "transfer", "does": "tries a way to comfort a toy or character"},
+  "share": {"claim": "produce", "does": "talks about own feelings if child wants to"}
+ },
+ "errors": {},
+ "tasks": [
+  {"id": "puppet-story", "can": "word", "mode": "DO", "judge": "adult", "medium": "adult", "level": 1, "about": "story", "gen": "adultCard",
+   "params": {"slots": {"who": ["Mo", "Pip", "Lulu"], "event": ["a tower fell down", "a friend went home", "a balloon floated away", "a favorite cup broke"]}},
+   "materials": "a sock or soft toy as a puppet", "setup": "puppet is {who} | act out: {event}",
+   "ask": "ask: how might {who} feel? what else might {who} feel?",
+   "watch": [
+    {"see": "says sad, or a near word such as upset or lonely", "means": "links the event to a feeling", "next": "ask what might help {who}"},
+    {"see": "says mad or angry", "means": "a true answer | anger and sadness can come together", "next": "say: maybe both; what would help {who}?"},
+    {"see": "says bad", "means": "a fair start, a wide word", "next": "offer one closer word, such as sad or upset"},
+    {"see": "says happy", "means": "may have a reason, or may be playing", "next": "ask: what makes {who} happy?"},
+    {"see": "says nothing", "means": "may be shy, or may want to see it again", "next": "act the story out again, slower"}],
+   "safety": ""},
+  {"id": "which-part", "can": "cause", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "about": "story", "gen": "adultCard",
+   "params": {"slots": {"who": ["Mo", "Pip", "Lulu"], "one": ["lost a toy on the bus", "waved goodbye to a friend who moved away", "dropped an ice cream"], "two": ["ate some toast", "put on some shoes", "walked past a tree"]}, "swap": ["one", "two"]},
+   "materials": "a soft toy or sock", "setup": "toy is {who} | act out two things: first {who} {one}; then {who} {two}",
+   "ask": "ask child to show or tell the part when {who} might feel sad | ask why",
+   "watch": [
+    {"see": "chooses the loss and gives a reason", "means": "links sadness to a loss", "next": "a story where two feelings fit"},
+    {"see": "chooses the other part and gives a reason", "means": "reason may be fair | listen to it", "next": "ask what else could make {who} sad"},
+    {"see": "no answer", "means": "two events may be a lot to hold", "next": "act out one event only"}],
+   "safety": ""},
+  {"id": "later-on", "can": "passing", "mode": "DO", "judge": "adult", "medium": "adult", "level": 3, "about": "story", "gen": "adultCard",
+   "params": {"slots": {"who": ["Mo", "Pip", "Lulu"], "event": ["a balloon floated away", "a tower fell down", "a favorite cup broke"], "show": ["does not want to play", "goes very quiet", "wants to be alone"]}},
+   "materials": "a soft toy", "setup": "toy is {who} | act out: {event}, and {who} {show}",
+   "ask": "ask: how might {who} feel? | then: what might happen to that feeling later?",
+   "watch": [
+    {"see": "says it may get better, or tells what helps", "means": "may know that feelings change", "next": "ask who or what could help {who}"},
+    {"see": "says {who} will always be sad", "means": "strong feelings can seem endless at this age", "next": "act out the next day, when {who} feels a bit better"},
+    {"see": "says {who} is not sad because of how {who} acts", "means": "may expect everyone to show sadness the same way", "next": "say that people show sad feelings in different ways"}],
+   "safety": ""},
+  {"id": "help-a-friend", "can": "comfort", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "about": "story", "gen": "adultCard",
+   "params": {"slots": {"who": ["Mo", "Pip", "Lulu"], "event": ["a tower fell down", "a friend went home", "a balloon floated away"]}},
+   "materials": "a soft toy", "setup": "toy is {who}, sad because {event}",
+   "ask": "ask: what could we do for {who}? | let child do it",
+   "watch": [
+    {"see": "hugs, talks, sits with, or fixes", "means": "has a way to comfort", "next": "would {who} like that? how could we ask?"},
+    {"see": "tells {who} to stop crying", "means": "may have heard this said", "next": "say crying is ok, then offer a hug or company"},
+    {"see": "watches", "means": "noticing comes first", "next": "do one kind thing yourself, invite child"}],
+   "safety": ""},
+  {"id": "your-turn", "can": "share", "mode": "DO", "judge": "nobody", "medium": "adult", "level": 1, "about": "child", "gen": "adultCard",
+   "params": {"slots": {"time": ["at bedtime", "at bath time", "on a walk"]}},
+   "materials": "none | a calm moment", "setup": "stay close together {time}",
+   "ask": "adult shares a small true sad moment first | then: do you ever feel sad? | child may say nothing",
+   "watch": [
+    {"see": "shares something", "means": "wants to tell you", "next": "listen; name it back; no fixing yet"},
+    {"see": "seems sad most days, or it does not lift", "means": "worth a word with someone who knows children's health", "next": "talk to child's doctor"},
+    {"see": "says no or changes the subject", "means": "may not want to now | fine", "next": "share again another day"},
+    {"see": "says something that worries you", "means": "needs a calm listener", "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"}],
+   "safety": "a talk, not a test | no score | stop when child wants | at bath time: stay within arm's reach the whole time, also when the talk ends | on a walk: hold hands near streets, stop away from traffic to talk or play"}
+ ],
+ "left_out": {
+  "any screen task": "marking a feeling right or wrong can teach hiding it",
+  "match the sad face": "one face does not mean one feeling; people show sadness in different ways"
+ }
+}

@@ -1,0 +1,440 @@
+{
+ "topic": "collecting-and-organizing-data-3rd",
+ "understand": {
+  "order": "question, rows, collect, total, table, graph",
+  "all": "every answer goes somewhere; the total must match",
+  "tidy": "a table keeps how many and drops who and when",
+  "fair": "two counts can be compared only when they were made in the same way",
+  "half": "the largest group is not always more than half"
+ },
+ "can": {
+  "order": {
+   "claim": "recognize",
+   "does": "puts the steps of a small study in order"
+  },
+  "decide": {
+   "claim": "explain",
+   "does": "solves the usual troubles of a survey"
+  },
+  "clean": {
+   "claim": "produce",
+   "does": "turns a messy list into a table with sensible groups"
+  },
+  "study": {
+   "claim": "transfer",
+   "does": "plans and carries out a small study of things, not people"
+  }
+ },
+ "errors": {
+  "starts-at-the-end": {
+   "looks": "puts the last step first",
+   "suggests": "may start from the graph, the part people see",
+   "next": "ask: what do you need before you can do this one?"
+  },
+  "swaps-two-steps": {
+   "looks": "two steps have changed places",
+   "suggests": "may not have a picture of the whole",
+   "next": "do it for real with one die and paper"
+  },
+  "counts-everything": {
+   "looks": "counts all answers, not the ones asked for",
+   "suggests": "may lose the question while counting",
+   "next": "cross out what does not belong, count the rest"
+  },
+  "misses-one": {
+   "looks": "one too few",
+   "suggests": "may slip in a long list",
+   "next": "tick each answer as you count it"
+  },
+  "leaves-an-answer-out": {
+   "looks": "drops an answer that has no row",
+   "suggests": "may think that rows cannot change",
+   "next": "ask: how will the person feel who gave it? does the total still match?"
+  },
+  "forces-a-fit": {
+   "looks": "puts the answer in a row where it does not belong",
+   "suggests": "may want to use the rows that are there",
+   "next": "read the row aloud: is that what the person said?"
+  },
+  "mixes-up-too-many-and-too-few": {
+   "looks": "says too many for too few, or the other way round",
+   "suggests": "may see that it does not fit, not which way",
+   "next": "act it out with three toys"
+  },
+  "lets-it-go": {
+   "looks": "says that it is fine",
+   "suggests": "may not have added",
+   "next": "add the numbers and compare"
+  },
+  "largest-means-most-of-them": {
+   "looks": "takes the largest group for more than half",
+   "suggests": "may use most for both",
+   "next": "split the people in two camps: dog, not dog"
+  },
+  "reads-the-wrong-row": {
+   "looks": "reads another row",
+   "suggests": "may lose the row",
+   "next": "lay a ruler under it"
+  },
+  "overlooks-the-conditions": {
+   "looks": "compares two counts that were made differently",
+   "suggests": "may trust the number alone",
+   "next": "ask: how long did each one count?"
+  },
+  "guesses-here": {
+   "looks": "picks an answer that nothing speaks for",
+   "suggests": "may be a guess",
+   "next": "ask: what in the story says that?"
+  },
+  "counts-a-bundle-as-one": {
+   "looks": "counts the bundle as one mark",
+   "suggests": "may not see the five in it",
+   "next": "write 5 above the bundle"
+  },
+  "does-not-trust-the-table": {
+   "looks": "thinks that a total cannot be read once the list is gone",
+   "suggests": "may not see what a table keeps",
+   "next": "read the table aloud"
+  },
+  "counts-every-spelling": {
+   "looks": "takes different spellings for different answers",
+   "suggests": "a computer would do that too",
+   "next": "ask: do these people travel in different ways?"
+  },
+  "order-is-free": {
+   "looks": "says that the order does not matter",
+   "suggests": "may think that data are just there",
+   "next": "try it: ask three people something, then think of a question"
+  },
+  "counts-one-group": {
+   "looks": "gives how many people said bus, not how many groups",
+   "suggests": "may count the people in the largest group",
+   "next": "ask: which different ways to travel are in the list?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-comes-first",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "survey-steps",
+      "steps": [
+       "Decide what you want to know.",
+       "List the possible answers.",
+       "Ask people, making marks.",
+       "Work out the totals.",
+       "Draw a bar graph."
+      ]
+     },
+     {
+      "id": "dice-steps",
+      "steps": [
+       "Write 1 to 6, one under another.",
+       "Roll 30 times, making marks.",
+       "Work out the totals.",
+       "See which number came most often.",
+       "Tell someone what you found."
+      ]
+     },
+     {
+      "id": "bird-steps",
+      "steps": [
+       "Choose which kinds of birds to count.",
+       "Watch the window, making marks.",
+       "Work out the totals.",
+       "Draw a bar graph."
+      ]
+     },
+     {
+      "id": "cup-steps",
+      "steps": [
+       "Name the ways a paper cup can land.",
+       "Drop it 25 times, making marks.",
+       "Work out the totals.",
+       "See which way came most often."
+      ]
+     },
+     {
+      "id": "book-steps",
+      "steps": [
+       "Choose which kinds of books to count.",
+       "Go along the shelf, making marks.",
+       "Work out the totals.",
+       "Draw a bar graph."
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-would-you-do",
+   "can": "decide",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "data-talk",
+    "items": [
+     {
+      "id": "list",
+      "show": "Answers: apple, pear, apple, plum, pear, apple.",
+      "a": "3",
+      "no": {
+       "6": "counts-everything",
+       "2": "misses-one"
+      }
+     },
+     {
+      "id": "rabbit",
+      "show": "Rows: cat, dog, fish. Someone answers: a rabbit.",
+      "a": "add a row called other",
+      "no": {
+       "leave that answer out": "leaves-an-answer-out",
+       "put a mark beside cat": "forces-a-fit"
+      }
+     },
+     {
+      "id": "asked-25",
+      "show": "25 people were asked. The table says 10, 8 and 6.",
+      "a": "one answer is missing",
+      "no": {
+       "one answer was counted twice": "mixes-up-too-many-and-too-few",
+       "the table is right": "lets-it-go"
+      }
+     },
+     {
+      "id": "half-dogs",
+      "show": "Dog 8, cat 6, fish 3, none 4.",
+      "a": "no, only 8 of 21",
+      "no": {
+       "yes, dog has the largest number": "largest-means-most-of-them",
+       "no, cat has more than dog": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "two-windows",
+      "show": "Ana counted birds for ten minutes. Ben counted for an hour. Ben has more marks.",
+      "a": "you cannot tell from this",
+      "no": {
+       "yes, he has more marks": "overlooks-the-conditions",
+       "no, more birds come to Ana": "guesses-here"
+      }
+     },
+     {
+      "id": "to-table",
+      "show": "One row shows 1 bundle and 3 single marks.",
+      "a": "8",
+      "no": {
+       "4": "counts-a-bundle-as-one",
+       "7": "misses-one"
+      }
+     },
+     {
+      "id": "thrown-away",
+      "show": "The table says red 7, blue 5. The list with names was thrown away.",
+      "a": "who chose red",
+      "no": {
+       "how many chose red": "does-not-trust-the-table",
+       "which color has more": "does-not-trust-the-table"
+      }
+     },
+     {
+      "id": "spelling",
+      "show": "Answers: bus, Bus, BUS, walk.",
+      "a": "2",
+      "no": {
+       "4": "counts-every-spelling",
+       "3": "counts-one-group"
+      }
+     },
+     {
+      "id": "thirteen",
+      "show": "Lea asked 12 people. Her sheet has 13 marks.",
+      "a": "one answer was marked twice",
+      "no": {
+       "one person was left out": "mixes-up-too-many-and-too-few",
+       "that is normal": "lets-it-go"
+      }
+     },
+     {
+      "id": "late-question",
+      "show": "Tim collects answers first and thinks of his question later.",
+      "a": "the answers may not fit the question",
+      "no": {
+       "nothing, the order does not matter": "order-is-free",
+       "he will get too few answers": "guesses-here"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "clean-up-this-list",
+   "can": "clean",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "dog, puppy, cat, Dog, kitten, goldfish, none, cat, dogs, parrot, cat, big dog",
+      "q": "which pet would you like?",
+      "o": "the puppy",
+      "n": 12,
+      "a": "dog 5, cat 4, another animal 2, none 1"
+     },
+     {
+      "l": "bus, on foot, walk, bike, Bus, bicycle, skateboard, walking, the 12 bus, scooter",
+      "q": "how do you get to the library?",
+      "o": "the skateboard",
+      "n": 10,
+      "a": "bus 3, on foot 3, on small wheels 4"
+     },
+     {
+      "l": "soup, tomato soup, pizza, noodles, soup!, spaghetti, pizza with cheese, anything, bread, noodle soup",
+      "q": "what do you want for lunch?",
+      "o": "the noodle soup",
+      "n": 10,
+      "a": "soup 4, pizza 2, noodles 2, other 2"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "write the list down, just as it is: {l} | say: these are the answers to: {q}",
+   "ask": "say: make a table out of this, so that somebody can see quickly how it came out | wait; your child decides which groups to make | then ask: how did you decide where {o} goes? does your total match the {n} answers? | one way: {a}; other groups are fine if every answer has a place and the total is {n}",
+   "watch": [
+    {
+     "see": "makes groups, says what belongs in them, checks the total",
+     "means": "may see that sorting is a decision",
+     "next": "ask: who might want smaller groups than yours? why?"
+    },
+    {
+     "see": "gives every word a row of its own",
+     "means": "nothing is lost, but nobody can see quickly how it came out",
+     "next": "ask: which of these mean nearly the same?"
+    },
+    {
+     "see": "leaves an answer out, because it is odd",
+     "means": "may think that odd answers do not count",
+     "next": "count all answers in the list first; where is the missing one?"
+    },
+    {
+     "see": "puts {o} somewhere you would not",
+     "means": "there may be a good reason",
+     "next": "ask for the rule; is it kept for all the others?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-study-without-people",
+   "can": "study",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "a paper cup",
+      "q": "how does a dropped paper cup land most often?"
+     },
+     {
+      "m": "a book and a second one for a younger reader",
+      "q": "which of the two books has longer words?"
+     },
+     {
+      "m": "two dice",
+      "q": "do two dice show two numbers that are the same more often than two different ones?"
+     },
+     {
+      "m": "a slipper or a soft shoe",
+      "q": "does a tossed slipper land on its sole more often than not?"
+     }
+    ]
+   },
+   "materials": "{m} | paper | pencil",
+   "setup": "the question: {q}",
+   "ask": "ask first: what do you think will come out? what will you count, how many times, and what must stay the same each time? | your child makes the rows, does the study, makes a table | then: what does your table say? were you right? | then: would it come out the same if you did it again? how could you find out?",
+   "watch": [
+    {
+     "see": "plans the rows and keeps everything else the same",
+     "means": "may see what makes a fair count",
+     "next": "ask: what would you change if a friend had to repeat it exactly?"
+    },
+    {
+     "see": "starts at once and makes rows on the way",
+     "means": "it can work, with some repair",
+     "next": "ask: what would you prepare next time?"
+    },
+    {
+     "see": "stops after three tries",
+     "means": "three can come out almost any way",
+     "next": "ask: would you bet on it? do 20"
+    },
+    {
+     "see": "is unhappy that the guess was wrong",
+     "means": "a wrong guess is how one finds things out",
+     "next": "say what you had guessed yourself"
+    }
+   ],
+   "safety": "clear floor, toss low, away from lamps and windows | dice: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "asking everyone once": "collecting-data-tally-marks",
+  "good survey questions, whom the result is about": "category-data-collection"
+ },
+ "sources": [
+  "https://prek-math-te.stanford.edu/measurement-data/what-children-know-and-need-know-about-data",
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/measurement-and-data/tally-chart"
+ ],
+ "lines": {
+  "survey-steps": "You want to know something from many people. What comes first, next and last?",
+  "survey-steps.why": "the question decides everything; marks are made while people answer; totals come before a graph",
+  "dice-steps": "You want to find out which number a die shows most often. What comes first, next and last?",
+  "dice-steps.why": "rows are ready before the rolling; totals can be made only when the rolling is over",
+  "bird-steps": "You want to show which birds come to a window. What comes first, next and last?",
+  "bird-steps.why": "rows are ready before the watching; totals come after it, and the graph shows the totals",
+  "data-talk.list": "How many people chose apple?",
+  "data-talk.list.why": "apple stands in the list three times; six is the number of all answers",
+  "data-talk.rabbit": "What is best?",
+  "data-talk.rabbit.why": "every answer counts, or the total will not match the number of people",
+  "data-talk.asked-25": "What does this show?",
+  "data-talk.asked-25.why": "10 + 8 + 6 = 24, one fewer than 25",
+  "data-talk.half-dogs": "Did more than half of the people say dog?",
+  "data-talk.half-dogs.why": "8 + 6 + 3 + 4 = 21, and half of that is more than 10; the largest group can be less than half",
+  "data-talk.two-windows": "Do more birds come to Ben?",
+  "data-talk.two-windows.why": "Ben had six times as long; two counts can be compared only when they were made in the same way",
+  "data-talk.to-table": "Which number goes in the table?",
+  "data-talk.to-table.why": "5 + 3 = 8",
+  "data-talk.thrown-away": "What can nobody find out now?",
+  "data-talk.thrown-away.why": "a table keeps how many and drops who; for most questions that is enough",
+  "data-talk.spelling": "How many groups are there?",
+  "data-talk.spelling.why": "bus is one answer, however it is written; walk is the other",
+  "data-talk.thirteen": "What may have happened?",
+  "data-talk.thirteen.why": "there is one mark too many for 12 people",
+  "data-talk.late-question": "What can go wrong?",
+  "data-talk.late-question.why": "the question decides what to ask and which rows to make",
+  "cup-steps": "You want to know how a dropped paper cup lands most often. What comes first, next and last?",
+  "cup-steps.why": "the ways to land are named before the dropping, so that every drop has a row; totals come when the dropping is over",
+  "book-steps": "You want to show which kinds of books stand on a shelf. What comes first, next and last?",
+  "book-steps.why": "the kinds are chosen before the counting; marks are made while counting; the graph shows the totals"
+ }
+}

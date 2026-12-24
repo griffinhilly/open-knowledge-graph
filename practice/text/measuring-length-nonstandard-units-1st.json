@@ -1,0 +1,144 @@
+{
+ "title": "Measuring with strips, spoons and steps",
+ "intro": "Your child is learning to measure by laying units of one length from end to end and counting them. A number needs its unit to tell a length.",
+ "errors": {
+  "mixes-too-small-and-too-big": {
+   "means": "Your child may know that it is wrong, but not which way.",
+   "next": "Lay five strips with gaps and five without along the same edge. Ask, \"Which row needs fewer to reach the end?\""
+  },
+  "misses-the-slip": {
+   "means": "Your child may count without looking at how the strips lie.",
+   "next": "Ask, \"Is every bit of the shelf covered, and only once?\""
+  },
+  "sees-a-slip-that-is-not-there": {
+   "means": "Your child may think that color or the starting side matters.",
+   "next": "Count the same row from both ends."
+  },
+  "goes-by-the-number": {
+   "means": "Your child may forget that the strips differ in length.",
+   "next": "Turn each long strip into two short ones, then compare."
+  },
+  "says-we-cannot-tell": {
+   "means": "Your child may not turn long strips into short ones yet.",
+   "next": "Draw both lines with strips."
+  },
+  "forgets-to-ask-which-strips": {
+   "means": "Your child may think a number alone is a length.",
+   "next": "Ask, \"How long would it be with long strips? And with short ones?\""
+  },
+  "counts-wrong": {
+   "means": "Your child may have miscounted.",
+   "next": "Write the number of short strips beside each line."
+  }
+ },
+ "tasks": {
+  "too-small-too-big": {
+   "title": "Too small or too big?",
+   "about": "This checks whether your child can tell if a way of laying strips makes the count too small or too big."
+  },
+  "long-strips-short-strips": {
+   "title": "Long strips, short strips",
+   "about": "This checks whether your child can compare two lengths given in long and short strips, or see that the unit is missing."
+  },
+  "say-the-number-first": {
+   "title": "Say the number first",
+   "materials": "Paper strips, some {l} long and a few {s} long, and tape. Keep the ruler away from your child for now.",
+   "setup": "Make a tape line on the floor, exactly as long as {n} long strips. Your child covers it with long strips and counts them. Show that {k} short strips make one long strip.",
+   "say": "Ask, \"How many short strips will this line take? Say the number first, then try only as many as you need to be sure.\" Then ask, \"Another line takes {m} short strips. How many long ones?\" Answers: {a} short, and {b} long.",
+   "watch": [
+    {
+     "see": "Says the number and gives the reason: each long one is so many short ones.",
+     "means": "Your child may see how the two units hang together.",
+     "next": "Ask, \"What if a short strip were cut in half again?\""
+    },
+    {
+     "see": "Knows it will be more, but not how many.",
+     "means": "Your child is halfway there.",
+     "next": "Lay short strips on one long strip, then on the next, and count on."
+    },
+    {
+     "see": "Says fewer, because the strips are smaller.",
+     "means": "A common slip is to think a small unit gives a small number.",
+     "next": "Lay the first few and ask, \"Are we at the end yet?\""
+    },
+    {
+     "see": "Adds instead of making groups.",
+     "means": "Your child may see how much longer, not how many times.",
+     "next": "Ask, \"How many short ones for one long one? For two?\""
+    }
+   ],
+   "safety": "Lay the tape line flat on the floor and take it up after. Small paper pieces are a choking risk for a child under 3 or one who mouths things."
+  },
+  "half-way-then-guess": {
+   "title": "Halfway, then guess",
+   "materials": "You need {thing}. The unit is {u}.",
+   "setup": "Your child measures along {thing} with {u}, but only to about the middle, and says the number.",
+   "say": "Ask, \"How many for the whole length? How did you get that?\" Then go on to the end and count. Ask, \"Was your guess close? What would make the next guess better?\" Answer: about double the first number. Your own count decides.",
+   "watch": [
+    {
+     "see": "Doubles, or adds the same again.",
+     "means": "Your child may use the part to know the whole.",
+     "next": "Ask, \"What if you measured only a quarter of it?\""
+    },
+    {
+     "see": "Guesses a number with no link to the first part.",
+     "means": "Your child may see each measure as new.",
+     "next": "Say, \"This much took so many. How much is still to go?\""
+    },
+    {
+     "see": "Leaves gaps, or the units change size.",
+     "means": "That is normal with hands and feet.",
+     "next": "Ask, \"What could you use that never changes?\""
+    },
+    {
+     "see": "Guesses a few off.",
+     "means": "That is a good guess, since the middle was only judged by eye.",
+     "next": "Say so, and try the next thing."
+    }
+   ],
+   "safety": "Clear the floor, with no socks on a slippery floor. Choose real spoons, no knives or forks."
+  },
+  "same-number-twice": {
+   "title": "Same number twice?",
+   "materials": "You need {line}. To measure with: {one}, and {two}.",
+   "setup": "Write two headings on paper: \"{one}\" and \"{two}\".",
+   "say": "Your child measures {line} with {one}, twice, then with {two}, twice, and writes all four numbers. Ask, \"Which one gave the same number again, or nearly? Which would you trust? Why?\" Usual answer: {one}, because {why}. If both came out steady, try a longer way.",
+   "watch": [
+    {
+     "see": "Chooses the steady one and says why.",
+     "means": "Your child may know what a good unit needs.",
+     "next": "Ask, \"What else at home would make a good unit? A bad one?\""
+    },
+    {
+     "see": "Chooses the one that is nicer or quicker.",
+     "means": "Your child may be thinking of comfort, not of the number.",
+     "next": "Look at the four numbers together and ask, \"Which pair agrees?\""
+    },
+    {
+     "see": "Makes the second number fit the first.",
+     "means": "Your child wants to be right.",
+     "next": "Say, \"Different numbers are what we are looking for.\""
+    },
+    {
+     "see": "Gets numbers that agree for both.",
+     "means": "That can happen on a short line.",
+     "next": "Measure something three times as long."
+    }
+   ],
+   "safety": "Clear the floor, with no socks on a slippery floor. Never put cloth around a neck."
+  }
+ },
+ "lines": {
+  "count": "Someone measures a shelf with paper strips. The strips are all one length unless it says so. Next to a careful count, what will the number be? Tap one. Then tap the check mark.",
+  "count.few": "Some of the shelf was not counted.",
+  "count.many": "Some strips were counted that the shelf did not need.",
+  "count.longer": "A longer strip covers more of the shelf, so fewer strips are counted.",
+  "count.shorter": "A shorter strip covers less of the shelf, so more strips are counted.",
+  "count.right": "Every bit of the shelf is covered once, with strips of one length.",
+  "which": "One long strip is as long as two short strips. Both lines are straight. Which line is longer? Tap one. Then tap the check mark.",
+  "which.a": "Counted in short strips, line A has more.",
+  "which.b": "Counted in short strips, line B has more.",
+  "which.same": "Counted in short strips, both lines have the same number.",
+  "which.open": "It does not say which strips, and that can change the answer."
+ }
+}

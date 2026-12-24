@@ -27,62 +27,76 @@ status: validated
 # Phonological Awareness - Blending
 
 ## Core Idea
-Blending is the ability to push sounds together to form words. A teacher says three separate sounds — /c/ /a/ /t/ — and a child says the word "cat." Blending is the reverse of segmentation: instead of breaking words into sounds, you're combining sounds back into words. This skill is essential for decoding — the ability to sound out a word you've never seen before.
+Blending means putting the parts of a spoken word together to get the word. The parts can be big, as in rain ... bow for rainbow. They can be a first sound and the rest, mmm ... oon, or single sounds, mmm ... oo ... nnn for moon. The opposite is segmenting, which means pulling a word apart. Readers use blending to sound out a written word: they find a sound for each letter or letter pair, then join the sounds.
 
 ## How It's Best Learned
-Start with two sounds: /m/ + /om/ = "mom"; /s/ + /it/ = "sit". Use hand motions to show the sounds "pushing together." Use Elkonin boxes (sound counters) where a child moves a token into a box for each sound, then says the whole word. Repeat with three-sound words: /c/ + /a/ + /t/ = "cat". Make it playful — mouth the sounds slowly, then push them together quickly.
+Play for a few minutes, by voice, anywhere.
+
+1. Say two big parts, tooth ... brush or eye ... brow. Your child says the word or shows it.
+2. Say a first sound and the rest: mmm ... oon, sss ... ock.
+3. Stretch a whole word in one breath with no gaps, sssuuunnn. Your child says it at normal speed.
+4. Say three sounds with tiny gaps, mmm ... oo ... nnn. Begin with sounds you can hold, such as mmm, sss or shhh. Short ones, as at the start of top or big, come later, with as little uh as you can.
+5. Change one sound and join again: moon, then moose.
+6. Once your child knows a few letters, touch each one, run the sounds together without stopping and say the word. Studies found that letters made sound games more useful for reading.
+
+If your child is stuck, make the gap smaller or go back to bigger parts. You can also say the answer together and stop for today. If your child says only the sounds back, say them in one breath, a little faster each time.
 
 ## Common Misconceptions
-- Thinking that blending is the same as letter-sound correspondence — blending is about sound units, not letters. A child can blend /sh/ + /ĭ/ + /p/ even if they haven't learned "sh" as a visual grapheme yet.
-- Treating blending as a reading skill when it's actually a foundational pre-reading skill that happens entirely in the ear.
+- Your child says the parts back, tooth ... brush, and stops. They may not know yet that the parts make one word. Say it whole while you push your palms together.
+- Your child says a word that starts the same, such as fin for fish. They may have lost the end. Stretch the word and lean on the last sound.
+- Your child says a word that ends the same, such as fun for sun. They may have lost the start. Lean on the first sound.
+- Your child guesses from meaning and says star for moon. Say, listen to the sounds only.
+- Your child is right when the things are in view and not when they are away. Seeing the choices helps, so go back and forth between the two.
+- A child who knows letters and their sounds may still not be able to join them. Give joining its own practice.
+- Saying buh for the start of ball makes joining harder. Keep the sound short.
 
 ## Questions
 
 ```yaml
-- question: "A teacher slowly says three separate sounds: /d/, /o/, /g/. A child listens and says the word 'dog.' What skill did the child just demonstrate?"
+- question: "A teacher says three sounds with gaps: mmm ... oo ... nnn. A child listens and says the word moon. What did the child do?"
   type: multiple-choice
   options:
-    - "Segmentation — breaking the word into its sounds"
-    - "Blending — combining separate sounds into a word"
-    - "Rhyming — recognizing that 'dog' rhymes with 'log'"
-    - "Phonics — recognizing the letters that represent those sounds"
+    - "Segmenting: breaking a word into its sounds"
+    - "Blending: joining sounds into a word"
+    - "Rhyming: noticing that moon sounds like spoon"
+    - "Phonics: knowing which letters stand for the sounds"
   answer: 1
-  explanation: "Blending is combining sounds into a word. The teacher provided the individual sounds, and the child's job was to push them together to make a word. Segmentation would be the opposite: starting with the word 'dog' and breaking it into /d/ /o/ /g/. Rhyming and phonics are different skills entirely."
+  explanation: "The teacher gave the parts and the child joined them. Segmenting starts from the whole word and pulls it apart. No letters or rhymes were used."
 
-- question: "Why is blending an important step that comes BEFORE a child can decode written words?"
+- question: "How does joining spoken sounds help a child who begins to read?"
   type: multiple-choice
   options:
-    - "Because blending teaches the sounds that letters make"
-    - "Because children must be able to hold sounds in their mind and combine them before they can do this with written letters"
-    - "Because blending is the same skill as reading, just with sounds instead of letters"
-    - "Because blending is only useful in spoken language, not reading"
+    - "It teaches the names of the letters"
+    - "The child must join the letter sounds to get the word"
+    - "It tells the child what a new word means"
+    - "It lets the child read without knowing any letters"
   answer: 1
-  explanation: "Decoding requires a child to look at letters (c-a-t), convert each to its sound (/c/ /a/ /t/), and then blend those sounds into a word. If a child cannot blend sounds orally, they will struggle to blend the sounds of written letters. Oral blending is practice for the mental operation that reading demands. It's the sound-based version of the skill they'll need with letters."
+  explanation: "To read sun, a child finds the three sounds and joins them. Spoken games practice the joining. Letters can come in alongside, with no need to finish one first."
 
 - question: "A child who cannot blend three separate sounds spoken aloud will likely have difficulty decoding three-letter consonant-vowel-consonant words when they encounter them in print."
   type: true-false
   answer: true
-  explanation: "Decoding requires blending sounds. If a child cannot push /s/ /a/ /t/ together to make 'sat' when they hear the sounds spoken, they will struggle to blend the written letters into a pronunciation. Blending proficiency in the auditory domain is a strong predictor of later decoding success. This is why blending practice is a standard part of phonological awareness programs."
+  explanation: "Sounding out a short word ends with joining. A child who cannot yet join sss ... uh ... nnn into sun by ear will often find it hard with letters too, and both can be practiced together. This is a link and no verdict on a child: one try tells little, and the skill can be taught."
 
-- question: "Blending can only be practiced with consonant-vowel-consonant (CVC) words, and more complex words are too difficult for early blenders."
+- question: "Blending can only be practiced with three-sound words such as sun."
   type: true-false
   answer: false
-  explanation: "While CVC words are a good starting point, blending can be practiced with words of many structures. A child can blend /m/ /ĭ/ /x/ to try 'mix,' or /t/ /r/ /ĭ/ /p/ to try 'trip.' The key is starting simple and gradually increasing complexity. Some of the most important words for early readers have consonant blends, so practicing blending with consonant clusters is actually essential."
+  explanation: "Start with easier ones: two big parts, cow ... boy, or a first sound and the rest, sss ... un. Two sounds work too, as in shhh ... oo for shoe. Later come words with two consonants together, such as stop or trip, which are harder."
 
-- question: "What is the most important reason to teach blending BEFORE teaching letter-sound correspondence?"
+- question: "A child knows the sounds of m, a and n, but cannot read man. What may be missing, and what could you do?"
   type: short-answer
-  answer: "Because blending is a foundational auditory skill that teaches children how to mentally combine sound units. Once they understand this operation in the sound domain, they can apply the same operation to written letters. Without oral blending proficiency, children struggle to blend the sounds that letters make into words."
-  explanation: "This is the pedagogical sequence that reading research supports: first, teach children to hear and manipulate individual sounds (phonemic awareness, including blending). Then, when you teach them letters and their sounds (phonics/letter-sound correspondence), they already know how to blend those sounds into words. Skipping blending proficiency and jumping straight to letters often results in children who can name letters and their sounds but cannot yet decode words."
+  answer: "The joining may be missing. Run the sounds together in one breath, mmmaaannn, touching each letter without stopping. Also play joining games by voice, starting with big parts."
+  explanation: "Knowing the sounds and joining them are two skills. In one small study of 38 kindergartners, children who learned to keep the sounds connected did better at this than children who learned to say them one by one."
 ```
 
 ## Explainer
 
-Imagine hearing someone speak very slowly, separating words into individual sounds: "/c/ /a/ /t/". Your brain instantly recognizes that these three sounds form the word "cat." This is **blending** — the act of combining separate sounds into a coherent word. It's such an automatic operation for fluent speakers that you probably never noticed you're doing it. But for a child just beginning to learn to read, blending is a distinct, teachable skill that doesn't happen automatically. The brain must learn to hold multiple sounds in working memory, maintain their sequence, and push them together into a single word unit.
+Imagine hearing someone say very slowly, "mmm ... oo ... nnn." You know at once that the word is moon. This is **blending**, joining parts into a word. Grown readers do it without noticing. For a young child it is a skill to learn: hold the sounds in mind, keep them in order and join them.
 
-Blending is the opposite operation of **segmentation** (which you've already practiced, breaking words into sounds). While segmentation is "deconstruction," blending is "reconstruction." Both are essential to phonological awareness because they teach the insight that words are made of individual sounds that can be separated and recombined. This insight is fundamental to understanding how reading works: when you see the letters "c-a-t," you convert each letter to its sound and then blend those sounds into "cat."
+The opposite of blending is **segmentation**, which means pulling a word apart into its sounds. It comes later and is usually harder. Both rest on noticing that words are made of sounds. To read the written word sun, a child finds a sound for each letter, then joins the sounds to get the word.
 
-Here's why blending matters so much in a reading program: reading requires blending. Once a child learns letter-sound correspondence — that "c" = /k/, "a" = /æ/, "t" = /t/ — they need to instantly blend those sounds together to read the word. If blending is not yet automatic, the child will be slow and effortful. If blending is automatic, the child can focus their working memory on meaning. Research shows that children who have strong blending skills in kindergarten and first grade become stronger decoders and readers later on. Blending proficiency is one of the strongest early predictors of reading success.
+Once a child knows some letter sounds, reading a new short word means joining them. At first this is slow. With practice it takes less effort, so more attention is left for what the words mean. Children who hear and join sounds well early on tend to read better later. This is a link and no promise.
 
-How is blending taught? Start with **onset-rime blending**: say a word-initial consonant or consonant cluster, then the rhyming part: "/c/ + /at/" = "cat" or "/t/ + /oy/" = "toy". This is easier than blending three separate consonants and a vowel because it groups sounds into two chunks. Gradually move to **sound-by-sound blending**: "/s/ /a/ /t/" with a child who is ready. Use hand motions — push your palms together as you say the sounds. Use **Elkonin boxes** (also called sound counters or Elkonin boxes): the teacher says sounds, and the child moves a token into a box for each sound, then sweeps the tokens while saying the blended word. Make it playful and celebratory when children blend successfully. The key is lots of repetition and gradual progression from easier (onset-rime) to harder (phoneme-by-phoneme) blending.
+How is blending taught? Bigger parts are easier, such as cow ... boy. Then come a first sound and the rest, mmm ... oon, then stretched sounds, sssuuunnn, then sounds with gaps. You can put socks or cushions in a row, touch one for each sound, then slide a hand along all of them while saying the word. Use things too big to fit in a mouth. Leave nothing on the floor where people walk. Teachers do the same with drawn boxes, called Elkonin boxes. Children go at different speeds, and you can go back a step any time.
 
-The payoff is immediate: a child with strong blending skills can attempt to read any decodable word, even if they've never seen it before. They see "blend," they say "/b/ /l/ /ĕ/ /nd/," push those sounds together, and arrive at "blend" — without memorization, without adult help. This is the power that blending unlocks: it makes early reading generative and empowering.
+Joining lets a child try a written word they have never seen before, if they know the sounds of its letters. Take ship: shhh, the sound at the start of in, and the short sound at the end of up. Some words, such as said, do not follow the usual sounds and need help. A word sounded out only helps if the child knows what it means, so talk and stories matter too.

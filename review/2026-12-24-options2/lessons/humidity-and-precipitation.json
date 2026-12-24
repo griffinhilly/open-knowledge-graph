@@ -1,0 +1,11 @@
+{
+ "id": "humidity-and-precipitation",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Rising air cools, and some of its gas turns to drops\"",
+   "new": "    - \"Air cools, and some gas turns to drops\"",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

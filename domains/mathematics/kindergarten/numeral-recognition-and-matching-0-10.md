@@ -27,29 +27,46 @@ status: validated
 Numerals are the written symbols we use to represent numbers. Children must learn to identify 0–10 by sight and match them to quantities. This bridges the gap between spoken numbers and written symbols.
 
 ## How It's Best Learned
-Use large number cards and point as you count. Match numerals to sets of objects. Play matching games. Point out numerals in the environment (clocks, signs, books).
+Make cards with thick dark numbers, with a line under each to show which way up.
+
+1. Match two cards that are the same.
+2. Your child finds the one you name.
+3. Your child says the name of a card.
+4. Your child matches it to an amount: that many blocks by the card, and none for 0.
+
+Start with 1 to 5. Add two new ones at a time up to 9, then 0 and 10. Mix the cards, because in counting order a child can count along instead of reading. Keep look-alikes such as 6 and 9 apart at first. Later put them side by side and talk about the difference.
+
+Point out numbers around you on doors, buses and page corners. The printing may differ, for example in 1, 4, 7 and 9. Your child can trace big numbers with a finger. Writing is a separate skill. Numbers written back to front are common at this age and do not mean your child cannot read them.
+
+If your child is stuck, use two cards only, one of them well known. Name both, mix and ask again.
+
+Small objects are a choking risk for a child under 3 or one who mouths things. Use big blocks.
 
 ## Common Misconceptions
-Children may confuse similar-looking numerals (6 and 9, or 2 and 5). They may not understand that a numeral represents a specific quantity. Some may reverse numerals (writing 7 backward).
+- Your child mixes up look-alikes, such as 6 and 9 or 2 and 5. Put them side by side, trace each and find one difference.
+- Your child counts up from 1 to work out a card. It is a fair way. Mix the cards and start with ones your child knows well.
+- Your child names the number but puts out another amount. Put dots on the back of the card and count them together.
+- Your child reads 10 as one and zero. Say it is ten when the two stand together, and show ten things.
+- Your child writes a number back to front. It is very common and not a sign that they do not know the number. Show where the pencil starts.
 
 ## Questions
 
 ```yaml
-- question: "A child sees the numeral '7' on a card and says 'seven' immediately. Then, when shown 7 blocks, they count them one by one instead of just holding up the '7' card. What is the child still missing?"
+- question: "A child sees the card 7 and says seven at once. Asked to put that many blocks by the card, the child puts out a handful without counting. What does the child still need to practice?"
   type: multiple-choice
-  options: ["The ability to recognize the written shape of the numeral 7", "The spoken number word for 7", "The connection between the numeral 7 and the quantity it represents", "Practice writing the numeral 7 correctly"]
+  options: ["Knowing what the written 7 looks like", "Saying the word seven", "Linking the 7 to seven real things", "Writing the number 7"]
   answer: 2
-  explanation: "This child has learned half of numeral recognition — they can match symbol to spoken word. But the critical third link is missing: understanding that the numeral 7 represents exactly seven of something. True numeral recognition requires a three-way connection: spoken word ↔ written symbol ↔ physical quantity. Symbol-to-name alone is not enough."
+  explanation: "The child can read the number, but the link to the amount may still be missing. Count seven blocks together, one at a time, and put the card beside them."
 
 - question: "Look at these numerals: 6 and 9. How can you tell them apart?"
   type: multiple-choice
   options:
     - "They are the same numeral written in different sizes"
-    - "The 6 has its round part at the bottom and the 9 has its round part at the top"
+    - "The 6 is round at the bottom and the 9 is round at the top"
     - "The 6 is bigger than the 9"
     - "You cannot tell them apart — they mean the same thing"
   answer: 1
-  explanation: "The numeral 6 has its round loop at the bottom (like a ball sitting on the ground), and the numeral 9 has its round loop at the top (like a balloon floating up). Even though they look like the same shape flipped upside down, they stand for different numbers. Learning to tell similar-looking numerals apart is an important part of number recognition."
+  explanation: "The numeral 6 has its round loop at the bottom (like a ball sitting on the ground), and the numeral 9 has its round loop at the top (like a balloon floating up). Even though they look like the same shape turned halfway around, they stand for different numbers. Learning to tell similar-looking numerals apart is an important part of number recognition."
 
 - question: "A numeral like '5' represents the same quantity whether it is written large or small, in red or blue, on paper or on a screen."
   type: true-false
@@ -71,8 +88,8 @@ Children may confuse similar-looking numerals (6 and 9, or 2 and 5). They may no
 
 You've been practicing the counting sequence — saying "one, two, three…" up to ten. That sequence lives in your voice and memory as sounds. A **numeral** is the written shape that goes with each of those sounds: the squiggle on paper we call "7," or the curve we call "3." Learning to recognize numerals means building a connection between the spoken number you already know and the written symbol you see.
 
-Think of numerals like letters of the alphabet: each one has a specific shape, and you learn to recognize it by sight through repeated practice. When you see the shape "5," you should be able to say "five" without counting anything. When someone says "eight," you should be able to point to the "8" card from a pile. Recognition means symbol-to-name; matching means name-to-symbol. Both directions matter and both build with the same tool: seeing the numeral many times in many places.
+Think of numerals like letters of the alphabet: each one has a specific shape, and you learn to recognize it by sight through repeated practice. When you see the shape "5," you should be able to say "five" without counting anything. When someone says "eight," you should be able to point to the "8" card from a pile. Finding a number that someone names is usually easier than saying its name. Practice both, with the number seen in many places.
 
 The most important connection is linking each numeral to a **quantity** — a real-world count. The numeral 4 doesn't just mean "four" as a word; it means exactly four of something: four fingers, four apples, four steps. When you lay out 6 counters and hold up the "6" card next to them, you are building the three-way link between the spoken word, the written symbol, and the physical amount. This three-way connection is what numerals are really for. Practicing it — pointing to objects while saying the name and showing the numeral — makes the connection automatic over time.
 
-Some numerals look alike and take extra practice to tell apart. The **6** and **9** look like each other flipped upside down; a helpful memory trick is that the bump on a 6 sits at the bottom, like a ball resting on the ground. The **2** and **5** can look similar at first glance; notice that the 2 curves down at the bottom while the 5 has a flat top. Reversed or "mirror" numerals — like writing a 7 backward — are very common and normal at this age. The brain hasn't yet locked in left-right orientation for symbols, and repeated practice with the correct form gradually corrects this on its own.
+Some numerals look alike and take extra practice to tell apart. Each of **6** and **9** looks like the other turned halfway around; a helpful memory trick is that the bump on a 6 sits at the bottom, like a ball resting on the ground. The **2** and **5** can look similar at first glance: a 2 has a round top and a flat bottom, and a 5 has a flat top and a round bottom. Reversed or "mirror" numerals — like writing a 7 backward — are very common and normal at this age. It does not mean the child cannot read the number. Show where the pencil starts and go on.

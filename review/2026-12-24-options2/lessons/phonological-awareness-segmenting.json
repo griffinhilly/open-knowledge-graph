@@ -1,0 +1,11 @@
+{
+ "id": "phonological-awareness-segmenting",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Because segmentation teaches children the sounds they need to match with letters when writing a word phonetically\"",
+   "new": "    - \"Because a child must hear each sound to pick its letter\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

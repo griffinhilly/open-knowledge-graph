@@ -1,0 +1,308 @@
+{
+ "topic": "left-and-right",
+ "understand": {
+  "sides": "left and right are the two sides of a body | each hand, foot, ear and eye is on one side",
+  "stay": "your left hand stays your left hand when you turn round",
+  "slow": "mixing them up is usual for years | practice only, no pass or fail",
+  "own": "child's own body only, everyone facing the same way | someone facing you has left and right the other way round; that comes much later",
+  "anchor": "one band on one wrist, always the same side, gives child something to look at"
+ },
+ "can": {
+  "use": {
+   "claim": "recognize",
+   "does": "uses the named hand or foot, looking at a band if needed"
+  },
+  "dress": {
+   "claim": "produce",
+   "does": "says which side goes in first while dressing"
+  },
+  "stay": {
+   "claim": "explain",
+   "does": "says that a left hand is still left after turning round"
+  },
+  "turn": {
+   "claim": "transfer",
+   "does": "says left or right as the guide on a walk"
+  },
+  "beside": {
+   "claim": "transfer",
+   "does": "puts a thing on own left or right side"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "band-hand",
+   "can": "use",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "job": [
+      "pat the cushion",
+      "wave to the window",
+      "pick up a sock",
+      "knock on the table"
+     ]
+    },
+    "rows": [
+     {
+      "side": "left",
+      "other": "right"
+     },
+     {
+      "side": "right",
+      "other": "left"
+     }
+    ]
+   },
+   "materials": "a loose cloth band or washable pen dot",
+   "setup": "put the band on child's left wrist, always the same side | say: this is your left; the other is your right | sit beside child, same way round | keep your own hands still",
+   "ask": "say: use your {side} hand to {job} | both hands free at the start",
+   "watch": [
+    {
+     "see": "uses the {side} hand, looks for the band first",
+     "means": "the band is doing its job: left has it, right does not",
+     "next": "keep the band for days; same side each time"
+    },
+    {
+     "see": "uses the other hand",
+     "means": "usual | may just be the hand child likes to use",
+     "next": "touch the {side} hand lightly and say: this one is {side}, that one is {other}"
+    },
+    {
+     "see": "uses both",
+     "means": "fun",
+     "next": "ask for one hand at a time"
+    },
+    {
+     "see": "does it without looking at the band",
+     "means": "may be starting to feel the side | or luck: with two hands, half of all guesses are right",
+     "next": "play again on other days, with left and right mixed"
+    }
+   ],
+   "safety": "band loose, off for sleep, not for a child who chews such things | never tie string round a wrist"
+  },
+  {
+   "id": "which-side-first",
+   "can": "dress",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "a sleeve",
+      "a shoe",
+      "a sock",
+      "a pant leg"
+     ],
+     "way": [
+      "putting it on",
+      "taking it off"
+     ]
+    }
+   },
+   "materials": "clothes at dressing time",
+   "setup": "sit behind or beside child | {thing} | {way}",
+   "ask": "ask: which side goes first, left or right? | child says it, then does it | whatever child does, name the side it was | shoes: look at the shape together to see which foot each one fits",
+   "watch": [
+    {
+     "see": "says a side, and uses it",
+     "means": "word and side may be coming together",
+     "next": "say the other side for the second one"
+    },
+    {
+     "see": "says one side, uses the other",
+     "means": "usual",
+     "next": "say with no fuss which side it was"
+    },
+    {
+     "see": "says: this one",
+     "means": "knows which, not the word yet",
+     "next": "give the word for that side"
+    },
+    {
+     "see": "puts a shoe on the wrong foot",
+     "means": "a second puzzle, apart from the words",
+     "next": "say: this shoe is for the other foot; swap it"
+    },
+    {
+     "see": "is in a hurry or cross",
+     "means": "not the moment",
+     "next": "just dress; you say the sides"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "turn-around",
+   "can": "stay",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "look": [
+      "the door",
+      "the window",
+      "the wall behind you both"
+     ]
+    },
+    "rows": [
+     {
+      "side": "left",
+      "other": "right"
+     },
+     {
+      "side": "right",
+      "other": "left"
+     }
+    ]
+   },
+   "materials": "the wrist band",
+   "setup": "stand side by side, facing the same way | child holds up the {side} hand and keeps it up | the band marks one hand only, so the hand that is up may be the one without it",
+   "ask": "say: keep it up and turn with me to {look} | ask: which hand is up now? how do you know? | answer: still the {side}; it goes round with the body",
+   "watch": [
+    {
+     "see": "says it is still the {side}, and shows how, such as by which hand has the band",
+     "means": "may see that sides belong to the body | the word alone may only repeat what you said",
+     "next": "ask: and if you lie down?"
+    },
+    {
+     "see": "says it is now the {other}",
+     "means": "may think the side belongs to the room",
+     "next": "look at the band: did it jump to the other hand? turn again slowly"
+    },
+    {
+     "see": "changes hands while turning",
+     "means": "a lot to do at once",
+     "next": "hold that hand and turn together"
+    },
+    {
+     "see": "spins",
+     "means": "fun",
+     "next": "spin, stop, then look for the band"
+    }
+   ],
+   "safety": "clear floor; turn slowly"
+  },
+  {
+   "id": "child-is-the-guide",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "where": [
+      "through your home",
+      "round the playground, away from the street",
+      "round chairs set out on the floor"
+     ],
+     "to": [
+      "a cushion",
+      "a toy left at the end",
+      "a place your child picks"
+     ]
+    }
+   },
+   "materials": "the wrist band",
+   "setup": "{where} | going to: {to} | child in front, you just behind, both facing the same way",
+   "ask": "child says at each corner: left, right or straight on | you do what is said, stopping before you bump into anything | child may point as well; if word and arm differ, follow the arm",
+   "watch": [
+    {
+     "see": "says a side and points the same way",
+     "means": "word and side may fit",
+     "next": "ask for two turns ahead"
+    },
+    {
+     "see": "says one side, points the other way",
+     "means": "the arm often knows first",
+     "next": "go where the arm points and say the name of that side"
+    },
+    {
+     "see": "only points",
+     "means": "fine | the word comes later",
+     "next": "you say the word each time"
+    },
+    {
+     "see": "says: this way",
+     "means": "has the plan, not the word",
+     "next": "ask: is that the band side? then it is left"
+    }
+   ],
+   "safety": "never on a street or in a parking lot | clear floor | hold hands near cars"
+  },
+  {
+   "id": "beside-me",
+   "can": "beside",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "a cup",
+      "a sock",
+      "a soft toy",
+      "a book"
+     ]
+    },
+    "rows": [
+     {
+      "side": "left",
+      "other": "right"
+     },
+     {
+      "side": "right",
+      "other": "left"
+     }
+    ]
+   },
+   "materials": "an unbreakable one of these: {thing}",
+   "setup": "child sits on the floor, legs forward, band on, thing in the lap | adult sits behind or beside, same way round, hands still",
+   "ask": "say: put it on your {side} side | then child tells you where to put it: on child's left or right",
+   "watch": [
+    {
+     "see": "puts it on the {side} side",
+     "means": "may use the side for places near the body",
+     "next": "ask: what is on your other side?"
+    },
+    {
+     "see": "puts it in front",
+     "means": "heard: near me",
+     "next": "touch the {side} knee: next to this one"
+    },
+    {
+     "see": "puts it on the {other} side",
+     "means": "usual",
+     "next": "move it over; look at the band together"
+    },
+    {
+     "see": "puts it on your side",
+     "means": "may be thinking of you",
+     "next": "say: that is by me; now by you"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "left and right on a person or picture facing the child": "hard for most children until much later; builds in the mirror mistake",
+  "any score or screen task": "practice only at this age",
+  "the L-shape hand trick as a card": "needs a child who knows which way an L faces",
+  "Simon Says face to face": "the leader looks like a mirror; play it side by side"
+ }
+}

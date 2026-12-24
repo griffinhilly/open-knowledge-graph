@@ -1,0 +1,519 @@
+{
+ "topic": "noun-phrases",
+ "understand": {
+  "what": "a noun phrase, also called a noun group, is a noun with all the words that belong to it: the tall girl by the gate",
+  "head": "one noun is the main one: the phrase names that kind of thing: a box of old toys is a box",
+  "both": "words can stand before the main noun and after it",
+  "test": "put one small word such as it, he, she or they in place of the whole group; if words are left over that make no sense, the group was cut too short",
+  "inside": "a noun phrase can hold a smaller one: the gate stands inside the girl by the gate",
+  "one": "in many grammar books a single noun or pronoun counts as a noun phrase too"
+ },
+ "can": {
+  "whole": {
+   "claim": "recognize",
+   "does": "finds where the group begins and ends"
+  },
+  "head": {
+   "claim": "recognize",
+   "does": "finds the main noun of a group"
+  },
+  "grow": {
+   "claim": "produce",
+   "does": "makes a noun phrase longer on both sides"
+  },
+  "pick": {
+   "claim": "transfer",
+   "does": "uses a noun phrase so that somebody finds the right thing"
+  },
+  "two": {
+   "claim": "explain",
+   "does": "shows two ways to read a sentence"
+  }
+ },
+ "errors": {
+  "stops-too-early": {
+   "looks": "picks the tall girl and leaves out by the gate",
+   "suggests": "may think the group ends at the noun",
+   "next": "say it with she: she by the gate waved; what is left over?"
+  },
+  "takes-too-much": {
+   "looks": "picks a part that holds the verb",
+   "suggests": "may take the first half of the sentence",
+   "next": "ask: which word tells what is done? it does not belong"
+  },
+  "leaves-the-front-out": {
+   "looks": "leaves out the, my or three",
+   "suggests": "may look at the noun and what follows",
+   "next": "say it with it: my it broke"
+  },
+  "takes-the-nearest-noun": {
+   "looks": "taps a noun inside the added part",
+   "suggests": "may take the last noun, or the one that catches the eye",
+   "next": "ask: what is it: a box or toys?"
+  },
+  "takes-the-helper-noun": {
+   "looks": "taps a word in front of the main noun: chocolate in a chocolate cake, garden in the garden gate",
+   "suggests": "it can name a thing by itself; here it only tells which cake or which gate",
+   "next": "ask: which kind of thing is it?"
+  },
+  "taps-another-word": {
+   "looks": "taps some other word",
+   "suggests": "may be guessing, or may not know the test yet",
+   "next": "say the test for each word in turn"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-words-belong",
+   "can": "whole",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "swap",
+    "items": [
+     {
+      "id": "gate",
+      "show": "The tall girl by the gate waved. She waved.",
+      "a": "the tall girl by the gate",
+      "no": {
+       "the tall girl": "stops-too-early",
+       "the tall girl by the gate waved": "takes-too-much"
+      }
+     },
+     {
+      "id": "bikes",
+      "show": "My two old bikes broke down. They broke down.",
+      "a": "my two old bikes",
+      "no": {
+       "two old bikes": "leaves-the-front-out",
+       "my two old bikes broke": "takes-too-much"
+      }
+     },
+     {
+      "id": "dog",
+      "show": "We fed the dog that bit me. We fed it.",
+      "a": "the dog that bit me",
+      "no": {
+       "the dog": "stops-too-early",
+       "the dog that": "stops-too-early"
+      }
+     },
+     {
+      "id": "soup",
+      "show": "Hot soup burns. It burns.",
+      "a": "hot soup",
+      "no": {
+       "soup burns": "takes-too-much",
+       "hot soup burns": "takes-too-much"
+      }
+     },
+     {
+      "id": "men",
+      "show": "Two men in red hats sang. They sang.",
+      "a": "two men in red hats",
+      "no": {
+       "two men": "stops-too-early",
+       "men in red hats": "leaves-the-front-out"
+      }
+     },
+     {
+      "id": "hill",
+      "show": "Snow fell on the hill behind our school. Snow fell on it.",
+      "a": "the hill behind our school",
+      "no": {
+       "the hill": "stops-too-early",
+       "hill behind our school": "leaves-the-front-out"
+      }
+     },
+     {
+      "id": "ana",
+      "show": "Ana laughed at me. She laughed at me.",
+      "a": "Ana",
+      "no": {
+       "Ana laughed": "takes-too-much",
+       "Ana laughed at me": "takes-too-much"
+      }
+     },
+     {
+      "id": "cat",
+      "show": "His cat ran out. It ran out.",
+      "a": "his cat",
+      "no": {
+       "cat ran out": "takes-too-much",
+       "his cat ran": "takes-too-much"
+      }
+     },
+     {
+      "id": "cup",
+      "show": "She broke the cup with a blue rim. She broke it.",
+      "a": "the cup with a blue rim",
+      "no": {
+       "the cup": "stops-too-early",
+       "cup with a blue rim": "leaves-the-front-out"
+      }
+     },
+     {
+      "id": "kids",
+      "show": "The kids slept in the back of the bus. They slept in the back of the bus.",
+      "a": "the kids",
+      "no": {
+       "the kids slept": "takes-too-much",
+       "kids slept in the back": "takes-too-much"
+      }
+     },
+     {
+      "id": "key",
+      "show": "I need a key for this door. I need it.",
+      "a": "a key for this door",
+      "no": {
+       "a key": "stops-too-early",
+       "key for this door": "leaves-the-front-out"
+      }
+     },
+     {
+      "id": "bird",
+      "show": "That bird sings all night. It sings all night.",
+      "a": "that bird",
+      "no": {
+       "bird": "leaves-the-front-out",
+       "that bird sings": "takes-too-much"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-main-noun",
+   "can": "head",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "tapWord",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "head",
+    "items": [
+     {
+      "s": "the tall woman in a red coat",
+      "a": "woman",
+      "no": {
+       "coat": "takes-the-nearest-noun"
+      }
+     },
+     {
+      "s": "a box of old toys",
+      "a": "box",
+      "no": {
+       "toys": "takes-the-nearest-noun"
+      }
+     },
+     {
+      "s": "my brother's new bike",
+      "a": "bike",
+      "no": {
+       "brother's": "takes-the-helper-noun"
+      }
+     },
+     {
+      "s": "that road to the village",
+      "a": "road",
+      "no": {
+       "village": "takes-the-nearest-noun"
+      }
+     },
+     {
+      "s": "a picture of my aunt",
+      "a": "picture",
+      "no": {
+       "aunt": "takes-the-nearest-noun"
+      }
+     },
+     {
+      "s": "every student who won a prize",
+      "a": "student",
+      "no": {
+       "prize": "takes-the-nearest-noun"
+      }
+     },
+     {
+      "s": "a chocolate cake with nuts",
+      "a": "cake",
+      "no": {
+       "chocolate": "takes-the-helper-noun",
+       "nuts": "takes-the-nearest-noun"
+      }
+     },
+     {
+      "s": "the yellow school bus outside",
+      "a": "bus",
+      "no": {
+       "school": "takes-the-helper-noun"
+      }
+     },
+     {
+      "s": "some birds on a wire",
+      "a": "birds",
+      "no": {
+       "wire": "takes-the-nearest-noun"
+      }
+     },
+     {
+      "s": "her library book about whales",
+      "a": "book",
+      "no": {
+       "library": "takes-the-helper-noun",
+       "whales": "takes-the-nearest-noun"
+      }
+     },
+     {
+      "s": "those keys under your hat",
+      "a": "keys",
+      "no": {
+       "hat": "takes-the-nearest-noun"
+      }
+     },
+     {
+      "s": "an apple tree near two lakes",
+      "a": "tree",
+      "no": {
+       "apple": "takes-the-helper-noun",
+       "lakes": "takes-the-nearest-noun"
+      }
+     },
+     {
+      "s": "the garden gate behind our house",
+      "a": "gate",
+      "no": {
+       "garden": "takes-the-helper-noun",
+       "house": "takes-the-nearest-noun"
+      }
+     },
+     {
+      "s": "those three stone steps",
+      "a": "steps",
+      "no": {
+       "stone": "takes-the-helper-noun"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "grow-it-and-shrink-it",
+   "can": "grow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "dog",
+      "v": "barked",
+      "ex": "my old dog with one white ear barked"
+     },
+     {
+      "n": "boats",
+      "v": "sank",
+      "ex": "the three small boats that we built sank"
+     },
+     {
+      "n": "robot",
+      "v": "sneezed",
+      "ex": "a rusty robot from the attic sneezed"
+     },
+     {
+      "n": "shoes",
+      "v": "vanished",
+      "ex": "both muddy shoes by the door vanished"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write in the middle of a line: {n} | write after it: {v}",
+   "ask": "in turns, child and you add one word or group that belongs to the {n}: in front or behind | read it aloud each time; {v} stays at the end | one that is grown up: {ex} | then child covers the whole group with a finger and says one small word for it: it or they | stop when it is too long to say in one breath",
+   "watch": [
+    {
+     "see": "adds in front and behind",
+     "means": "may know that the group goes on after the noun",
+     "next": "ask: which part helps most to find the right one?"
+    },
+    {
+     "see": "adds only in front",
+     "means": "adjectives come first to mind",
+     "next": "start one: the {n} with ... or the {n} that ..."
+    },
+    {
+     "see": "adds something to {v}, such as loudly",
+     "means": "a good sentence; the word belongs to the verb",
+     "next": "ask: does it tell about the {n} or about what happens?"
+    },
+    {
+     "see": "covers too little",
+     "means": "the group may seem to end at the noun",
+     "next": "read it with it or they: what is left over?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "find-the-one-i-mean",
+   "can": "pick",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "socks",
+      "ex": "the gray sock with a hole"
+     },
+     {
+      "things": "spoons",
+      "ex": "the big spoon made of wood"
+     },
+     {
+      "things": "books",
+      "ex": "the thin book with a whale on it"
+     },
+     {
+      "things": "leaves",
+      "ex": "the long leaf with brown spots"
+     }
+    ]
+   },
+   "materials": "five {things}, all a little different",
+   "setup": "lay the five {things} side by side | child picks one in secret",
+   "ask": "child names it with one group of words, no pointing, no word for its place in the row, such as first or left; you pick it up | for example: {ex} | then you name one and child finds it | ask: what is the shortest group that still finds it?",
+   "watch": [
+    {
+     "see": "gives just enough for one to fit",
+     "means": "may see what the added words are for",
+     "next": "add two more {things} that are nearly the same"
+    },
+    {
+     "see": "gives too little, and two fit",
+     "means": "may not look at the others",
+     "next": "pick up both and say: I found two"
+    },
+    {
+     "see": "gives far more than needed",
+     "means": "a full picture is fine",
+     "next": "ask: which words could go?"
+    },
+    {
+     "see": "uses that one or this one",
+     "means": "pointing with words",
+     "next": "say: my eyes are shut"
+    }
+   ],
+   "safety": "leaves: only plants you know, nothing in the mouth, wash hands after"
+  },
+  {
+   "id": "two-stories-in-one",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "Sami tickled the cat with the feather.",
+      "two": "Sami uses a feather to tickle; or the cat has a feather",
+      "n": "cat",
+      "test": "Sami tickled it with the feather; or: Sami tickled it"
+     },
+     {
+      "line": "Lena drew the girl with the crayon.",
+      "two": "Lena uses a crayon to draw; or the girl holds a crayon",
+      "n": "girl",
+      "test": "Lena drew her with the crayon; or: Lena drew her"
+     },
+     {
+      "line": "We waved at the man with the flag.",
+      "two": "we use a flag to wave; or the man has a flag",
+      "n": "man",
+      "test": "we waved at him with the flag; or: we waved at him"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {line}",
+   "ask": "ask: can you draw two different pictures for this? | the two: {two} | ask: in which picture do the last words belong to the {n}? | test: put one small word in place of the group: {test} | last: child rewrites it so that only one picture fits",
+   "watch": [
+    {
+     "see": "draws both and says what the last words belong to",
+     "means": "may see how groups make meaning",
+     "next": "look for a headline that can be read in two ways"
+    },
+    {
+     "see": "sees one picture only",
+     "means": "most readers do at first",
+     "next": "draw the other one and ask: does that fit too?"
+    },
+    {
+     "see": "says one of the two is silly",
+     "means": "may be so; the words still allow it",
+     "next": "ask: which word would you change?"
+    },
+    {
+     "see": "mends it by turning it around",
+     "means": "a fine way",
+     "next": "read it to somebody else as a test"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "names for the parts, such as modifier or relative clause": "the child needs the group, not the terms",
+  "counting noun phrases in a sentence": "groups sit inside groups, and books count in different ways"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Noun_phrase",
+  "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/noun-phrases"
+ ],
+ "lines": {
+  "swap.gate": "which words does she stand for?",
+  "swap.gate.why": "by the gate tells which girl, so it belongs to the group; waved is what she did",
+  "swap.bikes": "which words does they stand for?",
+  "swap.bikes.why": "my and two belong to the bikes; broke is what happened",
+  "swap.dog": "which words does it stand for?",
+  "swap.dog.why": "that bit me tells which dog, so it belongs to the group",
+  "swap.soup": "which words does it stand for?",
+  "swap.soup.why": "hot tells what kind of soup; burns is what it does",
+  "swap.men": "which words does they stand for?",
+  "swap.men.why": "two and in red hats tell how many and which men; sang is what they did",
+  "swap.hill": "which words does it stand for?",
+  "swap.hill.why": "behind our school tells which hill; on is still there in the second sentence",
+  "swap.ana": "which words does she stand for?",
+  "swap.ana.why": "one name can do the job of a whole group",
+  "swap.cat": "which words does it stand for?",
+  "swap.cat.why": "his tells whose cat it is, so it belongs to the group",
+  "swap.cup": "which words does it stand for?",
+  "swap.cup.why": "the belongs in front, and with a blue rim tells which cup",
+  "swap.kids": "which words does they stand for?",
+  "swap.kids.why": "slept is what they did; the rest tells where",
+  "swap.key": "which words does it stand for?",
+  "swap.key.why": "for this door tells what kind of key; a opens the group",
+  "swap.bird": "which words does it stand for?",
+  "swap.bird.why": "that tells which bird; sings is what it does",
+  "head": "this is one group of words; what kind of thing does it name? find the main noun",
+  "head.why": "ask: what is it? one noun answers; the words around it tell which one, whose or how many"
+ }
+}

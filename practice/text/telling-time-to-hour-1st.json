@@ -1,0 +1,133 @@
+{
+ "title": "How clock hands move on the hour",
+ "intro": "Your child is learning that while the long hand goes once around, the short hand creeps slowly from one number to the next. A long hand at 12 means no minutes past, so the time is 3:00 rather than 3:12.",
+ "errors": {
+  "swaps-the-hands": {
+   "means": "Your child may think the long hand names the hour.",
+   "next": "Compare the lengths of the hands and say, \"Short hand, hour.\""
+  },
+  "one-hour-off": {
+   "means": "Your child may have looked quickly, or missed the number.",
+   "next": "Trace the short hand to its number."
+  }
+ },
+ "tasks": {
+  "set-the-clock": {
+   "title": "Set the clock",
+   "materials": "A paper plate or paper circle with 1 to 12, and a clearly long hand and a clearly short hand cut from paper.",
+   "setup": "Start with {start}.",
+   "say": "\"Make it {h} o'clock.\" Then ask, \"How did you know where each hand goes?\" The answer: short hand on {h}, long hand on 12.",
+   "watch": [
+    {
+     "see": "Puts the short hand on {h} and the long hand on 12.",
+     "means": "Your child may know what each hand does.",
+     "next": "Ask for the hour that comes next."
+    },
+    {
+     "see": "Puts the long hand on {h} and the short hand on 12.",
+     "means": "Your child may have the hands swapped.",
+     "next": "Lay the hands side by side and name them by length."
+    },
+    {
+     "see": "Puts both hands on {h}.",
+     "means": "Your child may know the number matters and not yet what 12 does.",
+     "next": "Ask, \"How do we show no minutes past?\""
+    },
+    {
+     "see": "Sets one hand and stops.",
+     "means": "It is half done. Notice which hand came first.",
+     "next": "Ask, \"Where does the other one rest on the hour?\""
+    }
+   ]
+  },
+  "floor-clock": {
+   "title": "Walk a floor clock",
+   "materials": "12 pieces of paper numbered 1 to 12, or chalk outdoors.",
+   "setup": "Make a big circle on the floor, like a clock. Your child is the {role} and you are the other hand. The long hand stands by the numbers, and the short hand stands nearer the middle.",
+   "say": "\"Stand where the hands point at {h} o'clock.\" Then ask, \"One hour goes by. Where will each of us end up, and how do we get there?\" Then walk it: the long hand goes all the way around and the short hand creeps to the next number. The answer: long hand back at 12, short hand at {k}.",
+   "watch": [
+    {
+     "see": "Says both end places before walking.",
+     "means": "Your child may see how the two hands work together.",
+     "next": "Ask about two hours going by: how many laps, and which number?"
+    },
+    {
+     "see": "Says or shows the long hand going only to the next number.",
+     "means": "Your child may think both hands move the same way.",
+     "next": "Walk one lap slowly while the short hand takes tiny steps."
+    },
+    {
+     "see": "Says or shows the short hand waiting, then jumping at the end.",
+     "means": "Your child may think the hour hand jumps.",
+     "next": "Walk again, stop halfway and ask where the short hand is now."
+    },
+    {
+     "see": "Runs around and around.",
+     "means": "The running may be the fun part.",
+     "next": "Your child stays the long hand, or swaps to it. Call out the hour at each pass of 12."
+    }
+   ],
+   "safety": "Tape the paper down so it does not slip and clear the floor space. Use chalk only away from traffic. Chalk is not for a child who puts it in the mouth. Draw away from traffic."
+  },
+  "not-yet": {
+   "title": "Between two hours",
+   "materials": "A paper plate or paper circle with 1 to 12, and a clearly long hand and a clearly short hand cut from paper.",
+   "setup": "Put the short hand halfway between {h} and {k}, and the long hand at 6.",
+   "say": "\"Which o'clock has gone by? Which is coming?\" Then ask, \"Where must the long hand go for exactly {k}?\" The answer: {h} has gone by, {k} is coming, and the long hand goes on around to 12.",
+   "watch": [
+    {
+     "see": "Says {h} has gone by and {k} is coming.",
+     "means": "Your child may see the short hand as moving all the time.",
+     "next": "Move the short hand close to {k} and the long hand to 11, and ask, \"Nearly what time?\""
+    },
+    {
+     "see": "Says {k} has gone by already.",
+     "means": "Your child may go to the bigger number.",
+     "next": "Start at {h} exactly, move both hands slowly and stop halfway."
+    },
+    {
+     "see": "Says 6 o'clock.",
+     "means": "The long hand may be the one being read.",
+     "next": "Cover the long hand and ask about the short one."
+    },
+    {
+     "see": "Says the clock is broken or wrong.",
+     "means": "Your child may think the short hand must sit on a number.",
+     "next": "Look at a real clock, or a clock app with hands, at two times in one afternoon."
+    }
+   ]
+  },
+  "toy-reads-it": {
+   "title": "Correct the toy",
+   "materials": "A paper plate or paper circle with 1 to 12, and a clearly long hand and a clearly short hand cut from paper. Also {who}.",
+   "setup": "Put the short hand on {h} and the long hand on 12. The one learning to tell time is {who}.",
+   "say": "In a toy voice, say, \"The hands point to {h} and 12, so it is {h}-twelve.\" Ask your child, \"What would you tell the toy?\" The answer: it is {h} o'clock, and the long hand at 12 means no minutes past.",
+   "watch": [
+    {
+     "see": "Says it is {h} o'clock and tells what the 12 means.",
+     "means": "Your child may know the two hands do different jobs.",
+     "next": "Let the toy make a new mistake for your child to find."
+    },
+    {
+     "see": "Says it is {h} o'clock but not why.",
+     "means": "Your child may read the clock well, and the reason can come later.",
+     "next": "Ask, \"So what is the long hand telling us?\""
+    },
+    {
+     "see": "Agrees with the toy.",
+     "means": "Each hand may look like just a number to read.",
+     "next": "Show how a phone would write it: {h}:00."
+    },
+    {
+     "see": "Says it is 12 o'clock.",
+     "means": "Your child may be reading the long hand.",
+     "next": "Take off the long hand and read what is left."
+    }
+   ]
+  },
+  "pick-the-clock": {
+   "title": "Pick the clock",
+   "about": "This checks whether your child can pick the clock that shows the hour you hear."
+  }
+ }
+}

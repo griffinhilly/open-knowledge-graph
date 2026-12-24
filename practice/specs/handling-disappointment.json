@@ -1,0 +1,495 @@
+{
+ "topic": "handling-disappointment",
+ "understand": {
+  "what": "disappointed = let down, because something you hoped for did not come",
+  "real": "it may hurt a lot or a little; nobody has to compare it with worse things",
+  "pass_": "for many people it gets smaller with time; some come back for a while",
+  "ways": "what can help: name what you had hoped for most, tell somebody, do something else for a while, look for a part that can be saved",
+  "best": "often one part was the best; that part may still be possible in another way",
+  "not_you": "not being picked says something about one choice on one day, not about what you are worth",
+  "promise": "when a grown-up breaks promises again and again, that is not something a child has to handle well; you may say it, and tell somebody else"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells a hope that fell through from a worry and from being stuck"
+  },
+  "part": {
+   "claim": "transfer",
+   "does": "finds the best part of a lost plan and what can be saved"
+  },
+  "time": {
+   "claim": "explain",
+   "does": "draws how a let-down can change over days"
+  },
+  "promise": {
+   "claim": "explain",
+   "does": "tells bad luck from a promise that is broken again and again"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "may tell of a small one, if wanted"
+  }
+ },
+ "errors": {
+  "mixes-before-and-after": {
+   "looks": "mixes something that may come with something that is over",
+   "suggests": "both feel bad",
+   "next": "ask: has it happened already?"
+  },
+  "mixes-let-down-and-stuck": {
+   "looks": "mixes a lost hope with a job that will not work",
+   "suggests": "the words are often used for both",
+   "next": "ask: is there still something to try with your hands?"
+  },
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and say what makes it belong there"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-going-on",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "going",
+    "groups": {
+     "fell": "a hope that did not come true",
+     "may": "something that may still go wrong",
+     "stuck": "a job that will not work"
+    },
+    "items": [
+     {
+      "t": "The trip is called off because of snow.",
+      "g": "fell",
+      "e": {
+       "may": "mixes-before-and-after",
+       "stuck": "mixes-let-down-and-stuck"
+      }
+     },
+     {
+      "t": "I was not picked for the play.",
+      "g": "fell",
+      "e": {
+       "may": "mixes-before-and-after",
+       "stuck": "mixes-let-down-and-stuck"
+      }
+     },
+     {
+      "t": "My friend cannot come after all.",
+      "g": "fell",
+      "e": {
+       "may": "mixes-before-and-after",
+       "stuck": "mixes-let-down-and-stuck"
+      }
+     },
+     {
+      "t": "The store sold the last one an hour ago.",
+      "g": "fell",
+      "e": {
+       "may": "mixes-before-and-after",
+       "stuck": "mixes-let-down-and-stuck"
+      }
+     },
+     {
+      "t": "We lost the last game of the year.",
+      "g": "fell",
+      "e": {
+       "may": "mixes-before-and-after",
+       "stuck": "mixes-let-down-and-stuck"
+      }
+     },
+     {
+      "t": "My birthday is over, and no letter came.",
+      "g": "fell",
+      "e": {
+       "may": "mixes-before-and-after",
+       "stuck": "mixes-let-down-and-stuck"
+      }
+     },
+     {
+      "t": "The show was full, and we were sent home.",
+      "g": "fell",
+      "e": {
+       "may": "mixes-before-and-after",
+       "stuck": "mixes-let-down-and-stuck"
+      }
+     },
+     {
+      "t": "Tomorrow I have to read aloud.",
+      "g": "may",
+      "e": {
+       "fell": "mixes-before-and-after"
+      }
+     },
+     {
+      "t": "The list of players goes up tonight.",
+      "g": "may",
+      "e": {
+       "fell": "mixes-before-and-after"
+      }
+     },
+     {
+      "t": "What if nobody comes to my party?",
+      "g": "may",
+      "e": {
+       "fell": "mixes-before-and-after"
+      }
+     },
+     {
+      "t": "What if I forget my words on stage?",
+      "g": "may",
+      "e": {
+       "fell": "mixes-before-and-after"
+      }
+     },
+     {
+      "t": "There are dark clouds, and we want to swim later.",
+      "g": "may",
+      "e": {
+       "fell": "mixes-before-and-after"
+      }
+     },
+     {
+      "t": "On Friday we hear who won the contest.",
+      "g": "may",
+      "e": {
+       "fell": "mixes-before-and-after"
+      }
+     },
+     {
+      "t": "My hamster is ill. We are on the way to the vet.",
+      "g": "may",
+      "e": {
+       "fell": "mixes-before-and-after"
+      }
+     },
+     {
+      "t": "The knot gets tighter each time I pull.",
+      "g": "stuck",
+      "e": {
+       "fell": "mixes-let-down-and-stuck"
+      }
+     },
+     {
+      "t": "I have read this line four times and do not get it.",
+      "g": "stuck",
+      "e": {
+       "fell": "mixes-let-down-and-stuck"
+      }
+     },
+     {
+      "t": "The tower falls at the sixth block, again.",
+      "g": "stuck",
+      "e": {
+       "fell": "mixes-let-down-and-stuck"
+      }
+     },
+     {
+      "t": "The lid of the jar will not turn.",
+      "g": "stuck",
+      "e": {
+       "fell": "mixes-let-down-and-stuck"
+      }
+     },
+     {
+      "t": "The zipper catches on the same tooth.",
+      "g": "stuck",
+      "e": {
+       "fell": "mixes-let-down-and-stuck"
+      }
+     },
+     {
+      "t": "The glue does not hold the wing.",
+      "g": "stuck",
+      "e": {
+       "fell": "mixes-let-down-and-stuck"
+      }
+     },
+     {
+      "t": "My loops come undone before the bow is tied.",
+      "g": "stuck",
+      "e": {
+       "fell": "mixes-let-down-and-stuck"
+      }
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "the-best-part",
+   "can": "part",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Ana",
+      "story": "Ana has counted the days to the beach. Now the car is broken.",
+      "ideas": "being with her cousin: a call, a visit; the sea: gone for now; sand and water: a bowl on the step, with a grown-up beside it"
+     },
+     {
+      "who": "Ben",
+      "story": "Ben wanted to be the lion in the play. He is a tree.",
+      "ideas": "roaring: a lion show at home; being on stage: he still is; the mane: he can make one"
+     },
+     {
+      "who": "Mia",
+      "story": "Mia's best friend is ill on the day of the party.",
+      "ideas": "cake with her friend: a piece kept in the freezer; showing the new room: next week; the friend being there today: gone"
+     },
+     {
+      "who": "Omar",
+      "story": "Omar has saved for a game. It costs more than it did last week.",
+      "ideas": "playing it: at a friend's or from the library; owning it: some weeks later; having it today: gone"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "say: {story}",
+   "ask": "ask: what might {who} have looked forward to most? find three different things | for each: is that gone, or could it come in another way? | some ideas: {ideas} | then: what if {who} does not want any of that today? answer: that is all right; first a while of being sad, ideas can wait | ask: what would not help to hear now?",
+   "watch": [
+    {
+     "see": "finds a part that can be saved, and a part that is gone",
+     "means": "may see a plan in pieces",
+     "next": "ask: which one would you try for first?"
+    },
+    {
+     "see": "jumps to a solution",
+     "means": "wants it to be good again",
+     "next": "ask: what about the sad part? may it stay for a while?"
+    },
+    {
+     "see": "says: it is all ruined",
+     "means": "that is how it feels in the first hour",
+     "next": "say: it may feel like that; let us leave the paper here and look at it later"
+    },
+    {
+     "see": "says it is not so bad, others have it worse",
+     "means": "may have heard that often",
+     "next": "say: somebody else's trouble does not make this one smaller"
+    }
+   ],
+   "safety": "stories only | no: cheer up; no: at least"
+  },
+  {
+   "id": "a-line-through-the-week",
+   "can": "time",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Kim",
+      "days": "Monday to Sunday",
+      "story": "On Monday Kim hears that she is not on the team.",
+      "again": "on Wednesday the others wear their new shirts"
+     },
+     {
+      "who": "Finn",
+      "days": "Saturday to the next Saturday",
+      "story": "On Saturday Finn's dog show is called off.",
+      "again": "somebody asks: and, how was it?"
+     },
+     {
+      "who": "Zoe",
+      "days": "Friday to the next Friday",
+      "story": "On Friday Zoe hears that her aunt cannot come this summer.",
+      "again": "a postcard comes with the place where they wanted to go"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "draw a line from left to right with the days on it: {days} | up means very let down, down means hardly at all | say: {story}",
+   "ask": "each draws how it might go for {who}; do not look at each other's | compare: where do they differ? what might make it go up again on some day? | some answers: {again} | what might bring it down? | say: no line is the right one; it can go faster or slower, and it can come back for a while",
+   "watch": [
+    {
+     "see": "draws ups and downs and gives reasons",
+     "means": "may know that feelings move",
+     "next": "ask: what could a friend do on the worst day?"
+    },
+    {
+     "see": "draws a line that never goes down",
+     "means": "it can feel endless",
+     "next": "ask: how was it with something from last year? | your child's own line looks like that for weeks: talk with the child's doctor"
+    },
+    {
+     "see": "draws it down to nothing at once",
+     "means": "thinks one has to be over it, or it is so for them",
+     "next": "say: that can be; for others it takes longer"
+    },
+    {
+     "see": "begins to draw own line",
+     "means": "has something in mind",
+     "next": "let your child; ask nothing, or: do you want to tell me about it?"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "stories first; own things only if your child wants to"
+  },
+  {
+   "id": "bad-luck-or-broken-word",
+   "can": "promise",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Leo",
+      "story": "Leo's father wanted to come to the game. His bus stood in the snow for two hours.",
+      "think": "bad luck; Leo can still be let down",
+      "say": "I looked for you the whole time; can you come next Saturday?"
+     },
+     {
+      "who": "Eva",
+      "story": "Eva's father has said four times: next weekend we go fishing. Each time he forgot.",
+      "think": "a promise broken again and again; Eva has not done anything wrong, and it is not her job to wait with a smile",
+      "say": "if she feels safe with him: you said it four times; I do not believe it any more, and that hurts; or she tells another grown-up: it makes me sad each time"
+     },
+     {
+      "who": "Nia",
+      "story": "Nia's aunt had said: maybe we can go to the zoo. Then she had to work.",
+      "think": "maybe is not a promise, though Nia heard one",
+      "say": "when you say maybe, I hope for it very much; can you tell me when you know?"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: {story}",
+   "ask": "ask: was that bad luck, or did somebody break a promise? what would you like to know before you say? | our thoughts: {think} | ask: what could {who} say, and to whom? | one way: {say} | say: a child does not have to be good at being let down by grown-ups",
+   "watch": [
+    {
+     "see": "asks what happened before",
+     "means": "looks at the pattern",
+     "next": "ask: what would a good excuse sound like, and what would come after it?"
+    },
+    {
+     "see": "says {who} must understand it",
+     "means": "wants to be fair to the grown-up",
+     "next": "say: {who} can understand it and still be sad or cross"
+    },
+    {
+     "see": "says: they never keep their word",
+     "means": "may speak of somebody they know",
+     "next": "listen; do not defend anybody at once; ask: what would you like me to do?"
+    },
+    {
+     "see": "asks whether you do that too",
+     "means": "trusts you with a hard question",
+     "next": "answer truthfully; if you did: say what you will do about it, small and sure"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "you make no promise in this talk that you cannot keep"
+  },
+  {
+   "id": "a-small-one-of-mine",
+   "can": "own",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "when": "on a walk",
+      "mine": "the bakery had no more of my favorite bread"
+     },
+     {
+      "when": "while you wash up together",
+      "mine": "I wanted to finish my book last night and fell asleep"
+     },
+     {
+      "when": "on the bus or in the car",
+      "mine": "I had looked forward to a quiet hour, and the phone rang the whole time"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "{when} | not when your child has just been let down",
+   "ask": "you begin with a small one of your own, such as: {mine} | say what you had hoped for, how it was, and what you did, also if it did not help | then: would you like to tell one? no is fine | your child tells: you listen; you say back what it had hoped for; no advice unless it is asked for",
+   "watch": [
+    {
+     "see": "tells one",
+     "means": "trusts you",
+     "next": "say: you really wanted that | ask: would you like an idea, or just that I know?"
+    },
+    {
+     "see": "tells a big one",
+     "means": "needs time",
+     "next": "stay; put other things away; ask: what would help now?"
+    },
+    {
+     "see": "says no, or changes the subject",
+     "means": "does not want to now",
+     "next": "leave it; you have shown how it can be told"
+    },
+    {
+     "see": "says: I never hope for anything",
+     "means": "may protect itself",
+     "next": "say: that sounds as if you have been let down a lot; I am glad you tell me | keep an eye on it; if it lasts two weeks, or nothing is fun any more: call your child's doctor"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "says they want to die, or want to hurt themselves",
+     "means": "some young children do say this; it does not always mean what an adult would mean | always taken seriously, also when it seems a joke",
+     "next": "911 or the emergency room now if child has hurt themselves or is in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if child is hard to wake, has a seizure or struggles to breathe | then: stay calm and keep child with you; do not leave child alone | say: I am glad you told me; I will help you | ask once, calmly, in plain words: what do you mean? what made you feel like that? | do not say: you do not mean that | call or text 988 in the US, day or night, for advice as a parent or carer, and call child's doctor today | with child beside you, or with another grown-up's help, put out of reach: all medicines, cleaning products, sharp things, cords, ropes and belts | guns: out of the home if possible; if not, unloaded, locked, bullets locked apart"
+    }
+   ],
+   "safety": "no grown-up worries that your child would have to carry"
+  }
+ ],
+ "left_out": {
+  "what a friend could say": "empathy-understanding-how-others-feel has how-did-that-land",
+  "being stuck": "feeling-frustrated-and-why",
+  "did the child take it well?": "never scored",
+  "famous people who failed first": "it makes a let-down count only if one wins later"
+ },
+ "sources": [
+  "https://childmind.org/article/how-to-help-your-kids-handle-disappointment/"
+ ],
+ "lines": {
+  "going": "what is going on here?",
+  "going.fell": "something was hoped for, and now it is clear that it will not come this time: many people feel let down",
+  "going.may": "it has not happened yet, and nobody knows how it will be: many people feel worried",
+  "going.stuck": "somebody is in the middle of doing it and something is in the way: many people get annoyed"
+ }
+}

@@ -1,0 +1,355 @@
+{
+ "topic": "mouse-and-trackpad-control",
+ "understand": {
+  "same": "point, choose, open, pull, scroll, ask for a list: the same six jobs on every device",
+  "way": "a mouse uses buttons and a wheel, a touchpad counts fingers, a touchscreen takes the finger itself",
+  "suit": "speed, size and left or right hand can be set; the device should suit the person",
+  "once": "try one click first; two are for icons on a computer"
+ },
+ "can": {
+  "gesture": {
+   "claim": "recognize",
+   "does": "links a movement on the touchpad to what it does"
+  },
+  "where": {
+   "claim": "recognize",
+   "does": "tells the three devices apart by how they are used"
+  },
+  "three": {
+   "claim": "transfer",
+   "does": "does the same job with another device"
+  },
+  "fit": {
+   "claim": "explain",
+   "does": "changes one setting and says whether it helped"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close in place or job",
+   "suggests": "may mix up two neighbors",
+   "next": "ask: how many fingers? do they slide or tap?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this one yet",
+   "next": "try the movement on an empty page and say what you see"
+  },
+  "touchpad-taken-for-touchscreen": {
+   "looks": "mixes up touchpad and touchscreen",
+   "suggests": "both take a bare finger",
+   "next": "ask: is there an arrow on the screen?"
+  }
+ },
+ "lines": {
+  "gesture": "on a touchpad where tapping is turned on, what does this do?",
+  "gesture.why": "count the fingers, and see whether they slide, tap or press",
+  "where": "is this a mouse, a touchpad or a touchscreen?",
+  "where.mouse": "a mouse slides on the desk; it has buttons and mostly a small wheel",
+  "where.pad": "on a touchpad the finger is in one place and the arrow in another",
+  "where.screen": "on a touchscreen you touch the thing itself, and there is no arrow to steer"
+ },
+ "tasks": [
+  {
+   "id": "fingers-on-the-pad",
+   "can": "gesture",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "matchUp",
+   "params": {
+    "ask": "gesture",
+    "pairs": [
+     {
+      "q": "One finger slides",
+      "a": "the arrow moves",
+      "near": [
+       "the page scrolls",
+       "the file is pulled along"
+      ]
+     },
+     {
+      "q": "Two fingers slide up or down together",
+      "a": "the page scrolls",
+      "near": [
+       "the arrow moves",
+       "the picture gets bigger"
+      ]
+     },
+     {
+      "q": "One finger taps a button once",
+      "a": "the button is pressed",
+      "near": [
+       "a list of choices opens"
+      ]
+     },
+     {
+      "q": "Two fingers tap once on a file",
+      "a": "a list of choices opens",
+      "near": [
+       "the file opens"
+      ]
+     },
+     {
+      "q": "One finger taps twice, quickly, on a file",
+      "a": "the file opens",
+      "near": [
+       "a list of choices opens",
+       "the file is pulled along"
+      ]
+     },
+     {
+      "q": "Two fingers move apart on a map",
+      "a": "the picture gets bigger",
+      "near": [
+       "the picture gets smaller",
+       "the page scrolls"
+      ]
+     },
+     {
+      "q": "Two fingers move together on a map",
+      "a": "the picture gets smaller",
+      "near": [
+       "the picture gets bigger",
+       "the page scrolls"
+      ]
+     },
+     {
+      "q": "Press on a file, stay down and slide",
+      "a": "the file is pulled along",
+      "near": [
+       "the arrow moves",
+       "the page scrolls"
+      ]
+     },
+     {
+      "q": "The finger is lifted and set down elsewhere on the pad",
+      "a": "nothing happens",
+      "near": [
+       "the arrow moves",
+       "the button is pressed"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "mouse-pad-or-screen",
+   "can": "where",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "where",
+    "groups": {
+     "mouse": "mouse",
+     "pad": "touchpad",
+     "screen": "touchscreen"
+    },
+    "items": [
+     {
+      "t": "Turn a small wheel to scroll",
+      "g": "mouse"
+     },
+     {
+      "t": "Slide the whole thing, and the arrow follows",
+      "g": "mouse"
+     },
+     {
+      "t": "Lift it when the desk ends",
+      "g": "mouse"
+     },
+     {
+      "t": "It fills your palm and slides on the desk",
+      "g": "mouse"
+     },
+     {
+      "t": "Lies below the keys of a laptop",
+      "g": "pad",
+      "e": {
+       "screen": "touchpad-taken-for-touchscreen"
+      }
+     },
+     {
+      "t": "Slide a finger here, an arrow moves there",
+      "g": "pad",
+      "e": {
+       "screen": "touchpad-taken-for-touchscreen"
+      }
+     },
+     {
+      "t": "Tap with two fingers for a list",
+      "g": "pad",
+      "e": {
+       "screen": "touchpad-taken-for-touchscreen"
+      }
+     },
+     {
+      "t": "Slide two fingers, and the arrow stays still",
+      "g": "pad",
+      "e": {
+       "screen": "touchpad-taken-for-touchscreen"
+      }
+     },
+     {
+      "t": "Put your finger on the photo itself",
+      "g": "screen",
+      "e": {
+       "pad": "touchpad-taken-for-touchscreen"
+      }
+     },
+     {
+      "t": "Hold a finger on a word for a list",
+      "g": "screen",
+      "e": {
+       "pad": "touchpad-taken-for-touchscreen"
+      }
+     },
+     {
+      "t": "Your hand covers what you are pointing at",
+      "g": "screen",
+      "e": {
+       "pad": "touchpad-taken-for-touchscreen"
+      }
+     },
+     {
+      "t": "There is no arrow to steer",
+      "g": "screen",
+      "e": {
+       "pad": "touchpad-taken-for-touchscreen"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-job-two-ways",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "scroll down a long page and back to the top",
+      "note": "wheel; two fingers on a touchpad; one finger on a phone or a tablet"
+     },
+     {
+      "job": "get the list of choices for a link, then close the list again",
+      "note": "right button; two-finger tap; long press. Close it with Escape or a tap beside it"
+     },
+     {
+      "job": "make a map bigger, find a street, and make it smaller again",
+      "note": "plus and minus on the map; two fingers apart and together on a touchpad or a touchscreen"
+     },
+     {
+      "job": "open a photo and close it again",
+      "note": "two quick clicks or taps on a computer; one tap on a phone or a tablet"
+     }
+    ]
+   },
+   "materials": "two of these: a mouse, a touchpad, a phone or tablet with a touchscreen",
+   "setup": "nothing is sent, bought or deleted | with one device only: do it, and let learner show with an empty hand how the other would go",
+   "ask": "learner does this: {job} | then the same job on the other device | ways: {note} | ask: what stayed the same? what did your hand do differently? | ask: what would you tell a person who knows only the first one?",
+   "watch": [
+    {
+     "see": "looks for the job first, then for the movement",
+     "means": "may carry the idea over to a new device",
+     "next": "try a borrowed or an older device"
+    },
+    {
+     "see": "touches a screen that does not feel touch",
+     "means": "comes from the phone; natural",
+     "next": "say: this one needs the arrow"
+    },
+    {
+     "see": "scrolling goes the other way than expected",
+     "means": "computers differ, and there is a setting for it",
+     "next": "say: neither way is wrong; choose what suits you"
+    },
+    {
+     "see": "two fingers do nothing",
+     "means": "some touchpads need a press, or have it turned off",
+     "next": "press the lower right corner on Windows; on a Mac hold Control and click"
+    }
+   ],
+   "safety": "grown-up opens the pages | a child uses only a machine and an account that a grown-up has allowed"
+  },
+  {
+   "id": "make-it-suit-you",
+   "can": "fit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "set": "the speed of the arrow, a little slower",
+      "why": "slower helps with small targets; faster saves way on a large screen"
+     },
+     {
+      "set": "the time allowed between two clicks, a little longer",
+      "why": "more time helps when the second click comes late"
+     },
+     {
+      "set": "the size of the arrow, one step bigger",
+      "why": "easier to find; it covers a little more"
+     }
+    ]
+   },
+   "materials": "a computer with a mouse or a touchpad | paper and pencil",
+   "setup": "open the settings for the mouse or the touchpad; Windows: Settings, Bluetooth & devices; Mac: System Settings, Mouse, Trackpad or Accessibility; Chromebook: Settings, Device | write down how it is set now | change only this: {set}",
+   "ask": "ask first: will it get easier or harder, and at what? | open and close the same folder ten times, before and after, and count the misses | ask: does it help you? why? | good to know: {why} | keep it, or set it back",
+   "watch": [
+    {
+     "see": "compares before and after and gives a reason",
+     "means": "may see the setting as a choice",
+     "next": "ask: would the same suit everybody in your family?"
+    },
+    {
+     "see": "changes five things at once",
+     "means": "eager",
+     "next": "ask: which one of them helped?"
+    },
+    {
+     "see": "thinks the default is the right one",
+     "means": "may take it for a rule",
+     "next": "say: the maker had to choose something; you may choose too"
+    },
+    {
+     "see": "no difference in the count",
+     "means": "a fair result; ten tries are few",
+     "next": "let the feeling decide, and try again tomorrow"
+    }
+   ],
+   "safety": "loose hand, straight wrist, elbow close to the body | stop and rest if a hand, wrist or arm hurts | other people on this machine: ask them first, or set it back"
+  }
+ ],
+ "left_out": {
+  "which click for what, with a mouse": "using-a-mouse",
+  "choices in the list": "right-click-menus-and-context-actions",
+  "three and four fingers": "they differ between makers"
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/windows/touch-gestures-for-windows-a9d28305-4818-a5df-4e2b-e5590f850741",
+  "https://support.apple.com/en-us/102482",
+  "https://support.google.com/chromebook/answer/1047367",
+  "https://support.microsoft.com/en-us/windows/change-mouse-settings-e81356a4-0e74-fe38-7d01-9d79fbf8712b (summary only)"
+ ]
+}

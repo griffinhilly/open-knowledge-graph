@@ -1,0 +1,185 @@
+{
+ "title": "Music and feelings",
+ "intro": "People use music to move, to rest, to remember, to be sad with and to be together. Music may change how your child feels, fit how your child feels already, or do nothing.",
+ "errors": {},
+ "tasks": {
+  "you-run-the-radio": {
+   "title": "You run the radio",
+   "materials": "A phone or radio, or your voices.",
+   "setup": "The moment: {now}.",
+   "say": "\"You are in charge of the music now.\" \"What shall we have? No music is fine.\" If nothing comes, offer {two}. After a while ask, \"Keep it, change it, or off?\" Do what your child says.",
+   "watch": [
+    {
+     "see": "Chooses.",
+     "means": "Your child knows what is wanted now.",
+     "next": "Enjoy it. There is no need to ask why."
+    },
+    {
+     "see": "Chooses no music.",
+     "means": "Quiet is a choice too.",
+     "next": "Turn it off."
+    },
+    {
+     "see": "Changes it after a few seconds.",
+     "means": "Trying is part of choosing.",
+     "next": "Allow three tries, then one stays for a whole song."
+    },
+    {
+     "see": "Chooses something you did not expect, such as a wild song when tired.",
+     "means": "Your child may want just that.",
+     "next": "Play it, not loud."
+    },
+    {
+     "see": "Chooses what you cannot stand.",
+     "means": "Tastes differ.",
+     "next": "Give one turn to your child and the next to you. Say, \"I don't like it, and you may.\""
+    }
+   ],
+   "safety": "Keep the volume low. Put the screen face down or away."
+  },
+  "this-is-how-it-was": {
+   "title": "This is how it was",
+   "materials": "{maker}.",
+   "setup": "Pick a calm moment. You go first.",
+   "say": "\"I will play you {what}.\" Play it for half a minute, using {maker}. Say one sentence about it, such as, \"First slow, then a big rush.\" Then ask, \"Do you want to play me yours?\" When your child has played, play a bit of it back. Do not guess what your child feels.",
+   "watch": [
+    {
+     "see": "Plays, and tells you about it.",
+     "means": "Your child found a way to say it.",
+     "next": "Listen, and say, \"Thank you for playing me that.\""
+    },
+    {
+     "see": "Plays and says nothing.",
+     "means": "The playing may be all there is to say.",
+     "next": "Play a bit of it back and leave it."
+    },
+    {
+     "see": "Bangs.",
+     "means": "It may be the feeling, or it may be fun.",
+     "next": "Listen. If it is too loud, say, \"Softer, please, my ears.\" Do not ask, \"What is wrong?\""
+    },
+    {
+     "see": "Does not want to.",
+     "means": "That is allowed.",
+     "next": "Play one more of yours, or stop."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Keep no score. Keep it quiet and away from ears. Stop when your child wants to.",
+   "values": {
+    "a cardboard box to tap": "a cardboard box to tap",
+    "a pot upside down on a towel": "a pot upside down on a towel",
+    "your voices, with no words": "your voices, with no words",
+    "your morning": "my morning",
+    "the way home": "the way home"
+   }
+  },
+  "a-song-with-someone-in-it": {
+   "title": "A song with a memory",
+   "materials": "Your voice, or a phone.",
+   "setup": "Choose a moment {when}. Choose a light song that makes you think of {who}.",
+   "say": "Sing or play a bit. Tell the memory in two or three sentences. Say, \"That is why this song is special to me.\" \"For someone else it is just a song.\" Then ask, \"Does a song make you think of something?\" No answer is fine.",
+   "watch": [
+    {
+     "see": "Tells about a song.",
+     "means": "Your child has one that means something.",
+     "next": "Ask to hear it, or sing it together."
+    },
+    {
+     "see": "Says something about your story.",
+     "means": "Your child is thinking about you and the song.",
+     "next": "Answer, and tell one bit more."
+    },
+    {
+     "see": "Names a song with no reason.",
+     "means": "Your child likes it, and that is reason enough.",
+     "next": "Sing it."
+    },
+    {
+     "see": "Gets sad about someone who is not there.",
+     "means": "The song brought them to mind.",
+     "next": "Stay close and ask, \"Stop, or go on?\""
+    },
+    {
+     "see": "Says no, or nothing.",
+     "means": "Your child may have none in mind now.",
+     "next": "Leave it there."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Keep no score. Stop when your child wants to."
+  },
+  "ask-pip-first": {
+   "title": "Ask Pip first",
+   "materials": "Two toys, Pip and Mo, and a box.",
+   "setup": "Act this out: {event}. Mo wants to do something nice for Pip and {tries}. Pip shakes its head.",
+   "say": "\"Mo means well. What could Mo do now?\" Your child tries, being Mo. If Mo asks, Pip answers, \"I want {wants}.\" Then let the toys do it. The answer to the puzzle is to ask Pip, because nobody can know from outside which music, if any, is right for Pip.",
+   "watch": [
+    {
+     "see": "Has Mo ask Pip.",
+     "means": "Your child knows that Pip can tell.",
+     "next": "Play what Pip wants, and ask Pip if it was right."
+    },
+    {
+     "see": "Tries another song.",
+     "means": "Your child keeps looking for a way to help.",
+     "next": "Have Pip say yes or no. Then ask, \"How could Mo find out faster?\""
+    },
+    {
+     "see": "Makes Pip like the first song.",
+     "means": "Your child would like it to work.",
+     "next": "Have Pip say, \"Thank you, but not now.\""
+    },
+    {
+     "see": "Stops the music and hugs Pip or sits with Pip.",
+     "means": "Company may be the better help.",
+     "next": "Have Pip say if that is good. Ask, \"Any music, or none?\""
+    }
+   ],
+   "safety": "Keep the sounds soft.",
+   "values": {
+    "a slow song, and someone to sit with": "a slow song, and someone to sit with me",
+    "to drum on a box": "to drum on a box",
+    "to dance": "to dance",
+    "no song at all, a hug first": "no song at all, just a hug first"
+   }
+  },
+  "before-and-after": {
+   "title": "Before and after",
+   "materials": "One song you like.",
+   "setup": "Use a small, true moment of your own. The words here are examples, so say only what is true.",
+   "say": "Say how you are, such as, \"{before}.\" Sing or play one song together. Say how you are now, such as, \"{after}.\" Then ask, \"How was the song for you?\" Any answer or none is fine.",
+   "watch": [
+    {
+     "see": "Tells how it was.",
+     "means": "Your child has noticed something.",
+     "next": "Listen. Do not ask, \"Did it make you happy?\""
+    },
+    {
+     "see": "Says it did nothing.",
+     "means": "That may be true.",
+     "next": "Say, \"Songs do that too.\""
+    },
+    {
+     "see": "Tries to cheer you up.",
+     "means": "Your child cares about you.",
+     "next": "Say, \"Thank you. It's mine, and it's all right.\" \"You don't need to fix it.\""
+    },
+    {
+     "see": "Asks for the song again.",
+     "means": "Your child liked it.",
+     "next": "Sing it again."
+    }
+   ],
+   "safety": "Share small feelings of your own only, with nothing that could worry your child."
+  }
+ }
+}

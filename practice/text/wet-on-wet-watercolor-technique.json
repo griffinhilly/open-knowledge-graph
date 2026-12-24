@@ -1,0 +1,161 @@
+{
+ "title": "Wet-on-wet watercolor",
+ "intro": "Your child is learning to read the shine on wet paper, so that color spreads softly, and to save sharp things for dry paper.",
+ "errors": {
+  "paints-into-a-puddle": {
+   "means": "Your child may think the wetter the better.",
+   "next": "Look from the side against the light and ask, \"Is it a mirror?\""
+  },
+  "too-late": {
+   "means": "Your child may not be looking for the shine.",
+   "next": "Touch a corner with the back of a finger. Cold means still wet."
+  },
+  "thinks-it-dries-the-same": {
+   "means": "Color looks strong while it is wet.",
+   "next": "Paint a dot, look now and again in one hour."
+  },
+  "stirs-it-dead": {
+   "means": "Your child wants to help the color.",
+   "next": "Say, \"Touch it once, then hands off.\""
+  },
+  "white-comes-last": {
+   "means": "Your child may do so with other paints.",
+   "next": "Say that here white is the paper. Keep the spot dry or dab it."
+  },
+  "expects-sharp-on-wet": {
+   "means": "Your child may not have both in mind yet.",
+   "next": "Paint one line on wet paper and one on dry."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way round.",
+   "next": "Ask, \"What must be done before anything else?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may not see what each step needs.",
+   "next": "Ask, \"What would happen to the color if you did it this way?\""
+  }
+ },
+ "tasks": {
+  "read-the-shine": {
+   "title": "Read the shine",
+   "about": "This checks whether your child can read how wet the paper is and knows what to do."
+  },
+  "which-step-comes-first": {
+   "title": "Which step comes first?",
+   "about": "This checks whether your child knows the order of a wet picture."
+  },
+  "one-dot-every-minute": {
+   "title": "One dot every minute",
+   "materials": "You need {paper}, one strong watercolor mixed before you begin, a soft brush, clean water, a paper towel, a clock, a ruler, a pencil and a dry sheet for notes.",
+   "setup": "On a whole sheet, write 0, 1, 2, 4, 8 and 12 small in pencil, in two rows of three, far apart. Tape the edges down.",
+   "say": "Ask, \"Which dot will be the widest?\" Wet the paper evenly. Put one dot over the 0 at once, one over the 1 after a minute, and so on, always with the same amount of color. Each time look from the side and note on the dry sheet: puddles, soft shine or no shine. When dry, measure each dot. The usual result: {usual}. Ask, \"What did the paper look like for the best dot?\" Then: {next}",
+   "watch": [
+    {
+     "see": "Links the shine with the width of the dot.",
+     "means": "Your child may be able to read the paper.",
+     "next": "Ask, \"How will you know the moment without a clock?\""
+    },
+    {
+     "see": "All dots look alike.",
+     "means": "The paper dries slowly today, or was dry at once.",
+     "next": "Make longer pauses, or use more water at the start."
+    },
+    {
+     "see": "Takes more color for each dot.",
+     "means": "Then two things change.",
+     "next": "Say, \"Same brush, dipped the same way.\""
+    },
+    {
+     "see": "Likes the pale, wild dot best.",
+     "means": "Why not.",
+     "next": "Ask, \"Which picture could use it?\""
+    }
+   ],
+   "safety": "Paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first. Brush never in the mouth, never shape its tip with the lips. Paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after. Wash hands after. Wipe wet floors."
+  },
+  "let-them-meet": {
+   "title": "Let them meet",
+   "materials": "Watercolor in {a} and {b}, both mixed strong, thick paper taped to a board, a brush, clean water and a paper towel.",
+   "setup": "Your child wets the paper and waits for the soft shine.",
+   "say": "\"Touch {a} in on the left and {b} on the right, a finger's width apart. Brush down, hands off.\" Watch for one minute. Then tilt the board to one side and the other, and lay it flat to stop. The usual result: {see}. On a second sheet, stir the middle with the brush ten times. Compare when dry and ask, \"Which one looks alive? What could it become?\" Ideas: {idea}.",
+   "watch": [
+    {
+     "see": "Tilts and waits.",
+     "means": "Your child may be letting the water work.",
+     "next": "Ask, \"How do you stop it just where you want?\""
+    },
+    {
+     "see": "Goes in with the brush again and again.",
+     "means": "It is hard to resist.",
+     "next": "Hold the brush behind your back and count to sixty."
+    },
+    {
+     "see": "Nothing runs.",
+     "means": "The paper was too dry or the paint too thick.",
+     "next": "When it is dry, wet it again and use a wetter brush."
+    },
+    {
+     "see": "The two colors stay pale.",
+     "means": "There is too much water.",
+     "next": "Soak up the puddle and take more color."
+    }
+   ],
+   "safety": "Paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first. Brush never in the mouth, never shape its tip with the lips. Paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after. Wash hands after. Wipe wet floors."
+  },
+  "weather-on-purpose": {
+   "title": "Weather on purpose",
+   "materials": "Watercolor in three colors at most, mixed before you begin, thick paper taped to a board, a wide and a thin brush, clean water, a paper towel and a pencil.",
+   "setup": "Your child makes a tiny plan and writes S for soft, H for sharp and W for paper that stays white.",
+   "say": "The weather: {weather}. Ask, \"What will you paint while it shines? What must wait until it is dry?\" For you: soft {soft}; sharp {sharp}. Paint the soft things, dab out light with the towel, then leave it alone. When it is quite dry, not cool to the touch, paint the sharp things. Show it and ask, \"What is the weather like? What did the water do that was not in your plan? Do you keep it?\"",
+   "watch": [
+    {
+     "see": "Waits for the paper to dry.",
+     "means": "Your child may have time in the plan.",
+     "next": "Ask, \"How did you know that it was dry?\""
+    },
+    {
+     "see": "The sharp things run.",
+     "means": "They went on too early.",
+     "next": "Let it dry, turn it into a shadow and paint it once more on top."
+    },
+    {
+     "see": "Uses an accident.",
+     "means": "Your child is working with the water.",
+     "next": "Ask, \"Could you do it again on purpose?\""
+    },
+    {
+     "see": "Is sad that it is not like the plan.",
+     "means": "It never quite is.",
+     "next": "Look again tomorrow, from across the room."
+    }
+   ],
+   "safety": "Paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first. Brush never in the mouth, never shape its tip with the lips. Paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after. Wash hands after. Wipe wet floors. Pencils and pens: point down when walking about. Watch weather from indoors; never look at the sun; go inside when you hear thunder. No hair dryer near the water jar: let it dry by itself."
+  }
+ },
+ "lines": {
+  "shine.mirror": "What do you do? Tap one. Then tap the check mark.",
+  "shine.mirror.why": "In a puddle the color floats off and turns pale. A paper towel at the edge takes the extra water.",
+  "shine.satin": "What now? Tap one. Then tap the check mark.",
+  "shine.satin.why": "This is the right moment. It does not last long, so have the color ready before.",
+  "shine.matte": "What is best? Tap one. Then tap the check mark.",
+  "shine.matte.why": "It is half dry now: wet strokes push the color aside and leave rough edges.",
+  "shine.pale": "How will it look tomorrow, when it is dry? Tap one. Then tap the check mark.",
+  "shine.pale.why": "Watercolor dries paler. So take it a little stronger than you like.",
+  "shine.drip": "What do you get? Tap one. Then tap the check mark.",
+  "shine.drip.why": "The drop pushes the color out to its rim. This is called a bloom, and some painters make it on purpose.",
+  "shine.moon": "How do you get it? Tap one. Then tap the check mark.",
+  "shine.moon.why": "Color runs only where the paper is wet. The white of the paper is the moon.",
+  "shine.meet": "What happens where they meet? Tap one. Then tap the check mark.",
+  "shine.meet.why": "The water carries both colors. You need not stir.",
+  "shine.mud": "What do you get? Tap one. Then tap the check mark.",
+  "shine.mud.why": "Stirred together, the three dull each other. Let them touch and leave them alone.",
+  "shine.mast": "When do you paint the mast? Tap one. Then tap the check mark.",
+  "shine.mast.why": "On wet paper the mast would spread into a gray cloud.",
+  "shine.tilt": "Where does the color go? Tap one. Then tap the check mark.",
+  "shine.tilt.why": "Water runs downhill and takes the color along. Lay the board flat to stop it.",
+  "sky": "You paint a soft evening sky with birds. Put these steps in order, from start to finish. Tap them in order. Then tap the check mark.",
+  "sky.why": "Soft things need wet paper, sharp things need dry paper. So water comes before the blue, the cloud is dabbed out while the blue is wet, and the birds wait.",
+  "lake": "You paint a misty lake with reeds. Put these steps in order, from start to finish. Tap them in order. Then tap the check mark.",
+  "lake.why": "The colors are mixed before the paper gets wet, because the paper does not wait. The two colors meet while it is wet. The thin reeds need dry paper."
+ }
+}

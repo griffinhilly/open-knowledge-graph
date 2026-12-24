@@ -1,0 +1,60 @@
+{
+ "title": "Pairs that make 10",
+ "intro": "Your child is learning that every number up to ten has just one partner that makes ten with it. Ten is worth knowing well because our numbers are built in tens.",
+ "errors": {
+  "one-off": {"means": "Your child may have lost count of the empty places, or counted the first number too.", "next": "Hold up the first number on your fingers, then count the folded ones."},
+  "counts-the-full-ones": {"means": "Your child may have heard \"how many\" and not \"how many more\".", "next": "Put a finger on an empty box and ask, \"How many of these?\""},
+  "adds-what-it-sees": {"means": "Your child may add whatever numbers there are.", "next": "Say, \"Ten is all of them.\" Hold up ten fingers and fold some."},
+  "repeats-a-number": {"means": "If it is the number at the start, your child may not know yet what the question mark stands for. If it is the total, your child may be saying where the count ended.", "next": "For 7 say, \"Seven, and how many more, until we have ten?\" Do it with fingers."}
+ },
+ "tasks": {
+  "silent-tens": {"title": "Silent tens",
+   "materials": "Just your hands.",
+   "setup": "Sit facing each other. A thumb counts as a finger here. Show once how it goes: hold up five on one hand, nod, then put up the other five.",
+   "say": "\"We make ten together, without a word. I show some, you show what is missing.\" Hold up {a} fingers and keep them up. When your child has put some up, count all of yours and your child's together. The answer is {b}. Then your child begins and you finish.",
+   "watch": [
+    {"see": "Shows {b}.", "means": "Your child may know the partner, or read it off your folded fingers. Both are right.", "next": "Next time hold your folded fingers under the table."},
+    {"see": "Shows {a}.", "means": "Your child may be copying you.", "next": "Count them all and ask, \"Is this ten? Too many? Not enough?\""},
+    {"see": "Puts up fingers one at a time while counting to ten.", "means": "It is a good way.", "next": "At the end ask, \"So how many did you need?\""},
+    {"see": "Talks or laughs.", "means": "Being silent is part of the fun, not of the counting.", "next": "Let it be, and try whispering."}
+   ]},
+  "you-start-i-finish": {"title": "You start, I finish",
+   "materials": "Room to move.",
+   "setup": "Stand or sit facing each other. Say, \"We want ten {move} altogether.\"",
+   "say": "Do {a} {move}, counting aloud, and stop. Say, \"You finish.\" When your child has gone on to ten, ask, \"How many did you do?\" The answer is {b}. Then your child starts and you finish. Try stopping one too early and see if your child notices.",
+   "watch": [
+    {"see": "Goes on with the next number and tells you {b}.", "means": "Your child may be keeping track of two counts at once.", "next": "Before you start, ask, \"If I do this many, how many will be yours?\""},
+    {"see": "Goes on to ten, then says ten.", "means": "Your child may be giving the last number said.", "next": "Say, \"Ten together. And only yours?\" Do them again, with a finger for each."},
+    {"see": "Starts again at one.", "means": "If your child stops at {b}, that is right, and your child may know the partner already. If not, your child may not yet go on from another number.", "next": "Do it together: you whisper the first ones and your child joins in after."},
+    {"see": "Does ten more.", "means": "Your child may have heard \"do ten\".", "next": "Say, \"We share the ten. Mine count too.\""},
+    {"see": "Gets carried away and goes past ten.", "means": "Moving is fun.", "next": "Count again and stop together at ten."}
+   ],
+   "safety": "For stamping, clear the floor, stay away from stairs and wear no smooth socks. Do not clap close to an ear."},
+  "fold-the-strip": {"title": "Fold the strip",
+   "materials": "A strip of paper as long as the sheet, thick paper if you have it, and a crayon.",
+   "setup": "Draw lines to make ten boxes in a row and have your child count them. Make a cross in each box. Fold only on the lines.",
+   "say": "While your child looks away, fold this many boxes to the back: {b}. Lay the strip flat, folded part underneath. Say, \"Ten boxes in all.\" Ask, \"How many are folded under? How do you know?\" Then unfold and count. The answer is {b}, and the number that could be seen is {a}. Then your child folds five boxes or fewer, and you tell.",
+   "watch": [
+    {"see": "Says {b} and tells how.", "means": "Your child may know the partner of {a}.", "next": "Fold one more under and ask, \"What now?\""},
+    {"see": "Counts on from {a} to ten on fingers.", "means": "It is a good way.", "next": "Ask, \"Did you know it, or did you count?\" Both are fine."},
+    {"see": "Says {a}.", "means": "Your child may be telling the boxes that can be seen.", "next": "Slide a finger underneath and ask, \"And down here?\""},
+    {"see": "Judges by eye: a bit, or a lot.", "means": "Your child may be going by length, which is a sensible start.", "next": "Ask, \"So a small number or a big one?\" Then find it."},
+    {"see": "Unfolds it to look.", "means": "Seeing is surer.", "next": "Let it be, then ask for a guess first at the next fold."}
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."},
+  "the-stolen-slip": {"title": "The stolen slip",
+   "materials": "Ten slips of paper and a crayon.",
+   "setup": "Write 1, 2, 3, 4, 5, 5, 6, 7, 8 and 9 on the slips. Draw a line under the 6 and the 9 to show which way up they go. With all of them face up, take away two at a time that make ten, together, until none are left. Then lay all ten out again, mixed.",
+   "say": "\"Shut your eyes. A slip gets stolen.\" Take the {m} and hide it. Your child takes away pairs that make ten, and the {l} stays over. Ask, \"Which slip did I steal? How do you know?\" The answer is {m}. Then your child steals one.",
+   "watch": [
+    {"see": "Looks at the {l} and says {m}.", "means": "Your child may know that each number has one partner.", "next": "Next time take two slips that are not partners, and ask what happens now."},
+    {"see": "Goes through the numbers in order to see which is missing.", "means": "It is a clever way too, and right.", "next": "Ask, \"Could the slip that is left tell you?\""},
+    {"see": "Says {l}.", "means": "Your child may be naming the one that is left over.", "next": "Say, \"This one is here. Who should be with it?\""},
+    {"see": "Takes pairs that do not make ten.", "means": "Your child may not know them all yet.", "next": "Draw ten boxes in a row. For the slip 7, cover seven boxes: the three still open are its partner. Do the same with your child's slip."},
+    {"see": "Peeks.", "means": "Stealing is exciting.", "next": "Let your child steal first."}
+   ],
+   "safety": "Keep slips of paper out of mouths. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."},
+  "fill-the-frame": {"title": "Fill the frame", "about": "This checks whether your child can tell how many more fill a frame of ten."},
+  "what-makes-ten": {"title": "What makes ten", "about": "This checks whether your child can find the partner in a written sum."}
+ }
+}

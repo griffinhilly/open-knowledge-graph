@@ -1,0 +1,380 @@
+{
+ "topic": "texture-in-art",
+ "understand": {
+  "real": "actual texture: the surface itself is rough or smooth; fingers can feel it",
+  "seen": "visual texture: marks on a flat surface make the eye think of rough or smooth",
+  "pattern": "texture is how a surface feels or seems to feel; a pattern is something repeated; a smooth cloth can have a loud pattern",
+  "care": "art in museums is for eyes only: skin leaves oil and wears it down"
+ },
+ "can": {
+  "two": {
+   "claim": "recognize",
+   "does": "tells real texture from texture that is only seen"
+  },
+  "marks": {
+   "claim": "produce",
+   "does": "draws a surface so that somebody knows it"
+  },
+  "versus": {
+   "claim": "explain",
+   "does": "keeps texture and pattern apart by feeling"
+  },
+  "loud": {
+   "claim": "explain",
+   "does": "tests where busy marks pull the eye"
+  }
+ },
+ "errors": {
+  "takes-the-look-for-the-feel": {
+   "looks": "says one could feel it, though it is flat",
+   "suggests": "good marks fool the eye",
+   "next": "feel a photo of a wall, then a wall"
+  },
+  "misses-the-real-one": {
+   "looks": "says it is only seen, though it stands up from the surface",
+   "suggests": "may think of art as something flat, to look at only",
+   "next": "drop thick school paint on card, let it dry, and feel it"
+  }
+ },
+ "lines": {
+  "feel-or-see": "if you were allowed to touch it, could your fingers feel this texture?",
+  "feel-or-see.real": "the surface itself goes up and down, or is rough; it is more than a picture of that",
+  "feel-or-see.seen": "the surface is flat; only the marks or the picture look that way"
+ },
+ "tasks": [
+  {
+   "id": "fingers-or-eyes",
+   "can": "two",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "feel-or-see",
+    "groups": {
+     "real": "Fingers can feel it",
+     "seen": "Only eyes can see it"
+    },
+    "items": [
+     {
+      "t": "Thick paint that dried in ridges",
+      "g": "real",
+      "e": {
+       "seen": "misses-the-real-one"
+      }
+     },
+     {
+      "t": "Sand glued onto a painting",
+      "g": "real",
+      "e": {
+       "seen": "misses-the-real-one"
+      }
+     },
+     {
+      "t": "A collage of string and burlap",
+      "g": "real",
+      "e": {
+       "seen": "misses-the-real-one"
+      }
+     },
+     {
+      "t": "A picture woven from wool",
+      "g": "real",
+      "e": {
+       "seen": "misses-the-real-one"
+      }
+     },
+     {
+      "t": "A clay tile with a scratched-in fish",
+      "g": "real",
+      "e": {
+       "seen": "misses-the-real-one"
+      }
+     },
+     {
+      "t": "A folded paper bird that stands up from the card",
+      "g": "real",
+      "e": {
+       "seen": "misses-the-real-one"
+      }
+     },
+     {
+      "t": "Rope stuck to a board",
+      "g": "real",
+      "e": {
+       "seen": "misses-the-real-one"
+      }
+     },
+     {
+      "t": "A coin with a head that stands out",
+      "g": "real",
+      "e": {
+       "seen": "misses-the-real-one"
+      }
+     },
+     {
+      "t": "A wooden mask with carved wrinkles",
+      "g": "real",
+      "e": {
+       "seen": "misses-the-real-one"
+      }
+     },
+     {
+      "t": "Beads sewn onto cloth",
+      "g": "real",
+      "e": {
+       "seen": "misses-the-real-one"
+      }
+     },
+     {
+      "t": "A photo of a brick wall",
+      "g": "seen",
+      "e": {
+       "real": "takes-the-look-for-the-feel"
+      }
+     },
+     {
+      "t": "Fur drawn hair by hair with a sharp pencil",
+      "g": "seen",
+      "e": {
+       "real": "takes-the-look-for-the-feel"
+      }
+     },
+     {
+      "t": "A smooth sticker printed to look like wood",
+      "g": "seen",
+      "e": {
+       "real": "takes-the-look-for-the-feel"
+      }
+     },
+     {
+      "t": "A picture of sandpaper on a screen",
+      "g": "seen",
+      "e": {
+       "real": "takes-the-look-for-the-feel"
+      }
+     },
+     {
+      "t": "A poster of a thick, bumpy painting",
+      "g": "seen",
+      "e": {
+       "real": "takes-the-look-for-the-feel"
+      }
+     },
+     {
+      "t": "Bark drawn with crossed pencil lines",
+      "g": "seen",
+      "e": {
+       "real": "takes-the-look-for-the-feel"
+      }
+     },
+     {
+      "t": "Waves printed in a book",
+      "g": "seen",
+      "e": {
+       "real": "takes-the-look-for-the-feel"
+      }
+     },
+     {
+      "t": "A glossy photo of a hedgehog",
+      "g": "seen",
+      "e": {
+       "real": "takes-the-look-for-the-feel"
+      }
+     },
+     {
+      "t": "A smooth plastic mat with a picture of grass",
+      "g": "seen",
+      "e": {
+       "real": "takes-the-look-for-the-feel"
+      }
+     },
+     {
+      "t": "A stone wall in a video game",
+      "g": "seen",
+      "e": {
+       "real": "takes-the-look-for-the-feel"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "rub-it-then-draw-it",
+   "can": "marks",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "the wavy inside of a cardboard box",
+      "b": "a woven basket or place mat",
+      "tip": "the box gives stripes, the mat gives little crossings"
+     },
+     {
+      "a": "a leaf from a plant you know is safe, veins up",
+      "b": "a clean shoe sole",
+      "tip": "the leaf gives branching lines, the sole gives a print of blocks or waves"
+     },
+     {
+      "a": "a wooden board with a rough grain",
+      "b": "a kitchen towel with a raised weave",
+      "tip": "the board gives long uneven lines, the towel gives rows of dots"
+     }
+    ]
+   },
+   "materials": "{a} | {b} | thin paper | a crayon without its wrapper | a pencil",
+   "setup": "your child makes a rubbing of each with the side of the crayon; you hold the paper still | then the things and the rubbings go out of sight",
+   "ask": "say: now draw both surfaces freehand, a patch as big as a hand. no outline of the thing, only its surface | then show the drawings to somebody: which is which? how can you tell? | for you: {tip} | lay the rubbings beside them: what is still missing in the drawing? | last: feel the drawing. rough or smooth?",
+   "watch": [
+    {
+     "see": "the other person can tell them apart",
+     "means": "the marks carry the surface",
+     "next": "ask: draw a surface that nobody has rubbed, such as fur"
+    },
+    {
+     "see": "draws the whole thing with its outline",
+     "means": "draws the thing, not its skin",
+     "next": "cut a small window in paper and lay it on the rubbing: draw only what is in there"
+    },
+    {
+     "see": "fills the patch with the same lines everywhere",
+     "means": "real surfaces change from place to place",
+     "next": "ask: where is your rubbing darker? where are gaps?"
+    },
+    {
+     "see": "the rubbing is only a gray smear",
+     "means": "the paper slipped or is too thick",
+     "next": "tape it down, use the flat side of the crayon, press lightly"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things | leaf: wash hands after; none from climbing plants on trunks | board: check for splinters first | shoe: clean and dry"
+  },
+  {
+   "id": "feel-first-then-look",
+   "can": "versus",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a smooth T-shirt with a printed pattern",
+      "b": "a plain towel, one color"
+     },
+     {
+      "a": "smooth wrapping paper with a pattern",
+      "b": "plain corrugated cardboard, wavy side up"
+     },
+     {
+      "a": "a smooth plate with a painted rim",
+      "b": "a plain wool sock or a plain knitted hat"
+     }
+    ]
+   },
+   "materials": "two things: {a}; {b} | a big paper bag or a box, or just closed eyes",
+   "setup": "both on the table, covered",
+   "ask": "eyes closed: feel both. ask: which one has a pattern? which one has more texture? | your child bets before looking | then look | answer: texture: {b}; pattern: {a} | ask: what did your fingers miss? what did your eyes miss? | then: find one thing here that has both, and one that has neither",
+   "watch": [
+    {
+     "see": "says that fingers find the texture and only eyes find the print",
+     "means": "keeps the two apart",
+     "next": "ask: could a blind person enjoy a pattern? how? (when it is raised or carved)"
+    },
+    {
+     "see": "guesses that the rough one has the pattern",
+     "means": "a rough weave does repeat, so it is not silly",
+     "next": "ask: is it the same bump again and again? then it has both"
+    },
+    {
+     "see": "feels the edge of a print",
+     "means": "some prints do stand up a little",
+     "next": "then it has a little of both; choose another one"
+    },
+    {
+     "see": "does not want closed eyes",
+     "means": "many do not",
+     "next": "put the things in a paper bag and reach in"
+    }
+   ],
+   "safety": "nothing is laid over or tied round the face or head | a grown-up holds a plate, or use a plastic one"
+  },
+  {
+   "id": "the-busy-corner",
+   "can": "loud",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "scene": [
+      "a street with three houses",
+      "a pond with three stones",
+      "a table with three pots"
+     ]
+    },
+    "rows": [
+     {
+      "busy": "the left one",
+      "then": "the right one"
+     },
+     {
+      "busy": "the one in the middle",
+      "then": "one at the side"
+     },
+     {
+      "busy": "the smallest one",
+      "then": "the biggest one"
+     }
+    ]
+   },
+   "materials": "two sheets with the same light pencil drawing: {scene} | a dark pencil or pen",
+   "setup": "trace the drawing at a table, thin paper on top | the three things should be alike except in size",
+   "ask": "first sheet: fill only {busy} with many small marks, such as bricks, moss or cracks; the rest stays empty | second sheet: the same, but only {then} | show each sheet to one person who has not seen it: what did you look at first? | ask: did the marks pull the eye? | often they do; not with everybody, since size and place pull too | ask: what happens if you fill all three?",
+   "watch": [
+    {
+     "see": "says that empty places help the full one",
+     "means": "sees the contrast at work",
+     "next": "ask: where would you leave it quiet on purpose?"
+    },
+    {
+     "see": "the viewer looks somewhere else first",
+     "means": "a big thing or the middle can win",
+     "next": "make the marks darker or the thing bigger, test again"
+    },
+    {
+     "see": "fills everything, because empty looks unfinished",
+     "means": "a common wish",
+     "next": "finish one copy fully and compare the two"
+    },
+    {
+     "see": "makes one kind of mark only",
+     "means": "one is enough for the test",
+     "next": "ask: which mark would say wet? which would say old?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "why some paint lies thick": "the lesson shows it with Van Gogh",
+  "light on smooth and rough things": "texture-types-and-visual-communication",
+  "rubbings as a guessing game": "covered by texture-and-touch-in-art"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/formal_analysis.html",
+  "https://www.nationalgallery.org.uk/paintings/vincent-van-gogh-sunflowers",
+  "https://www.metmuseum.org/en/perspectives/metkids-microscope-touching-art (summary only)"
+ ]
+}

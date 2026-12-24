@@ -1,0 +1,166 @@
+{
+ "title": "Looking for lines",
+ "intro": "Lines can be straight, bendy or zigzag, thick or thin, and go up, across or slantwise. Some are drawn and some we see in edges or rows of things; artists choose them for parts of a picture, and people do not all feel the same about them.",
+ "errors": {},
+ "tasks": {
+  "line-hunt": {
+   "title": "Line hunt",
+   "materials": "Nothing to gather.",
+   "setup": "Draw a line in the air with your finger to show what to look for.",
+   "say": "\"Lines are hiding {place}. Can you find {kind}?\" Your child runs a finger along it, or in the air if it is far. Edges count. For you, possible finds are {ex}. Then your child picks a kind for you to find.",
+   "watch": [
+    {
+     "see": "Finds an edge and traces it.",
+     "means": "Your child may see lines in things, as well as on paper.",
+     "next": "Ask for a kind that is harder to find here."
+    },
+    {
+     "see": "Points to the whole thing.",
+     "means": "Your child may see the thing before its edge.",
+     "next": "Ask, \"Where does the line start?\" Then go along it with your finger."
+    },
+    {
+     "see": "Finds another kind of line.",
+     "means": "It is still a line.",
+     "next": "Say what kind it is, then look for the first kind."
+    },
+    {
+     "see": "Finds none.",
+     "means": "There may be none here.",
+     "next": "Make one with an arm, then look for that shape."
+    }
+   ],
+   "safety": "Hold hands near streets. Keep any window closed or guarded, with no climbing. Point at hot, sharp or electric things, and do not touch."
+  },
+  "line-with-gaps": {
+   "title": "A line with gaps",
+   "materials": "You need seven {thing}. Kinds may be mixed.",
+   "setup": "Lay five on the floor with gaps, {path}. Keep two back.",
+   "say": "\"Nothing touches here. Can you see a line anyway? Show it with your finger in the air.\" Then hand over the spare ones and ask, \"Where would the next ones go?\" For you: {next}.",
+   "watch": [
+    {
+     "see": "Shows the path and carries it on.",
+     "means": "Your child may see a line that nobody drew.",
+     "next": "Let your child lay one for you to carry on."
+    },
+    {
+     "see": "Says there is no line.",
+     "means": "That is true, nobody drew one.",
+     "next": "Walk along beside it together and ask, \"Which way did our feet go?\""
+    },
+    {
+     "see": "Fills the gaps.",
+     "means": "Your child makes the line whole, which is one way.",
+     "next": "Ask, \"And if it goes on, where to?\""
+    },
+    {
+     "see": "Puts the next one anywhere.",
+     "means": "Your child may not have the path yet.",
+     "next": "Trace the path once more, and go on past the end in the air."
+    }
+   ],
+   "safety": "Clear the floor. Pick everything up after, so nobody trips.",
+   "values": {
+    "a bit further round the curve": "a bit further around the curve"
+   }
+  },
+  "what-are-these-lines-for": {
+   "title": "What are lines for",
+   "materials": "You need {picture}, one with drawn lines.",
+   "setup": "Check first that it has the kind of line you will ask for. If not, choose another picture.",
+   "say": "\"Somebody drew this with lines. Can you find {look}?\" Then ask, \"{ask2}\" Any idea that fits the picture is good. Some pictures have no drawn lines, only colors that meet.",
+   "watch": [
+    {
+     "see": "Points to one and says what it does there.",
+     "means": "Your child may see that a line is chosen.",
+     "next": "Ask, \"What if it had been drawn the other way, thick for thin or straight for bendy?\""
+    },
+    {
+     "see": "Points to one, but has no idea why.",
+     "means": "Finding comes before explaining.",
+     "next": "Offer two ideas and let your child choose."
+    },
+    {
+     "see": "Talks about the story instead.",
+     "means": "The picture works.",
+     "next": "Go along, then ask which lines draw that person or animal."
+    },
+    {
+     "see": "Points to a colored-in part.",
+     "means": "Your child may be looking at color, not line.",
+     "next": "Trace the edge of it and ask, \"Is there a line here, or just two colors that meet?\""
+    }
+   ],
+   "values": {
+    "why do you think it is so thick there?": "Why do you think it is so thick there?",
+    "what is it for?": "What is it for?",
+    "how did the line change to look like that?": "How did the line change to look like that?",
+    "which way is it going?": "Which way is it going?"
+   }
+  },
+  "what-is-this-line-up-to": {
+   "title": "What is it up to",
+   "materials": "You need paper and a crayon.",
+   "setup": "Draw {line}, big, in front of your child.",
+   "say": "\"Here is a line. What is it up to? {way}.\" Wait. Your child goes first. Then you may say yours: \"{own}.\" After that, your child draws one for you.",
+   "watch": [
+    {
+     "see": "Says or shows something.",
+     "means": "A line can carry an idea.",
+     "next": "Ask, \"What does it do next? Draw it.\""
+    },
+    {
+     "see": "Says it is a line, or names a thing, such as a snake.",
+     "means": "That is true.",
+     "next": "Ask, \"Is it a fast snake or a slow one?\""
+    },
+    {
+     "see": "Says something quite different from you.",
+     "means": "People feel different things.",
+     "next": "Say, \"I would not have thought of that. Show me.\""
+    },
+    {
+     "see": "Shrugs.",
+     "means": "It may seem a strange question.",
+     "next": "Trace the line with a finger together, then ask again another day."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "to me it looks asleep": "To me it looks asleep",
+    "to me it looks cross": "To me it looks cross",
+    "to me it looks dizzy": "To me it looks dizzy",
+    "to me it looks lost": "To me it looks lost"
+   }
+  },
+  "only-one-kind": {
+   "title": "Only one kind",
+   "materials": "You need 2 sheets of paper and a crayon or washable marker.",
+   "setup": "Put the two sheets side by side.",
+   "say": "\"Today we use {first}. How would {what} look?\" Then, on the other sheet, \"Now use {second}.\" Look at both and ask, \"What is different about them?\" Any likeness will do.",
+   "watch": [
+    {
+     "see": "Finds a way to do it, such as a wheel made from straight lines.",
+     "means": "Your child is choosing lines on purpose.",
+     "next": "Ask, \"Which was harder to make?\""
+    },
+    {
+     "see": "Mixes the kinds.",
+     "means": "It may be habit, or the picture needs it.",
+     "next": "That is fine. Ask, \"Which bits are bendy?\""
+    },
+    {
+     "see": "Says a part needs another kind of line, such as a round wheel or a sharp corner.",
+     "means": "Your child knows the thing well.",
+     "next": "Ask, \"How close could you get with only this kind?\""
+    },
+    {
+     "see": "Draws one and stops.",
+     "means": "One is a picture too.",
+     "next": "You do the other one, and your child tells you where the lines go."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Use washable, child-safe materials, not for eating."
+  }
+ }
+}

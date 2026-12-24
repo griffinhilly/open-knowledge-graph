@@ -20,7 +20,13 @@ status: validated
 Comparing lengths (shorter, longer, same length) develops foundational understanding of how objects relate spatially. This concept bridges to later numerical comparisons.
 
 ## How It's Best Learned
-Give the learner pairs of real objects, such as pencils, ribbons and blocks, and have them stand both against a wall or table edge before saying "longer" or "shorter." Then stagger the starting points on purpose and ask which is longer, so they see why alignment matters. Finish with a string that matches a desk, carried over to a bookshelf.
+1. Lay two pencils or straws with one end of each against a wall or a book. Ask, "Which reaches farther?" Say longer, shorter, or the same length.
+2. Push the shorter one forward so its tip sticks out. Ask, "Is it longer now?" Let your child put both ends right again.
+3. Compare something that cannot be moved. Hold a string along a desk, mark the length and carry the string to a shelf. Never put string around a neck, and put it away after.
+4. With three things, find the shortest and the longest first, then the one between.
+5. Each time, ask, "How do you know?"
+
+If your child is stuck, use two things that differ a lot. Have your child run a finger along each from one end to the other and say "start" and "end." If your child forgets the start, draw a start line and put both things on it.
 
 ## Common Misconceptions
 - The object whose end sticks out farthest is the longest. (That is true only when both objects start at the same point. Line up one end of each first, then compare the other ends.)
@@ -35,7 +41,7 @@ Give the learner pairs of real objects, such as pencils, ribbons and blocks, and
   options:
     - "The blue crayon, because its tip reaches further"
     - "The red crayon, because it starts closer to the edge"
-    - "You can't tell — they need to be lined up at the same starting point"
+    - "You can't tell — they must start at the same point"
     - "They are the same length, because they are both on the table"
   answer: 2
   explanation: "To compare lengths fairly, both objects must start from the same point. If they start at different places, the one whose tip reaches further might actually be shorter. The blue crayon's tip reaching further only tells us where it ends, not how long it is. When you line them up from the same starting point, then you can compare accurately."
@@ -44,8 +50,8 @@ Give the learner pairs of real objects, such as pencils, ribbons and blocks, and
   type: multiple-choice
   options:
     - "You can only compare them if you move one next to the other"
-    - "A piece of string cut to match one object, then compared to the other"
-    - "Your hands, by counting how many times they fit along each object"
+    - "A piece of string cut to match one, then held by the other"
+    - "Your eyes alone, by looking at one and then at the other"
     - "You cannot compare them at all"
   answer: 1
   explanation: "When two objects cannot be placed side by side, you can use a third object — like a piece of string — to help. Stretch the string along one object, mark or cut it to that length, then take the string to the other object. This is called indirect comparison. The string acts as a messenger, carrying length information from one object to the other."
@@ -58,7 +64,7 @@ Give the learner pairs of real objects, such as pencils, ribbons and blocks, and
 - question: "The crayon whose tip sticks out the furthest is always the longest."
   type: true-false
   answer: false
-  explanation: "This is only true if both crayons start from the same point. If one crayon starts further back, its tip might reach further even though it is actually shorter. A fair comparison requires both objects to start at the same place. Without aligned starting points, the tip position alone tells you nothing reliable about which is longer."
+  explanation: "This is only true if both crayons start from the same point. If one crayon starts further forward, its tip might reach further even though it is actually shorter. A fair comparison requires both objects to start at the same place. Without aligned starting points, the tip position alone tells you nothing reliable about which is longer."
 
 - question: "Why is it important to line up the starting ends of two objects when comparing their lengths?"
   type: short-answer
@@ -68,9 +74,9 @@ Give the learner pairs of real objects, such as pencils, ribbons and blocks, and
 
 ## Explainer
 
-You may already know how to **compare numbers** — you know that 7 is bigger than 4 because 7 is further along when you count. Comparing lengths works the same way, but instead of numbers you are comparing the physical sizes of real objects. When you put two pencils next to each other and look at their ends, you can see which one reaches further. The one that reaches further is **longer**; the one that stops sooner is **shorter**. If they reach exactly the same spot, they are the **same length**.
+You may already know how to **compare numbers** — you know that 7 is bigger than 4 because 7 is further along when you count. Comparing lengths works the same way, but instead of numbers you are comparing the physical sizes of real objects. When you put two pencils next to each other with one end of each level, and then look at the other ends, you can see which one reaches further. The one that reaches further is **longer**; the one that stops sooner is **shorter**. If they reach exactly the same spot, they are the **same length**.
 
-The most important rule for comparing lengths is that you have to line up the starting points. Imagine two pencils: one starts at the edge of the table and one starts in the middle. Even if one pencil sticks out further, you cannot be sure which is longer unless they start from the same place. When you align the ends, you make a fair comparison. This is the same idea you use when comparing numbers on a number line — you always start from zero.
+The most important rule for comparing lengths is that you have to line up the starting points. Imagine two pencils: one starts at the edge of the table and one starts in the middle. Even if one pencil sticks out further, you cannot be sure which is longer unless they start from the same place. When you align the ends, you make a fair comparison. Both lengths must begin at the same point, just as every number on a number line is measured from the same zero.
 
 Sometimes you cannot put two objects directly next to each other — maybe one is too big to move, or they are in different rooms. In that case, you can use a third object to help. For example, you might find a piece of string that is exactly as long as your desk, and then use that string to compare the desk to a shelf. This is called **indirect comparison**: the string is your measuring tool, even though it has no numbers on it. This idea — using something to help measure when you cannot measure directly — is the beginning of measurement.
 

@@ -1,0 +1,190 @@
+{
+ "title": "Rhythm on things you tap or shake",
+ "intro": "A rhythm made with hands can also be played on something you tap or shake. Holding, playing and stopping a tool is a new job, so a rhythm that works in your child's hands may get lost at first.",
+ "errors": {},
+ "tasks": {
+  "the-drum-says-walk": {
+   "title": "The drum says walk",
+   "materials": "A drum: {drum}. For the hopping version, a toy.",
+   "setup": "Your child sits at the drum, {drum}, and plays it with their hands. Let your child play freely first. The one who moves: {mover}.",
+   "say": "\"Your drum moves me. No sound, no move.\" Follow each hit exactly, also when it is odd. When the drum stops, freeze. After a while ask, \"Can you make me go very slowly? Can you make me stop at the door, or at the edge of the rug?\" Then swap: you drum, and your child moves, with empty hands.",
+   "watch": [
+    {
+     "see": "Plays one hit, looks, plays the next.",
+     "means": "Your child may have found out that each hit counts.",
+     "next": "Ask for three moves and a stop."
+    },
+    {
+     "see": "Drums very fast without a break.",
+     "means": "It is fun to see you hurry.",
+     "next": "Fall into a tired heap and say, \"I need a gap between my steps.\""
+    },
+    {
+     "see": "Stops and starts to trick you.",
+     "means": "Your child may be in charge of their own playing.",
+     "next": "Let your child trick you a few times, then swap."
+    },
+    {
+     "see": "Says stop, but the hands go on.",
+     "means": "Stopping can be harder than starting.",
+     "next": "Lay both your hands flat on the drum together and say, \"Stop.\""
+    },
+    {
+     "see": "Forgets you and listens to the drum.",
+     "means": "Your child is exploring the sound.",
+     "next": "Sit down and listen too."
+    }
+   ],
+   "safety": "Clear the floor, take off socks on a slippery floor and stay away from stairs. Use hands only, with no sticks in this game. Tap with the ear well away from the drum."
+  },
+  "drum-beside-me": {
+   "title": "Drum beside me",
+   "materials": "You need {need}.",
+   "setup": "Sit side by side on the floor. For this one, {play}.",
+   "say": "\"You start. I come along.\" Join your child's own speed for about ten hits and keep going together. Then slow down just a little. Does your child come along? Then you stop. Does your child go on alone for a while? Close is close enough.",
+   "values": {
+    "two cardboard boxes or plastic tubs": "two cardboard boxes or plastic tubs",
+    "two wooden spoons | two cushions": "two wooden spoons and two cushions",
+    "a cardboard box | a shaker: a box taped shut with two big spoons inside": "a cardboard box and a shaker, which is a box taped shut with two big spoons inside"
+   },
+   "watch": [
+    {
+     "see": "Goes on evenly, also when you stop.",
+     "means": "Your child may be keeping the beat inside.",
+     "next": "Swap instruments and try again."
+    },
+    {
+     "see": "Plays evenly, but does not slow down with you.",
+     "means": "Your child keeps their own beat. Following another is a second skill.",
+     "next": "Go back to your child's speed and try the slowing another time."
+    },
+    {
+     "see": "Plays in bursts, fast and then nothing.",
+     "means": "The even beat is not there yet, or is not the fun part.",
+     "next": "Put the things down and sway or march together, then try again."
+    },
+    {
+     "see": "Gets faster and faster.",
+     "means": "Your child is excited. It happens to grown-ups too.",
+     "next": "Stop, breathe out and start again slowly."
+    },
+    {
+     "see": "Stops when you stop.",
+     "means": "Your child may think the game is over, or lean on your sound.",
+     "next": "Say, \"You go on. I listen.\" Nod your head to the beat."
+    }
+   ],
+   "safety": "Tape the shaker shut, put only things too big to swallow inside, and check the tape each time. Use spoons only sitting down, never in the mouth, never while walking and not near faces. Tap softly, not near ears."
+  },
+  "from-hands-to-box": {
+   "title": "From hands to box",
+   "materials": "You need {need}.",
+   "setup": "Sit facing each other. Clap this together and say the words aloud: \"{pattern}.\" Clap it until it is easy.",
+   "say": "\"Our hands know it. Can this play it too?\" Your child tries to {tool}. Say the words along with it. Then ask, \"What sounds different? What is still the same?\" Then your child claps it once more, and you play it on the instrument.",
+   "watch": [
+    {
+     "see": "Plays slow and quick in the same order on the instrument.",
+     "means": "Your child may be carrying the rhythm over.",
+     "next": "Leave out the words, or let your child teach it to a toy."
+    },
+    {
+     "see": "Claps it, but loses it with the thing in hand.",
+     "means": "A tool is a new job.",
+     "next": "Go back to the hands. Then say the words while playing, more slowly."
+    },
+    {
+     "see": "Gets the number right, but all even.",
+     "means": "The slow and quick slipped away.",
+     "next": "Stretch the word \"slow,\" and keep still while you say it."
+    },
+    {
+     "see": "{trouble}.",
+     "means": "It belongs to this instrument.",
+     "next": "{help}."
+    },
+    {
+     "see": "Makes up another rhythm.",
+     "means": "Your child wants to invent.",
+     "next": "Clap your child's rhythm, and use that one."
+    }
+   ],
+   "values": {
+    "the box is so much fun that the pattern goes": "The box is so much fun that the pattern goes",
+    "the spoons miss each other": "The spoons miss each other",
+    "the quick sounds run together in one long rattle": "The quick sounds run together in one long rattle",
+    "let child drum freely for a minute, then try again": "Let your child drum freely for a minute, then try again",
+    "lay one spoon on the floor and tap it with the other": "Lay one spoon on the floor and tap it with the other",
+    "that is how shakers are; make tiny, short shakes and a clear stop": "That is how shakers are. Make tiny, short shakes and a clear stop"
+   },
+   "safety": "Tape the shaker shut, put only things too big to swallow inside, and check the tape each time. Use spoons only sitting down, never in the mouth, never while walking and not near faces. Tap softly, not near ears."
+  },
+  "my-rhythm-on-your-drum": {
+   "title": "My rhythm on your drum",
+   "materials": "You need {one}. You also need {two}.",
+   "setup": "Your child has {one}. You have {two}. Use hands only.",
+   "say": "\"Make a tiny rhythm for me, {wish}.\" Your child plays it two times. You play it on yours, and slip once. Ask, \"Is that yours? Show me what to mend.\" Then ask, \"Does it sound like the same rhythm on my drum? What changed?\" Your child gives it a name, so that you can ask for it tomorrow.",
+   "watch": [
+    {
+     "see": "Plays about the same thing twice.",
+     "means": "Your child may have a rhythm in mind, and not only sounds.",
+     "next": "Ask for it again after a snack or a walk."
+    },
+    {
+     "see": "Plays something new each time.",
+     "means": "Making is easier than doing it again.",
+     "next": "Echo the last bit at once, and ask for a shorter one."
+    },
+    {
+     "see": "Mends your slip.",
+     "means": "Your child may hear their own rhythm in another sound.",
+     "next": "Swap instruments."
+    },
+    {
+     "see": "Says it is not the same on your drum.",
+     "means": "That is true. The sound is another one.",
+     "next": "Say, \"The sound changed. What stayed?\" Clap it together."
+    },
+    {
+     "see": "Drums on and on.",
+     "means": "One long piece is music too.",
+     "next": "Listen to the end, clap, and ask for its first bit."
+    }
+   ],
+   "safety": "Use hands only. Tap softly, not near ears. Stop if a tub cracks."
+  },
+  "beat-under-the-song": {
+   "title": "Beat under the song",
+   "materials": "A drum: {drum}.",
+   "setup": "The song is \"{song}.\" Sing it once and step or sway to it, both of you.",
+   "say": "Sing slowly while your child taps an even beat on the drum, {drum}. There are four taps in the first line, on the big parts: {beat}. Follow your child's speed with your singing. Then swap, so you tap and your child sings. Last, your child does both at once, if they want to.",
+   "watch": [
+    {
+     "see": "Keeps even taps going under the song.",
+     "means": "Your child may be holding the beat against the words.",
+     "next": "Sing a bit slower. Do the taps come along?"
+    },
+    {
+     "see": "Taps every part of every word: {words} taps in the first line.",
+     "means": "That is the rhythm of the words, a real one, and not the beat.",
+     "next": "Say, \"You play the words. Now let us step on the spot and tap with our feet.\""
+    },
+    {
+     "see": "Stops tapping to sing, or stops singing to tap.",
+     "means": "Two jobs at once are hard.",
+     "next": "Take one job each."
+    },
+    {
+     "see": "Taps evenly, but at their own speed.",
+     "means": "Your child has a beat. Matching yours is the next thing.",
+     "next": "Sing at your child's speed."
+    },
+    {
+     "see": "Wants to play along with a recording.",
+     "means": "A recording waits for nobody, so it is harder.",
+     "next": "Try a slow one, not loud, and tap together."
+    }
+   ],
+   "safety": "Tap softly, not near ears. For stepping, clear the floor and take off socks on a slippery floor. Play recorded music at a volume you can talk over."
+  }
+ }
+}

@@ -1,0 +1,352 @@
+{
+ "topic": "turning-on-and-powering-off",
+ "understand": {
+  "on": "one press on the power button, then wait",
+  "two": "a desktop computer and its screen have a button each",
+  "off": "turn it off from the menu; the power goes by itself at the end",
+  "wait": "a logo or a turning circle means wait",
+  "sign": "you may have to sign in; that is normal"
+ },
+ "can": {
+  "read": {
+   "claim": "transfer",
+   "does": "reads lights, sounds and screen to tell what is going on"
+  },
+  "day": {
+   "claim": "recognize",
+   "does": "puts one use of a computer in order"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "turns an own machine on and off the proper way"
+  },
+  "ask": {
+   "claim": "explain",
+   "does": "helps a person by asking what they see"
+  }
+ },
+ "errors": {
+  "screen-taken-for-the-computer": {
+   "looks": "takes the dark screen for a computer that is off",
+   "suggests": "may see the screen as the computer",
+   "next": "listen for the fan, look for a light on the case"
+  },
+  "presses-again": {
+   "looks": "presses again when waiting is right, or when power is missing",
+   "suggests": "waiting feels like doing nothing",
+   "next": "count slowly to sixty before the next press"
+  },
+  "fears-the-worst": {
+   "looks": "thinks something is broken",
+   "suggests": "beginners often blame themselves",
+   "next": "say: nothing you do with this button by one press breaks it"
+  },
+  "opens-it": {
+   "looks": "wants to look inside",
+   "suggests": "may be curious or handy",
+   "next": "say: inside is not for us; the plug and the lights tell us enough"
+  },
+  "sleep-taken-for-off": {
+   "looks": "takes sleep for off",
+   "suggests": "both look dark",
+   "next": "ask: was there a logo, or was your page back at once?"
+  },
+  "another-guess": {
+   "looks": "picks something that does not fit the signs",
+   "suggests": "may be a guess",
+   "next": "read it again: what lights, what hums?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in the opposite order",
+   "suggests": "may have tapped the last one first",
+   "next": "ask: what must be done before anything appears?"
+  },
+  "swaps-two-steps": {
+   "looks": "swaps two steps",
+   "suggests": "the order may be new",
+   "next": "do it once on a real machine and say each step"
+  }
+ },
+ "lines": {
+  "day": "you use a computer for a while. put the steps in order.",
+  "day.why": "it must be on before you can sign in; you save before you shut down",
+  "dark.screen": "what is going on?",
+  "dark.screen.why": "on a desktop computer the screen and the case have a power button each",
+  "dark.strip": "what do you do first?",
+  "dark.strip.why": "with no power from the wall, no button can start it",
+  "dark.logo": "what do you do?",
+  "dark.logo.why": "a logo or a turning circle means that it is loading; another press may stop it",
+  "dark.flat": "what is worth trying first?",
+  "dark.flat.why": "the battery may be empty; after some minutes on the charger it can start again",
+  "dark.pin": "what does it want?",
+  "dark.pin.why": "signing in opens your own files and settings, and keeps others out",
+  "dark.button": "what have you turned off?",
+  "dark.button.why": "programs keep running behind a dark screen",
+  "dark.asleep": "what was the matter?",
+  "dark.asleep.why": "a computer that was off needs time to start and shows a logo",
+  "dark.done": "what now?",
+  "dark.done.why": "after Shut down the computer turns its own power off",
+  "dark.caps": "what is the likely reason?",
+  "dark.caps.why": "big and small letters count in a password; press Caps Lock once and try again"
+ },
+ "tasks": [
+  {
+   "id": "why-is-it-dark",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "dark",
+    "items": [
+     {
+      "id": "screen",
+      "show": "The light on the case is on and the fan hums. The picture is black, and the light on the screen is off.",
+      "a": "the screen is switched off",
+      "no": {
+       "the computer is switched off": "screen-taken-for-the-computer",
+       "the computer has lost all its files": "fears-the-worst"
+      }
+     },
+     {
+      "id": "strip",
+      "show": "No light burns on the case or on the screen. The switch on the power strip is off.",
+      "a": "switch on the power strip",
+      "no": {
+       "press every key on the keyboard": "presses-again",
+       "send the computer to be repaired": "fears-the-worst"
+      }
+     },
+     {
+      "id": "logo",
+      "show": "You pressed the power button. For thirty seconds you have seen a logo and a turning circle.",
+      "a": "wait, it is starting",
+      "no": {
+       "press the power button again": "presses-again",
+       "pull out the plug and start over": "presses-again"
+      }
+     },
+     {
+      "id": "flat",
+      "show": "The laptop was used all of yesterday, not plugged in. Today the power button does nothing.",
+      "a": "plug in the charger and wait",
+      "no": {
+       "press the button harder and faster": "presses-again",
+       "open the laptop and look inside": "opens-it"
+      }
+     },
+     {
+      "id": "pin",
+      "show": "The computer has started. It asks for a PIN or a password.",
+      "a": "to know who is using it",
+      "no": {
+       "to be told that something is broken": "fears-the-worst",
+       "to be paid before it can be used": "fears-the-worst"
+      }
+     },
+     {
+      "id": "button",
+      "show": "You press the button at the edge of the screen. The picture goes. The case still hums.",
+      "a": "only the screen",
+      "no": {
+       "the whole computer": "screen-taken-for-the-computer",
+       "the internet": "another-guess"
+      }
+     },
+     {
+      "id": "asleep",
+      "show": "The laptop is black. You press a key, and your letter is back at once.",
+      "a": "it was asleep",
+      "no": {
+       "it was turned off": "sleep-taken-for-off",
+       "it was broken for a moment": "fears-the-worst"
+      }
+     },
+     {
+      "id": "done",
+      "show": "You chose Shut down. The screen is black and all the lights are out.",
+      "a": "nothing more, it is off",
+      "no": {
+       "hold the power button to be sure": "presses-again",
+       "pull the plug out quickly, before it wakes": "fears-the-worst"
+      }
+     },
+     {
+      "id": "caps",
+      "show": "Your password is refused. A small light on the Caps Lock key is on.",
+      "a": "capital letters are locked on",
+      "no": {
+       "the computer has forgotten who you are": "fears-the-worst",
+       "the computer has not started yet": "another-guess"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-day-with-it",
+   "can": "day",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 8,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "day",
+      "steps": [
+       "Press the power button",
+       "Type your PIN at the sign-in screen",
+       "Open a program",
+       "Write a few lines",
+       "Save your work",
+       "Choose Shut down in the menu",
+       "Watch the lights go out"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "on-and-off-on-yours",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dev": "a Windows computer",
+      "on": "press the power button once",
+      "off": "choose Start, the four squares on the bar at the bottom, then Power, then Shut down"
+     },
+     {
+      "dev": "a Mac",
+      "on": "press the power button once; a laptop may start when you open it",
+      "off": "open the Apple menu at the top left and choose Shut Down; a small window asks once more: click Shut Down there"
+     },
+     {
+      "dev": "a Chromebook",
+      "on": "press the power button once",
+      "off": "choose the time at the bottom right, then Power, then Shut down"
+     },
+     {
+      "dev": "an iPhone or an iPad with no round button below the screen",
+      "on": "hold the side or top button until the Apple logo appears",
+      "off": "hold a volume button together with the side or top button; let go as soon as the sliders appear, since holding on can start a call to the emergency number; then drag the power-off slider, not the SOS one"
+     }
+    ]
+   },
+   "materials": "{dev}",
+   "setup": "if it is on, save everything first and begin with turning it off | off: {off} | on: {on}",
+   "ask": "learner does it, you keep your hands off | ask before each step: what do you expect to see? | while it starts: what do you see and hear? | when it asks for a PIN or a password, look away | ask at the end: how do you know that it is really off? | then once more, without your help",
+   "watch": [
+    {
+     "see": "does it alone and waits for the logo",
+     "means": "may have the routine",
+     "next": "next time learner shows it to somebody else"
+    },
+    {
+     "see": "presses again after a few seconds",
+     "means": "the wait feels long",
+     "next": "count together; look for a light or a hum"
+    },
+    {
+     "see": "presses the button on the screen",
+     "means": "two buttons look alike",
+     "next": "follow the cable from the screen to the case"
+    },
+    {
+     "see": "presses the power button to turn it off",
+     "means": "on many laptops one press only means sleep",
+     "next": "ask: is it off, or asleep? go through the menu"
+    },
+    {
+     "see": "cannot find the button",
+     "means": "it hides at the edge, at the back or among the keys",
+     "next": "look for a circle with a short line at the top"
+    }
+   ],
+   "safety": "on a phone, not many quick presses of the power button: five can call the emergency number; if a call starts by mistake, do not hang up, say it was an accident | cords out of the way of feet; no drinks beside the machine | learner types an own password alone; nobody says it aloud | a child uses only a machine and an account that a grown-up has allowed"
+  },
+  {
+   "id": "help-on-the-phone",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "cause": "the screen is switched off",
+      "sees": "the case hums and has a light on it; the screen has no light"
+     },
+     {
+      "cause": "the power strip is switched off",
+      "sees": "no light anywhere, no sound; the lamp on the same strip is dark too"
+     },
+     {
+      "cause": "it is asleep",
+      "sees": "a small light on the laptop glows slowly; a key brings the picture back"
+     },
+     {
+      "cause": "the laptop battery is empty",
+      "sees": "no light; it was used all day yesterday without the charger"
+     },
+     {
+      "cause": "it is still starting",
+      "sees": "a logo and a turning circle; the button was pressed a minute ago"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you play a person on the phone; learner helps | you know what is wrong but do not say it: {cause} | say only: \"Help! My computer does not work.\" | when asked, tell what you see: {sees}",
+   "ask": "learner asks questions until the cause is clear, then says what to do | you do exactly what is said, and no more | at the end ask: which question helped most?",
+   "watch": [
+    {
+     "see": "asks about lights, sounds and the plug before giving advice",
+     "means": "may know the signs that matter",
+     "next": "next time change parts: learner hides the cause"
+    },
+    {
+     "see": "gives advice at once",
+     "means": "may be guessing from own experience",
+     "next": "say: I did that, and nothing changed. what else do you want to know?"
+    },
+    {
+     "see": "says: turn it off and on",
+     "means": "often good advice, but not a finding yet",
+     "next": "ask: how do I see whether it is on?"
+    },
+    {
+     "see": "asks for the password",
+     "means": "not needed for this",
+     "next": "say: I never tell my password, also not to a helper"
+    }
+   ],
+   "safety": "this is a game; nobody real is called | a real stranger who calls about your computer is not a helper: hang up"
+  }
+ ],
+ "left_out": {
+  "why sleep, restart and shut down differ": "computer-startup-and-shutdown",
+  "forcing it off": "computer-startup-and-shutdown"
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/windows/shut-down-sleep-or-hibernate-your-pc-2941d165-7d0a-a5e8-c5ad-8c972e8e6eff",
+  "https://support.apple.com/guide/mac-help/mchlp2522/mac",
+  "https://support.google.com/chromebook/answer/3420029",
+  "https://support.apple.com/118259 (summary only)",
+  "https://support.apple.com/101603 (summary only)"
+ ]
+}

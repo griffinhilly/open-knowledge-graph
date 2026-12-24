@@ -1,0 +1,519 @@
+{
+ "topic": "classifying-plants",
+ "understand": {
+  "marks": "three questions sort most plants: are there tubes for water? are there seeds? are the seeds inside a fruit?",
+  "moss": "mosses: no tubes, no seeds, spores; so they stay small",
+  "fern": "ferns: tubes, no seeds, spores",
+  "conifer": "conifers: tubes and seeds, seeds on the scales of cones, no flowers",
+  "flower": "flowering plants: tubes, flowers, seeds inside a fruit; most plants belong here, also grass, wheat and oak",
+  "tree": "tree, bush, weed and vegetable are everyday words, not groups of kin",
+  "not": "mushrooms are not plants"
+ },
+ "can": {
+  "group": {
+   "claim": "recognize",
+   "does": "sorts plants by how they spread"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "uses tubes, seeds and fruits as marks"
+  },
+  "find": {
+   "claim": "transfer",
+   "does": "places real plants and says how sure"
+  },
+  "friend": {
+   "claim": "explain",
+   "does": "answers a too narrow idea of plant"
+  }
+ },
+ "errors": {
+  "counts-mushrooms-as-plants": {
+   "looks": "puts a mushroom with the plants",
+   "suggests": "may go by standing in the ground",
+   "next": "ask: does it make food from light?"
+  },
+  "forgets-the-tubes": {
+   "looks": "mixes up moss and fern",
+   "suggests": "may only look at the spores",
+   "next": "ask: which of the two has veins?"
+  },
+  "goes-by-size-or-place": {
+   "looks": "sorts by size or place",
+   "suggests": "may sort by what is seen first",
+   "next": "ask: a whale and a shrimp share a place. are they kin?"
+  },
+  "misses-plain-flowers": {
+   "looks": "says that a plant with small green flowers has none",
+   "suggests": "may think of bright petals only",
+   "next": "say: grass and wheat bloom too, small and green; the wind does the rest"
+  },
+  "takes-cones-for-flowers": {
+   "looks": "puts a conifer with the flowering plants",
+   "suggests": "may take a cone for a flower or a fruit",
+   "next": "ask: is there anything closed around the seed?"
+  },
+  "takes-tree-for-a-group": {
+   "looks": "makes trees a group of their own",
+   "suggests": "may sort by shape",
+   "next": "ask: are an apple tree and a rose alike in their flowers?"
+  },
+  "thinks-all-plants-bloom": {
+   "looks": "expects flowers on a moss or fern",
+   "suggests": "may think of a plant as a thing with a flower",
+   "next": "say: ferns grew long before there were any flowers"
+  },
+  "thinks-all-plants-have-seeds": {
+   "looks": "calls spores seeds",
+   "suggests": "may not know another way to spread",
+   "next": "say: a seed holds a tiny plant and food; a spore is one cell"
+  },
+  "thinks-every-tree-has-cones": {
+   "looks": "puts a leafy tree with the conifers",
+   "suggests": "may think that all trees are kin",
+   "next": "ask: what falls from an oak: a cone or an acorn?"
+  },
+  "thinks-size-comes-from-soil": {
+   "looks": "explains size by the soil",
+   "suggests": "may think that soil feeds the plant",
+   "next": "ask: how would water get up to the roof?"
+  },
+  "wrong-plant-group": {
+   "looks": "chooses another group",
+   "suggests": "may not know this plant yet",
+   "next": "ask: have you seen a flower, a cone or brown dots on it?"
+  }
+ },
+ "lines": {
+  "plant-young": "how does this plant spread?",
+  "plant-young.flower": "it is a flowering plant: it blooms, also when the flowers are small and green, and its seeds sit inside a fruit",
+  "plant-young.cone": "it is a conifer: it has seeds, but no flowers and no fruit; the seeds lie on the scales of cones",
+  "plant-young.spore": "it never blooms and has no seeds; it spreads by spores as fine as dust",
+  "plant-why.giant-moss": "what would it lack?",
+  "plant-why.giant-moss.why": "without tubes water creeps from cell to cell; that is enough only for small plants",
+  "plant-why.fern-dots": "what are the dots?",
+  "plant-why.fern-dots.why": "ferns have no flowers and no seeds; the dust from the dots can grow into new plants",
+  "plant-why.cone-scale": "what are they?",
+  "plant-why.cone-scale.why": "the seeds lie open on the scale; no fruit closes round them",
+  "plant-why.oak-tassels": "which group does it belong to?",
+  "plant-why.oak-tassels.why": "the tassels are flowers that use the wind, and an acorn is a fruit; tree is only a shape",
+  "plant-why.mushroom": "does it belong with the ferns?",
+  "plant-why.mushroom.why": "it makes no food from light; mushrooms are fungi",
+  "plant-why.open-seeds": "which group fits?",
+  "plant-why.open-seeds.why": "seeds, but no fruit around them: that is the mark of the conifers",
+  "plant-why.flat-green": "which group fits?",
+  "plant-why.flat-green.why": "ferns have tubes, mosses have none",
+  "plant-why.duckweed": "which group fits?",
+  "plant-why.duckweed.why": "the flower decides, not the size or the place",
+  "plant-why.palm-pine": "which one is closer kin to grass?",
+  "plant-why.palm-pine.why": "palms and grasses both bloom, and their seeds have one first leaf; pines have cones"
+ },
+ "tasks": [
+  {
+   "id": "flower-cone-or-spore",
+   "can": "group",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "plant-young",
+    "groups": {
+     "flower": "by flowers and fruits",
+     "cone": "by seeds in cones",
+     "spore": "by spores"
+    },
+    "items": [
+     {
+      "t": "an oak",
+      "g": "flower",
+      "e": {
+       "cone": "thinks-every-tree-has-cones",
+       "spore": "misses-plain-flowers"
+      }
+     },
+     {
+      "t": "the grass on a lawn",
+      "g": "flower",
+      "e": {
+       "cone": "wrong-plant-group",
+       "spore": "misses-plain-flowers"
+      }
+     },
+     {
+      "t": "a maple",
+      "g": "flower",
+      "e": {
+       "cone": "thinks-every-tree-has-cones",
+       "spore": "misses-plain-flowers"
+      }
+     },
+     {
+      "t": "a palm",
+      "g": "flower",
+      "e": {
+       "cone": "thinks-every-tree-has-cones",
+       "spore": "misses-plain-flowers"
+      }
+     },
+     {
+      "t": "wheat",
+      "g": "flower",
+      "e": {
+       "cone": "wrong-plant-group",
+       "spore": "misses-plain-flowers"
+      }
+     },
+     {
+      "t": "a cactus",
+      "g": "flower",
+      "e": {
+       "cone": "wrong-plant-group",
+       "spore": "wrong-plant-group"
+      }
+     },
+     {
+      "t": "a dandelion",
+      "g": "flower",
+      "e": {
+       "cone": "wrong-plant-group",
+       "spore": "wrong-plant-group"
+      }
+     },
+     {
+      "t": "a pine",
+      "g": "cone",
+      "e": {
+       "flower": "takes-cones-for-flowers",
+       "spore": "wrong-plant-group"
+      }
+     },
+     {
+      "t": "a spruce",
+      "g": "cone",
+      "e": {
+       "flower": "takes-cones-for-flowers",
+       "spore": "wrong-plant-group"
+      }
+     },
+     {
+      "t": "a fir",
+      "g": "cone",
+      "e": {
+       "flower": "takes-cones-for-flowers",
+       "spore": "wrong-plant-group"
+      }
+     },
+     {
+      "t": "a giant sequoia",
+      "g": "cone",
+      "e": {
+       "flower": "takes-cones-for-flowers",
+       "spore": "wrong-plant-group"
+      }
+     },
+     {
+      "t": "a larch",
+      "g": "cone",
+      "e": {
+       "flower": "takes-cones-for-flowers",
+       "spore": "wrong-plant-group"
+      }
+     },
+     {
+      "t": "a coast redwood",
+      "g": "cone",
+      "e": {
+       "flower": "takes-cones-for-flowers",
+       "spore": "wrong-plant-group"
+      }
+     },
+     {
+      "t": "a hemlock tree",
+      "g": "cone",
+      "e": {
+       "flower": "takes-cones-for-flowers",
+       "spore": "wrong-plant-group"
+      }
+     },
+     {
+      "t": "moss on a stone",
+      "g": "spore",
+      "e": {
+       "flower": "thinks-all-plants-bloom",
+       "cone": "wrong-plant-group"
+      }
+     },
+     {
+      "t": "bracken, a tall fern",
+      "g": "spore",
+      "e": {
+       "flower": "thinks-all-plants-bloom",
+       "cone": "wrong-plant-group"
+      }
+     },
+     {
+      "t": "a tree fern",
+      "g": "spore",
+      "e": {
+       "flower": "thinks-all-plants-bloom",
+       "cone": "wrong-plant-group"
+      }
+     },
+     {
+      "t": "a horsetail",
+      "g": "spore",
+      "e": {
+       "flower": "thinks-all-plants-bloom",
+       "cone": "wrong-plant-group"
+      }
+     },
+     {
+      "t": "a liverwort",
+      "g": "spore",
+      "e": {
+       "flower": "thinks-all-plants-bloom",
+       "cone": "wrong-plant-group"
+      }
+     },
+     {
+      "t": "a maidenhair fern",
+      "g": "spore",
+      "e": {
+       "flower": "thinks-all-plants-bloom",
+       "cone": "wrong-plant-group"
+      }
+     },
+     {
+      "t": "peat moss in a bog",
+      "g": "spore",
+      "e": {
+       "flower": "thinks-all-plants-bloom",
+       "cone": "wrong-plant-group"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "which-group-and-why",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "plant-why",
+    "items": [
+     {
+      "id": "giant-moss",
+      "a": "Tubes to lift the water",
+      "no": {
+       "Flowers to hold it upright": "thinks-all-plants-bloom",
+       "Soil that is rich enough for it": "thinks-size-comes-from-soil"
+      },
+      "show": "A child draws a moss plant as high as a house."
+     },
+     {
+      "id": "fern-dots",
+      "a": "Cases full of spores",
+      "no": {
+       "Seeds of the fern": "thinks-all-plants-have-seeds",
+       "Flowers that have dried up": "thinks-all-plants-bloom"
+      },
+      "show": "Under a fern leaf there are rows of small brown dots."
+     },
+     {
+      "id": "cone-scale",
+      "a": "Seeds without a fruit",
+      "no": {
+       "Petals that dried in the sun": "takes-cones-for-flowers",
+       "Spores, just as in a fern": "wrong-plant-group"
+      },
+      "show": "A pine cone opens in dry air. Two flat things with thin wings lie on each scale."
+     },
+     {
+      "id": "oak-tassels",
+      "a": "The flowering plants",
+      "no": {
+       "The conifers": "thinks-every-tree-has-cones",
+       "A group of its own: the trees": "takes-tree-for-a-group"
+      },
+      "show": "An oak has long green tassels in spring and acorns in the fall."
+     },
+     {
+      "id": "mushroom",
+      "a": "No, it is not even a plant.",
+      "no": {
+       "Yes, for it has spores.": "counts-mushrooms-as-plants",
+       "Yes, because it grows out of the ground.": "counts-mushrooms-as-plants"
+      },
+      "show": "It stands on the forest floor. It makes spores, and it has nothing green."
+     },
+     {
+      "id": "open-seeds",
+      "a": "The conifers",
+      "no": {
+       "The ferns": "wrong-plant-group",
+       "The flowering plants": "takes-cones-for-flowers"
+      },
+      "show": "A new plant is found. Its leaves are needles. Its seeds lie open on wooden scales."
+     },
+     {
+      "id": "flat-green",
+      "a": "The mosses",
+      "no": {
+       "The ferns": "forgets-the-tubes",
+       "Young grass": "misses-plain-flowers"
+      },
+      "show": "It is a green carpet on a wet stone. It has no tubes and makes spores."
+     },
+     {
+      "id": "duckweed",
+      "a": "Flowering plants",
+      "no": {
+       "The mosses": "goes-by-size-or-place",
+       "A group of its own, because it floats": "goes-by-size-or-place"
+      },
+      "show": "Duckweed floats on a pond. It is smaller than a pea. Now and then it has a tiny flower."
+     },
+     {
+      "id": "palm-pine",
+      "a": "The palm",
+      "no": {
+       "The pine": "wrong-plant-group",
+       "Neither of them": "takes-tree-for-a-group"
+      },
+      "show": "A palm and a pine are both tall and have a trunk."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "three-plants-one-walk",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "along a street or in a yard",
+      "likely": "grass, dandelions and leafy trees are flowering plants; a tree with needles is a conifer; green cushions between stones are moss"
+     },
+     {
+      "where": "in a park or a wood",
+      "likely": "leafy trees and grass are flowering plants; pines and firs are conifers; ferns stand in the shade; moss sits on stones and logs"
+     },
+     {
+      "where": "in the kitchen and among your houseplants",
+      "likely": "lettuce, rice, beans and most houseplants are flowering plants; pine nuts come from a conifer; a fern in a pot has spores"
+     }
+    ]
+   },
+   "materials": "paper and pencil | a phone for photos, if you like",
+   "setup": "look {where} | find three plants that are as different as possible",
+   "ask": "ask for each: can you see veins in a leaf held up to the light, not to the sun? | does it have flowers, fruits, cones or brown dots under the leaf? | so which group may it be? | a needle hides its vein inside: there go by needles and cones | likely: {likely} | then ask: which of the three are you least sure of? what would you need to see, and in which season?",
+   "watch": [
+    {
+     "see": "uses veins, cones or dots, not size",
+     "means": "may sort as plant scientists do",
+     "next": "ask: what would make you change your mind about this one?"
+    },
+    {
+     "see": "says grass or a tree is not a plant",
+     "means": "very common: people often say plant only for things in pots",
+     "next": "ask: is it alive? is it green? does it make its food from light?"
+    },
+    {
+     "see": "says it has no flowers, so it is a fern",
+     "means": "the flowers may be over, or tiny",
+     "next": "say: most plants bloom for a short time only | look for old fruits or seeds"
+    },
+    {
+     "see": "finds no moss, fern or conifer",
+     "means": "normal in some places and seasons",
+     "next": "look in a book or at photos for the missing group"
+    }
+   ],
+   "safety": "only plants you know are safe; no climbing plants on trunks (poison ivy, bare ones too); no berries, no mushrooms, nothing in the mouth | not beside busy roads | never look at the sun | wash hands after"
+  },
+  {
+   "id": "is-that-a-plant",
+   "can": "friend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "idea": "a tree is not a plant, it is a tree",
+      "ans": "a tree is a plant with a tall wooden trunk; oaks bloom and pines have cones, so trees even belong to different groups",
+      "ask": "what has an oak in common with a dandelion?"
+     },
+     {
+      "idea": "grass is not a plant, it is just a lawn",
+      "ans": "grass is a flowering plant: let it grow and it blooms; wheat, rice and corn are grasses",
+      "ask": "why do we hardly ever see grass bloom? (it is cut before)"
+     },
+     {
+      "idea": "weeds are not real plants, since nobody planted them",
+      "ans": "weed only means that somebody does not want it there; it is a plant like any other",
+      "ask": "can the same plant be a weed for one person and not for another?"
+     },
+     {
+      "idea": "a carrot is a vegetable, so it is not a plant",
+      "ans": "it is the root of a plant; vegetable is a kitchen word",
+      "ask": "what would grow if we left a carrot in the ground for a second year? (flowers and seeds)"
+     }
+    ]
+   },
+   "materials": "nothing",
+   "setup": "read the idea aloud as if a friend had said it",
+   "ask": "say: a friend says: {idea} | ask: what would you tell your friend? how could you show it? | answer: {ans} | then ask: {ask}",
+   "watch": [
+    {
+     "see": "gives a mark of all plants, such as green and making food from light",
+     "means": "may have a rule that works",
+     "next": "ask: does your rule let a mushroom in? should it?"
+    },
+    {
+     "see": "agrees with the friend",
+     "means": "the everyday word plant is narrow",
+     "next": "ask: what would a scientist need to see to call it a plant?"
+    },
+    {
+     "see": "says it is a plant because we water it",
+     "means": "that fits a pot and not a forest",
+     "next": "ask: who waters the forest?"
+    },
+    {
+     "see": "finds a plant that breaks the rule, such as one with red leaves",
+     "means": "a good catch: the green is hidden under the red",
+     "next": "say: the red covers it; it still makes food from light"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "yew, juniper and ginkgo": "seeds with a soft coat look like berries; too tricky for a right or wrong game",
+  "brown and red seaweeds": "scientists do not count them with land plants; left for kingdoms-of-life",
+  "names such as gymnosperm": "in the lesson"
+ },
+ "sources": [
+  "https://www.nsta.org/lesson-plan/it-plant",
+  "https://beyondpenguins.ehe.osu.edu/?p=2290",
+  "https://www.uvm.edu/%7Ejshane/plant-id/gymnosperms/pinaceae/pinus/pinus.html"
+ ]
+}

@@ -1,0 +1,596 @@
+{
+ "topic": "instrument-exploration-by-family",
+ "understand": {
+  "rule": "the family tells how the sound is made, not what the instrument is made of",
+  "strings": "strings: a string shakes; you bow, pluck or strum it",
+  "wood": "woodwinds: air shakes in a tube, because you blow over an edge (flute, recorder) or a thin reed shakes (clarinet, saxophone: one reed; oboe, bassoon: two reeds)",
+  "brass": "brass: the lips buzz in a cup and set the air in the tube shaking",
+  "perc": "percussion: you hit, shake or scrape it",
+  "limits": "these four come from the European orchestra; the piano fits two ways: strings that are hit by hammers; many instruments in the world need other groups"
+ },
+ "can": {
+  "family": {
+   "claim": "recognize",
+   "does": "puts an instrument in its family by how it sounds, not by its material"
+  },
+  "clue": {
+   "claim": "recognize",
+   "does": "knows an instrument from how it is played"
+  },
+  "make": {
+   "claim": "explain",
+   "does": "builds a sound maker and says which family it is like"
+  },
+  "odd": {
+   "claim": "transfer",
+   "does": "decides about an instrument that does not fit"
+  },
+  "ear": {
+   "claim": "recognize",
+   "does": "tells families apart by listening"
+  }
+ },
+ "errors": {
+  "goes-by-the-metal": {
+   "looks": "puts a metal instrument with the brass",
+   "suggests": "the name brass sounds like a material",
+   "next": "ask: what shakes first, the lips or something else?"
+  },
+  "goes-by-the-wood": {
+   "looks": "puts a wooden instrument with the woodwinds",
+   "suggests": "the name woodwind sounds like a material",
+   "next": "ask: do you blow it?"
+  },
+  "blown-is-blown": {
+   "looks": "mixes the two families you blow",
+   "suggests": "both need breath",
+   "next": "ask: do the lips buzz, or does a reed or an edge do it?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a close neighbor of the right answer",
+   "suggests": "may be settling on the first one that seems to fit",
+   "next": "read all three, then try each one before choosing"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer the clue does not fit",
+   "suggests": "may be new, or a guess",
+   "next": "read the clue again and say in own words what it tells"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-family",
+   "can": "family",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "fam",
+    "groups": {
+     "s": "strings",
+     "w": "woodwinds",
+     "b": "brass",
+     "p": "percussion"
+    },
+    "items": [
+     {
+      "t": "a violin",
+      "g": "s",
+      "e": {
+       "w": "goes-by-the-wood"
+      }
+     },
+     {
+      "t": "a cello",
+      "g": "s",
+      "e": {
+       "w": "goes-by-the-wood"
+      }
+     },
+     {
+      "t": "a double bass",
+      "g": "s",
+      "e": {
+       "w": "goes-by-the-wood"
+      }
+     },
+     {
+      "t": "a harp",
+      "g": "s"
+     },
+     {
+      "t": "a guitar",
+      "g": "s",
+      "e": {
+       "w": "goes-by-the-wood"
+      }
+     },
+     {
+      "t": "a viola",
+      "g": "s",
+      "e": {
+       "w": "goes-by-the-wood"
+      }
+     },
+     {
+      "t": "a flute made of silver",
+      "g": "w",
+      "e": {
+       "b": "goes-by-the-metal"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "a saxophone",
+      "g": "w",
+      "e": {
+       "b": "goes-by-the-metal"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "a clarinet",
+      "g": "w",
+      "e": {
+       "b": "blown-is-blown"
+      }
+     },
+     {
+      "t": "an oboe",
+      "g": "w",
+      "e": {
+       "b": "blown-is-blown"
+      }
+     },
+     {
+      "t": "a bassoon",
+      "g": "w",
+      "e": {
+       "b": "blown-is-blown"
+      }
+     },
+     {
+      "t": "a plastic recorder",
+      "g": "w",
+      "e": {
+       "b": "blown-is-blown"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "a trumpet",
+      "g": "b",
+      "e": {
+       "w": "blown-is-blown"
+      }
+     },
+     {
+      "t": "a trombone",
+      "g": "b",
+      "e": {
+       "w": "blown-is-blown"
+      }
+     },
+     {
+      "t": "a tuba",
+      "g": "b",
+      "e": {
+       "w": "blown-is-blown"
+      }
+     },
+     {
+      "t": "a French horn",
+      "g": "b",
+      "e": {
+       "w": "blown-is-blown"
+      }
+     },
+     {
+      "t": "a bugle",
+      "g": "b",
+      "e": {
+       "w": "blown-is-blown"
+      }
+     },
+     {
+      "t": "a cornet",
+      "g": "b",
+      "e": {
+       "w": "blown-is-blown"
+      }
+     },
+     {
+      "t": "a xylophone with wooden bars",
+      "g": "p",
+      "e": {
+       "w": "goes-by-the-wood"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "a steel triangle",
+      "g": "p",
+      "e": {
+       "b": "goes-by-the-metal"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "a pair of cymbals",
+      "g": "p",
+      "e": {
+       "b": "goes-by-the-metal"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "a snare drum",
+      "g": "p"
+     },
+     {
+      "t": "a pair of maracas",
+      "g": "p"
+     },
+     {
+      "t": "a tambourine",
+      "g": "p"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-is-it-played",
+   "can": "clue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "play",
+    "pairs": [
+     {
+      "q": "you buzz your lips and push a slide in and out",
+      "a": "trombone",
+      "near": [
+       "trumpet",
+       "tuba"
+      ]
+     },
+     {
+      "q": "you buzz your lips and press three valves; small and bright",
+      "a": "trumpet",
+      "near": [
+       "trombone",
+       "tuba"
+      ]
+     },
+     {
+      "q": "you buzz your lips; it is huge and very low",
+      "a": "tuba",
+      "near": [
+       "trombone",
+       "trumpet"
+      ]
+     },
+     {
+      "q": "you hold it sideways and blow across a hole",
+      "a": "flute",
+      "near": [
+       "recorder",
+       "clarinet"
+      ]
+     },
+     {
+      "q": "you blow into the top and cover holes; no reed",
+      "a": "recorder",
+      "near": [
+       "flute",
+       "clarinet"
+      ]
+     },
+     {
+      "q": "one reed on a black tube, held in front of you",
+      "a": "clarinet",
+      "near": [
+       "saxophone",
+       "recorder"
+      ]
+     },
+     {
+      "q": "one reed on a curved body of brass",
+      "a": "saxophone",
+      "near": [
+       "clarinet",
+       "trombone"
+      ]
+     },
+     {
+      "q": "two reeds on a very long, low tube",
+      "a": "bassoon",
+      "near": [
+       "clarinet",
+       "tuba"
+      ]
+     },
+     {
+      "q": "under the chin, played with a bow",
+      "a": "violin",
+      "near": [
+       "cello",
+       "guitar"
+      ]
+     },
+     {
+      "q": "between the knees, played with a bow",
+      "a": "cello",
+      "near": [
+       "violin",
+       "harp"
+      ]
+     },
+     {
+      "q": "you strum or pluck six strings over a flat body",
+      "a": "guitar",
+      "near": [
+       "harp",
+       "violin"
+      ]
+     },
+     {
+      "q": "you pluck many strings in a tall frame",
+      "a": "harp",
+      "near": [
+       "guitar",
+       "cello"
+      ]
+     },
+     {
+      "q": "keys move hammers, and the hammers hit strings",
+      "a": "piano",
+      "near": [
+       "xylophone",
+       "harp"
+      ]
+     },
+     {
+      "q": "you strike wooden bars, short ones and long ones",
+      "a": "xylophone",
+      "near": [
+       "piano",
+       "cymbals"
+      ]
+     },
+     {
+      "q": "you clash two round metal plates",
+      "a": "cymbals",
+      "near": [
+       "tambourine",
+       "xylophone"
+      ]
+     },
+     {
+      "q": "a ring with small jingles; you shake it or tap it",
+      "a": "tambourine",
+      "near": [
+       "cymbals",
+       "xylophone"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "build-one-of-each",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mat": "a paper or soft plastic drinking straw, blunt scissors",
+      "build": "press one end flat and cut it to a point, like a beak; put the beak in the mouth and blow hard",
+      "fam": "woodwinds, like an oboe: the two sides of the beak shake",
+      "high": "cut the straw shorter",
+      "safe": "one straw for each person; sit down with scissors and straw, no walking with a straw in the mouth; pick up the cut-off bits: a choking risk for a child under 3 or one who mouths things; short breaks, stop if dizzy"
+     },
+     {
+      "mat": "an empty paper-towel tube",
+      "build": "close the lips, buzz like a horse, then buzz into one end",
+      "fam": "brass: the lips buzz",
+      "high": "press the lips a little tighter",
+      "safe": "a clean tube for each person, not close to an ear; short breaks, stop if dizzy"
+     },
+     {
+      "mat": "an open, sturdy box, two wide rubber bands",
+      "build": "you stretch the bands round the box, over the opening; your child plucks gently",
+      "fam": "strings: the band shakes and the box makes it louder",
+      "high": "stretch the band tighter, a grown-up does that",
+      "safe": "only a grown-up stretches the bands; faces well back; check for cracks; put the bands away after"
+     },
+     {
+      "mat": "two metal pots of different sizes, no lids, a wooden spoon, a towel",
+      "build": "turn the pots upside down on the towel; tap both in the same way",
+      "fam": "percussion: you hit it",
+      "high": "the smaller pot often sounds higher; try it",
+      "safe": "tap softly, not close to an ear; pots cold and empty"
+     }
+    ]
+   },
+   "materials": "{mat}",
+   "setup": "an adult tries it first | build: {build}",
+   "ask": "child makes it sound | ask: what shakes here? | which family is it like, and why? | answer: {fam} | then: how can you make it sound higher? guess, then try | what often works: {high}",
+   "watch": [
+    {
+     "see": "says what shakes",
+     "means": "goes by how the sound is made",
+     "next": "ask: which real instrument works in the same way?"
+    },
+    {
+     "see": "goes by the material, such as: it is plastic",
+     "means": "the names wood and brass mislead",
+     "next": "ask: what if it were made of gold, with the same way of playing?"
+    },
+    {
+     "see": "no sound comes",
+     "means": "usual with lips and reeds",
+     "next": "try a few times, rest, then try another version"
+    },
+    {
+     "see": "gets dizzy from blowing",
+     "means": "too much breath",
+     "next": "stop, sit, breathe as usual; try another day"
+    }
+   ],
+   "safety": "{safe}"
+  },
+  {
+   "id": "where-would-you-put-it",
+   "can": "odd",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a piano",
+      "works": "keys move hammers, hammers hit strings",
+      "say": "strings, because strings shake; or percussion, because they are hit; or a keyboard family of its own"
+     },
+     {
+      "thing": "a harmonica",
+      "works": "you blow or draw breath, and many small metal tongues shake",
+      "say": "a wind instrument with reeds; it has no place among the four of the orchestra"
+     },
+     {
+      "thing": "your singing voice",
+      "works": "air from the lungs makes two small folds in the throat shake",
+      "say": "none of the four; some call it the oldest instrument"
+     },
+     {
+      "thing": "an electronic keyboard",
+      "works": "the keys switch on electric signals, and a loudspeaker shakes",
+      "say": "none of the four; it is often put with electronic instruments"
+     }
+    ]
+   },
+   "materials": "a picture or a recording of it, if you can find one",
+   "setup": "the instrument: {thing} | how it works: {works}",
+   "ask": "ask: which family would you put it in, and why? | could somebody else be right too? | what people say: {say} | then: which new family would you make, and what else would go in it?",
+   "watch": [
+    {
+     "see": "gives a reason from how it sounds",
+     "means": "uses the rule",
+     "next": "ask for an instrument that breaks that rule"
+    },
+    {
+     "see": "goes by the look, such as: it has strings",
+     "means": "one clue out of two",
+     "next": "ask: and what makes them move?"
+    },
+    {
+     "see": "wants the one right answer",
+     "means": "school lists look like that",
+     "next": "say: the families were made by people; players and scientists sort in different ways"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "eyes-closed",
+   "can": "ear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pair": "a flute and a violin",
+      "a": "woodwinds",
+      "b": "strings"
+     },
+     {
+      "pair": "a trumpet and a clarinet",
+      "a": "brass",
+      "b": "woodwinds"
+     },
+     {
+      "pair": "a guitar and a xylophone",
+      "a": "strings",
+      "b": "percussion"
+     },
+     {
+      "pair": "a cello and a tuba",
+      "a": "strings",
+      "b": "brass"
+     }
+    ]
+   },
+   "materials": "recordings of single instruments, from a library or online; an adult finds them before",
+   "setup": "play a short bit of {pair}, one after the other, eyes closed",
+   "ask": "ask: what does the player do: bow, pluck, blow, hit? how can you tell? | which family? | then look at a picture or a film of it | answer: first {a}, then {b} | another day let child find a pair for you",
+   "watch": [
+    {
+     "see": "names the way it is played",
+     "means": "hears how the sound starts",
+     "next": "ask: what happens at the very start of the note?"
+    },
+    {
+     "see": "mixes the two you blow",
+     "means": "very common",
+     "next": "play both again and listen for the soft hiss or the buzz"
+    },
+    {
+     "see": "names the instrument straight away",
+     "means": "may know it from somewhere",
+     "next": "ask: what gave it away?"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  }
+ ],
+ "left_out": {
+  "the four ways to play for little ones: hit, shake, blow, strum": "instrument-families-hit-shake-blow-strum has them",
+  "piano in the sorting game": "it fits two families",
+  "pictures of instruments": "show the shape, not how it sounds"
+ },
+ "sources": [
+  "https://hub.yamaha.com/winds/wood/the-woodwind-family-explained/",
+  "https://courses.lumenlearning.com/suny-musicappreciationtheory/chapter/orchestral-instruments/",
+  "https://www.metmuseum.org/en/essays/the-piano-the-pianofortes-of-bartolomeo-cristofori-1655-1731 (summary only)"
+ ],
+ "lines": {
+  "fam": "which family does it belong to?",
+  "fam.s": "a string shakes: you bow, pluck or strum it",
+  "fam.w": "air shakes in a tube, started by a reed or by an edge you blow on",
+  "fam.b": "the lips buzz in a cup, and the air in the tube takes it up",
+  "fam.p": "you hit it, shake it or scrape it",
+  "fam.r1": "nothing buzzes in a cup: you blow across a hole, and the air inside shakes; the metal does not matter",
+  "fam.r2": "its body is brass, but the sound starts with a reed, as in a clarinet",
+  "fam.r3": "you blow against an edge inside; plastic, wood or metal, it stays in this family",
+  "fam.r4": "you hit the bars; nobody blows it",
+  "fam.r5": "you hit it; steel does not make it brass",
+  "fam.r6": "they are metal, but you strike them; no lips buzz",
+  "play": "which instrument is it?",
+  "play.why": "the clue tells what the player does, and what shakes"
+ }
+}

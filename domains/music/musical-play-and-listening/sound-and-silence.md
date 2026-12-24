@@ -24,25 +24,37 @@ status: draft
 Sound is what we hear when something vibrates, and silence is the absence of sound. Music uses both sound and silence to create something we enjoy listening to. Even a pause or quiet moment in music is an important part of the whole piece.
 
 ## How It's Best Learned
-Play a game where children close their eyes and listen for any sounds around them, then share what they heard. Practice making sounds and then freezing into silence. Ask: What did the silence feel like? Was it hard to stay quiet?
+1. Be quiet together for three slow breaths, with eyes closed if your child likes. Ask, 'What did you hear?' In a real room there is nearly always a small sound left.
+2. Tap a pot or sing while your child moves. They freeze when it stops. Stand behind them so they hear the stop and do not see it.
+3. Tap a pot lid lightly and raise your hand until the sound has gone.
+4. Sing a well-known song and leave a gap before the last word.
+5. Later, clap, clap, gap, and have your child copy. Open your hands wide in the gap. Then your child makes a pattern.
+
+If your child keeps going, use slower moves and say 'stop' at first. Try one clap and one gap only. If they fill the gap, whisper 'shh' in it, or take turns filling it and leaving it. Staying quiet a long time is hard, and it is not the skill here.
+
+If your child often misses everyday sounds, mention it to the doctor and ask about a hearing check.
 
 ## Common Misconceptions
-- Thinking silence means nothing is happening; in music, silence creates space and anticipation.
-- Believing sound only comes from instruments; sounds are everywhere in our environment.
-- Assuming music is only about making noise; rests and pauses are just as important as the notes.
+These are likely behaviors, not study findings.
+
+- Your child says 'I heard nothing' in a quiet moment. They may mean nobody talked. Listen again and whisper the name of one sound.
+- Your child claps straight through a gap. They heard the claps but not yet the silence. Make a silent movement in the gap.
+- Your child gets the number of claps right but not the gap. Go slower, with two claps and one gap.
+- Your child thinks the song is over when it pauses. Wait, then come in again together.
+- Your child thinks only instruments make sound. Hunt for sounds at home: a tap, a door, a chair.
 
 ## Questions
 
 ```yaml
 - question: "What is silence in music?"
   type: multiple-choice
-  options: ["A type of loud sound", "The absence of sound; when there is nothing to hear", "A sad mood", "A long song"]
+  options: ["A very loud kind of sound", "When there is no sound to hear", "A sad mood", "A long song"]
   answer: 1
-  explanation: "Silence is when there is no sound at all. It is the opposite of sound. In music, silence is just as important as sound!"
+  explanation: "Silence is when we hear no sound. It is the opposite of sound. In music, silence is just as important as sound!"
 
 - question: "Why is silence important in music?"
   type: multiple-choice
-  options: ["It is not important at all", "It gives listeners a break and makes the sounds that come after stand out more", "It makes music boring", "It is a mistake"]
+  options: ["It is not important in music at all", "It gives a rest before the next sound", "It makes music boring", "It is a mistake"]
   answer: 1
   explanation: "Silence is a rest in the music. It lets listeners breathe and listen. When silence ends, the next sound seems more noticeable and special!"
 
@@ -54,7 +66,7 @@ Play a game where children close their eyes and listen for any sounds around the
 - question: "Sound and silence work together to create interesting music."
   type: true-false
   answer: true
-  explanation: "Yes! Music is made up of both sound and silence. Without silence, all the sounds blend together and nothing stands out. With silence, the sounds have meaning and impact!"
+  explanation: "Yes. Many songs use both sounds and quiet gaps. A gap can make the next sound stand out, and the gap is part of the pattern."
 
 - question: "Make a simple pattern using sound and silence. Example: one sound, then a pause, then two sounds, then a pause."
   type: short-answer
@@ -69,9 +81,9 @@ Play a game where children close their eyes and listen for any sounds around the
 
 **When there is sound, your ears hear something.** You hear a note, a word, a rhythm, an instrument. Sounds fill the air with vibrations. Your ears receive these vibrations and your brain interprets them as music, words, or noise. Sounds are active and present.
 
-**When there is silence, your ears hear nothing.** The air stops vibrating. It is quiet. But silence is not empty or meaningless. Silence gives your ears a break. It gives your brain time to process what it just heard. Silence creates space and room for meaning. A pause in a song makes you wonder what comes next. It creates anticipation!
+**Silence means we hear no sound.** In real places there is nearly always a little sound left, such as wind or a fridge. In music, a silence is a short stop in the sound. A pause can make us wonder what comes next.
 
-**Sound and silence together create rhythm and interest.** A song that was all sound with no rests would be boring and tiring. A pattern like: clap, clap, pause, clap has rhythm because of both the sounds and the silence. The silence is part of the pattern! Musicians call rests "notes of silence," because they are just as important as the notes of sound.
+**Sound and silence can make rhythm together.** A pattern like clap, clap, pause, clap gets its rhythm from both the claps and the pause. Musicians call a silence in music a rest. A rest has a length, just as a note does. Some music has many rests, and some has few.
 
-**In your daily life, silence and sound are always balancing each other.** Listen to a conversation—people talk (sound) and then pause (silence) so others can speak. Listen to a heartbeat—boom, silence, boom, silence. Watch waves at the beach—splash (sound), then a quiet moment (silence) before the next wave. Sound and silence are natural partners. In music, a great composer uses both skillfully to create something beautiful. When you listen to music, pay attention to both the sounds and the silences. Notice how the silence makes the next sound feel fresh and new!
+**Quiet gaps are all around you.** People pause so others can speak. A heartbeat has sounds with short gaps between them. Between two waves at the beach it gets quieter, though not silent. When you listen to music, notice the sounds and the gaps.
 

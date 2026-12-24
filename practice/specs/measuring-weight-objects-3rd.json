@@ -1,0 +1,643 @@
+{
+ "topic": "measuring-weight-objects-3rd",
+ "understand": {
+  "down": "on a balance the heavier side goes down; level means equal",
+  "step": "on a scale with lines, first find out what one line is worth",
+  "size": "large is not the same as heavy",
+  "unit": "compare only in one unit: 1 kilogram is 1,000 grams, 1 pound is 16 ounces",
+  "many": "something too light for the scale can be weighed many at a time"
+ },
+ "can": {
+  "compare": {
+   "claim": "recognize",
+   "does": "compares weights given in two units"
+  },
+  "pan": {
+   "claim": "explain",
+   "does": "reads what a balance or a dial shows"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "builds a balance and puts things in order without numbers"
+  },
+  "dial": {
+   "claim": "produce",
+   "does": "reads a dial whose lines are not all numbered"
+  },
+  "size": {
+   "claim": "explain",
+   "does": "tests whether the larger thing is the heavier one"
+  },
+  "many": {
+   "claim": "transfer",
+   "does": "weighs many to find the weight of one"
+  }
+ },
+ "errors": {
+  "overlooks-half-of-it": {
+   "looks": "slips while comparing two units",
+   "suggests": "may not know yet how many small ones make the large one",
+   "next": "change both to the smaller unit first"
+  },
+  "skips-the-unit": {
+   "looks": "takes the number without the unit",
+   "suggests": "may look at the digits only",
+   "next": "ask: that many what?"
+  },
+  "misses-the-slip2": {
+   "looks": "says equal, though one side is heavier",
+   "suggests": "may be a guess",
+   "next": "ask: when is a balance level?"
+  },
+  "goes-by-size": {
+   "looks": "goes by how large a thing is",
+   "suggests": "may expect that large means heavy",
+   "next": "weigh a sponge and a stone of the same size"
+  },
+  "multiplies": {
+   "looks": "takes three times as much, not a third",
+   "suggests": "may see 3 and multiply",
+   "next": "ask: can one egg weigh more than all three?"
+  },
+  "keeps-all": {
+   "looks": "gives the weight of all three",
+   "suggests": "may stop before the last step",
+   "next": "ask: how much of it is one egg?"
+  },
+  "takes-the-heavier-for-the-higher": {
+   "looks": "says the high side is the heavy one",
+   "suggests": "may think of high as more",
+   "next": "hold a full bag in one hand, an empty one in the other: which arm sinks?"
+  },
+  "reads-one-weight-only": {
+   "looks": "gives one of the weights",
+   "suggests": "may forget to put them together",
+   "next": "touch each weight and add as you go"
+  },
+  "counts-the-lines": {
+   "looks": "counts lines, not grams",
+   "suggests": "may take each line for 1",
+   "next": "ask: how far is it from 0 to the number? how many steps lie between?"
+  },
+  "reads-the-nearest": {
+   "looks": "takes the number that is written on the dial",
+   "suggests": "may read only what is printed",
+   "next": "ask: is the hand on that number?"
+  },
+  "mixes-the-two-sides": {
+   "looks": "forgets the small weight beside the thing, or adds it",
+   "suggests": "may add up all the weights that are named",
+   "next": "ask: what lies on the left? take the same weight off both sides: is it still level?"
+  }
+ },
+ "lines": {
+  "heavier": "Which one is heavier?",
+  "heavier.red": "first bring both to the same unit; then the larger number is heavier",
+  "heavier.blue": "first bring both to the same unit; then the larger number is heavier",
+  "heavier.same": "1 kilogram is 1,000 grams, 1 pound is 16 ounces: both sides come to the same",
+  "pan.lower": "How heavy is the apple?",
+  "pan.lower.why": "the heavier side goes down",
+  "pan.upper": "How heavy is the spoon?",
+  "pan.upper.why": "the lighter side goes up",
+  "pan.level": "How heavy is the pear?",
+  "pan.level.why": "take 20 grams off both sides and it stays level: the pear weighs 150 less 20",
+  "pan.level2": "How heavy is the book?",
+  "pan.level2.why": "level means: as heavy as all the weights together",
+  "pan.foam": "Which one is heavier?",
+  "pan.foam.why": "the side that goes down is heavier, whatever the size",
+  "pan.dial": "How much is it?",
+  "pan.dial.why": "share 200 out over the four steps: each step is 50",
+  "pan.dial2": "How much is it?",
+  "pan.dial2.why": "1 kilogram is 1,000 grams; shared out over five steps, each is 200",
+  "pan.both": "What happens?",
+  "pan.both.why": "the left side is now heavier",
+  "pan.air": "Which one is heavier?",
+  "pan.air.why": "the balloon is thin rubber and air, only a few grams; size does not tell the weight",
+  "pan.three": "How heavy is one egg?",
+  "pan.three.why": "the three share the 180 grams"
+ },
+ "tasks": [
+  {
+   "id": "two-units-which-is-heavier",
+   "can": "compare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "heavier",
+    "groups": {
+     "red": "red",
+     "blue": "blue",
+     "same": "the same"
+    },
+    "items": [
+     {
+      "t": "Red: 1 kilogram. Blue: 900 grams.",
+      "g": "red",
+      "e": {
+       "blue": "skips-the-unit",
+       "same": "overlooks-half-of-it"
+      }
+     },
+     {
+      "t": "Red: 700 grams. Blue: half a kilogram.",
+      "g": "red",
+      "e": {
+       "blue": "overlooks-half-of-it",
+       "same": "overlooks-half-of-it"
+      }
+     },
+     {
+      "t": "Red: 1 pound. Blue: 12 ounces.",
+      "g": "red",
+      "e": {
+       "blue": "skips-the-unit",
+       "same": "overlooks-half-of-it"
+      }
+     },
+     {
+      "t": "Red: half a kilogram. Blue: 400 grams.",
+      "g": "red",
+      "e": {
+       "blue": "skips-the-unit",
+       "same": "overlooks-half-of-it"
+      }
+     },
+     {
+      "t": "Red: 20 ounces. Blue: 1 pound.",
+      "g": "red",
+      "e": {
+       "blue": "overlooks-half-of-it",
+       "same": "overlooks-half-of-it"
+      }
+     },
+     {
+      "t": "Red: half a pound. Blue: 6 ounces.",
+      "g": "red",
+      "e": {
+       "blue": "skips-the-unit",
+       "same": "overlooks-half-of-it"
+      }
+     },
+     {
+      "t": "Red: 1,200 grams. Blue: 1 kilogram.",
+      "g": "red",
+      "e": {
+       "blue": "overlooks-half-of-it",
+       "same": "overlooks-half-of-it"
+      }
+     },
+     {
+      "t": "Red: 300 grams. Blue: half a kilogram.",
+      "g": "blue",
+      "e": {
+       "red": "skips-the-unit",
+       "same": "overlooks-half-of-it"
+      }
+     },
+     {
+      "t": "Red: 2 kilograms. Blue: 2,500 grams.",
+      "g": "blue",
+      "e": {
+       "red": "overlooks-half-of-it",
+       "same": "overlooks-half-of-it"
+      }
+     },
+     {
+      "t": "Red: 950 grams. Blue: 1 kilogram.",
+      "g": "blue",
+      "e": {
+       "red": "skips-the-unit",
+       "same": "overlooks-half-of-it"
+      }
+     },
+     {
+      "t": "Red: 1 kilogram. Blue: 1,500 grams.",
+      "g": "blue",
+      "e": {
+       "red": "overlooks-half-of-it",
+       "same": "overlooks-half-of-it"
+      }
+     },
+     {
+      "t": "Red: 30 ounces. Blue: 2 pounds.",
+      "g": "blue",
+      "e": {
+       "red": "skips-the-unit",
+       "same": "overlooks-half-of-it"
+      }
+     },
+     {
+      "t": "Red: half a pound. Blue: 9 ounces.",
+      "g": "blue",
+      "e": {
+       "red": "overlooks-half-of-it",
+       "same": "overlooks-half-of-it"
+      }
+     },
+     {
+      "t": "Red: 1 pound. Blue: 1 kilogram.",
+      "g": "blue",
+      "e": {
+       "red": "overlooks-half-of-it",
+       "same": "skips-the-unit"
+      }
+     },
+     {
+      "t": "Red: 1 kilogram. Blue: 1,000 grams.",
+      "g": "same",
+      "e": {
+       "red": "overlooks-half-of-it",
+       "blue": "skips-the-unit"
+      }
+     },
+     {
+      "t": "Red: half a kilogram. Blue: 500 grams.",
+      "g": "same",
+      "e": {
+       "red": "overlooks-half-of-it",
+       "blue": "skips-the-unit"
+      }
+     },
+     {
+      "t": "Red: 1 pound. Blue: 16 ounces.",
+      "g": "same",
+      "e": {
+       "red": "overlooks-half-of-it",
+       "blue": "skips-the-unit"
+      }
+     },
+     {
+      "t": "Red: half a pound. Blue: 8 ounces.",
+      "g": "same",
+      "e": {
+       "red": "overlooks-half-of-it",
+       "blue": "skips-the-unit"
+      }
+     },
+     {
+      "t": "Red: 2,000 grams. Blue: 2 kilograms.",
+      "g": "same",
+      "e": {
+       "red": "skips-the-unit",
+       "blue": "overlooks-half-of-it"
+      }
+     },
+     {
+      "t": "Red: 32 ounces. Blue: 2 pounds.",
+      "g": "same",
+      "e": {
+       "red": "skips-the-unit",
+       "blue": "overlooks-half-of-it"
+      }
+     },
+     {
+      "t": "Red: 3 kilograms. Blue: 3,000 grams.",
+      "g": "same",
+      "e": {
+       "red": "overlooks-half-of-it",
+       "blue": "skips-the-unit"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-does-the-scale-say",
+   "can": "pan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "pan",
+    "items": [
+     {
+      "id": "lower",
+      "show": "Balance: the pan with the apple hangs lower than the pan with 100 grams.",
+      "a": "over 100 grams",
+      "no": {
+       "less than 100 grams": "takes-the-heavier-for-the-higher",
+       "just 100 grams": "misses-the-slip2"
+      }
+     },
+     {
+      "id": "upper",
+      "show": "Balance: the pan with the spoon is higher than the pan with 50 grams.",
+      "a": "under 50 grams",
+      "no": {
+       "more than 50 grams": "takes-the-heavier-for-the-higher",
+       "just 50 grams": "misses-the-slip2"
+      }
+     },
+     {
+      "id": "level",
+      "show": "Balance, both sides level. Left: a pear and 20 grams. Right: 100 and 50 grams.",
+      "a": "130 grams",
+      "no": {
+       "150 grams": "mixes-the-two-sides",
+       "170 grams": "mixes-the-two-sides"
+      }
+     },
+     {
+      "id": "level2",
+      "show": "Balance, both sides level. Left: a book. Right: 200, 200 and 50 grams.",
+      "a": "450 grams",
+      "no": {
+       "200 grams": "reads-one-weight-only",
+       "50 grams": "reads-one-weight-only"
+      }
+     },
+     {
+      "id": "foam",
+      "show": "A big foam block goes up. A small stone on the other side goes down.",
+      "a": "the stone",
+      "no": {
+       "the block": "goes-by-size",
+       "they are the same": "misses-the-slip2"
+      }
+     },
+     {
+      "id": "dial",
+      "show": "A dial scale has four steps from 0 to 200 grams. The hand is on the first line after 0.",
+      "a": "50 grams",
+      "no": {
+       "1 gram": "counts-the-lines",
+       "200 grams": "reads-the-nearest"
+      }
+     },
+     {
+      "id": "dial2",
+      "show": "A dial scale has five steps from 0 to 1,000 grams, which is 1 kilogram. The hand is on the second line after 0.",
+      "a": "400 grams",
+      "no": {
+       "2 grams": "counts-the-lines",
+       "1,000 grams": "reads-the-nearest"
+      }
+     },
+     {
+      "id": "both",
+      "show": "A balance is level. Then you put one more marble into the left pan.",
+      "a": "the left side goes down",
+      "no": {
+       "the right side goes down": "takes-the-heavier-for-the-higher",
+       "it stays level": "misses-the-slip2"
+      }
+     },
+     {
+      "id": "air",
+      "show": "A party balloon full of air and a house key.",
+      "a": "the key",
+      "no": {
+       "the balloon": "goes-by-size",
+       "they are the same": "misses-the-slip2"
+      }
+     },
+     {
+      "id": "three",
+      "show": "Balance, both sides level. Left: three eggs alike. Right: 180 grams.",
+      "a": "60 grams each",
+      "no": {
+       "180 grams each": "keeps-all",
+       "540 grams each": "multiplies"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-balance-from-a-hanger",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a potato, a spoon, a full paper cup of rice"
+     },
+     {
+      "x": "a paperback book, a shoe, an apple"
+     },
+     {
+      "x": "a roll of tape, an onion, a rolled-up sweater"
+     }
+    ]
+   },
+   "materials": "a clothes hanger with notches or hooks | two cloth or paper bags alike, with handles | a door handle or a rod to hang it from, low enough to see | {x}",
+   "setup": "hang one empty bag at each end; the hanger should be level; if not, put a bit of tape on the light side",
+   "ask": "show the three things: {x} | ask: which is heaviest, which lightest? hold them, one in each hand, and bet | child compares two at a time on the hanger and puts all three in order | ask: how many weighings did you need? could fewer do? | answer: two can be enough, three always are",
+   "watch": [
+    {
+     "see": "weighs two, then the third against one of them",
+     "means": "plans the weighings",
+     "next": "ask: when did two weighings tell it all?"
+    },
+    {
+     "see": "says the high side is heavier",
+     "means": "may think high means more",
+     "next": "put a heavy thing on one side only and look"
+    },
+    {
+     "see": "one side is down before anything is in",
+     "means": "the balance was not level at the start",
+     "next": "ask: is that fair? what can we do?"
+    },
+    {
+     "see": "goes by the feel and does not want to weigh",
+     "means": "hands are good at large differences",
+     "next": "find two that feel alike, then weigh"
+    }
+   ],
+   "safety": "no plastic bags | bags away from faces; put them away after | nothing heavy or breakable; keep feet away from under it | dry rice: choking risk for a child under 3 or one who mouths things; wipe up what is spilled"
+  },
+  {
+   "id": "what-is-one-line-worth",
+   "can": "dial",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "500",
+      "n": "5",
+      "k": "third",
+      "a": "300 grams; one step is 100"
+     },
+     {
+      "t": "200",
+      "n": "10",
+      "k": "seventh",
+      "a": "140 grams; one step is 20"
+     },
+     {
+      "t": "1,000",
+      "n": "4",
+      "k": "third",
+      "a": "750 grams; one step is 250"
+     },
+     {
+      "t": "100",
+      "n": "4",
+      "k": "second",
+      "a": "50 grams; one step is 25"
+     }
+    ]
+   },
+   "materials": "paper | pencil | a scale with a dial or a printed line of numbers, if you have one",
+   "setup": "draw a scale as a line or part of a circle: 0 at the start, {t} g at the end, {n} even steps between, no other numbers | draw the pointer on the {k} line after 0",
+   "ask": "ask: what does the scale show? how did you find what one step is worth? | child writes the missing numbers beside the lines to check | then child draws a scale for you with other steps | then look at a real scale with lines, if there is one: what is one line worth there? | answer: {a}",
+   "watch": [
+    {
+     "see": "shares the end number out over the steps, then counts up",
+     "means": "reads a scale as a number line",
+     "next": "ask: what if the pointer stood halfway between two lines?"
+    },
+    {
+     "see": "says the number of the line, as grams",
+     "means": "may take each line for one gram",
+     "next": "count up together to the end: do you get there?"
+    },
+    {
+     "see": "counts the lines and also the 0",
+     "means": "one too many",
+     "next": "ask: how many jumps from 0 to the end?"
+    },
+    {
+     "see": "tries 10 for each step because it is so often 10",
+     "means": "a guess from habit",
+     "next": "ask: how can we test it? count up to the end"
+    }
+   ],
+   "safety": "kitchen scale: many run on a button battery; the battery door stays closed; if one is swallowed, or may be: emergency room at once"
+  },
+  {
+   "id": "large-but-light",
+   "can": "size",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "a dry sponge or a roll of paper towels",
+      "s": "a can of food"
+     },
+     {
+      "b": "a large empty box",
+      "s": "a small book"
+     },
+     {
+      "b": "a loaf of bread",
+      "s": "a jar of honey or jam, closed"
+     }
+    ]
+   },
+   "materials": "{b} | {s} | a kitchen scale, or your two hands",
+   "setup": "both stand on the table; nobody has lifted them yet",
+   "ask": "ask: which one is heavier? how sure are you? | then lift, one in each hand | then weigh both, with the unit | ask: what fooled you, or could fool somebody? | child finds two more things: a large light one and a small heavy one | answer: what the scale says; often the small one here is heavier",
+   "watch": [
+    {
+     "see": "says size does not tell the weight, and asks what it is made of",
+     "means": "looks for a better reason",
+     "next": "ask: how could the large one be made heavier without getting larger?"
+    },
+    {
+     "see": "is sure the large one is heavier",
+     "means": "true for many things of the same kind",
+     "next": "ask: two books, one large, one small: and there?"
+    },
+    {
+     "see": "says all small things are heavier",
+     "means": "one case made into a rule",
+     "next": "find a small light thing: a feather, a bit of paper"
+    },
+    {
+     "see": "reads a number without its unit",
+     "means": "may not have seen the letters",
+     "next": "look for g, kg, lb or oz on the scale"
+    }
+   ],
+   "safety": "kitchen scale: many run on a button battery; the battery door stays closed; if one is swallowed, or may be: emergency room at once | cans and jars: hold with both hands, away from feet"
+  },
+  {
+   "id": "too-light-for-the-scale",
+   "can": "many",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "one sheet of paper",
+      "h": "weigh 20 sheets, divide by 20",
+      "a": "a letter sheet is about 4 or 5 grams"
+     },
+     {
+      "x": "one nickel",
+      "h": "weigh 10 nickels, divide by 10",
+      "a": "5 grams"
+     },
+     {
+      "x": "one envelope",
+      "h": "weigh 10 envelopes, divide by 10",
+      "a": "your own number, a few grams"
+     }
+    ]
+   },
+   "materials": "a kitchen scale that shows grams | many of the same kind, for this: {x}",
+   "setup": "put {x} on the scale and look: the number is 0, or jumps, or is not exact",
+   "ask": "ask: how can we find the weight of {x}? | wait for ideas | child weighs many, writes the weight and how many, works it out; a calculator is fine | ask: why is that better than weighing one? what if they are not all alike? | one way: {h} | answer: {a}",
+   "watch": [
+    {
+     "see": "weighs many and divides",
+     "means": "uses a number it can trust to find one it cannot see",
+     "next": "ask: what else is too light? a grain of rice, a page?"
+    },
+    {
+     "see": "says it weighs nothing",
+     "means": "the scale says 0, but the thing has weight",
+     "next": "ask: if one weighs nothing, what would 20 weigh?"
+    },
+    {
+     "see": "divides the wrong way round",
+     "means": "the plan is right",
+     "next": "ask: should one be more or less than all of them?"
+    },
+    {
+     "see": "gets a slightly different number with 10 and with 20",
+     "means": "the scale rounds",
+     "next": "ask: which one would you trust more? why?"
+    }
+   ],
+   "safety": "kitchen scale: many run on a button battery; the battery door stays closed; if one is swallowed, or may be: emergency room at once | coins: choking risk for a child under 3 or one who mouths things; count them out and back in, wash hands after | a swallowed coin, or maybe swallowed: call a doctor at once, also when child seems fine | it could have been a button battery: emergency room at once | trouble breathing, or cannot cough or talk: call 911 at once"
+  }
+ ],
+ "left_out": {
+  "more or less than a pound, the weight of the bowl": "measuring-weight-3rd",
+  "gram or kilogram, changing grams to kilograms": "mass-grams-kilograms"
+ },
+ "sources": [
+  "https://www.thenational.academy/teachers/programmes/maths-primary-ks2/units/measures-mass-and-capacity/lessons/become-familiar-with-scales-with-different-intervals-when-measuring-in-grams",
+  "https://ncetm.org.uk/classroom-resources/cp-year-2-unit-14-sense-of-measure-capacity-volume-mass/",
+  "https://www.nist.gov/pml/owm/metric-si/everyday-estimation"
+ ]
+}

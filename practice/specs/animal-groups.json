@@ -1,0 +1,436 @@
+{
+ "topic": "animal-groups",
+ "understand": {
+  "body": "scientists group animals by their bodies and how they are related, not by where they live or how they move",
+  "marks": "birds: feathers | mammals: hair or fur, and milk for their babies | insects: six legs, body in three parts | fish: gills and fins, live in water, most have scales | reptiles: dry skin with scales",
+  "more": "there are more groups: frogs, spiders, snails and worms each belong to others",
+  "other": "sea animals, pets or things that fly are useful groups too; they answer a different question",
+  "traps": "whale: mammal | bat: mammal | penguin: bird | spider: not an insect | worm: not a snake"
+ },
+ "can": {
+  "resort": {
+   "claim": "explain",
+   "does": "sorts the same animals in two ways and sees who moves"
+  },
+  "clues": {
+   "claim": "transfer",
+   "does": "changes a guess when a body clue comes"
+  },
+  "legs": {
+   "claim": "transfer",
+   "does": "checks a real small animal by its legs"
+  },
+  "invent": {
+   "claim": "explain",
+   "does": "invents an odd animal that still belongs to its group, and says why"
+  },
+  "pick": {
+   "claim": "recognize",
+   "does": "picks the animal that fits a body clue"
+  }
+ },
+ "errors": {
+  "water-so-fish": {
+   "looks": "picks a whale or duck for the animal with gills",
+   "suggests": "may think that living in or on water makes a fish",
+   "next": "play sort them again with whale, goldfish and cow"
+  },
+  "flies-so-bird": {
+   "looks": "picks a bee as the bird",
+   "suggests": "may think that everything that flies is a bird",
+   "next": "ask: who has feathers? look at photos of both"
+  },
+  "small-so-insect": {
+   "looks": "picks a worm or snail as the insect",
+   "suggests": "may think that every small crawling animal is an insect",
+   "next": "go and count legs together outdoors"
+  },
+  "half-the-clue": {
+   "looks": "picks an animal that fits one part of the clue only",
+   "suggests": "may have kept one part in mind",
+   "next": "say the clue in two parts; find who fits the first, then who also fits the second"
+  },
+  "other-animal": {
+   "looks": "picks an animal that does not fit the clue",
+   "suggests": "may be guessing, or not know this animal yet",
+   "next": "name the animals together and tell one thing about the body of each"
+  }
+ },
+ "tasks": [
+  {
+   "id": "sort-them-again",
+   "can": "resort",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "animals": "a duck, a bat, a butterfly, a penguin",
+      "one": "can fly, cannot fly",
+      "two": "has feathers, has no feathers",
+      "a1": "duck, bat and butterfly can fly; penguin cannot",
+      "a2": "duck and penguin have feathers; bat and butterfly do not",
+      "ask": "does a bat have feathers or fur?",
+      "note": "scientists use the second way: duck and penguin have feathers, so they are birds; the bat is a mammal and the butterfly is an insect"
+     },
+     {
+      "animals": "a whale, a goldfish, a shark, a cow, a dog",
+      "one": "lives in water, lives on land",
+      "two": "feeds its babies milk, does not",
+      "a1": "whale, goldfish and shark in water; cow and dog on land",
+      "a2": "whale, cow and dog give milk; goldfish and shark do not",
+      "ask": "what does a baby whale drink?",
+      "note": "scientists use the second way: whale, cow and dog are mammals; goldfish and shark are fish"
+     },
+     {
+      "animals": "a snake, a worm, a lizard, a dog",
+      "one": "has legs, has no legs",
+      "two": "has scales, has no scales",
+      "a1": "lizard and dog have legs; snake and worm do not",
+      "a2": "snake and lizard have scales; worm and dog do not",
+      "ask": "what is the skin of a snake like?",
+      "note": "both ways look at the body; scientists put the snake and the lizard together, as they are related and both have scales, though one has no legs; the worm and the dog each belong to another group"
+     }
+    ]
+   },
+   "materials": "quick drawings or cut-out pictures of these: {animals} | two bowls",
+   "setup": "name each picture together first; a new animal gets a word about it",
+   "ask": "say: put them in two bowls: {one} | then tip them out: now sort the same ones again: {two} | ask: who changed bowls? who was together before and is not now? | answer, first way: {a1} | second way: {a2} | say: both ways are right | {note}",
+   "watch": [
+    {
+     "see": "sorts both ways and tells who moved",
+     "means": "may know that one animal can be in different groups",
+     "next": "child makes up a third way, and you find out what it is"
+    },
+    {
+     "see": "keeps the first bowls for both",
+     "means": "the first way is strong",
+     "next": "take one animal: {ask}"
+    },
+    {
+     "see": "does not know this about an animal",
+     "means": "it is a fact to learn, not to guess",
+     "next": "tell it, then let child place it"
+    },
+    {
+     "see": "sorts by color, size or which one is liked",
+     "means": "a true way to sort, and another question",
+     "next": "say: that works too. now by what I said"
+    }
+   ],
+   "safety": "pictures: paper big enough not to swallow | scissors: blunt, sitting down; adult does the hard cutting"
+  },
+  {
+   "id": "change-your-mind",
+   "can": "clues",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a robin",
+      "y": "a dog",
+      "c1": "it flies at night",
+      "c2": "it catches moths in the air",
+      "c3": "it has fur and feeds its babies milk",
+      "who": "a bat",
+      "ans": "the dog: both are mammals"
+     },
+     {
+      "x": "a robin",
+      "y": "a goldfish",
+      "c1": "it is a very good swimmer",
+      "c2": "it cannot fly at all",
+      "c3": "it has feathers and a beak",
+      "who": "a penguin",
+      "ans": "the robin: both are birds"
+     },
+     {
+      "x": "a goldfish",
+      "y": "a dog",
+      "c1": "it lives in the sea",
+      "c2": "it has a tail and flippers",
+      "c3": "it breathes air and feeds its babies milk",
+      "who": "a whale; a dolphin, a seal or a sea cow fits too",
+      "ans": "the dog: both are mammals"
+     },
+     {
+      "x": "an ant",
+      "y": "a robin",
+      "c1": "it is small and may live in your house",
+      "c2": "it catches flies",
+      "c3": "it has eight legs and makes a web",
+      "who": "a spider",
+      "ans": "nobody here: an ant is an insect and has six legs"
+     },
+     {
+      "x": "a snake",
+      "y": "a dog",
+      "c1": "it has no legs",
+      "c2": "it lives in the soil",
+      "c3": "it is soft and damp, with no bones and no scales",
+      "who": "an earthworm",
+      "ans": "nobody here: a snake has bones and scales"
+     }
+    ]
+   },
+   "materials": "three pieces of paper on the floor: a quick drawing of {x}, a quick drawing of {y}, and a blank one for nobody here",
+   "setup": "child stands beside the papers | say: I am thinking of an animal. go to the one it belongs with. you may change your mind each time",
+   "ask": "clue one: {c1} | wait until child has moved | clue two: {c2} | wait | clue three: {c3} | ask: what made you stay or move? who is it? | answer: {who}; it belongs with {ans}",
+   "watch": [
+    {
+     "see": "moves, or stays, because of the third clue",
+     "means": "may be using the body to decide",
+     "next": "child gives you three clues for another animal"
+    },
+    {
+     "see": "stays with a first guess that the third clue does not fit",
+     "means": "may think that where it lives or how it moves decides",
+     "next": "say the third clue again: which of these has that too?"
+    },
+    {
+     "see": "knows the animal at once",
+     "means": "knows it well",
+     "next": "ask: so why does it belong there?"
+    },
+    {
+     "see": "names the animal, not the group",
+     "means": "the name was the fun",
+     "next": "say: yes! and who does it belong with?"
+    },
+    {
+     "see": "watches your face",
+     "means": "is looking for a hint",
+     "next": "look at the floor while child chooses"
+    }
+   ],
+   "safety": "papers flat and taped down, no running on them"
+  },
+  {
+   "id": "count-the-legs",
+   "can": "legs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "where": [
+      "along a wall or a fence",
+      "round a tree or a bush",
+      "beside a path",
+      "near some flowers"
+     ]
+    }
+   },
+   "materials": "none | a phone to take a photo helps, as small animals do not stay still",
+   "setup": "outdoors, go slowly {where} | crouch and look from an arm's length",
+   "ask": "say: let us find somebody small | ask: how many legs? so is it an insect? | answer: six is an insect; ant, fly and beetle have six, a spider has eight, a pill bug has fourteen when grown, snails and worms have none | a centipede has many legs and is no insect | a caterpillar is a young insect: six small true legs in front, and stubby extra ones behind | some butterflies seem to have four legs: the front two are tucked up | found nobody: look on another day, or in a library book with photos",
+   "watch": [
+    {
+     "see": "counts and decides by the legs",
+     "means": "may be using the body, not the size",
+     "next": "ask: who lives here that is small and is not an insect?"
+    },
+    {
+     "see": "calls every small one a bug",
+     "means": "that is what most people say",
+     "next": "say: bug is a fine everyday word; scientists count legs"
+    },
+    {
+     "see": "counts wrongly, or it runs off",
+     "means": "small moving legs are hard for everyone",
+     "next": "take a photo, count together"
+    },
+    {
+     "see": "counts feelers as legs",
+     "means": "they do look alike",
+     "next": "ask: which ones does it walk on?"
+    },
+    {
+     "see": "is scared, or wants to squash it",
+     "means": "some children feel that",
+     "next": "step back, look from further away; say: it lives here"
+    }
+   ],
+   "safety": "look, do not touch, chase, catch or feed | no reaching under stones, logs or into holes | bees and wasps: stand still, then step back slowly | streets: hold hands | wash hands after | do not touch plants: poison ivy can grow on trunks, walls and beside paths | keep off ant nests"
+  },
+  {
+   "id": "strangest-of-all",
+   "can": "invent",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "group": "bird",
+      "must": "feathers; it also has a beak, two legs and lays eggs"
+     },
+     {
+      "group": "insect",
+      "must": "six legs and a body in three parts"
+     },
+     {
+      "group": "fish",
+      "must": "gills to breathe in water, and fins"
+     },
+     {
+      "group": "mammal, which is an animal with hair that feeds its babies milk",
+      "must": "some hair or fur, and milk for its babies"
+     }
+    ]
+   },
+   "materials": "paper and crayons",
+   "setup": "sit side by side, one paper each | the art itself is never judged",
+   "ask": "say: draw the strangest {group} anybody has ever seen. it can have any color, size or home, but it must still be a {group} | when done ask: how do I know it is a {group}? | what makes it one: {must}",
+   "watch": [
+    {
+     "see": "odd in many ways, and keeps what makes it one",
+     "means": "may know what matters and what does not",
+     "next": "ask: what could I change so that it is not a {group} any more?"
+    },
+    {
+     "see": "leaves out what makes it one",
+     "means": "may be new, or got lost in the fun",
+     "next": "ask: what would tell a scientist that it is a {group}? add it"
+    },
+    {
+     "see": "draws a usual one",
+     "means": "a safe start",
+     "next": "ask: could it live somewhere surprising? could it be tiny?"
+    },
+    {
+     "see": "has it, but it cannot be seen in the drawing",
+     "means": "telling counts too",
+     "next": "ask child to tell you, or point to where it would be"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | washable, child-safe materials, not for eating"
+  },
+  {
+   "id": "which-animal-fits",
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "pickOne",
+   "items": 8,
+   "params": {
+    "sets": [
+     {
+      "id": "gills",
+      "yes": [
+       "fish"
+      ],
+      "no": {
+       "whale": "water-so-fish",
+       "duck": "water-so-fish",
+       "dog": "other-animal",
+       "cow": "other-animal",
+       "bee": "other-animal"
+      }
+     },
+     {
+      "id": "bird",
+      "yes": [
+       "duck"
+      ],
+      "no": {
+       "bee": "flies-so-bird",
+       "frog": "other-animal",
+       "cat": "other-animal",
+       "whale": "other-animal"
+      }
+     },
+     {
+      "id": "insect",
+      "yes": [
+       "bee"
+      ],
+      "no": {
+       "worm": "small-so-insect",
+       "snail": "small-so-insect",
+       "bird": "other-animal",
+       "frog": "other-animal"
+      }
+     },
+     {
+      "id": "sea-milk",
+      "yes": [
+       "whale"
+      ],
+      "no": {
+       "fish": "half-the-clue",
+       "cow": "half-the-clue",
+       "cat": "half-the-clue",
+       "duck": "other-animal",
+       "snail": "other-animal"
+      }
+     },
+     {
+      "id": "fur-milk",
+      "yes": [
+       "cow",
+       "dog",
+       "cat",
+       "camel"
+      ],
+      "no": {
+       "duck": "other-animal",
+       "fish": "other-animal",
+       "frog": "other-animal",
+       "snail": "other-animal"
+      }
+     },
+     {
+      "id": "soft-no-shell",
+      "yes": [
+       "worm"
+      ],
+      "no": {
+       "snail": "half-the-clue",
+       "bird": "other-animal",
+       "bee": "other-animal",
+       "dog": "other-animal"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "bat, penguin, spider and snake on screen": "no pictures yet; they are on the cards",
+  "is a person an animal": "a word meaning at this age, not a fact to mark",
+  "reptile against amphibian": "close groups, hard at this age; later",
+  "feeling fur, feathers or live reptiles": "covered by animal-coverings; reptiles, frogs and chicks carry germs, not for children under 5 to handle",
+  "matching animals to homes": "covered by animal-homes-and-habitats"
+ },
+ "lines": {
+  "gills": "which one breathes under water with gills?",
+  "gills.why": "a fish has gills; a whale and a duck come up for air",
+  "bird": "which one is a bird?",
+  "bird.why": "a duck has feathers, so it is a bird; other animals can fly or swim too",
+  "insect": "which one is an insect?",
+  "insect.why": "a bee has six legs, so it is an insect; being small is not enough",
+  "sea-milk": "which one lives in the sea and feeds its babies milk?",
+  "sea-milk.why": "a whale lives in the sea, breathes air and feeds its babies milk",
+  "fur-milk": "which one has fur or hair and feeds its babies milk?",
+  "fur-milk.why": "cows, dogs, cats and camels have hair and feed their babies milk",
+  "soft-no-shell": "which one has a soft body with no legs and no shell?",
+  "soft-no-shell.why": "a worm has a soft body, no legs and no shell; a snail has a shell"
+ }
+}

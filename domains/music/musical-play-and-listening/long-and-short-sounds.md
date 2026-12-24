@@ -29,25 +29,31 @@ status: draft
 Some sounds last a long time, like a bell ringing, and some are very short, like a clap. The length of a sound is called its duration. Music uses a mix of long and short sounds to create interesting patterns and rhythms.
 
 ## How It's Best Learned
-Strike a triangle and listen to the sound fade away, then clap once and notice how quickly the sound disappears. Have children draw long wavy lines for long sounds and short dots for short sounds. Sing songs that mix long held notes with quick short ones.
+Let your child be the conductor: they open their arms and you hum, they shut them and you stop. Then swap. Next, ask for one long sound and one short sound with the voice, with no signal.
+
+Then your child draws a line, or walks a finger along an arm, while you hum, and stops when the hum stops. Hide your mouth so ears do the work. Then try two lengths from one thing. Tap a table, then rub it with a flat hand. Tap a metal pot lid held by its knob, then stop it with your hand. Later, sing long, short, short for your child to sing back, then let your child make one. Draw a line for long and a dot for short.
+
+Start with a hum, since ringing, fading sounds are harder to judge. If your child gets louder and no longer, hum long and very quietly together. If the line goes on after the sound stops, lift your hands together at the end. If your child makes many short sounds for a long one, breathe in first, then make one sound only. Rest after a few long sounds and stop if anyone is dizzy. Tap softly, away from ears.
 
 ## Common Misconceptions
-- Confusing long sounds with loud sounds; a sound can be quiet and last a long time.
-- Thinking short sounds are less important than long sounds; both are equally essential to rhythm and melody.
-- Believing you cannot control how long a sound lasts; musicians choose when to hold and when to cut off sounds.
+- Your child gets louder when asked for a long sound. Hold a long hum together that is hardly there.
+- Your child gives many quick sounds for a long one. Practice one breath, one sound.
+- Your child stops the line early when a sound is quiet. Say that quiet is not finished, and listen until it has gone.
+- Your child draws a very long line for a short sound. Look at when the hand stopped. The length of the line does not matter.
+- Your child thinks the sound decides by itself when to stop. Tap a pot lid and stop it with your hand.
 
 ## Questions
 
 ```yaml
 - question: "What is a long sound?"
   type: multiple-choice
-  options: ["A sound that happens once", "A sound that lasts for a while", "A very loud sound", "A high-pitched sound"]
+  options: ["A sound that happens just one time", "A sound that lasts for a while", "A very loud sound", "A high-pitched sound"]
   answer: 1
   explanation: "A long sound is one that you hold or that keeps going for a while. Like a long 'oooooo' or holding a note on an instrument."
 
 - question: "What is a short sound?"
   type: multiple-choice
-  options: ["A sound that is quiet", "A sound that happens quickly and stops right away", "A sound that is in the morning", "A sound that is scary"]
+  options: ["A sound that is quiet", "A quick sound that stops right away", "A sound you only hear in the morning", "A sound that is scary"]
   answer: 1
   explanation: "A short sound is quick—it happens and stops almost immediately. Like a knock, a tap, a handclap, or a short 'huh!' sound."
 
@@ -63,8 +69,8 @@ Strike a triangle and listen to the sound fade away, then clap once and notice h
 
 - question: "Make a long sound with your voice, then a short sound. Can you make them different?"
   type: short-answer
-  answer: "Long sound: 'oooooo' (hold for a few seconds). Short sound: 'huh!' (quick and stop). Or make them high and low, loud and quiet."
-  explanation: "Good answers show you can control how long a sound lasts. You understand the difference between holding a sound and making it quick."
+  answer: "Long sound: 'oooooo', held for a few seconds. Short sound: 'huh', quick and then stop."
+  explanation: "A good answer changes how long the sound lasts. If it gets louder or higher and not longer, hum a long quiet sound together."
 
 ```
 
@@ -76,7 +82,7 @@ Strike a triangle and listen to the sound fade away, then clap once and notice h
 
 **A short sound happens quickly.** When you clap once, that is a short sound. When you tap a drum quickly, that is a short sound. When you say "pop!" with your voice, that is a short sound. Short sounds are like little bursts of energy. They move music forward. They create quick rhythms and exciting moments.
 
-**Long and short sounds together create rhythm and excitement.** A pattern like: long-short-short-long-short creates interest because it mixes things up. Your ears do not know what is coming next. If all the sounds were long, the music might feel slow and drawn out. If all the sounds were short, it might feel frantic. The mix of long and short creates a satisfying rhythm!
+**Long and short sounds can make a pattern together**, such as long, short, short, long, short. Sing it, clap for the short ones and slide a hand for the long ones. Many tunes mix long and short sounds.
 
-**You can hear long and short sounds in words and in nature.** When you say "hello," that is longer than when you say "hi." When you hear a crack of thunder, that is sometimes short and sometimes long depending on the storm. When a bee buzzes, that is a shorter sound than a train whistle. Pay attention to long and short sounds all around you. Then try making them with your voice or with instruments. Discover how long and short sounds can work together to create music that is interesting and alive!
+**Words and everyday sounds can be long or short.** "Hello" usually takes longer to say than "hi". A knock is short, and a kettle or a vacuum cleaner can go on for a long time. A bee can buzz for a moment or for a long time. Thunder can be a short crack or a long rumble. Listen for them, then make your own with your voice.
 

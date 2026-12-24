@@ -1,0 +1,381 @@
+{
+ "topic": "why-water-is-important",
+ "understand": {
+  "life": "people, animals and plants need water to stay alive | those in dry places too",
+  "uses": "we use water to drink, cook, wash, clean and water plants",
+  "care": "water is worth not wasting"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "picks the living thing that needs water, over things that only go with water"
+  },
+  "uses": {
+   "claim": "produce",
+   "does": "finds places where water is used and says what for"
+  },
+  "test": {
+   "claim": "transfer",
+   "does": "guesses what happens to a cut stem with and without water, then checks"
+  },
+  "choose": {
+   "claim": "explain",
+   "does": "decides how to use a little water, and gives a reason"
+  },
+  "clean": {
+   "claim": "explain",
+   "does": "compares cleaning with and without water, says what the water did"
+  }
+ },
+ "errors": {
+  "goes-with-water": {
+   "looks": "picks a thing used with water, such as a cup or umbrella",
+   "suggests": "may be thinking of what goes with water, not what must have it",
+   "next": "say: a cup holds water. does the cup get thirsty?"
+  },
+  "moves-so-needs-it": {
+   "looks": "picks a thing that moves, such as a toy car",
+   "suggests": "may use moving as the sign of life",
+   "next": "pretend to give a toy car a drink, then a toy dog | ask which real one would be thirsty"
+  },
+  "rock-needs-it": {
+   "looks": "picks the rock",
+   "suggests": "may be guessing, or may see rocks in rivers and rain",
+   "next": "look at a stone and a plant together | ask which one drinks, then water the plant"
+  },
+  "missed-the-question": {
+   "looks": "picks a picture that would be right for another question",
+   "suggests": "may be going by the pictures, or may not have caught the question",
+   "next": "play the question again; ask child to tell you what it asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-needs-water",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "pickOne",
+   "params": {
+    "sets": [
+     {
+      "id": "needs-water",
+      "yes": [
+       "dog",
+       "bird",
+       "cow",
+       "tree",
+       "seedling",
+       "cat"
+      ],
+      "no": {
+       "rain": "goes-with-water",
+       "cup": "goes-with-water",
+       "umbrella": "goes-with-water",
+       "toy car": "moves-so-needs-it",
+       "bicycle": "moves-so-needs-it",
+       "kite": "moves-so-needs-it",
+       "rock": "rock-needs-it"
+      }
+     },
+     {
+      "id": "needs-water-dry",
+      "yes": [
+       "cactus",
+       "camel"
+      ],
+      "no": {
+       "rain": "goes-with-water",
+       "cup": "goes-with-water",
+       "umbrella": "goes-with-water",
+       "toy car": "moves-so-needs-it",
+       "kite": "moves-so-needs-it",
+       "rock": "rock-needs-it"
+      }
+     },
+     {
+      "id": "drink-from",
+      "yes": [
+       "cup"
+      ],
+      "no": {
+       "umbrella": "goes-with-water",
+       "dog": "missed-the-question",
+       "bird": "missed-the-question",
+       "tree": "missed-the-question",
+       "seedling": "missed-the-question",
+       "cat": "missed-the-question"
+      }
+     },
+     {
+      "id": "rain-off",
+      "yes": [
+       "umbrella"
+      ],
+      "no": {
+       "cup": "goes-with-water",
+       "dog": "missed-the-question",
+       "bird": "missed-the-question",
+       "cow": "missed-the-question",
+       "cat": "missed-the-question",
+       "camel": "missed-the-question",
+       "cactus": "missed-the-question",
+       "seedling": "missed-the-question"
+      }
+     },
+     {
+      "id": "fills-rivers",
+      "yes": [
+       "rain"
+      ],
+      "no": {
+       "cup": "goes-with-water",
+       "umbrella": "goes-with-water",
+       "dog": "missed-the-question",
+       "cow": "missed-the-question",
+       "cat": "missed-the-question",
+       "camel": "missed-the-question",
+       "cactus": "missed-the-question",
+       "tree": "missed-the-question",
+       "seedling": "missed-the-question"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "water-hunt",
+   "can": "uses",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "rows": [
+     {
+      "place": "the kitchen",
+      "uses": "drinking, cooking, washing dishes"
+     },
+     {
+      "place": "the bathroom",
+      "uses": "washing, brushing teeth, flushing"
+     },
+     {
+      "place": "the street",
+      "uses": "rain for trees and weeds, puddles for birds, washing cars or windows"
+     },
+     {
+      "place": "a park",
+      "uses": "rain for grass and trees, a drinking tap, ponds or puddles for birds"
+     }
+    ],
+    "slots": {
+     "first": [
+      "people",
+      "something that is not a person"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "walk around {place} together",
+   "ask": "ask: where is water used here? show me | who or what is it for? | think first of {first} | possible finds: {uses} | indoors, not a person may be a plant, a pet or the dishes",
+   "watch": [
+    {
+     "see": "shows places and says what the water is for",
+     "means": "may see how often water is used",
+     "next": "ask: which one could we not do without?"
+    },
+    {
+     "see": "shows places, does not say what for",
+     "means": "knows where; the reason may come later",
+     "next": "act it out: what would we do here?"
+    },
+    {
+     "see": "names only drinking",
+     "means": "the use they know best | a good answer",
+     "next": "ask how the dishes get clean, or what the trees drink"
+    },
+    {
+     "see": "wants to play with the water",
+     "means": "a good way to know water",
+     "next": "a bowl, a cup and a towel, adult beside"
+    }
+   ],
+   "safety": "water: stay within reach of child, even in shallow water | hot tap: adult turns it on | puddles and ponds: not for drinking | streets: hold hands"
+  },
+  {
+   "id": "two-stems",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "stem": [
+      "parsley",
+      "mint",
+      "basil"
+     ],
+     "where": [
+      "a table",
+      "a shelf",
+      "a kitchen counter"
+     ]
+    }
+   },
+   "materials": "two cut stems of {stem} | two cups | water",
+   "setup": "one stem in a cup of water, one in an empty cup, side by side on {where} | not in hot sun",
+   "ask": "ask: what will happen to this one? and this one? | look together after a few hours and the next day | ask: what is different? | usual result: the dry one goes limp first | if both droop, try again with fresher stems",
+   "watch": [
+    {
+     "see": "guesses that the dry one will droop or die",
+     "means": "may know that plants need water",
+     "next": "as soon as it is limp, still green and soft, adult trims the end and puts it in water; guess again: can it stand up? | may take some hours; a crisp dry stem will not come back"
+    },
+    {
+     "see": "guesses that nothing will happen",
+     "means": "plants may not seem thirsty",
+     "next": "look again tomorrow, touch both"
+    },
+    {
+     "see": "changes the idea after looking",
+     "means": "is learning from what happened",
+     "next": "try again with another plant"
+    },
+    {
+     "see": "forgets about it",
+     "means": "waiting is hard",
+     "next": "put the cups where child eats"
+    }
+   ],
+   "safety": "adult cuts and picks the stems, nothing unknown | child does not taste | wipe up spills | wash hands after"
+  },
+  {
+   "id": "one-cup-left",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "the toy bear",
+      "the doll",
+      "the toy dog"
+     ],
+     "other": [
+      "wash a muddy cup",
+      "water a dry plant",
+      "make a puddle to splash in"
+     ],
+     "why": [
+      "the taps are being fixed",
+      "the camp is far from a tap",
+      "the long walk is not over yet"
+     ]
+    }
+   },
+   "materials": "a toy | a cup of water, or an empty cup to pretend with",
+   "setup": "story: {why} | one cup of water is left | {who} is thirsty and also wants to {other}",
+   "ask": "ask: what could {who} do with the water? | why? | sharing it out is a good answer | listen for a reason",
+   "watch": [
+    {
+     "see": "gives a reason, such as thirsty first",
+     "means": "may see that some uses matter more",
+     "next": "ask: what could wait until there is more water?"
+    },
+    {
+     "see": "shares it between the two",
+     "means": "has found a third way",
+     "next": "pour it out: is there enough for both?"
+    },
+    {
+     "see": "says get more from the tap",
+     "means": "knows where water comes from at home",
+     "next": "say the story has no tap for now; what then?"
+    },
+    {
+     "see": "pours it all out at once",
+     "means": "may be playing",
+     "next": "tell the story again with pretend water"
+    }
+   ],
+   "safety": "wipe up spills | story only: child's own drinks are never held back"
+  },
+  {
+   "id": "clean-it-two-ways",
+   "can": "clean",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "mess": [
+      "jam",
+      "mashed banana",
+      "ketchup"
+     ],
+     "thing": [
+      "a plate",
+      "a spoon",
+      "a plastic lid"
+     ]
+    }
+   },
+   "materials": "{thing} with two smears of {mess}, left until sticky, not hard | two cloths | a little cool water",
+   "setup": "one cloth dry, one cloth wet",
+   "ask": "ask: which cloth will clean best? try both, one on each smear | ask: what did the water do? | usual result: the wet cloth cleans it, the dry one smears it or leaves it sticky | if the dry one does well, what child saw is right: ask which smear feels sticky",
+   "watch": [
+    {
+     "see": "says the water made it soft, wet or slide off",
+     "means": "has a reason from what they saw",
+     "next": "ask what else at home water helps to clean"
+    },
+    {
+     "see": "says the wet one is better, no reason",
+     "means": "has seen it; words may follow",
+     "next": "do it again slowly, touch the smear when it is wet"
+    },
+    {
+     "see": "after trying both, goes on rubbing with the dry one, or says harder is better",
+     "means": "may think effort does it | partly true | rubbing with the dry cloth at first is only doing the test",
+     "next": "let the wet cloth rest on the smear, then wipe"
+    },
+    {
+     "see": "keeps washing everything",
+     "means": "has found a good job",
+     "next": "let them, with a small bowl, adult beside"
+    }
+   ],
+   "safety": "food: check allergies | wash hands, cloths and {thing} after | wipe up spills"
+  }
+ ],
+ "lines": {
+  "needs-water": "which one needs water to stay alive?",
+  "needs-water.why": "animals and plants need water to live | the others are not alive, so they are never thirsty",
+  "needs-water-dry": "which one needs water to stay alive?",
+  "needs-water-dry.why": "a cactus and a camel live in dry places | they can wait a long time, but they need water too",
+  "drink-from": "Which one do we drink water from?",
+  "drink-from.why": "We drink water from a cup. The cup itself does not need water.",
+  "rain-off": "Which one do we hold up to keep the rain off?",
+  "rain-off.why": "An umbrella keeps the rain off us. It does not need water to live.",
+  "fills-rivers": "Which one falls from the sky and fills the rivers?",
+  "fills-rivers.why": "Rain falls from the sky. It fills rivers and ponds."
+ },
+ "left_out": {
+  "how much fresh water Earth has": "percentages and shortage are beyond a fair score at this age",
+  "where tap water comes from": "belongs with rivers and the water cycle",
+  "a day with no drinks": "unsafe | the story version does the job",
+  "which thing is alive": "covered by living and nonliving things"
+ }
+}

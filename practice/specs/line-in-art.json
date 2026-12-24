@@ -1,0 +1,345 @@
+{
+ "topic": "line-in-art",
+ "understand": {
+  "kinds": "lines can be straight, bendy or zigzag, thick or thin, and go up, across or slantwise",
+  "seen": "some lines are drawn; some we see in edges, or in things in a row",
+  "picture": "artists choose a kind of line for each part of a picture",
+  "feel": "lines can seem sleepy, busy or wild; people do not all feel the same"
+ },
+ "can": {
+  "find": {
+   "claim": "recognize",
+   "does": "finds a kind of line in the things around"
+  },
+  "row": {
+   "claim": "transfer",
+   "does": "sees a line in things that do not touch, and carries it on"
+  },
+  "artist": {
+   "claim": "explain",
+   "does": "finds lines in a picture and says what they are used for"
+  },
+  "doing": {
+   "claim": "produce",
+   "does": "tells or shows what a line might be doing"
+  },
+  "only": {
+   "claim": "produce",
+   "does": "makes a picture with one kind of line"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "line-hunt",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "in the kitchen",
+      "around your bed",
+      "out here on our walk",
+      "out there, past the window"
+     ]
+    },
+    "rows": [
+     {
+      "kind": "one that stands up tall",
+      "ex": "a door frame, a table leg; outdoors a tree trunk or a lamp post"
+     },
+     {
+      "kind": "one that lies flat",
+      "ex": "a shelf, the edge of a table; outdoors a step or the top of a wall"
+     },
+     {
+      "kind": "one that bends",
+      "ex": "the rim of a cup, a handle; outdoors a branch or a winding path"
+     },
+     {
+      "kind": "one that leans",
+      "ex": "a tilted book, a leaning broom; outdoors a roof, a ramp or a stair rail"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "adult shows the line in the air with a finger first",
+   "ask": "say: lines are hiding {place}. can you find {kind}? | child runs a finger along it, or in the air if it is far | possible finds: {ex} | edges count | then child picks a kind for you to find",
+   "watch": [
+    {
+     "see": "finds an edge and traces it",
+     "means": "may see lines in things, not only on paper",
+     "next": "ask for a kind that is harder to find here"
+    },
+    {
+     "see": "points to the whole thing",
+     "means": "may see the thing before its edge",
+     "next": "ask: where does the line start? go along it with your finger"
+    },
+    {
+     "see": "finds another kind of line",
+     "means": "still a line",
+     "next": "say what kind it is, then look for the first kind"
+    },
+    {
+     "see": "finds none",
+     "means": "there may be none here",
+     "next": "make one with an arm, then look for that shape"
+    }
+   ],
+   "safety": "streets: hold hands | window: closed or guarded, no climbing | hot, sharp or electric things: point, do not touch"
+  },
+  {
+   "id": "line-with-gaps",
+   "can": "row",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "spoons",
+      "socks rolled into balls",
+      "large blocks",
+      "shoes"
+     ]
+    },
+    "rows": [
+     {
+      "path": "straight across the floor",
+      "next": "straight ahead, about as far off as the others are from each other"
+     },
+     {
+      "path": "in a wide curve",
+      "next": "a bit further round the curve"
+     },
+     {
+      "path": "in a zigzag: one near you, one far, one near, one far",
+      "next": "on the other side from the last one; seeing two rows is right too"
+     }
+    ]
+   },
+   "materials": "7 {thing}, kinds may be mixed",
+   "setup": "lay 5 on the floor with gaps, {path} | keep two",
+   "ask": "say: nothing touches here | ask: can you see a line anyway? show it with your finger in the air | then give the spare ones: where would the next ones go? | answer: {next}",
+   "watch": [
+    {
+     "see": "shows the path and carries it on",
+     "means": "may see a line that nobody drew",
+     "next": "child lays one for you to carry on"
+    },
+    {
+     "see": "says there is no line",
+     "means": "true, nobody drew one",
+     "next": "walk along beside it together: which way did our feet go?"
+    },
+    {
+     "see": "fills the gaps",
+     "means": "makes the line whole, which is one way",
+     "next": "ask: and if it goes on, where to?"
+    },
+    {
+     "see": "puts the next one anywhere",
+     "means": "may not have the path yet",
+     "next": "trace the path once more, and go on past the end in the air"
+    }
+   ],
+   "safety": "clear the floor; pick everything up after, so nobody trips"
+  },
+  {
+   "id": "what-are-these-lines-for",
+   "can": "artist",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "picture": [
+      "a page in a picture book",
+      "a comic or cartoon",
+      "a drawing made by someone at home"
+     ]
+    },
+    "rows": [
+     {
+      "look": "the thickest line",
+      "ask2": "why do you think it is so thick there?"
+     },
+     {
+      "look": "the thinnest line",
+      "ask2": "what is it for?"
+     },
+     {
+      "look": "lines that show hair, fur, grass or water",
+      "ask2": "how did the line change to look like that?"
+     },
+     {
+      "look": "lines that show that something moves",
+      "ask2": "which way is it going?"
+     }
+    ]
+   },
+   "materials": "{picture}, one with drawn lines",
+   "setup": "adult checks first that there is one to find; if not, choose another picture",
+   "ask": "say: somebody drew this with lines | ask: can you find {look}? | then: {ask2} | any idea that fits the picture is good | some pictures have no drawn lines, only colors that meet",
+   "watch": [
+    {
+     "see": "points to one and says what it does there",
+     "means": "may see that a line is chosen",
+     "next": "ask: what if it had been drawn the other way, thick for thin or straight for bendy?"
+    },
+    {
+     "see": "points to one, has no idea why",
+     "means": "finding comes before explaining",
+     "next": "offer two ideas and let child choose"
+    },
+    {
+     "see": "talks about the story instead",
+     "means": "the picture works",
+     "next": "go along, then ask which lines draw that person or animal"
+    },
+    {
+     "see": "points to a colored-in part",
+     "means": "may be looking at color, not line",
+     "next": "trace the edge of it: is there a line here, or just two colors that meet?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-is-this-line-up-to",
+   "can": "doing",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "way": [
+      "tell me",
+      "show me with your arm",
+      "make its sound"
+     ]
+    },
+    "rows": [
+     {
+      "line": "a long flat line",
+      "own": "to me it looks asleep"
+     },
+     {
+      "line": "a zigzag with sharp corners",
+      "own": "to me it looks cross"
+     },
+     {
+      "line": "a line with loops",
+      "own": "to me it looks dizzy"
+     },
+     {
+      "line": "a line that wanders all over",
+      "own": "to me it looks lost"
+     }
+    ]
+   },
+   "materials": "paper and a crayon",
+   "setup": "adult draws {line}, big, in front of child",
+   "ask": "say: here is a line | ask: what is it up to? {way} | wait | child goes first, then you may say yours: {own} | then child draws one for you",
+   "watch": [
+    {
+     "see": "says or shows something",
+     "means": "a line can carry an idea",
+     "next": "ask: what does it do next? draw it"
+    },
+    {
+     "see": "says it is a line, or names a thing, such as a snake",
+     "means": "true",
+     "next": "ask: is it a fast snake or a slow one?"
+    },
+    {
+     "see": "says something quite different from you",
+     "means": "people feel different things",
+     "next": "say: I would not have thought of that. show me"
+    },
+    {
+     "see": "shrugs",
+     "means": "strange question",
+     "next": "trace it with a finger together, then ask again another day"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "only-one-kind",
+   "can": "only",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "what": [
+      "a house",
+      "a tree",
+      "a monster",
+      "a bus"
+     ]
+    },
+    "rows": [
+     {
+      "first": "only straight lines",
+      "second": "only bendy lines"
+     },
+     {
+      "first": "only bendy lines",
+      "second": "only zigzag lines"
+     }
+    ],
+    "swap": [
+     "first",
+     "second"
+    ]
+   },
+   "materials": "2 sheets of paper | a crayon or washable marker",
+   "setup": "two sheets side by side",
+   "ask": "say: today we use {first} | ask: how would {what} look? | then on the other sheet: {second} | look at both | ask: what is different about them? | any likeness will do",
+   "watch": [
+    {
+     "see": "finds a way to do it, such as a wheel from straight lines",
+     "means": "is choosing lines on purpose",
+     "next": "ask: which was harder to make?"
+    },
+    {
+     "see": "mixes the kinds",
+     "means": "habit, or the picture needs it",
+     "next": "fine; ask: which bits are bendy?"
+    },
+    {
+     "see": "says a part needs another kind of line, such as a round wheel or a sharp corner",
+     "means": "knows the thing well",
+     "next": "ask: how close could you get with only this kind?"
+    },
+    {
+     "see": "draws one and stops",
+     "means": "one is a picture too",
+     "next": "you do the other one, child tells you where the lines go"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | washable, child-safe materials, not for eating"
+  }
+ ],
+ "left_out": {
+  "press hard, press lightly": "covered by mark-making-fundamentals",
+  "draw the way something moves": "covered by drawing-and-scribbling",
+  "which line is calm, as a test": "studies of lines and feelings are mostly with adults; no answer is right",
+  "contour, gesture, cross-hatching": "later"
+ }
+}

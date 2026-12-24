@@ -1,0 +1,388 @@
+{
+ "topic": "recognizing-3d-shapes",
+ "understand": {
+  "solid": "a solid can be held and turned; a flat shape is like a drawing",
+  "names": "sphere: round every way | cube: six square faces | cylinder: two round flat ends, curved side | cone: one round flat end, one point",
+  "faces": "flat shapes are found on solids: a circle at the end of a can",
+  "size": "tall, short, big or small does not change the name"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "tells solid names from flat names"
+  },
+  "feel": {
+   "claim": "recognize",
+   "does": "matches a solid by touch alone"
+  },
+  "move": {
+   "claim": "explain",
+   "does": "guesses how a solid moves and says why"
+  },
+  "face": {
+   "claim": "transfer",
+   "does": "says what flat shape a solid will draw"
+  },
+  "family": {
+   "claim": "explain",
+   "does": "keeps a solid's name when size and proportions change"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "solid-or-flat",
+   "can": "name",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "solid": "sphere",
+      "flat": "circle",
+      "sx": "the ball",
+      "fx": "the paper circle",
+      "look": "round"
+     },
+     {
+      "solid": "cube",
+      "flat": "square",
+      "sx": "the block or box",
+      "fx": "the paper square",
+      "look": "square"
+     }
+    ]
+   },
+   "materials": "a ball | a cube-shaped block or box, all sides the same length | a paper circle | a paper square",
+   "setup": "all four on the floor, mixed | adult names each one first, then mixes them again: sphere, cube, circle, square",
+   "ask": "ask: give me the {solid} | put it back, mix | give me the {flat} | then: how are those two different? | answer: {solid} is {sx}; {flat} is {fx}",
+   "watch": [
+    {
+     "see": "right both times, says one is flat, or one is fat, or one is a ball or a box",
+     "means": "may know solid from flat",
+     "next": "another day, ask without naming them first"
+    },
+    {
+     "see": "gives {fx} for {solid}",
+     "means": "may know only the flat name | common",
+     "next": "hold {sx}, turn it, say its name again"
+    },
+    {
+     "see": "calls {sx} a {flat}",
+     "means": "sees something {look} in it | partly right",
+     "next": "say: it looks {look} from here; the whole thing is a {solid}"
+    },
+    {
+     "see": "gives one of the other two",
+     "means": "names may be new",
+     "next": "two things only, say each name while child holds it"
+    }
+   ],
+   "safety": "adult does the cutting | keep scissors out of reach | ball and block too big to swallow"
+  },
+  {
+   "id": "feel-and-match",
+   "can": "feel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "hid": "a small full can",
+      "m": "the tall can",
+      "name": "cylinder",
+      "parts": "two flat round ends and a curved side"
+     },
+     {
+      "hid": "a small ball",
+      "m": "the big ball",
+      "name": "sphere",
+      "parts": "no flat place, no point"
+     },
+     {
+      "hid": "a small cone of stiff paper",
+      "m": "the big paper cone",
+      "name": "cone",
+      "parts": "one flat round end and a point"
+     },
+     {
+      "hid": "a small cube-shaped block",
+      "m": "the cube-shaped box",
+      "name": "cube",
+      "parts": "flat sides and corners all round"
+     }
+    ]
+   },
+   "materials": "cloth bag or pillowcase | {hid}, for the bag | to look at: a big ball, a tall can, a big paper cone, a cube-shaped box",
+   "setup": "{hid} goes in the bag, unseen | the other four on the table | cones: adult makes them: roll stiff paper to a point, tape the seam flat, cut the wide end level so it stands, tape on a paper circle",
+   "ask": "child feels inside, no looking | ask: which one on the table has the same shape? what did your hand find? | then look | answer: {m}, a {name}; the hand can find {parts}",
+   "watch": [
+    {
+     "see": "turns it all round, picks {m}, tells what the hand found",
+     "means": "may be using the parts of the solid",
+     "next": "child hides one for adult"
+    },
+    {
+     "see": "picks right, says only what it is, such as a ball or a can",
+     "means": "knows the thing | may not have looked at its shape",
+     "next": "ask: does it have flat places? a point?"
+    },
+    {
+     "see": "picks after one touch, and it is another one",
+     "means": "may stop at the first part felt",
+     "next": "feel it all round again: what is at the other end?"
+    },
+    {
+     "see": "looks into the bag",
+     "means": "feeling without looking may be odd",
+     "next": "let child look, close the bag, then find it again by hand"
+    }
+   ],
+   "safety": "cloth bag only, never plastic | no bag over a head | cans: no sharp edges | things too big to swallow | cone point: away from eyes | adult does the cutting"
+  },
+  {
+   "id": "roll-or-slide",
+   "can": "move",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "solid": "a ball",
+      "how": "from any side",
+      "res": "rolls, whichever way it is pushed",
+      "why": "round every way",
+      "o": "may have seen it many times",
+      "nx": "turn it another way: does that change anything?",
+      "ready": "set it on the floor"
+     },
+     {
+      "solid": "a full can lying on its side",
+      "how": "from its long side; then guess again, and push from its end",
+      "res": "rolls when pushed from the long side, slides when pushed from the end",
+      "why": "curved side, flat ends",
+      "o": "may link round with rolling",
+      "nx": "stand it up, guess again",
+      "ready": "lay it on its side on the floor"
+     },
+     {
+      "solid": "a full can standing up",
+      "how": "low down, near the floor",
+      "res": "slides, or falls over; it does not roll while it stands",
+      "why": "it stands on a flat end",
+      "o": "may link flat with sliding",
+      "nx": "lay it down, guess again",
+      "ready": "stand it on the floor"
+     },
+     {
+      "solid": "a cube-shaped block",
+      "how": "low down, near the floor",
+      "res": "slides, or tumbles over; does not roll along",
+      "why": "every side is flat",
+      "o": "may link flat with sliding",
+      "nx": "turn it onto another side, guess again",
+      "ready": "set it on the floor"
+     },
+     {
+      "solid": "a closed paper cone lying on its side",
+      "how": "from its wide end's side",
+      "res": "rolls round in a curve, the point stays near the middle; a light cone may stop partway",
+      "why": "one end is wide, the other is a point",
+      "o": "may see that the two ends differ",
+      "nx": "ask what a can would do instead",
+      "ready": "adult makes it: roll stiff paper to a point, tape the seam flat, cut the wide end level so it stands, tape on a paper circle; lay it on its side; try it alone first"
+     }
+    ]
+   },
+   "materials": "{solid}",
+   "setup": "smooth hard floor, no rug, level enough that things stay where they are put | {ready}",
+   "ask": "ask: what will it do when you push it gently? why? | then push {how} | answer: {res}; {why}",
+   "watch": [
+    {
+     "see": "guess fits, reason is about round, flat or pointed parts",
+     "means": "{o}",
+     "next": "{nx}"
+    },
+    {
+     "see": "guess does not fit, looks again and gives a reason",
+     "means": "learning from the try",
+     "next": "find another thing that moves the same way"
+    },
+    {
+     "see": "gives a reason such as because I push it",
+     "means": "true | not about the shape",
+     "next": "push something with another shape the same way"
+    },
+    {
+     "see": "throws it, or pushes hard",
+     "means": "movement may be the fun part",
+     "next": "play that first with a soft ball, then one gentle push"
+    }
+   ],
+   "safety": "gentle push, low on the floor | can: no sharp edges, mind toes | pick things up after: easy to trip on | paper cone: adult does the cutting"
+  },
+  {
+   "id": "what-will-it-draw",
+   "can": "face",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "guess": [
+      "draw your guess",
+      "trace your guess in the air with a finger"
+     ]
+    },
+    "rows": [
+     {
+      "solid": "a can",
+      "end": "flat end",
+      "flat": "a circle",
+      "whole": "the whole can",
+      "ready": "stand it up, off the paper"
+     },
+     {
+      "solid": "a cube-shaped block or box",
+      "end": "bottom",
+      "flat": "a square",
+      "whole": "a box with more than one side showing",
+      "ready": "off the paper, turned so an edge points at the child and two sides show"
+     },
+     {
+      "solid": "a cereal box",
+      "end": "big front",
+      "flat": "a rectangle, longer one way",
+      "whole": "the whole box",
+      "ready": "stand it off the paper, with its narrow side toward the child"
+     },
+     {
+      "solid": "a closed paper cone",
+      "end": "wide end",
+      "flat": "a circle",
+      "whole": "the whole cone, or a triangle",
+      "ready": "adult makes it: roll stiff paper to a point, tape the seam flat, cut the wide end level so it stands, tape on a paper circle; stand it off the paper on its wide end"
+     }
+    ]
+   },
+   "materials": "{solid} | paper | thick crayon",
+   "setup": "{ready} | it stays off the paper until the guess is made",
+   "ask": "ask: if we put it down on its {end} and draw round it, what shape will be left? {guess} | then draw round it and look | answer: {flat}",
+   "watch": [
+    {
+     "see": "guesses {flat}, or close to it",
+     "means": "may see the flat shape on the solid",
+     "next": "ask which other thing could leave the same shape"
+    },
+    {
+     "see": "guesses {whole}",
+     "means": "may be drawing what is seen from the side",
+     "next": "turn it, look straight at the {end}"
+    },
+    {
+     "see": "says the name of the thing",
+     "means": "may not have caught that it is about the mark left",
+     "next": "draw round a hand first: what is left?"
+    },
+    {
+     "see": "wants to draw round everything",
+     "means": "good way to find out",
+     "next": "try a ball: what goes wrong?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | can: no sharp edges | paper cone: adult does the cutting"
+  },
+  {
+   "id": "same-family",
+   "can": "family",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "name": "cylinder",
+      "y1": "a tall can",
+      "y2": "a short wide can, such as tuna",
+      "n1": "a closed paper cone",
+      "n2": "a ball",
+      "why": "two round flat ends and a curved side"
+     },
+     {
+      "name": "cone",
+      "y1": "a tall thin paper cone",
+      "y2": "a short wide paper cone",
+      "n1": "a can",
+      "n2": "a ball",
+      "why": "one round end and one point"
+     },
+     {
+      "name": "cube",
+      "y1": "a small cube-shaped block",
+      "y2": "a big cube-shaped box",
+      "n1": "a cereal box",
+      "n2": "a can",
+      "why": "every face is a square"
+     },
+     {
+      "name": "sphere",
+      "y1": "a small ball",
+      "y2": "a big ball",
+      "n1": "a can",
+      "n2": "a plate",
+      "why": "round every way, no flat part"
+     }
+    ]
+   },
+   "materials": "{y1} | {y2} | {n1} | {n2}",
+   "setup": "{y2}, {n1} and {n2} in a row, in any order | paper cones, if used: adult makes them | tall cone: roll stiff paper to a point, tape the seam flat, cut the wide end level so it stands, tape on a paper circle | short wide cone: cut a paper circle, slit it to the middle, overlap the edges a little and tape, then close with a smaller circle",
+   "ask": "hold up {y1}: this is a {name} | ask: which of those is a {name} too? how can you tell? | answer: {y2}; {why}",
+   "watch": [
+    {
+     "see": "picks {y2}, tells about its parts",
+     "means": "may know what makes the name",
+     "next": "look for one more {name} at home"
+    },
+    {
+     "see": "says none, because the size is different",
+     "means": "may think same shape means same size",
+     "next": "hold the two side by side, compare each part"
+    },
+    {
+     "see": "picks {n1} or {n2}",
+     "means": "may go by one part they share, or a general look",
+     "next": "turn both all round, compare each end, each side"
+    },
+    {
+     "see": "picks by color or use",
+     "means": "a fair way to sort | not the one asked",
+     "next": "ask about the shape only"
+    }
+   ],
+   "safety": "things too big to swallow | cans: no sharp edges | plate that does not break | adult does the cutting"
+  }
+ ],
+ "left_out": {
+  "any screen task": "a still picture is flat, so square for a picture of a cube can be a fair answer",
+  "pyramid, prism": "later",
+  "counting faces and edges": "later",
+  "flat shape names": "recognizing-2d-shapes"
+ }
+}

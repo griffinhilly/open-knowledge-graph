@@ -1,0 +1,155 @@
+{
+ "title": "Where plates meet",
+ "intro": "Your child is learning that plates move apart, toward each other or past each other, and what each movement leaves behind.",
+ "errors": {
+  "expects-volcanoes-at-every-edge": {
+   "means": "Your child may think so because volcanoes and earthquakes are often shown together.",
+   "next": "Ask, \"Does anything open here, or go down, so that rock can melt?\""
+  },
+  "forgets-sliding-past": {
+   "means": "There is no mountain or gap to see, so your child may not think of it.",
+   "next": "Ask, \"Is anything higher or wider now, or only shifted sideways?\""
+  },
+  "mixes-apart-and-together": {
+   "means": "Both have volcanoes, and the drawings look alike.",
+   "next": "Show it with two hands. Ask, \"Gap, or pile?\""
+  },
+  "thinks-coasts-are-edges": {
+   "means": "On a map the coast is the clearest line.",
+   "next": "Say, \"The middle of the Atlantic Ocean has an edge.\" Ask, \"What about the coast of Brazil?\""
+  },
+  "thinks-it-is-over": {
+   "means": "Nothing seems to move, so your child may think it stopped long ago.",
+   "next": "Say, \"Satellites measure it every day.\""
+  },
+  "thinks-land-can-sink-too": {
+   "means": "Your child may not know that land plates are lighter.",
+   "next": "Push two towels together. Ask, \"Do they go down or up?\""
+  },
+  "thinks-plates-swim-on-lava": {
+   "means": "Many drawings show a sea of melted rock below.",
+   "next": "Say, \"The rock below is solid, but so hot that it creeps, a little like cold honey or clay.\""
+  }
+ },
+ "tasks": {
+  "apart-together-or-past": {
+   "title": "Apart, together or past",
+   "about": "This checks whether your child can name the movement from a place or a sign."
+  },
+  "what-will-you-find": {
+   "title": "What will you find",
+   "about": "This checks whether your child can work out what must be found at an edge, and why."
+  },
+  "towels-for-plates": {
+   "title": "Towels for plates",
+   "materials": "Two towels, and for some versions a bright cloth, tape, scissors or a thin book. A table or a smooth floor.",
+   "setup": "The towels are two plates. The movement: {move}.",
+   "say": "\"What will happen at the edge: a gap, a pile, or neither?\" Do it slowly. Usually: {see}. \"Where in the world does it look like that?\" For example: {real}. \"What does our model not show?\" Answer: {limit}. Then your child makes one of the other movements and you say which one it is.",
+   "watch": [
+    {
+     "see": "Names the movement and what it leaves behind.",
+     "means": "Your child may have the three kinds.",
+     "next": "Ask, \"At which of them is new crust made? At which does crust go down?\""
+    },
+    {
+     "see": "Mixes up the names divergent and convergent.",
+     "means": "The words are hard, and the movement counts.",
+     "next": "Say, \"Con means together, di means apart.\""
+    },
+    {
+     "see": "Pushes so fast that all is a heap.",
+     "means": "This is the usual fun.",
+     "next": "Ask, \"How fast are real plates?\" (As fast as fingernails grow.) Try it that slowly for ten seconds."
+    },
+    {
+     "see": "Says plates are flat pieces floating on lava.",
+     "means": "This is the usual picture.",
+     "next": "Say, \"The plate is a hundred kilometers thick or so. The rock below it is hot but mostly solid.\""
+    }
+   ],
+   "safety": "You use the scissors. Clear the floor, and do not run on the towels: they slip."
+  },
+  "as-fast-as-fingernails": {
+   "title": "As fast as fingernails",
+   "materials": "A tape measure, tape or two shoes for marking, and pencil and paper.",
+   "setup": "The place: {place}. The speed: {rate}. Make a mark on the floor: here are the two sides today.",
+   "say": "\"How far will they have moved in ten years? Stand where you think.\" Then work it out and measure. Answer: {ten}. \"And in a hundred years?\" Answer: {hundred}. \"Why does nobody notice? How could one measure it?\" (With satellites, or with a line painted over the fault.) \"How can something so slow make an ocean?\" (Time: a million years at 2 and a half centimeters a year makes 25 kilometers.)",
+   "watch": [
+    {
+     "see": "Multiplies the years by the speed.",
+     "means": "Your child can use a rate.",
+     "next": "Ask, \"At 4 centimeters a year, how long until the gap is as wide as this room?\""
+    },
+    {
+     "see": "Guesses miles.",
+     "means": "Your child may think plates race.",
+     "next": "Say, \"Like fingernails. Look at yours today and in a week.\""
+    },
+    {
+     "see": "Guesses nothing at all.",
+     "means": "Your child may think it is over.",
+     "next": "Measure one year on the ruler first."
+    },
+    {
+     "see": "Asks if the ground will break under us.",
+     "means": "This may be a worry.",
+     "next": "Say, \"Most of this is slow and quiet. We know what to do if it shakes: drop, cover, hold on.\""
+    }
+   ],
+   "safety": "Take the tape and shoes off the floor again after."
+  },
+  "dots-on-the-map": {
+   "title": "Dots on the map",
+   "materials": "A world map, and a map of earthquakes and volcanoes from a book or from the USGS website, opened by you.",
+   "setup": "Look first only at the plain map and find {place}.",
+   "say": "\"Do you expect many earthquakes and volcanoes here, or few? Why?\" Then open the map with the dots and check. Usually: {ans}. \"What do the dots do on the whole map?\" (They make long narrow lines.) Lay a finger on one line and follow it. \"Which place would you choose for a town with few earthquakes? How sure can you be?\" (Few is not none.)",
+   "watch": [
+    {
+     "see": "Sees lines, and links them to plate edges.",
+     "means": "Your child reads a pattern, the way it was discovered.",
+     "next": "Ask, \"Find dots far away from every line. What could that be?\" (Hawaii, for example.)"
+    },
+    {
+     "see": "Thinks every coast has many.",
+     "means": "Your child takes coasts for edges.",
+     "next": "Compare the west and the east coast of South America."
+    },
+    {
+     "see": "Goes by hot or cold countries.",
+     "means": "Your child may think that volcanoes belong to warm places.",
+     "next": "Look at Iceland and Alaska."
+    },
+    {
+     "see": "Is worried about your own town.",
+     "means": "This is a fair question.",
+     "next": "Look it up together, and say what to do if it shakes: drop, cover, hold on."
+    }
+   ],
+   "safety": "You open the website."
+  }
+ },
+ "lines": {
+  "plate-motion": "How do the plates move here? Tap one. Then tap the check mark.",
+  "plate-motion.apart": "This is divergent. The plates move away from each other, and melted rock comes up. Under the sea new floor forms.",
+  "plate-motion.together": "This is convergent. One plate goes down under the other, or both crumple into mountains.",
+  "plate-motion.past": "This is transform. The plates slide sideways. Nothing is made or lost, but the ground shakes.",
+  "plate-why.ocean-land": "What happens at the edge? Tap one. Then tap the check mark.",
+  "plate-why.ocean-land.why": "The heavier plate sinks. A deep trench forms, and volcanoes stand on the land side.",
+  "plate-why.land-land": "What will you find? Tap one. Then tap the check mark.",
+  "plate-why.land-land.why": "Neither is heavy enough to sink far, so the crust folds and piles up.",
+  "plate-why.fault-volcano": "What will you hardly find here? Tap one. Then tap the check mark.",
+  "plate-why.fault-volcano.why": "No rock melts here. The sides catch and slip, so there are earthquakes.",
+  "plate-why.atlantic": "Where is the new sea floor made? Tap one. Then tap the check mark.",
+  "plate-why.atlantic.why": "The plates move apart at the middle ridge. So the oldest floor lies near the coasts.",
+  "plate-why.new-york": "Where is the edge of its plate? Tap one. Then tap the check mark.",
+  "plate-why.new-york.why": "The North American plate goes on under the sea to the middle of the Atlantic.",
+  "plate-why.below": "What is right? Tap one. Then tap the check mark.",
+  "plate-why.below.why": "Only a little of it is melted, in some places. Over long times hot rock moves like stiff dough.",
+  "plate-why.hawaii": "What does that show? Tap one. Then tap the check mark.",
+  "plate-why.hawaii.why": "Below Hawaii very hot rock comes up in one place. Most volcanoes, but not all, are near edges.",
+  "plate-why.today": "What is right? Tap one. Then tap the check mark.",
+  "plate-why.today.why": "Satellites measure a few centimeters each year. That is too slow to feel.",
+  "plate-why.split": "What could be there in many millions of years? Tap one. Then tap the check mark.",
+  "plate-why.split.why": "If the land goes on splitting, sea water can flow in. The Atlantic began like that."
+ }
+}

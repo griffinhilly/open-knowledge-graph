@@ -1,0 +1,187 @@
+{
+ "title": "Parts of a plant",
+ "intro": "Many plants have roots, a stem, leaves and, at some time, flowers, and these parts look different on different plants. Roots take up water, the stem carries it and holds things up, leaves make food with light, and flowers can become fruit with seeds; some plants, such as moss and ferns, never flower.",
+ "errors": {},
+ "tasks": {
+  "be-the-plant": {
+   "title": "Be a plant",
+   "materials": "Nothing to gather.",
+   "setup": "Do this {place}. Make a plant with your bodies: the lowest part is the roots, your body is the stem, arms or hands are leaves, and your face is the flower. Any body can do it, so choose together what each part will be.",
+   "say": "\"{event} Show me.\" For you: the answer is {part}. One way to show it: {move}. Then let your child make up what happens next.",
+   "watch": [
+    {
+     "see": "Uses the part that does that job.",
+     "means": "Your child may link the part with its job.",
+     "next": "Ask, \"What does that part do for the whole plant?\""
+    },
+    {
+     "see": "Copies you.",
+     "means": "Copying is a way of learning it.",
+     "next": "Next time, keep still and let your child answer first."
+    },
+    {
+     "see": "Uses another part.",
+     "means": "The pretend plant may be new.",
+     "next": "Say what you see and name the job: \"This part did it.\""
+    },
+    {
+     "see": "Moves with the whole body.",
+     "means": "Your child is feeling the wind or rain.",
+     "next": "Ask, \"Which bit of you does it?\""
+    }
+   ],
+   "safety": "Clear the floor. No standing on a bed or chair."
+  },
+  "same-parts-new-plant": {
+   "title": "Same parts, new plant",
+   "materials": "Nothing to gather.",
+   "setup": "{where}, find {plant}. Look only, and pick or pull up nothing.",
+   "say": "\"Show me {first}.\" Then ask, \"Where are its other parts?\" Point to {tricky} and ask, \"Which part could this be? How can you tell?\" For you: {truth}. If this one has no flower, saying so is a right answer.",
+   "watch": [
+    {
+     "see": "Finds leaves, stem and where the roots must be.",
+     "means": "Your child may know the parts though this plant looks different.",
+     "next": "Find a plant as unlike it as you can."
+    },
+    {
+     "see": "Leaves out the roots.",
+     "means": "Roots cannot be seen.",
+     "next": "Ask, \"What keeps it from falling over?\""
+    },
+    {
+     "see": "Says it has no stem, or no leaves.",
+     "means": "Your child may be waiting for the shape in picture books, or it may be true in winter.",
+     "next": "Say what you see. {truth}."
+    },
+    {
+     "see": "Is more taken with an ant or a stone.",
+     "means": "That is good noticing.",
+     "next": "Look at that, then ask once, \"What is it sitting on?\""
+    }
+   ],
+   "safety": "Hold hands near streets. Look, but do not pick or taste, because some plants sting or are poisonous. Wash hands after. Use only plants you know are safe. Keep off climbing plants on trunks, dead ones too, because of poison ivy. No berries or mushrooms, and nothing in the mouth. If your child eats an unknown plant or mushroom, call Poison Help at 1-800-222-1222, day or night. Call 911 if your child collapses, has a seizure, has trouble breathing or cannot be woken."
+  },
+  "under-the-line": {
+   "title": "Under the ground",
+   "materials": "Paper with a line drawn straight across the middle, and crayons.",
+   "setup": "This time {how}.",
+   "say": "\"This line is the top of the ground. We need a whole plant here, {plant}, with nothing left out.\" Wait until your child says it is done. Only then, if nothing is below the line, ask, \"How does it drink? What is down here?\" For you: {truth}.",
+   "watch": [
+    {
+     "see": "Puts something below the line without being asked.",
+     "means": "Your child may think of roots as part of the plant.",
+     "next": "Ask, \"What are they doing down there?\""
+    },
+    {
+     "see": "Draws only what is above.",
+     "means": "Roots are easy to forget, since they are hidden.",
+     "next": "Pull a small weed you know is harmless, or look at the roots of a green onion. Then add to the picture if your child likes."
+    },
+    {
+     "see": "Leaves out a part above the line, such as the leaves.",
+     "means": "Your child may think of a plant as a flower.",
+     "next": "Ask, \"Which part catches the light?\""
+    },
+    {
+     "see": "Fills the page with other things.",
+     "means": "Your child is making a picture, and that is fine.",
+     "next": "Enjoy it, and try another day with you holding the crayon."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. How well it is drawn does not matter. Take no weed or soil from beside old painted walls or busy roads, because of lead, or from places cats and dogs use. Nothing goes in the mouth. Wash hands after."
+  },
+  "colored-drink": {
+   "title": "A colored drink",
+   "materials": "You need {stem}, a clear plastic cup a third full of water, a big squirt of {color} food coloring and an old cloth.",
+   "setup": "Cut a thin slice off the bottom end yourself. Stand it in the colored water on the cloth. Look every few hours, and again {when}.",
+   "say": "At the start ask, \"What do you think will happen?\" Later ask, \"Where is the color now? How did it get up there?\" For you: color usually shows in {where}, often at the edges first. Also, {tell}. With celery, cut across the stalk to see colored dots, which are the little tubes.",
+   "watch": [
+    {
+     "see": "Says it went up inside, or it drank it.",
+     "means": "Your child may see that water travels through the stem.",
+     "next": "Ask, \"In a plant with roots, where does the water start?\""
+    },
+    {
+     "see": "Says somebody painted it.",
+     "means": "Your child is looking for a person who did it.",
+     "next": "Do it again and look every hour."
+    },
+    {
+     "see": "Says the color climbed up the outside.",
+     "means": "That is a fair idea.",
+     "next": "Wipe the outside and ask, \"Is the color still there?\""
+    },
+    {
+     "see": "No color shows.",
+     "means": "It may need longer, more coloring or a fresher stem.",
+     "next": "Cut the end again, add more coloring and wait another day."
+    }
+   ],
+   "safety": "You use the knife. Food coloring stains. Nothing here is for eating or drinking afterwards, and shop flowers may have been sprayed. Wash hands after. Pour the water away. It looks like juice, so stand it where your child can see it but not reach it."
+  },
+  "one-part-gone": {
+   "title": "One part gone",
+   "materials": "Nothing, or a toy. Look at a real plant too if there is one near.",
+   "setup": "The storyteller is {teller}. Tell the story of one plant.",
+   "say": "Say that {how}. Then ask, \"What will be hard for the plant now? Why?\" For you: {hard}.",
+   "watch": [
+    {
+     "see": "Names the job that is not being done.",
+     "means": "Your child may know what this part is for.",
+     "next": "Ask, \"Could it get better? What would it need?\""
+    },
+    {
+     "see": "Says it will die.",
+     "means": "That may be so, or not.",
+     "next": "Ask, \"What is it missing first?\""
+    },
+    {
+     "see": "Says it hurts or is sad.",
+     "means": "That is kind. Plants have no feelings that we know of.",
+     "next": "Say, \"It needs help all the same. What could it not do?\""
+    },
+    {
+     "see": "Wants to mend it.",
+     "means": "Your child is caring for it.",
+     "next": "Ask, \"Which job does your mending do?\""
+    }
+   ],
+   "safety": "This is pretend only. Nothing is pulled off a real plant.",
+   "values": {
+    "you, speaking as the plant,": "you, as the plant"
+   }
+  },
+  "which-part-is-lunch": {
+   "title": "Which part is lunch",
+   "materials": "You need {food}, real or in a picture.",
+   "setup": "{when}, hold it and look at it together. You do any cutting. Look for {seen}.",
+   "say": "\"This came from a plant. Which part was it? What makes you think so?\" For you: it is {part}. The clue is that {clue}.",
+   "watch": [
+    {
+     "see": "Names the part and gives a clue.",
+     "means": "Your child may be reading the parts from how they look.",
+     "next": "Ask, \"What job did it do for the plant?\""
+    },
+    {
+     "see": "Says it is a vegetable, or it is food.",
+     "means": "That is true, and it was part of a plant too.",
+     "next": "Ask, \"Was it under the ground or above it?\""
+    },
+    {
+     "see": "Says it came from the shop.",
+     "means": "That is true.",
+     "next": "Ask, \"And before the shop?\""
+    },
+    {
+     "see": "Guesses with no clue.",
+     "means": "Your child may be liking the game.",
+     "next": "Look for {seen} together, then ask again."
+    }
+   ],
+   "safety": "You use the knife. Wash food before eating. Raw carrot and other hard pieces, and small whole tomatoes, are a choking risk for young children. Cut small tomatoes lengthwise in quarters yourself. Check for allergies.",
+   "values": {
+    "thin, flat and green, with lines like a tree leaf": "it is thin, flat and green, with lines like a tree leaf"
+   }
+  }
+ }
+}

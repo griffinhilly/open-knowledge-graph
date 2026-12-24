@@ -1,0 +1,185 @@
+{
+ "title": "Saying what you need",
+ "intro": "Your child is learning to tell someone what they need or do not want, with words, signs, pointing or a picture. Telling helps others know what to do, though they may still say no or not now. Crying is a message too.",
+ "errors": {},
+ "tasks": {
+  "pip-needs-something": {
+   "title": "Pip needs something",
+   "materials": "A toy as Pip and a second toy as the grown-up.",
+   "setup": "Act out: Pip {sign}. The grown-up toy says, \"I can see something is up. What is it?\"",
+   "say": "Ask, \"What does Pip need? You be Pip's voice.\" Have the grown-up toy do just what the words say. Words that would work: {words}",
+   "watch": [
+    {
+     "see": "Gives words that tell the need.",
+     "means": "Your child is turning a need into words.",
+     "next": "Ask, \"What if the grown-up is in the next room?\""
+    },
+    {
+     "see": "Says only \"help\" or \"Pip wants.\"",
+     "means": "That is a good start, but the grown-up cannot tell what for.",
+     "next": "Have the grown-up toy kindly guess wrong: \"{wrong}\" If your child is stuck, give the words."
+    },
+    {
+     "see": "Moves Pip to get it without talking.",
+     "means": "Your child knows the need.",
+     "next": "Say, \"Yes. And how does the grown-up know?\""
+    },
+    {
+     "see": "Points or makes a sign.",
+     "means": "That is a true way of telling.",
+     "next": "Say the word while the toy does it."
+    }
+   ],
+   "safety": "Use pretend food and drink.",
+   "values": {
+    "this hat?": "This hat?",
+    "a dance?": "A dance?",
+    "shall I turn it up?": "Shall I turn it up?",
+    "shall we walk some more?": "Shall we walk some more?",
+    "a blanket?": "A blanket?"
+   }
+  },
+  "two-want-it": {
+   "title": "Two want it",
+   "materials": "Two toys, Pip and Lulu, and {thing}.",
+   "setup": "Lulu is busy with {thing}. Pip wants it too and reaches out a hand.",
+   "say": "Ask, \"What could Pip say?\" Let your child say it for Pip. Then Lulu answers, \"{reply}.\" Ask, \"And now?\" Words that fit: \"Can I have it when you are done?\"",
+   "watch": [
+    {
+     "see": "Asks for a turn.",
+     "means": "Your child is using words before hands.",
+     "next": "Play it on. What happens next?"
+    },
+    {
+     "see": "Says, \"Give it to me.\"",
+     "means": "Your child is saying what Pip wants, which is a start.",
+     "next": "Have Lulu say, \"I am still using it.\" Ask what else Pip could say."
+    },
+    {
+     "see": "Lets Pip grab it.",
+     "means": "This is common in play and in life.",
+     "next": "Have Lulu say, \"Hey, I had that.\" Try once more with words."
+    },
+    {
+     "see": "Finds Pip something else to play with.",
+     "means": "That is a good way out.",
+     "next": "Ask, \"Does Pip still want a turn later?\""
+    }
+   ],
+   "safety": "Use a thing without small loose parts.",
+   "values": {
+    "yes, when I have finished stirring": "Yes, when I have finished stirring",
+    "no, I just got it": "No, I just got it",
+    "come and look with me": "Come and look with me",
+    "yes, here you are": "Yes, here you are"
+   }
+  },
+  "sorry-not-now": {
+   "title": "No, not now",
+   "materials": "A toy as Pip and a second toy as the grown-up.",
+   "setup": "Pip asks nicely: {ask} The grown-up toy answers: \"{answer}.\"",
+   "say": "\"Pip used good words, and the answer is no for now.\" Ask, \"How might Pip feel? What can Pip say or do now?\" It could be saying \"I am sad about that,\" asking when, asking for something else, or doing something while waiting.",
+   "watch": [
+    {
+     "see": "Finds a next thing to say or do.",
+     "means": "Your child knows that a no is not the end.",
+     "next": "Play it on."
+    },
+    {
+     "see": "Lets Pip ask again and again.",
+     "means": "Your child hopes for a yes. This is common.",
+     "next": "Have the grown-up toy kindly say the same again, and ask, \"What else?\""
+    },
+    {
+     "see": "Lets Pip shout or cry.",
+     "means": "A no is hard.",
+     "next": "Say, \"Pip can be cross about it. What helps Pip now?\""
+    },
+    {
+     "see": "Changes the answer to yes.",
+     "means": "Your child would like it to be so.",
+     "next": "Play the yes once, then the no again."
+    }
+   ],
+   "values": {
+    "not now, it is nearly dark; tomorrow": "Not now, it is nearly dark. Tomorrow",
+    "no, supper is ready in a minute": "No, supper is ready in a minute",
+    "I have to finish washing the dishes; then I will come": "I have to finish washing the dishes. Then I will come",
+    "no, those are too sharp; you can have the small ones with me": "No, those are too sharp. You can have the small ones with me"
+   }
+  },
+  "stop-and-go": {
+   "title": "Stop and go",
+   "materials": "{need}.",
+   "setup": "Your child is the boss of the game. Agree on the words first, \"go\" and \"stop.\" A raised hand is as good as the word.",
+   "say": "Play this: {game}. Start only at your child's go. Stop at once at every stop, also when your child laughs. Say, \"You said stop, so I stopped.\" Then swap: your child moves about in any way, and you say go and stop.",
+   "watch": [
+    {
+     "see": "Says or signs stop and grins.",
+     "means": "Your child sees that stop works.",
+     "next": "Let it work many times."
+    },
+    {
+     "see": "Does not say stop but pulls back or goes stiff.",
+     "means": "Your child's body is saying it.",
+     "next": "Stop and say, \"That looked like stop.\""
+    },
+    {
+     "see": "Does not stop when it is your turn to say it.",
+     "means": "Stopping a fun thing is hard.",
+     "next": "Say stop with a raised hand too, and make the moves slower."
+    },
+    {
+     "see": "Only says go.",
+     "means": "It is fun.",
+     "next": "That is fine. Now and then ask, \"More, or stop?\""
+    }
+   ],
+   "safety": "Keep the floor clear. Use the blanket on a smooth floor, with your child sitting. Pull slowly, away from stairs. Never pull or swing by the arms. No tickling as a test. Keep the silly noise soft, not near ears.",
+   "values": {
+    "a blanket, a smooth clear floor": "a blanket and a smooth, clear floor",
+    "none": "nothing but you"
+   }
+  },
+  "room-to-ask": {
+   "title": "Room to ask",
+   "materials": "What the moment needs.",
+   "setup": "Pick a relaxed moment: {moment}.",
+   "say": "Do the thing, then pause for a few seconds with a friendly face. If your child looks, points, signs or speaks, give it at once. Say the words for your child, once: \"{words}.\" Do not ask your child to say please first or to use their words.",
+   "watch": [
+    {
+     "see": "Asks with words or a sign.",
+     "means": "Your child is telling what is wanted.",
+     "next": "Give it and go on."
+    },
+    {
+     "see": "Looks at you or holds something out.",
+     "means": "Your child is asking.",
+     "next": "Give it, and say the words for it."
+    },
+    {
+     "see": "Takes it without asking.",
+     "means": "Your child can get it alone, and that is fine.",
+     "next": "Leave it. Try where your hands are really needed."
+    },
+    {
+     "see": "Gets upset.",
+     "means": "The pause was too long.",
+     "next": "Give it now, and leave out the pause next time."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Never hold back food, drink, the toilet, comfort or help to get words out of your child. A child may use another language, signs or pictures.",
+   "values": {
+    "more, please": "More, please",
+    "turn it, please": "Turn it, please",
+    "the other one, please": "The other one, please",
+    "again, please": "Again, please"
+   }
+  }
+ }
+}

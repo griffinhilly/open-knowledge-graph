@@ -1,0 +1,17 @@
+{
+ "id": "art-cleanup-and-care-of-materials",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"So it looks pretty\", \"So the marker does not dry out and stop working\", \"Because markers are scary without caps\", \"No reason at all\"]",
+   "new": "  options: [\"So it looks pretty\", \"So the marker does not dry out\", \"Because markers are scary without caps\", \"No reason at all\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"Leave it in the paint cup\", \"Wash it with water and let it dry\", \"Throw it away\", \"Break it in half\"]",
+   "new": "  options: [\"Leave it in the paint cup\", \"Wash it and let it dry\", \"Throw it away\", \"Break it in half\"]",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

@@ -1,0 +1,402 @@
+{
+ "topic": "acrylic-painting-fundamentals",
+ "understand": {
+  "dry": "acrylic mixes with water while it is wet; as the water leaves, it becomes a film of plastic that water no longer dissolves",
+  "cover": "on dry paint a pale color can go over a dark one; some colors cover in one coat, others need two or three",
+  "time": "a thin layer dries in minutes, so blend at once or wait until it is dry",
+  "shift": "many acrylics get a bit darker while they dry; how much depends on the paint"
+ },
+ "can": {
+  "why": {
+   "claim": "explain",
+   "does": "says what drying does to brush, blend and layer"
+  },
+  "cover": {
+   "claim": "transfer",
+   "does": "bets how many coats hide a dark color, then tests"
+  },
+  "wake": {
+   "claim": "explain",
+   "does": "shows that water no longer moves dry acrylic, but moves some other paints"
+  },
+  "blend": {
+   "claim": "produce",
+   "does": "makes a soft change between two colors and mends a hard edge"
+  },
+  "shift": {
+   "claim": "transfer",
+   "does": "tests whether the paint gets darker and plans for it"
+  }
+ },
+ "errors": {
+  "thinks-water-wakes-it": {
+   "looks": "says that dry acrylic can be washed off",
+   "suggests": "may think of school paint, which water loosens again",
+   "next": "rub a dry dot of each with a wet brush"
+  },
+  "treats-it-like-watercolor": {
+   "looks": "says that pale never goes over dark",
+   "suggests": "may know the rule for see-through paint",
+   "next": "try one white dab on a dry dark patch"
+  },
+  "forgets-how-fast-it-dries": {
+   "looks": "blends after a long wait",
+   "suggests": "may not reckon with drying",
+   "next": "touch the edge of a patch after five minutes"
+  },
+  "forgets-to-wait": {
+   "looks": "goes on while the layer below is wet",
+   "suggests": "may see drying time as lost time",
+   "next": "work on another corner until the first is dry"
+  },
+  "mixes-up-thick-and-thin": {
+   "looks": "expects watery paint to act like thick paint",
+   "suggests": "may not link water to strength",
+   "next": "brush a watery and a thick stroke side by side"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks something else",
+   "suggests": "may be a guess",
+   "next": "do the matching test with real paint"
+  }
+ },
+ "lines": {
+  "acrylic.brush": "what do you find?",
+  "acrylic.brush.why": "as the water leaves, acrylic turns into a plastic film; water no longer dissolves it, so rinse brushes before they dry",
+  "acrylic.over": "what can you do with acrylic?",
+  "acrylic.over.why": "thick white acrylic hides what is under it once that is dry; one coat may still let some blue through",
+  "acrylic.edge": "what happens?",
+  "acrylic.edge.why": "a thin layer of acrylic dries within minutes; blend while both are wet",
+  "acrylic.mud": "what do you get?",
+  "acrylic.mud.why": "wet paints mix; let the blue dry first if you want clean yellow",
+  "acrylic.darker": "why?",
+  "acrylic.darker.why": "in many acrylics the wet binder is a bit white, so wet paint looks paler; it dries see-through",
+  "acrylic.thin": "how does it look when dry?",
+  "acrylic.thin.why": "much water means little color on each spot, so the paper shows through",
+  "acrylic.ridge": "how should you put it on?",
+  "acrylic.ridge.why": "thick paint keeps its shape when it dries; watery paint runs flat",
+  "acrylic.shirt": "when is the best time to wash it?",
+  "acrylic.shirt.why": "wet acrylic washes out with water; dry acrylic is plastic and stays",
+  "acrylic.yellow": "what helps most?",
+  "acrylic.yellow.why": "some colors, many yellows among them, hide less than others; more coats cover more, each on a dry one"
+ },
+ "tasks": [
+  {
+   "id": "what-dry-paint-does",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "acrylic",
+    "items": [
+     {
+      "id": "brush",
+      "show": "You paint for an hour. A brush with paint on it lies on the table. Then you hold it under the tap.",
+      "a": "The paint on it has set hard.",
+      "no": {
+       "It rinses out like new.": "thinks-water-wakes-it",
+       "The bristles have melted.": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "over",
+      "show": "A dark blue sky is dry. You want a white moon in it.",
+      "a": "Paint white on top, perhaps twice.",
+      "no": {
+       "Nothing: pale never shows on dark.": "treats-it-like-watercolor",
+       "Wash the blue off first.": "thinks-water-wakes-it"
+      }
+     },
+     {
+      "id": "edge",
+      "show": "Red is painted next to yellow. After twenty minutes you brush over the edge to blend them.",
+      "a": "The edge stays; both have dried.",
+      "no": {
+       "They melt into a soft orange.": "forgets-how-fast-it-dries",
+       "The red turns yellow all over.": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "mud",
+      "show": "You put yellow on top of blue that is still wet.",
+      "a": "A green smear.",
+      "no": {
+       "A clean yellow stripe.": "forgets-to-wait",
+       "A blue stripe that dries yellow.": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "darker",
+      "show": "You mix a dark green that matches a leaf exactly, while it is wet. An hour later it looks a little darker than the leaf.",
+      "a": "The milky binder dried clear.",
+      "no": {
+       "The sun burned it darker.": "does-not-know-it-yet",
+       "The water in it turned dark.": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "thin",
+      "show": "You mix one drop of paint with a cup of water and brush it on paper.",
+      "a": "Pale and see-through, like a stain.",
+      "no": {
+       "Thick, with brush marks you can feel.": "mixes-up-thick-and-thin",
+       "Just as strong as from the tube.": "mixes-up-thick-and-thin"
+      }
+     },
+     {
+      "id": "ridge",
+      "show": "You want to feel the marks of the brush in the dry paint.",
+      "a": "Thick, with no water added.",
+      "no": {
+       "In five very watery layers.": "mixes-up-thick-and-thin",
+       "With the paper soaked before you start.": "mixes-up-thick-and-thin"
+      }
+     },
+     {
+      "id": "shirt",
+      "show": "Acrylic drips on your sleeve.",
+      "a": "Now, while it is wet.",
+      "no": {
+       "Tomorrow, when it is dry and hard.": "thinks-water-wakes-it",
+       "Any time, since it is made with water.": "thinks-water-wakes-it"
+      }
+     },
+     {
+      "id": "yellow",
+      "show": "You brush one thin coat of yellow over dry black. The black shows through.",
+      "a": "Let it dry, then add a coat.",
+      "no": {
+       "Rub harder while it is wet.": "forgets-to-wait",
+       "Add plenty of water to the yellow.": "mixes-up-thick-and-thin"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-many-coats",
+   "can": "cover",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dark": "dark blue",
+      "pale": "yellow",
+      "tip": "yellow often needs the most coats and may look greenish at first"
+     },
+     {
+      "dark": "black",
+      "pale": "white",
+      "tip": "white often needs two or three thin coats"
+     },
+     {
+      "dark": "dark red",
+      "pale": "pink that is mostly white",
+      "tip": "the white in the pink helps it to cover"
+     }
+    ]
+   },
+   "materials": "acrylic paint for children: {dark}, {pale} | thick paper | a flat brush, water, a cloth | a clock",
+   "setup": "your child paints four bars of {dark} and lets them dry until they no longer feel cool or sticky",
+   "ask": "say: we paint {pale} over it. the first bar stays as it is. how many coats until the dark is gone? | your child marks a guess | one thin coat on bars 2, 3 and 4; dry; one more on 3 and 4; dry; one more on 4 | compare | for you: {tip} | ask: where in a picture would you want the dark to show through a little?",
+   "watch": [
+    {
+     "see": "waits for each coat and finds the number",
+     "means": "sees that covering takes layers",
+     "next": "ask: would thicker paint need fewer coats? test it on the back"
+    },
+    {
+     "see": "goes on while it is wet and the colors mix",
+     "means": "may not have waited long enough",
+     "next": "touch the edge, not the middle: sticky means wait"
+    },
+    {
+     "see": "it is covered after one coat",
+     "means": "the paint is thick or strong",
+     "next": "thin it with a little water and try again"
+    },
+    {
+     "see": "it still shows after three",
+     "means": "this color hides little",
+     "next": "if it is not white already, mix in some white or put a coat of white under it"
+    }
+   ],
+   "safety": "paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | old shirt: dried acrylic does not wash out | window open; wash hands and brushes with water before the paint dries"
+  },
+  {
+   "id": "which-dot-wakes-up",
+   "can": "wake",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "other": "watercolor from a pan",
+      "tip": "the watercolor comes off on the brush, the acrylic stays"
+     },
+     {
+      "other": "washable poster paint",
+      "tip": "the poster paint usually comes off, the acrylic stays"
+     },
+     {
+      "other": "a water-based felt-tip pen",
+      "tip": "the pen line usually runs, the acrylic stays"
+     }
+    ]
+   },
+   "materials": "acrylic paint for children, one color | {other}, another color | thick paper | a soft brush, water, a white tissue",
+   "setup": "one spot of each on the paper; leave them for a few hours",
+   "ask": "say: both are dry. now each gets ten soft strokes with a wet brush. which one will move? | your child bets, strokes, then dabs with the white tissue | for you: {tip} | ask: what does that mean for a brush you forget to rinse? for a spot on a shirt? for painting one layer over another?",
+   "watch": [
+    {
+     "see": "says that acrylic turned into something new when it dried",
+     "means": "has the main idea",
+     "next": "ask: which paint would you take for a picture that hangs in a damp place?"
+    },
+    {
+     "see": "says that both were mixed with water, so both must come off",
+     "means": "a sensible first idea",
+     "next": "let the tissue decide, and ask what changed while it dried"
+    },
+    {
+     "see": "the acrylic comes off too",
+     "means": "it was not dry through, or it was very watery",
+     "next": "wait until tomorrow and stroke again"
+    }
+   ],
+   "safety": "paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things | wash hands after"
+  },
+  {
+   "id": "blend-before-it-sets",
+   "can": "blend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "yellow",
+      "b": "red",
+      "fix": "paint both colors again, thinly, over the dry edge and blend them at once"
+     },
+     {
+      "a": "white",
+      "b": "blue",
+      "fix": "mix the two colors half and half and brush that thinly over the dry edge"
+     },
+     {
+      "a": "yellow",
+      "b": "green",
+      "fix": "mix two steps in between on the plate and lay them side by side over the dry edge"
+     }
+    ]
+   },
+   "materials": "acrylic paint for children: {a} and {b} | thick paper | two brushes, water | a plate for mixing",
+   "setup": "two pairs of patches: first {a} and {b} touching, blended at once; then the same again, but wait fifteen minutes before you blend",
+   "ask": "ask first: which one will blend better? | your child does both and compares the edges | say: the second one has a hard edge. mend it! | one way to try: {fix} | ask: what would you do on a big sky?",
+   "watch": [
+    {
+     "see": "the first is soft, the second has an edge",
+     "means": "the usual result",
+     "next": "ask: how many minutes do you have? find out with a third pair"
+    },
+    {
+     "see": "both blend well",
+     "means": "the paint is thick, wet or slow to dry",
+     "next": "wait longer, or spread it thinner"
+    },
+    {
+     "see": "blends so long that the color gets patchy",
+     "means": "the paint began to dry under the brush",
+     "next": "say: a few strokes, then hands off"
+    },
+    {
+     "see": "finds another way to mend it",
+     "means": "thinks like a painter",
+     "next": "write it on the sheet beside the patch"
+    }
+   ],
+   "safety": "paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | old shirt: dried acrylic does not wash out | wash hands after"
+  },
+  {
+   "id": "wet-beside-dry",
+   "can": "shift",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mix": "dark blue with a little black"
+     },
+     {
+      "mix": "dark green with a little red"
+     },
+     {
+      "mix": "a deep brown"
+     }
+    ]
+   },
+   "materials": "acrylic paint for children | a small jar with a lid | white paper | a brush",
+   "setup": "your child mixes {mix}, enough for two patches; paints one patch and lets it dry; the rest waits in the closed jar",
+   "ask": "then a second patch from the jar, touching the first | ask at once: is there a difference between wet and dry? which one is darker? | write it down with the name of the paint | ask: if you want to match something exactly, what will you do next time? | for you: many acrylics dry a bit darker, dark colors most; some makers have changed the binder, and then you see almost nothing",
+   "watch": [
+    {
+     "see": "sees that the dry one is darker",
+     "means": "the usual result",
+     "next": "ask: so how should the wet mix look? a little lighter than the goal"
+    },
+    {
+     "see": "sees no difference",
+     "means": "may be true for this paint",
+     "next": "write that down; try a pale mix too"
+    },
+    {
+     "see": "sees only that wet paint shines",
+     "means": "shine changes the look as well",
+     "next": "tilt the paper until the shine is gone, then compare"
+    },
+    {
+     "see": "wants to correct the first patch at once",
+     "means": "may judge wet paint",
+     "next": "say: judge it when both are dry"
+    }
+   ],
+   "safety": "paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | small pieces: choking risk for a child under 3 or one who mouths things (the lid) | wash hands after"
+  }
+ ],
+ "left_out": {
+  "light and dark under-painting, then color on top": "too long for a first try; value-and-tone covers light and dark",
+  "gels and mediums": "not needed; labels differ",
+  "recipes for colors": "color-mixing, color-palette-mixing"
+ },
+ "sources": [
+  "https://eu.winsornewton.com/blogs/guides/drying-times-acrylic-paints",
+  "https://altenew.com/blogs/the-creative-corner/watercolor-vs-acrylic-a-quick-guide",
+  "https://goldenartistcolors.com/justpaint/how-much-water-can-you-safely-add-to-acrylic-paint/",
+  "https://winsornewton.com/blogs/guides/acrylic-colour-shift",
+  "https://www.poison.org/articles/safe-use-of-art-products",
+  "https://www.cpsc.gov/s3fs-public/5015.pdf",
+  "https://acmiart.org/classroom-art-materials-safety",
+  "https://goldenartistcolors.com/resources/children-use-golden-products"
+ ]
+}

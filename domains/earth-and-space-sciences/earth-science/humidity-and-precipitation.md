@@ -26,45 +26,60 @@ status: validated
 # Humidity and Precipitation
 
 ## Core Idea
-Humidity is the amount of water vapor (invisible, gaseous water) in the air. Warm air can hold more water vapor than cold air. When moist air cools — by rising to higher altitudes, moving over cold surfaces, or mixing with colder air — it reaches a point where it cannot hold all its water vapor anymore (saturation). The excess water vapor condenses into tiny water droplets or ice crystals, forming clouds. When these droplets or crystals grow large enough, they fall as precipitation: rain, snow, sleet, or hail, depending on temperature conditions.
+There is water in the air as a gas nobody can see: **water vapor**. How much there is, is the **humidity**. Warm air can have more of it than cold air. When air cools enough, some of the gas turns to tiny drops or ice: cloud, fog, dew or frost. When drops or crystals in a cloud get heavy, they fall. This is **precipitation**. How warm the air is on the way down decides between snow, rain, sleet and freezing rain. Hail grows in thunderstorms.
 
 ## How It's Best Learned
-Breathe onto a cold mirror or window and watch the condensation form — your warm, moist breath hits the cold surface and water vapor condenses. Fill a glass with ice water and observe water droplets forming on the outside — this demonstrates the dew point. Compare humid and dry days: on humid days, sweat evaporates slowly because the air is already full of water vapor. Measure relative humidity with a simple psychrometer (wet-bulb and dry-bulb thermometer).
+1. Breathe on a cold mirror. Gas from your breath turns to drops.
+2. Put ice bit by bit into a metal cup of water. When does the outside fog up? Do it on a dry day and on a sticky day.
+3. Use a thermometer with a bulb or probe tip, not a fever thermometer and not a digital display. Wrap the tip in a cloth wet with water as warm as the room, and fan it. It shows less. The bigger the gap, the drier the air.
+4. Draw four trips of a snowflake: cold all the way (snow), warm (rain), thin warm layer and deep cold (sleet), thin cold layer at the ground (freezing rain).
+
+Stuck? Ask: is the air getting colder? Then it can keep less water as a gas.
+
+**Safety.** No kettle, no pot, no steam: it burns; look at steam only from far away. Thermometer without mercury; a broken glass one is a job for a grown-up. Ice is a choking risk for a child under 3 or one who mouths things; take it with a dry cloth or a spoon, not with wet hands. A grown-up checks the rim of a can for sharp edges. Wipe up water.
+
+**Weather.** Freezing rain: stay inside: roads, steps and branches are covered with ice. Thunder or lightning: go in at once, into a building or a closed car with a metal roof, and wait until 30 minutes after the last thunder; never under a tree; indoors stay away from windows, doors, taps, bath and plugged-in things.
 
 ## Common Misconceptions
-- Clouds are made of water vapor. Clouds are made of tiny liquid water droplets or ice crystals — water vapor itself is invisible. If you can see it, it is not water vapor.
-- Humidity means it is about to rain. High humidity means the air contains a lot of water vapor, but precipitation requires the air to cool past saturation and for droplets to grow large enough to fall.
-- Cold air is always dry. Cold air holds less water vapor than warm air, but it can still be at 100% relative humidity — saturated with as much moisture as it can hold at that temperature.
+- Clouds are water vapor. (No. Vapor is a gas nobody can see. Clouds are tiny drops or bits of ice.)
+- Damp air means rain now. (No. The air must first rise and cool, and drops must grow heavy.)
+- Cold air is always dry. (It can have only a little water as a gas, but it can be full. Then fog or frost forms.)
 
 ## Questions
 
 ```yaml
-- question: "Why do clouds form when moist air rises?"
+- question: "Damp air rises and a cloud forms. Why?"
   type: multiple-choice
   options:
-    - "Rising air gets compressed and squeezes water out"
-    - "Rising air cools, and cooler air cannot hold as much water vapor, so the excess condenses into tiny droplets forming a cloud"
-    - "Rising air gets closer to the Sun, which evaporates more water"
-    - "Rising air picks up dust that absorbs moisture"
+    - "The air is squeezed like a sponge"
+    - "Air cools, and some gas turns to drops"
+    - "Up there the sun dries out the sea faster"
+    - "It meets a cloud that was there before"
   answer: 1
-  explanation: "As air rises, it expands (because atmospheric pressure decreases with altitude) and cools. Cooler air can hold less water vapor. When the air cools to its dew point — the temperature at which it becomes saturated — the excess water vapor condenses around tiny particles (dust, pollen, sea salt) in the air, forming the visible water droplets or ice crystals that make up a cloud."
+  explanation: "Air spreads out and cools as it rises. Cool air can keep less water as a gas. The rest turns to tiny drops on bits of dust, and that is a cloud."
 
-- question: "What determines whether precipitation falls as rain or snow?"
+- question: "What decides if snow, rain, sleet or freezing rain lands on the ground?"
   type: short-answer
-  answer: "The temperature of the air between the cloud and the ground determines the type of precipitation. If the air is above freezing all the way down, precipitation falls as rain. If it is below freezing all the way down, it falls as snow. If it passes through layers of different temperatures, it can form sleet (freezing rain that re-freezes) or freezing rain (liquid rain that freezes on contact with cold surfaces)."
-  explanation: "The cloud itself is almost always cold enough for ice crystals to form. The journey from cloud to ground determines what the precipitation looks like when it arrives. This is why weather forecasters pay close attention to temperature profiles at different altitudes — a few degrees can mean the difference between rain and a dangerous ice storm."
+  answer: "How warm the air is between the cloud and the ground. Below freezing all the way: snow. Warm enough near the ground: rain. A thin warm layer, then deep cold air: the snow melts a little and freezes again to ice balls, called sleet. A warm layer, then only a thin cold layer at the ground: rain that freezes when it lands, called freezing rain."
+  explanation: "Much rain begins as snow high up. A few degrees on the way decide what lands. Freezing rain covers roads and branches with ice, so stay inside."
 
 - question: "Water vapor is visible as the white clouds you see in the sky."
   type: true-false
   answer: false
-  explanation: "Water vapor is invisible — it is a gas and you cannot see it. Clouds are made of tiny liquid water droplets or ice crystals that have condensed from water vapor. The steam you see above a boiling pot is also not water vapor — it is tiny water droplets that formed when invisible water vapor immediately condensed in the cooler air above the pot."
+  explanation: "Water vapor is a gas, and nobody can see it. Clouds are tiny drops or bits of ice. The white mist over a pot is drops too. Steam burns, so stay away from it."
 ```
 
 ## Explainer
-The air around you always contains water — not liquid water you can see, but invisible **water vapor** mixed in with the nitrogen and oxygen. The amount of water vapor in the air is called **humidity**, and understanding humidity explains why clouds form, why it rains, and why some days feel stickier than others.
+There is water in the air around you, as a gas that nobody can see. It is called **water vapor**, and how much of it there is, is called **humidity**.
 
-The most important rule is this: **warm air can hold more water vapor than cold air**. On a hot summer day, the air can hold a large amount of water vapor before it becomes saturated (full). On a cold winter day, the air maxes out at a much smaller amount. **Relative humidity** tells you how close the air is to its maximum — 50% relative humidity means the air is holding half the water vapor it could hold at that temperature. At 100% relative humidity, the air is completely saturated. **Dew point** is the temperature at which the air would become saturated — cool the air to its dew point and water vapor starts condensing.
+Warm air can have much more of it than cold air. A **relative humidity** of 50 percent means half of what the air could have at this warmth. At 100 percent no more fits. Then fog, dew or cloud can form. It does not mean that it rains.
 
-This is exactly how **clouds** form. When moist air rises — pushed upward by heating, terrain, or weather fronts — it expands and cools (because air pressure drops with altitude). As it cools, it gets closer and closer to its dew point. When it crosses that threshold, water vapor condenses around tiny particles floating in the air (dust, pollen, sea salt, pollution particles) called **condensation nuclei**. Billions of these microscopic droplets together are what you see as a cloud. Important: water vapor is invisible. If you can see it, it has already condensed — clouds, fog, and the white puff of your breath on a cold day are all condensed water droplets, not water vapor.
+When air cools, a moment comes when some of the gas must turn to drops. That temperature is the **dew point**. You see it happen on a cold cup, on glasses in a warm room, and on grass in the morning, where the drops are called dew. Below freezing it is frost.
 
-**Precipitation** happens when cloud droplets grow too heavy to stay suspended. Small cloud droplets are so light that rising air currents keep them aloft. But through collision and merging with other droplets — or through ice crystal growth — they eventually become large enough to fall. What form the precipitation takes when it reaches the ground depends on the temperature profile of the air below the cloud. If the air is above freezing all the way down, you get **rain**. If it is below freezing the whole way, ice crystals stay frozen and you get **snow**. If there are alternating warm and cold layers, you get **sleet** (raindrops that refreeze into ice pellets) or **freezing rain** (liquid rain that freezes instantly on contact with cold surfaces — the most dangerous winter precipitation).
+What you can see is never the gas. Fog, clouds and the mist over a kettle are drops. Steam burns, so stay away.
+
+Rising air cools, and tiny drops form on bits of dust. That makes a cloud. Drops join, or ice crystals grow, until they are heavy. Then they fall, and this is **precipitation**.
+
+If it is cold all the way down, you get **snow**. If it is warm enough near the ground, you get **rain**. **Sleet** is snow that melts a little and freezes again into small ice balls that bounce. **Freezing rain** lands as water and turns to ice at once. It is very dangerous on roads. **Hail** is lumps of ice that grow in a thunderstorm.
+
+Damp air changes how you feel. Sweat cools you when it dries. In damp air it dries slowly, so the same warmth feels hotter. Laundry dries slowly too. It dries best in a dry wind.

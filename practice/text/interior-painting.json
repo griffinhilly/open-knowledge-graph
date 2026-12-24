@@ -1,0 +1,152 @@
+{
+ "title": "Painting a room",
+ "intro": "Your child is learning the order of a paint job: fill, sand, dust, prime, edges, roll, second coat. Before any sanding comes the age of the home, because paint from before 1978 may hold lead.",
+ "errors": {
+  "does-too-much": {
+   "means": "Your child may want to help or to save money, or may not know the danger.",
+   "next": "Ask, \"What is the worst thing that could happen here, and who is trained for it?\""
+  },
+  "waits-too-long": {
+   "means": "Your child may not know how fast this gets worse.",
+   "next": "Ask, \"What is happening during each minute you wait?\""
+  },
+  "stays-in-danger": {
+   "means": "Your child may not see yet who could get hurt.",
+   "next": "Ask, \"Who could get hurt here, and what moves them away from the danger?\""
+  },
+  "skips-a-step": {
+   "means": "Your child may be in a hurry to see a result.",
+   "next": "Ask, \"What will this look like tomorrow if that step is missing?\""
+  },
+  "old-rule": {
+   "means": "Your child has probably heard this rule often.",
+   "next": "Look at the label or the page for this very case."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Look at a picture together and ask what it does."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have started from the finished job.",
+   "next": "Ask, \"What is there before anyone has done anything?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may not see why one step needs the other.",
+   "next": "Ask, \"Could you do this one if the other were not done yet?\""
+  }
+ },
+ "tasks": {
+  "from-hole-to-color": {
+   "title": "From hole to color",
+   "about": "This checks whether your child can put the steps of a paint job in order."
+  },
+  "before-and-during": {
+   "title": "Before and during",
+   "about": "This checks whether your child can see the danger or the fault and its reason."
+  },
+  "how-old-is-this-paint": {
+   "title": "How old is this paint?",
+   "materials": "Nothing, or the papers of your home.",
+   "setup": "The home: {home}. A grown-up would like to paint one room.",
+   "say": "Ask, \"What does the grown-up do first? What must not happen yet?\" Answer: {plan}. Then ask about your own home, \"Which year is it from? Who could tell?\" The deed, the landlord or the city's records may. Ask, \"What about a bumpy old ceiling, old floor tiles or old wall filler?\" Answer: they may hold asbestos, and a lead test does not find it, so they are not sanded, scraped or drilled.",
+   "watch": [
+    {
+     "see": "Asks for the year first.",
+     "means": "May have the habit that matters.",
+     "next": "Ask how to find the year for a friend's home."
+    },
+    {
+     "see": "Trusts new paint on top.",
+     "means": "This is easy to think.",
+     "next": "Say, \"Sanding goes through to the old layers.\""
+    },
+    {
+     "see": "Thinks a paper mask makes sanding safe.",
+     "means": "This is common.",
+     "next": "Say, \"Lead dust settles on floors and hands, and children take it in. That is why it is tested first.\""
+    },
+    {
+     "see": "Is worried about their own home.",
+     "means": "There is good reason to ask.",
+     "next": "Whole, firm paint is less of a risk than flaking paint. Test it, and ask the doctor about a blood test for a child who lives with flaking old paint."
+    }
+   ],
+   "safety": "Talk only. 1978 is the year for the US; elsewhere ask for the year in your country and be careful with any old paint. If a home was built before 1978, or its age is not known, old paint may hold lead. Do not scrape, sand or cut it until it has been tested. Children and pregnant women stay out of the dust. EPA advises hiring a lead-safe certified contractor. National Lead Information Center: 1-800-424-5323."
+  },
+  "cut-in-on-cardboard": {
+   "title": "A clean edge on cardboard",
+   "materials": "Cardboard laid on a table, washable paint made for children, a flat brush, a damp cloth and newspaper.",
+   "setup": "The edge for today: {edge}. Put newspaper under the cardboard and wear old clothes.",
+   "say": "Say, \"Dip only the tip of the brush, and tap it on the jar. Set it a finger's width away from the edge, then lead it slowly up to the edge in one long stroke.\" The goal: {goal}. Look from close and from three steps back. Ask, \"What made the best part good?\"",
+   "watch": [
+    {
+     "see": "The line wavers.",
+     "means": "This is common at first.",
+     "next": "Say, \"Move your arm, not only your fingers.\""
+    },
+    {
+     "see": "Drips run down, or the line looks scratchy.",
+     "means": "There is too much paint on the brush, or too little.",
+     "next": "Tap longer, or load again and go slower."
+    },
+    {
+     "see": "Paint has run under the tape.",
+     "means": "The tape was not pressed down, or was pulled off too late.",
+     "next": "Press the edge with a fingernail, and pull while damp."
+    }
+   ],
+   "safety": "Only paint sold as washable for children, not for eating. Wash hands after. A grown-up paints real walls."
+  },
+  "how-much-paint": {
+   "title": "How much paint?",
+   "materials": "Paper, a pencil, a calculator and a tape measure.",
+   "setup": "The room: {room}. Paint covers about 350 to 400 square feet for each gallon, and the can says how much.",
+   "say": "Ask, \"How many gallons for two coats? Guess first.\" Then work it out: all around, times height, minus about 20 square feet for each door and window, times two coats. Check: {sum}. Buy: {buy}. Then measure a real room and do the same. A child beside you may hold the end of the tape and work the sum.",
+   "watch": [
+    {
+     "see": "Comes to the same number.",
+     "means": "May be able to plan a real room.",
+     "next": "Ask, \"And if one wall gets another color?\""
+    },
+    {
+     "see": "Forgets the second coat.",
+     "means": "This is very common.",
+     "next": "Ask, \"How often does the roller pass each spot?\""
+    },
+    {
+     "see": "Multiplies length by width.",
+     "means": "That is the floor.",
+     "next": "Ask, \"Which part gets the paint?\" Walk along the walls with your hand."
+    },
+    {
+     "see": "Rounds up.",
+     "means": "That is sensible.",
+     "next": "Leftover paint in a tightly shut can serves for touch-ups."
+    }
+   ],
+   "safety": "Measure from the floor. For the height, hold a long tape up from the floor, and use no chair."
+  }
+ },
+ "lines": {
+  "wall": "A grown-up paints a wall in a new house with nail holes. What is the order? Tap them in order. Then tap the check mark.",
+  "wall.why": "Fill, smooth, dust off and prime the patch before color. The roller is washed when painting is done.",
+  "paint.old": "What does the grown-up do before sanding? Tap one. Then tap the check mark.",
+  "paint.old.why": "Paint from before 1978 may hold lead. Sanding makes dust that harms children above all. A test tells. Old wall filler may hold asbestos, which a lead test does not find.",
+  "paint.bumpy": "What may be in it? Tap one. Then tap the check mark.",
+  "paint.bumpy.why": "Some old ceiling coats hold asbestos. Nobody can see it, so a trained person takes a sample.",
+  "paint.air": "What helps the painter? Tap one. Then tap the check mark.",
+  "paint.air.why": "Fumes have to leave the house. A fan in the window that blows out takes them along.",
+  "paint.thick": "Why did it run? Tap one. Then tap the check mark.",
+  "paint.thick.why": "A thick coat is heavy and slides before it dries. Two thin coats hold.",
+  "paint.lap": "What caused it? Tap one. Then tap the check mark.",
+  "paint.lap.why": "Fresh paint over paint that has begun to dry makes a double layer. Keep the edge wet and work along.",
+  "paint.rags": "What can happen? Tap one. Then tap the check mark.",
+  "paint.rags.why": "Some oils heat up while they dry. In a heap, rags can burn with no spark. A grown-up spreads them flat outdoors on concrete. Once dry, they go under water in a metal can with a tight lid.",
+  "paint.ladder": "What should happen? Tap one. Then tap the check mark.",
+  "paint.ladder.why": "Leaning far out tips a ladder. The grown-up climbs down, moves it and climbs up.",
+  "paint.sleep": "Where does the baby sleep tonight? Tap one. Then tap the check mark.",
+  "paint.sleep.why": "Vapors stay for two to three days with windows open. Babies and small children sleep elsewhere.",
+  "paint.patch": "What was left out? Tap one. Then tap the check mark.",
+  "paint.patch.why": "Bare filler drinks up paint. Primer closes it first."
+ }
+}

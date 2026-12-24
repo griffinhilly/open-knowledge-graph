@@ -1,0 +1,396 @@
+{
+ "topic": "observational-drawing-practice",
+ "understand": {
+  "see": "draw what the eye sees from this seat, not what you know about the thing",
+  "sight": "a pencil held out with a straight arm and one eye shut measures how sizes compare and how edges slant",
+  "compare": "compare: how many times does the width go into the height? the drawing may be any size if the comparison stays the same",
+  "gaps": "gaps between things have shapes too; drawing them is one way to check",
+  "seat": "move your head or your chair, and the picture changes",
+  "back": "look, draw a little, look again; put mistakes right by looking"
+ },
+ "can": {
+  "sight": {
+   "claim": "explain",
+   "does": "knows how to measure with a pencil and what the measure says"
+  },
+  "use": {
+   "claim": "produce",
+   "does": "measures and draws with the pencil held out"
+  },
+  "gaps": {
+   "claim": "produce",
+   "does": "draws the gaps"
+  },
+  "seat": {
+   "claim": "explain",
+   "does": "tells from a drawing where somebody sat"
+  },
+  "visits": {
+   "claim": "transfer",
+   "does": "comes back to one thing and sees more"
+  }
+ },
+ "errors": {
+  "draws-what-it-knows": {
+   "looks": "takes what is true of the thing for what can be seen from here",
+   "suggests": "very common at every age",
+   "next": "shut one eye and trace the edge in the air"
+  },
+  "bends-the-arm": {
+   "looks": "changes the distance of the pencil, or measures in a way that cannot be compared",
+   "suggests": "the arm gets tired",
+   "next": "lock the elbow, both times"
+  },
+  "forgets-to-compare": {
+   "looks": "takes the real size, or one size only",
+   "suggests": "may think that the drawing must be as big as the thing",
+   "next": "ask: how many times does the short side go into the long one?"
+  },
+  "trusts-the-drawing": {
+   "looks": "keeps the drawing although the measure says something else",
+   "suggests": "it took work",
+   "next": "measure once more; both say the same? then change the line"
+  },
+  "moves-the-seat": {
+   "looks": "goes on from another place",
+   "suggests": "may not notice how much changes",
+   "next": "look at one cup from two chairs"
+  }
+ },
+ "lines": {
+  "sight.arm": "how do you hold your arm?",
+  "sight.arm.why": "closer to the eye the pencil covers more | only with the same distance can two measures be compared",
+  "sight.twice": "how high must you draw it?",
+  "sight.twice.why": "two times as high as wide, so 2 × 3 = 6 | the drawing may be bigger than the mug",
+  "sight.legs": "how many do you draw?",
+  "sight.legs.why": "the fourth one hides behind another | move your chair and it may come out",
+  "sight.wrong": "what do you change?",
+  "sight.wrong.why": "two measures agree | light lines are easy to change",
+  "sight.coin": "which shape does your eye see?",
+  "sight.coin.why": "you look at it from the side | from straight above it would be a circle",
+  "sight.tree": "which one is bigger in your drawing?",
+  "sight.tree.why": "far things look small | the pencil shows it: measure both",
+  "sight.seat": "what do you do?",
+  "sight.seat.why": "from another place every edge moves | mark your chair with tape next time",
+  "sight.eye": "what helps?",
+  "sight.eye.why": "each eye looks from its own place | one eye gives one picture",
+  "sight.slant": "how can the pencil help?",
+  "sight.slant.why": "then move your arm to the paper and keep the tilt | that is how you carry a slant over"
+ },
+ "tasks": [
+  {
+   "id": "measure-with-a-pencil",
+   "can": "sight",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "sight",
+    "items": [
+     {
+      "id": "arm",
+      "show": "You measure a bottle with a pencil held out in front of you.",
+      "a": "Straight, both times",
+      "no": {
+       "Near, then far": "bends-the-arm",
+       "Bent": "bends-the-arm"
+      }
+     },
+     {
+      "id": "twice",
+      "show": "On your pencil the mug is as wide as your thumb mark, and exactly two times as high. In your drawing it is 3 inches wide.",
+      "a": "6 inches",
+      "no": {
+       "3 inches": "forgets-to-compare",
+       "4 inches, because the real mug is 4 inches high": "forgets-to-compare"
+      }
+     },
+     {
+      "id": "legs",
+      "show": "A chair has four legs. From your seat you see three.",
+      "a": "Three",
+      "no": {
+       "Four, because everybody knows that chairs have four legs": "draws-what-it-knows",
+       "None": "draws-what-it-knows"
+      }
+     },
+     {
+      "id": "wrong",
+      "show": "You measured twice. Both times the door is narrower than in your drawing.",
+      "a": "The drawing",
+      "no": {
+       "Nothing, because it took so long to draw": "trusts-the-drawing",
+       "Your chair": "moves-the-seat"
+      }
+     },
+     {
+      "id": "coin",
+      "show": "A coin lies on the table in front of you.",
+      "a": "A flat oval",
+      "no": {
+       "A circle, because coins are round": "draws-what-it-knows",
+       "A circle with a smaller circle in it": "draws-what-it-knows"
+      }
+     },
+     {
+      "id": "tree",
+      "show": "A mug stands in front of you. Behind it, far away, stands a tall tree. The mug hides the whole tree.",
+      "a": "The mug",
+      "no": {
+       "The tree, because in truth it is so much taller": "draws-what-it-knows",
+       "Both are the same": "forgets-to-compare"
+      }
+     },
+     {
+      "id": "seat",
+      "show": "After lunch your drawing and the plant do not fit any more. You sit in another chair.",
+      "a": "Go back to the first chair",
+      "no": {
+       "Draw the rest from here": "moves-the-seat",
+       "Turn the paper": "moves-the-seat"
+      }
+     },
+     {
+      "id": "eye",
+      "show": "With both eyes open the pencil and the bottle do not hold still against each other.",
+      "a": "Shut one eye, always the same one",
+      "no": {
+       "Look at the pencil only": "bends-the-arm",
+       "Shut the left eye, then the right one, in turns": "bends-the-arm"
+      }
+     },
+     {
+      "id": "slant",
+      "show": "You want to know how steeply the back of a chair leans.",
+      "a": "Tilt it until it lies along the edge",
+      "no": {
+       "Count pencils up the chair": "forgets-to-compare",
+       "Lay it on the paper": "forgets-to-compare"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-pencil-as-a-ruler",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a bottle of plastic",
+      "q": "how many times does the width go into the height? where does the neck begin: at half, at two thirds?"
+     },
+     {
+      "thing": "a chair on the other side of the room",
+      "q": "is the seat closer to the floor or to the top of the back? how does the back lean?"
+     },
+     {
+      "thing": "a mug beside a box",
+      "q": "how much of the box does the mug hide? which one is higher, and by how much?"
+     }
+    ]
+   },
+   "materials": "{thing} | paper on a board, a soft pencil | a bit of tape to mark the chair",
+   "setup": "your child sits with {thing} in full view; nobody stands within reach of the arm with the pencil",
+   "ask": "arm straight, one eye shut, blunt end up: slide the thumb along until the width fits; turn the pencil upright: how often does it go into the height? | {q} | say a guess first, then measure | now draw lightly: first the whole height and width as two marks, then the parts | measure again halfway through and change what does not fit | ask: where were your eyes most wrong?",
+   "watch": [
+    {
+     "see": "measures, draws, measures again",
+     "means": "lets the thing decide",
+     "next": "ask: which measure do you need least now?"
+    },
+    {
+     "see": "bends the arm",
+     "means": "nearly everybody does",
+     "next": "say: like a broomstick; both times"
+    },
+    {
+     "see": "wants the drawing as big as the pencil measure",
+     "means": "mixes size with comparison",
+     "next": "ask: twice as high as wide: how does that look twice as big?"
+    },
+    {
+     "see": "would rather draw freely",
+     "means": "measuring breaks the flow",
+     "next": "first draw freely, then use the pencil for one check only"
+    }
+   ],
+   "safety": "blunt end up, point away from all faces, arm’s length clear on every side | pencils and pens: point down when walking about | nobody walks with the pencil held out"
+  },
+  {
+   "id": "draw-the-holes",
+   "can": "gaps",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a chair, seen from the side",
+      "gaps": "between the legs, under the seat, between the bars of the back"
+     },
+     {
+      "thing": "a mug with its handle to the side",
+      "gaps": "inside the handle, and between the mug and the edge of the paper"
+     },
+     {
+      "thing": "a houseplant that you know is safe",
+      "gaps": "between the leaves, between the stem and the pot"
+     }
+    ]
+   },
+   "materials": "{thing} | a plain wall or a sheet behind it | paper, a pencil",
+   "setup": "put {thing} in front of the plain wall; draw a frame on the paper",
+   "ask": "say: today you do not draw the thing. you draw the holes | shut one eye, choose one gap, draw its shape as if it were a puzzle piece; then the gap next to it | gaps to look for: {gaps} | color the gaps, leave the rest white | ask: what has turned up in the white? | compare with a drawing done in the usual way: what is better in which one?",
+   "watch": [
+    {
+     "see": "the thing turns up by itself",
+     "means": "has seen shapes, not names",
+     "next": "ask: which gap was the biggest surprise?"
+    },
+    {
+     "see": "draws the thing after all",
+     "means": "the usual way is strong",
+     "next": "name each gap: a boot, a sail, a tooth"
+    },
+    {
+     "see": "the gaps do not fit together",
+     "means": "each one drawn alone",
+     "next": "measure the first gap with the pencil and compare the others"
+    },
+    {
+     "see": "finds it confusing",
+     "means": "many people do at first",
+     "next": "only one gap today; or go back to drawing it as you see it"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | plant: nothing in the mouth, wash hands after | chair: nobody climbs on it | sheet: fixed so that nobody trips; never round a neck"
+  },
+  {
+   "id": "whose-seat-was-it",
+   "can": "seat",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a mug with a handle",
+      "clue": "the handle: left, right, in front, or hidden"
+     },
+     {
+      "thing": "a shoe",
+      "clue": "the toe: does it point at you, away or to the side? can you see into it?"
+     },
+     {
+      "thing": "three things close together: a tall one, a round one, a low one",
+      "clue": "which one hides which?"
+     }
+    ]
+   },
+   "materials": "{thing} | paper and pencil for each person | three or four chairs",
+   "setup": "{thing} in the middle of the table | everybody sits on another side | ten minutes of drawing, no talking about it",
+   "ask": "mix the drawings on the floor | your child finds out who sat where, only from the drawings | then sit in each seat and check | for you, the clue: {clue} | ask: all of them show the same thing: which drawing is right? all, each from its own seat | then: draw it as it would look from a seat where nobody sat, and check",
+   "watch": [
+    {
+     "see": "points at what is hidden or turned",
+     "means": "reads the place from the drawing",
+     "next": "ask: how high were their eyes?"
+    },
+    {
+     "see": "goes by whose drawing is like whose",
+     "means": "knows the hand",
+     "next": "cover the names; ask for a clue in the thing"
+    },
+    {
+     "see": "somebody drew the handle though it was hidden",
+     "means": "draws what it knows",
+     "next": "sit there together: can you see it?"
+    },
+    {
+     "see": "compares who draws better",
+     "means": "happens in families",
+     "next": "say: today we look for seats, not for the best"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | small pieces: choking risk for a child under 3 or one who mouths things | sturdy things, no glass"
+  },
+  {
+   "id": "three-visits",
+   "can": "visits",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a shoe of your child",
+      "look": "where is it worn? which way do the laces cross?"
+     },
+     {
+      "thing": "half a pepper or half an apple, cut by you",
+      "look": "where do the seeds sit? what has changed since the last time?"
+     },
+     {
+      "thing": "a tree seen through a closed window",
+      "look": "which branch leaves the trunk first? where can you see through?"
+     }
+    ]
+   },
+   "materials": "{thing} | three sheets of paper, one pencil | a clock",
+   "setup": "three days, ten minutes each, the same seat",
+   "ask": "day one: draw {thing}. put the sheet away and do not show it | day two: a new sheet; first look for one whole minute with empty hands; then draw | {look} | day three the same | lay all three side by side | ask: what do you know now that you did not see on day one? | ten minutes are enough; longer if your child wants to",
+   "watch": [
+    {
+     "see": "finds something new each time",
+     "means": "looks longer and longer",
+     "next": "ask: what would you look for on day four?"
+    },
+    {
+     "see": "the third looks like the first",
+     "means": "draws from memory of the drawing",
+     "next": "turn the thing round, or look at one small part only"
+    },
+    {
+     "see": "day three is less pretty",
+     "means": "looking hard can make lines stiff",
+     "next": "say: it shows more; which line do you like?"
+    },
+    {
+     "see": "no time for three days",
+     "means": "happens",
+     "next": "three times in one day also works"
+    }
+   ],
+   "safety": "only you use the knife; cut food stays in the refrigerator between the days and is thrown away after, not eaten; seeds: choking risk for a child under 3 or one who mouths things | window closed, no climbing on the sill; never look at the sun | pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "following an edge without looking down": "contour-drawing",
+  "drawing from memory and then from life": "contour-drawing",
+  "quick poses": "gesture-drawing"
+ },
+ "sources": [
+  "https://www.frontiersin.org/articles/10.3389/fpsyg.2022.968918/full",
+  "https://www.livescience.com/19878-drawing-ability.html (summary only)",
+  "https://www.stir.ac.uk/research/hub/publication/668651 (summary only)"
+ ]
+}

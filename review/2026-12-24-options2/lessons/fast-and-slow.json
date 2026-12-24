@@ -1,0 +1,17 @@
+{
+ "id": "fast-and-slow",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"It is very loud\", \"The beats come quickly, one after another\", \"It is a happy song\", \"It is a short song\"]",
+   "new": "  options: [\"It is very loud\", \"The beats come quickly\", \"It is a happy song\", \"It is a short song\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"It is very quiet\", \"It is sad\", \"There is more time between the beats\", \"It has no words\"]",
+   "new": "  options: [\"It is very quiet\", \"It is sad\", \"The beats come far apart\", \"It has no words in it\"]",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

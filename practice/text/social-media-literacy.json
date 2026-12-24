@@ -1,0 +1,165 @@
+{
+ "title": "Thinking about social media",
+ "intro": "Your child is learning that a program chooses what they see next, mostly so that they keep looking. Many hearts mean that many people felt something, not that it is true.",
+ "errors": {
+  "liked-means-true": {
+   "means": "Your child may take hearts, fame or feeling for a proof. It is hard to doubt what so many like.",
+   "next": "Ask, \"How many of them were there and looked?\""
+  },
+  "misses-a-real-check": {
+   "means": "Your child may pass over a real check, since it sounds dull beside a million hearts.",
+   "next": "Ask, \"Could this show that the post is wrong?\""
+  },
+  "feed-is-the-world": {
+   "means": "Your child may think that everybody sees the same, or that the top is the most important, since one sees only the own screen.",
+   "next": "Compare with the screen of somebody else."
+  },
+  "picture-is-the-day": {
+   "means": "Your child may take the picture for the whole day, since only the bright part is shown.",
+   "next": "Ask, \"What was one minute before?\""
+  },
+  "erased-is-gone": {
+   "means": "Your child may think that erasing takes it back, since it is gone from their own page.",
+   "next": "Ask, \"Who saw it before that?\""
+  },
+  "joins-in": {
+   "means": "Your child may want to answer in kind, or pass it on, to belong or to hit back.",
+   "next": "Ask, \"Who gets hurt, and who is glad?\""
+  },
+  "keeps-it-secret": {
+   "means": "Your child may want to say nothing to anybody, perhaps for fear of trouble or of losing the device.",
+   "next": "Say, \"Telling helps. You are not in trouble.\""
+  },
+  "another-guess": {
+   "means": "This may be a guess.",
+   "next": "Read it again and ask, \"Who wants what here?\""
+  }
+ },
+ "lines": {
+  "true": "Does this help to find out whether a post is true? Tap one. Then tap the check mark.",
+  "true.yes": "It looks at the thing itself, or at somebody who can know, apart from the post.",
+  "true.no": "It tells how people feel about the post, or how it looks. A false post can have that too.",
+  "think.top": "Why? Tap one. Then tap the check mark.",
+  "think.top.why": "It goes by what each one looked at before.",
+  "think.cross": "What does the program learn from that? Tap one. Then tap the check mark.",
+  "think.cross.why": "It counts how long you look. Being cross counts as looking, too.",
+  "think.beach": "What do you not see? Tap one. Then tap the check mark.",
+  "think.beach.why": "People mostly show the best moment. Comparing your whole day with it is not fair to you.",
+  "think.erased": "Is it gone everywhere? Tap one. Then tap the check mark.",
+  "think.erased.why": "A copy takes a second. If it troubles Max, a grown-up can help to ask people to take it down.",
+  "think.mean": "What helps the girl most? Tap one. Then tap the check mark.",
+  "think.mean.why": "A kind word to her helps as well. She has done nothing wrong.",
+  "think.paid": "What do you know now? Tap one. Then tap the check mark.",
+  "think.paid.why": "It is an advertisement. The juice may be fine or not; the post cannot tell you.",
+  "think.chain": "What do you do? Tap one. Then tap the check mark.",
+  "think.chain.why": "It uses fear in order to spread. If it troubles you, show it to a grown-up.",
+  "think.stranger": "What do you do? Tap one. Then tap the check mark.",
+  "think.stranger.why": "Somebody who wants to be alone with a child online is a reason to tell. Keep the message. You have done nothing wrong. If that grown-up does not listen, tell another.",
+  "think.stop": "Why is stopping so hard? Tap one. Then tap the check mark.",
+  "think.stop.why": "Without an end you must make one: a clock, a number, or somebody who calls you.",
+  "think.age": "What does Kim do? Tap one. Then tap the check mark.",
+  "think.age.why": "If an account exists already, telling is still right, and Kim is not in trouble."
+ },
+ "tasks": {
+  "a-check-or-a-cheer": {
+   "title": "A check or a cheer?",
+   "about": "This checks whether your child can tell a real check from a cheer for a post."
+  },
+  "think-before-you-tap": {
+   "title": "Think, then tap",
+   "about": "This checks whether your child can see what is behind a post and choose what to do."
+  },
+  "you-are-the-feed": {
+   "title": "You are the feed",
+   "materials": "Twenty slips of paper with made-up posts: animals, sport, jokes, bad news, advertisements and drawings, some of each. A clock.",
+   "setup": "Your child is the program and holds all the slips; you are the person who looks. The rule of the program: {rule}. Your child gives you one slip at a time and watches how long you read.",
+   "say": "Play for twelve slips; in secret, choose one kind that you like and read those longer. Lay out what you were shown. Ask, \"What do I think the world is like now? What did I never see?\" What often happens: {view}. Change parts, take another rule, and ask, \"Which rule would you choose for a program that is good for people?\"",
+   "watch": [
+    {
+     "see": "Finds out quickly what you like.",
+     "means": "That is just what the real ones do.",
+     "next": "Ask, \"How many slips did it take?\""
+    },
+    {
+     "see": "Is sorry for you and mixes in others.",
+     "means": "Your child has made a kinder rule.",
+     "next": "Write that rule down and ask, \"What would it cost the owner?\""
+    },
+    {
+     "see": "Thinks that somebody sits there and chooses.",
+     "means": "The real one is a program that counts.",
+     "next": "Say, \"It does not know you. It only counts seconds.\""
+    }
+   ],
+   "safety": "Use made-up slips. The bad news is mild, such as rain at a party."
+  },
+  "what-the-frame-leaves-out": {
+   "title": "Outside the frame",
+   "materials": "A frame cut from a sheet of paper, or two hands that form a frame. A camera only if a grown-up lends it.",
+   "setup": "Your child looks through the frame and moves nearer, farther or lower, until it shows {make}.",
+   "say": "Let another person look only through the frame and say what they see. Then take the frame away. Ask, \"Was the picture a lie? What did it leave out? If this were a post, what would people write under it? What could stand beneath it, so that nobody is misled?\"",
+   "watch": [
+    {
+     "see": "Builds the scene anew instead of moving the frame.",
+     "means": "That is also a way that people use.",
+     "next": "Ask, \"Which of the two would be harder to notice?\""
+    },
+    {
+     "see": "Says, \"Then all photos lie.\"",
+     "means": "Your child goes one step too far.",
+     "next": "Ask, \"What is still true in it?\""
+    },
+    {
+     "see": "Thinks of a photo that made them envious.",
+     "means": "Your child has met this in life.",
+     "next": "Ask, \"What might have been beside the frame?\""
+    }
+   ],
+   "safety": "Take no photo of a person, and post nothing. Use things from the floor and the table only, with no climbing for a better view."
+  },
+  "when-somebody-goes-too-far": {
+   "title": "Too far online",
+   "materials": "Nothing.",
+   "setup": "Grown-up, read this card alone first. Choose a case that fits your child; the third and fourth are mostly for you. Tell about a made-up person: Kim {case}. In other countries, turn to the police, or the child helpline there.",
+   "say": "Say, \"Kim is afraid to tell. What would you say to Kim?\" Ask, \"Who could help Kim, and who else if that person does not?\" The plan for the grown-up: {plan}. End with, \"Whatever happens online, you can come to me. It is not your fault, and I will not be angry that you told me.\"",
+   "values": {
+    "no more answers; the chat is kept; the grown-up looks at it, reports the person and then blocks them; in the US report.cybertip.org or 1-800-843-5678, day and night, and 911 if there is danger now": "give no more answers; the chat is kept; the grown-up looks at it, reports the person and then blocks them; in the US use report.cybertip.org or 1-800-843-5678, day and night, and call 911 if there is danger now",
+    "do not answer in kind; keep pictures of it, but never copy a private picture; the grown-up speaks with the school or the other families and reports it to the site; stay near Kim, and do something nice together": "do not answer in kind; keep pictures of it, but never copy a private picture; the grown-up speaks with the school or the other families and reports it to the site; stay near Kim, and do something nice together",
+    "send nothing, and nothing more if one was sent; no more answers; keep account and messages; nobody copies the picture or sends it on; the grown-up reports the person to the site, then blocks them; report: in the US report.cybertip.org or 1-800-843-5678; free help to take pictures down without uploading them: takeitdown.ncmec.org; 911 if there is danger now": "send nothing, and nothing more if one was sent; give no more answers; keep the account and the messages; nobody copies the picture or sends it on; the grown-up reports the person to the site, then blocks them, and reports it, in the US at report.cybertip.org or 1-800-843-5678; free help to take pictures down without uploading them is at takeitdown.ncmec.org; call 911 if there is danger now",
+    "pay nothing, send nothing more, no more answers; keep account and messages; do not leave Kim alone with it; the grown-up reports the person to the site, then blocks them; in the US report.cybertip.org or 1-800-843-5678, and 911 if there is danger now; free help to take pictures down without uploading them: takeitdown.ncmec.org": "pay nothing, send nothing more and give no more answers; keep the account and the messages; do not leave Kim alone with it; the grown-up reports the person to the site, then blocks them; in the US use report.cybertip.org or 1-800-843-5678, and call 911 if there is danger now; free help to take pictures down without uploading them is at takeitdown.ncmec.org"
+   },
+   "watch": [
+    {
+     "see": "Asks whether Kim will lose the device.",
+     "means": "That is the most common reason to stay silent.",
+     "next": "Say, \"Telling is never punished here.\" Keep to that."
+    },
+    {
+     "see": "Knows a second person to tell.",
+     "means": "Your child has a second door.",
+     "next": "Ask, \"How would Kim begin?\""
+    },
+    {
+     "see": "Says, \"Just block them.\"",
+     "means": "That is a good part of the plan.",
+     "next": "Say, \"First keep the messages, then a grown-up reports them and blocks them.\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "Says they want to die, or want to hurt themselves.",
+     "means": "Some young children do say this. It does not always mean what an adult would mean. Always take it seriously, also when it seems a joke.",
+     "next": "If your child has hurt themselves or is in danger now, call 911 or go to the emergency room now. If your child may have swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if your child is hard to wake, has a seizure or struggles to breathe. Then stay calm and keep your child with you. Do not leave your child alone. Say, \"I am glad you told me. I will help you.\" Ask once, calmly, in plain words: \"What do you mean? What made you feel like that?\" Do not say, \"You do not mean that.\" In the US, call or text 988, day or night, for advice as a parent or carer. Call your child's doctor today. With your child beside you, or with another grown-up's help, put out of reach all medicines, cleaning products, sharp things, cords, ropes and belts. Guns: keep them out of the home if possible. If not, keep them unloaded and locked, with the bullets locked apart."
+    }
+   ],
+   "safety": "Use made-up cases, and do not press for a story. If it has really happened to your child, stop the game, stay calm, thank them for telling, with no blame, and do the plan now."
+  }
+ },
+ "words": {
+  "not surely": "no, nobody can be sure of that",
+  "the rest of her day": "all the rest of her day"
+ }
+}

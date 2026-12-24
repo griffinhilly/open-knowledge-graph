@@ -1,0 +1,160 @@
+{
+ "title": "Textures and touch",
+ "intro": "Your child is learning words and ideas for how a surface feels, such as smooth, rough, bumpy, soft or squishy. Eyes can guess a texture, yet a picture can look furry and feel flat. A crayon rubbing shows the raised parts underneath, and textures can be chosen for a picture as colors are.",
+ "errors": {},
+ "tasks": {
+  "fingers-only": {
+   "title": "Fingers only",
+   "materials": "You need three pieces: {yes}; {no1}; and {no2}. Make each about half as big as your hand, all much the same shape. You also need a pillowcase or cloth bag.",
+   "setup": "Let your child feel and see all three first. Then put them in the bag.",
+   "say": "\"Put your hand in. No looking.\" Then: \"Find the {word} one.\" Ask, \"How did you know?\" The answer is {yes}. With three things, one right pick can be luck, so play a few rounds.",
+   "watch": [
+    {
+     "see": "Feels all of them, then pulls out the right one.",
+     "means": "Your child is comparing by touch.",
+     "next": "Your child hides three things for you."
+    },
+    {
+     "see": "Pulls out the first thing touched.",
+     "means": "Your child may have taken it as grab one.",
+     "next": "Say, \"Feel all three before you choose.\""
+    },
+    {
+     "see": "Pulls out another one.",
+     "means": "The word may be new.",
+     "next": "Press and rub both together: \"This one is {word}. This one is not.\""
+    },
+    {
+     "see": "Does not want to reach in.",
+     "means": "Not seeing can be unpleasant.",
+     "next": "Lay them under a thin cloth, or play with eyes open."
+    }
+   ],
+   "safety": "Use a cloth bag only, no plastic bags. No biting bits off the sponge or pad. A scrubbing pad must be plastic, not steel wool, and is not for skin or face. Never push a child to touch."
+  },
+  "how-is-this-one-different": {
+   "title": "How is it different",
+   "materials": "You need {a} and {b}.",
+   "setup": "Feel one with each hand, or one after the other.",
+   "say": "\"How does this one feel? And this one?\" Then: \"What is different?\" Words that may fit: {words}. Your child may make up words.",
+   "watch": [
+    {
+     "see": "Uses a feel word for each.",
+     "means": "Your child has words for touch.",
+     "next": "Ask, \"What else feels like that?\""
+    },
+    {
+     "see": "Says nice or yucky.",
+     "means": "Your child is telling about liking rather than texture.",
+     "next": "Say, \"You think so. And is it bumpy or smooth?\""
+    },
+    {
+     "see": "Names the things, or their color.",
+     "means": "The question may be new.",
+     "next": "You both close your eyes and ask again."
+    },
+    {
+     "see": "Says hard or cold.",
+     "means": "True, and also found by touch.",
+     "next": "Say, \"Slide a finger along it. Bumpy or smooth?\""
+    }
+   ],
+   "safety": "Outdoors, use only plants you know are safe, fallen leaves too, and a trunk with no climbing plant on it. Wash hands after. With rough bark, use gentle hands and watch for splinters. Small stones are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "rough, bumpy, cracked; smooth, thin, waxy": "rough, bumpy or cracked for one, and smooth, thin or waxy for the other",
+    "soft, fluffy; smooth, hard": "soft or fluffy for one, and smooth or hard for the other",
+    "squishy, full of holes; hard, smooth or gritty": "squishy or full of holes for one, and hard, smooth or gritty for the other",
+    "bumpy, with ridges; smooth, slippery": "bumpy or with ridges for one, and smooth or slippery for the other"
+   }
+  },
+  "who-made-this-rubbing": {
+   "title": "Who made this rubbing",
+   "materials": "You need four flat things: a fresh leaf, a torn piece of box with the wavy inside showing, a woven place mat or basket lid, and a clean shoe with a patterned sole. You also need thin white paper and a dark crayon with the wrapper off.",
+   "setup": "Try one yourself first. While your child looks away, lay the paper over {made} and rub with the side of the crayon. Tape the paper down. On the shoe, press it flat. Move all four things around, then put them in a row.",
+   "say": "\"Which one is this a picture of?\" Then: \"Feel them to find out.\" Ask, \"How do you know?\" The answer is {made}. The clue is {clue}. Then your child makes the next one for you.",
+   "watch": [
+    {
+     "see": "Feels the things and points to matching marks.",
+     "means": "Your child is linking bumps under the paper to marks on top.",
+     "next": "Use only a small corner of a rubbing."
+    },
+    {
+     "see": "Goes by looks only and gets it.",
+     "means": "Eyes can do it too.",
+     "next": "Now feel the bumps that made the lines."
+    },
+    {
+     "see": "Picks another one.",
+     "means": "The link may be new.",
+     "next": "Rub it again while your child watches."
+    },
+    {
+     "see": "The rubbing is a blur.",
+     "means": "The paper slid, or the crayon was on its tip.",
+     "next": "Tape it down and lay the crayon on its side."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Use a leaf only from a plant you know is safe. Wash hands after.",
+   "values": {
+    "the leaf, veins up": "the leaf with its veins up"
+   }
+  },
+  "looks-like-feels-like": {
+   "title": "Looks and feels",
+   "materials": "You need a picture of {pic}, in a book with plain flat pages or on a packet.",
+   "setup": "Look at it together before anyone touches it.",
+   "say": "\"If this were real, how would it feel?\" Any word that suits the real thing is right. Then: \"Now touch the page. How does it feel?\" For you: the picture of {pic} looks {looks}, and the page is flat and smooth. Ask, \"What makes it look {looks}?\"",
+   "watch": [
+    {
+     "see": "Tells the two apart.",
+     "means": "Your child knows that eyes can guess a feel that fingers do not find.",
+     "next": "Look for the lines or shadows that do it."
+    },
+    {
+     "see": "Says the page feels {looks}.",
+     "means": "Your child may be telling about the real thing, or pretending.",
+     "next": "Touch something with a strong feel, such as a towel, then the page."
+    },
+    {
+     "see": "Only says what is in the picture.",
+     "means": "The question is an odd one.",
+     "next": "Ask with a real thing first, then the picture."
+    },
+    {
+     "see": "Strokes the picture and plays with it.",
+     "means": "Your child is imagining it.",
+     "next": "Play along."
+    }
+   ]
+  },
+  "a-picture-for-fingers": {
+   "title": "A picture for fingers",
+   "materials": "You need {stuff}, plus cardboard and washable glue.",
+   "setup": "Let your child feel everything first, and leave out what they do not like.",
+   "say": "\"Let's make a picture for fingers, not eyes.\" Your child chooses what goes where. Glue needs hours to dry. The next day, close your own eyes, feel it and tell your child what you notice.",
+   "watch": [
+    {
+     "see": "Chooses by feel.",
+     "means": "Textures are a choice, like colors.",
+     "next": "Ask, \"What goes next to this bit?\""
+    },
+    {
+     "see": "Chooses by color or shape.",
+     "means": "A good way too.",
+     "next": "Feel it together at the end."
+    },
+    {
+     "see": "Is most interested in the glue.",
+     "means": "Glue has a texture as well.",
+     "next": "Let it be a glue picture."
+    },
+    {
+     "see": "Wants you to guess what it is.",
+     "means": "It has become a game.",
+     "next": "Guess slowly, by touch."
+    }
+   ],
+   "safety": "Small bits are a choking risk for a child under 3 or one who mouths things. Use washable, child-safe glue, which is not for eating. You do any cutting. Fold in the sharp edges of foil. Keep sand and glue away from eyes, and wash hands after. Use leaves and grass only from plants you know, fallen and dead ones too. Poison ivy and its relatives can give a rash even when dead. Use clean play sand."
+  }
+ }
+}

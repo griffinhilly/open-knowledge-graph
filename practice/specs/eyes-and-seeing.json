@@ -1,0 +1,392 @@
+{
+ "topic": "eyes-and-seeing",
+ "understand": {
+  "light": "we see when light comes into the eye | with no light at all, nobody sees",
+  "parts": "colored ring = iris | black middle = pupil, an opening that lets light in | lids and lashes help keep dust out",
+  "size": "the pupil gets smaller in bright light and bigger in dim light, by itself",
+  "brain": "the eyes send messages to the brain, and the brain works out what it is",
+  "care": "never look at the sun | no rubbing when something is in the eye: tell a grown-up",
+  "people": "some people see little or not at all and find out by touch, sound, a cane or a guide dog | glasses make things clearer"
+ },
+ "can": {
+  "parts": {
+   "claim": "recognize",
+   "does": "finds parts of the eye in a mirror and says or shows what one does"
+  },
+  "light": {
+   "claim": "explain",
+   "does": "says that a thing in a dark box needs light to be seen"
+  },
+  "pupil": {
+   "claim": "explain",
+   "does": "sees the pupil change when the light changes"
+  },
+  "view": {
+   "claim": "transfer",
+   "does": "works out what somebody else can see from where they are"
+  },
+  "look": {
+   "claim": "produce",
+   "does": "finds a thing by looking, from how it looks"
+  },
+  "care": {
+   "claim": "transfer",
+   "does": "tells a toy how to look after its eyes"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "eyes-in-the-mirror",
+   "can": "parts",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "part": "the colored ring",
+      "job": "it makes the black middle bigger or smaller",
+      "test": "look at two people: is the color the same?"
+     },
+     {
+      "part": "the black middle",
+      "job": "it is an opening that lets light in",
+      "test": "cover closed eyes with your hands for a slow count of twenty, then uncover and look at once: does it stay the same size?"
+     },
+     {
+      "part": "the eyelid",
+      "job": "it covers the eye, keeps it wet, and keeps out dust and too much light",
+      "test": "shut both eyes: what can you see now?"
+     },
+     {
+      "part": "the eyelashes",
+      "job": "they help keep dust out",
+      "test": "blink slowly: which way do they go?"
+     }
+    ]
+   },
+   "materials": "a mirror that stands or hangs safely",
+   "setup": "sit side by side near a window, sun not in your eyes | in very dark brown eyes the black middle is hard to see: come closer to the light",
+   "ask": "say: show me {part} on your own eye, pointing in the mirror, not touching | ask: what do you think it does? | answer: {job} | try: {test}",
+   "watch": [
+    {
+     "see": "points to that part",
+     "means": "may know this part",
+     "next": "ask for one more part, in another person's eye"
+    },
+    {
+     "see": "points to the whole eye",
+     "means": "the parts may have no names yet",
+     "next": "say the name while you point to it in the mirror"
+    },
+    {
+     "see": "reaches to touch an eye",
+     "means": "it is so close",
+     "next": "say: eyes are for looking; point in the glass"
+    },
+    {
+     "see": "pulls faces",
+     "means": "what mirrors are for",
+     "next": "pull faces too; then: what do your lids do when you laugh?"
+    }
+   ],
+   "safety": "no fingers or things near eyes | mirror: no loose glass, adult holds a small one | do not look at the sun, in the mirror either"
+  },
+  {
+   "id": "dark-box",
+   "can": "light",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "toy": [
+      "a bright toy",
+      "a spoon",
+      "a sock"
+     ],
+     "light": [
+      "lift the lid a little",
+      "shine a small flashlight in through a second hole"
+     ]
+    }
+   },
+   "materials": "a box with a lid that shuts tight | {toy} | tape | a small flashlight, if you use one",
+   "setup": "adult cuts a peephole as big as a coin in one end, and a second hole in the lid if you use a flashlight; cover that one | put {toy} inside, lid shut, out of sight of child | look first yourself: tape over gaps until it is black inside",
+   "ask": "say: look in with one eye. what do you see? | then: something is in there. what do we need so we can see it? | then {light} | ask: what changed? | answer: light came in; without light nobody can see it, not even with very good eyes",
+   "watch": [
+    {
+     "see": "says it is black, dark, or I see nothing",
+     "means": "right: no light gets in",
+     "next": "say: yes; something is in there all the same; what do we need?"
+    },
+    {
+     "see": "says we need light, or to open it",
+     "means": "may know that seeing needs light",
+     "next": "ask: where does our light come from at night?"
+    },
+    {
+     "see": "still says the box is empty, after you said something is in there",
+     "means": "what is not seen seems not to be there",
+     "next": "let light in, shut it again: did it go away?"
+    },
+    {
+     "see": "says my eyes will get used to it",
+     "means": "works in a dim room, where there is still some light",
+     "next": "wait a minute together, then look again"
+    },
+    {
+     "see": "wants to put a hand in",
+     "means": "another good way to find out",
+     "next": "let them: feeling works in the dark"
+    }
+   ],
+   "safety": "adult does the cutting | flashlight never into eyes | smooth the edge of the peephole | the box stays on the table, never over a head | flashlight: battery cover screwed shut; button battery swallowed, or in an ear or nose: emergency room at once, do not wait for signs, hotline 1-800-498-8666"
+  },
+  {
+   "id": "the-black-middle",
+   "can": "pupil",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "whose": [
+      "in a mirror",
+      "in each other's eyes, face to face"
+     ]
+    },
+    "rows": [
+     {
+      "way": "dim the room for a minute, then switch on an ordinary lamp",
+      "change": "when the light comes on"
+     },
+     {
+      "way": "the one being looked at covers closed eyes with both hands while you count slowly to twenty, then uncovers and opens them",
+      "change": "when the hands come away"
+     }
+    ]
+   },
+   "materials": "a mirror, if you use one | a room with good light",
+   "setup": "look {whose} | find the black middle of the eye first | {way}",
+   "ask": "ask: watch the black middle {change}. what does it do? | do it three times | then: why might it do that? | answer: it gets smaller when more light comes, bigger when there is less; it does this by itself | it is quick, so look at once",
+   "watch": [
+    {
+     "see": "says it got smaller, or shows it with fingers",
+     "means": "has seen the change",
+     "next": "ask: what will it do if we make it darker?"
+    },
+    {
+     "see": "sees no change",
+     "means": "it is quick, and hard to see in dark brown eyes",
+     "next": "stand nearer the window, look at a lighter eye, or a short video you take"
+    },
+    {
+     "see": "says the color changed",
+     "means": "the ring looks wider when the middle shrinks",
+     "next": "look at the black part only"
+    },
+    {
+     "see": "blinks a lot or turns away",
+     "means": "the light may be too strong",
+     "next": "stop, or use a softer lamp"
+    }
+   ],
+   "safety": "never shine a light into eyes | never use the sun | dim, not dark, so nobody falls"
+  },
+  {
+   "id": "what-can-bear-see",
+   "can": "view",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "toy": [
+      "a toy bear",
+      "a doll"
+     ]
+    },
+    "rows": [
+     {
+      "start": "the toy sits with its back to the cup",
+      "fix": "turn the toy round, or move the cup in front of it",
+      "slip": "child can see it",
+      "need": "a cup"
+     },
+     {
+      "start": "a big cushion stands between the toy and the cup",
+      "fix": "take the cushion away, or lift the toy above it",
+      "slip": "child can see it",
+      "need": "a cup and a big cushion"
+     },
+     {
+      "start": "the cup is inside a closed box in front of the toy",
+      "fix": "open the box and tip it toward the toy",
+      "slip": "child knows it is in there",
+      "need": "a cup and a box with a lid"
+     }
+    ]
+   },
+   "materials": "{toy} | {need}",
+   "setup": "child sits beside you, where child can see the cup being placed | {start}",
+   "ask": "say: we play that {toy} can really see | ask: what can {toy} see from there? what about the cup? how do you know? | then: make it so {toy} can see the cup | ways that work: {fix}",
+   "watch": [
+    {
+     "see": "works out what the toy sees, and changes it",
+     "means": "may know that others see from their own place",
+     "next": "sit across from child: what can I see that you cannot?"
+    },
+    {
+     "see": "says the toy sees it, because {slip}",
+     "means": "what they see or know themselves is strong",
+     "next": "put your heads down beside the toy and look from there"
+    },
+    {
+     "see": "says the toy cannot see at all, it is a toy",
+     "means": "quite right",
+     "next": "play it with you instead of the toy"
+    },
+    {
+     "see": "covers the toy's eyes or own eyes to hide",
+     "means": "many young children feel hidden when their eyes are covered",
+     "next": "ask: I can see your feet; what would hide all of you?"
+    }
+   ],
+   "safety": "box: big enough to open easily, never over a head"
+  },
+  {
+   "id": "i-see-something",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "clue": [
+      "round",
+      "long and thin",
+      "shiny",
+      "with stripes, spots or a pattern",
+      "with legs, alive or not"
+     ],
+     "place": [
+      "in this room",
+      "from the window",
+      "at the table"
+     ],
+     "turn": [
+      "you choose first",
+      "your child chooses first"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "{place} | {turn} | look first yourself: is there something {clue}? if not, take another clue",
+   "ask": "say: I see something {clue} | the other looks and points, with up to five guesses, more clues if needed | anything that fits the clue is a right guess, even if it is not the one you meant",
+   "watch": [
+    {
+     "see": "looks round and points to things that fit",
+     "means": "may be searching with the clue in mind",
+     "next": "give two clues at once"
+    },
+    {
+     "see": "points to things that do not fit",
+     "means": "may be guessing, or the word is new",
+     "next": "name three things that fit it, then play again"
+    },
+    {
+     "see": "tells you the answer at once when it is their turn",
+     "means": "keeping a secret is hard",
+     "next": "let them, and guess in great surprise"
+    },
+    {
+     "see": "comes very close to see, screws up the eyes, or misses things far off",
+     "means": "may be play | this game is not an eye test",
+     "next": "ask a doctor about an eye check if you see it at other times too"
+    }
+   ],
+   "safety": "window: closed or guarded, no climbing | never look at the sun, even with sunglasses | a child who sees little: play it with things to touch"
+  },
+  {
+   "id": "bears-eyes",
+   "can": "care",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "a toy bear",
+      "a sock puppet"
+     ]
+    },
+    "rows": [
+     {
+      "what": "sand has blown into its eye, and it wants to rub",
+      "help": "no rubbing; tell a grown-up, who rinses the eye with clean water"
+     },
+     {
+      "what": "it wants to stare at the sun to see how bright it is",
+      "help": "never look at the sun; look at the ground, wear a hat, find shade"
+     },
+     {
+      "what": "it is running about with a stick in its hand",
+      "help": "put the stick down, or stand still with it pointing to the ground"
+     },
+     {
+      "what": "it has looked at a screen for a long time and its eyes feel tired",
+      "help": "stop, blink, and look at something far away, or go out to play"
+     }
+    ]
+   },
+   "materials": "{who}",
+   "setup": "act out: {who} is there, and {what}",
+   "ask": "ask: what would you tell {who}? why? | then {who} does as child says | answer: {help}",
+   "watch": [
+    {
+     "see": "tells a safer way, with or without a reason",
+     "means": "may know this rule",
+     "next": "ask: what else keeps eyes safe?"
+    },
+    {
+     "see": "says stop, and nothing more",
+     "means": "has seen that it is wrong",
+     "next": "ask: what could {who} do instead?"
+    },
+    {
+     "see": "wants to do what {who} does",
+     "means": "it looks like fun",
+     "next": "let {who} show the better way, and child joins in"
+    },
+    {
+     "see": "sees nothing wrong",
+     "means": "may not have met this yet",
+     "next": "say it in one sentence, then play it once more"
+    }
+   ],
+   "safety": "pretend only: no real sand, no stick near faces | a thing stuck in an eye, or pain that stays after rinsing: get medical help"
+  }
+ ],
+ "left_out": {
+  "colors as the clue": "some children see red and green alike | colors have their own topic",
+  "who has good eyes": "only a trained person can test eyes",
+  "name the parts on screen": "would test words only",
+  "how the picture turns over inside the eye": "later",
+  "closing one eye, judging distance": "later, and hard for young children to do"
+ }
+}

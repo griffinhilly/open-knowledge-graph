@@ -1,0 +1,183 @@
+{
+ "title": "The seasons",
+ "intro": "A season is a part of the year with its own usual weather and signs, and seasons come round in the same order. Many places have winter, spring, summer and fall (autumn), many warm places have a rainy and a dry season, and what you see depends on where you live.",
+ "errors": {},
+ "tasks": {
+  "signs-out-there": {
+   "title": "Signs of the season",
+   "materials": "Nothing to gather.",
+   "setup": "{place}, first find one thing yourself that belongs to this time of year where you live. Use the season names people use there. Rainy season and dry season are as good as winter and summer. For light or dark, go at breakfast or supper time. With a child who sees little, go outdoors and start with the air on the face, smells, sounds and what is underfoot.",
+   "say": "\"It is ___ now. What can you find that shows it?\" Fill in the name of the season. Start with {look}, and take turns.",
+   "watch": [
+    {
+     "see": "Finds something that fits this time of year here.",
+     "means": "Your child may link the season with its signs.",
+     "next": "Ask, \"Was it like this at your last birthday?\""
+    },
+    {
+     "see": "Tells today's weather only.",
+     "means": "Weather is part of it.",
+     "next": "Ask, \"Is it often like this now, or only today?\""
+    },
+    {
+     "see": "Names a sign from books, such as snow, that is not here.",
+     "means": "Your child knows the picture-book season.",
+     "next": "Say, \"In some places, yes. What do we have here?\""
+    },
+    {
+     "see": "Finds nothing.",
+     "means": "Some signs are small, or change little where you live.",
+     "next": "Show one you found, then swap turns."
+    }
+   ],
+   "safety": "Hold hands near streets. At a window, keep it closed or guarded, with no climbing. Never look at the sun, even with sunglasses. If there is thunder, stay indoors, away from windows and doors, until 30 minutes after the last thunder."
+  },
+  "other-time-of-year": {
+   "title": "Another time of year",
+   "materials": "To start you off, use {help}.",
+   "setup": "Sit together and begin with {help}. Choose a time of year that is different from now, and that happens where you live or have lived.",
+   "say": "\"Think of {when}. What do we do then that we do not do now? What does it look like outside?\" Ideas for you: {think}. Many answers are right.",
+   "watch": [
+    {
+     "see": "Tells something that fits that time.",
+     "means": "Your child may remember the year as having different parts.",
+     "next": "Ask, \"Will that time come again?\""
+    },
+    {
+     "see": "Tells about a birthday, a trip or a party.",
+     "means": "People remember seasons by what happened.",
+     "next": "Ask, \"Was it hot or cold, wet or dry, that day?\""
+    },
+    {
+     "see": "Tells about now.",
+     "means": "Last year is far away for a young child.",
+     "next": "Go back to {help}, and tell one thing you remember."
+    },
+    {
+     "see": "Says nothing.",
+     "means": "Your child may have no memory of it yet.",
+     "next": "Tell it as a story, and ask again when that time comes."
+    }
+   ],
+   "safety": "Photos of people or homes that are missed can bring sadness. Stop or choose another."
+  },
+  "one-spot-all-year": {
+   "title": "One spot all year",
+   "materials": "What you need for {keep}.",
+   "setup": "Choose {spot}. Save {keep} of how it looks today. Mark a day on the calendar, and come back when the season has changed. With four seasons that is about three months later. With a rainy and a dry season, wait until the other one is well under way.",
+   "say": "Today ask, \"What do you think it will look like then? Why?\" When you come back ask, \"What is different? What is the same?\" Some trees keep their leaves all year, and in some places little changes, so \"the same\" is a true answer too.",
+   "watch": [
+    {
+     "see": "Guesses a change that belongs to the season.",
+     "means": "Your child may expect the year to change things.",
+     "next": "Ask, \"And after that, what will it do next?\""
+    },
+    {
+     "see": "Guesses it will be bigger.",
+     "means": "Plants do grow, so that is good thinking.",
+     "next": "Ask, \"Will the leaves be the same?\""
+    },
+    {
+     "see": "Says it will stay the same.",
+     "means": "That may be right for this spot.",
+     "next": "Keep the record and see."
+    },
+    {
+     "see": "Has forgotten the first look.",
+     "means": "That is a very long time.",
+     "next": "Look at {keep} first, then at the spot."
+    }
+   ],
+   "safety": "Hold hands near streets. At a window, keep it closed or guarded, with no climbing. Wash hands after soil and plants. No tasting."
+  },
+  "season-ring": {
+   "title": "The season ring",
+   "materials": "Four sheets of paper, crayons and {toy}. If your place has a rainy and a dry season, use two sheets and those names. Start from the season you are in now, and the other one is always the answer, so naming it shows little. Ask what it is like outside then.",
+   "setup": "Together, draw one sign of each season as it is where you live. Lay the sheets in a ring: winter, spring, summer, fall. Put a paper arrow in the middle for the way round. Move {toy} once round, saying the names. Then turn over every sheet but {now}, and put {toy} there.",
+   "say": "\"It is {now}. What comes next? Turn it over and see.\" Then ask, \"And after that?\" For you: {next} comes next, then {after}. Go on past the start, because the ring never ends.",
+   "watch": [
+    {
+     "see": "Says {next}.",
+     "means": "Your child may know this step of the ring. One right answer can be luck.",
+     "next": "Start from another season."
+    },
+    {
+     "see": "Says the names from the beginning to get there.",
+     "means": "That is a good way to find it.",
+     "next": "Let your child do it, then ask, \"And before {now}?\""
+    },
+    {
+     "see": "Names a season, but not the next one.",
+     "means": "The names may be known and the order still new, or your child went round the other way.",
+     "next": "Leave the sheets face up and move {toy} round together along the arrow."
+    },
+    {
+     "see": "Says a holiday or a month.",
+     "means": "Holidays mark the year for children.",
+     "next": "Ask, \"What is it like outside then?\" Find its sheet."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "bear-is-fooled": {
+   "title": "One odd day",
+   "materials": "You need {who}.",
+   "setup": "Use a season your child knows. Tell this story: it is {season}, and there is {day}.",
+   "say": "Speak for {who}: \"{shout}!\" Then ask, \"What would you tell {who}? How could we find out?\" For you: {truth}. Wait and look at more days.",
+   "watch": [
+    {
+     "see": "Says it is only one day, or says to wait.",
+     "means": "Your child may see a season as many days.",
+     "next": "Have {who} ask, \"How many days should I wait?\""
+    },
+    {
+     "see": "Agrees with {who}.",
+     "means": "One day feels like everything.",
+     "next": "Say, \"Look again tomorrow, and the day after. Which kind of day comes most?\""
+    },
+    {
+     "see": "Says no, with no reason.",
+     "means": "The knowing may come before the words.",
+     "next": "Ask, \"What else would you see if it were true?\""
+    },
+    {
+     "see": "Laughs and joins the shouting.",
+     "means": "It is a good joke.",
+     "next": "Let {who} be wrong again tomorrow about something else."
+    }
+   ],
+   "values": {
+    "a toy bear": "your toy bear",
+    "a sock puppet": "your sock puppet"
+   }
+  },
+  "call-far-away": {
+   "title": "A call far away",
+   "materials": "Two toys, and {phone} to be the phone.",
+   "setup": "One toy sits with your child and one with you, far apart. Tell your child it is one and the same day for both. Where your toy lives, it is {here}. Where your child's toy lives, it is {there}.",
+   "say": "Play the call: \"Hello. What is it like outside? What have you got on? What will you do today?\" Then ask, \"How can it be different on the same day?\" For you: {why}. There is no need to explain more.",
+   "watch": [
+    {
+     "see": "Gives an answer that fits their toy's season.",
+     "means": "Your child may accept that places differ on the same day.",
+     "next": "Swap places and call again."
+    },
+    {
+     "see": "Gives the same weather as your toy.",
+     "means": "It is natural to think it is like here everywhere.",
+     "next": "Say, \"Look out of your window over there. It is {there}.\""
+    },
+    {
+     "see": "Talks about other things on the phone.",
+     "means": "Your child is enjoying the call.",
+     "next": "Ask once, \"Do you need a coat over there?\""
+    },
+    {
+     "see": "Asks why.",
+     "means": "That is a big question.",
+     "next": "Say, \"Earth is big and leans, so its two halves get summer at different times. Near the middle most places stay warm.\""
+    }
+   ]
+  }
+ }
+}

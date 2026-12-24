@@ -1,0 +1,436 @@
+{
+ "topic": "family-feelings-and-dynamics",
+ "understand": {
+  "kinds": "families come in many shapes, and people can belong to more than one home",
+  "mixed": "you can love somebody and be cross with them, miss them and be glad of a rest; feelings in a family can be mixed, and some days there is little love to feel",
+  "bumps": "people who live together disagree; what helps is to say it, take a break, look for a plan both can live with",
+  "limit": "hitting, kicking, throwing things at people, threats, or making somebody afraid day after day is not a quarrel",
+  "fault": "what grown-ups do to each other or to a child is never the child's fault, and it is not a child's job to stop it, to keep the peace or to comfort the grown-ups",
+  "tell": "if somebody at home hurts or scares you: get away from it, tell a grown-up you trust, also outside the family; 911 if there is danger now; tell again if nobody listens",
+  "private": "nobody has to tell about their own family for practice"
+ },
+ "can": {
+  "both": {
+   "claim": "transfer",
+   "does": "finds a plan that two people in a story can live with"
+  },
+  "kinds": {
+   "claim": "produce",
+   "does": "makes up a family and shows how the people belong together"
+  },
+  "mixed": {
+   "claim": "explain",
+   "does": "finds two feelings in one story"
+  },
+  "say": {
+   "claim": "produce",
+   "does": "says a small annoyance without an insult"
+  },
+  "big": {
+   "claim": "explain",
+   "does": "hears and says when a grown-up outside is needed"
+  }
+ },
+ "errors": {
+  "gives-one-side-everything": {
+   "looks": "picks a plan in which one gets all and the other nothing",
+   "suggests": "may take the side of the one it knows best",
+   "next": "ask: what does the other one get?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "a-plan-both-can-live-with",
+   "can": "both",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "plan",
+    "items": [
+     {
+      "id": "drums",
+      "show": "Dad has worked all night and sleeps until three. Mia wants to play the drums.",
+      "a": "Drums at four, when Dad is up",
+      "no": {
+       "Drums now, he can sleep tonight": "gives-one-side-everything",
+       "No drums any more": "gives-one-side-everything"
+      }
+     },
+     {
+      "id": "door",
+      "show": "Ida wants the door shut while she gets dressed. Little Tom wants to be with her.",
+      "a": "Door shut first, then a game",
+      "no": {
+       "Tom may come in whenever he likes": "gives-one-side-everything",
+       "Tom may not play with her any more": "gives-one-side-everything"
+      }
+     },
+     {
+      "id": "call",
+      "show": "Grandma likes letters. Raj likes talking on the phone.",
+      "a": "A letter now, a call on Sunday",
+      "no": {
+       "Only calls, letters take too long": "gives-one-side-everything",
+       "Only letters, no calls": "gives-one-side-everything"
+      }
+     },
+     {
+      "id": "alone",
+      "show": "After school Leo needs quiet. His sister wants to tell him everything.",
+      "a": "Half an hour alone, then he listens",
+      "no": {
+       "She tells it through the door": "gives-one-side-everything",
+       "He never has to listen": "gives-one-side-everything"
+      }
+     },
+     {
+      "id": "homes",
+      "show": "Nora lives in two homes. She wants her bear at both. Dad does not want to drive back for it.",
+      "a": "The bear has a place in her bag",
+      "no": {
+       "The bear stays at one home": "gives-one-side-everything",
+       "Dad drives back each time": "gives-one-side-everything"
+      }
+     },
+     {
+      "id": "six",
+      "show": "Omar's foster family eats at six. He is not hungry until seven and likes to sit with them.",
+      "a": "He joins at six, eats more later",
+      "no": {
+       "All must wait until seven": "gives-one-side-everything",
+       "He sits alone in his room while they eat": "gives-one-side-everything"
+      }
+     },
+     {
+      "id": "lamp",
+      "show": "Eva and her stepsister Kim share a room. Eva wants it dark. Kim wants to read.",
+      "a": "A small lamp on Kim's side",
+      "no": {
+       "The big lamp stays on until midnight": "gives-one-side-everything",
+       "Kim has to stop reading in the evening": "gives-one-side-everything"
+      }
+     },
+     {
+      "id": "tv",
+      "show": "Grandpa hears badly. Loud TV gives Finn a headache.",
+      "a": "Headphones for Grandpa",
+      "no": {
+       "As loud as it will go, he is older": "gives-one-side-everything",
+       "No sound at all, he can look at the pictures": "gives-one-side-everything"
+      }
+     },
+     {
+      "id": "cook",
+      "show": "Ben wants to help with supper. His aunt is in a hurry.",
+      "a": "Ben washes the salad today",
+      "no": {
+       "Ben does all of it, and she waits": "gives-one-side-everything",
+       "Ben stays out of the kitchen from now on": "gives-one-side-everything"
+      }
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "a-made-up-family",
+   "can": "kinds",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "start": "a grandmother, two cousins and a dog in a small flat",
+      "ask": "who helps whom with what?"
+     },
+     {
+      "start": "a girl who lives one week with her mother and one week with her father and his husband",
+      "ask": "what does she need in both homes?"
+     },
+     {
+      "start": "a boy who has just come to foster parents, and an older foster brother",
+      "ask": "what could the first evening be like? what might he like to be asked?"
+     },
+     {
+      "start": "a father and his son; an aunt calls each evening from another country",
+      "ask": "how can somebody belong who is far away?"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "together make up a family, not your own: {start}",
+   "ask": "draw the people and draw lines between them | on each line write one thing they do for each other | ask: who lives where? who decides about bedtime? what do they do when two of them are cross? | then: {ask} | say: a family is not about how many or who; people are not all alike in it either",
+   "watch": [
+    {
+     "see": "gives everybody a place and a job",
+     "means": "may see that belonging has many forms",
+     "next": "ask: what would a new neighbor get wrong about them?"
+    },
+    {
+     "see": "says: that is not a real family",
+     "means": "knows other kinds",
+     "next": "say: many people live like that; ask: what do they do that a family does?"
+    },
+    {
+     "see": "draws own family",
+     "means": "wants to, or it has slipped in",
+     "next": "fine; ask no more questions than your child wants to answer"
+    },
+    {
+     "see": "makes everybody happy all the time, or everybody angry",
+     "means": "tries out something",
+     "next": "ask: and how is it on a rainy Sunday? no guessing about what it means"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no questions about who is missing in your child's own life"
+  },
+  {
+   "id": "two-feelings-one-person",
+   "can": "mixed",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Sam",
+      "story": "There is a new baby. Sam likes the tiny fingers. Nobody has time to read to Sam any more.",
+      "could": "fond of the baby and left out"
+     },
+     {
+      "who": "Zoe",
+      "story": "Zoe's big brother moves out. Zoe gets the room. Nobody plays cards with her at night now.",
+      "could": "pleased about the room and lonely"
+     },
+     {
+      "who": "Ali",
+      "story": "Ali's mother is back after two weeks away. She says no to a sleepover on the first evening.",
+      "could": "happy that she is back and cross with her"
+     },
+     {
+      "who": "Jo",
+      "story": "Jo's stepfather cooks Jo's favorite soup, just as Jo's father does.",
+      "could": "glad of the soup and missing the father"
+     }
+    ]
+   },
+   "materials": "two slips of paper, a pencil",
+   "setup": "say: {story}",
+   "ask": "each writes or draws one thing that {who} might feel; make sure they are not the same | lay the slips side by side: can both be true at once? | could be: {could} | ask: what might {who} say, and to whom? | then: does one of them have to win? answer: no, they can both be there",
+   "watch": [
+    {
+     "see": "finds two that do not match and lets both stand",
+     "means": "may know that feelings can be mixed",
+     "next": "ask: which one might be bigger tomorrow?"
+    },
+    {
+     "see": "says {who} must not feel that",
+     "means": "may have been told so",
+     "next": "say: feelings are not wrong; it is what we do that can hurt"
+    },
+    {
+     "see": "says {who} should be glad",
+     "means": "wants a good end",
+     "next": "say: maybe a part of {who} is; what does the other part say?"
+    },
+    {
+     "see": "says it is like that for them too",
+     "means": "trusts you",
+     "next": "listen; thank them; ask whether they would like anything to be different"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "stories only"
+  },
+  {
+   "id": "say-it-small-and-clear",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "trouble": "the sister takes the scooter without asking",
+      "who": "Nia",
+      "other": "the sister",
+      "way": "you took my scooter this morning; I had to walk; please ask me first"
+     },
+     {
+      "trouble": "the uncle tells everybody at the table a funny story about Raj",
+      "who": "Raj",
+      "other": "the uncle",
+      "way": "you told them about my haircut; I felt silly; please do not tell that one again"
+     },
+     {
+      "trouble": "the grandmother calls Ida by her baby name in front of her friends",
+      "who": "Ida",
+      "other": "the grandmother",
+      "way": "you called me Bunny in front of my friends; I did not like it; please say Ida when they are here"
+     },
+     {
+      "trouble": "the father looks at his phone while Tom tells about school",
+      "who": "Tom",
+      "other": "the father",
+      "way": "I was telling you something; I thought that you did not hear me; can you put it away until I am done?"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "a small everyday trouble in a story: {trouble} | you are {other}, your child is {who}",
+   "ask": "your child says it in three short parts: what happened, how it is for me, what I would like | one way: {way} | you answer as a tired but fair person | then swap: you say one to your child | ask: what made it easier to listen?",
+   "watch": [
+    {
+     "see": "says what happened and what would help",
+     "means": "may be able to begin a talk without a fight",
+     "next": "ask: what if {other} says no? what then?"
+    },
+    {
+     "see": "begins with: you always, you never",
+     "means": "that is how it often comes out",
+     "next": "ask: what happened today, just this once?"
+    },
+    {
+     "see": "says it very quietly or not at all",
+     "means": "may find it hard to ask for something",
+     "next": "offer another way: a note, a drawing"
+    },
+    {
+     "see": "says: that does not work at home",
+     "means": "may be so, and may be serious",
+     "next": "ask calmly: what happens when you say something? | listen for fear; if your child is afraid of somebody, turn to the card about what is too big for a child"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "small troubles only | nobody has to talk it over with a person who hurts or scares them: that is for a grown-up who helps"
+  },
+  {
+   "id": "when-it-is-too-big-for-a-child",
+   "can": "big",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Kim",
+      "story": "At Kim's home two grown-ups shouted, and one hit the other. Kim was very scared and went to the neighbor.",
+      "end": "The neighbor said: I am glad that you came, called for help and stayed with Kim"
+     },
+     {
+      "who": "Leo",
+      "story": "When Leo's uncle was angry, he hit Leo. Leo told a teacher. The teacher did not really listen. Leo told the school nurse.",
+      "end": "The nurse said: I believe you, and got help the same day"
+     },
+     {
+      "who": "Ana",
+      "story": "Every evening Ana was afraid of the shouting and of plates being thrown. She told her grandfather on the phone.",
+      "end": "He said: thank you for telling me, came at once and got help for all of them"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "a calm moment with nobody listening who scares your child | you tell this; you do not quiz",
+   "ask": "say in your own words: people at home quarrel; that is a bump | it is something else when somebody is hit, kicked, pushed or threatened, when things are thrown at people, when nobody looks after you, or when you are afraid day after day; it is also too big when somebody touches your private parts, or asks you to touch theirs, or wants a touch kept secret; somebody may help you wash, or a doctor may look, to keep you clean and healthy, and that is never a secret | then tell the story: {story} | {end} | say: that was not {who}'s fault, and it was not {who}'s job to stop it | say: if anything like that ever happens to you: get away from it, do not step in between; tell me, or somebody else you trust; 911 if there is danger now; if nobody listens, tell the next one | say: it can also be me who does something wrong; then too you may tell somebody else | your child need not answer",
+   "watch": [
+    {
+     "see": "listens and goes on with something else",
+     "means": "that is enough",
+     "next": "come back to it some other day in one sentence"
+    },
+    {
+     "see": "asks: and if they say I must not tell?",
+     "means": "an important question",
+     "next": "say: that is a secret you may always tell; if somebody is cross about it, you have still done the right thing; tell the next one"
+    },
+    {
+     "see": "asks who one could tell",
+     "means": "wants to be ready",
+     "next": "name two people outside your home, such as a teacher, a neighbor, a school nurse, a grandparent who lives elsewhere, and one or two at home if there is one; say: a child may also call 911 in danger"
+    },
+    {
+     "see": "is afraid that the family will be broken up",
+     "means": "a common fear",
+     "next": "say: the people who help try to make it safe; the grown-ups have to deal with that, not you"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "says they want to die, or want to hurt themselves",
+     "means": "some young children do say this; it does not always mean what an adult would mean | always taken seriously, also when it seems a joke",
+     "next": "911 or the emergency room now if child has hurt themselves or is in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if child is hard to wake, has a seizure or struggles to breathe | then: stay calm and keep child with you; do not leave child alone | say: I am glad you told me; I will help you | ask once, calmly, in plain words: what do you mean? what made you feel like that? | do not say: you do not mean that | call or text 988 in the US, day or night, for advice as a parent or carer, and call child's doctor today | with child beside you, or with another grown-up's help, put out of reach: all medicines, cleaning products, sharp things, cords, ropes and belts | guns: out of the home if possible; if not, unloaded, locked, bullets locked apart"
+    }
+   ],
+   "safety": "if you yourself are being hurt or threatened at home: do this talk only when it is safe; National Domestic Violence Hotline 1-800-799-7233, day or night, or text START to 88788; the person who hurts you may be able to see your calls and the pages you open: use a phone they cannot see | no plan in which your child has to calm somebody down"
+  }
+ ],
+ "left_out": {
+  "questions about the child's own family": "private; the child may tell, nobody asks",
+  "is this safe or not, on a screen": "only with a grown-up, never as a quiz",
+  "death and separation": "grief-and-loss"
+ },
+ "sources": [
+  "https://1800respect.org.au/violence-and-abuse/children-and-young-people/children-and-violence/support",
+  "practice/research/language-story-feelings.md 7b",
+  "https://www.thehotline.org/",
+  "https://www.childhelphotline.org/",
+  "http://childhelp.org/hotline/"
+ ],
+ "lines": {
+  "plan.drums": "Which plan has something for both?",
+  "plan.drums.why": "he gets his sleep, and Mia gets her drums",
+  "plan.door": "Which plan has something for both?",
+  "plan.door.why": "anyone may shut the door to get dressed, and that needs no trade; after that Tom gets his time",
+  "plan.call": "Which plan has something for both?",
+  "plan.call.why": "each gets the way they like, in turn",
+  "plan.alone": "Which plan has something for both?",
+  "plan.alone.why": "wanting to be alone is not the same as not liking somebody",
+  "plan.homes": "Which plan has something for both?",
+  "plan.homes.why": "the bear comes along, and nobody has to drive",
+  "plan.six": "Which plan has something for both?",
+  "plan.six.why": "they are together, and he can eat when he is hungry",
+  "plan.lamp": "Which plan has something for both?",
+  "plan.lamp.why": "dark enough for one, light enough for the other",
+  "plan.tv": "Which plan has something for both?",
+  "plan.tv.why": "he hears it, and the room stays quiet",
+  "plan.cook": "Which plan has something for both?",
+  "plan.cook.why": "a small job helps, and there is more time for it another day"
+ }
+}

@@ -1,0 +1,563 @@
+{
+ "topic": "what-is-friction",
+ "understand": {
+  "what": "friction is the force between two surfaces that touch; it works against their sliding on each other",
+  "still": "it also acts when nothing slides: it keeps a box on a slope and a nail in a wall",
+  "helps": "it can push you forward: your shoe presses back on the ground, friction pushes you forward",
+  "on": "how much there is depends on which two surfaces touch and on how hard they are pressed together",
+  "smooth": "rough is not always more: rubber grips smooth, dry glass very well",
+  "warm": "rubbing turns energy of motion into warmth",
+  "none": "no surface in daily life is free of friction"
+ },
+ "can": {
+  "want": {
+   "claim": "recognize",
+   "does": "says whether people want more friction or less"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains what friction does, also to things that do not slide"
+  },
+  "tilt": {
+   "claim": "explain",
+   "does": "measures grip with a tilted board, in a fair way"
+  },
+  "load": {
+   "claim": "explain",
+   "does": "finds that pressing harder gives more friction"
+  },
+  "without": {
+   "claim": "transfer",
+   "does": "works out what a day without friction would be like"
+  }
+ },
+ "errors": {
+  "mixes-grip-and-glide": {
+   "looks": "mixes up where grip is wanted and where gliding is wanted",
+   "suggests": "some things need both in different places",
+   "next": "ask: what would go wrong with too little friction here?"
+  },
+  "friction-only-slows": {
+   "looks": "says friction always works against you",
+   "suggests": "it does stop things that slide",
+   "next": "walk slowly: which way does your shoe press on the floor?"
+  },
+  "no-sliding-no-friction": {
+   "looks": "says there is no friction because nothing slides",
+   "suggests": "the word makes people think of rubbing",
+   "next": "tilt a board with an eraser on it: what holds it?"
+  },
+  "smooth-means-none": {
+   "looks": "says smooth things have no friction, or always less",
+   "suggests": "it often fits: ice, polished floors",
+   "next": "press a rubber eraser on clean, dry glass and try to slide it"
+  },
+  "weight-does-not-count": {
+   "looks": "says a heavier load rubs just as much",
+   "suggests": "looks at the surface only",
+   "next": "drag a shoe, then the same shoe with a book in it"
+  },
+  "runs-out-of-push": {
+   "looks": "says the thing stops because its push is used up",
+   "suggests": "a common picture",
+   "next": "ask: what touches it on the way?"
+  },
+  "warmth-from-outside": {
+   "looks": "looks for the warmth somewhere else",
+   "suggests": "rubbing does not look like a heater",
+   "next": "rub your palms fast for ten seconds"
+  },
+  "not-a-fair-test": {
+   "looks": "changes more than one thing",
+   "suggests": "wants a clear winner",
+   "next": "ask: if this one wins, how do we know why?"
+  }
+ },
+ "lines": {
+  "fric": "do people want more friction here, or less?",
+  "fric.m": "it must not slip here",
+  "fric.l": "it should slide or turn easily here",
+  "rub.walk": "which way does friction push you?",
+  "rub.walk.why": "the shoe does not slip back, because friction pushes it forward",
+  "rub.slope": "does friction act on the block?",
+  "rub.slope.why": "without friction the block would slide down at once",
+  "rub.push": "how hard does friction push back?",
+  "rub.push.why": "nothing is left over, or the box would start to move; push harder, and friction grows with you, up to a limit",
+  "rub.eraser": "what does that show?",
+  "rub.eraser.why": "which two materials touch counts, not only how rough they are",
+  "rub.crate": "what is different?",
+  "rub.crate.why": "the full crate presses harder on the floor",
+  "rub.brakes": "where did the warmth come from?",
+  "rub.brakes.why": "rubbing turned energy of motion into warmth",
+  "rub.ice": "why does it stop?",
+  "rub.ice.why": "ice has little friction, not none",
+  "rub.spill": "what does that do to the friction under your shoes?",
+  "rub.spill.why": "the water keeps shoe and tile apart; so wipe it up",
+  "rub.no-floor": "how can you get off?",
+  "rub.no-floor.why": "without friction your feet cannot push off; when you push the ball one way, it pushes you the other way",
+  "rub.fair": "what must stay the same?",
+  "rub.fair.why": "then only the floor can be the reason for a difference",
+  "rub.pencil": "what does friction have to do with it?",
+  "rub.pencil.why": "on very slick plastic a pencil hardly writes",
+  "rub.knot": "what holds the knot?",
+  "rub.knot.why": "smooth, slippery laces come undone sooner"
+ },
+ "tasks": [
+  {
+   "id": "more-or-less-friction",
+   "can": "want",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "fric",
+    "groups": {
+     "m": "more, for grip",
+     "l": "less, to glide"
+    },
+    "items": [
+     {
+      "t": "The soles of hiking boots",
+      "g": "m",
+      "e": {
+       "l": "mixes-grip-and-glide"
+      }
+     },
+     {
+      "t": "Brake pads against a bike wheel",
+      "g": "m",
+      "e": {
+       "l": "mixes-grip-and-glide"
+      }
+     },
+     {
+      "t": "Sand on an icy path",
+      "g": "m",
+      "e": {
+       "l": "mixes-grip-and-glide"
+      }
+     },
+     {
+      "t": "A bike tire on a wet road",
+      "g": "m",
+      "e": {
+       "l": "mixes-grip-and-glide"
+      }
+     },
+     {
+      "t": "A rubber mat in the shower",
+      "g": "m",
+      "e": {
+       "l": "mixes-grip-and-glide"
+      }
+     },
+     {
+      "t": "Chalk on the hands of a climber",
+      "g": "m",
+      "e": {
+       "l": "mixes-grip-and-glide"
+      }
+     },
+     {
+      "t": "The rough top of a skateboard",
+      "g": "m",
+      "e": {
+       "l": "mixes-grip-and-glide"
+      }
+     },
+     {
+      "t": "Rubber feet under a ladder",
+      "g": "m",
+      "e": {
+       "l": "mixes-grip-and-glide"
+      }
+     },
+     {
+      "t": "The grip on a hammer handle",
+      "g": "m",
+      "e": {
+       "l": "mixes-grip-and-glide"
+      }
+     },
+     {
+      "t": "A shoe that pushes off at the start of a run",
+      "g": "m",
+      "e": {
+       "l": "mixes-grip-and-glide"
+      }
+     },
+     {
+      "t": "Oil on a squeaky door hinge",
+      "g": "l",
+      "e": {
+       "m": "mixes-grip-and-glide"
+      }
+     },
+     {
+      "t": "Wax under skis",
+      "g": "l",
+      "e": {
+       "m": "mixes-grip-and-glide"
+      }
+     },
+     {
+      "t": "Oil inside an engine",
+      "g": "l",
+      "e": {
+       "m": "mixes-grip-and-glide"
+      }
+     },
+     {
+      "t": "Water on a water slide",
+      "g": "l",
+      "e": {
+       "m": "mixes-grip-and-glide"
+      }
+     },
+     {
+      "t": "Small steel balls inside a wheel hub",
+      "g": "l",
+      "e": {
+       "m": "mixes-grip-and-glide"
+      }
+     },
+     {
+      "t": "The ice in front of a sliding curling stone",
+      "g": "l",
+      "e": {
+       "m": "mixes-grip-and-glide"
+      }
+     },
+     {
+      "t": "Rollers under a heavy block",
+      "g": "l",
+      "e": {
+       "m": "mixes-grip-and-glide"
+      }
+     },
+     {
+      "t": "Soap on a ring that is stuck",
+      "g": "l",
+      "e": {
+       "m": "mixes-grip-and-glide"
+      }
+     },
+     {
+      "t": "The air cushion under a hovercraft",
+      "g": "l",
+      "e": {
+       "m": "mixes-grip-and-glide"
+      }
+     },
+     {
+      "t": "The blade of a gliding ice skate",
+      "g": "l",
+      "e": {
+       "m": "mixes-grip-and-glide"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-does-friction-do",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "rub",
+    "items": [
+     {
+      "id": "walk",
+      "show": "You walk on a dry sidewalk. Your shoe presses backward on the ground.",
+      "a": "Forward",
+      "no": {
+       "Backward": "friction-only-slows",
+       "It does not push at all": "no-sliding-no-friction"
+      }
+     },
+     {
+      "id": "slope",
+      "show": "A wooden block rests on a board that is tilted a little. It does not slide.",
+      "a": "Yes, it holds the block in place.",
+      "no": {
+       "No, since nothing is sliding.": "no-sliding-no-friction",
+       "No, friction starts when the block moves.": "no-sliding-no-friction"
+      }
+     },
+     {
+      "id": "push",
+      "show": "You push gently against a heavy box. It does not move.",
+      "a": "Exactly as hard as you push",
+      "no": {
+       "Not at all, since the box is still": "no-sliding-no-friction",
+       "Harder than you push": "friction-only-slows"
+      }
+     },
+     {
+      "id": "eraser",
+      "show": "A rubber eraser on clean, dry glass is hard to slide. On rough paper it slides more easily.",
+      "a": "Smooth surfaces can grip well, too.",
+      "no": {
+       "Glass is in fact full of tiny hooks.": "smooth-means-none",
+       "The test went wrong, as smooth means slippery.": "smooth-means-none"
+      }
+     },
+     {
+      "id": "crate",
+      "show": "You drag an empty crate over the floor. Then you fill it with books and drag it again.",
+      "a": "There is more friction, as the crate presses harder.",
+      "no": {
+       "Nothing, since it is the same floor.": "weight-does-not-count",
+       "There is less friction, as heavy things slide well.": "weight-does-not-count"
+      }
+     },
+     {
+      "id": "brakes",
+      "show": "A bike rolls down a long hill with the brakes on. At the bottom the brakes are hot.",
+      "a": "From the motion",
+      "no": {
+       "From the sun on the way down": "warmth-from-outside",
+       "From nowhere, brakes are just like that": "warmth-from-outside"
+      }
+     },
+     {
+      "id": "ice",
+      "show": "A puck slides very far over the ice. In the end it stops.",
+      "a": "A little friction and the air slow it.",
+      "no": {
+       "It has used up the push it was given.": "runs-out-of-push",
+       "Ice has no friction, so it must have hit something.": "smooth-means-none"
+      }
+     },
+     {
+      "id": "spill",
+      "show": "Somebody spills water on a smooth tile floor.",
+      "a": "It gets less.",
+      "no": {
+       "It gets more, since wet things stick.": "smooth-means-none",
+       "It is gone: wet things have no friction.": "smooth-means-none"
+      }
+     },
+     {
+      "id": "no-floor",
+      "show": "Imagine a floor with no friction at all. You stand still in the middle of it with a ball in your hands.",
+      "a": "Throw the ball away from you.",
+      "no": {
+       "Walk, with small and careful steps.": "friction-only-slows",
+       "Run fast.": "friction-only-slows"
+      }
+     },
+     {
+      "id": "fair",
+      "show": "You want to know which floor gives the most friction. You let a toy car roll onto each one.",
+      "a": "The car, the ramp and the starting place",
+      "no": {
+       "The floor": "not-a-fair-test",
+       "Nothing, only the winner counts": "not-a-fair-test"
+      }
+     },
+     {
+      "id": "pencil",
+      "show": "A pencil leaves a line on paper.",
+      "a": "It rubs tiny bits off the pencil.",
+      "no": {
+       "Nothing, as paper is smooth.": "smooth-means-none",
+       "It stops the pencil from writing.": "friction-only-slows"
+      }
+     },
+     {
+      "id": "knot",
+      "show": "A shoelace stays tied all day.",
+      "a": "Friction between the laces",
+      "no": {
+       "Nothing, as the laces lie still": "no-sliding-no-friction",
+       "Nothing: a knot needs no force to hold": "no-sliding-no-friction"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "tip-it-until-it-slides",
+   "can": "tilt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pair": "a rubber eraser and a coin",
+      "result": "the eraser holds on longer: rubber grips"
+     },
+     {
+      "pair": "a wooden block on the bare board and the same block on a sheet of smooth plastic wrap taped to the board",
+      "result": "can go either way: try it; the two materials that touch decide"
+     },
+     {
+      "pair": "a shoe with a rubber sole and the same shoe in a sock",
+      "result": "the bare sole holds on longer: cloth slides more easily than rubber"
+     },
+     {
+      "pair": "a small closed box, empty, and then the same box with coins in it",
+      "result": "about the same height: the full box is pulled harder, and it also presses harder and grips more"
+     }
+    ]
+   },
+   "materials": "a stiff board or tray, about as long as your arm | {pair} | a ruler | a folded towel at the foot of the board | paper to write on",
+   "setup": "lay the thing at one end of the flat board; mark the place",
+   "ask": "compare {pair} | ask before: which will hold on longer, or is it the same? | child lifts that end slowly until the thing slides, stops there, and you measure how high the end is | three goes each | usual result: {result} | ask: what does a greater height tell us? what did we keep the same? | what held it before it slid?",
+   "watch": [
+    {
+     "see": "says friction held it while it was still",
+     "means": "knows friction without sliding",
+     "next": "ask: how hard did it hold when the board was flat? | on a flat board nothing pulls the thing along, so there was nothing to hold"
+    },
+    {
+     "see": "says it slid because it became heavier",
+     "means": "the pull along the board does grow as it tilts; the weight stays",
+     "next": "ask: what would a scale say?"
+    },
+    {
+     "see": "lifts with a jerk, or starts in another place",
+     "means": "an unfair test, and easy to mend",
+     "next": "ask: what could we do the same way each time?"
+    },
+    {
+     "see": "gets different heights each time",
+     "means": "normal with friction",
+     "next": "ask: which number would you report? | the middle one is a good choice"
+    },
+    {
+     "see": "the result is not the usual one",
+     "means": "materials differ; dust and damp matter",
+     "next": "keep the true result and ask: what is special about ours?"
+    }
+   ],
+   "safety": "the board can slip: keep toes and small children away | small things: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "how-hard-to-drag",
+   "can": "load",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "load": "a small can of food",
+      "trick": "try round pencils under the shoe"
+     },
+     {
+      "load": "a small bag of rice",
+      "trick": "tape a smooth sheet of paper under the sole"
+     },
+     {
+      "load": "two small books",
+      "trick": "try a sock over the sole"
+     }
+    ]
+   },
+   "materials": "a big, flat shoe with laces | one thick rubber band | a ruler | things to load: {load}",
+   "setup": "you hook the band through the laces | shoe on the floor",
+   "ask": "say: pull the band slowly and level, until the shoe just slides. how long is the band then? | measure it with the shoe empty | ask before: and with {load}? | put it in and measure again | usual result: the band gets longer | ask: why, on the same floor? | how could you get the full shoe along with less pull, and take nothing out? | {trick}",
+   "watch": [
+    {
+     "see": "says it presses harder on the floor",
+     "means": "has the second thing friction depends on",
+     "next": "ask: what if somebody lifted the shoe a little with a string?"
+    },
+    {
+     "see": "says it is heavier, so it is harder to move",
+     "means": "right, and one step short",
+     "next": "ask: the floor holds it up. so what makes it hard to slide?"
+    },
+    {
+     "see": "the shoe jumps forward",
+     "means": "normal: friction is greater before it starts to slide",
+     "next": "read the band just before the jump"
+    }
+   ],
+   "safety": "rubber bands near no face or eye; you put them on and take them off; put them away after | pull slowly; stop at twice the length of the band"
+  },
+  {
+   "id": "the-day-friction-stopped",
+   "can": "without",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "get up from bed and open the door",
+      "ans": "the blanket slides off, the feet slip, and the hand slips round the doorknob"
+     },
+     {
+      "job": "eat noodles with a fork",
+      "ans": "the fork slips through your fingers, the noodles slip off the fork, and the bowl slides away"
+     },
+     {
+      "job": "put on shoes and tie them",
+      "ans": "you cannot hold the laces, and the knot comes undone"
+     },
+     {
+      "job": "write a letter to a friend",
+      "ans": "the pencil slips from your hand, the paper slides, and the pencil leaves hardly any line"
+     }
+    ]
+   },
+   "materials": "nothing",
+   "setup": "no real slippery floor: this is thinking and acting only",
+   "ask": "say: imagine friction switched off all over the house. you want to {job}. what happens, step by step? act it out slowly | ask: where did you need friction? | some answers: {ans} | then child thinks up a job that would be easier without friction",
+   "watch": [
+    {
+     "see": "finds places where friction holds things still",
+     "means": "sees more than rubbing",
+     "next": "ask: which of these would you miss most?"
+    },
+    {
+     "see": "says: I would slip",
+     "means": "a true start",
+     "next": "ask: and your hands? and the things in them?"
+    },
+    {
+     "see": "says it would all be faster and more fun",
+     "means": "half true: gliding would be easy",
+     "next": "ask: how would you start? how would you stop?"
+    },
+    {
+     "see": "says you would float",
+     "means": "mixes up friction and gravity",
+     "next": "ask: what still pulls you down?"
+    }
+   ],
+   "safety": "clear the floor before acting it out"
+  }
+ ],
+ "left_out": {
+  "why a rolling thing slows down": "pushes-and-pulls does it",
+  "why friction does not depend on the size of the surface": "later"
+ },
+ "sources": [
+  "https://www.cpp.edu/respect/resources/documents_3rd/forces/gr3.forces_common_student_ideas.pdf",
+  "https://van.physics.illinois.edu/ask/listing/136",
+  "https://www.education.vic.gov.au/school/teachers/teachingresources/discipline/science/continuum/Pages/friction.aspx (summary only)",
+  "https://irep.ntu.ac.uk/id/eprint/41106 (summary only)"
+ ]
+}

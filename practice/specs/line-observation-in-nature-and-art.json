@@ -1,0 +1,409 @@
+{
+ "topic": "line-observation-in-nature-and-art",
+ "understand": {
+  "found": "many lines we see were never drawn: they are edges, where two things or two colors meet, or things that stand in a row",
+  "look": "drawing from looking means drawing what is there, not what one knows",
+  "choose": "a drawing never holds every line; the artist chooses which ones to keep",
+  "kinds": "lines can differ in width, direction, length and bend; none is more right than another"
+ },
+ "can": {
+  "kinds": {
+   "claim": "recognize",
+   "does": "tells a drawn mark, an edge and a row of things apart"
+  },
+  "slow": {
+   "claim": "produce",
+   "does": "follows an edge slowly with eye and pencil"
+  },
+  "collect": {
+   "claim": "transfer",
+   "does": "collects very different lines outdoors and says how they differ"
+  },
+  "three": {
+   "claim": "explain",
+   "does": "chooses the few lines that somebody needs to know the thing"
+  }
+ },
+ "errors": {
+  "thinks-lines-are-only-drawn": {
+   "looks": "takes an edge or a row of things for a mark that somebody drew",
+   "suggests": "may think that every line is made by a hand",
+   "next": "look at a table edge, then a row of posts or buttons | ask: did somebody draw this line, or do we only see one?"
+  },
+  "joins-the-dots-unseen": {
+   "looks": "does not notice that the line has gaps",
+   "suggests": "the eye joins things in a row by itself",
+   "next": "ask: could you put a hand between them?"
+  },
+  "overlooks-the-mark": {
+   "looks": "takes a drawn or painted line for something else",
+   "suggests": "may think of the thing, not of the mark on it",
+   "next": "ask: did somebody put this there with a tool?"
+  },
+  "sees-a-row-in-an-edge": {
+   "looks": "takes an edge for single things in a row",
+   "suggests": "may not have asked yet whether there are gaps, or may be guessing",
+   "next": "ask: could you count the pieces? is there a gap anywhere?"
+  }
+ },
+ "lines": {
+  "line-kinds": "where does this line come from?",
+  "line-kinds.mark": "somebody drew, painted or scratched it; it is a mark on something",
+  "line-kinds.edge": "nobody drew it; you see it where two things, or light and dark, meet",
+  "line-kinds.row": "these are single things with gaps; your eye joins them into a line"
+ },
+ "tasks": [
+  {
+   "id": "where-does-the-line-come-from",
+   "can": "kinds",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "line-kinds",
+    "groups": {
+     "mark": "Somebody made a mark",
+     "edge": "Two things meet",
+     "row": "Single things in a row"
+    },
+    "items": [
+     {
+      "t": "Chalk squares for a hopping game",
+      "g": "mark",
+      "e": {
+       "edge": "overlooks-the-mark",
+       "row": "overlooks-the-mark"
+      }
+     },
+     {
+      "t": "A pencil stroke under a word",
+      "g": "mark",
+      "e": {
+       "edge": "overlooks-the-mark",
+       "row": "overlooks-the-mark"
+      }
+     },
+     {
+      "t": "White paint along the side of a road",
+      "g": "mark",
+      "e": {
+       "edge": "overlooks-the-mark",
+       "row": "overlooks-the-mark"
+      }
+     },
+     {
+      "t": "A scratch made in wet sand with a stick",
+      "g": "mark",
+      "e": {
+       "edge": "overlooks-the-mark",
+       "row": "overlooks-the-mark"
+      }
+     },
+     {
+      "t": "A pen stroke across a wrong word",
+      "g": "mark",
+      "e": {
+       "edge": "overlooks-the-mark",
+       "row": "overlooks-the-mark"
+      }
+     },
+     {
+      "t": "White paint around a tennis court",
+      "g": "mark",
+      "e": {
+       "edge": "overlooks-the-mark",
+       "row": "overlooks-the-mark"
+      }
+     },
+     {
+      "t": "Your name written with one finger on a foggy window",
+      "g": "mark",
+      "e": {
+       "edge": "overlooks-the-mark",
+       "row": "overlooks-the-mark"
+      }
+     },
+     {
+      "t": "The horizon at sea",
+      "g": "edge",
+      "e": {
+       "mark": "thinks-lines-are-only-drawn",
+       "row": "sees-a-row-in-an-edge"
+      }
+     },
+     {
+      "t": "The top of a wall, under the ceiling",
+      "g": "edge",
+      "e": {
+       "mark": "thinks-lines-are-only-drawn",
+       "row": "sees-a-row-in-an-edge"
+      }
+     },
+     {
+      "t": "A roof in front of the evening sky",
+      "g": "edge",
+      "e": {
+       "mark": "thinks-lines-are-only-drawn",
+       "row": "sees-a-row-in-an-edge"
+      }
+     },
+     {
+      "t": "The rim of a shadow on the floor",
+      "g": "edge",
+      "e": {
+       "mark": "thinks-lines-are-only-drawn",
+       "row": "sees-a-row-in-an-edge"
+      }
+     },
+     {
+      "t": "The bank of a river",
+      "g": "edge",
+      "e": {
+       "mark": "thinks-lines-are-only-drawn",
+       "row": "sees-a-row-in-an-edge"
+      }
+     },
+     {
+      "t": "The side of a door against the wall",
+      "g": "edge",
+      "e": {
+       "mark": "thinks-lines-are-only-drawn",
+       "row": "sees-a-row-in-an-edge"
+      }
+     },
+     {
+      "t": "The top of a hill against the clouds",
+      "g": "edge",
+      "e": {
+       "mark": "thinks-lines-are-only-drawn",
+       "row": "sees-a-row-in-an-edge"
+      }
+     },
+     {
+      "t": "Street lamps along a road",
+      "g": "row",
+      "e": {
+       "mark": "thinks-lines-are-only-drawn",
+       "edge": "joins-the-dots-unseen"
+      }
+     },
+     {
+      "t": "Parked cars along a street",
+      "g": "row",
+      "e": {
+       "mark": "thinks-lines-are-only-drawn",
+       "edge": "joins-the-dots-unseen"
+      }
+     },
+     {
+      "t": "Stepping stones through a stream",
+      "g": "row",
+      "e": {
+       "mark": "thinks-lines-are-only-drawn",
+       "edge": "joins-the-dots-unseen"
+      }
+     },
+     {
+      "t": "Ants on their way to a crumb",
+      "g": "row",
+      "e": {
+       "mark": "thinks-lines-are-only-drawn",
+       "edge": "joins-the-dots-unseen"
+      }
+     },
+     {
+      "t": "Geese flying one behind the other",
+      "g": "row",
+      "e": {
+       "mark": "thinks-lines-are-only-drawn",
+       "edge": "joins-the-dots-unseen"
+      }
+     },
+     {
+      "t": "Fence posts with no wire",
+      "g": "row",
+      "e": {
+       "mark": "thinks-lines-are-only-drawn",
+       "edge": "joins-the-dots-unseen"
+      }
+     },
+     {
+      "t": "Buttons down the front of a coat",
+      "g": "row",
+      "e": {
+       "mark": "thinks-lines-are-only-drawn",
+       "edge": "joins-the-dots-unseen"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "snail-on-the-edge",
+   "can": "slow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "your child's own other hand",
+      "hold": "lay the hand flat or curled on the table"
+     },
+     {
+      "thing": "a shoe",
+      "hold": "stand it sideways on the table"
+     },
+     {
+      "thing": "a cup with a handle",
+      "hold": "stand it so that the handle shows; a plastic one is fine"
+     },
+     {
+      "thing": "a leaf that has fallen, from a plant you know is safe",
+      "hold": "lay it on white paper"
+     }
+    ]
+   },
+   "materials": "{thing} | paper, taped down | a pencil | a clock",
+   "setup": "{hold} | your child sits so that the thing is in view and the paper is off to the side",
+   "ask": "say: a tiny snail crawls along the edge. your eye goes with it, and your pencil goes just as fast. do not look at the paper | about one minute | then look: it will be funny, and that is right | then draw it once more, looking at both | ask: what did you see this time that you had never noticed? | the first drawing is for looking, not for keeping",
+   "watch": [
+    {
+     "see": "goes slowly and finds a small bump, fold or notch",
+     "means": "the eye is on the thing",
+     "next": "ask: show me the place on the thing"
+    },
+    {
+     "see": "is done in five seconds",
+     "means": "may draw what is known, not what is there",
+     "next": "start again with one small part only, such as one finger or the heel"
+    },
+    {
+     "see": "laughs or is upset because it looks wrong",
+     "means": "everybody's does, done this way",
+     "next": "do one of the same thing yourself, side by side"
+    },
+    {
+     "see": "keeps looking at the paper",
+     "means": "hard habit",
+     "next": "you hold a sheet of paper over the drawing hand"
+    }
+   ],
+   "safety": "pencil down when walking about | leaf: wash hands after"
+  },
+  {
+   "id": "six-boxes-of-lines",
+   "can": "collect",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "where": [
+      "in a park or a yard",
+      "along your street",
+      "from a window"
+     ],
+     "rule": [
+      "at least two must be edges that nobody drew",
+      "at least two must come from something that grew",
+      "at least one must be a shadow"
+     ]
+    }
+   },
+   "materials": "a sheet folded into six boxes, on something hard | a pencil",
+   "setup": "go or look {where}",
+   "ask": "say: fill each box with a line you see, only the line, not the whole thing | the six should be as different as can be; {rule} | then ask: which two are the most different? what is different about them: width, bend, direction, length? | cover the names: can I find out where each one comes from? | something of that sort cannot be found today: choose your own rule",
+   "watch": [
+    {
+     "see": "six really different lines",
+     "means": "looks at how a line runs",
+     "next": "ask: which one would you use for something fast? any answer will do"
+    },
+    {
+     "see": "draws whole trees and houses",
+     "means": "sees the thing before its lines",
+     "next": "ask: which one edge of it do you like best? only that one"
+    },
+    {
+     "see": "all six are nearly alike",
+     "means": "may be looking at only one thing",
+     "next": "say: now one that is as unlike this as can be"
+    },
+    {
+     "see": "says there are no lines here",
+     "means": "may be looking for drawn ones",
+     "next": "run a finger in the air along a roof, a shadow or a branch"
+    }
+   ],
+   "safety": "streets: hold a grown-up's hand, stay on the sidewalk, stop before you draw | window closed or guarded, no climbing | plants: look, do not touch those you do not know | never look at the sun"
+  },
+  {
+   "id": "only-five-lines",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "a chair, a cup, a shoe, a lamp"
+     },
+     {
+      "things": "a spoon, a pair of scissors, a key, a toothbrush"
+     },
+     {
+      "things": "a teapot or jug, a bottle, a bag, a hat"
+     }
+    ]
+   },
+   "materials": "things in the room: {things} | paper and a pencil",
+   "setup": "your child secretly chooses one of these and looks at it for a minute",
+   "ask": "say: draw it with only five lines, straight or bent. which five does somebody need? | you guess which one it is | then ask: which line gave it away? which one could we have left out? | cover one line and look again | then you draw one for your child to guess",
+   "watch": [
+    {
+     "see": "leaves out much and it can still be told",
+     "means": "chooses the lines that count",
+     "next": "try with three lines"
+    },
+    {
+     "see": "the line goes on and on without lifting the pencil",
+     "means": "a clever way round the rule",
+     "next": "count a new line at each sharp corner"
+    },
+    {
+     "see": "you cannot guess it",
+     "means": "the telling part may be missing",
+     "next": "ask: what does only this thing have, and no other here?"
+    },
+    {
+     "see": "starts with small details",
+     "means": "they are easy to see",
+     "next": "look with nearly shut eyes: what is left?"
+    }
+   ],
+   "safety": "scissors: closed, on the table, only to look at"
+  }
+ ],
+ "left_out": {
+  "which line feels calm or angry": "no right answer; covered as talk by line-in-art",
+  "thick and thin, broken and whole": "line-weight-direction-and-continuity",
+  "likeness of the drawing": "never judged"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/formal_analysis.html",
+  "https://digitalcommons.unl.edu/dissertations/AAI8722406/ (summary only)",
+  "https://research.birmingham.ac.uk/en/publications/the-gaze-shift-strategy-in-drawing/ (summary only)"
+ ]
+}

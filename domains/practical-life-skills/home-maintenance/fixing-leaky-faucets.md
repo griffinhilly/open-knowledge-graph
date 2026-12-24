@@ -21,60 +21,87 @@ status: validated
 # Fixing Leaky Faucets
 
 ## Core Idea
-A dripping faucet typically means a worn washer, O-ring, or cartridge inside the handle mechanism — not a broken pipe. The repair requires shutting off the local supply valve, disassembling the handle with a screwdriver or Allen wrench, replacing the worn part (available at hardware stores for under $5), and reassembling. A faucet dripping once per second wastes roughly 3,000 gallons of water per year.
+
+A faucet that drips when it is closed most often has a worn washer or seal inside. Water pushes in the pipe all the time and squeezes past the worn place. For the repair, a grown-up who knows how, or a plumber, closes the valve under the sink, takes the handle off and changes the worn part for one of the same size. You notice the drip and tell a grown-up which faucet it is and since when. One drop a second wastes more than 3,000 gallons a year.
 
 ## How It's Best Learned
-Photograph each disassembly step on your phone so you know how to put it back together. Bring the old washer or cartridge to the hardware store to match the replacement exactly.
+
+Who does what: you notice the drip, tell a grown-up and explain what is worn. A grown-up who knows how closes the valve and does the whole repair. A plumber comes when the valve is stiff or the leak is in the wall.
+
+1. A grown-up makes a tiny hole in a paper cup with a pin. Fill the cup with cold water and catch the drips for 10 minutes in a measuring cup. Times 6 is an hour, and that times 24 is a day.
+2. Practice the picture trail on a water bottle with a straw, or on a car made of blocks: a picture before each step, the parts in a row, then back again.
+3. Draw a faucet as a gate with a worn ring. Where does the drop squeeze through?
+4. Write the steps of the repair on slips and put them in order. Who does each step?
+5. Tell somebody why the old part goes along to the shop.
+
+A valve that is stiff or crusty is never forced, because it can snap. A grown-up calls a plumber.
+
+Water at an outlet, a cord or the breaker panel: Nobody steps in. Shout, leave the room and fetch a grown-up. The power company cuts the power.
+
+Stuck, because it still drips after the repair? The part may have the wrong size, it may be the wrong side, or it is a job for a plumber.
 
 ## Common Misconceptions
-- Tightening the handle stop a drip — it temporarily compresses the washer further but accelerates its wear.
-- All faucet types repair the same way — ball, cartridge, and compression faucets each require a different approach.
+- Turn the handle harder and it stops. (For a day. The worn washer wears out faster.)
+- A drip means a broken pipe. (Most often it is a small worn part in the faucet.)
+- A few drops do not matter. (One a second is more than 3,000 gallons a year.)
+- All faucets are the same inside. (There are several kinds. Look before you buy a part.)
+- A closed faucet has no water in it. (The water pushes behind it day and night. So the valve is closed first.)
 
 ## Questions
 
 ```yaml
-- question: "Your kitchen faucet has dripped for weeks. A friend suggests tightening the handle more firmly to stop it. What does understanding faucet mechanics tell you about this advice?"
+- question: "A friend says: turn the dripping faucet off harder. What is likely to happen?"
   type: multiple-choice
   options:
-    - "The friend is right — tightening the handle compresses the seal against the seat and permanently stops the drip"
-    - "Tightening may temporarily reduce the drip but accelerates wear on the washer, making the problem recur sooner and more severely"
-    - "Tightening helps for compression faucets but not for cartridge faucets"
-    - "Handle tightness is unrelated to dripping — the problem must be in the supply pipes"
+    - "It never drips again, for many years"
+    - "It gets worse after a while"
+    - "The water turns cold"
+    - "The sink fills up"
   answer: 1
-  explanation: "A drip means the washer or seal is worn and no longer forms a complete barrier. Tightening the handle forces the worn washer harder against the seat, which may temporarily stop water — but this extra compression accelerates the deterioration of the already-worn material. The actual fix is to replace the worn part, not compress it further. This is one of the most common DIY mistakes that makes a simple repair into a recurring problem."
+  explanation: "Pressing wears the washer out faster. It has to be changed."
 
-- question: "You begin disassembling your bathroom faucet to replace the cartridge. Suddenly water sprays forcefully from the open valve. Which critical step did you skip?"
+- question: "A grown-up opened a faucet, and water sprayed out. What should have come first?"
   type: multiple-choice
   options:
-    - "Taking step-by-step photographs of the disassembly process"
-    - "Identifying whether the faucet is compression, cartridge, or ball type"
-    - "Shutting off the local supply valve beneath the sink before beginning disassembly"
-    - "Purchasing the replacement cartridge before starting the repair"
-  answer: 2
-  explanation: "Household plumbing operates under continuous pressure — water is always pushing toward the faucet from the supply line. Disassembling a faucet without first shutting off the supply valve removes the seal that was holding back that pressure, resulting in an immediate spray or flood. Shutting off the supply valve (turn clockwise until it stops, then open the faucet to release remaining pressure) is the universal first step for all faucet repairs, regardless of type."
+    - "Buying a new part in the right size"
+    - "Cleaning the sink"
+    - "Taking a photo"
+    - "Closing the valve under the sink"
+  answer: 3
+  explanation: "Water pushes in the pipe all the time. The valve holds it back while the faucet is open."
 
-- question: "Shutting off the local supply valve beneath the sink is the correct first step for all faucet repairs, regardless of whether the faucet is a compression, cartridge, or ball type."
+- question: "The valve is closed before any faucet is taken apart, whatever kind it is."
   type: true-false
   answer: true
-  explanation: "Water supply lines are always pressurized. Any disassembly of the faucet valve mechanism — removing handles, cartridges, stems, or seats — breaks the barrier that water pressure is pushing against. Without shutting off the supply valve first, disassembly immediately releases pressurized water. This step is universal and non-negotiable regardless of faucet type or the specific repair being made."
+  explanation: "All kinds have water pushing behind them. After closing the valve, the grown-up turns the faucet on, to see that nothing comes."
 
-- question: "All leaky faucets are repaired the same way: by unscrewing the handle stem and replacing the rubber washer at the bottom."
+- question: "Any washer will do, as long as it is rubber."
   type: true-false
   answer: false
-  explanation: "This describes the repair for a compression faucet only. Cartridge faucets use a removable cartridge assembly — the entire cartridge is pulled out and replaced as a unit, not just a washer. Ball faucets use a rotating ball with spring-loaded rubber seats and O-rings — a more complex system with multiple parts. Using the wrong repair method (e.g., looking for a washer in a cartridge faucet) wastes time and can damage the faucet. Identifying the faucet type before starting is essential."
+  explanation: "Only the same size and shape seals. The grown-up takes the old one along to the shop. Some faucets have a cartridge and no washer."
 
-- question: "Why is understanding the actual cause of a faucet drip — a worn seal, not a broken pipe — important before attempting the repair?"
+- question: "A closed faucet drips. Where does the water come from, and how does it get out?"
   type: short-answer
-  answer: "Knowing the cause directs you to the right solution. A drip is pressurized water finding its way past a worn sealing component — the washer, O-ring, or cartridge inside the valve. This is a cheap, accessible part (under $5–15) that a homeowner can replace with basic tools. If you incorrectly believe the problem is a broken pipe, you might call a plumber unnecessarily, attempt the wrong repair, or approach the job with unneeded complexity. Understanding the mechanism also explains why tightening the handle isn't a real fix and why shutting off the supply is mandatory."
-  explanation: "This connects plumbing basics to practical diagnosis. The insight that water is always present and pressurized explains both why the drip happens (pressure finds the weakest seal) and why disassembly without shutting off the supply causes flooding. Most plumbing repairs that seem intimidating are just seal replacements once you understand what is actually failing."
+  answer: "It waits in the pipe and pushes all the time. It squeezes past a worn washer or seal inside the faucet."
+  explanation: "So the cure is a new small part, not a new pipe."
 ```
 
 ## Explainer
 
-From your plumbing basics, you know that household water systems operate under continuous pressure — the municipal supply pushes water toward your fixtures at all times, and faucets are simply valves that control whether that pressurized water flows out or not. A dripping faucet means the valve is no longer sealing completely when closed. The drip is pressurized water finding its way past a worn seal, not water that somehow "got in" — it was always there, waiting. This framing immediately tells you where to look: the sealing components inside the valve mechanism.
+The water in your pipes pushes all the time, even at night. A faucet is a gate that holds it back.
 
-The three common faucet types differ in how they create that seal. A **compression faucet** — found in older homes — uses a rubber washer on a threaded stem that physically compresses against a seat to stop flow. When you close the handle, you're literally screwing the washer down. When the washer wears out, it no longer seals. The repair is simple: unscrew the stem, pop off the old washer, replace it with one of the same size, and reassemble. **Cartridge faucets** (common in modern single-handle kitchen and bathroom faucets) use a removable plastic or brass cartridge containing internal seals. The entire cartridge is replaced as a unit — you pull out the old one and insert a matching replacement. **Ball faucets** use a rotating ball with spring-loaded rubber seats and O-rings; they have more parts and are correspondingly more complex but still DIY-repairable.
+Inside the faucet sits a soft ring, or a small part called a cartridge. It closes the gate.
 
-The universal first step — regardless of faucet type — is shutting off the local supply valve: the oval handle beneath the sink (or behind the toilet, for toilet faucets). Turn it clockwise until it stops, then open the faucet to release pressure and verify the water is actually off. This is a non-negotiable step. Skipping it and proceeding with disassembly will result in a minor plumbing problem becoming a minor flood. Once the supply is off, you can work as slowly as you need to without pressure — literally.
+Years of turning wear this part out. Then drops squeeze through. Turning the handle harder only squeezes the ring and wears it out faster.
 
-Your basic hand tools — screwdriver, Allen wrench, and adjustable pliers — handle most faucet repairs. The practical technique that prevents confusion during reassembly is to photograph each step as you disassemble, in sequence on your phone. Faucets have surprisingly few parts, but their specific arrangement matters for the valve to seal properly on reassembly. Bring the removed washer or cartridge to the hardware store in a small bag — matching it physically is far more reliable than matching by memory or model number alone. The parts cost under $5-15 and take minutes to install. Most people who pay a plumber $150 to fix a dripping faucet are paying for not knowing it was a $5 part and a 30-minute job.
+One drop a second does not look like much. In a year it adds up to more than 3,000 gallons.
+
+The repair has a fixed order. First the grown-up closes the valve under the sink and turns the faucet on to see that nothing comes. The drain gets a plug, so that no screw falls in. Next the grown-up takes the handle off and the old part out, and puts in a new part of the same kind and size. Then the grown-up puts the handle back on, opens the valve and looks for drips.
+
+There are several kinds of faucets, so the old part goes along to the shop. Pictures of each step help to put everything together again.
+
+This job is for a grown-up who knows how, or for a plumber. A stiff old valve can snap.
+
+You have a job too. Notice the drip. Tell a grown-up which faucet it is, how fast it drips and since when.
+
+If water has reached an outlet or a cord, nobody steps in. Shout, leave the room and fetch a grown-up.

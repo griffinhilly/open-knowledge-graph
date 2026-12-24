@@ -1,0 +1,68 @@
+{
+ "title": "Finding the missing number",
+ "intro": "Your child is learning to work out what is still needed when the total and one part are known. The equals sign says that both sides are the same number.",
+ "errors": {
+  "one-off": {"means": "Your child may have counted the starting number, or lost one.", "next": "Say the first number with a nod, then put up a finger for each number after it."},
+  "adds-what-it-sees": {"means": "Your child may add whatever numbers there are.", "next": "Ask, \"Which number is the total? Can a part be bigger than that?\""},
+  "repeats-a-number": {"means": "If it is the number at the start, your child may not know yet what the question mark stands for. If it is the total, your child may be saying where the count ended.", "next": "Put the number in and ask, \"Do the two parts make the total?\""}
+ },
+ "tasks": {
+  "only-one-trip": {"title": "Only one trip",
+   "materials": "{t} {things} and a few more of them, and a basket or bag to carry them in.",
+   "setup": "Put {a} here and the others in a place across the room. Have your child count the ones here. Say, \"We need {t} {things} altogether.\"",
+   "say": "\"You may go just once. Bring as many as we still need, no more and no fewer.\" Before your child goes, ask, \"How many will you bring?\" After the trip, count together to see if there are {t}. The answer is {b}.",
+   "watch": [
+    {"see": "Works it out first and brings {b}.", "means": "Your child may see the total as what is here and what is missing.", "next": "Ask, \"What if we needed one more than {t}?\""},
+    {"see": "Counts up on fingers from {a} to {t}.", "means": "It is a good way.", "next": "Ask, \"How did your fingers tell you when to stop?\""},
+    {"see": "Brings {t}.", "means": "Your child may have kept the total in mind, and not what is here already.", "next": "Lay them out and ask, \"How many do we have now? How many are too many?\""},
+    {"see": "Brings an armful.", "means": "Your child may be trusting to luck.", "next": "Count out what you need, put the others back, then ask, \"So how many was it?\""},
+    {"see": "Forgets the number on the way.", "means": "A number is hard to carry.", "next": "Carry it on fingers."}
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use things too big to swallow. Clear the way, and no running with spoons."},
+  "try-toys-number": {"title": "Test Toy's number",
+   "materials": "A soft toy, paper and a crayon.",
+   "setup": "Draw {a} dots in a row and write {a} + ? = {t} beside them. Read it as \"{a}, and how many more, make {t}?\"",
+   "say": "Toy says, \"{says}.\" Ask, \"Let us try Toy's number. Is it too many, too few or just right? How can we find out?\" Your child adds dots to the row, one at a time, and stops at Toy's number, or when it is clear. The answer is {verdict}: {a} and {says} are {sum}. The right number is {b}.",
+   "watch": [
+    {"see": "Tells before drawing whether it can be right.", "means": "Your child may be weighing the parts against the total.", "next": "Ask, \"How did you know without drawing?\""},
+    {"see": "Draws and counts, then tells.", "means": "Testing is a right way.", "next": "Ask, \"How can you be sure now?\""},
+    {"see": "Always says that Toy is wrong.", "means": "Toy is often wrong in games.", "next": "Say, \"Toy is right some of the time. Test it.\""},
+    {"see": "Says that Toy is right without testing, and cannot say why.", "means": "Your child may trust Toy.", "next": "Ask, \"How many dots will there be with Toy's number?\" Then draw them."},
+    {"see": "Counts only the new dots.", "means": "Your child may be leaving out the {a} that were there already.", "next": "Draw a ring round the {a}, say that these count too, and count them all."}
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."},
+  "number-under-the-cup": {"title": "Under the cup",
+   "materials": "Paper, a crayon, a small slip of paper and a paper cup.",
+   "setup": "Write this in big print, leaving a gap where the blank is: {eq}. While your child looks away, write {n} on the slip, lay it in the gap and put the cup over it. Read the line aloud, saying \"something\" for the cup.",
+   "say": "\"Which number is under the cup? How did you find out?\" When your child has told you, your child lifts the cup. Read it all together and ask, \"Is it the same number on both sides?\" The answer is {n}. Then your child hides a number for you.",
+   "watch": [
+    {"see": "Says {n} and tells how.", "means": "Your child may see which part is missing, wherever the cup stands.", "next": "Ask, \"Could we put the cup over another number? How would you find that one?\""},
+    {"see": "Counts up, takes away or tries numbers.", "means": "All three are right ways.", "next": "Ask, \"Do you know another way?\""},
+    {"see": "Says {lure}.", "means": "Your child may be adding the two numbers that can be seen.", "next": "Say, \"{t} is all of it. Can one part be more than that?\""},
+    {"see": "Says {x} or {t}.", "means": "Your child may be reading out a number that is there.", "next": "Say, \"We can see this one. Which one is hiding?\""},
+    {"see": "Says that it is written the wrong way.", "means": "The total may come first, and the empty place may come first too.", "next": "Read it as \"this is the same as that\", and act it out with fingers."}
+   ],
+   "safety": "Keep the slip of paper out of mouths. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "5 + [cup] = 8": "5 + ___ = 8",
+    "[cup] + 4 = 9": "___ + 4 = 9",
+    "9 = 6 + [cup]": "9 = 6 + ___",
+    "7 + [cup] = 12": "7 + ___ = 12",
+    "11 = [cup] + 3": "11 = ___ + 3",
+    "[cup] + 2 = 10": "___ + 2 = 10"
+   }},
+  "my-secret-number": {"title": "My secret number",
+   "materials": "Just your voices.",
+   "setup": "Play anywhere. Your child may use fingers.",
+   "say": "\"I have a secret number. I add {p} to it. Now I have {t}.\" Ask, \"What was my secret number? How did you find out?\" The answer is {s}. One way is to take {p} off {t}. Another is to ask what goes with {p} to make {t}. Then your child has a secret number for you, and you tell aloud how you find it.",
+   "watch": [
+    {"see": "Says {s} and tells how.", "means": "Your child may be going back from the end to the start.", "next": "Ask, \"What if I had taken {p} away instead and still had {t}?\""},
+    {"see": "Tries a number, adds {p} and tries again.", "means": "It is a good way.", "next": "Ask, \"Was that one too big or too small?\""},
+    {"see": "Says {u}.", "means": "Your child may be adding because the story says \"add\".", "next": "Test it together: \"{u}, and {p} more, is that {t}?\""},
+    {"see": "Tells you the secret number at once on your child's own turn.", "means": "Secrets are hard to keep.", "next": "Let your child whisper it to a toy first."},
+    {"see": "Loses the numbers.", "means": "Three things are a lot to hold in mind.", "next": "Say it again and show {p} on your fingers."}
+   ],
+   "safety": "On a walk, hold hands near streets."},
+  "and-how-many-more": {"title": "And how many more", "about": "This checks whether your child can pick the missing number in a written sum."}
+ }
+}

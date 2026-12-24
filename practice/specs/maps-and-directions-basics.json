@@ -1,0 +1,778 @@
+{
+ "topic": "maps-and-directions-basics",
+ "understand": {
+  "above": "a map is drawn as if seen from straight above; it is simplified: it leaves out most things and keeps what is needed",
+  "key": "symbols stand for things; the key says what they mean; a color or a size is chosen, not copied",
+  "fixed": "north, south, east and west stay where they are when you turn; left and right turn with you",
+  "north": "north is at the top of most maps because people agreed on it; there are old maps with east or south at the top; look for the arrow",
+  "turn": "turn the map until it lies like the place; then everything is easier",
+  "old": "maps are made by people at one time: they can be old or wrong"
+ },
+ "can": {
+  "view": {
+   "claim": "recognize",
+   "does": "tells the view from above from the view from the side"
+  },
+  "turn": {
+   "claim": "recognize",
+   "does": "works out where one faces after turning"
+  },
+  "where": {
+   "claim": "recognize",
+   "does": "works out which way one place lies from another"
+  },
+  "room": {
+   "claim": "transfer",
+   "does": "finds something with a map of a room, also when the map lies the wrong way round"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes a map that somebody else can use"
+  },
+  "north": {
+   "claim": "transfer",
+   "does": "finds north at home and keeps it when turning"
+  }
+ },
+ "errors": {
+  "side-view": {
+   "looks": "takes a view from the side for a map view",
+   "suggests": "we see things from the side all day",
+   "next": "stand up and look straight down on a cup"
+  },
+  "swaps-east-west": {
+   "looks": "mixes up east and west",
+   "suggests": "the two are easily mixed up",
+   "next": "facing north: east is at your right hand; on a north-up map W and E stand as in the word WE"
+  },
+  "swaps-north-south": {
+   "looks": "mixes up north and south",
+   "suggests": "may have turned the wrong way in the mind",
+   "next": "draw the cross with N, E, S, W"
+  },
+  "turns-the-other-way": {
+   "looks": "turns to the other side",
+   "suggests": "left and right are still slow",
+   "next": "stand up and do it with your body"
+  },
+  "thinks-north-moves": {
+   "looks": "thinks that one still faces the same way, or that north turned too",
+   "suggests": "left and right do turn with us",
+   "next": "put a sheet with N on the wall, and turn in front of it"
+  },
+  "looks-from-the-wrong-place": {
+   "looks": "gives the direction from the wrong end",
+   "suggests": "the question names two places",
+   "next": "put your finger on the place after the word from"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "does-not-use-the-text": {
+   "looks": "picks something the text does not say",
+   "suggests": "may be guessing",
+   "next": "draw the places on paper while you listen"
+  },
+  "stops-after-one-turn": {
+   "looks": "gives the direction after a single turn",
+   "suggests": "may have lost the second turn, or turned the wrong way",
+   "next": "do both turns with your body, one after the other"
+  },
+  "one-way-up": {
+   "looks": "thinks that a map must always be held the same way",
+   "suggests": "maps on the wall hang so",
+   "next": "lay the map on the floor and turn it until it fits the room"
+  },
+  "sign-is-a-picture": {
+   "looks": "takes the color or shape of a sign for the look of the thing",
+   "suggests": "many signs look a little like the thing",
+   "next": "ask: what does the key say?"
+  },
+  "map-is-always-right": {
+   "looks": "trusts the map more than what is there",
+   "suggests": "printed things look certain",
+   "next": "ask: when was it made?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "from-above-or-from-the-side",
+   "can": "view",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "view",
+    "groups": {
+     "a": "from straight above",
+     "s": "from the side"
+    },
+    "items": [
+     {
+      "t": "table: a flat rectangle, no legs",
+      "g": "a",
+      "e": {
+       "s": "side-view"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "table: a line with four legs",
+      "g": "s",
+      "w": "r2"
+     },
+     {
+      "t": "tree: a round green blot, no trunk",
+      "g": "a",
+      "e": {
+       "s": "side-view"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "tree: a trunk with a crown on it",
+      "g": "s",
+      "w": "r4"
+     },
+     {
+      "t": "house: the whole roof, no door",
+      "g": "a",
+      "e": {
+       "s": "side-view"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "house: a door, two windows, a chimney on top",
+      "g": "s",
+      "w": "r6"
+     },
+     {
+      "t": "car: a roof with two mirrors sticking out",
+      "g": "a",
+      "e": {
+       "s": "side-view"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "car: two wheels under two doors",
+      "g": "s",
+      "w": "r8"
+     },
+     {
+      "t": "cup: a ring with a small handle",
+      "g": "a",
+      "e": {
+       "s": "side-view"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "cup: straight walls, a flat bottom",
+      "g": "s",
+      "w": "r10"
+     },
+     {
+      "t": "chair: a square with a thin bar at one edge",
+      "g": "a",
+      "e": {
+       "s": "side-view"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "chair: a tall back, a seat, two legs",
+      "g": "s",
+      "w": "r12"
+     },
+     {
+      "t": "pond: a blue shape with a wavy edge",
+      "g": "a",
+      "e": {
+       "s": "side-view"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "pond: a thin blue line with reeds standing up",
+      "g": "s",
+      "w": "r14"
+     },
+     {
+      "t": "person: a head and two shoulders, no face",
+      "g": "a",
+      "e": {
+       "s": "side-view"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "person: a face, a coat, two boots",
+      "g": "s",
+      "w": "r16"
+     },
+     {
+      "t": "bridge: a strip that crosses the river",
+      "g": "a",
+      "e": {
+       "s": "side-view"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "bridge: an arch with water under it",
+      "g": "s",
+      "w": "r18"
+     },
+     {
+      "t": "bed: a rectangle with a pillow at one end",
+      "g": "a",
+      "e": {
+       "s": "side-view"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "bed: a blanket that hangs down, feet below",
+      "g": "s",
+      "w": "r20"
+     }
+    ]
+   }
+  },
+  {
+   "id": "turn-and-look",
+   "can": "turn",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "turn",
+    "items": [
+     {
+      "id": "northright",
+      "show": "You face north. You turn right by a quarter.",
+      "a": "East",
+      "no": {
+       "West": "turns-the-other-way",
+       "North": "thinks-north-moves"
+      }
+     },
+     {
+      "id": "northleft",
+      "show": "You face north. You turn left by a quarter.",
+      "a": "West",
+      "no": {
+       "East": "turns-the-other-way",
+       "North": "thinks-north-moves"
+      }
+     },
+     {
+      "id": "eastright",
+      "show": "You face east. You turn right by a quarter.",
+      "a": "South",
+      "no": {
+       "North": "turns-the-other-way",
+       "East": "thinks-north-moves"
+      }
+     },
+     {
+      "id": "eastleft",
+      "show": "You face east. You turn left by a quarter.",
+      "a": "North",
+      "no": {
+       "South": "turns-the-other-way",
+       "East": "thinks-north-moves"
+      }
+     },
+     {
+      "id": "southright",
+      "show": "You face south. You turn right by a quarter.",
+      "a": "West",
+      "no": {
+       "East": "turns-the-other-way",
+       "South": "thinks-north-moves"
+      }
+     },
+     {
+      "id": "southleft",
+      "show": "You face south. You turn left by a quarter.",
+      "a": "East",
+      "no": {
+       "West": "turns-the-other-way",
+       "South": "thinks-north-moves"
+      }
+     },
+     {
+      "id": "westright",
+      "show": "You face west. You turn right by a quarter.",
+      "a": "North",
+      "no": {
+       "South": "turns-the-other-way",
+       "West": "thinks-north-moves"
+      }
+     },
+     {
+      "id": "westleft",
+      "show": "You face west. You turn left by a quarter.",
+      "a": "South",
+      "no": {
+       "North": "turns-the-other-way",
+       "West": "thinks-north-moves"
+      }
+     },
+     {
+      "id": "northaround",
+      "show": "You face north. You turn halfway around, so that you look behind you.",
+      "a": "South",
+      "no": {
+       "North": "thinks-north-moves",
+       "East": "turns-the-other-way"
+      }
+     },
+     {
+      "id": "eastaround",
+      "show": "You face east. You turn halfway around, so that you look behind you.",
+      "a": "West",
+      "no": {
+       "East": "thinks-north-moves",
+       "South": "turns-the-other-way"
+      }
+     },
+     {
+      "id": "southaround",
+      "show": "You face south. You turn halfway around, so that you look behind you.",
+      "a": "North",
+      "no": {
+       "South": "thinks-north-moves",
+       "West": "turns-the-other-way"
+      }
+     },
+     {
+      "id": "westaround",
+      "show": "You face west. You turn halfway around, so that you look behind you.",
+      "a": "East",
+      "no": {
+       "West": "thinks-north-moves",
+       "North": "turns-the-other-way"
+      }
+     },
+     {
+      "id": "northback",
+      "show": "You face north. You turn right by a quarter, and then left by a quarter.",
+      "a": "North",
+      "no": {
+       "East": "stops-after-one-turn",
+       "West": "stops-after-one-turn"
+      }
+     },
+     {
+      "id": "eastback",
+      "show": "You face east. You turn right by a quarter, and then left by a quarter.",
+      "a": "East",
+      "no": {
+       "South": "stops-after-one-turn",
+       "North": "stops-after-one-turn"
+      }
+     },
+     {
+      "id": "southback",
+      "show": "You face south. You turn right by a quarter, and then left by a quarter.",
+      "a": "South",
+      "no": {
+       "West": "stops-after-one-turn",
+       "East": "stops-after-one-turn"
+      }
+     },
+     {
+      "id": "westback",
+      "show": "You face west. You turn right by a quarter, and then left by a quarter.",
+      "a": "West",
+      "no": {
+       "North": "stops-after-one-turn",
+       "South": "stops-after-one-turn"
+      }
+     },
+     {
+      "id": "northns",
+      "show": "A sign with an N hangs on the north wall. You face north. Then you turn this way and that, and stop facing east.",
+      "a": "At the sign, as before",
+      "no": {
+       "In front of you": "thinks-north-moves",
+       "Behind you": "thinks-north-moves"
+      }
+     },
+     {
+      "id": "southns",
+      "show": "A sign with an N hangs on the north wall. You face south. Then you turn this way and that, and stop facing east.",
+      "a": "At the sign, as before",
+      "no": {
+       "In front of you": "thinks-north-moves",
+       "Behind you": "thinks-north-moves"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-way-from-here",
+   "can": "where",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "way",
+    "items": [
+     {
+      "id": "schoollake",
+      "show": "The school is north of the park. The park is north of the lake.",
+      "a": "South",
+      "no": {
+       "North": "looks-from-the-wrong-place",
+       "East": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "millfarm",
+      "show": "The mill is south of the bridge. The bridge is south of the farm.",
+      "a": "South",
+      "no": {
+       "North": "looks-from-the-wrong-place",
+       "West": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "librarymuseum",
+      "show": "The library is east of the pool. The pool is east of the museum.",
+      "a": "East",
+      "no": {
+       "West": "looks-from-the-wrong-place",
+       "North": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "harborstation",
+      "show": "The harbor is west of the market. The market is west of the station.",
+      "a": "East",
+      "no": {
+       "West": "looks-from-the-wrong-place",
+       "South": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "cabincave",
+      "show": "The cabin is north of the spring. The spring is north of the cave.",
+      "a": "North",
+      "no": {
+       "South": "looks-from-the-wrong-place",
+       "East": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "bakeryzoo",
+      "show": "The bakery is west of the bank. The bank is west of the zoo.",
+      "a": "West",
+      "no": {
+       "East": "looks-from-the-wrong-place",
+       "South": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "mapeast",
+      "show": "A map has north at the top. The church stands right beside the pond, on its right-hand side.",
+      "a": "East",
+      "no": {
+       "West": "swaps-east-west",
+       "North": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "mapwest",
+      "show": "A map has north at the top. The barn is to the left of the well.",
+      "a": "West",
+      "no": {
+       "East": "swaps-east-west",
+       "South": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "mapsouth",
+      "show": "A map has south at the top. An arrow shows it. The hill is above the town on the paper.",
+      "a": "South",
+      "no": {
+       "North": "swaps-north-south",
+       "East": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "flip",
+      "show": "Ann holds her map upside down, so that it lies just like the street in front of her. Ben says: “That is wrong.”",
+      "a": "One may turn a map to match the place.",
+      "no": {
+       "North must point away from you.": "one-way-up",
+       "The words must stand upright.": "one-way-up"
+      }
+     },
+     {
+      "id": "key",
+      "show": "On a map a red square means a school. Tom looks for a red building and finds none.",
+      "a": "The red is only a sign on the map.",
+      "no": {
+       "The school has been painted over.": "sign-is-a-picture",
+       "All schools here must be closed.": "sign-is-a-picture"
+      }
+     },
+     {
+      "id": "old",
+      "show": "The map shows a footbridge. At the river there is none. The map is from 1998.",
+      "a": "Something changed since the map was made.",
+      "no": {
+       "You must be standing in the wrong country.": "map-is-always-right",
+       "A map cannot be wrong, so look again.": "map-is-always-right"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "hidden-by-a-map",
+   "can": "room",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "how": [
+      "upside down",
+      "turned sideways, with the door at the left edge",
+      "without a word about how it lies"
+     ]
+    }
+   },
+   "materials": "paper, pencil | a small thing to hide, too big to swallow",
+   "setup": "you draw a simple map of the room from above: walls, door, window, table, bed or sofa | hide the thing while child waits in the next room, and mark the place with an X",
+   "ask": "round 1: hand over the map so that it lies like the room; child finds the thing | round 2: hide it again and hand over the map {how} | before child runs: ask: where are we on this map? where is the door? | then swap: child hides it and draws the X | ask: what did you do with the map so that it fitted?",
+   "watch": [
+    {
+     "see": "turns the map until it fits the room",
+     "means": "just what good map readers do",
+     "next": "ask: could you do it without turning it?"
+    },
+    {
+     "see": "runs to the wrong side",
+     "means": "the map lies the other way round",
+     "next": "say: put your finger on the door on the map; now point to the real door"
+    },
+    {
+     "see": "looks everywhere without the map",
+     "means": "quicker for some",
+     "next": "hide it in a place one would never guess"
+    },
+    {
+     "see": "puts the X beside the right thing, a little off",
+     "means": "quite good",
+     "next": "ask: nearer to the wall or to the door?"
+    }
+   ],
+   "safety": "hide it low down and in the open: nothing on shelves to climb, near a stove, a window or a cord | clear the floor"
+  },
+  {
+   "id": "a-map-that-works",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "one room",
+      "the inside of a drawer or a refrigerator shelf",
+      "a made-up island",
+      "the way from the bed to the breakfast table"
+     ]
+    }
+   },
+   "materials": "paper, pencils, a ruler if you like",
+   "setup": "the place: {place} | the map is for somebody who has never been there",
+   "ask": "child stands up and looks down on things: what does a table look like to a fly on the ceiling? | first draws the walls or edges, then the large things, then the small ones | leaves out what nobody needs | adds a key: at least three signs | then you use the map: do exactly what it shows, and show where you go wrong | child mends the map | ask: what did you leave out, and why?",
+   "watch": [
+    {
+     "see": "draws the table with legs or the house with a door",
+     "means": "mixes both views",
+     "next": "put a cup on the floor and look straight down on it"
+    },
+    {
+     "see": "leaves out small things on purpose",
+     "means": "knows that a map is chosen",
+     "next": "ask: for whom would you put them in?"
+    },
+    {
+     "see": "sizes do not fit",
+     "means": "hard at first",
+     "next": "ask: which is longer, the bed or the table? count the steps"
+    },
+    {
+     "see": "gives a sign a meaning in the key",
+     "means": "has understood signs",
+     "next": "swap the signs: does it still work?"
+    }
+   ],
+   "safety": "a real map of your home is not for posting or for people you do not know"
+  },
+  {
+   "id": "north-at-home",
+   "can": "north",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "turn": [
+      "a quarter turn to the right, three times",
+      "half a turn, then a quarter to the left",
+      "walk in a circle and stop when I say stop",
+      "lie down on your back with your feet to the north"
+     ]
+    }
+   },
+   "materials": "a compass or the compass on a phone, held by you | four slips: N, E, S, W | tape",
+   "setup": "find north with the compass, away from metal and loudspeakers | child sticks N on that wall, then thinks: where do E, S and W go? (clockwise: north, east, south, west)",
+   "ask": "stand in the middle, face north: what is at your right hand? | then do this: {turn} | after each turn ask: where is north? where is your right hand? which of the two has moved? | then use it: is the door north or south of the bed? which way does the window look? | how could you check it in the morning? (the sun comes up roughly in the east: look at which side is bright, never at the sun)",
+   "watch": [
+    {
+     "see": "points to N without looking at the sheet",
+     "means": "has it in the mind",
+     "next": "ask: which way is the next town?"
+    },
+    {
+     "see": "says north is always in front",
+     "means": "mixes it with forward",
+     "next": "turn and look at the slip together"
+    },
+    {
+     "see": "says north is up",
+     "means": "from the map on the wall",
+     "next": "lay a map on the floor so that its N points to your N"
+    },
+    {
+     "see": "mixes east and west",
+     "means": "the most usual slip",
+     "next": "with north at the top W and E spell WE"
+    }
+   ],
+   "safety": "no spinning until dizzy; clear the floor | never look at the sun, not at sunrise either"
+  }
+ ],
+ "left_out": {
+  "the way to child’s own home on a drawing that others see": "the address stays private",
+  "a walk alone with a map": "a grown-up goes along",
+  "compass needle and true north": "later; they differ a little",
+  "north by the sun": "only roughly, and nobody looks at the sun"
+ },
+ "sources": [
+  "https://www.ldeo.columbia.edu/~kastens/spatial/mapskills/index.html",
+  "https://en.wikipedia.org/wiki/South-up_map_orientation",
+  "https://en.wikipedia.org/wiki/Cardinal_direction"
+ ],
+ "lines": {
+  "view": "where was this drawn from?",
+  "view.r1": "from above the top hides the legs",
+  "view.r2": "one sees legs only from the side",
+  "view.r3": "from above the leaves hide the trunk",
+  "view.r4": "one sees the trunk from the side",
+  "view.r5": "doors are in the walls, and from above one sees the roof",
+  "view.r6": "walls, doors and windows are seen from the side",
+  "view.r7": "a bird sees the roof",
+  "view.r8": "wheels touch the ground and are seen from the side",
+  "view.r9": "one looks down into it",
+  "view.r10": "the bottom is only seen as a line from the side",
+  "view.r11": "the bar is the back, seen from its top edge",
+  "view.r12": "the legs show that we stand beside it",
+  "view.r13": "one sees the whole shape of the water",
+  "view.r14": "from the side the water looks like a line",
+  "view.r15": "the head hides the rest",
+  "view.r16": "a face is seen from in front or from the side",
+  "view.r17": "from above one sees the way over the water",
+  "view.r18": "the arch is seen from the bank",
+  "view.r19": "the pillow lies on top",
+  "view.r20": "the feet of the bed are seen from the side",
+  "turn.northright": "where do you look now?",
+  "turn.northright.why": "facing north, east is at your right hand and west at your left",
+  "turn.northleft": "where do you look now?",
+  "turn.northleft.why": "facing north, east is at your right hand and west at your left",
+  "turn.eastright": "where do you look now?",
+  "turn.eastright.why": "facing east, south is at your right hand and north at your left",
+  "turn.eastleft": "where do you look now?",
+  "turn.eastleft.why": "facing east, south is at your right hand and north at your left",
+  "turn.southright": "where do you look now?",
+  "turn.southright.why": "facing south, west is at your right hand and east at your left",
+  "turn.southleft": "where do you look now?",
+  "turn.southleft.why": "facing south, west is at your right hand and east at your left",
+  "turn.westright": "where do you look now?",
+  "turn.westright.why": "facing west, north is at your right hand and south at your left",
+  "turn.westleft": "where do you look now?",
+  "turn.westleft.why": "facing west, north is at your right hand and south at your left",
+  "turn.northaround": "where do you look now?",
+  "turn.northaround.why": "south lies straight behind you when you face north",
+  "turn.eastaround": "where do you look now?",
+  "turn.eastaround.why": "west lies straight behind you when you face east",
+  "turn.southaround": "where do you look now?",
+  "turn.southaround.why": "north lies straight behind you when you face south",
+  "turn.westaround": "where do you look now?",
+  "turn.westaround.why": "east lies straight behind you when you face west",
+  "turn.northback": "where do you look now?",
+  "turn.northback.why": "the second turn undoes the first",
+  "turn.eastback": "where do you look now?",
+  "turn.eastback.why": "the second turn undoes the first",
+  "turn.southback": "where do you look now?",
+  "turn.southback.why": "the second turn undoes the first",
+  "turn.westback": "where do you look now?",
+  "turn.westback.why": "the second turn undoes the first",
+  "turn.northns": "where is north now?",
+  "turn.northns.why": "north does not turn with you; facing east it is at your left hand",
+  "turn.southns": "where is north now?",
+  "turn.southns.why": "north does not turn with you; facing east it is at your left hand",
+  "way.schoollake": "you are at the school: which way is the lake?",
+  "way.schoollake.why": "going from the lake you go north to the park and on north to the school; so the way back is south",
+  "way.millfarm": "you are at the farm: which way is the mill?",
+  "way.millfarm.why": "going from the farm you go south to the bridge and on south to the mill",
+  "way.librarymuseum": "you are at the museum: which way is the library?",
+  "way.librarymuseum.why": "going from the museum you go east to the pool and on east to the library",
+  "way.harborstation": "you are at the harbor: which way is the station?",
+  "way.harborstation.why": "going from the station you go west to the market and on west to the harbor; so the way back is east",
+  "way.cabincave": "you are at the cave: which way is the cabin?",
+  "way.cabincave.why": "going from the cave you go north to the spring and on north to the cabin",
+  "way.bakeryzoo": "you are at the zoo: which way is the bakery?",
+  "way.bakeryzoo.why": "going from the zoo you go west to the bank and on west to the bakery",
+  "way.mapeast": "which way is the church from the pond?",
+  "way.mapeast.why": "with north at the top, east is on the right",
+  "way.mapwest": "which way is the barn from the well?",
+  "way.mapwest.why": "with north at the top, west is on the left",
+  "way.mapsouth": "which way is the hill from the town?",
+  "way.mapsouth.why": "the arrow decides, not the edge of the paper; there are such maps",
+  "way.flip": "what is right?",
+  "way.flip.why": "then left on the map is left in the street; good map readers do this",
+  "way.key": "why does he find no red building?",
+  "way.key.why": "the key says what a sign means; each map chooses its own",
+  "way.old": "what is most likely?",
+  "way.old.why": "a map shows a place as it was when it was made"
+ }
+}

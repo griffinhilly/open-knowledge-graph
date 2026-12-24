@@ -1,0 +1,333 @@
+{
+ "topic": "how-instruments-make-sound",
+ "understand": {
+  "shake": "instruments sound because something shakes very fast: a skin, a string, metal, wood or the air inside | the word for this is vibrate",
+  "stop": "when the shaking stops, the sound soon stops",
+  "bigger": "a bigger shake is often louder | a quicker shake sounds higher, a slower one lower",
+  "travel": "the shaking passes through the air to our ears | it goes through wood and other things too",
+  "see": "often too small or too quick to see; you can sometimes feel it or see what it does to something light",
+  "electric": "some keyboards need electricity; there a loudspeaker does the shaking"
+ },
+ "can": {
+  "see": {
+   "claim": "recognize",
+   "does": "sees or shows that something wobbles while it sounds"
+  },
+  "cause": {
+   "claim": "explain",
+   "does": "says that a tap shakes the box and the box moves the paper"
+  },
+  "travel": {
+   "claim": "recognize",
+   "does": "finds that sound comes through wood too"
+  },
+  "change": {
+   "claim": "explain",
+   "does": "guesses and checks what a shorter or longer end does"
+  },
+  "part": {
+   "claim": "transfer",
+   "does": "shows what the player does and what shakes in different instruments"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "wobbling-ruler",
+   "can": "see",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "first": [
+      "watch the free end",
+      "listen with your eyes closed, then watch"
+     ],
+     "push": [
+      "a tiny push",
+      "a slightly bigger push"
+     ]
+    }
+   },
+   "materials": "a plastic or wooden ruler that bends, about 30 cm or 12 inches long | a firm table",
+   "setup": "ruler flat on the table, a bit less than half of it out past the edge | adult presses the other end down hard, close to the edge | adult tries it first: you want a twang; if you hear only rattling, press harder; if you hear nearly nothing, let less stick out",
+   "ask": "say: {first} | child gives the free end {push} down and lets go | ask: what did it do? what did you hear? | child may show it with a hand | answer: the end goes up and down very fast, and that makes the sound | then: how can we make it stop? | a finger on it stops both",
+   "watch": [
+    {
+     "see": "shows or says that it wobbles or shakes",
+     "means": "links something moving to the sound",
+     "next": "ask: what else here could we make wobble?"
+    },
+    {
+     "see": "says it looks blurry, or like two rulers",
+     "means": "a true sight | it goes too fast for our eyes",
+     "next": "let more stick out: the wobble is slower and easier to see, though quieter"
+    },
+    {
+     "see": "says the table made the sound",
+     "means": "partly right | the ruler shakes the table too",
+     "next": "lay a hand on the table while it twangs"
+    },
+    {
+     "see": "pushes hard to be loud",
+     "means": "wants a bigger sound",
+     "next": "say: little pushes; the ruler does the rest"
+    },
+    {
+     "see": "no twang comes",
+     "means": "the ruler is loose or too long, not a mistake by child",
+     "next": "press closer to the edge; let less stick out"
+    }
+   ],
+   "safety": "adult holds the ruler down the whole time | plastic or wood that bends, no cracks, no metal | faces well back from the end | push it down a little, never far"
+  },
+  {
+   "id": "jumping-paper",
+   "can": "cause",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "tool": [
+      "one knuckle",
+      "your fingertips",
+      "a wooden spoon"
+     ],
+     "a": [
+      "softly"
+     ],
+     "b": [
+      "firmly"
+     ]
+    },
+    "swap": [
+     "a",
+     "b"
+    ]
+   },
+   "materials": "an empty, closed box of thin cardboard, such as a cereal box | a strip of paper as long as your finger, folded in the middle like a tent | a wooden spoon, if you use one",
+   "setup": "lay the box flat, stand the paper tent on it | adult tries first: if the tent does not move, tap nearer to it or take a thinner box",
+   "ask": "say: we will not touch the tent; what will it do when I tap the box? | child guesses | tap beside it with {tool}, {a}, then {b} | ask: what made the tent move? | answer: the tap shakes the box, the box shakes the tent | a firmer tap makes a bigger shake and a louder sound | then child taps",
+   "watch": [
+    {
+     "see": "says the box shook, bounced or wobbled",
+     "means": "sees what lies between the tap and the jump",
+     "next": "ask: is a real drum like that too? what shakes there?"
+    },
+    {
+     "see": "says: you did it, or: the tapping",
+     "means": "right, and one step is missing",
+     "next": "lay a hand on the box while you tap: what do you feel?"
+    },
+    {
+     "see": "says wind or blowing",
+     "means": "a sensible idea | air can move paper",
+     "next": "test it: tap the side of the box, low down and far from the tent, where no wind can reach; if it still moves, the box shook it; if not, tap a bit more firmly"
+    },
+    {
+     "see": "says it is magic, or just laughs",
+     "means": "surprise comes first",
+     "next": "do it again slowly; let child be the one who taps"
+    },
+    {
+     "see": "knocks the tent off",
+     "means": "tapping close by is hard",
+     "next": "mark a spot for the hand"
+    }
+   ],
+   "safety": "taps, not bangs, not near ears | spoon only on the box"
+  },
+  {
+   "id": "ear-on-the-wood",
+   "can": "travel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "wood": [
+      "a wooden table",
+      "a wooden floor",
+      "a wooden bench"
+     ],
+     "noise": [
+      "a soft scratch with one fingernail",
+      "a tiny tap with one fingertip"
+     ]
+    }
+   },
+   "materials": "{wood}, clean and dry",
+   "setup": "adult an arm's length from child's head | quiet room | adult tries first how soft it can be",
+   "ask": "make {noise} on the wood, with child sitting up | then child lays one ear on the wood, and you do the same again, just as softly | ask: what was different? | answer: with the ear on the wood it is clearer and seems louder; the shaking comes through the wood | then change places",
+   "watch": [
+    {
+     "see": "says it is louder or closer with the ear down",
+     "means": "hears that wood carries sound",
+     "next": "ask: what else could carry it? try a cushion: much less"
+    },
+    {
+     "see": "hears no difference",
+     "means": "it may have been too loud the first time, or the room is noisy",
+     "next": "scratch so softly that sitting up you hardly hear it"
+    },
+    {
+     "see": "looks at your finger",
+     "means": "wants to know what you do",
+     "next": "fine; then try with eyes closed"
+    },
+    {
+     "see": "starts to tap hard",
+     "means": "wants to be heard",
+     "next": "say: tiny ones only, somebody has an ear there"
+    }
+   ],
+   "safety": "never bang or knock hard while an ear is on the wood | nothing goes into the ear | hearing aid: leave this card out, it can whistle when something is close to it | a game, not a hearing test"
+  },
+  {
+   "id": "long-end-short-end",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "show": [
+      "your voice",
+      "a hand held high or low"
+     ]
+    },
+    "rows": [
+     {
+      "start": "about half of the ruler",
+      "then": "only a hand's width",
+      "result": "the wobble gets quicker and the sound higher"
+     },
+     {
+      "start": "only a hand's width",
+      "then": "about half of the ruler",
+      "result": "the wobble gets slower and the sound lower"
+     }
+    ]
+   },
+   "materials": "a plastic or wooden ruler that bends, about 30 cm or 12 inches long | a firm table",
+   "setup": "adult presses the ruler flat, close to the edge | tries both lengths first | sticking out at the start: {start}",
+   "ask": "child pushes the free end down a little and lets go, twice | say: now {then} will stick out; what will the sound do? | child guesses, then tries | show the change with {show} | what happens: {result} | go back and forth a few times",
+   "watch": [
+    {
+     "see": "hears the change and shows it",
+     "means": "notices higher and lower, or quicker and slower",
+     "next": "ask: can we find one in between?"
+    },
+    {
+     "see": "says louder, or bigger",
+     "means": "high and loud get mixed up easily",
+     "next": "sing the two sounds one after the other, both quietly"
+    },
+    {
+     "see": "says only: different",
+     "means": "hears it | the word comes later",
+     "next": "slide your voice from one to the other"
+    },
+    {
+     "see": "guessed something else",
+     "means": "a guess is for testing",
+     "next": "say: now we know; what do you think if it is in between?"
+    },
+    {
+     "see": "there is only rattling",
+     "means": "the ruler is loose, not a mistake by child",
+     "next": "press harder and closer to the edge"
+    }
+   ],
+   "safety": "adult holds the ruler down the whole time | plastic or wood that bends, no cracks, no metal | faces well back from the end | push it down a little, never far"
+  },
+  {
+   "id": "be-the-part-that-shakes",
+   "can": "part",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a drum",
+      "does": "taps it",
+      "shakes": "the skin stretched over the top, and the air inside"
+     },
+     {
+      "thing": "a guitar",
+      "does": "plucks or strums it",
+      "shakes": "the strings, and the wooden body with them"
+     },
+     {
+      "thing": "a flute",
+      "does": "blows across a hole",
+      "shakes": "the air inside"
+     },
+     {
+      "thing": "a bell",
+      "does": "strikes it, or swings it so that something strikes it",
+      "shakes": "the metal of the bell itself"
+     },
+     {
+      "thing": "a rattle with beans inside",
+      "does": "shakes it",
+      "shakes": "the beans jump and hit the walls, and the walls shake"
+     }
+    ]
+   },
+   "materials": "none | a picture or a sound of it, if child has never met {thing}",
+   "setup": "say what it is and act out how it is played | the thing: {thing}",
+   "ask": "say: I am the player, you are {thing} | adult pretends to play | ask: what did I do? | answer: the player {does} | then: which part of you shakes? be that part | answer: {shakes} | then change places",
+   "watch": [
+    {
+     "see": "shows or names a part that shakes",
+     "means": "looks for what moves",
+     "next": "ask: and how would it stop?"
+    },
+    {
+     "see": "tells only what the player does",
+     "means": "the first half | easy to see",
+     "next": "say: yes; and then which bit goes wobble?"
+    },
+    {
+     "see": "says the sound sits inside and comes out",
+     "means": "a common idea",
+     "next": "ask: where is it when nobody plays? feel your throat with and without a hum"
+    },
+    {
+     "see": "says there is nothing in there, for the flute",
+     "means": "air cannot be seen | good thinking",
+     "next": "blow on the back of a hand: something is there"
+    },
+    {
+     "see": "says it has a button or a battery",
+     "means": "true for some instruments",
+     "next": "say: then a loudspeaker does the shaking"
+    }
+   ],
+   "safety": "pretend only"
+  }
+ ],
+ "left_out": {
+  "rubber band, pot lid that is stopped by a hand": "instruments-you-strum has them",
+  "hand on the throat, phone on a box": "ears-and-hearing has them",
+  "which group an instrument belongs to": "instrument-families-hit-shake-blow-strum has it",
+  "tuning fork": "most homes have none",
+  "waves in the air, numbers of shakes": "later science",
+  "screen task": "the point is to see and feel it"
+ }
+}

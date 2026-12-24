@@ -1,0 +1,149 @@
+{
+ "title": "How my body moves",
+ "intro": "Your child is learning that the body bends at joints, where bones meet, and that different joints move in different ways. Some moves we decide on, and some happen by themselves.",
+ "errors": {
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Ask, \"Could you stop doing it right now if you wanted?\""
+  },
+  "by-itself-called-choice": {
+   "means": "Your child may think a person is in charge of every move.",
+   "next": "Ask your child to try to stop their heart by wishing. It goes on."
+  },
+  "choice-called-by-itself": {
+   "means": "Your child may go by how easy it feels. Walking and chewing need little thought, but we start and stop them.",
+   "next": "Ask, \"Can you decide to stop it now?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two neighbors.",
+   "next": "Bend both joints and say which two parts each one joins."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet.",
+   "next": "Find the place on your child's own body and bend it."
+  }
+ },
+ "tasks": {
+  "name-that-joint": {
+   "title": "Name that joint",
+   "about": "Your child knows which joint lies between two parts."
+  },
+  "who-is-in-charge": {
+   "title": "Who is in charge",
+   "about": "Your child tells moves made on purpose from moves the body makes by itself."
+  },
+  "one-joint-on-holiday": {
+   "title": "A joint takes a day off",
+   "materials": "You need {need}.",
+   "setup": "Pick a part your child can bend easily: {joint}. It has a day off, so keep it straight or still, without tying it.",
+   "say": "\"Could you still {job}?\" Try it slowly. \"What did the rest of your body do instead? What does that part do for you all day?\" Usually {result}.",
+   "watch": [
+    {
+     "see": "Says which other joints helped.",
+     "means": "Your child may see movement as teamwork.",
+     "next": "Ask, \"Which joint would be hardest to do without today? Why?\""
+    },
+    {
+     "see": "Bends the resting joint.",
+     "means": "It is habit. We do not notice joints until we stop them.",
+     "next": "Ask for a slow second try, and watch the joint together."
+    },
+    {
+     "see": "Says it was impossible.",
+     "means": "That is fine as a finding.",
+     "next": "Ask, \"Is there an odd way that works?\""
+    },
+    {
+     "see": "Says someone they know moves like that.",
+     "means": "Many people do their day with a stiff or missing joint.",
+     "next": "Listen, and say, \"People find their own good ways.\""
+    }
+   ],
+   "safety": "Tie nothing on, use nothing hot or sharp, and keep off stairs. Stop if it hurts. Leave out a joint that is sore or already stiff. Speak with respect of bodies that move in other ways.",
+   "values": {
+    "the cup does not reach; some people bend the neck and body toward it, or tip the cup from above": "the cup does not reach, and some people bend neck and body toward it or tip it from above",
+    "the leg sticks out in front; the other knee, hips and arms do the work": "the leg sticks out in front, and the other knee, hips and arms do the work",
+    "very hard; some people press it between two straight fingers": "it is very hard, and some people press the pencil between two straight fingers",
+    "the eyes move, or the whole upper body turns": "the eyes move, or the whole upper body turns"
+   }
+  },
+  "straw-finger": {
+   "title": "Straw finger",
+   "materials": "A wide paper straw, child-safe scissors, string longer than the straw, and tape.",
+   "setup": "Flatten the straw a little. Cut {n} small notches in a line on one side, not right through. Thread the string through and tape its end to one tip.",
+   "say": "\"Where will it bend when you pull?\" Hold the bottom end and pull the string. \"Which part is like bone, like a joint, like what pulls a real finger?\" It bends at the notches, toward them. Stiff parts are bones, notches are joints, and the string is the cord a muscle pulls. Then {extra}.",
+   "watch": [
+    {
+     "see": "Says it bends at the notches because the rest is stiff.",
+     "means": "Your child may see why bodies bend at joints.",
+     "next": "Ask, \"What if the notches were on the other side?\""
+    },
+    {
+     "see": "Says the bones bend.",
+     "means": "The whole finger does look curved.",
+     "next": "Lay your own finger beside it and find the straight parts."
+    },
+    {
+     "see": "The straw folds or tears.",
+     "means": "The cut is too deep.",
+     "next": "Cut less than halfway and use a fresh straw."
+    },
+    {
+     "see": "Wants to build a whole hand.",
+     "means": "Good.",
+     "next": "Tape several straws to a card."
+    }
+   ],
+   "safety": "Sit down to cut, with blunt scissors. Never put string around a neck, and put it away after. Straw bits are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "two": "two",
+    "three": "three",
+    "compare with your thumb: two bends you can see above the palm": "compare with a thumb, which has two bends you can see above the palm",
+    "compare with your first finger: it bends at three places, counting where it joins the hand": "compare with a first finger, which bends at three places, counting where it joins the hand"
+   }
+  },
+  "new-kind-of-joint": {
+   "title": "A new kind of joint",
+   "materials": "Paper and pencil.",
+   "setup": "Say, \"Imagine {change}.\" Your child draws or acts it, without forcing any joint.",
+   "say": "\"What would be easier? What would be harder? Would you want it? Why might real bodies not be built that way?\" There is no single right answer. Some ideas: {ideas}.",
+   "watch": [
+    {
+     "see": "Finds something easier and something harder.",
+     "means": "Your child may see that a joint is a trade between more ways to move and more steadiness.",
+     "next": "Ask, \"Which real joint moves most freely? Which is steadier?\""
+    },
+    {
+     "see": "Finds only fun things.",
+     "means": "Your child starts with the fun part.",
+     "next": "Ask, \"Now could you carry a full glass with it?\""
+    },
+    {
+     "see": "Says that is impossible.",
+     "means": "True for us.",
+     "next": "Say, \"We only imagine it. How do an owl's neck or an elephant's trunk do it?\""
+    },
+    {
+     "see": "Tries to push a joint that way.",
+     "means": "Your child wants to feel it.",
+     "next": "Stop, and use a drawing or a doll."
+    }
+   ],
+   "safety": "Never bend a joint farther than it goes by itself, and never bend someone else's.",
+   "values": {
+    "easier: scratch your back; harder: lift a heavy bag or lean on your hands, since the arm would give way": "scratching your back gets easier, but lifting a heavy bag or leaning on your hands gets harder, as the arm would give way",
+    "easier: odd ways to sit; harder: standing still, since a knee could fold either way": "you could sit in odd ways, but standing still is harder, as a knee could fold either way",
+    "easier: pushing a button; harder: holding a pencil, a spoon or a hand": "pushing a button is easier, but holding a pencil, a spoon or a hand is harder",
+    "easier: hardly anything; harder: crossing a road, since you must turn your whole body to look": "hardly anything gets easier, and crossing a road is harder, as you must turn your whole body to look"
+   }
+  }
+ },
+ "lines": {
+  "joins": "Which joint is it? Tap one. Then tap the check mark.",
+  "joins.flip": "What does this joint join? Tap one. Then tap the check mark.",
+  "joins.why": "A joint is where bones meet. Feel both parts and move them gently.",
+  "purpose": "Do you make this move on purpose, or does your body do it by itself? Tap one. Then tap the check mark.",
+  "purpose.on": "You decide to start this, and you can decide to stop.",
+  "purpose.self": "Your body does this without waiting for you to decide."
+ }
+}

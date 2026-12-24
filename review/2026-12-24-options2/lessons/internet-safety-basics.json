@@ -1,0 +1,11 @@
+{
+ "id": "internet-safety-basics",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Your friend is correct — HTTPS guarantees the site is legitimate\", \"HTTPS means your connection is encrypted, but the site itself could still be malicious\", \"HTTPS is only important for banking sites, not general browsing\", \"The padlock icon means the site has been verified by the government\"]",
+   "new": "  options: [\"Your friend is correct — HTTPS guarantees the site is legitimate\", \"It is encrypted, but the site itself could still be malicious\", \"HTTPS is only important for banking sites, not general browsing\", \"The padlock icon means the site has been verified by the government\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "sharing-feelings-with-trusted-adults",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Solving everything alone\", \"Letting a grown-up know how you feel inside\", \"Guessing how the grown-up feels\", \"Pretending to be happy\"]",
+   "new": "  options: [\"Solving everything alone\", \"Letting a grown-up know how you feel inside\", \"Guessing how the grown-up feels inside\", \"Pretending to be happy\"]",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"Only by talking with words\", \"By talking, drawing pictures, pointing, or showing with your body\", \"You should never share feelings\", \"Only with friends, never adults\"]",
+   "new": "  options: [\"Only by talking out loud with words\", \"By talking, drawing, pointing or showing\", \"You should never share feelings\", \"Only with friends, never adults\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "title": "Mixing colors",
+ "intro": "Your child is learning that two paints mixed make a new color, that the amount of each changes it, and that white makes a paint paler. Many colors together usually make brown or gray, and mixed paint cannot be pulled apart by hand. Real paints differ, so red and blue may give a dull or brownish purple.",
+ "errors": {},
+ "tasks": {
+  "guess-the-mix": {
+   "title": "Guess the mix",
+   "materials": "Today's colors are {a} and {b}. You need {kind}.",
+   "setup": "To get ready, {set}.",
+   "say": "\"What will happen if these two mix?\" Any guess is welcome. Help your child mix slowly: {mix}. \"What happened?\" The usual result is {makes}. For you, {also}. If yours comes out another way, say so, because paints differ.",
+   "watch": [
+    {
+     "see": "Names the color it turns into.",
+     "means": "Your child may remember it, or may have seen it before.",
+     "next": "Mix a different pair."
+    },
+    {
+     "see": "Says one of the two colors you started with.",
+     "means": "Your child may expect the stronger one to win.",
+     "next": "Mix again very slowly and watch. Try the same pair again tomorrow."
+    },
+    {
+     "see": "Names a favorite color.",
+     "means": "Your child may be wishing rather than predicting.",
+     "next": "Mix and see, and say what each of you guessed."
+    },
+    {
+     "see": "Has no guess.",
+     "means": "Your child may not have words for it yet.",
+     "next": "Look around the room and point to something you think it will match."
+    }
+   ],
+   "safety": "Use washable, child-safe paint, which is not for eating. Wash hands after. Food coloring stains skin and cloth, and is not for drinking in this game. Wipe up spills. With water, stay beside your child and empty the cups after.",
+   "values": {
+    "put a dab of each side by side, not touching": "put a dab of each color side by side, not touching",
+    "the two cups side by side, the empty one in front": "put the two colored cups side by side with the empty one in front",
+    "food coloring, a few drops in each of two clear plastic cups of water, and an empty clear cup": "food coloring, with a few drops in each of two clear plastic cups of water, and an empty clear cup"
+   }
+  },
+  "which-two-made-it": {
+   "title": "Which two made it",
+   "materials": "You need washable paint in red, yellow, blue and white, and a white plate.",
+   "setup": "While your child looks away, mix some {goal} yourself from these same paints. Put a clean dab on the plate and hide the mess. With purple, try the mix before the game. If it comes out brown, choose another color. Set the four paints in a row.",
+   "say": "\"I made this from two of these. Which two?\" Your child picks two, mixes them and looks. The answer is {parents}. The match need not be exact.",
+   "watch": [
+    {
+     "see": "Picks both and mixes to check.",
+     "means": "Your child may know which two make it.",
+     "next": "Swap, so your child mixes a secret color for you."
+    },
+    {
+     "see": "Gets one of the two.",
+     "means": "Your child is part of the way there.",
+     "next": "Keep that one and try it with each of the others."
+    },
+    {
+     "see": "Picks two others, or only one.",
+     "means": "Your child may be guessing.",
+     "next": "Mix them anyway and ask, \"What did we get?\" Then try again."
+    },
+    {
+     "see": "Asks for a pot of that color.",
+     "means": "Your child may think colors only come ready made.",
+     "next": "Mix it again slowly while your child watches."
+    }
+   ],
+   "safety": "Use washable, child-safe paint, which is not for eating. Wash hands after. Wipe up spills."
+  },
+  "one-more-dab": {
+   "title": "One more dab",
+   "materials": "You need {first} and {second} washable paint, a plate or cardboard that {first} shows up on, and a brush or a finger.",
+   "setup": "Start with a big spoonful of {first}. Leave a dab of it at the edge so you can compare.",
+   "say": "Before each dab ask, \"What will one more bit of {second} do?\" Your child adds a tiny dab and mixes. Put a spot of each new color in a row. For you, the row may go: {goes}. Then ask, \"Which spot has the most {second}? Which has least?\"",
+   "watch": [
+    {
+     "see": "Says it will get darker, stronger or more like the second color.",
+     "means": "Your child is linking amount to color.",
+     "next": "Ask, \"How could we go back the other way?\" More {first} moves it back toward {first}, but never all the way."
+    },
+    {
+     "see": "Points to the right ends of the row.",
+     "means": "Your child may read the row as less to more, or may only recall which came last.",
+     "next": "Make one more spot out of sight and ask where it belongs in the row."
+    },
+    {
+     "see": "Tips in a lot at once.",
+     "means": "More is tempting.",
+     "next": "Start a new spoonful and compare the two plates."
+    },
+    {
+     "see": "Says each spot is a new color with its own name.",
+     "means": "Your child sees the steps clearly.",
+     "next": "Collect the names."
+    }
+   ],
+   "safety": "Use washable, child-safe paint, which is not for eating. Wash hands after. Wipe up spills."
+  },
+  "get-close-to-this": {
+   "title": "Get close to this",
+   "materials": "You need {target}, in a color you can get near, so nothing neon or shiny. You also need washable paint in red, yellow, blue, white and a little black, and a white plate.",
+   "setup": "Lay {target} beside the plate, where paint will not touch it.",
+   "say": "\"Can we make a color close to this one?\" and \"What shall we start with?\" After each mix, hold them side by side and ask, \"What does it need now?\" There is no exact answer. Stop when your child says it is close enough.",
+   "watch": [
+    {
+     "see": "Looks, adds and looks again.",
+     "means": "Your child is changing the plan by what their eyes say.",
+     "next": "Try another part of the same thing."
+    },
+    {
+     "see": "Adds colors without comparing.",
+     "means": "The mixing is the fun.",
+     "next": "Put a dab right beside it and ask, \"Lighter or darker?\""
+    },
+    {
+     "see": "It turns brown, and the thing is not brown.",
+     "means": "Often three colors have met. With some paints, red and blue alone can do it too.",
+     "next": "Keep the brown, and start a clean spot with two colors, the paler one first."
+    },
+    {
+     "see": "Is unhappy that it is not the same.",
+     "means": "Your child wants it exact.",
+     "next": "Say, \"Paint makers find this hard too. Which one is nearest?\""
+    }
+   ],
+   "safety": "Use washable, child-safe paint, which is not for eating. Wash hands after. Wipe up spills. Use leaves only from a plant you know is safe. For fruit, use a piece of peel already taken off, and nobody eats it after. Use a stone too big to fit in a mouth."
+  },
+  "can-we-get-it-back": {
+   "title": "Can we get it back",
+   "materials": "You need dabs of red, yellow and blue washable paint, any others you have, and {surface}.",
+   "setup": "Put the dabs apart from each other, about the same size.",
+   "say": "\"What will we get if we mix them all?\" Your child mixes. The usual result is brown, gray or a dark muddy color. \"How could we get the {one} back?\" Let your child try. We cannot take it out again. We can take a fresh dab from the pot.",
+   "watch": [
+    {
+     "see": "Says it cannot come back, or gets fresh paint.",
+     "means": "Your child may know that mixing goes one way.",
+     "next": "Ask, \"What else cannot be unmixed?\" Milk in a drink is one."
+    },
+    {
+     "see": "Tries to scrape or wash it out.",
+     "means": "Your child is testing the idea.",
+     "next": "Let it run, and ask what came off."
+    },
+    {
+     "see": "Adds more {one}.",
+     "means": "A clever try. It shifts the mix but does not undo it.",
+     "next": "Say what changed."
+    },
+    {
+     "see": "Expected a rainbow.",
+     "means": "Your child knows a rainbow has many colors.",
+     "next": "Lay fresh dabs side by side, not mixed, and compare."
+    }
+   ],
+   "safety": "Use washable, child-safe paint, which is not for eating. Wash hands after. Wipe up spills."
+  }
+ }
+}

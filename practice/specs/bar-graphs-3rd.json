@@ -1,0 +1,547 @@
+{
+ "topic": "bar-graphs-3rd",
+ "understand": {
+  "step": "often only some lines have a number: share out the distance between two numbers to find what one line is worth",
+  "same": "the same numbers can look high or flat, only because the step is different",
+  "why": "a large step makes large numbers fit on a page, but hides small differences",
+  "half": "halfway between two lines is half a step",
+  "compare": "compare the numbers, not the pictures, when two graphs have different steps"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads and compares bars with lines worth 4, 20 or 100"
+  },
+  "step": {
+   "claim": "produce",
+   "does": "finds what one line is worth when not all have a number"
+  },
+  "two": {
+   "claim": "explain",
+   "does": "sees that two graphs show the same numbers"
+  },
+  "who": {
+   "claim": "explain",
+   "does": "judges how somebody read a bar and says what went wrong"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "makes a graph of large numbers with a step that fits"
+  }
+ },
+ "errors": {
+  "counts-the-lines": {
+   "looks": "counts lines, not what they are worth",
+   "suggests": "may take each line for 1",
+   "next": "say what the first line above 0 is worth, then count up by that"
+  },
+  "reads-the-wrong-bar": {
+   "looks": "gives the number of another bar",
+   "suggests": "may slip to the next bar",
+   "next": "put a finger on the name and go straight up"
+  },
+  "one-line-off": {
+   "looks": "one line too high or too low",
+   "suggests": "may slip while going across from the top of the bar",
+   "next": "lay a ruler from the top of the bar to the numbers"
+  },
+  "adds-instead": {
+   "looks": "adds two numbers where that is not asked",
+   "suggests": "may take the numbers and add them",
+   "next": "ask: what happens here? act it out or draw it"
+  },
+  "reads-one-bar": {
+   "looks": "gives the taller bar",
+   "suggests": "may stop after the first number",
+   "next": "ask: and the other one?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks an answer that is close to the right one",
+   "suggests": "may have the idea, with a slip on the way",
+   "next": "work it out again and say each step"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer that does not belong",
+   "suggests": "may be a guess",
+   "next": "do one together first"
+  }
+ },
+ "lines": {
+  "worth": "How much is one step worth?",
+  "worth.why": "share the last number out over the steps: the steps must add up to it"
+ },
+ "tasks": [
+  {
+   "id": "steps-of-four-twenty-hundred",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "barGraph",
+   "params": {
+    "labels": [
+     "soccer",
+     "tennis",
+     "chess",
+     "judo",
+     "golf",
+     "hockey"
+    ],
+    "scale": [
+     4,
+     20,
+     100
+    ],
+    "tall": [
+     2,
+     8
+    ],
+    "asks": [
+     "read",
+     "more"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-is-one-line-worth",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "matchUp",
+   "params": {
+    "ask": "worth",
+    "pairs": [
+     {
+      "q": "From 0 to 20 there are 5 even steps.",
+      "a": "4",
+      "near": [
+       "5",
+       "8"
+      ]
+     },
+     {
+      "q": "From 0 to 20 there are 4 even steps.",
+      "a": "5",
+      "near": [
+       "10",
+       "4"
+      ]
+     },
+     {
+      "q": "From 0 to 20 there are 10 even steps.",
+      "a": "2",
+      "near": [
+       "10",
+       "4"
+      ]
+     },
+     {
+      "q": "From 0 to 30 there are 5 even steps.",
+      "a": "6",
+      "near": [
+       "12",
+       "5"
+      ]
+     },
+     {
+      "q": "From 0 to 30 there are 3 even steps.",
+      "a": "10",
+      "near": [
+       "20",
+       "3"
+      ]
+     },
+     {
+      "q": "From 0 to 30 there are 10 even steps.",
+      "a": "3",
+      "near": [
+       "10",
+       "6"
+      ]
+     },
+     {
+      "q": "From 0 to 40 there are 4 even steps.",
+      "a": "10",
+      "near": [
+       "4",
+       "8"
+      ]
+     },
+     {
+      "q": "From 0 to 40 there are 5 even steps.",
+      "a": "8",
+      "near": [
+       "10",
+       "5"
+      ]
+     },
+     {
+      "q": "From 0 to 40 there are 2 even steps.",
+      "a": "20",
+      "near": [
+       "10",
+       "2"
+      ]
+     },
+     {
+      "q": "From 0 to 60 there are 3 even steps.",
+      "a": "20",
+      "near": [
+       "10",
+       "3"
+      ]
+     },
+     {
+      "q": "From 0 to 60 there are 5 even steps.",
+      "a": "12",
+      "near": [
+       "10",
+       "5"
+      ]
+     },
+     {
+      "q": "From 0 to 50 there are 5 even steps.",
+      "a": "10",
+      "near": [
+       "100",
+       "20"
+      ]
+     },
+     {
+      "q": "From 0 to 50 there are 2 even steps.",
+      "a": "25",
+      "near": [
+       "2",
+       "50"
+      ]
+     },
+     {
+      "q": "From 0 to 80 there are 4 even steps.",
+      "a": "20",
+      "near": [
+       "10",
+       "4"
+      ]
+     },
+     {
+      "q": "From 0 to 80 there are 8 even steps.",
+      "a": "10",
+      "near": [
+       "100",
+       "20"
+      ]
+     },
+     {
+      "q": "From 0 to 100 there are 5 even steps.",
+      "a": "20",
+      "near": [
+       "10",
+       "5"
+      ]
+     },
+     {
+      "q": "From 0 to 100 there are 4 even steps.",
+      "a": "25",
+      "near": [
+       "20",
+       "4"
+      ]
+     },
+     {
+      "q": "From 0 to 100 there are 2 even steps.",
+      "a": "50",
+      "near": [
+       "100",
+       "2"
+      ]
+     },
+     {
+      "q": "From 0 to 100 there are 10 even steps.",
+      "a": "10",
+      "near": [
+       "100",
+       "20"
+      ]
+     },
+     {
+      "q": "From 0 to 200 there are 4 even steps.",
+      "a": "50",
+      "near": [
+       "100",
+       "4"
+      ]
+     },
+     {
+      "q": "From 0 to 200 there are 2 even steps.",
+      "a": "100",
+      "near": [
+       "2",
+       "50"
+      ]
+     },
+     {
+      "q": "From 0 to 200 there are 10 even steps.",
+      "a": "20",
+      "near": [
+       "10",
+       "2"
+      ]
+     },
+     {
+      "q": "From 0 to 16 there are 4 even steps.",
+      "a": "4",
+      "near": [
+       "2",
+       "8"
+      ]
+     },
+     {
+      "q": "From 0 to 18 there are 3 even steps.",
+      "a": "6",
+      "near": [
+       "3",
+       "9"
+      ]
+     },
+     {
+      "q": "From 0 to 45 there are 5 even steps.",
+      "a": "9",
+      "near": [
+       "5",
+       "8"
+      ]
+     },
+     {
+      "q": "From 0 to 24 there are 8 even steps.",
+      "a": "3",
+      "near": [
+       "6",
+       "8"
+      ]
+     },
+     {
+      "q": "From 0 to 12 there are 4 even steps.",
+      "a": "3",
+      "near": [
+       "4",
+       "6"
+      ]
+     },
+     {
+      "q": "From 0 to 300 there are 6 even steps.",
+      "a": "50",
+      "near": [
+       "100",
+       "6"
+      ]
+     },
+     {
+      "q": "From 0 to 90 there are 3 even steps.",
+      "a": "30",
+      "near": [
+       "3",
+       "45"
+      ]
+     },
+     {
+      "q": "From 0 to 90 there are 2 even steps.",
+      "a": "45",
+      "near": [
+       "2",
+       "30"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "two-graphs-one-truth",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "pool 20, park 40, zoo 30",
+      "s": "5",
+      "b": "10",
+      "a": "the same numbers; with the smaller step the bars are twice as high"
+     },
+     {
+      "n": "red 40, blue 60, green 20",
+      "s": "10",
+      "b": "20",
+      "a": "the same numbers; with the smaller step the bars are twice as high"
+     },
+     {
+      "n": "Monday 100, Tuesday 50, Wednesday 200",
+      "s": "25",
+      "b": "50",
+      "a": "the same numbers; with the smaller step the bars are twice as high"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil",
+   "setup": "before child looks, draw two bar graphs of the same numbers: {n} | first graph: one square is worth {s} | second graph: one square is worth {b} | write the steps at the side, starting at 0",
+   "ask": "say: these come from two newspapers | ask: do they tell the same story or not? how can you find out? | child writes the number for each bar | ask: why do they look so different? which one would you print if you had little room? | answer: {a}",
+   "watch": [
+    {
+     "see": "reads the numbers from both sides before judging",
+     "means": "may know that the step makes the look",
+     "next": "ask: how high would the bars be with a step twice as large as the largest here?"
+    },
+    {
+     "see": "says the higher bars mean more people or votes",
+     "means": "trusts the look; fifth graders in one study did too",
+     "next": "put a finger on the top of one bar in each graph: which number is beside it?"
+    },
+    {
+     "see": "counts squares and gets two different numbers",
+     "means": "leaves out what a square is worth",
+     "next": "ask: what is one square worth here? and there?"
+    },
+    {
+     "see": "says that one of the two is wrong",
+     "means": "may think there is only one right way to draw it",
+     "next": "check the three numbers one by one"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "three-people-read-one-bar",
+   "can": "who",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "10",
+      "f": "the third line",
+      "x": "Ana says 3. Ben says 13. Eli says 30.",
+      "a": "Eli: three steps of 10; Ana counted lines; Ben added 10 and 3"
+     },
+     {
+      "s": "20",
+      "f": "the fourth line",
+      "x": "Ana says 80. Ben says 24. Eli says 4.",
+      "a": "Ana: four steps of 20; Ben added 20 and 4; Eli counted lines"
+     },
+     {
+      "s": "10",
+      "f": "halfway between the line for 40 and the line for 50",
+      "x": "Ana says 40. Ben says 45. Eli says 4 and a half.",
+      "a": "Ben: half a step of 10 is 5; Ana went down to the line; Eli counted lines"
+     },
+     {
+      "s": "4",
+      "f": "the fifth line",
+      "x": "Ana says 9. Ben says 5. Eli says 20.",
+      "a": "Eli: five steps of 4; Ana added 5 and 4; Ben counted lines"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "draw one bar with a side where each line is worth {s}; the bar ends at {f}",
+   "ask": "say: three people read this bar: {x} | ask: who is right? | then: what did each of the other two do? | then: what is the one thing to look at before you read any bar? | answer: {a} | look at the side first: what is one line worth?",
+   "watch": [
+    {
+     "see": "finds the right one and explains the two others",
+     "means": "knows the usual slips from the inside",
+     "next": "ask your child to draw a bar and make up three answers for you"
+    },
+    {
+     "see": "finds the right one, but not how the others came about",
+     "means": "reads well; explaining is harder",
+     "next": "ask: which numbers did they use? what did they do with them?"
+    },
+    {
+     "see": "agrees with the one who counted lines",
+     "means": "may not look at the side",
+     "next": "read the side together from the bottom, line by line"
+    },
+    {
+     "see": "agrees with the other wrong answer",
+     "means": "has seen the numbers at the side, but not how far up the bar goes, or what a step is worth",
+     "next": "count up by the step, one line at a time | if the bar ends halfway, ask: how much is half a step?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "large-numbers-of-your-own",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "how many minutes you spent yesterday on four things, such as sleeping, eating, reading, playing",
+      "h": "60 minutes for each hour; about is fine"
+     },
+     {
+      "w": "how many steps it takes from your door to four places, inside or outside",
+      "h": "count each way once; a grown-up comes along outside"
+     },
+     {
+      "w": "how many letters there are on four pages or parts of pages",
+      "h": "count one line, multiply by the number of lines"
+     }
+    ]
+   },
+   "materials": "paper, squared if you have it | pencil and ruler",
+   "setup": "four numbers: {w} | {h}",
+   "ask": "child writes them in a table | ask: how many squares high may the tallest bar be? so what must one square be worth? | child chooses a step such as 5, 10, 20, 50 or 100, writes it at the side from 0, draws the bars | ask: what can people see at once? what can they no longer see? | another person reads two of the bars: do they get your numbers?",
+   "watch": [
+    {
+     "see": "divides the largest number by the squares, then takes a round step a bit larger",
+     "means": "plans the side well",
+     "next": "ask: why not take exactly what came out?"
+    },
+    {
+     "see": "takes a step that makes the bars tiny",
+     "means": "it fits, but shows little",
+     "next": "ask: how much of the paper is empty? could the step be smaller?"
+    },
+    {
+     "see": "the reader gets other numbers",
+     "means": "rounding, or a slip at the side",
+     "next": "find out together: is the step even? was it read right?"
+    },
+    {
+     "see": "small numbers nearly vanish beside a large one",
+     "means": "this happens with real numbers",
+     "next": "ask: does the graph still tell the truth? what would help?"
+    }
+   ],
+   "safety": "outside: a grown-up comes along; stay on the sidewalk"
+  }
+ ],
+ "left_out": {
+  "first steps of 2, 5 and 10, choosing between them": "scaled-bar-graphs",
+  "what a graph does not tell": "interpreting-data-bar-graphs",
+  "problems with two steps": "data-analysis-word-problems-3rd"
+ },
+ "sources": [
+  "https://www.fpce.uc.pt/iase-web/documents/papers/sat2015/IASE2015%20Satellite%2025_GUIMARES.pdf",
+  "https://topdrawer.aamt.edu.au/Patterns/Assessment/Approaches-to-assessment/Analysis-of-student-work/Bar-charts",
+  "https://www.cambridgemaths.org/blogs/the-trouble-with-graphs/"
+ ]
+}

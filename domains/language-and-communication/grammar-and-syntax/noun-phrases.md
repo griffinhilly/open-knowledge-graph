@@ -23,48 +23,65 @@ status: validated
 # Noun Phrases
 
 ## Core Idea
-A noun phrase consists of a noun (the head) and all its modifiers — determiners, adjectives, prepositional phrases, relative clauses — functioning as a single unit within a sentence. In "the tall woman in the red coat," the entire string is one noun phrase with "woman" as its head. Noun phrases can serve as subjects, objects, complements, or objects of prepositions. Recognizing noun phrases helps learners see how multi-word groups behave as grammatical units and is essential for understanding sentence structure, agreement, and pronoun reference.
+A noun phrase is a noun with all the words that belong to it, as in the tall woman in the red coat. A noun group is another name for it. One noun is the main one, and here it is woman. The whole group does one job in the sentence, so one small word such as she can take its place. A single noun or name can do the same job. So in the tall woman in the red coat waved, you can swap all the words before waved for she and say she waved.
 
 ## How It's Best Learned
-Bracket noun phrases in real sentences, starting with simple examples ("the dog") and progressing to complex ones ("every student who passed the final exam"). Practice replacing long noun phrases with pronouns to confirm you've identified the full phrase.
+Take a noun, such as dog. Add words in front: my old dog. Now add words behind: my old dog with one white ear.
+
+Put one small word in place of the whole group: it barked.
+
+To find the main noun, ask: what is it? A box of old toys is a box.
+
+Next, find groups in a book and put a line under each whole group. Then name one of five spoons so that somebody finds it.
+
+If you are stuck about where a group ends, use it, he, she or they. Take the tall girl by the gate waved. You can say she waved, but not she by the gate waved.
 
 ## Common Misconceptions
-- A noun phrase is just a noun with an adjective — noun phrases can include determiners, multiple adjectives, prepositional phrases, and even embedded clauses.
-- Every noun in a sentence heads its own noun phrase — nouns inside prepositional phrases or relative clauses are part of a larger noun phrase, not independent units.
+- You stop at the noun. In the girl by the gate, the words by the gate belong too.
+- You take the last noun for the main one. A box of old toys is a box.
+- You take the verb in. In the girl waved, waved is what she did, so leave it out.
+- You think a noun phrase must be long. Ana or it can do the job.
+- You think a group cannot hold another. The gate is a small noun phrase inside the girl by the gate.
 
 ## Questions
 
 ```yaml
-- question: "In the sentence 'The exhausted runner near the finish line collapsed,' which of the following is the complete noun phrase that serves as the subject?"
+- question: "The dog that bit me ran off. Which words can you replace with it?"
   type: multiple-choice
   options:
-    - "The exhausted runner"
-    - "runner near the finish line"
-    - "The exhausted runner near the finish line"
-    - "the finish line"
-  answer: 2
-  explanation: "The full noun phrase includes the determiner 'The,' the adjective 'exhausted,' the head noun 'runner,' and the prepositional phrase 'near the finish line,' which modifies the noun. You can confirm it is one unit by replacing the whole string with a pronoun: 'She collapsed.'"
+    - "The dog"
+    - "The dog that bit me"
+    - "The dog that bit me ran"
+    - "that bit me ran off"
+  answer: 1
+  explanation: "You can say it ran off. That bit me tells which dog, so it belongs to the group. Ran is what the dog did."
 
-- question: "Every noun that appears in a sentence is the head of its own independent noun phrase."
+- question: "A noun phrase can have a smaller noun phrase inside it."
   type: true-false
-  answer: false
-  explanation: "This is a key misconception. Nouns inside prepositional phrases (e.g., 'finish line' in 'near the finish line') or relative clauses are parts of a larger noun phrase, not independent NPs. Only the head noun of the outermost phrase anchors an independent noun phrase in the sentence."
+  answer: true
+  explanation: "In the girl by the gate, the words the gate are a noun phrase of their own."
 
-- question: "Describe the pronoun replacement test and explain what it tells you about noun phrases."
+- question: "How can you find out where a noun phrase ends?"
   type: short-answer
-  answer: "Replace the candidate phrase with a pronoun (he, she, it, they). If the substitution produces a grammatical sentence with the same structural meaning, the candidate is a complete noun phrase. It works because pronouns substitute for entire noun phrases, not for nouns alone or for partial phrases."
-  explanation: "This test is useful because it relies on a grammatical fact: pronouns are noun-phrase-level substitutes. If you replace 'the exhausted runner near the finish line' with 'she' and the sentence remains grammatical, that confirms the entire string functions as a single noun phrase unit."
+  answer: "Put it, he, she or they in place of the group and read the sentence. If odd words are left over, the group was too short."
+  explanation: "Take the tall girl by the gate waved. She by the gate waved sounds wrong, and she waved is right. So by the gate belongs."
 ```
 
 ## Explainer
 
-You already know what a noun is — a word that names a person, place, thing, or idea. But in real sentences, nouns rarely appear alone. They come with determiners, adjectives, prepositional phrases, and sometimes entire clauses attached to them. A **noun phrase** is the full package: the noun plus everything that modifies or specifies it, all functioning together as a single grammatical unit.
+Nouns seldom come alone. You say my dog, that old bike or the girl by the gate. A noun with all the words that belong to it is a noun phrase.
 
-Consider the phrase "the old library on the corner." The head noun is "library" — that one word determines what the phrase is about and what grammatical role it plays. But "the" tells you which library, "old" describes it, and "on the corner" locates it. Strip any of those away and you have a different, less precise phrase. Together, the whole string does the job that a single noun like "it" or "there" would do if you were replacing the phrase with a pronoun. That is the key test: if you can swap the entire string for a pronoun and get a grammatical sentence, you have found a complete noun phrase.
+One noun is the main one. It tells what kind of thing you have. A box of old toys is a box. A chocolate cake is a cake. A garden gate is a gate, and an apple tree is a tree: a noun in front can tell which kind.
 
-Noun phrases can do several jobs in a sentence. They serve as subjects ("The committee reached a decision"), direct objects ("She admired the intricate design"), objects of prepositions ("He sat beside the old man with the cane"), and subject complements ("She became the first woman elected to the post"). In every case, the whole noun phrase — not just the head noun — fills that slot.
+Some words stand in front, such as the, my, three or old. Some stand behind, such as by the gate, with one white ear or that bit me. They tell which one, whose, how many or what it is like.
 
-A common mistake is to stop identifying the noun phrase too early. Learners often mark only "the old library" and forget "on the corner," treating the prepositional phrase as if it floats outside the noun phrase. But the prepositional phrase modifies "library" and belongs inside the NP. Similarly, relative clauses like "who won the award" in "the student who won the award" are part of the noun phrase, not separate. When in doubt, apply the pronoun test to the whole candidate phrase.
+To find the whole group, put it, he, she or they in its place. The tall girl by the gate waved. She waved. If you swap only the tall girl, you get she by the gate waved. That sounds wrong, so by the gate belongs to the group.
 
-Understanding noun phrases well prepares you for subject-verb agreement (you need to know where the noun phrase ends to find the true subject), pronoun reference (a pronoun refers to a whole noun phrase, not just its head noun), and more complex sentence structures like appositives and relative clauses that build on the noun phrase as a foundation.
+Groups can sit inside groups. The gate is a noun phrase too, inside the bigger one, like a small box in a big box.
+
+The group can come before the verb: The dog that bit me ran off. It can come after: we fed the dog that bit me.
+
+Why does this help? You can say exactly which one you mean: the big spoon made of wood.
+
+Sometimes the end is not clear. Sami tickled the cat with the feather. Who has the feather? Move the words to make it clear.
 

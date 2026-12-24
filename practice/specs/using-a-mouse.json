@@ -1,0 +1,494 @@
+{
+ "topic": "using-a-mouse",
+ "understand": {
+  "hand": "the arrow follows the movement of the mouse, not its place on the desk",
+  "far": "how far the arrow goes for each inch can be set; a fast hand often sends it farther",
+  "one-two": "left once: press or choose; left twice: open an icon; hold and move: pull along; right: a list",
+  "still": "for two clicks the mouse must stand still; this is the hardest part for many beginners",
+  "slow": "aim first, click after"
+ },
+ "can": {
+  "clicks": {
+   "claim": "recognize",
+   "does": "chooses one click, two clicks or pulling"
+  },
+  "hand": {
+   "claim": "transfer",
+   "does": "finds what the hand did when something went wrong"
+  },
+  "aim": {
+   "claim": "produce",
+   "does": "moves, aims, clicks and drags on real things"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "steers with the button held down"
+  },
+  "lift": {
+   "claim": "explain",
+   "does": "says why lifting the mouse works"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "double-clicks-everything": {
+   "looks": "clicks twice where once is enough",
+   "suggests": "often learned with icons first",
+   "next": "say: on a web page and on buttons, once"
+  },
+  "one-click-to-open-an-icon": {
+   "looks": "clicks once where an icon needs two",
+   "suggests": "true on a phone and on web pages",
+   "next": "ask: is it on a web page, or an icon on the desktop?"
+  },
+  "clicks-instead-of-pulling": {
+   "looks": "clicks where the button must be held",
+   "suggests": "may let go too early",
+   "next": "say: press, keep it down, move, let go"
+  },
+  "pulls-instead-of-clicking": {
+   "looks": "holds and moves where a click is enough",
+   "suggests": "may press too long",
+   "next": "try a short tap of the finger"
+  },
+  "does-not-lift": {
+   "looks": "does not think of lifting",
+   "suggests": "may think the mouse has its own place on the desk",
+   "next": "lift it, move it in the air, look at the arrow"
+  },
+  "force-instead-of-timing": {
+   "looks": "presses harder or changes the speed the wrong way",
+   "suggests": "a real button does react to force",
+   "next": "ask: did the mouse stay still?"
+  },
+  "wrong-button": {
+   "looks": "uses another button or another step",
+   "suggests": "left and right may still be mixed",
+   "next": "put a small sticker on the left button"
+  },
+  "blames-the-file": {
+   "looks": "looks for the fault in the file or the computer",
+   "suggests": "may not feel what the hand did",
+   "next": "do it again slowly and watch the hand"
+  }
+ },
+ "lines": {
+  "clicks": "with the usual settings: one click, two quick clicks, or press and hold while you move?",
+  "clicks.one": "one click presses a button, follows a link or chooses a place",
+  "clicks.two": "two quick clicks open an icon, or mark one whole word in a text",
+  "clicks.drag": "to pull something along, hold the button down until it is where you want it",
+  "hand.edge": "what do you do?",
+  "hand.edge.why": "the arrow stays still while the mouse is in the air",
+  "hand.slow": "what helps?",
+  "hand.slow.why": "two clicks far apart count as two single clicks",
+  "hand.slide": "what went wrong?",
+  "hand.slide.why": "the arrow must stay on the same spot for both clicks",
+  "hand.menu": "what happened?",
+  "hand.menu.why": "the right button shows a list; press Escape to close it, nothing has changed",
+  "hand.glass": "what helps?",
+  "hand.glass.why": "most mice see the surface with a light, and clear glass gives them little to see",
+  "hand.turned": "what is wrong?",
+  "hand.turned.why": "the buttons point away from you, toward the screen",
+  "hand.drop": "what now?",
+  "hand.drop.why": "the file goes with the arrow only while the button is down",
+  "hand.text": "what do you do now, if you want to write there?",
+  "hand.text.why": "the thin line fits between two letters, so that you can choose the place"
+ },
+ "tasks": [
+  {
+   "id": "once-twice-or-hold",
+   "can": "clicks",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "clicks",
+    "groups": {
+     "one": "one click",
+     "two": "two quick clicks",
+     "drag": "hold and move"
+    },
+    "items": [
+     {
+      "t": "Follow a link on a web page",
+      "g": "one",
+      "e": {
+       "two": "double-clicks-everything",
+       "drag": "pulls-instead-of-clicking"
+      }
+     },
+     {
+      "t": "Press an OK button",
+      "g": "one",
+      "e": {
+       "two": "double-clicks-everything",
+       "drag": "pulls-instead-of-clicking"
+      }
+     },
+     {
+      "t": "Tick a small box in a form",
+      "g": "one",
+      "e": {
+       "two": "double-clicks-everything",
+       "drag": "pulls-instead-of-clicking"
+      }
+     },
+     {
+      "t": "Choose a line in a menu",
+      "g": "one",
+      "e": {
+       "two": "double-clicks-everything",
+       "drag": "pulls-instead-of-clicking"
+      }
+     },
+     {
+      "t": "Close a window with its X",
+      "g": "one",
+      "e": {
+       "two": "double-clicks-everything",
+       "drag": "pulls-instead-of-clicking"
+      }
+     },
+     {
+      "t": "Open a folder on the desktop",
+      "g": "two",
+      "e": {
+       "one": "one-click-to-open-an-icon"
+      }
+     },
+     {
+      "t": "Open a photo from its icon on the desktop",
+      "g": "two",
+      "e": {
+       "one": "one-click-to-open-an-icon"
+      }
+     },
+     {
+      "t": "Start a program from its desktop icon",
+      "g": "two",
+      "e": {
+       "one": "one-click-to-open-an-icon"
+      }
+     },
+     {
+      "t": "Mark a whole word, the mouse kept still",
+      "g": "two",
+      "e": {
+       "one": "one-click-to-open-an-icon"
+      }
+     },
+     {
+      "t": "Open a file inside a folder window",
+      "g": "two",
+      "e": {
+       "one": "one-click-to-open-an-icon"
+      }
+     },
+     {
+      "t": "Pull a window to another place",
+      "g": "drag",
+      "e": {
+       "one": "clicks-instead-of-pulling",
+       "two": "clicks-instead-of-pulling"
+      }
+     },
+     {
+      "t": "Draw a line in a paint program",
+      "g": "drag",
+      "e": {
+       "one": "clicks-instead-of-pulling",
+       "two": "clicks-instead-of-pulling"
+      }
+     },
+     {
+      "t": "Put a file into a folder with the mouse",
+      "g": "drag",
+      "e": {
+       "one": "clicks-instead-of-pulling",
+       "two": "clicks-instead-of-pulling"
+      }
+     },
+     {
+      "t": "Make a window wider at its edge",
+      "g": "drag",
+      "e": {
+       "one": "clicks-instead-of-pulling",
+       "two": "clicks-instead-of-pulling"
+      }
+     },
+     {
+      "t": "Bring an icon to another corner of the desktop",
+      "g": "drag",
+      "e": {
+       "one": "clicks-instead-of-pulling",
+       "two": "clicks-instead-of-pulling"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-did-the-hand-do",
+   "can": "hand",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "hand",
+    "items": [
+     {
+      "id": "edge",
+      "show": "The mouse is at the edge of the desk. The arrow is still in the middle of the screen.",
+      "a": "lift the mouse and set it back",
+      "no": {
+       "find a longer desk for the mouse": "does-not-lift",
+       "start again from the other side of the screen": "does-not-lift"
+      }
+     },
+     {
+      "id": "slow",
+      "show": "You click a file, wait a second, and click again. It is marked but does not open.",
+      "a": "click twice, closer together",
+      "no": {
+       "click twice, but press much harder": "force-instead-of-timing",
+       "click with both buttons at the same time": "wrong-button"
+      }
+     },
+     {
+      "id": "slide",
+      "show": "You click twice fast. The file does not open, and its icon has moved a little.",
+      "a": "the mouse moved between the clicks",
+      "no": {
+       "the two clicks were too fast for the computer": "force-instead-of-timing",
+       "the file is locked and cannot be opened": "blames-the-file"
+      }
+     },
+     {
+      "id": "menu",
+      "show": "You wanted to open a file. A list appeared: Open, Cut, Copy, Rename.",
+      "a": "you used the right button",
+      "no": {
+       "you clicked the left button too slowly": "force-instead-of-timing",
+       "the file is broken and offers you help": "blames-the-file"
+      }
+     },
+     {
+      "id": "glass",
+      "show": "On a glass table the arrow jumps about.",
+      "a": "put paper under the mouse",
+      "no": {
+       "press the mouse down on the glass": "force-instead-of-timing",
+       "move the mouse faster": "force-instead-of-timing"
+      }
+     },
+     {
+      "id": "turned",
+      "show": "You push the mouse away from you. The arrow goes down, not up.",
+      "a": "the mouse is the wrong way round",
+      "no": {
+       "the mouse is too far from the screen": "does-not-lift",
+       "the left button is stuck": "wrong-button"
+      }
+     },
+     {
+      "id": "drop",
+      "show": "You pull a file toward a folder. Your finger slips and the file stops half-way.",
+      "a": "pull it again, and hold to the end",
+      "no": {
+       "click twice on the folder, so it opens": "wrong-button",
+       "press the right button to send it on": "wrong-button"
+      }
+     },
+     {
+      "id": "text",
+      "show": "You move over a letter you are writing. The arrow turns into a thin line.",
+      "a": "click at the place you want",
+      "no": {
+       "wait until it is an arrow again": "blames-the-file",
+       "click twice to close the letter": "wrong-button"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-files-one-folder",
+   "can": "aim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "open the folder with two quick clicks, then close it with one click on its X",
+      "look": "does the mouse stand still between the two clicks?"
+     },
+     {
+      "job": "put all three files into the folder, one at a time, with the button held down",
+      "look": "does the finger stay down until the file lies on the folder?"
+     },
+     {
+      "job": "move a file to each corner of the desktop, then back to the middle",
+      "look": "does the arrow stop first, before the button is let go?"
+     }
+    ]
+   },
+   "materials": "a computer with a mouse | an empty folder and three empty practice files on the desktop",
+   "setup": "make the folder and the files first and call them test; three empty folders will do instead of files; on a Chromebook work in the Files app | sit so that the elbow is close to the body and the wrist is straight",
+   "ask": "learner does this: {job} | three rounds, slowly | after each round ask: what went well? what did your hand do when it went wrong? | you look at one thing only: {look}",
+   "watch": [
+    {
+     "see": "stops, aims, then clicks",
+     "means": "may control the mouse",
+     "next": "try smaller targets, or make the icons smaller"
+    },
+    {
+     "see": "the icon slides when clicking twice",
+     "means": "the mouse moves between the clicks; very common",
+     "next": "rest the heel of the hand on the desk; or click once and press Enter on Windows"
+    },
+    {
+     "see": "the two clicks come too slowly",
+     "means": "the rhythm is new",
+     "next": "clap it: tap-tap; the time allowed can be made longer in the mouse settings | a box round the name means renaming has begun: press Escape, and aim at the picture, not the name"
+    },
+    {
+     "see": "lets go half-way",
+     "means": "the finger gets tired or forgets",
+     "next": "shorter ways first"
+    },
+    {
+     "see": "the icon jumps back into a row",
+     "means": "the desktop is set to keep icons in order",
+     "next": "not a mistake of the hand; use the open space inside a paint program instead, or change the setting"
+    },
+    {
+     "see": "hand shakes or is stiff",
+     "means": "happens to many people",
+     "next": "slow the arrow down in the settings; a larger mouse or a trackball may suit better"
+    }
+   ],
+   "safety": "loose hand, straight wrist, elbow close to the body | stop and rest if a hand, wrist or arm hurts | use only the practice files; files let go in the wrong place can be found again with Undo"
+  },
+  {
+   "id": "draw-a-house",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "a house with a door and one window",
+      "your first name in large letters",
+      "a boat with a sail",
+      "a staircase with five steps"
+     ]
+    }
+   },
+   "materials": "a computer with a mouse | a paint program or any page to draw on",
+   "setup": "choose a thick pencil in the program | nobody rates the picture",
+   "ask": "learner draws {thing} | first ask: where will you press, and where will you let go? | when the desk is too short: lift the mouse and go on | at the end ask: which lines were hardest, up, down, across or round?",
+   "watch": [
+    {
+     "see": "plans where to press and let go",
+     "means": "may have the button under control",
+     "next": "color it in, or draw it smaller"
+    },
+    {
+     "see": "lines break off",
+     "means": "the finger lifts a little",
+     "next": "fine for a drawing; try one long line slowly"
+    },
+    {
+     "see": "wants to rub it all out",
+     "means": "the line looks shakier than with a pencil",
+     "next": "say: everybody draws like this with a mouse; use Undo for the last line only"
+    },
+    {
+     "see": "moves the whole arm or only the fingers",
+     "means": "both work",
+     "next": "take what feels loose"
+    }
+   ],
+   "safety": "loose hand, straight wrist, elbow close to the body | stop and rest if a hand, wrist or arm hurts"
+  },
+  {
+   "id": "walk-the-mouse",
+   "can": "lift",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "try": "slide the mouse to the right, lift it, carry it back through the air and set it down",
+      "answer": "the arrow stays where it was; nothing under the mouse moves while it is in the air"
+     },
+     {
+      "try": "slide the mouse the same way once slowly and once quickly",
+      "answer": "on many computers the quick one goes farther; there is a setting for it"
+     },
+     {
+      "try": "turn the mouse a quarter turn and push it away from you",
+      "answer": "the arrow goes sideways; the mouse only knows its own front and side"
+     }
+    ]
+   },
+   "materials": "a computer with a mouse | a sheet of paper as a very small desk",
+   "setup": "the mouse must stay on the paper, or be lifted",
+   "ask": "ask first: what will the arrow do if you {try}? | try it | answer: {answer} | then ask: how can you cross the whole screen on this little sheet? why does that work?",
+   "watch": [
+    {
+     "see": "says that only sliding counts, not the place on the desk",
+     "means": "may understand how the mouse works",
+     "next": "ask: so could you use it on your knee or on a book?"
+    },
+    {
+     "see": "looks at the mouse, not at the arrow",
+     "means": "new; the eye wants to help the hand",
+     "next": "say: eyes on the arrow; the hand will find it"
+    },
+    {
+     "see": "carries the mouse but also slides it back",
+     "means": "the lift is too low",
+     "next": "lift it an inch"
+    },
+    {
+     "see": "the arrow does move a little in the air",
+     "means": "some mice still see the desk when lifted low",
+     "next": "lift it higher"
+    }
+   ],
+   "safety": "loose hand, straight wrist, elbow close to the body | stop and rest if a hand, wrist or arm hurts"
+  }
+ ],
+ "left_out": {
+  "touchpad and touchscreen": "mouse-and-trackpad-control",
+  "what the right-click list offers": "right-click-menus-and-context-actions"
+ },
+ "sources": [
+  "https://centaur.reading.ac.uk/1118/1/sse_nic_hollinworth.doc (summary only: slips of the mouse are the main cause of failed double-clicks)",
+  "https://scholarship.miami.edu/esploro/outputs/journalArticle/Aging-Motor-Control-and-the-Performance/991031559371702976 (summary only)",
+  "https://support.microsoft.com/en-us/windows/change-mouse-settings-e81356a4-0e74-fe38-7d01-9d79fbf8712b (summary only)",
+  "https://osha.gov/etools/computer-workstations/components/keyboards"
+ ]
+}

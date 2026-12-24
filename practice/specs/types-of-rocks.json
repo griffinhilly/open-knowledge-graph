@@ -1,0 +1,544 @@
+{
+ "topic": "types-of-rocks",
+ "understand": {
+  "rule": "the group tells how the rock was made, not how it looks",
+  "ig": "igneous: melted rock cooled and hardened; slowly below ground: large crystals (granite); quickly above: tiny ones (basalt) or glass (obsidian)",
+  "sed": "sedimentary: bits of rock, shells or plants were laid down and glued together, or minerals were left when water dried up",
+  "met": "metamorphic: an older rock was changed by heat, pressure or hot fluids without melting; if it melts and hardens, it is igneous",
+  "cycle": "any rock can become another kind",
+  "minerals": "a rock is made of one or more minerals",
+  "time": "mostly very slow, thousands to millions of years; only lava hardens fast",
+  "trick": "black does not mean volcano; a few rocks stay hard to place even for experts"
+ },
+ "can": {
+  "group": {
+   "claim": "recognize",
+   "does": "finds the group from the way a rock was made"
+  },
+  "journey": {
+   "claim": "produce",
+   "does": "puts the journey of a grain of rock in order"
+  },
+  "clue": {
+   "claim": "explain",
+   "does": "reads clues in a rock and knows their limits"
+  },
+  "real": {
+   "claim": "transfer",
+   "does": "looks at real rocks and gives a best guess with a reason"
+  },
+  "model": {
+   "claim": "explain",
+   "does": "makes the three ways with a model"
+  }
+ },
+ "errors": {
+  "goes-by-color-or-shape": {
+   "looks": "goes by color, shape or roughness",
+   "suggests": "most of us sort by looks first",
+   "next": "ask: how was it made? what in the rock tells you that?"
+  },
+  "mixes-igneous-and-metamorphic": {
+   "looks": "mixes up melted and squeezed",
+   "suggests": "both need great heat",
+   "next": "ask: did it melt? if yes, it is igneous when it hardens"
+  },
+  "mixes-sedimentary-and-igneous": {
+   "looks": "mixes up glued bits and crystals",
+   "suggests": "both can look grainy",
+   "next": "ask: are these loose grains stuck together, or crystals grown into each other?"
+  },
+  "mixes-sedimentary-and-metamorphic": {
+   "looks": "mixes up layers and stripes",
+   "suggests": "both can look striped",
+   "next": "ask: are these layers of sand or mud, or bent bands of crystals?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the question the other way round, or started from the end",
+   "next": "ask: which one is at the very start?"
+  },
+  "swaps-two-steps": {
+   "looks": "has one or two steps out of place",
+   "suggests": "may know the start and the end but not the middle",
+   "next": "ask: could this step happen if that one had not happened yet?"
+  },
+  "takes-made-things-for-rock": {
+   "looks": "takes brick, concrete or glass for rock",
+   "suggests": "they are hard and lie about like stones",
+   "next": "ask: did people make this?"
+  },
+  "thinks-rocks-stay-the-same": {
+   "looks": "thinks rocks do not change, or form quickly",
+   "suggests": "a rock never changes while we look at it",
+   "next": "ask: where does sand come from?"
+  }
+ },
+ "lines": {
+  "rock-group": "which group does this rock belong to?",
+  "rock-group.ig": "it was melted, and then it cooled and hardened",
+  "rock-group.sed": "bits, shells or salts were laid down and became solid; nothing melted",
+  "rock-group.met": "an older rock was changed by heat, by pressure or by both; it did not melt",
+  "sandstone-story": "how a mountain becomes sandstone. put these in order",
+  "sandstone-story.why": "rock breaks, bits travel, settle, get covered and pressed, and minerals in the water glue them",
+  "three-kinds-story": "one bit of rock goes through all three groups. it starts as magma. put these in order",
+  "three-kinds-story.why": "magma cools to granite; at the surface it breaks into sand; sand becomes sandstone; heat and pressure turn sandstone into quartzite",
+  "rock-why.melted": "which group is it now?",
+  "rock-why.melted.why": "changed without melting is metamorphic; melted and hardened is igneous",
+  "rock-why.black": "what do you say?",
+  "rock-why.black.why": "coal, slate and some limestones are black too; look at how it is built",
+  "rock-why.crystals": "which one cooled more slowly?",
+  "rock-why.crystals.why": "in slow cooling the crystals have time to grow",
+  "rock-why.brick": "which rock group is it?",
+  "rock-why.brick.why": "a brick is clay that people shaped and burned; the sea has only rounded it",
+  "rock-why.round": "what made the pebbles round?",
+  "rock-why.round.why": "the stones bump and grind; the shape tells about the trip, not about the group",
+  "rock-why.shell-rock": "which group fits best?",
+  "rock-why.shell-rock.why": "shells sank into mud; melting would have destroyed them, and strong squeezing mostly does too",
+  "rock-why.how-long": "what is a good answer?",
+  "rock-why.how-long.why": "dried mud gets soft again in the rain; rock needs pressure, glue and much time",
+  "rock-why.granite-top": "how can that be?",
+  "rock-why.granite-top.why": "land rises very slowly while rain, ice and rivers take off the top",
+  "rock-why.mineral": "what are the spots?",
+  "rock-why.mineral.why": "a rock is made of one or more minerals; in granite they grew together as crystals"
+ },
+ "tasks": [
+  {
+   "id": "how-was-it-made",
+   "can": "group",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "rock-group",
+    "groups": {
+     "ig": "igneous",
+     "sed": "sedimentary",
+     "met": "metamorphic"
+    },
+    "items": [
+     {
+      "t": "Lava ran into the sea and turned solid.",
+      "g": "ig",
+      "e": {
+       "sed": "mixes-sedimentary-and-igneous",
+       "met": "mixes-igneous-and-metamorphic"
+      }
+     },
+     {
+      "t": "Magma cooled for a million years; big crystals grew.",
+      "g": "ig",
+      "e": {
+       "sed": "mixes-sedimentary-and-igneous",
+       "met": "mixes-igneous-and-metamorphic"
+      }
+     },
+     {
+      "t": "Lava cooled so fast that it became black glass.",
+      "g": "ig",
+      "e": {
+       "sed": "mixes-sedimentary-and-igneous",
+       "met": "mixes-igneous-and-metamorphic"
+      }
+     },
+     {
+      "t": "Foamy lava set hard, full of holes.",
+      "g": "ig",
+      "e": {
+       "sed": "mixes-sedimentary-and-igneous",
+       "met": "mixes-igneous-and-metamorphic"
+      }
+     },
+     {
+      "t": "A rock melted completely and set hard again.",
+      "g": "ig",
+      "e": {
+       "sed": "mixes-sedimentary-and-igneous",
+       "met": "mixes-igneous-and-metamorphic"
+      }
+     },
+     {
+      "t": "Sand on a sea floor was pressed and glued together.",
+      "g": "sed",
+      "e": {
+       "ig": "mixes-sedimentary-and-igneous",
+       "met": "mixes-sedimentary-and-metamorphic"
+      }
+     },
+     {
+      "t": "Billions of tiny shells piled up and turned solid.",
+      "g": "sed",
+      "e": {
+       "ig": "mixes-sedimentary-and-igneous",
+       "met": "mixes-sedimentary-and-metamorphic"
+      }
+     },
+     {
+      "t": "A salty sea dried up and left thick rock salt.",
+      "g": "sed",
+      "e": {
+       "ig": "mixes-sedimentary-and-igneous",
+       "met": "mixes-sedimentary-and-metamorphic"
+      }
+     },
+     {
+      "t": "Pebbles got stuck in mud that hardened.",
+      "g": "sed",
+      "e": {
+       "ig": "mixes-sedimentary-and-igneous",
+       "met": "mixes-sedimentary-and-metamorphic"
+      }
+     },
+     {
+      "t": "It is made of thin old mud layers with fish bones.",
+      "g": "sed",
+      "e": {
+       "ig": "mixes-sedimentary-and-igneous",
+       "met": "mixes-sedimentary-and-metamorphic"
+      }
+     },
+     {
+      "t": "Limestone was baked and squeezed into marble.",
+      "g": "met",
+      "e": {
+       "ig": "mixes-igneous-and-metamorphic",
+       "sed": "mixes-sedimentary-and-metamorphic"
+      }
+     },
+     {
+      "t": "Shale was pressed deep down until it became slate.",
+      "g": "met",
+      "e": {
+       "ig": "mixes-igneous-and-metamorphic",
+       "sed": "mixes-sedimentary-and-metamorphic"
+      }
+     },
+     {
+      "t": "Granite was squeezed into stripes, but stayed solid.",
+      "g": "met",
+      "e": {
+       "ig": "mixes-igneous-and-metamorphic",
+       "sed": "mixes-sedimentary-and-metamorphic"
+      }
+     },
+     {
+      "t": "Sandstone was heated until its grains grew together.",
+      "g": "met",
+      "e": {
+       "ig": "mixes-igneous-and-metamorphic",
+       "sed": "mixes-sedimentary-and-metamorphic"
+      }
+     },
+     {
+      "t": "Rock beside hot magma was baked hard, not melted.",
+      "g": "met",
+      "e": {
+       "ig": "mixes-igneous-and-metamorphic",
+       "sed": "mixes-sedimentary-and-metamorphic"
+      }
+     },
+     {
+      "t": "Melted rock cooled slowly, miles below the ground.",
+      "g": "ig",
+      "e": {
+       "sed": "mixes-sedimentary-and-igneous",
+       "met": "mixes-igneous-and-metamorphic"
+      }
+     },
+     {
+      "t": "Lava cooled quickly; its crystals are tiny.",
+      "g": "ig",
+      "e": {
+       "sed": "mixes-sedimentary-and-igneous",
+       "met": "mixes-igneous-and-metamorphic"
+      }
+     },
+     {
+      "t": "Swamp plants were buried and pressed into coal.",
+      "g": "sed",
+      "e": {
+       "ig": "mixes-sedimentary-and-igneous",
+       "met": "mixes-sedimentary-and-metamorphic"
+      }
+     },
+     {
+      "t": "Water left minerals between sand grains and glued them.",
+      "g": "sed",
+      "e": {
+       "ig": "mixes-sedimentary-and-igneous",
+       "met": "mixes-sedimentary-and-metamorphic"
+      }
+     },
+     {
+      "t": "Basalt was squeezed deep down; new green crystals grew.",
+      "g": "met",
+      "e": {
+       "ig": "mixes-igneous-and-metamorphic",
+       "sed": "mixes-sedimentary-and-metamorphic"
+      }
+     },
+     {
+      "t": "Hot, deep pressure bent the stripes of a solid rock.",
+      "g": "met",
+      "e": {
+       "ig": "mixes-igneous-and-metamorphic",
+       "sed": "mixes-sedimentary-and-metamorphic"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "journey-of-a-grain",
+   "can": "journey",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "sandstone-story",
+      "steps": [
+       "Frost and rain break pieces off a mountain.",
+       "A river rolls the grains along.",
+       "The grains settle on the sea floor.",
+       "Many new layers press down on them.",
+       "Minerals from the water glue the grains together."
+      ]
+     },
+     {
+      "id": "three-kinds-story",
+      "steps": [
+       "Magma cools into granite, far below.",
+       "The granite is lifted up and lies bare in the rain.",
+       "Sand grains break off and wash away.",
+       "The sand is pressed into sandstone.",
+       "Deep down, heat and pressure change it into quartzite."
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-the-rock-tells",
+   "can": "clue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "rock-why",
+    "items": [
+     {
+      "id": "melted",
+      "a": "Igneous, since it had melted",
+      "no": {
+       "Metamorphic, since great heat changed the rock": "mixes-igneous-and-metamorphic",
+       "The same as before": "thinks-rocks-stay-the-same"
+      },
+      "show": "A rock deep down gets so hot that it melts. Later it cools and hardens."
+     },
+     {
+      "id": "black",
+      "a": "Color alone does not tell.",
+      "no": {
+       "Right, all black rocks were once hot lava.": "goes-by-color-or-shape",
+       "No, lava is red.": "goes-by-color-or-shape"
+      },
+      "show": "A child finds a black rock and says: it comes from a volcano, because it is black."
+     },
+     {
+      "id": "crystals",
+      "a": "A, deep below ground",
+      "no": {
+       "B, because small things take more time": "mixes-sedimentary-and-igneous",
+       "Both the same": "goes-by-color-or-shape"
+      },
+      "show": "Rock A has crystals as big as peas. In rock B you see none, even with a lens. Both cooled from melted rock."
+     },
+     {
+      "id": "brick",
+      "a": "None, people made it",
+      "no": {
+       "Sedimentary, since it was found on a beach": "takes-made-things-for-rock",
+       "Igneous": "takes-made-things-for-rock"
+      },
+      "show": "On the beach you find a red, rounded piece with tiny holes. It is a bit of old brick."
+     },
+     {
+      "id": "round",
+      "a": "Knocking and rubbing in the river",
+      "no": {
+       "They grew round, as potatoes and other things do": "thinks-rocks-stay-the-same",
+       "They were formed as balls": "goes-by-color-or-shape"
+      },
+      "show": "Pebbles in a river are smooth and round. High up the same rock has sharp edges."
+     },
+     {
+      "id": "shell-rock",
+      "a": "Sedimentary",
+      "no": {
+       "Metamorphic, since the shells changed into rock": "mixes-sedimentary-and-metamorphic",
+       "Igneous": "mixes-sedimentary-and-igneous"
+      },
+      "show": "You find small shells inside a gray rock, all through it."
+     },
+     {
+      "id": "how-long",
+      "a": "Mostly thousands of years or more",
+      "no": {
+       "One hot summer, as mud dries in the sunshine": "thinks-rocks-stay-the-same",
+       "A week": "thinks-rocks-stay-the-same"
+      },
+      "show": "Somebody asks how long sand needs to become hard sandstone in nature."
+     },
+     {
+      "id": "granite-top",
+      "a": "It was lifted and laid bare.",
+      "no": {
+       "Somebody carried it up there long ago.": "thinks-rocks-stay-the-same",
+       "It grew there.": "thinks-rocks-stay-the-same"
+      },
+      "show": "Granite forms miles below the ground. Now it lies at the top of a mountain, in the sun."
+     },
+     {
+      "id": "mineral",
+      "a": "Different minerals",
+      "no": {
+       "Bits of sand and mud that were glued together": "mixes-sedimentary-and-igneous",
+       "Dirt": "goes-by-color-or-shape"
+      },
+      "show": "Look closely at granite: you see gray, white and black spots."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "interview-a-rock",
+   "can": "real",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "first": "grains: can you rub any off with a finger?",
+      "tell": "grains that rub off often mean sandstone: sedimentary"
+     },
+     {
+      "first": "crystals: do small flat faces flash when you turn it in the light?",
+      "tell": "flashing crystals locked into each other, in no order, often mean granite: igneous; if they lie in stripes, perhaps gneiss: metamorphic"
+     },
+     {
+      "first": "layers or stripes: are they straight, or bent?",
+      "tell": "straight layers of sand or mud mean sedimentary; bent, shiny bands of crystals often mean metamorphic"
+     },
+     {
+      "first": "holes: are they round bubbles, or worn and uneven?",
+      "tell": "many round holes often mean lava: igneous; uneven holes can come from water or from sea animals"
+     }
+    ]
+   },
+   "materials": "three to five rocks from a walk, a garden shop or a gravel path | a magnifying glass if you have one | water | paper",
+   "setup": "wash the rocks; colors show better when wet | lay them on paper in good light, indoors | give each a number",
+   "ask": "say: we ask each rock the same questions. the first is about {first} | then: is it one color or many? does anything look like a shell? | write the answers beside its number | ask: how do you think it was made? what makes you say so? | what it can mean: {tell} | say: some rocks do not tell; a question mark is a good answer, and geologists cut rocks open to be sure",
+   "watch": [
+    {
+     "see": "gives a clue as the reason",
+     "means": "reads the rock, not the color",
+     "next": "ask: which clue would change your mind?"
+    },
+    {
+     "see": "goes by pretty or ugly, light or dark",
+     "means": "natural",
+     "next": "sort them like that first, then ask: and by how they were made?"
+    },
+    {
+     "see": "has a piece of brick, concrete or glass among them",
+     "means": "very common in towns",
+     "next": "say: people made this one | ask: how can you tell?"
+    },
+    {
+     "see": "wants to break one open",
+     "means": "curious, and not safe",
+     "next": "say: chips fly into eyes; find one that is broken already"
+    }
+   ],
+   "safety": "no hammer: chips can fly into eyes | small stones: choking risk for a child under 3 or one who mouths things | no climbing on cliffs, no digging under an edge, stay away from roads and water | take rocks only where it is allowed; not in national parks | do not lick rocks | magnifying glass away from the sun | wash hands after"
+  },
+  {
+   "id": "three-ways-with-chocolate",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "stuff": "white and dark chocolate",
+      "q": "which of the three still shows the layers best? (the first one)"
+     },
+     {
+      "stuff": "milk and dark chocolate",
+      "q": "how could the last one become the first again? (grate it, and press the crumbs together)"
+     },
+     {
+      "stuff": "two colors of candy coating or baking chocolate",
+      "q": "what would you do to the first to get the last, without stopping at the second? (melt it at once)"
+     }
+    ]
+   },
+   "materials": "{stuff}, one small piece of each | a grater, foil, a bowl, warm water | clean hands and a clean table",
+   "setup": "an adult grates the chocolate | make a small pile in foil: dark, light, dark",
+   "ask": "one: press the foil packet hard with your hands, open it and look: crumbs stuck in layers | ask: which kind of rock is like this? | sedimentary | two: close it, hold it between warm hands, fold it and press until it is soft but not runny, and look: bent stripes | which kind? | metamorphic | three: an adult sets the foil on warm water until it is runny; let it cool and look: one smooth mix | which kind? | igneous | ask: {q} | then ask: what is different with real rock? | far hotter, far deeper, far longer",
+   "watch": [
+    {
+     "see": "says soft is not melted, and that this makes the difference",
+     "means": "may tell metamorphic from igneous",
+     "next": "ask: if a baked rock melts a little, what then? | then a part of it is on its way to igneous"
+    },
+    {
+     "see": "the second one melted at once",
+     "means": "warm hands",
+     "next": "say: too hot, now it is magma! | start again and press for a shorter time"
+    },
+    {
+     "see": "wants to eat it",
+     "means": "yes, at the end",
+     "next": "eat the rocks and name the group of each first"
+    },
+    {
+     "see": "says rocks are not made of chocolate",
+     "means": "quite right",
+     "next": "ask: what does the model get wrong?"
+    }
+   ],
+   "safety": "a grater is sharp, and an adult uses it | only an adult handles the warm water | check for allergy: milk, nuts, soy | chocolate is dangerous for dogs and cats: keep it away from them | playdough in two colors does for the first two steps: playdough from a shop, or a recipe that cooks the dough; never dough made with raw flour; not for eating; many contain wheat: check for allergy; keep from pets (salt)"
+  }
+ ],
+ "left_out": {
+  "names of many rocks": "they come with collecting",
+  "hammering and acid tests": "not for a child: eyes and hands",
+  "hardness and streak": "covered by properties-of-rocks"
+ },
+ "sources": [
+  "https://www.usgs.gov/faqs/what-are-igneous-rocks",
+  "https://www.usgs.gov/faqs/what-are-sedimentary-rocks",
+  "https://www.usgs.gov/faqs/what-are-metamorphic-rocks",
+  "https://beyondpenguins.ehe.osu.edu/?p=1252"
+ ]
+}

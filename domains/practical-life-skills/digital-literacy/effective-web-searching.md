@@ -20,15 +20,26 @@ status: validated
 # Effective Web Searching
 
 ## Core Idea
-Search engines rank results by relevance and authority, but the quality of results depends heavily on how you phrase your query. Using specific keywords, quotation marks for exact phrases, minus signs to exclude terms, and site: or filetype: operators dramatically narrows results. Understanding that search engines show personalized and paid results — not neutral truth — is essential to using them critically.
+Search engines rank results by relevance and authority, but the quality of results depends heavily on how you phrase your query. Use the words that a good page would use. Quotation marks keep words together, a minus leaves a word out, site: stays on one website, and filetype: finds one kind of file. Before: and after: with a year look at when a page was updated. Some places are paid for and marked Sponsored, and the order can depend on where you are and on earlier searches. An answer written by an AI program can be wrong, so open the pages behind it.
 
 ## How It's Best Learned
-Compare results from three differently-worded searches for the same question. Experiment with search operators (site:, -, "exact phrase") and note how the result set changes. Practice on a real research task.
+Take one real question, such as why leaves turn red. Write three searches on paper: one word, the whole question, and only the most important words. Bet which will do best, then compare the first five results.
+
+Look for a better word on the pages you find, and search again with it. Change one thing at a time. If too many results do not fit, add a word, put a phrase in quotation marks, or leave a word out with a minus: bat -baseball. Put no space after the minus or after site:.
+
+Before you believe something, ask who wrote it, how they know and when. Then find a second page that does not copy the first.
+
+A child searches beside a grown-up, with safe search on. If something upsetting appears, close it and tell a grown-up you trust. It is not your fault that it appeared. If the first one does not help, tell another.
+
+If you are stuck, take words away, try another word for the same thing, or ask what a specialist would call it.
 
 ## Common Misconceptions
-- The first result is not necessarily the most accurate — it may be paid advertising or optimized for clicks.
-- Googling something and reading the snippet is not the same as reading and evaluating a source.
-- More words in a query do not always produce better results; specific keywords outperform full sentences.
+- The first result is the best. It may be paid for, and the order is made by a program that cannot know what is true.
+- I read the lines under the results, so I looked it up. The lines are cut out of pages, so open the page.
+- The answer at the very top, written by an AI program, is a source. It can be wrong, so check the pages it points to.
+- A search must be keywords, never a question. Search engines now try to understand whole questions. Short searches with the right words help when the list is messy.
+- More words are always better. Each word can also shut out good pages.
+- What everybody finds is the same. Place, settings and earlier searches can change the list.
 
 ## Questions
 
@@ -47,21 +58,21 @@ Compare results from three differently-worded searches for the same question. Ex
   type: multiple-choice
   options:
     - "my bike isn't working right"
-    - "how do I fix bikes"
+    - "how do I fix a bike that is not working right"
     - "bicycle problems help please"
     - "rear derailleur cable tension adjustment road bike"
   answer: 3
-  explanation: "Search engines match words, not intentions. The more precisely your query names the specific thing you need, the more targeted the results. 'Rear derailleur cable tension adjustment road bike' uses the technical vocabulary of the actual topic, filtering out pages about other types of bikes and other types of repairs. The other queries describe a vague problem, not the specific solution being sought. When you don't know the technical term, do a broad search first to find it, then refine."
+  explanation: "A search engine tries to guess what you mean, but it can only work with what you type. This search names the part and the job, so pages about other repairs drop back. The other queries describe a vague problem, not the specific solution being sought. When you don't know the technical term, do a broad search first to find it, then refine."
 
 - question: "Adding more words to a search query always produces better, more targeted results."
   type: true-false
   answer: false
-  explanation: "More words do not reliably improve results — specific, precise keywords outperform verbose descriptions. Writing a full sentence like 'how do I fix the clicking noise my bike makes when I pedal' introduces filler words the engine treats as signal. A query like 'bottom bracket click noise fix' is shorter but more targeted. The goal is relevant vocabulary, not length."
+  explanation: "Each added word can also shut out good pages. A full question often works well today, but a story with many details can lead away from the point. A search with the right part name, such as bottom bracket click, helps when the first list is messy. The goal is relevant vocabulary, not length."
 
-- question: "The text snippet shown beneath a search result is taken directly from the page, not independently verified — so the page itself may be inaccurate even if the snippet sounds authoritative."
+- question: "The short text beneath a normal search result comes from the page or its description, and nobody has checked it — so the page itself may be inaccurate even if the snippet sounds authoritative."
   type: true-false
   answer: true
-  explanation: "Search engines extract snippets from the page's text to preview relevance. The snippet reflects what the page says, not whether it's correct. A page spreading misinformation will produce a plausible-sounding snippet just as easily as an authoritative one. This is why reading the actual source, checking who published it, and verifying claims against independent sources are the practices that separate real research from the illusion of it."
+  explanation: "The lines mostly come from the page itself, sometimes from a description that its maker wrote. They show what the page says, not whether it is right, and a false page gives a fine-sounding line too. An answer written by an AI program above the results is another thing: it is put together from several pages and can be wrong as well. This is why reading the actual source, checking who published it, and verifying claims against independent sources are the practices that separate real research from the illusion of it."
 
 - question: "Why is 'finding information' online different from 'knowing' that information is accurate? What additional step is required?"
   type: short-answer
@@ -71,10 +82,24 @@ Compare results from three differently-worded searches for the same question. Ex
 
 ## Explainer
 
-Search engines do not read the internet in real time — they index it continuously, building an enormous map of which pages contain which words, which pages are linked to by other pages, and dozens of other signals. When you type a query, the engine ranks cached pages by estimated relevance to your words and estimated authority (based largely on how many other credible pages link to that page). The top result is what the algorithm calculates as most relevant and most trusted — but "most trusted by the algorithm" is not the same as "most accurate" or "most useful for your specific need." Paid results appear at the top and are labeled "Sponsored," though the label is easy to miss. Organic (unpaid) results follow.
+A search engine is a program. Long before you ask, it has made a list of very many pages, a little like the index of a book. You type words. The program guesses what you mean and which pages fit. Then it puts them in order. People wrote the rules, but no person sorts your list.
 
-The most direct lever you have is **keyword specificity**. Search engines match words, not intentions. A query like "how do I fix my bike" returns broad results; "rear derailleur cable tension adjustment road bike" returns specific ones. The skill is identifying the precise vocabulary of what you are looking for — often the technical term rather than a plain-language description. If you don't know the technical term, use a broad search first to find it, then refine. Another reliable technique: include the type of source you want. Adding "site:reddit.com" retrieves community discussions; adding "filetype:pdf" retrieves documents; adding the name of a known authoritative site (e.g., "site:nih.gov") filters to that domain.
+It looks at your words and at how helpful a page seems. It also looks at where you are, and sometimes at earlier searches. But it does not know what is true.
 
-**Search operators** extend what keywords alone can do. Putting a phrase in **"quotation marks"** forces the engine to match those words in that exact order — useful for finding specific titles, quotes, or error messages. The **minus sign** (−) before a word excludes pages containing it: "python −snake" finds programming content without reptile pages. The **site:** operator limits results to a specific domain. These are not advanced features — they are basic controls that make searching predictably more targeted. Most queries don't need them, but when a simple search returns noise, operators are the first tool to reach for.
+Say exactly which thing you mean. A mouse is an animal and also a thing you use with a computer. So type mouse animal food. Use the word a good page would use, such as nosebleed, not nose is bleeding.
 
-The deeper critical habit is distinguishing **finding** from **knowing**. A search result is a pointer to a page; the page may be accurate, outdated, biased, or wrong. The snippet shown in search results is not a verified summary — it is text extracted from the page, and the page itself may not be trustworthy. Reading the actual source, checking who published it and when, and verifying claims against a second independent source are the practices that separate effective research from the illusion of it. The same search skill that quickly finds plausible-sounding misinformation also quickly finds rigorous information — the difference is in how you evaluate what you find, not just how fast you find it.
+Is the list messy? Signs can help.
+
+- "old stone bridge" finds these words side by side, in this order. Without the marks, the words may stand anywhere.
+- bridge -game leaves out pages with the word game. Bridge is also a card game.
+- bridge site:example.org searches only one website.
+- bridge -site:example.org leaves that website out.
+- bridge filetype:pdf finds one kind of file. A PDF is made for reading and printing.
+- bridge filetype:pdf site:example.org uses two signs together.
+- bridge after:2023 finds pages updated later. The sign before: finds pages updated earlier.
+
+Put no space after a minus or a colon.
+
+Now read the list with care. Sponsored or Ad means that somebody paid for that place. The few lines under a result are mostly cut out of the page. Open the page and read what stands around them. An answer by an AI program at the top can be wrong. Check it on a page.
+
+Pages with the very same words may have copied. Find one that says how somebody found out. A page that sells something seldom tells what is bad about it. A phone number for help in the results can be a trap. Use the number in the booklet that came with your thing.

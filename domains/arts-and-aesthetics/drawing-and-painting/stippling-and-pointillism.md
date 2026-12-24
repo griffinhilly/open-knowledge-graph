@@ -23,59 +23,76 @@ status: validated
 # Stippling and Pointillism
 
 ## Core Idea
-Stippling is a technique that builds tone and form using individual dots or small marks rather than lines. The density and spacing of dots create perceived value, allowing artists to render detailed forms with patience and precision. It requires understanding how the eye optically blends separated marks.
+Stippling means shading with dots and no lines. Dots close together look dark, and dots far apart look light. From far enough away your eye does not see each dot any more. It sees gray. Dots of different colors can also mix a little in the eye. Painting whole pictures like that is called pointillism. Making dots takes time, so small pictures are best.
 
 ## How It's Best Learned
-Begin with light subjects to avoid hours of repetitive work. Use a consistent dot size initially, then experiment with varying mark size to create depth.
+1. Make two squares with dots, one with a thin pen and one with a thick one. Walk back until they turn gray, and count the steps.
+2. Make three boxes: few dots, more, many. Keep the pen the same.
+3. Let the dots thin out slowly from dark to light.
+4. Draw a small orange or stone beside a lamp with dots only. Begin at the darkest place and leave the lightest empty.
+5. Put yellow and red dots close together. From far away, compare them with the two stirred together.
+
+Small pictures are best, since dots take time. Set each dot down gently; tapping hard ruins the tip. If you are stuck because you see stripes, scatter the dots like rain on a sidewalk.
+
+Clear the floor before you walk back. Use washable paint made for children. A grown-up checks the label: the AP seal, the words "conforms to ASTM D4236" and no warning. Paint is not for eating. Cover cuts first, keep food and drinks off the table, and wash your hands after. Cotton swabs do not go in ears, nose or mouth. Use a cool lamp, never into eyes, with the cord where nobody trips, and no candles. Cotton swabs and pen caps are a choking risk for a child under 3 or one who mouths things.
 
 ## Common Misconceptions
-Thinking all dots must be identical in size and spacing. Larger or varied dots often create more interesting and realistic effects.
+- All dots must be alike. Bigger dots or closer dots both make it darker.
+- Neat rows look tidy. They show as stripes, so scatter them.
+- Dots of two colors give the same as stirred paint. White paper shines between them, so it often looks paler.
+- Press harder to go darker. That ruins the tip, so add dots instead.
 
 ## Questions
 
 ```yaml
-- question: "An artist wants to create a very dark shadow area in a stippled drawing. What should they do?"
+- question: "You make a picture of dots. One place should be very dark. What do you do?"
   type: multiple-choice
   options:
-    - "Press harder with the pen to make each dot darker"
-    - "Use a larger drawing surface so more dots fit"
-    - "Place dots very close together so little white paper shows between them"
-    - "Switch to lines and hatching for the dark areas"
+    - "Tap much harder with the pen"
+    - "Take a much bigger sheet"
+    - "Put the dots close together"
+    - "Leave more white between them"
   answer: 2
-  explanation: "In stippling, tone is controlled by dot density — how many dots per unit area. Dark areas need dots placed close together so very little white paper is visible; the eye perceives the dense cluster as a dark value. Pressing harder doesn't change the technique (stippling uses consistent, discrete marks). Switching to lines abandons the stippling technique entirely."
+  explanation: "Close dots leave little white, so it looks dark. Bigger dots work too. Tapping hard only ruins the tip."
 
-- question: "A stippled drawing looks like smooth, continuous shading from across the room, but up close it reveals individual dots. What explains this difference?"
+- question: "From across the room a picture of dots looks like smooth gray. Close up you see single dots. Why?"
   type: multiple-choice
   options:
-    - "The ink bleeds together at a distance, creating a smooth surface"
-    - "The brain averages the pattern of dark dots and white gaps into a perceived tone — called optical mixing"
-    - "The paper texture blurs the dots when viewed from far away"
-    - "Distance reduces contrast, making dots invisible"
+    - "The ink runs when nobody is near"
+    - "Your eye takes dots and white together"
+    - "The paper is softer from far away"
+    - "The dots get bigger when you walk back"
   answer: 1
-  explanation: "Stippling works through optical mixing: from a normal viewing distance, the eye cannot resolve individual dots and instead perceives the average of the dark marks and white gaps as a smooth tone. This is the same principle behind halftone printing (newspaper photos) and Pointillist painting. Up close the illusion breaks down — you see the individual marks that create it."
+  explanation: "Very small things far away cannot be seen one by one. Black dots and white paper together look gray. Many printed pictures work like that."
 
-- question: "In a stippled drawing, lighter areas should have dots spaced farther apart than darker areas."
+- question: "In a picture of dots, the light places have dots that are farther apart."
   type: true-false
   answer: true
-  explanation: "Tone in stippling is controlled by dot density. Light areas have widely spaced dots, leaving more white paper visible, which the eye reads as a light value. Dark areas have densely packed dots with little white showing through. Gradually increasing dot density as you move from highlight to shadow creates the gradation from light to dark."
+  explanation: "More white paper shows there, so it looks lighter. Let the gaps grow slowly, and the gray changes slowly."
 
-- question: "All dots in a stippling drawing must be the same size to create a professional result."
+- question: "All the dots in one picture must have the same size."
   type: true-false
   answer: false
-  explanation: "Varying dot size is a legitimate and often better technique. Smaller dots can be used for delicate highlights and fine detail; larger dots can build dark shadows more efficiently than massing tiny dots. The misconception that dots must be uniform comes from thinking of stippling as mechanical — in practice, size variation extends the tonal range and can add texture and interest to the work."
+  explanation: "Small dots suit pale places and tiny things. Bigger dots make a place dark faster. You may mix them."
 
-- question: "Explain how stippling creates the illusion of smooth, continuous tone without using any lines or strokes."
+- question: "You may use only dots, no lines. How do you make a ball look round?"
   type: short-answer
-  answer: "Stippling builds tone through dot density. Where dots are placed close together, little white paper shows through and the area looks dark. Where dots are spread far apart, more white paper is visible and the area looks light. From a viewing distance, the eye cannot resolve the individual dots and instead perceives a smooth gradient — this is optical mixing. By gradually changing how densely dots are packed, an artist can create the full range from bright highlight to deep shadow."
-  explanation: "The key insight is that the marks themselves don't create the tone — the relationship between the marks and the white space between them does. Optical mixing is the visual mechanism that makes stippling work. Understanding this explains why dot density (not dot darkness or size) is the primary variable to control."
+  answer: "I put many dots close together on the dark side. Toward the light I leave more and more white between them."
+  explanation: "From farther away the dots turn into a gray that changes slowly. The lightest place stays empty. Bigger dots on the dark side help too."
 ```
 
 ## Explainer
 
-You already know from your work with value and tone that the illusion of three-dimensional form on a flat surface depends on controlling the transition from light to dark. In most drawing techniques — pencil shading, hatching, blending — you achieve this by varying the pressure or direction of continuous strokes. **Stippling** takes a radically different approach: it builds every tonal value entirely from individual dots. No lines, no strokes, just points of pigment arranged at varying densities across the surface.
+A beach looks smooth and yellow from far away. Close up, it is made of grains. Pictures made of dots work the same way. Your eye takes tiny dots and the white between them together. Bigger dots make a place darker too.
 
-The principle is straightforward. Where you want a dark area, you place dots close together so less white paper shows through. Where you want a light area, you space dots far apart. Your eye does the rest — from a normal viewing distance, the brain averages the dark dots and the white gaps between them into a smooth perceived tone, much the way a newspaper photograph resolves into a continuous image despite being printed as tiny halftone dots. This is called **optical mixing**, and it is the same phenomenon that underlies Neo-Impressionist painting, where Georges Seurat and Paul Signac built entire canvases from small points of pure color — the technique known as **Pointillism**.
+Try an orange beside a lamp. Draw a pale pencil circle. Put many dots on the dark side and fewer toward the lamp. Leave none where it shines. Around the little dents, add a few extra dots.
 
-In practice, stippling rewards patience and consistency. Start by establishing your lightest lights — these areas will have the fewest, most widely spaced dots. Gradually increase density as you move into the shadow areas, thinking of it like slowly turning up a dimmer switch. The key variable is **dot density** (how many dots per unit area), but you can also vary **dot size** to extend your tonal range: smaller dots for delicate highlights, larger dots for deep shadows. Resist the temptation to cluster dots in neat rows or grids — random-looking placement produces smoother, more natural gradations, while visible patterns create distracting moiré effects.
+Do not put your dots in rows. Your eye joins a row into a line. Dots like rain on a sidewalk stay a gray.
 
-One of stippling's great strengths is the luminous quality it produces. Because the white paper is never fully covered, even the darkest stippled passages retain a subtle inner glow that solid shading cannot match. This makes it especially effective for rendering subjects with translucent or textured surfaces — skin, stone, fabric, foliage. The technique also forces you to slow down and observe value relationships more carefully than faster methods, which is why it remains a valuable training exercise even if you never use it as your primary technique.
+Stone, sand, bark, orange peel and a toad are good things to draw with dots. A mirror or a long straight fence is hard.
+
+About 1885, painters in France made whole big pictures from small dots and dabs of color. One shows a Sunday on an island and hangs in the Art Institute of Chicago. Let a grown-up open the page of the museum. The name pointillism comes from the French word for dot, though the painters themselves did not like it. Their colors mix in the eye only in part. Many people see a shimmer, and the white paper between the dots keeps the colors pale and bright.
+
+Today many printed pictures in newspapers, in comics and on boxes are tiny dots of a few inks. There it goes fast, since a machine sets them.
+
+Your own dots take longer. Listen to something while you work, or do only the dark side.

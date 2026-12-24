@@ -1,0 +1,152 @@
+{
+ "title": "Words and marks for texture",
+ "intro": "Your child is learning to say exactly how a surface feels or looks, and to make marks that stand for it. Fingers feel a surface and eyes only guess it.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may not yet see what sets the two apart.",
+   "next": "Ask, \"What is the same about the two, and what is different?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know the word yet, or may be guessing.",
+   "next": "Show the thing itself and say its name."
+  }
+ },
+ "tasks": {
+  "the-exact-word": {
+   "title": "The exact word",
+   "about": "Your child picks the word that fits a surface best."
+  },
+  "the-word-bag": {
+   "title": "The word bag",
+   "materials": "You need a bag or pillowcase and eight things: {pairs}.",
+   "setup": "Use nothing sharp, wet or alive. Your child has not seen what is in the bag.",
+   "say": "Say, \"Reach in with one hand, hold one thing and give two words for its surface. Do not say its name, its use or its size.\" Guess which kind of thing it could be, take it out and ask, \"Do your eyes agree with your fingers?\" Swap after four turns. Ask, \"Which word helped most? Which one fits nearly everything, such as soft or hard? Find a better one.\" Write the good words on a list.",
+   "watch": [
+    {
+     "see": "Finds a word that fits only this.",
+     "means": "Your child has an exact eye in the fingers.",
+     "next": "Ask, \"What is the opposite of that word?\""
+    },
+    {
+     "see": "Says soft or smooth for all.",
+     "means": "These are the first words we learn.",
+     "next": "Ask, \"Smooth like soap, or smooth like a ribbon?\""
+    },
+    {
+     "see": "Makes up a word.",
+     "means": "That is good, if you can feel it.",
+     "next": "Add it to the list."
+    },
+    {
+     "see": "Does not want to reach in.",
+     "means": "Not seeing can be unpleasant.",
+     "next": "Use an open bag and shut eyes, or let your child choose the things."
+    }
+   ],
+   "safety": "Small pieces: choking risk for a child under 3 or one who mouths things. Never a bag over a head; plastic bags stay away. Wash hands after."
+  },
+  "light-from-the-side": {
+   "title": "Light from the side",
+   "materials": "You need {thing}, a flashlight and a room that can be made a bit dark.",
+   "setup": "First shine from the front, close to where you look from.",
+   "say": "Ask, \"How rough does it look? What will change if the light comes from the side?\" Hold the flashlight low, so that the light just skims over it. Usually {see}. Move the light slowly from front to side and back. Ask, \"Did the surface change? What makes the bumps visible?\" Say, \"Draw a small patch as it looked with the light from the side. Give each bump a light side and a dark side.\"",
+   "watch": [
+    {
+     "see": "Says that small shadows show the bumps.",
+     "means": "Your child has found the reason.",
+     "next": "Ask, \"How would you photograph a sandy beach?\""
+    },
+    {
+     "see": "Sees no difference.",
+     "means": "The light is too high or the room too bright.",
+     "next": "Lay the flashlight nearly on the surface."
+    },
+    {
+     "see": "Draws all bumps as circles.",
+     "means": "Your child thinks of the thing, not of light.",
+     "next": "Ask, \"On which side is it dark?\""
+    },
+    {
+     "see": "Says it has become rougher.",
+     "means": "Your child goes by the look.",
+     "next": "Feel it with the light on and off."
+    }
+   ],
+   "safety": "A flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles. Clear the floor in a dim room. Coin: choking risk for a child under 3 or one who mouths things."
+  },
+  "marks-for-a-word": {
+   "title": "Marks for a word",
+   "materials": "You need paper with three boxes as big as a palm, a soft pencil, a pen, a crayon and an eraser.",
+   "setup": "Write the three words on slips and turn them over: {a}, {b}, {c}.",
+   "say": "Say, \"Fill each box with marks that look like the word. No things and no outline, only surface. Try on a scrap first: long, short, close, far apart, pressed, light, wiped.\" Lay the slips beside the boxes, mixed, and let somebody match them. Ask, \"Which one was easy to guess? What in the marks told it?\" Say, \"Feel the paper. Does it feel the way its word says?\"",
+   "watch": [
+    {
+     "see": "Uses quite different marks for each.",
+     "means": "Your child thinks about the surface.",
+     "next": "Ask, \"How would you show two of them side by side?\""
+    },
+    {
+     "see": "Draws a feather or a cactus.",
+     "means": "Your child thinks of a thing.",
+     "next": "Cover the outline and ask, \"Does the surface alone still say it?\""
+    },
+    {
+     "see": "Two boxes get mixed up.",
+     "means": "The marks are too alike.",
+     "next": "Ask the guesser what they saw, then change one thing: length, space or pressure."
+    },
+    {
+     "see": "Presses until the paper is really rough.",
+     "means": "That is clever. Now it is real texture.",
+     "next": "Ask, \"Which one is only for the eyes?\""
+    }
+   ],
+   "safety": "Pencils and pens: point down when walking about. Crayon bits and marker caps: choking risk for a child under 3 or one who mouths things."
+  },
+  "one-sheet-many-skins": {
+   "title": "One stuff, many surfaces",
+   "materials": "You need {mat} in pieces as big as a hand.",
+   "setup": "Lay one piece aside, untouched.",
+   "say": "Say, \"The stuff stays the same. Only its skin, the surface, may change. Some ways: {ways}. Make at least four, as different as can be, and find a word for each.\" Then ask, \"With shut eyes, can you tell them apart with one finger? Near a window, which one shines and which looks dull? Which one looks rough and feels smooth, or the other way round?\"",
+   "watch": [
+    {
+     "see": "Finds a way of their own.",
+     "means": "Your child has seen that a surface can be made.",
+     "next": "Ask, \"How would you make it look old?\""
+    },
+    {
+     "see": "Makes four that feel alike.",
+     "means": "Your child changes the look only.",
+     "next": "Try with eyes shut."
+    },
+    {
+     "see": "Crumples everything.",
+     "means": "It is fun, and it is one way.",
+     "next": "Ask, \"And without crumpling?\""
+    },
+    {
+     "see": "Finds one that looks different from how it feels.",
+     "means": "Your child keeps eye and hand apart.",
+     "next": "Ask, \"Which of the two would a photo show?\""
+    }
+   ],
+   "safety": "Dough: child-safe with the AP seal, not for eating; store-bought or cooked dough, no raw flour dough. Small pieces: choking risk for a child under 3 or one who mouths things. Wash hands after."
+  }
+ },
+ "lines": {
+  "word": "Which word fits this surface best? Tap one. Then tap the check mark.",
+  "word.why": "The word says what your fingers notice first. Other words may fit a bit as well.",
+  "word.sticky": "What holds your finger fast is sticky.",
+  "word.glassy": "Hard, even and shiny is glassy.",
+  "word.splintery": "Thin sharp bits of wood that stand up make it splintery.",
+  "word.spongy": "What gives way and comes back is spongy.",
+  "word.prickly": "Many small points that poke make a surface prickly.",
+  "word.ridged": "Raised lines side by side make a surface ridged.",
+  "word.slippery": "What lets your finger slide away is slippery.",
+  "word.silky": "Fine, smooth and soft at once is silky.",
+  "word.wrinkled": "Small folds that run every way make it wrinkled.",
+  "word.gritty": "Tiny hard grains make a surface gritty.",
+  "word.fluffy": "Light, loose stuff with much air in it is fluffy.",
+  "word.bumpy": "Round lumps make a surface bumpy."
+ }
+}

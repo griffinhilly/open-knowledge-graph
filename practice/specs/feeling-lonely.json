@@ -1,0 +1,431 @@
+{
+ "topic": "feeling-lonely",
+ "understand": {
+  "what": "lonely = missing closeness with others; it is not the same as being alone",
+  "alone": "being alone can be lovely when you choose it",
+  "crowd": "you can be lonely among people",
+  "not_you": "it does not mean that something is wrong with you or that nobody likes you",
+  "shame": "in a British study, children said it can be hard to admit; some thought it was the lonely person's own fault; it is not",
+  "what_helps": "telling somebody, doing something together, a short talk; it may take several tries",
+  "left_out": "if others leave you out on purpose, it is not your job alone to mend it; a grown-up should help",
+  "online": "people met online are not the way out for a child alone; only with a grown-up"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells alone from lonely"
+  },
+  "notice": {
+   "claim": "transfer",
+   "does": "finds ways to let somebody in, without pushing"
+  },
+  "step": {
+   "claim": "transfer",
+   "does": "finds small steps for a lonely person in a story, also after a no"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains why a person with many people around may be lonely"
+  },
+  "mine": {
+   "claim": "produce",
+   "does": "draws own people, pets and places, if child wants to"
+  }
+ },
+ "errors": {
+  "takes-alone-for-lonely": {
+   "looks": "calls somebody lonely who likes being alone",
+   "suggests": "may think alone is always sad",
+   "next": "ask: which words tell how it is for this person?"
+  },
+  "forgets-you-can-be-lonely-in-a-crowd": {
+   "looks": "says a person with others around is fine",
+   "suggests": "may go by the number of people",
+   "next": "ask: what does this person miss?"
+  },
+  "takes-quiet-for-lonely": {
+   "looks": "calls two quiet friends lonely",
+   "suggests": "may think company means talking",
+   "next": "ask: which words tell how it feels?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "alone-or-lonely",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "about": "story",
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "ask": "how",
+    "groups": {
+     "alone": "alone, and fine with it",
+     "both": "alone, and lonely",
+     "crowd": "with people, and lonely",
+     "fine": "with people, and fine"
+    },
+    "items": [
+     {
+      "t": "Ana reads in a tree, by herself. She loves it there.",
+      "g": "alone",
+      "e": {
+       "both": "takes-alone-for-lonely"
+      }
+     },
+     {
+      "t": "Ben walks home alone and hums. He likes this part of the day.",
+      "g": "alone",
+      "e": {
+       "both": "takes-alone-for-lonely"
+      }
+     },
+     {
+      "t": "Kim builds by herself all morning. She hopes nobody comes.",
+      "g": "alone",
+      "e": {
+       "both": "takes-alone-for-lonely"
+      }
+     },
+     {
+      "t": "Mr. Bell fishes alone. It is his favorite thing.",
+      "g": "alone",
+      "e": {
+       "both": "takes-alone-for-lonely"
+      }
+     },
+     {
+      "t": "Omar lies ill in his room, by himself. He wishes someone would come.",
+      "g": "both"
+     },
+     {
+      "t": "Mia has moved. She sits alone in her room and longs for her old friends.",
+      "g": "both"
+     },
+     {
+      "t": "The others have gone. Leo stays behind and misses them.",
+      "g": "both"
+     },
+     {
+      "t": "Nobody else is in the house. Eva wants company badly.",
+      "g": "both"
+     },
+     {
+      "t": "Raj is at a party. He thinks: nobody here knows me. It hurts.",
+      "g": "crowd",
+      "e": {
+       "fine": "forgets-you-can-be-lonely-in-a-crowd"
+      }
+     },
+     {
+      "t": "Nora sits with her class. They talk past her, and she feels left out.",
+      "g": "crowd",
+      "e": {
+       "fine": "forgets-you-can-be-lonely-in-a-crowd"
+      }
+     },
+     {
+      "t": "Sam plays on a team. He longs for one person he could talk to.",
+      "g": "crowd",
+      "e": {
+       "fine": "forgets-you-can-be-lonely-in-a-crowd"
+      }
+     },
+     {
+      "t": "Zoe has guests all day. She feels far away from all of them.",
+      "g": "crowd",
+      "e": {
+       "fine": "forgets-you-can-be-lonely-in-a-crowd"
+      }
+     },
+     {
+      "t": "Finn plays tag with four others. He laughs all the time.",
+      "g": "fine"
+     },
+     {
+      "t": "Ivo and his aunt cook together. He tells her everything.",
+      "g": "fine"
+     },
+     {
+      "t": "Rosa sits beside her friend. They read and do not talk. She feels good.",
+      "g": "fine",
+      "e": {
+       "crowd": "takes-quiet-for-lonely"
+      }
+     },
+     {
+      "t": "Jo sings in a choir. She feels at home there.",
+      "g": "fine"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-place-for-one-more",
+   "can": "notice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Omar",
+      "story": "Omar stands beside the ball game and watches, every break this week",
+      "could": "We need one more on this side. Do you want to?"
+     },
+     {
+      "who": "Ana",
+      "story": "Ana draws alone at the end of the table",
+      "could": "May I draw here too? You need not talk."
+     },
+     {
+      "who": "Leo",
+      "story": "Leo speaks another language and has been here for three days",
+      "could": "show him the game, point, and hand him the ball"
+     },
+     {
+      "who": "Kim",
+      "story": "Kim uses a wheelchair, and the others climb the hill without her",
+      "could": "What shall we play down here, all of us?"
+     }
+    ]
+   },
+   "materials": "toys, stones or drawings for the people",
+   "setup": "say: {story}",
+   "ask": "ask: does {who} want company? how could you find out? | then: how could someone make it easy to join in, and easy to say no? | child tries out words | could be: {could} | then {who} says: no, thank you | ask: what now? | could be: leave it, and ask again another day | say: if others keep someone out on purpose, tell a grown-up",
+   "watch": [
+    {
+     "see": "asks, and accepts a no",
+     "means": "leaves the choice to {who}",
+     "next": "ask: how long would you wait before asking again?"
+    },
+    {
+     "see": "drags {who} along",
+     "means": "means well",
+     "next": "ask: what if {who} likes it there?"
+    },
+    {
+     "see": "says: {who} should ask",
+     "means": "some can, some do not dare",
+     "next": "ask: what would make asking easier?"
+    },
+    {
+     "see": "says: we already have enough players",
+     "means": "a real problem",
+     "next": "ask: how could the game change to take one more?"
+    },
+    {
+     "see": "says it is like that for them at the break",
+     "means": "may be left out; if on purpose and again and again, it is bullying",
+     "next": "listen, do not press for details | say: it is not your fault; I will help | talk to the teacher or principal; threats or violence: call the police"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "small-steps-out",
+   "can": "step",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Mia",
+      "story": "Mia moved here in the summer. Her best friend lives far away now.",
+      "ideas": "call the old friend, ask one child about a book, go to the drawing club, tell Mom"
+     },
+     {
+      "who": "Ben",
+      "story": "Ben's two friends are in another class this year.",
+      "ideas": "meet them at the break, ask his neighbor for help with something, plan a Saturday"
+     },
+     {
+      "who": "Eva",
+      "story": "Eva is at home for weeks with a broken leg.",
+      "ideas": "a visit, a game by phone, letters, a job she can do sitting down"
+     },
+     {
+      "who": "Raj",
+      "story": "Raj likes beetles. Nobody in his class does.",
+      "ideas": "show one beetle, ask what others collect, a nature group, a cousin who likes them"
+     }
+    ]
+   },
+   "materials": "five slips of paper, a pencil",
+   "setup": "say: {story}",
+   "ask": "write or draw small things {who} could try, one on each slip | could be: {ideas} | lay them from easy to hard | ask: which one first? | then: it does not work the first time; what now? | say: that does not mean that nobody wants {who}",
+   "watch": [
+    {
+     "see": "finds steps with people, and steps that are only pleasant",
+     "means": "sees more than one way",
+     "next": "ask: who could help with the first step?"
+    },
+    {
+     "see": "says: just go and make friends",
+     "means": "big for one step",
+     "next": "ask: what is the very first thing {who} would do or say?"
+    },
+    {
+     "see": "says {who} should wait until it is over",
+     "means": "may pass; often a step helps",
+     "next": "ask: while waiting, whom could {who} tell?"
+    },
+    {
+     "see": "says it is {who}'s own fault",
+     "means": "heard among many children",
+     "next": "say: moving away or being left out is nobody's fault who it happens to"
+    }
+   ],
+   "safety": "no story step may be: write to strangers online"
+  },
+  {
+   "id": "so-many-people",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Sam",
+      "story": "is at a big wedding, where all the cousins are grown up",
+      "miss": "someone of his age, someone who asks him something"
+     },
+     {
+      "who": "Zoe",
+      "story": "has three brothers and shares a room with two",
+      "miss": "a quiet talk with one person"
+     },
+     {
+      "who": "Finn",
+      "story": "is at a camp where all the others know each other",
+      "miss": "shared stories, a person who keeps a seat for him"
+     },
+     {
+      "who": "Nora",
+      "story": "has a loud class, and nobody there likes what she likes",
+      "miss": "someone who is glad to hear about it"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: {who} {story} | someone says: you cannot be lonely, look at all these people!",
+   "ask": "ask: is that right? | answer: no; you can have many around you and still miss something | ask: what might {who} be missing? | could be: {miss} | then: what might help more than more people?",
+   "watch": [
+    {
+     "see": "names something that people can miss even in company",
+     "means": "knows that lonely is about closeness",
+     "next": "ask: how could a friend find out about it?"
+    },
+    {
+     "see": "says {who} is ungrateful",
+     "means": "may think feelings follow from having",
+     "next": "say: a feeling is not a thank-you; what is missing?"
+    },
+    {
+     "see": "says {who} should go home",
+     "means": "may be right for tonight",
+     "next": "ask: and tomorrow?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "my-people-map",
+   "can": "mine",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "more": [
+      "draw a line to someone you would like to be nearer to, if you want",
+      "use a color for people who make you laugh",
+      "leave an empty spot, in case someone new comes"
+     ]
+    }
+   },
+   "materials": "paper, crayons",
+   "setup": "a calm moment | child draws a dot or a face in the middle; you may do your own map beside it",
+   "ask": "say: who or what is near you? who is farther away and still counts? | people, pets, places and toys may be on it, also someone who lives far away or has died | {more} | nobody asks why someone is missing | child keeps it or throws it away",
+   "watch": [
+    {
+     "see": "draws many",
+     "means": "has much to tell",
+     "next": "ask about one of them"
+    },
+    {
+     "see": "draws few, or only one",
+     "means": "one can be plenty; or child may feel alone",
+     "next": "ask: is that good so, or do you wish for more? if more, help with one small step"
+    },
+    {
+     "see": "draws a person you do not know",
+     "means": "may be new, or from online",
+     "next": "ask in a friendly way: how do you know each other? meet and write only with you there"
+    },
+    {
+     "see": "feels lonely most days, for two weeks or more, or no longer likes what was fun",
+     "means": "needs more than a talk",
+     "next": "talk to child's teacher and child's doctor"
+    },
+    {
+     "see": "says others shut child out, laugh at child or hurt child",
+     "means": "may be bullying",
+     "next": "say: it is not your fault; I will help; talk to the teacher or principal; for threats or violence, call the police"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "says they want to die, or want to hurt themselves",
+     "means": "some young children do say this; it does not always mean what an adult would mean | always taken seriously, also when it seems a joke",
+     "next": "911 or the emergency room now if child has hurt themselves or is in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if child is hard to wake, has a seizure or struggles to breathe | then: stay calm and keep child with you; do not leave child alone | say: I am glad you told me; I will help you | ask once, calmly, in plain words: what do you mean? what made you feel like that? | do not say: you do not mean that | call or text 988 in the US, day or night, for advice as a parent or carer, and call child's doctor today | with child beside you, or with another grown-up's help, put out of reach: all medicines, cleaning products, sharp things, cords, ropes and belts | guns: out of the home if possible; if not, unloaded, locked, bullets locked apart"
+    }
+   ],
+   "safety": "nobody is counted | crayon bits and marker caps: choking risk under 3 or if a child mouths things"
+  }
+ ],
+ "left_out": {
+  "how lonely are you?": "a child's own feelings are never scored",
+  "how many friends do you have?": "the number tells little, and the question can hurt"
+ },
+ "sources": [
+  "https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/articles/childrensandyoungpeoplesexperiencesofloneliness/2018",
+  "https://www.nspcc.org.uk/advice-for-families/how-help-child-feels-lonely/ (summary only; the page refused the fetch)",
+  "https://kidshealth.org/CHOC/en/parents/bullies.html"
+ ],
+ "lines": {
+  "how": "how is it for this person?",
+  "how.alone": "nobody else is there, and the words say it feels good",
+  "how.both": "nobody else is there, and the words say somebody is missed",
+  "how.crowd": "there are people around, and still something is missing",
+  "how.fine": "there is company, and the words say it feels good"
+ }
+}

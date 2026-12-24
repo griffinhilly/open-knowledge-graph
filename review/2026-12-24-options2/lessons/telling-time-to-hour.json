@@ -1,0 +1,17 @@
+{
+ "id": "telling-time-to-hour",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"4 o'clock — when the minute hand is at 12, you read the hour from the short (hour) hand\"",
+   "new": "    - \"4 o'clock — the short (hour) hand tells you the hour\"",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"The short hand; first confirm that the long (minute) hand is pointing straight up at the 12\"",
+   "new": "    - \"The short hand; check that the long hand points to 12\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

@@ -1,0 +1,373 @@
+{
+ "topic": "needs-of-living-things",
+ "understand": {
+  "animals": "animals need food, water, air and a safe place",
+  "plants": "plants need water, air and light | most grow in soil, which holds water and minerals | they make their own food using light",
+  "need": "a need is something a living thing cannot stay alive and healthy without | a toy or a treat is nice, not a need",
+  "differ": "different living things meet the same need in different ways"
+ },
+ "can": {
+  "own-food": {
+   "claim": "recognize",
+   "does": "picks the plant as the one that makes its own food with sunlight"
+  },
+  "home": {
+   "claim": "produce",
+   "does": "plans a home that gives an animal food, water, air and shelter"
+  },
+  "sort": {
+   "claim": "explain",
+   "does": "sorts needs from nice extras, with a reason"
+  },
+  "light": {
+   "claim": "transfer",
+   "does": "guesses what a plant does without light, then checks"
+  },
+  "real": {
+   "claim": "explain",
+   "does": "says why a real animal needs daily care and a toy does not"
+  },
+  "wild": {
+   "claim": "transfer",
+   "does": "works out how a wild creature gets what it needs"
+  }
+ },
+ "errors": {
+  "animals-eat-light": {
+   "looks": "picks an animal",
+   "suggests": "may know sunshine is good for animals, and not yet that animals must eat",
+   "next": "ask what a dog had for dinner, and whether anyone feeds the tree"
+  },
+  "needs-nothing": {
+   "looks": "picks a thing that is not alive, such as a chair",
+   "suggests": "may be guessing, or may not have followed the question",
+   "next": "look at a plant by the window | say: it uses light to make its own food"
+  }
+ },
+ "tasks": [
+  {
+   "id": "makes-its-own-food",
+   "can": "own-food",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "pickOne",
+   "params": {
+    "sets": [
+     {
+      "id": "sun-food",
+      "yes": [
+       "tree",
+       "seedling",
+       "cactus",
+       "flower"
+      ],
+      "no": {
+       "dog": "animals-eat-light",
+       "bird": "animals-eat-light",
+       "fish": "animals-eat-light",
+       "cow": "animals-eat-light",
+       "cat": "animals-eat-light",
+       "rock": "needs-nothing",
+       "chair": "needs-nothing",
+       "umbrella": "needs-nothing",
+       "shoe": "needs-nothing"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "home-in-a-box",
+   "can": "home",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "stuff": [
+      "paper and crayons",
+      "things from around the room, for pretend",
+      "leaves, sticks and stones from outdoors"
+     ]
+    },
+    "rows": [
+     {
+      "animal": "a fish",
+      "needs": "clean water with air mixed into it, fish food, plants or rocks to hide in"
+     },
+     {
+      "animal": "a snail",
+      "needs": "leaves to eat, damp ground, air, something to hide under"
+     },
+     {
+      "animal": "a rabbit",
+      "needs": "hay and greens, water, air, a dry safe place, room to hop"
+     },
+     {
+      "animal": "a bird",
+      "needs": "seeds or insects, water, air, a branch or nest"
+     }
+    ]
+   },
+   "materials": "a box or a sheet of paper | {stuff}",
+   "setup": "a pretend home for {animal}, no real animal",
+   "ask": "ask: what must be in the home so {animal} can stay alive and well? make it | then: how will it eat? get water? get air? where will it hide or rest? | one good answer: {needs} | how the home looks is up to child",
+   "watch": [
+    {
+     "see": "gives food and water, and a place to rest or hide",
+     "means": "may hold several needs in mind",
+     "next": "ask: and how does it get air?"
+    },
+    {
+     "see": "gives food only",
+     "means": "the need they know best",
+     "next": "ask: what do you want after eating dry crackers? how will {animal} get water?"
+    },
+    {
+     "see": "forgets air",
+     "means": "air cannot be seen, so it is easy to miss | or good sense: an open box has air in it already",
+     "next": "ask: what if this home were shut tight? | a fish takes its air from the water | pretend only: never shut an animal in"
+    },
+    {
+     "see": "gives toys, a bed and a TV",
+     "means": "makes what they would like | fine play",
+     "next": "ask: which one could it not live without?"
+    }
+   ],
+   "safety": "small things: choking risk under 3 or if child mouths things | wash hands after outdoor things"
+  },
+  {
+   "id": "three-things-to-pack",
+   "can": "sort",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "pet": [
+      "a puppy",
+      "a kitten",
+      "a rabbit"
+     ],
+     "place": [
+      "a long car ride",
+      "a night at a friend's home",
+      "a day when the elevator is broken and nobody can go out"
+     ]
+    }
+   },
+   "materials": "a cup of water | a bowl with pretend food | a box or blanket | a ball | a ribbon | a hat",
+   "setup": "lay the six things out mixed up | pretend {pet} is coming | the story: {place}",
+   "ask": "ask: we can take only three. which three does {pet} need to stay alive and safe? why? | answer: water, food, and a box or blanket for shelter and warmth | another choice with a good reason, such as the hat as a nest, is fine too",
+   "watch": [
+    {
+     "see": "picks the three, gives a reason",
+     "means": "may tell a need from an extra",
+     "next": "ask: which one would it miss first?"
+    },
+    {
+     "see": "picks the ball, says it would be bored",
+     "means": "a kind reason | playing matters too",
+     "next": "ask: what if there is no water all day?"
+    },
+    {
+     "see": "picks by what they like",
+     "means": "is choosing for themselves",
+     "next": "ask: and what would {pet} pick?"
+    },
+    {
+     "see": "wants to take all six",
+     "means": "sensible outside the story",
+     "next": "pack all, then ask which three go in first"
+    }
+   ],
+   "safety": "ribbon: string can go round a neck, adult stays and puts it away | wipe up spills | pretend food only"
+  },
+  {
+   "id": "light-and-dark",
+   "can": "light",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "plant": [
+      "bean plants",
+      "sunflower seedlings",
+      "pea plants"
+     ],
+     "dark": [
+      "a cupboard",
+      "a box with a lid"
+     ]
+    }
+   },
+   "materials": "two small pots of {plant}, just sprouted | water",
+   "setup": "one pot by a window, one in {dark} | keep the soil in both just damp, so only the light differs",
+   "ask": "ask: what will be different after some days? | look every two days for about a week | ask: which looks healthier? what was different for this one? | usual result: the one in the dark is pale and thin, with small leaves; it can be taller | tall is not the same as healthy here | if you see little yet, wait some days more",
+   "watch": [
+    {
+     "see": "guesses that the dark one will suffer",
+     "means": "may know that plants need light",
+     "next": "ask what will happen if it goes back to the window, then try"
+    },
+    {
+     "see": "guesses there will be no difference",
+     "means": "may think water is enough",
+     "next": "wait and look, do not tell"
+    },
+    {
+     "see": "says the dark one is better because it is taller",
+     "means": "fair, it did stretch",
+     "next": "compare leaf color and how firmly each stands"
+    },
+    {
+     "see": "says it needs to sleep in the dark",
+     "means": "plants live through nights; days with no light are the trouble",
+     "next": "ask: what does it get from the window?"
+    }
+   ],
+   "safety": "dried beans and seeds: choking risk under 3 | no tasting: raw beans can make people ill | bagged potting mix, or soil away from busy roads and old painted walls | wash hands after soil and plants"
+  },
+  {
+   "id": "who-will-look-after-it",
+   "can": "real",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "away": [
+      "one night",
+      "a whole week"
+     ]
+    },
+    "rows": [
+     {
+      "animal": "dog"
+     },
+     {
+      "animal": "cat"
+     },
+     {
+      "animal": "fish"
+     },
+     {
+      "animal": "bird"
+     }
+    ]
+   },
+   "materials": "a toy {animal}, or pretend",
+   "setup": "the story: the family goes away for {away}",
+   "ask": "ask: what will the toy {animal} need while we are gone? | then: what would a real {animal} need? who could do it? | answer: the toy needs nothing; the real one needs food, water, air and a safe place, and somebody to see to it",
+   "watch": [
+    {
+     "see": "says the real one needs care, the toy can wait",
+     "means": "may know that needs belong to living things",
+     "next": "ask: and a houseplant? what would happen in a long time away?"
+    },
+    {
+     "see": "gives the toy food and a sitter",
+     "means": "may be loving play | not a mistake in itself",
+     "next": "ask: if we forgot, what would happen to the toy? and to a real one?"
+    },
+    {
+     "see": "thinks of food only for the real one",
+     "means": "a good start",
+     "next": "ask: what else, every day?"
+    },
+    {
+     "see": "worries about a pet at home",
+     "means": "takes it to heart",
+     "next": "say who looks after your pet, let child help fill the water"
+    },
+    {
+     "see": "says it could manage alone for one night",
+     "means": "fair for some pets, such as a fish, or a cat with food and water left out | a dog needs somebody",
+     "next": "ask: and if we were away a whole week?"
+    }
+   ],
+   "safety": "story only: no real pet or plant goes without"
+  },
+  {
+   "id": "how-does-it-manage",
+   "can": "wild",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "need": [
+      "food",
+      "water",
+      "a place to hide or rest"
+     ]
+    },
+    "rows": [
+     {
+      "creature": "a bird",
+      "where": "go outdoors, or look out of a window"
+     },
+     {
+      "creature": "an ant",
+      "where": "crouch by a path or at the foot of a tree"
+     },
+     {
+      "creature": "a spider",
+      "where": "look in the corners of a doorway, fence or bush"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "{where} | find {creature}, or a place where one might live",
+   "ask": "ask: nobody feeds it. where could {creature} get {need} around here? show me | then: what else does it need? | many answers are good; puddles, dew, crumbs, seeds, cracks and leaves all help somebody; spiders catch small bugs",
+   "watch": [
+    {
+     "see": "points to a likely place",
+     "means": "may link a need to the place around",
+     "next": "ask: what else does it need?"
+    },
+    {
+     "see": "says from a shop, or from its mother",
+     "means": "uses what is true at home",
+     "next": "ask: and when it is grown up, with no shop?"
+    },
+    {
+     "see": "wants to feed it",
+     "means": "caring",
+     "next": "watch first: what is it already finding?"
+    },
+    {
+     "see": "finds the creature, forgets the question",
+     "means": "watching is worth more",
+     "next": "watch, then ask one thing"
+    }
+   ],
+   "safety": "streets: hold hands | look, do not touch or catch | wash hands after | window: closed or guarded, no climbing"
+  }
+ ],
+ "lines": {
+  "sun-food": "which one makes its own food, using sunlight?",
+  "sun-food.why": "plants use light to make their food | animals have to eat, and things that are not alive need no food"
+ },
+ "left_out": {
+  "which one needs water, on screen": "covered by why water is important",
+  "plant without water": "covered by the two stems card in why water is important",
+  "what does your own family need": "money and housing differ, and a child may lack some of these | use animals and toys",
+  "all living things need air": "nearly all that a child meets do; some germs do not | too fine to score",
+  "waiting to see a plant or pet suffer": "never needed"
+ }
+}

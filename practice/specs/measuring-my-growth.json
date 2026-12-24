@@ -1,0 +1,293 @@
+{
+ "topic": "measuring-my-growth",
+ "understand": {
+  "pattern": "one number says how tall you are today; several over time show how you grow",
+  "own": "compare only with yourself | nobody is graded by it",
+  "careful": "measuring is never exact: shoes, hair, posture and time of day change the number a little",
+  "doctor": "doctors look at the pattern on a chart; questions about growth go to them",
+  "weight": "putting on weight is part of growing; weighing is for the doctor's visit"
+ },
+ "can": {
+  "measure": {
+   "claim": "produce",
+   "does": "helps to measure own height with care and writes it down with the date"
+  },
+  "exact": {
+   "claim": "explain",
+   "does": "finds out why two measurements differ"
+  },
+  "line": {
+   "claim": "explain",
+   "does": "reads a story out of dots over time"
+  },
+  "signs": {
+   "claim": "produce",
+   "does": "collects signs of growing that need no number"
+  },
+  "ask": {
+   "claim": "produce",
+   "does": "writes a question for the doctor"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "my-own-mark",
+   "can": "measure",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "job": [
+      "makes the pencil mark after stepping away",
+      "reads the number on the tape",
+      "writes the number and the date"
+     ],
+     "when": [
+      "three months",
+      "half a year",
+      "a year"
+     ]
+    }
+   },
+   "materials": "a strip of paper longer than child is tall, taped to a wall above a hard floor | a hard-cover book | pencil | measuring tape",
+   "setup": "only if child wants to | shoes and hats off, hair flat, heels near the wall, eyes straight ahead | grown-up holds the book flat against the wall and lowers it to the head; child {job}",
+   "ask": "say: this strip is yours; you decide who sees it | write the date | say: we look again in {when} | next time ask: what do you notice? | a small change, or none yet, is fine; do it twice and see if both marks agree",
+   "watch": [
+    {
+     "see": "is curious about the next time",
+     "means": "sees it as a story over time",
+     "next": "let child choose a safe place for the strip"
+    },
+    {
+     "see": "stands on tiptoe",
+     "means": "everyone tries that",
+     "next": "laugh, and do it again with flat feet: the strip tells the truth only if we measure the same way"
+    },
+    {
+     "see": "is let down by the number",
+     "means": "may compare in secret",
+     "next": "say: the number is not good or bad; it only helps us see how you grow"
+    },
+    {
+     "see": "asks if they are tall or small",
+     "means": "wants to know if all is well",
+     "next": "say: bodies grow in their own time; if you wonder about it, we can ask the doctor together"
+    },
+    {
+     "see": "does not want to be measured",
+     "means": "has a right to that",
+     "next": "put the strip away; use the card about other signs"
+    }
+   ],
+   "safety": "only with own earlier marks, never with another person | no scales, no weight | no remark such as tall, short, big or small for your age | stop when child does not want to | tape the strip at a height that needs no climbing; no chair or ladder for child"
+  },
+  {
+   "id": "why-not-the-same",
+   "can": "exact",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a table"
+     },
+     {
+      "thing": "a sofa cushion"
+     },
+     {
+      "thing": "the width of a door"
+     }
+    ]
+   },
+   "materials": "{thing} | measuring tape | paper and pencil",
+   "setup": "two people measure the same thing, one after the other, without telling the number",
+   "ask": "say: write down your number. now compare. are they the same? | ask: why could they differ? how can we make them agree better? | some answers: tape not straight, starting at another place, a soft or uneven edge, reading from the side | then: what does that mean for a mark on a wall that is a tiny bit lower than last time? | answer: it may be the measuring, or the time of day; a growing person has not shrunk",
+   "watch": [
+    {
+     "see": "finds a reason for the difference",
+     "means": "sees that measuring is never perfect",
+     "next": "try the idea out: does it help?"
+    },
+    {
+     "see": "says one of you is wrong",
+     "means": "may be so, or both are a bit off",
+     "next": "measure once more, together"
+    },
+    {
+     "see": "both numbers are the same",
+     "means": "it happens",
+     "next": "ask: would it be the same to the smallest line on the tape?"
+    }
+   ],
+   "safety": "things, not people | metal tape: edges are sharp and it snaps back, let it in slowly"
+  },
+  {
+   "id": "dots-tell-a-story",
+   "can": "line",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "sunflower",
+      "often": "every week, in centimeters",
+      "numbers": "2, 6, 14, 30, 50, 62, 66",
+      "story": "slow at first, quick in the middle, slower at the end"
+     },
+     {
+      "who": "puppy",
+      "often": "every month, in centimeters at the shoulder",
+      "numbers": "12, 18, 24, 29, 33, 36, 38",
+      "story": "quick when very young, then slower and slower, still growing"
+     },
+     {
+      "who": "young tree",
+      "often": "every spring, in centimeters",
+      "numbers": "40, 55, 71, 73, 90, 106",
+      "story": "steady, but hardly at all in one year; perhaps it was dry, or something ate the tip; then it went on"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil | ruler",
+   "setup": "a made-up {who} was measured {often}: {numbers} | make a dot for each and join the dots",
+   "ask": "say: tell me the story of this line. where does it climb quickly, where slowly? | ask: what might have happened there? what would you ask next? | answer: {story} | ask: could you have known that from the last dot alone?",
+   "watch": [
+    {
+     "see": "tells a story that fits the line",
+     "means": "reads the pattern, not one dot",
+     "next": "ask: draw a line for another one, and I tell the story"
+    },
+    {
+     "see": "looks only at the last number",
+     "means": "it is the largest",
+     "next": "cover all but the last dot and ask: what can you still say?"
+    },
+    {
+     "see": "says the line must be straight",
+     "means": "tidy idea",
+     "next": "say: living things have quick and slow times"
+    },
+    {
+     "see": "wants to draw their own line",
+     "means": "makes sense",
+     "next": "their own strip, only if they want; not next to anybody else's"
+    }
+   ],
+   "safety": "made-up animals and plants, no line of a child you know"
+  },
+  {
+   "id": "signs-without-a-number",
+   "can": "signs",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a piece of clothing that is too small now, if there is one",
+      "look": "sleeves, legs, buttons"
+     },
+     {
+      "thing": "an old drawing or a page of old writing, if you have kept one",
+      "look": "lines, letters, what it shows"
+     },
+     {
+      "thing": "nothing else",
+      "look": "shelves you can reach, games you have learned, ways you get about"
+     }
+    ]
+   },
+   "materials": "paper and pencil | {thing}",
+   "setup": "sit together, look at it, talk",
+   "ask": "say: how can you tell that you have changed, without a measuring tape? | look for: {look} | add things you can do now and could not do before | any sign counts, large or small",
+   "watch": [
+    {
+     "see": "finds something they can do now",
+     "means": "growing is more than size",
+     "next": "ask: what helped you to learn it?"
+    },
+    {
+     "see": "says nothing has changed",
+     "means": "hard to see from inside",
+     "next": "tell one true thing that you have noticed, not about size"
+    },
+    {
+     "see": "misses someone, or a time that is gone",
+     "means": "old things bring that up",
+     "next": "listen; no need to go on"
+    }
+   ],
+   "safety": "no comparing with brothers, sisters or friends | tell only what child may hear"
+  },
+  {
+   "id": "a-question-for-the-doctor",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "start": [
+      "what I have always wondered",
+      "what somebody told me and I am not sure about",
+      "what the lines on the chart mean",
+      "why I have to do this"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "before the next checkup, or just to have it ready | begin with: {start}",
+   "ask": "say: write or tell me a question about growing that you would like to ask | it can be about anything; you may ask it yourself, or I ask for you | also fine: no question today",
+   "watch": [
+    {
+     "see": "has a question at once",
+     "means": "has thought about it before",
+     "next": "write it down in their own words"
+    },
+    {
+     "see": "asks something you cannot answer",
+     "means": "just right for the doctor",
+     "next": "say: I do not know either, that is why we ask"
+    },
+    {
+     "see": "is worried about size, eating or own looks",
+     "means": "many children are",
+     "next": "listen; do not say it is nothing; tell the doctor when you make the appointment"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "child decides who reads the question"
+  }
+ ],
+ "left_out": {
+  "games with right and wrong": "nothing about a child's own growth is scored",
+  "weighing": "only at the doctor's",
+  "a chart with other children on it": "it invites ranking; the doctor explains it"
+ },
+ "sources": [
+  "https://cdc.gov/bmi/child-teen-calculator/measure-child-height-weight.html",
+  "https://www.nemours.org/kidshealth/parents/articles/growth-charts.html",
+  "https://www.nemours.org/kidshealth/parents/articles/growth-6-12.html"
+ ]
+}

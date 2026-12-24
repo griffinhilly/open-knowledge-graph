@@ -1,0 +1,327 @@
+{
+ "topic": "what-plants-need-to-grow",
+ "understand": {
+  "needs": "most plants need light, water, air, minerals and room to grow",
+  "food": "plants make their own food in their leaves, with light, water and air | soil is not their food; it holds the roots, water and minerals",
+  "much": "too much water harms: roots need air as well",
+  "signs": "a plant shows signs when something is wrong | one sign can have more than one cause"
+ },
+ "can": {
+  "check": {
+   "claim": "produce",
+   "does": "finds out whether a pot needs water before giving any"
+  },
+  "clue": {
+   "claim": "explain",
+   "does": "works out from clues what a plant may be short of"
+  },
+  "feed": {
+   "claim": "explain",
+   "does": "says why a wrong gift does not help a plant"
+  },
+  "soil": {
+   "claim": "transfer",
+   "does": "predicts what a cutting does with no soil, then checks"
+  },
+  "spot": {
+   "claim": "transfer",
+   "does": "chooses a place for a plant and gives a reason"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "thirsty-or-not",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "plant": [
+      "a houseplant",
+      "a pot of herbs",
+      "a pot of seedlings"
+     ],
+     "again": [
+      "tomorrow",
+      "the day after tomorrow"
+     ]
+    }
+   },
+   "materials": "{plant}, in a pot with a hole in the bottom | a small cup of water | a saucer",
+   "setup": "do not water it first",
+   "ask": "ask: does it want water today? how can we find out? | child puts a finger in the soil, up to the first bend, beside the plant | child's finger only reaches the top, so adult feels too, about an inch down | answer: if it feels dry down there, water it slowly until a little runs into the saucer, then tip that out; if it feels damp, wait | look again {again} | some plants, such as cactus, like to be quite dry",
+   "watch": [
+    {
+     "see": "feels the soil and decides by that",
+     "means": "may see that a plant does not always want water",
+     "next": "ask: how will we know next time?"
+    },
+    {
+     "see": "wants to water in any case",
+     "means": "watering is fun",
+     "next": "let child water a stone outside, or fill the cup for when the soil is dry"
+    },
+    {
+     "see": "goes by the leaves",
+     "means": "hanging leaves can mean thirst, or too much water",
+     "next": "check with a finger as well"
+    },
+    {
+     "see": "says yes at once, without checking",
+     "means": "may think more is better",
+     "next": "feel first, then decide together"
+    }
+   ],
+   "safety": "no poisonous houseplants; no tasting | wash hands after soil | wipe up spills | a group or class: ask families about plant, seed and food allergies first; mold and pollen bother some"
+  },
+  {
+   "id": "plant-doctor",
+   "can": "clue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "a toy gardener",
+      "a neighbor"
+     ]
+    },
+    "rows": [
+     {
+      "clues": "it is pale, long and thin, and leans to the window; the soil is damp",
+      "ans": "more light",
+      "help": "move it nearer to the window",
+      "flip": "and if the soil were quite dry and the leaves hung down?"
+     },
+     {
+      "clues": "its leaves hang down; the soil is dry and the pot feels light",
+      "ans": "water",
+      "help": "water it slowly",
+      "flip": "and if the soil were soaking wet?"
+     },
+     {
+      "clues": "its lower leaves are yellow; the soil is soaking wet, and there is water in the saucer",
+      "ans": "less water, because roots need air too",
+      "help": "tip the water out and let the soil dry a little",
+      "flip": "and if the soil were quite dry?"
+     },
+     {
+      "clues": "roots are growing out of the hole at the bottom, and it dries out very fast",
+      "ans": "more room",
+      "help": "give it a bigger pot with more potting mix",
+      "flip": "and if no roots were showing and the soil stayed wet?"
+     }
+    ]
+   },
+   "materials": "paper and crayon to draw the plant, or just tell it",
+   "setup": "adult draws or tells the clues",
+   "ask": "say: {who} brings a plant that is not well. {clues} | ask: what could be wrong? what makes you think so? | then: what would you do? | most likely: it needs {ans} | what may help: {help} | then look at a plant you have: how is that one?",
+   "watch": [
+    {
+     "see": "uses the clues to choose",
+     "means": "is reasoning from signs",
+     "next": "change one clue: {flip}"
+    },
+    {
+     "see": "says water each time",
+     "means": "right when the soil is dry, and a fair start when the pot dries out fast; otherwise, water is the need children meet first",
+     "next": "tell all the clues again, slowly: what else do you notice?"
+    },
+    {
+     "see": "says give it food or medicine",
+     "means": "fits people",
+     "next": "ask: how does a plant get its food?"
+    },
+    {
+     "see": "says it is sad",
+     "means": "a way to say it is not well",
+     "next": "ask: what would help it?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "wrong-present",
+   "can": "feed",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "a toy bear",
+      "a sock puppet"
+     ]
+    },
+    "rows": [
+     {
+      "gift": "a sandwich",
+      "why": "I get hungry, so it must be hungry too",
+      "ans": "it makes its own food in its leaves, with light, water and air"
+     },
+     {
+      "gift": "a bucket of water every hour",
+      "why": "if some is good, more must be better",
+      "ans": "roots need air as well as water; too much water can kill it"
+     },
+     {
+      "gift": "a warm blanket over its leaves, day and night",
+      "why": "it looked cold",
+      "ans": "its leaves need light"
+     },
+     {
+      "gift": "a big plate of soil to eat",
+      "why": "plants eat soil",
+      "ans": "it does not eat soil; its roots take up water and tiny amounts of minerals from it"
+     }
+    ]
+   },
+   "materials": "{who} | a plant to look at, or a drawn one",
+   "setup": "pretend only: nothing goes on the real plant",
+   "ask": "speak for {who}: I brought your plant {gift}. {why} | ask child: what would you tell {who}? | answer: {ans} | then: what would be a good present for a plant?",
+   "watch": [
+    {
+     "see": "tells why it does not help",
+     "means": "may know how a plant lives",
+     "next": "{who} asks: and where does its food come from?"
+    },
+    {
+     "see": "says no, gives no reason",
+     "means": "the knowing often comes before the words",
+     "next": "offer two reasons and let child choose"
+    },
+    {
+     "see": "says thank you and gives it",
+     "means": "being kind to {who}, or it makes sense to child",
+     "next": "say: let us think what the plant would do with it"
+    },
+    {
+     "see": "invents a better gift",
+     "means": "thinking of the plant",
+     "next": "ask: what would that do for it?"
+    }
+   ],
+   "safety": "no tasting | wash hands after touching plants"
+  },
+  {
+   "id": "no-soil-at-all",
+   "can": "soil",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "start": "a stem of mint",
+      "prep": "pull the leaves off the lower half",
+      "usual": "thin white roots come out of the stem, often within one to three weeks",
+      "watch2": "the part under water"
+     },
+     {
+      "start": "a stem of basil",
+      "prep": "pull the leaves off the lower half",
+      "usual": "thin white roots come out of the stem, often within one to three weeks",
+      "watch2": "the part under water"
+     },
+     {
+      "start": "the top of a carrot, cut as thick as a thumb",
+      "prep": "the cut side goes down, and only the bottom gets wet",
+      "usual": "green leaves grow from the top in some days; it does not grow a new carrot",
+      "watch2": "the top"
+     }
+    ]
+   },
+   "materials": "{start} | a small plastic cup or saucer | water",
+   "setup": "{prep} | stand it in a little water in a bright place | change the water every two days",
+   "ask": "ask: there is no soil here. do you think anything will grow? where? | look every two or three days, most of all at {watch2} | usual result: {usual} | ask: what did it have, if it had no soil? | answer: water, air and light, and what was stored in it | to go on growing for long it needs minerals too, and soil is where most plants get them",
+   "watch": [
+    {
+     "see": "guesses, then looks closely",
+     "means": "is testing an idea",
+     "next": "ask: what will happen if we put it in soil now?"
+    },
+    {
+     "see": "says it can not grow without soil",
+     "means": "fits most plants a child has seen",
+     "next": "keep the guess and look again"
+    },
+    {
+     "see": "says the water is its food",
+     "means": "water is part of it",
+     "next": "say: it makes food with water, air and light"
+    },
+    {
+     "see": "it goes soft or smells",
+     "means": "that happens; the water may be old",
+     "next": "throw it out, start with two or three stems this time"
+    }
+   ],
+   "safety": "adult cuts | cups: plastic, not glass; keep it shallow and out of reach of babies | no tasting once it has stood in water | wash hands after | keep pets away | a group or class: ask families about plant, seed and food allergies first | piece of raw carrot: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "house-for-a-plant",
+   "can": "spot",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "pretend": [
+      "a drawing of a plant",
+      "a cup with a leaf of green paper in it"
+     ],
+     "then": [
+      "find the worst place too",
+      "find a second place that is nearly as good"
+     ]
+    }
+   },
+   "materials": "{pretend}",
+   "setup": "adult says it is a plant that likes plenty of light",
+   "ask": "say: this plant has come to live here. walk about with me | ask: where would it grow well? what does it get there? | then: {then} | a good place: near a window, away from a heater, where water can be brought | a poor place: a cupboard, a dark corner | then ask: is there any place where we would forget to water it?",
+   "watch": [
+    {
+     "see": "chooses by light and says so",
+     "means": "may be thinking of what the plant needs",
+     "next": "ask: and is it easy to water there?"
+    },
+    {
+     "see": "chooses a pretty or favorite place",
+     "means": "thinks of people, which counts too",
+     "next": "ask: how much light comes in there?"
+    },
+    {
+     "see": "puts it outdoors",
+     "means": "light and rain are there",
+     "next": "ask: what about a very cold or very hot day?"
+    },
+    {
+     "see": "puts it in their own bed",
+     "means": "wants to look after it",
+     "next": "ask: where will it find light when the blanket is up?"
+    }
+   ],
+   "safety": "window: closed or guarded, no climbing on sills | keep away from blind and curtain cords | a real plant later: one that is not poisonous, out of reach of babies and pets"
+  }
+ ],
+ "left_out": {
+  "a plant in the dark, a plant without water": "covered by needs-of-living-things and why-water-is-important",
+  "air on its own": "no fair test at home",
+  "how leaves make food": "photosynthesis is a later topic",
+  "sunlight is the most important": "no need comes first; each is needed"
+ }
+}

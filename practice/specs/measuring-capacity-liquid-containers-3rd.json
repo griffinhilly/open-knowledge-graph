@@ -1,0 +1,482 @@
+{
+ "topic": "measuring-capacity-liquid-containers-3rd",
+ "understand": {
+  "nest": "US units: 2 cups make a pint, 2 pints a quart, 4 quarts a gallon",
+  "metric": "1,000 milliliters make 1 liter; a liter is a little more than a quart",
+  "unit": "look at the unit before the number: 1 gallon is more than 3 quarts",
+  "country": "pints and gallons in Britain are larger than those in the US; both are right at home",
+  "swap": "a larger measure needs fewer fillings"
+ },
+ "can": {
+  "same": {
+   "claim": "produce",
+   "does": "changes an amount into another unit"
+  },
+  "quart": {
+   "claim": "produce",
+   "does": "compares amounts in cups, pints, milliliters and liters with a quart"
+  },
+  "swap": {
+   "claim": "transfer",
+   "does": "measures out an amount with the only measure at hand"
+  },
+  "puzzle": {
+   "claim": "transfer",
+   "does": "gets an amount that no container shows, by filling and pouring"
+  },
+  "label": {
+   "claim": "explain",
+   "does": "orders real packages by amount and says why the biggest number need not win"
+  }
+ },
+ "errors": {
+  "goes-the-wrong-way": {
+   "looks": "multiplies where sharing out is needed, or the other way round",
+   "suggests": "may not picture which unit is larger",
+   "next": "ask: which unit is smaller? of the smaller one it takes more"
+  },
+  "keeps-the-number": {
+   "looks": "gives the same number with the new unit",
+   "suggests": "may think that only the word changes",
+   "next": "a quart is 2 pints: draw it, then count"
+  },
+  "adds-or-takes-instead": {
+   "looks": "adds or takes away the number that links the units",
+   "suggests": "may know the number, not what to do with it",
+   "next": "draw one large unit filled with small ones, then a second one"
+  },
+  "one-place-off": {
+   "looks": "one zero too many or too few",
+   "suggests": "may think of 100, or slip with the zeros",
+   "next": "write one large unit and its 1,000 small ones, then count up by thousands"
+  },
+  "goes-by-the-number": {
+   "looks": "a bigger number of small units is taken for more, or 1 of a large unit for less",
+   "suggests": "may look at the number before the unit",
+   "next": "turn both into cups, then compare"
+  },
+  "forgets-how-they-nest": {
+   "looks": "puts an amount on the wrong side of a quart",
+   "suggests": "may not remember what makes a quart yet",
+   "next": "draw it: a quart, in it 2 pints, in each pint 2 cups"
+  }
+ },
+ "lines": {
+  "quart": "US units and metric units; compare with 1 quart; what is right?",
+  "quart.less": "a quart is 4 cups, or about 950 milliliters; this is under that",
+  "quart.one": "in cups this comes to 4, and 4 cups make a quart",
+  "quart.more": "a quart is 4 cups, or about 950 milliliters; this is over that"
+ },
+ "tasks": [
+  {
+   "id": "same-amount",
+   "can": "same",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "changeUnits",
+   "params": {
+    "pairs": [
+     {
+      "big": "pints",
+      "small": "cups",
+      "k": 2
+     },
+     {
+      "big": "quarts",
+      "small": "pints",
+      "k": 2
+     },
+     {
+      "big": "quarts",
+      "small": "cups",
+      "k": 4
+     },
+     {
+      "big": "gallons",
+      "small": "quarts",
+      "k": 4
+     },
+     {
+      "big": "liters",
+      "small": "milliliters",
+      "k": 1000
+     }
+    ],
+    "max": 6
+   },
+   "items": 9
+  },
+  {
+   "id": "more-than-a-quart",
+   "can": "quart",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "quart",
+    "groups": {
+     "less": "less than 1 quart",
+     "one": "exactly 1 quart",
+     "more": "more than 1 quart"
+    },
+    "items": [
+     {
+      "t": "3 cups",
+      "g": "less",
+      "e": {
+       "one": "forgets-how-they-nest",
+       "more": "goes-by-the-number"
+      }
+     },
+     {
+      "t": "1 pint",
+      "g": "less",
+      "e": {
+       "one": "forgets-how-they-nest",
+       "more": "forgets-how-they-nest"
+      }
+     },
+     {
+      "t": "500 milliliters",
+      "g": "less",
+      "e": {
+       "one": "forgets-how-they-nest",
+       "more": "goes-by-the-number"
+      }
+     },
+     {
+      "t": "1 pint and 1 cup",
+      "g": "less",
+      "e": {
+       "one": "forgets-how-they-nest",
+       "more": "goes-by-the-number"
+      }
+     },
+     {
+      "t": "1 cup",
+      "g": "less",
+      "e": {
+       "one": "forgets-how-they-nest",
+       "more": "forgets-how-they-nest"
+      }
+     },
+     {
+      "t": "2 pints",
+      "g": "one",
+      "e": {
+       "less": "forgets-how-they-nest",
+       "more": "goes-by-the-number"
+      }
+     },
+     {
+      "t": "4 cups",
+      "g": "one",
+      "e": {
+       "less": "forgets-how-they-nest",
+       "more": "goes-by-the-number"
+      }
+     },
+     {
+      "t": "1 pint and 2 cups",
+      "g": "one",
+      "e": {
+       "less": "forgets-how-they-nest",
+       "more": "goes-by-the-number"
+      }
+     },
+     {
+      "t": "half of a half gallon",
+      "g": "one",
+      "e": {
+       "less": "forgets-how-they-nest",
+       "more": "forgets-how-they-nest"
+      }
+     },
+     {
+      "t": "a quarter of a gallon",
+      "g": "one",
+      "e": {
+       "less": "forgets-how-they-nest",
+       "more": "forgets-how-they-nest"
+      }
+     },
+     {
+      "t": "3 pints",
+      "g": "more",
+      "e": {
+       "less": "forgets-how-they-nest",
+       "one": "forgets-how-they-nest"
+      }
+     },
+     {
+      "t": "5 cups",
+      "g": "more",
+      "e": {
+       "less": "forgets-how-they-nest",
+       "one": "forgets-how-they-nest"
+      }
+     },
+     {
+      "t": "2 cups",
+      "g": "less",
+      "e": {
+       "one": "forgets-how-they-nest",
+       "more": "forgets-how-they-nest"
+      }
+     },
+     {
+      "t": "half a pint",
+      "g": "less",
+      "e": {
+       "one": "forgets-how-they-nest",
+       "more": "forgets-how-they-nest"
+      }
+     },
+     {
+      "t": "half a quart and 1 pint",
+      "g": "one",
+      "e": {
+       "less": "forgets-how-they-nest",
+       "more": "forgets-how-they-nest"
+      }
+     },
+     {
+      "t": "2 cups and 2 cups",
+      "g": "one",
+      "e": {
+       "less": "forgets-how-they-nest",
+       "more": "goes-by-the-number"
+      }
+     },
+     {
+      "t": "1 pint and 3 cups",
+      "g": "more",
+      "e": {
+       "less": "forgets-how-they-nest",
+       "one": "forgets-how-they-nest"
+      }
+     },
+     {
+      "t": "2 pints and 1 cup",
+      "g": "more",
+      "e": {
+       "less": "forgets-how-they-nest",
+       "one": "forgets-how-they-nest"
+      }
+     },
+     {
+      "t": "half a gallon",
+      "g": "more",
+      "e": {
+       "less": "goes-by-the-number",
+       "one": "forgets-how-they-nest"
+      }
+     },
+     {
+      "t": "2 liters",
+      "g": "more",
+      "e": {
+       "less": "forgets-how-they-nest",
+       "one": "forgets-how-they-nest"
+      }
+     },
+     {
+      "t": "1 quart and 1 cup",
+      "g": "more",
+      "e": {
+       "less": "forgets-how-they-nest",
+       "one": "forgets-how-they-nest"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "only-this-measure",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "amt": "1 quart",
+      "tool": "a 1-cup measure",
+      "n": "4 times"
+     },
+     {
+      "amt": "half a gallon",
+      "tool": "a container that holds 1 pint, filled to the top or to a mark",
+      "n": "4 times"
+     },
+     {
+      "amt": "3 pints",
+      "tool": "a 1-cup measure",
+      "n": "6 times"
+     },
+     {
+      "amt": "1 liter",
+      "tool": "a 250-milliliter cup, or a 1-cup measure that is not quite as large",
+      "n": "4 times; with the 1-cup measure a small splash more"
+     }
+    ]
+   },
+   "materials": "{tool} | a large pot or pitcher, plastic or metal | water | something printed with its size to check against, such as an empty clean carton or bottle",
+   "setup": "say: the recipe asks for {amt} of water; this is the only measure we have",
+   "ask": "ask: how many times must we fill it? say how you know, before pouring | then measure it out | ask: how can we check? | answer: {n}",
+   "watch": [
+    {
+     "see": "goes step by step, cups to pints to quarts",
+     "means": "uses what is known to find what is not",
+     "next": "ask: and with a tablespoon? why would nobody do that?"
+    },
+    {
+     "see": "pours until it looks right",
+     "means": "estimates, does not count",
+     "next": "ask: how would you tell a cook on the phone how much that is?"
+    },
+    {
+     "see": "fills the measure to different heights",
+     "means": "then no two are the same",
+     "next": "ask: what does full mean here? agree on a line"
+    },
+    {
+     "see": "lost count",
+     "means": "happens to cooks too",
+     "next": "make a mark on paper for each filling"
+    }
+   ],
+   "safety": "stay beside child | plastic, not glass | lukewarm or cool water, never hot | wipe wet floors | empty everything at once after | cartons and bottles that held food or drink only"
+  },
+  {
+   "id": "two-containers-one-riddle",
+   "can": "puzzle",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "3 cups",
+      "b": "2 cups",
+      "goal": "1 cup",
+      "how": "fill the 3, pour from it until the 2 is full; 1 is left"
+     },
+     {
+      "a": "4 cups",
+      "b": "3 cups",
+      "goal": "1 cup",
+      "how": "fill the 4, pour from it until the 3 is full; 1 is left"
+     },
+     {
+      "a": "5 cups",
+      "b": "3 cups",
+      "goal": "2 cups",
+      "how": "fill the 5, pour from it until the 3 is full; 2 are left"
+     },
+     {
+      "a": "4 cups",
+      "b": "3 cups",
+      "goal": "2 cups",
+      "how": "fill the 3 and pour it into the 4; fill the 3 again and pour until the 4 is full; 2 are left in the 3"
+     }
+    ]
+   },
+   "materials": "two different plastic containers | tape | a 1-cup measure for you | water | a tray or the sink",
+   "setup": "out of sight you mark with tape how high {a} stand in one and {b} in the other; then put the cup measure away | there are no other marks",
+   "ask": "say: full means up to the tape; you may fill, empty and pour from one to the other; get exactly {goal} | ask afterwards: how did you do it? how do we know it is right? | then check with the cup measure | answer: {how}; other ways are fine",
+   "watch": [
+    {
+     "see": "plans it in words or on paper first",
+     "means": "works with what is left over",
+     "next": "ask: which other amounts can you make with these two?"
+    },
+    {
+     "see": "pours back and forth and finds it by luck",
+     "means": "a good start",
+     "next": "ask: can you do it again and tell me each step?"
+    },
+    {
+     "see": "guesses by eye",
+     "means": "half full is hard to see",
+     "next": "ask: which line can you be sure of?"
+    },
+    {
+     "see": "gets stuck",
+     "means": "normal; it is a riddle",
+     "next": "say: fill the larger one; what happens when you fill the smaller one from it?"
+    }
+   ],
+   "safety": "stay beside child | plastic, not glass | lukewarm or cool water, never hot | wipe wet floors | empty everything at once after"
+  },
+  {
+   "id": "line-up-the-labels",
+   "can": "label",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "the refrigerator"
+     },
+     {
+      "w": "the pantry: liquids such as oil, vinegar, broth or juice"
+     },
+     {
+      "w": "a shelf with drinks in a shop"
+     }
+    ]
+   },
+   "materials": "four closed bottles, cartons or cans of something liquid, of different sizes, from {w} | paper",
+   "setup": "say what to look for: many US packages show two sizes, one in fluid ounces, pints, quarts or gallons, and one in milliliters or liters | 8 fluid ounces make a cup",
+   "ask": "ask: before reading, put them in order by how much is inside | then read the labels and see | ask: which one has the biggest number printed? does it hold the most? why not always? | answer: compare numbers only when the unit is the same; the milliliter numbers are easiest to compare",
+   "watch": [
+    {
+     "see": "compares only numbers with the same unit",
+     "means": "may read the unit first",
+     "next": "ask: what would a gallon jug say in liters? almost 4"
+    },
+    {
+     "see": "puts the biggest number first, whatever the unit",
+     "means": "very common",
+     "next": "cover the numbers: which carton would fill more cups?"
+    },
+    {
+     "see": "goes by the tallest",
+     "means": "height is only one part of it",
+     "next": "ask: how wide is it?"
+    },
+    {
+     "see": "finds ounces on a solid food",
+     "means": "some ounces tell weight; fluid ounces tell volume",
+     "next": "look for the word fluid, or the letters fl"
+    }
+   ],
+   "safety": "food and drink only, no cleaning products or medicines | you lift glass and heavy ones | in a shop stay close, put things back"
+  }
+ ],
+ "left_out": {
+  "guess and pour, big and small cup": "capacity-and-volume-intro",
+  "story problems with liters": "liquid-volume",
+  "reading a jug on screen": "no game yet"
+ },
+ "sources": [
+  "https://www.nist.gov/pml/owm/metric-si/metric-kitchen/metric-kitchen-cooking-measurement-equivalencies",
+  "https://ncetm.org.uk/classroom-resources/cp-year-2-unit-14-sense-of-measure-capacity-volume-mass/"
+ ]
+}

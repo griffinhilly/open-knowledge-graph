@@ -1,0 +1,490 @@
+{
+ "topic": "power-tool-safety",
+ "understand": {
+  "fast": "a motor does not stop when you are startled; many blades and bits turn on for some seconds",
+  "hold": "the work is clamped, never held by hand",
+  "see": "safety glasses and ear protection for everybody near",
+  "wall": "nobody drills into a wall before checking for wires and pipes",
+  "who": "power tools are for trained grown-ups; a child of 7 to 11 plans, chooses, knows the rules, tells what is wrong and stays in another room while a tool runs"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "knows which jobs are for a child, a grown-up or nobody"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "gives the reason for a rule"
+  },
+  "inspect": {
+   "claim": "transfer",
+   "does": "finds what is not safe in a pretend workshop"
+  },
+  "choose": {
+   "claim": "explain",
+   "does": "decides whether a motor is needed"
+  }
+ },
+ "errors": {
+  "too-careful": {
+   "looks": "hands a small safe job to someone else",
+   "suggests": "may not know yet how simple it is",
+   "next": "do it once together and see that nothing in it can hurt"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that is not theirs",
+   "suggests": "may want to help, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained or big enough for it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks from outside",
+   "suggests": "may think you can see heat, germs or danger",
+   "next": "ask: what can we not see here? how could we find out safely?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look at a picture together and ask what it does"
+  }
+ },
+ "lines": {
+  "power": "who does this when a board is drilled and sawn?",
+  "power.you": "no tool is near, and you are far from the noise and the blade",
+  "power.grown": "the tool has a motor or was just used | it takes strength, training and a calm hand",
+  "power.nobody": "this is how people get badly hurt, grown-ups too",
+  "rule.clamp": "what does the wood do?",
+  "rule.clamp.why": "spinning wood hits hands and faces; so it is clamped",
+  "rule.coast": "when may the grown-up touch it?",
+  "rule.coast.why": "many blades turn on for some seconds | with the plug out, the saw cannot start by itself | you never touch a blade",
+  "rule.sharp": "which is safer in trained hands?",
+  "rule.sharp.why": "a dull blade needs a push, gets stuck and can jump back",
+  "rule.wall": "what is wrong there?",
+  "rule.wall.why": "a bit that hits a wire can shock or start a fire; another place, and a check first",
+  "rule.sleeve": "what can happen?",
+  "rule.sleeve.why": "cloth and long hair wind round it in a moment; tie them back",
+  "rule.ears": "what does that mean?",
+  "rule.ears.why": "loud noise harms hearing bit by bit and for good | nobody feels it",
+  "rule.sag": "what does the cut do?",
+  "rule.sag.why": "a pinched saw can jump back at the person; the board must be held up on both sides of the cut, or the loose end short and free",
+  "rule.talk": "what do you do?",
+  "rule.talk.why": "A person who is startled moves the saw | when it is quiet, call from the door",
+  "rule.found": "what do you do?",
+  "rule.found.why": "it starts at the lightest touch; the battery comes out when it is put away"
+ },
+ "tasks": [
+  {
+   "id": "whose-power-job",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "power",
+    "groups": {
+     "you": "you",
+     "grown": "a trained grown-up",
+     "nobody": "nobody, ever"
+    },
+    "items": [
+     {
+      "t": "draw a plan of the shelf",
+      "g": "you",
+      "e": {
+       "grown": "too-careful",
+       "nobody": "too-careful"
+      }
+     },
+     {
+      "t": "measure the place where the shelf will stand",
+      "g": "you",
+      "e": {
+       "grown": "too-careful",
+       "nobody": "too-careful"
+      }
+     },
+     {
+      "t": "choose the color for the finished shelf",
+      "g": "you",
+      "e": {
+       "grown": "too-careful",
+       "nobody": "too-careful"
+      }
+     },
+     {
+      "t": "write the list for the shop",
+      "g": "you",
+      "e": {
+       "grown": "too-careful",
+       "nobody": "too-careful"
+      }
+     },
+     {
+      "t": "play with the dog in another room",
+      "g": "you",
+      "e": {
+       "grown": "too-careful",
+       "nobody": "too-careful"
+      }
+     },
+     {
+      "t": "tell a grown-up that a toy lies in the way",
+      "g": "you",
+      "e": {
+       "grown": "too-careful",
+       "nobody": "too-careful"
+      }
+     },
+     {
+      "t": "stay in another room until the noise stops",
+      "g": "you",
+      "e": {
+       "grown": "too-careful",
+       "nobody": "too-careful"
+      }
+     },
+     {
+      "t": "drill a hole in clamped scrap wood",
+      "g": "grown",
+      "e": {
+       "you": "does-too-much",
+       "nobody": "too-careful"
+      }
+     },
+     {
+      "t": "change the drill bit with the plug pulled out",
+      "g": "grown",
+      "e": {
+       "you": "does-too-much",
+       "nobody": "too-careful"
+      }
+     },
+     {
+      "t": "cut along the line with a jigsaw",
+      "g": "grown",
+      "e": {
+       "you": "does-too-much",
+       "nobody": "too-careful"
+      }
+     },
+     {
+      "t": "check a wall for wires before drilling",
+      "g": "grown",
+      "e": {
+       "you": "does-too-much",
+       "nobody": "too-careful"
+      }
+     },
+     {
+      "t": "decide whether the blade is still sharp",
+      "g": "grown",
+      "e": {
+       "you": "does-too-much",
+       "nobody": "too-careful"
+      }
+     },
+     {
+      "t": "clean the saw with the battery out",
+      "g": "grown",
+      "e": {
+       "you": "does-too-much",
+       "nobody": "too-careful"
+      }
+     },
+     {
+      "t": "smooth a table top with an electric sander",
+      "g": "grown",
+      "e": {
+       "you": "does-too-much",
+       "nobody": "too-careful"
+      }
+     },
+     {
+      "t": "hold the board from below while the drill comes through",
+      "g": "nobody",
+      "e": {
+       "you": "stays-in-danger",
+       "grown": "stays-in-danger"
+      }
+     },
+     {
+      "t": "wear loose gloves at a turning drill",
+      "g": "nobody",
+      "e": {
+       "you": "stays-in-danger",
+       "grown": "stays-in-danger"
+      }
+     },
+     {
+      "t": "carry a drill by its cord",
+      "g": "nobody",
+      "e": {
+       "you": "stays-in-danger",
+       "grown": "stays-in-danger"
+      }
+     },
+     {
+      "t": "take the guard off the saw to see better",
+      "g": "nobody",
+      "e": {
+       "you": "stays-in-danger",
+       "grown": "stays-in-danger"
+      }
+     },
+     {
+      "t": "change a blade while the plug is in",
+      "g": "nobody",
+      "e": {
+       "you": "stays-in-danger",
+       "grown": "stays-in-danger"
+      }
+     },
+     {
+      "t": "saw in the rain with a cord on the wet ground",
+      "g": "nobody",
+      "e": {
+       "you": "stays-in-danger",
+       "grown": "stays-in-danger"
+      }
+     },
+     {
+      "t": "grab a saw that falls while it runs",
+      "g": "nobody",
+      "e": {
+       "you": "stays-in-danger",
+       "grown": "stays-in-danger"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-this-rule",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "rule",
+    "items": [
+     {
+      "id": "clamp",
+      "show": "A small piece of wood lies loose. The drill bit bites into it.",
+      "a": "It spins round with the bit",
+      "no": {
+       "It lies still, because it is flat": "goes-by-the-look",
+       "It gets warm and soft": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "coast",
+      "show": "A grown-up lets go of the switch of the saw. The grown-up wants to change the blade.",
+      "a": "When it stands still and the plug is out",
+      "no": {
+       "At once": "goes-by-the-look",
+       "When the noise has become a lot softer": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "sharp",
+      "show": "One saw blade is sharp, one is dull.",
+      "a": "The sharp one",
+      "no": {
+       "The dull one": "goes-by-the-look",
+       "Both are the same": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "wall",
+      "show": "A grown-up wants to drill into the wall above an outlet.",
+      "a": "Wires often run up from an outlet",
+      "no": {
+       "The outlet gets dusty": "does-not-know-it-yet",
+       "Nothing, the wall there looks quite empty": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "sleeve",
+      "show": "Somebody wears a long scarf and wide sleeves near a drill.",
+      "a": "The bit catches the cloth and pulls",
+      "no": {
+       "The cloth gets a little dusty, and no more": "goes-by-the-look",
+       "The drill turns more slowly": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "ears",
+      "show": "A grown-up works with a loud sander. After ten minutes it no longer seems so loud.",
+      "a": "The ears still need protection",
+      "no": {
+       "The ears are used to it, so it is harmless": "goes-by-the-look",
+       "The motor got quieter": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "sag",
+      "show": "A long board lies on two chairs. The grown-up saws in the middle, and the board sinks there.",
+      "a": "It closes and pinches the blade",
+      "no": {
+       "It opens and lets the blade out": "does-not-know-it-yet",
+       "It stays as it was": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "talk",
+      "show": "A grown-up is sawing in the garage. You want to ask something.",
+      "a": "Stay out until the noise stops",
+      "no": {
+       "Go in and tap them on the back": "stays-in-danger",
+       "Go in and shout close to their ear": "stays-in-danger"
+      }
+     },
+     {
+      "id": "found",
+      "show": "A cordless drill lies on the table. Nobody is there.",
+      "a": "Leave it and tell a grown-up",
+      "no": {
+       "Press the switch once, to see if it works": "does-too-much",
+       "Put it in your toy box": "does-too-much"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "safety-inspector",
+   "can": "inspect",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "faults": "you wear no safety glasses, and the string that plays the cord lies across the way",
+      "right": "glasses for everybody near, and the cord along the wall"
+     },
+     {
+      "faults": "the board lies loose, and your sleeves are long and open",
+      "right": "two clamps on the board, and sleeves rolled up"
+     },
+     {
+      "faults": "a phone lies on the bench and rings, and a toy lies on the floor behind you",
+      "right": "phone silent and away, and a clear floor"
+     },
+     {
+      "faults": "the string that plays the cord is already plugged into a drawn outlet, while you still measure the board",
+      "right": "the plug stays out until everything is ready"
+     },
+     {
+      "faults": "nothing is wrong: glasses on, board clamped, floor clear, plug out",
+      "right": "all is right, and an inspector may say so"
+     }
+    ]
+   },
+   "materials": "A cardboard box with a drawn switch as the power tool, a piece of string as its cord, a table as the bench, a book as the board, clothespins or two heavy books as clamps, and a pair of glasses",
+   "setup": "no real tool is in the room | set this up and say nothing about it: {faults} | then stand at the bench as if you were about to start",
+   "ask": "\"You are the inspector | may I begin?\" | your child walks round and says what must change | answer: {right} | put it right and ask again | ask, \"What could have happened?\" | last question: \"With a real tool, where are you when I start?\" (In another room.) Then swap roles",
+   "watch": [
+    {
+     "see": "looks at floor, clothes, board and plug",
+     "means": "your child may see the whole place and not only the tool",
+     "next": "let your child draw a checklist for the workshop"
+    },
+    {
+     "see": "sees one fault and stops",
+     "means": "one is easy to see",
+     "next": "say, \"Look once more, from the floor up.\""
+    },
+    {
+     "see": "wants to try a real tool",
+     "means": "of course",
+     "next": "say, \"Not at your age | later a trained grown-up can teach you.\""
+    },
+    {
+     "see": "finds a fault where there is none",
+     "means": "your child may expect a trick",
+     "next": "ask, \"What makes you say so? | it may be a good idea.\""
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "hand-or-motor",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "one hole for a hook in a scrap of soft wood",
+      "idea": "a grown-up with a hand drill, which is slow and quiet and stops when the hand stops"
+     },
+     {
+      "job": "sixty screws in a garden fence",
+      "idea": "a grown-up with a cordless drill, because sixty screws by hand take very long; your child works out how many screws to buy"
+     },
+     {
+      "job": "smooth edges on a small box",
+      "idea": "a grown-up with a sanding block, which is enough and makes no noise"
+     },
+     {
+      "job": "a hole in the bathroom wall",
+      "idea": "a hook that sticks on, or else a grown-up who first finds out where pipes and wires run"
+     },
+     {
+      "job": "cut twenty boards to the same length",
+      "idea": "a grown-up with a power saw and clamps, or a shop that cuts them; your child writes the list of lengths"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the job: {job}",
+   "ask": "ask, \"Hand or motor? | why? | what is gained, and what is the danger? | who does it?\" | one good answer: {idea} | ask, \"When would you decide the other way?\" | your child draws the job and writes who does what",
+   "watch": [
+    {
+     "see": "weighs speed against danger",
+     "means": "may choose a tool and not only like one",
+     "next": "ask: what does the noise do to the neighbors?"
+    },
+    {
+     "see": "always chooses the motor",
+     "means": "it is exciting",
+     "next": "ask: how long does it take to fetch, set up, check and clean?"
+    },
+    {
+     "see": "chooses the hand for sixty screws",
+     "means": "possible, and slow",
+     "next": "say: right too; how would your arm feel?"
+    }
+   ],
+   "safety": "talk only | all tools, hand tools too, are used by a grown-up"
+  }
+ ],
+ "left_out": {
+  "drilling, sawing and sanding practice": "some youth clubs teach it with trained leaders; a page for a child who reads alone does not"
+ },
+ "sources": [
+  "https://4h.extension.wisc.edu/files/2021/06/Wisconsin-4-H-Woodworking-Risk-Management-Tip-Sheet.pdf",
+  "https://www.osha.gov/etools/woodworking/production/machines-tools/handheld-circular-saws",
+  "https://osha.gov/Publications/osha3080.pdf (summary only)",
+  "https://www.osha.gov/etools/machine-guarding/saws/table (summary only: keep blades sharp)",
+  "from memory: no gloves near a turning drill bit; plug out or battery out before a bit or blade is changed; noise harms hearing for good"
+ ]
+}

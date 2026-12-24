@@ -1,0 +1,335 @@
+{
+ "topic": "my-stomach-digests-food",
+ "understand": {
+  "way": "mouth, food pipe, stomach, small intestine, large intestine, out",
+  "small": "food has to become very small to pass into the blood",
+  "where": "most of what the body can use passes into the blood in the small intestine, not in the stomach",
+  "how": "two ways of breaking down: squeezing and grinding, and juices",
+  "push": "muscles push food along; it does not simply fall",
+  "time": "the whole trip often takes more than a day and can take several days; it differs"
+ },
+ "can": {
+  "path": {
+   "claim": "produce",
+   "does": "puts the stops of food in order, and follows food into the blood"
+  },
+  "organ": {
+   "claim": "recognize",
+   "does": "links each part to its job"
+  },
+  "small": {
+   "claim": "explain",
+   "does": "tests why small pieces matter"
+  },
+  "push": {
+   "claim": "explain",
+   "does": "shows how food moves when it does not go downhill"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "answers a wrong idea with a reason"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close in place or job",
+   "suggests": "may mix up two neighbors",
+   "next": "trace the way of food with a finger down your own front, naming each part"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this one yet",
+   "next": "find it in a picture of the belly in a body book"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps in exactly the opposite order",
+   "suggests": "may be starting from the end, or may have read the question the other way round",
+   "next": "ask: where does food go in?"
+  },
+  "swaps-two-steps": {
+   "looks": "has the steps in a mixed order",
+   "suggests": "may know the steps and not yet what leads to what | with three steps this can also be a guess",
+   "next": "tell the trip of one bite aloud, from the lips on"
+  }
+ },
+ "lines": {
+  "food-part": "which part does this job?",
+  "food-part.why": "each part has its own job on the way of the food | the stomach is only one of them",
+  "bite": "follow one bite of an apple. tap the steps in order",
+  "bite.why": "mouth, food pipe, stomach, small intestine, large intestine, out",
+  "bread": "follow the good stuff from bread to a leg muscle. tap the steps in order",
+  "bread.why": "broken down small, into the blood, then to the muscle | food does not go straight from the stomach to the muscles"
+ },
+ "tasks": [
+  {
+   "id": "way-of-a-bite",
+   "can": "path",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 8,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "bite",
+      "steps": [
+       "Teeth grind the apple",
+       "Muscles push the bite down the food pipe",
+       "The stomach mixes it with acid",
+       "Useful parts leave the small intestine for the blood",
+       "The large intestine takes back water",
+       "What is left comes out as poop"
+      ]
+     },
+     {
+      "id": "bread",
+      "steps": [
+       "Teeth and spit turn the bread to mush",
+       "The stomach squeezes it into a soup",
+       "Juices in the small intestine make it sugar",
+       "The sugar passes into the blood",
+       "The heart pumps the blood to the leg",
+       "The leg muscle uses the sugar"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-part-does-it",
+   "can": "organ",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "matchUp",
+   "params": {
+    "ask": "food-part",
+    "pairs": [
+     {
+      "q": "For cutting and grinding food",
+      "a": "teeth"
+     },
+     {
+      "q": "A liquid in the mouth that makes food slippery",
+      "a": "saliva",
+      "near": [
+       "bile"
+      ]
+     },
+     {
+      "q": "A tube that pushes food down to the stomach",
+      "a": "food pipe",
+      "near": [
+       "small intestine"
+      ]
+     },
+     {
+      "q": "A bag of muscle that mixes food with acid",
+      "a": "stomach",
+      "near": [
+       "small intestine"
+      ]
+     },
+     {
+      "q": "Most useful parts pass into the blood here",
+      "a": "small intestine",
+      "near": [
+       "stomach",
+       "large intestine"
+      ]
+     },
+     {
+      "q": "It takes back water and makes poop",
+      "a": "large intestine",
+      "near": [
+       "small intestine"
+      ]
+     },
+     {
+      "q": "It makes bile, which helps with fat",
+      "a": "liver",
+      "near": [
+       "stomach"
+      ]
+     },
+     {
+      "q": "A greenish juice that helps break up fat",
+      "a": "bile",
+      "near": [
+       "saliva"
+      ]
+     },
+     {
+      "q": "It pushes the chewed bite toward the throat",
+      "a": "tongue",
+      "near": [
+       "teeth"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "whole-or-crushed",
+   "can": "small",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "water": [
+      "cool water from the tap",
+      "water that has stood in the room"
+     ],
+     "stir": [
+      "do not stir either",
+      "give each one the same three slow stirs"
+     ]
+    }
+   },
+   "materials": "two sugar cubes | a spoon | two clear plastic cups of water, same amount, same {water} | a clock",
+   "setup": "leave one cube whole, crush the other with the spoon | put them in at the same time | {stir}",
+   "ask": "ask before: which will be gone first, and why? | watch, write down the time | what did we keep the same? | what does this say about chewing? | answer: the crushed one is gone sooner, since water reaches more of it at once; chewing gives the juices more places to work | sugar dissolves, while most food has to be broken down by juices as well",
+   "watch": [
+    {
+     "see": "says small bits have more outside for the water to touch",
+     "means": "may see why teeth come first",
+     "next": "ask: which foods would you chew longest?"
+    },
+    {
+     "see": "says there is less sugar in the crushed one",
+     "means": "it looks like less in the cup",
+     "next": "ask: did we take any away?"
+    },
+    {
+     "see": "both take about the same time",
+     "means": "stirred hard, or the cube was not really crushed",
+     "next": "crush finer, do not stir"
+    },
+    {
+     "see": "wants to eat the sugar",
+     "means": "of course",
+     "next": "not what was in the cups; this one is for looking"
+    }
+   ],
+   "safety": "cool or room-warm water, never hot | plastic cups | wash hands, do not drink the test water, empty the cups after | sticky spills: wipe up"
+  },
+  {
+   "id": "uphill-food",
+   "can": "push",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "hold": [
+      "hold the tube flat on a table",
+      "hold the tube with the mouth end lower than the stomach end"
+     ]
+    }
+   },
+   "materials": "one leg of old tights or a long thin old sock; adult cuts off the toe, so that it is open at both ends | a small soft ball or a rolled-up sock that fits inside with a little stretch",
+   "setup": "the tube is the food pipe, the ball is a bite | {hold} | put the ball in at the mouth end",
+   "ask": "ask before: could food get to the stomach if it had to go this way? | move the ball by squeezing just behind it, hand after hand | ask: who does this in your body? where else does it happen? | answer: rings of muscle in the food pipe squeeze behind the bite and push it on; the gut does the same | so food does not just fall down",
+   "watch": [
+    {
+     "see": "squeezes behind the ball and says muscles do that",
+     "means": "may see that swallowing is a push",
+     "next": "ask: how does a giraffe or a horse drink with its head down?"
+    },
+    {
+     "see": "squeezes in front of the ball",
+     "means": "it goes back or gets stuck: useful",
+     "next": "ask: where must the squeeze be?"
+    },
+    {
+     "see": "says food falls down",
+     "means": "it does help that we sit up",
+     "next": "lay the tube flat: what now?"
+    },
+    {
+     "see": "wants to test it by eating upside down",
+     "means": "a real scientist's wish",
+     "next": "say: no, that can make you choke; the sock does it for us"
+    }
+   ],
+   "safety": "never eat or drink lying down, upside down or while running: choking | tights never around a neck, put them away after | small ball: not for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "letter-to-a-friend",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "All of digestion happens in the stomach",
+      "answer": "right: the stomach breaks food down. missing: it begins in the mouth, and most useful parts go into the blood in the small intestine"
+     },
+     {
+      "claim": "Food melts in my stomach, like ice",
+      "answer": "right: it gets soft and soupy. not right: ice melts just by getting warm; here muscles squeeze and juices break the food into other, smaller parts"
+     },
+     {
+      "claim": "The carrots I eat go straight to my eyes",
+      "answer": "right: parts of a carrot are useful for eyes. missing: they are broken down first, pass into the blood, and the blood takes them all over the body"
+     },
+     {
+      "claim": "My lunch is gone from my body an hour later",
+      "answer": "an hour later much of it is often still in the stomach; the whole trip often takes more than a day and can take several"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: a friend wrote: \"{claim}\"",
+   "ask": "ask: write back in two or three sentences. what is right in it? what is not? | answer: {answer}",
+   "watch": [
+    {
+     "see": "keeps the true part and mends the rest",
+     "means": "may know the trip well enough to use it",
+     "next": "ask: which part of the trip surprised you?"
+    },
+    {
+     "see": "says only that it is wrong",
+     "means": "has the answer, needs the reason",
+     "next": "ask: so what happens instead?"
+    },
+    {
+     "see": "agrees with the friend",
+     "means": "it is a common idea",
+     "next": "look at the order of the stops together"
+    },
+    {
+     "see": "talks about being sick or a sore tummy",
+     "means": "knows it from life",
+     "next": "listen; if it hurts now, that is a different matter: see to it"
+    }
+   ],
+   "safety": "belly pain that is strong, does not go away or comes back often: call child's doctor"
+  }
+ ],
+ "left_out": {
+  "healthy or unhealthy food": "no good or bad foods here",
+  "how much to eat, weight": "never",
+  "cracker in a bag": "the lesson has it",
+  "tasting how a cracker changes": "needs food; allergies and choking"
+ },
+ "sources": [
+  "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+  "https://my.clevelandclinic.org/health/body/7041-digestive-system",
+  "https://www.mayoclinic.org/digestive-system/expert-answers/faq-20058340 and https://www.medicalnewstoday.com/articles/319583 (search summaries)",
+  "https://informahealthcare.com/doi/full/10.1080/0950069042000177235 and https://informahealthcare.com/doi/full/10.1080/0950069032000052036 (search summaries)"
+ ]
+}

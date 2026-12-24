@@ -20,53 +20,87 @@ status: validated
 # Knife Grip and Cutting Safety
 
 ## Core Idea
-A safe knife grip protects your fingers and knuckles from cuts. Hold the knife with thumb and index finger on either side of the blade near the handle, and wrap your other fingers around the handle. Your other hand should hold food with fingers curled inward (like a claw) so your knuckles face the blade. This technique makes cuts efficient and injury-free.
+
+The hand that holds the food makes a claw, with fingertips curled in and knuckles toward the blade. The other hand holds the handle, and the knife slides forward and back like a saw. The board lies on a damp cloth and the food on its flat side. This makes cuts much less likely. No grip makes them impossible. Sharp knives are for a grown-up. You learn the claw with a ruler, then with a table knife and soft food while a grown-up is beside you and stays.
+
+## How It's Best Learned
+
+Who does what: a grown-up does everything with a sharp knife, cuts hard and round food, washes the knives and puts them away. You learn the claw. When you are alone, you use no knife.
+
+1. Make the claw with an empty hand: open it, fingers together, tips curled in. Draw dots on your nails. Can somebody see them from the side where the blade would be?
+2. Make slow pretend cuts with a ruler on a rolled-up sock.
+3. Let somebody play a careless cook with a ruler, and put the hands right.
+4. A grown-up is beside you and stays. Cut a peeled banana with a table knife that has a round tip and no teeth. Slide it forward and back, one cut, stop, look.
+
+If you notice a sharp knife lying about, leave it and tell a grown-up. If a knife falls, step back and let it fall. If somebody calls you while you cut, put the knife down first.
+
+Cut: Put down what you hold, press a clean cloth on the cut and shout for a grown-up. If it bleeds heavily, call 911 at once, keep pressing, do not lift the cloth to look, and put more cloth on top.
+
+Stuck, because the food slips or the knife will not go in? Stop and tell the grown-up beside you. Do not push harder.
+
+## Common Misconceptions
+
+- A dull knife is safe. (It needs a hard push and then slips.)
+- Fingertips hold the food best. (They are the first thing the blade meets. Curl them in.)
+- You press a knife straight down. (Slide it forward and back.)
+- Good cooks are fast. (They are careful first. Speed is not a goal.)
+- You can catch a falling knife. (Let it fall and step back.)
 
 ## Questions
 
 ```yaml
-- question: "A beginner insists on gripping only the handle of a chef's knife, keeping their hand far from the blade. What effect does this actually have?"
+- question: "You cut a banana with a table knife, and a grown-up is beside you. Where does your knife hand go?"
   type: multiple-choice
   options:
-    - "It maximizes safety because the hand is far from the cutting edge"
-    - "It reduces control because the hand is no longer near the knife's balance point"
-    - "It has no effect on safety or control — grip location doesn't matter"
-    - "It makes cutting faster because the leverage is greater"
-  answer: 1
-  explanation: "The pinch grip places thumb and index finger on the blade itself, just ahead of the bolster. This is counterintuitive but correct: being at the balance point gives direct control over blade angle and reduces wobble. An all-handle grip moves the control point back, turning the knife into a lever — the blade moves less predictably, requiring more force and increasing the chance of slipping. Proximity to the blade at the balance point is what creates control."
+    - "On the top edge of the blade"
+    - "On the tip"
+    - "On the banana"
+    - "Round the handle"
+  answer: 3
+  explanation: "The whole hand holds the handle. The other hand makes a claw. Cooks with big knives also use a pinch grip close to the blade, which you can learn later."
 
-- question: "What is the primary purpose of the claw grip on the hand holding the food?"
+- question: "What does the claw do?"
   type: multiple-choice
   options:
-    - "To apply more downward pressure so the food doesn't slide"
-    - "To allow faster cutting by anchoring the food firmly"
-    - "To keep your knuckles as the surface facing the blade, with fingertips tucked safely behind them"
-    - "To signal to others in the kitchen that you are about to cut"
-  answer: 2
-  explanation: "The claw grip curls the fingertips under so the knuckle joints form the forward surface of the guiding hand. The knife blade rests against and rides along the knuckles as a guide rail, which automatically spaces each slice. Because fingertips are tucked behind the knuckle wall, they cannot reach the blade's path. Novice cooks instinctively hold food with flat fingers — directly exposing fingertips to the blade — which is the unsafe position the claw replaces."
+    - "It keeps your fingertips away from the blade"
+    - "It lets you press the knife down with more force"
+    - "It keeps the food cold"
+    - "It looks good"
+  answer: 0
+  explanation: "The tips are curled in and the knuckles are in front. The knife can lean on the knuckles."
 
-- question: "The pinch grip places the hand closer to the blade than an all-handle grip, which improves control rather than increasing the risk of cuts."
+- question: "A sharp knife slips less than a dull one."
   type: true-false
   answer: true
-  explanation: "Paradoxically, gripping the blade at the balance point — not just the handle — gives more control with less force. The blade is less likely to twist or wobble, and the cutting angle is easier to maintain. The misconception is that distance from the blade equals safety. In practice, a well-controlled knife is safer than a wobbly one held far away."
+  explanation: "A dull knife needs a hard push and then jumps. A sharp one goes in with little force. It also cuts skin easily, so sharp knives are for a grown-up."
 
-- question: "The claw grip means curling your fingers so your fingertips are the part of your guiding hand closest to the blade."
+- question: "In the claw your fingertips are the part closest to the blade."
   type: true-false
   answer: false
-  explanation: "The claw grip is the opposite: your fingertips curl *under*, tucked safely behind your knuckles. The *knuckles* become the surface closest to the blade, acting as a guide rail for the knife. Fingertips facing the blade is precisely the dangerous flat-hand position the claw grip is designed to prevent."
+  explanation: "The knuckles are closest. The tips are curled in behind them."
 
-- question: "Explain how the pinch grip and the claw grip work together as a system. What does each hand do, and how does each technique improve safety?"
+- question: "A knife falls off the counter. What do you do, and why?"
   type: short-answer
-  answer: "The knife hand uses the pinch grip: thumb and bent index finger pinch the blade at the bolster, with remaining fingers on the handle. This gives direct control at the balance point — the blade angle stays stable with minimal force. The guiding hand uses the claw grip: fingertips curl under so the knuckles face the blade. The knife rides along the knuckles as a guide rail, automatically spacing cuts. Together, the pinch grip ensures the knife moves predictably, and the claw grip ensures the guiding hand cannot be cut even if the knife moves slightly off course."
-  explanation: "The two grips address the two separate vulnerabilities: the cutting hand (blade control) and the guiding hand (finger protection). Neither alone is sufficient — a pinch grip paired with flat fingers on the food is still dangerous. The system works because precise blade control from the pinch grip and structural finger protection from the claw grip reinforce each other, allowing rhythm and speed to develop safely through practice."
+  answer: "Step back and let it fall. You could grab the blade, or it could land on your foot. A grown-up picks it up and washes it."
+  explanation: "A knife that lies in the middle of the board, not at the edge, does not fall."
 ```
 
 ## Explainer
 
-From kitchen safety and hygiene, you know that a sharp knife is paradoxically safer than a dull one — it requires less force, moves more predictably, and is less likely to slip. But the knife is only as safe as the hand holding it. Correct knife grip addresses the two points of vulnerability: the hand on the knife, and the hand holding the food.
+Sharp knives are for grown-ups. You can still learn what good cooks do with their hands.
 
-The standard technique is called the **pinch grip**. Rather than wrapping all four fingers around the handle, you grip the blade itself between the pad of your thumb and the side of your bent index finger, just ahead of the bolster (the thick junction between blade and handle). Your remaining three fingers wrap the handle below. This grip places your hand closer to the blade than an all-handle grip, which sounds counterintuitive but actually improves control: the knife becomes an extension of your hand rather than a tool at the end of your fist. The blade is less likely to twist or wobble because you are directly controlling it at the balance point. Precision and blade-angle control both improve immediately with the pinch grip.
+Your two hands have two jobs. The hand on the food is the one that gets hurt, so it makes a claw. Open it, put the fingers together, curl the tips in and tuck the thumb behind. Your knuckles now face the blade. After each cut the claw moves back a little.
 
-The guiding hand — the one holding the food — uses the **claw grip**. Curl your fingertips under so your knuckle joints form the forward-most surface of your hand, creating a vertical wall facing the blade. The knife blade rests against your knuckles as you cut, using them as a guide rail. Your fingertips are tucked safely behind that wall and cannot reach the blade. As you work through a vegetable, your guiding hand slides back in small increments between cuts, the knuckles maintaining consistent contact with the blade and automatically spacing each slice. Novice cooks instinctively lay their fingers flat when holding food — this is the dangerous position, because it exposes the fingertips directly to the blade's path. The claw replaces this instinct with a safe default.
+The knife hand goes round the handle. Slide the knife forward and back like a saw. Do not press straight down.
 
-The two grips function together as a system. The pinch grip gives you blade control and reduces fatigue; the claw grip gives you food control and protects the guiding hand. Once both become habitual, cutting becomes rhythmic: the knife rides along the knuckle, the guiding hand retreats, the tip of the knife stays in contact with the board while the heel rocks through the cut. Learning these grips slowly and deliberately builds the muscle memory that allows fast, safe work later. Speed is a consequence of good form, not a replacement for it.
+The food must lie still. A damp cloth goes under the board, and the food lies on a flat side. A grown-up cuts round things in half first.
+
+You can try it with a table knife and a banana while a grown-up is beside you and stays. Stop when you are tired.
+
+A dull knife is no safer than a sharp one. It needs a push, and then it slips.
+
+Good cooks keep these rules. They keep their eyes on the blade. They put the knife down before they talk or turn. They never catch a falling knife. They never leave a knife in dishwater, where nobody can see it.
+
+Cooks with large knives hold them with thumb and finger close to the blade. That is something for later.
+
+Even with a good claw a cut can happen. Put down what you hold, press a clean cloth on the cut and shout for a grown-up.

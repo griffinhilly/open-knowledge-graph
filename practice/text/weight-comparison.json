@@ -1,0 +1,184 @@
+{
+ "title": "Testing weights fairly",
+ "intro": "Your child is learning to compare two weights in a fair way, holding both the same way at the same time, or putting one on each side of a tool and waiting until it stops moving. Two results can also tell you about a pair you have not tried.",
+ "errors": {},
+ "tasks": {
+  "eyes-shut": {
+   "title": "Eyes shut",
+   "materials": "These two things: {a} and {b}.",
+   "setup": "Sit on the floor. Your child shuts both eyes and holds their palms up. Put {a} on your child's {side} and {b} on the other.",
+   "say": "\"Lift the hand with the lighter one.\" Then, \"Which hand has the heavier one?\" Do it again, sometimes swapping them and sometimes not. The first time, the heavier one is in the {side}.",
+   "watch": [
+    {
+     "see": "Gets it right each time, also after a swap.",
+     "means": "Your child may be going by feel.",
+     "next": "Choose two things that are closer in weight."
+    },
+    {
+     "see": "Names the things, then answers from that.",
+     "means": "Your child found another way, and a clever one.",
+     "next": "Put each thing in a matching cloth bag."
+    },
+    {
+     "see": "Lifts the heavier hand when asked for the lighter.",
+     "means": "Your child may be mixing up the two words.",
+     "next": "With eyes open, name each hand \"heavier\" or \"lighter.\""
+    },
+    {
+     "see": "Always says the same hand.",
+     "means": "Your child may be guessing, or that arm may be stronger.",
+     "next": "Swap the things slowly with eyes open and feel the change."
+    },
+    {
+     "see": "Peeks.",
+     "means": "Feeling without looking may be odd or no fun.",
+     "next": "Let your child keep both eyes open while you hold a cloth over the hands."
+    }
+   ],
+   "safety": "Nothing heavier than your child can lift easily. Sit on the floor, since dropped things hurt toes. Cans must have no sharp edges."
+  },
+  "stretchy-legs": {
+   "title": "Stretchy legs",
+   "materials": "A pair of old stretchy tights. Also {one} and {two}.",
+   "setup": "Try it alone first, because very thick tights stretch too little. Hold the tights up by the waist with the feet hanging free, and show your child that both empty feet are level. Then put {one} down into one foot and {two} into the other.",
+   "say": "Before they go in, your child holds both. \"What will the legs do?\" Let go gently and wait until the bouncing stops. \"What do the legs tell us?\" The answer: {result}.",
+   "watch": [
+    {
+     "see": "Waits, then tells what the legs show about the two weights.",
+     "means": "Your child may know how this tool gives its answer.",
+     "next": "Find two things that are hard to tell apart by hand."
+    },
+    {
+     "see": "Answers while it is still bouncing.",
+     "means": "Your child may not know yet that the resting place is what counts.",
+     "next": "Count to five together, then look."
+    },
+    {
+     "see": "{ms}",
+     "means": "{mm}",
+     "next": "{mn}"
+    },
+    {
+     "see": "Is surprised and changes their guess.",
+     "means": "Your child is using what the tool shows.",
+     "next": "Ask what fooled the first guess."
+    }
+   ],
+   "safety": "Never put tights around a neck. You hold them, and you put them away afterward. Keep feet and faces clear, because things swing. Cans must have no sharp edges.",
+   "values": {
+    "another bar of the same soap": "another bar of the same soap",
+    "the leg with the can hangs lower": "the leg with the can hangs lower",
+    "the leg with the potato hangs lower": "the leg with the potato hangs lower",
+    "the two legs hang about level": "the two legs hang about level",
+    "says the higher one is heavier": "Says the higher one is heavier.",
+    "says one must be heavier": "Says one must be heavier.",
+    "may read up as more": "Your child may read \"up\" as \"more.\"",
+    "may think there is always a heavier one, or sees a tiny gap": "Your child may think one is always heavier, or may see a tiny gap.",
+    "pull one leg down gently: that is what heavy does": "Pull one leg down gently and say, \"That is what heavy does.\"",
+    "swap the two over and look again: about the same": "Swap the two over, look again and say, \"About the same.\""
+   }
+  },
+  "make-it-match": {
+   "title": "Match the bags",
+   "materials": "Two matching cloth bags with handles, and eight {thing} that are all alike.",
+   "setup": "Hide {n} {thing} in one bag. Your child's bag is {start}. Your child holds the bags by the handles only.",
+   "say": "\"Add or take out, one at a time, until they feel the same.\" Feeling about the same is enough. Then open both and count. You hid {n}.",
+   "watch": [
+    {
+     "see": "Changes one, holds both, changes again and ends within one of {n}.",
+     "means": "Your child may be using both hands as a balance. One off is close.",
+     "next": "Try again with a different number hidden."
+    },
+    {
+     "see": "Ends far from {n}.",
+     "means": "Small differences are hard to feel.",
+     "next": "Hide 1 and put 6 in the other bag, then ask which way to go."
+    },
+    {
+     "see": "Adds when it is time to take out, or the other way around.",
+     "means": "Your child may be mixing up which way to go.",
+     "next": "Ask each time, \"Which bag is heavier now?\""
+    },
+    {
+     "see": "Does not hold the two bags together.",
+     "means": "Your child may be going by memory of the feel.",
+     "next": "Put one in each hand at the same time."
+    },
+    {
+     "see": "Feels through the cloth to count.",
+     "means": "That is a clever way to know, without using weight.",
+     "next": "Ask for handles only this time."
+    }
+   ],
+   "safety": "Use nothing with points or edges. For a child under 3 or one who mouths things, use large things only. Use cloth bags only, never plastic, and no bag over a head."
+  },
+  "the-pair-we-did-not-try": {
+   "title": "The untried pair",
+   "materials": "Three matching cloth bags, paper signs showing a circle, a square and a star, three small full cans of the same kind and some crumpled paper.",
+   "setup": "Out of your child's sight, put two cans in the {x} bag, one can in the {y} bag and crumpled paper in the {z} bag. Close the tops.",
+   "say": "Your child holds the {x} and {y} bags: \"Which is heavier?\" Then the {y} and {z} bags: \"Which is heavier?\" Put the bags down, with no more lifting. \"The {x} bag or the {z} bag? Which is heavier? How can you know?\" Then try it. The answer is the {x} bag, because it is heavier than the {y} bag, and the {y} bag is heavier than the {z} bag.",
+   "watch": [
+    {
+     "see": "Says the {x} bag and tells about the one in the middle.",
+     "means": "Your child may be putting two answers together.",
+     "next": "Put all three in a line from lightest to heaviest."
+    },
+    {
+     "see": "Says the {x} bag because it felt very heavy.",
+     "means": "That is a fair reason, from memory of the feel.",
+     "next": "Ask what the {y} bag tells us."
+    },
+    {
+     "see": "Wants to lift them first.",
+     "means": "Your child wants to be sure, which is a careful idea.",
+     "next": "Guess first, then lift."
+    },
+    {
+     "see": "Says the {z} bag, or does not know.",
+     "means": "Two answers may be a lot to hold.",
+     "next": "Draw the heavier bag from each turn and look at the drawings."
+    }
+   ],
+   "safety": "Nothing heavier than your child can lift easily. Sit on the floor, since dropped things hurt toes. Cans must have no sharp edges. Use cloth bags only, never plastic, and no bag over a head."
+  },
+  "toy-weighs-wrong": {
+   "title": "The toy gets it wrong",
+   "materials": "A soft toy, and these two: {a} and {b}. Also needed: {need}.",
+   "setup": "The toy wants to know which is heavier, the {a} or the {b}. You play the toy.",
+   "say": "Have the toy {does}. Ask, \"Is that a good way to find out? What should the toy do?\" Let your child show the toy. The fix: {fix}.",
+   "watch": [
+    {
+     "see": "Says what is wrong and shows a fair way.",
+     "means": "Your child may know what a fair test needs.",
+     "next": "Let your child play a toy that weighs wrong."
+    },
+    {
+     "see": "Shows a fair way and does not say what was wrong.",
+     "means": "Your child may know it in the hands first.",
+     "next": "Ask what the toy forgot."
+    },
+    {
+     "see": "Only tells which is heavier.",
+     "means": "Your child may be answering the toy's question, which is fine.",
+     "next": "Say, \"How could the toy find out alone?\""
+    },
+    {
+     "see": "Agrees with the toy.",
+     "means": "Your child may trust the toy.",
+     "next": "Do it the toy's way and a fair way, and compare."
+    }
+   ],
+   "safety": "Nothing heavier than your child can lift easily. Sit on the floor, since dropped things hurt toes. Use nothing breakable. Cans must have no sharp edges. Use cloth bags only, never plastic.",
+   "values": {
+    "looks at both, touches neither, and says the bigger one is heavier": "look at both, touch neither and say the bigger one is heavier",
+    "holds only the first one, and says it is the heavier one": "hold only the first one and say it is the heavier one",
+    "puts the spoon in a bag with a full can, the cup in an empty bag, and says the spoon is heavier": "put the spoon in a bag with a full can and the cup in an empty bag, then say the spoon is heavier",
+    "rests the book on the floor, holds only the shoe up, and says the book weighs nothing": "rest the book on the floor, hold only the shoe up and say the book weighs nothing",
+    "hold both; looking does not tell": "hold both, because looking does not tell",
+    "hold the other one too; it takes two to compare": "hold the other one too, because it takes two to compare",
+    "lift both; the floor is holding the book": "lift both, because the floor is holding the book",
+    "nothing else in the bags, or the same kind of can in both; the can did the pulling": "put nothing else in the bags, or the same kind of can in both, because the can did the pulling"
+   }
+  }
+ }
+}

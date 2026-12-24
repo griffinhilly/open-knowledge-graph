@@ -25,10 +25,19 @@ status: validated
 The words "above" and "below" describe vertical spatial relationships. "Above" means higher up; "below" means lower down. Understanding these helps children follow directions and describe location.
 
 ## How It's Best Learned
-Use physical demonstrations in the classroom. Place objects above and below a line or table. Use children's bodies: "Stand above the line. Stand below the line." Read books with positional words and point them out.
+Use your own bodies first. Hold a hand above your chin, then below it. Say higher along with above, and lower along with below. Give both words in the same turn.
+
+Then use objects. Hold a cup still in the air while the child holds a spoon above it, then below it, not in it. Keep your own hands and eyes still, so the child uses the word and not your pointing. For a child under 3, the object they hold must be too big to swallow.
+
+Now trade places. The child gives the orders and you follow, sometimes wrongly on purpose. Next, a toy with covered eyes needs the child to say where its friend is. Last, put three things on shelves and ask what the middle one is above, and what it is below.
+
+If the child is stuck or does the opposite, go back to high and low with your hands, then add the new words. A child who puts the spoon in the cup is doing the usual thing. Ask them to show what in looks like, then above.
 
 ## Common Misconceptions
-Children may confuse above and below or not understand the vertical dimension. They may use inaccurate language like "on top" and "under" when above/below is meant.
+- Does the opposite. The child knows it is about up and down, but not which word is which. Use both words in one turn.
+- Puts the thing in or on, its usual place. Show in, then above, one right after the other.
+- Holds it beside, as if the word meant near. Start with a hand high above the head, then low below the knees.
+- Says on top of or under. These are not mistakes and are often true as well. Accept them and add the new word: yes, on top, and above the table. Above and below work with or without touching.
 
 ## Questions
 
@@ -46,8 +55,8 @@ Children may confuse above and below or not understand the vertical dimension. T
 - question: "A bird is flying in the sky. The bird is above the tree. The tree is above the ground. Which statement correctly applies 'above' and 'below'?"
   type: multiple-choice
   options:
-    - "The ground is above the tree"
-    - "The bird is below the tree"
+    - "The ground is above the tree, and the tree is above the bird"
+    - "The bird is below the tree, and the tree is below the ground"
     - "The ground is below the tree, and the tree is below the bird"
     - "The bird is below the ground"
   answer: 2

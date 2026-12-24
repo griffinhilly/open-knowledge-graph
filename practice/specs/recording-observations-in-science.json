@@ -1,0 +1,559 @@
+{
+ "topic": "recording-observations-in-science",
+ "understand": {
+  "why": "memory changes; notes made at once do not",
+  "unit": "a measured number needs its unit; when you count things, say what you counted",
+  "exact": "say when, how much, and what: not a while, a bit, quite warm",
+  "table": "a table has a heading with the unit over each column and one row for each look",
+  "honest": "write what happened, also when it is odd; cross out with one line, do not rub out",
+  "kinds": "words, drawings with labels, counts and measurements are all data",
+  "repeat": "good notes let another person do it again"
+ },
+ "can": {
+  "judge": {
+   "claim": "recognize",
+   "does": "finds out what a note lacks"
+  },
+  "table": {
+   "claim": "explain",
+   "does": "reads small tables and decides how to write things down"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes a clear table from a messy story"
+  },
+  "log": {
+   "claim": "produce",
+   "does": "keeps a record while something changes"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "makes a labeled drawing that shows what is there"
+  }
+ },
+ "errors": {
+  "counts-need-units-too": {
+   "looks": "wants a measuring unit for things that were counted",
+   "suggests": "has learned that every number needs a unit",
+   "next": "ask: what was counted? then that word is enough"
+  },
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "no-unit-seen": {
+   "looks": "accepts a bare number",
+   "suggests": "the one who wrote it knows what it meant",
+   "next": "ask: 25 what? could it be spoons or meters?"
+  },
+  "vague-is-fine": {
+   "looks": "accepts words such as a bit or a while",
+   "suggests": "that is how we tell things",
+   "next": "ask: could two people think of different amounts?"
+  },
+  "wrong-group": {
+   "looks": "puts it in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "ask: what made you choose that one?"
+  },
+  "misreads-the-table": {
+   "looks": "takes a number from another row or column",
+   "suggests": "the eye slips",
+   "next": "lay a ruler under the row"
+  },
+  "wants-it-to-fit": {
+   "looks": "changes or drops a number that does not fit",
+   "suggests": "odd numbers look like mistakes",
+   "next": "say: write it down, mark it, and measure again"
+  },
+  "memory-will-do": {
+   "looks": "trusts memory",
+   "suggests": "right after looking, all is clear",
+   "next": "ask: what did you have for dinner eight days ago?"
+  }
+ },
+ "lines": {
+  "note": "could someone else use this note?",
+  "note.o": "it says what, and how much, so that anyone would understand the same",
+  "note.u": "a measured number without a unit could mean many things",
+  "note.v": "two people would think of different amounts",
+  "note.r3": "petals were counted, and the note says so; no measuring unit is needed",
+  "note.r4": "it says what was counted and for how long",
+  "note.r6": "it says when and what; no number is needed",
+  "note.r7": "it says what changed and after how many drops",
+  "notes.cool": "by how much did it cool in the first 5 minutes?",
+  "notes.cool.why": "40 − 34 = 6",
+  "notes.pattern": "what is the pattern?",
+  "notes.pattern.why": "6 degrees, then 4, then 3",
+  "notes.odd": "what do you do with the 5?",
+  "notes.odd.why": "it may be a slip, or something may have happened to the plant; the note must stay true",
+  "notes.heading": "what must be added first?",
+  "notes.heading.why": "time (minutes) or temperature (degrees Celsius): without it nobody knows what the numbers are",
+  "notes.switch": "what is wrong with the notes?",
+  "notes.switch.why": "70 degrees Fahrenheit is about 21 degrees Celsius; stay with one unit",
+  "notes.when": "when do you write?",
+  "notes.when.why": "after an hour one no longer knows what was when",
+  "notes.words": "which notes count as data?",
+  "notes.words.why": "write or draw the same things each day: which color, where on the leaf",
+  "notes.slip": "what do you do?",
+  "notes.slip.why": "then everyone can see what was changed",
+  "notes.guess": "which line is a guess?",
+  "notes.guess.why": "nobody can see that; one could write: it sits still, feathers puffed up",
+  "notes.repeat": "what does the friend need most?",
+  "notes.repeat.why": "how much, how long, with what: then the two results can be compared",
+  "notes.missing": "what do you write for it?",
+  "notes.missing.why": "a made-up number is not an observation",
+  "notes.rows": "how many measurements will it hold?",
+  "notes.rows.why": "3 plants on each of 5 days: 3 × 5 = 15"
+ },
+ "tasks": [
+  {
+   "id": "could-a-stranger-use-it",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "note",
+    "groups": {
+     "o": "yes, it is ready to use",
+     "u": "no, the unit is missing",
+     "v": "no, it is too vague"
+    },
+    "items": [
+     {
+      "t": "After 10 minutes the water was at 34 degrees Celsius.",
+      "g": "o"
+     },
+     {
+      "t": "The bean is 12 centimeters tall.",
+      "g": "o"
+     },
+     {
+      "t": "The flower has 5 petals.",
+      "g": "o",
+      "e": {
+       "u": "counts-need-units-too"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Six ants came in 2 minutes.",
+      "g": "o",
+      "e": {
+       "u": "counts-need-units-too"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The stone has a mass of 80 grams.",
+      "g": "o"
+     },
+     {
+      "t": "At noon the ice was gone.",
+      "g": "o",
+      "e": {
+       "v": "other-guess"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The liquid turned from clear to blue after 3 drops.",
+      "g": "o",
+      "e": {
+       "u": "counts-need-units-too"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "After 10 minutes the water was at 34.",
+      "g": "u",
+      "e": {
+       "o": "no-unit-seen"
+      }
+     },
+     {
+      "t": "The bean is 12 tall.",
+      "g": "u",
+      "e": {
+       "o": "no-unit-seen"
+      }
+     },
+     {
+      "t": "We poured in 200 of water.",
+      "g": "u",
+      "e": {
+       "o": "no-unit-seen"
+      }
+     },
+     {
+      "t": "The stone has a mass of 80.",
+      "g": "u",
+      "e": {
+       "o": "no-unit-seen"
+      }
+     },
+     {
+      "t": "The string is 45 long.",
+      "g": "u",
+      "e": {
+       "o": "no-unit-seen"
+      }
+     },
+     {
+      "t": "We waited for 20 and looked again.",
+      "g": "u",
+      "e": {
+       "o": "no-unit-seen"
+      }
+     },
+     {
+      "t": "The car rolled as far as 3 and stopped.",
+      "g": "u",
+      "e": {
+       "o": "no-unit-seen"
+      }
+     },
+     {
+      "t": "After a while the water was quite warm.",
+      "g": "v",
+      "e": {
+       "o": "vague-is-fine"
+      }
+     },
+     {
+      "t": "The bean has grown a lot.",
+      "g": "v",
+      "e": {
+       "o": "vague-is-fine"
+      }
+     },
+     {
+      "t": "We poured in some water.",
+      "g": "v",
+      "e": {
+       "o": "vague-is-fine"
+      }
+     },
+     {
+      "t": "The stone was rather heavy.",
+      "g": "v",
+      "e": {
+       "o": "vague-is-fine"
+      }
+     },
+     {
+      "t": "Many ants came.",
+      "g": "v",
+      "e": {
+       "o": "vague-is-fine"
+      }
+     },
+     {
+      "t": "The ice melted pretty fast.",
+      "g": "v",
+      "e": {
+       "o": "vague-is-fine"
+      }
+     },
+     {
+      "t": "The car rolled quite far.",
+      "g": "v",
+      "e": {
+       "o": "vague-is-fine"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "read-and-mend-the-notes",
+   "can": "table",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "notes",
+    "items": [
+     {
+      "id": "cool",
+      "show": "Minutes: 0, 5, 10, 15. Degrees Celsius: 40, 34, 30, 27.",
+      "a": "6 degrees",
+      "no": {
+       "34 degrees": "misreads-the-table",
+       "13 degrees": "misreads-the-table"
+      }
+     },
+     {
+      "id": "pattern",
+      "show": "Minutes: 0, 5, 10, 15. Degrees Celsius: 40, 34, 30, 27.",
+      "a": "It cools more slowly as time goes on.",
+      "no": {
+       "It cools by the same amount each time.": "misreads-the-table",
+       "It cools faster and faster.": "misreads-the-table"
+      }
+     },
+     {
+      "id": "odd",
+      "show": "A plant is measured each Monday, in centimeters: 4, 6, 8, 5, 12.",
+      "a": "Keep it, mark it and measure again.",
+      "no": {
+       "Change it to 10, so that the row looks right.": "wants-it-to-fit",
+       "Rub it out.": "wants-it-to-fit"
+      }
+     },
+     {
+      "id": "heading",
+      "show": "A table has a column with the numbers 21, 23, 26 and no word above it.",
+      "a": "A heading with the unit",
+      "no": {
+       "A nice color": "other-guess",
+       "More numbers": "no-unit-seen"
+      }
+     },
+     {
+      "id": "switch",
+      "show": "Monday: 20 degrees Celsius. Tuesday: 21 degrees Celsius. Wednesday: 70 degrees Fahrenheit.",
+      "a": "The unit was changed on the way.",
+      "no": {
+       "It got far too hot on Wednesday.": "no-unit-seen",
+       "Nothing is wrong.": "no-unit-seen"
+      }
+     },
+     {
+      "id": "when",
+      "show": "You watch ice melt for an hour. You look every 10 minutes.",
+      "a": "Straight after each look",
+      "no": {
+       "At the end, when all is over": "memory-will-do",
+       "Only when something odd happens": "memory-will-do"
+      }
+     },
+     {
+      "id": "words",
+      "show": "You watch how a leaf changes color in a week.",
+      "a": "Drawings and words, too",
+      "no": {
+       "Only numbers": "other-guess",
+       "None, since colors cannot be measured": "other-guess"
+      }
+     },
+     {
+      "id": "slip",
+      "show": "You wrote 35 and see at once that it was 53.",
+      "a": "Cross it out with one line, and write 53.",
+      "no": {
+       "Make it all black, so that nobody sees the slip.": "wants-it-to-fit",
+       "Leave it as it is, since one may not change notes.": "other-guess"
+      }
+     },
+     {
+      "id": "guess",
+      "show": "Notes on a bird: 9:00 it sits on the fence. 9:05 it is sad. 9:10 it flies off.",
+      "a": "It is sad.",
+      "no": {
+       "It sits on the fence.": "other-guess",
+       "It flies off.": "other-guess"
+      }
+     },
+     {
+      "id": "repeat",
+      "show": "A friend wants to do your test again and get the same numbers.",
+      "a": "What you did, step by step",
+      "no": {
+       "Only your last number": "other-guess",
+       "Your opinion on the test": "other-guess"
+      }
+     },
+     {
+      "id": "missing",
+      "show": "Minutes: 0, 5, 15, 20. You forgot to look at 10 minutes.",
+      "a": "Nothing: leave it empty and say why.",
+      "no": {
+       "A number that would fit well": "wants-it-to-fit",
+       "The same number as at 5 minutes, to be safe": "wants-it-to-fit"
+      }
+     },
+     {
+      "id": "rows",
+      "show": "You measure three plants on five days, one table for all.",
+      "a": "15",
+      "no": {
+       "5": "misreads-the-table",
+       "8": "misreads-the-table"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "table-from-a-muddle",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "At first the water was 12 degrees. We looked again, oh, five minutes later, it was 15. Then at ten minutes 17, and it was sunny. At fifteen it was 19, all in Celsius.",
+      "heads": "time (minutes); temperature (degrees Celsius)",
+      "pat": "it gets warmer, by 3, then 2, then 2 degrees"
+     },
+     {
+      "story": "The bean was 2 centimeters on Monday. On Wednesday I was at my aunt’s, but on Tuesday it was 3, and Thursday 6. Friday 8, and it had two leaves by then.",
+      "heads": "day; height (centimeters); what else I saw",
+      "pat": "it grows; Wednesday stays empty, because nobody measured"
+     },
+     {
+      "story": "We dropped the ball from 100 centimeters and it came up to 60. Before that, from 50, it was 30. And from 150 it was 90, all in centimeters.",
+      "heads": "dropped from (centimeters); came up to (centimeters)",
+      "pat": "the higher the start, the higher it comes back; in order: 50, 100, 150"
+     }
+    ]
+   },
+   "materials": "paper, a ruler and a pencil",
+   "setup": "read the story aloud slowly, twice: {story}",
+   "ask": "say: make a table, so that anyone sees at a glance what happened | child decides on headings, units and order | good headings: {heads} | then ask: what pattern do you see? | answer: {pat} | ask: what did you leave out, and why? | ask: what does the table show that the story hid?",
+   "watch": [
+    {
+     "see": "writes the unit once, in the heading",
+     "means": "as scientists do it",
+     "next": "ask: where would you put a new kind of note?"
+    },
+    {
+     "see": "leaves a gap empty",
+     "means": "honest: nobody measured then",
+     "next": "ask: what could you write beside it?"
+    },
+    {
+     "see": "puts in all the words of the story",
+     "means": "does not want to lose anything",
+     "next": "ask: which words would help somebody who does it again?"
+    },
+    {
+     "see": "draws lines first and then does not know what goes in",
+     "means": "the boxes are not the hard part",
+     "next": "ask: what did they change or wait for? that is the first column"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-melting-log",
+   "can": "log",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "on a plate in the room"
+     },
+     {
+      "place": "in a cup of cool water"
+     },
+     {
+      "place": "on a plate, wrapped in a cloth"
+     }
+    ]
+   },
+   "materials": "one ice cube | a plate, a plastic cup or a cloth, as the test needs | a clock or timer | a ruler | paper and pencil",
+   "setup": "child makes an empty table before the ice comes out: time, what I measure, what I see",
+   "ask": "start: ice cube {place}; if it is wrapped, open the cloth only for each look | look every five minutes, or every minute if it goes fast; write at once; six looks are enough | ask: what can you measure? length of one side; on a plate, also the width of the puddle | after the last look, put the table away and ask: what was it like at the second look? then check | ask: how good was your memory? | ask: what would you change in the table next time?",
+   "watch": [
+    {
+     "see": "adds a column on the way because something was forgotten",
+     "means": "that is how good tables come about",
+     "next": "ask: how will you show that it starts only here?"
+    },
+    {
+     "see": "writes: smaller, smaller, smaller",
+     "means": "sees the change, not yet how much",
+     "next": "ask: smaller than what? use the ruler"
+    },
+    {
+     "see": "forgets to look on time",
+     "means": "everyone does",
+     "next": "write the real time, not the planned one"
+    },
+    {
+     "see": "writes what ought to be there",
+     "means": "thinks of the result",
+     "next": "ask: what did you see just now?"
+    }
+   ],
+   "safety": "ice cubes: choking risk for a child under 3 or one who mouths things; nobody eats this one | take ice straight from the freezer with a dry cloth or a spoon, not with a wet hand: it can stick to skin; if it sticks, do not pull, pour lukewarm water over it; do not hold it for long | wipe the wet floor"
+  },
+  {
+   "id": "draw-it-so-i-can-find-it",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "one leaf out of five from the same plant"
+     },
+     {
+      "thing": "one shoe out of a pile, sole up"
+     },
+     {
+      "thing": "one half of a cut fruit out of three"
+     }
+    ]
+   },
+   "materials": "{thing} | paper, pencil, a ruler | a magnifying glass, if you have one, used indoors in good light",
+   "setup": "child picks one in secret and draws it alone",
+   "ask": "say: draw what you see, not what such a thing usually looks like; add at least four labels with a line to the place, and one size with its unit | mix the things up again | you find the right one from the drawing | ask: which label helped me most? | then ask: which mark does only this one have?",
+   "watch": [
+    {
+     "see": "draws the hole, the crooked vein or the worn spot",
+     "means": "looks closely and leaves nothing pretty in its place",
+     "next": "ask: how big is it? put the number beside it"
+    },
+    {
+     "see": "draws a leaf as in a picture book",
+     "means": "draws what is known, not what is there",
+     "next": "lay a finger on the edge and follow it: smooth or toothed?"
+    },
+    {
+     "see": "writes: beautiful leaf",
+     "means": "a like, not a label",
+     "next": "ask: which word would help me find it?"
+    },
+    {
+     "see": "says: I cannot draw",
+     "means": "it is a map, not a work of art",
+     "next": "begin with the outline: lay it on the paper and draw round it"
+    }
+   ],
+   "safety": "only leaves from a plant you know is safe; nothing in the mouth; wash hands after | you cut the fruit; check food allergies | magnifying glass out of the sunshine, also when put away: it can start a fire; never look at the sun with it"
+  }
+ ],
+ "left_out": {
+  "graphs": "interpreting-data-bar-graphs and others"
+ },
+ "sources": [
+  "https://portal.ct.gov/-/media/sde/science/safety/scisaf_cal.pdf",
+  "https://link.springer.com/article/10.1007/BF02356354 (summary only)",
+  "https://edu.rsc.org/resources/tricky-tracks-observation-and-inference-in-science-11-14-years/4017168.article (opened by an earlier author)",
+  "https://www.scienceabc.com/humans/hands-fingers-stick-ice-freeze-hydrogen-bond (opened: moisture on the skin freezes to the ice; do not pull, warm water, not hot)"
+ ]
+}

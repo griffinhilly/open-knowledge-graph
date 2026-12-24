@@ -1,0 +1,374 @@
+{
+ "topic": "growth-and-change",
+ "understand": {
+  "inside": "a living thing grows by itself, using food, water and air (plants use light too) | nobody sticks new parts on",
+  "added": "a tower or a pile gets bigger only when somebody or something adds more",
+  "change": "growing can change shape, color, covering and what a body can do, not only size",
+  "form": "some animals change form: tadpole to frog, caterpillar to butterfly or moth | still the same animal",
+  "stop": "many animals, people too, stop getting taller when grown | trees go on adding growth for as long as they live"
+ },
+ "can": {
+  "cause": {
+   "claim": "explain",
+   "does": "says what made a thing bigger, and how that differs from growing"
+  },
+  "regrow": {
+   "claim": "explain",
+   "does": "finds the new part of a cut plant and says nobody put it there"
+  },
+  "form": {
+   "claim": "transfer",
+   "does": "tells or shows what a young animal turns into, and that it is the same animal"
+  },
+  "able": {
+   "claim": "produce",
+   "does": "acts out what a grown one can do that the young one could not"
+  },
+  "stop": {
+   "claim": "explain",
+   "does": "thinks about whether growing goes on for ever"
+  },
+  "order": {
+   "claim": "recognize",
+   "does": "puts pictures of an animal that changes form in order"
+  }
+ },
+ "errors": {
+  "backwards": {
+   "looks": "taps the pictures from last to first",
+   "suggests": "may know the order and have begun at the wrong end, or may have missed the word first",
+   "next": "use two pictures | ask which one came first"
+  },
+  "mixed-order": {
+   "looks": "taps an order that is neither forward nor backward",
+   "suggests": "may not have met this animal changing, or three pictures may be a lot to hold",
+   "next": "act it out: egg, then creeping or peeping, then wings"
+  }
+ },
+ "tasks": [
+  {
+   "id": "did-it-grow",
+   "can": "cause",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "living": [
+      "a puppy",
+      "a kitten",
+      "a young tree"
+     ]
+    },
+    "rows": [
+     {
+      "thing": "a tower of blocks",
+      "need": "large blocks",
+      "more": "put three more blocks on top",
+      "how": "a hand put more blocks on"
+     },
+     {
+      "thing": "a ball of playdough",
+      "need": "playdough",
+      "more": "press another lump of dough onto it",
+      "how": "a hand pressed more dough on"
+     },
+     {
+      "thing": "a pile of socks",
+      "need": "a heap of socks",
+      "more": "drop more socks on the pile",
+      "how": "a hand dropped more socks on"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "start with {thing}, still small | then {more} while child watches",
+   "ask": "ask: it got bigger. what made it bigger? | then: {living} gets bigger too. does somebody stick more on? how does it happen? | answer: here {how}; {living} grows by itself, with what it takes in",
+   "watch": [
+    {
+     "see": "says you did it, or somebody put more on",
+     "means": "may see where the extra came from",
+     "next": "ask: and who makes {living} bigger?"
+    },
+    {
+     "see": "says {living} eats, drinks or just grows",
+     "means": "may link growing with being alive",
+     "next": "ask: what does {living} take in to grow? | puppy or kitten: milk, food, water; tree: water, air, light"
+    },
+    {
+     "see": "says both of them grew",
+     "means": "grow is also an everyday word for getting bigger",
+     "next": "say: this one got bigger because we added some; ask: will it get bigger tonight, with nobody here?"
+    },
+    {
+     "see": "would rather build",
+     "means": "fine",
+     "next": "build together, and ask once: who is making it bigger?"
+    }
+   ],
+   "safety": "small things: choking risk under 3 or if child mouths things | dough: bought, or homemade from a recipe that cooks it; not for eating | many doughs contain wheat: check for allergy | keep dough from pets (salt)"
+  },
+  {
+   "id": "it-grew-back",
+   "can": "regrow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "mark": [
+      "a strip of paper cut as tall as the onion",
+      "a line on a piece of card that stands behind the cup"
+     ],
+     "look": [
+      "the next day and the day after",
+      "after two days and after four days"
+     ]
+    }
+   },
+   "materials": "a green onion (scallion) with its little roots still on | a small clear plastic cup | water | {mark}",
+   "setup": "adult cuts off the green tops, leaving the white part and the roots | stand it in the cup, water just over the roots | keep the mark: {mark} | put it in a light place | change the water every day | look again {look}",
+   "ask": "at the start ask: what do you think it will do? | when you look again ask: which part is new? did anybody put it there? | usual result: new green comes up out of the cut middle in a few days, slower in a cool room",
+   "watch": [
+    {
+     "see": "finds the new part and says it grew",
+     "means": "may see that growing comes from the plant itself",
+     "next": "ask: what did we give it? what did it do with that?"
+    },
+    {
+     "see": "says somebody put it there",
+     "means": "looks for a person who did it",
+     "next": "mark it again tonight, look together in the morning"
+    },
+    {
+     "see": "sees no change",
+     "means": "may be true so far",
+     "next": "hold the mark beside it; wait two more days"
+    },
+    {
+     "see": "says it is broken or dead, because it was cut",
+     "means": "a sensible guess",
+     "next": "leave it and see; if it turns soft or smells, start again with a fresh one"
+    }
+   ],
+   "safety": "adult uses the knife or scissors | keep the cup where a pet cannot reach; onion is bad for cats and dogs | wash hands after | nobody eats this one"
+  },
+  {
+   "id": "what-will-it-be",
+   "can": "form",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "way": [
+      "tell me",
+      "draw it",
+      "show me with your body"
+     ]
+    },
+    "rows": [
+     {
+      "young": "a tadpole",
+      "grown": "a frog or a toad",
+      "steps": "it grows legs, and its tail shrinks away",
+      "show": "swim with no arms and legs, then hop or bounce"
+     },
+     {
+      "young": "a caterpillar",
+      "grown": "a butterfly or a moth",
+      "steps": "it eats and gets bigger, rests in a case, and comes out with wings",
+      "show": "munch and creep, keep still, then spread wings"
+     },
+     {
+      "young": "a fluffy yellow chick",
+      "grown": "a hen or a rooster",
+      "steps": "feathers grow in place of the fluff",
+      "show": "peep and peck, then flap big wings"
+     }
+    ]
+   },
+   "materials": "a picture of {young} if you have one | paper and a crayon, if drawing",
+   "setup": "look at the picture, or describe {young}",
+   "ask": "ask: what will {young} be when it is all grown up? {way} | then: is it still the same animal? | answer: {grown}; {steps}; yes, the same animal all the way | then act it out together: {show}",
+   "watch": [
+    {
+     "see": "gives a grown animal that looks different",
+     "means": "may know that growing can change the shape",
+     "next": "ask: what happened to its body on the way?"
+    },
+    {
+     "see": "says a bigger one that looks the same",
+     "means": "a common idea, and right for many animals",
+     "next": "tell or act the steps: {steps}"
+    },
+    {
+     "see": "says it turns into another animal",
+     "means": "it does look like another",
+     "next": "tell it as one story with one name from start to end"
+    },
+    {
+     "see": "has never met {young}",
+     "means": "then this shows nothing about growing",
+     "next": "look at a book first, or begin with a puppy"
+    }
+   ],
+   "safety": "real animals: look, do not catch or handle; at a pond or any water stay within arm's reach the whole time | crayon bits and marker caps: choking risk under 3 or if child mouths things | clear a space for moving"
+  },
+  {
+   "id": "now-it-can",
+   "can": "able",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "first": [
+      "you start and your child guesses what you are",
+      "your child starts, and you copy"
+     ]
+    },
+    "rows": [
+     {
+      "who": "a kitten",
+      "then": "a tiny new kitten: eyes shut, crawls on its belly, drinks milk",
+      "now": "a grown cat: looks about, climbs with paws in the air, jumps on the floor, washes itself"
+     },
+     {
+      "who": "a baby bird",
+      "then": "a baby bird in the nest: mouth wide open, waits for food",
+      "now": "a grown bird: flies, finds food, sings"
+     },
+     {
+      "who": "a sunflower",
+      "then": "a sunflower seed in the soil: curled up small, then a first shoot",
+      "now": "a grown sunflower: tall, with a big flower that makes seeds"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "clear a space, or do it sitting with hands and face | you are {who} | {first} | begin as {then}",
+   "ask": "say: time goes by, and it grows | then be {now} | ask: what can it do now that it could not do before?",
+   "watch": [
+    {
+     "see": "shows or tells something new it can do",
+     "means": "may see that growing is more than size",
+     "next": "ask: what else changed: its size, its look?"
+    },
+    {
+     "see": "says only that it is bigger",
+     "means": "true, size is the easy part to see",
+     "next": "ask: could the little one do this? show me"
+    },
+    {
+     "see": "stays the little one",
+     "means": "being small is fun",
+     "next": "join in, then say: one year later..."
+    },
+    {
+     "see": "turns into something else",
+     "means": "is playing",
+     "next": "follow the play, and ask what that one was like when it was new"
+    }
+   ],
+   "safety": "clear the floor, no climbing on furniture | eyes shut: adult keeps own eyes open; stop when child wants"
+  },
+  {
+   "id": "bigger-for-ever",
+   "can": "stop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "way": [
+      "draw it",
+      "show it with your arms"
+     ]
+    },
+    "rows": [
+     {
+      "who": "a grown dog",
+      "truth": "a dog stops getting taller when it is grown, at about one or two years old",
+      "huge": "as big as a house",
+      "still": "fur falls out and new fur grows",
+      "small": "it stays grown; puppies are the small ones"
+     },
+     {
+      "who": "a grown-up person",
+      "truth": "people stop getting taller when they are grown",
+      "huge": "as tall as a house",
+      "still": "hair and nails go on growing, and a scrape heals",
+      "small": "it stays grown, though very old people can get a little shorter; babies are the small ones"
+     },
+     {
+      "who": "a big old tree",
+      "truth": "a tree goes on adding growth for as long as it lives, though it gets taller more and more slowly",
+      "huge": "so tall that it touches the moon",
+      "still": "new leaves or needles and new wood come",
+      "small": "it stays big; new small trees come from seeds"
+     }
+    ]
+   },
+   "materials": "paper and a crayon, if drawing | a picture of {who}, if you like",
+   "setup": "talk about {who} you know, or look at the picture",
+   "ask": "ask: think of the next birthday, and the one after, and many more. what will {who} look like then? {way} | then: does {who} get bigger and bigger for ever? | answer: {truth} | what still changes: {still}",
+   "watch": [
+    {
+     "see": "answers and gives a reason from one they know",
+     "means": "is using what they have seen",
+     "next": "ask: so what does still change?"
+    },
+    {
+     "see": "makes it {huge}",
+     "means": "a fair guess from being a child who is still growing, or a joke",
+     "next": "ask: have you seen one that big?"
+    },
+    {
+     "see": "says it goes back to being small",
+     "means": "a common playful idea, or child has seen that an old person got shorter",
+     "next": "say: {small}"
+    },
+    {
+     "see": "talks about dying",
+     "means": "an honest thought",
+     "next": "answer simply and truly, and stay with it as long as your child wants"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | no remarks about the size of anybody you know"
+  },
+  {
+   "id": "changes-form-order",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "orderPics",
+   "params": {
+    "kinds": [
+     "butterfly",
+     "chick"
+    ]
+   },
+   "items": 6
+  }
+ ],
+ "left_out": {
+  "which one can grow, on screen": "covered by living and nonliving things",
+  "your own baby photos, old shoes, hand outlines": "covered by how I have grown",
+  "seedling height marks": "covered by plants are alive too",
+  "a wrong order on screen": "does not show that the child knows nothing of growing | three pictures in a row are hard for threes in themselves; the resting case between caterpillar and butterfly is not shown",
+  "cells, hormones": "later"
+ }
+}

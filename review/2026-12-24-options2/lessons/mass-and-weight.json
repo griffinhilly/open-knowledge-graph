@@ -1,0 +1,11 @@
+{
+ "id": "mass-and-weight",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"About 12 kilograms — the Moon has less gravity\"",
+   "new": "    - \"About 12 kilograms — the Moon has less gravity than Earth\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

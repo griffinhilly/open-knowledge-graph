@@ -1,0 +1,17 @@
+{
+ "id": "length-comparison-kindergarten",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"We cannot tell which is longer without aligning both pencils at the same starting point\"",
+   "new": "    - \"We cannot tell until both start at the same point\"",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"The pencil is longer in one direction, even though the book takes up more total space\"",
+   "new": "    - \"The pencil is longer, even though the book is bigger\"",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

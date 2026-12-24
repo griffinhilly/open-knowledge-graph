@@ -1,0 +1,175 @@
+{
+ "title": "Listening well",
+ "intro": "Listening means trying to get what somebody means, and checking that you got it. It can look many ways, and it shows in what comes back: your words, a question or a thing you do.",
+ "errors": {
+  "adds-something": {
+   "means": "The child may fill a gap with their own idea.",
+   "next": "Ask, \"Which words said that?\""
+  },
+  "loses-a-part": {
+   "means": "Small words may slip by.",
+   "next": "Say it again slowly. Listen for \"but\", \"if\", \"only\" and \"not\"."
+  },
+  "turns-it-round": {
+   "means": "The child may have caught the main word and not what was said about it.",
+   "next": "Ask, \"Who did what?\""
+  }
+ },
+ "tasks": {
+  "nothing-added-nothing-lost": {
+   "title": "Nothing added, nothing lost",
+   "about": "Checks whether the child can pick the sentence that gives back what was said."
+  },
+  "how-do-i-listen-best": {
+   "title": "How do I listen best?",
+   "materials": "{need}, and a short news item, a recipe or a page of a book",
+   "setup": "Read a piece of about one minute aloud, two times, a different piece each time. The first time, the child listens like this: {one}. The second time: {two}.",
+   "say": "After each, say, \"Tell me the three things you remember best.\" Then ask, \"Which way was easier for you? What was going on in your head?\" Do it again another day, the other way first, because one try can mislead. Swap: you listen, and the child reads or tells. Say, \"People differ in this. Now I know what it looks like when you listen.\"",
+   "watch": [
+    {
+     "see": "Remembers more when looking away or moving.",
+     "means": "The child listens without looking.",
+     "next": "Tell teachers and family, if the child wants that. Do not say \"Look at me when I talk.\""
+    },
+    {
+     "see": "Remembers more when looking at you.",
+     "means": "Your face may help.",
+     "next": "Sit so that the child can see you."
+    },
+    {
+     "see": "There is no difference.",
+     "means": "Both ways work, or the pieces were easy.",
+     "next": "Try it in a noisy place."
+    },
+    {
+     "see": "Remembers little both times.",
+     "means": "The piece may be too long, the child tired, or the words not caught by ear.",
+     "next": "Make it shorter. If the child often misses what is said, ask their doctor about a hearing test."
+    }
+   ],
+   "safety": "Never ask for eye contact.",
+   "values": {
+    "paper and pencil": "Paper and a pencil",
+    "something soft to squeeze": "Something soft to squeeze",
+    "a clear floor": "A clear floor",
+    "a chair by a window": "A chair by a window"
+   }
+  },
+  "which-did-you-mean": {
+   "title": "Which did you mean?",
+   "materials": "Nothing",
+   "setup": "Say: {who} hears, \"{heard}\"",
+   "say": "Ask, \"What could {who} think it means? Is there more than one thing?\" It could be: {two}. Then the child is {who} and asks a question that clears it up. You answer, \"I mean {answer}.\" Ask, \"What might have happened without the question?\"",
+   "watch": [
+    {
+     "see": "Finds two meanings and asks.",
+     "means": "The child checks before acting.",
+     "next": "Make up another one like it together."
+    },
+    {
+     "see": "Goes ahead with one meaning.",
+     "means": "The other one did not come to mind.",
+     "next": "Act it out and let it go wrong. Then ask again."
+    },
+    {
+     "see": "Asks only \"What?\"",
+     "means": "That is a start.",
+     "next": "Ask, \"Which part do you need?\""
+    },
+    {
+     "see": "Says asking is rude.",
+     "means": "The child may have been told off for it.",
+     "next": "Say, \"I am glad when you ask. It saves work.\""
+    }
+   ]
+  },
+  "ears-ideas-or-hands": {
+   "title": "Ears, ideas or hands?",
+   "materials": "Nothing",
+   "setup": "You are {who} and say, \"{says}\" In your head you want {wants}, and you do not tell.",
+   "say": "The child has to find out what kind of help {who} wants. A question that works: \"Do you want me to listen, to give ideas, or to help?\" Answer truly, stay in the story and let the child do it. Afterward ask, \"Could you have known without asking?\"",
+   "watch": [
+    {
+     "see": "Asks before giving advice.",
+     "means": "The child lets the other one choose.",
+     "next": "Ask, \"Is there someone at school you could ask that?\""
+    },
+    {
+     "see": "Gives advice at once.",
+     "means": "The child is quick to help.",
+     "next": "Say, as {who}, \"Hm, that is not what I need just now.\""
+    },
+    {
+     "see": "Guesses right.",
+     "means": "The child read the clues, or was lucky.",
+     "next": "Ask, \"Which words gave it away?\""
+    },
+    {
+     "see": "Tells a story of their own.",
+     "means": "It may be a way to say \"I know that.\"",
+     "next": "Say, as {who}, \"I would like to finish mine first.\""
+    }
+   ],
+   "safety": "Say this too: \"If a real friend tells you that someone hurts them, listening is not enough. Tell a grown-up you trust.\""
+  },
+  "one-minute-each": {
+   "title": "One minute each",
+   "materials": "A clock or timer",
+   "setup": "{who} takes part. Sit side by side, walk or lie on the floor, as you like.",
+   "say": "One tells for up to a minute about {about}. The other then says in one or two sentences what it was. The teller says, \"That is it,\" or, \"One thing was different.\" Give no comments on the topic until then. Swap.",
+   "watch": [
+    {
+     "see": "Gives the main thing in their own words.",
+     "means": "The child was with you.",
+     "next": "Say, \"Yes, that is it.\""
+    },
+    {
+     "see": "Adds a guess.",
+     "means": "Minds fill gaps.",
+     "next": "Say in a friendly way, \"I did not say that part.\""
+    },
+    {
+     "see": "Starts with a story of their own.",
+     "means": "The topic woke it up.",
+     "next": "Say, \"I want to hear it, right after this.\""
+    },
+    {
+     "see": "Has nothing to tell.",
+     "means": "A blank minute is hard.",
+     "next": "Offer a question, or just swap."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "The teller chooses what to tell. Do not ask for a painful topic.",
+   "values": {
+    "someone at home": "Someone at home",
+    "a friend": "A friend",
+    "someone on the phone": "Someone on the phone"
+   }
+  }
+ },
+ "lines": {
+  "back.bike": "Which one gives back what was said, with nothing added or lost? Tap one. Then tap the check mark.",
+  "back.bike.why": "It keeps both parts: the bike is fixed, and not today.",
+  "back.dog": "Which one gives back what was said, with nothing added or lost? Tap one. Then tap the check mark.",
+  "back.dog.why": "It keeps the \"if\".",
+  "back.soup": "Which one gives back what was said, with nothing added or lost? Tap one. Then tap the check mark.",
+  "back.soup.why": "It keeps both parts: likes it, but not hot.",
+  "back.late": "Which one gives back what was said, with nothing added or lost? Tap one. Then tap the check mark.",
+  "back.late.why": "It keeps who helped whom, and why Mia was late.",
+  "back.team": "Which one gives back what was said, with nothing added or lost? Tap one. Then tap the check mark.",
+  "back.team.why": "It keeps both parts: a week off, and staying.",
+  "back.room": "Which one gives back what was said, with nothing added or lost? Tap one. Then tap the check mark.",
+  "back.room.why": "It keeps who is wanted and who is not.",
+  "back.book": "Which one gives back what was said, with nothing added or lost? Tap one. Then tap the check mark.",
+  "back.book.why": "It keeps the start and the change.",
+  "back.trip": "Which one gives back what was said, with nothing added or lost? Tap one. Then tap the check mark.",
+  "back.trip.why": "It keeps the one thing that is missing.",
+  "back.cat": "Which one gives back what was said, with nothing added or lost? Tap one. Then tap the check mark.",
+  "back.cat.why": "It keeps the good news and the worry."
+ }
+}

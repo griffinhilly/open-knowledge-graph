@@ -1,0 +1,155 @@
+{
+ "title": "Fast and slow",
+ "intro": "Fast and slow are about how quickly the beats come one after another, which musicians call tempo. Fast does not mean loud, high, short or happy. A song sung fast or slow is still the same song.",
+ "errors": {
+  "picks-faster-always": {
+   "means": "Your child may not know the word slower yet. It does not show that your child cannot hear a difference.",
+   "next": "Do slow things together and say slow: slow steps, slow stirring."
+  },
+  "picks-slower-always": {
+   "means": "Your child may not know the word faster yet. It does not show that your child cannot hear a difference.",
+   "next": "Do quick things together and say fast: fast pats, quick little steps."
+  },
+  "mixed-up": {
+   "means": "Your child may hear the two sounds well and have the words faster and slower the wrong way around.",
+   "next": "Pat your knees fast, then slow, and name each one."
+  },
+  "follows-the-loudness": {
+   "means": "Your child may be mixing up speed and loudness.",
+   "next": "Pat fast and very quietly, then slow and loud."
+  }
+ },
+ "tasks": {
+  "hands-follow": {
+   "title": "Follow my speed",
+   "materials": "Your hands and voice.",
+   "setup": "Watch the speed your child already moves at and start there. Your child faces you first. Later, sit behind your child.",
+   "say": "\"Can you {move} with the sound?\" Make the sound ({sound}) at your child's speed for about ten beats. Then go {change}, just as loud, and let your child follow. Go back to the first speed.",
+   "watch": [
+    {
+     "see": "Changes speed within a few beats.",
+     "means": "Your child may be following the sound.",
+     "next": "Sit behind your child, or make the change smaller."
+    },
+    {
+     "see": "Keeps their own speed whatever you do.",
+     "means": "Joining an outside beat is hard for many young children.",
+     "next": "Join your child's speed again and stay there longer."
+    },
+    {
+     "see": "Changes how big or hard the movements are, and not the speed.",
+     "means": "{mixed}.",
+     "next": "{help}."
+    },
+    {
+     "see": "Goes faster and faster all the time.",
+     "means": "Your child may be excited, or slowing down is the hard part.",
+     "next": "Stop, breathe and start again with slow rocking."
+    }
+   ],
+   "safety": "Clear the floor space.",
+   "values": {
+    "pat knees": "pat your knees"
+   }
+  },
+  "you-set-the-speed": {
+   "title": "You set the speed",
+   "materials": "Anything you need for the movement. Today it is this: {move}.",
+   "setup": "Your child is the leader and you follow.",
+   "say": "\"You can {move} as fast or slow as you like.\" Follow each move with a sound: {follow}. Then ask, \"Can you make me go slow? Can you make me go fast?\"",
+   "watch": [
+    {
+     "see": "Changes speed and checks that you follow.",
+     "means": "Your child may be using speed on purpose.",
+     "next": "Ask for a change halfway, slow and then fast."
+    },
+    {
+     "see": "Moves at one speed only.",
+     "means": "Your child may not see yet that they can choose the speed.",
+     "next": "Show one very slow move, then one very quick one."
+    },
+    {
+     "see": "Stops and starts, laughing.",
+     "means": "Your child has found that their movement makes the sound.",
+     "next": "Enjoy it, then ask for a slow one."
+    },
+    {
+     "see": "Goes fast each time you ask for slow.",
+     "means": "Slow may be a new word, or holding back may be hard.",
+     "next": "Move like something heavy, together."
+    }
+   ],
+   "safety": "Clear the floor space. A scarf or towel stays in the hands and never goes around the neck.",
+   "values": {
+    "claps": "clap",
+    "taps on a box": "tap on a box",
+    "sings \"la\" for each move": "sing \"la\""
+   }
+  },
+  "same-song-two-speeds": {
+   "title": "One song, two speeds",
+   "materials": "Your voices.",
+   "setup": "Sing the song once at the usual speed.",
+   "say": "Choose {song}. Sing it together {first}. Then sing it the other way, slow if it was fast and fast if it was slow, with the same words and tune. The third time, your child chooses the speed and starts.",
+   "watch": [
+    {
+     "see": "Starts the song clearly faster or slower than usual.",
+     "means": "Your child may be choosing a speed and holding it.",
+     "next": "Begin slowly and speed up little by little."
+    },
+    {
+     "see": "Gets louder when going fast.",
+     "means": "Fast and loud may go together for now.",
+     "next": "Sing a fast song in a tiny voice."
+    },
+    {
+     "see": "Drifts back to the usual speed.",
+     "means": "The known song pulls them back.",
+     "next": "Sing only the first line."
+    },
+    {
+     "see": "Loses the words when it is fast.",
+     "means": "The mouth may not keep up, though the idea can still be there.",
+     "next": "Use \"la\" for every word."
+    }
+   ]
+  },
+  "fast-whisper": {
+   "title": "Fast whisper",
+   "materials": "Your voices.",
+   "setup": "Sit facing each other.",
+   "say": "Say \"{words}\" {a}. Then say it {b}. Ask, \"Can you do just the fast one?\" The fast one was the quiet one. Then ask, \"Now can you do it slow and quiet?\"",
+   "watch": [
+    {
+     "see": "Does the quiet fast one, then finds slow and quiet.",
+     "means": "Your child may be keeping speed and loudness apart.",
+     "next": "Ask for loud and fast."
+    },
+    {
+     "see": "Does the loud one as the fast one.",
+     "means": "Loud and fast may go together for now.",
+     "next": "Use the same loudness twice, once fast and once slow."
+    },
+    {
+     "see": "Does both.",
+     "means": "Copying may be the fun part, or the question is long.",
+     "next": "Do one only and ask, \"Was that my fast way or my slow way?\""
+    },
+    {
+     "see": "The fast one comes out loud.",
+     "means": "Fast and quiet together is hard to do. Your child may still hear it.",
+     "next": "Tap it with one finger instead of using the voice."
+    }
+   ],
+   "safety": "No shouting near ears."
+  },
+  "two-beats-far": {
+   "title": "Which beat is faster",
+   "about": "Your child hears two sounds, one after the other, on a phone or tablet, and taps one. Play the card games first, keep the volume low and do not use earbuds. Loudness changes a little by chance and is not the clue. A wrong answer may come from the words, the tapping or a tired moment, and does not show what your child can hear. Here one beat is much faster than the other. Sometimes the faster one has more beats, and sometimes it ends sooner."
+  },
+  "two-beats-closer": {
+   "title": "Closer beat speeds",
+   "about": "Your child hears two sounds, one after the other, on a phone or tablet, and taps one. Play the card games first, keep the volume low and do not use earbuds. Loudness changes a little by chance and is not the clue. A wrong answer may come from the words, the tapping or a tired moment, and does not show what your child can hear. The two speeds are closer here, so this is harder."
+  }
+ }
+}

@@ -1,0 +1,480 @@
+{
+ "topic": "seasonal-home-maintenance",
+ "understand": {
+  "why": "weather puts the same strain on a home each year",
+  "ground": "look from the ground; no roof, no high ladder",
+  "ice": "ice at the roof edge comes mostly from warm air in the attic",
+  "month": "alarms and filter do not wait for a season",
+  "co": "generator, grill, blocked vents: carbon monoxide"
+ },
+ "can": {
+  "when": {
+   "claim": "recognize",
+   "does": "puts tasks at the right time"
+  },
+  "winter": {
+   "claim": "explain",
+   "does": "names cause or first step in winter trouble"
+  },
+  "look": {
+   "claim": "transfer",
+   "does": "inspects a drawing of a home and says who does what"
+  },
+  "job": {
+   "claim": "produce",
+   "does": "puts the steps of a season job in order and gives the reasons"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "makes a calendar for the home"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud and ask what it does or what could go wrong"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that needs a trained person",
+   "suggests": "may want to help or to save money, or may not know the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "waits-too-long": {
+   "looks": "waits, or finishes something else first",
+   "suggests": "may not know how fast this gets worse",
+   "next": "ask: what is happening during each minute you wait?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or more water",
+   "suggests": "may think more always works better",
+   "next": "ask: what could a hard blow do to the pipe?"
+  },
+  "blames-one-cause": {
+   "looks": "settles on one cause at once",
+   "suggests": "may not know that systems affect each other",
+   "next": "ask: what else could make the same sign?"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "look at the label or the page for this very case"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look at a picture together and ask what it does"
+  }
+ },
+ "lines": {
+  "time": "a grown-up plans the year; when does this job belong on the calendar?",
+  "time.frost": "this has to be ready when the cold comes | a grown-up does it while it is still mild",
+  "time.heat": "hot weather is when you need it | a grown-up gets it ready before",
+  "time.month": "this can fail at any time of the year | so it is checked all year round",
+  "winter.dam": "what is the main cause?",
+  "winter.dam.why": "warmth from inside melts snow higher up, and it freezes again at the cold edge | sealing and insulating the attic is the cure",
+  "winter.ice": "what do you do?",
+  "winter.ice.why": "ice and a wet roof throw people off, and hacking breaks shingles | ice can fall on whoever is below | trained people have the gear",
+  "winter.gen": "where does it stand?",
+  "winter.gen.why": "the exhaust kills in minutes and has no smell | open doors do not help",
+  "winter.grill": "what do you say?",
+  "winter.grill.why": "burning charcoal gives off carbon monoxide | it is for outdoors only",
+  "winter.pipe": "what helps?",
+  "winter.pipe.why": "slow warmth is safe | a grown-up lays on towels soaked in hot water; a hair dryer only where the floor is dry and nothing drips | a flame can boil the water inside and burst the pipe, or start a fire",
+  "winter.vent": "what does a grown-up clear first?",
+  "winter.vent.why": "blocked vents can push carbon monoxide, a poison gas, back into the house | a grown-up clears them, and the way out of the door must be free too",
+  "winter.away": "what do you leave on?",
+  "winter.away.why": "at 55 degrees or more the pipes stay safe | off, they can freeze and burst",
+  "winter.heater": "what is wrong?",
+  "winter.heater.why": "cloth catches fire close to a heater | a grown-up keeps 3 feet clear on all sides and plugs it into the wall"
+ },
+ "tasks": [
+  {
+   "id": "when-is-it-due",
+   "can": "when",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "time",
+    "groups": {
+     "frost": "before the first frost",
+     "heat": "before the first hot days",
+     "month": "every month, all year"
+    },
+    "items": [
+     {
+      "t": "take the garden hose off the outdoor faucet",
+      "g": "frost"
+     },
+     {
+      "t": "close the inside valve to the outdoor faucet",
+      "g": "frost"
+     },
+     {
+      "t": "wrap a water pipe in a cold crawl space",
+      "g": "frost"
+     },
+     {
+      "t": "have the furnace checked",
+      "g": "frost"
+     },
+     {
+      "t": "put the snow shovel by the door",
+      "g": "frost"
+     },
+     {
+      "t": "set the ceiling fan to blow up, on low",
+      "g": "frost"
+     },
+     {
+      "t": "have the chimney swept",
+      "g": "frost"
+     },
+     {
+      "t": "have the air conditioner checked",
+      "g": "heat"
+     },
+     {
+      "t": "look whether the air conditioner blows cold",
+      "g": "heat"
+     },
+     {
+      "t": "put the window screens in",
+      "g": "heat"
+     },
+     {
+      "t": "set the ceiling fan to blow down",
+      "g": "heat"
+     },
+     {
+      "t": "plan how to keep the bedroom cool at night",
+      "g": "heat"
+     },
+     {
+      "t": "try out the window air conditioner",
+      "g": "heat"
+     },
+     {
+      "t": "hang up shades on the sunny side",
+      "g": "heat"
+     },
+     {
+      "t": "press the test button on the smoke alarm",
+      "g": "month"
+     },
+     {
+      "t": "press the test button on the carbon monoxide alarm",
+      "g": "month"
+     },
+     {
+      "t": "press TEST and RESET on the bath outlet",
+      "g": "month"
+     },
+     {
+      "t": "hold the furnace filter up to the light",
+      "g": "month"
+     },
+     {
+      "t": "look for drips under the sinks",
+      "g": "month"
+     },
+     {
+      "t": "look at the needle on the fire extinguisher",
+      "g": "month"
+     },
+     {
+      "t": "look for cold drafts around the front door",
+      "g": "frost"
+     },
+     {
+      "t": "take the electric fan out of the closet",
+      "g": "heat"
+     }
+    ]
+   }
+  },
+  {
+   "id": "winter-trouble",
+   "can": "winter",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "winter",
+    "items": [
+     {
+      "id": "dam",
+      "show": "Thick ice sits along the edge of a snowy roof.",
+      "a": "Warm air leaking into the attic",
+      "no": {
+       "A roof that is too cold everywhere": "blames-one-cause",
+       "Only the leaves in the gutter": "blames-one-cause"
+      }
+     },
+     {
+      "id": "ice",
+      "show": "Ice hangs from the roof edge. A ladder stands in the shed.",
+      "a": "Keep well away and tell a grown-up",
+      "no": {
+       "Climb up and chop it off": "does-too-much",
+       "Pour boiling water on it from a window": "does-too-much"
+      }
+     },
+     {
+      "id": "gen",
+      "show": "The power is out. The generator is ready.",
+      "a": "Outdoors, 20 feet or more away",
+      "no": {
+       "In the garage with the door open": "stays-in-danger",
+       "On the covered porch": "stays-in-danger"
+      }
+     },
+     {
+      "id": "grill",
+      "show": "No heat in the house. Someone brings in the charcoal grill.",
+      "a": "Never indoors, it can poison us",
+      "no": {
+       "Fine, if a window is open": "stays-in-danger",
+       "Fine, once the flames have died down": "stays-in-danger"
+      }
+     },
+     {
+      "id": "pipe",
+      "show": "Only a trickle comes from the kitchen faucet. The pipe is frozen.",
+      "a": "A grown-up lays hot, wet towels on it",
+      "no": {
+       "A blowtorch, held at a safe distance": "does-too-much",
+       "Hammer on it to break the ice": "more-is-better"
+      }
+     },
+     {
+      "id": "vent",
+      "show": "Deep snow has drifted against the wall where the furnace blows out.",
+      "a": "The outside vents",
+      "no": {
+       "The car": "waits-too-long",
+       "Nothing, warm air melts it": "waits-too-long"
+      }
+     },
+     {
+      "id": "away",
+      "show": "You leave for a week in January.",
+      "a": "The heat, at 55 degrees Fahrenheit or more",
+      "no": {
+       "Nothing at all, to save some money this week": "old-rule",
+       "Only the lights in the hall": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "heater",
+      "show": "A space heater stands beside the bed. A blanket hangs over the edge.",
+      "a": "It is too close to the blanket",
+      "no": {
+       "It is too far from the bed": "does-not-know-it-yet",
+       "It should stand on the bed instead": "stays-in-danger"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "look-up-from-the-ground",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "time": "spring, after a storm",
+      "look": "a shingle that is gone, bent metal round the chimney, a new crack in the wall near the ground",
+      "act": "a grown-up takes a photo from the ground and calls a roofer"
+     },
+     {
+      "time": "early summer",
+      "look": "a branch that touches a power line, and plants tight against the wall",
+      "act": "the power company cuts the branch, and a grown-up cuts back the plants"
+     },
+     {
+      "time": "fall, on a rainy day",
+      "look": "a gutter that spills over, and a downspout that ends at the wall",
+      "act": "a service clears the gutter, and a grown-up adds a longer end to the downspout"
+     },
+     {
+      "time": "winter, after snow",
+      "look": "thick ice at the roof edge, and snow against the wall vent",
+      "act": "a grown-up clears the vent, everyone keeps away from below the ice, and a professional sees to it"
+     }
+    ]
+   },
+   "materials": "Paper and a pencil.",
+   "setup": "It is {time}. Draw a house from outside with roof, chimney, gutter, downspout, a tree and a wall vent. Put in these faults: {look}.",
+   "ask": "Say, \"You are the inspector. What is wrong? What could it do to the house or to people?\" Then ask, \"Who does something about it?\" The answer: {act}. Ask, \"Why does nobody climb up to look?\" A camera sees enough from the ground, and falls are the main danger.",
+   "watch": [
+    {
+     "see": "Finds every fault and says what comes of it.",
+     "means": "Your child may see how weather works on a house.",
+     "next": "Ask, \"Which one cannot wait?\""
+    },
+    {
+     "see": "Sends somebody up a ladder.",
+     "means": "This is very common.",
+     "next": "Say, \"The roof is a job for trained people.\""
+    },
+    {
+     "see": "Finds only the big one.",
+     "means": "The eye stops at the first find.",
+     "next": "Go from the top of the drawing to the ground."
+    }
+   ],
+   "safety": "This is paper only. Outside, keep well away from ice, loose gutters and any wire that hangs or lies, and tell a grown-up."
+  },
+  {
+   "id": "one-season-job",
+   "can": "job",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "gets the outdoor faucet ready for frost",
+      "steps": "take off the hose, close the valve inside the house, open the outdoor faucet, leave it open",
+      "step": "leave it open",
+      "why": "water left in the pipe freezes and can burst it"
+     },
+     {
+      "job": "turns the ceiling fan for winter",
+      "steps": "switch the fan off, wait until it stands still, slide the small switch, run it on low",
+      "step": "wait until it stands still",
+      "why": "the blades hit the hand"
+     },
+     {
+      "job": "changes the furnace filter",
+      "steps": "switch the system off, slide the old filter out, look at the arrow, slide the new one in the same way, write the date",
+      "step": "look at the arrow",
+      "why": "the filter may go in the wrong way round"
+     },
+     {
+      "job": "gets a box ready for a power cut",
+      "steps": "write a list, put in flashlights, batteries, blankets and water, choose a place, tell everyone where it is",
+      "step": "tell everyone where it is",
+      "why": "nobody finds the box in the dark"
+     }
+    ]
+   },
+   "materials": "Paper slips and a pencil.",
+   "setup": "A grown-up in a story does this job: {job}. Write each step on a slip: {steps}. That is the right order. Mix the slips.",
+   "ask": "Say, \"The slips fell down. Put them in order for the grown-up.\" Then ask, \"What goes wrong if this is left out: {step}?\" The answer: {why}. Ask, \"In which season is it due?\"",
+   "watch": [
+    {
+     "see": "Gives a reason for the order.",
+     "means": "Your child may be picturing the job.",
+     "next": "Ask, \"Which two steps could change places?\""
+    },
+    {
+     "see": "Starts with the last step.",
+     "means": "It is the one that looks like the job.",
+     "next": "Ask, \"What must be ready before that?\""
+    },
+    {
+     "see": "Wants to do the real job.",
+     "means": "Your child wants to help.",
+     "next": "Say, \"A grown-up does it. You write the date in the log.\""
+    }
+   ],
+   "safety": "This is paper only. A grown-up does the real job."
+  },
+  {
+   "id": "a-calendar-for-this-home",
+   "can": "plan",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "home": "a rented apartment",
+      "ideas": "alarms, filter, window drafts, drips; the rest: whom to write to"
+     },
+     {
+      "home": "a house with a yard, where it freezes",
+      "ideas": "hose, outdoor faucet, furnace check, gutters by a service, snow shovel"
+     },
+     {
+      "home": "a home where it never freezes",
+      "ideas": "air conditioner check, insects, storm season box, gutters by a service"
+     },
+     {
+      "home": "your own home",
+      "ideas": "walk through the rooms and write only what is really there"
+     }
+    ]
+   },
+   "materials": "paper with twelve boxes, or a phone calendar | colored pencils",
+   "setup": "make a year for {home} | in the southern half of the world winter is in June, July and August",
+   "ask": "fill in: things for every month, things for once a year | ideas: {ideas} | no more than two tasks in a box | mark who does it: a grown-up here, someone we call, the landlord | hang it up, set one reminder | a child may draw a small picture for each month",
+   "watch": [
+    {
+     "see": "every box is full",
+     "means": "keen start",
+     "next": "strike half; choose what keeps people safe first"
+    },
+    {
+     "see": "everything is in spring and fall",
+     "means": "many lists do this",
+     "next": "spread it: which jobs do not care about weather?"
+    },
+    {
+     "see": "marks jobs that others do",
+     "means": "knows own limits",
+     "next": "add the phone number beside it"
+    },
+    {
+     "see": "puts it away finished",
+     "means": "natural",
+     "next": "ask: where will you see it next month?"
+    }
+   ],
+   "safety": "paper only | roof, gas, chimney, high gutters: write the name of someone trained"
+  }
+ ],
+ "left_out": {
+  "clearing gutters": "needs a ladder; for a trained person",
+  "chimney": "for a chimney sweep"
+ },
+ "sources": [
+  "https://extension.umn.edu/protecting-home-rain-and-ice/dealing-and-preventing-ice-dams",
+  "https://www.outagamie.gov/files/assets/county/v/1/hhs-ph/documents/preventing-and-thawing-frozen-pipes.pdf",
+  "https://www.energystar.gov/products/holiday/ceiling_fans",
+  "https://www.energystar.gov/saveathome/heating-cooling",
+  "https://www.cpsc.gov/s3fs-public/468_WhattoKnowGenerators_2022_v5.pdf",
+  "https://cpsc.gov/Newsroom/News-Releases/2026/As-Winter-Storms-Threaten-Millions-in-the-US-CPSC-Issues-Safety-Tips-to-Help-Families-Prevent-Carbon-Monoxide-Poisoning-and-Fires",
+  "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/",
+  "https://www.osha.gov/sites/default/files/publications/portable_ladder_qc.pdf",
+  "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers",
+  "https://extension.illinois.edu/news-releases/cold-weather-frozen-pipes-extension-gives-you-all-you-need-know",
+  "https://www.orthoinfo.org/laddersafety"
+ ]
+}

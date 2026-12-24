@@ -1,0 +1,446 @@
+{
+ "topic": "rivers-lakes-and-oceans",
+ "understand": {
+  "down": "rivers run downhill, whatever the direction on a map",
+  "lake": "a lake fills a low place; most have a way out, those without one can turn salty",
+  "ocean": "one great ocean with five named parts; it is salty",
+  "joined": "rain, streams, rivers, lakes, ground water and sea are one system"
+ },
+ "can": {
+  "words": {
+   "claim": "recognize",
+   "does": "knows the names for the parts of a river's way"
+  },
+  "way": {
+   "claim": "recognize",
+   "does": "follows water downhill from a spring to the sea"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "reasons about where water runs and why some is salty"
+  },
+  "model": {
+   "claim": "explain",
+   "does": "predicts where rivers and lakes form on a model"
+  },
+  "map": {
+   "claim": "transfer",
+   "does": "works out from a map which way a river runs"
+  }
+ },
+ "errors": {
+  "reads-down-the-map": {
+   "looks": "thinks a river runs down the page or south",
+   "suggests": "down on a map feels like downhill",
+   "next": "lay the map on a table and turn it round: does the river change its mind?"
+  },
+  "thinks-water-stands-alone": {
+   "looks": "thinks rivers, lakes, ground and sea have nothing to do with each other",
+   "suggests": "each has its own name and its own blue on the map",
+   "next": "put a finger on a lake and follow the blue line out of it"
+  },
+  "salt-comes-from-nowhere": {
+   "looks": "has no way to say where salt comes from or stays",
+   "suggests": "salt cannot be seen in water",
+   "next": "let a drop of salt water dry on a dark plate: what stays behind?"
+  },
+  "bigger-is-the-difference": {
+   "looks": "goes by size",
+   "suggests": "lakes and seas are both big and blue",
+   "next": "ask: what else could be different? is it moving one way? is it salty? is there land all round?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "the two are easily mixed up",
+   "next": "ask: what is the difference between these two? say it in one sentence each"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name that does not fit the clue",
+   "suggests": "may not know this word yet",
+   "next": "look the word up in the lesson, then make a clue for it yourself"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the three steps in backward order",
+   "suggests": "may have started from the end, or read the task the other way",
+   "next": "ask: which of these comes before the others? put a finger on it"
+  },
+  "swaps-two-steps": {
+   "looks": "two of the three steps have changed places",
+   "suggests": "may not be sure of this part yet, or tapped too fast",
+   "next": "tell the whole line in your own words, then place these three"
+  }
+ },
+ "lines": {
+  "river-words": "which word fits?",
+  "river-words.source": "a river begins at its source: a spring, a lake, a bog or melting ice",
+  "river-words.mouth": "a river ends at its mouth",
+  "river-words.tributary": "a tributary brings its water to a bigger river",
+  "river-words.bed": "the river runs over its bed",
+  "river-words.bank": "a river has a bank on each side",
+  "river-words.delta": "where the river slows down it drops its mud and sand, and a delta grows",
+  "river-words.waterfall": "where the ground drops suddenly, so does the river",
+  "river-words.reservoir": "a dam holds the river back, and a reservoir fills up behind it",
+  "river-words.watershed": "every drop that runs off a watershed ends in the same river",
+  "river-words.flip": "what does this word mean?",
+  "spring-to-sea": "a raindrop soaks into a hill and ends in the ocean. put these in order",
+  "spring-to-sea.why": "it comes out at a spring, small streams join, the river widens on flat land, drops its mud and meets the salt water",
+  "water-why.nile": "does it run uphill?",
+  "water-why.nile.why": "up on a map is not uphill; every river runs to lower ground",
+  "water-why.join": "which way does the water run?",
+  "water-why.join.why": "streams join on their way down, so the river gets bigger",
+  "water-why.salty-lake": "what happens over a very long time?",
+  "water-why.salty-lake.why": "rivers bring a little salt; the water dries up into the air, and the salt stays",
+  "water-why.rain": "why is rain not salty?",
+  "water-why.rain.why": "only the water goes into the air as a gas",
+  "water-why.dry": "where does the water come from?",
+  "water-why.dry.why": "rain that soaked in weeks ago seeps out slowly into the river",
+  "water-why.one": "what do you cross at the border?",
+  "water-why.one.why": "there is one ocean; people have given names to its five parts",
+  "water-why.still": "what does that show?",
+  "water-why.still.why": "wind, warmth and streams keep the water of a lake moving",
+  "water-why.paint": "who may meet that paint later?",
+  "water-why.paint.why": "what goes into a stream travels on to the river and the sea; so nothing but rain belongs in a street drain",
+  "water-why.big": "why is it a lake and not a part of the ocean?",
+  "water-why.big.why": "a lake is water with land all round; it can be huge",
+  "water-why.split": "where do the two drops go?",
+  "water-why.split.why": "a ridge is the border between two watersheds"
+ },
+ "tasks": [
+  {
+   "id": "river-words",
+   "can": "words",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "params": {
+    "ask": "river-words",
+    "pairs": [
+     {
+      "q": "the place where a river begins",
+      "a": "source",
+      "near": [
+       "mouth",
+       "tributary"
+      ],
+      "w": "source"
+     },
+     {
+      "q": "the place where a river ends in a sea or lake",
+      "a": "mouth",
+      "near": [
+       "source",
+       "delta"
+      ],
+      "w": "mouth"
+     },
+     {
+      "q": "a smaller river that joins a bigger one",
+      "a": "tributary",
+      "near": [
+       "source",
+       "bank"
+      ],
+      "w": "tributary"
+     },
+     {
+      "q": "the ground under the water",
+      "a": "bed",
+      "near": [
+       "bank",
+       "delta"
+      ],
+      "w": "bed"
+     },
+     {
+      "q": "the land along the side of a river",
+      "a": "bank",
+      "near": [
+       "bed",
+       "mouth"
+      ],
+      "w": "bank"
+     },
+     {
+      "q": "new land of mud and sand, built by a river at the sea",
+      "a": "delta",
+      "near": [
+       "mouth",
+       "bank"
+      ],
+      "w": "delta"
+     },
+     {
+      "q": "water that drops over a step of rock",
+      "a": "waterfall",
+      "near": [
+       "bed",
+       "source"
+      ],
+      "w": "waterfall"
+     },
+     {
+      "q": "a lake made by people behind a dam",
+      "a": "reservoir",
+      "near": [
+       "delta",
+       "mouth"
+      ],
+      "w": "reservoir"
+     },
+     {
+      "q": "all the land whose rain runs to one river",
+      "a": "watershed",
+      "near": [
+       "reservoir",
+       "tributary"
+      ],
+      "w": "watershed"
+     }
+    ],
+    "flip": true
+   },
+   "items": 8
+  },
+  {
+   "id": "follow-the-water",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "spring-to-sea",
+      "steps": [
+       "Water trickles out of a spring on a hill.",
+       "A narrow stream rushes over stones.",
+       "Other streams join in: now it is a river.",
+       "It winds wide and slow over flat land.",
+       "It drops its mud and splits into many arms.",
+       "Fresh water mixes with salt water."
+      ]
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "which-way-and-why",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "water-why",
+    "items": [
+     {
+      "id": "nile",
+      "show": "On most maps north is at the top. The Nile runs from the south to the north, up the page.",
+      "a": "No, the land in the south is higher.",
+      "no": {
+       "Yes, big rivers are strong enough.": "reads-down-the-map",
+       "No, maps show rivers the wrong way.": "reads-down-the-map"
+      }
+     },
+     {
+      "id": "join",
+      "show": "On a map, thin blue lines join into one thick line. The thick line reaches the sea.",
+      "a": "From thin to thick, then the sea",
+      "no": {
+       "From the sea up into the thin lines": "reads-down-the-map",
+       "Toward the bottom of the map page": "reads-down-the-map"
+      }
+     },
+     {
+      "id": "salty-lake",
+      "show": "Rivers run into a lake in a hot, dry land. None runs out.",
+      "a": "It gets salty.",
+      "no": {
+       "It becomes an ocean.": "bigger-is-the-difference",
+       "Its water turns purer.": "salt-comes-from-nowhere"
+      }
+     },
+     {
+      "id": "rain",
+      "show": "Sea water dries up into the air and comes down as rain.",
+      "a": "The salt stays behind in the sea.",
+      "no": {
+       "Clouds wash the salt out again.": "salt-comes-from-nowhere",
+       "The salt burns up in the sun.": "salt-comes-from-nowhere"
+      }
+     },
+     {
+      "id": "dry",
+      "show": "It has not rained for three weeks. The river still runs.",
+      "a": "Out of the ground beside it",
+      "no": {
+       "From the sea, flowing back up": "reads-down-the-map",
+       "Nowhere, as rivers never end": "thinks-water-stands-alone"
+      }
+     },
+     {
+      "id": "one",
+      "show": "You sail from the Atlantic into the Indian Ocean.",
+      "a": "Only a line that people agreed on",
+      "no": {
+       "A strip of land between the two": "thinks-water-stands-alone",
+       "Fresh water between two salty seas": "salt-comes-from-nowhere"
+      }
+     },
+     {
+      "id": "still",
+      "show": "A lake looks quite still. A leaf that floats on it has moved by evening.",
+      "a": "The water of a lake moves.",
+      "no": {
+       "The lake is really a river.": "bigger-is-the-difference",
+       "The leaf swam on its own.": "thinks-water-stands-alone"
+      }
+     },
+     {
+      "id": "paint",
+      "show": "Somebody tips paint into a drain in the street. The drain leads to a stream.",
+      "a": "Everyone farther down the river",
+      "no": {
+       "Nobody, streams clean themselves at once": "thinks-water-stands-alone",
+       "Only people who live up on the hill": "reads-down-the-map"
+      }
+     },
+     {
+      "id": "big",
+      "show": "Lake Superior is wider than many countries. Its water is fresh.",
+      "a": "There is land all the way round it.",
+      "no": {
+       "It is too small to be an ocean.": "bigger-is-the-difference",
+       "Lakes have no fish or waves.": "bigger-is-the-difference"
+      }
+     },
+     {
+      "id": "split",
+      "show": "It rains on a mountain ridge. One drop falls to the left of the top, one to the right.",
+      "a": "Maybe to two different rivers",
+      "no": {
+       "Always to the same nearest river": "thinks-water-stands-alone",
+       "Both stay up on the mountain": "thinks-water-stands-alone"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "paper-mountains",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "add": "draw all the high ridges with a washable marker first",
+      "look": "the color runs down and shows every path",
+      "q": "where would you build a town so that it has water but no flood?"
+     },
+     {
+      "add": "press one deep dent into the middle first",
+      "look": "the dent fills up like a lake, until water finds the lowest place in its edge",
+      "q": "where does the lake run over? how could you move that place?"
+     },
+     {
+      "add": "draw one house on each side of the highest ridge first",
+      "look": "the two houses send their water to different sides",
+      "q": "if the left house spills paint, which house downhill has the trouble?"
+     }
+    ]
+   },
+   "materials": "a sheet of thick paper | a tray with a rim | a spray bottle with plain water | washable markers",
+   "setup": "crumple the paper hard, open it halfway, stand it in the tray like mountains | {add}",
+   "ask": "ask before: where will the rivers run? where will water collect? mark three guesses with your finger | spray like light rain, about twenty puffs | usual result: {look} | ask: did any stream run uphill? | then ask: {q}",
+   "watch": [
+    {
+     "see": "points to high and low when explaining",
+     "means": "uses the right idea: downhill",
+     "next": "turn the tray round: ask if the rivers now run another way"
+    },
+    {
+     "see": "goes by the direction toward you",
+     "means": "a map habit",
+     "next": "ask: which point is lowest? feel it with a finger"
+    },
+    {
+     "see": "paper goes flat and soggy",
+     "means": "too much rain",
+     "next": "let it dry, or start again with thicker paper or foil under it, and fewer puffs"
+    }
+   ],
+   "safety": "plain water only, not a bottle that held a cleaner | marker caps: choking risk for a child under 3 or one who mouths things | wipe up water | washable markers can stain clothes"
+  },
+  {
+   "id": "map-detective",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "find": "a river near your home",
+      "check": "does the ground there really go down that way? think of a hill you walk up"
+     },
+     {
+      "find": "the longest blue line on the map",
+      "check": "how many smaller rivers join it?"
+     },
+     {
+      "find": "a river that runs up the page",
+      "check": "what must the land be like at its start?"
+     }
+    ]
+   },
+   "materials": "an atlas, a wall map or a map on a screen that you open together",
+   "setup": "look for {find} | cover the arrows and heights, if the map shows any",
+   "ask": "ask: which way does it run? show me with your finger | ask: how do you know? | good clues: thin streams join into a thick one; it starts in mountains and ends at a lake or a sea; joining arms point downstream | then ask: {check} | ask: where does the rain from our street end up?",
+   "watch": [
+    {
+     "see": "uses joining streams, mountains or the sea as a clue",
+     "means": "reads the river, not the page",
+     "next": "ask for a river that would fool a friend"
+    },
+    {
+     "see": "says down, toward the bottom of the page",
+     "means": "the commonest mistake on this topic, also among grown-ups",
+     "next": "lay the map flat and turn it upside down"
+    },
+    {
+     "see": "gets lost among the lines",
+     "means": "maps are crowded",
+     "next": "lay a strip of paper along one river and follow only that"
+    }
+   ],
+   "safety": "a map on a screen: a grown-up opens it; do not type your address"
+  }
+ ],
+ "left_out": {
+  "how much of the water is fresh": "covered by water-as-a-resource",
+  "the water cycle as a circle": "covered by water-cycle-basics",
+  "tasting salt water": "no tasting in tests; two drops that dry show the salt as well"
+ },
+ "sources": [
+  "https://www.usgs.gov/special-topics/water-science-school/science/rivers-streams-and-creeks",
+  "https://oceanservice.noaa.gov/facts/howmanyoceans.html",
+  "https://serc.carleton.edu/NAGTWorkshops/intro/misconception_list.html",
+  "https://www.epa.gov/ms-htf/mississippi-atchafalaya-river-basin-marb",
+  "https://www.usgs.gov/special-topics/water-science-school/science/how-much-water-there-earth"
+ ]
+}

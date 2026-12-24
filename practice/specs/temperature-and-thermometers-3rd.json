@@ -1,0 +1,439 @@
+{
+ "topic": "temperature-and-thermometers-3rd",
+ "understand": {
+  "number": "a thermometer tells how hot or cold; read the number below the top of the line and count on by what one mark is worth",
+  "two": "the US uses Fahrenheit for weather, most countries Celsius: water freezes at 32 degrees Fahrenheit, which is 0 degrees Celsius",
+  "below": "below zero the bigger number is the colder one",
+  "mix": "temperatures do not add up: two equal cups of the same water, poured together, stay the same",
+  "touch": "in one room metal feels colder than wood, but a thermometer shows the same for both"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads a thermometer in Fahrenheit, one degree for each mark"
+  },
+  "read-hard": {
+   "claim": "produce",
+   "does": "reads a Celsius thermometer with two degrees for each mark, also below zero"
+  },
+  "scale": {
+   "claim": "recognize",
+   "does": "tells from number and scale together whether water would freeze"
+  },
+  "mix": {
+   "claim": "explain",
+   "does": "predicts what mixing does to the temperature"
+  },
+  "touch": {
+   "claim": "explain",
+   "does": "finds out that the hand and the thermometer can disagree"
+  },
+  "message": {
+   "claim": "transfer",
+   "does": "makes sense of a temperature from a country with the other scale"
+  }
+ },
+ "errors": {
+  "one-mark-off": {
+   "looks": "one mark too high or too low",
+   "suggests": "may have lost count of the marks, or tapped the wrong key",
+   "next": "put a finger on the number below the line and hop up mark by mark"
+  },
+  "counts-each-mark-as-one": {
+   "looks": "counts one degree for each mark, though each is worth two",
+   "suggests": "may not have looked what a mark is worth",
+   "next": "count the spaces from one number to the next: five spaces for ten degrees"
+  },
+  "drops-the-minus": {
+   "looks": "right number, no minus sign",
+   "suggests": "may forget which side of zero it is",
+   "next": "ask: is the top of the line above or below the 0?"
+  },
+  "counts-the-wrong-way": {
+   "looks": "counts up from the number below, though it is under zero",
+   "suggests": "may read below zero as above",
+   "next": "start at 0 and count down"
+  },
+  "forgets-which-scale": {
+   "looks": "takes a number for the other scale: 20 degrees Fahrenheit for a mild day",
+   "suggests": "may look at the number only",
+   "next": "say both together: 32 Fahrenheit, 0 Celsius; which scale is this?"
+  }
+ },
+ "lines": {
+  "ice": "look at the number and at the scale; what is right for water outside?",
+  "ice.below": "it is under 32 degrees Fahrenheit, or under 0 degrees Celsius",
+  "ice.above": "it is over 32 degrees Fahrenheit, or over 0 degrees Celsius"
+ },
+ "tasks": [
+  {
+   "id": "read-fahrenheit",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "thermo",
+   "params": {
+    "scale": "F",
+    "min": 40,
+    "max": 80,
+    "step": 1
+   },
+   "items": 8
+  },
+  {
+   "id": "read-celsius-below-zero",
+   "can": "read-hard",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "thermo",
+   "params": {
+    "scale": "C",
+    "min": -20,
+    "max": 40,
+    "step": 2
+   },
+   "items": 8
+  },
+  {
+   "id": "would-water-freeze",
+   "can": "scale",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "ice",
+    "groups": {
+     "below": "cold enough to freeze water",
+     "above": "too warm to freeze water"
+    },
+    "items": [
+     {
+      "t": "0 degrees Fahrenheit",
+      "g": "below",
+      "e": {
+       "above": "forgets-which-scale"
+      }
+     },
+     {
+      "t": "10 degrees Fahrenheit",
+      "g": "below",
+      "e": {
+       "above": "forgets-which-scale"
+      }
+     },
+     {
+      "t": "20 degrees Fahrenheit",
+      "g": "below",
+      "e": {
+       "above": "forgets-which-scale"
+      }
+     },
+     {
+      "t": "25 degrees Fahrenheit",
+      "g": "below",
+      "e": {
+       "above": "forgets-which-scale"
+      }
+     },
+     {
+      "t": "28 degrees Fahrenheit",
+      "g": "below",
+      "e": {
+       "above": "forgets-which-scale"
+      }
+     },
+     {
+      "t": "30 degrees Fahrenheit",
+      "g": "below",
+      "e": {
+       "above": "forgets-which-scale"
+      }
+     },
+     {
+      "t": "2 degrees Celsius below zero",
+      "g": "below",
+      "e": {
+       "above": "forgets-which-scale"
+      }
+     },
+     {
+      "t": "8 degrees Celsius below zero",
+      "g": "below",
+      "e": {
+       "above": "forgets-which-scale"
+      }
+     },
+     {
+      "t": "15 degrees Celsius below zero",
+      "g": "below",
+      "e": {
+       "above": "forgets-which-scale"
+      }
+     },
+     {
+      "t": "20 degrees Celsius below zero",
+      "g": "below",
+      "e": {
+       "above": "forgets-which-scale"
+      }
+     },
+     {
+      "t": "3 degrees Celsius",
+      "g": "above",
+      "e": {
+       "below": "forgets-which-scale"
+      }
+     },
+     {
+      "t": "5 degrees Celsius",
+      "g": "above",
+      "e": {
+       "below": "forgets-which-scale"
+      }
+     },
+     {
+      "t": "10 degrees Celsius",
+      "g": "above",
+      "e": {
+       "below": "forgets-which-scale"
+      }
+     },
+     {
+      "t": "20 degrees Celsius",
+      "g": "above",
+      "e": {
+       "below": "forgets-which-scale"
+      }
+     },
+     {
+      "t": "30 degrees Celsius",
+      "g": "above",
+      "e": {
+       "below": "forgets-which-scale"
+      }
+     },
+     {
+      "t": "35 degrees Fahrenheit",
+      "g": "above",
+      "e": {
+       "below": "forgets-which-scale"
+      }
+     },
+     {
+      "t": "40 degrees Fahrenheit",
+      "g": "above",
+      "e": {
+       "below": "forgets-which-scale"
+      }
+     },
+     {
+      "t": "45 degrees Fahrenheit",
+      "g": "above",
+      "e": {
+       "below": "forgets-which-scale"
+      }
+     },
+     {
+      "t": "50 degrees Fahrenheit",
+      "g": "above",
+      "e": {
+       "below": "forgets-which-scale"
+      }
+     },
+     {
+      "t": "65 degrees Fahrenheit",
+      "g": "above",
+      "e": {
+       "below": "forgets-which-scale"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "pour-them-together",
+   "can": "mix",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "two cups filled from the same pitcher of cool water",
+      "r": "the number stays about the same; more water, not warmer water"
+     },
+     {
+      "a": "one cup of cool water and one of lukewarm water, the same amount in each",
+      "r": "a number between the two, about in the middle"
+     },
+     {
+      "a": "one cup of cool water and half a cup of lukewarm water",
+      "r": "a number between the two, closer to the cool one"
+     }
+    ]
+   },
+   "materials": "a kitchen, bath or room thermometer that may get wet, no glass one with silver liquid | {a} | a bowl",
+   "setup": "child measures each cup, waits until the number stops moving, writes it down with C or F",
+   "ask": "ask: we pour both into the bowl; what number will we see? why? | pour, stir, measure | answer: {r} | ask: which things do add up when we pour, and which do not?",
+   "watch": [
+    {
+     "see": "says it does not add up, because it is only more of the same",
+     "means": "has seen a hard idea",
+     "next": "ask: what about the milliliters? they do add up"
+    },
+    {
+     "see": "adds the two numbers",
+     "means": "very common; most amounts we pour do add up",
+     "next": "ask: would two cups of bath water make boiling water?"
+    },
+    {
+     "see": "result is a little cooler than expected",
+     "means": "the bowl and the air take some warmth",
+     "next": "ask: where did the warmth go?"
+    },
+    {
+     "see": "reads too soon",
+     "means": "the thermometer needs time",
+     "next": "wait until the number stays"
+    }
+   ],
+   "safety": "stay beside child | plastic, not glass | lukewarm or cool water, never hot | wipe wet floors | empty everything at once after | you fill the lukewarm cup and test it: no warmer than a bath | a kitchen thermometer can have a sharp point: you hold it, child reads"
+  },
+  {
+   "id": "cold-metal-warm-wood",
+   "can": "touch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a metal pot lid",
+      "b": "a wooden cutting board"
+     },
+     {
+      "a": "a metal tray",
+      "b": "a thick book"
+     },
+     {
+      "a": "a tile floor",
+      "b": "a rug in the same room"
+     }
+    ]
+   },
+   "materials": "{a} and {b}, both in this room since yesterday, out of the sun and away from heaters | a room thermometer | a cloth",
+   "setup": "child touches both with a flat hand",
+   "ask": "ask: which one is colder? what will the thermometer say about each? | lay the thermometer on {a} under the cloth for ten minutes, read it; then the same on {b} | usual result: nearly the same number | ask: how can both be true? | answer: both are as warm as the room; metal and tile take warmth away from your hand faster, and that is what the hand feels",
+   "watch": [
+    {
+     "see": "is surprised and wants to do it again",
+     "means": "good: so are most grown-ups",
+     "next": "change the order and see"
+    },
+    {
+     "see": "says the thermometer is wrong",
+     "means": "a fair doubt",
+     "next": "hold its tip between two fingers for a minute: does it still go up?"
+    },
+    {
+     "see": "says the metal is cold because it is metal",
+     "means": "mixes how it feels with how cold it is",
+     "next": "ask: who made it cold? was it in the refrigerator?"
+    },
+    {
+     "see": "numbers differ by a degree or two",
+     "means": "floor, wall or a sunny spot",
+     "next": "lay both things on the same table and try again"
+    }
+   ],
+   "safety": "no glass thermometer with silver liquid; if one breaks, everyone and all pets leave the room at once, nobody walks through the drops, no child helps, no vacuum, no broom, call Poison Help 1-800-222-1222 | dull edges only | nothing from the stove"
+  },
+  {
+   "id": "degrees-in-a-letter",
+   "can": "message",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "a friend in Canada writes: it is 25 degrees today",
+      "s": "Celsius",
+      "r": "a warm day, about 77 degrees Fahrenheit",
+      "o": "in Fahrenheit 25 would be cold enough for ice"
+     },
+     {
+      "m": "a friend in Texas writes: it is 60 degrees today",
+      "s": "Fahrenheit",
+      "r": "mild, about 16 degrees Celsius",
+      "o": "60 degrees Celsius is hotter than any weather ever measured"
+     },
+     {
+      "m": "a friend in France writes: it is 5 degrees today",
+      "s": "Celsius",
+      "r": "cold, about 41 degrees Fahrenheit, but water does not freeze",
+      "o": "in Fahrenheit 5 would be far below freezing"
+     },
+     {
+      "m": "a friend in Chicago writes: it is 20 degrees today",
+      "s": "Fahrenheit",
+      "r": "below freezing, about 7 degrees below zero Celsius",
+      "o": "20 degrees Celsius is as warm as a room"
+     }
+    ]
+   },
+   "materials": "paper and pencil | the two scales side by side, if you have a thermometer with both",
+   "setup": "say: {m} | the friend and the letter are made up",
+   "ask": "ask: what will the friend wear? how do you know? what is missing in the letter? | then write an answer that nobody can take the wrong way | answer: the scale is missing; there it is most likely {s}: {r}; {o}",
+   "watch": [
+    {
+     "see": "asks: Fahrenheit or Celsius?",
+     "means": "sees that the number needs its scale",
+     "next": "ask: which numbers would be clear without it? very few"
+    },
+    {
+     "see": "dresses the friend by the number alone",
+     "means": "uses the scale known from home",
+     "next": "ask: where does the friend live? what do people use there?"
+    },
+    {
+     "see": "knows that both freeze at different numbers",
+     "means": "has two fixed points: 32 and 0",
+     "next": "ask: and a warm room? about 68 and 20"
+    },
+    {
+     "see": "tries to work out the exact number",
+     "means": "not needed here",
+     "next": "ask: is it above or below freezing? is it like a room, warmer or colder?"
+    }
+   ],
+   "safety": "made-up friends only; no real letters to strangers"
+  }
+ ],
+ "left_out": {
+  "thermometer in sun and shade, fan": "measuring-weather",
+  "exact change from one scale to the other": "later grades"
+ },
+ "sources": [
+  "https://www.nist.gov/pml/weights-and-measures/si-units-temperature",
+  "https://www.epa.gov/node/107357",
+  "https://wmo.int/media/news/wmo-verifies-3rd-and-4th-hottest-temperature-recorded-earth (summary only)",
+  "https://www.open.edu/openlearn/mod/oucontent/view.php?id=83403&section=1.1"
+ ]
+}

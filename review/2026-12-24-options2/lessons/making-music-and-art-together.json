@@ -1,0 +1,17 @@
+{
+ "id": "making-music-and-art-together",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Only listen to music with your eyes closed\", \"Paint or draw while listening to music and letting the sounds guide you\", \"Turn the music off before you start painting\", \"Only play music after art is finished\"]",
+   "new": "  options: [\"Only listen to music with your eyes closed\", \"Paint or draw while music plays and let it guide you\", \"Turn the music off before you start painting\", \"Only play music after art is finished\"]",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"It must have bright colors\", \"The two parts may look different, or much the same\", \"It must have big swirls\", \"You have to stop drawing\"]",
+   "new": "  options: [\"It must have bright colors for both kinds of music\", \"The two parts may look different, or much the same\", \"It must have big swirls\", \"You have to stop drawing\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

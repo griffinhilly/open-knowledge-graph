@@ -1,0 +1,528 @@
+{
+ "topic": "touch-typing-fundamentals",
+ "understand": {
+  "what": "typing without looking at the keys, each letter always with the same finger",
+  "home": "the fingers rest on A S D F and J K L ;, the bumps on F and J show the place",
+  "right-first": "right and slow first, quick later",
+  "short": "short practice on many days",
+  "choice": "ten fingers are one good way; people with fewer fingers in use can be quick too; looking at the screen helps to notice mistakes"
+ },
+ "can": {
+  "finger": {
+   "claim": "recognize",
+   "does": "links a letter to its finger"
+  },
+  "coach": {
+   "claim": "transfer",
+   "does": "gives fitting advice to a learner"
+  },
+  "bumps": {
+   "claim": "produce",
+   "does": "finds the place of the hands with closed eyes"
+  },
+  "five": {
+   "claim": "produce",
+   "does": "practices rightly and slowly for five minutes"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "weighs ten fingers against an own way"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "next-door-finger": {
+   "looks": "gives the letter to the finger beside",
+   "suggests": "fingers reach up and down in slanting columns",
+   "next": "put the hands on the bumps and reach slowly"
+  },
+  "speed-first": {
+   "looks": "wants speed before it is right",
+   "suggests": "quick feels like good",
+   "next": "count the time with the mending"
+  },
+  "other-way-round": {
+   "looks": "turns left and right round",
+   "suggests": "needs a look at the keyboard",
+   "next": "find H and J: which lies to the right?"
+  },
+  "another-cause": {
+   "looks": "names a cause that does not fit",
+   "suggests": "may be a guess",
+   "next": "make the same mistake on purpose and compare"
+  },
+  "more-at-once": {
+   "looks": "wants one long session",
+   "suggests": "one long day feels like a lot of work",
+   "next": "try both for a week each"
+  },
+  "reads-instead-of-doing": {
+   "looks": "wants to learn it by looking",
+   "suggests": "knowing and doing feel alike",
+   "next": "cover the keys and type the own name"
+  },
+  "pushes-on": {
+   "looks": "goes on in spite of pain",
+   "suggests": "may take pain for exercise",
+   "next": "say: pain is a stop sign here"
+  },
+  "ten-or-nothing": {
+   "looks": "thinks only ten fingers count",
+   "suggests": "many courses say so",
+   "next": "ask: is it right, quick enough, and free of pain?"
+  },
+  "keeps-the-eyes-down": {
+   "looks": "helps the eyes, not the fingers",
+   "suggests": "may not trust the fingers yet",
+   "next": "cover the hands for one line"
+  }
+ },
+ "lines": {
+  "finger": "which finger types this letter in the ten-finger system, on a US keyboard?",
+  "finger.index": "the pointing fingers take six keys each, the two middle columns with them",
+  "finger.middle": "the middle fingers take the columns of D and K",
+  "finger.ring": "the ring fingers take the columns of S and L",
+  "finger.little": "little fingers take the outer columns: Q, A, Z on the left, P on the right",
+  "coach.faster": "what would you tell him?",
+  "coach.faster.why": "mending takes longer than typing slowly; speed can grow later",
+  "coach.shifted": "what happened?",
+  "coach.shifted.why": "every letter is the right-hand neighbor; feel for the bumps on F and J again",
+  "coach.sunday": "what would work better?",
+  "coach.sunday.why": "in a study of postal workers, one hour a day taught more per hour than two long sessions a day",
+  "coach.ache": "what should he do first?",
+  "coach.ache.why": "pain is a sign to stop; if it comes back, he should ask a doctor or a nurse",
+  "coach.six": "must she begin again with ten?",
+  "coach.six.why": "in one study many self-taught typists were as quick as trained ones; steady fingers mattered more than their number",
+  "coach.glass": "why?",
+  "coach.glass.why": "without bumps and edges the fingers do not know where they are, so the eyes must help",
+  "coach.poster": "what does she need?",
+  "coach.poster.why": "the head knows it, the fingers do not yet; they learn by doing it",
+  "coach.peek": "what could he try?",
+  "coach.peek.why": "he needs to find out that his fingers know the way already"
+ },
+ "tasks": [
+  {
+   "id": "which-finger",
+   "can": "finger",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "finger",
+    "groups": {
+     "index": "pointing finger",
+     "middle": "middle finger",
+     "ring": "ring finger",
+     "little": "little finger"
+    },
+    "items": [
+     {
+      "t": "the letter F",
+      "g": "index",
+      "e": {
+       "middle": "next-door-finger"
+      }
+     },
+     {
+      "t": "the letter J",
+      "g": "index",
+      "e": {
+       "middle": "next-door-finger"
+      }
+     },
+     {
+      "t": "the letter T",
+      "g": "index",
+      "e": {
+       "middle": "next-door-finger"
+      }
+     },
+     {
+      "t": "the letter Y",
+      "g": "index",
+      "e": {
+       "middle": "next-door-finger"
+      }
+     },
+     {
+      "t": "the letter B",
+      "g": "index",
+      "e": {
+       "middle": "next-door-finger"
+      }
+     },
+     {
+      "t": "the letter H",
+      "g": "index",
+      "e": {
+       "middle": "next-door-finger"
+      }
+     },
+     {
+      "t": "the letter D",
+      "g": "middle",
+      "e": {
+       "index": "next-door-finger",
+       "ring": "next-door-finger"
+      }
+     },
+     {
+      "t": "the letter K",
+      "g": "middle",
+      "e": {
+       "index": "next-door-finger",
+       "ring": "next-door-finger"
+      }
+     },
+     {
+      "t": "the letter E",
+      "g": "middle",
+      "e": {
+       "index": "next-door-finger",
+       "ring": "next-door-finger"
+      }
+     },
+     {
+      "t": "the letter I",
+      "g": "middle",
+      "e": {
+       "index": "next-door-finger",
+       "ring": "next-door-finger"
+      }
+     },
+     {
+      "t": "the letter C",
+      "g": "middle",
+      "e": {
+       "index": "next-door-finger",
+       "ring": "next-door-finger"
+      }
+     },
+     {
+      "t": "the letter S",
+      "g": "ring",
+      "e": {
+       "middle": "next-door-finger",
+       "little": "next-door-finger"
+      }
+     },
+     {
+      "t": "the letter L",
+      "g": "ring",
+      "e": {
+       "middle": "next-door-finger",
+       "little": "next-door-finger"
+      }
+     },
+     {
+      "t": "the letter W",
+      "g": "ring",
+      "e": {
+       "middle": "next-door-finger",
+       "little": "next-door-finger"
+      }
+     },
+     {
+      "t": "the letter O",
+      "g": "ring",
+      "e": {
+       "middle": "next-door-finger",
+       "little": "next-door-finger"
+      }
+     },
+     {
+      "t": "the letter X",
+      "g": "ring",
+      "e": {
+       "middle": "next-door-finger",
+       "little": "next-door-finger"
+      }
+     },
+     {
+      "t": "the letter A",
+      "g": "little",
+      "e": {
+       "ring": "next-door-finger"
+      }
+     },
+     {
+      "t": "the letter Q",
+      "g": "little",
+      "e": {
+       "ring": "next-door-finger"
+      }
+     },
+     {
+      "t": "the letter Z",
+      "g": "little",
+      "e": {
+       "ring": "next-door-finger"
+      }
+     },
+     {
+      "t": "the letter P",
+      "g": "little",
+      "e": {
+       "ring": "next-door-finger"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "be-the-coach",
+   "can": "coach",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "coach",
+    "items": [
+     {
+      "id": "faster",
+      "show": "Ben has learned a new row. He makes two mistakes in every word, so he tries to go faster.",
+      "a": "go slower until it is right",
+      "no": {
+       "go on, speed will clear the mistakes": "speed-first",
+       "skip this row and learn the next": "speed-first"
+      }
+     },
+     {
+      "id": "shifted",
+      "show": "Lea types without looking. She wanted hello, and got jr;;p.",
+      "a": "her hands lie one key too far right",
+      "no": {
+       "her hands lie one key too far left": "other-way-round",
+       "she pressed Shift with every letter": "another-cause"
+      }
+     },
+     {
+      "id": "sunday",
+      "show": "Kim practices two hours twice on Sunday and never on other days.",
+      "a": "a shorter time on more days",
+      "no": {
+       "four hours in one go on Sunday": "more-at-once",
+       "no practice, only reading about it": "reads-instead-of-doing"
+      }
+     },
+     {
+      "id": "ache",
+      "show": "After twenty minutes Omar has pain in his wrist.",
+      "a": "stop and rest the hands",
+      "no": {
+       "finish the lesson, then rest": "pushes-on",
+       "press the keys harder to get used to it": "pushes-on"
+      }
+     },
+     {
+      "id": "six",
+      "show": "Ida taught herself. She uses six fingers, always the same one for each letter, looks at the screen and is quick.",
+      "a": "no, her way works well",
+      "no": {
+       "yes, fewer than ten is always slow": "ten-or-nothing",
+       "yes, it damages the keyboard": "another-cause"
+      }
+     },
+     {
+      "id": "glass",
+      "show": "Tom learned to type on a keyboard. On a tablet he types without looking and misses many keys.",
+      "a": "the glass has no bumps to feel",
+      "no": {
+       "the letters lie in another order there": "another-cause",
+       "a tablet is slower than his fingers": "another-cause"
+      }
+     },
+     {
+      "id": "poster",
+      "show": "Nora knows by heart where every letter is. She has never practiced, and types slowly.",
+      "a": "practice with her fingers",
+      "no": {
+       "a better poster of the keyboard": "reads-instead-of-doing",
+       "a list of the letters to learn again": "reads-instead-of-doing"
+      }
+     },
+     {
+      "id": "peek",
+      "show": "Max knows the keys but looks down at every letter. He types correctly.",
+      "a": "cover his hands and go slower",
+      "no": {
+       "write the letters bigger on the keys": "keeps-the-eyes-down",
+       "type too fast to have time to look": "speed-first"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-bumps",
+   "can": "bumps",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "type": "dad, fall, ask, glad",
+      "help": "all of these lie on the middle row; G is one step to the inside"
+     },
+     {
+      "type": "the, their, tried, fire",
+      "help": "T, E, I and R lie one row up, H one step to the inside; then back to the bumps"
+     },
+     {
+      "type": "mad, cab, van, mask",
+      "help": "down one row for M, C, B, V and N; then back to the bumps"
+     }
+    ]
+   },
+   "materials": "a real keyboard with bumps on F and J | a light cloth or a sheet of paper over the hands | a practice page",
+   "setup": "sit straight, elbows close to the body, wrists straight, not resting on a hard edge",
+   "ask": "eyes closed: put the hands in your lap, then find F and J by the bumps | do this five times | then hands covered, eyes on the screen, type slowly: {type} | help: {help} | after each word: back to the bumps | ask: how did you notice a mistake without looking down?",
+   "watch": [
+    {
+     "see": "finds the bumps and starts again after a mistake",
+     "means": "may trust the fingers",
+     "next": "cover the hands for a whole sentence"
+    },
+    {
+     "see": "looks under the cloth",
+     "means": "the eyes want to help",
+     "next": "go slower; one word at a time"
+    },
+    {
+     "see": "all letters are wrong by one key",
+     "means": "the hands lie one key to the side",
+     "next": "lift them, feel for the bumps, begin again"
+    },
+    {
+     "see": "a finger does not reach, or a hand is small, stiff or missing",
+     "means": "hands differ",
+     "next": "find a finger that does reach, and always use the same one; there are one-hand ways too"
+    }
+   ],
+   "safety": "loose hand, straight wrist, elbow close to the body | stop and rest if a hand, wrist or arm hurts | no contest"
+  },
+  {
+   "id": "five-minutes-a-day",
+   "can": "five",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "week": "the middle row and E and I: side, like, field, slide",
+      "goal": "nine words out of ten right, however slowly"
+     },
+     {
+      "week": "T, H, R and U added: their, truth, first, thirst",
+      "goal": "nine words out of ten right, however slowly"
+     },
+     {
+      "week": "own words: a street and a town that you make up, an animal, a food you like",
+      "goal": "eyes on the screen from the first letter to the last"
+     }
+    ]
+   },
+   "materials": "a real keyboard | a practice page or a free typing course that needs no account | a clock",
+   "setup": "set the clock to five minutes | letters for today: {week}",
+   "ask": "learner types them again and again with small breaks, looking at the screen | goal: {goal} | then count: how many words, how many right? write both down | the same tomorrow | after a week compare with the first day | ask: what got better first, the number of words or the right ones?",
+   "watch": [
+    {
+     "see": "goes slower to be right",
+     "means": "may understand the order: right, then quick",
+     "next": "raise the speed a little, not the time"
+    },
+    {
+     "see": "races",
+     "means": "the clock invites it",
+     "next": "cover the clock; count only the right words"
+    },
+    {
+     "see": "is slower than with the old way",
+     "means": "happens to nearly everyone in the first weeks",
+     "next": "keep the old way for real work until the new one is good enough"
+    },
+    {
+     "see": "loses interest",
+     "means": "drills are dull",
+     "next": "type the words of a song or a recipe"
+    }
+   ],
+   "safety": "loose hand, straight wrist, elbow close to the body | stop and rest if a hand, wrist or arm hurts | no real address, name or password in the practice text"
+  },
+  {
+   "id": "ten-fingers-or-my-way",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "you can only type fast with ten fingers",
+      "view": "not so: in one study many self-taught people were as quick as trained ones"
+     },
+     {
+      "claim": "it does not matter at all how you type",
+      "view": "not quite: a fixed finger for each letter and calm hands went with speed, and looking at the screen shows mistakes at once"
+     },
+     {
+      "claim": "I am too old to learn it",
+      "view": "hands learn at any age, some more slowly; the question is whether you type enough to want it"
+     }
+    ]
+   },
+   "materials": "a computer with a keyboard | a short printed text",
+   "setup": "say: somebody says: \"{claim}.\"",
+   "ask": "learner copies three lines in the own way; you count silently how often the eyes go down | then ask: what did you see on the screen while you looked at the keys? | ask: is the claim right? what speaks for it, what against? | one view: {view} | ask: what would be worth it for you?",
+   "watch": [
+    {
+     "see": "weighs what it costs and what it brings",
+     "means": "may judge by own need",
+     "next": "ask: for whom would you advise something else?"
+    },
+    {
+     "see": "believes that the number of fingers decides it",
+     "means": "many courses say so",
+     "next": "watch a quick person in the family: how many fingers?"
+    },
+    {
+     "see": "says: speaking to the computer is quicker",
+     "means": "true for many",
+     "next": "ask: and in a library, or for a password?"
+    }
+   ],
+   "safety": "watch only a person who agrees to it"
+  }
+ ],
+ "left_out": {
+  "signs and Shift": "using-a-keyboard",
+  "words per minute to reach": "no norm; it depends on use",
+  "ten fingers prevent pain": "not shown"
+ },
+ "sources": [
+  "https://userinterfaces.aalto.fi/how-we-type",
+  "https://swov.nl/en/publicatie/influence-length-and-frequency-training-session-rate-learning-type (summary only)",
+  "https://osha.gov/etools/computer-workstations/components/keyboards"
+ ]
+}

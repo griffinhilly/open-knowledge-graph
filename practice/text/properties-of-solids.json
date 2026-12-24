@@ -1,0 +1,173 @@
+{
+ "title": "What solids are like",
+ "intro": "Your child is learning that a solid keeps a shape of its own, and how to describe it by how hard it is, how it bends, how it feels and what light does.",
+ "errors": {
+  "property-mixed-up": {
+   "means": "The words for properties may be new.",
+   "next": "Do the test together: press, bend, stroke, look through."
+  },
+  "hard-means-unbreakable": {
+   "means": "One word may be doing two jobs: hard, and hard to break.",
+   "next": "Ask, \"Which breaks when it falls, a glass or a rubber ball?\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Ask, \"What made you choose that one?\""
+  },
+  "solid-means-hard": {
+   "means": "Stone and metal are the usual examples of solids.",
+   "next": "Ask, \"Does it run flat like water?\""
+  },
+  "scratch-the-wrong-way": {
+   "means": "Your child may be mixing up who does what.",
+   "next": "Rub a fingernail on a candle stub and ask, \"Which one has the mark?\""
+  },
+  "other-guess": {
+   "means": "This may be a guess, or a word may be new.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "big-means-heavy": {
+   "means": "Your child may be going by size, which often works.",
+   "next": "Lift a big sponge and a small stone."
+  },
+  "shape-does-not-count": {
+   "means": "The stuff is what one is asked about most, so shape may be forgotten.",
+   "next": "Fold a sheet of paper like a fan and lay a coin on it."
+  }
+ },
+ "tasks": {
+  "which-property": {
+   "title": "Which property?",
+   "about": "This checks whether your child can name the property that a sentence tells about."
+  },
+  "solid-thinking": {
+   "title": "Solid thinking",
+   "about": "This checks whether your child can use properties to explain and to choose."
+  },
+  "scratch-ladder": {
+   "title": "The scratch ladder",
+   "materials": "{three}, your fingernail, paper and pencil.",
+   "setup": "Use only old things that may get scratches. Lay them on newspaper.",
+   "say": "Ask, \"Which is hardest? Which is softest? Put them in a row.\" Rule: \"Rub one on the other with a corner. The one with the mark is softer.\" Wipe with a wet finger and ask, \"Is it a scratch, or only dust from the other one?\" Your child finds the order. Usual result: {r}. Ask, \"Where does your fingernail belong? Is the hardest one also the hardest to break? How could we know?\"",
+   "watch": [
+    {
+     "see": "Wipes the line away to check.",
+     "means": "Your child knows a mark can be dust from the softer one.",
+     "next": "Ask, \"Which one lost the bits?\""
+    },
+    {
+     "see": "Says the one that makes the mark is softer.",
+     "means": "The two are swapped.",
+     "next": "Do nail and wax once more and ask, \"Which one has the line?\""
+    },
+    {
+     "see": "Presses harder to win.",
+     "means": "Your child wants a clear result.",
+     "next": "Ask, \"Is it fair to press more on one?\""
+    },
+    {
+     "see": "Finds two scratch each other.",
+     "means": "They are about equally hard.",
+     "next": "Write them side by side."
+    }
+   ],
+   "safety": "No glass, no knife, no nail for this. No wall, floor or furniture, and nothing with old paint. Rub away from the other hand. Coin, pebble, wax and soap bits: choking risk for a child under 3 or one who mouths things. A coin swallowed, or maybe swallowed: call a doctor at once, also when your child seems fine. If it could have been a button battery: emergency room at once. Trouble breathing, cannot cough or talk: 911 at once. Sweep up and wash hands after."
+  },
+  "stiff-by-folding": {
+   "title": "Stiff by folding",
+   "materials": "Three sheets of the same paper, two cups or stacks of books a hand length apart, coins or dry beans in a small light cup, and tape.",
+   "setup": "Lay a flat sheet across as a bridge. It sags under a coin or two.",
+   "say": "\"Same paper, no more of it. Make it carry more.\" Let your child invent first. One way: the paper {f}. Ask, \"How many coins?\" Load them one at a time in the middle. Ask, \"Did the paper get harder? What changed?\" Only the shape changed: {why}. Ask, \"Where at home do you see folds, tubes or edges that make something stiff?\"",
+   "watch": [
+    {
+     "see": "Says the shape did it, not the stuff.",
+     "means": "Your child sees that both count.",
+     "next": "Look at the torn edge of a cardboard box and ask, \"What is inside?\""
+    },
+    {
+     "see": "Tries a shape that is not named here.",
+     "means": "That is the best thing that can happen.",
+     "next": "Compare it with one on the card, with the same load and gap."
+    },
+    {
+     "see": "Makes the folds run the wrong way.",
+     "means": "This is a very usual try, and a good test.",
+     "next": "Turn it a quarter and ask, \"What is the difference?\""
+    },
+    {
+     "see": "Sees the bridge fall when one coin is laid at the side.",
+     "means": "It tips, it does not break.",
+     "next": "Lay the coins in the middle, or in a small cup."
+    }
+   ],
+   "safety": "Coins and beans: choking risk for a child under 3 or one who mouths things. A coin swallowed, or maybe swallowed: call a doctor at once, also when your child seems fine. If it could have been a button battery: emergency room at once. Trouble breathing, cannot cough or talk: 911 at once. No bean in nose or ear: a bean there swells, do not poke, get medical help at once. Use paper only, with no plates or glasses as a load."
+  },
+  "job-interview": {
+   "title": "The job interview",
+   "materials": "Six solid things from home, such as cloth, wood, a metal spoon, foil, a sponge, a plastic bag, cardboard or paper.",
+   "setup": "You are the boss with a job: {job}.",
+   "say": "Each thing applies, and your child speaks for it: \"I am a ..., I am ..., so I can ...\" Ask back, \"What are you bad at?\" Your child decides and gives the reason. What the job needs: {need}. {bad}. Ask, \"Could two of them do it better together?\"",
+   "watch": [
+    {
+     "see": "Names a property and what it does for the job.",
+     "means": "Your child has the idea of choosing a material.",
+     "next": "Ask, \"Who would be the worst one? Why?\""
+    },
+    {
+     "see": "Says, \"Because it is good.\"",
+     "means": "Your child sees it, and has no word yet.",
+     "next": "Ask, \"What would you see if you pressed, bent or wetted it?\""
+    },
+    {
+     "see": "Chooses something odd and gives a reason.",
+     "means": "A reason counts more than the choice.",
+     "next": "Test it on a small scale."
+    },
+    {
+     "see": "Speaks for all six at length.",
+     "means": "This is good practice in finding words.",
+     "next": "Ask for only one property each."
+    }
+   ],
+   "safety": "Talk and try with dry, cool things only: nothing hot, no real soup. A plastic bag is never put over a head, and you hold it and put it away. Egg: only pretend, or a cooked one.",
+   "values": {
+    "a towel would sag": "A towel would sag",
+    "a paper napkin soaks through": "A paper napkin soaks through",
+    "thin plastic can soften": "Thin plastic can soften",
+    "pebbles would crack it": "Pebbles would crack it"
+   }
+  }
+ },
+ "lines": {
+  "property": "What does it tell you about? Tap one. Then tap the check mark.",
+  "property.h": "Scratches and dents show how hard a thing is.",
+  "property.b": "Bending, springing back or snapping shows how flexible or brittle it is.",
+  "property.t": "You find this out with your fingertips. It is called texture.",
+  "property.l": "You find this out with your eyes and a lamp.",
+  "property.r6": "A thing that snaps instead of bending is called brittle.",
+  "solid.band": "What is it? Tap one. Then tap the check mark.",
+  "solid.band.why": "It does not run flat. It goes back to a shape of its own.",
+  "solid.scratch": "Which one is harder? Tap one. Then tap the check mark.",
+  "solid.scratch.why": "The harder one leaves the mark on the softer one.",
+  "solid.glass": "What does this show? Tap one. Then tap the check mark.",
+  "solid.glass.why": "Hard is about scratches. Brittle is about snapping and breaking.",
+  "solid.pan": "Why the handle? Tap one. Then tap the check mark.",
+  "solid.pan.why": "Metal passes warmth on quickly, wood and most plastics slowly. Still, only a grown-up handles a hot pan.",
+  "solid.clip": "What is it now? Tap one. Then tap the check mark.",
+  "solid.clip.why": "It has a new shape, and it keeps that one.",
+  "solid.sponge": "What does this show? Tap one. Then tap the check mark.",
+  "solid.sponge.why": "The sponge is full of holes with air in them.",
+  "solid.fold": "What has changed? Tap one. Then tap the check mark.",
+  "solid.fold.why": "Folds make it stiff. Cardboard has such waves inside.",
+  "solid.tire": "Which stuff fits? Tap one. Then tap the check mark.",
+  "solid.tire.why": "Rubber does just that.",
+  "solid.ruler": "Which ruler lasts longest? Tap one. Then tap the check mark.",
+  "solid.ruler.why": "The blade scratches wood and plastic far more easily than steel.",
+  "solid.cotton": "What do you tell him? Tap one. Then tap the check mark.",
+  "solid.cotton.why": "Soft is one property a solid can have.",
+  "solid.chalk": "Why? Tap one. Then tap the check mark.",
+  "solid.chalk.why": "The softer one loses bits to the harder one.",
+  "solid.window": "What should the material be? Tap one. Then tap the check mark.",
+  "solid.window.why": "One job needs two properties at once. Some clear plastics have both."
+ }
+}

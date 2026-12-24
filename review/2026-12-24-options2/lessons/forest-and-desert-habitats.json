@@ -1,0 +1,11 @@
+{
+ "id": "forest-and-desert-habitats",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"They are afraid of the sun\", \"It is cooler, so they lose less water\", \"They cannot see in the daytime\", \"It rains there every night\"]",
+   "new": "  options: [\"They are afraid of the sun\", \"It is cooler, so they lose less water\", \"They cannot see anything in the daytime\", \"It rains there every night\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

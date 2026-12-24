@@ -1,0 +1,513 @@
+{
+ "topic": "genre-exploration-jazz-blues-world",
+ "understand": {
+  "blues": "the blues was made by African Americans in the Deep South; by the 1890s it was a music of its own; people sang about real life in a time of hard work for others, unfair laws and violence, and also about love, travel and jokes",
+  "jazz": "jazz grew around 1900 in New Orleans, mostly among African American musicians, with parts from many people of the city",
+  "improv": "to improvise is to make up music while you play, on a plan that all know, and listening to each other",
+  "verse": "a usual blues verse has three lines: a line, the same line again, then an answer that rhymes",
+  "world": "world music is a label from outside for very different kinds of music; better say whose music it is and what it is called",
+  "credit": "say who made it, where and when"
+ },
+ "can": {
+  "facts": {
+   "claim": "recognize",
+   "does": "knows who made blues and jazz and what world music means as a label"
+  },
+  "line": {
+   "claim": "recognize",
+   "does": "picks the third line of a blues verse"
+  },
+  "improv": {
+   "claim": "produce",
+   "does": "makes up a tune inside a rule"
+  },
+  "listen": {
+   "claim": "transfer",
+   "does": "listens to a recording and finds out who made it"
+  },
+  "label": {
+   "claim": "explain",
+   "does": "writes better labels than world music"
+  }
+ },
+ "errors": {
+  "blues-is-only-sad": {
+   "looks": "says blues is always sad",
+   "suggests": "to have the blues means to be sad, so it seems clear",
+   "next": "listen to a funny or a proud blues; a grown-up picks it"
+  },
+  "improvising-is-random": {
+   "looks": "thinks that anything goes",
+   "suggests": "from outside it looks like no plan",
+   "next": "try the card with three notes: what did you listen for?"
+  },
+  "improvising-is-reading": {
+   "looks": "thinks that each note is written down",
+   "suggests": "much music is, so it is a fair guess",
+   "next": "compare: telling a story you know by heart, and making one up on a plan"
+  },
+  "one-label-one-sound": {
+   "looks": "thinks one name means one kind of music",
+   "suggests": "a shared shelf looks like a family",
+   "next": "listen to two pieces from that shelf, one after the other"
+  },
+  "strange-is-in-the-music": {
+   "looks": "thinks that one listener is right",
+   "suggests": "what we grew up with feels like the usual way",
+   "next": "ask: how might your favorite song sound to Aiko’s grandmother?"
+  },
+  "only-repeats": {
+   "looks": "says the same line a third time",
+   "suggests": "may have caught the repeat, not yet the answer",
+   "next": "read all three aloud: what does the singer still have to tell?"
+  },
+  "no-answer-and-no-rhyme": {
+   "looks": "picks a line that is about it but does not rhyme",
+   "suggests": "it fits the story, so it is tempting",
+   "next": "say only the last word of each line"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "may be new, or a guess",
+   "next": "look at the time and the place in the text, then read about it together"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-made-it-and-why",
+   "can": "facts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "fact",
+    "items": [
+     {
+      "id": "who",
+      "show": "After slavery had ended, many Black families in the Mississippi Delta still worked on cotton land they did not own. They were often cheated, and laws took away their rights.",
+      "a": "the blues",
+      "no": {
+       "opera": "does-not-know-it-yet",
+       "the waltz": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "mood",
+      "show": "One blues song is about lost love, one makes fun of a boss, one is about a train trip.",
+      "a": "It can be about anything.",
+      "no": {
+       "Only the first one is a real blues.": "blues-is-only-sad",
+       "Blues songs are always sad.": "blues-is-only-sad"
+      }
+     },
+     {
+      "id": "improv",
+      "show": "A trumpet player makes up a new tune on the spot. It fits the chords that the piano goes on playing.",
+      "a": "She knows the chords well.",
+      "no": {
+       "Any note will do, there is no plan.": "improvising-is-random",
+       "She reads each note from a page.": "improvising-is-reading"
+      }
+     },
+     {
+      "id": "orleans",
+      "show": "Around 1900 bands in New Orleans played at parades, dances and funerals. Many of the players were Black or Creole; laws had begun to keep people apart by color.",
+      "a": "jazz",
+      "no": {
+       "reggae": "does-not-know-it-yet",
+       "polka": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "crazy",
+      "show": "In 1920 Mamie Smith, a Black singer, recorded “Crazy Blues.” About a million copies were sold.",
+      "a": "It showed how many people wanted such records.",
+      "no": {
+       "It was the first blues that anybody ever sang.": "does-not-know-it-yet",
+       "It was the first music ever put on a record.": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "shelf",
+      "show": "In one shop a drum group from Ghana, a singer from Portugal and a flute player from Japan stand on one shelf: World Music.",
+      "a": "Somebody in the shop put them together.",
+      "no": {
+       "They sound almost the same.": "one-label-one-sound",
+       "They come from one tradition.": "one-label-one-sound"
+      }
+     },
+     {
+      "id": "name",
+      "show": "Until 2020 a big music prize was called Best World Music Album. Then it became Best Global Music Album.",
+      "a": "The old name put most of the world in a box.",
+      "no": {
+       "There was no more music from other places.": "one-label-one-sound",
+       "The prize was now for jazz alone.": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "swing",
+      "show": "A drummer does not play the notes in pairs of equal length. Each pair goes long, short, long, short.",
+      "a": "swing",
+      "no": {
+       "a mistake": "improvising-is-random",
+       "a round": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "home",
+      "show": "For Aiko the koto is the sound of her grandmother’s living room. For Tim it is new and strange.",
+      "a": "Both; what is new to one is home to another.",
+      "no": {
+       "Tim; it is strange music.": "strange-is-in-the-music",
+       "Neither; you must be an expert.": "strange-is-in-the-music"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-third-line",
+   "can": "line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "ask": "third",
+    "items": [
+     {
+      "id": "v1",
+      "show": "The bus went right past me and splashed me to the knee. / The bus went right past me and splashed me to the knee.",
+      "a": "Now there is more of that puddle on me.",
+      "no": {
+       "The bus went right past me and splashed me to the knee.": "only-repeats",
+       "The driver of that bus had a yellow hat.": "no-answer-and-no-rhyme"
+      }
+     },
+     {
+      "id": "v2",
+      "show": "I lost my left mitten on the first cold day. / I lost my left mitten on the first cold day.",
+      "a": "I looked and I looked, but it had gone away.",
+      "no": {
+       "I lost my left mitten on the first cold day.": "only-repeats",
+       "I lost it near the bridge, where the river bends.": "no-answer-and-no-rhyme"
+      }
+     },
+     {
+      "id": "v3",
+      "show": "My soup is so hot that I cannot take a bite. / My soup is so hot that I cannot take a bite.",
+      "a": "If it does not cool down, I will sit here all night.",
+      "no": {
+       "My soup is so hot that I cannot take a bite.": "only-repeats",
+       "My brother has a bowl that is bigger than mine.": "no-answer-and-no-rhyme"
+      }
+     },
+     {
+      "id": "v4",
+      "show": "They picked all the teams, and they left me by the wall. / They picked all the teams, and they left me by the wall.",
+      "a": "I would have run so fast and I would have caught that ball.",
+      "no": {
+       "They picked all the teams, and they left me by the wall.": "only-repeats",
+       "The grass was very long on that side of the field.": "no-answer-and-no-rhyme"
+      }
+     },
+     {
+      "id": "v5",
+      "show": "My best friend moved to a town by the sea. / My best friend moved to a town by the sea.",
+      "a": "I wonder who will share an umbrella with me.",
+      "no": {
+       "My best friend moved to a town by the sea.": "only-repeats",
+       "The truck was big and white and full of chairs.": "no-answer-and-no-rhyme"
+      }
+     },
+     {
+      "id": "v6",
+      "show": "I studied my spelling the whole of the week. / I studied my spelling the whole of the week.",
+      "a": "The big test was on numbers, and I could not speak.",
+      "no": {
+       "I studied my spelling the whole of the week.": "only-repeats",
+       "The teacher has a cup with a picture of a goat.": "no-answer-and-no-rhyme"
+      }
+     },
+     {
+      "id": "v7",
+      "show": "The rain found a hole in the top of my tent. / The rain found a hole in the top of my tent.",
+      "a": "I moved to the left, and guess where it went.",
+      "no": {
+       "The rain found a hole in the top of my tent.": "only-repeats",
+       "My sleeping bag is green, with a zipper on the side.": "no-answer-and-no-rhyme"
+      }
+     },
+     {
+      "id": "v8",
+      "show": "The dog ate my sandwich and then licked the plate. / The dog ate my sandwich and then licked the plate.",
+      "a": "He looked at me kindly; I was one bite too late.",
+      "no": {
+       "The dog ate my sandwich and then licked the plate.": "only-repeats",
+       "We got him when he was only eight weeks old.": "no-answer-and-no-rhyme"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-notes-and-a-rule",
+   "can": "improv",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rule": "end each turn on the lowest of the three"
+     },
+     {
+      "rule": "begin with the last two notes that your partner played"
+     },
+     {
+      "rule": "leave one beat silent in each turn"
+     },
+     {
+      "rule": "use one note three times in a row"
+     }
+    ]
+   },
+   "materials": "something with three notes from low to high: a toy xylophone, three keys of a piano, or three notes that you hum",
+   "setup": "choose three notes that you both like together | the rule: {rule}",
+   "ask": "you tap a slow even beat | child plays for eight beats, anything with these three notes, and keeps the rule | then you play eight beats | go on like a talk, without a break | ask: what did you listen for? what did you plan before you began? | then child makes a new rule | say: jazz players do this with many notes, on chords they have practiced for years",
+   "watch": [
+    {
+     "see": "keeps the rule and still finds something new",
+     "means": "freedom and plan go together",
+     "next": "add a second rule"
+    },
+    {
+     "see": "plays all three notes over and over",
+     "means": "a safe start",
+     "next": "say: make one of them long"
+    },
+    {
+     "see": "stops and says that it was wrong",
+     "means": "there is no wrong note here, only the rule",
+     "next": "play the odd note again on purpose: now it is an idea"
+    },
+    {
+     "see": "waits for the notes to be told",
+     "means": "may never have been asked to make music up",
+     "next": "you begin, child copies and changes the end"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over | small beaters: not in the mouth, not near faces"
+  },
+  {
+   "id": "who-is-playing",
+   "can": "listen",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "a blues from the 1920s, sung by a woman",
+      "ear": "the first line comes twice; what does the third one do?"
+     },
+     {
+      "what": "a blues with one singer and one guitar",
+      "ear": "when the voice rests, what does the guitar say?"
+     },
+     {
+      "what": "an early jazz band from New Orleans",
+      "ear": "how many are playing a tune of their own at the same time?"
+     },
+     {
+      "what": "a jazz piece with a long solo",
+      "ear": "who takes turns? what do the others do meanwhile?"
+     }
+    ]
+   },
+   "materials": "a recording that a grown-up has found and heard through before; words of old records can be rough or insulting",
+   "setup": "find {what}",
+   "ask": "first find out: who plays? where and when? | listen once with nothing to do | second time: {ear} | then talk: what may the players’ lives have been like? | many Black musicians could not eat or sleep in the places where they played, because of unfair laws | write a label for the piece: name, place, year, one thing to listen for",
+   "watch": [
+    {
+     "see": "names something heard",
+     "means": "listens to this piece",
+     "next": "look for another record by the same musician"
+    },
+    {
+     "see": "asks why the laws were like that",
+     "means": "a big and fair question",
+     "next": "answer plainly: people with power made them to keep Black people down; it was wrong, and many fought it"
+    },
+    {
+     "see": "is sad or upset about it",
+     "means": "it is upsetting",
+     "next": "stay with it, say what you feel too, and talk about people who changed it"
+    },
+    {
+     "see": "finds the old record scratchy",
+     "means": "true: the machines were simple",
+     "next": "listen for the voice behind the noise"
+    }
+   ],
+   "safety": "a grown-up hears the piece first | sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  },
+  {
+   "id": "a-verse-of-my-own",
+   "can": "line",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "about": [
+      "a small thing that went wrong today",
+      "a shoe, a bus or an umbrella that will not do what it should",
+      "something you had to wait for",
+      "a made-up animal with bad luck"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "think of {about} | nothing secret or painful is needed",
+   "ask": "line 1: say what happened | line 2: the same again | line 3: an answer that rhymes | an example: The rain found a hole in the top of my tent. (twice) I moved to the left, and guess where it went. | say it or sing it on any tune, with a slow beat | say where this shape comes from: African American singers in the South made it, and they had far harder things to sing about",
+   "watch": [
+    {
+     "see": "the third line gives an answer or a joke",
+     "means": "has caught the shape",
+     "next": "write a second verse on the same thing"
+    },
+    {
+     "see": "no rhyme comes",
+     "means": "rhymes can be hard",
+     "next": "change the last word of line 1 to one with many rhymes, such as day"
+    },
+    {
+     "see": "a real trouble comes out",
+     "means": "songs can do that",
+     "next": "listen, thank them, and ask if they want to talk about it; get help if it is serious"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  },
+  {
+   "id": "better-than-world-music",
+   "can": "label",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "three": "a mariachi band from Mexico, a gamelan from Java, a fado singer from Portugal",
+      "own": "mariachi from Mexico: trumpets, violins, guitars; gamelan from Java: many gongs and metal bars; fado from Portugal: one voice with guitars"
+     },
+     {
+      "three": "mbira music from Zimbabwe, a throat singer from Mongolia, a samba school from Brazil",
+      "own": "mbira from Zimbabwe: metal keys plucked with thumbs; throat singing from Mongolia: one singer, more than one tone at once; samba from Brazil: many drums for dancing"
+     },
+     {
+      "three": "an Irish fiddler, a koto player from Japan, a tango band from Argentina",
+      "own": "fiddle tunes from Ireland, for dancing; koto from Japan: long strings, plucked; tango from Argentina: music for a dance in pairs"
+     }
+    ]
+   },
+   "materials": "paper strips and a pencil | a map if you have one",
+   "setup": "say: in a shop these three stand on one shelf with the sign World Music: {three}",
+   "ask": "ask: what do they share? | only that the shop sees them as from somewhere else | child writes a label for each: what is it called, where is it from, what would you hear? | for example: {own} | then: a shop in one of these places sells music from where we live; what would its sign say? would that be fair to it?",
+   "watch": [
+    {
+     "see": "writes three different labels",
+     "means": "sees three kinds of music",
+     "next": "find one of them with a grown-up and check your label by ear"
+    },
+    {
+     "see": "says all of them sound foreign",
+     "means": "they may be new to child",
+     "next": "say: for people there it is the usual music, and ours is new"
+    },
+    {
+     "see": "knows one of them from home",
+     "means": "may be the expert here",
+     "next": "let child tell, if they want to; nobody has to speak for a whole country"
+    },
+    {
+     "see": "says the shop needs some sign",
+     "means": "fair: shelves need order",
+     "next": "ask: how would you order them?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "guessing a style from a recording on the page": "the page has no recordings",
+  "twelve bars and their chords as a game": "needs an instrument; the lesson names it",
+  "which one do you like": "taste",
+  "copying accents or voices of singers": "can turn into mocking"
+ },
+ "sources": [
+  "https://www.nps.gov/jazz/learn/historyculture/history_early.htm",
+  "https://timeline.carnegiehall.org/genres/rural-folk-blues",
+  "https://www.pbs.org/theblues/roadtrip/deltahist.html",
+  "https://www.pbs.org/newshour/arts/seeking-inclusion-grammys-change-name-of-formerly-called-world-music-category",
+  "https://en.wikipedia.org/wiki/World_music",
+  "https://en.wikipedia.org/wiki/Mamie_Smith",
+  "https://en.wikipedia.org/wiki/Jazz_improvisation",
+  "https://en.wikipedia.org/wiki/Swung_note",
+  "https://en.wikipedia.org/wiki/Twelve-bar_blues"
+ ],
+ "lines": {
+  "fact.who": "which music did Black Americans make in this place and time?",
+  "fact.who.why": "African Americans in the Deep South made the blues; by the 1890s it was a music of its own",
+  "fact.mood": "what does this show?",
+  "fact.mood.why": "blues singers sang about real life: love, trouble, travel, unfair treatment, and jokes too",
+  "fact.improv": "how does she know what will fit?",
+  "fact.improv.why": "to improvise is to make it up while you play, on a plan that all players know",
+  "fact.orleans": "which music grew there?",
+  "fact.orleans.why": "jazz grew in New Orleans, mostly among African American musicians; people from many groups in the city played a part",
+  "fact.crazy": "why did it matter so much?",
+  "fact.crazy.why": "it was the first blues sung on a record by an African American artist; companies saw how many buyers there were, and more records by Black singers followed",
+  "fact.shelf": "what do the three share?",
+  "fact.shelf.why": "world music is a label from sellers and teachers outside; it says: not from here; it does not say how the music sounds",
+  "fact.name": "why was the name changed?",
+  "fact.name.why": "those who give the prize said that the old name had a ring of colonial times and of not American",
+  "fact.swing": "what is this called in jazz?",
+  "fact.swing.why": "in swing the first note of each pair is longer than the second; how much longer differs",
+  "fact.home": "which one hears it right?",
+  "fact.home.why": "strange is not in the music; it depends on what you grew up with",
+  "third.v1": "the singer has sung the line twice: which third line ends the verse the usual way?",
+  "third.v1.why": "the third line answers the first two, and its end rhymes with theirs",
+  "third.v2": "the singer has sung the line twice: which third line ends the verse the usual way?",
+  "third.v2.why": "the third line answers the first two, and its end rhymes with theirs",
+  "third.v3": "the singer has sung the line twice: which third line ends the verse the usual way?",
+  "third.v3.why": "the third line answers the first two, and its end rhymes with theirs",
+  "third.v4": "the singer has sung the line twice: which third line ends the verse the usual way?",
+  "third.v4.why": "the third line answers the first two, and its end rhymes with theirs",
+  "third.v5": "the singer has sung the line twice: which third line ends the verse the usual way?",
+  "third.v5.why": "the third line answers the first two, and its end rhymes with theirs",
+  "third.v6": "the singer has sung the line twice: which third line ends the verse the usual way?",
+  "third.v6.why": "the third line answers the first two, and its end rhymes with theirs",
+  "third.v7": "the singer has sung the line twice: which third line ends the verse the usual way?",
+  "third.v7.why": "the third line answers the first two, and its end rhymes with theirs",
+  "third.v8": "the singer has sung the line twice: which third line ends the verse the usual way?",
+  "third.v8.why": "the third line answers the first two, and its end rhymes with theirs"
+ }
+}

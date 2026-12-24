@@ -1,0 +1,108 @@
+{
+ "title": "Taking away two-digit numbers",
+ "intro": "Your child is learning to take tens from tens and ones from ones. Only the first number is there, and the second tells how much goes away.",
+ "errors": {
+  "other-sum": {
+   "means": "Your child may have read past the sign.",
+   "next": "Point to the sign and say aloud what it asks."
+  },
+  "one-off": {
+   "means": "Your child may have lost count, or typed the wrong number.",
+   "next": "Count again, with a finger on each step."
+  },
+  "uses-the-sign-it-sees": {
+   "means": "Your child may not see that a part is missing.",
+   "next": "Put the answer in the empty place, read the whole line aloud and ask, \"Is it true?\""
+  },
+  "opens-a-ten-for-nothing": {
+   "means": "Your child may look at the tens, or think that a 0 needs it.",
+   "next": "Cover the tens and ask, \"Can you take these ones away?\""
+  },
+  "does-not-look-at-the-ones": {
+   "means": "Your child may see only that the first number is larger.",
+   "next": "Cover the tens and ask, \"Can you take these ones away?\""
+  }
+ },
+ "tasks": {
+  "two-digit-take-aways": {
+   "title": "Two-digit take-aways",
+   "about": "This checks whether your child can take away when no ten has to be opened."
+  },
+  "which-number-is-gone": {
+   "title": "Which number is gone?",
+   "about": "This checks whether your child can find the missing number in a take-away."
+  },
+  "look-at-the-ones-first": {
+   "title": "Ones first",
+   "about": "This checks whether your child can see if a ten has to be opened."
+  },
+  "what-belongs-on-the-table": {
+   "title": "What goes on the table",
+   "materials": "Paper strips of ten squares and single squares, or bundles of ten toothpicks and loose ones, and paper and a pencil. Blunt scissors, if you cut the strips.",
+   "setup": "Write {a} − {b}. Before your child works, lay out {a} and also {b}, side by side.",
+   "say": "Say, \"Mia laid this out and says: now I see {s}.\" Ask, \"What went wrong? What has to be on the table at the start?\" Your child puts it right, takes {b} away and lays it out of sight. Ask, \"What is left? Where can you see the {b} now?\" Answer: only {a} is there; {b} is what goes away; {r} are left.",
+   "watch": [
+    {
+     "see": "Takes the second pile off the table at once.",
+     "means": "Your child may see that it is not there twice.",
+     "next": "Tell a story: \"You have {a} stickers and give {b} away.\""
+    },
+    {
+     "see": "Pushes both piles together.",
+     "means": "Your child may add when there are two piles.",
+     "next": "Ask, \"Does it get more or less when you give some away?\""
+    },
+    {
+     "see": "Lays the one below the other to see the difference.",
+     "means": "That is a right way too: how many more.",
+     "next": "Ask, \"Which part is the answer then?\""
+    },
+    {
+     "see": "Takes away the tens first.",
+     "means": "That is fine, since the order does not matter here.",
+     "next": "Ask, \"Would the other order give the same?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down, if you cut the strips. A grown-up counts toothpicks out and in, and they are not for running about. Small pieces are a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  },
+  "mend-it-and-check-with-plus": {
+   "title": "Mend and check",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: {w}",
+   "say": "Say, \"Before you work it out: can that be? Why, or why not?\" Then your child puts the answer and what was taken away together. Ask, \"Do you get the first number?\" Your child mends it if needed. Ask, \"What may this person have been thinking?\" Answer: {a}. Check: {p}.",
+   "watch": [
+    {
+     "see": "Sees that the answer is far too small or too large before working it out.",
+     "means": "Your child thinks about size first.",
+     "next": "Ask, \"About how much should be left?\""
+    },
+    {
+     "see": "Works it out again in the same way.",
+     "means": "It is a check, but a slip can come back.",
+     "next": "Show the check with plus."
+    },
+    {
+     "see": "Checks with plus.",
+     "means": "Your child may see that plus undoes minus.",
+     "next": "Ask, \"Does that work for every take-away?\""
+    },
+    {
+     "see": "Says wrong at once.",
+     "means": "Your child may expect a slip every time.",
+     "next": "Say, \"Prove it with plus.\""
+    }
+   ],
+   "values": {
+    "40: 4 tens are left and no ones, the 0 holds the place": "40, since 4 tens are left and no ones, and the 0 holds the place",
+    "63: the 5 is ones, so it comes off the 8": "63, since the 5 is ones and comes off the 8",
+    "34: this was added, not taken away": "34, since the numbers were added, not taken away",
+    "nothing to mend": "there is nothing to mend"
+   }
+  }
+ },
+ "lines": {
+  "open": "Do you have to open a ten? Tap one. Then tap the check mark.",
+  "open.no": "Look at the ones. There are enough to take away.",
+  "open.yes": "Look at the ones. There are too few to take away."
+ }
+}

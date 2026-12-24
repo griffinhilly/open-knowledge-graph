@@ -1,0 +1,11 @@
+{
+ "id": "dance-and-movement-as-expression",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Watching television\", \"Dancing, jumping, spinning, or swaying to music\", \"Only watching others move\", \"Reading a book\"]",
+   "new": "  options: [\"Watching television\", \"Dancing or swaying to music\", \"Only watching others move\", \"Reading a book\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

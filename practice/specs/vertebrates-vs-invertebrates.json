@@ -1,0 +1,564 @@
+{
+ "topic": "vertebrates-vs-invertebrates",
+ "understand": {
+  "mark": "vertebrates have a backbone: a row of small bones inside the back; all other animals are invertebrates",
+  "bendy": "many small bones make a snake or an eel bendy",
+  "shell": "a hard cover outside (crab, beetle) is not a backbone; a turtle has both a shell and a backbone",
+  "shark": "sharks and rays have a backbone of cartilage",
+  "share": "more than nine of ten known animal kinds have no backbone",
+  "groups": "fish, amphibians, reptiles, birds and mammals have one; insects, spiders, crabs, snails, worms, jellyfish and starfish have none"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells who has a backbone"
+  },
+  "groups": {
+   "claim": "recognize",
+   "does": "knows the marks of the main groups"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains bending, growing and holding up"
+  },
+  "model": {
+   "claim": "explain",
+   "does": "shows how many small bones bend"
+  },
+  "count": {
+   "claim": "transfer",
+   "does": "finds out why we think most animals have a backbone"
+  }
+ },
+ "errors": {
+  "does-not-know-it-yet": {
+   "looks": "picks a name that does not fit the clue",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "read the clue again | look the word up in the lesson together"
+  },
+  "goes-by-animal-size": {
+   "looks": "goes by how big it is",
+   "suggests": "may think large needs bones",
+   "next": "ask: what holds up a jellyfish in the water?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two names that belong together",
+   "next": "say both names and what is different about them | then play again"
+  },
+  "thinks-a-hard-cover-is-a-backbone": {
+   "looks": "says a crab, a beetle or a snail has a backbone",
+   "suggests": "may take anything hard for bone",
+   "next": "ask: is the hard part inside or outside?"
+  },
+  "thinks-a-shell-replaces-the-backbone": {
+   "looks": "mixes up shell and backbone in a turtle or a snail",
+   "suggests": "may think a shell is a house",
+   "next": "say: a turtle's shell is grown onto its back bones; a snail has no bones"
+  },
+  "thinks-bendy-means-no-backbone": {
+   "looks": "says a snake, an eel or a ray has no backbone",
+   "suggests": "may think of a backbone as one stiff rod; common at all ages",
+   "next": "build a string with many short pieces and curl it"
+  },
+  "thinks-most-have-backbones": {
+   "looks": "expects a backbone in most animals",
+   "suggests": "may think of pets and zoo animals",
+   "next": "ask: how many kinds of beetles are there? | more than all animals with a backbone together"
+  }
+ },
+ "lines": {
+  "backbone": "does this animal have a backbone?",
+  "backbone.yes": "a row of small bones runs down its back, inside the body",
+  "backbone.no": "there are no bones in it at all; it is held up by a hard cover, by water, or by its muscles",
+  "backbone.shark": "its backbone is made of cartilage, the bendy stuff in your ears, but it is a backbone",
+  "backbone.turtle": "the shell is grown together with the backbone and the ribs",
+  "backbone.star": "small hard plates lie under its skin, but there is no row of bones down a back",
+  "animal-group": "which group fits the clue?",
+  "animal-group.flip": "which clue fits this group?",
+  "animal-group.why": "each group has a body plan of its own",
+  "bone-why.hundred-kinds": "about how many have a backbone?",
+  "bone-why.hundred-kinds.why": "most kinds of animals are insects and other small ones without bones; we notice the large ones",
+  "bone-why.bendy-snake": "how is that possible?",
+  "bone-why.bendy-snake.why": "some snakes have several hundred in a row, each joined to the next by a small joint",
+  "bone-why.tight-gap": "what makes this possible?",
+  "bone-why.tight-gap.why": "only its beak is hard; the rest can get thin",
+  "bone-why.crab-grows": "what does it do?",
+  "bone-why.crab-grows.why": "it slips out, swells while the new cover is soft, and hides until it is hard; bones inside grow along with the body",
+  "bone-why.beach-jelly": "why?",
+  "bone-why.beach-jelly.why": "it has no hard parts; do not touch it, for it can still sting",
+  "bone-why.small-skeleton": "who could it have been?",
+  "bone-why.small-skeleton.why": "a skull and a row of back bones belong to an animal with a backbone",
+  "bone-why.giant": "which group is it in?",
+  "bone-why.giant.why": "water carries its weight; size does not decide",
+  "bone-why.turtle-out": "what is wrong?",
+  "bone-why.turtle-out.why": "backbone and ribs are grown together with it; a hermit crab does change shells"
+ },
+ "tasks": [
+  {
+   "id": "backbone-or-not",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "backbone",
+    "groups": {
+     "yes": "has a backbone",
+     "no": "has none"
+    },
+    "items": [
+     {
+      "t": "a rattlesnake",
+      "g": "yes",
+      "e": {
+       "no": "thinks-bendy-means-no-backbone"
+      }
+     },
+     {
+      "t": "an eel",
+      "g": "yes",
+      "e": {
+       "no": "thinks-bendy-means-no-backbone"
+      }
+     },
+     {
+      "t": "a seahorse",
+      "g": "yes",
+      "e": {
+       "no": "thinks-bendy-means-no-backbone"
+      }
+     },
+     {
+      "t": "a shark",
+      "g": "yes",
+      "e": {
+       "no": "thinks-bendy-means-no-backbone"
+      },
+      "w": "shark"
+     },
+     {
+      "t": "a turtle",
+      "g": "yes",
+      "e": {
+       "no": "thinks-a-shell-replaces-the-backbone"
+      },
+      "w": "turtle"
+     },
+     {
+      "t": "a frog",
+      "g": "yes",
+      "e": {
+       "no": "thinks-bendy-means-no-backbone"
+      }
+     },
+     {
+      "t": "a hummingbird",
+      "g": "yes",
+      "e": {
+       "no": "goes-by-animal-size"
+      }
+     },
+     {
+      "t": "a bat",
+      "g": "yes",
+      "e": {
+       "no": "thinks-bendy-means-no-backbone"
+      }
+     },
+     {
+      "t": "a lizard as long as your finger",
+      "g": "yes",
+      "e": {
+       "no": "thinks-bendy-means-no-backbone"
+      }
+     },
+     {
+      "t": "a stingray",
+      "g": "yes",
+      "e": {
+       "no": "thinks-bendy-means-no-backbone"
+      },
+      "w": "shark"
+     },
+     {
+      "t": "an octopus",
+      "g": "no",
+      "e": {
+       "yes": "thinks-most-have-backbones"
+      }
+     },
+     {
+      "t": "a lobster",
+      "g": "no",
+      "e": {
+       "yes": "thinks-a-hard-cover-is-a-backbone"
+      }
+     },
+     {
+      "t": "a crab",
+      "g": "no",
+      "e": {
+       "yes": "thinks-a-hard-cover-is-a-backbone"
+      }
+     },
+     {
+      "t": "a beetle",
+      "g": "no",
+      "e": {
+       "yes": "thinks-a-hard-cover-is-a-backbone"
+      }
+     },
+     {
+      "t": "a snail",
+      "g": "no",
+      "e": {
+       "yes": "thinks-a-hard-cover-is-a-backbone"
+      }
+     },
+     {
+      "t": "a giant squid, longer than a car",
+      "g": "no",
+      "e": {
+       "yes": "goes-by-animal-size"
+      }
+     },
+     {
+      "t": "a jellyfish",
+      "g": "no",
+      "e": {
+       "yes": "thinks-most-have-backbones"
+      }
+     },
+     {
+      "t": "a starfish",
+      "g": "no",
+      "e": {
+       "yes": "thinks-a-hard-cover-is-a-backbone"
+      },
+      "w": "star"
+     },
+     {
+      "t": "an earthworm",
+      "g": "no",
+      "e": {
+       "yes": "thinks-most-have-backbones"
+      }
+     },
+     {
+      "t": "a tarantula",
+      "g": "no",
+      "e": {
+       "yes": "thinks-a-hard-cover-is-a-backbone"
+      }
+     }
+    ]
+   },
+   "items": 12
+  },
+  {
+   "id": "which-animal-group",
+   "can": "groups",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "animal-group",
+    "pairs": [
+     {
+      "q": "They have fins, and gills all their life.",
+      "a": "fish",
+      "near": [
+       "frogs and salamanders"
+      ]
+     },
+     {
+      "q": "Their skin is damp and bare. Most hatch in water.",
+      "a": "frogs and salamanders",
+      "near": [
+       "fish",
+       "snakes and lizards"
+      ]
+     },
+     {
+      "q": "They have dry skin with scales, a backbone, and no feathers.",
+      "a": "snakes and lizards",
+      "near": [
+       "frogs and salamanders",
+       "birds"
+      ]
+     },
+     {
+      "q": "They have feathers.",
+      "a": "birds",
+      "near": [
+       "mammals"
+      ]
+     },
+     {
+      "q": "They have hair and make milk for their young.",
+      "a": "mammals",
+      "near": [
+       "birds"
+      ]
+     },
+     {
+      "q": "They have six legs and three body parts.",
+      "a": "insects",
+      "near": [
+       "spiders and scorpions"
+      ]
+     },
+     {
+      "q": "They have eight legs and no feelers.",
+      "a": "spiders and scorpions",
+      "near": [
+       "insects",
+       "crabs and shrimps"
+      ]
+     },
+     {
+      "q": "They have two pairs of feelers. Most live in water.",
+      "a": "crabs and shrimps",
+      "near": [
+       "insects",
+       "spiders and scorpions"
+      ]
+     },
+     {
+      "q": "They have a soft body, often with a shell, and no legs with joints.",
+      "a": "snails and squids",
+      "near": [
+       "jellyfish and corals"
+      ]
+     },
+     {
+      "q": "They have stinging cells and one opening for food.",
+      "a": "jellyfish and corals",
+      "near": [
+       "snails and squids",
+       "starfish and sea urchins"
+      ]
+     },
+     {
+      "q": "They have spiny skin, and many have five arms.",
+      "a": "starfish and sea urchins",
+      "near": [
+       "jellyfish and corals"
+      ]
+     }
+    ],
+    "flip": true
+   },
+   "items": 10
+  },
+  {
+   "id": "with-or-without-bones",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "bone-why",
+    "items": [
+     {
+      "id": "hundred-kinds",
+      "a": "About 5 or fewer",
+      "no": {
+       "About 50, half and half": "thinks-most-have-backbones",
+       "About 80, since we see them everywhere": "thinks-most-have-backbones"
+      },
+      "show": "Think of 100 animal kinds, chosen by lot from all known ones."
+     },
+     {
+      "id": "bendy-snake",
+      "a": "It has very many small bones.",
+      "no": {
+       "It has no bones at all.": "thinks-bendy-means-no-backbone",
+       "Its bones are as soft as rubber.": "thinks-bendy-means-no-backbone"
+      },
+      "show": "A snake can curl up like a rope."
+     },
+     {
+      "id": "tight-gap",
+      "a": "There are no bones in it.",
+      "no": {
+       "It folds its backbone up.": "thinks-most-have-backbones",
+       "It lets out its water and shrinks.": "does-not-know-it-yet"
+      },
+      "show": "An octopus as heavy as a cat slips through a gap as wide as a lemon."
+     },
+     {
+      "id": "crab-grows",
+      "a": "It sheds the cover.",
+      "no": {
+       "The cover stretches like a sock.": "thinks-a-hard-cover-is-a-backbone",
+       "It never gets any bigger.": "thinks-a-hard-cover-is-a-backbone"
+      },
+      "show": "A crab grows. Its hard cover does not."
+     },
+     {
+      "id": "beach-jelly",
+      "a": "Water had held it up.",
+      "no": {
+       "Its backbone broke when it landed.": "thinks-most-have-backbones",
+       "It has gone to sleep.": "does-not-know-it-yet"
+      },
+      "show": "A jellyfish in the sea looks like an open umbrella. On the beach it is flat."
+     },
+     {
+      "id": "small-skeleton",
+      "a": "A lizard",
+      "no": {
+       "A beetle": "thinks-a-hard-cover-is-a-backbone",
+       "A snail": "thinks-a-shell-replaces-the-backbone"
+      },
+      "show": "In dry sand lies a tiny skeleton. A row of bones runs from the skull to the tail."
+     },
+     {
+      "id": "giant",
+      "a": "Animals without a backbone",
+      "no": {
+       "Animals with a backbone, being so long": "goes-by-animal-size",
+       "The fish": "goes-by-animal-size"
+      },
+      "show": "A giant squid can grow much longer than a car."
+     },
+     {
+      "id": "turtle-out",
+      "a": "The shell is part of its skeleton.",
+      "no": {
+       "Nothing, a turtle changes its shell as it grows.": "thinks-a-shell-replaces-the-backbone",
+       "Turtles cannot walk at all.": "does-not-know-it-yet"
+      },
+      "show": "In a cartoon a turtle climbs out of its shell and walks away."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "many-short-pieces",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "few": "3 long pieces",
+      "many": "12 short pieces",
+      "back": "a snake"
+     },
+     {
+      "few": "2 long pieces",
+      "many": "10 short pieces",
+      "back": "a cat's tail"
+     },
+     {
+      "few": "4 long pieces",
+      "many": "16 short pieces",
+      "back": "the long neck of a swan"
+     }
+    ]
+   },
+   "materials": "paper drinking straws | string | blunt scissors | tape",
+   "setup": "cut one straw or two into {few} and others into {many} | thread each set on its own string, tape the ends so that nothing slides off | a third string stays bare",
+   "ask": "ask first: which one will bend best and still hold its shape a little? | try: curl each one, then push gently from both ends | usual result: the bare string bends and cannot push back; long pieces push back and bend only at a few places; many short pieces do both | ask: which one is like the row of bones in {back}? how can an animal be bendy and have a backbone? | then: feel the row of small bumps on the back of your own neck",
+   "watch": [
+    {
+     "see": "says that many small bones make it bendy",
+     "means": "may let go of the idea that bones are always stiff",
+     "next": "ask: why are the bones in your upper leg long and not many? | for standing and lifting"
+    },
+    {
+     "see": "says the bare string is most like the animal",
+     "means": "the most usual idea at every age",
+     "next": "ask: could a bare string hold itself up in the air?"
+    },
+    {
+     "see": "the pieces slide apart",
+     "means": "the string is too loose",
+     "next": "push them together and tape again"
+    },
+    {
+     "see": "asks what the bones are for besides holding",
+     "means": "a good question",
+     "next": "say: the thick nerve from the brain runs through them, well protected"
+    }
+   ],
+   "safety": "string never round a neck; put it away after | short pieces of straw: choking risk for a child under 3 or one who mouths things | nobody presses on anybody's back or neck"
+  },
+  {
+   "id": "ten-animals-fast",
+   "can": "count",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "src": "ask somebody at home or on the phone to name ten animals as fast as they can"
+     },
+     {
+      "src": "write down the first ten animals in a picture book, a film or a game"
+     },
+     {
+      "src": "look at one patch of ground or one bush outdoors for ten minutes and write down up to ten animals"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "make two columns: with a backbone, without",
+   "ask": "do this: {src} | sort them into the columns; look up the ones you are unsure of | ask: which column is longer? | say: of all known kinds of animals, more than nine out of ten have no backbone | ask: why does your list look like it does? | answer: people name large animals and pets; outdoors at ground level it is mostly the small ones | then ask: how could we get a fairer list?",
+   "watch": [
+    {
+     "see": "says that people notice big animals",
+     "means": "may see that a list depends on how it was made",
+     "next": "ask: what list would a bird make?"
+    },
+    {
+     "see": "puts snakes or eels in the wrong column",
+     "means": "very common",
+     "next": "make the model with short pieces of straw"
+    },
+    {
+     "see": "puts a crab or a beetle with the backbones",
+     "means": "takes a hard cover for bones",
+     "next": "ask: is the hard part inside or outside?"
+    },
+    {
+     "see": "the list has only backboneless animals",
+     "means": "likely outdoors",
+     "next": "ask: and which ones were hiding from us?"
+    }
+   ],
+   "safety": "wild animals: look, never touch, chase, feed or pick up; a bat above all, alive or dead: a bat bite may not show and can give rabies, so call a doctor or health department after any contact | an animal bite: wash at once with soap and running water for 15 minutes, then call a doctor straight away | droppings, nests and feathers: do not touch | only plants you know are safe; no climbing plants on trunks (poison ivy, bare ones too); no berries, no mushrooms, nothing in the mouth | away from cars"
+  }
+ ],
+ "left_out": {
+  "people as an example": "only the bumps in your own neck",
+  "which animals are cleverer": "not a question of bones",
+  "worms, as a group of their own": "there are many kinds of worms that are not close kin"
+ },
+ "sources": [
+  "https://ucmp.berkeley.edu/vertebrates/vertintro.html",
+  "https://evolution.berkeley.edu/evolibrary/article/side_0_0/beetles_01",
+  "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_eric_primary_EJ610414 (summary only)",
+  "https://www.vims.edu/bayinfo/jellyfish/guide/lions_mane.php",
+  "https://vertebrate-zoology.arphahub.com/article_preview.php?id=101372",
+  "https://www.zmescience.com/feature-post/natural-sciences/animals/reptiles/do-all-snakes-lay-eggs"
+ ]
+}

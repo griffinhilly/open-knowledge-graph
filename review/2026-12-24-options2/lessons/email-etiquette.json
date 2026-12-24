@@ -1,0 +1,11 @@
+{
+ "id": "email-etiquette",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"You forgot to send it to all who were at the party\"",
+   "new": "    - \"You forgot to send it to everyone who was at the party\"",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

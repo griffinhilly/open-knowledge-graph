@@ -23,12 +23,24 @@ status: validated
 The internet is a global network of computers that communicate through standardized protocols. To access it, you need a device, a connection method (broadband, WiFi, mobile data), and an Internet Service Provider (ISP). Understanding how you connect, connection types, and basic network security helps you troubleshoot issues and protect your information.
 
 ## How It's Best Learned
-Check your own internet connection settings and identify your provider, connection type, and signal strength. Test your connection speed and learn what factors affect it.
+Find the pieces: where the line comes in, the modem, the router (often one box), and your device. Only look: touch no plug, cable or button, open no wall box, and do not climb to a dish or a roof. Draw them as a chain and write what each one passes on.
+
+Play it with people or cups. A message goes from the laptop to the website and back. Take one piece out and say what the laptop would show.
+
+Then test. Is only one device offline, or all of them? If only one, look near the device. If all, look at the modem and the provider.
+
+Measure the speed beside the router and in the farthest room, three times each. Keep your eyes on the way, not on the screen, and keep cables out of the way of feet.
+
+If somebody has to restart the boxes, that is the job of the person who looks after them. That person unplugs both, waits at least 30 seconds, and plugs in the modem first, then the router.
+
+If you are stuck, ask only one question: what still works?
 
 ## Common Misconceptions
-- WiFi and the internet are the same thing—WiFi is just one way to connect.
-- A faster internet speed always makes websites load faster.
-- You're completely safe if your WiFi is password-protected.
+- Wi-Fi and the internet are the same. Wi-Fi is the piece between your device and the router. You can have it without internet, and internet without it.
+- A faster plan makes every website faster. It helps with films and big files. A small page may also wait for the website itself or for a weak Wi-Fi.
+- A password on the Wi-Fi keeps me safe from everything. It keeps strangers off the network, but false messages and bad downloads still come through.
+- No page loads, so the router is broken. Look which devices are affected first.
+- Modem and router are two names for one thing. They do two jobs, but often sit in one box.
 
 ## Questions
 
@@ -36,10 +48,10 @@ Check your own internet connection settings and identify your provider, connecti
 - question: "Your laptop shows 'Connected to WiFi' but no websites will load. What is the most likely explanation?"
   type: multiple-choice
   options:
-    - "WiFi and the internet are the same, so if WiFi is connected, the internet must be working"
-    - "Your WiFi password is wrong — reconnect with the correct credentials"
-    - "WiFi connects your device to the local router, but the router has lost its path to the internet beyond it"
-    - "Your browser must be broken — try restarting it"
+    - "The websites are all closed at this hour, since Wi-Fi is the internet"
+    - "The Wi-Fi password is wrong and must be typed again"
+    - "The router has lost its way to the internet"
+    - "The browser is broken and must be installed again"
   answer: 2
   explanation: "WiFi only covers the link between your device and your local router — nothing more. 'Connected to WiFi' means your device successfully reached the router. Whether the router has a working internet connection is a separate question. The router could have lost contact with the ISP (modem issue, service outage, unpaid bill), leaving you connected locally but cut off from the internet. This is one of the most common troubleshooting situations, and understanding the chain (device → router → modem → ISP → internet) tells you where to look."
 
@@ -49,9 +61,9 @@ Check your own internet connection settings and identify your provider, connecti
     - "DSL — it uses the existing telephone network, which is extremely reliable"
     - "Cable — coaxial TV cables always outperform every other technology"
     - "Mobile data (5G) — cellular towers are the most modern infrastructure"
-    - "Fiber — light pulses through glass cables offer the highest bandwidth and most stable signal"
+    - "Fiber — light in glass cables carries the most and stays the steadiest"
   answer: 3
-  explanation: "Fiber-optic connections transmit data as light through glass cables, with far greater bandwidth potential and signal stability than copper-based alternatives (DSL, cable). DSL uses phone lines and is the slowest, often relegated to rural areas. Cable is fast and widely available but shares bandwidth with neighbors, causing congestion. 5G mobile data can be fast but fluctuates with tower load and physical obstacles. Fiber is currently the gold standard for home internet, though availability varies by region."
+  explanation: "Fiber-optic connections transmit data as light through glass cables, with far greater bandwidth potential and signal stability than copper-based alternatives (DSL, cable). DSL uses phone lines and is mostly slower, more so far from the station of the provider. Cable is fast and in many places, but neighbors share a line, so it can slow down in the evening. 5G can be fast but changes with the place and the number of users. Satellite reaches places without lines. Fiber is mostly the fastest and steadiest, but it is not laid everywhere."
 
 - question: "A WiFi password using WPA2 encryption prevents unauthorized devices from joining your local network, which means your internet connection is secure from all outside threats."
   type: true-false
@@ -71,10 +83,18 @@ Check your own internet connection settings and identify your provider, connecti
 
 ## Explainer
 
-The internet is a system of interconnected networks, and connecting to it always involves a chain of distinct steps. Your device (phone, laptop) connects to a **local network** — either by WiFi (wireless) or ethernet (wired cable). That local network connects through a **router** to a **modem**, which connects to your **Internet Service Provider (ISP)** — a company like Comcast, AT&T, or a local cable provider. Your ISP connects to the broader internet, a global web of routers and fiber-optic cables linking millions of networks worldwide. Understanding this chain matters because each link can fail independently, and knowing which link failed is the key to fixing it.
+When you open a website, your message travels along a chain. It starts at your device, such as a laptop, phone or tablet. Then it goes to the router, the modem and your internet provider. At the end is the computer that stores the website. The page comes back the same way, in the other direction.
 
-**WiFi** is specifically the technology for the wireless connection between your device and your local router — nothing more. Your router could be connected to an internet service, or it might not be. This is why your laptop can show "Connected to WiFi" while still having no internet access: your device reached the router successfully, but the router has no path to the internet. The internet is what lives beyond your router; WiFi is just the on-ramp to your local network.
+The router is a box that shares the internet among the devices at home. The modem joins your home to the line outside. Often one box does both jobs. The provider is the company that sells you the internet. If the provider has a fault, no device at home gets a page over that line.
 
-**Connection types** vary in how they deliver your connection from the ISP to your home. **Broadband** is the general term for high-speed connections. **Cable internet** (most common in the US) sends data over coaxial TV cables — fast and widely available. **Fiber** uses light pulses through glass cables — the fastest and most reliable. **DSL** uses telephone lines — slower, often in rural areas. **Mobile data** (4G/5G) uses cell towers — convenient but shared bandwidth means it slows when towers are congested. Each has different speed limits and reliability characteristics. Your ISP plan specifies a maximum speed (e.g., 200 Mbps download), but actual speed depends on network congestion, distance to the ISP's equipment, and your hardware.
+Your device can reach the router in two ways. Wi-Fi uses radio through the air. Ethernet uses a network cable.
 
-**Network security** is a layered problem, not a switch you can flip. A password on your WiFi network (using WPA2 or WPA3 encryption) prevents unauthorized devices from joining your network — this is the basic minimum. But it does not protect you from threats that operate at higher levels: malicious websites, phishing emails, or software you install. Password protection means "strangers on the street can't see your network traffic or use your bandwidth"; it does not mean your device is secure from everything. Think of it as locking the front door of your house — necessary, but not a substitute for locking your valuables or being careful about who you let in.
+Lines into the home differ too. Fiber sends light through thin glass threads. It is often the fastest where it has been laid. Cable internet uses the kind of line that brings TV. DSL uses the telephone line. A satellite dish looks up to space. That helps a farm that no line reaches.
+
+A phone can also use mobile data. It reaches a tower nearby by radio, with no router. This works in a park, but many plans have a monthly limit.
+
+How do you find the broken piece? Does only one device or one room fail? Look between that device and the router. Maybe airplane mode is on, the password is wrong or you are too far away. Does every device fail, or say Connected, no internet? Then look past the router, at the modem, line or provider. If no device even finds the Wi-Fi, the router itself may be off.
+
+A full Wi-Fi sign only shows the first piece. The page may still stay empty.
+
+A Wi-Fi password keeps strangers off your network. It does not check websites or messages for you.

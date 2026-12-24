@@ -1,0 +1,23 @@
+{
+ "id": "understanding-home-systems",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"It must be a pipe\"",
+   "new": "    - \"It must be a leaking pipe\"",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"It must be the wiring\"",
+   "new": "    - \"It must be the wiring in the wall\"",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"The doors need a brighter paint\"",
+   "new": "    - \"The doors need a coat of brighter paint\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

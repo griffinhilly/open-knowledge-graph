@@ -1,0 +1,11 @@
+{
+ "id": "reading-an-email",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"The library has moved into another building\"",
+   "new": "    - \"The library has moved, so this is its new address\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

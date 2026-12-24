@@ -1,0 +1,129 @@
+{
+ "title": "Drawing the edges",
+ "intro": "Your child is learning to draw by following edges, the outer one and those inside, and to look slowly at a thing while the pencil moves.",
+ "errors": {
+  "mixes-outer-and-inner": {
+   "means": "Your child may not be asking what lies behind the edge.",
+   "next": "Ask, \"Does the thing end here, or does it go on?\""
+  },
+  "misses-the-edge": {
+   "means": "Your child may be looking at the surface.",
+   "next": "Run a finger along it and ask, \"Does the finger fall off?\""
+  },
+  "takes-the-rim-for-all": {
+   "means": "Your child may think that a contour is only the outline.",
+   "next": "Trace the fold with a finger."
+  },
+  "takes-color-for-an-edge": {
+   "means": "Your child may be following every change of color.",
+   "next": "Ask, \"Could you feel it with closed eyes?\""
+  }
+ },
+ "tasks": {
+  "edge-or-only-color": {
+   "title": "Edge, or only color?",
+   "about": "This checks whether your child can tell outer edges, edges inside and changes of only color or light."
+  },
+  "the-edges-inside": {
+   "title": "The edges inside",
+   "materials": "You need {thing}, two sheets of thin paper and a pencil.",
+   "setup": "Put the thing where your child can see it well.",
+   "say": "On the first sheet your child draws only the outer edge, as if it were a shadow. Show it to somebody and ask, \"What could it be?\" Then lay the second sheet on top. Your child traces the outer edge and adds every edge inside: {look}. No shading. Show it again and ask, \"And now?\" Ask your child, \"Which inside line helped most? Where does a line stop, and what does it hide behind?\"",
+   "watch": [
+    {
+     "see": "Lets lines start and stop where one part goes behind another.",
+     "means": "Your child sees what lies over what.",
+     "next": "Ask, \"Which part is nearest to you? How does the line show it?\""
+    },
+    {
+     "see": "Stays on the outer edge.",
+     "means": "Your child may think a contour is only the outline.",
+     "next": "Trace a fold on the real thing with a finger, then draw that one."
+    },
+    {
+     "see": "Draws prints, buttonholes or shine as well.",
+     "means": "Your child is following color too.",
+     "next": "Say, \"Today only what a finger could feel with closed eyes. A buttonhole counts.\""
+    },
+    {
+     "see": "Has the outline guessed at once.",
+     "means": "Its shape tells enough.",
+     "next": "Turn the thing and try from another side."
+    }
+   ],
+   "safety": "Pencils and pens point down when walking about. Small pieces are a choking risk for a child under 3 or one who mouths things."
+  },
+  "stop-when-you-look-down": {
+   "title": "Stop when you look down",
+   "materials": "You need {thing}, paper taped down and a pencil.",
+   "setup": "Your child sits so that the thing and the paper are both easy to see.",
+   "say": "Say, \"The pencil may move only while your eyes are on the thing. You may look down whenever you like, but then the pencil stands still.\" Sit beside your child and say \"stop\" when the eyes leave the thing and the pencil goes on. After three minutes swap: your child is the referee and you draw. Ask, \"When did you want to look down?\" Then ask them to look at {part} and say what goes in front.",
+   "watch": [
+    {
+     "see": "Looks, stops, checks and goes on.",
+     "means": "Your child uses the paper only to check.",
+     "next": "Try five minutes."
+    },
+    {
+     "see": "Draws long stretches while looking at the paper.",
+     "means": "Your child may be drawing what is already known.",
+     "next": "Say, \"A short piece, as long as your thumb, then stop.\""
+    },
+    {
+     "see": "Makes lines that do not meet.",
+     "means": "This happens to nearly everybody.",
+     "next": "Place the pencil anew at the next edge. No rubbing out today."
+    },
+    {
+     "see": "Enjoys catching you.",
+     "means": "Your child sees the rule from outside.",
+     "next": "Ask, \"How could you tell that I was not looking?\""
+    }
+   ],
+   "safety": "Pencils and pens point down when walking about. Keys and glasses are small pieces and a choking risk for a child under 3 or one who mouths things. Wash hands after touching the plant.",
+   "values": {
+    "a houseplant you know is safe, only one stem": "one stem of a houseplant you know is safe"
+   }
+  },
+  "memory-against-eyes": {
+   "title": "Memory against eyes",
+   "materials": "You need {thing}, kept out of sight at first, two sheets and a pencil.",
+   "setup": "Do not say that a second drawing follows.",
+   "say": "Say, \"Draw {thing} from memory.\" Then your child sits in front of it and draws it again, slowly, along its edges. Lay both side by side. Ask, \"Find three things that your memory left out or made up.\" You can also ask, \"{ask1}\" Then ask, \"Which drawing shows any such thing, and which shows only this one?\" The first one is no mistake. It shows what the head keeps.",
+   "watch": [
+    {
+     "see": "Finds real differences.",
+     "means": "Your child is checking a drawing against the thing.",
+     "next": "Ask, \"What will you look at first next time?\""
+    },
+    {
+     "see": "Draws the memory picture a second time.",
+     "means": "Your child may not have looked much.",
+     "next": "Cover the first one and ask a question about one small part."
+    },
+    {
+     "see": "Is cross about the first one.",
+     "means": "Your child may see it as a failure.",
+     "next": "Draw your own from memory and compare too."
+    },
+    {
+     "see": "Makes a very exact memory drawing.",
+     "means": "Your child may know the thing well.",
+     "next": "Choose something your child rarely looks at."
+    }
+   ],
+   "safety": "If it is a fork, its points stay down on the table. At a faucet, use cold water only and wipe the floor. Pencils and pens point down when walking about.",
+   "values": {
+    "how many tines? how does the neck bend?": "How many tines does it have? How does the neck bend?",
+    "where does the handle sit? how does the pipe bend?": "Where does the handle sit? How does the pipe bend?",
+    "how many pairs of holes? where does the tongue begin?": "How many pairs of holes are there? Where does the tongue begin?"
+   }
+  }
+ },
+ "lines": {
+  "edge-kind": "What kind of line is this, for a drawing of edges only? Tap one. Then tap the check mark.",
+  "edge-kind.outer": "Here the thing ends and something else begins.",
+  "edge-kind.inner": "Here, inside the outline, one part lies over another, meets it or folds.",
+  "edge-kind.none": "The surface goes on here. Only its color or the light on it changes, so a drawing of edges leaves it out."
+ }
+}

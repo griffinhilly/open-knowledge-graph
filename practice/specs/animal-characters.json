@@ -1,0 +1,334 @@
+{
+ "topic": "animal-characters",
+ "understand": {
+  "both": "an animal in a story can do some things a real one does and some things only people do",
+  "own": "the kind of animal does not tell what this one is like; what it does in this story tells",
+  "real": "real animals have their own needs, not the ones in the story"
+ },
+ "can": {
+  "split": {
+   "claim": "explain",
+   "does": "tells what a story animal does that a real one does too, and what only people do"
+  },
+  "own": {
+   "claim": "explain",
+   "does": "tells what one story animal is like from what it did, not from its kind"
+  },
+  "act": {
+   "claim": "produce",
+   "does": "acts an animal the real way and the story way"
+  },
+  "needs": {
+   "claim": "transfer",
+   "does": "keeps a real animal's needs apart from a story animal's"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes up an animal character"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "two-ways-to-be",
+   "can": "act",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "animal": "cat",
+      "real": "stretch, wash a paw, curl up",
+      "story": "put on a hat, pour tea, say good morning"
+     },
+     {
+      "animal": "dog",
+      "real": "sniff the floor, scratch an ear, turn around and lie down",
+      "story": "drive a bus and call out the stops"
+     },
+     {
+      "animal": "duck",
+      "real": "waddle, flap, dip your head as if into water",
+      "story": "brush your teeth and look for your pajamas"
+     },
+     {
+      "animal": "horse",
+      "real": "swish your tail, munch grass, stamp a foot",
+      "story": "stir a pot of soup and taste it"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "clear some floor | adult goes first",
+   "ask": "say: watch, this is a real {animal} | adult does it: {real} | say: and this is a {animal} in a story | adult does it: {story} | child tries both, any way they like | then child does one and adult guesses which: real or story",
+   "watch": [
+    {
+     "see": "does the two in different ways",
+     "means": "may be keeping the animal and the character apart",
+     "next": "child picks the next animal"
+    },
+    {
+     "see": "makes only the animal's sound",
+     "means": "a sound is part of the real animal",
+     "next": "ask: how does it move?"
+    },
+    {
+     "see": "does the same thing both times",
+     "means": "one of the two may be more fun",
+     "next": "join in; then add one thing only people do, such as reading a letter"
+    },
+    {
+     "see": "watches and does not join",
+     "means": "watching is a way in",
+     "next": "adult does one more; child tells you what to do"
+    }
+   ],
+   "safety": "clear floor, no climbing or jumping off things"
+  },
+  {
+   "id": "which-part-is-real",
+   "can": "split",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Hen",
+      "animal": "hen",
+      "story": "Hen scratched in the dirt and found a worm. Then she bought a ticket and rode the bus to work.",
+      "real": "scratched in the dirt and found a worm",
+      "person": "bought a ticket and went to work"
+     },
+     {
+      "who": "Cat",
+      "animal": "cat",
+      "story": "Cat put on her glasses and wrote a letter to Mouse. Then she slept all afternoon in a sunny spot.",
+      "real": "slept in a sunny spot",
+      "person": "wore glasses and wrote a letter"
+     },
+     {
+      "who": "Squirrel",
+      "animal": "squirrel",
+      "story": "Squirrel dug a small hole and hid a nut in it. Then he drew a map so he would not forget the place.",
+      "real": "dug a hole and hid a nut",
+      "person": "drew a map"
+     },
+     {
+      "who": "Dog",
+      "animal": "dog",
+      "story": "Dog baked a cake for his friend. Then he sniffed all along the fence and dug a hole beside it.",
+      "real": "sniffed along the fence and dug a hole",
+      "person": "baked a cake"
+     }
+    ]
+   },
+   "materials": "none | a toy for {who} if you have one",
+   "setup": "tell it once, in one even voice: {story}",
+   "ask": "ask: what did {who} do that a real {animal} does? | then: what did {who} do that only people do? | like a real {animal}: {real} | like a person: {person} | tell it again if asked",
+   "watch": [
+    {
+     "see": "tells one of each",
+     "means": "may be keeping the animal and the person parts apart",
+     "next": "ask child to add one more thing of each kind"
+    },
+    {
+     "see": "tells what happened, does not split it",
+     "means": "remembers the story | splitting it is harder",
+     "next": "take one thing at a time: act it out as a real {animal}. does it fit?"
+    },
+    {
+     "see": "says real ones do the people part too",
+     "means": "may be joking, or may be taking the story as fact",
+     "next": "ask: how would it hold it? | then say plainly what real ones do"
+    },
+    {
+     "see": "says a real {animal} does not do the animal part",
+     "means": "may not have seen one do it",
+     "next": "say that they do; look for one outdoors, in a book of facts or a video"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "not-all-the-same",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "Brown Bear",
+      "two": "Gray Bear",
+      "story": "Brown Bear found a pot of honey and called everyone to come and have some. Gray Bear found a pot of honey and sat on the lid so that nobody would see it.",
+      "next": "a hungry mouse comes along",
+      "fits": "Brown Bear gives the mouse some, and Gray Bear keeps very still on the lid"
+     },
+     {
+      "one": "Red Fox",
+      "two": "White Fox",
+      "story": "Red Fox heard a noise in the night and crawled under the leaves. White Fox heard a noise in the night, lit a lamp and went out to look.",
+      "next": "someone knocks at the door",
+      "fits": "Red Fox hides, and White Fox opens the door to see"
+     },
+     {
+      "one": "Long Mouse",
+      "two": "Round Mouse",
+      "story": "Long Mouse put all her crayons in a row before she drew. Round Mouse drew on the paper, on the table and on his own foot.",
+      "next": "they are making soup",
+      "fits": "Long Mouse sets out the spoons first, and Round Mouse gets soup on the ceiling"
+     }
+    ]
+   },
+   "materials": "two cups or socks, one to be {one} and one to be {two}",
+   "setup": "say each name as you touch its cup | tell it: {story}",
+   "ask": "ask: now {next}. what might {one} do? | then: what might {two} do? | then: what in the story makes you think so? | one idea: {fits} | anything that fits how each one acted is right",
+   "watch": [
+    {
+     "see": "gives each one something that fits",
+     "means": "may be going by what each one did",
+     "next": "ask: would you like to play with one of them? which?"
+    },
+    {
+     "see": "has both do the same",
+     "means": "may be thinking of the animal, not of this one",
+     "next": "tell the part about one of them again, then ask again"
+    },
+    {
+     "see": "tells the second as the opposite of the first",
+     "means": "can fit | may also be just the opposite word",
+     "next": "ask: what did that one do in the story?"
+    },
+    {
+     "see": "says what they would do",
+     "means": "thinking as themselves",
+     "next": "say: that is you; and {one}?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-visitors",
+   "can": "needs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "animal": "duck",
+      "need": "water to swim in, plants and small water animals to eat, a safe place to rest; bread is not a good food for it"
+     },
+     {
+      "animal": "cat",
+      "need": "cat food or meat, water, a warm place to sleep; it does not need milk"
+     },
+     {
+      "animal": "horse",
+      "need": "grass or hay, water, a field to move about in"
+     },
+     {
+      "animal": "frog",
+      "need": "a damp place, water, insects to eat"
+     }
+    ]
+   },
+   "materials": "none | paper to draw on if wanted",
+   "setup": "say: two visitors are coming to our home, a {animal} from a story and a real {animal}",
+   "ask": "ask: what would the {animal} from the story like us to get ready? | then: what would the real {animal} need? | for the story one, any idea | for a real one, for example: {need}",
+   "watch": [
+    {
+     "see": "gives the real one something it truly needs",
+     "means": "may be thinking about the living animal",
+     "next": "ask: what would it not like about our home?"
+    },
+    {
+     "see": "gives both the same, such as a chair and a cookie",
+     "means": "may be lending the story to the real one",
+     "next": "say: that suits the one from the story; what do real ones eat? where do they sleep?"
+    },
+    {
+     "see": "does not know what a real one needs",
+     "means": "a gap in animal facts, not in the idea",
+     "next": "tell one thing from the list, or look it up together"
+    },
+    {
+     "see": "wants to get one",
+     "means": "may take the game as a plan",
+     "next": "say: this is only pretend; no {animal} is coming"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "make-one-up",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "stuff": [
+      "paper and crayons",
+      "a sock to wear on your hand",
+      "an old paper bag and crayons"
+     ],
+     "question": [
+      "what does it love to do?",
+      "what is it a bit afraid of?",
+      "what does it always carry?",
+      "what makes it laugh?"
+     ]
+    }
+   },
+   "materials": "{stuff}",
+   "setup": "adult makes one too, next to child",
+   "ask": "say: let us make up an animal for a story | child chooses the animal | then: {question} | leave the rest to child | adult asks to meet it and says hello",
+   "watch": [
+    {
+     "see": "tells you a lot about it",
+     "means": "a character is growing",
+     "next": "ask: what happened to it this morning?"
+    },
+    {
+     "see": "makes the animal, says little",
+     "means": "making can be the whole of it",
+     "next": "say hello to it in a small voice, and wait"
+    },
+    {
+     "see": "makes a character from a book",
+     "means": "borrowing is how many stories start",
+     "next": "ask: what will it do that it never did in the book?"
+    },
+    {
+     "see": "changes it to another animal",
+     "means": "own idea",
+     "next": "go along with it"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | anything added to the animal: too big to fit in a mouth"
+  }
+ ],
+ "left_out": {
+  "any screen task": "telling the two parts apart needs talk",
+  "could a talking animal be real": "real-vs-make-believe covers events that could and could not happen",
+  "who did what in a story": "characters-we-love covers it",
+  "facts about many animals": "belongs to the science topics"
+ }
+}

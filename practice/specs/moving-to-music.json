@@ -1,0 +1,294 @@
+{
+ "topic": "moving-to-music",
+ "understand": {
+  "what": "moving to music = letting the body answer what the ears hear: sway, clap, stamp, dance",
+  "free": "no one right way | big, small, sitting down and still are all fine",
+  "beat": "moving exactly on the beat comes slowly and is easier with a partner",
+  "change": "music can change, and a mover may change with it or on purpose do the opposite"
+ },
+ "can": {
+  "lead": {
+   "claim": "produce",
+   "does": "makes up own moves to music"
+  },
+  "with": {
+   "claim": "produce",
+   "does": "moves in time with a partner for a while"
+  },
+  "vary": {
+   "claim": "transfer",
+   "does": "finds more than one way to move to the same music"
+  },
+  "return": {
+   "claim": "recognize",
+   "does": "notices when a part of a song comes back, and moves for it"
+  },
+  "thing": {
+   "claim": "produce",
+   "does": "lets something else dance to the music"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "copy-me-dancing",
+   "can": "lead",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "music": [
+      "a phone or radio with a lively song",
+      "a phone or radio with a slow song",
+      "your own singing"
+     ],
+     "part": [
+      "only your arms",
+      "your whole body",
+      "anything you like while you sit down",
+      "your feet, but softly as a cat"
+     ]
+    }
+   },
+   "materials": "{music}",
+   "setup": "room to move | child leads, adult follows",
+   "ask": "say: you are the dance leader; I do what you do | move with {part} | after a while swap | then nobody copies and each does an own dance",
+   "watch": [
+    {
+     "see": "makes up moves",
+     "means": "has ideas of own",
+     "next": "copy them closely; name one: you are rocking"
+    },
+    {
+     "see": "stands still and watches or listens",
+     "means": "listening counts",
+     "next": "sway gently yourself; no asking"
+    },
+    {
+     "see": "copies you instead",
+     "means": "wants company, or a first idea",
+     "next": "do two small moves and let child pick"
+    },
+    {
+     "see": "runs wildly",
+     "means": "excited",
+     "next": "change to a slow song, or to a sitting dance"
+    }
+   ],
+   "safety": "clear floor, bare feet or shoes, not socks | music at low to middle volume | never lift or swing a child by the hands or arms"
+  },
+  {
+   "id": "rock-together",
+   "can": "with",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "move": [
+      "rock from side to side",
+      "bounce at the knees",
+      "pat knees"
+     ],
+     "song": [
+      "a song you both know",
+      "\"la la la\" to any tune"
+     ]
+    }
+   },
+   "materials": "your voice",
+   "setup": "stand or sit facing each other | child starts to {move}; adult joins at child's speed",
+   "ask": "adult sings {song} at the speed child is moving | ten or more moves together | then adult stops moving but keeps singing: does child go on? | then adult moves again a tiny bit slower",
+   "watch": [
+    {
+     "see": "stays with you",
+     "means": "moves in time with a person",
+     "next": "sing on and let child keep it going alone"
+    },
+    {
+     "see": "moves evenly at own speed",
+     "means": "has a beat of own, not yours yet",
+     "next": "go back to child's speed and join it"
+    },
+    {
+     "see": "moves in bursts",
+     "means": "is having fun, or the beat is hard to hold",
+     "next": "march or rock side by side, touching"
+    },
+    {
+     "see": "stops when you stop",
+     "means": "follows eyes as well as ears",
+     "next": "sing with your body still, a little stronger on the beat"
+    },
+    {
+     "see": "follows when you slow down",
+     "means": "listens or watches for change | slowing down is hard",
+     "next": "change the move, not the speed"
+    }
+   ],
+   "safety": "clear floor, bare feet or shoes, not socks | music at low to middle volume | never lift or swing a child by the hands or arms"
+  },
+  {
+   "id": "three-dances-one-song",
+   "can": "vary",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "a dance up high, on your toes",
+      "two": "a dance down low, near the floor"
+     },
+     {
+      "one": "a dance on one spot",
+      "two": "a dance that goes across the room"
+     },
+     {
+      "one": "a tiny dance with fingers only",
+      "two": "the biggest dance you can do"
+     },
+     {
+      "one": "a smooth dance, like water",
+      "two": "a jerky dance, like a robot"
+     }
+    ]
+   },
+   "materials": "a phone or radio | one song",
+   "setup": "play the same song, or the same part of it, each time",
+   "ask": "say: first dance: {one} | then: {two} | then: a dance nobody has seen before, your own | ask: which one do you want to do again?",
+   "watch": [
+    {
+     "see": "finds a different move each time",
+     "means": "can answer one song in many ways",
+     "next": "let child set three dances for adult"
+    },
+    {
+     "see": "does the same move three times",
+     "means": "likes that one, or no new idea yet",
+     "next": "change only one thing: the same move, but tiny"
+    },
+    {
+     "see": "goes against the music, such as slow to a fast song",
+     "means": "a fair choice, not a mistake",
+     "next": "ask: shall I try it your way too?"
+    },
+    {
+     "see": "sits down",
+     "means": "tired, or done",
+     "next": "stop; let the hands dance if child wants"
+    }
+   ],
+   "safety": "clear floor, bare feet or shoes, not socks | music at low to middle volume | never lift or swing a child by the hands or arms"
+  },
+  {
+   "id": "it-comes-back",
+   "can": "return",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "move": [
+      "turn round slowly once",
+      "stamp on the spot",
+      "wave both hands in the air",
+      "clap along"
+     ]
+    }
+   },
+   "materials": "your voice, or a recorded song child knows",
+   "setup": "choose a song with a part that comes back, such as a chorus | adult knows where it comes | sing or play it once first",
+   "ask": "say: every time this part comes back, {move} | sing that part so child knows it | in the other parts child moves any way or rests | play or sing it all | second time adult does not start first",
+   "watch": [
+    {
+     "see": "does the move when the part comes",
+     "means": "hears that the part is back",
+     "next": "child picks a second move for the other part"
+    },
+    {
+     "see": "waits for you to start",
+     "means": "follows eyes, not ears yet",
+     "next": "look away or sit behind child for the next turn"
+    },
+    {
+     "see": "does the move all the time",
+     "means": "likes it, or the part is hard to pick out",
+     "next": "sing only the end of the other part and then the part that comes back"
+    },
+    {
+     "see": "starts a bit late",
+     "means": "needs a moment to know it | fine",
+     "next": "sing the first word a bit stronger"
+    }
+   ],
+   "safety": "clear floor, bare feet or shoes, not socks | music at low to middle volume | never lift or swing a child by the hands or arms"
+  },
+  {
+   "id": "let-it-dance",
+   "can": "thing",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "a dish towel",
+      "a soft toy",
+      "a sheet of paper",
+      "a big sock"
+     ],
+     "kind": [
+      "slow",
+      "lively",
+      "with stops in it"
+     ]
+    }
+   },
+   "materials": "{thing}",
+   "setup": "good for a child who does not want to dance or be looked at",
+   "ask": "play or sing something {kind} | say: let us see how this one dances | adult does it with another thing alongside | child decides when the dance ends",
+   "watch": [
+    {
+     "see": "moves the thing with the music",
+     "means": "listens through the hands",
+     "next": "change the music and wait"
+    },
+    {
+     "see": "moves it any way at all",
+     "means": "plays | fine",
+     "next": "join in without a word"
+    },
+    {
+     "see": "drops it and dances too",
+     "means": "ready to move",
+     "next": "dance along"
+    },
+    {
+     "see": "watches yours dance",
+     "means": "takes part by looking",
+     "next": "keep going; put child's thing within reach"
+    }
+   ],
+   "safety": "towel in the hands, not over the face or round the neck | clear floor | low volume"
+  }
+ ],
+ "left_out": {
+  "freeze when the music stops": "sound-and-silence has it",
+  "walk loud and quiet, fast and slow drumming": "loud-and-quiet and fast-and-slow have it",
+  "score for dancing or for being on the beat": "no pass mark is known, and own dance is not marked",
+  "screen task": "moving with a person works better than with a machine at this age"
+ }
+}

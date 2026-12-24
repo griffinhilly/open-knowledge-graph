@@ -1,0 +1,190 @@
+{
+ "title": "More, fewer and the same",
+ "intro": "Your child is learning to compare groups: one for each with some left over means more, and none left over means the same. The group that takes up the most room need not have the most things, and adding or taking away can change the answer.",
+ "errors": {
+  "goes-by-size": {
+   "means": "Your child may go by the size of the dots, or may have mixed up more and fewer.",
+   "next": "Make both groups with large blocks of one size, one block for each dot. Then pair them one to one."
+  },
+  "mixes-more-and-fewer": {
+   "means": "Your child may have mixed up more and fewer, miscounted, or gone by the size of the dots.",
+   "next": "Say, \"Fewer means not as many.\" Then ask again with two small piles."
+  }
+ },
+ "tasks": {
+  "one-for-each": {
+   "title": "One for each",
+   "materials": "{a}, {b} and a few spares of each. Any cups should be plastic.",
+   "setup": "Make two loose groups, a little apart. Do not say how many there are.",
+   "say": "\"Is there just one of these for each of those? How can we find out without counting?\" Let your child try it. Ask, \"Which are there more of? Or is it the same?\" Then, \"How could we make it come out even?\" The answer: {res}. To make it even: {mend}.",
+   "watch": [
+    {
+     "see": "Gives one to each and tells the answer from what is left.",
+     "means": "Your child may know what matching shows.",
+     "next": "Ask, \"How many must we bring to make it even? Any?\""
+    },
+    {
+     "see": "Counts both groups.",
+     "means": "That is just as good.",
+     "next": "Say, \"Yes. Now show me by giving one to each.\""
+    },
+    {
+     "see": "Puts two with one, or skips one.",
+     "means": "Matching is a skill of its own.",
+     "next": "Lay the first group in a row, then put one in front of each."
+    },
+    {
+     "see": "Matches well, but answers with the other group.",
+     "means": "The words more and fewer may be the hard part.",
+     "next": "If something is left over, touch it and ask, \"Which kind is this? So which are there more of?\""
+    },
+    {
+     "see": "Makes it even in another way, such as moving things out of sight.",
+     "means": "It is a true way to even it out.",
+     "next": "Ask, \"Could we also do it by bringing some?\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks, socks or spoons. Soft toys should have no loose buttons or eyes for a child under 3 or one who mouths things."
+  },
+  "does-it-fit-the-order": {
+   "title": "Check the order",
+   "materials": "15 {things}, all of one kind.",
+   "setup": "Your child counts out {mine} {things}. You are the cook at a counter, and sometimes the cook gets it wrong.",
+   "say": "Your child says the order aloud, where \"I\" means your child: \"I want {o}.\" Put out {g} and say, \"Here you are.\" Ask, \"What do you tell the cook? How do you know?\" If it does not fit, say, \"Tell the cook how to fix it.\" The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Says whether it fits, and why.",
+     "means": "Your child may use more, fewer and the same exactly.",
+     "next": "Your child is the cook and you give the order."
+    },
+    {
+     "see": "Takes whatever comes, also when it does not fit.",
+     "means": "Your child may trust the cook.",
+     "next": "Ask, \"What did you order?\" Then say, \"Put yours beside mine, one to one.\""
+    },
+    {
+     "see": "Is content with nearly right.",
+     "means": "Close can feel good enough.",
+     "next": "Ask, \"Is one without a partner? What does that tell us?\""
+    },
+    {
+     "see": "Hears fewer as more.",
+     "means": "Fewer is often learned later than more.",
+     "next": "Show one block and five blocks. Ask, \"Which has fewer?\""
+    },
+    {
+     "see": "Wants the cook to go wrong again.",
+     "means": "Being the one who checks is fun.",
+     "next": "Give a silly amount."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks, socks or spoons."
+  },
+  "they-cannot-come-together": {
+   "title": "Which do we have more?",
+   "materials": "A sheet of paper on something hard, and a crayon.",
+   "setup": "Count both yourself without telling. If there are more than 12 of one, look in one room only, or leave some out. If you have none of one, choose another thing.",
+   "say": "\"Which do we have more of here: {a} or {b}?\" Add, \"Or is it the same? We cannot put them side by side.\" Ask, \"How could we find out? Make a bet first.\" One way is to walk around and make one mark on the paper for each, with one row for {a} and one row right under it for {b}. Then ask, \"What do your marks tell you?\" The answer depends on your home.",
+   "watch": [
+    {
+     "see": "Makes marks or counts, compares them and answers.",
+     "means": "Your child may know that marks or numbers can stand for things.",
+     "next": "Ask, \"Who could we ask how many they have at home?\""
+    },
+    {
+     "see": "Answers from memory or by a feeling.",
+     "means": "It is a bet, not yet a check.",
+     "next": "Say, \"Good bet. How can we make sure?\""
+    },
+    {
+     "see": "Makes one mark for many things, or many marks for one.",
+     "means": "One mark for each is a skill of its own.",
+     "next": "Touch, mark and go on. Do the first three together."
+    },
+    {
+     "see": "Goes by which row of marks is longer, though the marks are spaced differently.",
+     "means": "Length can mislead.",
+     "next": "Join the marks of the two rows with lines, one to one."
+    },
+    {
+     "see": "Comes back with one number and has lost the other.",
+     "means": "Two numbers are a lot to carry.",
+     "next": "Write the first one down before you go on."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Stay with your child. No climbing to look: you lift things down. The crayon stays on the paper while you walk, with no running with it."
+  },
+  "three-heaps": {
+   "title": "Three heaps",
+   "materials": "{a}, {b} and {c}.",
+   "setup": "Make three heaps on the floor, not in order.",
+   "say": "\"Where are the most things? Where are the fewest?\" Ask, \"How can we be sure?\" Let your child find out in any way. Then say, \"Put the heaps in order, fewest first.\" The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Counts or matches, and orders the heaps.",
+     "means": "Your child may know that the number of things decides.",
+     "next": "Ask, \"How many must I bring so the heap with the fewest catches up?\""
+    },
+    {
+     "see": "Says, \"That one, it is the biggest heap.\"",
+     "means": "Your child goes by the room it takes, which can be right by luck.",
+     "next": "Say, \"Count things, not space.\" Lay them out in three rows, one to one."
+    },
+    {
+     "see": "Finds the most, but not the fewest.",
+     "means": "Fewest may be a newer word.",
+     "next": "Ask, \"Take one from each. Which heap runs out first?\""
+    },
+    {
+     "see": "Two heaps are the same and one is put first.",
+     "means": "No harm is done. Either way around is right.",
+     "next": "Ask, \"Does one have more? So where could they stand?\""
+    },
+    {
+     "see": "Counts well, but is unsure which number is more.",
+     "means": "The order of numbers may be there, and its meaning not yet.",
+     "next": "Match two of the heaps one to one."
+    }
+   ],
+   "safety": "Use things too big to swallow: small objects are a choking risk for a child under 3 or one who mouths things. Keep the pillows on the floor, not in a bed or crib with a baby."
+  },
+  "who-has-more-now": {
+   "title": "Who has more now?",
+   "materials": "16 {things}, two cloths, and paper and a pencil in case the numbers are forgotten.",
+   "setup": "Your child counts out {k} {things} and {m} for you. You both see who has more, or that it is the same. Then put a cloth over each group.",
+   "say": "Now make this change: {ch}. What is added goes under the cloth, and what leaves is put far away. Before anybody looks, ask, \"Who has more now? Or is it the same?\" Then, \"What makes you think so?\" Lift the cloths and match them one to one. The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Answers before looking and tells why.",
+     "means": "Your child may follow a change in thought.",
+     "next": "Your child thinks up a change for you."
+    },
+    {
+     "see": "Answers as if nothing had changed.",
+     "means": "Your child may hold on to the start. For one of the changes that happens to be right.",
+     "next": "Ask, \"What did we just do? Did both groups change?\""
+    },
+    {
+     "see": "Says the one who got something has more, without thinking of the other group.",
+     "means": "Getting some can feel like having more. It can be right by luck.",
+     "next": "Ask, \"And how many did the other one have?\""
+    },
+    {
+     "see": "Wants to look first.",
+     "means": "Seeing is surer.",
+     "next": "Ask for a guess first, then look."
+    },
+    {
+     "see": "Has forgotten the numbers.",
+     "means": "Two numbers and a change are a lot to keep in mind.",
+     "next": "Look again and draw a line on paper for each thing. Lay the paper on the cloth."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks, socks or spoons. The cloth stays on the floor or table: nothing over a face, never around a neck."
+  },
+  "big-dots-small-dots": {
+   "title": "Big dots, small dots",
+   "about": "Your child picks which of two groups has more dots, or fewer, when one group has big dots and the other small ones."
+  }
+ }
+}

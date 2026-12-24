@@ -26,60 +26,77 @@ status: validated
 # Charcoal Drawing Techniques
 
 ## Core Idea
-Charcoal is a forgiving, high-contrast drawing medium that encourages thinking in tonal masses rather than lines. Vine charcoal erases easily with a kneaded eraser, making it ideal for building and refining tonal values. Compressed charcoal is darker and more permanent, used for final darks. The medium invites a subtractive approach: cover the entire paper with a mid-tone, then erase out lights and add darks, rather than building up from white. This mass-based approach produces more convincing three-dimensionality than line-based work.
+Charcoal is burnt wood for drawing. It covers big areas fast, and it smears and wipes off easily. Soft charcoal, thin sticks of willow or vine, comes off with an eraser, so you can change light and dark as you go. Compressed charcoal is blacker and harder to rub out. Keep it for the last dark places. You can make the whole paper gray first, take out the light with the eraser and add the dark. Working with lines is another good way. Do not blow the dust, so that you do not breathe it. With asthma or a cough, take a soft pencil.
 
 ## How It's Best Learned
-Begin with a full-paper tone-field exercise: cover the paper with vine charcoal, then use a kneaded eraser to pull out highlight shapes. Apply this technique immediately to a still-life setup under a single directional light source.
+Lay newspaper under everything and tape the paper down.
+
+1. Cover a sheet with soft charcoal and wipe it to a middle gray with a paper towel.
+2. Draw a moon behind clouds with the eraser. Press, lift, and turn it to a clean side.
+3. Add the few darkest places last, with compressed charcoal or a charcoal pencil.
+4. Draw a cup beside one lamp. Keep one edge sharp and let one disappear.
+5. Wipe a drawing to fog and bring it back with six strokes.
+
+If you are stuck because everything is gray, put the lightest place right beside the darkest.
+
+Use charcoal with the AP seal, the words "conforms to ASTM D4236" and no warning. A grown-up checks the label. Do not blow the dust: tap the sheet over newspaper and wipe the table with a damp cloth. Keep your hands off your face and wash them after. If you have asthma or a cough, use a soft pencil, no charcoal. Fixative spray is only for a grown-up, outdoors, with children away. A clean sheet over the drawing protects it too. Use a cool lamp, never into eyes, and no candles. The eraser is a small piece, a choking risk for a child under 3 or one who mouths things.
 
 ## Common Misconceptions
-- Students treat charcoal like a pencil and draw outlines first, missing the medium's strength. Charcoal rewards mass-first thinking.
-- Smudging with fingers is a technique, not a mistake, but over-blending loses edge definition. Balance lost edges with found edges.
+- Charcoal is a thick pencil. Lay the stick on its side and make areas.
+- The eraser is for mistakes. Here it draws light.
+- More smudging looks better finished. If every edge is soft, things are hard to find, so keep some sharp.
+- Blow the dust away. Tap the sheet instead.
+- Hairspray holds it. Sprays are nothing for children. Lay a clean sheet on top.
 
 ## Questions
 
 ```yaml
-- question: "A student begins a charcoal drawing of a lit apple by carefully outlining the apple's shape with a charcoal line, then filling shadows inside the outline. What would an experienced charcoal artist say about this approach?"
+- question: "You draw an apple in charcoal. First you make a careful outline, then you fill it in. What do you use little of?"
   type: multiple-choice
   options:
-    - "It's the correct method — outlines provide essential structure for any drawing"
-    - "It misses charcoal's strength: the medium rewards starting with tonal masses and a mid-tone field, not outlines"
-    - "Outlining is correct, but only compressed charcoal should be used for outlines"
-    - "The approach is fine as long as smudging is avoided"
+    - "The way charcoal makes lines"
+    - "The way it covers big areas fast"
+    - "The way it marks white paper"
+    - "The way it breaks into short bits"
   answer: 1
-  explanation: "Charcoal's unique power is its suitability for mass-based, subtractive thinking — not line-based construction. Starting with a mid-tone field and then pulling out lights and pushing in darks produces more convincing three-dimensionality than outlining first. Drawing outlines in charcoal carries over a pencil habit that works against the medium's strengths."
+  explanation: "Charcoal on its side covers a big area fast and wipes off again. So you can start with light and dark areas. An outline is allowed too; then you use less of what charcoal does best."
 
-- question: "An artist has laid a vine charcoal mid-tone across the whole paper and developed most of the drawing. Now she wants to add the deepest, most intense blacks. Which tool should she use?"
+- question: "Your picture in soft charcoal is nearly done. Now you want the blackest black. What do you take?"
   type: multiple-choice
   options:
-    - "More vine charcoal, applied with heavy pressure"
-    - "A kneaded eraser — pressing it firmly creates dark marks"
-    - "Compressed charcoal, which produces richer, more permanent blacks"
-    - "Either vine or compressed charcoal — they produce the same darkness"
+    - "More soft charcoal, pressed hard"
+    - "A clean eraser, pressed very hard"
+    - "Compressed charcoal, used at the end"
+    - "A paper towel, rubbed in circles"
   answer: 2
-  explanation: "Compressed charcoal is denser and darker than vine charcoal, producing rich, velvety blacks that vine charcoal cannot match. Vine charcoal is ideal for the initial block-in because it erases easily and allows revision. Compressed charcoal is reserved for final, committed darks because it is harder to erase. Using both — vine for the foundation, compressed for the deepest marks — gives the full value range."
+  explanation: "Compressed charcoal is powder pressed together with a binder. It is blacker than soft charcoal and harder to rub out, so it comes last. Soft charcoal is good for the start, since it wipes off."
 
-- question: "In charcoal drawing, a kneaded eraser is an active mark-making tool, not just a device for fixing mistakes."
+- question: "In charcoal drawing the eraser can draw, not only take away mistakes."
   type: true-false
   answer: true
-  explanation: "In the subtractive charcoal approach, the kneaded eraser lifts vine charcoal off a mid-tone ground to create highlights and light areas — it carves light out of darkness. This means erasing is a creative, deliberate act. Shaped to a point for precise highlights or pressed flat for broad lifts, the eraser is as essential as the charcoal stick itself."
+  explanation: "On a gray sheet the eraser lifts charcoal off and leaves a light mark. Pressed to a point it makes a small light, pressed flat a big one."
 
-- question: "A charcoal drawing with uniformly soft, blended edges throughout looks more polished and finished than one with a mix of sharp and soft edges."
+- question: "When every edge in a charcoal drawing is smudged soft, single things become harder to make out."
   type: true-false
-  answer: false
-  explanation: "Over-blending loses edge definition and makes a drawing feel foggy and insubstantial. The interplay between lost edges (soft, gradual transitions where forms turn away from light) and found edges (sharp, crisp boundaries where values meet abruptly) is what gives a charcoal drawing atmosphere and focus. Sharp edges attract the eye; soft edges let it rest. Mastery requires controlling this balance, not eliminating it."
+  answer: true
+  explanation: "An edge shows where light meets dark. Without any sharp one the eye finds less to hold on to. That can be what you want, for fog. Otherwise keep a few edges sharp."
 
-- question: "Explain the subtractive charcoal approach and why it might produce a more convincing sense of three-dimensional form than starting with outlines."
+- question: "Explain how to draw with an eraser in charcoal, and how it differs from starting with outlines."
   type: short-answer
-  answer: "Cover the entire paper with vine charcoal and blend to a mid-tone. Then use a kneaded eraser to lift out light areas and compressed charcoal to deepen shadows — working from both ends toward the extremes simultaneously. This forces you to think in tonal masses from the start, which is how light actually describes form. Outlines are mental shortcuts that flatten form; the subtractive approach builds form by sculpting light and dark directly."
-  explanation: "Three-dimensionality in drawings is created through value gradations, not edges. An outline defines a boundary but leaves the interior flat until values are added. Starting with tonal masses skips the outline stage entirely and forces value decisions from the first mark — the same way a sculptor works with volume rather than contour. This is why charcoal traditionally dominates academic figure and portrait study."
+  answer: "Cover the paper with soft charcoal and wipe it to a middle gray. Take out the light areas with a kneaded eraser and add the darkest places last. With outlines you begin with edges on white; here you begin with light and dark areas."
+  explanation: "Solid things show in light and dark. The gray sheet lets you go both ways, lighter and darker. Many artists use both ways."
 ```
 
 ## Explainer
 
-Your understanding of value and tone — the scale from light to dark that creates the illusion of form — is the foundation that makes charcoal drawing click. If pencil shading taught you to build up tones gradually through controlled pressure and layered strokes, charcoal inverts that workflow entirely. Instead of starting with a white page and carefully adding darkness, charcoal invites you to **think subtractively**: cover the paper in a mid-tone, then carve out the light and press in the dark. This reversal is not just a procedural change — it transforms how you see and plan a drawing.
+To make charcoal, wood is heated with almost no air. It turns black and does not burn to ash. A soft stick is loose. Compressed charcoal is black powder pressed together with a binder, a kind of glue, so it holds on to the paper.
 
-The medium comes in two main forms. **Vine charcoal** is soft, powdery, and easy to erase — essentially a stick of lightly burned wood. It lays down a gentle, even tone and can be lifted cleanly with a kneaded eraser, making it ideal for the initial block-in where you are still finding your shapes and values. **Compressed charcoal** is denser and darker, made from charcoal powder bound with a binder and pressed into sticks or pencils. It produces rich, velvety blacks that vine charcoal cannot match, but it is harder to erase, so it is best reserved for final darks and committed marks. Using both in a single drawing — vine for the broad tonal foundation, compressed for the definitive darks — gives you the full value range from soft grays to near-black.
+With a pencil you start on white paper and mostly go darker. From a gray sheet you can go both ways.
 
-The subtractive approach is where charcoal truly distinguishes itself. Begin by rubbing vine charcoal across the entire paper and blending it with a chamois or paper towel to create a uniform mid-gray tone. Now you have a starting point that is neither light nor dark — a visual middle ground. From here, use a kneaded eraser to lift out the lightest areas: the highlights on a forehead, the bright edge of a cup, the reflected light along a jaw. Shape the eraser to a point for precise highlights or press it flat for broad lifts. Then use compressed charcoal to deepen the shadows: the core shadow under a chin, the cast shadow behind an object, the darkest crevice in a still life. You are sculpting the drawing from both directions simultaneously, which produces a more unified tonal result than building up from white.
+Try a white cup on a dark cloth. Start with a gray sheet. Lift out the bright side of the cup with your eraser. Press the eraser to a point and make the small shine on the rim. Darken the cloth beside the bright side. Last, add the darkest place, inside the handle or under the cup. The cup shows without any line, because light stands beside dark.
 
-**Edge control** is the final skill that elevates charcoal work. Because charcoal smudges readily, you can create soft, gradual transitions — **lost edges** — where forms turn gently away from the light. But a drawing made entirely of soft edges feels foggy and insubstantial. The counterbalance is **found edges**: sharp, crisp boundaries where one value meets another abruptly, as where a dark cast shadow meets a lit surface. The interplay between lost and found edges is what gives a charcoal drawing its sense of atmosphere and focus. Sharp edges pull the eye; soft edges let it rest. Learning to control this balance — knowing when to blend and when to leave a mark alone — is the core of mastering the medium.
+Now look at the edges. A sharp edge pulls your eye. A smudged edge lets your eye slide past. Painters call these found edges and lost edges. On your cup, make a sharp edge on the bright side and a lost one on the shadow side. Then draw the same cup again with other edges sharp. Ask somebody where they look first in each drawing.
+
+Charcoal lies loosely on the paper, so your hand can wipe it away. Begin at the top and lay a clean sheet under your hand.
+
+Put newspaper under your sheet. Tap the dust off and never blow it. Wipe the table with a damp cloth and wash your hands. With asthma or a cough, take a soft pencil. Use no spray: lay a clean sheet on top of your drawing.

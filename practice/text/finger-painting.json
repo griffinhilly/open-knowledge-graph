@@ -1,0 +1,162 @@
+{
+ "title": "Finger painting",
+ "intro": "Your child is learning that a hand is many tools, because fingertips, knuckles, palm and fist each leave a different mark. Paint also tells the hand something: wet, cool, slippery or gritty. On a tray, marks can be wiped away and made again, and pressing paper on top keeps one.",
+ "errors": {},
+ "tasks": {
+  "this-bit-of-your-hand": {
+   "title": "This bit of your hand",
+   "materials": "You need two spoonfuls of washable finger paint on a flat plate, in a color that shows up on what you paint on. You also need {surface}, taped down.",
+   "setup": "Dress your child in old clothes with sleeves up, and keep a wet cloth within reach. No brush today.",
+   "say": "\"I wonder what marks you can make with {part}.\" Then wait. Your child may use any other part.",
+   "watch": [
+    {
+     "see": "Tries it, then other parts.",
+     "means": "Your child is finding out that a hand is many tools.",
+     "next": "Say what you see, such as wide, thin or dotted."
+    },
+    {
+     "see": "Uses both arms up to the elbow.",
+     "means": "The whole body has joined in.",
+     "next": "That is fine. Move the cloth closer."
+    },
+    {
+     "see": "Dips one finger and wipes it off.",
+     "means": "Your child wants to stay clean.",
+     "next": "Offer the paint-in-a-bag game, or a brush."
+    },
+    {
+     "see": "Stops after a minute.",
+     "means": "Your child decides when it is finished.",
+     "next": "Wash hands together. That is part of it."
+    }
+   ],
+   "safety": "Use washable, child-safe finger paint, which is not for eating. Keep hands away from eyes until washed. If there are cuts or sore skin, wait until they have healed. Wash hands after. Wipe wet floors dry. Stay close to any bowl or sink of water."
+  },
+  "make-it-and-wipe-it": {
+   "title": "Make it, wipe it",
+   "materials": "You need a smooth tray or a wipe-clean table, and washable finger paint in a color that shows up on it. Try a corner first, because some tables stain.",
+   "setup": "Spread the paint thin over the tray together.",
+   "say": "\"This is {world}. What happens here?\" Your child draws in the paint with their fingers. Then smooth it over with a flat hand. \"All gone. What happens next?\"",
+   "watch": [
+    {
+     "see": "Makes marks and tells what is happening.",
+     "means": "Marks and story go together.",
+     "next": "Ask, \"And then?\""
+    },
+    {
+     "see": "Wipes it over at once, again and again.",
+     "means": "Wiping may be the best part.",
+     "next": "Join in. Say \"Gone\" and \"Back.\""
+    },
+    {
+     "see": "Is sorry that it is gone.",
+     "means": "Your child wanted to keep that one.",
+     "next": "Press paper on the next one before wiping."
+    },
+    {
+     "see": "Makes marks and says nothing.",
+     "means": "No story is needed.",
+     "next": "Watch, or make marks beside them."
+    }
+   ],
+   "safety": "Use washable, child-safe finger paint, which is not for eating. Keep hands away from eyes until washed. If there are cuts or sore skin, wait until they have healed. Wash hands after. Wipe wet floors dry. Stay close to any bowl or sink of water."
+  },
+  "how-does-it-feel-now": {
+   "title": "How it feels now",
+   "materials": "You need two heaps of washable finger paint, a spoonful each. You also need {add}.",
+   "setup": "Put the heaps on a tray and leave the first one plain.",
+   "say": "Your child feels the plain paint with a finger. \"How does it feel?\" Wipe the finger. Then change the second heap: {how}. \"How does this one feel? What is different?\" Words that fit: {words}. Liking it or not is up to your child.",
+   "watch": [
+    {
+     "see": "Uses a feel word of any kind, made up or not.",
+     "means": "Your child has words for touch.",
+     "next": "Ask, \"What else feels like that?\""
+    },
+    {
+     "see": "Says nice or yucky.",
+     "means": "Your child is telling what they think of it, which is different from how it feels.",
+     "next": "Say, \"You think it is yucky. I think it feels {word}. What do you feel?\""
+    },
+    {
+     "see": "Says they are the same.",
+     "means": "The change may be too small.",
+     "next": "Make the change bigger, and feel one with each hand."
+    },
+    {
+     "see": "Shows with face or fingers.",
+     "means": "Your child feels it, and the word may come later.",
+     "next": "Give one word for what you both feel."
+    },
+    {
+     "see": "Will not touch it.",
+     "means": "Some children dislike the feel.",
+     "next": "You touch it and tell. Your child may stir with a stick."
+    }
+   ],
+   "safety": "Use washable, child-safe finger paint, which is not for eating. Keep hands away from eyes until washed. If there are cuts or sore skin, wait until they have healed. Wash hands after. Wipe wet floors dry. Stay close to any bowl or sink of water. If you use sand, use play sand and keep it away from eyes. Use no ice cubes, which are a choking risk for small children.",
+   "values": {
+    "a spoonful of clean sand": "a spoonful of clean play sand",
+    "mix in the water, on a tray with a rim": "mix in the water, using a tray with a rim",
+    "colder; still slippery": "colder, and still slippery"
+   }
+  },
+  "press-and-peel": {
+   "title": "Press and peel",
+   "materials": "You need a smooth tray with a thin layer of washable finger paint, in a color that shows up on both the tray and the paper. You also need plain paper about the size of the painted part.",
+   "setup": "Try one yourself first, because a thick layer gives only a blot. Then ask your child to draw this in the paint with a finger: {mark}.",
+   "say": "\"What will we see if we press paper on top?\" Lay the paper down, rub gently, peel it off and turn it over like a page of a book. Hold it beside the tray, the same way up. \"What is the same? What is different?\" For you: {happens}.",
+   "watch": [
+    {
+     "see": "Sees that it is the other way around.",
+     "means": "Your child is comparing the two closely.",
+     "next": "Ask, \"What must you draw to make the print look like this?\""
+    },
+    {
+     "see": "Says it is the same.",
+     "means": "Your child sees the main shape first.",
+     "next": "Point to the same part on the tray and on the paper."
+    },
+    {
+     "see": "Notices something else, such as fainter or blotchy.",
+     "means": "That is also true.",
+     "next": "Agree, then look for one more difference."
+    },
+    {
+     "see": "Wants to peel and press again.",
+     "means": "The peeling is a surprise each time.",
+     "next": "Press a second sheet. Ask, \"Fainter, or the same?\""
+    }
+   ],
+   "safety": "Use washable, child-safe finger paint, which is not for eating. Keep hands away from eyes until washed. If there are cuts or sore skin, wait until they have healed. Wash hands after. Wipe wet floors dry. Stay close to any bowl or sink of water."
+  },
+  "paint-in-a-bag": {
+   "title": "Paint in a bag",
+   "materials": "You need a strong zip-top bag, two spoonfuls of washable paint, wide tape, and white paper to go under the bag.",
+   "setup": "Put the paint in, press the air out and close the bag. Lay it on the white paper and tape all four edges down flat {place}.",
+   "say": "\"We can paint with no paint on us.\" Make one slow line with a finger, then let your child have it.",
+   "watch": [
+    {
+     "see": "Draws, rubs it flat and draws again.",
+     "means": "Your child is making marks without the mess.",
+     "next": "Ask what a knuckle or an elbow does."
+    },
+    {
+     "see": "Pokes hard at one spot.",
+     "means": "Your child is testing how strong it is.",
+     "next": "Say, \"Soft fingers keep the paint in.\" Add more tape."
+    },
+    {
+     "see": "Wants the real paint now.",
+     "means": "Your child is ready to touch it.",
+     "next": "Open some on a tray and keep the cloth near."
+    },
+    {
+     "see": "Prefers this every time.",
+     "means": "A good way to paint.",
+     "next": "Leave it there."
+    }
+   ],
+   "safety": "A plastic bag is a suffocation risk. Never leave your child alone with it, keep it taped down, and throw it away after. Use washable, child-safe paint, which is not for eating."
+  }
+ }
+}

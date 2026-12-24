@@ -1,0 +1,157 @@
+{
+ "title": "Bar graphs",
+ "intro": "Your child is learning to read and make bar graphs. How far a bar reaches tells how many, counted from 0, and a graph tells only what was put on it.",
+ "errors": {
+  "adds-instead": {
+   "means": "Your child may hear \"how many more\" or \"how many fewer\" as a sign to add.",
+   "next": "Lay a ruler at the end of the shorter bar. Count only what goes past it."
+  },
+  "reads-one-bar": {
+   "means": "Your child may be stopping after the first number.",
+   "next": "Ask, \"And how many does the other one have?\""
+  },
+  "one-line-off": {
+   "means": "Your child may slip while going across from the top of the bar.",
+   "next": "Lay a ruler from the top of the bar to the numbers."
+  },
+  "adds-two-for-twice": {
+   "means": "Your child may take \"twice\" to mean two more.",
+   "next": "Fold a paper strip as long as the bar. Lay it down two times."
+  },
+  "reads-the-other-bar": {
+   "means": "Your child may lose track of which bar is asked for.",
+   "next": "Have your child put a finger on the name first, then go to the end of the bar."
+  },
+  "empty-means-one": {
+   "means": "Your child may feel that every name needs a bar.",
+   "next": "Ask, \"How many squares would you color for nobody?\""
+  },
+  "order-matters": {
+   "means": "Your child may be reading the graph as one whole picture.",
+   "next": "Swap two paper bars. Ask how many squares each one has."
+  },
+  "mixes-name-and-number": {
+   "means": "Your child may read the number as part of the name.",
+   "next": "Say it in one sentence, such as \"7 answers were cats.\""
+  },
+  "reads-more-into-it": {
+   "means": "Your child may be filling a gap with a guess.",
+   "next": "Ask, \"Where on the graph do you see that?\""
+  },
+  "reads-too-little": {
+   "means": "Your child may think that one missing part spoils all of it.",
+   "next": "Ask, \"Which bar is taller? By how much?\""
+  },
+  "goes-by-the-size": {
+   "means": "Your child may look at the size of the whole bar and pass over where it ends.",
+   "next": "Cover all but the tops of the bars."
+  },
+  "counts-the-bars": {
+   "means": "Your child may be mixing up kinds with people.",
+   "next": "Ask, \"How many people are in this one bar?\""
+  },
+  "reads-the-wrong-bar": {
+   "means": "Your child may lose track of which bar is asked for.",
+   "next": "Have your child put a finger on the name first, then go from there to the end of the bar."
+  },
+  "doubts-lying-bars": {
+   "means": "Your child may know only bars that stand up.",
+   "next": "Draw two lying bars. Turn the paper so that they stand up and ask again."
+  }
+ },
+ "tasks": {
+  "read-and-compare-bars": {
+   "title": "Read the bars",
+   "about": "This checks whether your child can read bars and tell how many more."
+  },
+  "what-the-bars-say": {
+   "title": "What the bars say",
+   "about": "This checks whether your child can tell what a bar graph says and what it does not say."
+  },
+  "bars-from-real-things": {
+   "title": "Graph something real",
+   "materials": "Squared paper, or plain paper and a ruler. A pencil.",
+   "setup": "Collect the numbers first and write them down. This is the job: {w}",
+   "say": "Say, \"Make a bar graph that somebody can read without asking you anything. It needs a title, a name under each bar and numbers at the side from 0 in even steps. Make the bars the same width.\" Then somebody else reads it and answers this: {q} Compare the answer with your numbers.",
+   "watch": [
+    {
+     "see": "The reader gets the right numbers from the graph alone.",
+     "means": "The graph may have all it needs.",
+     "next": "Ask, \"Which question could your graph not answer?\""
+    },
+    {
+     "see": "The numbers stand in the spaces, not at the lines.",
+     "means": "Then it is hard to see where a bar ends.",
+     "next": "Write 0 at the start line and 1 at the next line up."
+    },
+    {
+     "see": "The bars start at 1, or one bar starts higher than the others.",
+     "means": "Your child may be counting the start line as one.",
+     "next": "Color one square for one thing, from the bottom line up."
+    },
+    {
+     "see": "One number is too large for the paper.",
+     "means": "Every graph can run into this.",
+     "next": "Ask, \"Could one line stand for 2?\""
+    }
+   ],
+   "safety": "Two dice are a choking risk for a child under 3 or one who mouths things. In the kitchen, look and point. Sharp and hot things stay where they are."
+  },
+  "this-graph-plays-a-trick": {
+   "title": "This graph plays a trick",
+   "materials": "Paper, a pencil and a ruler.",
+   "setup": "Draw a bar graph with two bars, named {t}. Build in this trick: {k}.",
+   "say": "Ask, \"Which has more? How many of each?\" Then ask, \"What makes this graph hard to trust? How would you draw it?\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Reads the numbers, not only the look, and names the trick.",
+     "means": "Your child may know what makes a graph fair.",
+     "next": "Have your child draw a graph with a trick for you."
+    },
+    {
+     "see": "Is fooled by the look at first.",
+     "means": "That is what the trick is for.",
+     "next": "Read the number at the end of each bar, then look again."
+    },
+    {
+     "see": "Says only that it looks wrong.",
+     "means": "Your child's eye has noticed something.",
+     "next": "Ask, \"What is not the same for both bars, or for every step?\""
+    },
+    {
+     "see": "Finds another fault, such as a missing title.",
+     "means": "That is right too.",
+     "next": "Mend that as well."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "bar-talk.twice": "How many dogs? Tap one. Then tap the check mark.",
+  "bar-talk.twice.why": "A bar twice as high, counted from 0, shows twice as many. That is 4 and 4.",
+  "bar-talk.empty": "What stands above the name plums? Tap one. Then tap the check mark.",
+  "bar-talk.empty.why": "Zero has no height. The name stays, so the reader knows that plums were asked about.",
+  "bar-talk.swap": "What changes? Tap one. Then tap the check mark.",
+  "bar-talk.swap.why": "The bars keep their heights. The names may stand in any order.",
+  "bar-talk.seven": "What does that say? Tap one. Then tap the check mark.",
+  "bar-talk.seven.why": "The name under the bar tells what. The number at the side tells how many.",
+  "bar-talk.who": "Who saw the birds? Tap one. Then tap the check mark.",
+  "bar-talk.who.why": "The graph tells only what was put on it: kinds of birds and how many.",
+  "bar-talk.more": "How many more on Tuesday? Tap one. Then tap the check mark.",
+  "bar-talk.more.why": "9 take away 3 is 6.",
+  "bar-talk.lying": "Which has more? Tap one. Then tap the check mark.",
+  "bar-talk.lying.why": "Bars may stand or lie. The longer one shows more.",
+  "bar-talk.wide": "Which has more? Tap one. Then tap the check mark.",
+  "bar-talk.wide.why": "Only how far the bar reaches counts, and both end at 6. Draw bars equally wide, so that nobody is misled.",
+  "bar-talk.voters": "How many people voted? Tap one. Then tap the check mark.",
+  "bar-talk.voters.why": "4 + 7 + 2 + 5 = 18. Four bars are four drinks, not four people.",
+  "bar-talk.no-names": "What can you still say? Tap one. Then tap the check mark.",
+  "bar-talk.no-names.why": "You can read how high the bars are. You cannot tell what they stand for.",
+  "bar-talk.catch-up": "How many more votes does milk need to have as many as tea? Tap one. Then tap the check mark.",
+  "bar-talk.catch-up.why": "Milk has 3 votes and tea has 8. 8 take away 3 is 5.",
+  "bar-talk.fewer": "How many fewer on Monday than on Sunday? Tap one. Then tap the check mark.",
+  "bar-talk.fewer.why": "Sunday has 12 and Monday has 8. 12 take away 8 is 4.",
+  "bar-talk.hats": "How many more hats than caps? Tap one. Then tap the check mark.",
+  "bar-talk.hats.why": "Hats reaches 10 and caps reaches 2. 10 take away 2 is 8."
+ }
+}

@@ -28,61 +28,76 @@ status: validated
 A picture graph uses pictures or symbols to show data. Each symbol stands for one object (or sometimes more). Picture graphs are concrete and visual, making them ideal for first graders to read and create.
 
 ## How It's Best Learned
-Start from a finished tally chart, such as pets in the class. The learner draws one picture per tally mark in labeled rows, adds a title and a key that says each picture is 1 pet, and answers "how many more" questions. Then show a graph whose key says each picture is 2. The learner skip counts by 2s along a row of 4 pictures: 2, 4, 6, 8.
+1. Start with something your child can count, such as spoons, forks and cups on a counter, or shoes by the door sorted by kind. Sharp knives stay out.
+2. Draw one dot or simple picture for each thing. Give each kind its own row. Start all rows on one line, with pictures of the same size and spacing.
+3. Put in what a reader needs: a name for each row, a title, and a key such as "1 picture is 1 cup".
+4. Ask "How many?", "How many altogether?" and "How many more?"
+5. Draw the same numbers again with the key "1 picture is 2". Use even numbers, such as 8, 4 and 6. The rows become 4, 2 and 3 pictures.
+6. Ask what is different and what is the same. There are half as many pictures and the same numbers.
+7. Read a row by counting twos. For 4 pictures, say 2, 4, 6, 8.
+
+If your child is stuck, lay two real things on each picture. Then count the things.
 
 ## Common Misconceptions
-- You can read a picture graph without looking at the key. (The key says what each picture is worth. If each picture stands for 2, four pictures mean 8, not 4.)
-- The longest row wins, so you do not need to count. (The longest row shows the most, but "how many" and "how many more" questions need counts that use the key.)
-- A title is just decoration. (The title tells the reader what was counted. Without it, rows of pictures do not say what question the data answers.)
+- Your child counts the pictures and passes over the key. With "1 picture is 2", four pictures show 8, not 4. Have your child say the key aloud first.
+- Asked how many more, your child gives the longer row. Pair the pictures of both rows and count the ones with no partner.
+- Your child stops at the extra pictures. With a key of 2, 3 extra pictures are 6 more.
+- Your child leaves out the title or the row names. Ask somebody who was not there to read the graph, and notice what they have to ask.
 
 ## Questions
 
 ```yaml
-- question: "A picture graph shows favorite fruits. The key says: each fruit picture = 2 students. The 'banana' row has 4 pictures. How many students chose banana?"
+- question: "Key: 1 picture is 5 students. The banana row has 3 pictures. How many students chose banana?"
   type: multiple-choice
   options:
-    - "4 students — you count the pictures"
-    - "6 students — you add the pictures to the key number"
-    - "8 students — each picture represents 2, so 4 × 2 = 8"
-    - "2 students — you divide the pictures by the key number"
+    - "3 students"
+    - "8 students"
+    - "15 students"
+    - "5 students"
   answer: 2
-  explanation: "The key tells you what each picture is worth. If each picture = 2 students, then 4 pictures = 4 × 2 = 8 students. Simply counting the pictures (getting 4) ignores the key and gives the wrong answer. Always check the key first — it defines the value of each symbol, which may or may not be 1."
+  explanation: "Count 5 for each picture: 5, 10, 15. The 3 is only the number of pictures. The 8 comes from adding 3 and 5."
 
-- question: "A picture graph shows: Dogs row = 3 pictures, Cats row = 5 pictures. The key says each picture = 3 animals. Which category has more, and by how much?"
+- question: "Key: 1 picture is 5 animals. The dogs row has 3 pictures, the cats row has 5. Which has more, and how many more?"
   type: multiple-choice
   options:
-    - "Cats have more — by 2 animals"
-    - "Cats have more — by 6 animals"
-    - "Dogs have more — by 2 animals"
-    - "Cats have more — by 5 animals"
+    - "Cats, 2 more animals"
+    - "Cats, 10 more animals"
+    - "Dogs, 2 more animals"
+    - "Cats, 25 more animals"
   answer: 1
-  explanation: "Apply the key first: Dogs = 3 pictures × 3 = 9 animals. Cats = 5 pictures × 3 = 15 animals. Cats have more. The difference is 15 − 9 = 6 animals. A student who ignores the key and just compares counts (5 vs 3) gets the right winner but the wrong difference (2 instead of 6). The key must be applied before any comparison or arithmetic."
+  explanation: "Cats have 2 more pictures, and each one is 5 animals: 5, 10. Check it: cats are 25 and dogs are 15, and 25 − 15 = 10. The 25 is all the cats."
 
-- question: "You cannot correctly read a picture graph without first checking what each picture symbol represents in the key."
+- question: "You need the key to know how many things a row shows."
   type: true-false
   answer: true
-  explanation: "The key is essential — it's the definition of the graph's language. Without it, you don't know if each picture stands for 1 item, 2 items, 5 items, or 10 items. A graph with a key of 'each symbol = 5' looks identical to one with 'each symbol = 1' but produces completely different data. Reading the key is always the first step."
+  explanation: "One picture may stand for 1, 2 or 5 things. Without the key you see only which row has the most."
 
-- question: "To read a picture graph, you simply count the pictures in each row to find the totals."
+- question: "The number of pictures in a row is always the number of things."
   type: true-false
   answer: false
-  explanation: "Counting pictures only gives the right answer when the key says each picture = 1. If the key says each picture = 2, 5, or 10, you must multiply the count by the key value. Simply counting pictures ignores the key and produces a smaller, incorrect number. The correct process is: check key → count pictures → multiply by key value."
+  explanation: "That is so only when the key says 1 picture is 1. With 1 picture is 5, 2 pictures are 10 things."
 
-- question: "What is a picture graph's key, and why must you look at it before counting anything?"
+- question: "What is the key of a picture graph, and why do you look at it first?"
   type: short-answer
-  answer: "The key tells you how many real items each picture symbol represents. You must check it first because each picture might stand for 1 item, 2 items, or more. If you count pictures without knowing the key's value, you'll get the count of symbols — not the actual data amount. The key is what turns picture counts into real information."
-  explanation: "Without the key, a picture graph is unreadable. A row of 3 cat pictures means 3 cats if the key says 1 = 1, but 15 cats if the key says 1 = 5. The key is not optional — it's as fundamental to reading the graph as the scale is to reading a bar graph."
+  answer: "The key tells how many things one picture stands for. Without it you know how many pictures there are, but not how many things."
+  explanation: "3 cat pictures are 15 cats if 1 picture is 5 cats. They are 30 cats if 1 picture is 10 cats."
 ```
 
 ## Explainer
 
-You've seen picture graphs before and know that they use little pictures instead of numbers to show information. Now you're going to learn both how to **read** a picture graph carefully and how to **make** one yourself.
+A picture graph shows how many. It has pictures in rows. Each row has a name.
 
-When you read a picture graph, the first thing to do is look at the **key** (sometimes called a legend). The key tells you what each picture stands for. If a picture graph shows what pets people have and each cat picture stands for 1 cat, then 3 cat pictures means 3 cats. But if the key says each picture stands for 2 animals, then 3 pictures means 6 animals! Always check the key before you count anything. You already know how to use tally charts to count things — the key is like the tally chart's rule for what each mark is worth.
+The key tells what one picture stands for. Look at the key first.
 
-Now look at the **categories** — the different rows or columns. Each row is a different group (like dogs, cats, fish). To find out how many are in each category, you count the pictures in that row. Once you know the totals for each category, you can **compare** them. Which row has the most pictures? Which has the fewest? How many more does the biggest row have than the smallest? These comparison questions are what picture graphs are designed to help you answer quickly, because you can see the difference just by looking at the lengths of the rows.
+The key may say *1 picture is 1 shell*. Then just count the pictures. The key may say *1 picture is 5 shells*. Then 3 pictures are 15 shells. Touch each picture and count: 5, 10, 15. If 1 picture is 2, count by twos.
 
-To **make** a picture graph, you start by collecting your data — counting how many of each thing you have. This is where a tally chart comes in handy. Once you have your totals, you draw one picture for each item (or however many the key says). Line up your pictures neatly in rows so they're easy to count. Give your graph a title so readers know what it's showing. And don't forget the key! Without the key, no one knows what each picture represents.
+How many more? The key is 5. Mia has 3 pictures. Leo has 1. Mia has 2 more pictures. Each is 5 shells: 5, 10. So Mia has 10 more shells. Check it: 15 − 5 = 10.
 
-A well-made picture graph tells a story about data at a glance. When you get to bar graphs in later grades, you'll notice they do the same job as picture graphs — comparing amounts across categories — but use bars instead of pictures. All the skills you're building now (reading a key, comparing categories, asking "how many more?") will carry right into those more advanced graphs.
+How many altogether? 15 + 5 = 20 shells.
+
+Now say each picture is 1. Pair up the rows. Count the pictures with no partner. That is how many more.
+
+You can make a graph. Count your things first. Draw one picture for each thing, or for as many as your key says. Start all rows on one line. With a key of 5, you draw 2 pictures for 10 shells.
+
+Write a title. Write a name for each row. Write the key. Now somebody who was not there can read it.
 

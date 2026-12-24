@@ -1,0 +1,531 @@
+{
+ "topic": "video-conferencing-basics",
+ "understand": {
+  "two": "microphone and camera are two switches; one off does not switch the other off",
+  "echo": "echo comes when a microphone hears a loudspeaker; headphones or one device per room help",
+  "light": "light in front of you shows your face; a window behind you makes it dark",
+  "share": "sharing the whole screen shows everything on it, also a message that pops up",
+  "who": "a grown-up sets up the call and knows who is in it; you may switch the camera off or leave"
+ },
+ "can": {
+  "notice": {
+   "claim": "recognize",
+   "does": "knows what goes out to the others"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds the cause of trouble in a call"
+  },
+  "play": {
+   "claim": "produce",
+   "does": "acts out a call without a device"
+  },
+  "light": {
+   "claim": "produce",
+   "does": "finds good light by trying"
+  },
+  "host": {
+   "claim": "produce",
+   "does": "takes a job in a family call"
+  }
+ },
+ "errors": {
+  "one-switch-for-both": {
+   "looks": "thinks that muting also hides the picture, or the other way round",
+   "suggests": "both are small buttons side by side",
+   "next": "cover the ears, then the eyes: which one is off?"
+  },
+  "forgets-they-notice": {
+   "looks": "thinks that nobody notices",
+   "suggests": "one sees only the own room",
+   "next": "ask: what does the camera point at? is the microphone on?"
+  },
+  "blames-the-wrong-piece": {
+   "looks": "looks for the fault in the wrong place",
+   "suggests": "in a call many things can be the reason",
+   "next": "ask: is it the sound or the picture? for one or for all?"
+  },
+  "stays-out-of-politeness": {
+   "looks": "would stay, answer or do as told",
+   "suggests": "leaving feels rude",
+   "next": "say: you may always leave a call and fetch a grown-up"
+  },
+  "another-guess": {
+   "looks": "picks something that does not help",
+   "suggests": "may be a guess",
+   "next": "ask: what would the others hear or see then?"
+  }
+ },
+ "lines": {
+  "notice": "do the others in the call notice it?",
+  "notice.yes": "sound goes out while the microphone is on; pictures go out while the camera is on or the screen is shared; what you type to all is read by all",
+  "notice.no": "the way it would take is closed: the microphone, the camera or the call is off, or it is not in the picture",
+  "mend.echo": "what helps?",
+  "mend.echo.why": "one microphone hears the loudspeaker of the other; turn the sound of one device off, or use headphones",
+  "mend.dark": "what should Grandpa do?",
+  "mend.dark.why": "the camera sets itself for the bright window, and the face gets dark",
+  "mend.silent": "what is most likely?",
+  "mend.silent.why": "you see her, so her camera works; look for the sign of a crossed-out microphone",
+  "mend.frozen": "what is worth trying first?",
+  "mend.frozen.why": "all share one line; with the camera off the sound often holds",
+  "mend.share": "what is better?",
+  "mend.share.why": "with one window the rest mostly stays private; look at the preview, and ask somebody what they see",
+  "mend.unknown": "what do you do?",
+  "mend.unknown.why": "the grown-up can ask, or put the person out of the call; you may leave at any time",
+  "mend.camera": "what do you do?",
+  "mend.camera.why": "nobody may ask a child for that; keep the messages; you have done nothing wrong, also if it was on already; if that grown-up does not listen, tell another",
+  "mend.record": "what does that mean?",
+  "mend.record.why": "ask who will see it; a grown-up decides whether you take part; without any sign somebody can still record",
+  "mend.late": "what is kind?",
+  "mend.late.why": "the picture says hello for you; sound would cut in on the speaker",
+  "mend.leave": "what should you do?",
+  "mend.leave.why": "until you leave, sound and picture may still go out"
+ },
+ "tasks": [
+  {
+   "id": "do-they-notice",
+   "can": "notice",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "notice",
+    "groups": {
+     "yes": "yes, they notice",
+     "no": "no, they do not"
+    },
+    "items": [
+     {
+      "t": "Muted, camera on: you yawn",
+      "g": "yes",
+      "e": {
+       "no": "forgets-they-notice"
+      }
+     },
+     {
+      "t": "Muted, camera on: you hold up a sign",
+      "g": "yes",
+      "e": {
+       "no": "forgets-they-notice"
+      }
+     },
+     {
+      "t": "Camera off, microphone on: you whisper to your brother",
+      "g": "yes",
+      "e": {
+       "no": "forgets-they-notice"
+      }
+     },
+     {
+      "t": "Camera off, microphone on: the radio plays",
+      "g": "yes",
+      "e": {
+       "no": "forgets-they-notice"
+      }
+     },
+     {
+      "t": "Camera on: your brother dances behind you",
+      "g": "yes",
+      "e": {
+       "no": "forgets-they-notice"
+      }
+     },
+     {
+      "t": "Muted: you type hello to everybody",
+      "g": "yes",
+      "e": {
+       "no": "forgets-they-notice"
+      }
+     },
+     {
+      "t": "Whole screen shared: a private message pops up",
+      "g": "yes",
+      "e": {
+       "no": "forgets-they-notice"
+      }
+     },
+     {
+      "t": "Whole screen shared: you open a letter",
+      "g": "yes",
+      "e": {
+       "no": "forgets-they-notice"
+      }
+     },
+     {
+      "t": "Microphone on: you rustle a paper bag",
+      "g": "yes",
+      "e": {
+       "no": "forgets-they-notice"
+      }
+     },
+     {
+      "t": "Muted, camera on: you leave your chair",
+      "g": "yes",
+      "e": {
+       "no": "forgets-they-notice"
+      }
+     },
+     {
+      "t": "Camera off, microphone on: the dog barks",
+      "g": "yes",
+      "e": {
+       "no": "forgets-they-notice"
+      }
+     },
+     {
+      "t": "Muted, camera on: your stomach growls",
+      "g": "no",
+      "e": {
+       "yes": "one-switch-for-both"
+      }
+     },
+     {
+      "t": "Muted, camera on: you hum very softly",
+      "g": "no",
+      "e": {
+       "yes": "one-switch-for-both"
+      }
+     },
+     {
+      "t": "Camera off, microphone on: you make a face",
+      "g": "no",
+      "e": {
+       "yes": "one-switch-for-both"
+      }
+     },
+     {
+      "t": "Camera off, muted: you eat an apple",
+      "g": "no",
+      "e": {
+       "yes": "one-switch-for-both"
+      }
+     },
+     {
+      "t": "You have left the call: you sing",
+      "g": "no",
+      "e": {
+       "yes": "one-switch-for-both"
+      }
+     },
+     {
+      "t": "Camera off, microphone on: you wear pajamas",
+      "g": "no",
+      "e": {
+       "yes": "one-switch-for-both"
+      }
+     },
+     {
+      "t": "Muted, camera on: a phone rings in the next room",
+      "g": "no",
+      "e": {
+       "yes": "one-switch-for-both"
+      }
+     },
+     {
+      "t": "Camera covered with paper: you wave without a sound",
+      "g": "no",
+      "e": {
+       "yes": "one-switch-for-both"
+      }
+     },
+     {
+      "t": "Camera off, muted: the dog barks",
+      "g": "no",
+      "e": {
+       "yes": "one-switch-for-both"
+      }
+     },
+     {
+      "t": "Camera on your face: you wiggle your toes in your socks",
+      "g": "no",
+      "e": {
+       "yes": "one-switch-for-both"
+      }
+     },
+     {
+      "t": "Muted, camera on: rain drums on the roof",
+      "g": "no",
+      "e": {
+       "yes": "one-switch-for-both"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-the-trouble",
+   "can": "mend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "mend",
+    "items": [
+     {
+      "id": "echo",
+      "show": "Two laptops in one room are in the same call. Everybody hears each word twice, and it howls.",
+      "a": "use the sound of only one of them",
+      "no": {
+       "turn both loudspeakers up": "blames-the-wrong-piece",
+       "move the two laptops side by side": "blames-the-wrong-piece"
+      }
+     },
+     {
+      "id": "dark",
+      "show": "Grandpa sits with his back to a bright window. You see only a black shape.",
+      "a": "turn round, so that the light falls on his face",
+      "no": {
+       "speak up": "blames-the-wrong-piece",
+       "buy a faster internet": "blames-the-wrong-piece"
+      }
+     },
+     {
+      "id": "silent",
+      "show": "Mia moves her lips. Nobody hears her. All others can be heard.",
+      "a": "she is muted",
+      "no": {
+       "the internet of all the others is broken": "blames-the-wrong-piece",
+       "her camera is off": "one-switch-for-both"
+      }
+     },
+     {
+      "id": "frozen",
+      "show": "Each evening, when three others at home watch films, your picture stands still.",
+      "a": "ask for a pause in the films",
+      "no": {
+       "wash the screen": "another-guess",
+       "speak more slowly": "blames-the-wrong-piece"
+      }
+     },
+     {
+      "id": "share",
+      "show": "You want to show your drawing by sharing. The program asks: whole screen or one window?",
+      "a": "one window",
+      "no": {
+       "the whole screen, then nothing is missing": "forgets-they-notice",
+       "both are the same": "forgets-they-notice"
+      }
+     },
+     {
+      "id": "unknown",
+      "show": "Your family call begins. A name appears that nobody knows. The person says nothing.",
+      "a": "fetch the grown-up who set it up",
+      "no": {
+       "tell them your name, to be polite": "stays-out-of-politeness",
+       "go on as if nothing had happened": "stays-out-of-politeness"
+      }
+     },
+     {
+      "id": "camera",
+      "show": "In a chat somebody you do not know wants you to turn your camera on, alone in your room.",
+      "a": "leave, and tell a grown-up now",
+      "no": {
+       "turn it on for one short moment": "stays-out-of-politeness",
+       "turn it on, but do not say your name": "stays-out-of-politeness"
+      }
+     },
+     {
+      "id": "record",
+      "show": "In the call a sign appears: recording.",
+      "a": "it can be watched again later",
+      "no": {
+       "the camera is broken": "another-guess",
+       "only the sound of the first speaker is stored": "forgets-they-notice"
+      }
+     },
+     {
+      "id": "late",
+      "show": "You come late into a call of the choir. Somebody is just speaking.",
+      "a": "stay muted and wave",
+      "no": {
+       "say hello loudly to each of them": "forgets-they-notice",
+       "leave again and never come back": "another-guess"
+      }
+     },
+     {
+      "id": "leave",
+      "show": "You have said goodbye. You close the laptop halfway, and the call is still open.",
+      "a": "press leave, and see that it is closed",
+      "no": {
+       "nothing, you said goodbye": "forgets-they-notice",
+       "put a book on the laptop": "forgets-they-notice"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-call-across-the-room",
+   "can": "play",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rule": "sound only: you sit back to back",
+      "find": "you have to say in words what you would have shown, and say your name when a third person joins"
+     },
+     {
+      "rule": "picture only: you sit face to face, and nobody makes a sound",
+      "find": "hands, signs and a written word do the work"
+     },
+     {
+      "rule": "late sound: whoever hears something counts silently to three before answering",
+      "find": "both begin at once and stop again; short turns and a raised hand help"
+     },
+     {
+      "rule": "muted unless you hold the spoon",
+      "find": "it is calm, and one forgets to take the spoon before speaking"
+     }
+    ]
+   },
+   "materials": "two chairs, a spoon, a picture or a toy to talk about",
+   "setup": "this is our call: {rule} | learner has a picture that you do not know",
+   "ask": "learner explains the picture to you, and you draw it or guess what it is | talk about it afterwards: what was hard? what helped? | what many people find: {find} | ask: what in a real call is like that? | make up one rule that would help all calls in this family",
+   "watch": [
+    {
+     "see": "points, although you cannot see it",
+     "means": "one forgets what the other lacks",
+     "next": "ask: what do I have of you now: your voice, your picture, or both?"
+    },
+    {
+     "see": "says: can you hear me?",
+     "means": "what people do in real calls",
+     "next": "ask: and what if I cannot answer?"
+    },
+    {
+     "see": "speaks while you speak",
+     "means": "late sound does that to everybody",
+     "next": "use a raised hand"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "where-is-the-light",
+   "can": "light",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "the back to a window by day",
+      "view": "the face is dark, the window glares"
+     },
+     {
+      "place": "the face toward the window by day",
+      "view": "the face is bright and clear"
+     },
+     {
+      "place": "a lamp on the table, far below the chin",
+      "view": "odd shadows, like in a ghost story"
+     },
+     {
+      "place": "a lamp behind the screen, a little above the eyes",
+      "view": "the face is clear, also in the evening"
+     }
+    ]
+   },
+   "materials": "a device of a grown-up that shows its own camera picture, with no call open; or a hand mirror; a lamp that a grown-up sets up and moves",
+   "setup": "the grown-up opens the camera and holds or props up the device; nothing is recorded or sent | first place: {place}",
+   "ask": "bet first: what will the face look like? | look | what usually happens: {view} | move only one thing and look again | then put the device on a pile of books, until the camera is as high as the eyes: what changes? | ask: what stands behind you that nobody needs to see?",
+   "watch": [
+    {
+     "see": "wants the lamp nearer and nearer",
+     "means": "more light seems better",
+     "next": "ask: what do your eyes say to it?"
+    },
+    {
+     "see": "the mirror shows less difference than expected",
+     "means": "eyes even out light better than a camera does",
+     "next": "half close your eyes, or use the camera"
+    },
+    {
+     "see": "notices a letter with the address in the background",
+     "means": "sees what a stranger would see",
+     "next": "put it away: what else could be read?"
+    }
+   ],
+   "safety": "no looking into the lamp or the sun; a child does not touch a hot lamp or a cord | no pictures are stored | fully dressed, in a room of the family and not alone behind a closed door"
+  },
+  {
+   "id": "a-job-in-the-family-call",
+   "can": "host",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "greeter: says hello to each one by name when they come in, and tells who else is there",
+      "look": "does nobody sit there unnoticed?"
+     },
+     {
+      "job": "turn keeper: watches for raised hands and says who comes next",
+      "look": "did the quietest one get a turn?"
+     },
+     {
+      "job": "shower: holds something up to the camera, long enough and still",
+      "look": "can the others say what they saw?"
+     },
+     {
+      "job": "closer: says when five minutes are left, asks for a last word, and sees that the call is really closed",
+      "look": "is the call window gone?"
+     }
+    ]
+   },
+   "materials": "a device and a call that a grown-up has set up with people the family knows well; or four people at a table who play it",
+   "setup": "the grown-up starts the call and stays in the room | learner has this job: {job} | before it begins: where is mute? where is the camera switch? where is leave?",
+   "ask": "learner does the job for ten minutes | then ask: {look} | ask one person in the call: what was good, what could you not hear or see? | next time another job",
+   "watch": [
+    {
+     "see": "forgets the job and just talks",
+     "means": "that means that it is a good call",
+     "next": "remind once with a sign, no more"
+    },
+    {
+     "see": "shows things too fast",
+     "means": "holding still feels long",
+     "next": "count to five together"
+    },
+    {
+     "see": "does not want to be seen",
+     "means": "nobody has to be",
+     "next": "camera off is fine; say it at the start"
+    },
+    {
+     "see": "a face freezes, and learner goes on waiting",
+     "means": "one cannot tell who has gone",
+     "next": "agree on a sign, or call by phone"
+    }
+   ],
+   "safety": "only people the grown-up has invited; a child does not pass on the link and joins no call alone | learner may switch the camera off or leave at any time, without a reason"
+  }
+ ],
+ "left_out": {
+  "speed of the internet": "internet-connectivity-basics",
+  "chats": "instant-messaging-and-chat-etiquette",
+  "finding a broken piece": "basic-computer-troubleshooting"
+ },
+ "sources": [
+  "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0061720",
+  "https://ncmec.org/netsmartz/onlineenticement"
+ ]
+}

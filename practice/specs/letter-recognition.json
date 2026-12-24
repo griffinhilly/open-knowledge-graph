@@ -1,0 +1,80 @@
+{
+ "topic": "letter-recognition",
+ "understand": {
+  "name": "each letter has a name, and it keeps that name in any size, color or lettering style",
+  "two-forms": "most letters have a capital and a small form | some pairs look alike (C c), others do not (G g)",
+  "direction": "which way a letter faces matters | a cup turned round is still a cup, but b turned round is d",
+  "letter-or-not": "numbers, stars and pictures are marks too, but not letters"
+ },
+ "can": {
+  "name": {"claim":"produce","does":"says the name of a capital letter seen alone and out of order"},
+  "find": {"claim":"recognize","does":"hears a letter name, finds that letter among others"},
+  "pair": {"claim":"recognize","does":"puts the small form with its capital"},
+  "direction": {"claim":"recognize","does":"tells apart letters that are turned or mirrored forms of each other"},
+  "spot": {"claim":"transfer","does":"finds letters on real things in many styles, and tells them from numbers and pictures"}
+ },
+ "errors": {
+  "letter-not-known": {"looks":"picks a letter of quite another shape","suggests":"may not know this letter name yet, or may be guessing","next":"three letters only, very different shapes; name each while touching it"},
+  "look-alike": {"looks":"picks a letter of nearly the same shape, such as d for b","suggests":"knows the general shape, may miss which way it faces or one small part","next":"work on one of the two alone for some days; trace it with a finger while saying its name"}
+ },
+ "tasks": [
+  {"id":"name-slips","can":"name","mode":"DO","judge":"adult","medium":"adult","level":1,"gen":"adultCard",
+   "params": {"slots":{},"rows":[{"four":"O, A, B, X"},{"four":"S, T, M, E"},{"four":"H, K, C, R"},{"four":"D, L, N, Z"}]},
+   "materials": "5 slips of paper | a pen",
+   "setup": "one big capital on each slip: first letter of child's name, and {four} | if child's letter is already there, add any other capital | draw a line under each capital to show the bottom | sit side by side, lay the slips out mixed up, not in alphabet order, every slip upright with its line at the bottom | reason: a turned N looks like Z, a turned M looks like W",
+   "ask": "say one letter name, child finds it | do not look at the slip | do this for each | later point to a slip: what is this one called?",
+   "watch": [
+    {"see":"finds letters and names them","means":"may know these letters","next":"swap in two new letters"},
+    {"see":"finds a letter when you say it, but cannot name it","means":"finding comes before naming","next":"say the name each time you play; ask for the name again another day"},
+    {"see":"sings or says the alphabet to reach an answer","means":"may know the song better than the shapes","next":"fine as a help; show one letter alone and say its name"},
+    {"see":"calls many letters by the first letter of own name","means":"own letter is often learned first","next":"put own letter beside one very different letter, name both"},
+    {"see":"says a sound instead of a name","means":"knows something true about the letter | not a mistake","next":"say: yes, that is its sound; its name is ..."},
+    {"see":"walks off or says nothing","means":"may be tired, or five may be too many","next":"another day with own letter and one other"}],
+   "safety": ""},
+  {"id":"letter-walk","can":"spot","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard",
+   "params": {"slots": {"where": ["on signs and doors outside", "on boxes and packets in the kitchen", "on book covers"], "hunt": ["the first letter of child's name", "a letter A", "a letter E", "any letter child can name"]}},
+   "materials": "whatever has print on it",
+   "setup": "look together at letters {where}",
+   "ask": "ask child to find {hunt} | then ask child to find a mark or picture that is not a letter | answer: a number, an arrow, a star or a picture all count",
+   "watch": [
+    {"see": "finds the letter in a new style or color", "means": "may know the letter by its shape, not by one familiar look", "next": "find the same letter in a third place; what is different, what is the same?"},
+    {"see": "points to a number and calls it a letter", "means": "letters and numbers may still be one group | zero for the letter O is a fair match: same shape", "next": "say: that is a number, it tells how many or which one; find one letter beside it"},
+    {"see": "finds none", "means": "the letter may not be there, or there may be too much to look at", "next": "choose one word in big print; look only there"},
+    {"see": "reads a sign by its picture or color", "means": "uses clues well, may not be looking at the letters yet", "next": "touch the first letter and name it"}],
+   "safety": "outside: stay back from traffic, hold hands near a street | kitchen: closed packets only, away from the stove and sharp things"},
+  {"id":"big-and-small","can":"pair","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard",
+   "params": {"slots":{},"rows":[{"big":"A, E, M","small":"m, a, r, e"},{"big":"B, H, R","small":"r, n, b, h"},{"big":"D, G, T","small":"t, b, g, d"},{"big":"E, N, Q","small":"q, e, h, n"}]},
+   "materials": "7 slips of paper | a pen",
+   "setup": "capitals {big} in a row, one on each slip | small letters {small} mixed up below, one on each slip | draw a line under each small letter to show the bottom | one small letter has no partner",
+   "ask": "say: each big letter has a small partner; one small letter is left over | let child put partners together | ask child to name one pair",
+   "watch": [
+    {"see":"pairs all three, leaves the extra one","means":"may know both forms of these letters","next":"use three other capitals"},
+    {"see":"pairs by look, such as a tall one with a tall one","means":"may be matching shape, not name","next":"show one pair, say its one name twice: big ..., small ..."},
+    {"see":"can name the capitals but not the small ones","means":"capitals and small letters are learned separately","next":"add one small letter at a time"},
+    {"see":"turns a slip upside down","means":"may not know yet that direction matters","next":"show the line that marks the bottom"}],
+   "safety": ""},
+  {"id":"which-way","can":"direction","mode":"DO","judge":"adult","medium":"adult","level":3,"gen":"adultCard",
+   "params": {"slots": {}, "rows": [
+     {"one": "b", "two": "d", "turn_means": "trying to make them match, but turning cannot do it | b and d are mirror images; b turned upside down is q, d turned upside down is p", "turn_next": "put the line back at the bottom; trace the stick, then the round part: which side is the round part on?"},
+     {"one": "p", "two": "q", "turn_means": "trying to make them match, but turning cannot do it | p and q are mirror images; p turned upside down is d, q turned upside down is b", "turn_next": "put the line back at the bottom; trace the stick, then the round part: which side is the round part on?"},
+     {"one": "n", "two": "u", "turn_means": "has noticed how the two are related | n and u: one turned upside down looks like the other", "turn_next": "say: yes, turned upside down it looks the same; line at the bottom, now which is it?"}], "swap": ["one", "two"]},
+   "materials": "8 slips of paper | a pen",
+   "setup": "small letters, one on each slip: {one} three times, {two} three times, o twice | draw a line under each letter to show the bottom | sit side by side | mix them up, lines at the bottom",
+   "ask": "ask child to put the ones that match together | then ask: which pile is {one}?",
+   "watch": [
+    {"see": "sorts all, and finds {one}", "means": "sees the difference and may know the name", "next": "write new slips smaller, try again"},
+    {"see": "sorts well, but gives the wrong pile for {one}", "means": "sees the difference, names are still mixed", "next": "keep only {one} out for some days; trace it with a finger and say its name"},
+    {"see": "mixes {one} and {two} in a pile", "means": "very common | most things keep their name whichever way they face; these letters do not", "next": "take away {two}; find {one} among letters of a very different shape first, such as s, x and t"},
+    {"see": "turns a slip round to make it match", "means": "{turn_means}", "next": "{turn_next}"}],
+   "safety": ""},
+  {"id":"find-capitals","can":"find","mode":"CHECK","judge":"screen","medium":"screen","level":1,"gen":"letterPick","params":{"letters":"OABXSTMHKCRE","foils":"far"},"items":8},
+  {"id":"find-small-look-alikes","can":"direction","mode":"CHECK","judge":"screen","medium":"screen","level":3,"gen":"letterPick","params":{"letters":"bdpqnuhmce","foils":"close"},"items":8}
+ ],
+ "left_out": {
+  "saying the letter's sound": "letter-sound-correspondence covers it",
+  "singing the alphabet": "can be done from memory without knowing one letter",
+  "letters with a picture beside them": "the picture gives the answer away",
+  "writing neat letters": "a hand skill, covered by writing-letters-and-words",
+  "scoring a spoken letter name on screen": "machines often mishear young children; the paper slips do this better"
+ }
+}

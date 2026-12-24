@@ -1,0 +1,358 @@
+{
+ "topic": "empathy-understanding-how-others-feel",
+ "understand": {
+  "what": "empathy = trying to understand how something is for another person, and letting it matter to you",
+  "guess": "imagining is a start, and only a guess | in a large set of experiments with grown-ups, imagining did not make guesses better; asking did",
+  "not_same": "you need not feel the same, need not have lived the same, and need not agree",
+  "differ": "people care in different ways; some show it with words, some by doing, some quietly"
+ },
+ "can": {
+  "side": {
+   "claim": "recognize",
+   "does": "uses what is known about a person, not own taste"
+  },
+  "ask": {
+   "claim": "produce",
+   "does": "guesses, then asks, and lets the answer win"
+  },
+  "agree": {
+   "claim": "explain",
+   "does": "tells how it was for somebody who did wrong, and keeps the act wrong"
+  },
+  "reply": {
+   "claim": "transfer",
+   "does": "finds a reply that takes the feeling seriously"
+  }
+ },
+ "errors": {
+  "gives-everyone-the-same": {
+   "looks": "gives the person the feeling of the other one in the story",
+   "suggests": "may expect people to feel alike",
+   "next": "ask: what does the story tell us about this one?"
+  },
+  "leaves-the-story": {
+   "looks": "picks something the story speaks against",
+   "suggests": "may have lost who is who",
+   "next": "read it again and point to the name each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "whose-side",
+   "can": "side",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "about": "story",
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "side",
+    "items": [
+     {
+      "id": "dog",
+      "show": "Lena loves dogs. Omar is afraid of them. A big dog runs up to them both.",
+      "a": "He may want to get away.",
+      "no": {
+       "He may be glad to see it.": "gives-everyone-the-same",
+       "He may be sad that it is small.": "leaves-the-story"
+      }
+     },
+     {
+      "id": "stage",
+      "show": "Ana likes being on stage. Ben does not, and says so. The teacher picks Ben to sing alone.",
+      "a": "He may wish it were someone else.",
+      "no": {
+       "He may be pleased to be picked.": "gives-everyone-the-same",
+       "He may be cross that nobody picked him.": "leaves-the-story"
+      }
+     },
+     {
+      "id": "rain",
+      "show": "Mia planned a picnic. Tom is a farmer whose field is dry. It starts to rain.",
+      "a": "He may be glad of the rain.",
+      "no": {
+       "He may be upset about the rain.": "gives-everyone-the-same",
+       "He may be sorry the field stays dry.": "leaves-the-story"
+      }
+     },
+     {
+      "id": "spicy",
+      "show": "Raj finds hot peppers delicious. Kim says they burn her mouth. Raj puts peppers in her soup.",
+      "a": "She may not want to eat it.",
+      "no": {
+       "She may love it that way.": "gives-everyone-the-same",
+       "She may think it needs more pepper.": "leaves-the-story"
+      }
+     },
+     {
+      "id": "quiet",
+      "show": "Sam rests best with loud music. Eva needs quiet, she says. Eva is tired, so Sam turns the music up.",
+      "a": "She may find it harder to rest.",
+      "no": {
+       "She may rest very well now.": "gives-everyone-the-same",
+       "She may wonder why it is so quiet.": "leaves-the-story"
+      }
+     },
+     {
+      "id": "move",
+      "show": "Leo cannot wait to move to the city. His sister Ida told him she will miss her friends.",
+      "a": "She may be sorry to go.",
+      "no": {
+       "She may be excited to go.": "gives-everyone-the-same",
+       "She may be glad to leave her friends.": "leaves-the-story"
+      }
+     },
+     {
+      "id": "party",
+      "show": "Nora loves surprise parties. Finn told her he hates surprises. Nora plans one for Finn.",
+      "a": "He may not enjoy it.",
+      "no": {
+       "He may enjoy it very much.": "gives-everyone-the-same",
+       "He may have asked her for it.": "leaves-the-story"
+      }
+     },
+     {
+      "id": "game",
+      "show": "Kai's team won. Kai's best friend Zoe played for the other team and wanted to win.",
+      "a": "She may be let down.",
+      "no": {
+       "She may be happy with the score.": "gives-everyone-the-same",
+       "She may be glad her team won.": "leaves-the-story"
+      }
+     },
+     {
+      "id": "snow",
+      "show": "Pia waits all year for snow. Mr. Bell drives a bus and says snow makes his work hard. It snows.",
+      "a": "He may worry about the roads.",
+      "no": {
+       "He may cheer out loud.": "gives-everyone-the-same",
+       "He may hope for even more snow.": "leaves-the-story"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "guess-then-ask",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "topic": "a normal day at work or at school",
+      "best": "the best part of the day",
+      "worst": "the dullest part"
+     },
+     {
+      "topic": "a meal you had together",
+      "best": "the nicest bite",
+      "worst": "the part they could have done without"
+     },
+     {
+      "topic": "a trip or a walk you took together",
+      "best": "the best moment",
+      "worst": "the most tiring moment"
+     },
+     {
+      "topic": "being eight years old",
+      "best": "the most fun thing to do",
+      "worst": "the most boring thing"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "find somebody at home or on the phone who agrees to be asked | topic is ordinary: {topic}",
+   "ask": "child writes a guess: what was {best} for this person? and what was {worst}? | then asks the person, and asks one more thing: what made it so? | compare guess and answer | ask: what did you find out that you could not have guessed?",
+   "watch": [
+    {
+     "see": "guess and answer differ",
+     "means": "usual; people who know each other well guess wrong too",
+     "next": "ask: what did you go by? was it what you would like?"
+    },
+    {
+     "see": "guess was right",
+     "means": "knows the person, or was lucky",
+     "next": "ask: how could you tell? guess again about something harder"
+    },
+    {
+     "see": "tells the person they are wrong",
+     "means": "may be sure of own picture",
+     "next": "say: they were there; what do they know that we do not?"
+    },
+    {
+     "see": "does not want to ask face to face",
+     "means": "asking can be hard",
+     "next": "write the question on paper, or ask by message with you"
+    }
+   ],
+   "safety": "no question about painful things | the person may say: I would rather not"
+  },
+  {
+   "id": "both-true",
+   "can": "agree",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "Jo's drawing got wet and was ruined. Jo then scribbled on Ali's drawing.",
+      "who": "Jo",
+      "inside": "upset about own drawing, or could not bear to see a good one",
+      "act": "scribbling on it"
+     },
+     {
+      "story": "Max was out in the first round and had to sit and watch. Then Max hid the ball.",
+      "who": "Max",
+      "inside": "let down, bored, wanting to play on",
+      "act": "hiding the ball"
+     },
+     {
+      "story": "Rosa was afraid of being laughed at for losing. She said that Ed had cheated, which was not true.",
+      "who": "Rosa",
+      "inside": "afraid, ashamed of losing",
+      "act": "saying it"
+     },
+     {
+      "story": "Ivo had waited an hour and was hungry. He pushed in front of the others in line.",
+      "who": "Ivo",
+      "inside": "hungry, tired of waiting",
+      "act": "pushing in"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "tell it: {story}",
+   "ask": "ask: how might it have been for {who}? | could be: {inside} | then: does that make it all right? | answer: no; {act} still was not fair, and we can understand it all the same | then: what could {who} do now?",
+   "watch": [
+    {
+     "see": "gives a reason from inside the story and still says it was wrong",
+     "means": "keeps understanding and agreeing apart",
+     "next": "ask: would knowing that change how you talk to {who}?"
+    },
+    {
+     "see": "says it was fine, because {who} felt bad",
+     "means": "may think a good reason makes the act right",
+     "next": "ask: how was it for the other one?"
+    },
+    {
+     "see": "says {who} is just mean",
+     "means": "stops at the act",
+     "next": "ask: what happened just before?"
+    },
+    {
+     "see": "says you cannot know",
+     "means": "right",
+     "next": "ask: what would you ask {who}?"
+    }
+   ],
+   "safety": "if someone hurts child, understanding that person is not child's job | say: it is not your fault; tell me, and I will help"
+  },
+  {
+   "id": "how-did-that-land",
+   "can": "reply",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "I have to read aloud tomorrow and my stomach feels funny.",
+      "quick": "Just stop worrying.",
+      "near": "Reading aloud can feel like that. Want to try it on me?"
+     },
+     {
+      "line": "My hamster is sick.",
+      "quick": "You can get a new one.",
+      "near": "Oh no. How is it doing today?"
+     },
+     {
+      "line": "Nobody passed me the ball the whole game.",
+      "quick": "It is only a game.",
+      "near": "The whole game? What was that like?"
+     },
+     {
+      "line": "I did not get the part I wanted in the play.",
+      "quick": "The other part is better anyway.",
+      "near": "You really wanted that one."
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you play a friend: {line} | child is the friend who listens",
+   "ask": "child tries a reply | you say honestly how that one was for you, in one sentence | then try these two on each other: {quick} and: {near} | ask: what is different? | no one reply is the right one; you can also ask: do you want to talk, or do something else?",
+   "watch": [
+    {
+     "see": "says back what it heard, or asks a question",
+     "means": "takes the feeling seriously",
+     "next": "ask: and if your friend wants to be quiet?"
+    },
+    {
+     "see": "gives good advice at once",
+     "means": "wants to help",
+     "next": "say: maybe later; first tell me you heard me"
+    },
+    {
+     "see": "makes a joke",
+     "means": "may be a way to be kind",
+     "next": "say how it was for you; ask: when would a joke help?"
+    },
+    {
+     "see": "does something: brings water, sits near",
+     "means": "a real answer with no words",
+     "next": "say: that helped too"
+    },
+    {
+     "see": "does not know what to say",
+     "means": "happens to everyone",
+     "next": "say: you can say just that: I do not know what to say, but I am here"
+    }
+   ],
+   "safety": "you play it lightly | not about something that is really going on"
+  }
+ ],
+ "left_out": {
+  "reading feelings from photographs of faces": "a face does not prove a feeling; reading-body-language covers clues",
+  "interviews about hard experiences": "a child should not have to tell something painful for practice",
+  "score for kindness": "caring is never marked"
+ },
+ "sources": [
+  "https://cris.iucc.ac.il/en/publications/perspective-mistaking-accurately-understanding-the-mind-of-anothe/ (refused the fetch; abstract opened in the published paper at https://static1.squarespace.com/static/55917f64e4b0cd3b4705b68c/t/5cbe54fb71c10bbdc16e0dbc/1555977471661/eyal.steffel.epley.2018.pdf)"
+ ],
+ "lines": {
+  "side.dog": "what fits Omar best?",
+  "side.dog.why": "the story says Omar is afraid of dogs; what Lena likes tells you nothing about him",
+  "side.stage": "what fits Ben best?",
+  "side.stage.why": "Ben said he does not like being on stage; that is Ana",
+  "side.rain": "what fits Tom best?",
+  "side.rain.why": "his field is dry, so rain helps him; the picnic is Mia's",
+  "side.spicy": "what fits Kim best?",
+  "side.spicy.why": "Kim said peppers burn her mouth; Raj likes them, not she",
+  "side.quiet": "what fits Eva best?",
+  "side.quiet.why": "Eva said she needs quiet; loud music suits Sam",
+  "side.move": "what fits Ida best?",
+  "side.move.why": "Ida said she will miss her friends; the excitement is Leo's",
+  "side.party": "what fits Finn best?",
+  "side.party.why": "Finn said he hates surprises; Nora is thinking of what Nora likes",
+  "side.game": "what fits Zoe best?",
+  "side.game.why": "Zoe wanted her own team to win, and it lost",
+  "side.snow": "what fits Mr. Bell best?",
+  "side.snow.why": "he said snow makes his work hard; Pia is the one who waits for it"
+ }
+}

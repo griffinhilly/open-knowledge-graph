@@ -1,0 +1,17 @@
+{
+ "id": "counting-sequence-to-twenty",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"No — counting correctly requires saying exactly one number word for each object, with no skips or double-counts\"",
+   "new": "    - \"No — each object must get one number word, no skips or repeats\"",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"Their names do not follow a fully predictable pattern the way later numbers like twenty-one or thirty-two do\"",
+   "new": "    - \"Their names do not follow a clear pattern, unlike twenty-one\"",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

@@ -1,0 +1,601 @@
+{
+ "topic": "simple-circuits",
+ "understand": {
+  "loop": "current flows only round a complete loop, from one end of the battery through the lamp to the other end",
+  "two": "battery and lamp each have two places that must be joined into the loop",
+  "same": "the current is not used up: as much comes back as went out, and it is the same before and after the lamp; what the lamp turns into light and warmth is energy",
+  "once": "everything in the loop starts at once; the charges were in the wires all along",
+  "switch": "a switch is a gap you can open and close; it works anywhere in the loop",
+  "carry": "metals carry current well; plastic, wood, rubber and dry string hardly at all",
+  "row": "one loop with two lamps: one out, both out; two loops: the other one stays lit",
+  "short": "a short circuit joins the two ends of a battery with nothing but wire or metal: no lamp to slow the current; wire and battery get hot and can burn you"
+ },
+ "can": {
+  "light": {
+   "claim": "recognize",
+   "does": "says whether the lamp lights, stays dark, or the battery is shorted"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains the loop and what is not used up"
+  },
+  "rope": {
+   "claim": "explain",
+   "does": "acts out a loop with a string"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "tests what carries current"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds the fault in a circuit that stays dark"
+  }
+ },
+ "errors": {
+  "one-wire-is-enough": {
+   "looks": "says one wire from battery to lamp will do",
+   "suggests": "the most common first idea; a lamp cord looks like one wire",
+   "next": "ask: how many wires are hidden in a cord? | two or three"
+  },
+  "used-up": {
+   "looks": "says the current is used up on the way",
+   "suggests": "children mix up current and energy; well studied",
+   "next": "act it out with a loop of string: does any string go missing?"
+  },
+  "clash": {
+   "looks": "says something comes from both ends and meets in the lamp",
+   "suggests": "two wires look like two roads to the lamp; well studied",
+   "next": "ask: what does the string do: go round, or come from both sides?"
+  },
+  "gap-does-not-matter": {
+   "looks": "misses a gap or something that carries no current",
+   "suggests": "a tiny gap is easy to overlook",
+   "next": "trace the loop with a finger, without lifting it"
+  },
+  "misses-the-loop": {
+   "looks": "does not see that the loop is complete",
+   "suggests": "the way goes through several things",
+   "next": "trace it with a finger, from the battery and back"
+  },
+  "misses-the-short": {
+   "looks": "does not see that the ends of the battery are joined by metal alone, or what to do then",
+   "suggests": "all wires look harmless",
+   "next": "trace the way: is there one with no lamp in it?"
+  },
+  "sees-danger-everywhere": {
+   "looks": "calls an ordinary loop a short circuit",
+   "suggests": "has learned to be careful, which is good",
+   "next": "ask: does the current have to pass a lamp?"
+  },
+  "needs-filling": {
+   "looks": "thinks the current starts at the battery and has to travel first",
+   "suggests": "water in an empty hose is like that",
+   "next": "pull the loop of string: does the far side wait?"
+  },
+  "switch-must-come-first": {
+   "looks": "says a switch works only between plus and lamp",
+   "suggests": "goes with the idea that current is on its way to the lamp",
+   "next": "ask: where can you grip a loop of string so that all of it stops?"
+  }
+ },
+ "lines": {
+  "cir": "a good battery, a good lamp, metal wires. what happens?",
+  "cir.y": "there is a whole loop, and it goes through the lamp",
+  "cir.n": "the loop is broken somewhere, or it does not reach both ends of the battery",
+  "cir.d": "the two ends of the battery are joined by metal alone: it gets hot fast",
+  "cir.past": "most of the current takes the easy way past the lamp, with nothing to slow it; wire and battery get hot",
+  "cur.after": "where is the current larger: before the lamp or after it?",
+  "cur.after.why": "the same charges go round; the lamp takes energy from them, not charge",
+  "cur.two": "which one is brighter?",
+  "cur.two.why": "the same current goes through both",
+  "cur.one-wire": "what is missing?",
+  "cur.one-wire.why": "without a whole loop nothing flows, however strong the battery is",
+  "cur.meet": "what is true?",
+  "cur.meet.why": "if you cut either wire, everything stops",
+  "cur.switch": "does it still turn the lamp off?",
+  "cur.switch.why": "a gap anywhere stops the current everywhere",
+  "cur.long": "when does the lamp light up?",
+  "cur.long.why": "the charges are in the wire everywhere, and they all begin to move together",
+  "cur.series": "what does the other one do?",
+  "cur.series.why": "the burned-out lamp is a gap in the only loop",
+  "cur.parallel": "what does the other one do?",
+  "cur.parallel.why": "its own loop is still whole; lamps in a house are joined like that",
+  "cur.hot": "what do you do first?",
+  "cur.hot.why": "it is a short circuit; the grown-up opens the loop at a cool part, and nobody touches the hot part until it is cool",
+  "cur.empty": "what ran out?",
+  "cur.empty.why": "the charges went round and came back; the energy left as light and warmth",
+  "cur.cord": "how can it make a loop?",
+  "cur.cord.why": "one there, one back; many cords have a third one for safety",
+  "cur.pocket": "why is that a bad idea?",
+  "cur.pocket.why": "keep each battery in its pack or with tape over the ends"
+ },
+ "tasks": [
+  {
+   "id": "light-dark-or-short",
+   "can": "light",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "cir",
+    "groups": {
+     "y": "the lamp lights",
+     "n": "nothing: it stays dark",
+     "d": "danger: short circuit"
+    },
+    "items": [
+     {
+      "t": "Wire from plus to the lamp, wire from the lamp to minus",
+      "g": "y",
+      "e": {
+       "n": "misses-the-loop",
+       "d": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "The loop has a lamp and a closed switch in it",
+      "g": "y",
+      "e": {
+       "n": "misses-the-loop",
+       "d": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "The loop has a lamp and a steel paper clip in it",
+      "g": "y",
+      "e": {
+       "n": "misses-the-loop",
+       "d": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "The loop has a strip of foil in it, and the lamp",
+      "g": "y",
+      "e": {
+       "n": "misses-the-loop",
+       "d": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Two lamps and two batteries in one loop, all joined well",
+      "g": "y",
+      "e": {
+       "n": "misses-the-loop",
+       "d": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "The wires cross, both in plastic coats, and the loop is whole",
+      "g": "y",
+      "e": {
+       "n": "misses-the-loop",
+       "d": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "The loop has a clean copper coin in it, and the lamp",
+      "g": "y",
+      "e": {
+       "n": "misses-the-loop",
+       "d": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "One wire from plus to the lamp, and no other wire",
+      "g": "n",
+      "e": {
+       "y": "one-wire-is-enough",
+       "d": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "The loop has a lamp and an open switch in it",
+      "g": "n",
+      "e": {
+       "y": "gap-does-not-matter",
+       "d": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "The loop has a lamp and a plastic spoon in it",
+      "g": "n",
+      "e": {
+       "y": "gap-does-not-matter",
+       "d": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Both wires of the lamp go to the plus end",
+      "g": "n",
+      "e": {
+       "y": "gap-does-not-matter",
+       "d": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "Two lamps in one loop, and one of them is unscrewed",
+      "g": "n",
+      "e": {
+       "y": "gap-does-not-matter",
+       "d": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "A dry string takes the place of one wire",
+      "g": "n",
+      "e": {
+       "y": "gap-does-not-matter",
+       "d": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "A wire touches the lamp only with its plastic coat",
+      "g": "n",
+      "e": {
+       "y": "gap-does-not-matter",
+       "d": "sees-danger-everywhere"
+      }
+     },
+     {
+      "t": "One wire goes from plus straight to minus",
+      "g": "d",
+      "e": {
+       "y": "misses-the-short",
+       "n": "misses-the-short"
+      }
+     },
+     {
+      "t": "A strip of foil lies from one end of the battery to the other",
+      "g": "d",
+      "e": {
+       "y": "misses-the-short",
+       "n": "misses-the-short"
+      }
+     },
+     {
+      "t": "A row of coins joins both ends of a battery",
+      "g": "d",
+      "e": {
+       "y": "misses-the-short",
+       "n": "misses-the-short"
+      }
+     },
+     {
+      "t": "Keys touch both knobs of a 9 volt battery in a pocket",
+      "g": "d",
+      "e": {
+       "y": "misses-the-short",
+       "n": "misses-the-short"
+      }
+     },
+     {
+      "t": "A second bare wire goes from plus to minus, past the lamp",
+      "g": "d",
+      "e": {
+       "y": "misses-the-short",
+       "n": "misses-the-short"
+      },
+      "w": "past"
+     },
+     {
+      "t": "Steel scissors lie across both ends of a battery",
+      "g": "d",
+      "e": {
+       "y": "misses-the-short",
+       "n": "misses-the-short"
+      }
+     },
+     {
+      "t": "The loop is whole, and a bare wire joins both sides of the lamp",
+      "g": "d",
+      "e": {
+       "y": "misses-the-short",
+       "n": "misses-the-short"
+      },
+      "w": "past"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "round-and-round",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "cur",
+    "items": [
+     {
+      "id": "after",
+      "show": "Current flows from a battery through a lamp and back.",
+      "a": "The same in both places",
+      "no": {
+       "Before the lamp": "used-up",
+       "Before it, as nothing is left after it": "used-up"
+      }
+     },
+     {
+      "id": "two",
+      "show": "Two equal lamps sit in one loop, one after the other.",
+      "a": "Both are equally bright.",
+      "no": {
+       "The first one": "used-up",
+       "Only the first one lights up at all": "used-up"
+      }
+     },
+     {
+      "id": "one-wire",
+      "show": "Ben joins the lamp to the plus end of the battery with one very good wire. It stays dark.",
+      "a": "A way back to the battery",
+      "no": {
+       "A thicker wire": "one-wire-is-enough",
+       "A stronger battery": "one-wire-is-enough"
+      }
+     },
+     {
+      "id": "meet",
+      "show": "Eva says: plus comes up one wire, minus comes up the other, and they crash in the lamp and make light.",
+      "a": "The current goes one way, all round the loop.",
+      "no": {
+       "That is right.": "clash",
+       "Only the plus wire does anything.": "one-wire-is-enough"
+      }
+     },
+     {
+      "id": "switch",
+      "show": "A switch sits in the wire between the lamp and the minus end.",
+      "a": "Yes, it works anywhere in the loop.",
+      "no": {
+       "No, the current has reached the lamp by then.": "switch-must-come-first",
+       "No, a switch belongs at the plus end.": "switch-must-come-first"
+      }
+     },
+     {
+      "id": "long",
+      "show": "A lamp stands at the end of a very long hallway. You close the switch beside the battery.",
+      "a": "At once, as far as you can see",
+      "no": {
+       "After some seconds, when the current arrives": "needs-filling",
+       "Only when the wire has filled up": "needs-filling"
+      }
+     },
+     {
+      "id": "series",
+      "show": "Two lamps sit in one single loop. One of them burns out.",
+      "a": "It goes dark.",
+      "no": {
+       "It stays lit, as current still reaches it from plus.": "one-wire-is-enough",
+       "It stays just as it was.": "gap-does-not-matter"
+      }
+     },
+     {
+      "id": "parallel",
+      "show": "Each of two lamps has a loop of its own to the same battery. One burns out.",
+      "a": "It stays lit.",
+      "no": {
+       "It goes dark.": "misses-the-loop",
+       "It flickers until the other is mended.": "misses-the-loop"
+      }
+     },
+     {
+      "id": "hot",
+      "show": "You try a circuit, and a wire gets hot. The lamp stays dark.",
+      "a": "Let go, step back and call a grown-up.",
+      "no": {
+       "Hold on and see if the lamp comes on.": "misses-the-short",
+       "Pull the hot wire off quickly.": "misses-the-short"
+      }
+     },
+     {
+      "id": "empty",
+      "show": "A battery is empty after many hours of lighting a lamp.",
+      "a": "The energy stored in it",
+      "no": {
+       "The current inside it": "used-up",
+       "All the charges": "used-up"
+      }
+     },
+     {
+      "id": "cord",
+      "show": "A lamp cord looks like one single wire.",
+      "a": "Two wires are hidden inside it.",
+      "no": {
+       "One wire is enough for house current.": "one-wire-is-enough",
+       "The lamp sends the current back through the air.": "one-wire-is-enough"
+      }
+     },
+     {
+      "id": "pocket",
+      "show": "Somebody drops a loose battery into a pocket with keys and coins.",
+      "a": "The metal can join both ends, and it gets hot.",
+      "no": {
+       "The keys use up the current.": "used-up",
+       "It is not: nothing is wired up there.": "misses-the-short"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "the-string-loop",
+   "can": "rope",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "the lamp",
+      "do": "hold the string lightly and let it slide through your hand"
+     },
+     {
+      "who": "the switch",
+      "do": "hold the string so firmly that it stops; then let it run again"
+     },
+     {
+      "who": "two lamps, one hand each",
+      "do": "let it slide through both hands; is it slower in the second hand than in the first?"
+     }
+    ]
+   },
+   "materials": "smooth string or thin rope, about as long as two people, tied into a loop with a small flat knot | tape to mark one spot, if you like",
+   "setup": "you are the battery, child is {who} | sit opposite; the loop runs through both your hands as a big ring, nearly straight, with no slack between you",
+   "ask": "you pull the string round, hand over hand, steadily | say: {do} | ask: when did the string at your side start to move: at once or later? is less string coming back to me than I send out? what do you feel in your hand? | then child grips it tight at another place: what happens everywhere? does it matter where? | answer: all of it moves at once and stops at once, none is used up, and a hand that the string rubs through gets warm: that is the energy",
+   "watch": [
+    {
+     "see": "says the string comes back, and only the warmth is new",
+     "means": "has current and energy apart, which is hard",
+     "next": "ask: so what runs out when a battery is empty?"
+    },
+    {
+     "see": "says the string is used up in the hand",
+     "means": "words from daily life",
+     "next": "mark one spot with tape and watch it go round"
+    },
+    {
+     "see": "squeezes so hard that nothing moves",
+     "means": "nice: a lamp that is too hard to get through",
+     "next": "ask: what does the battery feel now?"
+    },
+    {
+     "see": "asks what the string really is",
+     "means": "a very good question",
+     "next": "say: tiny charges that were in the wire all the time; the string is only a picture of it"
+    }
+   ],
+   "safety": "string never around a neck, wrist or finger; put it away after | pull gently: fast string can burn the skin"
+  },
+  {
+   "id": "does-it-carry",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "a steel spoon, a plastic spoon, a wooden spoon",
+      "r": "only the steel one lights the lamp"
+     },
+     {
+      "things": "a clean coin, a plastic button, a strip of foil",
+      "r": "coin and foil light it; a plastic button does not"
+     },
+     {
+      "things": "a paper clip, a paper clip with a plastic coat, a rubber band",
+      "r": "the plain clip lights it; the coated one only at its bare ends; rubber does not"
+     }
+    ]
+   },
+   "materials": "one battery in a holder with two wires | a small old-style flashlight bulb with a thin wire inside, not an LED, for 1.5 to 3 volts, in a holder | one more wire with metal clips or bare ends | tape | things to test: {things}",
+   "setup": "you build it and check every joint; the battery goes in last | the loop has one gap in it, and the bulb is in the loop; tape both holders to the table, and tape down the free wire from the battery so that its end cannot reach the bulb holder: there it could make a loop with no bulb in it | touch the two free wire ends together for a moment: the lamp lights",
+   "ask": "say: now a thing goes into the gap. first bet: light or dark? | child touches both wire ends to it | usual result: {r} | sort into two rows | ask: what do the ones that work have in common? | open the loop after each test",
+   "watch": [
+    {
+     "see": "says metals carry it, not just: hard things or shiny things",
+     "means": "has the rule",
+     "next": "ask: what is the coat of a wire for?"
+    },
+    {
+     "see": "a metal thing does not work",
+     "means": "paint, lacquer or dirt, or a loose touch",
+     "next": "scrape nothing sharp: try another spot, and press firmly"
+    },
+    {
+     "see": "says the lamp is dimmer because the thing used some current",
+     "means": "the usual picture",
+     "next": "ask: is it dim before the thing, or in the whole loop?"
+    },
+    {
+     "see": "wants to try the wall outlet, a phone or water",
+     "means": "curiosity, and dangerous",
+     "next": "say: never. stop, and say why: that electricity can kill"
+    }
+   ],
+   "safety": "stay beside your child the whole time | only a new AA or AAA battery of the plain zinc-carbon kind, 1.5 volts each; never a lithium or rechargeable one, a battery from a phone, toy or tool, a 9 volt or a car battery; never a button battery: swallowed, it is an emergency: emergency room at once, do not wait for signs; National Battery Ingestion Hotline 1-800-498-8666 | never join the two ends of a battery with only a wire, foil or a coin: wire and battery get hot fast and can burn you; if a wire or the battery gets warm or smells: child lets go, steps back and calls you; you open the loop at a part that is cool and has a plastic coat, or by lifting the battery out if it is cool; nobody touches the hot part until it is cool; that battery is not used again; if no cool part can be reached, leave it on a bare hard surface, nothing that burns near it, until it is cold; smoke: everyone out, call the emergency number | the bulb itself gets warm, that is normal | the lamp must always be in the loop | nothing here ever goes near a wall outlet, a plug or a cord: that electricity can kill | small bulbs, clips and coins: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "why-is-it-dark",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "fault": "the bulb is unscrewed by one turn",
+      "fix": "screw it in: its foot did not touch"
+     },
+     {
+      "fault": "a tiny strip of paper lies between the battery and the metal of the holder",
+      "fix": "take the paper out: it carries no current"
+     },
+     {
+      "fault": "one wire is taped to the plastic side of the bulb holder and not to its metal",
+      "fix": "move it to the metal: plastic carries no current"
+     },
+     {
+      "fault": "one wire has come off the metal of the bulb holder, and its end is taped down beside it, well away from the other wire",
+      "fix": "join it again: even a tiny gap stops the current"
+     }
+    ]
+   },
+   "materials": "one battery in a holder with two wires | a small old-style flashlight bulb with a thin wire inside, not an LED, for 1.5 to 3 volts, in a holder | tape, a strip of paper",
+   "setup": "child looks away | you take the battery out, put in one fault: {fault} | battery back in last",
+   "ask": "say: it should light, and it does not. find out why, one step at a time | child tells you what they check and why before touching it | you take the battery out before a wire is moved, and look at the loop before you put it back | answer: {fix} | then child hides a fault for you: battery out of the holder first; only faults that make a gap; never both wires on one side of the bulb holder, never a wire from end to end of the battery; you look at it before the battery goes back in",
+   "watch": [
+    {
+     "see": "follows the loop with a finger from the battery and back",
+     "means": "has a method that finds every gap",
+     "next": "ask: how would you find it in a long chain of lamps?"
+    },
+    {
+     "see": "swaps things at random",
+     "means": "it may work, and one does not learn where it was",
+     "next": "ask: what could you check without changing anything?"
+    },
+    {
+     "see": "wants more batteries",
+     "means": "thinks of strength, not of the loop",
+     "next": "ask: would a stronger battery jump the gap?"
+    },
+    {
+     "see": "finds a fault you did not make",
+     "means": "happens: loose bulbs are common",
+     "next": "good: mend that first"
+    }
+   ],
+   "safety": "stay beside your child the whole time | only a new AA or AAA battery of the plain zinc-carbon kind, 1.5 volts each; never a lithium or rechargeable one, a battery from a phone, toy or tool, a 9 volt or a car battery; never a button battery: swallowed, it is an emergency: emergency room at once, do not wait for signs; National Battery Ingestion Hotline 1-800-498-8666 | never join the two ends of a battery with only a wire, foil or a coin: wire and battery get hot fast and can burn you; if a wire or the battery gets warm or smells: child lets go, steps back and calls you; you open the loop at a part that is cool and has a plastic coat, or by lifting the battery out if it is cool; nobody touches the hot part until it is cool; that battery is not used again; if no cool part can be reached, leave it on a bare hard surface, nothing that burns near it, until it is cold; smoke: everyone out, call the emergency number | the bulb itself gets warm, that is normal | nothing here ever goes near a wall outlet, a plug or a cord: that electricity can kill | small bulbs: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "drawing with circuit signs": "later",
+  "motors, buzzers, colored lights that work one way round": "only if a kit has them",
+  "home-made parts such as foil on coin cells": "button batteries are too dangerous"
+ },
+ "sources": [
+  "https://pz.harvard.edu/sites/default/files/SimpleCircuits.pdf",
+  "https://professionals.lincolnshire.gov.uk/downloads/file/933/hsb18-high-powered-aa-batteries",
+  "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Button-Cell-Coin-Battery-Information-Center",
+  "https://science.cleapss.org.uk/Resource-Info/GL225-Batteries-for-general-practical-circuit-work.aspx (summary only)",
+  "https://www.physics.umd.edu/perg/OSTutorials/18_Circuits_II/Circuits%20II%20Guide.pdf",
+  "https://www.vernier.com/til/17430"
+ ]
+}

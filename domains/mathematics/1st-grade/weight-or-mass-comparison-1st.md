@@ -27,12 +27,24 @@ status: validated
 Students compare objects by holding them, using balance scales, or simple intuition to determine which is heavier or lighter. Language like 'heavier,' 'lighter,' and 'about the same' are introduced before standard units like pounds or grams.
 
 ## How It's Best Learned
-Run predict-then-check rounds with a pan balance. The learner holds two objects, says which feels heavier, then places them on the balance to check. Include pairs where size misleads, such as a blown-up balloon and a small rock. Then order three objects from lightest to heaviest by comparing two at a time, and say each result as a sentence: "The rock is heavier than the apple."
+For a balance, use a clothes hanger with a notch or clip at each end and two matching small paper or cloth bags. Check that it hangs level when empty.
+
+1. Start with hands. Your child guesses, then holds an empty cereal box and a full can, one in each hand at the same time. Change hands.
+2. Use the balance. The side that goes down is heavier. Level means about the same.
+3. Mix pairs: sometimes the bigger thing is heavier, sometimes the smaller.
+4. Order three things, two at a time, in a sentence: the can is heavier than the orange.
+5. Last, count how many metal teaspoons balance a small apple. It takes about five to seven.
+
+You hang up the hanger, low and away from faces: the hook can hurt an eye. Hold the hanger level while your child loads or empties a bag, then let go slowly. Keep faces back. No cords or strings around necks. Paper or cloth bags, never plastic. Nothing heavier than your child lifts easily. Sit on the floor, because falling things hurt toes. No glass or knives; check that cans have no sharp edges. Small things are a choking risk for a child under 3 or one who mouths things.
+
+If your child goes by size, ask for closed eyes and hold both again. Use a big difference first.
 
 ## Common Misconceptions
-- The bigger object is the heavier one. (Size does not decide weight. A small rock can be heavier than a large pillow, so check with your hands or a balance.)
-- On a balance, the side that goes up is the heavier side. (The heavier side sinks down. The lighter side rises.)
-- Squashing a ball of clay flat makes it lighter, or heavier. (Changing the shape does not change the weight if no clay is added or taken away. A balance will show the same result before and after.)
+- Says the bigger one is heavier without holding it. This is right sometimes. Have your child hold both, then try a pair in which the small one is heavier.
+- Says the side that is up is heavier. Put a full bag in one of your child's hands and an empty one in the other, and ask which arm goes down.
+- Thinks dough gets lighter or heavier when it is pressed flat. This is very common. Try it on the balance, then roll it back. Use playdough from a shop or a recipe that cooks the dough, never raw flour, which can carry germs. It is not for eating. Many contain wheat, so check for allergy. Keep it from pets.
+- Thinks one side must always be heavier. Put two of the same soap on the balance: they are about the same.
+- Says a thing is heavy or light and nothing more. Ask, "Heavier than what?"
 
 ## Questions
 
@@ -45,17 +57,17 @@ Run predict-then-check rounds with a pan balance. The learner holds two objects,
     - "The box is heavier because it contains more individual packing peanuts"
     - "You cannot compare them without knowing their weight in pounds or grams"
   answer: 1
-  explanation: "The balance scale shows that the metal block exerts more downward force — it is heavier — regardless of its size. Size and weight are independent: a large, mostly empty object can be lighter than a small, dense one. The balance scale makes this comparison directly visible without any numbers, which is exactly the point of this stage of measurement."
+  explanation: "The balance scale shows that the metal block exerts more downward force — it is heavier — regardless of its size. Size alone does not decide weight: a large, mostly empty box can be lighter than a small block of metal. The balance scale makes this comparison directly visible without any numbers, which is exactly the point of this stage of measurement."
 
-- question: "Your teacher says 'this book is heavy.' A classmate says 'that statement is incomplete.' Who is right, and why?"
+- question: "Ana says a book is heavy. Ben says the same book is light. How can both be right?"
   type: multiple-choice
   options:
-    - "The teacher is right — heavy describes an absolute property of the book"
-    - "The classmate is right — 'heavy' only makes sense as a comparison to something else"
-    - "Both are right — heavy and light are the same as numbers on a scale"
-    - "Neither is right — only balance scales can describe weight"
+    - "They cannot; one of them must be wrong"
+    - "Ana thinks of a pencil, and Ben thinks of a chair"
+    - "The book changes its weight when someone else holds it"
+    - "Heavy and light mean the same thing"
   answer: 1
-  explanation: "'Heavier' and 'lighter' describe relationships between two objects, not fixed properties of one object. A book is heavy compared to a pencil but light compared to a chair. Weight comparisons require two objects: one being compared to another. This relational nature of comparison language is the core concept at this stage, before standard units are introduced."
+  explanation: "Heavy and light depend on what we compare with. The book is heavier than a pencil and lighter than a chair, and its weight has not changed. Saying heavier than or lighter than makes clear what we compare."
 
 - question: "A balance scale can tell you which of two objects is heavier without using any numbers."
   type: true-false
@@ -65,11 +77,11 @@ Run predict-then-check rounds with a pan balance. The learner holds two objects,
 - question: "A larger object is always heavier than a smaller object."
   type: true-false
   answer: false
-  explanation: "Size and weight are independent properties. A large balloon is lighter than a small rock. A big cardboard box full of air is lighter than a small block of iron. The common misconception is that bigger means heavier, but what matters is the material and how tightly packed the mass is. This is why we need to actually compare objects (by holding them or using a balance scale) rather than just looking at size."
+  explanation: "Size alone does not tell weight. A large balloon is lighter than a small rock. A big cardboard box full of air is lighter than a small block of iron. A common mistake is to think that bigger always means heavier, but weight depends on both how big a thing is, and what it is made of and how tightly it is packed. This is why we need to actually compare objects (by holding them or using a balance scale) rather than just looking at size."
 
-- question: "Why can't you describe an object as simply 'heavy' without comparing it to something else?"
+- question: "Why is it clearer to say heavier than a pencil than to say only heavy?"
   type: short-answer
-  answer: "'Heavy' is a relational word — it only has meaning in comparison to something else. A backpack is heavy compared to a pencil but light compared to a car. Without a reference object, 'heavy' tells you nothing useful. This is why we say 'heavier than' or 'lighter than' — weight at this stage is always a comparison between two specific objects."
+  answer: "People use heavy for what is heavy for them or for a thing of its kind, so it can mean different things. A backpack is heavier than a pencil and lighter than a car. Naming the other thing tells exactly what was compared, and anyone can check it by holding both or using a balance."
   explanation: "This relational understanding is foundational to measurement. Before students can work with standard units (pounds, grams), they need to understand that measurement is always a comparison — either to another object or to a standard unit. The language of 'heavier' and 'lighter' builds the conceptual framework that standard units later make more precise."
 ```
 

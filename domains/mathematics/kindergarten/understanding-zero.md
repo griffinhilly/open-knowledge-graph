@@ -24,10 +24,19 @@ status: validated
 Zero represents 'nothing' or an empty set. It is a whole number that comes before one and indicates the absence of objects.
 
 ## How It's Best Learned
-Show an empty cup or empty basket. Ask: 'How many are left?' when all objects are removed. Use zero in simple contexts ("No cookies left").
+Many children understand none before they know the word zero, so say the two together: none left, zero left.
+
+Set 3 spoons in a row. The child puts them in a bag one at a time, and each time you ask how many are left. When there are none, say: none left, that is zero. Snack time works the same way. Small objects are a choking risk under 3 or for a child who mouths things, so use large blocks or socks instead.
+
+Next, ask for two spoons, then for zero spoons, mixing zero with other numbers. Then set out plates with none, one and three, and ask which has zero. After that, line up cups from fewest to most, with the empty cup before the cup with one. Count back three, two, one, zero, and show the numeral 0. For fun, ask how many real elephants are in the room.
+
+If the child gives you one when you ask for zero, ask for none. If that works, only the word is new. If they say one is the smallest number, take one away from one and name what is left.
 
 ## Common Misconceptions
-Thinking zero is not a real number or has no place in the sequence. Difficulty understanding it represents an empty set rather than 'no counting.'
+- Gives nothing when asked for none, but one or a handful when asked for zero. The word is new, not the idea. Use both words together.
+- Says one is the smallest number. Take the last one away, name what is left, and count back to zero.
+- Says an empty cup has no number, or leaves it out of the row. Put one thing in, take it out, and name both amounts.
+- Mixes up the numeral 0 and the letter O, which look alike. Say zero when it is with numbers.
 
 ## Questions
 
@@ -36,7 +45,7 @@ Thinking zero is not a real number or has no place in the sequence. Difficulty u
   type: multiple-choice
   options:
     - "Zero is a number because every symbol we write is a number"
-    - "Zero is a real number that represents an empty set — it has its own symbol, a fixed place on the number line before 1, and follows the same rules as other numbers"
+    - "Zero is a number: it tells how many are in an empty set, and you can add and compare it"
     - "Zero is not a number, but it is useful as a placeholder in larger numbers like 10"
     - "Zero is only a number when it appears inside bigger numbers; by itself it has no meaning"
   answer: 1
@@ -47,7 +56,7 @@ Thinking zero is not a real number or has no place in the sequence. Difficulty u
   options:
     - "You cannot count anymore because there are no apples to count"
     - "One, because you always have at least one apple left"
-    - "Zero — you have counted all the way to nothing, and nothing has a number: 0"
+    - "Zero — none are left, and 0 is the number for none"
     - "Three, because the apples existed before you ate them"
   answer: 2
   explanation: "Zero is what you reach when all objects have been removed. Counting doesn't stop — it arrives at zero. The situation 'no apples remaining' is a real, precise quantity, and zero is its name. This is the experiential demonstration of what zero represents."
@@ -55,7 +64,7 @@ Thinking zero is not a real number or has no place in the sequence. Difficulty u
 - question: "Zero comes before one on the number line, just as one comes before two."
   type: true-false
   answer: true
-  explanation: "Zero has a fixed, specific place on the number line — it comes right before 1. The sequence is …, 0, 1, 2, 3, … Zero is not outside the number system; it is the starting point of the counting numbers."
+  explanation: "Zero has a fixed, specific place on the number line — it comes right before 1. The sequence is …, 0, 1, 2, 3, … Zero is not outside the number system; zero is where the whole numbers start: 0, 1, 2, 3."
 
 - question: "Zero means that counting has stopped and has no mathematical value of its own."
   type: true-false
@@ -74,6 +83,6 @@ Before you count anything, there is a question: what do you have when you have n
 
 A good way to feel what zero means is to start with a small collection and remove items one at a time. Three apples. Take one away — two apples. Take another — one apple. Take the last one away — no apples. Zero apples. Zero is what you arrive at when the last item is gone. It is not that counting has stopped; it is that you have counted all the way to nothing, and nothing has a name and a written symbol: **0**.
 
-Zero can feel strange because it seems like "not a number." After all, you cannot hold zero apples in your hand or point to zero birds at the feeder — you just see an empty space. But mathematics treats zero as a full member of the number family. It has a place on the number line, it has its own numeral, and it follows the same rules as every other number. You can add zero to something — three plus zero is still three — and you can count things and end up at zero when they run out.
+Zero can feel strange because it seems like "not a number." After all, you cannot hold zero apples in your hand or point to zero birds at the feeder — you just see an empty space. But mathematics treats zero as a full member of the number family. It has a place on the number line, it has its own numeral, and you can add it, take it away and compare it with other numbers. You can add zero to something — three plus zero is still three — and you can count things and end up at zero when they run out.
 
 Zero is also the start of a much bigger idea: the difference between "having none" and "having any" is a mathematically precise distinction. Later, when you work with larger numbers, zeros will appear inside numbers like 10, 20, or 100, where they play a different but equally important role — holding a place to show that a certain amount is empty. For now, the key idea is simple: zero is the number for empty. It is real, it has a symbol, and it belongs right at the beginning of the number line.

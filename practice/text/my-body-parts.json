@@ -1,0 +1,165 @@
+{
+ "title": "Body parts",
+ "intro": "Your child is learning that each part of the body has a name. The big parts are the head, arms, legs and trunk, which is the chest, tummy and back. Parts do different jobs and work together, and people do things in different ways.",
+ "errors": {},
+ "tasks": {
+  "touch-your-own": {
+   "title": "Touch your own",
+   "materials": "Nothing to gather, or one clean sock.",
+   "setup": "Keep your own hands still, and look at your child's face, away from the part. Ask only about parts your child has and can reach.",
+   "say": "\"Touch your {part} {how}.\" Ask for one part at a time.",
+   "watch": [
+    {
+     "see": "Touches the {part}.",
+     "means": "Your child may know this word. One try cannot show it.",
+     "next": "Ask again another day, mixed in with other parts."
+    },
+    {
+     "see": "Touches the {near} or something close by.",
+     "means": "Your child may know roughly where it is, and the exact place is still coming.",
+     "next": "Touch both on yourself and name each one: {near}, then {part}."
+    },
+    {
+     "see": "Looks at you and copies.",
+     "means": "A hint may have slipped out, or the word is new.",
+     "next": "Say and show it once, and play again later."
+    },
+    {
+     "see": "Touches something silly on purpose.",
+     "means": "A joke often means they know.",
+     "next": "Laugh, then ask for the real one."
+    }
+   ]
+  },
+  "name-this-part": {
+   "title": "Name this part",
+   "materials": "Nothing to gather.",
+   "setup": "Play this {when}. Show the part like this: {show}.",
+   "say": "\"What is this part called?\" Wait for an answer. Any name your family uses, in any language, is fine. The part is the {part}.",
+   "watch": [
+    {
+     "see": "Says {part}, or your family's word for it.",
+     "means": "Your child may have the word ready to use.",
+     "next": "Ask, \"What can you do with it?\""
+    },
+    {
+     "see": "Says {mix}.",
+     "means": "The two words may be mixed up.",
+     "next": "Touch each one and name it: {part}, {mix}."
+    },
+    {
+     "see": "Names a bigger part: {big}.",
+     "means": "That is true, and not yet exact.",
+     "next": "Say, \"Yes, {big}. And this bit is the {part}.\""
+    },
+    {
+     "see": "Touches their own {part} and says nothing.",
+     "means": "Your child sees which part you mean, or is copying. It does not show that they know the word.",
+     "next": "Say the word and carry on. Later, with your hands still, ask, \"Where is your {part}?\""
+    }
+   ],
+   "safety": "At bath time, stay within reach of your child.",
+   "values": {
+    "facing child, one finger on own knee": "face your child and put one finger on your knee",
+    "facing child, one finger on own elbow": "face your child and put one finger on your elbow",
+    "facing child, one finger on own wrist": "face your child and put one finger on your wrist",
+    "facing child, one finger on own ankle": "face your child and put one finger on your ankle",
+    "facing child, one finger on own chin": "face your child and put one finger on your chin",
+    "facing child, one finger on own shoulder": "face your child and put one finger on your shoulder",
+    "facing child, flat hand on own chest": "face your child and put your flat hand on your chest",
+    "turned sideways, still watching child, hand on the middle of own back": "turn sideways, still watching your child, and put your hand on the middle of your back"
+   }
+  },
+  "same-part-elsewhere": {
+   "title": "Find it on another",
+   "materials": "To point at: {who}. A doll, picture or drawing must show the {part}, so do not use a stick figure.",
+   "setup": "Have your child touch their own {part} first.",
+   "say": "\"Where is the {part} here? Point to it.\" If clothes or the picture hide it, ask where it would be. If it is not drawn or made, ask where it would go.",
+   "watch": [
+    {
+     "see": "Points to the right place.",
+     "means": "Your child may link their own body to another body.",
+     "next": "Try a dog or cat in a picture: where might its {part} be? The answer: {animal}."
+    },
+    {
+     "see": "Gets it right on their own body but not here.",
+     "means": "Your child knows the word. Finding it on another body is harder, most of all on a flat picture.",
+     "next": "Use a doll or a real person first."
+    },
+    {
+     "see": "Points between two places.",
+     "means": "The edges of a part may not be clear yet.",
+     "next": "Trace around the {part} on your child's own body."
+    }
+   ],
+   "values": {
+    "the adult, standing still": "you, standing still",
+    "at the front of the back leg, near the belly; the joint that points backward lower down is the ankle": "at the front of the back leg, near the belly. The joint lower down that points backward is the ankle"
+   }
+  },
+  "part-to-part": {
+   "title": "Part to part",
+   "materials": "Nothing to gather.",
+   "setup": "Clear some space and start {pose}. Do not show the move first.",
+   "say": "\"Touch your {a} to your {b}.\" Then let your child give you a pair to try.",
+   "watch": [
+    {
+     "see": "Brings the right two together.",
+     "means": "Your child may be holding two part names at once.",
+     "next": "Let your child invent a harder pair."
+    },
+    {
+     "see": "Gets one part right and one wrong.",
+     "means": "One of the words may be new, or two may be a lot to hold.",
+     "next": "Ask for each part alone, then together."
+    },
+    {
+     "see": "Knows the parts but cannot reach.",
+     "means": "This is a matter of stretch, and the words are there.",
+     "next": "Choose an easier pair."
+    },
+    {
+     "see": "Waits for you and copies.",
+     "means": "Your child needs to see it for now.",
+     "next": "Do it together and say both words."
+    }
+   ],
+   "safety": "Use a soft floor with clear space. Never force a stretch."
+  },
+  "another-way": {
+   "title": "Another way",
+   "materials": "You need {need}.",
+   "setup": "The part that rests this time: {rest}. First to try: {who}.",
+   "say": "\"How could you {job} without using your {rest}?\" Try it. Then ask, \"Which part did the work?\" Possible ways: {ways}.",
+   "watch": [
+    {
+     "see": "Finds a way and names the part that did it.",
+     "means": "Your child may know that parts have jobs and can help each other.",
+     "next": "Rest another part and try the same job."
+    },
+    {
+     "see": "Finds a way but does not name the part.",
+     "means": "The body solved it first.",
+     "next": "Say what you saw, starting with the part that moved first."
+    },
+    {
+     "see": "Uses the resting part.",
+     "means": "Habit is strong, and that is fine.",
+     "next": "Laugh and try again slowly."
+    },
+    {
+     "see": "Is stuck.",
+     "means": "The job may be new.",
+     "next": "Try a silly way yourself first."
+    }
+   ],
+   "safety": "Use a soft floor with clear space. Use no blindfold: your child closes their eyes and can open them at any time. Keep the cushion away from faces.",
+   "values": {
+    "child": "your child",
+    "adult, and child says what to do": "you, while your child says what to do",
+    "push with feet or tummy; hug it with arms": "push with feet or tummy, or hug it with arms",
+    "roll; pull along on tummy with arms; slide on bottom with feet held up; crawling counts if the feet only trail": "roll, pull along on the tummy with the arms, or slide on the bottom with feet held up. Crawling counts if the feet only trail"
+   }
+  }
+ }
+}

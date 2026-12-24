@@ -22,55 +22,75 @@ status: draft
 # Clothing Then and Now
 
 ## Core Idea
-What people wear has changed a lot over time. Long ago, most clothing was made by hand from natural materials like wool, cotton, and leather. Families often made their own clothes or had them made by a tailor. Styles looked very different — long dresses, top hats, and bonnets were common in certain time periods. Today, clothing is mostly made in factories, comes in many more styles, and is much easier and cheaper to buy. Comparing clothing then and now shows how daily life, technology, and culture have all changed.
+Until about 1900, all cloth came from plants, such as cotton, linen and hemp, or from animals, such as wool, silk and leather. Nylon and polyester are made from oil and are less than 100 years old. Before sewing machines, every stitch was made by hand, so most people owned few clothes and mended them. Clothes fit the weather, the work, the money and the customs of a time. Today clothes are mostly made in factories, still by people, using fast machines.
 
 ## How It's Best Learned
-Show images of clothing from different time periods and have children compare what people wore with what they wear today. Try a simple sewing or weaving activity to experience how clothing was made by hand. Play a "dress-up" game with items that represent different historical periods. Discuss why people in the past dressed the way they did (materials available, weather, customs, social rules).
+1. Fetch something you wear and read the label. What is it made of? Where was it made?
+2. Is it from a plant, an animal or oil? Wool and silk come from animals. Cotton and linen come from plants. Nylon, acrylic and polyester are made from oil.
+3. Turn it inside out and count the seams. Somebody guided each one through a machine.
+4. Look for a mend, a patch or a name in the collar. What does it tell you?
+5. Weave a small mat from paper strips: over, under, over, under. Use blunt scissors, sitting down. If you use yarn, it never goes around a neck. Then look at a T-shirt and a pair of jeans with a magnifying glass. Which one is woven? Keep the glass out of the sun, also when you put it away, and never look at the sun.
+6. Look at an old photo. Who is in it, and who is missing? Work clothes were worn until they fell apart.
+
+Stuck? Ask three things: what is it made of, who made it, and what was it for?
+
+The dress of a people who live today, such as a jingle dress or a sari, is not a costume.
 
 ## Common Misconceptions
-- Children may think people long ago chose to wear uncomfortable clothes (styles reflected the culture, available materials, and beliefs of the time).
-- Some children believe all clothing has always been available in stores (ready-made clothing in stores is a relatively modern development).
-- Children may assume everyone in the past dressed the same way (clothing varied greatly based on region, wealth, culture, and time period).
+- You may think people long ago all dressed alike. (Rich and poor, farm and city, one country and the next all differed, as they do today.)
+- You may think the gowns in museums are what most people wore. (Fine clothes were kept. Work clothes were worn out, and few are left.)
+- You may think machines make clothes all by themselves today. (People guide nearly every seam.)
+- You may think dresses were always only for girls. (Little boys in Europe and America wore them for hundreds of years, until about 1920.)
+- You may think a sari or a jingle dress belongs to long ago. (People wear them today, and jeans on another day.)
+- You may think all cloth was always there. (Polyester and nylon are younger than some great-grandparents.)
 
 ## Questions
 
 ```yaml
-- question: "How was most clothing made long ago?"
+- question: "What was all cloth made from in 1800?"
   type: multiple-choice
-  options: ["In large factories with machines", "By hand, at home or by a tailor, using natural materials like wool and cotton", "By robots", "It was 3D printed"]
-  answer: 1
-  explanation: "Long ago, most clothing was made by hand. Families spun thread, wove fabric, and sewed their own clothes, or they went to a tailor or seamstress who made clothing for them. Factories for making clothes did not become common until the 1800s."
+  options: ["plants and animals", "oil and plastic", "metal and glass"]
+  answer: 0
+  explanation: "Cotton and linen come from plants, wool and silk from animals. Cloth made from oil is less than 100 years old."
 
 - question: "People long ago could buy clothes at large department stores and shopping malls just like we can today."
   type: true-false
   answer: false
-  explanation: "Large stores and shopping malls are modern inventions. Long ago, most people made their own clothes at home or had them made by a local tailor. Ready-made clothing sold in stores did not become widely available until the late 1800s and 1900s."
+  explanation: "Shops full of ready-made clothes became common in the late 1800s and the 1900s. Before factories, clothes were sewn by hand: by the family at home, by tailors and seamstresses, and by servants and enslaved people who sewed for others. Many people wore clothes that others had worn before."
 
-- question: "Name one way clothing has changed over time and one way the purpose of clothing has stayed the same."
+- question: "Name one thing about clothing that has changed and one thing that has stayed the same."
   type: short-answer
-  answer: "Clothing has changed in style and how it is made — now factories produce it instead of people sewing by hand. But the purpose has stayed the same: clothing protects our bodies from weather and helps us express who we are."
-  explanation: "A good answer contrasts a specific change (materials, manufacturing, styles) with a continuity (protection from weather, modesty, self-expression). The key idea is that while fashion changes, the basic reasons people wear clothes remain."
+  answer: "Today sewing machines do in an hour what took a day by hand. Clothes still keep us warm, and they still show who we are."
+  explanation: "A good answer names one real change, such as cloth made from oil, factories or fewer patches, and one thing that stayed: warmth, work, feast days, or that people sew."
 
-- question: "Why did clothing styles look so different long ago compared to today?"
+- question: "A museum shows ten silk gowns from 1850 and no work clothes. Why?"
   type: multiple-choice
-  options: ["People in the past had bad taste", "Styles reflected the culture, available materials, and customs of the time", "People just copied each other randomly", "There was a law requiring ugly clothes"]
+  options: ["Nobody worked in 1850.", "Work clothes were worn until they fell apart.", "People only gave silk to museums, by law."]
   answer: 1
-  explanation: "Clothing styles reflect the culture and time period in which they were made. The materials available, the technology for making fabric, cultural customs, and ideas about what looked proper all influenced what people wore."
+  explanation: "Fine clothes were worn seldom and kept with care, so museums show mostly what rich people wore."
 
 - question: "Everyone in the past wore exactly the same type of clothing."
   type: true-false
   answer: false
-  explanation: "Clothing varied greatly in the past. Wealthy people wore fancier clothes made from finer materials, while working people wore simpler, sturdier clothes. Clothing also differed based on region, climate, culture, and time period."
+  explanation: "Rich people wore fine cloth, and people who worked with their hands wore strong, plain cloth. Clothes also differed from place to place, in cold or hot weather and from one time to the next."
 ```
 
 ## Explainer
 
-Look at what you are wearing right now. Your clothes were probably made in a **factory**, bought at a **store** or online, and you might have dozens of other outfits in your closet. Now imagine living 200 years ago. You might own only **two or three sets of clothes**, and they were probably made **by hand** — either by your own family or by a local tailor.
+Look at the label in your shirt. What is it made of?
 
-Long ago, making clothes was a long process. First, you needed the raw material. **Sheep** were raised for their wool. **Cotton** and **flax** plants were grown in fields. **Animal skins** were turned into leather. Then the material had to be processed — wool was spun into yarn, cotton was woven into fabric — all by hand or with simple machines like a spinning wheel. Finally, the fabric was cut and sewn into clothing. Making a single shirt could take **days or weeks** of work.
+Some cloth comes from plants. Cotton makes T-shirts, jeans and corduroy. Linen comes from flax. Hemp, straw and grass are plants too.
 
-Because making clothes took so much time and effort, people did not have many outfits. A child might have one set of clothes for everyday wear and one nicer set for special occasions. Clothes were repaired again and again rather than thrown away. If a shirt got a hole, it was **patched**. If a child outgrew a coat, it was passed down to a younger sibling.
+Some comes from animals. Sheep and alpacas give wool for sweaters and felt. Silkworms give silk. Leather, sheepskin and feathers also come from animals.
 
-The styles people wore also looked very different from today. In many time periods, women wore **long dresses** that reached the floor. Men wore **coats and hats** even in everyday situations. Children were sometimes dressed in miniature versions of adult clothing. These styles were not random — they reflected the **customs, beliefs, and materials** of the time.
+Some is made from oil, and it is less than 100 years old. Nylon makes tights and backpacks. Polyester makes soccer shirts, fleece and most fake fur. Acrylic makes winter hats. Plastic raincoats come from oil too.
 
-Everything changed when **factories** started mass-producing clothing in the 1800s and 1900s. Machines could weave fabric and sew garments much faster than human hands. Clothes became **cheaper and more available**, and people could buy them ready-made instead of having each piece custom-sewn. Today, we have more clothing choices than ever, but the basic purpose of clothing — to protect our bodies and express who we are — has never changed.
+Before sewing machines came into use in the 1850s, sewing a man's shirt by hand took about 14 hours. With a machine it took about one. So people had few clothes. They patched them and passed them on. A second name in a collar is a clue.
+
+People had reasons for what they wore. In 1873 two men got a patent for work pants with metal rivets, so that pockets did not tear. Riders in western China wore wool pants 3,000 years ago. Little boys wore dresses.
+
+Who did the work? Before 1865 most of the cotton in the United States was planted and picked by enslaved Black people, children too. They were not free, got no pay and could not leave. Museum signs often name only the person who wore the dress.
+
+Today people in factories sew, often very fast and for low pay.
+
+Saris, kimonos and the dress of Native nations belong to today too. The same person may wear jeans tomorrow.

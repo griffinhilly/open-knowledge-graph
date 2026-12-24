@@ -1,0 +1,534 @@
+{
+ "topic": "following-multi-step-directions",
+ "understand": {
+  "small": "small words change what you do: before, after, only if, except, until, twice",
+  "order": "the order in which you hear the steps is not always the order in which to do them",
+  "ask": "a direction can be the problem: if something is missing, asking is the right step",
+  "hold": "nobody can hold a long list in mind; children of one age differ a lot in this, and tiredness and noise make it harder",
+  "help": "what can help: do a small move for each step while you hear it, write or draw it, tick off what is done, get it in shorter parts",
+  "check": "read all steps first; check at the end against the list"
+ },
+ "can": {
+  "small": {
+   "claim": "recognize",
+   "does": "works out what to do from the small words"
+  },
+  "gap": {
+   "claim": "recognize",
+   "does": "notices when a direction leaves something out"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "carries out written steps and checks them"
+  },
+  "hold": {
+   "claim": "explain",
+   "does": "tries ways to hold spoken steps and says which one helps"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes directions that somebody else can follow"
+  }
+ },
+ "errors": {
+  "said-first-done-first": {
+   "looks": "does first what is said first",
+   "suggests": "may go by the order of the words",
+   "next": "find before, after, until or first, and draw an arrow"
+  },
+  "skips-a-small-word": {
+   "looks": "does it as if except, only if, not or twice were not there",
+   "suggests": "may be listening for the things to do, not for the small words",
+   "next": "say it again and clap on the small word"
+  },
+  "adds-a-step": {
+   "looks": "does something nobody asked for",
+   "suggests": "may be doing what one usually does",
+   "next": "ask: which word tells you to do that?"
+  },
+  "does-not-see-the-gap": {
+   "looks": "says it is clear, though something is missing",
+   "suggests": "may fill the gap with what they are used to at home",
+   "next": "ask: which one? where? how much? could somebody else do it differently?"
+  },
+  "sees-a-gap-that-is-not": {
+   "looks": "says something is missing in a clear direction",
+   "suggests": "may be careful, or not have taken in all of it",
+   "next": "put a finger on the words that say which, where and how much"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "small-words",
+   "can": "small",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "small",
+    "items": [
+     {
+      "id": "box",
+      "show": "Before you close the box, put the key in it.",
+      "a": "Put the key in.",
+      "no": {
+       "Close the box.": "said-first-done-first",
+       "Take the key out.": "adds-a-step"
+      }
+     },
+     {
+      "id": "stars",
+      "show": "There are five stars. Color every star except the smallest.",
+      "a": "four",
+      "no": {
+       "five": "skips-a-small-word",
+       "one": "skips-a-small-word"
+      }
+     },
+     {
+      "id": "salt",
+      "show": "Stir the soup after you have added the salt, not before.",
+      "a": "Add the salt.",
+      "no": {
+       "Stir the soup.": "said-first-done-first",
+       "Taste the soup.": "adds-a-step"
+      }
+     },
+     {
+      "id": "door",
+      "show": "Go up the stairs. After the stairs, take the second door on the left.",
+      "a": "after the stairs",
+      "no": {
+       "at the front door": "skips-a-small-word",
+       "at the last door": "adds-a-step"
+      }
+     },
+     {
+      "id": "plant",
+      "show": "Water the plant only if the soil is dry. Today the soil is damp.",
+      "a": "I do not water it.",
+      "no": {
+       "I water it as I do every day.": "skips-a-small-word",
+       "I give it new soil.": "adds-a-step"
+      }
+     },
+     {
+      "id": "read-all",
+      "show": "Read all three steps before you start. 1: Write your name. 2: Draw a circle. 3: Do only step 1.",
+      "a": "just my name",
+      "no": {
+       "my name and a circle": "said-first-done-first",
+       "nothing at all": "adds-a-step"
+      }
+     },
+     {
+      "id": "boots",
+      "show": "Put on your boots, but first find your socks. Take your coat last.",
+      "a": "Find the socks.",
+      "no": {
+       "Put on the boots.": "said-first-done-first",
+       "Take the coat.": "skips-a-small-word"
+      }
+     },
+     {
+      "id": "copy",
+      "show": "There are five lines. Skip line three and copy the rest.",
+      "a": "four",
+      "no": {
+       "five": "skips-a-small-word",
+       "three": "skips-a-small-word"
+      }
+     },
+     {
+      "id": "gate",
+      "show": "Do not open the gate until the dog is on the leash.",
+      "a": "Leash the dog.",
+      "no": {
+       "Open the gate.": "said-first-done-first",
+       "Call for help.": "adds-a-step"
+      }
+     },
+     {
+      "id": "knock",
+      "show": "Knock twice. If nobody comes, leave the box by the door. Somebody comes.",
+      "a": "No, somebody came.",
+      "no": {
+       "Yes, that is the next step.": "skips-a-small-word",
+       "No, I knock again.": "adds-a-step"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-something-missing",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "miss",
+    "groups": {
+     "c": "nothing is missing",
+     "w": "which one or where is missing",
+     "m": "how much or how long is missing"
+    },
+    "items": [
+     {
+      "t": "Fill the blue cup to the top with cold water.",
+      "g": "c",
+      "e": {
+       "w": "sees-a-gap-that-is-not",
+       "m": "sees-a-gap-that-is-not"
+      }
+     },
+     {
+      "t": "Knock three times on the front door.",
+      "g": "c",
+      "e": {
+       "w": "sees-a-gap-that-is-not",
+       "m": "sees-a-gap-that-is-not"
+      }
+     },
+     {
+      "t": "Write your first name in the top left corner of the page.",
+      "g": "c",
+      "e": {
+       "w": "sees-a-gap-that-is-not",
+       "m": "sees-a-gap-that-is-not"
+      }
+     },
+     {
+      "t": "Put one spoon on each of the four plates.",
+      "g": "c",
+      "e": {
+       "w": "sees-a-gap-that-is-not",
+       "m": "sees-a-gap-that-is-not"
+      }
+     },
+     {
+      "t": "Close every window in this room.",
+      "g": "c",
+      "e": {
+       "w": "sees-a-gap-that-is-not",
+       "m": "sees-a-gap-that-is-not"
+      }
+     },
+     {
+      "t": "Put it over there.",
+      "g": "w",
+      "e": {
+       "c": "does-not-see-the-gap"
+      }
+     },
+     {
+      "t": "Bring me the other one.",
+      "g": "w",
+      "e": {
+       "c": "does-not-see-the-gap"
+      }
+     },
+     {
+      "t": "Turn at the corner.",
+      "g": "w",
+      "e": {
+       "c": "does-not-see-the-gap"
+      }
+     },
+     {
+      "t": "Take the good scissors.",
+      "g": "w",
+      "e": {
+       "c": "does-not-see-the-gap"
+      }
+     },
+     {
+      "t": "Give this to her.",
+      "g": "w",
+      "e": {
+       "c": "does-not-see-the-gap"
+      }
+     },
+     {
+      "t": "Add salt to the soup.",
+      "g": "m",
+      "e": {
+       "c": "does-not-see-the-gap"
+      }
+     },
+     {
+      "t": "Stir the soup for a while.",
+      "g": "m",
+      "e": {
+       "c": "does-not-see-the-gap"
+      }
+     },
+     {
+      "t": "Wait a bit before you knock again.",
+      "g": "m",
+      "e": {
+       "c": "does-not-see-the-gap"
+      }
+     },
+     {
+      "t": "Pour some milk into the bowl.",
+      "g": "m",
+      "e": {
+       "c": "does-not-see-the-gap"
+      }
+     },
+     {
+      "t": "Shake the jar a few times.",
+      "g": "m",
+      "e": {
+       "c": "does-not-see-the-gap"
+      }
+     },
+     {
+      "t": "Clap three times.",
+      "g": "c",
+      "e": {
+       "w": "sees-a-gap-that-is-not",
+       "m": "sees-a-gap-that-is-not"
+      }
+     },
+     {
+      "t": "Close all the doors.",
+      "g": "c",
+      "e": {
+       "w": "sees-a-gap-that-is-not",
+       "m": "sees-a-gap-that-is-not"
+      }
+     },
+     {
+      "t": "Put the big red bowl back on the shelf where it belongs.",
+      "g": "w",
+      "e": {
+       "c": "does-not-see-the-gap"
+      }
+     },
+     {
+      "t": "Write your full name neatly in one corner of the page.",
+      "g": "w",
+      "e": {
+       "c": "does-not-see-the-gap"
+      }
+     },
+     {
+      "t": "Stir the soup slowly with the long wooden spoon.",
+      "g": "m",
+      "e": {
+       "c": "does-not-see-the-gap"
+      }
+     },
+     {
+      "t": "Fill the blue jug with cold water from the kitchen tap, but not to the top.",
+      "g": "m",
+      "e": {
+       "c": "does-not-see-the-gap"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "draw-by-the-steps",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "steps": "1 Draw a large square. 2 Draw a circle that touches all four sides from inside. 3 Before you color anything, draw a star in the middle. 4 Color the corners outside the circle, not the circle. 5 Write your name below the square.",
+      "key": "square, circle inside it, star in the middle; four colored corners; the circle is white; the name is below"
+     },
+     {
+      "steps": "1 Fold the sheet in half and open it again. 2 On the left half draw three trees. 3 On the right half draw one tree fewer. 4 Draw a bird over every tree except the tallest one on the left. 5 Put a cross on the fold.",
+      "key": "three trees left, two right; four birds; a cross on the fold; the tallest tree on the left has no bird"
+     },
+     {
+      "steps": "1 Write the numbers 1 to 6 in a row. 2 Circle the even ones. 3 Cross out every number that is not circled, but not the 5. 4 Draw a line under the row. 5 Under the line write the sum of the numbers that are crossed out.",
+      "key": "2, 4 and 6 circled; 1 and 3 crossed out; 5 untouched; under the line: 4"
+     }
+    ]
+   },
+   "materials": "paper, pencil, crayons",
+   "setup": "write the steps for child, or read them one at a time as often as asked: {steps}",
+   "ask": "say: read all the steps first | child does them and ticks each one | at the end child checks the paper against the steps, not you | then compare: {key} | ask: which step was easy to get wrong? which small word did it?",
+   "watch": [
+    {
+     "see": "ticks off and finds own slip at the end",
+     "means": "may have a way of working that fits any plan",
+     "next": "use it for a recipe or a building plan"
+    },
+    {
+     "see": "starts before reading to the end",
+     "means": "most people do",
+     "next": "ask: what would have been good to know before?"
+    },
+    {
+     "see": "misses except, not or before",
+     "means": "the small words are easy to skip",
+     "next": "child underlines them, then does it again"
+    },
+    {
+     "see": "the picture looks different, but every step is kept",
+     "means": "right; the steps leave much open",
+     "next": "ask: what could the writer add so that all pictures look the same?"
+    }
+   ],
+   "safety": "crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "which-way-helps-you",
+   "can": "hold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "put the spoon in the cup, turn the book over, and stand behind the chair",
+      "b": "take the spoon out, open the book, sit under the table, and clap once",
+      "c": "bring me the cup, close the book, touch the door, and sit down"
+     },
+     {
+      "a": "touch the wall, lay the pencil on the book, and turn the cup upside down",
+      "b": "pick up the pencil, knock on the table, turn the cup back, and hum",
+      "c": "put the pencil in the cup, open the book, walk around the chair, and say done"
+     }
+    ]
+   },
+   "materials": "cup, spoon, book, pencil, chair, table; paper",
+   "setup": "clear floor | say each list once, slowly; child starts when you have finished",
+   "ask": "first list, just listening: {a} | second list, with a small move in the air for each step while you speak: {b} | third list, with a quick drawing or a word for each step: {c} | ask: which way helped you most? where would you use it? | then child gives you a list, and you try",
+   "watch": [
+    {
+     "see": "says which way helped and why",
+     "means": "may be finding a tool of their own",
+     "next": "use it for a real job today"
+    },
+    {
+     "see": "does the first and the last step and loses the middle",
+     "means": "usual; the middle fades first",
+     "next": "give two steps, then the next two"
+    },
+    {
+     "see": "has the steps right, the order wrong",
+     "means": "may have held the things and not the order",
+     "next": "number them on the fingers"
+    },
+    {
+     "see": "loses it as soon as something else happens",
+     "means": "noise and thoughts push the list out; it is not a lack of will",
+     "next": "fewer steps, and written ones"
+    },
+    {
+     "see": "asks you to say it again",
+     "means": "a good move",
+     "next": "say it again; praise the asking"
+    }
+   ],
+   "safety": "clear floor; no running; plastic cup, not glass"
+  },
+  {
+   "id": "directions-for-somebody-who-is-not-here",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "job": [
+      "how to fold a paper hat or boat",
+      "how to get from your door to the nearest mailbox or bus stop",
+      "how to feed a pet, real or made up",
+      "how to set your table for breakfast",
+      "how to play a game you know"
+     ]
+    }
+   },
+   "materials": "paper, pencil, and what the job needs",
+   "setup": "the job: {job} | the reader is somebody who does not know your home",
+   "ask": "child writes numbered steps, one thing in each | then somebody does exactly what is written, and no more; if it is a way outside, follow it with a finger on a drawing | child does not help, only makes a mark where it goes wrong | then child mends the steps, and you try again | ask: what did you know that the reader did not?",
+   "watch": [
+    {
+     "see": "mends the step and not the reader",
+     "means": "may see it from the reader’s side",
+     "next": "send it to somebody and hear how it went"
+    },
+    {
+     "see": "says: you know what I mean",
+     "means": "has it clear in own mind",
+     "next": "say: I do; would a visitor?"
+    },
+    {
+     "see": "writes everything in one long sentence",
+     "means": "all the steps are in there",
+     "next": "cut it into strips, one step on each"
+    },
+    {
+     "see": "leaves out how much or which way",
+     "means": "the commonest gap",
+     "next": "ask: how many? which side?"
+    }
+   ],
+   "safety": "child does not write steps for a stove, knives, medicine or electricity | no full name or address on a paper that leaves the home"
+  }
+ ],
+ "left_out": {
+  "doing as one is told, as a virtue": "following a direction is understanding it; a child may ask, and may say no to something unsafe",
+  "short odd requests for small children": "listening-comprehension-skills and spoken-language-basics cover them"
+ },
+ "sources": [
+  "https://calm.mrc-cbu.cam.ac.uk/wp-content/uploads/calm/sites/5/2024/03/WM-classroom-guide.pdf",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5085979 (summary only)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5529483 (summary only)"
+ ],
+ "lines": {
+  "miss": "you are somewhere you do not know, and somebody tells you this. is something missing?",
+  "miss.c": "it says which thing, where, and how much, as far as you need it",
+  "miss.w": "you cannot tell which one or where; ask before you start",
+  "miss.m": "you know what to do, but not how much or how long; ask, or look it up",
+  "small.box": "what do you do first?",
+  "small.box.why": "before turns it around: the key comes first",
+  "small.stars": "how many stars do you color?",
+  "small.stars.why": "except leaves one out: five take away one",
+  "small.salt": "what do you do first?",
+  "small.salt.why": "the stirring comes after the salt",
+  "small.door": "where do you start to count the doors?",
+  "small.door.why": "after the stairs tells where the counting starts",
+  "small.plant": "what do you do today?",
+  "small.plant.why": "only if: the soil is not dry, so there is nothing to do",
+  "small.read-all": "what is on your paper at the end?",
+  "small.read-all.why": "step 3 changes the rest; that is why it pays to read all of it first",
+  "small.boots": "what do you do first?",
+  "small.boots.why": "but first puts the socks ahead of the boots",
+  "small.copy": "how many lines do you copy?",
+  "small.copy.why": "one line is left out, so four are left",
+  "small.gate": "what do you do first?",
+  "small.gate.why": "not until: the leash comes before the gate",
+  "small.knock": "do you leave the box by the door?",
+  "small.knock.why": "if nobody comes is the condition, and it is not met"
+ }
+}

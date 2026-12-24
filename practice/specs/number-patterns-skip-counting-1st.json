@@ -1,0 +1,423 @@
+{
+ "topic": "number-patterns-skip-counting-1st",
+ "understand": {
+  "rule": "each number is the one before plus the same amount",
+  "total": "the number said is the total so far, not how many groups",
+  "start": "the rule works from any starting number",
+  "meet": "some numbers are in more than one count: 10 and 20 are in the 2s, 5s and 10s"
+ },
+ "can": {
+  "next": {
+   "claim": "recognize",
+   "does": "picks the next number in a count by 2s or 5s"
+  },
+  "groups": {
+   "claim": "produce",
+   "does": "counts equal groups by jumps, tells total and number of groups apart"
+  },
+  "rule": {
+   "claim": "explain",
+   "does": "finds what is added each time, uses it to go on"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds a jump of the wrong size, puts it right"
+  },
+  "meet": {
+   "claim": "transfer",
+   "does": "predicts numbers that two counts share"
+  }
+ },
+ "errors": {
+  "skipped-one": {
+   "looks": "picks the number two jumps on",
+   "suggests": "may have jumped twice",
+   "next": "add one more group of real things and say the new total"
+  },
+  "said-the-last-word": {
+   "looks": "picks the number just heard",
+   "suggests": "may be repeating, not going on",
+   "next": "take turns: adult says one number, child says the next"
+  },
+  "went-back": {
+   "looks": "picks an earlier number in the count",
+   "suggests": "may be unsure which way the count goes",
+   "next": "lay out one more group for each number said"
+  },
+  "started-again": {
+   "looks": "goes back to the first number",
+   "suggests": "may only know the count from the start",
+   "next": "say the count together up to the stopping place"
+  },
+  "far-off": {
+   "looks": "picks a number several jumps on",
+   "suggests": "may be guessing",
+   "next": "shorter count, with real groups"
+  },
+  "back-to-ones": {
+   "looks": "picks the number one more than the last",
+   "suggests": "may have gone back to counting by ones",
+   "next": "add a whole group at once, ask for the new total"
+  },
+  "skips-the-gap": {
+   "looks": "picks the number that comes after the row, or before it",
+   "suggests": "may be going on from the end instead of filling the space",
+   "next": "say the row aloud together and clap at the empty space"
+  }
+ },
+ "tasks": [
+  {
+   "id": "groups-and-total",
+   "can": "groups",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "set": "4 pairs of socks",
+      "one": "pair",
+      "many": "pairs",
+      "unit": "socks",
+      "g": 4,
+      "total": 8,
+      "count": "2, 4, 6, 8"
+     },
+     {
+      "set": "6 pairs of socks",
+      "one": "pair",
+      "many": "pairs",
+      "unit": "socks",
+      "g": 6,
+      "total": 12,
+      "count": "2, 4, 6, 8, 10, 12"
+     },
+     {
+      "set": "3 hands with 5 fingers, each drawn on its own paper",
+      "one": "hand",
+      "many": "hands",
+      "unit": "fingers",
+      "g": 3,
+      "total": 15,
+      "count": "5, 10, 15"
+     },
+     {
+      "set": "5 hands with 5 fingers, each drawn on its own paper",
+      "one": "hand",
+      "many": "hands",
+      "unit": "fingers",
+      "g": 5,
+      "total": 25,
+      "count": "5, 10, 15, 20, 25"
+     },
+     {
+      "set": "4 cups with 3 spoons in each",
+      "one": "cup",
+      "many": "cups",
+      "unit": "spoons",
+      "g": 4,
+      "total": 12,
+      "count": "3, 6, 9, 12"
+     }
+    ]
+   },
+   "materials": "{set}",
+   "setup": "in a row, a gap after each {one}",
+   "ask": "ask child to count the {unit} by jumps, touching each {one} once | ask: how many {unit}? | ask: how many {many}? | answer: {count}; {total} {unit}, {g} {many}",
+   "watch": [
+    {
+     "see": "says {total} {unit} and {g} {many}",
+     "means": "may know the count gives the total, not the number of groups",
+     "next": "add one more {one}, ask for the new total without starting again"
+    },
+    {
+     "see": "gives the same number for both questions",
+     "means": "may not have the total and the groups apart yet",
+     "next": "cover all but one {one}; ask how many {unit} it has"
+    },
+    {
+     "see": "counts every one singly",
+     "means": "slower but sound",
+     "next": "count that way first, then by jumps, and compare"
+    },
+    {
+     "see": "says the jumps while touching single {unit}",
+     "means": "the chant may not be tied to groups yet",
+     "next": "slide one whole {one} over for each number"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "find-the-rule",
+   "can": "rule",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "said": "5, 10, 15",
+      "next": "20",
+      "add": "5",
+      "fresh": "4, 9, 14"
+     },
+     {
+      "said": "3, 8, 13",
+      "next": "18",
+      "add": "5",
+      "fresh": "4, 9, 14"
+     },
+     {
+      "said": "6, 8, 10",
+      "next": "12",
+      "add": "2",
+      "fresh": "7, 9, 11"
+     },
+     {
+      "said": "1, 3, 5",
+      "next": "7",
+      "add": "2",
+      "fresh": "8, 10, 12"
+     },
+     {
+      "said": "3, 6, 9",
+      "next": "12",
+      "add": "3",
+      "fresh": "4, 7, 10"
+     },
+     {
+      "said": "20, 30, 40",
+      "next": "50",
+      "add": "10",
+      "fresh": "4, 14, 24"
+     },
+     {
+      "said": "10, 15, 20",
+      "next": "25",
+      "add": "5",
+      "fresh": "4, 9, 14"
+     }
+    ]
+   },
+   "materials": "none | fingers or blocks to check",
+   "setup": "anywhere: on a walk, in a line, at bedtime",
+   "ask": "adult says slowly: {said} | ask: what comes next? how did you work it out? | answer: {next}, because {add} is added each time",
+   "watch": [
+    {
+     "see": "says {next} and tells the rule",
+     "means": "may see a rule, not only a chant",
+     "next": "child makes a pattern for adult to work out"
+    },
+    {
+     "see": "says {next}, cannot say how",
+     "means": "may know the count by heart, or feel the rule before telling it",
+     "next": "say the same jump from a new start: {fresh}; ask what comes next"
+    },
+    {
+     "see": "says the number one more than the last",
+     "means": "may have gone back to counting by ones",
+     "next": "count on fingers from one number to the next, notice the jump"
+    },
+    {
+     "see": "starts a count from its beginning",
+     "means": "may know this jump from one start only",
+     "next": "lay out the last number in blocks, add {add} more"
+    },
+    {
+     "see": "shrugs",
+     "means": "three numbers by ear may be a lot",
+     "next": "write them down, or say them again more slowly"
+    }
+   ],
+   "safety": "on a walk, stay clear of traffic"
+  },
+  {
+   "id": "mend-the-count",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "said": "5, 10, 15, 20, 30",
+      "fix": "25 was left out"
+     },
+     {
+      "said": "2, 4, 6, 7",
+      "fix": "after 6 comes 8, not 7"
+     },
+     {
+      "said": "5, 10, 15, 16",
+      "fix": "after 15 comes 20, not 16"
+     },
+     {
+      "said": "2, 4, 6, 10",
+      "fix": "8 was left out"
+     },
+     {
+      "said": "10, 20, 30, 50",
+      "fix": "40 was left out"
+     },
+     {
+      "said": "5, 10, 20, 25",
+      "fix": "15 was left out"
+     }
+    ]
+   },
+   "materials": "a soft toy or sock puppet",
+   "setup": "toy counts by jumps and slips once",
+   "ask": "toy says, with a clap for each number: {said} | ask: where did the jump go wrong? help toy | answer: {fix}",
+   "watch": [
+    {
+     "see": "finds the place and puts it right",
+     "means": "may be checking each jump",
+     "next": "ask how child knew; then a longer count"
+    },
+    {
+     "see": "knows something is wrong, not where",
+     "means": "may hear the chant break, not yet the size of the jump",
+     "next": "say it again slowly, child puts up a hand at the slip"
+    },
+    {
+     "see": "says it was fine",
+     "means": "may not be checking each jump",
+     "next": "count out the jumps with real groups"
+    },
+    {
+     "see": "says the whole count again correctly",
+     "means": "may know it by heart | a fair way to fix it",
+     "next": "ask which number toy got wrong"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "where-they-meet",
+   "can": "meet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 2,
+      "b": 5,
+      "both": "10 and 20"
+     },
+     {
+      "a": 5,
+      "b": 10,
+      "both": "10 and 20"
+     },
+     {
+      "a": 2,
+      "b": 10,
+      "both": "10 and 20"
+     },
+     {
+      "a": 2,
+      "b": 3,
+      "both": "6, 12 and 18"
+     }
+    ],
+    "swap": [
+     "a",
+     "b"
+    ]
+   },
+   "materials": "paper | two colors of pencil or crayon",
+   "setup": "write 1 to 20 in two rows of ten",
+   "ask": "child rings each number in the count by {a}, starting at {a} | then say: next we put a dot by each number in the count by {b}, starting at {b} | before any dots, ask: which numbers will get a ring and a dot? | then child puts the dots | ask: what do you notice? | answer: {both} get both",
+   "watch": [
+    {
+     "see": "predicts some of {both}, then checks",
+     "means": "may be thinking about both rules at once",
+     "next": "ask which number after 20 would be next"
+    },
+    {
+     "see": "marks both counts well, no prediction",
+     "means": "the counts may be clear | looking ahead is harder",
+     "next": "cover the numbers past the first meeting place, look only at that one"
+    },
+    {
+     "see": "jumps are uneven",
+     "means": "may lose the size of the jump",
+     "next": "whisper the numbers between, say the landing number aloud"
+    },
+    {
+     "see": "wants to color them all",
+     "means": "the coloring may be the fun part",
+     "next": "let child finish, then start a new sheet"
+    }
+   ],
+   "safety": "pencils and crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "next-by-2s",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "nextNumber",
+   "params": {
+    "min": 4,
+    "max": 18,
+    "step": 2,
+    "run": 3
+   },
+   "items": 6
+  },
+  {
+   "id": "next-by-5s",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "nextNumber",
+   "params": {
+    "min": 10,
+    "max": 45,
+    "step": 5,
+    "run": 3
+   },
+   "items": 6
+  },
+  {
+   "id": "fill-the-gap-by-2s",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "gapNumber",
+   "params": {
+    "step": 2,
+    "min": 2,
+    "max": 30
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "counting by 10s in depth, past 100": "skip-counting-by-10s-fluency",
+  "times tables and the multiplication sign": "later topic",
+  "a full hundred chart": "1 to 20 shows the meeting places with less to draw",
+  "saying the chant as proof": "a chant can be learned without the rule"
+ }
+}

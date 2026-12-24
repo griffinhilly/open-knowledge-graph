@@ -1,0 +1,162 @@
+{
+ "title": "Cooking pasta, rice and oats",
+ "intro": "Your cook is learning how dry grains take up hot water and soften, and to tell by biting when they are done.",
+ "errors": {
+  "mixes-up-the-water": {
+   "means": "Your cook may mix up rice, which drinks up the water, and pasta, which is drained.",
+   "next": "Ask, \"Does this water get poured off, or eaten?\""
+  },
+  "does-not-see-the-cause": {
+   "means": "Your cook may not know yet what steam and stirring do, or may be guessing.",
+   "next": "Cook a small pot and watch for that one thing."
+  },
+  "clock-only": {
+   "means": "Your cook may trust the clock more than the bite.",
+   "next": "Bite a piece at the first time given on the package, then each minute."
+  },
+  "thinks-rice-is-safe": {
+   "means": "Your cook may think only meat goes bad, or that frying makes it safe.",
+   "next": "Say, \"Rice goes into the cold within an hour if we can, never later than two. Out all night means trash.\""
+  }
+ },
+ "tasks": {
+  "what-about-the-pot": {
+   "title": "What about the pot?",
+   "about": "This checks whether your cook can say what to change, or what will happen, when a pot of rice or pasta goes wrong."
+  },
+  "bite-by-bite": {
+   "title": "Bite by bite",
+   "materials": "Dry pasta: {shape}. Half a pound (225 g) is enough for two or three people. A large pot with 2 quarts (2 liters) of water, and 1 to 2 teaspoons of salt. A timer, a long spoon, and a colander in the sink.",
+   "setup": "A grown-up handles the pot, the boiling water and the draining. The cook measures, sets the timer and is the taster. Put the pasta in when the water boils, and stir in the first 2 minutes.",
+   "say": "Say, \"Start tasting 2 minutes before the time on the package.\" The grown-up lifts out one piece and cools it under the cold tap. Say, \"Bite it and look at the cut. Do you see {look}?\" Taste one more each minute. Ask, \"When would you stop? Why?\" Write that minute on the package.",
+   "watch": [
+    {
+     "see": "Stops while it is soft with a little bite.",
+     "means": "Your cook may have found their own point.",
+     "next": "Ask, \"It goes on cooking in hot sauce. Would you stop earlier for that?\""
+    },
+    {
+     "see": "Likes it quite soft.",
+     "means": "That is a matter of taste.",
+     "next": "Say, \"Then that is your minute. Nobody is wrong here.\""
+    },
+    {
+     "see": "Wants to throw it at the wall.",
+     "means": "That is an old kitchen joke.",
+     "next": "Say, \"Sticky only means wet starch. The bite tells you.\""
+    },
+    {
+     "see": "Does not see any white.",
+     "means": "The piece may be cooked through already.",
+     "next": "Next time, compare with a piece taken 2 minutes earlier."
+    }
+   ],
+   "safety": "Boiling water, steam and draining are for a grown-up only. Pour slowly away from you, with no child between stove and sink. Cool the piece before anyone bites. Check allergies: wheat, egg. For a burn, get away from the heat, then cool under running water for 20 minutes, with no ice, butter, oil or cream. Take rings and wet clothes off, but leave what sticks. Cover loosely with something clean and open no blisters. Ask a doctor or nurse about any burn on a child. If it is large, deep or on the face, call 911 or your emergency number. A child tells a grown-up at once."
+  },
+  "lid-on-hands-off": {
+   "title": "Lid on, hands off",
+   "materials": "Long-grain white rice: {rice}. Water: {water}, or what the package says. A pot with a tight lid, a timer and a fork.",
+   "setup": "Cook for {who}. The cook measures and rinses the rice. A grown-up handles the stove and the hot pot.",
+   "say": "Say, \"Rice and water go into the pot. Bring it to a boil, stir once, lid on, lowest heat, 15 to 18 minutes.\" Say, \"The rule today: nobody lifts the lid. Listen instead: bubbling, then quiet.\" Turn the burner off, wait 5 more minutes, then open the lid away from your face. Ask, \"Is there water left? Are the grains soft in the middle? What would you change next time: water, time or heat?\"",
+   "watch": [
+    {
+     "see": "Uses the sound to guess how far it is.",
+     "means": "Your cook may notice more than the clock.",
+     "next": "Ask, \"What was different when the water was gone?\""
+    },
+    {
+     "see": "The rice is wet.",
+     "means": "There was too much water for this pot, or too little time.",
+     "next": "Put the lid on for 3 more minutes. Next time use a little less water."
+    },
+    {
+     "see": "The rice is hard and the pot dry.",
+     "means": "The heat was too high or the lid was loose.",
+     "next": "Add a splash of hot water, lid on, 5 minutes."
+    },
+    {
+     "see": "Lifts the lid to look.",
+     "means": "That is hard to resist.",
+     "next": "Ask, \"What came out? Where was that heat needed?\""
+    }
+   ],
+   "safety": "The stove, hot pot and steam are for a grown-up only. Put leftover rice flat in a dish and into the refrigerator within 1 hour if you can, never more than 2 (1 when it is hotter than 90°F, 32°C). Eat it within a day and heat it once, until it steams. Throw away rice that was left out all night. For a burn, get away from the heat, then cool under running water for 20 minutes, with no ice, butter, oil or cream. Take rings and wet clothes off, but leave what sticks. Cover loosely with something clean and open no blisters. Ask a doctor or nurse about any burn on a child. If it is large, deep or on the face, call 911 or your emergency number. A child tells a grown-up at once."
+  },
+  "two-bowls-of-oats": {
+   "title": "Two bowls of oats",
+   "materials": "For each bowl, half a cup of rolled oats (45 g) and 1 cup of water (240 ml), unless the bowl says something else. A small pot, washed between the two, two bowls, and labels 1 and 2.",
+   "setup": "Bowl 1: {one}. Bowl 2: {two}. Keep everything else the same: rolled oats, about 5 minutes on medium-low heat. A grown-up works at the stove. The cook measures and gives the times.",
+   "say": "Ask first, \"What will be different?\" Afterwards look, tip the bowl, and taste when it is cool enough. Ask, \"Which do you like, and what made it so?\" Likely: {see}.",
+   "watch": [
+    {
+     "see": "Links the difference with water, heat or stirring.",
+     "means": "Your cook may see what the starch does.",
+     "next": "Ask, \"How would you make it for someone who likes it thick?\""
+    },
+    {
+     "see": "Tastes no difference.",
+     "means": "That can be true, since small changes are hard to taste.",
+     "next": "Let both stand 5 minutes and look again."
+    },
+    {
+     "see": "Changed something else as well.",
+     "means": "That is easy to do.",
+     "next": "Ask, \"Which change did it? How could we tell?\""
+    }
+   ],
+   "safety": "Hot porridge sticks to skin, so cool it, stir, and test on the lip. A grown-up stays at the stove. Check allergies: milk, nuts, and oats may contain wheat. No honey for a baby under 1 year. For a burn, get away from the heat, then cool under running water for 20 minutes, with no ice, butter, oil or cream. Take rings and wet clothes off, but leave what sticks. Cover loosely with something clean and open no blisters. Ask a doctor or nurse about any burn on a child. If it is large, deep or on the face, call 911 or your emergency number. A child tells a grown-up at once."
+  },
+  "a-grain-you-never-met": {
+   "title": "A grain you never met",
+   "materials": "A package of {grain}, or its cooking directions on a screen. Paper and pencil.",
+   "setup": "Nobody has cooked {grain} in this kitchen before.",
+   "say": "Say, \"Read the back. Is the water drunk up, or poured off? How much water for 1 cup, and how long? Draw your plan as three small pictures.\" A common way: {way}. The package wins if it says something else. Then cook it, with a grown-up at the stove.",
+   "watch": [
+    {
+     "see": "Finds water, time and way without help.",
+     "means": "Your cook may be able to cook any grain now.",
+     "next": "Ask, \"What will you taste for at the end?\""
+    },
+    {
+     "see": "Reads the serving size as the amount of water.",
+     "means": "Packages are crowded.",
+     "next": "Cover all but the cooking part with your hand."
+    },
+    {
+     "see": "Plans to cook it like rice, whatever it says.",
+     "means": "That rule worked once.",
+     "next": "Ask, \"What does the package say about the lid?\""
+    },
+    {
+     "see": "The plan did not work.",
+     "means": "It happens to cooks too.",
+     "next": "Write on the package: more, less or longer."
+    }
+   ],
+   "safety": "A grown-up stays at the stove and handles hot water. Check allergies: couscous and barley hold wheat or its relatives, so they are not for people with celiac disease. Put leftovers into the refrigerator within 2 hours (1 when it is hotter than 90°F, 32°C), and rice within 1 if you can. For a burn, cool it under running water for 20 minutes, with no ice and no butter, and tell a grown-up at once. Ask a doctor or nurse about any burn on a child.",
+   "values": {
+    "a grown-up pours boiling water over it, lid on, about 5 minutes; no draining": "a grown-up pours boiling water over it, lid on, about 5 minutes, with no draining",
+    "rinse it; measured water that is all drunk up; about 15 minutes": "rinse it, use measured water that is all drunk up, about 15 minutes",
+    "much water, about 30 minutes, then drain; or in a soup": "boil it in much water for about 30 minutes, then drain, or cook it in a soup"
+   }
+  }
+ },
+ "lines": {
+  "pot.mush": "What would you change? Tap one. Then tap the check mark.",
+  "pot.mush.why": "Rice drinks up nearly all of the water in the pot, so too much makes it soft.",
+  "pot.hard": "What now? Tap one. Then tap the check mark.",
+  "pot.hard.why": "The grain still needs water and time.",
+  "pot.lid": "What is lost each time? Tap one. Then tap the check mark.",
+  "pot.lid.why": "The steam under the lid cooks the top of the rice.",
+  "pot.pasta": "What happens to the pasta? Tap one. Then tap the check mark.",
+  "pot.pasta.why": "Pasta takes what it needs, and the rest is poured off.",
+  "pot.stick": "What helps next time? Tap one. Then tap the check mark.",
+  "pot.stick.why": "The outside is sticky at the start, and stirring keeps the pieces apart.",
+  "pot.test": "How do you know the pasta is done? Tap one. Then tap the check mark.",
+  "pot.test.why": "The bite tells you. The time on the package tells you when to start tasting.",
+  "pot.night": "What now? Tap one. Then tap the check mark.",
+  "pot.night.why": "Germs in rice can leave a poison that frying does not remove, and it has no smell.",
+  "pot.new": "Where do you begin? Tap one. Then tap the check mark.",
+  "pot.new.why": "Grains differ in water and time, and the package gives both."
+ }
+}

@@ -26,23 +26,35 @@ status: validated
 Your skeleton is made up of over 200 bones that give your body its shape, protect your insides, and work with muscles to help you move. Bones are alive — they grow and repair themselves, and they need calcium and exercise to stay strong.
 
 ## How It's Best Learned
-Feel bones through skin — knuckles, ribs, spine, kneecap. Look at a picture or model of a skeleton and name major bones. Discuss how a helmet protects the skull, and how the skull protects the brain. Compare a skeleton to a building frame.
+Start on your child's own body. Ask them to press gently on their knuckles, shin, kneecap, collarbone and ribs, only on themselves and not on a sore place. Find where it is hard and where it bends.
+
+Next, draw around one hand and mark the bones inside. Compare with a picture of a hand skeleton from a book or health site: three bones in a finger, two in the thumb.
+
+Then test support. A flat sheet of paper stands badly on its edge. Roll the same sheet into a tube, tape it, and it can hold a light paperback. Use a light book only, on a low table or the floor, with toes out of the way. Long leg bones are tube-shaped too, with soft marrow in the middle.
+
+For guarding, tap the skull lightly with a fingertip and ask what soft thing lies under it.
+
+Last comes the hardest idea, that bones are alive. Ask what happens to a broken bone, and how a baby's short leg bones get long. If your child is stuck, say that a museum skeleton is dry because the animal died, while blood flows through the bones in their body.
 
 ## Common Misconceptions
-Children often think bones are dry, dead sticks like the ones they see in Halloween decorations. In reality, bones are alive, filled with blood vessels, and constantly rebuilding themselves. Some children think bones cannot heal if they break, when bones are actually very good at repairing themselves.
+- Your child says bones are dry, dead sticks, since plastic and museum bones look so. Say that living bones have blood and living cells, and that they feel pain and grow.
+- Your child says a broken bone stays broken. Explain that new bone grows across the break, and a doctor makes sure the parts lie right.
+- Your child says a snake or a frog has no bones because it bends. Show a picture of a snake's skeleton, with its very many short bones.
+- Your child says every animal has bones. A crab and a beetle have a hard outside and no bones, and a worm has neither.
+- Your child says grown-ups have more bones. A newborn has more pieces, and many join during growth.
 
 ## Questions
 
 ```yaml
-- question: "How many bones does a child's body have?"
+- question: "About how many pieces of bone does a newborn baby have?"
   type: multiple-choice
   options:
-    - "About 20"
-    - "About 100"
-    - "About 270 — even more than an adult"
-    - "About 1,000"
+    - "100 to 120"
+    - "200 to 210"
+    - "275 to 300"
+    - "900 to 1,000"
   answer: 2
-  explanation: "Children are born with about 270 bones, which is actually more than adults have (about 206). As you grow, some of the smaller bones fuse together to form bigger, stronger bones. That is why children end up with fewer bones than they started with — some of them join together."
+  explanation: "A newborn has about 275 to 300 pieces of bone. Many of them join while the child grows, and most grown-ups have 206. There is no fixed age when this is finished, and counts differ a little, because some baby pieces are still partly cartilage."
 
 - question: "Bones are dead, dry, and cannot heal if they break."
   type: true-false
@@ -57,8 +69,8 @@ Children often think bones are dry, dead sticks like the ones they see in Hallow
 
 ## Explainer
 
-If you press on your arm, you can feel something hard underneath the skin and muscle. That is a bone. Your whole body is supported by a framework of bones called your skeleton. You have over 200 bones (children actually start with about 270, and some fuse together as you grow). Together, they give your body its shape and hold you upright. Without your skeleton, you would be a floppy pile on the floor — like a puppet without strings.
+If you press on your arm, you can feel something hard underneath the skin and muscle. That is a bone. Your whole body is supported by a framework of bones called your skeleton. You have over 200 bones (a newborn has about 275 to 300 pieces, many of them join as the child grows, and most grown-ups have 206). Together, they give your body its shape and hold you upright. Without your skeleton, you would be a floppy pile on the floor — like a puppet without strings.
 
-Bones do more than just hold you up. They also protect the most important parts of your body. Your skull — the hard, round bone of your head — surrounds and protects your brain. Your rib cage — the curved bones in your chest — wraps around your heart and lungs like a cage, keeping them safe from bumps and hits. Your spine — the chain of small bones running down your back — protects the bundle of nerves that connects your brain to the rest of your body.
+Bones do more than just hold you up. They also protect the most important parts of your body. Your skull — the hard, round bone of your head — surrounds and protects your brain. Your rib cage — the curved bones in your chest — wraps around your heart and lungs like a cage, keeping them safe from bumps and hits. Your spine — the chain of small bones running down your back — protects the bundle of nerves that connects your brain to the rest of your body. Other bones have their own places. The breastbone runs down the middle of your chest, and a collarbone goes from it to each shoulder. A shoulder blade is a flat bone high on each side of your back. Your jawbone moves down when you open your mouth. The thigh bone is the longest bone you have, and below it come the kneecap and the shin bone.
 
-Here is something that might surprise you: bones are alive. They are not dry, dead sticks like the ones you see on Halloween. Real bones have blood flowing through them, living cells inside them, and the ability to grow and heal. If you break a bone, your body will grow new bone material to repair the break — usually in about six to eight weeks. To keep your bones strong and healthy, your body needs calcium (found in milk, cheese, yogurt, and leafy greens) and exercise (running, jumping, and playing put healthy stress on bones that makes them build up stronger). Your bones are taking care of you, so take care of them right back.
+Here is something that might surprise you: bones are alive. They are not dry, dead sticks like the ones you see on Halloween. Real bones have blood flowing through them, living cells inside them, and the ability to grow and heal. If you break a bone, your body will grow new bone across the break. This takes some weeks to a few months, depending on the bone and on your age, and it is often faster in children. A doctor must look at it, so that the parts lie in the right place. To keep your bones strong and healthy, your body needs calcium (found in milk, cheese, yogurt, and leafy greens) and exercise (running, jumping, and playing put healthy stress on bones that makes them build up stronger). Your bones are taking care of you, so take care of them right back.

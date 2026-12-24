@@ -1,0 +1,176 @@
+{
+ "title": "Quiet time and rest",
+ "intro": "Quiet time is a while with little noise and little to do, such as looking at books, drawing, lying down or doing nothing. Nobody has to sleep, and it is a break anyone at home can have.",
+ "errors": {},
+ "tasks": {
+  "make-a-quiet-spot": {
+   "title": "Make a quiet spot",
+   "materials": "Things you have, such as {add}.",
+   "setup": "Choose {spot}, low down, with floor space.",
+   "say": "\"Let's make a place for being quiet.\" \"What does it need?\" Your child chooses and arranges. One thing to add is {add}. Your child gives the place a name. Try it out together for as long as one song. Anyone at home may use it.",
+   "watch": [
+    {
+     "see": "Arranges it and lies down.",
+     "means": "Your child has made a place of their own.",
+     "next": "Ask, \"When shall we use it?\""
+    },
+    {
+     "see": "Carries in all the toys.",
+     "means": "Your child loves full places.",
+     "next": "That is fine. At quiet time take out one or two together."
+    },
+    {
+     "see": "Builds it, and does not want to stay in it.",
+     "means": "Building was the fun.",
+     "next": "Leave it standing, and use it yourself."
+    },
+    {
+     "see": "Wants it somewhere else.",
+     "means": "Your child knows what feels right.",
+     "next": "Move it, if the new spot is safe."
+    }
+   ],
+   "safety": "Keep the spot away from windows, blind cords, heaters, and shelves or furniture that could tip. Put nothing over a face, and use no plastic bags. This is not a sleeping place for a baby."
+  },
+  "until-the-song-is-over": {
+   "title": "Until the song ends",
+   "materials": "What your child chose. For the end, a phone for songs, a timer or some laundry.",
+   "setup": "Use the same time of day if you can, such as after lunch. Be quiet too, close by. Put screens away.",
+   "say": "\"Now it is quiet time.\" \"You don't have to sleep.\" Your child chooses one thing; one idea is to {thing}. Say, \"It ends {end}. I will tell you.\" Keep to that end. Then ask nothing, or ask, \"Longer, or is that enough?\"",
+   "watch": [
+    {
+     "see": "Stays with it for a while.",
+     "means": "Your child found something quiet to do.",
+     "next": "Do the same tomorrow. Make it a little longer only if your child likes it."
+    },
+    {
+     "see": "Comes to you after a minute, or asks, \"Is it over?\"",
+     "means": "The end is hard to picture.",
+     "next": "Show what is left. Next time make it shorter."
+    },
+    {
+     "see": "Talks or sings to themselves.",
+     "means": "That is fine. Quiet need not be silent.",
+     "next": "Let it be."
+    },
+    {
+     "see": "Runs about.",
+     "means": "The body needs to move first.",
+     "next": "Stop for today. Next time go outside or jump first."
+    },
+    {
+     "see": "Falls asleep.",
+     "means": "Your child was tired.",
+     "next": "Let your child sleep if the hour suits."
+    },
+    {
+     "see": "Is worn out most days, or snores loudly on most nights.",
+     "means": "This can have a cause a doctor can treat.",
+     "next": "Talk to your child's doctor."
+    }
+   ],
+   "safety": "Stay within hearing. Use a timer with no button battery if you can, and keep the battery cover shut tight. If a button battery is swallowed, or is in an ear or nose, go to the emergency room at once. Do not wait for signs. The National Battery Ingestion Hotline is 1-800-498-8666. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Keep your promise about the end.",
+   "values": {
+    "when two quiet songs are over": "when two quiet songs are over",
+    "when I have folded this pile of laundry": "when I have folded this laundry"
+   }
+  },
+  "did-i-do-something-bad": {
+   "title": "Was Pip naughty",
+   "materials": "A toy to be Pip, and a cushion.",
+   "setup": "Say, \"It is quiet time.\" Pip sits on the cushion with a long face. Pip thinks, \"{thought}.\"",
+   "say": "\"What would you tell Pip?\" Your child tells Pip. One answer is this: {answer}. Then ask, \"What could Pip do on the cushion?\"",
+   "watch": [
+    {
+     "see": "Answers Pip's thought in any way, or gives an idea of what to do.",
+     "means": "Your child sees quiet time as something Pip can do.",
+     "next": "Have Pip try it."
+    },
+    {
+     "see": "Says Pip is right.",
+     "means": "Your child may feel that way about it.",
+     "next": "{agree}."
+    },
+    {
+     "see": "Sends Pip off to play.",
+     "means": "Your child may not want quiet time today.",
+     "next": "Say, \"Pip can, when it is over.\" \"How long shall Pip's be?\""
+    },
+    {
+     "see": "Puts Pip to sleep.",
+     "means": "Rest and sleep go together for many.",
+     "next": "Say, \"Pip may sleep. What if Pip isn't sleepy?\""
+    }
+   ],
+   "values": {
+    "ask yourself if quiet time has followed a scolding; keep the two apart": "Ask yourself if quiet time has followed a scolding, and keep the two apart",
+    "say: you do not have to sleep either; and never ask for sleep at quiet time": "Say, \"You don't have to sleep either.\" Never ask for sleep at quiet time",
+    "say: it can feel like that; show when it ends and what comes after": "Say, \"It can feel like that.\" Show when it ends and what comes after",
+    "let child see you rest too": "Let your child see you rest too",
+    "say: we can try doing nothing together, for one song": "Say, \"Let's try doing nothing together, for one song\""
+   }
+  },
+  "a-gap-in-the-day": {
+   "title": "A rest for Pip",
+   "materials": "A toy to be Pip, three blocks or cups in a row, and a small cloth.",
+   "setup": "The row is Pip's day. Touch each one: first {one}, then {two}, then {three}.",
+   "say": "\"Pip can have one quiet rest.\" \"This cloth is the rest.\" Ask, \"Where shall we put it? Why there?\" Your child puts it between two blocks, or at an end. Walk Pip through the day. Then ask, \"What will Pip do in the rest?\" Any place with a reason is right.",
+   "watch": [
+    {
+     "see": "Puts it somewhere and gives a reason.",
+     "means": "Your child is thinking about when a rest is wanted.",
+     "next": "Ask, \"Where would you want it?\""
+    },
+    {
+     "see": "Puts it at the end.",
+     "means": "That is bedtime for many.",
+     "next": "That is fine. Ask, \"Would Pip like one before that?\""
+    },
+    {
+     "see": "Puts it nowhere.",
+     "means": "A full day can be fun.",
+     "next": "Walk Pip through, getting slower and slower, and ask again."
+    },
+    {
+     "see": "Wants one after each.",
+     "means": "This is a very restful day.",
+     "next": "Tear a paper into more rests and let Pip try."
+    }
+   ],
+   "safety": "Keep the cloth away from faces."
+  },
+  "now-i-rest": {
+   "title": "Now I rest",
+   "materials": "Nothing.",
+   "setup": "You are a bit tired, and your child is safe and has something to do.",
+   "say": "\"I want a rest now.\" \"I will {way}, {long}.\" Do it, with no phone. Then say, \"That is my rest done.\" Your child may join or not. Give no lesson about it.",
+   "watch": [
+    {
+     "see": "Lies down beside you.",
+     "means": "Your child likes the company.",
+     "next": "Be quiet together."
+    },
+    {
+     "see": "Climbs on you or talks.",
+     "means": "Your child takes it that you are free at last.",
+     "next": "Say, \"Lie here with me. Talking comes after.\""
+    },
+    {
+     "see": "Asks, \"Are you ill?\"",
+     "means": "Resting can look like that.",
+     "next": "Say, \"No, only resting. Well people rest too.\""
+    },
+    {
+     "see": "Plays on.",
+     "means": "Your child is letting you rest.",
+     "next": "Say afterward, \"Thank you, that was good.\""
+    }
+   ],
+   "safety": "Rest only while your child is in sight or hearing and safe. Do not fall asleep while you are the only one looking after a young child.",
+   "values": {
+    "sit down and put my feet up": "sit down and put my feet up",
+    "until I have breathed ten times": "until I have breathed ten times"
+   }
+  }
+ }
+}

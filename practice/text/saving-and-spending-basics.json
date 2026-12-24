@@ -1,0 +1,205 @@
+{
+ "title": "Saving and spending",
+ "intro": "Your child is learning to keep money for later or use it now, and to work out how long saving takes. Both saving and spending are fine, and how much people can save differs.",
+ "errors": {
+  "forgets-the-start": {
+   "means": "Your child may forget the money that was there at the beginning, since the question names it only once.",
+   "next": "Draw the jar together as it is today."
+  },
+  "gives-the-money": {
+   "means": "Your child gave an amount instead of the weeks, or another number from the text, and may have stopped halfway.",
+   "next": "Read the question again together and ask, \"Weeks or dollars?\""
+  },
+  "one-off": {
+   "means": "The answer is one too many or too few. That easily happens in counting on.",
+   "next": "Make a table together: week 1, week 2 and so on."
+  },
+  "sale-means-save": {
+   "means": "Your child may think that buying at a sale is saving, as the shops say so.",
+   "next": "Ask, \"How much is in the jar afterward?\""
+  },
+  "saving-for-ever": {
+   "means": "Your child may think saved money may not be spent, because saving sounds like never.",
+   "next": "Ask, \"What is it for?\""
+  },
+  "poor-means-foolish": {
+   "means": "Your child may think people without savings are careless, having heard it said.",
+   "next": "Ask, \"What has to be paid first?\""
+  },
+  "quick-is-best": {
+   "means": "Your child may take the quick way, since waiting is hard.",
+   "next": "Ask, \"What will you think of it in a week?\""
+  },
+  "guesses-the-price": {
+   "means": "Your child went by the size of the pack, or did not work out the price. Big packs are often cheaper.",
+   "next": "Work it out together. Ask, \"What do four single ones cost?\""
+  },
+  "bank-keeps-it": {
+   "means": "Your child may think that money in a bank is gone, since one cannot see it any more.",
+   "next": "Say, \"It is still yours. You can take it out again.\""
+  },
+  "forgets-the-extra": {
+   "means": "Your child forgot what Al pays back on top, or his own 2 dollars. Two amounts have to be added.",
+   "next": "Write down all that leaves Al's hands."
+  }
+ },
+ "tasks": {
+  "how-long-how-much": {
+   "title": "How long, how much?",
+   "about": "This checks whether your child can work out how long to save, or how much there is."
+  },
+  "what-would-you-tell-them": {
+   "title": "What would you tell them?",
+   "about": "This checks how your child judges sales, surprises and changed goals."
+  },
+  "four-weeks-of-play-money": {
+   "title": "Four weeks of play money",
+   "materials": "Forty dry beans or paper slips, two cups marked \"now\" and \"later\", and paper.",
+   "setup": "A made-up child gets eight beans a week for four weeks. The goal is {goal}, and it costs twenty beans. Each week there is something small to buy for three beans: a treat, a ride or a card.",
+   "say": "Each week ask, \"What goes into now, and what into later?\" You write down the numbers. In week three draw the surprise: {surprise}. At the end ask, \"Was it enough for the goal? What would you do differently? What was worth it? Was the surprise bad luck or a mistake?\" Then play once more with six beans a week and ask, \"What is no longer possible? Is that the child's fault?\"",
+   "watch": [
+    {
+     "see": "Buys a small thing now and then and reaches the goal.",
+     "means": "Your child has found a balance.",
+     "next": "Ask, \"How did you know it would be enough?\""
+    },
+    {
+     "see": "Spends all in week one.",
+     "means": "It is there, so it goes.",
+     "next": "Say nothing. The end of the game tells it."
+    },
+    {
+     "see": "Saves all and enjoys nothing.",
+     "means": "That is one way, too.",
+     "next": "Ask, \"Are you glad about it?\""
+    },
+    {
+     "see": "Changes the goal on the way.",
+     "means": "That is allowed.",
+     "next": "Ask, \"Is it a new wish or a stronger one?\""
+    }
+   ],
+   "safety": "Beans are a choking risk for a child under 3 or one who mouths things. Take paper slips then, and put them away after. The money is made up, and nobody talks about what your family has."
+  },
+  "the-waiting-list": {
+   "title": "The waiting list",
+   "materials": "A sheet of paper on the wall and a pencil.",
+   "setup": "For {long}, no wish is bought at once. It goes on the list. Grown-ups join in with wishes of their own.",
+   "say": "Say at the start, \"The list promises nothing.\" Then say, \"Write the wish, the date and how much you want it, from 1 to 10.\" Cross nothing out. When the time is up, look at the list and give each wish a number again. Ask, \"Which went down? Which went up? Why? Where did the wish come from: a friend, an ad, a shop window?\" The best one stays. Ask, \"Is there a way to it that costs less: borrow, swap, make, buy it used?\"",
+   "watch": [
+    {
+     "see": "A wish has dropped from 9 to 2.",
+     "means": "That happens a lot.",
+     "next": "Ask, \"What would you have if we had bought it?\""
+    },
+    {
+     "see": "A wish has stayed.",
+     "means": "Then it is a strong one.",
+     "next": "Ask, \"How could one get there step by step?\""
+    },
+    {
+     "see": "Is sad that much cannot be had.",
+     "means": "It is so for most people.",
+     "next": "Say, \"It is all right to be sad about it. Wishing is allowed.\""
+    },
+    {
+     "see": "Writes something that no money can buy.",
+     "means": "It is an important wish.",
+     "next": "Talk about it, or leave it standing with care."
+    }
+   ],
+   "safety": "The list promises nothing, so say so at the start. No talk about what others can pay for."
+  },
+  "what-does-one-cost": {
+   "title": "What does one cost?",
+   "materials": "Paper and a pencil, and a store flyer, a store page you open or a shelf in a store when you are there together.",
+   "setup": "Look for the same thing in two or three sizes: {thing}.",
+   "say": "Ask, \"Which one is the best buy, and why?\" Then work out together what one piece, or ten, or 100 grams cost. A calculator is fine. Compare with the guess. Ask, \"When is the small one better all the same?\" You may not need so much, it spoils, it is too heavy or there is not enough money today. Ask, \"Which words or colors on the package want us to choose the big one? How could you check it with another product?\"",
+   "watch": [
+    {
+     "see": "Works out the price of one.",
+     "means": "Your child has the right tool.",
+     "next": "Ask, \"And if half of it spoils?\""
+    },
+    {
+     "see": "Takes the biggest each time.",
+     "means": "It is often the best buy.",
+     "next": "Find one where it is not so."
+    },
+    {
+     "see": "Takes the one with the red sign.",
+     "means": "Signs work.",
+     "next": "Ask, \"What was the price before? Does it say so?\""
+    },
+    {
+     "see": "Says some have to buy the small one, as they have no more money with them.",
+     "means": "Your child sees something true.",
+     "next": "Say, \"Yes. So it can cost more to have less.\""
+    }
+   ],
+   "safety": "In a store your child stays beside you. Buy nothing for this."
+  }
+ },
+ "lines": {
+  "jar.w0": "How many weeks until there is enough? Tap one. Then tap the check mark.",
+  "jar.w0.why": "18 − 6 = 12, and 12 ÷ 3 = 4.",
+  "jar.w1": "How many weeks until there is enough? Tap one. Then tap the check mark.",
+  "jar.w1.why": "20 − 4 = 16, and 16 ÷ 2 = 8.",
+  "jar.w2": "How many weeks until there is enough? Tap one. Then tap the check mark.",
+  "jar.w2.why": "35 − 10 = 25, and 25 ÷ 5 = 5.",
+  "jar.w3": "How many weeks until there is enough? Tap one. Then tap the check mark.",
+  "jar.w3.why": "40 − 8 = 32, and 32 ÷ 4 = 8.",
+  "jar.w4": "How many weeks until there is enough? Tap one. Then tap the check mark.",
+  "jar.w4.why": "30 − 5 = 25, and 25 ÷ 5 = 5.",
+  "jar.w5": "How many weeks until there is enough? Tap one. Then tap the check mark.",
+  "jar.w5.why": "27 − 9 = 18, and 18 ÷ 3 = 6.",
+  "jar.w6": "How many weeks until there is enough? Tap one. Then tap the check mark.",
+  "jar.w6.why": "48 − 12 = 36, and 36 ÷ 6 = 6.",
+  "jar.w7": "How many weeks until there is enough? Tap one. Then tap the check mark.",
+  "jar.w7.why": "16 − 2 = 14, and 14 ÷ 2 = 7.",
+  "jar.w8": "How many weeks until there is enough? Tap one. Then tap the check mark.",
+  "jar.w8.why": "60 − 15 = 45, and 45 ÷ 5 = 9.",
+  "jar.w9": "How many weeks until there is enough? Tap one. Then tap the check mark.",
+  "jar.w9.why": "28 − 7 = 21, and 21 ÷ 3 = 7.",
+  "jar.d0": "How much is there now? Tap one. Then tap the check mark.",
+  "jar.d0.why": "6 × 4 = 24, and 24 + 5 = 29.",
+  "jar.d1": "How much is there now? Tap one. Then tap the check mark.",
+  "jar.d1.why": "8 × 2 = 16, and 16 + 10 = 26.",
+  "jar.d2": "How much is there now? Tap one. Then tap the check mark.",
+  "jar.d2.why": "9 × 3 = 27, 27 + 3 = 30, and 30 − 6 = 24.",
+  "jar.d3": "How much is there now? Tap one. Then tap the check mark.",
+  "jar.d3.why": "4 × 5 = 20, 20 + 20 = 40, and 40 − 10 = 30.",
+  "jar.d4": "How much is there now? Tap one. Then tap the check mark.",
+  "jar.d4.why": "5 × 3 = 15, and 15 + 8 = 23.",
+  "jar.d5": "How much is there now? Tap one. Then tap the check mark.",
+  "jar.d5.why": "6 × 5 = 30, 30 + 6 = 36, and 36 − 8 = 28.",
+  "jar.d6": "How much is there now? Tap one. Then tap the check mark.",
+  "jar.d6.why": "5 × 4 = 20, 20 + 12 = 32, and 32 − 7 = 25.",
+  "jar.d7": "How much is there now? Tap one. Then tap the check mark.",
+  "jar.d7.why": "7 × 6 = 42, 42 + 0 = 42, and 42 − 12 = 30.",
+  "jar.d8": "How much is there now? Tap one. Then tap the check mark.",
+  "jar.d8.why": "10 × 2 = 20, 20 + 9 = 29, and 29 − 5 = 24.",
+  "jar.d9": "How much is there now? Tap one. Then tap the check mark.",
+  "jar.d9.why": "6 × 3 = 18, and 18 + 15 = 33.",
+  "mon.sale": "What is right? Tap one. Then tap the check mark.",
+  "mon.sale.why": "A sale saves money only on something you would have bought anyway.",
+  "mon.goal": "What may Mei do? Tap one. Then tap the check mark.",
+  "mon.goal.why": "The money is still there, and it is good that Mei waited.",
+  "mon.tire": "Is it wrong to use the money? Tap one. Then tap the check mark.",
+  "mon.tire.why": "Omar has $13 left and can go on from there.",
+  "mon.rent": "What is right? Tap one. Then tap the check mark.",
+  "mon.rent.why": "Low pay and high rent leave nothing over. That is not a mistake of hers.",
+  "mon.hurry": "Why is the clock there? Tap one. Then tap the check mark.",
+  "mon.hurry.why": "Hurry sells. The offer will come again, and you never pay without a grown-up.",
+  "mon.pack": "Which is cheaper for four bars? Tap one. Then tap the check mark.",
+  "mon.pack.why": "Four single bars cost $4. A big pack is often cheaper, but not always.",
+  "mon.bank": "What is one good point of the bank? Tap one. Then tap the check mark.",
+  "mon.bank.why": "You can take the money out again. Banks lend money on, but you get yours back.",
+  "mon.spend": "What do you say? Tap one. Then tap the check mark.",
+  "mon.spend.why": "Money is for using. What matters is whether Tess is glad of it afterward.",
+  "mon.lend": "How much does the toy cost Al then? Tap one. Then tap the check mark.",
+  "mon.lend.why": "2 dollars of his own and 13 to Zoe make 15. Not waiting costs him 3.",
+  "mon.code": "What is right? Tap one. Then tap the check mark.",
+  "mon.code.why": "It is a trick. Whoever has the numbers has the money. If it has happened, tell anyway: it is not your fault."
+ }
+}

@@ -20,55 +20,81 @@ status: draft
 # Oral History — Interviewing Grandparents
 
 ## Core Idea
-Oral history means learning about the past by listening to people tell their stories. When you interview a grandparent or another older person, you are collecting history straight from someone who lived it. Asking good questions and listening carefully are important skills for gathering oral history. The stories people share help us understand what life was really like in the past.
+Oral history is when people tell about times they lived through, and somebody asks, listens and keeps it. Ask any older person you know and trust: a relative, a neighbor, a teacher. Open questions bring stories, and short ones bring a date or a name. A good interview uses both. The story belongs to the one who tells it, so ask before you record it or pass it on. They may skip a question or stop at any time.
 
 ## How It's Best Learned
-Practice interviewing skills in class by having students interview each other first. Then assign a real oral history project: interview a grandparent, older relative, or community member about their childhood. Provide a list of starter questions (What games did you play? What was school like? What did your neighborhood look like?). Record or write down the answers and share them in class.
+1. With your grown-up, choose an older person you both know.
+2. Ask them first. Would you like to do this? May I write or record? Who may see it?
+3. Write six questions. Turn yes-or-no questions into open ones. Did you like school? becomes What was a school day like for you?
+4. If they said yes to recording, make a short test.
+5. Sit down together and listen. Make your next question out of the last answer.
+6. If somebody gets quiet or sad, ask: Would you like to tell more, or stop here?
+7. Say thank you. Later show them the page you made, and change what they want changed.
+8. Check one date in a newspaper or with a second person.
+
+Stuck? Say: And then? Or: How was that for you?
+
+Your grown-up knows whom you meet and is there or close by. Only people you know, no visits alone and no strangers. Never put it online without asking the person and your grown-up. If something you hear frightens you, tell a grown-up you trust.
 
 ## Common Misconceptions
-- Children may think only written sources count as real history (spoken stories are one of the oldest and most important forms of history).
-- Some children believe interviewing is just asking yes-or-no questions (good interviews use open-ended questions that invite stories).
-- Children may assume older people's memories are always perfectly accurate (memories can sometimes be fuzzy or change over time, but they still provide valuable perspectives).
+- You may think one needs a grandparent for this. (Any older person will do. Nobody has to explain their family.)
+- You may think only what is written is history. (Klamath people tell how a mountain fell in and a lake filled the hole. It happened about 7,700 years ago.)
+- You may think yes-or-no questions are always bad. (They are good for a date or a name. For a story ask how, what was it like, or tell me about.)
+- You may think a wrong date makes the whole story wrong. (How it felt can still be right. Write down both.)
+- You may think two people who remember different things cannot both be right. (One noticed the noise, the other the smell.)
+- You may think once I have heard it I may tell it to all. (Ask the person first.)
+- You may think one should keep asking until they tell. (A no is a no.)
 
 ## Questions
 
 ```yaml
-- question: "What is 'oral history'?"
+- question: "Mr. Bell will tell you about his first job. You would like to record it. What comes first?"
   type: multiple-choice
-  options: ["History about teeth and mouths", "Learning about the past by listening to people tell their stories", "A book written by a famous historian", "A type of test in school"]
+  options: ["asking him whether he agrees", "starting the recorder quietly", "promising to put it online"]
+  answer: 0
+  explanation: "It is his voice and his story. He may also say no later."
+
+- question: "Which question brings a story?"
+  type: multiple-choice
+  options: ["How many people lived in your house when you were small?", "What did a birthday look like when you were eight?", "Did you like school when you were young?"]
   answer: 1
-  explanation: "Oral history means learning about the past through spoken stories. When someone who lived through an event tells you about it, they are sharing oral history. The word 'oral' means spoken or related to the mouth."
+  explanation: "The other two can be answered with one word. That is fine when you need a number or a yes."
 
-- question: "A good interview question is one that can be answered with just 'yes' or 'no.'"
-  type: true-false
-  answer: false
-  explanation: "The best interview questions are open-ended, which means they invite the person to tell a story or explain something in detail. Instead of asking 'Did you like school?' (yes/no), ask 'What was school like when you were my age?' to get a richer answer."
-
-- question: "Why is it important to interview older family members about the past?"
+- question: "Why is it good to ask older people about the past?"
   type: short-answer
-  answer: "Older family members lived through times we did not experience, so their stories help us understand what life was really like. If we do not collect their stories, those memories could be lost."
-  explanation: "A good answer explains that older people are living links to the past. Their firsthand experiences provide details and feelings that books might not capture. Once those people are gone, their stories may be lost forever unless someone records them."
+  answer: "They were there and know how it felt. If nobody asks, the story may get lost."
+  explanation: "A good answer says what a person can tell that a book may lack: sounds, feelings, small things of the day."
 
-- question: "Which is the best question to ask a grandparent in an oral history interview?"
+- question: "Mrs. Khan says: “We had to leave at night.” Then she is silent. What do you do?"
   type: multiple-choice
-  options: ["Did you eat food? Yes or no.", "Tell me about a favorite memory from when you were growing up.", "What is 2 plus 2?", "Do you like the color blue?"]
-  answer: 1
-  explanation: "'Tell me about a favorite memory' is an open-ended question that invites the person to share a detailed story. The other options are either yes/no questions or unrelated to history."
+  options: ["Ask at once who chased them.", "Tell her a good joke so that she laughs.", "Ask whether she would like to stop."]
+  answer: 2
+  explanation: "Some memories hurt. She decides how much she tells."
 
 - question: "Oral history is not real history because it is not written in a book."
   type: true-false
   answer: false
-  explanation: "Oral history is absolutely real history. For thousands of years, before most people could read and write, spoken stories were the main way history was passed down. Oral history provides personal details and emotions that written records often miss."
+  explanation: "Long before most people could write, peoples kept their history by telling it. A person who was there can tell how it felt, and a paper often leaves that out."
 ```
 
 ## Explainer
 
-Have you ever asked a grandparent or older relative what life was like when they were young? If you have, you were doing something historians call **oral history** — learning about the past by listening to people tell their stories.
+Somebody says, "We had no phone, but we had a dog that carried notes." What would you ask next?
 
-Oral history is one of the oldest ways humans have shared knowledge. Long before people could write things down, they passed stories from one generation to the next by **telling them out loud**. Today, oral history is still incredibly valuable because it captures details that written records often miss — the sounds, feelings, smells, and personal experiences of everyday life.
+Oral history is history told out loud. Oral means by mouth. You can ask any older person that you and your grown-up know.
 
-To do oral history well, you need to be a good **interviewer**. That means asking questions that invite someone to tell a story, not just say "yes" or "no." Instead of asking "Did you walk to school?", try asking "What was your trip to school like?" Open-ended questions like this give people the chance to share memories and details you might never have thought to ask about.
+There are two kinds of questions. "What year were you born?" gives a number. "What did a birthday look like when you were eight?" gives a story. "Can you tell me your favorite color?" sounds open and needs one word.
 
-It is also important to be a good **listener**. When someone is sharing a memory, let them talk without interrupting. You might hear something surprising or learn about an experience very different from your own. Writing down what they say, or recording it with permission, helps you remember the story and share it with others.
+Put no answer into the question. Do not ask, "It was your best day ever, right?" Ask, "How was that day for you?"
 
-One thing to keep in mind is that **memories are not always perfect**. Sometimes people remember events a little differently from how they actually happened, or they might forget some details. That is normal — it does not mean their stories are not valuable. Oral history gives us something no textbook can: a **real person's experience** of what it was like to live through a particular time and place.
+Here are the steps. Ask the person. Write your questions. Sit down and listen. Say thank you. Later, show them the page you made.
+
+With a recorder, first ask. Make a test, record, listen at home and write out the best part.
+
+The person has rights. They may skip a question, stop or change their mind. Ask before others hear it.
+
+When a memory hurts, stop. Thank them, and ask something else.
+
+Check what you can. Uncle Ray says the big snow was in 1977. The newspaper with the photo is from January 1978. Keep the paper's date and his memory.
+
+Peoples have kept their history by telling it for thousands of years. Klamath people tell how a mountain fell in and a lake filled the hole. Scientists found that it happened about 7,700 years ago.

@@ -1,0 +1,167 @@
+{
+ "title": "Sides and corners",
+ "intro": "Your child is learning that a side is a straight edge and a corner is where two sides meet. A closed shape with only straight sides has as many corners as sides, whatever its size, color or turn.",
+ "errors": {},
+ "tasks": {
+  "run-round-the-edge": {
+   "title": "Around the edge",
+   "materials": "You need {shape}, bigger than a hand, and a crayon.",
+   "setup": "Draw a small crayon dot just inside one corner. This marks the start.",
+   "say": "\"Run your finger all the way around, back to the dot.\" Then, \"How many {ask1}? Touch each one once.\" After that, ask for the other kind, corners or sides. The answer is {n} corners and {n} straight sides.",
+   "watch": [
+    {
+     "see": "Counts each one once and stops at the dot.",
+     "means": "Your child may have a way to keep track.",
+     "next": "Turn the shape and ask how many now. Does it change?"
+    },
+    {
+     "see": "Goes past the dot and gets one too many.",
+     "means": "Your child may have lost where the count began.",
+     "next": "Put a dot by each corner while counting."
+    },
+    {
+     "see": "Counts only the top corner or the sharpest one.",
+     "means": "Your child may think a corner is a point on top.",
+     "next": "Turn the shape so another corner is on top."
+    },
+    {
+     "see": "Gives the same number for the second question without counting.",
+     "means": "Your child may see that the two go together, or may be repeating.",
+     "next": "Ask how they know, then count to check."
+    }
+   ],
+   "safety": "You do the cutting, and keep the scissors out of reach. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "a paper square, set on one corner": "a paper square turned to stand on one corner"
+   }
+  },
+  "how-many-joints": {
+   "title": "Straws and dough",
+   "materials": "{n} paper straws, {sticks}, and some play dough. Also one spare straw, kept out of sight.",
+   "setup": "Put the straws on the table and keep the dough in one lump. The shape will lie flat on the table.",
+   "say": "\"These straws are the sides of a closed shape. How many dough balls for the corners? Guess first.\" Then build it together and count. The answer is {n}.",
+   "watch": [
+    {
+     "see": "Guesses {n} and builds it.",
+     "means": "Your child may see that sides and corners go together.",
+     "next": "Bring out the spare straw and ask how many balls now."
+    },
+    {
+     "see": "Guesses another number and finds {n} while building.",
+     "means": "Your child is learning from the build.",
+     "next": "Ask what the balls are for. Each one joins two straws."
+    },
+    {
+     "see": "Leaves a gap.",
+     "means": "Closing a shape may be new.",
+     "next": "Ask, \"Could an ant get out? Where?\""
+    },
+    {
+     "see": "Joins the straws in a line or a star.",
+     "means": "That is good building, and it is not a closed shape yet.",
+     "next": "Join them tip to tip, then come back to the first one."
+    }
+   ],
+   "safety": "Dough and straws are a choking risk for a child under 3 or one who mouths things. Many play doughs contain wheat, so check for allergies. Use dough from a shop, or a recipe that cooks it. Never use dough made with raw flour, because it can carry germs and hands go to mouths."
+  },
+  "same-count": {
+   "title": "Same number of corners",
+   "materials": "Paper cut-outs, all one color: a circle, an oval, a tall thin triangle, a short wide triangle, a big square, a small long rectangle and a lopsided shape with four straight sides.",
+   "setup": "Mix up all seven and turn them all ways.",
+   "say": "\"Find the {start}.\" Then, \"Which others have the same number of corners?\" Do the rest of the shapes too. Ask, \"How can they look so different and still go together?\" The groups: the circle and oval have no corners, both triangles have three, and the square, rectangle and lopsided shape have four.",
+   "watch": [
+    {
+     "see": "Counts, then groups by the number.",
+     "means": "Your child may be using the parts of a shape to sort it.",
+     "next": "Ask your child to draw a new shape for one group."
+    },
+    {
+     "see": "Groups by big and small, or by the general look.",
+     "means": "That is a fair sort, though it does not use the number of corners.",
+     "next": "Put a dot by every corner and look again."
+    },
+    {
+     "see": "Leaves the lopsided one out.",
+     "means": "Your child may think four corners must be square corners.",
+     "next": "Count its corners aloud together."
+    },
+    {
+     "see": "Sets the circle and oval aside because they have none.",
+     "means": "That is right. Having no corners is what those two share.",
+     "next": "Ask how many corners that group has."
+    }
+   ],
+   "safety": "You do the cutting, and keep the scissors out of reach."
+  },
+  "snip-a-corner": {
+   "title": "Snip off a corner",
+   "materials": "You need {shape}, bigger than a hand, and scissors for yourself.",
+   "setup": "Count the corners together. There are {b}. Show with a finger where the straight snip will go, across one corner only and about as long as a finger.",
+   "say": "\"I will cut off this corner. How many corners will the big piece have?\" Snip, put the small piece away and count again. Ask, \"How did that happen?\" The answer is {a}, because one corner goes and two new ones come.",
+   "watch": [
+    {
+     "see": "Says \"{a},\" or explains it after counting.",
+     "means": "Your child may see what the cut does.",
+     "next": "Ask, \"And the sides?\" Count them. There are {a} too."
+    },
+    {
+     "see": "Says one fewer.",
+     "means": "That is a sensible guess, since cutting off sounds like fewer.",
+     "next": "Touch the two ends of the new edge."
+    },
+    {
+     "see": "Still counts {b} after the snip.",
+     "means": "Your child may not see the two new, wider corners.",
+     "next": "Run a finger along the cut. There is a corner at each end."
+    },
+    {
+     "see": "Wants to snip again.",
+     "means": "That is a good question to try out.",
+     "next": "Guess first each time. Each snip like this adds one more."
+    }
+   ],
+   "safety": "Only you use the scissors. Put them out of reach afterward."
+  },
+  "tell-me-the-parts": {
+   "title": "Tell me the parts",
+   "materials": "You need {shape} cut from a cereal box, a cloth bag, and paper and a pencil for yourself.",
+   "setup": "Put the shape in the bag without saying what it is.",
+   "say": "\"Feel it. Tell me about sides and corners. Don't name it.\" Draw a different shape that fits the words, then take yours out and compare. Ask, \"What else could you have told me?\" The parts are {parts}. These also fit those words: {fits}.",
+   "watch": [
+    {
+     "see": "Tells how many sides or corners, or says there are none.",
+     "means": "Your child may know shapes by their parts.",
+     "next": "Ask, \"{more}\""
+    },
+    {
+     "see": "Says the name right away.",
+     "means": "Your child may know it by feel.",
+     "next": "Ask, \"How did your fingers know?\""
+    },
+    {
+     "see": "Says \"pointy\" or \"round.\"",
+     "means": "That is a start at telling about the parts.",
+     "next": "Ask for a number: \"How many corners?\""
+    },
+    {
+     "see": "Counts wrong by feel.",
+     "means": "Keeping track without looking is hard.",
+     "next": "Take it out, count together, put it back and feel again."
+    }
+   ],
+   "safety": "You do the cutting, and keep the scissors out of reach. Cardboard corners can scratch, so use thin card. Use a cloth bag only, never plastic, and no bag over a head.",
+   "values": {
+    "3 straight sides, 3 corners": "3 straight sides and 3 corners",
+    "4 straight sides, 4 corners": "4 straight sides and 4 corners",
+    "no corners, no straight sides": "no corners and no straight sides",
+    "any other triangle, thin or wide": "any other triangle, thin or wide",
+    "a square, until child tells about long and short sides": "a square, until your child tells about long and short sides",
+    "a long rectangle, until child tells that the sides are the same": "a long rectangle, until your child tells that the sides are the same",
+    "an oval, until child tells it is the same all round": "an oval, until your child tells that it is the same all around",
+    "is one side longer?": "Is one side longer?",
+    "are the sides all the same length?": "Are the sides all the same length?",
+    "is it longer one way?": "Is it longer one way?"
+   }
+  }
+ }
+}

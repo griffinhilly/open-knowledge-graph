@@ -1,0 +1,473 @@
+{
+ "topic": "unclogging-drains",
+ "understand": {
+  "cause": "hair, soap, grease and food stick in the bend and stop the water",
+  "keep": "what sticks or swells goes in the trash, and a strainer catches the rest",
+  "push": "a plunger works only with a tight ring and water over it",
+  "never": "drain cleaner burns skin and eyes; a plunger after it splashes it about",
+  "who": "a child knows what stays out of the drain, notices slow water, tells and keeps hands out; plungers, snakes, traps, toilets and cleaners are for grown-ups"
+ },
+ "can": {
+  "may": {
+   "claim": "recognize",
+   "does": "knows what may go down a sink"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "picks the safe step and gives the reason"
+  },
+  "plunge": {
+   "claim": "explain",
+   "does": "finds out why a tight ring and water matter"
+  },
+  "model": {
+   "claim": "transfer",
+   "does": "shows what clogs and what a strainer does"
+  }
+ },
+ "errors": {
+  "bins-what-may-go": {
+   "looks": "puts thin watery things in the trash",
+   "suggests": "careful, or may be guessing",
+   "next": "say: thin and watery runs through"
+  },
+  "drain-eats-all": {
+   "looks": "sends something down that sticks or swells",
+   "suggests": "may think that what is washed away is gone",
+   "next": "ask: what does it turn into when it is cold, or wet for days?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look at a picture together and ask what it does"
+  },
+  "skips-a-step": {
+   "looks": "goes on before something is ready or checked",
+   "suggests": "may be in a hurry to see the result",
+   "next": "ask: what should be checked before the next step?"
+  },
+  "waits-too-long": {
+   "looks": "waits, or finishes something else first",
+   "suggests": "may not know how fast this gets worse",
+   "next": "ask: what is happening during each minute you wait?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that is not theirs",
+   "suggests": "may want to help, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained or big enough for it?"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more heat or more of a thing",
+   "suggests": "may think more always works better",
+   "next": "ask: what does the extra do to the thing itself?"
+  }
+ },
+ "lines": {
+  "sink": "where does it go?",
+  "sink.sink": "it is thin and runs through",
+  "sink.trash": "it would stick in the bend | bits pile up there",
+  "sink.fat": "fat is soft when warm and gets stiff in the cold pipe | a grown-up lets it cool and puts it in the trash in a closed box",
+  "sink.swell": "it swells or turns to glue in the pipe",
+  "sink.paper": "it does not fall apart in water, and hair winds round it",
+  "drain.after": "what is wrong with that?",
+  "drain.after.why": "nobody plunges or reaches in after drain cleaner; a plumber is told that it is in there",
+  "drain.skin": "what do you do?",
+  "drain.skin.why": "rinse for at least 20 minutes, the eyes too | clothes with cleaner on them come off meanwhile | then call Poison Help, 1-800-222-1222",
+  "drain.bottle": "what do you do?",
+  "drain.bottle.why": "it burns; it belongs locked up, in its own bottle, or not in the house at all",
+  "drain.hole": "what helps?",
+  "drain.hole.why": "the push goes out through the hole instead of down to the clog",
+  "drain.dry": "what is missing?",
+  "drain.dry.why": "water makes the ring tight and pushes harder than air",
+  "drain.two": "where is the clog?",
+  "drain.two.why": "one clog below can stop them all; that is work for a plumber, and nobody uses water until then",
+  "drain.ring": "what do you do first?",
+  "drain.ring.why": "without water it often lies in the bend, and a grown-up or a plumber can get it out",
+  "drain.grinder": "what do you do?",
+  "drain.grinder.why": "it has parts that crush; a grown-up cuts the power first and uses tongs",
+  "drain.toilet": "what do you do?",
+  "drain.toilet.why": "a second flush adds more water; a grown-up closes the valve behind it"
+ },
+ "tasks": [
+  {
+   "id": "sink-or-trash",
+   "can": "may",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "sink",
+    "groups": {
+     "sink": "down the sink",
+     "trash": "in the trash or the compost"
+    },
+    "items": [
+     {
+      "t": "soapy dish water",
+      "g": "sink",
+      "e": {
+       "trash": "bins-what-may-go"
+      }
+     },
+     {
+      "t": "cold tea without leaves",
+      "g": "sink",
+      "e": {
+       "trash": "bins-what-may-go"
+      }
+     },
+     {
+      "t": "water you boiled pasta in, cooled",
+      "g": "sink",
+      "e": {
+       "trash": "bins-what-may-go"
+      }
+     },
+     {
+      "t": "the rest of a glass of juice",
+      "g": "sink",
+      "e": {
+       "trash": "bins-what-may-go"
+      }
+     },
+     {
+      "t": "water you washed an apple in",
+      "g": "sink",
+      "e": {
+       "trash": "bins-what-may-go"
+      }
+     },
+     {
+      "t": "foam from washing your hands",
+      "g": "sink",
+      "e": {
+       "trash": "bins-what-may-go"
+      }
+     },
+     {
+      "t": "melted ice cubes",
+      "g": "sink",
+      "e": {
+       "trash": "bins-what-may-go"
+      }
+     },
+     {
+      "t": "water from a vase, flowers taken out",
+      "g": "sink",
+      "e": {
+       "trash": "bins-what-may-go"
+      }
+     },
+     {
+      "t": "toothpaste foam",
+      "g": "sink",
+      "e": {
+       "trash": "bins-what-may-go"
+      }
+     },
+     {
+      "t": "the last sip of lemonade",
+      "g": "sink",
+      "e": {
+       "trash": "bins-what-may-go"
+      }
+     },
+     {
+      "t": "oil from the frying pan, cooled",
+      "g": "trash",
+      "e": {
+       "sink": "drain-eats-all"
+      },
+      "w": "fat"
+     },
+     {
+      "t": "bacon fat, cold but still soft",
+      "g": "trash",
+      "e": {
+       "sink": "drain-eats-all"
+      },
+      "w": "fat"
+     },
+     {
+      "t": "melted butter",
+      "g": "trash",
+      "e": {
+       "sink": "drain-eats-all"
+      },
+      "w": "fat"
+     },
+     {
+      "t": "coffee grounds",
+      "g": "trash",
+      "e": {
+       "sink": "drain-eats-all"
+      }
+     },
+     {
+      "t": "hair from the brush",
+      "g": "trash",
+      "e": {
+       "sink": "drain-eats-all"
+      }
+     },
+     {
+      "t": "cooked rice",
+      "g": "trash",
+      "e": {
+       "sink": "drain-eats-all"
+      },
+      "w": "swell"
+     },
+     {
+      "t": "noodles",
+      "g": "trash",
+      "e": {
+       "sink": "drain-eats-all"
+      },
+      "w": "swell"
+     },
+     {
+      "t": "a wet paper towel",
+      "g": "trash",
+      "e": {
+       "sink": "drain-eats-all"
+      },
+      "w": "paper"
+     },
+     {
+      "t": "dental floss",
+      "g": "trash",
+      "e": {
+       "sink": "drain-eats-all"
+      },
+      "w": "paper"
+     },
+     {
+      "t": "flour and water, sticky as glue",
+      "g": "trash",
+      "e": {
+       "sink": "drain-eats-all"
+      },
+      "w": "swell"
+     }
+    ]
+   }
+  },
+  {
+   "id": "drain-sense",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "drain",
+    "items": [
+     {
+      "id": "after",
+      "show": "Somebody poured drain cleaner into the sink an hour ago. The water still stands. Now they fetch the plunger.",
+      "a": "It can splash into the eyes and burn",
+      "no": {
+       "The plunger could get clean": "does-not-know-it-yet",
+       "It is too early, wait ten more minutes": "skips-a-step"
+      }
+     },
+     {
+      "id": "skin",
+      "show": "Drain cleaner has splashed on your hand.",
+      "a": "Shout, and rinse it under running water at once",
+      "no": {
+       "Wipe it off with a towel, then put some cream on it": "waits-too-long",
+       "Wait and see if it hurts": "waits-too-long"
+      }
+     },
+     {
+      "id": "bottle",
+      "show": "A bottle under the sink has a picture of a burned hand on it.",
+      "a": "Hands off; tell a grown-up to lock it up",
+      "no": {
+       "Smell it carefully to find out what is inside it": "stays-in-danger",
+       "Pour it away in the sink": "does-too-much"
+      }
+     },
+     {
+      "id": "hole",
+      "show": "A bathroom sink has a small hole near the rim. A grown-up plunges, and air whistles out there.",
+      "a": "A wet rag in the hole",
+      "no": {
+       "More soap": "does-not-know-it-yet",
+       "A smaller plunger with a longer stick": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "dry",
+      "show": "A grown-up sets the plunger in an empty sink. It does nothing.",
+      "a": "Water that covers its cup",
+      "no": {
+       "Oil on its handle": "does-not-know-it-yet",
+       "A harder hit": "more-is-better"
+      }
+     },
+     {
+      "id": "two",
+      "show": "The sink, the tub and the toilet all drain slowly since today.",
+      "a": "Farther down, where the pipes meet",
+      "no": {
+       "In the sink": "does-not-know-it-yet",
+       "In all three at once": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "ring",
+      "show": "A ring falls into the sink drain.",
+      "a": "Leave the water off and call a grown-up",
+      "no": {
+       "Rinse it down with plenty of water so that it is safe": "drain-eats-all",
+       "Reach in with your fingers": "stays-in-danger"
+      }
+     },
+     {
+      "id": "grinder",
+      "show": "The kitchen sink has a machine in the drain that chops food. A spoon fell in.",
+      "a": "Hands out, switch untouched, call a grown-up",
+      "no": {
+       "Fish it out with your fingers": "stays-in-danger",
+       "Switch it on for a second": "stays-in-danger"
+      }
+     },
+     {
+      "id": "toilet",
+      "show": "You flushed. The water in the toilet rises and rises.",
+      "a": "Do not flush again, call a grown-up",
+      "no": {
+       "Flush once more, harder": "more-is-better",
+       "Throw in more paper until it has soaked up the water": "drain-eats-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "tight-ring",
+   "can": "plunge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "first": "press the suction cup on the plate with a dry, dusty rim",
+      "second": "wet the rim and press it on again",
+      "out": "the wet rim holds much better, because water closes the small gaps"
+     },
+     {
+      "first": "press the suction cup down with one edge in the air",
+      "second": "press it down flat",
+      "out": "flat, it grips all round; with one edge in the air, the air gets in and nothing holds"
+     },
+     {
+      "first": "lay a thread under the rim of the suction cup and press it down",
+      "second": "take the thread away and press again",
+      "out": "one thread lets the air in, just like the small hole near the rim of a sink"
+     }
+    ]
+   },
+   "materials": "A suction cup hook, such as one for towels, a smooth plastic plate, a cup of cold water, a thread and a towel",
+   "setup": "sit at a table | the suction cup is a small plunger, and the plate is the bottom of a sink | no real sink and no real plunger today",
+   "ask": "\"First try this.\" | your child does it: {first} | \"Now pull | does it hold?\" | then the second try: {second} | \"What is different?\" | likely: {out} | ask, \"So what does a grown-up do with a plunger in a real sink?\" (Put in enough water to cover the cup, set it down flat and close the small hole with a wet rag.) \"What does the grown-up ask first?\" (Whether somebody has used drain cleaner | if so, or if nobody knows, nobody plunges.)",
+   "watch": [
+    {
+     "see": "says that air gets in at the gap",
+     "means": "your child may have what counts: the tight ring",
+     "next": "ask, \"Where else does a tight ring matter?\" (The lid of a water bottle.)"
+    },
+    {
+     "see": "presses harder and harder",
+     "means": "it looks like more work",
+     "next": "say, \"The ring decides, not the force.\""
+    },
+    {
+     "see": "wants to plunge a real sink",
+     "means": "it does look like fun",
+     "next": "say, \"That is my job, because something that burns may be in the water | you can tell me when the water runs slowly.\""
+    }
+   ],
+   "safety": "A small suction cup: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "clog-in-a-funnel",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mix": "ten short pieces of yarn as hair, and a spoon of liquid soap",
+      "out": "the yarn tangles in the neck and catches the rest"
+     },
+     {
+      "mix": "two spoons of cooked rice",
+      "out": "it packs in the neck; after an hour in water it is even thicker"
+     },
+     {
+      "mix": "a spoon of soft butter in cold water",
+      "out": "it sticks to the wall as a stiff layer and does not mix with water"
+     },
+     {
+      "mix": "two spoons of coffee grounds and some yarn",
+      "out": "the yarn makes a net, and the grounds fill it"
+     }
+    ]
+   },
+   "materials": "A plastic funnel, a plastic jar under it, a cup of cold water, a spoon, and a small piece of net or an old stocking as a strainer | today in the drain: {mix}",
+   "setup": "the funnel is the drain | first pour clean water and count the seconds until it is empty",
+   "ask": "\"Bet: which will be slow?\" | put in the mix, then the same cup of water, and count again | ask, \"What happened?\" | likely: {out} | then clear it, lay the net on top and do it again | \"Where does the stuff stay now?\" | ask, \"What must stay out of our drains? | how do you notice that a drain is getting slow? | whom do you tell?\"",
+   "watch": [
+    {
+     "see": "says to stop it before it goes in",
+     "means": "may see that keeping clean beats mending",
+     "next": "let your child choose a strainer for the shower"
+    },
+    {
+     "see": "the water still runs well",
+     "means": "too little in the neck",
+     "next": "push it down a bit with a stick, or use more"
+    },
+    {
+     "see": "wants to pour hot water on the butter",
+     "means": "a good idea for a funnel, not for a real pipe",
+     "next": "say: it gets hard again farther down"
+    }
+   ],
+   "safety": "everything goes in the trash after, not in the sink | nobody eats from it | wipe the floor"
+  }
+ ],
+ "left_out": {
+  "plunging a real sink": "nobody can see whether drain cleaner is in the water; a grown-up does it",
+  "drain cleaner": "only the danger is taught",
+  "drain snake and opening the trap": "grown-up or plumber"
+ },
+ "sources": [
+  "https://www.poison.org/articles/caution-with-caustics",
+  "https://www.bobvila.com/articles/how-to-unclog-a-sink-drain",
+  "https://www.bobvila.com/articles/unclogging-a-sink (opened: a few inches of water, wet rag in the overflow, no plunger after chemical cleaner, hot but not boiling water)",
+  "from memory: grease gets hard when it cools; rice and pasta swell; a toilet has its own kind of plunger"
+ ]
+}

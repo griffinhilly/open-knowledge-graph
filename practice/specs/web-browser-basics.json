@@ -1,0 +1,611 @@
+{
+ "topic": "web-browser-basics",
+ "understand": {
+  "bar": "the bar at the top takes both: a whole address goes straight there, words start a search",
+  "back": "Back goes one page back on your way; Forward only works after Back",
+  "again": "Reload fetches the page once more; words typed into a form may be lost",
+  "mark": "a bookmark stores the address, not the page",
+  "prog": "the browser is the program; websites are what it shows"
+ },
+ "can": {
+  "bar": {
+   "claim": "recognize",
+   "does": "tells what the address bar will do"
+  },
+  "trail": {
+   "claim": "transfer",
+   "does": "follows the way of Back and Forward"
+  },
+  "job": {
+   "claim": "recognize",
+   "does": "knows what each part of the browser does"
+  },
+  "mark": {
+   "claim": "produce",
+   "does": "stores a bookmark and finds it again"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "helps with a page that does not behave"
+  }
+ },
+ "errors": {
+  "any-word-is-an-address": {
+   "looks": "thinks that a word leads straight to a site",
+   "suggests": "it often looks so, since the site is first in the list",
+   "next": "ask: is there a name, a dot and an ending, without spaces?"
+  },
+  "address-taken-for-search": {
+   "looks": "thinks that a whole address starts a search",
+   "suggests": "both go into the same bar",
+   "next": "type example.com and look"
+  },
+  "back-is-the-start": {
+   "looks": "thinks that Back leads to the first page",
+   "suggests": "it can feel like home",
+   "next": "count: one press, one page"
+  },
+  "forward-is-new": {
+   "looks": "thinks that Forward leads to something new",
+   "suggests": "the word sounds so",
+   "next": "say: it only undoes Back"
+  },
+  "trail-stays": {
+   "looks": "thinks that the old way forward is still there",
+   "suggests": "one does not see that it was cut off",
+   "next": "draw the way with a finger: a new path begins here"
+  },
+  "another-guess": {
+   "looks": "picks something that does not fit",
+   "suggests": "may be a guess",
+   "next": "read it again together: which words matter?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks one that is close",
+   "suggests": "the two are easy to confuse",
+   "next": "put the two side by side: what does one do that the other does not?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that is far off",
+   "suggests": "the word may be new",
+   "next": "show it once on a real screen"
+  }
+ },
+ "lines": {
+  "bar": "you type this into the address bar and press Enter. what happens?",
+  "bar.go": "it is a whole address: a name, a dot, an ending, and no space",
+  "bar.search": "it is not a whole address, so the browser hands it to a search engine",
+  "trail.one": "which page do you see?",
+  "trail.one.why": "one press goes one page back",
+  "trail.two": "which page do you see?",
+  "trail.two.why": "Forward undoes one Back",
+  "trail.cut": "you want to see Barn owl again. does Forward help?",
+  "trail.cut.why": "a new click starts a new way; the old way forward is gone",
+  "trail.gray": "why can Forward not be pressed?",
+  "trail.gray.why": "there is nothing ahead until you have gone back",
+  "trail.tab": "why is Back gray here?",
+  "trail.tab.why": "each tab has a way of its own",
+  "trail.load": "which page do you see?",
+  "trail.load.why": "Reload fetches the same page once more",
+  "trail.form": "what may happen?",
+  "trail.form.why": "what you typed may not be stored yet; copy long texts first",
+  "trail.closed": "how do you get back to the page quickly?",
+  "trail.closed.why": "the browser keeps a list of the pages you visited",
+  "job": "which part of the browser is it for?",
+  "job.why": "each part has one main job; names and signs differ a little from browser to browser",
+  "job.back": "Back goes one page back on your way",
+  "job.fwd": "Forward undoes one Back",
+  "job.load": "Reload fetches the page you are on again",
+  "job.bar": "the bar at the top takes both, an address or words",
+  "job.mark": "a bookmark keeps the address of a page",
+  "job.hist": "the history lists the pages you visited",
+  "job.tab": "each tab holds a page of its own",
+  "job.down": "a download brings a file to your computer",
+  "job.zoom": "zoom makes letters and pictures on the page larger or smaller"
+ },
+ "tasks": [
+  {
+   "id": "straight-there-or-search",
+   "can": "bar",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "bar",
+    "groups": {
+     "go": "it goes straight to a site",
+     "search": "it searches for it"
+    },
+    "items": [
+     {
+      "t": "example.com",
+      "g": "go",
+      "e": {
+       "search": "address-taken-for-search"
+      }
+     },
+     {
+      "t": "www.example.com",
+      "g": "go",
+      "e": {
+       "search": "address-taken-for-search"
+      }
+     },
+     {
+      "t": "example.org",
+      "g": "go",
+      "e": {
+       "search": "address-taken-for-search"
+      }
+     },
+     {
+      "t": "https://example.com",
+      "g": "go",
+      "e": {
+       "search": "address-taken-for-search"
+      }
+     },
+     {
+      "t": "example.net",
+      "g": "go",
+      "e": {
+       "search": "address-taken-for-search"
+      }
+     },
+     {
+      "t": "example.org/birds",
+      "g": "go",
+      "e": {
+       "search": "address-taken-for-search"
+      }
+     },
+     {
+      "t": "www.example.net/help",
+      "g": "go",
+      "e": {
+       "search": "address-taken-for-search"
+      }
+     },
+     {
+      "t": "https://example.org/map",
+      "g": "go",
+      "e": {
+       "search": "address-taken-for-search"
+      }
+     },
+     {
+      "t": "example.com/news/today",
+      "g": "go",
+      "e": {
+       "search": "address-taken-for-search"
+      }
+     },
+     {
+      "t": "weather",
+      "g": "search",
+      "e": {
+       "go": "any-word-is-an-address"
+      }
+     },
+     {
+      "t": "example",
+      "g": "search",
+      "e": {
+       "go": "any-word-is-an-address"
+      }
+     },
+     {
+      "t": "example com",
+      "g": "search",
+      "e": {
+       "go": "any-word-is-an-address"
+      }
+     },
+     {
+      "t": "owls and mice",
+      "g": "search",
+      "e": {
+       "go": "any-word-is-an-address"
+      }
+     },
+     {
+      "t": "what is 3.5 plus 2",
+      "g": "search",
+      "e": {
+       "go": "any-word-is-an-address"
+      }
+     },
+     {
+      "t": "volcano",
+      "g": "search",
+      "e": {
+       "go": "any-word-is-an-address"
+      }
+     },
+     {
+      "t": "how old is the moon",
+      "g": "search",
+      "e": {
+       "go": "any-word-is-an-address"
+      }
+     },
+     {
+      "t": "bus. times. today",
+      "g": "search",
+      "e": {
+       "go": "any-word-is-an-address"
+      }
+     },
+     {
+      "t": "pictures of example.com on paper",
+      "g": "search",
+      "e": {
+       "go": "any-word-is-an-address"
+      }
+     },
+     {
+      "t": "www.example.org/owls",
+      "g": "go",
+      "e": {
+       "search": "address-taken-for-search"
+      }
+     },
+     {
+      "t": "example.net/weather",
+      "g": "go",
+      "e": {
+       "search": "address-taken-for-search"
+      }
+     },
+     {
+      "t": "weather tomorrow",
+      "g": "search",
+      "e": {
+       "go": "any-word-is-an-address"
+      }
+     },
+     {
+      "t": "example org birds",
+      "g": "search",
+      "e": {
+       "go": "any-word-is-an-address"
+      }
+     }
+    ],
+    "silent": true
+   }
+  },
+  {
+   "id": "where-are-you-now",
+   "can": "trail",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "trail",
+    "items": [
+     {
+      "id": "one",
+      "show": "You open Birds. There you click Owls. There you click Barn owl. Now you press Back once.",
+      "a": "Owls",
+      "no": {
+       "Birds": "back-is-the-start",
+       "Barn owl": "another-guess"
+      }
+     },
+     {
+      "id": "two",
+      "show": "You go from Birds to Owls to Barn owl. You press Back twice, then Forward once.",
+      "a": "Owls",
+      "no": {
+       "Birds": "back-is-the-start",
+       "Barn owl": "forward-is-new"
+      }
+     },
+     {
+      "id": "cut",
+      "show": "You go from Birds to Owls to Barn owl. You press Back twice. Then you click Ducks.",
+      "a": "no, that way is gone",
+      "no": {
+       "yes, one press is enough": "trail-stays",
+       "yes, after some presses": "trail-stays"
+      }
+     },
+     {
+      "id": "gray",
+      "show": "You open the browser and click from page to page. You have not pressed Back.",
+      "a": "you have not gone back yet",
+      "no": {
+       "there are no more pages on the web": "forward-is-new",
+       "the button is broken": "another-guess"
+      }
+     },
+     {
+      "id": "tab",
+      "show": "You click a link. It opens in a new tab. In this tab Back cannot be pressed.",
+      "a": "this tab has just begun",
+      "no": {
+       "the first page is lost": "back-is-the-start",
+       "the site wants to keep you there for good": "another-guess"
+      }
+     },
+     {
+      "id": "load",
+      "show": "You go from Birds to Owls. You press Reload.",
+      "a": "Owls, fetched again",
+      "no": {
+       "Birds": "back-is-the-start",
+       "Owls, but without your bookmarks": "another-guess"
+      }
+     },
+     {
+      "id": "form",
+      "show": "You have filled in half of a long form. You press Reload.",
+      "a": "your words may be gone",
+      "no": {
+       "the form is sent": "another-guess",
+       "nothing, Reload never changes anything at all": "another-guess"
+      }
+     },
+     {
+      "id": "closed",
+      "show": "You closed a tab by mistake. You do not know the address any more.",
+      "a": "look in the history",
+      "no": {
+       "it cannot be found again by anybody": "another-guess",
+       "use Forward": "forward-is-new"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-part-does-it",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 8,
+   "gen": "matchUp",
+   "params": {
+    "ask": "job",
+    "pairs": [
+     {
+      "q": "Go to the page you saw just before",
+      "a": "Back",
+      "near": [
+       "Forward",
+       "history"
+      ],
+      "w": "back"
+     },
+     {
+      "q": "Undo one step of Back",
+      "a": "Forward",
+      "near": [
+       "Back",
+       "Reload"
+      ],
+      "w": "fwd"
+     },
+     {
+      "q": "Fetch the same page once more",
+      "a": "Reload",
+      "near": [
+       "Back",
+       "new tab"
+      ],
+      "w": "load"
+     },
+     {
+      "q": "Type an address, or words to search for",
+      "a": "address bar",
+      "near": [
+       "bookmark",
+       "history"
+      ],
+      "w": "bar"
+     },
+     {
+      "q": "Mark a page now, to return to it next month",
+      "a": "bookmark",
+      "near": [
+       "history",
+       "download"
+      ],
+      "w": "mark"
+     },
+     {
+      "q": "Find a page you saw yesterday and did not mark",
+      "a": "history",
+      "near": [
+       "bookmark",
+       "Back"
+      ],
+      "w": "hist"
+     },
+     {
+      "q": "Keep one page open while you look at another",
+      "a": "new tab",
+      "near": [
+       "Forward",
+       "bookmark"
+      ],
+      "w": "tab"
+     },
+     {
+      "q": "Get a file from a website onto your computer",
+      "a": "download",
+      "near": [
+       "bookmark",
+       "Reload"
+      ],
+      "w": "down"
+     },
+     {
+      "q": "Make everything on a page larger",
+      "a": "zoom",
+      "near": [
+       "Reload",
+       "new tab"
+      ],
+      "w": "zoom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mark-it-and-come-back",
+   "can": "mark",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dev": "Chrome on a computer",
+      "way": "open the page, click the star or bookmark sign at the right end of the address bar, choose a name and a folder",
+      "find": "the menu with three dots, then Bookmarks and lists"
+     },
+     {
+      "dev": "Safari on a Mac",
+      "way": "open the page, click the share button in the toolbar, then Add Bookmark to, choose a folder, Add",
+      "find": "the sidebar, then Bookmarks"
+     },
+     {
+      "dev": "Edge on a computer",
+      "way": "open the page, click the star at the right end of the address bar",
+      "find": "the star with lines, or the menu with three dots, then Favorites"
+     },
+     {
+      "dev": "Safari on an iPhone",
+      "way": "open the page, open the page menu beside the address, then Add Bookmark to, choose a folder; older versions: the share menu, then Add Bookmark",
+      "find": "a new tab, then the bookmarks button; places differ with the version"
+     },
+     {
+      "dev": "Chrome on an Android phone",
+      "way": "open the page, tap the three dots beside the address bar, then Add to bookmarks",
+      "find": "the three dots, then Bookmarks"
+     }
+    ]
+   },
+   "materials": "{dev} | a page that both of you like",
+   "setup": "ask first: what will be stored, the page or its address?",
+   "ask": "learner stores it: {way} | gives it a short name that says what it is | closes the browser completely | opens it again and finds the page: {find} | tomorrow: do it again without help | ask: who else can see this mark?",
+   "watch": [
+    {
+     "see": "changes the name to something clear",
+     "means": "thinks of finding it later",
+     "next": "ask: what would you call ten such pages?"
+    },
+    {
+     "see": "says: nobody else can see it",
+     "means": "not quite",
+     "next": "say: websites do not; but whoever uses this computer can, and with an account it is on your other devices too"
+    },
+    {
+     "see": "thinks the page itself is stored",
+     "means": "a common idea",
+     "next": "turn the Wi-Fi off and open it: what happens?"
+    },
+    {
+     "see": "cannot find it again",
+     "means": "the menus differ",
+     "next": "search in the menu for the word bookmark or favorite"
+    }
+   ],
+   "safety": "a child uses only a machine and an account that a grown-up has allowed; a grown-up decides about settings"
+  },
+  {
+   "id": "the-page-that-sulks",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "half of the pictures are missing",
+      "view": "Reload once; still so: try the page later or in another browser"
+     },
+     {
+      "case": "it shows the news of yesterday",
+      "view": "Reload fetches the newest one"
+     },
+     {
+      "case": "it says: this page cannot be found",
+      "view": "look at the address for a slip; go to the front page of the site and search there"
+     },
+     {
+      "case": "it says: no internet",
+      "view": "look at the Wi-Fi first; Reload helps only when the connection is back"
+     },
+     {
+      "case": "it asks after Reload: send the form again?",
+      "view": "no, go and check first whether it was sent; with a payment it could be paid twice"
+     },
+     {
+      "case": "a click has opened a page that beeps and says that the computer is sick",
+      "view": "close the tab or the browser; if it does not close, turn the device off; call no number, type nothing; tell a grown-up"
+     }
+    ]
+   },
+   "materials": "none, or a browser to try things out",
+   "setup": "you play somebody on the phone who needs help: {case} | you do exactly what learner says",
+   "ask": "learner asks what you see, then gives one step at a time | one way: {view} | ask: which button did you think of first, and why? | then change parts",
+   "watch": [
+    {
+     "see": "asks what the page says before giving advice",
+     "means": "may work with signs, not with habit",
+     "next": "ask: which words were the most useful?"
+    },
+    {
+     "see": "says Reload to everything",
+     "means": "often right, not always",
+     "next": "ask: what could be lost by it?"
+    },
+    {
+     "see": "says: click there",
+     "means": "you cannot see where",
+     "next": "say: where? I only see a bar and some signs"
+    },
+    {
+     "see": "says: call the number on the page",
+     "means": "a trap that works on many",
+     "next": "say: a page never knows that your computer is sick"
+    }
+   ],
+   "safety": "made-up examples only: no real names, addresses, passwords or accounts | if a real message worries the learner: do not answer it and do not erase it; show it to a grown-up or somebody trusted"
+  }
+ ],
+ "left_out": {
+  "tabs in detail": "browser-tabs-and-window-organization",
+  "order in bookmarks": "bookmark-organization-and-retrieval",
+  "typing an address": "typing-a-web-address",
+  "good search words": "effective-web-searching"
+ },
+ "sources": [
+  "https://support.google.com/chrome/answer/95440",
+  "https://support.google.com/chrome/answer/188842",
+  "https://support.google.com/chrome/answer/95617",
+  "https://consumer.ftc.gov/articles/how-spot-avoid-report-tech-support-scams",
+  "https://support.microsoft.com/en-us/microsoft-edge/add-a-site-to-my-favorites-in-microsoft-edge-eb40d818-fd1f-cb19-d943-6fcfd1d9a935",
+  "what Back, Forward and Reload do: from memory",
+  "https://support.apple.com/guide/iphone/bookmark-a-website-iph42ab2f3a7/ios",
+  "https://support.apple.com/guide/safari/ibrw1039/mac",
+  "https://support.google.com/chrome/answer/188842?co=GENIE.Platform%3DAndroid"
+ ]
+}

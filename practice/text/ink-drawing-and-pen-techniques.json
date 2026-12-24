@@ -1,0 +1,199 @@
+{
+ "title": "Drawing with pen and ink",
+ "intro": "Your child is learning to make grays and forms with marks that stay. Most ink cannot be rubbed out, so it pays to plan the white places first.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "The names are alike.",
+   "next": "Draw both side by side and say the names."
+  },
+  "does-not-know-it-yet": {
+   "means": "The word may be new, or the tap may be a guess.",
+   "next": "Try the mark on scrap paper."
+  },
+  "presses-for-dark": {
+   "means": "Pressing works with a pencil.",
+   "next": "Make two boxes, one by pressing and one with more lines."
+  },
+  "thinks-it-can-be-erased": {
+   "means": "Your child may be used to a pencil.",
+   "next": "Try an eraser on a dry pen line."
+  },
+  "dark-first": {
+   "means": "The darkest places stand out most.",
+   "next": "Ask, \"And what if it gets too dark?\""
+  },
+  "smears-it": {
+   "means": "Ink takes time to dry.",
+   "next": "Lay a clean sheet under the hand."
+  },
+  "wrong-group": {
+   "means": "Your child may not have looked for what thickness does.",
+   "next": "Draw two trees, one thick and one fine, and ask, \"Which is near?\""
+  }
+ },
+ "tasks": {
+  "name-the-marks": {
+   "title": "Name the marks",
+   "about": "This checks whether your child can name ways of making marks."
+  },
+  "no-eraser": {
+   "title": "No eraser",
+   "about": "This checks whether your child can plan for a tool that cannot be erased."
+  },
+  "same-gray-other-marks": {
+   "title": "Same gray, other marks",
+   "materials": "A fine water-based felt-tip pen or an ordinary ballpoint pen, neither with a strong smell, paper and a pencil.",
+   "setup": "Draw two rows of three boxes, each box as big as a stamp.",
+   "say": "Row one gets {one}, pale, middle and dark. Row two gets {two}, the same three grays. Put the sheet across the room, nearly shut your eyes and ask, \"Do the pairs match?\" Add marks where they do not, since nothing can be taken away. Ask, \"Which was quicker? Which looks soft, which rough?\" One idea is {where}. Your child draws a small picture with both.",
+   "watch": [
+    {
+     "see": "Compares from far off and adds a little.",
+     "means": "Your child may be seeing gray and not single marks.",
+     "next": "Ask, \"Could a third kind of mark join in?\""
+    },
+    {
+     "see": "Presses harder for dark.",
+     "means": "That is the way with a pencil.",
+     "next": "Say, \"Same pressure, more marks.\""
+    },
+    {
+     "see": "The middle box is as dark as the dark one.",
+     "means": "It happens, as ink only goes one way.",
+     "next": "Make the dark one darker, or begin a new row."
+    },
+    {
+     "see": "Tires of dots.",
+     "means": "Dots are slow.",
+     "next": "Make the box half as big."
+    }
+   ],
+   "safety": "Water-based felt-tip or ordinary ballpoint, no permanent marker; not on skin. Marker caps: choking risk for a child under 3 or one who mouths things. Pencils and pens: point down when walking about. Hands tired: stop and shake them out. An everyday pen for writing, such as a ballpoint, is fine. Felt-tips and other art things, up to and including sixth grade: only with the AP seal, no warning on the label and the words \"conforms to ASTM D4236\"."
+  },
+  "lines-that-go-round": {
+   "title": "Lines that go round",
+   "materials": "You need {thing}, a water-based felt-tip pen or an ordinary ballpoint pen, paper and a pencil for the edge.",
+   "setup": "Draw the edge of {thing} twice, lightly in pencil. Let light come from one side.",
+   "say": "For the first, fill the shadow side with straight lines, all one way. For the second, your child slides a finger over {thing} and lets the lines go the same way: {how}. Put them closer together where it is dark, and leave the lightest place white. Look from across the room and ask, \"Which one is flat, which one is round? When would you want the flat one?\"",
+   "watch": [
+    {
+     "see": "The lines bend with the form.",
+     "means": "The finger and the pen may be saying the same.",
+     "next": "Ask, \"What would the lines do on a box?\""
+    },
+    {
+     "see": "The lines bend the wrong way, like a bowl.",
+     "means": "The direction is hard to see.",
+     "next": "Draw one line on a paper roll and look at it from the side."
+    },
+    {
+     "see": "Fills the whole thing.",
+     "means": "Your child may be forgetting the light.",
+     "next": "Mark the white place in pencil first."
+    },
+    {
+     "see": "Prefers the straight lines.",
+     "means": "Straight lines look bold and clear.",
+     "next": "Say, \"Many artists do. What do they do well?\""
+    }
+   ],
+   "safety": "A flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles. Egg: not for eating later if it lay about; wash hands after. Marker caps: choking risk for a child under 3 or one who mouths things. Pencils and pens: point down when walking about. An everyday pen for writing, such as a ballpoint, is fine. Felt-tips and other art things, up to and including sixth grade: only with the AP seal, no warning on the label and the words \"conforms to ASTM D4236\"."
+  },
+  "pens-from-the-kitchen": {
+   "title": "Pens from the kitchen",
+   "materials": "You need {pen}. Also ink for children, or watercolor paint mixed strong and dark, and a low, wide jar in the middle of a tray with only a spoonful in it. Thick, smooth paper, newspaper, a damp cloth and old clothes.",
+   "setup": "For this pen, {who}. You pour the ink and close the bottle at once.",
+   "say": "\"Dip only the tip, touch it to the rim of the jar, then draw.\" Try a long line until it runs dry, thick and thin, ten dots and a wavy line. For you: {hint}. Ask, \"How many lines does one dip give? Where is the line darkest?\" Then a small picture that suits this pen. Ask, \"What is it good at?\" At the end, rinse and dry the pen.",
+   "watch": [
+    {
+     "see": "Uses what the pen does by itself.",
+     "means": "Your child may be listening to the tool.",
+     "next": "Ask, \"What could no other pen do like this?\""
+    },
+    {
+     "see": "Makes a big blot.",
+     "means": "There is too much ink.",
+     "next": "Touch the rim, then turn the blot into something."
+    },
+    {
+     "see": "The tip catches and spits.",
+     "means": "It was pushed or held too steep.",
+     "next": "Turn the paper and pull the line toward you."
+    },
+    {
+     "see": "The ink smears.",
+     "means": "It is still wet.",
+     "next": "Lay a clean sheet under the hand and begin on the far side."
+    }
+   ],
+   "safety": "Ink with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; water-based, no permanent marker; not for eating; old clothes, newspaper under it. Ink in an eye: do not rub, tell a grown-up at once, rinse at once with lukewarm running water for at least 20 minutes; the grown-up calls Poison Help 1-800-222-1222. Pen never into or onto skin. Wash hands after. Metal nib: sharp; only with a grown-up beside your child, who puts it in and takes it out; point away from faces, nobody bends low over the pen, never carry it about, never shake it; a stab with a pen: tell a grown-up, wash it with soap, soak it in warm soapy water for 15 minutes; a doctor if a bit may still be inside or the tetanus shots are not up to date. Nothing in the mouth: no blowing through the straw, no licking of the tip; food and drinks off the table. Pour the rest away and wash the jar right after. Twigs and swabs: point down, no running.",
+   "values": {
+    "a dry twig from a tree that you know is safe, its end rubbed blunt on a stone by you": "a dry twig from a tree that you know is safe, its end rubbed blunt on a stone by you"
+   }
+  },
+  "the-line-that-went-wrong": {
+   "title": "The line that went wrong",
+   "materials": "Two water-based pens and paper. No eraser.",
+   "setup": "Without a word, make {slip} on a clean sheet.",
+   "say": "Say, \"Oh dear. What could that become?\" Your child draws on until nobody can tell that it was a slip. If needed, offer {idea}. Then your child makes a slip for you. At last each of you draws something real, such as a chair, with a pen and no pencil first, and uses every wrong line. Ask, \"Did you draw slower than with a pencil? What did you think of before each line?\"",
+   "watch": [
+    {
+     "see": "Turns the paper round to find something.",
+     "means": "Your child is free and clever here.",
+     "next": "Ask, \"What else could it have been?\""
+    },
+    {
+     "see": "Wants a new sheet at once.",
+     "means": "Your child may be used to clean pages.",
+     "next": "You go first with an awful blot."
+    },
+    {
+     "see": "Covers it with black.",
+     "means": "That is one way out.",
+     "next": "Ask, \"And now, what is the black?\""
+    },
+    {
+     "see": "Slows down before each line.",
+     "means": "Your child may be planning.",
+     "next": "Say, \"That is what ink teaches.\""
+    }
+   ],
+   "safety": "Water-based pens, no permanent marker; not on skin, not on the table. Marker caps: choking risk for a child under 3 or one who mouths things. Pencils and pens: point down when walking about. An everyday pen for writing, such as a ballpoint, is fine. Felt-tips and other art things, up to and including sixth grade: only with the AP seal, no warning on the label and the words \"conforms to ASTM D4236\"."
+  }
+ },
+ "lines": {
+  "mark": "What is this way of drawing called? Tap one. Then tap the check mark.",
+  "mark.why": "Look at what the marks are and how they lie.",
+  "mark.p0": "One set of straight lines. Closer together looks darker.",
+  "mark.p1": "All strokes run the same way.",
+  "mark.p2": "The lines cross. That is where the name comes from.",
+  "mark.p3": "Less white shows through the net.",
+  "mark.p4": "Many dots look dark, few look pale.",
+  "mark.p5": "Each tap leaves one dot.",
+  "mark.p6": "The lines bend as the ball bends.",
+  "mark.p7": "They show which way the surface turns.",
+  "mark.p8": "Also called scumbling. Good for wool and bushes.",
+  "mark.p9": "The more tangle, the darker.",
+  "mark.p10": "More water makes a paler gray.",
+  "mark.p11": "The water spreads the ink evenly.",
+  "mark.p12": "The darkest a pen can do.",
+  "mark.p13": "No white is left between the marks.",
+  "ink.cat": "What do you settle first? Tap one. Then tap the check mark.",
+  "ink.cat.why": "The white cat is bare paper. Once there is ink on it, the white is gone.",
+  "ink.darker": "What makes it darker? Tap one. Then tap the check mark.",
+  "ink.darker.why": "Less white between the lines looks darker. Pressing hurts the tip and dents the paper.",
+  "ink.left": "On which side does she begin? Tap one. Then tap the check mark.",
+  "ink.left.why": "Then her hand moves away from the fresh lines. For a right hand it is the other way round.",
+  "ink.slip": "What works best? Tap one. Then tap the check mark.",
+  "ink.slip.why": "Ink sits in the paper. Scratching tears it, and a sharp point can slip. Nobody else knows what you had planned.",
+  "ink.pencil": "When do you erase? Tap one. Then tap the check mark.",
+  "ink.pencil.why": "An eraser smears wet ink. Touch a dot in a corner first to see if it is dry.",
+  "ink.order": "Which marks do you make last? Tap one. Then tap the check mark.",
+  "ink.order.why": "You can add more dark at any time, but you cannot take it away.",
+  "ink.far": "How could lines alone show this? Tap one. Then tap the check mark.",
+  "ink.far.why": "Thick and dark comes forward, fine stays back. It works often, but it is no law.",
+  "ink.drop": "What do you do? Tap one. Then tap the check mark.",
+  "ink.drop.why": "The rim takes the drop. Shaking sends ink into eyes and onto walls.",
+  "ink.wet": "What do you try first? Tap one. Then tap the check mark.",
+  "ink.wet.why": "Many felt-tip pens run even when dry, others do not. A test takes one minute."
+ }
+}

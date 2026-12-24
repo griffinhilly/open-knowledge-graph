@@ -1,0 +1,220 @@
+{
+ "title": "What solid shapes can do",
+ "intro": "Your child is learning that the parts of a solid decide what it can do. A flat face lets it stand, a curved side lets it roll, and the same solid may do different things when turned.",
+ "errors": {},
+ "tasks": {
+  "tower-of-three": {
+   "title": "A tower of three",
+   "materials": "{three}.",
+   "setup": "On a level floor, set the three side by side, not stacked. {ready}.",
+   "say": "\"Build one tower with all three, so it stands by itself.\" Then, \"Why is that one on top? Could it go at the bottom?\" The answer: {top} goes on top, because {why}. {order}.",
+   "watch": [
+    {
+     "see": "Puts {top} on top and tells about its flat, round or pointed part.",
+     "means": "Your child may link the parts with what a solid can carry.",
+     "next": "Ask, \"Which of the others could change places?\""
+    },
+    {
+     "see": "Tries another order, it falls, then finds one that stands.",
+     "means": "Your child is learning from the try.",
+     "next": "Ask, \"What does the top one not have?\""
+    },
+    {
+     "see": "Holds the tower up with a hand.",
+     "means": "Your child may want it finished, or may not see yet which one gives way.",
+     "next": "Let go together, slowly, and ask, \"Which one moves first?\""
+    },
+    {
+     "see": "Leaves one out.",
+     "means": "Your child may have seen that nothing will stand on it.",
+     "next": "Ask, \"Is there any place in the tower where it could go?\""
+    }
+   ],
+   "safety": "Use full, unopened cans with no sharp edges, and mind toes. Keep the tower short and use gentle hands. Keep a cone point away from eyes. You do the cutting, with the scissors out of reach. Use a ball and a block too big to swallow.",
+   "values": {
+    "a cereal box, closed, lying flat | a full can | a closed paper cone": "a cereal box, closed and lying flat, a full can and a closed paper cone",
+    "two full cans that stack | a closed paper cone": "two full cans that stack, and a closed paper cone",
+    "adult makes the cone: roll stiff paper to a point, tape the seam flat, cut the wide end level so it stands, tape a paper circle over it": "make the cone first: roll stiff paper to a point, tape the seam flat, cut the wide end level so it stands, and tape a paper circle over it",
+    "the box and the can can go either way; the box at the bottom is steadier": "the box and the can may trade places, and the box makes the steadier bottom",
+    "the two cans can change places": "the two cans may trade places",
+    "a cube-shaped block or box, at least as wide as the can | a full can | a ball about the size of a tennis ball": "a cube-shaped block or box at least as wide as the can, a full can and a ball about the size of a tennis ball",
+    "try it first: the ball should rest on the raised rim of the can without rolling off; if not, try another ball or can": "try it first: the ball should rest on the raised rim of the can without rolling off. If not, try another ball or can",
+    "the ball rests best on the rim of the can; on the block it soon rolls off": "the ball rests best on the rim of the can, and on the block it soon rolls off"
+   }
+  },
+  "make-it-stay": {
+   "title": "Make it stay",
+   "materials": "{solid}, a tray or big flat board, and one thick book.",
+   "setup": "Put the book under one end of the tray for a gentle slope, with the tray on the floor. {ready}. Then put it back, {start}.",
+   "say": "\"What will it do when I let go?\" Let go. Then, \"What could you change so that it stays where you put it?\" Let your child try. One way that works: {fix}.",
+   "watch": [
+    {
+     "see": "{turn}",
+     "means": "{turnm}",
+     "next": "{turnn}"
+    },
+    {
+     "see": "Puts a hand or a thing in the way.",
+     "means": "{blk}",
+     "next": "{blkn}"
+    },
+    {
+     "see": "Makes the slope flatter.",
+     "means": "A clever way: your child changed the slope and left the solid as it was.",
+     "next": "{flat}"
+    },
+    {
+     "see": "Lets it roll again and again.",
+     "means": "The rolling may be the fun part.",
+     "next": "Roll a few times together, then ask how to stop it."
+    }
+   ],
+   "safety": "Keep fingers and feet clear of the low end. Make the slope on the floor, not on a table. Use things too big to swallow.",
+   "values": {
+    "a ball": "a ball, a rolled sock",
+    "adult tries first: with a rolled sock just below it, the ball should stay": "try it yourself first: with a rolled sock just below it, the ball should stay. Take the sock away",
+    "put something just below it, such as a rolled sock; turning does not help, since it has no flat face": "put something just below it, such as a rolled sock. Turning does not help, since it has no flat face",
+    "lying on its side, across the slope; it may swing round and then stop": "lying on its side across the slope. It may swing around and then stop",
+    "turns it onto a flat end": "Turns it onto a flat end.",
+    "turns it onto its flat end": "Turns it onto its flat end.",
+    "turns the ball round and tries again": "Turns the ball around and tries again.",
+    "may know that a can has two ways to rest": "Your child may know that a can has two ways to rest.",
+    "may know that a cone can stand on one end only": "Your child may know that a cone can stand on one end only.",
+    "a sensible test | finds out that every side is the same": "A sensible test. Your child finds out that every side is the same.",
+    "ask: which part is touching the tray now?": "Ask, \"Which part is touching the tray now?\"",
+    "ask: could it stand on the other end?": "Ask, \"Could it stand on the other end?\"",
+    "ask: did your hand find any flat place on it?": "Ask, \"Did your hand find any flat place on it?\"",
+    "it works | does not show yet what the flat end can do": "It works. It does not show yet what the flat end can do.",
+    "the way that works for a ball": "That is the way that works for a ball.",
+    "ask: can it stay with nothing in the way?": "Ask, \"Can it stay with nothing in the way?\"",
+    "ask: why did it need help, when a box would not?": "Ask, \"Why did it need help, when a box would not?\"",
+    "adult tries first: standing up, the can should stay; if it slides, use a thinner book | can: full, unopened, no sharp edges, mind toes": "try it yourself first: standing up, the can should stay. If it slides, use a thinner book. Use a full, unopened can with no sharp edges, and mind toes",
+    "adult makes it: roll stiff paper to a point, tape the seam flat, cut the wide end level so it stands, tape a paper circle over it; standing on its wide end, it should stay; if it slides, use a thinner book | adult does the cutting, scissors out of reach; point away from eyes": "make the cone: roll stiff paper to a point, tape the seam flat, cut the wide end level so it stands, and tape a paper circle over it. Standing on its wide end, it should stay. If it slides, use a thinner book. You do the cutting, with the scissors out of reach. Keep the point away from eyes",
+    "stand it up on a flat end | also right: lay it so that one flat end points down the slope; it may stay": "stand it up on a flat end. Also right: lay it so that one flat end points down the slope, and it may stay",
+    "stand it on its wide flat end | also right: lay it with the wide end pointing down the slope; it often stays there": "stand it on its wide flat end. Also right: lay it with the wide end pointing down the slope, and it often stays there",
+    "put the slope back; ask what could be done with the can": "Put the slope back and ask what could be done with the can.",
+    "put the slope back; ask what could be done with the cone": "Put the slope back and ask what could be done with the cone.",
+    "put the slope back; ask what else could hold the ball": "Put the slope back and ask what else could hold the ball."
+   }
+  },
+  "twin-faces": {
+   "title": "Find the twin face",
+   "materials": "{box}, paper and a thick crayon.",
+   "setup": "Stand the box on the paper on {face}. You or your child draws around it. Lift the box off.",
+   "say": "\"Which other face of the box would fit this outline just the same? Guess first.\" Then stand the box on that face and see. The answer: {twin}. Going around the box, {all}.",
+   "watch": [
+    {
+     "see": "Finds a face that fits and says how it matches.",
+     "means": "Your child may compare shape and size, beyond just looking at the box.",
+     "next": "Draw around another face and ask which one goes with it."
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "{oddn}"
+    },
+    {
+     "see": "Chooses by the picture or the color on the box.",
+     "means": "Your child may be looking at the printing.",
+     "next": "Turn the box and trace the edges of that face together with a finger."
+    },
+    {
+     "see": "Says it does not fit, because it lies crossways.",
+     "means": "The face may be right, only turned.",
+     "next": "Turn the box slowly on the paper and ask, \"Does it fit now?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Cardboard edges can scratch.",
+   "values": {
+    "three pairs: front and back, the two narrow sides, top and bottom": "there are three matching pairs: front and back, the two narrow sides, and top and bottom",
+    "the two ends match; the long sides match in pairs, or all four match": "the two ends match, and the long sides match in pairs, or all four match",
+    "all six fit the same outline; that is what makes it a cube": "all six faces fit the same outline, and that is what makes it a cube",
+    "tries the face next to it": "Tries the face next to it.",
+    "tries a long side": "Tries a long side.",
+    "says only the opposite face fits": "Says only the opposite face fits.",
+    "trying is a good way to find out": "Trying is a good way to find out.",
+    "right about that one | may not have tried the others": "Your child is right about that one, and may not have tried the others.",
+    "ask: what is on the far side of the box?": "Ask, \"What is on the far side of the box?\"",
+    "ask: what is at the other end of the box?": "Ask, \"What is at the other end of the box?\"",
+    "try the face next to it on the same outline": "Try the face next to it on the same outline."
+   }
+  },
+  "any-gaps": {
+   "title": "Any holes between them",
+   "materials": "{four}.",
+   "setup": "{ready}. Leave them a hand apart, two by two, and have your child look from above.",
+   "say": "\"If we push these four together, two by two, will there be any hole between them when we look from the top? Where?\" Your child guesses, then pushes and looks. The answer: {ans}, because {why}. Then ask, \"{then}\" {also}.",
+   "watch": [
+    {
+     "see": "Makes a guess that fits, and talks about flat or round sides.",
+     "means": "Your child may link the sides with how solids fit together.",
+     "next": "Ask what else at home would fit together like this."
+    },
+    {
+     "see": "Makes a guess that does not fit, then sees it from the top.",
+     "means": "Your child is learning from the try.",
+     "next": "Ask, \"What shape is the hole, or where did it go?\""
+    },
+    {
+     "see": "Moves them about for a long time.",
+     "means": "Your child is testing every way, a good way to find out.",
+     "next": "Ask, \"What have you found out so far?\""
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "{oddn}"
+    }
+   ],
+   "safety": "Use full, unopened cans with no sharp edges, and mind toes. Blocks and boxes should be too big to swallow. Press rolls gently, because they squash.",
+   "values": {
+    "cans standing up": "stand the cans up",
+    "boxes standing the same way up": "stand the boxes the same way up",
+    "rolls standing up": "stand the rolls up",
+    "no hole, when flat face is pushed to flat face": "there is no hole when flat face is pushed to flat face",
+    "lays the cans on their sides": "Lays the cans on their sides.",
+    "leaves small cracks between them": "Leaves small cracks between them.",
+    "points to the hole inside a roll": "Points to the hole inside a roll.",
+    "may be pushing at a corner, or not hard enough": "Your child may be pushing at a corner, or not hard enough.",
+    "right, that is a hole too | the question is about the places between the rolls": "Right, that is a hole too. The question is about the places between the rolls.",
+    "slide them with a flat hand until the faces touch": "Slide them with a flat hand until the faces touch.",
+    "put a finger in the place between the rolls": "Put a finger in the place between the rolls.",
+    "can you move them so that there is no hole between them at all?": "Can you move them so that there is no hole between them at all?",
+    "can you make a hole in the middle, with the four still touching in a ring?": "Can you make a hole in the middle, with the four still touching in a ring?",
+    "in a straight row, or one on top of another, no hole is closed in; pushed two by two, some hole always stays": "It is right to use a straight row, or to put one on top of another: then no hole is closed in. Pushed two by two, some hole always stays",
+    "yes, when each box touches the next only at a corner or with part of a side": "It can be done, when each box touches the next only at a corner or with part of a side",
+    "a good test | from the top no hole shows now": "A good test. From the top no hole shows now.",
+    "look from the ends of the cans: where is there still a space?": "Say, \"Look from the ends of the cans. Where is there still a space?\""
+   }
+  },
+  "toys-big-rule": {
+   "title": "Toy has a rule",
+   "materials": "A ball, a full can, a closed cereal box, a closed paper cone and a soft toy.",
+   "setup": "Put the ball, can, box and cone on a level floor. Make the cone first: roll stiff paper to a point, tape the seam flat, cut the wide end level so it stands, and tape a paper circle over it.",
+   "say": "Speak for the soft toy: \"I know a rule! {rule}.\" Then ask, \"Can you find one that breaks Toy's rule? Show Toy.\" The answer: {ans}. To show it, {show}.",
+   "watch": [
+    {
+     "see": "Finds one that breaks it, and shows it.",
+     "means": "Your child may know that one solid can be enough to break a rule.",
+     "next": "Ask, \"How could we mend the rule so that it is true?\""
+    },
+    {
+     "see": "Agrees with Toy.",
+     "means": "The rule sounds right, and it is true for some of the four.",
+     "next": "Try it on all four, one after the other."
+    },
+    {
+     "see": "Says Toy is wrong, and does not show why.",
+     "means": "Your child may see it before having the words.",
+     "next": "Say, \"Show Toy with one of these.\""
+    },
+    {
+     "see": "Finds something else at home that breaks it.",
+     "means": "Your child is right, if it really does.",
+     "next": "Test it together on the floor."
+    }
+   ],
+   "safety": "Use a full, unopened can with no sharp edges, and mind toes. Keep the cone point away from eyes. You do the cutting, with the scissors out of reach."
+  }
+ }
+}

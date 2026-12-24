@@ -1,0 +1,383 @@
+{
+ "topic": "repeating-sounds-and-patterns",
+ "understand": {
+  "what": "in much music something comes back: a short group of sounds, a tune, a line, a chorus",
+  "loop": "a short part played again and again can run through a whole piece",
+  "helps": "when you know the part, you can guess what comes and join in",
+  "varied": "it may come back a little changed: louder, slower, with another ending; it can still be known again",
+  "not_all": "not all music repeats a lot, and it is music all the same | some people love to hear a thing again, some have had enough sooner",
+  "beat": "an even beat goes on under it; the pattern sits on top"
+ },
+ "can": {
+  "hear": {
+   "claim": "recognize",
+   "does": "notices when a known part of a song comes back"
+  },
+  "join": {
+   "claim": "produce",
+   "does": "joins in with a repeating group of sounds and carries it on"
+  },
+  "change": {
+   "claim": "explain",
+   "does": "notices a change in a repeating group and says what changed"
+  },
+  "world": {
+   "claim": "transfer",
+   "does": "finds sounds around that repeat and plays their part"
+  },
+  "map": {
+   "claim": "explain",
+   "does": "shows with things which parts of a song are the same"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes a repeating group that somebody else can guess"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "sock-up-when-it-comes-back",
+   "can": "hear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "song": "Old MacDonald Had a Farm",
+      "line": "\"E-I-E-I-O\"",
+      "n": "three times in the usual verse",
+      "more": "sing it with no words, only la: does it still work?"
+     },
+     {
+      "song": "If You're Happy and You Know It",
+      "line": "\"If you're happy and you know it\"",
+      "n": "four times in the usual verse",
+      "more": "sing it very softly: does it still work? (not on la: the tune of this line changes each time)"
+     },
+     {
+      "song": "The Wheels on the Bus",
+      "line": "\"all through the town\"",
+      "n": "once, at the end of each verse",
+      "more": "sing it with no words, only la: does it still work?"
+     }
+    ]
+   },
+   "materials": "a sock for child to hold",
+   "setup": "the song: {song} | only if child knows it; if not, use one child knows with a line that comes back | say the line alone first: {line}",
+   "ask": "say: each time you hear that, hold up the sock | sing one verse, slowly, with an even voice | it comes {n} | sing another verse; this time child sings that line, or hums it",
+   "watch": [
+    {
+     "see": "sock goes up each time",
+     "means": "may know the line again when it comes back",
+     "next": "{more}"
+    },
+    {
+     "see": "sock goes up a bit late",
+     "means": "had to hear it first; quite right",
+     "next": "a known song makes it easier to be ready; sing one more verse"
+    },
+    {
+     "see": "sock stays up, or waves all through",
+     "means": "likes the song, or the task is not clear",
+     "next": "do one verse together, both with a sock"
+    },
+    {
+     "see": "sings along and forgets the sock",
+     "means": "joining in shows it too",
+     "next": "leave the sock; stop before the line: who sings it?"
+    }
+   ],
+   "safety": "sock not over a face"
+  },
+  {
+   "id": "come-in-when-you-know-it",
+   "can": "join",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "loop": [
+      "pat, pat, clap, wait",
+      "stamp, clap, clap, wait",
+      "knock, swish, knock, wait",
+      "hum high, hum low, hum low, wait"
+     ]
+    }
+   },
+   "materials": "none, or a table to tap on",
+   "setup": "sit facing each other | do not say what comes",
+   "ask": "say: listen, and come in when you know it | adult does it again and again, even and not too fast: {loop} | when child is in, get softer and stop: does child go on? | listen for about four rounds | then: how does it go? say it or do it once",
+   "watch": [
+    {
+     "see": "comes in after some rounds and carries on alone",
+     "means": "may have found the part that repeats",
+     "next": "child changes one thing in it, you find it out"
+    },
+    {
+     "see": "comes in, stops when you stop",
+     "means": "may lean on you | common",
+     "next": "stop only every second time; come back in at once"
+    },
+    {
+     "see": "does the right sounds, runs them together without the wait",
+     "means": "may have the sounds, not yet the gap",
+     "next": "breathe in loudly in the wait, or nod"
+    },
+    {
+     "see": "plays own thing",
+     "means": "is making music",
+     "next": "join child's; is there something in it that repeats?"
+    },
+    {
+     "see": "only watches or listens",
+     "means": "that may be how child learns it",
+     "next": "go on a bit; ask again another day"
+    }
+   ],
+   "safety": "not loud close to an ear | clear floor for stamping"
+  },
+  {
+   "id": "something-was-different",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "loop": "pat, pat, clap, wait",
+      "change": "another last sound: pat, pat, stamp",
+      "ans": "the last sound was different; most people would still know it again"
+     },
+     {
+      "loop": "tap, tap, tap, wait",
+      "change": "one tap too few",
+      "ans": "there was one less; most people would still know it again"
+     },
+     {
+      "loop": "clap, pat, pat, wait",
+      "change": "all of it very softly",
+      "ans": "it was the same, only quiet; it is still the same part"
+     },
+     {
+      "loop": "clap, pat, pat, wait",
+      "change": "all of it twice as slowly",
+      "ans": "it was the same, only slow; it is still the same part"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "child looks away or closes eyes if child likes | first four rounds just the same: {loop}",
+   "ask": "say: this goes round and round; put your hand up when something is different | four rounds the same, then one with {change}, then go on as before | ask: what was different? do it for me | then: was it still the same piece? | {ans}",
+   "watch": [
+    {
+     "see": "hand up at that round, shows what changed",
+     "means": "may be holding the part in mind and comparing",
+     "next": "two changes in a longer row; or child changes, you listen"
+    },
+    {
+     "see": "hand up, cannot say what",
+     "means": "heard that something was off",
+     "next": "do the two one after the other: this, and this"
+    },
+    {
+     "see": "hand up again and again",
+     "means": "may be guessing, or likes to",
+     "next": "say: do it only when it is not the same; go slower"
+    },
+    {
+     "see": "notices nothing",
+     "means": "may be drifting along, or the change is too small",
+     "next": "make it bigger: one round very loud on the table"
+    },
+    {
+     "see": "says: you did it wrong",
+     "means": "noticed it",
+     "next": "say: I did it on purpose; what did I do?"
+    }
+   ],
+   "safety": "not loud close to an ear"
+  },
+  {
+   "id": "sounds-that-go-round",
+   "can": "world",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "beside a washing machine that is running",
+      "hear": "swishing, a stop, swishing again"
+     },
+     {
+      "where": "on a walk",
+      "hear": "your own steps, a bird that says the same thing again, wheels over the cracks"
+     },
+     {
+      "where": "in a bus, or in a car parked outdoors",
+      "hear": "the turn signal, the wipers"
+     },
+     {
+      "where": "in the kitchen",
+      "hear": "a drip into a bowl, a spoon going round in an empty pot on the table, a clock"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "listen {where} | listen yourself first: does something repeat? if not, choose another | things to hear there: {hear}",
+   "ask": "say: let us listen; is there something that comes again and again? | wait, listen for as long as child likes | ask: how does it go? do it with your mouth or hands | then both play it together, a few rounds | ask: is it always just the same?",
+   "watch": [
+    {
+     "see": "finds one and plays it",
+     "means": "may hear the part that repeats in everyday sound",
+     "next": "ask: could we sing or dance to that?"
+    },
+    {
+     "see": "names a sound that comes only once",
+     "means": "is listening well",
+     "next": "say: a dog, yes; does it come again in the same way?"
+    },
+    {
+     "see": "names the thing, not its sound",
+     "means": "knows where it comes from",
+     "next": "ask: and how does it go?"
+    },
+    {
+     "see": "does not like the noise",
+     "means": "may be too loud for child",
+     "next": "go further off, or choose a quiet one"
+    }
+   ],
+   "safety": "washing machine: door stays shut | kitchen: away from the stove and hot pots | outdoors: hold hands near roads | in a car: child buckled in, and the driver does not play along | never run a car engine in a garage, also with the door open: carbon monoxide"
+  },
+  {
+   "id": "a-sock-for-each-part",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "three",
+      "parts": "1: Twinkle, twinkle, little star, how I wonder what you are; 2: Up above the world so high, like a diamond in the sky; 3: Twinkle, twinkle, little star, how I wonder what you are",
+      "ans": "1 and 3 are the same, 2 is different",
+      "song": "Twinkle, Twinkle, Little Star"
+     },
+     {
+      "k": "four",
+      "parts": "1: Are you sleeping? 2: Are you sleeping? 3: Brother John; 4: Brother John",
+      "ans": "1 and 2 are the same, 3 and 4 are the same",
+      "song": "the first half of Are You Sleeping, English words to the French song Frère Jacques"
+     },
+     {
+      "k": "four",
+      "parts": "1: la la la, going up; 2: boom, boom; 3: la la la, going up; 4: boom, boom",
+      "ans": "1 and 3 are the same, 2 and 4 are the same",
+      "song": "a made-up one"
+     }
+    ]
+   },
+   "materials": "a pile with at least four socks, four spoons, four plastic cups and four sheets of paper",
+   "setup": "the song: {song}, in {k} parts: {parts} | sing these parts once right through",
+   "ask": "say: we lay the song on the floor; parts that sound the same get the same thing | sing part 1; child lays something down | sing part 2; ask: the same as before, or something new? | go on, left to right | then point along the row and sing it | answer: {ans}",
+   "watch": [
+    {
+     "see": "lays the same thing for the same part",
+     "means": "may hear how the song is built",
+     "next": "change the row; can you sing it that way?"
+    },
+    {
+     "see": "something new for each part",
+     "means": "may go by the words or simply by what comes next",
+     "next": "hum the two parts one after the other, with no words"
+    },
+    {
+     "see": "the same thing for all",
+     "means": "it is one song, quite true",
+     "next": "sing only the first two parts"
+    },
+    {
+     "see": "asks to hear it again",
+     "means": "a good way",
+     "next": "sing the two parts child wants to compare"
+    }
+   ],
+   "safety": "socks not over a face"
+  },
+  {
+   "id": "can-they-guess-what-comes",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "stuff": [
+      "a plastic bowl and a wooden spoon",
+      "only hands and feet",
+      "a cardboard box to tap and scratch"
+     ],
+     "who": [
+      "you, with your back turned",
+      "someone on the phone",
+      "someone at home who has not heard it"
+     ]
+    }
+   },
+   "materials": "{stuff}",
+   "setup": "child makes the music, somebody else guesses: {who}",
+   "ask": "say: make up something short that goes round and round, so that they can guess what comes next | child tries it out first | play it three times round, then stop in the middle | the other one guesses and plays or says the next sound | ask child: was that right? | then swap",
+   "watch": [
+    {
+     "see": "keeps it the same, and it can be guessed",
+     "means": "may know that repeating makes it possible to guess",
+     "next": "a surprise at the end: how do they look?"
+    },
+    {
+     "see": "something else each time round",
+     "means": "free playing, music too; it cannot be guessed",
+     "next": "ask: which bit do you like best? only that, again and again"
+    },
+    {
+     "see": "very long",
+     "means": "hard to keep, also for you",
+     "next": "say: just two or three sounds"
+    },
+    {
+     "see": "does not want to be listened to",
+     "means": "may like to play alone",
+     "next": "let it be; another day child may choose who listens"
+    }
+   ],
+   "safety": "nothing glass | no small loose things for a child under 3 or one who mouths things | not loud close to an ear"
+  }
+ ],
+ "left_out": {
+  "lines and events that come back in a told story": "repetition-and-patterns has them",
+  "rows of things, what is the unit, naming patterns": "the ab, abc and simple-repeating-patterns topics have them",
+  "keeping two parts going at once": "rhythm-with-body has it",
+  "leading a taking-turns beat and catching the adult's slip": "simple-ab-patterns has it",
+  "any screen task": "no sound game for this yet; row games in pictures belong to the math topics"
+ }
+}

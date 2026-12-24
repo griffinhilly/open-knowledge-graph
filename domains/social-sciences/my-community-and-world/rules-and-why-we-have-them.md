@@ -22,61 +22,83 @@ status: draft
 # Rules and Why We Have Them
 
 ## Core Idea
-Rules are agreements about how people should behave. We have rules to keep people safe, to make things fair, and to help groups work together smoothly. Every group — families, classrooms, sports teams, and communities — has rules. Without rules, it would be hard to get along, stay safe, or know what to expect.
+Good rules keep people safe, make things fair or help many people do something together. Grown-ups have rules as well. Sometimes a more important reason comes first. A rule can be unfair, and rules can be changed. No rule can make you keep a secret about being hurt, or do something dangerous.
 
 ## How It's Best Learned
-Brainstorm classroom rules together and discuss why each one matters. Play a game first without rules, then with rules, and compare the experience. Read stories about what happens when rules are ignored. Have children suggest rules for an imaginary new classroom and explain their reasoning.
+1. Play a quick game such as tic-tac-toe with one rule missing: each may draw as many as they like. What happens?
+2. Say what the rule was for.
+3. Write a rule for ten children and two swings. Say what to do, not only what not to do.
+4. Test it with a small child, somebody in a hurry and somebody who cannot see well. Is it fair to each?
+5. Find a case in which one should not follow it.
+6. With a grown-up you trust, choose one rule at home or in a game that is not about safety. Say what it is for, what does not work and what you propose. Try it for a week.
+
+Stuck? Ask: what would go wrong first without this rule?
+
+Rules about streets, fire, water, medicine and the internet stay. If somebody says that you must keep a secret about being hurt, tell a grown-up you trust. If it is somebody at home, tell a teacher, a school nurse or another grown-up. If the first one does not help, tell the next. In the United States you can also call 1-800-422-4453, day or night.
 
 ## Common Misconceptions
-- Children may think rules exist only to punish people, rather than to protect and help everyone.
-- Some children believe rules are unfair because they limit what you can do, without seeing how rules protect them.
-- Children may think only children have to follow rules, not realizing that adults follow rules too.
+- You may think rules are only for children. (Drivers, bosses and players have them. A rule that only others keep is not much of a rule.)
+- You may think a rule holds whatever happens. (An ambulance may pass a red light with care. One may shout in a library when it burns.)
+- You may think a rule must be fair, for it is a rule. (Until 1960 the city of Greenville, South Carolina, kept its main library for white people only.)
+- You may think one just breaks a rule one does not like. (Ask what it is for, propose a better one and find others.)
+- You may think without rules all are free. (Then the strongest often decides.)
+- You may think I must keep a secret if a grown-up calls it a rule. (No. Tell a grown-up you trust, today. You have done nothing wrong. If the first one does not help, tell another.)
 
 ## Questions
 
 ```yaml
-- question: "Why do we have rules?"
+- question: "What is the main reason for this rule: “The one who cuts the cake chooses last”?"
   type: multiple-choice
-  options:
-    - "To punish people for having fun"
-    - "To keep people safe, make things fair, and help groups work together"
-    - "Because grown-ups like telling kids what to do"
-    - "Only schools need rules"
+  options: ["It keeps people safe.", "It makes things fair.", "It saves time."]
   answer: 1
-  explanation: "Rules exist to keep people safe, make things fair, and help groups work smoothly. A rule like 'walk in the hallway' keeps you from getting hurt. A rule like 'take turns' makes sure everyone gets a chance. Rules are tools for living together, not punishments."
+  explanation: "Whoever cuts will try to make the pieces equal."
 
 - question: "Only children have to follow rules. Adults can do whatever they want."
   type: true-false
   answer: false
-  explanation: "Adults follow rules too. Drivers follow traffic rules, employees follow workplace rules, and everyone follows laws. Rules apply to people of all ages because everyone needs to stay safe and get along with others."
+  explanation: "Drivers stop at red, and people at work have rules too. A rule that only children had to keep would not be fair."
 
-- question: "Give an example of a rule and explain why it is important."
+- question: "Choose a rule. What would go wrong first without it?"
   type: short-answer
-  answer: "One example is 'raise your hand before speaking in class.' This rule is important because if everyone talked at the same time, nobody could hear anything and the teacher could not teach. Taking turns speaking makes sure everyone gets a chance to share their ideas."
-  explanation: "A good answer names a specific rule and clearly explains how it helps people — whether by keeping them safe, making things fair, or helping a group work together."
+  answer: "“Stop at red.” Cars from the side would hit you. It keeps people safe."
+  explanation: "A good answer names the rule and says whether it is for safety, for fairness or for doing things together."
 
 - question: "What would most likely happen if a soccer game had no rules?"
   type: multiple-choice
   options:
     - "Everyone would have more fun"
-    - "The game would be perfectly fair"
-    - "There would be arguments and confusion because nobody would agree on what is allowed"
+    - "The game would be perfectly fair to everybody"
+    - "Players would argue about what is allowed"
     - "Nothing would change"
   answer: 2
-  explanation: "Without rules, a soccer game would quickly turn into confusion and arguments. Could someone pick up the ball? How do you score? When does the game end? Rules give structure so everyone knows how to play and what counts as fair."
+  explanation: "May one use hands? What counts as a goal? When is the game over? Without rules, nobody can say who is right."
 
-- question: "Rules help make things fair for everyone in a group."
+- question: "A rule is always fair, because it is a rule."
   type: true-false
-  answer: true
-  explanation: "One of the main purposes of rules is fairness. Rules like 'take turns' and 'share materials' make sure that everyone gets an equal chance. Without these rules, some people might take everything for themselves, and others would get nothing."
+  answer: false
+  explanation: "In 1960 the main library in Greenville, South Carolina, was only for white people. Eight Black students sat down there to read and were arrested, and a lawyer went to court for them. The city first closed its libraries for everybody. Two months after the arrest it opened them to all. It took brave people to change the rule."
 ```
 
 ## Explainer
 
-Imagine playing a board game where nobody agreed on the rules. One person says they get three turns in a row. Another person changes the rules whenever they are losing. Someone else just makes up new rules as they go. That does not sound like much fun, does it? That is exactly why **rules** exist — to make sure everyone knows what to expect and what is fair.
+Think of tic-tac-toe in which one may draw three at once. It is over at once.
 
-**Rules** are agreements about how people should behave in a group. Your family probably has rules — like cleaning up after yourself or being respectful at the dinner table. Your classroom has rules — like raising your hand and listening when others speak. Sports have rules, board games have rules, and your community has rules too. Rules are everywhere because they are necessary whenever people are together.
+Many rules keep people safe: seat belts, no diving in shallow water, washing hands before cooking, red lights, keeping away from the hot stove, carrying scissors point down, life jackets.
 
-Rules serve three main purposes. First, rules keep people **safe**. The rule about not running in the hallway prevents collisions and falls. Traffic rules keep drivers, cyclists, and pedestrians from crashing into each other. Second, rules make things **fair**. Taking turns in a game means everyone gets to play. Third, rules help groups **work together smoothly**. If students all shouted answers without raising their hands, the classroom would be chaos and nobody would learn anything.
+Many make things fair: three turns each, one cookie each first, the one who cuts chooses last, teams of the same size, drawing lots, no peeking, one starting line.
 
-You might sometimes feel frustrated by rules, especially when a rule stops you from doing something you want to do. But try to think about the rule from everyone's perspective. A rule against cutting in line means you have to wait — but it also means nobody cuts in front of you. Most rules protect you just as much as they limit you. And here is something interesting: the best rules are made **together**. When a group discusses and agrees on rules, everyone understands why the rules exist and is more willing to follow them.
+Many help people do something together: books in the order of the alphabet, whispering in the library, saying your name on the radio, the choir leader's sign, dates on pages, trash day, silent phones.
+
+Many rules do two of these.
+
+There are exceptions. An ambulance at a red light drives with care. You may shout when something burns.
+
+Homes differ. In one, shoes come off. In another, they stay on. As a guest, look and ask.
+
+Grown-ups have rules too: where to park, paying the meter, wearing a badge at work. The boss washes hands as well.
+
+A rule can be unfair. In 1960 the main library in Greenville, South Carolina, was only for white people. Eight Black students sat down there to read. They were arrested, and a lawyer went to court for them. The city first closed its libraries for everybody rather than share them. Two months after the arrest it opened them to all.
+
+To change a rule, ask what it is for and what does not work. Ask those whom it touches. Then propose and try.
+
+One thing is never a rule: keeping a secret about being hurt or touched, or doing something dangerous. Say no and go away if you can. Tell a grown-up you trust, today or later. If the first one does not help, tell another one. It is not your fault, also when you could not say no.

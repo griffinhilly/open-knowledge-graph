@@ -1,0 +1,123 @@
+{
+ "title": "Everyone grows differently",
+ "intro": "Your child is learning that healthy bodies come in many sizes and grow at different speeds. Size does not tell how old, strong, clever or healthy someone is.",
+ "errors": {},
+ "tasks": {
+  "two-lines": {
+   "title": "Two lines",
+   "materials": "Squared paper and two colored pencils.",
+   "setup": "Two made-up friends, with heights in centimeters at ages 6, 8, 10, 12, 14, 16 and 18. {a}. {b}. Your child draws a line for each.",
+   "say": "Say, \"Tell me their story.\" Ask, \"At which age would you have guessed wrong about later? What did their heights not tell anyone?\" What happened: {end}.",
+   "watch": [
+    {
+     "see": "Says you could not have known from one age.",
+     "means": "Your child sees that it takes time.",
+     "next": "Ask, \"What would you have told them when they were ten?\""
+    },
+    {
+     "see": "Says the tall one won.",
+     "means": "It sounds like a race.",
+     "next": "Say, \"There is nothing to win. What were the two friends good at? Make it up.\""
+    },
+    {
+     "see": "Talks about being tall or small themselves.",
+     "means": "It is about your child now.",
+     "next": "Listen first. Say, \"Thank you for telling me. What is that like?\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use made-up friends only. Do not draw a line for your child, a brother, a sister or a classmate. Make no remarks about anybody's body."
+  },
+  "when-someone-says-it": {
+   "title": "When someone says it",
+   "materials": "Two toys or two paper figures.",
+   "setup": "One figure says to the other, \"{remark}.\"",
+   "say": "Ask, \"How might that feel? It can be more than one thing. What could the other one say or do? And a third one who hears it?\" Try two or three ways and let your child choose the one they like. Some ways: {ways}.",
+   "watch": [
+    {
+     "see": "Finds words.",
+     "means": "Your child has a way to use one day.",
+     "next": "Ask, \"What if they say it again tomorrow?\""
+    },
+    {
+     "see": "Laughs along with the remark.",
+     "means": "That is often easiest.",
+     "next": "Say, \"Laughing is one way. Is there also a way that makes it stop?\""
+    },
+    {
+     "see": "Says it was meant kindly.",
+     "means": "It can be, and still sting.",
+     "next": "Ask, \"What could one say about a person instead of about the body?\""
+    },
+    {
+     "see": "Says, that happened to me.",
+     "means": "Your child trusts you.",
+     "next": "Listen and ask what would help. If it goes on at school, a grown-up there has to know."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Do not ask your child to tell a painful event. Make no figure look like someone you know."
+  },
+  "fits-more-people": {
+   "title": "Fits more people",
+   "materials": "Paper and a pencil.",
+   "setup": "Look at {thing}, at home or in your mind.",
+   "say": "Ask, \"For whom is it just right? For whom not?\" Then, \"Change it, or invent something, so that more people can use it. Draw it.\" Any idea counts, also a funny one.",
+   "watch": [
+    {
+     "see": "Thinks of people who are not like them.",
+     "means": "Your child sees that the thing can be the trouble, not the body.",
+     "next": "Ask, \"Whom could we ask if it works?\""
+    },
+    {
+     "see": "Says small people should just wait until they grow.",
+     "means": "Some never will be tall.",
+     "next": "Say, \"Many grown-ups are small, or sit in a wheelchair. What about them?\""
+    },
+    {
+     "see": "Makes one for each size.",
+     "means": "That is one good way.",
+     "next": "Ask, \"Is there one that can change its size?\""
+    }
+   ],
+   "safety": "Only draw it. Do not climb on furniture to test."
+  },
+  "one-packet-many-speeds": {
+   "title": "One packet, many speeds",
+   "materials": "Six {seed} from one packet, a pot or cup with holes, bought potting soil, a saucer and water.",
+   "setup": "Push the seeds in on the same day, at the same depth, and give all the same light and water. Look every two days for {days}.",
+   "say": "Ask, \"Did they all come up on one day? Are they all the same size? They came from the same packet and got the same things, so why? Which one is the right one?\" None is; each seed is a little different inside. Then ask, \"What is the same with people, and what is not?\" A plant that stays small may lack light, but with people nobody can tell from looking.",
+   "watch": [
+    {
+     "see": "Says they are different inside.",
+     "means": "Your child sees that the same care does not make things the same.",
+     "next": "Ask, \"What else could differ?\""
+    },
+    {
+     "see": "Picks a favorite, or feels sorry for the smallest.",
+     "means": "It is a kind feeling.",
+     "next": "Let your child look after it, and do not call it weak."
+    },
+    {
+     "see": "Some never come up.",
+     "means": "That happens in every packet.",
+     "next": "Say, \"Seeds are not people. Some seeds are too old or dry, that is all.\""
+    },
+    {
+     "see": "Says the last one will catch up.",
+     "means": "Perhaps, perhaps not.",
+     "next": "Wait and see. Both are fine."
+    }
+   ],
+   "safety": "Use seeds from a packet meant for eating or growing at home, and do not eat them. Seeds are a choking risk for a child under 3 or one who mouths things. Swelling seeds never go in a nose or ear. Use bought soil, wash hands after and wipe up water."
+  }
+ }
+}

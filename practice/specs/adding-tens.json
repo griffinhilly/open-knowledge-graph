@@ -1,0 +1,537 @@
+{
+ "topic": "adding-tens",
+ "understand": {
+  "ones": "adding tens leaves the single ones as they are",
+  "tens": "20 is two tens, so it joins the tens; 2 is two ones, so it joins the ones",
+  "chart": "on a chart with ten numbers in a row, one row down is ten more"
+ },
+ "can": {
+  "predict": {
+   "claim": "produce",
+   "does": "tells the new number before counting, with the ones out of sight"
+  },
+  "chart": {
+   "claim": "transfer",
+   "does": "finds the numbers below on a torn piece of a number chart"
+  },
+  "tell": {
+   "claim": "explain",
+   "does": "tells the difference between adding 2 and adding 20"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds and mends a slip in adding tens"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "adds and takes away tens in a story about ages"
+  },
+  "screen": {
+   "claim": "recognize",
+   "does": "finds the total of two amounts shown in rods of ten and single blocks"
+  }
+ },
+ "errors": {
+  "one-ten-off": {
+   "looks": "picks a number ten too big or ten too small",
+   "suggests": "may have slipped while counting the rods, or, if it is the first number again, may have left out the second group",
+   "next": "count the rods of both groups by tens, touching each one"
+  },
+  "loses-the-ones": {
+   "looks": "picks the tens only",
+   "suggests": "may have stopped after the rods",
+   "next": "ask what the single blocks still add"
+  },
+  "adds-tens-to-the-ones": {
+   "looks": "adds each rod as one",
+   "suggests": "may count a rod as one and not as ten",
+   "next": "lay ten single blocks beside a rod, and count the rods by tens"
+  },
+  "adds-to-both-digits": {
+   "looks": "adds the number of rods to the tens and to the ones",
+   "suggests": "may work with digits and not with blocks",
+   "next": "build both numbers, and ask what the second one brings: rods, single blocks or both"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-ones-are-asleep",
+   "can": "predict",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 23,
+      "k": "2 strips",
+      "kk": 20,
+      "at": "2 strips",
+      "o": "3 squares",
+      "s": 43,
+      "ten": 40,
+      "wrong": 25
+     },
+     {
+      "a": 35,
+      "k": "1 strip",
+      "kk": 10,
+      "at": "3 strips",
+      "o": "5 squares",
+      "s": 45,
+      "ten": 40,
+      "wrong": 36
+     },
+     {
+      "a": 46,
+      "k": "3 strips",
+      "kk": 30,
+      "at": "4 strips",
+      "o": "6 squares",
+      "s": 76,
+      "ten": 70,
+      "wrong": 49
+     },
+     {
+      "a": 14,
+      "k": "5 strips",
+      "kk": 50,
+      "at": "1 strip",
+      "o": "4 squares",
+      "s": 64,
+      "ten": 60,
+      "wrong": 19
+     },
+     {
+      "a": 51,
+      "k": "2 strips",
+      "kk": 20,
+      "at": "5 strips",
+      "o": "1 square",
+      "s": 71,
+      "ten": 70,
+      "wrong": 53
+     },
+     {
+      "a": 38,
+      "k": "4 strips",
+      "kk": 40,
+      "at": "3 strips",
+      "o": "8 squares",
+      "s": 78,
+      "ten": 70,
+      "wrong": 42
+     }
+    ]
+   },
+   "materials": "{at} and {k} more, and two spare strips, each strip ten squares long, squares marked | ten single squares of the same size; the number needs {o} | a cloth",
+   "setup": "build {a}: {at} and {o} | child tells the number | cover only the single squares with the cloth: they are asleep",
+   "ask": "say: I add {k}; that is {kk} more | ask before anybody counts: what number is it now? how do you know? | then lift the cloth and count | answer: {s}; the ones under the cloth stayed the same",
+   "watch": [
+    {
+     "see": "says {s}, tells that the ones did not change",
+     "means": "may add tens to tens",
+     "next": "ask: and with one strip more? and one more still?"
+    },
+    {
+     "see": "says {ten}",
+     "means": "may forget the ones that are out of sight",
+     "next": "ask: who is still asleep under the cloth?"
+    },
+    {
+     "see": "says {wrong}",
+     "means": "may count each new strip as one",
+     "next": "lay ten single squares along one strip"
+    },
+    {
+     "see": "counts on by ten from {a}",
+     "means": "a good way",
+     "next": "ask: which part of the number did you keep saying?"
+    },
+    {
+     "see": "wants to count everything first",
+     "means": "sure is sure",
+     "next": "let child count, then add one more strip and ask again"
+    }
+   ],
+   "safety": "paper squares: choking risk under 3 or if child mouths things | cloth: nothing over a face | adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "torn-number-chart",
+   "can": "chart",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 14,
+      "l": 13,
+      "m": 15,
+      "a": 24,
+      "b": 34,
+      "wl": 23,
+      "wm": 25,
+      "w": 17
+     },
+     {
+      "n": 23,
+      "l": 22,
+      "m": 24,
+      "a": 33,
+      "b": 43,
+      "wl": 32,
+      "wm": 34,
+      "w": 26
+     },
+     {
+      "n": 35,
+      "l": 34,
+      "m": 36,
+      "a": 45,
+      "b": 55,
+      "wl": 44,
+      "wm": 46,
+      "w": 38
+     },
+     {
+      "n": 46,
+      "l": 45,
+      "m": 47,
+      "a": 56,
+      "b": 66,
+      "wl": 55,
+      "wm": 57,
+      "w": 49
+     },
+     {
+      "n": 58,
+      "l": 57,
+      "m": 59,
+      "a": 68,
+      "b": 78,
+      "wl": 67,
+      "wm": 69,
+      "w": 61
+     },
+     {
+      "n": 67,
+      "l": 66,
+      "m": 68,
+      "a": 77,
+      "b": 87,
+      "wl": 76,
+      "wm": 78,
+      "w": 70
+     }
+    ]
+   },
+   "materials": "paper with three rows of three squares | pencil",
+   "setup": "say how a number chart goes: ten numbers in each row, 1 to 10, below it 11 to 20 | this is a small piece torn out of the middle | adult writes in the top row: {l}, {n}, {m} | the other squares are empty",
+   "ask": "ask: which number is right under {n}? and under that one? how do you know? | then fill in the rest | answer: {a}, then {b} | middle row: {wl}, {a}, {wm}",
+   "watch": [
+    {
+     "see": "writes {a}, then {b}, tells that it is ten more each time",
+     "means": "may see a row as ten",
+     "next": "ask: what was right above {n}?"
+    },
+    {
+     "see": "writes {w} under {n}, going on in the next row",
+     "means": "right for a chart with only three in a row | may have missed that a piece is torn off",
+     "next": "draw the missing squares at the sides, up to ten in a row; count along"
+    },
+    {
+     "see": "counts on ten one by one",
+     "means": "right, and slower",
+     "next": "ask: which digit has changed? which has not?"
+    },
+    {
+     "see": "fills in the squares beside the numbers first",
+     "means": "a good way too",
+     "next": "ask: what do you notice when you look down?"
+    }
+   ],
+   "safety": "pencil: used sitting down"
+  },
+  {
+   "id": "two-or-twenty",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 34,
+      "k": 2,
+      "K": 20,
+      "x": 36,
+      "y": 54
+     },
+     {
+      "a": 45,
+      "k": 3,
+      "K": 30,
+      "x": 48,
+      "y": 75
+     },
+     {
+      "a": 52,
+      "k": 4,
+      "K": 40,
+      "x": 56,
+      "y": 92
+     },
+     {
+      "a": 61,
+      "k": 3,
+      "K": 30,
+      "x": 64,
+      "y": 91
+     },
+     {
+      "a": 23,
+      "k": 5,
+      "K": 50,
+      "x": 28,
+      "y": 73
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "agree: a long line is ten, a dot is one | child draws {a}, two times, one beside the other",
+   "ask": "say: add {k} to the first one, and {K} to the second one | ask: will they come out the same? what do you have to draw for each? | then: which digit has changed in the first one? which in the second? | answer: {a} and {k} make {x}; {a} and {K} make {y} | first one: the right digit; second one: the left digit",
+   "watch": [
+    {
+     "see": "draws dots for {k}, lines for {K}, tells which digit changes",
+     "means": "may know that the two are added in different places",
+     "next": "ask: what must I add to {a} so that both digits change? | many answers work, such as 11"
+    },
+    {
+     "see": "draws the same for both",
+     "means": "may see the {k} and pass over the 0",
+     "next": "ask: how many dots would {K} be? how many lines is that?"
+    },
+    {
+     "see": "draws {K} dots",
+     "means": "right amount, a lot of work",
+     "next": "ring ten dots, change the ring into one line"
+    },
+    {
+     "see": "draws it right, not sure about the digits",
+     "means": "the drawing comes first",
+     "next": "write {a}, {x} and {y} one below the other: where do they differ?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-toy-adds-tens",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "a soft toy",
+      "a sock puppet"
+     ]
+    },
+    "rows": [
+     {
+      "a": 23,
+      "b": 50,
+      "x": 78,
+      "ans": "it is 73; Toy added the 5 to both digits",
+      "odd": "agrees with Toy",
+      "oddm": "may not have checked, or may add in the same way"
+     },
+     {
+      "a": 46,
+      "b": 30,
+      "x": 49,
+      "ans": "it is 76; Toy added three ones, not three tens",
+      "odd": "agrees with Toy",
+      "oddm": "may not have checked, or may add in the same way"
+     },
+     {
+      "a": 52,
+      "b": 40,
+      "x": 92,
+      "ans": "Toy is right: 92",
+      "odd": "says that Toy is wrong",
+      "oddm": "toys are often wrong in games, so it is easy to say so"
+     },
+     {
+      "a": 27,
+      "b": 20,
+      "x": 40,
+      "ans": "it is 47; Toy left out the seven ones",
+      "odd": "agrees with Toy",
+      "oddm": "may not have checked, or may add in the same way"
+     },
+     {
+      "a": 63,
+      "b": 10,
+      "x": 64,
+      "ans": "it is 73; Toy added one, not ten",
+      "odd": "agrees with Toy",
+      "oddm": "may not have checked, or may add in the same way"
+     },
+     {
+      "a": 35,
+      "b": 60,
+      "x": 95,
+      "ans": "Toy is right: 95",
+      "odd": "says that Toy is wrong",
+      "oddm": "toys are often wrong in games, so it is easy to say so"
+     }
+    ]
+   },
+   "materials": "{who} | paper and pencil",
+   "setup": "adult writes {a} + {b} and, as if Toy had done it, {x}",
+   "ask": "toy says: {a} and {b} more, that makes {x} | ask: is that right? how can you check? | if not: what did Toy do? | answer: {ans}",
+   "watch": [
+    {
+     "see": "tells whether it is right and shows why",
+     "means": "may think in tens and ones",
+     "next": "child makes the next one for Toy, right or wrong"
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "draw {a} with lines and dots, add the lines for {b}, count again"
+    },
+    {
+     "see": "works it out alone first, then compares",
+     "means": "a good way to check",
+     "next": "ask: which digit has to stay the same?"
+    },
+    {
+     "see": "knows whether it is right, cannot show why",
+     "means": "showing why is harder than finding the number",
+     "next": "draw {a} in lines and dots, add the lines for {b}; ask: which digit has to change?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-old-will-they-be",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 27,
+      "p": "a bus driver",
+      "x": 37,
+      "y": 47,
+      "z": 57,
+      "q": 17
+     },
+     {
+      "a": 35,
+      "p": "a teacher",
+      "x": 45,
+      "y": 55,
+      "z": 65,
+      "q": 25
+     },
+     {
+      "a": 41,
+      "p": "a baker",
+      "x": 51,
+      "y": 61,
+      "z": 71,
+      "q": 31
+     },
+     {
+      "a": 58,
+      "p": "a neighbor",
+      "x": 68,
+      "y": 78,
+      "z": 88,
+      "q": 48
+     },
+     {
+      "a": 62,
+      "p": "a grandparent",
+      "x": 72,
+      "y": 82,
+      "z": 92,
+      "q": 52
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "talk while walking, eating or waiting | the people are made up",
+   "ask": "say: {p} is {a} years old | ask: how old in ten years? in twenty years? in thirty? | then: how old was this person ten years ago? | answer: {x}, {y}, {z}; ten years ago: {q}",
+   "watch": [
+    {
+     "see": "tells the ages, keeps the last digit",
+     "means": "may add tens in the head",
+     "next": "ask about somebody you both know, in ten years"
+    },
+    {
+     "see": "counts up year by year",
+     "means": "right, and slow",
+     "next": "ask: what will the last digit be? why?"
+    },
+    {
+     "see": "goes up when asked about ten years ago",
+     "means": "ago is one more thing to think of",
+     "next": "ask: was this person older or younger then?"
+    },
+    {
+     "see": "gets the first one, loses track later",
+     "means": "many steps in the head",
+     "next": "use fingers: one finger for each ten years"
+    },
+    {
+     "see": "laughs, or talks about being old or about dying",
+     "means": "a good talk; a thought about dying is fair, not a slip",
+     "next": "answer in plain words, go on when child wants to"
+    }
+   ],
+   "safety": "on a walk: away from traffic"
+  },
+  {
+   "id": "rods-and-blocks-together",
+   "can": "screen",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "blocksAdd",
+   "params": {
+    "kinds": [
+     "tens"
+    ],
+    "max": 99
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "counting by tens from any number, aloud": "skip-counting-by-10s-fluency",
+  "adding tens and ones together": "two-digit-addition-no-regrouping",
+  "totals of 100 and more": "a new place comes in | later topic"
+ }
+}

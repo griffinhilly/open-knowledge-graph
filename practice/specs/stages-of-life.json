@@ -1,0 +1,499 @@
+{
+ "topic": "stages-of-life",
+ "understand": {
+  "names": "baby, child, teenager, grown-up, old person are names that people give to parts of one long change",
+  "slow": "the birthday changes the number, not the body; the change is slow",
+  "on": "grown-ups go on changing and learning",
+  "not-size": "size, needing help or using a wheelchair does not say which stage someone is in",
+  "own": "people reach things at different ages, and some never do some of them; they are grown-ups all the same"
+ },
+ "can": {
+  "order": {
+   "claim": "recognize",
+   "does": "puts steps of a life in order"
+  },
+  "on": {
+   "claim": "recognize",
+   "does": "tells what goes on for life from what ends"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "uses age, not looks or skills, to think about a stage"
+  },
+  "line": {
+   "claim": "explain",
+   "does": "explains why the line between two stages is blurred"
+  },
+  "ask": {
+   "claim": "produce",
+   "does": "asks an older person good questions"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and ask what it does or where it belongs"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps in exactly the opposite order",
+   "suggests": "may have begun from the end, or read the question the other way round",
+   "next": "ask: what has to be there before anything else can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "has the steps in a mixed order",
+   "suggests": "may know the steps and not yet what leads to what; with three steps it can also be a guess",
+   "next": "tell it as a story: this happens, and because of that ..."
+  },
+  "birthday-does-it": {
+   "looks": "thinks the birthday or the party makes the change",
+   "suggests": "young children often think that parties make people older",
+   "next": "ask: what was different the morning after your last birthday?"
+  },
+  "size-is-age": {
+   "looks": "goes by size",
+   "suggests": "among small children size and age do go together",
+   "next": "think of a small grandmother and a tall teenager"
+  },
+  "needing-help-is-being-a-baby": {
+   "looks": "takes someone who needs help for a baby",
+   "suggests": "links babies with being fed and dressed",
+   "next": "say: needing help can happen at any age; a grown-up stays a grown-up"
+  },
+  "grown-ups-are-finished": {
+   "looks": "thinks grown-ups no longer change or learn",
+   "suggests": "from outside it looks so",
+   "next": "ask a grown-up what they learned this year"
+  },
+  "keeps-growing-up": {
+   "looks": "thinks a change of the early years goes on for ever",
+   "suggests": "may not know that it ends",
+   "next": "ask: do grown-ups go on losing baby teeth?"
+  }
+ },
+ "lines": {
+  "goes-on": "does this go on all through life, or does it end when a person is grown up?",
+  "goes-on.on": "this goes on in grown-ups too, for as long as they live",
+  "goes-on.ends": "this belongs to the years of growing up, and then it is finished",
+  "life": "put this life in order, starting with the youngest",
+  "life.why": "people get older in this order; not every life has all of these events, and ages differ",
+  "teeth": "put these in order, starting with the newborn",
+  "teeth.why": "first come the baby teeth, then they fall out one by one and grown-up teeth take their place",
+  "stage.tomorrow": "how much will her body change overnight?",
+  "stage.tomorrow.why": "the number changes in one day | the body changes slowly, over years",
+  "stage.party": "did he get a year older?",
+  "stage.party.why": "time makes us older, not the party",
+  "stage.small": "which one is the grown-up?",
+  "stage.small.why": "being grown up goes by age, not by height",
+  "stage.help": "is she a grown-up?",
+  "stage.help.why": "needing help does not change how old someone is | people of every age need help with something",
+  "stage.grandpa": "is he turning into a baby?",
+  "stage.grandpa.why": "he has a whole life behind him, and he wants to be spoken to like a grown-up",
+  "stage.swim": "can someone of that age still learn?",
+  "stage.swim.why": "it may take more time, but brains go on learning",
+  "stage.twins": "who is older?",
+  "stage.twins.why": "size does not tell age",
+  "stage.done": "what about his body now?",
+  "stage.done.why": "hair, skin, muscles and much else go on changing | only getting taller is over"
+ },
+ "tasks": [
+  {
+   "id": "one-life",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 8,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "life",
+      "steps": [
+       "A newborn drinks milk and sleeps a lot",
+       "A toddler learns to say two words together",
+       "A child starts second grade",
+       "A teenager is in high school",
+       "A young grown-up starts a job",
+       "A grandmother visits her grown grandchildren"
+      ]
+     },
+     {
+      "id": "teeth",
+      "steps": [
+       "No teeth can be seen",
+       "One small tooth shows in the gum",
+       "All twenty baby teeth are in",
+       "A front tooth is loose, the rest are firm",
+       "No baby teeth are left"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ends-or-goes-on",
+   "can": "on",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "goes-on",
+    "groups": {
+     "on": "goes on all through life",
+     "ends": "ends when grown up"
+    },
+    "items": [
+     {
+      "t": "the body gets energy from food",
+      "g": "on",
+      "e": {
+       "ends": "grown-ups-are-finished"
+      }
+     },
+     {
+      "t": "learning new things",
+      "g": "on",
+      "e": {
+       "ends": "grown-ups-are-finished"
+      }
+     },
+     {
+      "t": "making new blood cells",
+      "g": "on",
+      "e": {
+       "ends": "grown-ups-are-finished"
+      }
+     },
+     {
+      "t": "small cuts can heal",
+      "g": "on",
+      "e": {
+       "ends": "grown-ups-are-finished"
+      }
+     },
+     {
+      "t": "nails get longer",
+      "g": "on",
+      "e": {
+       "ends": "grown-ups-are-finished"
+      }
+     },
+     {
+      "t": "old skin rubs off and new skin forms",
+      "g": "on",
+      "e": {
+       "ends": "grown-ups-are-finished"
+      }
+     },
+     {
+      "t": "getting taller and taller",
+      "g": "ends",
+      "e": {
+       "on": "keeps-growing-up"
+      }
+     },
+     {
+      "t": "baby teeth fall out",
+      "g": "ends",
+      "e": {
+       "on": "keeps-growing-up"
+      }
+     },
+     {
+      "t": "long bones get longer",
+      "g": "ends",
+      "e": {
+       "on": "keeps-growing-up"
+      }
+     },
+     {
+      "t": "the voice breaks and gets deeper in puberty",
+      "g": "ends",
+      "e": {
+       "on": "keeps-growing-up"
+      }
+     },
+     {
+      "t": "the first grown-up teeth come in",
+      "g": "ends",
+      "e": {
+       "on": "keeps-growing-up"
+      }
+     },
+     {
+      "t": "shoe size goes up almost every year",
+      "g": "ends",
+      "e": {
+       "on": "keeps-growing-up"
+      }
+     },
+     {
+      "t": "the heart beats day and night",
+      "g": "on",
+      "e": {
+       "ends": "grown-ups-are-finished"
+      }
+     },
+     {
+      "t": "muscles get stronger with use",
+      "g": "on",
+      "e": {
+       "ends": "grown-ups-are-finished"
+      }
+     },
+     {
+      "t": "a broken bone can mend",
+      "g": "on",
+      "e": {
+       "ends": "grown-ups-are-finished"
+      }
+     },
+     {
+      "t": "making new friends",
+      "g": "on",
+      "e": {
+       "ends": "grown-ups-are-finished"
+      }
+     },
+     {
+      "t": "going through puberty",
+      "g": "ends",
+      "e": {
+       "on": "keeps-growing-up"
+      }
+     },
+     {
+      "t": "pants get too short every year",
+      "g": "ends",
+      "e": {
+       "on": "keeps-growing-up"
+      }
+     },
+     {
+      "t": "soft plates in the bones turn hard",
+      "g": "ends",
+      "e": {
+       "on": "keeps-growing-up"
+      }
+     },
+     {
+      "t": "gaps in the mouth fill with new front teeth",
+      "g": "ends",
+      "e": {
+       "on": "keeps-growing-up"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-stage",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "stage",
+    "items": [
+     {
+      "id": "tomorrow",
+      "show": "Lea turns thirteen tomorrow.",
+      "a": "Hardly at all",
+      "no": {
+       "It turns into a teenager's body": "birthday-does-it",
+       "Quite a lot": "birthday-does-it"
+      }
+     },
+     {
+      "id": "party",
+      "show": "Sam had no birthday party this year.",
+      "a": "Yes, all the same",
+      "no": {
+       "No, he has to wait for the next one": "birthday-does-it",
+       "No, not yet": "birthday-does-it"
+      }
+     },
+     {
+      "id": "small",
+      "show": "Ivo is thirty. His son is fourteen and taller than him.",
+      "a": "Ivo",
+      "no": {
+       "His son, because he is the tall one": "size-is-age",
+       "Neither, since they are not the same": "size-is-age"
+      }
+     },
+     {
+      "id": "help",
+      "show": "Aunt Vera is forty. She uses a wheelchair, and someone helps her get dressed.",
+      "a": "Yes, she just needs some help",
+      "no": {
+       "No, grown-ups do everything by themselves": "needing-help-is-being-a-baby",
+       "No, not really": "needing-help-is-being-a-baby"
+      }
+     },
+     {
+      "id": "grandpa",
+      "show": "Grandpa is ill and has to be fed.",
+      "a": "No, he is an old man who is ill",
+      "no": {
+       "Yes, old people go back to being babies": "needing-help-is-being-a-baby",
+       "Yes, everybody who is fed is a baby": "needing-help-is-being-a-baby"
+      }
+     },
+     {
+      "id": "swim",
+      "show": "Grandma wants to learn to swim. She is seventy.",
+      "a": "Yes, people learn all their lives",
+      "no": {
+       "No, learning stops when school is over": "grown-ups-are-finished",
+       "No, only children can": "grown-ups-are-finished"
+      }
+     },
+     {
+      "id": "twins",
+      "show": "Tom is a head taller than Ted.",
+      "a": "You cannot tell from that",
+      "no": {
+       "Tom, because he is so much taller": "size-is-age",
+       "Ted, the small one": "size-is-age"
+      }
+     },
+     {
+      "id": "done",
+      "show": "A cousin has just turned twenty-five and is fully grown.",
+      "a": "It goes on changing slowly",
+      "no": {
+       "It stays just as it is for ever": "grown-ups-are-finished",
+       "It gets a little taller each year": "keeps-growing-up"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-is-the-line",
+   "can": "line",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "two": "child and teenager",
+      "hint": "the word teenager goes by the number, from thirteen; puberty often begins earlier or later"
+     },
+     {
+      "two": "teenager and grown-up",
+      "hint": "in many countries the law says eighteen; the body and the brain go on changing after that"
+     },
+     {
+      "two": "grown-up and old person",
+      "hint": "no number fits all; ask three people and you get three answers"
+     }
+    ]
+   },
+   "materials": "a long strip of paper | pencil",
+   "setup": "write ages from 0 to 90 along the strip | think about {two}",
+   "ask": "say: draw the line between them. where exactly? | then ask someone else at home, or think of what a neighbor would say: same place? | ask: why is it hard? what changes at that line, and what does not? | answer: {hint}; the change is slow, so people have to agree on a line",
+   "watch": [
+    {
+     "see": "says the line is something people agree on",
+     "means": "may see that stages are names, not switches",
+     "next": "ask: why does a law need an exact age, when a body does not?"
+    },
+    {
+     "see": "puts it on a birthday and is quite sure",
+     "means": "that is how the words often work",
+     "next": "ask: what is different one day before it?"
+    },
+    {
+     "see": "goes by size, or by who has a job",
+     "means": "uses another sign",
+     "next": "ask: does that work for everyone you know?"
+    },
+    {
+     "see": "draws a wide band",
+     "means": "a very good answer",
+     "next": "ask: who might be in the middle of it?"
+    }
+   ],
+   "safety": "no remark on how grown up child or anybody else is"
+  },
+  {
+   "id": "ask-someone-older",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "about": "what they could do at your child's age"
+     },
+     {
+      "about": "something they learned as a grown-up"
+     },
+     {
+      "about": "how they noticed that they were no longer a child"
+     }
+    ]
+   },
+   "materials": "paper and pencil | an older person who likes to talk: family, neighbor, friend, in person or by phone, with you there",
+   "setup": "child makes three questions about {about}; begin them with how, what or why",
+   "ask": "say: ask, listen, and ask one more thing about the answer | after: what stayed the same in this person all along? what changed? what surprised you?",
+   "watch": [
+    {
+     "see": "asks a further question about the answer",
+     "means": "listens well",
+     "next": "ask: which question got the best story?"
+    },
+    {
+     "see": "gets only yes and no",
+     "means": "the questions begin with did or do",
+     "next": "turn one round: not did you like school, but what was school like?"
+    },
+    {
+     "see": "the person does not want to tell something",
+     "means": "has a right to that",
+     "next": "say thank you and ask about something else"
+    },
+    {
+     "see": "the talk turns to someone who has died",
+     "means": "comes up with older people",
+     "next": "stay near, let it be sad; no need to go on"
+    },
+    {
+     "see": "nobody older is at hand",
+     "means": "families differ",
+     "next": "use a book or film about a life, or ask yourself: you are older too"
+    }
+   ],
+   "safety": "someone you know, with you beside child | no private numbers, addresses or passwords in the notes"
+  }
+ ],
+ "left_out": {
+  "pictures of a person growing": "how-i-have-grown has the picture game",
+  "what ages belong to which stage": "differs by country and by person",
+  "death": "a talk for the right moment, not a task"
+ },
+ "sources": [
+  "https://informahealthcare.com/doi/full/10.1080/01650250444000108 (summary only: children's ideas about birthdays and getting older)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7062384 (summary only: children's ideas about change over a life)",
+  "https://www.healthychildren.org/English/ages-stages/gradeschool/puberty/Pages/Physical-Development-Whats-Normal-Whats-Not.aspx",
+  "https://www.nemours.org/kidshealth/parents/articles/growth-6-12.html"
+ ]
+}

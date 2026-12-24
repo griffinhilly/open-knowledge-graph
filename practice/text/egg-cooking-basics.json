@@ -1,0 +1,131 @@
+{
+ "title": "Cooking eggs",
+ "intro": "Your child is learning when an egg is ready, how heat changes it and why raw egg needs care. The tasks use pretend eggs, words and bottles. A grown-up handles raw eggs and does the cooking.",
+ "errors": {
+  "goes-by-the-look": {
+   "means": "Your child may think you can see heat, germs or danger.",
+   "next": "Ask, \"What can we not see here? How could we find out safely?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Look at a picture together and ask what it does."
+  },
+  "spreads-the-germs": {
+   "means": "Your child may go by what looks clean.",
+   "next": "Ask, \"What did that hand, plate or cloth touch before?\""
+  },
+  "more-is-better": {
+   "means": "Your child may think more always works better.",
+   "next": "Ask, \"What does the extra do to the thing itself?\""
+  },
+  "trusts-the-clock-only": {
+   "means": "Your child may think the pack is always right.",
+   "next": "Say, \"The clock says when to test. The food says when it is done.\""
+  }
+ },
+ "tasks": {
+  "ready-or-longer": {
+   "title": "Ready or cook longer?",
+   "about": "This checks whether your child can tell a finished egg from one that needs longer."
+  },
+  "egg-sense": {
+   "title": "Egg sense",
+   "about": "This checks whether your child can pick the step and knows why."
+  },
+  "boss-the-cook": {
+   "title": "Boss the cook",
+   "materials": "An empty cup, an empty bowl and a spoon. The egg is only pretend: your hand is empty.",
+   "setup": "You are the cook, and your child is the boss. The job: {job}. Do exactly what the boss says and no more. If a step is missing, act out what would happen.",
+   "say": "\"I am a cook who knows nothing. Tell me every step.\" A full list of orders: {orders}. Ask, \"Why low over the cup? Why into the cup first?\" (The yolk stays whole, and one bad egg or bit of shell spoils only the cup.) \"Why does the cook wash hands at the end?\" (Raw egg can carry germs.)",
+   "watch": [
+    {
+     "see": "Gives the steps in order and ends with washing.",
+     "means": "Your child may have the whole job in mind, not only the crack.",
+     "next": "Play a cook who makes one mistake, and let your child find it."
+    },
+    {
+     "see": "Forgets to look for shell.",
+     "means": "The crack feels like the end.",
+     "next": "Take a pretend bite and say, \"Crunch.\""
+    },
+    {
+     "see": "Asks to crack a real egg.",
+     "means": "That is a natural wish.",
+     "next": "Say, \"A real raw egg is my job for now. You know the order already.\""
+    }
+   ]
+  },
+  "what-did-the-heat-do": {
+   "title": "What did the heat do?",
+   "materials": "Paper and pencil.",
+   "setup": "Sit at the table. Say that a cook made an egg and wants advice. Read what is on the plate: {plate}.",
+   "say": "\"What did the heat do? Is it ready to eat?\" Likely cause: {cause}. Ask, \"What should the cook change?\" Answer: {change}. Your child draws the plate and writes one line of advice. Then swap: your child describes a plate, and you find the cause.",
+   "watch": [
+    {
+     "see": "Links what is on the plate with heat or time.",
+     "means": "Your child may understand what heat does to egg.",
+     "next": "Ask, \"What would very high heat do?\""
+    },
+    {
+     "see": "Says it is ready because it is brown.",
+     "means": "Brown shows only the outside.",
+     "next": "Ask, \"Does anything still run?\""
+    },
+    {
+     "see": "Would like the dry one best.",
+     "means": "Taste is not an error.",
+     "next": "Say, \"Then the cook knows what you like. It is safe, because nothing runs.\""
+    }
+   ]
+  },
+  "liquid-or-solid": {
+   "title": "Liquid or solid inside?",
+   "materials": "Two equal small plastic bottles. Fill one nearly full with cold water and pack the other full of dry rice, then screw both caps tight. Put a sock over each.",
+   "setup": "The bottles are pretend eggs: one is raw and liquid inside, one is cooked and solid. Your child does not know which is which. The test: {test}.",
+   "say": "\"No opening and no peeking. What do you notice? Which one is liquid inside?\" The clue: {clue}. Take the socks off to check. Then ask, \"A cook has two eggs in their shells and forgot which one is cooked. What could the cook try?\" (Spin them, stop them for a moment and let go. The raw one starts to turn again.)",
+   "watch": [
+    {
+     "see": "Says that something inside moves.",
+     "means": "Your child may picture liquid and solid.",
+     "next": "Ask, \"What would a bottle with frozen water do?\""
+    },
+    {
+     "see": "Guesses by weight.",
+     "means": "The two do weigh different amounts.",
+     "next": "Ask, \"What does it do when it moves?\""
+    },
+    {
+     "see": "Sees no difference.",
+     "means": "The spin may have been too slow, or the rice is loose.",
+     "next": "Pack the rice tighter and try again on a smooth floor."
+    }
+   ],
+   "safety": "Dry rice: choking risk for a child under 3 or one who mouths things. Keep the caps on."
+  }
+ },
+ "lines": {
+  "egg": "Is this egg ready to eat? Tap one. Then tap the check mark.",
+  "egg.done": "It is firm all through, and that is what counts.",
+  "egg.more": "Some of it is still liquid or not hot enough. Germs may be alive in it.",
+  "egg.ring": "The ring comes from long cooking. It looks odd and does no harm.",
+  "egg.hot": "Egg dishes are ready at 160°F or more in the middle.",
+  "egg.cold": "A brown top shows nothing about the middle. The middle needs 160°F.",
+  "egg.dough": "Raw egg and raw flour can both carry germs. Bake it first.",
+  "why-egg.shell": "What does the grown-up do? Tap one. Then tap the check mark.",
+  "why-egg.shell.why": "Shell does not melt, and raw egg does not belong on your tongue.",
+  "why-egg.edges": "What should the grown-up do? Tap one. Then tap the check mark.",
+  "why-egg.edges.why": "High heat burns the outside before the top is firm. Under a lid the steam cooks the top.",
+  "why-egg.size": "How long for a medium egg? Tap one. Then tap the check mark.",
+  "why-egg.size.why": "A smaller egg heats through sooner.",
+  "why-egg.basket": "Can they still be eaten? Tap one. Then tap the check mark.",
+  "why-egg.basket.why": "Two hours out of the refrigerator is the limit, one hour in great heat.",
+  "why-egg.ice": "Why? Tap one. Then tap the check mark.",
+  "why-egg.ice.why": "The egg is hot inside and would go on cooking. It is also easier to hold.",
+  "why-egg.taste": "What do you do? Tap one. Then tap the check mark.",
+  "why-egg.taste.why": "Raw egg can carry germs, and you cannot see them.",
+  "why-egg.hands": "What comes first? Tap one. Then tap the check mark.",
+  "why-egg.hands.why": "Germs can sit on the shell and in the egg. Wash your hands with soap for 20 seconds.",
+  "why-egg.carton": "What about them? Tap one. Then tap the check mark.",
+  "why-egg.carton.why": "Germs can get in through a crack."
+ }
+}

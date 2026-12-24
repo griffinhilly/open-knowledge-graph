@@ -1,0 +1,166 @@
+{
+ "title": "Safety with tools",
+ "intro": "Your child is learning which tools are theirs, which need a grown-up beside them and which are for a grown-up only, and what to do when something goes wrong.",
+ "errors": {
+  "takes-too-much": {
+   "means": "Your child may have seen it done and found it easy.",
+   "next": "Ask, \"What can this tool do to a hand in one second?\""
+  },
+  "own-tool-held-back": {
+   "means": "Your child is being careful, which is good.",
+   "next": "Say, \"This one is yours. Sit down and go slowly.\""
+  },
+  "reaches-into-danger": {
+   "means": "Reaching may be a reflex.",
+   "next": "Practice it with a soft toy: step back and let it fall."
+  },
+  "makes-it-worse": {
+   "means": "Pulling and rubbing feel natural.",
+   "next": "Say the right words aloud together three times."
+  },
+  "goes-on-anyway": {
+   "means": "Your child may want to get done.",
+   "next": "Say, \"Stopping is part of the work.\""
+  },
+  "hides-it": {
+   "means": "Your child may be afraid of a scolding.",
+   "next": "Say, \"I am always glad when you tell me.\""
+  }
+ },
+ "tasks": {
+  "whose-tool-is-it": {
+   "title": "Whose tool is it?",
+   "about": "This checks whether your child knows which tools are theirs."
+  },
+  "what-do-you-do-now": {
+   "title": "What do you do now?",
+   "about": "This checks whether your child knows what to do in a tight moment."
+  },
+  "safety-boss": {
+   "title": "Safety boss",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw {place} with these mistakes: {wrong}.",
+   "say": "Say, \"You are the safety boss. Nothing starts until you say so.\" Your child looks at the drawing and says for each mistake what could happen, and to whom. Then your child draws the place again with everything right. For you: {right}. Ask, \"Which mistake is the most dangerous? Which one would you check first every time?\" Your child makes a list of four checks to hang up.",
+   "watch": [
+    {
+     "see": "Says what could happen, not only that it is wrong.",
+     "means": "Your child may be thinking ahead.",
+     "next": "Ask, \"And for a small brother or a cat?\""
+    },
+    {
+     "see": "Finds what lies about, not what is missing.",
+     "means": "Missing things are hard to see.",
+     "next": "Ask, \"What should be here and is not?\""
+    },
+    {
+     "see": "Finds something that you did not plan.",
+     "means": "That is very good.",
+     "next": "Thank the boss and mend it."
+    },
+    {
+     "see": "Calls everything dangerous.",
+     "means": "Your child may not be weighing yet.",
+     "next": "Ask, \"Which one could hurt somebody today?\""
+    }
+   ],
+   "safety": "A drawing only: no tools on the table."
+  },
+  "carry-pass-put-away": {
+   "title": "Carry, pass, put away",
+   "materials": "Cardboard, a marker and scissors with round tips to make {tool}.",
+   "setup": "Sit down and make {tool} together. Mark the end that would be sharp in red. Clear the floor. You play the friend who needs it.",
+   "say": "First you carry and pass it wrong, slowly, and your child says stop when it would be dangerous. Then your child shows how to carry it, pass it and put it away. For you: {how}. Now make it harder: {test}. Then ask, \"Without a word, how do you show that you have a firm hold and I may let go?\"",
+   "watch": [
+    {
+     "see": "Waits until the other one has a firm hold.",
+     "means": "Your child may be thinking of both hands.",
+     "next": "Ask, \"How do you do it with a left-handed friend?\""
+    },
+    {
+     "see": "Lets go too early, or runs.",
+     "means": "Your child is in a hurry, or forgot in the game.",
+     "next": "Say, \"Freeze. Where is the red end?\""
+    },
+    {
+     "see": "Puts it down at the edge.",
+     "means": "Your child has done it many times before.",
+     "next": "Ask, \"Who is as tall as the edge of this table?\""
+    }
+   ],
+   "safety": "Cardboard tools only. Your child sits down to cut, with a grown-up in the room, and the scissors go away before the game starts."
+  },
+  "who-will-use-it": {
+   "title": "Who will use it?",
+   "materials": "One thing from the house that your child knows well, such as a toy, a stool or a box they made. Paper and a pencil.",
+   "setup": "Choose the thing. It stands still, and nobody climbs on it or shakes it.",
+   "say": "\"Today you look at it as {user}.\" Go round it with five words: swallow, pinch, cut, trip, tip. For each ask, \"Could it happen? What would you change?\" For you, things to think of: {risk}. Your child draws one change. Ask, \"Does the change make it worse for somebody else?\"",
+   "watch": [
+    {
+     "see": "Sees something that is no danger for themselves.",
+     "means": "Your child may be taking the place of somebody else.",
+     "next": "Ask, \"How could we find out if we are right?\""
+    },
+    {
+     "see": "Says they must just be careful.",
+     "means": "Your child is leaving it to the user.",
+     "next": "Say, \"The one-year-old cannot read. What can the builder do?\""
+    },
+    {
+     "see": "Wants to forbid the whole thing.",
+     "means": "That is one way to be safe.",
+     "next": "Ask, \"How can they still have the fun?\""
+    },
+    {
+     "see": "Finds a real danger in your home.",
+     "means": "That is worth the whole card.",
+     "next": "Thank your child, then mend it today. You do the mending."
+    }
+   ],
+   "safety": "Look and talk, no trying out what could go wrong. A small part or a loose battery turns up: out of reach at once; a swallowed button battery or magnet: emergency room at once, do not wait for signs. Tall shelves and chests: fastened to the wall by a grown-up.",
+   "values": {
+    "somebody who sees badly": "somebody who sees badly"
+   }
+  }
+ },
+ "lines": {
+  "whose": "May you use it, and who must be there? Tap one. Then tap the check mark.",
+  "whose.y": "This one is yours once you have been shown how, with a grown-up in the room.",
+  "whose.b": "With a grown-up within arm’s reach, both with safety glasses, and only on scrap at first.",
+  "whose.g": "You measure, mark and plan. A grown-up does this part.",
+  "whose.r1": "Sit down to cut. Carry them closed, with the blades in your fist.",
+  "whose.r2": "It can hit a finger and make bits fly, so both of you wear safety glasses. A grown-up starts the nail and takes both hands away before you hit.",
+  "whose.r3": "It can slip out of the screw into a hand.",
+  "whose.r4": "Only with a grown-up beside you, both with safety glasses. The grown-up picks the wood, clamps it and starts the cut. It is never held by hand or knee. Your other hand stays well away from the line.",
+  "whose.r5": "It pinches. You turn it together.",
+  "whose.r6": "It can slip and bang your knuckles.",
+  "whose.r7": "They pinch, and cut wire can fly.",
+  "whose.r8": "The bit is sharp and the wood must be clamped.",
+  "whose.r9": "The blade is as sharp as a razor and slips easily.",
+  "whose.r10": "Its tip and its glue can burn at every setting.",
+  "whose.r11": "It sticks skin to skin in a moment and can glue an eye shut.",
+  "whose.r12": "It catches hair and sleeves, and it is stronger than your hand.",
+  "whose.r13": "It cuts faster than anybody can let go.",
+  "whose.r14": "A fall from it can break bones.",
+  "whose.r15": "The mist gets into lungs and eyes, and it burns easily.",
+  "act.saw": "Where is your other hand? Tap one. Then tap the check mark.",
+  "act.saw.why": "The clamp holds the wood, so no hand has to. The blade can only cut a hand that is near it, so keep yours well away from the line.",
+  "act.watch": "What happens now? Tap one. Then tap the check mark.",
+  "act.watch.why": "A chip does not ask who holds the hammer. Glasses for all, or the friend waits outside.",
+  "act.fall": "What do you do? Tap one. Then tap the check mark.",
+  "act.fall.why": "Floors can be mended. A falling tool can turn round in the air.",
+  "act.pass": "How do you hand them over? Tap one. Then tap the check mark.",
+  "act.pass.why": "The closed blades stay in your fist. Your friend takes hold of the handles.",
+  "act.eye": "What do you do? Tap one. Then tap the check mark.",
+  "act.eye.why": "Rubbing can scratch the eye. The grown-up can rinse it. If something is stuck in the eye it stays there, and you go for medical help at once.",
+  "act.burn": "What do you do? Tap one. Then tap the check mark.",
+  "act.burn.why": "Water takes the heat away. Aim for 20 minutes. What sticks stays on. A doctor or nurse is asked about any burn.",
+  "act.stuck": "What do you do? Tap one. Then tap the check mark.",
+  "act.stuck.why": "Pulling can tear the skin. The glue lets go by itself, but it can take hours.",
+  "act.loose": "What do you do? Tap one. Then tap the check mark.",
+  "act.loose.why": "The head can fly off in the middle of a blow.",
+  "act.tired": "What is the best plan? Tap one. Then tap the check mark.",
+  "act.tired.why": "Tired arms miss. The nails will still be there.",
+  "act.cut": "What do you do? Tap one. Then tap the check mark.",
+  "act.cut.why": "Pressing slows the bleeding. If it bleeds heavily, keep pressing and call 911 or your emergency number at once."
+ }
+}

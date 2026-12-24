@@ -1,0 +1,588 @@
+{
+ "topic": "forest-and-desert-habitats",
+ "understand": {
+  "forest": "many trees close together; they make shade, damp air and a floor of leaves; hot, mild or cold forests differ a lot",
+  "desert": "very little rain or snow; more water could dry up than falls; hot or cold; much of it is stones, not sand",
+  "life": "both are full of life; in the desert many animals hide by day",
+  "fit": "living things there have inherited ways to save water, get rid of heat or catch light; none changes because it needs to",
+  "both": "both have plants that make food, eaters, and fungi and bacteria that break down the dead"
+ },
+ "can": {
+  "place": {
+   "claim": "recognize",
+   "does": "tells what is true of which place, or of both"
+  },
+  "tricks": {
+   "claim": "recognize",
+   "does": "links living things with their way of life"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains life there by water, heat and light"
+  },
+  "leaf": {
+   "claim": "explain",
+   "does": "tests which leaf shape saves water"
+  },
+  "day": {
+   "claim": "transfer",
+   "does": "plans a day and handles a change"
+  }
+ },
+ "errors": {
+  "does-not-know-it-yet": {
+   "looks": "picks a name that does not fit the clue",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "read the clue again | look the word up in the lesson together"
+  },
+  "mixes-the-two": {
+   "looks": "puts a mark of one place in the other",
+   "suggests": "may go too fast",
+   "next": "ask: how much water and how much shade is there?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two names that belong together",
+   "next": "say both names and what is different about them | then play again"
+  },
+  "thinks-all-forests-are-alike": {
+   "looks": "thinks forests share weather or animals",
+   "suggests": "may know one forest",
+   "next": "ask: do monkeys live in a snowy pine forest?"
+  },
+  "thinks-animals-change-on-purpose": {
+   "looks": "says it changes because it needs to",
+   "suggests": "the most common idea",
+   "next": "ask: by when? how?"
+  },
+  "thinks-animals-choose-like-people": {
+   "looks": "gives human reasons",
+   "suggests": "may think of stories",
+   "next": "ask: what does it need to stay alive?"
+  },
+  "thinks-deserts-are-always-hot": {
+   "looks": "says it cannot snow in a desert",
+   "suggests": "pictures show hot sand",
+   "next": "say: the Gobi has freezing winters"
+  },
+  "thinks-deserts-are-empty": {
+   "looks": "thinks little lives there",
+   "suggests": "by day one sees few animals",
+   "next": "ask: where would you be at noon?"
+  },
+  "thinks-deserts-are-sand": {
+   "looks": "thinks a desert is sand",
+   "suggests": "films show dunes",
+   "next": "say: much more of it is stones and gravel"
+  }
+ },
+ "lines": {
+  "fits-where": "where is this true?",
+  "fits-where.forest": "trees stand close together there: that means shade, damp air and a floor full of leaves",
+  "fits-where.desert": "a desert has very little water: plants stand far apart, and the ground dries out fast",
+  "fits-where.both": "it is true in both; forests and deserts are alike in more ways than one thinks",
+  "desert-forest-trick": "who lives like this?",
+  "desert-forest-trick.flip": "how does it live?",
+  "desert-forest-trick.why": "each one has inherited a way that fits its place",
+  "dry-why.antarctica": "can it be called a desert?",
+  "dry-why.antarctica.why": "little rain and snow make a desert, not heat and not sand; the ice has piled up over a very long time",
+  "dry-why.night-life": "why do many small animals come out at night?",
+  "dry-why.night-life.why": "heat makes a body lose water, and water is hard to find there",
+  "dry-why.frog-moved": "what is its first problem?",
+  "dry-why.frog-moved.why": "frogs of damp woods lose water through their thin skin; it cannot change that by needing to",
+  "dry-why.leafless": "what is that good for?",
+  "dry-why.leafless.why": "water leaves a plant mostly through its leaves; the green stem can still make some food",
+  "dry-why.one-storm": "what do shallow, wide roots do there?",
+  "dry-why.one-storm.why": "many cactuses have wide roots just under the ground; other desert plants go deep",
+  "dry-why.two-forests": "what makes both a forest?",
+  "dry-why.two-forests.why": "there are rainforests, leafy forests and needle forests, each with its own plants and animals",
+  "dry-why.cut-trees": "what changes for the ferns below?",
+  "dry-why.cut-trees.why": "the trees made the shade and kept the air damp; many ferns of the shade die",
+  "dry-why.footprints": "what do they tell you?",
+  "dry-why.footprints.why": "many wait in cool burrows for the evening; look, but never reach into a hole",
+  "fits-where.cools": "desert air is dry, with few clouds and few plants, so little holds the warmth at night"
+ },
+ "tasks": [
+  {
+   "id": "forest-desert-or-both",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "fits-where",
+    "groups": {
+     "forest": "in a forest",
+     "desert": "in a desert",
+     "both": "in both"
+    },
+    "items": [
+     {
+      "t": "Leaves far above make a roof.",
+      "g": "forest",
+      "e": {
+       "desert": "mixes-the-two",
+       "both": "mixes-the-two"
+      }
+     },
+     {
+      "t": "The ground is soft with fallen leaves.",
+      "g": "forest",
+      "e": {
+       "desert": "mixes-the-two",
+       "both": "mixes-the-two"
+      }
+     },
+     {
+      "t": "Ferns grow in deep shade.",
+      "g": "forest",
+      "e": {
+       "desert": "mixes-the-two",
+       "both": "mixes-the-two"
+      }
+     },
+     {
+      "t": "Young trees wait for a gap of light.",
+      "g": "forest",
+      "e": {
+       "desert": "mixes-the-two",
+       "both": "mixes-the-two"
+      }
+     },
+     {
+      "t": "Little wind gets down to the ground.",
+      "g": "forest",
+      "e": {
+       "desert": "mixes-the-two",
+       "both": "mixes-the-two"
+      }
+     },
+     {
+      "t": "Moss covers the stones.",
+      "g": "forest",
+      "e": {
+       "desert": "mixes-the-two",
+       "both": "mixes-the-two"
+      }
+     },
+     {
+      "t": "Tree roots cross each other everywhere.",
+      "g": "forest",
+      "e": {
+       "desert": "mixes-the-two",
+       "both": "mixes-the-two"
+      }
+     },
+     {
+      "t": "Wide bare ground lies between the plants.",
+      "g": "desert",
+      "e": {
+       "forest": "mixes-the-two",
+       "both": "mixes-the-two"
+      }
+     },
+     {
+      "t": "It may not rain for a whole year.",
+      "g": "desert",
+      "e": {
+       "forest": "mixes-the-two",
+       "both": "mixes-the-two"
+      }
+     },
+     {
+      "t": "More water could dry up than ever falls.",
+      "g": "desert",
+      "e": {
+       "forest": "mixes-the-two",
+       "both": "mixes-the-two"
+      }
+     },
+     {
+      "t": "Many plants store water for months.",
+      "g": "desert",
+      "e": {
+       "forest": "mixes-the-two",
+       "both": "mixes-the-two"
+      }
+     },
+     {
+      "t": "Seeds may wait years for one good rain.",
+      "g": "desert",
+      "e": {
+       "forest": "mixes-the-two",
+       "both": "mixes-the-two"
+      }
+     },
+     {
+      "t": "After sunset the ground cools very fast.",
+      "g": "desert",
+      "e": {
+       "forest": "mixes-the-two",
+       "both": "mixes-the-two"
+      },
+      "w": "cools"
+     },
+     {
+      "t": "Streams run only after a storm.",
+      "g": "desert",
+      "e": {
+       "forest": "mixes-the-two",
+       "both": "mixes-the-two"
+      }
+     },
+     {
+      "t": "It can snow there.",
+      "g": "both",
+      "e": {
+       "forest": "thinks-deserts-are-always-hot",
+       "desert": "mixes-the-two"
+      }
+     },
+     {
+      "t": "Some animals are awake at night.",
+      "g": "both",
+      "e": {
+       "forest": "thinks-deserts-are-empty",
+       "desert": "mixes-the-two"
+      }
+     },
+     {
+      "t": "Plants make food from light.",
+      "g": "both",
+      "e": {
+       "forest": "thinks-deserts-are-empty",
+       "desert": "mixes-the-two"
+      }
+     },
+     {
+      "t": "Owls live there.",
+      "g": "both",
+      "e": {
+       "forest": "thinks-deserts-are-empty",
+       "desert": "mixes-the-two"
+      }
+     },
+     {
+      "t": "Every living thing needs some water.",
+      "g": "both",
+      "e": {
+       "forest": "thinks-deserts-are-empty",
+       "desert": "mixes-the-two"
+      }
+     },
+     {
+      "t": "Some kinds are hot, and some are cold.",
+      "g": "both",
+      "e": {
+       "forest": "thinks-deserts-are-always-hot",
+       "desert": "thinks-all-forests-are-alike"
+      }
+     },
+     {
+      "t": "Fungi and bacteria break down the dead.",
+      "g": "both",
+      "e": {
+       "forest": "thinks-deserts-are-empty",
+       "desert": "mixes-the-two"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "who-lives-like-this",
+   "can": "tricks",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "desert-forest-trick",
+    "pairs": [
+     {
+      "q": "It gets its water from dry seeds and hardly ever drinks.",
+      "a": "kangaroo rat",
+      "near": [
+       "desert tortoise",
+       "fennec fox"
+      ]
+     },
+     {
+      "q": "Its folded stem swells up after rain.",
+      "a": "saguaro cactus",
+      "near": [
+       "mesquite tree"
+      ]
+     },
+     {
+      "q": "Fat in its hump feeds it on long walks.",
+      "a": "camel",
+      "near": [
+       "desert tortoise"
+      ]
+     },
+     {
+      "q": "It spends most of its life in a burrow, under a hard shell.",
+      "a": "desert tortoise",
+      "near": [
+       "spadefoot toad"
+      ]
+     },
+     {
+      "q": "Its roots reach water many meters down.",
+      "a": "mesquite tree",
+      "near": [
+       "saguaro cactus"
+      ]
+     },
+     {
+      "q": "Its huge ears let heat out.",
+      "a": "fennec fox",
+      "near": [
+       "camel"
+      ]
+     },
+     {
+      "q": "It waits underground for rain, then lays eggs in puddles.",
+      "a": "spadefoot toad",
+      "near": [
+       "desert tortoise"
+      ]
+     },
+     {
+      "q": "It hammers holes in tree trunks.",
+      "a": "woodpecker",
+      "near": [
+       "flying squirrel"
+      ]
+     },
+     {
+      "q": "It glides from tree to tree at night.",
+      "a": "flying squirrel",
+      "near": [
+       "woodpecker"
+      ]
+     },
+     {
+      "q": "Its thin, wide leaves catch the little light near the ground.",
+      "a": "shade fern",
+      "near": [
+       "mesquite tree",
+       "saguaro cactus"
+      ]
+     }
+    ],
+    "flip": true
+   },
+   "items": 10
+  },
+  {
+   "id": "dry-or-shady",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "dry-why",
+    "items": [
+     {
+      "id": "antarctica",
+      "a": "Yes, because it is so dry",
+      "no": {
+       "No, deserts must be hot.": "thinks-deserts-are-always-hot",
+       "No, deserts must have sand.": "thinks-deserts-are-sand"
+      },
+      "show": "Most of Antarctica gets very little snow or rain. It is covered in ice."
+     },
+     {
+      "id": "night-life",
+      "a": "They lose less water then.",
+      "no": {
+       "They are afraid of the sun.": "thinks-animals-choose-like-people",
+       "They have grown tired of the light.": "thinks-animals-choose-like-people"
+      },
+      "show": "At noon the desert ground is too hot to touch. At night it is cool."
+     },
+     {
+      "id": "frog-moved",
+      "a": "Its skin dries out.",
+      "no": {
+       "It cannot find any friends.": "thinks-animals-choose-like-people",
+       "It grows dry skin and stays.": "thinks-animals-change-on-purpose"
+      },
+      "show": "A frog from a damp wood sits on dry, hot stones."
+     },
+     {
+      "id": "leafless",
+      "a": "Less water gets away.",
+      "no": {
+       "It is dying, that is all.": "thinks-deserts-are-empty",
+       "It hides from the sun.": "thinks-animals-choose-like-people"
+      },
+      "show": "A desert plant drops its leaves when it gets dry. Its green stem stays."
+     },
+     {
+      "id": "one-storm",
+      "a": "Catch rain before it is gone",
+      "no": {
+       "Hold the sand down so that it stays": "thinks-deserts-are-sand",
+       "Reach water deep below": "mixes-the-two"
+      },
+      "show": "A desert gets all its rain in two storms. The water runs off within hours."
+     },
+     {
+      "id": "two-forests",
+      "a": "Many trees close together",
+      "no": {
+       "The same animals live in them": "thinks-all-forests-are-alike",
+       "The same weather": "thinks-all-forests-are-alike"
+      },
+      "show": "One forest is hot and wet all year. Another has snow for five months."
+     },
+     {
+      "id": "cut-trees",
+      "a": "More sun and drier air",
+      "no": {
+       "Nothing, since the rain is the same.": "mixes-the-two",
+       "They grow as tall as the trees.": "thinks-animals-change-on-purpose"
+      },
+      "show": "All the trees in a wood are cut down. It rains as much as before."
+     },
+     {
+      "id": "footprints",
+      "a": "Animals are hiding nearby.",
+      "no": {
+       "They all moved away long ago.": "thinks-deserts-are-empty",
+       "The wind drew them.": "thinks-deserts-are-empty"
+      },
+      "show": "You walk in a desert at noon and see nobody. In the sand are many small tracks."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "three-paper-leaves",
+   "can": "leaf",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "on a sunny sill indoors",
+      "long": "look after one hour, two hours and three hours"
+     },
+     {
+      "where": "in a warm, dry room",
+      "long": "look after two hours, four hours and in the evening"
+     },
+     {
+      "where": "outdoors in the shade on a dry day, with a stone on a corner of each",
+      "long": "look after one hour, two hours and three hours"
+     }
+    ]
+   },
+   "materials": "three paper towels of the same size | water | wax paper or baking paper | two paper clips",
+   "setup": "wet all three in the same way and let them stop dripping | leaf one lies flat | leaf two is rolled up tight | leaf three is rolled up tight in wax paper, ends folded and clipped",
+   "ask": "ask: which leaf will be dry first? which last? bet | put them {where} | {long} | usual result: flat first, rolled later, rolled in wax paper last | ask: which one is like a wide leaf of the forest floor? which one is like a cactus? | answer: a cactus is thick, has a waxy skin and no wide leaves | then ask: so why does a forest plant have wide leaves at all? | light is short there, water is not",
+   "watch": [
+    {
+     "see": "links the shape with water, and says what it costs",
+     "means": "may see that each shape fits one place",
+     "next": "ask: what would a plant need that gets much rain in spring and none in summer?"
+    },
+    {
+     "see": "says the cactus wants to save water",
+     "means": "as if it could plan",
+     "next": "ask: which cactuses left more young in dry years?"
+    },
+    {
+     "see": "all three are still wet",
+     "means": "damp weather or thick towels",
+     "next": "wait longer, or use thin tissue"
+    },
+    {
+     "see": "the rolled one dries first",
+     "means": "perhaps it was wrung out more",
+     "next": "start again: weigh them in your hand first, they should feel the same"
+    }
+   ],
+   "safety": "at a window: keep it closed, no climbing on the sill | paper clips: choking risk for a child under 3 or one who mouths things | paper away from heaters and stoves"
+  },
+  {
+   "id": "a-day-in-the-dry",
+   "can": "day",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a kangaroo rat",
+      "a": "spends the day in its burrow with the entrance closed by soil; comes out at night to gather seeds; hardly ever drinks",
+      "one": "a week of rain that floods burrows"
+     },
+     {
+      "who": "a desert lizard",
+      "a": "warms up in the morning sun, hunts insects, hides in the shade at noon, comes out again later",
+      "one": "a cloudy, cold week"
+     },
+     {
+      "who": "a camel with its herder",
+      "a": "walks in the morning and the evening, rests at noon, eats dry plants, drinks a great deal when there is water",
+      "one": "the usual water hole is dry"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw a line for 24 hours: midnight, sunrise, noon, sunset, midnight | above it draw how hot it is: coolest just before sunrise, hottest in the afternoon",
+   "ask": "say: plan one day for {who} | ask for each part of the day: where is it? what does it do? why then? | possible: {a} | then: something changes: {one} | ask: what is hard now? what can it do, and what can it not do?",
+   "watch": [
+    {
+     "see": "gives water or heat as the reason",
+     "means": "may understand desert life",
+     "next": "ask: what would change if it lived in a cold desert?"
+    },
+    {
+     "see": "gives it a swimming pool or a fan",
+     "means": "a joke, or thinking of people",
+     "next": "laugh, then: only with its own body and what lies around"
+    },
+    {
+     "see": "says it changes its body",
+     "means": "common",
+     "next": "ask: by tomorrow morning?"
+    },
+    {
+     "see": "does not know the animal",
+     "means": "normal",
+     "next": "look it up in a book or a film, then plan"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what each habitat is called": "covered by what-is-a-habitat",
+  "camel humps full of water": "the hump is fat; in the lesson"
+ },
+ "sources": [
+  "https://www.nps.gov/jotr/learn/nature/deserts.htm",
+  "https://www.nps.gov/whsa/learn/nature/kangaroo-rats.htm",
+  "https://pubs.usgs.gov/gip/deserts/what (summary only)",
+  "https://www.nps.gov/moja/learn/nature/desert-tortoise.htm (summary only)"
+ ]
+}

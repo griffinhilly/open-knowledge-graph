@@ -21,61 +21,84 @@ status: draft
 # What Would Happen If...?
 
 ## Core Idea
-"What would happen if...?" questions let you explore ideas by imagining changes to the world. What would happen if there were no rules? What would happen if you could fly? What would happen if everyone always told the truth? These questions use your imagination to test ideas and discover consequences you might not have expected. This kind of thinking is one of the most important tools in philosophy and science.
+"What would happen if...?" questions let you explore ideas by imagining changes to the world. What if there were no clocks? What if a week had eight days? What if we ate breakfast in the evening? You change one thing in your mind, leave the rest, and follow it step by step, each with a "because". Some you can try out. Those that could hurt somebody are only for thinking and asking.
 
 ## How It's Best Learned
-Play "What If?" rounds where students propose wild scenarios and the group works together to trace the consequences step by step. Start with fun ones (what if cats could talk?) and move toward deeper ones (what if nobody ever lied?). Use chain reasoning: "First this would happen, then that would happen, then..."
+1. Change one thing and only one: what if there were no mirrors? All the rest stays as it is.
+2. Take one step: then..., because...
+3. Take a second step from there, and a third, each with a "because".
+4. Let somebody ask: does that really follow?
+5. Go back to the start and find another chain.
+6. Look at what stays. Ana and Ben both ran in with muddy shoes. What if only Ben had taken his off? The floor would still be dirty.
+7. Try one out. Fold two paper airplanes alike and bend the back edges of one up. Say what you expect. Throw each three times, away from faces.
+8. Use it for a real choice: what if we got everything ready the evening before?
+
+Some what-ifs are for the mind only. What could hurt you or somebody else is not tried: mixing cleaning products, looking at the sun, going out on a frozen pond, eating berries or pills, putting things into an outlet, playing with matches, holding your breath under water, swallowing a magnet, touching a wild animal, jumping from high up. Ask a grown-up what would happen. If somebody swallowed something harmful, tell a grown-up at once. Poison Help is 1-800-222-1222, day or night. If a magnet or a small battery was swallowed, or maybe swallowed, tell a grown-up: emergency room at once, do not wait. Call 911 if the person collapses, has a seizure, has trouble breathing or cannot be woken. If cleaning products were mixed: everyone out to fresh air at once, and tell a grown-up, who calls Poison Help, or 911 if breathing is hard. If an animal bit or scratched somebody: tell a grown-up at once. The place is washed with soap and running water for 15 minutes, and a doctor is called straight away. If somebody fell from high up: tell a grown-up at once.
+
+Stuck? Ask: who would notice it first, and what would they do?
 
 ## Common Misconceptions
-- That "what if?" questions are just silly games -- they are actually how scientists form hypotheses and philosophers test ideas.
-- That there is one right answer to a "what if?" question -- the value is in exploring many possible consequences.
-- That you can only ask "what if?" about impossible things -- you can also ask about real possibilities, like "what if I studied harder?"
+- You think if one cause is gone, the result is gone. Ask what else was there: a bucket with two holes still runs dry when you close one.
+- You think in a what-if anything goes. Say "because" at each step.
+- You think every what-if has many answers. Some can be tried or worked out, such as a row of dominoes with one taken out, where the gap is too wide to reach across.
+- You stop after one step. Ask: and then?
+- You think what-ifs are only about impossible things. Try one about tomorrow.
+- You want to try whatever you can think of. Ask first: could it hurt somebody? Then only think and ask.
+- You think what you have imagined will happen. It is one of several ways it could go. Ask what you know.
 
 ## Questions
 
 ```yaml
-- question: "What is the purpose of asking 'what would happen if...?' questions?"
+- question: "Ana and Ben both ran in with muddy shoes. What if only Ben had taken his off?"
   type: multiple-choice
   options:
-    - "To waste time imagining silly things"
-    - "To explore ideas by imagining changes and tracing their consequences"
-    - "To prove that something is definitely true"
-    - "To show off how creative you are"
+    - "The floor would be all clean."
+    - "The floor would still be dirty."
+    - "Ana would have slipped."
+    - "The mud would be dry."
   answer: 1
-  explanation: "'What if?' questions help us explore ideas we cannot test in real life. By imagining changes and following the chain of consequences, we discover things about how the world works and what we believe."
+  explanation: "Ana's shoes were muddy as well. We changed only one thing."
 
-- question: "'What if?' questions are only useful when they are about impossible things."
+- question: "If you can think of a what-if, it is fine to try it."
   type: true-false
   answer: false
-  explanation: "You can ask 'what if?' about very real and practical situations, like 'what if I apologized to my friend?' or 'what if our town built a new park?' These questions help you think through real consequences."
+  explanation: "Some could hurt you or somebody else, such as mixing cleaning products or looking at the sun. Those are for thinking and asking."
 
-- question: "A scientist wonders: 'What would happen if we heated this metal to 1,000 degrees?' This is an example of:"
+- question: "You want to know what bent wing edges do to a paper airplane. What is the best trial?"
   type: multiple-choice
   options:
-    - "Wasting time on impossible ideas"
-    - "Asking a 'what if?' question to form a hypothesis they can test"
-    - "Being silly about science"
-    - "Knowing the answer before asking the question"
-  answer: 1
-  explanation: "Scientists use 'what if?' thinking constantly. They imagine a change, predict the consequences, and then test whether their prediction is correct. This is how hypotheses are formed."
+    - "Bend the edges and use other paper"
+    - "Bend the edges and throw harder"
+    - "Bend the edges, keep all else the same"
+    - "Bend the edges and guess"
+  answer: 2
+  explanation: "If two things change, you cannot tell which of them did it. Throw several times, away from faces."
 
-- question: "There is usually only one correct answer to a 'what would happen if...?' question."
+- question: "Ten dominoes stand in a row. Each one can reach only the next one. You take out number 5 and push number 1. All the others fall."
   type: true-false
   answer: false
-  explanation: "Most 'what if?' questions have many possible consequences, and different people might imagine different chains of events. The value is in the exploration, not in finding one right answer."
+  explanation: "Numbers 2, 3 and 4 fall, but number 4 cannot reach number 6. This what-if has an answer that you can work out and try."
 
-- question: "Pick a 'what would happen if...?' question and trace at least three consequences in a chain. What did you discover?"
+- question: "What would happen if all the clocks stopped and nobody could mend them? Give three steps, each with a because."
   type: short-answer
-  answer: "A good answer picks a specific scenario and follows a chain of consequences. For example: 'What if there were no gravity? First, everything would float away. Then we could not walk or sit down. Then we could not eat or drink normally. Then we would have to redesign everything about how we live.' The answer shows step-by-step thinking about consequences."
-  explanation: "A strong answer demonstrates chain reasoning -- each consequence logically leads to the next, showing the ability to think through a hypothetical scenario systematically."
+  answer: "For example: People would go by the sun, because it is there every day. Then it would be hard to meet at a fixed time, because one can only guess it. Then shops might open when it gets light, because everybody can see that."
+  explanation: "Other chains count too. Each step has to follow from the one before, and nothing else may change by magic."
 ```
 
 ## Explainer
 
-"What would happen if nobody ever had to sleep?" Think about that for a moment. At first, it sounds amazing -- you would have so much extra time! But keep thinking. If nobody slept, would we still have bedrooms? Would we still have pajamas? Would schools run all day and all night? Would people ever get a break from each other? The more you follow the chain, the more surprising things you discover. **That is the power of "what if?" thinking.**
+What would happen if nobody had to sleep? At first you think: more time! Go on. Would there be bedrooms? Would shops close at night? When would it be quiet?
 
-Philosophers and scientists use this kind of thinking all the time. A philosopher might ask, "What would happen if everyone always told the truth?" At first, it sounds like a good thing. But then you realize: what about surprise parties? What about telling someone their drawing is nice even if it is not your favorite? What about keeping secrets that protect people? Suddenly, a simple question reveals something complicated about honesty, kindness, and how people live together.
+There are three rules. Change one thing and leave the rest. Say "because" at each step. Do not stop at the first step.
 
-Scientists do the same thing. "What would happen if we could travel at the speed of light?" That question led Einstein to discover some of the most important ideas in physics. **"What if?" is not just a game -- it is a serious thinking tool.** It lets you experiment with ideas in your mind before anything happens in the real world.
+Some what-ifs have many good answers, like a world with no clocks or with talking cats. Some have one answer, and you can work it out or try it. Stand ten dominoes in a row and take out number 5. The ones after the gap stay up if number 4 cannot reach across. If they stand very close, it can.
 
-Here is how to get the most out of "what if?" thinking: do not stop at the first consequence. Follow the **chain**. "If X happened, then Y would happen. And if Y happened, then Z would happen." Each step takes you deeper into the idea. Sometimes you end up somewhere you never expected. And sometimes, the place you end up teaches you something important about the world as it actually is -- even though you were imagining a world that does not exist.
+Look for a second cause. A bucket has two holes. Close one, and it still runs dry, only later.
+
+People who build, plan or do research work like this. What if I changed just this? Then they test it. You can use it for real choices too. What if we got ready the evening before? Think of who it would touch and what could go wrong.
+
+What if everybody always told the truth? Surprise parties would be hard. A surprise is something that everybody will soon know and be glad about. A secret that makes you feel bad, scared or hurt is something else. Tell it to a grown-up you trust, also if you were told not to.
+
+Some what-ifs are only for the mind. If it could hurt somebody, think and ask, and do not try. If a frightening what-if keeps coming back, tell a grown-up. Ask together what you know and what you can do.
+
+Try it: change one rule of a game that you know. Say what you expect, and play it.

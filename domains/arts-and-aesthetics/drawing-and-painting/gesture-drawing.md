@@ -24,60 +24,76 @@ status: validated
 # Gesture Drawing
 
 ## Core Idea
-Gesture drawing captures the essential action, weight, and movement of a subject in a short time — typically 30 seconds to 2 minutes — using loose, flowing marks. Rather than recording detail, a gesture drawing finds the line of action: the primary curve or thrust that animates a pose. This approach prioritizes life and energy over accuracy. It is the necessary warm-up for figure drawing and loosens the tendency to overwork drawings.
+A gesture is a movement or pose of the body. A gesture drawing is quick, about thirty seconds to two minutes. It shows what a body does: how it leans, bends, pushes or rests. You begin with one line through the whole pose, called the line of action. Loose lines are fine. How alive it looks counts more than small things. Many artists warm up like this before a long drawing.
 
 ## How It's Best Learned
-Use online tools like Line of Action or Quickposes set to 30-second or 1-minute poses. Draw with a soft pencil or charcoal and commit to the entire sheet — large marks, full arm motion. Aim for 20–30 gestures per session before working on longer studies.
+1. Take a pose yourself, such as pulling a heavy sack. Feel where your weight is and which way your back goes.
+2. Let somebody at home take a pose, and ask first. In thirty seconds draw one line through the whole body, then where it is heavy, then arms and legs.
+3. Do six in a row, with someone who sweeps or folds laundry, or a pet. When it moves, begin the next one.
+4. Draw a pose with one line only and let somebody guess it.
+5. Draw a toy or a hanging coat in thirty seconds, then in three minutes. What does each one show?
+
+Use large paper, a crayon or soft pencil and the whole arm. If you are stuck, leave out the head and begin with the back.
+
+Clear the floor, do not climb, and stop when a pose hurts. Draw no strangers. People at home, pets and toys are enough. A grown-up chooses any photos. Watch pets from a distance, and keep your face away from a pet that is eating or sleeping. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.
 
 ## Common Misconceptions
-- Gesture drawing is not 'sloppy' drawing — it is purposeful economy. Every mark should be trying to say something about movement or weight.
-- Students often mistake gesture for a rough outline. A gesture drawing may have no clear outline at all, just directional energy lines.
+- It is a fast outline. It begins with the line through the whole pose, which is no edge.
+- Begin with the face. Begin with the back and the weight instead.
+- Messy means bad. Ask whether somebody could take the pose from it.
+- Wait until the person holds still again. Start the next one instead.
 
 ## Questions
 
 ```yaml
-- question: "A student has 30 seconds to gesture-draw a figure mid-jump. They spend the time carefully tracing the outline of the head, then the outline of one shoulder. Time runs out before they capture much of the pose. What went wrong?"
+- question: "You have thirty seconds to draw somebody who jumps. You draw a neat head and one shoulder, then time is up. What would you do first next time?"
   type: multiple-choice
   options:
-    - "They should have used a softer pencil to draw faster"
-    - "They focused on outlines and detail instead of finding the line of action — the single sweeping force that runs through the whole pose — first"
-    - "30 seconds is not enough time to draw anything meaningful; the time limit should be longer"
-    - "They started at the top of the figure instead of the bottom"
+    - "Take a softer pencil and draw the head faster"
+    - "Draw one line through the whole jumping body"
+    - "Ask for more time and then draw the head"
+    - "Begin at the feet and draw the shoes neatly"
   answer: 1
-  explanation: "Gesture drawing is not outline drawing under time pressure — it is a completely different priority. In 30 seconds, trying to trace edges produces a fragment; the student got one shoulder but no sense of the jumping movement at all. The correct approach is to find the line of action first (the diagonal thrust from the pushing foot through the torso to the reaching arm) in one large mark from the shoulder, then add weight indicators and limb suggestions. The entire gesture should be captured before any detail is attempted."
+  explanation: "One line from the foot to the hand already shows the jump. After that come the heavy places, then arms and legs. A neat head alone does not tell that somebody jumps."
 
-- question: "In a gesture drawing, the 'line of action' refers to:"
+- question: "Artists talk about the line of action. What is it?"
   type: multiple-choice
   options:
-    - "The silhouette outline that borders the figure's edge"
-    - "The first visible edge you can trace along the body's surface"
-    - "The primary invisible curve or thrust that captures the movement and energy running through the pose"
-    - "The horizontal baseline where the figure's feet make contact with the ground"
+    - "The outline around the body"
+    - "The floor under both feet"
+    - "The way the whole body goes"
+    - "The first edge that you see"
   answer: 2
-  explanation: "The line of action is not a visible edge — it is an invisible force axis that describes how the whole body is moving or oriented. In a figure bending forward, it might be a long C-curve from head through spine to hands. In a leaping dancer, it could be an S-curve. You discover it by asking: what is the main direction of movement? Then you put down that line first, in one committed stroke, before drawing anything else."
+  explanation: "You cannot see it on the skin. Ask: which way does the whole body lean, bend or stretch? That line comes first."
 
-- question: "A good gesture drawing should generally show a clear, complete outline of the figure."
+- question: "A good quick drawing of a pose needs a full, neat outline."
   type: true-false
   answer: false
-  explanation: "This is the most common misconception about gesture drawing. A gesture drawing may have no clear outline at all — just directional energy lines, pressure-weighted marks indicating where the body is heavy or suspended, and loose indications of limbs. The goal is to capture movement and life, not to record edges. Trying to produce a clean outline defeats the purpose of the exercise, which is to develop the habit of seeing forces and action first."
+  explanation: "It may have no outline at all. It is good when somebody could take the pose from it. Outlines have their place in slow drawings."
 
-- question: "The time constraint in gesture drawing is a training tool: it forces your instincts to override deliberate planning, producing drawings that often have more life than careful studies."
+- question: "The short time in gesture drawing is there to make you choose what matters most."
   type: true-false
   answer: true
-  explanation: "At 30 seconds, the conscious, planning mind cannot control the drawing — there is no time to analyze, correct, or second-guess. This pressure forces you to rely on direct visual perception and develop the habit of capturing essence first. The paradox is that this constraint produces drawings with a vitality that hours of labored work often lack. Over time, the decisiveness trained in gesture practice infuses all longer drawings."
+  explanation: "With thirty seconds there is no time for buttons and fingers. You have to put down the lean and the weight first. A slow drawing has another job."
 
-- question: "A classmate argues that gesture drawings are just 'rough sketches you throw away' before starting the real drawing. How would you explain what gesture drawing is actually meant to accomplish?"
+- question: "A friend says, 'Quick drawings are only bad drawings.' What could you answer?"
   type: short-answer
-  answer: "Gesture drawing is not about producing a finished product — it is about training your eye and hand to find the line of action and capture the essential movement of a subject before thinking about detail. It builds the habit of seeing forces, weight, and energy first. The skill developed transfers directly into longer drawings: a figure study built on a strong gesture will feel alive, while one that skips gesture tends to look stiff."
-  explanation: "Calling gestures 'rough sketches' misses the point — they are purposeful exercises in economy. Every mark should convey something about movement or weight. The real drawing IS the gesture in a different sense: the line of action discovered in a 30-second study is the same structural backbone that makes a longer figure drawing work. Gesture practice is not preparation for art; it IS art, at a specific scale of intention."
+  answer: "They have another job. They show how somebody moves, leans or rests. A slow drawing shows the small things."
+  explanation: "A quick drawing makes you choose what matters most. Many artists begin a long drawing with such a line. Whether you like quick or slow ones better is up to you."
 ```
 
 ## Explainer
 
-You already know how to make confident, varied marks and have a basic sense of proportion. Gesture drawing takes those skills and puts them under intense time pressure to reveal something that careful, slow drawing often misses: the essential movement and life of a subject. When you have only thirty seconds to capture a human figure, you cannot draw the outline of a shoulder, the shape of a hand, the curve of a calf. You can only capture the single sweeping force that connects all of those — the **line of action**.
+Watch a friend run for the bus. Before you see the face, you see that your friend leans forward. A quick drawing can catch this.
 
-The line of action is the primary curve or thrust that runs through a pose. In a figure leaning forward to pick something up, it is the long C-curve from head through spine to the reaching hand. In a dancer mid-leap, it might be an S-curve from the trailing foot through the torso to the extended arm. This line is not a visible edge on the body — it is the invisible energy axis that your marks describe. Start every gesture drawing by finding this line and putting it down first, in one fast, committed stroke from your shoulder, not your wrist. Everything else — the suggestion of limbs, the indication of weight — hangs off this central line.
+You cannot find the line of action on the skin. It is the way the whole body goes. When somebody picks up a coin, it is a big C from head to hand. When somebody throws a ball, it is a long slant from the back foot to the hand. When somebody sleeps in a chair, it is a line that sinks down. Somebody in a wheelchair who reaches for a shelf has a line from the seat to the fingers. A cat that stretches has one from tail to paws.
 
-**Weight and gravity** are the second thing gesture drawing captures. A standing figure pushes down into the ground through the supporting leg. A seated figure's weight settles into the chair. You indicate weight through mark pressure — heavier, darker marks where the weight concentrates, lighter, faster marks where the body is in motion or suspended. If your gesture drawings feel like floating stick figures, you are probably drawing shapes instead of forces. Ask yourself: where is the weight? Where is the tension? Where is the movement? Let your marks answer those questions directly.
+Then look for heavy places, where the body presses on the floor or the chair. Draw these darker and a free arm lighter.
 
-The time constraint is not an obstacle — it is the entire method. At thirty seconds, your conscious mind cannot control the drawing. You cannot plan, correct, or second-guess. This forces you to rely on direct perception and instinct, which produces drawings with a vitality that labored studies often lack. Start each practice session with twenty or more gestures at thirty seconds to one minute before moving to longer poses. Over time, the energy and decisiveness you develop in gesture drawing will infuse all your work. The goal is not to produce finished drawings but to build the habit of seeing movement first, detail second — a habit that transforms figure drawing from stiff construction into living representation.
+Try thirty seconds like this. Look for five seconds. Draw one line through everything. Add dark marks where the body is heavy. Draw arms and legs as quick lines. Stop, even if there is no face.
+
+Little time makes you choose, so buttons and fingers have to wait. To test your drawing, ask somebody to take the pose from it. Some drawings look like a scribble. Keep the one that leans the right way.
+
+You can also use such a line to begin a slow drawing. The pose is there first, then the details. Some people like quick drawings, and some like slow ones.
+
+Ask before you draw somebody, and draw no strangers. Clear the floor before you pose.

@@ -1,0 +1,141 @@
+{
+ "title": "Weather patterns",
+ "intro": "Your child is learning that a weather pattern comes back again and again, that many days written down show it, and that it tells what is likely, not what is certain.",
+ "errors": {
+  "one-day-is-enough": {
+   "means": "Your child may think that one striking day shows how things are.",
+   "next": "Ask, \"How many times would you want to see it before you count on it?\""
+  },
+  "misses-the-pattern": {
+   "means": "Your child may have read past words such as every year or most days.",
+   "next": "Ask, \"Which words tell you that it happens again?\""
+  },
+  "counts-the-lines": {
+   "means": "Your child may think each line is one day.",
+   "next": "Put a finger on the numbers at the side and read upward together."
+  },
+  "adds-instead": {
+   "means": "Your child may have read past the word \"more\".",
+   "next": "Ask, \"How far is it from the top of one bar to the top of the other?\""
+  },
+  "reads-one-bar": {
+   "means": "Your child may have stopped after the first step.",
+   "next": "Ask, \"And how high is the other one?\""
+  },
+  "one-line-off": {
+   "means": "The eye may slip on the way to the numbers.",
+   "next": "Lay a strip of paper level from the top of the bar to the side."
+  },
+  "leaves-a-bar-out": {
+   "means": "Your child may have lost their place.",
+   "next": "Touch each bar while adding."
+  },
+  "reads-the-wrong-bar": {
+   "means": "Your child may lose track of which bar is asked for.",
+   "next": "Put a finger on the name first, then go from there to the end of the bar."
+  }
+ },
+ "tasks": {
+  "pattern-or-just-once": {
+   "title": "Pattern or once",
+   "about": "This checks whether your child can tell something that keeps coming back from something that happened once."
+  },
+  "rainy-days-graph": {
+   "title": "Rainy days graph",
+   "about": "This checks whether your child can read a graph of rainy days."
+  },
+  "three-times-a-day": {
+   "title": "Three times a day",
+   "materials": "An outdoor thermometer, or a weather page with the temperature now for your place, and paper and pencil.",
+   "setup": "Choose three times: soon after getting up, {mid}, and in the evening. Always use the same shady place, for {days}.",
+   "say": "Draw a table with a row for each day. After the first day ask, \"What will the numbers do tomorrow?\" and write the guess. At the end ask, \"What came back on most days? Did a day not fit? What was different?\" Usually it is lowest in the morning and highest in the afternoon. Wind, rain or thick cloud can turn that around.",
+   "watch": [
+    {
+     "see": "Names what comes back, and the day that did not fit.",
+     "means": "Your child may see that a pattern holds most of the time, not always.",
+     "next": "Ask, \"What will it be tomorrow afternoon? How sure are you?\""
+    },
+    {
+     "see": "Says there is no pattern, because the numbers differ.",
+     "means": "Your child is looking at the exact numbers.",
+     "next": "Join each day's numbers with a line and ask, \"What shape do the lines have?\""
+    },
+    {
+     "see": "Sees one odd day and drops the idea.",
+     "means": "One exception weighs heavily at first.",
+     "next": "Count together: on how many days did it fit, and on how many not?"
+    },
+    {
+     "see": "Forgets to measure.",
+     "means": "It happens to weather stations too.",
+     "next": "Leave the gap empty, and never fill in a guess."
+    }
+   ],
+   "safety": "Use a thermometer without mercury. A broken glass one is a job for an adult. At a window, keep it closed or guarded and allow no climbing. Do not go outdoors in a thunderstorm."
+  },
+  "you-are-the-forecaster": {
+   "title": "You are the forecaster",
+   "materials": "Paper and pencil.",
+   "setup": "Write this down where you can both see it: {record}.",
+   "say": "\"You are the forecaster, so tell me: {ask} Are you nearly sure, is it likely, or is it a coin toss? Why?\" A fair answer: {answer}. Then ask, \"What else would you want to know?\"",
+   "watch": [
+    {
+     "see": "Says what is likely, gives a reason, and leaves room for being wrong.",
+     "means": "Your child may be using a pattern the way forecasters do.",
+     "next": "Say, \"Make up a record, and I will be the forecaster.\""
+    },
+    {
+     "see": "Says it will surely happen.",
+     "means": "A pattern can feel like a promise.",
+     "next": "Ask, \"Would you bet your dessert on it? What could go another way?\""
+    },
+    {
+     "see": "Says nobody can know.",
+     "means": "It is right that nobody can be certain.",
+     "next": "Ask, \"If you had to choose, which would you pick, and why?\""
+    },
+    {
+     "see": "Says the other thing is due, because it is time for a change.",
+     "means": "This is a very common idea, about dice too.",
+     "next": "Say, \"Some dry days in a row do not make rain due.\" Ask, \"What would really bring a change?\" New wind and new clouds."
+    }
+   ]
+  },
+  "test-an-old-saying": {
+   "title": "Test an old saying",
+   "materials": "A calendar or a sheet with boxes, and a pencil.",
+   "setup": "Choose this saying: {saying}. How to score it: {how}.",
+   "say": "First ask, \"Do you think it is true? How often must it be right for you to trust it?\" Keep score for {time}: right, wrong, or no chance to test. Then ask, \"What does your score say?\" Useful to know: {know}.",
+   "watch": [
+    {
+     "see": "Counts the misses as well as the hits.",
+     "means": "Your child is testing fairly.",
+     "next": "Ask, \"Would guessing the same thing every day do as well?\" Try that on the score sheet."
+    },
+    {
+     "see": "Remembers only the times it was right.",
+     "means": "Everyone does that, so we write it down.",
+     "next": "Ask, \"What happened on the days with no mark?\""
+    },
+    {
+     "see": "Wants to stop after two days.",
+     "means": "Two days are few.",
+     "next": "Ask, \"How many would be enough to convince me?\""
+    },
+    {
+     "see": "The thing never happens.",
+     "means": "That is a result too.",
+     "next": "Choose another saying."
+    }
+   ],
+   "safety": "Never look at the sun: wait until it has set. Do not go outdoors in a thunderstorm."
+  }
+ },
+ "lines": {
+  "pattern-or-once": "Is it a pattern, or did it happen once? Tap one. Then tap the check mark.",
+  "pattern-or-once.pattern": "It is a pattern. It comes back again and again, so we can guess.",
+  "pattern-or-once.once": "It happened once. One time does not tell what is likely.",
+  "rainy-graph.read": "The bars show rainy days in each month. How many in {a}? Type the answer.",
+  "rainy-graph.more": "The bars show rainy days in each month. How many more in {a} than in {b}? Type the answer."
+ }
+}

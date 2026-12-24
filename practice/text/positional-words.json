@@ -1,0 +1,180 @@
+{
+ "title": "Where is it",
+ "intro": "Your child is learning that a place word tells where one thing is compared with another. Some things, such as a toy with a face, have a front of their own, while for others it depends on where you stand, and the same place can be told from either thing: behind one, in front of the other.",
+ "errors": {
+  "opposite-place": {
+   "means": "Your child may know it is about up and down, and not yet which word is which.",
+   "next": "Put a hand above the head, then below the chin, saying each word."
+  },
+  "another-place": {
+   "means": "The word may be new, or may mean only near to your child.",
+   "next": "Put a real thing in all the places and say each word."
+  }
+ },
+ "tasks": {
+  "where-is-its-face": {
+   "title": "The toy's front and back",
+   "materials": "A soft toy with a face and a {thing}.",
+   "setup": "Put the toy on the floor, turned sideways to your child, so its face points neither at them nor away. Keep your hands and eyes still.",
+   "say": "\"Put the {thing} {one} the toy.\" Take it back. \"Now put it {two} the toy.\" In front is where the toy's face looks, and behind is where its back is.",
+   "watch": [
+    {
+     "see": "Goes by the face, both times.",
+     "means": "Your child may be using the toy's own front.",
+     "next": "Turn the toy around, ask again and see what changes."
+    },
+    {
+     "see": "For in front of, puts it between themself and the toy.",
+     "means": "Your child may go by their own view. People do say it that way too.",
+     "next": "Ask, \"Can the toy see it? Where would the toy say in front is?\""
+    },
+    {
+     "see": "Swaps the two places.",
+     "means": "The words may be mixed up.",
+     "next": "Let your child stand in the toy's place and ask, \"What do you see in front of you?\""
+    },
+    {
+     "see": "Puts it on the toy, or right beside it.",
+     "means": "Your child may hear the words as near.",
+     "next": "Use bodies: \"Stand in front of me. Stand behind me.\""
+    }
+   ],
+   "safety": "Use a {thing} that is too big to swallow."
+  },
+  "in-the-gap": {
+   "title": "In between",
+   "materials": "A {a}, a {b} and a {c}.",
+   "setup": "Put the {a} and the {b} on the floor, {gap}. Keep your hands and eyes still.",
+   "say": "\"Put the {c} between the {a} and the {b}.\" Then move the {b}, so that the {a} and the {b} are both on the same side of the {c}. \"Where is the {c} now? How can we make it between again?\"",
+   "watch": [
+    {
+     "see": "Puts it in the gap, and later moves something to make it so again.",
+     "means": "Your child may know that between needs one on each side.",
+     "next": "Ask your child to stand between two things."
+    },
+    {
+     "see": "Puts it beside one of them, on the outer side.",
+     "means": "Your child may hear next to.",
+     "next": "Put one hand on each and say, \"Between is in here.\""
+    },
+    {
+     "see": "Puts it on top of one.",
+     "means": "Your child may be doing the usual thing with it.",
+     "next": "Say on, then between, moving it each time."
+    },
+    {
+     "see": "Says it is still between because it has not moved.",
+     "means": "The {c} stayed still. The {b} is what moved.",
+     "next": "Walk a finger from the {a} to the {b} and ask if you meet the {c} on the way."
+    }
+   ],
+   "safety": "Use nothing that can break."
+  },
+  "two-things-to-do": {
+   "title": "Two things to do",
+   "materials": "You need {need}.",
+   "setup": "Put the things within reach. Say the whole direction once, with your hands still.",
+   "say": "\"First {first}, then {second}.\" Wait until your child is done.",
+   "watch": [
+    {
+     "see": "Does both as said.",
+     "means": "Your child may know the words and hold two steps.",
+     "next": "Let your child give you two directions."
+    },
+    {
+     "see": "Does one and stops.",
+     "means": "Two may be a lot to remember. It says little about the words.",
+     "next": "Give the missing one alone and see if your child knows it."
+    },
+    {
+     "see": "Goes to the right thing and the wrong place.",
+     "means": "That place word may be the hard part.",
+     "next": "Try that word alone, then show it and a different place word one after the other."
+    },
+    {
+     "see": "Watches you for a hint.",
+     "means": "Your child may be reading your face and hands.",
+     "next": "Stand behind your child and say it."
+    }
+   ],
+   "safety": "Use a sturdy chair and no standing on it. Use nothing that can break.",
+   "values": {
+    "a chair with space under it, a sock, a cup that does not break": "a chair with space under it, a sock and a cup that does not break"
+   }
+  },
+  "now-start-with-the-other": {
+   "title": "Start with the other one",
+   "materials": "A {a} and a {b}.",
+   "setup": "{place} Make sure your child can see both.",
+   "say": "\"Where is the {a}?\" Then, \"Now start with the {b}. Where is the {b}?\" You may begin the sentence: \"The {b} is ...\" One answer: the {a} is {one} the {b}, and the {b} is {two} the {a}.",
+   "watch": [
+    {
+     "see": "Says {two}, or another true word.",
+     "means": "Your child may see the place from either thing.",
+     "next": "Let your child set up a new pair."
+    },
+    {
+     "see": "Says {one} both times.",
+     "means": "{same}",
+     "next": "{samenext}"
+    },
+    {
+     "see": "Says \"there\", or points.",
+     "means": "Your child may know the place and not yet the words.",
+     "next": "Say the first half and let your child add the last word."
+    },
+    {
+     "see": "Names another true place, such as on the floor.",
+     "means": "It is true, though not about these two.",
+     "next": "Ask, \"Compared with the {a}?\""
+    }
+   ],
+   "safety": "Use nothing that can break.",
+   "values": {
+    "book on the table, sock lying on top of it": "Put the book on the table and lay the sock on top of it.",
+    "teddy bear facing your child, cup behind its back but peeping out": "Sit the teddy bear facing your child, with the cup behind its back but peeping out.",
+    "box on the floor, spoon at its side": "Put the box on the floor with the spoon at its side.",
+    "shoe on the floor under a chair": "Put the shoe on the floor under a chair.",
+    "may keep the word and swap the things, which is common": "Your child may keep the word and swap the things, which is common.",
+    "right here: beside works both ways": "It is right here, because beside works both ways.",
+    "touch the book, then the sock: did your hand go up or down?": "Touch the book, then the sock, and ask, \"Did your hand go up or down?\"",
+    "use bodies: your child stands behind you; where are you?": "Use bodies. Your child stands behind you, and you ask, \"Where am I?\"",
+    "try one on top of the other: does it still work both ways?": "Try one on top of the other and ask if the same word still works both ways.",
+    "touch the shoe, then the chair: did your hand go up or down?": "Touch the shoe, then the chair, and ask, \"Did your hand go up or down?\""
+   }
+  },
+  "hide-it-and-tell-me": {
+   "title": "Hide it and tell me",
+   "materials": "A soft toy or {thing}.",
+   "setup": "Stay in the room while your child hides it in {room}. Look away for a count of ten at most, and keep listening. With a child under 3, keep watching and pretend not to know. You are the seeker, and you do only what the words say.",
+   "say": "\"Tell me where to look, only with words.\" If you are lost, ask, \"Is it above, below, behind, in front, between or beside something?\"",
+   "watch": [
+    {
+     "see": "Uses place words and names a thing nearby.",
+     "means": "Your child can put a place into words.",
+     "next": "Ask for a second clue from the other side."
+    },
+    {
+     "see": "Says \"there\", or runs to it.",
+     "means": "Your child wants to show you, and the words are harder.",
+     "next": "Say, \"I have to keep my hands on my knees. Tell me.\""
+    },
+    {
+     "see": "Names only the thing nearby.",
+     "means": "Your child may be halfway there.",
+     "next": "Go to it, look in the wrong place and ask, \"Here?\""
+    },
+    {
+     "see": "Says up or down for above or below.",
+     "means": "You understood, and everyday words do the job too.",
+     "next": "Say it back, such as \"Yes, above the shelf.\""
+    }
+   ],
+   "safety": "Clear the floor first, and agree on safe low places. No climbing, and no hiding in or near machines, chests, fridges or cords."
+  },
+  "three-places": {
+   "title": "Above, below or beside",
+   "about": "Can your child pick the picture that shows the place they hear?"
+  }
+ }
+}

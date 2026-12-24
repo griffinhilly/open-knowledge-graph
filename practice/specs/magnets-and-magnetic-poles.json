@@ -1,0 +1,638 @@
+{
+ "topic": "magnets-and-magnetic-poles",
+ "understand": {
+  "metals": "a magnet pulls iron, nickel, cobalt and most steel; not aluminum, copper, brass, gold or silver",
+  "poles": "every magnet has a north and a south pole; the pull is strongest there",
+  "rule": "unlike poles pull together, like poles push apart",
+  "push": "only another magnet can be pushed away; plain iron is always pulled",
+  "through": "the pull goes through air, paper, wood, water and skin",
+  "size": "a big magnet is not always a strong one",
+  "half": "a magnet broken in two gives two magnets, each with both poles",
+  "earth": "a compass needle is a small magnet that lines up with the magnetism of the Earth; it points roughly north"
+ },
+ "can": {
+  "metal": {
+   "claim": "recognize",
+   "does": "predicts what a magnet pulls, also among metals"
+  },
+  "poles": {
+   "claim": "recognize",
+   "does": "says from the poles whether two magnets pull or push"
+  },
+  "use": {
+   "claim": "explain",
+   "does": "explains what magnets do through things, in pieces and with iron"
+  },
+  "house": {
+   "claim": "explain",
+   "does": "bets, tests and sorts metal things at home"
+  },
+  "strength": {
+   "claim": "explain",
+   "does": "measures how strong a magnet is, in a fair way"
+  },
+  "which": {
+   "claim": "transfer",
+   "does": "finds out which of two things is the magnet"
+  }
+ },
+ "errors": {
+  "misses-iron": {
+   "looks": "says a magnet does not pull a thing of iron or steel",
+   "suggests": "may not know that it is iron or steel, as paint or tin hides it",
+   "next": "ask: what is it made of under the paint?"
+  },
+  "all-metals-stick": {
+   "looks": "says a magnet pulls this metal",
+   "suggests": "many people think all metals stick; in one study 39 in 100 trainee teachers did",
+   "next": "test foil, a penny and a steel paper clip side by side"
+  },
+  "things-that-are-not-metal": {
+   "looks": "says a magnet pulls something that is not metal",
+   "suggests": "may think of glue, or go by weight",
+   "next": "test wood, glass and plastic"
+  },
+  "thinks-like-poles-pull": {
+   "looks": "says two equal poles pull together",
+   "suggests": "may expect like to go with like",
+   "next": "say: N and N push, S and S push; feel it with two magnets"
+  },
+  "thinks-unlike-poles-push": {
+   "looks": "says a north and a south pole push apart",
+   "suggests": "may have the rule turned round",
+   "next": "say: north and south pull; feel it with two magnets"
+  },
+  "one-pole-only": {
+   "looks": "thinks a magnet can have just one pole",
+   "suggests": "breaking seems to part the two ends",
+   "next": "draw a magnet, cut it on paper, and write N and S on each piece"
+  },
+  "big-is-strong": {
+   "looks": "takes the bigger magnet for the stronger one",
+   "suggests": "bigger is stronger with many things",
+   "next": "count how many sheets of paper each can pull through"
+  },
+  "must-touch": {
+   "looks": "thinks the pull needs touch, or stops at paper or water",
+   "suggests": "most pulls we know need a hand",
+   "next": "move a clip through a sheet of paper"
+  },
+  "same-poles-pull": {
+   "looks": "mixes up which poles pull and which push",
+   "suggests": "the rule goes against: like goes with like",
+   "next": "say it with two magnets in hand: turn one round and feel the change"
+  },
+  "iron-is-a-magnet": {
+   "looks": "takes plain iron for a magnet, or the other way round",
+   "suggests": "both stick to each other",
+   "next": "ask: did you ever feel a push?"
+  },
+  "same-everywhere": {
+   "looks": "says the pull is the same all over the magnet",
+   "suggests": "may have held only one part of it",
+   "next": "slide a steel clip along a bar magnet: where does it hold best?"
+  },
+  "compass-idea": {
+   "looks": "does not know that the needle is a magnet",
+   "suggests": "it looks like any other arrow",
+   "next": "hold a magnet near a cheap compass for a moment: what does the needle do?"
+  }
+ },
+ "lines": {
+  "pulled": "does a magnet pull it?",
+  "pulled.y": "it is made of iron or of steel, and steel is mostly iron",
+  "pulled.n": "there is no iron, nickel or cobalt in it that a magnet could pull enough to feel",
+  "pulled.coat": "the pull goes through the plastic to the steel inside",
+  "pulled.paint": "the pull goes through the paint to the iron",
+  "pulled.nickel": "in spite of its name it is mostly copper, and a magnet does not hold it",
+  "pulled.glass": "glass is not a metal; heavy or light does not matter",
+  "pulled.wood": "wood is not a metal, and there is no iron in it",
+  "poles.broken": "what do you have now?",
+  "poles.broken.why": "every piece of a magnet has a north and a south pole; nobody can cut one pole off | never break one to see: small pieces are dangerous when swallowed",
+  "poles.size": "which one is stronger?",
+  "poles.size.why": "what counts is how hard it pulls, not how big it is",
+  "poles.paper": "what does the clip do?",
+  "poles.paper.why": "the pull goes through paper; and a clip is steel, so it is pulled and not pushed",
+  "poles.gray-bar": "what is the gray bar?",
+  "poles.gray-bar.why": "two magnets would push in some positions; plain iron is only pulled",
+  "poles.push": "what do you know now?",
+  "poles.push.why": "only a magnet can be pushed away by a magnet",
+  "poles.where-strong": "where is the pull weakest?",
+  "poles.where-strong.why": "the pull is strongest at the poles, which lie at the ends of this magnet",
+  "poles.water": "what does the clip do?",
+  "poles.water.why": "the pull goes through plastic and water",
+  "poles.cans": "what can it lift?",
+  "poles.cans.why": "it pulls steel and not aluminum; light or heavy does not matter",
+  "poles.ring": "can that be true?",
+  "poles.ring.why": "there must be iron, nickel or cobalt in the ring",
+  "poles.four": "what does each piece have?",
+  "poles.four.why": "each piece is a whole magnet, only smaller | never break one to see: small pieces are dangerous when swallowed",
+  "poles.jump": "why?",
+  "poles.jump.why": "a magnet pulls iron and steel from a small distance",
+  "poles.compass": "what is its needle?",
+  "poles.compass.why": "it turns until it lines up with the magnetism of the Earth",
+  "poles.test": "how can you find out which one is stronger?",
+  "poles.test.why": "the pull is what counts; size and weight do not tell",
+  "poles.nail": "what happens?",
+  "poles.nail.why": "a plain nail is pulled by both poles; only another magnet can be pushed",
+  "poles.glass-steel": "what does it pull?",
+  "poles.glass-steel.why": "glass is not pulled at all; weight does not matter"
+ },
+ "tasks": [
+  {
+   "id": "does-a-magnet-pull-it",
+   "can": "metal",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "pulled",
+    "groups": {
+     "y": "yes, it is pulled",
+     "n": "no, it is not pulled"
+    },
+    "items": [
+     {
+      "t": "An iron nail",
+      "g": "y",
+      "e": {
+       "n": "misses-iron"
+      }
+     },
+     {
+      "t": "A steel paper clip",
+      "g": "y",
+      "e": {
+       "n": "misses-iron"
+      }
+     },
+     {
+      "t": "A steel food can",
+      "g": "y",
+      "e": {
+       "n": "misses-iron"
+      }
+     },
+     {
+      "t": "A cast iron pan",
+      "g": "y",
+      "e": {
+       "n": "misses-iron"
+      }
+     },
+     {
+      "t": "Staples made of steel",
+      "g": "y",
+      "e": {
+       "n": "misses-iron"
+      }
+     },
+     {
+      "t": "A steel paper clip with a plastic coat",
+      "g": "y",
+      "e": {
+       "n": "misses-iron"
+      },
+      "w": "coat"
+     },
+     {
+      "t": "A painted iron gate",
+      "g": "y",
+      "e": {
+       "n": "misses-iron"
+      },
+      "w": "paint"
+     },
+     {
+      "t": "Aluminum foil",
+      "g": "n",
+      "e": {
+       "y": "all-metals-stick"
+      }
+     },
+     {
+      "t": "A copper wire",
+      "g": "n",
+      "e": {
+       "y": "all-metals-stick"
+      }
+     },
+     {
+      "t": "A gold ring",
+      "g": "n",
+      "e": {
+       "y": "all-metals-stick"
+      }
+     },
+     {
+      "t": "A brass key",
+      "g": "n",
+      "e": {
+       "y": "all-metals-stick"
+      }
+     },
+     {
+      "t": "An aluminum soda can",
+      "g": "n",
+      "e": {
+       "y": "all-metals-stick"
+      }
+     },
+     {
+      "t": "A US five-cent coin, called a nickel",
+      "g": "n",
+      "e": {
+       "y": "all-metals-stick"
+      },
+      "w": "nickel"
+     },
+     {
+      "t": "A heavy glass jar",
+      "g": "n",
+      "e": {
+       "y": "things-that-are-not-metal"
+      },
+      "w": "glass"
+     },
+     {
+      "t": "An iron horseshoe",
+      "g": "y",
+      "e": {
+       "n": "misses-iron"
+      }
+     },
+     {
+      "t": "A steel sewing needle",
+      "g": "y",
+      "e": {
+       "n": "misses-iron"
+      }
+     },
+     {
+      "t": "A chain of plain iron",
+      "g": "y",
+      "e": {
+       "n": "misses-iron"
+      }
+     },
+     {
+      "t": "A silver necklace, no other metal in it",
+      "g": "n",
+      "e": {
+       "y": "all-metals-stick"
+      }
+     },
+     {
+      "t": "A copper pipe",
+      "g": "n",
+      "e": {
+       "y": "all-metals-stick"
+      }
+     },
+     {
+      "t": "A wooden spoon",
+      "g": "n",
+      "e": {
+       "y": "things-that-are-not-metal"
+      },
+      "w": "wood"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "pull-or-push",
+   "can": "poles",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "poles",
+   "params": {},
+   "items": 8
+  },
+  {
+   "id": "what-will-the-magnets-do",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "poles",
+    "items": [
+     {
+      "id": "broken",
+      "show": "A bar magnet breaks in the middle.",
+      "a": "Two magnets, each with two poles.",
+      "no": {
+       "One north piece and one south piece, each alone.": "one-pole-only",
+       "Two pieces of iron that are not magnets now.": "one-pole-only"
+      }
+     },
+     {
+      "id": "size",
+      "show": "A big flat fridge magnet holds one sheet of paper. A smaller magnet holds ten.",
+      "a": "The smaller one",
+      "no": {
+       "The big one, since it is bigger.": "big-is-strong",
+       "Both the same, as magnets are all alike.": "big-is-strong"
+      }
+     },
+     {
+      "id": "paper",
+      "show": "A steel paper clip lies on a sheet of paper. You move a magnet about underneath.",
+      "a": "It follows the magnet.",
+      "no": {
+       "Nothing, as the paper is in between.": "must-touch",
+       "It slides away from the magnet.": "same-poles-pull"
+      }
+     },
+     {
+      "id": "gray-bar",
+      "show": "You have a magnet and a gray bar. Both ends of the magnet pull both ends of the bar. Nothing ever pushes.",
+      "a": "Plain iron or steel",
+      "no": {
+       "A magnet with two north poles": "one-pole-only",
+       "A magnet like the other one": "iron-is-a-magnet"
+      }
+     },
+     {
+      "id": "push",
+      "show": "Two gray bars lie on a table. At one spot you feel them push apart.",
+      "a": "Both bars are magnets.",
+      "no": {
+       "One is a magnet and one is iron.": "iron-is-a-magnet",
+       "Neither of them is a magnet.": "iron-is-a-magnet"
+      }
+     },
+     {
+      "id": "where-strong",
+      "show": "You touch a steel clip to one end, to the middle and to the other end of a bar magnet. The poles are at its ends.",
+      "a": "In the middle",
+      "no": {
+       "At the north end": "same-poles-pull",
+       "It is the same all over.": "same-everywhere"
+      }
+     },
+     {
+      "id": "water",
+      "show": "A steel paper clip lies in a plastic cup of water. You slide a magnet along the outside of the cup.",
+      "a": "It moves along with the magnet.",
+      "no": {
+       "Nothing.": "must-touch",
+       "It stays, since water stops the pull.": "must-touch"
+      }
+     },
+     {
+      "id": "cans",
+      "show": "A big magnet hangs over an aluminum soda can and a steel food can.",
+      "a": "Only the steel food can.",
+      "no": {
+       "Both cans.": "all-metals-stick",
+       "Only the soda can, since it is so light.": "misses-iron"
+      }
+     },
+     {
+      "id": "ring",
+      "show": "A ring sticks to a magnet. The seller says: it is pure gold.",
+      "a": "No, magnets do not pull gold.",
+      "no": {
+       "Yes.": "all-metals-stick",
+       "Yes, if the magnet is a very strong one.": "all-metals-stick"
+      }
+     },
+     {
+      "id": "four",
+      "show": "A bar magnet breaks into four pieces.",
+      "a": "Two poles, a north and a south.",
+      "no": {
+       "No poles.": "one-pole-only",
+       "Either a north pole or a south pole, not both.": "one-pole-only"
+      }
+     },
+     {
+      "id": "jump",
+      "show": "A steel clip jumps to a magnet before the two touch.",
+      "a": "The pull works across a gap.",
+      "no": {
+       "By chance.": "must-touch",
+       "The clip was a strong magnet all the time.": "iron-is-a-magnet"
+      }
+     },
+     {
+      "id": "compass",
+      "show": "A compass lies on a rock, far from any iron.",
+      "a": "A small magnet that can turn.",
+      "no": {
+       "A bit of copper.": "compass-idea",
+       "A small arrow that the wind keeps turning.": "compass-idea"
+      }
+     },
+     {
+      "id": "test",
+      "show": "You have two magnets.",
+      "a": "Count the sheets of paper each can hold.",
+      "no": {
+       "Weigh them.": "big-is-strong",
+       "Lay them side by side and take the longer one.": "big-is-strong"
+      }
+     },
+     {
+      "id": "nail",
+      "show": "An iron nail comes near one end of a magnet, then near the other end.",
+      "a": "It is pulled both times.",
+      "no": {
+       "It is pulled once.": "one-pole-only",
+       "It is pulled once and pushed away once.": "iron-is-a-magnet"
+      }
+     },
+     {
+      "id": "glass-steel",
+      "show": "A heavy glass ball and a light steel pin lie the same small distance from a magnet.",
+      "a": "The steel pin and not the glass.",
+      "no": {
+       "Both.": "things-that-are-not-metal",
+       "The glass ball, since it is so much heavier.": "things-that-are-not-metal"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "bet-on-the-metal",
+   "can": "house",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pair": "an empty soda can and an empty food can, no sharp rim",
+      "what": "a food can is steel and is pulled; most drink cans are aluminum and are not"
+     },
+     {
+      "pair": "coins and a few keys",
+      "what": "US coins are not pulled; most keys are brass and are not pulled; a key that sticks has iron or steel in it"
+     },
+     {
+      "pair": "four or five spoons, forks and pans",
+      "what": "some stainless steel is pulled and some is not, so both can happen; cast iron is always pulled; aluminum is not"
+     },
+     {
+      "pair": "a zipper, a belt buckle and a pair of blunt scissors",
+      "what": "the scissors are nearly always pulled at the blades; zippers and buckles can go either way"
+     }
+    ]
+   },
+   "materials": "one big fridge magnet or toy magnet in one piece | {pair}",
+   "setup": "lay the things in a row",
+   "ask": "ask before: which will be pulled? child puts a slip of paper with yes or no on each | test | sort again by what happened | what usually happens: {what} | ask: so what is the rule? is it: all metal? | rule: iron and most steel, not metal in general",
+   "watch": [
+    {
+     "see": "says: only some metals",
+     "means": "has let go of the usual idea",
+     "next": "ask: how could this help at a recycling plant? | big magnets lift out the steel"
+    },
+    {
+     "see": "says all metal sticks, though some did not",
+     "means": "the idea is stronger than one test",
+     "next": "make two rows, and ask: what are these made of?"
+    },
+    {
+     "see": "a thing you thought sure turns out the other way",
+     "means": "happens: things are plated and mixed",
+     "next": "ask: what may be under the shiny skin?"
+    },
+    {
+     "see": "tests plastic, wood and cloth too",
+     "means": "a good, wide test",
+     "next": "ask: did anything surprise you?"
+    }
+   ],
+   "safety": "small magnets are dangerous when swallowed: two or more can pull together through the gut and tear it | use only magnets too big to swallow, in one piece, with nothing that can come loose; never magnet balls or a magnet out of a broken toy | never break a magnet; if one breaks, a grown-up picks up every piece and throws it away | count them before and after, then put them out of reach | swallowed, or maybe swallowed, even one: emergency room at once, do not wait for signs; nothing to eat or drink, do not make child vomit; Poison Help 1-800-222-1222; 911 if child has trouble breathing | keep magnets away from a pacemaker or other medical device, and from bank cards | keep the magnet off phones, screens and watches | coins and keys: choking risk for a child under 3 or one who mouths things | cans with sharp rims: leave out"
+  },
+  {
+   "id": "how-many-sheets",
+   "can": "strength",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "two different magnets, a big one and a small one that is still too big to swallow",
+      "expect": "the big one is not always the winner"
+     },
+     {
+      "what": "one magnet, at an end or edge and then in the middle",
+      "expect": "often the ends or edges are stronger, as the poles are there; a flat, bendy fridge magnet has many thin stripes of poles and feels about the same all over one side"
+     },
+     {
+      "what": "the front and the back of a flat, bendy fridge magnet",
+      "expect": "the plain back holds much better than the picture side"
+     }
+    ]
+   },
+   "materials": "{what} | a fridge door or another steel thing that magnets stick to | a stack of paper, cut small",
+   "setup": "nothing between: check that it holds",
+   "ask": "say: put one sheet between, then two, then more, until it slides off | ask before: how many will it take? | write the numbers side by side | what may happen: {expect} | ask: what did we keep the same? does the pull go through paper? | try the same count again: is it equal?",
+   "watch": [
+    {
+     "see": "uses the same paper and the same spot on the door each time",
+     "means": "plans a fair test",
+     "next": "ask: what if the paper were thicker?"
+    },
+    {
+     "see": "says the big one must be stronger, whatever the count",
+     "means": "size rule",
+     "next": "ask: what do the sheets say?"
+    },
+    {
+     "see": "gets another number the second time",
+     "means": "normal: tests wobble",
+     "next": "ask: how many times should we try, to be sure?"
+    },
+    {
+     "see": "it holds nothing, not even bare",
+     "means": "stainless or aluminum door, or a weak magnet",
+     "next": "try a steel shelf"
+    }
+   ],
+   "safety": "small magnets are dangerous when swallowed: two or more can pull together through the gut and tear it | use only magnets too big to swallow, in one piece, with nothing that can come loose; never magnet balls or a magnet out of a broken toy | never break a magnet; if one breaks, a grown-up picks up every piece and throws it away | count them before and after, then put them out of reach | swallowed, or maybe swallowed, even one: emergency room at once, do not wait for signs; nothing to eat or drink, do not make child vomit; Poison Help 1-800-222-1222; 911 if child has trouble breathing | keep magnets away from a pacemaker or other medical device, and from bank cards, phones, screens and watches | paper only: no fingers between two strong magnets"
+  },
+  {
+   "id": "which-one-is-the-magnet",
+   "can": "which",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "say": [
+      "find out which one is the magnet, without a fridge and without any other metal",
+      "find out which one is the magnet, and tell me how you can be sure"
+     ],
+     "order": [
+      "your child tries, you watch",
+      "your child tells you what to do, and you do exactly that and no more"
+     ]
+    }
+   },
+   "materials": "two bar magnets or toy train magnets, too big to swallow, with poles that push and pull | one steel thing about as long, such as a butter knife with a round end that a magnet pulls",
+   "setup": "wrap one magnet and the steel thing each in one layer of paper, so that both look alike | mark nothing | keep the second magnet, unwrapped, as the tester",
+   "ask": "say: one is a magnet, one is only steel. {say} | {order} | the way: bring one end of the tester to each packet, then turn the tester round | the steel is pulled both times; the magnet is pulled once and pushed once | ask: which tells you more, a pull or a push? why?",
+   "watch": [
+    {
+     "see": "turns the tester round and waits for a push",
+     "means": "has found the test that settles it",
+     "next": "ask: could you do it with a compass?"
+    },
+    {
+     "see": "says it is a magnet because it is pulled",
+     "means": "true for both packets",
+     "next": "ask: is the other one pulled, too?"
+    },
+    {
+     "see": "goes by weight or feel through the paper",
+     "means": "clever, and not a test for a magnet",
+     "next": "ask: and if they weighed the same?"
+    },
+    {
+     "see": "no push can be found",
+     "means": "the tester is held to the middle, or the magnet is a flat, bendy one",
+     "next": "use the ends, and check both magnets bare first"
+    }
+   ],
+   "safety": "small magnets are dangerous when swallowed: two or more can pull together through the gut and tear it | use only magnets too big to swallow, in one piece, with nothing that can come loose; never magnet balls or a magnet out of a broken toy | never break a magnet; if one breaks, a grown-up picks up every piece and throws it away | count them before and after, then put them out of reach | swallowed, or maybe swallowed, even one: emergency room at once, do not wait for signs; nothing to eat or drink, do not make child vomit; Poison Help 1-800-222-1222; 911 if child has trouble breathing | keep magnets away from a pacemaker or other medical device, and from bank cards | no fingers between two strong magnets: they can pinch"
+  }
+ ],
+ "left_out": {
+  "a home-made compass": "in the lesson; it needs care and a place with no iron near",
+  "why some metals are magnetic": "later"
+ },
+ "sources": [
+  "https://www.goudsmitmagnetics.com/en-us/news/which-metals-are-magnetic-what-a-magnet-will-and-will-not-attract",
+  "https://en.wikipedia.org/wiki/Nickel_(United_States_coin)",
+  "https://en.wikipedia.org/wiki/Steel_and_tin_cans",
+  "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Magnets",
+  "https://www.poison.org/articles/toy-magnets-are-dangerous-for-children",
+  "https://health.clevelandclinic.org/what-to-do-if-your-child-eats-toys-magnets-or-batteries/",
+  "https://spark.iop.org/sites/default/files/media/documents/BEST%20Diagnostic%20questions%20for%20Rules%20for%20magnetism_0.doc (summary only)",
+  "https://kjmagnetics.com/blog/remagnetizing-flexible-fridge-magnets (summary only)",
+  "https://www.usgs.gov/faqs/what-declination"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "topic": "mountains-valleys-and-plains",
+ "understand": {
+  "shapes": "land has different shapes",
+  "mountain": "mountain = land that rises high above the land around it | has sloping sides and a top",
+  "valley": "valley = low land between higher land | often has a river",
+  "plain": "plain = wide, mostly flat land"
+ },
+ "can": {
+  "point": {"claim": "recognize", "does": "moves a toy to the mountain, the valley or the plain"},
+  "build": {"claim": "produce", "does": "builds a mountain, a valley and a plain when asked"},
+  "low": {"claim": "transfer", "does": "predicts that water or a ball ends up in the low place"},
+  "see": {"claim": "transfer", "does": "traces the shape of real or pictured land and finds high, low and flat parts"}
+ },
+ "errors": {},
+ "tasks": [
+  {"id": "toy-goes-walking", "can": "point", "mode": "DO", "judge": "adult", "medium": "adult", "level": 1, "gen": "adultCard",
+   "params": {"slots": {"toy": ["a toy car", "a small toy animal", "two walking fingers"], "hills": ["two cushions", "two piles of clothes", "two rolled-up towels"]}},
+   "materials": "a blanket | {hills} | {toy}", "setup": "lay the blanket over {hills}, with a dip between them | leave part of it wide and flat | say once: mountain, valley, plain, and touch each",
+   "ask": "child moves {toy} | ask, one at a time, in any order: can you go to the mountain? can you go to the valley? can you go to the plain? | adult does not point, and does not say up, down, high, low or flat: those words give it away",
+   "watch": [
+    {"see": "goes to all three", "means": "may know the three words here", "next": "child gives the orders, adult does the moving"},
+    {"see": "finds the mountain, mixes valley and plain", "means": "both are lower than the mountain | an easy mix-up", "next": "feel it: a valley has high sides, a plain has none"},
+    {"see": "goes up when asked for the valley", "means": "the word may be new", "next": "say valley, low land between, while running a hand down into the dip"},
+    {"see": "goes everywhere, follows no question", "means": "is enjoying the land", "next": "join in, name each place as child passes it"}],
+   "safety": "small toys: choking risk under 3 or if child mouths things | blanket off faces"},
+  {"id": "build-the-land", "can": "build", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"rows": [{"land": "a mountain", "is": "high, with sloping sides and a top", "more": "a second mountain close by, then find the valley", "start": "spread out"}, {"land": "a valley", "is": "low, with higher land on both sides", "more": "a river that runs along it", "start": "spread out"}, {"land": "a plain", "is": "wide and flat", "more": "one mountain at the edge", "start": "in a heap or bunched up, so it is not flat yet"}], "slots": {"stuff": ["damp sand", "play dough", "a towel", "damp soil"]}},
+   "materials": "{stuff}", "setup": "put out {stuff}, {start}, on a tray or outdoors",
+   "ask": "ask child to make {land} | if the word is new, say it is land that is {is} | when done: show me what makes it {land}",
+   "watch": [
+    {"see": "shape fits, child can show why", "means": "may know what makes {land}", "next": "ask for {more}"},
+    {"see": "shape fits, child cannot say why", "means": "hands may know before words do", "next": "touch it together and say: {is}"},
+    {"see": "makes a different shape of land", "means": "may know another land word better", "next": "name what was made, then build {land} side by side"},
+    {"see": "makes something else entirely", "means": "the stuff invites other ideas | fine", "next": "enjoy it, ask about land another day"}],
+   "safety": "sand and soil: keep from eyes and mouth, wash hands after, use damp not dusty, cover cuts, avoid places used by cats or dogs, none from beside old painted walls or busy roads (lead) | dough: not for eating, shop-bought or from a recipe that cooks the dough, never raw-flour dough (it can carry germs)"},
+  {"id": "where-will-it-go", "can": "low", "mode": "DO", "judge": "adult", "medium": "adult", "level": 3, "gen": "adultCard",
+   "params": {"rows": [{"from": "the top of one hill", "lands": "in the valley, or off the other side on the floor; both are low places"}, {"from": "the side of a hill, facing the dip", "lands": "in the valley"}], "slots": {"thing": ["a ball", "an orange"]}},
+   "materials": "a blanket | two cushions | {thing}", "setup": "blanket over two cushions with a dip between them | hills steep, blanket pulled smooth | adult tries one roll before child is watching; if it sticks, make the hills steeper | hold {thing} at {from}",
+   "ask": "ask: if I let go, where will it stop? put your finger there | let go and look | then: if rain fell on this land, where would the water go? | answer: {thing} stops {lands} | rain runs down to the low places too",
+   "watch": [
+    {"see": "points to a low place, on either side, before adult lets go", "means": "may expect things to end up low", "next": "ask where a river might run"},
+    {"see": "points to where it is now", "means": "may be answering a different question", "next": "let child let go a few times, then ask again"},
+    {"see": "changes the guess after seeing it", "means": "is learning from what happened", "next": "move the cushions, guess again"},
+    {"see": "rolls it again and again, does not guess", "means": "testing comes before telling", "next": "say where it really stopped, and that it is a low place"}],
+   "safety": "use a ball too big to fit in a mouth | hard orange: roll, do not throw"},
+  {"id": "trace-the-land", "can": "see", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"slots": {"where": ["from a window", "on a walk or a bus ride", "in a picture book", "in a photo of hills or fields"]}},
+   "materials": "none, or a book or photo", "setup": "find some land to look at {where} | a small slope or a flat field is enough | if only buildings show, use a picture",
+   "ask": "ask child to draw the edge of the land in the air with one finger | then: where is the highest bit? where is the flattest bit?",
+   "watch": [
+    {"see": "finger goes up, down and flat with the land", "means": "may see the shape of the land", "next": "ask for a word: mountain, hill, valley, plain"},
+    {"see": "traces trees or houses", "means": "sees what stands on the land", "next": "ask: and the ground under them?"},
+    {"see": "says there are no mountains", "means": "may well be right | many places have none", "next": "ask what shape the land here has"},
+    {"see": "calls any slope a mountain", "means": "fair | hill and mountain have no sharp line", "next": "say hill for a small one, mountain for a very big one"}],
+   "safety": "streets: hold hands | window: closed or guarded, no climbing"}
+ ],
+ "left_out": {
+  "how mountains form, millions of years": "beyond a fair score at this age",
+  "screen task": "only one land picture is available, and land is a shape to walk a hand over",
+  "mountain or hill": "there is no agreed line between them",
+  "canyon, plateau, island": "other land words can wait"
+ }
+}

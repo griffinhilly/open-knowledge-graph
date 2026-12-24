@@ -1,0 +1,190 @@
+{
+ "title": "Recognizing your triggers",
+ "intro": "A trigger is something that often sets off a strong feeling in a person, such as noise, hunger, a sudden change or being laughed at. One time tells little, so your child is learning to look at what several times have in common.",
+ "errors": {
+  "goes-by-one-entry": {
+   "means": "Your child may be stopping at the first clue.",
+   "next": "Read all three. Ask, \"Is it in each of them?\""
+  },
+  "blames-the-person": {
+   "means": "Your child may be taking a pattern for a character.",
+   "next": "Ask, \"What was going on just before?\""
+  }
+ },
+ "tasks": {
+  "three-days-one-pattern": {
+   "title": "Three days, one pattern",
+   "about": "This checks whether your child can find what several upsets have in common."
+  },
+  "before-during-after": {
+   "title": "Before, during, after",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw three boxes: before, during, after. Say, \"{story}\"",
+   "say": "\"Let us fill the boxes for {who}. What can make it smaller or get {who} ready? What small thing can {who} do when it begins? What is good afterward?\" Some ideas are these. {ideas} Ask, \"Which one would you try first? What if it does not work?\"",
+   "values": {
+    "before: ear protection, a place far off, or a window; during: hold a hand, go in; after: warm drink, tell about it": "Before: ear protection, a place far off, or a window. During: hold a hand, go in. After: a warm drink, and tell about it.",
+    "before: agree on when it ends, a sign five minutes before; during: finish the move, stand up; after: something to eat, say sorry if he has yelled at somebody": "Before: agree on when it ends, and give a sign five minutes before. During: finish the move, stand up. After: something to eat, and say sorry if he has yelled at somebody.",
+    "before: practice in front of one person, breakfast; during: feet on the floor, look at a friend, hold a card; after: rest, tell what went all right": "Before: practice in front of one person, and eat breakfast. During: feet on the floor, look at a friend, hold a card. After: rest, and tell what went all right.",
+    "before: a snack for the way; during: ten minutes alone; after: eat first, then talk, put right what he has said": "Before: a snack for the way. During: ten minutes alone. After: eat first, then talk, and put right what he has said."
+   },
+   "watch": [
+    {
+     "see": "Finds something for each box that fits {who}.",
+     "means": "Your child may see that there are three chances to do something.",
+     "next": "Ask, \"Who could help with it, and how would {who} ask?\""
+    },
+    {
+     "see": "Fills only the box for during.",
+     "means": "Your child thinks of it only when it is there.",
+     "next": "Ask, \"What could {who} do the evening before?\""
+    },
+    {
+     "see": "Says {who} should just stay away from it.",
+     "means": "Your child wants to keep {who} safe.",
+     "next": "Say, \"Sometimes that is right.\" Ask, \"What if that cannot be done, or {who} does not want that?\""
+    },
+    {
+     "see": "Says {who} just has to be calm.",
+     "means": "Your child has heard that.",
+     "next": "Say, \"That is the hardest part. What would make it easier?\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use made-up people."
+  },
+  "who-can-change-something": {
+   "title": "Who can change it?",
+   "materials": "Nothing is needed.",
+   "setup": "You tell and your child thinks along. This is not a quiz. Say, \"{story}\"",
+   "say": "Ask, \"What can {who} do? What can others do?\" What we think: {think} Ask, \"Which would help more here? Whom could {who} ask or tell?\" Say, \"You can learn to handle some things. But nobody has to learn to put up with being hurt or scared.\"",
+   "values": {
+    "Raj: ask in the morning what is on; others: tell him early, write it on a sheet": "Raj can ask in the morning what is on. Others can tell him early and write it on a sheet.",
+    "the others have to stop, and the teacher sees to that; Eva may tell the teacher; she need not learn to like it": "The others have to stop, and the teacher sees to that. Eva may tell the teacher. She need not learn to like it.",
+    "Ben: say so, choose the shirt; others: cut the label out": "Ben can say so and choose the shirt. Others can cut the label out.",
+    "that is not Mia's to manage; the grown-up has to stop; she may tell a teacher, a grandparent or another person she trusts, and tell the next one if nobody helps; 911 if there is danger now": "That is not Mia's to manage. The grown-up has to stop. Mia may tell a teacher, a grandparent or another person she trusts, and tell the next one if nobody helps. Call 911 if there is danger now."
+   },
+   "watch": [
+    {
+     "see": "Finds something for both sides.",
+     "means": "Your child may see that it is not up to {who} alone.",
+     "next": "Ask, \"What if the others do not do it?\""
+    },
+    {
+     "see": "Says it is all up to {who}.",
+     "means": "Your child has often heard, \"Pull yourself together.\"",
+     "next": "Ask, \"What would it cost the others?\""
+    },
+    {
+     "see": "Says it is all up to the others.",
+     "means": "Your child may be tired of being the one.",
+     "next": "Say, \"Often that is right, always when somebody is scared or hurt by others.\" For the rest ask, \"Is there one small thing {who} would like to be able to do?\""
+    },
+    {
+     "see": "Tells of shouting or fear at home or at school.",
+     "means": "This can be serious.",
+     "next": "Listen and believe. Say, \"That is not your fault, and it is not your job to get used to it.\" Do not send your child back to calm down or to sort it out alone. At home, or if your child may be unsafe, go by the next row, \"Says something that worries you.\" At school, talk to the teacher or the head today."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "With shouting that scares, hitting, threats or teasing, a grown-up has to step in. Your child tells again if nobody listens."
+  },
+  "detective-without-blame": {
+   "title": "Detective without blame",
+   "materials": "Paper and a pencil.",
+   "setup": "Say, \"{story} Nobody knows why.\" You know the answer, but do not say it: {truth}.",
+   "say": "Your child asks you questions, and you answer truthfully as {who}. After five questions, ask, \"What do you think it was?\" Then ask, \"Which question helped most? Which one would have made {who} angry or silent?\" If it is not found, tell it, and look for a question that would have led there.",
+   "watch": [
+    {
+     "see": "Asks what came before: sleep, food, noise, who was there.",
+     "means": "Your child may be looking for the pattern, and not for guilt.",
+     "next": "Swap: your child thinks up a story and you ask."
+    },
+    {
+     "see": "Asks, \"Why are you so mean?\"",
+     "means": "Your child jumps to the person.",
+     "next": "Ask, \"How could you ask it so that {who} wants to answer?\""
+    },
+    {
+     "see": "Guesses at once.",
+     "means": "Your child wants to be fast.",
+     "next": "Say, \"Maybe. Which question would show it?\""
+    }
+   ],
+   "safety": "This is a game with made-up people. Do not question your child like that about their own upsets."
+  },
+  "one-of-mine": {
+   "title": "One of mine",
+   "materials": "Nothing is needed.",
+   "setup": "Pick a calm moment, not one after a quarrel. You begin with a small one of your own, such as \"{mine}.\"",
+   "say": "Say how you notice it, and what helps a little. Then ask, \"Is there something that easily sets you off? You need not tell me.\" If your child tells, say it back in their words. Ask, \"What could I do so that it gets smaller?\" Choose one thing that you will do.",
+   "values": {
+    "when I am hungry I get short with people": "When I am hungry I get short with people",
+    "when two people talk to me at once I get cross": "When two people talk to me at once I get cross",
+    "when I cannot find my keys I get loud": "When I cannot find my keys I get loud"
+   },
+   "watch": [
+    {
+     "see": "Names one.",
+     "means": "Your child knows themselves a bit.",
+     "next": "Write down what you will do, and do it."
+    },
+    {
+     "see": "Says, \"When you shout.\"",
+     "means": "Your child trusts you with something hard.",
+     "next": "Say thank you. Do not defend yourself. Say what you will change. If you cannot do it alone, get help for yourself."
+    },
+    {
+     "see": "Says, \"Nothing.\"",
+     "means": "Your child does not know or does not want to.",
+     "next": "That is fine. Leave it."
+    },
+    {
+     "see": "Names something from long ago that still frightens them.",
+     "means": "This may be more than a small trigger.",
+     "next": "Listen and do not dig. Talk with your child's doctor. If someone may have hurt your child, go by the row \"Says something that worries you.\""
+    },
+    {
+     "see": "Says they want to die, or want to hurt themselves.",
+     "means": "Some young children do say this. It does not always mean what an adult would mean. Always take it seriously, also when it seems a joke.",
+     "next": "If your child has hurt themselves or is in danger now, call 911 or go to the emergency room now. If your child may have swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if your child is hard to wake, has a seizure or struggles to breathe. Then stay calm and keep your child with you. Do not leave your child alone. Say, \"I am glad you told me. I will help you.\" Ask once, calmly, in plain words: \"What do you mean? What made you feel like that?\" Do not say, \"You do not mean that.\" In the US, call or text 988, day or night, for advice as a parent or carer. Call your child's doctor today. With your child beside you, or with another grown-up's help, put out of reach all medicines, cleaning products, sharp things, cords, ropes and belts. Guns: keep them out of the home if possible. If not, keep them unloaded and locked, with the bullets locked apart."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Never use what your child tells you in a quarrel later."
+  }
+ },
+ "lines": {
+  "diary.food": "What fits all three? Tap one. Then tap the check mark.",
+  "diary.food.why": "Each time he had gone long without food; a snack in his bag may help.",
+  "diary.loud": "What fits all three? Tap one. Then tap the check mark.",
+  "diary.loud.why": "The pool, the drums and the lunch room are all noisy; she could take breaks, and others could turn it down.",
+  "diary.things": "What fits all three? Tap one. Then tap the check mark.",
+  "diary.things.why": "Pen, bag, notebook: each time somebody took or opened a thing of his without asking; the others can change that.",
+  "diary.eyes": "What fits all three? Tap one. Then tap the check mark.",
+  "diary.eyes.why": "Reading aloud, singing alone, being sung to: each time everybody looks at her.",
+  "diary.change": "What fits all three? Tap one. Then tap the check mark.",
+  "diary.change.why": "Trip, seat, supper: each time something was suddenly not as he expected; it may help to tell him early.",
+  "diary.sleep": "What fits all three? Tap one. Then tap the check mark.",
+  "diary.sleep.why": "All three came after a night that was too short.",
+  "diary.stop": "What fits all three? Tap one. Then tap the check mark.",
+  "diary.stop.why": "Game, paints, yard: each time he had to break off; a warning five minutes before may help.",
+  "diary.laugh": "What fits all three? Tap one. Then tap the check mark.",
+  "diary.laugh.why": "Each time others laughed at her; it is for them to stop, and if they go on, a grown-up has to help.",
+  "diary.skin": "What fits all three? Tap one. Then tap the check mark.",
+  "diary.skin.why": "Wool, a label, a wet sleeve: each time something scratched or felt bad on his skin; that can be changed.",
+  "diary.bye": "What fits all three? Tap one. Then tap the check mark.",
+  "diary.bye.why": "Friend, Grandma, camp: each time somebody or something she liked went away or came to an end."
+ }
+}

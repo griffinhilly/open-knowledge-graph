@@ -1,0 +1,447 @@
+{
+ "topic": "numeral-writing-0-10",
+ "understand": {
+  "use": "we write numbers so that we, or somebody else, can read them later",
+  "path": "a number can be big or tiny, and the hand goes the same way",
+  "read": "a good number is one that can be read; it need not be neat",
+  "two": "knowing a number and writing it are two skills; back to front is common while learning"
+ },
+ "can": {
+  "tell": {
+   "claim": "explain",
+   "does": "tells the way a pencil goes so that somebody else can write the number"
+  },
+  "finish": {
+   "claim": "produce",
+   "does": "adds the part that is missing from a number"
+  },
+  "size": {
+   "claim": "transfer",
+   "does": "writes the same number very big and very small"
+  },
+  "choose": {
+   "claim": "explain",
+   "does": "says which of own tries is easiest to read, and why"
+  },
+  "score": {
+   "claim": "transfer",
+   "does": "writes a number that changes through a game, and reads it back"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "drive-my-pencil",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "1",
+      "path": "start at the top, go straight down, stop"
+     },
+     {
+      "n": "7",
+      "path": "start at the top on the left, go straight across to the right, then slant down to the left"
+     },
+     {
+      "n": "4",
+      "path": "start at the top on the left, go down, then across to the right; lift; start at the top again, farther to the right, and go straight down through the line"
+     },
+     {
+      "n": "3",
+      "path": "start near the top on the left, go round to the right and in to the middle, round to the right again and back to the left at the bottom, stop"
+     },
+     {
+      "n": "0",
+      "path": "start at the top, go round to the left and down, round the bottom, and up the right side to where you began"
+     },
+     {
+      "n": "2",
+      "path": "start near the top on the left, curve over to the right, slant down to the left, then straight across to the right"
+     }
+    ]
+   },
+   "materials": "paper | crayon | a card with a big {n}",
+   "setup": "side by side, facing the same way | child holds the card, you look only at your own paper",
+   "ask": "say: my pencil is a car, and you are the driver. where does it start? which way does it go? when does it stop? | do exactly what child says, and no more | then put your number beside the card: is it {n}? | one way that works: {path} | your child's school may teach another path: that is fine",
+   "watch": [
+    {
+     "see": "tells the start and the way, and it comes out",
+     "means": "may know the path, not only the look",
+     "next": "swap: you drive, child draws with eyes on the paper"
+    },
+    {
+     "see": "says: make a {n}",
+     "means": "knows the name",
+     "next": "say: my car does not know that word. where do I start?"
+    },
+    {
+     "see": "draws it with a finger instead of telling",
+     "means": "the hand knows more than the words",
+     "next": "follow the finger, and say the path aloud for child"
+    },
+    {
+     "see": "it comes out strange, child laughs",
+     "means": "telling is hard, for adults as well",
+     "next": "ask: which turn went wrong? try again"
+    },
+    {
+     "see": "mixes left and right",
+     "means": "very common",
+     "next": "use: toward the window, toward the door"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "finish-the-number",
+   "can": "finish",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "4",
+      "given": "a line down and a line across to the right, like a capital L",
+      "part": "the long line, straight down through the line across",
+      "also": "a boxy 6, if the lines close into a loop at the bottom"
+     },
+     {
+      "n": "5",
+      "given": "a short line down and a big round belly to the right, no roof",
+      "part": "the flat roof, going to the right from the top",
+      "also": "a letter S, if the top gets a curve"
+     },
+     {
+      "n": "7",
+      "given": "a flat line across the top",
+      "part": "the slanting line, from the right end down to the left",
+      "also": "a 5 or a T, if your child adds other lines"
+     },
+     {
+      "n": "10",
+      "given": "a 1, with room on its right",
+      "part": "a 0 on the right of the 1",
+      "also": "any number from 11 to 19, by adding another numeral"
+     },
+     {
+      "n": "2",
+      "given": "the curve at the top and the slant down to the left, no foot",
+      "part": "the flat foot, across to the right",
+      "also": "a 7 with a round top; it may look like one already"
+     },
+     {
+      "n": "9",
+      "given": "a closed loop",
+      "part": "a line down from the right side of the loop",
+      "also": "a 6, if the line goes up on the left; or it is a 0 already"
+     }
+    ]
+   },
+   "materials": "big paper | thick crayon | a card with a whole {n}, face down",
+   "setup": "draw this much, as big as a hand, the right way up for child: {given}",
+   "ask": "say: I wanted to write {n}, and I stopped too soon | ask: what is missing? put it in | then turn the card over and compare | answer: {part} | it could also become: {also}",
+   "watch": [
+    {
+     "see": "adds the part, in the right place",
+     "means": "may have a clear picture of this number",
+     "next": "you leave out another part, or child leaves one out for you"
+    },
+    {
+     "see": "adds it on the other side",
+     "means": "knows the part | which side comes later",
+     "next": "trace your card with a finger, then try on fresh paper"
+    },
+    {
+     "see": "makes another number out of it",
+     "means": "good thinking",
+     "next": "name it, then draw the start again for {n}"
+    },
+    {
+     "see": "starts afresh and writes the whole number",
+     "means": "can do more than was asked",
+     "next": "read it aloud; ask which bit was missing in yours"
+    },
+    {
+     "see": "adds eyes or a hat",
+     "means": "now it is a person",
+     "next": "enjoy it; draw a new one if child likes"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "giant-and-tiny",
+   "can": "size",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "2",
+      "dot": "near the top, on the left",
+      "path": "start near the top on the left, curve over to the right, slant down to the left, then straight across to the right",
+      "big": "a paintbrush and a little water in a plastic cup, on dry paving, as tall as your child",
+      "small": "a fingertip dipped in the water, as big as your child's hand",
+      "where": "outdoors"
+     },
+     {
+      "n": "6",
+      "dot": "at the top, a little to the right",
+      "path": "start at the top, curve down on the left, go round the bottom to the right, then up and in to the left, and close a loop in the lower half",
+      "big": "a paintbrush and a little water in a plastic cup, on dry paving, as tall as your child",
+      "small": "a fingertip dipped in the water, as big as your child's hand",
+      "where": "outdoors"
+     },
+     {
+      "n": "8",
+      "dot": "at the top, a little to the right",
+      "path": "start at the top, make an S going left first, then go back up to the top, crossing in the middle",
+      "big": "a paintbrush and a little water in a plastic cup, on dry paving, as tall as your child",
+      "small": "a fingertip dipped in the water, as big as your child's hand",
+      "where": "outdoors"
+     },
+     {
+      "n": "3",
+      "dot": "near the top, on the left",
+      "path": "start near the top on the left, go round to the right and in to the middle, round to the right again and back to the left at the bottom, stop",
+      "big": "a crayon on a big opened paper bag or newspaper, as wide as the arms can reach",
+      "small": "the crayon, no bigger than a thumb",
+      "where": "on the floor"
+     },
+     {
+      "n": "5",
+      "dot": "at the top, on the left",
+      "path": "start at the top, go down a little, then a big curve round to the right and back to the left; lift; go back to the top, straight across to the right",
+      "big": "a crayon on a big opened paper bag or newspaper, as wide as the arms can reach",
+      "small": "the crayon, no bigger than a thumb",
+      "where": "on the floor"
+     },
+     {
+      "n": "9",
+      "dot": "near the top, on the right",
+      "path": "start on the right side, go up and round to the left, make a loop and close it, then straight down",
+      "big": "a crayon on a big opened paper bag or newspaper, as wide as the arms can reach",
+      "small": "the crayon, no bigger than a thumb",
+      "where": "on the floor"
+     },
+     {
+      "n": "7",
+      "dot": "at the top, on the left",
+      "path": "start at the top on the left, go straight across to the right, then slant down to the left",
+      "big": "a finger on a steamy mirror or window, as tall as an arm",
+      "small": "one fingertip, as big as your child's hand",
+      "where": "in the bathroom, on glass that can be reached from the floor"
+     },
+     {
+      "n": "2",
+      "dot": "near the top, on the left",
+      "path": "start near the top on the left, curve over to the right, slant down to the left, then straight across to the right",
+      "big": "a finger on a steamy mirror or window, as tall as an arm",
+      "small": "one fingertip, as big as your child's hand",
+      "where": "in the bathroom, on glass that can be reached from the floor"
+     },
+     {
+      "n": "3",
+      "dot": "near the top, on the left",
+      "path": "start near the top on the left, go round to the right and in to the middle, round to the right again and back to the left at the bottom, stop",
+      "big": "a finger on a steamy mirror or window, as tall as an arm",
+      "small": "one fingertip, as big as your child's hand",
+      "where": "in the bathroom, on glass that can be reached from the floor"
+     }
+    ]
+   },
+   "materials": "for the big one: {big} | for the small one: {small}",
+   "setup": "{where} | you put a dot where the big one starts: {dot}",
+   "ask": "say: write a giant {n} | then: now a tiny {n}, for a mouse. go the same way | one way that works: {path} | your child's school may teach another path: that is fine | ask: what is the same? what was harder? | the second time, no dot: child puts it",
+   "watch": [
+    {
+     "see": "goes the same way, big and small",
+     "means": "may be learning one path for this number",
+     "next": "a line of three: giant, middle, tiny"
+    },
+    {
+     "see": "the big one is easy, the small one shaky",
+     "means": "small moves are harder for the hand",
+     "next": "stay big for now"
+    },
+    {
+     "see": "goes another way each time",
+     "means": "no fixed path yet",
+     "next": "say the path aloud together while you both do it: {path}"
+    },
+    {
+     "see": "one of them is back to front",
+     "means": "common while learning; the number is still known",
+     "next": "read it with thanks; put the dot in again"
+    },
+    {
+     "see": "paints or draws something else",
+     "means": "fine",
+     "next": "join in, and hide the number {n} in the picture"
+    }
+   ],
+   "safety": "paving: test with the back of your hand, sun can make it hot enough to burn; away from cars and driveways | water: a little in a plastic cup, empty it after; wipe wet floors | steamy mirror: you run and turn off the hot water first, child away from the tap; no water left in the tub; wipe the wet floor before you start | glass: closed window, feet on the floor, no climbing on sills or tubs | crayon bits: choking risk under 3 or if child mouths things | newspaper bags: paper ones, never plastic"
+  },
+  {
+   "id": "best-of-three",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "2",
+      "job": "the house number on a drawing of a house"
+     },
+     {
+      "n": "4",
+      "job": "the number on a paper race car"
+     },
+     {
+      "n": "5",
+      "job": "the price on a shop tag for a toy"
+     },
+     {
+      "n": "8",
+      "job": "the number on the back of a drawn team shirt"
+     },
+     {
+      "n": "6",
+      "job": "the number on a paper bus"
+     }
+    ]
+   },
+   "materials": "paper | crayon",
+   "setup": "say: we need {job} | write the number {n} yourself once, then cover it",
+   "ask": "child writes three of them, with a rest between | ask: which one would a stranger read most easily? | then: what did your hand do well there? | child puts a star on it and copies it for {job} | child decides; you do not choose or correct",
+   "watch": [
+    {
+     "see": "chooses one and says something about its shape",
+     "means": "is looking at own work with a clear eye",
+     "next": "ask: what will you tell your hand next time?"
+    },
+    {
+     "see": "says all are good",
+     "means": "may well be",
+     "next": "say: which one shall I put on? close your eyes, point"
+    },
+    {
+     "see": "chooses the back-to-front one",
+     "means": "may not see it yet | common while learning",
+     "next": "use it; uncover yours, and see whether child notices anything"
+    },
+    {
+     "see": "says all are bad",
+     "means": "feels the gap between hand and wish",
+     "next": "point to one true thing: this one starts right at the top"
+    },
+    {
+     "see": "wants to do ten more, or none",
+     "means": "both are fine",
+     "next": "stop when child wants"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "keep-the-score",
+   "can": "score",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "five pairs of rolled socks, a laundry basket",
+      "game": "throw five rolled socks at a laundry basket from two big steps away",
+      "count": "socks that went in",
+      "most": "5"
+     },
+     {
+      "things": "ten big blocks",
+      "game": "build a tower of big blocks until it falls or has ten",
+      "count": "blocks that stood just before it fell, or 10",
+      "most": "10"
+     },
+     {
+      "things": "nothing more",
+      "game": "stand on one leg while you count slowly to ten",
+      "count": "slow counts before the other foot came down",
+      "most": "10"
+     },
+     {
+      "things": "a strip of tape about ten small steps long",
+      "game": "walk along a tape line on the floor, ten steps, heel to toe",
+      "count": "steps that stayed on the line",
+      "most": "10"
+     }
+    ]
+   },
+   "materials": "for the game: {things} | paper | crayon",
+   "setup": "draw a sheet with three boxes, one for each round | child is the scorekeeper",
+   "ask": "play: {game} | after each round ask: how many? write it in the box | what to count: {count} | from 0 to {most} | after three rounds: read me the whole sheet | later, show it to somebody who was not there | nobody has to win",
+   "watch": [
+    {
+     "see": "writes each number and reads them back",
+     "means": "may be using numbers as a note for later",
+     "next": "ask: which round had the most? how do you see that?"
+    },
+    {
+     "see": "leaves the box empty for none",
+     "means": "nothing there looks like nothing",
+     "next": "say: then I cannot tell if you forgot. what number means none?"
+    },
+    {
+     "see": "makes marks instead of a number",
+     "means": "a true way to keep score",
+     "next": "say: that works; write the number beside it"
+    },
+    {
+     "see": "writes one back to front",
+     "means": "it can still be read",
+     "next": "read it aloud, go on"
+    },
+    {
+     "see": "asks what a number looks like",
+     "means": "knows that it has a certain shape",
+     "next": "find it on a clock, a calendar or a ruler, and copy it"
+    },
+    {
+     "see": "only wants to play",
+     "means": "the game is good too",
+     "next": "you keep the score, child reads it out"
+    }
+   ],
+   "safety": "clear floor, soft things to throw | blocks too big to swallow | one leg: hold on to a wall if wobbly | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  }
+ ],
+ "left_out": {
+  "the path of every number, copying from memory, a toy that writes back to front, labels for boxes": "covered by numeral-formation-0-10, which is nearly the same topic; the two pages could be one",
+  "any screen task": "a finger on glass is not a crayon, and no game can judge a drawn number yet",
+  "pencil grip": "needs an eye on the hand; many grips work",
+  "marks for neat work or for speed": "being read is what counts",
+  "telling numbers apart": "covered by numeral-recognition-0-10"
+ }
+}

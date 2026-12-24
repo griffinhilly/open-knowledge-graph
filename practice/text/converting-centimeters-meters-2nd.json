@@ -1,0 +1,160 @@
+{
+ "title": "Meters and centimeters",
+ "intro": "Your child is learning that a meter is just as long as 100 centimeters in a row. A smaller unit takes more of them to tell the same length.",
+ "errors": {
+  "keeps-the-number": {
+   "means": "Your child may think that only the word changes.",
+   "next": "Draw one large unit filled with small ones."
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may not picture which unit is larger.",
+   "next": "Ask, \"Which unit is smaller?\" It takes more of the smaller one."
+  },
+  "one-place-off": {
+   "means": "Your child may think that a meter is 10 or 1,000 centimeters.",
+   "next": "Count by tens along a meter: 10, 20, 30, up to 100."
+  },
+  "adds-or-takes-instead": {
+   "means": "Your child may know the number but not what to do with it.",
+   "next": "Draw one large unit filled with small ones, then a second one."
+  },
+  "leaves-the-rest-out": {
+   "means": "Your child may stop after the first part.",
+   "next": "Point to the bit that sticks out and ask, \"How long is it?\""
+  },
+  "writes-them-side-by-side": {
+   "means": "Your child may be pushing the two numbers together.",
+   "next": "Write the hundreds for the meters first, then add the rest."
+  },
+  "takes-ten-for-a-meter": {
+   "means": "Your child may mix up two links between units.",
+   "next": "Lay ten strips of 10 centimeters in a row. That is a meter."
+  },
+  "writes-the-ones-as-tens": {
+   "means": "Your child may put a zero at the end to get three digits.",
+   "next": "Show both on a tape, such as 5 and 50 centimeters. Ask, \"Which one is it?\""
+  },
+  "takes-a-thousand": {
+   "means": "Your child may mix up two links between units.",
+   "next": "Count along a meter tape and ask, \"Where does it end?\""
+  },
+  "one-meter-too-many": {
+   "means": "Your child may lose count of the hundreds.",
+   "next": "Write 100, 200, 300 and a 1, 2, 3 below."
+  },
+  "goes-by-the-larger-unit": {
+   "means": "Your child may think that meters are always for longer things.",
+   "next": "Ask, \"How many centimeters is that?\""
+  },
+  "close-is-not-the-same": {
+   "means": "Your child may see that they are close.",
+   "next": "Tell both in centimeters, then compare again."
+  },
+  "goes-by-the-larger-number": {
+   "means": "Your child may not be looking at the unit.",
+   "next": "Ask, \"How many centimeters is the one in meters?\""
+  }
+ },
+ "tasks": {
+  "meters-and-centimeters": {
+   "title": "Meters to centimeters",
+   "about": "This checks whether your child can change between meters and centimeters."
+  },
+  "a-meter-and-a-bit": {
+   "title": "A meter and more",
+   "about": "This checks whether your child can tell a length in meters and centimeters as centimeters only."
+  },
+  "which-is-longer": {
+   "title": "Which is longer?",
+   "about": "This checks whether your child can compare lengths told in different units."
+  },
+  "build-a-meter": {
+   "title": "Build a paper meter",
+   "materials": "A ruler with centimeters, paper, a pencil, blunt scissors, tape, and a tape measure to check if you have one.",
+   "setup": "You need paper strips, each {s} centimeters long. Your child measures and cuts them, sitting down.",
+   "say": "Ask, \"How many of these strips make a meter?\" Your child tapes them end to end, with no gap and no overlap, counting on by {s}. Ask, \"How many strips would 2 meters need? How do you know without cutting?\" Then hold the meter against a door, a table or a bed: \"More or less than a meter?\" Answer: {k} strips for 1 meter, {k2} for 2.",
+   "watch": [
+    {
+     "see": "Counts on by {s} up to 100.",
+     "means": "Your child may see the meter as 100 small ones.",
+     "next": "Ask, \"How many centimeters are left when one strip is missing?\""
+    },
+    {
+     "see": "Makes a paper meter that is a bit too short or too long.",
+     "means": "Strips lie over each other, or there are gaps.",
+     "next": "Check with a tape measure and find the place."
+    },
+    {
+     "see": "Thinks that 10 centimeters are a meter.",
+     "means": "Your child may mix up the numbers.",
+     "next": "Show 10 centimeters on the ruler and hold it beside the door."
+    },
+    {
+     "see": "Doubles the number of strips for 2 meters.",
+     "means": "Your child is using what is known.",
+     "next": "Ask, \"And for 5 meters?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Small pieces are a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  },
+  "one-length-two-ways": {
+   "title": "One length, two ways",
+   "materials": "A tape measure with centimeters, or your paper meter from strips and a ruler for the rest, and paper and a pencil.",
+   "setup": "Measure {t}.",
+   "say": "Your child writes the length in centimeters. Ask, \"How many full meters are in it? How many centimeters are left? Write it that way too.\" Cover the first number and ask, \"Can you find it again from the second?\" Then measure {o}. Ask, \"Which way of writing is handier for a friend who has to picture it?\"",
+   "watch": [
+    {
+     "see": "Splits the number at 100.",
+     "means": "Your child may see a full meter in the number.",
+     "next": "Ask, \"How would you write 207 centimeters?\""
+    },
+    {
+     "see": "Writes 1 meter 5 for 150 centimeters.",
+     "means": "Your child may split the digits, not the length.",
+     "next": "Show 5 centimeters and 50 centimeters on the tape."
+    },
+    {
+     "see": "Finds no full meter in it.",
+     "means": "That is right for a narrow door or window: 0 meters and all the centimeters.",
+     "next": "Ask, \"How much is missing to a meter?\""
+    },
+    {
+     "see": "Ends between two marks.",
+     "means": "It is no error. Take the closer mark.",
+     "next": "Say, \"About.\""
+    }
+   ],
+   "safety": "A tape measure's metal edges can cut, so let it go back slowly. At a window, keep it shut, stay on the floor and do not climb."
+  }
+ },
+ "lines": {
+  "far": "Which is longer? Tap one. Then tap the check mark.",
+  "far.first": "1 meter is 100 centimeters. In centimeters, the first is larger.",
+  "far.second": "1 meter is 100 centimeters. In centimeters, the second is larger.",
+  "far.same": "1 meter is 100 centimeters, so the two are equally long.",
+  "both.m125": "How many centimeters are that? Tap one. Then tap the check mark.",
+  "both.m125.why": "1 meter is 100 centimeters. 100 and 25 make 125.",
+  "both.m205": "How many centimeters are that? Tap one. Then tap the check mark.",
+  "both.m205.why": "2 meters are 200 centimeters. 200 and 5 make 205.",
+  "both.m105": "How many centimeters are that? Tap one. Then tap the check mark.",
+  "both.m105.why": "1 meter is 100 centimeters. 100 and 5 make 105.",
+  "both.m340": "How many centimeters are that? Tap one. Then tap the check mark.",
+  "both.m340.why": "3 meters are 300 centimeters. 300 and 40 make 340.",
+  "both.m250": "How many centimeters are that? Tap one. Then tap the check mark.",
+  "both.m250.why": "2 meters are 200 centimeters. 200 and 50 make 250.",
+  "both.m408": "How many centimeters are that? Tap one. Then tap the check mark.",
+  "both.m408.why": "4 meters are 400 centimeters. 400 and 8 make 408.",
+  "both.m180": "How many centimeters are that? Tap one. Then tap the check mark.",
+  "both.m180.why": "1 meter is 100 centimeters. 100 and 80 make 180.",
+  "both.m307": "How many centimeters are that? Tap one. Then tap the check mark.",
+  "both.m307.why": "3 meters are 300 centimeters. 300 and 7 make 307.",
+  "both.m215": "How many centimeters are that? Tap one. Then tap the check mark.",
+  "both.m215.why": "2 meters are 200 centimeters. 200 and 15 make 215.",
+  "both.m530": "How many centimeters are that? Tap one. Then tap the check mark.",
+  "both.m530.why": "5 meters are 500 centimeters. 500 and 30 make 530.",
+  "both.m109": "How many centimeters are that? Tap one. Then tap the check mark.",
+  "both.m109.why": "1 meter is 100 centimeters. 100 and 9 make 109.",
+  "both.m460": "How many centimeters are that? Tap one. Then tap the check mark.",
+  "both.m460.why": "4 meters are 400 centimeters. 400 and 60 make 460."
+ }
+}

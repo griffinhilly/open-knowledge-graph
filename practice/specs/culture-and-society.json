@@ -1,0 +1,579 @@
+{
+ "topic": "culture-and-society",
+ "understand": {
+  "society": "a society = people who live together and share rules and institutions; culture = what they share in ideas, habits and things",
+  "kinds": "material culture = things people make and use; nonmaterial culture = ideas, rules, beliefs, language, stories",
+  "terms": "value = what counts as good and important; norm = how one should behave; belief = what is held to be true; symbol = something that stands for something else",
+  "learn": "culture is learned, mostly without noticing: socialization",
+  "mixed": "no culture is all one: people in it differ, argue and change it; each person belongs to several groups",
+  "judge": "ethnocentrism = measuring others by own culture; cultural relativism = first asking what it means to those who do it; understanding is not the same as agreeing",
+  "both": "culture helps (you know what to do) and limits (some things are hard to do)"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells a thing from an idea, rule or belief"
+  },
+  "term": {
+   "claim": "recognize",
+   "does": "knows the main words"
+  },
+  "think": {
+   "claim": "explain",
+   "does": "explains why people do things in different ways, and avoids quick conclusions"
+  },
+  "rules": {
+   "claim": "produce",
+   "does": "finds rules that nobody has written down"
+  },
+  "why": {
+   "claim": "transfer",
+   "does": "finds more than one good reason for a habit"
+  }
+ },
+ "errors": {
+  "thing-or-meaning": {
+   "looks": "mixes a thing with what it means",
+   "suggests": "both come together in life",
+   "next": "ask: could you put it in a box?"
+  },
+  "all-the-same": {
+   "looks": "thinks all people of a group think and act alike",
+   "suggests": "one word for a group makes it sound so",
+   "next": "ask: do all in our family?"
+  },
+  "own-way-is-the-measure": {
+   "looks": "takes the own way for the right one",
+   "suggests": "it is what one knows best",
+   "next": "ask: how would they explain it?"
+  },
+  "never-changes": {
+   "looks": "thinks culture stays as it is",
+   "suggests": "change is slow and hard to see",
+   "next": "ask an older person what was not allowed once"
+  },
+  "born-with-it": {
+   "looks": "thinks people are born with their culture",
+   "suggests": "it feels like a part of us",
+   "next": "ask: what if this baby grew up somewhere else?"
+  },
+  "understanding-is-agreeing": {
+   "looks": "thinks that who asks for reasons must agree",
+   "suggests": "the two are mixed in quarrels",
+   "next": "say: I can know why, and still say no"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a close neighbor of the right answer",
+   "suggests": "may be settling on the first one that seems to fit",
+   "next": "read all three, then try each one before choosing"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer the clue does not fit",
+   "suggests": "may be new, or a guess",
+   "next": "read the clue again and say in own words what it tells"
+  }
+ },
+ "tasks": [
+  {
+   "id": "thing-or-idea",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "cult",
+    "groups": {
+     "m": "material: a thing people made",
+     "n": "nonmaterial: an idea, a rule, a belief"
+    },
+    "items": [
+     {
+      "t": "the ring that a bride wears",
+      "g": "m",
+      "e": {
+       "n": "thing-or-meaning"
+      }
+     },
+     {
+      "t": "a printed book of fairy tales",
+      "g": "m",
+      "e": {
+       "n": "thing-or-meaning"
+      }
+     },
+     {
+      "t": "the flag on the town hall",
+      "g": "m",
+      "e": {
+       "n": "thing-or-meaning"
+      }
+     },
+     {
+      "t": "a school building",
+      "g": "m",
+      "e": {
+       "n": "thing-or-meaning"
+      }
+     },
+     {
+      "t": "the spoon beside your plate",
+      "g": "m",
+      "e": {
+       "n": "thing-or-meaning"
+      }
+     },
+     {
+      "t": "a road sign",
+      "g": "m",
+      "e": {
+       "n": "thing-or-meaning"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "the sheet of paper that a law is printed on",
+      "g": "m",
+      "e": {
+       "n": "thing-or-meaning"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "a drum",
+      "g": "m",
+      "e": {
+       "n": "thing-or-meaning"
+      }
+     },
+     {
+      "t": "the ball in a soccer game",
+      "g": "m",
+      "e": {
+       "n": "thing-or-meaning"
+      }
+     },
+     {
+      "t": "a lunch box",
+      "g": "m",
+      "e": {
+       "n": "thing-or-meaning"
+      }
+     },
+     {
+      "t": "a promise that two people make at a wedding",
+      "g": "n",
+      "e": {
+       "m": "thing-or-meaning"
+      }
+     },
+     {
+      "t": "a feeling that stories should end well",
+      "g": "n",
+      "e": {
+       "m": "thing-or-meaning"
+      }
+     },
+     {
+      "t": "the pride people feel for their country",
+      "g": "n",
+      "e": {
+       "m": "thing-or-meaning"
+      }
+     },
+     {
+      "t": "the rule to raise your hand before you speak",
+      "g": "n",
+      "e": {
+       "m": "thing-or-meaning"
+      }
+     },
+     {
+      "t": "a belief that some number brings luck",
+      "g": "n",
+      "e": {
+       "m": "thing-or-meaning"
+      }
+     },
+     {
+      "t": "a habit of eating soup before the main dish",
+      "g": "n",
+      "e": {
+       "m": "thing-or-meaning"
+      }
+     },
+     {
+      "t": "the idea that everybody should have a vote",
+      "g": "n",
+      "e": {
+       "m": "thing-or-meaning"
+      }
+     },
+     {
+      "t": "the way a tune is passed on by singing",
+      "g": "n",
+      "e": {
+       "m": "thing-or-meaning"
+      }
+     },
+     {
+      "t": "a rule that hands may not touch the ball",
+      "g": "n",
+      "e": {
+       "m": "thing-or-meaning"
+      }
+     },
+     {
+      "t": "the custom of sharing food with a guest",
+      "g": "n",
+      "e": {
+       "m": "thing-or-meaning"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-term",
+   "can": "term",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "word",
+    "pairs": [
+     {
+      "q": "people who live together and share rules, such as those of one country",
+      "a": "society",
+      "near": [
+       "culture"
+      ]
+     },
+     {
+      "q": "the ideas, habits and things that a group shares and passes on",
+      "a": "culture",
+      "near": [
+       "society",
+       "socialization"
+      ]
+     },
+     {
+      "q": "what a group holds to be good and important, such as honesty",
+      "a": "value",
+      "near": [
+       "norm",
+       "belief"
+      ]
+     },
+     {
+      "q": "what one should do, such as letting others get off the bus first",
+      "a": "norm",
+      "near": [
+       "value",
+       "belief"
+      ]
+     },
+     {
+      "q": "what people hold to be true, such as: hard work pays off",
+      "a": "belief",
+      "near": [
+       "value",
+       "norm"
+      ]
+     },
+     {
+      "q": "something that stands for something else, such as a red heart",
+      "a": "symbol",
+      "near": [
+       "belief",
+       "value"
+      ]
+     },
+     {
+      "q": "learning the ways of your group as you grow up",
+      "a": "socialization",
+      "near": [
+       "culture"
+      ]
+     },
+     {
+      "q": "measuring other people’s ways by your own",
+      "a": "ethnocentrism",
+      "near": [
+       "cultural relativism",
+       "culture shock"
+      ]
+     },
+     {
+      "q": "asking first what a habit means to those who keep it",
+      "a": "cultural relativism",
+      "near": [
+       "ethnocentrism"
+      ]
+     },
+     {
+      "q": "feeling lost where all the usual rules are different",
+      "a": "culture shock",
+      "near": [
+       "ethnocentrism"
+      ]
+     },
+     {
+      "q": "a rule written down by a government, with penalties",
+      "a": "law",
+      "near": [
+       "norm",
+       "value"
+      ]
+     }
+    ],
+    "flip": true
+   }
+  },
+  {
+   "id": "what-would-you-say",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "why",
+    "items": [
+     {
+      "id": "left",
+      "show": "In Britain people drive on the left, in the United States on the right.",
+      "a": "Each works if all there do the same.",
+      "no": {
+       "One of them is the right way.": "own-way-is-the-measure",
+       "People are born knowing the side.": "born-with-it"
+      }
+     },
+     {
+      "id": "one",
+      "show": "Yuki is from Japan and does not like fish. Ben says: “But all Japanese people love fish!”",
+      "a": "People in one culture differ.",
+      "no": {
+       "Yuki has forgotten her culture.": "all-the-same",
+       "She cannot be from Japan.": "all-the-same"
+      }
+     },
+     {
+      "id": "adopt",
+      "show": "A baby born in Korea is adopted and grows up in Sweden with Swedish parents.",
+      "a": "the one spoken around her",
+      "no": {
+       "Korean, she was born there": "born-with-it",
+       "none, until she chooses one": "born-with-it"
+      }
+     },
+     {
+      "id": "women",
+      "show": "A hundred and fifty years ago no country let all its women vote. Now women can vote in nearly all.",
+      "a": "Values and rules can change.",
+      "no": {
+       "Culture stays as it is.": "never-changes",
+       "All agreed from the start.": "all-the-same"
+      }
+     },
+     {
+      "id": "slurp",
+      "show": "At one table it is rude to slurp noodles. At another nobody minds, or it is even a good sign.",
+      "a": "watch how they do it",
+      "no": {
+       "tell them that it is rude": "own-way-is-the-measure",
+       "slurp everywhere from now on": "own-way-is-the-measure"
+      }
+     },
+     {
+      "id": "harm",
+      "show": "Leo learns why a village once made children work all day. He says: “I understand the reasons, and I still think it was wrong.”",
+      "a": "Yes, understanding is not agreeing.",
+      "no": {
+       "No, who understands must agree.": "understanding-is-agreeing",
+       "No, one may never judge.": "understanding-is-agreeing"
+      }
+     },
+     {
+      "id": "two",
+      "show": "Amal speaks Arabic with her grandmother, plays baseball, and knows all the songs from one computer game.",
+      "a": "She shares in several.",
+      "no": {
+       "only the one of her grandmother": "born-with-it",
+       "only the one of the country she lives in": "all-the-same"
+      }
+     },
+     {
+      "id": "guest",
+      "show": "In Ana’s family a guest must be fed well. Her uncle has little money and is afraid of visits.",
+      "a": "One rule can help and weigh on people.",
+      "no": {
+       "It is a bad rule for all.": "own-way-is-the-measure",
+       "He does not know the rule.": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "elevator",
+      "show": "In an elevator nearly all face the door. Nobody ever told them to.",
+      "a": "a rule nobody wrote down",
+      "no": {
+       "a law of the country": "does-not-know-it-yet",
+       "something people are born with": "born-with-it"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rules-nobody-wrote",
+   "can": "rules",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "a bus or a train",
+      "a library",
+      "a birthday party",
+      "a soccer field",
+      "a waiting room"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "think of this place: {place}",
+   "ask": "ask: what does everybody do there, though no sign says so? | find five | for each: how do you learn it? what happens if somebody does not do it? | is it the same for children, grown-ups and guests? | choose one: whom does it help? is it hard for anybody? | ask: how would you explain it to a visitor in one sentence?",
+   "watch": [
+    {
+     "see": "finds rules you had never noticed",
+     "means": "sees what is taken for granted",
+     "next": "ask: was it so when I was small?"
+    },
+    {
+     "see": "names rules from a sign or a law",
+     "means": "those come to mind first",
+     "next": "ask: and what is not on any sign?"
+    },
+    {
+     "see": "says: that is just normal",
+     "means": "that is what a norm feels like",
+     "next": "ask: how might it be otherwise?"
+    },
+    {
+     "see": "says that a rule is unfair",
+     "means": "thinks about it",
+     "next": "ask: who could change it, and how?"
+    }
+   ],
+   "safety": "only talk about it; do not break rules on strangers to see what happens"
+  },
+  {
+   "id": "more-than-one-reason",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "habit": "taking shoes off at the door",
+      "one": "the floor stays clean",
+      "other": "keeping them on"
+     },
+     {
+      "habit": "eating with the hand",
+      "one": "you feel how hot the food is",
+      "other": "eating with a fork or with chopsticks"
+     },
+     {
+      "habit": "calling teachers by their first name",
+      "one": "it feels friendly",
+      "other": "using the last name"
+     },
+     {
+      "habit": "coming exactly on time to a party",
+      "one": "nobody has to wait",
+      "other": "coming a little later"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the habit: {habit}",
+   "ask": "say: find as many good reasons as you can why people do it, as they would say themselves | here is one: {one} | then find reasons of people who do it the other way: {other} | ask: do you know what they would say, or do you only guess? whom could we ask? | mark your guesses with a question mark | ask: what do both sides care about?",
+   "watch": [
+    {
+     "see": "finds reasons for both sides",
+     "means": "can take another view",
+     "next": "ask: which reason is new to you?"
+    },
+    {
+     "see": "says: because they are like that",
+     "means": "stops at the people",
+     "next": "ask: what would they say it is good for?"
+    },
+    {
+     "see": "says: our way is better",
+     "means": "own way feels right",
+     "next": "say: maybe for us; what would they miss with our way?"
+    },
+    {
+     "see": "wants to know about a real family",
+     "means": "good question",
+     "next": "ask them kindly together, if you know them; one family is one answer"
+    }
+   ],
+   "safety": "speak of some people, never of all people in a country"
+  }
+ ],
+ "left_out": {
+  "which culture is better": "not a question for a game",
+  "how people in this or that country are": "one person is not a country",
+  "own religion or background": "private"
+ },
+ "sources": [
+  "https://openstax.org/books/introduction-sociology-3e/pages/3-1-what-is-culture",
+  "https://openstax.org/books/introduction-sociology-3e/pages/3-2-elements-of-culture",
+  "https://www.pewresearch.org/short-reads/2020/10/05/key-facts-about-womens-suffrage-around-the-world-a-century-after-u-s-ratified-19th-amendment/"
+ ],
+ "lines": {
+  "cult": "which kind of culture is it?",
+  "cult.m": "you could touch it, or put it in a museum",
+  "cult.n": "you cannot touch it; people share it in their minds and in what they do",
+  "cult.r1": "the sign is a thing; the rule it stands for is not",
+  "cult.r2": "the paper is a thing; the law would hold without this sheet",
+  "word": "which word fits?",
+  "word.why": "the clue says what the word means or gives a case of it",
+  "word.flip": "what does this word mean?",
+  "why.left": "what is fair to say?",
+  "why.left.why": "the rule helps people to act together; which side it is matters less",
+  "why.one": "what does Ben overlook?",
+  "why.one.why": "a country has millions of people with their own likes",
+  "why.adopt": "which language will she learn first?",
+  "why.adopt.why": "language and habits are learned from the people one lives with; later she may want to learn Korean too",
+  "why.women": "what does this show?",
+  "why.women.why": "people argued and worked for it for many years",
+  "why.slurp": "what would you do as a guest?",
+  "why.slurp.why": "the same sound can mean different things",
+  "why.harm": "is that possible?",
+  "why.harm.why": "first find out what it meant and who was hurt; then you can judge better",
+  "why.two": "which culture is hers?",
+  "why.two.why": "people belong to more than one group; she can say herself what matters to her",
+  "why.guest": "what does this show?",
+  "why.guest.why": "the rule makes guests welcome, and it costs something",
+  "why.elevator": "what is it?",
+  "why.elevator.why": "such everyday norms are learned by watching; you notice them when somebody breaks them"
+ }
+}

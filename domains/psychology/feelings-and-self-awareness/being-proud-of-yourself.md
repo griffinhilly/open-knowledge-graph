@@ -27,55 +27,68 @@ status: draft
 # Being Proud of Yourself
 
 ## Core Idea
-Proud is the warm, tall feeling you get when you do something that was hard for you — like tying your shoes for the first time, being brave when you were scared, or sharing when you did not want to. You do not have to be the best at something to feel proud. Trying hard and not giving up is worth celebrating.
+Proud is a good feeling you may get about something you did, made or tried, often something that was hard for you, such as putting on your own shoes for the first time. Some people feel warm or tall, some want to show everybody, and some keep it to themselves. You do not have to be the best or win. You decide what you are proud of, and it is fine not to feel proud.
 
 ## How It's Best Learned
-Create a 'I did it!' wall where children add drawings or notes about things they are proud of. During circle time, ask each child to share something they tried hard at this week. Celebrate effort and courage, not just results — 'You kept trying even when it was frustrating — that takes real strength!'
+Start with a story. Lulu runs a race, stops to tie her shoe, runs on and comes last. Ask, "Is there anything she could be proud of? Can she be sad as well?" Next, ask how proud looks. Let a toy show it loud, then quiet, then shy. All of them are right.
+
+With toys, Pip says, "I can hop and you cannot!" Ask how Pip can say it so that Mo's head stays up: "I can hop!"
+
+In daily life, say what you saw in plain words: "You tried the other foot, and then it went on." Keep it true and small. In one study, children of 8 to 12 who thought little of themselves chose easier drawings after being told their drawing was incredibly beautiful.
+
+Tell a small hard thing of your own, such as "I made a phone call I did not want to make." Then ask, "How did you do that?" Your child may say no. With something they made, your child decides if it goes on the wall, in a box or away. Ask before you show it to others. Keep pins and thumbtacks where a small child cannot reach them. No climbing on chairs to hang it.
+
+Skip any wall that everyone has to fill, stickers, and comparing with brothers, sisters or friends. If your child says, "I cannot do anything," say one plain thing you saw today and leave it. If your child often says so and seems sad, talk to your child's doctor.
+
+If your child tells you something that worries you: Stay calm and listen. Do not press for details. Say, "Thank you for telling me." If someone may have hurt your child, or your child may be unsafe, say, "I believe you. It is not your fault." Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. For their number or advice, call Childhelp at 1-800-422-4453, day or night, or text GO to it. Childhelp gives advice but takes no reports. You do not need proof.
 
 ## Common Misconceptions
-- Thinking you can only be proud if you are the best or win something; you can be proud of any effort or improvement.
-- Believing that being proud of yourself is the same as bragging; recognizing your own hard work is healthy and different from showing off.
-- Assuming that only big accomplishments count; small things like being patient or helping a friend are worth being proud of too.
+- Your child says, "I lost, so I cannot be proud." Ask, "What did you do in the middle, when it was hard?"
+- Your child says, "Mine is better than yours." Say, "Tell us how you made yours, and leave the other one out."
+- Your child asks, "Is it good?" Say one thing you see, then ask, "What do you like about it?"
+- Your child hides what they made or looks at the floor. They may be proud and shy. Do not push.
+- Your child is proud of something that seems small or easy to you. Your child decides what counts.
+- Your child is not proud, though you are. Say, "I liked watching you. You may see it in your own way."
 
 ## Questions
 
 ```yaml
-- question: "What does proud feel like?"
+- question: "What might proud feel like?"
   type: multiple-choice
-  options: ["Hot and angry", "Warm and tall inside", "Sad and lonely", "Confused and lost"]
+  options: ["Always hot and angry", "A good feeling about something you did", "The same for everybody", "Something you must show to others"]
   answer: 1
-  explanation: "Proud is that warm, tall feeling you get inside when you do something hard or show courage. It feels good and makes you stand a little straighter."
+  explanation: "Some people feel warm or want to stand tall, and some feel shy or quiet. All of that can be proud."
 
 - question: "You can only be proud if you are the best and win."
   type: true-false
   answer: false
-  explanation: "This is not true. You can be proud of any effort, any improvement, or any time you try hard. You do not need to be the best to feel proud."
+  explanation: "This is not true. You can be proud of something you tried, made or did, also if somebody else did it better. You decide."
 
 - question: "What could make you feel proud of yourself?"
   type: multiple-choice
-  options: ["Tying your shoes for the first time", "Being brave when scared", "Sharing when you did not want to", "All of these can make you proud"]
+  options: ["Tying your shoes for the first time", "Being brave when scared", "Saying no when you did not want something", "All of these can make you proud"]
   answer: 3
-  explanation: "All of these deserve pride! Trying hard, being brave, being kind, learning new things — all of these are worth celebrating."
+  explanation: "Each of these can make somebody proud. You may feel it about one and not another. You decide."
 
 - question: "Being proud of your own hard work is the same as bragging and showing off."
   type: true-false
   answer: false
-  explanation: "This is not true. Recognizing your own hard work is healthy and good for you. Bragging is showing off to make others feel bad. Being proud is about YOU."
+  explanation: "This is not true. You can be glad about what you did and say so. It can hurt when you add that somebody else is worse. So say: I can hop! Leave out: and you cannot."
 
-- question: "What is something YOU did that you feel proud of?"
+- question: "Would you like to tell about something you did that you are proud of?"
   type: short-answer
-  answer: "I learned to tie my shoes, I tried something hard, I shared, or I was brave"
-  explanation: "Good answers tell about real things you worked hard at or things where you showed courage. Everyone has things to be proud of."
+  answer: "Any answer is fine, or none. For example: I put on my shoes, I made a picture, I said no, I asked for help"
+  explanation: "For the adult: there is no wrong answer. Listen, ask how did you do it? and do not press."
 ```
 
 ## Explainer
 
-**Proud** is the warm, tall feeling you get inside when you do something that was hard for you. You might feel proud when you tie your shoes for the first time. You might feel proud when you are brave even though you are scared. You might feel proud when you share your toy even though you did not want to. **Proud** makes you feel warm inside and like you are standing a little bit taller.
+**Proud** is a good feeling you may get when you did something that was hard for you, or made something you like. You might feel it when you put on your own shoes, or said hello though you were shy. You might feel it when you asked for help, or said no when you did not want something. Some people feel warm or stand tall, some jump, and some smile and say nothing.
 
-Here is something wonderful: **you do not have to be the best or win anything to feel proud.** You do not have to be better than everyone else. You just have to try hard. You just have to do something that was hard for YOU. If learning to ride a bicycle is hard for you, you can be proud of yourself when you do it. Your friend might already know how to ride, but that does not matter. **Your effort is what counts.**
+**You do not have to be the best or win anything to feel proud.** If riding a bicycle is hard for you, you can be proud when you go a little way, also if a friend can do it already. You can be proud of how you tried, of what came out, or that you stopped when it was enough. And people love you also when you did nothing special.
 
-Something special to understand: **being proud of yourself is NOT the same as bragging or showing off.** When you brag, you are trying to make other people think you are better. When you are proud of yourself, you are just noticing the hard work you did. **Being proud of yourself is healthy.** It feels good and helps you believe in yourself.
+**Being proud** is being glad about something you did, made or tried. You may say it out loud. It can hurt when you add that somebody else is worse.
 
-Another amazing truth: **small things are worth being proud of too, not just big accomplishments.** You can be proud of being patient when you were waiting. You can be proud of helping a friend. You can be proud of trying something even though it was scary. You can be proud of sharing, or including someone, or saying sorry. **Big and small — all of it counts.**
+**Small things are worth being proud of too.** Maybe you waited, or you helped. Maybe you tried something new, built a tower or drew a line you like. You decide which things these are. On some days nothing comes to mind, and that is fine.
 
-When you are proud of yourself, you are learning that your effort matters. You are learning that hard things are worth doing. You are learning to notice the good things about yourself. And that is one of the most important things you will ever learn.
+You can tell somebody about it, draw it, or keep it to yourself. You can also be glad with a friend who is proud. Ask them, "How did you do it?"

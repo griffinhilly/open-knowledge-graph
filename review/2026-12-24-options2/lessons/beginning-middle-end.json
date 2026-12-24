@@ -1,0 +1,11 @@
+{
+ "id": "beginning-middle-end",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"It tells you where the story ends\", \"It introduces the characters and sets up what is happening\", \"It shows the most exciting part\", \"It is just one sentence\"]",
+   "new": "  options: [\"It tells you how the story will end\", \"It shows who is in it and what is going on\", \"It shows the most exciting part of all\", \"It is just one sentence\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

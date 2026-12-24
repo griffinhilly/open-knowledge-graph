@@ -21,53 +21,75 @@ status: validated
 # Window, Taskbar, and Window Switching
 
 ## Core Idea
-Modern computers allow running multiple programs at once, each in its own window. The taskbar (Windows) or dock (Mac) shows all open programs and windows. You can switch between them by clicking in the taskbar or using Alt+Tab, and resize or minimize windows as needed. Effective window management is essential for multitasking.
+Modern computers allow running multiple programs at once, each in its own window. A row of icons at the edge of the screen shows the open programs: the taskbar on Windows, the Dock on a Mac, the shelf on a Chromebook. It also shows programs that are not open, and a mark at the icon tells you which are running. Go to another window by clicking its icon, or with Alt and Tab, on a Mac Command and Tab. Windows can be made larger, smaller, hidden or closed.
+
+## How It's Best Learned
+
+Save your work. Open two programs, such as a practice page and a page with a picture.
+
+Use the three buttons at the top of a window, at the right on Windows and a Chromebook, at the left on a Mac. Hide the window, bring it back from the row of icons, let it fill the screen and make it small again. On a Mac yellow hides, green fills the screen and red closes. To make it small again there, move the pointer to the top of the screen and click green once more.
+
+Pull a window by the bar at its top, and pull an edge to change its size. On Windows, put two windows side by side with the Windows key and Left or Right arrow. To switch, hold Alt and tap Tab; a Mac uses Command and Tab, from program to program.
+
+Hide a music window: it plays on.
+
+On a phone or tablet, swipe up from the bottom, stop half-way and let go, or press the button for open apps. With a round home button, press it twice quickly.
+
+If a window is gone, look at the row of icons first. Do not start the program again.
+
+## Common Misconceptions
+
+- "A hidden window has stopped." It goes on working, even when the monitor is off.
+- "A window I cannot see is lost." It is mostly behind another one or hidden.
+- "Closing the window always ends the program." On a Mac the program stays open, and Quit ends it.
+- "An icon in the row means that the program is running." Look for the mark below it.
+- "I need many windows at once." Two are often enough.
 
 ## Questions
 
 ```yaml
-- question: "You are writing a document and need to quickly check your browser, then return to the document. What is the most efficient method?"
+- question: "On a Windows computer you are writing a document, look something up in your open browser, and go back. What is a quick way?"
   type: multiple-choice
   options:
-    - "Open the browser from the Start menu each time you need it"
-    - "Use Alt+Tab to switch between the two open windows"
-    - "Close the document, use the browser, then reopen the document"
-    - "Right-click the taskbar to launch a new browser window"
+    - "Start the browser again from the Start menu each time"
+    - "Hold Alt and tap Tab to go to the other window"
+    - "Close the document, use the browser, open the document again"
+    - "Restart the computer to bring the browser to the front"
   answer: 1
-  explanation: "Alt+Tab cycles through all open windows using only the keyboard, far faster than reaching for the mouse and navigating the taskbar. The browser and document are already open — you're switching attention, not launching new programs. Options A and C waste time by reopening programs; option D would open a new browser window rather than switching to an existing one."
+  explanation: "Both are open already, so you only need to go from one to the other. Clicking the icon on the taskbar does it as well. A Chromebook has the same keys; on a Mac hold Command and tap Tab."
 
-- question: "You minimize a video player that is currently playing a video. What happens?"
+- question: "You are copying a large file and minimize the window that shows how far it is. What happens?"
   type: multiple-choice
   options:
-    - "The video pauses and the program stops until you click the taskbar button"
-    - "The program keeps running; the video continues playing in the background"
-    - "The window is closed and your progress is lost"
-    - "A new copy of the program opens when you click the taskbar button again"
+    - "The copying stops until you open the window again"
+    - "The copying goes on while the window is hidden"
+    - "The window is closed and the copy is lost"
+    - "A second copy starts when you click the icon"
   answer: 1
-  explanation: "Minimizing hides the window from the screen but does not stop the program. The OS keeps it running in the background — the video keeps playing, downloads keep downloading, music keeps playing. Clicking the taskbar button later brings the same window back to the front. This is exactly why minimize exists: to clear screen clutter without interrupting work in progress."
+  explanation: "Minimizing only hides the window, and the program goes on. Click its icon to see it again. A few programs, some video players for example, choose to pause when they are hidden."
 
 - question: "Minimizing a window closes the program and stops any background activity."
   type: true-false
   answer: false
-  explanation: "Minimizing only removes the window from your visible screen; the program continues running at full speed in the background. This is the critical distinction between minimize (hide) and close (terminate). If you minimize a timer, it keeps counting. If you minimize a download, it keeps downloading. Only the Close button (the X) actually stops the program."
+  explanation: "Minimizing hides the window and the program goes on, so music plays and a timer counts. Closing is another thing. On Windows, closing the last window ends most programs. On a Mac the program stays open until you choose Quit."
 
-- question: "Clicking a program's button in the taskbar brings its existing window to the front without opening a new copy of the program."
+- question: "If a program is already open, clicking its icon in the taskbar brings its window to the front and does not start a second copy."
   type: true-false
   answer: true
-  explanation: "The taskbar shows running programs, not just shortcuts. Clicking a taskbar button switches focus to that already-running program — it does not launch a second instance. This is why programs appear in the taskbar only after you open them, not before. Understanding this distinction helps you avoid accidentally opening multiple copies of the same program."
+  explanation: "A mark at the icon shows that the program is running. Then a click brings its window back, or shows small pictures if it has several. If it is not running, the click starts it. Some icons are always in the row, open or not."
 
-- question: "Why is Alt+Tab described as one of the highest-leverage digital literacy habits, and what specific advantage does it offer over using the mouse to click the taskbar?"
+- question: "When is Alt and Tab, on a Mac Command and Tab, better than clicking the icon, and when not?"
   type: short-answer
-  answer: "Alt+Tab is a keyboard shortcut that switches between open programs without moving your hands from the keyboard. It is faster than the mouse because it eliminates the physical movement of reaching for the mouse, locating the taskbar button visually, and clicking accurately — a sequence that takes a second or two each time. When switching back and forth between two programs frequently, those seconds accumulate. Keyboard shortcuts like Alt+Tab also build muscle memory, making multitasking increasingly automatic over time."
-  explanation: "The leverage comes from frequency: every computer user switches between windows dozens or hundreds of times per day. A small speed-up applied that often compounds into significant saved time and reduced friction. The deeper point is that mastering the OS interface layer — windows, shortcuts, taskbar — multiplies efficiency in every application you use, making it foundational rather than optional digital literacy."
+  answer: "It is handy when your hands are on the keys and you go back and forth between two windows, since you need not reach for the mouse. The icon is easier when many windows are open, when you use the mouse anyway, or when two keys at once are hard for you."
+  explanation: "Both do the same job. On a Mac, Command and Tab goes from program to program, not from window to window."
 ```
 
 ## Explainer
 
-From your study of operating system fundamentals, you know the OS is a layer that manages hardware and software on your behalf. One of its most visible jobs is managing **windows** — the rectangular panels that programs use to display themselves on screen. Think of the screen as a physical desk: each window is a piece of paper on that desk. You can overlap papers, move them around, make them bigger or smaller, or temporarily set one aside in a drawer. The operating system is the desk itself, keeping track of where everything is.
+Each program shows itself in one or more **windows**. Think of a desk with sheets of paper: they can lie on each other, be moved or be put aside. The one in front takes what you type, and clicking a window brings it to the front. A window you do not see is mostly behind another one.
 
-The **taskbar** (on Windows, along the bottom of the screen) is your master list of what's open. Every running program gets a button there. Clicking that button brings that program's window to the front — it doesn't open a new copy of the program, it just shifts your attention to the one already running. The taskbar also shows a clock, system status icons, and a button to see all open windows at once. On a Mac, the equivalent is the **dock**, which works similarly.
+The **taskbar** on Windows is mostly at the bottom. It shows open programs and also some that are not open. Running programs have a mark at their icon. Clicking the icon of a running program brings its window to the front, and clicking another starts it. The Mac has the **Dock**, with a small dot under open programs, and the Chromebook has the shelf.
 
-Windows have three standard controls in the top-right corner (Windows) or top-left corner (Mac): **minimize** hides the window from the screen but keeps the program running (it reappears when you click its taskbar button); **maximize** expands the window to fill the entire screen; and **close** shuts the program down. Minimizing is especially useful when you have many things open — it clears the clutter visually without stopping any work in progress.
+Windows have three buttons, at the top right on Windows and a Chromebook and at the top left on a Mac. **Minimize** hides the window, and the program goes on. **Maximize** lets it fill the screen; on a Mac the green button does this. **Close** works in two ways: on Windows closing the last window ends most programs, though some, such as chat or music programs, go on as a small icon near the clock, but on a Mac the program stays open and a dot stays under its icon. There, Quit or Command and Q ends it. If something is unsaved, most programs ask first.
 
-The fastest way to switch between open windows is the keyboard shortcut **Alt+Tab** (Windows) or **Command+Tab** (Mac). Hold the first key and tap the second repeatedly to cycle through all open programs in a visual switcher. This is much faster than reaching for the mouse and clicking in the taskbar, especially when you are moving back and forth between two programs frequently — like a web browser and a document you're writing. Practicing Alt+Tab until it becomes reflex is one of the highest-leverage digital literacy habits you can build.
+Hold **Alt** and tap **Tab** until the window you want is marked, then let go; this works on Windows and a Chromebook. On a Mac, Command and Tab goes from program to program, and Command and the key above Tab, on a US keyboard, goes between windows of one program. This is handy when you go back and forth between two windows. Two windows side by side can be better still, since then you need not switch. On Windows, the Windows key and D shows the empty desktop, and the same keys again bring the windows back.

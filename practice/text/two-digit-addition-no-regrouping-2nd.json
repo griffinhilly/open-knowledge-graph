@@ -1,0 +1,111 @@
+{
+ "title": "Adding two-digit numbers",
+ "intro": "Your child is learning to add tens to tens and ones to ones, when no new ten comes up.",
+ "errors": {
+  "other-sum": {
+   "means": "Your child may have read past the sign.",
+   "next": "Point to the sign and say aloud what it asks."
+  },
+  "uses-the-sign-it-sees": {
+   "means": "Your child may not see that a part is missing.",
+   "next": "Put the answer in the empty place, read the whole line aloud and ask, \"Is it true?\""
+  },
+  "one-off": {
+   "means": "Your child may have lost count, or typed the wrong number.",
+   "next": "Count again, with a finger on each step."
+  },
+  "misses-the-slip": {
+   "means": "Your child may not have checked.",
+   "next": "Add tens with tens, then ones with ones."
+  },
+  "takes-one-slip-for-the-other": {
+   "means": "Your child may see that it is wrong, but not why.",
+   "next": "Ask, \"Is the answer too large or too small?\""
+  },
+  "sees-a-slip-that-is-not-there": {
+   "means": "Your child may expect a slip every time.",
+   "next": "Work it out yourself first, then compare."
+  }
+ },
+ "tasks": {
+  "two-digit-sums": {
+   "title": "Two-digit sums",
+   "about": "This checks whether your child can add two numbers when no new ten comes up."
+  },
+  "what-is-missing": {
+   "title": "What is missing?",
+   "about": "This checks whether your child can find the missing part of an addition."
+  },
+  "did-every-part-go-home": {
+   "title": "Is it right?",
+   "about": "This checks whether your child can find a sum where a part went to the wrong place or was left out."
+  },
+  "tens-first-or-ones-first": {
+   "title": "Tens or ones first",
+   "materials": "Paper and a pencil for both of you.",
+   "setup": "Write {a} two times, one for each of you.",
+   "say": "Say, \"I start with the tens, you start with the ones. Do we get the same?\" Compare. Then do the same with {b}. Ask, \"What happened to the one who started with the tens? Why did it not matter before?\" Answer: {s} both ways. {t} both ways, but: {w}.",
+   "watch": [
+    {
+     "see": "Says that both ways give the same total.",
+     "means": "Your child may see that order does not change a sum.",
+     "next": "Ask, \"Which way do you like better, and why?\""
+    },
+    {
+     "see": "Says that you must always start with the ones.",
+     "means": "Your child may take a habit for a rule.",
+     "next": "Look at the first sum again and ask, \"Did my way go wrong?\""
+    },
+    {
+     "see": "Sees that in the second sum a new ten comes up.",
+     "means": "Your child has found the point.",
+     "next": "Ask, \"How can you tell before you start?\""
+    },
+    {
+     "see": "Starts with the tens in the second sum and leaves the tens as they were.",
+     "means": "Your child may forget to change them.",
+     "next": "Ask, \"Where did the ten from the ones go?\""
+    }
+   ]
+  },
+  "make-this-total": {
+   "title": "Make this total",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {t} in the middle of a sheet with a ring around it.",
+   "say": "Say, \"Find five sums of two numbers from 10 up that make {t}, with no new ten.\" Ask, \"How can you be sure without adding it all again?\" Then say, \"Take one sum and make another from it by moving something from one number to the other. Does the total stay?\" Answer: there are many ways, such as {e}. By moving: {x}.",
+   "watch": [
+    {
+     "see": "Splits the tens and the ones each in a new way.",
+     "means": "Your child uses the two places.",
+     "next": "Ask, \"How many ways are there for the tens alone?\""
+    },
+    {
+     "see": "Takes any first number and works out the second.",
+     "means": "Your child finds the missing part.",
+     "next": "Ask, \"How did you find it so fast?\""
+    },
+    {
+     "see": "Finds a sum with a new ten, such as 39 and a number for the rest.",
+     "means": "The total is right, but the rule is not kept.",
+     "next": "Ask, \"Do the ones make ten or more here?\""
+    },
+    {
+     "see": "Moves 1 from one number to the other.",
+     "means": "Your child may see that the total stays.",
+     "next": "Ask, \"What if you move ten?\""
+    }
+   ],
+   "values": {
+    "from 45 + 23, move ten: 35 + 33": "from 45 + 23, move ten and you get 35 + 33",
+    "from 45 + 31, move ten: 35 + 41": "from 45 + 31, move ten and you get 35 + 41",
+    "from 34 + 23, move ten: 24 + 33": "from 34 + 23, move ten and you get 24 + 33"
+   }
+  }
+ },
+ "lines": {
+  "ok": "Is it right? Tap one. Then tap the check mark.",
+  "ok.yes": "Tens went with tens and ones with ones. It fits.",
+  "ok.tens": "Single ones belong in the ones place, not with the tens.",
+  "ok.left": "One part of the second number was never added."
+ }
+}

@@ -28,33 +28,48 @@ status: draft
 # Calming Down Strategies
 
 ## Core Idea
-There are many ways to calm down when feelings get big — deep breaths, counting, squeezing something soft, getting a drink of water, or moving to a quiet spot. Different strategies work for different people and different situations. The important thing is to have a few tools you can try.
+When feelings get big, there are many things to try: a hug, moving about, something soft to squeeze, a sip of water, a quieter spot, slow breaths or counting. People differ, and one day differs from the next. A grown-up offers it and does it too. It may help or it may not. The feeling may stay for a while, and that is okay.
 
 ## How It's Best Learned
-Create a class 'calm-down toolkit' with pictures of different strategies. Let each child pick their favorite strategies and make a personal calm-down plan. Practice strategies during calm moments so they become habits children can use when they are upset.
+Try things out in calm moments, as a game. Do one lively and one still, such as pushing a wall and then lying flat on a clear floor. Your child may keep one, both or neither.
+
+Collect a few things in a box, such as something soft and something to look at. Put in nothing small, sharp or glass, nothing with a cord or string, no plastic bags and no button-battery toys. Check it now and then. Bring the box to your child, and never send your child to it. With toys, show that Mo may run while Pip wants a hug.
+
+In a real upset, make things safe first. Look for a cause: hurt, hungry, tired, too hot or too loud. Get low and use few words. Offer two things once, showing them, and wait. If you offer water, give a few sips, and not while your child is crying hard. Choosing nothing is fine. Stay near. Crying may go on, but hitting has to stop: "I will not let you hit." Never make it an order or the price of a hug or a turn, and give no stickers for being calm. If nothing helps, your quiet company is enough.
+
+No study was found that shows one best way for upset children of 2 to 6. If your child is upset very often or for very long, talk to your child's doctor.
+
+Two dangers need more than comfort. If you are not sure which it is, call 911 or your emergency number.
+- **Your child cries hard or gets a fright, then holds their breath, turns blue or passes out.** Lay your child down, flat or on their side, away from hard and sharp things. Do not hold your child upright. Take out food or objects you can see in the mouth, and put nothing in. Do not shake your child. Call 911 or your emergency number if your child is not breathing again after 1 minute, if jerking lasts more than 1 minute, or if anything makes you unsure. The first time it happens, call your child's doctor now.
+- **Your child wheezes or struggles for air, or has blue or gray lips with no crying fit just before.** This is illness. Call 911 or your emergency number now if your child struggles for each breath, has a very tight wheeze, can barely speak or cry, has blue or gray lips or face, is hard to wake, passed out or stopped breathing, or may have choked, or if it began suddenly after a sting, a medicine or a food. Go to the emergency room now if the wheeze is loud, the ribs pull in with each breath, or it gets worse. For any other wheeze, call your child's doctor now. Use the medicine plan if your child has one.
+
+The practice card says what to do if your child says something that worries you.
 
 ## Common Misconceptions
-- Thinking there is only one right way to calm down; different strategies work for different people.
-- Believing that needing to calm down means something is wrong with you; everyone needs calming strategies, even adults.
-- Assuming calming down means you are no longer allowed to feel upset; calming down just means your body is ready to handle the feeling.
+- Your child refuses everything. It may be too much to choose, or they need something else. Put it away and say, "I am here."
+- Your child tries something and is still upset. This is usual. Say, "Still hard. I will stay."
+- Your child shouts, or goes over it again and again. Many threes and fours think letting it out helps. Let it be told once more, then offer something else to do.
+- Your child wants only what works for a brother, sister or friend, or a new thing each time. That is fine.
+- Your child goes quiet. They may still feel bad. Say, "You may still be cross."
+- You say "Calm down." That is hard to do on order. Do the calming thing yourself first.
 
 ## Questions
 
 ```yaml
 - question: "Which of these is a way to calm down?"
   type: multiple-choice
-  options: ["Deep breathing", "Squeezing something soft", "Getting a drink of water", "All of these are calming strategies"]
+  options: ["Deep breathing", "Squeezing something soft", "Getting a drink of water", "All of these are ways to calm"]
   answer: 3
   explanation: "All of these are good calming strategies! Deep breaths, squeezing, water, quiet time, and many other things can help calm your body."
 
 - question: "There is only one right way to calm down that works for everyone."
   type: true-false
   answer: false
-  explanation: "This is not true. Different strategies work for different people. What helps your friend might not help you, and that is okay. Find what works for YOU."
+  explanation: "This is not true. Different strategies work for different people. What helps your friend might not help you, and that is okay. What helps can change from day to day."
 
 - question: "What does it mean if you need to use calming strategies?"
   type: multiple-choice
-  options: ["Something is wrong with you", "You are being bad", "Everyone needs ways to calm down — even grown-ups", "You are too little to have feelings"]
+  options: ["Something is wrong with you", "You are being bad", "That happens to everyone, even grown-ups", "You are too little to have feelings"]
   answer: 2
   explanation: "Everyone needs calming strategies — kids and grown-ups alike. It is normal to need help calming down. It does not mean anything is wrong with you."
 
@@ -63,20 +78,20 @@ Create a class 'calm-down toolkit' with pictures of different strategies. Let ea
   answer: false
   explanation: "This is not true. Calming down just means your body is feeling a little more settled and ready. You can still have feelings after you calm down."
 
-- question: "What is one calming strategy that works for you?"
+- question: "When you are upset, what would you like to try, or like someone to do?"
   type: short-answer
-  answer: "Deep breaths, squeezing a stress ball, drinking water, going to a quiet place, or moving around"
-  explanation: "A good answer names a real strategy that helps you feel calmer. Everyone has different things that work, and that is perfect."
+  answer: "Squeeze my bear. Or: sit with you."
+  explanation: "Any answer is right, also nothing, or I do not know. It can change from day to day."
 ```
 
 ## Explainer
 
-When feelings get big and your body feels upset, there are many **calming strategies** you can try to help your body feel better. A calming strategy is a tool you can use to help yourself feel calmer. Some strategies are things you do with your body, like **deep breathing** or **squeezing something soft.** Some are about where you go, like **finding a quiet space.** Some are about what you put in your body, like **getting a cold drink of water.**
+When a feeling is big, there are **things you can try.** You can use your body: push a wall, squeeze a cushion or breathe out slowly. You can go to a quieter spot. You can be with someone, with a hug or sitting side by side. Sometimes you are hungry, tired or hurt, and that needs help first.
 
-Here is something important: **there is no one right way to calm down.** What helps your best friend calm down might not help you, and that is perfectly okay! Your friend might love deep breathing, but you might love squeezing a stress ball. Your brother might run around to calm down, while you like to sit quietly. Everyone's body is different, and everyone needs different calming tools. **The important thing is finding what works for YOU.**
+Here is something important: **there is no one right way to calm down.** What helps your best friend calm down might not help you, and that is perfectly okay! Your friend might love deep breathing, but you might love squeezing a cushion. Your brother might run around to calm down, while you like to sit quietly. Everyone's body is different, and everyone needs different calming tools. **You can try things and see.** It can be different tomorrow, and sometimes nothing helps for a while.
 
-It is completely normal to need calming strategies. **Everyone needs them — even grown-ups!** Your mom probably has ways she calms down when she is upset. Your teacher probably has things she does to help herself feel calm. Needing to calm down does not mean something is wrong with you. It is just being human. It is wonderful to know what calms you because it makes you stronger and healthier.
+**Everybody gets upset,** and grown-ups look for ways to settle too. Some go for a walk, some call a friend and some sit quietly. Needing that does not mean that something is wrong with you.
 
-One more important thing: **when you calm down, you can still have feelings.** Calming down does not mean the feeling disappears. It means your body is a little more settled, and now your mind is ready to handle the big feeling. You might still feel angry or sad or scared after you calm down — and that is okay! The calming strategy just helps your body be ready to feel the feeling more safely.
+When you have settled a bit, **the feeling may still be there.** You may still be angry, sad or scared, and that is okay. You do not have to hide it or be cheerful. Sometimes nothing helps for a while. Then someone can stay with you.
 
-**Learn a few different calming strategies that work for you.** Maybe you like deep breaths, squeezing, getting a drink, going to a quiet place, or moving your body. Try different things and notice what helps. The more tools you have, the stronger and braver you become.
+**Try different things when you are not upset,** and see which you like. On a bus you may need another idea than at home. You can say, "This one, not that one," or "None now." Ask a grown-up to do it with you.

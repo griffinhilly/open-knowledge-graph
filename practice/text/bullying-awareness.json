@@ -1,0 +1,189 @@
+{
+ "title": "Bullying",
+ "intro": "Your child is learning that bullying is when someone with more power hurts, scares or shuts out another person on purpose, and that it goes on or is likely to. A person who is hurt or afraid gets help even after one time, because it is never their fault and never their job to stop it.",
+ "errors": {
+  "misses-the-quiet-kind": {
+   "means": "Your child may think bullying is only hitting or shouting.",
+   "next": "Ask, \"Does it hurt when nobody will let you sit down, day after day?\""
+  },
+  "thinks-only-touch-counts": {
+   "means": "Your child may go by how loud or rough it sounds.",
+   "next": "Ask, \"What was hurt here: a body or a thing, or was it done with words?\""
+  },
+  "leaves-them-alone-with-it": {
+   "means": "Your child may have heard \"just ignore it\".",
+   "next": "Say, \"One person against more power needs a grown-up. Who could that be here?\""
+  },
+  "hits-or-pays-back": {
+   "means": "Your child may want it to be fair again.",
+   "next": "Say, \"That can get someone hurt. Stay with others, walk away, tell.\""
+  },
+  "helps-it-along": {
+   "means": "Your child may think it is only a joke, or be afraid to be next.",
+   "next": "Ask, \"What does the one who is hurt see when they look at us?\""
+  },
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and say what makes it belong there."
+  }
+ },
+ "tasks": {
+  "which-kind": {
+   "title": "Which kind is it?",
+   "about": "This checks whether your child can name the kind of bullying, also the quiet kinds."
+  },
+  "a-safe-next-step": {
+   "title": "A safe next step",
+   "about": "This checks whether your child can pick a safe next step for someone who is hurt, or for someone who sees it."
+  },
+  "tell-it-so-that-it-helps": {
+   "title": "Tell it so it helps",
+   "materials": "Nothing. Paper if you like.",
+   "setup": "You are {who}, busy, but you listen in the end. Your child tells what happened to somebody in a story: {story}",
+   "say": "Ask your child to tell you in their own words. Then find the parts that help a grown-up to act: who, what, where, when, how often, who saw it. One way: \"{way}.\" Now make it harder: look at your papers and say, \"Not now.\" Your child tries again, or goes to the next person. Play that one too, and listen. End every time with: \"Thank you for telling me. That must stop, and I will help. The one who was hurt did nothing wrong.\" Ask, \"What if nobody listens?\" Answer: \"Tell again, somebody else, until someone helps.\"",
+   "watch": [
+    {
+     "see": "Tells who, what, where and how often.",
+     "means": "Your child may be able to get help for somebody.",
+     "next": "Ask, \"Which two people could you go to at school, and which two outside it?\""
+    },
+    {
+     "see": "Tells only \"They are mean.\"",
+     "means": "It is a start, and enough to begin.",
+     "next": "Ask, \"What would I have seen, if I had stood there?\""
+    },
+    {
+     "see": "Gives up when you are busy.",
+     "means": "Many people would.",
+     "next": "Say, \"A grown-up should have listened the first time. Let us find words that stop me, such as: This is important, somebody is being hurt.\""
+    },
+    {
+     "see": "Says it is telling tales.",
+     "means": "Your child has perhaps been told so.",
+     "next": "Say, \"Telling tales is to get somebody into trouble. This is to get somebody out of trouble.\""
+    },
+    {
+     "see": "Says it happens to them, or has worries about going to school.",
+     "means": "Your child needs you now, not the game.",
+     "next": "Stop the game and listen. Say, \"Thank you for telling me. It is not your fault. I will help.\" Write down what was said. Ask what would help your child feel safe, and tell your child what you will do before you do it. Talk to the school today or on the next school day. If the school does not act, write to the principal, then to the school district, and keep copies. It may take more than one try. For a threat or violence, also go to the police. If the one who hurts is a grown-up or somebody at home, do what the next row says."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "Says they want to die, or want to hurt themselves.",
+     "means": "Some young children do say this. It does not always mean what an adult would mean. Always take it seriously, also when it seems a joke.",
+     "next": "If your child has hurt themselves or is in danger now, call 911 or go to the emergency room now. If your child may have swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if your child is hard to wake, has a seizure or struggles to breathe. Then stay calm and keep your child with you. Do not leave your child alone. Say, \"I am glad you told me. I will help you.\" Ask once, calmly, in plain words: \"What do you mean? What made you feel like that?\" Do not say, \"You do not mean that.\" In the US, call or text 988, day or night, for advice as a parent or carer. Call your child's doctor today. With your child beside you, or with another grown-up's help, put out of reach all medicines, cleaning products, sharp things, cords, ropes and belts. Guns: keep them out of the home if possible. If not, keep them unloaded and locked, with the bullets locked apart."
+    }
+   ],
+   "safety": "Use made-up stories only. Your child need not tell anything real. Your child never has to talk to the one who bullies in order to make it stop."
+  },
+  "small-things-that-count": {
+   "title": "Small things count",
+   "materials": "Three slips of paper and a pencil.",
+   "setup": "Read the scene: {scene} You both stand near and see it.",
+   "say": "Each of you writes or draws on slips what somebody who stands near could do, and nothing that is dangerous. Lay out the slips and ask, \"Which ones can be done at once? Which ones afterward? Which one brings a grown-up?\" Some ideas: {ideas}. Then act out only the helping part. Say, \"Nobody has to be brave alone. Fetching a grown-up is enough, and it counts.\"",
+   "watch": [
+    {
+     "see": "Finds things for now and for afterward.",
+     "means": "Your child may see that there are many ways to help.",
+     "next": "Ask, \"Which would be easiest on a day when you feel shy?\""
+    },
+    {
+     "see": "Only wants to fight or shout at them.",
+     "means": "Your child wants it to stop.",
+     "next": "Say, \"I see why. That can get you hurt. What helps the one who was hurt?\""
+    },
+    {
+     "see": "Says, \"I would do nothing, I would be scared.\"",
+     "means": "That is honest, and common.",
+     "next": "Say, \"Being scared makes sense. What could you do later, when it is safe? One kind word, and telling a grown-up.\""
+    },
+    {
+     "see": "Says it is not their business.",
+     "means": "Your child may not want to be next.",
+     "next": "Say, \"It is a grown-up's job to stop it. You can be the one who lets them know.\""
+    },
+    {
+     "see": "Tells of a time they did nothing, or laughed along.",
+     "means": "Your child trusts you with it.",
+     "next": "Say, \"Thank you for telling me. Many people freeze.\" Ask, \"Is there something kind you could do now?\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "You do not act out the hurting. If somebody hits, has a weapon or threatens, nobody steps in. Get away and get a grown-up, and call 911 if there is danger."
+  },
+  "what-would-you-answer": {
+   "title": "What would you answer?",
+   "materials": "Nothing.",
+   "setup": "Say, \"Somebody tells you: {claim}.\"",
+   "say": "Ask, \"Is there anything right in it? What is wrong with it? What would you say to them?\" One answer: {answer}. Ask, \"What could somebody do who hears this at school?\"",
+   "watch": [
+    {
+     "see": "Says who has the power and who has to help.",
+     "means": "Your child may see why one person alone cannot stop it.",
+     "next": "Ask, \"What is a thing the whole class could do?\""
+    },
+    {
+     "see": "Agrees with it.",
+     "means": "It is said a lot.",
+     "next": "Ask, \"How would that be on the tenth day?\""
+    },
+    {
+     "see": "Says bullies are just bad.",
+     "means": "Your child is angry about it.",
+     "next": "Say, \"What they do is wrong and has to stop. People can change, and a grown-up has to help with that too.\""
+    },
+    {
+     "see": "Says, \"I have done that to somebody.\"",
+     "means": "Your child is telling you something important.",
+     "next": "Stay calm. Say, \"I am glad you tell me.\" Ask what happened. Then plan together how it stops and how to put it right. Do not say, \"You are a bully.\""
+    },
+    {
+     "see": "Says somebody does that to them.",
+     "means": "Your child needs you now.",
+     "next": "Listen. Say, \"It is not your fault. I will help.\" Ask what would help your child feel safe. Talk to the school today or on the next school day. If the school does not act, write to the principal, then to the school district, and keep copies. It may take more than one try. For a threat or violence, also go to the police. If the one who hurts is a grown-up or somebody at home, do what the next row says."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Talk only. Make no list of who in class is a bully. A picture of a child without clothes, or partly without, is different from other pictures. Nobody copies it, keeps a picture of it or sends it on. Keep the other messages. A grown-up reports it. In the US, go to report.cybertip.org or call 1-800-843-5678, day or night. takeitdown.ncmec.org helps to take it down, free."
+  }
+ },
+ "lines": {
+  "kind": "This happens to somebody again and again. Which kind is it? Tap one. Then tap the check mark.",
+  "kind.body": "It hurts a body, or takes or breaks somebody's things. A grown-up needs to know.",
+  "kind.word": "The words themselves are meant to hurt or scare. A grown-up needs to know.",
+  "kind.out": "It turns others away from somebody, often where that person cannot see it. A grown-up needs to know.",
+  "step.bus": "What can Omar do? Tap one. Then tap the check mark.",
+  "step.bus.why": "Near a grown-up is safer, and a grown-up who knows can act. If the first one does not help, tell the next. It is not Omar's fault and not Omar's job to stop it.",
+  "step.chat": "What can you do? Tap one. Then tap the check mark.",
+  "step.chat.why": "Each time it is passed on, it hurts again. A grown-up can report it and ask to have it taken down.",
+  "step.table": "You sit at the next table. What helps? Tap one. Then tap the check mark.",
+  "step.table.why": "A seat and a friendly face help at once. Then a grown-up should hear about it, since it goes on.",
+  "step.first": "What now? Tap one. Then tap the check mark.",
+  "step.first.why": "The first one did not help enough, and that was not right. Go on to the next one until somebody does.",
+  "step.laugh": "What can you do? Tap one. Then tap the check mark.",
+  "step.laugh.why": "Not laughing takes some of the fun out of it, and Raj is not alone. Then tell a grown-up together.",
+  "step.fight": "What do you do? Tap one. Then tap the check mark.",
+  "step.fight.why": "It is dangerous to get in between. A grown-up can stop it.",
+  "step.secret": "What do you do? Tap one. Then tap the check mark.",
+  "step.secret.why": "This is too big for two children. Telling is not telling tales when somebody is being hurt. Mia did nothing wrong.",
+  "step.game": "What can Leo do? Tap one. Then tap the check mark.",
+  "step.game.why": "A picture of the message helps a grown-up to see what happened. A threat is always a reason to tell.",
+  "step.friend": "What helps? Tap one. Then tap the check mark.",
+  "step.friend.why": "A friend may be told to stop, if you feel safe. When it goes on every day, a grown-up has to know."
+ },
+ "words": {
+  "A mean picture of Nora goes round. It comes to your phone too.": "A mean picture of Nora goes around. It comes to your phone too."
+ }
+}

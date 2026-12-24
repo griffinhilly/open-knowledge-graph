@@ -1,0 +1,141 @@
+{
+ "title": "Gravity",
+ "intro": "Your child is learning that gravity is a pull between all things that have mass, and that down means toward the middle of the Earth. It pulls all the time, and it needs no touch and no air.",
+ "errors": {
+  "heavier-falls-faster": {
+   "means": "Your child may think the heavier thing lands clearly first. It is the most common idea at all ages, and feathers seem to prove it.",
+   "next": "Drop a big and a small potato together onto a folded towel, and listen for one sound or two."
+  },
+  "forgets-the-air": {
+   "means": "Your child may be missing that air holds one of them up, having learned that all things fall the same.",
+   "next": "Ask, \"Which one has much air in its way, for how little it weighs?\""
+  },
+  "only-when-falling": {
+   "means": "Your child may think gravity acts only while a thing falls, since we notice it only then.",
+   "next": "Hold a bag at arm's length and ask, \"What do you feel, though nothing falls?\""
+  },
+  "no-gravity-in-space": {
+   "means": "Your child may think there is no gravity in space or on the Moon, as astronauts float in every film.",
+   "next": "Ask, \"What keeps the Moon near the Earth?\""
+  },
+  "needs-air": {
+   "means": "Your child may think gravity comes from the air or needs it, since both seem to belong to the Earth.",
+   "next": "Ask, \"The Moon has hardly any air. Do things fall there?\""
+  },
+  "one-down-for-all": {
+   "means": "Your child may have one down for the whole world, as the page and the globe have a bottom.",
+   "next": "Turn a globe or ball and ask, \"Who is at the bottom now?\""
+  },
+  "pulls-all-alike": {
+   "means": "Your child may think gravity pulls on heavy and light things equally hard, mixing up how hard it pulls and how fast things fall.",
+   "next": "Hold one in each hand and ask, \"Which one presses more?\""
+  },
+  "small-things-do-not-pull": {
+   "means": "Your child may think only the Earth pulls, because our own pull is far too weak to notice.",
+   "next": "Ask, \"When you pull a rope, does the rope pull you?\""
+  }
+ },
+ "lines": {
+  "land": "You let both go at table height. How do they land? Tap one. Then tap the check mark.",
+  "land.t": "Air slows neither of them much, so weight makes hardly any difference.",
+  "land.o": "Air holds up the one that is wide and light.",
+  "grav.table": "Does gravity pull on the apple? Tap one. Then tap the check mark.",
+  "grav.table.why": "The table holds the apple up against the pull.",
+  "grav.station": "Why do astronauts float in the space station? Tap one. Then tap the check mark.",
+  "grav.station.why": "Everything in the station falls together, so nothing presses on its floor.",
+  "grav.tube": "Which one lands first? Tap one. Then tap the check mark.",
+  "grav.tube.why": "Without air nothing holds the feather back.",
+  "grav.pull": "On which one does the Earth pull harder? Tap one. Then tap the check mark.",
+  "grav.pull.why": "More mass means a stronger pull. A scale shows it as weight.",
+  "grav.why-same": "Why do the two stones fall side by side? Tap one. Then tap the check mark.",
+  "grav.why-same.why": "The big stone gets more pull, and there is just as much more stone to get moving.",
+  "grav.australia": "Where do the balls go? Tap one. Then tap the check mark.",
+  "grav.australia.why": "Down means toward the middle of the Earth, wherever you stand.",
+  "grav.moon": "What does the ball do? Tap one. Then tap the check mark.",
+  "grav.moon.why": "The Moon pulls too, about one sixth as hard as the Earth.",
+  "grav.orbit": "What holds the Moon? Tap one. Then tap the check mark.",
+  "grav.orbit.why": "Gravity reaches through empty space.",
+  "grav.top": "What does gravity do at that moment? Tap one. Then tap the check mark.",
+  "grav.top.why": "Gravity slowed the ball on the way up, and it goes on pulling.",
+  "grav.paper": "Why does it land sooner? Tap one. Then tap the check mark.",
+  "grav.paper.why": "It is the same paper with the same weight. Only its shape changed.",
+  "grav.you": "Do you pull on the Earth? Tap one. Then tap the check mark.",
+  "grav.you.why": "The two pulls are equal. The Earth has so much mass that your pull does not move it in any way you could notice.",
+  "grav.tunnel": "What is wrong with the drawing? Tap one. Then tap the check mark.",
+  "grav.tunnel.why": "Every place on Earth has the ground below and the sky above."
+ },
+ "tasks": {
+  "who-lands-first": {
+   "title": "Who lands first?",
+   "about": "This checks whether your child can predict which of two things lands first."
+  },
+  "what-gravity-does": {
+   "title": "What gravity does",
+   "about": "This checks whether your child can say what gravity does at rest, on the way up, and in space."
+  },
+  "bet-on-the-drop": {
+   "title": "Bet on the drop",
+   "values": {
+    "what if the big one were a hundred times as heavy?": "\"What if the big one were a hundred times as heavy?\"",
+    "which one is heavier? how can you check?": "\"Which one is heavier? How can you check?\"",
+    "what did the book do for the paper? it pushed the air out of the way": "\"What did the book do for the paper?\" It pushed the air out of the way.",
+    "which one made the bigger bump? why?": "\"Which one made the bigger bump? Why?\""
+   },
+   "materials": "A folded towel on the floor. Also {pair}.",
+   "setup": "Stand beside the towel, not on a chair. Hold both things at the same height, their undersides level.",
+   "say": "Ask before, \"Which one lands first, or do both land together?\" Let go of both at once, then listen and look. Do five goes and change hands. Usual result: {result}. Ask, \"What made the difference, or why was there none?\" Then ask: {more}",
+   "watch": [
+    {
+     "see": "Says air held one of them up.",
+     "means": "Your child names the thing that really makes the difference.",
+     "next": "Ask, \"What would happen on the Moon, with hardly any air?\" They land together."
+    },
+    {
+     "see": "Says the heavier one won, though the sounds came together.",
+     "means": "The idea is stronger than one look.",
+     "next": "Say, \"Close your eyes and only listen. One sound or two?\""
+    },
+    {
+     "see": "One lands a bit sooner, now one, now the other.",
+     "means": "The hands do not let go at the same moment.",
+     "next": "Lay both at the edge of a table and push them off together with a ruler, onto the towel."
+    },
+    {
+     "see": "Says the pull is the same on both.",
+     "means": "That is half of it: they fall alike, but they are not pulled alike.",
+     "next": "Ask, \"Which one is harder to hold up?\""
+    }
+   ],
+   "safety": "Clear the floor and keep feet away from the towel. Drop nothing that is heavy, sharp or can break. Only drop things you are holding, from your own height. Small things are a choking risk for a child under 3 or one who mouths things."
+  },
+  "down-is-everywhere": {
+   "title": "Down is everywhere",
+   "materials": "A ball or an orange, paper and a pencil.",
+   "setup": "Your child draws a big circle for the Earth, and four tiny people: at the top, at the bottom, left and right, each with feet on the ground.",
+   "say": "Say, \"Each of them {act}. Draw the way it goes.\" Answer: {ans}. Ask, \"Which way is down for each one? Draw an arrow for each down. What do the four arrows point at?\" Then hold up the ball, turn it and ask, \"Who is upside down now?\" Answer: nobody. Every person has the ground below and the sky above.",
+   "watch": [
+    {
+     "see": "All four arrows point at the middle.",
+     "means": "Your child has down as toward the middle of the Earth.",
+     "next": "Ask, \"What if one of them dug a hole through to the middle? Which way would down be there?\" From every side, it is toward that point."
+    },
+    {
+     "see": "All arrows point to the bottom of the page.",
+     "means": "Your child goes by the paper, which is very common.",
+     "next": "Turn the page round and ask, \"Does the ball now fall another way?\""
+    },
+    {
+     "see": "Draws the lowest person falling off.",
+     "means": "It is the same idea.",
+     "next": "Say, \"People live there. What do they see when they look at their feet?\""
+    },
+    {
+     "see": "Draws the people inside the Earth, or flat ground.",
+     "means": "Your child may have another picture of the Earth.",
+     "next": "Say, \"Tell me about your Earth.\" Then look at a globe or a photo from space."
+    }
+   ],
+   "safety": "If you use a small ball or a marble, it is a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

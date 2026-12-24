@@ -25,12 +25,22 @@ status: validated
 Comparing two-digit numbers first examines the tens digits. If they differ, the number with more tens is greater. If tens are equal, compare the ones digits. Understanding place value is key to accurate comparison.
 
 ## How It's Best Learned
-Show each number with tens rods and ones cubes side by side, so 48 and 51 appear as 4 rods and 8 cubes against 5 rods and 1 cube. Then find both numbers on a hundreds chart: the one in a lower row, or farther right in the same row, is greater. Practice with pairs that tempt a ones-first guess, such as 39 and 41.
+1. No blocks to buy: cut strips of ten squares and single squares from squared paper, or bundle toothpicks in tens, with some loose ones. Lay 48 and 51 side by side: 4 strips and 8 squares, 5 strips and 1 square. Ask your child which is more, and why.
+2. Try the same tens, 47 and 43. Now the ones decide.
+3. Your child writes each pair with < or > and reads it aloud: "47 is less than 53."
+4. Make a number another way: 3 tens and 14 ones against 4 tens and 2 ones. Trade ten ones for a strip first, then compare.
+5. Ask if it is always true that the number with the larger ones digit is larger. Look for one pair where it fails, such as 29 and 41.
+6. Ask what the number counts: 58 seconds beats 61 in a race, and 61 points beat 58 in a game.
+7. If your child is stuck, cover the ones and compare only the tens. Uncover them only if the tens are the same.
+
+Use blunt scissors, sitting down. A grown-up counts toothpicks out and in, and they are not for running about. Small pieces are a choking risk for a child under 3 or one who mouths things. Count them out and back in.
 
 ## Common Misconceptions
-- The number with the bigger ones digit is greater, so 48 > 51. (Tens are compared first: 51 has 5 tens and 48 has 4 tens, so 51 > 48.)
-- 27 and 72 are the same because they use the same digits. (27 is 2 tens and 7 ones, while 72 is 7 tens and 2 ones, so 72 is greater.)
-- The pointed end of < or > faces the bigger number. (The open end faces the bigger number and the point faces the smaller one, as in 47 < 53.)
+- Your child says 48 is more than 51 since 8 is more than 1. Build both: five strips are longer than four strips and 8 squares.
+- Your child says 27 and 72 are the same since they have the same digits. Ask how many tens each has.
+- The sign is the wrong way round. Say that the wide end opens toward the larger number, and read the line aloud.
+- Your child says 3 tens and 14 ones is less than 4 tens since 3 is less than 4. Trade ten ones for a ten: it is 44.
+- Your child thinks larger always means better. Ask what the number counts.
 
 ## Questions
 
@@ -39,7 +49,7 @@ Show each number with tens rods and ones cubes side by side, so 48 and 51 appear
   type: multiple-choice
   options:
     - "The student is correct — 8 > 1, so 48 > 51"
-    - "The student is comparing ones digits without first comparing tens digits. 51 has 5 tens and 48 has only 4 tens, so 51 > 48 regardless of the ones"
+    - "The student skipped the tens, and 51 has more of them"
     - "The student needs to add all the digits: 4 + 8 = 12 and 5 + 1 = 6, so 48 wins"
     - "Both numbers are equal because they each have exactly two digits"
   answer: 1
@@ -75,7 +85,7 @@ Show each number with tens rods and ones cubes side by side, so 48 and 51 appear
 
 You already know that two-digit numbers are built from **tens** and **ones** — 47 means four tens and seven ones, not forty-seven isolated objects. That place-value understanding is exactly what makes comparing two-digit numbers logical rather than a guessing game: you compare the most powerful digit first.
 
-Here is the key insight: tens are worth more than ones. One ten (10) is already bigger than the largest single digit (9). So when you compare 47 and 53, you don't need to look at the ones digits at all — the tens tell the whole story. 53 has 5 tens; 47 has only 4 tens. Five tens beats four tens, so 53 > 47. Even if 47 had 9 ones instead of 7, it would still be less than 53, because no number of ones can overcome the gap of one full ten.
+Here is the key insight: tens are worth more than ones. One ten (10) is already bigger than the largest single digit (9). So when you compare 47 and 53, you don't need to look at the ones digits at all — the tens tell the whole story. 53 has 5 tens; 47 has only 4 tens. Five tens beats four tens, so 53 > 47. Even if 47 had 9 ones instead of 7, it would still be less than 53, because the ones place holds 9 at most, and one ten is more than nine ones.
 
 The interesting case is when the tens digits are equal. Compare 47 and 43: both have 4 tens, so they're tied. Now the **ones digits** break the tie. 47 has 7 ones; 43 has only 3 ones. Seven ones beats three ones, so 47 > 43. The rule is always the same: start with the largest place value, work toward the smallest, and stop as soon as the digits differ.
 

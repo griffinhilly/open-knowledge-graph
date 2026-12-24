@@ -1,0 +1,161 @@
+{
+ "title": "Oven heat and preheating",
+ "intro": "Your cook is learning that the dial sets a goal, that the oven needs time to reach it, and that the heat inside can differ from the number.",
+ "errors": {
+  "trusts-the-dial": {
+   "means": "The dial and the light look as if they knew, so your cook may trust them.",
+   "next": "Say, \"A cook puts a thermometer in and compares.\""
+  },
+  "hotter-is-faster": {
+   "means": "Your cook may think more heat or more time solves everything.",
+   "next": "Ask, \"What happens to the edge while the middle bakes?\""
+  },
+  "looks-elsewhere": {
+   "means": "Your cook may be guessing.",
+   "next": "Ask, \"What does the food feel in there?\""
+  },
+  "forgets-the-heat": {
+   "means": "Your cook may not see the danger yet.",
+   "next": "Say, \"A grown-up moves racks while it is cold. The oven is only for food.\""
+  },
+  "mixes-up-the-fan": {
+   "means": "A fan cools people, so your cook may think it cools food too.",
+   "next": "Blow on wet and on dry skin and talk about moving air."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your cook may mix up two neighbors, or may be guessing.",
+   "next": "Say the two side by side and ask what differs."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your cook may not know this yet, or may be guessing.",
+   "next": "Work the first one out together, then try again."
+  }
+ },
+ "tasks": {
+  "f-and-c": {
+   "title": "Fahrenheit and Celsius",
+   "about": "This checks whether your cook can match oven heats in F with about the same heats in C."
+  },
+  "oven-sense": {
+   "title": "Oven sense",
+   "about": "This checks whether your cook can pick what to do, or what is going on, in an oven scene."
+  },
+  "before-you-turn-it-on": {
+   "title": "Before it goes on",
+   "materials": "A cardboard box, a strip of cardboard for the rack, a pencil and a few slips of paper.",
+   "setup": "The box plays the oven. Draw a dial on it, with numbers and F or C. Before the cook comes in, put this inside, written or drawn on paper: {hidden}.",
+   "say": "Say, \"We play baking cookies at 350°F (175°C). Make the oven ready.\" Watch for this: your child looks inside, sets the rack, clears a place for the hot tray, and only then draws the mark on the dial. Then talk about what was in there: {hidden}. Why it matters: {why}. Ask, \"Which scale does this dial show, F or C?\"",
+   "watch": [
+    {
+     "see": "Looks inside before the dial.",
+     "means": "Your child may be making a habit of it.",
+     "next": "Ask, \"What would have happened if you had not?\""
+    },
+    {
+     "see": "Goes straight to the dial.",
+     "means": "Most of us do.",
+     "next": "Say, \"Look first, then set.\" Begin again."
+    },
+    {
+     "see": "Has a place ready for the hot tray.",
+     "means": "Your child is thinking ahead.",
+     "next": "Ask, \"What may not lie there?\""
+    }
+   ],
+   "safety": "Use a box and paper only. A grown-up works the real oven."
+  },
+  "how-hot-is-it-really": {
+   "title": "How hot is it really?",
+   "materials": "Paper and a pencil.",
+   "setup": "A grown-up in a story set an oven to {set} and wrote down what the thermometer inside showed. Copy the notes: {notes}.",
+   "say": "Ask, \"Was the oven ready when it beeped? How do you know? How far is the last number from {set}?\" The answer: {gap}. Then ask, \"What should the cook set next time?\"",
+   "watch": [
+    {
+     "see": "Compares the beep with the later numbers.",
+     "means": "Your child may see that a beep can come too early.",
+     "next": "Ask, \"How long would you tell the cook to wait?\""
+    },
+    {
+     "see": "Uses only the first number.",
+     "means": "It looks finished.",
+     "next": "Say, \"One reading can catch it on the way up.\""
+    },
+    {
+     "see": "Turns the correction round.",
+     "means": "That is easy to mix up.",
+     "next": "Ask, \"Is the oven too hot or too cool? So must the dial go down or up?\""
+    }
+   ],
+   "safety": "This is paper only. A grown-up works the real oven."
+  },
+  "a-toast-map": {
+   "title": "A toast map",
+   "materials": "Paper and brown, yellow and black crayons.",
+   "setup": "A grown-up in a story laid bread over a whole tray and baked it to find the hot places. Draw the tray with nine slices, three rows of three, and color them like this: {map}.",
+   "say": "Ask, \"Where is this oven hottest? How do you know?\" The answer: {find}. Then ask, \"What would you tell the cook to do with a tray of cookies?\" One good answer: {use}.",
+   "watch": [
+    {
+     "see": "Uses the map for a real plan.",
+     "means": "Your child may see the reason for turning a tray.",
+     "next": "Ask, \"What could the cook put in the hot corner on purpose?\""
+    },
+    {
+     "see": "Wants to bake everything longer.",
+     "means": "Your child is looking only at the pale slices.",
+     "next": "Ask, \"What happens to the dark ones meanwhile?\""
+    },
+    {
+     "see": "Says the bread was different.",
+     "means": "That is a fair doubt.",
+     "next": "Ask, \"How could the cook test that?\""
+    }
+   ],
+   "safety": "This is drawing only. Crayon bits are a choking risk for a child under 3 or one who mouths things."
+  },
+  "cold-start-hot-start": {
+   "title": "Cold start, hot start",
+   "materials": "Paper and a pencil.",
+   "setup": "A grown-up in a story baked {bake} twice from one bowl of dough. Write the made-up notes in two columns. Cold oven: {cold}. Hot oven: {hot}.",
+   "say": "Ask, \"What is different? Why?\" Then ask, \"What would you tell a cook who forgot to heat the oven first? How many more minutes did it need?\" The answer: {more}. Last, ask, \"The second tray waited on a warm counter. Was the test fair?\" It was not, since two things were different.",
+   "watch": [
+    {
+     "see": "Says it depends on what the cook bakes.",
+     "means": "That is what bakers find too.",
+     "next": "Ask, \"Which bakes need a hot start, do you think?\""
+    },
+    {
+     "see": "Is surprised that the cold start worked.",
+     "means": "Many books say it cannot.",
+     "next": "Say, \"A recipe gives a time for a hot oven. With a cold one the cook must watch and not count.\""
+    },
+    {
+     "see": "Finds the unfair part alone.",
+     "means": "Your child may be looking for what else changed.",
+     "next": "Ask, \"How could the cook make it fair?\""
+    }
+   ],
+   "safety": "This is paper only. A grown-up works the real oven. Nobody tastes raw dough."
+  }
+ },
+ "lines": {
+  "oven.light": "What does the cook do? Tap one. Then tap the check mark.",
+  "oven.light.why": "The light can go off before the whole oven is hot. The thermometer shows what is there.",
+  "oven.brown": "What is likely? Tap one. Then tap the check mark.",
+  "oven.brown.why": "If it happens each time, the oven is probably hotter than the dial says.",
+  "oven.back": "What helps? Tap one. Then tap the check mark.",
+  "oven.back.why": "Many ovens are hotter in some places, and turning gives each cookie its share.",
+  "oven.empty": "What comes before the oven goes on? Tap one. Then tap the check mark.",
+  "oven.empty.why": "People store pans and plastic in ovens, and these can melt or burn.",
+  "oven.rack": "When does a grown-up move it? Tap one. Then tap the check mark.",
+  "oven.rack.why": "A hot rack is heavy to handle and burns.",
+  "oven.peek": "What happens? Tap one. Then tap the check mark.",
+  "oven.peek.why": "Each time the air inside cools down and the oven has to heat up again. The cook uses the window and the light.",
+  "oven.fan": "What does the cook set? Tap one. Then tap the check mark.",
+  "oven.fan.why": "Moving air brings heat to the food faster, so many cooks go about 25°F (15°C) lower. Some ovens do this by themselves: read the manual.",
+  "oven.cold": "What about the oven? Tap one. Then tap the check mark.",
+  "oven.cold.why": "A gas oven can fill the room with carbon monoxide, a poison you cannot smell, and an open oven can burn people.",
+  "same-heat": "Which is about the same heat? Tap one. Then tap the check mark.",
+  "same-heat.why": "Up to about 375°F, half of the Fahrenheit number is close to the Celsius number: half of 350 is 175. Exactly: take away 32, then multiply by 5 and divide by 9.",
+  "same-heat.high": "From 400°F up, take half and add 5 to 10. Half of 450 is 225, and 450°F is about 230°C. Exactly: take away 32, then multiply by 5 and divide by 9."
+ }
+}

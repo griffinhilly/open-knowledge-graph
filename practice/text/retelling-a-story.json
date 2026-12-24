@@ -1,0 +1,186 @@
+{
+ "title": "Telling a story back",
+ "intro": "Your child is learning to tell a story they heard in their own words, with who it is about, what went wrong or was wanted, what they did and how it turned out. Your child does not need to read to do this.",
+ "errors": {},
+ "tasks": {
+  "kitchen-table-theater": {
+   "title": "Kitchen table theater",
+   "materials": "{things}.",
+   "setup": "Play this once your child has heard {tale} a few times, from a book or from you. Say what each thing is. Versions differ, and the one your family tells is the right one here.",
+   "say": "\"You tell it and move them. I am the audience.\" Help only with \"And then?\" For you, the main bits are these: {key}.",
+   "watch": [
+    {
+     "see": "Tells and moves most of it in order.",
+     "means": "Your child may know the tale well.",
+     "next": "Put the things away and ask your child to tell it without them."
+    },
+    {
+     "see": "Moves things and says little.",
+     "means": "Your child may know it. Showing is a way of telling.",
+     "next": "Say the words while your child moves."
+    },
+    {
+     "see": "Does the voices and one favorite scene.",
+     "means": "The best scene sticks.",
+     "next": "Ask, \"How did they get there?\""
+    },
+    {
+     "see": "Changes the tale.",
+     "means": "Your child may be making it their own, or may have lost the thread.",
+     "next": "Enjoy it, then ask, \"And how did it go when we heard it?\""
+    },
+    {
+     "see": "Plays something else with the things.",
+     "means": "Play comes first today.",
+     "next": "Let it be, and tell the story yourself at bedtime."
+    }
+   ],
+   "safety": "Use things too big to fit in a mouth, and nothing that breaks.",
+   "values": {
+    "goes into the bears' house; tries the porridge, the chairs and the beds; the small ones are just right; the bears come home; she runs away": "Goldilocks goes into the bears' house; she tries the porridge, the chairs and the beds; the small ones are just right; the bears come home; she runs away",
+    "the small goat says wait for my brother; the middle one says it too; the big one pushes the troll off; they all eat grass on the other side": "the small goat says to wait for his brother; the middle one says it too; the big one pushes the troll off; they all eat grass on the other side",
+    "who will help me? not I; she does it all herself; who will help me eat it? all say I will; she eats it herself, or with her chicks": "the hen asks who will help and hears \"not I\"; she does it all herself; she asks who will help her eat it and all say \"I will\"; she eats it herself, or with her chicks"
+   }
+  },
+  "oops-wrong-story": {
+   "title": "Oops, wrong story",
+   "materials": "Nothing needed.",
+   "setup": "Use only a tale your child knows well. Say, \"I will tell a bit of {tale}. Tell me if I get it wrong.\"",
+   "say": "Tell this with a straight face: \"{slip}\" Wait. If nothing comes, ask, \"Hm, is that how it goes? How does it go?\" For you: {right}.",
+   "watch": [
+    {
+     "see": "Stops you and says how it goes.",
+     "means": "Your child may have the story in mind and be checking yours against it.",
+     "next": "Make a smaller slip."
+    },
+    {
+     "see": "Says \"No!\" but not what is right.",
+     "means": "Your child may feel that something is off.",
+     "next": "Ask, \"What really happened?\""
+    },
+    {
+     "see": "Says nothing, or says it is right.",
+     "means": "Your child may be polite, may trust you or may not know this part.",
+     "next": "Look in the book, or tell it the real way."
+    },
+    {
+     "see": "Likes your way better.",
+     "means": "A story can be told many ways.",
+     "next": "Tell it to the end your way, then the old way."
+    },
+    {
+     "see": "Gives another version they know.",
+     "means": "Old tales have many versions.",
+     "next": "Say, \"I did not know that one. Tell me.\""
+    }
+   ],
+   "values": {
+    "they all said not I, and she did it herself": "they all said \"not I,\" and she did it herself",
+    "Who will help me plant the wheat? said the hen. We will! said all her friends.": "“Who will help me plant the wheat?” said the hen. “We will!” said all her friends."
+   }
+  },
+  "say-it-your-way": {
+   "title": "Say it your way",
+   "materials": "A sock or soft toy that does not know big words.",
+   "setup": "Read this line in a story voice: \"{line}\"",
+   "say": "As the toy, say, \"I do not get it. What happened?\" Your child tells the toy in their own words. About right: {like}. If your child does not know a word, say what it means, then ask again.",
+   "watch": [
+    {
+     "see": "Says what happened in simpler or other words.",
+     "means": "Your child may have caught the meaning as well as the sound.",
+     "next": "Try a line from a book you are reading."
+    },
+    {
+     "see": "Says the same words back.",
+     "means": "Your child remembers them well. The meaning may or may not be there.",
+     "next": "Ask, \"Show me what they did.\""
+    },
+    {
+     "see": "Acts it out.",
+     "means": "Acting shows the meaning.",
+     "next": "Put words to it together."
+    },
+    {
+     "see": "Tells half of it.",
+     "means": "The other half may hold a new word.",
+     "next": "Ask, \"And what about the rest?\" Explain the new word."
+    },
+    {
+     "see": "Asks what a word means.",
+     "means": "Asking is a good way to find out.",
+     "next": "Tell your child, then let your child tell the toy."
+    }
+   ]
+  },
+  "someone-missed-it": {
+   "title": "Someone missed it",
+   "materials": "A person or a soft toy that did not hear the story.",
+   "setup": "Send the listener out of the room, or put the toy to sleep under a cloth. Tell your child this story twice: \"{story}\"",
+   "say": "Bring the listener back and say, \"They missed it. Tell them.\" Help only with \"What else?\" Listen for who it was ({who}), what was wrong ({wrong}), what was done ({did}) and the end ({end}). Your child's own words are best.",
+   "watch": [
+    {
+     "see": "Tells who, what was wrong and how it ended.",
+     "means": "Your child may be giving the listener what they need.",
+     "next": "Ask for it again tomorrow, with no reminder."
+    },
+    {
+     "see": "Tells only the end or the best bit.",
+     "means": "That part sticks most.",
+     "next": "Have the listener ask, \"What was wrong at the start?\""
+    },
+    {
+     "see": "Adds things that were not in it.",
+     "means": "Filling in is common in telling.",
+     "next": "Ask, \"Was that in the story, or is it yours?\" Both are fine."
+    },
+    {
+     "see": "Tells a story from their own life.",
+     "means": "One story calls up another.",
+     "next": "Listen, then ask, \"And in this story?\""
+    },
+    {
+     "see": "Says little or looks at you.",
+     "means": "Telling is harder than knowing, and your child may be shy.",
+     "next": "Tell it together, one bit each, or give your child toys to show it."
+    }
+   ],
+   "values": {
+    "now there are two boats; two boots is right too": "now there are two boats, and two boots is right too"
+   }
+  },
+  "tell-it-tiny": {
+   "title": "Tell it tiny",
+   "materials": "Nothing needed.",
+   "setup": "Do one first, for a story you both know: \"A wolf wanted to eat three pigs, but one house was too strong.\"",
+   "say": "\"Tell me {story}, but tiny. You have to finish {time}.\" Then ask, \"What did you leave out? Why?\" Do not race: if time runs out, let your child finish. It is right if you could tell from it who it was about and what happened.",
+   "watch": [
+    {
+     "see": "Tells who and the main thing, and leaves out the small bits.",
+     "means": "Your child may be choosing what matters.",
+     "next": "Ask for it in one sentence."
+    },
+    {
+     "see": "Tells it all, very fast.",
+     "means": "Everything may seem important.",
+     "next": "Ask, \"Which bit could we not do without?\""
+    },
+    {
+     "see": "Tells one small detail.",
+     "means": "Your child may love that detail.",
+     "next": "Say, \"I like that. And who was it about?\""
+    },
+    {
+     "see": "Gives only the name of the story.",
+     "means": "The name is a very tiny version.",
+     "next": "Ask, \"And what happens in it?\""
+    },
+    {
+     "see": "Stops in the middle.",
+     "means": "The time or the words ran out.",
+     "next": "End it yourself in one sentence."
+    }
+   ],
+   "safety": "Near a road, hold hands. The story can wait."
+  }
+ }
+}

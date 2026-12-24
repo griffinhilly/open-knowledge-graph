@@ -1,0 +1,318 @@
+{
+ "topic": "paper-selection-for-drawing",
+ "understand": {
+  "tooth": "tooth: tiny bumps and hollows; powder and crayon hold on to them, fine pens run better without them",
+  "weight": "weight: heavier paper takes water, rubbing and pressing better; grams per square meter compare papers fairly, pounds only within one kind",
+  "last": "some papers turn yellow and brittle; acid-free paper keeps longer",
+  "try": "there is no best paper, only one that suits a tool and a purpose; a test strip tells more than a name"
+ },
+ "can": {
+  "why": {
+   "claim": "explain",
+   "does": "names the property of the paper behind a result"
+  },
+  "tooth": {
+   "claim": "transfer",
+   "does": "predicts and tests how one tool acts on three papers"
+  },
+  "wet": {
+   "claim": "explain",
+   "does": "tests which paper waves and finds a cure"
+  },
+  "age": {
+   "claim": "transfer",
+   "does": "sets up a fair test of light on paper"
+  }
+ },
+ "errors": {
+  "blames-the-hand": {
+   "looks": "looks for the fault in the hand or tool",
+   "suggests": "may not think of the paper",
+   "next": "make the same mark on another paper"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by color or price",
+   "suggests": "may not know what else counts",
+   "next": "feel, bend and hold the papers against the light"
+  },
+  "mixes-up-weight-and-tooth": {
+   "looks": "mixes up heavy and rough",
+   "suggests": "both are felt with the fingers",
+   "next": "find a thin rough paper and a thick smooth one"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks something else",
+   "suggests": "may be a guess",
+   "next": "try it on two scraps"
+  }
+ },
+ "lines": {
+  "paper.slide": "what is missing?",
+  "paper.slide.why": "powder needs a surface with tooth, tiny bumps and hollows; glossy paper has almost none",
+  "paper.wave": "which paper would stay flatter?",
+  "paper.wave.why": "wet paper swells unevenly; thick paper moves less, tape helps; even thick paper can wave a little",
+  "paper.nib": "what would help?",
+  "paper.nib.why": "a thin nib glides over a smooth surface and gets caught on bumps",
+  "paper.blot": "why?",
+  "paper.blot.why": "soft paper sucks up ink; drawing paper is treated so that the ink stays where you put it",
+  "paper.yellow": "which one has turned more yellow?",
+  "paper.yellow.why": "newspaper is made from wood with little cleaning; what is left in it turns yellow in air and light",
+  "paper.daily": "which paper makes sense?",
+  "paper.daily.why": "practice does not have to last; good paper is for what you want to keep",
+  "paper.rub": "which paper would have lasted longer?",
+  "paper.rub.why": "each rubbing takes fibers away; thick, firm paper has more to give",
+  "paper.grain": "what do the dots show?",
+  "paper.grain.why": "the crayon touches only the high places; that pattern is the tooth of the paper",
+  "paper.number": "what does the bigger number tell you?",
+  "paper.number.why": "gsm means grams per square meter: weight, not roughness or color"
+ },
+ "tasks": [
+  {
+   "id": "what-did-the-paper-do",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "paper",
+    "items": [
+     {
+      "id": "slide",
+      "show": "Soft chalk powder slides off a glossy flyer. The marks stay pale.",
+      "a": "Tiny bumps in the paper",
+      "no": {
+       "A heavier hand and more time": "blames-the-hand",
+       "A paper with more color": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "wave",
+      "show": "You paint a wet sky on thin printer paper. It gets hills and valleys.",
+      "a": "A much thicker one, taped down",
+      "no": {
+       "A whiter one of the same weight": "goes-by-the-look",
+       "A smoother one of the same weight": "mixes-up-weight-and-tooth"
+      }
+     },
+     {
+      "id": "nib",
+      "show": "A fine pen catches and spatters on bumpy paper.",
+      "a": "Smoother paper",
+      "no": {
+       "Wetter paper": "does-not-know-it-yet",
+       "Rougher paper": "mixes-up-weight-and-tooth"
+      }
+     },
+     {
+      "id": "blot",
+      "show": "A felt-tip line on a paper napkin gets fat and fuzzy.",
+      "a": "Its fibers pull the ink along",
+      "no": {
+       "The napkin is much too heavy for ink": "mixes-up-weight-and-tooth",
+       "The pen is too old": "blames-the-hand"
+      }
+     },
+     {
+      "id": "yellow",
+      "show": "An old newspaper and an old drawing on acid-free paper lay in the same drawer.",
+      "a": "The newspaper",
+      "no": {
+       "The drawing paper": "does-not-know-it-yet",
+       "Both the same": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "daily",
+      "show": "You want to try fifty quick sketches this week.",
+      "a": "Any cheap paper you have",
+      "no": {
+       "The best paper that you can buy": "goes-by-the-look",
+       "Only watercolor paper": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "rub",
+      "show": "You rubbed out the same spot five times. Now the paper is fuzzy and has a hole.",
+      "a": "A thicker drawing paper",
+      "no": {
+       "A page from a glossy magazine": "does-not-know-it-yet",
+       "A paper napkin": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "grain",
+      "show": "You rub the side of a crayon over paper. White dots stay between the color.",
+      "a": "The hollows of the paper",
+      "no": {
+       "Holes right through the paper": "does-not-know-it-yet",
+       "Dirt in the crayon": "blames-the-hand"
+      }
+     },
+     {
+      "id": "number",
+      "show": "One pack says 80 gsm, another one 300 gsm.",
+      "a": "A sheet of the same size weighs more",
+      "no": {
+       "It feels rougher to the finger": "mixes-up-weight-and-tooth",
+       "It is whiter and more expensive": "goes-by-the-look"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-tool-three-papers",
+   "can": "tooth",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tool": "the side of a wax crayon",
+      "rough": "a paper bag",
+      "tip": "on the bag small dots of bare paper stay, on smooth paper it looks more even"
+     },
+     {
+      "tool": "a soft pencil, tilted",
+      "rough": "a paper bag or a page from a drawing pad",
+      "tip": "the rougher paper looks grainy and gets dark easily; on very glossy paper the pencil hardly marks"
+     },
+     {
+      "tool": "a fine felt-tip pen",
+      "rough": "a paper napkin",
+      "tip": "the napkin makes it fuzzy, smooth paper keeps it thin; on glossy paper it may smear"
+     }
+    ]
+   },
+   "materials": "{tool} | three papers from home: a glossy flyer, printer paper, {rough} | a magnifying glass, if you have one",
+   "setup": "cut a strip of each; feel them with closed eyes and lay them from smooth to rough",
+   "ask": "say: one patch on each with {tool}, always with the same pressure. where will it look best, and where worst? | your child bets, then tries | look very closely | for you: {tip} | ask: what does the paper do to the mark? which one would you choose for a tiny drawing, which for a stormy sky? any choice with a reason counts",
+   "watch": [
+    {
+     "see": "says something like: the bumps catch the color",
+     "means": "has found the tooth",
+     "next": "ask: how could you make smooth paper rougher? try crumpling it and smoothing it out"
+    },
+    {
+     "see": "presses harder on the smooth one",
+     "means": "tries to help",
+     "next": "say: same hand on all three, or we test the hand"
+    },
+    {
+     "see": "likes the fuzzy one",
+     "means": "taste, no mistake",
+     "next": "ask: what picture wants fuzzy lines?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things | magnifying glass: only indoors, out of the sun, put away after | scissors blunt, sitting down"
+  },
+  {
+   "id": "hills-and-valleys",
+   "can": "wet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "cure": "tape all four edges to a board first"
+     },
+     {
+      "cure": "use only half as much water"
+     },
+     {
+      "cure": "let it dry, then press it for a night between clean paper under heavy books"
+     }
+    ]
+   },
+   "materials": "a thin and a thick paper, both as big as a hand | clean water, a wide brush | masking tape | a tray or board",
+   "setup": "lay both side by side on the tray",
+   "ask": "say: the same three wet strokes on each. which one will make hills? | your child bets, paints with water, and looks from the side at table height | wait until dry: do the hills stay? | say: now find a way to stop it. one way: {cure} | test it on a fresh thin piece | ask: which helped more, thicker paper or your cure?",
+   "watch": [
+    {
+     "see": "names thickness and water",
+     "means": "sees both causes",
+     "next": "ask: what will happen with a very wet, thick one?"
+    },
+    {
+     "see": "the thick one waves too",
+     "means": "with enough water it does",
+     "next": "say: so thick helps, but is no promise"
+    },
+    {
+     "see": "the thin one tears",
+     "means": "wet paper is weak",
+     "next": "wait until it is dry before lifting it"
+    }
+   ],
+   "safety": "wipe wet floors | books: a grown-up lifts the heavy ones"
+  },
+  {
+   "id": "half-in-the-sun",
+   "can": "age",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "newspaper",
+      "tip": "it usually turns yellow or brown where the sun came"
+     },
+     {
+      "a": "colored construction paper",
+      "tip": "the color often fades where the sun came"
+     },
+     {
+      "a": "a strip with lines from three felt-tip pens and a pencil",
+      "tip": "pens often fade, each one differently; the pencil line hardly changes"
+     }
+    ]
+   },
+   "materials": "{a} | thick cardboard | paper clips | tape | a sunny closed window",
+   "setup": "cover half with the cardboard and clip it; a second piece lies in a dark drawer",
+   "ask": "say: it stays there for two weeks. what will you see when we take the cardboard off? | your child writes the bet and the date on the back | after two weeks compare the open half, the covered half and the one from the drawer | for you: {tip} | ask: why did we need the covered half? where would you keep a drawing that has to last?",
+   "watch": [
+    {
+     "see": "says that the covered half shows what it was before",
+     "means": "knows what a fair test needs",
+     "next": "ask: was it the light or the warmth? how could you find out?"
+    },
+    {
+     "see": "nothing has changed",
+     "means": "little sun, or a lasting paper",
+     "next": "leave it two more weeks"
+    },
+    {
+     "see": "wants to lift the cardboard every day",
+     "means": "curious",
+     "next": "say: you may peek once, for a minute"
+    }
+   ],
+   "safety": "window closed; no climbing on the sill, a grown-up tapes | paper clips: small pieces: choking risk for a child under 3 or one who mouths things | never look at the sun"
+  }
+ ],
+ "left_out": {
+  "names and brands of papers": "they change; feel and test",
+  "rubbings of surfaces": "texture-in-art",
+  "making paper stretch on a board": "watercolor-techniques only tapes it"
+ },
+ "sources": [
+  "https://goldenartistcolors.com/justpaint/paper-warping-when-painting-with-acrylics/",
+  "https://www.sciencefocus.com/science/why-does-paper-go-yellow-over-time/ (summary only)",
+  "https://en.wikipedia.org/wiki/Charcoal_(art)"
+ ]
+}

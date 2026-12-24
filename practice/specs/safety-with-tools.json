@@ -1,0 +1,593 @@
+{
+ "topic": "safety-with-tools",
+ "understand": {
+  "who": "some tools are a child’s own, some only beside a grown-up, some are for a grown-up only; a stricter rule at home or school wins",
+  "think": "before you start ask: what can fly, slip, fall, burn or stick? then do something about each one",
+  "eyes": "safety glasses for everybody near; sunglasses and ordinary glasses do not protect against flying bits",
+  "hold": "clamps hold the work, not a hand near the blade; with a saw a grown-up picks the wood, clamps it and starts the cut; a falling tool is left to fall",
+  "stop": "tired, cross or in a hurry: stop",
+  "help": "when something goes wrong: stop, call a grown-up at once; nobody scolds you for telling",
+  "users": "the thing you build must be safe for those who use it, too"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "knows which tools are theirs"
+  },
+  "act": {
+   "claim": "explain",
+   "does": "knows what to do in a tight moment"
+  },
+  "boss": {
+   "claim": "produce",
+   "does": "checks a drawn workplace and mends it on paper"
+  },
+  "pass": {
+   "claim": "produce",
+   "does": "carries, passes and puts away cardboard tools"
+  },
+  "user": {
+   "claim": "transfer",
+   "does": "looks at a thing with the eyes of the person who will use it"
+  }
+ },
+ "errors": {
+  "takes-too-much": {
+   "looks": "takes a tool that is not theirs, or not theirs alone",
+   "suggests": "may have seen it done and found it easy",
+   "next": "ask: what can this tool do to a hand in one second?"
+  },
+  "own-tool-held-back": {
+   "looks": "takes their own tool for one that is off limits",
+   "suggests": "careful, which is good",
+   "next": "say: this one is yours; sit down and go slowly"
+  },
+  "reaches-into-danger": {
+   "looks": "puts a hand, a foot or a face where the tool can hit",
+   "suggests": "a reflex",
+   "next": "practice it with a soft toy: step back, let it fall"
+  },
+  "makes-it-worse": {
+   "looks": "does what makes an injury worse",
+   "suggests": "pulling and rubbing feel natural",
+   "next": "say the right words aloud together three times"
+  },
+  "goes-on-anyway": {
+   "looks": "keeps working though something is wrong",
+   "suggests": "wants to get done",
+   "next": "say: stopping is part of the work"
+  },
+  "hides-it": {
+   "looks": "does not call a grown-up",
+   "suggests": "may be afraid of a scolding",
+   "next": "say: I am always glad when you tell me"
+  }
+ },
+ "lines": {
+  "whose": "may you use it, and who must be there?",
+  "whose.y": "this one is yours once you have been shown how, with a grown-up in the room",
+  "whose.b": "with a grown-up within arm’s reach, both with safety glasses, and only on scrap at first",
+  "whose.g": "you measure, mark and plan; a grown-up does this part",
+  "whose.r1": "sit down to cut; carry them closed, with the blades in your fist",
+  "whose.r2": "it can hit a finger and make bits fly; safety glasses on both of you; a grown-up starts the nail and takes both hands away before you hit",
+  "whose.r3": "it can slip out of the screw into a hand",
+  "whose.r4": "only with a grown-up beside you, both with safety glasses; the grown-up picks the wood, clamps it and starts the cut; it is never held by hand or knee; your other hand stays well away from the line",
+  "whose.r5": "it pinches; you turn it together",
+  "whose.r6": "it can slip and bang your knuckles",
+  "whose.r7": "they pinch, and cut wire can fly",
+  "whose.r8": "the bit is sharp and the wood must be clamped",
+  "whose.r9": "the blade is as sharp as a razor and slips easily",
+  "whose.r10": "its tip and its glue can burn at every setting",
+  "whose.r11": "it sticks skin to skin in a moment and can glue an eye shut",
+  "whose.r12": "it catches hair and sleeves, and it is stronger than your hand",
+  "whose.r13": "it cuts faster than anybody can let go",
+  "whose.r14": "a fall from it can break bones",
+  "whose.r15": "the mist gets into lungs and eyes, and it burns easily",
+  "act.saw": "where is your other hand?",
+  "act.saw.why": "the clamp holds the wood, so no hand has to | the blade can only cut a hand that is near it: keep yours well away from the line",
+  "act.watch": "what happens now?",
+  "act.watch.why": "a chip does not ask who holds the hammer | glasses for all, or the friend waits outside",
+  "act.fall": "what do you do?",
+  "act.fall.why": "floors can be mended | a falling tool can turn round in the air",
+  "act.pass": "how do you hand them over?",
+  "act.pass.why": "the closed blades stay in your fist | your friend takes hold of the handles",
+  "act.eye": "what do you do?",
+  "act.eye.why": "rubbing can scratch the eye | the grown-up can rinse it; if something is stuck in the eye it stays there, and you go for medical help at once",
+  "act.burn": "what do you do?",
+  "act.burn.why": "water takes the heat away; aim for 20 minutes | what sticks stays on; a doctor or nurse is asked about any burn",
+  "act.stuck": "what do you do?",
+  "act.stuck.why": "pulling can tear the skin | the glue lets go by itself, but it can take hours",
+  "act.loose": "what do you do?",
+  "act.loose.why": "the head can fly off in the middle of a blow",
+  "act.tired": "what is the best plan?",
+  "act.tired.why": "tired arms miss | the nails will still be there",
+  "act.cut": "what do you do?",
+  "act.cut.why": "pressing slows the bleeding | if it bleeds heavily, keep pressing and call 911 or your emergency number at once"
+ },
+ "tasks": [
+  {
+   "id": "whose-tool-is-it",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "whose",
+    "groups": {
+     "y": "Yours, a grown-up in the room",
+     "b": "Only beside a grown-up",
+     "g": "Never yours, a grown-up only"
+    },
+    "items": [
+     {
+      "t": "A wooden ruler",
+      "g": "y",
+      "e": {
+       "b": "own-tool-held-back",
+       "g": "own-tool-held-back"
+      }
+     },
+     {
+      "t": "A tape measure",
+      "g": "y",
+      "e": {
+       "b": "own-tool-held-back",
+       "g": "own-tool-held-back"
+      }
+     },
+     {
+      "t": "Scissors with round tips",
+      "g": "y",
+      "e": {
+       "b": "own-tool-held-back",
+       "g": "own-tool-held-back"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A glue stick",
+      "g": "y",
+      "e": {
+       "b": "own-tool-held-back",
+       "g": "own-tool-held-back"
+      }
+     },
+     {
+      "t": "White school glue",
+      "g": "y",
+      "e": {
+       "b": "own-tool-held-back",
+       "g": "own-tool-held-back"
+      }
+     },
+     {
+      "t": "Masking tape",
+      "g": "y",
+      "e": {
+       "b": "own-tool-held-back",
+       "g": "own-tool-held-back"
+      }
+     },
+     {
+      "t": "A washable marker",
+      "g": "y",
+      "e": {
+       "b": "own-tool-held-back",
+       "g": "own-tool-held-back"
+      }
+     },
+     {
+      "t": "A small hammer",
+      "g": "b",
+      "e": {
+       "y": "takes-too-much",
+       "g": "own-tool-held-back"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A screwdriver",
+      "g": "b",
+      "e": {
+       "y": "takes-too-much",
+       "g": "own-tool-held-back"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A small hand saw",
+      "g": "b",
+      "e": {
+       "y": "takes-too-much",
+       "g": "own-tool-held-back"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A clamp",
+      "g": "b",
+      "e": {
+       "y": "takes-too-much",
+       "g": "own-tool-held-back"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A wrench",
+      "g": "b",
+      "e": {
+       "y": "takes-too-much",
+       "g": "own-tool-held-back"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Pliers",
+      "g": "b",
+      "e": {
+       "y": "takes-too-much",
+       "g": "own-tool-held-back"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A hand drill with a crank",
+      "g": "b",
+      "e": {
+       "y": "takes-too-much",
+       "g": "own-tool-held-back"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A utility knife, also called a box cutter",
+      "g": "g",
+      "e": {
+       "y": "takes-too-much",
+       "b": "takes-too-much"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A hot glue gun, also the low-heat kind",
+      "g": "g",
+      "e": {
+       "y": "takes-too-much",
+       "b": "takes-too-much"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A tube of super glue",
+      "g": "g",
+      "e": {
+       "y": "takes-too-much",
+       "b": "takes-too-much"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A drill with a battery",
+      "g": "g",
+      "e": {
+       "y": "takes-too-much",
+       "b": "takes-too-much"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "An electric saw",
+      "g": "g",
+      "e": {
+       "y": "takes-too-much",
+       "b": "takes-too-much"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A tall ladder",
+      "g": "g",
+      "e": {
+       "y": "takes-too-much",
+       "b": "takes-too-much"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A can of spray paint",
+      "g": "g",
+      "e": {
+       "y": "takes-too-much",
+       "b": "takes-too-much"
+      },
+      "w": "r15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-do-you-do-now",
+   "can": "act",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "act",
+    "items": [
+     {
+      "id": "saw",
+      "show": "A grown-up picked the board, clamped it and started the cut. Now you saw, with the grown-up beside you.",
+      "a": "On the saw too, or behind your back",
+      "no": {
+       "Beside the blade": "reaches-into-danger",
+       "Under the board": "reaches-into-danger"
+      }
+     },
+     {
+      "id": "watch",
+      "show": "You and a grown-up wear safety glasses. Your friend comes to watch and has none.",
+      "a": "Everybody stops until the friend has a pair",
+      "no": {
+       "You go on, the friend only looks": "goes-on-anyway",
+       "The friend squints": "reaches-into-danger"
+      }
+     },
+     {
+      "id": "fall",
+      "show": "A hammer slides off the bench.",
+      "a": "Step back and let it drop",
+      "no": {
+       "Catch it quickly by its handle": "reaches-into-danger",
+       "Stop it with your foot, so that the floor stays whole": "reaches-into-danger"
+      }
+     },
+     {
+      "id": "pass",
+      "show": "Your friend asks for the scissors.",
+      "a": "Closed, with the handles toward your friend",
+      "no": {
+       "Open, with the points first": "reaches-into-danger",
+       "With a gentle throw across the table to your friend": "reaches-into-danger"
+      }
+     },
+     {
+      "id": "eye",
+      "show": "A bit of wood flies into your eye.",
+      "a": "Keep your hands off and call a grown-up",
+      "no": {
+       "Rub until it comes out": "makes-it-worse",
+       "Wait until tomorrow": "hides-it"
+      }
+     },
+     {
+      "id": "burn",
+      "show": "A drop of hot glue lands on your finger.",
+      "a": "Call out, and hold it under cool running water",
+      "no": {
+       "Peel it off quickly, before it gets hard on the skin": "makes-it-worse",
+       "Put butter on it": "makes-it-worse"
+      }
+     },
+     {
+      "id": "stuck",
+      "show": "Two fingers stick together with super glue.",
+      "a": "Tell a grown-up and soak them in warm water",
+      "no": {
+       "Pull them apart fast, like an old bandage": "makes-it-worse",
+       "Cut between them": "makes-it-worse"
+      }
+     },
+     {
+      "id": "loose",
+      "show": "The head of the hammer wobbles on its handle.",
+      "a": "Do not use it, and tell a grown-up",
+      "no": {
+       "Use it for soft taps, and watch the head": "goes-on-anyway",
+       "Hold it tighter than you hold a good one": "goes-on-anyway"
+      }
+     },
+     {
+      "id": "tired",
+      "show": "Your arm is tired. Only two nails are left.",
+      "a": "Stop, and do them another day",
+      "no": {
+       "Go faster, so that it is over soon": "goes-on-anyway",
+       "Use the other hand, it is not tired": "goes-on-anyway"
+      }
+     },
+     {
+      "id": "cut",
+      "show": "You cut your finger with the scissors. It bleeds.",
+      "a": "Press a clean cloth on it and call a grown-up",
+      "no": {
+       "Hide it, so that nobody takes the scissors away": "hides-it",
+       "Finish the cut": "goes-on-anyway"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "safety-boss",
+   "can": "boss",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "a table for cutting paper",
+      "wrong": "round-tipped scissors lying open at the edge; a full cup of water beside the paper; scraps on the floor where one walks; a chair far from the table",
+      "right": "closed scissors in the middle or in a cup, handles up; no drinks; floor clear; sit close"
+     },
+     {
+      "place": "a table for gluing",
+      "wrong": "the glue bottle open and lying down; a snack beside it; no newspaper; a long ribbon hanging down to the glue",
+      "right": "bottle up and closed; no food; newspaper; hair, ribbons and sleeves back"
+     },
+     {
+      "place": "a place for hammering",
+      "wrong": "one pair of safety glasses for two people; a wobbly stool in place of a bench; toys on the floor; open sandals",
+      "right": "glasses for all, also for the one who watches; a firm bench; clear floor; closed shoes"
+     }
+    ]
+   },
+   "materials": "Paper and a pencil.",
+   "setup": "Draw {place} with these mistakes: {wrong}.",
+   "ask": "Say, \"You are the safety boss. Nothing starts until you say so.\" Your child looks at the drawing and says for each mistake what could happen, and to whom. Then your child draws the place again with everything right. For you: {right}. Ask, \"Which mistake is the most dangerous? Which one would you check first every time?\" Your child makes a list of four checks to hang up.",
+   "watch": [
+    {
+     "see": "Says what could happen, not only that it is wrong.",
+     "means": "Your child may be thinking ahead.",
+     "next": "Ask, \"And for a small brother or a cat?\""
+    },
+    {
+     "see": "Finds what lies about, not what is missing.",
+     "means": "Missing things are hard to see.",
+     "next": "Ask, \"What should be here and is not?\""
+    },
+    {
+     "see": "Finds something that you did not plan.",
+     "means": "That is very good.",
+     "next": "Thank the boss and mend it."
+    },
+    {
+     "see": "Calls everything dangerous.",
+     "means": "Your child may not be weighing yet.",
+     "next": "Ask, \"Which one could hurt somebody today?\""
+    }
+   ],
+   "safety": "A drawing only: no tools on the table."
+  },
+  {
+   "id": "carry-pass-put-away",
+   "can": "pass",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tool": "cardboard scissors",
+      "how": "closed, blades in the fist, walking; handles first to the friend",
+      "test": "your friend sits on the floor and draws"
+     },
+     {
+      "tool": "a cardboard pencil",
+      "how": "point down, never in the mouth, walking; blunt end first to the friend",
+      "test": "somebody comes through the door just then"
+     },
+     {
+      "tool": "a cardboard screwdriver",
+      "how": "tip down, walking; handle first to the friend; back into the box, not into a pocket",
+      "test": "your friend has only one free hand"
+     }
+    ]
+   },
+   "materials": "Cardboard, a marker and scissors with round tips to make {tool}.",
+   "setup": "Sit down and make {tool} together. Mark the end that would be sharp in red. Clear the floor. You play the friend who needs it.",
+   "ask": "First you carry and pass it wrong, slowly, and your child says stop when it would be dangerous. Then your child shows how to carry it, pass it and put it away. For you: {how}. Now make it harder: {test}. Then ask, \"Without a word, how do you show that you have a firm hold and I may let go?\"",
+   "watch": [
+    {
+     "see": "Waits until the other one has a firm hold.",
+     "means": "Your child may be thinking of both hands.",
+     "next": "Ask, \"How do you do it with a left-handed friend?\""
+    },
+    {
+     "see": "Lets go too early, or runs.",
+     "means": "Your child is in a hurry, or forgot in the game.",
+     "next": "Say, \"Freeze. Where is the red end?\""
+    },
+    {
+     "see": "Puts it down at the edge.",
+     "means": "Your child has done it many times before.",
+     "next": "Ask, \"Who is as tall as the edge of this table?\""
+    }
+   ],
+   "safety": "Cardboard tools only. Your child sits down to cut, with a grown-up in the room, and the scissors go away before the game starts."
+  },
+  {
+   "id": "who-will-use-it",
+   "can": "user",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "user": "a one-year-old who puts everything in the mouth",
+      "risk": "small parts that come off, sharp corners, long strings, paint that comes off, button batteries"
+     },
+     {
+      "user": "somebody who sees badly",
+      "risk": "things to trip over, a glass door without a mark, writing that is too small, a cord across the floor"
+     },
+     {
+      "user": "a child of five who climbs",
+      "risk": "things that tip when somebody pulls or climbs, gaps for a head or a finger, a hard floor below"
+     },
+     {
+      "user": "a cat",
+      "risk": "string to swallow, gaps to get stuck in, things that fall when it jumps up"
+     }
+    ]
+   },
+   "materials": "one thing from the house that your child knows well, such as a toy, a stool or a box they made | paper and pencil",
+   "setup": "choose the thing; it stands still, nobody climbs on it or shakes it",
+   "ask": "say: today you look at it as {user} | go round it with five words: swallow, pinch, cut, trip, tip | for each: could it happen? what would you change? | for you, things to think of: {risk} | your child draws one change | ask: does the change make it worse for somebody else?",
+   "watch": [
+    {
+     "see": "sees something that is no danger for themselves",
+     "means": "takes the place of somebody else",
+     "next": "ask: how could we find out if we are right?"
+    },
+    {
+     "see": "says they must just be careful",
+     "means": "puts it on the user",
+     "next": "say: the one-year-old cannot read; what can the builder do?"
+    },
+    {
+     "see": "wants to forbid the whole thing",
+     "means": "one way to be safe",
+     "next": "ask: how can they still have the fun?"
+    },
+    {
+     "see": "finds a real danger in your home",
+     "means": "that is worth the whole card",
+     "next": "thank them; mend it today, and you do the mending"
+    }
+   ],
+   "safety": "look and talk, no trying out what could go wrong | a small part or a loose battery turns up: out of reach at once; a swallowed button battery or magnet: emergency room at once, do not wait for signs | tall shelves and chests: fastened to the wall by a grown-up"
+  }
+ ],
+ "left_out": {
+  "how to drive a nail or a screw": "basic-hand-tools",
+  "power tools": "a grown-up only"
+ },
+ "sources": [
+  "https://4h.extension.wisc.edu/files/2021/06/Wisconsin-4-H-Woodworking-Risk-Management-Tip-Sheet.pdf",
+  "https://www.finewoodworking.com/SkillsAndTechniques/SkillsAndTechniquesArticle.aspx?id=29548",
+  "https://www.nemours.org/kidshealth/parents/articles/eye-injury.html",
+  "https://medlineplus.gov/ency/article/000054.htm",
+  "https://www.poison.org/articles/super-glue",
+  "https://www.nsta.org/science-scope/science-scope-october-2010/scope-safety-glue-guns-aiming-safety",
+  "https://www.nsead.org/resources/health-safety/h-s-machines-equipment-tools-and-processes/h-s-cutting-tools/",
+  "https://www.leicspart.nhs.uk/wp-content/uploads/2020/06/435-Let-me-cut-with-scissors-2.pdf",
+  "https://www.nhs.uk/conditions/burns-and-scalds/treatment/ (opened for practice/SAFETY-FACTS.md, not again here)"
+ ]
+}

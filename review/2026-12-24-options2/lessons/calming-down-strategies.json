@@ -1,0 +1,17 @@
+{
+ "id": "calming-down-strategies",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Deep breathing\", \"Squeezing something soft\", \"Getting a drink of water\", \"All of these are calming strategies\"]",
+   "new": "  options: [\"Deep breathing\", \"Squeezing something soft\", \"Getting a drink of water\", \"All of these are ways to calm\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"Something is wrong with you\", \"You are being bad\", \"Everyone needs ways to calm down — even grown-ups\", \"You are too little to have feelings\"]",
+   "new": "  options: [\"Something is wrong with you\", \"You are being bad\", \"That happens to everyone, even grown-ups\", \"You are too little to have feelings\"]",
+   "why": "Question 3: the right option was clearly the longest."
+  }
+ ]
+}

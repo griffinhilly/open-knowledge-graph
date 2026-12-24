@@ -26,60 +26,74 @@ status: validated
 # Compositional Sketching (Thumbnails)
 
 ## Core Idea
-Compositional sketching — making small, fast thumbnail drawings — is how artists plan the overall arrangement of a piece before committing to a final surface. A thumbnail is typically postage-stamp sized and establishes the placement of major masses, the location of the focal point, and the division of light versus dark areas. Working through 5–10 thumbnails before beginning a drawing or painting prevents poor compositional decisions that are expensive to fix later. Good composition is planned, not discovered by accident.
+Before a big picture, many artists draw tiny, quick plans, as small as a stamp, a matchbox or a playing card. Such a plan is called a thumbnail. It shows where the big shapes sit, what you see first, what is dark and what is light. With several different plans, you can compare them before the long work begins. Some artists plan a lot, and some find their picture on the way.
 
 ## How It's Best Learned
-Before starting any still life, landscape, or figure study, fill a quarter page with at least 5 thumbnail options. Vary the horizon line, the placement of the subject, and the ratio of light to dark. Choose the strongest and analyze why it works.
+1. Cut a window as big as a matchbox into stiff paper. Look through it, near and far, upright and sideways.
+2. Draw four boxes. Take one minute for each view and draw only big shapes.
+3. Nearly shut your eyes and use only three kinds of gray: light, middle and dark.
+4. Arrange three things in four ways and plan each one.
+5. Show the plans to somebody and ask what they look at first. Choose the one that does what you want.
+
+Then draw it big and keep the plan beside you. If you are stuck because all plans look alike, let something touch the edge, or turn the paper.
+
+Use blunt scissors, sitting down. Keep the window closed or guarded, with no climbing. Never look at the sun. A grown-up sets down heavy and breakable things. Pencils point down when you walk about. Small pieces are a choking risk for a child under 3 or one who mouths things.
 
 ## Common Misconceptions
-- Students often skip thumbnailing and jump straight to the final piece, then find the composition fails. Thumbnailing takes 10 minutes and saves hours.
-- Thumbnails should be value studies (light vs. dark masses), not detailed sketches. Detail is irrelevant at this stage.
+- A plan must look nice. It is a map, and nobody else has to read it.
+- One plan is enough. You can only choose when there are at least two.
+- Small means easy to fill with details. Use a blunt pencil and a clock.
+- There is one right place for the main thing. Middle, side and edge each do something else.
 
 ## Questions
 
 ```yaml
-- question: "An art student starts a still life thumbnail by carefully sketching the outline of the vase in fine detail. What is the most significant problem with this approach?"
+- question: "You have one minute for a tiny plan of a vase. You draw every flower on the vase. What is missing at the end?"
   type: multiple-choice
   options:
-    - "Thumbnails must be drawn in pen, not pencil"
-    - "The thumbnail should focus on value masses (light vs. dark areas), not detailed outlines"
-    - "The student should use a larger paper for thumbnails"
-    - "Still life subjects should not be thumbnailed — only landscapes need planning"
+    - "The name of the vase and the date"
+    - "Where big light and dark shapes go"
+    - "A second pencil of another color"
+    - "The exact number of petals on it"
   answer: 1
-  explanation: "The purpose of a thumbnail is to plan the distribution of light and dark masses and the placement of major elements — not to capture detail. A thumbnail focused on fine outlines misses the entire point: you're supposed to squint at your subject until details disappear and block in only the major value zones. Detail is irrelevant and counterproductive at thumbnail stage."
+  explanation: "A plan shows where the big shapes sit and what is light or dark. Small things can wait for the big drawing. Half-closed eyes make small things vanish."
 
-- question: "An artist makes one thumbnail, decides it looks acceptable, and begins the final piece. What has the artist most likely missed?"
+- question: "You make one plan and start the big picture at once. What could you not do?"
   type: multiple-choice
   options:
-    - "Nothing — one thumbnail is sufficient if you are confident in the arrangement"
-    - "The opportunity to explore alternative compositions that might be stronger"
-    - "The requirement to include color notes in thumbnails"
-    - "The need to replicate the thumbnail exactly in the final piece"
-  answer: 1
-  explanation: "Making only one thumbnail skips the core purpose of the exercise: rapidly testing multiple arrangements to find the strongest one. A single thumbnail locks you into your first instinct, which is often not the most dynamic composition. The standard practice of 5–10 thumbnails tests different placements, value distributions, and formats before committing."
+    - "Compare it with another plan"
+    - "Use a pencil for the picture"
+    - "Finish the big picture today"
+    - "Show the picture to a friend"
+  answer: 0
+  explanation: "You can only choose when there are at least two. A second plan may do better what you want, or show that the first was good."
 
-- question: "A thumbnail sketch should represent value masses — areas of light and dark — not the details of individual objects."
+- question: "A tiny plan shows the big light and dark shapes, not every small thing."
   type: true-false
   answer: true
-  explanation: "This is the key principle of effective thumbnailing. You squint at your subject until details disappear, seeing only zones of light and dark, then block those zones into the small rectangle. You are not drawing the apple — you are placing a dark shape against a light background. This forces you to evaluate the abstract design of the composition, which is what determines whether it succeeds."
+  explanation: "You are not drawing the apple yet. You try out where a dark shape sits on a light ground. So you look only at how things are arranged."
 
-- question: "Thumbnailing is most useful after starting a final drawing, to catch compositional errors mid-way through."
+- question: "The best time for a tiny plan is when the big picture is nearly done."
   type: true-false
   answer: false
-  explanation: "Thumbnailing is pre-work done BEFORE the final piece to prevent compositional errors from occurring. Once you have invested significant time in a final drawing, compositional problems are expensive to fix. The whole point of spending 10 minutes on thumbnails is to avoid discovering a flawed composition an hour into the final work — not to diagnose it once it has already happened."
+  explanation: "Before you start, a change costs one minute. Later you may have to rub out an hour of work. You may still make a new plan in the middle if you are stuck."
 
-- question: "Why is it important to vary the thumbnails you make, rather than producing multiple versions of the same arrangement?"
+- question: "You make four plans, and all four look nearly the same. Why is it worth making one that is quite different?"
   type: short-answer
-  answer: "Making thumbnails with genuinely different arrangements — varying subject placement, the ratio of light to dark, the format (horizontal vs. vertical), and the horizon line — tests whether your first instinct is truly the strongest option. If every thumbnail looks nearly the same, you haven't actually explored the possibilities. Variety gives you real choices to compare, which often reveals a more dynamic or effective arrangement you wouldn't have found otherwise."
-  explanation: "The value of thumbnailing comes from comparison. When you make five distinct arrangements and circle the strongest one, you can analyze why it works — diagonal thrust, asymmetric balance, strong value contrast — and that analysis builds compositional instinct over time. Thumbnails that are all minor variations of one idea reduce the process to busywork rather than genuine exploration."
+  answer: "Then you have a real choice. You can see what changes when the main thing is bigger, at the side or darker."
+  explanation: "Four plans that look alike are like one plan. Move the main thing, turn the paper or change what is dark. Then say what each plan does."
 ```
 
 ## Explainer
 
-You know how to make marks on paper and you understand that compositions need balance and a clear focal point. **Compositional sketching** — commonly called **thumbnailing** — is where those ideas become a practical planning tool. Before starting any finished piece, artists make a series of small, fast sketches (typically 2–3 inches across) that explore different ways to arrange the major elements. These are not drawings of things — they are drawings of relationships: where the big dark mass sits, where the light area falls, where the eye enters and where it rests.
+The name thumbnail comes from the nail on your thumb, though most plans are a little bigger. Why so tiny? A small box has no room for eyelashes or leaves, so you think about big shapes. A builder draws a plan before the walls go up, because moving a wall on paper costs nothing.
 
-Imagine you are about to draw a still life with a bottle, an apple, and a draped cloth. You could place the bottle dead center, or push it to one side. The cloth could fill the bottom third or sweep diagonally across the frame. The apple could sit in front of the bottle or off to the right, creating a secondary focal point. Each arrangement produces a different feeling — stability, tension, movement, calm. A thumbnail lets you test these options in thirty seconds each, rather than committing an hour to a full drawing before discovering the composition feels static. Think of thumbnails as the artist's equivalent of an architect's floor plan: you resolve the big structural decisions before pouring the foundation.
+Try it with a bottle, an apple and a cloth. In plan one, the bottle is in the middle with the apple beside it. It looks calm. In plan two, the bottle is far left and the apple sits alone on the right. Your eye jumps. In plan three, you come so close that the bottle runs out of the picture. In plan four, you turn the paper on its side and leave much empty table.
 
-The key to effective thumbnails is working in **value masses**, not lines. Squint at your subject until the details disappear and you see only three or four zones of light and dark. Block those zones into your tiny rectangle with broad strokes. You are not drawing the apple — you are placing a dark shape against a light background, or a light shape within a shadow. This forces you to think about the abstract design of the composition: is the dark mass too centered? Is there enough contrast between the focal area and the background? Does the arrangement of light and dark create a clear visual path? These are the questions that determine whether a composition succeeds or fails, and they are far easier to answer at thumbnail scale.
+Use three grays. Leave the light places white, shade the middle ones and make the darkest ones really dark. Where the lightest touches the darkest, the eye often goes first.
 
-A practical workflow is to make at least five thumbnails before choosing one. Vary the format (horizontal, vertical, square), the placement of the subject, and the distribution of light and dark. Circle the strongest one and ask yourself why it works — is it the diagonal thrust? The asymmetric balance? The way the darkest value sits next to the lightest? That analysis trains your compositional instinct over time. The ten minutes spent thumbnailing will save you from the frustration of reaching the halfway point on a finished piece and realizing the composition was flawed from the start.
+You can change four things: where the main thing is, how big it is, whether the paper is upright or sideways, and where the dark goes.
+
+To choose, say what the picture should do. Should it feel calm, wild, lonely or funny? Then look which plan does that. You can also show a plan for two seconds and ask what the other person saw first.
+
+Four plans of one minute each take less time than one big drawing that you do not like. A plan is no law. You may change your mind while you draw.

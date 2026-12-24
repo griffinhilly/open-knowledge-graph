@@ -1,0 +1,161 @@
+{
+ "title": "Building things",
+ "intro": "Your child is learning how things stand up: what reaches across a gap, what makes a tower steady and which pieces hold others. A building can also be made for someone, with room inside and a way in.",
+ "errors": {},
+ "tasks": {
+  "same-pieces-again": {
+   "title": "Same pieces, new thing",
+   "materials": "You need {pieces}.",
+   "setup": "Build on the floor or a low table.",
+   "say": "\"Here are all your pieces. What can you make with them?\" Wait. Then: \"These same pieces can be something else. What now?\" As you go, {keep}.",
+   "watch": [
+    {
+     "see": "Makes a second thing quite unlike the first.",
+     "means": "Your child is finding out what the pieces can do.",
+     "next": "Ask, \"Which one was harder to keep up?\""
+    },
+    {
+     "see": "Makes nearly the same thing again.",
+     "means": "Your child may still be working something out.",
+     "next": "Say what changed, even a little. There is no need for more."
+    },
+    {
+     "see": "Knocks it down and laughs.",
+     "means": "Falling down is part of building.",
+     "next": "Build and knock down in turns."
+    },
+    {
+     "see": "Lines them up flat.",
+     "means": "Building can be flat.",
+     "next": "Ask, \"Where does it go?\""
+    }
+   ],
+   "safety": "Take staples, tape and packing out of the boxes first. Use things that are clean, dry and empty of food crumbs. Use nothing breakable and nothing heavy. Build low, away from stairs."
+  },
+  "over-the-gap": {
+   "title": "Over the gap",
+   "materials": "You need two boxes of the same height, {span} and a spoon.",
+   "setup": "Stand the boxes a hand apart.",
+   "say": "\"This spoon needs to cross. Can you make a bridge with {span}?\" Your child tries. Rest the spoon in the middle of the bridge. \"What happened? What could make it stronger?\" For you, what may happen: {happens}. One way that helps: {help}.",
+   "watch": [
+    {
+     "see": "Changes the bridge and tries again.",
+     "means": "Your child may be using what went wrong.",
+     "next": "Move the boxes a little farther apart."
+    },
+    {
+     "see": "Moves the boxes closer.",
+     "means": "A good fix.",
+     "next": "Ask, \"What if the river is wide and they cannot move?\""
+    },
+    {
+     "see": "Lays it across and it falls in.",
+     "means": "It may be too short, or too floppy to stay up.",
+     "next": "Ask, \"Where does it touch the boxes?\""
+    },
+    {
+     "see": "Fills the gap with other things.",
+     "means": "That makes a support in the middle. Real bridges have them.",
+     "next": "Ask, \"Could a boat still get through?\""
+    }
+   ],
+   "safety": "Use a small, light spoon. Check that the boxes have no staples. Small pieces are a choking risk for a child under 3 or one who mouths things."
+  },
+  "which-falls-first": {
+   "title": "Which falls first",
+   "materials": "You need 6 empty boxes (2 big, 2 middle-sized, 2 small) and a tray.",
+   "setup": "On the tray, build two towers of three. One has a big box at the bottom, the other a small box at the bottom. Put {side}. If the second will not stand, choose boxes closer in size.",
+   "say": "\"Which one will fall first if we {shake}?\" Then do it. \"Why that one, do you think?\" For you: the one with the small box at the bottom usually falls first. If the other goes first, say so and try again.",
+   "watch": [
+    {
+     "see": "Chooses the one with the small box at the bottom, and talks about the bottom or the top.",
+     "means": "Your child may be thinking about balance.",
+     "next": "Ask, \"How could we make that one steadier?\""
+    },
+    {
+     "see": "Chooses it but cannot say why.",
+     "means": "One right pick can be luck.",
+     "next": "Swap the towers around and ask again."
+    },
+    {
+     "see": "Chooses the tower with the big box at the bottom.",
+     "means": "Your child may be thinking that big means heavy, and heavy falls.",
+     "next": "Try it twice, and let your child do the shaking."
+    },
+    {
+     "see": "Knocks both down.",
+     "means": "That is fun too.",
+     "next": "Build them again together. Your child places the bottom boxes."
+    }
+   ],
+   "safety": "Use empty, light boxes with no staples. Keep fingers and faces clear of falling boxes."
+  },
+  "a-place-for-toy": {
+   "title": "A place for toy",
+   "materials": "You need a soft toy, and empty boxes, books that are not heavy, or blocks.",
+   "setup": "Sit the toy where your child can measure it.",
+   "say": "\"The toy wants a place with {want}.\" Your child builds. Then let the toy try it. \"Does it fit? What would you change?\" For you: it does what was asked if {test}.",
+   "watch": [
+    {
+     "see": "Holds the toy against it while building.",
+     "means": "Your child may be measuring as they go.",
+     "next": "Ask for one more thing the toy wants."
+    },
+    {
+     "see": "Builds first, then finds the toy does not fit.",
+     "means": "That is how many people find out.",
+     "next": "Ask, \"Which part is in the way?\""
+    },
+    {
+     "see": "Builds something else.",
+     "means": "Your child's building, your child's plan.",
+     "next": "Go along, and ask who lives there."
+    },
+    {
+     "see": "Squeezes the toy in.",
+     "means": "It fits, in a way.",
+     "next": "Let the toy say, \"Can I turn around in here?\""
+    }
+   ],
+   "safety": "Check that the boxes have no staples. Put nothing heavy up high. Small pieces are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "a wall all the way round and no gaps": "a wall all the way around and no gaps",
+    "your finger can go right round the wall without finding a hole": "your finger can go right around the wall without finding a hole"
+   }
+  },
+  "which-one-can-go": {
+   "title": "Which one can go",
+   "materials": "You need {things}.",
+   "setup": "Build it like this: {build}.",
+   "say": "\"Which one can we take away? The rest must stay still.\" Your child points first, then takes it out slowly. For you, the answer: {answer}. Then ask, \"What are the other ones doing?\"",
+   "watch": [
+    {
+     "see": "Points to one that can go and says what it is not holding.",
+     "means": "Your child may see which pieces do the holding.",
+     "next": "{more}"
+    },
+    {
+     "see": "Tries one and everything falls.",
+     "means": "Your child found out which one was holding.",
+     "next": "Build it again and ask, \"What was that one holding?\""
+    },
+    {
+     "see": "Always takes the top one.",
+     "means": "Right for that piece, and a safe rule.",
+     "next": "{more}"
+    },
+    {
+     "see": "Will not touch it.",
+     "means": "Your child may not want it to fall.",
+     "next": "Say, \"It is meant to be tried.\" Take the first one yourself."
+    }
+   ],
+   "safety": "Use plastic cups, not glass. Small pieces are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "all upside down, sides touching: three in a row, two across the joins, one on top": "all cups upside down with sides touching, three in a row, two on top of the joins and one at the very top",
+    "lift the top one off, then ask: which one can go now?": "Lift the top one off, then ask, \"Which one can go now?\"",
+    "ask: is there another one that can go?": "Ask, \"Is there another one that can go?\""
+   }
+  }
+ }
+}

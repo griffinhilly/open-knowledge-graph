@@ -27,12 +27,25 @@ status: validated
 Different animals move in different ways. Some walk or run on legs. Some fly with wings. Some swim with fins or flippers. Some slither, crawl, hop, or swing through trees. The way an animal moves is connected to where it lives and how its body is built.
 
 ## How It's Best Learned
-Act out different animal movements — hop like a frog, slither like a snake, flap like a bird. Watch videos of animals moving in different environments. Sort animal pictures by how they move (walk, fly, swim, slither).
+1. Outdoors, watch a real bird, ant or squirrel for one minute, then show somebody how it moved. For an ant, crouch with hands on your knees.
+2. Let your child be the boss. You move like a frog or a snake only as told.
+3. Tape three papers down at every edge, for land, water and air. Be a duck, a frog or a whale and go everywhere you can move, jumping beside the papers, not onto them.
+4. Cross a rug with no arms and no legs, then try a smooth floor.
+5. In a tub of lukewarm water, never hot, push with one finger, then a flat hand. A duck's foot and a fish's tail are wide too.
+
+Ask every time which part of the body pushes. If your child is stuck, move together slowly and name one part.
+
+Use a clean, clear floor with no splinters, away from stairs. Keep jumps small and from the floor only. Move only as far as is comfortable, and stop if skin rubs. Stay beside your child at water all the time. Empty the tub at once after, and wipe wet floors.
+
+Watch wild animals, nests and dens from far off, above all one that has young, is eating or looks at you; do not touch, chase or feed. A young one alone usually has a parent near, so leave it. Call a wildlife rehabilitator before touching it if it is hurt, a cat or dog has had it, or its parent lies dead near. Ask the owner before going near a pet. Wash a bite or scratch at once with soap and running water for 15 minutes, then call a doctor straight away. Never touch a bat, alive or dead; after any touch call a doctor straight away, bite or no bite. After grass or bushes, check for ticks and wash hands. Hold hands near streets.
 
 ## Common Misconceptions
-- Children may think all animals that live in water swim the same way (some use fins, some use tentacles, some use flippers).
-- Some children think snakes cannot move without legs (they use their muscles and scales).
-- Children may not realize some animals move in more than one way (ducks walk, swim, and fly).
+- Your child says all water animals swim the same way. Wave a flat hand side to side like a fish's tail, then up and down like a whale's. A jellyfish squeezes its whole soft bell.
+- Your child says a snake cannot move without legs. Wriggle on a rug and ask what pushed.
+- Your child gives an animal one way only. Ask what a duck does on the grass, on the pond, and when it wants to leave.
+- Your child says a penguin flies because it is a bird. Look at a video or photo of one under water, where its wings work.
+- Your child calls a frog's jump flying. Jump together and see that you come down again.
+- Your child calls a bat a bird. Say its wings are skin and its body has fur.
 
 ## Questions
 
@@ -56,12 +69,12 @@ Act out different animal movements — hop like a frog, slither like a snake, fl
 
 ## Explainer
 
-Animals are always on the move — searching for food, running from danger, finding a mate, or exploring their world. But not every animal moves the same way. How an animal moves depends on where it lives and what kind of body it has.
+Animals move to find food, to get away from danger, to find a mate and to find a better place. They rest a lot too, and a few, such as barnacles on a rock, stay in one spot nearly all their lives. How an animal moves goes with where it lives and what its body is like.
 
 Animals that live on **land** often have **legs**. Dogs, cats, horses, and elephants all walk and run on four legs. Humans, birds, and kangaroos walk or hop on two legs. Insects scurry around on six legs. Spiders creep on eight. Some land animals have no legs at all — **snakes** slither along the ground by pushing their muscles and belly scales against the surface. It looks slow, but some snakes can move very fast!
 
 Animals that live in **water** need to move differently. **Fish** have fins and a tail that they wave side to side to swim. **Whales** and **dolphins** have flippers and a big tail they pump up and down. **Octopuses** squirt water out of their bodies like a jet to zoom backward. **Jellyfish** pulse their bell-shaped bodies to bob through the sea.
 
-Animals that move through the **air** need wings. **Birds** flap their feathered wings to fly, soar, or glide. **Bats** (which are mammals, not birds) fly with wings made of thin skin stretched between long finger bones. **Insects** like butterflies, dragonflies, and bees have thin, see-through wings that beat incredibly fast.
+Animals that fly through the **air** have wings. **Birds** flap their feathered wings, and some glide for a long time. **Bats** are mammals, and their wings are thin skin stretched between long finger bones. **Insects** fly too. Flies, bees and dragonflies have thin, see-through wings, and a bee's beat very fast. Butterflies have wide, colored wings that beat much more slowly. Some animals with no wings, such as flying squirrels, can glide from tree to tree, coming down a little all the way.
 
 Some animals are champions of more than one style. A **frog** swims in water, hops on land, and some tree frogs even glide through the air. A **duck** walks, swims, and flies. An animal's body gives it the tools to move, and those tools match the places where it needs to go.

@@ -1,0 +1,199 @@
+{
+ "title": "Making tea and coffee",
+ "intro": "Your learner is finding out how amount, time, heat and size of the bits change a cup, which drinks have caffeine, and how a hot cup can burn.",
+ "errors": {
+  "overlooks-a-source": {
+   "means": "Your learner may think only coffee has caffeine.",
+   "next": "Read the ingredient list on a cola or energy drink together."
+  },
+  "tea-by-color": {
+   "means": "The color looks mild, so your learner may think light or green tea has none.",
+   "next": "Say, \"Black and green tea come from the same plant.\""
+  },
+  "cold-means-none": {
+   "means": "Your learner may link caffeine with heat.",
+   "next": "Ask, \"Where would it go when the tea gets cold?\""
+  },
+  "decaf-means-none": {
+   "means": "The name may sound as if decaf has none at all.",
+   "next": "Say, \"It has much less, not none.\""
+  },
+  "all-tea-is-the-same": {
+   "means": "One word is used for many plants, so your learner may think all tea has caffeine.",
+   "next": "Ask, \"Which plant is in the bag?\""
+  },
+  "wrong-way": {
+   "means": "Your learner may mix up more and less, or may be guessing.",
+   "next": "Ask, \"Is there too much taste in the water or too little?\""
+  },
+  "forgets-the-scald": {
+   "means": "A cup looks harmless.",
+   "next": "Plan the way of the cup together."
+  }
+ },
+ "tasks": {
+  "caffeine-or-not": {
+   "title": "Caffeine or not?",
+   "about": "This checks whether your learner knows which drinks have caffeine."
+  },
+  "mend-the-cup": {
+   "title": "Mend the cup",
+   "about": "This checks whether your learner can fix a cup that went wrong, or spot a risk."
+  },
+  "one-change-two-cups": {
+   "title": "One change, two cups",
+   "materials": "Peppermint tea bags or another tea without caffeine that suits you, two cups that look alike, labels and a timer.",
+   "setup": "The only change is the {what}. Cup 1: {a}. Cup 2: {b}. Use the same amount of water in both. A grown-up pours the hot water. Let hot cups cool until they are lukewarm.",
+   "say": "Ask first, \"Which will be darker? Which stronger?\" Look, smell and taste. Ask, \"What did the {what} do?\" Likely: {see}. Ask, \"Which one do you like? So what is your own recipe?\"",
+   "watch": [
+    {
+     "see": "Describes the taste with more than good or bad.",
+     "means": "Your learner may be learning to taste.",
+     "next": "Ask, \"Where in the mouth do you feel it?\""
+    },
+    {
+     "see": "Goes by the color.",
+     "means": "Color comes out before much of the taste.",
+     "next": "Taste with closed eyes, sitting down."
+    },
+    {
+     "see": "Two things were different by accident.",
+     "means": "That is easily done.",
+     "next": "Ask, \"What made it unfair?\" Do it again."
+    },
+    {
+     "see": "Likes the weaker one.",
+     "means": "Taste is free.",
+     "next": "Say, \"Then that is the right recipe for you.\""
+    }
+   ],
+   "safety": "The kettle and hot water are for a grown-up only, with cups on a flat table away from the edge. Use a kettle or a pot, because plain water heated too long in a microwave can burst out when moved. Taste only when lukewarm. Use herb tea of a kind sold for drinking, not leaves from outside. If you are pregnant or on medicine, ask a doctor or pharmacist which herbs suit. For a burn, get away from the heat, then cool under running water for 20 minutes, with no ice, butter, oil or cream. Take rings and wet clothes off, but leave what sticks. Cover loosely with something clean and open no blisters. Ask a doctor or nurse about any burn on a child. If it is large, deep or on the face, call 911 or your emergency number. A child tells a grown-up at once.",
+   "values": {
+    "cold water pulls out much less in the same time; left in the refrigerator overnight it would catch up": "cold water pulls out much less in the same time, though left in the refrigerator overnight it would catch up",
+    "the longer one is darker and stronger; peppermint seldom gets bitter, black tea would": "the longer one is darker and stronger (peppermint seldom gets bitter, but black tea would)"
+   }
+  },
+  "coffee-twice": {
+   "title": "Coffee twice",
+   "materials": "This one is for an adult. Ground coffee, a spoon, a timer, a pot or press in which the coffee stands in the water, and a fine strainer.",
+   "setup": "Make two small cups. Start with about 1 rounded tablespoon (6 g) for a small cup (100 ml, a bit less than half a cup measure) of hot water, just off the boil. Change one thing only: {change}.",
+   "say": "Before tasting ask, \"Which will be stronger? Which more bitter?\" Taste both when they have cooled a little. Likely: {see}. Too bitter: shorter, coarser or a little cooler. Thin and sour: longer, finer or hotter. Weak: more coffee. Write your own recipe in one line.",
+   "watch": [
+    {
+     "see": "Changes one thing and writes it down.",
+     "means": "Your learner may be able to mend any pot.",
+     "next": "Try the same with another coffee."
+    },
+    {
+     "see": "Mixes up strong and bitter.",
+     "means": "Many people do.",
+     "next": "Ask, \"Is it too much coffee taste, or a harsh one?\""
+    },
+    {
+     "see": "Both taste alike.",
+     "means": "Small changes are hard to taste.",
+     "next": "Make the change bigger."
+    },
+    {
+     "see": "Adds milk and sugar at once.",
+     "means": "That is how they like it.",
+     "next": "Say, \"One sip without, then as you like.\""
+    }
+   ],
+   "safety": "Coffee is for adults here. A child can smell the beans and hold the timer from 3 feet (1 meter) away. Up to about 400 mg of caffeine a day is not linked with harm for most adults. If you are pregnant, have a heart problem or are on medicine, ask a doctor. Never use pure caffeine powder: less than half a teaspoon can cause seizures. Press a plunger slowly, since hot coffee can shoot out. For a burn, get away from the heat, then cool under running water for 20 minutes, with no ice, butter, oil or cream. Take rings and wet clothes off, but leave what sticks. Cover loosely with something clean and open no blisters. Ask a doctor or nurse about any burn on a child. If it is large, deep or on the face, call 911 or your emergency number. A child tells a grown-up at once.",
+   "values": {
+    "the time in the water: 4 minutes, then 7 minutes": "the time in the water, 4 minutes and then 7 minutes",
+    "the amount: 1 spoon, then 2 spoons for the same cup": "the amount, 1 spoon and then 2 spoons for the same cup",
+    "the grind: coarse, then fine": "the grind, coarse and then fine"
+   }
+  },
+  "the-way-of-the-cup": {
+   "title": "The way of the cup",
+   "materials": "An empty cup, and a kettle that is empty and unplugged.",
+   "setup": "Nothing is hot, we only plan. The room: {room}.",
+   "say": "Ask, \"Where could it go wrong between the kettle and the first sip? Walk the way with the empty cup. What do you change?\" One answer: {plan}. Then ask, \"How long is a cup dangerous?\" Many minutes, also with milk.",
+   "watch": [
+    {
+     "see": "Clears the way before pouring.",
+     "means": "Your learner may be thinking ahead.",
+     "next": "Ask, \"Who carries it when there is a crowd?\""
+    },
+    {
+     "see": "Says the child must be careful.",
+     "means": "Small children cannot be.",
+     "next": "Say, \"We make the room safe, not the child.\""
+    },
+    {
+     "see": "Thinks milk makes it safe.",
+     "means": "Milk does make it cooler.",
+     "next": "Say, \"Not cool enough for a small child's skin.\""
+    },
+    {
+     "see": "Forgets the full pot.",
+     "means": "It still holds a lot of heat.",
+     "next": "Ask, \"Where does the pot stand?\""
+    }
+   ],
+   "safety": "Use empty and cold things only. With a real kettle and hot drinks, a grown-up pours and carries. For a scald, get away from the heat, then cool under running water for 20 minutes, with no ice, butter, oil or cream. Take rings and wet clothes off, but leave what sticks. Cover loosely with something clean and open no blisters. Ask a doctor or nurse about any burn on a child. If it is large, deep or on the face, call 911 or your emergency number. A child tells a grown-up at once.",
+   "values": {
+    "toddler in a safe place first; drink at the table, cup in the middle": "put the toddler in a safe place first, then drink at the table with the cup in the middle",
+    "take the cloth off; a small hand can pull everything down": "take the cloth off, because a small hand can pull everything down",
+    "tea later, or the child off the lap; never both": "tea later, or the child off the lap, never both at once",
+    "cord pushed back, kettle at the back": "push the cord back and set the kettle at the back",
+    "a toddler plays on the kitchen floor": "a toddler plays on the kitchen floor",
+    "the table has a long tablecloth and a crawling baby near it": "the table has a long tablecloth and a crawling baby near it",
+    "a guest wants tea on the sofa with a child on their lap": "a guest wants tea on the sofa with a child on their lap"
+   }
+  },
+  "say-something-about-tea": {
+   "title": "Say something about tea",
+   "materials": "Nothing is needed.",
+   "setup": "Say, \"Someone says: {claim}.\"",
+   "say": "Ask, \"What is right in it, and what is not?\" One answer: {answer}. Then ask, \"How could you find out?\"",
+   "watch": [
+    {
+     "see": "Separates taste from facts.",
+     "means": "Your learner may see that one is yours and one can be checked.",
+     "next": "Ask, \"Which part could we test with two cups?\""
+    },
+    {
+     "see": "Says their family gives it to children.",
+     "means": "Customs differ.",
+     "next": "Say, \"Many families do. Doctors advise against caffeine for children, and each family can think about it.\""
+    },
+    {
+     "see": "Believes the package.",
+     "means": "It looks official.",
+     "next": "Read the small print together."
+    }
+   ],
+   "safety": "This is talk only. If somebody had a lot of caffeine and has a racing or uneven heartbeat, shakes or breathes fast, get medical help at once.",
+   "values": {
+    "Coffee helps children to wake up": "Coffee helps children to wake up"
+   }
+  }
+ },
+ "lines": {
+  "caffeine": "Does this drink have caffeine? Tap one. Then tap the check mark.",
+  "caffeine.yes": "It is made with coffee, tea leaves or cola, or caffeine was added.",
+  "caffeine.no": "It comes from plants or milk without caffeine, and none was added.",
+  "caffeine.decaf": "Most of it is taken out, but a little stays.",
+  "caffeine.cocoa": "Cocoa beans hold a little caffeine.",
+  "fix-the-cup.bitter": "What about the next cup? Tap one. Then tap the check mark.",
+  "fix-the-cup.bitter.why": "The bitter, dry-tasting stuff goes on coming out as long as the leaves are in.",
+  "fix-the-cup.weak": "What about the next pot? Tap one. Then tap the check mark.",
+  "fix-the-cup.weak.why": "More coffee for the same water makes it stronger.",
+  "fix-the-cup.green": "What about the next cup? Tap one. Then tap the check mark.",
+  "fix-the-cup.green.why": "Hot water pulls more of the bitter stuff out of green tea.",
+  "fix-the-cup.fine": "What about the next pot? Tap one. Then tap the check mark.",
+  "fix-the-cup.fine.why": "Small bits give everything up fast. Larger ones give it up slowly.",
+  "fix-the-cup.carry": "What do you do? Tap one. Then tap the check mark.",
+  "fix-the-cup.carry.why": "A hot drink can burn a child badly for many minutes, also with milk in it.",
+  "fix-the-cup.kid": "Which one? Tap one. Then tap the check mark.",
+  "fix-the-cup.kid.why": "Doctors for children advise no caffeine for children, and peppermint tea has none.",
+  "fix-the-cup.evening": "What could they try? Tap one. Then tap the check mark.",
+  "fix-the-cup.evening.why": "Caffeine can keep people awake, and cold or green tea has it too.",
+  "fix-the-cup.micro": "What now? Tap one. Then tap the check mark.",
+  "fix-the-cup.micro.why": "Water can be hotter than it looks and burst out of the cup when it is moved."
+ }
+}

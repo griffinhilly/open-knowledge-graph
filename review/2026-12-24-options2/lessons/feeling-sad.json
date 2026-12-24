@@ -1,0 +1,11 @@
+{
+ "id": "feeling-sad",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"A friend moving away\", \"A toy breaking\", \"Having to say goodbye\", \"All of these can make you sad\"]",
+   "new": "  options: [\"A friend moving away\", \"A toy breaking\", \"Having to say goodbye to someone\", \"All of these can make you sad\"]",
+   "why": "Question 3: the right option was clearly the longest."
+  }
+ ]
+}

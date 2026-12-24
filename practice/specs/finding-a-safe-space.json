@@ -1,0 +1,384 @@
+{
+ "topic": "finding-a-safe-space",
+ "understand": {
+  "what": "a calm spot = a place a person likes to go to rest, be quiet or settle; it can be a corner, a chair, a spot outdoors with a grown-up, or a place beside someone",
+  "choice": "child chooses to go and chooses to leave | never a punishment, never a place to be sent to, shut in or kept in | an adult may offer it, once, and may offer to come along",
+  "differ": "some like it snug, some open; some want company, some none; some never want a spot, and that is fine",
+  "not_magic": "it may help or not; the feeling may stay",
+  "danger": "a calm spot is not for danger: with smoke or fire get out, do not hide; if someone hurts or frightens you, go to a grown-up you trust and tell",
+  "how_sure": "early-learning guidance says a cozy area is for choosing, not for time-out | no study was found that compares kinds of spots"
+ },
+ "can": {
+  "try": {
+   "claim": "produce",
+   "does": "tries places and says or shows what is nice in each"
+  },
+  "fit": {
+   "claim": "explain",
+   "does": "builds a spot that fits what a toy likes"
+  },
+  "choice": {
+   "claim": "explain",
+   "does": "tells a spot somebody chooses from a place somebody is sent to"
+  },
+  "rules": {
+   "claim": "produce",
+   "does": "says how others should behave at own spot"
+  },
+  "away": {
+   "claim": "transfer",
+   "does": "finds a calm spot for a toy in a place with no corner of its own"
+  },
+  "use": {
+   "claim": "produce",
+   "does": "goes, stays or leaves as child likes when a feeling comes"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "try-three-spots",
+   "can": "try",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "ask": [
+      "what can you see from here? do you like that?",
+      "is it loud or quiet here? do you like that?",
+      "is it snug or wide open here? do you like that?",
+      "would you like me here, or a little way off?"
+     ]
+    }
+   },
+   "materials": "none | three places child can reach",
+   "setup": "a calm time, as a game | walk through the home, or through a park, together",
+   "ask": "say: let us try out some spots | child leads you to three | sit in each for about five slow breaths, both of you | in each, ask: {ask} | at the end: which one would you like to go back to? one, all or none is fine",
+   "watch": [
+    {
+     "see": "likes one and says why, or just stays in it",
+     "means": "may have found something that suits child",
+     "next": "visit it again on an ordinary day, with a book"
+    },
+    {
+     "see": "likes none",
+     "means": "sitting still in a spot may not suit child",
+     "next": "ask: is there a place where you like to move? or a person you like to be near? that counts too"
+    },
+    {
+     "see": "turns it into hide-and-seek",
+     "means": "hiding is fun",
+     "next": "at home: agree on open places only, nothing that shuts; play one round, then sit in the last hiding place together | outdoors: no hiding, race to the next spot together"
+    },
+    {
+     "see": "chooses a place that is not safe, such as a cupboard",
+     "means": "may like it small and dim",
+     "next": "say: not in there, the door could shut; make a small open one beside it together"
+    }
+   ],
+   "safety": "away from windows, blind cords, heaters and furniture that could tip | never inside a chest, cupboard, fridge, washer, dryer or car, or anything else that can shut | nothing over a face, no plastic bags | adult within hearing | outdoors: adult beside child, clear of water, cars and climbing"
+  },
+  {
+   "id": "a-spot-that-fits-pip",
+   "can": "fit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "likes": "wants to see everybody who comes and goes",
+      "idea": "an open spot by the wall, looking out into the room"
+     },
+     {
+      "likes": "wants it dim and snug",
+      "idea": "the box on its side with the cloth over the top and the front open"
+     },
+     {
+      "likes": "wants to hum and wriggle, not lie still",
+      "idea": "a wide spot with room to move, where humming bothers nobody"
+     },
+     {
+      "likes": "wants somebody near, and no talking",
+      "idea": "two cushions side by side, one for a quiet friend"
+     }
+    ]
+   },
+   "materials": "a toy as Pip | a small cloth, two cushions, an empty box with no lid, some blocks",
+   "setup": "say: Pip wants a calm spot | Pip {likes}",
+   "ask": "ask: can you make Pip a spot that fits? | child builds | then: what makes it right for Pip? | one idea: {idea} | many spots fit",
+   "watch": [
+    {
+     "see": "builds something that goes with what Pip likes",
+     "means": "may see that a spot has to suit the one who uses it",
+     "next": "Lulu comes, who likes just the opposite: what now?"
+    },
+    {
+     "see": "builds what child would like",
+     "means": "own likes come first to mind",
+     "next": "say: you would like that; now ask Pip; Pip tells again what Pip likes"
+    },
+    {
+     "see": "builds and builds, forgets Pip",
+     "means": "building is a good game",
+     "next": "let it finish, then walk Pip in: does it fit you, Pip?"
+    },
+    {
+     "see": "says Pip should just like it",
+     "means": "may expect everybody to like the same",
+     "next": "let Pip try it and say kindly what is not right yet"
+    }
+   ],
+   "safety": "cloth not over a face | things too big to swallow"
+  },
+  {
+   "id": "grown-up-says-it-wrong",
+   "can": "choice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "Pip shouted",
+      "does": "says: go to your spot, and stay there until you are good!",
+      "better": "I will not let shouting hurt our ears; do you want your spot, or do you want me?"
+     },
+     {
+      "event": "Pip is in there and wants to come out",
+      "does": "says: no, not yet, you have not been there long enough!",
+      "better": "you may come out whenever you like"
+     },
+     {
+      "event": "Pip spilled the milk",
+      "does": "says: no calm spot for you today, only for children who do as they are told!",
+      "better": "let us wipe up the milk together; your spot is always there for you"
+     },
+     {
+      "event": "Pip is sad and wants to stay on the couch",
+      "does": "pulls Pip over to the cushion, to make Pip feel better",
+      "better": "your spot is there if you want it; may I sit beside you here?"
+     }
+    ]
+   },
+   "materials": "a toy as Pip | a second toy as the grown-up | a cushion as Pip's calm spot",
+   "setup": "say: this cushion is Pip's calm spot; Pip likes it | today {event} | the grown-up toy {does}",
+   "ask": "ask: is that all right for Pip's spot? what would you tell the grown-up? | child tells it | the grown-up toy says: oh, I see; and tries it again the new way | better: {better}",
+   "watch": [
+    {
+     "see": "tells the grown-up that Pip may choose, or finds kinder words",
+     "means": "may know the difference between choosing and being sent",
+     "next": "swap: child plays the grown-up, you play Pip"
+    },
+    {
+     "see": "says Pip was naughty and has to go",
+     "means": "may know this from somewhere | common",
+     "next": "say: something may need to be put right; the calm spot is for resting, not for that"
+    },
+    {
+     "see": "sends the grown-up to the cushion",
+     "means": "turns it around, a joke or a point",
+     "next": "ask: did the grown-up choose that? how is it?"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "pretend only | stop when child wants"
+  },
+  {
+   "id": "my-spot-my-rules",
+   "can": "rules",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "ask": [
+      "how should I knock, when there is no door?",
+      "may I talk in there, or shall I be quiet?",
+      "where do I sit: inside, outside, or right next to you?",
+      "how do I know that you want to be left alone?"
+     ]
+    }
+   },
+   "materials": "a spot child likes | paper and washable crayons if child wants a sign",
+   "setup": "a calm time, at the spot | adult is the visitor",
+   "ask": "say: you are the boss of this spot; tell me how I should do it | ask: {ask} | adult does exactly what child says, and no more | child changes it until it is right | adult adds own two: you can come out any time; I come in without asking if I need to keep you safe",
+   "watch": [
+    {
+     "see": "gives clear rules",
+     "means": "knows what child wants there",
+     "next": "keep to them on ordinary days too"
+    },
+    {
+     "see": "says: nobody may come in, ever",
+     "means": "may be trying out being the boss",
+     "next": "say: I will knock and wait; if you are in danger I come in"
+    },
+    {
+     "see": "wants you in there all the time",
+     "means": "may like company more than quiet",
+     "next": "fine: it is a spot for two"
+    },
+    {
+     "see": "makes the rules wild and silly",
+     "means": "the fun of being in charge",
+     "next": "play along; ask again another day"
+    },
+    {
+     "see": "shares it with a brother, sister or friend, and there is a quarrel",
+     "means": "one spot may be too few",
+     "next": "make a second one, or ask each what they need"
+    }
+   ],
+   "safety": "no lock, nothing that ties the entrance shut | crayons not for a child under 3 or one who mouths things | no score"
+  },
+  {
+   "id": "no-corner-here",
+   "can": "away",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "store with long rows of shelves",
+      "idea": "standing by the grown-up's legs at the end of a row, or stepping outside together",
+      "grown": "Pip's grown-up"
+     },
+     {
+      "place": "birthday party with many guests",
+      "idea": "the hallway or another quiet room, together with the grown-up",
+      "grown": "Pip's grown-up"
+     },
+     {
+      "place": "full bus",
+      "idea": "the grown-up's lap, looking out of the window",
+      "grown": "Pip's grown-up"
+     },
+     {
+      "place": "new classroom, and it is the first day",
+      "idea": "the book corner, where the teacher can see Pip, after telling the teacher",
+      "grown": "the teacher"
+     }
+    ]
+   },
+   "materials": "a toy as Pip | a second toy as {grown} | blocks or cups for the place",
+   "setup": "the place is a {place}; build it quickly from blocks | say: it is all too much for Pip, and the calm spot is at home",
+   "ask": "ask: where could Pip have a calm spot here? show me | then: who goes with Pip? | one idea: {idea} | other places are right if {grown} can see Pip",
+   "watch": [
+    {
+     "see": "finds a spot and takes the grown-up along or tells them",
+     "means": "may see that a calm spot can be found in many places",
+     "next": "next time you are out, look for one together before you need it"
+    },
+    {
+     "see": "sends Pip off alone, or lets Pip hide",
+     "means": "may be thinking of the quiet, not of getting lost",
+     "next": "ask: can the grown-up see Pip? where could both of them go?"
+    },
+    {
+     "see": "takes Pip home",
+     "means": "a fair answer; sometimes it is the best one",
+     "next": "ask: and until they are home?"
+    },
+    {
+     "see": "says there is none",
+     "means": "may think only of the corner at home",
+     "next": "ask: could it be right beside the grown-up?"
+    }
+   ],
+   "safety": "pretend only | on real trips: child stays where you can see and reach"
+  },
+  {
+   "id": "would-you-like-your-spot",
+   "can": "use",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "offer": [
+      "I can come with you",
+      "I can sit just outside",
+      "I will be right here, where you can see me"
+     ]
+    }
+   },
+   "materials": "yourself | child's spot, if there is one",
+   "setup": "child is upset, or it is loud and busy | first: is child hurt, hungry, tired, too hot? | stop anything that could hurt someone | if child has just hurt someone or broken a rule: see to that first and stay near; offer the spot later, so that it does not sound like being sent",
+   "ask": "say what you see, in a few words | say once: your spot is there if you want it; {offer}; staying here is fine too | wait | child decides when it is over | later, do not ask: are you good now?",
+   "watch": [
+    {
+     "see": "goes, with you or without",
+     "means": "took the offer today",
+     "next": "keep to what you offered; stay within hearing"
+    },
+    {
+     "see": "says no, or does not answer",
+     "means": "may want you, not a place",
+     "next": "sit down near child; no second try"
+    },
+    {
+     "see": "wants to leave it after a moment",
+     "means": "that may have been enough",
+     "next": "let child come out, also if still upset"
+    },
+    {
+     "see": "goes there often and wants to stay for long",
+     "means": "may like quiet, or the room may be too loud, or something may be hard",
+     "next": "look at noise and rush first; sit near and say: I noticed you like it in here"
+    },
+    {
+     "see": "hides from one certain person, or is afraid to come out",
+     "means": "may be shy of somebody new, or may not feel safe",
+     "next": "stay with child, stay calm; listen if child wants to talk, no questions pressed | while you are unsure, do not make child go to, greet or stay alone with that person | trust your own worry: ask child's doctor or a child-protection service for advice, also if child says nothing | if child says anything about it, go by the row on what worries you"
+    },
+    {
+     "see": "is upset very often, or for very long",
+     "means": "worth a word with someone who knows children's health",
+     "next": "talk to child's doctor"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "never send, carry or shut child in as a punishment | a young child is not left alone and out of hearing | no score | away from windows, blind cords, heaters and furniture that could tip | never inside a chest, cupboard, fridge, washer, dryer or car, or anything else that can shut | nothing over a face, no plastic bags"
+  }
+ ],
+ "left_out": {
+  "building a corner and giving it a name": "quiet-time-and-rest has it",
+  "what goes into a box for hard days, other ways to settle": "calming-down-strategies has them",
+  "who the trusted grown-ups are": "feeling-safe-and-trust has it",
+  "which places are dangerous": "staying-safe-at-home has it",
+  "chart or sticker for using the spot": "turns it into a test",
+  "any screen task": "what feels calm to a child has no key"
+ }
+}

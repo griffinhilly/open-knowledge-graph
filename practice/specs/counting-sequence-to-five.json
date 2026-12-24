@@ -1,0 +1,50 @@
+{
+ "topic": "counting-sequence-to-five",
+ "understand": {
+  "fixed-order": "one, two, three, four, five: always the same words in the same order",
+  "enter-anywhere": "the list can be picked up from the middle, not only from one",
+  "list-first": "saying the list is a different skill from knowing how many things there are"
+ },
+ "can": {
+  "say": {"claim":"produce","does":"says one to five in order, without a song or a helper"},
+  "next": {"claim":"produce","does":"carries on from a number other than one"},
+  "hear": {"claim":"recognize","does":"notices a skipped, repeated or swapped number word"},
+  "fix": {"claim":"explain","does":"puts a wrong count right"}
+ },
+ "errors": {
+  "missed-skip": {"looks":"lets a count with a missing word go by","suggests":"may not have the list firm yet, or was not listening for slips","next":"say the count together slowly, one finger up per word"},
+  "missed-repeat": {"looks":"lets a word said twice go by","suggests":"may think a repeat is fine, or an echo","next":"say the count together, one step per word"},
+  "missed-swap": {"looks":"lets two swapped words go by","suggests":"order of these two words may not be fixed yet","next":"practice only the part around the swap"},
+  "tapped-elsewhere": {"looks":"taps at a word that was right","suggests":"may be guessing, or tapping late","next":"adult plays the puppet, slower, with real pauses"},
+  "stopped-a-right-count": {"looks":"taps during a correct count","suggests":"may enjoy tapping, or expect a mistake every time","next":"count together first, then listen to a right count"},
+  "skipped-one": {"looks":"picks the number after the next one","suggests":"may leave a word out of the list here","next":"say the two words around the gap together"},
+  "said-the-last-word": {"looks":"picks the word just heard","suggests":"may be repeating, not going on","next":"adult says one word, child says the next, take turns"},
+  "went-back": {"looks":"picks an earlier number","suggests":"may be unsure which way the count goes","next":"walk forward one step per number word"},
+  "started-again": {"looks":"picks one","suggests":"may only know the list from the start","next":"longer running start: one, two, three, then stop"},
+  "far-off": {"looks":"picks a number far along","suggests":"may be guessing","next":"count to three only, then ask for the next word"}
+ },
+ "tasks": [
+  {"id":"steps-and-voices","can":"say","mode":"DO","judge":"adult","medium":"adult","level":1,"gen":"adultCard","params":{"slots":{"voice":["a whisper","a slow robot voice","a deep giant voice"]},"rows":[
+     {"action": "a big step", "stand": "side by side, facing the same way, with room for five big steps"},
+     {"action": "a clap", "stand": "facing each other"},
+     {"action": "a pat on the knees", "stand": "facing each other"},
+     {"action": "a stamp", "stand": "facing each other"}]},"materials":"none","setup":"stand {stand}, in a clear space","ask":"ask child to count to five in {voice}, with {action} for each number | adult does not say the numbers | no counting song","watch":[{"see":"says all five in order, one movement for each word","means":"the list may be firm to five","next":"start from two, or go one number further"},{"see":"leaves out or swaps a word","means":"that part of the list may be shaky | same place twice says more than once","next":"say only the words around that place together, then try again"},{"see":"words right, movements run ahead or behind","means":"may know the list | matching words to movements is a separate skill","next":"slow down; adult moves too, still says nothing"},{"see":"moves but does not speak","means":"may be shy, or busy moving","next":"count together, then adult goes quiet on the last word"}],"safety":"clear floor space | non-slip feet"},
+  {"id":"carry-on","can":"next","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard","params":{"slots":{},"rows":[
+     {"said": "one, two", "rest": "three, four, five", "shows": "may be able to carry on a count that began at one", "then": "start from two instead: two, three"},
+     {"said": "one, two, three", "rest": "four, five", "shows": "may be able to carry on a count that began at one", "then": "start from two instead: two, three"},
+     {"said": "two, three", "rest": "four, five", "shows": "may be able to join the list part way", "then": "give one starting word only, a different one"},
+     {"said": "two", "rest": "three, four, five", "shows": "may be able to join the list part way", "then": "give one starting word only, a different one"},
+     {"said": "three", "rest": "four, five", "shows": "may be able to join the list part way", "then": "give one starting word only, a different one"}]},"materials":"none | works while walking, waiting or in the bath","setup":"adult will start the count and stop | child finishes it","ask":"adult says: {said} | stops and waits | child carries on to five | answer: {rest}","watch":[{"see":"goes on with {rest}","means":"{shows}","next":"{then}"},{"see":"starts again from one","means":"the list may still be one chain that starts at one","next":"let child do that, then give a longer start"},{"see":"says the last word back","means":"may think it is a copying game","next":"show it once with a toy as the partner"},{"see":"goes on but misses a word","means":"that part may be shaky","next":"say that pair of words together a few times"},{"see":"says nothing","means":"may not know it is their turn","next":"point to child for their turn; give a longer start"}],"safety":"in the bath, stay within reach the whole time | on a walk, stay clear of traffic"},
+  {"id":"ball-count","can":"next","mode":"DO","judge":"adult","medium":"adult","level":3,"gen":"adultCard","params":{"slots":{"thing":["a soft ball","a rolled-up pair of socks"]},"rows":[{"first":"adult","words":"two and four"},{"first":"child","words":"one, three and five"}]},"materials":"{thing}","setup":"sit or stand a little apart","ask":"pass {thing} back and forth | whoever passes says the next number | {first} starts with one | stop at five | child says: {words}","watch":[{"see":"says the next word on each turn","means":"may be listening and holding a place in the list","next":"other person starts, so child gets the other numbers"},{"see":"says every number, adult turns too","means":"may know the list best as one run | still counts well","next":"whisper together: my turn, your turn"},{"see":"copies the number adult said","means":"may not yet move on to the next word","next":"adult says two numbers on each turn, child says one"},{"see":"only wants to throw","means":"the ball may be the fun part","next":"pass a few times with no numbers, then add one, two"}],"safety":"soft thing only | clear space, away from anything breakable"},
+  {"id":"toy-mixes-up","can":"fix","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard","params":{"slots":{},"rows":[{"a":"one, two, four, five","b":"one, two, three, four, five","slip":"three was left out"},{"a":"one, two, three, five, four","b":"one, two, three, four, five","slip":"four and five were swapped"},{"a":"one, three, two, four, five","b":"one, two, three, four, five","slip":"two and three were swapped"},{"a":"one, two, three, three, four, five","b":"one, two, three, four, five","slip":"three was said twice"}],"swap":["a","b"]},"materials":"a soft toy or sock puppet","setup":"toy is learning to count | child is the teacher","ask":"toy counts: {a} | toy counts again: {b} | ask: which count needs fixing, the first or the second? | then: show toy how it goes | slip: {slip}","watch":[{"see":"finds the count with the slip and says it right","means":"may know that the order is fixed","next":"ask what toy did; then a slip in a new place"},{"see":"finds it, cannot put it right","means":"may hear that something is off before being able to say it","next":"say the right count together"},{"see":"chooses the right count","means":"may be guessing, or two counts may be a lot to hold","next":"one count only, slower, with a finger up for each word"},{"see":"laughs and makes a silly count","means":"may be enjoying the joke","next":"ask for the real count next"}],"safety":""},
+  {"id":"puppet-count","can":"hear","mode":"CHECK","judge":"screen","medium":"screen","level":2,"gen":"catchSlip","params":{"to":5,"errors":["skip","repeat","swap"]},"items":6},
+  {"id":"what-comes-next","can":"next","mode":"CHECK","judge":"screen","medium":"screen","level":2,"gen":"nextNumber","params":{"min":1,"max":4,"run":3},"items":6}
+ ],
+ "left_out": {
+  "how many blocks are there": "the total of a set; see counting-objects-to-20 and cardinality topics",
+  "written numerals": "numeral reading is a different skill",
+  "counting above five": "counting-sequence-to-ten",
+  "counting songs as a test": "a child can sing the song without knowing the order",
+  "automatic speech scoring": "unreliable at this age"
+ }
+}

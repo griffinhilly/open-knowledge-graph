@@ -1,0 +1,572 @@
+{
+ "topic": "pitch-and-volume",
+ "understand": {
+  "pitch": "pitch is how high or low a note is; it goes by how fast the thing shakes",
+  "volume": "volume is how loud it is; it goes by how big the shaking is when it gets to you",
+  "apart": "each can change without the other: high and soft, low and loud",
+  "makers": "shorter, tighter, thinner or smaller shakes faster: higher",
+  "far": "farther away is quieter, and the pitch stays",
+  "water": "tap a glass: more water, lower; blow over a bottle: more water, higher, because there the air shakes",
+  "care": "sound that is too loud, too close or too long can harm hearing for good"
+ },
+ "can": {
+  "hear": {
+   "claim": "recognize",
+   "does": "hears which of two notes is higher or lower"
+  },
+  "which": {
+   "claim": "explain",
+   "does": "says whether a change makes the note go up or down or only louder or softer"
+  },
+  "explain": {
+   "claim": "explain",
+   "does": "explains pitch by speed and loudness by size of the shaking"
+  },
+  "control": {
+   "claim": "produce",
+   "does": "changes pitch and loudness one at a time"
+  },
+  "water": {
+   "claim": "explain",
+   "does": "finds which way the note goes and what is shaking"
+  },
+  "draw": {
+   "claim": "explain",
+   "does": "draws loudness as height and pitch as closeness, and reads it back"
+  }
+ },
+ "errors": {
+  "mixed-up": {
+   "looks": "picks the opposite of what was asked, again and again",
+   "suggests": "may hear the two sounds well and have the words higher and lower the wrong way round",
+   "next": "slide your voice up and down together and name each end"
+  },
+  "picks-higher-always": {
+   "looks": "picks the higher sound even when asked for the lower",
+   "suggests": "may not know the word lower yet | does not show that your child cannot hear a difference",
+   "next": "say low while you both hum down low, in play"
+  },
+  "picks-lower-always": {
+   "looks": "picks the lower sound even when asked for the higher",
+   "suggests": "may not know the word higher yet | does not show that your child cannot hear a difference",
+   "next": "say high while you both squeak up high, in play"
+  },
+  "loud-means-high": {
+   "looks": "takes louder for higher, or softer for lower",
+   "suggests": "both are called up and down, also on a radio knob",
+   "next": "sing one note softly, then loudly: did it climb?"
+  },
+  "far-changes-pitch": {
+   "looks": "says a sound changes its pitch with distance",
+   "suggests": "quieter may seem lower",
+   "next": "walk away from a radio: does the tune change?"
+  },
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "wrong-group": {
+   "looks": "puts it in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "ask: what made you choose that one?"
+  },
+  "big-shake-means-fast": {
+   "looks": "takes a big shaking for a fast one",
+   "suggests": "both look like more",
+   "next": "swing an arm wide and slowly, then in small quick moves: which is faster?"
+  },
+  "forgets-what-shakes": {
+   "looks": "mixes up the tapped glass and the blown bottle",
+   "suggests": "both have water in them",
+   "next": "ask: what is shaking here, the glass or the air inside?"
+  },
+  "small-means-low": {
+   "looks": "says small or short things sound low",
+   "suggests": "small goes with less, and less with low",
+   "next": "pluck a long and a short part of one rubber band"
+  }
+ },
+ "lines": {
+  "changes": "what changes most?",
+  "changes.p": "the shaking gets faster or slower, so the note goes up or down",
+  "changes.v": "the shaking that gets to you is bigger or smaller; it is just as fast as before",
+  "changes.r9": "the table shakes along and moves more air; the tune is the same",
+  "sound-why.mouse": "what shakes faster?",
+  "sound-why.mouse.why": "a high sound comes from fast shaking, also when it is soft",
+  "sound-why.numbers": "what do you hear?",
+  "sound-why.numbers.why": "faster is higher, bigger is louder: two different things",
+  "sound-why.tap": "which one sounds lower?",
+  "sound-why.tap.why": "the glass has to move the water along, and that slows its shaking",
+  "sound-why.blow": "which one sounds lower?",
+  "sound-why.blow.why": "here the air in the bottle shakes; a lot of air shakes more slowly",
+  "sound-why.mosquito": "what does that show?",
+  "sound-why.mosquito.why": "high tells how fast, soft tells how big",
+  "sound-why.knob": "what does its speaker do now?",
+  "sound-why.knob.why": "the song keeps its notes; only the size of the shaking grows",
+  "sound-why.far": "what is different for the friend?",
+  "sound-why.far.why": "the shaking spreads out and gets smaller; it stays just as fast",
+  "sound-why.ruler": "what is the new note like?",
+  "sound-why.ruler.why": "the short end shakes faster",
+  "sound-why.bass": "why does it play lower notes?",
+  "sound-why.bass.why": "long and thick means slow, and slow means low",
+  "sound-why.tune": "what do you do?",
+  "sound-why.tune.why": "a tighter string shakes faster",
+  "sound-why.phones": "what should you do?",
+  "sound-why.phones.why": "too loud for too long harms hearing for good, and often it does not hurt at first"
+ },
+ "tasks": [
+  {
+   "id": "higher-or-lower",
+   "can": "hear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "soundPair",
+   "params": {
+    "by": "pitch",
+    "semitones": 4
+   },
+   "items": 10
+  },
+  {
+   "id": "which-one-changes",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "changes",
+    "groups": {
+     "p": "high or low",
+     "v": "loud or soft"
+    },
+    "items": [
+     {
+      "t": "You pluck the same string harder.",
+      "g": "v",
+      "e": {
+       "p": "loud-means-high"
+      }
+     },
+     {
+      "t": "You walk away from a radio.",
+      "g": "v",
+      "e": {
+       "p": "far-changes-pitch"
+      }
+     },
+     {
+      "t": "You shut the door on the music.",
+      "g": "v"
+     },
+     {
+      "t": "You hit the same drum harder.",
+      "g": "v",
+      "e": {
+       "p": "loud-means-high"
+      }
+     },
+     {
+      "t": "You turn the music up on a radio.",
+      "g": "v",
+      "e": {
+       "p": "loud-means-high"
+      }
+     },
+     {
+      "t": "You hold your hands over your ears.",
+      "g": "v"
+     },
+     {
+      "t": "Ten singers sing the note that one sang alone.",
+      "g": "v",
+      "e": {
+       "p": "loud-means-high"
+      }
+     },
+     {
+      "t": "You whisper what you said aloud before.",
+      "g": "v",
+      "e": {
+       "p": "loud-means-high"
+      }
+     },
+     {
+      "t": "You press a music box onto a wooden table.",
+      "g": "v",
+      "e": {
+       "p": "loud-means-high"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "You throw a blanket over a speaker.",
+      "g": "v"
+     },
+     {
+      "t": "You tap the same key more softly.",
+      "g": "v",
+      "e": {
+       "p": "loud-means-high"
+      }
+     },
+     {
+      "t": "You tighten a guitar string.",
+      "g": "p",
+      "e": {
+       "v": "loud-means-high"
+      }
+     },
+     {
+      "t": "You let less of the ruler stick out.",
+      "g": "p"
+     },
+     {
+      "t": "You press a string down to make it shorter.",
+      "g": "p",
+      "e": {
+       "v": "loud-means-high"
+      }
+     },
+     {
+      "t": "You tap a glass, add water and tap again.",
+      "g": "p"
+     },
+     {
+      "t": "You go from a long xylophone bar to a short one.",
+      "g": "p"
+     },
+     {
+      "t": "You sing from do up to so.",
+      "g": "p",
+      "e": {
+       "v": "loud-means-high"
+      }
+     },
+     {
+      "t": "You loosen the skin of a drum.",
+      "g": "p"
+     },
+     {
+      "t": "You go from a big bell to a tiny bell.",
+      "g": "p",
+      "e": {
+       "v": "other-guess"
+      }
+     },
+     {
+      "t": "You cover one more hole on a recorder.",
+      "g": "p"
+     },
+     {
+      "t": "A mosquito beats its wings faster.",
+      "g": "p",
+      "e": {
+       "v": "loud-means-high"
+      }
+     },
+     {
+      "t": "You swap a thick string for an equally tight thin one.",
+      "g": "p"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "explain-the-sound",
+   "can": "explain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "sound-why",
+    "items": [
+     {
+      "id": "mouse",
+      "show": "A mouse squeaks. A truck rumbles.",
+      "a": "What makes the squeak",
+      "no": {
+       "What makes the rumble": "loud-means-high",
+       "Both shake equally fast": "other-guess"
+      }
+     },
+     {
+      "id": "numbers",
+      "show": "String A shakes 100 times a second, with big shakes. String B is the same kind and shakes 300 times a second, with tiny shakes.",
+      "a": "A is louder, and B is higher.",
+      "no": {
+       "A is higher, and B is louder.": "big-shake-means-fast",
+       "A is both louder and higher.": "loud-means-high"
+      }
+     },
+     {
+      "id": "tap",
+      "show": "You tap two equal glasses gently. One is nearly full of water, one is nearly empty.",
+      "a": "The nearly full one",
+      "no": {
+       "The nearly empty one": "forgets-what-shakes",
+       "Neither one": "other-guess"
+      }
+     },
+     {
+      "id": "blow",
+      "show": "You blow across two equal bottles. One is nearly full of water, one is nearly empty.",
+      "a": "The nearly empty one",
+      "no": {
+       "The nearly full one": "forgets-what-shakes",
+       "Neither, they sound alike": "other-guess"
+      }
+     },
+     {
+      "id": "mosquito",
+      "show": "You can hardly hear a mosquito, and its hum is high.",
+      "a": "A sound can be high and soft.",
+      "no": {
+       "Small things sound low.": "small-means-low",
+       "High sounds are always the loud ones.": "loud-means-high"
+      }
+     },
+     {
+      "id": "knob",
+      "show": "You turn a radio up.",
+      "a": "It moves farther in and out.",
+      "no": {
+       "It shakes faster.": "loud-means-high",
+       "Nothing new, it only gets warm.": "other-guess"
+      }
+     },
+     {
+      "id": "far",
+      "show": "A bell rings close to you. A friend far off hears the same bell.",
+      "a": "It sounds softer, on the same note.",
+      "no": {
+       "It is lower.": "far-changes-pitch",
+       "It is softer and higher.": "far-changes-pitch"
+      }
+     },
+     {
+      "id": "ruler",
+      "show": "A ruler sticks out over the edge of a table and hums when you flick it. You push it back, so that less sticks out.",
+      "a": "Higher",
+      "no": {
+       "Lower": "small-means-low",
+       "Only louder": "loud-means-high"
+      }
+     },
+     {
+      "id": "bass",
+      "show": "A double bass has longer and thicker strings than a violin.",
+      "a": "Its strings shake more slowly.",
+      "no": {
+       "Its strings shake with more force.": "big-shake-means-fast",
+       "It is always played much more softly.": "loud-means-high"
+      }
+     },
+     {
+      "id": "tune",
+      "show": "A guitar string sounds a bit too low.",
+      "a": "Make it a bit tighter.",
+      "no": {
+       "Loosen it a bit.": "small-means-low",
+       "Pluck it harder from now on.": "loud-means-high"
+      }
+     },
+     {
+      "id": "phones",
+      "show": "With headphones on, you cannot hear a person beside you who talks to you.",
+      "a": "Turn it down now, before anything hurts.",
+      "no": {
+       "Wait until your ears hurt.": "other-guess",
+       "Keep it: music cannot harm ears.": "other-guess"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "two-knobs",
+   "can": "control",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a voice, singing la",
+      "how": "loud or soft comes from more or less breath; high or low from the throat"
+     },
+     {
+      "thing": "a flat ruler that sticks out over the edge of a table, held down firmly with one hand",
+      "how": "less sticking out is higher; a bigger flick is louder"
+     },
+     {
+      "thing": "a rubber band stretched round an open box",
+      "how": "pull it tighter, or hold it down in the middle, for a higher note; a bigger pluck is louder"
+     }
+    ]
+   },
+   "materials": "{thing}",
+   "setup": "say: a sound has two knobs: high and low, loud and soft",
+   "ask": "you call, child does it with {thing}: louder, same note | higher, just as loud | lower and softer | then child calls and you do it; make one mistake on purpose: does your child catch it? | ask: what did you change to make it higher? and louder? | answer: {how}",
+   "watch": [
+    {
+     "see": "changes one and keeps the other",
+     "means": "controls the two apart",
+     "next": "call: high and soft, then low and loud"
+    },
+    {
+     "see": "gets louder when going higher",
+     "means": "very common in singing, also for grown-ups",
+     "next": "ask for the high note as if someone were asleep"
+    },
+    {
+     "see": "gets no clear note from the ruler or the band",
+     "means": "held too loosely, or too much sticks out",
+     "next": "press firmly right at the edge, and shorten it"
+    },
+    {
+     "see": "says higher means more",
+     "means": "takes both for one scale",
+     "next": "sing one note softly, then loudly: did it climb?"
+    }
+   ],
+   "safety": "faces and eyes away from ruler and rubber band; the band goes on the box by your hand, and an old cracked one goes in the trash | no loud sound close to an ear"
+  },
+  {
+   "id": "water-notes",
+   "can": "water",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "three equal drinking glasses",
+      "act": "you hold the foot of each glass on the table; child taps the rim side gently with a pencil",
+      "r": "more water, lower note",
+      "ans": "the glass shakes, and it has to move the water along",
+      "glass": "only you carry and fill the glasses; a chipped or cracked one is not used; if one breaks, child stays away and you clear it up",
+      "fill": "one nearly empty, one two thirds full, one nearly full"
+     },
+     {
+      "things": "three equal small bottles with a narrow neck, plastic or glass",
+      "act": "blow gently across the top, not into it",
+      "r": "more water, higher note",
+      "ans": "the air above the water shakes; less air shakes faster",
+      "glass": "you handle glass bottles; a chipped or cracked one is not used; stop blowing when dizzy; everyone has their own bottle, clean, never one that held a cleaning product",
+      "fill": "one a quarter, one half and one three quarters full"
+     }
+    ]
+   },
+   "materials": "{things} | water | paper and pencil",
+   "setup": "you fill them: {fill}",
+   "ask": "ask before: which one will be highest? write the bet | {act} | usual result: {r} | ask: what is shaking? how do you know? | answer: {ans} | child puts them in order from low to high, then plays three notes for you to sing",
+   "watch": [
+    {
+     "see": "says what shakes, glass or air",
+     "means": "goes past the rule to the reason",
+     "next": "ask: what would happen if you did it the other way, tapping or blowing?"
+    },
+    {
+     "see": "says the full one is louder",
+     "means": "may mean higher or louder",
+     "next": "ask: is it higher, or only louder? sing both"
+    },
+    {
+     "see": "hears the notes and cannot say which is higher",
+     "means": "naming high and low is harder than hearing it",
+     "next": "show it with a hand: up or down?"
+    },
+    {
+     "see": "no clear note",
+     "means": "tapped too low, or blown into the bottle",
+     "next": "tap near the rim; blow flat across the edge"
+    }
+   ],
+   "safety": "{glass} | wipe spills: wet floors are slippery | pour everything out at once after"
+  },
+  {
+   "id": "draw-the-sound",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "high and soft",
+      "b": "low and loud",
+      "da": "small waves, close together",
+      "db": "tall waves, far apart"
+     },
+     {
+      "a": "high and loud",
+      "b": "low and soft",
+      "da": "tall waves, close together",
+      "db": "small waves, far apart"
+     },
+     {
+      "a": "high and loud",
+      "b": "high and soft",
+      "da": "tall waves, close together",
+      "db": "small waves, just as close together"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "agree on a code: tall waves are loud, small ones soft; close together is high, far apart is low",
+   "ask": "say: draw a sound that is {a}, and one that is {b} | answer: {da}; {db} | then you draw a third, and child sings or hums it | ask: could a sound go from low to high while it gets softer? draw it | ask: does sound in the air look like that? | answer: no, the air is squeezed and stretched; the drawing is a code, like a graph",
+   "watch": [
+    {
+     "see": "changes the height and keeps the closeness, or the other way round",
+     "means": "keeps the two apart on paper as well",
+     "next": "ask for: getting louder, on one note"
+    },
+    {
+     "see": "draws loud as close together",
+     "means": "the two are swapped, or a code of its own",
+     "next": "ask: how would I see from your drawing that it is loud?"
+    },
+    {
+     "see": "draws tall and wide for everything big",
+     "means": "more is more, for both",
+     "next": "sing low and loud together, and draw it while singing"
+    },
+    {
+     "see": "invents another code and sticks to it",
+     "means": "a code only has to be clear",
+     "next": "ask: could a friend read it without you?"
+    }
+   ],
+   "safety": "sing, do not shout near an ear"
+  }
+ ],
+ "left_out": {
+  "numbers of shakes per second beyond comparing": "later",
+  "sirens that pass by": "later"
+ },
+ "sources": [
+  "https://www.nps.gov/subjects/sound/understandingsound.htm",
+  "https://www.nidcd.nih.gov/health/noise-induced-hearing-loss",
+  "https://www.sfu.ca/sonic-studio-webdav/cmns/Handbook%20Tutorial/Answers/answer7.html",
+  "https://www.sciencebuddies.org/stem-activities/musical-bottles (summary only)",
+  "https://arxiv.org/pdf/1801.07514 (opened, one wine glass: water 0, 2.5, 5, 7.5, 10 cm high gives 865, 855, 797, 610, 445 hertz, so the note falls little at first and much near the top)"
+ ]
+}

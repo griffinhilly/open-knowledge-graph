@@ -1,0 +1,345 @@
+{
+ "topic": "comparing-and-measuring-lengths",
+ "understand": {
+  "same": "about the same is an answer too, if you say how close is close enough",
+  "far": "numbers of the same unit compare things that are far apart",
+  "more": "the difference is the part that has no partner",
+  "unit": "with two different units, the numbers alone may not tell",
+  "range": "a length can be longer than one thing and shorter than another"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "sorts things as longer, shorter or about the same as a model"
+  },
+  "rooms": {
+   "claim": "transfer",
+   "does": "compares two things in different rooms by measuring both"
+  },
+  "more": {
+   "claim": "produce",
+   "does": "says how many units longer one is, from the two numbers"
+  },
+  "between": {
+   "claim": "produce",
+   "does": "finds a thing whose length lies between two measures"
+  },
+  "tell": {
+   "claim": "explain",
+   "does": "says when two numbers tell which is longer, and when they do not"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "close-enough",
+   "can": "sort",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "model": [
+      "a large spoon",
+      "one of your child's shoes",
+      "a strip of paper as long as your hand"
+     ]
+    }
+   },
+   "materials": "{model} | about eight things from the room, some close to that length",
+   "setup": "three places on the floor: longer, shorter, about the same | say: about the same means less than a finger width apart",
+   "ask": "child holds each thing against {model} and puts it in its place | then hold up one from about the same: is it exactly the same? how do you know? | right: one end of each level, then look at the other ends",
+   "watch": [
+    {
+     "see": "puts one end of each level, checks the gap with a finger",
+     "means": "may know how to compare fairly, and that close has a limit",
+     "next": "look for something that only just misses the finger width"
+    },
+    {
+     "see": "nothing lands in about the same",
+     "means": "may keep it for things that match exactly",
+     "next": "lay a finger over the gap: is the gap smaller than your finger? then it is close enough"
+    },
+    {
+     "see": "a lot lands in about the same",
+     "means": "may be going by eye",
+     "next": "check one of them with both ends"
+    },
+    {
+     "see": "sorts by how big or heavy it is",
+     "means": "longer may mean bigger here",
+     "next": "run a finger from end to end: this is what we compare"
+    }
+   ],
+   "safety": "no glass, nothing sharp | small objects | choking risk under 3 or if child mouths things | adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "one-here-one-there",
+   "can": "rooms",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "the longest side of a table",
+      "b": "the floor along a bed"
+     },
+     {
+      "a": "the floor along a sofa, or along a bench",
+      "b": "the floor along a bed"
+     },
+     {
+      "a": "a towel spread out on the floor",
+      "b": "a blanket spread out in another room"
+     }
+    ]
+   },
+   "materials": "12 sheets of paper, all the same size | paper | crayon",
+   "setup": "the two to compare: {a} and {b} | they stay where they are",
+   "ask": "ask: which is longer, or are they about the same? guess first | child lays sheets along {a}, the long side of each sheet along the edge, counts, writes or draws the number | then the same along {b} | ask: is one longer, or are they about the same? by how many sheets? | adult measures too: it depends on your things",
+   "watch": [
+    {
+     "see": "measures both the same way, compares the numbers",
+     "means": "may see that numbers can bring two far things together",
+     "next": "ask: could we do it with only one sheet?"
+    },
+    {
+     "see": "turns the sheets the other way for the second one",
+     "means": "that makes another unit",
+     "next": "lay two sheets side by side, one turned: do they cover the same?"
+    },
+    {
+     "see": "gets the same number for both",
+     "means": "it can be so | about the same",
+     "next": "ask: which one had more left over at the end?"
+    },
+    {
+     "see": "decides by looking, does not need the numbers",
+     "means": "a big difference can be seen",
+     "next": "ask: how many sheets longer? can you see that?"
+    },
+    {
+     "see": "leaves gaps, or lets sheets overlap",
+     "means": "may be counting sheets, not covering the edge",
+     "next": "run a finger along: is every bit covered, only once?"
+    }
+   ],
+   "safety": "paper on the floor slips: no running over it | nothing breakable on the table edge"
+  },
+  {
+   "id": "how-many-must-i-bring",
+   "can": "more",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 7,
+      "b": 4,
+      "d": 3,
+      "s": 11,
+      "all": 14
+     },
+     {
+      "a": 8,
+      "b": 5,
+      "d": 3,
+      "s": 13,
+      "all": 16
+     },
+     {
+      "a": 6,
+      "b": 2,
+      "d": 4,
+      "s": 8,
+      "all": 12
+     },
+     {
+      "a": 9,
+      "b": 5,
+      "d": 4,
+      "s": 14,
+      "all": 18
+     }
+    ]
+   },
+   "materials": "{all} paper strips, all the same length | paper tape",
+   "setup": "nothing laid out yet, only the numbers | say: road one is {a} strips long, road two is {b} strips long, and I want both to be the same length",
+   "ask": "ask: which road is shorter? how many strips must I bring to make it as long as the other? | child says first | then lay both roads side by side, both starting at a tape mark, and add the strips | answer: road two; {d}",
+   "watch": [
+    {
+     "see": "says {d} before anything is laid",
+     "means": "may see the difference in the numbers",
+     "next": "ask: what if I may only take strips away?"
+    },
+    {
+     "see": "lays both roads, counts the part that has no partner",
+     "means": "a sure way",
+     "next": "cover the part they share: this much is the same in both"
+    },
+    {
+     "see": "says {a}",
+     "means": "may hear: how long is the longer one",
+     "next": "ask: how many are there already in road two?"
+    },
+    {
+     "see": "says {s}",
+     "means": "may put both numbers together",
+     "next": "lay the roads: do we need a new road, or only a piece?"
+    },
+    {
+     "see": "roads do not start at the same mark",
+     "means": "then the ends cannot show it",
+     "next": "push both to the tape mark, look again"
+    }
+   ],
+   "safety": "paper pieces: not for a child who mouths things | adult does the cutting | keep scissors out of reach | paper tape: not for a child who mouths things, lift it after"
+  },
+  {
+   "id": "longer-than-this-shorter-than-that",
+   "can": "between",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "lo": 1,
+      "hi": 2,
+      "ex": "a big picture book, a shoebox or a bag"
+     },
+     {
+      "lo": 2,
+      "hi": 4,
+      "ex": "the height of a chair seat, a small table or a bath mat"
+     },
+     {
+      "lo": 3,
+      "hi": 5,
+      "ex": "a small table, a towel or the width of a door"
+     }
+    ]
+   },
+   "materials": "{hi} large spoons, all the same length",
+   "setup": "spoons on the floor as a start | say: it has to be longer than {lo} and shorter than {hi} of these spoons",
+   "ask": "ask: what in this room could it be? guess first | child finds something, then measures it with the spoons | then: find one that is too long, and one that is too short | for the adult: possible places to look: {ex}; the spoons decide",
+   "watch": [
+    {
+     "see": "guesses, measures, changes the guess",
+     "means": "may use the measure to think ahead",
+     "next": "ask for something that is just under {hi}"
+    },
+    {
+     "see": "shows with the hands how long {lo} and {hi} are, then looks around",
+     "means": "a good way to carry a length in mind",
+     "next": "ask: which of the two is it nearer to?"
+    },
+    {
+     "see": "finds something longer than {hi}",
+     "means": "may keep only the first half of the rule in mind",
+     "next": "say the rule in two parts: make the short row: longer than this; then make the long row: shorter than this"
+    },
+    {
+     "see": "it is exactly {lo} or exactly {hi} long",
+     "means": "just on the edge | between leaves these out",
+     "next": "ask: what could be a little longer, or a little shorter?"
+    },
+    {
+     "see": "brings something and does not measure",
+     "means": "the hunt may be the fun part",
+     "next": "lay the spoons along it together"
+    }
+   ],
+   "safety": "spoons: not in the mouth while walking | nothing heavy, sharp or breakable is carried | no climbing"
+  },
+  {
+   "id": "do-the-numbers-tell",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "line one is 5 spoons long, line two is 8 spoons long",
+      "ans": "line two: the same unit, and more of them",
+      "odd": "says line one, or that nobody can tell",
+      "oddm": "may not see that both are spoons",
+      "oddn": "ask: 5 what? 8 what?"
+     },
+     {
+      "m": "line one is 4 spoons long, line two is 9 crayons long",
+      "ans": "the numbers alone do not tell: we need to know how many crayons are as long as a spoon; if child lays the crayon along the spoon and works it out from there, that is right too",
+      "odd": "says line two, because 9 is more",
+      "oddm": "may go by the bigger number",
+      "oddn": "put a spoon and a crayon side by side; what would you need to find out?"
+     },
+     {
+      "m": "line one is 5 spoons long, line two is 5 crayons long",
+      "ans": "line one: just as many, and a spoon is longer than a crayon",
+      "odd": "says they are the same",
+      "oddm": "may go by the number only",
+      "oddn": "lay one spoon and one crayon side by side: which row of five gets longer?"
+     },
+     {
+      "m": "line one is 7 spoons long, line two is 4 crayons long",
+      "ans": "line one: more of them, and each one is longer",
+      "odd": "says that nobody can tell",
+      "oddm": "sensible, two different units | here both facts point the same way",
+      "oddn": "ask: which one is longer, a spoon or a crayon? which line has more of them?"
+     }
+    ]
+   },
+   "materials": "one large spoon | one crayon, clearly shorter than the spoon",
+   "setup": "no lines to look at | say: somebody phoned and told me about two lines in another house | spoon and crayon in front of child",
+   "ask": "say: {m} | ask: which line is longer, or can we not tell? how do you know? | answer: {ans}",
+   "watch": [
+    {
+     "see": "answer fits, reason names the number and the unit",
+     "means": "may weigh both together",
+     "next": "child makes up a message for adult"
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "{oddn}"
+    },
+    {
+     "see": "right answer, no reason",
+     "means": "may be a guess",
+     "next": "ask: show me with the spoon and the crayon"
+    },
+    {
+     "see": "wants to see the lines",
+     "means": "that would settle it",
+     "next": "say: they are far away; what could we ask on the phone?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  }
+ ],
+ "left_out": {
+  "the words longer and shorter": "comparing-lengths-longer-shorter",
+  "a string that carries a length, three in order": "measurement-comparison-length",
+  "big and small units along one thing, two rows of different strips on the floor": "measuring-length-nonstandard",
+  "a line that does not come out even": "measurement-with-non-standard-units",
+  "comparing bars on the screen": "three other topics have it: comparing-lengths-longer-shorter, length-comparison-kindergarten, measurement-comparison-length",
+  "children compared by height": "a tender subject for some"
+ }
+}

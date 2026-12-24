@@ -1,0 +1,373 @@
+{
+ "topic": "shape-geometric-versus-organic",
+ "understand": {
+  "geo": "geometric: even and regular, you could give a rule for it: circle, square, triangle, hexagon",
+  "org": "organic: irregular, often curved, with no simple rule: a puddle, a cloud",
+  "origin": "it is about the outline, not about who made it: a honeycomb cell is geometric, a swimming pool can be organic",
+  "between": "many shapes lie in between; a wobbly hand-drawn square still counts as geometric in art"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "goes by the outline, not by who made the thing"
+  },
+  "tell": {
+   "claim": "explain",
+   "does": "finds out why one kind is easy to describe and the other is not"
+  },
+  "row": {
+   "claim": "transfer",
+   "does": "puts outlines in a row between the two kinds and gives reasons"
+  },
+  "both": {
+   "claim": "produce",
+   "does": "makes one picture in two kinds of shapes"
+  }
+ },
+ "errors": {
+  "goes-by-who-made-it": {
+   "looks": "calls everything from nature organic, or everything people made geometric",
+   "suggests": "that is often so, and it is how many books begin",
+   "next": "cover the name of the thing: what does the outline alone look like?"
+  },
+  "mixes-up-the-two-words": {
+   "looks": "puts a plain case in the other group",
+   "suggests": "may not know the two words well yet, or may have tapped too fast",
+   "next": "say: geometric follows a rule, like a circle; organic does not, like a puddle | find one of each in the room"
+  }
+ },
+ "lines": {
+  "outline-kind": "think of the outline only: geometric or organic?",
+  "outline-kind.geo": "the outline is regular; you could say it in a few words or draw it by a rule",
+  "outline-kind.org": "the outline is irregular; no simple rule gives it"
+ },
+ "tasks": [
+  {
+   "id": "look-at-the-outline",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "outline-kind",
+    "groups": {
+     "geo": "Geometric",
+     "org": "Organic"
+    },
+    "items": [
+     {
+      "t": "One cell of a honeycomb",
+      "g": "geo",
+      "e": {
+       "org": "goes-by-who-made-it"
+      }
+     },
+     {
+      "t": "The full moon",
+      "g": "geo",
+      "e": {
+       "org": "goes-by-who-made-it"
+      }
+     },
+     {
+      "t": "The ring a drop makes in still water",
+      "g": "geo",
+      "e": {
+       "org": "goes-by-who-made-it"
+      }
+     },
+     {
+      "t": "The black pupil of your eye",
+      "g": "geo",
+      "e": {
+       "org": "goes-by-who-made-it"
+      }
+     },
+     {
+      "t": "One side of a salt crystal",
+      "g": "geo",
+      "e": {
+       "org": "goes-by-who-made-it"
+      }
+     },
+     {
+      "t": "A stop sign",
+      "g": "geo",
+      "e": {
+       "org": "mixes-up-the-two-words"
+      }
+     },
+     {
+      "t": "A floor tile",
+      "g": "geo",
+      "e": {
+       "org": "mixes-up-the-two-words"
+      }
+     },
+     {
+      "t": "The rim of a glass",
+      "g": "geo",
+      "e": {
+       "org": "mixes-up-the-two-words"
+      }
+     },
+     {
+      "t": "A sail with three straight sides",
+      "g": "geo",
+      "e": {
+       "org": "mixes-up-the-two-words"
+      }
+     },
+     {
+      "t": "A sheet of printer paper",
+      "g": "geo",
+      "e": {
+       "org": "mixes-up-the-two-words"
+      }
+     },
+     {
+      "t": "A swimming pool that bends like a bean",
+      "g": "org",
+      "e": {
+       "geo": "goes-by-who-made-it"
+      }
+     },
+     {
+      "t": "A splash of spilled paint",
+      "g": "org",
+      "e": {
+       "geo": "goes-by-who-made-it"
+      }
+     },
+     {
+      "t": "A torn scrap of newspaper",
+      "g": "org",
+      "e": {
+       "geo": "goes-by-who-made-it"
+      }
+     },
+     {
+      "t": "A melted candle",
+      "g": "org",
+      "e": {
+       "geo": "goes-by-who-made-it"
+      }
+     },
+     {
+      "t": "A knitted sock thrown on the floor",
+      "g": "org",
+      "e": {
+       "geo": "goes-by-who-made-it"
+      }
+     },
+     {
+      "t": "A puddle after rain",
+      "g": "org",
+      "e": {
+       "geo": "mixes-up-the-two-words"
+      }
+     },
+     {
+      "t": "A cloud that changes in the wind",
+      "g": "org",
+      "e": {
+       "geo": "mixes-up-the-two-words"
+      }
+     },
+     {
+      "t": "The outline of a cow",
+      "g": "org",
+      "e": {
+       "geo": "mixes-up-the-two-words"
+      }
+     },
+     {
+      "t": "An oak leaf",
+      "g": "org",
+      "e": {
+       "geo": "mixes-up-the-two-words"
+      }
+     },
+     {
+      "t": "A lake on a map",
+      "g": "org",
+      "e": {
+       "geo": "mixes-up-the-two-words"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "draw-what-i-say",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "a triangle standing on a square",
+      "two": "a puddle with three bumps, all different"
+     },
+     {
+      "one": "a circle inside a square, touching all four sides",
+      "two": "a cloud with one long tail"
+     },
+     {
+      "one": "a rectangle cut in two from corner to corner",
+      "two": "a stone with one dent and one bulge"
+     }
+    ]
+   },
+   "materials": "paper and two pencils | something to sit back to back",
+   "setup": "you secretly draw both on a sheet: {one}; and {two} | show them only to your child",
+   "ask": "sit back to back | your child describes the first so that you can draw it, using no pointing and no names of things, only shape words, size and place | then the second one | compare with the secret sheet | ask: which one was easier to tell? why? | usual result: the first; a few words such as square say it all, while the other needs a word for every bump | then swap: your child draws a secret pair",
+   "watch": [
+    {
+     "see": "says that the first has a rule and the second has not",
+     "means": "has found the difference",
+     "next": "ask: what would be the hardest shape of all to tell?"
+    },
+    {
+     "see": "uses a comparison, such as like a potato",
+     "means": "a clever way to tell an organic shape",
+     "next": "ask: and where is your potato different?"
+    },
+    {
+     "see": "both come out wrong",
+     "means": "words left open: how big, where, which way",
+     "next": "ask: which one word would have helped me?"
+    },
+    {
+     "see": "the second one comes out well",
+     "means": "told step by step along the edge",
+     "next": "ask: how many words did each one take?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-row-between-two-ends",
+   "can": "row",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "set": "outlines traced from things: a plate, a book, a leaf you know is safe, a glove, a spoon, a stone"
+     },
+     {
+      "set": "seven capital and small letters, cut big from a newspaper headline"
+     },
+     {
+      "set": "outlines of seven things, copied from a picture book or a catalog"
+     },
+     {
+      "set": "seven signs and logos cut from packages"
+     }
+    ]
+   },
+   "materials": "{set} | a long strip of paper: geometric at one end, organic at the other",
+   "setup": "each one on its own piece of paper",
+   "ask": "say: lay them in a row between the two ends | your child does it first, without you | then you move only one, and say why | ask: which two were hardest? what would you change on this one to push it toward the other end? draw that | the ends are clear, the middle is open: more than one row is right",
+   "watch": [
+    {
+     "see": "gives reasons from the outline, such as straight here, irregular there",
+     "means": "goes by what can be seen",
+     "next": "ask: which one is regular in one part only?"
+    },
+    {
+     "see": "puts the leaf at one end because it grew",
+     "means": "goes by where it comes from",
+     "next": "cover it but for the outline: is it even on both sides?"
+    },
+    {
+     "see": "puts curved ones at the organic end, circles too",
+     "means": "curves and organic often go together",
+     "next": "ask: could you draw this one with a compass?"
+    },
+    {
+     "see": "makes only two heaps",
+     "means": "that is a start",
+     "next": "ask: which one in this heap is closest to the other heap?"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | small pieces: choking risk for a child under 3 or one who mouths things | leaf and stone: wash hands after"
+  },
+  {
+   "id": "cut-it-then-tear-it",
+   "can": "both",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "pic": [
+      "an animal",
+      "a city",
+      "a garden",
+      "a face"
+     ]
+    },
+    "rows": [
+     {
+      "first": "cut with scissors, straight cuts and circles only",
+      "second": "torn by hand, no scissors"
+     },
+     {
+      "first": "torn by hand, no scissors",
+      "second": "cut with scissors, straight cuts and circles only"
+     }
+    ]
+   },
+   "materials": "old magazines or colored paper | scissors | a glue stick | two sheets",
+   "setup": "the same picture twice: {pic}",
+   "ask": "first sheet: {first} | second sheet: {second} | lay them side by side | ask: what did each way make easy? what did it make hard? | then: which one would you put on a machine shop, which on a flower stand? or the other way round? | no answer is wrong | then try one piece of the other kind in each",
+   "watch": [
+    {
+     "see": "finds a trick, such as many small straight cuts for a curve",
+     "means": "works with the limit",
+     "next": "ask: is that still geometric? what do you say?"
+    },
+    {
+     "see": "says one looks calmer or livelier",
+     "means": "shapes can seem that way; people differ",
+     "next": "ask somebody else before you tell them"
+    },
+    {
+     "see": "is cross that tearing does not obey",
+     "means": "it does not, and that is what makes it organic",
+     "next": "tear slowly, with fingertips close together"
+    },
+    {
+     "see": "wants to use both",
+     "means": "most pictures do",
+     "next": "go ahead: which kind leads?"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | small pieces: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "geometric means trust, organic means warmth, as a quiz": "people on average like curved shapes a little better, but the meaning depends on the place and the person",
+  "symmetry": "the symmetry topics",
+  "which kind is harder to draw": "neither is better"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/formal_analysis.html",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10091794 (summary only)"
+ ]
+}

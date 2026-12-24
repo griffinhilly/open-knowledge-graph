@@ -1,0 +1,192 @@
+{
+ "title": "Warm and cool colors",
+ "intro": "Your child is learning that warm and cool are painters' words for a look, not for heat: red, orange and yellow are called warm, and blue and many greens and violets cool. It is a comparison, so one green is warmer than another and the neighbor counts too. Painters do not agree which blues are warm. Warm colors often seem a little nearer, but not for everybody and not always.",
+ "errors": {
+  "takes-the-word-for-heat": {
+   "means": "The words come from fire and water, and your child may be taking them for real heat.",
+   "next": "Feel a red cup and a blue cup from the same shelf."
+  },
+  "thinks-it-is-fixed": {
+   "means": "Your child may have learned the wheel in two halves.",
+   "next": "Lay a yellow-green beside a yellow, then beside a blue. Ask, \"What is it now?\""
+  },
+  "paint-changes": {
+   "means": "Your child may not be thinking of the light or the air in between.",
+   "next": "Look at a white sheet by day and by a lamp at night."
+  },
+  "light-goes-the-other-way": {
+   "means": "With stars and light bulbs it is the other way round from the painters' words. Your child may not know this yet.",
+   "next": "Compare the numbers on two bulb boxes and ask, \"Which number is higher? Which light is bluer?\""
+  }
+ },
+ "tasks": {
+  "warm-word-or-real-heat": {
+   "title": "Warm look or real heat?",
+   "about": "This checks whether your child can keep the color words warm and cool apart from real heat."
+  },
+  "warmest-to-coolest": {
+   "title": "Warmest to coolest",
+   "materials": "Five or six different kinds of {fam}: scraps from magazines, crayon patches, socks or book covers.",
+   "setup": "Heap them in daylight.",
+   "say": "\"Lay them in a row, from the warmest to the coolest.\" Ask of two neighbors, \"Why is this one warmer?\" A guide for you: {lean}. Then hold the middle one beside the warmest, then beside the coolest. Ask, \"Does it change its look? Could somebody else lay the row another way?\"",
+   "watch": [
+    {
+     "see": "Gives a reason, such as \"it has more yellow in it.\"",
+     "means": "Your child is looking at which way a color leans.",
+     "next": "Try blues, where painters themselves do not agree. Ask, \"What would you go by?\""
+    },
+    {
+     "see": "Sorts from light to dark.",
+     "means": "That is value, another way to sort.",
+     "next": "Ask, \"Which two are equally dark? Which of them leans to the warmer side?\""
+    },
+    {
+     "see": "Says they are all warm, or all cool.",
+     "means": "Your child may know the wheel in two halves.",
+     "next": "Put two side by side and ask, \"Which is a bit nearer to orange?\""
+    },
+    {
+     "see": "Lays it differently from another person.",
+     "means": "Some neighbors are too close to call.",
+     "next": "Agree on the two ends and leave the middle open."
+    },
+    {
+     "see": "Mixes up the same colors again and again, such as red and green.",
+     "means": "Some people see these colors differently. That is not a mistake.",
+     "next": "Name the colors aloud and go by lighter and darker. Ask about an eye check at the next visit."
+    }
+   ],
+   "safety": "Small pieces and crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "toward yellow: warmer; toward blue: cooler": "toward yellow is warmer, toward blue is cooler",
+    "toward orange: warmer; toward violet: cooler": "toward orange is warmer, toward violet is cooler",
+    "toward orange: warmer; toward green: cooler": "toward orange is warmer, toward green is cooler",
+    "toward red: warmer; toward blue: cooler": "toward red is warmer, toward blue is cooler"
+   }
+  },
+  "who-comes-forward": {
+   "title": "Which one seems nearer?",
+   "materials": "Two paper squares of the same size ({pair}), a sheet of {bg} paper or paper colored in, and tape.",
+   "setup": "Tape the squares side by side on the {bg} sheet, on a wall, as high as eyes. Stand far back.",
+   "say": "Your child bets first which one will seem nearer to people. Ask three people, one at a time, \"Which square seems nearer to you, or are they the same?\" Write it down. Then change one thing (other background paper, or swap the sides) and ask again. Ask your child, \"What did you find?\" For you: many books say warm colors come forward. In one study plain red patches did seem nearer than cool ones, but with drawn teapots color no longer decided. So no answer here is wrong.",
+   "watch": [
+    {
+     "see": "Writes down answers that go against the bet.",
+     "means": "Your child is letting the test decide.",
+     "next": "Ask, \"What else is different between the squares, apart from warm and cool?\" One may also be lighter."
+    },
+    {
+     "see": "Says the test is broken when people disagree.",
+     "means": "Your child may expect a rule without exceptions.",
+     "next": "Ask, \"How many of how many said so?\""
+    },
+    {
+     "see": "Tells people what they should see.",
+     "means": "Your child wants the bet to win.",
+     "next": "Ask, \"How could you ask so that they cannot guess your bet?\""
+    },
+    {
+     "see": "Finds that nobody sees a difference.",
+     "means": "That is a finding too.",
+     "next": "Stand farther away, or close one eye."
+    },
+    {
+     "see": "Mixes up the same colors again and again, such as red and green.",
+     "means": "Some people see these colors differently. That is not a mistake.",
+     "next": "Name the colors aloud and go by lighter and darker. Ask about an eye check at the next visit."
+    }
+   ],
+   "safety": "Clear the floor before stepping back. A grown-up tapes things up high, and there is no climbing."
+  },
+  "the-same-gray-twice": {
+   "title": "The same gray twice",
+   "materials": "One big sheet of strong {a} and one of {b}, and two small squares cut from the same sheet of plain gray paper.",
+   "setup": "Let your child cut the gray squares, so that you both know they are the same. Lay the big sheets side by side with one square on each.",
+   "say": "Look at both for a while without talking. Ask, \"Is the gray the same on both? Describe each one.\" The usual result, often faint: {see}. Then slide the two grays together until they touch and ask, \"What now?\" Ask, \"What does this mean for a painter who picks a color on a white plate?\"",
+   "watch": [
+    {
+     "see": "Sees a change and knows that the paper has not changed.",
+     "means": "Your child is keeping what it is and how it looks apart.",
+     "next": "Ask, \"Where could you use this trick in a picture?\""
+    },
+    {
+     "see": "Says they are two different grays.",
+     "means": "The eye is fooled, as it should be.",
+     "next": "Slide them together again."
+    },
+    {
+     "see": "Sees no difference.",
+     "means": "It can be faint, and light and paper matter.",
+     "next": "Use stronger colors and smaller squares, and look a little longer."
+    },
+    {
+     "see": "Wants to know why.",
+     "means": "The eye always compares a patch with what is around it.",
+     "next": "Try it with a white and a black sheet and ask, \"Which gray looks lighter?\""
+    },
+    {
+     "see": "Mixes up the same colors again and again, such as red and green.",
+     "means": "Some people see these colors differently. That is not a mistake.",
+     "next": "Name the colors aloud and go by lighter and darker. Ask about an eye check at the next visit."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Small pieces are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "on orange it tends to look a little bluish, on blue a little yellowish": "on orange it tends to look a little bluish, and on blue a little yellowish",
+    "on red it tends to look a little greenish, on green a little pinkish": "on red it tends to look a little greenish, and on green a little pinkish",
+    "on yellow it tends to look a little violet and darker, on violet a little yellowish and lighter": "on yellow it tends to look a little violet and darker, and on violet a little yellowish and lighter"
+   }
+  },
+  "same-place-warm-and-cool": {
+   "title": "Warm place, cool place",
+   "materials": "Two sheets, and washable paint, crayons or colored pencils.",
+   "setup": "Draw the same few lines on both sheets: {place}.",
+   "say": "\"Color the first with {first}. Color the second with {second}.\" Hang them side by side. Ask, \"What could be going on in each picture? What time is it? What is the weather?\" Ask someone else too, and see whether they say the same. No answer is wrong, since people do not all feel the same with a color.",
+   "watch": [
+    {
+     "see": "Tells two different stories.",
+     "means": "The colors have given your child an idea.",
+     "next": "Put in one small spot of the other kind and ask, \"What does it do?\""
+    },
+    {
+     "see": "Says both feel the same.",
+     "means": "That can be so. How pale or strong a color is can matter more than warm and cool.",
+     "next": "Make one of them much paler or much stronger."
+    },
+    {
+     "see": "Mixes in other colors.",
+     "means": "The picture asked for it.",
+     "next": "Ask, \"Is it still mostly warm, or mostly cool?\""
+    },
+    {
+     "see": "Does only one.",
+     "means": "One is a picture too.",
+     "next": "Keep it and do the other another day."
+    }
+   ],
+   "safety": "Use washable, child-safe paint, not for eating. Wash hands after and wipe up spills. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "warm-cool.cups": "Which one is warmer to touch? Tap one. Then tap the check mark.",
+  "warm-cool.cups.why": "Both have the warmth of the room. The color name says nothing about it.",
+  "warm-cool.stars": "Which star is hotter? Tap one. Then tap the check mark.",
+  "warm-cool.stars.why": "With stars it is the other way round from the painter's words: blue ones are the hottest.",
+  "warm-cool.greens": "Which would painters call warmer? Tap one. Then tap the check mark.",
+  "warm-cool.greens.why": "More yellow makes a green warmer, and more blue makes it cooler.",
+  "warm-cool.reds": "Which would painters call cooler? Tap one. Then tap the check mark.",
+  "warm-cool.reds.why": "A red that leans to violet is nearer to blue on the wheel.",
+  "warm-cool.blues": "Who is right? Tap one. Then tap the check mark.",
+  "warm-cool.blues.why": "There is no fixed rule for blues. It depends on what you compare.",
+  "warm-cool.hills": "Why do they look bluish? Tap one. Then tap the check mark.",
+  "warm-cool.hills.why": "The air between you and the hills scatters blue light.",
+  "warm-cool.wall": "What has changed? Tap one. Then tap the check mark.",
+  "warm-cool.wall.why": "Low sunlight has more orange in it, and the wall sends back what it gets.",
+  "warm-cool.bulbs": "Which one looks bluer? Tap one. Then tap the check mark.",
+  "warm-cool.bulbs.why": "The higher the number, the bluer the light, though shops call it cool.",
+  "warm-cool.between": "What is it now? Tap one. Then tap the check mark.",
+  "warm-cool.between.why": "Warm and cool are comparisons.",
+  "warm-cool.tap": "What does the color tell you? Tap one. Then tap the check mark.",
+  "warm-cool.tap.why": "Red and blue on a tap are a code that people agreed on. The metal gets no heat of its own from the color."
+ }
+}

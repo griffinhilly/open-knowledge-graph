@@ -1,0 +1,469 @@
+{
+ "topic": "window-taskbar-and-window-switching",
+ "understand": {
+  "desk": "windows lie on each other like sheets; the front one takes what you type",
+  "three": "hide, fill the screen, close: three buttons, three different things",
+  "hide": "a hidden window goes on working; a closed one does not",
+  "row": "the taskbar, Dock or shelf shows programs that are open, and also some that are not",
+  "mac": "on a Mac, closing the window does not end the program; Quit does",
+  "lost": "a window that is gone from sight is mostly behind, hidden or on the row"
+ },
+ "can": {
+  "runs": {
+   "claim": "recognize",
+   "does": "tells hidden from ended"
+  },
+  "want": {
+   "claim": "recognize",
+   "does": "chooses the button, edge or keys for a job"
+  },
+  "desk": {
+   "claim": "explain",
+   "does": "plays windows with sheets and says what is where"
+  },
+  "lost": {
+   "claim": "transfer",
+   "does": "finds a window that has gone from sight"
+  },
+  "two": {
+   "claim": "produce",
+   "does": "sets two windows side by side and goes between them"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "hidden-taken-for-ended": {
+   "looks": "thinks a hidden program has stopped",
+   "suggests": "out of sight, out of work",
+   "next": "play music, hide the window and listen"
+  },
+  "ended-taken-for-hidden": {
+   "looks": "thinks a closed program still runs",
+   "suggests": "may expect it to wait",
+   "next": "look at the row: is there still a mark at the icon?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close in place or job",
+   "suggests": "may mix up two neighbors",
+   "next": "ask: hide, change the size, move or end?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this one yet",
+   "next": "try it on an empty window"
+  }
+ },
+ "lines": {
+  "runs": "is the program still running?",
+  "runs.yes": "you hid it, covered it or went to another one; it goes on working",
+  "runs.no": "it was ended, so it does nothing until you start it again",
+  "want": "on Windows, what do you use for this?",
+  "want.hide": "the minimize button, top right, hides the window; the program goes on",
+  "want.fill": "the maximize button, top right, fills the screen",
+  "want.close": "the close button, top right, closes the window",
+  "want.edge": "edges change the size",
+  "want.bar": "the top bar moves the window",
+  "want.switch": "Alt+Tab switches",
+  "want.half": "Windows key with an arrow puts a window on a half",
+  "want.desktop": "Windows key with D shows the desktop",
+  "want.taskbar": "the taskbar holds the icons",
+  "runs.mac": "the dot under the icon says it is running, also with no window open",
+  "runs.screen": "the monitor only shows the picture; the computer and its programs go on"
+ },
+ "tasks": [
+  {
+   "id": "still-running",
+   "can": "runs",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "runs",
+    "groups": {
+     "yes": "still running",
+     "no": "ended"
+    },
+    "items": [
+     {
+      "t": "You minimize its window",
+      "g": "yes",
+      "e": {
+       "no": "hidden-taken-for-ended"
+      }
+     },
+     {
+      "t": "Another window covers it",
+      "g": "yes",
+      "e": {
+       "no": "hidden-taken-for-ended"
+      }
+     },
+     {
+      "t": "You switch to another program",
+      "g": "yes",
+      "e": {
+       "no": "hidden-taken-for-ended"
+      }
+     },
+     {
+      "t": "You go to the desktop for a file",
+      "g": "yes",
+      "e": {
+       "no": "hidden-taken-for-ended"
+      }
+     },
+     {
+      "t": "You turn off only the monitor",
+      "g": "yes",
+      "e": {
+       "no": "hidden-taken-for-ended"
+      },
+      "w": "screen"
+     },
+     {
+      "t": "Mac: window closed, dot under its icon still there",
+      "g": "yes",
+      "e": {
+       "no": "hidden-taken-for-ended"
+      },
+      "w": "mac"
+     },
+     {
+      "t": "Mac: you choose Quit in its menu",
+      "g": "no",
+      "e": {
+       "yes": "ended-taken-for-hidden"
+      }
+     },
+     {
+      "t": "Mac: you press Command+Q and the dot goes",
+      "g": "no",
+      "e": {
+       "yes": "ended-taken-for-hidden"
+      }
+     },
+     {
+      "t": "Windows: you close the only window of the paint program",
+      "g": "no",
+      "e": {
+       "yes": "ended-taken-for-hidden"
+      }
+     },
+     {
+      "t": "It stops answering, and you force it to quit",
+      "g": "no",
+      "e": {
+       "yes": "ended-taken-for-hidden"
+      }
+     },
+     {
+      "t": "You restart the computer and do not open it",
+      "g": "no",
+      "e": {
+       "yes": "ended-taken-for-hidden"
+      }
+     },
+     {
+      "t": "You shut the computer down",
+      "g": "no",
+      "e": {
+       "yes": "ended-taken-for-hidden"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-do-you-use",
+   "can": "want",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "matchUp",
+   "params": {
+    "ask": "want",
+    "pairs": [
+     {
+      "q": "Hide the window and let the program go on",
+      "a": "the minimize button",
+      "near": [
+       "the close button",
+       "the maximize button"
+      ],
+      "w": "hide"
+     },
+     {
+      "q": "Let one window fill the screen",
+      "a": "the maximize button",
+      "near": [
+       "the minimize button",
+       "an edge of the window"
+      ],
+      "w": "fill"
+     },
+     {
+      "q": "Be done with this window",
+      "a": "the close button",
+      "near": [
+       "the minimize button",
+       "the bar at its top"
+      ],
+      "w": "close"
+     },
+     {
+      "q": "Make a window just a little wider",
+      "a": "an edge of the window",
+      "near": [
+       "the maximize button",
+       "the bar at its top"
+      ],
+      "w": "edge"
+     },
+     {
+      "q": "Pull a window to another place",
+      "a": "the bar at its top",
+      "near": [
+       "an edge of the window",
+       "the taskbar"
+      ],
+      "w": "bar"
+     },
+     {
+      "q": "Go to the last window without the mouse",
+      "a": "Alt+Tab",
+      "near": [
+       "Windows key+Left arrow",
+       "Windows key+D"
+      ],
+      "w": "switch"
+     },
+     {
+      "q": "Put a window on the left half with keys",
+      "a": "Windows key+Left arrow",
+      "near": [
+       "Alt+Tab",
+       "Windows key+D"
+      ],
+      "w": "half"
+     },
+     {
+      "q": "See the empty desktop at once, with keys",
+      "a": "Windows key+D",
+      "near": [
+       "Alt+Tab",
+       "Windows key+Left arrow"
+      ],
+      "w": "desktop"
+     },
+     {
+      "q": "See the icons of open programs at the edge of the screen",
+      "a": "the taskbar",
+      "near": [
+       "the bar at its top",
+       "an edge of the window"
+      ],
+      "w": "taskbar"
+     }
+    ]
+   }
+  },
+  {
+   "id": "windows-of-paper",
+   "can": "desk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "do": "put the letter in front of the music",
+      "ask1": "has the music stopped?",
+      "answer": "no; it is only covered"
+     },
+     {
+      "do": "hide the music: slide its sheet under the strip of icons",
+      "ask1": "can you still hear it?",
+      "answer": "yes; it is hidden, not ended"
+     },
+     {
+      "do": "close the letter: take its sheet away",
+      "ask1": "is the letter lost?",
+      "answer": "not what was saved; the program asks before it throws changes away"
+     },
+     {
+      "do": "type a word",
+      "ask1": "on which sheet does it appear?",
+      "answer": "on the one in front, the one you clicked last"
+     }
+    ]
+   },
+   "materials": "three sheets of paper of different size | a strip of paper as the row of icons | pencil",
+   "setup": "sheets: a letter, music, a map | draw an icon for each on the strip and put a dot at each: it is running | the table is the desktop",
+   "ask": "learner is the computer; you say: {do} | ask: {ask1} | answer: {answer} | after each step: which dots stay? | ask: how is a real screen different from this table?",
+   "watch": [
+    {
+     "see": "keeps the dot when a window is hidden, takes it off when it is ended",
+     "means": "may tell the two apart",
+     "next": "play a Mac: the window is closed and the dot stays"
+    },
+    {
+     "see": "takes the dot off for a hidden window",
+     "means": "out of sight feels like off",
+     "next": "ask: does the song play on?"
+    },
+    {
+     "see": "says: on my phone it is not like this",
+     "means": "right: a phone mostly shows one at a time, and may put the others to rest",
+     "next": "compare it with a pile of cards"
+    },
+    {
+     "see": "puts all sheets side by side",
+     "means": "a good way too, with a big table",
+     "next": "ask: and on a small screen?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "where-is-my-window",
+   "can": "lost",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dev": "a Windows computer",
+      "hide": "minimize the practice window",
+      "find": "click its icon on the taskbar, or hold Alt and tap Tab"
+     },
+     {
+      "dev": "a Mac",
+      "hide": "minimize the practice window with the yellow button",
+      "find": "click it at the right end of the Dock; Command and Tab alone may not bring it back"
+     },
+     {
+      "dev": "a Mac",
+      "hide": "open a large window in front of the practice window",
+      "find": "click its icon in the Dock, or hold Command and tap Tab"
+     },
+     {
+      "dev": "a Chromebook",
+      "hide": "open a large window in front of the practice window",
+      "find": "click its icon on the shelf, or hold Alt and tap Tab"
+     },
+     {
+      "dev": "a tablet or a phone",
+      "hide": "open another app",
+      "find": "swipe up from the bottom and stop half-way, or press the button for open apps, or press a round home button twice quickly; then tap the card"
+     }
+    ]
+   },
+   "materials": "{dev} | a page with practice text, saved",
+   "setup": "learner looks away | you do this: {hide} | then: \"Your letter is gone!\"",
+   "ask": "learner looks for it and says aloud where they look | do not help for one minute | ask: was it closed, hidden or covered? how did you know? | a way: {find} | then learner hides it for you, in another way",
+   "watch": [
+    {
+     "see": "looks at the row of icons first",
+     "means": "may know that open programs can be seen there",
+     "next": "ask: what if there are three windows of the same program?"
+    },
+    {
+     "see": "starts the program again",
+     "means": "then there may be two",
+     "next": "look at the icon: did it bring back the old one or a new one?"
+    },
+    {
+     "see": "thinks the text is lost",
+     "means": "it feels like that",
+     "next": "say: we saved it; first look, then worry"
+    },
+    {
+     "see": "closes windows until it appears",
+     "means": "works, and ends other things",
+     "next": "ask: could you move them aside?"
+    }
+   ],
+   "safety": "save everything first"
+  },
+  {
+   "id": "two-side-by-side",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "a picture on the left, and on the right a page where you write five things you see in it",
+      "way": "two halves are best, since you look at both all the time"
+     },
+     {
+      "job": "a web page about an animal in one window, and in another three facts in your own words",
+      "way": "two halves, or one large and switching with keys"
+     },
+     {
+      "job": "a long text to read, and now and then one word to note down",
+      "way": "one large window, and switching now and then"
+     }
+    ]
+   },
+   "materials": "a computer with a browser and a writing program",
+   "setup": "Windows: Windows key and Left or Right arrow puts a window on a half | Mac or Chromebook: pull the edges and the top bar until both fit",
+   "ask": "job: {job} | first both windows on the screen, side by side | then the same job with one large window and switching: Alt and Tab, on a Mac Command and Tab | ask: which was better for this job? why? | one view: {way}",
+   "watch": [
+    {
+     "see": "chooses by the job",
+     "means": "may see that no way is always best",
+     "next": "ask: and on a very small screen?"
+    },
+    {
+     "see": "types into the wrong window",
+     "means": "the other one was in front",
+     "next": "click once on the window you want before typing"
+    },
+    {
+     "see": "Command and Tab does not reach the second window of the same program",
+     "means": "on a Mac it goes from program to program",
+     "next": "Command and the key above Tab goes between windows of one program; on some keyboards another key"
+    },
+    {
+     "see": "everything is too small",
+     "means": "two halves need a wide screen",
+     "next": "make the text bigger, or go back to one window"
+    }
+   ],
+   "safety": "grown-up chooses the pages for a child | made-up or own words, no passwords open on the screen"
+  }
+ ],
+ "left_out": {
+  "tabs in a browser": "browser-tabs-and-window-organization",
+  "several desktops": "not needed at the start",
+  "keys on another machine": "keyboard-shortcuts-and-productivity"
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+  "https://support.apple.com/en-us/102650",
+  "https://support.google.com/chromebook/answer/177891",
+  "https://support.apple.com/guide/mac-help/mchl834d18c2/mac",
+  "https://support.microsoft.com/windows/0657a50f-0cc7-dbfd-ae6b-05020b195b07 (summary only)"
+ ]
+}

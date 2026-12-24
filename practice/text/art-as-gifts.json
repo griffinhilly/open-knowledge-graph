@@ -1,0 +1,183 @@
+{
+ "title": "Art as gifts",
+ "intro": "Your child is learning that a gift is made with one person in mind, who may like and need other things than your child does. The maker chooses what to make and whether to give it or keep it; once given, it belongs to the other person.",
+ "errors": {},
+ "tasks": {
+  "what-would-suit": {
+   "title": "What would suit them?",
+   "materials": "Nothing to gather. Have paper and a crayon if your child would rather draw the idea.",
+   "setup": "Tell your child about this person in your own voice: \"{about}\"",
+   "say": "\"What could we make for them?\" Then ask, \"Why would that suit them?\" Any idea that fits what you told is a good one. For you, one idea is {idea}.",
+   "watch": [
+    {
+     "see": "Has an idea that fits what you told, and says why.",
+     "means": "Your child may be thinking of what the other person likes or needs.",
+     "next": "Change one thing about the person and ask, \"Does the gift still suit?\""
+    },
+    {
+     "see": "Names what your child likes best.",
+     "means": "This is a usual start. People often begin with what they like themselves.",
+     "next": "Say, \"You would like that. Listen again to what I said about them.\""
+    },
+    {
+     "see": "Names a thing to buy.",
+     "means": "Your child is thinking of gifts from a shop, which are gifts too.",
+     "next": "Ask, \"Could we make something like it?\""
+    },
+    {
+     "see": "Has a lovely idea that is too hard to make.",
+     "means": "Your child has the person in mind. The making comes later.",
+     "next": "Ask, \"Which part of it could we make today?\""
+    },
+    {
+     "see": "Says nothing.",
+     "means": "Your child may need something to choose from.",
+     "next": "Offer two ideas, one that suits and one that does not, and ask, \"Which one? Why?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "for-this-one-person": {
+   "title": "For this one person",
+   "materials": "Paper or card, and crayons or washable markers. Add scraps of colored paper and glue if you like.",
+   "setup": "Choose the person together: {who}. Have a photo of them near, if you have one.",
+   "say": "\"What do they like? What makes them laugh?\" Then say, \"We could make {thing}.\" Your child decides what goes on it and when it is done. At the end ask, \"Do you want to give it, or keep it?\"",
+   "watch": [
+    {
+     "see": "Puts in something the person likes.",
+     "means": "Your child has them in mind.",
+     "next": "Ask, \"Which part is just for them? You can tell them about it.\""
+    },
+    {
+     "see": "Makes what your child likes to make.",
+     "means": "That is a gift from your child too.",
+     "next": "Leave it as it is, with no lesson about it."
+    },
+    {
+     "see": "Wants to keep it.",
+     "means": "Your child likes what was made, which is fine.",
+     "next": "Let your child keep it. Take a photo to send, or make another one day."
+    },
+    {
+     "see": "Asks you, \"Is it good?\"",
+     "means": "Your child may want to hear that it is okay.",
+     "next": "Say what you see, such as \"You used a lot of green.\" Ask, \"Is it how you want it?\""
+    },
+    {
+     "see": "Asks you to draw it.",
+     "means": "Your child may worry that it will not look the way it should.",
+     "next": "Draw on your own paper, or say, \"Tell me the first line. You do that one.\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Use washable, child-safe materials, not for eating. Scissors are blunt and used sitting down, and you do the hard cutting. For a baby or a child who mouths things, glue nothing small onto the gift."
+  },
+  "you-say-i-write": {
+   "title": "You say, I write",
+   "materials": "The card or picture, or a piece of paper to go with it, and a pen.",
+   "setup": "This gift is {why}. You do the writing.",
+   "say": "\"What do you want it to say?\" Write just what your child says, word for word, even if it is odd. Read it back with your finger under the words. Ask, \"Is that it, or shall we change something?\" Your child can add a name, a mark or a drawing at the end.",
+   "watch": [
+    {
+     "see": "Tells you a whole line.",
+     "means": "Your child knows that writing can carry words to someone.",
+     "next": "Ask, \"What do you think they will do when they read it?\""
+    },
+    {
+     "see": "Says one word or a name.",
+     "means": "That is a message too.",
+     "next": "Write it, read it back and stop there."
+    },
+    {
+     "see": "Says something funny or not very polite.",
+     "means": "Your child is playing, or means it.",
+     "next": "Ask, \"How would that sound to them?\" Your child decides, unless it would hurt."
+    },
+    {
+     "see": "Has no words for it.",
+     "means": "Drawing may be easier.",
+     "next": "Ask, \"Is there a picture that says it?\""
+    },
+    {
+     "see": "Wants to write it alone.",
+     "means": "Your child likes to make marks or letters.",
+     "next": "Let your child write. If your child agrees, write the words small underneath."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "can-they-guess": {
+   "title": "Can they guess?",
+   "materials": "You need {thing}, old newspaper or used gift paper, tape, and an empty box with spare paper for padding.",
+   "setup": "This is practice with something from home. Choose who will guess: you, someone else, or a toy you speak for. A guesser who saw it plays along as if it were new.",
+   "say": "\"Wrap this so that nobody can tell what it is.\" Help with the tape. The guesser looks at it, and then feels it from outside. Ask, \"What gave it away? How could we hide it better?\" Have one more try. Ways that work: put it in the box, pad it with crumpled paper, or wrap something else in with it.",
+   "watch": [
+    {
+     "see": "Covers it, and the shape still shows.",
+     "means": "Covering it up may be the whole idea so far.",
+     "next": "Say, \"Close your eyes and feel it. What does your hand say?\""
+    },
+    {
+     "see": "Changes the shape with padding or a box.",
+     "means": "Your child is thinking of what the guesser can find out.",
+     "next": "Wrap one yourself and let your child guess."
+    },
+    {
+     "see": "Tells the guesser what it is.",
+     "means": "A secret is hard to keep, or telling is the fun.",
+     "next": "Laugh, and wrap another."
+    },
+    {
+     "see": "Gets tape stuck everywhere.",
+     "means": "Tape is hard for small hands.",
+     "next": "Stick torn bits on the edge of the table, ready to use."
+    },
+    {
+     "see": "Would rather unwrap.",
+     "means": "For many children that is the best part.",
+     "next": "Take turns: you wrap and your child unwraps."
+    }
+   ],
+   "safety": "Scissors are blunt and used sitting down, and you do the hard cutting. No plastic bags, and nothing over a face. You cut the tape. Leave ribbon and string off."
+  },
+  "giving-to-bear": {
+   "title": "A gift for Bear",
+   "materials": "A toy to be Bear, and any drawing or piece of paper as the pretend gift.",
+   "setup": "This round, {who}. Then swap.",
+   "say": "The toy that gets the gift {does}. Ask, \"What could we say or do now?\" Try it out. One way is to {way}. In the next round the toy says thank you and one true thing about the gift, without calling it the best.",
+   "watch": [
+    {
+     "see": "Finds something to say or do.",
+     "means": "Your child may be ready for the real thing.",
+     "next": "Play it with another ending."
+    },
+    {
+     "see": "Is cross with the toy.",
+     "means": "It can hurt when a gift is not noticed.",
+     "next": "Say, \"You wanted Bear to look.\" Play it again with a kinder Bear."
+    },
+    {
+     "see": "Takes the gift back.",
+     "means": "Giving it away for good is hard.",
+     "next": "Say, \"A gift is theirs now. With real gifts you can choose to keep it before you give it.\""
+    },
+    {
+     "see": "Hides or goes quiet.",
+     "means": "Being looked at can be too much.",
+     "next": "Real gifts can be left on the table, or you can hand one over together."
+    }
+   ],
+   "safety": "Never make your child kiss, hug or perform for thanks.",
+   "values": {
+    "takes it, says nothing and looks at the floor": "takes it, says nothing and looks at the floor",
+    "your child gives, you speak for the toy that gets it": "your child gives and you speak for the toy that gets it",
+    "you give, your child speaks for the toy that gets it: whisper what the toy does": "you give and your child speaks for the toy that gets it (whisper what the toy does)",
+    "asks: what is it?": "asks what it is",
+    "says: oh, I have a picture like that already": "says there is a picture like that already",
+    "wait; some people are shy; say: I made it for you": "wait, since some people are shy, and say that you made it for them",
+    "tell what it is, or say: what do you see?": "tell what it is, or ask what they see",
+    "let it be; it is Bear's now, and Bear can look later": "let it be, because it is Bear's now and Bear can look later",
+    "say: now you have two; or: this one is from me": "say that they have two now, or that this one is from you"
+   }
+  }
+ }
+}

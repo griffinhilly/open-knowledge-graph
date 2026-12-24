@@ -1,0 +1,150 @@
+{
+ "title": "Privacy online: who gets to know",
+ "intro": "Your child is learning that private does not mean bad or secret: you choose who may know what. An app should get only what it needs for its job, and a grown-up decides with your child.",
+ "errors": {
+  "yes-to-everything": {
+   "means": "Your child may let the program have it, since the question looks like a part of the start.",
+   "next": "Ask, \"What would stop working if you said no?\""
+  },
+  "no-to-everything": {
+   "means": "Your child may refuse what the job needs. Caution is good.",
+   "next": "Ask, \"How could it do this job without it?\""
+  },
+  "private-means-invisible": {
+   "means": "Your child may think that nobody can know, since the word private promises a lot.",
+   "next": "Ask, \"Who had to send you the page?\""
+  },
+  "erased-everywhere": {
+   "means": "Your child may think that closing or erasing removes it everywhere, since it is gone from their own screen.",
+   "next": "Ask, \"Who else had it before?\""
+  },
+  "only-a-game": {
+   "means": "Your child may see no harm in the question, since it is fun and looks harmless.",
+   "next": "Ask, \"What would a stranger learn from the answers?\""
+  },
+  "private-means-bad": {
+   "means": "Your child may think that only bad things are private, since many people say so.",
+   "next": "Ask, \"Do you close the door when you change your clothes? Is that bad?\""
+  },
+  "another-guess": {
+   "means": "This may be a guess.",
+   "next": "Ask, \"Who knows what, after this?\""
+  }
+ },
+ "lines": {
+  "need": "Does the program need this for its job? Tap one. Then tap the check mark.",
+  "need.need": "Without it the program could not do this job. Still, a grown-up decides.",
+  "need.extra": "The program can do its job without it. Say no, or ask a grown-up.",
+  "know.window": "Who can still know about the visit? Tap one. Then tap the check mark.",
+  "know.window.why": "The private window forgets on this computer. The site sent you the page, so it knows of a visit. The network can see it too.",
+  "know.saved": "Where is the picture now? Tap one. Then tap the check mark.",
+  "know.saved.why": "Files you download stay until somebody erases them.",
+  "know.star": "What do you do? Tap one. Then tap the check mark.",
+  "know.star.why": "A drawing program can draw without that. A grown-up decides, or you take another program.",
+  "know.quiz": "What is going on? Tap one. Then tap the check mark.",
+  "know.quiz.why": "The fun is on top. The answers can be stored and sold, or help somebody to pretend to be you.",
+  "know.sam": "Whose yes do you need? Tap one. Then tap the check mark.",
+  "know.sam.why": "The face belongs to Sam. What is online can be copied, so ask before and not after.",
+  "know.closed": "Is everything that the shop knew erased now? Tap one. Then tap the check mark.",
+  "know.closed.why": "A company may keep some things for a time, or has passed them on. It says so in its rules.",
+  "know.diary": "What is a good answer? Tap one. Then tap the check mark.",
+  "know.diary.why": "Everybody has things that are only for some people, and that is not bad. Something that hurts or frightens you is different: tell a grown-up.",
+  "know.boots": "What is the likely reason? Tap one. Then tap the check mark.",
+  "know.boots.why": "Sites and their partners can remember a browser and choose advertisements by it. A grown-up can clear and limit that in the settings.",
+  "know.place": "What helps before you send it? Tap one. Then tap the check mark.",
+  "know.place.why": "The hidden place stays with a new name or new colors. The phone can leave it out when sharing.",
+  "know.cleared": "What do the sites know about your visits? Tap one. Then tap the check mark.",
+  "know.cleared.why": "The list is on your tablet. The sites have their own."
+ },
+ "tasks": {
+  "does-it-need-that": {
+   "title": "Does it need that?",
+   "about": "This checks whether your child can tell what a program needs for its job."
+  },
+  "who-can-still-know": {
+   "title": "Who can still know?",
+   "about": "This checks whether your child can say who may still know or have something."
+  },
+  "rings-of-people": {
+   "title": "Rings of people",
+   "materials": "Paper with three rings inside one another, and eight slips of paper.",
+   "setup": "Kim is made up. Write on the slips: first name, birthday, street, school, phone number, sore ear, likes to draw owls, photo of the face. The middle ring means yes, the next one only if a grown-up agrees, outside means no.",
+   "say": "Say, \"This one asks Kim: {who}.\" Your child puts each slip into a ring. One view: {view}. Families may differ. Ask, \"Which slip did you move, compared with somebody else? Why? What could happen if this slip got outside?\"",
+   "watch": [
+    {
+     "see": "Puts everything outside for everybody.",
+     "means": "Your child may take private for never.",
+     "next": "Ask, \"How will the doctor help Kim?\""
+    },
+    {
+     "see": "Decides by whether the person is nice.",
+     "means": "Nice is easy to pretend online.",
+     "next": "Ask, \"Does this one need it to do something for Kim?\""
+    },
+    {
+     "see": "Asks what they want it for.",
+     "means": "Your child may be judging by the purpose.",
+     "next": "Ask, \"Who could you ask if you are not sure?\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use only the made-up Kim, with no real street, number or birthday. Say once: if anybody asks a child for a private photo or for a secret that feels bad, the child sends nothing, keeps the message and tells a grown-up they trust, and it is never the fault of the child. If that grown-up does not listen, the child tells another."
+  },
+  "the-form-that-asks-too-much": {
+   "title": "The nosy form",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this form on paper: {form}. It asks for: {asks}.",
+   "say": "For each line your child asks, \"What do they need this for?\" and crosses out what is not needed. One view: {view}. Then your child writes a form for a club of their own, with as few questions as possible. Ask, \"Which question was hard to leave out?\"",
+   "watch": [
+    {
+     "see": "Crosses out everything.",
+     "means": "Your child may see each question as a trap.",
+     "next": "Ask, \"How will the class call your family if you are ill?\""
+    },
+    {
+     "see": "Fills in their own real address.",
+     "means": "Forms invite you to fill them in.",
+     "next": "Say, \"Only made-up answers here. In real life a grown-up fills it in.\""
+    },
+    {
+     "see": "Asks who will read the form.",
+     "means": "Your child is thinking one step further.",
+     "next": "Ask, \"And where will it lie in a year?\""
+    }
+   ],
+   "safety": "Use made-up answers only. A real form with a name or an address is filled in by a grown-up. In the US a site for children must ask a parent before it collects facts about a child under 13 (rule in force, checked December 2026)."
+  },
+  "what-may-this-app-use": {
+   "title": "What may this app use?",
+   "materials": "You need {dev}.",
+   "setup": "Get the list of apps ready: {way}. With a device, the owner has it in their hand the whole time.",
+   "say": "Choose one thing, such as the microphone. Your child reads which apps may use it and says for each: needed, not needed, or let us ask. The owner decides and changes the setting, or not. Ask, \"How will we notice if an app needed it after all?\" Say, \"A choice can be changed back.\"",
+   "watch": [
+    {
+     "see": "Wants to switch off everything.",
+     "means": "Your child may not see that some apps need it.",
+     "next": "Ask, \"Which app would stop working?\""
+    },
+    {
+     "see": "Asks why a game may hear sound.",
+     "means": "That is the right kind of question.",
+     "next": "Look at what the game does; some let players talk."
+    },
+    {
+     "see": "The owner does not know the app.",
+     "means": "That happens to many people.",
+     "next": "Look together when it was last used. The owner may remove it."
+    }
+   ],
+   "safety": "A child does not change the settings alone; the owner of the device decides. Leave alone what the family uses to find each other or to get help."
+  }
+ },
+ "words": {
+  "the site with the owls": "the website where you read about owls",
+  "stop and ask a grown-up": "stop, and ask a grown-up before typing"
+ }
+}

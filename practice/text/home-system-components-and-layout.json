@@ -1,0 +1,112 @@
+{
+ "title": "Parts of a home and where they are",
+ "intro": "Your child is learning the four main systems of a home: structure, electricity, water, and heating and cooling. It helps to know where the main water valve, the breaker panel, the heater and the way out are.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may be mixing up two names.",
+   "next": "Look at pictures of both, side by side."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Look at a picture together and ask what it does."
+  }
+ },
+ "tasks": {
+  "name-that-part": {
+   "title": "Name that part",
+   "about": "This checks whether your child can name a part from its job."
+  },
+  "map-of-switches-and-valves": {
+   "title": "Map of switches and valves",
+   "materials": "Paper, a pencil and a red pen.",
+   "setup": "Stay at the table. Draw the home from above as simple boxes, one sheet for each floor. Today's part: {part}. In many homes it is {hint}.",
+   "say": "Ask, \"Where do you think it is?\" Then a grown-up who knows the home tells where it is, in words only, and the child marks it in red. Write beside it: {mark}. Ask, \"Who touches it, and who only knows where it is?\" A grown-up touches it. Hang the map where a visitor would find it.",
+   "watch": [
+    {
+     "see": "Marks it from your words alone.",
+     "means": "Your child may have a map of the home in mind.",
+     "next": "Ask, \"Which way would a grown-up run from the bedroom?\""
+    },
+    {
+     "see": "You do not know where it is yourself.",
+     "means": "This is common, above all in a rented home.",
+     "next": "A grown-up asks the landlord or the water, gas or power company."
+    },
+    {
+     "see": "Wants to go and try it.",
+     "means": "This is natural.",
+     "next": "Say, \"An old valve can break. A grown-up does that.\""
+    }
+   ],
+   "safety": "This is paper only. Nobody goes to a basement, an attic or a crawl space for it."
+  },
+  "tell-a-visitor": {
+   "title": "Tell a visitor",
+   "materials": "Your map of the home and a small toy. One person plays the visitor.",
+   "setup": "The visitor is a grown-up who does not know the home and has to {need}. What makes it hard: {hard}. Use words only, with no pointing.",
+   "say": "Say, \"Tell the visitor the way.\" Name the door, how far, how high and what color. The visitor repeats it and moves the toy on the map. Then swap and ask, \"Can you explain it back to me?\" Then make the map better where something was unclear.",
+   "watch": [
+    {
+     "see": "The toy gets there at once.",
+     "means": "The words are good.",
+     "next": "Shorten them to two lines and write them on the map."
+    },
+    {
+     "see": "The visitor stops at a fork.",
+     "means": "Left and right depend on where you stand.",
+     "next": "Use things that stay: the red door, the window, the stairs."
+    },
+    {
+     "see": "The toy ends at the wrong thing.",
+     "means": "Valves look alike.",
+     "next": "Add a label on the map."
+    }
+   ],
+   "safety": "The toy walks on paper, and nobody goes to the real place."
+  },
+  "early-signs": {
+   "title": "Early signs",
+   "materials": "Paper and a pencil.",
+   "setup": "A grown-up in a story saw {sign} and wrote notes with dates. Copy them: {notes}.",
+   "say": "Ask, \"Is it an old sign, or is it changing? How do you know?\" Then ask, \"What should the grown-up do?\" The answer: {call}. Ask, \"Which system does it belong to: structure, electricity, water, or heating and cooling?\"",
+   "watch": [
+    {
+     "see": "Compares the first note with the last.",
+     "means": "Your child may be able to tell change from age.",
+     "next": "Ask, \"When would you look again?\""
+    },
+    {
+     "see": "Is alarmed by every crack.",
+     "means": "Small cracks are common in plaster.",
+     "next": "Say, \"Change is what counts.\""
+    },
+    {
+     "see": "Shrugs it off.",
+     "means": "It has always been there, perhaps.",
+     "next": "Ask, \"How would you know if it had grown?\""
+    }
+   ],
+   "safety": "This is paper only. If you see such a sign at home, touch nothing and tell a grown-up. If there is smoke or fire, if sparks or sizzling go on, or if a burning smell stays or has no clear source, everyone gets out and calls 911 from outside."
+  }
+ },
+ "lines": {
+  "part": "Which part of the home is this? Tap one. Then tap the check mark.",
+  "part.why": "Each part has one main job and a usual place. Say its name and its job.",
+  "part.main": "All the water comes in through the main valve. Closed, nothing runs anywhere.",
+  "part.small": "This little valve serves one sink. The rest of the home keeps its water.",
+  "part.trap": "The trap is the bend that always holds some water. Sewer smell cannot pass it.",
+  "part.vent": "The vent pipe ends above the roof. Air comes in there, so the drains run well.",
+  "part.heater": "The water heater is a tank that warms water and keeps it hot.",
+  "part.breaker": "A breaker switches off when too much current could overheat the wires.",
+  "part.gfci": "A GFCI outlet has TEST and RESET buttons. It cuts the power when current leaks away.",
+  "part.meter": "The electric meter counts the power that comes into the home.",
+  "part.filter": "The filter holds back dust, so the blower stays clean.",
+  "part.thermostat": "The thermostat measures the room and switches the heating on.",
+  "part.duct": "Ducts are the channels that carry warm or cool air to the rooms.",
+  "part.return": "Room air goes back through the return grille to be warmed or cooled again.",
+  "part.foundation": "The foundation is the lowest part. It passes the weight of the house to the ground.",
+  "part.stud": "Studs are the upright boards in a wall.",
+  "part.joist": "Joists lie side by side, flat, and hold up a floor.",
+  "part.rafter": "Rafters are the sloping boards that hold up the roof."
+ }
+}

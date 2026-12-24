@@ -1,0 +1,418 @@
+{
+ "topic": "feeling-grateful",
+ "understand": {
+  "what": "grateful = glad about something good that came to you, often through somebody",
+  "own": "it is a feeling, not a duty; nobody can feel it on command",
+  "manners": "you can say thank you to be polite without feeling grateful, and feel grateful without saying it",
+  "both": "you can be grateful and sad, cross or disappointed at the same time",
+  "debt": "a present or a favor does not buy anything back; you may still say no",
+  "evidence": "lists of good things are often said to make people happier; in studies with children the effect was small or none; do it if you like it"
+ },
+ "can": {
+  "note": {
+   "claim": "recognize",
+   "does": "finds the note that tells what was done and what it did"
+  },
+  "chain": {
+   "claim": "explain",
+   "does": "traces who had a hand in an ordinary thing"
+  },
+  "debt": {
+   "claim": "explain",
+   "does": "tells thanks from owing"
+  },
+  "both": {
+   "claim": "explain",
+   "does": "accepts two feelings about one present"
+  },
+  "good": {
+   "claim": "produce",
+   "does": "notices something good, if child wants to"
+  }
+ },
+ "errors": {
+  "could-be-to-anyone": {
+   "looks": "picks warm words that tell nothing about what was done",
+   "suggests": "may take big words for the best thanks",
+   "next": "ask: could you send this note to somebody else?"
+  },
+  "thanks-turns-into-asking": {
+   "looks": "picks a note that asks for more",
+   "suggests": "may have read only the first word",
+   "next": "ask: what does the last sentence want?"
+  },
+  "talks-about-something-else": {
+   "looks": "picks a note that leaves out the thanks",
+   "suggests": "may like the chatty one",
+   "next": "ask: does it say what the person did?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-note-that-tells",
+   "can": "note",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "about": "story",
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "note",
+    "items": [
+     {
+      "id": "ladder",
+      "show": "Grandpa held the ladder while Ana hung up her lamp.",
+      "a": "Thank you for holding the ladder. I felt safe.",
+      "no": {
+       "Thank you so very much for everything you always do!": "could-be-to-anyone",
+       "Thank you. Will you paint my room now, too?": "thanks-turns-into-asking"
+      }
+     },
+     {
+      "id": "bike",
+      "show": "Mr. Bell fixed the brakes on Omar's bike.",
+      "a": "Thanks to your repair, my brakes work again.",
+      "no": {
+       "Thank you, thank you, you are just the greatest!": "could-be-to-anyone",
+       "Dear Mr. Bell, my bike is red and quite old.": "talks-about-something-else"
+      }
+     },
+     {
+      "id": "book",
+      "show": "Aunt Pia mailed Kim a book about whales.",
+      "a": "You mailed a whale book. I read it twice.",
+      "no": {
+       "Thank you for the present. It was very nice.": "could-be-to-anyone",
+       "Thanks! The next one should be about sharks.": "thanks-turns-into-asking"
+      }
+     },
+     {
+      "id": "wait",
+      "show": "Ben waited for Leo at the gate in the rain.",
+      "a": "You waited in the rain, so I had company.",
+      "no": {
+       "You are a super, super, super good friend!": "could-be-to-anyone",
+       "It rained a lot that day, do you remember?": "talks-about-something-else"
+      }
+     },
+     {
+      "id": "soup",
+      "show": "A neighbor brought soup when Mia was sick.",
+      "a": "Your soup was the first thing I could eat.",
+      "no": {
+       "Thank you for being so very kind to all people.": "could-be-to-anyone",
+       "Thanks. We have run out of bread as well.": "thanks-turns-into-asking"
+      }
+     },
+     {
+      "id": "coach",
+      "show": "The coach showed Sam how to dive without fear.",
+      "a": "You went slowly, and now I dare to dive.",
+      "no": {
+       "You are the best coach in the whole world!": "could-be-to-anyone",
+       "Our pool has five lanes and a clock.": "talks-about-something-else"
+      }
+     },
+     {
+      "id": "song",
+      "show": "Nora's brother taught her a song on the guitar.",
+      "a": "Now I can play the song you showed me.",
+      "no": {
+       "Thanks for all the things that brothers do.": "could-be-to-anyone",
+       "Thanks. Can I have your guitar at the weekend?": "thanks-turns-into-asking"
+      }
+     },
+     {
+      "id": "lost",
+      "show": "The bus driver kept Raj's lost hat for him.",
+      "a": "You kept my hat, so my ears are warm.",
+      "no": {
+       "Thank you to all the bus drivers out there!": "could-be-to-anyone",
+       "My hat is blue, and I also have a scarf.": "talks-about-something-else"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-had-a-hand-in-it",
+   "can": "chain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a slice of bread",
+      "who": "farmer, miller, baker, truck driver, whoever bought it"
+     },
+     {
+      "thing": "a cotton shirt",
+      "who": "cotton pickers, spinners, sewers, ship crew, whoever wore it before"
+     },
+     {
+      "thing": "a glass of tap water",
+      "who": "people at the water works, pipe layers, plumber, whoever tests it"
+     },
+     {
+      "thing": "a library book",
+      "who": "writer, printer, paper maker, librarian, everyone who pays for the library"
+     }
+    ]
+   },
+   "materials": "paper and pencil | {thing}",
+   "setup": "put {thing} in the middle of the page",
+   "ask": "ask: who had a hand in this getting to us? draw or write them around it, as many as you can | then go one step further back: who helped those? | could be: {who} | ask: which of them surprised you? whose work would we notice first if it stopped? | nobody has to feel anything about it",
+   "watch": [
+    {
+     "see": "finds three steps or more",
+     "means": "sees the work behind a thing",
+     "next": "choose one and find out how that work is done"
+    },
+    {
+     "see": "stops at the store",
+     "means": "the rest is out of sight",
+     "next": "ask: and how did it get into the store?"
+    },
+    {
+     "see": "asks if they were paid",
+     "means": "a good question",
+     "next": "say: most of them, yes; not always well"
+    },
+    {
+     "see": "is not interested in this thing",
+     "means": "another may be better",
+     "next": "let child choose the thing"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "glad-and-not-glad",
+   "can": "both",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Finn",
+      "story": "Finn wanted a skateboard. Grandma knitted him a sweater, and it took her a month.",
+      "pair": "the month of work; no skateboard, and it itches",
+      "say": "You made this yourself! What did you start with?"
+     },
+     {
+      "who": "Eva",
+      "story": "Eva broke her arm. Everybody in class wrote on the cast.",
+      "pair": "the notes; the arm that hurts",
+      "say": "I like what you all wrote. It still hurts."
+     },
+     {
+      "who": "Zoe",
+      "story": "Zoe gets her cousin's old bike. It works, and it is not the color she likes.",
+      "pair": "a bike at last; not a new one",
+      "say": "Now I can come along on rides!"
+     },
+     {
+      "who": "Ivo",
+      "story": "Friends helped Ivo pack for the move. Now the truck is full and they wave.",
+      "pair": "the help; saying goodbye",
+      "say": "Thanks for packing with me. I will miss you."
+     }
+    ]
+   },
+   "materials": "two cups or two sheets",
+   "setup": "say: {story}",
+   "ask": "ask: what might {who} be glad about? what might {who} not be glad about? one cup for each | could be: {pair} | then: what could {who} say that is kind and not a lie? | one way: {say}",
+   "watch": [
+    {
+     "see": "finds both sides",
+     "means": "sees that two feelings can share one moment",
+     "next": "ask: does one of them have to go?"
+    },
+    {
+     "see": "says {who} should be grateful",
+     "means": "may have heard it said",
+     "next": "say: {who} may be; the other feeling is there too"
+    },
+    {
+     "see": "says {who} should tell the giver it is bad",
+     "means": "honest",
+     "next": "ask: how would you say it so that it does not hurt?"
+    },
+    {
+     "see": "says one should lie",
+     "means": "many people do, to be kind",
+     "next": "ask: what could you say that is true?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "do-i-owe-you",
+   "can": "debt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Kim",
+      "giver": "Jo",
+      "story": "Jo gave Kim three stickers this morning",
+      "says": "Now you have to let me copy your homework.",
+      "say": "Thanks for the stickers. You cannot copy it."
+     },
+     {
+      "who": "Ben",
+      "giver": "Ali",
+      "story": "Ali shared his snack with Ben",
+      "says": "So you must play only with me.",
+      "say": "The snack was nice. I play with others too."
+     },
+     {
+      "who": "Mia",
+      "giver": "Rosa",
+      "story": "Rosa lent Mia a pencil last week",
+      "says": "You owe me your place in the line.",
+      "say": "I gave the pencil back. This is my place."
+     },
+     {
+      "who": "Leo",
+      "giver": "Max",
+      "story": "Max helped Leo carry his bag",
+      "says": "Now you must do everything I say today.",
+      "say": "Thank you for helping. No, I decide for myself."
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: {story} | {giver} says: {says}",
+   "ask": "ask: does {who} have to? | answer: no; a present is given, not sold | then: what could {who} say? | one way: {say} | ask: when is it a fair trade? | answer: when both said so before and it is all right for both, such as a sticker for a sticker; touch, secrets, copying homework or giving up friends are never a trade, also if you said yes",
+   "watch": [
+    {
+     "see": "sees that nobody agreed to it before",
+     "means": "tells a present from a trade",
+     "next": "ask: what could {giver} have said in a fair way?"
+    },
+    {
+     "see": "says {who} must, because of the present",
+     "means": "may have learned that taking means owing",
+     "next": "say: you can be glad and still say no"
+    },
+    {
+     "see": "says give the present back",
+     "means": "one way out",
+     "next": "say: {who} may keep it; it was a present"
+    },
+    {
+     "see": "says that someone does this to child",
+     "means": "needs help with it",
+     "next": "listen; say: you do not owe them; I will help"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "say too: if somebody gives you things and wants something that feels wrong, or says do not tell, tell a grown-up"
+  },
+  {
+   "id": "one-good-thing",
+   "can": "good",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "when": [
+      "at supper",
+      "on the way home",
+      "at bedtime"
+     ],
+     "mine": [
+      "the sun was on my chair for ten minutes",
+      "someone held the door when my hands were full",
+      "the soup was just right"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "{when}, when it suits you both; not every day, and not after a complaint",
+   "ask": "you go first, with something small and true: {mine} | then: was there something for you? there need not be | on a bad day you may say: today was hard, and that is all",
+   "watch": [
+    {
+     "see": "names something",
+     "means": "has noticed it",
+     "next": "ask what was nice about it; no more than that"
+    },
+    {
+     "see": "says: nothing",
+     "means": "some days are like that",
+     "next": "say: ok; do you want to tell me about the day?"
+    },
+    {
+     "see": "says the same thing each time",
+     "means": "it is really good, or a quick way out",
+     "next": "fine; skip a few days"
+    },
+    {
+     "see": "nothing is fun any more for two weeks or longer",
+     "means": "more than a bad day",
+     "next": "talk to child's doctor"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "never as an answer to: I am sad | no score, no list to fill, no prize"
+  }
+ ],
+ "left_out": {
+  "three things every day": "as a duty it can turn false",
+  "thank-you notes that child must write": "manners may be asked for; the feeling may not",
+  "grateful people are happier": "not shown well for children"
+ },
+ "sources": [
+  "https://www.frontiersin.org/articles/10.3389/fpsyg.2024.1476511/full",
+  "https://bps.org.uk/investigation-effects-gratitude-interventions-school-aged-children"
+ ],
+ "lines": {
+  "note.ladder": "which note tells what was done and what it did for the writer?",
+  "note.ladder.why": "it names the ladder and what it did for Ana",
+  "note.bike": "which note tells what was done and what it did for the writer?",
+  "note.bike.why": "it names the repair and what it did",
+  "note.book": "which note tells what was done and what it did for the writer?",
+  "note.book.why": "it names the mailing, and that the book was read",
+  "note.wait": "which note tells what was done and what it did for the writer?",
+  "note.wait.why": "it names the waiting and what it was good for",
+  "note.soup": "which note tells what was done and what it did for the writer?",
+  "note.soup.why": "it names the soup and what it did for Mia",
+  "note.coach": "which note tells what was done and what it did for the writer?",
+  "note.coach.why": "it names how the coach did it and what came of it",
+  "note.song": "which note tells what was done and what it did for the writer?",
+  "note.song.why": "it names the song and what Nora can do now",
+  "note.lost": "which note tells what was done and what it did for the writer?",
+  "note.lost.why": "it names the hat that was kept, and what that did for Raj"
+ }
+}

@@ -28,10 +28,24 @@ status: validated
 Children physically combine two small groups of objects and count the total. Combining is the concrete foundation for the concept of addition.
 
 ## How It's Best Learned
-Use objects (counters, blocks) to show two groups, then push them together and recount. Say the story: "I have 2 blocks and 3 blocks. Now I have..." Repeat with different numbers.
+Use up to five socks, spoons or large blocks. Small objects are a choking risk for a child under 3 or one who mouths things, so use things too big to swallow. Put no cloth over a face, and keep a pot off the stove.
+
+1. Act out a story: two are here, and three more come. Your child moves them together and tells how many. Use pairs that make 3, 4 or 5. Each thing is counted once. Counting all of them from one is right, and so is saying the first number and going on.
+2. Put two kinds in one group, such as two socks and one spoon in a pot. Ask how many things there are.
+3. Try fingers: two on one hand and one on the other. How many altogether?
+4. Cover the first group with a cloth and slide more under while your child watches. Your child puts out as many as are under it. Lift and look.
+5. Swap: your child tells the story and you act it.
+
+No plus sign is needed yet.
+
+If your child is stuck, use two things and one more. Push them close together and touch each one while counting.
 
 ## Common Misconceptions
-Recounting the first group when combining (not finding the difference, just the sum). Losing track of groups when combining.
+- Starts again at one for the second group ("one, two", then "one, two, three") and says three. Push the groups together and count on without a stop.
+- Gives the number of only one group, often the one that came last. Draw a finger round all of them and say, "Everybody here."
+- Says "two and three." That is true, because these are the parts. Ask, "And all of them together?"
+- Counts one twice or leaves one out. Move each thing aside as it is counted.
+- Counts everything from one. This is not a mistake.
 
 ## Questions
 
@@ -41,10 +55,10 @@ Recounting the first group when combining (not finding the difference, just the 
   options:
     - "Count only the blue blocks: 1, 2, 3 — so you have 3 total"
     - "Count all the blocks together from 1: 1, 2, 3, 4, 5 — so you have 5 total"
-    - "Count the red blocks, then count the blue blocks separately and add them in your head"
+    - "Count the red ones 1, 2, then start again at 1 for the blue ones: 1, 2, 3, so there are 3 in all"
     - "Look at the blue pile because it has more blocks"
   answer: 1
-  explanation: "When combining two groups, you count ALL the objects together as one big group from the start. Counting only the second group (option A) gives you the size of that group, not the total. The key action is pushing the groups together and then counting everything — that's what gives you the combined total."
+  explanation: "Count all the blocks: 1, 2, 3, 4, 5. Each block gets one number word, and the last word tells the total. Counting only the blue pile, or starting again at 1 for it, gives 3, which is the size of that pile. Saying 2 for the red ones and going on 3, 4, 5 is right too."
 
 - question: "There is 1 cat and 4 dogs at the park. How many animals are there altogether?"
   type: multiple-choice
@@ -52,24 +66,24 @@ Recounting the first group when combining (not finding the difference, just the 
     - "1 — just the cats"
     - "4 — just the dogs"
     - "5 — count all the animals together"
-    - "3 — because 4 take away 1 is 3"
+    - "3 — because 4 animals take away 1 is 3"
   answer: 2
   explanation: "Combining groups means finding the total of everything together. You have 1 animal in one group and 4 in another. Count them all: 1, 2, 3, 4, 5. The total is 5. Counting only one group ignores the other group entirely, so options A and B are both wrong."
 
-- question: "When combining two groups of objects, you count all the objects together starting from 1."
+- question: "Counting every object once, starting from 1, is a right way to find how many two groups have altogether."
   type: true-false
   answer: true
-  explanation: "Yes — to find the combined total, you push both groups together and count every object, starting from 1. This is the core action of combining. You are not counting one group at a time; you are counting the single new group that results from pushing them together."
+  explanation: "Yes. After the groups are joined, every object gets one number word, and the last word tells the total. Another right way is to say the number of the first group and go on from there."
 
 - question: "When you push two groups together, you should count the second group starting from 1 again to find the total."
   type: true-false
   answer: false
-  explanation: "This is the most common mistake in combining. If you have 2 blocks and add 3 more, then count the 3 new blocks as '1, 2, 3,' you'll say the total is 3 — but that's just the size of the second group, not the total. The correct approach is to count ALL the objects together from the beginning: 1, 2, 3, 4, 5."
+  explanation: "If you have 2 blocks and add 3 more, counting the new ones 1, 2, 3 tells the size of the second group, not the total. Count all of them, 1 to 5, or say 2 and go on 3, 4, 5."
 
 - question: "Why is it important to count ALL the objects together when combining two groups, instead of just counting the second group?"
   type: short-answer
-  answer: "Because counting only the second group tells you how many are in that group, not the total. Combining means finding how many there are altogether, which requires counting every object — from both groups — as one big group."
-  explanation: "Combining is about finding the total of everything together. The first group still exists and counts toward the total; ignoring it gives you the wrong number. Pushing the groups together physically before counting helps you remember that all the objects now belong to one group, and you need to count them all."
+  answer: "Because counting only the second group tells you how many are in that group, not the total. Combining means finding how many there are altogether, which has to include the objects of both groups."
+  explanation: "Combining is about finding the total of everything together. The first group still exists and counts toward the total; ignoring it gives you the wrong number. Pushing the groups together physically before counting helps you remember that all the objects now belong to one group, and both groups have to be in the total."
 ```
 
 ## Explainer
@@ -80,4 +94,4 @@ Here is how it works: start with 2 red blocks and 3 blue blocks. Push them all t
 
 The story matters too. We say: "I had 2 blocks. I got 3 more blocks. Now I have 5 blocks." This is the same action told as a sentence, and saying it out loud connects what your hands are doing with what numbers mean. Later you will learn to write this as 2 + 3 = 5, but for now the story and the action are the thing.
 
-The most common mistake is starting over when you count the second group. If you have 2 blocks and you push 3 more in, do not start counting from 1 again — count all of them together from the start. Keeping both groups in front of you before you push them together helps you remember that you have two separate amounts that are becoming one.
+An easy slip is starting again at 1 for the second group. With 2 blocks and 3 more, counting 1, 2 and then 1, 2, 3 gives 3, which is only the second group. Count straight on, 1, 2, 3, 4, 5, or say 2 for the first group and go on 3, 4, 5. Keeping both groups in front of you before you push them together helps you remember that you have two separate amounts that are becoming one.

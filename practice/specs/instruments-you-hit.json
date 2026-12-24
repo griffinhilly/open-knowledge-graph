@@ -1,0 +1,274 @@
+{
+ "topic": "instruments-you-hit",
+ "understand": {
+  "how": "some instruments sound when they are hit or tapped: drums, xylophones, triangles, wood blocks",
+  "change": "the sound changes with what the thing is made of, what you hit it with, where you hit it and how hard",
+  "control": "a soft tap is playing too | hard is not better"
+ },
+ "can": {
+  "explore": {
+   "claim": "produce",
+   "does": "gets two different sounds out of one thing by hitting it in another way"
+  },
+  "control": {
+   "claim": "produce",
+   "does": "plays a soft tap and a strong tap when asked"
+  },
+  "hear": {
+   "claim": "recognize",
+   "does": "tells by ear which of three known things was tapped"
+  },
+  "find": {
+   "claim": "transfer",
+   "does": "finds something at home that gives the kind of sound asked for"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "one-drum-two-sounds",
+   "can": "explore",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "drum": [
+      "a pot turned upside down",
+      "a cardboard box",
+      "an empty plastic tub turned upside down"
+     ]
+    },
+    "rows": [
+     {
+      "way": "in the middle, then close to the edge"
+     },
+     {
+      "way": "with your fingertips, then with a flat hand"
+     },
+     {
+      "way": "with your hand, then with a wooden spoon"
+     },
+     {
+      "way": "on the top, then on the side"
+     }
+    ]
+   },
+   "materials": "{drum} | a wooden spoon",
+   "setup": "put the drum on a towel or a rug, child in front of it",
+   "ask": "the drum: {drum} | child plays freely first | then say: play it {way} | listen to both | say: now find a sound we have not heard yet",
+   "watch": [
+    {
+     "see": "changes the place, the hand or the tool, and listens",
+     "means": "may see that the way of hitting changes the sound",
+     "next": "ask child to show both sounds and give each a name"
+    },
+    {
+     "see": "only hits harder",
+     "means": "loud may be the first change they think of",
+     "next": "new rule: a different sound that is just as soft"
+    },
+    {
+     "see": "keeps one steady beat",
+     "means": "has found a pattern worth keeping",
+     "next": "join in, then change where adult hits"
+    },
+    {
+     "see": "uses it as a hat or a house",
+     "means": "a pot is many things",
+     "next": "play the drum beside them for a moment"
+    }
+   ],
+   "safety": "tap with the ear well away from the pot | room between children when a spoon is used | stop if a tub cracks"
+  },
+  {
+   "id": "tiny-tap-big-tap",
+   "can": "control",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "a toy is asleep beside the drum and must not wake up",
+      "a toy is far away across the room and wants to hear",
+      "a mouse is walking, then an elephant"
+     ],
+     "drum": [
+      "a box",
+      "a table top",
+      "a pot on a towel"
+     ]
+    }
+   },
+   "materials": "{drum} | a toy",
+   "setup": "sign for a tiny tap: hands close together | sign for a strong tap: hands wide apart | try each sign once",
+   "ask": "the story: {who} | child plays {drum} to fit the story | then adult gives the signs in mixed order, about six, and child plays them | then child gives the signs and adult plays",
+   "watch": [
+    {
+     "see": "tiny and strong taps fit the signs",
+     "means": "may be controlling the force",
+     "next": "put in a middle one"
+    },
+    {
+     "see": "every tap is strong",
+     "means": "holding back is hard for many children",
+     "next": "one finger only, then the hand again"
+    },
+    {
+     "see": "tiny taps come, but many of them",
+     "means": "soft is there | stopping may be the hard part",
+     "next": "one tap for each sign"
+    },
+    {
+     "see": "swings the arm big for a strong tap",
+     "means": "strong may mean a big swing for now",
+     "next": "keep the hand low: strong from close by"
+    }
+   ],
+   "safety": "strong is firm, not as hard as you can | ear well away from the drum | hands, not faces, near the spoon or stick if one is used"
+  },
+  {
+   "id": "what-did-i-tap",
+   "can": "hear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "hide": [
+      "behind a chair",
+      "under the table",
+      "with your child facing the other way"
+     ]
+    },
+    "rows": [
+     {
+      "three": "a metal pot, a wooden board and a plastic tub"
+     },
+     {
+      "three": "a cardboard box, a metal bowl turned upside down and a wooden cutting board"
+     },
+     {
+      "three": "a thick book, a metal pot and an empty plastic bottle"
+     }
+    ]
+   },
+   "materials": "{three} | one wooden spoon",
+   "setup": "child taps all three first | then adult taps them out of sight: {hide} | each thing stays in its place and the same way up all the time | same spoon, same soft tap each time",
+   "ask": "adult taps one of the three, twice, then puts the spoon down away from them all | say: find the one I tapped | child goes to it, or taps them until one matches | five or six turns, mixed order | then swap",
+   "watch": [
+    {
+     "see": "goes to the right one most times",
+     "means": "may know the thing by its sound",
+     "next": "two taps on two things: which came first?"
+    },
+    {
+     "see": "taps each one again to compare, then chooses",
+     "means": "a good way to use the ears",
+     "next": "wait and let child finish"
+    },
+    {
+     "see": "picks the metal one each time",
+     "means": "the ringing one may be the most fun",
+     "next": "leave it out for a few turns"
+    },
+    {
+     "see": "mixes up two",
+     "means": "those two may sound alike",
+     "next": "tap them one after the other, in sight"
+    }
+   ],
+   "safety": "tap softly | ears away from metal things"
+  },
+  {
+   "id": "sound-shopping",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "tool": [
+      "a wooden spoon",
+      "your knuckles",
+      "a fingernail"
+     ]
+    },
+    "avoid": [
+     {
+      "want": "a sound that rings on",
+      "tool": "a fingernail"
+     },
+     {
+      "want": "a deep, low sound",
+      "tool": "a fingernail"
+     },
+     {
+      "want": "a tiny clicking sound",
+      "tool": "your knuckles"
+     }
+    ],
+    "rows": [
+     {
+      "want": "a sound that rings on",
+      "hint": "a pot lid held up by its knob, or a metal ladle hanging from its handle"
+     },
+     {
+      "want": "a sound that stops at once",
+      "hint": "a thick book or a wooden board"
+     },
+     {
+      "want": "a deep, low sound",
+      "hint": "a big empty cardboard box or a big plastic tub"
+     },
+     {
+      "want": "a tiny clicking sound",
+      "hint": "a plastic cup or a hard book cover"
+     }
+    ]
+   },
+   "materials": "{tool} for tapping | things around the home that adult says yes to",
+   "setup": "walk round together | rule: ask first, then tap softly",
+   "ask": "say: we are shopping for {want} | tap with {tool} | child tries things and chooses one | if nothing fits, try: {hint} | any thing that makes that kind of sound is right | then: why this one? child may show it, not tell | take the best finds to one place and play them",
+   "watch": [
+    {
+     "see": "tries, listens, moves on, chooses",
+     "means": "may be matching a sound to an idea",
+     "next": "ask for the opposite kind"
+    },
+    {
+     "see": "chooses the first thing",
+     "means": "may like that thing",
+     "next": "find one more, then play both"
+    },
+    {
+     "see": "chooses by look or color",
+     "means": "looks lead for now",
+     "next": "close eyes and play the two finds"
+    },
+    {
+     "see": "taps everything fast",
+     "means": "the round trip is the fun",
+     "next": "carry two things to the rug and play those"
+    }
+   ],
+   "safety": "no glass, windows, screens, mirrors, stove or hot things | no hitting people or pets | soft taps only"
+  }
+ ],
+ "left_out": {
+  "playing on the beat": "belongs with rhythm with instruments",
+  "is a tambourine for hitting or shaking": "both, so it is no fair test",
+  "sorting pictures of instruments": "belongs with instrument families",
+  "screen task": "needs good recordings of real instruments, which the page does not have yet",
+  "loud and quiet words": "covered by loud and quiet"
+ }
+}

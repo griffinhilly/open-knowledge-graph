@@ -1,0 +1,170 @@
+{
+ "title": "Counting books",
+ "intro": "Your child is learning that on most pages of a counting book the number tells how many things are there, and the last number said tells how many in all. Many books add one on each page, while some go down or jump. You can count in any picture that has several things in it.",
+ "errors": {
+  "missed-one": {
+   "means": "Your child may have skipped one.",
+   "next": "Touch each picture on a real page, saying one number for each."
+  },
+  "counted-one-twice": {
+   "means": "Your child may have counted one twice, or mixed up two written numbers.",
+   "next": "Start at one side of the page. Then say the written numbers together."
+  },
+  "far-off": {
+   "means": "Your child may be guessing, or may not know the written numbers yet.",
+   "next": "Ask \"how many\" aloud first. Then find that number in a counting book."
+  }
+ },
+ "tasks": {
+  "say-count-say": {
+   "title": "Say, count, say",
+   "materials": "A counting book, or a picture book or flyer with one to five things of a kind on a page.",
+   "setup": "Sit side by side. Find pages where the things are {kind}, and start with a small number.",
+   "say": "Do the first page yourself: say how many, count with a finger, then say how many again, as in \"Three ducks. One, two, three. Three ducks.\" Your child counts the next page. Cover it with your hand and ask, \"How many were there?\"",
+   "watch": [
+    {
+     "see": "Counts each thing once and says the total.",
+     "means": "Your child may know that the last number tells how many.",
+     "next": "Try a page with one more."
+    },
+    {
+     "see": "Counts well, but when asked how many says \"one, two, three\" again, or moves your hand to count again.",
+     "means": "The last number may not mean \"how many\" yet.",
+     "next": "Cover the page and say the total yourself, such as \"Three ducks.\" Go to a page with two."
+    },
+    {
+     "see": "The finger and the numbers do not keep together.",
+     "means": "Matching one number to one thing is still new.",
+     "next": "Hold the finger still on each picture, and start with two or three."
+    },
+    {
+     "see": "Reads the written number and does not count.",
+     "means": "Your child knows that number, which is useful.",
+     "next": "Say, \"Let's check that the picture is right.\""
+    },
+    {
+     "see": "Wants to look at the pictures.",
+     "means": "Looking is part of the book too.",
+     "next": "Talk about them and count one thing in passing."
+    }
+   ]
+  },
+  "before-you-turn": {
+   "title": "Before you turn",
+   "materials": "Four sheets of paper and a pen. When the numbers go up, a counting book works too.",
+   "setup": "On your own sheets, draw {pages}, one amount to a sheet, and stack them in that order. Turn the pages together and say how many on each.",
+   "say": "When you have both seen the page with {stop}, wait. Ask, \"How many will be on the next page?\" Then, \"How do you know?\" Turn and count. For you to know: the answer is {next}, if the pages go on this way.",
+   "watch": [
+    {
+     "see": "Says {next} and gives a reason, such as one more or one less each time.",
+     "means": "Your child may see how the book grows or shrinks.",
+     "next": "Make pages with another rule."
+    },
+    {
+     "see": "Says {next} but gives no reason.",
+     "means": "Your child may know the number list, or know the book by heart.",
+     "next": "Ask, \"What does each new page do?\""
+    },
+    {
+     "see": "Says a number you have already seen.",
+     "means": "Your child may not see the pattern yet.",
+     "next": "Lay the pages side by side and look at how they change."
+    },
+    {
+     "see": "Wants to see it.",
+     "means": "That is a good reason to turn the page.",
+     "next": "Turn it, count, and ask again at the next one."
+    }
+   ]
+  },
+  "page-gone-wrong": {
+   "title": "The page gone wrong",
+   "materials": "Paper and a pen.",
+   "setup": "Draw two pages for a counting book. One has a big {n} and {n} {things}. The other has a big {n} and {wrong} {things}. Make large, simple drawings that are not in a line.",
+   "say": "\"One page went wrong. Which one?\" Then, \"How can we mend it?\" Your child may change the picture or the number. For you to know: the page with {wrong} {things} is wrong. You can {fix}, or change the written number to {wrong}.",
+   "watch": [
+    {
+     "see": "Counts both and mends one.",
+     "means": "Your child may be linking the number, the count and the picture.",
+     "next": "Let your child draw a wrong page for you."
+    },
+    {
+     "see": "Picks without counting.",
+     "means": "A quick look can be right for small numbers.",
+     "next": "Ask, \"How could we be sure?\""
+    },
+    {
+     "see": "Counts right but does not know the written number.",
+     "means": "Counting and reading numbers are learned separately.",
+     "next": "Say the number's name and write it again together."
+    },
+    {
+     "see": "Adds or crosses out more than needed.",
+     "means": "Your child knows it needs changing.",
+     "next": "Count again after each change."
+    }
+   ]
+  },
+  "count-any-book": {
+   "title": "Count one kind",
+   "materials": "Any picture book, flyer or photo with a busy picture.",
+   "setup": "Choose a page with many things on it.",
+   "say": "\"Choose something to count.\" You could suggest {what}. Your child counts only those. Ask, \"How many?\" Then, \"What else could we count here?\"",
+   "watch": [
+    {
+     "see": "Chooses a kind and counts only those.",
+     "means": "Your child may be able to hold a rule in mind while counting.",
+     "next": "Count a second kind and ask which has more."
+    },
+    {
+     "see": "Counts everything.",
+     "means": "Your child may have lost the rule.",
+     "next": "Before each touch, say the rule, such as \"only {what}\"."
+    },
+    {
+     "see": "Misses some or counts one twice.",
+     "means": "A busy picture is hard to keep track of.",
+     "next": "Start at one side, and lay a scrap of paper on each one counted."
+    },
+    {
+     "see": "Chooses something there is none of.",
+     "means": "Zero is a fine answer.",
+     "next": "Say, \"None. Zero. Choose another.\""
+    }
+   ]
+  },
+  "our-counting-page": {
+   "title": "Make a counting page",
+   "materials": "Paper and crayons, plus anything needed for today's way: {stuff}.",
+   "setup": "Your child chooses a number from one to five. You or your child writes it big on the page.",
+   "say": "\"Put that many on your page.\" Today's way is {stuff}. Say the number and the things together, such as \"four leaves\". Keep the page and add others on other days.",
+   "watch": [
+    {
+     "see": "Puts on as many as the number.",
+     "means": "Number and amount go together here.",
+     "next": "Make the page for one more."
+    },
+    {
+     "see": "Goes on until the page is full.",
+     "means": "Your child is enjoying it, and it is their page.",
+     "next": "Count them and change the number to fit."
+    },
+    {
+     "see": "Changes the number.",
+     "means": "Your child has a plan of their own.",
+     "next": "Write the new number."
+    },
+    {
+     "see": "Wants to do it all day.",
+     "means": "A whole book is on the way.",
+     "next": "Tape the pages together."
+    }
+   ],
+   "safety": "Wash hands after handling leaves. Use only washable paint. Keep small things away from a child under 3 or one who puts things in their mouth."
+  },
+  "dots-to-number": {
+   "title": "Dots to numbers",
+   "about": "This checks whether your child can count up to five dots and pick the written number that matches."
+  }
+ }
+}

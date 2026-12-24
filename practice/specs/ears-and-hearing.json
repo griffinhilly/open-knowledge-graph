@@ -1,0 +1,377 @@
+{
+ "topic": "ears-and-hearing",
+ "understand": {
+  "how": "sound makes the air shake; the ear catches it, tiny parts inside shake too, and a message goes to the brain",
+  "inside": "the part you see is only the outside; the parts that hear are deep inside the head",
+  "far": "the same sound is fainter further away",
+  "loud": "very loud sound can harm the inside of the ear for good: turn it down, move away, or wear ear protectors",
+  "people": "some people hear little or nothing | they may use sign language, hearing aids, implants, writing or pictures"
+ },
+ "can": {
+  "where": {
+   "claim": "recognize",
+   "does": "points to where a sound comes from without looking"
+  },
+  "catch": {
+   "claim": "explain",
+   "does": "notices what a hand behind the ear does to a sound"
+  },
+  "shake": {
+   "claim": "explain",
+   "does": "feels that a thing making sound is shaking"
+  },
+  "far": {
+   "claim": "explain",
+   "does": "finds where a quiet sound fades, and says whether it is still going"
+  },
+  "loud": {
+   "claim": "transfer",
+   "does": "finds ways to help a toy when sound is too loud"
+  },
+  "other": {
+   "claim": "produce",
+   "does": "gets a message across with no voice"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "point-to-the-sound",
+   "can": "where",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sound": [
+      "tap two wooden spoons together softly",
+      "crumple a sheet of paper",
+      "hum quietly"
+     ],
+     "from": [
+      "from the left and the right",
+      "from near the floor and from up high",
+      "from in front and from behind"
+     ]
+    }
+   },
+   "materials": "a quiet room | a sheet of paper, if you crumple one | two wooden spoons to carry and tap together, if you tap",
+   "setup": "child sits in the middle with eyes closed or covered by their own hands | you tiptoe to a new place each time | about six turns, mixed up",
+   "ask": "say: point to where the sound is | {sound}, {from}, an arm's length or more away | child opens eyes to check each time | then swap: child makes the sound and you point",
+   "watch": [
+    {
+     "see": "points to the correct place, or close to it, each time",
+     "means": "may be able to tell where a sound comes from",
+     "next": "try from further away, or softer"
+    },
+    {
+     "see": "correct for left and right, off for front and behind or up and down",
+     "means": "those are harder for everybody",
+     "next": "do left and right again, then mix one in"
+    },
+    {
+     "see": "follows your footsteps",
+     "means": "clever, and it is hearing too",
+     "next": "walk about between turns, then stand still before you make the sound"
+    },
+    {
+     "see": "often points to one side only, or does not notice soft sounds",
+     "means": "may be tired, playing, or have a blocked ear | this game is not a hearing test",
+     "next": "ask a doctor about a hearing check if you notice this at other times too"
+    }
+   ],
+   "safety": "soft sounds only, never right beside an ear | child may open eyes at any time"
+  },
+  {
+   "id": "hand-behind-the-ear",
+   "can": "catch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sound": [
+      "a tap running a little",
+      "quiet music from across the room",
+      "somebody reading aloud softly across the room"
+     ],
+     "first": [
+      "hands down first, then hands behind the ears",
+      "hands behind the ears first, then hands down"
+     ]
+    }
+   },
+   "materials": "{sound}",
+   "setup": "sit facing the sound, a few steps away | show how: hand curved like a bowl, held just behind the ear, pushing it forward a little | {first}, a few times each way",
+   "ask": "ask: what changes? | then: what do you think your hand is doing? | usual result: a little louder and clearer with the hands; the hand catches more of the sound, as the outside of the ear does | then turn round, back to the sound: does it still help? | usual result: no, often fainter, because the hand is now in the way of the sound",
+   "watch": [
+    {
+     "see": "says it is louder or clearer",
+     "means": "may notice that shape helps to catch sound",
+     "next": "ask: which animals have big ears that turn?"
+    },
+    {
+     "see": "says it is the same",
+     "means": "the change is small",
+     "next": "use a softer sound, move further away, hold each way longer"
+    },
+    {
+     "see": "covers the ears",
+     "means": "covering makes sound quieter: the opposite, and worth finding",
+     "next": "ask: which way lets more sound in?"
+    },
+    {
+     "see": "makes the hand open and close",
+     "means": "is testing",
+     "next": "ask: what does the sound do each time?"
+    }
+   ],
+   "safety": "nothing goes into the ear, not a finger either | keep the sound soft | child with a hearing aid: a hand near it can make it whistle; if so, stop and choose another card"
+  },
+  {
+   "id": "feel-it-shake",
+   "can": "shake",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "eyes": [
+      "with eyes open",
+      "with eyes closed"
+     ]
+    },
+    "rows": [
+     {
+      "thing": "nothing but your own throats",
+      "make": "you both hum one long note, each with a hand resting lightly on the front of your own neck",
+      "stop": "stop humming",
+      "again": "hum a lower note"
+     },
+     {
+      "thing": "a phone lying on an empty cardboard box",
+      "make": "play music at a middling loudness, fingertips flat on the box",
+      "stop": "pause the music",
+      "again": "turn the music up a little, never loud"
+     },
+     {
+      "thing": "a big metal pot lid held up by its knob",
+      "make": "you tap it once with a wooden spoon, and your child touches the edge very lightly",
+      "stop": "hold the edge tight",
+      "again": "tap the lid again and touch it sooner"
+     }
+    ]
+   },
+   "materials": "{thing} | for the lid, a wooden spoon",
+   "setup": "try it first yourself, to be sure you can feel it | child feels {eyes} | a child who hears little keeps eyes open, to see you and your signs",
+   "ask": "do this: {make} | ask: what do your fingers feel? | then {stop}: what do you feel now? what do you hear? | answer: a buzz or tickle while there is sound, none when it stops; a thing that makes sound is shaking",
+   "watch": [
+    {
+     "see": "says it buzzes, tickles or shakes, and stops with the sound",
+     "means": "may link sound with shaking",
+     "next": "find something else that buzzes: the fridge, a washing machine"
+    },
+    {
+     "see": "feels nothing",
+     "means": "may be pressing too hard, or the sound is too soft",
+     "next": "touch more lightly, or {again}"
+    },
+    {
+     "see": "cares only for the sound",
+     "means": "the sound is the big news",
+     "next": "do it again with the ears resting, only fingers"
+    },
+    {
+     "see": "cannot hear it, or not well",
+     "means": "can feel it all the same",
+     "next": "go by the fingers: on, off, strong, weak"
+    }
+   ],
+   "safety": "lid: tap gently, away from faces | hand rests on the neck, never presses"
+  },
+  {
+   "id": "walk-till-it-fades",
+   "can": "far",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sound": [
+      "a quietly ticking clock or timer",
+      "a phone playing one soft song again and again",
+      "a tap dripping or running a little into a bowl"
+     ],
+     "place": [
+      "along a hallway",
+      "across the biggest room you have",
+      "from one room into the next"
+     ]
+    }
+   },
+   "materials": "{sound}",
+   "setup": "start close to the sound | walk away slowly together, {place}, stopping to listen",
+   "ask": "ask at each stop: can you still hear it? | where it has gone ask: is it still making its sound, do you think? how could we find out? | go back and check | answer: yes; it is too faint here for our ears | you may hear it from further away than your child, or less far; both are fine",
+   "watch": [
+    {
+     "see": "says it is still going, we are too far away",
+     "means": "may know that a sound can go on with nobody hearing it",
+     "next": "ask: how could we hear it from here?"
+    },
+    {
+     "see": "says it stopped",
+     "means": "what we cannot hear seems gone",
+     "next": "leave somebody or a toy to watch it, then go back and look"
+    },
+    {
+     "see": "hears it all the way",
+     "means": "a quiet home or a loud sound",
+     "next": "close a door between: what does the door do?"
+    },
+    {
+     "see": "says yes at every stop",
+     "means": "may be a habit word",
+     "next": "now and then stop the sound in secret, and ask what they hear"
+    }
+   ],
+   "safety": "this is a game, not a hearing test | tap: plastic bowl, stay beside child, empty it at once after | keep doors from closing on fingers | clock or timer: battery cover screwed shut; button battery swallowed, or in an ear or nose: emergency room at once, do not wait for signs, hotline 1-800-498-8666"
+  },
+  {
+   "id": "too-loud-for-bear",
+   "can": "loud",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "a toy bear",
+      "a doll"
+     ]
+    },
+    "rows": [
+     {
+      "noise": "a drill is digging up the street",
+      "help": "move well away; hands over the ears until then"
+     },
+     {
+      "noise": "the music in the headphones is turned all the way up",
+      "help": "turn it down, or take them off and rest"
+     },
+     {
+      "noise": "big fireworks are going off close by",
+      "help": "stay far back or go indoors, and wear ear protectors that fit over the ears"
+     },
+     {
+      "noise": "the hand dryer roars in a small washroom",
+      "help": "ask for a paper towel, step away, hands over the ears"
+     }
+    ]
+   },
+   "materials": "{who}",
+   "setup": "the story: {who} is there, and {noise} | make the noise only a little, with your voice",
+   "ask": "ask: it is too loud for {who}. what could {who} do? show me | then: is there another way? | good ways: {help}",
+   "watch": [
+    {
+     "see": "moves the toy away, turns it down or covers its ears",
+     "means": "may know that we can act when it is too loud",
+     "next": "ask: which way keeps out the most noise?"
+    },
+    {
+     "see": "says tell a grown-up",
+     "means": "a good way, always",
+     "next": "ask: and until the grown-up comes?"
+    },
+    {
+     "see": "makes the noise louder",
+     "means": "noise is exciting",
+     "next": "let {who} say: ouch, too loud; what now?"
+    },
+    {
+     "see": "tells of a noise they fear",
+     "means": "has trusted you with it",
+     "next": "agree on a sign they can use next time, and go away from the noise together"
+    }
+   ],
+   "safety": "no real loud noise | small ear plugs are a choking risk; for young children use protectors that cover the ear"
+  },
+  {
+   "id": "no-voice-message",
+   "can": "other",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "how": [
+      "from across the room",
+      "close together on the floor",
+      "with paper and a crayon beside you"
+     ]
+    },
+    "rows": [
+     {
+      "message": "Come here, please"
+     },
+     {
+      "message": "I am thirsty"
+     },
+     {
+      "message": "Stop and wait"
+     },
+     {
+      "message": "Look, a bird up there"
+     },
+     {
+      "message": "It is time to go to bed"
+     }
+    ]
+   },
+   "materials": "none, or paper and a crayon",
+   "setup": "close by, whisper or show child one message: {message} | then take your places: {how} | wave to get each other's attention",
+   "ask": "say: tell it to me with no voice and no sound | adult does only what the signs tell, as if you had never heard the message | then you send a new one, and child guesses | after, say: many people who do not hear talk with their hands in sign language, which is a whole language",
+   "watch": [
+    {
+     "see": "uses hands, face or a picture",
+     "means": "may know that messages can go by eye",
+     "next": "make it harder: say who, or when"
+    },
+    {
+     "see": "moves the lips without a sound",
+     "means": "partly works | some people do read lips, and it is hard",
+     "next": "ask: what could your hands do?"
+    },
+    {
+     "see": "says it aloud",
+     "means": "voice is the habit",
+     "next": "smile, finger on your lips, try again"
+    },
+    {
+     "see": "already signs, or has a device or cards",
+     "means": "has a strong way of talking",
+     "next": "ask them to teach you this one"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  }
+ ],
+ "left_out": {
+  "which sound was that, what made it": "covered by environmental sounds",
+  "loud or quiet, high or low, sound or silence": "each has its own topic",
+  "putting things in ears": "a list of things not to put in could give ideas | the adult rule is in the lesson",
+  "ear covering as a hearing test": "only a trained person can test hearing",
+  "names of the inner parts": "later"
+ }
+}

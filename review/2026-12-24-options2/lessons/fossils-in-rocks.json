@@ -1,0 +1,11 @@
+{
+ "id": "fossils-in-rocks",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"It is softer, so animals could dig into it\"",
+   "new": "    - \"It is softer, so animals could easily dig into it\"",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

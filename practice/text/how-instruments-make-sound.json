@@ -1,0 +1,180 @@
+{
+ "title": "How instruments make sound",
+ "intro": "Instruments sound because something shakes very fast, such as a skin, a string, metal, wood or the air inside. The word for this is vibrate, and when the shaking stops, the sound soon stops.",
+ "errors": {},
+ "tasks": {
+  "wobbling-ruler": {
+   "title": "The wobbling ruler",
+   "materials": "A plastic or wooden ruler that bends, about 30 cm or 12 inches long, and a firm table.",
+   "setup": "Lay the ruler flat on the table, with a bit less than half of it out past the edge. Press the other end down hard, close to the edge. Try it first yourself: you want a twang. If you hear only rattling, press harder. If you hear nearly nothing, let less stick out.",
+   "say": "Ask your child to {first}. Your child gives the free end {push} down and lets go. Ask, \"What did it do? What did you hear?\" Your child may show it with a hand. The answer: the end goes up and down very fast, and that makes the sound. Then ask, \"How can we make it stop?\" A finger on it stops both.",
+   "watch": [
+    {
+     "see": "Shows or says that it wobbles or shakes.",
+     "means": "Your child is linking something moving to the sound.",
+     "next": "Ask, \"What else here could we make wobble?\""
+    },
+    {
+     "see": "Says it looks blurry, or like two rulers.",
+     "means": "That is a true sight. It goes too fast for our eyes.",
+     "next": "Let more stick out. The wobble is slower and easier to see, though quieter."
+    },
+    {
+     "see": "Says the table made the sound.",
+     "means": "This is partly right. The ruler shakes the table too.",
+     "next": "Lay a hand on the table while it twangs."
+    },
+    {
+     "see": "Pushes hard to be loud.",
+     "means": "Your child wants a bigger sound.",
+     "next": "Say, \"Little pushes. The ruler does the rest.\""
+    },
+    {
+     "see": "Gets no twang.",
+     "means": "The ruler is loose or too long. It is no mistake by your child.",
+     "next": "Press closer to the edge and let less stick out."
+    }
+   ],
+   "safety": "Hold the ruler down the whole time. Use a plastic or wooden ruler that bends, with no cracks, and never a metal one. Keep faces well back from the end. Push it down a little, never far.",
+   "values": {
+    "listen with your eyes closed, then watch": "listen with eyes closed, then watch"
+   }
+  },
+  "jumping-paper": {
+   "title": "The jumping paper",
+   "materials": "An empty, closed box of thin cardboard, such as a cereal box. A strip of paper as long as your finger, folded in the middle like a tent. A wooden spoon, if you use one.",
+   "setup": "Lay the box flat and stand the paper tent on it. Try it first yourself. If the tent does not move, tap nearer to it or take a thinner box.",
+   "say": "\"We will not touch the tent.\" \"What will it do when I tap the box?\" Let your child guess. Tap beside the tent with {tool}, {a}, then {b}. Ask, \"What made the tent move?\" The answer: the tap shakes the box, and the box shakes the tent. A firmer tap makes a bigger shake and a louder sound. Then your child taps.",
+   "watch": [
+    {
+     "see": "Says the box shook, bounced or wobbled.",
+     "means": "Your child sees what lies between the tap and the jump.",
+     "next": "Ask, \"Is a real drum like that? What shakes there?\""
+    },
+    {
+     "see": "Says \"you did it\" or \"the tapping\".",
+     "means": "That is right, and one step is missing.",
+     "next": "Lay your child's hand on the box while you tap, and ask, \"What do you feel?\""
+    },
+    {
+     "see": "Says it was wind or blowing.",
+     "means": "That is a sensible idea, because air can move paper.",
+     "next": "Test it: tap the side of the box, low down and far from the tent, where no wind can reach. If the tent still moves, the box shook it. If it does not, tap a bit more firmly."
+    },
+    {
+     "see": "Says it is magic, or just laughs.",
+     "means": "Surprise comes first.",
+     "next": "Do it again slowly, and let your child be the one who taps."
+    },
+    {
+     "see": "Knocks the tent off.",
+     "means": "Tapping close by is hard.",
+     "next": "Mark a spot for the hand."
+    }
+   ],
+   "safety": "Tap, do not bang, and keep it away from ears. Use the spoon only on the box."
+  },
+  "ear-on-the-wood": {
+   "title": "Ear on the wood",
+   "materials": "{wood}, clean and dry.",
+   "setup": "Keep your hand an arm's length from your child's head. Use a quiet room. Try it first yourself to hear how soft it can be.",
+   "say": "With your child sitting up, make {noise} on the wood. Then your child lays one ear on the wood, and you do the same again, just as softly. Ask, \"What was different?\" The answer: with the ear on the wood it is clearer and seems louder, because the shaking comes through the wood. Then change places.",
+   "watch": [
+    {
+     "see": "Says it is louder or closer with the ear down.",
+     "means": "Your child hears that wood carries sound.",
+     "next": "Ask, \"What else could carry it?\" Try a cushion, which carries much less."
+    },
+    {
+     "see": "Hears no difference.",
+     "means": "It may have been too loud the first time, or the room is noisy.",
+     "next": "Scratch so softly that sitting up you hardly hear it."
+    },
+    {
+     "see": "Looks at your finger.",
+     "means": "Your child wants to know what you do.",
+     "next": "That is fine. Then try with eyes closed."
+    },
+    {
+     "see": "Starts to tap hard.",
+     "means": "Your child wants to be heard.",
+     "next": "Say, \"Tiny ones only. Somebody has an ear there.\""
+    }
+   ],
+   "safety": "Never bang or knock hard while an ear is on the wood. Nothing goes into the ear. If your child has a hearing aid, leave this card out, because it can whistle when something is close to it. This is a game, not a hearing test.",
+   "values": {
+    "a wooden table": "A wooden table",
+    "a wooden floor": "A wooden floor",
+    "a wooden bench": "A wooden bench"
+   }
+  },
+  "long-end-short-end": {
+   "title": "Long end, short end",
+   "materials": "A plastic or wooden ruler that bends, about 30 cm or 12 inches long, and a firm table.",
+   "setup": "Press the ruler flat, close to the edge. Try both lengths first. At the start, {start} sticks out.",
+   "say": "Your child pushes the free end down a little and lets go, twice. Say, \"Now we change how much sticks out.\" This time it will be {then}. Ask, \"What will the sound do?\" Your child guesses, then tries. Show the change with {show}. What happens is that {result}. Go back and forth a few times.",
+   "watch": [
+    {
+     "see": "Hears the change and shows it.",
+     "means": "Your child notices higher and lower, or quicker and slower.",
+     "next": "Ask, \"Can we find one in between?\""
+    },
+    {
+     "see": "Says \"louder\" or \"bigger\".",
+     "means": "High and loud get mixed up easily.",
+     "next": "Sing the two sounds one after the other, both quietly."
+    },
+    {
+     "see": "Says only \"different\".",
+     "means": "Your child hears it. The word comes later.",
+     "next": "Slide your voice from one to the other."
+    },
+    {
+     "see": "Guessed something else.",
+     "means": "A guess is for testing.",
+     "next": "Say, \"Now we know. What if it is in between?\""
+    },
+    {
+     "see": "Gets only rattling.",
+     "means": "The ruler is loose. It is no mistake by your child.",
+     "next": "Press harder and closer to the edge."
+    }
+   ],
+   "safety": "Hold the ruler down the whole time. Use a plastic or wooden ruler that bends, with no cracks, and never a metal one. Keep faces well back from the end. Push it down a little, never far."
+  },
+  "be-the-part-that-shakes": {
+   "title": "Be the shaking part",
+   "materials": "Nothing. Have a picture or a sound of the instrument ready if your child has never met it.",
+   "setup": "The thing is {thing}. Say what it is and act out how it is played.",
+   "say": "\"I am the player. You are {thing}.\" Pretend to play. Ask, \"What did I do?\" The answer: the player {does}. Then ask, \"Which part of you shakes? Be that part.\" The answer: {shakes}. Then change places.",
+   "watch": [
+    {
+     "see": "Shows or names a part that shakes.",
+     "means": "Your child is looking for what moves.",
+     "next": "Ask, \"How would it stop?\""
+    },
+    {
+     "see": "Tells only what the player does.",
+     "means": "That is the first half, which is easy to see.",
+     "next": "Say, \"Yes. Then which bit goes wobble?\""
+    },
+    {
+     "see": "Says the sound sits inside and comes out.",
+     "means": "This is a common idea.",
+     "next": "Ask, \"Where is it when nobody plays?\" Let your child feel their throat very lightly, with and without a hum."
+    },
+    {
+     "see": "Says there is nothing in there, for the flute.",
+     "means": "Air cannot be seen, so this is good thinking.",
+     "next": "Blow on the back of a hand to show that something is there."
+    },
+    {
+     "see": "Says it has a button or a battery.",
+     "means": "That is true for some instruments.",
+     "next": "Say, \"Then a loudspeaker does the shaking.\""
+    }
+   ],
+   "safety": "Keep this to pretend play."
+  }
+ }
+}

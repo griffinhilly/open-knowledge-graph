@@ -22,46 +22,64 @@ status: validated
 # Rivers, Lakes, and Oceans
 
 ## Core Idea
-Water on Earth is found in three main places: rivers, lakes, and oceans. Rivers are flowing water that moves downhill across the land, often starting from mountains or springs and ending in a lake or ocean. Lakes are large bodies of still water surrounded by land. Oceans are the enormous saltwater bodies that cover most of Earth's surface. Together, these water bodies are connected through the water cycle and play essential roles in weather, climate, and supporting life.
+We see water in rivers, lakes and the ocean. Much more fresh water is frozen as ice or hidden in the ground. A river runs downhill, from a spring, a lake or melting ice to a lake or the sea. A lake is water with land all round. It does not run one way like a river, but wind and streams keep it moving. The ocean is salty and covers most of the Earth. All are linked. Water dries up from the sea, falls as rain and runs back.
 
 ## How It's Best Learned
-Use maps and globes to locate major rivers, lakes, and oceans. Build a simple landscape model with clay to show how water flows downhill from high ground into rivers and lakes. Compare freshwater (rivers and most lakes) to saltwater (oceans) using taste-safe salt experiments. Visit a local stream, lake, or coastline if possible.
+1. Crumple thick paper into mountains in a tray, color the ridges and spray it. Where do rivers and lakes form?
+2. Find a river on a map. Follow it from the thin lines to the thick one, to the lake or the sea. Which way does it run? How do you know?
+3. Let a drop of tap water and a drop of salt water dry on a dark plate. What is left? Do not taste.
+4. Ask a grown-up where the rain from your street goes. Stay off the road and away from drains.
+
+Stuck on the direction? Look for where small streams join, for mountains, and for the sea. Never go by up and down on the page.
+
+**Water safety.** Rivers, lakes and the sea only with a grown-up within reach; stay out of fast, deep or muddy water and off ice. A stream that looks calm can be deep, cold or strong; do not walk or drive through flood water. Thunder, or a dark tower of cloud: out of the water at once and into a building or a closed car with a metal roof, never under a tree; wait until 30 minutes after the last thunder.
+
+**At the tray.** Wipe up water; plain water only in the spray bottle, not a bottle that held a cleaner. Marker caps: choking risk for a child under 3 or one who mouths things.
+
+**Maps.** A map on a screen: a grown-up opens it; do not type your address.
 
 ## Common Misconceptions
-- Rivers flow from bottom to top on a map. Rivers flow downhill -- direction on a map does not indicate uphill or downhill.
-- Lake water does not move. Lake water circulates due to wind, temperature changes, and inflows/outflows.
-- The ocean is one single body of water. While all oceans are connected, we name five major oceans (Pacific, Atlantic, Indian, Southern, Arctic) based on geography.
+- Rivers run south, or down the page of a map. (They run downhill, in any direction. The Nile runs north.)
+- Lake water does not move. (Wind, warmth and streams keep it moving.)
+- The five oceans are cut off from one another. (There is one ocean. People have named its parts: Pacific, Atlantic, Indian, Southern and Arctic.)
+- Rain from the sea is salty. (Only the water goes into the air; the salt stays.)
 
 ## Questions
 
 ```yaml
-- question: "What makes rivers different from lakes?"
+- question: "What makes a river different from a lake?"
   type: multiple-choice
   options:
-    - "Rivers are made of a different kind of water"
-    - "Rivers are flowing water that moves across the land, while lakes are standing water surrounded by land"
-    - "Lakes are always bigger than rivers"
-    - "Rivers are saltwater and lakes are freshwater"
+    - "A river is always bigger than a lake"
+    - "A river flows downhill in one direction"
+    - "A river is salty and a lake is not"
+    - "A river is made by people"
   answer: 1
-  explanation: "The key difference is movement. Rivers are flowing water -- they have a current that carries water from higher ground to lower ground, eventually reaching a lake or the ocean. Lakes are bodies of standing water (though they have gentle currents, they are not flowing in one direction like a river). Both rivers and most lakes contain freshwater."
+  explanation: "A river runs from high ground to low ground. A lake fills a low place and has land all round. Its water moves too, but not all one way. Most rivers and most lakes are fresh."
 
 - question: "Oceans cover most of Earth's surface."
   type: true-false
   answer: true
-  explanation: "About 71% of Earth's surface is covered by ocean water. That means if you could see Earth from space, you would see far more blue (water) than green or brown (land). The ocean is the largest feature on our planet, and it plays a crucial role in weather, climate, and supporting life."
+  explanation: "About 71 percent of the Earth is under water, and nearly all of it is ocean. From space you see far more blue than green or brown."
 
 - question: "Where does the water in a river come from, and where does it go?"
   type: short-answer
-  answer: "River water comes from rain and melting snow that collects on high ground and flows downhill. Small streams join together to form larger rivers. Eventually, most rivers flow into a lake or the ocean. The water then evaporates, forms clouds, falls as rain or snow again, and the cycle continues."
-  explanation: "Rivers are a visible part of the water cycle -- they carry water from where it falls as precipitation to where it collects in lakes and oceans. Understanding this connection reinforces the water cycle and introduces the concept of watersheds."
+  answer: "It comes from rain, melting snow and water in the ground. Small streams join and run downhill to a lake or the sea. There water dries up into the air and falls as rain or snow again."
+  explanation: "All the land whose rain runs to one river is its watershed."
 ```
 
 ## Explainer
 
-Look at a globe or a map of Earth and the first thing you notice is **blue** -- water covers most of our planet. That water is found in three main types of bodies: rivers, lakes, and oceans. Each one plays a different role, and together they form the water network that keeps Earth alive.
+From space the Earth is mostly blue. Here is a closer look.
 
-**Rivers** are water in motion. They start in high places -- mountaintops, hills, or underground springs -- and flow downhill, always downhill, following the pull of gravity. Small streams trickle together to form creeks, creeks join to become rivers, and rivers can grow enormous. The Mississippi River, for example, gathers water from streams across nearly half of the United States and carries it to the Gulf of Mexico. Rivers are important because they carry freshwater across the land, providing water for plants, animals, and human cities along their banks.
+**Rivers** always run downhill. A river begins at its **source** and ends at its **mouth**. A smaller river that joins it is a **tributary**. The river runs over its **bed**, between two **banks**. At the sea it slows and drops its mud, which may build new land called a **delta**.
 
-**Lakes** are bodies of water surrounded by land. Unlike rivers, lakes do not flow in one direction -- they sit in low spots in the landscape where water has collected. Some lakes are formed by rivers that flow into basins with no easy outlet. Others were carved by glaciers long ago. Most lakes contain **freshwater**, which is the water people, animals, and plants need to survive. Some lakes, like the Great Salt Lake in Utah, are salty because water flows in but can only leave by evaporation, leaving dissolved salts behind.
+All the land whose rain runs to one river is its **watershed**. The watershed of the Mississippi covers about two fifths of the lower 48 states.
 
-**Oceans** are the giants. They are vast bodies of **saltwater** that cover about 71% of Earth's surface. Although we give them different names -- Pacific, Atlantic, Indian, Southern, and Arctic -- they are all connected into one global ocean. The ocean is critically important for weather: the sun heats the ocean surface, causing evaporation that puts water vapor into the air, which eventually forms clouds and brings rain to the land. Without the ocean, there would be far less rain and most of the land would be desert.
+Up on a map is not uphill. The Nile runs north. And between rains, water in the ground keeps feeding a river.
+
+**Lakes** fill low places. Glaciers carved some of them. People make some with a dam, and such a lake is a **reservoir**. Most lakes are fresh. The Great Salt Lake has no way out. Its water dries up, and the salt stays.
+
+**The ocean** covers about 7 tenths of the Earth. It has five names: Pacific, Atlantic, Indian, Southern and Arctic. Yet it is all one ocean. The sun warms it, and water rises from it as a gas. Clouds form and bring rain to the land.
+
+What goes into a street drain can reach a stream, a river and the sea. So only rain belongs in it.

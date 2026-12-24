@@ -1,0 +1,155 @@
+{
+ "title": "Living things of one cell",
+ "intro": "Your child is learning that some living things are one single cell that does everything: it feeds, gets oxygen, reacts, grows and divides.",
+ "errors": {
+  "adds-in-place-of-doubling": {
+   "means": "Your child may be adding in place of doubling.",
+   "next": "Draw it: each dot becomes two."
+  },
+  "expects-a-parent-that-stays": {
+   "means": "Your child may be thinking of animals and their young, and look for a mother beside the two new ones.",
+   "next": "Draw the split and ask, \"Is anything left over?\""
+  },
+  "thinks-all-germs-harm": {
+   "means": "Your child may know germs only from being ill.",
+   "next": "Say, \"Yogurt, cheese and good soil need them.\""
+  },
+  "thinks-any-cell-can-live-alone": {
+   "means": "Your child may not see that body cells depend on each other.",
+   "next": "Ask, \"Who brings food to a skin cell?\""
+  },
+  "thinks-one-cell-is-not-enough": {
+   "means": "Your child may think that life needs a mouth, lungs or a brain.",
+   "next": "Ask, \"How far must food travel inside something so small?\""
+  },
+  "thinks-tiny-means-one-cell": {
+   "means": "Your child may be going by size.",
+   "next": "Ask, \"Does it have legs and eyes? They are built of cells.\""
+  },
+  "trusts-the-bare-eye": {
+   "means": "Your child may think what cannot be seen is not there. This is natural.",
+   "next": "Ask, \"What did people think before there were microscopes?\""
+  }
+ },
+ "lines": {
+  "how-many-cells": "Is it one single cell, or many cells? Tap one. Then tap the check mark.",
+  "how-many-cells.one": "One cell does everything: it feeds, grows, reacts and divides.",
+  "how-many-cells.many": "It may be small, but it has different parts built of many cells.",
+  "one-cell-why.split": "Where is the old one? Tap one. Then tap the check mark.",
+  "one-cell-why.split.why": "No part is left over. The one cell became two.",
+  "one-cell-why.doubling": "How many are there after one hour? Tap one. Then tap the check mark.",
+  "one-cell-why.doubling.why": "It goes 1, 2, 4, 8. That is three doublings in one hour.",
+  "one-cell-why.yogurt": "What does this show? Tap one. Then tap the check mark.",
+  "one-cell-why.yogurt.why": "People have used them for thousands of years to make food.",
+  "one-cell-why.washing": "So why do we wash our hands? Tap one. Then tap the check mark.",
+  "one-cell-why.washing.why": "Nobody can see which ones are there. So we wash before eating and after the toilet.",
+  "one-cell-why.bubble-alga": "What does this show? Tap one. Then tap the check mark.",
+  "one-cell-why.bubble-alga.why": "Most single cells are too small to see, but there are giants.",
+  "one-cell-why.bump": "What does this show? Tap one. Then tap the check mark.",
+  "one-cell-why.bump.why": "The cell itself notices the bump and beats its hairs the other way.",
+  "one-cell-why.no-lungs": "How does it get oxygen? Tap one. Then tap the check mark.",
+  "one-cell-why.no-lungs.why": "It is so small that oxygen from the water seeps in through the membrane fast enough.",
+  "one-cell-why.skin-cell": "Who can go on living there? Tap one. Then tap the check mark.",
+  "one-cell-why.skin-cell.why": "A skin cell has one job and needs the rest of the body. An amoeba does all the jobs.",
+  "one-cell-why.clear-drop": "What can you say about it? Tap one. Then tap the check mark.",
+  "one-cell-why.clear-drop.why": "Most single cells cannot be seen without a microscope. Never drink pond water."
+ },
+ "tasks": {
+  "one-cell-or-many": {
+   "title": "One cell or many",
+   "about": "This checks whether your child can tell one-celled from many-celled."
+  },
+  "one-cell-does-it-all": {
+   "title": "One cell, all jobs",
+   "about": "This checks whether your child can explain how one cell can manage alone."
+  },
+  "wake-the-yeast": {
+   "title": "Wake the yeast",
+   "materials": "Two teaspoons of dry baker's yeast, sugar, salt, two tall plastic cups, water that feels lukewarm on your wrist and a spoon.",
+   "setup": "Cup one: half a cup of lukewarm water, one teaspoon of sugar, one teaspoon of yeast. Cup two: the same, but with {b}. Stir both and stand them on a tray. Leave both open.",
+   "say": "\"Each grain of yeast is a very great number of sleeping cells. How could we find out whether they are alive? What would they do?\" Look after 10, 15 and 20 minutes. Usual result: {res}. Answer: {mean}. Ask, \"What shows that something alive is at work here? What else could make bubbles? How could you check?\" Try one more cup with sugar and no yeast.",
+   "watch": [
+    {
+     "see": "Asks for a cup without yeast to compare.",
+     "means": "Your child thinks like a scientist.",
+     "next": "Make it: warm water and sugar only. Nothing rises."
+    },
+    {
+     "see": "Says it is alive because it bubbles.",
+     "means": "This is a clue, not a proof: soda bubbles too.",
+     "next": "Ask, \"What does it need so that it goes on?\" Food and warmth."
+    },
+    {
+     "see": "Nothing rises in any cup.",
+     "means": "The yeast may be old, or the water was too hot or too cold.",
+     "next": "Try a fresh packet and lukewarm water."
+    },
+    {
+     "see": "Thinks the foam is the yeast itself, growing.",
+     "means": "Partly: it is gas in bubbles, and the cells between them are too small to see.",
+     "next": "Say, \"The same gas makes bread rise.\""
+    }
+   ],
+   "safety": "Water lukewarm, never hot. Never close the cup, a jar or a bottle with working yeast in it: gas can burst it. Do not drink it. Wheat or yeast allergy: skip this one. Wipe up spills, wash hands after."
+  },
+  "two-four-eight": {
+   "title": "Two, four, eight",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw one dot: one bacterium, in warm food with plenty to eat. It divides every {min}.",
+   "say": "\"How many are there after one step? After two? After three?\" Go on in a table: 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024. Ask before you go on, \"After how many steps are there more than a thousand? Make a guess.\" The answer is ten steps, so {ten}. Then ask, \"Why is the world not full of them?\" Food runs out, waste builds up, others eat them and cold slows them. Ask, \"So what does a refrigerator do?\"",
+   "watch": [
+    {
+     "see": "Sees that it doubles each time.",
+     "means": "Your child may understand why food left in the warm goes bad so fast.",
+     "next": "Ask, \"How many after 20 steps?\" About a million."
+    },
+    {
+     "see": "Adds one or two each time.",
+     "means": "Your child may take it for counting on.",
+     "next": "Draw every dot splitting: each one becomes two."
+    },
+    {
+     "see": "Is worried about germs.",
+     "means": "Some children are.",
+     "next": "Say, \"Most do no harm, and cold, heat and soap work well.\""
+    },
+    {
+     "see": "Makes a slip in the numbers.",
+     "means": "Big numbers are hard.",
+     "next": "That is fine. Check with a calculator."
+    }
+   ],
+   "values": {
+    "1 hour": "hour"
+   }
+  },
+  "one-worker-many-jobs": {
+   "title": "One cell, many jobs",
+   "materials": "Paper and a pencil.",
+   "setup": "Make a table with three columns: job, a dog and {who}. Put the jobs down the side: get food, get oxygen, move, get rid of waste, make more of its kind.",
+   "say": "\"Who does this job in a dog?\" Fill in the dog first: mouth and stomach, lungs, legs, kidneys, a pair of dogs. \"Then who does it in {who}?\" One cell does them all. How it gets food: it {eat}. Moving: it {move}. Oxygen and waste pass through the membrane. To make more, it divides in two. Ask, \"What is good about being one cell? What is good about being many?\"",
+   "watch": [
+    {
+     "see": "Says one cell does everything, many cells can share the work.",
+     "means": "Your child may have the main idea.",
+     "next": "Ask, \"What happens to a dog's heart cell that is left alone?\" It dies; it is made for one job."
+    },
+    {
+     "see": "Gives the cell a tiny mouth and tiny lungs.",
+     "means": "Your child may think that each job needs an organ.",
+     "next": "Ask, \"How thick is it? How far must oxygen go?\""
+    },
+    {
+     "see": "Says simple means worse.",
+     "means": "This is a common idea.",
+     "next": "Say, \"Single cells were here first, and they live nearly everywhere.\""
+    },
+    {
+     "see": "Draws a face on it.",
+     "means": "That is fun.",
+     "next": "Then ask, \"Which part of your drawing is real?\""
+    }
+   ]
+  }
+ }
+}

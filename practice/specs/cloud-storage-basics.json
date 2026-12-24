@@ -1,0 +1,535 @@
+{
+ "topic": "cloud-storage-basics",
+ "understand": {
+  "place": "an online folder lies on computers that a company runs in large buildings",
+  "reach": "you can reach it from many devices, but mostly only while you are online",
+  "link": "a link leads to the one shared file; a file sent along is a copy of its own",
+  "rights": "some people may only look, others may change; whoever has an open link can pass it on",
+  "room": "the room is limited, and a mirrored folder repeats what you erase"
+ },
+ "can": {
+  "copy": {
+   "claim": "recognize",
+   "does": "tells a way to one shared file from a copy of its own"
+  },
+  "what": {
+   "claim": "transfer",
+   "does": "says what happens to an online file in a new case"
+  },
+  "play": {
+   "claim": "produce",
+   "does": "acts out what each person can see and do"
+  },
+  "who": {
+   "claim": "explain",
+   "does": "decides who may see or change something, and says why"
+  },
+  "try": {
+   "claim": "produce",
+   "does": "puts a practice file online and finds it again"
+  }
+ },
+ "errors": {
+  "every-copy-follows": {
+   "looks": "thinks that a copy changes with the first one",
+   "suggests": "may see all copies as one thing",
+   "next": "write a list twice on paper, change one: what does the other say?"
+  },
+  "link-is-a-copy": {
+   "looks": "thinks that a link holds the old list",
+   "suggests": "a link looks like something you give away",
+   "next": "say: a link is like an address; whoever goes there sees what is there now"
+  },
+  "it-is-inside-the-device": {
+   "looks": "thinks that the file is in this device",
+   "suggests": "that is where you see it",
+   "next": "ask: could you see it on another device too?"
+  },
+  "forgets-the-internet": {
+   "looks": "thinks that it opens anywhere",
+   "suggests": "at home it always works",
+   "next": "ask: how does it get from their computer to you?"
+  },
+  "one-word-is-enough": {
+   "looks": "thinks that only the first person can use the link",
+   "suggests": "you gave it to one person",
+   "next": "ask: what can this person do with a link?"
+  },
+  "look-is-change": {
+   "looks": "mixes up looking and changing",
+   "suggests": "both begin with opening it",
+   "next": "ask: may you write in a book of the library?"
+  },
+  "another-guess": {
+   "looks": "picks something that does not fit",
+   "suggests": "may be a guess",
+   "next": "draw the file and all who can reach it"
+  }
+ },
+ "lines": {
+  "later": "later you change your list. do the others see the change?",
+  "later.same": "everybody looks at the one list online, so everybody sees the change",
+  "later.own": "they hold a copy from before; it does not know what you do now",
+  "later.link": "the email or the paper carries only the way to the list, not the list itself",
+  "on.where": "where is it stored?",
+  "on.where.why": "cloud is only a word for it; they are real computers in large buildings",
+  "on.broken": "can you see them again?",
+  "on.broken.why": "the files are not in the tablet; a grown-up signs in on another device",
+  "on.train": "can you open it now?",
+  "on.train.why": "the story has to come over the internet; some services can store a copy on the device beforehand",
+  "on.look": "what can she do?",
+  "on.look.why": "whoever may only look cannot type in it; the owner can change it",
+  "on.write": "who sees that the page is gone?",
+  "on.write.why": "there is one story for all; many services keep older versions, so ask the owner to look there",
+  "on.pass": "can Cleo open the album?",
+  "on.pass.why": "an open link works for everybody who gets it; the owner can limit it to named people",
+  "on.off": "what about the photo Ben has?",
+  "on.off.why": "the link is closed now; what was downloaded before stays with him",
+  "on.match": "what about the ten photos on the laptop?",
+  "on.match.why": "matching works for erasing too; look in the online bin soon, many services empty it after some weeks",
+  "on.full": "what makes the most room?",
+  "on.full.why": "videos are far larger than letters; ask the owner before anything goes, and keep a copy of what matters",
+  "on.two": "how many pages are there in the end?",
+  "on.two.why": "both write in one page and see each other write"
+ },
+ "tasks": [
+  {
+   "id": "do-they-see-the-change",
+   "can": "copy",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "later",
+    "groups": {
+     "same": "yes, it is the same list",
+     "own": "no, theirs stays old"
+    },
+    "items": [
+     {
+      "t": "You sent them a link to the list",
+      "g": "same",
+      "e": {
+       "own": "link-is-a-copy"
+      },
+      "w": "link"
+     },
+     {
+      "t": "The class opens it in the shared folder",
+      "g": "same",
+      "e": {
+       "own": "link-is-a-copy"
+      }
+     },
+     {
+      "t": "You and Ben write in one online page",
+      "g": "same",
+      "e": {
+       "own": "link-is-a-copy"
+      }
+     },
+     {
+      "t": "Grandma opens the list by your link",
+      "g": "same",
+      "e": {
+       "own": "link-is-a-copy"
+      }
+     },
+     {
+      "t": "The link is in an email from last week",
+      "g": "same",
+      "e": {
+       "own": "link-is-a-copy"
+      },
+      "w": "link"
+     },
+     {
+      "t": "You printed the link on a poster",
+      "g": "same",
+      "e": {
+       "own": "link-is-a-copy"
+      },
+      "w": "link"
+     },
+     {
+      "t": "You read it on the tablet, signed in as before",
+      "g": "same",
+      "e": {
+       "own": "link-is-a-copy"
+      }
+     },
+     {
+      "t": "Your team has the online page open right now",
+      "g": "same",
+      "e": {
+       "own": "link-is-a-copy"
+      }
+     },
+     {
+      "t": "They come back to the shared page tomorrow",
+      "g": "same",
+      "e": {
+       "own": "link-is-a-copy"
+      }
+     },
+     {
+      "t": "You told them where the shared list is online",
+      "g": "same",
+      "e": {
+       "own": "link-is-a-copy"
+      }
+     },
+     {
+      "t": "You sent the list along in an email",
+      "g": "own",
+      "e": {
+       "same": "every-copy-follows"
+      }
+     },
+     {
+      "t": "They printed the shared page yesterday",
+      "g": "own",
+      "e": {
+       "same": "every-copy-follows"
+      }
+     },
+     {
+      "t": "You gave them a USB drive with the list",
+      "g": "own",
+      "e": {
+       "same": "every-copy-follows"
+      }
+     },
+     {
+      "t": "They took a photo of your screen",
+      "g": "own",
+      "e": {
+       "same": "every-copy-follows"
+      }
+     },
+     {
+      "t": "They wrote it down by hand",
+      "g": "own",
+      "e": {
+       "same": "every-copy-follows"
+      }
+     },
+     {
+      "t": "They used your link, then stored a file of their own",
+      "g": "own",
+      "e": {
+       "same": "every-copy-follows"
+      }
+     },
+     {
+      "t": "They made a copy under a new name",
+      "g": "own",
+      "e": {
+       "same": "every-copy-follows"
+      }
+     },
+     {
+      "t": "You copied it onto their laptop in May",
+      "g": "own",
+      "e": {
+       "same": "every-copy-follows"
+      }
+     },
+     {
+      "t": "You mailed them the list on paper",
+      "g": "own",
+      "e": {
+       "same": "every-copy-follows"
+      }
+     },
+     {
+      "t": "They saved the file from your message",
+      "g": "own",
+      "e": {
+       "same": "every-copy-follows"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-happens-online",
+   "can": "what",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "on",
+    "items": [
+     {
+      "id": "where",
+      "show": "A photo is in an online folder. You see it on your tablet.",
+      "a": "on large computers that a company runs somewhere",
+      "no": {
+       "only inside this tablet": "it-is-inside-the-device",
+       "in the clouds above your town": "another-guess"
+      }
+     },
+     {
+      "id": "broken",
+      "show": "Your tablet breaks. Your drawings were in an online folder of your family.",
+      "a": "yes, on another device, after signing in",
+      "no": {
+       "no, they were in the tablet": "it-is-inside-the-device",
+       "only when this tablet has been mended": "it-is-inside-the-device"
+      }
+     },
+     {
+      "id": "train",
+      "show": "On a train there is no internet. Your story is only in an online folder.",
+      "a": "no, not until you are online",
+      "no": {
+       "yes, since it belongs to you": "forgets-the-internet",
+       "yes, if the battery is full": "forgets-the-internet"
+      }
+     },
+     {
+      "id": "look",
+      "show": "Your friend may only look at your online list. She wants to add milk.",
+      "a": "ask you to add it, or ask for the right to write",
+      "no": {
+       "type it in below your last word": "look-is-change",
+       "cross out something else first, then type milk": "look-is-change"
+      }
+     },
+     {
+      "id": "write",
+      "show": "Everybody with the link may change the story. Somebody erases a page.",
+      "a": "all who open the story",
+      "no": {
+       "only the one who erased it": "every-copy-follows",
+       "nobody, since the first version always stays on top": "another-guess"
+      }
+     },
+     {
+      "id": "pass",
+      "show": "Anybody who has the link can open your album. You gave it to Ben. Ben sends it to Cleo.",
+      "a": "yes, the link works for her too",
+      "no": {
+       "no, only Ben can": "one-word-is-enough",
+       "no, she must first ask you in a letter": "one-word-is-enough"
+      }
+     },
+     {
+      "id": "off",
+      "show": "Ben downloaded your photo last week. Today you switch the link off.",
+      "a": "he still has it, only the link is closed",
+      "no": {
+       "it vanishes from his computer": "every-copy-follows",
+       "it turns gray and cannot be opened by him": "every-copy-follows"
+      }
+     },
+     {
+      "id": "match",
+      "show": "Phone and laptop are set so that this folder always matches. You erase ten photos on the phone.",
+      "a": "they go from the laptop as well",
+      "no": {
+       "they stay, the laptop is another machine": "every-copy-follows",
+       "they come back to the phone the next day": "another-guess"
+      }
+     },
+     {
+      "id": "full",
+      "show": "The online folder says: no more room.",
+      "a": "taking out some long videos",
+      "no": {
+       "taking out ten short letters": "another-guess",
+       "turning the tablet off and on again": "it-is-inside-the-device"
+      }
+     },
+     {
+      "id": "two",
+      "show": "Ana and Ben write in the same online page at the same time.",
+      "a": "one",
+      "no": {
+       "two, one for each of them": "link-is-a-copy",
+       "none, they wipe each other out": "another-guess"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-list-on-the-wall",
+   "can": "play",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rule": "you may only look; the one who holds the pencil is the owner",
+      "act": "the owner adds a word",
+      "view": "whoever looks at the wall sees the new word at once, and cannot add one"
+     },
+     {
+      "rule": "both of you may write on it",
+      "act": "you cross out a word that the owner wrote",
+      "view": "the word is crossed out for both; there is only one list"
+     },
+     {
+      "rule": "you got a copy on a sheet of your own this morning",
+      "act": "the owner adds a word on the wall",
+      "view": "your sheet does not have the word; it is a copy from this morning"
+     },
+     {
+      "rule": "you got only a note: the list hangs on the kitchen wall",
+      "act": "the owner adds a word before you go there",
+      "view": "you see the new word, since the note only told you where to go"
+     }
+    ]
+   },
+   "materials": "two sheets of paper, a pencil, something that holds paper on a wall or a door",
+   "setup": "one sheet with a short list, such as things for a picnic, hangs on the wall: that is the online file | learner is the owner first | the rule for you: {rule}",
+   "ask": "now {act} | ask before you look: what does each of us see now? | then look: {view} | ask: which was that, a link or a copy? may I look, or also change? | change parts and take another rule",
+   "watch": [
+    {
+     "see": "says that the sheet in the hand changes too",
+     "means": "may see all copies as one",
+     "next": "lay the sheet beside the wall and read both aloud"
+    },
+    {
+     "see": "writes on the list although the rule says only look",
+     "means": "the rule is hard to feel on paper",
+     "next": "cover the list with your hand and ask: what would a computer do here?"
+    },
+    {
+     "see": "asks who else may come into the kitchen",
+     "means": "thinks of who can reach it",
+     "next": "ask: how would you keep it to two people?"
+    }
+   ],
+   "safety": "list with made-up things only; keep small pins away from children who put things in the mouth, tape is enough"
+  },
+  {
+   "id": "who-may-see-who-may-change",
+   "can": "who",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a list of what each person brings to a picnic",
+      "view": "all who come may look and change; nobody else needs it"
+     },
+     {
+      "thing": "a photo of a friend on a bicycle",
+      "view": "ask the friend, and a grown-up of that family; then only the people you have named, and only to look"
+     },
+     {
+      "thing": "the finished class story, for the families",
+      "view": "the families may look; only the writers may change it"
+     },
+     {
+      "thing": "a sheet with your name, street and phone number",
+      "view": "a grown-up decides; as a rule nobody gets an open link to it"
+     },
+     {
+      "thing": "a drawing of a whale without a name on it",
+      "view": "a grown-up can say yes to everybody; only to look"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "say: this is in an online folder: {thing} | nothing is really shared",
+   "ask": "learner writes two lines: who may look? who may change it? | ask: what if one of them passes the link on? | one view: {view} | ask: how long should the link work? who would switch it off?",
+   "watch": [
+    {
+     "see": "gives everybody everything",
+     "means": "sharing feels friendly",
+     "next": "ask: what could a stranger do with it?"
+    },
+    {
+     "see": "gives nobody anything",
+     "means": "safe, but then the picnic list is no use",
+     "next": "ask: who needs it to do their part?"
+    },
+    {
+     "see": "tells looking and changing apart",
+     "means": "may see that these are two choices",
+     "next": "ask: why would you let somebody look but not change?"
+    }
+   ],
+   "safety": "talk and paper only; a child does not open an account and does not share a real link: the grown-up who owns the account does that"
+  },
+  {
+   "id": "put-it-there-and-find-it",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "two devices of the family",
+      "find": "open the same folder on the second device; is the file there? wait a minute if not"
+     },
+     {
+      "place": "one device",
+      "find": "close everything, then look for the file in the online folder and not where you wrote it"
+     },
+     {
+      "place": "a computer at a library or a school",
+      "find": "the helper there shows which folder is online; look for the file there, and sign out at the end"
+     },
+     {
+      "place": "paper, with no device",
+      "find": "learner draws the device, the internet and the far computer, and moves a slip along the lines: first there, then to a second device"
+     }
+    ]
+   },
+   "materials": "{place}; a practice file with one sentence",
+   "setup": "with a device: the grown-up who owns the account is beside learner and signs in; the practice file goes into the online folder | on paper: play the same with the slip",
+   "ask": "ask first: where is it now? how many are there? | {find} | change the sentence there and look at the first place: has it changed too? | ask: would this work without internet? | with a device: the grown-up may turn the Wi-Fi off for a moment to test it; at the end the practice file goes to the bin",
+   "watch": [
+    {
+     "see": "looks only where the file was written",
+     "means": "may think that a file stays where it was made",
+     "next": "ask: which places does this file have now?"
+    },
+    {
+     "see": "the file does not appear on the second device",
+     "means": "it may need time, or the other device is signed in as somebody else",
+     "next": "wait, then let the grown-up look at the sign of the online folder"
+    },
+    {
+     "see": "asks who else can read it",
+     "means": "an important question",
+     "next": "the grown-up shows where that is set"
+    }
+   ],
+   "safety": "the account is the grown-up’s; learner does not type the sign-in words and does not make an account | no photo of a person and no home address in the practice file"
+  }
+ ],
+ "left_out": {
+  "a real backup": "backup-and-data-protection",
+  "writing together": "shared-document-editing-and-collaboration",
+  "who may reach a file, in detail": "secure-file-sharing-and-access-control"
+ },
+ "sources": [
+  "https://support.google.com/drive/answer/2375102",
+  "https://support.microsoft.com/en-us/office/restore-deleted-files-or-folders-in-onedrive-949ada80-0026-4db3-a953-c99083e6a84f",
+  "https://support.microsoft.com/en-us/office/what-is-autosave-6d6bd723-ebfd-4e40-b5f6-ae6e8088f7a5"
+ ]
+}

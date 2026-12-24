@@ -1,0 +1,17 @@
+{
+ "id": "numeral-recognition-11-20",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"The child is treating the two digits as separate numbers instead of understanding they work together as a single number representing fourteen\"",
+   "new": "    - \"The child does not see that 1 and 4 make one number, 14\"",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"The right digit of 20 is 0, meaning there are no extra ones beyond the two groups of ten\"",
+   "new": "    - \"20 ends in 0: two tens and no extra ones\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

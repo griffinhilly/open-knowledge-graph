@@ -1,0 +1,484 @@
+{
+ "topic": "seasons-around-the-world",
+ "understand": {
+  "kinds": "some places have four seasons, some a wet and a dry one, some months of light and months of dark",
+  "opposite": "the two halves of the world have opposite seasons on the same day",
+  "light": "near the equator day and night are about 12 hours long all year; toward the poles the difference grows",
+  "plan": "people everywhere plan work, clothes and travel by their own seasons"
+ },
+ "can": {
+  "kinds": {
+   "claim": "recognize",
+   "does": "tells three kinds of year by what happens in them"
+  },
+  "plan": {
+   "claim": "explain",
+   "does": "uses what is known about a place to plan or explain"
+  },
+  "letter": {
+   "claim": "produce",
+   "does": "describes a day in a place with other seasons"
+  },
+  "hours": {
+   "claim": "explain",
+   "does": "finds from a globe who has long and short days"
+  }
+ },
+ "errors": {
+  "everyone-has-four": {
+   "looks": "expects four seasons everywhere",
+   "suggests": "books often show four trees for four seasons",
+   "next": "ask: what would a year be like where it is always warm?"
+  },
+  "same-everywhere": {
+   "looks": "thinks the whole world has the season we have",
+   "suggests": "what we see out of the window feels like the rule",
+   "next": "ask: who on the globe has the sun high in the sky when we have it low?"
+  },
+  "equator-means-no-change": {
+   "looks": "thinks nothing changes near the equator",
+   "suggests": "it stays warm, so it may seem that there are no seasons",
+   "next": "ask: what else but warmth can change? think of rain"
+  },
+  "pole-is-always-dark": {
+   "looks": "mixes up polar summer and winter, or thinks a pole is always dark",
+   "suggests": "it is always cold there, and cold goes with dark",
+   "next": "ask: which way does the pole lean in summer?"
+  },
+  "near-means-hot": {
+   "looks": "thinks warm places are closer to the sun",
+   "suggests": "a fire is hotter close by",
+   "next": "ask: how far is the sun, and how much closer is the equator? (hardly at all)"
+  },
+  "misses-the-clue": {
+   "looks": "does not match the clue with the kind of year",
+   "suggests": "may have read past the word that tells: cold, rain or light",
+   "next": "ask: does this sentence tell about cold and warm, about rain, or about light and dark?"
+  }
+ },
+ "lines": {
+  "kind-of-year": "what kind of year does this place have?",
+  "kind-of-year.four": "the year turns from warm to cold and back: four seasons",
+  "kind-of-year.wet": "it stays warm all year; what changes is the rain",
+  "kind-of-year.pole": "close to a pole the sun stays up for weeks in summer and stays down for weeks in winter",
+  "kind-of-year.r5": "days get longer and shorter, but the sun still rises and sets each day",
+  "kind-of-year.r10": "warmth is there all year; the rain decides when seeds can grow",
+  "kind-of-year.r13": "heat all year and grass that waits for rain: a wet and a dry season",
+  "kind-of-year.r20": "the sun goes round the whole sky without setting",
+  "season-plan.newyear": "why?",
+  "season-plan.newyear.why": "when the north has winter, the south has summer",
+  "season-plan.ski": "is that a good plan?",
+  "season-plan.ski.why": "the south of Chile is far from the equator, in the southern half of the world",
+  "season-plan.school": "why might that be?",
+  "season-plan.school.why": "where rain makes the seasons, people plan by the rain",
+  "season-plan.graph": "which town is close to the equator?",
+  "season-plan.graph.why": "near the equator the temperature hardly changes through the year",
+  "season-plan.light": "what would a child from there find odd in Norway?",
+  "season-plan.light.why": "far from the equator the length of the day changes a lot",
+  "season-plan.fruit": "how can that be?",
+  "season-plan.fruit.why": "the harvest in the south falls in our winter months, if we live in the north",
+  "season-plan.mountain": "what does that show?",
+  "season-plan.mountain.why": "the air is colder high up; the land below is warm",
+  "season-plan.move": "what are the days doing in New Zealand?",
+  "season-plan.move.why": "as the north goes toward summer, the south goes toward winter",
+  "season-plan.near": "what would you answer?",
+  "season-plan.near.why": "high sun gives strong light on a small patch of ground; the distance hardly differs"
+ },
+ "tasks": [
+  {
+   "id": "what-kind-of-year",
+   "can": "kinds",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "kind-of-year",
+    "groups": {
+     "four": "warm summer, cold winter",
+     "wet": "a wet and a dry season",
+     "pole": "months of light, months of dark"
+    },
+    "items": [
+     {
+      "t": "Leaves turn red, fall off, and grow back in spring.",
+      "g": "four",
+      "e": {
+       "wet": "misses-the-clue",
+       "pole": "misses-the-clue"
+      }
+     },
+     {
+      "t": "Children sled in one half of the year and swim in lakes in the other.",
+      "g": "four",
+      "e": {
+       "wet": "misses-the-clue",
+       "pole": "misses-the-clue"
+      }
+     },
+     {
+      "t": "Shops sell winter coats, and later swimsuits.",
+      "g": "four",
+      "e": {
+       "wet": "misses-the-clue",
+       "pole": "misses-the-clue"
+      }
+     },
+     {
+      "t": "Apple trees bloom, bear fruit, and then stand bare.",
+      "g": "four",
+      "e": {
+       "wet": "misses-the-clue",
+       "pole": "misses-the-clue"
+      }
+     },
+     {
+      "t": "Summer days are long, but it gets dark every night.",
+      "g": "four",
+      "e": {
+       "pole": "misses-the-clue",
+       "wet": "misses-the-clue"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Frost in the garden for some months, heat in others.",
+      "g": "four",
+      "e": {
+       "wet": "misses-the-clue",
+       "pole": "misses-the-clue"
+      }
+     },
+     {
+      "t": "Ponds freeze over, and months later frogs lay eggs in them.",
+      "g": "four",
+      "e": {
+       "wet": "misses-the-clue",
+       "pole": "misses-the-clue"
+      }
+     },
+     {
+      "t": "It is hot all year, but it pours for four months.",
+      "g": "wet",
+      "e": {
+       "four": "everyone-has-four",
+       "pole": "misses-the-clue"
+      }
+     },
+     {
+      "t": "Rivers flood half the year and shrink in the other half.",
+      "g": "wet",
+      "e": {
+       "four": "everyone-has-four",
+       "pole": "misses-the-clue"
+      }
+     },
+     {
+      "t": "Farmers wait for the first big rains to plant their fields.",
+      "g": "wet",
+      "e": {
+       "four": "everyone-has-four",
+       "pole": "misses-the-clue"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Nobody owns a winter coat. Everybody owns an umbrella.",
+      "g": "wet",
+      "e": {
+       "four": "everyone-has-four",
+       "pole": "misses-the-clue"
+      }
+     },
+     {
+      "t": "Animals crowd round the last water hole until the clouds come.",
+      "g": "wet",
+      "e": {
+       "four": "everyone-has-four",
+       "pole": "misses-the-clue"
+      }
+     },
+     {
+      "t": "The grass is brown and dusty for months, then green overnight.",
+      "g": "wet",
+      "e": {
+       "four": "everyone-has-four",
+       "pole": "misses-the-clue"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Every month is warm. Only the rain comes and goes.",
+      "g": "wet",
+      "e": {
+       "four": "everyone-has-four",
+       "pole": "misses-the-clue"
+      }
+     },
+     {
+      "t": "At midnight in June the sun still shines.",
+      "g": "pole",
+      "e": {
+       "four": "everyone-has-four",
+       "wet": "misses-the-clue"
+      }
+     },
+     {
+      "t": "For weeks nobody sees the sun, not even at noon.",
+      "g": "pole",
+      "e": {
+       "four": "everyone-has-four",
+       "wet": "misses-the-clue"
+      }
+     },
+     {
+      "t": "People hang thick curtains to sleep in the bright nights.",
+      "g": "pole",
+      "e": {
+       "four": "everyone-has-four",
+       "wet": "misses-the-clue"
+      }
+     },
+     {
+      "t": "The town has a party when the sun comes back after weeks.",
+      "g": "pole",
+      "e": {
+       "four": "everyone-has-four",
+       "wet": "misses-the-clue"
+      }
+     },
+     {
+      "t": "Street lamps burn at noon in December.",
+      "g": "pole",
+      "e": {
+       "four": "everyone-has-four",
+       "wet": "misses-the-clue"
+      }
+     },
+     {
+      "t": "A sundial could work all day and all night in summer.",
+      "g": "pole",
+      "e": {
+       "four": "everyone-has-four",
+       "wet": "misses-the-clue"
+      },
+      "w": "r20"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "plan-by-the-seasons",
+   "can": "plan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "season-plan",
+    "items": [
+     {
+      "id": "newyear",
+      "show": "It is New Year's Day. A family in the south of Australia sits on a beach in swimsuits.",
+      "a": "It is the middle of summer there.",
+      "no": {
+       "They are used to swimming in winter.": "same-everywhere",
+       "Australia lies nearer to the sun.": "near-means-hot"
+      }
+     },
+     {
+      "id": "ski",
+      "show": "A skier from Canada wants snow in July and flies to the south of Chile.",
+      "a": "Yes, July is winter there.",
+      "no": {
+       "No, July is summer everywhere.": "same-everywhere",
+       "Yes, snow falls there all year.": "equator-means-no-change"
+      }
+     },
+     {
+      "id": "school",
+      "show": "In a warm country the school holidays fall in the months with the heaviest rain.",
+      "a": "Roads flood, so it is hard to get to school.",
+      "no": {
+       "Children there need no summer holidays.": "everyone-has-four",
+       "It is too cold for lessons then.": "everyone-has-four"
+      }
+     },
+     {
+      "id": "graph",
+      "show": "Town A: every month is between 25 and 28 degrees Celsius. Town B: January is 5 below zero, July is 22 above.",
+      "a": "Town A, as its months are all alike",
+      "no": {
+       "Town B, as it has a warm July": "near-means-hot",
+       "Nobody can tell from numbers": "equator-means-no-change"
+      }
+     },
+     {
+      "id": "light",
+      "show": "Near the equator the sun rises about six and sets about six, in every month.",
+      "a": "That summer evenings stay light",
+      "no": {
+       "That there is a night at all": "pole-is-always-dark",
+       "That the sun rises in the east": "same-everywhere"
+      }
+     },
+     {
+      "id": "fruit",
+      "show": "In January a shop in the United States sells fresh cherries from Chile.",
+      "a": "It is summer in Chile then.",
+      "no": {
+       "They have been frozen since July.": "same-everywhere",
+       "Cherries ripen in any weather.": "everyone-has-four"
+      }
+     },
+     {
+      "id": "mountain",
+      "show": "The volcano Cayambe in Ecuador stands on the equator. Its top has ice all year.",
+      "a": "High places are cold, even there.",
+      "no": {
+       "The equator is not warm at all.": "near-means-hot",
+       "It is always winter in all of Ecuador.": "everyone-has-four"
+      }
+     },
+     {
+      "id": "move",
+      "show": "It is March. In New York, days are getting longer.",
+      "a": "They are getting shorter.",
+      "no": {
+       "They get longer there too.": "same-everywhere",
+       "They stay the same all year.": "equator-means-no-change"
+      }
+     },
+     {
+      "id": "near",
+      "show": "Someone says: the equator is hot because it is closer to the sun.",
+      "a": "The sun stands high in the sky there all year.",
+      "no": {
+       "That is right: it bulges toward the sun.": "near-means-hot",
+       "It is hot from the fire inside the Earth.": "near-means-hot"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-letter-from-far-away",
+   "can": "letter",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "the south of Australia, in January",
+      "facts": "summer: long, hot days, school holidays, beaches; watch out for strong sun",
+      "ask2": "what are you doing at home on that same day?"
+     },
+     {
+      "place": "Tromsø, in the far north of Norway, in December",
+      "facts": "the sun does not rise for about seven weeks; at noon there is a blue half-light; lamps, snow, sometimes northern lights",
+      "ask2": "what would you miss most? what might be fun?"
+     },
+     {
+      "place": "Nairobi in Kenya, near the equator, in April",
+      "facts": "the long rains fall about March to May; it is mild to warm; day and night are nearly the same length",
+      "ask2": "what would you pack that you do not need in the dry months?"
+     },
+     {
+      "place": "Tromsø, in the far north of Norway, in June",
+      "facts": "the sun does not set for about two months; children may play outside late in the evening; it is cool, often 10 to 15 degrees Celsius",
+      "ask2": "how would you know that it is bedtime?"
+     }
+    ]
+   },
+   "materials": "a globe or a world map | paper and pencil",
+   "setup": "find the place: {place} | find your home, too",
+   "ask": "say: you live there. write me a letter, or tell it on a pretend phone: what is it like outside? what did you wear and do today? | ask before you help: is it nearer the equator or nearer a pole? north or south? | useful facts: {facts} | then ask: {ask2}",
+   "watch": [
+    {
+     "see": "uses the place on the globe to work out the season",
+     "means": "can carry the idea to new places",
+     "next": "let your child choose the next place for you"
+    },
+    {
+     "see": "writes about home weather",
+     "means": "it is the only one known well",
+     "next": "put a finger on home and one on the place: which half is each in?"
+    },
+    {
+     "see": "describes people as strange or poor",
+     "means": "there may be few pictures to go by",
+     "next": "look at photos of ordinary streets there: schools, buses, shops"
+    }
+   ],
+   "safety": "on a computer: a grown-up helps with the search; no real address, no letters to strangers"
+  },
+  {
+   "id": "hours-of-light",
+   "can": "hours",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "date": "late June",
+      "lean": "the top end leans toward the lamp",
+      "ans": "the north has long days and the top never leaves the light; the south has short days; at the equator it is half and half"
+     },
+     {
+      "date": "late December",
+      "lean": "the top end leans away from the lamp",
+      "ans": "the north has short days and the top never comes into the light; the south has long days; at the equator it is half and half"
+     },
+     {
+      "date": "late March",
+      "lean": "it leans sideways, neither toward the lamp nor away",
+      "ans": "every place has about half light and half dark"
+     }
+    ]
+   },
+   "materials": "a globe, or a ball with a line drawn round its middle and a sticker at the top | a lamp without a shade, or a flashlight standing on books | a dim room",
+   "setup": "stand the lamp level with the middle of the ball | hold the ball so that {lean}; keep that lean the whole time | put a finger on a place",
+   "ask": "say: this is {date}. now turn the ball once, slowly: that is one day | ask: is your place longer in the light or in the dark? | try a place in the north, one in the south, one on the middle line, and the very top | answer: {ans} | then ask: where on this ball would you like to live today, and why?",
+   "watch": [
+    {
+     "see": "compares how long each place stays in the light",
+     "means": "sees how one lean gives many kinds of day",
+     "next": "ask: and half a year later?"
+    },
+    {
+     "see": "tips the ball back and forth while turning",
+     "means": "the lean is easy to lose",
+     "next": "rest the ball on a cup so that it keeps its lean"
+    },
+    {
+     "see": "says the top is always dark",
+     "means": "it is always cold there, but not always dark",
+     "next": "turn the ball with the top leaning toward the lamp"
+    }
+   ],
+   "safety": "bare lamp is hot and bright: do not touch it, do not stare into it; keep paper and cloth away; cord out of the way | clear floor in a dim room"
+  }
+ ],
+ "left_out": {
+  "why Earth's tilt makes seasons": "covered by what-causes-seasons",
+  "January and July by country": "covered by what-causes-seasons"
+ },
+ "sources": [
+  "https://spaceplace.nasa.gov/seasons/en/",
+  "https://serc.carleton.edu/NAGTWorkshops/intro/misconception_list.html",
+  "https://meteo.go.ke/documents/10/MAM_2024_Forecast.pdf (summary only)",
+  "https://volcano.oregonstate.edu/cayambe"
+ ]
+}

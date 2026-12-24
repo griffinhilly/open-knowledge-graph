@@ -1,0 +1,597 @@
+{
+ "topic": "using-a-classification-key",
+ "understand": {
+  "what": "a key leads to a name step by step; at each step you choose one of two and go where it sends you",
+  "start": "always start at step 1 and read both choices",
+  "good": "good questions are about things that everybody sees in the same way",
+  "check": "compare the result with the real thing: the key knows only what its makers put in",
+  "many": "many different keys can be right for the same things",
+  "count": "to tell six things apart takes five questions with two answers"
+ },
+ "can": {
+  "walk": {
+   "claim": "produce",
+   "does": "follows a key from step 1 to a name"
+  },
+  "build": {
+   "claim": "recognize",
+   "does": "tells clear questions from weak ones"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "knows what to do when a key fails"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes a key that somebody else can use"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds and mends the fault in a key"
+  }
+ },
+ "errors": {
+  "follows-a-step-it-was-not-sent-to": {
+   "looks": "uses the horns although the key sent it elsewhere",
+   "suggests": "may think that every feature must be used",
+   "next": "ask: where did step 1 send you?"
+  },
+  "miscounts-the-questions": {
+   "looks": "counts wrongly how many questions are needed",
+   "suggests": "may think one question for each thing",
+   "next": "try it with two things: how many questions? | one"
+  },
+  "misreads-one-choice": {
+   "looks": "takes the other choice of the last step",
+   "suggests": "may have read too fast",
+   "next": "read both choices aloud, then look at the animal again"
+  },
+  "misses-a-clear-question": {
+   "looks": "calls a clear question weak",
+   "suggests": "may think it is too simple",
+   "next": "ask: would you and I give the same answer?"
+  },
+  "picks-a-matter-of-opinion": {
+   "looks": "likes a question that people answer differently",
+   "suggests": "may know the answer for this one thing",
+   "next": "ask: would a stranger say the same?"
+  },
+  "skips-a-step": {
+   "looks": "jumps to a step without being sent there",
+   "suggests": "may look for the feature that stands out",
+   "next": "put a finger on step 1; move it only where the key says"
+  },
+  "thinks-only-one-key-is-right": {
+   "looks": "looks for the one right key",
+   "suggests": "may think of a list of facts",
+   "next": "ask: do two ways to school both lead to school?"
+  },
+  "trusts-the-key-blindly": {
+   "looks": "believes the key against what can be seen",
+   "suggests": "may think that a key is always complete",
+   "next": "ask: who made it, and what did they leave out?"
+  }
+ },
+ "lines": {
+  "walk-key.walk1": "start at step 1. what is it?",
+  "walk-key.walk1.why": "step 1: fur, so go to 2; step 2: one horn, so it is a Mip; the pattern and the tail do not matter here",
+  "walk-key.walk2": "start at step 1. what is it?",
+  "walk-key.walk2.why": "step 1: fur, so go to 2; step 2: one horn, so it is a Mip; the pattern and the tail do not matter here",
+  "walk-key.walk3": "start at step 1. what is it?",
+  "walk-key.walk3.why": "step 1: fur, so go to 2; step 2: two horns, so it is a Mup; the pattern and the tail do not matter here",
+  "walk-key.walk4": "start at step 1. what is it?",
+  "walk-key.walk4.why": "step 1: fur, so go to 2; step 2: two horns, so it is a Mup; the pattern and the tail do not matter here",
+  "walk-key.walk5": "start at step 1. what is it?",
+  "walk-key.walk5.why": "step 1: no fur, so go to 3; step 3: striped, so it is a Zog; horns and tail do not matter here",
+  "walk-key.walk6": "start at step 1. what is it?",
+  "walk-key.walk6.why": "step 1: no fur, so go to 3; step 3: striped, so it is a Zog; horns and tail do not matter here",
+  "walk-key.walk7": "start at step 1. what is it?",
+  "walk-key.walk7.why": "step 1: no fur, so go to 3; step 3: spotted, so go to 4; step 4: long tail, so it is a Zip; the horns do not matter here",
+  "walk-key.walk8": "start at step 1. what is it?",
+  "walk-key.walk8.why": "step 1: no fur, so go to 3; step 3: spotted, so go to 4; step 4: long tail, so it is a Zip; the horns do not matter here",
+  "walk-key.walk9": "start at step 1. what is it?",
+  "walk-key.walk9.why": "step 1: no fur, so go to 3; step 3: spotted, so go to 4; step 4: short tail, so it is a Zap; the horns do not matter here",
+  "walk-key.walk10": "start at step 1. what is it?",
+  "walk-key.walk10.why": "step 1: no fur, so go to 3; step 3: spotted, so go to 4; step 4: short tail, so it is a Zap; the horns do not matter here",
+  "key-why.feathers-bat": "what now?",
+  "key-why.feathers-bat.why": "a wrong turn or a gap in the key is likelier; compare the result with the animal",
+  "key-why.six-shapes": "how many questions must it have?",
+  "key-why.six-shapes.why": "each question splits one group into two: one group, after five splits six groups",
+  "key-why.two-left": "what does the key still need?",
+  "key-why.two-left.why": "a finished path ends at one name only",
+  "key-why.two-keys": "which key is right?",
+  "key-why.two-keys.why": "a key is good when every path ends at the right name",
+  "key-why.missing-one": "what will the key do?",
+  "key-why.missing-one.why": "a key knows only what its makers put in; that is why you compare at the end",
+  "key-why.only-size": "why is that weak?",
+  "key-why.only-size.why": "two people may answer differently; longer than your hand is clearer, though young ones are smaller",
+  "key-why.start-middle": "what can go wrong?",
+  "key-why.start-middle.why": "step 4 is meant only for those who were sent there",
+  "key-why.cannot-see": "what is best?",
+  "key-why.cannot-see.why": "one leaf can be damaged; look at several from the same plant, or follow both paths and compare",
+  "key-question": "is this a good question for a key that many people will use?",
+  "key-question.good": "everybody who looks at the thing gives the same answer",
+  "key-question.weak": "people would answer it differently, or the answer changes from day to day"
+ },
+ "tasks": [
+  {
+   "id": "walk-the-key",
+   "can": "walk",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "walk-key",
+    "items": [
+     {
+      "id": "walk1",
+      "a": "Mip",
+      "no": {
+       "Zog": "skips-a-step",
+       "Mup": "misreads-one-choice"
+      },
+      "show": "Step 1. Fur: go to 2. No fur: go to 3. Step 2. One horn: Mip. Two horns: Mup. Step 3. Striped: Zog. Spotted: go to 4. Step 4. Long tail: Zip. Short tail: Zap. You see: fur, one horn, stripes, a long tail."
+     },
+     {
+      "id": "walk2",
+      "a": "Mip",
+      "no": {
+       "Zap": "skips-a-step",
+       "Mup": "misreads-one-choice"
+      },
+      "show": "Step 1. Fur: go to 2. No fur: go to 3. Step 2. One horn: Mip. Two horns: Mup. Step 3. Striped: Zog. Spotted: go to 4. Step 4. Long tail: Zip. Short tail: Zap. You see: fur, one horn, spots, a short tail."
+     },
+     {
+      "id": "walk3",
+      "a": "Mup",
+      "no": {
+       "Zog": "skips-a-step",
+       "Mip": "misreads-one-choice"
+      },
+      "show": "Step 1. Fur: go to 2. No fur: go to 3. Step 2. One horn: Mip. Two horns: Mup. Step 3. Striped: Zog. Spotted: go to 4. Step 4. Long tail: Zip. Short tail: Zap. You see: fur, two horns, stripes, a short tail."
+     },
+     {
+      "id": "walk4",
+      "a": "Mup",
+      "no": {
+       "Zip": "skips-a-step",
+       "Mip": "misreads-one-choice"
+      },
+      "show": "Step 1. Fur: go to 2. No fur: go to 3. Step 2. One horn: Mip. Two horns: Mup. Step 3. Striped: Zog. Spotted: go to 4. Step 4. Long tail: Zip. Short tail: Zap. You see: fur, two horns, spots, a long tail."
+     },
+     {
+      "id": "walk5",
+      "a": "Zog",
+      "no": {
+       "Mip": "follows-a-step-it-was-not-sent-to",
+       "Zip": "skips-a-step"
+      },
+      "show": "Step 1. Fur: go to 2. No fur: go to 3. Step 2. One horn: Mip. Two horns: Mup. Step 3. Striped: Zog. Spotted: go to 4. Step 4. Long tail: Zip. Short tail: Zap. You see: no fur, one horn, stripes, a long tail."
+     },
+     {
+      "id": "walk6",
+      "a": "Zog",
+      "no": {
+       "Mup": "follows-a-step-it-was-not-sent-to",
+       "Zap": "skips-a-step"
+      },
+      "show": "Step 1. Fur: go to 2. No fur: go to 3. Step 2. One horn: Mip. Two horns: Mup. Step 3. Striped: Zog. Spotted: go to 4. Step 4. Long tail: Zip. Short tail: Zap. You see: no fur, two horns, stripes, a short tail."
+     },
+     {
+      "id": "walk7",
+      "a": "Zip",
+      "no": {
+       "Mup": "follows-a-step-it-was-not-sent-to",
+       "Zap": "misreads-one-choice"
+      },
+      "show": "Step 1. Fur: go to 2. No fur: go to 3. Step 2. One horn: Mip. Two horns: Mup. Step 3. Striped: Zog. Spotted: go to 4. Step 4. Long tail: Zip. Short tail: Zap. You see: no fur, two horns, spots, a long tail."
+     },
+     {
+      "id": "walk8",
+      "a": "Zip",
+      "no": {
+       "Mip": "follows-a-step-it-was-not-sent-to",
+       "Zap": "misreads-one-choice"
+      },
+      "show": "Step 1. Fur: go to 2. No fur: go to 3. Step 2. One horn: Mip. Two horns: Mup. Step 3. Striped: Zog. Spotted: go to 4. Step 4. Long tail: Zip. Short tail: Zap. You see: no fur, one horn, spots, a long tail."
+     },
+     {
+      "id": "walk9",
+      "a": "Zap",
+      "no": {
+       "Mip": "follows-a-step-it-was-not-sent-to",
+       "Zip": "misreads-one-choice"
+      },
+      "show": "Step 1. Fur: go to 2. No fur: go to 3. Step 2. One horn: Mip. Two horns: Mup. Step 3. Striped: Zog. Spotted: go to 4. Step 4. Long tail: Zip. Short tail: Zap. You see: no fur, one horn, spots, a short tail."
+     },
+     {
+      "id": "walk10",
+      "a": "Zap",
+      "no": {
+       "Mup": "follows-a-step-it-was-not-sent-to",
+       "Zip": "misreads-one-choice"
+      },
+      "show": "Step 1. Fur: go to 2. No fur: go to 3. Step 2. One horn: Mip. Two horns: Mup. Step 3. Striped: Zog. Spotted: go to 4. Step 4. Long tail: Zip. Short tail: Zap. You see: no fur, two horns, spots, a short tail."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "good-key-question",
+   "can": "build",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "key-question",
+    "groups": {
+     "good": "good for a key",
+     "weak": "weak for a key"
+    },
+    "items": [
+     {
+      "t": "Is it covered with feathers?",
+      "g": "good",
+      "e": {
+       "weak": "misses-a-clear-question"
+      }
+     },
+     {
+      "t": "Does it have six legs or eight?",
+      "g": "good",
+      "e": {
+       "weak": "misses-a-clear-question"
+      }
+     },
+     {
+      "t": "Is the leaf edge smooth or toothed?",
+      "g": "good",
+      "e": {
+       "weak": "misses-a-clear-question"
+      }
+     },
+     {
+      "t": "Is it covered by a hard shell?",
+      "g": "good",
+      "e": {
+       "weak": "misses-a-clear-question"
+      }
+     },
+     {
+      "t": "Do the leaves grow in pairs?",
+      "g": "good",
+      "e": {
+       "weak": "misses-a-clear-question"
+      }
+     },
+     {
+      "t": "Is it covered with spines?",
+      "g": "good",
+      "e": {
+       "weak": "misses-a-clear-question"
+      }
+     },
+     {
+      "t": "Two wings or four?",
+      "g": "good",
+      "e": {
+       "weak": "misses-a-clear-question"
+      }
+     },
+     {
+      "t": "Is there one leaf on a stalk, or several?",
+      "g": "good",
+      "e": {
+       "weak": "misses-a-clear-question"
+      }
+     },
+     {
+      "t": "Is its tail longer than its body?",
+      "g": "good",
+      "e": {
+       "weak": "misses-a-clear-question"
+      }
+     },
+     {
+      "t": "Is the stem round or square?",
+      "g": "good",
+      "e": {
+       "weak": "misses-a-clear-question"
+      }
+     },
+     {
+      "t": "Is it large or small?",
+      "g": "weak",
+      "e": {
+       "good": "picks-a-matter-of-opinion"
+      }
+     },
+     {
+      "t": "Are the flowers beautiful?",
+      "g": "weak",
+      "e": {
+       "good": "picks-a-matter-of-opinion"
+      }
+     },
+     {
+      "t": "Is it awake right now?",
+      "g": "weak",
+      "e": {
+       "good": "picks-a-matter-of-opinion"
+      }
+     },
+     {
+      "t": "Does it have rather long legs?",
+      "g": "weak",
+      "e": {
+       "good": "picks-a-matter-of-opinion"
+      }
+     },
+     {
+      "t": "Does it seem friendly?",
+      "g": "weak",
+      "e": {
+       "good": "picks-a-matter-of-opinion"
+      }
+     },
+     {
+      "t": "Is it hungry?",
+      "g": "weak",
+      "e": {
+       "good": "picks-a-matter-of-opinion"
+      }
+     },
+     {
+      "t": "Are the leaves a nice green?",
+      "g": "weak",
+      "e": {
+       "good": "picks-a-matter-of-opinion"
+      }
+     },
+     {
+      "t": "Do people see it often?",
+      "g": "weak",
+      "e": {
+       "good": "picks-a-matter-of-opinion"
+      }
+     },
+     {
+      "t": "Is it young or old?",
+      "g": "weak",
+      "e": {
+       "good": "picks-a-matter-of-opinion"
+      }
+     },
+     {
+      "t": "Does it look a bit like a cat?",
+      "g": "weak",
+      "e": {
+       "good": "picks-a-matter-of-opinion"
+      }
+     }
+    ]
+   },
+   "items": 12
+  },
+  {
+   "id": "key-trouble",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "key-why",
+    "items": [
+     {
+      "id": "feathers-bat",
+      "a": "Go back and check each step.",
+      "no": {
+       "It must be a bat, for the key says so.": "trusts-the-key-blindly",
+       "The animal is wrong.": "trusts-the-key-blindly"
+      },
+      "show": "A key leads you to the name bat. But your animal has feathers."
+     },
+     {
+      "id": "six-shapes",
+      "a": "5",
+      "no": {
+       "6": "miscounts-the-questions",
+       "2": "miscounts-the-questions"
+      },
+      "show": "A key must tell six different leaves apart. Each question has two answers."
+     },
+     {
+      "id": "two-left",
+      "a": "One more question",
+      "no": {
+       "A nicer picture": "trusts-the-key-blindly",
+       "Nothing, you may choose": "trusts-the-key-blindly"
+      },
+      "show": "At the end of a path stand two names: ant and beetle."
+     },
+     {
+      "id": "two-keys",
+      "a": "Both, since they work",
+      "no": {
+       "Ann's, since leaves always come first": "thinks-only-one-key-is-right",
+       "Ben's, since bark lasts all year": "thinks-only-one-key-is-right"
+      },
+      "show": "Ann's key starts with the leaf edge. Ben's key starts with the color of the bark. Both lead to the right names."
+     },
+     {
+      "id": "missing-one",
+      "a": "Give a wrong name",
+      "no": {
+       "Say that it does not know this one": "trusts-the-key-blindly",
+       "Add the cherry by itself": "trusts-the-key-blindly"
+      },
+      "show": "Your key knows oak, maple and birch. You hold a leaf from a cherry tree."
+     },
+     {
+      "id": "only-size",
+      "a": "Big compared with what?",
+      "no": {
+       "It is too short.": "picks-a-matter-of-opinion",
+       "Size has never anything to do with animals.": "picks-a-matter-of-opinion"
+      },
+      "show": "The first question of a key is: is it big?"
+     },
+     {
+      "id": "start-middle",
+      "a": "He may land on a wrong name.",
+      "no": {
+       "Nothing, since the order does not matter.": "skips-a-step",
+       "It just takes longer.": "skips-a-step"
+      },
+      "show": "Tom starts in the middle, at step 4, because it asks about tails."
+     },
+     {
+      "id": "cannot-see",
+      "a": "Look for another leaf.",
+      "no": {
+       "Guess, and go on.": "trusts-the-key-blindly",
+       "Write down that it is a new kind.": "trusts-the-key-blindly"
+      },
+      "show": "The key asks: smooth or toothed edge? Your leaf has been eaten all round."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "make-a-key",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "six things from a kitchen drawer: a spoon, a fork, a whisk, a ladle, a sieve, a wooden spoon",
+      "start": "is it all metal?"
+     },
+     {
+      "things": "six pieces of clothing: a sock, a glove, a hat, a scarf, a shirt, a pair of pants",
+      "start": "do you wear two of them at a time?"
+     },
+     {
+      "things": "six kinds of leaves that you know are safe to touch, or six drawings of leaves",
+      "start": "is the edge smooth or toothed?"
+     },
+     {
+      "things": "two buttons, two coins and two bottle caps, all different",
+      "start": "does it have holes in it?"
+     }
+    ]
+   },
+   "materials": "{things} | paper and pencil",
+   "setup": "lay all six in one heap",
+   "ask": "say: find a question with two answers that splits the heap in two | one possible start: {start} | write it down as step 1 | go on with each heap until every thing lies alone; write each question | then: give the key to somebody else, or to me; I choose one thing in secret and follow your key | ask: did I get to the right name? where was I unsure? | then mend that question | five questions are enough for six things",
+   "watch": [
+    {
+     "see": "splits the heap into two groups each time",
+     "means": "may see how a key works",
+     "next": "ask: could a key begin with quite another question?"
+    },
+    {
+     "see": "asks a question that fits one thing only, again and again",
+     "means": "works too, but the way gets long",
+     "next": "ask: which question cuts the heap in half?"
+    },
+    {
+     "see": "uses big, nice or old",
+     "means": "two people may answer differently",
+     "next": "ask: how big exactly? how could I tell without asking you?"
+    },
+    {
+     "see": "wants three answers in one step",
+     "means": "good keys exist that do that; ours has two",
+     "next": "say: make two questions of it"
+    }
+   ],
+   "safety": "nothing sharp in the heap | small things: choking risk for a child under 3 or one who mouths things | real leaves: only plants you know are safe; no climbing plants on trunks (poison ivy, bare ones too); no berries, no mushrooms, nothing in the mouth; wash hands after"
+  },
+  {
+   "id": "mend-the-key",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "key": "1. Wings? Yes: bird. No: go to 2.; 2. Legs? Yes: cat. No: fish.",
+      "for": "a bird, a bee, a cat, a fish",
+      "bad": "the bee has wings, so it comes out as a bird",
+      "fix": "put a question after wings: feathers? yes: bird; no: bee"
+     },
+     {
+      "key": "1. Shell? Yes: snail. No: go to 2.; 2. Fins? Yes: fish. No: frog.",
+      "for": "a snail, a turtle, a fish, a frog",
+      "bad": "the turtle has a shell, so it comes out as a snail",
+      "fix": "put a question after shell: legs? yes: turtle; no: snail"
+     },
+     {
+      "key": "1. Is it big? Yes: horse. No: go to 2.; 2. Fur? Yes: mouse. No: frog.",
+      "for": "a horse, a pony, a mouse, a frog",
+      "bad": "big is a matter of opinion, and the pony comes out as a horse or as a mouse",
+      "fix": "start with hooves; then ask for something you can measure or see to tell horse from pony, such as the height at the shoulder"
+     },
+     {
+      "key": "1. Needles? Yes: pine. No: go to 2.; 2. Toothed edge? Yes: birch. No: go to 1.",
+      "for": "a pine, a birch, a lilac",
+      "bad": "a lilac leaf has no needles and no teeth; step 2 sends it back to 1, round and round",
+      "fix": "at step 2 write: no: lilac"
+     }
+    ]
+   },
+   "materials": "the key, copied on paper | pencil",
+   "setup": "copy this key: {key}",
+   "ask": "say: this key should name these: {for}. test it with each of them, one after the other | ask: who comes out wrong, or nowhere? | answer: {bad} | then: mend it with as few changes as you can | one way: {fix} | test it again with all of them",
+   "watch": [
+    {
+     "see": "tests every one, not only the first",
+     "means": "checks as a scientist does",
+     "next": "ask: which thing could we add that would break it again?"
+    },
+    {
+     "see": "mends it by crossing out the thing",
+     "means": "then the key is right, but knows less",
+     "next": "ask: and if somebody finds one?"
+    },
+    {
+     "see": "sees nothing wrong",
+     "means": "may follow it in the head and jump ahead",
+     "next": "put a finger on step 1 and be the thing"
+    },
+    {
+     "see": "writes a quite new key",
+     "means": "fine too",
+     "next": "test the new one in the same way"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "a drawn key to tap through": "no such game yet; wanted",
+  "identifying mushrooms, berries or snakes with a key": "never as practice: a mistake can be dangerous"
+ },
+ "sources": [
+  "https://www.nps.gov/teachers/classrooms/dichotomous-key.htm",
+  "https://scholarsarchive.byu.edu/library_studentposters_2023/4 (summary only)"
+ ]
+}

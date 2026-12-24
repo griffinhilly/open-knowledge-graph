@@ -1,0 +1,111 @@
+{
+ "title": "Caulk and weatherstripping",
+ "intro": "Your child is learning which gaps get caulk, which get weatherstripping and which stay open. A still gap takes caulk, and a moving part takes weatherstripping.",
+ "errors": {
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Read it aloud and ask what it does or what could go wrong."
+  },
+  "does-too-much": {
+   "means": "Your child may want to help or to save money, or may not know the danger.",
+   "next": "Ask, \"What is the worst thing that could happen here, and who is trained for it?\""
+  },
+  "old-rule": {
+   "means": "Your child has probably heard this rule often.",
+   "next": "Look at the label or the page for this very case."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be mixing up two names.",
+   "next": "Look at both things in the house, side by side."
+  }
+ },
+ "tasks": {
+  "caulk-strip-or-leave": {
+   "title": "Caulk, strip or leave?",
+   "about": "This checks whether your child can tell still gaps, moving parts and openings that must stay."
+  },
+  "draft-hunt-no-flame": {
+   "title": "The draft report",
+   "materials": "Paper and a pencil.",
+   "setup": "A grown-up tested a house for drafts and wrote this note: {note}. Read it aloud, or write it down.",
+   "say": "Ask, \"Is there a leak? Was it a fair test? Does this part move, or stay still? What belongs there?\" Answer: {answer}. Then ask, \"Why did nobody use a candle?\" Curtains catch fire, and paper and tissue show the same thing.",
+   "watch": [
+    {
+     "see": "Asks whether the part moves.",
+     "means": "Your child may have the question that decides.",
+     "next": "Ask, \"What if caulk went on a part that moves?\""
+    },
+    {
+     "see": "Finds the test that was not fair.",
+     "means": "Your child may be looking for another cause.",
+     "next": "Ask, \"What else could make a tissue flutter?\""
+    },
+    {
+     "see": "Would seal everything.",
+     "means": "Your child may think that every gap is a fault.",
+     "next": "Ask, \"What about a vent that blows damp air out?\" It stays open."
+    }
+   ],
+   "safety": "Paper only. A grown-up does the tests at real doors and windows."
+  },
+  "a-bead-on-cardboard": {
+   "title": "A bead of playdough",
+   "materials": "Playdough from a shop, and {joint}.",
+   "setup": "Say, \"The playdough is our caulk.\" Roll a long, thin rope of it and a thick one.",
+   "say": "Say, \"Lay the thin rope along the joint in one go, and smooth it once with a finger.\" Look: {look}. Then do the same with the thick rope. Ask, \"Which one touches both sides better? What would you change next time?\"",
+   "watch": [
+    {
+     "see": "The rope breaks or goes lumpy.",
+     "means": "It was rolled unevenly, or the dough is dry.",
+     "next": "Roll a new one slowly."
+    },
+    {
+     "see": "Smooths it five times.",
+     "means": "This is common, and it gets rougher.",
+     "next": "Make one pass, then leave it alone."
+    },
+    {
+     "see": "Says that thick is better.",
+     "means": "Your child may think more is stronger.",
+     "next": "Bend the cardboard a little. Ask, \"Which rope lets go?\""
+    }
+   ],
+   "safety": "Playdough is not for eating, and many kinds hold wheat, so check for an allergy. Bits are a choking risk for a child under 3 or one who mouths things. Keep it from pets. A grown-up uses real caulk."
+  },
+  "read-the-tube": {
+   "title": "Read the label",
+   "materials": "Paper and a pencil. No real tube.",
+   "setup": "Write three pretend labels. A: For baths. Silicone, waterproof, resists mold. Paint does not stick. B: For inside trim. Acrylic latex, paintable, cleans up with water. C: For outside. Stands sun, rain and movement.",
+   "say": "Say, \"A grown-up has this job: {job}. Which tube fits, or does none?\" Answer: {need}. Then ask, \"What would go wrong with another one?\"",
+   "watch": [
+    {
+     "see": "Chooses by the words for this place.",
+     "means": "Your child may be reading the label for the job.",
+     "next": "Ask for a second reason."
+    },
+    {
+     "see": "Takes silicone for everything.",
+     "means": "People often hear that it lasts longest.",
+     "next": "Say, \"Most paint does not stick to it.\""
+    },
+    {
+     "see": "Sees that one job is not for a tube at all.",
+     "means": "Your child may know the limit.",
+     "next": "Ask, \"Who does it?\" Answer: a heating professional."
+    }
+   ],
+   "safety": "Paper only. On a real tube, the label wins over any general rule."
+  }
+ },
+ "lines": {
+  "seal": "What belongs in this gap? Tap one. Then tap the check mark.",
+  "seal.caulk": "Nothing moves here, so a sealant can stick to both sides and stay.",
+  "seal.strip": "This part opens and closes. A strip can be squeezed again and again.",
+  "seal.leave": "This opening has a job, or it gets hot or carries gas. Closing it can do harm.",
+  "seal.flue": "It carries hot, poisonous gas out. Only a trained person seals around it, with material made for heat.",
+  "seal.drain": "Water that gets in must get out here.",
+  "seal.fresh": "The gas flame needs this air. Closed off, it can make carbon monoxide, a poison gas with no smell.",
+  "seal.out": "Damp air is blown out here. Closed off, damp stays in, and dryer lint can pile up and burn.",
+  "seal.roof": "Air moves through here and helps to keep the space under the roof dry."
+ }
+}

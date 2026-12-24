@@ -1,0 +1,595 @@
+{
+ "topic": "floating-and-sinking",
+ "understand": {
+  "push": "water pushes up on everything that is in it, also on things that sink",
+  "compare": "let go under water: weight bigger than the push, it sinks; push bigger, it rises; equal, it hangs still",
+  "room": "the more water a thing pushes aside, the bigger the push",
+  "float": "a floating thing sits just so deep that push and weight are equal; more load, deeper",
+  "same": "big or small, one kind of solid stuff does the same; deep or shallow water makes no difference",
+  "liquid": "a denser liquid pushes harder",
+  "gravity": "gravity pulls on floating things as well"
+ },
+ "can": {
+  "compare": {
+   "claim": "explain",
+   "does": "compares weight and push and says what happens"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "explains floating with weight, push and the water around"
+  },
+  "trim": {
+   "claim": "produce",
+   "does": "changes the weight of a bottle, bit by bit, until it does what was asked"
+  },
+  "feel": {
+   "claim": "explain",
+   "does": "feels that a bigger thing under water is pushed up harder"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "plans a fair test for a claim about floating"
+  }
+ },
+ "errors": {
+  "turns-the-forces-round": {
+   "looks": "takes the bigger push for sinking, or the bigger weight for rising",
+   "suggests": "may mix up which one pulls down",
+   "next": "show with a hand: which way does the weight pull? which way does the water push?"
+  },
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "goes-by-weight-alone": {
+   "looks": "goes by the weight and leaves out the push",
+   "suggests": "heavy things sink: the best-known rule",
+   "next": "ask: which of the two numbers is bigger?"
+  },
+  "equal-means-sinks": {
+   "looks": "says equal means it sinks",
+   "suggests": "equal sounds like nothing holds it up",
+   "next": "ask: who wins a tug of war between equal teams?"
+  },
+  "wrong-group": {
+   "looks": "puts it in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "ask: what made you choose that one?"
+  },
+  "deep-water-decides": {
+   "looks": "says deep water changes how a thing floats",
+   "suggests": "more water seems to do more",
+   "next": "float one cup in a bowl and then in a full bucket, and compare the water line"
+  },
+  "no-gravity-in-water": {
+   "looks": "says gravity stops in water or on floating things",
+   "suggests": "things feel lighter in water",
+   "next": "lift the floating thing out: who pulls it down now?"
+  },
+  "thing-changed": {
+   "looks": "says the thing itself got lighter or heavier",
+   "suggests": "looks for the change in the wrong place",
+   "next": "ask: what was added, taken away or changed?"
+  },
+  "load-changes-nothing": {
+   "looks": "says a load makes no difference as long as it floats",
+   "suggests": "it still floats, so nothing seems to happen",
+   "next": "put coins into a floating cup and watch the water line"
+  },
+  "big-means-sinks": {
+   "looks": "says the big one sinks",
+   "suggests": "goes by size",
+   "next": "cut a small piece off: does it do the same?"
+  },
+  "holes-decide": {
+   "looks": "says a hole makes it sink, or float",
+   "suggests": "a boat with a hole does sink",
+   "next": "ask: what is the thing itself made of?"
+  }
+ },
+ "lines": {
+  "let-go": "you hold it right under the water and let go. what does it do?",
+  "let-go.u": "the push up is bigger than the weight",
+  "let-go.d": "the weight is bigger than the push up",
+  "let-go.s": "weight and push are equal, so neither wins",
+  "swim.deep": "how deep does it sit in the lake?",
+  "swim.deep.why": "the push depends on the water right around the boat, not on how much there is below",
+  "swim.stone": "why?",
+  "swim.stone.why": "the water pushes on sinking things too; for a stone the push is smaller than the weight",
+  "swim.cargo": "what is different?",
+  "swim.cargo.why": "with more weight it goes down until it pushes aside enough water to hold it",
+  "swim.log": "what pulls or pushes on it?",
+  "swim.log.why": "gravity pulls all the time; the water pushes back just as hard",
+  "swim.orange": "why?",
+  "swim.orange.why": "the peel is light for its size and works like a life jacket",
+  "swim.wax": "what does the big one do?",
+  "swim.wax.why": "it has more weight, and it pushes aside just as much more water",
+  "swim.oil": "what do you see?",
+  "swim.oil.why": "oil is lighter than the same amount of water, so it floats on it",
+  "swim.jacket": "how does it hold you up?",
+  "swim.jacket.why": "much push and little weight: that is what holds you up",
+  "swim.ring": "what does the ring do?",
+  "swim.ring.why": "the wood is still light for its size; a hole matters only where it lets air out and water in",
+  "swim.sub": "what happens?",
+  "swim.sub.why": "its size is the same and its weight is bigger; to come up it blows the water out with air",
+  "swim.ball": "why?",
+  "swim.ball.why": "a big ball pushes aside much water and weighs very little",
+  "swim.coin": "why does the coin stay up?",
+  "swim.coin.why": "lay the same coin on the water next to it, and it sinks"
+ },
+ "tasks": [
+  {
+   "id": "rise-sink-or-hang",
+   "can": "compare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "let-go",
+    "groups": {
+     "u": "it rises",
+     "d": "it sinks",
+     "s": "it hangs still"
+    },
+    "items": [
+     {
+      "t": "Push from the water 50, weight 40",
+      "g": "u",
+      "e": {
+       "d": "turns-the-forces-round",
+       "s": "other-guess"
+      }
+     },
+     {
+      "t": "Weight 90, push from the water 100",
+      "g": "u",
+      "e": {
+       "d": "goes-by-weight-alone",
+       "s": "other-guess"
+      }
+     },
+     {
+      "t": "Push from the water 12, weight 8",
+      "g": "u",
+      "e": {
+       "d": "turns-the-forces-round",
+       "s": "other-guess"
+      }
+     },
+     {
+      "t": "Weight 300, push from the water 350",
+      "g": "u",
+      "e": {
+       "d": "goes-by-weight-alone",
+       "s": "other-guess"
+      }
+     },
+     {
+      "t": "Push from the water 95, weight 60",
+      "g": "u",
+      "e": {
+       "d": "goes-by-weight-alone",
+       "s": "other-guess"
+      }
+     },
+     {
+      "t": "Weight 700, push from the water 900",
+      "g": "u",
+      "e": {
+       "d": "goes-by-weight-alone",
+       "s": "other-guess"
+      }
+     },
+     {
+      "t": "Push from the water 30, weight 25",
+      "g": "u",
+      "e": {
+       "d": "turns-the-forces-round",
+       "s": "other-guess"
+      }
+     },
+     {
+      "t": "Push from the water 40, weight 50",
+      "g": "d",
+      "e": {
+       "u": "turns-the-forces-round",
+       "s": "other-guess"
+      }
+     },
+     {
+      "t": "Weight 9, push from the water 4",
+      "g": "d",
+      "e": {
+       "u": "goes-by-weight-alone",
+       "s": "other-guess"
+      }
+     },
+     {
+      "t": "Push from the water 100, weight 120",
+      "g": "d",
+      "e": {
+       "u": "turns-the-forces-round",
+       "s": "other-guess"
+      }
+     },
+     {
+      "t": "Weight 7, push from the water 6",
+      "g": "d",
+      "e": {
+       "u": "goes-by-weight-alone",
+       "s": "other-guess"
+      }
+     },
+     {
+      "t": "Push from the water 20, weight 35",
+      "g": "d",
+      "e": {
+       "u": "turns-the-forces-round",
+       "s": "other-guess"
+      }
+     },
+     {
+      "t": "Weight 600, push from the water 550",
+      "g": "d",
+      "e": {
+       "u": "turns-the-forces-round",
+       "s": "other-guess"
+      }
+     },
+     {
+      "t": "Push from the water 10, weight 15",
+      "g": "d",
+      "e": {
+       "u": "goes-by-weight-alone",
+       "s": "other-guess"
+      }
+     },
+     {
+      "t": "Push from the water 20, weight 20",
+      "g": "s",
+      "e": {
+       "d": "equal-means-sinks",
+       "u": "other-guess"
+      }
+     },
+     {
+      "t": "Weight 80, push from the water 80",
+      "g": "s",
+      "e": {
+       "d": "equal-means-sinks",
+       "u": "other-guess"
+      }
+     },
+     {
+      "t": "Push from the water 5, weight 5",
+      "g": "s",
+      "e": {
+       "d": "equal-means-sinks",
+       "u": "other-guess"
+      }
+     },
+     {
+      "t": "Weight 400, push from the water 400",
+      "g": "s",
+      "e": {
+       "d": "equal-means-sinks",
+       "u": "other-guess"
+      }
+     },
+     {
+      "t": "Push from the water 65, weight 65",
+      "g": "s",
+      "e": {
+       "d": "equal-means-sinks",
+       "u": "other-guess"
+      }
+     },
+     {
+      "t": "Weight 12, push from the water 12",
+      "g": "s",
+      "e": {
+       "d": "equal-means-sinks",
+       "u": "other-guess"
+      }
+     },
+     {
+      "t": "Push from the water 150, weight 150",
+      "g": "s",
+      "e": {
+       "d": "equal-means-sinks",
+       "u": "other-guess"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "why-does-it-stay-up",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "swim",
+    "items": [
+     {
+      "id": "deep",
+      "show": "A toy boat floats in a bathtub. Then it floats in a deep lake, also in fresh water.",
+      "a": "Just as deep as before",
+      "no": {
+       "Less deep, since a lake has more water": "deep-water-decides",
+       "Deeper, since a lake pulls it down": "deep-water-decides"
+      }
+     },
+     {
+      "id": "stone",
+      "show": "You lift a stone under water. It feels lighter than in the air.",
+      "a": "The water pushes it up a little.",
+      "no": {
+       "Gravity does not work in water.": "no-gravity-in-water",
+       "The water has made the stone itself lighter.": "thing-changed"
+      }
+     },
+     {
+      "id": "cargo",
+      "show": "A ship takes on a heavy load. It still floats.",
+      "a": "It sits deeper in the water.",
+      "no": {
+       "Nothing, as it floats just as before.": "load-changes-nothing",
+       "It sits higher.": "other-guess"
+      }
+     },
+     {
+      "id": "log",
+      "show": "A log lies still on a pond.",
+      "a": "A pull down and an equal push up",
+      "no": {
+       "Only a push up, as it floats": "no-gravity-in-water",
+       "Nothing at all": "no-gravity-in-water"
+      }
+     },
+     {
+      "id": "orange",
+      "show": "An orange floats. You peel it, and now it sinks, though it is lighter than before.",
+      "a": "It lost the peel, which is full of air.",
+      "no": {
+       "It is heavier without the peel.": "thing-changed",
+       "The orange has got too small to float.": "big-means-sinks"
+      }
+     },
+     {
+      "id": "wax",
+      "show": "A big cube and a small cube are cut from one block of wax. The small one floats.",
+      "a": "It floats as well.",
+      "no": {
+       "It sinks, as it is heavier.": "big-means-sinks",
+       "It hangs halfway down.": "other-guess"
+      }
+     },
+     {
+      "id": "oil",
+      "show": "You pour cooking oil and water into one jar and let it stand.",
+      "a": "The oil on top",
+      "no": {
+       "The water on top": "other-guess",
+       "One liquid, mixed for good": "other-guess"
+      }
+     },
+     {
+      "id": "jacket",
+      "show": "A life jacket is made of foam full of air.",
+      "a": "Its foam pushes aside water and weighs little.",
+      "no": {
+       "It is heavy and keeps you steady.": "other-guess",
+       "It switches off the pull of gravity.": "no-gravity-in-water"
+      }
+     },
+     {
+      "id": "ring",
+      "show": "A wooden ring has a big hole in the middle. The same wood floats as a plain block.",
+      "a": "It floats.",
+      "no": {
+       "It sinks, as water comes through the hole.": "holes-decide",
+       "It stands upright.": "other-guess"
+      }
+     },
+     {
+      "id": "sub",
+      "show": "A submarine lets sea water into its tanks.",
+      "a": "It gets heavier and goes down.",
+      "no": {
+       "It gets lighter and goes up.": "thing-changed",
+       "Nothing, as there is water all around it anyway.": "load-changes-nothing"
+      }
+     },
+     {
+      "id": "ball",
+      "show": "In a pool with a grown-up you hold a beach ball under water. When you let go, it shoots up.",
+      "a": "The push is far bigger than its weight.",
+      "no": {
+       "There is no gravity on air.": "no-gravity-in-water",
+       "The ball is warmer than the pool.": "other-guess"
+      }
+     },
+     {
+      "id": "coin",
+      "show": "A coin lies on a floating slice of wood. The wood sits a bit deeper now, but it floats.",
+      "a": "Wood and coin together are light for their size.",
+      "no": {
+       "The coin has become lighter.": "thing-changed",
+       "Coins are too flat to sink.": "other-guess"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "trim-the-bottle",
+   "can": "trim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "goal": "float so low that only the lid looks out",
+      "way": "add a little sand at a time, close the lid and test after each"
+     },
+     {
+      "goal": "sink as slowly as you can make it",
+      "way": "go on from the point where it only just floats, with a pinch at a time"
+     },
+     {
+      "goal": "float standing up, lid on top",
+      "way": "some sand at the bottom keeps it upright; too much sinks it"
+     }
+    ]
+   },
+   "materials": "a small plastic bottle with a tight lid | dry sand or salt, a spoon | a bucket or tub of water, deeper than the bottle is tall",
+   "setup": "bottle empty and closed: it floats high",
+   "ask": "say: make it {goal} | ask before each test: higher or lower than last time? | one way: {way} | ask: what changes when you add sand, the weight, the push or both? | answer: the weight grows; under water the push stays the same, as the bottle is no bigger | ask: how does a submarine do this?",
+   "watch": [
+    {
+     "see": "changes a little at a time and tests again",
+     "means": "works the way an engineer does",
+     "next": "ask: could you have known the amount before?"
+    },
+    {
+     "see": "fills it to the top at once",
+     "means": "wants to see it sink",
+     "next": "ask: what is the smallest amount that sinks it?"
+    },
+    {
+     "see": "says the sand pulls it down",
+     "means": "right: more weight",
+     "next": "ask: and who pushes against it?"
+    },
+    {
+     "see": "it floats lying on its side",
+     "means": "the weight is not at the bottom",
+     "next": "shake the sand down and set it in upright"
+    }
+   ],
+   "safety": "stay beside child at the water; empty every tub, bowl and cup at once after | never leave the water standing alone: a small child can drown even in a little water | wipe the wet floor | small lids and sand: choking risk for a child under 3 or one who mouths things | sand not from near old painted walls, busy roads or places cats use; wash hands | salt: nobody eats it, keep it from small children and pets"
+  },
+  {
+   "id": "feel-the-push",
+   "can": "feel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "order": [
+      "the small bottle first",
+      "the big bottle first"
+     ]
+    }
+   },
+   "materials": "two empty plastic bottles with tight lids, one small, one large | a bucket or tub of water, deep enough for both",
+   "setup": "lids tight | bucket only half full, since the water climbs; big bottle no larger than 1 liter | mark the water level on the outside with tape",
+   "ask": "say: push it straight down until it is all under water; {order} | ask before: which will push back harder? | child pushes slowly with a flat hand, each one | ask: what did the water level do? which one moved more water? | usual result: the big one pushes back much harder, and the water rises more | ask: a friend says: only things that float get a push. how could you check that with a stone on a string?",
+   "watch": [
+    {
+     "see": "says the big one takes up more room, so it pushes aside more water",
+     "means": "has the reason for the push",
+     "next": "ask: would the big bottle full of sand get the same push?  yes, it takes up the same room"
+    },
+    {
+     "see": "says the air wants to go up",
+     "means": "air is given a wish",
+     "next": "ask: what is under the bottle, and what does it do?"
+    },
+    {
+     "see": "says the big one is stronger",
+     "means": "feels it well",
+     "next": "ask: who pushes, the bottle or the water?"
+    },
+    {
+     "see": "cannot get the big one under",
+     "means": "that is the result",
+     "next": "use a smaller one, or push only until half is under"
+    }
+   ],
+   "safety": "stay beside child at the water; empty every tub, bowl and cup at once after | never leave the water standing alone: a small child can drown even in a little water | wipe the wet floor | the big bottle can jump up: faces back | string never around a neck; put it away after | the stone is tied on by you, lowered and not dropped"
+  },
+  {
+   "id": "test-what-they-say",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "Things float better in deep water.",
+      "plan": "float the same cup with a few coins in a shallow bowl and then in a full bucket; mark the water line on the cup each time",
+      "r": "the line is at the same place",
+      "ans": "only the water that is pushed aside counts, as long as the cup does not touch the bottom"
+     },
+     {
+      "claim": "Water does not push on things that sink.",
+      "plan": "tie a stone to a string and hold it with one finger; lower it into the water without touching the bottom",
+      "r": "it pulls less on your finger under water",
+      "ans": "the push is there, and it is smaller than the weight"
+     },
+     {
+      "claim": "Only light things float.",
+      "plan": "find the heaviest thing at home that floats and the lightest that sinks, and weigh both if you can",
+      "r": "often a big apple floats and a grape sinks",
+      "ans": "what counts is how heavy a thing is for its size"
+     }
+    ]
+   },
+   "materials": "a tub or bucket of water | what the test needs: {plan}",
+   "setup": "read it out as if a friend had said it: {claim}",
+   "ask": "ask: do you believe it? how could we find out? | child plans first; one good plan: {plan} | ask: what must stay the same? | test | usual result: {r} | ask: what do you tell the friend? | answer: {ans}",
+   "watch": [
+    {
+     "see": "keeps everything the same but one thing",
+     "means": "plans a fair test",
+     "next": "ask: should we do it twice?"
+    },
+    {
+     "see": "has another plan that would work",
+     "means": "as good as this one",
+     "next": "do the child’s plan"
+    },
+    {
+     "see": "agrees with the friend and wants no test",
+     "means": "it sounds true",
+     "next": "say: then the test should come out like this: what would we see?"
+    },
+    {
+     "see": "the test comes out the other way",
+     "means": "something was not the same: the bottom was touched, or water got in",
+     "next": "look for it together and do it again"
+    }
+   ],
+   "safety": "stay beside child at the water; empty every tub, bowl and cup at once after | never leave the water standing alone: a small child can drown even in a little water | wipe the wet floor | coins and grapes: choking risk for a child under 3 or one who mouths things; a coin swallowed, or maybe swallowed: call a doctor at once, also when child seems fine; if it could have been a button battery: emergency room at once; trouble breathing, cannot cough or talk: 911 at once | grapes and apple pieces are not for children under 4 as they are | string never around a neck; put it away after"
+  }
+ ],
+ "left_out": {
+  "grams in one cubic centimeter, clay boat, egg in salt water": "density-intro has them"
+ },
+ "sources": [
+  "https://eduhk.hk/apfslt/v16_issue2/kiray/page2.htm",
+  "https://blog.doublehelix.csiro.au/orange-life-jacket",
+  "https://www.nsta.org/lesson-plan/floating-logs (summary only)"
+ ]
+}

@@ -1,0 +1,497 @@
+{
+ "topic": "egg-cooking-basics",
+ "understand": {
+  "firm": "an egg is ready when white and yolk are firm all through; egg dishes 160°F (71°C)",
+  "heat": "medium-low heat sets an egg evenly; high heat burns the outside first",
+  "cool": "cold water stops the cooking",
+  "germs": "raw egg can carry germs, on the outside of the shell too: wash hands, bowl and counter",
+  "who": "a grown-up cracks, beats and cooks real eggs; a child knows the signs and the order, asks and keeps away from raw egg and the stove"
+ },
+ "can": {
+  "ready": {
+   "claim": "recognize",
+   "does": "tells a finished egg from one that needs longer"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "picks the step and knows why"
+  },
+  "crack": {
+   "claim": "produce",
+   "does": "gives the orders for cracking an egg cleanly"
+  },
+  "heat": {
+   "claim": "transfer",
+   "does": "says what the heat did to an egg"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "finds the liquid inside without opening it"
+  }
+ },
+ "errors": {
+  "goes-by-the-look": {
+   "looks": "goes by how it looks from outside",
+   "suggests": "may think you can see heat, germs or danger",
+   "next": "ask: what can we not see here? how could we find out safely?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look at a picture together and ask what it does"
+  },
+  "spreads-the-germs": {
+   "looks": "picks a step that moves germs along",
+   "suggests": "may go by what looks clean",
+   "next": "ask: what did that hand, plate or cloth touch before?"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more heat or more of a thing",
+   "suggests": "may think more always works better",
+   "next": "ask: what does the extra do to the thing itself?"
+  },
+  "trusts-the-clock-only": {
+   "looks": "goes by the time and not by the food",
+   "suggests": "may think the pack is always right",
+   "next": "say: the clock says when to test; the food says when it is done"
+  }
+ },
+ "lines": {
+  "egg": "is this egg ready to eat?",
+  "egg.done": "it is firm all through, and that is what counts",
+  "egg.more": "some of it is still liquid or not hot enough | germs may be alive in it",
+  "egg.ring": "the ring comes from long cooking | it looks odd and does no harm",
+  "egg.hot": "egg dishes are ready at 160°F or more in the middle",
+  "egg.cold": "a brown top shows nothing about the middle | it needs 160°F",
+  "egg.dough": "raw egg and raw flour can both carry germs | bake it first",
+  "why-egg.shell": "what does the grown-up do?",
+  "why-egg.shell.why": "shell does not melt, and raw egg does not belong on your tongue",
+  "why-egg.edges": "what should the grown-up do?",
+  "why-egg.edges.why": "high heat burns the outside before the top is firm; under a lid the steam cooks the top",
+  "why-egg.size": "how long for a medium egg?",
+  "why-egg.size.why": "a smaller egg heats through sooner",
+  "why-egg.basket": "can they still be eaten?",
+  "why-egg.basket.why": "two hours out of the refrigerator is the limit, one hour in great heat",
+  "why-egg.ice": "why?",
+  "why-egg.ice.why": "the egg is hot inside and would go on cooking; it is also easier to hold",
+  "why-egg.taste": "what do you do?",
+  "why-egg.taste.why": "raw egg can carry germs, and you cannot see them",
+  "why-egg.hands": "what comes first?",
+  "why-egg.hands.why": "germs can sit on the shell and in the egg | wash your hands with soap for 20 seconds",
+  "why-egg.carton": "what about them?",
+  "why-egg.carton.why": "germs can get in through a crack"
+ },
+ "tasks": [
+  {
+   "id": "ready-or-longer",
+   "can": "ready",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "egg",
+    "groups": {
+     "done": "ready to eat",
+     "more": "cook it longer"
+    },
+    "items": [
+     {
+      "t": "fried egg, turned over, the yolk firm",
+      "g": "done",
+      "e": {
+       "more": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "boiled egg, the yolk dry and crumbly",
+      "g": "done",
+      "e": {
+       "more": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "boiled egg with a gray-green ring round a firm yolk",
+      "g": "done",
+      "e": {
+       "more": "goes-by-the-look"
+      },
+      "w": "ring"
+     },
+     {
+      "t": "scrambled eggs, soft lumps, no liquid",
+      "g": "done",
+      "e": {
+       "more": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "omelet, set in the middle too",
+      "g": "done",
+      "e": {
+       "more": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "egg casserole, 160°F in the middle",
+      "g": "done",
+      "e": {
+       "more": "goes-by-the-look"
+      },
+      "w": "hot"
+     },
+     {
+      "t": "poached egg, white and yolk firm",
+      "g": "done",
+      "e": {
+       "more": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "French toast, dry in the middle",
+      "g": "done",
+      "e": {
+       "more": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "egg muffin, 165°F inside",
+      "g": "done",
+      "e": {
+       "more": "goes-by-the-look"
+      },
+      "w": "hot"
+     },
+     {
+      "t": "boiled egg with a pale, firm yolk",
+      "g": "done",
+      "e": {
+       "more": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "fried egg, crisp brown edge, the yolk runs",
+      "g": "more",
+      "e": {
+       "done": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "boiled egg, the yolk like honey",
+      "g": "more",
+      "e": {
+       "done": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "scrambled eggs, shiny and wet",
+      "g": "more",
+      "e": {
+       "done": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "omelet, brown outside, liquid in the fold",
+      "g": "more",
+      "e": {
+       "done": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "egg casserole, brown on top, 130°F inside",
+      "g": "more",
+      "e": {
+       "done": "goes-by-the-look"
+      },
+      "w": "cold"
+     },
+     {
+      "t": "poached egg with a soft liquid yolk",
+      "g": "more",
+      "e": {
+       "done": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "French toast, golden, wet inside",
+      "g": "more",
+      "e": {
+       "done": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "fried egg, clear jelly round the yolk",
+      "g": "more",
+      "e": {
+       "done": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "cookie dough with egg in it",
+      "g": "more",
+      "e": {
+       "done": "goes-by-the-look"
+      },
+      "w": "dough"
+     },
+     {
+      "t": "egg drink made with ordinary raw egg",
+      "g": "more",
+      "e": {
+       "done": "goes-by-the-look"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "egg-sense",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "why-egg",
+    "items": [
+     {
+      "id": "shell",
+      "show": "A grown-up cracks an egg into a cup. A bit of shell swims in it.",
+      "a": "Lift it out with a clean spoon",
+      "no": {
+       "Leave it, it melts when it cooks": "does-not-know-it-yet",
+       "Fish it out with a finger and taste it": "spreads-the-germs"
+      }
+     },
+     {
+      "id": "edges",
+      "show": "A fried egg has hard brown edges. The white on top is still wet.",
+      "a": "Lower the heat, put a lid on",
+      "no": {
+       "Turn the heat up": "more-is-better",
+       "Serve it, the edges are done": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "size",
+      "show": "A large egg stands in hot water, burner off, lid on, for 12 minutes.",
+      "a": "About 9 minutes",
+      "no": {
+       "About 15 minutes": "more-is-better",
+       "12 minutes too, all eggs are the same": "trusts-the-clock-only"
+      }
+     },
+     {
+      "id": "basket",
+      "show": "Boiled eggs lay on the table all day at a party.",
+      "a": "No, they were out of the cold too long",
+      "no": {
+       "Yes, the shell keeps all germs out": "goes-by-the-look",
+       "Yes, once they are peeled": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "ice",
+      "show": "A boiled egg comes out of the hot water. The grown-up puts it into ice water.",
+      "a": "To stop the cooking",
+      "no": {
+       "To make the shell harder": "does-not-know-it-yet",
+       "To wash away the taste of the shell": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "taste",
+      "show": "A grown-up beats eggs for an omelet. Somebody says to you: taste whether there is enough salt.",
+      "a": "Say no, and taste it when it is cooked",
+      "no": {
+       "Lick the fork, just once": "spreads-the-germs",
+       "Taste one drop, a drop is too small for germs": "spreads-the-germs"
+      }
+     },
+     {
+      "id": "hands",
+      "show": "You touched an egg from the carton. Next you want to butter your bread.",
+      "a": "Soap and water",
+      "no": {
+       "A dry towel": "spreads-the-germs",
+       "Nothing, the shell looks clean": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "carton",
+      "show": "Two eggs in the carton are cracked. Nobody knows since when.",
+      "a": "Throw them out",
+      "no": {
+       "Use them first": "goes-by-the-look",
+       "Tape the cracks and keep them": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "boss-the-cook",
+   "can": "crack",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "crack one pretend egg so that the yolk stays whole",
+      "orders": "tap the middle on the flat counter until there is a dent; put both thumbs in the dent; open it low over the cup; look for bits of shell; wash your hands"
+     },
+     {
+      "job": "crack two pretend eggs, each into the cup first and then into the bowl",
+      "orders": "tap; thumbs in the dent; open it low over the cup; look for shell; tip it into the bowl; do the same with the second egg; wash your hands"
+     },
+     {
+      "job": "crack one pretend egg that leaves a bit of shell in the cup",
+      "orders": "tap; thumbs in the dent; open it low over the cup; look for shell; lift the shell out with a clean spoon; wash your hands"
+     }
+    ]
+   },
+   "materials": "an empty cup, an empty bowl and a spoon | the egg is only pretend: your hand is empty",
+   "setup": "you are the cook, and your child is the boss | the job: {job} | do exactly what the boss says and no more | if a step is missing, act out what would happen",
+   "ask": "\"I am a cook who knows nothing | tell me every step.\" | A full list of orders: {orders} | ask, \"Why low over the cup? | why into the cup first?\" (The yolk stays whole, and one bad egg or bit of shell spoils only the cup.) \"Why does the cook wash hands at the end?\" (Raw egg can carry germs.)",
+   "watch": [
+    {
+     "see": "gives the steps in order and ends with washing",
+     "means": "your child may have the whole job in mind, not only the crack",
+     "next": "play a cook who makes one mistake, and let your child find it"
+    },
+    {
+     "see": "forgets to look for shell",
+     "means": "the crack feels like the end",
+     "next": "take a pretend bite and say, \"Crunch.\""
+    },
+    {
+     "see": "asks to crack a real egg",
+     "means": "that is a natural wish",
+     "next": "say, \"A real raw egg is my job for now | you know the order already.\""
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-did-the-heat-do",
+   "can": "heat",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "plate": "small creamy lumps, moist, and nothing runs",
+      "cause": "low heat, stirred all the time, stopped at the right moment",
+      "change": "nothing"
+     },
+     {
+      "plate": "dry, rubbery lumps with water on the plate",
+      "cause": "it cooked too long",
+      "change": "stop sooner next time"
+     },
+     {
+      "plate": "hard brown edges, while the white on top is still wet",
+      "cause": "the heat was too high, so the outside was done before the top",
+      "change": "use lower heat and a lid"
+     },
+     {
+      "plate": "pale lumps, and some egg still runs",
+      "cause": "it has not cooked long enough",
+      "change": "cook it on low heat until nothing runs"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "sit at the table | say that a cook made an egg and wants advice | read what is on the plate: {plate}",
+   "ask": "\"What did the heat do? | is it ready to eat?\" | likely cause: {cause} | ask, \"What should the cook change?\" | answer: {change} | your child draws the plate and writes one line of advice | then swap: your child describes a plate, and you find the cause",
+   "watch": [
+    {
+     "see": "links what is on the plate with heat or time",
+     "means": "your child may understand what heat does to egg",
+     "next": "ask, \"What would very high heat do?\""
+    },
+    {
+     "see": "says it is ready because it is brown",
+     "means": "brown shows only the outside",
+     "next": "ask, \"Does anything still run?\""
+    },
+    {
+     "see": "would like the dry one best",
+     "means": "taste is not an error",
+     "next": "say, \"Then the cook knows what you like | it is safe, because nothing runs.\""
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "liquid-or-solid",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "test": "lay each bottle on its side and spin it; stop it with one finger for a moment, then let go",
+      "clue": "the water bottle starts to turn again, because the water inside was still moving; the rice bottle stays still"
+     },
+     {
+      "test": "let both roll down a board that is raised a little at one end",
+      "clue": "the water bottle is often first, because the water inside hardly has to turn with it"
+     },
+     {
+      "test": "close your eyes, take one bottle in your hands and tip it slowly from end to end",
+      "clue": "in one you feel the weight slide, and in the other nothing moves"
+     }
+    ]
+   },
+   "materials": "two equal small plastic bottles | fill one nearly full with cold water and pack the other full of dry rice, then screw both caps tight | put a sock over each",
+   "setup": "the bottles are pretend eggs: one is raw and liquid inside, one is cooked and solid | your child does not know which is which | the test: {test}",
+   "ask": "\"No opening and no peeking | what do you notice? | which one is liquid inside?\" | the clue: {clue} | take the socks off to check | then ask, \"A cook has two eggs in their shells and forgot which one is cooked | what could the cook try?\" (Spin them, stop them for a moment and let go | the raw one starts to turn again.)",
+   "watch": [
+    {
+     "see": "says that something inside moves",
+     "means": "your child may picture liquid and solid",
+     "next": "ask, \"What would a bottle with frozen water do?\""
+    },
+    {
+     "see": "guesses by weight",
+     "means": "the two do weigh different amounts",
+     "next": "ask, \"What does it do when it moves?\""
+    },
+    {
+     "see": "sees no difference",
+     "means": "the spin may have been too slow, or the rice is loose",
+     "next": "pack the rice tighter and try again on a smooth floor"
+    }
+   ],
+   "safety": "dry rice: choking risk for a child under 3 or one who mouths things | keep the caps on"
+  }
+ ],
+ "left_out": {
+  "real raw eggs": "germs on hands and counter, and egg allergy; a grown-up handles them",
+  "runny yolks as a goal": "food-safety advice says firm for children; pasteurized eggs are a choice for a grown-up",
+  "frying": "hot fat"
+ },
+ "sources": [
+  "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
+  "https://extension.oregonstate.edu/imported-publication/perfect-hard-cooked-eggs",
+  "https://www.cdc.gov/food-safety/foods/no-raw-dough.html (from practice/SAFETY-FACTS.md, not opened again)",
+  "from memory: a cooked egg spins evenly, a raw one wobbles and starts again after a short stop; the gray-green ring is harmless"
+ ]
+}

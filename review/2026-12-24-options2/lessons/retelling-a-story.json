@@ -1,0 +1,17 @@
+{
+ "id": "retelling-a-story",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"To read the book again without stopping\", \"To say what happened in the story in your own words\", \"To pretend you read it\", \"To only tell the ending\"]",
+   "new": "  options: [\"To read the book again without stopping\", \"To say what happened in the story in your own words\", \"To pretend you read it\", \"To only tell how the story ends and nothing else\"]",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"You must read it yourself\", \"You can retell any story you heard and understood\", \"Only if it has pictures\", \"Only if someone helped you\"]",
+   "new": "  options: [\"You must read it yourself before you can retell it\", \"You can retell any story you heard and understood\", \"Only if it has pictures\", \"Only if someone helped you\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

@@ -1,0 +1,337 @@
+{
+ "topic": "real-vs-make-believe",
+ "understand": {
+  "could": "some things in a story could really happen; some could not happen anywhere but in a story",
+  "mix": "one story can have both",
+  "still-made-up": "a story about things that could happen can still be made up",
+  "true-inside": "a story that could not happen can have feelings and troubles that people really have"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells events that could happen from events that could not"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "gives a reason why something could not really happen"
+  },
+  "mixed": {
+   "claim": "transfer",
+   "does": "finds the part of a mixed story that could not happen"
+  },
+  "turn": {
+   "claim": "produce",
+   "does": "changes something ordinary into something that could not happen"
+  },
+  "true-part": {
+   "claim": "explain",
+   "does": "finds something people really feel or do in a make-believe story"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "two-bowls",
+   "can": "sort",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e1": "a cup falls off the table",
+      "e2": "a cup sings a song to the plates",
+      "e3": "a person walks through a wall",
+      "e4": "two people laugh at the same time",
+      "answers": "could, only in a story, only in a story, could"
+     },
+     {
+      "e1": "a chair runs down the street",
+      "e2": "someone spills some water",
+      "e3": "it rains all day",
+      "e4": "a person turns into a frog",
+      "answers": "only in a story, could, could, only in a story"
+     },
+     {
+      "e1": "somebody sneezes",
+      "e2": "a shoe gets lost",
+      "e3": "it rains soup",
+      "e4": "a pillow asks for a pillow",
+      "answers": "could, could, only in a story, only in a story"
+     }
+    ]
+   },
+   "materials": "two bowls that look different | six spoons",
+   "setup": "say: this bowl is for things that could happen; this bowl is for things that only happen in stories | do two together first: somebody drops a sock (could happen); a sock tells a joke (only in a story) | leave those two spoons in as a reminder | then the four",
+   "ask": "say one at a time, same voice for each, eyes on child, not on a bowl: {e1}; {e2}; {e3}; {e4} | child puts a spoon in a bowl for each | answers in order: {answers} | getting all four right by luck happens about 1 time in 16, so play again another day with others",
+   "watch": [
+    {
+     "see": "puts all four where they belong",
+     "means": "may be telling them apart",
+     "next": "ask about one: what makes you think so?"
+    },
+    {
+     "see": "says: I never saw that",
+     "means": "going by what they have seen, a usual way to decide",
+     "next": "ask: could it happen to someone, somewhere?"
+    },
+    {
+     "see": "says: I saw it in a cartoon",
+     "means": "on a screen it did happen",
+     "next": "ask: could it happen here in our kitchen?"
+    },
+    {
+     "see": "puts all in one bowl, or takes turns with the bowls",
+     "means": "may not have the game yet, or may like that bowl",
+     "next": "act out one of each kind and place those spoons together"
+    },
+    {
+     "see": "puts what they would like to happen in the first bowl",
+     "means": "wishing and could-be are close",
+     "next": "say: I wish it too! could it?"
+    }
+   ],
+   "safety": "metal or wooden spoons too big to fit whole in a mouth; bowls that do not break"
+  },
+  {
+   "id": "let-us-try-it",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "a sock walked across the floor all by itself",
+      "needs": "a sock",
+      "try": "put the sock on the floor and watch it for a little while",
+      "reason": "a sock has no muscles and cannot move itself"
+     },
+     {
+      "event": "a spoon said good morning",
+      "needs": "a spoon",
+      "try": "say good morning to the spoon and listen for a little while",
+      "reason": "a spoon has no mouth and is not alive"
+     },
+     {
+      "event": "a person jumped as high as the roof",
+      "needs": "a clear bit of floor",
+      "try": "stand on the floor and jump as high as you can",
+      "reason": "our legs are not strong enough, and we come down again"
+     },
+     {
+      "event": "a stone grew into a bigger stone when it was given water",
+      "needs": "a stone as big as your fist and a little water",
+      "try": "put a few drops on the stone and look at it again after supper",
+      "reason": "a stone is not alive and does not grow from a drink"
+     }
+    ]
+   },
+   "materials": "{needs}",
+   "setup": "say, as if you wonder: in a story, {event} | in our home we can try",
+   "ask": "try it together: {try} | ask: what happened? | then: why could that only be in a story? | one reason: {reason} | the reason can be in any words",
+   "watch": [
+    {
+     "see": "gives a reason about how things really are",
+     "means": "may be thinking about what makes it impossible",
+     "next": "ask: what in real life is a bit like it?"
+    },
+    {
+     "see": "says: because it is not real",
+     "means": "right, and the reason is still missing",
+     "next": "ask: what would it need to be able to do that?"
+    },
+    {
+     "see": "plays that it did happen",
+     "means": "may be pretending, and knows it",
+     "next": "play along; then ask: and when we are not pretending?"
+    },
+    {
+     "see": "says it did not work this time",
+     "means": "may think it could still happen",
+     "next": "try once more; then tell your reason"
+    }
+   ],
+   "safety": "jump only straight up, from a clear floor | no trying to fly, no climbing on or jumping off things"
+  },
+  {
+   "id": "which-bit-could-not",
+   "can": "mixed",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "Lena missed the bus and had to walk. It began to rain. \"I know a quicker way,\" said her umbrella. She came home with wet socks.",
+      "never": "the umbrella talked",
+      "could": "missing the bus, rain, wet socks"
+     },
+     {
+      "story": "Sam and his aunt planted a bean. By lunchtime it had grown up past the clouds. His aunt made soup. They ate it on the step.",
+      "never": "the bean grew past the clouds in one morning",
+      "could": "planting a bean, making soup, eating on a step"
+     },
+     {
+      "story": "The moon came down and sat on the roof. The people in the house heard a bump. They put on their coats and went out to look. The grass was wet.",
+      "never": "the moon sat on the roof",
+      "could": "hearing a bump, putting on coats, wet grass"
+     },
+     {
+      "story": "A dog ran off with a shoe. A boy chased it around the yard. He got the shoe back with a tooth mark in it. Then the shoe turned into a loaf of bread.",
+      "never": "the shoe turned into bread",
+      "could": "a dog taking a shoe, a chase, a tooth mark"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "tell it at an even pace, no funny voice for any part: {story}",
+   "ask": "ask: which part could not really happen? | answer: {never} | then: which part could happen? | for example: {could} | tell it again if asked",
+   "watch": [
+    {
+     "see": "finds the part, and one that could be",
+     "means": "may see that one story can hold both",
+     "next": "child adds one more thing that could not happen"
+    },
+    {
+     "see": "says the whole story could not happen",
+     "means": "one such part colors the rest",
+     "next": "go back to one ordinary part: and this?"
+    },
+    {
+     "see": "names a part that could happen but is odd",
+     "means": "unusual can feel impossible",
+     "next": "say: it is rare, and it could be; is there one that nobody could do?"
+    },
+    {
+     "see": "tells the part they liked best",
+     "means": "the question may have slipped by",
+     "next": "say: I like that too; could it really happen? what would stop it?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "make-it-impossible",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "line": [
+      "I put on my shoes and went out.",
+      "We had soup for supper.",
+      "The cat sat by the window.",
+      "It was windy, and my hat blew off."
+     ]
+    }
+   },
+   "materials": "none | good on a walk or in a line",
+   "setup": "adult says something ordinary: {line} | show once with another line: I ate an apple. The apple ate my hat.",
+   "ask": "say: change it so that it could only happen in a story | then: now change it back so that it could really happen",
+   "watch": [
+    {
+     "see": "makes one that nobody could do",
+     "means": "may know where the line is",
+     "next": "ask: what would happen next in that story?"
+    },
+    {
+     "see": "uses your example with one word changed, such as: the soup ate my hat",
+     "means": "may be copying the example, or may have the idea",
+     "next": "say: now one where nobody eats anything"
+    },
+    {
+     "see": "makes one that is odd but could be, such as soup for breakfast",
+     "means": "unusual and impossible are close",
+     "next": "say: that could happen; can you go further, so that nobody could do it?"
+    },
+    {
+     "see": "says something that is not linked",
+     "means": "enjoying the idea",
+     "next": "take their idea and ask: could that really happen? why not?"
+    },
+    {
+     "see": "is stuck",
+     "means": "starting from nothing is hard",
+     "next": "offer a helper: what if it could talk? what if it was as big as a house?"
+    }
+   ],
+   "safety": "near a road: hold hands; the game can wait"
+  },
+  {
+   "id": "true-inside",
+   "can": "true-part",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "A teapot was afraid of the dark cupboard. A spoon went in with her and held her handle.",
+      "never": "a teapot being afraid, a spoon walking",
+      "people": "being afraid of the dark, keeping a friend company"
+     },
+     {
+      "story": "A cloud was cross because nobody asked it to play. It rained on the game. Later it was sorry and made some shade.",
+      "never": "a cloud being cross or sorry",
+      "people": "feeling left out, being sorry and trying to put it right"
+     },
+     {
+      "story": "Two rocks wanted the same sunny spot. They grumbled for a hundred years. Then they took turns.",
+      "never": "rocks wanting something and taking turns",
+      "people": "wanting the same thing, grumbling, taking turns"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "tell it once: {story}",
+   "ask": "ask: what in this story could never happen? | {never} | then: what in it do people really feel or do? | for example: {people}",
+   "watch": [
+    {
+     "see": "finds something that people really feel or do",
+     "means": "may see that a made-up story can hold something true",
+     "next": "ask: do you know another story like that?"
+    },
+    {
+     "see": "says nothing in it is real",
+     "means": "right about the things in it; the feeling is harder to spot",
+     "next": "ask: could a person be like that? how?"
+    },
+    {
+     "see": "tells about a time of their own",
+     "means": "found the true part",
+     "next": "listen; say: so that bit is true for people too"
+    },
+    {
+     "see": "only likes the funny part",
+     "means": "enjoyed the story",
+     "next": "fine; ask one question, then stop"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "any screen task": "needs a picture of each event that shows it cannot happen, and cartoon art looks like pretend for both kinds",
+  "is this character real": "children of three and four often guess with new characters; ask about what happens instead",
+  "visitors and beings that families speak of in different ways, ghosts and dinosaurs": "families differ, or the answer is confusing",
+  "rare things that are possible, as right or wrong": "young children often call them impossible",
+  "pretending": "pretend-play-and-imagination covers it",
+  "a true account or a made-up one that could be true": "fiction-vs-nonfiction covers it"
+ }
+}

@@ -21,57 +21,76 @@ status: draft
 # Understanding Fairness
 
 ## Core Idea
-Fairness does not always mean everyone gets exactly the same thing — it means everyone gets what they need. A tall person and a short person might need different-sized stools to see over a fence, and giving them different stools is fair even though it is not equal. Understanding the difference between equal (same for everyone) and equitable (right for each person) helps you make better judgments about what is truly fair.
+Fair can mean the same for each, more for who needs more, or more for who did more. No one of them fits every time. Before you judge, ask what the rule is for, who decided and what you do not know. You may say that something is unfair. Being treated worse because of who you are is unfair, and a grown-up has to help. Being hit, hurt or scared, or touched when you do not want it, is never a question of fair turns, shares or rules. You need no reason: go, tell a grown-up you trust, and the next one if the first does not help.
 
 ## How It's Best Learned
-Use visual examples (like the fence analogy with different-height stools) to illustrate the difference between equal and fair. Discuss classroom scenarios where what seems unfair at first makes sense when you understand the context. Create class rules together and discuss why some rules treat different situations differently.
+1. Listen to sentences. Which idea of fair is behind each: the same for each, need, or what somebody did?
+2. Draw the fence with numbers and share out three boxes in two ways. Who can see each time?
+3. Before judging, ask, "What would I need to know?" Not "Is it my friend?" and not "What do I get?"
+4. Make a rule without knowing which part you will have. Then draw slips.
+5. Practice saying it: what happened, why it is unfair, what I would like.
+
+If somebody gets something extra, the reason may be private, so do not guess at classmates' troubles. If your child is left out or treated worse for skin, language, religion, a disability, or being a girl or a boy, take it up yourself. Your child should not have to do that alone. If your child is stuck, ask, "What would somebody say who is not in it?"
 
 ## Common Misconceptions
-- Thinking fair always means equal — everyone gets exactly the same thing; fairness means everyone gets what they need, which sometimes looks different.
-- Believing that if something feels unfair to you, it definitely is unfair; sometimes understanding the bigger picture changes your perspective.
-- Assuming that pointing out unfairness is complaining; advocating for fairness is an important and positive thing to do.
+- Your child thinks fair always means the same. For votes and turns it often does. For glasses and crutches it does not.
+- Your child thinks fair always means what each one needs. Point out that who did more work may also have a good claim.
+- Your child thinks it is unfair whenever they get less. Ask how it came about.
+- Your child thinks what a grown-up decides is always fair. Say, "You may ask for the reason and say what you think, if you feel safe with that person. If not, ask another grown-up."
+- Your child thinks saying it is unfair is whining. It helps when they say what should be different.
+- Your child thinks they have to know everybody's reason. Say that some reasons are private.
 
 ## Questions
 
 ```yaml
-- question: "What does fairness mean?"
+- question: "Three children picked berries. Ana says: each gets a third. Ben says: who picked most gets most. Which is true?"
   type: multiple-choice
-  options: ["Everyone gets exactly the same thing", "Everyone gets what they need, which sometimes means different things", "The stronger person always gets to decide", "Being nice to people you like"]
-  answer: 1
-  explanation: "Fairness means everyone gets what they need. A tall and short person might need different stools to see over a fence, and giving them different stools is fair even though it is not equal."
+  options: ["Only Ana can be right", "Only Ben can be right", "They use two ideas of fair", "Neither of them cares about fairness"]
+  answer: 2
+  explanation: "Ana goes by the same for each, and Ben by who did more. A third idea is more for who needs more. They could agree on one before they start picking."
 
 - question: "Fair always means everyone gets exactly the same thing."
   type: true-false
   answer: false
-  explanation: "Fair means what is right for each person, which sometimes looks different. A person with a broken leg might need a crutch while others do not — giving them a crutch is fair."
+  explanation: "Sometimes it does: one vote for each, the same rules for all in a game. Sometimes who needs more gets more, such as crutches for a broken leg. Sometimes who did more gets more, such as pay for longer work."
 
-- question: "True or false: If something feels unfair to you, it definitely is unfair."
+- question: "If something feels unfair to you, it definitely is unfair."
   type: true-false
   answer: false
-  explanation: "Sometimes something feels unfair at first because you do not understand the whole situation. Understanding the bigger picture can help you see why something might actually be fair."
+  explanation: "The feeling is a good reason to look closer. How was it decided, and what do I not know? Sometimes there is a good reason, and sometimes it really is unfair. Then you may say so, and a grown-up can help."
 
-- question: "Your teacher lets the faster reader have longer books to read. Is this fair?"
+- question: "Kim gets five dollars for raking leaves, Tom gets three. What helps most to decide whether that is fair?"
   type: multiple-choice
-  options: ["No, because everyone should read the same book", "Yes, because everyone gets what they need to learn", "Maybe, depending on why the teacher made that choice", "No, the slow reader should get the longer book"]
+  options: ["Whether Kim is your friend", "How much work each one did", "Whether you want money too", "Who was more pleased with it"]
   answer: 1
-  explanation: "This is fair because everyone is getting what they need. The faster reader needs a more challenging book to keep learning. Fairness is giving everyone what helps them most."
+  explanation: "If both did the same work, three and five look unfair. If Kim raked much longer, it looks different. First find out, then judge."
 
-- question: "Describe a situation where something felt unfair. Was it really unfair?"
+- question: "The whole group loses its free time because two were loud. Finn had been quiet. Is that fair? What could he say?"
   type: short-answer
-  answer: "I thought it was unfair when my friend got extra help with math and I did not. Then I realized I do not need the extra help, but she does. Now I understand it was actually fair."
-  explanation: "A good answer shows growth in understanding that fairness is about giving people what they need, not about everyone getting identical treatment."
+  answer: "Many people would say no, because he did nothing wrong. He could say calmly: I was quiet, could only those who were loud put it right? If he does not feel safe with that teacher, he can tell another grown-up."
+  explanation: "A good answer gives a reason and says what should be different. Somebody may also defend the rule with a reason. You may think of something of your own. You need not tell it."
 ```
 
 ## Explainer
 
-**Fairness does not always mean everyone gets exactly the same thing — it means everyone gets what they need**. This is tricky because our brains like equal better. Equal is easy to understand: everyone gets one apple, everyone reads the same book, everyone gets 15 minutes of recess. But fairness is sometimes more complicated than equal.
+Each idea of fair has its place.
 
-**Think about the fence example**: A tall person and a short person want to see over a fence. If you give them each one stool, the tall person can still see but the short person still cannot. That is equal but not fair. If you give the short person two stools and the tall person none, now the short person can see over the fence. That is not equal, but it is fair — both people get what they need.
+- **The same for each:** one vote for each person.
+- **More for who needs more:** crutches for somebody with a broken leg.
+- **More for who did more:** more pay for somebody who worked longer.
 
-**The difference between equal and equitable** is important. Equal means the same for everyone. Equitable means right for each person. **Fairness is equitable — it gives people what they actually need, not just what looks the same**. A person with a broken leg needs a crutch. A person with good legs does not. Giving a crutch to the person with a broken leg is fair.
+People often quarrel because they are using two different ideas.
 
-**Sometimes something feels unfair at first because you do not understand the whole situation**. Your teacher might let one student have extra recess time because that student has anxiety and needs breaks. You might feel like 'Why do they get extra time and I don't?' But when you understand the bigger picture — that they have a real need — you can see that it is actually fair.
+Now picture a fence 130 cm high. Three people want to see over it. Their eyes are at 140, 110 and 75 cm. There are three boxes, each 30 cm high.
 
-**Pointing out when something is unfair is not complaining — it is advocating for fairness**. If everyone is being told to sit still for 45 minutes but a child with ADHD cannot do that, saying 'That is not fair' is right. Asking for what is fair is important. But before you say something is unfair, make sure you understand the whole situation.
+- One box each: their eyes are at 170, 140 and 105. The smallest does not see.
+- None, one and two boxes: 140, 140 and 135. All see.
+- If each one just wants a box to sit on, one each is fairer.
 
-**Fair people think about what other people need**. They ask themselves: What would help this person? What do they need that I might not need? How can we make sure everyone gets what they need to succeed? This kind of thinking makes the world a kinder and more just place.
+**Equal** means the same for each. **Equitable** means what fits each one's need.
+
+You may not know the whole story. There can be a private reason for extra time or a break. You may ask, "Is there a reason?" and "Could I have that too, if I need it?" Sometimes you find out more, and it still is unfair.
+
+To say so, tell what happened, why it is unfair and what you would like. Pick a calm moment and somebody you feel safe with. If you do not feel safe with that person, tell another grown-up. Your own needs count as much as those of others.
+
+If somebody is treated worse because of skin, language, religion, a disability, or being a girl or a boy, tell a grown-up you trust, and the next one if nobody listens. Being hurt, scared or touched when you do not want it is not about fair or unfair: leave and tell, whatever the rule was.

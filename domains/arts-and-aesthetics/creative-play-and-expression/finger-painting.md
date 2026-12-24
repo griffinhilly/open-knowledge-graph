@@ -29,37 +29,47 @@ status: draft
 Finger painting means using your fingers and hands instead of a brush to spread paint on paper. You can swirl, dot, smear, and drag the paint with your fingertips, palms, and even your fists. It is messy, fun, and a wonderful way to feel the paint and make art.
 
 ## How It's Best Learned
-Set up a covered table with large paper and washable finger paint. Show children how to dip fingers in paint and spread it on paper. Encourage them to use different parts of their hands. Play music while painting. Talk about how the paint feels. Always have a washing station ready.
+1. Put on old clothes and keep a wet cloth within reach. Set out a tray or taped paper and two spoonfuls of one washable, child-safe finger paint.
+2. Say, "I wonder what marks you can make with one fingertip." Wait. Then try knuckles, palm and fist side. Say what you see, such as wide or thin. Skip praise and "What is it?"
+3. Spread paint thin on a tray, draw in it, smooth it over and draw again.
+4. Talk about the feel, such as slippery or cool. Mix a spoonful of clean sand into a little paint and ask what is different.
+5. Later, draw in thin paint on the tray, press paper on top and peel it off. The print comes out flipped, as in a mirror. Guess first.
+
+Your child says when it is finished. Then wash hands together. Paint is not for eating. Keep hands from eyes, wait if there are cuts or sore skin, and wipe wet floors.
+
+If your child will not touch it, tape a closed zip-top bag of paint flat to the table and let them draw on the outside. Stay beside it, because plastic bags are a suffocation risk, and throw it away after. You can offer a brush instead. Never push.
 
 ## Common Misconceptions
-- Finger painting is just for babies; finger painting is a real art technique used by artists of all ages.
-- It is too messy to be worthwhile; the sensory experience is a key part of learning.
-- You cannot make real art with your fingers; hands can create textures and effects that brushes cannot.
+- Your child dips a finger and wants it wiped at once. Some children dislike the feel, so keep a cloth close and try paint inside a taped bag, staying beside it.
+- Your child uses one finger only. Make a palm or knuckle mark beside them, then wait.
+- Your child presses paper on the paint and expects the same picture. A print is flipped, so hold the paper beside the tray and compare the same part on each.
+- Your child says "yucky" when asked how it feels. That tells you about liking, so add a texture word such as slippery.
+- Finger painting is not only for babies. Some grown-up artists paint with their fingers.
 
 ## Questions
 
 ```yaml
 - question: "What do you use to paint in finger painting?"
   type: multiple-choice
-  options: ["A paintbrush", "Your fingers and hands", "A sponge", "A pencil"]
+  options: ["A paintbrush", "Your fingers", "A sponge", "A pencil"]
   answer: 1
   explanation: "In finger painting, you use your fingers and hands to spread the paint. That is what makes it so special and fun!"
 
-- question: "What is one way to make marks in finger paint?"
+- question: "Which of these makes marks in finger paint with only your hand?"
   type: multiple-choice
-  options: ["Use a ruler to draw straight lines", "Use your fingertip to make dots and swirls", "Use scissors to cut the paint", "Use tape to hold the paint down"]
+  options: ["Pull a ruler through it", "Dot it with a fingertip", "Drag a comb through it", "Press a sponge on it"]
   answer: 1
-  explanation: "You can use your fingertip to make dots, swirls, lines, and all kinds of marks in the paint. You can also use your palm, knuckles, or fist!"
+  explanation: "A fingertip makes dots, lines and swirls, and your palm, knuckles and fist make other marks. The other three are tools, which make marks too."
 
 - question: "Finger painting is a real way to make art."
   type: true-false
   answer: true
   explanation: "Absolutely! Finger painting is used by real artists. Your hands can create amazing textures and patterns that are hard to make with a brush."
 
-- question: "You should keep your hands perfectly clean while finger painting."
+- question: "You can only finger paint with the tip of one finger."
   type: true-false
   answer: false
-  explanation: "No! The whole point of finger painting is to get your hands into the paint. Getting messy is part of the fun. You wash your hands when you are done."
+  explanation: "Any part of your hand can make marks, such as your palm, knuckles or the side of your fist. You wash your hands when you are done."
 
 - question: "How does finger paint feel on your hands? Describe it."
   type: short-answer
@@ -73,6 +83,6 @@ Set up a covered table with large paper and washable finger paint. Show children
 
 **There are many ways to make marks with your hands.** You can drag one finger through the paint to make a line. You can press your fingertip down to make a dot. You can swirl your whole hand around to make big circles. You can press your palm flat to make a handprint. You can even use your knuckles or the side of your fist to make interesting textures.
 
-**Finger painting helps you feel art, not just see it.** When you touch the paint, you feel how slippery and cool it is. You feel it squish between your fingers. This is called a **sensory experience**, and it helps your brain learn in a special way. You are learning about how things feel at the same time as you are making art.
+**When you touch the paint, you can feel that it is slippery, wet and maybe cool.** This is called a **sensory experience**, which means something you notice with your senses. You can look at the marks and feel the paint at the same time. If you do not like the feel, that is fine. Paint inside a taped bag, set up by a grown-up who stays with you, still makes marks.
 
-**Do not worry about the mess.** Wear old clothes or a smock, cover the table, and have towels and water ready for cleanup. The mess is part of the experience! Some of the most beautiful paintings in the world are made with hands, not brushes. Your finger painting is real art, and the joy of making it is just as important as how it looks when it is done.
+**Wear old clothes, cover the table, and have towels and water ready.** Some artists paint with their fingers and hands on purpose. Your finger painting is real art, and making it matters as much as how it looks.

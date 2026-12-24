@@ -1,0 +1,140 @@
+{
+ "title": "Where food goes",
+ "intro": "Your child is learning that food goes from the mouth through several parts, and has to become very small to pass into the blood. Most of that passing happens in the small intestine.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two neighbors.",
+   "next": "Trace the way of food with a finger down your own front, naming each part."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet.",
+   "next": "Find it in a picture of the belly in a body book."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may be starting from the end, or may have read the question the other way round.",
+   "next": "Ask, \"Where does food go in?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the steps and not yet what leads to what. With three steps it can also be a guess.",
+   "next": "Tell the trip of one bite aloud, from the lips on."
+  }
+ },
+ "tasks": {
+  "way-of-a-bite": {
+   "title": "The way of a bite",
+   "about": "Your child puts the stops of food in order and follows it into the blood."
+  },
+  "which-part-does-it": {
+   "title": "Which part does it",
+   "about": "Your child links each part to its job with food."
+  },
+  "whole-or-crushed": {
+   "title": "Whole or crushed",
+   "materials": "Two sugar cubes, a spoon, a clock, and two clear plastic cups with the same amount of {water}.",
+   "setup": "Leave one cube whole and crush the other with the spoon. Put them in at the same time, and {stir}.",
+   "say": "\"Which will be gone first, and why?\" Watch and write the time. \"What did we keep the same? What does this say about chewing?\" The crushed one goes sooner, since water reaches more of it at once. Chewing gives the juices more places to work. Most food needs juices to break it down too.",
+   "watch": [
+    {
+     "see": "Says small bits have more outside for the water to touch.",
+     "means": "Your child may see why teeth come first.",
+     "next": "Ask, \"Which foods would you chew longest?\""
+    },
+    {
+     "see": "Says there is less sugar in the crushed one.",
+     "means": "It looks like less in the cup.",
+     "next": "Ask, \"Did we take any away?\""
+    },
+    {
+     "see": "Both take about the same time.",
+     "means": "Stirred hard, or the cube was not really crushed.",
+     "next": "Crush finer and do not stir."
+    },
+    {
+     "see": "Wants to eat the sugar.",
+     "means": "Of course.",
+     "next": "Say, \"Not what was in the cups. This one is for looking.\""
+    }
+   ],
+   "safety": "Use cool or room-warm water, never hot, in plastic cups. Wash hands, do not drink the test water, and empty the cups after. Wipe up sticky spills.",
+   "values": {
+    "do not stir either": "do not stir either one",
+    "give each one the same three slow stirs": "give each the same three slow stirs"
+   }
+  },
+  "uphill-food": {
+   "title": "Food going uphill",
+   "materials": "One leg of old tights or a long thin old sock, with the toe cut off by you so both ends are open, and a small soft ball or rolled-up sock that fits with a little stretch.",
+   "setup": "The tube is the food pipe and the ball is a bite. Your child can {hold}. Put the ball in at the mouth end.",
+   "say": "\"Could food get to the stomach if it had to go this way?\" Move the ball by squeezing just behind it, hand after hand. \"Who does this in your body? Where else?\" Rings of muscle in the food pipe squeeze behind the bite, and the gut does the same. Food does not just fall.",
+   "watch": [
+    {
+     "see": "Squeezes behind the ball and says muscles do that.",
+     "means": "Your child may see that swallowing is a push.",
+     "next": "Ask, \"How does a giraffe or a horse drink with its head down?\""
+    },
+    {
+     "see": "Squeezes in front of the ball.",
+     "means": "It goes back or gets stuck, which is useful to see.",
+     "next": "Ask, \"Where must the squeeze be?\""
+    },
+    {
+     "see": "Says food falls down.",
+     "means": "It does help that we sit up.",
+     "next": "Lay the tube flat and ask, \"What now?\""
+    },
+    {
+     "see": "Wants to test it by eating upside down.",
+     "means": "A real scientist's wish.",
+     "next": "Say, \"No, that can make you choke. The sock does it for us.\""
+    }
+   ],
+   "safety": "Never eat or drink lying down, upside down or while running, because of choking. Tights never go around a neck; put them away after. A small ball is not for a child under 3 or one who mouths things."
+  },
+  "letter-to-a-friend": {
+   "title": "Answer a friend",
+   "materials": "Paper and pencil.",
+   "setup": "Say, \"A friend wrote: {claim}.\"",
+   "say": "\"Write back in two or three sentences. What is right in it? What is not?\" One answer: {answer}.",
+   "watch": [
+    {
+     "see": "Keeps the true part and mends the rest.",
+     "means": "Your child may know the trip well enough to use it.",
+     "next": "Ask, \"Which part of the trip surprised you?\""
+    },
+    {
+     "see": "Says only that it is wrong.",
+     "means": "Your child has the answer and needs the reason.",
+     "next": "Ask, \"So what happens instead?\""
+    },
+    {
+     "see": "Agrees with the friend.",
+     "means": "It is a common idea.",
+     "next": "Look at the order of the stops together."
+    },
+    {
+     "see": "Talks about being sick or a sore tummy.",
+     "means": "Your child knows it from life.",
+     "next": "Listen. If it hurts now, that is a different matter, so see to it."
+    }
+   ],
+   "safety": "For belly pain that is strong, does not go away or comes back often, call your child's doctor.",
+   "values": {
+    "right: the stomach breaks food down. missing: it begins in the mouth, and most useful parts go into the blood in the small intestine": "it is right that the stomach breaks food down, but this begins in the mouth, and most useful parts go into the blood in the small intestine",
+    "right: it gets soft and soupy. not right: ice melts just by getting warm; here muscles squeeze and juices break the food into other, smaller parts": "food does get soft and soupy, but ice melts just by getting warm, while here muscles squeeze and juices break food into other, smaller parts",
+    "right: parts of a carrot are useful for eyes. missing: they are broken down first, pass into the blood, and the blood takes them all over the body": "parts of a carrot are useful for eyes, but they are broken down first, pass into the blood and travel all over the body",
+    "an hour later much of it is often still in the stomach; the whole trip often takes more than a day and can take several": "an hour later much of it is often still in the stomach, and the whole trip often takes more than a day and can take several"
+   }
+  }
+ },
+ "lines": {
+  "food-part": "Which part does this job? Tap one. Then tap the check mark.",
+  "food-part.why": "Each part has its own job with food. The stomach is only one of them.",
+  "bite": "Follow one bite of an apple. Tap them in order. Then tap the check mark.",
+  "bite.why": "Food goes mouth, food pipe, stomach, small intestine, large intestine, then out.",
+  "bread": "Follow the good stuff from bread to a leg muscle. Tap them in order. Then tap the check mark.",
+  "bread.why": "Food is broken down small and goes into the blood, then to muscle."
+ },
+ "words": {
+  "A tube that pushes food down to the stomach": "A tube that squeezes each swallow down to the stomach"
+ }
+}

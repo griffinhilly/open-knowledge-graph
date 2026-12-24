@@ -1,0 +1,148 @@
+{
+ "title": "Inches and centimeters",
+ "intro": "Your child is learning that an inch is the same length on every correct ruler, and so is a centimeter. That is why a number of inches can be sent to somebody far away. A number without its unit does not tell a length.",
+ "errors": {
+  "counts-wrong": {
+   "means": "Your child may have read too fast, or may think a centimeter is longer than an inch.",
+   "next": "Read both aloud, with the unit. Show one inch and one centimeter side by side."
+  },
+  "thinks-they-match": {
+   "means": "This may be a guess. Your child may not know yet how the units compare.",
+   "next": "4 inches are about 10 centimeters. Go on from there."
+  },
+  "goes-by-the-number": {
+   "means": "Your child may not be looking at the unit.",
+   "next": "Show one of each unit, then look again."
+  },
+  "trusts-a-thing-as-a-unit": {
+   "means": "Your child may not think of hands, steps or crayons of other sizes.",
+   "next": "Ask, \"Is my hand as long as yours? Would the number come out the same?\""
+  },
+  "overlooks-the-missing-unit": {
+   "means": "Your child may think that the number says it all.",
+   "next": "Ask, \"6 what? 6 steps, or 6 inches?\""
+  },
+  "doubts-a-standard-unit": {
+   "means": "Your child may take the unit for a thing that comes in many sizes.",
+   "next": "Lay the inches of two rulers side by side."
+  },
+  "thinks-rulers-differ": {
+   "means": "Your child may think each ruler has its own inch.",
+   "next": "Lay two rulers together, 0 on 0."
+  },
+  "goes-by-the-unit": {
+   "means": "Your child may think that inches always win, because an inch is longer.",
+   "next": "Change the inches to centimeters first, then compare the numbers."
+  }
+ },
+ "tasks": {
+  "do-you-know-how-long": {
+   "title": "Do you know how long?",
+   "about": "This checks whether your child can tell which notes give a length that means the same to everybody."
+  },
+  "red-or-blue": {
+   "title": "Red or blue?",
+   "about": "This checks whether your child can compare two lengths by number and unit."
+  },
+  "a-strip-by-telephone": {
+   "title": "A strip by telephone",
+   "materials": "You need long strips of paper, two pencils, blunt scissors and a ruler with inches and centimeters. Two rulers are better.",
+   "setup": "Sit back to back, each with paper and pencil, and play that you talk on the telephone. Keep the rulers hidden at first.",
+   "say": "Say, \"Cut a strip as long as {one}.\" You do the same with yours. Lay the two strips together and ask, \"Are they alike?\" Then use a ruler, one after the other if you have only one, and each cut a strip {two} long. Compare again and ask, \"Why did the second message work better?\" Answer: {o} differ from person to person, the ruler's units do not.",
+   "watch": [
+    {
+     "see": "Says that {o} are not all the same, but the ruler's units are.",
+     "means": "Your child may see what a standard unit is for.",
+     "next": "Ask, \"What could you tell a shop, so that they cut it right?\""
+    },
+    {
+     "see": "Says one of you cut badly the first time.",
+     "means": "Your child may not be thinking of the size of the unit.",
+     "next": "Lay the two {o} side by side."
+    },
+    {
+     "see": "The first two strips come out nearly alike.",
+     "means": "This can happen when the sizes are close.",
+     "next": "Ask, \"Would it work with a baby, or with a giant?\""
+    },
+    {
+     "see": "The ruler strips differ a little.",
+     "means": "Cutting is never exact, and the start may not have been at 0.",
+     "next": "Look together at where the 0 is on the ruler."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Never put paper strips around a neck, and put them away after.",
+   "values": {
+    "2 of your own hands, from the wrist to the fingertips": "2 of your own hands, measured from the wrist to the fingertips"
+   }
+  },
+  "do-two-rulers-agree": {
+   "title": "Do two rulers agree?",
+   "materials": "You need {x}, two different rulers, or a ruler and a tape measure, both with inches, and paper and a pencil.",
+   "setup": "Lay {x} on the table. The rulers should look as different as possible.",
+   "say": "Ask first, \"If I measure with this one and you with that one, will we get the same number? Why?\" Each of you measures in inches and writes the number down before looking at the other. Then do it again with the edge of one ruler, not its 0, at the end. Ask, \"What happens to the number now?\" Answer: the same number, or very nearly. If there is a gap before the 0, the edge makes the number a little too small, because the bit in the gap is not counted.",
+   "watch": [
+    {
+     "see": "Says the number will be the same, since an inch is an inch.",
+     "means": "Your child may know what makes a unit a standard.",
+     "next": "Ask, \"And with your thumb and my thumb?\""
+    },
+    {
+     "see": "Thinks the longer ruler gives a larger number.",
+     "means": "Your child may be mixing up the ruler with the inches on it.",
+     "next": "Lay both rulers together, 0 on 0, and ask, \"Do the inches match?\""
+    },
+    {
+     "see": "The numbers differ by an inch or more.",
+     "means": "One of you may have started at the 1, or read the other side.",
+     "next": "Look together: where is the 0, and which side has inches?"
+    },
+    {
+     "see": "Sees no change with the edge at the end.",
+     "means": "On some rulers the 0 is right at the edge.",
+     "next": "Find a ruler with a gap, or draw one on paper."
+    }
+   ],
+   "safety": "Use no ruler with sharp or broken edges. Keep pencil points away from faces. Put the ruler and tape away after."
+  },
+  "a-word-is-missing": {
+   "title": "A word is missing",
+   "materials": "You need a ruler or tape measure with inches and centimeters, and a strip of paper a yard long, or some sheets taped end to end.",
+   "setup": "You read a message aloud, just as it stands: \"{s}\"",
+   "say": "Ask, \"Can we use this message? What would you ask back?\" Then your child draws {a} and {b} on the strip. Ask, \"What could go wrong if we guess?\" Answer: the unit is missing. {w}.",
+   "watch": [
+    {
+     "see": "Asks which unit.",
+     "means": "Your child may see that a number alone is not a length.",
+     "next": "Let your child write a message with a number and a unit for you."
+    },
+    {
+     "see": "Picks one unit because it makes sense here.",
+     "means": "That is good thinking, but the sender may still have meant the other.",
+     "next": "Ask, \"How sure are you? What would you do before cutting or buying?\""
+    },
+    {
+     "see": "Says the message is fine.",
+     "means": "Your child may hear the number as the whole answer.",
+     "next": "Show both lengths on the strip and ask, \"Which one is it?\""
+    },
+    {
+     "see": "Mixes up which length is longer.",
+     "means": "The two units are still new.",
+     "next": "Lay one inch and one centimeter side by side."
+    }
+   ],
+   "safety": "Never put paper strips around a neck, and put them away after."
+  }
+ },
+ "lines": {
+  "note": "You read this in a letter. Do you know how long it is? Tap one. Then tap the check mark.",
+  "note.yes": "Inches, centimeters, feet and meters are the same length for everybody.",
+  "note.dep": "These come in different sizes, so you would have to ask whose or which.",
+  "note.miss": "There is a number, but not what was counted.",
+  "two": "Which one is longer? Tap one. Then tap the check mark.",
+  "two.red": "Look at number and unit together. An inch is longer than a centimeter, about two and a half times.",
+  "two.blue": "Look at number and unit together. An inch is longer than a centimeter, about two and a half times.",
+  "two.same": "The same number of the same unit is the same length, whoever measures and with whatever ruler."
+ }
+}

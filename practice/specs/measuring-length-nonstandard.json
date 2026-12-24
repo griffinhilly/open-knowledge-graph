@@ -1,0 +1,420 @@
+{
+ "topic": "measuring-length-nonstandard",
+ "understand": {
+  "fill": "measuring = filling the length with same-size units, from one end to the other, no gaps, no overlaps",
+  "count": "the count tells how many of that unit",
+  "size": "small units give a bigger number, big units a smaller one; the length stays the same",
+  "name": "the number needs the name of the unit"
+ },
+ "can": {
+  "lay": {
+   "claim": "produce",
+   "does": "covers a line with units from end to end and counts them"
+  },
+  "repeat": {
+   "claim": "produce",
+   "does": "measures with only one unit, marking where it ends each time"
+  },
+  "predict": {
+   "claim": "explain",
+   "does": "says whether another unit will give more or fewer, and why"
+  },
+  "body": {
+   "claim": "transfer",
+   "does": "measures with hands or feet and explains why two people get different numbers"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "finds out which line is longer when the units differ"
+  },
+  "tell": {
+   "claim": "transfer",
+   "does": "tells a length so that someone in another room can make it"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "cover-the-line",
+   "can": "lay",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 4,
+      "unit": "paper strips",
+      "all": 7,
+      "less": 3
+     },
+     {
+      "n": 5,
+      "unit": "craft sticks",
+      "all": 8,
+      "less": 4
+     },
+     {
+      "n": 6,
+      "unit": "paper strips",
+      "all": 9,
+      "less": 5
+     },
+     {
+      "n": 7,
+      "unit": "craft sticks",
+      "all": 10,
+      "less": 6
+     }
+    ]
+   },
+   "materials": "{all} {unit}, all the same length | paper tape",
+   "setup": "before child looks: adult lays {n} {unit} end to end, puts tape along them, takes them away | tape on the floor is exactly {n} {unit} long",
+   "ask": "ask: how many {unit} long is this line? how can you find out? | child lays them and counts | answer: {n} {unit}",
+   "watch": [
+    {
+     "see": "starts at one end, ends touching, says {n}",
+     "means": "may know how units fill a length",
+     "next": "ask: how long is it? {n} what?"
+    },
+    {
+     "see": "leaves gaps, gets {less} or fewer",
+     "means": "may be counting things, not filling the line",
+     "next": "slide them together: is there room for more now?"
+    },
+    {
+     "see": "lets them overlap, gets more than {n}",
+     "means": "may want to use them all",
+     "next": "look at each place where two meet: does each one start where the last one stopped?"
+    },
+    {
+     "see": "starts away from the end, or goes on past it",
+     "means": "may not yet see that the line has a start and a stop",
+     "next": "put a finger on each end of the line: is all of it covered?"
+    }
+   ],
+   "safety": "paper pieces and sticks: not for a child who mouths things | tape: lift it after"
+  },
+  {
+   "id": "long-strips-short-strips",
+   "can": "predict",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "first": "long",
+      "a": 3,
+      "second": "short",
+      "b": 6,
+      "dir": "more",
+      "opp": "fewer",
+      "why": "each one covers less"
+     },
+     {
+      "first": "long",
+      "a": 4,
+      "second": "short",
+      "b": 8,
+      "dir": "more",
+      "opp": "fewer",
+      "why": "each one covers less"
+     },
+     {
+      "first": "short",
+      "a": 6,
+      "second": "long",
+      "b": 3,
+      "dir": "fewer",
+      "opp": "more",
+      "why": "each one covers more"
+     },
+     {
+      "first": "short",
+      "a": 10,
+      "second": "long",
+      "b": 5,
+      "dir": "fewer",
+      "opp": "more",
+      "why": "each one covers more"
+     }
+    ]
+   },
+   "materials": "5 long paper strips, as long as a new crayon | 10 short paper strips, exactly half as long: make them by folding long strips in half and cutting on the fold | paper tape",
+   "setup": "tape on the floor, exactly as long as {a} {first} strips end to end | child covers it with {first} strips: {a}",
+   "ask": "hold up a {second} strip | ask: if we use these, will we need more, or fewer, or the same number? how many do you think? | child guesses, then covers the line again | ask: did the line change? why is the number different? | answer: {b} {second} strips, {dir}, because {why}",
+   "watch": [
+    {
+     "see": "says {dir}, tells about the size of the strips",
+     "means": "may see how size and number work together",
+     "next": "fold a short strip in half: how many of these?"
+    },
+    {
+     "see": "says {opp}",
+     "means": "bigger strip, bigger number is a sensible first idea",
+     "next": "lay one long strip and two short ones side by side"
+    },
+    {
+     "see": "says the same number",
+     "means": "may think the number belongs to the line",
+     "next": "cover the line, then look at both rows together"
+    },
+    {
+     "see": "says {dir}, no reason",
+     "means": "may be a guess",
+     "next": "ask: show me with one long and one short strip"
+    }
+   ],
+   "safety": "paper pieces and crayon: not for a child who mouths things | adult does the cutting | keep scissors out of reach | tape: lift it after"
+  },
+  {
+   "id": "your-hands-my-hands",
+   "can": "body",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "the edge of a table",
+      "how": "hand spans, thumb to little finger, fingers spread",
+      "part": "hand"
+     },
+     {
+      "thing": "a rug or a bed, along one side",
+      "how": "hands laid flat, heel of the hand to fingertip",
+      "part": "hand"
+     },
+     {
+      "thing": "a hallway, or a room from wall to wall",
+      "how": "feet, heel touching toe",
+      "part": "foot"
+     }
+    ]
+   },
+   "materials": "none | something to mark the start",
+   "setup": "choose {thing} | measure with {how}",
+   "ask": "child measures and says the number | ask: now I do it with mine; will I get more, or fewer? | adult measures the same way | ask: who is right? why are the numbers different? | answer: both are right; the smaller {part} gives the bigger number",
+   "watch": [
+    {
+     "see": "tells that the bigger {part} covers more each time",
+     "means": "may see why the numbers differ",
+     "next": "ask: how could we get the same number? use one {part} for both"
+    },
+    {
+     "see": "expects the bigger person to get the bigger number",
+     "means": "sensible: big goes with big",
+     "next": "put both side by side: which one covers more?"
+    },
+    {
+     "see": "says one of you must be wrong",
+     "means": "may think a length has only one number",
+     "next": "measure again, slowly, both start at the same end"
+    },
+    {
+     "see": "it does not come out even",
+     "means": "real things rarely do",
+     "next": "say: a bit more than ..., or nearly ..."
+    }
+   ],
+   "safety": "clear, dry floor | room to walk, no climbing"
+  },
+  {
+   "id": "only-one-strip",
+   "can": "repeat",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "unit": [
+      "one paper strip as long as a new crayon",
+      "one paper strip as long as your foot"
+     ]
+    },
+    "rows": [
+     {
+      "n": 4,
+      "more": 5
+     },
+     {
+      "n": 5,
+      "more": 6
+     },
+     {
+      "n": 6,
+      "more": 7
+     }
+    ]
+   },
+   "materials": "{unit} | crayon | a long sheet of paper, or several taped together",
+   "setup": "adult draws a straight line on the paper, exactly {n} strips long, a short stroke at each end | the strip is all there is",
+   "ask": "ask: how many of this strip fit along the line? we have only one; what could we do? | wait for an idea | if none comes: mark where the strip ends, move it, start at the mark | answer: {n}",
+   "watch": [
+    {
+     "see": "marks each end, starts at the mark, gets {n}",
+     "means": "may see that one unit can be used over and over",
+     "next": "measure the table with the same strip"
+    },
+    {
+     "see": "moves it along without a mark, gets another number",
+     "means": "may have the idea | the place gets lost",
+     "next": "ask: how will you know where it stopped?"
+    },
+    {
+     "see": "counts the marks, with the one at the start: {more}",
+     "means": "marks are easy to see, lengths are not",
+     "next": "run a finger along each piece and count the pieces"
+    },
+    {
+     "see": "asks for more strips",
+     "means": "that would work too",
+     "next": "say: that works; and if there are no more?"
+    }
+   ],
+   "safety": "paper pieces and crayon: not for a child who mouths things | adult does the cutting | keep scissors out of reach | crayon on paper only"
+  },
+  {
+   "id": "bigger-number-longer-line",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 8,
+      "al": 4,
+      "b": 6,
+      "ans": "Line two is longer.",
+      "odd": "the toy is not right"
+     },
+     {
+      "a": 6,
+      "al": 3,
+      "b": 4,
+      "ans": "Line two is longer.",
+      "odd": "the toy is not right"
+     },
+     {
+      "a": 8,
+      "al": 4,
+      "b": 4,
+      "ans": "Both are the same length.",
+      "odd": "the toy is not right"
+     },
+     {
+      "a": 10,
+      "al": 5,
+      "b": 3,
+      "ans": "Line one is longer.",
+      "odd": "the toy is right this time, though not because of the numbers"
+     }
+    ]
+   },
+   "materials": "{a} short paper strips | {b} long paper strips, exactly twice as long | cut all long strips the same length; make the short ones by folding long strips in half and cutting on the fold | paper tape | a soft toy",
+   "setup": "two tape lines on the floor, far apart, not side by side | line one: {a} short strips end to end beside it | line two: {b} long strips end to end beside it",
+   "ask": "toy says: line one is {a} and line two is {b}, so the line with the bigger number is longer | ask: what do you tell the toy? how could we find out? | child may move the strips | answer: {ans} Line one would be only {al} long strips, so {odd}",
+   "watch": [
+    {
+     "see": "looks at the size of the strips",
+     "means": "may know that numbers compare only when the units match",
+     "next": "ask: how many short strips would line two need?"
+    },
+    {
+     "see": "goes by the bigger number",
+     "means": "a number feels like the answer",
+     "next": "put one short and one long strip side by side; then look at the lines again"
+    },
+    {
+     "see": "wants to see the lines side by side, or carries a strip across",
+     "means": "a fair way to find out",
+     "next": "do it, then ask: could the two numbers alone have told us?"
+    },
+    {
+     "see": "counts all the strips again",
+     "means": "the counts are right | the size is the question",
+     "next": "ask: are all these strips the same?"
+    }
+   ],
+   "safety": "paper pieces and crayon: not for a child who mouths things | adult does the cutting | keep scissors out of reach | tape: lift it after"
+  },
+  {
+   "id": "five-what",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "unit": "crayons",
+      "other": "paper strips half as long as the crayons",
+      "n": 4
+     },
+     {
+      "unit": "large spoons",
+      "other": "crayons",
+      "n": 3
+     },
+     {
+      "unit": "craft sticks",
+      "other": "large spoons",
+      "n": 5
+     }
+    ]
+   },
+   "materials": "paper tape | string | {unit} for both rooms | {other} for adult's room only | all of one kind the same length",
+   "setup": "a tape line on the floor, exactly {n} long, measured in {unit} | child has {unit} only | adult has {unit} and {other}, and says so | adult goes to another room with tape, plays someone on the phone",
+   "ask": "adult says: I need a line just as long as yours. Measure it and tell me how long | if child tells only a number, adult uses {other}, and says so only afterward | bring child to look, hold a string or a strip along both | ask: did we get the same? what should you tell me? | answer: {n}, and what was used: {unit}",
+   "watch": [
+    {
+     "see": "tells the number and what was used",
+     "means": "may know that a number alone is not enough",
+     "next": "ask for a line twice as long"
+    },
+    {
+     "see": "tells only a number",
+     "means": "the unit is plain to the one who sees it",
+     "next": "say: my line came out different; I used {other}. What did I need to know?"
+    },
+    {
+     "see": "shows with hands how long",
+     "means": "a real way to tell | not over the phone",
+     "next": "say: I cannot see you; what could you count?"
+    },
+    {
+     "see": "wants to bring the thing along",
+     "means": "that would work",
+     "next": "say: the line cannot move; what can you tell me?"
+    }
+   ],
+   "safety": "string: never around a neck, put away after | paper pieces, sticks: not for a child who mouths things | crayon: not for a child who mouths things | tape: lift it after"
+  }
+ ],
+ "left_out": {
+  "mending gaps and overlaps, a bent road": "length-comparison-kindergarten",
+  "comparing two things with a string": "measurement-comparison-length",
+  "rulers, inches and centimeters": "measuring-length-with-ruler",
+  "paper clips": "small enough to choke on; strips, sticks and spoons do the same job",
+  "any screen task": "laying the units is the skill"
+ }
+}

@@ -1,0 +1,619 @@
+{
+ "topic": "counting-coins-and-bills",
+ "understand": {
+  "any": "the total is the same in every order; starting with the large ones only makes it easier",
+  "run": "say the running total, and you know at any moment how much it is",
+  "jump": "each jump in the count is worth one coin",
+  "dollar": "100 cents are a dollar; heaps that make a dollar help to count much money",
+  "two": "dollars and cents are counted apart, then written together"
+ },
+ "can": {
+  "sum": {
+   "claim": "produce",
+   "does": "adds coins up to 99 cents"
+  },
+  "dollar": {
+   "claim": "recognize",
+   "does": "tells whether coins make a dollar"
+  },
+  "run": {
+   "claim": "recognize",
+   "does": "hears from a running count which coins were used"
+  },
+  "order": {
+   "claim": "explain",
+   "does": "finds an order that makes counting easy, and says why the total stays"
+  },
+  "bills": {
+   "claim": "produce",
+   "does": "counts bills and coins together"
+  },
+  "pay": {
+   "claim": "transfer",
+   "does": "pays a price in more than one way"
+  }
+ },
+ "errors": {
+  "counts-the-coins": {
+   "looks": "gives the number of coins",
+   "suggests": "may count things, not cents",
+   "next": "write the cents under each coin, then add"
+  },
+  "one-off": {
+   "looks": "one too few or one too many",
+   "suggests": "may have lost count, or typed the wrong key",
+   "next": "count again, a finger on each"
+  },
+  "swaps-dime-and-nickel": {
+   "looks": "takes 5 for a dime and 10 for a nickel",
+   "suggests": "may go by size: the nickel is larger",
+   "next": "lay two nickels beside one dime: a fair trade"
+  },
+  "stops-short-of-a-dollar": {
+   "looks": "calls a heap less than it is",
+   "suggests": "may have lost some coins on the way, or added wrong",
+   "next": "put the coins in a row and write the running total under each"
+  },
+  "goes-past-a-dollar": {
+   "looks": "calls a heap more than it is",
+   "suggests": "may count many coins as much money, or have added wrong",
+   "next": "put the coins in a row and write the running total under each"
+  },
+  "one-coin-off": {
+   "looks": "one coin too many or too few",
+   "suggests": "may have missed that each number is one coin",
+   "next": "put down one coin for each number you hear"
+  }
+ },
+ "lines": {
+  "dollar": "Is it a dollar?",
+  "dollar.under": "count on from the largest coins: you stop before 100 cents",
+  "dollar.one": "count on from the largest coins: you land on 100 cents",
+  "dollar.over": "count on from the largest coins: you go past 100 cents",
+  "run.r1": "Which coins are these?",
+  "run.r1.why": "look at each jump: 25 is a quarter, 10 a dime, 5 a nickel, 1 a penny",
+  "run.r2": "Which coins are these?",
+  "run.r2.why": "look at each jump: 25 is a quarter, 10 a dime, 5 a nickel, 1 a penny",
+  "run.r3": "Which coins are these?",
+  "run.r3.why": "look at each jump: 25 is a quarter, 10 a dime, 5 a nickel, 1 a penny",
+  "run.r4": "Which coins are these?",
+  "run.r4.why": "look at each jump: 25 is a quarter, 10 a dime, 5 a nickel, 1 a penny",
+  "run.r5": "Which coins are these?",
+  "run.r5.why": "look at each jump: 25 is a quarter, 10 a dime, 5 a nickel, 1 a penny",
+  "run.r6": "Which coins are these?",
+  "run.r6.why": "look at each jump: 25 is a quarter, 10 a dime, 5 a nickel, 1 a penny",
+  "run.r7": "Which coins are these?",
+  "run.r7.why": "look at each jump: 25 is a quarter, 10 a dime, 5 a nickel, 1 a penny",
+  "run.r8": "Which coins are these?",
+  "run.r8.why": "look at each jump: 25 is a quarter, 10 a dime, 5 a nickel, 1 a penny",
+  "run.r9": "Which coins are these?",
+  "run.r9.why": "look at each jump: 25 is a quarter, 10 a dime, 5 a nickel, 1 a penny",
+  "run.r10": "Which coins are these?",
+  "run.r10.why": "look at each jump: 25 is a quarter, 10 a dime, 5 a nickel, 1 a penny"
+ },
+ "tasks": [
+  {
+   "id": "up-to-a-dollar",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "coinSum",
+   "params": {
+    "coins": {
+     "quarter": [
+      1,
+      3
+     ],
+     "dime": [
+      0,
+      2
+     ],
+     "nickel": [
+      0,
+      2
+     ],
+     "penny": [
+      0,
+      3
+     ]
+    },
+    "max": 99
+   },
+   "items": 8
+  },
+  {
+   "id": "is-it-a-dollar",
+   "can": "dollar",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "dollar",
+    "groups": {
+     "under": "less than a dollar",
+     "one": "exactly a dollar",
+     "over": "more than a dollar"
+    },
+    "items": [
+     {
+      "t": "4 quarters",
+      "g": "one",
+      "e": {
+       "under": "stops-short-of-a-dollar",
+       "over": "goes-past-a-dollar"
+      }
+     },
+     {
+      "t": "3 quarters, 2 dimes, 1 nickel",
+      "g": "one",
+      "e": {
+       "under": "stops-short-of-a-dollar",
+       "over": "goes-past-a-dollar"
+      }
+     },
+     {
+      "t": "2 quarters, 5 dimes",
+      "g": "one",
+      "e": {
+       "under": "stops-short-of-a-dollar",
+       "over": "goes-past-a-dollar"
+      }
+     },
+     {
+      "t": "10 dimes",
+      "g": "one",
+      "e": {
+       "under": "stops-short-of-a-dollar",
+       "over": "goes-past-a-dollar"
+      }
+     },
+     {
+      "t": "3 quarters, 1 dime, 3 nickels",
+      "g": "one",
+      "e": {
+       "under": "stops-short-of-a-dollar",
+       "over": "goes-past-a-dollar"
+      }
+     },
+     {
+      "t": "2 quarters, 4 dimes, 2 nickels",
+      "g": "one",
+      "e": {
+       "under": "stops-short-of-a-dollar",
+       "over": "goes-past-a-dollar"
+      }
+     },
+     {
+      "t": "1 quarter, 7 dimes, 1 nickel",
+      "g": "one",
+      "e": {
+       "under": "stops-short-of-a-dollar",
+       "over": "goes-past-a-dollar"
+      }
+     },
+     {
+      "t": "3 quarters, 5 nickels",
+      "g": "one",
+      "e": {
+       "under": "stops-short-of-a-dollar",
+       "over": "goes-past-a-dollar"
+      }
+     },
+     {
+      "t": "3 quarters, 2 dimes",
+      "g": "under",
+      "e": {
+       "one": "goes-past-a-dollar",
+       "over": "goes-past-a-dollar"
+      }
+     },
+     {
+      "t": "3 quarters, 1 dime, 2 nickels, 4 pennies",
+      "g": "under",
+      "e": {
+       "one": "goes-past-a-dollar",
+       "over": "goes-past-a-dollar"
+      }
+     },
+     {
+      "t": "9 dimes, 1 nickel",
+      "g": "under",
+      "e": {
+       "one": "goes-past-a-dollar",
+       "over": "goes-past-a-dollar"
+      }
+     },
+     {
+      "t": "2 quarters, 4 dimes, 1 nickel",
+      "g": "under",
+      "e": {
+       "one": "goes-past-a-dollar",
+       "over": "goes-past-a-dollar"
+      }
+     },
+     {
+      "t": "1 quarter, 7 dimes",
+      "g": "under",
+      "e": {
+       "one": "goes-past-a-dollar",
+       "over": "goes-past-a-dollar"
+      }
+     },
+     {
+      "t": "3 quarters, 4 nickels",
+      "g": "under",
+      "e": {
+       "one": "goes-past-a-dollar",
+       "over": "goes-past-a-dollar"
+      }
+     },
+     {
+      "t": "8 dimes, 3 nickels",
+      "g": "under",
+      "e": {
+       "one": "goes-past-a-dollar",
+       "over": "goes-past-a-dollar"
+      }
+     },
+     {
+      "t": "2 quarters, 3 dimes, 3 nickels",
+      "g": "under",
+      "e": {
+       "one": "goes-past-a-dollar",
+       "over": "goes-past-a-dollar"
+      }
+     },
+     {
+      "t": "3 quarters, 3 dimes",
+      "g": "over",
+      "e": {
+       "under": "stops-short-of-a-dollar",
+       "one": "stops-short-of-a-dollar"
+      }
+     },
+     {
+      "t": "4 quarters, 1 nickel",
+      "g": "over",
+      "e": {
+       "under": "stops-short-of-a-dollar",
+       "one": "stops-short-of-a-dollar"
+      }
+     },
+     {
+      "t": "2 quarters, 5 dimes, 1 nickel",
+      "g": "over",
+      "e": {
+       "under": "stops-short-of-a-dollar",
+       "one": "stops-short-of-a-dollar"
+      }
+     },
+     {
+      "t": "9 dimes, 3 nickels",
+      "g": "over",
+      "e": {
+       "under": "stops-short-of-a-dollar",
+       "one": "stops-short-of-a-dollar"
+      }
+     },
+     {
+      "t": "3 quarters, 2 dimes, 2 nickels",
+      "g": "over",
+      "e": {
+       "under": "stops-short-of-a-dollar",
+       "one": "stops-short-of-a-dollar"
+      }
+     },
+     {
+      "t": "1 quarter, 8 dimes",
+      "g": "over",
+      "e": {
+       "under": "stops-short-of-a-dollar",
+       "one": "stops-short-of-a-dollar"
+      }
+     },
+     {
+      "t": "4 quarters, 2 pennies",
+      "g": "over",
+      "e": {
+       "under": "stops-short-of-a-dollar",
+       "one": "stops-short-of-a-dollar"
+      }
+     },
+     {
+      "t": "2 quarters, 4 dimes, 3 nickels",
+      "g": "over",
+      "e": {
+       "under": "stops-short-of-a-dollar",
+       "one": "stops-short-of-a-dollar"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-coins-do-you-hear",
+   "can": "run",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "run",
+    "items": [
+     {
+      "id": "r1",
+      "show": "Somebody counts coins aloud: 25, 50, 60, 65.",
+      "a": "2 quarters, 1 dime, 1 nickel",
+      "no": {
+       "3 quarters, 1 dime, 1 nickel": "one-coin-off",
+       "2 quarters, 2 nickels": "swaps-dime-and-nickel"
+      }
+     },
+     {
+      "id": "r2",
+      "show": "Somebody counts coins aloud: 25, 35, 45, 46, 47.",
+      "a": "1 quarter, 2 dimes, 2 pennies",
+      "no": {
+       "1 quarter, 2 nickels, 2 pennies": "swaps-dime-and-nickel",
+       "1 quarter, 3 nickels, 2 pennies": "swaps-dime-and-nickel"
+      }
+     },
+     {
+      "id": "r3",
+      "show": "Somebody counts coins aloud: 25, 50, 75, 80.",
+      "a": "3 quarters, 1 nickel",
+      "no": {
+       "2 quarters, 1 nickel": "one-coin-off",
+       "3 quarters, 1 dime": "swaps-dime-and-nickel"
+      }
+     },
+     {
+      "id": "r4",
+      "show": "Somebody counts coins aloud: 25, 35, 40, 45.",
+      "a": "1 quarter, 1 dime, 2 nickels",
+      "no": {
+       "1 quarter, 1 dime, 3 nickels": "one-coin-off",
+       "1 quarter, 2 dimes, 1 nickel": "swaps-dime-and-nickel"
+      }
+     },
+     {
+      "id": "r5",
+      "show": "Somebody counts coins aloud: 25, 50, 60, 70, 71.",
+      "a": "2 quarters, 2 dimes, 1 penny",
+      "no": {
+       "2 quarters, 2 nickels, 1 penny": "swaps-dime-and-nickel",
+       "1 quarter, 2 nickels, 1 penny": "swaps-dime-and-nickel"
+      }
+     },
+     {
+      "id": "r6",
+      "show": "Somebody counts coins aloud: 10, 20, 30, 35, 36.",
+      "a": "3 dimes, 1 nickel, 1 penny",
+      "no": {
+       "4 dimes, 1 nickel, 1 penny": "one-coin-off",
+       "1 dime, 3 nickels, 1 penny": "swaps-dime-and-nickel"
+      }
+     },
+     {
+      "id": "r7",
+      "show": "Somebody counts coins aloud: 25, 35, 45, 55, 60.",
+      "a": "1 quarter, 3 dimes, 1 nickel",
+      "no": {
+       "1 quarter, 2 dimes, 1 nickel": "one-coin-off",
+       "1 quarter, 1 dime, 3 nickels": "swaps-dime-and-nickel"
+      }
+     },
+     {
+      "id": "r8",
+      "show": "Somebody counts coins aloud: 25, 50, 75, 85, 86.",
+      "a": "3 quarters, 1 dime, 1 penny",
+      "no": {
+       "4 quarters, 1 dime, 1 penny": "one-coin-off",
+       "3 quarters, 1 nickel, 1 penny": "swaps-dime-and-nickel"
+      }
+     },
+     {
+      "id": "r9",
+      "show": "Somebody counts coins aloud: 25, 50, 55, 60, 61.",
+      "a": "2 quarters, 2 nickels, 1 penny",
+      "no": {
+       "2 quarters, 2 dimes, 1 penny": "swaps-dime-and-nickel",
+       "1 quarter, 2 dimes, 1 penny": "swaps-dime-and-nickel"
+      }
+     },
+     {
+      "id": "r10",
+      "show": "Somebody counts coins aloud: 10, 20, 25, 30, 35.",
+      "a": "2 dimes, 3 nickels",
+      "no": {
+       "3 dimes, 3 nickels": "one-coin-off",
+       "3 dimes, 2 nickels": "swaps-dime-and-nickel"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "count-it-in-two-orders",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "2 quarters, 3 dimes, 1 nickel, 3 pennies",
+      "a": "88 cents"
+     },
+     {
+      "h": "1 quarter, 4 dimes, 3 nickels, 1 penny",
+      "a": "81 cents"
+     },
+     {
+      "h": "3 quarters, 1 dime, 2 nickels, 2 pennies",
+      "a": "97 cents"
+     }
+    ]
+   },
+   "materials": "coins, or paper rounds with 25¢, 10¢, 5¢ and 1¢ written on them | paper",
+   "setup": "put down a mixed heap: {h}",
+   "ask": "child counts it aloud, starting with the smallest coins, and writes the total | then again, starting with the largest | then in any order that seems good, such as a quarter and a nickel first | ask: did the total change? which way was easiest for you? why? | answer: {a} each time; the order is there to help you, it is not a rule",
+   "watch": [
+    {
+     "see": "makes pairs that give round numbers",
+     "means": "looks for easy steps",
+     "next": "ask: which other coins go well together?"
+    },
+    {
+     "see": "gets two different totals",
+     "means": "a slip on the way: the total cannot change",
+     "next": "write the running total under each coin"
+    },
+    {
+     "see": "says you must start with the large ones",
+     "means": "a good habit, often taught as a rule",
+     "next": "ask: did starting with pennies give a wrong total?"
+    },
+    {
+     "see": "stops when changing from dimes to nickels",
+     "means": "the change of step is the hard place",
+     "next": "say the number reached, touch the next coin, say what it adds"
+    }
+   ],
+   "safety": "coins: choking risk for a child under 3 or one who mouths things; count them out and back in, wash hands after | a swallowed coin, or maybe swallowed: call a doctor at once, also when child seems fine | it could have been a button battery: emergency room at once | trouble breathing, or cannot cough or talk: call 911 at once"
+  },
+  {
+   "id": "bills-and-coins",
+   "can": "bills",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "one $5 bill, two $1 bills, 1 quarter and 2 dimes",
+      "a": "$7.45"
+     },
+     {
+      "h": "one $10 bill, three $1 bills and 3 quarters",
+      "a": "$13.75"
+     },
+     {
+      "h": "two $5 bills, one $1 bill, 1 dime and 1 penny",
+      "a": "$11.11"
+     },
+     {
+      "h": "one $20 bill, one $5 bill and 1 nickel",
+      "a": "$25.05"
+     }
+    ]
+   },
+   "materials": "paper bills and coins that you make together: slips with $1, $5, $10, $20 and rounds with 25¢, 10¢, 5¢, 1¢ | paper",
+   "setup": "lay out, mixed up: {h}",
+   "ask": "ask: how much is it? | child puts bills on one side, coins on the other, counts each, writes the total with the dollar sign and the point | ask: what do the numbers behind the point tell? | then child lays out an amount for you; you count aloud and make one slip: can your child catch it? | answer: {a}",
+   "watch": [
+    {
+     "see": "counts bills first, then coins, and puts them together",
+     "means": "keeps dollars and cents apart",
+     "next": "ask: what happens when the coins make more than a dollar?"
+    },
+    {
+     "see": "counts each bill as one dollar",
+     "means": "may count things",
+     "next": "read the number on each bill aloud"
+    },
+    {
+     "see": "writes 5 cents as .5",
+     "means": "the first place behind the point counts dimes",
+     "next": "ask: how many dimes are in it? none: so write 0 there"
+    },
+    {
+     "see": "does not catch your slip",
+     "means": "listening and adding at once is hard",
+     "next": "count again, slower, with a pause after each bill or coin"
+    }
+   ],
+   "safety": "coins: choking risk for a child under 3 or one who mouths things; count them out and back in, wash hands after | a swallowed coin, or maybe swallowed: call a doctor at once, also when child seems fine | it could have been a button battery: emergency room at once | trouble breathing, or cannot cough or talk: call 911 at once"
+  },
+  {
+   "id": "pay-it-another-way",
+   "can": "pay",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "$1.35",
+      "a": "a dollar bill, a quarter, a dime; or 5 quarters and a dime"
+     },
+     {
+      "p": "$2.60",
+      "a": "2 dollar bills, 2 quarters, a dime; or 10 quarters and a dime"
+     },
+     {
+      "p": "$0.95",
+      "a": "3 quarters, 2 dimes; or 9 dimes and a nickel"
+     },
+     {
+      "p": "$6.15",
+      "a": "a $5 bill, a $1 bill, a dime, a nickel; or 6 $1 bills and 3 nickels"
+     }
+    ]
+   },
+   "materials": "paper bills and coins, as many as you like | something with a price tag you write: {p}",
+   "setup": "the thing costs {p}; the buyer must pay it exactly",
+   "ask": "ask: how can you pay that? | then: pay it again in quite another way | then: with as few bills and coins as you can | then: what if you have no quarters? | the seller counts aloud each time | answer: many ways, such as {a}",
+   "watch": [
+    {
+     "see": "finds several ways and trades one for the other",
+     "means": "moves freely between coins and bills",
+     "next": "ask: which way uses the most quarters?"
+    },
+    {
+     "see": "finds one way and stops",
+     "means": "may think there is one right answer",
+     "next": "ask: what could you give in place of this quarter?"
+    },
+    {
+     "see": "pays too much or too little",
+     "means": "count it together, aloud",
+     "next": "ask: how much is still missing, or too much?"
+    },
+    {
+     "see": "has trouble writing the price in cents",
+     "means": "the point parts dollars from cents",
+     "next": "ask: how many cents are in one dollar? and in this price?"
+    }
+   ],
+   "safety": "coins: choking risk for a child under 3 or one who mouths things; count them out and back in, wash hands after | a swallowed coin, or maybe swallowed: call a doctor at once, also when child seems fine | it could have been a button battery: emergency room at once | trouble breathing, or cannot cough or talk: call 911 at once"
+  }
+ ],
+ "left_out": {
+  "what each coin is worth, fair trades": "understanding-money-value",
+  "change from a larger bill": "the topics on making change"
+ },
+ "sources": [
+  "https://www.understood.org/en/articles/counting-money-why-some-kids-struggle-with-it",
+  "https://coinnews.net/mints/coin-specifications-for-us-circulating-change",
+  "https://www.childrenscolorado.org/conditions-and-advice/parenting/parenting-articles/swallowed-foreign-objects/",
+  "https://www.pbs.org/newshour/nation/u-s-mint-in-philadelphia-to-press-final-penny-as-the-1-cent-coin-gets-canceled",
+  "https://www.poison.org/battery/guideline"
+ ]
+}

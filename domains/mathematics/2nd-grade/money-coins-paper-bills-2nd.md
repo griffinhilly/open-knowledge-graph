@@ -24,12 +24,23 @@ status: validated
 Coins (pennies, nickels, dimes, quarters) and bills (ones, fives, tens) have different values. Count coins starting with the largest value first for efficiency: quarters, dimes, nickels, pennies.
 
 ## How It's Best Learned
-Give learners a mixed handful of play bills and coins. They sort them into piles by value, then count the largest first, touching each item and saying the running total aloud: a ten, a five and two ones is "10, 15, 16, 17 dollars." Count the bills first and the coins after. Then make the same amount two ways, such as one five-dollar bill or five ones.
+1. Make paper money: slips for $1, $5, $10 and rounds for 25¢, 10¢, 5¢, 1¢. Use made-up amounts. Nobody tells how much money the family has.
+2. Count bills aloud. A ten, a five and two ones: 10, 15, 16, 17 dollars.
+3. Count coins: 4 quarters or 10 dimes make another dollar.
+4. Trade two fives for a ten. The amount stays.
+5. Play a shop with no pennies. At the nearest 5 cents, $2.31 becomes $2.30.
+6. If your child is stuck, use only ones and fives.
+
+No new pennies are made for everyday use, and old ones are still worth 1 cent. For cash, the Treasury suggests rounding the total after tax to the nearest 5 cents. Card payments stay exact.
+
+Coins and paper coins are a choking risk for a child under 3 or one who mouths things. Count them out and back in, and wash hands after. If a coin is swallowed, or may be, call a doctor at once, also when your child seems fine. It could have been a button battery: go to the emergency room at once. For trouble breathing, or if your child cannot cough or talk, call 911 at once.
 
 ## Common Misconceptions
-- More coins or bills means more money. (Value matters: one $10 bill is worth more than five $1 bills, and one quarter is worth more than 4 nickels.)
-- A five-dollar bill is worth 5, the same as a nickel. (A five-dollar bill is 5 dollars, or 500 cents, while a nickel is 5 cents.)
-- Counting in a different order gives a different total. (Any order gives the same total; starting with the largest value makes the running total easier to keep track of.)
+- Your child thinks more pieces are more money. Show one $10 bill and five $1 bills, and count both.
+- Your child thinks a larger coin is worth more. Show that a dime is smaller than a nickel and worth 10 cents.
+- Your child takes the 5 on a bill and the 5 of a nickel for the same. One means dollars, the other cents, and a dollar is 100 cents.
+- Your child thinks a trade changes the amount. Count before and after.
+- Your child says a penny is worth nothing now. Say that no new ones are made, and old ones still pay.
 
 ## Questions
 
@@ -62,7 +73,7 @@ Give learners a mixed handful of play bills and coins. They sort them into piles
 - question: "A dime is worth more than a nickel because it is physically larger."
   type: true-false
   answer: false
-  explanation: "A dime is actually smaller in physical size than a nickel, yet it is worth twice as much (10 cents vs. 5 cents). Coin values are assigned by convention, not determined by size or weight. This trips up many learners who expect larger coins to be worth more. Knowing coin values requires memorization — you cannot infer them from appearance."
+  explanation: "A dime is smaller than a nickel and worth twice as much, 10 cents against 5 cents. Size does not tell the worth. Learn each coin by its name: a dime is 10 cents."
 
 - question: "Why is it more efficient to count coins starting with the largest denomination? What would happen if you started with pennies instead when counting 1 quarter, 2 dimes, and 3 pennies?"
   type: short-answer

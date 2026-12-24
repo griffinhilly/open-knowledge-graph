@@ -21,10 +21,22 @@ status: draft
 # Reading Body Language
 
 ## Core Idea
-Body language is what people communicate without words — through facial expressions, posture, gestures, and tone of voice. Crossed arms might mean someone is uncomfortable. A slumped posture might mean someone is sad. Learning to read body language helps you understand the full message someone is sending, not just their words.
+Body language is what people show without words: face, posture, hands, distance and voice. It can give hints, and one sign can have many causes. Crossed arms might mean cold, thinking, comfortable or cross. No face and no posture proves a feeling. So say what you see, then ask. People and countries differ. Some people, many autistic people among them, show feelings in their own way, and that is not a mistake.
 
 ## How It's Best Learned
-Watch short video clips with the sound off and guess what the characters are feeling based on body language alone. Play charades with emotions, focusing on posture and gestures rather than facial expressions. Discuss situations where someone's words said one thing but their body language said another.
+Play the camera game. Ask, "What would a camera see?" Arms folded: yes. Angry: no, that is a guess.
+
+Take a posture, such as looking at the floor, and find five reasons: tired, shy, thinking, lost something or watching an ant. Do not guess about a real person who is in the room.
+
+Watch a film scene without sound. Bet what it is about, then watch with sound. Ask, "Where were we wrong?" These are actors, and real people show less.
+
+Practice see, say, ask: "You are very quiet. Is something the matter, or is it fine?" Ask once, then leave it.
+
+Tell each other what your own signs mean, such as "When I look away, I am listening."
+
+Do not play guess-my-feeling with faces, and do not teach that someone who looks away is rude or lying. A child who does not notice such signs does nothing wrong. Tell your child in words how you are.
+
+If your child is stuck, leave the signs and ask in words.
 
 ## Common Misconceptions
 - Thinking body language always means the same thing; crossed arms might mean someone is cold, not necessarily closed off.
@@ -36,7 +48,7 @@ Watch short video clips with the sound off and guess what the characters are fee
 ```yaml
 - question: "What is body language?"
   type: multiple-choice
-  options: ["Languages that use your body to exercise", "What people communicate without words — through facial expressions, posture, gestures, and tone of voice", "A way to pretend you understand people", "Only used by actors"]
+  options: ["A set of exercises that make your body strong and healthy", "What people show without words, such as with face or hands", "A sure way to know what other people think", "Something that only actors use on a stage"]
   answer: 1
   explanation: "Body language is all the ways we communicate without using words. It includes how we stand, the expressions on our faces, how we move our hands, and how we use our voices."
 
@@ -52,21 +64,21 @@ Watch short video clips with the sound off and guess what the characters are fee
 
 - question: "Your classmate is looking down at their feet while you talk to them. What might their body language be telling you?"
   type: multiple-choice
-  options: ["They definitely think you are boring", "They might be shy, sad, embarrassed, or uncomfortable — you should look for other clues", "They are planning to ignore you forever", "You should give up and never talk to them again"]
+  options: ["They are bored with you, because people look at someone they like", "They may be listening, shy or tired: you cannot tell without asking", "They are being rude, because everyone has to look at the speaker", "They are hiding something, because people who look down are lying"]
   answer: 1
-  explanation: "Looking down can mean lots of things. Combined with other body language (facial expression, tone of voice, words) you can better understand how they are feeling."
+  explanation: "Looking down can mean lots of things, and some people listen better that way. More signs give you more guesses. Ask to find out."
 
 - question: "Describe a time you noticed someone's body language. What did it tell you about how they were feeling?"
   type: short-answer
-  answer: "My friend was quiet during lunch and not smiling. Her shoulders were droopy. I asked what was wrong and she said she felt sad. Her body language helped me know she needed support."
-  explanation: "A good answer shows awareness of multiple body language signals and demonstrates using body language as a clue to reach out and help someone."
+  answer: "I saw that my friend was quiet. I asked, and she said she was sad and wanted company."
+  explanation: "This is about your own experience, so it is not marked. Any answer is fine. Saying what you see and then asking is one way to find out."
 ```
 
 ## Explainer
 
-**Body language** is what people communicate without words — through facial expressions, posture, gestures, and tone of voice. When someone smiles at you with relaxed shoulders, they are sending a very different message than someone who frowns with crossed arms and looks away. Learning to read body language helps you understand the full message someone is sending, not just their words.
+**Body language** is what people show without words: face, posture, hands and voice. It can help you notice that something may be going on. It does not tell you what. For that you need the place, what happened before, and the person's own words.
 
-**Facial expressions** are one of the clearest parts of body language. A smile usually means happiness or friendliness. A frown might mean sadness or disapproval. Raised eyebrows might mean surprise or confusion. But it is important to remember that **facial expressions do not always mean exactly what they seem**. Someone might smile because they are nervous, or frown because they are concentrating hard.
+**Faces can give a hint**. People smile when they are glad, and also to be polite, when nervous or to hide something. People frown when cross, and also when they think hard or the sun is in their eyes. Happy people do not always smile, and angry people do not always scowl.
 
 **Posture and gestures** also tell a story. Someone standing tall with shoulders back might feel confident. Someone with slumped shoulders and a curved back might feel sad or tired. Someone bouncing up and down might feel excited or nervous. Someone who is still and quiet might feel calm, scared, or bored.
 
@@ -74,4 +86,4 @@ Watch short video clips with the sound off and guess what the characters are fee
 
 Here is something important: **body language gives you clues, but it is not mind-reading**. Someone with crossed arms might be cold, not closed off. Someone looking away might be thinking hard, not avoiding you. Someone who is quiet might be shy, not rude. One piece of body language can mean lots of different things.
 
-**The best way to understand someone is to combine body language with their words and by asking questions**. When you notice someone's body language seems different from their words — like when someone says 'I am fine' but looks sad — you might gently ask 'Are you sure? You seem like something might be wrong.' This shows you are paying attention and you care.
+**Say what you see, then ask**: 'You are quiet today. Would you like company?' If they say, 'I am fine,' take it so, and add, 'I am here if you want.' Ask once, not again and again. People may keep a feeling to themselves. If you fear that someone is hurt or in danger, tell a grown-up you trust. If someone scares you, you need not ask them or be sure. Go away and tell a grown-up.

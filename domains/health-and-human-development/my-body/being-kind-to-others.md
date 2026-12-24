@@ -25,13 +25,23 @@ status: validated
 # Being Kind to Others
 
 ## Core Idea
-Being kind means caring about how other people feel and treating them the way you would want to be treated. Kind actions — like sharing, helping, and using gentle words — make everyone feel better, including you.
+Being kind means noticing how someone feels or what they need, and doing something that may help. You might help, share, say a gentle word, wait beside someone or leave them in peace. People like different things, so asking or watching first is part of kindness. It often feels good to both people, though not always.
 
 ## How It's Best Learned
-Catch and praise kind behavior throughout the day. Read stories about characters being kind and unkind, and discuss the effects. Practice phrases like "Are you okay?" and "Can I help?" Role-play common situations where kindness is needed.
+Start with a real small need. Drop some socks while your arms are full, and say nothing for about 10 seconds. Then say only, "My socks fell." Do not pretend to cry. If your child helps, say thanks and what it did: "Now I can put the socks away." Skip stickers, points and prizes. In one study, toddlers who were rewarded at 20 months helped less later.
+
+Next, try toys. One toy stands apart. Ask, "Is anyone having a hard time? What could the others do?" In another story, Mo is sad and does not want a hug. How could Lulu find out what Mo would like? Lulu can ask or watch. Later, try a kind no. Lulu wants to keep a special bear. What can Lulu say?
+
+Your child can also make or do a small thing for one certain person.
+
+When your child does not notice, remember that noticing comes first. Say once what would help, then do it yourself, with no telling-off. Do not test or score kindness.
 
 ## Common Misconceptions
-Children sometimes think kindness means always saying yes or always sharing your things, even when you do not want to. Real kindness includes being honest and setting boundaries — you can be kind and still say no. Some children think kindness is a weakness, when it actually takes strength.
+- Your child thinks being kind means always saying yes. For toys and games, say, "You may say no. Let's find words that do not hurt." For touch, any no is enough, loud or plain, and your child may move away.
+- Your child gives what they would like, such as a hug to someone who wants none. Say, "You would like that. How can we find out what Mo likes?"
+- Your child helps only when told or for a prize. Leave out prizes and say what the help did.
+- Your child knows the kind answer in a story but does not do it in play. This is usual, because knowing the rule comes before doing it.
+- Your child thinks being angry is unkind. Say, "Angry is okay. Hurting is not."
 
 ## Questions
 
@@ -40,7 +50,7 @@ Children sometimes think kindness means always saying yes or always sharing your
   type: multiple-choice
   options:
     - "Always letting other people have their way"
-    - "Caring about how other people feel and treating them well"
+    - "Caring how others feel and treating them well"
     - "Only being nice to your best friends"
     - "Never getting angry at anyone"
   answer: 1
@@ -49,18 +59,18 @@ Children sometimes think kindness means always saying yes or always sharing your
 - question: "Being kind to someone only helps them, not you."
   type: true-false
   answer: false
-  explanation: "Being kind helps both people. When you are kind to someone, it makes them feel good — and it also makes you feel good. Helping others, sharing, and saying kind words release good feelings in your own brain. Kindness is one of those wonderful things where everyone wins."
+  explanation: "Being kind can feel good to the helper too. In one small study, toddlers looked happier when giving a treat than when getting one. It does not feel good every time, and it can still be worth doing."
 
 - question: "Name two kind things you could do for someone who is having a bad day."
   type: short-answer
-  answer: "You could ask them if they are okay. You could sit with them so they are not alone. You could share a toy or a snack. You could say something nice to them. You could help them with something they are struggling with."
-  explanation: "When someone is having a hard time, small acts of kindness can make a big difference. You do not have to fix their problem — just showing that you care is often enough. Asking 'Are you okay?' or simply being present lets the person know they are not alone."
+  answer: "You could ask them if they are okay. You could sit with them. You could share a toy. You could say something friendly. You could help with something hard. Or you could leave them in peace if they want that."
+  explanation: "Small things can make a difference, and you do not need to fix the problem. Asking what they would like is a good start. Ask a grown-up before sharing food, because some people have allergies."
 ```
 
 ## Explainer
 
-Being kind means paying attention to how other people feel and trying to treat them well. It is as simple as sharing your snack with someone who forgot theirs, saying "Are you okay?" when someone trips, or including someone who is playing alone. Kindness is not one big thing — it is hundreds of small things spread throughout your day.
+Being kind means paying attention to how other people feel and trying to treat them well. You might ask "Are you okay?" when someone trips, invite someone who is playing alone or carry something for someone. Before you share food, ask a grown-up, because some people have allergies. Kindness is mostly many small things through your day, more than one big thing.
 
-One of the most helpful ideas about kindness is called the Golden Rule: treat other people the way you would want to be treated. If you would not want someone to call you a mean name, do not call others mean names. If you would appreciate someone helping you pick up your dropped papers, help someone else pick up theirs. This does not mean you have to say yes to everything or share things you do not want to share — you are allowed to set limits. Kindness is about respect and care, not about always giving in.
+A helpful start is to treat others the way you would want to be treated. You would not like a mean name, so do not use one. Then find out what this person wants. One person likes a hug, and another wants to be left alone, so ask or watch. You do not have to say yes to everything or share everything. You may set limits. Kindness is respect and care, and it does not mean always giving in.
 
-Here is something you might not expect: being kind makes you feel good too. When you help someone or say something nice, your brain actually releases chemicals that make you happier and calmer. Kindness is not a sacrifice — it is a gift you give to others that comes back to you. And the more you practice it, the more natural it becomes. You will notice that kind people tend to have more friends and feel better about themselves. It is not because they are perfect or never get upset — everyone gets upset sometimes. It is because they have a habit of treating others with care, and that creates a circle of good feelings around them.
+Being kind can feel good to you too. In one small study, toddlers looked happier giving a treat than getting one. It does not happen every time. Sometimes a kind act is hard, or nobody notices. Kind people get upset and angry too, and you can be angry and still not hurt anyone. With practice, noticing and helping can get easier.

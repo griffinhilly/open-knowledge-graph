@@ -1,0 +1,312 @@
+{
+ "topic": "identifying-two-dimensional-shapes",
+ "understand": {
+  "rule": "a name comes from a rule that you can check: sides, corners, straight or curved, closed",
+  "turn": "size and turning do not change the name",
+  "nearly": "real things are often only close to a shape: rounded corners, a curved crust",
+  "two-names": "a square is also a rectangle"
+ },
+ "can": {
+  "two": {
+   "claim": "recognize",
+   "does": "picks the rectangle or the square among four-sided shapes; a square may be the rectangle"
+  },
+  "find": {
+   "claim": "recognize",
+   "does": "finds every shape of one name among near misses"
+  },
+  "nearly": {
+   "claim": "transfer",
+   "does": "says how a real thing differs from the shape it reminds us of"
+  },
+  "boss": {
+   "claim": "produce",
+   "does": "describes a shape so exactly that somebody can draw it"
+  },
+  "labels": {
+   "claim": "explain",
+   "does": "finds the wrong name tag and gives the reason"
+  }
+ },
+ "errors": {
+  "oval-is-round": {
+   "looks": "takes an oval for a circle",
+   "suggests": "may think that round is enough",
+   "next": "measure across it both ways with a strip of paper"
+  },
+  "ignores-gap": {
+   "looks": "takes a circle with a gap",
+   "suggests": "may not look for a closed line",
+   "next": "trace it with a finger: can an ant walk out?"
+  },
+  "ignores-corners": {
+   "looks": "takes a leaning shape for a square or rectangle",
+   "suggests": "may count four sides and not test the corners",
+   "next": "hold a corner of a sheet of paper in each corner"
+  },
+  "ignores-side-lengths": {
+   "looks": "takes a long rectangle for a square",
+   "suggests": "may look at the corners only",
+   "next": "compare two sides with a strip of paper"
+  },
+  "only-flat-ones": {
+   "looks": "leaves out turned shapes",
+   "suggests": "may think that a shape must sit flat",
+   "next": "turn the page until it sits flat, then turn it back"
+  },
+  "missed-a-plain-one": {
+   "looks": "misses an ordinary one",
+   "suggests": "may have gone too fast",
+   "next": "look at each shape once more before the check mark"
+  },
+  "any-shape": {
+   "looks": "takes a shape of quite another kind",
+   "suggests": "may be guessing",
+   "next": "say the rule aloud first"
+  },
+  "mixes-two-names": {
+   "looks": "taps another four-sided shape with a name of its own",
+   "suggests": "may mix up two names, or two rules",
+   "next": "say the rule aloud, check sides and corners one by one"
+  },
+  "goes-by-the-look": {
+   "looks": "taps a shape that only looks a little like it",
+   "suggests": "may go by the look",
+   "next": "hold a paper corner in its corners, compare its sides"
+  }
+ },
+ "tasks": [
+  {
+   "id": "find-them-all",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "findShapes",
+   "params": {
+    "targets": [
+     "circle",
+     "triangle",
+     "square",
+     "rectangle"
+    ],
+    "no": [
+     "circle",
+     "oval",
+     "open-circle",
+     "slanted",
+     "diamond",
+     "triangle",
+     "rectangle",
+     "square"
+    ],
+    "turnRate": 0.6
+   },
+   "items": 6
+  },
+  {
+   "id": "a-square-counts-too",
+   "can": "two",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "quadPick",
+   "params": {
+    "names": [
+     "rectangle",
+     "square"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "nearly-a-shape",
+   "can": "nearly",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "around your home",
+      "in a picture book"
+     ]
+    },
+    "rows": [
+     {
+      "shape": "rectangle",
+      "eg": "a phone, a pillow or a book cover with rounded corners",
+      "test": "run a finger round it: does it stop at four sharp corners?",
+      "odd": "with a rounded corner"
+     },
+     {
+      "shape": "triangle",
+      "eg": "a slice of pizza or pie with a curved crust, a coat hanger",
+      "test": "run a finger round it: are all three sides straight, and are the corners sharp?",
+      "odd": "with one curved side"
+     },
+     {
+      "shape": "circle",
+      "eg": "an oval dish, a bitten cookie, a potato slice",
+      "test": "measure across it both ways with the strip: is it the same?",
+      "odd": "that is a little too long one way"
+     },
+     {
+      "shape": "square",
+      "eg": "a sofa cushion, a napkin a little longer one way, a slice of bread",
+      "test": "test the corners with the paper, then compare two sides with the strip: are they the same?",
+      "odd": "with a rounded corner"
+     }
+    ]
+   },
+   "materials": "a sheet of paper, to test corners and straight edges | a strip of paper, to compare lengths",
+   "setup": "look {place} together",
+   "ask": "say: find something that is nearly a {shape}, and tell me what is not quite right about it | then: how would you change it to make it a real one? | often seen: {eg}",
+   "watch": [
+    {
+     "see": "names the difference: a round corner, a curved side, a bulge",
+     "means": "may check the rule, not only the look",
+     "next": "ask: can you find one that is even closer?"
+    },
+    {
+     "see": "finds one that is just right",
+     "means": "fine too",
+     "next": "test it with the paper together"
+    },
+    {
+     "see": "says that it simply is one",
+     "means": "may go by the look",
+     "next": "{test}"
+    },
+    {
+     "see": "cannot find any",
+     "means": "real things vary from home to home",
+     "next": "start with the thing named above, or draw one {odd}"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "draw-only-what-i-say",
+   "can": "boss",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "shape": "a square",
+      "words": "closed, four straight sides, all the same length, four square corners"
+     },
+     {
+      "shape": "a long rectangle",
+      "words": "closed, four straight sides, four square corners, two sides longer than the others"
+     },
+     {
+      "shape": "a triangle, long and thin",
+      "words": "closed, three straight sides, one much shorter"
+     },
+     {
+      "shape": "a circle",
+      "words": "one closed curved line, the same width every way, no corners"
+     }
+    ]
+   },
+   "materials": "{shape} drawn on a card | paper | pencil",
+   "setup": "your child looks at the card; you do not look at it while drawing | the name of the shape is not allowed",
+   "ask": "child tells you what to draw | draw just what was said, and choose the oddest thing that still fits | compare | ask: what was missing? say it again | words that are enough: {words}",
+   "watch": [
+    {
+     "see": "adds sides, corners or lengths until only one kind of shape fits",
+     "means": "may know the rule for the shape",
+     "next": "change places: you tell, your child draws the oddest one that fits"
+    },
+    {
+     "see": "says what it looks like, such as a door or a roof",
+     "means": "a start, not yet a rule",
+     "next": "draw a door with a round top; ask what to change"
+    },
+    {
+     "see": "drawing differs only in size or turn",
+     "means": "that is a match: size and turning do not count",
+     "next": "ask: is it still the same shape?"
+    },
+    {
+     "see": "forgets to say straight or closed",
+     "means": "most people do",
+     "next": "draw a wiggly or an open one, laugh, try again"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "wrong-name-tag",
+   "can": "labels",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "all": "a tall thin triangle, a square standing on one corner, a leaning shape with four equal sides",
+      "tags": "triangle; square; square",
+      "ans": "the leaning one is no square: its corners are not square corners"
+     },
+     {
+      "all": "a circle, an oval, a triangle with its point down",
+      "tags": "circle; circle; triangle",
+      "ans": "the oval is no circle: it is longer one way"
+     },
+     {
+      "all": "a square, a long rectangle, a very thin rectangle",
+      "tags": "rectangle; rectangle; rectangle",
+      "ans": "all three are right: a square has four square corners too, so it is a rectangle; square is its other name"
+     }
+    ]
+   },
+   "materials": "paper shapes: {all} | small paper name tags",
+   "setup": "lay the shapes out, turned all ways, each with a tag: {tags}",
+   "ask": "say: I put on the tags, and I may have made a mistake | ask: which tags are right? how do you know? | your child moves or rewrites a tag | answer: {ans}",
+   "watch": [
+    {
+     "see": "counts sides, looks at corners, then decides",
+     "means": "may go by the rule",
+     "next": "ask: can you draw a shape that has two right names? a square, which is a rectangle too"
+    },
+    {
+     "see": "goes by the look, right for the plain ones",
+     "means": "works until a shape is odd",
+     "next": "turn the odd one, ask again"
+    },
+    {
+     "see": "changes a tag that was right",
+     "means": "square in place of rectangle is right too, for a square; otherwise a turned or thin shape may seem to be something else",
+     "next": "say the rule, count together"
+    },
+    {
+     "see": "says that all are right when one is not",
+     "means": "may trust you more than the rule",
+     "next": "ask your child to test one with a paper corner"
+    }
+   ],
+   "safety": "small paper pieces: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "shapes inside shapes": "decomposing-shapes",
+  "the hunt for one shape": "triangle-identification, rectangle-identification"
+ },
+ "sources": [
+  "https://csapps.norfolk.gov.uk/csshared/ecourier2/getfile.asp?id=46757"
+ ]
+}

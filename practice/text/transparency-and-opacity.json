@@ -1,0 +1,167 @@
+{
+ "title": "Clear, cloudy and closed",
+ "intro": "Your child is learning why the same stuff can look clear or cloudy: many little bits, bubbles, scratches or threads scatter the light.",
+ "errors": {
+  "turns-it-round": {
+   "means": "Your child may be mixing up the two words, clearer and cloudier.",
+   "next": "Ask, \"Could you read better through it before or after?\""
+  },
+  "only-solids": {
+   "means": "Windows and doors are the usual examples, so your child may think of solids only.",
+   "next": "Ask, \"What can you see through milk? Through fog?\""
+  },
+  "other-guess": {
+   "means": "This may be a guess, or a word may be new.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Ask, \"What made you choose that one?\""
+  },
+  "white-means-colored": {
+   "means": "White is a color word, so a white thing may seem dyed.",
+   "next": "Crush a bit of clear ice and ask, \"Where did the white come from?\""
+  },
+  "stuff-has-changed": {
+   "means": "It looks so different that it may seem a new stuff.",
+   "next": "Ask, \"What do you get when the foam goes flat, or the snow melts?\""
+  },
+  "thin-means-clear": {
+   "means": "Thin paper lets light through, so thinness may seem to decide.",
+   "next": "Hold up a sheet of foil."
+  },
+  "color-means-closed": {
+   "means": "\"Clear\" is often used for things with no color.",
+   "next": "Look through a colored bottle."
+  }
+ },
+ "tasks": {
+  "clearer-or-cloudier": {
+   "title": "Clearer or cloudier?",
+   "about": "This checks whether your child can say whether a change makes something clearer or cloudier."
+  },
+  "why-is-it-white": {
+   "title": "Why is it white?",
+   "about": "This checks whether your child can explain clear and cloudy by what the light meets."
+  },
+  "cloud-the-water": {
+   "title": "Cloud the water",
+   "materials": "A clear plastic cup of water, {stuff}, a page with large print held right against the back of the cup, and a spoon.",
+   "setup": "Your child looks through the cup at the print. Ask, \"Can you read it?\"",
+   "say": "Ask, \"How much will it take until you cannot read any more?\" Write the bet. Add {stuff}, stir, look and count. Usual result: {r}. Ask, \"Which word fits now, transparent, translucent or opaque? When did it change?\" Leave it for an hour and ask, \"What will you see?\" Then ask, \"What does the light meet in there?\" Answer: {ans}.",
+   "watch": [
+    {
+     "see": "Says there are tiny bits in the way of the light.",
+     "means": "Your child has the reason for cloudy.",
+     "next": "Ask, \"How could you get them out again?\""
+    },
+    {
+     "see": "Says the water has turned white.",
+     "means": "It looks so.",
+     "next": "Ask, \"What if we let it stand, or poured it through a filter?\""
+    },
+    {
+     "see": "Finds no exact moment.",
+     "means": "That is right: it goes by steps.",
+     "next": "Lay the three words along a line, point and ask, \"Where is it now?\""
+    },
+    {
+     "see": "Says it is still clear, only white.",
+     "means": "Your child is mixing up clear and light.",
+     "next": "Ask, \"Can you read the print?\""
+    }
+   ],
+   "safety": "Stay beside your child at the water. Empty every tub, bowl and cup at once after. Never leave the water standing alone: a small child can drown even in a little water. Wipe the wet floor. Nobody drinks it. Check food allergies (milk). Keep salt from small children and pets."
+  },
+  "the-see-through-spot": {
+   "title": "The see-through spot",
+   "materials": "White paper, {drop}, print to lay under it, and a lamp on a table, or a window on the side where the sun is not.",
+   "setup": "Lay the paper on print and ask, \"Can you read it?\" Hold it up and ask, \"How much light comes through?\"",
+   "say": "Ask, \"Will the spot let more light through, or less?\" Put on {drop} and wait a minute. Look at it on the print, on a dark table, and held up toward the light. Usual result: held up, the spot is brighter than the paper round it. On a dark table it looks darker. Ask, \"How can one spot be brighter and darker?\" More light goes through, so less comes back to you. Look again tomorrow: {later}. Ask, \"What was between the threads of the paper before?\"",
+   "watch": [
+    {
+     "see": "Says something has filled the holes.",
+     "means": "Your child has the reason.",
+     "next": "Ask, \"What happens to a thin white curtain when it gets wet?\""
+    },
+    {
+     "see": "Says the spot is dirt, so it is darker.",
+     "means": "On the table it does look so.",
+     "next": "Hold it up against the light again."
+    },
+    {
+     "see": "Says the paper has got thinner.",
+     "means": "The light seems to say so.",
+     "next": "Feel it together and ask, \"Is it thinner?\""
+    },
+    {
+     "see": "Wants to try other things.",
+     "means": "That is the best next step.",
+     "next": "Try juice, milk and wax rubbed on, and bet first."
+    }
+   ],
+   "safety": "Never look at the sun, also not through paper. No paper on a hot lamp. Wipe up oil at once: slippery."
+  },
+  "same-stuff-two-looks": {
+   "title": "Same stuff, two looks",
+   "materials": "{a}, {b}, and a page with print.",
+   "setup": "Lay both side by side on the print.",
+   "say": "Ask, \"Is it the same stuff? How could you prove it? Why can you read through one and not the other?\" Look closely, with a phone camera or a magnifying glass indoors, and ask, \"What is in the way of the light?\" Answer: {ans}. Ask, \"Can you turn one into the other, and back?\" Ask for one more thing at home that has two looks.",
+   "watch": [
+    {
+     "see": "Says it is the same stuff, only cut up or full of bubbles.",
+     "means": "Your child looks at how it is built.",
+     "next": "Ask, \"What about sugar, one crystal and a spoonful?\""
+    },
+    {
+     "see": "Says one of them is white stuff.",
+     "means": "Your child is going by the look.",
+     "next": "Let the foam or the ice stand and ask, \"What does it turn into?\""
+    },
+    {
+     "see": "Says it is thicker, so darker.",
+     "means": "That is partly right for the tape.",
+     "next": "Ask, \"Is a thick clear glass dark?\""
+    },
+    {
+     "see": "Finds another pair.",
+     "means": "The idea is at work.",
+     "next": "Make a list on the refrigerator."
+    }
+   ],
+   "safety": "Ice: choking risk for a child under 3 or one who mouths things. You crush it in a cloth. Keep soap away from eyes and mouth. Keep the magnifying glass out of the sunshine, also when put away: it can start a fire. Never look at the sun, with or without it."
+  }
+ },
+ "lines": {
+  "change": "Can you see through it better or worse than before? Tap one. Then tap the check mark.",
+  "change.b": "There is less in the way that scatters the light.",
+  "change.w": "There are many little bits, drops, bubbles or scratches now. They scatter the light.",
+  "change.r3": "Tiny drops of water settle on the glass.",
+  "change.r7": "Fog is made of tiny drops of water in the air.",
+  "change.r8": "It turns white. Tiny threads tangle up and scatter the light.",
+  "change.r12": "The air between the flakes is gone, and clear water is left.",
+  "change.r15": "The oil fills the gaps between the paper's threads, so more light goes through.",
+  "change.r16": "It becomes a yellow liquid that you can nearly see through.",
+  "change.r20": "Water fills the gaps between the threads.",
+  "cloudy.snow": "Why? Tap one. Then tap the check mark.",
+  "cloudy.snow.why": "Light bounces about between the crystals and comes back in all directions.",
+  "cloudy.foam": "What is left? Tap one. Then tap the check mark.",
+  "cloudy.foam.why": "Only the bubbles made it white.",
+  "cloudy.foil": "Which one lets light through? Tap one. Then tap the check mark.",
+  "cloudy.foil.why": "The stuff counts more than the thickness. Metal stops light even when thin.",
+  "cloudy.deep": "Why? Tap one. Then tap the check mark.",
+  "cloudy.deep.why": "A glass of it takes away so little that you do not notice.",
+  "cloudy.milk": "Can a liquid be opaque? Tap one. Then tap the check mark.",
+  "cloudy.milk.why": "Tiny drops of fat in it scatter the light. A very thin layer lets a little through.",
+  "cloudy.frost": "What is it now? Tap one. Then tap the check mark.",
+  "cloudy.frost.why": "Light still comes through, but the rough side scatters it.",
+  "cloudy.tape": "Why? Tap one. Then tap the check mark.",
+  "cloudy.tape.why": "Now the surface is smooth again for the light.",
+  "cloudy.tea": "What is it? Tap one. Then tap the check mark.",
+  "cloudy.tea.why": "A clear picture counts, not the color.",
+  "cloudy.air": "What has changed? Tap one. Then tap the check mark.",
+  "cloudy.air.why": "Gases can be clear too, and drops in them scatter the light.",
+  "cloudy.stack": "Why? Tap one. Then tap the check mark.",
+  "cloudy.stack.why": "A little, fifty times over, is a lot."
+ }
+}

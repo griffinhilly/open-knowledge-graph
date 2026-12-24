@@ -1,0 +1,152 @@
+{
+ "title": "Snow",
+ "intro": "Snow is frozen water, tiny ice crystals from clouds stuck together in flakes, and it melts to water when warm. Cold air all the way down brings snow, warmer air near the ground brings rain, and many places never have snow, which is just as normal.",
+ "errors": {},
+ "tasks": {
+  "what-is-snow-like": {
+   "title": "What is snow like",
+   "materials": "You need {friend}, and {help}.",
+   "setup": "Your child may have seen snow, or only pictures, and you can both play. Look at, feel or crush what you gathered first.",
+   "say": "Speak for the toy: \"What is snow? I have never seen any.\" Ask your child, \"Tell me how it {start}.\" Then the toy asks, \"Where does it come from? Where does it go?\" For you: snow is cold, white, soft or crunchy, and frozen water. It falls from clouds and melts on a warm hand. It is often quiet out when it is fresh. If your child has never seen it, say, \"We can find out together.\"",
+   "watch": [
+    {
+     "see": "Tells or shows what it is like.",
+     "means": "Your child can put it into words or moves.",
+     "next": "Have the toy ask, \"Is it the same as ice?\" For you: it is made of tiny bits of ice."
+    },
+    {
+     "see": "Tells about playing in it.",
+     "means": "That is what snow is for.",
+     "next": "Have the toy ask, \"What did your hands feel?\""
+    },
+    {
+     "see": "Says it is like cotton or sugar.",
+     "means": "It looks like that.",
+     "next": "Ask, \"What would happen to cotton in a warm hand? And to snow?\""
+    },
+    {
+     "see": "Says, \"I do not know, I never saw it.\"",
+     "means": "That is true for many children.",
+     "next": "Look at a picture together and guess, then ask someone who has seen snow."
+    }
+   ],
+   "safety": "Ice is a choking risk for a child under 3 or one who mouths things. Hold it only a moment in bare hands. Wipe up melt water. With cereal, check for allergies and sweep up the crumbs."
+  },
+  "how-much-water": {
+   "title": "How much water",
+   "materials": "You need a clear plastic cup, {mark} and {stuff}.",
+   "setup": "Before filling, while the cup is dry, mark a height near the top with {mark}. Then {get}, up to the mark.",
+   "say": "Ask, \"When it is all water, how high will it be? Show me on the cup.\" Leave it in the room and look now and then. For you: the water usually ends up {usual}. Ask, \"Where did the rest go?\" Then ask, \"How could we make it hard again?\" For you: put it in the freezer, where it turns to ice, but not to snowflakes.",
+   "watch": [
+    {
+     "see": "Points lower than the mark.",
+     "means": "Your child may be thinking of the gaps and the air.",
+     "next": "Ask, \"What is between the bits?\""
+    },
+    {
+     "see": "Points to the mark.",
+     "means": "This is a sensible guess, since nothing was taken out.",
+     "next": "Look at the end and ask, \"Did anybody drink some?\""
+    },
+    {
+     "see": "Points higher than the mark.",
+     "means": "Water may seem to be more.",
+     "next": "Keep the guess with a second mark."
+    },
+    {
+     "see": "Says it is gone or spoiled.",
+     "means": "The white thing is gone, that is true.",
+     "next": "Ask, \"What is it made of now?\" Pour it and feel it."
+    }
+   ],
+   "safety": "Take snow from a clean place, never by a road, a plowed heap or where animals go. It is not for eating in this game. Wear mittens. When hands hurt, go red or feel numb, stop and warm them in warm, not hot, water, without rubbing. If skin is white, hard and numb, call your child's doctor now. Change wet clothes at once. Ice is a choking risk for a child under 3 or one who mouths things. Hold it only a moment in bare hands. Wipe up melt water, and pour the water away after. Keep any rubber band away from faces and eyes."
+  },
+  "look-at-flakes": {
+   "title": "Look at flakes",
+   "materials": "You need {src}. Add a magnifying glass if you have one, and paper and a crayon if drawing.",
+   "setup": "To get ready, {ready}.",
+   "say": "Ask, \"What do you see? {way}.\" Then ask, \"Are any two just the same?\" and \"What is the same about many of them?\" For you: {see}. Snow with no star in it is real snow too.",
+   "watch": [
+    {
+     "see": "Finds arms, sides or points.",
+     "means": "Your child is looking closely.",
+     "next": "Count them together."
+    },
+    {
+     "see": "Says they are all white dots.",
+     "means": "Big flakes are clumps, and small ones are hard to see.",
+     "next": "Try the magnifying glass, a colder day, or photos."
+    },
+    {
+     "see": "Says that one is wrong, because it is not a star.",
+     "means": "Your child knows the star from decorations.",
+     "next": "Say, \"Snow comes in many shapes. Find another one that is not a star.\""
+    },
+    {
+     "see": "Wants to catch them and run.",
+     "means": "So do most people.",
+     "next": "Run first, and look after."
+    }
+   ],
+   "safety": "Wear mittens. When hands hurt, go red or feel numb, stop and warm them in warm, not hot, water, without rubbing. If skin is white, hard and numb, call your child's doctor now. Change wet clothes at once. Stay away from roads and from under roofs with ice or heavy snow. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "what-falls-today": {
+   "title": "Rain or snow",
+   "materials": "Nothing to gather, or some scraps of paper. A table can be the ground.",
+   "setup": "Hold a hand up high and say that this is the cloud.",
+   "say": "\"Here is a cloud, full of water and tiny bits of ice. The air is {air}. What comes down to us, rain or snow? Show me with {with}.\" For you: {fall}, because {more}. Then say, \"Now you tell me about the air, and I will show what falls.\"",
+   "watch": [
+    {
+     "see": "Shows what fits the air, and says why.",
+     "means": "Your child may link cold with snow.",
+     "next": "Ask, \"What if the ground is a bit warm and the air is still icy?\" For you: snow can fall and then melt on the ground."
+    },
+    {
+     "see": "Shows snow each time.",
+     "means": "Snow is the more exciting one.",
+     "next": "Say the part about the air near us again, slowly."
+    },
+    {
+     "see": "Says the cloud decides.",
+     "means": "That is partly true, since both come from clouds.",
+     "next": "Ask, \"What happens to a bit of ice on the way through warm air?\""
+    },
+    {
+     "see": "Mixes both.",
+     "means": "That happens too, near freezing.",
+     "next": "Say, \"Some days it does just that.\""
+    }
+   ],
+   "safety": "Small pieces are a choking risk for a child under 3 or one who mouths things. Clear the floor."
+  },
+  "keep-it-cold": {
+   "title": "Keep it cold",
+   "materials": "You need 2 {stuff} of the same size, {wrap} and 2 plastic bowls.",
+   "setup": "Leave one bare in its bowl. Wrap the other all around in {wrap} and put it in the second bowl. Keep both in the same room, out of the sun.",
+   "say": "Ask, \"Which one will last longer? Why?\" Look when the bare one is about half gone, which can take half an hour or more. Ask, \"What happened?\" The wrapped one usually lasts longer. For you: {wrap} is not warm by itself. It keeps the warm air of the room away. On you it keeps your own warmth in.",
+   "watch": [
+    {
+     "see": "Says the wrapped one lasts longer, because the warm air cannot get in.",
+     "means": "Your child may see what a cover does.",
+     "next": "Ask, \"What else could keep it cold?\""
+    },
+    {
+     "see": "Says the cover will make it warm and melt it.",
+     "means": "This is a very common idea, since such things feel warm on us.",
+     "next": "Keep the guess and let the ice decide. Ask, \"Which piece is bigger now?\" Then say, \"A cover makes no warmth of its own.\""
+    },
+    {
+     "see": "Says both will last the same.",
+     "means": "They are the same thing in the same room.",
+     "next": "Look together and compare the sizes."
+    },
+    {
+     "see": "Keeps unwrapping it to look.",
+     "means": "Waiting is hard.",
+     "next": "Agree when to look. Each look lets warm air in."
+    }
+   ],
+   "safety": "Take snow from a clean place, never by a road, a plowed heap or where animals go. It is not for eating in this game. Wear mittens. When hands hurt, go red or feel numb, stop and warm them in warm, not hot, water, without rubbing. If skin is white, hard and numb, call your child's doctor now. Change wet clothes at once. Ice is a choking risk for a child under 3 or one who mouths things. Hold it only a moment in bare hands. Wipe up melt water, and empty the bowls at once after."
+  }
+ }
+}

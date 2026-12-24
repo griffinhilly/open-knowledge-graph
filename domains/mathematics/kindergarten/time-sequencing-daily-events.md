@@ -24,11 +24,19 @@ status: validated
 Sequencing daily events means ordering familiar activities by when they happen: before, after, first, next, last. Children describe their day in sequence and place events in order. This temporal reasoning is a precursor to understanding elapsed time, calendars, and the number line.
 
 ## How It's Best Learned
-Use daily classroom routines as examples. Have children arrange picture cards of daily events in order. Use calendar time to discuss yesterday, today, and tomorrow.
+Talk about something the two of you just did: first we put on socks, next shoes. What did we do first? Then make two quick drawings of the child's own day and ask which came first. Move on to three drawings, then four. A child may lay pictures in any order and still know the day, so let them tell it while you lay the cards.
+
+Next, act it out. Clap before you touch your nose. After you clap, touch your nose. Begin with sentences said in the order things happen, like these two. 'Touch your nose after you clap' names the later event first. Sentences that name the later event first are harder, such as: before you touch your nose, clap.
+
+Then tell a job in a muddle, such as dry hands, rinse, soap. The child puts it right and says why. After that, try a new silly order, where a toy hides, dances and sleeps, and have the child tell it back. The exact meaning of yesterday and tomorrow comes later, so there is no need to drill it here.
+
+If the child is stuck, use two events only. Say: first this, then that. Then say it again with before.
 
 ## Common Misconceptions
-- Confusing 'before' and 'after' in sentences ('I wash hands before I eat' vs. 'I eat before I wash hands').
-- Difficulty with non-routine or hypothetical sequences.
+- Does things in the order heard. Told before you touch your nose, clap, the child touches the nose first. Say first clap, then nose, and then say it with before.
+- Has more trouble with after, which can be harder than before. Use both words about the same two events.
+- Falls back on the usual order. Told that a toy had breakfast after its bath, the child says breakfast came first, as it does at home. Act the story out with the toy.
+- Gets the first and last right but mixes up the middle. Ask what came just after the first one.
 
 ## Questions
 
@@ -41,7 +49,7 @@ Use daily classroom routines as examples. Have children arrange picture cards of
     - "They happen at the same time"
     - "You can't tell without knowing the clock time"
   answer: 1
-  explanation: "'After' tells you that eating lunch happened first, and washing hands came second. You do not need a clock to know this — the word 'after' gives you the order directly. Option D is the key misconception: sequences are about relationships between events, not about knowing exact times."
+  explanation: "'After' tells you that eating lunch happened first, and washing hands came second. You do not need a clock to know this — the word 'after' gives you the order directly. The likely slip is option A: washing hands is said first, so it seems to come first. Listen for the word after. As for option D, no clock is needed."
 
 - question: "Which sentence means the same thing as 'I put on my coat before I went outside'?"
   type: multiple-choice

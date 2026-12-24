@@ -1,0 +1,448 @@
+{
+ "topic": "phonological-awareness-blending",
+ "understand": {
+  "join": "parts of a word, said one after the other, can be pushed together into a word",
+  "all-parts": "every part counts, in order: the first, the middle and the last",
+  "sizes": "big parts (rain ... bow) are easier to join than single sounds",
+  "ears": "this can be played with ears only; later the same joining is used with letters"
+ },
+ "can": {
+  "parts": {
+   "claim": "recognize",
+   "does": "hears a body word in two parts, shows the right place"
+  },
+  "fix": {
+   "claim": "explain",
+   "does": "hears that a joined word does not match its parts, says the one that does"
+  },
+  "stretch": {
+   "claim": "recognize",
+   "does": "hears a word stretched in one breath, does what it says"
+  },
+  "sounds": {
+   "claim": "produce",
+   "does": "hears three single sounds with gaps, says the word"
+  },
+  "swap": {
+   "claim": "transfer",
+   "does": "joins again when one sound has been changed"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "touch-your-eye-brow",
+   "can": "parts",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "parts": "eye ... brow",
+      "word": "eyebrow",
+      "place": "the hair above the eye",
+      "near": "the eye",
+      "why": "the first part",
+      "onepart": "brow"
+     },
+     {
+      "parts": "toe ... nail",
+      "word": "toenail",
+      "place": "the hard nail at the end of a toe",
+      "near": "the toe, away from the nail",
+      "why": "the first part",
+      "onepart": "toe"
+     },
+     {
+      "parts": "finger ... nail",
+      "word": "fingernail",
+      "place": "the hard nail at the end of a finger",
+      "near": "the finger, away from the nail",
+      "why": "the first part",
+      "onepart": "nail"
+     },
+     {
+      "parts": "fore ... head",
+      "word": "forehead",
+      "place": "the front of the head, above the eyes",
+      "near": "the hair or the top of the head",
+      "why": "the last part",
+      "onepart": "head"
+     }
+    ]
+   },
+   "materials": "none | bare feet or hands make it easier to see",
+   "setup": "sit facing child | show the game once with a word that is not in it: el ... bow, elbow, touch it | then keep own hands in lap and eyes on child's face",
+   "ask": "say: touch your {parts} | leave about one second in the gap | then: what is the whole word? | answer: {word}, {place}",
+   "watch": [
+    {
+     "see": "touches the right place and says {word}",
+     "means": "may be joining the two parts",
+     "next": "another word with a one-second gap; then a longer gap"
+    },
+    {
+     "see": "touches {near}",
+     "means": "may have heard mostly {why}",
+     "next": "say it again with a shorter gap, then with no gap"
+    },
+    {
+     "see": "says {word} but touches the wrong place",
+     "means": "joined it well; the body word may be new",
+     "next": "show the place and name it"
+    },
+    {
+     "see": "touches the right place, does not say the word",
+     "means": "may have joined it, or gone by one part only, such as {onepart}",
+     "next": "say the word together, then try another"
+    },
+    {
+     "see": "says the two parts back with the gap",
+     "means": "may not know yet that the parts make one word",
+     "next": "push your palms together as you say it whole"
+    },
+    {
+     "see": "says nothing or walks off",
+     "means": "may be tired, shy or not in the mood; tells you little about the skill",
+     "next": "say the answer yourself in a cheerful voice; play another day"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "robot-got-it-wrong",
+   "can": "fix",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "parts": "tooth ... brush",
+      "wrong": "toothpaste",
+      "right": "toothbrush",
+      "kept": "the first part"
+     },
+     {
+      "parts": "rain ... coat",
+      "wrong": "rainbow",
+      "right": "raincoat",
+      "kept": "the first part"
+     },
+     {
+      "parts": "pan ... cake",
+      "wrong": "cupcake",
+      "right": "pancake",
+      "kept": "the last part"
+     },
+     {
+      "parts": "snow ... ball",
+      "wrong": "snowman",
+      "right": "snowball",
+      "kept": "the first part"
+     },
+     {
+      "parts": "butter ... fly",
+      "wrong": "dragonfly",
+      "right": "butterfly",
+      "kept": "the last part"
+     }
+    ]
+   },
+   "materials": "a sock or soft toy to be the robot, or only a robot voice",
+   "setup": "say: robot joins words, but robot makes mistakes. You are the fixer | say the big words below in the normal way on another day first, if any may be new",
+   "ask": "you say the parts: {parts} | robot says: {wrong}! | wait | if child only says no or laughs, ask: what should robot say? | answer: {right} | robot kept {kept} and changed the other one",
+   "watch": [
+    {
+     "see": "says {right}",
+     "means": "may be listening to both parts",
+     "next": "ask: which bit did robot get wrong?"
+    },
+    {
+     "see": "says robot is wrong, not what is right",
+     "means": "may hear a mismatch, or may be used to robot being wrong",
+     "next": "say the parts again, closer together"
+    },
+    {
+     "see": "agrees with {wrong}",
+     "means": "may have listened to only {kept}, or may trust the robot",
+     "next": "say the parts, then {wrong} again, slowly; robot says: oops, is it {right}?"
+    },
+    {
+     "see": "gives another silly word",
+     "means": "may enjoy the mistakes more than the fixing",
+     "next": "let child be the robot, and you fix it"
+    },
+    {
+     "see": "says nothing or walks off",
+     "means": "may be tired, shy or not in the mood; tells you little about the skill",
+     "next": "say the answer yourself in a cheerful voice; play another day"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "snail-says",
+   "can": "stretch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "sit",
+      "b": "sing",
+      "sa": "sssiiit, like the word sit said slowly, with a short, quick end",
+      "sb": "sssiiing, like the word sing said slowly",
+      "early": "the two words are the same until the end, so may be guessing",
+      "earlynext": "say: wait for the end; make the end clear"
+     },
+     {
+      "a": "run",
+      "b": "roll",
+      "sa": "rrruuunnn, like the word run said slowly",
+      "sb": "rrrooolll, like the word roll said slowly",
+      "early": "if the move is right, may have heard the middle, which already tells the two words apart; a move on the very first sound may be a guess",
+      "earlynext": "if right, let it count; if it was the very first sound, say: listen a little longer"
+     },
+     {
+      "a": "wave",
+      "b": "walk",
+      "sa": "wwwaaavvv, like the word wave said slowly",
+      "sb": "wwwaaalk, like the word walk said slowly, with a short, quick end",
+      "early": "if the move is right, may have heard the middle, which already tells the two words apart; a move on the very first sound may be a guess",
+      "earlynext": "if right, let it count; if it was the very first sound, say: listen a little longer"
+     },
+     {
+      "a": "nod",
+      "b": "nap",
+      "sa": "nnnoood, like the word nod said slowly, with a short, quick end",
+      "sb": "nnnaaap, like the word nap said slowly, with a short, quick end",
+      "early": "if the move is right, may have heard the middle, which already tells the two words apart; a move on the very first sound may be a guess",
+      "earlynext": "if right, let it count; if it was the very first sound, say: listen a little longer"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "standing, with clear floor | first agree on what to do for each word: {a}, and {b} | small moves are fine: run on the spot, roll your arms, pretend to nap | say: a snail talks very slowly. Do what the snail says",
+   "ask": "say one of them in one long breath with no gaps | {a}: {sa} | {b}: {sb} | stay still and give no clue | wait until the word is finished | do four turns in mixed order, not one after the other in turn | then ask: what did the snail say?",
+   "watch": [
+    {
+     "see": "does the right move most times, and says the word",
+     "means": "may hear the whole word inside the slow one",
+     "next": "use two new action words, not agreed on beforehand"
+    },
+    {
+     "see": "starts moving before the word ends",
+     "means": "{early}",
+     "next": "{earlynext}"
+    },
+    {
+     "see": "mixes the two up",
+     "means": "may hear the start only, or may have forgotten the moves",
+     "next": "practice the two moves, then stretch the words less"
+    },
+    {
+     "see": "does the same move every time",
+     "means": "may like that move, or not know the game yet",
+     "next": "use two words that sound very different, such as sit and run"
+    },
+    {
+     "see": "does its own dance",
+     "means": "the slow voice may be the fun part",
+     "next": "join in; let child be the snail"
+    },
+    {
+     "see": "says nothing or walks off",
+     "means": "may be tired, shy or not in the mood; tells you little about the skill",
+     "next": "say the answer yourself in a cheerful voice; play another day"
+    }
+   ],
+   "safety": "clear floor, away from stairs and sharp corners"
+  },
+  {
+   "id": "three-sound-riddle",
+   "can": "sounds",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "parts": "mmm ... oo ... nnn",
+      "word": "moon",
+      "key": "oo is the middle of spoon",
+      "near": "moo"
+     },
+     {
+      "parts": "fff ... ih ... shhh",
+      "word": "fish",
+      "key": "ih is the start of in",
+      "near": "fin"
+     },
+     {
+      "parts": "sss ... uh ... nnn",
+      "word": "sun",
+      "key": "uh is the start of up",
+      "near": "fun"
+     },
+     {
+      "parts": "nnn ... oh ... zzz",
+      "word": "nose",
+      "key": "oh is the middle of boat",
+      "near": "no"
+     },
+     {
+      "parts": "lll ... ee ... fff",
+      "word": "leaf",
+      "key": "ee is the middle of feet",
+      "near": "leap"
+     },
+     {
+      "parts": "rrr ... ay ... nnn",
+      "word": "rain",
+      "key": "ay is the middle of cake",
+      "near": "ray"
+     }
+    ]
+   },
+   "materials": "none | good for waiting in line or walking",
+   "setup": "for the adult only: say the sounds, not letter names; {key} | do one together first: shhh ... oo, shoe",
+   "ask": "say: guess my word | {parts} | leave less than a second between sounds, say it twice | wait about five seconds | answer: {word} | do not say what kind of thing it is, or child can guess from that",
+   "watch": [
+    {
+     "see": "says {word}",
+     "means": "may be holding three sounds and joining them",
+     "next": "leave longer gaps, or change places"
+    },
+    {
+     "see": "says a word that shares some of the sounds, such as {near}",
+     "means": "joined part of it, or one sound slipped",
+     "next": "say: close; stretch the sounds with no gaps, lean on the part that was lost"
+    },
+    {
+     "see": "says the three sounds back, no word",
+     "means": "holds the sounds, does not join them yet",
+     "next": "run the sounds together in one breath, faster each time"
+    },
+    {
+     "see": "says any word that comes to mind",
+     "means": "may be guessing for fun",
+     "next": "use two parts, then come back"
+    },
+    {
+     "see": "gives a word that means something close",
+     "means": "may be guessing from meaning",
+     "next": "say: listen to the sounds only"
+    },
+    {
+     "see": "says nothing or walks off",
+     "means": "may be tired, shy or not in the mood; tells you little about the skill",
+     "next": "say the answer yourself in a cheerful voice; play another day"
+    }
+   ],
+   "safety": "near a road: hold hands"
+  },
+  {
+   "id": "slide-and-change",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "three",
+      "one": "sss ... uh ... nnn",
+      "w1": "sun",
+      "two": "rrr ... uh ... nnn",
+      "w2": "run",
+      "where": "first"
+     },
+     {
+      "n": "three",
+      "one": "fff ... ih ... nnn",
+      "w1": "fin",
+      "two": "fff ... ih ... shhh",
+      "w2": "fish",
+      "where": "last"
+     },
+     {
+      "n": "two",
+      "one": "sss ... ee",
+      "w1": "see",
+      "two": "mmm ... ee",
+      "w2": "me",
+      "where": "first"
+     },
+     {
+      "n": "three",
+      "one": "mmm ... oo ... nnn",
+      "w1": "moon",
+      "two": "mmm ... oo ... sss",
+      "w2": "moose",
+      "where": "last"
+     }
+    ]
+   },
+   "materials": "{n} socks or cushions in a row | a toy or a hand to slide",
+   "setup": "put them in a row going from child's left to right | touch one for each sound as you say it",
+   "ask": "say: {one} | child slides along the row and says the word: {w1} | if child does not get it, say it for them and go on | then touch the {where} one in the row and say: now this one makes a new sound | {two} | child slides again | answer: {w2}",
+   "watch": [
+    {
+     "see": "says {w2} without help",
+     "means": "may be joining the new sounds afresh",
+     "next": "change one more sound and make a silly word"
+    },
+    {
+     "see": "says {w1} again",
+     "means": "may be holding on to the first word",
+     "next": "lean on the new sound; say it a little longer"
+    },
+    {
+     "see": "makes up a word that is not real",
+     "means": "a made-up word can still be good joining if it has your sounds",
+     "next": "listen for your sounds in it; say what you hear"
+    },
+    {
+     "see": "slides but does not talk",
+     "means": "may enjoy the sliding, or be waiting for you",
+     "next": "slide and say it together"
+    },
+    {
+     "see": "names the socks or plays with them",
+     "means": "the things may be more interesting than the sounds",
+     "next": "try it with no things, or on fingers"
+    },
+    {
+     "see": "says nothing or walks off",
+     "means": "may be tired, shy or not in the mood; tells you little about the skill",
+     "next": "say the answer yourself in a cheerful voice; play another day"
+    }
+   ],
+   "safety": "use things too big to fit in a mouth | nothing on the floor where people walk"
+  }
+ ],
+ "left_out": {
+  "any screen task": "needs recorded single sounds; a browser voice cannot say them reliably",
+  "joining a first sound to the rest (c-up) with things in view": "phonemic-awareness, robot asks",
+  "pulling words apart": "phonological-awareness-segmenting",
+  "reading letters aloud and joining them": "decoding-cvc-words; the lesson says when to show letters",
+  "groups of consonants, as in stop": "harder; comes after three-sound words"
+ }
+}

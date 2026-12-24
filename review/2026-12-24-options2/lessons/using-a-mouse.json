@@ -1,0 +1,11 @@
+{
+ "id": "using-a-mouse",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Double-click the icon — two quick clicks in a row — to open the file\"",
+   "new": "    - \"Double-click the icon: two quick clicks\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

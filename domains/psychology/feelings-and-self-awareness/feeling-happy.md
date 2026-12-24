@@ -27,12 +27,23 @@ status: draft
 Happy is the warm, light feeling you get when something good happens — like getting a hug, playing with a friend, or hearing your favorite song. Everyone feels happy sometimes, and noticing when you feel happy helps you understand your feelings better.
 
 ## How It's Best Learned
-Ask children to draw a picture of something that makes them happy and share it with the group. Use a feelings chart to point to the happy face and connect it to real moments from their day. Sing songs about happiness and notice how smiling and laughing feel in the body.
+1. Find one small good thing, such as a sound, something soft or something to look at, and say why you like it. Then ask, 'Is there one for you?' Your child need not answer.
+2. Each of you thinks of one thing you like and draws, builds or sings it.
+3. Use two toys that like different things: Mo likes banging a pan and Lulu likes a book. What would make each one happy?
+4. Later, Pip sits quietly at the window and says, 'I want to stay here all day.' Pip is not smiling. How might Pip feel? What tells you?
+5. At a party, Pip does not feel happy and someone says 'Smile.' What else could they say?
+
+If your child gives every toy their own favorite thing, let the toy say, 'I like something else. Can you guess?' If your child says nothing is nice, say some days are like that, and stay close.
+
+Do not ask your child to smile or be happy. A smile alone does not show how someone feels.
+
+Keep it light. Do not grade what your child feels, and finish whenever they like. If your child enjoys almost nothing for many days, talk to their doctor.
 
 ## Common Misconceptions
-- Thinking you should feel happy all the time; all feelings are normal and it is OK to not always be happy.
-- Believing that the same things make everyone happy; different people enjoy different things.
-- Confusing being quiet or calm with being unhappy; someone can feel content without showing big smiles.
+- Your child thinks a person who is not smiling cannot be happy. Listen to what that person says, and ask them.
+- Your child picks their own favorite as a present for someone else. It is a kind thought. Ask what that person likes.
+- Your child tells a sad friend to be happy. Say nobody is happy all the time, and suggest asking the friend what they would like.
+- Your child says 'happy' for every feeling. Happy is often the first feeling word. Offer one more word in a story.
 
 ## Questions
 
@@ -50,7 +61,7 @@ Ask children to draw a picture of something that makes them happy and share it w
 
 - question: "If your friend likes playing with blocks but you like painting, is that OK?"
   type: multiple-choice
-  options: ["No, you should like the same things", "Yes, different people enjoy different things", "Only if you like both", "You should like what they like"]
+  options: ["No, you should like the same things", "Yes, people enjoy different things", "Only if you like both", "You should like what they like"]
   answer: 1
   explanation: "Yes! Different people are happy doing different things. What makes one person happy might not make another person happy, and that is perfectly fine."
 
@@ -62,7 +73,7 @@ Ask children to draw a picture of something that makes them happy and share it w
 - question: "What is something that makes YOU feel happy?"
   type: short-answer
   answer: "Playing with a friend, getting a hug, playing with a toy, hearing a favorite song, or eating a favorite snack"
-  explanation: "A good answer describes something real from your life that brings you joy. It could be anything — different things make different people happy."
+  explanation: "Any answer is fine, and so is no answer or a story about a toy. Different things make different people happy."
 ```
 
 ## Explainer
@@ -73,6 +84,6 @@ Everyone feels happy sometimes, but you do not have to feel happy all the time. 
 
 Here is something special to remember: the things that make you happy might be different from what makes your best friend happy. You might love playing with blocks while your friend loves painting. You might be happy being quiet and calm, while someone else is happy running and playing loudly. **Everyone is different, and that makes the world wonderful.**
 
-When you notice happy feelings inside, it is a great time to enjoy them. You can smile, laugh, play, or just feel warm and good. And when happy feelings go away — because all feelings come and go — you can remember the happy times and know they will come back again.
+When you notice happy feelings inside, it is a great time to enjoy them. You can smile, laugh, play, or just feel warm and good. And when happy feelings go away — because all feelings come and go — you can remember the happy times. It is okay not to feel happy for a while, and you can tell a grown-up you trust.
 
-The most important thing is to notice when you feel happy and enjoy it. You can also help other people feel happy by being kind, playing with them, or giving them a hug.
+Notice when you feel happy and enjoy it. You can be kind to others, too: play with them or share something they like. Ask first if they would like a hug. You do not have to make everyone happy.

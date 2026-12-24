@@ -1,0 +1,404 @@
+{
+ "topic": "burner-heat-level-control",
+ "understand": {
+  "dial": "the dial sets how fast heat goes in, not how hot the food is",
+  "signs": "bubbles, sound, smell, steam and color tell more than the number on the knob",
+  "adjust": "a cook turns the heat up and down many times",
+  "boil": "boiling water stays at one temperature, however high the burner is: about 212°F (100°C) near the sea, lower in the mountains",
+  "after": "a burner and a pan stay hot after the knob is off"
+ },
+ "can": {
+  "choose": {
+   "claim": "transfer",
+   "does": "picks the heat change that fits a scene"
+  },
+  "knob": {
+   "claim": "produce",
+   "does": "finds the right knob on a drawn stove"
+  },
+  "read": {
+   "claim": "recognize",
+   "does": "puts notes about the water in order and links them with the heat"
+  },
+  "adjust": {
+   "claim": "produce",
+   "does": "orders the heat change that fits the signs of the food"
+  },
+  "after": {
+   "claim": "explain",
+   "does": "says why off is not the same as cool"
+  }
+ },
+ "errors": {
+  "hotter-is-faster": {
+   "looks": "expects more heat to make it ready sooner",
+   "suggests": "may think of the burner as a speed pedal",
+   "next": "ask: what happens to the outside while the middle warms up?"
+  },
+  "heat-does-not-match": {
+   "looks": "picks a change that does not solve it",
+   "suggests": "may not yet read the sign, or may be guessing",
+   "next": "ask: does this food have too much heat or too little? how can you see it?"
+  },
+  "misses-the-danger": {
+   "looks": "picks a step that could cause a fire or a burn",
+   "suggests": "may not know how fast oil can catch fire",
+   "next": "Say, \"When oil smokes or the cook must leave, the cook turns the burner off, every time.\""
+  },
+  "goes-by-the-look": {
+   "looks": "takes no glow, or a short wait, as a sign of cool",
+   "suggests": "may think hot things always look hot",
+   "next": "say: we treat every burner as hot; nobody tests it with a finger"
+  }
+ },
+ "lines": {
+  "which-heat.boilover": "what does the cook do first?",
+  "which-heat.boilover.why": "less heat makes less foam | a lid traps the steam and it boils over faster",
+  "which-heat.smoke": "what does the cook do first?",
+  "which-heat.smoke.why": "smoking oil is close to catching fire, and water makes hot oil spit and flare",
+  "which-heat.pancake": "what about the next one?",
+  "which-heat.pancake.why": "with less heat the middle has time to cook before the outside burns",
+  "which-heat.pale": "what helps them brown?",
+  "which-heat.pale.why": "browning starts only when the water is gone, and more heat drives it off",
+  "which-heat.hard": "what happens to the pasta?",
+  "which-heat.hard.why": "boiling water does not get hotter in an open pot; more heat only makes more steam",
+  "which-heat.chocolate": "which heat?",
+  "which-heat.chocolate.why": "chocolate burns easily, so it needs gentle heat and stirring",
+  "which-heat.off": "is it safe to touch?",
+  "which-heat.off.why": "a burner can burn skin long after it stops glowing",
+  "which-heat.door": "what does the cook do first?",
+  "which-heat.door.why": "a pan that is frying is never left alone",
+  "which-heat.simmer": "what does the cook do after it boils?",
+  "which-heat.simmer.why": "a simmer is a few small bubbles, and it needs much less heat than getting there"
+ },
+ "tasks": [
+  {
+   "id": "up-down-or-off",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "which-heat",
+    "items": [
+     {
+      "id": "boilover",
+      "show": "Pasta water foams up and is about to run over.",
+      "a": "Turn the heat down",
+      "no": {
+       "Put a lid on": "heat-does-not-match",
+       "Pour in more salt to calm it": "heat-does-not-match"
+      }
+     },
+     {
+      "id": "smoke",
+      "show": "A cook heats oil on high. The oil begins to smoke.",
+      "a": "Turn the burner off and leave the pan there",
+      "no": {
+       "Put the food in to cool the oil": "misses-the-danger",
+       "Add a splash of water": "misses-the-danger"
+      }
+     },
+     {
+      "id": "pancake",
+      "show": "The outside of the pancake is black. The middle is wet.",
+      "a": "Lower the heat",
+      "no": {
+       "More heat": "hotter-is-faster",
+       "Same heat, twice as long": "heat-does-not-match"
+      }
+     },
+     {
+      "id": "pale",
+      "show": "Mushrooms lie in a pan on low heat. They sit in water and stay pale.",
+      "a": "More heat, so that the water boils off",
+      "no": {
+       "A tight lid on the pan": "heat-does-not-match",
+       "Another half cup of water": "heat-does-not-match"
+      }
+     },
+     {
+      "id": "hard",
+      "show": "Water is already boiling hard. A cook turns the burner higher.",
+      "a": "It cooks no faster",
+      "no": {
+       "It is ready in half of the time": "hotter-is-faster",
+       "The water becomes much hotter than before": "hotter-is-faster"
+      }
+     },
+     {
+      "id": "chocolate",
+      "show": "A cook wants to melt chocolate without burning it.",
+      "a": "Low, with steady stirring",
+      "no": {
+       "Medium-high": "hotter-is-faster",
+       "High, but only for a short time": "heat-does-not-match"
+      }
+     },
+     {
+      "id": "off",
+      "show": "The electric burner went off one minute ago. It is not red.",
+      "a": "No, it can still burn a hand",
+      "no": {
+       "Yes, the red glow is gone": "goes-by-the-look",
+       "Yes, because the knob is at off": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "door",
+      "show": "Onions are frying. The doorbell rings at the other end of the house.",
+      "a": "Burner off",
+      "no": {
+       "Lower the heat a bit and run to the door": "misses-the-danger",
+       "Ask the visitor to wait and leave it on": "misses-the-danger"
+      }
+     },
+     {
+      "id": "simmer",
+      "show": "The recipe says: bring to a boil, then simmer.",
+      "a": "Turn it down until only a few bubbles rise",
+      "no": {
+       "Leave the knob where it is": "heat-does-not-match",
+       "Take the pot off": "heat-does-not-match"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-knob-is-it",
+   "can": "knob",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "spot": "front left",
+      "level": "low"
+     },
+     {
+      "spot": "back right",
+      "level": "medium"
+     },
+     {
+      "spot": "front right",
+      "level": "the highest"
+     },
+     {
+      "spot": "back left",
+      "level": "medium-low"
+     }
+    ]
+   },
+   "materials": "Paper and a pencil.",
+   "setup": "Draw a stove from above: four circles for the burners and four knobs in a row below. Beside each knob draw four small squares, and fill the one that stands for its burner. Round each knob write off, low, medium and high.",
+   "ask": "Say, \"The cook wants the {spot} burner at {level} heat. Which knob is it? How do you know? Draw the mark where it must stand. Where is off?\"",
+   "watch": [
+    {
+     "see": "Reads the little squares beside the knob.",
+     "means": "Your child may be using the sign and not a guess.",
+     "next": "Ask, \"Which knob is for the burner behind it?\""
+    },
+    {
+     "see": "Takes the knob that is nearest.",
+     "means": "Stoves are confusing.",
+     "next": "Trace a line on the drawing from knob to burner."
+    },
+    {
+     "see": "Draws the mark in the wrong place for low.",
+     "means": "Dials differ. On many gas stoves low is the last stop after high.",
+     "next": "Say, \"Stoves differ. The cook reads the signs on the stove.\""
+    }
+   ],
+   "safety": "Paper only. A grown-up turns the knobs on a real stove."
+  },
+  {
+   "id": "read-the-water",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "goal": "Small bubbles on the bottom, hardly any reach the top",
+      "name": "not yet a simmer",
+      "heat": "low, or it is still warming up",
+      "then": "What comes next if nobody turns the knob?"
+     },
+     {
+      "goal": "A few small bubbles keep breaking at the top",
+      "name": "a simmer",
+      "heat": "low to medium-low on most stoves",
+      "then": "What must the cook do to get large bubbles, and then come back to this?"
+     },
+     {
+      "goal": "Large bubbles all over that do not stop when the cook stirs",
+      "name": "a rolling boil",
+      "heat": "high, or medium-high with a lid",
+      "then": "What must the cook do to get back to a few small bubbles?"
+     }
+    ]
+   },
+   "materials": "Four slips of paper and a pencil.",
+   "setup": "Write one note on each slip: No bubbles yet. Small bubbles on the bottom, hardly any reach the top. A few small bubbles keep breaking at the top. Large bubbles all over that do not stop when the cook stirs. Mix the slips. A cook wrote them beside a pot and dropped them.",
+   "ask": "Say, \"Put the notes of the cook in order, from cold water to a rolling boil. Then find this one: {goal}.\" Ask, \"What is it called?\" Its name: {name}. The knob for it: {heat}. Then ask, \"{then}\"",
+   "watch": [
+    {
+     "see": "Puts the four notes in order.",
+     "means": "Your child may know how water changes as it heats.",
+     "next": "Ask, \"Which note would come back if the cook turned the knob down?\""
+    },
+    {
+     "see": "Says the first steam means it boils.",
+     "means": "Water steams before it boils.",
+     "next": "Ask, \"Which note talks about bubbles that break at the top?\""
+    },
+    {
+     "see": "Wants high heat, because then it gets hotter.",
+     "means": "That is a common idea.",
+     "next": "Say, \"Boiling water stays at one heat. A higher knob only makes more steam.\""
+    }
+   ],
+   "safety": "Paper only, no pot and no hot water. A grown-up heats the water when you cook."
+  },
+  {
+   "id": "turn-it-in-time",
+   "can": "adjust",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "food": "one small pancake",
+      "hot": "dark rings while the top is still wet",
+      "low": "pale and flat after 3 minutes",
+      "start": "medium"
+     },
+     {
+      "food": "a sliced onion",
+      "hot": "brown edges after one minute, loud spitting",
+      "low": "no sound at all",
+      "start": "medium"
+     },
+     {
+      "food": "a cheese sandwich",
+      "hot": "dark bread while the cheese is still hard",
+      "low": "bread still white after 4 minutes",
+      "start": "medium-low"
+     },
+     {
+      "food": "two beaten eggs",
+      "hot": "they brown and go tough in seconds",
+      "low": "still liquid after 3 minutes",
+      "start": "medium-low"
+     }
+    ]
+   },
+   "materials": "A box as the stove, a paper circle as the pan, and a drawn knob with off, low, medium and high.",
+   "setup": "You play the cook at the box, and you know nothing about heat. Your child sits and gives the orders. The pretend food: {food}. The knob stands at {start}.",
+   "ask": "Say, \"I see this: {hot}. What do I do?\" Do just what you are told. Then say, \"Now I see this: {low}. What do I do?\" Then say, \"The oil is smoking.\" At the end say, \"The doorbell rings.\" Ask, \"What did you tell me each time, and why?\" Good orders: less heat, more heat, burner off and leave the pan there, burner off.",
+   "watch": [
+    {
+     "see": "Gives a small change and says to wait.",
+     "means": "Your child may know that a pan answers slowly.",
+     "next": "Ask, \"How will I know that it was enough?\""
+    },
+    {
+     "see": "Orders far up, then far down.",
+     "means": "Your child may not think of the time a pan needs.",
+     "next": "Say, \"A small turn, then I count to thirty.\""
+    },
+    {
+     "see": "Tells the cook to go to the door with the burner on.",
+     "means": "Your child may not know how fast oil can catch fire.",
+     "next": "Say, \"When the cook leaves, the burner is off, every time.\""
+    }
+   ],
+   "safety": "A game with a box: no stove, no heat, no food. A grown-up turns the knob on a real stove."
+  },
+  {
+   "id": "off-is-not-cool",
+   "can": "after",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "stove": "an electric stove with metal coils or plates",
+      "why": "the metal holds heat for a long time after the glow is gone"
+     },
+     {
+      "stove": "a smooth glass stove",
+      "why": "the glass stays hot; many have a small light that stays on until it is cooler"
+     },
+     {
+      "stove": "a gas stove",
+      "why": "the flame is gone at once, but the metal grate and the pan are still hot"
+     },
+     {
+      "stove": "an induction stove",
+      "why": "the glass gets its heat back from the pan, so it is hot where the pan stood"
+     }
+    ]
+   },
+   "materials": "Nothing is needed.",
+   "setup": "Think of {stove}. A cook has just turned it off.",
+   "ask": "ask: the knob is at off. where is there still heat? how can you know without touching? | answer: {why} | then: what would you say or do, so that nobody burns a hand? | some answers: say hot stove, tell the next person, keep small children out",
+   "watch": [
+    {
+     "see": "names the pan as well as the burner",
+     "means": "may think about where the heat went",
+     "next": "ask: and what about the lid and the spoon?"
+    },
+    {
+     "see": "would test it with a quick touch",
+     "means": "many people do",
+     "next": "say: a quick touch can burn; we wait and treat it as hot"
+    },
+    {
+     "see": "says it is safe when the color is normal",
+     "means": "hot metal often looks cold",
+     "next": "ask: would you put a plastic lid on it?"
+    },
+    {
+     "see": "thinks of a warning sign for the others",
+     "means": "thinks of other people",
+     "next": "make one together and use it"
+    }
+   ],
+   "safety": "Talk only. Nobody touches a burner to find out. Put nothing down on a stove, since a towel or a plastic lid on a hot burner can burn."
+  }
+ ],
+ "left_out": {
+  "timing how long water boils on each setting": "on low it may never boil, and it means a long time beside hot water",
+  "exact dial numbers": "every stove is different"
+ },
+ "sources": [
+  "https://in.gov/dhs/get-prepared/fire-safety/cooking-safety",
+  "https://longmontcolorado.gov/news/what-to-do-if-you-have-a-cooking-fire/",
+  "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/",
+  "https://hgic.clemson.edu/factsheet/kids-in-the-kitchen/",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
+  "https://www.nhs.uk/conditions/burns-and-scalds/treatment/",
+  "https://www.masterclass.com/articles/simmer-vs-boil-compared (summary only: simmer 180 to 205°F)"
+ ]
+}

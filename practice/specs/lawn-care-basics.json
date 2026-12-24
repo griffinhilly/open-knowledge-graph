@@ -1,0 +1,354 @@
+{
+ "topic": "lawn-care-basics",
+ "understand": {
+  "people": "children and pets indoors before a mower starts; no riders",
+  "third": "never more than one third at once",
+  "kind": "right height depends on the kind of grass",
+  "deep": "deep and seldom beats a little each day",
+  "feed": "by soil test and label, not more"
+ },
+ "can": {
+  "why": {
+   "claim": "explain",
+   "does": "picks the safe or wise step and the reason"
+  },
+  "clear": {
+   "claim": "produce",
+   "does": "clears a yard before mowing"
+  },
+  "third": {
+   "claim": "transfer",
+   "does": "uses the one-third rule"
+  },
+  "water": {
+   "claim": "produce",
+   "does": "measures how deep water goes"
+  }
+ },
+ "errors": {
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or more water",
+   "suggests": "may think more always works better",
+   "next": "ask: where does the extra go?"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "look at the label or the page for this very case"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look at the real thing or a picture together and ask what it does"
+  }
+ },
+ "lines": {
+  "mow.kids": "what do you do?",
+  "mow.kids.why": "mowers throw stones and wires far, and a child can run up from behind | children indoors, then mow",
+  "mow.ride": "what do you say?",
+  "mow.ride.why": "children fall off and get under the blade | no passengers, also at low speed",
+  "mow.clog": "what comes first?",
+  "mow.clog.why": "the blade can go on turning or jump when the clog comes loose | engine off, blade still, spark plug wire or battery off, then a stick, not a hand",
+  "mow.gas": "when do you refill?",
+  "mow.gas.why": "gasoline on a hot engine can catch fire | outdoors, engine cool",
+  "mow.wet": "what do you do?",
+  "mow.wet.why": "wet grass is slippery and clogs the mower | a cord in the wet can shock",
+  "mow.third": "how much may come off today?",
+  "mow.third.why": "the leaf feeds the root | taking more than a third at once weakens the plant",
+  "mow.root": "whose grass stands a dry week better?",
+  "mow.root.why": "roots grow where the soil is damp | deep water leads to deeper roots",
+  "mow.kind": "what decides the height?",
+  "mow.kind.why": "grasses differ: some do best at 1 to 2 inches, others at 3 | ask your local extension office",
+  "mow.feed": "what goes wrong?",
+  "mow.feed.why": "plants take only what they can use | the rest can burn the grass or wash into streams"
+ },
+ "tasks": [
+  {
+   "id": "mow-or-wait",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "mow",
+    "items": [
+     {
+      "id": "kids",
+      "show": "You want to mow. Two small children play on the grass.",
+      "a": "Bring them indoors first",
+      "no": {
+       "Tell them to stay behind you": "stays-in-danger",
+       "Mow the other half of the yard first": "stays-in-danger"
+      }
+     },
+     {
+      "id": "ride",
+      "show": "A child asks to ride along on the riding mower.",
+      "a": "No, nobody rides along",
+      "no": {
+       "Yes, on your lap at a slow speed": "stays-in-danger",
+       "Yes, if the blade is off": "stays-in-danger"
+      }
+     },
+     {
+      "id": "clog",
+      "show": "Wet grass clogs the mower.",
+      "a": "Engine off, wait for the blade",
+      "no": {
+       "Reach in while it runs slowly": "stays-in-danger",
+       "Tip it over with the engine on": "stays-in-danger"
+      }
+     },
+     {
+      "id": "gas",
+      "show": "The tank is empty halfway. The engine is hot.",
+      "a": "When it has cooled, outdoors",
+      "no": {
+       "At once, with the engine running": "stays-in-danger",
+       "In the garage, out of the wind": "stays-in-danger"
+      }
+     },
+     {
+      "id": "wet",
+      "show": "It rained an hour ago. The grass is soaked.",
+      "a": "Wait until it is dry",
+      "no": {
+       "Mow faster to finish before more rain": "stays-in-danger",
+       "Mow in rubber sandals": "stays-in-danger"
+      }
+     },
+     {
+      "id": "third",
+      "show": "The grass is 4 1/2 inches tall.",
+      "a": "About 1 1/2 inches",
+      "no": {
+       "All but one inch": "old-rule",
+       "Half of it, to have a rest from mowing": "old-rule"
+      }
+     },
+     {
+      "id": "root",
+      "show": "Ana waters a little each day. Ben waters deeply once a week.",
+      "a": "Ben's, its roots go deeper",
+      "no": {
+       "Ana's, it never has to wait": "old-rule",
+       "Both the same, water is water": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "kind",
+      "show": "A neighbor cuts every lawn at the same height.",
+      "a": "The kind of grass",
+      "no": {
+       "The size of the yard": "does-not-know-it-yet",
+       "The brand of the mower that you use": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "feed",
+      "show": "The bag says one scoop. Someone spreads three.",
+      "a": "It can burn the grass",
+      "no": {
+       "The grass grows three times deeper roots": "more-is-better",
+       "Nothing, extra food waits in the soil": "more-is-better"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "clear-the-yard",
+   "can": "clear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "spot": "along the fence or the edge",
+      "find": "wire, broken glass, stones",
+      "who": "you pick up glass and wire with gloves; a child points"
+     },
+     {
+      "spot": "under the trees",
+      "find": "branches, cones, fruit with wasps on it",
+      "who": "a child gathers branches; you look for wasps first"
+     },
+     {
+      "spot": "where children or pets play",
+      "find": "toys, balls, bones, pet mess",
+      "who": "a child gathers the toys; you take the mess with a bag"
+     },
+     {
+      "spot": "on the path and by the hose",
+      "find": "gravel in the grass, hose, sprinkler heads",
+      "who": "a child rolls up the hose; you rake the gravel back"
+     }
+    ]
+   },
+   "materials": "thick gloves for you | a bucket | closed shoes for everyone",
+   "setup": "no mower is out yet | no yard? do it with a photo of a lawn, or help someone who has one | today's place: {spot}; walk slowly | look for: {find}",
+   "ask": "who does what: {who} | hold up one thing you found and ask: what would the blade do with this? answer: throw it, fast and far | then ask: who is indoors before the mower starts? answer: children and pets, with someone who watches them | say when they may come out: when the engine is off and the blade stands still",
+   "watch": [
+    {
+     "see": "finds something",
+     "means": "nearly every yard has some",
+     "next": "put it in the bucket and look at the same place once more"
+    },
+    {
+     "see": "finds nothing",
+     "means": "may be a tidy yard",
+     "next": "rake a strip: does anything show?"
+    },
+    {
+     "see": "asks why not just keep away from the mower",
+     "means": "good question",
+     "next": "say: a stone flies faster than you can step aside"
+    },
+    {
+     "see": "a child would like to help mow",
+     "means": "keen",
+     "next": "say: doctors for children advise age 12 or more for a push mower, 16 for a riding mower, and even then with someone near; today: gather, rake, measure"
+    }
+   ],
+   "safety": "thick gloves for glass and wire | no picking up of wild animals or nests; stay away from wasps | wash hands after | look for ticks after tall grass | mowing is not part of this card"
+  },
+  {
+   "id": "measure-the-third",
+   "can": "third",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "target": "3 inches, for example tall fescue in summer",
+      "at": "4 1/2 inches"
+     },
+     {
+      "target": "2 inches, for example common bermudagrass",
+      "at": "3 inches"
+     },
+     {
+      "target": "2 1/2 inches, for example Kentucky bluegrass",
+      "at": "3 3/4 inches"
+     },
+     {
+      "target": "1 1/2 inches, for example a low-cut zoysia lawn",
+      "at": "2 1/4 inches"
+     }
+    ]
+   },
+   "materials": "a ruler | paper and pencil",
+   "setup": "mower away, engine off | no lawn? a patch of grass in a park will do | say we want the lawn at {target} | the rule: never take off more than one third at once",
+   "ask": "work out: how tall may it be when you mow? | answer: {at}; one third of it comes off and the target is left | then stand the ruler on the soil in five places in the yard, push nothing down, write the heights, take the middle one | is it time to mow, too early, or already too tall? | too tall: take a third now and the rest some days later",
+   "watch": [
+    {
+     "see": "finds the height",
+     "means": "may have the rule",
+     "next": "ask: what would you do at 6 inches?"
+    },
+    {
+     "see": "takes a third of the target instead",
+     "means": "common",
+     "next": "draw the tall blade in three equal parts and cross out the top one"
+    },
+    {
+     "see": "measures only the tallest blade",
+     "means": "natural",
+     "next": "ask: what would the middle of five places say?"
+    },
+    {
+     "see": "does not know the kind of grass",
+     "means": "most people do not",
+     "next": "take a photo and a handful to a garden shop or the local extension office"
+    }
+   ],
+   "safety": "check for stones and wire before you kneel | the mower is off, and its blade height is set by a grown-up with the engine off and the spark plug wire or battery taken off | wash hands after"
+  },
+  {
+   "id": "how-deep-does-it-go",
+   "can": "water",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "way": "a sprinkler for 20 minutes",
+      "tool": "three straight-sided cans set out in the grass"
+     },
+     {
+      "way": "a hose with a spray head for 5 minutes on one spot",
+      "tool": "one straight-sided can in the middle of the spot"
+     },
+     {
+      "way": "a day of rain",
+      "tool": "one straight-sided can in the open"
+     }
+    ]
+   },
+   "materials": "{tool} | a ruler | a long screwdriver",
+   "setup": "bet first: how deep will the water stand in the can, and how far down is the soil wet? | then water: {way}",
+   "ask": "measure the water in the can | you push the screwdriver straight down into the soil: it slides in where the soil is damp and stops where it is dry; mark the depth with your thumb | compare with the bet | growing grass needs about 1 inch a week, rain counted | how long would this way take for one inch? | then empty the can",
+   "watch": [
+    {
+     "see": "the screwdriver stops after an inch or two",
+     "means": "only the top is wet",
+     "next": "water longer, less often, and test again"
+    },
+    {
+     "see": "it goes in about 6 inches",
+     "means": "deep enough for the roots",
+     "next": "count how many minutes that took and write it down"
+    },
+    {
+     "see": "it stops on the first push",
+     "means": "a stone, or very hard soil",
+     "next": "try a hand's width away"
+    },
+    {
+     "see": "water runs off along the path",
+     "means": "soil cannot take it so fast",
+     "next": "stop, wait an hour, go on"
+    },
+    {
+     "see": "grass is brown in a hot, dry month",
+     "means": "some kinds rest and turn green again",
+     "next": "check local water rules; a resting lawn need not be forced"
+    }
+   ],
+   "safety": "screwdriver in a grown-up's hand, pointing down, no running | empty all cans and buckets at once; stay beside a small child near water | wipe or avoid slippery paths | no electric tools or cords in the wet"
+  }
+ ],
+ "left_out": {
+  "mowing itself": "the lesson gives rules; learn it from the manual with someone who knows the machine",
+  "weed killers": "label and local rules"
+ },
+ "sources": [
+  "https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Lawnmower-Safety.aspx",
+  "https://extension.illinois.edu/lawns/mowing-your-lawn",
+  "https://hgic.clemson.edu/factsheet/mowing-lawns/",
+  "https://yardandgarden.extension.iastate.edu/how-to/late-summer-and-fall-lawn-care",
+  "https://extension.umn.edu/garden-and-home/yard-and-garden/lawns-and-landscapes-in-minnesota/lawn-care-calendar",
+  "https://ipm.ucanr.edu/TOOLS/TURF/MAINTAIN/mowwarmseas.html",
+  "https://www.poison.org/articles/lawn-chemicals"
+ ]
+}

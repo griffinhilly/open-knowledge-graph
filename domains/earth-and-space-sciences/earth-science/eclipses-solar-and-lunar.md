@@ -52,7 +52,7 @@ If somebody has looked at the sun and sees a spot or a blur: tell a grown-up, se
 - question: "There is a new moon and a full moon every month. Why is there not an eclipse each time?"
   type: multiple-choice
   options:
-    - "The moon is too far away in most months"
+    - "The moon is too far from Earth in most months"
     - "The moon mostly passes above or below the line"
     - "The sun is too bright to be covered"
     - "Clouds hide most of the eclipses"

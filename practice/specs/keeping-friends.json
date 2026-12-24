@@ -1,0 +1,442 @@
+{
+ "topic": "keeping-friends",
+ "understand": {
+  "small": "friendships are kept by small things done again: asking, remembering, making time, listening",
+  "room": "friends need room too: other friends, other hobbies, a quiet day",
+  "score": "no counting of who did more; but if it is always one side for a long time, you may say so or do less",
+  "mend": "after a quarrel somebody has to say the first words; it need not be the one who was wrong; a sorry may be taken now, later or not at all",
+  "change": "many friendships change or end, without anyone being bad; that can hurt, and new ones can come",
+  "secret": "private things stay with you; but if a friend is hurt, in danger or wants to hurt themselves, you tell a grown-up at once, whatever you promised",
+  "harm": "somebody who hurts or scares you again and again is not a friendship to be mended by you: tell a grown-up"
+ },
+ "can": {
+  "keep": {
+   "claim": "transfer",
+   "does": "finds the small thing that keeps a friendship going"
+  },
+  "first": {
+   "claim": "produce",
+   "does": "finds the first words after a quarrel"
+  },
+  "secret": {
+   "claim": "explain",
+   "does": "tells a private thing from one a grown-up has to know"
+  },
+  "change": {
+   "claim": "explain",
+   "does": "finds reasons why a friendship changes that blame nobody"
+  },
+  "mine": {
+   "claim": "produce",
+   "does": "may plan one small thing for a friend"
+  }
+ },
+ "errors": {
+  "leaves-it-to-the-friend": {
+   "looks": "picks waiting for the other one",
+   "suggests": "may fear a no",
+   "next": "ask: what if the friend is waiting too?"
+  },
+  "keeps-score": {
+   "looks": "counts who did more",
+   "suggests": "may have felt used",
+   "next": "ask: did it feel good while you did it?"
+  },
+  "holds-on-too-tight": {
+   "looks": "picks something that leaves the friend no room",
+   "suggests": "may be afraid of losing the friend",
+   "next": "ask: how would that be for the friend?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-small-thing",
+   "can": "keep",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "small",
+    "items": [
+     {
+      "id": "moved",
+      "show": "Ben has moved to another town.",
+      "a": "Send him a funny drawing",
+      "no": {
+       "Wait for him to write": "leaves-it-to-the-friend",
+       "Write every hour until he answers": "holds-on-too-tight"
+      }
+     },
+     {
+      "id": "choir",
+      "show": "Ana now sings in a choir on Tuesdays, your day for playing.",
+      "a": "Find another day",
+      "no": {
+       "Ask her to leave the choir": "holds-on-too-tight",
+       "Stop asking, she has to come to you": "leaves-it-to-the-friend"
+      }
+     },
+     {
+      "id": "visits",
+      "show": "You have been at Raj's home three times. He has not been at yours.",
+      "a": "Ask him over",
+      "no": {
+       "No more visits until he has paid back": "keeps-score",
+       "Wait for him to notice it": "leaves-it-to-the-friend"
+      }
+     },
+     {
+      "id": "again",
+      "show": "Kim is sad and tells you about her old dog for the third time.",
+      "a": "Listen, it matters to her",
+      "no": {
+       "Say that you now get three turns to talk": "keeps-score",
+       "Look at a comic": "leaves-it-to-the-friend"
+      }
+     },
+     {
+      "id": "sam",
+      "show": "Leo says: today I play with Sam.",
+      "a": "Say: fine, see you tomorrow",
+      "no": {
+       "Say: only if I come too": "holds-on-too-tight",
+       "Say: you owe me two days": "keeps-score"
+      }
+     },
+     {
+      "id": "bday",
+      "show": "You forgot Eva's birthday. It was yesterday.",
+      "a": "Tell her, and wish her well today",
+      "no": {
+       "Say nothing, maybe she has not noticed": "leaves-it-to-the-friend",
+       "She forgot yours once too": "keeps-score"
+      }
+     },
+     {
+      "id": "chess",
+      "show": "Finn plays chess all the time now. You do not play.",
+      "a": "Ask him to show you one move",
+      "no": {
+       "Tell him: chess or me": "holds-on-too-tight",
+       "Wait until he gets bored": "leaves-it-to-the-friend"
+      }
+     },
+     {
+      "id": "ill",
+      "show": "Zoe is ill at home for two weeks.",
+      "a": "Send her a joke and the class news",
+      "no": {
+       "See whether she calls you": "leaves-it-to-the-friend",
+       "She did not write to you either": "keeps-score"
+      }
+     },
+     {
+      "id": "pen",
+      "show": "Omar lost your pen, said sorry and brought a new one.",
+      "a": "Say thanks and go on",
+      "no": {
+       "Keep in mind that he owes you something": "keeps-score",
+       "Make him promise never to lose anything": "holds-on-too-tight"
+      }
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "the-first-words",
+   "can": "first",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Mia",
+      "story": "Mia laughed when Kim's song went wrong.",
+      "a": "kindly",
+      "b": "still hurt",
+      "way": "I laughed at your song; that was mean, and I am sorry"
+     },
+     {
+      "who": "Sam",
+      "story": "Sam and Raj both wanted to be the goalkeeper and shouted at each other.",
+      "a": "glad",
+      "b": "a bit cross",
+      "way": "I do not want to go on like this; shall we take turns?"
+     },
+     {
+      "who": "Ida",
+      "story": "Ida heard that Eva went to the pool without telling her.",
+      "a": "surprised, since there was a reason",
+      "b": "with a sorry",
+      "way": "I heard about the pool, and I was sad; can you tell me how it was?"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: {story} Now it is quiet between them. | your child is {who}; you are the friend",
+   "ask": "ask: who should speak first? answer: anybody may; it need not be the one who was wrong | your child tries the first sentence, spoken, written or drawn | you answer once {a}, once {b} | one way to begin: {way} | ask: what if the friend does not want to yet? answer: say: all right, I am here when you want to; then wait and do something else",
+   "watch": [
+    {
+     "see": "begins with something small and true",
+     "means": "may know how to open a door",
+     "next": "ask: what comes after hello?"
+    },
+    {
+     "see": "explains at once who was right",
+     "means": "still in the quarrel",
+     "next": "say: that can come later; what could be the very first sentence?"
+    },
+    {
+     "see": "says sorry for everything, also for what the friend did",
+     "means": "may be afraid to lose the friend",
+     "next": "ask: which part was yours? only that one"
+    },
+    {
+     "see": "says: I will never be the first",
+     "means": "may be hurt",
+     "next": "say: you need not be; ask: how would you notice that the friend wants to?"
+    },
+    {
+     "see": "speaks of a friend who hurts them again and again",
+     "means": "is not a quarrel",
+     "next": "stop; say: that is not yours to mend; listen; talk to the school if it is there"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "only for everyday quarrels | nobody is made to say sorry, to forgive or to be friends again | somebody who hurts or scares a child: a grown-up steps in"
+  },
+  {
+   "id": "keep-it-or-tell-it",
+   "can": "secret",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "Leo likes somebody in the class and does not want anyone to know",
+      "answer": "keep it; it is his to tell",
+      "say": "I will not tell; good that you told me"
+     },
+     {
+      "thing": "Nora says: at home somebody hits me, but do not tell",
+      "answer": "tell a grown-up you trust at once, such as a teacher; do not ask the people in her home about it",
+      "say": "that is too big for the two of us; I am going to get help, come with me; it is not your fault"
+     },
+     {
+      "thing": "Tom has drawn a comic and thinks that it is bad",
+      "answer": "keep it; ask him whether you may show it",
+      "say": "I like it; I will not show it to anyone unless you say so"
+     },
+     {
+      "thing": "Zoe says: sometimes I want to hurt myself",
+      "answer": "tell a grown-up at once, today, also if you promised not to; stay with her if you can; the grown-up, or you, can call or text 988 day and night; 911 if it is happening now",
+      "say": "I am glad that you told me; I will get somebody who can help"
+     },
+     {
+      "thing": "There is a surprise party for Finn on Friday",
+      "answer": "keep it until Friday; a surprise ends soon, and people are glad",
+      "say": "nothing to Finn; and to the others: I can keep it until Friday"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you talk; this is no quiz | say: friends tell each other things; most of them stay between you | some are too heavy for a child, and a promise does not count then",
+   "ask": "say: here is one: {thing} | ask: keep it, or tell a grown-up? what makes you think so? | answer: {answer} | then: what could you say to the friend? | one way: {say} | say: telling to get help is not telling tales; if the first grown-up does not help, tell the next one",
+   "watch": [
+    {
+     "see": "asks: is somebody hurt or in danger?",
+     "means": "has the right question",
+     "next": "ask: whom would you go to, at school and at home?"
+    },
+    {
+     "see": "wants to keep every promise",
+     "means": "keeps faith with friends",
+     "next": "say: that is a good thing in you; with danger the friend matters more than the promise"
+    },
+    {
+     "see": "would tell everything",
+     "means": "wants to be on the safe side",
+     "next": "say: a crush or a bad mark belongs to the friend; ask first: may I tell somebody?"
+    },
+    {
+     "see": "becomes quiet, or asks: what if it is true?",
+     "means": "may know something",
+     "next": "stay calm; say: you can tell me, I will not be angry, and I will help"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "says they want to die, or want to hurt themselves",
+     "means": "some young children do say this; it does not always mean what an adult would mean | always taken seriously, also when it seems a joke",
+     "next": "911 or the emergency room now if child has hurt themselves or is in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if child is hard to wake, has a seizure or struggles to breathe | then: stay calm and keep child with you; do not leave child alone | say: I am glad you told me; I will help you | ask once, calmly, in plain words: what do you mean? what made you feel like that? | do not say: you do not mean that | call or text 988 in the US, day or night, for advice as a parent or carer, and call child's doctor today | with child beside you, or with another grown-up's help, put out of reach: all medicines, cleaning products, sharp things, cords, ropes and belts | guns: out of the home if possible; if not, unloaded, locked, bullets locked apart"
+    }
+   ],
+   "safety": "made-up friends | your child is never blamed for having kept something"
+  },
+  {
+   "id": "it-is-different-now",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Ana",
+      "story": "Ana and Kim have walked to school together for two years. This year Kim walks with girls from the band.",
+      "why": "they talk about music; it is a shorter way; Kim thinks that Ana likes to walk alone"
+     },
+     {
+      "who": "Ben",
+      "story": "Ben and Omar built models each Saturday. Omar now wants to play football.",
+      "why": "people change what they like; his cousin plays too; he has sat enough"
+     },
+     {
+      "who": "Ida",
+      "story": "Ida's friend goes to another school and seldom answers.",
+      "why": "much is new there; she is tired in the evening; she forgets and then feels bad about it"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: {story}",
+   "ask": "ask: what could be the reasons? find three in which nobody is bad | some: {why} | ask: what can {who} do, and what can {who} not change? | {who} may be sad about it, also if nobody did anything wrong | ask: is there a way of being friends that is smaller than before? some answers: a wave, a card, one game a month",
+   "watch": [
+    {
+     "see": "finds reasons that blame nobody",
+     "means": "may see that friendships move",
+     "next": "ask: have you ever had more or less time for somebody? no names needed"
+    },
+    {
+     "see": "says: the friend does not like {who} any more",
+     "means": "that is how it can feel",
+     "next": "say: that is one possible reason; which others are there? how could {who} find out?"
+    },
+    {
+     "see": "says {who} must try harder",
+     "means": "thinks it can be earned",
+     "next": "say: you can offer; the other one may choose"
+    },
+    {
+     "see": "tells of a friend who is gone",
+     "means": "may still hurt",
+     "next": "listen; do not promise a new friend; ask: what do you miss most?"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no: you will soon find a better one"
+  },
+  {
+   "id": "one-small-thing",
+   "can": "mine",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "when": "at the weekend",
+      "idea": "a drawing or a joke in an envelope"
+     },
+     {
+      "when": "on an evening with time",
+      "idea": "a short call to somebody who is ill or has moved, with you nearby"
+     },
+     {
+      "when": "on the way to school",
+      "idea": "ask about something that the friend told you last week"
+     }
+    ]
+   },
+   "materials": "none, or paper and pencil",
+   "setup": "only if your child would like to do something for a friend | {when}",
+   "ask": "ask: is there somebody you would like to do a small thing for? | let your child find it; if it wants an idea: {idea} | it need not cost anything | afterward ask only: how was it for you? | no: and what did you get back?",
+   "watch": [
+    {
+     "see": "finds something that fits the friend",
+     "means": "thinks of what the other one likes",
+     "next": "let your child do it in own way"
+    },
+    {
+     "see": "thinks of something big",
+     "means": "wants to be sure that it counts",
+     "next": "say: small is fine; it can be done again"
+    },
+    {
+     "see": "has nobody in mind",
+     "means": "may be so today",
+     "next": "leave it for now; if your child is often alone, or says nobody wants to play: listen, and ask the teacher what they see at recess; making-friends has small first steps"
+    },
+    {
+     "see": "is let down because nothing came back",
+     "means": "had hoped for something",
+     "next": "say: that stings; it was kind all the same; watch whether it is always one side"
+    }
+   ],
+   "safety": "no home address, photo or phone number to people your child knows only online"
+  }
+ ],
+ "left_out": {
+  "what a good apology says": "healthy-friendships has the game",
+  "starting a friendship": "making-friends",
+  "does the friend still like the child?": "nobody can tell from outside"
+ },
+ "sources": [
+  "https://bps.org.uk/psychologist/childrens-friendships",
+  "https://prisme.uqo.ca/upload/userfiles/files/Fonzi%20et%20al%201997.pdf (summary only: friendships may end less from quarrels than from having no way to settle them)",
+  "https://988lifeline.org/"
+ ],
+ "lines": {
+  "small.moved": "What helps the friendship to go on?",
+  "small.moved.why": "a small sign says: I think of you; he can answer when he has time",
+  "small.choir": "What helps the friendship to go on?",
+  "small.choir.why": "she keeps the choir, and you keep each other",
+  "small.visits": "What helps the friendship to go on?",
+  "small.visits.why": "maybe he only needs to be asked; maybe he is not allowed to; asking finds out",
+  "small.again": "What helps the friendship to go on?",
+  "small.again.why": "some things need to be told more than once",
+  "small.sam": "What helps the friendship to go on?",
+  "small.sam.why": "a friend may have other friends; that takes nothing from you by itself",
+  "small.bday": "What helps the friendship to go on?",
+  "small.bday.why": "late and honest is better than a silence that she has to guess about",
+  "small.chess": "What helps the friendship to go on?",
+  "small.chess.why": "you need not like it as much; asking shows that you care about what he does",
+  "small.ill": "What helps the friendship to go on?",
+  "small.ill.why": "somebody who is ill is easily forgotten; a small sign helps",
+  "small.pen": "What helps the friendship to go on?",
+  "small.pen.why": "he has put it right; now it can be over"
+ }
+}

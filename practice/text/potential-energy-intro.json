@@ -1,0 +1,139 @@
+{
+ "title": "Stored energy (potential energy)",
+ "intro": "Your child is learning about stored energy. A thing has it because of where it is, how it is stretched or squeezed, or what it is made of, and somebody or something had to put it in.",
+ "errors": {
+  "mixes-in-and-out": {
+   "means": "Your child may be mixing up storing energy and letting it out, since both look like something happening.",
+   "next": "Ask, \"Could it do more afterward, or less?\""
+  },
+  "still-means-none": {
+   "means": "Your child may think a thing at rest has no energy, because energy looks like action.",
+   "next": "Ask, \"What happens if I let go?\""
+  },
+  "only-height": {
+   "means": "Your child may think only high things store energy, since height is the usual example.",
+   "next": "Wind up a toy. Ask, \"What is stored, though nothing went up?\""
+  },
+  "the-way-counts": {
+   "means": "Your child may think a longer way up stores more, since a longer way feels like more effort.",
+   "next": "Ask, \"Does the book know how it got to the shelf?\""
+  },
+  "weight-is-forgotten": {
+   "means": "Your child may be looking at height only, and say two things at one height store the same.",
+   "next": "Ask, \"Which one would dent the clay more?\""
+  },
+  "more-out-than-in": {
+   "means": "Your child may think you can get more out than was put in. It would be nice.",
+   "next": "Ask, \"Where would the extra come from?\""
+  },
+  "energy-is-gone": {
+   "means": "Your child may think the energy is gone, as people often say.",
+   "next": "Ask, \"What moved, got warm or made a sound?\""
+  },
+  "leaks-away": {
+   "means": "Your child may think stored energy fades with time, since batteries and wound-up toys do run down.",
+   "next": "Ask, \"A rock sits on a cliff. Is it lower after a year?\""
+  },
+  "height-or-stretch-is-forgotten": {
+   "means": "Your child may think the same thing always stores the same, looking at the thing and not at how high it is or how far it is stretched.",
+   "next": "Ask, \"What did you change, and which one took more effort?\""
+  }
+ },
+ "lines": {
+  "pot": "What happens to the stored energy? Tap one. Then tap the check mark.",
+  "pot.i": "Energy is put in: something is lifted, stretched, squeezed, charged or filled.",
+  "pot.o": "Stored energy comes out as motion, light or warmth.",
+  "pe.shelf": "Where does the book store more energy? Tap one. Then tap the check mark.",
+  "pe.shelf.why": "From higher up it can fall farther and hit harder.",
+  "pe.path": "Which box stores more energy? Tap one. Then tap the check mark.",
+  "pe.path.why": "Only how high it is counts, not how it got there.",
+  "pe.two": "Which bucket stores more energy? Tap one. Then tap the check mark.",
+  "pe.two.why": "The heavier one took more lifting and would hit harder.",
+  "pe.who": "Where did the ball's stored energy come from? Tap one. Then tap the check mark.",
+  "pe.who.why": "Your muscles put it in when you lifted the ball.",
+  "pe.half": "Which energy does the ball have now? Tap one. Then tap the check mark.",
+  "pe.half.why": "It can still fall farther, and it is already moving.",
+  "pe.coaster": "How high can the next hill be? Tap one. Then tap the check mark.",
+  "pe.coaster.why": "The car cannot get more height out than was put in, and rubbing takes a share.",
+  "pe.spring": "Does the spring store energy? Tap one. Then tap the check mark.",
+  "pe.spring.why": "Squeezing stores energy just as stretching does.",
+  "pe.year": "What about the rock's stored energy? Tap one. Then tap the check mark.",
+  "pe.year.why": "The rock is as high as before, and it can still fall.",
+  "pe.floor": "Where did the book's stored energy go? Tap one. Then tap the check mark.",
+  "pe.floor.why": "Stored energy became motion, and motion became a bump, a sound and warmth.",
+  "pe.food": "Does the bread store energy? Tap one. Then tap the check mark.",
+  "pe.food.why": "Your body lets that energy out, and moves and warms you with it.",
+  "pe.far": "What changes the second time? Tap one. Then tap the check mark.",
+  "pe.far.why": "You had to pull harder and farther, and all that goes into the spring.",
+  "pe.night": "What is the high lake? Tap one. Then tap the check mark.",
+  "pe.night.why": "A little less comes out than the pump put in, but it comes when it is needed."
+ },
+ "tasks": {
+  "more-stored-or-less": {
+   "title": "More stored or less?",
+   "about": "This checks whether your child can say if stored energy grows or shrinks."
+  },
+  "how-much-is-stored": {
+   "title": "How much is stored?",
+   "about": "This checks whether your child can compare, follow and predict stored energy."
+  },
+  "pull-back-and-let-go": {
+   "title": "Pull back, let go",
+   "materials": "Two legs of one heavy chair or table. A long, wide rubber band, or sewing elastic tied into a loop, that reaches round both legs without being stretched to more than twice its length. A toy car, tape, a ruler and paper.",
+   "setup": "Stretch the band lightly between the two legs, just above a bare floor, with a clear lane in front and a cushion at the end. Tape a line behind the band for each pull: 1, 2 and 3 fingers wide.",
+   "say": "Sit beside the lane, not in it, and put the car in front of the band. Say, \"Push it backward into the band, {first}.\" Then say, \"Let go.\" Measure how far it rolls, three goes. Before the next try ask, \"And what about {second}?\" Usual result: {result}. Ask, \"Where was the energy just before you let go? Who put it there? Where is it when the car stands still?\"",
+   "watch": [
+    {
+     "see": "Says, \"My arm put it in.\"",
+     "means": "Your child follows the energy back past the band.",
+     "next": "Ask, \"And where did your arm get it?\""
+    },
+    {
+     "see": "Says more pull means more energy.",
+     "means": "Your child has the main thing.",
+     "next": "Ask, \"Is it double for a double pull? Look at the numbers.\" It is usually more than double."
+    },
+    {
+     "see": "Says the band makes the car go, and stops there.",
+     "means": "Your child sees the last step only so far.",
+     "next": "Ask, \"Could a slack band do it?\""
+    },
+    {
+     "see": "The car jumps or turns over.",
+     "means": "The band is too high, or the car was pulled at a slant.",
+     "next": "Lower the band to the middle of the car."
+    }
+   ],
+   "safety": "Keep the rubber band away from every face and eye, with all heads well back and higher than the band, and fingers clear when it is let go. You put it on, check it for cracks and take it off. It stays between the legs of the furniture. Use only a car that stays on the floor. Nothing is shot through the air, and never toward a person or a pet. A small car is a choking risk for a child under 3 or one who mouths things."
+  },
+  "energy-in-waiting": {
+   "title": "Energy in waiting",
+   "materials": "Paper and a pencil.",
+   "setup": "Look round one room, or remember it: {where}.",
+   "say": "Say, \"Find three things that store energy and are not moving: {kind}.\" For each, ask, \"How did the energy get in? How could it get out? What would it turn into?\" Look and tell only, and let nothing out that breaks, burns or falls. Some answers: {ans}. Then ask, \"Which of your three holds its energy the longest?\"",
+   "watch": [
+    {
+     "see": "Says who or what put the energy in.",
+     "means": "Your child sees a store and not a gift.",
+     "next": "Ask, \"And before that?\""
+    },
+    {
+     "see": "Names only high things.",
+     "means": "Height is the example everyone knows.",
+     "next": "Ask, \"What is bent, squeezed or stretched here? What could burn or be eaten?\""
+    },
+    {
+     "see": "Names a lamp or a fan that is on.",
+     "means": "That is energy at work, not waiting.",
+     "next": "Ask, \"Where was it stored before?\""
+    },
+    {
+     "see": "Names something surprising, such as a mousetrap or a closed umbrella with a button.",
+     "means": "A good find, since both hold a spring.",
+     "next": "Ask, \"Who set it?\""
+    }
+   ],
+   "safety": "Look, do not touch: matches, fuel, set traps, batteries and heavy things on shelves. A swallowed button battery is an emergency: go to the emergency room at once and do not wait for signs. National Battery Ingestion Hotline 1-800-498-8666."
+  }
+ }
+}

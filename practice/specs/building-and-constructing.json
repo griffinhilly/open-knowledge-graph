@@ -1,0 +1,302 @@
+{
+ "topic": "building-and-constructing",
+ "understand": {
+  "gap": "to cross a gap, a thing has to be long enough and stiff enough; folding can make thin things stiffer",
+  "base": "wide and heavy at the bottom is usually steadier",
+  "fit": "a building can be made for someone, with room inside and a way in",
+  "hold": "some pieces hold others up; some can go"
+ },
+ "can": {
+  "bridge": {
+   "claim": "produce",
+   "does": "makes something cross a gap and carry a load"
+  },
+  "base": {
+   "claim": "explain",
+   "does": "says which tower may fall first, tries it and says why"
+  },
+  "fit": {
+   "claim": "produce",
+   "does": "builds a place that fits someone"
+  },
+  "many": {
+   "claim": "produce",
+   "does": "uses the same pieces in more than one way"
+  },
+  "hold": {
+   "claim": "explain",
+   "does": "finds a piece that can go while the rest stays up"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "same-pieces-again",
+   "can": "many",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "pieces": [
+      "6 plastic cups",
+      "5 empty food boxes",
+      "4 cardboard tubes and 2 empty boxes"
+     ],
+     "keep": [
+      "take a photo of each, if you can",
+      "look at it from the floor and from above before it changes"
+     ]
+    }
+   },
+   "materials": "{pieces}",
+   "setup": "on the floor or a low table",
+   "ask": "say: here are all your pieces. what can you make with them? | wait | then: these same pieces can be something else. what now? | {keep}",
+   "watch": [
+    {
+     "see": "makes a second thing quite unlike the first",
+     "means": "finding out what the pieces can do",
+     "next": "ask: which one was harder to keep up?"
+    },
+    {
+     "see": "makes nearly the same thing again",
+     "means": "may still be working something out",
+     "next": "say what changed, even a little; no need for more"
+    },
+    {
+     "see": "knocks it down and laughs",
+     "means": "falling down is part of building",
+     "next": "build and knock down in turns"
+    },
+    {
+     "see": "lines them up flat",
+     "means": "building can be flat",
+     "next": "ask: where does it go?"
+    }
+   ],
+   "safety": "boxes: take out staples, tape and packing first | clean, dry, empty of food crumbs | nothing breakable, nothing heavy | build low, away from stairs"
+  },
+  {
+   "id": "over-the-gap",
+   "can": "bridge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "span": "one sheet of paper",
+      "happens": "flat paper sags or slips in",
+      "help": "fold it back and forth like a fan, with the folds running from box to box"
+     },
+     {
+      "span": "a strip cut from a food box",
+      "happens": "if it is longer than the gap it stays up, but it may bend in the middle",
+      "help": "fold up both long edges, or lay a second strip on top"
+     },
+     {
+      "span": "a kitchen towel",
+      "happens": "it hangs down into the gap",
+      "help": "pull it tight while each of you holds one end down on a box"
+     }
+    ]
+   },
+   "materials": "two boxes of the same height | {span} | a spoon",
+   "setup": "boxes standing a hand apart",
+   "ask": "say: this spoon needs to cross. can you make a bridge with {span}? | child tries | rest the spoon in the middle of the bridge | ask: what happened? what could make it stronger? | what may happen: {happens} | one way that helps: {help}",
+   "watch": [
+    {
+     "see": "changes the bridge and tries again",
+     "means": "may be using what went wrong",
+     "next": "move the boxes a little farther apart"
+    },
+    {
+     "see": "moves the boxes closer",
+     "means": "a good fix",
+     "next": "ask: and if the river is wide and they cannot move?"
+    },
+    {
+     "see": "lays it across and it falls in",
+     "means": "it may be too short, or too floppy to stay up",
+     "next": "ask: where does it touch the boxes?"
+    },
+    {
+     "see": "fills the gap with other things",
+     "means": "a support in the middle; real bridges have them",
+     "next": "ask: could a boat still get through?"
+    }
+   ],
+   "safety": "spoon: a small light one | boxes: no staples | small pieces: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "which-falls-first",
+   "can": "base",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "side": [
+      "the steadier one on the left",
+      "the steadier one on the right"
+     ],
+     "shake": [
+      "tilt the tray, a little at a time",
+      "bump the tray gently from the side",
+      "fan them with a big flat book"
+     ]
+    }
+   },
+   "materials": "6 empty boxes: 2 big, 2 middle, 2 small | a tray",
+   "setup": "on the tray, two towers of three: one with the big box at the bottom, one with the small box at the bottom | {side} | if the second will not stand, choose boxes closer in size",
+   "ask": "ask: which one do you think will fall first if we {shake}? | then do it | ask: why that one, do you think? | what usually happens: the one with the small box at the bottom falls first | if the other goes first, say so and try again",
+   "watch": [
+    {
+     "see": "chooses the small-bottomed one and talks about the bottom or the top",
+     "means": "may be thinking about balance",
+     "next": "ask: how could we make that one steadier?"
+    },
+    {
+     "see": "chooses it but cannot say why",
+     "means": "one right pick can be luck",
+     "next": "swap the towers round and ask again"
+    },
+    {
+     "see": "chooses the tower with the big box at the bottom",
+     "means": "may be thinking that big means heavy and falls",
+     "next": "try it twice, and let child do the shaking"
+    },
+    {
+     "see": "knocks both down",
+     "means": "also fun",
+     "next": "build them again together; child places the bottom boxes"
+    }
+   ],
+   "safety": "boxes: empty, light, no staples | keep fingers and faces clear of falling boxes"
+  },
+  {
+   "id": "a-place-for-toy",
+   "can": "fit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "want": "a door it can walk through",
+      "test": "the toy goes in and out and nothing falls"
+     },
+     {
+      "want": "a wall all the way round and no gaps",
+      "test": "your finger can go right round the wall without finding a hole"
+     },
+     {
+      "want": "a roof that comes off",
+      "test": "the roof stays on by itself and you can lift it off with the walls still up"
+     }
+    ]
+   },
+   "materials": "a soft toy | empty boxes, books that are not heavy, or blocks",
+   "setup": "toy sits where child can measure it",
+   "ask": "say: the toy wants a place with {want} | child builds | then let the toy try it | ask: does it fit? what would you change? | it does what was asked if {test}",
+   "watch": [
+    {
+     "see": "holds the toy against it while building",
+     "means": "may be measuring as they go",
+     "next": "ask for one more thing the toy wants"
+    },
+    {
+     "see": "builds first, then finds the toy does not fit",
+     "means": "that is how many people find out",
+     "next": "ask: which part is in the way?"
+    },
+    {
+     "see": "builds something else",
+     "means": "their building, their plan",
+     "next": "go along; ask who lives there"
+    },
+    {
+     "see": "squeezes the toy in",
+     "means": "fits, in a way",
+     "next": "let the toy say: can I turn round in here?"
+    }
+   ],
+   "safety": "boxes: no staples | nothing heavy up high | small pieces: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "which-one-can-go",
+   "can": "hold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "6 plastic cups all the same",
+      "build": "all upside down, sides touching: three in a row, two across the joins, one on top",
+      "answer": "only the top one; each of the others helps to hold something",
+      "more": "lift the top one off, then ask: which one can go now?"
+     },
+     {
+      "things": "4 plastic cups all the same",
+      "build": "three upside down in a row with a little space between them, the fourth right way up on top of the middle one",
+      "answer": "either end cup, or the top one; not the middle one",
+      "more": "ask: is there another one that can go?"
+     },
+     {
+      "things": "3 plastic cups all the same and a thin, stiff book",
+      "build": "three cups upside down in a row, the book lying across all three",
+      "answer": "any one cup, if the book lies evenly; it is steadiest on the two at the ends; the book can go too",
+      "more": "ask: is there another one that can go?"
+     }
+    ]
+   },
+   "materials": "{things}",
+   "setup": "{build}",
+   "ask": "ask: which one can we take away so that all the rest stay just as they are? | child points first, then takes it out slowly | answer: {answer} | ask: what are the other ones doing?",
+   "watch": [
+    {
+     "see": "points to one that can go and says what it is not holding",
+     "means": "may see which pieces do the holding",
+     "next": "{more}"
+    },
+    {
+     "see": "tries one and everything falls",
+     "means": "found out which one was holding",
+     "next": "build it again and ask: what was that one holding?"
+    },
+    {
+     "see": "always takes the top one",
+     "means": "right for that piece; a safe rule",
+     "next": "{more}"
+    },
+    {
+     "see": "will not touch it",
+     "means": "may not want it to fall",
+     "next": "say: it is meant to be tried; take the first one yourself"
+    }
+   ],
+   "safety": "plastic cups, not glass | small pieces: choking risk under 3 or if child mouths things"
+  }
+ ],
+ "left_out": {
+  "any score for how it looks": "there is no correct building",
+  "tower taller than child": "things fall on heads; and height is not the skill",
+  "copy a finished model": "teaches copying one result",
+  "naming solid shapes": "covered by recognizing-3d-shapes",
+  "joining soft dough": "covered by clay-and-playdough"
+ }
+}

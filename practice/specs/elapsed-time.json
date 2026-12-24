@@ -1,0 +1,369 @@
+{
+ "topic": "elapsed-time",
+ "understand": {
+  "gap": "how long = the way from the start to the end, not the time on the clock",
+  "count": "count the hours that go by, then the half",
+  "later": "ending later does not mean lasting longer",
+  "plan": "with the start and how long, you can find the end; with the end and how long, the start"
+ },
+ "can": {
+  "feel": {
+   "claim": "transfer",
+   "does": "links half an hour with something real"
+  },
+  "hop": {
+   "claim": "produce",
+   "does": "counts on from start to end in hours and a half"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "tells the end time and the time that went by apart"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "tells which of two things lasted longer"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "finds when something will end or has to start"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "what-fits-in-half-an-hour",
+   "can": "feel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "doing": [
+      "a meal",
+      "tidying up the toys together",
+      "a walk outside",
+      "drawing or building"
+     ]
+    }
+   },
+   "materials": "a clock with hands, or a clock app with hands | paper | crayon",
+   "setup": "pick a time when {doing} will take less than an hour | start at an o'clock or at half past | child draws how the clock looks now",
+   "ask": "ask: where will the long hand be in half an hour? will we be done with {doing} before that, just then, or after? | do it as you always do | when it is done, draw the clock again | ask: how far did the long hand go? was it less than half an hour, about half an hour, or more?",
+   "watch": [
+    {
+     "see": "compares the two clocks, tells how far the long hand went",
+     "means": "may see time going by as a way round the clock",
+     "next": "guess the next thing: will it take longer than this?"
+    },
+    {
+     "see": "tells the time at the end when asked how long",
+     "means": "may take the end for how long it lasted",
+     "next": "put the two drawings side by side: from here to here"
+    },
+    {
+     "see": "guess is far off",
+     "means": "long or short depends on how much fun it is, for grown-ups too",
+     "next": "keep the guess on the paper; try again another day"
+    },
+    {
+     "see": "hurries to win against the clock",
+     "means": "racing can be fun | it changes the answer",
+     "next": "say: we want to know how long it takes when we do not hurry"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | outside: child holds a hand near cars | no climbing to reach a clock"
+  },
+  {
+   "id": "hop-from-start-to-end",
+   "can": "hop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "4 o'clock",
+      "e": "6 o'clock",
+      "steps": "2 big hops",
+      "ans": "two hours",
+      "over": "three hours"
+     },
+     {
+      "s": "3 o'clock",
+      "e": "half past 4",
+      "steps": "1 big hop and 1 small hop",
+      "ans": "one and a half hours",
+      "over": "two and a half hours"
+     },
+     {
+      "s": "half past 2",
+      "e": "5 o'clock",
+      "steps": "2 big hops and 1 small hop",
+      "ans": "two and a half hours",
+      "over": "three and a half hours"
+     },
+     {
+      "s": "10 o'clock",
+      "e": "1 o'clock",
+      "steps": "3 big hops",
+      "ans": "three hours",
+      "over": "four hours"
+     },
+     {
+      "s": "half past 11",
+      "e": "1 o'clock",
+      "steps": "1 big hop and 1 small hop",
+      "ans": "one and a half hours",
+      "over": "two and a half hours"
+     }
+    ]
+   },
+   "materials": "paper clock with 1 to 12, a clearly long and a clearly short hand | a clear stretch of floor",
+   "setup": "clock set to {s} | child stands at one end of the floor",
+   "ask": "say: it starts at {s} and ends at {e}; how long is that? | adult moves the clock on; child makes one big hop for each full hour and one small hop for half an hour | child stops the adult at {e} | answer: {steps}: {ans} | a small hop may come first or last; two small hops for an hour are right too",
+   "watch": [
+    {
+     "see": "hops only when an hour or a half has gone by, tells how long",
+     "means": "may count the time between, not the numbers",
+     "next": "ask it without the clock: only hops"
+    },
+    {
+     "see": "hops for the start too, says {over}",
+     "means": "may count the clock times, not the steps between them",
+     "next": "stand still at {s}: nothing has gone by yet; then the first hop"
+    },
+    {
+     "see": "says {e}",
+     "means": "may give the time at the end",
+     "next": "ask: that is when it stopped; how many hops did it take?"
+    },
+    {
+     "see": "a small hop left out, as big as an hour, or put in where none belongs",
+     "means": "the half may not be clear yet",
+     "next": "watch the long hand: all the way round, or only half?"
+    },
+    {
+     "see": "hops on and on",
+     "means": "hopping may be the best part",
+     "next": "now adult hops, child moves the clock"
+    }
+   ],
+   "safety": "clear floor, no slippery socks | paper hands: not for a child who mouths things | adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "the-toy-says-how-long",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "a train ride",
+      "s": "2 o'clock",
+      "e": "4 o'clock",
+      "toy": "it ended at 4, so it lasted four hours",
+      "ans": "two hours"
+     },
+     {
+      "what": "a party",
+      "s": "3 o'clock",
+      "e": "half past 5",
+      "toy": "it ended at half past 5, so it lasted five and a half hours",
+      "ans": "two and a half hours"
+     },
+     {
+      "what": "a nap",
+      "s": "2 o'clock",
+      "e": "half past 3",
+      "toy": "it ended at half past 3, so it lasted three and a half hours",
+      "ans": "one and a half hours"
+     },
+     {
+      "what": "a trip to the beach",
+      "s": "10 o'clock",
+      "e": "12 o'clock",
+      "toy": "it ended at 12, so it lasted twelve hours",
+      "ans": "two hours"
+     }
+    ]
+   },
+   "materials": "a soft toy | paper clock with 1 to 12, a clearly long and a clearly short hand",
+   "setup": "toy tells about {what}: it began at {s} and ended at {e}, on the same day",
+   "ask": "toy says: {toy} | ask: what do you tell the toy? how long was it really? | child may use the clock | answer: {ans}, from {s} to {e}",
+   "watch": [
+    {
+     "see": "tells how long, and what the toy mixed up",
+     "means": "may know that when and how long are two questions",
+     "next": "ask the toy's two questions about breakfast today"
+    },
+    {
+     "see": "says the toy is wrong, no number",
+     "means": "may have learned that toys in games are wrong",
+     "next": "set the clock to {s}: show the toy how to count on"
+    },
+    {
+     "see": "agrees with the toy",
+     "means": "the end time is the number heard last",
+     "next": "ask: what time was it when it began? had any time gone by then?"
+    },
+    {
+     "see": "counts on, is one hour over",
+     "means": "may count the start as the first hour",
+     "next": "say: from {s} to one hour later is one"
+    }
+   ],
+   "safety": "paper hands: not for a child who mouths things | adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "which-lasted-longer",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "from 1 o'clock to 4 o'clock",
+      "two": "from 5 o'clock to 6 o'clock",
+      "ans": "the first one: three hours and one hour"
+     },
+     {
+      "one": "from half past 2 to half past 4",
+      "two": "from 6 o'clock to 7 o'clock",
+      "ans": "the first one: two hours and one hour"
+     },
+     {
+      "one": "from 9 o'clock to 10 o'clock",
+      "two": "from half past 1 to 4 o'clock",
+      "ans": "the second one: one hour and two and a half hours"
+     },
+     {
+      "one": "from 10 o'clock to 12 o'clock",
+      "two": "from 3 o'clock to 5 o'clock",
+      "ans": "both the same: two hours and two hours"
+     }
+    ]
+   },
+   "materials": "paper | crayon | paper clock with 1 to 12, a clearly long and a clearly short hand",
+   "setup": "say: two children built a tower on the same day, first one, later the other | the first one built {one}, the second one {two}",
+   "ask": "ask: who built for a longer time, or was it the same? how can we find out? | child may use the clock, or draw a dash for each hour and a dot for a half | answer: {ans}",
+   "watch": [
+    {
+     "see": "finds how long each one took, then compares",
+     "means": "may see that how long does not depend on when",
+     "next": "ask: make up another one that lasts just as long as the first"
+    },
+    {
+     "see": "says the second one, because it ended later",
+     "means": "may take later for longer | right only sometimes",
+     "next": "ask: when did that one begin?"
+    },
+    {
+     "see": "picks one because its clock numbers are bigger",
+     "means": "may compare the clock numbers",
+     "next": "make a dash for each hour that went by, for each child"
+    },
+    {
+     "see": "finds one, forgets it while finding the other",
+     "means": "two things to keep in mind is a lot",
+     "next": "write or draw the first answer down"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | paper hands: not for a child who mouths things | adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "when-will-it-be-ready",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "st": "a loaf goes into the oven at 3 o'clock and bakes for one hour",
+      "q": "when does it come out?",
+      "ans": "4 o'clock",
+      "dir": "on"
+     },
+     {
+      "st": "the washing machine starts at 10 o'clock and runs for one and a half hours",
+      "q": "when does it stop?",
+      "ans": "half past 11",
+      "dir": "on"
+     },
+     {
+      "st": "friends come at half past 1 and stay for two hours",
+      "q": "when do they go home?",
+      "ans": "half past 3",
+      "dir": "on"
+     },
+     {
+      "st": "we leave at 11 o'clock and the trip takes two hours",
+      "q": "when do we get there?",
+      "ans": "1 o'clock",
+      "dir": "on"
+     },
+     {
+      "st": "we have to be there at 5 o'clock and the way takes half an hour",
+      "q": "when do we have to leave?",
+      "ans": "half past 4",
+      "dir": "back"
+     },
+     {
+      "st": "the film ends at 6 o'clock and lasts two hours",
+      "q": "when did it begin?",
+      "ans": "4 o'clock",
+      "dir": "back"
+     }
+    ]
+   },
+   "materials": "paper clock with 1 to 12, a clearly long and a clearly short hand",
+   "setup": "a story, nothing real is needed | clock hands off, beside it | say: {st}",
+   "ask": "ask: {q} | child sets the clock where the counting begins, then moves it {dir} | answer: {ans}",
+   "watch": [
+    {
+     "see": "moves {dir} by the right amount, tells the new time",
+     "means": "may use how long to plan",
+     "next": "ask the same with half an hour more"
+    },
+    {
+     "see": "tells how long, not when",
+     "means": "may answer the other question",
+     "next": "ask: what will the clock look like then?"
+    },
+    {
+     "see": "moves the wrong way",
+     "means": "before and after may be mixed up",
+     "next": "ask: which comes first, the start or the end? which one do we know?"
+    },
+    {
+     "see": "moves the right way, one step too many or too few",
+     "means": "may count the time where it began",
+     "next": "stand still at the first time, then count each full turn of the long hand; half a turn is half an hour"
+    }
+   ],
+   "safety": "paper hands: not for a child who mouths things | adult does the cutting | keep scissors out of reach | the story only: child does not use the oven or the washing machine"
+  }
+ ],
+ "left_out": {
+  "reading and setting half past": "telling-time-to-half-hour and telling-time-to-half-hour-1st",
+  "minutes other than thirty": "later topics",
+  "from evening to morning": "the lesson has one; many hours are a lot to hop",
+  "any screen task": "no game for this yet"
+ }
+}

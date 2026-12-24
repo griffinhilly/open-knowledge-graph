@@ -19,40 +19,61 @@ status: draft
 # Family History and Stories
 
 ## Core Idea
-Every family has a history — a story of where they came from, what they experienced, and how they got to where they are today. Families pass down stories, recipes, traditions, and objects from one generation to the next. Learning about your family's past helps you understand who you are and connects you to the people who came before you.
+Family history is what is known and told about the people who belong together. Stories, recipes, photos, things and habits are passed on. People decide who belongs, and it can be more than one family. Many families do not know parts of their past, and that is no fault of theirs. Some people feel close to these stories and some do not. You are more than where you come from.
 
 ## How It's Best Learned
-Have children interview a family member (parent, grandparent, aunt, uncle) about what life was like when they were young. Create simple family trees showing parents, grandparents, and great-grandparents. Bring in family photos or objects from home and share their stories with the class. Read books about families from different backgrounds and time periods.
+1. Begin with a thing at home. What do you see on it? What were you told? What do you guess?
+2. If you like, ask somebody for one small story about a mistake, a journey or a game. It can be a relative, a carer or a neighbor.
+3. Ask when and where it was, and how they know.
+4. Tell the story to somebody else and notice what changes.
+5. If you want to draw who belongs together, choose your own shape: a tree, several trees, a street or rings. You may leave places empty, or take a family from a book.
+6. Write clearly what is known and what is not.
+
+You do not have to tell anybody about your family, also not at school. You may say, "I would rather take a made-up one."
+
+If a story or a question makes you sad, stop and tell somebody you trust.
+
+If you are stuck because nobody knows, write "not known". Libraries can help with old papers.
 
 ## Common Misconceptions
-- Children may think history only means famous people and big events (their own family has a history too).
-- Some children believe all families have the same structure (families come in many different forms and sizes).
-- Children may assume their grandparents' childhood was exactly like their own (life changes significantly from one generation to the next).
+- You may think history is only about famous people. Ask who baked, mended, carried and taught.
+- You may think all families are built alike. Read about three that are not.
+- You may think only birth relatives count. People may count in those who raised them, or two families.
+- You may think a told story stays the same. Pass one on through three people.
+- You may think that not knowing something means your family has no history. A gap is a true answer.
 
 ## Questions
 
 ```yaml
-- question: "What is a 'generation' in a family?"
+- question: "What is one generation in a family?"
   type: multiple-choice
-  options: ["A type of family pet", "The people born and living around the same time, like you, your parents, and your grandparents", "A family recipe", "A holiday celebration"]
+  options:
+    - "Everybody who lives in one house"
+    - "You, your brothers and sisters and your cousins"
+    - "You, your mother and your grandmother together"
+    - "All people with the same last name"
   answer: 1
-  explanation: "A generation is a group of people born around the same time. You are one generation, your parents are another, and your grandparents are yet another. Each generation has its own experiences and memories."
+  explanation: "A generation is one step in a family. Brothers, sisters and cousins stand on the same step. Parents are one step before, and grandparents two."
 
 - question: "Family stories can only be written down in books to count as history."
   type: true-false
   answer: false
   explanation: "Family history can be passed down in many ways — through spoken stories, photographs, recipes, songs, traditions, and special objects. Oral storytelling (telling stories out loud) is one of the oldest ways humans have shared history."
 
-- question: "Why is it important to learn about your family's history?"
+- question: "Why do some people like to learn about their family's past?"
   type: short-answer
-  answer: "Learning about family history helps you understand where you came from, what your family has experienced, and how their lives connect to yours."
-  explanation: "A good answer explains that family history connects us to the past, helps us understand our identity, and teaches us about how life has changed over time. It can also help us feel proud of what our family has accomplished."
+  answer: "To find out how people lived, where a habit or a recipe comes from, or how they came to live here."
+  explanation: "Any reason counts. Some people are not interested or find it sad, and that is fine. Nobody has to tell their own stories."
 
-- question: "Which of these is an example of a family passing down history?"
+- question: "Two aunts tell the same old story in two ways. What is the best way to go on?"
   type: multiple-choice
-  options: ["Watching a new movie together", "A grandmother teaching her grandchild a recipe from her own grandmother", "Buying new furniture", "Playing a video game"]
+  options:
+    - "Believe the older aunt"
+    - "Ask others or find a photo"
+    - "Decide that both are wrong"
+    - "Take the nicer one"
   answer: 1
-  explanation: "When a grandmother teaches a recipe that was passed down from her grandmother, she is sharing family history across generations. The recipe carries memories and traditions from the past into the present."
+  explanation: "Told stories change. Other sources help you see what is sure."
 
 - question: "All families look the same and have the same kind of history."
   type: true-false
@@ -62,12 +83,12 @@ Have children interview a family member (parent, grandparent, aunt, uncle) about
 
 ## Explainer
 
-Think about your family for a moment. You have parents or guardians, and they have parents too — your **grandparents**. Your grandparents have parents as well — your **great-grandparents**. Each of these people lived in a different time and had different experiences. Together, they make up your **family history**.
+Each person who belongs to you was once a child, and so were those who raised them. One step in a family is called a generation: children, then parents and others of their age, then grandparents. Some people know many steps back, and some only today. People can come into a family by birth, by adoption, by marriage or by looking after each other.
 
-Family history is passed down in many ways. Maybe your grandmother tells stories about walking to school in the snow. Maybe your family cooks a special dish that has been made the same way for generations. Maybe you have an old photograph of a relative you never met, wearing clothes that look very different from what people wear today. These stories, recipes, photos, and objects are all pieces of your family's history.
+Family history is passed on in many ways: stories told aloud, recipes, photos, letters, tools, songs and habits. Some families have a box full of old things, some have one story and some have nothing left. A mended coat or a bus ticket can tell something, too.
 
-A **family tree** is a simple way to organize your family history. It shows who your parents are, who their parents are, and so on. When you fill in a family tree, you can see how many people came before you and how they are all connected. Some families can trace their history back many generations, while others know less about their distant past — and that is perfectly fine.
+A family tree is one way to draw it. It shows birth and marriage well and other ties badly. There are other ways: several trees, a tree with roots and branches, houses in a street or rings. You can leave places empty or add new ones. Some lines were broken by war, slavery, flight or adoption, or because papers were lost.
 
-Every family's history is different because every family has had different experiences. Some families have moved to new places. Some have lived in the same town for a very long time. Some families celebrate traditions from countries far away, while others have created their own new traditions. All of these stories matter because they help explain **who we are and where we come from**.
+Some families moved and some stayed. Some keep old habits and some begin new ones. Some stories are funny, some sad, and some nobody wants to tell. People may keep them to themselves. If a story from your own life worries you, tell a grown-up you trust.
 
-Learning about your family's history is like being a detective. You gather clues — old photos, stories from relatives, special objects — and piece them together to understand the past. The more you ask and listen, the more you discover.
+It is a little like the work of a detective: you put stories, papers and things side by side. Some questions stay open, and "not known" is an honest answer. You decide whether you want to look, and whom you tell.

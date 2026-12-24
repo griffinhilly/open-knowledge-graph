@@ -1,0 +1,590 @@
+{
+ "topic": "kitchen-awareness-safety-fundamentals",
+ "understand": {
+  "look": "look before you move: what is hot, what is sharp, what is on the floor",
+  "hidden": "the worst things do not show: heat without glow, a blade under foam, steam under a lid",
+  "slow": "most accidents come from hurry and from looking elsewhere",
+  "sharp": "a sharp knife needs less force than a dull one, so it slips less; it still cuts",
+  "who": "a child does the looking, the carrying of cool things and soft cutting; stove, oven, boiling water and sharp knives are a grown-up's job"
+ },
+ "can": {
+  "spot": {
+   "claim": "recognize",
+   "does": "names the main danger, hidden ones too"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "picks the safe move in a scene"
+  },
+  "scan": {
+   "claim": "produce",
+   "does": "finds what is wrong in a drawing of a kitchen in a few seconds"
+  },
+  "lid": {
+   "claim": "produce",
+   "does": "opens a lid away from the face"
+  },
+  "claw": {
+   "claim": "produce",
+   "does": "keeps fingertips tucked away while cutting soft food"
+  },
+  "walk": {
+   "claim": "produce",
+   "does": "shows with a wooden spoon how a cook carries, puts down and hands on a knife"
+  }
+ },
+ "errors": {
+  "misses-the-hidden-one": {
+   "looks": "names another danger",
+   "suggests": "may see a different danger, which can be there too, or may not see the hidden one",
+   "next": "ask: what would hurt first, and how?"
+  },
+  "cool-by-look": {
+   "looks": "trusts that a thing without glow or steam is cool",
+   "suggests": "may think hot things look hot",
+   "next": "say: a grown-up uses a dry mitt every time"
+  },
+  "grabs-first": {
+   "looks": "reaches for the thing at once",
+   "suggests": "many people have that reflex",
+   "next": "practice with a wooden spoon: hands up, step back, let it fall"
+  },
+  "forgets-the-steam": {
+   "looks": "opens the lid toward the face",
+   "suggests": "may want to see what is inside",
+   "next": "practice with a cold pot"
+  },
+  "later-is-fine": {
+   "looks": "leaves the danger or works around it",
+   "suggests": "may want to finish first",
+   "next": "ask: who walks here next?"
+  }
+ },
+ "lines": {
+  "hazard": "what is the main danger here?",
+  "hazard.burn": "it is hot, or hot steam comes out of it, even when it does not look hot",
+  "hazard.cut": "it has a sharp edge, seen or unseen",
+  "hazard.fall": "a foot can slide on it or catch on it, or the body can tip over",
+  "hazard.wet": "water carries heat fast, so a wet cloth lets the heat through to the hand",
+  "safe-move.knife": "what do you do?",
+  "safe-move.knife.why": "nobody can catch a falling knife safely; a floor can be mended",
+  "safe-move.pot": "how should it be moved?",
+  "safe-move.pot.why": "metal and stoneware can hold heat for a long time, and mitts cost nothing",
+  "safe-move.sink": "what do you do?",
+  "safe-move.sink.why": "foam hides sharp blades | a grown-up lets the water out first and keeps hands away from the blades",
+  "safe-move.lid": "how should the lid come off?",
+  "safe-move.lid.why": "steam rushes out on the open side, and it burns skin",
+  "safe-move.spill": "what first?",
+  "safe-move.spill.why": "the next step on the oil may be with a hot pan in the hands | burner off first, then the floor is wiped",
+  "safe-move.sleeve": "what first?",
+  "safe-move.sleeve.why": "loose cloth can catch fire or pull a pan down",
+  "safe-move.handle": "what should happen?",
+  "safe-move.handle.why": "somebody can bump it, and a small child can pull it down | a child does not reach over a hot stove, but tells a grown-up",
+  "safe-move.high": "how do you get it?",
+  "safe-move.high.why": "a chair, a counter and a pull over the edge can all end in a fall or a bowl on the head",
+  "safe-move.mitt": "what should the grown-up do?",
+  "safe-move.mitt.why": "heat goes through wet cloth fast and makes steam in it"
+ },
+ "tasks": [
+  {
+   "id": "what-is-the-danger",
+   "can": "spot",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "hazard",
+    "groups": {
+     "burn": "burn",
+     "cut": "cut",
+     "fall": "slip or fall"
+    },
+    "items": [
+     {
+      "t": "the steam under a pot lid",
+      "g": "burn",
+      "e": {
+       "cut": "misses-the-hidden-one",
+       "fall": "misses-the-hidden-one"
+      }
+     },
+     {
+      "t": "a pan, five minutes off the stove",
+      "g": "burn",
+      "e": {
+       "cut": "cool-by-look",
+       "fall": "cool-by-look"
+      }
+     },
+     {
+      "t": "a full cup of fresh tea",
+      "g": "burn",
+      "e": {
+       "cut": "misses-the-hidden-one",
+       "fall": "misses-the-hidden-one"
+      }
+     },
+     {
+      "t": "the door of an oven at work",
+      "g": "burn",
+      "e": {
+       "cut": "misses-the-hidden-one",
+       "fall": "misses-the-hidden-one"
+      }
+     },
+     {
+      "t": "soup straight from the microwave",
+      "g": "burn",
+      "e": {
+       "cut": "misses-the-hidden-one",
+       "fall": "misses-the-hidden-one"
+      }
+     },
+     {
+      "t": "a wet towel used as a pot holder",
+      "g": "burn",
+      "e": {
+       "cut": "cool-by-look",
+       "fall": "cool-by-look"
+      },
+      "w": "wet"
+     },
+     {
+      "t": "a burner that has stopped glowing",
+      "g": "burn",
+      "e": {
+       "cut": "cool-by-look",
+       "fall": "cool-by-look"
+      }
+     },
+     {
+      "t": "the lid of an opened can",
+      "g": "cut",
+      "e": {
+       "burn": "misses-the-hidden-one",
+       "fall": "misses-the-hidden-one"
+      }
+     },
+     {
+      "t": "a knife under soapy water",
+      "g": "cut",
+      "e": {
+       "burn": "misses-the-hidden-one",
+       "fall": "misses-the-hidden-one"
+      }
+     },
+     {
+      "t": "a cheese grater",
+      "g": "cut",
+      "e": {
+       "burn": "misses-the-hidden-one",
+       "fall": "misses-the-hidden-one"
+      }
+     },
+     {
+      "t": "broken glass in the sink",
+      "g": "cut",
+      "e": {
+       "burn": "misses-the-hidden-one",
+       "fall": "misses-the-hidden-one"
+      }
+     },
+     {
+      "t": "the blade of an unplugged blender",
+      "g": "cut",
+      "e": {
+       "burn": "misses-the-hidden-one",
+       "fall": "misses-the-hidden-one"
+      }
+     },
+     {
+      "t": "a vegetable peeler",
+      "g": "cut",
+      "e": {
+       "burn": "misses-the-hidden-one",
+       "fall": "misses-the-hidden-one"
+      }
+     },
+     {
+      "t": "a food processor disk in the drawer",
+      "g": "cut",
+      "e": {
+       "burn": "misses-the-hidden-one",
+       "fall": "misses-the-hidden-one"
+      }
+     },
+     {
+      "t": "drops of oil on the tiles",
+      "g": "fall",
+      "e": {
+       "burn": "misses-the-hidden-one",
+       "cut": "misses-the-hidden-one"
+      }
+     },
+     {
+      "t": "spilled water by the sink",
+      "g": "fall",
+      "e": {
+       "burn": "misses-the-hidden-one",
+       "cut": "misses-the-hidden-one"
+      }
+     },
+     {
+      "t": "a swivel chair used as a ladder",
+      "g": "fall",
+      "e": {
+       "burn": "misses-the-hidden-one",
+       "cut": "misses-the-hidden-one"
+      }
+     },
+     {
+      "t": "a school bag in front of the stove",
+      "g": "fall",
+      "e": {
+       "burn": "misses-the-hidden-one",
+       "cut": "misses-the-hidden-one"
+      }
+     },
+     {
+      "t": "a dropped ice cube",
+      "g": "fall",
+      "e": {
+       "burn": "misses-the-hidden-one",
+       "cut": "misses-the-hidden-one"
+      }
+     },
+     {
+      "t": "an open dishwasher door in the walkway",
+      "g": "fall",
+      "e": {
+       "burn": "misses-the-hidden-one",
+       "cut": "misses-the-hidden-one"
+      }
+     },
+     {
+      "t": "socks on smooth tiles",
+      "g": "fall",
+      "e": {
+       "burn": "misses-the-hidden-one",
+       "cut": "misses-the-hidden-one"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-safe-move",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "safe-move",
+    "items": [
+     {
+      "id": "knife",
+      "show": "A knife slides off the counter.",
+      "a": "Step back and let it fall",
+      "no": {
+       "Catch it by the handle": "grabs-first",
+       "Push it back with your knee": "grabs-first"
+      }
+     },
+     {
+      "id": "pot",
+      "show": "A pot left the stove ten minutes ago.",
+      "a": "A grown-up lifts it with dry oven mitts",
+      "no": {
+       "With bare hands": "cool-by-look",
+       "Tap it with one finger, then lift": "cool-by-look"
+      }
+     },
+     {
+      "id": "sink",
+      "show": "You find a sink full of foam. Somebody washed knives today.",
+      "a": "Hands out, and tell a grown-up",
+      "no": {
+       "Feel about with one hand": "grabs-first",
+       "Put the plates in on top of them": "grabs-first"
+      }
+     },
+     {
+      "id": "lid",
+      "show": "A pot of soup has been boiling. A grown-up wants to look inside.",
+      "a": "Far edge first, away from the face",
+      "no": {
+       "Near edge first, to see in": "forgets-the-steam",
+       "Straight up, and bend over it": "forgets-the-steam"
+      }
+     },
+     {
+      "id": "spill",
+      "show": "Some oil drips on the floor. A pan is still on the stove.",
+      "a": "Tell a grown-up, who turns the burner off",
+      "no": {
+       "Finish cooking, then clean everything together": "later-is-fine",
+       "Lay a loose towel over it and go on": "later-is-fine"
+      }
+     },
+     {
+      "id": "sleeve",
+      "show": "A cook has long, wide sleeves and walks up to the stove.",
+      "a": "The cook rolls them up past the elbow",
+      "no": {
+       "Stand a bit to the side": "later-is-fine",
+       "Hold them away from the flame": "later-is-fine"
+      }
+     },
+     {
+      "id": "handle",
+      "show": "A pan handle sticks out over the edge of the stove.",
+      "a": "A grown-up turns it inward",
+      "no": {
+       "Hang a towel over it, so that all can see it": "grabs-first",
+       "Walk around it": "later-is-fine"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The big bowl is on the top shelf.",
+      "a": "Ask a tall person to get it down",
+      "no": {
+       "Climb onto the counter": "later-is-fine",
+       "Pull it with a spoon": "grabs-first"
+      }
+     },
+     {
+      "id": "mitt",
+      "show": "A grown-up wants to lift a hot pan. The oven mitt is wet.",
+      "a": "Take a dry one",
+      "no": {
+       "Use it, wet cloth cools the pan": "cool-by-look",
+       "Fold it once and use it": "cool-by-look"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "five-second-look",
+   "can": "scan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a pan handle sticks out over the edge of the stove",
+      "fix": "the handle points inward"
+     },
+     {
+      "thing": "a kitchen towel lies beside a burner",
+      "fix": "the towel hangs on its hook, away from the stove"
+     },
+     {
+      "thing": "a knife lies with its tip over the edge of the counter",
+      "fix": "the knife lies flat, back from the edge"
+     },
+     {
+      "thing": "a bag lies between the stove and the sink",
+      "fix": "the bag is out of the kitchen"
+     },
+     {
+      "thing": "a cabinet door is open at head height",
+      "fix": "the door is closed"
+     }
+    ]
+   },
+   "materials": "Paper, a pencil and a clock.",
+   "setup": "Draw a simple kitchen: stove, sink, counter, a cabinet and the floor. Put in one thing that is wrong: {thing}. Lay the sheet face down.",
+   "ask": "Say, \"Turn it over. Five seconds: hot, sharp, floor, overhead.\" Turn it back and ask, \"What is not right? What could happen?\" The answer is: {thing}. In a real kitchen a grown-up puts it right: {fix}. Then change places, and the cook draws one for you.",
+   "watch": [
+    {
+     "see": "Looks at stove, counter and floor in turn.",
+     "means": "Your cook may have a way of looking.",
+     "next": "Draw a fuller kitchen next time."
+    },
+    {
+     "see": "Finds something else that is wrong.",
+     "means": "Good: real kitchens have more than one.",
+     "next": "Ask, \"Whom would you tell?\""
+    },
+    {
+     "see": "Finds nothing.",
+     "means": "Your cook may be looking only at the middle.",
+     "next": "Go round the edge of the drawing with your eyes together."
+    }
+   ],
+   "safety": "This is paper only. In a real kitchen a child touches nothing that is wrong and tells a grown-up."
+  },
+  {
+   "id": "open-it-away-from-you",
+   "can": "lid",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pot": "a pot with a lid, on the table",
+      "edge": "the edge that is far from you"
+     },
+     {
+      "pot": "a bowl with a plate on it, as it comes from the microwave",
+      "edge": "the edge that is far from you"
+     },
+     {
+      "pot": "a dish covered with foil, as it comes from the oven",
+      "edge": "the corner that is far from you"
+     }
+    ]
+   },
+   "materials": "{pot}, empty and cold | dry oven mitts",
+   "setup": "everything is cold; we pretend it is hot",
+   "ask": "say: show me how you open it, so that no steam gets to your face or arms | one good way: mitts on, face back, lift {edge} first, wait until the steam has gone, then take it off | then: where do you put a hot, wet lid down? | now show it to me as if I were new here",
+   "watch": [
+    {
+     "see": "lifts the far side first, head back",
+     "means": "may see where the steam goes",
+     "next": "ask: on which side must your other hand not be?"
+    },
+    {
+     "see": "lifts the near side",
+     "means": "wants to see in",
+     "next": "put a hand where the steam would come and ask: whose hand is that?"
+    },
+    {
+     "see": "leaves the mitts out, it is cold",
+     "means": "true today",
+     "next": "say: hands learn what they do; mitts every time"
+    }
+   ],
+   "safety": "cold things only for practice | real steam: a grown-up opens the lid, a child stands back | wet mitts let heat through: dry ones only | For a burn, get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in."
+  },
+  {
+   "id": "the-claw",
+   "can": "claw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "food": "a peeled banana"
+     },
+     {
+      "food": "a boiled potato, cooled"
+     },
+     {
+      "food": "a stick of soft cheese"
+     }
+    ]
+   },
+   "materials": "A cutting board on a damp cloth so that it does not slide, {food}, and a table knife with no teeth.",
+   "setup": "A grown-up is beside the cook and stays. The food lies on its flat side. If it has none, a grown-up cuts one.",
+   "ask": "Say, \"Make a claw: fingertips tucked under, thumb behind them. The flat of the knife leans on your knuckles. Cut slowly, slice by slice, and move the claw back.\" Ask, \"Where are your fingertips now?\" At the end: knife down, flat, blade away from you.",
+   "watch": [
+    {
+     "see": "The fingertips stay tucked in until the end.",
+     "means": "The hand may be learning it.",
+     "next": "Next time try another soft food."
+    },
+    {
+     "see": "The claw opens when the piece gets short.",
+     "means": "That happens to everyone.",
+     "next": "Stop there. Eat the short end."
+    },
+    {
+     "see": "Presses hard and saws.",
+     "means": "The food may be too firm.",
+     "next": "Choose a softer food."
+    },
+    {
+     "see": "Looks up while cutting.",
+     "means": "Someone spoke, perhaps.",
+     "next": "Say, \"Knife down first, then talk.\""
+    }
+   ],
+   "safety": "Use a table knife with no teeth and soft food only. A grown-up does all cutting with sharp knives. Check allergies. For a child under 4, serve food in small, soft pieces, sitting down. For a cut, put down what you hold, press a clean cloth on the cut and shout for a grown-up. If it bleeds heavily, call 911 at once, keep pressing, do not lift the cloth to look, and put more cloth on top."
+  },
+  {
+   "id": "knife-on-the-move",
+   "can": "walk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "from the drawer to the board"
+     },
+     {
+      "job": "from the board to the sink"
+     },
+     {
+      "job": "to another person who needs it now"
+     }
+    ]
+   },
+   "materials": "A wooden spoon and a clear floor.",
+   "setup": "The spoon plays the knife. The way is {job}.",
+   "ask": "Say, \"Show me how a cook does it.\" Good ways: stop talking, tip down, arm close to the side, walk, and say \"knife behind you\". If someone else needs it, put it down flat, step back, and they pick it up. At the sink, set it beside the sink, never under the foam.",
+   "watch": [
+    {
+     "see": "Puts it down instead of handing it on.",
+     "means": "Your cook may see why two hands on one knife is a risk.",
+     "next": "Ask, \"What would you say to someone who grabs for it?\""
+    },
+    {
+     "see": "Holds it out by the handle or by the blade.",
+     "means": "Many people learned to do it that way.",
+     "next": "Say, \"On the table is safer.\""
+    },
+    {
+     "see": "Runs, or swings the arm.",
+     "means": "It is only a spoon, after all.",
+     "next": "Say, \"Your hand learns now what it will do when you are grown up.\""
+    },
+    {
+     "see": "Forgets to call out.",
+     "means": "Kitchens at home are quiet.",
+     "next": "Play it with three people passing each other."
+    }
+   ],
+   "safety": "Use a wooden spoon only. A grown-up carries real knives."
+  }
+ ],
+ "left_out": {
+  "what to do about germs": "the page on kitchen safety and hygiene has it",
+  "treating burns and cuts": "the page on first aid has it",
+  "real hot or sharp things as a test": "nobody is tested with danger"
+ },
+ "sources": [
+  "https://eat-move-save.extension.illinois.edu/eat/cook-smart/cooking-basics/how-safely-use-cutting-tools",
+  "https://hgic.clemson.edu/factsheet/kids-in-the-kitchen/",
+  "https://extension.illinois.edu/food/kids-kitchen",
+  "https://www.seattlechildrens.org/health-safety/injury-prevention/preventing-scald-burns/",
+  "https://www.nhs.uk/conditions/burns-and-scalds/treatment/",
+  "https://in.gov/dhs/get-prepared/fire-safety/cooking-safety",
+  "https://www.canr.msu.edu/news/handling-knives-safely (page came back empty)",
+  "from memory: a dull knife needs more force and slips more; wet cloth carries heat"
+ ]
+}

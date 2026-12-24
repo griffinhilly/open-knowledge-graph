@@ -1,0 +1,17 @@
+{
+ "id": "length-comparison",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"You can't tell — they need to be lined up at the same starting point\"",
+   "new": "    - \"You can't tell — they must start at the same point\"",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"A piece of string cut to match one object, then compared to the other\"",
+   "new": "    - \"A piece of string cut to match one, then held by the other\"",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

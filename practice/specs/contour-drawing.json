@@ -1,0 +1,418 @@
+{
+ "topic": "contour-drawing",
+ "understand": {
+  "edges": "a contour drawing follows edges: the outer one, and those inside, where one part lies over another, folds or bends sharply",
+  "notcolor": "colors, prints, shine and soft shadows are no edges; a pure contour drawing leaves them out",
+  "eye": "the eye leads and the pencil goes along; the hand stops when the eyes leave the thing",
+  "claim": "drawing without looking at the paper trains slow looking; one small study found that it helped with the thing that was practiced, not with other things"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells outer edges, inside edges and mere color apart"
+  },
+  "inside": {
+   "claim": "produce",
+   "does": "adds the inside edges that make a flat outline read as a thing"
+  },
+  "stop": {
+   "claim": "produce",
+   "does": "keeps the rule: eyes on the thing while the pencil moves"
+  },
+  "know": {
+   "claim": "explain",
+   "does": "compares a drawing from memory with one from looking"
+  }
+ },
+ "errors": {
+  "mixes-outer-and-inner": {
+   "looks": "takes one kind of edge for the other",
+   "suggests": "may not ask what lies behind the edge",
+   "next": "ask: does the thing end here, or does it go on?"
+  },
+  "misses-the-edge": {
+   "looks": "says there is only color",
+   "suggests": "may look at the surface",
+   "next": "run a finger along it: does the finger fall off?"
+  },
+  "takes-the-rim-for-all": {
+   "looks": "does not count a fold or an overlap",
+   "suggests": "may think that a contour is only the outline",
+   "next": "trace the fold with a finger"
+  },
+  "takes-color-for-an-edge": {
+   "looks": "takes a print, a shine or a shadow for an edge",
+   "suggests": "may follow every change of color",
+   "next": "ask: could you feel it with closed eyes?"
+  }
+ },
+ "lines": {
+  "edge-kind": "what kind of line is this, for a pure contour drawing?",
+  "edge-kind.outer": "here the thing ends and something else begins",
+  "edge-kind.inner": "here one part lies over another, meets it or folds, inside the outline",
+  "edge-kind.none": "the surface goes on here; only its color or the light on it changes, so a pure contour drawing leaves it out"
+ },
+ "tasks": [
+  {
+   "id": "edge-or-only-color",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "edge-kind",
+    "groups": {
+     "outer": "Outer edge",
+     "inner": "Edge inside",
+     "none": "Only color or light"
+    },
+    "items": [
+     {
+      "t": "Where a pear ends and the wall begins",
+      "g": "outer",
+      "e": {
+       "inner": "mixes-outer-and-inner",
+       "none": "misses-the-edge"
+      }
+     },
+     {
+      "t": "The top of a hat against the sky",
+      "g": "outer",
+      "e": {
+       "inner": "mixes-outer-and-inner",
+       "none": "misses-the-edge"
+      }
+     },
+     {
+      "t": "A gray cat’s back on a gray sofa",
+      "g": "outer",
+      "e": {
+       "inner": "mixes-outer-and-inner",
+       "none": "misses-the-edge"
+      }
+     },
+     {
+      "t": "Where the sole of a shoe meets the floor",
+      "g": "outer",
+      "e": {
+       "inner": "mixes-outer-and-inner",
+       "none": "misses-the-edge"
+      }
+     },
+     {
+      "t": "The spout of a teapot against a curtain",
+      "g": "outer",
+      "e": {
+       "inner": "mixes-outer-and-inner",
+       "none": "misses-the-edge"
+      }
+     },
+     {
+      "t": "The tip of a leaf on white paper",
+      "g": "outer",
+      "e": {
+       "inner": "mixes-outer-and-inner",
+       "none": "misses-the-edge"
+      }
+     },
+     {
+      "t": "The side of a clear bottle, seen in front of a window",
+      "g": "outer",
+      "e": {
+       "inner": "mixes-outer-and-inner",
+       "none": "misses-the-edge"
+      }
+     },
+     {
+      "t": "A thumb pressed against its own palm",
+      "g": "inner",
+      "e": {
+       "outer": "mixes-outer-and-inner",
+       "none": "takes-the-rim-for-all"
+      }
+     },
+     {
+      "t": "A deep crease in a crumpled bag",
+      "g": "inner",
+      "e": {
+       "outer": "mixes-outer-and-inner",
+       "none": "takes-the-rim-for-all"
+      }
+     },
+     {
+      "t": "Where the front petal covers the next one",
+      "g": "inner",
+      "e": {
+       "outer": "mixes-outer-and-inner",
+       "none": "takes-the-rim-for-all"
+      }
+     },
+     {
+      "t": "The line between two closed lips",
+      "g": "inner",
+      "e": {
+       "outer": "mixes-outer-and-inner",
+       "none": "takes-the-rim-for-all"
+      }
+     },
+     {
+      "t": "Where the lid sits on its pot",
+      "g": "inner",
+      "e": {
+       "outer": "mixes-outer-and-inner",
+       "none": "takes-the-rim-for-all"
+      }
+     },
+     {
+      "t": "A sharp fold in a sleeve",
+      "g": "inner",
+      "e": {
+       "outer": "mixes-outer-and-inner",
+       "none": "takes-the-rim-for-all"
+      }
+     },
+     {
+      "t": "Where shoelaces cross over the tongue of the shoe",
+      "g": "inner",
+      "e": {
+       "outer": "mixes-outer-and-inner",
+       "none": "takes-the-rim-for-all"
+      }
+     },
+     {
+      "t": "A red stripe around a white mug",
+      "g": "none",
+      "e": {
+       "outer": "takes-color-for-an-edge",
+       "inner": "takes-color-for-an-edge"
+      }
+     },
+     {
+      "t": "The shiny spot on an apple",
+      "g": "none",
+      "e": {
+       "outer": "takes-color-for-an-edge",
+       "inner": "takes-color-for-an-edge"
+      }
+     },
+     {
+      "t": "The brown patch on a cow’s side",
+      "g": "none",
+      "e": {
+       "outer": "takes-color-for-an-edge",
+       "inner": "takes-color-for-an-edge"
+      }
+     },
+     {
+      "t": "The name printed on a cereal box",
+      "g": "none",
+      "e": {
+       "outer": "takes-color-for-an-edge",
+       "inner": "takes-color-for-an-edge"
+      }
+     },
+     {
+      "t": "The soft shadow on one side of a ball",
+      "g": "none",
+      "e": {
+       "outer": "takes-color-for-an-edge",
+       "inner": "takes-color-for-an-edge"
+      }
+     },
+     {
+      "t": "A freckle on an arm",
+      "g": "none",
+      "e": {
+       "outer": "takes-color-for-an-edge",
+       "inner": "takes-color-for-an-edge"
+      }
+     },
+     {
+      "t": "The pink cheek of a peach",
+      "g": "none",
+      "e": {
+       "outer": "takes-color-for-an-edge",
+       "inner": "takes-color-for-an-edge"
+      }
+     },
+     {
+      "t": "A sleeve against the front of the same jacket",
+      "g": "inner",
+      "e": {
+       "outer": "mixes-outer-and-inner",
+       "none": "takes-the-rim-for-all"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-edges-inside",
+   "can": "inside",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a crumpled paper bag",
+      "look": "creases and folds"
+     },
+     {
+      "thing": "a glove with its thumb folded across the palm",
+      "look": "the thumb, the gaps between the fingers, the cuff"
+     },
+     {
+      "thing": "a jacket thrown over a chair",
+      "look": "folds, the collar, a sleeve over the back"
+     }
+    ]
+   },
+   "materials": "{thing} | two sheets of thin paper | a pencil",
+   "setup": "put {thing} where your child can see it well",
+   "ask": "first sheet: only the outer edge, as if it were a shadow | show it to somebody: what could it be? | then lay the second sheet on top, trace the outer edge, and add every edge inside: {look} | no shading | show it again: and now? | ask: which inside line helped most? where does a line stop, and what does it hide behind?",
+   "watch": [
+    {
+     "see": "lets lines start and stop where one part goes behind another",
+     "means": "sees what lies over what",
+     "next": "ask: which part is nearest to you? how does the line show it?"
+    },
+    {
+     "see": "stays on the outer edge",
+     "means": "may think a contour is only the outline",
+     "next": "trace a fold on the real thing with a finger, then draw that one"
+    },
+    {
+     "see": "draws prints, buttonholes or shine as well",
+     "means": "follows color too",
+     "next": "say: today only what a finger could feel with closed eyes; a buttonhole counts"
+    },
+    {
+     "see": "the outline was guessed at once",
+     "means": "its shape tells enough",
+     "next": "turn the thing and try from another side"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "stop-when-you-look-down",
+   "can": "stop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a houseplant you know is safe, only one stem",
+      "part": "the place where a leaf joins the stem"
+     },
+     {
+      "thing": "a pair of glasses, folded",
+      "part": "the place where one arm crosses the other"
+     },
+     {
+      "thing": "a bunch of keys",
+      "part": "the place where two keys overlap"
+     }
+    ]
+   },
+   "materials": "{thing} | paper, taped down | a pencil",
+   "setup": "your child sits so that the thing and the paper are both easy to see",
+   "ask": "say: the pencil may move only while your eyes are on the thing. you may look down whenever you like, but then the pencil stands still | you sit beside and say \"stop\" when the eyes leave the thing and the pencil goes on | after three minutes swap: your child is the referee, you draw | ask: when did you want to look down? | look at {part}: what goes in front?",
+   "watch": [
+    {
+     "see": "looks, stops, checks, goes on",
+     "means": "uses the paper only to check",
+     "next": "try five minutes"
+    },
+    {
+     "see": "draws long stretches while looking at the paper",
+     "means": "may draw what is known",
+     "next": "say: a short piece, as long as your thumb, then stop"
+    },
+    {
+     "see": "lines do not meet",
+     "means": "happens to nearly everybody",
+     "next": "place the pencil anew at the next edge; no rubbing out today"
+    },
+    {
+     "see": "enjoys catching you",
+     "means": "sees the rule from outside",
+     "next": "ask: how could you tell that I was not looking?"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | keys and glasses: small pieces: choking risk for a child under 3 or one who mouths things | plant: wash hands after"
+  },
+  {
+   "id": "memory-against-eyes",
+   "can": "know",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a fork",
+      "ask1": "how many tines? how does the neck bend?"
+     },
+     {
+      "thing": "a faucet",
+      "ask1": "where does the handle sit? how does the pipe bend?"
+     },
+     {
+      "thing": "a shoe with laces",
+      "ask1": "how many pairs of holes? where does the tongue begin?"
+     }
+    ]
+   },
+   "materials": "{thing}, out of sight at first | two sheets | a pencil",
+   "setup": "do not say that a second drawing follows",
+   "ask": "say: draw {thing} from memory | then sit in front of it and draw it again, slowly, along its edges | lay both side by side | ask: find three things that your memory left out or made up | for you: {ask1} | ask: which drawing shows any such thing, and which shows only this one? | the first one is no mistake; it shows what the head keeps",
+   "watch": [
+    {
+     "see": "finds real differences",
+     "means": "checks a drawing against the thing",
+     "next": "ask: what will you look at first next time?"
+    },
+    {
+     "see": "draws the memory picture a second time",
+     "means": "may not have looked much",
+     "next": "cover the first one; ask a question about one small part"
+    },
+    {
+     "see": "is cross about the first one",
+     "means": "may see it as a failure",
+     "next": "draw your own from memory and compare too"
+    },
+    {
+     "see": "the memory drawing is very exact",
+     "means": "may know the thing well",
+     "next": "choose something your child rarely looks at"
+    }
+   ],
+   "safety": "fork: points down on the table; faucet: cold water only, wipe the floor | pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "a minute of drawing without a look at the paper": "line-observation-in-nature-and-art",
+  "lines in few strokes": "the same topic",
+  "shading": "pencil-shading"
+ },
+ "sources": [
+  "https://digitalcommons.unl.edu/dissertations/AAI8722406/",
+  "https://research.birmingham.ac.uk/files/33130527/Rodin_Tchalenko_Miall.pdf (summary only)"
+ ]
+}

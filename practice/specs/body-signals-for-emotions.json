@@ -1,0 +1,398 @@
+{
+ "topic": "body-signals-for-emotions",
+ "understand": {
+  "what": "a body can feel different when a feeling comes: fast heart, tight hands, fluttery tummy, warm face, wobbly legs",
+  "many": "one signal can mean many things | a fast heart can come with running, fear or joy | a tummy that feels odd can be hunger, worry or illness",
+  "differ": "people feel the same feeling in different places, or notice nothing | all fine",
+  "ask": "a signal is a clue, not an answer | what happened just before helps",
+  "use": "some signals say what a body needs: food, drink, toilet, rest, warmth"
+ },
+ "can": {
+  "notice": {
+   "claim": "produce",
+   "does": "says or shows something the body is doing right now"
+  },
+  "many": {
+   "claim": "explain",
+   "does": "finds more than one reason for the same signal in a story"
+  },
+  "differ": {
+   "claim": "explain",
+   "does": "says that two characters can feel the same and show it differently"
+  },
+  "need": {
+   "claim": "transfer",
+   "does": "links a body signal in a story to something that may help"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws what a body feels like, own way"
+  },
+  "share": {
+   "claim": "produce",
+   "does": "hears about an adult's body signal, tells own if child wants to"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "jump-and-feel",
+   "can": "notice",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "move": [
+      "jump on the spot",
+      "run on the spot",
+      "dance fast"
+     ]
+    },
+    "rows": [
+     {
+      "spot": "a hand on the chest",
+      "maybe": "thumping"
+     },
+     {
+      "spot": "a hand on the tummy",
+      "maybe": "going in and out with the breath"
+     },
+     {
+      "spot": "a hand in front of the mouth",
+      "maybe": "puffs of warm air coming faster"
+     }
+    ]
+   },
+   "materials": "space to move",
+   "setup": "calm: put {spot} first | then {move} together while you count to 20, sooner if either of you wants to stop | then the same hand again",
+   "ask": "ask: what do you notice now? what changed? | you may notice {maybe} | rest for one song and feel again | whatever child notices is right",
+   "watch": [
+    {
+     "see": "says or shows something, in words or with the hand",
+     "means": "notices own body",
+     "next": "give a word if child wants one; say what you feel in yours"
+    },
+    {
+     "see": "says: nothing",
+     "means": "it can be hard to find",
+     "next": "let child feel yours; no more questions"
+    },
+    {
+     "see": "says something funny",
+     "means": "has a picture for it",
+     "next": "use child's own words again later"
+    },
+    {
+     "see": "wants to do it again",
+     "means": "fun",
+     "next": "do it again; the feeling part can wait"
+    }
+   ],
+   "safety": "soft clear floor | if child has a heart or breathing illness, do what the doctor advised; stop for coughing, wheezing, trouble breathing, dizziness or pain; call 911 if breathing stays hard"
+  },
+  {
+   "id": "what-happened-before",
+   "can": "many",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "signal": "Mo's heart goes thump, thump, very fast",
+      "could": "ran, got a fright, or is very happy about something"
+     },
+     {
+      "signal": "Mo's tummy feels funny",
+      "could": "hungry, worried, excited, ate too much, or getting ill"
+     },
+     {
+      "signal": "Mo's face feels hot",
+      "could": "ran, sat in the sun, is cross, is shy, or has a fever"
+     },
+     {
+      "signal": "Mo's legs will not keep still",
+      "could": "excited, needs the toilet, sat too long, or worried"
+     }
+    ]
+   },
+   "materials": "a toy as Mo",
+   "setup": "say: {signal}",
+   "ask": "ask: what might have happened to Mo? | then: and what else could it be? | could be: {could} | how could we find out? ask Mo what happened",
+   "watch": [
+    {
+     "see": "finds two reasons",
+     "means": "sees that one signal can mean many things",
+     "next": "ask: what would help Mo each time?"
+    },
+    {
+     "see": "finds one reason",
+     "means": "a good start",
+     "next": "add one from your side, then ask again: what else?"
+    },
+    {
+     "see": "names a feeling as the only answer",
+     "means": "may have been told that a signal has one meaning",
+     "next": "say: could be; it could be something else too"
+    },
+    {
+     "see": "tells about own body",
+     "means": "this rings a bell",
+     "next": "listen; leave Mo"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "same-feeling-two-bodies",
+   "can": "differ",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "feel": "excited about a visit",
+      "one": "hops and flaps its hands",
+      "two": "goes very quiet and holds on to a sleeve"
+     },
+     {
+      "feel": "cross about a broken toy",
+      "one": "squeezes its hands tight",
+      "two": "cries hot tears"
+     },
+     {
+      "feel": "scared of a loud noise",
+      "one": "runs to a grown-up",
+      "two": "stands as still as a stone"
+     },
+     {
+      "feel": "happy about a song",
+      "one": "sings very loudly",
+      "two": "sits and smiles a little"
+     }
+    ],
+    "swap": [
+     "one",
+     "two"
+    ]
+   },
+   "materials": "two toys, Mo and Lulu | a spoon as a third",
+   "setup": "say: both are {feel} | Mo {one} | Lulu {two} | the spoon says: only Mo is {feel}! Lulu is not!",
+   "ask": "ask: what would you tell the spoon? | answer: the same feeling can look different in different bodies",
+   "watch": [
+    {
+     "see": "says both can feel it",
+     "means": "accepts that bodies differ",
+     "next": "ask: what might your friend do?"
+    },
+    {
+     "see": "says only one really feels it",
+     "means": "may look for one right sign",
+     "next": "let the other toy say: I feel it too; mine is like this"
+    },
+    {
+     "see": "says which one is like child",
+     "means": "makes a link to self",
+     "next": "say: so that is how it is for you"
+    },
+    {
+     "see": "mixes up the toys",
+     "means": "a lot to hold",
+     "next": "let child hold one and act it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-does-mo-need",
+   "can": "need",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "signal": "Mo's tummy rumbles",
+      "help": "something to eat"
+     },
+     {
+      "signal": "Mo hops from foot to foot and holds its middle",
+      "help": "the toilet, now"
+     },
+     {
+      "signal": "Mo's arms are shivery and bumpy",
+      "help": "a coat or a blanket"
+     },
+     {
+      "signal": "Mo's eyes keep closing",
+      "help": "a rest"
+     },
+     {
+      "signal": "Mo's mouth is dry after running",
+      "help": "a drink of water"
+     }
+    ]
+   },
+   "materials": "a toy as Mo | a cloth as blanket, an empty cup, a spoon, a box as toilet",
+   "setup": "act out: {signal}",
+   "ask": "ask: what might Mo's body be asking for? show me | likely: {help}",
+   "watch": [
+    {
+     "see": "gives Mo something that fits",
+     "means": "links a signal to a need",
+     "next": "ask: how will Mo tell a grown-up?"
+    },
+    {
+     "see": "gives something else",
+     "means": "may have a reason | a rumbling tummy can mean the toilet too",
+     "next": "ask: did that help, Mo? let Mo say what is left"
+    },
+    {
+     "see": "says Mo is sad or cross",
+     "means": "a need can make a feeling",
+     "next": "say: maybe; and what is the body asking for?"
+    },
+    {
+     "see": "is not sure",
+     "means": "may be a new word",
+     "next": "say when it happens to child: your tummy rumbles; that can be hunger"
+    }
+   ],
+   "safety": "pretend food and drink"
+  },
+  {
+   "id": "draw-the-inside",
+   "can": "draw",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "when": [
+      "after moving about",
+      "after resting",
+      "right now"
+     ],
+     "line": [
+      "round your child lying on big paper or taped-together paper bags",
+      "a small body shape you draw",
+      "round your child's hand"
+     ]
+    }
+   },
+   "materials": "paper | crayons",
+   "setup": "outline: {line} | time: {when} | ask before you draw round child; stay clear of private parts | draw one for yourself beside it",
+   "ask": "say: what is it like inside today? draw it in any colors, dots or lines | no color belongs to a feeling | ask only: do you want to tell me about it?",
+   "watch": [
+    {
+     "see": "draws and tells",
+     "means": "has own pictures for it",
+     "next": "say back child's words"
+    },
+    {
+     "see": "draws and does not tell",
+     "means": "the drawing is enough",
+     "next": "say what you see: many red dots here"
+    },
+    {
+     "see": "fills everything or draws a train",
+     "means": "also fine",
+     "next": "enjoy it"
+    },
+    {
+     "see": "does not want the outline of own body",
+     "means": "fine",
+     "next": "use a toy's outline or plain paper"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "never explain to child what the drawing means | washable crayons, clear of the face | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "my-shoulders-are-up",
+   "can": "share",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "mine": [
+      "my shoulders are up by my ears; I think I am worried about being late",
+      "my face is smiling by itself; I am glad to see you",
+      "my tummy flutters; I am excited, or a bit nervous"
+     ],
+     "time": [
+      "before going out",
+      "when you come home",
+      "during a cuddle"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "a calm moment {time} | say it only when it is true for you; change it to fit",
+   "ask": "say something like: {mine} | say what helps: I will breathe out slowly, or: I will enjoy it | then: do you notice anything in yours? | any answer or none",
+   "watch": [
+    {
+     "see": "tells something about own body",
+     "means": "wants to share it",
+     "next": "say it back; do not say which feeling it is"
+    },
+    {
+     "see": "says the same as you",
+     "means": "trying out the words",
+     "next": "fine; tell another one tomorrow"
+    },
+    {
+     "see": "says nothing",
+     "means": "listening is enough",
+     "next": "leave it"
+    },
+    {
+     "see": "often has a tummy ache, headache or a racing heart, with or without a feeling",
+     "means": "may be illness, worry or both",
+     "next": "talk to child's doctor"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "a talk, not a test | no score | stop when child wants"
+  }
+ ],
+ "left_out": {
+  "match the signal to a feeling": "one signal does not mean one feeling; a key would teach something untrue",
+  "color code: red for angry": "children differ",
+  "any screen task": "a tablet cannot know what a child feels",
+  "long body scan with eyes shut": "hard for young children and unpleasant for some; moving first gives something real to notice",
+  "calming moves": "feeling-angry and the calming topics cover them"
+ }
+}

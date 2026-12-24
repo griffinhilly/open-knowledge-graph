@@ -1,0 +1,509 @@
+{
+ "topic": "animal-homes-and-habitats",
+ "understand": {
+  "habitat": "a habitat is the whole place where an animal lives and finds food, water, shelter and room",
+  "home": "a home is a shelter inside it, such as a burrow, a hole in a tree or a beaver lodge; some animals make one, some use what they find",
+  "none": "many animals have no home of their own; they rest where it is safe",
+  "nest": "most birds use a nest for eggs and chicks, and sleep on a branch or in a hole the rest of the year; a web is first of all a trap for food",
+  "fit": "an animal's body and its place fit together, so another place can be bad for it"
+ },
+ "can": {
+  "build": {
+   "claim": "produce",
+   "does": "builds a nest and mends it until it holds an egg"
+  },
+  "miss": {
+   "claim": "explain",
+   "does": "tells what an animal would miss in the wrong place"
+  },
+  "sleep": {
+   "claim": "explain",
+   "does": "shows where an animal rests, whether or not it has a home"
+  },
+  "signs": {
+   "claim": "transfer",
+   "does": "finds a place outdoors where an animal could live, and says what it gives"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "plans a home for a made-up animal from what it needs"
+  },
+  "pick": {
+   "claim": "recognize",
+   "does": "picks the animal that lives in a named place or makes a named home"
+  }
+ },
+ "errors": {
+  "any-water": {
+   "looks": "picks a duck or frog for the one that lives only in the sea",
+   "suggests": "may put all water animals together",
+   "next": "ask: who comes out on land? who never does?"
+  },
+  "near-the-ground": {
+   "looks": "picks a snail for the one that digs through soil, or a worm for the one that carries its shelter",
+   "suggests": "may take snail and worm as nearly the same",
+   "next": "use a blanket as the ground: who creeps on top with a shell? who digs below with none?"
+  },
+  "other-place": {
+   "looks": "picks an animal from another kind of place",
+   "suggests": "may be a guess, or the animal is new",
+   "next": "look at a book about that place and see who is in it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "nest-that-holds",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "hand": [
+      "with both hands",
+      "with only thumb and one finger of each hand, like a beak"
+     ]
+    },
+    "rows": [
+     {
+      "stuff": "dry grass and thin, bendy twigs that you picked up from the ground",
+      "tip": "push the twigs round in a ring first, then grass inside"
+     },
+     {
+      "stuff": "strips of newspaper",
+      "tip": "scrunch some, wind the rest round and tuck the ends in"
+     },
+     {
+      "stuff": "strips of old cloth and some paper",
+      "tip": "cloth outside in a ring, paper inside"
+     }
+    ]
+   },
+   "materials": "{stuff} | a pair of rolled socks as the egg | a tray",
+   "setup": "sit on the floor with the tray | say: birds do this with a beak and feet",
+   "ask": "say: build a nest that keeps the egg from rolling out. work {hand} | when done: put the egg in and tip the tray a little | ask: did it hold? what will you change? | mend it and test again | a tip if stuck: {tip} | what helps: a ring with a dip in the middle, sides higher than the egg's middle, ends tucked in",
+   "watch": [
+    {
+     "see": "changes one thing after the test, and tests again",
+     "means": "is finding out what a nest has to do",
+     "next": "ask: what would keep the eggs warm in it?"
+    },
+    {
+     "see": "makes a flat pile",
+     "means": "may not have thought of rolling yet",
+     "next": "tip the tray: where did the egg go? what could stop it?"
+    },
+    {
+     "see": "the nest falls apart",
+     "means": "this is hard, also for young birds",
+     "next": "help with the ring; let child do the inside"
+    },
+    {
+     "see": "makes a house with a door or a bed",
+     "means": "is thinking of people's homes",
+     "next": "say: that is a home too. how do the chicks get fed in it?"
+    },
+    {
+     "see": "is cross",
+     "means": "fingers get tired",
+     "next": "use both hands, or build it together"
+    }
+   ],
+   "safety": "plants: only ones you know are safe, no climbing plants, nothing in the mouth | grass and twigs: check for ticks after, wash hands | never use or touch a real nest | strips: never around a neck, put away after | scissors: you cut | twigs: thin, shorter than child's hand, away from faces and eyes"
+  },
+  {
+   "id": "wrong-address",
+   "can": "miss",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "animal": "a pond frog",
+      "place": "a hot, dry parking lot",
+      "miss": "water: its skin dries out; insects to eat; plants to hide in",
+      "home": "a pond with plants around it",
+      "likes": "ants, or pigeons that look for crumbs"
+     },
+     {
+      "animal": "an earthworm",
+      "place": "a sidewalk in the sun",
+      "miss": "damp soil: it dries out; dead leaves to eat; a place to dig in",
+      "home": "damp soil in a garden or a wood",
+      "likes": "ants, or a lizard that warms itself"
+     },
+     {
+      "animal": "a woodpecker",
+      "place": "a wide field of short grass with no trees",
+      "miss": "tree trunks: it looks for insects under the bark and makes its nest hole in wood",
+      "home": "a wood, or a park with old trees",
+      "likes": "a robin that looks for worms, or a rabbit that eats grass"
+     },
+     {
+      "animal": "a whale",
+      "place": "a pond in the park",
+      "miss": "room to swim and dive, enough food, deep salty water",
+      "home": "the sea",
+      "likes": "a frog, a duck or a pond snail"
+     },
+     {
+      "animal": "a squirrel",
+      "place": "a sandy beach with no trees",
+      "miss": "trees to climb and hide in, nuts and seeds, a hole or a leaf nest to sleep in",
+      "home": "a wood, or a park with trees",
+      "likes": "a crab or a gull"
+     }
+    ]
+   },
+   "materials": "a pillow or a sheet of paper as {place} | a toy or a scrap of paper as {animal}",
+   "setup": "put it down there | say: somebody got the address wrong",
+   "ask": "say: here is {animal} | the address says: {place} | ask: what is it looking for that is not here? | then: where should we bring it? what will it find there? | carry it there | answer: it misses {miss} | a good place: {home}",
+   "watch": [
+    {
+     "see": "names food, water, shelter or room that is missing",
+     "means": "may see a habitat as a place that gives what an animal needs",
+     "next": "ask: who would like {place}? possible: {likes}"
+    },
+    {
+     "see": "says: its house, or its mommy",
+     "means": "thinks of what child would miss",
+     "next": "say: maybe. and what about its next meal?"
+    },
+    {
+     "see": "says it does not belong there, no reason",
+     "means": "has the right feeling for it",
+     "next": "offer two: is it the food, or a place to hide?"
+    },
+    {
+     "see": "wants to bring food and water to it",
+     "means": "would work for a pet",
+     "next": "say: who brings it every day? where can it find that alone?"
+    },
+    {
+     "see": "asks to do this with a real animal",
+     "means": "is taking the game seriously",
+     "next": "say: wild animals stay where they are; we only play this"
+    }
+   ],
+   "safety": "toys or paper only; wild animals stay where they are"
+  },
+  {
+   "id": "where-does-it-sleep",
+   "can": "sleep",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "animal": "a deer",
+      "sleep": "on the ground, among bushes or tall grass; no house, and not always the same spot",
+      "made": "nobody; it lies down and the grass gets flat",
+      "home": "good spots, no home",
+      "cozy": "its fur is its blanket"
+     },
+     {
+      "animal": "a robin with no eggs or chicks",
+      "sleep": "on a branch, hidden among leaves; the nest was only for the eggs and chicks",
+      "made": "nobody; the tree grew it",
+      "home": "good spots; a nest only while there are eggs or chicks",
+      "cozy": "its feathers are its blanket"
+     },
+     {
+      "animal": "a squirrel",
+      "sleep": "in a hole in a tree, or in a round nest of leaves high up",
+      "made": "the squirrel made the leaf nest; the hole was there, often made by a woodpecker or by rot",
+      "home": "a home, often more than one",
+      "cozy": "its fur and its leaves keep it warm"
+     },
+     {
+      "animal": "a cottontail rabbit",
+      "sleep": "in a small dip in long grass or under a bush; other kinds of rabbits dig burrows",
+      "made": "the rabbit pressed or scratched the dip",
+      "home": "good spots; it has a few dips it comes back to",
+      "cozy": "its fur is its blanket"
+     },
+     {
+      "animal": "a pond fish",
+      "sleep": "in still water, near the bottom or between plants; it does not shut its eyes",
+      "made": "nobody",
+      "home": "good spots, no home",
+      "cozy": "the water holds it up, and the plants hide it"
+     }
+    ]
+   },
+   "materials": "cushions, chairs, a blanket",
+   "setup": "evening play: you are the night, and turn the light low, or leave it on if child likes that better",
+   "ask": "say: night is coming, and you are {animal}. where will you sleep? make the place, or show me | then: who made this place? | answer: {sleep} | made by: {made} | then: does it have a home, or does it just have good spots? | answer: {home}",
+   "watch": [
+    {
+     "see": "chooses a hidden or safe spot and says why",
+     "means": "may see that resting needs shelter, with or without a house",
+     "next": "ask: will you sleep in this same place tomorrow?"
+    },
+    {
+     "see": "builds a house with a bed",
+     "means": "is using what child knows best",
+     "next": "say: cozy. the real one does this: {sleep}"
+    },
+    {
+     "see": "puts every bird in a nest for the night",
+     "means": "what most books show",
+     "next": "say: the nest is for eggs and chicks; then it is empty"
+    },
+    {
+     "see": "is sad for the animal with no home",
+     "means": "a kind thought",
+     "next": "say: {cozy}, and it knows good spots"
+    },
+    {
+     "see": "talks about a person who has no home, or own moves",
+     "means": "a real and serious thought",
+     "next": "leave the game, listen, answer simply"
+    }
+   ],
+   "safety": "blanket: over chairs, never over a face or tight around anyone | no climbing on furniture"
+  },
+  {
+   "id": "who-could-live-here",
+   "can": "signs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "spot": "a tree with cracks in its bark or a hole",
+      "who": "insects and spiders in the cracks, a squirrel or bird in the hole",
+      "gives": "hiding places, insects or seeds to eat"
+     },
+     {
+      "spot": "a thick bush or hedge",
+      "who": "small birds, spiders, insects",
+      "gives": "leaves to hide in, berries or insects, branches to rest on"
+     },
+     {
+      "spot": "the foot of a wall with weeds and cracks",
+      "who": "ants, pill bugs, spiders",
+      "gives": "shade, damp, cracks to hide in, crumbs and bits of leaves"
+     },
+     {
+      "spot": "a puddle, pond or ditch, from the edge",
+      "who": "birds that come to drink, water insects; frogs in a pond",
+      "gives": "water, plants, insects"
+     }
+    ]
+   },
+   "materials": "none | paper to draw on, if child likes",
+   "setup": "go outdoors, or look down from a closed window | find {spot} | stop a few big steps away",
+   "ask": "ask: who could live here, or come here? | then: what would it find to eat, to drink, to hide in? point from here | if no nest, animal, bees or wasps are seen: step closer, hands behind backs | look for signs together: a web, a chewed leaf, droppings, a small hole | stand still and watch for two minutes | possible: {who} | it gives: {gives}",
+   "watch": [
+    {
+     "see": "names an animal and something this place gives it",
+     "means": "may see a habitat in an everyday place",
+     "next": "ask: what would make it better for that animal?"
+    },
+    {
+     "see": "says nobody lives here",
+     "means": "most of them hide, or come at night",
+     "next": "look for one sign: a web or a chewed leaf"
+    },
+    {
+     "see": "names a lion or a dinosaur",
+     "means": "fun",
+     "next": "say: what would a lion eat here? who is small enough?"
+    },
+    {
+     "see": "wants to reach in, poke or take something",
+     "means": "curious hands",
+     "next": "say: this is somebody's place; we look with our eyes"
+    },
+    {
+     "see": "finds a nest with eggs or chicks",
+     "means": "lucky, and the parents need quiet",
+     "next": "step back at once and go on; look from far away another day"
+    }
+   ],
+   "safety": "never put hands or sticks into holes, nests, webs or under stones: bites and stings | nest, den or animal: keep far off, move away if it watches you or calls | wild and stray animals: no touching, no feeding; a bite or a scratch: wash it at once with soap and running water for 15 minutes and call a doctor straight away | stay beside child near any water | streets: hold hands | grass and bushes: check for ticks after | wash hands | droppings: look only, never touch or step in them; they can carry germs and worm eggs | bees or wasps going in and out of a hole: walk away calmly | never touch a bat, alive or dead; after any touch call a doctor straight away, also with no bite to see | old painted wall: no digging or playing in the soil beside it (lead)"
+  },
+  {
+   "id": "home-for-a-zib",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "how": [
+      "draw it",
+      "build it from cushions, boxes and blocks"
+     ]
+    },
+    "rows": [
+     {
+      "zib": "as small as a mouse, cannot swim, eats leaves from high up, and is afraid of foxes",
+      "must": "up high, dry, near leaves, hard for a fox to get into"
+     },
+     {
+      "zib": "as big as a cow, always hot, eats water plants",
+      "must": "big, with shade and water, water plants near"
+     },
+     {
+      "zib": "soft with no shell, dries out in the sun, eats old leaves",
+      "must": "damp and dark, old leaves near, out of the sun"
+     },
+     {
+      "zib": "a parent with six babies that cannot walk, and it catches fish",
+      "must": "near water with fish, safe and dry for six, warm"
+     }
+    ]
+   },
+   "materials": "paper and crayons, or cushions, boxes and big blocks",
+   "setup": "say: a zib is an animal nobody has seen yet. this one is {zib}",
+   "ask": "say: where should it live, and what does its home need? {how} | when done ask: how does it get food? where is it safe? | things that fit: {must} | how it looks is up to child | then child makes up an animal, and you plan the home",
+   "watch": [
+    {
+     "see": "the place fits what this zib needs",
+     "means": "may be planning from needs, not from a picture in a book",
+     "next": "change one thing: now it cannot see. what do you change?"
+    },
+    {
+     "see": "makes a lovely house that ignores one need",
+     "means": "got lost in the making, or forgot one",
+     "next": "say: the zib comes home, and it is {zib}. does it work?"
+    },
+    {
+     "see": "adds a television or a slide",
+     "means": "that is the fun of it",
+     "next": "say: nice. and where is dinner?"
+    },
+    {
+     "see": "wants the zib to be something else",
+     "means": "is inventing",
+     "next": "take child's zib: ask what it eats and what it fears"
+    }
+   ],
+   "safety": "paper too big to swallow | crayon bits and marker caps: choking risk under 3 or if child mouths things | blocks too big to swallow | no climbing on boxes or furniture"
+  },
+  {
+   "id": "who-lives-there",
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "pickOne",
+   "items": 8,
+   "params": {
+    "sets": [
+     {
+      "id": "only-sea",
+      "yes": [
+       "whale"
+      ],
+      "no": {
+       "duck": "any-water",
+       "frog": "any-water",
+       "cow": "other-place",
+       "camel": "other-place",
+       "cat": "other-place",
+       "bird": "other-place",
+       "dog": "other-place"
+      }
+     },
+     {
+      "id": "digs-in-soil",
+      "yes": [
+       "worm"
+      ],
+      "no": {
+       "snail": "near-the-ground",
+       "duck": "other-place",
+       "whale": "other-place",
+       "cat": "other-place",
+       "cow": "other-place",
+       "fish": "other-place",
+       "bird": "other-place"
+      }
+     },
+     {
+      "id": "carries-shelter",
+      "yes": [
+       "snail"
+      ],
+      "no": {
+       "worm": "near-the-ground",
+       "frog": "other-place",
+       "dog": "other-place",
+       "fish": "other-place",
+       "bird": "other-place",
+       "whale": "other-place",
+       "duck": "other-place",
+       "cow": "other-place",
+       "cat": "other-place"
+      }
+     },
+     {
+      "id": "dry-desert",
+      "yes": [
+       "camel"
+      ],
+      "no": {
+       "whale": "other-place",
+       "duck": "other-place",
+       "fish": "other-place"
+      }
+     },
+     {
+      "id": "builds-nest",
+      "yes": [
+       "bird",
+       "duck"
+      ],
+      "no": {
+       "cow": "other-place",
+       "dog": "other-place",
+       "whale": "other-place",
+       "camel": "other-place",
+       "worm": "other-place",
+       "cat": "other-place"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "a pretend home in a box for a pet": "covered by needs-of-living-things",
+  "where a wild bird or ant finds food": "covered by needs-of-living-things, how does it manage",
+  "matching a white bear to white snow": "can be done by color alone",
+  "the word habitat as a test": "a new word to hear and use; child may show the idea without it",
+  "homes of people": "housing differs and a child may have lost one; animals only"
+ },
+ "lines": {
+  "only-sea": "which one lives in the sea all the time and never comes out on land?",
+  "only-sea.why": "a whale stays in the sea; ducks and frogs come out on land",
+  "digs-in-soil": "which one digs its way through the soil?",
+  "digs-in-soil.why": "an earthworm lives in the soil; a snail creeps along on top",
+  "carries-shelter": "which one carries its shelter on its back?",
+  "carries-shelter.why": "a snail's shell grows on its body, and it pulls itself inside",
+  "dry-desert": "which one can live in a hot, dry desert?",
+  "dry-desert.why": "a camel can go a long time without water",
+  "builds-nest": "which one builds a nest for its eggs?",
+  "builds-nest.why": "many birds build a nest and lay their eggs in it"
+ }
+}

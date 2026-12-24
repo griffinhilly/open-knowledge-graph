@@ -1,0 +1,378 @@
+{
+ "topic": "positional-words",
+ "understand": {
+  "two": "a place word tells where one thing is compared with another",
+  "front": "some things have a front of their own, such as a toy with a face | others do not: then it depends on where you stand",
+  "flip": "the same place can be told from either thing: behind one, in front of the other"
+ },
+ "can": {
+  "front": {
+   "claim": "produce",
+   "does": "puts a thing in front of or behind something that has a face"
+  },
+  "between": {
+   "claim": "produce",
+   "does": "puts something between two others, near or far apart"
+  },
+  "steps": {
+   "claim": "produce",
+   "does": "follows two place directions in one go"
+  },
+  "flip": {
+   "claim": "explain",
+   "does": "tells the same place starting from the other thing"
+  },
+  "tell": {
+   "claim": "produce",
+   "does": "tells a seeker where a thing is with place words"
+  },
+  "pick": {
+   "claim": "recognize",
+   "does": "hears a place word, picks the picture that fits"
+  }
+ },
+ "errors": {
+  "opposite-place": {
+   "looks": "picks above for below, or below for above",
+   "suggests": "may know it is about up and down, not which word is which",
+   "next": "hand above the head, hand below the chin, saying each word"
+  },
+  "another-place": {
+   "looks": "picks a picture with the thing somewhere else",
+   "suggests": "word may be new, or may mean only near",
+   "next": "put a real thing in all the places, say each word"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-is-its-face",
+   "can": "front",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "one": [
+      "in front of"
+     ],
+     "two": [
+      "behind"
+     ],
+     "thing": [
+      "sock",
+      "block",
+      "spoon"
+     ]
+    },
+    "swap": [
+     "one",
+     "two"
+    ]
+   },
+   "materials": "a soft toy with a face | {thing}",
+   "setup": "toy on the floor, turned sideways to child, so its face does not point at child or away | adult keeps hands and eyes still",
+   "ask": "ask child to put the {thing} {one} the toy | take it back | then {two} the toy | right: in front is where its face looks, behind is where its back is",
+   "watch": [
+    {
+     "see": "goes by the face, both times",
+     "means": "may use the toy's own front",
+     "next": "turn the toy round, ask again: what changes?"
+    },
+    {
+     "see": "puts it between self and the toy for in front of",
+     "means": "may go by own view | people do say it that way too",
+     "next": "ask: can the toy see it? where would the toy say in front is?"
+    },
+    {
+     "see": "swaps the two",
+     "means": "words may be mixed up",
+     "next": "child stands in the toy's place: what do you see in front of you?"
+    },
+    {
+     "see": "puts it on the toy, or right beside it",
+     "means": "may hear the words as near",
+     "next": "do it with bodies: stand in front of me, stand behind me"
+    }
+   ],
+   "safety": "{thing} too big to swallow"
+  },
+  {
+   "id": "in-the-gap",
+   "can": "between",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "gap": [
+      "close together",
+      "a big step apart"
+     ]
+    },
+    "rows": [
+     {
+      "a": "shoe",
+      "b": "cup",
+      "c": "sock"
+     },
+     {
+      "a": "book",
+      "b": "pillow",
+      "c": "soft toy"
+     },
+     {
+      "a": "box",
+      "b": "basket",
+      "c": "spoon"
+     }
+    ]
+   },
+   "materials": "a {a} | a {b} | a {c}",
+   "setup": "the {a} and the {b} on the floor, {gap} | adult keeps hands and eyes still",
+   "ask": "ask child to put the {c} between the {a} and the {b} | then adult moves the {b}, so that the {a} and the {b} are both on the same side of the {c} | ask: what about now, where is the {c}? how can we make it between again?",
+   "watch": [
+    {
+     "see": "puts it in the gap, later moves something to make it so again",
+     "means": "may know that between needs one on each side",
+     "next": "ask child to stand between two things"
+    },
+    {
+     "see": "puts it beside one of them, on the outer side",
+     "means": "may hear next to",
+     "next": "one hand on each: between is in here"
+    },
+    {
+     "see": "puts it on top of one",
+     "means": "may be doing the usual thing with it",
+     "next": "say on, then between, moving it each time"
+    },
+    {
+     "see": "says it is still between because it has not moved",
+     "means": "the {c} did not move | the {b} did",
+     "next": "walk a finger from the {a} to the {b}: do we meet the {c} on the way?"
+    }
+   ],
+   "safety": "nothing breakable"
+  },
+  {
+   "id": "two-things-to-do",
+   "can": "steps",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "first": "put the sock behind the chair",
+      "second": "put the cup below the chair",
+      "need": "a chair with space under it, a sock, a cup that does not break"
+     },
+     {
+      "first": "hold the spoon above your head",
+      "second": "put it down beside the box",
+      "need": "a spoon and a box"
+     },
+     {
+      "first": "put the book in front of the chair",
+      "second": "stand behind the chair",
+      "need": "a book, and a chair with room to stand behind it"
+     },
+     {
+      "first": "put the sock between two pillows",
+      "second": "hold your hand above it",
+      "need": "a sock and two pillows"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "things within reach | adult says it once, hands still",
+   "ask": "say: first {first}, then {second} | wait until child is done",
+   "watch": [
+    {
+     "see": "does both as said",
+     "means": "may know the words and hold two steps",
+     "next": "child gives adult two directions"
+    },
+    {
+     "see": "does one and stops",
+     "means": "two may be a lot to remember | says little about the words",
+     "next": "give the missing one alone: does child know it?"
+    },
+    {
+     "see": "goes to the right thing, wrong place",
+     "means": "that place word may be the hard part",
+     "next": "that one alone, then show it and a different place word one after the other"
+    },
+    {
+     "see": "watches adult for a hint",
+     "means": "may be reading face and hands",
+     "next": "stand behind child and say it"
+    }
+   ],
+   "safety": "sturdy chair, no standing on it | nothing breakable"
+  },
+  {
+   "id": "now-start-with-the-other",
+   "can": "flip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "sock",
+      "b": "book",
+      "place": "book on the table, sock lying on top of it",
+      "one": "above",
+      "two": "below",
+      "same": "may keep the word and swap the things, which is common",
+      "samenext": "touch the book, then the sock: did your hand go up or down?"
+     },
+     {
+      "a": "cup",
+      "b": "teddy bear",
+      "place": "teddy bear facing your child, cup behind its back but peeping out",
+      "one": "behind",
+      "two": "in front of",
+      "same": "may keep the word and swap the things, which is common",
+      "samenext": "use bodies: your child stands behind you; where are you?"
+     },
+     {
+      "a": "spoon",
+      "b": "box",
+      "place": "box on the floor, spoon at its side",
+      "one": "beside",
+      "two": "beside",
+      "same": "right here: beside works both ways",
+      "samenext": "try one on top of the other: does it still work both ways?"
+     },
+     {
+      "a": "shoe",
+      "b": "chair",
+      "place": "shoe on the floor under a chair",
+      "one": "below",
+      "two": "above",
+      "same": "may keep the word and swap the things, which is common",
+      "samenext": "touch the shoe, then the chair: did your hand go up or down?"
+     }
+    ]
+   },
+   "materials": "{a} | {b}",
+   "setup": "{place} | child can see both",
+   "ask": "ask: where is the {a}? | then: now start with the {b}. Where is the {b}? | adult may begin the sentence: the {b} is ... | answer: the {a} is {one} the {b}; the {b} is {two} the {a}",
+   "watch": [
+    {
+     "see": "says {two}, or another true word",
+     "means": "may see the place from either thing",
+     "next": "child sets up a new pair"
+    },
+    {
+     "see": "says {one} both times",
+     "means": "{same}",
+     "next": "{samenext}"
+    },
+    {
+     "see": "says there, or points",
+     "means": "may know the place, not the words",
+     "next": "adult says the first half, child the last word"
+    },
+    {
+     "see": "names another true place, such as on the floor",
+     "means": "true | not about these two",
+     "next": "ask: compared with the {a}?"
+    }
+   ],
+   "safety": "nothing breakable"
+  },
+  {
+   "id": "hide-it-and-tell-me",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "a sock",
+      "a shoe"
+     ],
+     "room": [
+      "the bedroom",
+      "the living room"
+     ]
+    }
+   },
+   "materials": "a soft toy or {thing}",
+   "setup": "child hides it in {room} while adult stays in the room and looks away for a count of ten at most, still listening | with a child under 3: keep watching and pretend not to know | adult is the seeker and does only what the words say",
+   "ask": "say: tell me where to look, only with words | if adult is lost: is it above, below, behind, in front, between or beside something?",
+   "watch": [
+    {
+     "see": "uses place words and names a thing nearby",
+     "means": "can put a place into words",
+     "next": "ask for a second clue from the other side"
+    },
+    {
+     "see": "says there, or runs to it",
+     "means": "wants to show | the words are harder",
+     "next": "say: I have to keep my hands on my knees; tell me"
+    },
+    {
+     "see": "names only the thing nearby",
+     "means": "may be halfway there",
+     "next": "go to it and look in the wrong place: here?"
+    },
+    {
+     "see": "says up or down for above or below",
+     "means": "understood | everyday words do the job too",
+     "next": "say it back: yes, above the shelf"
+    }
+   ],
+   "safety": "agree on safe low places | no climbing, no machines, chests or fridges, no cords | clear the floor first"
+  },
+  {
+   "id": "three-places",
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "place",
+   "params": {
+    "words": [
+     "above",
+     "below",
+     "beside"
+    ],
+    "things": [
+     "dog",
+     "hat",
+     "apple"
+    ],
+    "anchors": [
+     "bed",
+     "bicycle",
+     "rock"
+    ]
+   },
+   "items": 9
+  }
+ ],
+ "left_out": {
+  "above and below in depth": "positional-vocabulary-above-below",
+  "beside in depth": "positional-vocabulary-beside",
+  "in front of, behind, between on screen": "no generator yet; a flat picture makes behind hard to judge",
+  "left and right": "left-and-right"
+ }
+}

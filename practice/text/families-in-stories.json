@@ -1,0 +1,190 @@
+{
+ "title": "Families in stories",
+ "intro": "Your child is learning that story families come in many shapes and sizes. What they do for each other tells you a lot about them. They have troubles and arguments, and find ways through some of them. Two families can be different and alike at once.",
+ "errors": {},
+ "tasks": {
+  "how-they-helped": {
+   "title": "Who helped, and how?",
+   "materials": "Three toys or cups to be {names}.",
+   "setup": "Say each name twice as you touch its toy. Tell the story with the toys: \"{story}\"",
+   "say": "Say, \"You make them do it now.\" Then ask, \"How did {one} help?\" Then ask, \"How did {two} help?\" The answers: {one} {did_one}; {two} {did_two}. Showing with the toys counts as much as telling.",
+   "watch": [
+    {
+     "see": "Shows or tells what each one did.",
+     "means": "Your child may be seeing care in what people do.",
+     "next": "Ask, \"What else could they do for {little}?\""
+    },
+    {
+     "see": "Tells about only one of them.",
+     "means": "One helper may fill the story.",
+     "next": "Touch the other toy and ask, \"And this one?\""
+    },
+    {
+     "see": "Mixes up who is who.",
+     "means": "Three names may be a lot.",
+     "next": "Say the names again. Tell it with only two of them."
+    },
+    {
+     "see": "Asks where a mom or a dad is.",
+     "means": "Your child may expect a family they know.",
+     "next": "Say, \"In this story it is these three. Families are not all alike.\""
+    },
+    {
+     "see": "Tells about their own family.",
+     "means": "The story touched something of their own.",
+     "next": "Listen, say thank you and ask nothing more. Go back to the story when your child does."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use toys and things too big to fit in a mouth."
+  },
+  "find-the-helping": {
+   "title": "Find the helping",
+   "materials": "A picture book with more than one person or animal in it, from the library, borrowed or your own.",
+   "setup": "Before your child sees it, find two or three pages that show {find}.",
+   "say": "Read or tell the book. Stop at one of those pages. Say, \"Show me {find}.\" Then ask, \"What are they doing?\" Nobody has to be called a mother, father or anything else.",
+   "watch": [
+    {
+     "see": "Points and tells what they do.",
+     "means": "Your child may see it in the picture.",
+     "next": "Turn to another page and ask, \"Who is it here?\""
+    },
+    {
+     "see": "Points and says nothing.",
+     "means": "Your child found it. The words can come later.",
+     "next": "Say what you see them doing, and go on."
+    },
+    {
+     "see": "Points to someone you did not think of.",
+     "means": "There can be more than one.",
+     "next": "Ask, \"What are they doing?\""
+    },
+    {
+     "see": "Tells about their own family.",
+     "means": "The story touched something of their own.",
+     "next": "Listen, say thank you and ask nothing more. Go back to the story when your child does."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ]
+  },
+  "how-did-they-sort-it-out": {
+   "title": "How did they fix it?",
+   "materials": "Nothing needed.",
+   "setup": "Tell it once: \"{story}\"",
+   "say": "Ask, \"What went wrong?\" Then ask, \"What did they do about it?\" What went wrong: {wrong}. What they did: {fixed}. Last, ask, \"What else could they have tried?\" Many answers fit.",
+   "watch": [
+    {
+     "see": "Tells the trouble and what they did.",
+     "means": "Your child may be following how one led to the other.",
+     "next": "Ask, \"How do you think they felt after?\""
+    },
+    {
+     "see": "Tells only the end.",
+     "means": "The end is easiest to keep.",
+     "next": "Ask, \"Why did they need to do that?\""
+    },
+    {
+     "see": "Says someone was bad.",
+     "means": "Your child may be looking for who is to blame.",
+     "next": "Say, \"That went wrong. Then what did they do?\""
+    },
+    {
+     "see": "Has a better idea than the family.",
+     "means": "Your child is thinking inside the story.",
+     "next": "Tell it again with that idea in it."
+    },
+    {
+     "see": "Tells about their own family.",
+     "means": "The story touched something of their own.",
+     "next": "Listen, say thank you and ask nothing more. Go back to the story when your child does."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ]
+  },
+  "two-story-families": {
+   "title": "Two story families",
+   "materials": "Two cups, one for each family.",
+   "setup": "Touch one cup and say, \"{a}\" Touch the other and say, \"{b}\"",
+   "say": "Ask, \"What is the same about them?\" Then ask, \"What is different?\" The same: {same}. Different, for example: {diff}. Other true answers count. Keep to these two families, and do not ask about your child's own.",
+   "watch": [
+    {
+     "see": "Finds one thing alike and one different.",
+     "means": "Your child may hold two families in mind at once.",
+     "next": "Ask, \"What would they do if they met?\""
+    },
+    {
+     "see": "Finds only what is different.",
+     "means": "Differences show more easily.",
+     "next": "Ask, \"What do they both do?\""
+    },
+    {
+     "see": "Says one is not a real family.",
+     "means": "Your child may expect families to be like the ones they know.",
+     "next": "Say, \"They look after each other. In this story they are a family.\""
+    },
+    {
+     "see": "Says which one they like better.",
+     "means": "It is taste, and no mistake.",
+     "next": "Say yours. Then ask about something they both do."
+    },
+    {
+     "see": "Tells about their own family.",
+     "means": "The story touched something of their own.",
+     "next": "Listen, say thank you and ask nothing more. Go back to the story when your child does."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ]
+  },
+  "a-family-of-spoons": {
+   "title": "A family of spoons",
+   "materials": "You need {things}.",
+   "setup": "Put them in a heap. Play along and let your child lead.",
+   "say": "Say, \"These want to be in a story. Who is in this family?\" Any number and any mix will do. Then say, \"{event}. What do they do?\" Do not ask whether it is your child's own family.",
+   "watch": [
+    {
+     "see": "Makes a family and plays it.",
+     "means": "It is your child's own story.",
+     "next": "Be one of them and do what your child tells you."
+    },
+    {
+     "see": "Lines them up by size or color.",
+     "means": "That is another good game.",
+     "next": "Ask one of them, \"Who are you?\""
+    },
+    {
+     "see": "Leaves someone out, or says someone has gone.",
+     "means": "It may be a story, or it may be more.",
+     "next": "Follow the play. Ask nothing about home."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use things too big to fit in a mouth, and nothing sharp or breakable.",
+   "values": {
+    "it is raining and they are all indoors": "It is raining and they are all indoors",
+    "there is only one pancake left": "There is only one pancake left",
+    "the smallest one has a big idea": "The smallest one has a big idea",
+    "something bumps in the cupboard": "Something bumps in the cupboard"
+   }
+  }
+ }
+}

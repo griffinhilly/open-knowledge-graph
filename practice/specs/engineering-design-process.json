@@ -1,0 +1,568 @@
+{
+ "topic": "engineering-design-process",
+ "understand": {
+  "steps": "ask, imagine, plan, create, improve: five names for things designers do; other books have other names and other numbers of steps",
+  "loop": "they go back and forth; a test can send you back to any step",
+  "ask": "asking comes before building: who needs it, what must it do, what are the limits?",
+  "many": "several ideas before one; the first idea is seldom the only good one",
+  "test": "a test shows where it is weak; a failed test is news, not a bad mark",
+  "one": "change one thing, then test in the same way; or you do not know what helped"
+ },
+ "can": {
+  "step": {
+   "claim": "recognize",
+   "does": "tells what a designer is doing now"
+  },
+  "next": {
+   "claim": "explain",
+   "does": "says what to do next, and why"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds, tests, changes one thing and tests again"
+  },
+  "ideas": {
+   "claim": "produce",
+   "does": "makes many ideas and chooses by what is needed"
+  },
+  "tell": {
+   "claim": "transfer",
+   "does": "tells the loop in a story of their own"
+  }
+ },
+ "errors": {
+  "mixes-two-steps": {
+   "looks": "takes one step for another",
+   "suggests": "the steps lie close together, and real people jump between them",
+   "next": "ask: do they want to find out, think up, decide or check?"
+  },
+  "plans-or-ideas": {
+   "looks": "takes collecting ideas for choosing, or the other way round",
+   "suggests": "may think that an idea is already a plan",
+   "next": "ask: are there still many, or is one chosen?"
+  },
+  "starts-over": {
+   "looks": "throws the whole thing away",
+   "suggests": "may think that a failure spoils all of it",
+   "next": "ask: which part did its job?"
+  },
+  "skips-asking": {
+   "looks": "goes on without asking who needs what",
+   "suggests": "may think that the problem is plain",
+   "next": "ask: who will use it, and what do they say?"
+  },
+  "first-idea-wins": {
+   "looks": "stays with the first idea",
+   "suggests": "very common, with grown-ups too",
+   "next": "ask: what are two quite different ways?"
+  },
+  "many-changes": {
+   "looks": "draws a conclusion from many changes at once",
+   "suggests": "may not see that each change counts",
+   "next": "ask: which of them helped? how do you know?"
+  },
+  "unfair-test": {
+   "looks": "compares two tests that were not alike",
+   "suggests": "may look only at the result",
+   "next": "ask: what was different in the two tests?"
+  },
+  "does-not-test": {
+   "looks": "takes it as finished without a real test",
+   "suggests": "may be glad that it stands",
+   "next": "ask: what must it do on its worst day?"
+  }
+ },
+ "lines": {
+  "step": "what are these people doing right now?",
+  "step.ask": "they find out who needs it, what it must do and which limits there are",
+  "step.idea": "they collect ideas; nothing is chosen yet",
+  "step.plan": "one idea is chosen, and they settle how to make it",
+  "step.test": "something is built already; they try it out or mend a weak place",
+  "next.handle": "what is a good next step?",
+  "next.handle.why": "the bag did its job; the test showed one weak place | mend that place and test again",
+  "next.three": "what do they know now?",
+  "next.three.why": "three things changed at once | one change and one test at a time would tell",
+  "next.dog": "which step was left out?",
+  "next.dog.why": "the bed may be built very well | it solves the problem of another dog",
+  "next.cut": "what might she miss?",
+  "next.cut.why": "the first idea can be good | with three ideas she can compare",
+  "next.boat": "what now?",
+  "next.boat.why": "floating empty is not the job | test the job itself",
+  "next.aunt": "where do they go back to?",
+  "next.aunt.why": "it does what the plan said, but the plan missed something | maybe she needs wheels, or two small baskets",
+  "next.card": "what is the cardboard chair for?",
+  "next.card.why": "a first model is called a prototype | cardboard is quick to change, wood is not",
+  "next.drop": "whose box is better?",
+  "next.drop.why": "the stairs are higher than the table | same height, same egg, then compare",
+  "next.tower": "what helps most now?",
+  "next.tower.why": "the place that gave way first is the clue | mend that place, then test again"
+ },
+ "tasks": [
+  {
+   "id": "what-are-they-doing",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "step",
+    "groups": {
+     "ask": "Asking: what is needed?",
+     "idea": "Imagining: what could we do?",
+     "plan": "Planning: how will we do it?",
+     "test": "Improving: does it work, what must change?"
+    },
+    "items": [
+     {
+      "t": "Grandpa shows what is hard about his old jar opener",
+      "g": "ask",
+      "e": {
+       "idea": "mixes-two-steps",
+       "plan": "mixes-two-steps",
+       "test": "mixes-two-steps"
+      }
+     },
+     {
+      "t": "They measure the door that the box has to go through",
+      "g": "ask",
+      "e": {
+       "idea": "mixes-two-steps",
+       "plan": "mixes-two-steps",
+       "test": "mixes-two-steps"
+      }
+     },
+     {
+      "t": "They find out how much money there is",
+      "g": "ask",
+      "e": {
+       "idea": "mixes-two-steps",
+       "plan": "mixes-two-steps",
+       "test": "mixes-two-steps"
+      }
+     },
+     {
+      "t": "They watch where the lunch bags fall down",
+      "g": "ask",
+      "e": {
+       "idea": "mixes-two-steps",
+       "plan": "mixes-two-steps",
+       "test": "mixes-two-steps"
+      }
+     },
+     {
+      "t": "A bus driver tells what goes wrong on rainy days",
+      "g": "ask",
+      "e": {
+       "idea": "mixes-two-steps",
+       "plan": "mixes-two-steps",
+       "test": "mixes-two-steps"
+      }
+     },
+     {
+      "t": "A page fills up with eight quick sketches",
+      "g": "idea",
+      "e": {
+       "ask": "mixes-two-steps",
+       "plan": "plans-or-ideas",
+       "test": "mixes-two-steps"
+      }
+     },
+     {
+      "t": "A silly thought goes on the list beside the clever ones",
+      "g": "idea",
+      "e": {
+       "ask": "mixes-two-steps",
+       "plan": "plans-or-ideas",
+       "test": "mixes-two-steps"
+      }
+     },
+     {
+      "t": "They wonder: what if the box could fold, float or hang?",
+      "g": "idea",
+      "e": {
+       "ask": "mixes-two-steps",
+       "plan": "plans-or-ideas",
+       "test": "mixes-two-steps"
+      }
+     },
+     {
+      "t": "Magnets? Wheels? A string? They write all of it down",
+      "g": "idea",
+      "e": {
+       "ask": "mixes-two-steps",
+       "plan": "plans-or-ideas",
+       "test": "mixes-two-steps"
+      }
+     },
+     {
+      "t": "Ten sticky notes, and still no favorite",
+      "g": "idea",
+      "e": {
+       "ask": "mixes-two-steps",
+       "plan": "plans-or-ideas",
+       "test": "mixes-two-steps"
+      }
+     },
+     {
+      "t": "They pick one sketch and write the sizes on it",
+      "g": "plan",
+      "e": {
+       "ask": "mixes-two-steps",
+       "idea": "plans-or-ideas",
+       "test": "mixes-two-steps"
+      }
+     },
+     {
+      "t": "They list what to buy: tape, two boxes, a cork",
+      "g": "plan",
+      "e": {
+       "ask": "mixes-two-steps",
+       "idea": "plans-or-ideas",
+       "test": "mixes-two-steps"
+      }
+     },
+     {
+      "t": "They settle who cuts and who glues",
+      "g": "plan",
+      "e": {
+       "ask": "mixes-two-steps",
+       "idea": "plans-or-ideas",
+       "test": "mixes-two-steps"
+      }
+     },
+     {
+      "t": "They draw the chosen box from the side, with numbers",
+      "g": "plan",
+      "e": {
+       "ask": "mixes-two-steps",
+       "idea": "plans-or-ideas",
+       "test": "mixes-two-steps"
+      }
+     },
+     {
+      "t": "They compare three sketches and keep the cheapest one",
+      "g": "plan",
+      "e": {
+       "ask": "mixes-two-steps",
+       "idea": "plans-or-ideas",
+       "test": "mixes-two-steps"
+      }
+     },
+     {
+      "t": "The lid pops open, so it gets a longer flap",
+      "g": "test",
+      "e": {
+       "ask": "mixes-two-steps",
+       "idea": "mixes-two-steps",
+       "plan": "mixes-two-steps"
+      }
+     },
+     {
+      "t": "They load the bridge again, now with one brace more",
+      "g": "test",
+      "e": {
+       "ask": "mixes-two-steps",
+       "idea": "mixes-two-steps",
+       "plan": "mixes-two-steps"
+      }
+     },
+     {
+      "t": "They shake the full box to see if the eggs survive",
+      "g": "test",
+      "e": {
+       "ask": "mixes-two-steps",
+       "idea": "mixes-two-steps",
+       "plan": "mixes-two-steps"
+      }
+     },
+     {
+      "t": "The handle tore, so string takes the place of tape",
+      "g": "test",
+      "e": {
+       "ask": "mixes-two-steps",
+       "idea": "mixes-two-steps",
+       "plan": "mixes-two-steps"
+      }
+     },
+     {
+      "t": "They count how many books it holds before it bends",
+      "g": "test",
+      "e": {
+       "ask": "mixes-two-steps",
+       "idea": "mixes-two-steps",
+       "plan": "mixes-two-steps"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-would-you-do-next",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "next",
+    "items": [
+     {
+      "id": "handle",
+      "show": "The bag holds all the books, but its handle rips off.",
+      "a": "Change the handle and test again",
+      "no": {
+       "Throw the bag away": "starts-over",
+       "Sell it as it is": "does-not-test"
+      }
+     },
+     {
+      "id": "three",
+      "show": "They made the walls thicker, the roof lighter and the door smaller. Now the birdhouse stays dry.",
+      "a": "That something helped, but not which change",
+      "no": {
+       "All three of the changes helped": "many-changes",
+       "The last change is the one that did it": "many-changes"
+      }
+     },
+     {
+      "id": "dog",
+      "show": "The dog bed is ready. The dog does not fit in.",
+      "a": "Asking how big the dog is",
+      "no": {
+       "Painting it in the color of the dog": "skips-asking",
+       "Looking for much stronger wood to build it from": "skips-asking"
+      }
+     },
+     {
+      "id": "cut",
+      "show": "Mia has one idea and starts to cut at once.",
+      "a": "A better idea that nobody has had yet",
+      "no": {
+       "Nothing, first ideas are best": "first-idea-wins",
+       "The right color of paper": "mixes-two-steps"
+      }
+     },
+     {
+      "id": "boat",
+      "show": "A boat has to carry ten crayons. It floats well while it is empty.",
+      "a": "Put ten crayons in",
+      "no": {
+       "Call it finished, since it floats": "does-not-test",
+       "Build a second boat that is just like it": "does-not-test"
+      }
+     },
+     {
+      "id": "aunt",
+      "show": "The basket holds ten books. Aunt Lo cannot lift it when it is full.",
+      "a": "To asking what she needs",
+      "no": {
+       "To making it hold twenty": "skips-asking",
+       "Nowhere, since it holds the ten books as planned": "does-not-test"
+      }
+     },
+     {
+      "id": "card",
+      "show": "Before they build a chair of wood, they build a small one of cardboard.",
+      "a": "To find mistakes while they are cheap",
+      "no": {
+       "To have a second chair": "mixes-two-steps",
+       "To skip the test": "does-not-test"
+      }
+     },
+     {
+      "id": "drop",
+      "show": "Ben drops his egg box from a table. It holds. Ana drops hers from the stairs. It breaks.",
+      "a": "Nobody can say yet",
+      "no": {
+       "Ben has the better one, because it did not break": "unfair-test",
+       "Ana’s": "unfair-test"
+      }
+     },
+     {
+      "id": "tower",
+      "show": "The tower should hold ten books. It falls at four.",
+      "a": "Seeing where it gave way first",
+      "no": {
+       "Writing four in the plan in place of ten": "does-not-test",
+       "Building it all again": "starts-over"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-rounds",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "a boat made of a piece of foil as big as your child’s spread hand, to carry crayons",
+      "test": "float it in a bowl of water and add one crayon at a time, until water comes in or it tips; no crayons left: go on with teaspoons",
+      "score": "the number of crayons and spoons",
+      "hint": "a wide, flat bottom with walls carries more than a deep, narrow one"
+     },
+     {
+      "job": "a paper glider that lands on a pillow",
+      "test": "three throws from the same line to the same pillow",
+      "score": "how many throws land on it",
+      "hint": "a paper clip at the nose, or the back edge bent up a little"
+     },
+     {
+      "job": "a paper seed that takes long to fall",
+      "test": "stand on the floor, hold it up high beside a plain strip of the same paper and let both go together, three times; then race each new seed against the one before",
+      "score": "how many times out of three the new one lands last",
+      "hint": "longer or wider wings; if it tumbles and does not spin, a small fold at the bottom"
+     }
+    ]
+   },
+   "materials": "paper or foil for {job} | a pencil and a sheet with three lines: round, what we changed, result",
+   "setup": "the job: {job} | settle the test first: {test}",
+   "ask": "your child draws two ideas and picks one | build, test, write the score: {score} | ask: what went wrong or was weak? | one change only, then the same test | a third round | if stuck: {hint} | ask: which round taught you the most? where in the loop did you go back to?",
+   "watch": [
+    {
+     "see": "changes the weak place and tests in the same way",
+     "means": "uses the test as a clue",
+     "next": "ask: what would you try in round four?"
+    },
+    {
+     "see": "the second round is worse",
+     "means": "happens all the time; it is news too",
+     "next": "ask: what do we know now that we did not know before?"
+    },
+    {
+     "see": "starts all over",
+     "means": "may think that one failure spoils all",
+     "next": "ask: which part did its job?"
+    },
+    {
+     "see": "wants to stop after one good round",
+     "means": "glad that it works",
+     "next": "say: one more, just to see if it can do better; or stop here, that is fine"
+    }
+   ],
+   "safety": "bowl of water: stay beside it, empty it at once after, wipe wet floors | foil edges: fold them in | glider: never toward a face, soft nose | feet on the floor, no climbing to drop things | crayon bits and clips: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "ten-ideas-first",
+   "can": "ideas",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "trouble": "pencils roll off the desk",
+      "need": "costs nothing; the pencils stay easy to grab"
+     },
+     {
+      "trouble": "a cookbook closes while somebody cooks",
+      "need": "the page can be read; it is quick to turn the page"
+     },
+     {
+      "trouble": "wet gloves are still wet the next morning",
+      "need": "no heater, no flame; it fits beside the door"
+     }
+    ]
+   },
+   "materials": "ten small pieces of paper | a pencil",
+   "setup": "the trouble: {trouble}",
+   "ask": "one idea on each piece, a few words or a tiny sketch; you two take turns | rule: nobody says good or bad until there are ten | silly ones count; one must be quite impossible | now read what is needed: {need} | put aside what does not fit | choose one and say why; may two be joined? | ask: at which number did the best one come?",
+   "watch": [
+    {
+     "see": "ideas really differ",
+     "means": "looks at the trouble from many sides",
+     "next": "ask: which two are most unlike?"
+    },
+    {
+     "see": "ten small changes of one idea",
+     "means": "stuck on the first",
+     "next": "say: now one without any thing to build; now one with a string"
+    },
+    {
+     "see": "judges at once",
+     "means": "a habit of most of us",
+     "next": "say: later; first ten"
+    },
+    {
+     "see": "runs dry at five",
+     "means": "normal; good ones often come after the gap",
+     "next": "offer a silly one yourself"
+    }
+   ],
+   "safety": "ideas on paper only; building it comes later, with a grown-up for anything sharp or hot | pencils and pens: point down when walking about"
+  },
+  {
+   "id": "the-story-of-a-failure",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "person": "a friend whose tower fell and who says: I am bad at this"
+     },
+     {
+      "person": "a grandparent on the phone who asks why you build the same thing three times"
+     },
+     {
+      "person": "a small robot that thinks a plan is always right the first time"
+     }
+    ]
+   },
+   "materials": "none; a drawing helps",
+   "setup": "you play {person}",
+   "ask": "your child tells you about something that did not work at first: their own, or one they make up | it must have: who needed it, what went wrong, what they found out, what they changed | you ask as {person} would: and why did you not do it right at once? | at the end ask: could the story go round once more?",
+   "watch": [
+    {
+     "see": "the failure tells what to change",
+     "means": "has the idea of the loop",
+     "next": "ask: what if nobody had tested it?"
+    },
+    {
+     "see": "in the story it works at once by magic",
+     "means": "knows how stories end",
+     "next": "ask: what did they see that gave them the idea?"
+    },
+    {
+     "see": "says somebody was stupid",
+     "means": "mixes up the thing and the person",
+     "next": "say: the tower fell; the builder found something out"
+    },
+    {
+     "see": "does not want to tell of an own failure",
+     "means": "may sting",
+     "next": "make one up about a penguin"
+    }
+   ],
+   "safety": "no pressing for a story that hurts; made up is just as good"
+  }
+ ],
+ "left_out": {
+  "putting the five steps in order": "real design jumps back and forth; no order game",
+  "create as a group in the game": "easy to see",
+  "secrets of a customer": "what-is-engineering"
+ },
+ "sources": [
+  "https://www.nextgenscience.org/pe/3-5-ets1-1-engineering-design",
+  "https://peer.asee.org/41711.pdf (summary only: many children keep the first idea and learn little from a failed test)",
+  "https://peer.asee.org/eliciting-informed-designer-patterns-from-elementary-students-with-open-ended-problems-fundamental.pdf (summary only)"
+ ]
+}

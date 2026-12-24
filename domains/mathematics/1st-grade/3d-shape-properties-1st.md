@@ -26,10 +26,20 @@ status: validated
 # Properties of 3D Shapes
 
 ## Core Idea
-3D shapes have length, width, and depth. A cube has 6 square faces and sits flat; a sphere is round and rolls. A rectangular prism has 6 faces (often rectangles). Recognizing these shapes in the world (boxes, balls, cans) makes geometry meaningful.
+3D shapes have length, width, and depth. A cube has 6 square faces and sits flat; a sphere is round and rolls. A rectangular prism, such as a cereal box, has 6 faces, all rectangles. A square counts as a special rectangle, so a cube is a special rectangular prism. Recognizing these shapes in the world (boxes, balls, cans) makes geometry meaningful.
 
 ## How It's Best Learned
-Gather real objects: a cereal box, a ball, a soup can, a party hat and a number cube. Let the learner test each one on a tilted board and sort them into "rolls," "slides," and "does both." Then ask them to touch the flat faces and the curved surfaces of each object. The sort shows that curved surfaces roll and flat faces slide or stand.
+Get a ball, a full unopened can, a closed box and a paper cone. You roll, tape and cut the cone, with the scissors out of reach, and close its wide end with a paper circle.
+
+1. Let your child run a hand over each: flat face, curved side, point.
+2. Put one book under one end of a tray on the floor. Guess what each thing will do, standing and lying, then let go gently. A can stands on its end and rolls on its side.
+3. Stack them. Which can carry another? The cone can only go on top, since nothing stands on its point.
+4. Draw around one face of a box and look for the face that fits the same outline. A cereal box has three matching pairs. On a cube all six match.
+5. Talk in rules. Does everything with a flat face stay put? Find one that breaks the rule.
+
+Each time ask, "Which part makes it do that?" If your child is stuck, use only the ball and the box: touch, guess, test. Then add the can.
+
+Use a full can with no sharp edges, and mind toes. Keep fingers and feet clear of the low end. Keep the tower short and use gentle hands. Keep the cone point away from eyes. Use things too big to swallow. Cardboard edges can scratch. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.
 
 ## Common Misconceptions
 - A cube and a box are different kinds of shapes. (A cube is a special rectangular prism. Both have 6 faces, 12 edges and 8 vertices, and a cube's faces are all equal squares.)
@@ -43,11 +53,11 @@ Gather real objects: a cereal box, a ball, a soup can, a party hat and a number 
   type: multiple-choice
   options:
     - "Both roll, because they are both three-dimensional shapes"
-    - "The cylinder rolls because it has a curved surface; the cube slides or stops because all its faces are flat"
+    - "The cylinder, because its side is curved; the cube's faces are all flat"
     - "The cube rolls because it has more edges than the cylinder"
-    - "It depends on the size of each shape, not on their surfaces"
+    - "It depends only on the size of each shape, not on whether its surfaces are curved"
   answer: 1
-  explanation: "Whether a shape rolls is determined by whether it has curved surfaces. The cylinder's curved side allows it to roll smoothly along that surface. The cube has only flat square faces — it can slide but cannot roll. Connecting a shape's physical behavior to its geometric properties (flat vs. curved surfaces) is the core insight of this topic."
+  explanation: "Whether a shape rolls is determined by whether it has curved surfaces. The cylinder's curved side allows it to roll smoothly along that surface. The cube has only flat square faces, so it slides or stays. On a steep ramp it may tip over from one face to the next, which is not smooth rolling. Connecting a shape's physical behavior to its geometric properties (flat vs. curved surfaces) is the core insight of this topic."
 
 - question: "How many faces does a rectangular prism have, and what shape are they?"
   type: multiple-choice
@@ -67,11 +77,11 @@ Gather real objects: a cereal box, a ball, a soup can, a party hat and a number 
 - question: "A sphere has one flat circular face on the bottom and one curved surface wrapping around the rest."
   type: true-false
   answer: false
-  explanation: "A sphere has no flat faces at all. It has one continuous curved surface that wraps completely around — zero flat faces, zero edges, zero vertices. This is exactly why it rolls in any direction: there is no flat face to stop it. The shape being described (one flat face + one curved surface) is actually a hemisphere, not a sphere."
+  explanation: "A sphere has no flat faces at all. It has one continuous curved surface that wraps completely around — zero flat faces, zero edges, zero vertices. This is exactly why it rolls in any direction: there is no flat face to stop it. The description of one flat face and one curved surface fits a hemisphere (half a ball), and a closed cone has one flat round face and one curved surface too."
 
 - question: "A classmate says a cylinder and a cube are both 'box-shaped' and should behave the same way. How would you explain why they behave differently?"
   type: short-answer
-  answer: "A cylinder has a curved surface on its side, which allows it to roll. A cube has only flat square faces with no curved surfaces, so it cannot roll — it can only slide. Flat versus curved surfaces determine how a shape behaves in the physical world."
+  answer: "A cylinder has a curved surface on its side, which allows it to roll. A cube has only flat square faces and no curved surface, so it does not roll smoothly. It slides, stays or tips over. Flat versus curved surfaces determine how a shape behaves in the physical world."
   explanation: "The distinction between flat and curved surfaces is the core geometric insight connecting classification to real-world behavior. A cube can slide along any of its flat faces; a cylinder rolls on its curved side and stands on its flat circular faces. This difference flows directly from the geometry, making abstract shape properties meaningful and observable."
 ```
 
@@ -81,7 +91,7 @@ You already know how to recognize 3D shapes by their names — a cube, a sphere,
 
 Every 3D shape is made up of parts. The flat parts that you can touch are called **faces**. The lines where two faces meet are called **edges**. The pointy corners where edges meet are called **vertices** (one corner is a vertex). A cube has 6 faces, 12 edges, and 8 vertices — and all the faces are squares, so every face looks exactly the same. A rectangular prism is like a cereal box: it also has 6 faces and 12 edges and 8 vertices, but the faces can be rectangles of different sizes. Compare a cube to a cereal box and you can see they are actually the same kind of shape, just with different proportions.
 
-Some shapes have no flat faces at all. A **sphere** (like a ball) has one curved surface that goes all the way around — no edges, no vertices, no flat faces. That's why it rolls in any direction: there's no flat part to stop it. A **cylinder** (like a soup can) has two flat circular faces on top and bottom, and one curved surface wrapping around the middle. It rolls on its curved side but stands up flat on its circular faces. A **cone** (like an ice cream cone) has one flat circular face on the bottom, one curved surface, and one pointy vertex at the top. Thinking about flat versus curved parts helps you predict how each shape behaves in the real world.
+Some shapes have no flat faces at all. A **sphere** (like a ball) has one curved surface that goes all the way around — no edges, no vertices, no flat faces. That's why it rolls in any direction: there's no flat part to stop it. A **cylinder** (like a soup can) has two flat circular faces on top and bottom, and one curved surface wrapping around the middle. It rolls on its curved side but stands up flat on its circular faces. A closed **cone** has one flat circular face, one curved surface and one point. An ice cream cone has this shape, though its wide end is open, and we hold it point down. Thinking about flat versus curved parts helps you predict how each shape behaves in the real world.
 
-You can find 3D shapes everywhere you look. A cereal box is a rectangular prism. An orange is a sphere. A can of soup is a cylinder. A party hat is a cone. A die (for a board game) is a cube. Next time you pick up an object, ask yourself: how many flat faces does it have? Are any of them the same shape and size? Does it have curved parts? Does it roll or slide or stay still? Asking these questions is how mathematicians think about shapes — not just naming them, but understanding what makes them different from each other.
+You can find 3D shapes everywhere you look. A cereal box is a rectangular prism. An orange is close to a sphere. A can of soup is close to a cylinder. A party hat has the shape of a cone, open at the wide end. A die (for a board game) is a cube. Next time you pick up an object, ask yourself: how many flat faces does it have? Are any of them the same shape and size? Does it have curved parts? Does it roll or slide or stay still? Asking these questions is how mathematicians think about shapes — not just naming them, but understanding what makes them different from each other.
 

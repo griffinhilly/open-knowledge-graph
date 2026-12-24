@@ -1,0 +1,151 @@
+{
+ "title": "Special keys",
+ "intro": "Learning which keys are held, which stay on and which are tapped, and how to move around without the mouse.",
+ "errors": {
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Do two together, and say the reason aloud each time."
+  },
+  "mixes-up-near-ones": {
+   "means": "Two keys that sit close, or do similar jobs, may be mixed up.",
+   "next": "Try both on a practice line and compare."
+  },
+  "does-not-know-it-yet": {
+   "means": "This key may be new.",
+   "next": "Find the key on your keyboard and try it on a practice page."
+  },
+  "takes-a-held-key-for-a-tapped-one": {
+   "means": "The learner may not have used this key together with another one.",
+   "next": "Press it alone and look. Mostly nothing happens."
+  },
+  "takes-a-switch-for-another-key": {
+   "means": "The word Lock is easy to miss.",
+   "next": "Look together for a small light while it is on."
+  }
+ },
+ "lines": {
+  "job": "Which key does this, on a Windows keyboard? Tap one. Then tap the check mark.",
+  "job.tab": "Tab goes on to the next box.",
+  "job.back": "Backspace erases what is before the blinking line.",
+  "job.del": "Delete erases what is after the blinking line.",
+  "job.esc": "Esc closes the menu without choosing.",
+  "job.home": "Home jumps to the start of the line.",
+  "job.end": "End jumps to the end of the line.",
+  "job.pagedown": "Page Down moves a whole screen down at once.",
+  "job.left": "An arrow key only moves. It erases nothing.",
+  "job.enter": "Enter begins a new paragraph.",
+  "job.shift": "You hold Shift down while you type the letter.",
+  "job.caps": "Caps Lock stays on until you press it again.",
+  "way": "How is this key mostly used? Tap one. Then tap the check mark.",
+  "way.hold": "You hold it down while you press another key.",
+  "way.stay": "You press it once. It stays on until you press it again.",
+  "way.tap": "You tap it alone, and it does its job at once."
+ },
+ "words": {
+  "Jump to the end of the line": "Jump to after the last letter of the line",
+  "Move down a whole screen at once": "Jump one screenful further on at once",
+  "Make all letters capital until you press it again": "Make every letter big until you press it again"
+ },
+ "tasks": {
+  "which-key-does-it": {
+   "title": "Which key does it",
+   "about": "This checks whether the learner can name the key for a job on a Windows keyboard."
+  },
+  "hold-switch-or-tap": {
+   "title": "Hold, stay on, tap",
+   "about": "This checks whether the learner can tell held, switched and tapped keys apart."
+  },
+  "hands-off-the-mouse": {
+   "title": "Hands off the mouse",
+   "materials": "A computer and an empty practice page in a writing program.",
+   "setup": "Put the mouse out of reach, or cover the touchpad with paper.",
+   "say": "The learner does this with keys alone: {task}. Before each step ask: \"Which key would do it?\" If stuck, help: {keys}. At the end ask: \"Which key saved you the most way? When would the mouse have been better?\"",
+   "watch": [
+    {
+     "see": "Tries a key and looks at what it did.",
+     "means": "Learns the keys by testing.",
+     "next": "Ask for a second way to do the same."
+    },
+    {
+     "see": "Presses an arrow many times.",
+     "means": "That works.",
+     "next": "Ask: \"Is there a key that jumps?\""
+    },
+    {
+     "see": "Presses Tab in plain text and gets a gap.",
+     "means": "Tab does that in text, and moves on in tables and forms.",
+     "next": "It is a good finding. Backspace takes it out."
+    },
+    {
+     "see": "Wants the mouse back.",
+     "means": "Some things are really quicker with it.",
+     "next": "That is a true answer. Finish this one thing."
+    }
+   ],
+   "safety": "Keep a loose hand, a straight wrist and the elbow close to the body. Stop and rest if a hand, wrist or arm hurts. Use made-up text only.",
+   "values": {
+    "Tab to the next box, Shift and Tab back; after the last box, Tab may add a new row": "Tab goes to the next box, and Shift and Tab goes back. After the last box, Tab may add a new row",
+    "Up and Down arrows; Home and End; on a Mac Command with Left or Right arrow; on a Chromebook Launcher with Left or Right arrow": "the Up and Down arrows, and Home and End. On a Mac use Command with the Left or Right arrow, on a Chromebook Launcher with the Left or Right arrow",
+    "arrows; with Ctrl they jump a word on Windows and a Chromebook, with Option on a Mac; then Backspace": "the arrows. With Ctrl they jump a word on Windows and a Chromebook, with Option on a Mac. Then use Backspace"
+   }
+  },
+  "what-does-esc-do": {
+   "title": "What does Esc do",
+   "materials": "A computer and a practice file.",
+   "setup": "Do this first: {open}. Then stop, hands off.",
+   "say": "Ask: \"What will Esc do now?\" Press Esc once and look. The answer: {after}. Then type three words on a practice page and press Esc. Ask: \"Are they gone? Why not?\" Answer: Esc closes or stops something. It does not undo and does not save.",
+   "watch": [
+    {
+     "see": "Says it closes the thing in front.",
+     "means": "May have the rule.",
+     "next": "Find a place where Esc does nothing, a plain page for example."
+    },
+    {
+     "see": "Expects Esc to undo.",
+     "means": "May mix up stop and go back.",
+     "next": "Use Undo: Ctrl and Z, or on a Mac Command and Z."
+    },
+    {
+     "see": "Something else happens.",
+     "means": "Programs differ a little.",
+     "next": "Write it down. That is a finding too."
+    },
+    {
+     "see": "Presses Esc many times.",
+     "means": "It feels safe, and mostly is.",
+     "next": "Ask: \"What did the first press do?\""
+    }
+   ],
+   "safety": "Use no real forms: Esc in the middle of a form or a call can lose what you typed."
+  },
+  "another-keyboard": {
+   "title": "Another keyboard",
+   "materials": "Two different keyboards, or one keyboard and a picture of another in a book or online shop.",
+   "setup": "Choose this job: {job}.",
+   "say": "Ask: \"Which key does it on your keyboard? Try it.\" Then ask: \"How would you do it on the other one?\" Look at which keys it has and lacks. Answers: Windows: {win}. Mac: {mac}. Chromebook: {chrome}. Ask: \"At a strange keyboard, how would you find out?\"",
+   "watch": [
+    {
+     "see": "Looks for the job, not for the same name.",
+     "means": "May carry the idea over.",
+     "next": "Ask: \"Which keys are the same everywhere?\""
+    },
+    {
+     "see": "Says Delete on a Mac is broken.",
+     "means": "On a Mac the key called Delete takes away what is before the line.",
+     "next": "Say: \"It does the work of Backspace.\""
+    },
+    {
+     "see": "Says it cannot be done there.",
+     "means": "The key may be missing, but the job rarely is.",
+     "next": "Look in the maker's help, or try the arrow keys."
+    },
+    {
+     "see": "Names a way not listed.",
+     "means": "There is often more than one.",
+     "next": "Try it."
+    }
+   ],
+   "safety": "On a machine that belongs to somebody else, ask first and use a practice page."
+  }
+ }
+}

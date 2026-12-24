@@ -1,0 +1,108 @@
+{
+ "title": "Shading with lines",
+ "intro": "Your child is learning that lines side by side look like gray from farther away, and that closer lines or a second layer across make it darker.",
+ "errors": {},
+ "tasks": {
+  "one-pen-three-animals": {
+   "title": "One pen, three grays",
+   "materials": "You need a ballpoint pen or a thin felt-tip pen and paper.",
+   "setup": "Your child draws three simple outlines: {a}, {b} and {c}.",
+   "say": "Say, \"Make one light, one gray, one dark. Only straight lines side by side, all with the same pressure, no scribbling, no filling in.\" Then hold it at the end of your arm, and walk back until the lines vanish. Ask, \"What makes the dark one dark? How much white is left between the lines?\" Say, \"Now make one of them slowly change from light to dark.\"",
+   "watch": [
+    {
+     "see": "Changes only the gaps.",
+     "means": "Your child has the idea.",
+     "next": "Ask, \"What if the lines were thicker?\""
+    },
+    {
+     "see": "Presses harder instead.",
+     "means": "That is a pencil habit. A pen hardly gets darker.",
+     "next": "Say, \"Same soft hand, only move closer.\""
+    },
+    {
+     "see": "Makes lines cross or curve by accident.",
+     "means": "The wrist swings.",
+     "next": "Turn the paper, make short strokes and pull toward you."
+    },
+    {
+     "see": "Gets bored with many lines.",
+     "means": "It takes time.",
+     "next": "Make the drawing as small as a stamp."
+    }
+   ],
+   "safety": "Pencils and pens point down when walking about. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "which-way-do-the-lines-run": {
+   "title": "Which way do the lines run?",
+   "materials": "You need {thing}, a strip of paper, a pen and two sheets.",
+   "setup": "Your child draws the same outline of the thing twice.",
+   "say": "Say, \"Hatch the first one with straight lines, all in one direction. On the second one let the lines run along the thing.\" Hatching means drawing lines side by side. To find out how they run, {how}. Show both to somebody and ask, \"Which one looks more solid?\" Ask your child, \"What do the lines tell besides dark and light?\" Most people choose the second one, not all.",
+   "watch": [
+    {
+     "see": "Lets the lines follow the thing.",
+     "means": "Your child lets lines show the form.",
+     "next": "Ask, \"How would they run on your arm, or on a cone?\""
+    },
+    {
+     "see": "Bends the lines the wrong way.",
+     "means": "Curves seen from above and from below differ.",
+     "next": "Hold the thing up above the eyes and ask, \"Now which way?\""
+    },
+    {
+     "see": "Hears that the other person sees no difference.",
+     "means": "This may happen with few lines.",
+     "next": "Add more lines on the dark side."
+    }
+   ],
+   "safety": "A can is closed and has no sharp lid. A rubber band goes near no face or eye, and a grown-up puts it on. Use blunt scissors, sitting down."
+  },
+  "hide-the-letter": {
+   "title": "Hide the letter",
+   "materials": "You need {pen} for the letter and for the hatching, and paper.",
+   "setup": "Write one big letter with {pen}, with lines that are not too thick.",
+   "say": "Say, \"Hide it under hatching. One layer goes one way, the next one crosses it, the third one slants. How many layers until nobody can read it?\" Your child bets, then adds layer by layer. After each layer hold it up for somebody across the room. Count. Ask, \"What happens to the white with each layer? Why is the letter still there at first?\" Then try the reverse and ask, \"Can you make a letter appear by hatching only around it?\"",
+   "watch": [
+    {
+     "see": "Says that each layer covers some of the white that was left.",
+     "means": "Your child sees why crossing makes dark.",
+     "next": "Ask, \"Will the tenth layer change as much as the second?\""
+    },
+    {
+     "see": "Scribbles over it.",
+     "means": "That is fast, but it is not hatching.",
+     "next": "Say, \"Lines side by side, please. Then we can count.\""
+    },
+    {
+     "see": "Still sees the letter after five layers.",
+     "means": "Its line is thicker or shinier.",
+     "next": "Tilt the paper to see whether it is the shine. Write the next one thinner."
+    }
+   ],
+   "safety": "Pencils and pens point down when walking about. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "lines-in-your-pocket": {
+   "title": "Lines in your pocket",
+   "materials": "You need {where}, a magnifying glass or a phone camera that you hold, paper and a pen.",
+   "setup": "Sit indoors at a table with good light, out of the sun.",
+   "say": "Say, \"From far away it is gray. Go close. What is it made of?\" Your child finds one place with lines side by side, one where they cross, and one where they bend with the form. They copy one place, as big as a stamp, much enlarged. Ask, \"How did they make the darkest place? Is there a gray that is not made of lines? Dots perhaps?\"",
+   "watch": [
+    {
+     "see": "Finds all three.",
+     "means": "Your child knows hatching when it is tiny.",
+     "next": "Ask, \"Why might a bill be drawn like that?\" Fine lines are hard to copy."
+    },
+    {
+     "see": "Finds only dots.",
+     "means": "Many prints are made of dots.",
+     "next": "Say, \"That is also a way to make gray.\" Look at another thing."
+    },
+    {
+     "see": "Copies the picture, not the lines.",
+     "means": "Your child sees the thing first.",
+     "next": "Cover all but a small window."
+    }
+   ],
+   "safety": "Use the magnifying glass only indoors, out of the sun, and put it away after. Never look at the sun. Stamps are small pieces and a choking risk for a child under 3 or one who mouths things. Wash hands after."
+  }
+ }
+}

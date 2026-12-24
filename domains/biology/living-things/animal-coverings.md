@@ -24,29 +24,42 @@ status: validated
 # Animal Coverings
 
 ## Core Idea
-Animals have different body coverings that protect them and help them survive. Mammals have fur or hair. Birds have feathers. Fish and reptiles have scales. Amphibians have smooth, wet skin. Each type of covering helps the animal in its own way.
+Every animal has an outside that helps it live, called its covering. Mammals have hair or fur, some very little. Birds have feathers. Most fish have scales, and reptiles have dry scales. Frogs have bare, damp skin, while many toads are bumpy and drier. Snails have a shell, and insects have a hard outer coat. A covering can keep an animal warm, keep water out, protect it or hide it.
 
 ## How It's Best Learned
-Touch or look at samples of different coverings — a piece of wool (fur), a feather, a picture of fish scales. Sort animal pictures by their covering type. Talk about why each covering helps the animal.
+1. Feel the job. Put one hand in a thick sock and leave the other bare. Hold a cold can from the refrigerator with both for a slow count of ten. Ask which hand felt cold and which animal wears a sock like that.
+2. Drop water on a paper towel and on wax paper. Bet first, then ask which coat a duck would want. Stay beside the water, empty the cup after and wipe the floor.
+3. Look for tiny hairs on your own arms by a window, with no pulling and only on someone who wants it. Hair and fur are the same stuff.
+4. Bet, then look at a close photo.
+
+If your child is stuck, put two photos side by side. Ask which would feel soft, or which could get wet and stay warm.
+
+Use craft-shop feathers. Feathers of most wild birds may not be kept in the US, and found ones can carry germs: look, leave, wash hands. Handle a pet only if its owner says yes, and wash hands after. Wash a bite or scratch at once with soap and running water for 15 minutes, then call a doctor straight away. Children under 5 do not handle reptiles, frogs, chicks or ducklings. Never dress or wet an animal.
+
+Never touch a bat, alive or dead. If your child touched one or was alone in a room with one, call a doctor straight away, also with no bite to see.
 
 ## Common Misconceptions
-- Children may think fur and hair are different things (they are the same material).
-- Some children think all scales are the same (fish scales and reptile scales are quite different).
-- Children may think feathers are only for flying (they also keep birds warm and dry).
+- Your child says a bat has feathers because it flies. Look at a photo together: fur on the body, bare skin on the wings.
+- Your child says a penguin has fur or skin. Look close at its short feathers, packed tightly.
+- Your child gives a whale scales because it lives in the sea. Say it has smooth skin, and blubber, a thick layer of fat, keeps it warm.
+- Your child says a snake is slimy. Say its scales are dry, and the shine fools people.
+- Your child says fur is warm by itself. Lay the sock on the table for a while, then touch it. It keeps your own warmth in.
+- Your child thinks feathers are only for flying. Penguins and ostriches have them and do not fly. Feathers keep birds warm and dry.
+- Your child says people have hair and not fur. Say they are two words for the same stuff.
 
 ## Questions
 
 ```yaml
 - question: "A polar bear has thick white fur. How does this help it survive?"
   type: multiple-choice
-  options: ["The fur makes it look pretty", "The thick fur keeps it warm in the freezing cold", "The fur helps it swim faster", "The fur helps it see in the dark"]
+  options: ["The fur makes it look pretty", "It keeps the bear warm in the cold", "The fur helps it swim faster", "The fur helps the bear see in the dark"]
   answer: 1
   explanation: "Polar bears live in the Arctic where it is extremely cold. Their thick fur acts like a warm coat, trapping heat close to their body. The white color also helps them blend in with the snow, but staying warm is the main job of all that thick fur."
 
-- question: "Fish scales and bird feathers do the same job."
+- question: "The only job of a bird's feathers is flying."
   type: true-false
   answer: false
-  explanation: "Fish scales and bird feathers are both body coverings, but they do different jobs. Fish scales protect the fish's body and help it slide smoothly through water. Bird feathers keep birds warm, help them fly, and keep water off their skin. Different coverings for different needs."
+  explanation: "Feathers also keep a bird warm and keep water off its skin, and their colors can hide a bird or show it off. Penguins and ostriches have feathers and cannot fly."
 
 - question: "What body covering do all birds have that no other animal group has?"
   type: short-answer
@@ -58,10 +71,10 @@ Touch or look at samples of different coverings — a piece of wool (fur), a fea
 
 Every animal has some kind of body covering, like a coat it wears all the time. This covering protects the animal from weather, injuries, and other dangers. Different animal groups have different types of coverings, and each one is special.
 
-**Fur** (or hair) covers mammals. Your own hair is the same kind of covering a dog's fur is — just shorter and thinner. Fur keeps mammals warm by trapping a layer of air against the skin. Animals in cold places, like polar bears and arctic foxes, have very thick fur. Animals in hot places, like elephants, have very little hair because they do not need as much warmth.
+**Fur** (or hair) covers mammals. Your hair and a dog's fur are the same stuff. Fur holds a layer of air, and that keeps the body's own heat in. Polar bears and arctic foxes have very thick fur. Some big animals in hot places, such as elephants, have only a few hairs, and studies found that such thin hair even helps an elephant cool off. Other animals in hot places, such as camels, do have fur. Whales have smooth skin and a thick layer of fat, and some have a few hairs.
 
-**Feathers** are the special covering of birds. Feathers are amazing — they keep birds warm, help them fly, and keep rain off their skin. A duck's feathers are oily so water rolls right off. An owl's feathers are soft and fluffy for silent flying at night. Feathers are the one body covering that belongs only to birds.
+**Feathers** are the special covering of birds. Feathers are amazing — they keep birds warm, help them fly, and keep rain off their skin. A duck's feathers hook together tightly, and the duck combs them and spreads oil on them, so most water rolls off. An owl's soft feathers have fringed edges, so it flies very quietly, and many owls hunt at night. Feathers are the one body covering that belongs only to birds.
 
-**Scales** cover fish and reptiles, but the two types are different. Fish scales are thin, overlapping, and often shiny — they help the fish glide through water. Reptile scales are thicker and drier — they protect lizards and snakes from drying out in the sun. Neither type is slimy (though fish feel slimy because of a coating of slippery mucus on top of their scales).
+**Scales** cover most fish. They are thin, overlapping and often shiny. Some fish, such as catfish, have none. A fish feels slippery because of the slime over its skin. Reptile scales are dry. They protect lizards and snakes and keep them from drying out, and snakes are not slimy. A turtle is a reptile too, with scales on its legs and head and a hard shell.
 
-**Amphibians** like frogs and salamanders have something different: smooth, moist **skin** with no fur, feathers, or scales. Their skin must stay wet, which is why you find frogs near ponds and streams. Even insects have a covering — a hard outer shell called an **exoskeleton** that protects their soft insides like a suit of armor.
+**Amphibians** like frogs and salamanders have bare **skin** with no fur, feathers or scales. A frog takes in water and some air through its damp skin, so most frogs live near water or in damp places. Many toads have thicker, bumpy, drier skin and can live farther from water. Insects, spiders and crabs have a hard outer coat, called an **exoskeleton**, that protects the soft inside. A snail makes its own shell, and the shell grows with it.

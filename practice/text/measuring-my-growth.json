@@ -1,0 +1,147 @@
+{
+ "title": "Measuring my growth",
+ "intro": "Your child is learning that one number says how tall they are today, while several over time show how they grow. They compare only with themselves, and nobody is graded by it.",
+ "errors": {},
+ "tasks": {
+  "my-own-mark": {
+   "title": "My own mark",
+   "materials": "A strip of paper longer than your child is tall, taped to a wall above a hard floor, a hard-cover book, a pencil and a measuring tape.",
+   "setup": "Do this only if your child wants to. Shoes and hats off, hair flat, heels near the wall, eyes straight ahead. You hold the book flat against the wall and lower it to the head. Then your child {job}.",
+   "say": "Say, \"This strip is yours. You decide who sees it.\" Write the date. Say, \"We look again in {when}.\" Next time ask, \"What do you notice?\" A small change, or none yet, is fine. Do it twice and see if both marks agree.",
+   "watch": [
+    {
+     "see": "Is curious about the next time.",
+     "means": "Your child sees it as a story over time.",
+     "next": "Let your child choose a safe place for the strip."
+    },
+    {
+     "see": "Stands on tiptoe.",
+     "means": "Everyone tries that.",
+     "next": "Laugh, and do it again with flat feet. The strip tells the truth only if you measure the same way."
+    },
+    {
+     "see": "Is let down by the number.",
+     "means": "Your child may compare in secret.",
+     "next": "Say, \"The number is not good or bad. It only helps us see how you grow.\""
+    },
+    {
+     "see": "Asks if they are tall or small.",
+     "means": "Your child wants to know if all is well.",
+     "next": "Say, \"Bodies grow in their own time. If you wonder about it, we can ask the doctor together.\""
+    },
+    {
+     "see": "Does not want to be measured.",
+     "means": "Your child has a right to that.",
+     "next": "Put the strip away and use the card about other signs."
+    }
+   ],
+   "safety": "Compare only with your child's own earlier marks, never with another person. Use no scales and no weight. Make no remark such as tall, short, big or small for your age. Stop when your child does not want to. Tape the strip at a height that needs no climbing, with no chair or ladder for your child."
+  },
+  "why-not-the-same": {
+   "title": "Why not the same",
+   "materials": "You need {thing}, a measuring tape, paper and a pencil.",
+   "setup": "Two people measure the same thing, one after the other, without telling the number.",
+   "say": "Say, \"Write down your number. Now compare. Are they the same?\" Ask, \"Why could they differ? How can we make them agree better?\" Some answers: the tape is not straight, a start at another place, a soft or uneven edge, reading from the side. Then ask, \"What does that mean for a mark on a wall that is a tiny bit lower than last time?\" It may be the measuring, or the time of day. A growing person has not shrunk.",
+   "watch": [
+    {
+     "see": "Finds a reason for the difference.",
+     "means": "Your child sees that measuring is never perfect.",
+     "next": "Try the idea out. Does it help?"
+    },
+    {
+     "see": "Says one of you is wrong.",
+     "means": "It may be so, or both are a bit off.",
+     "next": "Measure once more, together."
+    },
+    {
+     "see": "Both numbers are the same.",
+     "means": "It happens.",
+     "next": "Ask, \"Would it be the same to the smallest line on the tape?\""
+    }
+   ],
+   "safety": "Measure things, not people. A metal tape has sharp edges and snaps back, so let it in slowly."
+  },
+  "dots-tell-a-story": {
+   "title": "Dots tell a story",
+   "materials": "Squared paper, a pencil and a ruler.",
+   "setup": "A made-up {who} was measured {often}: {numbers}. Your child makes a dot for each and joins the dots.",
+   "say": "Say, \"Tell me the story of this line. Where does it climb quickly, where slowly?\" Ask, \"What might have happened there? What would you ask next?\" One story: {story}. Ask, \"Could you have known that from the last dot alone?\"",
+   "watch": [
+    {
+     "see": "Tells a story that fits the line.",
+     "means": "Your child reads the pattern, not one dot.",
+     "next": "Say, \"Draw a line for another one, and I will tell the story.\""
+    },
+    {
+     "see": "Looks only at the last number.",
+     "means": "It is the largest.",
+     "next": "Cover all but the last dot and ask, \"What can you still say?\""
+    },
+    {
+     "see": "Says the line must be straight.",
+     "means": "It is a tidy idea.",
+     "next": "Say, \"Living things have quick and slow times.\""
+    },
+    {
+     "see": "Wants to draw their own line.",
+     "means": "The idea makes sense to your child.",
+     "next": "Use their own strip, only if they want, and not next to anybody else's."
+    }
+   ],
+   "safety": "Use made-up animals and plants, and draw no line of a child you know."
+  },
+  "signs-without-a-number": {
+   "title": "Signs without a number",
+   "materials": "Paper and a pencil, and {thing}.",
+   "setup": "Sit together, look and talk.",
+   "say": "Say, \"How can you tell that you have changed, without a measuring tape?\" Look for {look}. Add things your child can do now and could not do before. Any sign counts, large or small.",
+   "watch": [
+    {
+     "see": "Finds something they can do now.",
+     "means": "Growing is more than size.",
+     "next": "Ask, \"What helped you to learn it?\""
+    },
+    {
+     "see": "Says nothing has changed.",
+     "means": "It is hard to see from inside.",
+     "next": "Tell one true thing that you have noticed, not about size."
+    },
+    {
+     "see": "Misses someone, or a time that is gone.",
+     "means": "Old things bring that up.",
+     "next": "Listen. There is no need to go on."
+    }
+   ],
+   "safety": "Do not compare with brothers, sisters or friends. Tell only what your child may hear."
+  },
+  "a-question-for-the-doctor": {
+   "title": "A question for the doctor",
+   "materials": "Paper and a pencil.",
+   "setup": "Do this before the next checkup, or just to have it ready. Begin with this: {start}.",
+   "say": "Say, \"Write or tell me a question about growing that you would like to ask.\" Then, \"It can be about anything. You may ask it yourself, or I ask for you. It is also fine to have no question today.\"",
+   "watch": [
+    {
+     "see": "Has a question at once.",
+     "means": "Your child has thought about it before.",
+     "next": "Write it down in their own words."
+    },
+    {
+     "see": "Asks something you cannot answer.",
+     "means": "It is just right for the doctor.",
+     "next": "Say, \"I do not know either, that is why we ask.\""
+    },
+    {
+     "see": "Is worried about size, eating or their own looks.",
+     "means": "Many children are.",
+     "next": "Listen, do not say it is nothing, and tell the doctor when you make the appointment."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Your child decides who reads the question."
+  }
+ }
+}

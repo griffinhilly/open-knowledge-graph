@@ -23,59 +23,95 @@ status: validated
 # Understanding Home Structure and Systems
 
 ## Core Idea
-Every home has a structure (foundation, walls, roof) and major systems: electrical (delivers power), plumbing (supplies water and drains waste), and HVAC (heats, cools, ventilates). Understanding these systems and where they are located helps you maintain them, know when to hire professionals, and appreciate how your home works.
+
+A home has bones and systems. The bones are the foundation, walls, floors and roof. They carry the weight down to the ground and keep the weather out. The systems are electricity, water in and used water out, and heating and cooling. They depend on each other: without power most heating stops. You draw, build models, notice trouble and tell a grown-up. You keep away from the breaker panel, valves, gas pipes and the furnace.
 
 ## How It's Best Learned
-Tour your house with an adult and identify different systems. Locate the electrical panel, water meter, and furnace or air conditioner. Trace pipes and wires if safely visible. Draw a diagram of major systems.
+
+Who does what: you draw, build models, notice and tell. A grown-up looks after the panel, the valves and the furnace. Trained people work on wires, gas, roof and walls.
+
+1. Draw a house as if you had cut it open: foundation, walls, floors, roof. Add the pipe that sticks out of the roof.
+2. Build a room of cardboard and find out which wall carries.
+3. Let water out of a plastic bottle with and without air behind it.
+4. Ask a grown-up where water, power and heat come into your home and where used water leaves. Mark it on your drawing.
+5. For five troubles, decide who can help.
+
+You keep your hands off old gray wrap on pipes, crumbling walls and old floor tiles. Bumpy ceilings, old floor tiles, old pipe wrap and old wall filler may hold asbestos. Nobody can tell by looking. Do not touch, sweep, vacuum, sand, scrape or drill them. A trained and accredited professional takes samples.
+
+Gas, a smell of rotten eggs or a hiss: Everyone goes out at once. Touch no switch, light no flame, use no phone inside. Call 911 or the gas company from well away outside. Go back only when they say so.
+
+Carbon monoxide alarm: Everyone goes out to fresh air at once, also when nobody feels ill. Then call 911 from outside. Go back only when the responders say so.
+
+Smoke or fire: Everybody gets out at once, takes nothing and shuts doors behind them. Feel a shut door with the back of your hand. If it is hot or has smoke behind it, it stays shut: use another way out. If there is no other way out, stay behind the shut door, call 911 and signal at the window. Crawl low under smoke only if that is the only way out. Go to the meeting place, call 911 from outside and never go back in.
+
+Water at an outlet, a cord or the breaker panel: Nobody steps in. Shout, leave the room and fetch a grown-up. The power company cuts the power.
+
+Stuck, because you cannot find something out? Ask a grown-up, who can ask the landlord or a neighbor.
 
 ## Common Misconceptions
-All homes have identical systems. (House designs and systems vary by age, location, and type.) These systems are completely separate. (They're interconnected—electricity powers HVAC and water heaters.)
+- All homes are the same inside. (Some have a well, a boiler, no ducts, no basement.)
+- Every wall can go. (Some carry the floor above. An expert finds out.)
+- The systems have nothing to do with each other. (Without power most heating stops, and a well gives no water.)
+- Used water is pumped away like clean water comes in. (In most homes it runs down by itself, so the pipes slope.)
+- The pipe on the roof is a chimney. (It may be the one that lets air into the drains.)
 
 ## Questions
 
 ```yaml
-- question: "During a power outage, a homeowner notices that not only the lights but also the heating system and the well water pump have stopped working. Why?"
+- question: "The power goes out. The lights stop, and the heating stops too. Why?"
   type: multiple-choice
   options:
-    - "Power outages permanently damage all home systems simultaneously"
-    - "The heating and water systems are independent of electricity, so something else must also be failing"
-    - "The electrical, HVAC, and plumbing systems are interconnected — many systems depend on electricity to function, so one outage disables multiple systems"
-    - "This is unusual; most homes have automatic backup power for heating and water"
+    - "The furnace broke at the very same moment"
+    - "Heat is made of light"
+    - "The heating needs power for its fan"
+    - "The windows are open"
   answer: 2
-  explanation: "Home systems are not isolated — they share dependencies. A furnace or heat pump requires electricity; a well water pump requires electricity; the lights obviously require electricity. A single power failure can simultaneously disable all of these, which can seem mysterious if you assume each system is completely separate. Understanding interdependency prevents the confusion of treating each symptom as an unrelated problem."
+  explanation: "Also many gas furnaces need electricity for the fan and the controls."
 
-- question: "A homeowner notices that a toilet drains very slowly. There are no tripped breakers in the electrical panel. What does this most likely indicate?"
+- question: "A toilet drains slowly. Which part of the home has the trouble?"
   type: multiple-choice
   options:
-    - "The problem is electrical — the breaker panel simply hasn't detected the fault yet"
-    - "The issue is in the drain-waste-vent plumbing system, which operates on gravity and air pressure rather than electricity"
-    - "The HVAC system is reducing water pressure throughout the house"
-    - "The foundation has shifted, which is causing the electrical panel to malfunction"
+    - "The wires"
+    - "The drain pipes"
+    - "The roof beams"
+    - "The heating"
   answer: 1
-  explanation: "Drain problems belong to the plumbing system's drain-waste-vent side, which operates entirely on gravity — no electricity involved. Checking the electrical panel is irrelevant. Understanding which system governs which symptom is exactly the diagnostic benefit of knowing home systems and their principles of operation."
+  explanation: "Used water runs down through the drain pipes. No electricity is needed for that. A plumber can help."
 
-- question: "Blocking or removing a roof vent pipe can prevent drains from working properly, because gravity drainage requires air to enter the drain system."
+- question: "Water in the drains runs badly when no air can get in."
   type: true-false
   answer: true
-  explanation: "The drain-waste-vent system relies on both gravity and air. Without vent pipes allowing air in, a partial vacuum forms as water flows out, slowing or stopping drainage — the same principle as covering the top of a straw. This is a real interdependency within the plumbing system itself, and it illustrates why systems have more internal connections than they appear to."
+  explanation: "A pipe goes up through the roof and lets air in. If leaves block it, sinks gurgle."
 
-- question: "The electrical, plumbing, and HVAC systems in a home operate completely independently of one another."
+- question: "Any wall in a house can be taken out without harm."
   type: true-false
   answer: false
-  explanation: "This is the central misconception. These systems share dependencies: electricity powers the furnace, water heater, well pump, and air handler. A power outage affects heating, cooling, and sometimes water simultaneously. Understanding these connections is what allows a homeowner to make sense of symptoms that seem unrelated but share a root cause."
+  explanation: "Some walls carry the floor or roof above them. An expert has to look first."
 
-- question: "Why does understanding the hierarchy and location of home systems help a homeowner diagnose problems more effectively?"
+- question: "Clean water comes up to the second floor, and used water goes down. What moves them?"
   type: short-answer
-  answer: "When you know which system controls which function, you can match symptoms to their likely source. A dead outlet points to a tripped circuit breaker, not a plumbing problem. Slow drainage points to the drain-waste-vent system, not the electrical panel. You also understand interdependencies — a power outage disabling heat and water makes sense once you know those systems require electricity. Without this map, every problem seems unrelated and mysterious."
-  explanation: "The key insight is that a home is a system of systems, and problems rarely occur in isolation. Knowing the hierarchy (main panel → circuits → devices; supply → fixtures → drain) lets you trace a fault to its source rather than guessing. This is what separates informed maintenance from random troubleshooting."
+  answer: "Pressure pushes the clean water up. The used water runs down by its own weight."
+  explanation: "That is why a burst supply pipe sprays, and why drain pipes slope."
 ```
 
 ## Explainer
 
-A home is not a monolithic object but a collection of interdependent systems built on a structural skeleton. From your work on home maintenance fundamentals, you have a general sense that homes require upkeep. This topic gives that upkeep a map — once you know what the systems are and how they relate, maintenance tasks and failure diagnoses become dramatically easier because you understand the context of what you're looking at.
+Think of your own body. It has bones, and inside it things flow. A home is a bit like that.
 
-The **structural system** is the skeleton that everything else is built around. Starting from the ground up: the **foundation** (concrete slab, poured concrete basement, or concrete block walls) transfers the weight of the entire structure to the earth and resists soil movement. Foundation problems manifest as cracks in walls, sticking doors and windows, and uneven floors — signs that the structure above has shifted. The **framing** (typically wood studs, joists, and rafters) defines the shape of the walls, floors, and roof. **Load-bearing walls** carry weight from the structure above down to the foundation; non-load-bearing walls are just partitions. This distinction matters because removing a load-bearing wall without structural support causes collapse. The **roof** sheds water and protects everything beneath it — a roof failure is categorically urgent because every other system and finish material is vulnerable to water once the roof is compromised.
+The foundation stands in the ground. Walls stand on it, beams lie across and the roof covers it all. Each part passes its weight down to the one below.
 
-The **electrical system** delivers power from the utility grid through a **service entrance** (the point where utility wires connect to your house) to the **main electrical panel**, where the incoming electricity is divided into individual **circuits** protected by breakers. Each circuit serves a zone or specific appliance. Breakers are safety devices: they interrupt power automatically when a circuit is overloaded or faulted. Wiring runs inside walls to outlets, switches, and fixtures. Understanding this hierarchy — panel → circuit → devices — lets you trace a problem (a dead outlet) to its likely cause (a tripped breaker or a failed device) without needing to open walls.
+Some walls carry weight. Others only divide one room from another. From inside the room you often cannot tell which is which, so an expert looks before a wall comes out. Cracks that grow and several doors that stick can mean that something is moving.
 
-The **plumbing system** has two halves that operate on opposite principles. The **supply side** delivers pressurized water from the municipal line or a well to fixtures throughout the house. Pressure is what makes water flow upward and across distances. The **drain-waste-vent system** removes used water by gravity — pipes slope toward a central drain that exits to the sewer or septic system. **Vent pipes** running up through the roof allow air into the drain system, which is necessary for gravity drainage to function (the same principle as a straw: block one end and the liquid won't pour). The main water shutoff stops all supply water to the house — knowing its location is the first piece of plumbing knowledge that matters. The **HVAC system** (heating, ventilation, air conditioning) conditions the air using a furnace or heat pump, a distribution network of ducts, and a thermostat as the control interface. Many components overlap: the furnace and water heater require gas or electricity; the air handler requires electricity; a well pump requires electricity. This interdependency means a power outage affects heating, cooling, and sometimes water simultaneously, and understanding it prevents the confusion of symptoms that seem unrelated but share a root cause.
+Electricity comes from the street to a panel and then runs through wires in the walls. A grown-up may switch things there. An electrician works on them.
+
+Clean water is pushed into the house, so it reaches even the top floor. Used water runs down through sloping pipes. A pipe through the roof lets air in behind it.
+
+Heat comes from a furnace, a boiler or a heat pump. Ducts or pipes carry the warmth to the rooms.
+
+These systems are linked. With no power there is no fan, so no heat. With no power there is no pump, so no water from a well.
+
+An electrician helps with wires, a plumber with pipes, a technician with heating and a roofer with the roof.
+
+Some signs do not wait. If it smells of rotten eggs, an alarm sounds loudly or there is smoke, everybody gets out and calls from outside. Nobody goes back in.
+
+You draw, notice and tell. You keep away from the panel, the gas pipes and the furnace.

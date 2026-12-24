@@ -1,0 +1,170 @@
+{
+ "title": "Making far things look far",
+ "intro": "Your child is learning what a lot of air does to the look of a far thing. A picture can use this to seem deep.",
+ "errors": {
+  "turns-it-round": {
+   "means": "Your child may think of dark as far away and deep.",
+   "next": "Look at a real view or a photo of hills together and ask, \"Which row is darkest?\""
+  },
+  "goes-by-what-it-knows": {
+   "means": "Your child may be telling what the trees are like, not how they look from here.",
+   "next": "Ask, \"What color would you pick up to paint that one?\""
+  },
+  "thinks-the-thing-changed": {
+   "means": "Your child may take the look for the thing itself.",
+   "next": "Ask, \"What would you see if you stood on it?\""
+  },
+  "always-blue": {
+   "means": "Your child may have learned blue as a rule.",
+   "next": "Ask, \"What color is the air today, over there by the sky?\""
+  },
+  "forgets-the-distance": {
+   "means": "Your child may not know yet that it takes a lot of air.",
+   "next": "Look across a room, then at something far off through a closed window."
+  },
+  "size-only": {
+   "means": "Your child may know only one clue for distance so far.",
+   "next": "Lay a dark and a pale tree of the same size side by side."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way round.",
+   "next": "Ask, \"Which one is at the very start?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the two ends and not yet the middle.",
+   "next": "Ask, \"Which two are hardest to tell apart? What is different about them?\""
+  }
+ },
+ "tasks": {
+  "what-does-the-air-do": {
+   "title": "What does the air do?",
+   "about": "Your child says how distance, haze or fog change the look of a thing."
+  },
+  "from-near-to-far": {
+   "title": "From near to far",
+   "about": "Your child puts things in order of distance by how pale and simple they look."
+  },
+  "hills-under-thin-paper": {
+   "title": "Hills under thin paper",
+   "materials": "You need four strips of the same dark paper, four sheets of {veil}, one of them to spare, scissors and a light table or a white sheet.",
+   "setup": "Cut or tear a hill line along the top of each dark strip.",
+   "say": "Say, \"Bet first. All the strips have one color. Will they still look the same?\" Lay the first strip high on the white sheet, a thin sheet over it, the second strip a little lower, a thin sheet, and so on. The last strip lies on top, bare. Press flat. Ask, \"Which hill is far away? What did you do to its color?\" (Nothing: something lies in front of it.) Then {then} Ask, \"What does the thin paper stand for?\"",
+   "watch": [
+    {
+     "see": "Says that the paper stands for air or fog.",
+     "means": "Your child sees that the look changed and the hill did not.",
+     "next": "Ask, \"Where would you look for that outside?\""
+    },
+    {
+     "see": "The far strip has vanished.",
+     "means": "There may be too many layers, or the paper is too thick.",
+     "next": "Take one sheet away."
+    },
+    {
+     "see": "Says that the far strip is a lighter paper.",
+     "means": "Your child may be going by the look.",
+     "next": "Pull it out and lay it beside the others."
+    },
+    {
+     "see": "Makes the bare strip the far one.",
+     "means": "Your child may not yet think of the air as in between.",
+     "next": "Stand your two hands up, one behind the other, and ask, \"Where is the air?\""
+    }
+   ],
+   "safety": "Scissors blunt, sitting down. Small pieces: choking risk for a child under 3 or one who mouths things. Tissue paper colors can come off when wet: dry hands.",
+   "values": {
+    "take one thin sheet away: what has the weather done?": "take one thin sheet away and ask, \"What has the weather done?\"",
+    "use pale yellow or pale orange tissue instead: what time of day could it be?": "try again with pale yellow or orange tissue and ask, \"What time of day could it be?\"",
+    "lay the spare thin sheet on the farthest hill: what has the weather done?": "lay the spare thin sheet on the farthest hill and ask, \"What has the weather done?\""
+   }
+  },
+  "how-dark-is-far": {
+   "title": "How dark is far?",
+   "materials": "You need a scrap of black paper, paper and a pencil.",
+   "setup": "Look {view}.",
+   "say": "Say, \"Find {near} and {far}.\" Hold up the black scrap with a straight arm. Ask, \"Which of the two is closer to the black of the scrap? Which color would you pick for the far one, if you did not know what it is? How many small things can you count on each?\" Usually the far one is paler and simpler. On a very clear day, or with little distance, there may be hardly a difference. Come back in other weather, or choose another picture, and see if it is the same.",
+   "watch": [
+    {
+     "see": "Says that the far dark is paler.",
+     "means": "Your child has compared and not guessed.",
+     "next": "Ask, \"Toward which color has it moved?\""
+    },
+    {
+     "see": "Says that the tree is green, near and far.",
+     "means": "Your child tells what they know.",
+     "next": "Look through a small ring made with your fingers, only at that spot."
+    },
+    {
+     "see": "Finds no difference.",
+     "means": "The air is clear or the distance too small. That is a true finding.",
+     "next": "Ask, \"On what kind of day would you try again?\""
+    },
+    {
+     "see": "Finds the far thing darker.",
+     "means": "It may really be a darker thing, or lie in shade.",
+     "next": "Look for two things of the same kind."
+    }
+   ],
+   "safety": "Window closed, no climbing. Never look at the sun. Outside: stand where no cars come.",
+   "values": {
+    "at a photo of mountains in a library book or on a screen": "at a photo of mountains in a book or on a screen",
+    "at the Mona Lisa by Leonardo da Vinci in a book or on a screen, at the land behind her": "at the land behind the Mona Lisa, painted by Leonardo da Vinci, in a book or on a screen"
+   }
+  },
+  "one-view-three-weathers": {
+   "title": "One view, three weathers",
+   "materials": "You need washable paint, white paper, a brush, a plate for mixing and water.",
+   "setup": "Draw three hill lines, one behind another.",
+   "say": "Say, \"The weather today is {w}.\" Say, \"First paint the sky with {mix} and keep a puddle of it. Mix one dark color for the nearest hill. For the next hill, put some of the sky puddle into that dark. For the last hill, put in much more.\" Let each one dry first. Ask somebody, \"What weather is it? Which hill is far? How do you know?\" Ask your child, \"Which hill holds the most sky color?\"",
+   "watch": [
+    {
+     "see": "The last hill nearly melts into the sky.",
+     "means": "Your child uses the air.",
+     "next": "Ask, \"What would you add in front to push it even farther?\""
+    },
+    {
+     "see": "The last hill came out too dark.",
+     "means": "Dark paint is strong.",
+     "next": "Start from the sky puddle and add only a touch of dark."
+    },
+    {
+     "see": "All three look the same.",
+     "means": "The steps may be too small.",
+     "next": "Lay a scrap with a hole on each and compare."
+    },
+    {
+     "see": "Wants every tree on the last hill.",
+     "means": "Your child likes details.",
+     "next": "That is fine as a picture. Ask somebody which hill looks near now."
+    }
+   ],
+   "safety": "Washable, child-safe paint with the AP seal and no warning on the label, not for eating. Brush never in the mouth. No food or drink on the table. Wash hands after."
+  }
+ },
+ "lines": {
+  "air.ridges": "Which ridge looks darkest from here? Tap one. Then tap the check mark.",
+  "air.ridges.why": "There is less air in front of the nearest ridge, so its dark trees stay dark.",
+  "air.walk": "What color is the grass? Tap one. Then tap the check mark.",
+  "air.walk.why": "The air in between made it look blue. Now that air is no longer in front of you.",
+  "air.fog": "What does the tree look like? Tap one. Then tap the check mark.",
+  "air.fog.why": "Fog is white or gray, so far things fade toward white or gray and not toward blue.",
+  "air.evening": "Which way does their color shift? Tap one. Then tap the check mark.",
+  "air.evening.why": "Far things shift toward the color of the lit air, and here that is orange.",
+  "air.jump": "What could you try? Tap one. Then tap the check mark.",
+  "air.jump.why": "Pale and simple looks farther. Dark lines and small things pull it nearer.",
+  "air.room": "How much paler does the air make it look? Tap one. Then tap the check mark.",
+  "air.room.why": "A few steps of clean air change next to nothing. It takes a long way, haze or fog.",
+  "air.clear": "What has changed? Tap one. Then tap the check mark.",
+  "air.clear.why": "The hills are where they were. There is less haze in the air today.",
+  "air.twins": "Which one looks farther away to most people? Tap one. Then tap the check mark.",
+  "air.twins.why": "Far trees look pale and blurry outside. Size is only one clue.",
+  "air.black": "What may happen? Tap one. Then tap the check mark.",
+  "air.black.why": "Very dark spots are what near things have, so the mountain no longer looks so far.",
+  "air.snow": "Close up, rocks and snow are very different. And from here? Tap one. Then tap the check mark.",
+  "air.snow.why": "The air makes darks lighter and dims the whites a little, so they move closer together.",
+  "hills": "It is one hazy day. Put these from the nearest to the farthest. Tap them in order. Then tap the check mark.",
+  "hills.why": "The more air in between, the paler and simpler a thing looks, until it nearly melts into the sky.",
+  "posts": "Black posts stand in a row in white fog. Put them from the nearest to the farthest. Tap them in order. Then tap the check mark.",
+  "posts.why": "All the posts are equally black. More fog lies in front of the far ones."
+ }
+}

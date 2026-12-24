@@ -1,0 +1,132 @@
+{
+ "topic": "taking-turns-with-music",
+ "understand": {
+  "what": "sometimes one plays and the others listen, then they change; sometimes all play at once",
+  "listen": "you hear when it is your turn by listening for the end, or for a sign",
+  "any": "no turn is wrong: loud, tiny, funny or only a look",
+  "wait": "waiting for a turn can be hard; short turns and a job in the gap make it easier",
+  "never-marked": "how well a child waits or shares gets no score"
+ },
+ "can": {
+  "talk": {"claim": "produce", "does": "plays a bit, stops and leaves room for the other"},
+  "sign": {"claim": "produce", "does": "comes in after an agreed sign, not before"},
+  "conduct": {"claim": "produce", "does": "shows others when to play and when to stop"},
+  "mend": {"claim": "explain", "does": "finds a way out when turns go wrong for two toys"},
+  "layer": {"claim": "produce", "does": "joins a partner's sound, and goes on when the partner stops"}
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "a-talk-without-words",
+   "can": "talk", "mode": "DO", "judge": "nobody", "medium": "adult", "level": 1, "gen": "adultCard",
+   "params": {"slots": {}, "rows": [
+    {"need": "two cardboard boxes or plastic tubs, one each", "with": "hands on your own box", "mine": "two soft taps"},
+    {"need": "none", "with": "your voices, with no words", "mine": "one short hum"},
+    {"need": "none", "with": "hands on your own knees", "mine": "pat, pat"},
+    {"need": "a sheet of paper each", "with": "a sheet of paper to rustle, tap or scratch", "mine": "one small rustle"}
+   ]},
+   "materials": "{need}",
+   "setup": "sit facing each other | you both use {with}",
+   "ask": "say: let us have a talk with no words | adult plays: {mine} | stop, hands still, look at child, wait about five seconds | child plays anything | you answer | keep your turns shorter than child's | go on as long as it is fun",
+   "watch": [
+    {"see": "plays, stops and looks at you", "means": "may be leaving room for your answer", "next": "answer with something a little different: what comes back?"},
+    {"see": "plays on and on", "means": "stopping can be the hard part", "next": "come in when child takes a breath; or play together for a while, then try again"},
+    {"see": "plays while you play", "means": "playing together is music too", "next": "enjoy it; then stop, hands still, and wait"},
+    {"see": "only looks or smiles", "means": "a look can be a turn", "next": "answer it as if it had been a sound"},
+    {"see": "goes away", "means": "had enough talk for now", "next": "play a little goodbye; try again another day"}
+   ],
+   "safety": "not loud, not near an ear | paper not in the mouth or over a face"
+  },
+  {
+   "id": "after-the-sign",
+   "can": "sign", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"slots": {}, "rows": [
+    {"part": "light taps with your fingertips", "sign": "one deep boom with a flat hand", "need": "two cardboard boxes, one each"},
+    {"part": "little taps on the lid", "sign": "one long scratch with your fingernails", "need": "two cardboard boxes, one each"},
+    {"part": "a quiet la, la, la", "sign": "one long, low hum", "need": "none"},
+    {"part": "soft pats on your knees", "sign": "one clap", "need": "none"}
+   ]},
+   "materials": "{need}",
+   "setup": "show the sign and agree on it: {sign} | try it twice",
+   "ask": "say: when you hear the sign, it is your turn | adult plays: {part} | then the sign: {sign} | hands still | child plays as long as child likes, any way at all | make your part another length each time: four sounds, two, then many | then child chooses a sign for you",
+   "watch": [
+    {"see": "starts after the sign, also when your part was very short or long", "means": "may be listening for the sign", "next": "do it with your back turned, so that only the ears help"},
+    {"see": "starts as soon as you pause", "means": "may listen for silence, or watch your hands", "next": "make a tiny pause with no sign and smile: not yet"},
+    {"see": "starts before the sign", "means": "it is hard to hold back", "next": "make your part two sounds long; give a job in the gap, such as nodding along"},
+    {"see": "waits on after the sign", "means": "may not be sure it is own turn", "next": "add an open hand to the sign, then leave the hand out again"},
+    {"see": "plays the sign too", "means": "copies it, and that is a turn as well", "next": "say: that was my sign; what is your music?"}
+   ],
+   "safety": "tap, clap and sing softly, not near an ear"
+  },
+  {
+   "id": "you-are-the-conductor",
+   "can": "conduct", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"slots": {
+    "players": ["you, with one sound: taps on a box", "you, with two sounds: your left hand taps a box, your right hand rubs it", "you and anyone else at home, each with a different sound"],
+    "extra": ["softer", "faster", "all together", "only a tiny bit"]
+   }},
+   "materials": "a cardboard box to tap",
+   "setup": "child stands or sits where all players can see | the players: {players} | agree: a pointing finger means play, a flat hand means stop",
+   "ask": "say: you are the conductor; we do just what your hands say | child points and stops, you follow exactly, and no more | stay silent as long as the hand is flat | after a while ask: how could your hands say {extra}? | child invents the sign, you try it | then swap: you conduct, child plays",
+   "watch": [
+    {"see": "points, listens, then stops you", "means": "may be steering the music by hand", "next": "child makes a little piece: a start, a middle and an end"},
+    {"see": "points and forgets to stop you", "means": "may be listening, or the stop slipped away", "next": "play on, slower and slower, with big eyes: may I stop?"},
+    {"see": "starts and stops you very fast", "means": "it is fun to be the boss", "next": "follow as well as you can, and laugh when you miss"},
+    {"see": "says it in words in place of signs", "means": "words are the quicker way", "next": "say: my ears are full of music; show me"},
+    {"see": "does not want to lead", "means": "playing is a full part too", "next": "let a toy conduct; you move its paw"}
+   ],
+   "safety": "hands only, no stick for conducting | tap softly, not near an ear"
+  },
+  {
+   "id": "pip-and-lulu-have-one-drum",
+   "can": "mend", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"slots": {}, "rows": [
+    {"trouble": "Pip plays and plays, and Lulu has not had a turn", "says": "Lulu says: and me?", "fix": "a sign for changing over, or short turns, such as one song each"},
+    {"trouble": "Lulu is waiting for the drum and has nothing to do", "says": "Lulu says: this is so long!", "fix": "a job in the gap: tap knees, dance or sing along"},
+    {"trouble": "Pip and Lulu both pull at the drum", "says": "both say: mine!", "fix": "decide who starts and who is next, find a second box, or play it from two sides"},
+    {"trouble": "Lulu plays one tiny tap, and Pip says that was no turn", "says": "Lulu says: yes, it was!", "fix": "a tiny turn is a turn; ask Lulu if there is more to come"}
+   ]},
+   "materials": "two toys, Pip and Lulu | a cardboard box as their one drum",
+   "setup": "play it with the toys: {trouble} | {says}",
+   "ask": "ask: what could they do? show me with the toys | play child's idea and see how it goes for both | then ask: is it good for Pip? is it good for Lulu? | one way: {fix} | another way may be just as good",
+   "watch": [
+    {"see": "finds a way and tries it", "means": "may see that both want to play", "next": "make a new trouble with the same toys"},
+    {"see": "takes the drum away from both", "means": "it stops the quarrel, and the music too", "next": "say: now it is quiet; how could they both play?"},
+    {"see": "says one toy is naughty", "means": "sees who did it, not yet what to do", "next": "say: they both like the drum; what now?"},
+    {"see": "gives all the turns to one toy", "means": "may like that toy best", "next": "let the other toy ask: when is it my turn?"},
+    {"see": "plays the drum", "means": "the drum is more fun than the story", "next": "play too; go back to the toys later"}
+   ],
+   "safety": "pretend only; no lesson about child's own quarrels | tap softly"
+  },
+  {
+   "id": "one-joins-one-stops",
+   "can": "layer", "mode": "DO", "judge": "adult", "medium": "adult", "level": 3, "gen": "adultCard",
+   "params": {"slots": {
+    "first": ["you begin and your child joins", "your child begins and you join"]
+   }, "rows": [
+    {"one": "slow taps on a box", "two": "soft rubbing on the floor or rug", "need": "a cardboard box"},
+    {"one": "a low hum, again and again", "two": "pats on the knees", "need": "none"},
+    {"one": "tick, tock with the tongue", "two": "finger taps on the floor", "need": "none"}
+   ]},
+   "materials": "{need}",
+   "setup": "sit side by side | first sound: {one} | second sound: {two} | {first}",
+   "ask": "say: our music grows, and then it gets small again | the first one plays alone for a while | the second one joins | play both together | then the first one stops, and the second one goes on alone | then silence | ask: which part did you like: alone, or together? | then change over",
+   "watch": [
+    {"see": "keeps own sound when the other joins or stops", "means": "may be able to listen and play at once", "next": "leave out the talking; only a look says when"},
+    {"see": "changes to your sound", "means": "the other sound pulls", "next": "sit back to back, or take two sounds that are less alike"},
+    {"see": "stops when you stop", "means": "may think it is over", "next": "whisper: you go on; or nod along"},
+    {"see": "joins at once, with no time alone for the first one", "means": "wants to be in it", "next": "make the first part very short: count four taps, then join"},
+    {"see": "it turns into a muddle", "means": "usual when two play", "next": "stop, laugh and start again, slower"}
+   ],
+   "safety": "tap softly, not near an ear"
+  }
+ ],
+ "left_out": {
+  "one calls, the others give a fixed answer": "call-and-response has it",
+  "echoing what the other played": "echoing-patterns has it",
+  "waiting in a line or for a promise": "waiting-and-patience has it",
+  "passing one instrument round a big circle": "long waits for little music; the lesson says what to do with more children",
+  "score or sticker for waiting or sharing": "waiting and sharing are never marked",
+  "any screen task": "a tablet cannot take a turn as a person does"
+ }
+}

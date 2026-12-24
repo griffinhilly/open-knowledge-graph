@@ -20,58 +20,80 @@ status: validated
 Even numbers (0, 2, 4, 6, 8, ...) can be arranged in pairs with nothing left over; odd numbers (1, 3, 5, 7, 9, ...) always have one left over when paired. Even and odd numbers alternate on the number line and follow predictable patterns.
 
 ## How It's Best Learned
-Use counters to arrange numbers into pairs, demonstrating evenness or oddness. Use number lines to show the alternating pattern. Look for even/odd patterns in skip counting sequences.
+1. Take turns counting. You say 1, your child says 2, and so on. Stop at 6 and ask, "Who will say 17?" You say the odd ones.
+2. Draw 34 as 3 long lines of ten and 4 dots. Ring pairs in one line: 5 pairs, nobody left over.
+3. Cover the lines. Only the 4 dots matter, so 34 is even.
+4. Try 57. With 7 dots, one is left over, so it is odd. Then tell 372 by its last digit alone.
+5. Count by 2s from 0, then from 1. The first are all even, the second all odd.
+6. Ask, "Is 0 even?" Count back by 2s: 6, 4, 2, 0. Nobody is left over.
+7. On many streets one side has odd numbers and the other even. Look at real house numbers from the sidewalk, together, and see if yours does.
+
+If your child is stuck, lay out that many spoons in pairs, for numbers up to 20. Is one left alone?
 
 ## Common Misconceptions
-- Thinking all large numbers are even (or vice versa).
-- Not recognizing that evens and odds alternate.
-- Confusing even/odd with quantity (e.g., thinking bigger numbers are more even).
+- Your child goes by the first digit, or by most of the digits. The number 372 has a 3 and a 7 and is even. Draw 34 as lines and dots, then cover the lines.
+- Your child thinks 0 is neither. Count back by 2s: 4, 2, 0. Then put 0 things in pairs: none is left over.
+- Your child thinks a large number is even, or cannot be told. Look at the last digit alone: 1,001 is odd.
+- Your child thinks a number that splits into fair groups is even. Nine is three threes and still odd, because the question is about pairs.
+- Your child thinks odd means strange or wrong. Say that here it only means one is left without a partner.
 
 ## Questions
 
 ```yaml
-- question: "Is the number 8,247 even or odd? How can you tell without counting pairs?"
+- question: "Is 8,247 even or odd? How can you tell without making pairs?"
   type: multiple-choice
   options:
-    - "Even, because 8 is an even digit"
-    - "Odd, because 2 + 4 + 7 = 13 which is odd"
-    - "Odd, because the ones digit is 7, which is odd"
-    - "You cannot tell without arranging 8,247 objects into pairs"
+    - "Even, because the first digit is 8"
+    - "Odd, because the digits make 21"
+    - "Odd, because the last digit is 7"
+    - "You must make pairs to find out"
   answer: 2
-  explanation: "Only the ones digit determines whether a number is even or odd. The ones digit of 8,247 is 7, which is odd, so the number is odd — no matter what the other digits are. The thousands, hundreds, and tens digits are always multiples of 1000, 100, or 10, all of which are divisible by 2 (even). Only the ones digit can introduce an odd remainder."
+  explanation: "Only the last digit counts, and 7 leaves one over. 8,000, 200 and 40 all make pairs. The digits do add up to 21, but that is no test: the digits of 12 add up to 3, and 12 is even."
 
-- question: "Why does only the ones digit determine whether a large number is even or odd?"
+- question: "Why does the last digit alone tell you if a long number is even or odd?"
   type: multiple-choice
   options:
-    - "Because larger digits contribute more to the total, so only the largest digit matters"
-    - "Because 10, 100, 1000, and all higher place values are multiples of 10, which are all even, so only the ones digit can make the total odd"
-    - "Because even and odd alternate, and the ones digit tells you which step in the alternation you are on"
-    - "Because the ones digit is the only digit you can pair up"
+    - "Because the first digit is the largest part"
+    - "Because tens, hundreds and thousands make pairs"
+    - "Because the last digit is always the smallest"
+    - "Because no other digit can ever be odd"
   answer: 1
-  explanation: "Any number can be written as (tens portion) + (ones digit). The tens portion is always a multiple of 10 — and since 10, 20, 30, ... are all divisible by 2, the tens portion is always even. An even number plus an even ones digit is even; an even number plus an odd ones digit is odd. The ones digit is the only part that can affect evenness, so it is the only digit you need to check."
+  explanation: "Ten is 5 pairs, a hundred is 50 pairs and a thousand is 500 pairs. So those parts never leave one over. Only the ones can leave one over."
 
-- question: "The number 1,372 is odd because two of its digits (1 and 3) are odd."
+- question: "1,372 is odd, because three of its digits (1, 3 and 7) are odd."
   type: true-false
   answer: false
-  explanation: "False. The even/odd classification of a number depends only on its ones digit, not on how many of its digits are odd. The ones digit of 1,372 is 2, which is even, so 1,372 is an even number. The digits 1 and 3 in the thousands and tens places are multiples of 1000 and 10 respectively — both even — so they contribute nothing to the number's oddness."
+  explanation: "The last digit is 2, so 1,372 is even. The 1, the 3 and the 7 stand for 1,000, 300 and 70, and all of these make pairs."
 
-- question: "On the number line, even and odd numbers strictly alternate with no exceptions — every even number is immediately followed and preceded by an odd number."
+- question: "Even and odd numbers always take turns when you count by ones, however far you go."
   type: true-false
   answer: true
-  explanation: "True. Adding 1 to any even number gives an odd number, and adding 1 to any odd number gives an even number. This is because adding 1 changes the ones digit by 1, cycling it through the sequence ...0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 0... which strictly alternates between even and odd digits. The alternation is perfect, universal, and never breaks — not for any whole number, however large."
+  explanation: "One more than an even number leaves one over, so it is odd. One more than an odd number gives that one a partner, so it is even. So it goes on: 98 even, 99 odd, 100 even, 101 odd."
 
-- question: "How can you tell whether 9,846 is even or odd without counting pairs of objects? Explain why this shortcut works."
+- question: "Is 9,846 even or odd? How do you know without making pairs, and why does that work?"
   type: short-answer
-  answer: "Look at the ones digit: it is 6, which is even, so 9,846 is even. The shortcut works because every place value above the ones (tens, hundreds, thousands, ...) is a multiple of 10, and all multiples of 10 are even numbers. When you add even numbers together, you always get an even result. So the thousands, hundreds, and tens digits of 9,846 always contribute an even amount. Only the ones digit determines whether the final total is even or odd."
-  explanation: "Understanding why the shortcut works is more important than just knowing the rule. The reason connects directly to place value: higher place values are always divisible by 2, so they never affect evenness. This insight generalizes — it explains why we can determine divisibility by 2 with a single-digit check on any number."
+  answer: "It is even, because the last digit is 6. 9,000, 800 and 40 all make pairs, so only the 6 needs a look, and 6 makes 3 pairs."
+  explanation: "Tens, hundreds and thousands are made of tens, and each ten is 5 pairs. So nobody is left over in them."
 ```
 
 ## Explainer
 
-Think back to what you know about even and odd numbers: even numbers can be split into pairs with nothing left over, while odd numbers always have one leftover. That's the basic definition. Now let's look at the **patterns** those numbers create when you line them all up.
+What happens when you add even and odd numbers? Think of pairs, and of one left over.
 
-On the number line, even and odd numbers **alternate** — they strictly take turns: even, odd, even, odd, without exception. This isn't a coincidence. Adding 1 always moves you from even to odd, or from odd to even. Because every number is just "the previous number plus 1," every other number must be even. The alternating pattern is locked in by the structure of counting itself, and it goes on forever in both directions.
+Add two even numbers, like 6 + 8. All of them are in pairs already. So the answer, 14, is even.
 
-This alternating property has a powerful shortcut: you can determine whether *any* number is even or odd just by looking at its **ones digit**. A number ending in 0, 2, 4, 6, or 8 is even; a number ending in 1, 3, 5, 7, or 9 is odd. So 374 is even and 8,197 is odd — no matter how many digits they have. Why? Because when you break a number into its tens and ones, the tens portion is always even (10, 20, 30... are all divisible by 2), so only the ones digit determines evenness. The pattern of alternation is preserved at every scale.
+Now add two odd numbers, like 7 + 5. Each one has one left over. Put those two together, and they make a new pair. So the answer, 12, is even too.
 
-When you skip count by 2s starting from 0, you trace the even numbers: 0, 2, 4, 6, 8, 10, 12... Starting from 1 gives only odd numbers: 1, 3, 5, 7, 9, 11... These are two infinite, never-overlapping sequences that together contain every whole number. Seeing even and odd as **two interleaved sequences** — rather than just labels — helps you predict what comes next in a pattern and recognize structure in larger numbers and more advanced math.
+What about one even and one odd? Try 6 + 5. The one left over finds no partner. So the answer, 11, is odd.
+
+You can use this to catch a mistake. Someone says that 38 + 47 = 84. Look first: 38 is even and 47 is odd. Even plus odd must be odd. But 84 is even, so it cannot be right. The answer is 85.
+
+Be careful. This check does not prove that an answer is right. The number 95 is odd too, and it is still wrong.
+
+Here is another thing to try. Add two numbers that are next to each other, like 8 + 9 = 17, or 20 + 21 = 41. You always get an odd number. That is because one of the two is even and the other is odd.
+
+Even also means that you can make two equal teams. With 14 players, you make 7 and 7. With 15 players, you get 7 and 7, and one player is left.
+
+You can see the pairs in a long number too. Take 3,586. The 3,000 is 1,500 pairs. The 500 is 250 pairs. The 80 is 40 pairs. The 6 is 3 pairs. Together that makes 1,793 pairs, and nobody is left over.
+
+The pairs in the large parts are always complete. So you never need to count them.

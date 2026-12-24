@@ -1,0 +1,131 @@
+{
+ "title": "Opening a web browser",
+ "intro": "Your child is learning that three things work together: the connection carries, the browser shows, and the website is what you see. Closing the browser does not erase the website.",
+ "errors": {
+  "starts-at-the-end": {
+   "means": "Your child may begin with the goal and put the steps the wrong way round.",
+   "next": "Ask, \"What must be there before this can happen?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the steps and not what each one needs.",
+   "next": "Act it out with a finger, one step at a time."
+  },
+  "mixes-the-three": {
+   "means": "Your child may take one of the three for another, since on the screen they appear together.",
+   "next": "Ask, \"Is it on your device, somewhere far away, or on the way between?\""
+  },
+  "browser-is-the-internet": {
+   "means": "Your child may think that the browser is the whole internet, since that is where most people meet it.",
+   "next": "Ask, \"What else needs the internet?\" A video call and a game do."
+  },
+  "closed-is-erased": {
+   "means": "Your child may think that the site goes when the window goes, since it has gone from the screen.",
+   "next": "Say, \"You closed the window of your room. The street is still there.\""
+  },
+  "blames-the-wrong-piece": {
+   "means": "Your child may blame a piece that works. All three are needed, so they get mixed up.",
+   "next": "Ask, \"What still works?\""
+  },
+  "another-guess": {
+   "means": "This may be a guess.",
+   "next": "Look at the screen together and ask, \"What does it say?\""
+  }
+ },
+ "lines": {
+  "three": "Which of the three is meant? Tap one. Then tap the check mark.",
+  "three.program": "The browser is a program on your own device. It fetches pages and shows them.",
+  "three.site": "A website is made by somebody and lies on a computer elsewhere. You visit it.",
+  "three.link": "The internet connection only carries things to and from your device.",
+  "way": "From a dark screen to a page: which comes first? Tap them in order. Then tap the check mark.",
+  "way.why": "Each step needs the one before it. No browser without a running computer, no page without an address.",
+  "see.closed": "Where is the page now? Tap one. Then tap the check mark.",
+  "see.closed.why": "The page lies on a computer elsewhere. You only stopped looking.",
+  "see.start": "What is this page? Tap one. Then tap the check mark.",
+  "see.start.why": "Each browser has a first page. The owner of the computer can choose another.",
+  "see.nosign": "What do you try first? Tap one. Then tap the check mark.",
+  "see.nosign.why": "The sign is only a shortcut. The program is most likely still there.",
+  "see.other": "How do you get there? Tap one. Then tap the check mark.",
+  "see.other.why": "Websites do not belong to one browser. Nearly all open in each of them.",
+  "see.offline": "Which piece is missing? Tap one. Then tap the check mark.",
+  "see.offline.why": "The browser itself is open and tells you what is wrong. Look at the Wi-Fi.",
+  "see.waiting": "What does it mean? Tap one. Then tap the check mark.",
+  "see.waiting.why": "The turning sign shows that something is being fetched. Wait a little.",
+  "see.behind": "Where is it most likely? Tap one. Then tap the check mark.",
+  "see.behind.why": "Windows can cover each other. Choose the browser in the row of open programs.",
+  "see.allow": "What do you press? Tap one. Then tap the check mark.",
+  "see.allow.why": "The page works without that. Such messages are often advertisements.",
+  "see.game": "How can that be? Tap one. Then tap the check mark.",
+  "see.game.why": "The browser is one program of many that use the connection."
+ },
+ "tasks": {
+  "browser-site-or-connection": {
+   "title": "Which of the three?",
+   "about": "This checks whether your child can tell the browser, a website and the connection apart."
+  },
+  "from-dark-screen-to-page": {
+   "title": "From dark to page",
+   "about": "This checks whether your child can put the steps to a page in order."
+  },
+  "what-does-this-screen-mean": {
+   "title": "What does it mean?",
+   "about": "This checks whether your child can tell what is happening from what the screen shows."
+  },
+  "open-it-and-name-the-parts": {
+   "title": "Open it, name it",
+   "materials": "You need {dev}.",
+   "setup": "A grown-up sits beside your child and has agreed to it. Only open the browser and look at its first page; visit nothing. With a drawing, play each step with a finger.",
+   "say": "Your child opens it: {open}. Then they find and name: {parts}. Point and ask, \"What would this do?\" Close the window, then have them open it again without help. Tomorrow, try once more, on another device if there is one. Ask, \"What looks different there, and what is the same?\"",
+   "watch": [
+    {
+     "see": "Clicks the first news on the page.",
+     "means": "First pages are made to be clicked.",
+     "next": "Say, \"Today we only look at the frame.\""
+    },
+    {
+     "see": "Calls the search box the internet.",
+     "means": "Many people do.",
+     "next": "Ask, \"What else in this home uses the internet?\""
+    },
+    {
+     "see": "Closes the tab and is surprised that all is gone.",
+     "means": "The last tab closes the window in many browsers.",
+     "next": "Open it again: nothing is broken."
+    },
+    {
+     "see": "Finds the parts on a second device.",
+     "means": "Your child may know the idea and not only the picture.",
+     "next": "Ask, \"How did you know?\""
+    }
+   ],
+   "safety": "A child uses a browser with a grown-up near, on a device and with settings that the grown-up has chosen. If something frightening or strange appears, close it or turn the screen away and tell a grown-up. The child is not to blame."
+  },
+  "a-browser-out-of-paper": {
+   "title": "A paper browser",
+   "materials": "Two sheets of stiff paper, three long strips of paper, crayons and blunt scissors.",
+   "setup": "Cut a window into a sheet, big enough for the strips: that is the browser. Draw a bar and arrows on the frame. Your child draws a made-up website on each strip: an owl page, a bus page, a cake page.",
+   "say": "Now {act}. Ask, \"What has changed: browser, website or connection?\" Answer: {view}. Then your child does something, and you say which it was. At the end ask, \"Where is a real website when you do not look at it?\"",
+   "watch": [
+    {
+     "see": "Says, \"The browser is gone,\" for a new strip.",
+     "means": "Your child may take the page for the browser.",
+     "next": "Tap the frame and ask, \"Is this still here?\""
+    },
+    {
+     "see": "Draws the bar on the strip.",
+     "means": "The two belong together on a screen.",
+     "next": "Pull the strip out and ask, \"Does the bar go with every page?\""
+    },
+    {
+     "see": "Invents a new fault.",
+     "means": "Your child may have the three pieces apart.",
+     "next": "You guess which piece it is."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting at a table. A grown-up makes the first cut in the middle of the sheet."
+  }
+ },
+ "words": {
+  "still on the web": "still where it was, out on the web",
+  "the connection": "the connection to the internet"
+ }
+}

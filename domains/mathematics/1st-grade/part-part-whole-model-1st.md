@@ -29,12 +29,23 @@ status: validated
 The part-part-whole model shows how numbers can be composed of smaller parts and decomposed from wholes. A whole number can be broken into two (or more) parts, and the parts can be combined to make the whole. Understanding this relationship is fundamental to seeing how addition and subtraction are connected.
 
 ## How It's Best Learned
-Use visual diagrams showing circles or boxes divided to show parts and the whole. Use objects that can be physically separated and combined. Label parts clearly as 'part' and 'whole.'
+Use seven large blocks or socks, and two bowls or paper circles. Small objects, crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Use things too big to swallow.
+
+1. Your child splits the seven into two parts in any way. Ask how many are here, how many there and how many altogether. Push them together and split them another way. The whole is still seven.
+2. Draw a box for the whole on top and two boxes for the parts below. Put the numbers in, and ask of each one, "What does it count?"
+3. With both parts in sight, ask how many altogether.
+4. Cover one part. Seven in all, so how many are hidden?
+5. Tell short stories. Ask first, "Do we know the number for everybody, or is that what we are looking for?"
+6. Change one thing. One more comes into a part. Which numbers change?
+
+The words "part" and "whole" can come slowly. "All of them" and "some of them" say the same.
+
+If your child is stuck, use four things. Say who is in each part, draw a finger round them all and say, "This is everybody."
 
 ## Common Misconceptions
 - The whole is the first number in the story. (The whole is the total of both parts, wherever it appears. In "Ben has 5 red blocks and 11 blocks in all," 11 is the whole.)
 - The two parts have to be the same size. (Parts can be any sizes that add to the whole. Seven can be 3 and 4, 6 and 1, or 7 and 0.)
-- A missing part means you add the two numbers you see. (If you know the whole and one part, you subtract. Whole 11 and part 5 leave a missing part of 6.)
+- A missing part means you add the two numbers you see. (If you know the whole and one part, you can find the other. Whole 11 and part 5 leave a missing part of 6. Counting up from 5 to 11 and taking 5 away from 11 are both right. Ask which number is everybody, and lay the 5 inside the 11.)
 
 ## Questions
 
@@ -53,7 +64,7 @@ Use visual diagrams showing circles or boxes divided to show parts and the whole
   type: multiple-choice
   options:
     - "Yes — the part-part-whole model only works for addition"
-    - "No — the model works for both addition and subtraction because they share the same three-number relationship"
+    - "No — it works for both, since both use the same three numbers"
     - "Yes — subtraction always needs a different diagram"
     - "No — but only because the numbers in this problem are small"
   answer: 1
@@ -72,7 +83,7 @@ Use visual diagrams showing circles or boxes divided to show parts and the whole
 - question: "You have 7 apples. Some are red and some are green. You know 4 are red. Explain how the part-part-whole model helps you find how many are green."
   type: short-answer
   answer: "In the part-part-whole model, 7 is the whole, 4 (red apples) is one part, and the unknown green apples are the other part. Because the parts must add up to the whole, you subtract: 7 − 4 = 3 green apples."
-  explanation: "The model makes the structure of the problem visible: whole = part + part. When the whole and one part are known, the missing part is found by subtraction. This is not a different kind of problem from addition — it is the same relationship, just asking for a different piece of information."
+  explanation: "The model makes the structure of the problem visible: whole = part + part. When the whole and one part are known, the missing part can be found by subtraction, or by counting up from the part you know. This is not a different kind of problem from addition — it is the same relationship, just asking for a different piece of information."
 ```
 
 ## Explainer
@@ -81,6 +92,6 @@ From your work with combining sets and separating sets, you know two things: put
 
 Think about the number 7. You might see it as 3 + 4 (three is one part, four is the other, seven is the whole). But it's also 5 + 2, or 6 + 1, or even 7 + 0. Each of these is a different way of breaking the whole into two parts. The part-part-whole model treats all of these as versions of the same structure — a whole, and its two parts — rather than as separate addition facts. When you draw a diagram with a big box (the whole) and two smaller boxes underneath it (the parts), you're making that structure visible and giving yourself a thinking tool you can use whenever you're solving a problem.
 
-Here is why this matters: addition and subtraction are not really opposites — they are the same relationship seen from different directions. 3 + 4 = 7 and 7 − 4 = 3 are both true because 3, 4, and 7 are related through the same part-part-whole structure. If you know any two of the three numbers, you can always find the third. Addition finds the whole when you know both parts; subtraction finds a missing part when you know the whole and the other part. This is one of the most important ideas in early mathematics, and it's why **fact families** — the set of addition and subtraction sentences that share the same three numbers — are a natural next step from part-part-whole thinking.
+Here is why this matters: addition and subtraction undo each other, and they can because both use the same whole and the same two parts. 3 + 4 = 7 and 7 − 4 = 3 are both true because 3, 4, and 7 are related through the same part-part-whole structure. If you know any two of the three numbers, you can always find the third. Addition finds the whole when you know both parts; subtraction finds a missing part when you know the whole and the other part. This is one of the most important ideas in early mathematics, and it's why **fact families** — the set of addition and subtraction sentences that share the same three numbers — are a natural next step from part-part-whole thinking.
 
-The part-part-whole model also builds a habit of mind that will serve you for a long time: whenever you see a number in a problem, ask "is this a part or a whole?" Knowing which role a number plays tells you which operation to use. If the problem gives you both parts and asks for the whole, you add. If it gives you the whole and one part and asks for the missing piece, you subtract. The model is a thinking tool — a way of organizing what you know and what you need to find, rather than a mechanical procedure to follow.
+The part-part-whole model also builds a habit of mind that will serve you for a long time: in a story about a group and its parts, ask "is this number a part or the whole?" Knowing that helps you choose what to do. Some stories compare two separate groups, and there it helps to pair them up first. If the problem gives you both parts and asks for the whole, you add. If it gives you the whole and one part and asks for the missing piece, you can subtract or count up from the part you know. The model is a thinking tool — a way of organizing what you know and what you need to find, rather than a mechanical procedure to follow.

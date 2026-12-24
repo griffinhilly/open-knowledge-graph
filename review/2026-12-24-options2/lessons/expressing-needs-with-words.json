@@ -1,0 +1,17 @@
+{
+ "id": "expressing-needs-with-words",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Say nothing and grab it anyway\", \"Say 'I want a turn' or 'Can I have that next?'\", \"Hit them to get it\", \"Hide the toy so nobody has it\"]",
+   "new": "  options: [\"Say nothing and grab it anyway\", \"Say 'I want a turn'\", \"Hit them to get it\", \"Hide the toy so nobody has it\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"I need a hug, please\", \"The bus is red\", \"Go away\", \"Good night\"]",
+   "new": "  options: [\"I need a hug, please\", \"The bus is big and red\", \"Go away\", \"Good night\"]",
+   "why": "Question 3: the right option was clearly the longest."
+  }
+ ]
+}

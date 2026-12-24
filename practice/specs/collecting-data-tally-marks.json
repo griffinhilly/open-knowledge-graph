@@ -1,0 +1,381 @@
+{
+ "topic": "collecting-data-tally-marks",
+ "understand": {
+  "plan": "before you start: what do we want to know, which rows, what counts",
+  "place": "an answer that fits no row still counts: it gets a row",
+  "once": "everyone is asked once, every answer gives one line",
+  "same": "two people who count the same thing by the same rule should get the same",
+  "report": "lines are for collecting; numbers tell others what was found"
+ },
+ "can": {
+  "live": {
+   "claim": "produce",
+   "does": "marks things as they are heard, one line each, in the right row"
+  },
+  "once": {
+   "claim": "produce",
+   "does": "asks a group so that nobody is missed or asked twice"
+  },
+  "place": {
+   "claim": "explain",
+   "does": "finds a place for an answer that fits no row"
+  },
+  "same": {
+   "claim": "transfer",
+   "does": "agrees on what counts, then compares two records of the same thing"
+  },
+  "report": {
+   "claim": "explain",
+   "does": "turns the lines into numbers and tells what they say"
+  }
+ },
+ "errors": {
+  "bundle-as-one": {
+   "looks": "says the number of bundles and lines, as if each bundle were one",
+   "suggests": "may see a bundle as one mark",
+   "next": "lay five sticks, the fifth across; count the sticks in it; then say five for the whole bundle"
+  },
+  "skips-the-crossing-line": {
+   "looks": "counts four for each bundle",
+   "suggests": "may not count the line that lies across, or may miss one line",
+   "next": "make a bundle together; count each stick as it goes down, with the crossing one as five"
+  },
+  "crossing-line-is-extra": {
+   "looks": "counts six for each bundle",
+   "suggests": "may count the crossing line twice, or as one on top of five; or one line too many in counting",
+   "next": "count the lines of one bundle, touching each once"
+  }
+ },
+ "tasks": [
+  {
+   "id": "mark-what-you-hear",
+   "can": "live",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "list": "cat, dog, cat, cat, dog, cat, cat, cat, dog",
+      "ans": "cats 6 (one bundle and 1 single line); dogs 3 (3 single lines)",
+      "two": "cats and dogs",
+      "n": 9
+     },
+     {
+      "list": "bus, car, car, bus, car, car, car, bus, car, car",
+      "ans": "cars 7 (one bundle and 2 single lines); buses 3 (3 single lines)",
+      "two": "cars and buses",
+      "n": 10
+     },
+     {
+      "list": "apple, pear, pear, apple, apple, pear, pear, apple, pear",
+      "ans": "pears 5 (one bundle); apples 4 (4 single lines)",
+      "two": "pears and apples",
+      "n": 9
+     }
+    ]
+   },
+   "materials": "paper | crayon",
+   "setup": "adult draws two rows with a small picture for each: {two} | for the adult only: the list is {list}",
+   "ask": "say: I read a list; make one line for each word you hear, in its row | adult reads {n} words, about one every two seconds | then: how many in each row? | answer: {ans}",
+   "watch": [
+    {
+     "see": "one line for each word as it comes, the fifth across the four",
+     "means": "may be able to collect while things are still going on",
+     "next": "swap: child reads or makes up a list, adult marks"
+    },
+    {
+     "see": "draws only standing lines, right number",
+     "means": "right | the bundles only make it quicker to read",
+     "next": "say: the fifth one goes across the four; try it in the next list"
+    },
+    {
+     "see": "falls behind, lines are missing",
+     "means": "listening and drawing at once is hard",
+     "next": "read the list again more slowly, wait for each line"
+    },
+    {
+     "see": "right number altogether, some in the wrong row",
+     "means": "may be losing the row, not the count",
+     "next": "point to the two pictures first: where does this word go?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "ask-the-whole-crowd",
+   "can": "once",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sit": [
+      "in a heap on a bed",
+      "in a ring on the floor",
+      "here and there around the room"
+     ]
+    },
+    "rows": [
+     {
+      "n": 6,
+      "q": "hop or nap"
+     },
+     {
+      "n": 7,
+      "q": "swim or climb"
+     },
+     {
+      "n": 8,
+      "q": "sing or dance"
+     }
+    ]
+   },
+   "materials": "{n} soft toys, or cups with a face drawn on paper and taped on | paper | crayon",
+   "setup": "toys are {sit} | two rows with a small picture for each answer | adult speaks for the toys, some say one thing, some the other",
+   "ask": "child asks each toy: would you rather {q}? and makes one line for each answer | then: how can we be sure that everyone was asked, and nobody twice? | right: {n} lines altogether, one for each toy",
+   "watch": [
+    {
+     "see": "has a plan: goes in order, or moves each toy aside once it has answered",
+     "means": "may see that keeping track of who was asked is part of the job",
+     "next": "ask: what could you do with people, who walk about?"
+    },
+    {
+     "see": "more than {n} lines",
+     "means": "someone may have been asked twice, or got two lines",
+     "next": "do it again, each toy sits on the other side once it has answered"
+    },
+    {
+     "see": "fewer than {n} lines",
+     "means": "someone may have been missed",
+     "next": "ask: who has not had a turn yet?"
+    },
+    {
+     "see": "{n} lines, but asked here and there with no plan",
+     "means": "the number fits | one asked twice and one missed would give {n} too",
+     "next": "ask: how do you know this one was asked?"
+    },
+    {
+     "see": "wants to play with the toys",
+     "means": "the asking may be over for today",
+     "next": "toys can tell why they chose; the chart can wait"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | paper pieces and tape: not for a child who mouths things"
+  },
+  {
+   "id": "an-answer-with-no-row",
+   "can": "place",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "what do you like to drink with lunch?",
+      "r": "milk and water",
+      "a": "milk",
+      "b": "water",
+      "odd": "juice"
+     },
+     {
+      "q": "how would you go to the park?",
+      "r": "walking and by bus",
+      "a": "walking",
+      "b": "by bus",
+      "odd": "by bicycle"
+     },
+     {
+      "q": "which animal would you like to meet?",
+      "r": "a cat and a dog",
+      "a": "a cat",
+      "b": "a dog",
+      "odd": "a rabbit"
+     }
+    ]
+   },
+   "materials": "five soft toys | paper | crayon",
+   "setup": "adult draws two rows, a small picture for each: {r} | adult speaks for the toys, in this order: {a}, {b}, {a}, {odd}, {a}",
+   "ask": "child asks each toy: {q} | child makes the lines | at the fourth answer, wait: what will child do? | then ask: what could we do with that answer? | good answers: a new row for it, or a row for something else | at the end: 3 lines, 1 line, and 1 in the new row, 5 altogether",
+   "watch": [
+    {
+     "see": "makes a new row, or a row for something else",
+     "means": "may see that every answer has to be counted somewhere",
+     "next": "ask: what if the next one says something new again?"
+    },
+    {
+     "see": "puts the line in one of the two rows",
+     "means": "may think an answer has to go in a row that is there",
+     "next": "say: now it looks as if this toy said {a} or {b}. Did it?"
+    },
+    {
+     "see": "leaves it out",
+     "means": "may think it does not count",
+     "next": "count the toys, count the lines: who is missing?"
+    },
+    {
+     "see": "tells the toy to choose one of the two",
+     "means": "a fair rule, if everyone hears it before the start",
+     "next": "ask: should we start again and tell everyone first?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "two-counters",
+   "can": "same",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "cars",
+      "rule": "does a truck count? does a parked car count?"
+     },
+     {
+      "what": "people",
+      "rule": "does a baby in a stroller count? does someone count again on the way back?"
+     },
+     {
+      "what": "birds",
+      "rule": "does a bird count again when it comes back?"
+     }
+    ]
+   },
+   "materials": "two sheets of paper | two crayons | a closed window, or a bench well away from the road",
+   "setup": "both sit where both can see the same things | sheets hidden from each other | for five minutes: {what} that go by",
+   "ask": "ask first: what counts? {rule} | agree on it, then both make one line each time, without talking | then lay the sheets side by side: are they the same? if not, how could that happen?",
+   "watch": [
+    {
+     "see": "agrees on a rule, keeps to it, looks for a reason when the numbers differ",
+     "means": "may see that what counts must be settled first",
+     "next": "try again for five minutes: do the two sheets come closer?"
+    },
+    {
+     "see": "says the grown-up must be right",
+     "means": "either one can miss something",
+     "next": "ask: what could I have missed? where was I looking?"
+    },
+    {
+     "see": "changes own lines to match",
+     "means": "may want to agree more than to know",
+     "next": "say: leave it as it was; the two sheets tell us something"
+    },
+    {
+     "see": "very few or none go by",
+     "means": "that is a result too: an empty row means none",
+     "next": "say what was found: none in five minutes; choose something else"
+    },
+    {
+     "see": "tires before the time is up",
+     "means": "five minutes is long",
+     "next": "two minutes will do; both stop at the same moment"
+    }
+   ],
+   "safety": "keep the window closed, no climbing on the sill, away from cords | outside: well away from the road, adult beside child | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "tell-it-without-the-lines",
+   "can": "report",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "about": "a game for the afternoon",
+      "chart": "ball: one bundle and 1 single line; tag: 3 single lines; hide-and-seek: 2 single lines",
+      "ans": "ball 6, tag 3, hide-and-seek 2",
+      "top": "ball",
+      "t": 11
+     },
+     {
+      "about": "food for a pretend party",
+      "chart": "apples: 4 single lines; bread: one bundle and 2 single lines; cheese: one bundle",
+      "ans": "apples 4, bread 7, cheese 5",
+      "top": "bread",
+      "t": 16
+     },
+     {
+      "about": "a color for a front door",
+      "chart": "blue: one bundle and 3 single lines; red: one bundle; green: 1 single line",
+      "ans": "blue 8, red 5, green 1",
+      "top": "blue",
+      "t": 14
+     }
+    ]
+   },
+   "materials": "paper | crayon | someone in another room or on the phone, or a toy that slept",
+   "setup": "adult draws a chart with three rows, a small picture for each | {chart} | say: people were asked to choose {about}, one answer each",
+   "ask": "say: they cannot see our chart; tell them what we found | then ask: how many people were asked? | answer: {ans}; most chose {top}; {t} people",
+   "watch": [
+    {
+     "see": "tells a number for each, or which was chosen most and by how many",
+     "means": "may know what a listener needs",
+     "next": "ask: what would you get ready, from what they chose?"
+    },
+    {
+     "see": "tells how the lines look",
+     "means": "the one who hears it has to do the counting",
+     "next": "ask: how many is that? say the number"
+    },
+    {
+     "see": "tells only that {top} won",
+     "means": "true | the rest is lost",
+     "next": "listener asks: was it close?"
+    },
+    {
+     "see": "tells own favorite",
+     "means": "the subject may bring that to mind",
+     "next": "say: that is yours; what did these people say?"
+    },
+    {
+     "see": "number for one row is wrong",
+     "means": "a bundle may have been read as one, four or six",
+     "next": "count that bundle: four standing, one across"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "read-the-tally",
+   "can": "report",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "tallyRead",
+   "params": {
+    "bundles": [
+     1,
+     4
+    ],
+    "ones": [
+     0,
+     4
+    ]
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "one line for each throw, mending a bundle, going on with a row, wide and close marks, why the fifth goes across": "tally-charts",
+  "a survey with pictures": "picture-graph-simple",
+  "turning the lines into a graph": "organizing-data-picture-graphs"
+ }
+}

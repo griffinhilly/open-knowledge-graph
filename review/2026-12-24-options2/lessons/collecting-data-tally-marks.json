@@ -1,0 +1,17 @@
+{
+ "id": "collecting-data-tally-marks",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Nothing — bigger objects should get more marks\"",
+   "new": "    - \"Nothing — bigger objects should always get more marks\"",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"You can count the total faster by skip-counting by fives and adding any leftovers\"",
+   "new": "    - \"You can count them faster by fives\"",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

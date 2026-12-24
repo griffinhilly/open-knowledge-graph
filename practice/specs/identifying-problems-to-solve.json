@@ -1,0 +1,544 @@
+{
+ "topic": "identifying-problems-to-solve",
+ "understand": {
+  "clear": "a good problem says who has the trouble, what happens, when and where, so that others could go and see it",
+  "hidden": "we need a bigger basket is an answer; behind it hides a problem, and perhaps a better answer",
+  "cause": "look for the cause before you mend; the same trouble can have several causes",
+  "people": "the people who have the trouble know things that you do not see",
+  "success": "success: how you will know that it works; a limit: money, time, size, safety that you must keep to",
+  "notall": "some troubles need no thing: a talk, a rule or a change of time can be better"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells a clear problem from a foggy one and from a ready-made answer"
+  },
+  "cause": {
+   "claim": "explain",
+   "does": "looks for the cause, the person and the measure of success"
+  },
+  "see": {
+   "claim": "produce",
+   "does": "watches a place and writes down what happens"
+  },
+  "hear": {
+   "claim": "transfer",
+   "does": "asks open questions and listens"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes a problem in four lines"
+  }
+ },
+ "errors": {
+  "answer-in-disguise": {
+   "looks": "takes a ready-made answer for a problem, or the other way round",
+   "suggests": "very common: ideas come fast",
+   "next": "ask: what goes wrong if we do not get it?"
+  },
+  "too-foggy": {
+   "looks": "takes a vague complaint for a clear problem, or the other way round",
+   "suggests": "may feel the trouble and not have the words yet",
+   "next": "ask: what would I see if I stood there?"
+  },
+  "skips-the-cause": {
+   "looks": "mends before the cause is known",
+   "suggests": "may be in a hurry to help",
+   "next": "ask: what happens just before?"
+  },
+  "asks-the-wrong-person": {
+   "looks": "asks somebody who does not have the trouble",
+   "suggests": "may think that the builder knows best",
+   "next": "ask: who gets stuck there?"
+  },
+  "mixes-limit-and-goal": {
+   "looks": "takes a limit for the goal, or forgets a limit",
+   "suggests": "both are on the list, but they are not the same",
+   "next": "ask: is it something we want, or something we must keep to?"
+  },
+  "too-big": {
+   "looks": "picks something nobody could do alone",
+   "suggests": "cares about it, which is good",
+   "next": "ask: which small piece of it happens near us?"
+  }
+ },
+ "lines": {
+  "prob": "what kind of sentence is this?",
+  "prob.clear": "you could go there and see it happen",
+  "prob.foggy": "something is wrong, but nobody can tell what happens, when, or to whom",
+  "prob.answer": "it says what to get or to do; the trouble behind it is not named",
+  "look.can": "what do you find out first?",
+  "look.can.why": "wind, a raccoon or a full, top-heavy can each need another answer",
+  "look.ramp": "who can best say if it is too steep?",
+  "look.ramp.why": "the person who has to use it knows best what is hard about it",
+  "look.lamp": "which one keeps to both limits?",
+  "look.lamp.why": "one limit is money, the other is safety | both must be kept",
+  "look.eggs": "how will you know that the box works?",
+  "look.eggs.why": "two hours and one roll are limits | whole eggs are the success",
+  "look.lunch": "which sentence helps a designer more?",
+  "look.lunch.why": "now we know what happens and when | very bad is still foggy",
+  "look.bottles": "what went wrong?",
+  "look.bottles.why": "they do not break now, but the trouble began with the slope",
+  "look.shoes": "what does the list tell you?",
+  "look.shoes.why": "counting shows which cause comes up most",
+  "look.sea": "which piece could you and a friend work on?",
+  "look.sea.why": "it is small, near and clear | small pieces of a big trouble count",
+  "look.bench": "what do you do now?",
+  "look.bench.why": "both can be right | maybe it takes two heights"
+ },
+ "tasks": [
+  {
+   "id": "clear-foggy-or-answer",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "prob",
+    "groups": {
+     "clear": "A clear problem",
+     "foggy": "Still foggy",
+     "answer": "An answer, not a problem"
+    },
+    "items": [
+     {
+      "t": "Lunch bags slide off the hook by the door",
+      "g": "clear",
+      "e": {
+       "foggy": "too-foggy",
+       "answer": "answer-in-disguise"
+      }
+     },
+     {
+      "t": "The cat’s water freezes on the porch at night",
+      "g": "clear",
+      "e": {
+       "foggy": "too-foggy",
+       "answer": "answer-in-disguise"
+      }
+     },
+     {
+      "t": "Lena cannot reach the light switch",
+      "g": "clear",
+      "e": {
+       "foggy": "too-foggy",
+       "answer": "answer-in-disguise"
+      }
+     },
+     {
+      "t": "Rain drips into the mailbox",
+      "g": "clear",
+      "e": {
+       "foggy": "too-foggy",
+       "answer": "answer-in-disguise"
+      }
+     },
+     {
+      "t": "The gate bangs all night when it is windy",
+      "g": "clear",
+      "e": {
+       "foggy": "too-foggy",
+       "answer": "answer-in-disguise"
+      }
+     },
+     {
+      "t": "My sandwich gets squashed under my books",
+      "g": "clear",
+      "e": {
+       "foggy": "too-foggy",
+       "answer": "answer-in-disguise"
+      }
+     },
+     {
+      "t": "Nobody can read the bus sign after dark",
+      "g": "clear",
+      "e": {
+       "foggy": "too-foggy",
+       "answer": "answer-in-disguise"
+      }
+     },
+     {
+      "t": "The kitchen is annoying nearly every day",
+      "g": "foggy",
+      "e": {
+       "clear": "too-foggy",
+       "answer": "answer-in-disguise"
+      }
+     },
+     {
+      "t": "Our street could be a whole lot nicer",
+      "g": "foggy",
+      "e": {
+       "clear": "too-foggy",
+       "answer": "answer-in-disguise"
+      }
+     },
+     {
+      "t": "Mornings never go well",
+      "g": "foggy",
+      "e": {
+       "clear": "too-foggy",
+       "answer": "answer-in-disguise"
+      }
+     },
+     {
+      "t": "Something is wrong with the bikes again",
+      "g": "foggy",
+      "e": {
+       "clear": "too-foggy",
+       "answer": "answer-in-disguise"
+      }
+     },
+     {
+      "t": "The garden is no good at all this year",
+      "g": "foggy",
+      "e": {
+       "clear": "too-foggy",
+       "answer": "answer-in-disguise"
+      }
+     },
+     {
+      "t": "Backpacks are just badly made these days",
+      "g": "foggy",
+      "e": {
+       "clear": "too-foggy",
+       "answer": "answer-in-disguise"
+      }
+     },
+     {
+      "t": "Things keep going wrong at lunch",
+      "g": "foggy",
+      "e": {
+       "clear": "too-foggy",
+       "answer": "answer-in-disguise"
+      }
+     },
+     {
+      "t": "A robot could hold the door",
+      "g": "answer",
+      "e": {
+       "clear": "answer-in-disguise",
+       "foggy": "answer-in-disguise"
+      }
+     },
+     {
+      "t": "The hall needs a bigger basket",
+      "g": "answer",
+      "e": {
+       "clear": "answer-in-disguise",
+       "foggy": "answer-in-disguise"
+      }
+     },
+     {
+      "t": "Let us put wheels on the trash can",
+      "g": "answer",
+      "e": {
+       "clear": "answer-in-disguise",
+       "foggy": "answer-in-disguise"
+      }
+     },
+     {
+      "t": "Somebody should hang a net under the tree",
+      "g": "answer",
+      "e": {
+       "clear": "answer-in-disguise",
+       "foggy": "answer-in-disguise"
+      }
+     },
+     {
+      "t": "I want to build an app for the bus",
+      "g": "answer",
+      "e": {
+       "clear": "answer-in-disguise",
+       "foggy": "answer-in-disguise"
+      }
+     },
+     {
+      "t": "A brighter lamp would be good on the stairs",
+      "g": "answer",
+      "e": {
+       "clear": "answer-in-disguise",
+       "foggy": "answer-in-disguise"
+      }
+     },
+     {
+      "t": "Buy a second clock for the kitchen",
+      "g": "answer",
+      "e": {
+       "clear": "answer-in-disguise",
+       "foggy": "answer-in-disguise"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "look-before-you-build",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "look",
+    "items": [
+     {
+      "id": "can",
+      "show": "The trash can in the yard lies on its side every morning.",
+      "a": "What tips it over at night",
+      "no": {
+       "What a new can costs": "skips-the-cause",
+       "Which color people like": "skips-the-cause"
+      }
+     },
+     {
+      "id": "ramp",
+      "show": "Kim built a ramp and finds it perfect. Omar uses a wheelchair.",
+      "a": "Omar",
+      "no": {
+       "Kim, because she knows how it was built": "asks-the-wrong-person",
+       "Whoever lives next door": "asks-the-wrong-person"
+      }
+     },
+     {
+      "id": "lamp",
+      "show": "A lamp for the tent: at most 10 dollars, and no flame.",
+      "a": "A battery lamp for 8 dollars",
+      "no": {
+       "A candle in a jar for 2 dollars": "mixes-limit-and-goal",
+       "A very bright lamp with a solar cell for 25 dollars": "mixes-limit-and-goal"
+      }
+     },
+     {
+      "id": "eggs",
+      "show": "A box must keep ten eggs whole on the bus. You have two hours and one roll of tape.",
+      "a": "All ten eggs arrive whole",
+      "no": {
+       "It took just two hours": "mixes-limit-and-goal",
+       "One roll was enough": "mixes-limit-and-goal"
+      }
+     },
+     {
+      "id": "lunch",
+      "show": "Tim says: lunch is bad.",
+      "a": "My soup is cold by noon",
+      "no": {
+       "Lunch is really bad": "too-foggy",
+       "Fix lunch": "too-foggy"
+      }
+     },
+     {
+      "id": "bottles",
+      "show": "Glasses roll off a sloping shelf and break. Dad buys plastic ones. They still roll off.",
+      "a": "He did not mend what makes them roll",
+      "no": {
+       "He bought too few": "skips-the-cause",
+       "He should have bought dearer ones that do not break": "skips-the-cause"
+      }
+     },
+     {
+      "id": "shoes",
+      "show": "Shoes get lost in the hall. For a week you write down where they turn up. Eight times out of ten: under the coats.",
+      "a": "Where to begin: at the coats",
+      "no": {
+       "That everybody needs new shoes": "answer-in-disguise",
+       "That lists take a lot of time": "too-foggy"
+      }
+     },
+     {
+      "id": "sea",
+      "show": "You worry about trash in the sea.",
+      "a": "Wrappers blow out of the bin at our park",
+      "no": {
+       "All the plastic in all the seas of the world": "too-big",
+       "Fish": "too-foggy"
+      }
+     },
+     {
+      "id": "bench",
+      "show": "Ana finds the bench too low. Ben finds it too high.",
+      "a": "Ask both how they use it",
+      "no": {
+       "Make it higher, because Ana said so first": "asks-the-wrong-person",
+       "Leave it": "skips-the-cause"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "ten-quiet-minutes",
+   "can": "see",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "the front door, when people come home",
+      "more": "where do the wet shoes go? who has no free hand?"
+     },
+     {
+      "place": "the breakfast table",
+      "more": "who gets up again, and for what? what tips, drips or gets passed three times?"
+     },
+     {
+      "place": "the place where homework or drawing is done",
+      "more": "what gets lost? what rolls away? where does the light come from?"
+     }
+    ]
+   },
+   "materials": "paper with three columns: who, what happened, how often | a pencil | a clock",
+   "setup": "tell the family that you are watching the place, not them | sit where you are in nobody’s way: {place}",
+   "ask": "ten minutes, only looking and writing; no ideas yet | write what you see: somebody put the bag on the floor twice; not: the hall is bad | ask afterward: which thing came up most? whom does it trouble? | look for: {more} | then choose one and say it so clearly that somebody in another town could picture it",
+   "watch": [
+    {
+     "see": "writes what happened, with who and how often",
+     "means": "sees facts before opinions",
+     "next": "ask: what happened just before that?"
+    },
+    {
+     "see": "writes ideas for things to build",
+     "means": "ideas come fast",
+     "next": "say: put those on the back for later"
+    },
+    {
+     "see": "writes foggy words, such as messy",
+     "means": "a start",
+     "next": "ask: what exactly lay where?"
+    },
+    {
+     "see": "nothing happens",
+     "means": "a place at rest",
+     "next": "come back at a busy time"
+    }
+   ],
+   "safety": "not in the way of a door, a stove or hot drinks | no names and no blame when the list is read aloud; ask before you show it to anybody else"
+  },
+  {
+   "id": "watch-then-ask",
+   "can": "hear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "opens a tight jar",
+      "notice": "which hand, what they reach for, whether they stop and look for a cloth"
+     },
+     {
+      "job": "hangs up or folds the wash",
+      "notice": "how often they bend down, what falls, where they put the small things"
+     },
+     {
+      "job": "gets ready to go out in the rain",
+      "notice": "what they look for, what they put down again, which hand is free"
+     }
+    ]
+   },
+   "materials": "paper and pencil | somebody who is glad to be asked",
+   "setup": "somebody {job}, just as always; you and your child only watch",
+   "ask": "your child notes three things: {notice} | then asks: what is the hardest part? what do you do when it does not work? what have you tried? | rule: no question that can be answered with yes or no, and no ideas for them yet | then your child says it back: so the trouble is … is that right? | ask your child: what did you see that they did not say?",
+   "watch": [
+    {
+     "see": "says something back that the person had not noticed",
+     "means": "joins looking and listening",
+     "next": "ask the person: is it so?"
+    },
+    {
+     "see": "offers an answer at once: you need a …",
+     "means": "wants to help",
+     "next": "say: keep it; first ask one more question"
+    },
+    {
+     "see": "asks only yes or no questions",
+     "means": "usual",
+     "next": "help: start with what, when or how"
+    },
+    {
+     "see": "the person says it is no trouble at all",
+     "means": "happens; people get used to things",
+     "next": "ask: and what would a guest say?"
+    }
+   ],
+   "safety": "nothing hot, sharp or heavy in the job while your child stands by | nobody has to answer; no questions on health or on the body"
+  },
+  {
+   "id": "the-problem-in-four-lines",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "foggy": "the bathroom is a mess",
+      "one": "who: four people; what: wet towels lie on the floor each evening, since there are two hooks",
+      "good": "no towel on the floor for a week",
+      "limit": "no holes in the tiles; under 10 dollars"
+     },
+     {
+      "foggy": "the dog is a pain",
+      "one": "who: Grandma; what: the leash winds round her legs when she opens the gate",
+      "good": "she gets through the gate with the leash clear of her legs, five times out of five",
+      "limit": "it must not pull at the dog’s neck"
+     },
+     {
+      "foggy": "we need a bigger table",
+      "one": "who: two children; what: drawing things and dinner plates are there at the same time",
+      "good": "dinner can start and nobody has to clear a drawing away in a hurry",
+      "limit": "the room stays as it is"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read this aloud: {foggy} | say: that is all the customer said. you may make up the rest",
+   "ask": "your child writes four lines: who has it; what happens, when and where; it is solved when …; we must keep to … | for you, one way: {one} | solved when: {good} | limit: {limit} | then ask: name two quite different ways to solve it; must one of them be a thing? could it be a new habit?",
+   "watch": [
+    {
+     "see": "line three can be checked by counting or looking",
+     "means": "knows how to tell that it works",
+     "next": "ask: how long must we watch to be sure?"
+    },
+    {
+     "see": "line three says it is nicer",
+     "means": "foggy still",
+     "next": "ask: what would I count?"
+    },
+    {
+     "see": "the answer is already in line two",
+     "means": "an answer in disguise",
+     "next": "ask: and what goes wrong without it?"
+    },
+    {
+     "see": "quite another story than ours",
+     "means": "fine, if the four lines fit together",
+     "next": "ask: which limit makes it hardest?"
+    }
+   ],
+   "safety": "plan only; whatever is built later: sharp and hot tools and drills are for a grown-up"
+  }
+ ],
+ "left_out": {
+  "a customer with a secret": "what-is-engineering",
+  "building the answer": "engineering-design-process"
+ },
+ "sources": [
+  "https://www.nextgenscience.org/pe/3-5-ets1-1-engineering-design"
+ ]
+}

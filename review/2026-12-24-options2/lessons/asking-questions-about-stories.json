@@ -1,0 +1,17 @@
+{
+ "id": "asking-questions-about-stories",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Pretend you know it\", \"Stop the reader and ask what it means\", \"Stop listening\", \"Decide the story is too hard\"]",
+   "new": "  options: [\"Pretend you know it\", \"Stop the reader and ask what it means\", \"Stop listening\", \"Decide that the story is too hard for you\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"Not paying attention\", \"Active, thoughtful listening\", \"Being silly\", \"Not understanding\"]",
+   "new": "  options: [\"Not paying any attention at all\", \"Active, thoughtful listening\", \"Being silly\", \"Not understanding\"]",
+   "why": "Question 4: the right option was clearly the longest."
+  }
+ ]
+}

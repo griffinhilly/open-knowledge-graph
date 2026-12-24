@@ -24,40 +24,53 @@ status: draft
 # Long Ago vs Today
 
 ## Core Idea
-The world looked very different long ago than it does today. People wore different clothes, used different tools, and traveled in different ways. By comparing life long ago with life today, we can see how much the world has changed and start to understand why things are different now.
+Some things have changed a lot, such as tools, clothes and ways to travel. Some have stayed, such as families, games, songs and bread. Long ago can be 60 years or 6,000 years, so always ask how long ago, and where. By comparing life long ago with life today, we can see how much the world has changed and start to understand why things are different now.
 
 ## How It's Best Learned
-Show side-by-side images of the same type of thing from long ago and today (a horse-drawn carriage next to a car, a candle next to a light bulb, a one-room schoolhouse next to a modern school). Have children sort picture cards into "long ago" and "today" piles. Read picture books that show daily life in earlier times and discuss what is the same and what is different.
+1. Choose one thing people do, such as making light, sending a message or washing clothes.
+2. Find or draw three or four ways to do it, from different times.
+3. Lay them in order from the oldest to the newest. Pictures are easier than dates.
+4. On a string, mark today, the year you were born, an old person you know, or somebody in a book, as a child and a castle. Leave more room for more time. Never put string around a neck, and put it away after.
+5. Ask somebody older, "How was it when you were ten? Which year, and where? What is the same?" Ask only people you know, with an adult there. They may skip any question.
+6. Ask of each picture, "Who is in it, and who is not?"
+7. Try one old way yourself with an adult, such as a message without a phone or telling time by a shadow. Never look at the sun, only at the shadow.
+8. Ask, "Is anybody still doing it the old way today?"
+
+Stuck with the order? Ask what each one needs. A lamp with a plug needs electricity.
+
+Stuck because it all looks hard? Look for something they enjoyed.
 
 ## Common Misconceptions
-- Children may think "long ago" means the same time period for everything (it can mean 50 years ago or 500 years ago depending on what you are comparing).
-- Some children believe everything about the past was worse or harder (many things were simply different, not necessarily worse).
-- Children may assume people long ago were not as smart as people today (people in the past were just as clever but had different tools and knowledge available).
+- You may think long ago is one time. Ask how many years.
+- You may think everything changed at once. Compare a town and a farm in the same year.
+- You may think all of the past was worse. Find one hard thing and one good thing.
+- You may think people were less clever. Try to do a job with their tools.
+- You may think one picture shows how everybody lived. Ask who is missing.
 
 ## Questions
 
 ```yaml
-- question: "Which of these would you most likely see long ago but NOT today?"
+- question: "Which of these did nobody have 200 years ago?"
   type: multiple-choice
-  options: ["A smartphone", "A horse pulling a plow in a field", "A microwave oven", "A laptop computer"]
-  answer: 1
-  explanation: "Long ago, farmers used horses to pull plows because tractors and machines had not been invented yet. Smartphones, microwaves, and laptops are all modern inventions."
+  options: ["A clock", "A pair of eyeglasses", "A telephone", "A newspaper"]
+  answer: 2
+  explanation: "The telephone came in the 1870s. Clocks, eyeglasses and printed newspapers are older than most people think."
 
-- question: "Life long ago was exactly the same as life today."
+- question: "When electric light was invented, everybody got it in the same year."
   type: true-false
   answer: false
-  explanation: "Life long ago was very different from today. People used different tools, wore different clothing, traveled differently, and did not have electricity or modern technology."
+  explanation: "Change comes at different times. In the United States in 1930 most homes in cities had electricity, and only about 1 farm in 10."
 
 - question: "Name two things that are different about daily life long ago compared to today."
   type: short-answer
   answer: "Long ago people used candles instead of electric lights, and they traveled by horse instead of by car."
   explanation: "A good answer names two specific differences, such as lighting, transportation, cooking, communication, or clothing. The key idea is that everyday activities were done in different ways."
 
-- question: "What does 'long ago' mean?"
+- question: "Grandma was a girl in 1965. A king in a book lived in 1300. Which is true?"
   type: multiple-choice
-  options: ["Yesterday", "Last week", "A time in the past, many years before now", "Tomorrow"]
-  answer: 2
-  explanation: "'Long ago' refers to a time many years in the past, before the people alive today were born. It could be 100 years ago or even thousands of years ago."
+  options: ["They lived at the same time", "The king lived long before Grandma", "Grandma lived before the king", "Both are long ago, so it makes no difference"]
+  answer: 1
+  explanation: "1300 is more than 600 years before 1965. We may call both long ago, so it is good to ask how long."
 
 - question: "People long ago were not as smart as people today because they did not have computers."
   type: true-false
@@ -67,10 +80,14 @@ Show side-by-side images of the same type of thing from long ago and today (a ho
 
 ## Explainer
 
-Imagine you could travel back in time to when your great-great-grandparents were children. You would see a world that looks very different from the one you know. There might be no cars on the roads — instead, you would see **horses and carriages**. There would be no electric lights — people used **candles and oil lamps** to see at night. There would be no televisions, no computers, and no phones.
+Imagine you could travel back in time to when your great-great-grandparents were children. You would see a world that looks very different from the one you know. That may be about 100 to 130 years ago. In some streets there would be mostly **horses and carts**, and here and there a car. Some homes had electric light and a telephone, and others had **candles and oil lamps**. It depended on where people lived and how rich they were. Nobody had a computer or a television at home.
 
-But some things would look familiar too. People still lived in **families**. Children still **played games** and went to school. People still ate meals together and celebrated special days. The basic parts of life — loving your family, learning new things, working hard — have stayed the same even though the tools and technology have changed a lot.
+But some things would look familiar too. People still lived in **families**. Children still **played games**. Many went to school, and some had to work. People still ate meals together and celebrated special days. Eating together, playing, learning and working are still parts of life, though the tools have changed a lot.
 
-When we say **"long ago,"** we mean a time in the past, usually before anyone alive today was born. It might mean 100 years ago, when your great-grandparents were young. Or it might mean hundreds or even thousands of years ago. The farther back we go, the more different things look.
+When we say **"long ago,"** we mean a time many years in the past, and it is not one time. It can be when an old person you know was small, or the time of castles, or of the first farmers. So ask, "How long ago, and where?" The farther back we go, the more different things look.
 
-Comparing long ago to today helps us understand an important idea: **the world is always changing**. New inventions are created, new ideas spread, and people find better ways to do things. By looking at the past, we can appreciate what we have now and understand how we got here. We can also learn from the clever ways people solved problems long ago, even without modern tools.
+Comparing long ago to today helps us understand an important idea: **the world is always changing**. New things are invented and ideas spread, in some places sooner than in others. A new way may be quicker and still have a price, as cars are fast but loud and need fuel. Old and new are often used side by side. By looking at the past, we can appreciate what we have now and understand how we got here. We can also learn from the clever ways people solved problems long ago, even without modern tools.
+
+Some things are older than people think. Eyeglasses were made in Italy more than 700 years ago, violins were first made in the 1500s, printed newspapers began about 1605, the pendulum clock came in 1656, the piano about 1700 and people first flew in a hot-air balloon in 1783. Others came later: the telephone in 1876, light bulbs for homes about 1880, cars with gasoline engines in the 1880s, radio in the 1890s, flashlights about 1899, airplanes in 1903, zippers like ours and home refrigerators about 1913 and plastic bottles in 1947.
+
+New ways came one after another. For light there were wood fires, then oil lamps, gas street lamps from about 1806, electric bulbs and, after 2000, LED lamps for homes. For messages there were letters, then the telegram in the 1840s, the telephone, email in 1971 and much later video calls on cell phones. For music at home there was singing, then records, cassette tapes in 1963, CDs in 1982 and streaming. For travel there were horse carriages, then steam trains, cars, airplanes and, in 1969, a rocket that took people to the moon.

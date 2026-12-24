@@ -1,0 +1,510 @@
+{
+ "topic": "smoke-detector-and-co-alarm-maintenance",
+ "understand": {
+  "loud": "three loud beeps again and again: smoke or fire; four: carbon monoxide; both mean out, then call from outside",
+  "chirp": "one chirp every half minute or minute: battery low or alarm too old; tell a grown-up the same day",
+  "test": "the button tests horn and power, not whether the alarm still notices smoke; so it is replaced after 10 years",
+  "where": "smoke alarms in each bedroom, outside them and on every level; carbon monoxide alarms on every level and outside the bedrooms",
+  "who": "a grown-up presses the button, changes batteries and climbs; a child knows the sounds, writes dates on a plan and practices the way out"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells an alarm for now from a job for today"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "picks the right step and knows the reason"
+  },
+  "round": {
+   "claim": "produce",
+   "does": "draws where alarms belong and keeps the log"
+  },
+  "drill": {
+   "claim": "produce",
+   "does": "gets out by two ways and to the meeting place"
+  }
+ },
+ "errors": {
+  "too-calm": {
+   "looks": "treats a real alarm as something for later",
+   "suggests": "may have heard many false ones",
+   "next": "say: loud beeps: out first, questions outside"
+  },
+  "runs-from-a-chirp": {
+   "looks": "leaves home for a small job",
+   "suggests": "fair: it is loud and strange",
+   "next": "say: one chirp now and then is the battery; tell a grown-up today"
+  },
+  "silences-the-warning": {
+   "looks": "takes the warning away and leaves the cause",
+   "suggests": "may see the warning as the problem",
+   "next": "ask: what was it trying to tell us?"
+  },
+  "waits-too-long": {
+   "looks": "waits, or finishes something else first",
+   "suggests": "may not know how fast this gets worse",
+   "next": "ask: what is happening during each minute you wait?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks from outside",
+   "suggests": "may think you can see heat, germs or danger",
+   "next": "ask: what can we not see here? how could we find out safely?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look at a picture together and ask what it does"
+  },
+  "skips-a-step": {
+   "looks": "goes on before something is ready or checked",
+   "suggests": "may be in a hurry to see the result",
+   "next": "ask: what should be checked before the next step?"
+  }
+ },
+ "lines": {
+  "beep": "what do you do?",
+  "beep.out": "this can mean fire or poison gas | out first, questions outside",
+  "beep.tell": "nothing burns, and this alarm needs care | without it the alarm may stay silent in a fire",
+  "beep.co": "you cannot smell or see this gas, and it can kill before people feel ill",
+  "beep.gas": "gas can explode | touch no switch, use no phone inside",
+  "alarm.toast": "what does the grown-up do with the alarm?",
+  "alarm.toast.why": "an alarm with no battery is silent in the next fire too",
+  "alarm.unsure": "what does the family do?",
+  "alarm.unsure.why": "a fire grows fast; from outside you can still find out that it was nothing",
+  "alarm.old": "is it good?",
+  "alarm.old.why": "the button tests the horn; the part that notices smoke gets old; after 10 years a new one goes up",
+  "alarm.cat": "what do you do?",
+  "alarm.cat.why": "smoke can knock you out in a few breaths; nobody goes back in",
+  "alarm.hide": "where do you go?",
+  "alarm.hide.why": "firefighters look for people who hide, and that costs time",
+  "alarm.door": "what do you do?",
+  "alarm.door.why": "fire may be behind it, and a shut door holds back smoke | no other way out: stay behind the shut door, call 911, signal at the window",
+  "alarm.one": "what is missing?",
+  "alarm.one.why": "behind shut doors you may not hear it",
+  "alarm.both": "what else does it need?",
+  "alarm.both.why": "carbon monoxide is not smoke; it has no color and no smell",
+  "alarm.wake": "what does that mean?",
+  "alarm.wake.why": "most children sleep deeply; it is nobody's fault, and the plan must say who wakes you",
+  "alarm.alone": "what do you do?",
+  "alarm.alone.why": "A fire grows fast, and a call from inside costs time | call from outside, or let a neighbor call | never go back in",
+  "alarm.window": "what do you do?",
+  "alarm.window.why": "A shut door holds back smoke | at the window firefighters can see you, so wave a light cloth or a flashlight"
+ },
+ "tasks": [
+  {
+   "id": "out-now-or-tell",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "beep",
+    "groups": {
+     "out": "get out now, call from outside",
+     "tell": "tell a grown-up today"
+    },
+    "items": [
+     {
+      "t": "three loud beeps, a pause, three loud beeps",
+      "g": "out",
+      "e": {
+       "tell": "too-calm"
+      }
+     },
+     {
+      "t": "four loud beeps, a pause, four loud beeps",
+      "g": "out",
+      "e": {
+       "tell": "too-calm"
+      }
+     },
+     {
+      "t": "loud beeping at night, and you smell nothing",
+      "g": "out",
+      "e": {
+       "tell": "too-calm"
+      }
+     },
+     {
+      "t": "the carbon monoxide alarm sounds, and everybody feels fine",
+      "g": "out",
+      "e": {
+       "tell": "too-calm"
+      },
+      "w": "co"
+     },
+     {
+      "t": "smoke comes from the kitchen, and nobody is cooking",
+      "g": "out",
+      "e": {
+       "tell": "too-calm"
+      }
+     },
+     {
+      "t": "the fire bell rings in the hall of the apartment house",
+      "g": "out",
+      "e": {
+       "tell": "too-calm"
+      }
+     },
+     {
+      "t": "loud beeping while you are in the bathtub",
+      "g": "out",
+      "e": {
+       "tell": "too-calm"
+      }
+     },
+     {
+      "t": "it smells of rotten eggs near the stove",
+      "g": "out",
+      "e": {
+       "tell": "too-calm"
+      },
+      "w": "gas"
+     },
+     {
+      "t": "all the alarms in the house beep at once",
+      "g": "out",
+      "e": {
+       "tell": "too-calm"
+      }
+     },
+     {
+      "t": "loud beeping at a friend's house",
+      "g": "out",
+      "e": {
+       "tell": "too-calm"
+      }
+     },
+     {
+      "t": "one short chirp every minute",
+      "g": "tell",
+      "e": {
+       "out": "runs-from-a-chirp"
+      }
+     },
+     {
+      "t": "the date on the back is twelve years ago",
+      "g": "tell",
+      "e": {
+       "out": "runs-from-a-chirp"
+      }
+     },
+     {
+      "t": "a cobweb hangs over the alarm",
+      "g": "tell",
+      "e": {
+       "out": "runs-from-a-chirp"
+      }
+     },
+     {
+      "t": "somebody pressed TEST, and it stayed silent",
+      "g": "tell",
+      "e": {
+       "out": "runs-from-a-chirp"
+      }
+     },
+     {
+      "t": "there is no alarm in the bedroom",
+      "g": "tell",
+      "e": {
+       "out": "runs-from-a-chirp"
+      }
+     },
+     {
+      "t": "the little battery door hangs open",
+      "g": "tell",
+      "e": {
+       "out": "runs-from-a-chirp"
+      }
+     },
+     {
+      "t": "the battery was taken out for a toy",
+      "g": "tell",
+      "e": {
+       "out": "runs-from-a-chirp"
+      }
+     },
+     {
+      "t": "somebody painted over the alarm",
+      "g": "tell",
+      "e": {
+       "out": "runs-from-a-chirp"
+      }
+     },
+     {
+      "t": "one chirp now and then, with a new battery in it",
+      "g": "tell",
+      "e": {
+       "out": "runs-from-a-chirp"
+      }
+     },
+     {
+      "t": "a new alarm still lies in its box",
+      "g": "tell",
+      "e": {
+       "out": "runs-from-a-chirp"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "alarm-sense",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "askAbout",
+   "params": {
+    "ask": "alarm",
+    "items": [
+     {
+      "id": "toast",
+      "show": "The toast burned. The alarm beeps. The grown-up sees that only the toast smokes.",
+      "a": "Open a window and press the hush button",
+      "no": {
+       "Take the battery out": "silences-the-warning",
+       "Tie a bag over it": "silences-the-warning"
+      }
+     },
+     {
+      "id": "unsure",
+      "show": "The alarm beeps loudly. Nobody knows why.",
+      "a": "Everybody goes out, then calls 911",
+      "no": {
+       "Look for the fire in every room": "waits-too-long",
+       "Wait and see whether it stops": "waits-too-long"
+      }
+     },
+     {
+      "id": "old",
+      "show": "A smoke alarm is 13 years old. It beeps when the button is pressed.",
+      "a": "No, it needs replacing",
+      "no": {
+       "Yes, it beeps": "goes-by-the-look",
+       "Yes, with a new battery": "silences-the-warning"
+      }
+     },
+     {
+      "id": "cat",
+      "show": "You are out. The cat is still inside.",
+      "a": "Tell the firefighters",
+      "no": {
+       "Run in quickly, you know the way": "stays-in-danger",
+       "Open the door and call it": "stays-in-danger"
+      }
+     },
+     {
+      "id": "hide",
+      "show": "It smells of smoke. You are afraid.",
+      "a": "Outside, to the meeting place",
+      "no": {
+       "Under the bed": "stays-in-danger",
+       "Into the closet with the door shut": "stays-in-danger"
+      }
+     },
+     {
+      "id": "door",
+      "show": "The alarm sounds. Your bedroom door is shut. The door feels hot.",
+      "a": "Keep it shut and use another way out",
+      "no": {
+       "Open it a little to look": "stays-in-danger",
+       "Run through as fast as you can": "stays-in-danger"
+      }
+     },
+     {
+      "id": "one",
+      "show": "A house has two floors and one alarm, in the hall downstairs.",
+      "a": "Alarms in the bedrooms and upstairs",
+      "no": {
+       "A louder doorbell": "does-not-know-it-yet",
+       "Nothing, one can be heard everywhere": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "both",
+      "show": "A home has smoke alarms and a gas furnace.",
+      "a": "Carbon monoxide alarms",
+      "no": {
+       "Nothing, smoke alarms notice every gas": "goes-by-the-look",
+       "A second furnace": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "wake",
+      "show": "At the night drill you slept on while the alarm beeped.",
+      "a": "A grown-up must come and wake you",
+      "no": {
+       "You did something wrong": "does-not-know-it-yet",
+       "The drill does not count for you": "skips-a-step"
+      }
+     },
+     {
+      "id": "alone",
+      "show": "You are home alone for a while. The alarm beeps loudly.",
+      "a": "Go out at once, then call 911 from outside",
+      "no": {
+       "Phone a grown-up from your room first": "waits-too-long",
+       "Look for what is burning": "waits-too-long"
+      }
+     },
+     {
+      "id": "window",
+      "show": "The alarm sounds. Smoke is behind your bedroom door. There is no other way out.",
+      "a": "Door shut, call 911, signal at the window",
+      "no": {
+       "Open the door and crawl through the smoke": "stays-in-danger",
+       "Hide in the closet until it is quiet": "stays-in-danger"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-alarm-plan",
+   "can": "round",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "the bedrooms",
+      "rule": "one smoke alarm inside each bedroom and one outside"
+     },
+     {
+      "place": "every level of the home, the basement too",
+      "rule": "at least one smoke alarm on each level"
+     },
+     {
+      "place": "the hall outside the bedrooms",
+      "rule": "a carbon monoxide alarm too, with those words on it"
+     },
+     {
+      "place": "the kitchen",
+      "rule": "an alarm that beeps at every pancake is too close to the stove, and a grown-up moves it several feet away, but does not take it down"
+     }
+    ]
+   },
+   "materials": "paper, a pencil and a calendar",
+   "setup": "your child draws the rooms of your home at the table | you go round alone, press TEST on each alarm and read the date on its back | tell everybody first that it is only a test | then come back with what you found | today look above all at {place}",
+   "ask": "\"Where do alarms belong?\" | your child marks the places on the plan | the rule: {rule} | tell your child what each alarm did: beeped or silent, and its date | your child writes it on the plan and decides: \"Which one needs care today?\" (Silent, older than 10 years, or past its date.) \"Did you hear the beeps in here with the door shut?\" | \"What does the button not tell us?\" (Whether the alarm still notices smoke.) Mark the next month on the calendar",
+   "watch": [
+    {
+     "see": "finds a place with no alarm",
+     "means": "your child may use the plan and not only the list",
+     "next": "put an alarm on the shopping list today | some fire departments give alarms away"
+    },
+    {
+     "see": "asks what happens with the silent one",
+     "means": "the battery is empty, or the alarm is dead",
+     "next": "say, \"I change the battery now | if it stays silent, we get a new alarm today.\""
+    },
+    {
+     "see": "is frightened by the noise",
+     "means": "it is made to be loud",
+     "next": "say when the next test comes, and let your child wait farther away"
+    },
+    {
+     "see": "wants to press the button",
+     "means": "that is a fair wish",
+     "next": "say, \"The button is my part | the plan is yours.\""
+    }
+   ],
+   "safety": "in a rented home the landlord may be the one to replace alarms, so ask today"
+  },
+  {
+   "id": "two-ways-out",
+   "can": "drill",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "scene": "everybody is in the kitchen",
+      "twist": "the front door is blocked by fire",
+      "answer": "use another way out"
+     },
+     {
+      "scene": "everybody is in their own room with the door shut",
+      "twist": "your door feels hot, or smoke comes in under it",
+      "answer": "the door stays shut, and you use another way out; if there is none, stay behind the shut door, call 911 and signal at the window"
+     },
+     {
+      "scene": "it is night in our game, and everybody lies on their bed",
+      "twist": "somebody does not wake up",
+      "answer": "a grown-up fetches them, never a child"
+     },
+     {
+      "scene": "you are alone in the living room",
+      "twist": "nobody answers when you shout",
+      "answer": "go out alone, do not look for anybody, and call 911 from outside or let a neighbor call"
+     }
+    ]
+   },
+   "materials": "A drawing of your home with two ways out of each room and a meeting place",
+   "setup": "do this by day with the lights on, and go along with your child the whole time | say, \"This is practice, there is no fire.\" | the scene: {scene} | call out three loud beeps yourself",
+   "ask": "walk out together, take nothing, shut doors behind you and go to the meeting place | then ask about the twist: \"What if {twist}?\" | answer: {answer} | A second way through a window is only pointed at, never used in practice | at the meeting place ask, \"Who counts us? | who calls 911, and what do they say?\" (The address, that there is a fire, and who is missing.) \"What stood in the way?\" | clear it today",
+   "watch": [
+    {
+     "see": "goes straight out and stays out",
+     "means": "your child may do it without thinking when it counts",
+     "next": "next time, take a different scene"
+    },
+    {
+     "see": "goes back for a toy or a shoe",
+     "means": "that is a strong wish",
+     "next": "say, \"Things stay | you are what we want.\""
+    },
+    {
+     "see": "would crawl through the smoke first",
+     "means": "your child may have heard: get low and go",
+     "next": "say, \"Another way out comes first | low under smoke only if that is the only way out.\""
+    },
+    {
+     "see": "is afraid afterward",
+     "means": "fire is a big thought",
+     "next": "say, \"Alarms and practice are what keep us safe.\" | end with something nice"
+    }
+   ],
+   "safety": "smoke or fire: Everybody gets out at once, takes nothing and shuts doors behind them | feel a shut door with the back of your hand | if it is hot or has smoke behind it, it stays shut: use another way out | if there is no other way out, stay behind the shut door, call 911 and signal at the window | crawl low under smoke only if that is the only way out | go to the meeting place, call 911 from outside and never go back in"
+  }
+ ],
+ "left_out": {
+  "a child under the alarm": "climbing, noise and batteries; a grown-up tests, a child keeps the plan",
+  "a drill at night": "for the grown-ups to plan; the page tells them why",
+  "how the sensor works": "one sentence is enough"
+ },
+ "sources": [
+  "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/",
+  "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/home-fire-escape-plans/",
+  "https://www.usfa.fema.gov/prevention/home-fires/at-risk-audiences/children/index.html (opened: feel the door, use the other exit, stay low, never go back)",
+  "https://www.nfpa.org/-/media/project/storefront/catalog/files/home-fire-safety/emac/educationalmessagesdeskreference.pdf (opened: messages 4.2 and 4.3)",
+  "https://www.villageofpennyan.gov/uploads/1/2/3/8/123892065/nfpa-learn-the-sounds.pdf",
+  "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers",
+  "https://www.sciencedaily.com/releases/2011/03/110311121842.htm (opened: 78 of 100 children slept through 30 seconds of alarm)",
+  "https://www.cpsc.gov/vi-VN/node/20604 (summary only: drill at night to see whether children wake up)",
+  "https://portal.ct.gov/pura/gas-pipeline-safety/what-to-do-if--you-smell-natural-gas (from practice/SAFETY-FACTS.md, not opened again)",
+  "https://healthychildren.org/English/safety-prevention/all-around/Pages/Fire-Safety.aspx and https://kidshealth.org/CHOC/en/parents/fire-safety.html (both opened)",
+  "https://www.usfa.fema.gov/gallery/pictographs/escape-planning.html (opened: hot or smoky door stays shut, use the second way, cannot get out: door shut, 911, signal at the window)"
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "title": "Adding with a new ten",
+ "intro": "Your child is learning that when the ones make ten or more, ten of them become one ten.",
+ "errors": {
+  "misses-the-new-ten": {
+   "means": "Your child may look at the tens first.",
+   "next": "Cover the tens and add only the ones."
+  },
+  "overlooks-that-nothing-is-left": {
+   "means": "Your child may think that a new ten always leaves ones.",
+   "next": "Count the ones: ten exactly."
+  },
+  "overlooks-the-rest": {
+   "means": "Your child may stop at the ten.",
+   "next": "Ask, \"How many more than ten?\""
+  },
+  "sees-a-ten-too-soon": {
+   "means": "Your child may look at the tens, or add wrong.",
+   "next": "Cover the tens and add only the ones."
+  },
+  "forgets-the-new-ten": {
+   "means": "Your child may write the ones and leave the new ten out.",
+   "next": "Build the ones. Ask, \"Is there a full ten in them? Where did it go?\""
+  },
+  "writes-both-digits": {
+   "means": "Your child may write all the ones, 12, in the ones place.",
+   "next": "Ask, \"How many tens are in those 12 ones?\""
+  },
+  "other-sum": {
+   "means": "Your child may have read past the sign.",
+   "next": "Point to the sign and say aloud what it asks."
+  },
+  "misses-the-slip": {
+   "means": "Your child may look at the last digit only.",
+   "next": "Ask, \"About how much must it be?\""
+  },
+  "takes-one-slip-for-the-other": {
+   "means": "Your child may see that it is wrong, but not why.",
+   "next": "Work out the ones first and ask, \"What should stand there?\""
+  },
+  "sees-a-slip-that-is-not-there": {
+   "means": "Your child may expect a slip every time.",
+   "next": "Work it out yourself first, then compare."
+  }
+ },
+ "tasks": {
+  "will-there-be-a-new-ten": {
+   "title": "A new ten?",
+   "about": "This checks whether your child can see if the ones make a new ten."
+  },
+  "add-past-a-ten": {
+   "title": "Add past a ten",
+   "about": "This checks whether your child can add when the ones make ten or more."
+  },
+  "find-the-slip": {
+   "title": "Find the slip",
+   "about": "This checks whether your child can find what went wrong in a sum."
+  },
+  "never-ten-single-ones": {
+   "title": "The ten bank",
+   "materials": "Paper strips of ten squares and single squares, or bundles of ten toothpicks and loose ones, and paper and a pencil. Blunt scissors, if you cut the strips.",
+   "setup": "The rule of the bank: nobody may keep ten or more single ones. Your child lays out {a} in tens and ones.",
+   "say": "Say, \"Here are {b} more ones.\" Ask, \"How many single ones do you have now? May you keep them all?\" Your child trades ten ones for a ten. Ask, \"How many tens and ones now? Did you win or lose anything?\" Go on and add {b} again. Answer: {o} ones, trade ten of them: {n}. With {b} more you reach {n2}: {tr}.",
+   "watch": [
+    {
+     "see": "Trades without being told.",
+     "means": "Your child may see ten ones as a ten.",
+     "next": "Ask, \"How many ones may stay at most?\""
+    },
+    {
+     "see": "Trades, but takes no ten for the ten ones.",
+     "means": "Your child may feel it as taking away.",
+     "next": "Say, \"Give me ten ones, I give you a ten. Is that fair?\""
+    },
+    {
+     "see": "Puts in more than ten ones for one ten.",
+     "means": "Your child may think that the ones have to go.",
+     "next": "Count out ten and ask, \"What about the rest?\""
+    },
+    {
+     "see": "Works it out by going to the next ten first.",
+     "means": "That is a good way too.",
+     "next": "Ask, \"How many did you need to fill the ten?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down, if you cut the strips. A grown-up counts toothpicks out and in, and they are not for running about. Small pieces are a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  },
+  "what-is-the-little-one": {
+   "title": "The little 1",
+   "materials": "Paper strips of ten squares and single squares, or bundles of ten toothpicks and loose ones, and paper and a pencil. Blunt scissors, if you cut the strips.",
+   "setup": "Write {a} and under it {b}, ones under ones. Write the {r} below and a little 1 above the tens.",
+   "say": "Ask, \"Where does this little 1 come from? Show it to me with strips and squares. Is it worth 1 or 10? What would the answer be if we forgot it? How much would be lost?\" Your child finishes the sum. Answer: {o} ones are 1 ten and {r} ones, so the little 1 is worth 10. The total is {s}; without it {w}, ten too few.",
+   "watch": [
+    {
+     "see": "Points to ten squares or a strip.",
+     "means": "Your child may see the little 1 as a real ten.",
+     "next": "Ask, \"Could it ever be a little 2, with two numbers?\""
+    },
+    {
+     "see": "Says that you just have to write it.",
+     "means": "Your child may know the step, not the reason.",
+     "next": "Lay out the ones and bundle ten."
+    },
+    {
+     "see": "Says that it is worth 1.",
+     "means": "Your child may read the digit, not the place.",
+     "next": "Ask, \"Above which place does it stand?\""
+    },
+    {
+     "see": "Writes the little 1 somewhere else, or adds it in the head.",
+     "means": "Other ways of writing are fine.",
+     "next": "Ask, \"When do you add it?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down, if you cut the strips. A grown-up counts toothpicks out and in, and they are not for running about. Small pieces are a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  }
+ },
+ "lines": {
+  "ten": "Look at the ones. What happens? Tap one. Then tap the check mark.",
+  "ten.no": "The ones make nine or fewer, so they fit in one place.",
+  "ten.even": "The ones make just ten. That is a new ten and 0 ones.",
+  "ten.more": "The ones make more than ten. Ten become a new ten.",
+  "slip.p47": "Is it right? If not, what went wrong? Tap one. Then tap the check mark.",
+  "slip.p47.why": "7 and 5 make 12, a ten and 2. So 47 + 35 = 82.",
+  "slip.p28": "Is it right? If not, what went wrong? Tap one. Then tap the check mark.",
+  "slip.p28.why": "8 and 6 make 14, a ten and 4. So 28 + 36 = 64.",
+  "slip.p56": "Is it right? If not, what went wrong? Tap one. Then tap the check mark.",
+  "slip.p56.why": "6 and 7 make 13, a ten and 3. So 56 + 37 = 93.",
+  "slip.p19": "Is it right? If not, what went wrong? Tap one. Then tap the check mark.",
+  "slip.p19.why": "9 and 4 make 13, a ten and 3. So 19 + 64 = 83.",
+  "slip.p38": "Is it right? If not, what went wrong? Tap one. Then tap the check mark.",
+  "slip.p38.why": "8 and 5 make 13, a ten and 3. So 38 + 25 = 63.",
+  "slip.p45": "Is it right? If not, what went wrong? Tap one. Then tap the check mark.",
+  "slip.p45.why": "5 and 9 make 14, a ten and 4. So 45 + 29 = 74.",
+  "slip.p67": "Is it right? If not, what went wrong? Tap one. Then tap the check mark.",
+  "slip.p67.why": "7 and 8 make 15, a ten and 5. So 67 + 18 = 85.",
+  "slip.p54": "Is it right? If not, what went wrong? Tap one. Then tap the check mark.",
+  "slip.p54.why": "4 and 8 make 12, a ten and 2. So 54 + 38 = 92.",
+  "slip.p26": "Is it right? If not, what went wrong? Tap one. Then tap the check mark.",
+  "slip.p26.why": "6 and 8 make 14, a ten and 4. So 26 + 48 = 74.",
+  "slip.p39": "Is it right? If not, what went wrong? Tap one. Then tap the check mark.",
+  "slip.p39.why": "9 and 3 make 12, a ten and 2. So 39 + 13 = 52.",
+  "slip.p73": "Is it right? If not, what went wrong? Tap one. Then tap the check mark.",
+  "slip.p73.why": "3 and 9 make 12, a ten and 2. So 73 + 19 = 92.",
+  "slip.p16": "Is it right? If not, what went wrong? Tap one. Then tap the check mark.",
+  "slip.p16.why": "6 and 7 make 13, a ten and 3. So 16 + 57 = 73."
+ }
+}

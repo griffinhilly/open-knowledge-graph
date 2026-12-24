@@ -1,0 +1,170 @@
+{
+ "title": "The layers of the Earth",
+ "intro": "Your child is learning the layers from outside in: crust, mantle, liquid outer core and solid inner core. Nobody has been there, and earthquake waves show what is inside.",
+ "errors": {
+  "mantle-is-lava": {
+   "means": "Lava comes from below, so it may seem that all is liquid there.",
+   "next": "Ask, \"Could a layer of runny lava carry the land for a billion years?\""
+  },
+  "mixes-the-two-cores": {
+   "means": "Both are hot metal, so your child may swap them.",
+   "next": "Say that the inner core has the most pressure and is squeezed solid, and the outer core is liquid."
+  },
+  "crust-is-thick": {
+   "means": "All we ever see is crust, so your child may think it is much thicker.",
+   "next": "Look at the paper strip. Ask, \"Where does the deepest hole end?\""
+  },
+  "hotter-means-liquid": {
+   "means": "At home warm things melt, so your child may think the hottest layer must be liquid.",
+   "next": "Ask, \"What else is strongest at the center besides the heat?\""
+  },
+  "mixes-the-layers": {
+   "means": "Four names are a lot to hold.",
+   "next": "Say them together from outside in, with a finger moving down."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have started from the end, or read the task the other way.",
+   "next": "Ask, \"Which of these comes before the others? Put a finger on it.\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may not be sure of this part yet, or may have tapped too fast.",
+   "next": "Tell the whole line in your own words, then have your child place these three again."
+  }
+ },
+ "tasks": {
+  "which-layer": {
+   "title": "Which layer?",
+   "about": "This checks whether your child can put facts in the right layer."
+  },
+  "on-the-way-down": {
+   "title": "On the way down",
+   "about": "This checks whether your child can put places in order from the ground to the center."
+  },
+  "how-can-we-know": {
+   "title": "How can we know?",
+   "about": "This checks whether your child can reason about layers nobody has seen."
+  },
+  "strip-to-the-center": {
+   "title": "Strip to the center",
+   "materials": "A strip of paper 65 centimeters long, taped together if needed, a ruler, a pencil and colors.",
+   "setup": "Write ground at one end. Use a scale of {scale}.",
+   "say": "Ask, \"How thick will the crust be?\" Your child makes a light mark as a bet, also for the end of the mantle and of the liquid core. Then measure from the ground end. {marks}. Color them. Ask, \"What surprises you? How far down have people drilled?\" {tiny}. Ask, \"Which layers can we only know from waves and rocks?\"",
+   "values": {
+    "crust: the first 3 to 4 millimeters; end of the mantle: 29 centimeters; end of the outer core: 51 and a half centimeters; center: nearly 64 centimeters": "Crust: the first 3 to 4 millimeters. End of the mantle: 29 centimeters. End of the outer core: 51 and a half centimeters. Center: nearly 64 centimeters",
+    "crust: the first 2 millimeters; end of the mantle: 14 and a half centimeters; end of the outer core: nearly 26 centimeters; center: nearly 32 centimeters": "Crust: the first 2 millimeters. End of the mantle: 14 and a half centimeters. End of the outer core: nearly 26 centimeters. Center: nearly 32 centimeters",
+    "the deepest hole is about 1 millimeter": "The deepest hole is about 1 millimeter",
+    "the deepest hole is a little more than half a millimeter: a thin pencil line": "The deepest hole is a little more than half a millimeter: a thin pencil line"
+   },
+   "watch": [
+    {
+     "see": "Sees that all we know by eye is a thin line.",
+     "means": "Your child has a feeling for the true size.",
+     "next": "Ask, \"What do most drawings in books get wrong?\""
+    },
+    {
+     "see": "Makes the crust thick so that it can be seen.",
+     "means": "Most books do it too.",
+     "next": "Draw a magnifying-glass bubble beside it for the details."
+    },
+    {
+     "see": "Mixes up the marks.",
+     "means": "All are measured from the ground, not from the last mark.",
+     "next": "Lay the ruler at the ground end each time."
+    }
+   ]
+  },
+  "what-is-in-the-box": {
+   "title": "What is in the box?",
+   "materials": "Two small boxes of the same kind that close well, secret things from the house such as a ball, a wooden spoon, a sock or a bunch of keys, and tape.",
+   "setup": "You put one or two things into one box, tape it shut and keep the secret.",
+   "say": "Say, \"This is the Earth, and nobody can open it.\" {way}. Ask, \"What can you say for sure? What is a guess?\" Write both lists. Ask, \"Which test would you do next?\" Then say: {like}. Open the box, or leave it closed and say, \"With the real Earth we never can.\"",
+   "values": {
+    "tilt it slowly and listen": "Tilt it slowly and listen",
+    "feel its weight and where it is heaviest": "Feel its weight and where it is heaviest",
+    "shake it gently, then compare with an empty box of the same kind": "Shake it gently, then compare with an empty box of the same kind"
+   },
+   "watch": [
+    {
+     "see": "Keeps sure and guess apart.",
+     "means": "Your child thinks like the people who study the Earth.",
+     "next": "Swap: your child hides something for you."
+    },
+    {
+     "see": "Wants to peek.",
+     "means": "That is only natural.",
+     "next": "Say, \"We will open it at the end. First one more test.\""
+    },
+    {
+     "see": "Names one thing and stops.",
+     "means": "A quick guess feels like knowing.",
+     "next": "Ask, \"What else would sound just the same?\""
+    }
+   ],
+   "safety": "Nothing sharp, breakable or alive in the box. No batteries or magnets. Small things: choking risk for a child under 3 or one who mouths things. Count them and put them away after."
+  },
+  "mend-the-inside-idea": {
+   "title": "Mend the inside idea",
+   "materials": "Paper and a pencil.",
+   "setup": "Read the sentence as if a friend had said it.",
+   "say": "Say, \"A friend says: {idea}.\" Ask, \"What would you answer? Draw it if you like.\" Answer: {ans}. Then ask, {ask2}.",
+   "values": {
+    "no: the mantle is solid rock; it only creeps, a few centimeters a year; small parts melt and feed volcanoes": "no. The mantle is solid rock. It only creeps, a few centimeters a year. Small parts melt and feed volcanoes",
+    "no: people never even got through the crust; it gets too hot, and the rock presses too hard": "no. People never even got through the crust. It gets too hot, and the rock presses too hard",
+    "not always: the inner core is the hottest and solid, since it is squeezed so hard": "not always. The inner core is the hottest and solid, since it is squeezed so hard",
+    "no: they lie round each other, like the parts of a peach, all the way round the Earth": "no. They lie round each other, like the parts of a peach, all the way round the Earth",
+    "what else is solid and still flows if you wait? (a glacier)": "\"What else is solid and still flows if you wait?\" (A glacier)",
+    "where would you come out if you could? find it on a globe (from most places in North America: in the Indian Ocean)": "\"Where would you come out if you could?\" Find it on a globe together (from most places in North America, in the Indian Ocean)",
+    "which two things decide if metal melts? (heat and pressure)": "\"Which two things decide if metal melts?\" (Heat and pressure)",
+    "which layer is under your feet, and which under the feet of someone in Australia? (the same ones)": "\"Which layer is under your feet, and which under the feet of someone in Australia?\" (The same ones)"
+   },
+   "watch": [
+    {
+     "see": "Gives a reason and not only the right name.",
+     "means": "Your child understands the layers.",
+     "next": "Ask your child to think of a wrong idea for you to mend."
+    },
+    {
+     "see": "Agrees with the friend.",
+     "means": "Films and books show it that way.",
+     "next": "Ask, \"How do we know?\" Tell the story of the earthquake waves."
+    },
+    {
+     "see": "Draws flat layers.",
+     "means": "The ground looks flat to us.",
+     "next": "Draw a circle first, then ask where the center is."
+    }
+   ],
+   "safety": "No digging of deep holes: no deeper than the knees of the smallest person, no tunnels, and fill them in. Sand and soil can fall in and bury a person."
+  }
+ },
+ "lines": {
+  "which-layer": "Which layer of the Earth is this? Tap one. Then tap the check mark.",
+  "which-layer.crust": "This is the crust: the thin, cool, rocky outside on which we live.",
+  "which-layer.mantle": "This is the mantle: the thickest layer, hot solid rock that creeps very slowly.",
+  "which-layer.outer": "This is the outer core: liquid iron and nickel.",
+  "which-layer.inner": "This is the inner core: a solid ball of metal at the center.",
+  "which-layer.r4": "The hole is about 12 kilometers deep, and there the crust is about three times as thick.",
+  "which-layer.r8": "It is solid and still moves, about as fast as fingernails grow.",
+  "which-layer.r14": "The flow of liquid iron makes the Earth's magnetic field.",
+  "which-layer.r19": "It is hot enough to melt, but the pressure keeps it solid.",
+  "which-layer.r21": "The heat would melt it. The huge pressure does not let it.",
+  "ground-to-center": "You travel straight down from the grass. Put these in order. Tap them in order. Then tap the check mark.",
+  "ground-to-center.why": "From the ground, the cellar, mine and drill hole are all in the crust. Below come mantle, liquid outer core and solid inner core.",
+  "layers-why.waves": "What does that tell? Tap one. Then tap the check mark.",
+  "layers-why.waves.why": "The waves are stopped by the liquid outer core.",
+  "layers-why.lava": "What does that show about the mantle? Tap one. Then tap the check mark.",
+  "layers-why.lava.why": "Most of the mantle is solid. Only small parts of it melt, mostly near the top.",
+  "layers-why.hole": "How far did they get? Tap one. Then tap the check mark.",
+  "layers-why.hole.why": "12 of 6,371 is only about 2 steps out of 1,000.",
+  "layers-why.hot": "How can the hotter one be solid? Tap one. Then tap the check mark.",
+  "layers-why.hot.why": "Great pressure keeps the metal from melting.",
+  "layers-why.pitch": "Which layer behaves a bit like that? Tap one. Then tap the check mark.",
+  "layers-why.pitch.why": "The mantle is solid when you hit it, and it creeps when you wait millions of years.",
+  "layers-why.ball": "What fits best? Tap one. Then tap the check mark.",
+  "layers-why.ball.why": "Under land the crust is about 6 thousandths of the way to the center, less than a millimeter on the ball. Under the sea it is thinner still.",
+  "layers-why.mine": "What does it show? Tap one. Then tap the check mark.",
+  "layers-why.mine.why": "The mine is about 4 kilometers deep, still in the crust.",
+  "layers-why.hollow": "What speaks against it? Tap one. Then tap the check mark.",
+  "layers-why.hollow.why": "Weight and earthquake waves both show that it is packed full."
+ }
+}

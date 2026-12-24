@@ -1,0 +1,11 @@
+{
+ "id": "magnets-and-magnetic-poles",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"They push apart\", \"They pull toward each other\", \"Nothing happens\", \"They spin around\"]",
+   "new": "  options: [\"They push each other apart\", \"They pull toward each other\", \"Nothing happens\", \"They spin around\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

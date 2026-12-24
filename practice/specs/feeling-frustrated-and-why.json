@@ -1,0 +1,426 @@
+{
+ "topic": "feeling-frustrated-and-why",
+ "understand": {
+  "what": "frustrated = annoyed and stuck, because something stands between you and what you want",
+  "find": "name what is in the way; different blocks need different things: practice or another way, a repair, waiting, or help",
+  "not_you": "it says nothing about how smart you are; easy things can be frustrating too, such as a stuck zipper",
+  "choices": "try another way, take a break, ask for help, make it smaller, or stop; stopping can be a good choice",
+  "body": "being hungry, tired or in a noisy place makes it bigger",
+  "help": "if one kind of work, such as reading, is a fight almost every day: ask the teacher"
+ },
+ "can": {
+  "block": {
+   "claim": "recognize",
+   "does": "finds what kind of thing is in the way"
+  },
+  "ways": {
+   "claim": "transfer",
+   "does": "finds different ways on from one stuck place"
+  },
+  "stop": {
+   "claim": "explain",
+   "does": "weighs going on against stopping, with a reason"
+  },
+  "real": {
+   "claim": "produce",
+   "does": "meets a small stuck place and notices what helps"
+  },
+  "hint": {
+   "claim": "produce",
+   "does": "asks for the size of help child wants"
+  }
+ },
+ "errors": {
+  "blames-the-self": {
+   "looks": "says it is a matter of learning, when a thing is broken or missing",
+   "suggests": "may think being stuck is always own fault",
+   "next": "ask: could even an expert do it with that pen?"
+  },
+  "blames-the-thing": {
+   "looks": "says something is broken, when it takes practice",
+   "suggests": "may be easier to say",
+   "next": "ask: could someone else do it with the same thing?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-in-the-way",
+   "can": "block",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "about": "story",
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "way",
+    "groups": {
+     "skill": "I have not learned it yet",
+     "thing": "something is missing or broken",
+     "time": "I have to wait"
+    },
+    "items": [
+     {
+      "t": "I want to whistle. Only air comes out.",
+      "g": "skill"
+     },
+     {
+      "t": "I want to juggle. The balls are fine, but I drop them.",
+      "g": "skill"
+     },
+     {
+      "t": "I want to tie a bow. I mix up the loops.",
+      "g": "skill"
+     },
+     {
+      "t": "I want to play a tune. The recorder works, but my fingers get mixed up.",
+      "g": "skill",
+      "e": {
+       "thing": "blames-the-thing"
+      }
+     },
+     {
+      "t": "I want to draw a horse. It keeps looking like a dog.",
+      "g": "skill",
+      "e": {
+       "thing": "blames-the-thing"
+      }
+     },
+     {
+      "t": "I want to finish the puzzle. The last piece is not in the box.",
+      "g": "thing",
+      "e": {
+       "skill": "blames-the-self"
+      }
+     },
+     {
+      "t": "I want to write. The pen is dry.",
+      "g": "thing",
+      "e": {
+       "skill": "blames-the-self"
+      }
+     },
+     {
+      "t": "I want to ride. The tire is flat.",
+      "g": "thing",
+      "e": {
+       "skill": "blames-the-self"
+      }
+     },
+     {
+      "t": "I want to close my jacket. The zipper is torn out.",
+      "g": "thing",
+      "e": {
+       "skill": "blames-the-self"
+      }
+     },
+     {
+      "t": "I want light. The bulb has burned out.",
+      "g": "thing",
+      "e": {
+       "skill": "blames-the-self"
+      }
+     },
+     {
+      "t": "I want to swing. Two children are ahead of me.",
+      "g": "time"
+     },
+     {
+      "t": "I want to eat the cake. It is still baking.",
+      "g": "time"
+     },
+     {
+      "t": "I want to open my present. My birthday is on Sunday.",
+      "g": "time"
+     },
+     {
+      "t": "I want to paint the box. The glue is still wet.",
+      "g": "time"
+     },
+     {
+      "t": "I want a library book. The library opens at ten.",
+      "g": "time"
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-ways-on",
+   "can": "ways",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Kim",
+      "story": "Kim builds a bridge of paper. It bends every time the toy car drives over it.",
+      "ways": "fold the paper; ask how real bridges are made; use a lighter car"
+     },
+     {
+      "who": "Ben",
+      "story": "Ben cannot solve the fourth of ten sums. The page is due tomorrow.",
+      "ways": "do the others first; ask what the question means; write the teacher where he is stuck"
+     },
+     {
+      "who": "Mia",
+      "story": "Mia learns a song. She stumbles at the same place each time.",
+      "ways": "play only that place, slowly; ask someone to show it; play another song and come back"
+     },
+     {
+      "who": "Omar",
+      "story": "Omar has knotted his kite string into a ball.",
+      "ways": "loosen one loop at a time; hold it while a friend pulls; cut it and tie on new string"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: {story}",
+   "ask": "ask: what exactly is in the way? | then find three different ways on: one on your own, one with help, one that changes the plan | could be: {ways} | ask: which would you try first? why that one?",
+   "watch": [
+    {
+     "see": "three ways that really differ",
+     "means": "has more than try harder",
+     "next": "ask: what if none of them works?"
+    },
+    {
+     "see": "three times: try again",
+     "means": "sticking to it is one way",
+     "next": "ask: what could be different the next time?"
+    },
+    {
+     "see": "only: ask someone",
+     "means": "a good way",
+     "next": "ask: what would you say to them, so that they know where you are stuck?"
+    },
+    {
+     "see": "says to throw it away",
+     "means": "stopping is a way too",
+     "next": "ask: how would {who} feel about that tomorrow?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "go-on-or-stop",
+   "can": "stop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Leo",
+      "story": "Leo has been at the same puzzle for an hour. His eyes sting and he snaps at everyone.",
+      "think": "tired eyes; the puzzle can wait on the table"
+     },
+     {
+      "who": "Ana",
+      "story": "Ana has had three violin lessons. It squeaks, and she had hoped to play a song by now.",
+      "think": "three lessons are few; does she like the sound of a violin?"
+     },
+     {
+      "who": "Sam",
+      "story": "Sam joined a chess club to be with a friend. The friend has left, and Sam does not like chess.",
+      "think": "what he likes; whom he promised something"
+     },
+     {
+      "who": "Eva",
+      "story": "Eva has knitted half a scarf. Now she does not like the color any more.",
+      "think": "the hours in it; whether somebody else would like it; the wool could become something new"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: {story}",
+   "ask": "one of you speaks for going on, the other for stopping, one minute each; then swap sides | ask: what would you want to know before you decide? | some things to think about: {think} | there is no one right answer",
+   "watch": [
+    {
+     "see": "gives a reason for both sides",
+     "means": "can weigh it",
+     "next": "ask: is there something in between?"
+    },
+    {
+     "see": "says never give up",
+     "means": "has heard it often",
+     "next": "ask: what if it hurts, or costs too much?"
+    },
+    {
+     "see": "says stop at once",
+     "means": "being stuck is unpleasant",
+     "next": "ask: what would {who} miss?"
+    },
+    {
+     "see": "finds a third way",
+     "means": "often the best",
+     "next": "ask how it would go"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-bit-too-hard",
+   "can": "real",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "paper and pencil",
+      "job": "write your name with the other hand, so that a friend could read it",
+      "safe": "sit down to do it"
+     },
+     {
+      "need": "a mirror, paper, pencil",
+      "job": "draw a star while looking only at the mirror",
+      "safe": "a mirror that stands firmly or hangs"
+     },
+     {
+      "need": "a deck of cards",
+      "job": "build a house of cards two floors high",
+      "safe": "on a table, not where small children crawl"
+     },
+     {
+      "need": "a pair of shoes with laces",
+      "job": "tie a bow with one hand each, as a team",
+      "safe": "shoes on the table or floor, not on feet"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "choose a time when child is rested and fed | you do it too, at the same time | say: this is meant to be tricky; it does not matter if we finish",
+   "ask": "both try for about three minutes: {job} | when one of you is stuck, that one says aloud: I am stuck at ... | then each says one thing that helped a bit, or made it worse | stop when either wants to",
+   "watch": [
+    {
+     "see": "says where it is stuck",
+     "means": "knows what is in the way",
+     "next": "ask: do you want an idea, or do you want to find it?"
+    },
+    {
+     "see": "gets cross",
+     "means": "it was meant to be hard",
+     "next": "say: it is annoying, me too; break, other way, or stop?"
+    },
+    {
+     "see": "gives up at once",
+     "means": "may have had enough hard things today",
+     "next": "fine; do yours and grumble aloud"
+    },
+    {
+     "see": "finds it easy",
+     "means": "hard is different for everyone",
+     "next": "ask child to show you"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no time to beat, no comparing who was better | {safe}"
+  },
+  {
+   "id": "size-of-help",
+   "can": "hint",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "a page of school work",
+      "small": "I read the question aloud",
+      "middle": "we do a similar one together",
+      "big": "I show you this one, step by step"
+     },
+     {
+      "what": "something you are building",
+      "small": "I hold it still",
+      "middle": "I tell you which part to look at again",
+      "big": "I do this piece and you do the next"
+     },
+     {
+      "what": "a zipper, a button or a knot",
+      "small": "I tell you what I see",
+      "middle": "I start it and you finish",
+      "big": "I do it, and we practice another day"
+     }
+    ]
+   },
+   "materials": "the work child is stuck at",
+   "setup": "use it when child is really stuck on {what}",
+   "ask": "say: which help would you like: small, middle or big? | small: {small} | middle: {middle} | big: {big} | give exactly that, then stop | child may choose again",
+   "watch": [
+    {
+     "see": "chooses small",
+     "means": "wants to find it",
+     "next": "give it, then sit on your hands"
+    },
+    {
+     "see": "chooses big",
+     "means": "has had enough for now, or never saw how it goes",
+     "next": "do it slowly; ask if child wants to do the last bit"
+    },
+    {
+     "see": "says: go away",
+     "means": "needs room",
+     "next": "say: I am in the kitchen; call me"
+    },
+    {
+     "see": "cries or throws things",
+     "means": "past the point of choosing",
+     "next": "leave the work; first food, rest or company"
+    },
+    {
+     "see": "the same kind of work is a fight almost every day",
+     "means": "may need another way of teaching, glasses, or a check of how child learns",
+     "next": "talk to the teacher, and to child's doctor"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "never do it over the head of child, unless there is danger"
+  }
+ ],
+ "left_out": {
+  "things you can control and things you cannot": "the game and the worry plan in feeling-anxious do it with real cases",
+  "calming down when very angry": "feeling-angry and calming-down-strategies have it",
+  "frustration shows that you are learning": "sometimes true; a broken pen teaches little"
+ },
+ "sources": [
+  "https://www.pbs.org/parents/thrive/stick-with-it-encouraging-persistence-in-kids",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12379839 (summary only)"
+ ],
+ "lines": {
+  "way": "what is in the way?",
+  "way.skill": "nothing is broken and there is no wait; practice, help or another way is what is needed",
+  "way.thing": "nobody could do it like this; it has to be mended, found or replaced",
+  "way.time": "nothing is wrong and nothing is missing; the time has not come yet"
+ }
+}

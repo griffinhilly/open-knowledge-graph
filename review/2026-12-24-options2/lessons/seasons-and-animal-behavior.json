@@ -1,0 +1,11 @@
+{
+ "id": "seasons-and-animal-behavior",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"They get bored in one place\", \"Their food runs out in the winter\", \"They want to see new places\", \"Other birds tell them to go\"]",
+   "new": "  options: [\"They get bored staying in one place\", \"Their food runs out in the winter\", \"They want to see new places\", \"Other birds tell them to go\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

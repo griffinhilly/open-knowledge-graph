@@ -1,0 +1,730 @@
+{
+ "topic": "email-fundamentals",
+ "understand": {
+  "fields": "To: you must do or answer something; Cc: you should know; Bcc: you get it and nobody else sees that",
+  "reply": "Reply goes to the sender, Reply all to everybody who is shown",
+  "subj": "the subject says what it is about before the email is opened",
+  "stay": "an email stays: it can be stored, copied and sent on",
+  "trust": "a name at the top can be faked; do not open a file you did not expect"
+ },
+ "can": {
+  "who": {
+   "claim": "transfer",
+   "does": "says who sees what"
+  },
+  "reply": {
+   "claim": "recognize",
+   "does": "chooses Reply or Reply all"
+  },
+  "subject": {
+   "claim": "recognize",
+   "does": "tells a clear subject line from an empty one"
+  },
+  "post": {
+   "claim": "explain",
+   "does": "acts out To, Cc and Bcc with paper"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes a short email that can be answered"
+  },
+  "sort": {
+   "claim": "produce",
+   "does": "sorts an inbox and gives reasons"
+  }
+ },
+ "errors": {
+  "bcc-is-seen": {
+   "looks": "thinks that others see the Bcc name",
+   "suggests": "Cc and Bcc look alike",
+   "next": "act it out with paper: whose sheet shows the name?"
+  },
+  "bcc-sees-nothing": {
+   "looks": "thinks that the Bcc person sees no names",
+   "suggests": "may think that blind goes both ways",
+   "next": "say: blind is what the others are"
+  },
+  "cc-is-hidden": {
+   "looks": "thinks that Cc is secret",
+   "suggests": "Cc and Bcc look alike",
+   "next": "ask: what does the B stand for? blind"
+  },
+  "gone-when-erased": {
+   "looks": "thinks that erasing takes it back",
+   "suggests": "it vanishes from the own list",
+   "next": "ask: who else has a copy?"
+  },
+  "writes-to-everybody": {
+   "looks": "would answer everybody",
+   "suggests": "Reply all stands close to Reply",
+   "next": "ask: who needs to know this?"
+  },
+  "leaves-people-out": {
+   "looks": "would answer only one",
+   "suggests": "may be used to talking with one person",
+   "next": "ask: who would come at the wrong time now?"
+  },
+  "empty-subject": {
+   "looks": "thinks that this says enough",
+   "suggests": "the writer knows what is inside",
+   "next": "ask: what would you expect to find in it?"
+  },
+  "good-subject-refused": {
+   "looks": "thinks that this says too little",
+   "suggests": "may expect a whole sentence",
+   "next": "ask: do you know what it is about?"
+  },
+  "trusts-the-name": {
+   "looks": "trusts a file or a link because of the name",
+   "suggests": "a name looks like a signature",
+   "next": "say: any name can stand there; ask the person another way"
+  },
+  "another-guess": {
+   "looks": "picks something that does not fit",
+   "suggests": "may be a guess",
+   "next": "read it again together: which words matter?"
+  }
+ },
+ "lines": {
+  "see.bcc": "does Ben see that Cleo got it?",
+  "see.bcc.why": "Bcc is hidden from all others",
+  "see.cc": "does Ben see that Cleo got it?",
+  "see.cc.why": "Cc is open: everybody sees the names in To and Cc",
+  "see.back": "what does Cleo see?",
+  "see.back.why": "the Bcc person gets the whole email with the names in To and Cc",
+  "see.two": "what does Cleo know about Dan?",
+  "see.two.why": "each Bcc person is hidden from the other ones too",
+  "see.reveal": "what happens?",
+  "see.reveal.why": "Reply all goes to the sender and the shown names; so Ben learns that Cleo had the email",
+  "see.erase": "does Ben still have it?",
+  "see.erase.why": "erasing cleans your list, not the list of others",
+  "see.forward": "who may read it in the end?",
+  "see.forward.why": "an email can be sent on; write nothing that must never be seen",
+  "see.file": "what do you do?",
+  "see.file.why": "a known name can be faked, or the account of the friend was taken over",
+  "see.many": "which field is best for the addresses?",
+  "see.many.why": "Bcc keeps the addresses of people who do not know each other private",
+  "reply": "an email went to the whole team. who gets your answer?",
+  "reply.one": "it concerns the sender and you; forty others would have to erase it",
+  "reply.all": "the others would plan wrongly if they did not know",
+  "subj": "you see only this subject line. do you know what it is about?",
+  "subj.yes": "it names the thing, often with a day or what you should do",
+  "subj.no": "it fits a thousand emails, so nobody can find it again"
+ },
+ "tasks": [
+  {
+   "id": "who-sees-what",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "see",
+    "items": [
+     {
+      "id": "bcc",
+      "show": "Ana writes. To: Ben. Bcc: Cleo.",
+      "a": "no, the copy for Ben does not show it",
+      "no": {
+       "yes, the name stands at the top": "bcc-is-seen",
+       "yes, but only after Ben has answered": "bcc-is-seen"
+      }
+     },
+     {
+      "id": "cc",
+      "show": "Ana writes. To: Ben. Cc: Cleo.",
+      "a": "yes, the name is shown",
+      "no": {
+       "no, Cc is a secret copy": "cc-is-hidden",
+       "only if Cleo sends an answer to Ben": "cc-is-hidden"
+      }
+     },
+     {
+      "id": "back",
+      "show": "Ana writes. To: Ben. Bcc: Cleo.",
+      "a": "the text and the name Ben",
+      "no": {
+       "the text, without any names": "bcc-sees-nothing",
+       "nothing, until Ana writes a second email": "bcc-sees-nothing"
+      }
+     },
+     {
+      "id": "two",
+      "show": "Ana writes. To: Ben. Bcc: Cleo and Dan.",
+      "a": "nothing, Dan is hidden",
+      "no": {
+       "that Dan got it": "bcc-is-seen",
+       "the address of Dan, but not the name": "bcc-is-seen"
+      }
+     },
+     {
+      "id": "reveal",
+      "show": "Ana writes. To: Ben. Bcc: Cleo. Cleo presses Reply all and writes: Good idea!",
+      "a": "Ben finds out about Cleo",
+      "no": {
+       "nobody gets the answer at all": "another-guess",
+       "the answer goes to Ana alone, and all stays secret": "bcc-is-seen"
+      }
+     },
+     {
+      "id": "erase",
+      "show": "You send Ben an email. Then you erase it from your list of sent emails.",
+      "a": "yes, Ben still has it",
+      "no": {
+       "no, it is gone for both": "gone-when-erased",
+       "no, unless Ben has opened it before that": "gone-when-erased"
+      }
+     },
+     {
+      "id": "forward",
+      "show": "You write to Ben about a surprise. Ben can send your email on to others.",
+      "a": "people you did not choose",
+      "no": {
+       "Ben alone": "gone-when-erased",
+       "nobody, since only the writer can send it on": "gone-when-erased"
+      }
+     },
+     {
+      "id": "file",
+      "show": "An email seems to come from a friend. No words, only a file: open_me.zip.",
+      "a": "ask the friend in another way",
+      "no": {
+       "open it": "trusts-the-name",
+       "answer it and ask whether it is safe": "trusts-the-name"
+      }
+     },
+     {
+      "id": "many",
+      "show": "You invite forty people who do not know each other to a yard sale.",
+      "a": "Bcc for all of them",
+      "no": {
+       "Cc": "cc-is-hidden",
+       "To, so that everybody sees all the addresses": "writes-to-everybody"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "reply-or-reply-all",
+   "can": "reply",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "reply",
+    "groups": {
+     "one": "only the sender",
+     "all": "everybody"
+    },
+    "items": [
+     {
+      "t": "Thank you!",
+      "g": "one",
+      "e": {
+       "all": "writes-to-everybody"
+      }
+     },
+     {
+      "t": "I will be five minutes late to our talk",
+      "g": "one",
+      "e": {
+       "all": "writes-to-everybody"
+      }
+     },
+     {
+      "t": "What size is my shirt?",
+      "g": "one",
+      "e": {
+       "all": "writes-to-everybody"
+      }
+     },
+     {
+      "t": "Can you send me the photo again?",
+      "g": "one",
+      "e": {
+       "all": "writes-to-everybody"
+      }
+     },
+     {
+      "t": "Did you get home well?",
+      "g": "one",
+      "e": {
+       "all": "writes-to-everybody"
+      }
+     },
+     {
+      "t": "You spelled my name wrong",
+      "g": "one",
+      "e": {
+       "all": "writes-to-everybody"
+      }
+     },
+     {
+      "t": "Can I pay you tomorrow?",
+      "g": "one",
+      "e": {
+       "all": "writes-to-everybody"
+      }
+     },
+     {
+      "t": "I liked your speech",
+      "g": "one",
+      "e": {
+       "all": "writes-to-everybody"
+      }
+     },
+     {
+      "t": "I lost my key, do you have a spare?",
+      "g": "one",
+      "e": {
+       "all": "writes-to-everybody"
+      }
+     },
+     {
+      "t": "The date in this email is wrong, it is Friday",
+      "g": "all",
+      "e": {
+       "one": "leaves-people-out"
+      }
+     },
+     {
+      "t": "The bridge is closed, take the long way",
+      "g": "all",
+      "e": {
+       "one": "leaves-people-out"
+      }
+     },
+     {
+      "t": "I found a red coat, whose is it?",
+      "g": "all",
+      "e": {
+       "one": "leaves-people-out"
+      }
+     },
+     {
+      "t": "The game is off, the field is under water",
+      "g": "all",
+      "e": {
+       "one": "leaves-people-out"
+      }
+     },
+     {
+      "t": "The link does not work, here is the right one",
+      "g": "all",
+      "e": {
+       "one": "leaves-people-out"
+      }
+     },
+     {
+      "t": "I have booked the room, we can start at two",
+      "g": "all",
+      "e": {
+       "one": "leaves-people-out"
+      }
+     },
+     {
+      "t": "The meeting place has changed: north gate",
+      "g": "all",
+      "e": {
+       "one": "leaves-people-out"
+      }
+     },
+     {
+      "t": "I bring the cake, so do not buy one",
+      "g": "all",
+      "e": {
+       "one": "leaves-people-out"
+      }
+     },
+     {
+      "t": "The list has two number sevens, check your number",
+      "g": "all",
+      "e": {
+       "one": "leaves-people-out"
+      }
+     },
+     {
+      "t": "Where did you buy your blue bag?",
+      "g": "one",
+      "e": {
+       "all": "writes-to-everybody"
+      }
+     },
+     {
+      "t": "The bus leaves at eight, not at nine",
+      "g": "all",
+      "e": {
+       "one": "leaves-people-out"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-the-subject-say-it",
+   "can": "subject",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "subj",
+    "groups": {
+     "yes": "yes, it says what",
+     "no": "no, it could be anything"
+    },
+    "items": [
+     {
+      "t": "Pool party on Saturday: can you come?",
+      "g": "yes",
+      "e": {
+       "no": "good-subject-refused"
+      }
+     },
+     {
+      "t": "Lost: blue umbrella, room 4",
+      "g": "yes",
+      "e": {
+       "no": "good-subject-refused"
+      }
+     },
+     {
+      "t": "Piano lesson moved to 5 pm",
+      "g": "yes",
+      "e": {
+       "no": "good-subject-refused"
+      }
+     },
+     {
+      "t": "Photos of the class trip",
+      "g": "yes",
+      "e": {
+       "no": "good-subject-refused"
+      }
+     },
+     {
+      "t": "Please return the library book by Friday",
+      "g": "yes",
+      "e": {
+       "no": "good-subject-refused"
+      }
+     },
+     {
+      "t": "Recipe for the lemon cake",
+      "g": "yes",
+      "e": {
+       "no": "good-subject-refused"
+      }
+     },
+     {
+      "t": "Broken window",
+      "g": "yes",
+      "e": {
+       "no": "good-subject-refused"
+      }
+     },
+     {
+      "t": "Team shirts: what size?",
+      "g": "yes",
+      "e": {
+       "no": "good-subject-refused"
+      }
+     },
+     {
+      "t": "Late bus",
+      "g": "yes",
+      "e": {
+       "no": "good-subject-refused"
+      }
+     },
+     {
+      "t": "Hello",
+      "g": "no",
+      "e": {
+       "yes": "empty-subject"
+      }
+     },
+     {
+      "t": "Question",
+      "g": "no",
+      "e": {
+       "yes": "empty-subject"
+      }
+     },
+     {
+      "t": "Important!!!",
+      "g": "no",
+      "e": {
+       "yes": "empty-subject"
+      }
+     },
+     {
+      "t": "Hi, it is me",
+      "g": "no",
+      "e": {
+       "yes": "empty-subject"
+      }
+     },
+     {
+      "t": "Please read",
+      "g": "no",
+      "e": {
+       "yes": "empty-subject"
+      }
+     },
+     {
+      "t": "About yesterday",
+      "g": "no",
+      "e": {
+       "yes": "empty-subject"
+      }
+     },
+     {
+      "t": "Something you should know",
+      "g": "no",
+      "e": {
+       "yes": "empty-subject"
+      }
+     },
+     {
+      "t": "Re: Re: Re: stuff",
+      "g": "no",
+      "e": {
+       "yes": "empty-subject"
+      }
+     },
+     {
+      "t": "A quick note",
+      "g": "no",
+      "e": {
+       "yes": "empty-subject"
+      }
+     },
+     {
+      "t": "Lost cat",
+      "g": "yes",
+      "e": {
+       "no": "good-subject-refused"
+      }
+     },
+     {
+      "t": "Sunday menu",
+      "g": "yes",
+      "e": {
+       "no": "good-subject-refused"
+      }
+     },
+     {
+      "t": "I have been meaning to write to you",
+      "g": "no",
+      "e": {
+       "yes": "empty-subject"
+      }
+     },
+     {
+      "t": "Here is the thing we talked about",
+      "g": "no",
+      "e": {
+       "yes": "empty-subject"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "email-on-paper",
+   "can": "post",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "plan": "To: Ben. Cc: Cleo",
+      "all": "you and Cleo",
+      "truth": "both sheets show both names"
+     },
+     {
+      "plan": "To: Ben. Bcc: Cleo",
+      "all": "only you; Ben cannot know about Cleo",
+      "truth": "the sheet for Ben shows only Ben; the sheet for Cleo shows Ben too"
+     },
+     {
+      "plan": "Bcc: Ben and Cleo, and To: yourself",
+      "all": "only you",
+      "truth": "each sheet shows only the name of the sender; neither learns of the other"
+     },
+     {
+      "plan": "To: Ben and Cleo",
+      "all": "you and Cleo",
+      "truth": "both sheets show both names, and both should answer"
+     }
+    ]
+   },
+   "materials": "three sheets of paper | a pencil | two people or two toys, called Ben and Cleo",
+   "setup": "learner is the mail program and gets this order: {plan} | the message is short, for example: the game is on Friday",
+   "ask": "learner writes one sheet for each person, with the names at the top that this person may see | hands them out | ask Ben and Cleo in turn: who else got it? | answer: {truth} | then Ben says: Reply all! who gets the answer? | {all}",
+   "watch": [
+    {
+     "see": "writes different names on the two sheets for Bcc",
+     "means": "may see that the program makes different copies",
+     "next": "ask: why would somebody want that? when would it be unfair?"
+    },
+    {
+     "see": "writes Bcc and the name on every sheet",
+     "means": "natural: it stands so in your own window",
+     "next": "say: only the writer sees that line"
+    },
+    {
+     "see": "leaves the sheet for the Bcc person without any name",
+     "means": "thinks blind works both ways",
+     "next": "say: the others are blind, not Cleo"
+    },
+    {
+     "see": "says: that is sneaky",
+     "means": "it can be",
+     "next": "say: it is fair for hiding addresses, less so for secret listeners"
+    }
+   ],
+   "safety": "made-up examples only: no real names, addresses, passwords or accounts | if a real message worries the learner: do not answer it and do not erase it; show it to a grown-up or somebody trusted"
+  },
+  {
+   "id": "one-email-that-works",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "goal": "ask a neighbor whether you may pick apples on Saturday"
+     },
+     {
+      "goal": "tell a team that the practice begins an hour later"
+     },
+     {
+      "goal": "ask a library whether it has books about bees in large print"
+     },
+     {
+      "goal": "thank an aunt or uncle for a book and tell one thing you liked"
+     }
+    ]
+   },
+   "materials": "paper, or a writing program; not the mail program",
+   "setup": "the task: {goal} | the names are made up; the address is one like library@example.com",
+   "ask": "learner writes: a subject line, a greeting, what it is about, what the reader should do and by when, a name | read it aloud | reader plays the person who gets it and answers only what the email makes clear | then change one thing | tip for real emails: put the address in last, so that nothing goes off half done",
+   "watch": [
+    {
+     "see": "the reader can answer at once",
+     "means": "the email may have all it needs",
+     "next": "ask: which line could go?"
+    },
+    {
+     "see": "the wish comes at the very end or not at all",
+     "means": "politeness hides it",
+     "next": "ask: what should I do now? put that near the top"
+    },
+    {
+     "see": "writes as in a chat, without a greeting",
+     "means": "fine among friends",
+     "next": "ask: how would you write to somebody you do not know?"
+    },
+    {
+     "see": "writes everything in capitals or with many marks",
+     "means": "wants to be noticed",
+     "next": "say: it reads like shouting"
+    },
+    {
+     "see": "writes one long line without a subject",
+     "means": "subject is new",
+     "next": "cover the email and ask: what is it about?"
+    }
+   ],
+   "safety": "nothing is really sent; a child sends email only together with a grown-up, to people the grown-up knows | no home address, school or password in it"
+  },
+  {
+   "id": "sort-the-inbox",
+   "can": "sort",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rule": "three boxes: answer, read later, away"
+     },
+     {
+      "rule": "three boxes by topic, with names that you choose"
+     },
+     {
+      "rule": "one box for everything done, and the inbox only for what is still open"
+     },
+     {
+      "rule": "a rule that a program could follow, such as: from the library goes into box one"
+     }
+    ]
+   },
+   "materials": "twelve paper slips | a pencil | boxes or plates",
+   "setup": "write made-up emails on the slips, sender and subject: a bill, a bus change, two advertisements, a birthday, a note from the library, a question from a friend, a false prize, and four of your own | way of sorting: {rule}",
+   "ask": "learner sorts and says why | then ask: find the note from the library. how long did it take? | ask: which slip would you not open at all? why?",
+   "watch": [
+    {
+     "see": "asks what must be done, not only who wrote",
+     "means": "may sort by use",
+     "next": "ask: what happens to a slip after you have answered it?"
+    },
+    {
+     "see": "makes a box for every slip",
+     "means": "then nothing is easier to find",
+     "next": "try with half the boxes"
+    },
+    {
+     "see": "opens the false prize",
+     "means": "curiosity is normal",
+     "next": "ask: did you enter any game? who gains if you click?"
+    },
+    {
+     "see": "sorts in another way that works",
+     "means": "there is no single right way",
+     "next": "test it: who finds a slip faster?"
+    },
+    {
+     "see": "the rule puts one slip in the wrong place",
+     "means": "rules do that",
+     "next": "ask: how would you notice it in real life?"
+    }
+   ],
+   "safety": "made-up examples only: no real names, addresses, passwords or accounts | if a real message worries the learner: do not answer it and do not erase it; show it to a grown-up or somebody trusted | slips away from a child under 3 or one who puts things in the mouth"
+  }
+ ],
+ "left_out": {
+  "tone and manners": "email-etiquette",
+  "false emails": "phishing-and-scams",
+  "step by step sending": "writing-and-sending-an-email"
+ },
+ "sources": [
+  "https://support.mozilla.org/en-US/questions/1346301 (summary only; user forum)",
+  "https://support.google.com/mail/answer/2819488",
+  "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams",
+  "https://www.ncsc.gov.uk/collection/phishing-scams/spot-scams",
+  "https://support.microsoft.com/office/show-hide-and-view-the-bcc-blind-carbon-copy-field-04304e27-63a2-4276-8884-5077fba0e229"
+ ]
+}

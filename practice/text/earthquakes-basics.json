@@ -1,0 +1,171 @@
+{
+ "title": "Earthquakes",
+ "intro": "Your child is learning that stuck rock along a fault slips all at once and sends out waves, and what to do when the ground shakes.",
+ "errors": {
+  "does-not-see-the-falling-things": {
+   "means": "Your child may think of the ground only, and not of what stands on it.",
+   "next": "Look around the room together. Ask, \"What could fall there?\""
+  },
+  "misses-a-safe-move": {
+   "means": "Your child may not have heard of this move yet.",
+   "next": "Talk through why it helps, then act it out."
+  },
+  "thinks-it-can-be-foretold": {
+   "means": "Your child may think somebody can tell the day, since one hears it often after an earthquake.",
+   "next": "Say, \"Experts tell where and how often, not when.\""
+  },
+  "thinks-only-far-away-or-rare": {
+   "means": "Your child may think so because only the big ones get into the news.",
+   "next": "Look at a map of today's earthquakes together."
+  },
+  "thinks-running-out-is-best": {
+   "means": "The wish to get out is strong. Most people are hurt by things that fall, often near walls and doors.",
+   "next": "Practice drop, cover, hold on, and count to 60."
+  },
+  "thinks-the-ground-opens": {
+   "means": "Your child may have seen it in films.",
+   "next": "Rub two books past each other. Ask, \"Is there a hole?\""
+  },
+  "thinks-the-shaking-starts-everywhere": {
+   "means": "Your child may think the whole Earth shakes at once.",
+   "next": "Drop a pebble into a bowl of water. Ask, \"Where are the rings strongest?\""
+  },
+  "thinks-weather-or-wind-does-it": {
+   "means": "Your child may hold a very old idea that weather, wind or something hollow below does it.",
+   "next": "Say, \"It starts many miles down, where no weather reaches.\""
+  },
+  "trusts-the-doorway": {
+   "means": "Your child may have heard old advice, from the time of clay brick houses.",
+   "next": "Say, \"In a house of today the doorway is no stronger, and the door can hit you.\""
+  },
+  "waits-to-see-the-wave": {
+   "means": "Your child may not know that a big wave can follow.",
+   "next": "Say, \"Long or strong shaking by the sea means go up high right away.\""
+  }
+ },
+ "tasks": {
+  "good-move-bad-move": {
+   "title": "Good move, bad move",
+   "about": "This checks whether your child knows what to do, and what not to do, when the ground shakes."
+  },
+  "why-does-it-shake": {
+   "title": "Why does it shake",
+   "about": "This checks whether your child can give reasons about cause, place and danger."
+  },
+  "pull-until-it-jumps": {
+   "title": "Pull until it jumps",
+   "materials": "A heavy book, string, one strong rubber band, {ground} and tape.",
+   "setup": "You tie the string round the book, and the rubber band to the string, for a handle. Lay the book on {ground}. Put a strip of tape beside it to mark the start.",
+   "say": "\"The book is a piece of the Earth's crust. Your hand is the slow push of the plates.\" Pull slowly and steadily. \"Will the book move as slowly as your hand?\" (It stays, the band stretches, then it jumps.) \"Where was the push while nothing moved?\" (Stored in the stretched band, as in bent rock.) \"{change}\" Usually: {res}. \"Could you have told when it would jump?\" (No, and nobody can for a real one.)",
+   "watch": [
+    {
+     "see": "Says the band stores the pull until it slips.",
+     "means": "Your child may have the main idea.",
+     "next": "Ask, \"What is long, slow and quiet in the real Earth? And what is quick?\""
+    },
+    {
+     "see": "The book glides without jumps.",
+     "means": "It may be too smooth or too light, or pulled too fast.",
+     "next": "Use a heavier book, a rougher ground or a slower hand."
+    },
+    {
+     "see": "Thinks the hand must jerk.",
+     "means": "Jerking hides the point.",
+     "next": "Pull together, hand on hand, as slowly as you can."
+    },
+    {
+     "see": "Asks what pushes the real plates.",
+     "means": "This is a good question.",
+     "next": "Say, \"The hot rock below moves very slowly, and heavy old plate edges sink and pull.\""
+    }
+   ],
+   "safety": "Keep the rubber band near no face or eye. You check it for cracks, and put it away after. Never put string round a neck, and put it away after. Keep toes away from the book.",
+   "values": {
+    "put a second book on top. will the jumps get bigger or smaller?": "Put a second book on top. Will the jumps get bigger or smaller?",
+    "now pull it over a smooth table instead. what changes?": "Now pull it over a smooth table instead. What changes?",
+    "lay a sheet of paper under the book. what changes?": "Lay a sheet of paper under the book. What changes?"
+   }
+  },
+  "a-tower-that-stands": {
+   "title": "A tower that stands",
+   "materials": "A tray or a baking sheet, and things to build with: blocks, small boxes, paper rolls, tape.",
+   "setup": "Build {start} on the tray, no higher than your child's knee. To shake, slide the tray to and fro, a hand's width, and count ten.",
+   "say": "\"Will it stand ten shakes? Where will it break first? Point to your bet.\" Shake. \"Change one thing only, and test again with the same shake.\" What often helps: {fix}. \"Which change helped most? How do you know?\" Then, \"What stands high and thin in our home, and could fall? Tell me, and I will fasten it.\"",
+   "watch": [
+    {
+     "see": "Changes one thing at a time and keeps the shake the same.",
+     "means": "Your child tests fairly, as engineers do.",
+     "next": "Ask, \"Does it stand a slow, wide shake as well as a quick, small one?\" (Not always, and buildings have the same trouble.)"
+    },
+    {
+     "see": "Changes everything at once.",
+     "means": "Your child wants it to stand.",
+     "next": "Ask, \"Now which change was it that helped?\""
+    },
+    {
+     "see": "It never falls.",
+     "means": "Your child is a good builder, or the shake is gentle.",
+     "next": "Try a wider shake, or two more floors."
+    },
+    {
+     "see": "Makes it stiff with a lot of tape.",
+     "means": "This helps up to a point.",
+     "next": "Say, \"Some tall buildings are made to bend a little on purpose.\""
+    }
+   ],
+   "safety": "Build with light things, with nothing of glass and nothing higher than the knee. Allow no climbing on furniture. Only you or another grown-up moves or fastens shelves. Small blocks are a choking risk for a child under 3 or one who mouths things."
+  },
+  "where-do-we-drop": {
+   "title": "Where do we drop",
+   "materials": "Nothing.",
+   "setup": "Make it a calm drill, as one does for fire. Go to {room}, or think of it. Say, \"Strong earthquakes are rare in most places, and it is good to know what to do.\"",
+   "say": "\"Look round. What could fall here?\" Look for: {risk}. \"Where would you drop?\" A good place: {spot}. Practice: drop, cover head and neck, hold on, and count slowly to 30. Change roles, so your child calls and you drop. \"When it is over, what next?\" (Look out for broken glass, leave a damaged house with a grown-up, be ready for smaller shakes. By the sea go to high ground at once.)",
+   "watch": [
+    {
+     "see": "Drops, covers and holds on without help.",
+     "means": "Your child knows what to do, and a drill makes it quick.",
+     "next": "Try it in another room without a word of help."
+    },
+    {
+     "see": "Runs for the door.",
+     "means": "This is the first wish of nearly everybody.",
+     "next": "Ask, \"What could fall on the way?\" Then practice again."
+    },
+    {
+     "see": "Is frightened.",
+     "means": "This is natural.",
+     "next": "Say, \"We practice so that our bodies know it. You are safe now.\" Stop, do something nice, and try again another day."
+    },
+    {
+     "see": "Cannot kneel or crawl.",
+     "means": "Many people cannot.",
+     "next": "Use a version that fits: sit or stay in the wheelchair, lock the wheels, bend forward, arms over head and neck."
+    }
+   ],
+   "safety": "Clear the floor, with no jumping from beds. This is a drill, not a full plan, so follow the advice for your place."
+  }
+ },
+ "lines": {
+  "quake-move": "There is an earthquake. Is this a good move? Tap one. Then tap the check mark.",
+  "quake-move.good": "It keeps you low and covered, or away from what can fall or flood.",
+  "quake-move.bad": "It brings you close to things that can fall, trap you, burn or flood.",
+  "quake-why.stuck": "What happened? Tap one. Then tap the check mark.",
+  "quake-why.stuck.why": "Friction held the rock while the push went on. Then it slipped all at once.",
+  "quake-why.hot-day": "What is right? Tap one. Then tap the check mark.",
+  "quake-why.hot-day.why": "Earthquakes start miles down, where it makes no difference if the sun shines.",
+  "quake-why.date": "What do you think? Tap one. Then tap the check mark.",
+  "quake-why.date.why": "No method can tell the day. Experts only say how likely one is in coming years.",
+  "quake-why.hole": "What is wrong with this? Tap one. Then tap the check mark.",
+  "quake-why.hole.why": "Without rock pressing on rock there would be no earthquake. The danger is falling things.",
+  "quake-why.today": "How many were there in the world today? Tap one. Then tap the check mark.",
+  "quake-why.today.why": "Instruments record a great many every day.",
+  "quake-why.two-towns": "Where does it shake more? Tap one. Then tap the check mark.",
+  "quake-why.two-towns.why": "Waves get weaker on their way. Soft ground can make them stronger again, so ground counts too.",
+  "quake-why.after": "What is this, most likely? Tap one. Then tap the check mark.",
+  "quake-why.after.why": "After a big slip the rock settles with smaller slips, for days or longer. Drop, cover and hold on again.",
+  "quake-why.hurt": "What hurts them most often? Tap one. Then tap the check mark.",
+  "quake-why.hurt.why": "So get under something strong, and stay away from shelves and windows.",
+  "quake-why.where": "What lies along these lines? Tap one. Then tap the check mark.",
+  "quake-why.where.why": "There the plates rub, push or part. A few dots lie far from any edge."
+ }
+}

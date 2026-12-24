@@ -1,0 +1,11 @@
+{
+ "id": "feeling-frustrated-and-why",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Yell and throw things\", \"Take a break, breathe, or try a different approach\", \"Give up and say you are not smart enough\", \"Blame other people or things\"]",
+   "new": "  options: [\"Yell and throw things\", \"Take a break, or try a different way\", \"Give up and say you are not smart enough\", \"Blame other people or things\"]",
+   "why": "Question 4: the right option was clearly the longest."
+  }
+ ]
+}

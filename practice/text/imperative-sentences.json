@@ -1,0 +1,153 @@
+{
+ "title": "Imperative sentences",
+ "intro": "Your child is learning that an imperative tells the listener to do something, or not to. It can be a request, an order, advice, an instruction or a wish.",
+ "errors": {
+  "takes-the-wish-for-the-form": {
+   "means": "Your child sees what the speaker wants, but the form is another one, such as a question.",
+   "next": "Ask, \"What shape does the sentence have?\""
+  },
+  "first-word-only": {
+   "means": "Your child may be looking for a verb in the first place.",
+   "next": "Take the first word away and read it again."
+  },
+  "ing-word-as-order": {
+   "means": "Your child may see a verb with -ing in front.",
+   "next": "Ask, \"Does it tell somebody to do it?\""
+  },
+  "needs-a-you": {
+   "means": "Your child may be looking for a name or a word such as you.",
+   "next": "Ask, \"Who should do it?\""
+  },
+  "takes-the-first-word": {
+   "means": "Taking the first word often works, but not here.",
+   "next": "Ask, \"What should the listener do?\""
+  },
+  "takes-the-other-verb": {
+   "means": "Your child has found a verb, but not the one the listener should carry out.",
+   "next": "Ask, \"What should the listener do?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or may be going by the word alone.",
+   "next": "Read the whole sentence aloud and ask what the word does there."
+  },
+  "taps-another-word": {
+   "means": "Your child may be guessing, or may not know the test yet.",
+   "next": "Say the test for each word in turn."
+  }
+ },
+ "tasks": {
+  "imperative-or-not": {
+   "title": "Imperative or not?",
+   "about": "This checks whether your child can tell an imperative from other sentences that want something."
+  },
+  "what-should-you-do": {
+   "title": "What should you do?",
+   "about": "This checks whether your child can find the verb that the listener should carry out."
+  },
+  "i-do-just-what-you-say": {
+   "title": "The robot game",
+   "materials": "You need {mat}.",
+   "setup": "You are the robot, and your child gives the instructions.",
+   "say": "Say, \"I am a robot. Tell me how to {job}. I do exactly what you say, and no more.\" Follow one instruction at a time, word for word, also when it goes wrong. When it works, have your child write the instructions as a list. Last, a second person tries the list, and nobody helps.",
+   "watch": [
+    {
+     "see": "Mends an instruction when it fails.",
+     "means": "Your child may see what the listener needs to know.",
+     "next": "Ask, \"Which instruction was the hardest to get right?\""
+    },
+    {
+     "see": "Shows with the hands.",
+     "means": "Hands help, but a page has no hands.",
+     "next": "Close your eyes and ask for words."
+    },
+    {
+     "see": "Says \"you must\" or \"can you\".",
+     "means": "These work as well and have another form.",
+     "next": "Ask, \"How would a recipe say it?\""
+    },
+    {
+     "see": "Gets cross with the robot.",
+     "means": "It is a sign that much seemed clear without words.",
+     "next": "Trade places: your child is the robot."
+    }
+   ],
+   "safety": "The robot stops at once if anybody could get hurt."
+  },
+  "which-form-for-this-moment": {
+   "title": "Which form fits?",
+   "materials": "You need nothing.",
+   "setup": "You will picture a moment together.",
+   "say": "Say, \"Picture this: {scene}. Say it as an imperative, then as a question, then as a statement.\" For example: {ex}. Ask, \"Which one fits this moment, and why?\" Then say each in a kind voice and in a cross one, and ask what changes.",
+   "watch": [
+    {
+     "see": "Chooses by who, where and how fast it must go.",
+     "means": "Your child may see that form and moment belong together.",
+     "next": "Ask for a moment where the other form is better."
+    },
+    {
+     "see": "Says an imperative is always rude.",
+     "means": "Your child may have been told so. Think of \"Have some cake.\"",
+     "next": "Ask, \"Is 'Get well soon' rude?\""
+    },
+    {
+     "see": "Says please makes everything polite.",
+     "means": "It helps, but the voice can undo it.",
+     "next": "Say please very crossly and ask how it sounds."
+    },
+    {
+     "see": "Chooses another form than you would.",
+     "means": "Families and countries differ in this.",
+     "next": "Ask for the reason and take it."
+    }
+   ],
+   "values": {
+    "a small child runs toward a busy street": "a young child runs toward a busy street",
+    "Stop! Can you stop? You should stop": "\"Stop!\", \"Can you stop?\" and \"You should stop\"",
+    "Pass me the salt, please. Could you pass me the salt? The salt is over there by you": "\"Pass me the salt, please\", \"Could you pass me the salt?\" and \"The salt is over there by you\"",
+    "Cut the carrots. Could you cut the carrots? The carrots must be cut": "\"Cut the carrots\", \"Could you cut the carrots?\" and \"The carrots must be cut\"",
+    "Take my blanket! Would you like my blanket? You can have my blanket": "\"Take my blanket!\", \"Would you like my blanket?\" and \"You can have my blanket\""
+   }
+  },
+  "is-anybody-missing": {
+   "title": "Is anybody missing?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this: {line}",
+   "say": "Say, \"Somebody told me: there is no subject here, so it is not a whole sentence.\" Ask, \"Are they right?\" Answer: {ans}. Then ask, \"How can you tell the two kinds apart?\"",
+   "watch": [
+    {
+     "see": "Says who should do it, or that we cannot know.",
+     "means": "Your child may see that an imperative carries its subject inside.",
+     "next": "Have your child find one of each on a box or in a book."
+    },
+    {
+     "see": "Puts you in front of all of them.",
+     "means": "\"You went to bed\" is English too, so that alone is no proof.",
+     "next": "Ask, \"Does it tell the listener to do it?\" Look at the form: go or went."
+    },
+    {
+     "see": "Says it is fine in a story or a message.",
+     "means": "That is true: writers and friends leave the subject out at times.",
+     "next": "Ask, \"What would school writing add?\""
+    },
+    {
+     "see": "Goes by the length.",
+     "means": "A whole sentence can have one word, such as \"Stop!\"",
+     "next": "Show it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "imp": "Has this sentence the form of an imperative? Tap one. Then tap the check mark.",
+  "imp.i": "It uses the plain form of a verb. It is said straight to the one who should do it, or not do it.",
+  "imp.n": "It does not use the plain verb to tell the listener what to do.",
+  "imp.some": "It uses the plain form open: the speaker says it straight to the people in the room. Somebody opens the door, with -s, would tell what happens.",
+  "imp.say": "It tells what is or was so. Its verb has a subject in front of it.",
+  "imp.ask": "It has the shape of a question. The wish behind it is the same as in an imperative.",
+  "imp.want": "It tells somebody what the speaker wants or thinks is right. It has the shape of a statement.",
+  "imp.ing": "The part with the -ing word is the subject, and the rest tells something about it.",
+  "imp.cry": "It is a cry about a hat. It tells nobody to do a thing.",
+  "do": "Which verb tells the listener what to do? Tap one. Then tap the check mark.",
+  "do.why": "Put you should before each verb. The one that still says what is wanted is the verb you look for. It has the plain form."
+ }
+}

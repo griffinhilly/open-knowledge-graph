@@ -1,0 +1,11 @@
+{
+ "id": "measuring-length-nonstandard-units-1st",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Both measurements can be correct if the paper clips are about half the length of the blocks\"",
+   "new": "    - \"Both can be right if a paper clip is about half as long as a block\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

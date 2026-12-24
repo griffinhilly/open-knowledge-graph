@@ -1,0 +1,17 @@
+{
+ "id": "making-up-stories",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"You need special paper\", \"You need a character, something that happens, and how it turns out\", \"You need to know how to write\", \"You cannot make up stories\"]",
+   "new": "  options: [\"You need special paper and a set of new crayons to draw with\", \"You need a character, something that happens, and how it turns out\", \"You need to know how to write\", \"You cannot make up stories\"]",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"True, you have to write\", \"False, you can tell stories out loud or draw them in pictures\", \"Only big kids can make stories\", \"Only grown-ups tell stories\"]",
+   "new": "  options: [\"True, you have to write the words down or it is not a story\", \"False, you can tell stories out loud or draw them in pictures\", \"Only big kids can make stories\", \"Only grown-ups tell stories\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

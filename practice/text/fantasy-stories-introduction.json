@@ -1,0 +1,172 @@
+{
+ "title": "Fantasy stories",
+ "intro": "Your child is learning that in a fantasy something happens that could not happen in the real world, and in the story it is real.",
+ "errors": {
+  "sees-a-door": {
+   "means": "Your child may take any strange thing for another world.",
+   "next": "Ask, \"Does anybody leave one place for the other?\""
+  },
+  "overlooks-our-world": {
+   "means": "Your child may stop at the strangest word.",
+   "next": "Ask, \"Is there a place or a thing from our world in it?\""
+  },
+  "misses-the-crossing": {
+   "means": "Your child may see the start only.",
+   "next": "Ask, \"Where are they at the end of the sentence?\""
+  },
+  "puts-it-in-our-world": {
+   "means": "Your child may not know that the place is invented.",
+   "next": "Ask, \"Could you find this place on a map?\""
+  },
+  "can-taken-for-must": {
+   "means": "Can and must are easy to mix up.",
+   "next": "Ask, \"Does the rule say that they have to?\""
+  },
+  "fits-the-rule": {
+   "means": "Your child may have looked for something odd and not for a break.",
+   "next": "Read the rule, then the choice, and ask, \"Allowed or not?\""
+  },
+  "forgets-the-limit": {
+   "means": "Your child may hold on to the power only.",
+   "next": "Ask, \"When does it not work?\""
+  },
+  "adds-new-magic": {
+   "means": "In a fantasy all may seem possible to your child.",
+   "next": "Ask, \"Does the rule say so?\""
+  },
+  "takes-the-magic-part": {
+   "means": "Your child may have missed that real people were asked for.",
+   "next": "Ask, \"Could you feel that?\""
+  },
+  "takes-the-real-part": {
+   "means": "Your child may have missed what is strange here.",
+   "next": "Ask, \"Which bit could not happen in your town?\""
+  },
+  "not-in-the-text": {
+   "means": "Your child may be filling a gap with their own ideas.",
+   "next": "Ask, \"Which words say so?\""
+  }
+ },
+ "tasks": {
+  "where-is-the-magic": {
+   "title": "Where is the magic?",
+   "about": "This checks whether your child can say where the impossible thing happens: in our world, through a door, or in another world."
+  },
+  "keep-to-the-rule": {
+   "title": "Keep to the rule",
+   "about": "This checks whether your child can use the rule of a made-up world to say what can happen."
+  },
+  "magic-has-a-price": {
+   "title": "Magic has a price",
+   "materials": "Paper and pencil, or just talk.",
+   "setup": "Say, \"In your story somebody has this power: {power}.\" With no limit the story is over at once: {over}.",
+   "say": "\"When does it not work? What does it cost? Who knows about it?\" Then your child tells what goes wrong because of the limit, and how they get out of it without breaking the rule. Listen for a break. If you hear one, ask, \"How can that be, with your rule?\" Your child may change the rule or the story.",
+   "watch": [
+    {
+     "see": "Makes the limit cause the trouble, and keeps the rule.",
+     "means": "Your child may see why made-up worlds have rules.",
+     "next": "Your child writes the rule on a card and tells a second story with it."
+    },
+    {
+     "see": "Brings new powers whenever they are needed.",
+     "means": "That is fun, and nothing is in danger any more.",
+     "next": "Ask, \"What if there were only this one power?\""
+    },
+    {
+     "see": "Makes the price a cruel one.",
+     "means": "Old tales have such prices, too.",
+     "next": "Ask, \"Is it worth it? Would you pay it?\""
+    },
+    {
+     "see": "Mends the break when you ask.",
+     "means": "That is what writers do.",
+     "next": "Say so."
+    }
+   ],
+   "safety": "Powers stay in the story. No jumping, climbing or flying tests."
+  },
+  "change-one-rule": {
+   "title": "Change one rule",
+   "materials": "Paper and pencil.",
+   "setup": "Write in the middle: what if {rule}?",
+   "say": "\"All other things stay as they are in our world. Find four things that would be different, each with because: at home, at school or at work, for animals, and for somebody who is sad.\" Ask, \"And what comes of that? What would people invent? What would be forbidden?\" Last ask, \"Who in this world has a problem?\" That is the start of a story.",
+   "watch": [
+    {
+     "see": "Lets one thing lead to the next.",
+     "means": "Your child may be building a world that holds together.",
+     "next": "Draw a map or a street of it."
+    },
+    {
+     "see": "Names funny pictures that do not hang together.",
+     "means": "That is good raw stuff.",
+     "next": "Take one and ask, \"Why? And then?\""
+    },
+    {
+     "see": "Changes a second rule.",
+     "means": "That is tempting.",
+     "next": "Write it on another paper for later."
+    },
+    {
+     "see": "Says that it cannot be.",
+     "means": "That is right, and that is the game.",
+     "next": "Say, \"Let us act as if it were so.\""
+    }
+   ]
+  },
+  "rule-hunt": {
+   "title": "Rule hunt",
+   "materials": "None. The story, if you have it.",
+   "setup": "Choose {from}.",
+   "say": "\"What is possible there and not here? What can the magic not do? Who can use it, and who cannot? What does it cost?\" Your child writes three rules. Ask, \"Is there a place where a rule is broken? Did the story explain it? Which feeling or quarrel in it could be in our street?\" If the story never explains its magic, ask, \"Do you like not knowing?\"",
+   "watch": [
+    {
+     "see": "Finds a limit as well as a power.",
+     "means": "Your child may see how the story is made.",
+     "next": "Ask, \"What would happen without that limit?\""
+    },
+    {
+     "see": "Names powers only.",
+     "means": "Powers shine more.",
+     "next": "Ask, \"Why did they not simply use it at the worst moment?\""
+    },
+    {
+     "see": "Finds a break in the rules.",
+     "means": "That is sharp reading.",
+     "next": "Ask, \"A mistake, or a secret of the story?\""
+    },
+    {
+     "see": "Knows no fantasy.",
+     "means": "An old tale with a spell will do.",
+     "next": "Tell one, and hunt for the rule, such as until midnight or three wishes."
+    }
+   ],
+   "safety": "For a film or game, you choose it with your child."
+  }
+ },
+ "lines": {
+  "door": "Every fantasy has something impossible in it. Where does it happen? Tap one. Then tap the check mark.",
+  "door.w": "It is our own world, and one impossible thing turns up in it.",
+  "door.d": "Somebody starts in our world and crosses over into another one.",
+  "door.o": "The whole story is in a made-up world. Nobody comes from ours.",
+  "rule.shadow": "Which of these would break the rule? Tap one. Then tap the check mark.",
+  "rule.shadow.why": "Shadows talk only at noon, so a song at midnight is against the rule. They can talk at noon, but they do not have to.",
+  "rule.well": "Which of these would break the rule? Tap one. Then tap the check mark.",
+  "rule.well.why": "Two wishes must cost two memories. Who makes no wish does not pay.",
+  "rule.boots": "What happens? Tap one. Then tap the check mark.",
+  "rule.boots.why": "A field is land, and there the boots will not move. The rule says nothing about changing the field.",
+  "rule.fire": "When is the village safe from the fire? Tap one. Then tap the check mark.",
+  "rule.fire.why": "Rain puts his fire out. That is his weak spot, and somebody in the story will use it.",
+  "rule.cup": "When is Ada big again? Tap one. Then tap the check mark.",
+  "rule.cup.why": "The magic lasts until the sun goes down. The rule names the end.",
+  "rule.ghost": "Who put the hat there? Tap one. Then tap the check mark.",
+  "rule.ghost.why": "A hat weighs more than a feather, so it was something or somebody else, perhaps the wind.",
+  "rule.ears": "What do we know now? Tap one. Then tap the check mark.",
+  "rule.ears.why": "Blue ears mean a lie, so never seen is false. It does not show that he took the crown.",
+  "rule.heads": "What in this do real people know, too? Tap one. Then tap the check mark.",
+  "rule.heads.why": "Three heads are impossible. Feeling left out in a new place is not.",
+  "rule.pencil": "What makes this a fantasy? Tap one. Then tap the check mark.",
+  "rule.pencil.why": "The town, the day and the lesson could be real. A pencil that writes alone could not.",
+  "rule.carpet": "What is the trouble now? Tap one. Then tap the check mark.",
+  "rule.carpet.why": "With no song there is no flying. A limit like this is what makes it exciting."
+ }
+}

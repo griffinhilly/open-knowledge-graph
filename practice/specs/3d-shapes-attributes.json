@@ -1,0 +1,328 @@
+{
+ "topic": "3d-shapes-attributes",
+ "understand": {
+  "parts": "face = flat surface | edge = line where two surfaces meet | corner (vertex) = point where edges meet",
+  "hidden": "parts at the back and underneath count too",
+  "same": "every closed box shaped like a cereal box has 6 faces, 12 edges, 8 corners, whatever its size"
+ },
+ "can": {
+  "parts": {
+   "claim": "recognize",
+   "does": "finds a face, an edge and a corner by touch"
+  },
+  "count": {
+   "claim": "produce",
+   "does": "counts the flat faces of a solid, hidden ones too"
+  },
+  "build": {
+   "claim": "transfer",
+   "does": "works out how many joints and sticks a box needs"
+  },
+  "same": {
+   "claim": "explain",
+   "does": "says why a big box and a small box have the same counts"
+  },
+  "riddle": {
+   "claim": "recognize",
+   "does": "finds a solid from a list of its parts"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "hand-finger-fingertip",
+   "can": "parts",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "box": [
+      "a cereal box",
+      "a toothpaste box",
+      "a small parcel box"
+     ]
+    },
+    "rows": [
+     {
+      "part": "a face",
+      "how": "it is flat all over | on a small end only the fingers fit, and it still counts"
+     },
+     {
+      "part": "an edge",
+      "how": "a finger can slide along it, where two faces meet"
+     },
+     {
+      "part": "a corner",
+      "how": "a fingertip sits on the point where edges meet"
+     }
+    ]
+   },
+   "materials": "{box}, closed",
+   "setup": "adult shows each part once: whole hand flat on a face | finger run along an edge | fingertip on a corner | then turns the box round",
+   "ask": "ask: find {part} | wait | now find another one, somewhere else on the box | right: {how}",
+   "watch": [
+    {
+     "see": "finds two, in different places",
+     "means": "may know this word",
+     "next": "ask for one of the other two kinds of part"
+    },
+    {
+     "see": "touches a different kind of part",
+     "means": "may be mixing the words | edge and corner are the pair to check first",
+     "next": "say the word while doing it: slide along the edge, stop at the corner"
+    },
+    {
+     "see": "goes back to the place adult showed",
+     "means": "may remember the place, not the kind of part",
+     "next": "turn the box, ask again"
+    },
+    {
+     "see": "uses the everyday word side",
+     "means": "fair | side can mean a face or an edge",
+     "next": "ask: the flat part, or the line?"
+    }
+   ],
+   "safety": "closed box with no staples | cardboard edges can scratch: slide gently"
+  },
+  {
+   "id": "mark-every-face",
+   "can": "count",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "solid": "a closed cereal box",
+      "n": "6 flat faces",
+      "odd": "says 4",
+      "oddm": "may have gone round the sides and left out top and bottom",
+      "oddn": "put a hand on the top, then on the bottom"
+     },
+     {
+      "solid": "a cube-shaped block or box",
+      "n": "6 flat faces",
+      "odd": "says 4",
+      "oddm": "may have gone round the sides and left out top and bottom",
+      "oddn": "put a hand on the top, then on the bottom"
+     },
+     {
+      "solid": "a full can",
+      "n": "2 flat faces, both round",
+      "odd": "says 3, counting the curved side",
+      "oddm": "fair: some books call the curved side a face too",
+      "oddn": "ask: which ones could it stand on without rolling?"
+     }
+    ]
+   },
+   "materials": "{solid} | small pieces of paper tape",
+   "setup": "{solid} standing on the table, child looks without lifting it",
+   "ask": "ask: how many flat faces do you think it has? | then child lifts it, puts one piece of tape on each flat face, counts the pieces | answer: {n}",
+   "watch": [
+    {
+     "see": "guesses {n}, or finds {n} with the tape",
+     "means": "may think about faces that cannot be seen from the front",
+     "next": "ask which faces were hidden at first"
+    },
+    {
+     "see": "leaves out a flat face that was hidden, such as the one it stood on",
+     "means": "may count only what shows | common",
+     "next": "turn it over slowly: any flat face with no tape?"
+    },
+    {
+     "see": "puts two pieces on one face",
+     "means": "may have lost track",
+     "next": "ask: one piece each; which face has two?"
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "{oddn}"
+    }
+   ],
+   "safety": "tape pieces: choking risk under 3 or if child mouths things | block: too big to swallow | can: full, unopened, no sharp edges, mind toes"
+  },
+  {
+   "id": "straw-box",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "balls of dough at the corners",
+      "n": "8",
+      "how": "4 at the bottom, 4 at the top"
+     },
+     {
+      "what": "straws along the edges",
+      "n": "12",
+      "how": "4 at the bottom, 4 standing up, 4 at the top"
+     }
+    ]
+   },
+   "materials": "12 pieces of paper straw, all the same length, about as long as a finger | 8 small balls of play dough, plus a spare lump | keep the full count out of sight",
+   "setup": "adult and child make a flat square first: 4 straws, 4 balls | then stand one straw up in each corner | adult steadies it: it may lean",
+   "ask": "ask: this will be a box made of lines. How many {what} will the whole box have when it is done? | child guesses, says why, then finish it and count | answer: {n}: {how}",
+   "watch": [
+    {
+     "see": "says {n}, or works it out from the bottom and the top",
+     "means": "may picture the part not built yet",
+     "next": "ask how many a taller box would have"
+    },
+    {
+     "see": "says the number that is there now",
+     "means": "may count only what can be seen",
+     "next": "point to the empty top: what goes here?"
+    },
+    {
+     "see": "guesses another number, counts {n} at the end",
+     "means": "learning from the build | a hard one to picture",
+     "next": "count again in parts: bottom, middle, top"
+    },
+    {
+     "see": "it falls over, child loses interest",
+     "means": "straws and dough lean easily",
+     "next": "lay a real box beside it and count on that"
+    }
+   ],
+   "safety": "dough and straw pieces: choking risk under 3 or if child mouths things | dough: from a shop, or a recipe that cooks the dough, never raw flour | not for eating | many contain wheat: check for allergy | keep from pets (salt) | adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "big-box-small-box",
+   "can": "same",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "small": "a toothpaste box",
+      "big": "a cereal box",
+      "part": "flat faces",
+      "n": "6"
+     },
+     {
+      "small": "a toothpaste box",
+      "big": "a cereal box",
+      "part": "corners",
+      "n": "8"
+     },
+     {
+      "small": "a cube-shaped block",
+      "big": "a parcel box",
+      "part": "flat faces",
+      "n": "6"
+     },
+     {
+      "small": "a cube-shaped block",
+      "big": "a parcel box",
+      "part": "corners",
+      "n": "8"
+     }
+    ]
+   },
+   "materials": "{small} | {big} | crayon or small pieces of paper tape",
+   "setup": "small one in front of child, big one farther away | both closed",
+   "ask": "child counts the {part} on the small one, marking each | ask: how many {part} will the big one have? why? | then count to check | answer: {n} on each",
+   "watch": [
+    {
+     "see": "says {n} before counting, gives a reason",
+     "means": "may know that size does not change the count",
+     "next": "ask: could we find any closed box with a different number? | answer: yes, one of another shape: a box with a six-sided lid has 8 flat faces"
+    },
+    {
+     "see": "says the big one has more",
+     "means": "may link bigger with more | common",
+     "next": "count one by one, pointing to the same place on both boxes"
+    },
+    {
+     "see": "has to count to find out",
+     "means": "still finding this out",
+     "next": "try a third box; ask for a guess first"
+    },
+    {
+     "see": "gets different totals for the two",
+     "means": "hard to keep track | may have missed or repeated one",
+     "next": "mark each one as it is counted: top ones first, then bottom ones"
+    }
+   ],
+   "safety": "tape pieces and crayon bits and marker caps: choking risk under 3 or if child mouths things | cardboard edges can scratch"
+  },
+  {
+   "id": "which-one-am-i",
+   "can": "riddle",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "clue": "It has no flat face, no edge and no corner",
+      "ans": "the ball"
+     },
+     {
+      "clue": "It has two flat round faces and a curved side",
+      "ans": "the can"
+     },
+     {
+      "clue": "It has flat faces only, and eight corners",
+      "ans": "the cereal box"
+     },
+     {
+      "clue": "It has one flat round face, and it comes to a point",
+      "ans": "the cone"
+     }
+    ]
+   },
+   "materials": "a ball | a full can | a closed cereal box | a paper cone with its wide end closed by a paper circle",
+   "setup": "all four on the table | child may pick them up and turn them | cone: adult rolls, tapes and closes it",
+   "ask": "say: I am thinking of one of these. {clue}. Which is it? how do you know? | then child gives a riddle, telling parts only | answer: {ans}",
+   "watch": [
+    {
+     "see": "picks {ans}, points out the parts",
+     "means": "may go by the parts",
+     "next": "ask which other one comes closest, and what does not fit"
+    },
+    {
+     "see": "picks one that fits only part of the clue",
+     "means": "may stop at the first part heard",
+     "next": "say the clue again, checking one part at a time"
+    },
+    {
+     "see": "picks right, cannot say why",
+     "means": "may see it before having the words",
+     "next": "child touches the parts while adult names them"
+    },
+    {
+     "see": "riddle tells the use or color: you can kick it",
+     "means": "a real riddle | not about the shape",
+     "next": "ask: what would my hand feel on it?"
+    }
+   ],
+   "safety": "can: full, unopened, no sharp edges, mind toes | cone point: away from eyes | things too big to swallow"
+  }
+ ],
+ "left_out": {
+  "any screen task": "a still picture hides some faces, edges and corners",
+  "names of solids, feeling in a bag, rolling": "recognizing-3d-shapes",
+  "counting edges and corners of cones and cylinders as a test": "books count these in different ways",
+  "pyramids and other prisms": "later"
+ }
+}

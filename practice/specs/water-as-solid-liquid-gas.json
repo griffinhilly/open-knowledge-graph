@@ -1,0 +1,330 @@
+{
+ "topic": "water-as-solid-liquid-gas",
+ "understand": {
+  "same": "ice, water and water in the air are all water",
+  "shape": "ice keeps its own shape; liquid water takes the shape of what holds it",
+  "back": "water can freeze and melt again and again",
+  "air": "water that dries up is not gone: it is in the air as a gas nobody can see",
+  "drops": "on something cold it turns back into drops",
+  "cloud": "the white mist over a hot pot is tiny drops, not the gas itself | steam burns"
+ },
+ "can": {
+  "shape": {
+   "claim": "explain",
+   "does": "compares how ice and water sit in a new bowl"
+  },
+  "same": {
+   "claim": "explain",
+   "does": "follows one lot of water through freezing and melting"
+  },
+  "dry": {
+   "claim": "explain",
+   "does": "bets which wet thing dries first and talks about where the water went"
+  },
+  "drops": {
+   "claim": "explain",
+   "does": "finds out where the drops on a cold thing come from"
+  },
+  "change": {
+   "claim": "transfer",
+   "does": "acts what water does when it gets warmer or colder"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "does-it-keep-its-shape",
+   "can": "shape",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mold": "an empty yogurt cup"
+     },
+     {
+      "mold": "a small plastic food box"
+     },
+     {
+      "mold": "an empty margarine tub"
+     }
+    ]
+   },
+   "materials": "{mold} | water | a wide plastic bowl | room in the freezer",
+   "setup": "fill {mold} about three quarters, as ice takes more room | freeze overnight | keep some water in a cup",
+   "ask": "first pour the cup of water into the bowl: what shape is it now? | then take out the ice; stand the mold in lukewarm water for a moment if it sticks | ask: what will this do in the bowl? | answer: the ice keeps the shape of the mold; the water spread out into the shape of the bowl | look again later: what happens to the shape?",
+   "watch": [
+    {
+     "see": "says the ice stays and the water runs or spreads",
+     "means": "sees what makes a solid different",
+     "next": "ask: what else at home keeps its shape? what runs?"
+    },
+    {
+     "see": "says only: it is cold",
+     "means": "true, that is what a hand notices first",
+     "next": "ask: and what does it do when I tip the bowl?"
+    },
+    {
+     "see": "thinks the ice will spread too",
+     "means": "a fair guess before trying",
+     "next": "tip it in and look"
+    },
+    {
+     "see": "says it is not water any more",
+     "means": "it looks like another stuff",
+     "next": "wait until it melts, ask again"
+    }
+   ],
+   "safety": "ice: choking risk under 3 or if child mouths things; only a moment in bare hands | wipe up melt water | adult takes it out of the mold | plastic, not glass | empty the bowl after"
+  },
+  {
+   "id": "there-and-back",
+   "can": "same",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "water": [
+      "plain water",
+      "water with a drop of food coloring"
+     ],
+     "mark": [
+      "a strip of tape",
+      "a pen that writes on plastic"
+     ]
+    }
+   },
+   "materials": "a clear plastic cup, half full of {water} | {mark} | something to cover the cup",
+   "setup": "mark how high the water stands, cover it, set it level in the freezer overnight | nobody adds or takes anything",
+   "ask": "before ask: what will be different tomorrow? | next day: what changed? what stayed the same? | usual result: hard, cold, and standing a little higher than the mark | leave it covered in the room until it has all melted, which can take hours | ask: where will the top be? | usual result: back at the mark, or very near | then: is it the same water? how do you know?",
+   "watch": [
+    {
+     "see": "says it is the same water, nobody took any",
+     "means": "may see it as one stuff in two forms",
+     "next": "ask: could we do it ten times?"
+    },
+    {
+     "see": "says there is more of it, because it stands higher",
+     "means": "a fair reading: ice takes more room",
+     "next": "melt it and look at the mark again"
+    },
+    {
+     "see": "says the water has gone and ice has come",
+     "means": "sees two stuffs",
+     "next": "say: nobody opened it. let us wait and watch it come back"
+    },
+    {
+     "see": "forgets about it by the next day",
+     "means": "a night is long",
+     "next": "take a photo at each step and look at the photos together"
+    }
+   ],
+   "safety": "ice: choking risk under 3 or if child mouths things; only a moment in bare hands | wipe up melt water | plastic, not glass: glass can crack in the freezer | not for drinking"
+  },
+  {
+   "id": "who-dries-first",
+   "can": "dry",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "a plate, an egg cup or another very small cup, a spoon",
+      "a": "a spoonful of water spread thin on a plate",
+      "b": "a spoonful of water standing in an egg cup or another very small cup",
+      "first": "the thin one, because more of it touches the air",
+      "soak": "a plate soaks up nothing, so feel it: it is dry"
+     },
+     {
+      "need": "two cloths of the same kind",
+      "a": "one wet cloth hung open over the back of a chair",
+      "b": "one wet cloth rolled up tight",
+      "first": "the open one, because more of it touches the air",
+      "soak": "cloth holds water for a while"
+     },
+     {
+      "need": "two paper towels, two plates",
+      "a": "one wet paper towel on a warm, sunny sill",
+      "b": "one wet paper towel in a cool, shady place",
+      "first": "the warm one, because water dries faster when it is warm",
+      "soak": "paper holds water for a while"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "the same amount of water for both | {a} | {b} | look now and then; it can take from an hour to a whole day",
+   "ask": "ask: which will be dry first? why? | when one is dry ask: where is the water now? | usual result: {first} | answer for the last question: it went into the air as a gas, water vapor, too small and spread out to see | this is hard to believe at this age: any idea is worth hearing",
+   "watch": [
+    {
+     "see": "picks one and gives a reason",
+     "means": "is linking it to sun, air or spreading out",
+     "next": "try another pair"
+    },
+    {
+     "see": "says the water is gone, or that it soaked in",
+     "means": "what it looks like; {soak}",
+     "next": "feel it: is it still wet? then where did the water go? another day look for drops on a cold cup"
+    },
+    {
+     "see": "says it went to the sky or into the air",
+     "means": "has the main idea",
+     "next": "ask: how could we get some back?"
+    },
+    {
+     "see": "loses interest",
+     "means": "drying is slow",
+     "next": "look only twice: at a meal and at bedtime"
+    }
+   ],
+   "safety": "wipe up spills | window sill: closed or guarded window, no climbing, blind and curtain cords out of reach | nothing on heaters, stoves or lamps"
+  },
+  {
+   "id": "where-do-the-drops-come-from",
+   "can": "drops",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "a clear plastic cup with a lid, ice water with food coloring in it, a white paper towel",
+      "prep": "you fill the cup, put the lid on and wipe the outside dry",
+      "wait": "ten minutes",
+      "test": "wipe the outside with the white paper towel: is it colored?",
+      "ans": "the wipe is wet but not colored, so the water did not come from inside; it came from the air and turned to drops on the cold cup",
+      "none": "the air may be very dry, as in a heated room in winter, or the cup was not cold enough; try the bowl version, or another day",
+      "right": "says it came out of the air",
+      "more": "ask: where did the air get the water from?"
+     },
+     {
+      "need": "a clear plastic bowl, a flat plastic plate, some ice in a small closed plastic box",
+      "prep": "you pour a little lukewarm water in the bowl, lay the plate on top and the box of ice on the plate",
+      "wait": "twenty minutes",
+      "test": "lift the plate and look at the underside: did the water in the bowl ever touch it?",
+      "ans": "some water went up from the bowl as a gas nobody can see, and turned to drops on the cold plate",
+      "none": "the plate was not cold enough, is very thick, or leaves a gap; put on more ice, close the gap and wait longer; dry room air does not matter here",
+      "right": "says it came up from the water in the bowl, or out of the air",
+      "more": "ask: how did it get up there, and nobody saw it?"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "{prep}",
+   "ask": "wait about {wait} | ask: what is new here? how did it get there? | then check: {test} | answer: {ans} | no drops: {none}",
+   "watch": [
+    {
+     "see": "{right}",
+     "means": "has a hard idea",
+     "next": "{more}"
+    },
+    {
+     "see": "says it leaked or came through the plastic",
+     "means": "the most natural guess",
+     "next": "do the check again, slowly"
+    },
+    {
+     "see": "says somebody spilled it",
+     "means": "thinking of who did it",
+     "next": "wipe it dry and watch it come back"
+    },
+    {
+     "see": "says it is sweating",
+     "means": "many grown-ups say that too",
+     "next": "say: skin sweats from inside. is this from inside? let us check"
+    }
+   ],
+   "safety": "plastic, not glass | lukewarm water only, never hot; no kettle, no steam | ice: choking risk under 3 or if child mouths things; only a moment in bare hands | wipe up melt water | food coloring stains; not for drinking | empty everything after"
+  },
+  {
+   "id": "be-the-water",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "lead": [
+      "you call",
+      "a toy calls, in your voice"
+     ]
+    },
+    "rows": [
+     {
+      "start": "ice in a tray",
+      "news": "somebody left us on a warm table!",
+      "now": "liquid water: the ice melts",
+      "hint": "ask: is it getting warmer or colder? what does ice do then?"
+     },
+     {
+      "start": "water in a puddle",
+      "news": "a freezing cold night is coming!",
+      "now": "ice: the water freezes",
+      "hint": "ask: is it getting warmer or colder? what does water do then?"
+     },
+     {
+      "start": "water in a puddle",
+      "news": "the sun is out and a warm wind blows!",
+      "now": "gas in the air: the water dries up",
+      "hint": "ask: is it getting warmer or colder? where does a puddle go then?"
+     },
+     {
+      "start": "gas in the air",
+      "news": "here is a cold window!",
+      "now": "drops of liquid water on the glass; ice fits too if the window is freezing: that is frost",
+      "hint": "ice is right too: frost grows on a freezing window | if still gas, ask: what happens to you on something cold?"
+     }
+    ]
+   },
+   "materials": "none | cushions or toys can be more bits of water",
+   "setup": "clear the floor | agree on how it goes: ice stands close and stiff and only shivers; water slides about close to the others; gas drifts far apart, all over the room | {lead}",
+   "ask": "start as {start} | call: {news} | ask: what are you now? show me, no words | answer: {now} | then one more call, made up by child",
+   "watch": [
+    {
+     "see": "changes to fit the news",
+     "means": "may link warm and cold with the change",
+     "next": "give two calls, one after the other"
+    },
+    {
+     "see": "changes, but to another form",
+     "means": "the picture is still new",
+     "next": "{hint}"
+    },
+    {
+     "see": "copies you",
+     "means": "a good way to begin",
+     "next": "stand still yourself, let child lead"
+    },
+    {
+     "see": "runs wild as gas",
+     "means": "the best part",
+     "next": "call for a cold window: everyone gathers into drops"
+    }
+   ],
+   "safety": "clear floor, no climbing on furniture | stop when child wants"
+  }
+ ],
+ "left_out": {
+  "which ice cube melts first": "covered by temperature-and-weather",
+  "snow melting, keeping ice cold in a sock": "covered by snowy-days",
+  "a ring round a puddle": "covered by rainy-days",
+  "breathing on a mirror": "covered by sunny-and-cloudy-days",
+  "boiling water, kettles and steam": "burns; not needed: cold and lukewarm water show it",
+  "molecules": "later; be-the-water is as far as it goes"
+ }
+}

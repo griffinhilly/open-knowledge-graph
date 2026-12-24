@@ -20,15 +20,28 @@ status: draft
 # Needs vs Wants
 
 ## Core Idea
-Needs are things people must have to survive and stay healthy — like food, water, shelter, and clothing. Wants are things people would like to have but can live without — like toys, video games, and candy. Understanding the difference between needs and wants helps people make good choices about how to use their money and resources.
+Needs are things people must have to survive and stay healthy — like food, water, shelter, and clothing. Wants are things people would like to have and can live well without, such as a second video game or a gold watch. Some things lie between, and it depends on who, where and when. Understanding the difference between needs and wants helps people make good choices about how to use their money and resources.
 
 ## How It's Best Learned
-Sort picture cards into two piles: needs and wants. Discuss tricky items that could be both (a basic coat is a need; a fancy designer coat is a want). Have children plan a pretend shopping trip with a limited budget and decide what to buy first. Read stories about characters who must choose between needs and wants.
+1. Write ten things on slips of paper.
+2. Make three piles: people must have it to stay alive and well, nice to have, and it depends.
+3. For each "it depends" slip, say what it depends on: who, where or when.
+4. Think of one person for whom it is a need and one for whom it is a want. A car is one example, in a city with buses or far out in the country.
+5. Play shop. You have $10 of play money and three prices. Choose, and say what you gave up.
+6. Find three ways to meet one need, from cheap to dear.
+
+Wants are not bad, and joy counts too. Two people may sort one slip in different ways, and the reasons count.
+
+Stuck? Ask what would happen to somebody without it for a week, and for a year.
+
+If something you need is missing at home, tell a grown-up you trust, such as a teacher. It is not your fault.
 
 ## Common Misconceptions
-- Children may think everything they really desire is a need.
-- Some children believe needs and wants are completely separate categories, when some items can be both (food is a need, but cake is more of a want).
-- Children may think that if they have money, they should spend it all on wants because their parents handle the needs.
+- You may think that if you wish for it very much, you need it. Ask what happens without it.
+- You may think everybody has the same list. Think of somebody who lives far from a doctor, or who cannot see well.
+- You may think wants are bad. Name one that gives you joy.
+- You may think a thing that costs little, or that you dislike, is not a need. Think of water, or of bitter medicine.
+- You may think a free choice costs nothing. Ask what else you could have done with the time.
 
 ## Questions
 
@@ -36,12 +49,12 @@ Sort picture cards into two piles: needs and wants. Discuss tricky items that co
 - question: "Which of these is a need?"
   type: multiple-choice
   options:
-    - "A video game"
-    - "A bicycle"
+    - "A second video game"
+    - "A gold watch"
     - "Clean drinking water"
     - "A stuffed animal"
   answer: 2
-  explanation: "Clean drinking water is a need because people must have water to survive. Video games, bicycles, and stuffed animals are all nice to have, but you can live without them. Water, food, shelter, and clothing are the basic needs."
+  explanation: "Nobody can live without water. The other three can be a joy, and a person stays well without them."
 
 - question: "A want is something you would like to have but can live without."
   type: true-false
@@ -50,18 +63,18 @@ Sort picture cards into two piles: needs and wants. Discuss tricky items that co
 
 - question: "Give an example of something that could be either a need or a want, and explain why."
   type: short-answer
-  answer: "Food is a need because you must eat to survive. But a fancy birthday cake is more of a want because you do not need cake specifically — you just need enough healthy food. Clothing is a need, but an expensive pair of sneakers is a want because any safe, warm shoes would meet the need."
-  explanation: "A good answer picks an item that has both a basic version (need) and a luxury version (want), and explains the difference. The key idea is that the basic version meets a survival need, while the fancy version goes beyond what is necessary."
+  answer: "For example: a car can be a need for somebody who lives far from a doctor and has no bus, and a want for somebody who has a bus at the door. Or: warm shoes are a need, and a sixth pair is a want."
+  explanation: "A good answer says what it depends on: who, where, when or which kind."
 
-- question: "If you only had a small amount of money, what should you buy first?"
+- question: "Ben has $10. A ball costs $8 and a book costs $7. He buys the ball. What does he give up?"
   type: multiple-choice
   options:
-    - "A new toy"
-    - "Candy"
-    - "Food for your family"
-    - "A movie ticket"
-  answer: 2
-  explanation: "When money is limited, needs should come first. Food for your family is a need — everyone must eat. Toys, candy, and movie tickets are wants that can wait until needs are taken care of."
+    - "The ball"
+    - "The book"
+    - "Nothing"
+    - "Both"
+  answer: 1
+  explanation: "8 and 7 make 15, so $10 is not enough for both. Choosing the ball means going without the book."
 
 - question: "Shelter is a want, not a need."
   type: true-false
@@ -73,8 +86,8 @@ Sort picture cards into two piles: needs and wants. Discuss tricky items that co
 
 Every day, you use and consume many different things. Some of those things you absolutely **need** — without them, you could get sick or even die. Other things you **want** — they make life more fun or comfortable, but you would survive without them. Learning to tell the difference between needs and wants is one of the most important life skills you can develop.
 
-**Needs** are the things every person must have to stay alive and healthy. The four basic needs are **food** (healthy meals that give your body energy), **water** (clean water to drink), **shelter** (a safe place to live that protects you from weather and danger), and **clothing** (something to wear that keeps you warm and protected). You might also add things like **medical care** (going to a doctor when you are sick) and **education** (learning skills you need for life).
+**Needs** are the things every person must have to stay alive and healthy. Many books name four basic needs, and people also need air, sleep, and care when they are small or ill. The four are **food** (enough to eat), **water** (clean water to drink), **shelter** (a safe place to live that protects you from weather and danger), and **clothing** (something to wear that keeps you warm and protected). You might also add things like **medical care** (going to a doctor when you are sick) and **education** (learning skills you need for life).
 
-**Wants** are everything else — things that are nice to have but not necessary for survival. Toys, video games, candy, fancy clothes, and trips to amusement parks are all wants. There is nothing wrong with wanting things. Wants make life enjoyable. The important thing is knowing that wants should come after needs are met.
+**Wants** are things we would like and can live well without. Between needs and wants lie many things on which people disagree, such as a phone, a bike or a haircut. Toys, video games, candy, fancy clothes, and trips to amusement parks are all wants. There is nothing wrong with wanting things. Wants make life enjoyable. The important thing is knowing that wants should come after needs are met.
 
-Here is where it gets tricky: some things can be both a need and a want depending on the situation. You **need** food, but do you need a giant ice cream sundae? You **need** clothes, but do you need the most expensive shoes in the store? The basic version meets your need, while the fancy version is more of a want. Learning to make this distinction helps you spend money wisely. When your family goes to the grocery store, the healthy food that fills the cart is meeting a need. The bag of cookies tossed in at the end is satisfying a want. Both are fine — as long as the needs come first.
+Here is where it gets tricky: some things can be both a need and a want depending on the situation. You **need** food, but do you need a giant ice cream sundae? You **need** clothes, but do you need the most expensive shoes in the store? The basic version meets your need, while the fancy version is more of a want. Learning to make this distinction helps you spend money wisely. Money, time and room run out, so people choose. What you leave behind is the price of what you take. A good question is, "What do I give up for this, and is it worth it to me?"

@@ -1,0 +1,147 @@
+{
+ "title": "What weather is",
+ "intro": "Weather is what the sky and air are doing now, in this place: sun or cloud, wind or still air, warm or cold, wet or dry, often several at once. A calm, dry day is weather too, and weather can change, sometimes within a day.",
+ "errors": {
+  "other-weather": {
+   "means": "Your child may not yet link this weather to what helps.",
+   "next": "Before going out, say the weather and the reason: \"It is wet, so boots.\""
+  },
+  "not-for-weather": {
+   "means": "Your child may be guessing, or may not have followed the question.",
+   "next": "Look out of the window first, then choose one thing to wear."
+  }
+ },
+ "tasks": {
+  "weather-report": {
+   "title": "Weather report",
+   "materials": "Nothing to gather.",
+   "setup": "Step outside together, or open a window and stay beside it.",
+   "say": "Have your child notice {first}. \"What is the weather doing? What else?\" Then say to your child, \"Now {way}.\"",
+   "watch": [
+    {
+     "see": "Gives two or more things, such as cloudy and cold.",
+     "means": "Your child may know that weather has several parts.",
+     "next": "Ask about a part they did not name: wind, or wet and dry."
+    },
+    {
+     "see": "Gives one thing.",
+     "means": "That is a good start.",
+     "next": "Say that one back, then ask about the sky or the air."
+    },
+    {
+     "see": "Says there is no weather today.",
+     "means": "For now, weather may mean rain or storms to your child.",
+     "next": "Say that calm and dry is weather too."
+    },
+    {
+     "see": "Says it is nice or bad.",
+     "means": "Your child is telling a feeling about it, and rain is good for some.",
+     "next": "Ask what makes it nice or bad."
+    }
+   ],
+   "safety": "Never look straight at the sun, even with sunglasses. Go indoors for thunder or lightning. Open a window less than 4 inches or use a guard. A screen does not stop a fall. Hold your child at an open window, with no climbing."
+  },
+  "same-spot-later": {
+   "title": "Same spot, later",
+   "materials": "What you need for your record: {keep}.",
+   "setup": "You will take two looks, both by daylight. First look, {start}: look out together and make a record: {keep}. Second look, {later}: go back to the same spot, then ask.",
+   "say": "At the second look, ask, \"What is the same as {when}? What is different?\" If your child does not remember, look at what you saved. \"Nothing changed\" is also an answer.",
+   "watch": [
+    {
+     "see": "Names something that changed, or says it stayed.",
+     "means": "Your child is comparing two times.",
+     "next": "Ask, \"What might it do next?\" Then look later and see."
+    },
+    {
+     "see": "Talks about people or cars.",
+     "means": "Your child sees the scene, and may not be looking at the weather yet.",
+     "next": "Point up and ask, \"And the sky?\""
+    },
+    {
+     "see": "Tells only about now.",
+     "means": "The earlier look may be hard to remember.",
+     "next": "Look together at what you saved, then look out again."
+    },
+    {
+     "see": "Guesses without looking.",
+     "means": "Your child may be in a hurry.",
+     "next": "Go and look together."
+    }
+   ],
+   "safety": "Never look straight at the sun, even with sunglasses. Keep windows closed or guarded, with no climbing."
+  },
+  "is-the-air-moving": {
+   "title": "Is the air moving",
+   "materials": "For testing the wind: {tester}.",
+   "setup": "Go outdoors and stand {place}.",
+   "say": "\"How could {tester} show us if there is wind? Try it.\" Then ask, \"What else here shows it?\" Still air is a fine result.",
+   "watch": [
+    {
+     "see": "Holds it up and watches or feels.",
+     "means": "Your child may know that we feel and see wind by what it does.",
+     "next": "Try another place and ask if there is more wind or less."
+    },
+    {
+     "see": "Waves it or blows on it.",
+     "means": "Your child is making their own wind.",
+     "next": "Ask, \"Now hold still. What happens?\""
+    },
+    {
+     "see": "Points to trees, flags or hair.",
+     "means": "Your child is using signs of wind around them.",
+     "next": "Ask if it is a little wind or a lot."
+    },
+    {
+     "see": "Says wind is when it is cold.",
+     "means": "Wind and cold often come together.",
+     "next": "On a warm, windy day, feel together that wind can be warm."
+    }
+   ],
+   "safety": "Hold hands near streets, and do not run after things that blow away. A scarf or wool is for holding, never around the neck, and you keep it afterward."
+  },
+  "what-helps": {
+   "title": "What helps outside",
+   "about": "This checks whether your child can pick the thing that helps in the kind of weather they hear described."
+  },
+  "dress-the-toy": {
+   "title": "Dress for the weather",
+   "materials": "A pile of clothes: hat, socks, thin shirt, thick sweater, coat, scarf, sunglasses and umbrella.",
+   "setup": "Put the pile on the floor. Who gets dressed this time: {toy}.",
+   "say": "\"In our story it is {a} outside. It is {b} too.\" Have your child choose clothes for going out. \"Why that one?\" Many choices are right, and the reason counts.",
+   "watch": [
+    {
+     "see": "Chooses things that fit both kinds of weather and gives a reason.",
+     "means": "Your child may be holding two kinds of weather in mind.",
+     "next": "Change one part of the story and ask what to swap."
+    },
+    {
+     "see": "Chooses things that fit only one.",
+     "means": "Two at once is harder.",
+     "next": "Say both parts again: it is {a}, and it is {b} too."
+    },
+    {
+     "see": "Puts on favorite clothes.",
+     "means": "Your child is dressing up, and that is fine.",
+     "next": "Ask what the weather in the story might do."
+    },
+    {
+     "see": "Puts on everything.",
+     "means": "It may be fun, or more may seem safer.",
+     "next": "Ask, \"Which one could come off?\""
+    }
+   ],
+   "safety": "Keep any scarf loose, and watch while it is on. You open and close the umbrella, with the points away from faces, or leave it closed.",
+   "values": {
+    "the adult": "you"
+   }
+  }
+ },
+ "lines": {
+  "stay-dry": "It is pouring rain. Which one helps you stay dry? Tap it.",
+  "stay-dry.why": "An umbrella keeps the rain off.",
+  "stay-warm": "It is snowing and very cold. Which one helps you stay warm? Tap it.",
+  "stay-warm.why": "Mittens keep your hands warm. A scarf keeps your neck warm.",
+  "bright-eyes": "The sun is so bright it is hard to see. Which one helps your eyes? Tap it.",
+  "bright-eyes.why": "Sunglasses make bright light softer."
+ }
+}

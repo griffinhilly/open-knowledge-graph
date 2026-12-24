@@ -1,0 +1,181 @@
+{
+ "title": "Counting to 10",
+ "intro": "Your child is learning that the numbers from one to ten always come in the same order, each one more than the one before. A count tells how many there are, whether the things are big or small, and can show that something is missing.",
+ "errors": {
+  "gave-all": {
+   "means": "Your child may not stop at the number yet.",
+   "next": "Count aloud together and stop at the number."
+  },
+  "off-by-one": {
+   "means": "Your child may have lost track while counting.",
+   "next": "Count the finished set again, moving each thing aside."
+  },
+  "gave-a-handful": {
+   "means": "This number may not be exact for your child yet.",
+   "next": "Go down to three or four, then go up one at a time."
+  }
+ },
+ "tasks": {
+  "your-word-my-word": {
+   "title": "Your number, my number",
+   "materials": "{ball}.",
+   "setup": "Sit on the floor facing each other and send {ball} back and forth.",
+   "say": "\"Each time it goes across, we say one number. One of us says one, the other says two, up to ten.\" This time {who}. Your child has to listen, because your words are part of the count.",
+   "watch": [
+    {
+     "see": "Says the next number each time.",
+     "means": "Your child may know the order without a run from one.",
+     "next": "Change who starts, so your child gets the other numbers."
+    },
+    {
+     "see": "Says your number again.",
+     "means": "Your child may be echoing.",
+     "next": "Say your number and the start of the next word together."
+    },
+    {
+     "see": "Whispers from one each time.",
+     "means": "It is a good way to find the number. The list still runs from the start.",
+     "next": "Slow down. There is time."
+    },
+    {
+     "see": "Leaves out a number.",
+     "means": "There may be one weak spot in the list. See whether it is the same one again.",
+     "next": "Say the three numbers around that spot together."
+    },
+    {
+     "see": "Only wants to roll the ball.",
+     "means": "The ball is the fun part.",
+     "next": "You say the numbers and your child rolls."
+    }
+   ],
+   "safety": "Use a ball or socks too big to swallow.",
+   "values": {
+    "your child": "your child goes first",
+    "the grown-up": "you go first"
+   }
+  },
+  "did-they-all-come-back": {
+   "title": "Did they all come back?",
+   "materials": "{n} {things}, a cloth bag and a cloth.",
+   "setup": "Your child counts the {things} into the bag: {n}. Walk the bag around the room. While your child looks away, hide {hid} under the cloth.",
+   "say": "Tip the bag out. \"Did they all come back? How can we find out?\" Then, \"How many are missing?\" The answer: {left} came back, and you hid {hid}.",
+   "watch": [
+    {
+     "see": "Counts and says it should be {n}.",
+     "means": "Your child may be using the first count to check.",
+     "next": "Let your child hide some while you find out."
+    },
+    {
+     "see": "Counts to {left} and does not link it to before.",
+     "means": "The count is there. What to do with it is new.",
+     "next": "Ask, \"How many went in?\""
+    },
+    {
+     "see": "Says yes or no without counting.",
+     "means": "Your child may be going by the look.",
+     "next": "Say, \"Let us make sure,\" and count together."
+    },
+    {
+     "see": "Looks for the hidden ones.",
+     "means": "It is a good way to solve it.",
+     "next": "Before lifting the cloth, ask, \"How many are under there?\""
+    }
+   ],
+   "safety": "Use things too big to swallow, and a cloth bag, never a plastic one."
+  },
+  "big-things-small-things": {
+   "title": "Big things, small things",
+   "materials": "{a} {big} and {b} {small}.",
+   "setup": "Put the {big} in one long row. Put the {small} close together in another.",
+   "say": "\"Are there more {big}, more {small}, or the same of each? How can we find out?\" The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Counts both, or pairs them up, then tells.",
+     "means": "Your child may know that the number decides, whatever the size.",
+     "next": "Put one more in the short row and ask, \"And now?\""
+    },
+    {
+     "see": "Says at once that there are more {big}.",
+     "means": "Your child may be going by the size or the long row. This is very common.",
+     "next": "Put one of the small things on each big one and ask, \"Any left?\""
+    },
+    {
+     "see": "Counts everything as one set.",
+     "means": "Your child may have heard \"how many altogether\".",
+     "next": "Cover one row and count the other, then swap."
+    },
+    {
+     "see": "Counts both, then still picks the big ones.",
+     "means": "The count is right. The look is strong.",
+     "next": "Say both numbers again and ask, \"Are they the same, or does one come later when we count?\""
+    }
+   ],
+   "safety": "Use things too big to swallow. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "socks, each rolled up": "rolled-up socks"
+   }
+  },
+  "the-next-row": {
+   "title": "How long is the next row?",
+   "materials": "Paper and a dark crayon.",
+   "setup": "Draw three rows of circles, one under another, all starting level at your child's left: {a}, then {b}, then {c}. Your child counts each row.",
+   "say": "Before you draw any more, ask, \"How many will the next row need? How do you know?\" Then your child draws it and counts. The answer: {d}.",
+   "watch": [
+    {
+     "see": "Says {d}, because it is one more.",
+     "means": "Your child may see how the numbers grow.",
+     "next": "Ask, \"And the row after that?\""
+    },
+    {
+     "see": "Says {c}.",
+     "means": "Your child may be thinking of the last row.",
+     "next": "Touch the end of each row and ask, \"What happens every time?\""
+    },
+    {
+     "see": "Draws one longer, then counts to find out.",
+     "means": "The picture shows it, and the number comes after.",
+     "next": "Another day, ask with the rows covered."
+    },
+    {
+     "see": "Draws a row with a very different number.",
+     "means": "Your child may like a long row.",
+     "next": "Draw the next one yourself and ask what changed."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "rocket": {
+   "title": "Rocket countdown",
+   "materials": "Nothing.",
+   "setup": "Use a clear floor, or play in the bath or on a walk, sitting or standing still. Your child is the rocket and crouches, or folds their arms into a point.",
+   "say": "Count back together from {start} to zero: \"{list}, blast off!\" Next time your child counts alone.",
+   "watch": [
+    {
+     "see": "Counts back to zero alone.",
+     "means": "Your child may have the order both ways.",
+     "next": "Start from a bigger number, or stop halfway and ask what comes next."
+    },
+    {
+     "see": "Goes forward again after a few.",
+     "means": "The forward list is much stronger. This is usual.",
+     "next": "Start from three, and fold down a finger for each number."
+    },
+    {
+     "see": "Leaves out a number.",
+     "means": "Your child may need to see it.",
+     "next": "Put up as many fingers as the starting number and fold one down for each."
+    },
+    {
+     "see": "Jumps early.",
+     "means": "Waiting is hard for a rocket.",
+     "next": "Whisper the last three numbers."
+    }
+   ],
+   "safety": "On a floor, clear space and check that feet will not slip. In the bath your child stays sitting, in lukewarm water, with you beside them. Empty the bath straight after. On a walk, hold hands near streets and stop away from traffic to talk or play."
+  },
+  "put-out-five-to-ten": {
+   "title": "Put five to ten",
+   "about": "Your child hears a number from 5 to 10 and moves that many pictures out of a bigger pile into a box."
+  }
+ }
+}

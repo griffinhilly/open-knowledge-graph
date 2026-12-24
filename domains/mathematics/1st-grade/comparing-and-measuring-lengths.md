@@ -29,12 +29,24 @@ status: validated
 Students compare the lengths of objects using language like 'longer,' 'shorter,' and 'about the same.' They measure using non-standard units and compare results, developing foundational skills in measurement.
 
 ## How It's Best Learned
-Have the learner measure the same book twice, first with large paper clips and then with small ones, laying each clip end to end with no gaps or overlaps. They record both numbers and notice that the small clips give the bigger number. Then they measure a second object with the large clips and compare the two objects using numbers alone.
+1. Compare things side by side with a spoon, one end of each level. Make three groups: longer, shorter and about the same. Agree that about the same means less than a finger width apart.
+2. Pick two things that cannot be put together, such as a table and a bed. Guess which is longer.
+3. Lay sheets of paper of the same size along each, long side along the edge, ends touching. Write down both numbers.
+4. Compare the numbers: with 7 sheets and 4 sheets, the first is longer. The same number for both means they are about the same.
+5. Ask how much longer. Lay 7 and 4 strips in two rows from one start line and count those with no partner: 3.
+6. Find something longer than 1 spoon and shorter than 3.
+7. Last, give messages. One line is 6 spoons long and another 9 spoons: which is longer? Then 3 spoons and 7 crayons: the numbers alone do not tell.
+
+If your child is stuck, go back to two things side by side, then two rows of the same strips.
+
+Paper on the floor slips, so no running over it. Use sheets, strips and large spoons rather than paper clips or small cubes. Small objects are a choking risk for a child under 3 or one who mouths things. Paper pieces are not for a child who mouths things. You do the cutting and keep the scissors out of reach. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.
 
 ## Common Misconceptions
-- The bigger number always means the longer object. (This is true only when both objects are measured with the same unit. Smaller units give bigger numbers.)
-- Gaps or overlaps between the units do not matter. (Gaps make the count too small, and overlaps make it too big. The units must touch end to end.)
-- You do not have to line up the starting ends when comparing two objects side by side. (If one object starts farther along, it can look longer than it is. Line up the ends first.)
+- Your child takes the bigger number for the longer thing, though the units differ. (Lay the two units side by side and ask which covers more.)
+- Your child leaves gaps, so the count comes out too small, or overlaps, so it comes out too big. (Make the ends touch.)
+- Your child looks at one end only. (Put one end of each level and look at the other ends.)
+- Your child says the bigger number when asked how much longer: 7 for 7 and 4. (Lay both rows and count those with no partner: 3.)
+- Your child adds the two numbers when asked how much longer. (Ask how much both have and what is left over.)
 
 ## Questions
 
@@ -45,19 +57,19 @@ Have the learner measure the same book twice, first with large paper clips and t
     - "Yes — Ben's pencil is longer because 7 > 4"
     - "Yes — Maya's pencil is longer because larger clips cover more distance"
     - "No — you cannot compare them because they used different units"
-    - "No — you need to measure both pencils with a ruler first"
+    - "No — paper clips cannot be used to measure"
   answer: 2
   explanation: "To compare measurements fairly, you must use the same unit. Maya and Ben used different sizes of paper clips, so their numbers measure different things. A 'large paper clip' and a 'small paper clip' are not the same unit, just like inches and centimeters are not interchangeable. You cannot say whether 4 large clips is longer or shorter than 7 small clips without knowing how those clip sizes relate to each other."
 
-- question: "The same table is measured with a crayon (result: 5 crayons) and then with a paper clip (result: 20 paper clips). What does this tell you?"
+- question: "The same small table is measured with a crayon (result: 5 crayons) and then with a paper clip (result: 15 paper clips). What does this tell you?"
   type: multiple-choice
   options:
     - "Someone made a measurement error — both can't be right"
     - "The table changed size between measurements"
-    - "The paper clip is a smaller unit, so it takes more of them to span the same length"
+    - "Paper clips are shorter, so it takes more of them"
     - "The crayon is more accurate because it gave a smaller number"
   answer: 2
-  explanation: "Both measurements are correct — the table hasn't changed. When your unit is smaller, you need more of them to cover the same distance, so you get a larger number. A bigger number does not mean a longer object when different units are used. If the paper clip is 1/4 the size of a crayon, you'd need 4 paper clips for every 1 crayon, so 5 crayons = 20 paper clips."
+  explanation: "Both measurements are correct — the table hasn't changed. When your unit is smaller, you need more of them to cover the same distance, so you get a larger number. A bigger number does not mean a longer object when different units are used. If 3 paper clips are as long as 1 crayon, 5 crayons are as long as 15 paper clips."
 
 - question: "If you measure two objects in different rooms using the same non-standard unit, you can compare their lengths accurately."
   type: true-false
@@ -67,7 +79,7 @@ Have the learner measure the same book twice, first with large paper clips and t
 - question: "A measurement that gives a bigger number always means the object is longer."
   type: true-false
   answer: false
-  explanation: "This is only true when the same unit is used for both measurements. If you measure a pencil with tiny cubes (30 cubes) and a table with a large handspan (2 hands), the pencil's number is bigger — but the table is obviously longer. A bigger number just means you used more units, which could simply mean you used a smaller unit, not that the object is longer."
+  explanation: "This is only true when the same unit is used for both measurements. If you measure a pencil with small cubes (18 cubes) and a table with hand spans (8 hand spans), the pencil's number is bigger, but the table is longer. A bigger number just means you used more units, which could simply mean you used a smaller unit, not that the object is longer."
 
 - question: "Why does the same object get a bigger number when measured with a smaller unit, and what does this tell us about how measurement works?"
   type: short-answer
@@ -79,8 +91,8 @@ Have the learner measure the same book twice, first with large paper clips and t
 
 You already know how to compare lengths by looking — you can tell that a pencil is longer than an eraser when they're right next to each other. But what happens when two objects are far apart? Or when you need to compare more precisely than "longer" or "shorter"? This is where **measuring** comes in. Measuring means using a unit to count how long something is, so you can describe and compare lengths with numbers.
 
-A **unit** is whatever you decide to measure with — a paper clip, a crayon, a finger. When you lay paper clips end to end along the side of a book and count 7 paper clips, you've just measured the book as "7 paper clips long." Now you can compare the book to a box without putting them next to each other: if the box is 4 paper clips long, the book is longer. Numbers let you compare things that aren't in the same place.
+A **unit** is whatever you decide to measure with — a paper strip, a crayon, a finger. When you lay short paper strips, all the same length, end to end along the side of a book and count 7 strips, you've just measured the book as "7 strips long." Now you can compare the book to a box without putting them next to each other: if the box is 4 strips long, the book is longer. Numbers let you compare things that aren't in the same place.
 
-The most important rule when measuring is to use the **same unit** for both objects, and to line the units up without gaps or overlaps. If you measure the pencil with big paper clips and the eraser with small paper clips, the numbers don't mean the same thing anymore — you can't compare them fairly. This is called using a consistent unit, and it's the reason measuring works.
+The most important rule when measuring is to use the **same unit** for both objects, and to line the units up without gaps or overlaps. If you measure the pencil with short strips and the eraser with even shorter ones, the numbers don't mean the same thing anymore — you can't compare them fairly. This is called using a consistent unit, and it's the reason measuring works.
 
-Here's something interesting to notice: **the smaller your unit, the bigger your number**. If you measure a table with your hand, you might get 10 hands. If you measure the same table with a paper clip, you might get 60 paper clips. Both answers are correct — but the unit is different. When you get to rulers and standard inches and centimeters, you'll use the same idea: agreed-upon units that everyone uses the same way, so that measurements can be compared across different people, places, and times.
+Here's something interesting to notice: **the smaller your unit, the bigger your number**. If you measure a table with your hand, you might get 10 hands. If you measure the same table with short paper strips, each a quarter as long as your hand, you might get 40 strips. Both answers are correct — but the unit is different. When you get to rulers and standard inches and centimeters, you'll use the same idea: agreed-upon units that everyone uses the same way, so that measurements can be compared across different people, places, and times.

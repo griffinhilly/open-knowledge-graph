@@ -1,0 +1,200 @@
+{
+ "title": "Pulling words into sounds",
+ "intro": "Your child is learning to pull a spoken word apart into its sounds, in order, starting with big pieces. Sounds are heard and letters are seen, so the two counts can differ. Saying each sound helps a child choose letters when writing.",
+ "errors": {},
+ "tasks": {
+  "you-be-the-robot": {
+   "title": "You be the robot",
+   "materials": "{things}.",
+   "setup": "Put all three in front of you and name them together. Show once with something else: in a robot voice say \"rrr … ug\", then \"I guess rug.\" Now your child is the robot.",
+   "say": "\"Pick one and do not tell me which. Say it like the robot, in pieces.\" Guess only after your child has said all the pieces. Any pieces that join up to the name are right. As first sound and the rest, they are {parts}.",
+   "watch": [
+    {
+     "see": "Says the first sound, then the rest.",
+     "means": "Your child may be hearing where the first sound ends.",
+     "next": "Another day, ask for even smaller pieces."
+    },
+    {
+     "see": "Splits a longer name into beats, such as nap … kin.",
+     "means": "That is a real way to split a word. Bigger pieces come first.",
+     "next": "Say your own robot word with only the first sound cut off."
+    },
+    {
+     "see": "Says every sound by itself.",
+     "means": "Your child hears the small pieces, which is farther along than this game asks.",
+     "next": "Go on to boxes and blocks."
+    },
+    {
+     "see": "Says the whole name.",
+     "means": "Your child may not have caught what the robot does.",
+     "next": "Swap back: be the robot twice, then let your child try the same words."
+    },
+    {
+     "see": "Points, or tells what it is for.",
+     "means": "It is a good clue, but it is not about sound.",
+     "next": "Say, \"Robots only have the word,\" and whisper the first sound together."
+    },
+    {
+     "see": "Says nothing or walks off.",
+     "means": "Your child may be tired, or the game may be too long.",
+     "next": "Stop there. Another day, take one turn yourself first."
+    }
+   ],
+   "safety": "Use nothing small enough to swallow, and a mug that does not break.",
+   "values": {
+    "sss ... ock, fff ... ork, mmm ... ug": "sss … ock, fff … ork, mmm … ug",
+    "shh ... oo, lll ... eef, nnn ... apkin": "shh … oo, lll … eef, nnn … apkin",
+    "sss ... oap, lll ... id, mmm ... agazine": "sss … oap, lll … id, mmm … agazine"
+   }
+  },
+  "one-more-sound": {
+   "title": "One more sound",
+   "materials": "4 big blocks, and paper with four empty boxes drawn in a row.",
+   "setup": "Put the blocks below the boxes. There are more boxes than needed, on purpose, so do not say how many sounds. Show once with zoo: say \"zzz\" and slide a block, say \"oo\" and slide a block, then run a finger under them and say \"zoo\". Say the sound itself, not a letter name such as ess or em. Ee, oh and eye are both sounds and letter names, and are right here. In this round, {key}.",
+   "say": "Say {w1} once in your usual voice and once stretched with no gaps. Your child says each sound and slides a block into a box for it. Clear the boxes. Now do {w2} the same way and ask, \"What is new?\" The answer: {w1} has two, {s1}. {w2} has three, {s2}. The new one is at the end.",
+   "watch": [
+    {
+     "see": "Slides two blocks, then three, saying a sound with each.",
+     "means": "Your child may be hearing single sounds in short words.",
+     "next": "Try a word with no partner, such as fan or mess."
+    },
+    {
+     "see": "Slides one block for the whole word.",
+     "means": "Your child may hear the word as one piece. This is usual on the way.",
+     "next": "Say the sounds while your child slides the blocks, then swap."
+    },
+    {
+     "see": "Slides two blocks for {w2} as well.",
+     "means": "Your child may hear the first sound and then all the rest.",
+     "next": "Stretch {w2}, hold its last sound and ask what comes at the end."
+    },
+    {
+     "see": "Fills all four boxes.",
+     "means": "Your child may think every box needs a block.",
+     "next": "Draw a long line instead of boxes."
+    },
+    {
+     "see": "Says letter names, such as ess for sss or em for mmm.",
+     "means": "Your child may be thinking of how it is written. Ee, oh and eye are right here: they are sounds in these words and also letter names.",
+     "next": "Say, \"Those are letters. What does your mouth do?\""
+    },
+    {
+     "see": "Slides the right number of blocks and says nothing.",
+     "means": "The count alone cannot show which sounds.",
+     "next": "Point to one block and ask what this one says."
+    }
+   ],
+   "safety": "Use blocks too big to swallow."
+  },
+  "the-tiny-echo": {
+   "title": "The tiny echo",
+   "materials": "Nothing. It suits a walk or bath time.",
+   "setup": "Say, \"I am in a cave with a tiny echo. It gives back only the very last sound.\" Show once: you call \"nose\", and the echo says \"zzz\" in a small soft voice. Do not whisper it, because a whispered zzz turns into sss. Use sounds, never letter names.",
+   "say": "Call \"{word}\" in your usual voice, without leaning on the end. Your child is the echo. The answer: {last}.",
+   "watch": [
+    {
+     "see": "Says {last} softly.",
+     "means": "Your child may be hearing the end by itself. If zzz comes out as sss, count it as right.",
+     "next": "Let your child call while you echo, and get one wrong on purpose."
+    },
+    {
+     "see": "Gives back more, such as {rest}.",
+     "means": "Your child hears the end part and not yet the single sound. Real echoes do that too.",
+     "next": "Say, \"Even smaller,\" and hold the last sound long."
+    },
+    {
+     "see": "Gives the first sound.",
+     "means": "Your child may listen most to how words start.",
+     "next": "Say the word and hold only its end."
+    },
+    {
+     "see": "Gives back the whole word.",
+     "means": "Your child may be playing a real echo.",
+     "next": "Echo three words yourself first."
+    },
+    {
+     "see": "Says a letter name.",
+     "means": "Your child knows something about letters.",
+     "next": "Ask what it sounds like at the end of the word."
+    }
+   ],
+   "safety": "Do not call close to an ear. At bath time, stay beside your child in lukewarm water, and empty the bath straight after."
+  },
+  "toy-lost-a-sound": {
+   "title": "Toy lost a sound",
+   "materials": "A sock or soft toy to be Toy, and a few big blocks if you want them.",
+   "setup": "Say, \"Toy takes words to bits, but Toy loses bits.\" Say the word first, so your child knows it: \"{word}\".",
+   "say": "Toy says slowly, \"{said}.\" Ask, \"What did Toy lose?\" Then your child says the word to Toy with every sound in it. The answer: Toy lost {lost}, from the {where}. All of it is {all}.",
+   "watch": [
+    {
+     "see": "Says the lost sound.",
+     "means": "Your child may be holding all the sounds in mind and checking.",
+     "next": "Let your child lose a sound on purpose for you to find."
+    },
+    {
+     "see": "Says the whole word again, pleased.",
+     "means": "Your child knows it is not right and may not have found the gap.",
+     "next": "Put down one block for each of Toy's sounds and leave a space where one is lost."
+    },
+    {
+     "see": "Says a sound that Toy did say.",
+     "means": "Your child may hear the sounds and not yet which one is gone.",
+     "next": "Say the word and then Toy's bits, slowly."
+    },
+    {
+     "see": "Says Toy is right.",
+     "means": "It may be a lot to compare.",
+     "next": "Try an easier one with two sounds. The word is \"see\", and Toy says only \"sss\". Toy lost ee."
+    }
+   ],
+   "values": {
+    "uh, the start of up": "uh (the sound at the start of up)",
+    "oo, the middle of spoon": "oo (the middle of spoon)",
+    "sss, uh, nnn": "sss, uh, nnn",
+    "fff, ih, shh; ih is the start of in": "fff, ih, shh, where ih is the start of in",
+    "nnn, oh, zzz; oh is the middle of boat": "nnn, oh, zzz, where oh is the middle of boat",
+    "lll, ee, fff; ee is the middle of feet": "lll, ee, fff, where ee is the middle of feet",
+    "sss ... nnn": "sss … nnn",
+    "fff ... ih": "fff … ih",
+    "oh ... zzz": "oh … zzz",
+    "mmm ... nnn": "mmm … nnn",
+    "lll ... ee": "lll … ee"
+   },
+   "safety": "Use blocks too big to swallow."
+  },
+  "ears-then-eyes": {
+   "title": "Ears first, then eyes",
+   "materials": "Paper and a dark crayon or marker.",
+   "setup": "This is for a child who knows some letters. No reading is needed. Start with the paper face down.",
+   "say": "Say \"{word}\". Your child puts up one finger for each sound. Then write {word} large, and your child counts the letters. \"Why are they not the same?\" The answer: it has {s}, but four letters, because {why}.",
+   "watch": [
+    {
+     "see": "Finds the sounds and says that two letters can work together, or that one is quiet.",
+     "means": "Your child may be keeping sounds and letters apart.",
+     "next": "Look for the same letters in a book."
+    },
+    {
+     "see": "Puts up four fingers before seeing the word.",
+     "means": "Your child may know the spelling and be counting letters.",
+     "next": "Say, \"Only your ears,\" and let your child say it with eyes closed."
+    },
+    {
+     "see": "Puts up fewer fingers than there are sounds.",
+     "means": "Your child may be hearing bigger pieces.",
+     "next": "Stretch the word and go back to blocks and boxes."
+    },
+    {
+     "see": "Has no idea why they differ.",
+     "means": "It is a hard question.",
+     "next": "Tell the answer and point to the letters it is about."
+    },
+    {
+     "see": "Says there must be four sounds.",
+     "means": "Your child may trust the writing more than their ears.",
+     "next": "Say each sound once more, touching the letter or letters that make it."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

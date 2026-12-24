@@ -23,15 +23,28 @@ status: draft
 # Mixing Colors
 
 ## Core Idea
-When you smoosh two paint colors together, something amazing happens — a brand new color appears! Red and yellow turn into orange. Blue and yellow turn into green. Red and blue turn into purple. You can make colors lighter by adding white, darker by adding black, and discover surprising new shades by experimenting with how much of each color you use. Mixing colors is about playing, discovering, and seeing what happens.
+When you mix two paints, you get a new color. Red and yellow make orange, and blue and yellow make green. Red and blue make purple, though some paints give a dull or brownish one. White makes a paint paler. A tiny bit of black makes it darker and can change the color too. How much of each you use changes the result, so try it and look.
 
 ## How It's Best Learned
-Give children red, blue, yellow, white, and black paint and let them mix freely on paper, plates, or palettes. Ask open-ended questions: What happens if you add just a tiny bit more yellow? Can you make the same green as a leaf outside? What happens when you mix everything together? Let the discoveries happen through hands-on play rather than instruction. Finger paint, tempera, and even colored playdough all work for color mixing exploration.
+1. Put small dabs of two colors, such as yellow and red, side by side on a white plate. Ask, "What will happen if these two mix?" Any guess is welcome. Pull a little red into the yellow, then more.
+2. Try blue and yellow, red and white, then red and blue (some paints give a brownish purple).
+3. Start with a big spoonful of yellow and add blue one tiny dab at a time. Make a row of spots and ask, "What will one more dab do?"
+4. Mix orange out of sight and let your child find which two made it.
+5. Later, get close to the color of a leaf or a sock. Mix, hold them side by side and ask, "What does it need now?" Stop when your child says it is close enough.
+
+At any time, mix red, yellow and blue together. This usually makes brown or gray, so ask how to get the yellow back.
+
+If your child guesses a starting color, mix slowly and retry another day. If stuck or all brown, take a clean spot and two colors, paler first.
+
+Use real paint, because screens mix light differently. Choose washable, child-safe paint, not for eating. Wash hands after.
 
 ## Common Misconceptions
-- Mixing all the colors together makes a rainbow — it actually makes brown or muddy gray, which is its own interesting discovery.
-- You can unmix colors back to what they were — once they are mixed, the new color stays.
-- There is only one kind of green (or orange, or purple) — you can make dozens of different greens by changing how much blue and yellow you use.
+- Your child guesses that the mix will be one of the two starting colors. They may expect the stronger one to win, so mix slowly and watch.
+- Your child expects a rainbow from all the colors together. Lay fresh dabs side by side, then mix a second set and compare.
+- Your child tries to get a color back out, or adds more of it. Adding shifts the mix but does not undo it, so take a fresh dab.
+- Your child keeps adding colors and ends with brown. Go back to two colors.
+- Your child thinks there is one green. Make a row of greens by adding blue bit by bit.
+- Red and blue come out brownish. Your child made no mistake: some reds lean toward yellow and some blues toward green. Try another red or another blue.
 
 ## Questions
 
@@ -69,10 +82,10 @@ Give children red, blue, yellow, white, and black paint and let them mix freely 
 
 Take some red paint and some yellow paint. Smoosh them together on a plate or a piece of paper. Swirl them around with your finger or a brush. Watch what happens — the red and yellow disappear and **orange** appears! You just made a brand new color that was not there before.
 
-Now try **blue and yellow** together. Swirl them around and you get **green**! And **red and blue** together? That makes **purple**. Every pair of colors makes something different, and the fun part is that you are in charge of what you create.
+Now try **blue and yellow** together, and you get **green**. **Red and blue** make **purple**, which looks dull or brownish with some paints. Different paints give different results, so try yours and see. You choose what to mix.
 
-Here is where it gets really interesting: **you can change the color by changing how much you use.** A tiny bit of blue mixed into a lot of yellow makes a bright, sunny green. A lot of blue with just a little yellow makes a deep, dark green. Want to make your color lighter? Add white. Want to make it darker? Add black. Want to make it warmer? Add a touch of red or yellow. Every little change produces a different shade, and there are more possible colors than you could ever count.
+**The amount of each color matters.** A tiny bit of blue in a lot of yellow makes a light, yellowish green. A lot of blue with a little yellow makes a darker, bluish green. White makes a color paler. A tiny bit of black makes it darker, so add very little. Each small change makes a new shade.
 
-What happens if you mix **everything** together? Try it! Most of the time, you get brown — and brown is a perfectly wonderful color (think of chocolate, tree bark, and puppies). The more colors you mix together, the muddier and darker the result gets. That is its own fun discovery, and it teaches you something important: sometimes less mixing gives you brighter colors, and sometimes more mixing gives you earthier ones.
+What happens if you mix **everything** together? Try it! Most of the time, you get brown — and brown is a perfectly wonderful color (think of chocolate, tree bark, and puppies). Mixing many different colors usually gives a duller, muddier color. That is its own fun discovery, and it teaches you something important: sometimes less mixing gives you brighter colors, and sometimes more mixing gives you earthier ones.
 
 The best way to learn about color is to **play**. Squeeze paint onto paper, swirl it around, and see what appears. Try to match the exact color of something you see — the sky, a flower, your favorite shirt. You will be surprised how many experiments it takes to get exactly the right shade, and every experiment teaches you something new about how colors work together.

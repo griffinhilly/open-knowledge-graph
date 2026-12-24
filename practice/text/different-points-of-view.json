@@ -1,0 +1,142 @@
+{
+ "title": "Different points of view",
+ "intro": "Your child is learning that two people may see one thing differently because of where they stand, what they know or what they want. To understand somebody is not the same as to agree, and a reason never makes hurting all right.",
+ "errors": {
+  "place-for-something-else": {
+   "means": "Your child may be thinking about the people and not about where they are.",
+   "next": "Ask, \"What can each of them see from there?\""
+  },
+  "knowing-for-something-else": {
+   "means": "Your child may think that everybody knows what the reader knows.",
+   "next": "Ask, \"Who was there? Who was told?\""
+  },
+  "wanting-for-something-else": {
+   "means": "Your child may be looking for a mistake where there is none.",
+   "next": "Ask, \"Could they know all the same things and still differ?\""
+  },
+  "every-view-is-right": {
+   "means": "Your child may think that every view counts the same.",
+   "next": "Ask, \"How could they find out?\" Then one of them is mistaken."
+  },
+  "one-must-be-wrong": {
+   "means": "Your child may think that a difference means a mistake.",
+   "next": "Ask, \"Could each be right about themselves, or from where they stand?\""
+  }
+ },
+ "tasks": {
+  "why-do-they-differ": {
+   "title": "Why do they differ?",
+   "about": "This checks whether your child can tell why two people see something differently."
+  },
+  "can-both-be-right": {
+   "title": "Can both be right?",
+   "about": "This checks whether your child can tell whether both can be right or one can be shown wrong."
+  },
+  "from-the-other-side": {
+   "title": "From the other side",
+   "materials": "You need {m}. Also a table, and paper and a pencil for each of you.",
+   "setup": "Put the things in the middle of the table and sit across from each other.",
+   "say": "Say, \"Draw or tell what I see, without getting up.\" Help with: {q} Then change seats and compare. Ask, \"Was one of us wrong?\" No: the things stayed the same, and the place was different.",
+   "watch": [
+    {
+     "see": "Swaps left and right for your side.",
+     "means": "Your child may be picturing the other place.",
+     "next": "Ask, \"And what does a fly on the ceiling see?\""
+    },
+    {
+     "see": "Draws what is seen from their own chair.",
+     "means": "This is very usual at first.",
+     "next": "Change seats, look, go back and try once more."
+    },
+    {
+     "see": "Says, \"How should I know what you see?\"",
+     "means": "It is a fair point. It can be worked out here, or asked.",
+     "next": "Ask, \"What question would help you?\""
+    },
+    {
+     "see": "Shows it by pointing, with no left or right.",
+     "means": "That counts. The words are another skill.",
+     "next": "Say the word that goes with it."
+    }
+   ],
+   "safety": "Use a pot or cup that does not break.",
+   "values": {
+    "which of them is on the left? where does the handle point?": "\"Which of them is on the left? Where does the handle point?\"",
+    "which one hides a part of the other? which end of the shoe is near?": "\"Which one hides a part of the other? Which end of the shoe is near?\"",
+    "do you see its face or its back? which one is on the right?": "\"Do you see its face or its back? Which one is on the right?\"",
+    "what do you read? what do I read?": "\"What do you read? What do I read?\""
+   }
+  },
+  "tell-it-twice": {
+   "title": "Tell it twice",
+   "materials": "You need nothing.",
+   "setup": "Say that the people are made up. Read: {s}",
+   "say": "Say, \"Tell it as the first one, saying I. Then tell it as the other one, saying I. Each time, that person should say: Yes, that is how it was for me.\" Then ask, \"What could each of them ask the other?\" Some questions: \"{q}\" Ask, \"Is there a way that both could live with?\"",
+   "watch": [
+    {
+     "see": "Makes both tellings sound fair.",
+     "means": "Your child may be holding two views at once.",
+     "next": "Ask, \"Is there something neither of them knows?\""
+    },
+    {
+     "see": "Makes one of them the bad one.",
+     "means": "Your child may have taken a side at once.",
+     "next": "Ask, \"What would this one say about it?\" Begin with: \"I only wanted.\""
+    },
+    {
+     "see": "Tells a quarrel of their own.",
+     "means": "Your child may want to be heard more than to practice.",
+     "next": "Listen. Ask for the other side only later, if at all."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ]
+  },
+  "a-reason-is-no-excuse": {
+   "title": "A reason, not an excuse",
+   "materials": "You need nothing.",
+   "setup": "Say that the people are made up. Read: {s} Choose another version if this one is close to something in your home.",
+   "say": "Ask, \"Why did it happen? Was it all right? Who needs help first, and what help?\" A reason: {r}. All right? No: {w}. Help: {h}. Say, \"You can tell me or another grown-up you trust, always, also if somebody said not to.\"",
+   "watch": [
+    {
+     "see": "Tells the reason and still says that it was not all right.",
+     "means": "Your child may see that to understand is not to allow.",
+     "next": "Ask, \"What else could the person have done with the feeling?\""
+    },
+    {
+     "see": "Says that it was all right because there was a reason.",
+     "means": "Your child may be taking a reason for permission.",
+     "next": "Say plainly, \"No. Everybody may be angry. Nobody may hurt somebody.\""
+    },
+    {
+     "see": "Says that the one who was hurt should have understood.",
+     "means": "This puts the job on the wrong person.",
+     "next": "Say, \"The one who was hurt does not have to understand anything first. They get help first.\""
+    },
+    {
+     "see": "Tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that.",
+     "means": "Your child needs you to stay calm, believe and act.",
+     "next": "Do these in this order. 1. Stay calm and keep your voice low. 2. Listen and let your child use their own words. Do not press for details or fill in gaps. 3. Say, \"I believe you. It is not your fault. Thank you for telling me.\" 4. Do not promise to keep it secret. Say, \"I will do all I can to keep you safe.\" 5. Keep your child away from the person who may have done it. 6. Report it at once. Call 911 if there is danger now. If not, report it to local or state child-protection services or police. For their number or advice, call Childhelp at 1-800-422-4453, day or night, or text GO to it. Childhelp gives advice but takes no reports. You do not need proof. 7. Write down your child's own words as soon as you can, away from your child. 8. Ask your child's doctor or a children's advocacy center for care, and get support for yourself."
+    }
+   ],
+   "values": {
+    "Sam: is he hurt? Then Leo: help to calm down, and to make it right": "first Sam, is he hurt? Then Leo gets help to calm down and to make it right",
+    "Ben: he may say stop and walk away, and tell a grown-up. Then Kim: rest, and to say sorry": "first Ben, who may say stop, walk away and tell a grown-up. Then Kim gets rest, and says sorry",
+    "Ana: she tells a grown-up she trusts, and goes on telling until one helps. She does not have to understand him": "Ana tells a grown-up she trusts, and goes on telling until one helps. She does not have to understand him",
+    "the children: they go where it is safe and tell another grown-up they trust; 911 if somebody is in danger now. It is not their fault and not their job to fix it": "the children go where it is safe and tell another grown-up they trust. They call 911 if somebody is in danger now. It is not their fault and not their job to fix it"
+   }
+  }
+ },
+ "lines": {
+  "why-differ": "Why do these two see it differently? Tap one. Then tap the check mark.",
+  "why-differ.place": "From where each one is, it looks or sounds different.",
+  "why-differ.know": "One has been told or has seen something. Telling the other would change it.",
+  "why-differ.want": "They like different things, or they want different things. Neither has made a mistake.",
+  "both-right": "Can both be right? Tap one. Then tap the check mark.",
+  "both-right.both": "Each tells about their own feelings, taste, body or place, and there each can be right.",
+  "both-right.one": "Counting, measuring or looking settles it, so a point of view does not help."
+ }
+}

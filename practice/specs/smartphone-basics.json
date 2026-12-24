@@ -1,0 +1,488 @@
+{
+ "topic": "smartphone-basics",
+ "understand": {
+  "computer": "a phone is a small computer with a radio, a camera and many sensors",
+  "ways": "Wi-Fi and mobile data are two ways to the internet; Bluetooth reaches things nearby",
+  "owner": "a phone has an owner; ask before you take it, change it, buy or install",
+  "help": "a locked phone can still call for help",
+  "battery": "screen, heat and busy apps use up a battery; closing every app does not save it"
+ },
+ "can": {
+  "sign": {
+   "claim": "recognize",
+   "does": "picks the switch that does the job"
+  },
+  "wise": {
+   "claim": "transfer",
+   "does": "decides what to do with a phone in a new case"
+  },
+  "help": {
+   "claim": "produce",
+   "does": "practices an emergency call on a pretend phone"
+  },
+  "tour": {
+   "claim": "produce",
+   "does": "finds things on a phone with its owner"
+  },
+  "myth": {
+   "claim": "explain",
+   "does": "answers a wrong belief about phones"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "picks a neighbor of the right one",
+   "suggests": "the two may do nearly the same job",
+   "next": "ask: what does this one do that the other does not?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does something else",
+   "suggests": "may not have met this word yet",
+   "next": "look for it together, on a screen or on a drawing"
+  },
+  "closing-saves-battery": {
+   "looks": "thinks that closing every app helps the battery",
+   "suggests": "it looks tidy, and many people say so",
+   "next": "look together at the battery page in the settings"
+  },
+  "mixes-the-ways": {
+   "looks": "mixes up Wi-Fi, mobile data and Bluetooth",
+   "suggests": "all three work without a cable",
+   "next": "ask: how far does it reach, and who pays for it?"
+  },
+  "locked-means-useless": {
+   "looks": "thinks that a locked phone can do nothing",
+   "suggests": "one cannot open the apps",
+   "next": "look at the lock screen together: where is the way to an emergency call? do not press it"
+  },
+  "acts-without-the-owner": {
+   "looks": "would press, buy or change it alone",
+   "suggests": "it is only one tap",
+   "next": "ask: whose phone is it, and who pays?"
+  },
+  "heat-does-no-harm": {
+   "looks": "leaves the phone in the heat or under something",
+   "suggests": "it feels only warm",
+   "next": "say: a battery does not like heat; warm is a sign to give it air"
+  },
+  "another-guess": {
+   "looks": "picks something that does not help",
+   "suggests": "may be a guess",
+   "next": "ask: what would happen then?"
+  }
+ },
+ "lines": {
+  "sign": "which part of a phone does this?",
+  "sign.why": "say what you want to change, then look for the switch that does only that",
+  "wise.swipe": "what do phone makers say about that?",
+  "wise.swipe.why": "the phone puts resting apps to sleep by itself; starting them anew takes power too",
+  "wise.locked": "can you call for help with it?",
+  "wise.locked.why": "a locked phone has a way to an emergency call; in the US the number is 911; stay with her and do what they say",
+  "wise.mistake": "what do you do?",
+  "wise.mistake.why": "if you just hang up, they may think that somebody is in danger and call back; you are not in trouble",
+  "wise.gems": "what do you do?",
+  "wise.gems.why": "4.99 is real money; if it has happened already, tell Dad, he can ask for it back; it is no reason to be afraid",
+  "wise.car": "what does a battery dislike most here?",
+  "wise.car.why": "heat can harm a battery for good; a grown-up takes the phone into the shade and does not charge it while it is hot",
+  "wise.night": "which place is best?",
+  "wise.night.why": "it gets warm while it charges and needs air; charge it while a grown-up is awake, and unplug it when it is full",
+  "wise.light": "what is the best plan?",
+  "wise.light.why": "a lamp does not need the names of your friends; nearly every phone has a light built in",
+  "wise.full": "what mostly takes up the most room?",
+  "wise.full.why": "your aunt can look in the settings; she copies what matters before she erases anything",
+  "wise.bulge": "what do you do?",
+  "wise.bulge.why": "a swollen battery can catch fire; nobody presses, charges or carries it about; a grown-up asks where it can be handed in, never in the trash; hissing, a strong smell, great heat, smoke or fire: nobody picks it up, everybody out at once, then 911 from outside",
+  "wise.home": "what was different on the bus?",
+  "wise.home.why": "at home it came by Wi-Fi; mobile data is often counted"
+ },
+ "tasks": [
+  {
+   "id": "which-switch",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "matchUp",
+   "params": {
+    "ask": "sign",
+    "pairs": [
+     {
+      "q": "Stops calls and mobile data with one tap, as asked on some trips",
+      "a": "airplane mode",
+      "near": [
+       "Bluetooth",
+       "silent mode"
+      ]
+     },
+     {
+      "q": "Joins the network of your home or a library",
+      "a": "Wi-Fi",
+      "near": [
+       "mobile data",
+       "Bluetooth"
+      ]
+     },
+     {
+      "q": "Brings the internet on a walk, and may cost extra",
+      "a": "mobile data",
+      "near": [
+       "Wi-Fi",
+       "Bluetooth"
+      ]
+     },
+     {
+      "q": "Links headphones or a watch close by",
+      "a": "Bluetooth",
+      "near": [
+       "Wi-Fi",
+       "mobile data"
+      ]
+     },
+     {
+      "q": "Keeps strangers out when the phone is lost",
+      "a": "screen lock",
+      "near": [
+       "silent mode",
+       "airplane mode"
+      ]
+     },
+     {
+      "q": "Stops ringing, but calls still arrive",
+      "a": "silent mode",
+      "near": [
+       "airplane mode",
+       "screen lock"
+      ]
+     },
+     {
+      "q": "Makes the picture darker, and saves much power",
+      "a": "brightness",
+      "near": [
+       "silent mode",
+       "screen lock"
+      ]
+     },
+     {
+      "q": "The page where all choices are made",
+      "a": "settings",
+      "near": [
+       "app store",
+       "brightness"
+      ]
+     },
+     {
+      "q": "The place where a grown-up gets new apps",
+      "a": "app store",
+      "near": [
+       "settings"
+      ]
+     },
+     {
+      "q": "Tells you when it is time to charge",
+      "a": "battery sign",
+      "near": [
+       "brightness",
+       "settings"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-wise-here",
+   "can": "wise",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "wise",
+    "items": [
+     {
+      "id": "swipe",
+      "show": "Tom swipes away all his apps ten times a day, to save the battery.",
+      "a": "close an app only when it is stuck",
+      "no": {
+       "do it more often, every hour": "closing-saves-battery",
+       "it charges the phone": "another-guess"
+      }
+     },
+     {
+      "id": "locked",
+      "show": "Grandma has fallen and does not wake up. Her phone is locked. You are alone with her.",
+      "a": "yes, from the lock screen",
+      "no": {
+       "no, you need her number code": "locked-means-useless",
+       "only if her fingerprint still works on it": "locked-means-useless"
+      }
+     },
+     {
+      "id": "mistake",
+      "show": "While playing you have called 911 by mistake. Somebody answers.",
+      "a": "stay on, say that it was a mistake",
+      "no": {
+       "hang up as fast as you can": "another-guess",
+       "throw the phone under the bed": "another-guess"
+      }
+     },
+     {
+      "id": "gems",
+      "show": "In a game on the phone of your dad a box appears: 80 gems, 4.99. One tap is enough.",
+      "a": "close it, or ask Dad",
+      "no": {
+       "tap; gems are not money": "acts-without-the-owner",
+       "tap twice, then it costs half": "another-guess"
+      }
+     },
+     {
+      "id": "car",
+      "show": "It is a hot day. The phone lies in the sun behind the window of a parked car.",
+      "a": "the heat",
+      "no": {
+       "the bright light on its screen": "another-guess",
+       "the silence": "another-guess"
+      }
+     },
+     {
+      "id": "night",
+      "show": "The phone needs charging this evening. Dad asks where to put it.",
+      "a": "on a bare table",
+      "no": {
+       "under the pillow, so that you hear it": "heat-does-no-harm",
+       "under the blanket, where it is soft": "heat-does-no-harm"
+      }
+     },
+     {
+      "id": "light",
+      "show": "A new flashlight app wants to read all the contacts.",
+      "a": "use the light that the phone has already",
+      "no": {
+       "say yes, or it stays dark": "acts-without-the-owner",
+       "say yes, then erase the contacts": "acts-without-the-owner"
+      }
+     },
+     {
+      "id": "full",
+      "show": "The phone of your aunt says: storage almost full.",
+      "a": "videos and photos",
+      "no": {
+       "the clock": "another-guess",
+       "open apps, so close them all": "closing-saves-battery"
+      }
+     },
+     {
+      "id": "bulge",
+      "show": "The back of an old phone bulges, as if there were air in it.",
+      "a": "leave it alone and tell a grown-up now",
+      "no": {
+       "press it flat again with a book": "heat-does-no-harm",
+       "charge it once more, to see if it works": "heat-does-no-harm"
+      }
+     },
+     {
+      "id": "home",
+      "show": "At home a film runs well. On the bus the same film uses up the monthly amount.",
+      "a": "it came by mobile data",
+      "no": {
+       "it came by Bluetooth": "mixes-the-ways",
+       "the bus was too fast for the film": "another-guess"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "call-for-help-on-a-pretend-phone",
+   "can": "help",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "a grown-up has fallen and does not answer",
+      "view": "where you are, who is hurt, that the person does not answer; put the phone on loudspeaker if you can, stay beside them and do what the voice says"
+     },
+     {
+      "case": "there is smoke in the home",
+      "view": "get out first, take nothing, do not go back in; call from outside with a phone that is already in the hand, or from a neighbor: where the fire is, and whether everybody is out"
+     },
+     {
+      "case": "you called by mistake",
+      "view": "stay on the line and say: it was a mistake, nobody is hurt; if you have hung up already and they call back, answer"
+     },
+     {
+      "case": "your brother has lost his red cap",
+      "view": "this is not for 911; ask at home. If you are not sure whether something is an emergency, call: that is allowed"
+     }
+    ]
+   },
+   "materials": "a phone made of cardboard or drawn on paper, with a lock screen: a clock, and the word Emergency at the bottom",
+   "setup": "never on a real phone: a practice call would keep the helpers from somebody else | you play the helper who answers: what is your emergency? | the grown-up has looked up how the phones in this home make an emergency call while they are locked",
+   "ask": "say: now {case} | learner shows on the paper phone what to touch and what to say | the helper asks: where are you? what has happened? is anybody hurt? | what matters: {view} | learner hangs up only when the helper says so | outside the US: put in the number of your country",
+   "watch": [
+    {
+     "see": "does not know the address",
+     "means": "very common",
+     "next": "learn street, number and town together, and put a note beside the door"
+    },
+    {
+     "see": "wants to unlock the phone first",
+     "means": "may think that nothing works while it is locked",
+     "next": "show the word Emergency on the paper phone"
+    },
+    {
+     "see": "hangs up after one sentence",
+     "means": "may think that all is said",
+     "next": "say: they may have a question, or tell you what to do"
+    },
+    {
+     "see": "gets frightened",
+     "means": "a serious thought",
+     "next": "stop; say: this hardly ever happens, and now you know how"
+    }
+   ],
+   "safety": "no real emergency number is dialed for practice | fire: everybody gets out first, never goes back in, and calls from outside | an old phone without a contract can often still call 911 in the US, and the helpers cannot call it back: say first where you are, and call again if the line breaks; a grown-up puts old phones away, they are no toys"
+  },
+  {
+   "id": "a-tour-with-the-owner",
+   "can": "tour",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "seek": "make the letters larger, and back again",
+      "tip": "in the settings, under Display or Accessibility"
+     },
+     {
+      "seek": "turn the light on and off",
+      "tip": "in the panel you pull from the edge of the screen"
+     },
+     {
+      "seek": "see which apps used the most battery",
+      "tip": "in the settings, under Battery"
+     },
+     {
+      "seek": "see what fills the storage",
+      "tip": "in the settings, under Storage; on some phones under General"
+     },
+     {
+      "seek": "make it silent, then loud again",
+      "tip": "a button on the side, or the panel you pull from the edge"
+     }
+    ]
+   },
+   "materials": "the phone of somebody who agrees and stays beside learner; or a drawing of a phone with a page of settings",
+   "setup": "with a phone: the owner unlocks it; learner does not ask for the number code | with a drawing: point and tell | we look at one thing: {seek} | places and words differ between phones",
+   "ask": "learner says where it could be, then looks | tip: {tip} | not found: use the search box of the settings | set everything back as it was | ask: how did you find it? where would you look on another phone? | ask the owner: what do you wish you had known about this phone?",
+   "watch": [
+    {
+     "see": "taps quickly here and there",
+     "means": "learns by trying, and may change something",
+     "next": "say aloud what you will tap before you tap it"
+    },
+    {
+     "see": "uses the search box",
+     "means": "a way that works on any phone",
+     "next": "ask: which other word could it be?"
+    },
+    {
+     "see": "opens messages or photos",
+     "means": "curious",
+     "next": "say: those belong to the owner; back to the settings"
+    },
+    {
+     "see": "shows the owner something new",
+     "means": "happens often",
+     "next": "let learner teach it once more, slowly"
+    }
+   ],
+   "safety": "a child installs and buys nothing; the owner decides about each change | leave emergency calls, the lock and the sharing of the place as they are"
+  },
+  {
+   "id": "is-that-so",
+   "can": "myth",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "says": "Close all apps after each use, that saves the battery.",
+      "view": "the makers say: only when an app is stuck; a darker screen helps more"
+     },
+     {
+      "says": "Bluetooth and Wi-Fi are the same, there is no cable in either.",
+      "view": "Bluetooth links things a few steps away; Wi-Fi joins a network that can lead to the internet"
+     },
+     {
+      "says": "The store has checked every app, so I can say yes to everything it asks.",
+      "view": "the store helps, but some apps want more than they need; ask what it is for"
+     },
+     {
+      "says": "A phone without a contract is a toy, my little sister may dial on it.",
+      "view": "in the US it can often still reach 911, so it is no toy"
+     },
+     {
+      "says": "In airplane mode I can still read a book that is stored on the phone.",
+      "view": "true; what is stored needs no internet"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you say: {says} | do not say whether it is true",
+   "ask": "learner says: true, false, or it depends, and why | one view: {view} | ask: how could we check it? | good ways: the page of the maker, the settings, or a small test with the owner",
+   "watch": [
+    {
+     "see": "says false each time",
+     "means": "may expect a trick",
+     "next": "use the one about the stored book"
+    },
+    {
+     "see": "wants to test it",
+     "means": "the best way where it is harmless",
+     "next": "plan it: what do we change, what do we look at?"
+    },
+    {
+     "see": "says: my friend told me",
+     "means": "most phone beliefs travel like that",
+     "next": "ask: how would the friend know?"
+    }
+   ],
+   "safety": "no tests with heat, water, opened phones or emergency calls"
+  }
+ ],
+ "left_out": {
+  "what an app may use": "digital-privacy-fundamentals",
+  "ringing and messages": "notification-management",
+  "joining Wi-Fi": "connecting-to-the-internet",
+  "how long to look at it": "digital-wellness-and-screen-time-awareness"
+ },
+ "sources": [
+  "https://ready.iowa.gov/be-prepared/know-your-911",
+  "https://www.govinfo.gov/content/pkg/FR-2015-05-06/html/2015-10472.htm",
+  "https://support.apple.com/en-us/109359",
+  "https://support.apple.com/en-gb/105105",
+  "https://support.google.com/android/answer/9431959",
+  "https://source.android.com/docs/core/camera/torch-strength-control (summary only)",
+  "https://support.apple.com/en-afri/HT209053 (summary only)",
+  "https://beconnected.esafety.gov.au/pluginfile.php/108416/mod_resource/content/2/index.html (summary only)",
+  "https://www.fcc.gov/sites/default/files/avoid_making_accidental_wireless_911_calls.pdf (summary only)",
+  "https://www.mass.gov/doc/faqs-about-calling-9-1-1-in-massachusetts/download (summary only)"
+ ]
+}

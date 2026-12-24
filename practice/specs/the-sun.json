@@ -1,0 +1,287 @@
+{
+ "topic": "the-sun",
+ "understand": {
+  "gives": "the sun gives light and warmth | plants use its light to grow",
+  "shadow": "a shadow forms on the side away from the light",
+  "moves": "through the day the sun seems to move across the sky, so shadows move and change length | really Earth is turning",
+  "star": "the sun is a star, a huge ball of hot glowing gas | it looks big because it is much closer than the other stars",
+  "safe": "never look at the sun"
+ },
+ "can": {
+  "side": {
+   "claim": "explain",
+   "does": "uses own shadow to tell which side the sunlight comes from"
+  },
+  "later": {
+   "claim": "transfer",
+   "does": "guesses where a shadow will be later, then checks"
+  },
+  "length": {
+   "claim": "produce",
+   "does": "makes a shadow longer and shorter by moving a light"
+  },
+  "warms": {
+   "claim": "explain",
+   "does": "guesses which wet thing dries first, and says what the sun did"
+  },
+  "jobs": {
+   "claim": "recognize",
+   "does": "finds signs of what the sun is doing here"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "shadow-in-front",
+   "can": "side",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "trick": [
+      "make it wave",
+      "make it very small",
+      "hide it inside a bigger shadow"
+     ]
+    }
+   },
+   "materials": "a sunny day, open ground | morning or late afternoon gives long shadows",
+   "setup": "everyone looks at the ground | turn until your own shadow is in front of you",
+   "ask": "ask: which side of you is the sunlight on, your front or your back? which side is the shadow? | answer: light on the back, shadow in front | then with the shadow: {trick}",
+   "watch": [
+    {
+     "see": "says the light comes from behind",
+     "means": "may link the shadow with the light, on opposite sides",
+     "next": "ask: turn so the shadow is at your side. where is the light now?"
+    },
+    {
+     "see": "feels which side is warm",
+     "means": "a fine way to know",
+     "next": "ask: does the warm side ever have the shadow?"
+    },
+    {
+     "see": "says the shadow follows because it wants to",
+     "means": "may be playing, or may see it as alive",
+     "next": "stop still together: what does it do?"
+    },
+    {
+     "see": "turns to look for the sun",
+     "means": "natural",
+     "next": "turn back to the ground at once: the shadow tells us, eyes stay safe"
+    }
+   ],
+   "safety": "never look at the sun, even with sunglasses or through cloud | hats, shade and a short time in strong sun | clear ground, away from the street"
+  },
+  {
+   "id": "where-did-it-go",
+   "can": "later",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "a toy",
+      "a box standing on its end",
+      "a shoe"
+     ],
+     "wait": [
+      "an hour from now",
+      "two hours from now"
+     ]
+    }
+   },
+   "materials": "{thing} | paper and pencil, or chalk",
+   "setup": "stand {thing} in sun, on the ground or a sunny floor | draw round its shadow | do not move {thing}",
+   "ask": "ask: where will the shadow be {wait}? put a finger there | look again | ask: what moved? | answer: the shadow moved, {thing} did not; from the ground the sun seems to cross the sky, because Earth turns",
+   "watch": [
+    {
+     "see": "guesses a new place",
+     "means": "may expect shadows to change",
+     "next": "mark a third time: is it going the same way?"
+    },
+    {
+     "see": "guesses it will stay",
+     "means": "sensible, since {thing} stays",
+     "next": "look, then ask what else could have changed"
+    },
+    {
+     "see": "says somebody moved {thing}",
+     "means": "looks for a cause",
+     "next": "draw round the foot of {thing} too, try again"
+    },
+    {
+     "see": "the shadow has gone",
+     "means": "cloud or a building is in the way, or the sunny patch has moved on",
+     "next": "ask: what is missing now?"
+    }
+   ],
+   "safety": "never look at the sun, even with sunglasses or through cloud | hot day: hats and shade | ground in sun can burn: test it with the back of your hand | chalk: not for a child who mouths things"
+  },
+  {
+   "id": "long-shadow-short-shadow",
+   "can": "length",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "toy": [
+      "a toy animal",
+      "a cup",
+      "a small box"
+     ],
+     "want": [
+      "as long as you can",
+      "as short as you can"
+     ]
+    }
+   },
+   "materials": "a flashlight | {toy}",
+   "setup": "dim room | {toy} stands on the floor | child holds the flashlight and keeps it pointed at {toy}",
+   "ask": "say: make its shadow {want} | ask: what did you do with the light? | answer: light held low makes it long, light held high above makes it short | then: outside, when are shadows long? | morning and evening, when the sun is low",
+   "watch": [
+    {
+     "see": "moves the light up or down on purpose",
+     "means": "may link the height of the light and the shadow",
+     "next": "ask for the other one"
+    },
+    {
+     "see": "moves the light nearer or farther",
+     "means": "that changes the shadow too",
+     "next": "ask: now try high and low"
+    },
+    {
+     "see": "moves {toy}",
+     "means": "has found another way",
+     "next": "say: toy stays, only the light may move"
+    },
+    {
+     "see": "makes shadow animals",
+     "means": "is exploring",
+     "next": "play first, ask later"
+    }
+   ],
+   "safety": "do not shine the flashlight in eyes | flashlight only, no hot lamp | never use the real sun for this one: eyes stay on the shadow"
+  },
+  {
+   "id": "drying-race",
+   "can": "warms",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "make": [
+      "with a flat hand",
+      "with a closed fist"
+     ]
+    }
+   },
+   "materials": "a cup of water | dry paving with a sunny spot and a shady spot close together",
+   "setup": "child dips one hand and makes a wet print on the first spot, {make} | dips the same hand again and makes the second print at once, so both start equally wet",
+   "ask": "ask: which will dry first? why? | look every minute or two, a print on warm ground dries fast | ask: what did the sun do? | usual result: the sunny one; wind can change it",
+   "watch": [
+    {
+     "see": "chooses the sunny one, says it is warm",
+     "means": "may know that sunshine warms things",
+     "next": "ask: what else around here is the sun drying?"
+    },
+    {
+     "see": "chooses by which looks smaller",
+     "means": "a fair idea",
+     "next": "make both again with the same hand, dipped each time"
+    },
+    {
+     "see": "says the water has gone, no reason",
+     "means": "usual | the water has gone into the air, which cannot be seen",
+     "next": "feel the ground: warm or cool?"
+    },
+    {
+     "see": "makes more handprints",
+     "means": "good testing",
+     "next": "ask for one in the shade too"
+    }
+   ],
+   "safety": "never look at the sun, even with sunglasses or through cloud | ground in sun can burn: test it with the back of your hand first, and if it is hot, drip water from a cup and do not press a hand | hats and shade | away from cars"
+  },
+  {
+   "id": "sun-at-work",
+   "can": "jobs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "where": [
+      "at home by the windows",
+      "outdoors",
+      "on a walk"
+     ]
+    },
+    "rows": [
+     {
+      "job": "lighting something up",
+      "finds": "a bright patch on the floor, the room in the day with lamps off, a shadow"
+     },
+     {
+      "job": "warming something",
+      "finds": "a sunny step, a window sill, a wall"
+     },
+     {
+      "job": "helping something grow",
+      "finds": "a houseplant, grass, a tree"
+     },
+     {
+      "job": "drying something",
+      "finds": "washing, a puddle getting smaller, wet steps"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "go {where} in the daytime | on a cloudy day, warming and drying are hard to find, so draw again or choose light or growing",
+   "ask": "say: the sun is doing jobs | ask: can you find it {job}? show me | possible finds: {finds}",
+   "watch": [
+    {
+     "see": "shows one and tells what the sun does there",
+     "means": "may know what the sun gives us",
+     "next": "ask: how would this be different with no sun at all?"
+    },
+    {
+     "see": "shows a lamp or a heater",
+     "means": "also gives light or warmth",
+     "next": "ask: who turns that one on? and the other?"
+    },
+    {
+     "see": "says there is no sun today, it is cloudy",
+     "means": "may think a hidden sun does nothing",
+     "next": "ask: is it dark like night? then where is the light from?"
+    },
+    {
+     "see": "wants to look up at it",
+     "means": "natural",
+     "next": "say: we look at what it does, never at it"
+    }
+   ],
+   "safety": "never look at the sun, even with sunglasses or through cloud | streets: hold hands | window: closed or guarded, no climbing | things in strong sun can be hot"
+  }
+ ],
+ "left_out": {
+  "what is a star, on screen": "a fact to hear, not a skill to test at this age",
+  "sun or moon": "covered by day and night",
+  "how the sun makes its energy, distances": "later topics",
+  "seasons": "beyond a fair score at this age",
+  "any task that needs the child to find the sun in the sky": "unsafe for eyes"
+ }
+}

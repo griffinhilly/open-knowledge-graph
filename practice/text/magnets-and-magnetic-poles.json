@@ -1,0 +1,208 @@
+{
+ "title": "Magnets and poles",
+ "intro": "Your child is learning which things a magnet pulls, and how two magnets pull or push each other. Every magnet has a north pole and a south pole, and the pull is strongest there.",
+ "errors": {
+  "misses-iron": {
+   "means": "Your child may not know that it is iron or steel, as paint or tin can hide it.",
+   "next": "Ask, \"What is it made of under the paint?\""
+  },
+  "all-metals-stick": {
+   "means": "Many people think all metals stick. In one study 39 in 100 trainee teachers did.",
+   "next": "Test foil, a penny and a steel paper clip side by side."
+  },
+  "things-that-are-not-metal": {
+   "means": "Your child may think of glue, or go by weight.",
+   "next": "Test wood, glass and plastic."
+  },
+  "thinks-like-poles-pull": {
+   "means": "Your child may expect like to go with like.",
+   "next": "Say, \"North and north push, south and south push.\" Feel it with two magnets."
+  },
+  "thinks-unlike-poles-push": {
+   "means": "Your child may have the rule turned around.",
+   "next": "Say, \"North and south pull.\" Feel it with two magnets."
+  },
+  "one-pole-only": {
+   "means": "Breaking a magnet may seem to part the two ends.",
+   "next": "Draw a magnet, cut it on paper, and write N and S on each piece."
+  },
+  "big-is-strong": {
+   "means": "Bigger is stronger with many things, so your child may expect it here.",
+   "next": "Count how many sheets of paper each magnet can pull through."
+  },
+  "must-touch": {
+   "means": "Most pulls we know need a hand, so your child may think this one needs touch too.",
+   "next": "Move a clip through a sheet of paper."
+  },
+  "same-poles-pull": {
+   "means": "The rule goes against the idea that like goes with like.",
+   "next": "Say it with two magnets in hand. Turn one around and feel the change."
+  },
+  "iron-is-a-magnet": {
+   "means": "Your child may mix up plain iron and a magnet, since both stick.",
+   "next": "Ask, \"Did you ever feel a push?\""
+  },
+  "same-everywhere": {
+   "means": "Your child may have held only one part of the magnet.",
+   "next": "Slide a steel clip along a bar magnet. Ask, \"Where does it hold best?\""
+  },
+  "compass-idea": {
+   "means": "The needle looks like any other arrow.",
+   "next": "Hold a magnet near a cheap compass for a moment. Ask, \"What does the needle do?\""
+  }
+ },
+ "tasks": {
+  "does-a-magnet-pull-it": {
+   "title": "Will it be pulled",
+   "about": "Your child predicts what a magnet pulls, also among metals."
+  },
+  "pull-or-push": {
+   "title": "Pull or push",
+   "about": "Your child says from the poles whether two magnets pull or push."
+  },
+  "what-will-the-magnets-do": {
+   "title": "What magnets do",
+   "about": "Your child explains what magnets do through things, in pieces and with iron."
+  },
+  "bet-on-the-metal": {
+   "title": "Bet on metals",
+   "materials": "One big fridge magnet or toy magnet in one piece, and {pair}.",
+   "setup": "Lay the things in a row.",
+   "say": "\"Which will be pulled?\" Your child puts a yes or no slip on each. Test, then sort again by what happened. What usually happens: {what}. \"So what is the rule? Is it all metal?\" (The rule is iron and most steel, not metal in general.)",
+   "watch": [
+    {
+     "see": "Says only some metals.",
+     "means": "Your child has let go of the usual idea.",
+     "next": "Ask, \"How could this help at a recycling plant?\" Big magnets lift out the steel."
+    },
+    {
+     "see": "Says all metal sticks, though some did not.",
+     "means": "The idea is stronger than one test.",
+     "next": "Make two rows and ask, \"What are these made of?\""
+    },
+    {
+     "see": "A thing your child felt sure of turns out the other way.",
+     "means": "This happens, since things are plated and mixed.",
+     "next": "Ask, \"What may be under the shiny skin?\""
+    },
+    {
+     "see": "Tests plastic, wood and cloth too.",
+     "means": "That is a good, wide test.",
+     "next": "Ask, \"Did anything surprise you?\""
+    }
+   ],
+   "safety": "Small magnets are dangerous when swallowed: two or more can pull together through the gut and tear it. Use only magnets too big to swallow, in one piece, with nothing that can come loose. Never use magnet balls or a magnet out of a broken toy. Never break a magnet. If one breaks, a grown-up picks up every piece and throws it away. Count them before and after, then put them out of reach. If one is swallowed, or maybe swallowed, even one: go to the emergency room at once and do not wait for signs. Give nothing to eat or drink, and do not make your child vomit. Call Poison Help at 1-800-222-1222, and 911 if your child has trouble breathing. Keep magnets away from a pacemaker or other medical device, and from bank cards. Keep the magnet off phones, screens and watches. Coins and keys are a choking risk for a child under 3 or one who mouths things. Leave out cans with sharp rims.",
+   "values": {
+    "an empty soda can and an empty food can, no sharp rim": "an empty soda can and an empty food can with no sharp rim"
+   }
+  },
+  "how-many-sheets": {
+   "title": "How many sheets",
+   "materials": "You need {what}. Also a fridge door or other steel thing that magnets stick to, and a stack of paper cut small.",
+   "setup": "Check that the magnet holds with nothing between.",
+   "say": "\"Put one sheet between, then two, then more, until it slides off. How many will it take?\" Write the numbers side by side. What may happen: {expect}. \"What did we keep the same? Does the pull go through paper?\" Count again: \"Is it equal?\"",
+   "watch": [
+    {
+     "see": "Uses the same paper and the same spot on the door each time.",
+     "means": "Your child is planning a fair test.",
+     "next": "Ask, \"What if the paper were thicker?\""
+    },
+    {
+     "see": "Says the big one must be stronger, whatever the count.",
+     "means": "Your child is using a size rule.",
+     "next": "Ask, \"What do the sheets say?\""
+    },
+    {
+     "see": "Gets another number the second time.",
+     "means": "That is normal, since tests wobble.",
+     "next": "Ask, \"How many times should we try, to be sure?\""
+    },
+    {
+     "see": "It holds nothing, not even with no paper.",
+     "means": "The door may be stainless or aluminum, or the magnet weak.",
+     "next": "Try a steel shelf."
+    }
+   ],
+   "safety": "Small magnets are dangerous when swallowed: two or more can pull together through the gut and tear it. Use only magnets too big to swallow, in one piece, with nothing that can come loose. Never use magnet balls or a magnet out of a broken toy. Never break a magnet. If one breaks, a grown-up picks up every piece and throws it away. Count them before and after, then put them out of reach. If one is swallowed, or maybe swallowed, even one: go to the emergency room at once and do not wait for signs. Give nothing to eat or drink, and do not make your child vomit. Call Poison Help at 1-800-222-1222, and 911 if your child has trouble breathing. Keep magnets away from a pacemaker or other medical device, and from bank cards, phones, screens and watches. Use paper only, and keep fingers out from between two strong magnets.",
+   "values": {
+    "one magnet, at an end or edge and then in the middle": "one magnet, to try at an end or edge and then in the middle",
+    "the front and the back of a flat, bendy fridge magnet": "a flat, bendy fridge magnet, to try on its front and its back"
+   }
+  },
+  "which-one-is-the-magnet": {
+   "title": "Find the magnet",
+   "materials": "Two bar magnets or toy train magnets, too big to swallow, with poles that push and pull. One steel thing about as long, such as a round-ended butter knife that a magnet pulls.",
+   "setup": "Wrap one magnet and the steel thing each in one layer of paper, so they look alike. Mark nothing. Keep the other magnet bare as the tester.",
+   "say": "\"One is a magnet, one is only steel. {say}.\" {order}. The way: bring one end of the tester to each packet, then turn the tester around. Steel is pulled both times. The magnet is pulled once and pushed once. \"Which tells you more, a pull or a push? Why?\"",
+   "watch": [
+    {
+     "see": "Turns the tester around and waits for a push.",
+     "means": "Your child has found the test that settles it.",
+     "next": "Ask, \"Could you do it with a compass?\""
+    },
+    {
+     "see": "Says it is a magnet because it is pulled.",
+     "means": "That is true for both packets.",
+     "next": "Ask, \"Is the other one pulled, too?\""
+    },
+    {
+     "see": "Goes by weight or feel through the paper.",
+     "means": "This is clever, and it is not a test for a magnet.",
+     "next": "Ask, \"And if they weighed the same?\""
+    },
+    {
+     "see": "No push can be found.",
+     "means": "The tester is held to the middle, or the magnet is a flat, bendy one.",
+     "next": "Use the ends, and check both magnets bare first."
+    }
+   ],
+   "safety": "Small magnets are dangerous when swallowed: two or more can pull together through the gut and tear it. Use only magnets too big to swallow, in one piece, with nothing that can come loose. Never use magnet balls or a magnet out of a broken toy. Never break a magnet. If one breaks, a grown-up picks up every piece and throws it away. Count them before and after, then put them out of reach. If one is swallowed, or maybe swallowed, even one: go to the emergency room at once and do not wait for signs. Give nothing to eat or drink, and do not make your child vomit. Call Poison Help at 1-800-222-1222, and 911 if your child has trouble breathing. Keep magnets away from a pacemaker or other medical device, and from bank cards. Keep fingers out from between two strong magnets, because they can pinch.",
+   "values": {
+    "find out which one is the magnet, without a fridge and without any other metal": "Find out which one is the magnet, without a fridge and without any other metal",
+    "find out which one is the magnet, and tell me how you can be sure": "Find out which one is the magnet, and tell me how you can be sure",
+    "your child tries, you watch": "Your child tries while you watch",
+    "your child tells you what to do, and you do exactly that and no more": "Your child tells you what to do, and you do exactly that and no more"
+   }
+  }
+ },
+ "lines": {
+  "pulled": "Does a magnet pull it? Tap one. Then tap the check mark.",
+  "pulled.y": "It is made of iron or of steel, and steel is mostly iron.",
+  "pulled.n": "It has no iron, nickel or cobalt that a magnet could pull enough to feel.",
+  "pulled.coat": "The pull goes through the plastic to the steel inside.",
+  "pulled.paint": "The pull goes through the paint to the iron.",
+  "pulled.nickel": "In spite of its name it is mostly copper, and a magnet does not hold it.",
+  "pulled.glass": "Glass is not a metal. It does not matter if it is heavy or light.",
+  "pulled.wood": "Wood is not a metal, and there is no iron in it.",
+  "poles.broken": "What do you have now? Tap one. Then tap the check mark.",
+  "poles.broken.why": "Every piece of a magnet has a north and a south pole. Nobody can cut one pole off. Never break one to see, because small pieces are dangerous when swallowed.",
+  "poles.size": "Which one is stronger? Tap one. Then tap the check mark.",
+  "poles.size.why": "What counts is how hard it pulls, not how big it is.",
+  "poles.paper": "What does the clip do? Tap one. Then tap the check mark.",
+  "poles.paper.why": "The pull goes through paper. A clip is steel, so it is pulled and not pushed.",
+  "poles.gray-bar": "What is the gray bar? Tap one. Then tap the check mark.",
+  "poles.gray-bar.why": "Two magnets would push in some positions. Plain iron is only pulled.",
+  "poles.push": "What do you know now? Tap one. Then tap the check mark.",
+  "poles.push.why": "Only a magnet can be pushed away by a magnet.",
+  "poles.where-strong": "Where is the pull weakest? Tap one. Then tap the check mark.",
+  "poles.where-strong.why": "The pull is strongest at the poles. On this magnet they are at the ends.",
+  "poles.water": "What does the clip do? Tap one. Then tap the check mark.",
+  "poles.water.why": "The pull goes through plastic and water.",
+  "poles.cans": "What can it lift? Tap one. Then tap the check mark.",
+  "poles.cans.why": "It pulls steel and not aluminum. It does not matter if a can is light or heavy.",
+  "poles.ring": "Can that be true? Tap one. Then tap the check mark.",
+  "poles.ring.why": "There must be iron, nickel or cobalt in the ring.",
+  "poles.four": "What does each piece have? Tap one. Then tap the check mark.",
+  "poles.four.why": "Each piece is a whole magnet, only smaller. Never break one to see, because small pieces are dangerous when swallowed.",
+  "poles.jump": "Why? Tap one. Then tap the check mark.",
+  "poles.jump.why": "A magnet pulls iron and steel from a small distance.",
+  "poles.compass": "What is its needle? Tap one. Then tap the check mark.",
+  "poles.compass.why": "It turns until it lines up with the magnetism of the Earth.",
+  "poles.test": "How can you find out which one is stronger? Tap one. Then tap the check mark.",
+  "poles.test.why": "The pull is what counts. Size and weight do not tell.",
+  "poles.nail": "What happens? Tap one. Then tap the check mark.",
+  "poles.nail.why": "A plain nail is pulled by both poles. Only another magnet can be pushed.",
+  "poles.glass-steel": "What does it pull? Tap one. Then tap the check mark.",
+  "poles.glass-steel.why": "Glass is not pulled at all. Its weight does not matter."
+ }
+}

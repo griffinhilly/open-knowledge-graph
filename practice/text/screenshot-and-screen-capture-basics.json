@@ -1,0 +1,177 @@
+{
+ "title": "Screenshots and screen videos",
+ "intro": "The learner is practicing how to take a picture of the screen, where it goes, and what to cover before sharing it.",
+ "errors": {
+  "shows-too-much": {
+   "means": "The eye goes to the middle and may miss the edges.",
+   "next": "Ask, \"What could a stranger learn from this?\""
+  },
+  "covers-what-is-needed": {
+   "means": "Caution is good, but the helper may need this part.",
+   "next": "Ask, \"Does it say who or where you are?\""
+  },
+  "thinks-it-failed": {
+   "means": "Nothing pops up in some cases.",
+   "next": "Paste into an empty page and look."
+  },
+  "wrong-kind": {
+   "means": "A screenshot is quick and known.",
+   "next": "Ask, \"What must the other person be able to do with it?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "The two may be easy to confuse.",
+   "next": "Put the two side by side and ask, \"What does one do that the other does not?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "The word may be new.",
+   "next": "Show it once on a real screen."
+  },
+  "another-guess": {
+   "means": "This may be a guess.",
+   "next": "Read it again together and ask, \"Which words matter?\""
+  }
+ },
+ "tasks": {
+  "which-keys-for-it": {
+   "title": "Which keys for it?",
+   "about": "This checks whether the learner knows the way to a screenshot on several devices."
+  },
+  "cover-it-first": {
+   "title": "Cover it first",
+   "about": "This checks whether the learner can see what must be covered before sharing."
+  },
+  "where-is-it-and-which-kind": {
+   "title": "Where is it, which kind?",
+   "about": "This checks whether the learner can find a lost screenshot and choose the right kind of capture."
+  },
+  "take-it-and-find-it": {
+   "title": "Take it and find it",
+   "materials": "You need {dev}, and a harmless page, such as the weather.",
+   "setup": "Open the page. The learner first tries without help.",
+   "say": "Say, \"Take a picture that shows only one part of the page.\" The way: {way}. Then find it: {where}. The learner gives it a name that says what it is, or puts it in an album. Ask, \"What is in the picture that you did not mean to show?\" Erase it if nobody needs it.",
+   "watch": [
+    {
+     "see": "Looks at the edges before anything else.",
+     "means": "The learner may be thinking of what others will see.",
+     "next": "Ask, \"How do you cut the edge off?\""
+    },
+    {
+     "see": "Says that nothing happened.",
+     "means": "Some ways give no sign.",
+     "next": "Paste into an empty page."
+    },
+    {
+     "see": "Presses the keys one after the other.",
+     "means": "They must be down together.",
+     "next": "Hold the first ones, then tap the last."
+    },
+    {
+     "see": "Turns the phone off or changes the loudness.",
+     "means": "The timing is hard.",
+     "next": "Press both at the same moment, and short."
+    },
+    {
+     "see": "Takes ten pictures.",
+     "means": "It is fun.",
+     "next": "Ask, \"Which one would you keep?\" Erase the others."
+    }
+   ],
+   "safety": "A child uses only a machine and an account that a grown-up has allowed. A grown-up decides about settings. Take no pictures of chats, people or accounts for practice.",
+   "values": {
+    "in the folder Screenshots inside Pictures, if saving by itself is on, and on the clipboard: paste with Ctrl and V": "in the folder Screenshots inside Pictures, if saving by itself is on, and on the clipboard (paste with Ctrl and V)"
+   }
+  },
+  "three-pictures-one-guide": {
+   "title": "Three pictures, one guide",
+   "materials": "A computer or tablet, and a page to put pictures in, or a printer.",
+   "setup": "Say, \"Somebody should learn this from you: {task}.\"",
+   "say": "Say, \"Take three or four pictures, one for each step, only of the part that counts. Under each, write one short sentence with what to press.\" Somebody who does not know it follows the guide while the learner stays silent. Then the learner mends the guide where the person got stuck. Ask, \"Could it be used without seeing the pictures?\"",
+   "watch": [
+    {
+     "see": "Cuts each picture down to what counts.",
+     "means": "The learner may be guiding the eye.",
+     "next": "Ask, \"How else could you point to the button?\""
+    },
+    {
+     "see": "Writes: then do the thing here.",
+     "means": "It is clear only to the maker.",
+     "next": "Ask, \"What is it called on the screen?\""
+    },
+    {
+     "see": "Leaves out a step that is a habit.",
+     "means": "That happens to every expert.",
+     "next": "Watch the reader and see where the hand stops."
+    },
+    {
+     "see": "Explains by voice when the reader is stuck.",
+     "means": "It is helpful, but the guide stays unfinished.",
+     "next": "Write down what you just said."
+    }
+   ],
+   "safety": "A child uses only a machine and an account that a grown-up has allowed. A grown-up decides about settings. Keep names, faces and messages out of the pictures."
+  },
+  "spot-what-slipped-in": {
+   "title": "Spot what slipped in",
+   "materials": "Paper, a pencil, and a strip of paper to cover things.",
+   "setup": "Draw a simple screen: {scene}. Say, \"I want to post this for everybody. Is it fine?\"",
+   "say": "The learner searches the whole picture, edges first, and covers or cuts. Answer: {slip}. Ask, \"Is it enough to scribble over it?\" For real pictures, cut it off, or cover it with a full, solid box and save it anew. Then the learner draws a screen with something hidden in it for you.",
+   "watch": [
+    {
+     "see": "Goes along the edges.",
+     "means": "The learner has a method.",
+     "next": "Ask, \"What do the open tabs tell?\""
+    },
+    {
+     "see": "Finds more than one thing.",
+     "means": "There may well be more.",
+     "next": "Count them all together."
+    },
+    {
+     "see": "Covers the thing the helper needs.",
+     "means": "Then the picture is no use.",
+     "next": "Ask, \"What was the picture for?\""
+    },
+    {
+     "see": "Scribbles thinly over it.",
+     "means": "Sometimes one can still read it.",
+     "next": "Hold it against the light and ask, \"Can you read it?\""
+    }
+   ],
+   "safety": "Use made-up examples only: no real names, addresses, passwords or accounts. If a real message worries the learner, do not answer it and do not erase it. Show it to a grown-up or somebody trusted."
+  }
+ },
+ "lines": {
+  "keys": "How do you do it? Tap one. Then tap the check mark.",
+  "keys.why": "Each system has its own keys. If you forget them, look them up with the name of the device.",
+  "cover": "This can be seen in your screenshot. A grown-up will send it to a help desk. What do you do with it? Tap one. Then tap the check mark.",
+  "cover.cover": "It tells who or where you are, how to get in, or something that belongs to another person.",
+  "cover.show": "The helper needs it, and it tells nothing about you.",
+  "shot.clip": "Where is the picture? Tap one. Then tap the check mark.",
+  "shot.clip.why": "These keys put it on the clipboard. Paste shows it.",
+  "shot.mac": "Where do you look first? Tap one. Then tap the check mark.",
+  "shot.mac.why": "A Mac puts it on the desktop unless somebody has changed that.",
+  "shot.phone": "Where do you look first? Tap one. Then tap the check mark.",
+  "shot.phone.why": "Phones put screenshots with the photos.",
+  "shot.steps": "What shows it best? Tap one. Then tap the check mark.",
+  "shot.steps.why": "A video shows the order and the speed.",
+  "shot.address": "What is best to send? Tap one. Then tap the check mark.",
+  "shot.address.why": "A picture of an address cannot be tapped, and copying it by eye makes mistakes.",
+  "shot.blind": "What do you add? Tap one. Then tap the check mark.",
+  "shot.blind.why": "A screen reader cannot be sure of the words in a picture.",
+  "shot.long": "What does the picture hold? Tap one. Then tap the check mark.",
+  "shot.long.why": "A plain screenshot takes only what the screen shows.",
+  "shot.chat": "What comes first? Tap one. Then tap the check mark.",
+  "shot.chat.why": "The words of others belong to them.",
+  "shot.black": "What is the likely reason? Tap one. Then tap the check mark.",
+  "shot.black.why": "Some programs, such as those for films or banks, do not let the screen be captured.",
+  "keys.wfile": "With Print Screen, the Windows key stores the whole screen in the folder Screenshots.",
+  "keys.wpart": "S stands for a snip: you drag over the part you want.",
+  "keys.walt": "Alt and Print Screen copy only the window you are using.",
+  "keys.wrec": "R stands for record. S would take a still picture.",
+  "keys.mac": "On a Mac, 3 is the whole screen, 4 a part, and 5 the panel with all choices.",
+  "keys.inew": "With no round button, the side button works together with volume up.",
+  "keys.iold": "The round button is the Home button. It works together with the side button.",
+  "keys.andr": "Most Android phones take volume down, not up.",
+  "keys.cros": "Show windows is a key in the top row of a Chromebook."
+ }
+}

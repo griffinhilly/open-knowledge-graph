@@ -1,0 +1,11 @@
+{
+ "id": "pulleys",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"It makes the force smaller\", \"It changes the direction of the force\", \"It makes the force larger\", \"It removes gravity\"]",
+   "new": "  options: [\"It makes the force you need smaller\", \"It changes the direction of the force\", \"It makes the force larger\", \"It removes gravity\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

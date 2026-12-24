@@ -1,0 +1,138 @@
+{
+ "title": "Feeling sad",
+ "intro": "Sadness can come after losing something or when something goes wrong. Your child is learning that being sad and crying are okay, and that the feeling usually eases with time and comfort. People show sadness in different ways.",
+ "errors": {},
+ "tasks": {
+  "puppet-story": {
+   "title": "Puppet's sad moment",
+   "materials": "A sock or soft toy to use as a puppet.",
+   "setup": "Tell your child the puppet is {who}. Act out what happens: {event}.",
+   "say": "\"How might {who} feel?\" Then ask, \"What else might {who} feel?\"",
+   "watch": [
+    {
+     "see": "Says sad, or a near word such as upset or lonely.",
+     "means": "Your child is linking what happened to a feeling.",
+     "next": "Ask what might help {who}."
+    },
+    {
+     "see": "Says mad or angry.",
+     "means": "That is a true answer. Anger and sadness can come together.",
+     "next": "Say, \"Maybe both. What would help {who}?\""
+    },
+    {
+     "see": "Says bad.",
+     "means": "It is a fair start, with a wide word.",
+     "next": "Offer one closer word, such as sad or upset."
+    },
+    {
+     "see": "Says happy.",
+     "means": "Your child may have a reason, or may be playing.",
+     "next": "Ask, \"What makes {who} happy?\""
+    },
+    {
+     "see": "Says nothing.",
+     "means": "Your child may be shy, or may want to see it again.",
+     "next": "Act the story out again, more slowly."
+    }
+   ]
+  },
+  "which-part": {
+   "title": "Which part was sad",
+   "materials": "A soft toy or a sock.",
+   "setup": "Tell your child the toy is {who}. Act out two things in order. First: {who} {one}. Then: {who} {two}.",
+   "say": "\"When might {who} feel sad? Show me.\" Then ask, \"Why?\"",
+   "watch": [
+    {
+     "see": "Chooses the loss and gives a reason.",
+     "means": "Your child is linking sadness to a loss.",
+     "next": "Try a story where two feelings fit."
+    },
+    {
+     "see": "Chooses the other part and gives a reason.",
+     "means": "The reason may be fair, so listen to it.",
+     "next": "Ask what else could make {who} sad."
+    },
+    {
+     "see": "Gives no answer.",
+     "means": "Two events may be a lot to hold.",
+     "next": "Act out one event only."
+    }
+   ]
+  },
+  "later-on": {
+   "title": "What happens later",
+   "materials": "A soft toy.",
+   "setup": "Tell your child the toy is {who}. Act out that {event}, and {who} {show}.",
+   "say": "\"How might {who} feel?\" Then ask, \"What might happen to that feeling later?\"",
+   "watch": [
+    {
+     "see": "Says it may get better, or tells what helps.",
+     "means": "Your child may know that feelings change.",
+     "next": "Ask who or what could help {who}."
+    },
+    {
+     "see": "Says {who} will always be sad.",
+     "means": "Strong feelings can seem endless at this age.",
+     "next": "Act out the next day, when {who} feels a bit better."
+    },
+    {
+     "see": "Says {who} is not sad because of how {who} acts.",
+     "means": "Your child may expect everyone to show sadness the same way.",
+     "next": "Say that people show sad feelings in different ways."
+    }
+   ]
+  },
+  "help-a-friend": {
+   "title": "Help a friend",
+   "materials": "A soft toy.",
+   "setup": "Tell your child the toy is {who}. Explain that {who} is sad because {event}.",
+   "say": "\"What could we do for {who}?\" Let your child do it.",
+   "watch": [
+    {
+     "see": "Hugs, talks, sits with the toy or fixes something.",
+     "means": "Your child has a way to comfort.",
+     "next": "Ask, \"Would {who} like that? How could we ask?\""
+    },
+    {
+     "see": "Tells {who} to stop crying.",
+     "means": "Your child may have heard this said.",
+     "next": "Say crying is okay, then offer a hug or some company."
+    },
+    {
+     "see": "Watches.",
+     "means": "Noticing comes first.",
+     "next": "Do one kind thing yourself and invite your child to join."
+    }
+   ]
+  },
+  "your-turn": {
+   "title": "Your own turn",
+   "materials": "Nothing but a calm moment.",
+   "setup": "Stay close together {time}.",
+   "say": "Share a small, true sad moment of your own first. Then ask, \"Do you ever feel sad?\" Your child may say nothing.",
+   "watch": [
+    {
+     "see": "Shares something.",
+     "means": "Your child wants to tell you.",
+     "next": "Listen and name the feeling back. Leave fixing for later."
+    },
+    {
+     "see": "Seems sad most days, or the sadness does not lift.",
+     "means": "It is worth a word with someone who knows children's health.",
+     "next": "Talk to your child's doctor."
+    },
+    {
+     "see": "Says no or changes the subject.",
+     "means": "Your child may not want to talk now, and that is fine.",
+     "next": "Share again another day."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Keep this as a relaxed talk with no testing and no score. Stop when your child wants to. At bath time, stay within arm's reach the whole time, also when the talk ends. On a walk, hold hands near streets and stop away from traffic to talk or play."
+  }
+ }
+}

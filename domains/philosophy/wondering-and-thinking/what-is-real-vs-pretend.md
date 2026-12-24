@@ -19,61 +19,82 @@ status: draft
 # What Is Real vs What Is Pretend
 
 ## Core Idea
-Some things are real -- they exist in the world and you can see, touch, or measure them. Other things are pretend -- they exist only in stories, games, or our imagination. But some things are harder to sort: Are numbers real? Are feelings real? Is a character in a book real? Learning to think carefully about what counts as "real" is one of the oldest and most interesting puzzles in philosophy.
+Real things are not all of one kind. Some you can hold, like a stone. Some happen, or you can feel or measure them: a clap, being tired, the pull that makes a cup fall. Some count because people have agreed, such as money and the rules of chess. Made-up things, like a dragon, live in stories, games and pictures. "Real" has a second meaning too: a toy car is really there and is not a real car. So ask: a real what? A few cases are open, such as numbers, and thinkers still give reasons for both sides.
 
 ## How It's Best Learned
-Create three sorting piles: "Definitely Real," "Definitely Pretend," and "Hard to Decide." Give students cards with things like "the moon," "Santa Claus," "the number 7," "love," "unicorns," "gravity," and "Harry Potter." Discuss the "Hard to Decide" pile together.
+1. Take a toy car and ask: is it real? Then ask back: a real what? It is a real toy, not a real car.
+2. Do the same with a drawing of an apple, your face in the mirror and play money.
+3. Make three lists: things one could touch; real, but no thing to hold; only made up.
+4. Try these: a stone, a birthday, the smell of toast, a dragon, being tired, a carpet that flies by magic.
+5. For the ones you cannot see, ask: what does it do? The wind moves the flag.
+6. Make something that counts only because you agree, such as a paper ticket that lets you choose the music once. Does it work next door?
+7. Take a hard one: the number 7, a hole in a sock, yesterday. One finds a reason for real, one a reason against. Then swap.
+
+What families believe is not for this sorting game. Ask at home, and listen when others believe otherwise. A monster in a story is made up, but being scared of it is a real feeling. Tell a grown-up. Nobody should laugh at you. If somebody has hurt or scared you, that is not for a game either. Tell a grown-up you trust. You need no proof that it was real.
+
+Stuck? Ask: a real what? How could somebody notice it?
 
 ## Common Misconceptions
-- That if you cannot touch something, it is not real -- things like feelings, music, and gravity are real even though you cannot hold them.
-- That pretend things are worthless -- pretend things like stories and games help us learn, feel, and grow.
-- That everyone agrees on what is real -- philosophers have debated this for thousands of years.
+- You think what you cannot touch is not real. Ask what it does: wind, a sound, being sad.
+- You say a toy is not real. Ask: a real what?
+- People made it up, so you think it does not count. Try to buy bread with a button: money counts because people have agreed on it.
+- You care about the girl in the book, so you think she must have lived. The caring is real, the girl is made up.
+- You say nobody agrees about anything here. A stone is real and a dragon is not. Only a few cases are open.
+- You think made-up things are worth nothing. Ask what a story has made you think of.
 
 ## Questions
 
 ```yaml
-- question: "Which of these is the trickiest to classify as 'real' or 'pretend'?"
+- question: "A toy car stands on the shelf. What is true?"
   type: multiple-choice
   options:
-    - "A rock on the ground"
-    - "A dragon in a fairy tale"
-    - "The number 7"
-    - "Your pet dog"
+    - "It is not there, since it is only a toy."
+    - "It is a real car, only very small."
+    - "It is a real toy, but no real car."
+    - "Nobody can know."
   answer: 2
-  explanation: "A rock and a dog are clearly real things you can touch. A fairy-tale dragon is clearly pretend. But the number 7 is tricky: you cannot touch it, but it seems to be true everywhere and for everyone. Philosophers debate whether numbers are real."
+  explanation: "'Real' has two meanings: it is there, and: it is the genuine thing. So ask: a real what?"
 
-- question: "If you cannot see or touch something, it is definitely not real."
+- question: "Nobody can see the wind, so it is not real."
   type: true-false
   answer: false
-  explanation: "Many real things cannot be seen or touched, such as gravity, sound waves, feelings, and ideas. Being invisible or intangible does not make something pretend."
+  explanation: "We know it by what it does: it moves flags and leaves, and one can measure how fast it is."
 
-- question: "Why might someone say that a story character feels 'real' even though they know the character is fictional?"
+- question: "A bill of paper buys a loaf of bread. Why does that work?"
   type: multiple-choice
   options:
-    - "Because they are confused about what fiction means"
-    - "Because the character's feelings, struggles, and personality feel true to life and connect to real human experiences"
-    - "Because all fictional characters are actually based on real people"
-    - "Because reading a book magically makes characters come alive"
+    - "The paper is worth that much."
+    - "People have agreed to take it."
+    - "The store collects paper."
+    - "The number on it is magic."
   answer: 1
-  explanation: "A well-written character can feel real because they capture something true about human experience -- even though the specific person is made up. This shows that 'real' can mean more than just physically existing."
+  explanation: "The paper itself is cheap. It counts because everybody there accepts it. Play money is paper too, and nobody has agreed on it."
 
-- question: "Pretend things like stories and games have no value because they are not real."
+- question: "You feel sad about a girl in a book. She never lived, so your sadness is not real either."
   type: true-false
   answer: false
-  explanation: "Pretend things are extremely valuable. Stories teach us about feelings and experiences. Games help us practice skills and try out ideas. Imagination helps us plan and create. Something does not have to be physically real to matter."
+  explanation: "The girl is made up, and the feeling is there. Stories can bring up real feelings."
 
-- question: "Pick something that is hard to classify as 'real' or 'pretend' and explain why it is tricky."
+- question: "Is a hole in a sock real? Find one reason for yes and one for no."
   type: short-answer
-  answer: "A good answer might discuss something like dreams (they happen to you, but the events in them are not real), or feelings like love (you cannot see or touch love, but it clearly exists and affects people), or rules of a game (the rules are made up, but everyone follows them and they have real consequences)."
-  explanation: "A strong answer picks something genuinely in-between and explains the reasons it could be called real AND the reasons it could be called pretend, showing thoughtful analysis."
+  answer: "For: your toe goes through it, and you can measure it. Against: it is only a place where there is no sock."
+  explanation: "This one has no last word. A good answer gives a reason on each side and may say what real should mean."
 ```
 
 ## Explainer
 
-Here is a question that sounds simple but is actually one of the biggest puzzles in all of philosophy: **what does it mean for something to be real?** At first, you might say, "That's easy -- real things are things I can see and touch." But think about it more carefully. Can you touch the wind? Can you see gravity? Can you hold a song? These things are all real, but you cannot grab any of them.
+Think of a wooden apple in a bowl. Is it real? It is there, and you can hold it. But you cannot eat it. So it is real wood and not a real apple. When somebody asks "Is it real?", you can ask back: a real what?
 
-Now think about the other side. Is a character in your favorite book real? You might say "no, they are pretend." But you know what they look like, how they talk, what they care about. You might even feel like you know them. In a way, that character lives in the minds of everyone who has read the book. So what does **"real"** really mean?
+Real things come in several kinds. Some you can hold: a stone, a cup, the paper of a comic book. Some happen, or you feel them: a clap, a birthday, being tired. Nobody can put them in a box, and they are real all the same. Some you know by what they do. The wind moves the flag. Something pulls the cup to the floor.
 
-Philosophers have been arguing about this for a very long time. Some say that only things you can measure and test in the physical world are truly real. Others say that ideas, numbers, and feelings are real too -- just a different kind of real. Think about the number 7. You cannot put it in a box, but 7 apples is always more than 6 apples, everywhere in the universe. That seems pretty real.
+Some things count because people have agreed, like money or the lines on a playing field. Made by people is not the same as made up.
 
-The point is not to find one final answer to "what is real?" The point is to **practice thinking carefully** about it. When you sort things into "real" and "pretend," you are doing something philosophers call **ontology** -- asking what kinds of things exist. And every time you find something that does not fit neatly into either pile, you have found something really interesting to think about. Those tricky cases are where the best thinking happens.
+The dragon in a tale is made up. The book is real, the dragon is not. But the feeling the story gives you is real.
+
+A few cases are hard. Take the number 7. Seven apples are more than six, whoever counts them. Yet nobody has ever bumped into a 7. People have argued about such things for a very long time, and both sides have reasons. Such cases are few. About the stone and the dragon there is no quarrel.
+
+Families believe different things about what cannot be seen. That is for talking and listening, not for sorting.
+
+If somebody has hurt or scared you, tell a grown-up you trust. You need no proof.
+
+Try it: look around the room. Can you find something that is a real this and no real that?

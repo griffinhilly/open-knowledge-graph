@@ -1,0 +1,17 @@
+{
+ "id": "family-history-and-stories",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"You, your mother and your grandmother\"",
+   "new": "    - \"You, your mother and your grandmother together\"",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"Look for a letter, a photo or a third person\"",
+   "new": "    - \"Ask others or find a photo\"",
+   "why": "Question 4: the right option was clearly the longest."
+  }
+ ]
+}

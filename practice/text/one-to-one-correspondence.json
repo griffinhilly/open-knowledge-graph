@@ -1,0 +1,176 @@
+{
+ "title": "One for each",
+ "intro": "Your child is learning to give every thing in one group exactly one partner from another. Pairing shows enough, too many or too few before anybody counts, and a mark or a block can stand for something that has gone by.",
+ "errors": {},
+ "tasks": {
+  "block-for-each-knock": {
+   "title": "A block for each knock",
+   "materials": "10 big blocks and a bowl. You will knock {on}.",
+   "setup": "Sit side by side, with the blocks in a pile and the bowl in front of your child. Knock out of sight if you can.",
+   "say": "\"Put one block in the bowl for each knock you hear.\" Knock {n} times, slowly, leaving time to put a block in. Then, \"Now I knock just the same again. Take one block out for each knock.\" Ask, \"What is left in the bowl?\" {n} blocks go in, and none are left at the end.",
+   "watch": [
+    {
+     "see": "Moves one block for each knock, with nothing left at the end.",
+     "means": "Your child may match one thing to one sound.",
+     "next": "Knock a little faster, or not evenly."
+    },
+    {
+     "see": "Keeps putting blocks in between knocks.",
+     "means": "Your child may be filling the bowl, which is a game too.",
+     "next": "Hold the block together, wait for the knock, then let go."
+    },
+    {
+     "see": "Misses one.",
+     "means": "The hand may still be busy. It is not a sign of not hearing.",
+     "next": "Knock more slowly."
+    },
+    {
+     "see": "Says one, two, three with the knocks.",
+     "means": "It is a good way to keep track.",
+     "next": "Ask how many went in."
+    }
+   ],
+   "safety": "Use blocks too big to swallow. Do not knock close to an ear.",
+   "values": {
+    "on a pan with a spoon, not loudly": "softly on a pan with a spoon"
+   }
+  },
+  "lines-between": {
+   "title": "Lines to partners",
+   "materials": "Paper and a thick crayon.",
+   "setup": "Draw {a}, and below them {b}.",
+   "say": "\"Which are there more of, circles or crosses, or are they the same? How can we find out without counting?\" If your child is stuck, say, \"Give each circle one cross, with a line between them.\" Then, \"Which have no partner?\" The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Joins them one to one and tells what is left over.",
+     "means": "Your child may see that leftovers show which group has more.",
+     "next": "Draw one more and ask, \"What changed?\""
+    },
+    {
+     "see": "Chooses the group that is spread out more.",
+     "means": "Your child may go by the space it takes. This is common.",
+     "next": "Join the first two pairs together, and let your child go on."
+    },
+    {
+     "see": "Gives one circle two lines.",
+     "means": "Your child may lose track of which have a partner.",
+     "next": "Put a finger on each one as it gets its line."
+    },
+    {
+     "see": "Counts both groups.",
+     "means": "This is another good way.",
+     "next": "Then join them with lines and see if it comes out the same."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "one-mark-each": {
+   "title": "One mark each",
+   "materials": "Paper on something firm, and a crayon or pencil.",
+   "setup": "{where}. {safe}.",
+   "say": "\"Make one mark for each {what}.\" Stop after about ten, or when your child has had enough. Later show the paper to someone who was not there and ask, \"What do these marks tell? How many {many}?\" There should be as many marks as {many}, and no marks if there were none.",
+   "watch": [
+    {
+     "see": "Makes one mark each time.",
+     "means": "Your child may use a mark to stand for one thing.",
+     "next": "Ask, \"Which mark was the last one?\""
+    },
+    {
+     "see": "Makes many marks for one.",
+     "means": "Your child may be drawing or scribbling it.",
+     "next": "Say, \"One came, one mark.\" Hold the paper still until the next."
+    },
+    {
+     "see": "Forgets to mark some.",
+     "means": "Watching and marking at once is a lot.",
+     "next": "Say \"now\" and let your child make the mark."
+    },
+    {
+     "see": "Wants to draw each one as a picture.",
+     "means": "One picture each is a fine record too.",
+     "next": "Count the pictures at the end."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Keep the pencil out of the mouth. Walk with the pencil put away, and stop to make a mark. Hold hands near traffic outdoors.",
+   "values": {
+    "on a walk": "go for a walk",
+    "at a window, looking out": "stand at a window and look out",
+    "on the sofa with a picture book": "sit on the sofa with a picture book",
+    "on the floor, adult drops socks into a basket from standing, one at a time": "get some socks and a basket. With your child on the floor, stand and drop the socks into the basket one at a time",
+    "window shut or guarded, no climbing on the sill, away from blind cords": "keep the window shut or guarded, allow no climbing on the sill and stay away from blind cords",
+    "book on your lap, paper beside child": "keep the book on your lap, with the paper beside your child",
+    "clear floor": "clear the floor",
+    "page the adult turns": "page I turn"
+   }
+  },
+  "sheep-and-blocks": {
+   "title": "Sheep and blocks",
+   "materials": "{n} soft toys or socks as sheep, {have} big blocks, a bowl and a cloth. {extra}.",
+   "setup": "Tell your child that the shepherd cannot count. Line the sheep up by a pretend gate.",
+   "say": "In the morning each sheep goes out, and your child puts one block in the bowl for it. Nobody counts. While your child looks away, {do}. In the evening each sheep comes in, and your child takes one block out for it. \"What do the blocks tell the shepherd?\" The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Tells it from the blocks.",
+     "means": "Your child may know that each block stands for one sheep.",
+     "next": "Let your child be the one who hides a sheep next time."
+    },
+    {
+     "see": "Looks about for the sheep and does not use the blocks.",
+     "means": "Your child may have the story in mind, and not the matching.",
+     "next": "{ask2}"
+    },
+    {
+     "see": "Counts the sheep.",
+     "means": "This is a good way too.",
+     "next": "Ask, \"And if you did not know any numbers?\""
+    },
+    {
+     "see": "Plays with the sheep.",
+     "means": "The story is the fun part.",
+     "next": "Let them graze, then call them home one by one."
+    }
+   ],
+   "safety": "Use things too big to swallow. Keep the cloth off faces.",
+   "values": {
+    "no spare sheep": "there is no spare sheep this time",
+    "one more toy or sock, kept out of sight": "keep one more toy or sock out of sight as a spare",
+    "adult hides one sheep under the cloth": "hide one sheep under the cloth",
+    "adult hides two sheep under the cloth": "hide two sheep under the cloth",
+    "adult only pretends to hide one": "only pretend to hide one",
+    "adult adds the spare sheep to the others": "add the spare sheep to the others",
+    "point to what is left in the bowl: a sheep went out for this block; is it home?": "Point to what is left in the bowl and say, \"A sheep went out for this block. Is it home?\"",
+    "point to the empty bowl: is there a block still waiting for a sheep?": "Point to the empty bowl and ask, \"Is there a block still waiting for a sheep?\"",
+    "point to the empty bowl: every block has its sheep; what about this last sheep?": "Point to the empty bowl and say, \"Every block has its sheep. What about this last sheep?\""
+   }
+  },
+  "just-one-trip": {
+   "title": "Just one trip",
+   "materials": "{n} {who} and 10 {what}.",
+   "setup": "Line up the {who} {spot}. Put the {what} on the far side of the room or in the next room, where the {who} cannot be seen.",
+   "say": "\"Each one needs one of the {what}. Bring just enough, none left over. You may go only once.\" Then hand them out and look. Ask, \"How did you know how many to bring?\" The answer is {n}.",
+   "watch": [
+    {
+     "see": "Counts first, or shows the number on fingers, then brings {n}.",
+     "means": "Your child may use a number to carry the matching to another place.",
+     "next": "Next time change how many there are."
+    },
+    {
+     "see": "Takes something along to help, such as a drawing or a block for each.",
+     "means": "It is a clever way.",
+     "next": "Ask how it helped."
+    },
+    {
+     "see": "Brings an armful.",
+     "means": "Your child is sure there will be enough, and not yet bringing just enough.",
+     "next": "Before the next try ask, \"What could you do before you go?\""
+    },
+    {
+     "see": "Brings one too few or one too many.",
+     "means": "It is close. The count may have slipped on the way.",
+     "next": "Check together, then try with one fewer."
+    }
+   ],
+   "safety": "Keep a clear way to walk and check that feet will not slip. Use things that do not break and are too big to swallow. Put sheets of paper on the table, since they slip on the floor."
+  }
+ }
+}

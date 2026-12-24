@@ -1,0 +1,171 @@
+{
+ "title": "Connecting to the internet",
+ "intro": "The learner is practicing how a device goes online: by Wi-Fi, by cable or by mobile data. The learner also practices what to check when pages do not load.",
+ "errors": {
+  "thinks-it-needs-the-net": {
+   "means": "The learner may think that a computer and the internet are one thing.",
+   "next": "Try it with airplane mode on."
+  },
+  "thinks-it-works-alone": {
+   "means": "The way to the outside cannot be seen.",
+   "next": "Ask, \"Where does it come from right now?\""
+  },
+  "picks-by-the-name": {
+   "means": "Names can look official to the learner.",
+   "next": "Say, \"Anybody can type any name. Ask the staff.\""
+  },
+  "blames-the-machine": {
+   "means": "A missing connection may feel like a broken machine.",
+   "next": "Ask, \"Does a page that is already saved still open?\""
+  },
+  "bars-taken-for-internet": {
+   "means": "The bars and the internet may look like one thing.",
+   "next": "Say, \"The bars only reach as far as the router.\""
+  },
+  "does-too-much": {
+   "means": "The learner may not know the quick checks.",
+   "next": "Ask, \"What could you check in ten seconds?\""
+  },
+  "another-guess": {
+   "means": "This may be a guess.",
+   "next": "Read it again together and ask, \"Which words matter?\""
+  },
+  "starts-at-the-end": {
+   "means": "The learner may have tapped the last step first.",
+   "next": "Ask, \"What must be there before anything else can happen?\""
+  },
+  "swaps-two-steps": {
+   "means": "The order may be new.",
+   "next": "Do it once for real and say each step."
+  }
+ },
+ "tasks": {
+  "with-or-without": {
+   "title": "Does it still work?",
+   "about": "This checks whether the learner can say what needs the internet and what does not."
+  },
+  "what-does-the-sign-say": {
+   "title": "What does the sign say?",
+   "about": "This checks whether the learner can read the signs of a connection and pick the next step."
+  },
+  "join-the-network": {
+   "title": "Join the network",
+   "about": "This checks whether the learner can put the steps of joining a network in order."
+  },
+  "join-on-yours": {
+   "title": "Join your own network",
+   "materials": "You need {dev}, the home network and its owner.",
+   "setup": "The owner of the network agrees and types the password, or shows where it is written. First the learner turns Wi-Fi off and looks at what changes.",
+   "say": "The learner turns Wi-Fi on again and shows the way to the list: {way}. Ask, \"Which name is ours? How do you know? What does the lock mean?\" The device may join by itself, because it remembers. Ask, \"How can you check that it really works?\" One check: open a page you have not opened today.",
+   "watch": [
+    {
+     "see": "Opens a new page to test it.",
+     "means": "The learner may know that Connected is not the whole story.",
+     "next": "Ask, \"What would you try if the page did not load?\""
+    },
+    {
+     "see": "Says it works because the sign is full.",
+     "means": "The sign and the internet feel the same.",
+     "next": "Say, \"That is the way to the router. Test the rest.\""
+    },
+    {
+     "see": "Wants to join the network of the neighbors.",
+     "means": "The name is on the list, so it seems open.",
+     "next": "Say, \"That is theirs. We use our own.\""
+    },
+    {
+     "see": "Looks for the sign in another place.",
+     "means": "Menus differ and change.",
+     "next": "Describe what you see and look for the curved lines."
+    }
+   ],
+   "safety": "A child uses only a machine and an account that a grown-up has allowed. A grown-up decides about settings. The owner types the password, and nobody says it aloud."
+  },
+  "hunt-for-the-bars": {
+   "title": "Hunt for the bars",
+   "materials": "A phone, a tablet or a laptop on the home Wi-Fi, paper and a pencil.",
+   "setup": "The learner draws a small map of the home.",
+   "say": "Ask first, \"Will there be a difference? Which way?\" Then test: {test}. At each spot count the curved lines or bars, open one page and write it on the map. Afterwards explain: {why}. Ask, \"Where should somebody sit for a video call? Where would the router do the most good?\"",
+   "watch": [
+    {
+     "see": "Bets, tests and corrects the bet.",
+     "means": "The learner is working like a scientist.",
+     "next": "Ask, \"What else could make the difference?\""
+    },
+    {
+     "see": "Finds all bars full everywhere.",
+     "means": "That is likely in a small home, since the sign is coarse.",
+     "next": "Compare how fast the same page or video starts, or say, \"Here it is good everywhere.\""
+    },
+    {
+     "see": "Says: more bars, so the internet is better.",
+     "means": "That is true only for the piece as far as the router.",
+     "next": "Ask, \"What if the provider has a fault?\""
+    },
+    {
+     "see": "Wants to move the router.",
+     "means": "That is a good idea to think through.",
+     "next": "Draw the new place on the map. The owner decides."
+    }
+   ],
+   "safety": "Keep eyes on the way, not on the screen. Nobody walks on stairs while looking at it. Leave the router and its cables alone."
+  },
+  "three-names-in-the-cafe": {
+   "title": "Which network name?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write three made-up network names for {place} on paper, two of them nearly alike. Say, \"You want to do this: {need}.\"",
+   "say": "Ask, \"Which name would you take? How would you find out? What would you check first?\" One view: {view}. Then ask, \"What does https in the address tell you, and what not?\"",
+   "watch": [
+    {
+     "see": "Says: ask somebody who works there.",
+     "means": "The learner may know that a name proves nothing.",
+     "next": "Ask, \"And if nobody is there?\""
+    },
+    {
+     "see": "Picks the strongest or the free one.",
+     "means": "That sounds sensible.",
+     "next": "Ask, \"Who gave it its name?\""
+    },
+    {
+     "see": "Says: public Wi-Fi is always dangerous.",
+     "means": "That is older advice. Today most sites encrypt what you send.",
+     "next": "Say, \"It is usually safe now. A false website is the bigger danger, on any network.\""
+    },
+    {
+     "see": "Says: https means that the site is honest.",
+     "means": "That is a common mix-up.",
+     "next": "Say, \"It means that nobody on the way can read it. A cheat can have it too.\""
+    }
+   ],
+   "safety": "Use made-up examples only: no real names, addresses, passwords or accounts. If a real message worries the learner, do not answer it and do not erase it. Show it to a grown-up or somebody trusted. A child asks a grown-up before joining any network.",
+   "values": {
+    "no; close it and ask at the desk. a page that asks for the room number or to accept rules is common": "No; close it and ask at the desk. A page that asks for the room number or to accept rules is common"
+   }
+  }
+ },
+ "lines": {
+  "needs": "The internet is off. Does it still work? Tap one. Then tap the check mark.",
+  "needs.off": "Everything for this is already on the machine.",
+  "needs.on": "This must come from another computer, or go to one.",
+  "sign.plane": "What do you do first? Tap one. Then tap the check mark.",
+  "sign.plane.why": "Airplane mode switches the Wi-Fi radio off.",
+  "sign.far": "What is worth trying first? Tap one. Then tap the check mark.",
+  "sign.far.why": "Walls and distance weaken the signal.",
+  "sign.full": "What does this mean? Tap one. Then tap the check mark.",
+  "sign.full.why": "The bars show the way to the router. The trouble is beyond it.",
+  "sign.lock": "What does the lock mean? Tap one. Then tap the check mark.",
+  "sign.lock.why": "A lock means that you need the password from the owner.",
+  "sign.wrong": "What is the likely reason? Tap one. Then tap the check mark.",
+  "sign.wrong.why": "Big and small letters count. Let the screen show what you type if nobody looks.",
+  "sign.same": "Which one do you join? Tap one. Then tap the check mark.",
+  "sign.same.why": "A name proves nothing. The owner knows which one is right.",
+  "sign.cable": "What can you still do? Tap one. Then tap the check mark.",
+  "sign.cable.why": "Cable and Wi-Fi are two ways to the same router.",
+  "sign.mobile": "How is the phone online now? Tap one. Then tap the check mark.",
+  "sign.mobile.why": "Mobile data comes from the phone network and may cost extra.",
+  "sign.auto": "Why did it join? Tap one. Then tap the check mark.",
+  "sign.auto.why": "A device keeps the networks it has joined and goes back to them.",
+  "join": "You join a new Wi-Fi network at home. Put the steps in order. Tap them in order. Then tap the check mark.",
+  "join.why": "You choose a name before you can type its password. A page only opens when you are connected."
+ }
+}

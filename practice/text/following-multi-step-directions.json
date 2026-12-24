@@ -1,0 +1,174 @@
+{
+ "title": "Following directions",
+ "intro": "Your child is learning that small words such as before and except change what to do. Your child is also learning that asking is right when something is missing.",
+ "errors": {
+  "said-first-done-first": {
+   "means": "Your child may go by the order of the words.",
+   "next": "Find before, after, until or first, and draw an arrow."
+  },
+  "skips-a-small-word": {
+   "means": "Your child may be listening for things to do, not for the small words.",
+   "next": "Say it again and clap on the small word."
+  },
+  "adds-a-step": {
+   "means": "Your child may be doing what one usually does.",
+   "next": "Ask, \"Which word tells you to do that?\""
+  },
+  "does-not-see-the-gap": {
+   "means": "Your child may fill the gap with what they are used to at home.",
+   "next": "Ask, \"Which one? Where? How much? Could somebody else do it differently?\""
+  },
+  "sees-a-gap-that-is-not": {
+   "means": "Your child may be careful, or may not have taken in all of it.",
+   "next": "Put a finger on the words that say which, where and how much."
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "small-words": {
+   "title": "The small words",
+   "about": "Your child works out what to do from small words such as before and except."
+  },
+  "is-something-missing": {
+   "title": "Is something missing",
+   "about": "Your child notices when a direction leaves something out."
+  },
+  "draw-by-the-steps": {
+   "title": "Draw by the steps",
+   "materials": "Paper, a pencil and crayons.",
+   "setup": "Write these steps for your child, or read them one at a time as often as asked: {steps}",
+   "say": "\"Read all the steps first.\" Your child does them and ticks each one, then checks the paper against the steps, not against you. Then compare: {key}. Ask, \"Which step was easy to get wrong? Which small word did it?\"",
+   "watch": [
+    {
+     "see": "Ticks off and finds their own slip at the end.",
+     "means": "Your child may have a way of working that fits any plan.",
+     "next": "Use it for a recipe or a building plan."
+    },
+    {
+     "see": "Starts before reading to the end.",
+     "means": "Most people do.",
+     "next": "Ask, \"What would have been good to know before?\""
+    },
+    {
+     "see": "Misses except, not or before.",
+     "means": "The small words are easy to skip.",
+     "next": "Your child underlines them, then does it again."
+    },
+    {
+     "see": "The picture looks different, but every step is kept.",
+     "means": "That is right. The steps leave much open.",
+     "next": "Ask, \"What could the writer add so all pictures look the same?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "1 Draw a large square. 2 Draw a circle that touches all four sides from inside. 3 Before you color anything, draw a star in the middle. 4 Color the corners outside the circle, not the circle. 5 Write your name below the square.": "1. Draw a large square. 2. Draw a circle that touches all four sides from inside. 3. Before you color anything, draw a star in the middle. 4. Color the corners outside the circle, not the circle. 5. Write your name below the square.",
+    "1 Fold the sheet in half and open it again. 2 On the left half draw three trees. 3 On the right half draw one tree fewer. 4 Draw a bird over every tree except the tallest one on the left. 5 Put a cross on the fold.": "1. Fold the sheet in half and open it again. 2. On the left half draw three trees. 3. On the right half draw one tree fewer. 4. Draw a bird over every tree except the tallest one on the left. 5. Put a cross on the fold.",
+    "1 Write the numbers 1 to 6 in a row. 2 Circle the even ones. 3 Cross out every number that is not circled, but not the 5. 4 Draw a line under the row. 5 Under the line write the sum of the numbers that are crossed out.": "1. Write the numbers 1 to 6 in a row. 2. Circle the even ones. 3. Cross out every number that is not circled, but not the 5. 4. Draw a line under the row. 5. Under the line write the sum of the numbers that are crossed out."
+   }
+  },
+  "which-way-helps-you": {
+   "title": "Which way helps",
+   "materials": "A cup, a spoon, a book, a pencil, a chair, a table and paper.",
+   "setup": "Clear the floor. Say each list once, slowly. Your child starts when you have finished.",
+   "say": "First, only listen: \"{a}.\" Second, make a small move in the air for each step as you hear it: \"{b}.\" Third, draw or write a word for each step: \"{c}.\" Ask, \"Which way helped you most? Where would you use it?\" Then your child gives you a list to try.",
+   "watch": [
+    {
+     "see": "Says which way helped and why.",
+     "means": "Your child may be finding a tool of their own.",
+     "next": "Use it for a real job today."
+    },
+    {
+     "see": "Does the first and last step and loses the middle.",
+     "means": "That is common. The middle fades first.",
+     "next": "Give two steps, then the next two."
+    },
+    {
+     "see": "Has the steps right and the order wrong.",
+     "means": "Your child may have held the things and not the order.",
+     "next": "Number them on your fingers."
+    },
+    {
+     "see": "Loses it as soon as something else happens.",
+     "means": "Noise and thoughts push the list out. It is not a lack of will.",
+     "next": "Use fewer steps, and written ones."
+    },
+    {
+     "see": "Asks you to say it again.",
+     "means": "That is a good move.",
+     "next": "Say it again, and say that asking was a good idea."
+    }
+   ],
+   "safety": "Clear the floor. No running. Use a plastic cup, not glass.",
+   "values": {
+    "put the spoon in the cup, turn the book over, and stand behind the chair": "Put the spoon in the cup, turn the book over, and stand behind the chair",
+    "take the spoon out, open the book, sit under the table, and clap once": "Take the spoon out, open the book, sit under the table, and clap once",
+    "bring me the cup, close the book, touch the door, and sit down": "Bring me the cup, close the book, touch the door, and sit down",
+    "touch the wall, lay the pencil on the book, and turn the cup upside down": "Touch the wall, lay the pencil on the book, and turn the cup upside down",
+    "pick up the pencil, knock on the table, turn the cup back, and hum": "Pick up the pencil, knock on the table, turn the cup back, and hum",
+    "put the pencil in the cup, open the book, walk around the chair, and say done": "Put the pencil in the cup, open the book, walk around the chair, and say \"done\""
+   }
+  },
+  "directions-for-somebody-who-is-not-here": {
+   "title": "Write the steps",
+   "materials": "Paper, a pencil and what the job needs.",
+   "setup": "The job is {job}. The reader is somebody who does not know your home.",
+   "say": "\"Write numbered steps, with one thing in each.\" Then somebody does exactly what is written, and no more. For a way outside, follow it with a finger on a drawing. Your child only marks where it goes wrong, mends the steps and tries again. Ask, \"What did you know that the reader did not?\"",
+   "watch": [
+    {
+     "see": "Mends the step and not the reader.",
+     "means": "Your child may see it from the reader's side.",
+     "next": "Send it to somebody and hear how it went."
+    },
+    {
+     "see": "Says, \"You know what I mean.\"",
+     "means": "Your child has it clear in their own mind.",
+     "next": "Say, \"I do. Would a visitor?\""
+    },
+    {
+     "see": "Writes everything in one long sentence.",
+     "means": "All the steps are in there.",
+     "next": "Cut it into strips, with one step on each."
+    },
+    {
+     "see": "Leaves out how much or which way.",
+     "means": "That is the most common gap.",
+     "next": "Ask, \"How many? Which side?\""
+    }
+   ],
+   "safety": "No steps for a stove, knives, medicine or electricity. Put no full name or address on a paper that leaves your home."
+  }
+ },
+ "lines": {
+  "miss": "You are somewhere new and somebody says this. Is something missing? Tap one. Then tap the check mark.",
+  "miss.c": "It says which thing, where and how much, as far as needed.",
+  "miss.w": "You cannot tell which one or where. Ask before you start.",
+  "miss.m": "You know what to do, but not how much or how long. Ask.",
+  "small.box": "What do you do first? Tap one. Then tap the check mark.",
+  "small.stars": "How many stars do you color? Tap one. Then tap the check mark.",
+  "small.salt": "What do you do first? Tap one. Then tap the check mark.",
+  "small.door": "Where do you start to count the doors? Tap one. Then tap the check mark.",
+  "small.plant": "What do you do today? Tap one. Then tap the check mark.",
+  "small.read-all": "What is on your paper at the end? Tap one. Then tap the check mark.",
+  "small.boots": "What do you do first? Tap one. Then tap the check mark.",
+  "small.copy": "How many lines do you copy? Tap one. Then tap the check mark.",
+  "small.gate": "What do you do first? Tap one. Then tap the check mark.",
+  "small.knock": "Do you leave the box by the door? Tap one. Then tap the check mark.",
+  "small.box.why": "The word before turns it around. The key goes in first.",
+  "small.stars.why": "Except leaves one out. Five take away one is four.",
+  "small.salt.why": "The stirring comes after the salt.",
+  "small.door.why": "The words after the stairs tell where the counting starts.",
+  "small.plant.why": "Only if the soil is dry. It is damp, so there is nothing to do.",
+  "small.read-all.why": "Step 3 changes the rest. That is why you read it all first.",
+  "small.boots.why": "The words but first put the socks before the boots.",
+  "small.copy.why": "One line is left out, so four are left.",
+  "small.gate.why": "Until means wait. The leash comes before the gate.",
+  "small.knock.why": "You leave it only if nobody comes. Somebody did come."
+ },
+ "words": {
+  "I do not water it.": "I do not water it today."
+ }
+}

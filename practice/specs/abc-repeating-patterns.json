@@ -1,0 +1,353 @@
+{
+ "topic": "abc-repeating-patterns",
+ "understand": {
+  "three": "three different things in a fixed order, then the same three again",
+  "order-counts": "the same three things in another order do not match",
+  "goes-on": "after the third comes the first again; a row can stop anywhere",
+  "any-stuff": "the same pattern can be made of moves or sounds"
+ },
+ "can": {
+  "gap": {
+   "claim": "recognize",
+   "does": "says which thing is hidden in the row"
+  },
+  "next": {
+   "claim": "recognize",
+   "does": "picks what comes next, also when the row stops partway through a group"
+  },
+  "change": {
+   "claim": "produce",
+   "does": "turns a two-part pattern into a three-part one"
+  },
+  "order": {
+   "claim": "explain",
+   "does": "finds the group whose order is different, and mends it"
+  },
+  "translate": {
+   "claim": "transfer",
+   "does": "makes the same three-part pattern with own moves or sounds"
+  }
+ },
+ "errors": {
+  "repeats-the-last": {
+   "looks": "picks the thing already at the end",
+   "suggests": "may be copying what was seen last",
+   "next": "say the row aloud from the start, leave a pause for the next word"
+  },
+  "takes-turns": {
+   "looks": "picks the one before the last",
+   "suggests": "may be treating it as two things that take turns",
+   "next": "say the three names as one group, with a pause after each group"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-hidden",
+   "can": "gap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "fifth",
+      "sixth",
+      "seventh"
+     ]
+    },
+    "rows": [
+     {
+      "a": "spoon",
+      "b": "cup",
+      "c": "block"
+     },
+     {
+      "a": "sock",
+      "b": "block",
+      "c": "spoon"
+     },
+     {
+      "a": "paper circle",
+      "b": "paper square",
+      "c": "paper triangle"
+     },
+     {
+      "a": "leaf",
+      "b": "big stone",
+      "c": "stick"
+     }
+    ]
+   },
+   "materials": "3 of each kind: {a}, {b}, {c} | a box or a sheet of paper folded like a tent, big enough to hide one thing",
+   "setup": "row of nine, a hand's width apart: {a}, {b}, {c}, three times | child sits on the same side as adult | child looks, then closes eyes | adult hides the {place} thing, counting from the left",
+   "ask": "ask: what is hidden? how do you know? | then look | answer: fourth and seventh are {a}, fifth and eighth are {b}, sixth is {c}",
+   "watch": [
+    {
+     "see": "names it, says what comes before or after it",
+     "means": "may be using the part that repeats",
+     "next": "child hides one for adult"
+    },
+    {
+     "see": "says the whole row from the start to find it",
+     "means": "a good way to find it",
+     "next": "start from the group just before the hidden one"
+    },
+    {
+     "see": "names a thing right next to the hidden one",
+     "means": "may expect two things to take turns",
+     "next": "push the row into three groups, look at one whole group"
+    },
+    {
+     "see": "remembers it from looking",
+     "means": "a fair way | memory, not the pattern",
+     "next": "make a new row while child looks away, then hide one"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | things from outdoors: wash hands after"
+  },
+  {
+   "id": "add-a-third",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "spoon",
+      "b": "cup",
+      "c": "block"
+     },
+     {
+      "a": "sock",
+      "b": "block",
+      "c": "spoon"
+     },
+     {
+      "a": "paper circle",
+      "b": "paper square",
+      "c": "paper triangle"
+     },
+     {
+      "a": "leaf",
+      "b": "big stone",
+      "c": "stick"
+     }
+    ]
+   },
+   "materials": "4 of each kind: {a}, {b}, {c}",
+   "setup": "row of six with gaps: {a}, {b}, {a}, {b}, {a}, {b} | all of kind {c} in a pile beside it, with one {a} and one {b}",
+   "ask": "say the row together | say: now make it go {a}, {b}, {c}, all the way along | then: what would come after that? | answer: one {c} after every {b}; then {a} again",
+   "watch": [
+    {
+     "see": "puts one {c} after every {b}, then goes on with {a}",
+     "means": "may hold the group of three in mind",
+     "next": "choose a different third thing for a new row"
+    },
+    {
+     "see": "puts all of kind {c} at the end",
+     "means": "may be adding, not changing every group",
+     "next": "slide out one {a} and {b}, ask what is missing in this group"
+    },
+    {
+     "see": "puts a {c} after everything",
+     "means": "made another pattern | not the one asked for",
+     "next": "say that row aloud, then say {a}, {b}, {c}; listen for the difference"
+    },
+    {
+     "see": "mends one group, then stops",
+     "means": "may need one group at a time",
+     "next": "point to the next {b}, say {a}, {b}, and wait"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | things from outdoors: wash hands after"
+  },
+  {
+   "id": "one-group-is-different",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "odd": [
+      "first",
+      "second",
+      "third"
+     ]
+    },
+    "rows": [
+     {
+      "a": "spoon",
+      "b": "cup",
+      "c": "block"
+     },
+     {
+      "a": "sock",
+      "b": "block",
+      "c": "spoon"
+     },
+     {
+      "a": "paper circle",
+      "b": "paper square",
+      "c": "paper triangle"
+     },
+     {
+      "a": "leaf",
+      "b": "big stone",
+      "c": "stick"
+     }
+    ]
+   },
+   "materials": "3 of each kind: {a}, {b}, {c}",
+   "setup": "three small groups with spaces between, each set out left to right as child sees it | {odd} group: {a}, {c}, {b} | other two groups: {a}, {b}, {c}",
+   "ask": "ask: which group does not go like the others? | ask child to make it match | push the groups together and say the whole row | answer: the {odd} group; {c} and {b} change places",
+   "watch": [
+    {
+     "see": "finds the {odd} group, swaps two things",
+     "means": "may know that order is part of the pattern",
+     "next": "adult looks away while child mixes up a group"
+    },
+    {
+     "see": "says they are all the same",
+     "means": "may be looking at which things, not at their order | true in that way",
+     "next": "touch and say each group aloud, one after the other"
+    },
+    {
+     "see": "finds it, moves things about without a match",
+     "means": "may see it before being able to mend it",
+     "next": "build a matching group right under a good one"
+    },
+    {
+     "see": "changes the other two to match the {odd} one",
+     "means": "a good answer too: now all three go the same way",
+     "next": "say the new row aloud together"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | things from outdoors: wash hands after"
+  },
+  {
+   "id": "make-it-move",
+   "can": "translate",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "kind": [
+      "moves with the arms",
+      "moves with the feet",
+      "animal sounds"
+     ]
+    },
+    "rows": [
+     {
+      "a": "spoon",
+      "b": "cup",
+      "c": "block"
+     },
+     {
+      "a": "sock",
+      "b": "block",
+      "c": "spoon"
+     },
+     {
+      "a": "paper circle",
+      "b": "paper square",
+      "c": "paper triangle"
+     },
+     {
+      "a": "leaf",
+      "b": "big stone",
+      "c": "stick"
+     }
+    ]
+   },
+   "materials": "2 of each kind: {a}, {b}, {c}",
+   "setup": "row of six: {a}, {b}, {c}, {a}, {b}, {c}",
+   "ask": "ask child to choose {kind}, one for each kind of thing | say: do the row that way | then: keep going when the row has ended | right: three different ones, always in the same order",
+   "watch": [
+    {
+     "see": "does all three in order, goes on past the end",
+     "means": "may see the pattern apart from the things",
+     "next": "take the row away, choose three new ones"
+    },
+    {
+     "see": "uses two and lets them take turns",
+     "means": "may be falling back on the easier pattern",
+     "next": "go slowly, touch each thing as you do its part"
+    },
+    {
+     "see": "stops at the end of the row",
+     "means": "may think the pattern ends with the row",
+     "next": "ask: if there were one more thing, which would it be?"
+    },
+    {
+     "see": "forgets which one goes with which thing",
+     "means": "three may be a lot to hold",
+     "next": "choose easier ones, or start with the first two"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | things from outdoors: wash hands after | clear floor, non-slip feet"
+  },
+  {
+   "id": "what-comes-next",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "nextOne",
+   "params": {
+    "units": [
+     [
+      "star",
+      "shoe",
+      "fish"
+     ],
+     [
+      "apple",
+      "bird",
+      "key"
+     ],
+     [
+      "bell",
+      "leaf",
+      "cup"
+     ],
+     [
+      "sock",
+      "moon",
+      "tree"
+     ],
+     [
+      "snail",
+      "heart",
+      "drum"
+     ],
+     [
+      "hat",
+      "banana",
+      "block"
+     ]
+    ]
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "copying a row that stays in view": "can be done one thing at a time without the pattern",
+  "patterns where only the color changes": "some children see colors differently",
+  "naming patterns with letters, and AAB or ABB": "later topics",
+  "the ninth or twentieth thing by dividing": "belongs with multiplication"
+ }
+}

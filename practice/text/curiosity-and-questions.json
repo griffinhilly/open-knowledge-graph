@@ -1,0 +1,163 @@
+{
+ "title": "Curiosity and questions",
+ "intro": "Your child is learning that curiosity means wanting to know, and that different questions need different ways of finding out. A big question gets easier when you cut out a part you can look at.",
+ "errors": {
+  "looks-up-what-can-be-tried": {
+   "means": "Your child may want to look up what can be tried at home. Books can seem more sure than one's own eyes.",
+   "next": "Ask, \"Could we just try it?\""
+  },
+  "tries-what-is-out-of-reach": {
+   "means": "Your child may want to try what is far away, long ago or dangerous. Trying is fun.",
+   "next": "Ask, \"Can we get there, today, safely?\""
+  },
+  "guesses-about-a-person": {
+   "means": "Your child may want to find out about a person without asking. It can feel as if one knew.",
+   "next": "Ask, \"Who knows this best?\""
+  },
+  "too-big-to-start": {
+   "means": "Your child may be picking a question too big for a day. Big questions sound better.",
+   "next": "Ask, \"Which bit of it could you look at?\""
+  },
+  "asks-for-a-liking": {
+   "means": "Your child may be picking a question about liking, or about good and bad. Such questions are easy to say.",
+   "next": "Ask, \"How would you find out who is right?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear to your child yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "how-could-you-find-out": {
+   "title": "How to find out",
+   "about": "This checks whether your child can choose a way to find out that fits the question."
+  },
+  "a-question-to-start-with": {
+   "title": "A question for today",
+   "about": "This checks whether your child can find the question that somebody could start on today."
+  },
+  "question-storm": {
+   "title": "Question storm",
+   "materials": "You need {thing}, paper, a pencil and a clock.",
+   "setup": "Put it on the table. The rule is only questions, no answers, for five minutes. You write them all down, also the silly ones.",
+   "say": "\"We take turns asking.\" When it gets quiet, wait, because the best ones often come late. Then your child marks one question that could be tried, one to look up and one that nobody may be able to answer. Ask, \"Which one shall we follow?\"",
+   "watch": [
+    {
+     "see": "Has many questions, of different kinds.",
+     "means": "Your child is moving round the thing in their mind.",
+     "next": "Ask, \"Which one surprised you?\""
+    },
+    {
+     "see": "Asks only what color it is and what it is for.",
+     "means": "The first questions are always like that.",
+     "next": "Start one for them with \"What if\", \"How come\" or \"Who first\"."
+    },
+    {
+     "see": "Starts to answer.",
+     "means": "Answers are hard to hold back.",
+     "next": "Write the answer aside and go on asking."
+    },
+    {
+     "see": "Says, \"That is boring.\"",
+     "means": "The plain thing may be a poor start.",
+     "next": "Let your child pick the thing."
+    }
+   ],
+   "safety": "{safe}",
+   "values": {
+    "you do any cutting; wash hands and keep them from the eyes": "You do any cutting. Wash hands and keep them away from the eyes.",
+    "keep skin and hair away from the teeth of the zipper": "Keep skin and hair away from the teeth of the zipper.",
+    "a key is not for the mouth or for sockets": "A key is not for the mouth or for sockets.",
+    "no matches or lighter on the table; not for chewing": "Keep matches and lighters off the table. The candle is not for chewing."
+   }
+  },
+  "follow-one-question": {
+   "title": "Follow one question",
+   "materials": "Paper, a pencil, and books, a library or a search that you do together.",
+   "setup": "Your child chooses a question about {about}. First, write down what you both think the answer is.",
+   "say": "\"Let's find out in two ways.\" You might look and read, or ask two people. Write what each one said. Ask, \"Do they agree? Who could know this best?\" Then ask, \"How sure are you now: a little, fairly or very? What is your next question?\"",
+   "watch": [
+    {
+     "see": "Changes the first answer.",
+     "means": "Your child is learning from what turns up.",
+     "next": "Say, \"That is what finding out looks like.\""
+    },
+    {
+     "see": "Takes the first page found.",
+     "means": "One source is quick.",
+     "next": "Ask, \"Who wrote it, and how do they know?\""
+    },
+    {
+     "see": "Finds nothing.",
+     "means": "The question may be too big, or the answer not known yet.",
+     "next": "Cut out a smaller part."
+    },
+    {
+     "see": "Loses interest.",
+     "means": "That is allowed.",
+     "next": "Keep the question on a list and take it up another day."
+    }
+   ],
+   "safety": "Search along with your child. No messages to people you do not know. Try nothing that is hot, sharp, electric or poisonous."
+  },
+  "ask-the-expert-at-home": {
+   "title": "Ask someone who knows",
+   "materials": "Nothing is needed.",
+   "setup": "Find a person you know who can tell about {topic}.",
+   "say": "\"Ask your first question and listen to the end. Your next question comes out of the answer, not from a list.\" Go on for at least three. The other person may skip any question. Then ask your child, \"What was new? What would you ask next time?\"",
+   "watch": [
+    {
+     "see": "Picks up a word from the answer.",
+     "means": "Your child is really listening.",
+     "next": "Ask, \"What did you want to know behind that?\""
+    },
+    {
+     "see": "Goes through their own list.",
+     "means": "A list feels like safe ground.",
+     "next": "Say, \"Leave the list. Ask about the last thing you heard.\""
+    },
+    {
+     "see": "Interrupts.",
+     "means": "Your child is eager.",
+     "next": "Let the other finish. Your child can hold up a finger as a reminder of the question."
+    },
+    {
+     "see": "Is shy.",
+     "means": "Asking takes some courage.",
+     "next": "Practice with you first, or ask by phone."
+    }
+   ],
+   "safety": "Ask only people you both know, with an adult nearby.",
+   "values": {
+    "a game they played at your age": "a game they played at your child's age"
+   }
+  }
+ },
+ "lines": {
+  "find": "What is the best first way to find out? Tap one. Then tap the check mark.",
+  "find.t": "You have the thing at home or outside, and it is safe to try.",
+  "find.b": "It is too far away, too long ago or too dangerous to try, and somebody has studied it.",
+  "find.p": "It is about what somebody likes, thinks or feels, and that person knows best.",
+  "find.r1": "Never try this one. Ask somebody who has studied mushrooms.",
+  "find.r2": "Nobody goes near lightning to try. Scientists have measured it.",
+  "find.r3": "Only Leo knows. Ask kindly, and Leo may say no to telling.",
+  "start.ants": "Which question could you start on today? Tap one. Then tap the check mark.",
+  "start.ants.why": "You can follow the line with your eyes.",
+  "start.bread": "Which question could you start on today? Tap one. Then tap the check mark.",
+  "start.bread.why": "Cut and count, with a grown-up at the knife.",
+  "start.moon": "Which question could you start on today? Tap one. Then tap the check mark.",
+  "start.moon.why": "Look again tomorrow, and write down the time.",
+  "start.names": "Which question could you start on today? Tap one. Then tap the check mark.",
+  "start.names.why": "One person or one book can bring you a big step further.",
+  "start.birds": "Which question could you start on today? Tap one. Then tap the check mark.",
+  "start.birds.why": "Watch at the same time each day and make marks.",
+  "start.song": "Which question could you start on today? Tap one. Then tap the check mark.",
+  "start.song.why": "You can sing it and find the line.",
+  "start.stairs": "Which question could you start on today? Tap one. Then tap the check mark.",
+  "start.stairs.why": "Sit down and watch a clock. Walk on the stairs, do not race.",
+  "start.ice": "Which question could you start on today? Tap one. Then tap the check mark.",
+  "start.ice.why": "Take a small piece in a cup and look every five minutes. Stay off ice on ponds.",
+  "start.word": "Which question could you start on today? Tap one. Then tap the check mark.",
+  "start.word.why": "Ask Grandpa. He is right there."
+ }
+}

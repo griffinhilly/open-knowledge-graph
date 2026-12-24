@@ -1,0 +1,17 @@
+{
+ "id": "measuring-length-with-ruler-2nd-grade",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"The pencil is 6 units long, not 7 — measurement should start at 0, so starting at 1 adds one extra unit to the reading\"",
+   "new": "    - \"It is 6 units, not 7: starting at 1 adds one too many\"",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"No — centimeters are smaller units than inches, so more of them are needed to cover the same length; both measurements describe the same physical length and can both be correct\"",
+   "new": "    - \"No — centimeters are smaller than inches, so it takes more of them\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

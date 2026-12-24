@@ -1,0 +1,591 @@
+{
+ "topic": "pure-substances-and-mixtures",
+ "understand": {
+  "pure": "in science a pure substance is one single stuff all through",
+  "mix": "a mixture is two or more stuffs together; each is still there",
+  "hidden": "some mixtures look like one thing: air, salt water, brass, milk",
+  "word": "pure on a food label means nothing was added; pure orange juice is still a mixture",
+  "apart": "a mixture can be taken apart by picking, sieving, filtering, or letting water dry up",
+  "weight": "what dissolves is still there and still counts in the weight",
+  "change": "some things do not only mix when they meet but make something new: baking soda and vinegar make a gas",
+  "safe": "nobody tastes to find out; nobody mixes cleaners"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells pure substances from mixtures, also hidden ones"
+  },
+  "explain": {
+   "claim": "explain",
+   "does": "explains dissolving, taking apart and safe tests"
+  },
+  "apart": {
+   "claim": "produce",
+   "does": "plans and carries out a way to part a mixture"
+  },
+  "left": {
+   "claim": "explain",
+   "does": "finds what was hidden in clear water without tasting"
+  },
+  "label": {
+   "claim": "transfer",
+   "does": "compares the shop word pure with the science word"
+  }
+ },
+ "errors": {
+  "made-means-mixed": {
+   "looks": "takes a pure thing for a mixture because it is a powder, or comes from a factory",
+   "suggests": "many things from a shop are mixtures",
+   "next": "ask: is it one stuff all through?"
+  },
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "looks-like-one": {
+   "looks": "takes an even-looking mixture for one stuff",
+   "suggests": "nothing shows that there is more in it",
+   "next": "ask: what is left when the water dries up?"
+  },
+  "pure-means-natural": {
+   "looks": "takes pure for natural, clean or good",
+   "suggests": "that is the word on food packages",
+   "next": "ask: how many different stuffs are in it?"
+  },
+  "wrong-group": {
+   "looks": "puts it in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "ask: what made you choose that one?"
+  },
+  "gone-when-dissolved": {
+   "looks": "says the salt or sugar is gone, or weighs nothing",
+   "suggests": "it cannot be seen any more",
+   "next": "let a spoonful of the water dry on a dark plate"
+  },
+  "tastes-to-find-out": {
+   "looks": "would taste or sniff something unknown, or mix cleaners",
+   "suggests": "food is tasted all the time",
+   "next": "say: in science nobody tastes; an unknown stuff can poison"
+  },
+  "wrong-way-apart": {
+   "looks": "picks a way that cannot part these two",
+   "suggests": "the ways are new",
+   "next": "ask: in what do the two differ: size, floating, dissolving?"
+  },
+  "mixing-makes-new": {
+   "looks": "says mixing always makes a new stuff, or never does",
+   "suggests": "both happen",
+   "next": "ask: can you get the first things back? did something new come, such as bubbles?"
+  }
+ },
+ "lines": {
+  "pure": "in science: is it one pure stuff or a mixture?",
+  "pure.p": "it is one single stuff all through",
+  "pure.m": "there are two or more stuffs in it, even if you cannot see them",
+  "pure.r1": "all else has been taken out of it: only water is left",
+  "pure.r2": "every grain is the same stuff",
+  "pure.r3": "one white powder, one stuff; baking powder is a mixture",
+  "pure.r10": "ice is water that is frozen, and nothing else is in it",
+  "pure.r12": "it is mostly nitrogen and oxygen, with a few other gases",
+  "pure.r13": "there are salts in it",
+  "pure.r14": "nothing was added, but juice holds water, sugar, acids and more",
+  "pure.r15": "it holds water, fat, sugar, protein and more",
+  "pure.r16": "it holds several sugars, some water and more",
+  "pure.r17": "a little of the minerals from the ground is in it; that is fine to drink",
+  "pure.r18": "two metals mixed while melted: that is called an alloy",
+  "pure.r20": "it is mostly water with an acid in it",
+  "pure.r21": "water, sugars and more",
+  "mix.salt": "where is the salt?",
+  "mix.salt.why": "let the water dry up, and the salt is there again",
+  "mix.weigh": "what does it weigh now?",
+  "mix.weigh.why": "nothing has left the cup",
+  "mix.label": "what does the word tell you here?",
+  "mix.label.why": "the shop and the science book use the word in two ways",
+  "mix.jar": "how can you find out safely?",
+  "mix.jar.why": "a clear liquid can be a poison; a grown-up gets rid of a jar that nobody knows",
+  "mix.cleaners": "what is right?",
+  "mix.cleaners.why": "some cleaners make a poison gas together",
+  "mix.sand": "how do you get the sand out?",
+  "mix.sand.why": "water runs through the paper, and the grains are too big",
+  "mix.sea": "what works?",
+  "mix.sea.why": "dissolved salt slips through paper with the water; when the water leaves, the salt stays",
+  "mix.fizz": "what has happened?",
+  "mix.fizz.why": "the bubbles are a gas that was in neither cup before; that is more than mixing",
+  "mix.trail": "what has happened to the nuts?",
+  "mix.trail.why": "in a mixture each part stays what it is, and you can pick it out",
+  "mix.strong": "how can both be lemonade?",
+  "mix.strong.why": "that is why mixtures taste strong or weak; a pure stuff is always the same",
+  "mix.ice": "is there more than one stuff now?",
+  "mix.ice.why": "it melts, and it is water again",
+  "mix.rice": "what is the quickest way to part them?",
+  "mix.rice.why": "they differ in size, so use the size"
+ },
+ "tasks": [
+  {
+   "id": "one-stuff-or-more",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "pure",
+    "groups": {
+     "p": "one pure stuff",
+     "m": "a mixture"
+    },
+    "items": [
+     {
+      "t": "Distilled water",
+      "g": "p",
+      "e": {
+       "m": "made-means-mixed"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "White table sugar",
+      "g": "p",
+      "e": {
+       "m": "made-means-mixed"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Baking soda",
+      "g": "p",
+      "e": {
+       "m": "made-means-mixed"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A bar of pure gold",
+      "g": "p"
+     },
+     {
+      "t": "The helium in a full tank",
+      "g": "p",
+      "e": {
+       "m": "other-guess"
+      }
+     },
+     {
+      "t": "A clear diamond",
+      "g": "p"
+     },
+     {
+      "t": "A wire of pure copper",
+      "g": "p"
+     },
+     {
+      "t": "Oxygen in a hospital tank",
+      "g": "p",
+      "e": {
+       "m": "other-guess"
+      }
+     },
+     {
+      "t": "A lump of pure iron",
+      "g": "p"
+     },
+     {
+      "t": "An ice cube made of distilled water",
+      "g": "p",
+      "e": {
+       "m": "other-guess"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A bar of pure silver",
+      "g": "p"
+     },
+     {
+      "t": "The air in a room",
+      "g": "m",
+      "e": {
+       "p": "looks-like-one"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Sea water",
+      "g": "m",
+      "e": {
+       "p": "looks-like-one"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "100% pure orange juice",
+      "g": "m",
+      "e": {
+       "p": "pure-means-natural"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Pure milk from one cow",
+      "g": "m",
+      "e": {
+       "p": "pure-means-natural"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Pure honey from the farm",
+      "g": "m",
+      "e": {
+       "p": "pure-means-natural"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Tap water",
+      "g": "m",
+      "e": {
+       "p": "looks-like-one"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Brass, melted from copper and zinc",
+      "g": "m",
+      "e": {
+       "p": "looks-like-one"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Garden soil",
+      "g": "m"
+     },
+     {
+      "t": "Vinegar",
+      "g": "m",
+      "e": {
+       "p": "looks-like-one"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Pure, clear apple juice",
+      "g": "m",
+      "e": {
+       "p": "pure-means-natural"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Concrete",
+      "g": "m"
+     },
+     {
+      "t": "Pure spring water in a bottle",
+      "g": "m",
+      "e": {
+       "p": "pure-means-natural"
+      },
+      "w": "r17"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "mix-and-unmix",
+   "can": "explain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "mix",
+    "items": [
+     {
+      "id": "salt",
+      "show": "You stir salt into water until you see none of it.",
+      "a": "In the water, in bits too small to see",
+      "no": {
+       "It has turned into water, like the rest.": "gone-when-dissolved",
+       "It is gone for good.": "gone-when-dissolved"
+      }
+     },
+     {
+      "id": "weigh",
+      "show": "100 grams of water and 10 grams of sugar are stirred until the water is clear.",
+      "a": "110 grams",
+      "no": {
+       "100 grams": "gone-when-dissolved",
+       "90 grams": "other-guess"
+      }
+     },
+     {
+      "id": "label",
+      "show": "A carton says: pure orange juice.",
+      "a": "Nothing was added.",
+      "no": {
+       "It is one single stuff.": "pure-means-natural",
+       "It is good for everybody.": "pure-means-natural"
+      }
+     },
+     {
+      "id": "jar",
+      "show": "Two jars of clear liquid stand on a shelf without a label. One may be salt water.",
+      "a": "Leave it closed and ask a grown-up.",
+      "no": {
+       "Taste one tiny drop of each.": "tastes-to-find-out",
+       "Put your nose into each jar.": "tastes-to-find-out"
+      }
+     },
+     {
+      "id": "cleaners",
+      "show": "A bathroom has two bottles of cleaner. Somebody says: both together must clean twice as well.",
+      "a": "Never mix them, not even a little.",
+      "no": {
+       "Mix a little of each.": "tastes-to-find-out",
+       "Mix them near an open window.": "tastes-to-find-out"
+      }
+     },
+     {
+      "id": "sand",
+      "show": "Sand has got into a cup of water.",
+      "a": "Pour it through a coffee filter.",
+      "no": {
+       "Let the sand dissolve.": "wrong-way-apart",
+       "Stir until it is gone.": "wrong-way-apart"
+      }
+     },
+     {
+      "id": "sea",
+      "show": "You want the salt out of sea water.",
+      "a": "Let the water dry up.",
+      "no": {
+       "Pour it through a paper filter.": "wrong-way-apart",
+       "Use tweezers.": "wrong-way-apart"
+      }
+     },
+     {
+      "id": "fizz",
+      "show": "You put vinegar on baking soda. It foams, and a gas comes out.",
+      "a": "Something new was made.",
+      "no": {
+       "The two only got mixed, like sand and salt.": "mixing-makes-new",
+       "The vinegar boiled.": "other-guess"
+      }
+     },
+     {
+      "id": "trail",
+      "show": "You pour nuts, raisins and seeds into one bowl.",
+      "a": "Nothing: they are still nuts.",
+      "no": {
+       "They have become a new stuff.": "mixing-makes-new",
+       "They are pure now.": "pure-means-natural"
+      }
+     },
+     {
+      "id": "strong",
+      "show": "One lemonade has much lemon in it, one has little.",
+      "a": "Mixtures may have more or less of a part.",
+      "no": {
+       "One of them is pure.": "pure-means-natural",
+       "Only one of them is a mixture, the strong one.": "other-guess"
+      }
+     },
+     {
+      "id": "ice",
+      "show": "Distilled water is frozen and becomes ice.",
+      "a": "No, only water",
+      "no": {
+       "Yes, ice is a new stuff.": "mixing-makes-new",
+       "Yes, water and cold.": "other-guess"
+      }
+     },
+     {
+      "id": "rice",
+      "show": "Dry rice and dry beans have got mixed up.",
+      "a": "A sieve with middle-sized holes",
+      "no": {
+       "Water, until the rice dissolves": "wrong-way-apart",
+       "A paper filter": "wrong-way-apart"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "take-it-apart",
+   "can": "apart",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mix": "a spoon of salt and a spoon of clean sand",
+      "way": "stir into a cup of water: the salt dissolves, the sand does not; pour it through a coffee filter; dry the sand on paper; let the water dry up in a flat dish by a window, a few days",
+      "ans": "salt dissolves and sand does not"
+     },
+     {
+      "mix": "a spoon of dry rice and a spoon of salt",
+      "way": "shake it in a sieve over a plate: the salt falls through",
+      "ans": "the grains have different sizes"
+     },
+     {
+      "mix": "a spoon of dry beans and a few dry leaves or bits of paper",
+      "way": "blow softly over a tray, or put it all in water: beans sink, leaves or paper float at first",
+      "ans": "one is much lighter for its size"
+     }
+    ]
+   },
+   "materials": "{mix} | a cup, a spoon, a sieve, a coffee filter, water, plates, whatever child asks for",
+   "setup": "mix them well in a cup",
+   "ask": "say: I want both back, each one alone. how? | ask first: in what do the two differ? | child makes a plan and does it | one way: {way} | answer: {ans} | ask: did either of them change when it was in the mixture? | ask: is there a mixture that you could not take apart like this?",
+   "watch": [
+    {
+     "see": "starts from a difference between the two",
+     "means": "the way a chemist plans",
+     "next": "mix three things and ask for all of them back"
+    },
+    {
+     "see": "starts to pick the grains out one by one",
+     "means": "it does work",
+     "next": "ask: and if it were a whole bucket?"
+    },
+    {
+     "see": "pours the salty water away",
+     "means": "the salt seems to be gone",
+     "next": "ask: where did the salt go? how could we show it?"
+    },
+    {
+     "see": "gets some of it, not all",
+     "means": "that happens in every lab",
+     "next": "ask: how clean is it? what would you do next?"
+    }
+   ],
+   "safety": "stay beside child at the water; empty every tub, bowl and cup at once after | never leave the water standing alone: a small child can drown even in a little water | wipe the wet floor | no stove or other heat: the water dries up by itself | nobody tastes, also not the salt that comes out: it has been in sand and filters | beans, rice: choking risk for a child under 3 or one who mouths things; no bean in nose or ear: it swells, do not poke, get medical help at once | sand not from near old painted walls, busy roads or places cats use; wash hands | keep salt from small children and pets | blow away from faces"
+  },
+  {
+   "id": "what-the-drop-leaves",
+   "can": "left",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "water with a spoon of salt stirred in",
+      "r": "a white crust or little shiny cubes"
+     },
+     {
+      "a": "water with a spoon of sugar stirred in",
+      "r": "a clear, sticky spot; it takes longer"
+     },
+     {
+      "a": "tap water",
+      "r": "often a thin pale ring from the minerals, or nothing you can see"
+     }
+    ]
+   },
+   "materials": "a dark plate or a dark plastic lid | {a} | distilled water from a bottle; if the other cup holds salt or sugar, tap water will do | two clean spoons",
+   "setup": "you make the water ready so that child does not see which cup is which; mark the empty cups A and B underneath, then fill them",
+   "ask": "say: they look alike, and nobody tastes | put one teaspoon of each on the plate, far apart; draw which is which; leave it by a warm window until it is dry: one to three days | ask before: what will be left of each? | when it is dry, look with a flashlight from the side | usual result with {a}: {r}; with distilled water nothing you can see | ask: which one was the mixture? where was it before?",
+   "watch": [
+    {
+     "see": "says it was in there all the time",
+     "means": "has the idea of dissolved",
+     "next": "ask: would the cup with it have been heavier?"
+    },
+    {
+     "see": "wants to taste to be sure",
+     "means": "it would be quick",
+     "next": "say: here we know what is in it, and still the rule is no tasting: the next jar could be anything"
+    },
+    {
+     "see": "sees a ring from the plain water too",
+     "means": "tap water has minerals in it",
+     "next": "ask: what does that tell you about tap water?"
+    },
+    {
+     "see": "says the water turned into salt",
+     "means": "the salt came as the water went",
+     "next": "ask: why did the other spoonful leave none?"
+    }
+   ],
+   "safety": "nobody tastes or drinks from the cups; pour them away after | salt water kept from small children and pets | a plate away from the edge | wash the plate well before food goes on it"
+  },
+  {
+   "id": "label-detective",
+   "can": "label",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "food": "a carton of juice, or a picture of its label"
+     },
+     {
+      "food": "a jar of honey, or a picture of its label"
+     },
+     {
+      "food": "a carton of milk, or a picture of its label"
+     },
+     {
+      "food": "a bag of sugar and a bag of flour, or pictures of their labels"
+     }
+    ]
+   },
+   "materials": "{food} | paper and pencil",
+   "setup": "read the front first: which words are there to make you like it?",
+   "ask": "ask: would a scientist call this one pure stuff? | look at the back: list of ingredients, sugars, fat, protein, water | ask: how many different stuffs can you count? | answer: nearly all food is a mixture; white sugar is one of the few single stuffs in the kitchen | ask: what does the shop mean by pure? what does a scientist mean? | child writes a label that both could sign",
+   "watch": [
+    {
+     "see": "says that the shop is not lying, it only means something else",
+     "means": "sees that a word has two uses",
+     "next": "ask for another word like that, such as weight or work"
+    },
+    {
+     "see": "says pure means healthy",
+     "means": "that is how it is used in ads",
+     "next": "ask: is pure copper healthy to eat?"
+    },
+    {
+     "see": "says there is one ingredient, so it is pure",
+     "means": "a sharp reading: one plant or animal, and still many stuffs",
+     "next": "ask: what is left when milk or juice dries up?"
+    },
+    {
+     "see": "cannot read the small print",
+     "means": "it is tiny",
+     "next": "you read, child counts"
+    }
+   ],
+   "safety": "food packages only, no cleaners or medicines | never mix cleaning products, not even two of them for a test: bleach with an acid such as vinegar, with ammonia or with another cleaner makes poison gas; fumes, stinging eyes or a cough: everyone out to fresh air at once, then Poison Help 1-800-222-1222, or 911 if breathing is hard"
+  }
+ ],
+ "left_out": {
+  "elements and compounds": "later",
+  "strong and weak solutions with numbers": "later"
+ },
+ "sources": [
+  "https://edu.rsc.org/cpd/mixtures-and-solutions/3008735.article",
+  "https://edu.rsc.org/feature/a-question-of-substances/3009905.article",
+  "https://portal.ct.gov/-/media/sde/science/safety/scisaf_cal.pdf",
+  "https://www.cdc.gov/hygiene/about/cleaning-and-disinfecting-with-bleach.html (opened by an earlier checker, see SAFETY-FACTS)"
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "topic": "what-is-weather",
+ "understand": {
+  "now": "weather = what the sky and air are doing now, in this place",
+  "parts": "sun or cloud, wind or still air, warm or cold, wet or dry | several at once",
+  "calm": "a calm, dry day is weather too",
+  "changes": "weather can change, sometimes within a day"
+ },
+ "can": {
+  "report": {"claim": "produce", "does": "tells or shows two or more things about the weather now"},
+  "changed": {"claim": "explain", "does": "says what is the same and what is different from an earlier look"},
+  "wind": {"claim": "explain", "does": "shows how to know whether the air is moving"},
+  "use": {"claim": "recognize", "does": "picks the thing that helps in a described kind of weather"},
+  "dress": {"claim": "transfer", "does": "chooses clothes for a day with two kinds of weather at once, and gives a reason"}
+ },
+ "errors": {
+  "other-weather": {"looks": "picks something for a different kind of weather", "suggests": "may not yet link this weather to what helps", "next": "before going out, say the weather and the reason: it is wet, so boots"},
+  "not-for-weather": {"looks": "picks something that has nothing to do with weather", "suggests": "may be guessing, or may not have followed the question", "next": "look out of the window first, then choose one thing to wear"}
+ },
+ "tasks": [
+  {"id": "weather-report", "can": "report", "mode": "DO", "judge": "adult", "medium": "adult", "level": 1, "gen": "adultCard",
+   "params": {"slots": {"first": ["the sky", "the air on your face", "the ground", "the trees or flags"], "way": ["say it like a person on TV", "tell it to a toy", "show it with your arms and face"]}},
+   "materials": "none", "setup": "step outside, or open a window with adult beside it",
+   "ask": "ask child to notice {first} | ask: what is the weather doing? what else? | then: {way}",
+   "watch": [
+    {"see": "gives two or more, such as cloudy and cold", "means": "may know that weather has several parts", "next": "ask about the part not named: wind? wet or dry?"},
+    {"see": "gives one", "means": "a good start", "next": "name that one back, then ask about the sky or the air"},
+    {"see": "says there is no weather today", "means": "weather may mean rain or storms for now", "next": "say calm and dry is weather too"},
+    {"see": "says nice or bad", "means": "tells a feeling about it | rain is good for some", "next": "ask what makes it nice or bad"}],
+   "safety": "never look straight at the sun, even with sunglasses | go indoors for thunder or lightning | open window: opened less than 4 inches or with a guard; a screen does not stop a fall; adult holds child, no climbing"},
+  {"id": "same-spot-later", "can": "changed", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"rows": [{"start": "in the morning", "later": "late in the afternoon of the same day", "when": "this morning"}, {"start": "at any time today", "later": "at the same time tomorrow", "when": "yesterday"}, {"start": "before lunch", "later": "after lunch", "when": "before lunch"}], "slots": {"keep": ["a drawing", "a photo", "a few words written down"]}},
+   "materials": "what is needed for {keep}", "setup": "two looks, both by daylight | first look, {start}: look out together and keep {keep} | second look, {later}: go back to the same spot, then ask",
+   "ask": "at the second look, ask: what is the same as {when}? what is different? | look at {keep} if child does not remember | nothing changed is also an answer",
+   "watch": [
+    {"see": "names something that changed, or says it stayed", "means": "is comparing two times", "next": "ask: what might it do next? then look and see"},
+    {"see": "talks about people or cars", "means": "sees the scene, not yet the weather", "next": "point up: and the sky?"},
+    {"see": "tells only about now", "means": "the earlier look may be hard to remember", "next": "look at {keep} together, then out again"},
+    {"see": "guesses with no look", "means": "may be in a hurry", "next": "go and look together"}],
+   "safety": "never look straight at the sun, even with sunglasses | window: closed or guarded, no climbing"},
+  {"id": "is-the-air-moving", "can": "wind", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"slots": {"tester": ["a strip of paper", "a wet finger", "a thin scarf", "a thread of wool"], "place": ["by a wall", "in the open", "at a corner of a building"]}},
+   "materials": "{tester}", "setup": "go outdoors, {place}",
+   "ask": "ask: how could {tester} show us if there is wind? try it | then: what else here shows it? | still air is a fine result",
+   "watch": [
+    {"see": "holds it up and watches or feels", "means": "may know that wind is felt and seen by what it does", "next": "try another place: more wind or less?"},
+    {"see": "waves or blows it", "means": "makes own wind", "next": "ask: now hold still. what happens?"},
+    {"see": "points to trees, flags or hair", "means": "uses signs of wind around", "next": "ask if it is a little wind or a lot"},
+    {"see": "says wind is when it is cold", "means": "wind and cold often come together", "next": "on a warm windy day, feel that wind can be warm"}],
+   "safety": "streets: hold hands, do not run after things that blow away | scarf or wool: hold it, never around the neck; adult keeps it after"},
+  {"id": "what-helps", "can": "use", "mode": "CHECK", "judge": "screen", "medium": "screen", "level": 2, "gen": "pickOne",
+   "params": {"sets": [{"id": "stay-dry", "yes": ["umbrella"], "no": {"sunglasses": "other-weather", "spoon": "not-for-weather", "key": "not-for-weather", "clock": "not-for-weather"}},
+     {"id": "stay-warm", "yes": ["mittens", "scarf"], "no": {"sunglasses": "other-weather", "umbrella": "other-weather", "spoon": "not-for-weather", "bell": "not-for-weather", "ball": "not-for-weather"}},
+     {"id": "bright-eyes", "yes": ["sunglasses"], "no": {"mittens": "other-weather", "scarf": "other-weather", "key": "not-for-weather", "drum": "not-for-weather", "cup": "not-for-weather"}}]}, "items": 8},
+  {"id": "dress-the-toy", "can": "dress", "mode": "DO", "judge": "adult", "medium": "adult", "level": 3, "gen": "adultCard",
+   "params": {"slots": {"a": ["cold", "warm"], "b": ["very windy", "raining", "bright and sunny"], "toy": ["a soft toy", "a doll", "the adult"]}},
+   "materials": "{toy} | a pile of clothes: hat, socks, thin shirt, thick sweater, coat, scarf, sunglasses, umbrella", "setup": "the pile on the floor",
+   "ask": "say: in our story it is {a} and {b} outside | ask child to dress {toy} to go out | ask: why that one? | many choices are right; the reason counts",
+   "watch": [
+    {"see": "choices fit both parts, with a reason", "means": "may hold two kinds of weather in mind", "next": "change one part, ask what to swap"},
+    {"see": "choices fit one part only", "means": "two at once is harder", "next": "say both parts again: {a}, and {b} too"},
+    {"see": "puts on favorite clothes", "means": "is dressing up | fine", "next": "ask what the weather might do to {toy}"},
+    {"see": "puts on everything", "means": "fun, or more may seem safer", "next": "ask: which one could come off?"}],
+   "safety": "scarf: loose, adult watches | umbrella: adult opens and closes it, points away from faces, or leave it closed"}
+ ],
+ "lines": {
+  "stay-dry": "it is pouring rain | which one helps you stay dry?",
+  "stay-dry.why": "an umbrella keeps the rain off",
+  "stay-warm": "it is snowing and very cold | which one helps you stay warm?",
+  "stay-warm.why": "mittens keep hands warm, a scarf keeps the neck warm",
+  "bright-eyes": "the sun is so bright it is hard to see | which one helps your eyes?",
+  "bright-eyes.why": "sunglasses make bright light softer"
+ },
+ "left_out": {
+  "why it rains, forecasting": "the cause is beyond a fair score at this age",
+  "weather and climate": "a pattern over many years is too long to see yet",
+  "name the weather picture on screen": "the page says each picture's name when tapped, which gives the answer away",
+  "what season is it": "signs differ from place to place; a separate topic"
+ }
+}

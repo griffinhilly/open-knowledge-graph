@@ -1,0 +1,638 @@
+{
+ "topic": "scarcity-and-opportunity-cost",
+ "understand": {
+  "scarce": "scarce means there is not enough for everything people would like to do with it, so somebody must choose",
+  "what": "time, money, space and materials can all be scarce; the richest person too has 24 hours in a day",
+  "cost": "opportunity cost: the one best thing you give up when you choose",
+  "one": "only the best of the others counts, not all of them added up",
+  "free": "a thing with no price can still cost time, space or work",
+  "right": "every choice has such a cost, a good choice too; people value things in different ways"
+ },
+ "can": {
+  "runs": {
+   "claim": "recognize",
+   "does": "says what is short in a story"
+  },
+  "next": {
+   "claim": "explain",
+   "does": "finds the one best thing given up"
+  },
+  "mine": {
+   "claim": "transfer",
+   "does": "names what a choice of their own costs"
+  },
+  "free": {
+   "claim": "explain",
+   "does": "finds the hidden cost of something free"
+  },
+  "share": {
+   "claim": "transfer",
+   "does": "compares ways of sharing something scarce"
+  }
+ },
+ "errors": {
+  "only-money": {
+   "looks": "names money when something else is short",
+   "suggests": "cost and money belong together in everyday talk",
+   "next": "ask: would more money help here?"
+  },
+  "names-something-else": {
+   "looks": "names another thing than the one that is short",
+   "suggests": "more than one thing may seem short",
+   "next": "ask: more of what would solve it?"
+  },
+  "adds-all": {
+   "looks": "adds up everything that was not chosen",
+   "suggests": "it was all given up, in a way",
+   "next": "ask: could both have been done in that time? only one could"
+  },
+  "names-the-choice": {
+   "looks": "names the thing that was chosen",
+   "suggests": "it is the thing the story talks about most",
+   "next": "ask: what did not happen because of it?"
+  },
+  "names-the-worse-one": {
+   "looks": "names a thing given up that was not the best of the rest",
+   "suggests": "may take the first one mentioned",
+   "next": "ask: what would they have done if the first choice were not there?"
+  },
+  "free-costs-nothing": {
+   "looks": "says that free, or freely chosen, means no cost",
+   "suggests": "the price is zero",
+   "next": "ask: what else could that hour have been used for?"
+  },
+  "scarce-means-rare": {
+   "looks": "takes scarce for rare, or for being poor",
+   "suggests": "scarce is used like that in everyday talk",
+   "next": "ask: is there enough for everything we would like to do with it?"
+  },
+  "cost-same-for-all": {
+   "looks": "says the cost is the same for everybody",
+   "suggests": "the price is the same",
+   "next": "ask: what would each of them have done next?"
+  }
+ },
+ "lines": {
+  "short": "what is there not enough of here?",
+  "short.t": "there are not enough hours or minutes for everything",
+  "short.m": "the things together cost more than there is to spend",
+  "short.s": "not everything fits in the place there is",
+  "short.k": "there is not enough stuff to make everything",
+  "cost.swim": "what is her opportunity cost?",
+  "cost.swim.why": "without swimming she would have been drawing; she could not have done both others in that hour",
+  "cost.soup": "what is his opportunity cost?",
+  "cost.soup.why": "soup is the best of the meals he gave up",
+  "cost.order": "what is his opportunity cost?",
+  "cost.order.why": "the best of the clubs he did not join is choir",
+  "cost.money": "what is her opportunity cost?",
+  "cost.money.why": "with those 8 dollars she would have bought the book next",
+  "cost.free-ticket": "what does the show cost him?",
+  "cost.free-ticket.why": "he paid no money, but the evening is gone; what he gave up is the card game",
+  "cost.rich": "what is scarce for her?",
+  "cost.rich.why": "money cannot put her in two places at once",
+  "cost.good-choice": "did his choice have an opportunity cost?",
+  "cost.good-choice.why": "a good choice gives something up as well; it was only worth it",
+  "cost.why-choose": "why must people choose?",
+  "cost.why-choose.why": "time, money, space and materials run out before wishes do; so everybody has to choose",
+  "cost.land": "what is the opportunity cost?",
+  "cost.land.why": "the lot can be only one thing; the best one given up is the library",
+  "cost.bag": "what is her opportunity cost?",
+  "cost.bag.why": "without the ball she would have packed the book, and only the book",
+  "cost.flour": "what is her opportunity cost?",
+  "cost.flour.why": "muffins are the best of what she did not bake",
+  "cost.swing": "what is scarce?",
+  "cost.swing.why": "there is not enough swing time for all who want it; there is plenty of sand",
+  "cost.line": "what did the pancake cost her?",
+  "cost.line.why": "she paid with the hour, and skating was the best other use of it",
+  "cost.max-eva": "is their opportunity cost the same?",
+  "cost.max-eva.why": "opportunity cost depends on what this person would have done next",
+  "cost.fourth": "does her opportunity cost change?",
+  "cost.fourth.why": "only the best thing given up counts, however long the list"
+ },
+ "tasks": [
+  {
+   "id": "what-runs-short",
+   "can": "runs",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "short",
+    "groups": {
+     "t": "time",
+     "m": "money",
+     "s": "space",
+     "k": "materials"
+    },
+    "items": [
+     {
+      "t": "Two birthday parties at the same hour.",
+      "g": "t",
+      "e": {
+       "m": "only-money",
+       "s": "names-something-else",
+       "k": "names-something-else"
+      }
+     },
+     {
+      "t": "One hour until bed: a game or a film?",
+      "g": "t",
+      "e": {
+       "m": "only-money",
+       "s": "names-something-else",
+       "k": "names-something-else"
+      }
+     },
+     {
+      "t": "The pool and the zoo, but only one afternoon.",
+      "g": "t",
+      "e": {
+       "m": "only-money",
+       "s": "names-something-else",
+       "k": "names-something-else"
+      }
+     },
+     {
+      "t": "A singer is asked to two towns on one night.",
+      "g": "t",
+      "e": {
+       "m": "only-money",
+       "s": "names-something-else",
+       "k": "names-something-else"
+      }
+     },
+     {
+      "t": "Six dollars, and two toys at five dollars each.",
+      "g": "m",
+      "e": {
+       "t": "names-something-else",
+       "s": "names-something-else",
+       "k": "names-something-else"
+      }
+     },
+     {
+      "t": "You saved for a kite, and now want skates too.",
+      "g": "m",
+      "e": {
+       "t": "names-something-else",
+       "s": "names-something-else",
+       "k": "names-something-else"
+      }
+     },
+     {
+      "t": "The club can pay for balls or for shirts.",
+      "g": "m",
+      "e": {
+       "t": "names-something-else",
+       "s": "names-something-else",
+       "k": "names-something-else"
+      }
+     },
+     {
+      "t": "Ten dollars, and lunch for two costs fifteen.",
+      "g": "m",
+      "e": {
+       "t": "names-something-else",
+       "s": "names-something-else",
+       "k": "names-something-else"
+      }
+     },
+     {
+      "t": "One shelf and far too many books.",
+      "g": "s",
+      "e": {
+       "m": "only-money",
+       "t": "names-something-else",
+       "k": "names-something-else"
+      }
+     },
+     {
+      "t": "A small yard: a tree or a trampoline?",
+      "g": "s",
+      "e": {
+       "m": "only-money",
+       "t": "names-something-else",
+       "k": "names-something-else"
+      }
+     },
+     {
+      "t": "Five friends and four seats in the car.",
+      "g": "s",
+      "e": {
+       "m": "only-money",
+       "t": "names-something-else",
+       "k": "names-something-else"
+      }
+     },
+     {
+      "t": "The suitcase is full, and the boots are still out.",
+      "g": "s",
+      "e": {
+       "m": "only-money",
+       "t": "names-something-else",
+       "k": "names-something-else"
+      }
+     },
+     {
+      "t": "Two eggs left: pancakes or a cake?",
+      "g": "k",
+      "e": {
+       "m": "only-money",
+       "t": "names-something-else",
+       "s": "names-something-else"
+      }
+     },
+     {
+      "t": "Wool for one hat, and two cold heads.",
+      "g": "k",
+      "e": {
+       "m": "only-money",
+       "t": "names-something-else",
+       "s": "names-something-else"
+      }
+     },
+     {
+      "t": "Enough boards for a table or for a bench.",
+      "g": "k",
+      "e": {
+       "m": "only-money",
+       "t": "names-something-else",
+       "s": "names-something-else"
+      }
+     },
+     {
+      "t": "One sheet of gold paper, two crowns to make.",
+      "g": "k",
+      "e": {
+       "m": "only-money",
+       "t": "names-something-else",
+       "s": "names-something-else"
+      }
+     },
+     {
+      "t": "Homework, a bath and a story, all before eight.",
+      "g": "t",
+      "e": {
+       "m": "only-money",
+       "s": "names-something-else",
+       "k": "names-something-else"
+      }
+     },
+     {
+      "t": "Coins for a juice or for a bun, not both.",
+      "g": "m",
+      "e": {
+       "t": "names-something-else",
+       "s": "names-something-else",
+       "k": "names-something-else"
+      }
+     },
+     {
+      "t": "One small drawer and a heap of clothes.",
+      "g": "s",
+      "e": {
+       "m": "only-money",
+       "t": "names-something-else",
+       "k": "names-something-else"
+      }
+     },
+     {
+      "t": "One cup of flour: bread or cookies?",
+      "g": "k",
+      "e": {
+       "m": "only-money",
+       "t": "names-something-else",
+       "s": "names-something-else"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-did-it-cost",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "cost",
+    "items": [
+     {
+      "id": "swim",
+      "show": "Lena has one free hour. She likes swimming best, then drawing, then reading. She goes swimming.",
+      "a": "Drawing",
+      "no": {
+       "Drawing and reading": "adds-all",
+       "Swimming": "names-the-choice"
+      }
+     },
+     {
+      "id": "soup",
+      "show": "Omar can cook one meal. He likes noodles best, then soup, then rice. He cooks noodles.",
+      "a": "Soup",
+      "no": {
+       "Soup and rice": "adds-all",
+       "Noodles": "names-the-choice"
+      }
+     },
+     {
+      "id": "order",
+      "show": "Kai can join one club: chess, choir or soccer. Soccer is his favorite, and choir comes next. He joins soccer.",
+      "a": "Choir",
+      "no": {
+       "Chess": "names-the-worse-one",
+       "Chess and choir": "adds-all"
+      }
+     },
+     {
+      "id": "money",
+      "show": "Pia can spend 8 dollars on a book, a ball or a puzzle. She likes the ball best and the book next. She buys the ball.",
+      "a": "The book",
+      "no": {
+       "The book and the puzzle": "adds-all",
+       "The puzzle": "names-the-worse-one"
+      }
+     },
+     {
+      "id": "free-ticket",
+      "show": "Ben gets a free ticket for a show. That evening he could also have played cards with his grandma, which he loves.",
+      "a": "The card game",
+      "no": {
+       "Nothing, the ticket was free": "free-costs-nothing",
+       "Only the price printed on the ticket": "only-money"
+      }
+     },
+     {
+      "id": "rich",
+      "show": "A very rich woman has two friends who both marry on Saturday at noon, in two towns far apart.",
+      "a": "Time",
+      "no": {
+       "Money": "only-money",
+       "Nothing, as she is rich": "scarce-means-rare"
+      }
+     },
+     {
+      "id": "good-choice",
+      "show": "Sam chose the lake over the museum and had a wonderful day.",
+      "a": "Yes, the museum",
+      "no": {
+       "No, since it was a good choice": "free-costs-nothing",
+       "Yes, the lake": "names-the-choice"
+      }
+     },
+     {
+      "id": "why-choose",
+      "a": "There is not enough for every wish.",
+      "no": {
+       "Some of the things they want are very old.": "scarce-means-rare",
+       "Only poor people have to choose.": "scarce-means-rare"
+      }
+     },
+     {
+      "id": "land",
+      "show": "A town has one empty lot. It can be a park, a parking lot or a library. People wanted the park most and the library next. It becomes a park.",
+      "a": "The library",
+      "no": {
+       "The library and the parking lot": "adds-all",
+       "The park": "names-the-choice"
+      }
+     },
+     {
+      "id": "bag",
+      "show": "Ivy has room for one more thing in her bag. She likes her ball best, then her book, then her kite. She packs the ball.",
+      "a": "The book",
+      "no": {
+       "The ball": "names-the-choice",
+       "The book and the kite": "adds-all"
+      }
+     },
+     {
+      "id": "flour",
+      "show": "There is flour for one thing. The baker likes bread best, then muffins, then a pie. She bakes bread.",
+      "a": "The muffins",
+      "no": {
+       "The pie": "names-the-worse-one",
+       "The muffins and the pie": "adds-all"
+      }
+     },
+     {
+      "id": "swing",
+      "show": "A playground has one swing, a huge sandbox and twenty children.",
+      "a": "Turns on the swing",
+      "no": {
+       "The sand": "scarce-means-rare",
+       "Nothing, since a swing is not rare": "scarce-means-rare"
+      }
+     },
+     {
+      "id": "line",
+      "show": "Jo waits an hour in line for a free pancake. If not, she would have gone skating.",
+      "a": "An hour of skating",
+      "no": {
+       "Nothing": "free-costs-nothing",
+       "The price of a pancake in a shop": "only-money"
+      }
+     },
+     {
+      "id": "max-eva",
+      "show": "Max and Eva choose the same movie. Max would have read a book instead, Eva would have slept.",
+      "a": "No, each gave up something else.",
+      "no": {
+       "Yes.": "cost-same-for-all",
+       "Yes, since both of the tickets cost the same.": "only-money"
+      }
+     },
+     {
+      "id": "fourth",
+      "show": "Nora chose a walk. Next on her list was a game, then a puzzle. Now she hears of a fourth thing, which she likes least.",
+      "a": "No, it is still the game.",
+      "no": {
+       "Yes, it is the fourth thing.": "names-the-worse-one",
+       "Yes, it grows, since there is more to give up.": "adds-all"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "your-own-next-best",
+   "can": "mine",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "when": [
+      "the next free hour",
+      "one free afternoon",
+      "the last half hour before bed"
+     ],
+     "who": [
+      "your child goes first",
+      "you go first and show how"
+     ]
+    }
+   },
+   "materials": "four slips of paper | a pencil",
+   "setup": "think of {when} | {who} | write or draw one thing you would really like to do on each slip",
+   "ask": "say: only one of these fits | put them in order, the best on top | ask: which one will you do? which slip comes right after it? | say: that one is what your choice costs: the opportunity cost | ask: and the other two: do they count as well? why not? | answer: with the best one gone you would do the next one, not all three | then the other person does the same; the orders may differ, and nobody's is wrong",
+   "watch": [
+    {
+     "see": "names the second slip and says why the others do not count",
+     "means": "has the idea of the one best thing given up",
+     "next": "ask: what if the first one took only half the time?"
+    },
+    {
+     "see": "says all the other slips",
+     "means": "the most usual answer",
+     "next": "take the top slip away: which one would you do now? only one"
+    },
+    {
+     "see": "cannot decide between two",
+     "means": "then the cost is high: the two are worth nearly the same",
+     "next": "say: that is why it feels hard"
+    },
+    {
+     "see": "wants to do all of them",
+     "means": "that is what scarce means",
+     "next": "ask: what would we need more of?"
+    },
+    {
+     "see": "wants something that cannot happen today",
+     "means": "a wish is fine; the exercise needs things that could really happen",
+     "next": "ask: which of these could we do as things are?"
+    }
+   ],
+   "safety": "this is about ideas: a slip is not a promise, so say at the start whether one of them will really be done"
+  },
+  {
+   "id": "free-is-not-free",
+   "can": "free",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a free puppy",
+      "costs": "food, the vet, walks every day in the rain, room at home"
+     },
+     {
+      "thing": "a free game that shows ads",
+      "costs": "time and attention, and wishes for things you did not want before"
+     },
+     {
+      "thing": "a free ice cream after an hour in line",
+      "costs": "the hour, and what you would have done with it"
+     },
+     {
+      "thing": "an old sofa that somebody gives away",
+      "costs": "the space it stands in, and the work of getting it home"
+     },
+     {
+      "thing": "a free afternoon class in juggling",
+      "costs": "the afternoon; it can still be well worth it"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "the story: somebody is offered {thing}",
+   "ask": "ask: what does it cost? | if the answer is nothing: what will they have less of afterward? | what may come up: {costs} | ask: would you take it anyway? when yes, when no? | then child finds something free at home and tells what it costs",
+   "watch": [
+    {
+     "see": "finds time, space or work as a cost",
+     "means": "has seen that cost is more than money",
+     "next": "ask: which of these costs is the biggest, for you?"
+    },
+    {
+     "see": "says nothing, it is free",
+     "means": "the everyday meaning of the word",
+     "next": "ask: what else could they have done that day?"
+    },
+    {
+     "see": "says then nobody should take it",
+     "means": "one step too far",
+     "next": "say: a cost does not make it bad; it helps you to compare"
+    },
+    {
+     "see": "says it depends on the person",
+     "means": "quite right",
+     "next": "ask: for whom would it be a good deal?"
+    }
+   ],
+   "safety": "talk only: no download, no sign-up, no pet on trial | do not discuss what your family can or cannot pay unless you want to"
+  },
+  {
+   "id": "who-gets-it",
+   "can": "share",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "scarce": "one bike and three children who all want to ride for the next hour"
+     },
+     {
+      "scarce": "four seats in the car and five people who want to go to the lake"
+     },
+     {
+      "scarce": "ten library computers and thirty people who need one"
+     },
+     {
+      "scarce": "one free wall and two people who each want to paint it"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read out: {scarce}",
+   "ask": "ask: find at least three ways to decide | ways people use: taking turns, first come, drawing lots, asking who needs it most, paying, doing it together | for each way ask: who likes it? who does not? what will people do to get it? | ask: which would you choose here, and would you choose the same way for a seat at the doctor's? | there is no one right way",
+   "watch": [
+    {
+     "see": "says how each way changes what people do, such as coming very early",
+     "means": "thinks like an economist",
+     "next": "ask: how could somebody cheat with this way?"
+    },
+    {
+     "see": "says: just get more of it",
+     "means": "sometimes that works",
+     "next": "ask: what would that cost? and until then?"
+    },
+    {
+     "see": "takes the way that is best for them",
+     "means": "honest",
+     "next": "ask: would you say the same if you came last?"
+    },
+    {
+     "see": "says that only one way is fair",
+     "means": "many people feel so",
+     "next": "argue for another way as well as you can"
+    }
+   ],
+   "safety": "if it touches a real quarrel at home, take another story"
+  }
+ ],
+ "left_out": {
+  "dollars per hour, earnings, government budgets": "too far for this age; the lesson keeps one worked number",
+  "supply and demand": "later"
+ },
+ "sources": [
+  "https://www.federalreserveeducation.org/teaching-resources/economics/scarcity/scarcity",
+  "https://www.socialstudies.org/system/files/publications/articles/yl_220314.pdf",
+  "https://katalog.lib.cas.cz/KNAV/EdsRecord/edb,40923561 (summary only)"
+ ]
+}

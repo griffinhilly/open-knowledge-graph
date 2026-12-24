@@ -1,0 +1,502 @@
+{
+ "topic": "managing-peer-pressure-basics",
+ "understand": {
+  "what": "peer pressure = others of about your age get you to do something, by words, by laughing, or only because all do it",
+  "free": "somebody who asks and can take a no leaves you free; somebody who scares, shames or hurries you presses",
+  "good": "others can also pull you toward good things; you may say no to those as well",
+  "out": "ways out: a short no, said again; an own plan; going; a friend beside you; blaming a parent; a code word with home",
+  "danger": "something dangerous or something that hurts somebody: go away and tell a grown-up at once, also if you have been part of it",
+  "after": "nearly everybody goes along at some time; you may always stop halfway and always tell",
+  "friends": "some friends take a no at once, some sulk, some leave; that is not your fault"
+ },
+ "can": {
+  "hear": {
+   "claim": "recognize",
+   "does": "hears whether a sentence leaves one free or presses"
+  },
+  "out": {
+   "claim": "transfer",
+   "does": "picks a way out that really gets one out"
+  },
+  "say": {
+   "claim": "produce",
+   "does": "says a short no more than once and leaves"
+  },
+  "code": {
+   "claim": "produce",
+   "does": "agrees on a code word with somebody at home"
+  },
+  "after": {
+   "claim": "explain",
+   "does": "knows that one may tell also after going along"
+  }
+ },
+ "errors": {
+  "hears-only-the-words": {
+   "looks": "takes a friendly tone for free, or a plain offer for pressure",
+   "suggests": "may listen to one word only",
+   "next": "ask: what happens in this sentence if you say no?"
+  },
+  "goes-along-a-little": {
+   "looks": "picks doing it a bit, or laughing along",
+   "suggests": "hopes that it will pass",
+   "next": "ask: is the person out of it now?"
+  },
+  "fights-back": {
+   "looks": "picks insulting or pushing back",
+   "suggests": "is angry",
+   "next": "ask: what is likely to come next?"
+  },
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and say what makes it belong there"
+  }
+ },
+ "tasks": [
+  {
+   "id": "free-or-pressed",
+   "can": "hear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "free",
+    "groups": {
+     "free": "leaves you free",
+     "press": "puts pressure on you"
+    },
+    "items": [
+     {
+      "t": "Want to come along? You can also say no.",
+      "g": "free",
+      "e": {
+       "press": "hears-only-the-words"
+      }
+     },
+     {
+      "t": "We are going to the pool, if you like.",
+      "g": "free"
+     },
+     {
+      "t": "I would love you to come. Is that all right for you?",
+      "g": "free",
+      "e": {
+       "press": "hears-only-the-words"
+      }
+     },
+     {
+      "t": "I can show you how, if you want to try.",
+      "g": "free"
+     },
+     {
+      "t": "No? All right, see you tomorrow.",
+      "g": "free"
+     },
+     {
+      "t": "Think about it and tell me later.",
+      "g": "free"
+     },
+     {
+      "t": "You can just look on first.",
+      "g": "free"
+     },
+     {
+      "t": "I am going in. You can stay here.",
+      "g": "free",
+      "e": {
+       "press": "hears-only-the-words"
+      }
+     },
+     {
+      "t": "You need not. I only wondered.",
+      "g": "free"
+     },
+     {
+      "t": "Everybody is going, and you can choose.",
+      "g": "free",
+      "e": {
+       "press": "hears-only-the-words"
+      },
+      "w": "ev"
+     },
+     {
+      "t": "Everybody does it. Only you do not.",
+      "g": "press"
+     },
+     {
+      "t": "Come on, do not be a baby.",
+      "g": "press"
+     },
+     {
+      "t": "If you were my friend, you would do it.",
+      "g": "press",
+      "e": {
+       "free": "hears-only-the-words"
+      }
+     },
+     {
+      "t": "I will tell them all that you are scared.",
+      "g": "press"
+     },
+     {
+      "t": "Just this once, nobody will ever know.",
+      "g": "press",
+      "e": {
+       "free": "hears-only-the-words"
+      },
+      "w": "once"
+     },
+     {
+      "t": "I have asked you five times. Now come!",
+      "g": "press"
+     },
+     {
+      "t": "Quick, there is no time to think!",
+      "g": "press"
+     },
+     {
+      "t": "After all that I have done for you?",
+      "g": "press",
+      "e": {
+       "free": "hears-only-the-words"
+      },
+      "w": "guilt"
+     },
+     {
+      "t": "Ha, I knew that you would not dare.",
+      "g": "press"
+     },
+     {
+      "t": "Oh please, please, or I will be sad all day.",
+      "g": "press",
+      "e": {
+       "free": "hears-only-the-words"
+      },
+      "w": "guilt2"
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "which-way-out",
+   "can": "out",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "wayout",
+    "items": [
+     {
+      "id": "tease",
+      "show": "The others want Mia to call out a mean name.",
+      "a": "No, and I am going",
+      "no": {
+       "Say it quietly": "goes-along-a-little",
+       "Call the others a mean name": "fights-back"
+      }
+     },
+     {
+      "id": "store",
+      "show": "Two boys want Raj to slip a candy bar into his pocket.",
+      "a": "Walk to the grown-up he came with",
+      "no": {
+       "Hold it for them for a moment": "goes-along-a-little",
+       "Push the boys against the shelf": "fights-back"
+      }
+     },
+     {
+      "id": "roof",
+      "show": "They want Kim to climb onto the shed roof.",
+      "a": "I have to go home now",
+      "no": {
+       "Go up only halfway, to have some peace": "goes-along-a-little",
+       "Say that they are all stupid": "fights-back"
+      }
+     },
+     {
+      "id": "film",
+      "show": "At a sleepover all want a horror film. Leo does not.",
+      "a": "Call home and say the code word",
+      "no": {
+       "Watch it, but with one eye shut all the time": "goes-along-a-little",
+       "Pull the plug and shout": "fights-back"
+      }
+     },
+     {
+      "id": "again",
+      "show": "Ida has said no. Tom asks a fourth time.",
+      "a": "The same no, and off she goes",
+      "no": {
+       "A new reason each time": "goes-along-a-little",
+       "One kick at his shin": "fights-back"
+      }
+     },
+     {
+      "id": "photo",
+      "show": "The group wants to send round a silly photo of Finn. Ana does not.",
+      "a": "Not send it, and tell a grown-up",
+      "no": {
+       "Show it to one person only": "goes-along-a-little",
+       "Send round a photo of the others": "fights-back"
+      }
+     },
+     {
+      "id": "skip",
+      "show": "Zoe's friends want to skip the last lesson.",
+      "a": "You go, I am staying",
+      "no": {
+       "Go to the gate only": "goes-along-a-little",
+       "Say they will fail": "fights-back"
+      }
+     },
+     {
+      "id": "half",
+      "show": "Omar has gone along with throwing stones at an empty house. Now he feels bad.",
+      "a": "Stop now and leave",
+      "no": {
+       "Throw only the small ones from now on": "goes-along-a-little",
+       "Throw one at the others": "fights-back"
+      }
+     },
+     {
+      "id": "lunch",
+      "show": "The others say: we do not sit with Eva. Ben likes Eva.",
+      "a": "Sit with Eva",
+      "no": {
+       "Wave to her when nobody sees it": "goes-along-a-little",
+       "Tell the others that nobody likes them": "fights-back"
+      }
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "no-again-and-gone",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "somebody",
+      "press": "come on, ring that doorbell and run!",
+      "way": "no, I am off to the swings",
+      "more": "are you scared? and then: everyone has done it!"
+     },
+     {
+      "who": "somebody",
+      "press": "give me your homework, just quickly!",
+      "way": "no, I am going in now",
+      "more": "do not be so mean! and then: I would do it for you!"
+     },
+     {
+      "who": "a friend",
+      "press": "we will not tell the grown-ups that we go to the river!",
+      "way": "no, I am going home, and I will tell them",
+      "more": "you will spoil it all! and then: only five minutes!"
+     }
+    ]
+   },
+   "materials": "a little room to walk",
+   "setup": "you play {who} who will not let go; not too well, so that your child can win | you say: {press}",
+   "ask": "your child says a short no and one own plan, such as: {way} | you ask twice more: {more} | your child says the same words again and walks to the other side of the room | then ask: where did you go? who could be there? | swap: you say no, your child presses | say: if somebody holds you, follows you or threatens you: shout, get away, find a grown-up",
+   "watch": [
+    {
+     "see": "says it short, repeats it, goes",
+     "means": "may have a way ready",
+     "next": "try it another time with a softer kind of pressing: oh, please"
+    },
+    {
+     "see": "explains for a long time",
+     "means": "wants to be understood",
+     "next": "say: you owe nobody a reason; what is the shortest way to say it?"
+    },
+    {
+     "see": "laughs or gives in",
+     "means": "it is hard, also in play",
+     "next": "say: that happens to grown-ups too; shall we try it with: my mom says no?"
+    },
+    {
+     "see": "becomes upset or silent",
+     "means": "may know it for real",
+     "next": "stop the play; ask: does that ever happen? listen"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no real insults, no holding, no pushing in the play"
+  },
+  {
+   "id": "our-code-word",
+   "can": "code",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "idea": "have you fed the fish?",
+      "answer": "oh no, I forgot something; you have to come home, I will pick you up"
+     },
+     {
+      "idea": "my tooth hurts again",
+      "answer": "then I will come at once; put your shoes on"
+     },
+     {
+      "idea": "is Grandma coming today?",
+      "answer": "yes, and she is waiting for you; I am on my way"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "say: if you are somewhere and want to get away, you can call or write me something that sounds harmless, and I will come or call you back | together find a sentence nobody would notice; an idea: {idea}",
+   "ask": "agree: who can be reached? what if I do not answer? who is next? | say: I will not scold you on the way home for having called, whatever has happened | try it now: your child calls from the next room, you answer: {answer} | ask: when would you use it? | say: in danger no code is needed: 911",
+   "watch": [
+    {
+     "see": "wants to change the sentence",
+     "means": "makes it its own",
+     "next": "good; it must be easy to remember"
+    },
+    {
+     "see": "asks: and if I had done something wrong?",
+     "means": "an important question",
+     "next": "say: call then too; first you are safe, then we talk"
+    },
+    {
+     "see": "thinks it is not needed",
+     "means": "feels safe, or does not want to look small",
+     "next": "say: it is like a seat belt; mostly you do not need it"
+    },
+    {
+     "see": "asks for a code at home against somebody there",
+     "means": "can be serious",
+     "next": "stay calm and listen; do not press for the name | say: you may always tell me who or what scares you, also if it is somebody we both like, or me | then the next row; name somebody outside your home your child can go to, and 911 in danger"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "promise only what you can keep: say truthfully when you cannot be reached"
+  },
+  {
+   "id": "i-went-along",
+   "can": "after",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Leo",
+      "story": "Leo has laughed along while the others teased Kim.",
+      "way": "tell Kim: I laughed, and it was mean; I am sorry; and tell a teacher what is going on"
+     },
+     {
+      "who": "Eva",
+      "story": "Eva has kept watch while two friends took money from a bag.",
+      "way": "tell a grown-up today, also about keeping watch; give back what can be given back"
+     },
+     {
+      "who": "Sam",
+      "story": "Older children gave Sam something to smoke. He tried it. Now he feels sick.",
+      "way": "tell a grown-up at once, and another one if nobody listens; Poison Help 1-800-222-1222 day and night; 911 if somebody collapses, has a seizure, has trouble breathing or cannot be woken"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: {story}",
+   "ask": "ask: what made it hard to say no? | ask: what can {who} do now? find two things | one way: {way} | say: you can stop in the middle, and you can tell afterward; telling is how a grown-up can begin to help; if the first one does not, tell the next | ask: what would you want a grown-up to say first? answer: often: good that you told me",
+   "watch": [
+    {
+     "see": "sees why it was hard and what can be done now",
+     "means": "may separate the deed from the person",
+     "next": "ask: what could {who} have ready for next time?"
+    },
+    {
+     "see": "says: {who} is bad",
+     "means": "is strict, perhaps with itself too",
+     "next": "say: one deed is not the whole person; it still needs putting right"
+    },
+    {
+     "see": "says: I would never do that",
+     "means": "sees it from outside",
+     "next": "say: many think so; when all are looking at you it feels different"
+    },
+    {
+     "see": "tells of something of its own",
+     "means": "trusts you",
+     "next": "say first: good that you told me | then together: what needs to be put right? who helps?"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "made-up stories; no: why did you do that? as the first sentence"
+  }
+ ],
+ "left_out": {
+  "secrets, touch, somebody online": "needs a grown-up; other pages",
+  "or you are out: conditions among friends": "healthy-friendships",
+  "is the child weak or strong?": "nobody is judged"
+ },
+ "sources": [
+  "https://kidshealth.org/SeattleCH/en/kids/peer-pressure.html",
+  "https://poisoncenters.org/"
+ ],
+ "lines": {
+  "free": "a sentence from somebody your age: does it leave you free to say no?",
+  "free.free": "you can say no, and nothing bad is threatened",
+  "free.press": "it makes a no hard: by fear, shame, hurry or guilt",
+  "free.ev": "it says that all go, but it leaves the choice to you",
+  "free.once": "it plays the thing down and asks you to keep it hidden: a reason to stop and tell somebody",
+  "free.guilt": "it makes you feel that you owe something; you do not",
+  "free.guilt2": "it makes you answer for the other one's mood; that is not your job",
+  "wayout.tease": "What gets Mia out of it?",
+  "wayout.tease.why": "she has not done it, and she is no longer standing there; if they do it to somebody, she can tell a grown-up",
+  "wayout.store": "What gets Raj out of it?",
+  "wayout.store.why": "near a grown-up it is over, and he can tell what happened",
+  "wayout.roof": "What gets Kim out of it?",
+  "wayout.roof.why": "no long reason is needed; then she tells a grown-up, as somebody might fall",
+  "wayout.film": "What gets Leo out of it?",
+  "wayout.film.why": "somebody at home then comes or calls; Leo need not explain it to the others",
+  "wayout.again": "What gets Ida out of it?",
+  "wayout.again.why": "new reasons give him something to argue about",
+  "wayout.photo": "What gets Ana out of it?",
+  "wayout.photo.why": "each one who sends it on hurts Finn again; a grown-up can report it and help to stop it",
+  "wayout.skip": "What gets Zoe out of it?",
+  "wayout.skip.why": "it is short, and it is about what she does herself",
+  "wayout.half": "What gets Omar out of it?",
+  "wayout.half.why": "you may stop at any time; then he can tell a grown-up, also about his own part",
+  "wayout.lunch": "What gets Ben out of it?",
+  "wayout.lunch.why": "he does what he thinks is right; if they keep leaving Eva out, a grown-up should know"
+ }
+}

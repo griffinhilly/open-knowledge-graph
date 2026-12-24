@@ -1,0 +1,185 @@
+{
+ "title": "Clothing then and now",
+ "intro": "Your child is learning what clothes are made from, who made them and why people dressed as they did. Some old styles are still worn today.",
+ "errors": {
+  "goes-by-the-feel": {
+   "means": "Your child may be going by how it feels or by its name. Fleece feels like sheep, and silk feels like a fine plant thread.",
+   "next": "Read a label together and look for cotton, wool or polyester."
+  },
+  "one-picture-is-all": {
+   "means": "Your child may take one garment for what everybody wore, since it is the only one in view.",
+   "next": "Ask, \"Who could pay for this? What did the others wear?\""
+  },
+  "our-rules-then": {
+   "means": "Your child may be judging the past by the rules of today, because it looks odd to us.",
+   "next": "Ask, \"What may look odd about our clothes in 100 years?\""
+  },
+  "only-long-ago": {
+   "means": "Your child may think this kind of clothing is gone, and may know it only from pictures.",
+   "next": "Ask, \"Who wears this today, and when?\""
+  },
+  "machines-do-it-all": {
+   "means": "Your child may think that nobody sews any more, since the work is out of sight.",
+   "next": "Look at a seam together. A person guided it through a machine."
+  },
+  "newer-than-it-is": {
+   "means": "Your child may be taking the clothes of today for new inventions.",
+   "next": "Say, \"The oldest pants found are about 3,000 years old.\""
+  },
+  "wrong-group": {
+   "means": "Your child picked another group, with no clear pattern. The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "where-does-the-cloth-come-from": {
+   "title": "Plant, animal or oil?",
+   "about": "This checks whether your child can tell if a piece of clothing comes from a plant, an animal or oil."
+  },
+  "what-does-it-tell": {
+   "title": "What does it tell?",
+   "about": "This checks whether your child can say what an old garment or picture shows, and what it does not."
+  },
+  "read-a-piece-of-clothing": {
+   "title": "Read a piece of clothing",
+   "materials": "The piece of clothing, its label if it has one, paper and a pencil.",
+   "setup": "Ask your child to be the detective and fetch {thing}. Any one in the house will do.",
+   "say": "Say, \"Find out four things. What is it made of: plant, animal or oil? Read the label, or feel and guess. How does it close: buttons, zipper, laces, elastic, or not at all? Where are the seams? A person guided each one through a machine. What is it good for: weather, work, sport, looking nice?\" Then ask, \"Which part could nobody have had 200 years ago? How could you check that?\" Look for this: zippers like ours came in 1913, nylon in 1935, polyester about 1941. Buttons, laces, cotton, wool and leather are much older.",
+   "watch": [
+    {
+     "see": "Finds two materials in one thing.",
+     "means": "This is very common.",
+     "next": "Ask, \"Why may they have mixed them?\""
+    },
+    {
+     "see": "Says cotton for everything soft.",
+     "means": "This is the most usual guess.",
+     "next": "Read the label together. Many soft things are polyester."
+    },
+    {
+     "see": "There is no label, or it cannot be read.",
+     "means": "That happens.",
+     "next": "Guess by feel, and write \"guess\"."
+    },
+    {
+     "see": "Says the oldest parts are the simple ones.",
+     "means": "That is good thinking.",
+     "next": "Ask, \"What did people use before the zipper?\""
+    }
+   ],
+   "safety": "Use only clothes nobody is wearing. Nothing goes around a neck. Loose buttons are a choking risk for a child under 3 or one who mouths things."
+  },
+  "weave-a-small-piece": {
+   "title": "Weave a small piece",
+   "materials": "You need {mat}. Also a clock.",
+   "setup": "Make a small mat, about as big as a hand: {how}.",
+   "say": "Before starting ask, \"How many minutes will it take?\" Then say, \"Go over one, under one. In the next row, do it the other way round.\" Stop the clock and measure the piece. Ask, \"How many pieces like this make the front of a shirt? Lay yours on one and count. How long would that take?\" The thread had to be spun first, and the shirt sewn. Ask, \"How many shirts would you own? What would you do with a hole?\"",
+   "watch": [
+    {
+     "see": "Works out that a shirt would take many hours.",
+     "means": "Your child has the reason why people had few clothes.",
+     "next": "Ask, \"Who in the house may have done it, and when?\""
+    },
+    {
+     "see": "Goes over and under in the same places each row.",
+     "means": "The rows then slide apart.",
+     "next": "Say, \"Look at the row before, and do the opposite.\""
+    },
+    {
+     "see": "Gives up halfway.",
+     "means": "It is slow work.",
+     "next": "That is a finding. Write down how far your child got in ten minutes."
+    },
+    {
+     "see": "Gets faster.",
+     "means": "That comes with practice.",
+     "next": "Ask, \"How fast would you be after a whole winter?\""
+    }
+   ],
+   "safety": "Safety: {safe}.",
+   "values": {
+    "two sheets of paper in two colors, blunt scissors, tape": "two sheets of paper in two colors, blunt scissors and tape",
+    "cut one sheet into strips about as wide as a finger; cut slits into the other one, not quite to the edge; weave the strips through": "cut one sheet into strips about as wide as a finger, cut slits into the other sheet, not quite to the edge, and weave the strips through",
+    "a piece of stiff cardboard as big as a hand, yarn, tape, blunt scissors": "a piece of stiff cardboard as big as a hand, yarn, tape and blunt scissors",
+    "cut small notches into two sides of the cardboard; wind yarn from notch to notch; weave a second piece of yarn through with your fingers": "cut small notches into two sides of the cardboard, wind yarn from notch to notch, then weave a second piece of yarn through with your fingers",
+    "an old T-shirt nobody needs, scissors, a stiff piece of cardboard, tape": "an old T-shirt nobody needs, scissors, a stiff piece of cardboard and tape",
+    "you cut the shirt into strips; tape some side by side on the cardboard; your child weaves others through them": "you cut the shirt into strips and tape some side by side on the cardboard, and your child weaves others through them",
+    "blunt scissors, sitting down": "use blunt scissors, sitting down",
+    "blunt scissors, sitting down; yarn never around a neck; put it away after": "use blunt scissors, sitting down. Yarn never goes around a neck. Put it away after",
+    "you do the cutting; strips never around a neck; put them away after": "you do the cutting. Strips never go around a neck. Put them away after"
+   }
+  },
+  "dress-for-that-day": {
+   "title": "Dress for that day",
+   "materials": "Paper and pencils.",
+   "setup": "The person is {who}. The time is {when}. The day is {day}.",
+   "say": "Say, \"Draw what this person may wear. For each piece, write what it is made of and why. You may use wool, linen, cotton, leather, fur, buttons and laces. There are no zippers, nylon, plastic or rubber boots yet.\" Ask, \"What is the hardest thing to keep out: cold, wet or sharp things? Who may have made these clothes?\" Then ask, \"What do you wear for the same job today, and is it better? How could you check your drawing?\"",
+   "watch": [
+    {
+     "see": "Gives a reason for each piece.",
+     "means": "Your child understands that clothes fit a life.",
+     "next": "Ask, \"And on a day off?\""
+    },
+    {
+     "see": "Draws rags.",
+     "means": "Your child may think that long ago means poor.",
+     "next": "Say, \"People took care with clothes. Many were strong and well made.\""
+    },
+    {
+     "see": "Uses a zipper or a rubber sole.",
+     "means": "These are hard to think away.",
+     "next": "Ask, \"What did they use to close it?\""
+    },
+    {
+     "see": "Says, \"I would not wear that.\"",
+     "means": "That is an honest answer.",
+     "next": "Ask, \"What if everybody you know wore it?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "stuff": "What is it made from? Tap one. Then tap the check mark.",
+  "stuff.r1": "Linen is made from the stalks of the flax plant.",
+  "stuff.r2": "Cotton is the white fluff around the seeds of the cotton plant.",
+  "stuff.r3": "Denim is a strong cloth woven from cotton.",
+  "stuff.r4": "Straw is the dry stalk of a plant.",
+  "stuff.r5": "Hemp is a plant with long, strong threads in its stalk.",
+  "stuff.r6": "Corduroy can feel like fur, but this one is woven from cotton.",
+  "stuff.r7": "Grass is a plant.",
+  "stuff.r8": "Wool is the hair of sheep.",
+  "stuff.r9": "Leather is the skin of an animal, often a cow.",
+  "stuff.r10": "Silkworms are caterpillars. They spin silk thread for their cocoons.",
+  "stuff.r11": "Felt like this is pressed wool.",
+  "stuff.r12": "A sheepskin is the skin of a sheep with the wool still on it.",
+  "stuff.r13": "An alpaca is an animal like a small llama.",
+  "stuff.r14": "Feathers come from birds.",
+  "stuff.r15": "Nylon is made from oil. It was first made in 1935.",
+  "stuff.r16": "Polyester thread is made from oil, in factories.",
+  "stuff.r17": "It feels like a sheep, but polyester is made from oil.",
+  "stuff.r18": "Plastic is made from oil.",
+  "stuff.r19": "Acrylic looks and feels like wool, but it is made from oil.",
+  "stuff.r20": "It looks like an animal, but the threads are made from oil.",
+  "stuff.r21": "Nylon is made from oil. It is light and strong.",
+  "wear.jeans": "Why were the rivets there? Tap one. Then tap the check mark.",
+  "wear.jeans.why": "Heavy work pulls hard on pockets. The clothes fit the work.",
+  "wear.boy": "What can we say? Tap one. Then tap the check mark.",
+  "wear.boy.why": "For more than 300 years, little boys in Europe and America wore dresses. A dress is easy to put on and leaves room to grow.",
+  "wear.pants": "What does this show? Tap one. Then tap the check mark.",
+  "wear.pants.why": "Pants are handy on a horse. Other peoples of that time wore wraps and tunics.",
+  "wear.gown": "Why may that be? Tap one. Then tap the check mark.",
+  "wear.gown.why": "People keep what costs a lot. A plain work dress was patched, cut up and used as rags.",
+  "wear.hours": "What follows from this? Tap one. Then tap the check mark.",
+  "wear.hours.why": "Less work goes into each shirt. A person still guides the cloth.",
+  "wear.today": "Who makes our clothes now? Tap one. Then tap the check mark.",
+  "wear.today.why": "Millions of people still sew. Soft cloth is hard for a robot to handle.",
+  "wear.sign": "Who else belongs on this sign? Tap one. Then tap the check mark.",
+  "wear.sign.why": "On the large cotton farms of the South, enslaved Black people, children too, planted and picked the cotton. They were not free, got no pay and had no choice.",
+  "wear.sari": "What does this show? Tap one. Then tap the check mark.",
+  "wear.sari.why": "Saris are a style thousands of years old. Many millions of people wear them today.",
+  "wear.dance": "What is right? Tap one. Then tap the check mark.",
+  "wear.dance.why": "The dress belongs to a living tradition, and a hoodie is just as much hers.",
+  "wear.patch": "What is a good guess? Tap one. Then tap the check mark.",
+  "wear.patch.why": "Patches show that it was mended. Two names point to two owners."
+ }
+}

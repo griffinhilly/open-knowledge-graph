@@ -1,0 +1,11 @@
+{
+ "id": "bedtime-stories",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Read it louder and faster\", \"Turn on all the lights\", \"Read slowly in a soft voice, or choose a quieter story\", \"Never read at bedtime again\"]",
+   "new": "  options: [\"Read it louder and faster\", \"Turn on all the lights\", \"Read softly, or pick a calm story\", \"Never read at bedtime ever again\"]",
+   "why": "Question 4: the right option was clearly the longest."
+  }
+ ]
+}

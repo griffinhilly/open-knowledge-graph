@@ -1,0 +1,379 @@
+{
+ "topic": "recognizing-feelings-in-others",
+ "understand": {
+  "clues": "face, voice, body, words and what just happened are clues | none of them proves a feeling, not even all together",
+  "steps": "notice what can be seen or heard, guess two things it might be, then ask or wait | maybe is a good word",
+  "many": "folded arms can go with cold, cross, thinking or just resting; tears can go with sadness, joy, pain or an onion; a smile can go with joy, shyness or good manners",
+  "differ": "people show feelings in different ways | some do not look at the one who speaks, some flap or rock when glad, some are silent in a new place, some look for a word in another language | that is their way, not a mistake",
+  "ask": "the person knows most about it | they may say it, say I do not know, or not want to say; then leave it",
+  "not_job": "child can care, and does not have to guess right or make others happy"
+ },
+ "can": {
+  "notice": {
+   "claim": "recognize",
+   "does": "says what can be seen or heard before guessing"
+  },
+  "ask": {
+   "claim": "produce",
+   "does": "asks kindly and goes by the answer"
+  },
+  "differ": {
+   "claim": "explain",
+   "does": "does not take one way of looking or moving as proof"
+  },
+  "photo": {
+   "claim": "transfer",
+   "does": "guesses from a picture, then checks with the person"
+  },
+  "real": {
+   "claim": "produce",
+   "does": "takes an interest in how a person near child is"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "what-do-you-see",
+   "can": "notice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "does": "folds your arms and pulls up your shoulders",
+      "truth": "I was cold",
+      "need": "nothing more"
+     },
+     {
+      "does": "frowns at a piece of paper",
+      "truth": "I was thinking hard",
+      "need": "a piece of paper"
+     },
+     {
+      "does": "holds a hand over your mouth and shakes a little",
+      "truth": "I was trying not to laugh",
+      "need": "nothing more"
+     },
+     {
+      "does": "looks at the floor, turning slowly",
+      "truth": "I was looking for something I dropped",
+      "need": "nothing more"
+     },
+     {
+      "does": "walks up and down and looks at the door",
+      "truth": "I was looking forward to a visitor",
+      "need": "a door in view"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "stand or sit where child can see all of you | say: this is a game, I am acting | adult {does}, without a word, for about five breaths",
+   "ask": "ask: what do you see me do? | then: what might it be? and what else could it be? | then: how can you find out? | when child asks you, answer: {truth} | if child does not ask, say: you could ask me",
+   "watch": [
+    {
+     "see": "says what you do, then makes a guess or two",
+     "means": "may keep seeing and guessing apart",
+     "next": "swap: child acts, you guess wrong and ask"
+    },
+    {
+     "see": "says a feeling at once, such as: you are cross",
+     "means": "jumps to the guess | common",
+     "next": "say: maybe; what did you see that made you think so?"
+    },
+    {
+     "see": "asks you straight away",
+     "means": "knows the best way",
+     "next": "answer, then ask: what had you guessed?"
+    },
+    {
+     "see": "is sure, also after your answer",
+     "means": "may hold on to the first idea",
+     "next": "say: it did look like that from outside; only I could know how it was inside"
+    },
+    {
+     "see": "looks uneasy",
+     "means": "may not know that it is acting",
+     "next": "stop, smile and say: that was only a game"
+    }
+   ],
+   "safety": "tell child first that you are acting"
+  },
+  {
+   "id": "ask-and-then",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "looks": "Mo sits alone behind a cushion",
+      "says": "I like it quiet; I am fine",
+      "fits": "leave Mo in peace, and maybe say: see you later"
+     },
+     {
+      "looks": "Mo rubs its eyes, and they are wet",
+      "says": "I got sand in my eye",
+      "fits": "get a grown-up, who can rinse the eye"
+     },
+     {
+      "looks": "Mo stands by the others who are playing, and says nothing",
+      "says": "I want to play too, but I do not know how",
+      "fits": "show Mo the game, or say: come with me"
+     },
+     {
+      "looks": "Mo kicks at the floor",
+      "says": "I do not want to say",
+      "fits": "say: all right; I am over there if you want me"
+     },
+     {
+      "looks": "Mo holds its knee and is very quiet",
+      "says": "I fell, and it hurts",
+      "fits": "call a grown-up, and stay with Mo; calling at once, before asking, is right too when somebody is hurt"
+     }
+    ]
+   },
+   "materials": "two toys, Pip and Mo",
+   "setup": "act out: {looks} | Pip has seen it | child is Pip, adult is Mo",
+   "ask": "ask: what could Pip say or do? | child tries | Mo answers: {says} | ask: and now? what does Pip do? | fits: {fits}",
+   "watch": [
+    {
+     "see": "asks, and does what the answer says",
+     "means": "may see that asking comes before helping",
+     "next": "swap: child is Mo and makes up an answer"
+    },
+    {
+     "see": "hugs Mo or brings something at once",
+     "means": "wants to help",
+     "next": "Mo says: oh! please ask me first; try once more"
+    },
+    {
+     "see": "tells Mo what Mo feels: you are sad",
+     "means": "a guess said as if sure",
+     "next": "Mo says: am I? ask me"
+    },
+    {
+     "see": "goes on asking when Mo does not want to talk",
+     "means": "wants to know",
+     "next": "say: Mo said no for now; Pip can say: I am over there if you want me"
+    },
+    {
+     "see": "does not know what to say",
+     "means": "the words may be new, or child may be shy",
+     "next": "offer: are you all right? or no words: Pip sits down a little way off and waves"
+    }
+   ],
+   "safety": "pretend only"
+  },
+  {
+   "id": "pip-gets-it-wrong",
+   "can": "differ",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "scene": "Pip talks to Lulu, and Lulu looks out of the window",
+      "thought": "Lulu is not listening to me",
+      "truth": "I can listen better when I look away"
+     },
+     {
+      "scene": "Pip brings a kite, and Lulu flaps both hands and makes a loud noise",
+      "thought": "Lulu is angry about the kite",
+      "truth": "I was so glad, and that is how I show it"
+     },
+     {
+      "scene": "Lulu is new here and has not said a word all morning",
+      "thought": "Lulu does not like us",
+      "truth": "I speak another language at home; I am looking for the words"
+     },
+     {
+      "scene": "Pip falls into a puddle, and Lulu giggles",
+      "thought": "Lulu is mean",
+      "truth": "I got a fright, and then I giggle; are you hurt?"
+     },
+     {
+      "scene": "Pip says hello, and Lulu hides behind a grown-up",
+      "thought": "Lulu is cross with me",
+      "truth": "I am shy at first; please wave, and give me some time"
+     }
+    ]
+   },
+   "materials": "two toys, Pip and Lulu",
+   "setup": "say: {scene} | Pip thinks: {thought}",
+   "ask": "ask: does Pip know that for sure? what else could it be? | then: how could Pip find out? | then tell what Lulu says: {truth} | ask: so what will Pip do next time?",
+   "watch": [
+    {
+     "see": "finds another reason, or says Pip could ask",
+     "means": "may know that people show things in their own way",
+     "next": "ask: is there something you do that others may get wrong?"
+    },
+    {
+     "see": "says Pip is right",
+     "means": "may go by what most people do",
+     "next": "tell again what Lulu said; ask: who knows best?"
+    },
+    {
+     "see": "says Lulu should do it like the others",
+     "means": "may think there is one proper way",
+     "next": "say: Lulu's way is fine too; both can play together"
+    },
+    {
+     "see": "says: I do that too",
+     "means": "knows it from the inside",
+     "next": "listen; ask what others should know about it"
+    }
+   ],
+   "safety": "no names of real children who do this"
+  },
+  {
+   "id": "ask-the-one-in-the-picture",
+   "can": "photo",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "look": [
+      "look at the face, then at the hands",
+      "look at what is going on around them",
+      "look at how they stand or sit"
+     ]
+    },
+    "rows": [
+     {
+      "who": "a grown-up in your family",
+      "need": "a phone if they are not here",
+      "check": "ask the person: we have a picture of you; how was it for you?",
+      "shy": "may be shy with the person or the phone",
+      "tell": "you ask, child listens"
+     },
+     {
+      "who": "a friend of yours",
+      "need": "a phone if they are not here",
+      "check": "ask the person: we have a picture of you; how was it for you?",
+      "shy": "may be shy with the person or the phone",
+      "tell": "you ask, child listens"
+     },
+     {
+      "who": "you, on a day your child knows about",
+      "need": "nothing more",
+      "check": "child asks you: how was it for you? you answer truly",
+      "shy": "may not feel like asking",
+      "tell": "tell in one sentence how it was for you"
+     }
+    ]
+   },
+   "materials": "a photo of {who} | {need}",
+   "setup": "look at it together | choose a happy or ordinary day",
+   "ask": "ask: what do you see? {look} | then: how might it have been just then? and what else? | then {check} | compare: what did we guess, what did they say?",
+   "watch": [
+    {
+     "see": "guesses, asks, and is surprised or pleased by the answer",
+     "means": "may see that a picture shows only a bit",
+     "next": "ask: what could the picture not tell us?"
+    },
+    {
+     "see": "says: happy, they are smiling",
+     "means": "people often smile for photos",
+     "next": "ask: do people smile when somebody says, smile?"
+    },
+    {
+     "see": "tells what happened that day",
+     "means": "remembers it, or was told | what happened is a good clue",
+     "next": "ask: and how was that for them?"
+    },
+    {
+     "see": "does not want to ask",
+     "means": "{shy}",
+     "next": "{tell}"
+    }
+   ],
+   "safety": "leave out photos of someone child is missing badly just now | do not send photos of children to people you do not know"
+  },
+  {
+   "id": "how-is-it-for-me-now",
+   "can": "real",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "when": [
+      "on the way home",
+      "while you cook",
+      "at bedtime"
+     ],
+     "mine": [
+      "I am a bit tired, and glad we are together",
+      "I am looking forward to the weekend",
+      "I am a little cross about something I spilled"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "an ordinary moment {when} | your feeling is small and fit for child to hear",
+   "ask": "say: guess how I am just now; you may ask me things | child guesses, asks or shrugs | tell the truth in one sentence, such as: {mine} | say: only I could know that for sure | child need not do anything about it | then, if child likes: shall I guess about you? you tell me if I am wrong",
+   "watch": [
+    {
+     "see": "guesses and asks",
+     "means": "takes an interest",
+     "next": "answer truly, also when the guess was near: almost"
+    },
+    {
+     "see": "tells how child is",
+     "means": "own feeling comes first",
+     "next": "listen to it; yours can wait"
+    },
+    {
+     "see": "wants to cheer you up",
+     "means": "cares",
+     "next": "say: thank you; you do not have to change it"
+    },
+    {
+     "see": "watches your face often and tries hard to keep you happy",
+     "means": "may be worried about you, or about trouble at home",
+     "next": "say: grown-up feelings are my job; do something nice together; if there is trouble at home, get help for yourself too"
+    },
+    {
+     "see": "does not care for the game",
+     "means": "fine",
+     "next": "leave it"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no grown-up troubles | no score | your word on child's own feeling: ask, never tell"
+  }
+ ],
+ "left_out": {
+  "match a face to a feeling": "one face does not mean one feeling",
+  "the same line in different voices, a feeling that changes in a story": "feelings-in-stories has them",
+  "two people, two feelings": "happy-sad-angry-scared and my-feelings-are-mine have it",
+  "comforting someone": "feeling-sad and being-kind-to-others have it",
+  "any screen task": "marking a face right or wrong teaches that faces give the answer"
+ }
+}

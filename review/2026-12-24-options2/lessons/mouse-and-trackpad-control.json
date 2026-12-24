@@ -1,0 +1,11 @@
+{
+ "id": "mouse-and-trackpad-control",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"The file is moved to a new folder\"",
+   "new": "    - \"The file is moved into a brand new folder\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

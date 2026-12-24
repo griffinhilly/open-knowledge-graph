@@ -1,0 +1,11 @@
+{
+ "id": "the-sun",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"A star -- a huge ball of hot, glowing gas that produces light and heat through nuclear reactions\"",
+   "new": "    - \"A star: a huge ball of hot, glowing gas\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

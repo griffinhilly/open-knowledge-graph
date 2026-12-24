@@ -1,0 +1,78 @@
+{
+ "topic": "positional-vocabulary-above-below",
+ "understand": {
+  "higher-lower": "above = higher than | below = lower than",
+  "compared-to": "always compared with something",
+  "both": "one thing can be above one thing and below another",
+  "touching-or-not": "above and below work with or without touching | on top of and under are often right as well"
+ },
+ "can": {
+  "pick": {"claim":"recognize","does":"hears the word, picks the picture that fits"},
+  "place": {"claim":"recognize","does":"moves hand or thing to an unusual place from the word alone"},
+  "say": {"claim":"produce","does":"tells a place with above or below, no pointing"},
+  "middle": {"claim":"explain","does":"says what one thing is above and what it is below"},
+  "spot": {"claim":"transfer","does":"finds things above or below something in real places"}
+ },
+ "errors": {
+  "opposite-place": {"looks":"picks above for below, or below for above","suggests":"may know it is about up and down, not which word is which","next":"do both words in one turn: hand above, hand below"},
+  "another-place": {"looks":"picks the one beside","suggests":"word may be new, or may mean only near","next":"use head and knees: above, below"}
+ },
+ "tasks": [
+  {"id":"pick-the-picture","can":"pick","mode":"CHECK","judge":"screen","medium":"screen","level":2,"gen":"place","params":{"words":["above","below"],"things":["fish","shoe","bear"],"anchors":["cloud","box","clock"]},"items":8},
+  {"id":"hand-above-hand-below","can":"place","mode":"DO","judge":"adult","medium":"adult","level":1,"gen":"adultCard",
+   "params": {"slots": {"one": ["above"], "two": ["below"], "part": ["chin", "belly button", "nose"]}, "swap": ["one", "two"]},
+   "materials": "none", "setup": "stand facing each other | adult keeps own hands still behind the back",
+   "ask": "child puts one flat hand on the {part} | ask child to move it {one} the {part} | wait | hand back on the {part} | then {two} the {part} | reason: a hanging arm is already below, so the hand must start on the {part}",
+   "watch": [
+    {"see": "right both times without looking for help", "means": "may know both words", "next": "child gives the orders, adult sometimes gets it wrong"},
+    {"see": "does the opposite each time", "means": "may know up and down, not which word is which", "next": "say higher with above, lower with below, try again"},
+    {"see": "leaves the hand on the {part} both times", "means": "may hear only the body part", "next": "move your own hand with child: up for above, down for below"},
+    {"see": "watches adult for a clue", "means": "may be reading faces and hands", "next": "play it from behind the child"}],
+   "safety": ""},
+  {"id":"not-in-it","can":"place","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard",
+   "params": {"slots":{"word":["above","below"]},"rows":[{"thing":"spoon","anchor":"cup"},{"thing":"sock","anchor":"shoe"},{"thing":"block","anchor":"open box"}]},
+   "materials": "{thing} | {anchor}", "setup": "adult holds the {anchor} still in the air, level with child's chest | child has the {thing}",
+   "ask": "ask child to hold the {thing} {word} the {anchor} | adult gives no pointing and no glance",
+   "watch": [
+    {"see":"holds it {word}, in the air","means":"may be using the word, not habit","next":"ask for the other word"},
+    {"see":"puts it in the {anchor}","means":"may be doing the usual thing with it","next":"ask what in looks like, then what {word} looks like"},
+    {"see":"opposite place","means":"may know up and down, not which word is which","next":"do above and below in one turn"},
+    {"see":"holds it at the side","means":"may hear the word as near","next":"start with hands: high, then low"}],
+   "safety": "a block must be too big to swallow | empty cup, nothing breakable"},
+  {"id":"tell-the-toy","can":"say","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard",
+   "params": {"slots":{"word":["above","below"],"anchor":["a chair seat","a table","a low shelf"]}},
+   "materials": "two soft toys | a cloth", "setup": "second toy has its eyes covered with a cloth | adult holds the first toy in the air {word} {anchor}, not touching it",
+   "ask": "say: the other toy cannot see. Tell it where its friend is, only with words | if child points: it cannot see your finger",
+   "watch": [
+    {"see": "says {word}, or another word that is true for this place", "means": "can put a place into words", "next": "move the toy from above to below, or from below to above, ask again"},
+    {"see": "says there, or points", "means": "may know the place, not yet the word", "next": "say it for child: {word} {anchor}; move the toy from above to below, or from below to above, ask again"},
+    {"see": "names {anchor} only", "means": "may be halfway there", "next": "ask: is it higher or lower than that?"},
+    {"see": "says the opposite word", "means": "may be mixing the pair up", "next": "hold the toy above, then below, say both"}],
+   "safety": ""},
+  {"id":"the-one-in-the-middle","can":"middle","mode":"DO","judge":"adult","medium":"adult","level":3,"gen":"adultCard",
+   "params": {"slots":{},"rows":[{"top":"spoon","mid":"plate","low":"table"},{"top":"sock","mid":"book","low":"chair seat"},{"top":"soft toy","mid":"box","low":"floor"}]},
+   "materials": "{top} | {mid}", "setup": "{mid} on the {low}, {top} on the {mid} | for the adult to know: the {mid} is above the {low} and below the {top}",
+   "ask": "ask: what is the {mid} above? | then: what is the {mid} below? | then: how can it be both?",
+   "watch": [
+    {"see":"answers both, says it depends what you compare with","means":"may know that the words need something to compare with","next":"move the {top} under the {mid}: what is true now?"},
+    {"see":"answers one, stuck on the other","means":"may think a thing is either above or below","next":"cover the {low}, ask; then cover the {top}, ask"},
+    {"see":"swaps the two","means":"may be mixing up the words, or answering what is above the {mid}","next":"touch the {mid} first, then move a finger up, then down"},
+    {"see":"says it is in the middle","means":"true | a good way to see it","next":"ask what is on each side: up and down"}],
+   "safety": "nothing breakable"},
+  {"id":"look-up-look-down","can":"spot","mode":"DO","judge":"adult","medium":"adult","level":1,"gen":"adultCard",
+   "params": {"slots":{"word":["above","below"],"ref":["the table","the window","the door handle","a big branch of a tree"]},"avoid":[{"word":"above","ref":"a big branch of a tree"}]},
+   "materials": "none", "setup": "stand where you can both see {ref} | many answers are right",
+   "ask": "ask child to find things {word} {ref} | take turns, two each",
+   "watch": [
+    {"see":"everything named is {word}","means":"may use the word in new places","next":"now something {word} that but {word} something else too"},
+    {"see":"names things near {ref}, high or low","means":"may hear the word as near","next":"ask of each one: higher or lower than {ref}?"},
+    {"see":"names things in the other direction","means":"may be mixing up the pair","next":"point up and say above, point down and say below"},
+    {"see":"names one, then stops","means":"may be done, or stuck for names","next":"let child point; adult says the word"}],
+   "safety": "outside: away from traffic | no climbing | no leaning on windows"}
+ ],
+ "left_out": {
+  "above or below, choose one, as the only evidence": "a guess is right half the time | cards use placing and telling as well",
+  "beside, between, behind": "other position words belong to positional-words",
+  "likely pairs such as a bird above a tree": "child can answer from habit without the word"
+ }
+}

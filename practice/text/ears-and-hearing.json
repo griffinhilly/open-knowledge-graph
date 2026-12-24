@@ -1,0 +1,188 @@
+{
+ "title": "Ears and hearing",
+ "intro": "Sound makes the air shake, parts deep inside the head shake too, and a message goes to the brain. A sound is fainter further away, very loud sound can harm the ears for good, and some people hear little or nothing and may use sign language, hearing aids, implants, writing or pictures.",
+ "errors": {},
+ "tasks": {
+  "point-to-the-sound": {
+   "title": "Point to the sound",
+   "materials": "A quiet room. A sheet of paper if you crumple one, and two wooden spoons to carry and tap together if you tap.",
+   "setup": "Your child sits in the middle with eyes closed, or covered by their own hands. Tiptoe to a new place each time. Do about six turns, mixed up.",
+   "say": "\"Point to where the sound is.\" Then {sound}, {from}, an arm's length or more away. Your child opens their eyes to check each time. Then swap: your child makes the sound and you point.",
+   "watch": [
+    {
+     "see": "Points to the correct place, or close to it, each time.",
+     "means": "Your child may be able to tell where a sound comes from.",
+     "next": "Try from further away, or softer."
+    },
+    {
+     "see": "Is correct for left and right, but off for front and behind or up and down.",
+     "means": "Those are harder for everybody.",
+     "next": "Do left and right again, then mix one in."
+    },
+    {
+     "see": "Follows your footsteps.",
+     "means": "That is clever, and it is hearing too.",
+     "next": "Walk about between turns, then stand still before you make the sound."
+    },
+    {
+     "see": "Often points to one side only, or does not notice soft sounds.",
+     "means": "Your child may be tired, playing, or have a blocked ear. This game is not a hearing test.",
+     "next": "Ask a doctor about a hearing check if you notice this at other times too."
+    }
+   ],
+   "safety": "Soft sounds only, never right beside an ear. Your child may open their eyes at any time."
+  },
+  "hand-behind-the-ear": {
+   "title": "Hand behind the ear",
+   "materials": "You need {sound}.",
+   "setup": "Sit facing the sound, a few steps away. Show how: a hand curved like a bowl, held just behind the ear, pushing it forward a little. Try {first}, a few times each way.",
+   "say": "\"What changes? What do you think your hand is doing?\" For you: it is usually a little louder and clearer with the hands, because the hand catches more of the sound, as the outside of the ear does. Then turn round, with your backs to the sound, and ask, \"Does it still help?\" The usual result is no. It is often fainter, because the hand is now in the way of the sound.",
+   "watch": [
+    {
+     "see": "Says it is louder or clearer.",
+     "means": "Your child may notice that shape helps to catch sound.",
+     "next": "Ask, \"Which animals have big ears that turn?\""
+    },
+    {
+     "see": "Says it is the same.",
+     "means": "The change is small.",
+     "next": "Use a softer sound, move further away and hold each way longer."
+    },
+    {
+     "see": "Covers the ears.",
+     "means": "Covering makes sound quieter. It is the opposite, and worth finding.",
+     "next": "Ask, \"Which way lets more sound in?\""
+    },
+    {
+     "see": "Makes the hand open and close.",
+     "means": "Your child is testing.",
+     "next": "Ask, \"What does the sound do each time?\""
+    }
+   ],
+   "safety": "Nothing goes into the ear, not a finger either. Keep the sound soft. If your child has a hearing aid, a hand near it can make it whistle. If so, stop and choose another card."
+  },
+  "feel-it-shake": {
+   "title": "Feel it shake",
+   "materials": "You need {thing}. For a pot lid, add a wooden spoon.",
+   "setup": "Try it first yourself, to be sure you can feel it. Your child feels {eyes}. A child who hears little keeps eyes open, to see you and your signs.",
+   "say": "Do this: {make}. Ask, \"What do your fingers feel?\" Then {stop}, and ask, \"What do you feel now? What do you hear?\" For you: there is a buzz or tickle while there is sound, and none when it stops. A thing that makes sound is shaking.",
+   "watch": [
+    {
+     "see": "Says it buzzes, tickles or shakes, and stops with the sound.",
+     "means": "Your child may link sound with shaking.",
+     "next": "Find something else that buzzes, such as the fridge or a washing machine."
+    },
+    {
+     "see": "Feels nothing.",
+     "means": "Your child may be pressing too hard, or the sound is too soft.",
+     "next": "Touch more lightly, or {again}."
+    },
+    {
+     "see": "Cares only for the sound.",
+     "means": "The sound is the big news.",
+     "next": "Do it again with the ears resting, only fingers."
+    },
+    {
+     "see": "Cannot hear it, or not well.",
+     "means": "Your child can feel it all the same.",
+     "next": "Go by the fingers: on, off, strong, weak."
+    }
+   ],
+   "safety": "Tap a lid gently, away from faces. A hand rests on the neck and never presses."
+  },
+  "walk-till-it-fades": {
+   "title": "Walk till it fades",
+   "materials": "You need {sound}.",
+   "setup": "Start close to the sound. Walk away slowly together, {place}, stopping to listen.",
+   "say": "At each stop ask, \"Can you still hear it?\" Where it has gone ask, \"Is it still making its sound, do you think? How could we find out?\" Go back and check. For you: it is still going, but too faint over there for our ears. You may hear it from further away than your child does, or less far, and both are fine.",
+   "watch": [
+    {
+     "see": "Says it is still going and you are too far away.",
+     "means": "Your child may know that a sound can go on with nobody hearing it.",
+     "next": "Ask, \"How could we hear it from here?\""
+    },
+    {
+     "see": "Says it stopped.",
+     "means": "What we cannot hear seems gone.",
+     "next": "Leave somebody or a toy to watch it, then go back and look."
+    },
+    {
+     "see": "Hears it all the way.",
+     "means": "You have a quiet home or a loud sound.",
+     "next": "Close a door between you and ask, \"What does the door do?\""
+    },
+    {
+     "see": "Says yes at every stop.",
+     "means": "\"Yes\" may be a habit word.",
+     "next": "Now and then stop the sound in secret, and ask what they hear."
+    }
+   ],
+   "safety": "This is a game, not a hearing test. For a tap, use a plastic bowl, stay beside your child and empty it at once after. Keep doors from closing on fingers. Keep the battery cover of a clock or timer screwed shut. If a button battery is swallowed, or is in an ear or nose, go to the emergency room at once. Do not wait for signs. Hotline: 1-800-498-8666."
+  },
+  "too-loud-for-bear": {
+   "title": "Too loud",
+   "materials": "You need {who}.",
+   "setup": "Tell this story: {who} is there, and {noise}. Make the noise only a little, with your voice.",
+   "say": "\"It is too loud for {who}. What could {who} do? Show me.\" Then ask, \"Is there another way?\" Good ways: {help}.",
+   "watch": [
+    {
+     "see": "Moves the toy away, turns it down or covers its ears.",
+     "means": "Your child may know that we can act when it is too loud.",
+     "next": "Ask, \"Which way keeps out the most noise?\""
+    },
+    {
+     "see": "Says tell a grown-up.",
+     "means": "That is a good way, always.",
+     "next": "Ask, \"And until the grown-up comes?\""
+    },
+    {
+     "see": "Makes the noise louder.",
+     "means": "Noise is exciting.",
+     "next": "Let {who} say, \"Ouch, too loud. What now?\""
+    },
+    {
+     "see": "Tells of a noise they fear.",
+     "means": "Your child has trusted you with it.",
+     "next": "Agree on a sign they can use next time, and go away from the noise together."
+    }
+   ],
+   "safety": "No real loud noise. Small ear plugs are a choking risk. For young children, use protectors that cover the ear.",
+   "values": {
+    "a toy bear": "your toy bear",
+    "a doll": "the doll"
+   }
+  },
+  "no-voice-message": {
+   "title": "No voice message",
+   "materials": "Nothing, or paper and a crayon.",
+   "setup": "Close by, whisper this to your child or show it to them: \"{message}.\" Then settle {how}. Wave to get each other's attention.",
+   "say": "\"Tell it to me with no voice and no sound.\" Do only what the signs tell, as if you had never heard the message. Then send a new one, and your child guesses. After, say, \"Many people who do not hear talk with their hands. It is called sign language, and it is a whole language.\"",
+   "watch": [
+    {
+     "see": "Uses hands, face or a picture.",
+     "means": "Your child may know that messages can go by eye.",
+     "next": "Make it harder: say who, or when."
+    },
+    {
+     "see": "Moves the lips without a sound.",
+     "means": "This partly works. Some people do read lips, and it is hard.",
+     "next": "Ask, \"What could your hands do?\""
+    },
+    {
+     "see": "Says it aloud.",
+     "means": "Voice is the habit.",
+     "next": "Smile, put your finger on your lips and try again."
+    },
+    {
+     "see": "Already signs, or has a device or cards.",
+     "means": "Your child has a strong way of talking.",
+     "next": "Ask them to teach you this one."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "from across the room": "across the room from each other"
+   }
+  }
+ }
+}

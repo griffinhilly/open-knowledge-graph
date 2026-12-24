@@ -1,0 +1,17 @@
+{
+ "id": "environmental-sounds",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Sounds made only by instruments\", \"Sounds you hear in the world around you, like birds, cars, and rain\", \"Sounds made only by people talking\", \"Sounds that happen only at night\"]",
+   "new": "  options: [\"Sounds made only by instruments\", \"Sounds from the world around you\", \"Sounds made only by people talking\", \"Sounds that happen only at night\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"Only in music lessons\", \"Only indoors in your house\", \"Outside in the world and indoors too—everywhere!\", \"Only in zoos\"]",
+   "new": "  options: [\"Only in music lessons\", \"Only indoors in your house\", \"Everywhere, outside and in\", \"Only in zoos\"]",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

@@ -1,0 +1,345 @@
+{
+ "topic": "weight-comparison",
+ "understand": {
+  "fair-test": "to compare: both things, held the same way, at the same time; or one on each side of a tool",
+  "wait": "a tool gives its answer when it stops moving",
+  "chain": "if the first is heavier than the second, and the second heavier than the third, the first is heavier than the third",
+  "match": "adding the same small thing again and again can make two sides match"
+ },
+ "can": {
+  "feel": {
+   "claim": "recognize",
+   "does": "tells by feel alone which hand holds the heavier thing"
+  },
+  "tool": {
+   "claim": "transfer",
+   "does": "reads which is heavier from how far something stretches"
+  },
+  "match": {
+   "claim": "produce",
+   "does": "adds things until two bags feel about the same"
+  },
+  "chain": {
+   "claim": "explain",
+   "does": "works out an untested pair from two tested ones"
+  },
+  "fair": {
+   "claim": "explain",
+   "does": "says what is wrong with an unfair weighing"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "eyes-shut",
+   "can": "feel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "side": [
+      "left hand",
+      "right hand"
+     ]
+    },
+    "rows": [
+     {
+      "a": "a small full can",
+      "b": "a rolled-up sock"
+     },
+     {
+      "a": "a large potato",
+      "b": "a spoon"
+     },
+     {
+      "a": "a paperback book",
+      "b": "a paper napkin"
+     }
+    ]
+   },
+   "materials": "{a} | {b}",
+   "setup": "sit on the floor | child shuts eyes, palms up | adult puts {a} on child's {side}, {b} on the other",
+   "ask": "ask: lift up the hand with the lighter one. Which hand has the heavier one? | then do it again; adult sometimes swaps them, sometimes not | first answer: heavier in the {side}",
+   "watch": [
+    {
+     "see": "right each time, also after a swap",
+     "means": "may be going by feel",
+     "next": "choose two things closer in weight"
+    },
+    {
+     "see": "names the things, then answers from that",
+     "means": "found another way | a clever one",
+     "next": "put each in a matching cloth bag"
+    },
+    {
+     "see": "lifts the heavier hand for lighter",
+     "means": "may be mixing the two words up",
+     "next": "eyes open: name each hand, heavier, lighter"
+    },
+    {
+     "see": "always says the same hand",
+     "means": "may be guessing, or that arm may be stronger",
+     "next": "swap them slowly with eyes open, feel it change"
+    },
+    {
+     "see": "peeks",
+     "means": "feeling without looking may be odd or no fun",
+     "next": "leave eyes open, adult holds a cloth over the hands"
+    }
+   ],
+   "safety": "nothing heavier than child lifts easily | dropped things hurt toes: sit on the floor | cans: no sharp edges"
+  },
+  {
+   "id": "stretchy-legs",
+   "can": "tool",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "a small full can",
+      "two": "a rolled-up sock",
+      "result": "the leg with the can hangs lower",
+      "ms": "says the higher one is heavier",
+      "mm": "may read up as more",
+      "mn": "pull one leg down gently: that is what heavy does"
+     },
+     {
+      "one": "a large potato",
+      "two": "a ball of crumpled paper",
+      "result": "the leg with the potato hangs lower",
+      "ms": "says the higher one is heavier",
+      "mm": "may read up as more",
+      "mn": "pull one leg down gently: that is what heavy does"
+     },
+     {
+      "one": "a new bar of soap",
+      "two": "another bar of the same soap",
+      "result": "the two legs hang about level",
+      "ms": "says one must be heavier",
+      "mm": "may think there is always a heavier one, or sees a tiny gap",
+      "mn": "swap the two over and look again: about the same"
+     }
+    ]
+   },
+   "materials": "a pair of old stretchy tights | {one} | {two}",
+   "setup": "adult holds the tights up by the waist, feet hanging free, and first shows both empty feet are level | adult tries it alone first: very thick tights stretch too little | things go down into the feet: {one} in one, {two} in the other",
+   "ask": "child holds {one} and {two} first | ask: what will the legs do? | let go gently, wait until the bouncing stops | ask: what do the legs tell us? | answer: {result}",
+   "watch": [
+    {
+     "see": "waits, then tells what it shows about the two weights",
+     "means": "may know how the tool gives its answer",
+     "next": "find two things that are hard to tell by hand"
+    },
+    {
+     "see": "answers while it is still bouncing",
+     "means": "may not know yet that the end place counts",
+     "next": "count to five together, then look"
+    },
+    {
+     "see": "{ms}",
+     "means": "{mm}",
+     "next": "{mn}"
+    },
+    {
+     "see": "is surprised, changes own guess",
+     "means": "uses what the tool shows",
+     "next": "ask what fooled the first guess"
+    }
+   ],
+   "safety": "tights: never round a neck, adult holds them, put away after | feet and faces clear: things swing | cans: no sharp edges"
+  },
+  {
+   "id": "make-it-match",
+   "can": "match",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "n": [
+      2,
+      3
+     ],
+     "thing": [
+      "spoons",
+      "large blocks"
+     ],
+     "start": [
+      "empty",
+      "already holding five"
+     ]
+    }
+   },
+   "materials": "two matching cloth bags with handles | 8 {thing}, all alike",
+   "setup": "adult hides {n} in one bag | child's bag is {start} | child holds bags by the handles only",
+   "ask": "ask child to add or take out {thing}, one at a time, until the two bags feel about the same | then open both and count | hidden: {n}",
+   "watch": [
+    {
+     "see": "changes one, holds both, changes again, ends within one of {n}",
+     "means": "may be using the hands as a balance | one off is close",
+     "next": "try with a different number"
+    },
+    {
+     "see": "ends far from {n}",
+     "means": "small differences are hard to feel",
+     "next": "try 1 hidden and 6 in the other bag: which way must we go?"
+    },
+    {
+     "see": "adds when it should take out, or the other way round",
+     "means": "may be mixing up which way to go",
+     "next": "ask each time: which bag is heavier now?"
+    },
+    {
+     "see": "does not hold the two bags together",
+     "means": "may be going by memory of the feel",
+     "next": "one in each hand, at the same time"
+    },
+    {
+     "see": "feels through the cloth to count",
+     "means": "a clever way to know | not by weight",
+     "next": "handles only this time"
+    }
+   ],
+   "safety": "nothing with points or edges | large things only for under 3 or if child mouths things | cloth bags only, never plastic | no bag over a head"
+  },
+  {
+   "id": "the-pair-we-did-not-try",
+   "can": "chain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "circle",
+      "y": "square",
+      "z": "star"
+     },
+     {
+      "x": "star",
+      "y": "circle",
+      "z": "square"
+     },
+     {
+      "x": "square",
+      "y": "star",
+      "z": "circle"
+     }
+    ]
+   },
+   "materials": "three matching cloth bags | paper signs: circle, square, star | 3 small full cans of the same kind | crumpled paper",
+   "setup": "out of child's sight: two cans in the {x} bag, one can in the {y} bag, crumpled paper in the {z} bag | tops closed",
+   "ask": "child holds {x} and {y}: which is heavier? | child holds {y} and {z}: which is heavier? | bags down, no more lifting | ask: {x} or {z}, which would be heavier? how can you know without trying? | then try it | answer: {x}, because it beats {y}, and {y} beats {z}",
+   "watch": [
+    {
+     "see": "says {x}, tells about the one in the middle",
+     "means": "may be putting two answers together",
+     "next": "put all three in a line, lightest to heaviest"
+    },
+    {
+     "see": "says {x}, because it felt very heavy",
+     "means": "a fair reason | from memory of the feel",
+     "next": "ask what the {y} bag tells us"
+    },
+    {
+     "see": "wants to lift them first",
+     "means": "wants to be sure | a careful idea",
+     "next": "guess first, then lift"
+    },
+    {
+     "see": "says {z}, or does not know",
+     "means": "two answers may be a lot to hold",
+     "next": "draw the winner of each go, look at the drawings"
+    }
+   ],
+   "safety": "nothing heavier than child lifts easily | dropped things hurt toes: sit on the floor | cans: no sharp edges | cloth bags only, never plastic | no bag over a head"
+  },
+  {
+   "id": "toy-weighs-wrong",
+   "can": "fair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "shoe",
+      "b": "book",
+      "does": "looks at both, touches neither, and says the bigger one is heavier",
+      "fix": "hold both; looking does not tell",
+      "need": "nothing else"
+     },
+     {
+      "a": "orange",
+      "b": "sock",
+      "does": "holds only the first one, and says it is the heavier one",
+      "fix": "hold the other one too; it takes two to compare",
+      "need": "nothing else"
+     },
+     {
+      "a": "spoon",
+      "b": "cup",
+      "does": "puts the spoon in a bag with a full can, the cup in an empty bag, and says the spoon is heavier",
+      "fix": "nothing else in the bags, or the same kind of can in both; the can did the pulling",
+      "need": "two matching cloth bags and a full can"
+     },
+     {
+      "a": "book",
+      "b": "shoe",
+      "does": "rests the book on the floor, holds only the shoe up, and says the book weighs nothing",
+      "fix": "lift both; the floor is holding the book",
+      "need": "nothing else"
+     }
+    ]
+   },
+   "materials": "a soft toy | {a} | {b} | {need}",
+   "setup": "toy wants to know which is heavier, the {a} or the {b} | adult plays the toy",
+   "ask": "toy {does} | ask: is that a good way to find out? what should toy do? | child shows toy | answer: {fix}",
+   "watch": [
+    {
+     "see": "says what is wrong and shows a fair way",
+     "means": "may know what a fair test needs",
+     "next": "child plays a toy that weighs wrong"
+    },
+    {
+     "see": "shows a fair way, does not say what was wrong",
+     "means": "may know it in the hands first",
+     "next": "ask what toy forgot"
+    },
+    {
+     "see": "only tells which is heavier",
+     "means": "may be answering toy's question | fine",
+     "next": "say: how could toy find out alone?"
+    },
+    {
+     "see": "agrees with toy",
+     "means": "may trust the toy",
+     "next": "do it both ways and compare"
+    }
+   ],
+   "safety": "nothing heavier than child lifts easily | dropped things hurt toes: sit on the floor | nothing breakable | can: no sharp edges | cloth bags only, never plastic"
+  }
+ ],
+ "left_out": {
+  "big against heavy, finding things, hanger balance, putting three in order": "measurement-comparison-weight",
+  "first words, one bag that changes, wet and dry": "comparing-weights-heavier-lighter",
+  "any screen task": "weight cannot be felt on a screen",
+  "scales with numbers, rubber bands": "numbers come later | rubber bands snap"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "id": "empathy-understanding-how-others-feel",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Feeling sorry that someone had a bad experience\", \"Imagining what it would be like to be in someone else's situation\", \"Agreeing with everything someone says\", \"Feeling the exact same emotion as another person\"]",
+   "new": "  options: [\"Feeling sorry that someone had a bad experience\", \"Imagining how it is to be in someone's place\", \"Agreeing with everything someone says\", \"Feeling the exact same emotion as another person\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"'You will probably do fine, so stop worrying'\", \"'I remember feeling scared when I had to present. It is okay to feel nervous'\", \"'Think about something else. It is only a presentation'\", \"'I am never nervous when I have to speak'\"]",
+   "new": "  options: [\"'You will probably do fine, so stop worrying'\", \"'I felt scared to present too. It is okay to be nervous'\", \"'Think about something else. It is only a presentation'\", \"'I am never nervous when I have to speak'\"]",
+   "why": "Question 4: the right option was clearly the longest."
+  }
+ ]
+}

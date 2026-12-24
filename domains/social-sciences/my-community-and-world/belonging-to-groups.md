@@ -23,12 +23,26 @@ status: draft
 People belong to many different groups throughout their lives — families, friend groups, classes, teams, clubs, and communities. Being part of a group means sharing something in common with others and working together. Groups give people a sense of belonging, help them learn, and allow them to accomplish things they could not do alone.
 
 ## How It's Best Learned
-Have children list all the groups they belong to (family, class, sports team, scouts, neighborhood). Create a Venn diagram showing groups two classmates share and groups that are different. Play cooperative games where the whole group must work together to succeed. Discuss what it feels like to be included and what it feels like to be left out.
+Start with a group from a story, or a team you both know. Ask, "What do they share? What does each one do?"
+
+Then compare it with people at a bus stop. They are in one place. Ask, "Are they a group?"
+
+Do a job together that takes two or more, such as folding a big sheet. Ask what each one gave. Nobody goes under the sheet. Clear the floor.
+
+If your child likes, draw a map of groups. Small ones count: two friends, you and the dog, people who like one song. Do not count the groups, and do not compare with other children.
+
+Next, think up a club. Ask what members must share and what may differ. Then change a rule so that one more person can join.
+
+If your child talks about being left out, listen first and do not ask for names. Say that it hurts, and that one no is not a no from everybody. If your child often feels alone, talk with the teacher or the doctor.
+
+If your child gets stuck and calls everything a group, ask what is left of it when they all go home.
 
 ## Common Misconceptions
-- Children may think you can only belong to one group at a time.
-- Some children believe that everyone in a group must be exactly the same.
-- Children may think that being left out of one group means nobody wants them anywhere.
+- Your child may think a person can be in one group only. Think of somebody in a story who is in a family, a class and a choir on one day.
+- Your child may say all members are the same. Find two who share the game and nothing else.
+- Your child may call people standing in one place a group. Ask what they share and whether they know it.
+- Your child may think being left out here means being unwanted everywhere. Listen, then think of one person or place where your child is welcome.
+- Your child may think one has to stay in a group. Say that one may leave a group that hurts people, and tell a grown-up.
 
 ## Questions
 
@@ -36,45 +50,45 @@ Have children list all the groups they belong to (family, class, sports team, sc
 - question: "How many groups can a person belong to?"
   type: multiple-choice
   options:
-    - "Only one group at a time"
-    - "Exactly two groups"
-    - "Many different groups at the same time"
-    - "No groups until you are a grown-up"
-  answer: 2
-  explanation: "A person can belong to many different groups at the same time. You might be part of a family, a school class, a soccer team, and a neighborhood all at once. Each group is a different part of your life."
+    - "Just one, the family"
+    - "One at school and one at home"
+    - "Only as many as they have friends"
+    - "Many at once"
+  answer: 3
+  explanation: "One person can be in a family, a class and a choir on the same day. There is no fixed number, and nobody needs many."
 
 - question: "Everyone in a group must like all the same things."
   type: true-false
   answer: false
   explanation: "People in a group share something in common, but they do not have to be the same in every way. A soccer team shares a love of soccer, but the players might have different favorite foods, different families, and different hobbies outside of soccer."
 
-- question: "Name three groups you belong to and what you have in common with the other members."
+- question: "Name three groups and say what the members of each share. Take them from a story, make them up, or use your own if you like."
   type: short-answer
-  answer: "Examples include: my family (we live together and care for each other), my class (we learn together at the same school), and my soccer team (we practice and play games together). Each group shares something different in common."
-  explanation: "A good answer names at least three groups and identifies what the members share — it could be a place, an activity, a goal, or a relationship."
+  answer: "For example: a choir shares songs, a class shares a teacher and a room, and the players on a team share a game."
+  explanation: "A good answer names three groups and what the members share, such as a place, an activity, a goal or a tie between people."
 
 - question: "What is one important benefit of belonging to a group?"
   type: multiple-choice
   options:
-    - "You never have to think for yourself"
-    - "You can accomplish things you could not do alone"
-    - "You get to tell other people what to do"
-    - "You do not have to follow any rules"
+    - "You always get your way"
+    - "You can do more together"
+    - "You need no rules"
+    - "You never feel alone"
   answer: 1
-  explanation: "One of the biggest benefits of belonging to a group is that you can accomplish things together that would be impossible alone. A team can win a game, a class can put on a play, and a community can build a park — none of those can be done by just one person."
+  explanation: "A choir can sing in several voices, and one person cannot. A group does not mean you always get your way. You can feel alone in a group too, and then tell somebody."
 
 - question: "Being part of a group means you have something in common with the other members."
   type: true-false
   answer: true
-  explanation: "Groups are formed around something shared — a place, an interest, a goal, or a relationship. Your family shares a home and love. Your class shares a school and a teacher. Your team shares a sport. That shared element is what makes the group a group."
+  explanation: "Groups are formed around something shared: a place, an interest, a goal or a tie between people. People in a family are tied to each other, in one home or in several. Your class shares a school and a teacher. Your team shares a sport. That shared element is what makes the group a group."
 ```
 
 ## Explainer
 
-Think about all the groups you are part of right now. You are a member of a **family**. You belong to a **school class**. Maybe you are on a **sports team**, in a **club**, or part of a **religious group**. You are also part of a **neighborhood** and a **community**. That is a lot of groups, and each one is an important part of who you are.
+Think of some groups you know. People may belong to a **family**, a **school class**, a **sports team**, a **club** or a **religious group**. Some people have many groups and some have a few, and both are fine. A small one, such as two friends, counts too.
 
-A **group** is simply two or more people who share something in common. What they share might be a **place** (like living in the same neighborhood), an **activity** (like playing on the same basketball team), a **goal** (like learning math together in class), or a **relationship** (like being part of the same family). Groups can be big or small, and you can belong to many of them at the same time.
+A **group** is two or more people who share something and know that they belong together. People who only wait for the same bus are in one place. They become a group if they start to do something together. What they share might be a **place** (like living in the same neighborhood), an **activity** (like playing on the same basketball team), a **goal** (like learning math together in class), or a **relationship** (like being part of the same family). Groups can be big or small, and you can belong to many of them at the same time.
 
-Being part of a group gives you a **sense of belonging** — that warm feeling of knowing that other people accept you and want you around. It also helps you learn important skills like **cooperation** (working together), **communication** (sharing your ideas), and **compromise** (finding solutions that work for everyone). These skills will help you your entire life.
+Being part of a group can give you a **sense of belonging** — that warm feeling of knowing that other people accept you and want you around. It also helps you learn important skills like **cooperation** (working together), **communication** (sharing your ideas), and **compromise** (finding solutions that work for everyone). These skills will help you your entire life.
 
-Groups also let people accomplish things that would be impossible for one person alone. One person cannot put on a school play, but a whole class can. One person cannot win a relay race, but a team of runners can. One person cannot build a community garden, but a group of neighbors can. When people come together in a group, they combine their strengths and make up for each other's weaknesses. That is the real power of belonging.
+Some things take more than one, such as a song in two voices, a relay race or carrying a long table. Other things one person can do, but it is quicker or more fun together. One person cannot win a relay race, but a team of runners can. One person could dig a garden for everybody, but it would take far longer than it takes a group of neighbors. When people come together in a group, they combine their strengths and make up for each other's weaknesses. That is the real power of belonging.

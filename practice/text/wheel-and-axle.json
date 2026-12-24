@@ -1,0 +1,170 @@
+{
+ "title": "Wheel and axle",
+ "intro": "Your child is learning that a wheel and axle are fixed together and turn together. Turning the wide part gives more force over a longer way, turning the thin part gives speed, and wheels on a cart roll so that nothing scrapes.",
+ "errors": {
+  "which-part-is-turned": {
+   "means": "Your child may be mixing up turning the wheel and turning the axle, since both turn at once.",
+   "next": "Ask, \"Where does the push come in: at the wide part or the thin part?\""
+  },
+  "only-carries": {
+   "means": "Your child may take a machine that turns something for a wheel that only rolls along, as most wheels we see are on carts.",
+   "next": "Ask, \"Does turning it make something else turn?\""
+  },
+  "rolling-looks-like-a-machine": {
+   "means": "Your child may think a wheel on a cart multiplies force or speed, since all wheels look alike.",
+   "next": "Ask, \"Is anybody turning the axle, or is the cart just pushed?\""
+  },
+  "wheels-must-roll": {
+   "means": "Your child may think it is no wheel and axle unless it rolls on the ground, because the word wheel brings cars to mind.",
+   "next": "Ask, \"Is there a wide part fixed to a thin part?\""
+  },
+  "force-for-free": {
+   "means": "Your child may think a bigger wheel makes extra work or asks nothing in return, because it feels easier.",
+   "next": "Ask, \"How far did your hand travel?\""
+  },
+  "wrong-way-round": {
+   "means": "Your child may have turned the rule round, since two things change at once.",
+   "next": "Twist a bottle by its body and then by its neck."
+  },
+  "rim-and-axle-turn-apart": {
+   "means": "Your child may think the axle turns more or less often than the wheel, because the rim does move faster.",
+   "next": "Put a mark on both and count turns."
+  },
+  "small-touch": {
+   "means": "Your child may think wheels help because so little of them touches the ground, which many books say.",
+   "next": "Ask, \"Does the part that touches the ground slide?\""
+  }
+ },
+ "lines": {
+  "whl": "What does the wheel do here? Tap one. Then tap the check mark.",
+  "whl.w": "A hand or foot moves the wide part a long way, and the thin part turns with more force.",
+  "whl.a": "The thin part in the middle is driven, and the wide part sweeps round far and fast.",
+  "whl.c": "Nobody turns its axle. It keeps the load from scraping over the ground.",
+  "axl.knob": "Why was the knob easier? Tap one. Then tap the check mark.",
+  "axl.knob.why": "It does the same job, spread over a longer way round.",
+  "axl.four": "How hard must you push at the rim of the wheel? Tap one. Then tap the check mark.",
+  "axl.four.why": "The wheel is 4 times as wide, so you need a quarter of the force.",
+  "axl.way": "How far did your hand travel? Tap one. Then tap the check mark.",
+  "axl.way.why": "That long way is the price for the small force.",
+  "axl.turns": "How often does the axle turn? Tap one. Then tap the check mark.",
+  "axl.turns.why": "The wheel and the axle are fixed together.",
+  "axl.rim": "Which one travels faster? Tap one. Then tap the check mark.",
+  "axl.rim.why": "In one turn the fly goes round a much bigger circle.",
+  "axl.ground": "What do you say to Mia? Tap one. Then tap the check mark.",
+  "axl.ground.why": "Rolling along is a different job of wheels.",
+  "axl.scrape": "Why does the box move easily? Tap one. Then tap the check mark.",
+  "axl.scrape.why": "The spot that touches the ground does not slide. Rubbing is left mostly at the small, smooth axles.",
+  "axl.stuck": "What is it like to pull the cart now? Tap one. Then tap the check mark.",
+  "axl.stuck.why": "Without turning, the wheels scrape.",
+  "axl.oil": "Where does the oil belong? Tap one. Then tap the check mark.",
+  "axl.oil.why": "That is where the parts rub. Oil on the floor or tires would only make them slip.",
+  "axl.thick": "Which one turns a tight screw with less force from your hand? Tap one. Then tap the check mark.",
+  "axl.thick.why": "The handle is the wheel. Wider means less force and a longer way.",
+  "axl.fan": "What is true of the tips of the blades? Tap one. Then tap the check mark.",
+  "axl.fan.why": "Driving the thin part gives speed and costs force.",
+  "axl.bike": "What happens when the pedals go round once? Tap one. Then tap the check mark.",
+  "axl.bike.why": "The chain moves 40 teeth, and that is two rounds for the small gear."
+ },
+ "tasks": {
+  "three-jobs-of-a-wheel": {
+   "title": "Three jobs of wheels",
+   "about": "This checks whether your child can tell the three jobs of wheels apart."
+  },
+  "wide-and-thin": {
+   "title": "Wide and thin",
+   "about": "This checks whether your child can explain the trade and how wheels cut rubbing."
+  },
+  "twist-against-me": {
+   "title": "Twist against me",
+   "values": {
+    "one holds the wide body, the other the neck, not the cap": "One of you holds the wide body, the other the neck, not the cap.",
+    "one holds the thick part, the other the thin handle": "One of you holds the thick part, the other the thin handle.",
+    "one turns by the ends of the pencil, the other holds the tube itself": "One of you turns by the ends of the pencil, the other holds the tube itself."
+   },
+   "materials": "You need {thing}. Also a dry cloth if hands are damp.",
+   "setup": "Sit facing each other at a table. {hold}",
+   "say": "Say, \"We both twist, slowly, in opposite ways. Who will win? Bet first.\" Then swap ends and bet again. Usual result: the one at the wide part wins, often even a child against a grown-up who does not use full strength. Answer: {ans}. Ask, \"Whose hand moved farther?\" Turn it on the table a quarter turn and look.",
+   "watch": [
+    {
+     "see": "Says the wide part goes farther round, so it needs less force.",
+     "means": "Your child has the trade.",
+     "next": "Ask, \"What if the bottle were as wide as a bucket?\""
+    },
+    {
+     "see": "Says you let them win.",
+     "means": "That is fair to suspect.",
+     "next": "Swap ends, then ask a third person to try."
+    },
+    {
+     "see": "The hand at the thin part slips.",
+     "means": "There is less grip there, so the test is not quite fair.",
+     "next": "Wrap a rubber band or cloth round the thin part and try again."
+    },
+    {
+     "see": "Says the wide part is stronger.",
+     "means": "A good start.",
+     "next": "Ask, \"Where does the extra force come from? Is it for free?\""
+    }
+   ],
+   "safety": "Twist slowly, with no jerks, and stop if a wrist hurts. No glass."
+  },
+  "scrape-or-roll": {
+   "title": "Scrape or roll",
+   "values": {
+    "how would you move a stone block across a yard this way?": "\"How would you move a stone block across a yard this way?\"",
+    "are big rollers better than small ones? test it": "\"Are big rollers better than small ones?\" Test it.",
+    "which directions can it go now? where have you seen balls used like that? there are small steel balls inside the wheels of skates and bikes": "\"Which ways can it go now? Where have you seen balls used like that?\" There are small steel balls inside the wheels of skates and bikes."
+   },
+   "materials": "A heavy book, or a box with books in it. One thick rubber band, a piece of string and a ruler. Also {rollers}.",
+   "setup": "Tie the string round the book and hook the band to it.",
+   "say": "Pull it slowly over the floor, or the middle of a big table, and measure the band. Ask before, \"What will change with these under it?\" Put the rollers under it: {rollers}. Try and measure again. Usual result: the band hardly stretches. Ask, \"Where did it rub before? Where does it rub now?\" Then ask: {more}",
+   "watch": [
+    {
+     "see": "Says the rollers turn, so nothing scrapes.",
+     "means": "Your child has the reason.",
+     "next": "Ask, \"Where does a real cart still rub?\" It rubs at the axle."
+    },
+    {
+     "see": "Says less of it touches the table.",
+     "means": "This is often said and is not the main point.",
+     "next": "Tape the rollers to the table so that they cannot turn. They touch just as little. Ask, \"What does the band say?\""
+    },
+    {
+     "see": "Pencils or cans come out at the back.",
+     "means": "That is right: they roll slower than the book.",
+     "next": "Ask, \"How do carts solve that?\" The axle holds the wheel in place."
+    }
+   ],
+   "safety": "Keep rubber bands away from every face and eye. You put them on and take them off, and put them away after. Never put string around a neck, and put it away after. Keep fingers and toes out from under the book, and keep it away from the edge of the table. Marbles and small round things are a choking risk for a child under 3 or one who mouths things. Pick them up from the floor at once."
+  },
+  "make-it-easier-to-turn": {
+   "title": "Make it turn easier",
+   "materials": "You need {thing}. Things to add: cardboard, tape, a craft stick, cloth and a big lid.",
+   "setup": "Let your child try to turn it with two fingertips first.",
+   "say": "Say, \"Make it easier to turn, without turning any harder.\" Your child plans, builds and tries. One way: {idea}. Ask, \"What is the wheel now, and what is the axle? What does it cost?\"",
+   "watch": [
+    {
+     "see": "Makes the part for the hand wider.",
+     "means": "Your child uses the idea.",
+     "next": "Ask, \"How wide is too wide?\""
+    },
+    {
+     "see": "Adds only grip, such as cloth.",
+     "means": "That is a real help and another idea: more friction.",
+     "next": "Ask, \"That stops slipping. What would make the push itself smaller?\""
+    },
+    {
+     "see": "Tapes something on that turns by itself.",
+     "means": "It is not fixed, and wheel and axle must turn together.",
+     "next": "Ask, \"Does the thin part turn when yours turns?\""
+    },
+    {
+     "see": "Says it costs nothing.",
+     "means": "The cost is easy to miss.",
+     "next": "Count how far the hand goes for one turn."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Leave faucets, stoves and locks alone: this is for a small thing on the table. Use dough from a shop, or cooked, never made with raw flour. It is not for eating, and many kinds contain wheat, so check for allergy. Never put string around a neck. Small lids are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

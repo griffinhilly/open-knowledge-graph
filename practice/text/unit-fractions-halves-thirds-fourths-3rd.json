@@ -1,0 +1,182 @@
+{
+ "title": "Fractions of everyday things",
+ "intro": "Your child is learning what halves, thirds and fourths mean, and to find them in an hour, a foot or a dollar.",
+ "errors": {
+  "thinks-of-a-hundred": {
+   "means": "Your child may be dividing 100, as with cents.",
+   "next": "Ask, \"How many minutes, hours or inches has the whole?\""
+  },
+  "takes-the-bottom-away": {
+   "means": "Your child may be taking away where the whole is divided.",
+   "next": "Draw the whole as a bar and cut it into equal parts."
+  },
+  "takes-the-bottom-number": {
+   "means": "Your child may be reading the bottom number as the amount.",
+   "next": "Ask, \"Into how many parts do we divide the whole? How long is one?\""
+  },
+  "slips-in-dividing": {
+   "means": "Your child may have a slip in dividing.",
+   "next": "Multiply back and ask, \"Do the parts fill the whole?\""
+  },
+  "takes-another-part": {
+   "means": "Your child may be mixing up the names.",
+   "next": "Say how many equal parts there are, then divide."
+  },
+  "picks-another-part": {
+   "means": "Your child may be guessing.",
+   "next": "Draw it and count all parts, then the colored ones."
+  },
+  "takes-the-colored-count": {
+   "means": "Your child may be using the wrong number.",
+   "next": "Ask, \"How many shares like the colored one fill the shape?\""
+  },
+  "knows-only-one-colored-part": {
+   "means": "Your child may expect just one colored part.",
+   "next": "Draw it and move the colored parts together."
+  },
+  "counts-the-parts-only": {
+   "means": "Your child may think that any three parts are thirds.",
+   "next": "Draw three very different parts and ask, \"Is each one a fair share?\""
+  },
+  "says-none": {
+   "means": "Your child may not know that the number of equal parts gives the name.",
+   "next": "Count all parts: 2, 3 or 4. That number gives the name."
+  },
+  "compares-colored-with-white": {
+   "means": "Your child may compare colored with white, not with all.",
+   "next": "Ask, \"How many parts are there altogether?\""
+  }
+ },
+ "tasks": {
+  "part-of-an-hour-or-a-foot": {
+   "title": "Part of an hour or a foot",
+   "about": "This checks whether your child finds a half, third or fourth of everyday measures."
+  },
+  "how-much-is-colored-in": {
+   "title": "How much is colored?",
+   "about": "This checks whether your child tells how much is colored, also when several small parts make one fourth."
+  },
+  "fill-it-by-eye": {
+   "title": "Fill it by eye",
+   "materials": "A clear plastic cup or jar with straight sides, no glass, a jug with cool water, a tray, a paper strip as tall as the cup and a bit of paper tape.",
+   "setup": "Put the empty cup on the tray. Stay beside your child.",
+   "say": "Say, \"Fill it to {f}, by eye.\" Your child pours and stops. Ask, \"How can we test it?\" Hold the strip upright against the cup, fold back what sticks out, then fold it {h}. The fold nearest the bottom shows the place. Ask, \"Too much or too little?\" Your child pours or tips until it fits. Ask, \"How many times would this much fill the cup?\" Answer: {n}.",
+   "watch": [
+    {
+     "see": "Takes the water level for another part and says it is {z}.",
+     "means": "Judging by eye is hard, and that is the point.",
+     "next": "Look with your eyes level with the water."
+    },
+    {
+     "see": "Fills a cup that gets wider at the top to the fold.",
+     "means": "Then the top part holds more. The test works for straight sides.",
+     "next": "Ask, \"Would a cup with slanting sides cheat us?\""
+    },
+    {
+     "see": "Measures from the top.",
+     "means": "Then the empty part is what was measured.",
+     "next": "Ask, \"Where does the water start?\""
+    },
+    {
+     "see": "Comes closer the second time.",
+     "means": "Your child may have a picture of the part in mind.",
+     "next": "Try another part without the strip."
+    }
+   ],
+   "safety": "Stay beside your child near water. Use plastic, no glass, and cool water, never hot. Wipe up spills. Empty cup and jug at once after."
+  },
+  "what-does-one-third-mean": {
+   "title": "What does one third mean?",
+   "materials": "Two or three paper strips of the same length and a pencil.",
+   "setup": "Read this out in a calm voice, with no hint: {s}.",
+   "say": "Ask, \"Is that right? Show me with a strip or a drawing. If it is not, how would you say it so that it is right?\" Answer: {a}. One way to show it: {e}.",
+   "watch": [
+    {
+     "see": "Agrees or disagrees and gives no reason.",
+     "means": "Your child may have guessed.",
+     "next": "Ask, \"How could we see it?\""
+    },
+    {
+     "see": "Shows it with parts that are not equal.",
+     "means": "Your child may know the rule and not use it.",
+     "next": "Ask, \"Would you be happy with any of these parts?\""
+    },
+    {
+     "see": "Puts the sentence right in words of their own.",
+     "means": "Your child may know what the numbers mean.",
+     "next": "Ask, \"Can you make up a wrong one for me?\""
+    },
+    {
+     "see": "Says that it depends on the size of the bar.",
+     "means": "That is a good thought when two different bars are compared. Here it is one bar.",
+     "next": "Ask, \"Is it the same bar or are there two?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "life": "How much is that? Tap one. Then tap the check mark.",
+  "shade": "How much of the shape is colored? Tap one. Then tap the check mark.",
+  "life.hour2": "How much is that? Tap one. Then tap the check mark.",
+  "life.hour2.why": "An hour has 60 minutes. 60 ÷ 2 = 30.",
+  "life.hour3": "How much is that? Tap one. Then tap the check mark.",
+  "life.hour3.why": "An hour has 60 minutes. 60 ÷ 3 = 20.",
+  "life.hour4": "How much is that? Tap one. Then tap the check mark.",
+  "life.hour4.why": "An hour has 60 minutes. 60 ÷ 4 = 15.",
+  "life.foot2": "How much is that? Tap one. Then tap the check mark.",
+  "life.foot2.why": "A foot has 12 inches. 12 ÷ 2 = 6.",
+  "life.foot3": "How much is that? Tap one. Then tap the check mark.",
+  "life.foot3.why": "A foot has 12 inches. 12 ÷ 3 = 4.",
+  "life.foot4": "How much is that? Tap one. Then tap the check mark.",
+  "life.foot4.why": "A foot has 12 inches. 12 ÷ 4 = 3.",
+  "life.dollar2": "How much is that? Tap one. Then tap the check mark.",
+  "life.dollar2.why": "A dollar has 100 cents. 100 ÷ 2 = 50.",
+  "life.dollar4": "How much is that? Tap one. Then tap the check mark.",
+  "life.dollar4.why": "A dollar has 100 cents. 100 ÷ 4 = 25.",
+  "life.day2": "How much is that? Tap one. Then tap the check mark.",
+  "life.day2.why": "A day has 24 hours. 24 ÷ 2 = 12.",
+  "life.day3": "How much is that? Tap one. Then tap the check mark.",
+  "life.day3.why": "A day has 24 hours. 24 ÷ 3 = 8.",
+  "life.day4": "How much is that? Tap one. Then tap the check mark.",
+  "life.day4.why": "A day has 24 hours. 24 ÷ 4 = 6.",
+  "life.yard2": "How much is that? Tap one. Then tap the check mark.",
+  "life.yard2.why": "A yard has 36 inches. 36 ÷ 2 = 18.",
+  "life.yard3": "How much is that? Tap one. Then tap the check mark.",
+  "life.yard3.why": "A yard has 36 inches. 36 ÷ 3 = 12.",
+  "life.yard4": "How much is that? Tap one. Then tap the check mark.",
+  "life.yard4.why": "A yard has 36 inches. 36 ÷ 4 = 9.",
+  "life.pound2": "How much is that? Tap one. Then tap the check mark.",
+  "life.pound2.why": "A pound has 16 ounces. 16 ÷ 2 = 8.",
+  "life.pound4": "How much is that? Tap one. Then tap the check mark.",
+  "life.pound4.why": "A pound has 16 ounces. 16 ÷ 4 = 4.",
+  "life.gallon2": "How much is that? Tap one. Then tap the check mark.",
+  "life.gallon2.why": "A gallon has 4 quarts. 4 ÷ 2 = 2.",
+  "life.year3": "How much is that? Tap one. Then tap the check mark.",
+  "life.year3.why": "A year has 12 months. 12 ÷ 3 = 4.",
+  "life.year4": "How much is that? Tap one. Then tap the check mark.",
+  "life.year4.why": "A year has 12 months. 12 ÷ 4 = 3.",
+  "shade.w0": "2 of 4: every 2 parts together are one share, and 2 such shares fill the shape.",
+  "shade.w1": "3 of 6: every 3 parts together are one share, and 2 such shares fill the shape.",
+  "shade.w2": "4 of 8: every 4 parts together are one share, and 2 such shares fill the shape.",
+  "shade.w3": "1 of 3: the colored part is one share, and 3 such shares fill the shape.",
+  "shade.w4": "2 of 6: every 2 parts together are one share, and 3 such shares fill the shape.",
+  "shade.w5": "3 of 9: every 3 parts together are one share, and 3 such shares fill the shape.",
+  "shade.w6": "4 of 12: every 4 parts together are one share, and 3 such shares fill the shape.",
+  "shade.w7": "1 of 4: the colored part is one share, and 4 such shares fill the shape.",
+  "shade.w8": "2 of 8: every 2 parts together are one share, and 4 such shares fill the shape.",
+  "shade.w9": "3 of 12: every 3 parts together are one share, and 4 such shares fill the shape.",
+  "shade.w10": "4 of 16: every 4 parts together are one share, and 4 such shares fill the shape.",
+  "shade.w11": "1 + 1 = 2 parts in all, 1 of them colored: that is one half.",
+  "shade.w12": "1 + 2 = 3 parts in all, 1 of them colored: that is one third.",
+  "shade.w13": "2 + 4 = 6 parts in all, 2 of them colored: that is one third.",
+  "shade.w14": "1 + 3 = 4 parts in all, 1 of them colored: that is one fourth.",
+  "shade.w15": "2 + 6 = 8 parts in all, 2 of them colored: that is one fourth.",
+  "shade.w16": "3 + 3 = 6 parts in all, 3 of them colored: that is one half.",
+  "shade.w17": "1 + 4 = 5 parts in all, 1 of them colored: that is 1/5.",
+  "shade.w18": "2 + 3 = 5 parts in all, 2 of them colored: that is 2/5.",
+  "shade.w19": "1 + 5 = 6 parts in all, 1 of them colored: that is 1/6.",
+  "shade.w20": "The parts are not equal, so counting them does not tell how much is colored.",
+  "shade.w21": "The parts are not equal, so counting them does not tell how much is colored.",
+  "shade.w22": "The parts are not equal, so counting them does not tell how much is colored."
+ }
+}

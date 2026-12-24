@@ -1,0 +1,121 @@
+{
+ "title": "Properties of rocks",
+ "intro": "Your child is learning that hardness, texture, color and luster can be seen, felt or tested. No single one names a rock; several together do.",
+ "errors": {
+  "goes-by-color": {
+   "means": "Color is what you see first, so your child may let it decide.",
+   "next": "Ask, \"Do you know two things of the same color that are quite different?\""
+  },
+  "mixes-hard-and-rough": {
+   "means": "Rough things may feel tough to your child.",
+   "next": "Ask, \"Could a smooth stone be hard? Think of a glass marble.\""
+  },
+  "mixes-shine-and-color": {
+   "means": "Both shine and color are seen with the eyes, so they may blur together.",
+   "next": "Ask, \"A black shoe can be dull or polished. What changed?\""
+  },
+  "one-clue-is-enough": {
+   "means": "One clue is quick, and your child may have stopped there.",
+   "next": "Ask, \"Which other rock would fit that clue too?\""
+  },
+  "mixes-shine-and-feel": {
+   "means": "Smooth things often shine, so the two may seem like one.",
+   "next": "Have your child close their eyes and touch it. Ask, \"Which of the two can you still tell?\""
+  }
+ },
+ "tasks": {
+  "which-property": {
+   "title": "Which property?",
+   "about": "This checks whether your child can say which property a remark is about."
+  },
+  "what-does-the-test-say": {
+   "title": "What does it tell?",
+   "about": "This checks whether your child can draw a careful conclusion from tests."
+  },
+  "guess-my-rock": {
+   "title": "Guess my rock",
+   "materials": "Six clean stones that look a bit alike, each bigger than an egg.",
+   "setup": "Lay them in a row. One of you picks a stone in secret and describes it, and the other finds it.",
+   "say": "Say, \"Today's rule: {rule}.\" Take turns. After each round ask, \"Which word helped most? Which word fitted several stones?\" Tip: {why}.",
+   "watch": [
+    {
+     "see": "Uses words that fit only that stone.",
+     "means": "Your child describes like a scientist.",
+     "next": "Play with six stones that are even more alike."
+    },
+    {
+     "see": "Says big or nice.",
+     "means": "Ask what it is big compared to, or who finds it nice.",
+     "next": "Ask, \"Which word would still help if I could not see you?\""
+    },
+    {
+     "see": "You pick the wrong stone.",
+     "means": "That can be your fault too.",
+     "next": "Look at both stones together and ask which word would have told them apart."
+    }
+   ],
+   "safety": "Stones: hold them low over a table or the floor, feet out of the way. Nobody throws. Small things: choking risk for a child under 3 or one who mouths things. Count them and put them away after. Take stones only from places where taking them is allowed, away from roads, cliffs and water. Wash hands after."
+  },
+  "scratch-and-drop": {
+   "title": "Scratch and drop",
+   "materials": "Four or five different clean, dry stones, each bigger than an egg, a coin, water, a spoon and paper for a table of results.",
+   "setup": "Number the stones on scraps of paper. On the paper make a row for each stone.",
+   "say": "Test one property on all the stones. {first}. Before each, ask, \"What do you expect?\" Write the result. What it means: {result}. Then ask, \"{ask2}\" Ask, \"Which two stones would you mix up if you had only color?\"",
+   "values": {
+    "hardness: rub a corner of your fingernail on it, then the edge of a coin": "Hardness: rub a corner of your fingernail on it, then the edge of a coin",
+    "water: put one drop of water on each dry stone and watch for two minutes": "Water: put one drop of water on each dry stone and watch for two minutes",
+    "weight: hold a stone in one hand and one of about the same size in the other, and feel which pulls down more": "Weight: hold a stone in one hand and one of about the same size in the other, and feel which pulls down more",
+    "which of your stones would make the best steps for a door?": "Which of your stones would make the best steps for a door?",
+    "which of your stones would crack more easily in a cold winter, with ice inside it?": "Which of your stones would crack more easily in a cold winter, with ice inside it?",
+    "why can a small stone weigh more than a big one?": "Why can a small stone weigh more than a big one?"
+   },
+   "watch": [
+    {
+     "see": "Wipes the line before deciding.",
+     "means": "Your child tests with care.",
+     "next": "Ask, \"What other test would tell these two apart?\""
+    },
+    {
+     "see": "Says all of them are hard.",
+     "means": "Many stones are harder than a coin.",
+     "next": "Say, \"Hard is a fair word for most of them.\" Then add a piece of chalk, and compare."
+    },
+    {
+     "see": "Results differ from side to side.",
+     "means": "A stone can hold several minerals, and weather softens its outside.",
+     "next": "Write down both, and test a fresh spot."
+    }
+   ],
+   "safety": "A swallowed coin, or maybe swallowed: call a doctor at once, also when your child seems fine. If it could have been a button battery: emergency room at once. Trouble breathing: 911. Scratch away from fingers and face, only on old stones that are yours. No nails, knives or glass. No hammer: chips fly into eyes. Small things: choking risk for a child under 3 or one who mouths things. Count them and put them away after. Wash hands after."
+  }
+ },
+ "lines": {
+  "which-property": "Which property is this about? Tap one. Then tap the check mark.",
+  "which-property.hard": "Hardness is how easily it can be scratched.",
+  "which-property.tex": "Texture is how the surface feels, and the grains you can see in it.",
+  "which-property.col": "Color is which colors you see.",
+  "which-property.lus": "Luster is how it shines, or does not.",
+  "which-property.r4": "Chalk is so soft that nearly every stone scratches it.",
+  "which-property.r10": "The size of the grains or crystals belongs to texture.",
+  "which-property.r15": "Water changes how its color looks. Look at stones dry when you compare them.",
+  "which-property.r20": "How it shines is luster. A shine like a candle is called waxy.",
+  "rock-clues.gray": "Are they the same kind? Tap one. Then tap the check mark.",
+  "rock-clues.gray.why": "Many rocks can share a color. A second test tells them apart.",
+  "rock-clues.line": "Which is softer? Tap one. Then tap the check mark.",
+  "rock-clues.line.why": "A mark that wipes off is powder from the softer thing. A real scratch is a groove that stays.",
+  "rock-clues.polish": "What changed when it was polished? Tap one. Then tap the check mark.",
+  "rock-clues.polish.why": "Coarse-grained means big grains, not a rough feel.",
+  "rock-clues.light": "What is it, most likely? Tap one. Then tap the check mark.",
+  "rock-clues.light.why": "Pumice is lava that set hard while it was full of gas bubbles.",
+  "rock-clues.gold": "What do you know now? Tap one. Then tap the check mark.",
+  "rock-clues.gold.why": "Shine is one property. It says nothing about price or hardness.",
+  "rock-clues.drop": "What is different about B? Tap one. Then tap the check mark.",
+  "rock-clues.drop.why": "Sandstone, for example, lets water in between its grains.",
+  "rock-clues.floor": "Which property matters most? Tap one. Then tap the check mark.",
+  "rock-clues.floor.why": "Soft stone gets hollows where many feet step.",
+  "rock-clues.fizz": "Which rock fits? Tap one. Then tap the check mark.",
+  "rock-clues.fizz.why": "Limestone is made of a mineral that acid eats away, and a gas comes out.",
+  "rock-clues.one": "What would you ask for first? Tap one. Then tap the check mark.",
+  "rock-clues.one.why": "Coal, basalt and obsidian can all be black."
+ }
+}

@@ -1,0 +1,527 @@
+{
+ "topic": "air-pressure-and-wind",
+ "understand": {
+  "weight": "air has weight and presses on everything, from all sides, also when it is still",
+  "height": "the higher you go, the less air is above you, so the pressure drops",
+  "wind": "wind is air moving from higher toward lower pressure; the bigger the difference, the stronger it blows",
+  "sun": "the sun warms land and water unevenly; that starts the differences"
+ },
+ "can": {
+  "compare": {
+   "claim": "recognize",
+   "does": "finds where the air presses more and where less"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains wind and pressure in new cases"
+  },
+  "cup": {
+   "claim": "explain",
+   "does": "explains why water stays in a cup held upside down"
+  },
+  "door": {
+   "claim": "explain",
+   "does": "finds air moving between warm and cold and says why"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "puts a wrong idea about air right"
+  }
+ },
+ "errors": {
+  "still-air-does-not-press": {
+   "looks": "thinks only wind presses, or that air has no weight",
+   "suggests": "we feel moving air and not still air",
+   "next": "ask: what holds a suction cup on the wall in a room with no wind?"
+  },
+  "turns-the-wind-round": {
+   "looks": "has the wind blow from low to high, or swaps high and low",
+   "suggests": "high and low sound like up and down",
+   "next": "think of a pumped-up tire with a hole: which way does the air go?"
+  },
+  "mixes-height-and-pressure": {
+   "looks": "thinks pressure is higher the higher you go",
+   "suggests": "a high place and high pressure share a word",
+   "next": "ask: who carries more pillows, the lowest or the highest in the pile?"
+  },
+  "something-pushes-the-wind": {
+   "looks": "says trees, clouds or the spinning Earth make the wind",
+   "suggests": "trees do wave when it blows",
+   "next": "ask: is there wind on the open sea, where no tree stands?"
+  }
+ },
+ "lines": {
+  "more-or-less": "does the air press more here, or less?",
+  "more-or-less.hi": "higher pressure: more air is pressing here",
+  "more-or-less.lo": "lower pressure: less air is pressing here",
+  "more-or-less.r1": "at the beach you have all the air of the mountain and more above you",
+  "more-or-less.r2": "the deeper you are, the more air is above you",
+  "more-or-less.r3": "air is pushed out of the place with more pressure",
+  "more-or-less.r4": "H stands for high pressure",
+  "more-or-less.r5": "a lot of air is packed into little room",
+  "more-or-less.r6": "cool air is packed closer, so more of it presses down",
+  "more-or-less.r7": "high pressure often brings clear, calm weather",
+  "more-or-less.r8": "the gas inside is squeezed; you hear it rush out when the bottle is opened",
+  "more-or-less.r9": "pumps keep more air in the cabin than there is outside",
+  "more-or-less.r10": "there is a little more air above the foot than above the roof",
+  "more-or-less.r11": "most of the air lies below the top, so less presses from above",
+  "more-or-less.r12": "air flows to the place with less pressure",
+  "more-or-less.r13": "L stands for low pressure",
+  "more-or-less.r14": "warm air is spread out and light, so it presses less on the ground",
+  "more-or-less.r15": "in low pressure air rises and cools, and clouds form",
+  "more-or-less.r16": "a hurricane is a very deep low; that is why the wind rushes in so hard",
+  "more-or-less.r17": "up there about three quarters of the air is already below you",
+  "more-or-less.r18": "you take air out of the straw; the air outside then pushes the drink up",
+  "more-or-less.r19": "the fan pushes air out, so the air of the room streams in",
+  "more-or-less.r20": "some of the air is now below you, so less presses from above",
+  "wind-why.sea": "which way does the wind blow at the ground?",
+  "wind-why.sea.why": "pressure is lower over the warm land, so cooler air flows in from the sea",
+  "wind-why.map": "where is the wind stronger?",
+  "wind-why.map.why": "the same drop over a shorter way is like a steeper hill: the air moves faster",
+  "wind-why.feel": "why not?",
+  "wind-why.feel.why": "the pushes from all sides cancel, and your body pushes back from inside",
+  "wind-why.ears": "what has changed?",
+  "wind-why.ears.why": "the air in your ear still has the pressure of the valley until some of it gets out",
+  "wind-why.trees": "what would show that this is wrong?",
+  "wind-why.trees.why": "there are no trees at sea, and the wind there is often stronger",
+  "wind-why.chips": "why?",
+  "wind-why.chips.why": "the air inside is the same; outside there is less to hold it in",
+  "wind-why.spin": "what is the better answer?",
+  "wind-why.spin.why": "air that flows from high to low is turned aside a little by the spin",
+  "wind-why.night": "what may the wind do now?",
+  "wind-why.night.why": "now the sea is the warmer side, so the air at the ground flows toward it",
+  "wind-why.tire": "why does it go out and not in?",
+  "wind-why.tire.why": "air goes from higher to lower pressure; nothing pulls, it is pushed"
+ },
+ "tasks": [
+  {
+   "id": "more-or-less-pressure",
+   "can": "compare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "more-or-less",
+    "groups": {
+     "hi": "higher pressure",
+     "lo": "lower pressure"
+    },
+    "items": [
+     {
+      "t": "On the beach, compared with a mountain top",
+      "g": "hi",
+      "e": {
+       "lo": "mixes-height-and-pressure"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "In a deep valley, compared with the hills around it",
+      "g": "hi",
+      "e": {
+       "lo": "mixes-height-and-pressure"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Where the wind blows away from",
+      "g": "hi",
+      "e": {
+       "lo": "turns-the-wind-round"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The big H on a weather map",
+      "g": "hi",
+      "e": {
+       "lo": "turns-the-wind-round"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "In a pumped-up bike tire, compared with outside",
+      "g": "hi",
+      "e": {
+       "lo": "still-air-does-not-press"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Under heavy, cool air that sinks",
+      "g": "hi",
+      "e": {
+       "lo": "turns-the-wind-round"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Where the days stay calm and clear, most often",
+      "g": "hi",
+      "e": {
+       "lo": "turns-the-wind-round"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "In a closed soda bottle, compared with outside",
+      "g": "hi",
+      "e": {
+       "lo": "still-air-does-not-press"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "In a plane cabin high up, compared with the air outside",
+      "g": "hi",
+      "e": {
+       "lo": "mixes-height-and-pressure"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "At the foot of a skyscraper, compared with the roof",
+      "g": "hi",
+      "e": {
+       "lo": "mixes-height-and-pressure"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "On the top of Mount Everest, compared with the sea",
+      "g": "lo",
+      "e": {
+       "hi": "mixes-height-and-pressure"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Where the wind blows toward",
+      "g": "lo",
+      "e": {
+       "hi": "turns-the-wind-round"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The big L on a weather map",
+      "g": "lo",
+      "e": {
+       "hi": "turns-the-wind-round"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Under warm air that rises",
+      "g": "lo",
+      "e": {
+       "hi": "turns-the-wind-round"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Where clouds and rain are more likely",
+      "g": "lo",
+      "e": {
+       "hi": "turns-the-wind-round"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "In the middle of a hurricane",
+      "g": "lo",
+      "e": {
+       "hi": "turns-the-wind-round"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Ten kilometers up, compared with the ground",
+      "g": "lo",
+      "e": {
+       "hi": "mixes-height-and-pressure"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "In a straw while you drink, compared with outside",
+      "g": "lo",
+      "e": {
+       "hi": "still-air-does-not-press"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "In a running vacuum cleaner, compared with the room",
+      "g": "lo",
+      "e": {
+       "hi": "still-air-does-not-press"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Halfway up a mountain, compared with its foot",
+      "g": "lo",
+      "e": {
+       "hi": "mixes-height-and-pressure"
+      },
+      "w": "r20"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "why-does-it-blow",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "wind-why",
+    "items": [
+     {
+      "id": "sea",
+      "show": "On a sunny day the land gets hotter than the sea. The air over the land warms and rises.",
+      "a": "From the sea to the land",
+      "no": {
+       "From the land to the sea": "turns-the-wind-round",
+       "Nowhere, as warm air makes no wind": "something-pushes-the-wind"
+      }
+     },
+     {
+      "id": "map",
+      "show": "On map A, high and low pressure lie close together. On map B, they lie far apart. The numbers are the same.",
+      "a": "On map A",
+      "no": {
+       "On map B": "turns-the-wind-round",
+       "The same on both": "something-pushes-the-wind"
+      }
+     },
+     {
+      "id": "feel",
+      "show": "The air presses on your palm about as hard as a grown-up standing on it. You feel nothing.",
+      "a": "It presses from below just as hard.",
+      "no": {
+       "Still air does not really press.": "still-air-does-not-press",
+       "Skin is too thick to be pressed.": "still-air-does-not-press"
+      }
+     },
+     {
+      "id": "ears",
+      "show": "Your ears pop as a car climbs a mountain road.",
+      "a": "The air outside presses less.",
+      "no": {
+       "The air outside presses more.": "mixes-height-and-pressure",
+       "The wind blows into your ears.": "still-air-does-not-press"
+      }
+     },
+     {
+      "id": "trees",
+      "show": "A child says: trees make wind when they wave their branches.",
+      "a": "Strong wind far out at sea",
+      "no": {
+       "A tree that has lost its leaves": "something-pushes-the-wind",
+       "Quiet air in a big forest": "something-pushes-the-wind"
+      }
+     },
+     {
+      "id": "chips",
+      "show": "A closed bag of chips is packed near the sea. On a high mountain it is puffed up like a pillow.",
+      "a": "There is less push from outside.",
+      "no": {
+       "More air has got into the bag.": "mixes-height-and-pressure",
+       "The chips have grown in the cold.": "still-air-does-not-press"
+      }
+     },
+     {
+      "id": "spin",
+      "show": "Someone says: the wind comes from the Earth spinning.",
+      "a": "Spin bends wind; pressure starts it.",
+      "no": {
+       "Yes, the spin alone pushes the air.": "something-pushes-the-wind",
+       "No, the Earth does not spin at all.": "something-pushes-the-wind"
+      }
+     },
+     {
+      "id": "night",
+      "show": "At night the land cools faster than the sea.",
+      "a": "Turn, and blow out to sea",
+      "no": {
+       "Blow harder toward the land": "turns-the-wind-round",
+       "Stop until the sun is up": "something-pushes-the-wind"
+      }
+     },
+     {
+      "id": "tire",
+      "show": "A tire has a small hole. Air hisses out.",
+      "a": "Air is pushed harder from inside.",
+      "no": {
+       "Air always wants to be outdoors.": "something-pushes-the-wind",
+       "The outside air sucks it out.": "turns-the-wind-round"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "upside-down-cup",
+   "can": "cup",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "cover": "a stiff postcard",
+      "more": "turn the cup slowly on its side: does the card still hold? what does that say about where air pushes? (from all sides)"
+     },
+     {
+      "cover": "a flat piece cut from a thin plastic lid",
+      "more": "lift one edge of the cover a tiny bit with a fingernail: what happens? why? (air gets in, and the water falls)"
+     }
+    ]
+   },
+   "materials": "a plastic cup with a smooth rim | {cover}, larger than the rim | water | a deep tub or the bathtub | a towel",
+   "setup": "work over the tub | fill the cup to the very brim | lay the cover on top so that no bubble is left | hold the cover with a flat hand, turn the cup over, then slowly take the hand away",
+   "ask": "ask before: what will happen when I let go? | usual result: the cover stays and the water stays in, for a while | ask: the water is heavy. what holds it up? | answer: the air below pushes up on the cover, harder than the small weight of the water pushes down; the wet rim keeps air out | then: {more}",
+   "watch": [
+    {
+     "see": "says that air pushes from below",
+     "means": "knows that still air presses, and not only downward",
+     "next": "ask: would it work on the moon, with no air?"
+    },
+    {
+     "see": "says the water sticks or glues the card",
+     "means": "the wet rim helps to seal, so it is partly right",
+     "next": "you make a small hole in the bottom of the cup, and try again: air gets in above, and the water falls, though the card is just as wet"
+    },
+    {
+     "see": "it falls at once",
+     "means": "a bubble, a bent cover or a rough rim",
+     "next": "fill to the brim, use a flatter cover, press for a moment"
+    }
+   ],
+   "safety": "over a tub, not over a plug, a phone or a book | plastic cup, not glass | you cut the piece from the lid; its edges can be sharp | stay beside child at the water; empty every tub, bowl and cup at once after: a small child can drown even in a little water | wipe the wet floor"
+  },
+  {
+   "id": "two-winds-in-a-doorway",
+   "can": "door",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "the door between a warm room and a cool one, opened by a hand's width",
+      "low": "near the floor the strip leans toward the warm room",
+      "high": "near the top it often leans the other way, toward the cool room"
+     },
+     {
+      "place": "the door of the refrigerator, opened by a hand's width, for half a minute at most",
+      "low": "near the bottom the strip leans out into the kitchen, and cold air falls on your feet",
+      "high": "near the top it may lean in a little, or hardly move"
+     }
+    ]
+   },
+   "materials": "a strip of thin tissue paper, about as long as a hand | tape and a pencil to hang it from",
+   "setup": "tape the strip to the pencil so that it hangs free | close windows; turn off fans and any heating or cooling that blows air | the place: {place} | after you open the door, wait about ten seconds until its own swirl is over | keep still and breathe away from the strip",
+   "ask": "ask before: which way will the strip lean near the floor? and near the top? | try low first, then high; you hold it for the high place | usual result: {low}; {high} | ask: nobody blew. what moved the air? | answer: cool air is heavier; it presses a little more and flows in below, warm air goes out above | ask: where on Earth is there a warm side and a cool side? | land and sea, or the equator and the poles",
+   "watch": [
+    {
+     "see": "says cool air pushes in where warm air rises",
+     "means": "has the idea behind real wind",
+     "next": "ask: which way does the wind blow at a beach on a hot afternoon?"
+    },
+    {
+     "see": "says heat pulls the air in",
+     "means": "air is not pulled; it is pushed",
+     "next": "ask: which side presses harder?"
+    },
+    {
+     "see": "the strip hardly moves",
+     "means": "the two sides are too much alike",
+     "next": "wait for a colder day, or try the refrigerator"
+    }
+   ],
+   "safety": "no candle, no flame, no heater: tissue burns at once | no child on a chair or a ladder | fingers away from the hinge side of a door | tissue scraps: not for a child who mouths things"
+  },
+  {
+   "id": "mend-the-wind-idea",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "idea": "air only presses when the wind blows",
+      "ans": "no: still air presses too, on every bit of you; a suction cup is held on by still air",
+      "ask2": "where at home does still air hold something? (a suction cup, a straw, a lid that will not come off a cold jar)"
+     },
+     {
+      "idea": "high pressure is high up, and low pressure is low down",
+      "ans": "no: the words mean how hard the air presses; going up, the pressure gets lower",
+      "ask2": "what better words could they have chosen? (strong and weak, for example)"
+     },
+     {
+      "idea": "the wind blows to the place where there is most air",
+      "ans": "no: it blows away from there, like air out of a tire, toward the place with less",
+      "ask2": "when does it stop? (when both sides press alike)"
+     },
+     {
+      "idea": "clouds push the wind along",
+      "ans": "no: the wind carries the clouds",
+      "ask2": "is there wind under a blue sky? how do you know? (flags, leaves, hair)"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "read the sentence as if a friend had said it",
+   "ask": "say: a friend says: {idea} | ask: is that right? how would you explain it? | answer: {ans} | then ask: {ask2}",
+   "watch": [
+    {
+     "see": "gives an example from home",
+     "means": "can use the idea",
+     "next": "ask your child to make up the next wrong sentence"
+    },
+    {
+     "see": "says the friend is right",
+     "means": "the words lead there by themselves",
+     "next": "think of a tire with a hole, and tell the story from there"
+    },
+    {
+     "see": "knows it is wrong, but not why",
+     "means": "a good start",
+     "next": "ask: which single word would you change?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "straw, funnel and shrinking bottle": "covered by properties-of-gases",
+  "which way the wind blows, wind vane": "covered by measuring-weather and what-is-wind",
+  "candle under a paper pinwheel": "paper over a flame: fire",
+  "ruler under a newspaper, struck hard": "the ruler can snap and fly; and much of the effect comes from the quick blow"
+ },
+ "sources": [
+  "https://www.noaa.gov/jetstream/atmosphere/air-pressure",
+  "https://www.nesdis.noaa.gov/about/k-12-education/weather-forecasting/what-are-high-and-low-pressure-systems",
+  "https://serc.carleton.edu/sp/mnstep/activities/25685.html (summary only)"
+ ]
+}

@@ -27,30 +27,41 @@ status: draft
 # Printing and Stamping
 
 ## Core Idea
-Printing and stamping means dipping an object into paint and pressing it onto paper to leave a mark. You can stamp with sponges, potato halves, bottle caps, leaves, and even your hands. It is exciting to see the print appear when you lift the object up!
+Printing and stamping means pressing a painted object on paper so that it leaves a mark. Sponges, cardboard tubes, potato halves, leaves and hands can all print. Press down, lift up and see the print.
 
 ## How It's Best Learned
-Set up a paint tray with thin layers of washable paint. Provide a variety of stamping objects (sponge shapes, corks, plastic lids, halved fruits and vegetables). Show how to press firmly and lift straight up. Let children experiment with different objects and colors. Talk about the shapes and patterns the prints make.
+1. Start with no paint. Press a clean sponge on a wet cloth, then on a paper bag, and watch the mark fade.
+2. With paint, spread a spoonful of washable paint thin on a flat plate. Press the tool in, press it on paper and lift straight up.
+3. Feel the end of a cardboard tube, guess the mark, then print a ring. Ask, "Which part touched?"
+4. Print again and again with no more paint and see it get paler. Try twisting.
+5. Use one tool only and ask, "What could you make with it?"
+6. Later, fold paper, open it, paint a spot on one half, fold, rub and open. Ask where the other spot is.
+
+Other tools are crumpled paper, the edge of cardboard, and half a potato that you cut and dry, then throw away after. Nobody eats it. For leaf prints, use leaves only from plants you know are safe, fallen and dead ones too, because poison ivy can give a rash even when dead. Take no climbing plants from tree trunks. Let nothing go in the mouth, and wash hands after. If your child is stuck, do one press beside them and wait. If it smears, use less paint and lift straight up.
+
+Corks, bottle caps and other small pieces are a choking risk for a child under 3 or one who mouths things. You do all the cutting. Use washable, child-safe paint, which is not for eating. For printing with hands or fingers, use fingerpaint, or washable paint whose label allows it on hands, and wash it off straight after. Keep hands away from eyes until washed. If there are cuts or sore skin, wait until they have healed. Wash hands after. For water, use plastic bowls and trays with lukewarm or cool water, never hot. Stay beside your child, empty them at once after and wipe wet floors. Do not let your child bite bits off the sponge.
 
 ## Common Misconceptions
-- You need special stamps from a store; almost any textured or flat object can be used as a stamp.
-- Every print should look the same; variations make each print unique and interesting.
-- Stamping is not creative because you use an object instead of your hand; choosing objects and arranging prints is a creative process.
+- Your child expects a picture of the whole thing. Feel the end that touches, then look at the print.
+- Your child slides the tool like a brush. That is fine. Do one press and lift beside it.
+- Your child uses a lot of paint and gets a blob. Try a thin layer and compare.
+- Your child says a pale print is wrong. Ask how to make the next one darker, or what a pale one could be.
+- Your child fills the sheet until it is one color. Offer new paper when they want it.
 
 ## Questions
 
 ```yaml
 - question: "How do you make a stamp print?"
   type: multiple-choice
-  options: ["Draw it with a marker", "Dip an object in paint and press it on paper", "Fold the paper in half", "Blow on the paint"]
+  options: ["Draw the shape with a marker on the paper", "Press an object into thin paint, then on paper", "Fold the paper in half", "Blow on the paint"]
   answer: 1
-  explanation: "To make a stamp print, you dip an object in paint and press it onto the paper. When you lift it up, the shape of the object appears on the paper!"
+  explanation: "To make a stamp print, you press an object into a thin layer of paint, then onto paper, and lift straight up. When you lift it up, the shape of the object appears on the paper!"
 
 - question: "Which of these could you use as a stamp?"
   type: multiple-choice
-  options: ["A pencil sharpener", "A half of a potato", "A glass of water", "A book"]
+  options: ["A song you know", "Half of a potato", "The wind", "A shadow on the wall"]
   answer: 1
-  explanation: "A potato half makes a great stamp! You can even carve a shape into it. Many everyday objects can be dipped in paint and used for stamping."
+  explanation: "A grown-up cuts the potato and dries it. Press the flat side in paint, then on paper. Many things with a firm surface can print."
 
 - question: "Every stamp print looks exactly the same every time you press it."
   type: true-false
@@ -60,19 +71,19 @@ Set up a paint tray with thin layers of washable paint. Provide a variety of sta
 - question: "You can make a print by pressing a leaf into paint and then onto paper."
   type: true-false
   answer: true
-  explanation: "Yes! A leaf has beautiful veins and edges that show up in the print. Nature items like leaves make wonderful stamps."
+  explanation: "Yes! A leaf has beautiful veins and edges that show up in the print. Use only leaves a grown-up says are safe, because some can give you a rash."
 
-- question: "Try stamping with an object you find around your home. What did you use and what did the print look like?"
+- question: "Ask a grown-up which thing at home you may stamp with, and try it. What did you use and what did the print look like?"
   type: short-answer
-  answer: "Example: 'I used the bottom of a cup and it made a circle print. I did it many times in different colors.'"
-  explanation: "A good answer names the object used, describes the shape of the print, and may mention colors or patterns."
+  answer: "Example: 'I used the bottom of an old plastic cup and it made a ring. I did it many times in different colors.'"
+  explanation: "The child names the thing used and tells about the mark, with any colors or pattern."
 ```
 
 ## Explainer
 
-**Printing and stamping** is a fun way to make art by pressing paint-covered objects onto paper. You dip something into paint, press it down on your paper, and lift it up. The shape of the object appears on the paper like a little surprise!
+**Printing and stamping** is a fun way to make art by pressing paint-covered objects onto paper. You press something into a thin layer of paint, press it down on your paper, and lift it straight up. The shape of the object appears on the paper like a little surprise!
 
-**You can use all sorts of things as stamps.** Sponges cut into shapes, the bottom of a cup, a cork, a bottle cap, a leaf, or even a halved apple or potato. Each object leaves its own unique print. The bottom of a cup makes a circle. A leaf shows all its tiny veins. A crinkled ball of foil makes a wild, bumpy pattern.
+**You can use all sorts of things as stamps.** Try sponge pieces, a cardboard tube, a leaf with veins, half a potato, or crumpled paper. Use only leaves a grown-up says are safe. The bottom of an old plastic cup with a rim makes a ring, and a flat potato half makes a filled-in shape. Only the part that touches leaves a mark. A grown-up does the cutting. Nobody eats the potato, and it is thrown away after. Corks and bottle caps are not for children under 3, or for anyone who puts things in their mouth.
 
 **Stamping is great for making patterns.** You can stamp the same shape over and over in a row to make a repeating pattern. You can use different colors to stamp the same shape. You can combine different stamps to build a picture, like using circle stamps for flowers and rectangle stamps for a fence.
 

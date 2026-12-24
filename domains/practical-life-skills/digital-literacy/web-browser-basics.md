@@ -21,61 +21,74 @@ status: validated
 # Web Browser Basics & Navigation
 
 ## Core Idea
-A web browser displays websites. You navigate using the address bar (for web addresses), back/forward buttons, refresh, and bookmarks. Understanding these basics helps you efficiently move around the internet.
+A web browser displays websites. You get around with the address bar (for whole addresses and for search words), Back and Forward, Reload and bookmarks. Understanding these basics helps you efficiently move around the internet.
 
 ## How It's Best Learned
-Type an address in the address bar. Use the back button to return to previous pages. Bookmark a page and find it later. Try the refresh button to reload a page.
+Open a browser on a device you may use and find the bar at the top, Back, Forward and Reload.
+
+Type a whole address, example.com, and press Enter. You go straight there. Then type only the word weather. You get a list from a search engine.
+
+Click three links in a row and say the names of the pages. Then go back and forward, and say before each press where you will land.
+
+Mark a page you like, close the browser, open it again and find the page.
+
+Then find the other helpers: a new tab, the history of pages you visited, zoom to make a page larger, and the place where downloads go. Press Reload and see what changes, but never while a long form is half filled in. A child does this beside a grown-up.
+
+If you are stuck on a strange page, close the tab, call no number and type nothing there. If it does not close, turn the device off. Tell a grown-up; you are not in trouble. If you have lost a page, look in the history.
 
 ## Common Misconceptions
-- The address bar is for searching. (The address bar is for specific web addresses; use a search box for general searches.)
-- Bookmarks are visible online to others. (Bookmarks are stored on your computer; they're private.)
-- The refresh button erases your data. (Refresh reloads the page; it doesn't delete anything.)
+- The address bar is only for addresses. It takes both: a whole address goes straight there, and words start a search.
+- The first line of the search list is the site I meant. Read the address under it, because it can be an advertisement.
+- Bookmarks can be seen by everybody. Websites do not see them. People who use the same device can, and with an account they are on all your devices.
+- A bookmark stores the page. It stores the address, so if the page goes, the mark leads nowhere.
+- Reload erases things. Bookmarks and settings stay, but words in a half filled form can be lost.
+- The browser is the internet. It is one program that shows pages, and there are several.
 
 ## Questions
 
 ```yaml
-- question: "You want to learn about volcanoes but don't know any specific website. What is the right way to find information using a browser?"
+- question: "You want to learn about volcanoes and know no website. What do you do in the browser?"
   type: multiple-choice
   options:
-    - "Type 'volcanoes' in the address bar and press Enter to go directly to the best volcano site"
-    - "Click the back button repeatedly until a volcano page appears"
-    - "Use the search box to search for 'volcanoes' — the address bar is for typing specific web addresses"
-    - "Press refresh until a new page about volcanoes loads"
+    - "Press Back until a page about volcanoes comes"
+    - "Press Reload until a page about volcanoes loads"
+    - "Type volcanoes and choose from the list of results"
+    - "Type volcanoes and trust the page that opens by itself"
   answer: 2
-  explanation: "The address bar is for direct navigation to a specific web address (URL) you already know — like typing 'nasa.gov' to go straight to NASA's site. When you don't know a specific address, you need a search engine. In modern browsers, the search function is often integrated into the same bar, but conceptually the difference matters: typing a partial topic in the address bar without a full URL typically runs a search anyway, but the address bar's primary function is direct navigation. Understanding this prevents confusion when addresses don't work as expected."
+  explanation: "In most browsers you can type words into the address bar or into the box of a search page. Both give a list of results, and you choose after reading who made the page. If you know the whole address, such as example.com, you go straight there."
 
-- question: "You bookmark a page in your browser. Who else can see your bookmarks?"
+- question: "You bookmark a page in your browser. Who can see that?"
   type: multiple-choice
   options:
-    - "Anyone who visits the same website can see that you bookmarked it"
-    - "Only you — bookmarks are stored on your device and are completely private"
-    - "All other people who use the same browser software can see your bookmarks"
-    - "The website you bookmarked can see it and use it to track you"
+    - "Everybody who visits the same website"
+    - "You, and people who use your device or account"
+    - "Everybody who uses the same browser program"
+    - "The people who made the website you marked"
   answer: 1
-  explanation: "Bookmarks are stored locally on your device, not online. They are like sticky notes attached to your browser that only you can see — no website, no other user, and no one on the internet has access to them. This is a common misconception: people sometimes think bookmarking a page notifies the website or shares information. It does not. The only thing that happens when you bookmark is your browser saves the URL on your device for your own future use."
+  explanation: "A bookmark is a note in your browser, and the website is not told. It lies on your device. If you are signed in, for example to Chrome with an account, it is stored there too and shows up on your other devices. Whoever uses the same device and account can see it."
 
 - question: "Clicking the Refresh button on a web page reloads the page content but does not delete your bookmarks or browser settings."
   type: true-false
   answer: true
-  explanation: "Refresh (the circular arrow) simply tells the browser to re-request the current page from the web server — it fetches a fresh copy of the page. It has no effect on your personal browser data: bookmarks, saved passwords, history, and settings are all completely untouched. This misconception causes some people to avoid refreshing even when a page is clearly stuck or outdated."
+  explanation: "Refresh (the circular arrow) simply tells the browser to re-request the current page from the web server — it fetches a fresh copy of the page. It has no effect on your personal browser data: bookmarks, saved passwords, history, and settings are all completely untouched. One care: words in a half filled form can be lost, and if the browser asks whether to send a form again, say no until you have checked."
 
 - question: "Typing a word like 'weather' in the address bar will take you directly to the official weather website."
   type: true-false
   answer: false
-  explanation: "The address bar is for specific URLs like 'weather.gov' or 'weather.com' — not topic keywords. Typing a bare word like 'weather' without a full web address will usually trigger a search (the browser runs it through its default search engine) rather than taking you directly to any particular site. The address bar navigates to a specific, known destination; it does not guess which site you want based on a keyword."
+  explanation: "A whole address, such as example.com, goes straight to a site. A single word such as weather starts a search, and you choose from the list. There is no one official weather website. The address bar navigates to a specific, known destination; it does not guess which site you want based on a keyword."
 
-- question: "What is the difference between the address bar and a search box, and when would you use each?"
+- question: "What is the difference between typing a whole web address and typing search words, and when would you use each?"
   type: short-answer
-  answer: "The address bar is for navigating directly to a specific web address (URL) you already know — you type the exact address and go straight there. A search box is for finding pages when you don't know the specific address — you type keywords and a search engine returns a list of relevant results."
-  explanation: "This distinction is foundational to understanding how the web works. A URL is a precise location (like a street address); a search query is a question you ask a search engine to help you find that location or explore a topic. In modern browsers, the two functions are often blended into a single bar, but they serve different purposes. Knowing the difference helps you use the browser more intentionally and troubleshoot when things don't work as expected."
+  answer: "A whole address, such as example.com, takes you straight to one site: use it when you know where you want to go. Words give you a list from a search engine: use them when you do not know the site. In most browsers both go into the same bar."
+  explanation: "An address is like a street and house number, and a search is like asking somebody for a good place. For a bank or an account use the address you know or a bookmark, since the first line of a list can be an advertisement or a false site."
 ```
 
 ## Explainer
 
-A **web browser** is the program that fetches and displays websites — Chrome, Firefox, Safari, and Edge are all browsers. When you open one, you see a window with a long bar near the top called the **address bar**. This is where you type the exact web address (called a URL) of a site you already know, like `weather.com`. The address bar is different from a search box: it takes you directly to a specific location on the internet, whereas a search box (often built into the same bar in modern browsers) helps you find pages when you don't know the exact address.
+A **web browser** is the program that fetches and displays websites — Chrome, Firefox, Safari, and Edge are all browsers. When you open one, you see a window with a long bar near the top called the **address bar**. This is where you type the exact web address (called a URL) of a site you already know, like `weather.com`. The same bar also searches: a whole address takes you straight there, and words give you a list from a search engine.
 
-The **navigation buttons** sit at the far left of the toolbar. The back arrow takes you to the page you were just viewing — like stepping backward through a trail of pages. The forward arrow goes back toward where you came from, but only works after you've already gone back. The **refresh button** (the circular arrow) tells the browser to reload the current page — useful if a page didn't load fully, or if you want to see the latest version of something that updates frequently, like a news feed or weather forecast. Refreshing does not delete anything or change your settings.
+The **navigation buttons** sit at the far left of the toolbar. The back arrow takes you to the page you were just viewing — like stepping backward through a trail of pages. Forward undoes one step of Back. It only works after you have pressed Back, and not any more once you click a new link. The **refresh button** (the circular arrow) tells the browser to reload the current page — useful if a page didn't load fully, or if you want to see the latest version of something that updates frequently, like a news feed or weather forecast. Reloading keeps your bookmarks and settings; words in a half filled form can be lost.
 
-**Bookmarks** (sometimes called favorites) let you save a page's address so you can return without typing it again. They are stored on your device, not online — they are completely private and invisible to websites or other people. Think of them like sticky notes attached to your browser that only you can see. Building a collection of bookmarks for frequently visited sites is much faster than searching for the same pages repeatedly.
+**Bookmarks** (sometimes called favorites) let you save a page's address so you can return without typing it again. Websites cannot see them. They lie on your device; if you are signed in to the browser with an account, they are stored there too and appear on your other devices. People who use the same device can see them. They are like notes stuck to your browser. Building a collection of bookmarks for frequently visited sites is much faster than searching for the same pages repeatedly.
 
 Together, these four tools — the address bar, navigation buttons, refresh, and bookmarks — cover almost everything a beginner needs to move around the web confidently. You go somewhere directly using the address bar, move within a site by clicking links, step through your recent history with the back and forward buttons, reload when something looks stuck with refresh, and save useful destinations as bookmarks. Every other browser feature — tabs, history, extensions — builds on these fundamentals.

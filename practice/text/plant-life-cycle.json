@@ -1,0 +1,148 @@
+{
+ "title": "A plant's life cycle",
+ "intro": "Your child is learning the steps from seed to flower to new seeds. Each plant has a start and an end, and the kind goes on through its seeds.",
+ "errors": {
+  "does-not-know-the-steps": {
+   "means": "Your child may not have the whole story yet.",
+   "next": "Tell it once together with a real plant or drawings."
+  },
+  "forgets-pollination": {
+   "means": "Your child may not have bees in the picture, so pollen gets left out.",
+   "next": "Ask, \"What does a bee bring?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way round, or started from the end.",
+   "next": "Ask, \"Which one is at the very start?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the start and the end but not the middle.",
+   "next": "Ask, \"Could this step happen if that one had not happened yet?\""
+  },
+  "thinks-all-plants-die-each-year": {
+   "means": "Your child may be thinking of the garden bed.",
+   "next": "Ask, \"How old is the biggest tree you know?\""
+  },
+  "thinks-all-plants-start-as-seeds": {
+   "means": "Your child may look for a seed everywhere, as the usual school example has one.",
+   "next": "Say, \"A potato piece with a bud is enough. A fern uses spores.\""
+  },
+  "thinks-it-is-a-line": {
+   "means": "Your child may see only the end, which is true for one plant.",
+   "next": "Ask, \"What do its seeds do next year?\""
+  },
+  "thinks-one-plant-starts-again": {
+   "means": "Your child may think the same plant turns into a seed again, as a drawn circle can suggest.",
+   "next": "Ask, \"Which seed did it come from? Which seeds does it leave?\""
+  },
+  "thinks-plants-live-forever": {
+   "means": "Your child may be thinking of trees.",
+   "next": "Ask, \"What does a cornfield look like in winter?\""
+  },
+  "thinks-seeds-are-dead": {
+   "means": "Your child may think a dry seed is dead, since it does not move or grow.",
+   "next": "Ask, \"What would a pebble do in wet soil?\""
+  }
+ },
+ "lines": {
+  "how-long": "What does this plant do after it has bloomed and made seeds? Tap one. Then tap the check mark.",
+  "how-long.once": "It is an annual. It goes from seed to seed in one season, and then the plant dies. Its seeds go on.",
+  "how-long.again": "It is a perennial. It lives for years and can bloom again and again.",
+  "bean-year": "This is the life of a bean plant. Start with the seed. Tap them in order. Then tap the check mark.",
+  "bean-year.why": "Root comes before shoot, leaves before flowers, and flowers before pods.",
+  "apple-years": "This is the life of an apple tree. Start with the seed. Tap them in order. Then tap the check mark.",
+  "apple-years.why": "A tree needs years before it blooms. It can then bloom for many more.",
+  "carrot-years": "This is the life of a carrot plant that nobody pulls up. Start with the seed. Tap them in order. Then tap the check mark.",
+  "carrot-years.why": "A carrot needs parts of two years. It stores food first and blooms later.",
+  "dandelion-weeks": "Go from a dandelion flower to a new flower. Start with the yellow flower. Tap them in order. Then tap the check mark.",
+  "dandelion-weeks.why": "The flower makes the seeds, the wind spreads them, and each can begin again.",
+  "plant-cycle.who-goes-round": "Who goes round in the circle? Tap one. Then tap the check mark.",
+  "plant-cycle.who-goes-round.why": "Each plant has a start and an end. Through its seeds the kind goes on.",
+  "plant-cycle.no-visitor": "Where does the circle break? Tap one. Then tap the check mark.",
+  "plant-cycle.no-visitor.why": "Without pollen from another apple tree, hardly any apple forms.",
+  "plant-cycle.potato": "Did they grow from seeds? Tap one. Then tap the check mark.",
+  "plant-cycle.potato.why": "A potato is a swollen stem with buds. The new plants are copies of the old one.",
+  "plant-cycle.fern": "How do new ferns begin? Tap one. Then tap the check mark.",
+  "plant-cycle.fern.why": "Ferns and mosses have a circle of their own, with spores.",
+  "plant-cycle.waiting-seed": "What was it in the jar? Tap one. Then tap the check mark.",
+  "plant-cycle.waiting-seed.why": "Seeds use hardly any energy while they wait. Many die after some years.",
+  "plant-cycle.mown": "What is missing in the lawn next year? Tap one. Then tap the check mark.",
+  "plant-cycle.mown.why": "No seeds ripen, so no new plants come from here. The old plants live on from their roots, and wind may bring seeds.",
+  "plant-cycle.old-oak": "Is its life over after the first acorns? Tap one. Then tap the check mark.",
+  "plant-cycle.old-oak.why": "Annual plants die after seeding. Trees and many others go on.",
+  "plant-cycle.fruit-first": "What is wrong? Tap one. Then tap the check mark.",
+  "plant-cycle.fruit-first.why": "The fruit grows out of the flower.",
+  "plant-cycle.sun-seed": "How can that be without light? Tap one. Then tap the check mark.",
+  "plant-cycle.sun-seed.why": "The store in the seed is enough for the start. The green plant needs light later."
+ },
+ "tasks": {
+  "plant-story": {
+   "title": "A plant's story",
+   "about": "This checks whether your child can put whole plant lives in order."
+  },
+  "once-or-again": {
+   "title": "Once or again",
+   "about": "This checks whether your child can tell which plants die after seeding and which go on."
+  },
+  "round-the-circle": {
+   "title": "Round the circle",
+   "about": "This checks whether your child can reason about breaks in the circle."
+  },
+  "why-is-the-world-not-full": {
+   "title": "Why not full?",
+   "materials": "Paper and a pencil, or a calculator.",
+   "setup": "Take {who}. The number stands for one good plant; real plants differ a lot.",
+   "say": "\"If every single seed grew up and did the same, how many would there be after two rounds? Guess first.\" Work it out: {two}. Ask, \"Why is the world not covered with them? Find at least four reasons.\" Possible: eaten, fell on stone or in the shade, too dry, mown, froze, too old. Then ask, \"How many of its seeds must grow up, so that there are as many of these plants as before?\" The answer is one for each plant that dies. Ask, \"So why make so many?\"",
+   "watch": [
+    {
+     "see": "Says that most are lost, and one is enough.",
+     "means": "Your child may see how the circle keeps going.",
+     "next": "Ask, \"What if two of them grew up each time?\""
+    },
+    {
+     "see": "Says the plant makes many to be safe.",
+     "means": "This sounds as if it planned.",
+     "next": "Say, \"Those that made very few left fewer young.\""
+    },
+    {
+     "see": "Gets lost in the zeros.",
+     "means": "These are big numbers.",
+     "next": "Use a calculator; the point is that it gets huge."
+    },
+    {
+     "see": "Thinks lost seeds are a waste.",
+     "means": "That is a fair feeling.",
+     "next": "Ask, \"Who lives on them?\""
+    }
+   ]
+  },
+  "find-all-the-stages": {
+   "title": "Find every stage",
+   "materials": "Paper and a pencil, and a phone for photos, if you like.",
+   "setup": "Draw a circle with these places: seed, sprout, young plant, flower, fruit with seeds.",
+   "say": "\"Look {where} for one example for each place in the circle.\" Likely: {like}. Ask, \"Which stage could we not find? Why not: wrong season, too small, eaten? When should we look again?\" Then ask, \"Which arrow in the circle needs help from an animal or the wind?\" It is the step from flower to fruit, and from fruit to a new place.",
+   "watch": [
+    {
+     "see": "Fills the circle and names what each arrow needs.",
+     "means": "Your child may know the whole cycle.",
+     "next": "Ask, \"How would the circle look for a potato?\" It can go round without seeds."
+    },
+    {
+     "see": "Puts the flower after the fruit.",
+     "means": "This is common, as we see fruits in the store without flowers.",
+     "next": "Look for the dry flower rest on an apple, opposite the stalk."
+    },
+    {
+     "see": "Finds only one stage.",
+     "means": "The season decides.",
+     "next": "Draw the others from memory and check them in spring or summer."
+    },
+    {
+     "see": "Asks what happens to old plants.",
+     "means": "This is a good question.",
+     "next": "Say, \"Fungi and bacteria break them down, and the soil gets minerals back.\""
+    }
+   ],
+   "safety": "Only plants you know are safe; no climbing plants on trunks (poison ivy, bare ones too); no berries, no mushrooms, nothing in the mouth. Not beside busy roads. Raw beans and raw bean sprouts are not for eating. Small seeds: choking risk for a child under 3 or one who mouths things. Wash hands after."
+  }
+ }
+}

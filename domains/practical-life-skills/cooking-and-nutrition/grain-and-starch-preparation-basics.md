@@ -24,53 +24,80 @@ status: validated
 # Cooking Grains and Starches: Pasta, Rice, and Oats
 
 ## Core Idea
-Grains and starches like pasta, rice, and oats form the foundation of many meals and each requires different cooking times and water amounts. Understanding how they absorb water and soften helps children become independent cooks.
+Grains and starches like pasta, rice, and oats form the foundation of many meals and each requires different cooking times and water amounts. Understanding how they absorb water and soften helps you cook any grain you meet.
+
+## How It's Best Learned
+A younger child looks, measures and gives the orders. An older child works with a grown-up at their elbow. An adult who is learning does both parts. Boiling water, steam and draining are for a grown-up. Pour away from you, with no child between stove and sink.
+
+1. Cook pasta in a large pot of boiling water and stir in the first minutes. From 2 minutes before the time on the package, a grown-up lifts out one piece and cools it. Bite it, look at the cut, and stop when you like it.
+2. Cook white rice with 1 cup of rice and about 2 cups of water, or what the package says. Boil, put the lid on, and give it 15 to 18 minutes on the lowest heat. Leave the lid on, then let it rest 5 minutes.
+3. Make oats twice, with one change: more water or more stirring.
+4. Try a grain you never cooked. Read the water, time and way on the package. With no stove, start with couscous: a grown-up pours boiling water from a kettle over it, and the lid goes on for about 5 minutes.
+
+Put leftover rice flat in a dish and into the refrigerator within 1 hour if you can, never more than 2 (1 when it is hotter than 90°F, 32°C). Eat it within a day. Rice left out all night goes in the trash, and frying does not make it safe. Check allergies: wheat, and oats may contain some. A burn: move away from the heat, then cool it under running water for 20 minutes. No ice, butter, oil or cream. Take off rings and wet clothes, but leave what sticks. Cover it loosely with something clean and open no blisters. Ask a doctor or nurse about any burn on a child. If it is large, deep or on the face, call 911 or your emergency number. A child tells a grown-up at once.
+
+If the rice is wet, put the lid on for 3 more minutes and use less water next time. If it is hard and dry, add a splash of water, lid on, 5 minutes.
+
+## Common Misconceptions
+- You may think rice cooks like pasta. Rice drinks its water, while pasta water is poured off.
+- You may think more water is safer. For rice it makes mush, so measure.
+- You may trust only the clock. The time on the package tells you when to start tasting.
+- You may think salt makes water boil faster. It is there for taste.
+- You may think rice cannot spoil because it is not meat. Left warm, it can make you very ill, and frying or boiling again does not help.
 
 ## Questions
 
 ```yaml
-- question: "You're cooking rice and accidentally add too much water before it finishes absorbing. Why does this cause a problem that the same mistake with pasta would not?"
+- question: "Too much water in the rice pot spoils the rice. Too much water in the pasta pot does no harm. Why?"
   type: multiple-choice
   options:
-    - "Rice starch doesn't gelatinize as well in excess water"
-    - "Pasta is cooked in excess water that gets drained off; rice uses the absorption method where almost all the water is meant to be absorbed, so too much leaves the rice mushy"
-    - "Rice requires a higher cooking temperature that excess water prevents"
-    - "Pasta is made from wheat, which handles extra moisture better than rice starch"
+    - "Rice needs hotter water than pasta"
+    - "Pasta water is poured off"
+    - "Pasta is made of stronger flour"
+    - "Rice has no starch in it"
   answer: 1
-  explanation: "The fundamental difference in method is the whole point: pasta cooks in abundant water and you drain the excess, so an extra cup of water is irrelevant. Rice uses the absorption method — you add a precise ratio and the rice absorbs nearly all of it. Extra water means soggy, overcooked grains. Understanding the underlying principle (absorption vs. excess-and-drain) explains why the same 'mistake' has completely different consequences."
+  explanation: "Rice cooked in this way drinks up nearly all of the water, so extra water makes it soft and wet. Pasta takes what it needs and you drain the rest. You can cook rice like pasta too, in plenty of water, and drain it."
 
-- question: "A recipe calls for cooking an unfamiliar grain called 'farro' and gives no instructions. Based on understanding how all grains cook, which approach is most likely to succeed?"
+- question: "You have a grain you never cooked, farro, and no recipe. What do you do first?"
   type: multiple-choice
   options:
-    - "Cook it exactly like pasta since grains are essentially the same"
-    - "Use a 1:1 water-to-grain ratio and stir constantly"
-    - "Read the package for the water ratio and timing, then apply the absorption or excess-water method as indicated"
-    - "Soak it overnight first, then dry-toast it before adding any water"
-  answer: 2
-  explanation: "The key insight from grain cooking is that the underlying process — starch gelatinization — is the same across all grains, but the specific ratio, method (absorption vs. excess water), and timing vary. Knowing the principle means you can apply it to any new grain by reading the package. You don't need to memorize each grain; you need to understand what the numbers mean and which method to use."
+    - "Cook it exactly like spaghetti"
+    - "Read the package"
+    - "Use as much water as grain"
+    - "Soak it for a night and fry it"
+  answer: 1
+  explanation: "All grains take up hot water and soften, but the amount of water, the time and the way differ. The package tells all three."
 
-- question: "Salting pasta water primarily speeds up cooking by significantly raising the boiling point of the water."
+- question: "Salt makes pasta water boil much hotter, so the pasta is done much sooner."
   type: true-false
   answer: false
-  explanation: "The main effect of salt in pasta water is flavor — it seasons the pasta from the inside as it absorbs water during cooking. While salt does technically raise the boiling point, the amount used in home cooking raises it by less than 1°C, which has no meaningful effect on cooking time. The explainer makes this explicit: 'its main effect is flavor.'"
+  explanation: "Salt is there for taste. The little that cooks use raises the boiling heat by less than 1°C (2°F), which is too little to notice."
 
-- question: "Despite using completely different techniques, pasta, rice, and oats all undergo the same fundamental chemical transformation during cooking."
+- question: "Pasta, rice and oats all get soft for the same reason: they take up hot water."
   type: true-false
   answer: true
-  explanation: "All three involve gelatinization: starch granules absorb hot water, swell, and lose their rigid structure, becoming tender and edible. The techniques differ — pasta uses excess boiling water and draining, rice uses precise absorption ratios, oats absorb a fixed volume while being stirred — but they all implement the same underlying starch chemistry. Recognizing this shared principle is what allows you to approach any unfamiliar grain with confidence."
+  explanation: "All three hold starch. In hot water the starch swells and gets soft. Only the way differs: pasta water is poured off, while rice and oats drink theirs up."
 
-- question: "Why does lifting the lid while rice cooks cause problems, even though the rice is already surrounded by liquid?"
+- question: "Why is it better not to lift the lid while rice cooks?"
   type: short-answer
-  answer: "Once most of the water has been absorbed, steam trapped under the lid continues cooking the rice gently from above. Lifting the lid releases that steam, removing both heat and moisture before the rice has fully finished cooking — potentially leaving the grains undercooked or drying out the pot prematurely."
-  explanation: "This question tests whether students understand the role of steam (not just liquid water) in the final stage of rice cooking. The cover is part of the cooking environment, not just a lid. The absorption method depends on captured steam as well as direct water absorption — which is why the instruction is to cover, reduce heat, and wait without lifting."
+  answer: "Steam under the lid cooks the top of the rice. Each time the lid comes off, steam and heat get out, and the top grains can stay hard."
+  explanation: "One short look does little harm. A grown-up opens the lid away from the face, because steam burns."
 ```
 
 ## Explainer
 
-What all grains and starches share is a simple transformation: dry, hard granules or strands absorb hot water, swell, and soften into edible food. The chemistry behind this is called **gelatinization** — starch granules absorb water and swell when heated, losing their rigid structure and becoming tender. Each grain or starch has its own ideal water ratio, temperature range, and timing, but the underlying process is the same. Your job as the cook is to provide the right amount of water at the right temperature for the right amount of time.
+Rice, pasta and oats are dry and hard. They hold starch and hardly any water. In hot water the starch takes up water, swells and gets soft. Dry rice stays hard in cold water.
 
-**Pasta** is the most forgiving. You use a large pot of vigorously boiling, salted water — far more water than the pasta will absorb. The pasta cooks in the excess, starch releases into the water (which is why pasta water turns cloudy and starchy), and you drain off what's left. The timing guide on the package is reliable, but the real test is **al dente**: bite a piece and look at the cross section. A tiny white dot in the center means slightly underdone; no white dot and it bends without snapping means perfectly cooked. Salt in the water seasons the pasta from the inside and raises the boiling point slightly, but its main effect is flavor.
+A grown-up handles the stove, boiling water, steam and draining. You can measure, set the timer and taste a cooled piece.
 
-**Rice** uses a precise **absorption method**: a measured ratio of water to rice (typically 2:1 by volume for long-grain white rice) goes into the pot together, the water boils away, and the rice absorbs almost all of it. This is why your soft prerequisite on measuring volumes matters — too much water makes rice mushy; too little leaves it undercooked with a hard center. You cover the pot once it boils, reduce to the lowest possible heat, and wait without lifting the lid (steam is part of what finishes the cooking). When the water is fully absorbed and tiny steam holes appear on the surface, the rice is done.
+Pasta water is poured off, so a bit too much does no harm. The outside is sticky at first. A grown-up stirs in the first minutes so it does not turn into a lump. The package tells you when to start tasting. A white dot or line in the middle of a piece is still dry. Stop when you like the bite. Salt is there for taste.
 
-**Oats** sit between these two approaches. Rolled oats absorb a fixed volume of simmering water (roughly 2:1 water to oats) over a few minutes of stirring; steel-cut oats absorb more water over a longer time. The starch gelatinizes into the thick, porridge-like consistency as you stir. Once you understand the water-absorption principle, you can cook any unfamiliar grain by reading the ratio and time on the package and applying the same logic: measure carefully, manage the heat, and check for doneness by tasting and checking texture.
+To drain, a grown-up puts the colander in the sink and pours slowly, away from themselves. No child stands between the stove and the sink.
+
+Rice drinks up its water. Start with 2 cups of water for 1 cup of long white rice, but trust the package first. Too much water makes rice soft and wet. Too little leaves it hard in the middle. Then a grown-up adds a splash of water, puts the lid on and keeps the heat low. Steam under the lid cooks the top, so each look lets out steam and heat.
+
+Rolled oats drink up water too, about twice as much water as oats. Stirring makes them thicker. They get thicker while they stand.
+
+Cooked rice goes into the refrigerator within 1 hour if you can, never more than 2 (1 when it is hotter than 90°F, 32°C). Rice left out all night goes in the trash. Frying does not help.
+
+For a new grain, read the package.

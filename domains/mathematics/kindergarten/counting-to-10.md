@@ -25,14 +25,28 @@ status: validated
 # Counting to 10
 
 ## Core Idea
-Counting to 10 means saying the number names in the correct order: one, two, three, four, five, six, seven, eight, nine, ten. Each number represents a quantity one greater than the one before it. This is the foundation of all number sense.
+Counting to 10 means saying the number names in the correct order: one, two, three, four, five, six, seven, eight, nine, ten. Each number represents a quantity one greater than the one before it. Saying the words is a start. The words come to tell how many as a child counts things, and much later number work builds on this.
 
 ## How It's Best Learned
-Use songs, finger counting, and physical objects. Children should touch or move objects one at a time as they say each number. Repetition through daily routines (counting steps, snacks, etc.) builds automaticity.
+1. Start with the words by ear. Take turns: you say one, your child says two, and so on. This shows more than a song sung from memory.
+2. Count things that can be moved, one word for each, up to five, then up to ten.
+3. Cover the things and ask how many, so your child has to use the last word.
+4. Use a count. Count socks or blocks into a cloth bag, hide one in secret and tip them out. Did they all come back?
+5. Show that counting decides, whatever the size: compare 6 shoes with 8 spoons.
+6. Draw rows of 4, 5 and 6 circles. How many will the next row need?
+7. Last, count back like a rocket from three, then five, then ten, on a clear floor where feet will not slip.
+
+Small objects are a choking risk for a child under 3 or one who mouths things, so use large blocks or socks. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.
+
+If your child gets stuck at one place, such as after six, say five, six, seven together a few times, then let them say the last one. If the words are right and the counting of things is wrong, use fewer and move each one aside.
 
 ## Common Misconceptions
-- Skipping numbers (e.g., '1, 2, 3, 5') — emphasize consistent order.
-- Reciting the sequence without understanding that each word refers to a quantity.
+- Leaves out a number, often the same one each time. Practice only the three words around that spot.
+- Knows the words only from one. Say four, five, six and stop, and let your child go on.
+- Says the words faster than the finger moves. Have your child move each thing into a bowl, one word for each.
+- Thinks big things or a long row must be more. Count both, or pair them up.
+- Counts again when asked how many. This does not prove much by itself. Cover the things after the count, then ask.
+- Sings to ten and puts out a handful when asked for six. The song and the amount are two skills. Count out smaller sets together.
 
 ## Questions
 
@@ -61,7 +75,7 @@ Use songs, finger counting, and physical objects. Children should touch or move 
 - question: "The cardinality principle states that the last number word you say when counting a group tells you how many objects are in the entire group."
   type: true-false
   answer: true
-  explanation: "This is the cardinality principle. When you count five blocks and land on 'five,' that word doesn't just mean 'the fifth thing I touched' — it means the whole group has five members. Children who understand cardinality can answer 'how many?' without recounting. Children who haven't internalized it tend to recount every time, because they haven't grasped that the final count *is* the answer."
+  explanation: "This is the cardinality principle. When you count five blocks and land on 'five,' that word doesn't just mean 'the fifth thing I touched' — it means the whole group has five members. Children who understand cardinality can answer 'how many?' without recounting. A child who counts again may not have made this link yet, or may take the question as a request to count. To find out more, cover the things after the count, then ask."
 
 - question: "What are the three counting principles that children must learn when learning to count objects, and why is knowing the sequence alone not enough?"
   type: short-answer
@@ -75,6 +89,6 @@ Counting to 10 might seem simple, but it involves several distinct ideas that ch
 
 The second idea is **one-to-one correspondence**: matching each number word to exactly one object as you count. When a child counts five blocks, they should point to or move one block for each word — not rush ahead, not skip, not count the same block twice. This physical matching is what connects the abstract number words to the concrete world. Children who can recite "one, two, three" perfectly may still count the same object twice or skip one — because reciting a sequence and using it to count real things are separate skills.
 
-The third idea is **cardinality**: understanding that the last number you say tells you *how many* there are in the whole group. This is called the **cardinality principle** — "five" doesn't just mean "the fifth thing I counted," it means the entire group has five members. A child who counts five blocks and then answers "how many?" by counting again hasn't yet internalized cardinality; they haven't understood that the final count *is* the answer.
+The third idea is **cardinality**: understanding that the last number you say tells you *how many* there are in the whole group. This is called the **cardinality principle** — "five" doesn't just mean "the fifth thing I counted," it means the entire group has five members. A child who counts five blocks and then answers "how many?" by counting again may still be learning this, or may think you asked for a new count. Asking for five from a bigger pile tells you more.
 
 These three ideas — stable order, one-to-one correspondence, and cardinality — are the foundation of all later number work. Every arithmetic fact you will ever learn rests on this bedrock: that numbers come in a fixed order, that each one corresponds to a distinct quantity, and that counting tells you how many there are.

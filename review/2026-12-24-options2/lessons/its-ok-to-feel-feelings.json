@@ -1,0 +1,17 @@
+{
+ "id": "its-ok-to-feel-feelings",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Sad\", \"Angry\", \"Scared\", \"None, every feeling is allowed\"]",
+   "new": "  options: [\"Feeling sad\", \"Feeling angry\", \"Feeling scared\", \"None of them\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"Tell or show someone you trust\", \"Hit the nearest person\", \"Say you are bad\", \"Break a toy\"]",
+   "new": "  options: [\"Tell someone you trust\", \"Hit the nearest person\", \"Say you are bad\", \"Break a toy\"]",
+   "why": "Question 3: the right option was clearly the longest."
+  }
+ ]
+}

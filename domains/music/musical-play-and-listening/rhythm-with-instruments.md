@@ -27,15 +27,27 @@ status: draft
 # Rhythm with Instruments
 
 ## Core Idea
-Once children can keep a rhythm with their bodies, they can transfer that skill to simple instruments like drums, shakers, and rhythm sticks. Playing rhythm on an instrument adds new sounds and textures to music-making. The same rhythm feels different when played on different instruments.
+A rhythm that children clap or pat can also be played on simple things: a drum, a box, a shaker or two spoons. A tool in the hand is a new job, so the rhythm may get lost at first. Slower and shorter helps. Playing rhythm on an instrument adds new sounds and textures to music-making. The same rhythm feels different when played on different instruments.
 
 ## How It's Best Learned
-Start by clapping a rhythm, then play the same rhythm on a drum or shaker. Let children try the same pattern on different instruments and compare. Play along with recorded music, keeping the beat on classroom instruments.
+Things to play: a cardboard box, an empty plastic tub, two wooden spoons, or a taped box with two big spoons inside.
+
+1. Let your child play freely first.
+2. Your child drums and you walk: one hit, one step. Stop when the drum stops.
+3. Play together at your child's own speed for a while, then slow down a little.
+4. Clap a very short pattern, such as slow, quick quick. Then play it on the box, then on the shaker. Ask, "What sounds different?"
+5. Your child plays an even beat while you sing. Then swap. Last, your child does both at once.
+6. Only then play along with recorded music. It does not wait for anyone, so it is harder.
+
+Small parts are a choking risk for a child under 3 or one who mouths things, so put only things too big to swallow in the taped box, and check the tape each time. Use spoons and sticks only sitting down, never in the mouth, never while walking and not near faces. When somebody walks to the drum, clear the floor and take off socks on a slippery floor. Tap softly, not near ears. Play recorded music at a volume you can talk over.
+
+If your child loses the pattern with the thing in hand, go back to hands, then say the pattern aloud while playing. If your child speeds up, stop, breathe and start slowly. If sounds run together on the shaker, use the box.
 
 ## Common Misconceptions
-- Thinking playing instruments is much harder than body percussion; the same rhythms transfer directly.
-- Believing rhythm instruments are just toys; they are real instruments used by real musicians.
-- Assuming everyone should play the same instrument; variety creates richer music.
+- Your child claps it right and loses it on the drum. A tool is a new job, so go slower and shorter.
+- Your child plays every word of the song in place of an even beat. That is the rhythm of the words, a real one. Step on the spot together to find the beat.
+- Your child thinks louder is better. Play for a sleeping toy.
+- Your child thinks a box is not a real instrument. Tell them people make music with boxes, spoons and pots too.
 
 ## Questions
 
@@ -48,7 +60,7 @@ Start by clapping a rhythm, then play the same rhythm on a drum or shaker. Let c
 
 - question: "Which instruments are good for practicing rhythm?"
   type: multiple-choice
-  options: ["Only expensive instruments", "Drums, shakers, xylophones, and other hitting or shaking instruments", "Only guitars", "You cannot practice rhythm with instruments"]
+  options: ["Only expensive instruments", "Drums, shakers and others you hit or shake", "Only guitars", "You cannot practice rhythm with instruments"]
   answer: 1
   explanation: "Drums, shakers, maracas, xylophones, triangles, and other percussion instruments are perfect for learning rhythm. They are easy to use and make satisfying sounds!"
 
@@ -57,10 +69,10 @@ Start by clapping a rhythm, then play the same rhythm on a drum or shaker. Let c
   answer: true
   explanation: "Yes! The rhythm pattern stays the same, but if you play faster, the music feels energetic. If you play slower, it feels calm. Speed changes how the rhythm feels!"
 
-- question: "It is hard for children to make rhythm with simple instruments."
+- question: "You need an instrument from a store to play a rhythm."
   type: true-false
   answer: false
-  explanation: "No! Children can easily make rhythm with shakers, drums, and other instruments. Simple instruments are perfect for learning rhythm and having fun!"
+  explanation: "A box, a tub or two spoons will do. Keeping it even takes practice."
 
 - question: "Pick an instrument or something you can hit, shake, or tap. Create a rhythm pattern and play it twice."
   type: short-answer
@@ -73,11 +85,11 @@ Start by clapping a rhythm, then play the same rhythm on a drum or shaker. Let c
 
 **Rhythm with instruments** means using percussion instruments to create and practice rhythm. When you hit a drum, shake a maraca, or tap on a xylophone in a special pattern, you are making rhythm with instruments. Instruments help you feel rhythm and learn how to organize sounds into patterns!
 
-**Percussion instruments are perfect for learning rhythm.** Drums, shakers, xylophones, triangles, and wooden blocks all make it easy to create clear rhythms. You can control when the sound happens and how strong it is. With instruments, you can create rhythm without needing to know how to read music or play complicated melodies. Just make a pattern and play it!
+**Many instruments that you hit or shake are good for rhythm.** A drum or a wooden block gives a short, clear sound. A shaker rattles on, and a triangle rings on, unless you stop it. You need not read music. Just make a pattern and play it!
 
-**When you play rhythm with an instrument, you train your sense of timing and coordination.** Your brain has to know what sound comes next. Your hands have to know when to hit or shake. You are teaching your whole self to understand rhythm and keep a steady beat. Over time, this becomes easier and more natural. Your body starts to know rhythms without you having to think hard about it!
+**When you play rhythm with an instrument, your ears, hands and memory work together.** You have to know what comes next and when. It can be hard at first, so slow and short is a good start. It often gets easier when you play it again and again.
 
 **Rhythm patterns on instruments can be fast or slow, loud or soft, simple or complex.** A simple rhythm for a young child might be: hit-hit-rest-hit. A more complex rhythm might be: hit-tap-shake-snap-rest-hit. You can start with simple patterns and gradually make them more interesting as you practice. And the same pattern sounds different if you play it fast versus slow!
 
-**Playing rhythm together with others is special.** When you sit in a circle with friends or family and everyone plays a rhythm on different instruments, it creates something beautiful. Everyone's rhythm fits together like a puzzle. The combined sounds become a bigger, richer rhythm that is more interesting than any one person playing alone. That is how bands and orchestras work! Start with a simple rhythm on any instrument and discover the joy of playing together!
+**Playing with others is fun, and also harder.** Listen to each other. Start slowly, with one person keeping the beat, then add another sound. Sometimes it gets into a muddle. Then stop, laugh and start again. Bands listen to each other too!
 

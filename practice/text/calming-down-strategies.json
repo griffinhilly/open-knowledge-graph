@@ -1,0 +1,199 @@
+{
+ "title": "Ways to calm down",
+ "intro": "There are many ways to settle, such as company, moving, quiet or something soft to hold. Your child is learning that what helps one person may not help another, or not today.",
+ "errors": {},
+ "tasks": {
+  "one-lively-one-still": {
+   "title": "One lively, one still",
+   "materials": "{need}.",
+   "setup": "Pick a calm moment and make it a game. You do it too.",
+   "say": "\"Some people do lively things when they are upset.\" \"Some do quiet things. Let's try both.\" First, {one}. Then, {two}. Ask, \"Would you keep one for a hard day?\" Both, neither or one of your child's own are fine.",
+   "watch": [
+    {
+     "see": "Chooses one.",
+     "means": "Your child has something to try.",
+     "next": "Say, \"We will remember it.\" Try it again tomorrow."
+    },
+    {
+     "see": "Chooses neither.",
+     "means": "These two are not it.",
+     "next": "Try another pair another day, or ask, \"What do you like to do?\""
+    },
+    {
+     "see": "Chooses a new one every time.",
+     "means": "Tastes change.",
+     "next": "That is fine. Offer two when it is needed."
+    },
+    {
+     "see": "Gets wilder with the lively one.",
+     "means": "Your child is having fun.",
+     "next": "Let it end with a few slow steps together, with no telling off."
+    },
+    {
+     "see": "Says, \"I am not upset.\"",
+     "means": "Your child is right.",
+     "next": "Say, \"We are just trying them out.\""
+    }
+   ],
+   "safety": "Clear the floor. Wipe up spilled water. Keep the cushion away from faces. Keep no score.",
+   "values": {
+    "a wall and a clear floor": "A wall and a clear floor",
+    "a clear floor, and a plastic cup with a little water": "A clear floor, and a plastic cup with a little water",
+    "a cushion": "A cushion",
+    "a picture book": "A picture book"
+   }
+  },
+  "box-for-hard-days": {
+   "title": "A box for hard days",
+   "materials": "A box, or a cloth bag with no cord and no long strap, and things from your home that your child picks.",
+   "setup": "Pick a calm moment.",
+   "say": "\"Let's collect some things for big feelings.\" Ask, \"Do we have {ask}?\" Your child picks three or four things, and may change them any time. Decide together where it lives: {place}. Add, \"And me. I come with it.\"",
+   "watch": [
+    {
+     "see": "Picks things with care.",
+     "means": "Your child knows what is dear to them.",
+     "next": "Ask what each one is for, if your child wants to tell."
+    },
+    {
+     "see": "Picks things just for fun, such as a funny hat.",
+     "means": "Turning to something else is a way too.",
+     "next": "Put it in."
+    },
+    {
+     "see": "Wants to play with it now.",
+     "means": "It is new.",
+     "next": "That is fine. It need not be saved."
+    },
+    {
+     "see": "Never uses it.",
+     "means": "It is one offer among many.",
+     "next": "Offer it now and then, or let it go."
+    },
+    {
+     "see": "Says, \"I don't want to go to the box.\"",
+     "means": "Your child may feel sent away.",
+     "next": "Say, \"You don't have to. I can bring it.\" Or say, \"We can stay here.\""
+    }
+   ],
+   "safety": "Put in nothing small, sharp or glass, and nothing with a cord or string. No plastic bags and no button-battery toys. Check the box now and then. Never send your child to it as a punishment."
+  },
+  "that-works-for-me": {
+   "title": "What works for me",
+   "materials": "Two toys, Mo and Pip, and a cloth for a blanket.",
+   "setup": "Say what happens: {event}. Both toys are upset. Mo {mo}, and feels a bit better. Mo tells Pip, \"Do it like me!\" Pip {pip}.",
+   "say": "\"Does Pip have to do it like Mo?\" \"What would you tell the two of them?\" Let your child play it with the toys. Answer, \"No. Each can do it their own way.\" \"Nobody gets hurt.\" Then ask, \"What if Mo's way does not work tomorrow?\"",
+   "watch": [
+    {
+     "see": "Lets each toy have its own way.",
+     "means": "Your child accepts that people differ.",
+     "next": "Ask, \"What could they do together after?\""
+    },
+    {
+     "see": "Says Pip should do what Mo does.",
+     "means": "It worked for Mo, so it seems the answer.",
+     "next": "Have Pip try it and say, \"That is not it for me.\""
+    },
+    {
+     "see": "Says which one they would do.",
+     "means": "Your child is thinking of their own way.",
+     "next": "Say, \"That is a third way.\""
+    },
+    {
+     "see": "Wants to put right what went wrong.",
+     "means": "That can be the best help of all.",
+     "next": "Do it in play, and ask how the toys feel now."
+    }
+   ],
+   "safety": "Keep the cloth away from faces."
+  },
+  "not-here-pip": {
+   "title": "Not here, Pip",
+   "materials": "A toy to be Pip, and a second toy to be the grown-up.",
+   "setup": "Say, \"Pip is upset.\" What helps Pip most is {likes}. But now Pip is {place}.",
+   "say": "\"That will not work here.\" \"What else could Pip try? Show me.\" It could be this: Pip can {could}. Then ask, \"What can the grown-up do?\"",
+   "watch": [
+    {
+     "see": "Finds something that fits the place.",
+     "means": "Your child can look for another way.",
+     "next": "Ask, \"What about when Pip is home again?\""
+    },
+    {
+     "see": "Has Pip do it all the same.",
+     "means": "The favorite is the favorite.",
+     "next": "Ask, \"What happens then, here?\" Act it out, then look for one more way."
+    },
+    {
+     "see": "Says the grown-up has to help.",
+     "means": "That is true.",
+     "next": "Ask, \"How?\" Play it."
+    },
+    {
+     "see": "Says Pip has to wait.",
+     "means": "Waiting is hard when upset.",
+     "next": "Ask, \"What could make the waiting easier?\""
+    }
+   ],
+   "safety": "In a real car, straps stay on, and the driver stops in a safe place to help.",
+   "values": {
+    "press its feet on the floor, squeeze a hand, look out for red cars": "press both feet on the floor, squeeze a hand or look out for red cars",
+    "call its grown-up, squeeze a cushion, whisper it": "call a grown-up, squeeze a cushion or whisper it",
+    "lean on its grown-up, hold a hand, step outside together": "lean on a grown-up, hold a hand or step outside together",
+    "hold a soft toy, sing with the driver, ask to be held when the car has stopped": "hold a soft toy, sing with the driver or ask to be held when the car has stopped"
+   }
+  },
+  "this-or-that-or-me": {
+   "title": "This, that, or me",
+   "materials": "The two things you offer, close by.",
+   "setup": "Your child is upset. First make things safe and stop any hitting. Then check: is your child hurt, hungry, tired, too hot, or is it too loud? Get down low and use few words.",
+   "say": "Say what you see, such as, \"That was too much.\" Offer two things, showing them with your hands: {one}, or {two}. Say it once and wait. Choosing nothing is fine, so stay near. Talk about what happened later, when it is over.",
+   "watch": [
+    {
+     "see": "Takes one.",
+     "means": "Your child wants to try it.",
+     "next": "Do it together. Do not praise your child for being calm."
+    },
+    {
+     "see": "Wants neither.",
+     "means": "It may be too much to choose now, or something else is needed.",
+     "next": "Put the things away and say, \"I am here.\""
+    },
+    {
+     "see": "Gets louder.",
+     "means": "Even two words can be too many.",
+     "next": "Stop talking. Stay close and quiet."
+    },
+    {
+     "see": "Tries it, and is still upset.",
+     "means": "It did not take the feeling away, which is usual.",
+     "next": "Say, \"Still hard. I will stay.\""
+    },
+    {
+     "see": "Hits, kicks or throws.",
+     "means": "The feeling may stay. The hitting has to stop.",
+     "next": "Hold back the hand or move the things away, and say, \"I will not let you hit. I am staying.\""
+    },
+    {
+     "see": "Is upset very often, or for very long.",
+     "means": "It is worth a word with someone who knows children's health.",
+     "next": "Talk to your child's doctor."
+    },
+    {
+     "see": "Cries hard or gets a fright, then holds their breath, turns blue or passes out.",
+     "means": "This is not a matter of calming down.",
+     "next": "Lay your child down, flat or on their side, away from hard and sharp things. Do not hold your child upright. Take out any food or objects you can see in the mouth, and put nothing in. Do not shake your child. Call 911 or your emergency number if your child is not breathing again after 1 minute, if jerking lasts more than 1 minute, or if anything makes you unsure. Afterward, give a hug and no blame. The first time it happens, call your child's doctor now."
+    },
+    {
+     "see": "Wheezes or struggles for air, or has lips that look blue or gray with no crying fit just before.",
+     "means": "This is an illness rather than a feeling.",
+     "next": "Call 911 or your emergency number now for any of these: struggling for each breath; a very tight wheeze; barely able to speak or cry; blue or gray lips or face; hard to wake, passed out or stopped breathing; may have choked on something; or it began suddenly after a sting, a medicine or a food. Go to the emergency room now if the wheeze is loud, the ribs pull in with each breath, or it gets worse. For any other wheeze, call your child's doctor now. Use the medicine plan if your child has one."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Do not order your child to calm down, and keep no score. Crying is fine and need not stop. Never make a hug, food, a drink or a turn depend on being calm. If you offer water, give a few sips, and not while your child is crying hard."
+  }
+ }
+}

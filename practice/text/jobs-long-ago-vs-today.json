@@ -1,0 +1,192 @@
+{
+ "title": "Jobs long ago and today",
+ "intro": "Your child is learning that some jobs are nearly gone, some are very old and some are new. Not everybody was free to choose their work, and unpaid work at home is work too.",
+ "errors": {
+  "old-means-gone": {
+   "means": "Your child may think a very old job is gone, since old and gone feel alike.",
+   "next": "Ask, \"Who does this today, and with what?\""
+  },
+  "always-been-there": {
+   "means": "Your child may think a new job is old, because it is part of everyday life.",
+   "next": "Ask, \"Which invention does this job need?\""
+  },
+  "nothing-ever-goes": {
+   "means": "Your child may think a job that has nearly gone is still common, knowing the word from stories.",
+   "next": "Ask, \"When did you last see somebody do it?\""
+  },
+  "they-wanted-it-so": {
+   "means": "Your child may put it down to choice or habit, when the text does not shout it.",
+   "next": "Ask, \"Could they say no?\""
+  },
+  "over-and-done": {
+   "means": "Your child may think the problem is over everywhere, because there is a law here.",
+   "next": "Ask, \"Is there such a law everywhere, and does everybody keep it?\""
+  },
+  "work-is-only-paid": {
+   "means": "Your child may count only work for money, since money is what we hear about.",
+   "next": "Ask, \"What would happen if nobody did it for a week?\""
+  },
+  "wrong-group": {
+   "means": "Your child picked another group, with no clear pattern. The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "not-in-the-story": {
+   "means": "Your child picked something that the little story does not say. They may have read fast, or may be guessing.",
+   "next": "Read the story again together and put a finger on the words that show it."
+  },
+  "sees-one-side": {
+   "means": "Your child sees only those who gained, or only those who lost. One side of the story is easier to see.",
+   "next": "Ask, \"Who was glad about the machine, and who was not?\""
+  }
+ },
+ "tasks": {
+  "what-became-of-the-job": {
+   "title": "What became of the job?",
+   "about": "This checks whether your child can tell what became of a job and why."
+  },
+  "who-did-the-work": {
+   "title": "Who did the work?",
+   "about": "This checks whether your child can say who did the work, who was shut out and what changed it."
+  },
+  "ask-a-worker": {
+   "title": "Ask a worker",
+   "materials": "Paper and a pencil.",
+   "setup": "Find a grown-up you both know who likes to talk about their work, paid or not. Stay with your child. By phone is fine. Today's question: {q}",
+   "say": "Before the talk, your child writes two more questions. Your child then asks, listens and writes down three things. Then your child asks, \"What in this job was the same 100 years ago? What could nobody have done then?\" Your child says thank you and later tells a third person about it.",
+   "watch": [
+    {
+     "see": "Asks a new question about an answer.",
+     "means": "Your child really listens.",
+     "next": "Say, \"That is what good reporters do.\""
+    },
+    {
+     "see": "Asks what the person earns.",
+     "means": "This is plain curiosity.",
+     "next": "Say, \"Many people keep that private. Ask what they like about the work.\""
+    },
+    {
+     "see": "The person has lost a job, or is sad about it.",
+     "means": "That happens to many.",
+     "next": "Say thank you and change the subject. It is no shame."
+    },
+    {
+     "see": "Thinks the job is boring.",
+     "means": "Your child cannot see it from outside.",
+     "next": "Ask, \"What goes wrong if you make a mistake?\""
+    }
+   ],
+   "safety": "Ask only people you know, with you there. The person may skip any question."
+  },
+  "hand-or-tool": {
+   "title": "Hand or tool?",
+   "materials": "You need {mat}. Also a clock.",
+   "setup": "The job: {job}.",
+   "say": "Say, \"Do it twice: {one}, then {two}.\" Take the time for both and look at both results. Ask, \"Which was faster? Which looks better? Which was more fun? What does the tool need that hands do not?\" It may need power, money or somebody to repair it. Ask, \"If you had this job 100 years ago and somebody bought the tool, what would you feel? What could you do next?\"",
+   "watch": [
+    {
+     "see": "Sees something good in both.",
+     "means": "Your child is weighing it up.",
+     "next": "Ask, \"When would you still do it by hand?\""
+    },
+    {
+     "see": "The hand way wins.",
+     "means": "It does with small jobs.",
+     "next": "Ask, \"And with a thousand of them?\""
+    },
+    {
+     "see": "Says that the tool takes the work away.",
+     "means": "Your child has thought of the worker.",
+     "next": "Ask, \"Who has to make the tool?\""
+    },
+    {
+     "see": "Is cross about being slow.",
+     "means": "Nobody is fast at first.",
+     "next": "Say, \"People learned this for years.\""
+    }
+   ],
+   "safety": "Safety: {safe}.",
+   "values": {
+    "a book, paper, a pencil, a phone or tablet that is yours": "a book, paper, a pencil and a phone or tablet that is yours",
+    "two sheets of paper, blunt scissors, a ruler": "two sheets of paper, blunt scissors and a ruler",
+    "the picture stays on your device": "the picture stays on your device",
+    "plastic, no glass; stay with the water, empty it at once after, wipe the floor": "use plastic, no glass, stay with the water, empty it at once after and wipe the floor",
+    "blunt scissors, sitting down": "use blunt scissors, sitting down",
+    "two plastic bowls, water, a measuring cup, a big spoon": "two plastic bowls, water, a measuring cup and a big spoon"
+   }
+  },
+  "a-job-nobody-has-yet": {
+   "title": "A job nobody has yet",
+   "materials": "Paper and a pencil.",
+   "setup": "Start from a need, not from a machine: {need}.",
+   "say": "Say, \"Think up a job that helps with this. What is it called? What does this person do on a Tuesday? What must they know? Which tools do they use?\" Ask, \"Who may lose work because of it, and what could be done for them?\" Then say, \"Draw a sign: We are looking for ...\" Ask, \"Which job of today is nearest to it? How could we find out whether it exists already?\"",
+   "watch": [
+    {
+     "see": "Thinks of those who lose out.",
+     "means": "Your child has learned from the past.",
+     "next": "Ask, \"What would be fair to them?\""
+    },
+    {
+     "see": "Invents a machine that does everything.",
+     "means": "That is a quick way out.",
+     "next": "Ask, \"Who looks after the machine? Who decides?\""
+    },
+    {
+     "see": "Names a job that exists.",
+     "means": "It is a real need then.",
+     "next": "That is fine. Look up what these people do."
+    },
+    {
+     "see": "Has no idea.",
+     "means": "It is a big question.",
+     "next": "Ask, \"What would you want help with if you had this need?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "fate": "What became of this job? Tap one. Then tap the check mark.",
+  "fate.r1": "Electric street lamps switch themselves on. A few lamplighters still work, in London for example.",
+  "fate.r2": "Refrigerators make their own cold.",
+  "fate.r3": "Alarm clocks got cheap. The people who tapped on windows were called knocker-ups.",
+  "fate.r4": "Telephones, and later messages on a screen, took over.",
+  "fate.r5": "Machines connect the calls now. The people were called switchboard operators.",
+  "fate.r6": "This was once a real job. Machines called computers took it over.",
+  "fate.r7": "Cars and trucks took the place of most wagons. A few wheelwrights are left.",
+  "fate.r8": "Bakers have worked for thousands of years. Now they have mixers and electric ovens.",
+  "fate.r9": "Farming is one of the oldest jobs. Now there are tractors.",
+  "fate.r10": "People have fished for many thousands of years. Now they use engines and radar.",
+  "fate.r11": "Carpenters are among the oldest trades. The saws have motors now.",
+  "fate.r12": "Midwives have done this in all times.",
+  "fate.r13": "There were schools for writing 4,000 years ago.",
+  "fate.r14": "Barbers worked in ancient Egypt and still do.",
+  "fate.r15": "Phones with apps are about 20 years old.",
+  "fate.r16": "The first person flew into space in 1961.",
+  "fate.r17": "The first video games were sold in the 1970s.",
+  "fate.r18": "Small camera drones came after 2000.",
+  "fate.r19": "The World Wide Web began about 1990.",
+  "fate.r20": "Robots came to car factories in 1961.",
+  "fate.r21": "Solar cells like these were invented in 1954.",
+  "work.mill": "What helped to change it? Tap one. Then tap the check mark.",
+  "work.mill.why": "It took thirty years of work by many people, children among them. The law left out farm work, and children still work on farms in the United States.",
+  "work.today": "What is right? Tap one. Then tap the check mark.",
+  "work.today.why": "There are fewer than in the year 2000, but still very many. Laws, schools and fair pay for parents help.",
+  "work.smith": "What was wrong here? Tap one. Then tap the check mark.",
+  "work.smith.why": "His skill did not make him free. The wrong was slavery.",
+  "work.pilot": "What had kept her out? Tap one. Then tap the check mark.",
+  "work.pilot.why": "She was good enough to teach pilots. The airlines hired only men, and that was unfair.",
+  "work.home": "What is wrong with that? Tap one. Then tap the check mark.",
+  "work.home.why": "Without her work, nobody in the house would have been fed.",
+  "work.loom": "What is a fair way to put it? Tap one. Then tap the check mark.",
+  "work.loom.why": "Cheap cloth helped many, and Mr. Finch lost his living.",
+  "work.chores": "What is the biggest difference? Tap one. Then tap the check mark.",
+  "work.chores.why": "Small chores leave time and are safe. A day in a mine does not.",
+  "work.lamp": "What is right? Tap one. Then tap the check mark.",
+  "work.lamp.why": "About 1,500 gas lamps still burn in central London, and people like them.",
+  "work.comp": "Who was wanted? Tap one. Then tap the check mark.",
+  "work.comp.why": "\"Computer\" first meant a person. Many were women, and some worked out flights for what later became NASA.",
+  "work.farmgirl": "What does this show? Tap one. Then tap the check mark.",
+  "work.farmgirl.why": "The family needed the harvest to live. Enslaved children had to work all year, and in several states it was against the law to teach them to read.",
+  "work.green": "What had kept him out? Tap one. Then tap the check mark.",
+  "work.green.why": "His flying was not the problem. He began to fly for that airline in 1965, and other Black pilots followed."
+ }
+}

@@ -1,0 +1,431 @@
+{
+ "topic": "saving-and-opening-files",
+ "understand": {
+  "write": "saving writes your work into a file that stays when the program is closed",
+  "over": "Save changes the same file; a copy or Save as makes a second one",
+  "where": "name and place are both needed to find it again",
+  "auto": "some programs save by themselves, others do not: look for the word saved",
+  "undo": "a program that saves by itself also saves your mistakes: use Undo or an older version"
+ },
+ "can": {
+  "way": {
+   "claim": "produce",
+   "does": "knows the way from a new drawing to opening it again"
+  },
+  "cmd": {
+   "claim": "recognize",
+   "does": "picks the right command"
+  },
+  "which": {
+   "claim": "transfer",
+   "does": "says what is in which file now"
+  },
+  "two": {
+   "claim": "produce",
+   "does": "makes a second version and keeps the first"
+  },
+  "tell": {
+   "claim": "explain",
+   "does": "gives exact orders for saving something so that it is found again"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "picks a neighbor of the right one",
+   "suggests": "the two may do nearly the same job",
+   "next": "ask: what does this one do that the other does not?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does something else",
+   "suggests": "may not have met this word yet",
+   "next": "look for it together, on a screen or on a drawing"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps the wrong way round",
+   "suggests": "may begin with the goal",
+   "next": "ask: what must be there before this can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "has two steps in the wrong place",
+   "suggests": "may know the steps and not what each one needs",
+   "next": "act it out with a finger, one step at a time"
+  },
+  "save-makes-a-copy": {
+   "looks": "thinks that the old one is still there after Save",
+   "suggests": "each saving feels like a new thing",
+   "next": "ask: how many files are in the folder?"
+  },
+  "copy-changes-both": {
+   "looks": "thinks that both files change",
+   "suggests": "they look the same at first",
+   "next": "open both side by side"
+  },
+  "closing-saves": {
+   "looks": "trusts that closing keeps the work",
+   "suggests": "some programs do that, others do not",
+   "next": "ask: how can you see whether this one has saved?"
+  },
+  "any-place-will-do": {
+   "looks": "does not look where the file goes",
+   "suggests": "the window shows a place already, so one presses the button",
+   "next": "read the name of the folder aloud before you press"
+  },
+  "nothing-can-be-done": {
+   "looks": "thinks that the work is lost",
+   "suggests": "it feels like that",
+   "next": "ask: is there an older version, or Undo?"
+  },
+  "another-guess": {
+   "looks": "picks something that does not fit",
+   "suggests": "may be a guess",
+   "next": "try it with a practice file"
+  }
+ },
+ "lines": {
+  "way": "a new drawing, saved and opened again: what comes first?",
+  "way.why": "the name and the place are asked for while you save; you can only find the file after that",
+  "cmd": "which command do you need?",
+  "cmd.why": "the names can differ a little between programs; the job is the same",
+  "file.as": "what is in cake.txt now?",
+  "file.as.why": "the first file stays as it was; the change is only in the second",
+  "file.same": "what does cake.txt say about eggs?",
+  "file.same.why": "Save writes over the same file; if you want both, make a copy before you change it",
+  "file.power": "what do you still have?",
+  "file.power.why": "the file keeps what was saved; what came after was only in memory",
+  "file.auto": "what helps?",
+  "file.auto.why": "it has saved the mistake already; many such programs keep older versions",
+  "file.place": "what do you do first?",
+  "file.place.why": "the file goes to the folder that is shown; the name of a file does not choose the folder",
+  "file.ask": "what do you choose?",
+  "file.ask.why": "here you do not want the changes; the letter stays as it was saved last",
+  "file.unsure": "what is the safest answer?",
+  "file.unsure.why": "cancel takes you back to the drawing; then you can decide, or save it under a second name",
+  "file.newest": "which one do you open?",
+  "file.newest.why": "look at the day, not only at the name; then give them names that say what they are",
+  "file.wrong": "what do you do?",
+  "file.wrong.why": "a double-click opens the usual program; with Open, or Open with, you choose another"
+ },
+ "tasks": [
+  {
+   "id": "draw-save-find-open",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 8,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "way",
+      "steps": [
+       "You begin a new drawing",
+       "You choose Save for the first time",
+       "You pick a folder and a name",
+       "You press the button that saves",
+       "You close the program",
+       "You go to the folder and find the file",
+       "You open the file and draw on"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-command",
+   "can": "cmd",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "matchUp",
+   "params": {
+    "ask": "cmd",
+    "pairs": [
+     {
+      "q": "Keep today’s changes in the same file",
+      "a": "Save",
+      "near": [
+       "Save as",
+       "Close"
+      ]
+     },
+     {
+      "q": "Keep the old one and get a second one with a new name",
+      "a": "Save as",
+      "near": [
+       "Save",
+       "Rename"
+      ]
+     },
+     {
+      "q": "Bring back a letter from last week",
+      "a": "Open",
+      "near": [
+       "New",
+       "Undo"
+      ]
+     },
+     {
+      "q": "Take back the last thing you did",
+      "a": "Undo",
+      "near": [
+       "Close",
+       "Open"
+      ]
+     },
+     {
+      "q": "Put the letter away; you are done with it",
+      "a": "Close",
+      "near": [
+       "Save",
+       "Undo"
+      ]
+     },
+     {
+      "q": "Begin with an empty page",
+      "a": "New",
+      "near": [
+       "Open",
+       "Save as"
+      ]
+     },
+     {
+      "q": "Get it on paper",
+      "a": "Print",
+      "near": [
+       "Save",
+       "Open"
+      ]
+     },
+     {
+      "q": "Give the same file a better name",
+      "a": "Rename",
+      "near": [
+       "Save as",
+       "New"
+      ]
+     },
+     {
+      "q": "Put a word you copied into the text",
+      "a": "Paste",
+      "near": [
+       "Undo",
+       "Open"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-in-which-file",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "file",
+    "items": [
+     {
+      "id": "as",
+      "show": "This program does not save by itself. You open cake.txt and add sugar. With Save as you give it the new name cake2.txt.",
+      "a": "the text without sugar",
+      "no": {
+       "the text with sugar": "copy-changes-both",
+       "nothing; it was moved into cake2.txt": "another-guess"
+      }
+     },
+     {
+      "id": "same",
+      "show": "You open cake.txt, take out the eggs and press Save. You made no copy.",
+      "a": "nothing any more",
+      "no": {
+       "the old text is still in there": "save-makes-a-copy",
+       "there are now two files, one with eggs": "save-makes-a-copy"
+      }
+     },
+     {
+      "id": "power",
+      "show": "This program does not save by itself. You save at three o’clock and write on. At twenty past three the power fails.",
+      "a": "all that you wrote until three",
+      "no": {
+       "all, up to twenty past three": "closing-saves",
+       "none of it; a power cut empties the files too": "nothing-can-be-done"
+      }
+     },
+     {
+      "id": "auto",
+      "show": "This program saves by itself all the time. By mistake you erase a page of your story.",
+      "a": "Undo, or an older version of the file",
+      "no": {
+       "closing it without saving": "closing-saves",
+       "nothing, the page is gone": "nothing-can-be-done"
+      }
+     },
+     {
+      "id": "place",
+      "show": "You want the letter in the folder School. The save window shows: Downloads.",
+      "a": "change the folder to School",
+      "no": {
+       "press the button; the letter finds its own way": "any-place-will-do",
+       "type School as the name of the letter": "any-place-will-do"
+      }
+     },
+     {
+      "id": "ask",
+      "show": "You only wanted to look at a letter, but your elbow typed some letters into it. You close it. It asks: save the changes?",
+      "a": "do not save",
+      "no": {
+       "save, that is always right": "closing-saves",
+       "print": "another-guess"
+      }
+     },
+     {
+      "id": "unsure",
+      "show": "You close a drawing. It asks: save the changes? You do not remember what you changed.",
+      "a": "cancel, and look at it first",
+      "no": {
+       "do not save": "closing-saves",
+       "save, and look at it tomorrow": "save-makes-a-copy"
+      }
+     },
+     {
+      "id": "newest",
+      "show": "In the folder lie essay.docx from Monday and essay (1).docx from Tuesday. You want to go on with the newest.",
+      "a": "the one from Tuesday",
+      "no": {
+       "the one with the shorter name": "another-guess",
+       "either, they always hold the same": "copy-changes-both"
+      }
+     },
+     {
+      "id": "wrong",
+      "show": "You double-click a picture. It opens in a program that only shows it. You want to draw on it.",
+      "a": "open the drawing program first, then the picture from there",
+      "no": {
+       "draw on the screen with a pen": "another-guess",
+       "rename the picture to drawing": "another-guess"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-versions-of-one-story",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sys": "a Windows computer",
+      "way": "in the program: File, then Save as; some programs say Save a copy; choose the folder, type a new name"
+     },
+     {
+      "sys": "a Mac",
+      "way": "in the program: File, then Duplicate or Save as; or in Finder right-click the file and choose Duplicate, then rename it"
+     },
+     {
+      "sys": "a Chromebook or an online writing page",
+      "way": "in the page: File, then Make a copy; type a new name"
+     },
+     {
+      "sys": "paper, with no device",
+      "way": "copy the lines onto a second sheet, and write a new name at the top of it"
+     }
+    ]
+   },
+   "materials": "{sys}; a practice story of two sentences",
+   "setup": "with a device: a grown-up has agreed to its use and is near | the first version ends well, such as: the owl finds its glasses | its name says so: owl-happy-end",
+   "ask": "now a second version with a funny end; the first must stay | make the copy before you change anything: {way} | change the end in the copy | bet: what does the first one say now? | close both, open both, read both | ask: what would have happened with only Save?",
+   "watch": [
+    {
+     "see": "changes the text first, then thinks of the copy",
+     "means": "the common order; in a program that saves by itself the first one is changed",
+     "next": "use Undo, then make the copy first"
+    },
+    {
+     "see": "opens the wrong one of the two",
+     "means": "the names are too much alike",
+     "next": "ask: which name would tell you more?"
+    },
+    {
+     "see": "calls them last, last2 and really-last",
+     "means": "everybody has done that",
+     "next": "try a date or a word that says what is special"
+    },
+    {
+     "see": "asks which one is the real one",
+     "means": "both are",
+     "next": "say: the computer makes no difference; the names do"
+    }
+   ],
+   "safety": "practice files only, nothing that somebody needs"
+  },
+  {
+   "id": "save-it-as-i-say",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "goal": "a letter to Grandma, to be finished next week",
+      "slip": "press Save and do not say which folder was shown"
+     },
+     {
+      "goal": "a drawing that a brother or sister should find without you",
+      "slip": "use the name that the program offers, such as Untitled"
+     },
+     {
+      "goal": "a list for school that must not get lost",
+      "slip": "put it on the desktop among many other things"
+     }
+    ]
+   },
+   "materials": "a computer with a practice file, or a drawing of the save window with a line for the name and a line for the folder",
+   "setup": "learner gives the orders, you do exactly what is said and no more | the goal: {goal} | if the orders leave room for it: {slip}",
+   "ask": "learner says every step until the window is closed | then change places: learner looks for the file with only a note of one line | what should stand in the note: name, folder, program | ask: which of your orders was missing the first time?",
+   "watch": [
+    {
+     "see": "says only: save it",
+     "means": "the rest feels obvious",
+     "next": "do just that, then ask: where is it now?"
+    },
+    {
+     "see": "reads the folder aloud before pressing",
+     "means": "the habit that saves the search later",
+     "next": "ask: and the name?"
+    },
+    {
+     "see": "gets impatient when you take the words too exactly",
+     "means": "a computer does that too",
+     "next": "let learner play the computer once"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what a file is, closing without saving": "what-is-a-file",
+  "folders and paths": "file-system-basics",
+  "names for many files": "file-naming-and-organization-practices",
+  "a copy against loss": "backup-and-data-protection"
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/office/what-is-autosave-6d6bd723-ebfd-4e40-b5f6-ae6e8088f7a5"
+ ]
+}

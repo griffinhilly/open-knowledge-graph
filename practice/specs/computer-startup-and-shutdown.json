@@ -1,0 +1,471 @@
+{
+ "topic": "computer-startup-and-shutdown",
+ "understand": {
+  "why": "a proper shutdown lets programs close and data reach the drive before the power goes",
+  "sleep": "sleep keeps open things in memory and uses a little power; it is not saving",
+  "restart": "a restart loads the system fresh; on Windows it can be fresher than shutting down",
+  "force": "holding the power button is the last way out, not the daily way",
+  "you": "the computer asks about unsaved work; it does not decide for you"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells sleep, restart and shut down apart by what they do"
+  },
+  "inside": {
+   "claim": "explain",
+   "does": "puts the hidden steps in order"
+  },
+  "then": {
+   "claim": "transfer",
+   "does": "predicts what happens to work, and chooses the smallest step"
+  },
+  "test": {
+   "claim": "produce",
+   "does": "tests on a throwaway file what survives"
+  },
+  "advise": {
+   "claim": "explain",
+   "does": "advises others and says why"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "sleep-taken-for-off": {
+   "looks": "takes sleep for being off, or the other way round",
+   "suggests": "the dark screen looks the same",
+   "next": "ask: does it need a while to start, or is it back at once?"
+  },
+  "off-taken-for-sleep": {
+   "looks": "thinks open work waits after shutting down",
+   "suggests": "may be used to sleep only",
+   "next": "ask: is there any power for the memory?"
+  },
+  "sleep-taken-for-saving": {
+   "looks": "thinks sleep saves the work",
+   "suggests": "it looks saved, since it comes back",
+   "next": "ask: what if the battery ran out?"
+  },
+  "thinks-it-saves-for-you": {
+   "looks": "trusts the system to save",
+   "suggests": "some programs do, many do not",
+   "next": "look for the name of the file, or for the word Saved"
+  },
+  "restart-taken-for-off": {
+   "looks": "mixes up restart and shut down",
+   "suggests": "both go dark at first",
+   "next": "ask: who turns it on again?"
+  },
+  "restart-taken-for-wiping": {
+   "looks": "thinks a restart clears the files",
+   "suggests": "may mix up restart and reset",
+   "next": "say: reset is another thing, and it asks you first"
+  },
+  "cuts-the-power-too-soon": {
+   "looks": "goes straight to the power button",
+   "suggests": "may have seen it work",
+   "next": "ask: is there a smaller step?"
+  },
+  "another-guess": {
+   "looks": "picks a step that does not fit",
+   "suggests": "may be a guess",
+   "next": "read the scene again: what still works?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in the opposite order",
+   "suggests": "may have tapped the last one first",
+   "next": "ask: what does your finger do first?"
+  },
+  "swaps-two-steps": {
+   "looks": "swaps two steps",
+   "suggests": "the hidden steps may be new",
+   "next": "watch a real start and name what you see"
+  }
+ },
+ "lines": {
+  "which": "is this sleep, restart or shut down?",
+  "which.sleep": "in sleep the open programs wait in memory, and memory needs a little power",
+  "which.restart": "a restart goes off and comes on again by itself, with a fresh system",
+  "which.off": "after shutting down, the computer stays off until somebody turns it on",
+  "inside-on": "what happens in a computer that is being turned on? put it in order.",
+  "inside-on.why": "the system lies on the drive; it must be found and loaded before you can sign in",
+  "inside-off": "what happens when a computer is shut down the proper way? put it in order.",
+  "inside-off.why": "programs and files come first; power goes last, so that nothing is cut off half-way",
+  "then.lid": "what do you find when you open it?",
+  "then.lid.why": "sleep keeps the open page in memory; it does not save it",
+  "then.street": "what may happen to the page?",
+  "then.street.why": "memory needs power, so save before you walk away",
+  "then.dont": "what happens to the changes?",
+  "then.dont.why": "a proper shutdown gives you the chance to save; the choice is yours",
+  "then.update": "what is best now?",
+  "then.update.why": "an update changes the system itself; cut off half-way, it may not start again",
+  "then.one": "what do you try first?",
+  "then.one.why": "the smallest step that may help comes first",
+  "then.all": "what is left to do?",
+  "then.all.why": "this is the last way out; what was not saved is probably lost",
+  "then.nightly": "what is worth trying?",
+  "then.nightly.why": "on many Windows computers a shutdown keeps part of the system for a quick start; a restart loads it fresh",
+  "then.saved": "where is the letter?",
+  "then.saved.why": "a restart empties memory, not the drive",
+  "which.lid": "on most laptops, closing the lid means sleep, unless the setting was changed",
+  "which.month": "for a long break nothing needs to wait, and sleep would slowly use up the battery",
+  "which.move": "switched off, nothing is running and it cannot wake up on the way"
+ },
+ "tasks": [
+  {
+   "id": "sleep-restart-or-off",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "which",
+    "groups": {
+     "sleep": "sleep",
+     "restart": "restart",
+     "off": "shut down"
+    },
+    "items": [
+     {
+      "t": "Open programs wait in memory",
+      "g": "sleep",
+      "e": {
+       "off": "sleep-taken-for-off"
+      }
+     },
+     {
+      "t": "Dark, but still using a little power",
+      "g": "sleep",
+      "e": {
+       "off": "sleep-taken-for-off"
+      }
+     },
+     {
+      "t": "Back in seconds, with the same page open",
+      "g": "sleep",
+      "e": {
+       "off": "sleep-taken-for-off"
+      }
+     },
+     {
+      "t": "Closing the lid does this on most laptops",
+      "g": "sleep",
+      "e": {
+       "off": "sleep-taken-for-off"
+      },
+      "w": "lid"
+     },
+     {
+      "t": "Goes dark, then comes on again by itself",
+      "g": "restart",
+      "e": {
+       "off": "restart-taken-for-off"
+      }
+     },
+     {
+      "t": "An update often asks for this",
+      "g": "restart",
+      "e": {
+       "off": "restart-taken-for-off"
+      }
+     },
+     {
+      "t": "Often tried first when a computer acts strangely",
+      "g": "restart",
+      "e": {
+       "off": "restart-taken-for-off"
+      }
+     },
+     {
+      "t": "Programs close, and soon you sign in again",
+      "g": "restart",
+      "e": {
+       "off": "restart-taken-for-off"
+      }
+     },
+     {
+      "t": "Stays dark, with every program closed",
+      "g": "off",
+      "e": {
+       "sleep": "sleep-taken-for-off",
+       "restart": "restart-taken-for-off"
+      }
+     },
+     {
+      "t": "Fits best before a month away",
+      "g": "off",
+      "e": {
+       "sleep": "sleep-taken-for-off",
+       "restart": "restart-taken-for-off"
+      },
+      "w": "month"
+     },
+     {
+      "t": "Programs close, and nothing starts by itself",
+      "g": "off",
+      "e": {
+       "sleep": "sleep-taken-for-off",
+       "restart": "restart-taken-for-off"
+      }
+     },
+     {
+      "t": "Fits best before a laptop goes on a long journey",
+      "g": "off",
+      "e": {
+       "sleep": "sleep-taken-for-off",
+       "restart": "restart-taken-for-off"
+      },
+      "w": "move"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-happens-inside",
+   "can": "inside",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "inside-on",
+      "steps": [
+       "You press the power button",
+       "The computer checks its own parts",
+       "It finds the system on the drive",
+       "The system is loaded into memory",
+       "The sign-in screen appears",
+       "You see your own desktop"
+      ]
+     },
+     {
+      "id": "inside-off",
+      "steps": [
+       "You choose Shut down in the menu",
+       "Open programs are told to close",
+       "The last data is written to the drive",
+       "The parts lose their power"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-will-you-find",
+   "can": "then",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "then",
+    "items": [
+     {
+      "id": "lid",
+      "show": "You type a page and do not save. You close the laptop lid for ten minutes. The battery is full. The lid is set to sleep.",
+      "a": "your page, still open",
+      "no": {
+       "an empty page, since nothing was saved": "sleep-taken-for-off",
+       "a page that was saved for you": "sleep-taken-for-saving"
+      }
+     },
+     {
+      "id": "street",
+      "show": "A desktop computer is asleep. A page is open and not saved. The power in the street fails.",
+      "a": "it may be lost",
+      "no": {
+       "it is safe, since sleep saves all": "sleep-taken-for-saving",
+       "it will be printed when the power is back": "another-guess"
+      }
+     },
+     {
+      "id": "dont",
+      "show": "You choose Shut down. A program asks: Save changes? You choose Do not save.",
+      "a": "they are gone",
+      "no": {
+       "they wait in memory until tomorrow": "off-taken-for-sleep",
+       "the system saves them anyway, to be safe": "thinks-it-saves-for-you"
+      }
+     },
+     {
+      "id": "update",
+      "show": "The screen says: Updating, 40 percent. Do not turn off your computer.",
+      "a": "wait, and leave it plugged in",
+      "no": {
+       "hold the power button until it goes dark": "cuts-the-power-too-soon",
+       "close the lid and pack the laptop": "cuts-the-power-too-soon"
+      }
+     },
+     {
+      "id": "one",
+      "show": "One program does not answer. The others still work.",
+      "a": "close only that program",
+      "no": {
+       "pull the plug out of the wall": "cuts-the-power-too-soon",
+       "hold the power button down": "cuts-the-power-too-soon"
+      }
+     },
+     {
+      "id": "all",
+      "show": "For ten minutes nothing has moved. No key and no click does anything, and no update is running.",
+      "a": "hold the power button until it goes off",
+      "no": {
+       "close and open the lid until it moves again": "another-guess",
+       "wait until the battery has run down by itself": "another-guess"
+      }
+     },
+     {
+      "id": "nightly",
+      "show": "A Windows computer is shut down each night. It has acted strangely for days.",
+      "a": "choose Restart once",
+      "no": {
+       "shut it down twice in a row": "restart-taken-for-off",
+       "leave it asleep for a night": "sleep-taken-for-off"
+      }
+     },
+     {
+      "id": "saved",
+      "show": "You saved your letter to the drive. Then you restarted.",
+      "a": "where you saved it",
+      "no": {
+       "gone, since a restart clears the drive": "restart-taken-for-wiping",
+       "open on the screen, just as it was": "sleep-taken-for-off"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-line-test",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "act": "put the computer to sleep, wait a minute and wake it",
+      "answer": "both lines are there; sleep kept them in memory, but line two is still not saved"
+     },
+     {
+      "act": "close the program and choose not to save, then open the file again",
+      "answer": "only line one is there; line two was never on the drive"
+     },
+     {
+      "act": "restart the computer and choose not to save if it asks, then open the file again",
+      "answer": "only line one is there; the restart emptied the memory"
+     }
+    ]
+   },
+   "materials": "a computer | a new practice file in a program that asks before it closes: Word with the file on this computer and AutoSave off, or LibreOffice Writer | not Notepad on Windows 11, TextEdit on a Mac or Google Docs: they keep changes by themselves | no such program: do only the sleep round",
+   "setup": "first save everything that is open on this machine | in the practice file type line one: \"saved\" | save the file and give it a name | type line two: \"not saved\" | do not save again | sleep and restart are in the same menu as shut down; a Chromebook sleeps when the lid is closed",
+   "ask": "ask first: which lines will be there afterwards? | now {act} | look and compare | answer: {answer} | ask: what does that tell you about the moment before you leave the computer?",
+   "watch": [
+    {
+     "see": "predicts it and gives memory or the drive as the reason",
+     "means": "may understand what saving does",
+     "next": "ask: what would a power cut do?"
+    },
+    {
+     "see": "both lines are there against the rule",
+     "means": "the program or the system may have kept a copy by itself",
+     "next": "look for the words Saved or AutoSave; good to know about this program"
+    },
+    {
+     "see": "expects everything to be lost",
+     "means": "may think a restart wipes the computer",
+     "next": "open an old file and show that it is still there"
+    },
+    {
+     "see": "is afraid to choose: do not save",
+     "means": "a sensible habit",
+     "next": "say: this file is made to be lost; that is why we use it"
+    }
+   ],
+   "safety": "use a file made for practice, with made-up text: no real names, addresses or passwords | save all other work first | never test this by pulling the plug or holding the power button: that can damage files"
+  },
+  {
+   "id": "what-would-you-tell-them",
+   "can": "advise",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "I am going to lunch and I will be back in half an hour",
+      "answer": "sleep, after saving"
+     },
+     {
+      "who": "I am going away for a month and I leave the computer at home",
+      "answer": "shut down, and unplug it if you like"
+     },
+     {
+      "who": "since this morning my computer has been slow and strange",
+      "answer": "save, then restart"
+     },
+     {
+      "who": "my laptop goes into a bag for a long flight",
+      "answer": "shut down; sleep still uses the battery, and it can wake up and get warm"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: somebody asks you: \"{who}. What should I do with the computer?\"",
+   "ask": "ask: sleep, restart or shut down? why? | one good answer: {answer} | ask: what must they do first in every case? | answer: save their work | ask: how would you explain the three words to someone who has never used a computer?",
+   "watch": [
+    {
+     "see": "gives a reason with memory, power or a fresh start",
+     "means": "may use the idea in a new case",
+     "next": "ask: what would happen with each of the other two?"
+    },
+    {
+     "see": "says: always shut down",
+     "means": "safe, if a little slow",
+     "next": "ask: what do you lose by doing it at lunch?"
+    },
+    {
+     "see": "says: just close the lid",
+     "means": "on most laptops that is sleep",
+     "next": "ask: is that enough for a month?"
+    },
+    {
+     "see": "gives another answer with a good reason",
+     "means": "habits differ; the reason counts",
+     "next": "accept it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which button to press, on which machine": "turning-on-and-powering-off",
+  "forcing it off to compare": "it can damage files"
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/windows/shut-down-sleep-or-hibernate-your-pc-2941d165-7d0a-a5e8-c5ad-8c972e8e6eff",
+  "https://support.apple.com/guide/mac-help/mchlp2522/mac",
+  "https://support.google.com/chromebook/answer/3420029",
+  "https://support.apple.com/guide/mac-help/mh10330/mac",
+  "https://learn.microsoft.com/en-us/troubleshoot/windows-client/setup-upgrade-and-drivers/fast-startup-causes-system-hibernation-shutdown-fail (summary only)"
+ ]
+}

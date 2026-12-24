@@ -21,15 +21,29 @@ status: draft
 # Neighborhoods and Communities
 
 ## Core Idea
-A neighborhood is an area where people live near each other. A community is a group of people who share a place, interests, or goals. Communities include the people, buildings, parks, and services in an area. People in communities work together to make their neighborhood a good place to live.
+A neighborhood is an area where people live near each other. A community is a group of people who share a place, interests, or goals. A community is the people, not the buildings. Its people can work together, though they do not always agree.
 
 ## How It's Best Learned
-Take a walk around the school neighborhood and make a list of things you see (homes, stores, parks, schools). Draw a map of your own neighborhood from memory. Interview a neighbor or local shop owner about what they do. Create a class mural showing all the parts of a community.
+1. Draw from memory the way from your door, or from your school, to a place nearby.
+2. Walk it with an adult and look. What did you forget? Stay on the sidewalk or the edge facing traffic, away from cars. Draw only when you stand still.
+3. Add people. Who works here, who meets here and who uses it at another time of day?
+4. Ask two people you know, with an adult there, where the neighborhood ends. Compare.
+5. Draw a small circle for your neighborhood inside a larger one for your town or county, and that one inside your country. Put a dot for yourself. You are in all of them.
+6. Find a community that is not a place, such as people who share a game, music or a goal.
+7. Name one thing that could be better, and who would have to agree.
+
+Put no address or full name on a map you show to others or put online.
+
+A few farms, boats in a harbor or one tall building can be a neighborhood too.
+
+Stuck because you cannot go out? Look from a window, or ask somebody to tell you the way.
 
 ## Common Misconceptions
-- Children may think a community is just the buildings and streets, forgetting that people are the most important part.
-- Some children believe everyone in a community knows each other personally.
-- Children may think their neighborhood is the same as their whole town or city.
+- You may think a community is buildings. Think of a place that everybody has left.
+- You may think all members know each other. Count how many people in your town you know.
+- You may think that if you live in the neighborhood, you do not live in the town. Draw one circle inside the other.
+- You may think a neighborhood has houses along a street. Find three that look different.
+- You may think a community must be in one place. Think of people who play a game together from far away.
 
 ## Questions
 
@@ -37,32 +51,32 @@ Take a walk around the school neighborhood and make a list of things you see (ho
 - question: "What is a community?"
   type: multiple-choice
   options:
-    - "A single building where people live"
-    - "A group of people who share a place, interests, or goals"
-    - "A park where children play"
-    - "A store where people buy things"
+    - "People who all know each other"
+    - "People who share something"
+    - "People who always agree"
+    - "People who live in one house"
   answer: 1
-  explanation: "A community is a group of people who share a place, interests, or goals and work together. It includes more than just buildings — it is really about the people and how they connect with each other."
+  explanation: "They may share a place, an interest or a goal. They need not know each other or agree."
 
 - question: "A neighborhood only includes houses and nothing else."
   type: true-false
   answer: false
-  explanation: "A neighborhood includes many things besides houses. It can have schools, parks, stores, libraries, churches, playgrounds, and more. Most importantly, it includes the people who live and work there."
+  explanation: "A neighborhood includes many things besides houses. It can have schools, parks, stores, libraries, places to pray, playgrounds, and more. Most importantly, it includes the people who live and work there."
 
 - question: "Name three things you might find in your neighborhood."
   type: short-answer
   answer: "You might find houses or apartments, a school, a park, a grocery store, a library, a fire station, or a playground."
   explanation: "A good answer lists at least three different things found in a neighborhood. Neighborhoods typically include places where people live, places where people work or shop, and places where people gather or play."
 
-- question: "What is the most important part of any community?"
+- question: "Oak Hill is a neighborhood in the town of Dale. Lin lives in Oak Hill. Does Lin live in Dale?"
   type: multiple-choice
   options:
-    - "Tall buildings"
-    - "Big roads"
-    - "The people who live and work there"
-    - "Having lots of stores"
-  answer: 2
-  explanation: "The most important part of any community is the people. Buildings, roads, and stores are all useful, but it is the people who make a community work by helping each other, sharing resources, and solving problems together."
+    - "No, Lin lives in Oak Hill"
+    - "Yes, Oak Hill is part of Dale"
+    - "Only when Lin goes to a store there"
+    - "Nobody can tell"
+  answer: 1
+  explanation: "The neighborhood lies inside the town, so Lin is in both at once."
 
 - question: "People in a community sometimes work together to solve problems."
   type: true-false
@@ -72,10 +86,10 @@ Take a walk around the school neighborhood and make a list of things you see (ho
 
 ## Explainer
 
-Look around wherever you live. You probably see houses or apartment buildings, maybe a school, a few stores, a park, and some streets connecting everything together. That area around where you live is your **neighborhood**. It is the place you know best because you see it every day.
+Look around wherever you live. Places differ, and a neighborhood has no sharp edge, so two neighbors may draw it differently. You might see tall buildings and buses, a village square, trailers side by side, farms with fields between them or boats in a harbor. That area around where you live is your **neighborhood**. You may know it very well, or you may be new there.
 
 But a neighborhood is more than just buildings and streets. The most important part of any neighborhood is the **people**. Your neighbors are the families who live near you, the person who runs the corner store, the mail carrier who delivers letters, and the crossing guard who helps you get to school safely. All of these people, along with the places they live and work, make up a **community**.
 
-A community is a group of people who share something in common. Most of the time, they share a **place** — like a neighborhood, town, or city. But communities can also be groups of people who share an **interest** (like a soccer league) or a **goal** (like cleaning up a local park). What makes a community special is that the people in it look out for each other and work together.
+A community is a group of people who share something in common. Most of the time, they share a **place** — like a neighborhood, town, or city. But communities can also be groups of people who share an **interest** (like a soccer league) or a **goal** (like cleaning up a local park). In many communities people help each other, and in some they hardly talk. It often starts when one person speaks up or asks.
 
-Think about your own community. There are probably places where people **learn** (schools, libraries), places where people **play** (parks, sports fields), places where people **shop** (grocery stores, markets), and places where people **get help** (hospitals, fire stations, police stations). All of these pieces fit together like a puzzle. When each piece does its job, the whole community runs smoothly, and everyone benefits.
+Think about your own community. There are probably places where people **learn** (schools, libraries), places where people **play** (parks, sports fields), places where people **shop** (grocery stores, markets), and places where people **get help** (hospitals, fire stations, police stations). Not every neighborhood has all of these, and some people have to go far for a store or a doctor. Neighbors do not always want the same thing. Then they have to talk and find a plan.

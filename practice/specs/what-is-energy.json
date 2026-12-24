@@ -1,0 +1,617 @@
+{
+ "topic": "what-is-energy",
+ "understand": {
+  "what": "energy is what it takes to make something move, warm up, light up or change",
+  "where": "moving things, warm things, stretched, lifted or wound-up things, food, fuel, batteries and light have it",
+  "dead": "living things have it, and so do stones, springs and wind",
+  "change": "it changes from one form to another and passes from one thing to another",
+  "stay": "it is never used up; it spreads out, mostly as warmth, and is then hard to use",
+  "force": "energy is not the same as force, and it is not a stuff"
+ },
+ "can": {
+  "where": {
+   "claim": "recognize",
+   "does": "says where the energy is"
+  },
+  "goes": {
+   "claim": "explain",
+   "does": "says where energy goes when something slows, stops or goes dark"
+  },
+  "ramp": {
+   "claim": "explain",
+   "does": "measures that a higher start gives more"
+  },
+  "bounce": {
+   "claim": "explain",
+   "does": "explains why a ball never bounces back higher"
+  },
+  "trace": {
+   "claim": "transfer",
+   "does": "follows energy back, step by step"
+  }
+ },
+ "errors": {
+  "mixes-the-stores": {
+   "looks": "names another place for the energy",
+   "suggests": "the four kinds are new, and some things have more than one",
+   "next": "ask: what would you have to do to let the energy out: drop it, let go, burn or eat it, or stop it?"
+  },
+  "energy-is-gone": {
+   "looks": "says the energy is used up or gone",
+   "suggests": "people say it like that every day",
+   "next": "feel for warmth, listen for sound: that is where much of it is"
+  },
+  "energy-is-stuff": {
+   "looks": "takes energy for a stuff",
+   "suggests": "food and batteries can be held in the hand",
+   "next": "ask: is a wound-up toy heavier in any way you can see?"
+  },
+  "energy-from-nothing": {
+   "looks": "has energy come from nowhere",
+   "suggests": "the source is out of sight",
+   "next": "ask: what had it just before?"
+  },
+  "only-living-have-it": {
+   "looks": "says only living or active things have energy",
+   "suggests": "we say: I am full of energy",
+   "next": "ask: could a rock on a cliff do something?"
+  },
+  "energy-is-force": {
+   "looks": "mixes up energy and force",
+   "suggests": "both make things happen",
+   "next": "say: a force is a push right now; energy is what can be stored"
+  }
+ },
+ "lines": {
+  "store": "where does this thing have the energy that is ready to use?",
+  "store.up": "it is still, and high up: let it drop, and it gets moving",
+  "store.bend": "let go, and it springs back",
+  "store.food": "the energy is stored in what it is made of; eating, burning or switching on lets it out",
+  "store.move": "it is moving, and could push something or knock it over",
+  "energy.rolling": "where is its energy now?",
+  "energy.rolling.why": "rubbing warmed the floor, the ball and the air a tiny bit; it is too little to feel",
+  "energy.hands": "where does the warmth come from?",
+  "energy.hands.why": "energy of motion turns into warmth; your muscles got it from food",
+  "energy.rock": "what do you say?",
+  "energy.rock.why": "high up, energy is stored; when the rock falls, it turns into motion",
+  "energy.flashlight": "where has the energy gone?",
+  "energy.flashlight.why": "energy left the battery as light and warmth and spread through the room",
+  "energy.bounce": "why not back to the table?",
+  "energy.bounce.why": "the ball and the floor get a tiny bit warmer, and you hear the bump",
+  "energy.toy": "where did the energy for walking come from?",
+  "energy.toy.why": "your hand wound the spring, the spring stored the energy and then moved the legs",
+  "energy.meaning": "which sentence uses the word energy the way science does?",
+  "energy.meaning.why": "in science anything warm, moving or stored counts; feeling lively is another meaning of the word, and a fine one",
+  "energy.table": "what is there all the time?",
+  "energy.table.why": "the box pushes on the floor, which is a force; energy is passed on only when something moves, warms up or changes",
+  "energy.lamp-room": "what happens to the room?",
+  "energy.lamp-room.why": "light falls on walls and things and turns into warmth",
+  "energy.wheel": "where does the wheel get its energy?",
+  "energy.wheel.why": "moving air has energy and passes some of it on to the wheel",
+  "energy.soup": "where has the energy gone?",
+  "energy.soup.why": "the air and the table become a little warmer",
+  "energy.two-rocks": "which has more stored energy?",
+  "energy.two-rocks.why": "the higher one can fall farther and hit harder",
+  "energy.band": "does it have energy?",
+  "energy.band.why": "energy is stored in the stretch and comes out when you let go",
+  "energy.candle": "where is its energy now?",
+  "energy.candle.why": "light and warmth went out into the room and warmed it a little",
+  "energy.bike": "where do your legs get the energy?",
+  "energy.bike.why": "food is the source; rest lets the body recover, and brings in no energy"
+ },
+ "tasks": [
+  {
+   "id": "where-is-the-energy",
+   "can": "where",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "store",
+    "groups": {
+     "up": "in being high up",
+     "bend": "in being stretched, bent or wound",
+     "food": "in food, fuel or a battery",
+     "move": "in its motion"
+    },
+    "items": [
+     {
+      "t": "A book lying on a high shelf",
+      "g": "up",
+      "e": {
+       "bend": "mixes-the-stores",
+       "food": "mixes-the-stores",
+       "move": "mixes-the-stores"
+      }
+     },
+     {
+      "t": "Water held back behind a high dam",
+      "g": "up",
+      "e": {
+       "bend": "mixes-the-stores",
+       "food": "mixes-the-stores",
+       "move": "mixes-the-stores"
+      }
+     },
+     {
+      "t": "A sled waiting at the top of a hill",
+      "g": "up",
+      "e": {
+       "bend": "mixes-the-stores",
+       "food": "mixes-the-stores",
+       "move": "mixes-the-stores"
+      }
+     },
+     {
+      "t": "A rock resting on a cliff",
+      "g": "up",
+      "e": {
+       "bend": "mixes-the-stores",
+       "food": "mixes-the-stores",
+       "move": "mixes-the-stores"
+      }
+     },
+     {
+      "t": "A toy wound up with a key",
+      "g": "bend",
+      "e": {
+       "up": "mixes-the-stores",
+       "food": "mixes-the-stores",
+       "move": "mixes-the-stores"
+      }
+     },
+     {
+      "t": "A bow pulled back by an archer",
+      "g": "bend",
+      "e": {
+       "up": "mixes-the-stores",
+       "food": "mixes-the-stores",
+       "move": "mixes-the-stores"
+      }
+     },
+     {
+      "t": "A stretched rubber band",
+      "g": "bend",
+      "e": {
+       "up": "mixes-the-stores",
+       "food": "mixes-the-stores",
+       "move": "mixes-the-stores"
+      }
+     },
+     {
+      "t": "A squeezed spring in a pen",
+      "g": "bend",
+      "e": {
+       "up": "mixes-the-stores",
+       "food": "mixes-the-stores",
+       "move": "mixes-the-stores"
+      }
+     },
+     {
+      "t": "A sandwich",
+      "g": "food",
+      "e": {
+       "up": "mixes-the-stores",
+       "bend": "mixes-the-stores",
+       "move": "mixes-the-stores"
+      }
+     },
+     {
+      "t": "A dry log beside a campfire",
+      "g": "food",
+      "e": {
+       "up": "mixes-the-stores",
+       "bend": "mixes-the-stores",
+       "move": "mixes-the-stores"
+      }
+     },
+     {
+      "t": "A new battery in its pack",
+      "g": "food",
+      "e": {
+       "up": "mixes-the-stores",
+       "bend": "mixes-the-stores",
+       "move": "mixes-the-stores"
+      }
+     },
+     {
+      "t": "Gasoline in a tank",
+      "g": "food",
+      "e": {
+       "up": "mixes-the-stores",
+       "bend": "mixes-the-stores",
+       "move": "mixes-the-stores"
+      }
+     },
+     {
+      "t": "A ball rolling along a flat floor",
+      "g": "move",
+      "e": {
+       "up": "mixes-the-stores",
+       "bend": "mixes-the-stores",
+       "food": "mixes-the-stores"
+      }
+     },
+     {
+      "t": "Wind",
+      "g": "move",
+      "e": {
+       "up": "mixes-the-stores",
+       "bend": "mixes-the-stores",
+       "food": "mixes-the-stores"
+      }
+     },
+     {
+      "t": "A shopping cart rolling across a flat parking lot",
+      "g": "move",
+      "e": {
+       "up": "mixes-the-stores",
+       "bend": "mixes-the-stores",
+       "food": "mixes-the-stores"
+      }
+     },
+     {
+      "t": "A puck sliding on ice",
+      "g": "move",
+      "e": {
+       "up": "mixes-the-stores",
+       "bend": "mixes-the-stores",
+       "food": "mixes-the-stores"
+      }
+     },
+     {
+      "t": "A flowerpot on a high window ledge",
+      "g": "up",
+      "e": {
+       "bend": "mixes-the-stores",
+       "food": "mixes-the-stores",
+       "move": "mixes-the-stores"
+      }
+     },
+     {
+      "t": "A pushed-down spring in a toaster",
+      "g": "bend",
+      "e": {
+       "up": "mixes-the-stores",
+       "food": "mixes-the-stores",
+       "move": "mixes-the-stores"
+      }
+     },
+     {
+      "t": "A banana",
+      "g": "food",
+      "e": {
+       "up": "mixes-the-stores",
+       "bend": "mixes-the-stores",
+       "move": "mixes-the-stores"
+      }
+     },
+     {
+      "t": "A bowling ball on its way to the pins",
+      "g": "move",
+      "e": {
+       "up": "mixes-the-stores",
+       "bend": "mixes-the-stores",
+       "food": "mixes-the-stores"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "where-does-it-go",
+   "can": "goes",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "energy",
+    "items": [
+     {
+      "id": "rolling",
+      "show": "A ball rolls along the floor, gets slower and stops.",
+      "a": "In warmth and a little sound.",
+      "no": {
+       "It is used up and gone.": "energy-is-gone",
+       "It is still inside the ball, asleep.": "energy-is-stuff"
+      }
+     },
+     {
+      "id": "hands",
+      "show": "You rub your hands together fast, and they get warm.",
+      "a": "From your moving hands",
+      "no": {
+       "From nowhere, rubbing makes it": "energy-from-nothing",
+       "From the cold air around them": "energy-from-nothing"
+      }
+     },
+     {
+      "id": "rock",
+      "show": "A rock rests high on a cliff. Tom says: it has no energy, it is not alive.",
+      "a": "It has: it could fall.",
+      "no": {
+       "Right: only living things have energy.": "only-living-have-it",
+       "Right: only things that move have energy.": "only-living-have-it"
+      }
+     },
+     {
+      "id": "flashlight",
+      "show": "A flashlight has been on for hours, and the battery is empty.",
+      "a": "Out as light and warmth.",
+      "no": {
+       "It is used up and gone.": "energy-is-gone",
+       "It ran out of the battery as a liquid.": "energy-is-stuff"
+      }
+     },
+     {
+      "id": "bounce",
+      "show": "A ball drops from table height and bounces only to your knee.",
+      "a": "Some energy became warmth and sound.",
+      "no": {
+       "Some of its energy has stopped being anywhere.": "energy-is-gone",
+       "A ball loses its force on the floor.": "energy-is-force"
+      }
+     },
+     {
+      "id": "toy",
+      "show": "You wind up a toy. It walks across the table.",
+      "a": "From your hand",
+      "no": {
+       "From the toy, as it is alive now": "only-living-have-it",
+       "From nowhere, it just walks": "energy-from-nothing"
+      }
+     },
+     {
+      "id": "meaning",
+      "a": "The hot soup has energy.",
+      "no": {
+       "I have no energy for chores today.": "only-living-have-it",
+       "Energy is a juice inside a battery.": "energy-is-stuff"
+      }
+     },
+     {
+      "id": "table",
+      "show": "A heavy box presses down on the floor all day. Nothing moves or changes.",
+      "a": "A force, and no energy passes on.",
+      "no": {
+       "Energy that streams into the floor.": "energy-is-force",
+       "Neither a force nor any energy at all.": "energy-is-force"
+      }
+     },
+     {
+      "id": "lamp-room",
+      "show": "A lamp shines in a closed room all evening.",
+      "a": "It gets a tiny bit warmer.",
+      "no": {
+       "Nothing: light has no energy.": "energy-is-gone",
+       "It gets a tiny bit colder.": "energy-from-nothing"
+      }
+     },
+     {
+      "id": "wheel",
+      "show": "Wind turns a big wheel.",
+      "a": "From the air that is moving.",
+      "no": {
+       "From nowhere.": "energy-from-nothing",
+       "From itself, since a wheel wants to turn.": "only-living-have-it"
+      }
+     },
+     {
+      "id": "soup",
+      "show": "A bowl of hot soup cools down on the table.",
+      "a": "Into the air and the table.",
+      "no": {
+       "It is used up.": "energy-is-gone",
+       "It has turned to cold inside the soup.": "energy-is-gone"
+      }
+     },
+     {
+      "id": "two-rocks",
+      "show": "Two equal rocks: one lies on a low step, the other on a high wall.",
+      "a": "The one up on the wall.",
+      "no": {
+       "Neither.": "only-living-have-it",
+       "The one on the step, as it is lower.": "mixes-the-stores"
+      }
+     },
+     {
+      "id": "band",
+      "show": "Somebody stretches a rubber band and holds it still.",
+      "a": "Yes, it could snap back.",
+      "no": {
+       "No.": "only-living-have-it",
+       "No, since only moving things have energy.": "only-living-have-it"
+      }
+     },
+     {
+      "id": "candle",
+      "show": "A candle has burned down.",
+      "a": "Spread out as light and warmth.",
+      "no": {
+       "Used up.": "energy-is-gone",
+       "All of it is in the bit of wax on the plate.": "energy-is-stuff"
+      }
+     },
+     {
+      "id": "bike",
+      "show": "You eat lunch and then ride a bike.",
+      "a": "From the food you ate.",
+      "no": {
+       "From the bike.": "energy-from-nothing",
+       "From resting, which makes new energy.": "energy-from-nothing"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "higher-start",
+   "can": "ramp",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "low": [
+      "one book",
+      "two books"
+     ],
+     "first": [
+      "the low ramp first",
+      "the high ramp first"
+     ]
+    }
+   },
+   "materials": "a board or a big stiff book as a ramp | a stack of books | a toy car or small ball | a paper cup or light open box that it fits into | a ruler",
+   "setup": "ramp on {low} for low, on twice as many books for high; the same ramp both times | cup on its side at the foot, open end toward the ramp | {first}",
+   "ask": "say: let go at the top, do not push | ask before: how far will the cup slide this time? | three goes each, write down how far | usual result: from the higher start it pushes the cup farther | ask: where was the energy before you let go? who put it there? where is it when the cup stands still? | answer: stored in being high up; you lifted it; then motion, then warmth in the floor and cup",
+   "watch": [
+    {
+     "see": "says: I lifted it, so I put the energy in",
+     "means": "follows energy past the toy to a person",
+     "next": "ask: and where did you get it? | food"
+    },
+    {
+     "see": "says higher is faster",
+     "means": "right, and one step short",
+     "next": "ask: what did it have more of, up there?"
+    },
+    {
+     "see": "says the energy is gone when it stops",
+     "means": "the usual way of saying it",
+     "next": "rub the floor quickly with a finger: what do you feel?"
+    },
+    {
+     "see": "the cup falls over or the car misses",
+     "means": "ramp too steep or cup too light",
+     "next": "a lower ramp, a heavier cup with a coin taped in"
+    }
+   ],
+   "safety": "a small ball or coin: choking risk for a child under 3 or one who mouths things | stack that cannot topple; pick up the car after"
+  },
+  {
+   "id": "never-higher",
+   "can": "bounce",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "floor": "a hard floor",
+      "result": "it comes back well, and a little lower each time"
+     },
+     {
+      "floor": "a carpet or a folded towel on the floor",
+      "result": "it hardly comes back: the soft stuff takes up most of the energy and warms a tiny bit"
+     }
+    ]
+   },
+   "materials": "a rubber ball or tennis ball | {floor} | a wall and strips of paper tape, or a helper's hand as a marker",
+   "setup": "mark a height on the wall, about at child's chest",
+   "ask": "say: hold it at the mark and only let go | ask before: how high will it come back on {floor}? put a strip there | try, and mark what happens: {result} | ask: can it ever come back higher than the mark? why not? | bet, then try everything you like, but only let go, no throw | answer: it can never have more energy than it started with; at each bounce some turns into warmth and sound",
+   "watch": [
+    {
+     "see": "says it lost some to the floor, the sound or the warmth",
+     "means": "has energy going somewhere, not vanishing",
+     "next": "ask: what would a ball do that lost none?"
+    },
+    {
+     "see": "gets it higher by throwing it down",
+     "means": "right: the arm added energy",
+     "next": "ask: where did the extra come from?"
+    },
+    {
+     "see": "says it gets tired",
+     "means": "a picture taken from people",
+     "next": "ask: what did you hear when it hit? that took some"
+    },
+    {
+     "see": "says the energy is used up",
+     "means": "the everyday way of saying it",
+     "next": "ask: where could we look for it?"
+    }
+   ],
+   "safety": "away from lamps, glass and the stove | clear the floor"
+  },
+  {
+   "id": "trace-it-back",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "start": "your child jumping on the spot",
+      "way": "legs, food, plants, or an animal that ate plants, sunlight"
+     },
+     {
+      "start": "a wood fire",
+      "way": "wood, a living tree, sunlight"
+     },
+     {
+      "start": "a kite pulled by the wind",
+      "way": "moving air, air warmed by the Sun more in one place than in another, sunlight"
+     },
+     {
+      "start": "a wind-up toy walking",
+      "way": "the spring, the hand that wound it, food, plants, sunlight"
+     },
+     {
+      "start": "a car that runs on gasoline",
+      "way": "gasoline, oil in the ground, tiny sea plants and animals of long ago, sunlight"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "begin with: {start}",
+   "ask": "ask: where did it get its energy? and that, where did it get it? go back as far as you can; draw a chain with arrows | one chain: {way} | ask: at each arrow, does some get lost on the way? where to? | answer: a part turns into warmth at every step; nothing vanishes | ask: what else could the chain have gone through?",
+   "watch": [
+    {
+     "see": "each step gives energy to the next",
+     "means": "can follow energy through changes",
+     "next": "ask for a chain that ends in sound"
+    },
+    {
+     "see": "stops at food or at the battery",
+     "means": "a good place to be stuck",
+     "next": "ask: and who made the food? what did that need to grow?"
+    },
+    {
+     "see": "adds water, air or sleep as energy",
+     "means": "they are needed, and they are not the source",
+     "next": "ask: does it only help, or does it bring energy?"
+    },
+    {
+     "see": "says the Sun is the end",
+     "means": "it is, for this chain",
+     "next": "say: how the Sun shines is a question for later: look it up together"
+    }
+   ],
+   "safety": "talk and draw: no fire needed"
+  }
+ ],
+ "left_out": {
+  "names such as kinetic and potential": "the lesson may name them; later topics",
+  "electricity from the wall": "no experiments with it",
+  "stretched rubber bands to try": "near no face; the ramp shows the same"
+ },
+ "sources": [
+  "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2023.1035066/full"
+ ]
+}

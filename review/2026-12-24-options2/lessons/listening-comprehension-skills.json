@@ -1,0 +1,23 @@
+{
+ "id": "listening-comprehension-skills",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"She looked at the teacher the whole time\"",
+   "new": "    - \"She looked at the teacher the whole time the story was read\"",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"Spoken words are always harder words\"",
+   "new": "    - \"Spoken words are always harder words than the words printed in a book\"",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"Listening comprehension and following directions — understanding the spoken instructions and executing the sequence\"",
+   "new": "    - \"Listening comprehension — understanding the spoken steps and doing them in order\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

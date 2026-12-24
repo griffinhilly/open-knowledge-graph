@@ -1,0 +1,179 @@
+{
+ "title": "Tally charts",
+ "intro": "Your child is learning to make one mark for each answer, at once. Four marks and one across make 5, and all the rows together must give the number of answers.",
+ "errors": {
+  "bundle-as-one": {
+   "means": "Your child may see a bundle as one mark.",
+   "next": "Count the lines of one bundle together, then say five for each."
+  },
+  "skips-the-crossing-line": {
+   "means": "Your child may be leaving out the line across.",
+   "next": "Draw a bundle slowly and count each line, the one across as well."
+  },
+  "crossing-line-is-extra": {
+   "means": "Your child may be counting the line across twice.",
+   "next": "Have your child touch each line of one bundle once."
+  },
+  "counts-the-rows": {
+   "means": "Your child may be mixing up kinds with people.",
+   "next": "Ask, \"How many people are in this row? And in this one?\""
+  },
+  "gives-one-row": {
+   "means": "Your child may be stopping at the first number found.",
+   "next": "Read the question again. Ask, \"Which rows does it need?\""
+  },
+  "adds-instead": {
+   "means": "Your child may hear \"more\" as a sign to add.",
+   "next": "Draw both rows, pair up the marks and count what is left over."
+  },
+  "takes-away-instead": {
+   "means": "Your child may be mixing up the two questions.",
+   "next": "Sweep a hand over both rows and say, \"All of these.\""
+  },
+  "counts-a-bundle-as-one": {
+   "means": "Your child may not see the five in a bundle.",
+   "next": "Write 5 above each bundle."
+  },
+  "leaves-marks-loose": {
+   "means": "Your child may know the count and not the custom.",
+   "next": "Count 14 loose marks, then 14 bundled ones. Ask, \"Which is quicker?\""
+  },
+  "mixes-up-too-many-and-too-few": {
+   "means": "Your child may see that it does not fit, but not which way.",
+   "next": "Act it out with three toys and two marks."
+  },
+  "lets-it-go": {
+   "means": "Your child may take the total for a rough guess.",
+   "next": "Ask, \"Whose answer is not on the chart?\""
+  },
+  "reads-more-into-it": {
+   "means": "Your child may be filling a gap with a guess.",
+   "next": "Ask, \"Which mark says that?\""
+  },
+  "reads-one-row": {
+   "means": "Your child may be stopping after reading one row.",
+   "next": "Read the other row too, then compare."
+  },
+  "leaves-a-row-out": {
+   "means": "Your child may be skipping a row.",
+   "next": "Tick each row when it is added."
+  },
+  "one-off": {
+   "means": "Your child may have lost count.",
+   "next": "Count again, with a finger on each."
+  },
+  "reads-the-wrong-row": {
+   "means": "Your child may be losing the row on the way.",
+   "next": "Lay a ruler under the row that is asked for."
+  },
+  "compares-without-counting": {
+   "means": "This may be a guess, or your child may be going by a quick look.",
+   "next": "Count each row by fives, write both numbers down, then compare."
+  },
+  "starts-a-new-row": {
+   "means": "Your child may think that every person needs a row.",
+   "next": "Point to the row for red and ask, \"Who belongs here?\""
+  }
+ },
+ "tasks": {
+  "read-many-marks": {
+   "title": "Read many marks",
+   "about": "This checks whether your child can read up to 29 marks."
+  },
+  "ask-the-chart": {
+   "title": "Ask the chart",
+   "about": "This checks whether your child can answer questions about totals and differences from a chart."
+  },
+  "mark-it-as-it-comes": {
+   "title": "Mark it as it comes",
+   "materials": "Paper, a pencil and {m}.",
+   "setup": "{s} Your child writes the rows before the counting starts.",
+   "say": "Ask first, \"Which row will get the most?\" Then your child does this: {n}. Your child makes each mark at once, not at the end. Then ask, \"How many in each row? How many altogether? Does that fit?\" Check that {c}.",
+   "watch": [
+    {
+     "see": "Marks each one at once, every fifth mark across.",
+     "means": "Your child may be able to count while things go on.",
+     "next": "Ask, \"What can you tell from the chart that you did not know before?\""
+    },
+    {
+     "see": "Waits, then marks several from memory.",
+     "means": "It is easy to lose one that way.",
+     "next": "Slow down. Make one mark for one thing."
+    },
+    {
+     "see": "Gets rows that do not add up to the right number.",
+     "means": "One was missed or marked twice.",
+     "next": "Count again with a second person marking too, and compare."
+    },
+    {
+     "see": "Finds that the guess was wrong.",
+     "means": "A guess is allowed to be wrong, and the count decides.",
+     "next": "Ask, \"Would it come out the same next time?\" Try it."
+    }
+   ],
+   "safety": "A die is a choking risk for a child under 3 or one who mouths things. Use a paper bag or a cloth bag, no plastic bag.",
+   "values": {
+    "rows: low (1 or 2), middle (3 or 4), high (5 or 6)": "Rows: low (1 or 2), middle (3 or 4), high (5 or 6).",
+    "rows: a, e, o, other letters": "Rows: a, e, o, other letters.",
+    "rows: on its side, right way up, upside down": "Rows: on its side, right way up, upside down.",
+    "one row for each color": "Make one row for each color."
+   }
+  },
+  "the-total-tells-on-you": {
+   "title": "Does the total fit?",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw this chart, in bundles: {c}. Write above it that {n} people were asked and each gave one answer.",
+   "say": "Ask, \"Can this chart be right? What may have happened?\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Adds the rows and compares with the number of people.",
+     "means": "Your child may know why the total matters.",
+     "next": "Ask, \"And if the total fits, can the chart still be wrong?\" It can: one person missed and one marked twice."
+    },
+    {
+     "see": "Says that three people were asked, one for each row.",
+     "means": "Your child may be mixing up the kinds and the people.",
+     "next": "Point to one row. Ask, \"How many people said this?\""
+    },
+    {
+     "see": "Says that a total that fits proves the chart.",
+     "means": "It is a good sign, but no proof.",
+     "next": "Act it out with three toys. Skip one and mark another one twice."
+    },
+    {
+     "see": "Adds wrongly.",
+     "means": "The sum may be the hard part, not the idea.",
+     "next": "Count the bundles by fives first, then the single marks."
+    }
+   ]
+  },
+  "read-the-chart": {
+   "title": "Read the chart",
+   "about": "This checks whether your child can answer questions about totals and differences from a tally chart."
+  }
+ },
+ "lines": {
+  "tally-talk.soup-all": "How many people answered? Tap one. Then tap the check mark.",
+  "tally-talk.soup-all.why": "Soup is 7, rice 5 and beans 3, which makes 15. The number of rows is not the number of people.",
+  "tally-talk.soup-more": "How many more people chose soup than beans? Tap one. Then tap the check mark.",
+  "tally-talk.soup-more.why": "Soup is 7 and beans is 3. 7 take away 3 is 4.",
+  "tally-talk.cats": "How many cats is that? Tap one. Then tap the check mark.",
+  "tally-talk.cats.why": "5 and 5 and 1 is 11. The line across is one of the five.",
+  "tally-talk.next-mark": "What does the new mark look like? Tap one. Then tap the check mark.",
+  "tally-talk.next-mark.why": "The fifth mark goes across the four and makes a new bundle.",
+  "tally-talk.asked-20": "What may have happened? Tap one. Then tap the check mark.",
+  "tally-talk.asked-20.why": "Every person gives one mark. 19 marks for 20 people means that one is missing.",
+  "tally-talk.asked-12": "What may have happened? Tap one. Then tap the check mark.",
+  "tally-talk.asked-12.why": "There is one mark too many for 12 people.",
+  "tally-talk.kites": "Which has more? Tap one. Then tap the check mark.",
+  "tally-talk.kites.why": "Kites are 20 and balls are 18. Counting each bundle and single mark as one does not tell you.",
+  "tally-talk.plums": "What does the row for plums say? Tap one. Then tap the check mark.",
+  "tally-talk.plums.why": "A row with no marks counts zero.",
+  "tally-talk.dice": "How many rolls were there? Tap one. Then tap the check mark.",
+  "tally-talk.dice.why": "6 + 4 + 5 + 5 + 3 + 7 = 30.",
+  "tally-talk.blue-green": "How many altogether? Tap one. Then tap the check mark.",
+  "tally-talk.blue-green.why": "Blue is 13 and green is 8. 13 + 8 = 21.",
+  "tally-talk.birds": "How many more crows than robins? Tap one. Then tap the check mark.",
+  "tally-talk.birds.why": "Crows are 10 and robins are 6. 10 take away 6 is 4."
+ }
+}

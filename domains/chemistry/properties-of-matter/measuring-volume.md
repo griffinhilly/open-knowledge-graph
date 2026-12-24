@@ -20,49 +20,63 @@ status: validated
 # Measuring Volume
 
 ## Core Idea
-Volume is the amount of space an object takes up. For liquids, you measure volume using a graduated cylinder or measuring cup and read the measurement at the bottom of the curved surface (called the meniscus). For regular-shaped solids like a box, you can calculate volume by multiplying length times width times height. For oddly shaped solids like a rock, you can find the volume by dropping it into water and measuring how much the water level rises. Volume is measured in milliliters (mL), liters (L), or cubic centimeters (cm cubed).
+**Volume** is how much room a thing takes up. Everything has one, also water and the air inside a ball. There are three ways to find it. For a liquid, read the marks on a measuring cup. For a box, multiply length, width and height. For an odd shape, see how much the water rises when the thing is all under it. Volume is given in milliliters and liters, or in cubic centimeters. One cubic centimeter is as much room as one milliliter. Volume is not weight: a big thing can be light.
 
 ## How It's Best Learned
-Have students measure liquid volumes using graduated cylinders, reading at the meniscus. Then give them irregular objects like rocks and marbles to measure by water displacement — record the water level before and after dropping the object in, and subtract to find the object's volume. Compare calculated volumes of rectangular blocks (L x W x H) with water displacement results.
+1. Fill a clear plastic measuring cup to a line. Get your eyes level with the water and write the number with milliliters.
+2. Look from above on purpose. How much does the number seem to change?
+3. Slide in a smooth stone as big as an egg, gently, until it is under. Take the old level away from the new one. That is its volume.
+4. Do it with a ball of modeling clay, then press the ball flat and do it again. The volume is the same.
+5. Sink two equal small bottles, one full of water and one full of wet sand. The heavy one raises the water no more than the other.
+6. Measure a straight plastic box inside, in centimeters. Work out length times width times height. Fill it from a measuring cup and compare.
+
+If you are stuck, ask how much room the water had to give up. A small thing hardly moves the water in a wide cup, so use a narrow cup or five equal things at once.
+
+A grown-up stays beside you at the water. Use plastic, not glass. Empty every tub, bowl and cup right after, since a small child can drown even in a little water. Wipe the wet floor. Wash the cup well with soap before it is used for food again. Small things are a choking risk for a child under 3 or one who mouths things: count them and put them away after.
 
 ## Common Misconceptions
-- Reading the graduated cylinder at the top of the meniscus instead of the bottom.
-- Thinking volume and weight are the same thing (a heavy small object can have less volume than a light large object).
-- Believing volume only applies to liquids.
-- Confusing the water's volume with the object's volume when using water displacement.
+- Read the edge where water climbs up the wall. (For water, read the lowest part of the curve. It is called the meniscus.)
+- The heavier thing makes the water rise more. (Under water only the room counts. A steel ball and a glass ball of one size raise it alike.)
+- Only liquids have volume. (Everything that takes up room has one, air too.)
+- The new level is the volume of the stone. (Take away the old level first.)
+- Flat clay takes up more room than a ball. (The same clay takes up the same room, in one piece or in three.)
 
 ## Questions
 
 ```yaml
-- question: "You have a graduated cylinder with 50 mL of water. You drop a rock in, and the water level rises to 73 mL. What is the volume of the rock?"
+- question: "You have a graduated cylinder with 50 mL of water. You slide a rock in until it is under water, and the water level rises to 73 mL. What is the volume of the rock?"
   type: multiple-choice
   options:
-    - "73 mL — that is the new water level"
-    - "50 mL — that was the starting water level"
-    - "23 mL — the rock displaced that much water, so that is its volume"
-    - "123 mL — you add the two numbers together"
+    - "73 mL, the new water level"
+    - "50 mL, the starting water level"
+    - "23 mL, the rise in the water"
+    - "123 mL, the two levels added"
   answer: 2
-  explanation: "The rock pushed the water up by 23 mL (73 minus 50). That means the rock takes up 23 mL of space — that is its volume. The rock displaced exactly its own volume of water. This method works for any solid, no matter how oddly shaped."
+  explanation: "The water rose by 23 mL (73 minus 50), so the rock takes up 23 mL of room. That is its volume. This works for odd shapes, as long as the thing is all under water, does not soak up water and does not dissolve."
 
 - question: "Volume and weight measure the same thing."
   type: true-false
   answer: false
   explanation: "False. Volume measures how much space an object takes up. Weight measures the pull of gravity on the object. A basketball takes up a lot of space (large volume) but weighs very little. A small lead ball takes up very little space (small volume) but weighs a lot. Volume and weight are two completely different properties."
 
-- question: "How do you measure the volume of an irregularly shaped object like a rock?"
+- question: "How can you find the volume of an odd shape such as a stone?"
   type: short-answer
-  answer: "Use water displacement: partially fill a graduated cylinder with water and record the level. Drop the object in and record the new level. Subtract the first reading from the second — the difference is the object's volume."
-  explanation: "When the rock enters the water, it pushes the water aside, making the level rise. The amount of rise equals the rock's volume because the rock displaces exactly as much water as the space it occupies. This method works for any shape, which is why it is used for irregular objects."
+  answer: "Put water into a measuring cup or cylinder and write down the level. Slide the thing in gently until it is all under. Write down the new level, and take the old level away from the new one."
+  explanation: "The thing pushes water out of its place, so the water rises by just as much room as the thing takes up. This does not work for things that soak up water or dissolve. A thing that floats must be pushed just under."
 ```
 
 ## Explainer
 
-You have already learned about measuring liquid volume using milliliters and liters. Now it is time to expand that idea: **volume** is not just about liquids. Everything that takes up space has a volume — solids, liquids, and gases. Volume is simply **the amount of space something occupies**, and there are different ways to measure it depending on what you are measuring.
+For liquids, use a measuring cup or a thin measuring cylinder marked in milliliters. Get your eyes level with the liquid. If you look down from above, the water seems to stand at another mark, and you read a wrong number. Read the lowest part of the curve.
 
-For **liquids**, you use a **graduated cylinder** or a measuring cup. Pour the liquid in and read the number at the bottom of the curved surface called the **meniscus**. Liquid in a narrow tube climbs up slightly at the edges, forming a curve. You always read at the lowest point of that curve, with your eyes level with the liquid. This gives you the volume in milliliters (mL) or liters (L).
+For a box, multiply length times width times height. Take a box that is 10 by 5 by 2 centimeters. One layer holds 50 cubes of one centimeter, and there are 2 layers. That makes 100 cubic centimeters. A box of 200 cubic centimeters holds 200 milliliters.
 
-For **regular-shaped solids** like boxes, bricks, or ice cubes, you can calculate the volume with math. Measure the length, width, and height, then multiply them together: **length times width times height equals volume**. A box that is 10 cm long, 5 cm wide, and 3 cm tall has a volume of 150 cubic centimeters (10 x 5 x 3 = 150 cm cubed). Cubic centimeters and milliliters are the same size, which is handy.
+For an odd shape, use water. Say the water stands at 50. You put a stone in, and it stands at 68. 68 take away 50 is 18, so the stone takes up 18 milliliters. It also works when you take the stone out.
 
-For **irregularly shaped solids** like rocks, keys, or toy figurines, math will not work because the shape is too complicated. Instead, you use a clever method called **water displacement**. Fill a graduated cylinder partway with water and record the level. Then gently drop the object in. The water level rises because the object takes up space that the water was occupying — the water gets pushed up and out of the way. The difference between the new water level and the old water level is the object's volume. If the water went from 50 mL to 68 mL, the object's volume is 18 mL.
+If three equal marbles raise the water by 15, then 15 divided by 3 is 5 for each.
 
-This water displacement method was famously discovered by the ancient Greek scientist Archimedes, who realized that any object submerged in water displaces a volume of water exactly equal to its own volume. The story says he was so excited by this discovery that he jumped out of his bathtub and ran through the streets shouting "Eureka!" Whether or not that part is true, the method works perfectly and scientists still use it today.
+Weight does not matter, and shape does not matter. A clay ball pressed flat, or broken in pieces, raises the water just as much.
+
+A cork floats, so push it just under with a thin pin. Sugar dissolves, so this way does not work for a sugar cube. Measure its sides.
+
+An old story says that Archimedes found this way in his bathtub and ran out shouting "Eureka!" The story was written down about 200 years later, and nobody knows whether it is true.

@@ -1,0 +1,133 @@
+{
+ "topic": "rhythm-with-instruments",
+ "understand": {
+  "what": "a rhythm made with hands can be played on a thing you tap or shake",
+  "tool": "holding, playing and stopping a tool is a new job, so a rhythm that works in the hands may get lost at first",
+  "sound": "a box gives a short, clear sound; a shaker rattles on, so quick sounds run together",
+  "partner": "many children keep a beat better with a person than with a recording, best at their own speed",
+  "home": "a box, a tub or two spoons will do"
+ },
+ "can": {
+  "steer": {"claim": "produce", "does": "plays separate, clear hits and stops, so that somebody can move to them"},
+  "keep": {"claim": "produce", "does": "keeps an even beat on an instrument beside a partner"},
+  "move-over": {"claim": "transfer", "does": "takes a short rhythm from the hands to an instrument"},
+  "own": {"claim": "produce", "does": "makes a short rhythm, plays it again and hears it on another instrument"},
+  "song": {"claim": "produce", "does": "keeps the beat on an instrument under a song"}
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "the-drum-says-walk",
+   "can": "steer", "mode": "DO", "judge": "adult", "medium": "adult", "level": 1, "gen": "adultCard",
+   "params": {"slots": {
+    "drum": ["a cardboard box", "an empty plastic tub turned upside down", "a cushion on a hard floor"],
+    "mover": ["you, walking about: one hit, one step", "a toy in your hand, hopping: one hit, one hop", "your fingers, walking along the floor: one hit, one finger step"]
+   }},
+   "materials": "{drum} | for the hopping version, a toy",
+   "setup": "child sits at the drum and plays it with the hands: {drum} | let child play freely first | the one who moves: {mover}",
+   "ask": "say: your drum moves me; no sound, no move | follow each hit exactly, also when it is odd | when the drum stops, freeze | after a while ask: can you make me go very slowly? can you make me stop at the door, or at the edge of the rug? | then swap: you drum, child moves, with empty hands",
+   "watch": [
+    {"see": "plays one hit, looks, plays the next", "means": "may have found out that each hit counts", "next": "ask for three moves and a stop"},
+    {"see": "drums very fast without a break", "means": "it is fun to see you hurry", "next": "fall into a tired heap; say: I need a gap between my steps"},
+    {"see": "stops and starts to trick you", "means": "may be in charge of own playing", "next": "let child trick you a few times, then swap"},
+    {"see": "says stop, but the hands go on", "means": "stopping can be harder than starting", "next": "lay both hands flat on the drum together: stop"},
+    {"see": "forgets you and listens to the drum", "means": "is exploring the sound", "next": "sit down and listen too"}
+   ],
+   "safety": "clear floor, no socks on a slippery floor, away from stairs | hands only, no sticks in this game | tap with the ear well away from the drum"
+  },
+  {
+   "id": "drum-beside-me",
+   "can": "keep", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"slots": {}, "rows": [
+    {"need": "two cardboard boxes or plastic tubs", "play": "each of you taps a box with one hand"},
+    {"need": "two wooden spoons | two cushions", "play": "each of you taps a cushion with a spoon"},
+    {"need": "a cardboard box | a shaker: a box taped shut with two big spoons inside", "play": "your child taps the box, you shake the shaker"}
+   ]},
+   "materials": "{need}",
+   "setup": "sit side by side on the floor | {play}",
+   "ask": "say: you start, I come along | adult joins child's own speed for about ten hits | keep going together | then slow down just a little: does child come along? | then you stop: does child go on alone for a while? | close is close enough",
+   "watch": [
+    {"see": "goes on evenly, also when you stop", "means": "may be keeping the beat inside", "next": "swap instruments and try again"},
+    {"see": "even, but does not slow down with you", "means": "keeps own beat; following another is a second skill", "next": "go back to child's speed; try the slowing another time"},
+    {"see": "plays in bursts, fast and then nothing", "means": "the even beat is not there yet, or is not the fun part", "next": "put the things down and sway or march together, then try again"},
+    {"see": "gets faster and faster", "means": "excited; it happens to grown-ups too", "next": "stop, breathe out, start again slowly"},
+    {"see": "stops when you stop", "means": "may think the game is over, or lean on your sound", "next": "say: you go on, I listen; nod your head to the beat"}
+   ],
+   "safety": "shaker: taped shut, only things too big to swallow inside, check the tape each time | spoons: only sitting down, never in the mouth, never while walking, not near faces | tap softly, not near ears"
+  },
+  {
+   "id": "from-hands-to-box",
+   "can": "move-over", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"slots": {
+    "pattern": ["slow, slow, quick-quick", "slow, quick-quick, slow", "quick-quick, slow", "slow, quick-quick"]
+   }, "rows": [
+    {"tool": "tap it on a cardboard box with one hand", "need": "a cardboard box", "trouble": "the box is so much fun that the pattern goes", "help": "let child drum freely for a minute, then try again"},
+    {"tool": "tap two wooden spoons together", "need": "two wooden spoons", "trouble": "the spoons miss each other", "help": "lay one spoon on the floor and tap it with the other"},
+    {"tool": "play it on a shaker, held in both hands", "need": "a shaker: a box taped shut with two big spoons inside", "trouble": "the quick sounds run together in one long rattle", "help": "that is how shakers are; make tiny, short shakes and a clear stop"}
+   ]},
+   "materials": "{need}",
+   "setup": "sit facing each other | clap it together, saying the words aloud: {pattern} | clap it until it is easy",
+   "ask": "say: our hands know it; can this play it too? | child tries: {tool} | say the words along with it | then ask: what sounds different? what is still the same? | then child claps it once more, and you play it on the instrument",
+   "watch": [
+    {"see": "slow and quick come in the same order on the instrument", "means": "may be carrying the rhythm over", "next": "leave out the words; or child teaches it to a toy"},
+    {"see": "claps it, but loses it with the thing in hand", "means": "a tool is a new job", "next": "back to the hands, then say the words while playing, slower"},
+    {"see": "right number, but all even", "means": "the slow and quick slipped away", "next": "stretch the word slow, and keep still while you say it"},
+    {"see": "{trouble}", "means": "it belongs to this instrument", "next": "{help}"},
+    {"see": "makes up another rhythm", "means": "wants to invent", "next": "clap child's rhythm, and use that one"}
+   ],
+   "safety": "shaker: taped shut, only things too big to swallow inside, check the tape each time | spoons: only sitting down, never in the mouth, never while walking, not near faces | tap softly, not near ears"
+  },
+  {
+   "id": "my-rhythm-on-your-drum",
+   "can": "own", "mode": "DO", "judge": "adult", "medium": "adult", "level": 3, "gen": "adultCard",
+   "params": {"slots": {
+    "wish": ["one with a stop in the middle", "one with something slow and something quick", "one that is as short as can be"]
+   }, "rows": [
+    {"one": "a cardboard box", "two": "the floor, tapped with a flat hand"},
+    {"one": "an empty plastic tub", "two": "a big book, shut, tapped with your fingertips"},
+    {"one": "a cushion", "two": "a cardboard box"}
+   ]},
+   "materials": "{one} | {two}",
+   "setup": "child has: {one} | you have: {two} | hands only",
+   "ask": "say: make a tiny rhythm for me; {wish} | child plays it two times | you play it on yours, and slip once | ask: is that yours? show me what to mend | then: does it sound like the same rhythm on my drum? what changed? | child gives it a name, so that you can ask for it tomorrow",
+   "watch": [
+    {"see": "plays about the same thing twice", "means": "may have a rhythm in mind, not only sounds", "next": "ask for it again after a snack or a walk"},
+    {"see": "plays something new each time", "means": "making is easier than doing it again", "next": "echo the last bit at once; ask for a shorter one"},
+    {"see": "mends your slip", "means": "may hear own rhythm in another sound", "next": "swap instruments"},
+    {"see": "says it is not the same on your drum", "means": "true: the sound is another one", "next": "say: the sound changed; what stayed? clap it together"},
+    {"see": "drums on and on", "means": "one long piece is music too", "next": "listen to the end, clap, and ask for its first bit"}
+   ],
+   "safety": "hands only | tap softly, not near ears | stop if a tub cracks"
+  },
+  {
+   "id": "beat-under-the-song",
+   "can": "song", "mode": "DO", "judge": "adult", "medium": "adult", "level": 3, "gen": "adultCard",
+   "params": {"slots": {
+    "drum": ["a cardboard box, tapped with one hand", "an empty plastic tub, tapped with the fingertips"]
+   }, "rows": [
+    {"song": "Twinkle, Twinkle, Little Star", "beat": "TWIN-kle, TWIN-kle, LIT-tle STAR", "words": "seven"},
+    {"song": "Row, Row, Row Your Boat", "beat": "ROW, ROW, ROW your BOAT", "words": "five"},
+    {"song": "Mary Had a Little Lamb", "beat": "MA-ry HAD a LIT-tle LAMB", "words": "seven"}
+   ]},
+   "materials": "{drum}",
+   "setup": "song: {song} | sing it once and step or sway to it, both of you",
+   "ask": "adult sings slowly, child taps an even beat on the drum: {drum} | four taps in the first line, on the big parts: {beat} | follow child's speed with your singing | then swap: you tap, child sings | last, child does both at once, if child wants to",
+   "watch": [
+    {"see": "even taps go on under the song", "means": "may be holding the beat against the words", "next": "sing a bit slower: do the taps come along?"},
+    {"see": "taps every part of every word: {words} taps in the first line", "means": "that is the rhythm of the words, a real one, not the beat", "next": "say: you play the words; now let us step on the spot and tap with our feet"},
+    {"see": "stops tapping to sing, or stops singing to tap", "means": "two jobs at once are hard", "next": "one job each"},
+    {"see": "taps evenly, but at own speed", "means": "has a beat; matching yours is the next thing", "next": "sing at child's speed"},
+    {"see": "wants to play along with a recording", "means": "a recording waits for nobody, so it is harder", "next": "try a slow one, not loud, and tap together"}
+   ],
+   "safety": "tap softly, not near ears | stepping: clear floor, no socks on a slippery floor | recorded music: at a volume you can talk over"
+  }
+ ],
+ "left_out": {
+  "how the sound changes with place, hand and force": "instruments-you-hit has it",
+  "making and filling a shaker": "instruments-you-shake has it",
+  "hearing what is wrong with a beat": "steady-beat has it",
+  "taking turns on one drum": "taking-turns-with-music has it",
+  "pass mark for keeping a beat": "none is known for this age",
+  "any screen task": "children keep a beat better with a person than with a machine"
+ }
+}

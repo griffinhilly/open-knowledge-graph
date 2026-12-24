@@ -1,0 +1,146 @@
+{
+ "title": "True and false statements",
+ "intro": "Your child is learning that a statement claims something, and the claim is either true or false. A false statement is still a statement.",
+ "errors": {
+  "false-is-no-statement": {
+   "means": "Your child may be using \"statement\" for something right.",
+   "next": "Ask, \"Does it claim something? Can you say that it is wrong?\" If so, it is a statement."
+  },
+  "takes-false-for-true": {
+   "means": "Your child may have read quickly.",
+   "next": "Read it again together and check it with an example."
+  },
+  "takes-true-for-false": {
+   "means": "Your child may have read quickly, or may not know the fact.",
+   "next": "Ask, \"How could you check it?\""
+  },
+  "does-not-see-the-claim": {
+   "means": "Your child may think that a plain fact claims nothing, or may be going by the mark at the end.",
+   "next": "Put \"It is true that\" in front. Ask, \"Does it make a sentence?\" If it does, it is a statement."
+  },
+  "answers-instead": {
+   "means": "Your child may be answering the question, or judging what is asked for.",
+   "next": "Put \"It is true that\" in front. Ask, \"Does it make a sentence?\""
+  },
+  "false-cannot-be-checked": {
+   "means": "Your child may think that only true things can be checked.",
+   "next": "Ask, \"How did you find out that it is wrong?\" So your child did check it."
+  },
+  "goes-by-a-word-of-taste": {
+   "means": "Your child may be going by one word.",
+   "next": "Ask, \"How could we find out?\" Weighing, counting or asking settles it."
+  },
+  "own-taste-as-fact": {
+   "means": "Your child may feel sure of it.",
+   "next": "Ask, \"Can two people who know everything about it still disagree?\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip or a guess.",
+   "next": "Ask, \"What made you choose that one?\""
+  }
+ },
+ "tasks": {
+  "true-false-or-neither": {
+   "title": "True, false or neither",
+   "about": "This checks whether your child can tell true statements, false statements and other sentences apart."
+  },
+  "check-it-or-taste": {
+   "title": "Check it or taste?",
+   "about": "This checks whether your child can tell claims that can be checked from matters of taste."
+  },
+  "one-word-makes-it-true": {
+   "title": "One word makes it true",
+   "materials": "Paper and a pencil.",
+   "setup": "Write the sentence: {s}",
+   "say": "Ask, \"True or false? How can you show it?\" Then ask, \"Can you make it true by changing one word?\" Answer: {a}. One way: {m} Other ways count too, if the new sentence is true.",
+   "watch": [
+    {
+     "see": "Gives an example that breaks the claim, then mends it.",
+     "means": "One example is enough against \"all\", \"every\" or \"always\".",
+     "next": "Ask, \"Now can you make your true sentence false again with one word?\""
+    },
+    {
+     "see": "Says false, with no example.",
+     "means": "Your child may be sure and not know how to show it.",
+     "next": "Ask, \"Can you show me one that does not fit?\""
+    },
+    {
+     "see": "Says true.",
+     "means": "Your child may be reading \"all\" as \"most\", or reading too quickly.",
+     "next": "Read it again slowly, word by word. Ask, \"Can you think of a case that does not fit?\""
+    },
+    {
+     "see": "Changes the whole sentence.",
+     "means": "It may be true, but try the smaller change.",
+     "next": "Ask, \"Which word makes it wrong?\""
+    }
+   ]
+  },
+  "true-now-true-tomorrow": {
+   "title": "True now, true tomorrow",
+   "materials": "Paper and a pencil.",
+   "setup": "Say this sentence: \"{s}\"",
+   "say": "Ask, \"Is it true right now? When or where would it be false?\" Then say, \"Write it so that somebody who reads it next year, far away, can still tell whether it is true.\" One way: {w}.",
+   "watch": [
+    {
+     "see": "Puts in a day, a place or a name.",
+     "means": "Your child may see what the sentence left open.",
+     "next": "Ask, \"Which small word did you have to replace?\""
+    },
+    {
+     "see": "Says only true, or false.",
+     "means": "That is right for now.",
+     "next": "Ask, \"And if somebody in another town says the same sentence?\""
+    },
+    {
+     "see": "Says that it is no statement, because it changes.",
+     "means": "That is a good thought. Without a time and a place it is not settled yet.",
+     "next": "Say, \"Here and now it has an answer. How can we keep that answer?\""
+    },
+    {
+     "see": "Writes something longer that still says today.",
+     "means": "Today moves along.",
+     "next": "Ask, \"Which day will the reader think of?\""
+    }
+   ]
+  },
+  "nobody-knows-yet": {
+   "title": "Nobody knows yet",
+   "materials": "You need {m}.",
+   "setup": "Say, \"Here is a sentence: {s}.\" Nobody has checked yet.",
+   "say": "Ask first, \"Is this a statement? Is it true or false? Do we have to know?\" Then find out together: {h}. Answer: it was a statement all along. The checking only told you which kind.",
+   "watch": [
+    {
+     "see": "Says that it is one or the other, and that you do not know which.",
+     "means": "Your child may see the difference between not known and neither.",
+     "next": "Ask, \"Can you think of a statement that nobody on earth can check today?\""
+    },
+    {
+     "see": "Says that it is no statement until you know.",
+     "means": "Your child may be mixing up knowing and being.",
+     "next": "Ask, \"Did the {t} change when we checked?\""
+    },
+    {
+     "see": "Guesses true or false.",
+     "means": "A guess is fine, and the check decides.",
+     "next": "Ask, \"How sure are you? What would you bet?\""
+    },
+    {
+     "see": "Says maybe.",
+     "means": "That tells about us, not about the {t}.",
+     "next": "Ask, \"Could it be both? Could it be neither?\""
+    }
+   ],
+   "safety": "Knives stay out of the drawer count, and a grown-up looks first. Put string away after measuring, and never put it around a neck. Use a plastic cup and bowl, and wipe up spilled water."
+  }
+ },
+ "lines": {
+  "kind-of-sentence": "What is this: a true statement, a false statement, or no statement? Tap one. Then tap the check mark.",
+  "kind-of-sentence.true": "It claims something, and the claim is right.",
+  "kind-of-sentence.false": "It claims something, and the claim is wrong. A false statement is still a statement.",
+  "kind-of-sentence.none": "It claims nothing. It asks, tells someone to do something, or only greets or cheers.",
+  "can-check": "Can this be checked, or does it depend on taste? Tap one. Then tap the check mark.",
+  "can-check.check": "Measuring, counting, looking or asking can settle it, whether it turns out true or false.",
+  "can-check.taste": "Two people can see all the same facts and still answer differently."
+ }
+}

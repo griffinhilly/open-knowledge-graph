@@ -1,0 +1,153 @@
+{
+ "title": "Looking after online accounts",
+ "intro": "Your child is learning that an account belongs to somebody; for a child a grown-up sets it up and looks after it. A sign-in question that you did not start is a no.",
+ "errors": {
+  "mixes-the-kinds": {
+   "means": "Your child may put a proof into another group, since a code or a card can look like something you know.",
+   "next": "Ask, \"Could somebody far away use it, only by hearing it?\""
+  },
+  "one-step-is-all": {
+   "means": "Your child may think that the password alone opens it. With one step that is so.",
+   "next": "Ask, \"What is asked after the password?\""
+  },
+  "gives-the-code": {
+   "means": "Your child may want to hand over a code or tap yes, since the caller sounds helpful or the question is a nuisance.",
+   "next": "Say, \"I did not start this, so the answer is no.\""
+  },
+  "closing-is-signing-out": {
+   "means": "Your child may think that closing or going away is enough, since at home that often does no harm.",
+   "next": "Ask, \"What does the next person see?\""
+  },
+  "old-means-harmless": {
+   "means": "Your child may think that an old account does not matter, since nobody looks at it any more.",
+   "next": "Ask, \"What is still written in it?\""
+  },
+  "keeps-it-secret": {
+   "means": "Your child may want to say nothing, perhaps for fear of trouble.",
+   "next": "Say, \"Telling helps, today or later. You are not in trouble.\""
+  },
+  "another-guess": {
+   "means": "This may be a guess.",
+   "next": "Ask, \"Who could get in after that?\""
+  }
+ },
+ "lines": {
+  "proof": "A proof that it is you: do you know it, have it, or is it part of you? Tap one. Then tap the check mark.",
+  "proof.know": "It is in your head. Somebody who hears it can use it too.",
+  "proof.have": "It is a thing you hold. Somebody far away does not have it.",
+  "proof.are": "It is a part of your body or of how you do things.",
+  "proof.shown": "The code is new each time and appears on a thing you have. So the thing is the proof.",
+  "care.thief": "What does the thief still need? Tap one. Then tap the check mark.",
+  "care.thief.why": "The second step stops most thieves. A trick can still get the code, so it is never read to anybody.",
+  "care.caller": "What is the right answer? Tap one. Then tap the check mark.",
+  "care.caller.why": "Whoever has the code can get in. Nobody honest asks for it.",
+  "care.tap": "What does she do? Tap one. Then tap the check mark.",
+  "care.tap.why": "Somebody else is trying, and may know the password. The change is made on the real site.",
+  "care.library": "What does he do first? Tap one. Then tap the check mark.",
+  "care.library.why": "A dark screen does not close the account. The next person could open it.",
+  "care.stolen": "Which of her accounts are in danger? Tap one. Then tap the check mark.",
+  "care.stolen.why": "Thieves try a stolen password in other places too. So each account gets its own.",
+  "care.guard": "Which one should get the second step first? Tap one. Then tap the check mark.",
+  "care.guard.why": "With the email somebody could ask for new passwords for the others.",
+  "care.age": "What does Lee do? Tap one. Then tap the check mark.",
+  "care.age.why": "The site may not be made for children, or must first ask a parent. Whoever has already done it is not in trouble and tells a grown-up.",
+  "care.phone": "What comes first? Tap one. Then tap the check mark.",
+  "care.phone.why": "Without the codes she could lock herself out. After that the old phone is cleared.",
+  "care.unused": "What is a good plan? Tap one. Then tap the check mark.",
+  "care.unused.why": "It still holds his address and perhaps more. Closing it leaves less that can be stolen.",
+  "care.shared": "What is right? Tap one. Then tap the check mark.",
+  "care.shared.why": "It is the account of Max. The owner of the tablet can help to switch."
+ },
+ "tasks": {
+  "know-have-or-are": {
+   "title": "Know, have or are?",
+   "about": "This checks whether your child can tell the three kinds of proof apart."
+  },
+  "what-would-a-careful-owner-do": {
+   "title": "The careful owner",
+   "about": "This checks whether your child can choose a careful step for an account."
+  },
+  "a-box-with-two-locks": {
+   "title": "A box, two locks",
+   "materials": "A box with a lid, paper slips, a button and a ribbon.",
+   "setup": "The box is the account and you guard it. It opens only with {first} and {second}. A thief has been listening the whole time and hears every word, but is not in the room.",
+   "say": "Your child is the owner and opens the box. Then they play the thief. Ask, \"What do I know? What do I not have? Can I get in?\" What comes out: {view}. Ask, \"How would a thief try to get the rest?\" Say, \"By asking for it in a friendly way. So we never read a code to anybody.\" Your child invents a better pair.",
+   "watch": [
+    {
+     "see": "Uses two words and is content.",
+     "means": "Two sounds like more.",
+     "next": "Say both aloud, then ask, \"What does the listener have now?\""
+    },
+    {
+     "see": "Says, \"The thief could trick me.\"",
+     "means": "Your child has seen the weak point.",
+     "next": "Play it: ask for the slip politely."
+    },
+    {
+     "see": "Makes a lock that the owner cannot open either.",
+     "means": "That happens to real people.",
+     "next": "Ask, \"Who helps if the owner loses the button?\""
+    }
+   ],
+   "safety": "Use made-up words only, never a real password. The button and ribbon are a choking risk for a child under 3 or one who mouths things. Nothing goes around a neck. Put them away after."
+  },
+  "tidy-the-account-list": {
+   "title": "Tidy the account list",
+   "materials": "Paper and a pencil. Use a made-up list, or the kinds of accounts of a grown-up who agrees.",
+   "setup": "Write a list of kinds of accounts, with no sign-in names and no passwords. Take this one: {acc}.",
+   "say": "Your child asks four things: \"Who looks after it? Is it still used? What is written in it? What would be bad if it were lost?\" Then: keep, close, or ask. One view: {care}. Ask, \"Which three accounts should be cared for first? Why?\"",
+   "watch": [
+    {
+     "see": "Wants to close everything.",
+     "means": "That is tidy, but some are needed.",
+     "next": "Ask, \"What would stop working tomorrow?\""
+    },
+    {
+     "see": "Puts the email first.",
+     "means": "Your child may see that the others hang on it.",
+     "next": "Ask, \"What could somebody do with only that one?\""
+    },
+    {
+     "see": "Asks how somebody would get back in.",
+     "means": "That is a very good question.",
+     "next": "The grown-up looks for the page about getting back in, and writes down where the spare codes are kept."
+    }
+   ],
+   "safety": "Write no password on the list and say none aloud. Only the owner closes or changes an account."
+  },
+  "after-a-slip": {
+   "title": "After a slip",
+   "materials": "Nothing.",
+   "setup": "Tell about a made-up person: Kim has {case}. Kim is afraid to say it.",
+   "say": "Your child plays the friend of Kim. Ask, \"What do you say to Kim first?\" Then ask, \"Who helps, what comes first, what can wait?\" One good plan: {plan}. Ask, \"What would make it easier for Kim to tell?\" Say, \"If that ever happens to you, come to me. I will help, and you are not in trouble.\"",
+   "watch": [
+    {
+     "see": "Says, \"Kim should have known better.\"",
+     "means": "Many people think so, and then nobody tells.",
+     "next": "Say, \"The trick or the button was made to work on people.\""
+    },
+    {
+     "see": "Starts with telling somebody.",
+     "means": "That is the step that matters most.",
+     "next": "Ask, \"And if that person has no time?\""
+    },
+    {
+     "see": "Wants to mend it all alone.",
+     "means": "Your child may want to avoid talk.",
+     "next": "Say, \"Some steps only the owner can do.\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use made-up cases and no real accounts. If it has really happened to your child, stop the game, with no blame, and do the plan together now. If somebody online threatens, asks for secrets or pictures, or wants to meet, send nothing, pay nothing, do not go and keep the messages. A grown-up your child trusts is told at once. If the first one does not help, tell another."
+  }
+ },
+ "words": {
+  "none; Dad hangs up": "nothing of the code at all; Dad hangs up",
+  "email": "the account he has for email",
+  "both of them": "the old game site and the email"
+ }
+}

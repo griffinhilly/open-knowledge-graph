@@ -1,0 +1,179 @@
+{
+ "title": "Making a pattern of two",
+ "intro": "Your child is learning to choose two different things and make them take turns, keeping to that rule every time. A slip can be found and mended.",
+ "errors": {},
+ "tasks": {
+  "my-own-pattern": {
+   "title": "Choose your two",
+   "materials": "Four of each of these: {a}, {b}, {x}.",
+   "setup": "Put everything in one mixed pile. Do not show a pattern first.",
+   "say": "\"Pick two kinds. Make a row where they take turns.\" Then, \"Read your row to me.\" Then, \"What would come next?\"",
+   "watch": [
+    {
+     "see": "Uses two kinds that take turns to the end.",
+     "means": "Your child may have made a rule and kept it.",
+     "next": "Make another row that starts with the other kind."
+    },
+    {
+     "see": "Uses all three in the same order each time.",
+     "means": "Your child made a longer pattern, which is more than you asked.",
+     "next": "Say it aloud together, then try with only two."
+    },
+    {
+     "see": "Starts well, then puts the same kind twice in one place.",
+     "means": "Your child may lose the rule as the row gets longer.",
+     "next": "Read it aloud from the start while your child listens for the spot."
+    },
+    {
+     "see": "Puts two of one kind, then two of the other, the same way each time.",
+     "means": "Your child made a pattern of pairs and kept a good rule.",
+     "next": "Say it aloud together, then try with one of each."
+    },
+    {
+     "see": "Makes groups, a picture or a line of favorites.",
+     "means": "Your child has a different idea, and \"take turns\" may be new.",
+     "next": "You put one, your child puts one, back and forth."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things."
+  },
+  "mend-the-row": {
+   "title": "Fix my mistake",
+   "materials": "You need {need}.",
+   "setup": "Lay this row, with the spare things beside it: {row}.",
+   "say": "\"These two should take turns, {a}, {b}, all along. Something went wrong. Where? How can we mend it?\" Then read the row aloud together. The slip: {slip}. One fix is to {fix}. Any change that makes them take turns all along is right.",
+   "watch": [
+    {
+     "see": "Finds the spot, mends it and reads the row to check.",
+     "means": "Your child may be testing the row against the rule.",
+     "next": "Let your child make a slip for you to find."
+    },
+    {
+     "see": "Finds the spot, but the fix makes a new slip.",
+     "means": "Your child may be mending one place without looking further.",
+     "next": "Read on aloud from the mended place."
+    },
+    {
+     "see": "Starts the whole row again.",
+     "means": "That works too. Building may be easier than mending for your child.",
+     "next": "Next time, keep the good part and cover the rest."
+    },
+    {
+     "see": "Sees nothing wrong.",
+     "means": "Your child may be looking at the things and not their order.",
+     "next": "Read it aloud together, tapping each one."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "spoon, cup, spoon, spoon, cup, spoon": "spoon, cup, spoon, spoon, cup, spoon",
+    "big, small, small, big, big, small": "big sock, small sock, small sock, big sock, big sock, small sock",
+    "shoe, book, shoe, cup, shoe, book": "shoe, book, shoe, cup, shoe, book",
+    "circle, square, circle, square, square, circle, square": "circle, square, circle, square, square, circle, square",
+    "two spoons come together": "two spoons come together",
+    "the third and fourth are the wrong way round": "the third and fourth are the wrong way around",
+    "put a cup between them, or take one of the two away": "put a cup between them, or take one of the two away",
+    "put a circle between them, or take one of the two away": "put a circle between them, or take one of the two away",
+    "put a book in place of the cup": "put a book in place of the cup",
+    "5 spoons | 4 cups": "5 spoons and 4 cups",
+    "4 big socks | 4 small socks": "4 big socks and 4 small socks",
+    "4 shoes | 4 books | 1 cup": "4 shoes, 4 books and 1 cup",
+    "5 paper circles | 5 paper squares": "5 paper circles and 5 paper squares"
+   }
+  },
+  "follow-my-beat": {
+   "title": "You lead the sounds",
+   "materials": "Nothing to gather.",
+   "setup": "Sit facing each other. You can play this quietly in a waiting room.",
+   "say": "\"Pick two {kind}. Make them take turns.\" Join in. After a while, {slip} on purpose, then go on for a few turns without a word. Does your child, the leader, stop or correct you? Only then ask, \"What did I do wrong?\"",
+   "watch": [
+    {
+     "see": "Keeps the two taking turns and notices your slip before being asked.",
+     "means": "Your child may be holding the rule while listening.",
+     "next": "Swap, so you lead and your child slips on purpose."
+    },
+    {
+     "see": "Keeps going and says nothing until asked.",
+     "means": "Your child may be busy with their own part, and the question gave the slip away.",
+     "next": "Slip again more slowly while your child only listens."
+    },
+    {
+     "see": "Changes to new sounds each time.",
+     "means": "Your child may be enjoying the sounds.",
+     "next": "Agree on two, do them three times over, then stop."
+    },
+    {
+     "see": "Copies your slip.",
+     "means": "Your child may be following you.",
+     "next": "Let your child start again alone, and join in later."
+    }
+   ],
+   "safety": "No loud sounds close to ears.",
+   "values": {
+    "sounds with hands": "hand sounds",
+    "sounds with the mouth": "mouth sounds",
+    "one loud and one quiet sound": "sounds, one loud and one quiet",
+    "does the same one twice": "do the same sound twice",
+    "adds a new sound": "add a new sound"
+   }
+  },
+  "things-that-take-turns": {
+   "title": "Spot the turns",
+   "materials": "Nothing to gather.",
+   "setup": "Look {where}. Check first that there is at least one thing to find, such as stripes in two colors, fence posts and gaps, or a row of light and dark tiles.",
+   "say": "\"Find something where two things take turns.\" Then, \"Which two?\" Then, \"Does it go on like that to the end?\"",
+   "watch": [
+    {
+     "see": "Finds one and names the two things.",
+     "means": "Your child may see the pattern outside the game.",
+     "next": "Make it in sounds, or draw it."
+    },
+    {
+     "see": "Finds something with many different parts.",
+     "means": "Your child may be seeing something pretty that does not take turns. Look closer together.",
+     "next": "Read it aloud and ask, \"Does it go this, that, this, that?\""
+    },
+    {
+     "see": "Finds stripes in three colors.",
+     "means": "That is a good find with a longer pattern.",
+     "next": "Say all three, then look for one with two."
+    },
+    {
+     "see": "Finds nothing.",
+     "means": "You cannot tell much from this, since there may be nothing there.",
+     "next": "Walk together and say \"left, right, left, right.\""
+    }
+   ],
+   "safety": "On a walk, stay away from traffic."
+  },
+  "round-the-plate": {
+   "title": "A ring on a plate",
+   "materials": "Five of each of these: {a}, {b}. A large plate or a paper circle.",
+   "setup": "Set {n} of each kind in a ring around the plate, taking turns: {a}, {b}, {a}, {b}. Leave a little room at the end.",
+   "say": "\"Go all around with your finger. Do they take turns all the way?\" Then add one more {a} next to the last {b}. \"Go around again. What happened? How can we mend it?\" Before the extra one, the ring joins up. After it, two of the {a} kind meet. Add a {b} between them, or take one {a} away.",
+   "watch": [
+    {
+     "see": "Sees the two that meet and mends it.",
+     "means": "Your child may be checking the whole ring.",
+     "next": "Ask how many of each kind there are when it joins up."
+    },
+    {
+     "see": "Checks along the row and misses the place where it joins.",
+     "means": "Your child may think of it as a line with an end.",
+     "next": "Start the finger from a different place."
+    },
+    {
+     "see": "Mends it by moving things around.",
+     "means": "Trying things out is a good way.",
+     "next": "Once it works, count each kind. The numbers match."
+    },
+    {
+     "see": "Says it is still fine.",
+     "means": "Your child may be reading only from the start.",
+     "next": "Touch the two that meet and name them."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

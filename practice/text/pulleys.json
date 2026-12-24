@@ -1,0 +1,138 @@
+{
+ "title": "Pulleys",
+ "intro": "Your child is learning what a pulley changes and what it costs. A fixed wheel only turns the pull round, while a wheel that goes up with the load cuts the force, and you pull more rope.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may have miscounted the parts of the rope by one, or multiplied instead.",
+   "next": "Draw the rope together and touch each part that holds the load."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have found the rule yet.",
+   "next": "Ask, \"How many ropes share the load?\""
+  },
+  "fixed-saves-force": {
+   "means": "Your child may think one fixed pulley makes the load lighter, as pulling down feels easier when your own weight helps.",
+   "next": "Hang the load on a rubber band, with and without the pulley."
+  },
+  "force-for-free": {
+   "means": "Your child may think pulleys give extra force or save work, because it feels like that.",
+   "next": "Measure how much rope you pulled."
+  },
+  "counts-the-wheels": {
+   "means": "Your child may be going by the number of wheels, since more wheels usually do help.",
+   "next": "Ask, \"Which ropes hold the part that moves?\""
+  },
+  "forgets-the-rope": {
+   "means": "Your child may think the load rises as far as the rope is pulled. That is true for one fixed pulley only.",
+   "next": "Mark the rope with tape and measure both."
+  },
+  "no-rubbing": {
+   "means": "Your child may be leaving out rubbing, as the sums leave it out.",
+   "next": "Pull a string over a stick, then over a spool that turns."
+  }
+ },
+ "lines": {
+  "share": "Leave out rubbing. How hard must you pull? Tap one. Then tap the check mark.",
+  "share.why": "Each part of the rope holds an equal share of the load, and you pull with one share.",
+  "pul.flag": "What does the wheel do for you? Tap one. Then tap the check mark.",
+  "pul.flag.why": "One fixed wheel changes the direction of the pull, not its size.",
+  "pul.one": "How hard must you pull to lift the bucket? Tap one. Then tap the check mark.",
+  "pul.one.why": "The wheel only turns the pull round, and rubbing takes a bit extra.",
+  "pul.why": "Why do people use it? Tap one. Then tap the check mark.",
+  "pul.why.why": "Your own weight helps you pull down, and you can stay on the ground.",
+  "pul.rope": "How much rope must you pull? Tap one. Then tap the check mark.",
+  "pul.rope.why": "Each of the 4 parts must get 1 foot shorter.",
+  "pul.two-fixed": "How hard must you pull? Tap one. Then tap the check mark.",
+  "pul.two-fixed.why": "Only one part of the rope holds the load, however many fixed wheels there are.",
+  "pul.moving": "How hard must you pull? Tap one. Then tap the check mark.",
+  "pul.moving.why": "The ceiling holds one part of the rope and you hold the other.",
+  "pul.work": "What about the work, force times distance, compared with lifting by hand? Tap one. Then tap the check mark.",
+  "pul.work.why": "You pull four times the rope, and the wheels rub.",
+  "pul.rusty": "What will you notice? Tap one. Then tap the check mark.",
+  "pul.rusty.why": "The pull must beat the rubbing as well as the load.",
+  "pul.crane": "Why does the crane's rope go back and forth? Tap one. Then tap the check mark.",
+  "pul.crane.why": "There is less force in the rope, and the beam rises slowly.",
+  "pul.fast": "Where does the load rise faster? Tap one. Then tap the check mark.",
+  "pul.fast.why": "In B every foot of rope is shared by 6 parts, so the load rises only a sixth as fast.",
+  "pul.stand": "What happens? Tap one. Then tap the check mark.",
+  "pul.stand.why": "With one fixed wheel you can pull no harder than you weigh, unless you hold on to something."
+ },
+ "tasks": {
+  "share-the-load": {
+   "title": "Share the load",
+   "about": "This checks whether your child can work out the pull from the load and the parts of the rope."
+  },
+  "what-does-the-pulley-do": {
+   "title": "What does it do?",
+   "about": "This checks whether your child can say what a pulley changes and what it costs."
+  },
+  "over-and-under": {
+   "title": "Over and under",
+   "values": {
+    "compare it with a plain ring: does a wheel that turns help?": "Compare it with a plain ring. Ask, \"Does a wheel that turns help?\"",
+    "put one more spoon into the bag: does the rule still hold?": "Put one more spoon into the bag. Ask, \"Does the rule still hold?\"",
+    "rub the stick with a dry bar of soap and try way 1 again": "Rub the stick with a dry bar of soap and try way 1 again."
+   },
+   "materials": "A smooth broomstick across two firm chairs, taped so that it cannot roll off, or a towel bar that is fixed well. Smooth string about three arm lengths long, a small soft bag with a few spoons or socks in it, a rubber band and a ruler. Also {ring}.",
+   "setup": "Tie the band to the end of the string that will be pulled. Keep the bag low, a hand above a cushion.",
+   "say": "First hang the bag from the band alone and measure the band. Way 1: put the string over the stick, bag on one end, and pull the other end down. Way 2: tie one end to the stick, run the string down through the ring on the bag and up again, and pull that end up. Before each ask, \"Longer or shorter than hanging?\" and measure the band. Usual result: way 1 is clearly longer, as the string rubs hard on the stick. Way 2 needs clearly less pull, though still more than half, as the string rubs there too. Ask, \"Who holds the other half?\" Answer: the stick. Ask, \"How much string did you pull to raise the bag by one hand?\" {more}",
+   "watch": [
+    {
+     "see": "Says two strings share the bag.",
+     "means": "Your child has the reason, not only the rule.",
+     "next": "Ask, \"How could four strings share it?\""
+    },
+    {
+     "see": "Says way 1 is easier because you pull down.",
+     "means": "Pulling down does feel handy.",
+     "next": "Look at the band together and ask, \"What does it say?\""
+    },
+    {
+     "see": "Notices the string is pulled twice as far.",
+     "means": "Your child has found the price.",
+     "next": "Ask, \"Is that a good bargain? When?\""
+    },
+    {
+     "see": "Way 2 does not make the band shorter.",
+     "means": "The string rubs or is pulled at a slant.",
+     "next": "Use smoother string and pull straight up."
+    }
+   ],
+   "safety": "Never put the string around a neck or a hand, and take it down and put it away after. You check the stick and chairs first, and nobody hangs on or leans on them. Keep the load soft, light and low, over a cushion, with no heads, hands or feet under it. Keep fingers away from where string runs over or through something. Keep rubber bands away from every face and eye. Pull slowly, to twice the length at most, or else take a spoon out. You put them on and take them off, and put them away after. Small things are a choking risk for a child under 3 or one who mouths things."
+  },
+  "mend-the-claim": {
+   "title": "Mend the claim",
+   "values": {
+    "I put one wheel on the ceiling, and now the box needs half the pull": "I put one wheel on the ceiling, and now the box needs half the pull.",
+    "I hung the box on a wheel that goes up with it, and now it needs half the pull": "I hung the box on a wheel that goes up with it, and now it needs half the pull.",
+    "with four ropes holding the box I pull 1 foot of rope and the box rises 4 feet": "With four ropes holding the box, I pull 1 foot of rope and the box rises 4 feet.",
+    "with pulleys I get extra work for free": "With pulleys I get extra work for free."
+   },
+   "materials": "Paper and a pencil.",
+   "setup": "Say this as if you were sure: \"{claim}\"",
+   "say": "Ask, \"Am I right? Draw it and show me.\" Your child draws the rope and wheels and marks the parts that hold the load. Do not help for a while. Answer: {ans}. Ask, \"How could we test that?\"",
+   "watch": [
+    {
+     "see": "Draws the rope and counts the parts that hold the moving wheel.",
+     "means": "Your child has the rule at work.",
+     "next": "Ask, \"Can you draw one that needs only a third?\""
+    },
+    {
+     "see": "Counts the wheels.",
+     "means": "That works often, not always.",
+     "next": "Draw two wheels, both on the ceiling, and ask, \"What then?\""
+    },
+    {
+     "see": "Counts the end you pull down as well.",
+     "means": "This is the usual miscount.",
+     "next": "Ask, \"Does that end hold up the moving wheel, or does it only hang down from the top?\""
+    },
+    {
+     "see": "Agrees with you at once, without drawing.",
+     "means": "That can be right, since one of the claims is true, or you sounded sure.",
+     "next": "Ask, \"How can we be sure? How much rope do I have to pull?\""
+    }
+   ]
+  }
+ }
+}

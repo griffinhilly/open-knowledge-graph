@@ -1,0 +1,11 @@
+{
+ "id": "odd-and-even-numbers-patterns-3rd",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"24 + 16 — both are even\"",
+   "new": "    - \"24 + 16 — both of them are even\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

@@ -25,15 +25,26 @@ status: draft
 # Self-Portraits
 
 ## Core Idea
-A self-portrait is a picture you make of yourself! You look in a mirror, notice your face, hair, and eyes, and then draw or paint what you see. Self-portraits help you think about who you are and what makes you special and unique.
+A self-portrait is a picture you make of yourself. You can look in a mirror and draw what you see, or show yourself in another way, such as your hands, what you like or what you do. You choose what goes in.
 
 ## How It's Best Learned
-Provide mirrors so children can look at themselves while drawing. Talk about what they notice: eye color, hair style, skin color, special features. Use different skin-tone crayons and paints. Compare self-portraits over time to see how skills grow. Display them in a gallery. Remind children there is no wrong way to draw yourself.
+1. Look in a mirror at one part, such as eyebrows. Ask, "What are they like?" Say what you see in your own.
+2. Draw your own face, quick and wobbly, leaving out the ears. Ask, "What did I leave out?"
+3. Let your child make a picture of themselves any way they like. It needs no face.
+4. Ask once, "Do you want to tell me about it?"
+5. Lay crayons beside the backs of both your hands and find one that is close. Ask, "Lighter, darker or close?" Every skin color is a good one to have.
+6. Later, put two of your child's own pictures side by side. Ask what is different and what they put in both times. Say nothing about which is better.
+
+If your child is stuck or says "I cannot draw me," draw only one part, or lay out things from the room. A head with legs, or a circle with dots, is a usual way for young children to draw people. Do not correct or count the parts.
+
+Fix a glass mirror to a wall, or hold it yourself. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Say nothing about pretty, about big or small noses, or about weight.
 
 ## Common Misconceptions
-- A self-portrait must look exactly like a photograph; it is about expressing who you are, not being photo-realistic.
-- Young children cannot draw self-portraits; even a circle with dots for eyes is a meaningful self-portrait.
-- Everyone's self-portrait should look similar; each person's self-portrait is unique because each person is unique.
+- Your child draws legs straight from the head, or leaves out a nose or ears. This is common in young children's drawings and does not mean they do not know. Leave it.
+- Your child draws their usual face without looking in the mirror. That is fine. Look at one part together another time.
+- Your child says it does not look like me. Ask what would make it more like them, or say that it need not.
+- Your child calls one crayon the skin color. Say that skin comes in many colors, and look at your two hands.
+- Your child says they do not like their hair or skin. Stay calm, ask what made them think so, and say you like them as they are.
 
 ## Questions
 
@@ -55,23 +66,23 @@ Provide mirrors so children can look at themselves while drawing. Talk about wha
   answer: false
   explanation: "No! A self-portrait shows who you are in your own special way. It can be simple, colorful, silly, or serious. It does not have to look exactly like a photo."
 
-- question: "Making a self-portrait helps you think about what makes you special."
+- question: "A self-portrait can show things you like as well as your face."
   type: true-false
   answer: true
-  explanation: "Yes! When you draw yourself, you notice things about your face and body. You think about your unique features like your eye color, your hairstyle, and your smile."
+  explanation: "Yes! You choose what goes in. You might show your face, your hands, something you like or something you do."
 
-- question: "Look in a mirror and draw a self-portrait. What details did you include?"
+- question: "Make a picture of yourself, with a mirror or without. What did you put in?"
   type: short-answer
   answer: "Example: 'I drew my brown eyes, my curly black hair, and my smile. I also drew my freckles.'"
-  explanation: "A good answer mentions specific personal details like eye color, hair type, or other unique features the child noticed about themselves."
+  explanation: "Any answer fits. The child may name eyes, hair or freckles, or things they like, or say nothing."
 ```
 
 ## Explainer
 
 **A self-portrait is a picture you make of yourself.** Artists have been making self-portraits for hundreds of years. Some of the most famous paintings in the world are self-portraits! When you draw a picture of your own face, you are doing what great artists do.
 
-**To make a self-portrait, start by really looking at yourself.** Use a mirror and look carefully. What color are your eyes? What does your hair look like? Is it straight, curly, long, or short? What color is your skin? Do you have freckles or dimples? What shape is your face? Noticing these details is the first step.
+**To make a self-portrait, you might start by looking at yourself.** In a mirror you can ask: What color are my eyes? Is my hair straight, curly, long or short? What color is my skin? Do I have freckles or dimples? You can also leave the mirror out and show your hands, what you like or what you do.
 
-**Now draw what you see!** You might start with a big circle or oval for your head. Add your eyes, nose, and mouth. Draw your hair the way it really looks. Use colors that match your real skin, eyes, and hair. You can use special skin-tone crayons or mix paint to find the right color for you. Remember, your skin color is beautiful whatever it is.
+**Now make your picture.** You might start with a big round shape, or with your hands, or with something you like. Look in the mirror when you want to check a part. You can match your colors or choose any you like. To match your skin, hold crayons beside your hand without rubbing them on it, or mix washable, child-safe paint and try it on paper. Paint is not for eating. Keep your hands away from your eyes until they are washed, and wash them after. For your hair and eyes, look in the mirror and keep crayons away from your eyes. Skin comes in many colors, and yours is a good one.
 
-**The best thing about self-portraits is that they are always changing.** If you draw a self-portrait today and another one in a few months, they will look different. Not just because you are growing, but because your drawing skills are growing too! Some artists make a self-portrait every year to see how they change over time. Your self-portrait is a little piece of who you are right now, captured in art.
+**Your self-portraits can change.** A self-portrait today and one some months later may look different. You may have changed, or chosen other things to show, or drawn in a new way. Some artists made many pictures of themselves over their lives. You can keep yours, with the date, if you want to.

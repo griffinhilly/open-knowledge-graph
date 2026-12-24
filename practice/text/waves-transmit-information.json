@@ -1,0 +1,184 @@
+{
+ "title": "Sending messages with waves",
+ "intro": "Your child is learning that a wave carries a message when somebody puts a pattern into it, and that sender and receiver must know the same code.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may be mixing up two that lie close together.",
+   "next": "Lay the two side by side and ask, \"What is different?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be a guess, or something new.",
+   "next": "Look it up in the lesson together, then try again."
+  },
+  "digital-means-screen": {
+   "means": "Every day, people say \"digital\" for things with a screen or a battery.",
+   "next": "Ask, \"Can it take every value in between, or only a few?\""
+  },
+  "in-between-missed": {
+   "means": "Your child may be looking at the ends only.",
+   "next": "Ask, \"Could it stop anywhere on the way?\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Ask, \"What made you choose that one?\""
+  },
+  "radio-is-sound": {
+   "means": "Sound comes out of the radio, so it may seem that sound flew there.",
+   "next": "Ask, \"Could you hear the station by opening the window?\""
+  },
+  "wave-is-the-message": {
+   "means": "The wave and the message arrive together.",
+   "next": "Ask, \"What would a steady light tell you?\""
+  },
+  "no-shared-key": {
+   "means": "Your own code seems plain to you.",
+   "next": "Send a tap code without telling what it means. Ask, \"What does the other person understand?\""
+  },
+  "codes-too-alike": {
+   "means": "The signals look different to the one who made them.",
+   "next": "Shake the lamp a little and ask, \"Can you still tell them apart?\""
+  },
+  "copies-wear-out": {
+   "means": "Paper copies do get worse, so all copies may seem to.",
+   "next": "Copy a wavy line five times by hand, and then a row of 1 and 0."
+  },
+  "other-guess": {
+   "means": "This may be a guess, or a word may be new.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  }
+ },
+ "tasks": {
+  "picture-code": {
+   "title": "The picture code",
+   "about": "This checks whether your child can read a row of 1s and 0s as black and white squares, and back."
+  },
+  "steps-or-slide": {
+   "title": "Steps or slide?",
+   "about": "This checks whether your child can tell signals with a few set values from smooth ones."
+  },
+  "will-the-message-arrive": {
+   "title": "Will the message arrive?",
+   "about": "This checks whether your child can explain codes, noise, copies and radio waves."
+  },
+  "send-a-picture": {
+   "title": "Send a picture",
+   "materials": "Squared paper, or a grid of 5 by 5 drawn on paper, for each of you, pencils, and a book as a screen between you.",
+   "setup": "Your child fills some squares in secret: a letter, a face or a pattern.",
+   "say": "\"Send me your picture row by row, so that I can draw it without seeing it. {how}.\" Compare the two pictures. Change places, and when you send, {slip}. Ask, \"How can we notice a slip next time?\" One way: also send how many black squares are in each row. Ask, \"Would this work through a wall? By lamp? By phone?\"",
+   "watch": [
+    {
+     "see": "Agrees first where to start and which way to go.",
+     "means": "Your child knows that a code needs a shared key.",
+     "next": "Ask, \"What else must we agree on?\""
+    },
+    {
+     "see": "Gets a picture that comes out turned or in mirror writing.",
+     "means": "The starting corner was not agreed on.",
+     "next": "That is a true result. Ask, \"What must our key say?\""
+    },
+    {
+     "see": "Invents a check for slips.",
+     "means": "That is what real devices do.",
+     "next": "Ask, \"Could two slips fool your check?\""
+    },
+    {
+     "see": "Shows the picture to help.",
+     "means": "Your child wants you to get it right.",
+     "next": "Say, \"Pretend I am on the Moon.\""
+    }
+   ],
+   "values": {
+    "say 1 and 0 aloud": "Say 1 and 0 aloud",
+    "tap on the table: two taps for black, one tap for white, with a pause between": "Tap on the table: two taps for black, one tap for white, with a pause between",
+    "show a hand: fist for black, flat hand for white": "Show a hand: fist for black, flat hand for white"
+   }
+  },
+  "copy-the-copy": {
+   "title": "Copy the copy",
+   "materials": "Thin blank paper, a pencil and a strip to cover the older copies.",
+   "setup": "At the top draw {line}. Below it write a row of ten signs: 1 0 0 1 1 0 1 0 1 1.",
+   "say": "Take turns. Each one copies only the last copy, by eye, and covers all the older ones. Make six copies of both. Ask, \"Which will change more, the line or the signs?\" Uncover and ask, \"Which one is still right? Why?\" Each sign can only be a 1 or a 0, so a shaky one is still read right. In a line nobody can tell a slip from the real thing. Ask, \"Which one is like a record, and which is like a music file?\"",
+   "watch": [
+    {
+     "see": "Says a shaky 1 is still a 1.",
+     "means": "Your child has the reason why digital copies last.",
+     "next": "Ask, \"How shaky may it get before this fails?\""
+    },
+    {
+     "see": "Finds the signs have a slip too.",
+     "means": "That happens when nobody checks.",
+     "next": "Ask, \"How could the next person have noticed?\""
+    },
+    {
+     "see": "Says the line is nicer.",
+     "means": "It may well be: smooth signals can sound and look very good.",
+     "next": "Ask, \"Which would you send through a storm?\""
+    },
+    {
+     "see": "Copies the line by tracing.",
+     "means": "That is a clever way out.",
+     "next": "Put the paper farther away: a far-off receiver cannot trace."
+    }
+   ]
+  },
+  "a-code-that-survives": {
+   "title": "A code that survives",
+   "materials": "What the code needs, such as a spoon and a box, a flashlight or your hands, and paper to write the key.",
+   "setup": "The job is {job}.",
+   "say": "Your child invents the code and writes the key, and you learn it. Send five messages without a word while the other writes them down. Then add noise: {noise}. Ask, \"How many of five got through? Which two were mixed up?\" Mend the code and test again. One code that often works: {way}. Ask, \"What made it better?\"",
+   "watch": [
+    {
+     "see": "Makes the signals more different after the test.",
+     "means": "Your child has the rule for a good code.",
+     "next": "Ask, \"How would you add one more message?\""
+    },
+    {
+     "see": "Makes it longer and harder.",
+     "means": "More seems safer.",
+     "next": "Ask, \"How long does one message take now?\""
+    },
+    {
+     "see": "Mixes it up without noise as well.",
+     "means": "The two of you do not share the key yet.",
+     "next": "Read the key aloud together, then send again."
+    },
+    {
+     "see": "Speaks or nods to help.",
+     "means": "Your child wants to be understood.",
+     "next": "Say, \"The wave is all we have.\""
+    }
+   ],
+   "safety": "Point the flashlight at a wall, never into eyes, and use no laser. Slow flashes only, no more than one in a second: fast flashing can bring on a seizure in some people. Keep sounds soft, not close to an ear. Clear the floor in a dark room."
+  }
+ },
+ "lines": {
+  "decode": "1 means black, 0 means white. Which row of squares is it? Tap one. Then tap the check mark.",
+  "decode.why": "Read from left to right. Each 1 is black, and each 0 is white.",
+  "decode.flip": "1 means black, 0 means white. Which code is it? Tap one. Then tap the check mark.",
+  "steps": "Can it take any value in between, or only a few set ones? Tap one. Then tap the check mark.",
+  "steps.a": "It slides smoothly and can stop anywhere on the way.",
+  "steps.d": "There are only a few set values and nothing between them.",
+  "steps.r11": "Each place is raised or flat, and nothing between. No screen is needed.",
+  "steps.r20": "People used it long before there were screens: short, long and gaps.",
+  "signal.radio": "What travels from the station to your radio? Tap one. Then tap the check mark.",
+  "signal.radio.why": "Sound would fade long before. The radio turns the pattern back into sound.",
+  "signal.steady": "What message does it carry? Tap one. Then tap the check mark.",
+  "signal.steady.why": "Without a change or an agreement there is light, and no message.",
+  "signal.key": "What is missing? Tap one. Then tap the check mark.",
+  "signal.key.why": "Both must know the same key, which tells what each signal means.",
+  "signal.alike": "Which pair is best? Tap one. Then tap the check mark.",
+  "signal.alike.why": "The signals must stay different, even with a flicker.",
+  "signal.copy": "What is the last copy like? Tap one. Then tap the check mark.",
+  "signal.copy.why": "Each sign is clearly a 1 or a 0. So a shaky 1 is still written as a clean 1.",
+  "signal.curve": "What is the last copy like? Tap one. Then tap the check mark.",
+  "signal.curve.why": "Small slips add up, and nobody can tell a slip from the real line.",
+  "signal.screen": "What is right? Tap one. Then tap the check mark.",
+  "signal.screen.why": "Digital is about set values, not about screens.",
+  "signal.remote": "What carried the message? Tap one. Then tap the check mark.",
+  "signal.remote.why": "Most remotes blink with infrared light. Some use radio waves.",
+  "signal.wind": "What has the wind done? Tap one. Then tap the check mark.",
+  "signal.wind.why": "Noise is whatever disturbs a signal, also when it is not a sound.",
+  "signal.check": "What can the receiver tell? Tap one. Then tap the check mark.",
+  "signal.check.why": "There are three 1s and the count says two. Ask for the row again."
+ }
+}

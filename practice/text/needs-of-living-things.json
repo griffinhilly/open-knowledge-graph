@@ -1,0 +1,174 @@
+{
+ "title": "What living things need",
+ "intro": "Animals need food, water, air and a safe place, while plants need water, air and light, and make their own food using light. A need is something a living thing cannot stay alive and healthy without, so a toy or a treat is nice but is not a need. Different living things meet the same need in different ways.",
+ "errors": {
+  "animals-eat-light": {
+   "means": "Your child may know sunshine is good for animals, and not yet know that animals must eat.",
+   "next": "Ask what a dog had for dinner, and whether anyone feeds the tree."
+  },
+  "needs-nothing": {
+   "means": "Your child may be guessing, or may not have followed the question.",
+   "next": "Look at a plant by the window and say that it uses light to make its own food."
+  }
+ },
+ "tasks": {
+  "makes-its-own-food": {
+   "title": "Who makes own food",
+   "about": "This checks whether your child can pick the plant as the one that makes its own food with sunlight."
+  },
+  "home-in-a-box": {
+   "title": "A pretend home",
+   "materials": "A box or a sheet of paper, and {stuff}.",
+   "setup": "Make a pretend home for {animal}. Use no real animal.",
+   "say": "\"What must be in the home so {animal} can stay alive and well? Make it.\" Then ask, \"How will it eat? Get water? Get air? Where will it hide or rest?\" One good answer: {needs}. How the home looks is up to your child.",
+   "watch": [
+    {
+     "see": "Gives food and water, and a place to rest or hide.",
+     "means": "Your child may hold several needs in mind.",
+     "next": "Ask, \"And how does it get air?\""
+    },
+    {
+     "see": "Gives food only.",
+     "means": "Food is the need children know best.",
+     "next": "Ask, \"What do you want after eating dry crackers? How will {animal} get water?\""
+    },
+    {
+     "see": "Forgets air.",
+     "means": "Air cannot be seen, so it is easy to miss. Or it may be good sense, because an open box has air in it already.",
+     "next": "Ask, \"What if this home were shut tight?\" A fish takes its air from the water. Only pretend. Never shut an animal in."
+    },
+    {
+     "see": "Gives toys, a bed and a TV.",
+     "means": "Your child is making what they would like, and that is fine play.",
+     "next": "Ask, \"Which one could it not live without?\""
+    }
+   ],
+   "safety": "Small things are a choking risk for a child under 3 or one who mouths things. Wash hands after touching outdoor things."
+  },
+  "three-things-to-pack": {
+   "title": "Pack three things",
+   "materials": "A cup of water, a bowl with pretend food, a box or blanket, a ball, a ribbon and a hat.",
+   "setup": "Lay the six things out mixed up. The story: pretend {pet} is coming for {place}.",
+   "say": "\"We can take only three. Which three does the pet need to stay alive and safe? Why?\" For you: water, food, and a box or blanket for shelter and warmth. Another choice with a good reason, such as the hat as a nest, is fine too.",
+   "watch": [
+    {
+     "see": "Picks the three and gives a reason.",
+     "means": "Your child may tell a need from an extra.",
+     "next": "Ask, \"Which one would it miss first?\""
+    },
+    {
+     "see": "Picks the ball and says the pet would be bored.",
+     "means": "That is a kind reason, and playing matters too.",
+     "next": "Ask, \"What if there is no water all day?\""
+    },
+    {
+     "see": "Picks by what they like.",
+     "means": "Your child is choosing for themselves.",
+     "next": "Ask, \"And what would the pet pick?\""
+    },
+    {
+     "see": "Wants to take all six.",
+     "means": "That is sensible outside the story.",
+     "next": "Pack all of them, then ask which three go in first."
+    }
+   ],
+   "safety": "A ribbon is a string that can go around a neck, so stay with your child and put it away after. Wipe up spills. Use pretend food only."
+  },
+  "light-and-dark": {
+   "title": "Light and dark pots",
+   "materials": "This one takes about a week or more. Use two small pots of {plant}, just sprouted, and water.",
+   "setup": "Put one pot by a window and one in {dark}. Keep the soil in both just damp, so only the light differs.",
+   "say": "\"What will be different after some days?\" Look every two days for about a week. Ask, \"Which looks healthier? What was different for this one?\" For you: usually the one in the dark is pale and thin, with small leaves. It can be taller, and here tall is not the same as healthy. If you see little yet, wait some days more.",
+   "watch": [
+    {
+     "see": "Guesses that the dark one will suffer.",
+     "means": "Your child may know that plants need light.",
+     "next": "Ask what will happen if it goes back to the window, then try."
+    },
+    {
+     "see": "Guesses there will be no difference.",
+     "means": "Your child may think water is enough.",
+     "next": "Wait and look, without telling."
+    },
+    {
+     "see": "Says the dark one is better because it is taller.",
+     "means": "That is fair, since it did stretch.",
+     "next": "Compare leaf color and how firmly each one stands."
+    },
+    {
+     "see": "Says it needs to sleep in the dark.",
+     "means": "Plants live through nights. Days with no light are the trouble.",
+     "next": "Ask, \"What does it get from the window?\""
+    }
+   ],
+   "safety": "Dried beans and seeds are a choking risk for a child under 3. No tasting, because raw beans can make people ill. Use bagged potting mix, or soil dug away from busy roads and old painted walls. Wash hands after touching soil and plants."
+  },
+  "who-will-look-after-it": {
+   "title": "Who will look after it",
+   "materials": "A toy {animal}, or pretend.",
+   "setup": "The story: the family goes away for {away}.",
+   "say": "\"What will the toy {animal} need while we are gone?\" Then ask, \"What would a real {animal} need? Who could do it?\" For you: the toy needs nothing. The real one needs food, water, air and a safe place, and somebody to see to it.",
+   "watch": [
+    {
+     "see": "Says the real one needs care and the toy can wait.",
+     "means": "Your child may know that needs belong to living things.",
+     "next": "Ask, \"And a houseplant? What would happen if we were away a long time?\""
+    },
+    {
+     "see": "Gives the toy food and a sitter.",
+     "means": "This may be loving play, and it is not a mistake in itself.",
+     "next": "Ask, \"If we forgot, what would happen to the toy? And to a real one?\""
+    },
+    {
+     "see": "Thinks of food only for the real one.",
+     "means": "That is a good start.",
+     "next": "Ask, \"What else, every day?\""
+    },
+    {
+     "see": "Worries about a pet at home.",
+     "means": "Your child takes it to heart.",
+     "next": "Say who looks after your pet, and let your child help fill the water."
+    },
+    {
+     "see": "Says it could manage alone for one night.",
+     "means": "That is fair for some pets, such as a fish, or a cat with food and water left out. A dog needs somebody.",
+     "next": "Ask, \"And if we were away a whole week?\""
+    }
+   ],
+   "safety": "This is a story only. No real pet or plant goes without."
+  },
+  "how-does-it-manage": {
+   "title": "How does it manage",
+   "materials": "Nothing to gather.",
+   "setup": "{where}. Find {creature}, or a place where one might live.",
+   "say": "\"Nobody feeds it. Where around here could it get {need}? Show me.\" Then ask, \"What else does it need?\" Many answers are good. Puddles, dew, crumbs, seeds, cracks and leaves all help somebody, and spiders catch small bugs.",
+   "watch": [
+    {
+     "see": "Points to a likely place.",
+     "means": "Your child may link a need to the place around.",
+     "next": "Ask, \"What else does it need?\""
+    },
+    {
+     "see": "Says from a store, or from its mother.",
+     "means": "Your child is using what is true at home.",
+     "next": "Ask, \"And when it is grown up, with no store?\""
+    },
+    {
+     "see": "Wants to feed it.",
+     "means": "That is caring.",
+     "next": "Watch first and ask, \"What is it already finding?\""
+    },
+    {
+     "see": "Finds the creature and forgets the question.",
+     "means": "Watching is worth more.",
+     "next": "Watch, then ask one thing."
+    }
+   ],
+   "safety": "Hold hands near streets. Look, but do not touch or catch. Wash hands after. At a window, keep it closed or guarded, with no climbing."
+  }
+ },
+ "lines": {
+  "sun-food": "Which one makes its own food, using sunlight? Tap it.",
+  "sun-food.why": "Plants use light to make their food. Animals have to eat. Things that are not alive need no food."
+ }
+}

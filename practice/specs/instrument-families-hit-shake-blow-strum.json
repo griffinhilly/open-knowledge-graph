@@ -1,0 +1,334 @@
+{
+ "topic": "instrument-families-hit-shake-blow-strum",
+ "understand": {
+  "what": "instruments can be put in groups by how a person plays them: hit, shake, blow, strum or pluck",
+  "why": "the group comes from what hands or breath do, not from size, color or shape",
+  "two": "some fit two groups: a tambourine is hit and shaken",
+  "more": "some fit none of the four well: a violin is mostly played with a bow, a piano has keys that make small hammers hit strings, some keyboards need electricity | four groups are a handy start, not the only way to sort"
+ },
+ "can": {
+  "play": {
+   "claim": "produce",
+   "does": "finds a way to get a sound from each of four sound makers"
+  },
+  "match": {
+   "claim": "recognize",
+   "does": "matches a pretend instrument to a sound maker played in the same way"
+  },
+  "hear": {
+   "claim": "recognize",
+   "does": "tells how a hidden sound was made"
+  },
+  "two": {
+   "claim": "transfer",
+   "does": "finds a second way to play one thing"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "sorts by how things are played when a toy sorts by looks"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "meet-the-four",
+   "can": "play",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "first": [
+      "the pot",
+      "the box",
+      "the comb"
+     ],
+     "then": [
+      "play all four in a row, one after the other",
+      "you play one and your child joins in with another",
+      "your child is the leader and points to the one you must play"
+     ]
+    }
+   },
+   "materials": "a pot | a lidded box with big wooden blocks inside, taped shut | an empty plastic bottle, cap off | a clean plastic comb | a towel",
+   "setup": "adult tries all four first | pot upside down on a towel | bottle: blow across the top; a note is hard to get, a windy sound is fine | comb: run a thumb slowly along the teeth; it is quiet, so sit near | put all four on the floor and show nothing yet",
+   "ask": "say: how could we make a sound with this? | give {first} first, then the others one by one | child tries | when all four have made a sound, say the four words with the moves: hit, shake, blow, strum | then: {then}",
+   "watch": [
+    {
+     "see": "finds a way for each",
+     "means": "explores how a thing can sound",
+     "next": "say the word for what the hands or breath did"
+    },
+    {
+     "see": "hits everything",
+     "means": "hitting works on nearly anything | a true way to play",
+     "next": "say: that is hitting; can you wake it up without hitting?"
+    },
+    {
+     "see": "blows into the bottle and gets no note",
+     "means": "blowing across is hard",
+     "next": "listen for the windy sound together, or adult makes the note"
+    },
+    {
+     "see": "plays one thing only",
+     "means": "likes it",
+     "next": "let child play; bring the next one later"
+    }
+   ],
+   "safety": "blocks too big to swallow, box taped | bottle cap out of reach | comb and bottle clean, wipe the bottle between mouths | when blowing: three or four breaths, then a rest; stop if dizzy | sounds soft, not near ears"
+  },
+  {
+   "id": "pretend-player",
+   "can": "match",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mime": "tap two pretend sticks on a pretend drum",
+      "way": "hit",
+      "thing": "the pot",
+      "name": "a drum"
+     },
+     {
+      "mime": "shake two pretend rattles, one in each hand",
+      "way": "shake",
+      "thing": "the box",
+      "name": "maracas"
+     },
+     {
+      "mime": "hold a long pretend pipe out to one side, at your lips, and wiggle your fingers",
+      "way": "blow",
+      "thing": "the bottle",
+      "name": "a flute"
+     },
+     {
+      "mime": "brush one hand down and up across your tummy, the other arm out to the side",
+      "way": "strum",
+      "thing": "the comb",
+      "name": "a guitar"
+     },
+     {
+      "mime": "sit and pluck tall pretend strings in front of you with both hands",
+      "way": "pluck",
+      "thing": "the comb",
+      "name": "a harp"
+     },
+     {
+      "mime": "hold a pretend horn straight out in front, puff your cheeks and press three buttons",
+      "way": "blow",
+      "thing": "the bottle",
+      "name": "a trumpet"
+     }
+    ]
+   },
+   "materials": "a pot | a lidded box with big wooden blocks inside, taped shut | an empty plastic bottle, cap off | a clean plastic comb",
+   "setup": "the four sound makers in a row, in mixed order | child has already played them | adult stands where child can see",
+   "ask": "adult pretends, with no sound and no words: {mime} | ask: which of our four do we play in the same way? go and play it | answer: {way}, so {thing} | adult could be playing {name} | then child pretends and adult finds the match",
+   "watch": [
+    {
+     "see": "goes to the matching thing and plays it that way",
+     "means": "matches by the way of playing",
+     "next": "a new pretend instrument, or child pretends"
+    },
+    {
+     "see": "chooses another thing but plays it with the same move",
+     "means": "also right | sees the move",
+     "next": "say: yes, you can {way} that too"
+    },
+    {
+     "see": "chooses by looks or by favorite",
+     "means": "the move may not have been noticed",
+     "next": "do the move together, then try the same move on each thing"
+    },
+    {
+     "see": "copies the move and chooses nothing",
+     "means": "has seen the move",
+     "next": "say: now find something here that likes that move"
+    }
+   ],
+   "safety": "blocks too big to swallow, box taped | bottle cap out of reach | comb and bottle clean, wipe the bottle between mouths | when blowing: three or four breaths, then a rest; stop if dizzy | sounds soft, not near ears"
+  },
+  {
+   "id": "how-did-i-do-that",
+   "can": "hear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "hide": [
+      "behind a towel hung over a chair",
+      "on the floor behind your child, who faces the other way",
+      "behind a big cushion"
+     ],
+     "answer": [
+      "show me with your hands or your breath",
+      "say hit, shake, blow or strum",
+      "come and do the same with it"
+     ]
+    }
+   },
+   "materials": "a pot | a lidded box with big wooden blocks inside, taped shut | an empty plastic bottle, cap off | a clean plastic comb | a towel",
+   "setup": "child has played all four | hide them {hide} | sit close, the comb is quiet",
+   "ask": "adult plays one, twice, out of sight, then puts it down | ask: what did I do to make that sound? {answer} | show it and check | about six turns, mixed order | then child hides and plays",
+   "watch": [
+    {
+     "see": "gives the right way",
+     "means": "can tell the way of playing from the sound",
+     "next": "play it softer, or play two, one after the other"
+    },
+    {
+     "see": "finds the thing but does not say how",
+     "means": "the sound is known, the word is still new",
+     "next": "do the move together and say the word"
+    },
+    {
+     "see": "mixes up the pot and the box",
+     "means": "both can knock",
+     "next": "play the two one after the other, in sight"
+    },
+    {
+     "see": "tries to look",
+     "means": "wants to know",
+     "next": "fine; play it in sight, then hide it again"
+    }
+   ],
+   "safety": "blocks too big to swallow, box taped | bottle cap out of reach | comb and bottle clean, wipe the bottle between mouths | when blowing: three or four breaths, then a rest; stop if dizzy | sounds soft, not near ears"
+  },
+  {
+   "id": "one-thing-two-ways",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a lidded box with big wooden blocks inside, taped shut",
+      "ways": "shake it, or tap the lid with a hand",
+      "care": "blocks too big to swallow, tape checked"
+     },
+     {
+      "thing": "a clean plastic comb",
+      "ways": "run a thumb along the teeth, or tap it on the table",
+      "care": "a clean comb, no broken teeth"
+     },
+     {
+      "thing": "an empty plastic bottle with the cap off",
+      "ways": "blow across the top, or tap it with a finger",
+      "care": "keep the cap out of reach; three or four breaths, then a rest"
+     },
+     {
+      "thing": "a bunch of keys on a ring",
+      "ways": "shake it by the ring, or tap one key with a spoon",
+      "care": "clean keys, not in the mouth; wash hands after"
+     }
+    ]
+   },
+   "materials": "{thing}",
+   "setup": "adult tries both ways first | with this one: {care}",
+   "ask": "say: play it one way | then: is there another way to play it? | two ways that work: {ways} | then ask: so which group does it go in? | answer: it can go in more than one; a tambourine is like that, it is hit and shaken",
+   "watch": [
+    {
+     "see": "finds a second way",
+     "means": "sees that the group comes from the playing",
+     "next": "ask: is there a third?"
+    },
+    {
+     "see": "says one group only",
+     "means": "may think each thing has one place",
+     "next": "play it both ways again, then say: this one can visit two groups"
+    },
+    {
+     "see": "finds a way that is not on your list, such as rubbing or scraping",
+     "means": "a true way | real instruments are scraped and rubbed too",
+     "next": "ask child to name that new group"
+    },
+    {
+     "see": "does not find a second way",
+     "means": "the first way may fill the mind",
+     "next": "show one, let child finish it"
+    }
+   ],
+   "safety": "blocks too big to swallow, box taped | clean comb | bottle cap out of reach, when blowing: three or four breaths then a rest; stop if dizzy | clean keys, not in the mouth, wash hands after; no car key or tag with a battery inside | sounds soft, not near ears"
+  },
+  {
+   "id": "mo-sorts-it-wrong",
+   "can": "reason",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pair": "the pot and the box",
+      "why": "because both are big",
+      "answer": "the pot is hit, the box is shaken"
+     },
+     {
+      "pair": "the pot and the bottle",
+      "why": "because both come from the kitchen",
+      "answer": "the pot is hit, the bottle is blown"
+     },
+     {
+      "pair": "the comb and the bottle",
+      "why": "because both are plastic",
+      "answer": "the comb is strummed or plucked, the bottle is blown"
+     },
+     {
+      "pair": "the box and the comb",
+      "why": "because I like them best",
+      "answer": "the box is shaken, the comb is strummed or plucked"
+     }
+    ]
+   },
+   "materials": "a pot | a lidded box with big wooden blocks inside, taped shut | an empty plastic bottle, cap off | a clean plastic comb | a toy as Mo | four spots on the floor: hit, shake, blow, strum",
+   "setup": "Mo puts {pair} on one spot and says: these go together, {why}",
+   "ask": "say: that is one way to sort; today we sort by how we play | ask: how do we play each one? where does it go? | answer: {answer} | then child sorts all four and tells Mo why",
+   "watch": [
+    {
+     "see": "plays or shows each one, then sorts",
+     "means": "sorts by the way of playing",
+     "next": "add a new thing from the room"
+    },
+    {
+     "see": "agrees with Mo",
+     "means": "looks are easy to see, a way of playing is not",
+     "next": "play both things, one after the other, and ask what the hands did"
+    },
+    {
+     "see": "puts a thing in another place and shows a way that works",
+     "means": "right by what child showed",
+     "next": "say: you hit the box, so it can go with hit"
+    },
+    {
+     "see": "wants to put one thing in two places",
+     "means": "right, some fit two",
+     "next": "put it between the two spots"
+    }
+   ],
+   "safety": "blocks too big to swallow, box taped | bottle cap out of reach | comb and bottle clean, wipe the bottle between mouths | when blowing: three or four breaths, then a rest; stop if dizzy | sounds soft, not near ears"
+  }
+ ],
+ "left_out": {
+  "naming real instruments from pictures": "tests seen before, not how they are played | fine in a book, with talk",
+  "tambourine, piano or violin in a sort with one right place": "they fit two groups or none",
+  "strings on a box": "instruments-you-strum has them, with the care rubber bands need",
+  "screen task": "needs good recordings of real instruments, which the page does not have yet"
+ }
+}

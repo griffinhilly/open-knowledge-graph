@@ -1,0 +1,35 @@
+{
+ "topic": "understanding-zero",
+ "understand": {
+  "empty": "zero is the number for none",
+  "word": "zero and none tell the same amount",
+  "place": "zero comes just before one, and is fewer than one"
+ },
+ "can": {
+  "find": {"claim":"recognize","does":"picks the empty plate for none and for zero, and not when another amount is asked for"},
+  "name": {"claim":"produce","does":"says how many are left when the last one goes"},
+  "give": {"claim":"produce","does":"gives zero things on request, among other numbers"},
+  "order": {"claim":"explain","does":"puts an empty cup before a cup with things in, says why"},
+  "use": {"claim":"transfer","does":"makes true sentences with zero about the world"}
+ },
+ "errors": {
+  "one-for-zero": {"looks":"picks the plate with one when asked for none or zero","suggests":"may treat one as the smallest amount, or not know the word used","next":"take one away from a plate with one, then name what is left: none, zero"},
+  "some-for-zero": {"looks":"picks a plate with several when asked for none or zero","suggests":"may not know the word yet, or likes that plate","next":"use the word at snack time: none left, zero left"},
+  "picks-the-empty-one": {"looks":"picks the empty plate when asked for a plate with things on it","suggests":"may be tapping the empty plate every time, not listening for the number","next":"real plates: ask for one, then none, then two"},
+  "another-amount": {"looks":"picks a plate with things on it, but the wrong amount","suggests":"may not have that number exact yet","next":"count what is on each plate together"}
+ },
+ "tasks": [
+  {"id":"all-gone","can":"name","mode":"DO","judge":"adult","medium":"adult","level":1,"gen":"adultCard","params":{"slots":{"n":[2,3,4],"things":["socks","spoons","blocks"],"where":["into a paper or cloth bag","behind a cushion","under a towel"]}},"materials":"{n} {things}","setup":"{n} {things} in a row | child says how many","ask":"child moves one {where} | ask: how many are left here? | repeat until the last one goes | ask again: how many now?","watch":[{"see":"says zero","means":"may know that no things has a number","next":"bring one back and ask again; then take it away"},{"see":"says none, nothing or all gone","means":"right idea | may not use the word zero yet","next":"say both: none left, that is zero"},{"see":"says one, or says {n}","means":"may expect every answer to be at least one, or remember the start","next":"look at the empty place together and name it zero"},{"see":"goes to find the hidden ones","means":"where they went may be more interesting | not wrong","next":"ask about here, pat the empty place"}],"safety":"small objects | choking risk under 3 or if child mouths things | use large blocks or socks | paper or cloth bag only, never plastic: suffocation risk | no bag over a head"},
+  {"id":"give-me-zero","can":"give","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard","params":{"slots":{"things":["spoons","socks","blocks"]},"rows":[{"x":"two","y":"zero","z":"one"},{"x":"one","y":"zero","z":"three"},{"x":"three","y":"one","z":"zero"},{"x":"zero","y":"two","z":"one"}]},"materials":"6 {things}","setup":"{things} in a pile by child | adult holds out an open hand | empty the hand after each go","ask":"ask child to put this many in the hand, one go at a time: {x}, then {y}, then {z} | child says done after each go | later, ask for none in place of zero","watch":[{"see":"leaves the hand empty for zero, says done","means":"may know the word zero","next":"ask how many are in my hand now"},{"see":"gives one for zero","means":"may not know the word, or may think a number always means something to give","next":"empty the hand, say: zero, none at all"},{"see":"right for none, not for zero","means":"the idea may be there, the word new","next":"use the two words together all day"},{"see":"does nothing and does not say done","means":"cannot tell | may be waiting, or puzzled","next":"ask for one, then ask for zero again"}],"safety":"small objects | choking risk under 3 or if child mouths things | use large blocks or socks"},
+  {"id":"cups-in-order","can":"order","mode":"DO","judge":"adult","medium":"adult","level":3,"gen":"adultCard","params":{"slots":{"things":["blocks","spoons","socks"]},"rows":[{"a":1,"b":3},{"a":1,"b":2},{"a":2,"b":4}]},"materials":"3 cups or bowls | some {things}","setup":"cups in mixed order | number of {things} in each: none, {a}, {b}","ask":"ask child to put the cups in order, fewest first | then point to the empty cup: what number is this one? why does it go there? | order: empty, {a}, {b}","watch":[{"see":"puts the empty cup first and gives a reason","means":"may see zero as an amount smaller than the others","next":"ask what number comes just before one"},{"see":"leaves the empty cup out","means":"may think an empty cup has nothing to count, so it has no place in the order","next":"ask where it could go; put one thing in, then take it out"},{"see":"orders from most to fewest","means":"may have the order right, the word fewest the wrong way round","next":"say: least, then more, then most; try again"},{"see":"puts it first, says it has no number","means":"may know it is the smallest, not that zero is a number","next":"count back together: two, one, zero"}],"safety":"small objects | choking risk under 3 or if child mouths things | use large blocks or socks"},
+  {"id":"zero-elephants","can":"use","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard","params":{"slots":{"silly":["elephants","buses","whales","camels"],"real":["chairs","doors","windows","beds"],"place":["this room","our home"]}},"materials":"none","setup":"look around, or think about {place}","ask":"ask: how many {real} are there in {place}? | ask: how many real, live-size {silly}? | then child makes up a zero sentence of their own","watch":[{"see":"says zero {silly}, makes up another","means":"may use zero for things that are not there","next":"ask for something there is only one of"},{"see":"says none, or no {silly}","means":"right idea","next":"say it back with zero: yes, zero {silly}"},{"see":"counts toy or picture {silly}","means":"a fair answer | looked carefully","next":"agree; ask about real ones"},{"see":"laughs or says a silly number","means":"may be playing with the joke","next":"adult says a true one, then a silly one; child fixes the silly one"}],"safety":""},
+  {"id":"plate-with-none","can":"find","mode":"CHECK","judge":"screen","medium":"screen","level":1,"gen":"emptyPlate","params":{"word":"none","max":4,"things":["apple","cookie","strawberry"]},"items":8},
+  {"id":"plate-with-zero","can":"find","mode":"CHECK","judge":"screen","medium":"screen","level":2,"gen":"emptyPlate","params":{"word":"zero","max":4,"things":["apple","cookie","strawberry"]},"items":8}
+ ],
+ "left_out": {
+  "the written numeral 0": "numeral-recognition-0-10",
+  "adding or taking away zero": "belongs with addition and subtraction",
+  "zero in 10, 20, 100": "place value topics",
+  "numbers below zero": "much later"
+ }
+}

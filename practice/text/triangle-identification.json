@@ -1,0 +1,130 @@
+{
+ "title": "Knowing triangles",
+ "intro": "A triangle has three straight sides that join up and close. It is still a triangle when you turn it, and its sides may be different lengths.",
+ "errors": {
+  "missed-a-plain-one": {
+   "means": "Your child may have stopped early or may not know the name yet.",
+   "next": "Name three triangles together and try again."
+  },
+  "only-point-up": {
+   "means": "Your child may think a triangle has to point up.",
+   "next": "Turn a paper triangle slowly and ask about it at each stop."
+  },
+  "only-equal-sides": {
+   "means": "Your child may expect all the sides to be equal.",
+   "next": "Count the sides together. There are still three."
+  },
+  "pointy-is-enough": {
+   "means": "Your child may be going by the general look of a shape.",
+   "next": "Run a finger along each side and ask, \"Straight or curved?\""
+  },
+  "ignores-gap": {
+   "means": "Your child may not have noticed the gap, which is common in young children.",
+   "next": "Ask, \"Could an ant walk out?\""
+  },
+  "ignores-corner-count": {
+   "means": "Your child may be going by the general look of a shape.",
+   "next": "Count the corners together."
+  },
+  "any-shape": {
+   "means": "Your child may not know the name yet, or may be picking everything.",
+   "next": "Offer two shapes only, one triangle and one square."
+  }
+ },
+ "tasks": {
+  "find-easy": {
+   "title": "Find the triangles",
+   "about": "This checks whether your child can pick out the triangles when they are mixed with four-sided shapes."
+  },
+  "find-near-misses": {
+   "title": "Spot the real triangles",
+   "about": "Now some shapes are almost triangles. Can your child still find every triangle, including thin ones?"
+  },
+  "build-two": {
+   "title": "Build two triangles",
+   "materials": "You need {stuff} cut to 4, 5 and 6 inches, three of each. Any three of these pieces can close into a triangle.",
+   "setup": "Put {stuff} on the table.",
+   "say": "\"Make a triangle.\" Then say, \"Make one that looks really different.\"",
+   "watch": [
+    {
+     "see": "The second one has different side lengths.",
+     "means": "Your child knows the sides can differ.",
+     "next": "Ask, \"Are both triangles? How do you know?\""
+    },
+    {
+     "see": "Makes the same one again.",
+     "means": "There may be one picture of a triangle in mind.",
+     "next": "Swap one side for a longer one and ask if it is still a triangle."
+    },
+    {
+     "see": "Leaves a gap.",
+     "means": "Your child may not notice closing yet, their hands may still be learning, or the pieces slid. Small gaps are fine.",
+     "next": "Ask, \"Could an ant get out?\" If the pieces slid, help hold them."
+    }
+   ],
+   "safety": "The cut pieces are a choking and poking risk for a child under 3. Stay close."
+  },
+  "why-that-one": {
+   "title": "Why that one",
+   "materials": "Paper cut-outs of an ordinary triangle, a square, a circle and {odd}.",
+   "setup": "Sit side by side. Spread the shapes out on the table. Keep the extra shape, {odd}, just as described. For you to know, not to read out: {fact}",
+   "say": "\"Find all the triangles.\" Then point to the extra shape, {odd}. Ask, \"Why did you pick this one?\" or \"Why did you leave it?\"",
+   "watch": [
+    {
+     "see": "Gives a reason that fits: {reason}.",
+     "means": "Your child is using what makes a triangle a triangle.",
+     "next": "Try a different extra shape."
+    },
+    {
+     "see": "Says it looks like a roof, or looks wrong.",
+     "means": "Your child may be going by the general look.",
+     "next": "Count its sides and corners together."
+    },
+    {
+     "see": "{miss}",
+     "means": "{why}",
+     "next": "{check}"
+    }
+   ],
+   "safety": "You do the cutting, and keep scissors out of reach.",
+   "values": {
+    "leaves out the thin one, or says it is too thin": "Leaves out the thin one, or says it is too thin.",
+    "leaves out the upside-down one, or says it is the wrong way up": "Leaves out the upside-down one, or says it is the wrong way up.",
+    "picks the snipped one, or counts three corners on it": "Picks the snipped one, or counts three corners on it.",
+    "picks the one with the curved side, perhaps because it has three corners": "Picks the one with the curved side, perhaps because it has three corners.",
+    "side lengths may count for this child": "Side lengths may count for your child.",
+    "pointing up may count for this child": "Pointing up may count for your child.",
+    "may not have noticed the small extra side": "Your child may not have noticed the small extra side.",
+    "may count corners, not yet check that every side is straight": "Your child may count corners and not yet check that every side is straight.",
+    "count its three straight sides beside the ordinary triangle": "Count its three straight sides beside the ordinary triangle.",
+    "turn it slowly, stop, ask again at each stop": "Turn it slowly, stop and ask again at each stop.",
+    "touch each corner and count together: four": "Touch each corner and count together: four.",
+    "run a finger along each side: straight or curved?": "Run a finger along each side and ask, \"Straight or curved?\""
+   }
+  },
+  "hunt": {
+   "title": "Triangle hunt",
+   "materials": "Nothing to gather.",
+   "setup": "Look around together {place}.",
+   "say": "\"Can you find triangles {place}?\" For each one, ask, \"How do you know?\"",
+   "watch": [
+    {
+     "see": "Finds some and counts the sides.",
+     "means": "Your child is using the rule in real places.",
+     "next": "Look for one that is upside down."
+    },
+    {
+     "see": "Picks anything pointy.",
+     "means": "A point may be enough for your child.",
+     "next": "Trace it with a finger and ask, \"Three straight sides?\""
+    },
+    {
+     "see": "Finds none.",
+     "means": "Triangles may be hard to see inside bigger things.",
+     "next": "Point to one and look for another like it."
+    }
+   ],
+   "safety": "Outdoors, hold hands and stay away from traffic. In the kitchen, look and point only, away from the stove, hot things and knives."
+  }
+ }
+}

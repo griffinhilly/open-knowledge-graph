@@ -1,0 +1,273 @@
+{
+ "topic": "dance-and-movement-as-expression",
+ "understand": {
+  "idea": "a body can show what something is like, not only what it looks like",
+  "music": "music, or any sound, can give the body an idea; standing still can be part of a dance",
+  "story": "moves in a row can tell something without words",
+  "keep": "a dance can be made up and done again"
+ },
+ "can": {
+  "show": {
+   "claim": "produce",
+   "does": "moves in own way to an idea"
+  },
+  "sound": {
+   "claim": "produce",
+   "does": "finds a move for a sound and changes it when the sound changes"
+  },
+  "together": {
+   "claim": "produce",
+   "does": "leads with moves, and follows someone else's"
+  },
+  "tell": {
+   "claim": "transfer",
+   "does": "tells a small story with the body"
+  },
+  "keep": {
+   "claim": "produce",
+   "does": "makes up a short dance and does it again"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "move-the-way-it-is",
+   "can": "show",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "how": [
+      "use the whole body",
+      "sit down and use only arms and head",
+      "use only hands"
+     ],
+     "thing": [
+      "honey dripping off a spoon",
+      "a leaf the wind will not leave alone",
+      "a bubble that is about to pop",
+      "a heavy, creaky door"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "clear floor, no rugs that slide | {how}",
+   "ask": "say: how would {thing} dance? | wait | join in with your own way, not child's way | then: what else could dance?",
+   "watch": [
+    {
+     "see": "finds a move and changes it",
+     "means": "the idea is turning into movement",
+     "next": "say what you see: that was slow, then sudden"
+    },
+    {
+     "see": "copies you",
+     "means": "a common way to start",
+     "next": "stop, and ask: what does yours do next?"
+    },
+    {
+     "see": "watches, or says no",
+     "means": "watching can be joining in",
+     "next": "go on for a little by yourself, then let it be"
+    },
+    {
+     "see": "runs and shouts",
+     "means": "the body wanted something big",
+     "next": "clear more room, or take it outdoors; then ask how it would dance when tired"
+    }
+   ],
+   "safety": "clear floor, away from stairs, hard corners and hot things | bare feet or shoes, no socks on smooth floors | stop spinning before anyone is dizzy"
+  },
+  {
+   "id": "what-does-this-sound-want",
+   "can": "sound",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sound": [
+      "a slow, quiet song",
+      "a song with a strong drum",
+      "your own humming",
+      "the sound of rain, traffic or a washing machine"
+     ]
+    }
+   },
+   "materials": "{sound}",
+   "setup": "clear floor, no rugs that slide | quiet enough to talk over",
+   "ask": "say: listen first. what does your body want to do with this? | wait | later let it stop, or change to another sound; if you cannot stop it, hum something different | say: and now?",
+   "watch": [
+    {
+     "see": "changes the move when the sound changes",
+     "means": "may be listening while moving",
+     "next": "let child make the sound while you move"
+    },
+    {
+     "see": "keeps the same move for everything",
+     "means": "it may be a favorite; music does not have to be followed",
+     "next": "enjoy it; try two sounds that are very different"
+    },
+    {
+     "see": "stands still and listens",
+     "means": "still is one of the choices",
+     "next": "ask nothing; sway a little beside them"
+    },
+    {
+     "see": "covers ears or goes away",
+     "means": "may be too loud or too much",
+     "next": "make it quieter, move away from it, or stop"
+    }
+   ],
+   "safety": "clear floor, away from stairs, hard corners and hot things | bare feet or shoes, no socks on smooth floors | keep the sound low, nothing loud near ears | rain or traffic: listen from indoors, window shut"
+  },
+  {
+   "id": "be-my-mirror",
+   "can": "together",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "sitting on the floor, facing each other",
+      "standing up, facing each other",
+      "on two chairs that do not roll, facing each other, using only hands and faces"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "a little more than an arm's length apart | {place}",
+   "ask": "say: I am your mirror. move slowly, and I will do what you do | after a while: now you are the mirror | the last one: both move, nobody says who leads",
+   "watch": [
+    {
+     "see": "moves slowly and watches whether you keep up",
+     "means": "may be thinking about the partner",
+     "next": "ask: can you trick the mirror with a tiny move?"
+    },
+    {
+     "see": "moves too fast to follow",
+     "means": "exciting to lead",
+     "next": "say: this mirror is old and slow"
+    },
+    {
+     "see": "uses the other arm from the one that faces yours",
+     "means": "in a mirror it is the arm straight across; both ways are fine here",
+     "next": "no need to correct; hold up one hand and let child touch it with the one across"
+    },
+    {
+     "see": "makes up own moves instead of following",
+     "means": "would rather lead",
+     "next": "follow child; try the swap another day"
+    }
+   ],
+   "safety": "clear floor | faces not close enough to bump | away from stairs, hard corners and hot things | bare feet or shoes, no socks on smooth floors, no rugs that slide"
+  },
+  {
+   "id": "a-story-with-no-words",
+   "can": "tell",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "story": [
+      "a seed sleeps, wakes up and grows tall",
+      "snow falls, lies still and melts",
+      "someone loses a thing, looks everywhere and finds it",
+      "a small wave gets bigger and bigger, then runs out on the sand"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "clear floor | you are the audience first, then swap",
+   "ask": "say: can your body tell this, with no words? {story} | wait | then say what you saw, not how good it was | swap: you dance one, child tells what they saw",
+   "watch": [
+    {
+     "see": "shows a beginning, a change and an end",
+     "means": "the moves tell a story in order",
+     "next": "ask: what happens after that?"
+    },
+    {
+     "see": "shows only the most exciting part",
+     "means": "that part may be the story",
+     "next": "ask: how did it get there?"
+    },
+    {
+     "see": "tells it in words as well",
+     "means": "words help to plan",
+     "next": "say: now once more, and I will try to hear it with my eyes"
+    },
+    {
+     "see": "changes the story",
+     "means": "now it is theirs",
+     "next": "ask for the new one again"
+    }
+   ],
+   "safety": "clear floor, away from stairs, hard corners and hot things | bare feet or shoes, no socks on smooth floors"
+  },
+  {
+   "id": "a-dance-to-keep",
+   "can": "keep",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "n": [
+      "two",
+      "three"
+     ],
+     "where": [
+      "on your feet",
+      "sitting on chairs that do not roll",
+      "lying on the floor"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "clear floor | {where}",
+   "ask": "say: let us make up a dance with {n} moves. you choose the first one | child chooses, or you take turns | do them in a row, then again: is it the same dance? | child gives it a name",
+   "watch": [
+    {
+     "see": "does the moves again in the same order",
+     "means": "may be holding the dance in mind",
+     "next": "ask: how should it end?"
+    },
+    {
+     "see": "does the moves in a new order",
+     "means": "a new dance from the same moves",
+     "next": "ask: which one shall we keep?"
+    },
+    {
+     "see": "makes a new move every time",
+     "means": "inventing is more fun than keeping",
+     "next": "name each move aloud as it comes, then try the last two again"
+    },
+    {
+     "see": "forgets one",
+     "means": "remembering takes practice",
+     "next": "do it together; say the names while you move"
+    }
+   ],
+   "safety": "clear floor, away from stairs, hard corners and hot things | bare feet or shoes, no socks on smooth floors, no rugs that slide"
+  }
+ ],
+ "left_out": {
+  "any score for dancing": "there is no right way to do it",
+  "show me your feeling, checked by you": "a child's own feelings are never marked",
+  "fast and slow as words": "covered by fast-and-slow",
+  "keeping a beat": "covered by music topics",
+  "scarves and ribbons": "can be tripped on or wound round a neck; not needed"
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "title": "How colors stand on the wheel",
+ "intro": "Your child is learning that a color scheme is a set of places on the painter's color wheel: neighbors (analogous), opposites (complementary), three evenly spaced (triadic), or one and the two beside its opposite (split-complementary). A scheme is a tool, and people differ in what they like. How much of each color you use matters as much as which colors.",
+ "errors": {
+  "takes-a-gap-for-a-neighbor": {
+   "means": "Your child may be going by the look and not by the places on the wheel.",
+   "next": "Put a finger on each of the three colors and ask, \"How many steps lie between them?\""
+  },
+  "misses-the-pair-beside-the-opposite": {
+   "means": "Both kinds make a triangle on the wheel.",
+   "next": "Count the steps together. Is it 4, 4 and 4, or 5, 2 and 5?"
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two names that belong together.",
+   "next": "Say both names and what is different about them. Then play again."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or may have tapped too fast.",
+   "next": "Read the clue again and look the word up in the lesson together."
+  }
+ },
+ "tasks": {
+  "across-the-wheel": {
+   "title": "Across the wheel",
+   "about": "This checks whether your child can find the color that stands across from another on the wheel."
+  },
+  "how-do-they-stand": {
+   "title": "How do they stand?",
+   "about": "This checks whether your child can tell from three color names how they stand on the wheel."
+  },
+  "one-picture-two-schemes": {
+   "title": "One picture, two ways",
+   "materials": "Two sheets with the same simple drawing of {pic}; crayons, colored pencils or washable paint; and a color wheel to look at. If there is no crayon of a color, color one lightly over the other, such as yellow over green.",
+   "setup": "Draw it once with a dark line and trace it at a window, or draw it twice.",
+   "say": "\"Color the first with {one}. Color the second with {two}. You may also use white, and lighter or darker kinds of these colors.\" Lay them side by side and step back. Ask, \"What is different now? Where does your eye go in each?\" Then ask, \"Which one would you use for what?\" Any answer is right.",
+   "watch": [
+    {
+     "see": "Says what each one does, not only which is nicer.",
+     "means": "Your child sees the scheme as a tool.",
+     "next": "Ask your child to swap one color in the first. \"What happens?\""
+    },
+    {
+     "see": "Gives each thing its usual color, such as blue water.",
+     "means": "The real color is a habit, and a good one.",
+     "next": "Say, \"Painters sometimes give things colors they never have.\" Try it once, or keep it."
+    },
+    {
+     "see": "Says one is ugly.",
+     "means": "Your child is allowed to have taste.",
+     "next": "Ask, \"What would you change first: more of one color, or a paler one?\""
+    },
+    {
+     "see": "Wants a color that is not in the scheme.",
+     "means": "A scheme is a help, not a law.",
+     "next": "Add a little of it and see what it does."
+    },
+    {
+     "see": "Says, \"I cannot draw.\"",
+     "means": "The job is the color, not the drawing.",
+     "next": "Trace round a cup, a leaf or a hand, let the outlines overlap, and color the parts."
+    },
+    {
+     "see": "Mixes up the same colors again and again, such as red and green.",
+     "means": "Some people see these colors differently. That is not a mistake.",
+     "next": "Name the colors aloud and go by lighter and darker. Ask about an eye check at the next visit."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Use washable, child-safe paint, not for eating. A window used for tracing must be closed or guarded, with no climbing."
+  },
+  "ask-three-people": {
+   "title": "Ask three people",
+   "materials": "Paper squares, all one size: two {mid}, one {n} and one {o} (colored in is fine). Paper for notes.",
+   "setup": "Lay two pairs with their edges touching: {mid} with {n}, and {mid} with {o}. Your child first guesses what people will say.",
+   "say": "Your child asks at least three people, one at a time: \"Which two go together better? Which pair would you see first from far away?\" Write down each answer, and do not tell anyone your own choice first. Ask, \"What did you find? Would three other people say the same?\" For you: in one study most people liked pairs of similar colors better together, while a color stood out more on a very different one. Your three may differ.",
+   "watch": [
+    {
+     "see": "Keeps the two questions apart.",
+     "means": "Going well together and standing out are not the same.",
+     "next": "Ask, \"Which pair for a stop sign? Which for a blanket?\""
+    },
+    {
+     "see": "Asks, \"Is it not nicer with this one?\"",
+     "means": "The question pushes people to one side.",
+     "next": "Ask, \"How could you say it so that nobody knows what you think?\""
+    },
+    {
+     "see": "Says the answers are wrong because they differ.",
+     "means": "Your child may expect one right answer.",
+     "next": "Say, \"People differ. That is what you found.\" Count how many said what."
+    },
+    {
+     "see": "Gets the same answer from all three.",
+     "means": "It happens, and three is few.",
+     "next": "Ask two more."
+    },
+    {
+     "see": "Mixes up the same colors again and again, such as red and green.",
+     "means": "Some people see these colors differently. That is not a mistake.",
+     "next": "Name the colors aloud and go by lighter and darker. Ask about an eye check at the next visit."
+    }
+   ],
+   "safety": "Small pieces are a choking risk for a child under 3 or one who mouths things. Ask people you know, with a grown-up near."
+  },
+  "opposites-in-two-paintings": {
+   "title": "Opposites in two paintings",
+   "materials": "A picture of {pic}, by Claude Monet, which a grown-up opens, or a library book. A small piece of white paper.",
+   "setup": "Look at it for a while first. It is painted with many short strokes.",
+   "say": "\"Can you find a place where {pair} touch, or nearly touch?\" Cover {cover} with the white paper, then take it away again. Ask, \"Does the rest of the picture look any different? Where does your eye go now?\" Then ask, \"Why might he have put them side by side?\" For you: opposites side by side make each other look stronger. In this picture, {part}.",
+   "watch": [
+    {
+     "see": "Finds a place and says what the neighbor does.",
+     "means": "Your child sees that a color depends on what is beside it.",
+     "next": "Ask, \"Where would you put one more spot, and in which color?\""
+    },
+    {
+     "see": "Sees no difference when it is covered.",
+     "means": "The effect can be small, more so on a phone.",
+     "next": "Try it on a bigger picture or with your own colored paper."
+    },
+    {
+     "see": "Says it looks unfinished, or only like dabs.",
+     "means": "Many people said so when it was new.",
+     "next": "Look at it from across the room, then close up."
+    },
+    {
+     "see": "Names only the things, such as a boat or a flower.",
+     "means": "Your child sees the story before the colors.",
+     "next": "Look with nearly shut eyes and ask, \"Which color is still there?\""
+    },
+    {
+     "see": "Mixes up the same colors again and again, such as red and green.",
+     "means": "Some people see these colors differently. That is not a mistake.",
+     "next": "Name the colors aloud and go by lighter and darker. Ask about an eye check at the next visit."
+    }
+   ],
+   "safety": "Small pieces are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "opposite": "Which color stands across from it on the painter's wheel? You may look at a twelve-part wheel. Tap one. Then tap the check mark.",
+  "opposite.why": "On a wheel with twelve parts, count six steps from the color, either way round.",
+  "three-on-wheel": "How do these three stand on the twelve-part wheel? You may look at a wheel. Tap one. Then tap the check mark.",
+  "three-on-wheel.near": "They lie side by side. That is called analogous.",
+  "three-on-wheel.even": "There are four steps between each two. That is called triadic.",
+  "three-on-wheel.split": "It is one color and the two on either side of its opposite. That is called split-complementary."
+ }
+}

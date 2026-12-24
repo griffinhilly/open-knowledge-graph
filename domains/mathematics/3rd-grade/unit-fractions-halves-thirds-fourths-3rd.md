@@ -25,10 +25,22 @@ status: validated
 Unit fractions have numerator 1 and represent one equal part of a whole. 1/2, 1/3, 1/4 are the most common. Equal parts are essential—all parts must be the exact same size.
 
 ## How It's Best Learned
-Fold paper into equal parts and shade one. Use real objects like pizza slices or ribbons.
+1. Get four paper strips of the same length, a pencil, a clear plastic cup with straight sides, cool water and a tray.
+2. Fold one strip in half, one into thirds like a letter, and one in half and half again. Color one part of each.
+3. Say the names: 1/2, 1/3, 1/4. Which colored part is longest?
+4. Do the water steps with a grown-up beside you. Use plastic, no glass, and cool water, never hot. Set the cup on the tray and fill it to 1/3 by eye.
+5. Take the fourth strip. Fold back the end until the strip is as tall as the cup, then fold it into thirds. Hold it upright against the cup and look with your eyes level with the water.
+6. Too much or too little? Pour until it fits. Then try 1/4. Wipe up spills, and empty the cup and jug at once after.
+7. Now use time. Half of 60 minutes is 30, a third is 20 and a fourth is 15.
+
+If you get stuck, divide by the bottom number, or fold a strip and count.
 
 ## Common Misconceptions
-Creating unequal parts; shading the wrong number of parts; thinking 1/4 is larger than 1/2.
+- You may make unequal parts and call them thirds. Lay them on each other. They must be equally large.
+- You may think 1/4 is more than 1/2. Compare two strips of the same length.
+- You may take the bottom number as the amount. 1/3 of an hour is not 3 minutes: 60 ÷ 3 = 20.
+- You may compare colored with white. 1 colored and 2 white is 1/3, so count all the parts.
+- You may think a half must be one single part. 2 of 4 equal parts are a half too.
 
 ## Questions
 
@@ -38,20 +50,20 @@ Creating unequal parts; shading the wrong number of parts; thinking 1/4 is large
   options:
     - "Correct — any pizza cut into 4 pieces gives fourths"
     - "Correct — fractions just count the number of pieces"
-    - "Incorrect — the pieces must all be equal in size to be called fourths"
+    - "Incorrect — fourths must be equal in size"
     - "Incorrect — you can only have fourths with rectangles, not circles"
   answer: 2
   explanation: "The word 'equal' is essential to the definition of a fraction. 1/4 means one piece when the whole is divided into four *equal* parts. Unequal slices are just four pieces — they are not fourths. The denominator tells you both *how many* parts and that those parts are the *same size*."
 
-- question: "You have a candy bar. Would you get more candy from 1/2 of the bar or 1/4 of the bar?"
+- question: "A candy bar is shared fairly. Do you get more with 1/2 of the bar or with 1/4 of the same bar?"
   type: multiple-choice
   options:
-    - "1/4 — because 4 is a bigger number than 2"
-    - "1/2 — because dividing into fewer parts makes each part larger"
-    - "They are the same — one piece from each"
-    - "It depends on how the candy bar is cut"
+    - "1/4, because 4 is larger than 2"
+    - "1/2, because 2 equal parts are larger than 4 equal parts"
+    - "The same, because each is one part"
+    - "You cannot tell without first knowing how long the candy bar is"
   answer: 1
-  explanation: "Larger denominators produce smaller parts. When a candy bar is cut into only 2 equal pieces, each piece is larger than when the same bar is cut into 4 equal pieces. 1/2 > 1/4 even though 2 < 4. The denominator tells you how many pieces the whole was divided into — more divisions means smaller pieces. This is the key counterintuitive insight about unit fractions."
+  explanation: "The bar is the same and the parts are equal. Fewer parts are larger parts. However long the bar is, half of it is more than a fourth of it."
 
 - question: "1/4 is larger than 1/2 because the number 4 is larger than the number 2."
   type: true-false
@@ -71,10 +83,12 @@ Creating unequal parts; shading the wrong number of parts; thinking 1/4 is large
 
 ## Explainer
 
-You've already been introduced to halves, thirds, and fourths in earlier work. Now you're taking those ideas more precisely. A **unit fraction** is any fraction with a numerator of 1 — it represents exactly one equal part of a whole. The denominator tells you how many equal parts the whole was cut into; the numerator (always 1 in a unit fraction) tells you how many of those parts you have.
+1/2, 1/3 and 1/4 each mean one part of a whole. The whole is cut into 2, 3 or 4 equal parts. The bottom number, the denominator, tells into how many equal parts. The top number, the numerator, tells how many are meant.
 
-The word "equal" is doing a lot of work here. When you fold a piece of paper in half, both pieces must be exactly the same size — not just "kind of" the same. If the pieces are unequal, you don't have halves. This is what makes fractions precise rather than vague: 1/3 means one part when the whole is divided into exactly three equal parts, every time, no exceptions. A pizza cut into three wildly unequal slices is not showing thirds, even if there are three pieces.
+The parts must be equal. Three unequal slices are not thirds. With the same whole, 1/2 is more than 1/3, and 1/3 is more than 1/4.
 
-The denominator also tells you something counterintuitive about size: **larger denominators mean smaller parts**. If you divide a pizza among 4 people, each slice (1/4) is smaller than if you divided it among 2 people (1/2). This is why 1/4 < 1/2, even though 4 > 2. The more pieces you cut the whole into, the smaller each piece becomes. Students who focus only on the denominator number — "4 is bigger than 2, so 1/4 must be bigger" — fall into the classic trap this lesson is designed to fix.
+You meet these parts every day. An hour has 60 minutes: half is 30, a third is 20 and a fourth is 15. A foot has 12 inches: half is 6, a third is 4 and a fourth is 3. A dollar has 100 cents: half is 50 and a fourth is 25.
 
-A helpful image: think of sharing a candy bar. Would you rather get 1/2 or 1/4 of it? Obviously 1/2 — you get a bigger piece because the bar was only cut into 2 parts, not 4. The same intuition applies to all unit fractions: the smaller the denominator, the larger the share. This pattern — a fraction's value goes down as its denominator goes up, when the numerator stays at 1 — is your foundation for comparing fractions in the lessons ahead.
+A day has 24 hours, so you get 12, 8 and 6. A yard has 36 inches, so you get 18, 12 and 9. You can do the same with the 12 months of a year, the 16 ounces of a pound and the 4 quarts of a gallon. The way is always to divide by the bottom number.
+
+For colored shapes, count all the parts, both colored and white. 1 colored and 3 white is 1/4. More than one colored part can still be a fourth. 2 of 8 equal parts is a fourth, since 4 such pairs fill the shape. 1 of 5 is none of the three. It is 1/5.

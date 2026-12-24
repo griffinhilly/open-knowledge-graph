@@ -1,0 +1,487 @@
+{
+ "topic": "perimeter-finding-3rd",
+ "understand": {
+  "around": "perimeter is how long the edge is, once all the way around",
+  "all": "every side counts, also the ones with no number on them",
+  "unit": "it is a length: centimeters, inches, feet, not squares",
+  "apart": "the same way around can hold much space or little",
+  "notch": "cutting a small rectangle off a corner leaves the way around the same, though the area gets smaller"
+ },
+ "can": {
+  "add": {
+   "claim": "produce",
+   "does": "finds the way around a rectangle"
+  },
+  "grid": {
+   "claim": "produce",
+   "does": "finds the way around on squared paper without falling for the corners"
+  },
+  "missing": {
+   "claim": "produce",
+   "does": "finds a side when the way around and one side are known"
+  },
+  "choose": {
+   "claim": "recognize",
+   "does": "tells whether a job needs the way around or the space inside"
+  },
+  "measure": {
+   "claim": "transfer",
+   "does": "measures all sides of a shape that is not a rectangle and checks with string"
+  },
+  "same-fence": {
+   "claim": "transfer",
+   "does": "finds rectangles with the same way around and compares the space inside"
+  },
+  "bite": {
+   "claim": "explain",
+   "does": "predicts what a cut does to the way around"
+  }
+ },
+ "errors": {
+  "fills-it-instead": {
+   "looks": "counts the squares inside",
+   "suggests": "may mix up perimeter and area",
+   "next": "run a finger along the edge, once around: that is what we count"
+  },
+  "adds-two-sides": {
+   "looks": "adds two sides only, so 4 by 3 is 7",
+   "suggests": "may stop halfway around",
+   "next": "put a finger on a corner and go on until you are back there"
+  },
+  "counts-corners-once": {
+   "looks": "four too few on squared paper",
+   "suggests": "may count squares along the edge, and each corner square only once, though two of its sides lie on the edge",
+   "next": "trace the line itself, side by side, and count its steps"
+  },
+  "counts-squares-outside": {
+   "looks": "four too many on squared paper",
+   "suggests": "may count a ring of squares outside, corners too",
+   "next": "trace the line itself and count its steps"
+  },
+  "takes-one-side-only": {
+   "looks": "takes the known side away once, not twice",
+   "suggests": "may forget that the side across is just as long",
+   "next": "draw the rectangle and write the number on both long or both short sides"
+  },
+  "forgets-to-halve": {
+   "looks": "gives what is left for both missing sides together",
+   "suggests": "may forget that two sides are missing",
+   "next": "ask: how many sides share what is left?"
+  },
+  "stops-at-half-the-way": {
+   "looks": "gives half the way around",
+   "suggests": "took the first step of two",
+   "next": "half the way around is one long side and one short side: take the known one away"
+  },
+  "repeats-a-number": {
+   "looks": "types the side that is already known",
+   "suggests": "may take all four sides to be alike, or tapped too fast",
+   "next": "ask: does the picture say that this side is as long as that one?"
+  },
+  "takes-inside-for-edge": {
+   "looks": "chooses the space inside for a job along the edge",
+   "suggests": "may think of the whole thing, not of its edge",
+   "next": "act it out: where would your hands go?"
+  },
+  "takes-edge-for-inside": {
+   "looks": "chooses the way around for a job that covers",
+   "suggests": "may think of the outline first",
+   "next": "act it out: which part gets covered?"
+  }
+ },
+ "lines": {
+  "job": "what must you know for this job?",
+  "job.edge": "it runs along the edge, once around",
+  "job.inside": "it covers the whole surface, not only the edge"
+ },
+ "tasks": [
+  {
+   "id": "add-every-side",
+   "can": "add",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "rect",
+   "params": {
+    "asks": [
+     "around"
+    ],
+    "as": [
+     "sides"
+    ],
+    "side": [
+     3,
+     12
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "around-on-squares",
+   "can": "grid",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "rect",
+   "params": {
+    "asks": [
+     "around"
+    ],
+    "as": [
+     "grid"
+    ],
+    "side": [
+     2,
+     7
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-missing-side",
+   "can": "missing",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "missingSide",
+   "params": {
+    "side": [
+     2,
+     12
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "edge-or-inside",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "job",
+    "groups": {
+     "edge": "the way around",
+     "inside": "the space inside"
+    },
+    "items": [
+     {
+      "t": "a fence for a garden",
+      "g": "edge",
+      "e": {
+       "inside": "takes-inside-for-edge"
+      }
+     },
+     {
+      "t": "a wooden frame for a picture",
+      "g": "edge",
+      "e": {
+       "inside": "takes-inside-for-edge"
+      }
+     },
+     {
+      "t": "lace to trim a tablecloth",
+      "g": "edge",
+      "e": {
+       "inside": "takes-inside-for-edge"
+      }
+     },
+     {
+      "t": "lights to outline a window",
+      "g": "edge",
+      "e": {
+       "inside": "takes-inside-for-edge"
+      }
+     },
+     {
+      "t": "running one lap of a field",
+      "g": "edge",
+      "e": {
+       "inside": "takes-inside-for-edge"
+      }
+     },
+     {
+      "t": "tape to border a poster",
+      "g": "edge",
+      "e": {
+       "inside": "takes-inside-for-edge"
+      }
+     },
+     {
+      "t": "a strip of wood where walls meet the floor",
+      "g": "edge",
+      "e": {
+       "inside": "takes-inside-for-edge"
+      }
+     },
+     {
+      "t": "a hem for a blanket",
+      "g": "edge",
+      "e": {
+       "inside": "takes-inside-for-edge"
+      }
+     },
+     {
+      "t": "a rope to close off a square stage",
+      "g": "edge",
+      "e": {
+       "inside": "takes-inside-for-edge"
+      }
+     },
+     {
+      "t": "ribbon to trim a box lid",
+      "g": "edge",
+      "e": {
+       "inside": "takes-inside-for-edge"
+      }
+     },
+     {
+      "t": "grass seed for a garden",
+      "g": "inside",
+      "e": {
+       "edge": "takes-edge-for-inside"
+      }
+     },
+     {
+      "t": "glass for a picture",
+      "g": "inside",
+      "e": {
+       "edge": "takes-edge-for-inside"
+      }
+     },
+     {
+      "t": "cloth for a tablecloth",
+      "g": "inside",
+      "e": {
+       "edge": "takes-edge-for-inside"
+      }
+     },
+     {
+      "t": "a new pane for a window",
+      "g": "inside",
+      "e": {
+       "edge": "takes-edge-for-inside"
+      }
+     },
+     {
+      "t": "mowing a whole field",
+      "g": "inside",
+      "e": {
+       "edge": "takes-edge-for-inside"
+      }
+     },
+     {
+      "t": "paper to make a poster",
+      "g": "inside",
+      "e": {
+       "edge": "takes-edge-for-inside"
+      }
+     },
+     {
+      "t": "carpet for a room",
+      "g": "inside",
+      "e": {
+       "edge": "takes-edge-for-inside"
+      }
+     },
+     {
+      "t": "wool to knit a blanket",
+      "g": "inside",
+      "e": {
+       "edge": "takes-edge-for-inside"
+      }
+     },
+     {
+      "t": "tiles for a kitchen floor",
+      "g": "inside",
+      "e": {
+       "edge": "takes-edge-for-inside"
+      }
+     },
+     {
+      "t": "paint for a box lid",
+      "g": "inside",
+      "e": {
+       "edge": "takes-edge-for-inside"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "every-side-then-string",
+   "can": "measure",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "a house: a square with a pointed roof on it, the roof just as wide as the square",
+      "n": "five",
+      "m": "the line between square and roof, if you drew one, is inside and does not count"
+     },
+     {
+      "d": "a fat letter L",
+      "n": "six",
+      "m": "the two short sides in the bend are easy to miss"
+     },
+     {
+      "d": "a fat arrow: a triangle on a straight shaft",
+      "n": "seven",
+      "m": "the two short steps under the arrow head are easy to miss"
+     }
+    ]
+   },
+   "materials": "a large sheet of paper | a ruler, centimeters or inches, the same for all sides | string | tape",
+   "setup": "you draw with the ruler, each side at least as long as a finger: {d}",
+   "ask": "ask: how long is the way around? measure, and say how you make sure you have every side | then check with string: lay it on the line all the way around, tape it at the corners, cut or pinch it, and measure it | it has {n} sides | good to know: {m} | the two numbers should be close; string is less exact",
+   "watch": [
+    {
+     "see": "marks a start or ticks off each side",
+     "means": "has a way to miss none",
+     "next": "ask: would the total change if you started at another corner?"
+    },
+    {
+     "see": "has fewer than {n} numbers",
+     "means": "may have missed a short side",
+     "next": "walk around with a finger and touch the number for each side"
+    },
+    {
+     "see": "string and sum differ by a little",
+     "means": "normal: string stretches and cuts the corners",
+     "next": "ask: which one do you trust more, and why?"
+    },
+    {
+     "see": "wants to multiply two sides",
+     "means": "may think of area",
+     "next": "ask: which of these is the edge? show me with a finger"
+    }
+   ],
+   "safety": "string never around a neck; put it away after | blunt scissors, used sitting down"
+  },
+  {
+   "id": "one-fence-many-gardens",
+   "can": "same-fence",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "12",
+      "r": "1 by 5, 2 by 4, 3 by 3",
+      "a": "5, 8 and 9"
+     },
+     {
+      "p": "16",
+      "r": "1 by 7, 2 by 6, 3 by 5, 4 by 4",
+      "a": "7, 12, 15 and 16"
+     },
+     {
+      "p": "20",
+      "r": "1 by 9, 2 by 8, 3 by 7, 4 by 6, 5 by 5",
+      "a": "9, 16, 21, 24 and 25"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil",
+   "setup": "say: you have {p} pieces of fence, each as long as one side of a square; use all of them for a garden with four square corners",
+   "ask": "child draws a garden on the lines, then others with the same fence | ask: do they all have the same room inside? which one has the most? which the least? | then: how do you know you have found them all? | answer: {r}; squares inside, in the same order: {a}",
+   "watch": [
+    {
+     "see": "finds that the closer to a square, the more room",
+     "means": "sees how the two are linked",
+     "next": "ask: what if you wanted as little room as possible?"
+    },
+    {
+     "see": "expects the same room each time, because the fence is the same",
+     "means": "very common",
+     "next": "count the squares in the thinnest and in the fattest one"
+    },
+    {
+     "see": "makes a garden with a side as long as half the fence or more",
+     "means": "the two long sides alone use it up",
+     "next": "count the fence pieces: how many are left for the short sides?"
+    },
+    {
+     "see": "counts fence pieces by the squares along the edge",
+     "means": "corner squares need two pieces",
+     "next": "draw each fence piece as a thick line"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  },
+  {
+   "id": "take-a-bite",
+   "can": "bite",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "bite": "a piece 3 long and 2 wide out of one corner",
+      "ans": "still 40: the two new sides are as long as the two bits that went away"
+     },
+     {
+      "bite": "a piece 3 wide and 2 deep out of the middle of a long side",
+      "ans": "44: the bottom of the bite replaces what went away, and its two sides, 2 and 2, are new"
+     },
+     {
+      "bite": "a strip 2 wide off one whole end, so that 10 by 8 is left",
+      "ans": "36: a rectangle again, only shorter"
+     }
+    ]
+   },
+   "materials": "paper rectangle 12 centimeters by 8 centimeters | ruler | scissors | pencil",
+   "setup": "child measures the way around: 40 centimeters | then draw where the bite goes: {bite}, in centimeters | nothing cut yet",
+   "ask": "ask: when this is gone, will the way around be shorter, the same or longer? | guess first, then cut and measure every side | ask: why? and what about the space inside? | answer: {ans} | the space inside always gets smaller",
+   "watch": [
+    {
+     "see": "guesses shorter, because paper is gone",
+     "means": "the first guess of nearly everyone; right only for the strip",
+     "next": "lay the cut-off piece back: which edges went, which came?"
+    },
+    {
+     "see": "explains which edges went and which came",
+     "means": "may keep edge and space apart",
+     "next": "ask: can you cut so that the way around gets very long?"
+    },
+    {
+     "see": "measures but leaves out the new sides",
+     "means": "easy to miss",
+     "next": "go around with a finger, start at a marked corner"
+    },
+    {
+     "see": "is a few millimeters off",
+     "means": "cutting and measuring are never exact",
+     "next": "round to whole centimeters"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down | small paper squares: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "choosing perimeter or area in number stories": "later lessons on area and perimeter"
+ },
+ "sources": [
+  "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=57309&section=3",
+  "https://par.nsf.gov/servlets/purl/10122861"
+ ]
+}

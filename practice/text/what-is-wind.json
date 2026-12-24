@@ -1,0 +1,174 @@
+{
+ "title": "What wind is",
+ "intro": "Wind is moving air, and air is all around us though we cannot see it. We can see, hear and feel what wind does: a light wind moves leaves, a strong wind can move bigger things, and its direction can change.",
+ "errors": {
+  "big-so-it-moves": {
+   "means": "Your child may think big things are easy to move, or may have seen a bus drive or a tree sway.",
+   "next": "Lift a tissue and a book, then blow on each."
+  },
+  "small-so-it-moves": {
+   "means": "Your child may be going by size and not by weight.",
+   "next": "Put a key beside a leaf and blow on both."
+  }
+ },
+ "tasks": {
+  "blow-away": {
+   "title": "What could blow away",
+   "about": "This checks whether your child can pick the light thing that a gust of wind could carry off."
+  },
+  "no-hands": {
+   "title": "Move it without touching",
+   "materials": "You need {light} and {fan}.",
+   "setup": "Put {light} on a table or a smooth floor. Mark a finish line.",
+   "say": "\"Get it over the line. No touching, and no mouth.\" Then ask, \"What pushed it? Did nothing touch it, or did something?\" For you: moving air, which is wind.",
+   "watch": [
+    {
+     "see": "Says air or wind pushed it.",
+     "means": "Your child may know that wind is moving air.",
+     "next": "Ask, \"Can you make a gentle wind? A strong one?\""
+    },
+    {
+     "see": "Says {fan} pushed it.",
+     "means": "That is half the story.",
+     "next": "Ask, \"Did it touch? What is between them?\""
+    },
+    {
+     "see": "Says \"I did it.\"",
+     "means": "That is true.",
+     "next": "Ask, \"How did your push get across?\""
+    },
+    {
+     "see": "Fans hard with no aim.",
+     "means": "Your child is finding out.",
+     "next": "Try slow and low."
+    }
+   ],
+   "safety": "Fan away from faces. Tissue and scraps are not for a child who mouths things."
+  },
+  "catch-some-air": {
+   "title": "Catch some air",
+   "materials": "You need {bag}.",
+   "setup": "Stay {where}. Open the bag wide, sweep it through the air and close the top with your hands.",
+   "say": "\"What is in there? Press it.\" Then let it out near your child's hand and ask, \"What do you feel?\" For you: it is air, and when it rushes out it is a tiny wind.",
+   "watch": [
+    {
+     "see": "Says there is air in it.",
+     "means": "Your child may know air is there, though it cannot be seen.",
+     "next": "Ask, \"Is there air in this cup? Under the bed?\""
+    },
+    {
+     "see": "Says nothing is in it.",
+     "means": "It looks empty, and this answer is common.",
+     "next": "Press again and ask, \"What is pushing back?\""
+    },
+    {
+     "see": "Says there is wind in it.",
+     "means": "That is close: wind is air on the move.",
+     "next": "Hold still and ask, \"Is it moving now?\""
+    },
+    {
+     "see": "Swings the bag about.",
+     "means": "That is fun.",
+     "next": "Ask, \"What makes it puff up?\""
+    }
+   ],
+   "safety": "Use paper bags only, with no plastic bags. Put nothing over a head or face."
+  },
+  "be-the-tree": {
+   "title": "Be the tree",
+   "materials": "A scarf, if you need it.",
+   "setup": "Stand with space around you.",
+   "say": "\"{be}. No wind. A light wind. A strong wind. No wind again.\" Then look out at {look}, or whatever is there, and ask, \"Which one is it now? How can you tell?\"",
+   "watch": [
+    {
+     "see": "Shows three strengths and matches today.",
+     "means": "Your child may read how strong the wind is from what it moves.",
+     "next": "Ask, \"What would a strong wind move that this one cannot?\""
+    },
+    {
+     "see": "Shows only strong.",
+     "means": "Strong is the exciting one.",
+     "next": "Ask for a wind so small that only a leaf would know."
+    },
+    {
+     "see": "Says there is no wind because nothing big moves.",
+     "means": "A light wind has small signs.",
+     "next": "Look for one trembling leaf, or feel with a wet finger."
+    },
+    {
+     "see": "Makes the sound of wind.",
+     "means": "Sound is a true sign too.",
+     "next": "Listen for it outside."
+    }
+   ],
+   "safety": "Clear floor space. Hold a scarf, and never put it around the neck. Stay indoors in a storm. At a window, keep it closed or guarded, with no climbing.",
+   "values": {
+    "be a tree with your arms": "Be a tree with your arms",
+    "be a flag": "Be a flag",
+    "move a scarf in your hand": "Move a scarf in your hand"
+   }
+  },
+  "which-way": {
+   "title": "Which way it goes",
+   "materials": "You need {tell}.",
+   "setup": "Pick a breezy day and begin in the open. Hold up a ribbon or tissue by one end, or let dry grass fall.",
+   "say": "\"Which way is the air going? Point.\" Then ask, \"Where is it coming from? Turn until you feel it on your nose.\" For you: the ribbon, tissue or grass goes the way the air goes, and the air comes from the other side. Then try it {place}.",
+   "watch": [
+    {
+     "see": "Points to both sides correctly.",
+     "means": "Your child may know that wind comes from somewhere and goes somewhere.",
+     "next": "Ask, \"Which way would a lost hat go?\""
+    },
+    {
+     "see": "Mixes up from and to.",
+     "means": "The words are hard.",
+     "next": "Walk with the wind, then against it, and ask which is easier."
+    },
+    {
+     "see": "Finds it different in another place.",
+     "means": "Walls turn the wind, and this is good noticing.",
+     "next": "Ask what might be in its way."
+    },
+    {
+     "see": "There is no wind.",
+     "means": "That is a fine result.",
+     "next": "Make some with cardboard, and try again another day."
+    }
+   ],
+   "safety": "A ribbon is a string that can go around a neck, so keep it yourself after. Hold hands near streets, and do not run after things that blow away. No tasting the grass, and wash hands. Keep away from parked cars and driveways."
+  },
+  "soft-puff-big-puff": {
+   "title": "Small puff, big puff",
+   "materials": "You need {a}, {b}, {c} and a big piece of cardboard.",
+   "setup": "Put {a}, {b} and {c} in a row on a smooth floor.",
+   "say": "\"Which will move with a small puff of breath? Which needs more? Which will stay whatever we do?\" Guess, then test. For you: likely {a} goes with a puff, {c} stays, and {b} is the one to find out. What you see is the answer.",
+   "watch": [
+    {
+     "see": "Guesses by weight or shape, then tests.",
+     "means": "Your child may see that light, wide things catch the wind.",
+     "next": "Ask your child to choose one more thing to test."
+    },
+    {
+     "see": "Guesses that the biggest goes first.",
+     "means": "Big may seem easy to push.",
+     "next": "Lift each one and ask, \"Which feels light?\""
+    },
+    {
+     "see": "Is surprised and tries again.",
+     "means": "Your child is learning from the test.",
+     "next": "Ask, \"What does that one have that this one does not?\""
+    },
+    {
+     "see": "Wants to blow everything.",
+     "means": "Let your child do it.",
+     "next": "Make two piles: moved and did not move."
+    }
+   ],
+   "safety": "One or two puffs at a time, and stop if dizzy. Fan away from faces. Small things are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "gust": "A big gust of wind comes along. Which one could it carry away? Tap it.",
+  "gust.why": "Light things that catch the air can blow away. Heavy things stay. Things fixed in the ground stay too."
+ }
+}

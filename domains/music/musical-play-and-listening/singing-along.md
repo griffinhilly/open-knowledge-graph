@@ -26,25 +26,35 @@ status: draft
 Singing along with music is one of the first ways children make music. Your voice is an instrument you always carry with you. Singing together with others helps you learn to match pitches, follow a melody, and feel the rhythm of words.
 
 ## How It's Best Learned
-Sing simple, repetitive songs together as a group, starting with songs children already know. Encourage children to join in even if they only know some words. Use hand motions or gestures that go with the song to help children remember the lyrics and melody.
+1. Join your child. Listen for a hum or a song, and come in softly on your child's note, at your child's speed.
+2. Sing a short song that repeats, slowly. Your child comes in when ready, with a move, a hum or the last word. Moves such as tapping feet help before the words are there.
+3. Sing a known song on moo or la, or hum the start and ask which song it is.
+4. For a new song, sing one short line four or five times with the same tune, and again later in the day.
+5. Later, put your own words to a tune your child knows.
+
+Young children's voices often sit a bit higher than an adult man's. If your child does not join, start higher or let your child start. A child who only listens is learning the song, so keep singing and do not ask. Go on past wrong words or notes without correcting.
+
+In a bath, stay within arm's reach the whole time. Keep the floor clear when moving.
 
 ## Common Misconceptions
-- Thinking you have to have a "good voice" to sing; every child can sing and benefit from singing.
-- Believing singing must be perfectly in tune to count; approximate pitch matching is a normal first step.
-- Assuming singing is only for performing; singing together is mainly about sharing an experience.
+- Your child sings on one note. The words and beat are there, and the tune often comes later. Show the ups and downs with a hand.
+- Your child mixes up words. Sing on, because the right words come from hearing them.
+- Your child stops when you join in. They may want to sing alone, so listen.
+- Your child will not sing with others. Singing in the bath or to a toy counts, so do not make your child perform.
+- You think you cannot sing and should not. Sing anyway, because your child does not need a trained voice.
 
 ## Questions
 
 ```yaml
 - question: "What does 'singing along' mean?"
   type: multiple-choice
-  options: ["Singing by yourself in silence", "Singing with a song that is playing, trying to match it", "Not singing at all", "Singing a completely different song"]
+  options: ["Singing by yourself in silence", "Joining in with a song that someone sings or plays", "Not singing at all", "Singing a completely different song from everyone"]
   answer: 1
-  explanation: "Singing along means singing with a song while it is playing. You try to match the words, melody, and rhythm of the song."
+  explanation: "It means joining in with a song that someone sings or plays. You can sing all of it or one word, or only hum."
 
 - question: "What is one good thing about singing along with a song?"
   type: multiple-choice
-  options: ["It makes the song stop", "It helps you learn the song and have fun at the same time", "It makes the song quieter", "There is nothing good about it"]
+  options: ["It makes the song stop", "It helps you learn the song and have fun", "It makes the song quieter", "There is nothing good about it at all"]
   answer: 1
   explanation: "Singing along helps you learn words and melodies while you enjoy the music. It is fun, social, and educational at the same time!"
 
@@ -60,20 +70,20 @@ Sing simple, repetitive songs together as a group, starting with songs children 
 
 - question: "Sing along with a familiar song. Tell me how it felt to sing with the music."
   type: short-answer
-  answer: "Example: 'It felt fun and I liked hearing my voice with the song. I felt like I was part of the music.'"
-  explanation: "Good answers mention positive feelings like joy, connection, fun, or a sense of participation in the music."
+  answer: "Example: 'It was fun when we got to the loud part.'"
+  explanation: "Any answer is fine, including I did not like it, or no answer. There is no right feeling about singing."
 
 ```
 
 ## Explainer
 
-**Singing along** means singing with a song while it is playing. You hear the song, and you sing the words and melody at the same time. It is one of the most joyful and natural ways to participate in music! When people sing together, something magical happens.
+**Singing along** means joining in with a song that somebody sings or plays. You can sing all of it or one word, or only hum. Many people enjoy doing it together.
 
 **When you sing along with a song, you are joining in with the music.** You are not just listening anymore—you are making sounds and becoming part of the music. Your voice blends with the recording or with other people singing. You feel the rhythm in your body and in your voice. You become a musician, even if you do not think of yourself as one!
 
 **Singing along helps you learn songs.** Each time you sing along with a song, you practice the words and the melody. Your voice learns the pitch. Your mouth learns the words. Your brain stores the tune. After you sing along with a song many times, you start to know it. You can sing parts of it without the recording. The song becomes part of you!
 
-**There is no such thing as singing "perfectly" when you sing along.** You might forget a word and make something up. You might not hit every note exactly right. You might go slightly off-pitch. That is okay! Singing along is not about being perfect. It is about participating, enjoying, and learning. Everyone does it—even professional singers sing along with songs they love!
+**You may forget a word and make one up, or miss a note.** That is ok, so go on singing. Singing in tune takes years to grow.
 
-**Singing along is how humans have participated in music for thousands of years.** In churches, synagogues, and mosques, people sing along with prayers and hymns. At concerts, fans sing along with their favorite artists. In homes all over the world, families sing songs together. When you sing along, you are part of a huge human tradition of making music together. Do not worry about being perfect. Just open your mouth and sing! The joy is in the participation, not the perfection.
+**People have sung together for a very long time.** Families sing at home, friends sing on trips, and crowds sing at concerts and games. Join in when you like, as loud or as soft as you like.
 

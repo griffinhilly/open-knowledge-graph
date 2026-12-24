@@ -1,0 +1,11 @@
+{
+ "id": "fossils-as-evidence",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Heavy animals sank deeper\", \"Lower layers are older, and life has changed\", \"Fossils change shape under weight\", \"Scientists sorted them that way\"]",
+   "new": "  options: [\"Heavy animals sank deeper\", \"Lower is older, and life changed\", \"Fossils change shape under weight\", \"Scientists sorted them that way\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

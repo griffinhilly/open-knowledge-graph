@@ -1,0 +1,126 @@
+{
+ "title": "Small plans before a picture",
+ "intro": "Your child is learning to make small, quick plans of where the big shapes sit and what is dark or light, and to compare several before choosing.",
+ "errors": {},
+ "tasks": {
+  "a-window-to-choose-with": {
+   "title": "A window to choose with",
+   "materials": "You need stiff paper, scissors, a pencil and a sheet with four boxes, each as big as a matchbox.",
+   "setup": "Cut a window as big as a matchbox into the stiff paper.",
+   "say": "Your child looks at {view} through the window: near the eye, then far from it, upright and sideways. They choose four frames that are as different as can be. Give one minute for each box, with only the big shapes. Ask, \"What did you cut off? What became important?\" Then ask, \"Which one would you make big, and why?\" Any choice is right.",
+   "watch": [
+    {
+     "see": "Makes four that are really different.",
+     "means": "Your child is using the frame to choose.",
+     "next": "Ask, \"What is in the middle of each?\""
+    },
+    {
+     "see": "Shows the same thing in the middle of all four.",
+     "means": "That is a common habit.",
+     "next": "Say, \"Now one where it touches the edge.\""
+    },
+    {
+     "see": "Draws small things in detail.",
+     "means": "The box is a plan, not the picture.",
+     "next": "Use a thick, blunt pencil and a clock."
+    },
+    {
+     "see": "Cannot choose.",
+     "means": "All four may do something.",
+     "next": "Ask, \"Which one would make somebody ask a question?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Small pieces are a choking risk for a child under 3 or one who mouths things. Keep the window closed or guarded, with no climbing. Never look at the sun.",
+   "values": {
+    "a corner of the kitchen, nothing cooking": "a corner of the kitchen while nothing is cooking"
+   }
+  },
+  "three-kinds-of-gray": {
+   "title": "Three kinds of gray",
+   "materials": "You need {things}, a lamp or a window at the side, a soft pencil and small boxes on paper, as big as a matchbox.",
+   "setup": "Set up {things} close together with light from one side.",
+   "say": "Say, \"Nearly shut your eyes until the small things vanish. What is left? Big dark, big light, something in between.\" In one minute your child fills a box with only these three, with no outlines and no patterns. Then they make two more, each from another seat. You look at the boxes and guess from which seat each was drawn. Ask, \"Which box can be read from across the room?\"",
+   "watch": [
+    {
+     "see": "Makes three clear zones with no details.",
+     "means": "Your child sees big shapes.",
+     "next": "Ask, \"Where do the lightest and the darkest touch?\""
+    },
+    {
+     "see": "Begins with an outline and a handle.",
+     "means": "Your child is drawing things, not light and dark.",
+     "next": "Turn the pencil on its side. Lines are hard then."
+    },
+    {
+     "see": "Turns everything the same gray.",
+     "means": "The ends are missing.",
+     "next": "Leave one zone paper-white and make one as dark as it goes."
+    },
+    {
+     "see": "Says it does not look like the things.",
+     "means": "It need not.",
+     "next": "Say, \"It is a map, not a portrait.\""
+    }
+   ],
+   "safety": "Use a flashlight or a cool LED lamp, never into eyes. Keep the cord where nobody trips. No candles. Pencils and pens point down when walking about. Small pieces are a choking risk for a child under 3 or one who mouths things."
+  },
+  "move-the-same-three": {
+   "title": "Move the same three",
+   "materials": "You need {things}, paper with four small boxes and a pencil.",
+   "setup": "Put plastic or sturdy things on the table. The paper is the frame.",
+   "say": "Your child arranges {things} in four ways and makes a one-minute plan of each. Try all in a row, one alone and two together, one in front of another, and all far over to one side. Ask for each, \"Is it calm or lively? Crowded or empty? What do you look at first?\" Show the four to somebody and ask, \"What do you look at first?\" Your child picks one and says what it does.",
+   "watch": [
+    {
+     "see": "Says what a plan does, not only that it is nice.",
+     "means": "Your child is reading an arrangement.",
+     "next": "Ask, \"What would happen if you turned the paper?\""
+    },
+    {
+     "see": "Sees the other person look somewhere else first.",
+     "means": "People differ.",
+     "next": "Ask, \"What pulled them: size, dark, or being alone?\""
+    },
+    {
+     "see": "Makes all four as rows.",
+     "means": "That is a tidy habit.",
+     "next": "Say, \"Now one where they hide each other.\""
+    },
+    {
+     "see": "Says the one in the middle is wrong.",
+     "means": "Your child has heard a rule.",
+     "next": "Say, \"Many good pictures have it in the middle. What does it do here?\""
+    }
+   ],
+   "safety": "A grown-up sets down heavy and breakable things. Pencils and pens point down when walking about. Small pieces are a choking risk for a child under 3 or one who mouths things."
+  },
+  "change-the-plan": {
+   "title": "Change the plan",
+   "materials": "You need paper with small boxes and a pencil.",
+   "setup": "Draw a quick plan: {plan}. Rough is fine.",
+   "say": "Say, \"There is nothing wrong with it. But now we want something else: {wish}.\" Your child makes three small plans that try it, in three different ways. If needed, offer one way: {way}. Show all to somebody without a word of help and ask, \"In which one does it work?\" Ask your child, \"What did you change, and what did that do?\"",
+   "watch": [
+    {
+     "see": "Brings three different ideas.",
+     "means": "Your child is using size, place, dark and empty space.",
+     "next": "Ask, \"Which change was the smallest one that worked?\""
+    },
+    {
+     "see": "Changes the story and adds things.",
+     "means": "That is also an answer.",
+     "next": "Ask, \"Can you do it with only what was there?\""
+    },
+    {
+     "see": "Stays with the first idea.",
+     "means": "It may be a good one.",
+     "next": "Say, \"Keep it, and now try the opposite of it.\""
+    },
+    {
+     "see": "Asks what is right.",
+     "means": "Your child may expect a rule.",
+     "next": "Say, \"Test it on somebody.\""
+    }
+   ],
+   "safety": "Pencils and pens point down when walking about."
+  }
+ }
+}

@@ -1,0 +1,707 @@
+{
+ "topic": "true-and-false-statements",
+ "understand": {
+  "claim": "a statement claims something; the claim is either true or false",
+  "wrong": "a false statement is a statement",
+  "unknown": "a statement can be true or false though nobody knows yet which",
+  "when": "sentences with here, now, this or I need a place, a time or a person before they are true or false",
+  "taste": "a sentence about taste has no answer that holds for everyone; logic leaves it aside, though in language lessons it may be called a statement"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells true statements, false statements and other sentences apart"
+  },
+  "check": {
+   "claim": "recognize",
+   "does": "tells claims that can be checked from matters of taste"
+  },
+  "change": {
+   "claim": "explain",
+   "does": "says why a statement is false and mends it with one word"
+  },
+  "fix": {
+   "claim": "transfer",
+   "does": "makes a sentence say when and where, so that its truth stays"
+  },
+  "unknown": {
+   "claim": "explain",
+   "does": "sees that not knowing is not the same as neither"
+  }
+ },
+ "errors": {
+  "false-is-no-statement": {
+   "looks": "says that a false statement is no statement",
+   "suggests": "may use statement for something right",
+   "next": "ask: does it claim something? can you say: that is wrong? then it is one"
+  },
+  "takes-false-for-true": {
+   "looks": "takes a false statement for a true one",
+   "suggests": "may have read quickly",
+   "next": "read it again: check it with an example"
+  },
+  "takes-true-for-false": {
+   "looks": "takes a true statement for a false one",
+   "suggests": "may have read quickly, or may not know the fact",
+   "next": "ask: how could you check it?"
+  },
+  "does-not-see-the-claim": {
+   "looks": "says that a true statement is none",
+   "suggests": "may think that a plain fact claims nothing, or may go by the mark at the end",
+   "next": "put \"It is true that\" in front: does it make a sentence? then it is a statement"
+  },
+  "answers-instead": {
+   "looks": "gives true or false for a question, an order or a cheer",
+   "suggests": "may answer the question, or judge what is asked for",
+   "next": "put in front: it is true that; does it make a sentence?"
+  },
+  "false-cannot-be-checked": {
+   "looks": "says taste for a claim that is plainly wrong",
+   "suggests": "may think that only true things can be checked",
+   "next": "ask: how did you find out that it is wrong? so you checked it"
+  },
+  "goes-by-a-word-of-taste": {
+   "looks": "says taste because of a word such as likes, scared, heaviest or more",
+   "suggests": "may go by one word",
+   "next": "ask: how could we find out? weighing, counting or asking settles it"
+  },
+  "own-taste-as-fact": {
+   "looks": "says that a matter of taste can be checked",
+   "suggests": "may feel sure of it",
+   "next": "ask: can two people who know everything about it still disagree?"
+  },
+  "wrong-group": {
+   "looks": "puts it in the wrong group, with no known pattern",
+   "suggests": "may be a slip or a guess",
+   "next": "ask: what made you choose that one?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "true-false-or-neither",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "kind-of-sentence",
+    "groups": {
+     "true": "a true statement",
+     "false": "a false statement",
+     "none": "not a statement"
+    },
+    "items": [
+     {
+      "t": "Ice is frozen water.",
+      "g": "true",
+      "e": {
+       "none": "does-not-see-the-claim",
+       "false": "takes-true-for-false"
+      }
+     },
+     {
+      "t": "A week has seven days.",
+      "g": "true",
+      "e": {
+       "none": "does-not-see-the-claim",
+       "false": "takes-true-for-false"
+      }
+     },
+     {
+      "t": "10 is less than 12!",
+      "g": "true",
+      "e": {
+       "none": "does-not-see-the-claim",
+       "false": "takes-true-for-false"
+      }
+     },
+     {
+      "t": "Every triangle has three sides.",
+      "g": "true",
+      "e": {
+       "none": "does-not-see-the-claim",
+       "false": "takes-true-for-false"
+      }
+     },
+     {
+      "t": "The word cat has three letters.",
+      "g": "true",
+      "e": {
+       "none": "does-not-see-the-claim",
+       "false": "takes-true-for-false"
+      }
+     },
+     {
+      "t": "6 + 3 = 9.",
+      "g": "true",
+      "e": {
+       "none": "does-not-see-the-claim",
+       "false": "takes-true-for-false"
+      }
+     },
+     {
+      "t": "Half of 10 is 5.",
+      "g": "true",
+      "e": {
+       "none": "does-not-see-the-claim",
+       "false": "takes-true-for-false"
+      }
+     },
+     {
+      "t": "January is the first month of the year.",
+      "g": "true",
+      "e": {
+       "none": "does-not-see-the-claim",
+       "false": "takes-true-for-false"
+      }
+     },
+     {
+      "t": "Zero is less than one!",
+      "g": "true",
+      "e": {
+       "none": "does-not-see-the-claim",
+       "false": "takes-true-for-false"
+      }
+     },
+     {
+      "t": "A week has ten days.",
+      "g": "false",
+      "e": {
+       "none": "false-is-no-statement",
+       "true": "takes-false-for-true"
+      }
+     },
+     {
+      "t": "2 + 2 = 5.",
+      "g": "false",
+      "e": {
+       "none": "false-is-no-statement",
+       "true": "takes-false-for-true"
+      }
+     },
+     {
+      "t": "Every square has three corners.",
+      "g": "false",
+      "e": {
+       "none": "false-is-no-statement",
+       "true": "takes-false-for-true"
+      }
+     },
+     {
+      "t": "12 is less than 10!",
+      "g": "false",
+      "e": {
+       "none": "false-is-no-statement",
+       "true": "takes-false-for-true"
+      }
+     },
+     {
+      "t": "The word dog has five letters.",
+      "g": "false",
+      "e": {
+       "none": "false-is-no-statement",
+       "true": "takes-false-for-true"
+      }
+     },
+     {
+      "t": "The sun is cold.",
+      "g": "false",
+      "e": {
+       "none": "false-is-no-statement",
+       "true": "takes-false-for-true"
+      }
+     },
+     {
+      "t": "The moon is made of wood!",
+      "g": "false",
+      "e": {
+       "none": "false-is-no-statement",
+       "true": "takes-false-for-true"
+      }
+     },
+     {
+      "t": "May is the month right after March.",
+      "g": "false",
+      "e": {
+       "none": "false-is-no-statement",
+       "true": "takes-false-for-true"
+      }
+     },
+     {
+      "t": "Half of 8 is 6.",
+      "g": "false",
+      "e": {
+       "none": "false-is-no-statement",
+       "true": "takes-false-for-true"
+      }
+     },
+     {
+      "t": "What time is it?",
+      "g": "none",
+      "e": {
+       "true": "answers-instead",
+       "false": "answers-instead"
+      }
+     },
+     {
+      "t": "Please close the door.",
+      "g": "none",
+      "e": {
+       "true": "answers-instead",
+       "false": "answers-instead"
+      }
+     },
+     {
+      "t": "Is 7 more than 3?",
+      "g": "none",
+      "e": {
+       "true": "answers-instead",
+       "false": "answers-instead"
+      }
+     },
+     {
+      "t": "Count to ten.",
+      "g": "none",
+      "e": {
+       "true": "answers-instead",
+       "false": "answers-instead"
+      }
+     },
+     {
+      "t": "Hooray!",
+      "g": "none",
+      "e": {
+       "true": "answers-instead",
+       "false": "answers-instead"
+      }
+     },
+     {
+      "t": "How many days does a week have?",
+      "g": "none",
+      "e": {
+       "true": "answers-instead",
+       "false": "answers-instead"
+      }
+     },
+     {
+      "t": "Write 2 + 2 = 4 on the board.",
+      "g": "none",
+      "e": {
+       "true": "answers-instead",
+       "false": "answers-instead"
+      }
+     },
+     {
+      "t": "Look at the moon.",
+      "g": "none",
+      "e": {
+       "true": "answers-instead",
+       "false": "answers-instead"
+      }
+     },
+     {
+      "t": "Good morning!",
+      "g": "none",
+      "e": {
+       "true": "answers-instead",
+       "false": "answers-instead"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "check-it-or-taste",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "can-check",
+    "groups": {
+     "check": "it can be checked",
+     "taste": "it depends on taste"
+    },
+    "items": [
+     {
+      "t": "The blue book has 200 pages.",
+      "g": "check",
+      "e": {
+       "taste": "wrong-group"
+      }
+     },
+     {
+      "t": "Mia says that she likes soup best.",
+      "g": "check",
+      "e": {
+       "taste": "goes-by-a-word-of-taste"
+      }
+     },
+     {
+      "t": "Cats have six legs.",
+      "g": "check",
+      "e": {
+       "taste": "false-cannot-be-checked"
+      }
+     },
+     {
+      "t": "This room has two windows.",
+      "g": "check",
+      "e": {
+       "taste": "wrong-group"
+      }
+     },
+     {
+      "t": "It rained here yesterday.",
+      "g": "check",
+      "e": {
+       "taste": "wrong-group"
+      }
+     },
+     {
+      "t": "The red box is the heaviest of the three.",
+      "g": "check",
+      "e": {
+       "taste": "goes-by-a-word-of-taste"
+      }
+     },
+     {
+      "t": "10 is the largest number there is.",
+      "g": "check",
+      "e": {
+       "taste": "false-cannot-be-checked"
+      }
+     },
+     {
+      "t": "Some people are scared of spiders.",
+      "g": "check",
+      "e": {
+       "taste": "goes-by-a-word-of-taste"
+      }
+     },
+     {
+      "t": "The movie lasts two hours.",
+      "g": "check",
+      "e": {
+       "taste": "wrong-group"
+      }
+     },
+     {
+      "t": "More people here chose tea than milk.",
+      "g": "check",
+      "e": {
+       "taste": "goes-by-a-word-of-taste"
+      }
+     },
+     {
+      "t": "The moon is larger than the earth.",
+      "g": "check",
+      "e": {
+       "taste": "false-cannot-be-checked"
+      }
+     },
+     {
+      "t": "The bus came at noon.",
+      "g": "check",
+      "e": {
+       "taste": "wrong-group"
+      }
+     },
+     {
+      "t": "Soup tastes better than salad.",
+      "g": "taste",
+      "e": {
+       "check": "own-taste-as-fact"
+      }
+     },
+     {
+      "t": "Blue is a prettier color than red.",
+      "g": "taste",
+      "e": {
+       "check": "own-taste-as-fact"
+      }
+     },
+     {
+      "t": "Spiders are ugly.",
+      "g": "taste",
+      "e": {
+       "check": "own-taste-as-fact"
+      }
+     },
+     {
+      "t": "The movie is boring.",
+      "g": "taste",
+      "e": {
+       "check": "own-taste-as-fact"
+      }
+     },
+     {
+      "t": "Winter is the best season.",
+      "g": "taste",
+      "e": {
+       "check": "own-taste-as-fact"
+      }
+     },
+     {
+      "t": "This song is too slow.",
+      "g": "taste",
+      "e": {
+       "check": "own-taste-as-fact"
+      }
+     },
+     {
+      "t": "Math is more fun than art.",
+      "g": "taste",
+      "e": {
+       "check": "own-taste-as-fact"
+      }
+     },
+     {
+      "t": "The red box looks nicer than the blue one.",
+      "g": "taste",
+      "e": {
+       "check": "own-taste-as-fact"
+      }
+     },
+     {
+      "t": "Two hours is a long time for a movie.",
+      "g": "taste",
+      "e": {
+       "check": "own-taste-as-fact"
+      }
+     },
+     {
+      "t": "Cats make better pets than dogs.",
+      "g": "taste",
+      "e": {
+       "check": "own-taste-as-fact"
+      }
+     },
+     {
+      "t": "Soccer is the most exciting sport.",
+      "g": "taste",
+      "e": {
+       "check": "own-taste-as-fact"
+      }
+     },
+     {
+      "t": "That joke is funny.",
+      "g": "taste",
+      "e": {
+       "check": "own-taste-as-fact"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "one-word-makes-it-true",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "All birds can fly.",
+      "a": "false: penguins and ostriches are birds and cannot fly",
+      "m": "Some birds can fly."
+     },
+     {
+      "s": "All odd numbers end in 5.",
+      "a": "false: 7 is odd",
+      "m": "Some odd numbers end in 5."
+     },
+     {
+      "s": "Every square has three corners.",
+      "a": "false: count them, four",
+      "m": "Every square has four corners."
+     },
+     {
+      "s": "All months have 31 days.",
+      "a": "false: April has 30",
+      "m": "Some months have 31 days."
+     },
+     {
+      "s": "Winter comes right after spring.",
+      "a": "false: summer comes right after spring",
+      "m": "Winter comes right before spring."
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "write the sentence: {s}",
+   "ask": "ask: true or false? how can you show it? | then: can you make it true by changing one word? | answer: {a} | one way: {m} | other ways count too, if the new sentence is true",
+   "watch": [
+    {
+     "see": "gives an example that breaks the claim, then mends it",
+     "means": "one example is enough against all, every or always",
+     "next": "ask: now make your true sentence false again with one word"
+    },
+    {
+     "see": "says false, with no example",
+     "means": "may be sure and not know how to show it",
+     "next": "ask: show me one that does not fit"
+    },
+    {
+     "see": "says true",
+     "means": "may read all as most, or may read too quickly",
+     "next": "read it again slowly, word by word; can you think of a case that does not fit?"
+    },
+    {
+     "see": "changes the whole sentence",
+     "means": "it may be true, but try the smaller change",
+     "next": "ask: which word makes it wrong?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "true-now-true-tomorrow",
+   "can": "fix",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "It is raining.",
+      "w": "it rained in our town at noon on a certain day; write the town and the date"
+     },
+     {
+      "s": "Today is Monday.",
+      "w": "write the date: a certain date was a Monday"
+     },
+     {
+      "s": "I am sitting down.",
+      "w": "write the name and the time: this person sat down at four in the afternoon on a certain day"
+     },
+     {
+      "s": "This door is open.",
+      "w": "write which door, and when"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "say this sentence: {s}",
+   "ask": "ask: is it true right now? when or where would it be false? | then: write it so that somebody who reads it next year, far away, can still tell whether it is true | one way: {w}",
+   "watch": [
+    {
+     "see": "puts in a day, a place or a name",
+     "means": "may see what the sentence left open",
+     "next": "ask: which small word did you have to replace?"
+    },
+    {
+     "see": "says only true, or false",
+     "means": "right for now",
+     "next": "ask: and if somebody in another town says the same sentence?"
+    },
+    {
+     "see": "says that it is no statement, because it changes",
+     "means": "a good thought: without a time and a place it is not settled yet",
+     "next": "say: here and now it has an answer; how can we keep that answer?"
+    },
+    {
+     "see": "writes something longer that still says today",
+     "means": "today moves along",
+     "next": "ask: which day will the reader think of?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "nobody-knows-yet",
+   "can": "unknown",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "a book that nobody here has opened today",
+      "s": "this book has more than 200 pages",
+      "h": "look at the last page",
+      "t": "book"
+     },
+     {
+      "m": "the drawer with the spoons",
+      "s": "the number of spoons in this drawer is even",
+      "h": "make pairs",
+      "t": "drawer"
+     },
+     {
+      "m": "a table, a ruler, and a string or a long strip of paper",
+      "s": "this table is more than four feet around",
+      "h": "measure all the way around",
+      "t": "table"
+     },
+     {
+      "m": "a cup and a bowl from the kitchen, water",
+      "s": "three full cups fit into this bowl",
+      "h": "pour and see",
+      "t": "bowl"
+     }
+    ]
+   },
+   "materials": "{m}",
+   "setup": "say: {s} | nobody has checked yet",
+   "ask": "ask first: is this a statement? is it true or false? do we have to know? | then find out together: {h} | answer: it was a statement all along; the checking only told us which kind",
+   "watch": [
+    {
+     "see": "says: it is one or the other, we do not know which",
+     "means": "may see the difference between not known and neither",
+     "next": "ask: can you think of a statement that nobody on earth can check today?"
+    },
+    {
+     "see": "says that it is no statement until we know",
+     "means": "may mix up knowing and being",
+     "next": "ask: did the {t} change when we checked?"
+    },
+    {
+     "see": "guesses true or false",
+     "means": "a guess is fine; the check decides",
+     "next": "ask: how sure are you? what would you bet?"
+    },
+    {
+     "see": "says maybe",
+     "means": "that tells about us, not about the {t}",
+     "next": "ask: could it be both? could it be neither?"
+    }
+   ],
+   "safety": "knives stay out of the drawer count, a grown-up looks first | string is put away after measuring, never around a neck | plastic cup and bowl; wipe up spilled water"
+  }
+ ],
+ "left_out": {
+  "and, or, not, if": "later topics",
+  "types of sentences and their marks": "exclamatory-sentences",
+  "proving an always with numbers": "odd-and-even-numbers-patterns-3rd"
+ },
+ "sources": [
+  "https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/careful-use-of-language-in-mathematics/",
+  "https://philosophy.hku.hk/think/logic/statements.php"
+ ],
+ "lines": {
+  "kind-of-sentence": "What is this: a true statement, a false statement, or no statement?",
+  "kind-of-sentence.true": "it claims something, and the claim is right",
+  "kind-of-sentence.false": "it claims something, and the claim is wrong; a false statement is still a statement",
+  "kind-of-sentence.none": "it claims nothing: it asks, tells someone to do something, or only greets or cheers",
+  "can-check": "Can this be checked, or does it depend on taste?",
+  "can-check.check": "measuring, counting, looking or asking can settle it, whether it turns out true or false",
+  "can-check.taste": "two people can see all the same facts and still answer differently"
+ }
+}

@@ -1,0 +1,485 @@
+{
+ "topic": "plant-vs-animal-cells",
+ "understand": {
+  "both": "both have a membrane, a nucleus, watery jelly and mitochondria",
+  "plant": "plant cells also have a stiff wall outside the membrane; most have one large water sac; those in green parts have green grains (chloroplasts)",
+  "green": "not every plant cell is green: roots and onions have no green grains",
+  "energy": "plants also use sugar for energy, day and night",
+  "life": "stiff walls help a plant to stand; soft cells let an animal bend and move"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells which clues decide"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains crunching, wilting and moving by cells"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "tests what water does for firm plant parts"
+  },
+  "model": {
+   "claim": "transfer",
+   "does": "shows with things at home what a wall is good for"
+  }
+ },
+ "errors": {
+  "misses-a-clue": {
+   "looks": "does not use a clue that decides",
+   "suggests": "may not know this part yet",
+   "next": "read the lesson part on walls, green grains and water sacs again"
+  },
+  "mixes-wall-and-water": {
+   "looks": "mixes up what gives hold: wall or water",
+   "suggests": "may not know the job of each part",
+   "next": "say: the wall is the box, the water sac presses from inside"
+  },
+  "thinks-a-wall-replaces-the-membrane": {
+   "looks": "says plant cells have no membrane",
+   "suggests": "may take the wall for the outside skin",
+   "next": "say: the wall is a box; the membrane is the skin just inside it"
+  },
+  "thinks-all-plant-cells-are-green": {
+   "looks": "expects green in every plant cell",
+   "suggests": "may think of leaves only",
+   "next": "ask: what color is the inside of a potato?"
+  },
+  "thinks-plants-have-bones": {
+   "looks": "looks for bones in plants",
+   "suggests": "may know hold only from bones",
+   "next": "ask: what holds a wooden chair up?"
+  },
+  "thinks-plants-only-use-light": {
+   "looks": "says plant cells free no energy from sugar",
+   "suggests": "may think that light replaces it",
+   "next": "ask: what does a plant live on at night?"
+  },
+  "thinks-shared-parts-are-special": {
+   "looks": "takes a part that both have for a mark of one",
+   "suggests": "may only remember the differences",
+   "next": "ask: could the other one live without it?"
+  },
+  "thinks-soil-is-food": {
+   "looks": "looks for ready food in soil or bones",
+   "suggests": "may think that all food comes from outside",
+   "next": "say: roots bring water and minerals; the sugar is made in the leaves"
+  }
+ },
+ "lines": {
+  "cell-clue": "you see one cell in the microscope. what does this clue tell you?",
+  "cell-clue.plant": "plant cells have a stiff wall, most have a large water sac, and those in green parts have green grains; animal cells have none of these",
+  "cell-clue.both": "plant cells and animal cells both have this, so it does not help you to decide",
+  "cell-clue.animal": "without a stiff wall a cell can bend, creep, pull or squeeze through; that is how animal cells live",
+  "cellpart-why.onion": "is it a plant cell?",
+  "cellpart-why.onion.why": "green grains are only in parts that get light; the wall is in all of them",
+  "cellpart-why.wilted": "what has changed in its cells?",
+  "cellpart-why.wilted.why": "full water sacs press against the walls and keep a leaf firm; after watering it often stands up again",
+  "cellpart-why.night": "how do its cells get energy in the dark?",
+  "cellpart-why.night.why": "plant cells have mitochondria too and use sugar all day and all night",
+  "cellpart-why.gate": "what decides what gets in and out of the cell?",
+  "cellpart-why.gate.why": "every living cell has a membrane; the wall gives hold",
+  "cellpart-why.celery": "what breaks when celery crunches?",
+  "cellpart-why.celery.why": "plants have no bones; many stiff walls together give hold",
+  "cellpart-why.stiff-muscle": "what if its cells had stiff walls?",
+  "cellpart-why.stiff-muscle.why": "a stiff wall is good for standing, not for moving",
+  "cellpart-why.root-label": "which label is wrong?",
+  "cellpart-why.root-label.why": "no light gets there, so the grains that catch light would be no use",
+  "cellpart-why.salty-potato": "what happened?",
+  "cellpart-why.salty-potato.why": "salty water draws water out through the membranes, and the cells go limp",
+  "cellpart-why.no-grains": "how do animals manage without them?",
+  "cellpart-why.no-grains.why": "plants make sugar themselves; animals take it in with their food"
+ },
+ "tasks": [
+  {
+   "id": "plant-animal-or-no-clue",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "cell-clue",
+    "groups": {
+     "plant": "a plant cell",
+     "animal": "an animal cell",
+     "both": "it could be either"
+    },
+    "items": [
+     {
+      "t": "It has a stiff wall around it.",
+      "g": "plant",
+      "e": {
+       "animal": "misses-a-clue",
+       "both": "misses-a-clue"
+      }
+     },
+     {
+      "t": "There are green grains inside.",
+      "g": "plant",
+      "e": {
+       "animal": "misses-a-clue",
+       "both": "misses-a-clue"
+      }
+     },
+     {
+      "t": "One big water sac fills most of it.",
+      "g": "plant",
+      "e": {
+       "animal": "misses-a-clue",
+       "both": "misses-a-clue"
+      }
+     },
+     {
+      "t": "It makes sugar from light.",
+      "g": "plant",
+      "e": {
+       "animal": "misses-a-clue",
+       "both": "misses-a-clue"
+      }
+     },
+     {
+      "t": "It keeps its box shape without any help.",
+      "g": "plant",
+      "e": {
+       "animal": "misses-a-clue",
+       "both": "misses-a-clue"
+      }
+     },
+     {
+      "t": "Tough fibers of cellulose surround it.",
+      "g": "plant",
+      "e": {
+       "animal": "misses-a-clue",
+       "both": "misses-a-clue"
+      }
+     },
+     {
+      "t": "It is part of a leaf.",
+      "g": "plant",
+      "e": {
+       "animal": "misses-a-clue",
+       "both": "misses-a-clue"
+      }
+     },
+     {
+      "t": "It pulls itself shorter, inside a muscle.",
+      "g": "animal",
+      "e": {
+       "plant": "misses-a-clue",
+       "both": "misses-a-clue"
+      }
+     },
+     {
+      "t": "It carries oxygen round in the blood.",
+      "g": "animal",
+      "e": {
+       "plant": "misses-a-clue",
+       "both": "misses-a-clue"
+      }
+     },
+     {
+      "t": "It creeps about and swallows germs.",
+      "g": "animal",
+      "e": {
+       "plant": "misses-a-clue",
+       "both": "misses-a-clue"
+      }
+     },
+     {
+      "t": "It squeezes through a gap by getting thin.",
+      "g": "animal",
+      "e": {
+       "plant": "misses-a-clue",
+       "both": "misses-a-clue"
+      }
+     },
+     {
+      "t": "It comes from the inside of a cheek.",
+      "g": "animal",
+      "e": {
+       "plant": "misses-a-clue",
+       "both": "misses-a-clue"
+      }
+     },
+     {
+      "t": "Its outside is only a soft membrane.",
+      "g": "animal",
+      "e": {
+       "plant": "misses-a-clue",
+       "both": "misses-a-clue"
+      }
+     },
+     {
+      "t": "It is part of a bird's wing.",
+      "g": "animal",
+      "e": {
+       "plant": "misses-a-clue",
+       "both": "misses-a-clue"
+      }
+     },
+     {
+      "t": "It has a nucleus.",
+      "g": "both",
+      "e": {
+       "plant": "thinks-shared-parts-are-special",
+       "animal": "thinks-shared-parts-are-special"
+      }
+     },
+     {
+      "t": "It has a membrane.",
+      "g": "both",
+      "e": {
+       "plant": "thinks-shared-parts-are-special",
+       "animal": "thinks-a-wall-replaces-the-membrane"
+      }
+     },
+     {
+      "t": "It has mitochondria, which free energy from sugar.",
+      "g": "both",
+      "e": {
+       "plant": "thinks-shared-parts-are-special",
+       "animal": "thinks-plants-only-use-light"
+      }
+     },
+     {
+      "t": "It holds DNA.",
+      "g": "both",
+      "e": {
+       "plant": "thinks-shared-parts-are-special",
+       "animal": "thinks-shared-parts-are-special"
+      }
+     },
+     {
+      "t": "It is filled with watery jelly.",
+      "g": "both",
+      "e": {
+       "plant": "thinks-shared-parts-are-special",
+       "animal": "thinks-shared-parts-are-special"
+      }
+     },
+     {
+      "t": "It uses energy day and night.",
+      "g": "both",
+      "e": {
+       "plant": "thinks-shared-parts-are-special",
+       "animal": "thinks-plants-only-use-light"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "cells-explain-things",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "cellpart-why",
+    "items": [
+     {
+      "id": "onion",
+      "a": "Yes, the wall shows it.",
+      "no": {
+       "No, plant cells are always green.": "thinks-all-plant-cells-are-green",
+       "No, it is an animal cell.": "thinks-all-plant-cells-are-green"
+      },
+      "show": "A cell from an onion has a wall, but nothing green inside. The onion grew under the ground."
+     },
+     {
+      "id": "wilted",
+      "a": "The water sacs have shrunk.",
+      "no": {
+       "The walls have melted.": "mixes-wall-and-water",
+       "The cells have moved down to the roots.": "mixes-wall-and-water"
+      },
+      "show": "A plant had no water for days. Its leaves hang down."
+     },
+     {
+      "id": "night",
+      "a": "From sugar made by day",
+      "no": {
+       "They need none until the morning.": "thinks-plants-only-use-light",
+       "From the soil, through the roots": "thinks-soil-is-food"
+      },
+      "show": "At night a plant cannot make sugar."
+     },
+     {
+      "id": "gate",
+      "a": "The membrane inside the wall",
+      "no": {
+       "The wall alone, since there is no membrane": "thinks-a-wall-replaces-the-membrane",
+       "The green grains": "mixes-wall-and-water"
+      },
+      "show": "A plant cell has a stiff wall with tiny holes in it."
+     },
+     {
+      "id": "celery",
+      "a": "Stiff cell walls",
+      "no": {
+       "Tiny bones": "thinks-plants-have-bones",
+       "Dried-up water sacs": "mixes-wall-and-water"
+      },
+      "show": "You bite into celery, and it crunches. Cheese does not crunch."
+     },
+     {
+      "id": "stiff-muscle",
+      "a": "It could hardly bend.",
+      "no": {
+       "It would be faster.": "mixes-wall-and-water",
+       "Nothing would change for the animal.": "mixes-wall-and-water"
+      },
+      "show": "A muscle must get short and long again, many times a day."
+     },
+     {
+      "id": "root-label",
+      "a": "The green grains",
+      "no": {
+       "The nucleus in the middle": "thinks-shared-parts-are-special",
+       "The wall": "thinks-all-plant-cells-are-green"
+      },
+      "show": "Somebody drew a cell from a root deep in the soil. The labels say: wall, nucleus, green grains."
+     },
+     {
+      "id": "salty-potato",
+      "a": "Water left its cells.",
+      "no": {
+       "The salt cut the walls to pieces.": "mixes-wall-and-water",
+       "Salt crystals filled the cells up.": "mixes-wall-and-water"
+      },
+      "show": "A raw potato stick lies in very salty water for an hour. Now it bends like rubber."
+     },
+     {
+      "id": "no-grains",
+      "a": "They get sugar by eating.",
+      "no": {
+       "They make sugar in their bones instead.": "thinks-soil-is-food",
+       "They do have them, hidden under the skin.": "thinks-shared-parts-are-special"
+      },
+      "show": "Animal cells have no green grains."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "firm-and-floppy",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "veg": "cucumber slices, as thick as a pencil",
+      "new": "put the limp ones into plain water for an hour: some firmness comes back, not always all"
+     },
+     {
+      "veg": "raw potato sticks, as thick as a finger and all cut to the same length",
+      "new": "measure both sticks: the one from the salty water is often a little shorter"
+     },
+     {
+      "veg": "thin carrot sticks",
+      "new": "leave a fresh stick on a plate in the air until the next day: it goes limp too, for its water dries off"
+     }
+    ]
+   },
+   "materials": "{veg}, cut by a grown-up | two plastic cups of water | two tablespoons of salt | paper towel",
+   "setup": "stir the salt into one cup and mark that cup | put half of the pieces in each cup | wait one to two hours",
+   "ask": "ask first: what will happen in each cup? | after the wait dry the pieces, bend them gently and compare | usual result: from plain water stiff, from salty water limp | ask: where did the water go? | answer: out of the cells into the salty water; the water sacs shrank, the walls stayed | then try: {new} | ask: why does a plant hang its leaves when it is thirsty?",
+   "watch": [
+    {
+     "see": "explains it with water in the cells",
+     "means": "may see what the water sac does for a plant",
+     "next": "ask: why does a tree trunk stay stiff also when it is dry? | thick wooden walls"
+    },
+    {
+     "see": "says the salt made it soft like cooking",
+     "means": "a sensible guess",
+     "next": "say: cooking breaks the cells. here plain water can bring some firmness back. what does that show?"
+    },
+    {
+     "see": "feels no difference",
+     "means": "too short, or too little salt, or thick pieces",
+     "next": "wait another hour, or cut thinner"
+    },
+    {
+     "see": "wants to eat them",
+     "means": "fine to ask",
+     "next": "say: not these, they have been in our test | cut a fresh piece of cucumber or carrot; never raw potato"
+    }
+   ],
+   "safety": "a grown-up does the cutting | not for eating after the test; raw potato is not for eating at all | the salty water is not for drinking: pour it away after | keep salt out of eyes and cuts | wash hands after"
+  },
+  {
+   "id": "wall-or-no-wall",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "soft": "four socks, each stuffed with another sock",
+      "box": "four small boxes that a stuffed sock fits into"
+     },
+     {
+      "soft": "four small cloth bags filled with crumpled paper",
+      "box": "four small boxes or cartons with a flat top that a bag fits into"
+     },
+     {
+      "soft": "four balls of soft wool or cloth",
+      "box": "four small boxes or cartons with a flat top that a ball fits into"
+     }
+    ]
+   },
+   "materials": "{soft} | {box}",
+   "setup": "the soft things are cells with only a membrane | the same soft thing inside a box is a cell with a membrane and a wall",
+   "ask": "ask: which ones can we pile up into a stem? bet first | try to pile the four soft ones, then put each into its box and pile those | usual result: the boxes stand, the soft ones slide or sag | then make a gap between two books, narrower than the box: who gets through? | the soft one does | ask: so what is a wall good for, and what is it bad for? | then ask: where is the membrane of a plant cell in our model? | inside the box: the plant cell has both",
+   "watch": [
+    {
+     "see": "says stiff helps to stand and soft helps to move",
+     "means": "may link the part with the way of life",
+     "next": "ask: which cells in your body must squeeze through narrow places? | blood cells"
+    },
+    {
+     "see": "says a plant cell has a wall instead of a membrane",
+     "means": "the usual mix-up",
+     "next": "open the box: what is around the soft part?"
+    },
+    {
+     "see": "the soft ones stay up",
+     "means": "short, wide things can",
+     "next": "add one more, or push the table gently"
+    },
+    {
+     "see": "asks for the green grains or the water sac",
+     "means": "wants the whole cell",
+     "next": "draw them on slips and put them in the right model; the water sac goes in the middle"
+    }
+   ],
+   "safety": "no plastic bags | small things: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "looking through a microscope": "in the lesson; many homes have none",
+  "fungi and bacteria, which have walls too": "in the lesson; the game asks about plant or animal only",
+  "all parts and their jobs": "covered by cell-parts-and-jobs"
+ },
+ "sources": [
+  "https://www.saps.org.uk/growth-hub/misconceptions-in-biology/",
+  "https://eduhk.hk/apfslt/v9_issue2/muammer/muammer8.htm (summary only)"
+ ]
+}

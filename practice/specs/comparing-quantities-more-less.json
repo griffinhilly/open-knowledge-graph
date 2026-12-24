@@ -1,0 +1,421 @@
+{
+ "topic": "comparing-quantities-more-less",
+ "understand": {
+  "number": "more means a greater number of things, not bigger things or a longer row",
+  "pair": "pair them one to one: the side with some left over has more, the other has fewer; none left over: the same",
+  "word": "fewer and less point the other way from more; many people say less for both",
+  "count": "without seeing the things, two numbers are enough: the one we reach later in the count is more"
+ },
+ "can": {
+  "make": {
+   "claim": "produce",
+   "does": "makes a group with more, fewer or just as many"
+  },
+  "pair": {
+   "claim": "explain",
+   "does": "bets, then finds out by pairing"
+  },
+  "sound": {
+   "claim": "transfer",
+   "does": "compares two rounds of claps by number, not by time"
+  },
+  "trick": {
+   "claim": "explain",
+   "does": "makes a row look like more, and shows the truth"
+  },
+  "known": {
+   "claim": "explain",
+   "does": "compares two numbers when the things are covered"
+  },
+  "dots": {
+   "claim": "recognize",
+   "does": "tells which group has more or fewer when the size of the dots misleads"
+  }
+ },
+ "errors": {
+  "goes-by-size": {
+   "looks": "picks the group whose dots take up more room",
+   "suggests": "may go by the size of the dots, or have mixed up more and fewer",
+   "next": "make both groups with large blocks, one for each dot, all the same size | pair them one to one"
+  },
+  "mixes-more-and-fewer": {
+   "looks": "picks the group with fewer for more, or the other way round",
+   "suggests": "may have mixed up more and fewer, miscounted, or gone by the size of the dots",
+   "next": "say: fewer means not as many; then ask again with two small piles"
+  }
+ },
+ "tasks": [
+  {
+   "id": "more-fewer-the-same",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "way": [
+      "large blocks on a plate",
+      "jumps on the spot",
+      "fingers held up"
+     ]
+    },
+    "rows": [
+     {
+      "n": "4",
+      "word": "more than mine",
+      "ok": "5 or any bigger number",
+      "slip": "makes fewer, or the same number",
+      "hard": "the word may be the hard part; fewer is learned later than more",
+      "help": "two plates, one block and five blocks: touch the one with more; now the one with fewer"
+     },
+     {
+      "n": "5",
+      "word": "fewer than mine",
+      "ok": "4, 3, 2, 1, or none at all",
+      "slip": "makes more, or the same number",
+      "hard": "the word may be the hard part; fewer is learned later than more",
+      "help": "two plates, one block and five blocks: touch the one with more; now the one with fewer"
+     },
+     {
+      "n": "3",
+      "word": "just as many as mine",
+      "ok": "3",
+      "slip": "makes more, or fewer",
+      "hard": "just as many may be the hard part",
+      "help": "with blocks: pair yours and mine one to one; does each have a partner?"
+     },
+     {
+      "n": "6",
+      "word": "fewer than mine",
+      "ok": "any number from 0 to 5",
+      "slip": "makes more, or the same number",
+      "hard": "the word may be the hard part; fewer is learned later than more",
+      "help": "two plates, one block and five blocks: touch the one with more; now the one with fewer"
+     },
+     {
+      "n": "2",
+      "word": "more than mine",
+      "ok": "3 or any bigger number",
+      "slip": "makes fewer, or the same number",
+      "hard": "the word may be the hard part; fewer is learned later than more",
+      "help": "two plates, one block and five blocks: touch the one with more; now the one with fewer"
+     }
+    ]
+   },
+   "materials": "for blocks: 14 large blocks and two plates | for jumps and fingers: nothing",
+   "setup": "face each other | say what we use today: {way}",
+   "ask": "adult shows {n} {way}, slowly, child watches | say: now you make {word} | then: how do you know that it is right? | right: {ok}",
+   "watch": [
+    {
+     "see": "makes a number that fits, says how many",
+     "means": "may know the word and the number",
+     "next": "swap: child goes first and says more, fewer or the same"
+    },
+    {
+     "see": "{slip}",
+     "means": "{hard}",
+     "next": "{help}"
+    },
+    {
+     "see": "makes a number that fits, cannot say why",
+     "means": "the idea may be there before the words",
+     "next": "do it once more with blocks, then pair yours and mine one to one"
+    },
+    {
+     "see": "asked for more, makes as many as possible",
+     "means": "big numbers are fun",
+     "next": "say: this time, only just enough to be right"
+    }
+   ],
+   "safety": "blocks too big to swallow | jumping: clear floor, non-slip feet"
+  },
+  {
+   "id": "two-hands-full",
+   "can": "pair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "word": [
+      "more",
+      "fewer"
+     ],
+     "things": [
+      "large blocks",
+      "rolled-up pairs of socks"
+     ]
+    }
+   },
+   "materials": "a basket with about 20 {things} | two spoons",
+   "setup": "each takes as many {things} as two hands can hold, without counting, and makes a pile | play two rounds: in one of them adult takes with one hand only, since big hands hold more",
+   "ask": "ask: which pile has {word}? put your spoon beside it as a bet | adult bets too, sometimes on the wrong pile | then: how can we find out without counting? | make pairs, one from each pile | answer: the pile with some left over has more, the other has fewer; if none is left over they are the same, and nobody wins the bet",
+   "watch": [
+    {
+     "see": "pairs them, reads the answer from what is left over",
+     "means": "may know what pairing shows",
+     "next": "ask: how many more are there?"
+    },
+    {
+     "see": "counts both piles",
+     "means": "just as good",
+     "next": "say: now try it by pairing: does it agree?"
+    },
+    {
+     "see": "keeps to the bet, whatever the pairing shows",
+     "means": "wanting to win is strong, or the word may be unclear",
+     "next": "touch the ones without a partner: whose are these?"
+    },
+    {
+     "see": "after pairing, points to the wrong pile for {word}",
+     "means": "may be mixing up more and fewer",
+     "next": "say: more has some left over; fewer ran out first"
+    },
+    {
+     "see": "takes two for one, or skips some",
+     "means": "pairing is a skill of its own",
+     "next": "lay the pairs side by side in two rows"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "under-two-cloths",
+   "can": "known",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "9",
+      "b": "7",
+      "more": "9",
+      "few": "7"
+     },
+     {
+      "a": "8",
+      "b": "6",
+      "more": "8",
+      "few": "6"
+     },
+     {
+      "a": "10",
+      "b": "9",
+      "more": "10",
+      "few": "9"
+     },
+     {
+      "a": "8",
+      "b": "5",
+      "more": "8",
+      "few": "5"
+     },
+     {
+      "a": "7",
+      "b": "6",
+      "more": "7",
+      "few": "6"
+     }
+    ]
+   },
+   "materials": "{a} spoons | {b} large blocks | two cloths | paper, crayon",
+   "setup": "child counts the spoons and covers them, then counts the blocks and covers them | both say the two numbers once more",
+   "ask": "ask: under which cloth are there more? how can you tell without looking? | then: and which has fewer? | lift, pair them one to one and see | answer: {more} is more, {few} is fewer",
+   "watch": [
+    {
+     "see": "tells from the two numbers",
+     "means": "may know that the number we reach later is more",
+     "next": "ask with no things at all: which is more, 4 or 6?"
+    },
+    {
+     "see": "chooses the cloth with the bigger bump",
+     "means": "goes by the look",
+     "next": "say: only the numbers can help; what were they?"
+    },
+    {
+     "see": "says the numbers, is not sure which is more",
+     "means": "the order of numbers may be there, its meaning not yet",
+     "next": "count together from one: which one do we reach first?"
+    },
+    {
+     "see": "has forgotten a number",
+     "means": "two numbers are a lot to keep",
+     "next": "count again, draw a dot for each on a scrap, lay it beside that cloth"
+    },
+    {
+     "see": "wants to lift the cloth",
+     "means": "seeing is surer",
+     "next": "a guess first, then lift"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks, socks or spoons | cloth: nothing over a face | crayon bits and marker caps: choking risk under 3 or if child mouths things | paper: not for a child who mouths things"
+  },
+  {
+   "id": "quick-claps-slow-claps",
+   "can": "sound",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "first": "5 quick claps",
+      "second": "3 slow claps",
+      "q": "more",
+      "ans": "the first time: 5 and then 3"
+     },
+     {
+      "first": "4 slow claps",
+      "second": "6 quick claps",
+      "q": "more",
+      "ans": "the second time: 4 and then 6"
+     },
+     {
+      "first": "3 slow claps",
+      "second": "5 quick claps",
+      "q": "fewer",
+      "ans": "the first time: 3 and then 5"
+     },
+     {
+      "first": "4 quick claps",
+      "second": "4 slow claps",
+      "q": "more",
+      "ans": "the same: 4 both times"
+     },
+     {
+      "first": "6 quick claps",
+      "second": "4 slow claps",
+      "q": "fewer",
+      "ans": "the second time: 6 and then 4"
+     }
+    ]
+   },
+   "materials": "two bowls and 12 large blocks, kept back at first",
+   "setup": "sit facing each other | quick: about two in a second, still clear; slow: a long breath between",
+   "ask": "adult does {first}, waits, then says: and now, and does {second} | ask: which time were there {q} claps, or were they the same? how do you know? | if unsure: do it again, child puts a block in one bowl for each clap of the first round, in the other bowl for the second | answer: {ans}",
+   "watch": [
+    {
+     "see": "counts both, compares the numbers",
+     "means": "may know that how long it takes does not matter",
+     "next": "swap: child claps a tricky pair for you"
+    },
+    {
+     "see": "goes by how long it went on",
+     "means": "a long time can feel like many",
+     "next": "use the bowls, then pair the blocks"
+    },
+    {
+     "see": "remembers only the last round",
+     "means": "the first number has slipped away",
+     "next": "put up fingers for the first round, leave them up"
+    },
+    {
+     "see": "claps along",
+     "means": "the claps are the fun part",
+     "next": "clap it together once, then listen"
+    }
+   ],
+   "safety": "blocks too big to swallow | not close to an ear"
+  },
+  {
+   "id": "fool-the-toy",
+   "can": "trick",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "4",
+      "b": "5",
+      "d": "1",
+      "t": "9"
+     },
+     {
+      "a": "5",
+      "b": "6",
+      "d": "1",
+      "t": "11"
+     },
+     {
+      "a": "5",
+      "b": "7",
+      "d": "2",
+      "t": "12"
+     },
+     {
+      "a": "6",
+      "b": "7",
+      "d": "1",
+      "t": "13"
+     }
+    ]
+   },
+   "materials": "{t} large blocks | a soft toy",
+   "setup": "{a} blocks in a row for child, {b} in a row for you | child counts both rows",
+   "ask": "say: Toy always thinks that the longer row has more | ask: can you lay your {a} so that Toy thinks you have more than I do? Nobody may add any or take any away | then: how can you show Toy the truth? | one way: yours far apart, mine close together; then pair them: {d} of mine left over",
+   "watch": [
+    {
+     "see": "makes the trick, then shows the truth by pairing or counting",
+     "means": "may know that a longer row need not have more",
+     "next": "ask: can you fool Toy another way?"
+    },
+    {
+     "see": "wants to add some",
+     "means": "makes it more instead of making it look like more",
+     "next": "say: only moving; how far can they go?"
+    },
+    {
+     "see": "makes the trick, now says that own row has more",
+     "means": "the look is strong | common",
+     "next": "pair them, or push both rows close together"
+    },
+    {
+     "see": "builds a tower or a big ring",
+     "means": "that can fool Toy as well",
+     "next": "ask: what does Toy think now? who has more really?"
+    }
+   ],
+   "safety": "blocks too big to swallow"
+  },
+  {
+   "id": "big-dots-small-dots",
+   "gen": "moreDots",
+   "params": {
+    "min": 2,
+    "max": 7,
+    "asks": [
+     "more",
+     "fewer"
+    ]
+   },
+   "can": "dots",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "big things and small things, circles and crosses to join": "counting-to-10 and one-to-one-correspondence",
+  "how many more": "picture-graph-simple",
+  "making groups equal by moving some": "equal-groups",
+  "written numbers and signs": "comparing-two-digit-numbers",
+  "which has more milk or sand": "an amount we do not count; measuring comes elsewhere"
+ }
+}

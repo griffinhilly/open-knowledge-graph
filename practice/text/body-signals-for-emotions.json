@@ -1,0 +1,201 @@
+{
+ "title": "Body signals for feelings",
+ "intro": "A body may feel different when a feeling comes, with a fast heart, tight hands, a fluttery tummy, a warm face or wobbly legs. One signal can mean many things, so what happened just before helps, and people may feel it in different places or notice nothing.",
+ "errors": {},
+ "tasks": {
+  "jump-and-feel": {
+   "title": "Jump and feel",
+   "materials": "Space to move.",
+   "setup": "While calm, put {spot} first. Then {move} together while you count to 20, and stop sooner if either of you wants to. Then put the same hand back.",
+   "say": "\"What do you notice now? What changed?\" You may notice {maybe}. Rest for one song and feel again. Whatever your child notices is right.",
+   "watch": [
+    {
+     "see": "Says or shows something, in words or with the hand.",
+     "means": "Your child notices their own body.",
+     "next": "Give a word if your child wants one. Say what you feel in yours."
+    },
+    {
+     "see": "Says, \"Nothing.\"",
+     "means": "It can be hard to find.",
+     "next": "Let your child feel yours. Ask no more questions."
+    },
+    {
+     "see": "Says something funny.",
+     "means": "Your child has a picture for it.",
+     "next": "Use your child's own words again later."
+    },
+    {
+     "see": "Wants to do it again.",
+     "means": "It is fun.",
+     "next": "Do it again. The feeling part can wait."
+    }
+   ],
+   "safety": "Use a soft, clear floor. If your child has a heart or breathing illness, do what the doctor advised. Stop for coughing, wheezing, trouble breathing, dizziness or pain. Call 911 if breathing stays hard.",
+   "values": {
+    "going in and out with the breath": "the tummy going in and out with the breath"
+   }
+  },
+  "what-happened-before": {
+   "title": "What happened before?",
+   "materials": "A toy as Mo.",
+   "setup": "Say, \"{signal}.\"",
+   "say": "\"What might have happened to Mo?\" Then ask, \"And what else could it be?\" For you to know, it could be that Mo {could}. Ask, \"How could we find out?\" Then let your child ask Mo what happened.",
+   "watch": [
+    {
+     "see": "Finds two reasons.",
+     "means": "Your child sees that one signal can mean many things.",
+     "next": "Ask, \"What would help Mo each time?\""
+    },
+    {
+     "see": "Finds one reason.",
+     "means": "That is a good start.",
+     "next": "Add one from your side, then ask again, \"What else?\""
+    },
+    {
+     "see": "Names a feeling as the only answer.",
+     "means": "Your child may have been told that a signal has one meaning.",
+     "next": "Say, \"Could be. It could be something else too.\""
+    },
+    {
+     "see": "Tells about their own body.",
+     "means": "This rings a bell.",
+     "next": "Listen and leave Mo."
+    }
+   ],
+   "values": {
+    "hungry, worried, excited, ate too much, or getting ill": "is hungry, worried or excited, ate too much, or is getting ill",
+    "excited, needs the toilet, sat too long, or worried": "is excited, needs the toilet, sat too long, or is worried"
+   }
+  },
+  "same-feeling-two-bodies": {
+   "title": "Same feeling, two bodies",
+   "materials": "Two toys, Mo and Lulu, and a spoon as a third.",
+   "setup": "Say, \"Both are {feel}.\" Mo {one}. Lulu {two}. The spoon says, \"Only Mo is {feel}! Lulu is not!\"",
+   "say": "\"What would you tell the spoon?\" For you to know: the same feeling can look different in different bodies.",
+   "watch": [
+    {
+     "see": "Says both can feel it.",
+     "means": "Your child accepts that bodies differ.",
+     "next": "Ask, \"What might your friend do?\""
+    },
+    {
+     "see": "Says only one really feels it.",
+     "means": "Your child may look for one right sign.",
+     "next": "Let the other toy say, \"I feel it too. Mine is like this.\""
+    },
+    {
+     "see": "Says which one is like them.",
+     "means": "Your child makes a link to self.",
+     "next": "Say, \"So that is how it is for you.\""
+    },
+    {
+     "see": "Mixes up the toys.",
+     "means": "It is a lot to hold.",
+     "next": "Let your child hold one and act it."
+    }
+   ]
+  },
+  "what-does-mo-need": {
+   "title": "What does Mo need?",
+   "materials": "A toy as Mo, a cloth as a blanket, an empty cup, a spoon and a box as a toilet.",
+   "setup": "Act this out: {signal}.",
+   "say": "\"What might Mo's body be asking for? Show me.\" A likely answer is {help}.",
+   "watch": [
+    {
+     "see": "Gives Mo something that fits.",
+     "means": "Your child links a signal to a need.",
+     "next": "Ask, \"How will Mo tell a grown-up?\""
+    },
+    {
+     "see": "Gives something else.",
+     "means": "Your child may have a reason. A rumbling tummy can mean the toilet too.",
+     "next": "Ask, \"Did that help, Mo?\" Let Mo say what is left."
+    },
+    {
+     "see": "Says Mo is sad or cross.",
+     "means": "A need can make a feeling.",
+     "next": "Say, \"Maybe. And what is Mo's body asking for?\""
+    },
+    {
+     "see": "Is not sure.",
+     "means": "It may be a new word.",
+     "next": "When it happens to your child, say, \"Your tummy rumbles. That can be hunger.\""
+    }
+   ],
+   "safety": "Use pretend food and drink."
+  },
+  "draw-the-inside": {
+   "title": "Draw the inside",
+   "materials": "Paper and crayons.",
+   "setup": "Make an outline: {line}. Do this {when}. Ask before you draw round your child, and stay clear of private parts. Draw one for yourself beside it.",
+   "say": "\"What is it like inside today? Draw it.\" Any colors, dots or lines are fine, and no color belongs to a feeling. Ask only, \"Do you want to tell me about it?\"",
+   "watch": [
+    {
+     "see": "Draws and tells.",
+     "means": "Your child has their own pictures for it.",
+     "next": "Say your child's words back."
+    },
+    {
+     "see": "Draws and does not tell.",
+     "means": "The drawing is enough.",
+     "next": "Say what you see, such as \"Many red dots here.\""
+    },
+    {
+     "see": "Fills everything or draws a train.",
+     "means": "That is fine too.",
+     "next": "Enjoy it."
+    },
+    {
+     "see": "Does not want the outline of their own body.",
+     "means": "That is fine.",
+     "next": "Use a toy's outline or plain paper."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Never explain to your child what the drawing means. Use washable crayons and keep them away from the face. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "my-shoulders-are-up": {
+   "title": "My shoulders are up",
+   "materials": "Nothing.",
+   "setup": "Choose a calm moment {time}. Say it only when it is true for you, and change it to fit.",
+   "say": "Say something like, \"{mine}.\" Say what helps, such as \"I will breathe out slowly\" or \"I will enjoy it.\" Then ask, \"Do you notice anything in yours?\" Any answer is fine, or none.",
+   "watch": [
+    {
+     "see": "Tells something about their own body.",
+     "means": "Your child wants to share it.",
+     "next": "Say it back. Do not say which feeling it is."
+    },
+    {
+     "see": "Says the same as you.",
+     "means": "Your child is trying out the words.",
+     "next": "That is fine. Tell another one tomorrow."
+    },
+    {
+     "see": "Says nothing.",
+     "means": "Listening is enough.",
+     "next": "Leave it."
+    },
+    {
+     "see": "Often has a tummy ache, headache or a racing heart, with or without a feeling.",
+     "means": "It may be illness, worry or both.",
+     "next": "Talk to your child's doctor."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Keep this as a relaxed talk with no testing and no score. Stop when your child wants to.",
+   "values": {
+    "my shoulders are up by my ears; I think I am worried about being late": "My shoulders are up by my ears. I think I am worried about being late",
+    "my face is smiling by itself; I am glad to see you": "My face is smiling by itself. I am glad to see you",
+    "my tummy flutters; I am excited, or a bit nervous": "My tummy flutters. I am excited, or a bit nervous"
+   }
+  }
+ }
+}

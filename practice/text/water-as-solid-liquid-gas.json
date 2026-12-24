@@ -1,0 +1,180 @@
+{
+ "title": "Ice, water and water in the air",
+ "intro": "Your child is learning that ice, water and the unseen water in the air are all water, which can freeze, melt, dry up into the air and turn back into drops. The white mist over a hot pot is tiny drops, and steam burns.",
+ "errors": {},
+ "tasks": {
+  "does-it-keep-its-shape": {
+   "title": "Does it keep its shape?",
+   "materials": "You need {mold}, water, a wide plastic bowl and room in the freezer.",
+   "setup": "Fill {mold} about three quarters, since ice takes more room, and freeze it overnight. Keep some water in a cup.",
+   "say": "First pour the cup of water into the bowl and ask, \"What shape is it now?\" Then take out the ice yourself; if it sticks, stand the container in lukewarm water for a moment. Ask, \"What will this do in the bowl?\" The ice keeps the shape it froze in, and the water spread out into the shape of the bowl. Look again later and ask, \"What happens to the shape?\"",
+   "watch": [
+    {
+     "see": "Says the ice stays and the water runs or spreads.",
+     "means": "Your child sees what makes a solid different.",
+     "next": "Ask, \"What else at home keeps its shape? What runs?\""
+    },
+    {
+     "see": "Says only that it is cold.",
+     "means": "That is true, and it is what a hand notices first.",
+     "next": "Ask, \"And what does it do when I tip the bowl?\""
+    },
+    {
+     "see": "Thinks the ice will spread too.",
+     "means": "It is a fair guess before trying.",
+     "next": "Tip it in and look."
+    },
+    {
+     "see": "Says it is not water any more.",
+     "means": "It looks like another stuff.",
+     "next": "Wait until it melts and ask again."
+    }
+   ],
+   "safety": "Ice is a choking risk for a child under 3 or one who mouths things; only a moment in bare hands. You take it out of the container. Use plastic, not glass. Wipe up melt water and empty the bowl after."
+  },
+  "there-and-back": {
+   "title": "There and back",
+   "materials": "A clear plastic cup half full of {water}, {mark}, and something to cover the cup.",
+   "setup": "Mark how high the water stands with {mark}. Cover the cup and set it level in the freezer overnight. Nobody adds or takes anything.",
+   "say": "\"What will be different tomorrow?\" The next day ask, \"What changed? What stayed the same?\" Usually it is hard, cold and a little higher than the mark. Leave it covered in the room until it has all melted, which can take hours. Ask, \"Where will the top be?\" Usually it is back at the mark, or very near. Then ask, \"Is it the same water? How do you know?\"",
+   "watch": [
+    {
+     "see": "Says it is the same water, because nobody took any.",
+     "means": "Your child may see it as one stuff in two forms.",
+     "next": "Ask, \"Could we do it ten times?\""
+    },
+    {
+     "see": "Says there is more of it, because it stands higher.",
+     "means": "It is a fair reading: ice takes more room.",
+     "next": "Melt it and look at the mark again."
+    },
+    {
+     "see": "Says the water has gone and ice has come.",
+     "means": "Your child sees two stuffs.",
+     "next": "Say, \"Nobody opened it. Let's wait and watch it come back.\""
+    },
+    {
+     "see": "Forgets about it by the next day.",
+     "means": "A night is long.",
+     "next": "Take a photo at each step and look at the photos together."
+    }
+   ],
+   "safety": "Ice is a choking risk for a child under 3 or one who mouths things; only a moment in bare hands. Use plastic, not glass, which can crack in the freezer. Wipe up melt water. This water is not for drinking."
+  },
+  "who-dries-first": {
+   "title": "Who dries first?",
+   "materials": "You need {need}.",
+   "setup": "Use the same amount of water for both. Set up {a}, and {b}. Look now and then; drying can take from an hour to a whole day.",
+   "say": "\"Which will be dry first? Why?\" When one is dry, ask, \"Where is the water now?\" For you, the usual first one is {first}. The water went into the air as a gas, water vapor, too small and spread out to see. This is hard to believe at this age, so any idea is worth hearing.",
+   "watch": [
+    {
+     "see": "Picks one and gives a reason.",
+     "means": "Your child is linking it to sun, air or spreading out.",
+     "next": "Try another pair."
+    },
+    {
+     "see": "Says the water is gone, or that it soaked in.",
+     "means": "That is what it looks like, and {soak}.",
+     "next": "Feel it and ask, \"Is it still wet? Where did the water go?\" Another day, look for drops on a cold cup."
+    },
+    {
+     "see": "Says it went to the sky or into the air.",
+     "means": "Your child has the main idea.",
+     "next": "Ask, \"How could we get some back?\""
+    },
+    {
+     "see": "Loses interest.",
+     "means": "Drying is slow.",
+     "next": "Look only twice, at a meal and at bedtime."
+    }
+   ],
+   "safety": "Wipe up spills. If you use a window sill, the window is closed or guarded, there is no climbing, and blind and curtain cords are out of reach. Put nothing on heaters, stoves or lamps.",
+   "values": {
+    "the thin one, because more of it touches the air": "the thin one, because more of it touches the air",
+    "the open one, because more of it touches the air": "the open one, because more of it touches the air",
+    "the warm one, because water dries faster when it is warm": "the warm one, because water dries faster when it is warm"
+   }
+  },
+  "where-do-the-drops-come-from": {
+   "title": "Where did drops come from?",
+   "materials": "You need {need}.",
+   "setup": "{prep}",
+   "say": "Wait about {wait}. Ask, \"What is new here? How did it get there?\" Then check together. {test} For you: {ans}. If there are no drops: {none}.",
+   "watch": [
+    {
+     "see": "{right}.",
+     "means": "Your child has a hard idea.",
+     "next": "{more}"
+    },
+    {
+     "see": "Says it leaked or came through the plastic.",
+     "means": "This is the most natural guess.",
+     "next": "Do the check again, slowly."
+    },
+    {
+     "see": "Says somebody spilled it.",
+     "means": "Your child is thinking of who did it.",
+     "next": "Wipe it dry and watch it come back."
+    },
+    {
+     "see": "Says it is sweating.",
+     "means": "Many grown-ups say that too.",
+     "next": "Say, \"Skin sweats from inside. Is this from inside? Let's check.\""
+    }
+   ],
+   "safety": "Use plastic, not glass. Use lukewarm water only, never hot, with no kettle and no steam. Ice is a choking risk for a child under 3 or one who mouths things; only a moment in bare hands. Food coloring stains, and nothing here is for drinking. Wipe up melt water and empty everything after.",
+   "values": {
+    "says it came out of the air": "Says it came out of the air",
+    "says it came up from the water in the bowl, or out of the air": "Says it came up from the water in the bowl, or out of the air",
+    "ask: where did the air get the water from?": "Ask, \"Where did the air get the water from?\"",
+    "ask: how did it get up there, and nobody saw it?": "Ask, \"How did it get up there, and nobody saw it?\"",
+    "the plate was not cold enough, is very thick, or leaves a gap; put on more ice, close the gap and wait longer; dry room air does not matter here": "the plate was not cold enough, is very thick, or leaves a gap. Put on more ice, close the gap and wait longer. Dry room air does not matter here",
+    "the air may be very dry, as in a heated room in winter, or the cup was not cold enough; try the bowl version, or another day": "the air may be very dry, as in a heated room in winter, or the cup was not cold enough. Try the bowl version, or another day",
+    "you fill the cup, put the lid on and wipe the outside dry": "Fill the cup yourself, put the lid on and wipe the outside dry.",
+    "you pour a little lukewarm water in the bowl, lay the plate on top and the box of ice on the plate": "Pour a little lukewarm water into the bowl yourself. Lay the plate on top, and set the box of ice on the plate.",
+    "wipe the outside with the white paper towel: is it colored?": "Wipe the outside with the white paper towel. Ask, \"Is it colored?\"",
+    "lift the plate and look at the underside: did the water in the bowl ever touch it?": "Lift the plate and look underneath. Ask, \"Did the water in the bowl ever touch it?\""
+   }
+  },
+  "be-the-water": {
+   "title": "Be the water",
+   "materials": "Nothing is needed. Cushions or toys can be more bits of water.",
+   "setup": "Clear the floor. Agree how it goes: ice stands close and stiff and only shivers, water slides about close to the others, and gas drifts far apart all over the room. This time, {lead}.",
+   "say": "\"You are {start}.\" Then call, \"{news}\" Ask, \"What are you now? Show me, no words.\" For you: {now}. Then let your child make up one more call.",
+   "watch": [
+    {
+     "see": "Changes to fit the news.",
+     "means": "Your child may link warm and cold with the change.",
+     "next": "Give two calls, one after the other."
+    },
+    {
+     "see": "Changes, but to another form.",
+     "means": "The picture is still new.",
+     "next": "{hint}"
+    },
+    {
+     "see": "Copies you.",
+     "means": "It is a good way to begin.",
+     "next": "Stand still yourself and let your child lead."
+    },
+    {
+     "see": "Runs wild as gas.",
+     "means": "That is the best part.",
+     "next": "Call for a cold window, and everyone gathers into drops."
+    }
+   ],
+   "safety": "Keep the floor clear, with no climbing on furniture. Stop when your child wants.",
+   "values": {
+    "ask: is it getting warmer or colder? what does ice do then?": "Ask, \"Is it getting warmer or colder? What does ice do then?\"",
+    "ask: is it getting warmer or colder? what does water do then?": "Ask, \"Is it getting warmer or colder? What does water do then?\"",
+    "ask: is it getting warmer or colder? where does a puddle go then?": "Ask, \"Is it getting warmer or colder? Where does a puddle go then?\"",
+    "ice is right too: frost grows on a freezing window | if still gas, ask: what happens to you on something cold?": "Ice is a good answer too, because frost grows on a freezing window. If your child is still gas, ask, \"What happens to you on something cold?\"",
+    "drops of liquid water on the glass; ice fits too if the window is freezing: that is frost": "drops of liquid water on the glass. Ice fits too if the window is freezing: that is frost",
+    "somebody left us on a warm table!": "Somebody left us on a warm table!",
+    "a freezing cold night is coming!": "A freezing cold night is coming!",
+    "the sun is out and a warm wind blows!": "The sun is out and a warm wind blows!",
+    "here is a cold window!": "Here is a cold window!"
+   }
+  }
+ }
+}

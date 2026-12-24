@@ -21,63 +21,70 @@ status: draft
 # Goods and Services
 
 ## Core Idea
-Goods are things you can touch and buy, like food, clothing, books, and toys. Services are jobs people do for others, like cutting hair, teaching, fixing cars, or delivering mail. Every community depends on both goods and services. People who make or sell goods and people who provide services all play important roles in keeping a community running.
+A good is a thing one can get and keep or use up. A service is work that somebody does for you. The test is what you have afterward: a thing, or something that was done. Many businesses do both. Not every service is paid for by the one who gets it, since libraries and fire departments are paid from taxes.
 
 ## How It's Best Learned
-Sort picture cards into two groups: goods and services. Visit a local business and identify both the goods they sell and the services they provide. Have children role-play running a store (selling goods) and a repair shop (providing a service). Make a class list of goods and services the school uses every day.
+1. Watch one morning. Each time somebody uses a thing or gets help, write G for a good or S for a service.
+2. Use the test: could I put it on the table afterward?
+3. Take one pencil. Which work stands behind it? Think of the tree, the mill, the factory, the truck and the store.
+4. Plan a small stand at home with one good and one service. Make a sign: who may come, and what does it cost? Pay with buttons, not money.
+
+Stuck? Ask: what do I have when it is over?
+
+A stand is indoors, for people you know, with your grown-up there. Buttons are a choking risk for a child under 3 or one who mouths things. In a store, stay beside your grown-up. You do not have to tell what your family buys or earns.
 
 ## Common Misconceptions
-- Children may think goods are only things you buy in stores, not realizing that homemade items (like a garden vegetable) are also goods.
-- Some children confuse goods and services, thinking a haircut is a good because you "get" something.
-- Children may not realize that many businesses provide both goods and services at the same time.
+- You may think a haircut is a good, for one gets something. (It is work done on your hair. The scissors would be a good.)
+- You may think a bus is a service. (A toy bus is a good. The ride is the service.)
+- You may think a free service costs nothing. (A library is paid for by many people through taxes.)
+- You may think those who make things count for more. (Without teachers, nurses and drivers nothing would work.)
+- You may think only paid work is a service. (Somebody who cooks for you at home works for you as well.)
 
 ## Questions
 
 ```yaml
-- question: "What is the difference between a good and a service?"
+- question: "What is the test for a service?"
   type: multiple-choice
-  options:
-    - "A good is expensive and a service is cheap"
-    - "A good is something you can touch and own, while a service is work someone does for you"
-    - "A good is something only adults buy"
-    - "There is no difference"
-  answer: 1
-  explanation: "A good is a physical thing you can touch, hold, and own — like a book, a sandwich, or a pair of shoes. A service is work that someone does for you — like a doctor examining you, a teacher teaching you, or a plumber fixing your sink. The key difference is that goods are things and services are actions."
+  options: ["It costs less than a good.", "You can take it home in a bag.", "Somebody does work for you."]
+  answer: 2
+  explanation: "A thing you get and keep or use up is a good. Work done for you is a service."
 
 - question: "A haircut is a service, not a good."
   type: true-false
   answer: true
-  explanation: "A haircut is a service because it is work that someone does for you. The barber or stylist uses their skills to cut your hair. You cannot pick up a haircut and take it home in a bag — it is an action, not a physical thing."
+  explanation: "When somebody cuts your hair, that is work done for you. You cannot put a haircut into a bag."
 
-- question: "Name two goods and two services your family uses."
+- question: "Name two goods and two services one finds in a town."
   type: short-answer
-  answer: "Goods: groceries (food) and clothing. Services: a doctor who provides medical check-ups and a teacher who provides education. Other examples of goods include books, furniture, and cars. Other services include house cleaning, car repair, and mail delivery."
-  explanation: "A good answer correctly identifies physical items as goods and jobs done for people as services. It shows the child can tell the difference between something you receive as a thing versus something someone does for you."
+  answer: "Bread and shoes are goods. A haircut and a bus ride are services."
+  explanation: "Test each one: is there a thing afterward, or was something done?"
 
-- question: "Which of these is a service?"
+- question: "Ali buys a bell at the bike shop. The mechanic fixes his brakes. What was the service?"
   type: multiple-choice
-  options:
-    - "A loaf of bread"
-    - "A new backpack"
-    - "A dentist cleaning your teeth"
-    - "A gallon of milk"
-  answer: 2
-  explanation: "A dentist cleaning your teeth is a service — it is skilled work someone does for you. The bread, backpack, and milk are all goods because they are physical things you can touch, carry, and own."
+  options: ["fixing the brakes", "the bell that he bought", "the brakes on his bike"]
+  answer: 0
+  explanation: "The bell is a thing he keeps. The mechanic did work for him."
 
 - question: "A restaurant provides only goods, not services."
   type: true-false
   answer: false
-  explanation: "A restaurant provides both goods and services. The food you eat is a good — it is a physical thing. But the cooking, serving, and cleanup are all services — work that people do for you. Many businesses provide both goods and services together."
+  explanation: "The food is a good. Cooking it, bringing it to you and washing up are services."
 ```
 
 ## Explainer
 
-Every day, your family uses all kinds of things and gets help from all kinds of people. The things your family buys and uses are called **goods**, and the help people provide is called **services**. Together, goods and services make up a huge part of how communities work.
+Aunt Jo gives you a scarf. You take a ride on the bus. Which one can you put into a drawer?
 
-**Goods** are physical things — items you can see, touch, and own. The cereal you eat for breakfast is a good. The shoes on your feet are goods. The books on your shelf, the chair you sit in, the phone your parent uses — all goods. Goods can be made in factories, grown on farms, built by hand, or created in many other ways. Some goods last a long time (like a bicycle), and some are used up quickly (like a carton of milk).
+The scarf. It is a good, a thing you can get and keep or use up. A toy bus, a used bicycle, a keyboard, scissors, a neighbor's eggs, a leash, potatoes at the farm gate, a cookbook, a tire and soap are goods too.
 
-**Services** are different — they are not things you hold in your hand. A service is **work that someone does for you**. When a doctor examines you, that is a service. When a teacher helps you learn to read, that is a service. When a mechanic fixes your family's car, that is a service. When a mail carrier delivers a package to your door, that is a service too. You cannot put a service in a box, but services are just as valuable as goods.
+The bus ride is a service, work that somebody does for you. So are a piano lesson, a haircut, a checkup at the dentist, a dog walk, coat cleaning, babysitting, mending a pipe, a cave tour, help with a tax form and mowing.
 
-Many businesses actually provide **both** goods and services at the same time. A restaurant gives you food (a good) and also cooks it for you and serves it at your table (services). A bakery sells bread and cakes (goods) but the baker's skill in making them is a service. A pet store sells pet food and toys (goods) and might also offer dog grooming (a service).
+Some places sell both. A restaurant gives you noodles and work. A bike shop sells a bell and fixes brakes.
 
-Your community needs both goods and services to function. Without goods, people would not have food to eat, clothes to wear, or tools to use. Without services, no one would teach, heal the sick, deliver mail, or fix broken things. The people who produce goods and provide services depend on each other — and the whole community depends on all of them.
+Behind one loaf of bread stand a farmer, a miller, a driver, a baker and a cashier.
+
+Who pays? Sometimes you do. Sometimes we all do together through taxes, as for the public library, the public school and fire trucks. Sometimes nobody does: Grandpa cooks each day without pay.
+
+People can swap, too. A roof mended for forty jars of honey is a service for a good.
+
+Things and work are both worth the same respect.

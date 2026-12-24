@@ -1,0 +1,11 @@
+{
+ "id": "identifying-two-dimensional-shapes",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"A shape's identity is determined by its attributes — number of sides and corners — not its orientation or position\"",
+   "new": "    - \"Sides and corners make a shape what it is, not the way it is turned\"",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

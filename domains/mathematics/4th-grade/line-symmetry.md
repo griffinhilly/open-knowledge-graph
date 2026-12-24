@@ -23,12 +23,22 @@ status: validated
 A figure has line symmetry if it can be folded along a line so that the two halves match exactly. The fold line is called the line of symmetry (or axis of symmetry). Some figures have one line of symmetry (like the letter A), some have multiple (a square has four), and some have none (a scalene triangle). Recognizing symmetry develops spatial reasoning and is important in art, design, nature, and later mathematics (symmetry of graphs, geometric transformations).
 
 ## How It's Best Learned
-Fold paper cutouts to test for symmetry physically. Use mirrors along a proposed line of symmetry to see if the reflection completes the shape. Have students draw lines of symmetry on letters, shapes, and real-world images. Challenge students to find all lines of symmetry for regular polygons.
+Cut with scissors sitting down. Use a plastic mirror, or one with a covered edge, and never catch the sun in it.
+
+1. Fold a sheet of paper, cut half a shape along the fold and open it. The fold is a line of symmetry.
+2. Take a sheet of printer paper and find the folds that match. There are two. Then fold it corner to corner. Two corners stick out, so this line is not one.
+3. Do the same with a square. Four folds match, and now the two from corner to corner do.
+4. On squared paper, draw a line and half a figure. For each corner, count the squares to the line, then count the same number on the other side.
+5. Check it: fold on the line and hold it to the light, or stand a small mirror on the line. At a window, stay inside with it closed, do not climb and do not look at the sun.
+6. Look at capital letters. A folds left to right, B folds top to bottom, H folds both ways and F not at all.
+
+If you are stuck, cut the shape out and fold it. If any edge sticks out, that line is not a line of symmetry.
 
 ## Common Misconceptions
-- Thinking every shape has a line of symmetry.
-- Drawing diagonal lines on rectangles as lines of symmetry (only the horizontal and vertical midlines are lines of symmetry for non-square rectangles).
-- Confusing line symmetry with rotational symmetry.
+- You think a line that cuts a shape into two equal halves is a line of symmetry. Not always: fold a sheet of paper corner to corner. The triangles are equal, yet they do not land on each other.
+- You think every line of symmetry goes up and down. It can also go across or slant. In one Australian study of 296 students in Years 4 to 10, the most common line drawn was an upright one in the middle, also where it was wrong.
+- You think every shape has one. A triangle with three different sides has none.
+- You think a shape that looks the same after a turn has a line of symmetry. Not always: a pinwheel or a leaning parallelogram looks the same after a turn, but no fold matches.
 
 ## Questions
 
@@ -47,11 +57,11 @@ Fold paper cutouts to test for symmetry physically. Use mirrors along a proposed
   type: multiple-choice
   options:
     - "A rectangle cannot be divided along a diagonal"
-    - "Dividing into two pieces of equal area is not the same as a line of symmetry — the two triangles don't match when folded"
+    - "Equal halves are not enough: they must match when folded"
     - "Only horizontal lines can be lines of symmetry for rectangles"
     - "Non-square rectangles have no lines of symmetry at all"
   answer: 1
-  explanation: "A line of symmetry requires the two halves to be mirror images that align exactly when folded. Folding a non-square rectangle along a diagonal produces two triangles that don't align: the long side of one overhang the short side of the other. Dividing in half by area is a weaker condition than symmetry — the rectangle has exactly 2 lines of symmetry, both midlines."
+  explanation: "A line of symmetry requires the two halves to be mirror images that align exactly when folded. Fold a rectangle that is not a square from corner to corner: the two triangles are equal, but two corners stick out. Dividing in half by area is a weaker condition than symmetry — the rectangle has exactly 2 lines of symmetry, both midlines."
 
 - question: "A shape can be divided into two halves of equal area without having a line of symmetry."
   type: true-false
@@ -75,6 +85,6 @@ A **line of symmetry** is a line that divides a figure into two halves that are 
 
 Not every shape has a line of symmetry, and those that do may have exactly one or several. The letter A has one vertical line of symmetry. A square has four — the two midlines (horizontal and vertical) and the two diagonals. An equilateral triangle has three lines of symmetry, one through each vertex and the midpoint of the opposite side. A **regular polygon** with n sides always has exactly n lines of symmetry, which is one reason regular polygons feel visually balanced and pleasing. A scalene triangle (all different side lengths) has zero.
 
-A common trap with rectangles: it seems like the diagonal should be a line of symmetry because it "divides the rectangle in half," but half in area is not the same as half in shape. If you fold a non-square rectangle along a diagonal, the corners don't match — you get a right triangle overlapping a right triangle, but the long sides overhang. Only the horizontal and vertical midlines fold a rectangle so both halves line up perfectly. For a square, the diagonals also work, because all sides are equal.
+A common trap with rectangles: it seems like the diagonal should be a line of symmetry because it "divides the rectangle in half," but being equal is not enough: the halves must match when folded. The two triangles are the same size and the same shape, but folded along the diagonal they do not land on each other: two corners stick out. Only the horizontal and vertical midlines fold a rectangle so both halves line up perfectly. For a square, the diagonals also work, because all sides are equal.
 
 Line symmetry shows up everywhere once you start looking: butterfly wings, human faces (approximately), letters of the alphabet, snowflakes, architectural facades, and leaf shapes. In mathematics, it reappears in function graphs — a parabola is symmetric about its vertical axis of symmetry, a foundational concept in algebra. The geometric intuition you build now — what it means for two halves to "match" — carries forward directly into those more abstract settings.

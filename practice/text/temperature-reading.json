@@ -1,0 +1,171 @@
+{
+ "title": "Reading a thermometer",
+ "intro": "Your child is learning to read a thermometer, to know a few fixed temperatures and to spot what spoils a reading.",
+ "errors": {
+  "one-mark-off": {
+   "means": "Your child may have lost count of the marks, or tapped the wrong button.",
+   "next": "Put a finger on the number below the line and hop up mark by mark."
+  },
+  "counts-each-mark-as-one": {
+   "means": "Your child may not have looked at what a mark is worth.",
+   "next": "Count the spaces from one number to the next: five spaces for ten degrees."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be mixing up two that lie close together.",
+   "next": "Lay the two side by side and ask, \"What is different?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be a guess, or something new.",
+   "next": "Look it up in the lesson together, then try again."
+  },
+  "reads-too-soon": {
+   "means": "A thermometer shows a number at once, so it may seem ready.",
+   "next": "Watch the line for a minute and ask, \"Does it still move?\""
+  },
+  "makes-the-heat": {
+   "means": "The line climbs by itself, so the thermometer may seem to make warmth.",
+   "next": "Hold it in cool water and ask, \"Does the water get warmer?\""
+  },
+  "reads-out-of-the-water": {
+   "means": "It is easier to see out of the water.",
+   "next": "Ask, \"What does the bulb feel now?\""
+  },
+  "other-guess": {
+   "means": "This may be a guess, or a word may be new.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "eye-not-level": {
+   "means": "Your child may be standing above the thermometer.",
+   "next": "Move your head up and down and ask, \"Does the number change?\""
+  },
+  "sun-on-the-bulb": {
+   "means": "It is warm in the sunshine, so that reading may seem right for the air.",
+   "next": "Ask, \"What warms the bulb, the air or the Sun?\""
+  },
+  "scale-not-named": {
+   "means": "Both scales are called degrees.",
+   "next": "Ask, \"Would ice melt at this number?\""
+  },
+  "wrong-mark-between": {
+   "means": "Small marks are easy to miss.",
+   "next": "Count the steps between two numbers first."
+  },
+  "broken-is-play": {
+   "means": "The silver drops can look like toys.",
+   "next": "Say, \"Leave the room at once and call a grown-up.\""
+  }
+ },
+ "tasks": {
+  "read-celsius": {
+   "title": "Read Celsius",
+   "about": "This checks whether your child can read a Celsius scale up to 100."
+  },
+  "what-has-this-temperature": {
+   "title": "What is this warm?",
+   "about": "This checks whether your child knows a few fixed temperatures in Celsius."
+  },
+  "can-you-trust-the-number": {
+   "title": "Can you trust it?",
+   "about": "This checks whether your child can find what spoils a reading."
+  },
+  "spoil-the-reading": {
+   "title": "Spoil the reading",
+   "materials": "A kitchen or room thermometer that may get wet, digital or with colored liquid, a plastic cup of cold water from the refrigerator, an ice cube, paper and pencil.",
+   "setup": "First your child stirs and measures the right way: tip in the middle, wait until the number stands still, read with eyes level, write it with C or F.",
+   "say": "\"Now we do it wrong on purpose.\" {bad}. Ask, \"Will the number be too high, too low or the same?\" Usual result: {r}. Ask, \"Why?\" Answer: {ans}. Then ask, \"Write three rules for somebody who has never used a thermometer.\"",
+   "watch": [
+    {
+     "see": "Tells what the tip feels at that moment.",
+     "means": "Your child has the idea behind all the rules.",
+     "next": "Ask, \"Where would you hold it to measure the air in this room?\""
+    },
+    {
+     "see": "Says the thermometer is broken.",
+     "means": "That is a fair thought.",
+     "next": "Measure once more the right way and ask, \"Does it agree with the first time?\""
+    },
+    {
+     "see": "Sees hardly any difference.",
+     "means": "The water is too much like the room.",
+     "next": "Use colder water."
+    },
+    {
+     "see": "Forgets C or F.",
+     "means": "The number seems enough.",
+     "next": "Ask, \"Would this be ice or a bath?\""
+    }
+   ],
+   "safety": "Use only a thermometer with colored alcohol or a digital one, no glass one with silver liquid: that is mercury. If one breaks: everyone and all pets leave the room at once, nobody walks through the drops and no child helps. A grown-up opens a window to the outside, shuts the door to the rest of the home, uses no vacuum and no broom, pours nothing down a drain, calls Poison Help 1-800-222-1222 and asks what to do. Cold or lukewarm water only, never hot. Stay beside your child at the water. Empty every tub, bowl and cup at once after. Never leave the water standing alone: a small child can drown even in a little water. Wipe the wet floor. A kitchen thermometer can have a sharp tip: you hold it, your child reads.",
+   "values": {
+    "read it at once, before the number stands still": "Read it at once, before the number stands still",
+    "lift it out, count to twenty and then read": "Lift it out, count to twenty and then read",
+    "let the tip touch an ice cube in the water": "Let the tip touch an ice cube in the water"
+   }
+  },
+  "hunt-the-warmest-spot": {
+   "title": "Hunt the warmest spot",
+   "materials": "A room thermometer, a clock and paper with a table: place, temperature, C or F.",
+   "setup": "Choose three spots in {where}. Keep out of the sunshine and away from heaters.",
+   "say": "Ask, \"Which will be warmest, and which coolest?\" At each spot wait until the number stands still, at least five minutes, read with eyes level and write it down. Usual result: {r}. Ask, \"How do you know it is the place, and not the time of day?\" Go back to the first spot at the end and measure again. Ask, \"Where would you put the thermometer to tell how warm the room is?\"",
+   "watch": [
+    {
+     "see": "Measures the first spot again.",
+     "means": "Your child checks that nothing else has changed.",
+     "next": "Ask, \"And if it has changed?\""
+    },
+    {
+     "see": "Gets numbers that are all alike.",
+     "means": "That is a true result.",
+     "next": "Ask, \"How small a difference can this thermometer show?\""
+    },
+    {
+     "see": "Holds the bulb with the fingers.",
+     "means": "Then it measures the hand.",
+     "next": "Carry it by the top, or lay it down."
+    },
+    {
+     "see": "Takes the feeling for the number.",
+     "means": "Skin is easily fooled.",
+     "next": "Ask, \"What did your feet say about the floor, and what does the number say?\""
+    }
+   ],
+   "safety": "Use only a thermometer with colored alcohol or a digital one, no glass one with silver liquid: that is mercury. If one breaks: everyone and all pets leave the room at once, nobody walks through the drops and no child helps. A grown-up opens a window to the outside, shuts the door to the rest of the home, uses no vacuum and no broom, pours nothing down a drain, calls Poison Help 1-800-222-1222 and asks what to do. You reach for high places. No climbing, no leaning out of a window. Keep from blind and curtain cords.",
+   "values": {
+    "one room: on the floor, on a table, on a high shelf that you reach for": "one room: on the floor, on a table and on a high shelf that you reach for",
+    "your home: beside a window, in the middle of a room, in a closet": "your home: beside a window, in the middle of a room and in a closet",
+    "outdoors in the shade: on the grass, at child height, under a bush": "the shade outdoors: on the grass, at your child's height and under a bush"
+   }
+  }
+ },
+ "lines": {
+  "points": "Which temperature fits best? Tap one. Then tap the check mark.",
+  "points.why": "The lesson lists them: ice 0, refrigerator 4, room 20, body 37, boiling water 100, bread oven 200.",
+  "points.flip": "What has about this temperature? Tap one. Then tap the check mark.",
+  "points.89-degrees-below-zero-Celsius": "It was about 89 degrees below zero Celsius, in Antarctica.",
+  "trust.soon": "What went wrong? Tap one. Then tap the check mark.",
+  "trust.soon.why": "The bulb was still nearly as warm as the drawer.",
+  "trust.lift": "What will the number be? Tap one. Then tap the check mark.",
+  "trust.lift.why": "In the air the wet bulb cools at once. Read it while the bulb is under water.",
+  "trust.level": "What should Kim do? Tap one. Then tap the check mark.",
+  "trust.level.why": "At a slant the line seems to stand at another mark.",
+  "trust.bottom": "What do you measure? Tap one. Then tap the check mark.",
+  "trust.bottom.why": "Stir, and let a grown-up hold the tip in the middle of the soup.",
+  "trust.sunny": "Which one tells how warm the air is? Tap one. Then tap the check mark.",
+  "trust.sunny.why": "Sunlight warms the bulb itself. Weather stations measure in the shade.",
+  "trust.scale": "What is missing? Tap one. Then tap the check mark.",
+  "trust.scale.why": "30 degrees Celsius is lukewarm. At 30 degrees Fahrenheit water is frozen.",
+  "trust.why": "Why? Tap one. Then tap the check mark.",
+  "trust.why.why": "Warmth makes the liquid swell. The tube is so thin that a little more room shows as a long way up.",
+  "trust.marks": "What does it show? Tap one. Then tap the check mark.",
+  "trust.marks.why": "Four marks make five steps, and 10 ÷ 5 = 2 for each: 22, then 24.",
+  "trust.half": "What do you write? Tap one. Then tap the check mark.",
+  "trust.half.why": "Between two marks you may estimate.",
+  "trust.broken": "What do you do? Tap one. Then tap the check mark.",
+  "trust.broken.why": "Silver liquid is mercury, and its fumes are poison. No broom, no vacuum, and no child helps.",
+  "trust.heat": "What does it do to the water? Tap one. Then tap the check mark.",
+  "trust.heat.why": "It shows the temperature and does not make it.",
+  "trust.mountain": "At how many degrees Celsius might it boil there? Tap one. Then tap the check mark.",
+  "trust.mountain.why": "100 is right by the sea. High up the air pushes less, and water boils sooner.",
+  "points.50-degrees-Celsius": "The hottest deserts get to about 50 degrees Celsius. No weather ever comes near boiling."
+ }
+}

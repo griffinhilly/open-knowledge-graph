@@ -1,0 +1,147 @@
+{
+ "title": "Heredity",
+ "intro": "Your child is learning that heredity is the handing on of instructions, called DNA, from parents to young. DNA is in nearly every cell of every living thing.",
+ "errors": {
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way round, or started from the end.",
+   "next": "Ask, \"Which one is at the very start?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the start and the end but not the middle.",
+   "next": "Ask, \"Could this step happen if that one had not happened yet?\""
+  },
+  "thinks-dna-is-in-everything": {
+   "means": "Your child may take DNA for a part of all things, even water, metal or a picture.",
+   "next": "Ask, \"Does it have cells?\""
+  },
+  "thinks-dna-is-only-in-blood-or-animals": {
+   "means": "Your child may know DNA from detective stories.",
+   "next": "Ask, \"Is it alive? Is it built of cells?\""
+  },
+  "thinks-each-cell-has-other-dna": {
+   "means": "Your child may think each kind of cell has its own DNA, which is a natural guess.",
+   "next": "Say, \"One book, but each cell reads other pages.\""
+  },
+  "thinks-genes-and-dna-are-two-things": {
+   "means": "Your child may keep genes and DNA apart, as many children do who have heard both words.",
+   "next": "Say, \"The thread is DNA. A piece of it is a gene.\""
+  },
+  "thinks-learning-goes-into-dna": {
+   "means": "Your child may think learned things are handed on. This is a common idea.",
+   "next": "Ask, \"Who taught the first parrot?\""
+  },
+  "thinks-one-side-gives-all": {
+   "means": "Your child may think the stronger or the nearer one counts more.",
+   "next": "Ask, \"38 from him and 38 from her: how many would that make?\""
+  },
+  "thinks-place-changes-dna": {
+   "means": "Your child may mix up how something looks and what is written in its DNA.",
+   "next": "Ask, \"What would its seeds grow into, in the sun?\""
+  }
+ },
+ "lines": {
+  "has-dna": "Is there DNA in it? Tap one. Then tap the check mark.",
+  "has-dna.yes": "It is made of cells, or has cells in it, and nearly all cells carry DNA.",
+  "has-dna.no": "It never was alive and has no cells, so there is no DNA in it.",
+  "zoom-in": "Put these in order, from the largest to the smallest. Tap them in order. Then tap the check mark.",
+  "zoom-in.why": "DNA is packed into long threads, the chromosomes. A gene is a short stretch of one thread.",
+  "tomcat-line": "How is DNA handed on? Start with two cells that meet. Tap them in order. Then tap the check mark.",
+  "tomcat-line.why": "The first cell holds DNA from both sides, and every division copies it. A grown animal hands on half.",
+  "pea-line": "How does a pea plant hand on DNA? Start in the flower. Tap them in order. Then tap the check mark.",
+  "pea-line.why": "Plants hand on DNA too, by pollen and egg cells.",
+  "dna-why.cat-38": "How many came from its father? Tap one. Then tap the check mark.",
+  "dna-why.cat-38.why": "Half comes from each side: 19 and 19 make 38 again.",
+  "dna-why.same-dna": "Why are they so different? Tap one. Then tap the check mark.",
+  "dna-why.same-dna.why": "It is like one cookbook in two kitchens: each cooks other pages.",
+  "dna-why.cuttings": "Why? Tap one. Then tap the check mark.",
+  "dna-why.cuttings.why": "DNA gives the instructions. Light, water and food decide what becomes of them.",
+  "dna-why.parrot": "How many words does the chick know? Tap one. Then tap the check mark.",
+  "dna-why.parrot.why": "What is learned is not written into DNA. Being able to learn sounds is.",
+  "dna-why.cheek": "What can be done? Tap one. Then tap the check mark.",
+  "dna-why.cheek.why": "Nearly every part of the body has cells with DNA.",
+  "dna-why.gene-dna": "How do they belong together? Tap one. Then tap the check mark.",
+  "dna-why.gene-dna.why": "DNA is the long thread. Genes are pieces of it with instructions.",
+  "dna-why.eat-tomato": "What happens to that DNA? Tap one. Then tap the check mark.",
+  "dna-why.eat-tomato.why": "People have always eaten DNA, with every meal.",
+  "dna-why.strong-one": "Who gave it more chromosomes? Tap one. Then tap the check mark.",
+  "dna-why.strong-one.why": "Strength and size do not matter here. Half comes from each.",
+  "dna-why.two-litters": "Why? Tap one. Then tap the check mark.",
+  "dna-why.two-litters.why": "Which half a young one gets is a matter of chance, every time."
+ },
+ "tasks": {
+  "is-there-dna-in-it": {
+   "title": "Is there DNA",
+   "about": "This checks whether your child can tell what has DNA in it."
+  },
+  "from-cat-to-gene": {
+   "title": "From cat to gene",
+   "about": "This checks whether your child can order cell, chromosome and gene, and the steps of handing on."
+  },
+  "dna-at-work": {
+   "title": "DNA at work",
+   "about": "This checks whether your child can reason with halves, copies and use of DNA."
+  },
+  "copy-it-five-times": {
+   "title": "Copy the copy",
+   "materials": "Paper cut into five strips, a pencil and a clock with seconds.",
+   "setup": "Write this code on the first strip: {code}. Say, \"DNA is a very long message with only four letters: A, T, G and C.\"",
+   "say": "\"A cell copies its DNA before it divides. Now you are the cell.\" Your child copies the strip in twenty seconds, hides the old one and copies the copy, four times in all. If two play, take turns. Then lay the first and the last side by side. Ask, \"Is it still the same? Where did a change begin?\" What to see: {slip}. Say, \"A real cell copies billions of letters and checks its own work. Now and then a change stays.\" Ask, \"What would a change in a skin cell of a cat mean for its kittens?\" Nothing: only changes in egg or sperm cells can be handed on.",
+   "watch": [
+    {
+     "see": "Finds where the slip began.",
+     "means": "Your child may see that copies hand on mistakes too.",
+     "next": "Ask, \"Is a change always bad?\" No: many do nothing, and a few even help."
+    },
+    {
+     "see": "Makes no slip at all.",
+     "means": "This is careful work, as cells do most of the time.",
+     "next": "Use half the time, or a code twice as long."
+    },
+    {
+     "see": "Says the change comes because the cell wants it.",
+     "means": "This sounds as if it could choose.",
+     "next": "Ask, \"Did you want your slip?\""
+    },
+    {
+     "see": "Reading and writing the letters is slow.",
+     "means": "That is fine; the point is copying.",
+     "next": "Use only six letters, or colored dots."
+    }
+   ]
+  },
+  "where-is-the-mix-up": {
+   "title": "Find the mix-up",
+   "materials": "Nothing.",
+   "setup": "Read the idea aloud as if a friend had said it.",
+   "say": "\"A friend says that {idea}. What is right about it, and what is not?\" Answer: {ans}. Then ask: {ask}",
+   "watch": [
+    {
+     "see": "Keeps what is right and mends the rest.",
+     "means": "Your child may have a clear picture.",
+     "next": "Ask your child to make up a mix-up for you."
+    },
+    {
+     "see": "Agrees with the friend.",
+     "means": "Many people get such ideas from films.",
+     "next": "Read the idea again slowly. Ask, \"Which word in it would you change?\""
+    },
+    {
+     "see": "Knows the words, but not where things are.",
+     "means": "This is very common: people have heard of genes and DNA without a picture.",
+     "next": "Put in order: cat, cell, nucleus, chromosome, gene."
+    },
+    {
+     "see": "Starts to talk about own looks or family.",
+     "means": "This is a natural link, sometimes a tender one.",
+     "next": "Listen and do not ask for more; families are made in many ways. Go back to the animals and plants."
+    }
+   ],
+   "values": {
+    "where in an apple is there DNA? (in every cell: skin, flesh and seeds)": "Where in an apple is there DNA? (In every cell: skin, flesh and seeds.)",
+    "what is a gene, if DNA is a very long recipe book? (one recipe)": "What is a gene, if DNA is a very long recipe book? (One recipe.)",
+    "how could you test it? (seeds of one plant in a big and a small pot)": "How could you test it? (Seeds of one plant in a big and a small pot.)",
+    "what would you compare to find out? (puppies of trained and untrained mothers of the same kind)": "What would you compare to find out? (Puppies of trained and untrained mothers of the same kind.)"
+   }
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "spatial-awareness-depth-on-flat-surfaces",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"It stands closer\"",
+   "new": "    - \"It stands much closer\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

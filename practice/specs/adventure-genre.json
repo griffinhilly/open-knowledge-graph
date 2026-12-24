@@ -1,0 +1,574 @@
+{
+ "topic": "adventure-genre",
+ "understand": {
+  "what": "an adventure takes somebody out of ordinary days, into danger or the unknown",
+  "need": "three things: they want something, something stands in the way, and they have to act",
+  "far": "there is often a journey; it does not have to be far: an attic or a flooded field can do",
+  "not": "a long trip where all goes well is not an adventure; a dragon or a ship alone does not make one",
+  "end": "they may win, turn back or find something else; some of them change, some do not",
+  "mix": "an adventure can also be a fantasy, a mystery or a story that could happen",
+  "who": "anybody can be at the center: girl or boy, old or young, strong or not"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells the start of an adventure from a calm trip or a calm day in a strange place"
+  },
+  "quest": {
+   "claim": "recognize",
+   "does": "finds the goal, the obstacle, the choice and the way it ends"
+  },
+  "map": {
+   "claim": "explain",
+   "does": "draws the way of a story and says where it could have gone another way"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "plans an adventure with a goal, obstacles and a price"
+  },
+  "claims": {
+   "claim": "transfer",
+   "does": "tests a rule about adventures on a story they know"
+  }
+ },
+ "errors": {
+  "far-is-enough": {
+   "looks": "takes a far place for an adventure, or a near one for none",
+   "suggests": "may go by the distance",
+   "next": "ask: does anything go wrong there? what does somebody have to do about it?"
+  },
+  "creature-is-enough": {
+   "looks": "takes a dragon, a knight or a wizard for an adventure",
+   "suggests": "may go by who is in it",
+   "next": "ask: what trouble is he in?"
+  },
+  "adventure-word": {
+   "looks": "goes by a word such as pirates, boat or captain",
+   "suggests": "may be picking on one word",
+   "next": "ask: is anybody in danger, or does anybody have to act?"
+  },
+  "misses-the-danger": {
+   "looks": "calls a story with real danger calm",
+   "suggests": "may have read past what could happen",
+   "next": "ask: what could go wrong here in the next minute?"
+  },
+  "takes-what-happened-for-the-goal": {
+   "looks": "takes something that happened on the way for the goal",
+   "suggests": "may mix up what they wanted and what they got",
+   "next": "ask: what did they want on the first line?"
+  },
+  "takes-the-first-step": {
+   "looks": "picks the first thing somebody did",
+   "suggests": "may not have compared the hard moments",
+   "next": "ask: where did they have to give something up?"
+  },
+  "takes-the-failed-try": {
+   "looks": "picks a try that failed",
+   "suggests": "may stop at the first try",
+   "next": "ask: did that work?"
+  },
+  "misses-the-change": {
+   "looks": "says a person was never afraid",
+   "suggests": "may think that brave people feel no fear",
+   "next": "read the first line again: what does it say about her?"
+  },
+  "thinks-the-hero-must-win": {
+   "looks": "says they reached the goal, though they did not",
+   "suggests": "may be telling how such stories often go",
+   "next": "read the last line again: where are they?"
+  },
+  "mixes-up-the-people": {
+   "looks": "gives one person’s wish to another",
+   "suggests": "may have lost track of who is who",
+   "next": "say each name or number and what that one wants"
+  },
+  "takes-a-small-trouble": {
+   "looks": "picks the smaller trouble",
+   "suggests": "may take the loudest thing for the danger",
+   "next": "ask: which one cannot wait?"
+  },
+  "not-in-the-text": {
+   "looks": "picks something the text does not say",
+   "suggests": "may be filling a gap with own ideas",
+   "next": "ask: which words say so?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "adventure-or-calm",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "a": "an adventure",
+     "n": "calm all the way"
+    },
+    "items": [
+     {
+      "t": "The flood took the bridge. Bo must cross to his little sister.",
+      "g": "a",
+      "e": {
+       "n": "misses-the-danger"
+      },
+      "w": "near"
+     },
+     {
+      "t": "A family flies around the world and rests at each hotel.",
+      "g": "n",
+      "e": {
+       "a": "far-is-enough"
+      },
+      "w": "far"
+     },
+     {
+      "t": "Two girls follow an old map into a cave, and the lamp goes out.",
+      "g": "a",
+      "e": {
+       "n": "misses-the-danger"
+      }
+     },
+     {
+      "t": "A dragon bakes bread for his neighbors every morning.",
+      "g": "n",
+      "e": {
+       "a": "creature-is-enough"
+      },
+      "w": "odd"
+     },
+     {
+      "t": "Grandma sails for help through a storm.",
+      "g": "a",
+      "e": {
+       "n": "misses-the-danger"
+      }
+     },
+     {
+      "t": "Sam sails a toy boat in the tub and then eats supper.",
+      "g": "n",
+      "e": {
+       "a": "adventure-word"
+      },
+      "w": "word"
+     },
+     {
+      "t": "The tide is rising, and the rocks are cutting them off.",
+      "g": "a",
+      "e": {
+       "n": "misses-the-danger"
+      }
+     },
+     {
+      "t": "The knight waters his roses and takes a nap.",
+      "g": "n",
+      "e": {
+       "a": "creature-is-enough"
+      },
+      "w": "odd"
+     },
+     {
+      "t": "Fog hides the path. The guide has lost his compass.",
+      "g": "a",
+      "e": {
+       "n": "misses-the-danger"
+      }
+     },
+     {
+      "t": "They ride the train to the sea and build a sand castle.",
+      "g": "n",
+      "e": {
+       "a": "far-is-enough"
+      },
+      "w": "far"
+     },
+     {
+      "t": "A mouse must pass the sleeping cat to free his brother.",
+      "g": "a",
+      "e": {
+       "n": "misses-the-danger"
+      },
+      "w": "near"
+     },
+     {
+      "t": "Mia reads about pirates on the sofa, with tea.",
+      "g": "n",
+      "e": {
+       "a": "adventure-word"
+      },
+      "w": "word"
+     },
+     {
+      "t": "The last bus has gone, and wolves howl near the road.",
+      "g": "a",
+      "e": {
+       "n": "misses-the-danger"
+      }
+     },
+     {
+      "t": "A captain counts his clean plates in the harbor.",
+      "g": "n",
+      "e": {
+       "a": "adventure-word"
+      },
+      "w": "word"
+     },
+     {
+      "t": "Lea hides on a ship to find her stolen horse.",
+      "g": "a",
+      "e": {
+       "n": "misses-the-danger"
+      }
+     },
+     {
+      "t": "On the moon, two friends play cards and chat.",
+      "g": "n",
+      "e": {
+       "a": "far-is-enough"
+      },
+      "w": "far"
+     },
+     {
+      "t": "The rope bridge sways, and one plank is already gone.",
+      "g": "a",
+      "e": {
+       "n": "misses-the-danger"
+      }
+     },
+     {
+      "t": "A wizard sorts his socks by color.",
+      "g": "n",
+      "e": {
+       "a": "creature-is-enough"
+      },
+      "w": "odd"
+     },
+     {
+      "t": "He has one day to carry the medicine over the pass.",
+      "g": "a",
+      "e": {
+       "n": "misses-the-danger"
+      }
+     },
+     {
+      "t": "Dad shows photos of a jungle he once visited.",
+      "g": "n",
+      "e": {
+       "a": "adventure-word"
+      },
+      "w": "word"
+     }
+    ]
+   }
+  },
+  {
+   "id": "on-the-quest",
+   "can": "quest",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "quest",
+    "items": [
+     {
+      "id": "goat",
+      "show": "Tam climbed the cliff for his goat. The path broke behind him. He tied his belt to the goat’s collar, and she led him down a way he had never seen.",
+      "a": "get his goat back",
+      "no": {
+       "find a new path": "takes-what-happened-for-the-goal",
+       "climb higher than anyone": "not-in-the-text"
+      }
+     },
+     {
+      "id": "island",
+      "show": "Ruth rowed to the island to find gold. She found a boy instead, alone and hungry. The boat could carry the gold or the boy. She rowed home without gold.",
+      "a": "choose between gold and the boy",
+      "no": {
+       "row a boat to the island": "takes-the-first-step",
+       "fight for the gold": "not-in-the-text"
+      }
+     },
+     {
+      "id": "door",
+      "show": "The king’s guard was strong and proud. The door had no lock and no handle. He pushed all night. At dawn he said, “Please,” and it opened.",
+      "a": "one polite word",
+      "no": {
+       "his great strength": "takes-the-failed-try",
+       "a golden key": "not-in-the-text"
+      }
+     },
+     {
+      "id": "snow",
+      "show": "Ila was afraid of the dark. The lamp blew out in the snow, and her brother could not walk. She sang so that he would not hear her shake, and pulled the sled home.",
+      "a": "she can act while she is afraid",
+      "no": {
+       "she has never been afraid": "misses-the-change",
+       "she likes to walk in snow": "not-in-the-text"
+      }
+     },
+     {
+      "id": "letter",
+      "show": "Finn had to bring a letter to the queen before noon. A river, a bull and a broken wheel stopped him. He came at one o’clock. “Tomorrow would have done,” said the queen.",
+      "a": "he had to be there by noon",
+      "no": {
+       "the bull ran after him": "not-in-the-text",
+       "the queen was ill": "not-in-the-text"
+      }
+     },
+     {
+      "id": "mountain",
+      "show": "They wanted to reach the top. An hour below it, clouds came in. Ada looked up for a long time. Then she turned the others around, and all five slept at home.",
+      "a": "safe, but not at the top",
+      "no": {
+       "they all stand on the top": "thinks-the-hero-must-win",
+       "they get lost in the clouds": "not-in-the-text"
+      }
+     },
+     {
+      "id": "attic",
+      "show": "Omar never left the house that day. A noise in the attic had to have a reason. He went up, past the broken step, with only a candle stub. The owl looked back at him.",
+      "a": "in the attic",
+      "no": {
+       "in a far forest": "far-is-enough",
+       "nowhere, he stayed home": "far-is-enough"
+      }
+     },
+     {
+      "id": "three",
+      "show": "Three sisters set out for the well of truth. The first wanted fame, the second a crown. The third wanted to ask why their mother never laughed. Only she kept walking when the road ended.",
+      "a": "a question about her mother",
+      "no": {
+       "a wish to be famous": "mixes-up-the-people",
+       "a wish for a crown": "mixes-up-the-people"
+      }
+     },
+     {
+      "id": "raft",
+      "show": "The raft hit a rock, and the food was gone. Jon wanted to go on. Pia wanted to turn back. They argued while the water rose. Then a log floated by, and both grabbed it.",
+      "a": "the water was rising",
+      "no": {
+       "they had run out of ideas": "not-in-the-text",
+       "they had an argument": "takes-a-small-trouble"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "draw-the-way",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "Kit had to bring a bell to the lighthouse before the fog came. The road was under water, so she took the wall. On the wall sat a goose that let nobody by. Kit gave it her bread. She got there hungry, rang the bell, and heard a ship turn away from the rocks.",
+      "stops": "the water on the road; the goose on the wall"
+     },
+     {
+      "story": "Two brothers looked for their donkey in the hills. At the fork one wanted left and one wanted right, so each went alone. Night fell. Each heard the other calling and walked toward the voice. Between them stood the donkey, eating.",
+      "stops": "the fork where they could not agree; the dark"
+     },
+     {
+      "story": "An old beekeeper followed her lost bees over the river, on a raft made of a door. The door turned around and around. She steered with a broom. On the other side the bees sat in a hollow tree. She looked at them, nodded, and paddled home without them.",
+      "stops": "the river; the door that would not go straight"
+     }
+    ]
+   },
+   "materials": "paper and pencil; a story you both know, or the one printed here",
+   "setup": "choose a story you both know from a book, a film or somebody’s telling | or read this one aloud: {story}",
+   "ask": "child draws the way as a line, from start to end, and marks: where they set out, each place where something stopped them, the hardest moment | in the story printed here, stopped by: {stops} | then child puts a second line where somebody could have chosen something else | ask: what would have happened on that way? | last: is anybody different at the end? it is fine if nobody is",
+   "watch": [
+    {
+     "see": "marks the obstacles and gives the other way its own trouble",
+     "means": "may see that choices make an adventure",
+     "next": "ask: which choice cost the most?"
+    },
+    {
+     "see": "draws only the places",
+     "means": "has the journey and not yet the trouble",
+     "next": "point to one place and ask: what stopped them here?"
+    },
+    {
+     "see": "says the hero learned nothing",
+     "means": "may be right; not every adventure changes somebody",
+     "next": "ask: would they go again?"
+    },
+    {
+     "see": "does not like to draw",
+     "means": "the way can also be laid out with spoons and cups",
+     "next": "child lays it and tells it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "no-easy-way",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a baker who is afraid of heights",
+      "goal": "to bring a cake to the top of a tower"
+     },
+     {
+      "who": "a very small dog",
+      "goal": "to cross the city and find its family"
+     },
+     {
+      "who": "a grandfather with a bad knee",
+      "goal": "to return a borrowed boat before dark"
+     },
+     {
+      "who": "a girl who hates to ask for help",
+      "goal": "to get across a desert that nobody crosses alone"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a story only, told or drawn; nobody goes anywhere | the hero: {who} | the goal: {goal}",
+   "ask": "child decides: two things that stand in the way, one thing the hero is afraid of, and one thing it costs to get there | rule: no luck and no spell may solve it | child tells it, with the hardest moment in the middle | then ask: what if the hero turned back? would that be a bad ending?",
+   "watch": [
+    {
+     "see": "the obstacles grow, and the hero has to choose",
+     "means": "may know how an adventure is built",
+     "next": "child writes it down, or tells it to somebody new"
+    },
+    {
+     "see": "one fight after another",
+     "means": "action is fun; the reason may be missing",
+     "next": "ask: why does it matter so much to this hero?"
+    },
+    {
+     "see": "the hero gets there at once",
+     "means": "may be in a hurry to win",
+     "next": "say: and just then ... and let child go on"
+    },
+    {
+     "see": "wants to try it outside",
+     "means": "a wish to move, which is good",
+     "next": "say what is only for stories; plan a walk that you come on"
+    }
+   ],
+   "safety": "cliffs, caves, deep water, flood water, ice and going off alone belong in the story only; real trips: a grown-up comes along"
+  },
+  {
+   "id": "test-the-rule",
+   "can": "claims",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "An adventure must go far away.",
+      "breaks": "a boy alone in a dark attic with a strange noise",
+      "view": "the unknown can be very near; what counts is that they do not know what waits"
+     },
+     {
+      "claim": "The hero of an adventure must be strong.",
+      "breaks": "a mouse who gets past a cat by thinking",
+      "view": "being clever, patient or kind gets people through, too"
+     },
+     {
+      "claim": "In an adventure the hero always gets the treasure.",
+      "breaks": "a climber who turns back below the top, and everybody gets home",
+      "view": "some lose the treasure, or find that they want something else"
+     },
+     {
+      "claim": "Every trip is an adventure.",
+      "breaks": "a week at a hotel where all goes well",
+      "view": "people do say so about a nice trip; in a story there has to be some trouble or something unknown"
+     }
+    ]
+   },
+   "materials": "none; a book or a film helps if you have one",
+   "setup": "say: somebody told me: {claim}",
+   "ask": "ask: is that so? can you think of a story that breaks the rule? | any story counts: a book, a film, one that somebody told you, one that you make up now | one that breaks it: {breaks} | one view: {view} | then child makes a better rule: a story is an adventure when ...",
+   "watch": [
+    {
+     "see": "finds a story that breaks the rule",
+     "means": "may be testing a rule the right way",
+     "next": "ask: does your own rule hold for that story too?"
+    },
+    {
+     "see": "agrees with the claim",
+     "means": "it fits many well-known stories",
+     "next": "tell the one printed here and ask: adventure or not?"
+    },
+    {
+     "see": "makes a rule with danger, a wish or something in the way",
+     "means": "close to what readers mean by the word",
+     "next": "try the rule on a calm trip to the shop"
+    },
+    {
+     "see": "says it depends",
+     "means": "fair; kinds of story overlap",
+     "next": "ask: on what does it depend?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "boys or girls": "said in the lesson; a game that asks it would only plant the idea",
+  "favorite adventure": "taste; never marked",
+  "order of events in a quest": "sequence-of-events covers it"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Adventure_fiction",
+  "https://www.education.ne.gov/wp-content/uploads/2019/03/Improving-Reading-Comprehension-in-Kindergarten-through-3rd-Grade-Recommendation-2.pdf"
+ ],
+ "lines": {
+  "kind": "could this be the heart of an adventure story, or is it calm all the way?",
+  "kind.a": "there is danger or something unknown, and somebody has to do something about it",
+  "kind.n": "nobody is in trouble and nothing stands in the way; far places and strange creatures do not make an adventure by themselves",
+  "kind.near": "the way is short, but it is dangerous and it matters; an adventure does not have to go far",
+  "kind.far": "it is a long way off, but nothing goes wrong and nobody has to be brave or clever",
+  "kind.odd": "a dragon, knight or wizard can have a quiet day; here nobody is in trouble",
+  "kind.word": "it has a ship, pirates or a jungle in it, but nobody is in danger or has to act",
+  "quest.goat": "what did Tam set out to do?",
+  "quest.goat.why": "he climbed for his goat; the new path was a surprise on the way",
+  "quest.island": "what was the hardest thing Ruth had to do?",
+  "quest.island.why": "the rowing is told in a few words; at the choice she has to give something up",
+  "quest.door": "what got the guard through the door?",
+  "quest.door.why": "he pushed all night and failed; it opened when he said please",
+  "quest.snow": "what does this show about Ila?",
+  "quest.snow.why": "she shakes and still pulls; being brave does not mean having no fear",
+  "quest.letter": "what made Finn hurry?",
+  "quest.letter.why": "the letter had to be there before noon; many adventures have a clock in them",
+  "quest.mountain": "how does this adventure end?",
+  "quest.mountain.why": "they turned around and slept at home; an adventure can end without the prize",
+  "quest.attic": "where is the unknown place in this story?",
+  "quest.attic.why": "he does not leave the house, but he goes up into a place where he does not know what waits",
+  "quest.three": "what kept the third sister going?",
+  "quest.three.why": "fame and a crown were what the others wanted; her question was about their mother",
+  "quest.raft": "what was the danger right then?",
+  "quest.raft.why": "they argued about the way, but the rising water could not wait"
+ }
+}

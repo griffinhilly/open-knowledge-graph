@@ -1,0 +1,11 @@
+{
+ "id": "personal-boundaries",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Tell everyone else that they are mean\", \"Tell your friend clearly: 'Please stop. I do not like that teasing'\", \"Ignore it and hope they figure it out\", \"Tease them about something that they do not like\"]",
+   "new": "  options: [\"Tell everyone else that they are mean\", \"Tell your friend clearly: 'Please stop. I do not like that teasing'\", \"Ignore it and hope they figure it out\", \"Tease them back about something that they do not like either\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "title": "Air pressure and wind",
+ "intro": "Your child is learning that air has weight and presses on everything, also when it is still. Wind is air moving from higher toward lower pressure.",
+ "errors": {
+  "still-air-does-not-press": {
+   "means": "We feel moving air and not still air, so your child may think only wind presses.",
+   "next": "Ask, \"What holds a suction cup on the wall in a room with no wind?\""
+  },
+  "turns-the-wind-round": {
+   "means": "High and low may sound like up and down to your child.",
+   "next": "Say, \"Think of a pumped-up tire with a hole. Which way does the air go?\""
+  },
+  "mixes-height-and-pressure": {
+   "means": "A high place and high pressure share a word.",
+   "next": "Ask, \"Who carries more pillows, the lowest or the highest in the pile?\""
+  },
+  "something-pushes-the-wind": {
+   "means": "Trees do wave when it blows, so your child may think something like that makes the wind.",
+   "next": "Ask, \"Is there wind on the open sea, where no tree stands?\""
+  }
+ },
+ "tasks": {
+  "more-or-less-pressure": {
+   "title": "More or less?",
+   "about": "This checks whether your child can find where the air presses more and where less."
+  },
+  "why-does-it-blow": {
+   "title": "Why does it blow?",
+   "about": "This checks whether your child can explain wind and pressure in new cases."
+  },
+  "upside-down-cup": {
+   "title": "Upside-down cup",
+   "materials": "A plastic cup with a smooth rim, {cover}, larger than the rim, water, a deep tub or the bathtub and a towel.",
+   "setup": "Work over the tub. Fill the cup to the very brim. Lay the cover on top so that no bubble is left. Hold the cover with a flat hand, turn the cup over, then slowly take the hand away.",
+   "say": "Ask, \"What will happen when I let go?\" Usual result: the cover stays and the water stays in, for a while. Ask, \"The water is heavy. What holds it up?\" Answer: the air below pushes up on the cover, harder than the small weight of the water pushes down, and the wet rim keeps air out. Then: {more}.",
+   "values": {
+    "turn the cup slowly on its side: does the card still hold? what does that say about where air pushes? (from all sides)": "turn the cup slowly on its side and ask, \"Does the card still hold? What does that say about where air pushes?\" (From all sides)",
+    "lift one edge of the cover a tiny bit with a fingernail: what happens? why? (air gets in, and the water falls)": "lift one edge of the cover a tiny bit with a fingernail and ask, \"What happens? Why?\" (Air gets in, and the water falls)"
+   },
+   "watch": [
+    {
+     "see": "Says that air pushes from below.",
+     "means": "Your child knows that still air presses, and not only downward.",
+     "next": "Ask, \"Would it work on the moon, with no air?\""
+    },
+    {
+     "see": "Says the water sticks or glues the card.",
+     "means": "The wet rim helps to seal, so this is partly right.",
+     "next": "Make a small hole in the bottom of the cup yourself and try again. Air gets in above, and the water falls, though the card is just as wet."
+    },
+    {
+     "see": "It falls at once.",
+     "means": "There may be a bubble, a bent cover or a rough rim.",
+     "next": "Fill to the brim, use a flatter cover, and press for a moment."
+    }
+   ],
+   "safety": "Work over a tub, not over a plug, a phone or a book. Use a plastic cup, not glass. You cut the piece from the lid; its edges can be sharp. Stay beside your child at the water. Empty every tub, bowl and cup at once after: a small child can drown even in a little water. Wipe the wet floor."
+  },
+  "two-winds-in-a-doorway": {
+   "title": "Two winds in a door",
+   "materials": "A strip of thin tissue paper, about as long as a hand, tape and a pencil to hang it from.",
+   "setup": "Tape the strip to the pencil so that it hangs free. Close windows. Turn off fans and any heating or cooling that blows air. After you open the door, wait about ten seconds until its own swirl is over. Keep still and breathe away from the strip. The place for the strip: {place}.",
+   "say": "Ask, \"Which way will the strip lean near the floor? And near the top?\" Let your child try low first. You hold it for the high place. Usual result: {low}; {high}. Ask, \"Nobody blew. What moved the air?\" Answer: cool air is heavier; it presses a little more and flows in below, and warm air goes out above. Ask, \"Where on Earth is there a warm side and a cool side?\" Land and sea, or the equator and the poles.",
+   "watch": [
+    {
+     "see": "Says cool air pushes in where warm air rises.",
+     "means": "Your child has the idea behind real wind.",
+     "next": "Ask, \"Which way does the wind blow at a beach on a hot afternoon?\""
+    },
+    {
+     "see": "Says heat pulls the air in.",
+     "means": "Air is not pulled. It is pushed.",
+     "next": "Ask, \"Which side presses harder?\""
+    },
+    {
+     "see": "The strip hardly moves.",
+     "means": "The two sides are too much alike.",
+     "next": "Wait for a colder day, or try the refrigerator."
+    }
+   ],
+   "safety": "No candle, no flame, no heater: tissue burns at once. No child on a chair or a ladder. Keep fingers away from the hinge side of a door. Tissue scraps are not for a child who mouths things."
+  },
+  "mend-the-wind-idea": {
+   "title": "Mend the wind idea",
+   "materials": "Nothing but this card.",
+   "setup": "Read the sentence as if a friend had said it.",
+   "say": "Say, \"A friend says: {idea}.\" Ask, \"Is that right? How would you explain it?\" Answer: {ans}. Then ask, {ask2}.",
+   "values": {
+    "no: still air presses too, on every bit of you; a suction cup is held on by still air": "no. Still air presses too, on every bit of you. A suction cup is held on by still air",
+    "no: the words mean how hard the air presses; going up, the pressure gets lower": "no. The words mean how hard the air presses. Going up, the pressure gets lower",
+    "no: it blows away from there, like air out of a tire, toward the place with less": "no. It blows away from there, like air out of a tire, toward the place with less",
+    "no: the wind carries the clouds": "no. The wind carries the clouds",
+    "where at home does still air hold something? (a suction cup, a straw, a lid that will not come off a cold jar)": "\"Where at home does still air hold something?\" (A suction cup, a straw, a lid that will not come off a cold jar)",
+    "what better words could they have chosen? (strong and weak, for example)": "\"What better words could they have chosen?\" (Strong and weak, for example)",
+    "when does it stop? (when both sides press alike)": "\"When does it stop?\" (When both sides press alike)",
+    "is there wind under a blue sky? how do you know? (flags, leaves, hair)": "\"Is there wind under a blue sky? How do you know?\" (Flags, leaves, hair)"
+   },
+   "watch": [
+    {
+     "see": "Gives an example from home.",
+     "means": "Your child can use the idea.",
+     "next": "Ask your child to make up the next wrong sentence."
+    },
+    {
+     "see": "Says the friend is right.",
+     "means": "The words lead there by themselves.",
+     "next": "Think of a tire with a hole together, and tell the story from there."
+    },
+    {
+     "see": "Knows it is wrong, but not why.",
+     "means": "This is a good start.",
+     "next": "Ask, \"Which single word would you change?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "more-or-less": "Does the air press more here, or less? Tap one. Then tap the check mark.",
+  "more-or-less.hi": "This is higher pressure: more air is pressing here.",
+  "more-or-less.lo": "This is lower pressure: less air is pressing here.",
+  "more-or-less.r1": "At the beach you have all the air of the mountain and more above you.",
+  "more-or-less.r2": "The deeper you are, the more air is above you.",
+  "more-or-less.r3": "Air is pushed out of the place with more pressure.",
+  "more-or-less.r4": "H stands for high pressure.",
+  "more-or-less.r5": "A lot of air is packed into little room.",
+  "more-or-less.r6": "Cool air is packed closer, so more of it presses down.",
+  "more-or-less.r7": "High pressure often brings clear, calm weather.",
+  "more-or-less.r8": "The gas inside is squeezed. You hear it rush out when the bottle is opened.",
+  "more-or-less.r9": "Pumps keep more air in the cabin than there is outside.",
+  "more-or-less.r10": "There is a little more air above the foot than above the roof.",
+  "more-or-less.r11": "Most of the air lies below the top, so less presses from above.",
+  "more-or-less.r12": "Air flows to the place with less pressure.",
+  "more-or-less.r13": "L stands for low pressure.",
+  "more-or-less.r14": "Warm air is spread out and light, so it presses less on the ground.",
+  "more-or-less.r15": "In low pressure air rises and cools, and clouds form.",
+  "more-or-less.r16": "A hurricane is a very deep low. That is why the wind rushes in so hard.",
+  "more-or-less.r17": "Up there about three quarters of the air is already below you.",
+  "more-or-less.r18": "You take air out of the straw. The air outside then pushes the drink up.",
+  "more-or-less.r19": "The fan pushes air out, so the air of the room streams in.",
+  "more-or-less.r20": "Some of the air is now below you, so less presses from above.",
+  "wind-why.sea": "Which way does the wind blow at the ground? Tap one. Then tap the check mark.",
+  "wind-why.sea.why": "Pressure is lower over the warm land, so cooler air flows in from the sea.",
+  "wind-why.map": "Where is the wind stronger? Tap one. Then tap the check mark.",
+  "wind-why.map.why": "The same drop over a shorter way is like a steeper hill: the air moves faster.",
+  "wind-why.feel": "Why not? Tap one. Then tap the check mark.",
+  "wind-why.feel.why": "The pushes from all sides cancel, and your body pushes back from inside.",
+  "wind-why.ears": "What has changed? Tap one. Then tap the check mark.",
+  "wind-why.ears.why": "The air in your ear still has the pressure of the valley until some of it gets out.",
+  "wind-why.trees": "What would show that this is wrong? Tap one. Then tap the check mark.",
+  "wind-why.trees.why": "There are no trees at sea, and the wind there is often stronger.",
+  "wind-why.chips": "Why? Tap one. Then tap the check mark.",
+  "wind-why.chips.why": "The air inside is the same. Outside there is less to hold it in.",
+  "wind-why.spin": "What is the better answer? Tap one. Then tap the check mark.",
+  "wind-why.spin.why": "Air that flows from high to low is turned aside a little by the spin.",
+  "wind-why.night": "What may the wind do now? Tap one. Then tap the check mark.",
+  "wind-why.night.why": "Now the sea is the warmer side, so the air at the ground flows toward it.",
+  "wind-why.tire": "Why does it go out and not in? Tap one. Then tap the check mark.",
+  "wind-why.tire.why": "Air goes from higher to lower pressure. Nothing pulls, it is pushed."
+ }
+}

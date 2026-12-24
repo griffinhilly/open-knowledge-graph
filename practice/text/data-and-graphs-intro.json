@@ -1,0 +1,167 @@
+{
+ "title": "Sorting and simple graphs",
+ "intro": "Your child is learning to sort first, then count, then show what was counted. The groups come from a rule, and another rule gives another graph of the same things.",
+ "errors": {},
+ "tasks": {
+  "one-square-each": {
+   "title": "One square each",
+   "materials": "{things}, a big sheet of paper, a crayon and a cloth or blanket.",
+   "setup": "Draw three columns of seven squares, all starting at the same bottom line, with a small picture under each. Put the things in one mixed pile.",
+   "say": "\"Sort the pile. Then color one square for each thing, from the bottom up.\" Cover the things with the cloth and ask, \"How many {first} are under there? Which kind has most? How do you know?\" The answer: {ans}. Most: {most}.",
+   "watch": [
+    {
+     "see": "Colors one square for each thing and reads the numbers from the squares.",
+     "means": "Your child may see what a square stands for.",
+     "next": "Take one thing out from under the cloth and ask, \"What has to change on the paper?\""
+    },
+    {
+     "see": "Colors a whole column, or squares beyond the number.",
+     "means": "Coloring may be the fun part.",
+     "next": "Take one thing, color one square and put that thing aside. Then take the next one."
+    },
+    {
+     "see": "Says one, because it is one tower.",
+     "means": "Your child may see the column as one thing.",
+     "next": "Touch the squares one by one and name the thing for each: this spoon, sock, block or book, and this one."
+    },
+    {
+     "see": "Says {f1} for {first}.",
+     "means": "Your child may be counting the little picture below too.",
+     "next": "Cover the picture and say, \"That is the name, not one of them.\""
+    },
+    {
+     "see": "Tells from memory rather than from the squares.",
+     "means": "Remembering is good too.",
+     "next": "Ask, \"How could someone who never saw the pile find out?\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Keep the cloth on the things, and put nothing over a face."
+  },
+  "who-is-in-the-wrong-place": {
+   "title": "In the wrong place",
+   "materials": "You need {in1}, plus {in2}.",
+   "setup": "Make two columns on the floor, both starting at the same line, one thing behind the other, with the same spacing. The first column is for {k1}: {in1}. The second is for {k2}: {in2}.",
+   "say": "\"One column is for {k1}, one for {k2}. Something is not where it belongs. What has to move?\" After the move, ask, \"How many are in each now? What is different?\" The answer: {odd} moves. The columns go from {b1} and {b2} to {a1} and {a2}, and {say}.",
+   "watch": [
+    {
+     "see": "Moves {odd} and tells the new numbers.",
+     "means": "Your child may see that one wrong place changes two groups.",
+     "next": "Let your child put something in the wrong place for you to find."
+    },
+    {
+     "see": "Moves it but tells only one new number.",
+     "means": "Your child may not notice that the other column changed too.",
+     "next": "Ask, \"And the column it came from?\""
+    },
+    {
+     "see": "Has a good reason to leave it, such as \"we play with it.\"",
+     "means": "That is a different rule, and it can be right too.",
+     "next": "Ask, \"What is the rule for this column, then? Does it fit all the others?\""
+    },
+    {
+     "see": "Moves many things around.",
+     "means": "Your child may be sorting by a rule of their own.",
+     "next": "Ask what the new columns are for, and count those."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use a ball only if it is too big for the mouth. No glass and no sharp things."
+  },
+  "same-things-another-graph": {
+   "title": "Sort it another way",
+   "materials": "{n} paper cards, all the same size, and crayons.",
+   "setup": "Draw one picture on each card: {pile}. Simple drawings will do. Mix up the cards.",
+   "say": "\"Put these in two columns, so that the ones in a column belong together.\" Then ask, \"What does your graph tell us? Could you sort the same cards another way?\" Next ask, \"What is different now? What is still the same?\" One way is {one}. Another is {two}. There are still {n} cards.",
+   "watch": [
+    {
+     "see": "Finds two ways and tells what each graph shows.",
+     "means": "Your child may see that the rule makes the graph.",
+     "next": "Ask, \"Which graph tells how many circles, or cats, there are?\""
+    },
+    {
+     "see": "Sorts one way but does not find another.",
+     "means": "Seeing a second rule is hard at first.",
+     "next": "Hold up two cards from different columns that share the color, the shape, the animal or the size. Ask, \"How are these two alike?\""
+    },
+    {
+     "see": "Makes four small groups.",
+     "means": "That is a finer rule, and it is right too.",
+     "next": "Ask, \"Could two of these groups live together? Why?\""
+    },
+    {
+     "see": "Says there are more cards in one of the graphs.",
+     "means": "A taller column may look like more in all.",
+     "next": "Count all the cards both times."
+    },
+    {
+     "see": "Makes a picture or a pattern with the cards.",
+     "means": "That is another way to use them.",
+     "next": "Look at it together, then ask for two columns."
+    }
+   ],
+   "safety": "Paper pieces are not for a child who mouths things. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. You do the cutting and keep the scissors out of reach."
+  },
+  "a-square-a-day": {
+   "title": "A square a day",
+   "materials": "Paper, a crayon and paper tape.",
+   "setup": "Tape the sheet to a wall or door at child height. Draw three columns of five squares on the same bottom line, with a small picture under each: {cols}. The question is: {q}",
+   "say": "Before day one, ask, \"Which column will be tallest after five days, or will two be the same?\" Each day your child colors one square. After five days, ask, \"What does it show? How many squares should there be?\" There should be 5 squares, one for each day. If two things were true on one day, decide together which one counts.",
+   "watch": [
+    {
+     "see": "Colors one square each day and tells what the week was like.",
+     "means": "Your child may see how a graph grows out of days.",
+     "next": "Ask, \"What might the next five days look like? Could we know?\""
+    },
+    {
+     "see": "Wants two squares for a very good day.",
+     "means": "The square may stand for how good it was.",
+     "next": "Say, \"One day, one square.\" Your child can draw how good it was on another sheet."
+    },
+    {
+     "see": "Wants their own guess to win.",
+     "means": "That is very natural.",
+     "next": "Say, \"A guess can be wrong. What did the days say?\""
+    },
+    {
+     "see": "A day was forgotten.",
+     "means": "That happens, and four squares are honest too.",
+     "next": "Ask, \"Do we still know?\" If not, leave it out and say so."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. No climbing to reach the sheet. Paper tape is not for a child who mouths things. Never look at the sun."
+  },
+  "you-give-the-rule": {
+   "title": "You give the rule",
+   "materials": "Eight things from this pile: {pile}. Paper tape for a start line.",
+   "setup": "Put the things in a heap, with two or three empty columns starting at the tape.",
+   "say": "\"You are the boss. Tell me the rule for each column, and I will put the things there.\" Do exactly what was said and no more. When a thing fits two columns or none, hold it up and ask, \"Where does the rule put this one?\" Then ask, \"What does our graph tell?\"",
+   "watch": [
+    {
+     "see": "Gives a rule that settles each thing, such as big and small.",
+     "means": "Your child may see that a rule works without pointing.",
+     "next": "Ask for a rule that makes both columns equal, and see if it can be done."
+    },
+    {
+     "see": "Points and says this one here, that one there.",
+     "means": "Your child may have a rule and no words for it yet.",
+     "next": "Ask, \"What is the same about all of these?\""
+    },
+    {
+     "see": "Changes the rule halfway.",
+     "means": "Your child may have seen something more interesting.",
+     "next": "Ask, \"Do the first ones still fit?\" Move those that do not."
+    },
+    {
+     "see": "Makes a group for every single thing.",
+     "means": "Every thing is different, that is true.",
+     "next": "Ask, \"Which two are most alike? Could they share a column?\""
+    },
+    {
+     "see": "Enjoys being the boss more than the graph.",
+     "means": "Telling others what to do is fun.",
+     "next": "Carry on with the orders and count the columns at the end."
+    }
+   ],
+   "safety": "No shoes with loose small parts. Small objects are a choking risk for a child under 3 or one who mouths things. Lift the paper tape after."
+  }
+ }
+}

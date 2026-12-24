@@ -1,0 +1,565 @@
+{
+ "topic": "schools-long-ago-vs-today",
+ "understand": {
+  "room": "in the United States of the 1800s many children learned in one room with one teacher; older ones helped younger ones; about 400 such schools were still open in 2005",
+  "slate": "a slate is a flat dark stone in a frame; pupils wrote on it with a slate pencil and wiped it clean; paper cost money, a slate could be used again and again",
+  "who": "who could go was not the same for all: enslaved children were kept from learning to read by law in several states; Native children were taken from home to boarding schools that punished them for their own language; Black children were sent to separate schools until the Supreme Court ruled against it in 1954; more than a million children with disabilities had no place in public school until a law in 1975",
+  "fight": "people fought for school: they learned in secret, went to court, marched, wrote laws",
+  "now": "some Native nations now run schools in their own language; millions of children in the world still have no school",
+  "same": "recess, friends, learning to read and a teacher who helps are old"
+ },
+ "can": {
+  "where": {
+   "claim": "recognize",
+   "does": "tells what belongs to a school of 1880, of today or of both"
+  },
+  "who": {
+   "claim": "recognize",
+   "does": "says who was kept out, why it was wrong and what people did about it"
+  },
+  "slate": {
+   "claim": "explain",
+   "does": "learns with a slate and says how that changes learning"
+  },
+  "teach": {
+   "claim": "transfer",
+   "does": "plans one lesson for two ages"
+  },
+  "keep": {
+   "claim": "produce",
+   "does": "chooses what to keep and what to change"
+  }
+ },
+ "errors": {
+  "always-been-there": {
+   "looks": "puts a new thing into the old school",
+   "suggests": "it seems to belong to school",
+   "next": "ask: what does it need to work?"
+  },
+  "older-than-you-think": {
+   "looks": "thinks that an old thing is only of today",
+   "suggests": "may think that old schools had nothing",
+   "next": "ask: does it need electricity? could a person of 1880 make it?"
+  },
+  "did-not-want-to": {
+   "looks": "thinks that children who were not in school did not want to be",
+   "suggests": "the text does not name who decided",
+   "next": "ask: who kept them out?"
+  },
+  "over-and-done": {
+   "looks": "thinks that all of this is long past",
+   "suggests": "it was called long ago",
+   "next": "ask: which year? is somebody alive who remembers it?"
+  },
+  "everybody-went": {
+   "looks": "thinks that all children went to the same school",
+   "suggests": "that is how it looks in stories",
+   "next": "ask: who is not in the picture?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the little story does not say",
+   "suggests": "may have read fast, or may be guessing",
+   "next": "read the story again together and put a finger on the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "in-which-school",
+   "can": "where",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "sch",
+    "groups": {
+     "t": "only in 1880",
+     "n": "only today",
+     "b": "in both"
+    },
+    "items": [
+     {
+      "t": "A pupil lights the wood stove before class.",
+      "g": "t",
+      "w": "r1"
+     },
+     {
+      "t": "Everybody drinks water from one bucket with one dipper.",
+      "g": "t",
+      "w": "r2"
+     },
+     {
+      "t": "Pupils write sums on a small slate in a wooden frame.",
+      "g": "t",
+      "w": "r3"
+     },
+     {
+      "t": "A pupil of six and one of fifteen have the same teacher all day.",
+      "g": "t",
+      "w": "r4"
+     },
+     {
+      "t": "The light is an oil lamp on a hook.",
+      "g": "t",
+      "w": "r5"
+     },
+     {
+      "t": "A pupil dips a steel pen into a little ink bottle.",
+      "g": "t",
+      "w": "r6"
+     },
+     {
+      "t": "The toilet is a wooden hut in the yard.",
+      "g": "t",
+      "w": "r7"
+     },
+     {
+      "t": "A whiteboard shows a video.",
+      "g": "n",
+      "e": {
+       "t": "always-been-there",
+       "b": "always-been-there"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A photocopied worksheet lies on each desk.",
+      "g": "n",
+      "e": {
+       "t": "always-been-there",
+       "b": "always-been-there"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A loudspeaker calls a class to the office.",
+      "g": "n",
+      "e": {
+       "t": "always-been-there",
+       "b": "always-been-there"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A yellow motor bus stops at the gate.",
+      "g": "n",
+      "e": {
+       "t": "always-been-there",
+       "b": "always-been-there"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A ramp and an elevator help a pupil in a wheelchair.",
+      "g": "n",
+      "e": {
+       "t": "always-been-there",
+       "b": "always-been-there"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A pupil types a story on a laptop.",
+      "g": "n",
+      "e": {
+       "t": "always-been-there",
+       "b": "always-been-there"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A smoke alarm beeps on the ceiling.",
+      "g": "n",
+      "e": {
+       "t": "always-been-there",
+       "b": "always-been-there"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Friends play tag at recess.",
+      "g": "b",
+      "e": {
+       "t": "older-than-you-think",
+       "n": "older-than-you-think"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A pupil reads aloud to the class.",
+      "g": "b",
+      "e": {
+       "t": "older-than-you-think",
+       "n": "older-than-you-think"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Somebody gets a word wrong in a spelling contest.",
+      "g": "b",
+      "e": {
+       "t": "older-than-you-think",
+       "n": "older-than-you-think"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A map of the world hangs on the wall.",
+      "g": "b",
+      "e": {
+       "t": "older-than-you-think",
+       "n": "older-than-you-think"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Two pupils whisper, and the teacher hears it.",
+      "g": "b",
+      "e": {
+       "t": "older-than-you-think",
+       "n": "older-than-you-think"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "An older pupil helps a younger one to read.",
+      "g": "b",
+      "e": {
+       "t": "older-than-you-think",
+       "n": "older-than-you-think"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Pupils carry their lunch from home.",
+      "g": "b",
+      "e": {
+       "t": "older-than-you-think",
+       "n": "older-than-you-think"
+      },
+      "w": "r21"
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-could-go",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "who",
+    "items": [
+     {
+      "id": "fred",
+      "show": "Frederick Douglass was enslaved as a boy in Baltimore. A woman began to teach him the letters. Her husband stopped it. Frederick learned in secret from boys in the street.",
+      "a": "Reading can lead to freedom.",
+      "no": {
+       "He did not want to learn.": "did-not-want-to",
+       "There was no book in the whole city.": "not-in-the-story"
+      }
+     },
+     {
+      "id": "law",
+      "show": "In several states of the South it was against the law to teach enslaved people to read. Many learned in secret all the same.",
+      "a": "They were eager to learn, and brave.",
+      "no": {
+       "They did not care to read.": "did-not-want-to",
+       "Reading was not important in those days.": "did-not-want-to"
+      }
+     },
+     {
+      "id": "board",
+      "show": "For more than 100 years the United States and churches took many Native children away to schools far from home. They were punished for speaking their own language.",
+      "a": "They tried to end a whole way of life.",
+      "no": {
+       "The lessons there were too short.": "not-in-the-story",
+       "The rooms there had no maps.": "not-in-the-story"
+      }
+     },
+     {
+      "id": "navajo",
+      "show": "At a school on the Navajo Nation, the teachers speak Navajo with the children in every subject.",
+      "a": "People keep their language strong.",
+      "no": {
+       "Navajo is a language of the past.": "over-and-done",
+       "They have never heard English in their lives.": "not-in-the-story"
+      }
+     },
+     {
+      "id": "linda",
+      "show": "In 1951 there was a school near Linda Brown’s home. She had to go to one farther away, because she was Black. Her father and others went to court. In 1954 the Supreme Court said that separate schools are against the law.",
+      "a": "Black families stood up and won.",
+      "no": {
+       "The two schools were joined by chance.": "not-in-the-story",
+       "Linda moved to another town.": "not-in-the-story"
+      }
+     },
+     {
+      "id": "chair",
+      "show": "Until 1975 more than a million children with disabilities in the United States had no place in a public school. Then parents won a law.",
+      "a": "The schools did not let them in.",
+      "no": {
+       "They had finished school early.": "not-in-the-story",
+       "They liked it better at home.": "did-not-want-to"
+      }
+     },
+     {
+      "id": "farm",
+      "show": "Emil is ten. In 1890 he goes to school from November to March. In summer he works in the fields.",
+      "a": "His family needed him on the farm.",
+      "no": {
+       "School was only open to girls in summer.": "not-in-the-story",
+       "He had learned all there was to learn.": "did-not-want-to"
+      }
+     },
+     {
+      "id": "photo",
+      "show": "A photo of 1905 shows a class: 20 white boys and girls. The sign says: “The children of our town.”",
+      "a": "Which children of the town are missing?",
+      "no": {
+       "Which of them had the best marks?": "everybody-went",
+       "Nothing, for the sign says it all.": "everybody-went"
+      }
+     },
+     {
+      "id": "now",
+      "show": "Asma is nine. This year there is no school for her, because a war has closed it. Her aunt teaches her at home.",
+      "a": "Some children still have no school.",
+      "no": {
+       "This must have been long ago.": "over-and-done",
+       "All children on Earth go to school now.": "over-and-done"
+      }
+     },
+     {
+      "id": "slate",
+      "show": "In 1880 a sheet of paper cost a family more work than today. A slate lasted for years.",
+      "a": "One could wipe them and use them again.",
+      "no": {
+       "Pupils then did not know about paper yet.": "not-in-the-story",
+       "The marks on it lasted for ever.": "not-in-the-story"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-lesson-on-a-slate",
+   "can": "slate",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "lesson": [
+      "spell four words that are a little too hard",
+      "four sums of your choice",
+      "the four lines of a short poem or song, one at a time",
+      "four words in another language"
+     ]
+    }
+   },
+   "materials": "a small chalkboard with chalk, or a whiteboard with a dry marker | a cloth",
+   "setup": "no paper today and nothing to look up | the lesson: {lesson}",
+   "ask": "you say it, child writes it on the board, you both check, child wipes it off | do four rounds | then the board is empty: ask child to say or write all of it from memory | ask: what is different when everything is wiped away? what must your head do? | what is good about a slate, what about a notebook? | why may schools have used slates for so long?",
+   "watch": [
+    {
+     "see": "remembers much of it",
+     "means": "wiping makes the head work",
+     "next": "ask: how did you do it?"
+    },
+    {
+     "see": "is annoyed that the work is gone",
+     "means": "understandable",
+     "next": "say: that is what every pupil saw each day; what would you want to keep?"
+    },
+    {
+     "see": "forgets most of it",
+     "means": "quite usual",
+     "next": "do it again tomorrow and compare"
+    },
+    {
+     "see": "says that slates are for poor people",
+     "means": "thinks new means better",
+     "next": "ask: what do we use today that can be wiped? (whiteboards, tablets)"
+    }
+   ],
+   "safety": "chalk dust: wipe with a damp cloth, do not blow | marker caps: choking risk under 3 or if a child mouths things"
+  },
+  {
+   "id": "two-ages-one-teacher",
+   "can": "teach",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "young": [
+      "a pupil of five",
+      "a pupil of six"
+     ],
+     "old": [
+      "a pupil of twelve",
+      "a pupil of fourteen"
+     ],
+     "what": [
+      "how to read a clock",
+      "the names of the seasons and what happens in them",
+      "how to draw a map of a room"
+     ]
+    }
+   },
+   "materials": "paper and pencils | what the lesson needs",
+   "setup": "child is the teacher of a one-room school with two pupils: you are {young} and later {old} | the subject: {what}",
+   "ask": "child plans first: what does the little one do while I explain something to the big one? | gives a lesson of ten minutes to both of you (you play both, or somebody else joins) | then ask: what was hard? what could the big one do for the little one? | what is good about one room for all ages? what is hard? | would you like to be six, or fourteen, in such a school?",
+   "watch": [
+    {
+     "see": "gives the older one a job as a helper",
+     "means": "just what teachers did",
+     "next": "say: that is how it worked"
+    },
+    {
+     "see": "explains the same to both",
+     "means": "the usual start",
+     "next": "play the little one who does not understand it"
+    },
+    {
+     "see": "runs out of ideas",
+     "means": "teaching is work",
+     "next": "ask: what could they do without you for five minutes?"
+    },
+    {
+     "see": "is strict, as in a film",
+     "means": "has seen it so",
+     "next": "ask: does it help anybody learn?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "keep-it-or-change-it",
+   "can": "keep",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "start": [
+      "the building and the yard",
+      "the time table",
+      "who teaches and who helps",
+      "what everybody gets there"
+     ]
+    }
+   },
+   "materials": "six slips of paper, pencil",
+   "setup": "say: you may plan a school for all children of a town | think of: {start}",
+   "ask": "child writes on six slips what schools have or do: three old things, three new | sorts them: keep, change, drop | then you name children who want to come: one who uses a wheelchair, one who speaks another language, one who has to look after a baby brother in the morning | ask: can they all come to your school? what would you change? | who decides about a real school? how could one tell them?",
+   "watch": [
+    {
+     "see": "changes the school, not the children",
+     "means": "has the main idea",
+     "next": "ask: who would have needed that in 1900?"
+    },
+    {
+     "see": "drops all lessons",
+     "means": "of course",
+     "next": "ask: how do they learn to read then?"
+    },
+    {
+     "see": "talks about own school and is unhappy",
+     "means": "may be more than a game",
+     "next": "listen; ask: what would help you there? go to the school yourself if it is needed"
+    },
+    {
+     "see": "keeps something very old",
+     "means": "good",
+     "next": "ask: why has it lasted?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "punishments in detail": "frightening; one plain sentence is enough",
+  "the child’s own marks or school": "private",
+  "which school is best": "not the question"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/One-room_school",
+  "https://en.wikipedia.org/wiki/Slate_(writing)",
+  "https://en.wikipedia.org/wiki/School_bus",
+  "https://en.wikipedia.org/wiki/Compulsory_education",
+  "https://en.wikipedia.org/wiki/Anti-literacy_laws_in_the_United_States",
+  "https://en.wikipedia.org/wiki/Frederick_Douglass",
+  "https://boardingschoolhealing.org/education/us-indian-boarding-school-history/",
+  "https://www.archives.gov/milestone-documents/brown-v-board-of-education",
+  "https://en.wikipedia.org/wiki/Individuals_with_Disabilities_Education_Act",
+  "https://en.wikipedia.org/wiki/Navajo_language",
+  "https://civics.supremecourthistory.org/wp-content/uploads/2024/08/Life-Story-Linda-Brown-1.pdf (Sumner 4 blocks away; Monroe about 21 blocks, on foot and by bus)",
+  "https://en.wikipedia.org/wiki/American_Indian_boarding_schools",
+  "https://ictnews.org/news/a-mothers-prayer-bring-the-children-home/",
+  "https://cronkitenews.azpbs.org/2017/05/18/navajo-school-instills-resilience-dine-youth-language-continuance-efforts/"
+ ],
+ "lines": {
+  "sch": "a one-room school of 1880, a large school of today: where do you find it?",
+  "sch.r1": "today heat comes from a furnace or a heater that grown-ups look after",
+  "sch.r2": "today there are taps and own bottles; we know that a shared dipper spreads germs",
+  "sch.r3": "a slate could be wiped and used again; paper cost money",
+  "sch.r4": "one teacher taught everybody in one room; large schools today have a class for each age",
+  "sch.r5": "schools in the country mostly had no electricity then",
+  "sch.r6": "ballpoint pens came later, in the 1940s",
+  "sch.r7": "country schools had no pipes in the house then",
+  "sch.r8": "it needs electricity and a projector or screen",
+  "sch.r9": "office copiers came about 1960",
+  "sch.r10": "it needs electricity and wires",
+  "sch.r11": "motor buses came after 1900; before that some pupils rode in horse wagons",
+  "sch.r12": "a law of 1975 opened the schools; ramps and elevators came with such laws",
+  "sch.r13": "laptops came about 1980",
+  "sch.r14": "such alarms came in the 1900s and need a battery or power",
+  "sch.r15": "recess and running games are old",
+  "sch.r16": "reading aloud was a daily lesson then, too",
+  "sch.r17": "spelling contests were a favorite in the 1800s",
+  "sch.r18": "printed wall maps are older than 1880",
+  "sch.r19": "some things stay",
+  "sch.r20": "in one room this happened every day, and it still does",
+  "sch.r21": "then often in a tin pail, now in a box or bag",
+  "who.fred": "why was he stopped?",
+  "who.fred.why": "he said so himself later; he became a famous writer and speaker and fought against slavery",
+  "who.law": "what does this show?",
+  "who.law.why": "nobody makes such a law against something without power",
+  "who.board": "what was wrong with these schools?",
+  "who.board.why": "the aim was to make the children give up being Native; that was a great wrong and never the children's fault; Native nations live today, and many families still feel it",
+  "who.navajo": "what does this show?",
+  "who.navajo.why": "families and teachers there want the language to live on; many children learn English as well",
+  "who.linda": "what changed the rule?",
+  "who.linda.why": "the case is called Brown v. Board of Education; it took many more years until schools were really open to all",
+  "who.chair": "why had they been at home?",
+  "who.chair.why": "the law says that every child has a right to school",
+  "who.farm": "why only then?",
+  "who.farm.why": "without the harvest there was nothing to eat; many children went only part of the year",
+  "who.photo": "what should we ask?",
+  "who.photo.why": "some were at work, some were not let in",
+  "who.now": "what is right?",
+  "who.now.why": "millions of children have no school; many people work to change that",
+  "who.slate": "why did schools like slates?",
+  "who.slate.why": "paper was well known; a slate saved it"
+ }
+}

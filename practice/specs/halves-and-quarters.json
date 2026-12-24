@@ -1,0 +1,374 @@
+{
+ "topic": "halves-and-quarters",
+ "understand": {
+  "equal": "two pieces are halves, and four pieces are quarters, only if they are the same size and together make the whole",
+  "ways": "one whole can be halved or quartered in different ways; the parts of one way may look different from the parts of another",
+  "smaller": "a quarter of a thing is smaller than a half of the same thing: more parts, smaller parts",
+  "check": "to check, put one part on the other, turned or flipped if need be; putting them back together does not show that they are equal"
+ },
+ "can": {
+  "middle": {
+   "claim": "produce",
+   "does": "finds where to cut something into two equal parts, and tests it"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "tests whether two parts are halves, also when the fold does not match"
+  },
+  "four": {
+   "claim": "explain",
+   "does": "tells how many parts folds make and whether they are quarters"
+  },
+  "looks": {
+   "claim": "explain",
+   "does": "shows that quarters or halves with different shapes are the same amount"
+  },
+  "pour": {
+   "claim": "transfer",
+   "does": "makes halves or quarters of something that pours"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "fair-for-two-toys",
+   "can": "middle",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a strip of paper, 11 inches long and 2 wide",
+      "tool": "scissors, for the adult, and a few more strips the same",
+      "verb": "cut",
+      "test": "lay one part on the other, level at one end"
+     },
+     {
+      "thing": "a sausage of playdough as long as your hand, the same thickness all along",
+      "tool": "a table knife, for the adult",
+      "verb": "cut",
+      "test": "lay the parts side by side, level at one end"
+     },
+     {
+      "thing": "a piece of yarn, about 12 inches long",
+      "tool": "scissors, for the adult, and more yarn",
+      "verb": "cut",
+      "test": "hold both by one end, pulled straight, and look at the other ends"
+     },
+     {
+      "thing": "a slice of toast, as near to a square as you can find",
+      "tool": "a table knife, for the adult",
+      "verb": "cut",
+      "test": "lay one part on the other"
+     }
+    ]
+   },
+   "materials": "{thing} | {tool} | two soft toys",
+   "setup": "toys side by side | {thing} in front of child, in one piece",
+   "ask": "say: both toys want the same amount. Show me where to {verb} | child puts a finger there | adult does it, just there | ask: is it fair? how can we find out? | to test: {test} | if not equal: what could we do now?",
+   "watch": [
+    {
+     "see": "shows a place, then tests the parts",
+     "means": "may know that equal has to be checked",
+     "next": "ask: are these two halves? how do you know?"
+    },
+    {
+     "see": "finds a way to measure first: folds, or uses a hand or a paper strip",
+     "means": "careful planning",
+     "next": "ask: how does that help you find the middle?"
+    },
+    {
+     "see": "gives the smaller part away and says fine",
+     "means": "may be sharing by number of parts, one each",
+     "next": "ask: would the other toy want to swap?"
+    },
+    {
+     "see": "parts are not equal, child wants to trim the bigger one",
+     "means": "good idea: that makes the two equal, with a bit left over",
+     "next": "ask: is the bit part of the whole too? then try once more with a new piece"
+    },
+    {
+     "see": "says that it is not fair, though they are equal",
+     "means": "may be looking at how they lie",
+     "next": "lay them level at one end and look at the other end"
+    }
+   ],
+   "safety": "adult does the cutting, scissors out of reach after | table knife: adult only | small pieces: choking risk under 3 or if child mouths things | yarn: never around a neck, put away after | food: check for allergy, sit down to eat, small bites | playdough: from a shop, or a recipe that cooks the dough; never dough made with raw flour: it can carry germs and hands go to mouths; not for eating; many contain wheat: check for allergy; keep from pets (salt)"
+  },
+  {
+   "id": "do-the-edges-have-to-meet",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "shape": "a paper square",
+      "fold": "corner to the corner across from it",
+      "ans": "halves; the edges meet"
+     },
+     {
+      "shape": "a sheet of printer paper",
+      "fold": "short edge to short edge",
+      "ans": "halves; the edges meet"
+     },
+     {
+      "shape": "a sheet of printer paper",
+      "fold": "along a line from one corner to the corner across from it",
+      "ans": "halves, though the edges do not meet when it is folded; cut, turn one part half round, and it covers the other"
+     },
+     {
+      "shape": "a sheet of printer paper",
+      "fold": "short edge to about two inches from the other short edge",
+      "ans": "not halves; one part is bigger whichever way you turn it"
+     },
+     {
+      "shape": "a paper circle",
+      "fold": "edge to edge, so that it makes a half circle",
+      "ans": "halves; the edges meet"
+     },
+     {
+      "shape": "a paper circle",
+      "fold": "only a part of the edge folded in, away from the middle",
+      "ans": "not halves; one part is bigger whichever way you turn it"
+     }
+    ]
+   },
+   "materials": "{shape} | one more the same, for a second try | scissors, for the adult | pencil",
+   "setup": "adult folds it once: {fold} | open it, draw along the fold",
+   "ask": "ask: are these two halves? what do you think? | fold it again: do the edges meet? | then adult cuts along the line; child lays one part on the other, turning or flipping it | answer: {ans}",
+   "watch": [
+    {
+     "see": "tests by laying one on the other, turned if need be",
+     "means": "may know that equal size is what counts",
+     "next": "ask: can you find a way to make halves of a new one, not the way we just did?"
+    },
+    {
+     "see": "says halves because there are two",
+     "means": "a start: there are two; to be halves they must also be the same size",
+     "next": "lay one on the other: does anything stick out all the time, whichever way you turn it?"
+    },
+    {
+     "see": "says no because of the fold or the look",
+     "means": "sensible to look at that",
+     "next": "cut, turn and try every way: if one never covers the other, child was right"
+    },
+    {
+     "see": "tries one way only, then stops",
+     "means": "may not think of turning the piece",
+     "next": "ask: could it lie another way?"
+    }
+   ],
+   "safety": "adult does the cutting, scissors out of reach after | small paper pieces: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "guess-before-you-open",
+   "can": "four",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "shape": "a sheet of printer paper",
+      "folds": "in half, then in half again so that the lines cross",
+      "ans": "quarters: four small rectangles",
+      "fourm": "right here, and it still needs a test",
+      "fourn": "lay them on each other to be sure",
+      "more": "8"
+     },
+     {
+      "shape": "a sheet of printer paper",
+      "folds": "in half the long way, then in half the long way again",
+      "ans": "quarters: four long strips",
+      "fourm": "right here, and it still needs a test",
+      "fourn": "lay them on each other to be sure",
+      "more": "8"
+     },
+     {
+      "shape": "a paper square",
+      "folds": "corner to the corner across from it, then the two sharp corners together",
+      "ans": "quarters: four triangles",
+      "fourm": "right here, and it still needs a test",
+      "fourn": "lay them on each other to be sure",
+      "more": "8"
+     },
+     {
+      "shape": "a sheet of printer paper",
+      "folds": "in half, short edge to short edge, then only a strip of about an inch turned over along the edge where the two short edges meet",
+      "ans": "not quarters: two thin strips and two big parts",
+      "fourm": "counts the parts, not yet the size",
+      "fourn": "lay a thin one on a big one: would you swap?",
+      "more": "8 if the new fold goes across the thin strip, 6 if it runs the same way as the strip"
+     }
+    ]
+   },
+   "materials": "{shape} | pencil | scissors, for the adult",
+   "setup": "child watches while adult folds: {folds} | keep it folded",
+   "ask": "ask: when we open it, how many parts will the lines make? bet with fingers | open, draw along the lines, count | ask: are they quarters? how can we find out? | adult cuts along the lines, child lays them on each other | answer: 4 parts; {ans}",
+   "watch": [
+    {
+     "see": "says four, tests, and tells whether they are quarters",
+     "means": "may use both rules: four parts, and all equal",
+     "next": "ask: which is bigger, one of these or half of the same sheet? why?"
+    },
+    {
+     "see": "says two or three",
+     "means": "may count folds, or add one for each",
+     "next": "open one fold at a time: what did the second fold do to each part?"
+    },
+    {
+     "see": "says quarters because there are four",
+     "means": "{fourm}",
+     "next": "{fourn}"
+    },
+    {
+     "see": "says four, and has seen it before",
+     "means": "may remember it",
+     "next": "before opening, fold the whole packet in half once more: how many now? count them after opening | answer: {more}"
+    }
+   ],
+   "safety": "adult does the cutting, scissors out of reach after | small paper pieces: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "different-but-the-same",
+   "can": "looks",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a quarter that is a long strip, 8 inches by 2",
+      "b": "a quarter that is a small square, 4 inches by 4",
+      "says": "the long one is more!",
+      "part": "a quarter",
+      "how": "cut the strip straight across the middle, lay the two short bits side by side: they cover the small square"
+     },
+     {
+      "a": "a quarter that is a triangle, made with two cuts from corner to corner",
+      "b": "a quarter that is a small square, 4 inches by 4",
+      "says": "the triangle is more, it is so wide!",
+      "part": "a quarter",
+      "how": "cut the triangle from its square corner to the middle of its long side; long edges together, the two bits cover the small square, one of them turned"
+     },
+     {
+      "a": "a half that is a triangle, cut from corner to corner",
+      "b": "a half that is a rectangle, 8 inches by 4",
+      "says": "the triangle is more, it is so big!",
+      "part": "a half",
+      "how": "lay the triangle with its square corner on a corner of the rectangle; cut off the point that sticks out past the long side, turn it half round: it fills the empty corner"
+     }
+    ]
+   },
+   "materials": "2 paper squares with 8-inch sides, of different colors | pencil | ruler | scissors, for the adult | a soft toy",
+   "setup": "child lays one square on the other: just the same size | adult cuts {a} from one and {b} from the other",
+   "ask": "toy says: {says} | ask: is Toy right? how could we find out? show me where to cut one of them, then you move the bits | answer: same amount; {how} | play it again on another turn: now Toy says: they are the same amount! Toy is right this time; ask the same questions",
+   "watch": [
+    {
+     "see": "shows where to cut and moves the bits until one covers the other",
+     "means": "may see that the amount stays when the shape changes",
+     "next": "ask: can you find one more way to make {part} of a square?"
+    },
+    {
+     "see": "says the same because each is {part} of the same square",
+     "means": "strong reason",
+     "next": "ask: would it still be so if one square was bigger?"
+    },
+    {
+     "see": "agrees with Toy that one is more",
+     "means": "natural: goes by the look",
+     "next": "lay one on the other: this bit sticks out, that bit is empty; could the bit go there?"
+    },
+    {
+     "see": "does not know what to cut",
+     "means": "hard to see",
+     "next": "show the first cut and let child move the bits"
+    }
+   ],
+   "safety": "adult does the cutting, scissors out of reach after | small paper pieces: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "pour-it-fair",
+   "can": "pour",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "2",
+      "part": "a half",
+      "hint": "pour from the full one into the other, a little at a time"
+     },
+     {
+      "k": "4",
+      "part": "a quarter",
+      "hint": "one way: make two the same first, then share each of them with an empty one"
+     }
+    ]
+   },
+   "materials": "{k} clear plastic cups, all the same size and shape | water | a tray | a towel",
+   "setup": "one cup nearly full, the rest empty, all on the tray, on a level table",
+   "ask": "say: {k} toys are thirsty and want the same amount | ask child to pour until it is fair | ask: how do you know? | answer: the water stands equally high in every cup: each holds {part} of the water | {hint}",
+   "watch": [
+    {
+     "see": "pours a little, puts the cups side by side, looks, pours back",
+     "means": "tests and corrects",
+     "next": "ask: what part of the water is in each cup?"
+    },
+    {
+     "see": "pours once and says done",
+     "means": "may be happy with some for each",
+     "next": "put two cups side by side, eyes level with the water: would you swap?"
+    },
+    {
+     "see": "looks from above only",
+     "means": "the height is hard to see from there",
+     "next": "crouch so that eyes are level with the water"
+    },
+    {
+     "see": "says each cup is {part} full",
+     "means": "nearly right about the cup, since the first one was nearly full; the question is what part of the water it holds",
+     "next": "ask: where was all this water before?"
+    }
+   ],
+   "safety": "stay beside child | plastic, not glass | lukewarm or cool, never hot | empty all cups at once after, wipe wet floors"
+  }
+ ],
+ "left_out": {
+  "halves of a group of things": "equal-groups; here the whole is one thing",
+  "writing 1/2 and 1/4, and which is bigger": "fractions-halves-and-fourths-1st",
+  "putting the pieces back together": "decomposing-shapes, building-and-decomposing-shapes"
+ },
+ "wanted_games": [
+  {
+   "name": "equalParts",
+   "shown": "three pictures of the same shape, each with lines; ask: which one shows halves? or: quarters?",
+   "right": "halves: square cut corner to corner, or rectangle cut corner to corner, or circle through the middle; quarters: four strips, four small squares, or both lines corner to corner in a square",
+   "wrong": {
+    "two parts, line clearly off the middle (about one third)": "two pieces, so halves",
+    "four parts, not equal (three thin and one wide)": "four pieces, so quarters",
+    "equal parts, but the other number (four when asked for halves)": "knows equal, mixes up the words"
+   },
+   "note": "show rows where the only right one looks unusual, such as the slanted cut; a child who leaves it expects halves to look one way. Never use a rectangle with both corner-to-corner lines without checking: its four triangles are equal in size but not in shape, so leave it out"
+  }
+ ]
+}

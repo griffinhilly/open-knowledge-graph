@@ -1,0 +1,11 @@
+{
+ "id": "animal-babies-and-parents",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"A cat\", \"A fish\", \"A young horse, called a foal\", \"Any animal at all\"]",
+   "new": "  options: [\"A baby cat, called a kitten\", \"A fish\", \"A young horse, called a foal\", \"Any kind of animal at all\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

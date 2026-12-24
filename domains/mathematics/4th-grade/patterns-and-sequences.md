@@ -26,58 +26,78 @@ status: validated
 A pattern is a regularity that allows prediction. Number patterns (sequences) follow a rule: in the sequence 3, 7, 11, 15, 19, the rule is "add 4." Students learn to identify the rule, extend the sequence, and find specific terms. They also work with shape patterns that grow according to a rule (each figure adds 3 tiles). Recognizing patterns is a core mathematical habit of mind and the foundation of algebraic thinking -- eventually, the rule "start at 3 and add 4" becomes the expression 4n - 1.
 
 ## How It's Best Learned
-Use visual patterns (tile arrangements, dot arrays) alongside number sequences so students see the structure, not just the arithmetic. Ask students to describe patterns in their own words before formalizing. Practice both extending patterns forward and filling in missing terms. Include patterns with different operations (add, subtract, multiply) and growing shape patterns.
+1. Write 3, 7, 11, 15. Say the rule with its start: start at 3, add 4 each time.
+2. Tell someone the rule. Let them write the row without seeing yours.
+3. Find a far number. The 20th is 19 jumps after the first: 3 + 19 × 4 = 79.
+4. Look at other rules: 2, 6, 18, 54 multiplies by 3, and 80, 40, 20, 10 divides by 2. In 2, 3, 5, 8, 13 each number is the sum of the two before. 5, 8, 6, 9 takes turns up and down.
+5. Build squares in a row with sticks, or draw them, each sharing a side. The sticks go 4, 7, 10, and 10 squares need 31. Show where the 3 and the 1 are.
+6. Toothpicks are sharp: keep the points away from eyes, and count them back in after. They are a choking risk for a child under 3 or one who mouths things: use pencil lines instead.
+7. Find two rules for 1, 2, 4. Doubling gives 8. Adding 1, 2, 3 gives 7.
+
+If you are stuck, make a table with the place on top, 1, 2, 3, 4, and the number below. Write the jumps too.
 
 ## Common Misconceptions
-- Assuming all patterns are "add a constant" (arithmetic sequences) and not recognizing multiplicative or alternating patterns.
-- Correctly identifying the pattern for the first few terms but miscounting when extending further.
-- Describing only what changes without stating the starting point (the rule "add 3" is incomplete without knowing the first term).
+- You think every rule adds the same. In 2, 6, 18 the jumps are 4 and 12. Try multiplying: 2 × 3, 6 × 3.
+- You leave out the start. Add 3 could be 1, 4, 7 or 2, 5, 8. Say where to start, then the rule.
+- You count one jump too many. To the 20th number there are 19 jumps. Try it with the 4th: three jumps.
+- You double the number for 5 to get the one for 10. 5 squares in a row need 16 sticks, but 10 need 31, not 32.
+- You think a few numbers settle the rule. 1, 2, 4 can go on with 8 or with 7, so the rule must be told.
 
 ## Questions
 
 ```yaml
-- question: "A student says the rule for a sequence is 'add 4.' She uses this rule to write: 4, 8, 12, 16... Her classmate uses the same rule to write: 1, 5, 9, 13... Who is right?"
+- question: "The rule is 'add 4.' Mia writes 4, 8, 12, 16. Leo writes 1, 5, 9, 13. Who followed the rule?"
   type: multiple-choice
   options:
-    - "The first student — 'add 4' must start at 4"
-    - "The second student — 'add 4' must start at 1"
-    - "Both are right — 'add 4' is an incomplete rule without a starting value, so both sequences are valid"
-    - "Neither — a rule must describe a multiplicative pattern to be valid"
+    - "Only Mia, because the row must start at 4"
+    - "Only Leo, because the row must start at 1"
+    - "Both, because the rule names no start"
+    - "Neither, because the rule must multiply"
   answer: 2
-  explanation: "A rule like 'add 4' describes only the common difference — how the sequence grows. Without knowing the starting value, infinitely many different sequences all follow the rule 'add 4.' Both sequences shown are valid arithmetic sequences with common difference 4, just starting at different values. A complete rule for an arithmetic sequence requires BOTH the starting value and the common difference."
+  explanation: "'Add 4' tells you how to go on, not where to begin. Both rows go up by 4 each time. A whole rule has a start too: start at 1, add 4 each time."
 
-- question: "In the sequence 2, 6, 18, 54, 162, a student claims the rule is 'add 4 each time.' What error has she made?"
+- question: "A row goes 4, 12, 36, 108, 324. Ana says the rule is 'add 8 each time.' What went wrong?"
   type: multiple-choice
   options:
-    - "She identified the wrong starting value — it should start at 0"
-    - "She assumed the pattern was additive when it is actually multiplicative — each term is multiplied by 3"
-    - "She is correct; 2 + 4 = 6 so the rule works for the first step"
-    - "She should have said 'add 16' because the gap between 2 and 18 is 16"
+    - "She began at 4, but every row begins at 0"
+    - "She checked one jump; times 3 fits them all"
+    - "Nothing, because 4 + 8 = 12 fits the rule"
+    - "She should add 32, because 36 − 4 = 32"
   answer: 1
-  explanation: "The gaps between consecutive terms are 4, 12, 36, 108 — widening each time, not staying constant. This is the signature of a multiplicative pattern: 2×3=6, 6×3=18, 18×3=54. An additive pattern ('add a constant') has equal gaps; a multiplicative pattern has gaps that themselves grow by a constant ratio. Assuming all patterns are arithmetic (add a constant) is the most common pattern-recognition error."
+  explanation: "The jumps are 8, 24, 72 and 216, so they are not equal. Times 3 fits every step: 4 × 3 = 12, 12 × 3 = 36, 36 × 3 = 108, 108 × 3 = 324. One jump that fits is not enough. Check them all."
 
-- question: "To find the 20th term of an arithmetic sequence, you must first list all 19 terms before it."
+- question: "To find the 20th number of a row that adds the same each time, you must first write the 19 numbers before it."
   type: true-false
   answer: false
-  explanation: "False. Once you know the starting value and the common difference, you can jump directly to any term. The 20th term equals the starting value plus 19 times the common difference (you add the difference 19 times to get from term 1 to term 20). For the sequence 3, 7, 11, 15... the 20th term is 3 + 19×4 = 79. This 'jump to any term' property is what makes pattern rules powerful — and it is the core idea behind algebraic expressions."
+  explanation: "You can jump there. From the 1st to the 20th number there are 19 jumps. Start at 3 and add 4 each time: 19 × 4 = 76, and 3 + 76 = 79."
 
-- question: "A pattern's rule is fully described by its common difference alone (e.g., 'add 5' is a complete description of an arithmetic sequence)."
+- question: "'Add 5' is a whole rule: it tells you every number in the row."
   type: true-false
   answer: false
-  explanation: "False. 'Add 5' tells you how the sequence grows but not where it starts. The sequences 1, 6, 11, 16... and 3, 8, 13, 18... and 100, 105, 110... all follow 'add 5' but are completely different sequences. A complete description requires both the starting value and the common difference. This becomes especially important when using the rule to find specific terms."
+  explanation: "The start is missing. 1, 6, 11, 16 adds 5, and 3, 8, 13, 18 adds 5 too, but they are different rows. 'Start at 3, add 5 each time' is a whole rule."
 
-- question: "A student says the rule for a pattern is 'add 3.' Why is this description incomplete, and what additional information is needed to fully define the sequence?"
+- question: "Someone tells you the rule 'add 3.' What is missing, and why do you need it?"
   type: short-answer
-  answer: "The description is incomplete because 'add 3' only specifies the common difference — how much the sequence grows at each step. Without a starting value, infinitely many different sequences all follow this rule (e.g., 1, 4, 7, 10... and 2, 5, 8, 11... and 10, 13, 16, 19...). To fully define the sequence, you also need the first term (the starting value). Together, 'start at 2, add 3 each time' is a complete rule."
-  explanation: "The need for two pieces of information — starting value and common difference — mirrors what you will later learn about linear equations (which have both a y-intercept and a slope). A rule with only one piece is ambiguous; it describes a family of sequences rather than one specific sequence."
+  answer: "The start is missing. 1, 4, 7, 10 and 5, 8, 11, 14 both add 3. 'Start at 5, add 3 each time' is a whole rule."
+  explanation: "A rule needs two things: where to start and what to do. With only one of them, two people can write different rows and both be right."
 ```
 
 ## Explainer
 
-A **pattern** is a regularity — a structure that repeats or grows in a predictable way. In mathematics, patterns are not decorative; they are the first sign of a rule waiting to be discovered. When you see 3, 7, 11, 15, 19, you can feel the rhythm: something keeps getting added. The skill being built here is not just spotting that rhythm, but naming the rule precisely enough to continue the sequence indefinitely — or to find any term without listing all the ones before it.
+A number pattern is a row of numbers that follows a rule. If you know the rule, you can say what comes later without writing everything.
 
-The most common type at this level is an **arithmetic sequence**, where a constant amount is added (or subtracted) each time. The rule has two components: the **starting value** and the **common difference**. For 3, 7, 11, 15, 19..., the starting value is 3 and the rule is "add 4." Both parts are necessary. "Add 4" alone tells you how the sequence grows but not where it begins — you could start at 1, 6, or 100 and get completely different sequences. Your prior work with multi-digit addition and multiplication helps you both identify the difference and compute future terms quickly.
+Say you have $12, and you put in $5 every week. Your money makes this row: 12, 17, 22, 27. The start is 12. The rule is add 5.
 
-**Multiplicative patterns** are also important: in 2, 6, 18, 54, each term is multiplied by 3. These grow much faster than additive patterns and feel different — the gaps between terms widen. Your multiplication skills let you check these patterns by dividing consecutive terms to find the common ratio. Visual or **growing patterns** — tile arrangements where each figure adds a fixed number of tiles — connect the numeric rule to a spatial structure. Seeing that the 10th figure has (starting tiles) + 9 × (tiles added per step) is the first step toward writing expressions like 4n + 1.
+How much will you have after 10 weeks? Ten times $5 is $50. Add the $12 you had at the start, and you get $62.
 
-This topic is labeled "algebra-readiness" for good reason. Recognizing that a pattern has a rule, and that the rule lets you compute distant terms without listing every step, is the core insight of algebra. Your prerequisite skill with input-output tables already introduced the idea of a rule that transforms one number into another. Patterns and sequences extend that to sequences in time: term 1, term 2, term 3... each position feeds into the rule. When you get to writing numerical expressions, you will formalize rules like "start at 3 and add 4" as 4n − 1 — and that expression will feel like a natural translation of something you already understand intuitively.
+The 10th number in the row is another question. The start is number 1, so there are only nine jumps to number 10. That gives 12 + 9 × 5 = 57. Always ask yourself: am I counting jumps or places?
+
+You can also go backward. When will you have $62? Take away the start: 62 − 12 = 50. Then 50 ÷ 5 = 10. You will have it after 10 weeks.
+
+Will you ever have exactly $60? Well, 60 − 12 = 48, and 48 is not in the 5 times table. So the answer is no. You go from $57 straight to $62.
+
+Now put two kinds of rule side by side. Both rows start at 11. Add 11 gives 11, 22, 33, 44, 55, 66. Double gives 11, 22, 44, 88, 176, 352. The first two numbers are the same. The 6th numbers are 66 and 352. Adding makes equal jumps. Doubling makes jumps that grow.
+
+Here is a short way to write your money row. Place 1 has 12, place 2 has 17, place 3 has 22 and place 4 has 27. Take the place times 5, then add 7. For place 4, that is 4 × 5 + 7 = 27. For place 10, it is 10 × 5 + 7 = 57. Later in school, a letter can stand for the place. That is how algebra begins.
+
+When you think you have found a rule, check it on every number you can see, not only on the first two.

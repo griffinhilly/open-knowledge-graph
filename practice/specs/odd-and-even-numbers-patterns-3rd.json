@@ -1,0 +1,316 @@
+{
+ "topic": "odd-and-even-numbers-patterns-3rd",
+ "understand": {
+  "pairs": "even: all in pairs; odd: pairs and one left over",
+  "sum": "two leftovers make a pair, so odd + odd is even; one leftover stays, so even + odd is odd",
+  "last": "only the ones digit matters, however long the number",
+  "zero": "0 is even: nothing is left over",
+  "always": "one example can break an always; many examples cannot prove it, a reason can"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells whether a number up to hundreds is odd or even"
+  },
+  "predict": {
+   "claim": "recognize",
+   "does": "tells whether a total is odd or even without adding"
+  },
+  "hidden": {
+   "claim": "explain",
+   "does": "explains the total for a number nobody can see"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "tests a claim with examples and a reason"
+  },
+  "bet": {
+   "claim": "transfer",
+   "does": "uses odd and even to judge a dice game"
+  }
+ },
+ "errors": {
+  "first-digit-decides": {
+   "looks": "goes by the first digit, so 534 is odd",
+   "suggests": "may not know which digit decides",
+   "next": "cover all but the last digit; hundreds and tens always make pairs"
+  },
+  "zero-is-special": {
+   "looks": "says that 0 is odd",
+   "suggests": "may think that zero is nothing or does not count",
+   "next": "count back from 6 in twos: 6, 4, 2, 0"
+  },
+  "two-odds-stay-odd": {
+   "looks": "says that odd + odd is odd",
+   "suggests": "may go by the sound of the words",
+   "next": "draw 3 and 5 in pairs, push the two leftovers together"
+  },
+  "overlooks-the-one-left-over": {
+   "looks": "says that odd + even is even",
+   "suggests": "may look at one of the two numbers only",
+   "next": "ask of each number: does it have one left over?"
+  },
+  "wrong-group": {
+   "looks": "mixes up odd and even",
+   "suggests": "may be a slip, or a guess between two",
+   "next": "say: even, none left; odd, one left"
+  }
+ },
+ "tasks": [
+  {
+   "id": "odd-or-even",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "number",
+    "groups": {
+     "even": "even",
+     "odd": "odd"
+    },
+    "fresh": "parity",
+    "max": 999,
+    "zero": true
+   },
+   "items": 8
+  },
+  {
+   "id": "without-adding",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "total",
+    "groups": {
+     "even": "even",
+     "odd": "odd"
+    },
+    "fresh": "paritySum",
+    "max": 99
+   },
+   "items": 8
+  },
+  {
+   "id": "the-secret-number",
+   "can": "hidden",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "hid": "an odd",
+      "c": 7,
+      "res": "even",
+      "why": "each has one left over, and the two make a pair",
+      "big": "one million and one"
+     },
+     {
+      "hid": "an odd",
+      "c": 6,
+      "res": "odd",
+      "why": "only the bag has one left over",
+      "big": "one million and one"
+     },
+     {
+      "hid": "an even",
+      "c": 5,
+      "res": "odd",
+      "why": "only your child has one left over",
+      "big": "one million"
+     },
+     {
+      "hid": "an even",
+      "c": 8,
+      "res": "even",
+      "why": "nobody has one left over",
+      "big": "one million"
+     }
+    ]
+   },
+   "materials": "a paper bag or a sock to hide things in | about 20 spoons, pencils or large blocks",
+   "setup": "put {hid} number of things in the bag, without telling how many | your child has {c} of the same things",
+   "ask": "say: in my bag is {hid} number of things; I do not tell you how many | ask: if we put yours and mine together, is the total odd or even? can you be sure? why? | tip them out and make pairs | answer: {res}, whatever is in the bag: {why}",
+   "watch": [
+    {
+     "see": "says {res} and explains with leftovers",
+     "means": "may have a reason that works for every number",
+     "next": "ask: would it still be so with {big} things in the bag?"
+    },
+    {
+     "see": "says that nobody can know",
+     "means": "fair: the number is secret",
+     "next": "ask: what do you know about the things in my bag when they are in pairs?"
+    },
+    {
+     "see": "tries one number, then decides",
+     "means": "a good start | one example is not every number",
+     "next": "ask: and if there were two more in the bag?"
+    },
+    {
+     "see": "says the right word, no reason",
+     "means": "one of two words, may be a guess",
+     "next": "lay yours in pairs: is one left over? and in my bag?"
+    }
+   ],
+   "safety": "paper bag, not plastic; not over a face | small things: choking risk for a child under 3 or one who mouths things | use large blocks, spoons or socks"
+  },
+  {
+   "id": "is-that-always-so",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "odd + odd is always odd",
+      "ans": "no: 3 + 5 = 8 | it is always even",
+      "see": "finds one example that breaks it",
+      "m": "one is enough to show that a claim with always is wrong",
+      "nx": "ask: can you mend the claim so that it is true?"
+     },
+     {
+      "claim": "even + even is always even",
+      "ans": "yes: both are all pairs, so the total is all pairs",
+      "see": "tries a few examples, then gives a reason with pairs",
+      "m": "examples alone cannot show always; a reason can",
+      "nx": "ask: does your reason work for very large numbers too?"
+     },
+     {
+      "claim": "if a total is even, both numbers were even",
+      "ans": "no: 3 + 5 = 8 | they may both be odd",
+      "see": "finds one example that breaks it",
+      "m": "one is enough to show that a claim with always is wrong",
+      "nx": "ask: can you mend the claim so that it is true?"
+     },
+     {
+      "claim": "odd + even is always odd",
+      "ans": "yes: just one is left over",
+      "see": "tries a few examples, then gives a reason with pairs",
+      "m": "examples alone cannot show always; a reason can",
+      "nx": "ask: does your reason work for very large numbers too?"
+     },
+     {
+      "claim": "three odd numbers always make an even total",
+      "ans": "no: 1 + 1 + 1 = 3 | two of the leftovers pair up, one stays, so it is always odd",
+      "see": "finds one example that breaks it",
+      "m": "one is enough to show that a claim with always is wrong",
+      "nx": "ask: can you mend the claim so that it is true?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write down: {claim}",
+   "ask": "say: someone says that this is always so | ask: is it? how could you find out? how can you be sure? | answer: {ans}",
+   "watch": [
+    {
+     "see": "{see}",
+     "means": "{m}",
+     "next": "{nx}"
+    },
+    {
+     "see": "says yes at once, tries nothing",
+     "means": "may go by how it sounds",
+     "next": "say: try some numbers. What do you get? Could there be some that do not fit?"
+    },
+    {
+     "see": "knows the rule by heart",
+     "means": "good to know | not a reason yet",
+     "next": "ask: how would you show it with dots in pairs?"
+    },
+    {
+     "see": "tries only small numbers",
+     "means": "a good place to start",
+     "next": "ask: what about a number over 100?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-bet-on-two-dice",
+   "can": "bet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "do": "add the two numbers",
+      "ans": "each about as often: 18 of the 36 pairs of numbers give even, 18 odd"
+     },
+     {
+      "do": "take the smaller from the larger",
+      "ans": "each about as often: 18 of the 36 pairs give even, 18 odd | two equal numbers give 0, which is even"
+     },
+     {
+      "do": "take the die that lies nearer to your child and double its number",
+      "ans": "always even: a number and the same number again make pairs"
+     },
+     {
+      "do": "multiply the two numbers",
+      "ans": "even far more often: 27 of the 36 pairs | odd only when both numbers are odd"
+     }
+    ]
+   },
+   "materials": "two dice | paper and pencil",
+   "setup": "agree on the game: roll both dice, then {do}",
+   "ask": "ask before rolling: will the result be even more often, odd more often, or each about as often? | write the guess down | roll 20 times, make a mark for each: even or odd | then: why did it come out like this? | answer: {ans}",
+   "watch": [
+    {
+     "see": "makes a guess, compares, looks for a reason",
+     "means": "may link the rolls to what odd and even do",
+     "next": "ask: can you change the game so that it comes out differently?"
+    },
+    {
+     "see": "changes the guess after a few rolls",
+     "means": "watching what happens is good",
+     "next": "say: let the first guess stand, write the new one beside it"
+    },
+    {
+     "see": "is puzzled that the marks do not fit the answer exactly",
+     "means": "20 rolls are few; luck moves them about",
+     "next": "roll 20 more and put both lists together"
+    },
+    {
+     "see": "looks only at who wins",
+     "means": "it is a game after all",
+     "next": "play it out, then ask for one reason"
+    }
+   ],
+   "safety": "dice: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "pairing small sets, sharing between two, joining sets of up to 7": "even-and-odd-numbers",
+  "the list 2, 4, 6, 8": "skip-counting-by-2s-fluency",
+  "odd and even in the times table": "later topic"
+ },
+ "sources": [
+  "https://www.terc.edu/?p=48106",
+  "https://en.wikipedia.org/wiki/Parity_of_zero"
+ ],
+ "lines": {
+  "number": "Is this number odd or even?",
+  "number.even": "the last digit is 0, 2, 4, 6 or 8; everything makes pairs",
+  "number.odd": "the last digit is 1, 3, 5, 7 or 9; one is left over",
+  "total": "Do not add. Will the total be odd or even?",
+  "total.even": "both numbers are even, or both are odd; nothing is left over",
+  "total.odd": "one number is odd and one is even; one is left over"
+ }
+}

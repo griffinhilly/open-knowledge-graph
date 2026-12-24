@@ -1,0 +1,171 @@
+{
+ "title": "Sound and shaking",
+ "intro": "Your child is learning that every sound starts with something that vibrates, which means it shakes to and fro very fast. The shaking is passed on through air, water, wood or metal.",
+ "errors": {
+  "sound-needs-nothing": {
+   "means": "Films have loud battles in space, so your child may think sound needs nothing.",
+   "next": "Ask, \"What could pass on the shaking there?\""
+  },
+  "sound-is-stuff": {
+   "means": "Sound does go from there to here, so your child may picture a thing or some air flying.",
+   "next": "Hold a strip of paper near a drum and ask, \"Does wind come out of the drum?\""
+  },
+  "loud-is-high": {
+   "means": "We say up and down for both loud and high, so your child may mix them.",
+   "next": "Hum one note softly, then loudly. Ask, \"Did the note change?\""
+  },
+  "no-shake-no-link": {
+   "means": "Small fast shakes cannot be seen.",
+   "next": "Have your child touch a humming throat with two fingers."
+  },
+  "only-air-carries": {
+   "means": "We live in air, so your child may think sound needs it.",
+   "next": "Put an ear to a table and tap softly on it."
+  },
+  "only-one-hears": {
+   "means": "The listener is the one we think of.",
+   "next": "Ask, \"Who else in the room heard it?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have started from the end, or read the task the other way.",
+   "next": "Ask, \"Which of these comes before the others?\" Put a finger on it."
+  },
+  "swaps-two-steps": {
+   "means": "Your child may not be sure of this part yet, or tapped too fast.",
+   "next": "Have your child tell the whole line in their own words, then place these three."
+  }
+ },
+ "tasks": {
+  "what-does-the-sound-do": {
+   "title": "What sound does",
+   "about": "Your child says what a sound does and why."
+  },
+  "the-way-of-a-sound": {
+   "title": "The way of sound",
+   "about": "Your child puts the way of a sound in order."
+  },
+  "cup-phone-trouble": {
+   "title": "Cup phone trouble",
+   "materials": "Two paper or plastic cups, thin string about as long as a big room, and tape.",
+   "setup": "You make a small hole in each cup bottom. Put the string through, knot it big inside and tape over it. One person at each end, string tight and straight, touching nothing.",
+   "say": "One speaks softly into a cup, the other holds theirs over an ear. When it works: \"Now we will {change}. What will you hear?\" Try the same words, just as softly. What often happens: {result}. \"What shakes, one thing after the other, from mouth to ear?\"",
+   "watch": [
+    {
+     "see": "Tells the chain: voice, air, cup, string, cup, air, ear.",
+     "means": "Your child can follow the shaking all the way.",
+     "next": "Ask, \"Which would you change to make it work better?\""
+    },
+    {
+     "see": "Says the voice runs through a hole in the string.",
+     "means": "This is a common picture, but string has no hole.",
+     "next": "Lay a finger on the tight string while the other speaks and feel it tremble."
+    },
+    {
+     "see": "Hears it all the time, through the room.",
+     "means": "You are too close, or too loud.",
+     "next": "Whisper, go farther apart with a longer string, and cover the other ear."
+    },
+    {
+     "see": "Hears nothing even when tight.",
+     "means": "The knot is loose or somebody holds the string.",
+     "next": "Hold only the cups, and pull a little more."
+    }
+   ],
+   "safety": "Never put string around a neck. Nobody runs with it or steps over it, and put it away after. No shouting into the cup. You make the holes."
+  },
+  "hush-the-alarm": {
+   "title": "Hush the alarm",
+   "materials": "A phone or kitchen timer with a sound that stays the same, {a}, and {b}.",
+   "setup": "Turn the sound on, so low that it fades within your home. First place: {a}. Second place: {b}.",
+   "say": "\"Where will it sound quieter? Why? How can we compare in a fair way?\" One way: walk backward until you cannot hear it, counting steps, once for each place. \"Which was quieter? Where did the shaking go?\" Often the towel wins, as soft stuff takes up shaking. If yours does not, the count decides. \"Where at home would this help?\"",
+   "watch": [
+    {
+     "see": "Keeps the sound, the way and the listener the same.",
+     "means": "Your child is planning a fair test.",
+     "next": "Ask, \"Should we test twice?\""
+    },
+    {
+     "see": "Says the sound is caught in the towel.",
+     "means": "This is close, if it means the shaking.",
+     "next": "Ask, \"What happens to the shaking in there?\""
+    },
+    {
+     "see": "Counts fewer steps for the one that seems louder.",
+     "means": "Your child walked another way, or talked meanwhile.",
+     "next": "Do both once more in a quiet room."
+    },
+    {
+     "see": "Wants to know why it can be heard at all.",
+     "means": "That is a strong question.",
+     "next": "Touch what it lies in or on and ask, \"What do you feel?\""
+    }
+   ],
+   "safety": "Keep the sound low and not close to an ear. Clear the floor behind the one who walks backward, and you watch the way. Do not bury the phone for long, because it can get warm."
+  },
+  "would-you-hear-it": {
+   "title": "Would you hear it",
+   "materials": "Paper and pencil, and a table to try things on.",
+   "setup": "Picture it together: {place}.",
+   "say": "\"Would you hear it? Draw how the sound gets there, one thing after the other.\" Then, \"What would have to change for the opposite?\" One answer: {answer}. Then your child explains it to somebody who says, \"Sound only goes through air.\"",
+   "watch": [
+    {
+     "see": "Names what carries the shaking at each step.",
+     "means": "Your child uses the idea in a new place.",
+     "next": "Ask for a place where nobody could hear a drum."
+    },
+    {
+     "see": "Says yes or no without a reason.",
+     "means": "It may be a guess.",
+     "next": "Ask, \"What shakes first? And then?\""
+    },
+    {
+     "see": "Says sound in space comes from films.",
+     "means": "That is a good doubt.",
+     "next": "Ask, \"Why do film makers put it in?\""
+    },
+    {
+     "see": "Thinks of the radio.",
+     "means": "That is true. A radio does work in space, and it is not sound on the way.",
+     "next": "Say, \"The radio makes sound again inside the helmet.\""
+    }
+   ],
+   "safety": "Talk and draw only. Do no diving test, and put no head under water for this."
+  }
+ },
+ "lines": {
+  "sound.moon": "What does the astronaut hear through the space around? Tap one. Then tap the check mark.",
+  "sound.moon.why": "With no air there is nothing to carry the shaking to the ear.",
+  "sound.cymbal": "Why? Tap one. Then tap the check mark.",
+  "sound.cymbal.why": "No shaking means no new sound. Your hand stops the shaking.",
+  "sound.harder": "What is different the second time? Tap one. Then tap the check mark.",
+  "sound.harder.why": "A harder pluck makes bigger shakes. It is louder, with about the same note.",
+  "sound.shorter": "What is different? Tap one. Then tap the check mark.",
+  "sound.shorter.why": "A shorter part of the string shakes faster, and faster shaking sounds higher.",
+  "sound.drum-air": "What has come across the hall? Tap one. Then tap the check mark.",
+  "sound.drum-air.why": "Each bit of air only shakes to and fro and passes the push on to the next bit.",
+  "sound.whale": "Can another whale hear it under water? Tap one. Then tap the check mark.",
+  "sound.whale.why": "Water passes the shaking on, even faster than air does.",
+  "sound.wall": "How does the sound get in? Tap one. Then tap the check mark.",
+  "sound.wall.why": "Shaking air sets wall and door shaking a little. They shake your air. Gaps help, too.",
+  "sound.circle": "Who hears it? Tap one. Then tap the check mark.",
+  "sound.circle.why": "Sound spreads out in all directions.",
+  "sound.tent": "What makes the paper tremble? Tap one. Then tap the check mark.",
+  "sound.tent.why": "The drum shakes the air and the air shakes the paper, as it shakes your eardrum.",
+  "sound.humming": "What is it? Tap one. Then tap the check mark.",
+  "sound.humming.why": "Two folds in the throat shake very fast when you hum, talk or sing.",
+  "sound.bee": "What shakes? Tap one. Then tap the check mark.",
+  "sound.bee.why": "The wings beat to and fro very fast and shake the air.",
+  "sound.la": "What has changed in the shaking? Tap one. Then tap the check mark.",
+  "sound.la.why": "Louder means bigger shakes. The same note means they are just as fast.",
+  "sound.jar": "What do you hear? Tap one. Then tap the check mark.",
+  "sound.jar.why": "With less and less air there is less to carry the shaking.",
+  "sound.table": "What carried the sound? Tap one. Then tap the check mark.",
+  "sound.table.why": "Wood passes the shaking on, right to your ear.",
+  "sound.behind": "Can you hear it? Tap one. Then tap the check mark.",
+  "sound.behind.why": "Sound spreads out from the caller in all directions.",
+  "bell-to-brain": "A sound goes from a bell to somebody who hears it. Put these in order. Tap them in order. Then tap the check mark.",
+  "bell-to-brain.why": "The bell must shake before it can shake the air. The air must reach the ear before the eardrum shakes.",
+  "drill-next-door": "A drill is at work next door. Put the way of its sound in order. Tap them in order. Then tap the check mark.",
+  "drill-next-door.why": "The shaking goes from one thing to the next: drill, wall, air in your room, ear."
+ }
+}

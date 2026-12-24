@@ -1,0 +1,158 @@
+{
+ "title": "Handprints and footprints",
+ "intro": "Your child is learning that a print shows only the part that touched, and that prints can tell who, which hand and how someone moved. A print can become something else, and no two hands are quite the same.",
+ "errors": {},
+ "tasks": {
+  "what-did-my-hand-do": {
+   "title": "What did my hand do",
+   "materials": "You need a large tray or a flattened box, dry and brown so that water shows, a shallow bowl with a little water, and a cloth.",
+   "setup": "Wet your hand and shake it once. While your child looks away, press {part} on the tray or box.",
+   "say": "\"What did my hand do to make this?\" Your child tries with their own wet hand until it looks alike. For you: it was {part}. Water prints fade, so make a new one when needed.",
+   "watch": [
+    {
+     "see": "Tries a way, looks, then tries another.",
+     "means": "Your child may be testing an idea.",
+     "next": "Swap: your child makes one, and you find out how."
+    },
+    {
+     "see": "Says hand, and stops there.",
+     "means": "Right so far.",
+     "next": "Ask, \"Which part of the hand touched?\""
+    },
+    {
+     "see": "Makes many prints of their own.",
+     "means": "The printing is more fun than the question.",
+     "next": "Join in. Then ask how you could make one like theirs."
+    },
+    {
+     "see": "Looks at your hand to find the wet part.",
+     "means": "A clever way to find out.",
+     "next": "Dry your whole hand next time."
+    }
+   ],
+   "safety": "Use a plastic bowl with a little lukewarm or cool water, never hot. Stay beside your child, empty it at once after and wipe wet floors. Check that the box has no staples."
+  },
+  "left-or-right-one": {
+   "title": "Left or right",
+   "materials": "You need paper and a crayon, or fingerpaint on a flat plate. Washable paint also does, if its label allows it on hands. You also need a cloth.",
+   "setup": "Make a print or outline of your {side} hand, with the back of the hand up and fingers pointing away from your child. Do it where your child cannot see. If you use paint, wash and dry both hands before your child looks.",
+   "say": "\"Which of my hands made this? How can we find out?\" Your child may put your hands on it, palm down. For you: it was the {side} one. Only that one fits with the thumb on the thumb. Then do one of your child's hands.",
+   "watch": [
+    {
+     "see": "Looks at where the thumb is.",
+     "means": "Your child may have found the clue.",
+     "next": "Ask, \"What if I turn the paper around?\""
+    },
+    {
+     "see": "Lays your hands on it to test.",
+     "means": "A good way to be sure.",
+     "next": "Next time ask for a guess before testing."
+    },
+    {
+     "see": "Finds it fits when your hand is palm up.",
+     "means": "True: turned over, the other hand fits as well.",
+     "next": "Say, \"I kept my palm down. Try that.\""
+    },
+    {
+     "see": "Guesses correctly at once.",
+     "means": "There are only two, so it can be luck.",
+     "next": "Try three more, mixed up."
+    }
+   ],
+   "safety": "Use washable, child-safe paint, which is not for eating. Keep hands away from eyes until washed. If there are cuts or sore skin, wait until they have healed. Wash hands after. For washing up, use a plastic bowl with lukewarm water, never hot. Stay beside your child, empty it at once after and wipe wet floors. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. For prints of hands and feet, use fingerpaint, or washable paint whose label allows it on hands. Try a dab first and wash it off straight after. Stop at any itch or redness, and keep it off sore skin and away from eyes. If skin reacts easily, draw an outline instead."
+  },
+  "what-is-hiding-in-it": {
+   "title": "What is hiding in it",
+   "materials": "You need {print}. You also need crayons or washable markers.",
+   "setup": "Lay it with the fingers {turn}.",
+   "say": "\"Here is a hand. What else could it be?\" Wait. If your child is stuck: \"Is it {idea1}, or {idea2}?\" Your child adds anything they like, or turns it another way.",
+   "watch": [
+    {
+     "see": "Turns the paper to look for more.",
+     "means": "Each way up gives a new idea.",
+     "next": "Ask, \"What is it from the other side of the table?\""
+    },
+    {
+     "see": "Says it is a hand.",
+     "means": "It is.",
+     "next": "Ask, \"Whose hand could it be? What is it holding?\""
+    },
+    {
+     "see": "Decorates the hand with nails, rings or lines.",
+     "means": "A hand can be the picture.",
+     "next": "Ask, \"Who is it for?\""
+    },
+    {
+     "see": "Wants yours to copy.",
+     "means": "Your child may be unsure how to begin.",
+     "next": "Do yours another way up, or add one dot to theirs and wait."
+    }
+   ],
+   "safety": "Use washable, child-safe paint, which is not for eating. Keep hands away from eyes until washed. If there are cuts or sore skin, wait until they have healed. Wash hands after. For washing up, use a plastic bowl with lukewarm water, never hot. Stay beside your child, empty it at once after and wipe wet floors. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. For prints of hands and feet, use fingerpaint, or washable paint whose label allows it on hands. Try a dab first and wash it off straight after. Stop at any itch or redness, and keep it off sore skin and away from eyes. If skin reacts easily, draw an outline instead.",
+   "values": {
+    "an outline drawn round your child's hand, palm down": "an outline drawn around your child's hand, palm down"
+   }
+  },
+  "who-walked-here": {
+   "title": "Who walked here",
+   "materials": "You need flattened boxes laid in a path and taped down, or dry, cool pavement. You also need a shallow tray with a damp cloth in it, to step on, and a towel.",
+   "setup": "Your child looks away. With bare feet, step on the damp cloth, then go along the path {way}. Hold on to something steady.",
+   "say": "\"How did I walk here? Show me.\" Your child tries it beside the trail. For you, the answer: {way}. The clue: {clue}. Then swap: your child walks, and you find out.",
+   "watch": [
+    {
+     "see": "Looks at the marks, then walks the same way.",
+     "means": "Your child may be reading the trail.",
+     "next": "Ask, \"Which way was I going? How can you tell?\""
+    },
+    {
+     "see": "Gets it from the sound of your steps.",
+     "means": "That is also a clue.",
+     "next": "Hum while you walk next time."
+    },
+    {
+     "see": "Says feet, nothing more.",
+     "means": "Right, a good start.",
+     "next": "Put your own foot beside one. Ask, \"Is it all there?\""
+    },
+    {
+     "see": "Sees only smudges.",
+     "means": "Water prints blur and dry fast.",
+     "next": "Use less water and look at once."
+    }
+   ],
+   "safety": "Damp feet slip: walk, with no running, and dry feet and floor after. On pavement, stay away from cars and driveways and clear of glass, and check that it is cool to the back of your hand. Lay no plastic sheet to walk on. Use boxes with no staples. Put the tray where it cannot slide. Hold your child's hand on the path."
+  },
+  "yours-and-mine": {
+   "title": "Yours and mine",
+   "materials": "You need two prints or outlines on the same kind of paper: your child's hand, and {other}.",
+   "setup": "Lay them side by side, fingers pointing the same way.",
+   "say": "\"What is the same?\" Then: \"What is different?\" If your child is stuck, look at {look}. Then lay the two real hands together, palm to palm.",
+   "watch": [
+    {
+     "see": "Finds something the same and something different.",
+     "means": "Your child may be comparing part by part.",
+     "next": "Ask, \"Could you tell them apart if they were the same size?\""
+    },
+    {
+     "see": "Says only that one is bigger.",
+     "means": "The easiest thing to see.",
+     "next": "Point to one finger on each and ask, \"What about these?\""
+    },
+    {
+     "see": "Counts the fingers.",
+     "means": "A good thing to check. Some hands have more or fewer.",
+     "next": "Ask, \"Which finger is longest on each?\""
+    },
+    {
+     "see": "Asks why theirs is small.",
+     "means": "Hands grow with the rest of the body.",
+     "next": "Keep the page with the date and look again in some months."
+    }
+   ],
+   "safety": "Use washable, child-safe paint, which is not for eating. Keep hands away from eyes until washed. If there are cuts or sore skin, wait until they have healed. Wash hands after. For washing up, use a plastic bowl with lukewarm water, never hot. Stay beside your child, empty it at once after and wipe wet floors. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. For prints of hands and feet, use fingerpaint, or washable paint whose label allows it on hands. Try a dab first and wash it off straight after. Stop at any itch or redness, and keep it off sore skin and away from eyes. If skin reacts easily, draw an outline instead.",
+   "values": {
+    "another person at home": "the hand of someone else at home"
+   }
+  }
+ }
+}

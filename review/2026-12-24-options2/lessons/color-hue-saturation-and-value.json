@@ -1,0 +1,11 @@
+{
+ "id": "color-hue-saturation-and-value",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"The letters and the ground differ too little in light and dark\"",
+   "new": "    - \"They are too alike in light and dark\"",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

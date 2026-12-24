@@ -19,60 +19,86 @@ status: validated
 # Unclogging Drains
 
 ## Core Idea
-Most household drain clogs are organic buildup (hair, grease, soap) in the P-trap or nearby pipe and can be cleared mechanically with a plunger or drain snake. Chemical drain cleaners dissolve clogs but also corrode pipes over time and are hazardous to skin and eyes. A cup plunger works on sinks; a flange plunger (with an inner cup extension) works on toilets. If a plunger fails, a hand-cranked drain snake ($20–$40) physically removes the obstruction.
+
+A drain clogs when hair, soap, grease or food sticks in the bend under the sink. It is best to keep these out. A strainer helps, and grease and food go in the trash. A plunger can push and pull a clog loose. Drain cleaner burns skin and eyes, and nobody can see whether it is in the water. So a grown-up does the plunging, and only when nobody has used drain cleaner. A drain snake, the pipe under the sink and the toilet are also for a grown-up or a plumber. You keep hair and food out, notice when water runs slowly, tell a grown-up and keep your hands out of the drain.
 
 ## How It's Best Learned
-Practice plunging technique on a slow-draining sink before it becomes fully blocked — proper sealing and rhythmic pressure is a learnable skill. Install mesh drain screens in showers to prevent hair buildup.
+
+Who does what: you keep hair and food out of the drain, notice slow water and tell a grown-up. A grown-up empties the strainer, plunges the sink, uses a drain snake, opens pipes and unclogs the toilet. A plumber comes when several drains are slow. You never touch drain cleaner or standing water in a clogged sink.
+
+1. Sort twenty things: down the sink, or in the trash?
+2. Make a drain from a funnel. See what yarn, rice and butter do. Then lay a net on top.
+3. Press a suction cup on a plastic plate, dry and then wet. Why does a plunger need water?
+4. Say what a grown-up asks before plunging: has anybody used drain cleaner? If yes, or nobody knows: hands off, and a plumber hears about it.
+
+What a grown-up does when no cleaner is in the sink: a wet rag in the small hole, water over the cup, plunger flat, about 20 slow pushes. No boiling water goes into plastic pipes. A toilet has its own plunger. Nobody ever puts a hand into a kitchen drain that has a food chopper. Drain cleaner is locked up, and best not in the house at all.
+
+Drain cleaner on skin or in the eyes: Shout for a grown-up and rinse at once under running water for at least 20 minutes. Clothes with cleaner on them come off meanwhile. Then call Poison Help, 1-800-222-1222. If it was swallowed, call Poison Help at once and never make the person throw up. If somebody collapses, has a seizure, has trouble breathing or cannot be woken, call 911.
+
+Stuck, because you do not know whether something may go down the sink? Ask: does it stick, swell or tangle? Then it goes in the trash.
 
 ## Common Misconceptions
-- Chemical drain cleaners are a permanent fix — they may dissolve a clog temporarily but leave residue that builds future clogs faster.
-- Running hot water before pouring chemicals helps — it can actually accelerate chemical damage to PVC pipes.
+- Drain cleaner is the easy way. (It burns skin and eyes, can harm pipes, and splashes when somebody plunges after it.)
+- What is washed away is gone. (Fat gets stiff in the pipe, rice swells, hair tangles.)
+- Hot water makes grease go away. (It gets hard again farther down. Boiling water can harm plastic pipes.)
+- The harder you push, the better. (The ring must be tight and under water. Slow pushes work.)
+- One plunger does for all. (A toilet has its own, for its shape and for the germs.)
 
 ## Questions
 
 ```yaml
-- question: "A homeowner has a slow-draining bathroom sink and decides to pour chemical drain cleaner down it rather than use a plunger, for a quicker fix. Which consequence is most likely if she does this regularly?"
+- question: "Somebody has poured drain cleaner into a sink. The water still stands. What is right?"
   type: multiple-choice
   options:
-    - "The drain will be permanently cleared with no future clog buildup"
-    - "The PVC pipes may soften and degrade over time, and chemical residue will accelerate future clogs"
-    - "The plumbing will become too clean, causing water to drain too quickly and overflow"
-    - "The chemical becomes permanently ineffective in that specific pipe after the first use"
-  answer: 1
-  explanation: "Lye-based chemical cleaners generate an exothermic reaction that can soften and damage PVC pipes — the standard material in most modern homes. They also leave caustic residue on pipe walls that hair and soap can adhere to more easily, actually accelerating future buildup. They are not a permanent fix; they are a short-term workaround with long-term costs. The correct approach is mechanical first: plunger, then snake."
+    - "Use the plunger now, before it gets worse"
+    - "Reach in and feel for the clog"
+    - "Keep away and tell the plumber about it"
+    - "Add a second cleaner"
+  answer: 2
+  explanation: "The water can burn skin and eyes. Two cleaners together can make poison gas. On skin: running water for at least 20 minutes, with clothes that have cleaner on them taken off, then Poison Help 1-800-222-1222."
 
-- question: "A homeowner uses a cup plunger correctly for 20 strokes but cannot clear the clog. What is the correct next step before calling a plumber?"
+- question: "A grown-up has plunged a sink for a while, and it is still clogged. No cleaner was used. What can the grown-up try next?"
   type: multiple-choice
   options:
-    - "Pour boiling water down the drain to melt any grease in the clog"
-    - "Use a hand-cranked drain snake to physically break up or hook and remove the obstruction"
-    - "Add chemical drain cleaner to follow up on the plunger attempt"
-    - "Block all nearby sink drains simultaneously to build higher pressure in the clogged pipe"
-  answer: 1
-  explanation: "The mechanical escalation order is: plunger → drain snake → plumber. A hand-cranked snake (also called a drain auger) feeds a flexible cable into the pipe until it hits the clog, then hooks or breaks it up. Option C is dangerous: if you have already plunged and chemicals are now poured in, subsequent plunging risks splashing highly caustic liquid. Boiling water (option A) can help with pure grease but won't remove hair-based clogs."
+    - "A drain snake"
+    - "A bigger faucet"
+    - "More paper"
+    - "A hammer"
+  answer: 0
+  explanation: "A drain snake is a long bendy cable that hooks the clog. If that fails, a plumber comes."
 
-- question: "Chemical drain cleaners are a safe, permanent solution to household drain clogs and can be used freely on most pipe types."
+- question: "Warm bacon fat may go down the sink, because it is liquid."
   type: true-false
   answer: false
-  explanation: "Chemical drain cleaners have several significant limitations: they can soften and damage PVC pipes (the standard in modern homes), they are highly caustic and hazardous to skin and eyes, they don't work well on grease-only clogs, and they leave residue that may accelerate future clogs. They are not permanent — they may dissolve part of a clog while leaving material that builds up again faster. Mechanical methods are safer and more effective for most household clogs."
+  explanation: "It gets stiff in the cold pipe and holds on to everything else. A grown-up lets it cool and puts it in the trash."
 
-- question: "When plunging a sink, blocking the overflow hole with a wet rag before starting improves effectiveness."
+- question: "A wet rag in the small hole near the rim makes the plunger work better."
   type: true-false
   answer: true
-  explanation: "The overflow hole is a small opening near the top of the sink basin. If left open while plunging, air bypasses the plunger seal through the overflow hole, preventing the pressure and suction from building up against the clog. Blocking it with a wet rag forces all the force through the drain opening where it can actually dislodge the obstruction. This is one of the most commonly missed steps in proper plunger technique."
+  explanation: "Without it the air gets out there, and the push never reaches the clog."
 
-- question: "Why should mechanical methods (plunger, drain snake) be tried before chemical drain cleaners? What are the specific risks of relying on chemicals?"
+- question: "What must a grown-up ask before plunging a sink, and why?"
   type: short-answer
-  answer: "Mechanical methods physically remove the clog without damaging the pipes. Chemical cleaners can soften and degrade PVC pipes over time, are hazardous to skin and eyes, don't work on all clog types (especially grease), and leave residue that accelerates future buildup. An additional danger: if chemicals are already in the pipe and plunging is attempted afterward, caustic liquid can splash and cause burns. Mechanics first avoids all of these risks."
-  explanation: "The key insight is that chemical cleaners feel like the 'easy' solution but carry hidden costs — pipe damage, safety risks, and incomplete clearing. Mechanical tools feel harder to use but are actually more effective for most household clogs and don't create secondary problems. Understanding the P-trap geometry (where clogs form) helps explain why a snake reaching 12 inches into the drain can solve most problems without any chemicals at all."
+  answer: "Has anybody used drain cleaner? If so, nobody plunges, because it could splash and burn skin or eyes."
+  explanation: "If nobody knows, the grown-up treats it as if there were some in it."
 ```
 
 ## Explainer
 
-Your prerequisite on plumbing basics introduced the **P-trap** — the curved pipe section under every sink and drain that holds a small amount of water to block sewer gases from entering the home. That same U-shape is also where most clogs form. Hair, soap scum, and toothpaste accumulate on the curve's inner walls over weeks and months until the restricted passage slows drainage to a trickle. Understanding the geometry helps you choose the right tool: if the clog is in the P-trap (within 12 inches of the drain opening), a plunger or snake can almost always clear it. If the drain is slow but not fully blocked, the clog is likely partial buildup — a regular plunger and some patience is the right response. If multiple drains are slow simultaneously, the blockage is downstream in the shared drain line, which is a different problem that may require professional augering.
+Under every sink the pipe makes a bend. Some water always stands in it and keeps bad smells out.
 
-The **plunger** is the first tool to reach for, but most people use it incorrectly. A cup plunger (flat-bottomed, used on sinks and tubs) must create a complete seal around the drain opening — this is what generates the pressure and suction that dislodge clogs. For a sink, block the overflow hole (the small opening near the top of the basin) with a wet rag before plunging; otherwise air bypasses the seal and no pressure builds. For correct technique: fill the sink with enough water to cover the plunger cup, place the plunger over the drain with a full seal, and use firm, rhythmic pushes — not frantic jabbing. The pulling stroke matters as much as the pushing stroke, as suction can dislodge blockages that pressure cannot. Twenty consistent strokes, then check if drainage has improved.
+Things get stuck there. Hair winds up, soap and grease stick to it and crumbs fill the gaps. One day the water just stands.
 
-When a plunger fails, a **hand-cranked drain snake** (also called a drain auger) is the next step. The snake is a flexible metal cable coiled inside a drum, with a small corkscrew or hook tip. You feed the cable into the drain until you feel resistance — that is the clog — then crank the handle to rotate the tip, which either breaks up the clog or hooks it so you can pull it out. Pulling out the clog (hair and soap buildup usually comes out as a cohesive mass) is more complete than pushing it further down the pipe. After clearing, run hot water for 60 seconds to flush any residual debris.
+The best trick comes before that. A strainer goes over the hole. Grease, rice, coffee grounds and hair go in the trash.
 
-**Chemical drain cleaners** deserve special treatment because they are widely used but poorly understood. Lye-based cleaners (like Drano or Liquid-Plumr) work by generating intense heat through an exothermic reaction that breaks down organic matter. They work reasonably well on fresh hair clogs in metal pipes, but they have real costs: the heat and caustic chemistry can soften and damage **PVC pipes**, which are now the standard in most homes; they are extremely hazardous to skin, eyes, and lungs; they do not work well on grease clogs; and they leave a caustic residue in the pipe. If you have already poured one in and it did not work, never follow it with a plunger — you risk splashing highly caustic liquid onto yourself. Mechanical methods first, chemical methods as a last resort before calling a plumber.
+If only one drain is slow, the clog is near. If all of them are slow, it sits deeper, and a plumber comes.
+
+A plunger is a rubber cup on a stick. Its ring must lie tight under water. Pushing and pulling shake the clog. A sink may have a small hole near the rim, and that needs a wet rag. A grown-up plunges a sink, and only when nobody has used drain cleaner.
+
+Next comes a drain snake, a long bendy cable, in the hands of a grown-up.
+
+Drain cleaner is different. It eats hair, and it eats skin too. It can blind a person, and it can soften plastic pipes. Many homes do better without it. If a home has it, it stands locked up. After drain cleaner there is no plunger and no hand in the water. The plumber is told.
+
+If it gets on skin or in the eyes, shout for a grown-up and rinse at once under running water for at least 20 minutes. Clothes with cleaner on them come off meanwhile. Then call Poison Help, 1-800-222-1222.
+
+Your part is easy and important. Keep hair and food out of the drain, and tell a grown-up when the water runs slowly.

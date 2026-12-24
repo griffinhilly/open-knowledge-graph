@@ -1,0 +1,183 @@
+{
+ "title": "Silly stories and jokes",
+ "intro": "Your child is learning that something is often funny because it is not how things usually go. It can be what someone does, a word, a sound or a picture. People laugh at different things. A joke is for sharing, and when someone is hurt or sad about it, stop.",
+ "errors": {},
+ "tasks": {
+  "something-is-off": {
+   "title": "What's the matter here?",
+   "materials": "You need {needs}.",
+   "setup": "Keep a serious face and do this: {act}",
+   "say": "Wait for your child to notice. Then ask, \"What is the matter? How does it go?\" The usual way: {usual}. Then your child does it wrong and you put it right.",
+   "watch": [
+    {
+     "see": "Laughs and tells or shows the usual way.",
+     "means": "Your child may be seeing what makes it silly.",
+     "next": "Ask, \"What would be even sillier?\""
+    },
+    {
+     "see": "Laughs and does not say why.",
+     "means": "Your child may see it, or may be laughing with you.",
+     "next": "Say, \"Show me how it should be.\""
+    },
+    {
+     "see": "Puts it right and does not laugh.",
+     "means": "Your child knows the usual way and does not find it funny, which is fine.",
+     "next": "Thank your child and try another kind of silly."
+    },
+    {
+     "see": "Copies you.",
+     "means": "Your child may be joining the joke.",
+     "next": "Do it together, then ask, \"Is this how we always do it?\""
+    },
+    {
+     "see": "Does not notice.",
+     "means": "Your child may be busy, or may not know the usual way.",
+     "next": "Show the usual way first, then do the wrong one again."
+    }
+   ],
+   "safety": "Use bowls that do not break. Nothing goes on a face or over a mouth.",
+   "values": {
+    "put a sock on your ear and say: my hat is so warm": "put a sock on your ear and say, \"My hat is so warm.\"",
+    "sit side by side, hold a book upside down, read from it and say: what strange words": "sit side by side, hold a book upside down, read from it and say, \"What strange words.\"",
+    "put a bowl on your head and say: supper is ready": "put a bowl on your head and say, \"Supper is ready.\"",
+    "tuck a shoe with a clean sole into bed and whisper good night to it": "tuck a shoe with a clean sole into bed and whisper good night to it."
+   }
+  },
+  "swap-the-last-word": {
+   "title": "Swap the last word",
+   "materials": "Nothing needed.",
+   "setup": "Use this old rhyme. Say the line the usual way twice: \"{line} {word}.\"",
+   "say": "Say \"{line}\" again and stop before the last word. Say, \"A silly word this time.\" Wait about five seconds. Say the whole line with your child's word in it.",
+   "watch": [
+    {
+     "see": "Gives a word that does not belong.",
+     "means": "Your child may be making the joke.",
+     "next": "Ask, \"What happens then?\""
+    },
+    {
+     "see": "Gives a word that sounds like {word}.",
+     "means": "Your child is playing with sounds.",
+     "next": "Try another word that sounds like it, real or not."
+    },
+    {
+     "see": "Says {word}.",
+     "means": "Your child knows the rhyme, or missed the change.",
+     "next": "Say, \"That is the real one.\" Then go first with a sock or a potato."
+    },
+    {
+     "see": "Uses a bathroom word.",
+     "means": "Such words are very funny to many young children.",
+     "next": "Laugh or not, as you like. Say where such words are fine at your home, then ask for another."
+    },
+    {
+     "see": "Does not know the rhyme.",
+     "means": "It is new to your child.",
+     "next": "Say it a few times on other days, or use a line your child knows."
+    }
+   ]
+  },
+  "the-wrong-way-round-day": {
+   "title": "Wrong Way Round Day",
+   "materials": "Nothing needed. Use paper and crayons if wanted.",
+   "setup": "Say, \"It is Wrong Way Round Day, and {rule}.\"",
+   "say": "Ask, \"What do we see {place}?\" Take turns to add one thing. Nothing is too silly. End with, \"And the next day it all went back.\"",
+   "watch": [
+    {
+     "see": "Adds something new.",
+     "means": "It is your child's own joke.",
+     "next": "Ask, \"And what do the others say?\""
+    },
+    {
+     "see": "Says the same thing as you.",
+     "means": "Your child is joining in.",
+     "next": "Say it a bit differently and pass it back."
+    },
+    {
+     "see": "Says, \"No, that is wrong.\"",
+     "means": "Your child knows how it should be.",
+     "next": "Say, \"Right! Only today it is the wrong way round.\""
+    },
+    {
+     "see": "Laughs and wants to hear more.",
+     "means": "Being the audience is a part too.",
+     "next": "Go on, and leave a gap now and then."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "who-is-laughing": {
+   "title": "Who is laughing?",
+   "materials": "Nothing needed. Use two toys to act it out if wanted.",
+   "setup": "Tell it once: {story}",
+   "say": "Ask, \"Who thought it was funny? Who did not?\" Then ask, \"What in the story tells you?\" The answer: {answer}. Then ask, \"{then}\"",
+   "watch": [
+    {
+     "see": "Tells who and gives a clue.",
+     "means": "Your child may be watching how a joke lands.",
+     "next": "Ask, \"What would you say to them?\""
+    },
+    {
+     "see": "Says everybody, or says it was funny.",
+     "means": "{all_means}",
+     "next": "{all_next}"
+    },
+    {
+     "see": "Says who, with no clue.",
+     "means": "Your child may know it. The clue is harder.",
+     "next": "Act it out and stop at that part."
+    },
+    {
+     "see": "Says somebody is mean.",
+     "means": "{mean}",
+     "next": "Ask, \"What shows you that?\""
+    }
+   ],
+   "values": {
+    "what could Fox do now?": "What could Fox do now?",
+    "what could Goose do now?": "What could Goose do now?",
+    "what could they do next?": "What could they do next?",
+    "what could Cat do for Snail?": "What could Cat do for Snail?",
+    "it may be funny to your child, and it was to Fox": "It may be funny to your child, and it was to Fox.",
+    "say: look at Hen; what did she do?": "Say, \"Look at Hen. What did she do?\"",
+    "may see that Hen did not enjoy it": "Your child may see that Hen did not enjoy it.",
+    "it may be funny to your child, and it was to Goose": "It may be funny to your child, and it was to Goose.",
+    "say: look at Duck; what did she do?": "Say, \"Look at Duck. What did she do?\"",
+    "may see that Duck did not enjoy it": "Your child may see that Duck did not enjoy it.",
+    "right for this story": "That is right for this story.",
+    "ask: how can you tell?": "Ask, \"How can you tell?\"",
+    "may think that laughing at someone is always unkind; here Bear enjoyed it too": "Your child may think that laughing at someone is always unkind. Here Bear enjoyed it too.",
+    "it may be funny to your child, and it was to Dog": "It may be funny to your child, and it was to Dog.",
+    "say: listen to Snail; what did he say?": "Say, \"Listen to Snail. What did he say?\"",
+    "may think Snail was left out, which can be so": "Your child may think Snail was left out, which can be so."
+   }
+  },
+  "try-it-on-someone": {
+   "title": "Try it on someone",
+   "materials": "Nothing needed.",
+   "setup": "Help your child choose something silly to share: {kind}.",
+   "say": "Your child tries it on you first. Then your child tries it on {who}. After, ask, \"What did they do?\" A laugh, a smile or nothing are all fine.",
+   "watch": [
+    {
+     "see": "Does it, and watches or listens for what the other one does.",
+     "means": "Sharing a joke takes two.",
+     "next": "Ask, \"Will you try it on someone else?\""
+    },
+    {
+     "see": "Does it over and over.",
+     "means": "It worked, so once more.",
+     "next": "Laugh as long as it is funny. Then say you are done for now."
+    },
+    {
+     "see": "Gets no laugh from the other person.",
+     "means": "People find different things funny.",
+     "next": "Say, \"Not their kind of funny. What might be?\""
+    },
+    {
+     "see": "Does not want to.",
+     "means": "Your child may be shy.",
+     "next": "Do it yourself while your child watches or listens for what the other one does."
+    }
+   ]
+  }
+ }
+}

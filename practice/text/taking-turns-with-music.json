@@ -1,0 +1,183 @@
+{
+ "title": "Taking turns with music",
+ "intro": "Sometimes one plays while the others listen and then you change, and sometimes all play at once. Your child is learning to hear their turn by listening for the end or for a sign, and no turn is wrong, whether it is loud, tiny, funny or only a look.",
+ "errors": {},
+ "tasks": {
+  "a-talk-without-words": {
+   "title": "A talk without words",
+   "materials": "Things to play with: {need}.",
+   "setup": "Sit facing each other. You both use {with}.",
+   "say": "\"Let us have a talk with no words.\" Play {mine}. Stop, keep your hands still, look at your child and wait about five seconds. Your child plays anything, and you answer. Keep your turns shorter than your child's. Go on as long as it is fun.",
+   "watch": [
+    {
+     "see": "Plays, stops and looks at you.",
+     "means": "Your child may be leaving room for your answer.",
+     "next": "Answer with something a little different. What comes back?"
+    },
+    {
+     "see": "Plays on and on.",
+     "means": "Stopping can be the hard part.",
+     "next": "Come in when your child takes a breath, or play together for a while and then try again."
+    },
+    {
+     "see": "Plays while you play.",
+     "means": "Playing together is music too.",
+     "next": "Enjoy it. Then stop, keep your hands still and wait."
+    },
+    {
+     "see": "Only looks or smiles.",
+     "means": "A look can be a turn.",
+     "next": "Answer it as if it had been a sound."
+    },
+    {
+     "see": "Goes away.",
+     "means": "Your child had enough talk for now.",
+     "next": "Play a little goodbye and try again another day."
+    }
+   ],
+   "safety": "Nothing loud, and nothing near an ear. Paper does not go in the mouth or over a face."
+  },
+  "after-the-sign": {
+   "title": "After the sign",
+   "materials": "Things to play with: {need}.",
+   "setup": "Show the sign, {sign}, and agree on it. Try it twice.",
+   "say": "\"When you hear the sign, it is your turn.\" Play {part}. Then give the sign, {sign}, and keep your hands still. Your child plays as long as they like, any way at all. Make your part another length each time: four sounds, two, then many. Then your child chooses a sign for you.",
+   "watch": [
+    {
+     "see": "Starts after the sign, also when your part was very short or long.",
+     "means": "Your child may be listening for the sign.",
+     "next": "Do it with your back turned, so that only the ears help."
+    },
+    {
+     "see": "Starts as soon as you pause.",
+     "means": "Your child may listen for silence, or watch your hands.",
+     "next": "Make a tiny pause with no sign, smile and say, \"Not yet.\""
+    },
+    {
+     "see": "Starts before the sign.",
+     "means": "It is hard to hold back.",
+     "next": "Make your part two sounds long. Give a job in the gap, such as nodding along."
+    },
+    {
+     "see": "Waits on after the sign.",
+     "means": "Your child may not be sure it is their turn.",
+     "next": "Add an open hand to the sign, then leave the hand out again."
+    },
+    {
+     "see": "Plays the sign too.",
+     "means": "Your child copies it, and that is a turn as well.",
+     "next": "Say, \"That was my sign. What is your music?\""
+    }
+   ],
+   "safety": "Tap, clap and sing softly, not near an ear."
+  },
+  "you-are-the-conductor": {
+   "title": "You are the conductor",
+   "materials": "A cardboard box to tap.",
+   "setup": "Your child stands or sits where all players can see. The players are {players}. Agree that a pointing finger means play and a flat hand means stop.",
+   "say": "\"You are the conductor. We do just what your hands say.\" Your child points and stops, and you follow exactly, and no more. Stay silent as long as the hand is flat. After a while ask, \"How could your hands say '{extra}'?\" Your child invents the sign and you try it. Then swap: you conduct and your child plays.",
+   "watch": [
+    {
+     "see": "Points, listens, then stops you.",
+     "means": "Your child may be steering the music by hand.",
+     "next": "Your child makes a little piece with a start, a middle and an end."
+    },
+    {
+     "see": "Points and forgets to stop you.",
+     "means": "Your child may be listening, or the stop slipped away.",
+     "next": "Play on, slower and slower, with big eyes, and ask, \"May I stop?\""
+    },
+    {
+     "see": "Starts and stops you very fast.",
+     "means": "It is fun to be the boss.",
+     "next": "Follow as well as you can, and laugh when you miss."
+    },
+    {
+     "see": "Says it in words in place of signs.",
+     "means": "Words are the quicker way.",
+     "next": "Say, \"My ears are full of music. Show me.\""
+    },
+    {
+     "see": "Does not want to lead.",
+     "means": "Playing is a full part too.",
+     "next": "Let a toy conduct, and move its paw."
+    }
+   ],
+   "safety": "Use hands only, with no stick for conducting. Tap softly, not near an ear."
+  },
+  "pip-and-lulu-have-one-drum": {
+   "title": "One drum for two",
+   "materials": "Two toys, Pip and Lulu, and a cardboard box as their one drum.",
+   "setup": "Play this with the toys. {trouble}. {says}",
+   "say": "\"What could they do? Show me with the toys.\" Play your child's idea and see how it goes for both. Then ask, \"Is it good for Pip? Is it good for Lulu?\" One way: {fix}. Another way may be just as good.",
+   "values": {
+    "Lulu says: and me?": "Lulu says, \"And me?\"",
+    "Lulu says: this is so long!": "Lulu says, \"This is so long!\"",
+    "both say: mine!": "Both say, \"Mine!\"",
+    "Lulu says: yes, it was!": "Lulu says, \"Yes, it was!\""
+   },
+   "watch": [
+    {
+     "see": "Finds a way and tries it.",
+     "means": "Your child may see that both want to play.",
+     "next": "Make a new trouble with the same toys."
+    },
+    {
+     "see": "Takes the drum away from both.",
+     "means": "It stops the quarrel, and the music too.",
+     "next": "Say, \"Now it is quiet. How could they both play?\""
+    },
+    {
+     "see": "Says one toy is naughty.",
+     "means": "Your child sees who did it, and not yet what to do.",
+     "next": "Say, \"They both like the drum. What now?\""
+    },
+    {
+     "see": "Gives all the turns to one toy.",
+     "means": "Your child may like that toy best.",
+     "next": "Let the other toy ask, \"When is it my turn?\""
+    },
+    {
+     "see": "Plays the drum.",
+     "means": "The drum is more fun than the story.",
+     "next": "Play too, and go back to the toys later."
+    }
+   ],
+   "safety": "Pretend only, with no lesson about your child's own quarrels. Tap softly."
+  },
+  "one-joins-one-stops": {
+   "title": "One joins, one stops",
+   "materials": "Things to play with: {need}.",
+   "setup": "Sit side by side. The first sound is {one}. The second sound is {two}. This time, {first}.",
+   "say": "\"Our music grows, and then it gets small again.\" The first one plays alone for a while. The second one joins, and you play both together. Then the first one stops, and the second one goes on alone. Then silence. Ask, \"Which part did you like, alone or together?\" Then change over.",
+   "watch": [
+    {
+     "see": "Keeps their own sound when the other joins or stops.",
+     "means": "Your child may be able to listen and play at once.",
+     "next": "Leave out the talking, so that only a look says when."
+    },
+    {
+     "see": "Changes to your sound.",
+     "means": "The other sound pulls.",
+     "next": "Sit back to back, or take two sounds that are less alike."
+    },
+    {
+     "see": "Stops when you stop.",
+     "means": "Your child may think it is over.",
+     "next": "Whisper, \"You go on,\" or nod along."
+    },
+    {
+     "see": "Joins at once, with no time alone for the first one.",
+     "means": "Your child wants to be in it.",
+     "next": "Make the first part very short: count four taps, then join."
+    },
+    {
+     "see": "It turns into a muddle.",
+     "means": "That is usual when two play.",
+     "next": "Stop, laugh and start again, more slowly."
+    }
+   ],
+   "safety": "Tap softly, not near an ear."
+  }
+ }
+}

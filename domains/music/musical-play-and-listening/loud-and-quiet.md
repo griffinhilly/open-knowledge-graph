@@ -29,7 +29,7 @@ status: draft
 Sounds can be loud or quiet. Loud sounds are big and strong, like a drum crash. Quiet sounds are soft and gentle, like a whisper. In music, changing between loud and quiet makes songs more interesting and expressive.
 
 ## How It's Best Learned
-Sing a familiar song first very loudly, then very quietly. Use shakers or drums and practice playing them at different volumes. Play "loud and quiet Simon Says" where children move big for loud sounds and tiny for quiet ones.
+Sing a familiar song first loudly, then very quietly. Play shakers or drums at different volumes. Keep the loud part short, never shout or play right beside an ear, and stop if anyone covers their ears. Loud sound can harm hearing: the louder it is, the less time it takes. If it seems too loud to you, it is too loud for your child. Play "loud and quiet Simon Says" where children move big for loud sounds and tiny for quiet ones.
 
 ## Common Misconceptions
 - Thinking loud music is always better or more exciting; quiet music can be just as powerful.
@@ -41,7 +41,7 @@ Sing a familiar song first very loudly, then very quietly. Use shakers or drums 
 ```yaml
 - question: "What is the difference between loud and quiet music?"
   type: multiple-choice
-  options: ["Loud music is faster", "Loud music has more volume, quiet music has less volume", "Loud music is longer", "Quiet music has no sound at all"]
+  options: ["Loud music is faster, and quiet music is always slower", "Loud music has more volume, quiet music has less volume", "Loud music is longer", "Quiet music has no sound at all"]
   answer: 1
   explanation: "Loud music is full of volume—it fills the air with strong sound. Quiet music uses softer sounds that are gentler to your ears."
 
@@ -76,7 +76,7 @@ Sing a familiar song first very loudly, then very quietly. Use shakers or drums 
 
 **Quiet music** uses softer sounds. It is gentle and does not fill as much space. Quiet music might make you feel calm, peaceful, or cozy. A lullaby is quiet. A whispered song is quiet. Someone playing very softly on a piano is quiet. Quiet music invites you to listen closely and pay attention.
 
-Here is something amazing: **the same song can sound completely different if you play it loud one time and quiet another time!** If you sing "Twinkle, Twinkle, Little Star" very loudly, it feels bold and strong. If you sing the same song very quietly, it feels gentle and dreamy. Musicians use loud and quiet to create different feelings and tell different stories with the same piece of music.
+Here is something amazing: **the same song can sound completely different if you play it loud one time and quiet another time!** If you sing "Twinkle, Twinkle, Little Star" loudly, it feels bold and strong. If you sing the same song very quietly, it feels gentle and dreamy. Musicians use loud and quiet to create different feelings and tell different stories with the same piece of music.
 
 In your daily life, you hear loud and quiet sounds all the time. A car horn is loud. A whisper is quiet. Rain on the window is gentle and quiet. Thunder is loud and powerful. Learning to notice loud and quiet helps you listen to music better and understand all the sounds around you!
 

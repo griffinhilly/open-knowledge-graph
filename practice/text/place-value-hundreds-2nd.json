@@ -1,0 +1,148 @@
+{
+ "title": "What a digit is worth",
+ "intro": "Your child is learning that the same digit is worth ten times as much one place further left, and that ten of one kind make one of the next.",
+ "errors": {
+  "says-the-digit": {
+   "means": "Your child may read the digit alone.",
+   "next": "Ask, \"How many tens are inside the hundreds?\""
+  },
+  "one-place-off": {
+   "means": "Your child may count the places wrongly.",
+   "next": "Write a 0 for each digit to the right."
+  },
+  "reads-on-to-the-end": {
+   "means": "Your child may not split off the one digit.",
+   "next": "Cover the digits after it and ask, \"How much is this part alone?\""
+  },
+  "repeats-a-number": {
+   "means": "Your child may not see what is asked.",
+   "next": "Say, \"We pack in tens. How many full packs?\""
+  },
+  "writes-the-numbers-in-a-row": {
+   "means": "Your child may write what is there, one after the other.",
+   "next": "Ask, \"How much is each part alone?\" For 14 tens it is 140. Then add."
+  },
+  "one-hundred-too-many": {
+   "means": "Your child may trade and count the traded tens as well.",
+   "next": "Write each part as a number and add."
+  },
+  "loses-the-extra": {
+   "means": "Your child may put one digit in each place and drop the rest.",
+   "next": "Trade ten of a kind for one of the next larger kind and ask, \"Where does it go?\""
+  },
+  "adds-the-digits": {
+   "means": "Your child may leave out hundreds, tens and ones.",
+   "next": "Write each part in full. For 2 hundreds, 14 tens and 3 ones it is 200, 140 and 3."
+  }
+ },
+ "tasks": {
+  "what-is-this-digit-worth": {
+   "title": "What is it worth?",
+   "about": "This checks whether your child can tell what a digit is worth in its place."
+  },
+  "how-many-tens-inside": {
+   "title": "Tens inside",
+   "about": "This checks whether your child can find all the tens in a number, also those in the hundreds."
+  },
+  "more-than-nine-of-a-kind": {
+   "title": "More than nine",
+   "about": "This checks whether your child can name a number that has more than nine tens or ones."
+  },
+  "wipe-out-a-digit": {
+   "title": "Wipe out a digit",
+   "materials": "A calculator, or one on a phone, and paper and a pencil.",
+   "setup": "Your child types {n}.",
+   "say": "Say, \"Make the {d} disappear with one single minus. The other digits must stay.\" Ask before pressing, \"What will you take away? Why?\" Try it. Then ask, \"How do you bring it back?\" Answer: minus {a} gives {r}, and plus {a} brings it back.",
+   "watch": [
+    {
+     "see": "Says {a} at once.",
+     "means": "Your child may know what the digit is worth there.",
+     "next": "Ask, \"And if the same digit stood one place further right?\""
+    },
+    {
+     "see": "{c}.",
+     "means": "Your child may read the digit, not its worth.",
+     "next": "Try it. You get {e}. Ask, \"What went down?\""
+    },
+    {
+     "see": "Tries one number after another.",
+     "means": "Finding out is fine.",
+     "next": "Ask, \"What do your tries tell you?\""
+    },
+    {
+     "see": "Wonders {z}.",
+     "means": "{zm}.",
+     "next": "Ask, \"{zn}\""
+    }
+   ],
+   "values": {
+    "says take away 4": "Says \"take away 4\"",
+    "says take away 5": "Says \"take away 5\"",
+    "says take away 2": "Says \"take away 2\"",
+    "says take away 9": "Says \"take away 9\"",
+    "the empty place in the middle needs a 0": "The empty place in the middle needs a 0",
+    "what would the number be without the 0?": "What would the number be without the 0?",
+    "a 0 in front is not written": "A 0 in front is not written",
+    "how many hundreds are left?": "How many hundreds are left?"
+   }
+  },
+  "packs-of-ten-only": {
+   "title": "Packs of ten",
+   "materials": "Paper and a pencil.",
+   "setup": "Tell this: a school needs {n} pencils, and the shop sells packs of ten.",
+   "say": "Ask, \"How many full packs are in {n}? How many pencils are not in a full pack? How many packs must the school buy to have enough?\" Then say, \"Another shop has boxes of a hundred, packs of ten and single pencils. How could it send exactly {n}? Is there another way?\" Answer: {t} full packs, {r} not in a full pack; buy {b}. One way: {h}.",
+   "watch": [
+    {
+     "see": "Reads the number of tens off the first two digits.",
+     "means": "Your child may see the tens inside the hundreds.",
+     "next": "Ask, \"How many tens are in one hundred alone?\""
+    },
+    {
+     "see": "Gives only the tens digit.",
+     "means": "Your child may forget the tens in the hundreds.",
+     "next": "Ask, \"Are there no pencils in the hundreds?\""
+    },
+    {
+     "see": "Does not buy a pack for the last few.",
+     "means": "Your child may be saying how many packs are full, not how many are needed.",
+     "next": "Ask, \"Does every pencil come along?\""
+    },
+    {
+     "see": "Finds a way with more than nine packs of ten.",
+     "means": "That is right too.",
+     "next": "Ask, \"Which way needs the fewest boxes and packs?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "sum.h343": "Which number is it? Tap one. Then tap the check mark.",
+  "sum.h343.why": "Add each part: 200 and 140 and 3 make 343.",
+  "sum.h225": "Which number is it? Tap one. Then tap the check mark.",
+  "sum.h225.why": "Add each part: 100 and 120 and 5 make 225.",
+  "sum.h316": "Which number is it? Tap one. Then tap the check mark.",
+  "sum.h316.why": "Add each part: 300 and 16 make 316.",
+  "sum.h510": "Which number is it? Tap one. Then tap the check mark.",
+  "sum.h510.why": "Add each part: 400 and 110 make 510.",
+  "sum.h306": "Which number is it? Tap one. Then tap the check mark.",
+  "sum.h306.why": "Add each part: 100 and 200 and 6 make 306.",
+  "sum.h245": "Which number is it? Tap one. Then tap the check mark.",
+  "sum.h245.why": "Add each part: 200 and 30 and 15 make 245.",
+  "sum.h602": "Which number is it? Tap one. Then tap the check mark.",
+  "sum.h602.why": "Add each part: 500 and 100 and 2 make 602.",
+  "sum.h357": "Which number is it? Tap one. Then tap the check mark.",
+  "sum.h357.why": "Add each part: 340 and 17 make 357.",
+  "sum.h734": "Which number is it? Tap one. Then tap the check mark.",
+  "sum.h734.why": "Add each part: 600 and 130 and 4 make 734.",
+  "sum.h235": "Which number is it? Tap one. Then tap the check mark.",
+  "sum.h235.why": "Add each part: 200 and 35 make 235.",
+  "sum.h278": "Which number is it? Tap one. Then tap the check mark.",
+  "sum.h278.why": "Add each part: 100 and 170 and 8 make 278.",
+  "sum.h550": "Which number is it? Tap one. Then tap the check mark.",
+  "sum.h550.why": "Add each part: 300 and 250 make 550.",
+  "sum.h419": "Which number is it? Tap one. Then tap the check mark.",
+  "sum.h419.why": "Add each part: 400 and 19 make 419.",
+  "sum.h472": "Which number is it? Tap one. Then tap the check mark.",
+  "sum.h472.why": "Add each part: 400 and 60 and 12 make 472."
+ }
+}

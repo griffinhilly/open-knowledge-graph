@@ -20,59 +20,82 @@ status: validated
 # Wet-on-Wet Watercolor Technique
 
 ## Core Idea
-Wet-on-wet watercolor involves applying pigment to pre-wetted paper, allowing colors to blend and bleed together organically. This technique creates soft, flowing effects ideal for skies, water, and atmospheric effects. Success depends on controlling water amount and paper dampness; too wet causes unpredictability, too dry prevents flowing. The method embraces chance and spontaneity.
+Wet-on-wet means that you put clean water on the paper first, and then color into the wet. The color spreads by itself and gets soft edges. That is good for skies, fog and water. What matters most is how wet the paper is. If it is too wet, the color floats away. If it is too dry, the edges get sharp. You can steer the color, but never quite, and that is part of the fun.
 
 ## How It's Best Learned
-Practice with skies first—a forgiving subject. Experiment with timing: wet paper, let it set slightly, then introduce color.
+1. Tape thick paper to a board. Mix a strong color before you begin.
+2. Brush clean water over the paper. Look at it from the side, against the light.
+3. Puddles and a mirror mean too wet, so soak them up. A soft, even shine means now. No shine means too late.
+4. Touch in one dot and watch it for a minute, hands off.
+5. Let two colors meet and tilt the board a little.
+6. Paint a sky: strong blue across the top, and dab out a cloud with a paper towel while it is wet.
+7. When it is dry, not cool to the touch, paint sharp things on top.
+
+If all of it is pale, use less water and more color. If it dries before you are done, use a smaller sheet, or wet it on both sides. If you get rough-edged blotches, you added water when it was half dry. Next time let it dry, then wet it again.
+
+Use no hair dryer near the water jar. Use paint made for children, with the AP seal, the words "conforms to ASTM D4236" and no warning on the label. It is not for eating, so cover cuts first. Keep the brush out of your mouth and never shape its tip with your lips. Paint water goes in a wide, marked jar that is no drinking cup. Food and drinks stay off the table. Pour the water away right after. Wash your hands after and wipe wet floors.
 
 ## Common Misconceptions
-Expecting photorealistic results from a chance-based technique. Wet-on-wet excels at suggestion and atmosphere, not precise detail.
+- The wetter the better. In a puddle the color floats off. Wait for the soft shine.
+- It looks right now, so it will be right. It dries paler, so go a bit stronger.
+- I can help it along with the brush. Touch it once, then hands off. Stirring makes it dull.
+- A little water will mend a blotch. In half-dry paint it makes a new one. Let it dry first.
+- White comes at the end. White is the paper, so leave the spot dry or dab it out.
+- Mine must look like the picture in the book. No two come out alike.
 
 ## Questions
 
 ```yaml
-- question: "A student wets the paper and immediately applies pigment. The paint spreads wildly and becomes very pale and uncontrolled. What went wrong?"
+- question: "You wet the paper and paint at once. The color floats all over and turns very pale. What was the trouble?"
   type: multiple-choice
   options:
-    - "The pigment was mixed too strongly before being applied"
-    - "The paper was too wet — standing water caused uncontrolled dispersion and diluted the pigment"
-    - "The paper had dried too much before pigment was added"
-    - "The student used too large a brush for the technique"
-  answer: 1
-  explanation: "Wet-on-wet technique requires reading the paper's moisture level carefully. When paper still has standing water (a mirror-like gloss), pigment disperses wildly and gets diluted to paleness because there's too much water carrying it outward. The sweet spot is a 'satin sheen' — uniform moisture without puddles. Applying immediately after wetting is the classic timing error: the paper needs a moment for the water to absorb evenly into the fibers before pigment is introduced."
+    - "There were puddles on the paper"
+    - "The paint was mixed much too strong"
+    - "The paper was nearly dry"
+    - "The brush was too soft"
+  answer: 0
+  explanation: "In standing water the color spreads too far and gets thin. Soak up the puddles, wait for a soft, even shine, then paint."
 
-- question: "A student wants to paint a sky that fades from dark blue at the top to lighter near the horizon using wet-on-wet. Which approach is correct?"
+- question: "You want a soft white cloud in a wet blue sky. What works?"
   type: multiple-choice
   options:
-    - "Apply concentrated blue to dry paper at the top, then add water to dilute it as you move down"
-    - "Wet the entire paper, wait for a satin sheen, then sweep strong blue across the top and let it fade into the moisture below"
-    - "Apply multiple thin washes of blue, letting each dry fully before adding the next"
-    - "Wet only the top half of the paper and apply pigment to the dry bottom for a natural gradient"
+    - "Paint white over the blue when it is dry"
+    - "Dab the wet blue with a paper towel"
+    - "Drop clean water in when it is half dry"
+    - "Rub the place with a dry brush"
   answer: 1
-  explanation: "Option B correctly describes wet-on-wet technique: pre-wet the entire surface, wait for the satin sheen (the key timing cue), then introduce pigment. The moisture already in the paper carries the pigment softly downward, creating a natural soft-edged gradation — exactly the atmospheric effect wet-on-wet excels at. Option A is wet-on-dry technique and would produce hard edges. Option C is a glazing technique, unrelated to wet-on-wet. Option D would create a sharp waterline at the wet/dry boundary."
+  explanation: "The towel soaks up the wet color and leaves a soft, pale place. A drop of water into half-dry paint makes a rough-edged bloom."
 
-- question: "When painting wet-on-wet, you should mix your pigment lighter than usual because the wet paper will intensify the colors."
-  type: true-false
-  answer: false
-  explanation: "The opposite is true. The water already on the paper significantly dilutes whatever pigment you apply, making colors appear much softer and lighter than they look on your palette. To compensate, you should always mix your pigment stronger and more concentrated than you think you need. What looks too bold on the palette will settle to a much gentler tone once it spreads across the wet surface. This is one of the most important calibration lessons in wet-on-wet work."
-
-- question: "The timing of when you apply pigment to wet paper significantly affects the final result in wet-on-wet watercolor."
+- question: "For wet paper you mix the color a bit stronger than you want it."
   type: true-false
   answer: true
-  explanation: "Timing is the central skill in wet-on-wet technique. Too early (standing water) = wild, pale, uncontrolled dispersion. Too late (paper approaching dry) = hard edges that defeat the purpose of the technique. The narrow sweet spot — a satin sheen with no puddles — produces soft, controlled gradations. Unlike wet-on-dry, where the artist has complete control at any moment, wet-on-wet is a timed window that opens and closes as the paper dries."
+  explanation: "The water on the paper thins the color, and watercolor dries paler too."
 
-- question: "How do you know when paper is at the right level of wetness for wet-on-wet, and what happens at each extreme — too wet versus too dry?"
+- question: "If the paper has lost its shine but is still cool, this is the best moment to add wet color."
+  type: true-false
+  answer: false
+  explanation: "It is half dry. A wet brush now pushes the color aside and leaves rough edges. Let it dry, then wet it again."
+
+- question: "How can you tell by looking that the paper is ready for color?"
   type: short-answer
-  answer: "You check by tilting the paper toward a light source and reading the surface sheen: a mirror-like gloss means too wet, a matte finish means too dry, and a satin sheen (uniform but not reflective) means the paper is ready. Too wet: pigment disperses wildly, spreads uncontrollably, and is heavily diluted — colors come out pale and unpredictable. Too dry: pigment creates hard edges on contact with the drying surface, just like wet-on-dry technique — the soft, flowing quality is lost."
-  explanation: "The ability to read paper moisture is the craft skill that separates consistent wet-on-wet results from guesswork. This sheen-reading technique can't be learned from description alone — it requires practice observing paper at different moisture levels and correlating what you see with what the pigment does. Learning the visual cue (satin sheen) before picking up the brush is the habit that makes the technique reliable."
+  answer: "Look at it from the side, against the light: no puddles, and a soft, even shine. A mirror is too wet, no shine is too dry."
+  explanation: "So have the color mixed before. The right moment does not last long."
 ```
 
 ## Explainer
 
-From your work with basic watercolor techniques, you know that watercolor's defining characteristic is transparency — pigment suspended in water, applied in thin layers over white paper. **Wet-on-wet** takes this further by eliminating the hard edges that form when paint meets dry paper. Instead of applying pigment to a dry surface (wet-on-dry), you first wet the paper with clean water, then introduce pigment into that moisture. The water already on the paper carries the pigment outward in soft, unpredictable blooms, creating effects that would be impossible to achieve with deliberate brushwork alone.
+On dry paper, color stays where the brush put it. On wet paper, it goes for a walk. First comes clean water, then color. The water carries the color along, and the edges turn soft.
 
-The technique hinges entirely on **timing and moisture control**. Picture the paper's wetness on a spectrum: at one extreme, the surface is flooded with standing water, and any pigment you add will disperse wildly, becoming pale and uncontrollable. At the other extreme, the paper has dried almost completely, and your brushstroke will behave like wet-on-dry with hard edges. The sweet spot lies in between — when the paper has a uniform sheen but no puddles. At this stage, pigment flows gently and predictably, creating soft gradations. Learning to read the paper's sheen is the core skill: tilt the paper toward a light source and watch the surface. A mirror-like gloss means too wet; a satin sheen means ready; a matte finish means you have missed the window.
+The paper has a clock, and the clock is its shine. Look from the side, against the light. A mirror with puddles is too wet. A soft, even shine means now. No shine means too late.
 
-Start with skies, which are the most forgiving subject for wet-on-wet practice. Wet your paper evenly with a large flat brush, wait for the sheen to settle, then load your brush with a strong mixture of blue and sweep it across the top of the paper. The pigment will soften downward into the moisture below, naturally creating the graduated look of a sky that is darker overhead and lighter toward the horizon. You can drop in touches of warm gray or violet for clouds while the wash is still damp — the colors will bloom into soft-edged cloud shapes. If you want a cloud to stay white, leave that area less wet or blot it with a tissue before it absorbs color.
+Take strong color, because the water thins it and it dries paler.
 
-Where your color-mixing knowledge becomes essential is in understanding how pigments behave when they meet on wet paper. Some pigments are **granulating** — they settle into the paper's texture and create a speckled effect (ultramarine blue, burnt sienna). Others are **staining** — they bond immediately to the fibers and resist lifting (phthalo blue, alizarin crimson). On wet paper, granulating pigments create beautiful, organic textures naturally, while staining pigments spread more aggressively and are harder to control. Experiment with both types. A key principle: always mix your pigment stronger than you think you need, because the water on the paper will dilute it significantly. What looks bold on your palette will appear much softer once it spreads across a wet surface.
+Try a sky. Brush blue across the top and watch it sink down by itself. Dab out clouds. For a moon, leave a spot dry.
+
+Let two colors meet: yellow and blue turn green where they touch. Three colors stirred together turn brown or gray. Tilt the board and the color runs downhill.
+
+A drop of water in half-dry paint pushes the color into a rough ring called a **bloom**. Some painters hate it, and some make it on purpose.
+
+Then wait. Sharp things such as birds, masts and twigs go on dry paper. The artist Winslow Homer let color run on wet paper for grass, in a picture of people making canoes, 1895. No two sheets come out alike.
+
+The rules for paint and paint water stand in How It's Best Learned.

@@ -1,0 +1,11 @@
+{
+ "id": "what-is-a-habitat",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"It is too big for a desert\", \"It would find no sea ice and no seals\", \"It does not like the feel of sand\", \"No animal can live in a desert\"]",
+   "new": "  options: [\"It is far too big to fit in a desert\", \"It would find no sea ice and no seals\", \"It does not like the feel of sand\", \"No animal can live in a desert\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

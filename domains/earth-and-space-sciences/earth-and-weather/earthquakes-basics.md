@@ -21,15 +21,28 @@ status: validated
 # Earthquakes Basics
 
 ## Core Idea
-An earthquake is a sudden shaking of the ground caused by movement of large pieces of Earth's crust called tectonic plates. Earth's outer layer is broken into these huge plates that fit together like a puzzle and are slowly moving. When plates push against each other, pull apart, or slide past each other, stress builds up along their edges. When the stress becomes too great, the rock suddenly shifts, releasing energy as vibrations (seismic waves) that shake the ground. This shaking is what we feel as an earthquake.
+An earthquake is a shaking of the ground. It comes when rock along a crack, called a fault, slips all at once. Most happen where the big plates of Earth's outer layer meet. Earth's outer layer is broken into these huge plates that fit together like a puzzle and are slowly moving. When plates push against each other, pull apart, or slide past each other, stress builds up along their edges. When the stress becomes too great, the rock suddenly shifts, releasing energy as vibrations (seismic waves) that shake the ground. This shaking is what we feel as an earthquake.
 
 ## How It's Best Learned
-Use a hands-on model: push two textbooks against each other on a table until they suddenly slip -- that snap and movement is like an earthquake. Stack blocks on a table and shake the table to demonstrate how buildings respond to earthquakes. Discuss earthquake safety (drop, cover, hold on). Show maps of earthquake zones and compare them to volcano maps -- they overlap because both follow plate boundaries.
+1. Tie a string round a heavy book and a rubber band to the string. Lay the book on a towel. Pull slowly, always at one speed. The band stretches, the book waits, then jumps.
+2. Where was the push while nothing moved? Could you tell when it would jump?
+3. Build a low tower on a tray and slide the tray to and fro. Change one thing. Which tower stands?
+4. On the USGS website, look at the map of the last day's earthquakes. How many are there? Where do the dots make lines?
+5. In each room, practice drop, cover your head and neck, hold on, and count to 30. In bed, stay, face down, pillow over your neck. Outside, go to an open place. In a wheelchair, lock the wheels, bend and cover. In a car, the driver pulls over in an open place and stops, and you stay inside.
+
+Do not run outside, stand in a doorway or take an elevator. By the sea, go to high ground as soon as the shaking stops.
+
+Keep the rubber band near no face or eye, and never put string round a neck. Keep toes away from the book. Build with light things, nothing of glass and nothing higher than the knee. Do not climb on furniture. An adult fastens shelves. Small blocks are a choking risk for a child under 3 or one who mouths things. Clear the floor for the drill, with no jumping from beds.
+
+Stuck? Rub two rough stones past each other. They catch, then slip.
 
 ## Common Misconceptions
-- The ground opens up and swallows people during earthquakes. This is a movie myth. Earthquakes cause shaking, which damages buildings and infrastructure, but the ground does not typically open into large chasms that swallow things.
-- Earthquakes only happen in certain countries. Earthquakes can happen anywhere, though they are most frequent near plate boundaries.
-- Animals can reliably predict earthquakes. While some animals may behave oddly before earthquakes, there is no proven reliable animal prediction system.
+- "The ground opens and swallows people." The sides slide past each other, though landslides can leave cracks. The danger is falling things.
+- "Stand in a doorway or run out." This is old advice. Get under a strong table and stay.
+- "Hot, still weather brings earthquakes." They start miles down, and weather does not count.
+- "Somebody can name the day." Nobody can. Experts say where strong ones are likely, and animals are no safe sign.
+- "They are rare." Many happen each day, most too weak to feel.
+- "Only certain countries have them." They can happen anywhere, most often near plate edges.
 
 ## Questions
 
@@ -38,11 +51,11 @@ Use a hands-on model: push two textbooks against each other on a table until the
   type: multiple-choice
   options:
     - "Strong winds shaking the ground"
-    - "Tectonic plates in Earth's crust suddenly shifting after stress builds up along their edges"
-    - "Underground explosions from volcanoes"
+    - "Rock that was stuck slips suddenly"
+    - "The ground swelling up in hot weather"
     - "Heavy rain making the ground unstable"
   answer: 1
-  explanation: "Earth's outer layer is made of huge plates of rock that are slowly moving. Where these plates meet, they push, pull, or slide against each other. Friction holds them in place temporarily, but stress builds up. When the stress becomes too great, the plates suddenly slip, releasing energy as waves that shake the ground. Most earthquakes happen at plate boundaries where this stress accumulates."
+  explanation: "Earth's outer layer is made of huge plates of rock that are slowly moving. Where these plates meet, they push, pull, or slide against each other. Friction holds them in place temporarily, but stress builds up. When the stress becomes too great, the rock along a part of the edge suddenly slips, and waves run out and shake the ground. Most earthquakes happen at plate boundaries where this stress accumulates."
 
 - question: "During an earthquake, the ground opens up into huge holes that can swallow buildings."
   type: true-false
@@ -51,7 +64,7 @@ Use a hands-on model: push two textbooks against each other on a table until the
 
 - question: "What should you do if an earthquake starts while you are indoors?"
   type: short-answer
-  answer: "You should Drop, Cover, and Hold On. Drop to the ground so you do not fall. Take Cover under a sturdy piece of furniture like a desk or table to protect yourself from falling objects. Hold On to the furniture and stay there until the shaking stops. Stay away from windows and heavy objects that could fall."
+  answer: "You should Drop, Cover, and Hold On. Drop to the ground so you do not fall. Take Cover under a sturdy piece of furniture like a desk or table to protect yourself from falling objects. Hold On and stay until the shaking stops. With no table, crouch by an inside wall, arms over head and neck. Stay away from windows and tall shelves. Do not run outside or stand in a doorway."
   explanation: "Earthquake safety is one of the most practical outcomes of learning about earthquakes. The Drop-Cover-Hold On method is recommended by emergency management agencies worldwide and is effective because most earthquake injuries come from falling objects, not from the ground itself."
 ```
 
@@ -63,4 +76,4 @@ Here is how it works. Where two plates meet, they are pushing against each other
 
 Small earthquakes happen every day all around the world -- most are so gentle that people do not even feel them. Only instruments called **seismographs** can detect them. But sometimes a large amount of stress releases at once, causing a major earthquake that shakes buildings, cracks roads, and can cause serious damage. The most dangerous thing about an earthquake is not the ground itself -- it is the **shaking** that can cause buildings and objects to collapse or fall.
 
-If an earthquake happens while you are indoors, the safest thing to do is **Drop, Cover, and Hold On**. Drop to the ground so you do not get knocked over. Get under a sturdy table or desk to protect yourself from things falling from above. Hold on to the furniture until the shaking stops. Stay away from windows and tall furniture that could topple. Earthquakes usually last less than a minute, but those seconds of shaking can feel much longer. Being prepared and knowing what to do makes a real difference in staying safe.
+If an earthquake happens while you are indoors, the safest thing to do is **Drop, Cover, and Hold On**. Drop to the ground so you do not get knocked over. Get under a sturdy table or desk to protect yourself from things falling from above. Hold on to the furniture until the shaking stops. Stay away from windows and tall furniture that could topple. Most earthquakes last less than a minute, and very large ones can go on for some minutes. Those seconds of shaking can feel much longer. Smaller shakes, called aftershocks, often follow: drop, cover and hold on again. By the sea, go to high ground as soon as the shaking stops, because a big wave, a tsunami, can follow. Being prepared and knowing what to do makes a real difference in staying safe.

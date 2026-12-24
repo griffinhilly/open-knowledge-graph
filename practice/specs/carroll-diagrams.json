@@ -1,0 +1,648 @@
+{
+ "topic": "carroll-diagrams",
+ "understand": {
+  "grid": "a grid of boxes: the rows ask one yes-or-no question, the columns ask another",
+  "not": "the second label is always the not of the first, so nobody is left out",
+  "one": "each thing goes in exactly one box",
+  "same": "two circles that overlap show the same four groups",
+  "edge": "not more than 10 lets in 10 itself"
+ },
+ "can": {
+  "place": {
+   "claim": "recognize",
+   "does": "finds the one box that fits both labels"
+  },
+  "read": {
+   "claim": "explain",
+   "does": "finds a wrong label or a thing in the wrong box"
+  },
+  "sort": {
+   "claim": "produce",
+   "does": "makes a grid and sorts real things"
+  },
+  "not": {
+   "claim": "explain",
+   "does": "mends labels that leave something out"
+  },
+  "change": {
+   "claim": "transfer",
+   "does": "moves a sort from circles to boxes and back"
+  }
+ },
+ "errors": {
+  "checks-one-label": {
+   "looks": "the row fits and the column does not, or the other way round",
+   "suggests": "may stop after one label",
+   "next": "put one finger on the row and one on the column, and slide them together"
+  },
+  "both-labels-the-wrong-way": {
+   "looks": "picks the box where neither label fits",
+   "suggests": "may have mixed up yes and not",
+   "next": "read both labels of the box aloud, with the number"
+  },
+  "more-than-lets-in-the-same": {
+   "looks": "puts 10 with more than 10",
+   "suggests": "may take more than for this much or more",
+   "next": "ask: is 10 more than 10?"
+  },
+  "opposite-for-not": {
+   "looks": "takes one other thing for not",
+   "suggests": "may read not red as blue",
+   "next": "ask: where would a green one go?"
+  },
+  "fits-but-is-not-the-not": {
+   "looks": "picks a label that is true of the row but is not the not of the other",
+   "suggests": "may look only at what is there",
+   "next": "ask: does this label catch everything that the first one leaves out?"
+  },
+  "mixes-up-boxes-and-circles": {
+   "looks": "matches a box with the wrong place in the circles",
+   "suggests": "may not see that both ask the same two questions",
+   "next": "say it as yes or not for each question"
+  },
+  "more-than-one-box": {
+   "looks": "puts a thing in two boxes",
+   "suggests": "may think of one box for each property",
+   "next": "ask: which box says both things about it?"
+  },
+  "fitting-one-taken-for-wrong": {
+   "looks": "picks a thing that is in the right box",
+   "suggests": "may have checked one label, or read not over",
+   "next": "check each thing against both labels"
+  },
+  "leaves-somebody-without-a-box": {
+   "looks": "lets a thing have no box, or puts it on a line",
+   "suggests": "may not see that a grid needs a place for everything",
+   "next": "ask: which label would catch everything that is not red?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-box",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "number-box",
+    "groups": {
+     "em": "even, more than 10",
+     "el": "even, not more than 10",
+     "om": "not even, more than 10",
+     "ol": "not even, not more than 10"
+    },
+    "items": [
+     {
+      "t": "12",
+      "g": "em",
+      "e": {
+       "el": "checks-one-label",
+       "om": "checks-one-label",
+       "ol": "both-labels-the-wrong-way"
+      }
+     },
+     {
+      "t": "24",
+      "g": "em",
+      "e": {
+       "el": "checks-one-label",
+       "om": "checks-one-label",
+       "ol": "both-labels-the-wrong-way"
+      }
+     },
+     {
+      "t": "38",
+      "g": "em",
+      "e": {
+       "el": "checks-one-label",
+       "om": "checks-one-label",
+       "ol": "both-labels-the-wrong-way"
+      }
+     },
+     {
+      "t": "50",
+      "g": "em",
+      "e": {
+       "el": "checks-one-label",
+       "om": "checks-one-label",
+       "ol": "both-labels-the-wrong-way"
+      }
+     },
+     {
+      "t": "96",
+      "g": "em",
+      "e": {
+       "el": "checks-one-label",
+       "om": "checks-one-label",
+       "ol": "both-labels-the-wrong-way"
+      }
+     },
+     {
+      "t": "70",
+      "g": "em",
+      "e": {
+       "el": "checks-one-label",
+       "om": "checks-one-label",
+       "ol": "both-labels-the-wrong-way"
+      }
+     },
+     {
+      "t": "2",
+      "g": "el",
+      "e": {
+       "em": "checks-one-label",
+       "ol": "checks-one-label",
+       "om": "both-labels-the-wrong-way"
+      }
+     },
+     {
+      "t": "4",
+      "g": "el",
+      "e": {
+       "em": "checks-one-label",
+       "ol": "checks-one-label",
+       "om": "both-labels-the-wrong-way"
+      }
+     },
+     {
+      "t": "6",
+      "g": "el",
+      "e": {
+       "em": "checks-one-label",
+       "ol": "checks-one-label",
+       "om": "both-labels-the-wrong-way"
+      }
+     },
+     {
+      "t": "8",
+      "g": "el",
+      "e": {
+       "em": "checks-one-label",
+       "ol": "checks-one-label",
+       "om": "both-labels-the-wrong-way"
+      }
+     },
+     {
+      "t": "10",
+      "g": "el",
+      "e": {
+       "em": "more-than-lets-in-the-same",
+       "ol": "checks-one-label",
+       "om": "both-labels-the-wrong-way"
+      },
+      "w": "ten"
+     },
+     {
+      "t": "11",
+      "g": "om",
+      "e": {
+       "ol": "checks-one-label",
+       "em": "checks-one-label",
+       "el": "both-labels-the-wrong-way"
+      }
+     },
+     {
+      "t": "23",
+      "g": "om",
+      "e": {
+       "ol": "checks-one-label",
+       "em": "checks-one-label",
+       "el": "both-labels-the-wrong-way"
+      }
+     },
+     {
+      "t": "45",
+      "g": "om",
+      "e": {
+       "ol": "checks-one-label",
+       "em": "checks-one-label",
+       "el": "both-labels-the-wrong-way"
+      }
+     },
+     {
+      "t": "47",
+      "g": "om",
+      "e": {
+       "ol": "checks-one-label",
+       "em": "checks-one-label",
+       "el": "both-labels-the-wrong-way"
+      }
+     },
+     {
+      "t": "61",
+      "g": "om",
+      "e": {
+       "ol": "checks-one-label",
+       "em": "checks-one-label",
+       "el": "both-labels-the-wrong-way"
+      }
+     },
+     {
+      "t": "99",
+      "g": "om",
+      "e": {
+       "ol": "checks-one-label",
+       "em": "checks-one-label",
+       "el": "both-labels-the-wrong-way"
+      }
+     },
+     {
+      "t": "1",
+      "g": "ol",
+      "e": {
+       "om": "checks-one-label",
+       "el": "checks-one-label",
+       "em": "both-labels-the-wrong-way"
+      }
+     },
+     {
+      "t": "3",
+      "g": "ol",
+      "e": {
+       "om": "checks-one-label",
+       "el": "checks-one-label",
+       "em": "both-labels-the-wrong-way"
+      }
+     },
+     {
+      "t": "5",
+      "g": "ol",
+      "e": {
+       "om": "checks-one-label",
+       "el": "checks-one-label",
+       "em": "both-labels-the-wrong-way"
+      }
+     },
+     {
+      "t": "7",
+      "g": "ol",
+      "e": {
+       "om": "checks-one-label",
+       "el": "checks-one-label",
+       "em": "both-labels-the-wrong-way"
+      }
+     },
+     {
+      "t": "9",
+      "g": "ol",
+      "e": {
+       "om": "checks-one-label",
+       "el": "checks-one-label",
+       "em": "both-labels-the-wrong-way"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "mend-the-grid",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "grid",
+    "items": [
+     {
+      "id": "label",
+      "show": "Top row: 4, 10, 16. Bottom row: 3, 7, 21. The top row is called even.",
+      "a": "not even",
+      "no": {
+       "less than 22": "fits-but-is-not-the-not",
+       "small numbers": "fits-but-is-not-the-not"
+      }
+     },
+     {
+      "id": "red",
+      "show": "One row is for red things.",
+      "a": "everything that is not red",
+      "no": {
+       "things that are blue": "opposite-for-not",
+       "things that have no color": "opposite-for-not"
+      }
+     },
+     {
+      "id": "fifteen",
+      "show": "This box is for: even, less than 20. In it are 8, 14 and 15.",
+      "a": "15",
+      "no": {
+       "8": "fitting-one-taken-for-wrong",
+       "14": "fitting-one-taken-for-wrong"
+      }
+     },
+     {
+      "id": "seventeen",
+      "show": "This box is for: not even, not less than 20. In it are 35, 17 and 43.",
+      "a": "17",
+      "no": {
+       "35": "fitting-one-taken-for-wrong",
+       "43": "fitting-one-taken-for-wrong"
+      }
+     },
+     {
+      "id": "robin",
+      "show": "This box is for: not a bird, can fly. In it are a bat, a robin and a butterfly.",
+      "a": "the robin",
+      "no": {
+       "the butterfly": "fitting-one-taken-for-wrong",
+       "the bat": "fitting-one-taken-for-wrong"
+      }
+     },
+     {
+      "id": "dog",
+      "show": "This box is for: not an animal, has legs. In it are a table, a dog and a chair.",
+      "a": "the dog",
+      "no": {
+       "the table": "fitting-one-taken-for-wrong",
+       "the chair": "fitting-one-taken-for-wrong"
+      }
+     },
+     {
+      "id": "outside",
+      "show": "Left circle: red. Right circle: round. A thing lies outside both circles.",
+      "a": "not red, not round",
+      "no": {
+       "red, not round": "mixes-up-boxes-and-circles",
+       "not red, round": "mixes-up-boxes-and-circles"
+      }
+     },
+     {
+      "id": "middle",
+      "show": "Left circle: red. Right circle: round. A thing lies in the middle.",
+      "a": "red, round",
+      "no": {
+       "red, not round": "mixes-up-boxes-and-circles",
+       "not red, not round": "mixes-up-boxes-and-circles"
+      }
+     },
+     {
+      "id": "empty",
+      "show": "Rows: a square, not a square. Columns: has four sides, does not have four sides.",
+      "a": "a square, does not have four sides",
+      "no": {
+       "not a square, has four sides": "checks-one-label",
+       "not a square, does not have four sides": "both-labels-the-wrong-way"
+      }
+     },
+     {
+      "id": "button",
+      "show": "Rows: red, not red. Columns: round, not round. Here is one red, round button.",
+      "a": "one",
+      "no": {
+       "two": "more-than-one-box",
+       "four": "more-than-one-box"
+      }
+     },
+     {
+      "id": "car",
+      "show": "Rows: has wheels, has no wheels. Columns: red, blue. A green car has no box.",
+      "a": "Change the label blue to not red.",
+      "no": {
+       "Put the car on the line.": "leaves-somebody-without-a-box",
+       "Leave out green things.": "leaves-somebody-without-a-box"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-grid-on-the-table",
+   "can": "sort",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "twelve pieces of clean clothing",
+      "a": "comes in a pair, does not come in a pair",
+      "b": "has more than one color, does not have more than one color",
+      "sf": "loose buttons: choking risk for a child under 3 or one who mouths things"
+     },
+     {
+      "m": "twelve books or magazines",
+      "a": "has photos inside, has no photos inside",
+      "b": "taller than this pencil, not taller than this pencil",
+      "sf": "a low pile, so that no heavy book falls on a foot"
+     },
+     {
+      "m": "twelve toys or desk things with no sharp points",
+      "a": "has a moving part, has no moving part",
+      "b": "all one color, not all one color",
+      "sf": "small things: choking risk for a child under 3 or one who mouths things"
+     },
+     {
+      "m": "twelve closed cans, boxes and packets",
+      "a": "can roll, cannot roll",
+      "b": "has a picture of food, has no picture of food",
+      "sf": "cans are heavy: keep them away from the edge; a grown-up picks what may be used, no cleaning products"
+     }
+    ]
+   },
+   "materials": "large paper with a cross drawn on it, so that there are four boxes | pencil | {m}",
+   "setup": "write the labels: beside the rows: {a} | above the columns: {b}",
+   "ask": "your child asks both questions of each thing, then puts it in its box, or writes its name there if it is too large | ask: which box is fullest? is one empty? | take one thing: what does its box tell me about it, if I do not see it?",
+   "watch": [
+    {
+     "see": "slides one finger along the row and one down the column",
+     "means": "may use both labels at once",
+     "next": "ask: now you name a box, and I look for one more thing for it"
+    },
+    {
+     "see": "sorts all by the first question, then again by the second",
+     "means": "a sound way, and easier to keep track of",
+     "next": "let it be; it gives the same boxes"
+    },
+    {
+     "see": "looks only at one label",
+     "means": "may be sorting by the one that is easy to see",
+     "next": "cover the columns, sort the rows; then uncover them"
+    },
+    {
+     "see": "finds a thing that is hard to decide",
+     "means": "the label may need sharper words",
+     "next": "agree on the words, then check the things that are already placed"
+    }
+   ],
+   "safety": "{sf}"
+  },
+  {
+   "id": "who-is-left-out",
+   "can": "not",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "red / blue",
+      "w": "a green cup",
+      "a": "red / not red"
+     },
+     {
+      "l": "cats / dogs",
+      "w": "a rabbit",
+      "a": "cats / not cats, or dogs / not dogs"
+     },
+     {
+      "l": "more than 10 / less than 10",
+      "w": "the number 10",
+      "a": "more than 10 / not more than 10"
+     },
+     {
+      "l": "morning / evening",
+      "w": "two in the afternoon",
+      "a": "morning / not morning"
+     },
+     {
+      "l": "has a hat / has a scarf",
+      "w": "somebody with both, and somebody with none",
+      "a": "these are two questions: hat / no hat for the rows, scarf / no scarf for the columns"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "write the two labels: {l}",
+   "ask": "ask: can you think of something that finds no place here, or two places? | if none comes: {w} | then: change the labels so that everything has exactly one place | one way: {a}",
+   "watch": [
+    {
+     "see": "uses not",
+     "means": "may see that not catches all the rest",
+     "next": "ask: what are three very different things that are in the not group?"
+    },
+    {
+     "see": "adds more labels",
+     "means": "it can work, if nothing is left out",
+     "next": "ask: and how many labels would you need for everything?"
+    },
+    {
+     "see": "says that nothing is left out",
+     "means": "may think only of the things named",
+     "next": "say: {w}; where does that go?"
+    },
+    {
+     "see": "thinks the not group is the bad or the unimportant one",
+     "means": "not only says that the first label does not fit",
+     "next": "turn it around: make the not group the one you are looking for"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "from-circles-to-boxes",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "even numbers",
+      "r": "numbers in the count by fives",
+      "s": "3, 4, 5, 10, 12, 15, 20, 21",
+      "a": "middle: 10, 20; left only: 4, 12; right only: 5, 15; outside: 3, 21"
+     },
+     {
+      "l": "has wings",
+      "r": "has four legs",
+      "s": "cat, robin, snake, horse, penguin, trout",
+      "a": "left only: robin, penguin; right only: cat, horse; outside: snake, trout; middle: empty"
+     },
+     {
+      "l": "has 31 days",
+      "r": "has a name with an R in it",
+      "s": "January, May, June, July, September, October",
+      "a": "middle: January, October; left only: May, July; right only: September; outside: June"
+     },
+     {
+      "l": "starts with B",
+      "r": "has five letters",
+      "s": "bread, ball, table, bird, house, sun",
+      "a": "middle: bread; left only: ball, bird; right only: table, house; outside: sun"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "draw two circles that overlap and beside them a grid of four boxes | left circle: {l}; right circle: {r} | your child writes the four labels of the grid: each rule and its not",
+   "ask": "your child sorts these in the circles: {s} | then again in the grid | ask: which box is the middle? which box is the outside? | answer: {a} | ask: when would you rather use circles, when boxes?",
+   "watch": [
+    {
+     "see": "matches each place with its box",
+     "means": "may see that both ask the same two questions",
+     "next": "ask: hide one of the drawings; can you make it again from the other?"
+    },
+    {
+     "see": "forgets the things outside the circles",
+     "means": "the grid shows a box for them, the circles do not",
+     "next": "count the things in both drawings: the same number?"
+    },
+    {
+     "see": "puts something in a different group the second time",
+     "means": "one of the two is a slip",
+     "next": "ask the two questions aloud for that one"
+    },
+    {
+     "see": "likes one drawing better",
+     "means": "both are right",
+     "next": "ask: what does yours show more easily?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the meaning of not for sentences": "negation-logic-intro",
+  "two overlapping circles from the start": "venn-diagrams-logic"
+ },
+ "sources": [
+  "https://nrich.maths.org/9984/note",
+  "https://gutenberg.org/files/4763/4763-h/4763-h.htm",
+  "https://en.wikipedia.org/wiki/Carroll_diagram",
+  "https://www.stran.ac.uk/wp-content/uploads/2024/02/Number-Sort-Handling-Data.pdf (summary only)"
+ ],
+ "lines": {
+  "number-box": "Which box does this number go in?",
+  "number-box.em": "it is even, and it is more than 10",
+  "number-box.el": "it is even, and it is not more than 10",
+  "number-box.om": "it is not even, and it is more than 10",
+  "number-box.ol": "it is not even, and it is not more than 10",
+  "number-box.ten": "10 is even; it is exactly 10, so it is not more than 10",
+  "grid.label": "What must the bottom row be called?",
+  "grid.label.why": "the second label is the not of the first, so every number has a row",
+  "grid.red": "What is the other row for?",
+  "grid.red.why": "not red takes in blue, green, white and everything else",
+  "grid.fifteen": "Which one is in the wrong box?",
+  "grid.fifteen.why": "15 is less than 20, but it is not even",
+  "grid.seventeen": "Which one is in the wrong box?",
+  "grid.seventeen.why": "17 is not even, but it is less than 20",
+  "grid.robin": "Which one is in the wrong box?",
+  "grid.robin.why": "a robin can fly, but it is a bird; a bat and a butterfly are no birds",
+  "grid.dog": "Which one is in the wrong box?",
+  "grid.dog.why": "a dog has legs, but it is an animal",
+  "grid.outside": "Which box is that in the grid?",
+  "grid.outside.why": "outside both circles means that both answers are no",
+  "grid.middle": "Which box is that in the grid?",
+  "grid.middle.why": "the middle is in both circles, so both answers are yes",
+  "grid.empty": "Which box must stay empty?",
+  "grid.empty.why": "every square has four sides; a long rectangle is no square and has four sides too",
+  "grid.button": "How many boxes does it go in?",
+  "grid.button.why": "the box red, round says both things at once",
+  "grid.car": "How can you mend the grid?",
+  "grid.car.why": "red and not red leave nobody out; red and blue do"
+ }
+}

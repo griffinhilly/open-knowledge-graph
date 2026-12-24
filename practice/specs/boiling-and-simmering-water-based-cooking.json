@@ -1,0 +1,524 @@
+{
+ "topic": "boiling-and-simmering-water-based-cooking",
+ "understand": {
+  "match": "firm food can take big bubbles; soft, thick or creamy food needs small ones",
+  "plan": "foods in one pot start at different times so that they end together",
+  "path": "boiling water is most dangerous when it is moved",
+  "cold": "very cold water stops the cooking",
+  "who": "a grown-up does everything at the stove and carries the pot; a child plans on paper, notices traps, tells and keeps away"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "says whether a food wants big or small bubbles"
+  },
+  "safe": {
+   "claim": "transfer",
+   "does": "picks the step that keeps people from scalds"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "works out when each food goes in"
+  },
+  "stop": {
+   "claim": "explain",
+   "does": "says where the heat goes after the burner is off"
+  },
+  "way": {
+   "claim": "produce",
+   "does": "finds what makes a way unsafe before anything moves"
+  }
+ },
+ "errors": {
+  "too-gentle": {
+   "looks": "gives firm food only a gentle simmer",
+   "suggests": "may be careful with everything, or may be guessing",
+   "next": "say: this one does not fall apart; it can take big bubbles"
+  },
+  "boils-what-breaks": {
+   "looks": "sends soft or thick food into large bubbles",
+   "suggests": "may think all food in water is cooked the same way",
+   "next": "ask: what do the bubbles do to this food?"
+  },
+  "waits-too-long": {
+   "looks": "waits, or finishes something else first",
+   "suggests": "may not know how fast this gets worse",
+   "next": "ask: what is happening during each minute you wait?"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that is not theirs",
+   "suggests": "may want to help, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained or big enough for it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "misses-where-heat-goes": {
+   "looks": "leaves out where the heat or the water went",
+   "suggests": "may think heat and steam just vanish",
+   "next": "ask: where is it now? what did it warm up?"
+  }
+ },
+ "lines": {
+  "bubbles": "which bubbles suit this food?",
+  "bubbles.big": "this food is firm and thin water runs round it | bubbles do it no harm",
+  "bubbles.small": "this one is soft and would be knocked to pieces",
+  "bubbles.thick": "thick food spits when it boils hard, and it burns at the bottom | small bubbles and stirring keep it safe",
+  "bubbles.meat": "tough meat turns tender slowly | small bubbles for a long time do that and keep the pieces whole",
+  "scald.handle": "what do you do?",
+  "scald.handle.why": "one bump can tip boiling water over a person; a grown-up turns the handle, you stay back",
+  "scald.pour": "who carries it to the sink?",
+  "scald.pour.why": "the pot is heavy, and the steam rises into the face; this is a grown-up job, always",
+  "scald.lid": "which edge goes up first?",
+  "scald.lid.why": "steam rushes out where the lid opens; it burns like boiling water",
+  "scald.skin": "what do you do first?",
+  "scald.skin.why": "cool running water for 20 minutes takes the heat out; ice and butter make it worse; a grown-up asks a doctor or nurse",
+  "scald.dry": "what does the grown-up do?",
+  "scald.dry.why": "cold water in a very hot pot turns to steam at once and spits; a pot that stands still hurts nobody",
+  "scald.small": "what helps?",
+  "scald.small.why": "nobody plays within 3 feet (1 meter) of the stove; a spill falls on whoever is below",
+  "scald.spoon": "what about its handle?",
+  "scald.spoon.why": "heat climbs up metal; a simmer is nearly as hot as a boil",
+  "scald.puddle": "what do you do?",
+  "scald.puddle.why": "somebody could slip with a hot pot; a grown-up makes the stove safe and then wipes",
+  "scald.throw": "how do they go in?",
+  "scald.throw.why": "what falls from high up splashes"
+ },
+ "tasks": [
+  {
+   "id": "big-or-small-bubbles",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "bubbles",
+    "groups": {
+     "big": "big bubbles",
+     "small": "small bubbles"
+    },
+    "items": [
+     {
+      "t": "macaroni",
+      "g": "big",
+      "e": {
+       "small": "too-gentle"
+      }
+     },
+     {
+      "t": "spaghetti",
+      "g": "big",
+      "e": {
+       "small": "too-gentle"
+      }
+     },
+     {
+      "t": "corn on the cob",
+      "g": "big",
+      "e": {
+       "small": "too-gentle"
+      }
+     },
+     {
+      "t": "green beans",
+      "g": "big",
+      "e": {
+       "small": "too-gentle"
+      }
+     },
+     {
+      "t": "broccoli, for three minutes",
+      "g": "big",
+      "e": {
+       "small": "too-gentle"
+      }
+     },
+     {
+      "t": "wide noodles",
+      "g": "big",
+      "e": {
+       "small": "too-gentle"
+      }
+     },
+     {
+      "t": "beets in their skin",
+      "g": "big",
+      "e": {
+       "small": "too-gentle"
+      }
+     },
+     {
+      "t": "cauliflower pieces",
+      "g": "big",
+      "e": {
+       "small": "too-gentle"
+      }
+     },
+     {
+      "t": "pasta shells",
+      "g": "big",
+      "e": {
+       "small": "too-gentle"
+      }
+     },
+     {
+      "t": "snow peas, for one minute",
+      "g": "big",
+      "e": {
+       "small": "too-gentle"
+      }
+     },
+     {
+      "t": "pieces of soft fish",
+      "g": "small",
+      "e": {
+       "big": "boils-what-breaks"
+      }
+     },
+     {
+      "t": "an egg without its shell",
+      "g": "small",
+      "e": {
+       "big": "boils-what-breaks"
+      }
+     },
+     {
+      "t": "ripe pears in juice",
+      "g": "small",
+      "e": {
+       "big": "boils-what-breaks"
+      }
+     },
+     {
+      "t": "thick tomato sauce",
+      "g": "small",
+      "e": {
+       "big": "boils-what-breaks"
+      },
+      "w": "thick"
+     },
+     {
+      "t": "pea soup, thick as cream",
+      "g": "small",
+      "e": {
+       "big": "boils-what-breaks"
+      },
+      "w": "thick"
+     },
+     {
+      "t": "chili with beans",
+      "g": "small",
+      "e": {
+       "big": "boils-what-breaks"
+      },
+      "w": "thick"
+     },
+     {
+      "t": "cheese sauce",
+      "g": "small",
+      "e": {
+       "big": "boils-what-breaks"
+      },
+      "w": "thick"
+     },
+     {
+      "t": "beef stew",
+      "g": "small",
+      "e": {
+       "big": "boils-what-breaks"
+      },
+      "w": "meat"
+     },
+     {
+      "t": "a pot roast",
+      "g": "small",
+      "e": {
+       "big": "boils-what-breaks"
+      },
+      "w": "meat"
+     },
+     {
+      "t": "soft peaches in syrup",
+      "g": "small",
+      "e": {
+       "big": "boils-what-breaks"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "scald-sense",
+   "can": "safe",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "scald",
+    "items": [
+     {
+      "id": "handle",
+      "show": "You walk past. A pot handle sticks out over the edge of the stove.",
+      "a": "Tell a grown-up to turn it in",
+      "no": {
+       "Walk past quickly and say nothing": "waits-too-long",
+       "Push the pot back yourself": "does-too-much"
+      }
+     },
+     {
+      "id": "pour",
+      "show": "The noodles are done. The big pot is full of boiling water.",
+      "a": "A grown-up, with nobody in the way",
+      "no": {
+       "You, if you hold both handles tightly": "does-too-much",
+       "Two children, one at each handle": "does-too-much"
+      }
+     },
+     {
+      "id": "lid",
+      "show": "The grown-up lifts the lid off a boiling pot.",
+      "a": "The edge far from their face",
+      "no": {
+       "The edge near their face": "stays-in-danger",
+       "All of it at once, straight up": "stays-in-danger"
+      }
+     },
+     {
+      "id": "skin",
+      "show": "Hot water splashes on your arm.",
+      "a": "Shout, and hold it under cool running water",
+      "no": {
+       "Put butter on it": "stays-in-danger",
+       "Hold ice on it until it stops hurting": "stays-in-danger"
+      }
+     },
+     {
+      "id": "dry",
+      "show": "A pot was forgotten. The water is gone, and the pot is very hot.",
+      "a": "Burner off, and leave it to cool",
+      "no": {
+       "Pour cold water in": "misses-where-heat-goes",
+       "Carry it quickly to the sink": "stays-in-danger"
+      }
+     },
+     {
+      "id": "small",
+      "show": "Your little brother plays with cars on the floor beside the stove.",
+      "a": "Call him to come out, and tell a grown-up",
+      "no": {
+       "Tell him to sit still there": "stays-in-danger",
+       "Give him a pot of his own to play with there": "stays-in-danger"
+      }
+     },
+     {
+      "id": "spoon",
+      "show": "A metal spoon has stood in the simmering soup for ten minutes.",
+      "a": "It can burn a hand",
+      "no": {
+       "It is cool, only the wet end is hot": "misses-where-heat-goes",
+       "It is cool, since a simmer is not hot": "misses-where-heat-goes"
+      }
+     },
+     {
+      "id": "puddle",
+      "show": "Water has dripped on the floor in front of the hot stove.",
+      "a": "Stay back and tell a grown-up",
+      "no": {
+       "Step over it": "waits-too-long",
+       "Wipe it up while the pot boils above you": "stays-in-danger"
+      }
+     },
+     {
+      "id": "throw",
+      "show": "The grown-up adds carrots to boiling water.",
+      "a": "Low down, a few at a time",
+      "no": {
+       "From high up, to keep the hand away": "stays-in-danger",
+       "All in one throw from the side of the stove": "stays-in-danger"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "all-ready-at-once",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "soup": "potato cubes 15 minutes, carrot slices 10 minutes, peas 3 minutes",
+      "ready": "6:00",
+      "answer": "potatoes 5:45, carrots 5:50, peas 5:57"
+     },
+     {
+      "soup": "beans from a can 5 minutes, small pasta 8 minutes, celery 12 minutes",
+      "ready": "6:30",
+      "answer": "celery 6:18, pasta 6:22, beans 6:25"
+     },
+     {
+      "soup": "pumpkin cubes 18 minutes, corn from the freezer 5 minutes, spinach 2 minutes",
+      "ready": "12:20",
+      "answer": "pumpkin 12:02, corn 12:15, spinach 12:18"
+     },
+     {
+      "soup": "barley, already soaked, 35 minutes, turnip cubes 15 minutes, chopped parsley 1 minute",
+      "ready": "7:00",
+      "answer": "barley 6:25, turnip 6:45, parsley 6:59"
+     }
+    ]
+   },
+   "materials": "paper, pencil and a clock",
+   "setup": "tell the story: a cook has one pot of simmering broth, and everything shall be ready at {ready} | in go: {soup} | the minutes are rough numbers for this plan | in a real pot, a fork tells the cook when a food is done",
+   "ask": "ask, \"What goes in first? | why not all together?\" | your child writes a start time beside each food | answer: {answer} | ask, \"What happens to the last one if it goes in first?\"",
+   "watch": [
+    {
+     "see": "counts back from the end",
+     "means": "may see that the end is what is fixed",
+     "next": "ask: and if we want to eat 20 minutes later?"
+    },
+    {
+     "see": "puts the shortest time first",
+     "means": "may read a small number as early",
+     "next": "ask: which one needs the longest bath?"
+    },
+    {
+     "see": "says cut the potato smaller",
+     "means": "a clever cook: small pieces cook faster",
+     "next": "ask: how could you test that?"
+    }
+   ],
+   "safety": "paper only | no stove is needed"
+  },
+  {
+   "id": "fifteen-minutes-later",
+   "can": "stop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "scene": "Green beans are lifted out of boiling water and stay in a covered bowl",
+      "later": "they went on cooking in their own heat and are soft and dull",
+      "fix": "ice water right after the pot"
+     },
+     {
+      "scene": "The cook pours the water off the pasta and leaves the pasta in the hot pot with the lid on",
+      "later": "it is softer than the cook wanted, and it sticks together",
+      "fix": "pasta that comes out of the hot pot at once"
+     },
+     {
+      "scene": "A boiled egg lies on the counter in its hot shell",
+      "later": "the inside went on cooking and may have a gray-green ring, which is harmless",
+      "fix": "cold water right after cooking"
+     },
+     {
+      "scene": "The cook switches the burner off and leaves a pot of soup standing on it",
+      "later": "the burner stayed hot for a while, and the soup went on cooking",
+      "fix": "a cold place for the pot, where the cook sets it down"
+     }
+    ]
+   },
+   "materials": "paper with two boxes, one marked \"now\" and one marked \"15 minutes later\", and a pencil",
+   "setup": "sit at the table and read this aloud: {scene} | the burner is off",
+   "ask": "\"Is the cooking over?\" | your child draws the food in both boxes | \"What is different in the second box? | where is the heat now?\" | likely: {later} | ask, \"What could the cook do to stop it?\" | one way: {fix} | then ask, \"Where else does food go on cooking after the burner is off?\" (A roast on its board, rice in a pot with a lid.)",
+   "watch": [
+    {
+     "see": "says that the food is still hot inside",
+     "means": "your child may understand that heat goes on working",
+     "next": "ask, \"When should a cook stop if the food goes on cooking by itself?\""
+    },
+    {
+     "see": "says it is over when the burner is off",
+     "means": "most people think of the burner and not of the food",
+     "next": "ask, \"Is the food cold at that moment?\""
+    },
+    {
+     "see": "says that ice makes the color bright",
+     "means": "the cold only stops the change",
+     "next": "ask, \"What color were the beans when they came out of the pot?\""
+    }
+   ],
+   "safety": "paper only | no stove is needed"
+  },
+  {
+   "id": "captain-of-the-way",
+   "can": "way",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "trap": "a chair stands in the way and a towel lies on the floor",
+      "fix": "chair in, towel up"
+     },
+     {
+      "trap": "the washtub is full of bowls and there is no strainer in it",
+      "fix": "washtub empty, strainer set in it"
+     },
+     {
+      "trap": "a toy car lies in front of the pretend stove, and the pot holders are missing",
+      "fix": "car away, pot holders beside the pretend stove"
+     },
+     {
+      "trap": "the cook wears long loose sleeves and no shoes",
+      "fix": "sleeves up, closed shoes on"
+     }
+    ]
+   },
+   "materials": "two tables or chairs, a washtub, an empty plastic bowl, two pot holders and a strainer",
+   "setup": "play this away from the real kitchen | one table is the stove, the washtub on the other is the sink, and the empty bowl is the pot | set this up before your child comes in: {trap}",
+   "ask": "\"You are the captain | nothing moves until you say the way is clear.\" | your child looks from the pretend stove to the pretend sink and gives orders | the traps: {fix} | then the cook carries the empty bowl along the way, tips it away from the body and says, \"Hot, coming through.\" | ask, \"Where does the captain stand while this happens?\" (Out of the way.) \"Who does this with a real pot?\" (A grown-up, and you stay out of the kitchen.)",
+   "watch": [
+    {
+     "see": "finds the trap and checks for more",
+     "means": "your child may think ahead about where water could go",
+     "next": "ask, \"And if the phone rings halfway?\""
+    },
+    {
+     "see": "wants to carry the pot",
+     "means": "your child may want a bigger part",
+     "next": "say, \"The pot is my part | without a captain I do not start.\""
+    },
+    {
+     "see": "stands beside the washtub to watch",
+     "means": "that is easy to forget",
+     "next": "ask, \"Where would the water go if I tripped?\""
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "why boiling water stays at one heat": "the page on boiling and simmering has it",
+  "cooking the beans": "hot water, steam and a covered hot bowl; it is drawn instead"
+ },
+ "sources": [
+  "https://nchfp.uga.edu/how/freeze/freeze-generalinformation/blanching-vegetables/",
+  "https://fireline.seattle.gov/?p=7820",
+  "https://www.nhs.uk/conditions/burns-and-scalds/treatment/ (from practice/SAFETY-FACTS.md, not opened again)",
+  "https://www.seattlechildrens.org/health-safety/injury-prevention/preventing-scald-burns/ (from practice/SAFETY-FACTS.md, not opened again)",
+  "from memory: cooking minutes of potatoes, carrots, peas and small pasta; tilt the lid away from the face; tip food in low, from the side"
+ ]
+}

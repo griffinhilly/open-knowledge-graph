@@ -1,0 +1,11 @@
+{
+ "id": "being-kind-to-others",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Caring about how other people feel and treating them well\"",
+   "new": "    - \"Caring how others feel and treating them well\"",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

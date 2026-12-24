@@ -23,53 +23,83 @@ status: validated
 # Spatial Awareness: Creating Depth on Flat Surfaces
 
 ## Core Idea
-Space refers to the area around, between, and within shapes and forms in a composition. Creating the illusion of depth on flat surfaces can be achieved through overlap, size variation, atmospheric perspective, linear perspective, and placement. Skillful use of space is crucial to effective composition.
+Paper is flat, but a picture on it can look deep. Three simple clues do this. Something that covers another thing is in front of it. Of two equal things, the smaller one looks farther away. On the ground, what stands higher on the page looks farther. When several clues agree, a picture often looks deeper. Other clues, such as pale far hills and lines that lead to one point, have their own pages.
+
+## How It's Best Learned
+
+1. Cut out several equal trees, some big, some middle-sized and some small. Make a ground on a sheet. Use blunt scissors, sitting down.
+2. Use only overlap, and ask somebody which tree is nearest.
+3. Use only size. Then use only the place of the feet on the page.
+4. Now use two clues together.
+5. Go into a long hallway, a yard or a park. Hold your arm straight with your thumb up. How big do two equal things look, one near and one far? Stand where no cars come.
+6. Look at a photo of a wide sky. The clouds near the top are near, and those just above the horizon are far.
+7. Make a picture that lies: let a far thing cover a near one.
+
+Keep small pieces away from a child under 3 or one who mouths things.
+
+Stuck because a tree seems to float? Raise the ground behind it.
+
+## Common Misconceptions
+
+- "The bigger one is always nearer." A small ball that covers a big one is in front.
+- "Higher on the page means up in the air." On the ground it means farther away.
+- "The ground rule works for clouds too." In the sky it is the other way round.
+- "You need color or shading." Cut-out shapes in one color are enough.
+- "Friends of equal height must be drawn equally big." The far one looks smaller.
 
 ## Questions
 
 ```yaml
-- question: "An artist places a large circle near the bottom of a page and a small circle near the top. What depth relationship has the artist suggested?"
+- question: "A small ball covers a part of a big ball. Which one is in front?"
   type: multiple-choice
   options:
-    - "The large circle is in the background because it takes up more space"
-    - "The small circle is closer because it is at the top of the composition"
-    - "The large circle appears closer and the small circle appears farther away"
-    - "Without color or shading, no depth relationship can be established"
-  answer: 2
-  explanation: "Two depth cues work together here. Size variation: larger objects appear closer. Vertical placement: objects lower on the picture plane appear nearer, mimicking how we see the ground in real life. Both cues converge on the same reading. Option D is false — size and placement alone create convincing depth without color or shading."
+    - "The big one, because it is big"
+    - "The small one"
+    - "Both are equally near"
+    - "Nobody can tell"
+  answer: 1
+  explanation: "What covers something else is in front. This counts more than size."
 
-- question: "Which technique creates the illusion of depth by having one shape partially cover another?"
+- question: "Two equal sheep stand on a meadow in a picture. One is drawn higher on the page. How do most people see it?"
   type: multiple-choice
   options:
-    - "Atmospheric perspective — distant objects become hazier and less saturated"
-    - "Linear perspective — parallel lines converge toward vanishing points"
-    - "Overlap (occlusion) — the covering shape appears closer to the viewer"
-    - "Value contrast — darker shapes appear to advance toward the viewer"
+    - "It flies"
+    - "It stands much closer"
+    - "It stands farther away"
+    - "It is a lamb"
   answer: 2
-  explanation: "Overlap, or occlusion, is the simplest and most intuitive depth cue. When one shape partially covers another, we immediately read the covering shape as closer. This works because in real life, closer objects block our view of objects behind them. No special technique is required — simply placing one form in front of another creates the effect."
+  explanation: "On the ground, the feet of far things are higher in your view. Look along the floor of a hallway and compare."
 
-- question: "In a flat drawing, objects placed higher on the page usually appear to be floating above the composition rather than farther away."
+- question: "In a picture of the sky, the clouds just above the horizon are usually nearer than those at the top of the page."
   type: true-false
   answer: false
-  explanation: "Vertical placement is a depth cue: objects higher in the composition generally read as farther away from the viewer. This mimics how we perceive the ground plane — nearby objects sit near the bottom of our visual field, while distant objects appear near the horizon (higher up). The default reading is distance, not levitation."
+  explanation: "The clouds at the top are above your head. The low ones are far off. In the sky the ground rule is turned round."
 
-- question: "A flat surface can only create the illusion of depth if the artist uses color — specifically atmospheric perspective."
+- question: "With paper trees in one single color you can make a picture that looks deep."
   type: true-false
-  answer: false
-  explanation: "Depth illusions can be created using only overlap, size variation, and vertical placement — no color required. Atmospheric perspective is a more advanced technique but is not necessary. Even simple arrangements of geometric shapes of different sizes, overlapping, and placed at different heights create convincing depth without any color."
+  answer: true
+  explanation: "Let them cover each other, make some smaller, or set their feet higher on the page."
 
-- question: "Why do depth cues like overlap and size variation work to create the illusion of three-dimensional space on a flat surface?"
+- question: "You draw two equal cars. One should look far away. Tell two ways to do it."
   type: short-answer
-  answer: "They mimic visual signals our brain already uses to interpret depth in the real world. In real life, closer objects block farther ones (overlap) and appear larger (size variation). Our visual system reads the same signals in a drawing and interprets them as depth — even though the surface is flat."
-  explanation: "Depth on a flat surface is a visual trick that exploits the rules our brain uses to read three-dimensional space. Artists do not create actual depth — they create the conditions that trigger the brain's depth-reading mechanisms. Understanding this makes the techniques feel logical rather than arbitrary."
+  answer: "Make it smaller, set its wheels higher on the road, or let something near cover a part of it."
+  explanation: "Two clues together work better than one. Make sure that they do not contradict each other."
 ```
 
 ## Explainer
 
-From your study of visual fundamentals, you know that the elements of art — line, shape, color, value, texture, form, and space — are the building blocks of every composition. Space is unique among these because it involves a kind of visual trick: making a flat, two-dimensional surface appear to have three-dimensional depth. Every drawing, painting, or design that is not purely abstract pattern-making must solve this problem, and there are several reliable **depth cues** that artists have used for centuries.
+A sheet of paper is as flat as a table. Still, you can look into a picture as if it were a window. How?
 
-The simplest and most intuitive cue is **overlap** (also called occlusion). When one shape partially covers another, we immediately perceive the covering shape as closer. No special skill is needed — just place one form in front of another. The next cue is **size variation**: larger objects appear closer, smaller ones appear farther away. This works because our brains know that objects shrink with distance in real life. A row of trees drawn progressively smaller creates a strong sense of receding space, even without any other technique.
+Your eyes have learned some clues out in the real world, and an artist can borrow them.
 
-**Placement on the picture plane** is another powerful tool. Objects placed lower in the composition generally read as closer to the viewer, while objects placed higher read as farther away — this mimics how we see the ground plane in real life, where nearby objects are at the bottom of our visual field and distant objects are near the horizon. Combined with overlap and size variation, vertical placement alone can create convincing depth in a simple landscape.
+The first clue is overlap. If a cup hides part of a plate, the cup must be in front. It is the simplest of the three. It tells which is in front, not how far away.
 
-More advanced techniques include **atmospheric perspective** (distant objects become lighter, less saturated, and cooler in color, mimicking how the atmosphere scatters light) and **linear perspective** (parallel lines converging toward vanishing points on the horizon). These are topics you will study in greater depth later. For now, the essential skill is learning to see and deploy the basic cues — overlap, size, and placement — deliberately in your compositions. Practice by arranging simple geometric shapes on a page using only these three techniques. You will find that even without rendering, shading, or color, you can create a convincing sense of objects existing at different distances in space.
+The second is size. Picture two buses of the same kind, one filling your page and one as tiny as a pea. The tiny one must be far off.
+
+The third is place. Stand in a room and notice the floor. To see it near your feet, you look down. To see it far off, you raise your eyes toward the wall. That is why far feet go higher on the page. Above your head the rule flips: high clouds are overhead, and low ones are distant.
+
+Clues like to work as a team. A far tree can be smaller, higher and partly hidden all at once. They can also argue. Put a little tree low down beside a big one high up, and your eye is puzzled. Artists do that for fun.
+
+Two equal circles side by side give no clue at all. And however deep a picture looks, your finger feels only paper.
+
+Far hills that turn pale and edges that meet in a point have pages of their own.

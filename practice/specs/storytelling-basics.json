@@ -1,0 +1,350 @@
+{
+ "topic": "storytelling-basics",
+ "understand": {
+  "tell": "telling a story is letting someone know what happened when they were not there",
+  "listener": "the listener needs to know who it is about, and what was going on",
+  "trouble": "a small trouble and what came of it makes people want to listen",
+  "true-or-not": "it can be about own day; it need not come from a book"
+ },
+ "can": {
+  "news": {
+   "claim": "produce",
+   "does": "tells something that happened to a person who was not there"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "joins in with a small true story of their own"
+  },
+  "walk": {
+   "claim": "produce",
+   "does": "uses things from an outing to tell about it"
+  },
+  "trouble": {
+   "claim": "transfer",
+   "does": "turns a plain list of events into a story by adding a trouble and what happened then"
+  },
+  "repair": {
+   "claim": "explain",
+   "does": "says what a listener still needs to know"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "same-thing-happened",
+   "can": "own",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mine": "something you spilled",
+      "prompt": "something that spilled"
+     },
+     {
+      "mine": "something you lost and looked for",
+      "prompt": "something that got lost"
+     },
+     {
+      "mine": "a time you got very wet",
+      "prompt": "a time you got wet"
+     },
+     {
+      "mine": "something that got stuck",
+      "prompt": "something that got stuck"
+     },
+     {
+      "mine": "an animal that surprised you",
+      "prompt": "an animal you saw"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "a calm moment: a meal, a bath, a walk",
+   "ask": "tell your own small true story in three or four sentences: {mine} | who was there, what went wrong, how it ended | then say: I wonder about {prompt}, for you | wait about ten seconds | listen, and say back a bit of what they said, then ask: and then?",
+   "watch": [
+    {
+     "see": "tells one of their own",
+     "means": "your story may have called up theirs",
+     "next": "say: and then what?"
+    },
+    {
+     "see": "tells yours again",
+     "means": "may have liked it, or is trying out telling",
+     "next": "enjoy it; tell another one tomorrow"
+    },
+    {
+     "see": "tells something that cannot have happened",
+     "means": "real and made up may mix in telling; not a lie",
+     "next": "go along with it, or say: what a story"
+    },
+    {
+     "see": "tells one bit only, such as \"I fell\"",
+     "means": "one bit is a start",
+     "next": "ask one thing: where were you?"
+    },
+    {
+     "see": "has nothing to tell",
+     "means": "may not think of one now",
+     "next": "leave it; you can start: remember when we ...?"
+    }
+   ],
+   "safety": "in the bath: stay within reach all the time | near a road: hold hands"
+  },
+  {
+   "id": "they-were-not-there",
+   "can": "news",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "event": [
+      "making something to eat",
+      "a walk or a bus ride",
+      "a game you played together",
+      "something you fixed or cleaned"
+     ],
+     "who": [
+      "someone at home who was out",
+      "a grandparent or friend on the phone",
+      "a soft toy that stayed in bed"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "soon after {event} | the listener: {who} | tell the listener first to ask only: and then?",
+   "ask": "say to child: they were not there. Tell them what happened | wait | do not tell it for them | if stuck: how did it start? | you were there, so you know what is missing",
+   "watch": [
+    {
+     "see": "says what happened in an order the listener can follow",
+     "means": "may be keeping the listener in mind",
+     "next": "ask: what was the best part?"
+    },
+    {
+     "see": "starts with the most exciting bit",
+     "means": "that bit sticks best",
+     "next": "say: and before that?"
+    },
+    {
+     "see": "says \"that one\" or \"he\", and the listener cannot know who",
+     "means": "may forget that the listener did not see it",
+     "next": "listener asks: who?"
+    },
+    {
+     "see": "says \"and then, and then\"",
+     "means": "has an order; the reasons can come later",
+     "next": "ask: why did that happen?"
+    },
+    {
+     "see": "says one word, or holds something up to show",
+     "means": "showing is telling too; on the phone it cannot be seen",
+     "next": "you say one sentence, child adds one"
+    },
+    {
+     "see": "does not want to talk to them",
+     "means": "talking to someone on the phone or on request can be hard",
+     "next": "no pressing; tell it to the toy later"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "three-things-from-the-walk",
+   "can": "walk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "show": [
+      "put them in a heap",
+      "put them in a bag and take them out one at a time"
+     ]
+    },
+    "rows": [
+     {
+      "place": "a walk to the store",
+      "mark": "the store"
+     },
+     {
+      "place": "a visit to a park",
+      "mark": "the swings, or another place where we stopped"
+     },
+     {
+      "place": "a walk around the block",
+      "mark": "the first corner"
+     }
+    ]
+   },
+   "materials": "a cloth or paper bag, not plastic | three safe, clean-looking things found on the way, such as a leaf, a short blunt stick, a stone bigger than child's fist",
+   "setup": "on {place}, child picks up three things in three different places | at home, {show}",
+   "ask": "pick up each thing and ask: where were we when we found this? what was happening? | then: tell the whole walk | telling it out of order is fine if child can say which thing came first",
+   "watch": [
+    {
+     "see": "tells what happened at each thing",
+     "means": "the things may be helping them remember",
+     "next": "put two away and ask for the whole walk"
+    },
+    {
+     "see": "talks about what the thing is, not the walk",
+     "means": "the thing itself is interesting",
+     "next": "say: yes; and what did we do there?"
+    },
+    {
+     "see": "mixes up the order",
+     "means": "the order of an outing is hard to hold",
+     "next": "ask: was that before or after {mark}?"
+    },
+    {
+     "see": "makes up something that did not happen",
+     "means": "telling and making up run together",
+     "next": "say what you remember too; both can be told"
+    }
+   ],
+   "safety": "wash hands after | nothing small enough to swallow, no berries, mushrooms, glass or litter | hold hands near roads | only plants you know are safe"
+  },
+  {
+   "id": "and-then-oh-no",
+   "can": "trouble",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "plain": "Toy got up. Toy put on shoes. Toy went to the park. Toy came home.",
+      "eg": "the shoes were full of water, so Toy went in socks"
+     },
+     {
+      "plain": "Toy made soup. Toy ate the soup. Toy washed the bowl.",
+      "eg": "the soup ran away, and Toy ate toast"
+     },
+     {
+      "plain": "Toy packed a bag. Toy got on a train. Toy came to the sea.",
+      "eg": "the train went backward, so Toy got off and walked"
+     },
+     {
+      "plain": "Toy planted a seed. Toy watered it. Toy went to bed.",
+      "eg": "it grew through the roof, and Toy moved in at the top"
+     }
+    ]
+   },
+   "materials": "a soft toy",
+   "setup": "tell it in a flat voice, moving the toy: {plain}",
+   "ask": "say: that is all true, but nothing went wrong. Tell it again, and put in an oh no | child picks where | then ask: what did Toy do? | any trouble fits; it only has to join up with the rest | one idea: {eg}",
+   "watch": [
+    {
+     "see": "puts in a trouble and says what Toy did",
+     "means": "may feel what makes a listener want more",
+     "next": "ask for another trouble in the same story"
+    },
+    {
+     "see": "puts in a trouble and stops",
+     "means": "the trouble is often the fun part",
+     "next": "ask: how did it turn out?"
+    },
+    {
+     "see": "adds more plain events",
+     "means": "may not see yet what is different",
+     "next": "you put in the oh no, child says what Toy did"
+    },
+    {
+     "see": "puts in a crash, a monster or a fight",
+     "means": "big trouble is a common choice",
+     "next": "go along; ask what Toy did then"
+    },
+    {
+     "see": "likes it the plain way",
+     "means": "some people like a quiet story",
+     "next": "fine; let child tell one plain day too"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-did-i-forget",
+   "can": "repair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "told": "And then he fell in the pond, and everybody laughed!",
+      "gap": "who fell, and how it came about",
+      "fix": "a clown was riding a tiny bike by the pond"
+     },
+     {
+      "told": "She looked under the bed, and there it was!",
+      "gap": "who looked, and what was lost",
+      "fix": "Grandma had lost her slipper"
+     },
+     {
+      "told": "They ran and ran until it stopped chasing them.",
+      "gap": "who ran, and what chased them",
+      "fix": "two dogs ran from a rolling cheese"
+     },
+     {
+      "told": "He opened the box, and it jumped out!",
+      "gap": "who opened it, and what was in it",
+      "fix": "Uncle Joe found a frog in the lunch box"
+     }
+    ]
+   },
+   "materials": "a sock or soft toy as the teller",
+   "setup": "toy tells its story very proudly: {told}",
+   "ask": "toy says: good story? | wait | if nothing: I do not get it. What did toy forget to tell us? | missing: {gap} | then child tells it with the missing part put in; any idea that fits is right | one idea: {fix}",
+   "watch": [
+    {
+     "see": "asks or says who or what",
+     "means": "may be noticing what a listener needs",
+     "next": "toy answers; ask: anything else?"
+    },
+    {
+     "see": "laughs and says it is a good story",
+     "means": "the funny part is enough for them",
+     "next": "you ask toy: who was it?"
+    },
+    {
+     "see": "puts in own names and things at once",
+     "means": "filling a gap is one way of noticing it",
+     "next": "say: now I can see it"
+    },
+    {
+     "see": "tells a new story",
+     "means": "may have been set off by this one",
+     "next": "listen; try toy again another day"
+    },
+    {
+     "see": "says \"I don't know\"",
+     "means": "may think there is one answer",
+     "next": "say: nobody knows, so we choose"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "any screen task": "telling needs a listener; a screen cannot judge a told story",
+  "first, middle and last part of a story": "beginning-middle-end",
+  "telling a book or tale back": "retelling-a-story",
+  "inventing a character and a plot": "making-up-stories",
+  "putting pictures in order": "sequencing-events-in-order; unreliable at three",
+  "whether a true story is exact": "memory at this age mixes things; the telling matters here"
+ }
+}

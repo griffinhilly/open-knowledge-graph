@@ -1,0 +1,401 @@
+{
+ "topic": "visual-perception-and-communication",
+ "understand": {
+  "two": "there is what is in a picture, and what we think about it; both matter, and they are not the same",
+  "job": "what you look for changes what you see",
+  "around": "the same mark is read in different ways, depending on what stands around it",
+  "learn": "some things catch most eyes, such as faces and strong contrast; what they mean is partly learned and differs between people and places"
+ },
+ "can": {
+  "see": {
+   "claim": "recognize",
+   "does": "tells what can be seen from what is thought about it"
+  },
+  "job": {
+   "claim": "explain",
+   "does": "finds out that a question steers the eyes"
+  },
+  "around": {
+   "claim": "explain",
+   "does": "shows that the neighbors change how a mark is read"
+  },
+  "sign": {
+   "claim": "transfer",
+   "does": "makes a sign without words, tests it and mends it"
+  }
+ },
+ "errors": {
+  "takes-a-guess-for-a-fact": {
+   "looks": "takes an idea about the picture for something in it",
+   "suggests": "the mind fills it in at once",
+   "next": "ask: which spot in the picture could you point to? could it be otherwise?"
+  },
+  "doubts-what-is-there": {
+   "looks": "takes something in plain sight for an idea",
+   "suggests": "may be extra careful",
+   "next": "ask: would two people who point agree on it?"
+  }
+ },
+ "lines": {
+  "see-or-think": "somebody talks about a picture. can you point to it in the picture, or is it an idea about it?",
+  "see-or-think.see": "anybody can point to it",
+  "see-or-think.think": "it may be right, but the picture does not show it; it could be otherwise"
+ },
+ "tasks": [
+  {
+   "id": "see-it-or-think-it",
+   "can": "see",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "see-or-think",
+    "groups": {
+     "see": "I can point to it",
+     "think": "It is an idea about it"
+    },
+    "items": [
+     {
+      "t": "The boy's mouth is open.",
+      "g": "see",
+      "e": {
+       "think": "doubts-what-is-there"
+      }
+     },
+     {
+      "t": "Two cups stand on the table.",
+      "g": "see",
+      "e": {
+       "think": "doubts-what-is-there"
+      }
+     },
+     {
+      "t": "The dog's tail hangs down.",
+      "g": "see",
+      "e": {
+       "think": "doubts-what-is-there"
+      }
+     },
+     {
+      "t": "The woman has a crown on her head.",
+      "g": "see",
+      "e": {
+       "think": "doubts-what-is-there"
+      }
+     },
+     {
+      "t": "The street is wet.",
+      "g": "see",
+      "e": {
+       "think": "doubts-what-is-there"
+      }
+     },
+     {
+      "t": "The man holds a letter.",
+      "g": "see",
+      "e": {
+       "think": "doubts-what-is-there"
+      }
+     },
+     {
+      "t": "There are dark clouds.",
+      "g": "see",
+      "e": {
+       "think": "doubts-what-is-there"
+      }
+     },
+     {
+      "t": "A chair lies on its side.",
+      "g": "see",
+      "e": {
+       "think": "doubts-what-is-there"
+      }
+     },
+     {
+      "t": "The girl has one shoe on.",
+      "g": "see",
+      "e": {
+       "think": "doubts-what-is-there"
+      }
+     },
+     {
+      "t": "Water runs down her cheek.",
+      "g": "see",
+      "e": {
+       "think": "doubts-what-is-there"
+      }
+     },
+     {
+      "t": "The window is broken.",
+      "g": "see",
+      "e": {
+       "think": "doubts-what-is-there"
+      }
+     },
+     {
+      "t": "The boy is singing his favorite song.",
+      "g": "think",
+      "e": {
+       "see": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "A guest will come soon.",
+      "g": "think",
+      "e": {
+       "see": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "The dog did something bad.",
+      "g": "think",
+      "e": {
+       "see": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "The woman is a real queen.",
+      "g": "think",
+      "e": {
+       "see": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "It rained last night.",
+      "g": "think",
+      "e": {
+       "see": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "The letter brings bad news.",
+      "g": "think",
+      "e": {
+       "see": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "There will be a storm.",
+      "g": "think",
+      "e": {
+       "see": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "They had a fight.",
+      "g": "think",
+      "e": {
+       "see": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "The girl is late for school.",
+      "g": "think",
+      "e": {
+       "see": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "She misses her friend.",
+      "g": "think",
+      "e": {
+       "see": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "t": "Somebody threw a ball.",
+      "g": "think",
+      "e": {
+       "see": "takes-a-guess-for-a-fact"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "two-jobs-one-picture",
+   "can": "job",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "j1": "how many living things are there?",
+      "j2": "what time of day is it, and what is the weather?"
+     },
+     {
+      "j1": "what could you eat or drink in it?",
+      "j2": "who is looking at whom?"
+     },
+     {
+      "j1": "which things are red or orange?",
+      "j2": "what might have happened just before?"
+     }
+    ]
+   },
+   "materials": "a picture with a lot going on: a page of a picture book, a painting in a library book, a photo of a market | two slips of paper",
+   "setup": "two people who have not seen it | whisper to one: {j1} | to the other: {j2}",
+   "ask": "both look at the picture for as long as ten slow breaths | cover it | each one tells everything they remember, not only the job | ask: what did one see and the other not? | uncover it and check | ask: did you see the same picture? | say: the eyes go where the question sends them",
+   "watch": [
+    {
+     "see": "links what was missed with the job",
+     "means": "sees that looking has a purpose",
+     "next": "swap jobs with a new picture"
+    },
+    {
+     "see": "both saw the same",
+     "means": "the picture is simple, or the time was long",
+     "next": "take a fuller one and fewer breaths"
+    },
+    {
+     "see": "one is sad about missing things",
+     "means": "everybody misses most of it",
+     "next": "count what you found together: more than either one alone"
+    },
+    {
+     "see": "remembers something that is not there",
+     "means": "memory fills gaps; it happens to all of us",
+     "next": "look for it together, no blame"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-is-the-one-in-the-middle",
+   "can": "around",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mark": "a straight stroke, a small gap, then a rounded 3 close to it, so that it can be a 13 or a B",
+      "a": "A and C",
+      "b": "12 and 14",
+      "r1": "the letter B",
+      "r2": "the number 13"
+     },
+     {
+      "mark": "a plain round ring, so that it can be a zero or the letter O",
+      "a": "N and P",
+      "b": "7 and 4",
+      "r1": "the letter O",
+      "r2": "zero"
+     },
+     {
+      "mark": "a single upright stroke, so that it can be a one or a small letter L",
+      "a": "k and m",
+      "b": "0 and 2",
+      "r1": "the letter l",
+      "r2": "the number one"
+     }
+    ]
+   },
+   "materials": "three cards or slips of paper | a pen | two people who do not know the trick",
+   "setup": "your child draws {mark}, on one card | on the other two: first {a}, later {b}",
+   "ask": "show the first person the mark between {a}: read this aloud, please | show the second person the same mark between {b} | usual result: the first reads {r1}, the second reads {r2} | then show them both | ask your child: what changed, the mark or what is around it? | where else does that happen? (one gray on two colors; a word in two sentences)",
+   "watch": [
+    {
+     "see": "says that the mark is the same and the neighbors do it",
+     "means": "sees that we read with what we expect",
+     "next": "make a new one together"
+    },
+    {
+     "see": "the person reads it the other way",
+     "means": "the drawing leans to one side",
+     "next": "draw the gap a bit wider or narrower and test it on someone else"
+    },
+    {
+     "see": "tells the trick in advance",
+     "means": "wants to share it",
+     "next": "then the test is spoiled: find a new person"
+    },
+    {
+     "see": "says one reading is wrong",
+     "means": "both are possible",
+     "next": "cover the neighbors: what is it now?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-sign-for-a-stranger",
+   "can": "sign",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "someone who cannot read yet",
+      "someone who has never been in your home",
+      "someone who reads another language"
+     ]
+    },
+    "rows": [
+     {
+      "msg": "please be quiet here"
+     },
+     {
+      "msg": "this door opens toward you"
+     },
+     {
+      "msg": "this box is for things that are broken"
+     },
+     {
+      "msg": "water the plants here, but not too much"
+     }
+    ]
+   },
+   "materials": "paper | a dark pen, one color",
+   "setup": "the sign has to say: {msg} | it is for {who}",
+   "ask": "no letters, no numbers | make a first try in two minutes | show it to somebody who does not know the message: what does it tell you to do? | listen, do not explain | change one thing and test it with another person | ask: what did you think everybody would know? | signs are partly learned: a heart, a cross or a color does not mean the same everywhere",
+   "watch": [
+    {
+     "see": "listens to the wrong answer and changes the sign",
+     "means": "works with what the viewer sees",
+     "next": "ask: which part did the work in the end?"
+    },
+    {
+     "see": "explains the sign to the viewer",
+     "means": "wants it to work",
+     "next": "say: you will not be there when they see it"
+    },
+    {
+     "see": "nobody gets it after two tries",
+     "means": "some messages are hard without words",
+     "next": "ask: which one word would you allow yourself?"
+    },
+    {
+     "see": "copies a sign that is already there",
+     "means": "signs work because people have learned them",
+     "next": "ask: how would somebody know it who has never seen it?"
+    }
+   ],
+   "safety": "ask people you know | do not hang it over a real warning or exit sign"
+  }
+ ],
+ "left_out": {
+  "where every eye goes first": "it differs; tested with people in the movement topics",
+  "what a color means in which country": "whole countries do not all think alike; in the lesson as an example",
+  "eye tricks": "the-five-senses and five-senses touch on them"
+ },
+ "sources": [
+  "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0178912",
+  "https://bop.unibe.ch/JEMR/article/view/6922",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7962786 (summary only)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10867063/ (summary only)"
+ ]
+}

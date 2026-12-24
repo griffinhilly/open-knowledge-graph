@@ -20,59 +20,79 @@ status: validated
 # Paper Selection for Drawing
 
 ## Core Idea
-Paper varies in weight, texture, and composition, each affecting how drawing media behaves. Heavyweight papers (140 lb+) resist tearing and buckling; rough surfaces grip graphite, while smooth surfaces allow fine detail. Acid-free papers ensure longevity. Selecting appropriate paper for the medium—smooth for pen, textured for charcoal—enhances the final work and prevents frustration.
+Paper is not all alike. It can be rough or smooth, thick or thin. Rough paper holds powder such as charcoal, and smooth paper suits a thin pen. Thick paper tears less and makes fewer hills when it gets wet. Acid-free paper keeps its color longer than newspaper does. So choose the paper to suit your tool, and use cheap paper for practice.
 
 ## How It's Best Learned
-Purchase sample packs of drawing papers and test them with different media: pencil, charcoal, ink, and markers.
+1. Collect papers at home: a glossy flyer, printer paper, a paper bag, a napkin and cardboard.
+2. Feel them with closed eyes. Lay them from smooth to rough, then from thin to thick.
+3. Make the same mark on each with crayon, pencil and a fine pen, with the same pressure. Write down what you see.
+4. Make three wet strokes on a thin one and a thick one. Which one makes hills?
+5. Put half a newspaper page in a sunny window for two weeks, with the other half covered.
+
+Then choose: cheap paper for practice, and a sheet that suits the tool for a picture you want to keep. If you are stuck between two, make a small test in the corner or on the back.
+
+Keep the window closed and do not climb. Use blunt scissors. Use a magnifying glass only indoors, out of the sun, and put it away after. Never look at the sun. Wipe wet floors. Paper clips, crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.
 
 ## Common Misconceptions
-Believing any paper will work for any medium. Charcoal on smooth paper slides; pen on rough paper splays. Match the paper tooth to the medium.
+- Any paper does for any tool. Test both on a scrap.
+- Heavy means rough. A thick card can be smooth, and a thin paper can be rough.
+- Thick paper never waves. With enough water it does, so tape the edges.
+- Good paper is needed for practice. Old printer paper is fine.
+- Pale charcoal means a weak hand. The paper may be too smooth.
 
 ## Questions
 
 ```yaml
-- question: "An artist trying to build dark shadows with charcoal finds the marks stay pale and slide off no matter how hard they press. What is the most likely cause?"
+- question: "Your charcoal marks stay pale and slide off, however hard you press. What is the most likely cause?"
   type: multiple-choice
   options:
-    - "They need softer charcoal sticks."
-    - "They are pressing too hard and compressing the surface."
-    - "They are using smooth paper — charcoal particles have nothing to grip and simply slide off."
-    - "Charcoal cannot produce dark values; only graphite can."
-  answer: 2
-  explanation: "Charcoal is a powder that relies on tooth — the microscopic bumps and valleys in the paper surface — to hold its particles in place. Smooth paper (like Bristol smooth) has minimal tooth, so charcoal slides rather than embedding, regardless of pressure. The solution is not a technique adjustment but a material change: use textured paper."
-
-- question: "An artist is making detailed architectural drawings with a fine-tip ink pen. Which paper is the best choice?"
-  type: multiple-choice
-  options:
-    - "Rough watercolor paper — its heavy texture grips ink and prevents smearing."
-    - "Smooth, well-sized paper — the nib glides cleanly without catching on fibers."
-    - "Newsprint — it is inexpensive and universally ink-friendly."
-    - "Any paper works equally well for ink pens."
+    - "The charcoal stick is too short"
+    - "The paper is too smooth to hold it"
+    - "The room is too cold for charcoal"
+    - "The paper is too thick to mark"
   answer: 1
-  explanation: "Fine-tip ink pens need smooth paper so the nib can glide without snagging on paper fibers. On rough paper, the nib catches on the texture, causing lines to splay, bleed, or skip. Well-sized (coated) smooth paper also prevents ink from spreading into the paper's fibers, keeping lines crisp. This is a direct application of matching paper tooth to medium."
+  explanation: "Charcoal is a powder and needs tiny bumps to hold on to. Smooth paper has hardly any. Take a rougher paper; your hand is not to blame."
 
-- question: "Heavyweight paper (140 lb or more) is less likely to buckle or warp when used with wet media like ink washes or watercolor."
+- question: "You want to draw a house with a very thin pen. Which paper suits best?"
+  type: multiple-choice
+  options:
+    - "Rough paper with big bumps"
+    - "Smooth paper made for drawing"
+    - "A soft and thin paper napkin"
+    - "Any paper, they are all alike"
+  answer: 1
+  explanation: "A thin nib glides over smooth paper and gets caught on bumps. In a napkin the ink runs along the fibers. Drawing paper is treated so that it soaks up less, so lines stay sharp."
+
+- question: "Thick, heavy paper makes fewer hills than thin paper when it gets wet."
   type: true-false
   answer: true
-  explanation: "Heavier paper has more fiber mass and structural integrity, allowing it to absorb moisture without warping. Lightweight sketch paper (50–60 lb) has little mass and buckles noticeably when wet. For any technique involving water-based media, paper weight directly determines whether the surface stays flat enough to work on."
+  explanation: "Wet fibers swell, and a thick sheet moves less. With much water it can still wave a little, so tape it down."
 
-- question: "Acid-free paper matters only for professional artists — beginners do not need to worry about it."
+- question: "Only famous artists need paper that does not turn yellow."
   type: true-false
   answer: false
-  explanation: "The acid-free designation is about paper chemistry, not skill level. Paper made without acid-neutralizing treatment yellows, becomes brittle, and deteriorates within years — regardless of who drew on it. Any finished piece you want to preserve, whether made by a beginner or professional, benefits from acid-free paper. Inexpensive non-acid-free paper is perfectly fine for practice and warmups; the distinction is whether the work is meant to last."
+  explanation: "It depends on whether you want to keep the picture, not on who drew it. Acid-free paper lasts longer. For practice cheap paper is fine."
 
-- question: "Why can't you use the same paper for every drawing medium?"
+- question: "Why is one kind of paper not best for every drawing tool?"
   type: short-answer
-  answer: "Different media work through different physical mechanisms and need different surfaces to perform correctly. Charcoal and soft pastel are powdery — they need rough, high-tooth paper for particles to grip and build up. Ink pens need smooth paper so the nib glides without catching on fibers. Graphite performs best on moderate tooth that allows fine detail without sliding. Using the wrong paper means the medium cannot do what it's supposed to do. Paper is an active material that shapes your marks — not a neutral background."
-  explanation: "This is the core insight: paper is a collaborating material, not a passive surface. Understanding tooth, weight, and composition lets you predict how a medium will behave before you start, saving frustration that beginners often mistakenly attribute to poor technique."
+  answer: "Powder such as charcoal needs bumps to hold on to. A thin pen needs smooth paper, or it gets caught."
+  explanation: "A pencil works on most papers. Very wet paint needs a thick sheet. So try the tool on a scrap first."
 ```
 
 ## Explainer
 
-Paper is not just something you draw on — it is a material with its own properties that actively shape your marks. Choosing the right paper for your medium is one of the simplest ways to improve your drawings immediately, and choosing the wrong paper is one of the most common sources of frustration for beginners who blame their technique when the real problem is the surface.
+Paper is made of tiny plant fibers pressed into a sheet, mostly from wood. Look at a torn edge and you can see them.
 
-The most important property to understand is **tooth** — the texture of the paper surface. Run your finger across a sheet of watercolor paper and you feel pronounced bumps and valleys; that is heavy tooth. Run your finger across a sheet of Bristol smooth and it feels almost like glass; that is minimal tooth. Tooth matters because drawing media need something to grip. **Charcoal** and **soft pastel** are powdery and rely on tooth to hold their particles — on smooth paper, they slide around and refuse to build up dark values. **Graphite pencils** work on moderate tooth but produce their finest detail on smoother surfaces where the point can maintain consistent contact. **Ink pens** need smooth, well-sized paper; on rough paper, the nib catches on fibers and the line splays or bleeds.
+The tiny bumps and hollows are called the tooth. They work like a grater and take powder from chalk, charcoal and pencil. Glossy paper has hardly any, so the powder slides off. Rub a crayon softly over paper. The small white dots that stay are the hollows.
 
-**Weight** is the second key property, measured in pounds (lb) or grams per square meter (gsm). Lightweight sketch paper (50–60 lb) is fine for dry media like pencil but buckles and warps under wet media like ink washes or watercolor. Heavyweight paper (90 lb+ for drawing, 140 lb+ for watercolor) resists warping and can handle erasure and reworking without tearing. If you plan to layer, blend, and erase — as graphite techniques require — you need paper sturdy enough to withstand repeated pressure without pilling or developing shiny spots.
+A thin pen nib likes smooth paper. On bumps it gets caught and spatters. A napkin makes fuzzy lines, because its loose fibers pull the ink along. Drawing paper is treated so that it soaks up less. Makers call it sized.
 
-**Composition** determines longevity. **Acid-free** paper resists yellowing and brittleness over time; paper made from wood pulp without acid-free treatment will brown and deteriorate within years. For finished work you want to preserve, acid-free is non-negotiable. For daily practice and quick studies, less expensive paper is perfectly fine — the goal is volume of practice, not archival permanence. A practical approach is to keep two types on hand: inexpensive sketch paper for warmups and exploration, and higher-quality, acid-free paper for pieces you intend to finish and keep.
+The pack shows a number with gsm, which means grams per square meter. Printer paper has about 80, sketch paper 75 to 100 and watercolor paper about 300. A bigger number means that a sheet of the same size weighs more. It says nothing about rough or smooth, white or gray.
+
+Wet fibers swell, and not everywhere the same, so wet paper makes hills. Tape holds the sheet. Each time you rub out, a few fibers come away. Firm, thick paper has more to give.
+
+Newspaper turns yellow because a part of the wood stays in it and changes in light and air. So keep a good drawing out of the sun.
+
+Think of three jobs. For many quick sketches, take the back of old printer paper. For a pen drawing on a card, take smooth paper. For a charcoal storm, take rough paper.
+
+Write the name of the paper on the back of each test scrap, and keep the scraps together.

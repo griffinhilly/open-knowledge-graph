@@ -1,0 +1,143 @@
+{
+ "title": "Stages of life",
+ "intro": "Your child is learning that baby, child, teenager, grown-up and old person are names that people give to parts of one long, slow change. Grown-ups go on changing and learning.",
+ "errors": {
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and ask what it does or where it belongs."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have begun from the end, or read the question the other way round.",
+   "next": "Ask, \"What has to be there before anything else can happen?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the steps and not yet what leads to what. With three steps it can also be a guess.",
+   "next": "Tell it as a story: this happens, and because of that the next thing happens."
+  },
+  "birthday-does-it": {
+   "means": "Young children often think that parties make people older.",
+   "next": "Ask, \"What was different the morning after your last birthday?\""
+  },
+  "size-is-age": {
+   "means": "Your child may go by size, since among small children size and age do go together.",
+   "next": "Think of a small grandmother and a tall teenager."
+  },
+  "needing-help-is-being-a-baby": {
+   "means": "Your child may link babies with being fed and dressed.",
+   "next": "Say, \"Needing help can happen at any age. A grown-up stays a grown-up.\""
+  },
+  "grown-ups-are-finished": {
+   "means": "From outside it can look to your child as if grown-ups stay the same.",
+   "next": "Ask a grown-up what they learned this year."
+  },
+  "keeps-growing-up": {
+   "means": "Your child may not know that some changes of the early years end.",
+   "next": "Ask, \"Do grown-ups go on losing baby teeth?\""
+  }
+ },
+ "lines": {
+  "goes-on": "Does this go on all through life, or end when a person is grown up? Tap one. Then tap the check mark.",
+  "goes-on.on": "This goes on in grown-ups too, for as long as they live.",
+  "goes-on.ends": "This belongs to the years of growing up, and then it is finished.",
+  "life": "Put this life in order, starting with the youngest. Tap them in order. Then tap the check mark.",
+  "life.why": "People get older in this order. Not every life has all of these events, and the ages differ.",
+  "teeth": "Put these in order, starting with the newborn. Tap them in order. Then tap the check mark.",
+  "teeth.why": "First come the baby teeth. Then they fall out one by one, and grown-up teeth take their place.",
+  "stage.tomorrow": "How much will her body change overnight? Tap one. Then tap the check mark.",
+  "stage.tomorrow.why": "The number changes in one day. The body changes slowly, over years.",
+  "stage.party": "Did he get a year older? Tap one. Then tap the check mark.",
+  "stage.party.why": "Time makes us older, not the party.",
+  "stage.small": "Which one is the grown-up? Tap one. Then tap the check mark.",
+  "stage.small.why": "Being grown up goes by age, not by height.",
+  "stage.help": "Is she a grown-up? Tap one. Then tap the check mark.",
+  "stage.help.why": "Needing help does not change how old someone is. People of every age need help with something.",
+  "stage.grandpa": "Is he turning into a baby? Tap one. Then tap the check mark.",
+  "stage.grandpa.why": "He has a whole life behind him, and he wants to be spoken to like a grown-up.",
+  "stage.swim": "Can someone of that age still learn? Tap one. Then tap the check mark.",
+  "stage.swim.why": "It may take more time, but brains go on learning.",
+  "stage.twins": "Who is older? Tap one. Then tap the check mark.",
+  "stage.twins.why": "Size does not tell age.",
+  "stage.done": "What about his body now? Tap one. Then tap the check mark.",
+  "stage.done.why": "Hair, skin, muscles and much else go on changing. Only getting taller is over."
+ },
+ "tasks": {
+  "one-life": {
+   "title": "One life",
+   "about": "Your child puts steps of a life in order."
+  },
+  "ends-or-goes-on": {
+   "title": "Ends or goes on",
+   "about": "Your child tells what goes on for life from what ends."
+  },
+  "which-stage": {
+   "title": "Which stage",
+   "about": "Your child uses age, not looks or skills, to think about a stage."
+  },
+  "where-is-the-line": {
+   "title": "Where is the line",
+   "materials": "A long strip of paper and a pencil.",
+   "setup": "Write ages from 0 to 90 along the strip. Think about {two}.",
+   "say": "Say, \"Draw the line between them. Where exactly?\" Then ask someone else at home, or think of what a neighbor would say, and see if it is the same place. Ask, \"Why is it hard? What changes at that line, and what does not?\" One answer: {hint}. The change is slow, so people have to agree on a line.",
+   "watch": [
+    {
+     "see": "Says the line is something people agree on.",
+     "means": "Your child may see that stages are names, not switches.",
+     "next": "Ask, \"Why does a law need an exact age, when a body does not?\""
+    },
+    {
+     "see": "Puts it on a birthday and is quite sure.",
+     "means": "That is how the words often work.",
+     "next": "Ask, \"What is different one day before it?\""
+    },
+    {
+     "see": "Goes by size, or by who has a job.",
+     "means": "Your child uses another sign.",
+     "next": "Ask, \"Does that work for everyone you know?\""
+    },
+    {
+     "see": "Draws a wide band.",
+     "means": "That is a very good answer.",
+     "next": "Ask, \"Who might be in the middle of it?\""
+    }
+   ],
+   "safety": "Make no remark on how grown up your child or anybody else is.",
+   "values": {
+    "child and teenager": "being a child and being a teenager"
+   }
+  },
+  "ask-someone-older": {
+   "title": "Ask someone older",
+   "materials": "Paper and a pencil, and an older person who likes to talk: family, a neighbor or a friend, in person or by phone, with you there.",
+   "setup": "Your child makes three questions about {about}. Each one begins with how, what or why.",
+   "say": "Say, \"Ask, listen, and ask one more thing about the answer.\" After, ask, \"What stayed the same in this person all along? What changed? What surprised you?\"",
+   "watch": [
+    {
+     "see": "Asks a further question about the answer.",
+     "means": "Your child listens well.",
+     "next": "Ask, \"Which question got the best story?\""
+    },
+    {
+     "see": "Gets only yes and no.",
+     "means": "The questions begin with did or do.",
+     "next": "Turn one round: not \"Did you like school?\" but \"What was school like?\""
+    },
+    {
+     "see": "The person does not want to tell something.",
+     "means": "They have a right to that.",
+     "next": "Say thank you and ask about something else."
+    },
+    {
+     "see": "The talk turns to someone who has died.",
+     "means": "It comes up with older people.",
+     "next": "Stay near and let it be sad. There is no need to go on."
+    },
+    {
+     "see": "Nobody older is at hand.",
+     "means": "Families differ.",
+     "next": "Use a book or film about a life, or have your child ask you, since you are older too."
+    }
+   ],
+   "safety": "Choose someone you know, and stay beside your child. Keep private numbers, addresses and passwords out of the notes."
+  }
+ }
+}

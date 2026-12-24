@@ -1,0 +1,11 @@
+{
+ "id": "temperature-and-weather",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"The sun has been shining and warming the ground and air for several hours by afternoon\"",
+   "new": "    - \"The sun has been warming the ground for hours\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

@@ -1,0 +1,506 @@
+{
+ "topic": "computer-hardware-basics",
+ "understand": {
+  "three": "the processor works, the memory (RAM) holds what is in use now, the storage drive keeps",
+  "power": "memory empties without power; storage does not",
+  "size": "both are counted in gigabytes (GB), so people mix them up",
+  "slow": "slow has many causes: full memory, an old spinning drive, a slow processor, a slow network; look before you buy"
+ },
+ "can": {
+  "stay": {
+   "claim": "recognize",
+   "does": "says what is still there after a power cut"
+  },
+  "job": {
+   "claim": "recognize",
+   "does": "names the part from its job"
+  },
+  "need": {
+   "claim": "transfer",
+   "does": "chooses the part that would help, or none"
+  },
+  "model": {
+   "claim": "explain",
+   "does": "plays the parts with a tray and a box, and says why"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "finds the numbers of an own machine and says what they mean"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "memory-is-thought-to-keep": {
+   "looks": "says unsaved work is still there",
+   "suggests": "may think everything on the screen is already stored",
+   "next": "ask: when did it go to the drive?"
+  },
+  "drive-is-thought-to-empty": {
+   "looks": "says saved things are gone",
+   "suggests": "may think a power cut wipes the computer",
+   "next": "ask: are your photos there every morning?"
+  },
+  "mixes-memory-and-storage": {
+   "looks": "takes memory for storage, or the other way round",
+   "suggests": "both are called memory in daily talk, and both are counted in GB",
+   "next": "ask: is this about what is open now, or about what is kept?"
+  },
+  "faster-means-better": {
+   "looks": "chooses the strongest part",
+   "suggests": "may think a better part always helps",
+   "next": "ask: what is too slow or too small today?"
+  },
+  "another-part": {
+   "looks": "chooses a part with another job",
+   "suggests": "may not know the jobs well yet",
+   "next": "say what each part does, then read it again"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close in place or job",
+   "suggests": "may mix up two neighbors",
+   "next": "ask: does it work, hold for now, or keep?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this one yet",
+   "next": "go through the parts with a drawing"
+  }
+ },
+ "lines": {
+  "cut": "the power fails right now. is it still there afterwards? nothing here saves by itself, and there is no battery",
+  "cut.stay": "it was on the drive, and the drive keeps things without power",
+  "cut.gone": "it was only in memory, and memory empties when the power goes",
+  "job": "which part inside the computer does this?",
+  "job.why": "each part has its own job: work, hold for now, keep, cool, join, or give power",
+  "need.photos": "what does this computer need?",
+  "need.photos.why": "storage is the place where files are kept",
+  "need.tabs": "what would help most, if closing tabs is no choice?",
+  "need.tabs.why": "memory holds what is open now; when it is full, the computer uses the slower drive to help out",
+  "need.video": "which part is holding it back?",
+  "need.video.why": "a meter at 100 percent all the time shows the part that has no time to spare",
+  "need.hour": "which part is worn?",
+  "need.hour.why": "the battery gives the power when there is no plug",
+  "need.letters": "what does she need?",
+  "need.letters.why": "a part helps only where the old one holds you back",
+  "need.tag256": "what does the 256 GB tell you?",
+  "need.tag256.why": "storage counts what stays there when the power is off",
+  "need.tag8": "what does the 8 GB tell you?",
+  "need.tag8.why": "memory is the room for what is in use now",
+  "need.closed": "is there more room on the disk for photos now?",
+  "need.closed.why": "closing a program takes it out of memory; the program itself stays on the drive",
+  "need.click": "what should come first?",
+  "need.click.why": "a drive that fails can take the files with it, so a copy comes before anything else"
+ },
+ "tasks": [
+  {
+   "id": "after-the-power-cut",
+   "can": "stay",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "cut",
+    "groups": {
+     "stay": "still there",
+     "gone": "gone"
+    },
+    "items": [
+     {
+      "t": "a photo you saved last week",
+      "g": "stay",
+      "e": {
+       "gone": "drive-is-thought-to-empty"
+      }
+     },
+     {
+      "t": "a program you installed",
+      "g": "stay",
+      "e": {
+       "gone": "drive-is-thought-to-empty"
+      }
+     },
+     {
+      "t": "a letter you saved and closed",
+      "g": "stay",
+      "e": {
+       "gone": "drive-is-thought-to-empty"
+      }
+     },
+     {
+      "t": "a song you downloaded",
+      "g": "stay",
+      "e": {
+       "gone": "drive-is-thought-to-empty"
+      }
+     },
+     {
+      "t": "the system that starts the computer",
+      "g": "stay",
+      "e": {
+       "gone": "drive-is-thought-to-empty"
+      }
+     },
+     {
+      "t": "a page you saved one minute ago",
+      "g": "stay",
+      "e": {
+       "gone": "drive-is-thought-to-empty"
+      }
+     },
+     {
+      "t": "a sentence typed after the last save",
+      "g": "gone",
+      "e": {
+       "stay": "memory-is-thought-to-keep"
+      }
+     },
+     {
+      "t": "a drawing you never saved",
+      "g": "gone",
+      "e": {
+       "stay": "memory-is-thought-to-keep"
+      }
+     },
+     {
+      "t": "a word you copied but did not paste",
+      "g": "gone",
+      "e": {
+       "stay": "memory-is-thought-to-keep"
+      }
+     },
+     {
+      "t": "a sum typed into the calculator",
+      "g": "gone",
+      "e": {
+       "stay": "memory-is-thought-to-keep"
+      }
+     },
+     {
+      "t": "a letter with no name yet, never saved",
+      "g": "gone",
+      "e": {
+       "stay": "memory-is-thought-to-keep"
+      }
+     },
+     {
+      "t": "a color changed since the last save",
+      "g": "gone",
+      "e": {
+       "stay": "memory-is-thought-to-keep"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-does-this-job",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "matchUp",
+   "params": {
+    "ask": "job",
+    "pairs": [
+     {
+      "q": "Carries out the steps of every program",
+      "a": "the processor",
+      "near": [
+       "the memory (RAM)",
+       "the graphics chip"
+      ]
+     },
+     {
+      "q": "Holds what is open now, and empties without power",
+      "a": "the memory (RAM)",
+      "near": [
+       "the storage drive",
+       "the processor"
+      ]
+     },
+     {
+      "q": "Keeps your files while the computer is off",
+      "a": "the storage drive",
+      "near": [
+       "the memory (RAM)",
+       "the battery"
+      ]
+     },
+     {
+      "q": "Works out the picture for the screen",
+      "a": "the graphics chip",
+      "near": [
+       "the processor"
+      ]
+     },
+     {
+      "q": "Lets a laptop run far from the wall",
+      "a": "the battery",
+      "near": [
+       "the power supply"
+      ]
+     },
+     {
+      "q": "Turns power from the wall into what the parts can use",
+      "a": "the power supply",
+      "near": [
+       "the battery"
+      ]
+     },
+     {
+      "q": "Is the board that joins all the parts",
+      "a": "the motherboard",
+      "near": [
+       "the processor"
+      ]
+     },
+     {
+      "q": "Blows warm air out of the case",
+      "a": "the fan",
+      "near": [
+       "the power supply"
+      ]
+     },
+     {
+      "q": "Talks to the network without a cable",
+      "a": "the Wi-Fi chip",
+      "near": [
+       "the motherboard"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-would-help",
+   "can": "need",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "need",
+    "items": [
+     {
+      "id": "photos",
+      "show": "Sam cannot save new photos. A message says the disk is full.",
+      "a": "more storage",
+      "no": {
+       "more memory (RAM)": "mixes-memory-and-storage",
+       "a faster processor": "faster-means-better"
+      }
+     },
+     {
+      "id": "tabs",
+      "show": "With three tabs open it runs well. With forty, everything crawls. Close thirty, and it is quick again.",
+      "a": "more memory (RAM)",
+      "no": {
+       "a much larger storage drive": "mixes-memory-and-storage",
+       "a new monitor": "another-part"
+      }
+     },
+     {
+      "id": "video",
+      "show": "Turning a long film into one file takes hours. The meter for calculating stays at 100 percent.",
+      "a": "the processor",
+      "no": {
+       "the storage drive": "another-part",
+       "the monitor": "another-part"
+      }
+     },
+     {
+      "id": "hour",
+      "show": "The laptop works well at the desk. Away from the wall it lasts twenty minutes.",
+      "a": "the battery",
+      "no": {
+       "the processor": "another-part",
+       "the memory (RAM)": "another-part"
+      }
+     },
+     {
+      "id": "letters",
+      "show": "Ana writes email and reads the news. Her laptop does both well and still gets updates. A shop offers a top model.",
+      "a": "nothing new for now",
+      "no": {
+       "the fastest processor on the shelf": "faster-means-better",
+       "twice as much storage": "faster-means-better"
+      }
+     },
+     {
+      "id": "tag256",
+      "show": "The tag says: 8 GB memory, 256 GB storage.",
+      "a": "how much it can keep",
+      "no": {
+       "how much it can have open at once": "mixes-memory-and-storage",
+       "how fast it can calculate": "another-part"
+      }
+     },
+     {
+      "id": "tag8",
+      "show": "The tag says: 8 GB memory, 256 GB storage.",
+      "a": "how much room it has for open programs",
+      "no": {
+       "how many photos you can keep on this computer": "mixes-memory-and-storage",
+       "how many programs you are allowed to install": "mixes-memory-and-storage"
+      }
+     },
+     {
+      "id": "closed",
+      "show": "The disk is full. Rosa closes all her programs, but saves and deletes nothing.",
+      "a": "no, closing frees memory, not storage",
+      "no": {
+       "yes, closed programs leave the disk": "mixes-memory-and-storage",
+       "yes, but only until she opens them again": "mixes-memory-and-storage"
+      }
+     },
+     {
+      "id": "click",
+      "show": "The storage drive has begun to click, and files open with errors.",
+      "a": "copy the files elsewhere",
+      "no": {
+       "delete some photos to make more room": "another-part",
+       "add more memory to the computer": "mixes-memory-and-storage"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "desk-and-drawer",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "you save the sheet you are working on",
+      "answer": "a copy goes into the box; the sheet stays on the tray, since it is still open"
+     },
+     {
+      "event": "the power fails: tip the tray empty",
+      "answer": "what was only on the tray is gone; what is in the box is still there"
+     },
+     {
+      "event": "the tray is full and you open one more",
+      "answer": "something must wait in the box and be fetched again, which takes longer"
+     },
+     {
+      "event": "you close one program: take its sheet off the tray",
+      "answer": "the tray has room again; the box is as full as before"
+     }
+    ]
+   },
+   "materials": "a small tray or a place mat that holds three sheets | a box | six sheets of paper | pencil",
+   "setup": "the tray is the memory: it holds what is open now | the box is the storage drive: it keeps things | learner is the processor and does the work | write a word on three sheets, put copies of two of them in the box, lay the three on the tray",
+   "ask": "now this happens: {event} | ask first: what is on the tray, and what is in the box, afterwards? | do it, then compare | answer: {answer} | ask: when did something like this happen on a real computer?",
+   "watch": [
+    {
+     "see": "says what stays and why",
+     "means": "may see that memory holds and storage keeps",
+     "next": "ask: why not make the tray as big as the box?"
+    },
+    {
+     "see": "moves the sheet into the box when saving",
+     "means": "a natural picture, since we say \"move\"",
+     "next": "ask: can you still see your letter after you press Save?"
+    },
+    {
+     "see": "says a real program saved it by itself",
+     "means": "right: many programs now do that",
+     "next": "say: then the program put a copy in the box for you, every few moments"
+    },
+    {
+     "see": "asks where the internet is",
+     "means": "a good question",
+     "next": "say: online files lie in a box in another building"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "read-your-own-tag",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dev": "a Windows computer",
+      "path": "Start, Settings, System, then About for the memory (RAM) and Storage for the drive"
+     },
+     {
+      "dev": "a Mac",
+      "path": "the Apple menu at the top left, About This Mac for the memory; System Settings, General, Storage for the drive"
+     },
+     {
+      "dev": "a Chromebook",
+      "path": "in the Launcher, search for Diagnostics to see the memory; for the drive, Settings, System preferences, Storage management"
+     },
+     {
+      "dev": "an iPhone or an iPad",
+      "path": "Settings, General, then the line that ends in Storage; the memory is not shown"
+     },
+     {
+      "dev": "a shop page or a paper advertisement for any computer",
+      "path": "the lines called memory or RAM, and storage, SSD or drive"
+     }
+    ]
+   },
+   "materials": "{dev} | paper and pencil",
+   "setup": "look only, change nothing | find it here: {path} | names can differ a little between versions",
+   "ask": "learner writes down the numbers that are shown for memory and for storage | ask: which one is for open things, which one is for kept things? | ask: how full is the storage? | ask: what do you use the machine for, and is any of it slow? | only then: would another part help, or not?",
+   "watch": [
+    {
+     "see": "says what each number is for",
+     "means": "may tell the two apart in real life",
+     "next": "ask: which number would you look at first for a person with many films?"
+    },
+    {
+     "see": "takes the bigger number for the faster computer",
+     "means": "a common mix-up",
+     "next": "ask: does a bigger cupboard make you work faster?"
+    },
+    {
+     "see": "finds only one number",
+     "means": "a phone or a tablet often shows only storage",
+     "next": "that is fine; say which one it is"
+    },
+    {
+     "see": "wants to buy something at once",
+     "means": "advertisements work like that",
+     "next": "ask: what is too slow or too small today?"
+    }
+   ],
+   "safety": "look only; do not press buttons that delete or reset | do not open any machine: a damaged battery can burn, and a power supply can hold a dangerous charge | repairs inside are for a trained person"
+  }
+ ],
+ "left_out": {
+  "names of the outside parts": "computer-parts-identification",
+  "how much faster one drive is than another": "it depends on the drive and the job",
+  "opening a machine to look": "not safe for a beginner"
+ },
+ "sources": [
+  "https://support.microsoft.com/windows/b3b3ef5b-5953-fb6a-2528-4bbed82fba96 (summary only)",
+  "https://www.ifixit.com/Info/Device_Safety",
+  "https://speedcurve.com/blog/javascript-dominates-browser-cpu/ (summary only)"
+ ]
+}

@@ -19,57 +19,66 @@ status: draft
 # Kindness and Compassion
 
 ## Core Idea
-Kindness is choosing to act in ways that help or comfort others, even when no one is watching. Compassion goes a step further — it is feeling moved by someone's suffering and wanting to do something about it. Both are skills you practice, not personality traits you are born with. Small acts of kindness have a ripple effect that makes the whole community feel better.
+Kindness is doing something that helps or comforts somebody, seen or unseen. Compassion is noticing that somebody has it hard, and wanting to help. Both can be practiced. Kind help fits the other person: ask, look and listen. You may be kind and still say no. Being kind never means putting up with somebody who hurts you.
 
 ## How It's Best Learned
-Create random acts of kindness challenges where children do something kind each day and share what happened. Discuss the difference between being nice (following rules) and being kind (genuinely caring). Keep a kindness journal to notice and reflect on kind moments throughout the week.
+1. With stories, ask who needs what. Sometimes help is a hand, sometimes a question, sometimes waiting.
+2. Practice asking "Shall I help?" and taking a no.
+3. Practice a kind no: short, friendly, clear, and the same the second time. This is for people who mean well. To somebody who hurts, scares or touches you in a way you do not want, a no need not be kind or short: shout, go, tell a grown-up, then the next one if the first does not help.
+4. Talk about where kindness ends. Nobody has to be nice to somebody who hurts them. They may go and tell a grown-up, and tell again if nobody listens.
+5. If your child likes, they can do one kind thing in their own way. It need not be told, and being kind to yourself counts too.
+
+In one study, children of 9 to 11 did three kind things on one day a week for four weeks. They were happier, and so were children who only visited nice places. Classmates liked the kind group a bit more.
+
+Use no stars and keep no list of who was kind. If your child is stuck, ask, "How could we find out what they would like?"
 
 ## Common Misconceptions
-- Thinking kindness means letting people take advantage of you; being kind does not mean you cannot have boundaries.
-- Believing kindness only counts if other people see it; kindness is about intention, not audience.
-- Assuming that being compassionate means you have to fix everyone's problems; sometimes compassion means just being present and listening.
+- Your child thinks kind means always saying yes. Show that a kind no is possible.
+- Your child thinks they have to be kind to somebody who hurts them, and then it will stop. Say that this is not their job. They can go, and tell a grown-up.
+- Your child thinks what they like helps everybody. Have your child ask first.
+- Your child thinks help is always welcome. Say that some want to do it alone.
+- Your child thinks they have to fix the trouble. Say that listening is often enough.
+- Your child thinks it counts only when somebody sees it. Say that it does not need to be seen.
 
 ## Questions
 
 ```yaml
-- question: "What is the difference between kindness and pity?"
+- question: "Omar uses a wheelchair and rolls to the door. What is a kind first step?"
   type: multiple-choice
-  options: ["There is no difference", "Kindness is respecting someone and genuinely caring; pity is looking down on them", "Pity is better because it shows you feel sorry for them", "Kindness only happens when someone asks"]
+  options: ["Push his chair without a word", "Ask whether he wants a hand", "Say loudly: poor you!", "Look away until he is through"]
   answer: 1
-  explanation: "Kindness comes from genuine care and respect. Pity means you are looking down on someone or feeling superior. Real kindness treats people as equals deserving of respect."
+  explanation: "Asking treats Omar as somebody who decides for himself. Pushing decides for him, saying poor you makes him small, and looking away leaves him out."
 
-- question: "You should only be kind to people who are kind to you."
+- question: "Sam has pushed you every day this week. Somebody says: just be extra kind to him. True or false: that is what you have to do."
   type: true-false
   answer: false
-  explanation: "Being kind to everyone is a choice you make, not something dependent on how others treat you. Sometimes kindness to someone who is not kind is what they need most."
+  explanation: "You never have to be nice to somebody who hurts you, or wait until it stops. Go away from it and tell a grown-up you trust, and tell another one if nobody listens. The grown-ups also find out why Sam does it. With somebody who was just grumpy once, a kind word can be a good idea, if you want to."
 
 - question: "True or false: Acts of kindness have to be big and noticeable to matter."
   type: true-false
   answer: false
-  explanation: "Small acts of kindness matter just as much. Noticing someone is sad, sitting with someone alone, or remembering someone's name — these quiet acts of kindness are powerful."
+  explanation: "Small things count too: noticing that somebody is sad, sitting with somebody who is alone, or remembering a name."
 
-- question: "What is an example of showing compassion to someone who is struggling?"
+- question: "Finn's cat has died. He begins to tell you about it. What helps most people in such a moment?"
   type: multiple-choice
-  options: ["Telling them they should not feel sad", "Listening and helping them feel less alone", "Giving them advice on how to fix it immediately", "Avoiding them because their sadness makes you uncomfortable"]
+  options: ["Hearing: only a cat", "Somebody who listens", "A new pet right away", "Not a word from you"]
   answer: 1
-  explanation: "Compassion means understanding someone's pain and being present with them. Sometimes people need someone to listen more than they need advice."
+  explanation: "Nothing can be repaired here, and it helps not to be alone. Some would rather be quiet or play, so ask: do you want to tell me about it?"
 
-- question: "Describe a time you were kind to someone or someone was kind to you. How did it feel?"
+- question: "Little Ben is fighting with his zipper and says: I can do it! What is kind here, and why?"
   type: short-answer
-  answer: "A new kid sat alone at lunch and I asked her to sit with me. She looked so happy. It felt good to help someone feel included."
-  explanation: "A good answer shows understanding that kindness benefits both the giver and receiver, and demonstrates awareness of what another person might be feeling."
+  answer: "Wait and stay near, because he wants to do it himself. Help if he asks."
+  explanation: "A good answer looks at what Ben wants. Help that nobody wants is not much help."
 ```
 
 ## Explainer
 
-**Kindness and compassion** are powers that make the world better and make people feel less alone. Kindness is the action — helping, being gentle, being considerate. Compassion is the feeling underneath — genuinely understanding and caring about someone's experience.
+**Kindness** is what you do: help, comfort, include. **Compassion** is noticing that somebody has a hard time, and caring. A small thing can make a day easier.
 
-When you are kind to someone, you are saying without words 'You matter. I see you. I care about how you feel.' This is incredibly powerful, especially for people who are struggling or feeling alone. A kind word at the right moment can change someone's whole day.
+Some kind things are big, and many are small: remembering a name, noticing that somebody is sad, asking somebody to join in, listening. Ask first: "Shall I help?" What you would like may not be what the other one likes. If somebody is being hurt, do not step in between. Get a grown-up, and the next one if the first does not help. Stay with the person afterward if you can.
 
-**Kindness comes in many forms**. Some acts are big — standing up for someone who is being treated unfairly, or sharing something important with someone in need. But many acts of kindness are small — remembering someone's name, noticing when someone is sad, including someone who is alone, or listening without trying to fix everything. These small acts are just as powerful.
+You need not be seen or praised for being kind. It is all right to be glad when somebody says thanks. **You may also say no**: you do not have to give away what you need, or do what feels wrong to you. Kindness is something you give. Nobody can demand it from you. You never have to be kind to somebody who hurts or scares you, or touches you when you do not want it. Go, tell a grown-up, and tell the next one if nobody listens.
 
-One important part of kindness is **being kind without expecting anything in return**. You do not do it to be seen or praised. You do it because someone needs it and because it is the right thing to do. This is what makes real kindness special.
+You need not have had the same trouble to care about it. You can ask and listen. You need not fix it, and you may get a grown-up when it is too big for you.
 
-**Compassion** means understanding what someone is going through and caring about their experience. It does not mean you have to have been through exactly what they are going through. You can have compassion for someone's sadness even if you are usually happy. You can care about someone's fear even if you are usually brave. Compassion is about connection.
-
-When you practice kindness and compassion, something beautiful happens: people feel safer around you. They know you are someone who understands, who cares, and who will not judge them. That kind of trust and connection is one of the greatest gifts you can give another person. And the world needs more people like that.
+Many people like to be near somebody who listens and asks. It does not always come back, and that is not because you did it wrong. Be kind to yourself too: rest, ask for help, and talk to yourself as you would to a friend.

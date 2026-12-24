@@ -1,0 +1,635 @@
+{
+ "topic": "first-aid-basics",
+ "understand": {
+  "order": "get safe yourself | get a grown-up | no grown-up there: call the emergency number",
+  "safe": "a helper who gets hurt cannot help: stay out of traffic, deep water, smoke, and off anyone touching electricity",
+  "simple": "burn: cool running water, aim for 20 minutes, no ice, butter or cream | cut: clean cloth, press | nosebleed: lean forward, pinch the soft part, 10 minutes",
+  "choking": "cannot talk, cough or breathe: grown-up and emergency call now | can cough and talk: let them cough, stay, call a grown-up",
+  "not-child": "back blows, pushes on the belly, CPR, medicine: for a trained grown-up; no child practices them on a person"
+ },
+ "can": {
+  "first": {
+   "claim": "transfer",
+   "does": "picks what comes first in a scene"
+  },
+  "call": {
+   "claim": "recognize",
+   "does": "tells an emergency from a small hurt"
+  },
+  "phone": {
+   "claim": "produce",
+   "does": "makes a clear pretend emergency call"
+  },
+  "myth": {
+   "claim": "explain",
+   "does": "says why an old piece of advice does harm"
+  },
+  "toy": {
+   "claim": "produce",
+   "does": "does the simple steps on a toy and says when a grown-up is needed"
+  },
+  "look": {
+   "claim": "explain",
+   "does": "spots what could hurt the helper"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and ask what it does or where it belongs"
+  },
+  "runs-into-danger": {
+   "looks": "goes in, or touches, without thinking of own safety",
+   "suggests": "may think helping means being fast and brave",
+   "next": "say: a helper who gets hurt needs help too; how can you help from here?"
+  },
+  "old-home-remedy": {
+   "looks": "chooses ice, butter, tipping the head back or another old remedy",
+   "suggests": "has probably heard it from someone",
+   "next": "say what it does: ice and butter can make a burn worse; blood runs down the throat when the head is back"
+  },
+  "waits-too-long": {
+   "looks": "waits, or lets the person sleep",
+   "suggests": "may not know that some things get worse fast",
+   "next": "say: you never have to be sure before you get help"
+  },
+  "does-too-much": {
+   "looks": "puts something in the mouth, pulls or pushes",
+   "suggests": "may want to do what is seen on TV",
+   "next": "say: your job is to bring help and stay near"
+  },
+  "touches-blood": {
+   "looks": "uses a bare hand on somebody else's blood",
+   "suggests": "may not know that blood can carry germs",
+   "next": "practice handing over a clean cloth"
+  },
+  "calls-for-small-things": {
+   "looks": "calls the emergency number for a small hurt",
+   "suggests": "would rather be safe; that is not a bad fault",
+   "next": "say: if you are ever unsure, calling is right; this one a grown-up can handle"
+  },
+  "misses-the-danger": {
+   "looks": "would only tell someone, where a call is needed",
+   "suggests": "may know who to tell and not yet how fast it must go",
+   "next": "ask: can this person breathe, wake up and talk?"
+  }
+ },
+ "lines": {
+  "call-or-tell": "what does this need?",
+  "call-or-tell.call": "a life may be in danger, so the emergency number is called at once | a grown-up calls if one is there; if not, you do",
+  "call-or-tell.tell": "nobody is in danger here | a grown-up can help without an emergency call; if it gets worse, that changes",
+  "first.road": "what do you do?",
+  "first.road.why": "a car can hit you too | shout for a grown-up; if none comes, call the emergency number",
+  "first.burn": "what helps the burn?",
+  "first.burn.why": "cool running water takes the heat out of the skin | ice and butter can make a burn worse",
+  "first.minute": "what now?",
+  "first.minute.why": "the skin stays hot inside for longer than you think | aim for 20 minutes",
+  "first.nose": "how do you sit?",
+  "first.nose.why": "leaning forward lets the blood come out, not run down the throat | pinch the soft part for ten minutes and get a grown-up",
+  "first.choke": "what do you do?",
+  "first.choke.why": "something is blocking his air | a grown-up has to help this second, and someone calls the emergency number | no grown-up there: you call",
+  "first.cough": "what do you do?",
+  "first.cough.why": "a strong cough is the best way to bring it up | stay with her | if she can no longer cough, talk or breathe: emergency number",
+  "first.asleep": "what do you do?",
+  "first.asleep.why": "someone who cannot be woken is in danger | the person on the phone tells you what to do next",
+  "first.wire": "what do you do?",
+  "first.wire.why": "electricity can go through him into you | stay back and call",
+  "first.pills": "what do you do?",
+  "first.pills.why": "some medicines harm slowly, so looking fine proves nothing | the grown-up calls Poison Help at once | alone with him: you call the emergency number",
+  "first.knee": "how can you help?",
+  "first.knee.why": "pressing slows the bleeding | when she holds the cloth herself, you do not touch her blood",
+  "first.pond": "what do you do?",
+  "first.pond.why": "someone who is afraid can pull you under | stay well back from the edge | shout for a grown-up and call the emergency number | throw something that floats only if you can do it from there",
+  "call-or-tell.roof": "nobody is in danger as long as nobody climbs | a grown-up decides how to get it down"
+ },
+ "tasks": [
+  {
+   "id": "what-comes-first",
+   "can": "first",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "askAbout",
+   "params": {
+    "ask": "first",
+    "items": [
+     {
+      "id": "road",
+      "show": "A friend falls off a bike and lies in the road. Cars are coming.",
+      "a": "Stay off the road, shout for help",
+      "no": {
+       "Run out and pull him to the side": "runs-into-danger",
+       "Wait there until he gets up alone": "waits-too-long"
+      }
+     },
+     {
+      "id": "burn",
+      "show": "You touched a hot pan. A grown-up is on the way.",
+      "a": "Cool running water",
+      "no": {
+       "Ice": "old-home-remedy",
+       "Butter from the fridge": "old-home-remedy"
+      }
+     },
+     {
+      "id": "minute",
+      "show": "A burned finger has been under cool water for one minute. It hurts less.",
+      "a": "Keep it under the water",
+      "no": {
+       "Stop, because it is getting better": "waits-too-long",
+       "Change to ice": "old-home-remedy"
+      }
+     },
+     {
+      "id": "nose",
+      "show": "Your nose begins to bleed.",
+      "a": "Leaning forward, nose pinched",
+      "no": {
+       "Head tipped back, nose up in the air": "old-home-remedy",
+       "Lying flat in bed": "old-home-remedy"
+      }
+     },
+     {
+      "id": "choke",
+      "show": "At lunch, Sam cannot talk, cough or breathe.",
+      "a": "Shout for a grown-up now",
+      "no": {
+       "Give him a drink": "does-too-much",
+       "Wait and see whether it passes": "waits-too-long"
+      }
+     },
+     {
+      "id": "cough",
+      "show": "A bit of apple went down the wrong way. Rosa coughs loudly and can talk.",
+      "a": "Let her cough, get a grown-up",
+      "no": {
+       "Give her bread to push it down": "does-too-much",
+       "Reach into her mouth for the bit": "does-too-much"
+      }
+     },
+     {
+      "id": "asleep",
+      "show": "Your grandpa lies on the floor and does not answer when you shout. You are alone with him.",
+      "a": "Call the emergency number",
+      "no": {
+       "Let him sleep": "waits-too-long",
+       "Pour a cup of water on his face": "does-too-much"
+      }
+     },
+     {
+      "id": "wire",
+      "show": "A man lies on the floor. His hand is still on a broken wire.",
+      "a": "Do not touch him, call for help",
+      "no": {
+       "Pull him away from the wire quickly": "runs-into-danger",
+       "Push the wire away with your foot": "runs-into-danger"
+      }
+     },
+     {
+      "id": "pills",
+      "show": "Your little brother sits beside an open pill bottle. He looks fine.",
+      "a": "Tell a grown-up at once",
+      "no": {
+       "Watch him until he feels ill": "waits-too-long",
+       "Make him throw up": "does-too-much"
+      }
+     },
+     {
+      "id": "knee",
+      "show": "A friend's knee is bleeding a little.",
+      "a": "Hand her a clean cloth to press",
+      "no": {
+       "Wipe the blood off with your hand": "touches-blood",
+       "Tell her to leave it and keep playing": "waits-too-long"
+      }
+     },
+     {
+      "id": "pond",
+      "show": "A child is in trouble in deep water.",
+      "a": "Stay back, shout and call for help",
+      "no": {
+       "Jump in and swim out to her right away": "runs-into-danger",
+       "Run home and tell someone about it later": "waits-too-long"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "call-or-tell",
+   "can": "call",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "call-or-tell",
+    "groups": {
+     "call": "emergency call now",
+     "tell": "a grown-up, no emergency call"
+    },
+    "items": [
+     {
+      "t": "your uncle cannot be woken up",
+      "g": "call",
+      "e": {
+       "tell": "misses-the-danger"
+      }
+     },
+     {
+      "t": "a neighbor struggles for every breath",
+      "g": "call",
+      "e": {
+       "tell": "misses-the-danger"
+      }
+     },
+     {
+      "t": "flames are coming out of a window",
+      "g": "call",
+      "e": {
+       "tell": "misses-the-danger"
+      }
+     },
+     {
+      "t": "blood keeps coming fast through the cloth",
+      "g": "call",
+      "e": {
+       "tell": "misses-the-danger"
+      }
+     },
+     {
+      "t": "a boy is choking and cannot speak",
+      "g": "call",
+      "e": {
+       "tell": "misses-the-danger"
+      }
+     },
+     {
+      "t": "a face swells up after a sting, and breathing is hard",
+      "g": "call",
+      "e": {
+       "tell": "misses-the-danger"
+      }
+     },
+     {
+      "t": "a woman has been hit by a car",
+      "g": "call",
+      "e": {
+       "tell": "misses-the-danger"
+      }
+     },
+     {
+      "t": "a small scrape on a knee",
+      "g": "tell",
+      "e": {
+       "call": "calls-for-small-things"
+      }
+     },
+     {
+      "t": "a splinter in a finger",
+      "g": "tell",
+      "e": {
+       "call": "calls-for-small-things"
+      }
+     },
+     {
+      "t": "a mosquito bite that itches",
+      "g": "tell",
+      "e": {
+       "call": "calls-for-small-things"
+      }
+     },
+     {
+      "t": "a nosebleed that stopped after ten minutes",
+      "g": "tell",
+      "e": {
+       "call": "calls-for-small-things"
+      }
+     },
+     {
+      "t": "a lost shoe",
+      "g": "tell",
+      "e": {
+       "call": "calls-for-small-things"
+      }
+     },
+     {
+      "t": "a paper cut that has stopped bleeding",
+      "g": "tell",
+      "e": {
+       "call": "calls-for-small-things"
+      }
+     },
+     {
+      "t": "a toy stuck on a roof",
+      "g": "tell",
+      "e": {
+       "call": "calls-for-small-things"
+      },
+      "w": "roof"
+     },
+     {
+      "t": "a girl hit her head hard and is now confused",
+      "g": "call",
+      "e": {
+       "tell": "misses-the-danger"
+      }
+     },
+     {
+      "t": "a man has passed out in the heat",
+      "g": "call",
+      "e": {
+       "tell": "misses-the-danger"
+      }
+     },
+     {
+      "t": "a hand was burned by electricity",
+      "g": "call",
+      "e": {
+       "tell": "misses-the-danger"
+      }
+     },
+     {
+      "t": "a blister from new shoes",
+      "g": "tell",
+      "e": {
+       "call": "calls-for-small-things"
+      }
+     },
+     {
+      "t": "a bump on the elbow that hurts a little",
+      "g": "tell",
+      "e": {
+       "call": "calls-for-small-things"
+      }
+     },
+     {
+      "t": "a button has come off a coat",
+      "g": "tell",
+      "e": {
+       "call": "calls-for-small-things"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-pretend-call",
+   "can": "phone",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "scene": "a grown-up has fallen down and does not answer"
+     },
+     {
+      "scene": "there is smoke in the kitchen and everyone is outside already"
+     },
+     {
+      "scene": "a friend was stung and can hardly breathe"
+     },
+     {
+      "scene": "someone is bleeding a lot from the leg"
+     }
+    ]
+   },
+   "materials": "a block or a piece of card as a phone, never a real one | paper with your address and your emergency number on it",
+   "setup": "you are the person who answers emergency calls | tell the scene: {scene}, and you are the only one who can call",
+   "ask": "say: emergency, what has happened? | then: where are you? who is hurt? can they talk to you? | then: stay with me, do not hang up | child answers in own words | after: what would you do if you did not know the address? some answers: a street sign, a shop name, a letter with the address on it",
+   "watch": [
+    {
+     "see": "says where, what happened and who, and stays on the line",
+     "means": "may be able to do it",
+     "next": "ask it in a new order, or speak faster"
+    },
+    {
+     "see": "does not know the address",
+     "means": "very common",
+     "next": "write it by the door together and say it once a day for a week"
+    },
+    {
+     "see": "hangs up after telling",
+     "means": "thinks the job is done",
+     "next": "say: the person on the phone tells you how to help until someone comes"
+    },
+    {
+     "see": "is afraid of getting it wrong",
+     "means": "it is a big thing",
+     "next": "say: nobody is angry at a real call for help, even if it turns out small"
+    },
+    {
+     "see": "makes it silly",
+     "means": "it is a game after all",
+     "next": "laugh, then say: a real call as a joke can keep help from someone else"
+    }
+   ],
+   "safety": "pretend phone only, no real call for practice | emergency number: 911 in the US, 112 across the EU, 999 in the UK; elsewhere look it up and write it down | phones differ: show child how yours makes an emergency call when it is locked, without calling"
+  },
+  {
+   "id": "old-advice",
+   "can": "myth",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "advice": "Put butter on a burn",
+      "answer": "no: butter keeps the heat in and can make it worse; cool running water, aim for 20 minutes"
+     },
+     {
+      "advice": "Put ice on a burn, colder is better",
+      "answer": "no: ice can hurt the skin more; cool running water is enough"
+     },
+     {
+      "advice": "Tip your head back when your nose bleeds",
+      "answer": "no: the blood runs down the throat and can make you throw up; lean forward and pinch the soft part for ten minutes"
+     },
+     {
+      "advice": "If he swallowed something bad, make him throw up",
+      "answer": "no: it can burn a second time on the way up; tell a grown-up, who calls Poison Help at once, 1-800-222-1222 in the US, or the emergency number if he collapses, has a seizure, struggles to breathe or cannot be woken"
+     },
+     {
+      "advice": "He bumped his head hard, but he can sleep it off",
+      "answer": "no: he stops playing and a grown-up is told at once; very sleepy, hard to wake, confused, throwing up again and again, or a headache that gets worse are some of the signs that mean: call the emergency number"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: a neighbor tells you: \"{advice}\"",
+   "ask": "ask: what would you answer, politely? why would you not do it? | answer: {answer} | then: how could we check who is right? one answer: the page of a health service or the Red Cross, not the neighbor and not me",
+   "watch": [
+    {
+     "see": "says what to do and why the old way harms",
+     "means": "may understand it, not only know a rule",
+     "next": "ask: how would you tell a younger child?"
+    },
+    {
+     "see": "knows the rule but no reason",
+     "means": "a useful start",
+     "next": "say the reason once, then let child say it back in own words"
+    },
+    {
+     "see": "trusts the neighbor",
+     "means": "grown-ups often pass this on",
+     "next": "say: kind people can be wrong; that is why we look it up"
+    },
+    {
+     "see": "has seen it done at home",
+     "means": "likely",
+     "next": "say: many of us learned it that way, and we know more now"
+    }
+   ],
+   "safety": "Talk only: nothing is tried out. For a real burn: Get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in. Outside the US, use your own emergency number."
+  },
+  {
+   "id": "toy-patient",
+   "can": "toy",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "hurt": "a small scrape with dirt in it",
+      "things": "tap water, a clean cloth, a sticky bandage",
+      "steps": "wash own hands, rinse the scrape under clean water, pat dry, cover it"
+     },
+     {
+      "hurt": "touched a hot stove with its paw",
+      "things": "a tap or a plastic jug of cool water over a basin, a timer",
+      "steps": "away from the stove, call a grown-up, cool running water, aim for 20 minutes, no ice, no butter; a doctor or nurse is asked"
+     },
+     {
+      "hurt": "a cut that keeps bleeding",
+      "things": "two clean cloths",
+      "steps": "shout for a grown-up, press a clean cloth on it and keep pressing; if it soaks through, put the second on top and leave the first; if blood comes fast or does not stop, the emergency number is called"
+     }
+    ]
+   },
+   "materials": "a washable toy | {things}",
+   "setup": "the toy has {hurt} | child is the helper and talks all the time: now I do this, because ...",
+   "ask": "say: help your patient | what do you do first? what next? | when would you fetch a grown-up? | answer: {steps} | a grown-up is told every time, also for small things",
+   "watch": [
+    {
+     "see": "washes own hands or gets a clean cloth before touching",
+     "means": "may know that germs matter in a wound",
+     "next": "ask: what are we keeping out?"
+    },
+    {
+     "see": "begins with the bandage",
+     "means": "that is the fun part",
+     "next": "ask: what is under it? what if there is dirt?"
+    },
+    {
+     "see": "gives up the cooling after a few seconds",
+     "means": "20 minutes feel endless",
+     "next": "set a timer and find out what one could do meanwhile: sing, tell a story, call someone"
+    },
+    {
+     "see": "wants to do it on a person",
+     "means": "keen to help",
+     "next": "say: hands and arms may play patient for a cloth or a bandage; no pushing on the belly, no blowing into mouths, nothing round a neck"
+    }
+   ],
+   "safety": "on a toy only | cool tap water, never hot; stay beside child at the tub or sink, empty it after, wipe wet floors | bandages and strips are not for necks or faces | things go away from a child under 3 or one who mouths things"
+  },
+  {
+   "id": "is-it-safe-for-me",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "scene": "someone has fallen off a jetty into deep water",
+      "danger": "the water, and a frightened person who holds on to you",
+      "help": "shout for a grown-up, call the emergency number, stay out of the water and well back from the edge, and throw something that floats only if you can do it from there"
+     },
+     {
+      "scene": "a ball lies in the road and a small child runs after it",
+      "danger": "the cars",
+      "help": "stay on the sidewalk, shout stop as loudly as you can, get a grown-up"
+     },
+     {
+      "scene": "smoke is coming out from under a door",
+      "danger": "smoke and fire behind the door",
+      "help": "leave the door shut, get out, then call from outside"
+     },
+     {
+      "scene": "someone lies beside a broken power cable",
+      "danger": "electricity, which can also run through the ground",
+      "help": "stay far back, keep others away, call"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw or tell: {scene} | put yourself in the picture, as the one who sees it",
+   "ask": "ask: what could hurt you here? draw it | how can you help without going near? | answer: {danger}; {help} | then: what if you think you are strong enough? answer: still no",
+   "watch": [
+    {
+     "see": "sees the danger and finds a way to help from a distance",
+     "means": "may be able to stop and think",
+     "next": "ask: who is the nearest grown-up in a place like that?"
+    },
+    {
+     "see": "runs in, in the story",
+     "means": "brave and kind",
+     "next": "say: then two people need help; what can your voice do?"
+    },
+    {
+     "see": "says: nothing, I cannot help",
+     "means": "feels left out",
+     "next": "say: shouting and calling is the help that saves people"
+    },
+    {
+     "see": "is upset by the picture",
+     "means": "too close to something",
+     "next": "stop; draw the helpers arriving"
+    }
+   ],
+   "safety": "talk and drawing only | never act it out near water, a road, fire or a plug"
+  }
+ ],
+ "left_out": {
+  "back blows, belly thrusts, CPR, tourniquets, injectors": "for trained grown-ups; the page is corrected but no child practices it",
+  "head injury signs": "on the lesson page and in the safety list",
+  "bandaging skills": "later"
+ },
+ "sources": [
+  "https://www.nhs.uk/conditions/burns-and-scalds/treatment/",
+  "https://www.redcross.org.uk/first-aid/learn-first-aid-for-babies-and-children/burns",
+  "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Treating-and-Preventing-Burns.aspx",
+  "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/how-to-stop-a-nosebleed.aspx",
+  "https://www.nhs.uk/conditions/nosebleed/",
+  "https://www.nhs.uk/conditions/cuts-and-grazes/",
+  "https://www.nemours.org/kidshealth/parents/articles/bleeding.html",
+  "https://www.heart.org/en/news/2026/01/20/cpr-and-knowing",
+  "https://www.nemours.org/kidshealth/parents/articles/911.html",
+  "https://digital-strategy.ec.europa.eu/en/policies/112",
+  "https://medlineplus.gov/ency/article/000053.htm",
+  "https://medlineplus.gov/ency/article/007579.htm",
+  "https://discover.pbc.gov/drowningprevention/Pages/Reach-Throw-DontGo.aspx",
+  "https://www.poison.org/"
+ ]
+}

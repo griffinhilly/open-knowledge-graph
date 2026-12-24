@@ -1,0 +1,671 @@
+{
+ "topic": "operating-system-fundamentals",
+ "understand": {
+  "between": "the operating system stands between the programs and the parts of the machine",
+  "share": "it shares out memory, time, screen and printer",
+  "gate": "programs ask the system before they may use the camera or a file",
+  "update": "updates close holes, also when nothing looks new",
+  "differ": "systems do the same jobs, but names and places differ"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "tells the job of the system from the job of a program"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells a system, a program and a part apart"
+  },
+  "why": {
+   "claim": "transfer",
+   "does": "uses the idea in a new case"
+  },
+  "play": {
+   "claim": "explain",
+   "does": "plays the system and shares things out fairly"
+  },
+  "find": {
+   "claim": "produce",
+   "does": "finds the same thing on two different systems"
+  }
+ },
+ "errors": {
+  "program-does-it-all": {
+   "looks": "gives a job of the system to one program",
+   "suggests": "you see the program, and not the system under it",
+   "next": "ask: do other programs need that too?"
+  },
+  "system-does-it-all": {
+   "looks": "gives the job of one program to the system",
+   "suggests": "both came with the computer",
+   "next": "ask: would the computer still run without it?"
+  },
+  "mixes-the-kinds": {
+   "looks": "puts it into another group",
+   "suggests": "names of systems and programs sound alike",
+   "next": "ask: can you touch it? does it do one job, or run everything?"
+  },
+  "only-looks-count": {
+   "looks": "judges an update by what looks new",
+   "suggests": "that is all one can see",
+   "next": "ask: what about a lock that was mended?"
+  },
+  "all-alike": {
+   "looks": "expects the same place or program everywhere",
+   "suggests": "may know one system so far",
+   "next": "ask: what could it be called here?"
+  },
+  "another-guess": {
+   "looks": "picks something that does not fit",
+   "suggests": "may be a guess",
+   "next": "ask: who shares things out in this story?"
+  }
+ },
+ "lines": {
+  "who": "who does this: the operating system, or one program?",
+  "who.system": "every program needs it, so the system does it once for all",
+  "who.program": "this is the special job of one program; the others do not need it",
+  "kind": "what is it?",
+  "kind.system": "it is an operating system: it runs a whole device and all programs on it",
+  "kind.program": "it is a program for one job; it runs on top of the system",
+  "kind.part": "it is a real part of the machine and not a program; the system controls it",
+  "os.update": "what may the update have done?",
+  "os.update.why": "many updates mend faults and close ways in for harmful programs",
+  "os.five": "what is the system busy with?",
+  "os.five.why": "the memory and the time are limited; close what you do not need, after saving",
+  "os.both": "what will most likely happen?",
+  "os.both.why": "a program is made for a system; often the makers offer a version for each",
+  "os.mic": "why can the app not simply listen?",
+  "os.mic.why": "the system asks the owner first; a coloring app does not need to hear you",
+  "os.bin": "what do you do?",
+  "os.bin.why": "nearly every system has one; it may be called Trash or Bin",
+  "os.old": "what should it no longer be used for?",
+  "os.old.why": "new holes stay open; things without secrets and without internet are less of a risk; a grown-up decides",
+  "os.frozen": "what does that show?",
+  "os.frozen.why": "the system keeps programs apart, so one can stop and the others go on",
+  "os.bare": "what can you do with it?",
+  "os.bare.why": "without a system no program finds the screen, the files or the keys you press; it shows only a few bare lines",
+  "os.turn": "who puts them in a row?",
+  "os.turn.why": "the system keeps a waiting line for the printer, one after the other"
+ },
+ "tasks": [
+  {
+   "id": "system-or-program",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "who",
+    "groups": {
+     "system": "the operating system",
+     "program": "one program"
+    },
+    "items": [
+     {
+      "t": "Shares the memory among all open programs",
+      "g": "system",
+      "e": {
+       "program": "program-does-it-all"
+      }
+     },
+     {
+      "t": "Is loaded when the computer is turned on",
+      "g": "system",
+      "e": {
+       "program": "program-does-it-all"
+      }
+     },
+     {
+      "t": "Keeps track of where each file lies",
+      "g": "system",
+      "e": {
+       "program": "program-does-it-all"
+      }
+     },
+     {
+      "t": "Lets any program use the printer",
+      "g": "system",
+      "e": {
+       "program": "program-does-it-all"
+      }
+     },
+     {
+      "t": "Switches from one open window to the next",
+      "g": "system",
+      "e": {
+       "program": "program-does-it-all"
+      }
+     },
+     {
+      "t": "Asks whether a game may hear the microphone",
+      "g": "system",
+      "e": {
+       "program": "program-does-it-all"
+      }
+     },
+     {
+      "t": "Joins the Wi-Fi, for everybody on the computer",
+      "g": "system",
+      "e": {
+       "program": "program-does-it-all"
+      }
+     },
+     {
+      "t": "Puts the whole computer to sleep",
+      "g": "system",
+      "e": {
+       "program": "program-does-it-all"
+      }
+     },
+     {
+      "t": "Passes on what you type to the right window",
+      "g": "system",
+      "e": {
+       "program": "program-does-it-all"
+      }
+     },
+     {
+      "t": "Stops one program that has frozen",
+      "g": "system",
+      "e": {
+       "program": "program-does-it-all"
+      }
+     },
+     {
+      "t": "Shows the screen where you sign in to the computer",
+      "g": "system",
+      "e": {
+       "program": "program-does-it-all"
+      }
+     },
+     {
+      "t": "Adds up the numbers in a table",
+      "g": "program",
+      "e": {
+       "system": "system-does-it-all"
+      }
+     },
+     {
+      "t": "Turns a photo black and white",
+      "g": "program",
+      "e": {
+       "system": "system-does-it-all"
+      }
+     },
+     {
+      "t": "Marks spelling mistakes in a letter",
+      "g": "program",
+      "e": {
+       "system": "system-does-it-all"
+      }
+     },
+     {
+      "t": "Counts the points in a race",
+      "g": "program",
+      "e": {
+       "system": "system-does-it-all"
+      }
+     },
+     {
+      "t": "Shows web pages",
+      "g": "program",
+      "e": {
+       "system": "system-does-it-all"
+      }
+     },
+     {
+      "t": "Plays one song after another",
+      "g": "program",
+      "e": {
+       "system": "system-does-it-all"
+      }
+     },
+     {
+      "t": "Draws a red circle where you click",
+      "g": "program",
+      "e": {
+       "system": "system-does-it-all"
+      }
+     },
+     {
+      "t": "Sorts your emails by date",
+      "g": "program",
+      "e": {
+       "system": "system-does-it-all"
+      }
+     },
+     {
+      "t": "Cuts two minutes out of a film",
+      "g": "program",
+      "e": {
+       "system": "system-does-it-all"
+      }
+     },
+     {
+      "t": "Shows the faces in a video call",
+      "g": "program",
+      "e": {
+       "system": "system-does-it-all"
+      }
+     },
+     {
+      "t": "Prints the lines of a song under the notes",
+      "g": "program",
+      "e": {
+       "system": "system-does-it-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "system-program-or-part",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "system": "an operating system",
+     "program": "a program",
+     "part": "a part of the machine"
+    },
+    "items": [
+     {
+      "t": "Windows, on many laptops",
+      "g": "system",
+      "e": {
+       "program": "mixes-the-kinds",
+       "part": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "macOS, on a Mac",
+      "g": "system",
+      "e": {
+       "program": "mixes-the-kinds",
+       "part": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "Android, on many phones",
+      "g": "system",
+      "e": {
+       "program": "mixes-the-kinds",
+       "part": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "iOS, on an iPhone",
+      "g": "system",
+      "e": {
+       "program": "mixes-the-kinds",
+       "part": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "iPadOS, on an iPad",
+      "g": "system",
+      "e": {
+       "program": "mixes-the-kinds",
+       "part": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "ChromeOS, on a Chromebook",
+      "g": "system",
+      "e": {
+       "program": "mixes-the-kinds",
+       "part": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "Linux, on many large computers",
+      "g": "system",
+      "e": {
+       "program": "mixes-the-kinds",
+       "part": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "A web browser",
+      "g": "program",
+      "e": {
+       "system": "mixes-the-kinds",
+       "part": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "A calculator on the screen",
+      "g": "program",
+      "e": {
+       "system": "mixes-the-kinds",
+       "part": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "A drawing app",
+      "g": "program",
+      "e": {
+       "system": "mixes-the-kinds",
+       "part": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "A chess game on the tablet",
+      "g": "program",
+      "e": {
+       "system": "mixes-the-kinds",
+       "part": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "An email app",
+      "g": "program",
+      "e": {
+       "system": "mixes-the-kinds",
+       "part": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "A music player on the phone",
+      "g": "program",
+      "e": {
+       "system": "mixes-the-kinds",
+       "part": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "A writing program",
+      "g": "program",
+      "e": {
+       "system": "mixes-the-kinds",
+       "part": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The keyboard",
+      "g": "part",
+      "e": {
+       "system": "mixes-the-kinds",
+       "program": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The memory chips",
+      "g": "part",
+      "e": {
+       "system": "mixes-the-kinds",
+       "program": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The battery",
+      "g": "part",
+      "e": {
+       "system": "mixes-the-kinds",
+       "program": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The camera above the screen",
+      "g": "part",
+      "e": {
+       "system": "mixes-the-kinds",
+       "program": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The storage drive",
+      "g": "part",
+      "e": {
+       "system": "mixes-the-kinds",
+       "program": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The mouse",
+      "g": "part",
+      "e": {
+       "system": "mixes-the-kinds",
+       "program": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The loudspeaker",
+      "g": "part",
+      "e": {
+       "system": "mixes-the-kinds",
+       "program": "mixes-the-kinds"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-system-do-here",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "os",
+    "items": [
+     {
+      "id": "update",
+      "show": "After an update the screen looks the same as before. Tom says: that was for nothing.",
+      "a": "closed holes that nobody sees",
+      "no": {
+       "nothing, or there would be new colors": "only-looks-count",
+       "made the screen larger": "only-looks-count"
+      }
+     },
+     {
+      "id": "five",
+      "show": "With one program the old laptop is quick. With nine programs it crawls.",
+      "a": "sharing memory and time among all nine",
+      "no": {
+       "looking for a larger screen": "another-guess",
+       "writing the text in each of the nine": "system-does-it-all"
+      }
+     },
+     {
+      "id": "both",
+      "show": "A game made for one kind of phone is copied to a phone with another system.",
+      "a": "it does not run there",
+      "no": {
+       "it runs, all phones are the same inside": "all-alike",
+       "the phone turns into the other kind": "another-guess"
+      }
+     },
+     {
+      "id": "mic",
+      "show": "A coloring app wants to listen. A box appears and asks: allow or not?",
+      "a": "the system stands in between",
+      "no": {
+       "the microphone is shy": "another-guess",
+       "apps can never use a microphone at all": "another-guess"
+      }
+     },
+     {
+      "id": "bin",
+      "show": "At home the bin is called Recycle Bin. On the computer of your aunt you cannot find that name.",
+      "a": "look for a bin with another name",
+      "no": {
+       "believe that this computer cannot erase": "all-alike",
+       "take the laptop back to the shop": "another-guess"
+      }
+     },
+     {
+      "id": "old",
+      "show": "A tablet still works, but its maker sends no more updates for the system.",
+      "a": "things with secrets, such as banking and email",
+      "no": {
+       "reading a stored book": "only-looks-count",
+       "drawing without the internet": "only-looks-count"
+      }
+     },
+     {
+      "id": "frozen",
+      "show": "The drawing program has frozen. Music still plays, and the mouse moves.",
+      "a": "the system is still running",
+      "no": {
+       "the whole computer has stopped": "program-does-it-all",
+       "the music program has drawn over it": "another-guess"
+      }
+     },
+     {
+      "id": "bare",
+      "show": "A computer has all its parts, but no operating system. You press the power button.",
+      "a": "almost nothing",
+      "no": {
+       "write letters, but not print them": "program-does-it-all",
+       "everything, only more slowly than before": "program-does-it-all"
+      }
+     },
+     {
+      "id": "turn",
+      "show": "Two programs want to print at the same moment.",
+      "a": "the operating system",
+      "no": {
+       "the program with the larger window": "program-does-it-all",
+       "the paper": "another-guess"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "you-are-the-system",
+   "can": "play",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "want": "two programs want the one pencil at the same moment",
+      "view": "one after the other; you say who is first and who waits"
+     },
+     {
+      "want": "one program spreads its papers over the whole table",
+      "view": "give each a part of the table; ask it to put away what it does not need"
+     },
+     {
+      "want": "a new program wants to look into the box marked photos",
+      "view": "ask the owner before you open it; the program does not reach in by itself"
+     },
+     {
+      "want": "one program falls asleep in the middle of its work",
+      "view": "put its papers aside; the others go on"
+     },
+     {
+      "want": "no system is there, and all help themselves",
+      "view": "it ends in a mess; that is why there is a system"
+     }
+    ]
+   },
+   "materials": "a table, one pencil, paper, a small box with the word photos; toys can play programs if you are only two",
+   "setup": "learner is the operating system and wears a paper sign | you and some toys are programs with a job each: one draws, one writes a list, one folds paper | the table is the memory, the pencil is the printer",
+   "ask": "now this happens: {want} | programs may only speak to the system, never take things | learner decides and says why | one way: {view} | ask: was that fair? was it quick? | ask: what on a real computer is like that?",
+   "watch": [
+    {
+     "see": "does the drawing for the program",
+     "means": "may think that the system does all the work",
+     "next": "say: you share out; the program draws"
+    },
+    {
+     "see": "gives all to the first one",
+     "means": "simple rule, but the others stand still",
+     "next": "ask: what does the owner of the computer notice?"
+    },
+    {
+     "see": "makes a waiting line",
+     "means": "just what a real system does for a printer",
+     "next": "ask: what if one job takes an hour?"
+    },
+    {
+     "see": "asks the owner before opening the box",
+     "means": "understands the gate",
+     "next": "ask: who would be sorry if you did not?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "same-thing-two-systems",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "seek": "the place where the brightness is changed"
+     },
+     {
+      "seek": "the list of all programs"
+     },
+     {
+      "seek": "the bin for erased files"
+     },
+     {
+      "seek": "the name of the system and its version; often in the settings under About"
+     },
+     {
+      "seek": "the place that shows how full the storage is"
+     }
+    ]
+   },
+   "materials": "two devices with different systems, with their owners; with one device, look at it and at pictures of another in a library book or a manual; with none, visit a library",
+   "setup": "the owners sit beside and have agreed | we look and change nothing, except brightness, which we set back",
+   "ask": "find on both: {seek} | learner bets first: will it have the same name? the same place? | find it on the first, then on the second | draw a small table: name here, name there | ask: which was easier to find? what helped you to guess right? | if you do not find it: use the search box in the settings",
+   "watch": [
+    {
+     "see": "looks in the same corner on both",
+     "means": "may expect all systems to be alike",
+     "next": "ask: what other word could they use?"
+    },
+    {
+     "see": "uses the search box of the settings",
+     "means": "a way that works on every system",
+     "next": "ask: which words did you try?"
+    },
+    {
+     "see": "taps through the settings quickly",
+     "means": "may change something by chance",
+     "next": "say aloud before each tap what it will do"
+    }
+   ],
+   "safety": "the owner is beside learner; nothing is switched off, erased or updated in this game"
+  }
+ ],
+ "left_out": {
+  "how to update": "internet-safety-basics",
+  "the parts of the machine": "computer-hardware-basics",
+  "files and folders": "file-system-basics"
+ },
+ "sources": [
+  "https://www.cisa.gov/secure-our-world/update-software (opened by an earlier batch)",
+  "https://support.microsoft.com/en-us/windows/windows-desktop-apps-and-privacy-8b3b13bc-d8ff-5460-8423-7d5d5c1f6665",
+  "https://support.google.com/android/answer/9431959",
+  "https://edu.gcfglobal.org/en/computerbasics/understanding-operating-systems/1/ (summary only)"
+ ]
+}

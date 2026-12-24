@@ -1,0 +1,152 @@
+{
+ "title": "Sunny and cloudy days",
+ "intro": "A sunny sky has little or no cloud, a partly cloudy sky has patches of blue, and on a cloudy day cloud covers most or all of the sky while the sun is still there above it. Clouds are tiny drops of water or bits of ice, and a sunny day can be cold while a cloudy one is warm. To find out, look at the sky, the ground and shadows, and never at the sun.",
+ "errors": {},
+ "tasks": {
+  "make-todays-sky": {
+   "title": "Make today's sky",
+   "materials": "Blue paper or a blue cloth, a tray or box lid with sides to keep the wind off, and {cloud}.",
+   "setup": "Stand {where} with the sun behind you or behind a building. Look at one big piece of sky. On a windy day, do it at a window.",
+   "say": "\"We never look at the sun. How much of that sky is cloud? Make it here.\" Then ask, \"Is it sunny, cloudy or some of each?\" A bare blue paper is right for a clear sky. Then ask what to add if one cloud came.",
+   "watch": [
+    {
+     "see": "Covers about as much as the sky does.",
+     "means": "Your child may be reading how much cloud there is.",
+     "next": "Do it again later and ask, \"Do we add some or take some away?\""
+    },
+    {
+     "see": "Makes a pretty sky, but not this one.",
+     "means": "Your child is making a picture, and that is fine.",
+     "next": "Ask, \"And the sky up there: more blue or more white?\""
+    },
+    {
+     "see": "Says cloudy because there is one cloud.",
+     "means": "One cloud is enough for that word, for now.",
+     "next": "Say that some cloud and lots of blue is called partly cloudy."
+    },
+    {
+     "see": "Says clouds are cotton.",
+     "means": "It does look like it.",
+     "next": "Say it is only your model. Try the card about breathing a tiny cloud another day."
+    }
+   ],
+   "safety": "Never look at the sun, even with sunglasses or through cloud. Small things are a choking risk for a child under 3 or one who mouths things. At a window, keep it closed or guarded, with no climbing."
+  },
+  "ask-the-ground": {
+   "title": "Ask the ground",
+   "materials": "You need {thing}, outdoors in daylight.",
+   "setup": "Hold or stand {thing} just above the ground. Everyone looks at the ground, and nobody looks for the sun.",
+   "say": "\"We never look at the sun. Is there a shadow? Is it dark and clear, pale, or not there?\" Then ask, \"So is the sun shining on us now, or is something in the way?\" For you: a clear dark shadow means direct sun. A pale one or none means cloud or shade. Try again a few steps away, or when the light changes.",
+   "watch": [
+    {
+     "see": "Links a clear shadow with sun, or a pale one or none with cloud or shade.",
+     "means": "Your child may be reading the sky from the ground.",
+     "next": "Ask, \"What would have to change to make the shadow look different?\""
+    },
+    {
+     "see": "Tells about the shadow, or that there is none, and does not link it to the sun.",
+     "means": "The link is new.",
+     "next": "If the sun is out, move into shade and out again, and watch it go and come. With no shadow, try again when the sun is out."
+    },
+    {
+     "see": "Thinks the shadow is a mark on the ground.",
+     "means": "Your child may not see yet what makes it.",
+     "next": "Move the object slowly and ask, \"What does the shadow do?\""
+    },
+    {
+     "see": "Looks up for the sun.",
+     "means": "That is natural.",
+     "next": "Turn your child gently round and say, \"The ground can tell us.\""
+    }
+   ],
+   "safety": "Never look at the sun, even with sunglasses or through cloud. On a hot day use hats and shade, and keep it short. Ground in the sun can burn, so test it with the back of your hand. Hold hands near streets."
+  },
+  "is-the-light-still-on": {
+   "title": "Is the light on",
+   "materials": "A flashlight, {cover} and {toy}.",
+   "setup": "Dim the room. Shine the flashlight on {toy}. Have your child hold {cover} between them, well away from the flashlight.",
+   "say": "\"This light is our pretend sun. This is a cloud. What changed for the toy? Where is our sun now?\" For you: it is still there and still shining, and less light gets through. Then ask, \"How is that like a cloudy day?\"",
+   "watch": [
+    {
+     "see": "Says the light is still on behind it.",
+     "means": "Your child may see that a cloud hides the sun, and the sun stays.",
+     "next": "Ask, \"Is it as dark as night now? Why not?\""
+    },
+    {
+     "see": "Says the light went off or went away.",
+     "means": "Your child may think that what cannot be seen has gone.",
+     "next": "Lower the cover and watch the light come back on the toy. Eyes stay on the toy, not on the flashlight."
+    },
+    {
+     "see": "Adds more covers.",
+     "means": "Your child is testing thick and thin.",
+     "next": "Ask, \"Which kind of day is this one?\""
+    },
+    {
+     "see": "Plays with shadows.",
+     "means": "That is a good way in.",
+     "next": "Play, then ask once."
+    }
+   ],
+   "safety": "Do not shine the flashlight in eyes. Use a flashlight only, with no hot lamp. Keep cloth and paper away from any lamp."
+  },
+  "a-tiny-cloud": {
+   "title": "Breathe a tiny cloud",
+   "materials": "You need {cold}, cool to the touch, and a dry cloth to wipe it. A mirror or a spoon can wait in the fridge first.",
+   "setup": "Wipe it dry. Then bring your child's mouth and {cold} close together.",
+   "say": "\"Breathe on it slowly. What came? Touch it. What is it made of?\" For you: tiny drops of water from your child's breath. Say, \"Clouds and fog are tiny drops too, floating. When it is very cold, they are bits of ice.\" Then ask, \"So could you sit on a cloud?\"",
+   "watch": [
+    {
+     "see": "Says it is water, or wet.",
+     "means": "Your child has found the drops.",
+     "next": "Ask, \"What might happen if lots of drops joined up?\""
+    },
+    {
+     "see": "Says it is smoke or steam.",
+     "means": "\"Steam\" is close to right, since the white mist over a hot drink is tiny drops of water too. Smoke only looks like it.",
+     "next": "Touch it and ask, \"Is your finger dry or wet?\""
+    },
+    {
+     "see": "Says yes, you could sit on a cloud.",
+     "means": "A cloud looks solid from here, and stories say so too.",
+     "next": "Think of walking in fog and ask, \"Does it hold you up?\""
+    },
+    {
+     "see": "Nothing shows.",
+     "means": "The object is too warm, or the air is too dry.",
+     "next": "Cool a mirror or spoon longer and try again. With a window, wait for a colder day."
+    }
+   ],
+   "safety": "Hold a mirror or glass yourself, and use one with no broken edges. Take a spoon from the fridge, not the freezer. At a window, keep it closed or guarded, with no climbing."
+  },
+  "guess-then-step-out": {
+   "title": "Guess, then step out",
+   "materials": "Nothing to gather.",
+   "setup": "Look out of a window {time}, before you step outside. Look at {clue}.",
+   "say": "\"We never look at the sun. Is it sunny, cloudy or some of each? Do you think it feels warm or cold out there?\" Go out and feel. Ask, \"Were we right?\" A wrong guess is as useful as a right one.",
+   "watch": [
+    {
+     "see": "Guesses, checks and changes the guess.",
+     "means": "Your child is learning from what they feel.",
+     "next": "Ask, \"What fooled us?\""
+    },
+    {
+     "see": "Says sunny, so warm.",
+     "means": "That is often true, but not always.",
+     "next": "On a cold bright day, feel it together."
+    },
+    {
+     "see": "Says cloudy, so rain.",
+     "means": "Many clouds bring no rain.",
+     "next": "Count cloudy days with and without rain for a week."
+    },
+    {
+     "see": "Feels it, and says only nice or bad.",
+     "means": "Your child is telling what they like.",
+     "next": "Ask, \"Warm nice or cool nice?\""
+    }
+   ],
+   "safety": "Never look at the sun, even with sunglasses or through cloud. At a window, keep it closed or guarded, with no climbing. Go indoors for thunder."
+  }
+ }
+}

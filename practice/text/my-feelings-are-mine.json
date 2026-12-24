@@ -1,0 +1,194 @@
+{
+ "title": "My feelings are mine",
+ "intro": "Your child is learning that what they feel is theirs, and that two people can feel different things about the same thing. The best way to find out is to ask, and sometimes a person does not know.",
+ "errors": {},
+ "tasks": {
+  "one-thing-two-insides": {
+   "title": "Two toys, two feelings",
+   "materials": "Two toys, Pip and Lulu.",
+   "setup": "Show or tell about {thing}. Pip {pip}. Lulu {lulu}.",
+   "say": "\"What might it be like for Pip? For Lulu?\" Then Lulu says, \"Pip, you must feel what I feel!\" Ask, \"Must Pip? What would you tell them?\" The answer is no. It is the same thing, and each has a feeling of their own.",
+   "watch": [
+    {
+     "see": "Gives each toy its own feeling.",
+     "means": "Your child knows that two can feel different things about one thing.",
+     "next": "Ask, \"What could be good for both?\""
+    },
+    {
+     "see": "Gives both toys the same feeling.",
+     "means": "It may be the one your child would have.",
+     "next": "Act out again what each one does, and ask, \"Does it look the same?\""
+    },
+    {
+     "see": "Says one of them is wrong.",
+     "means": "Your child may be looking for one right answer.",
+     "next": "Have that toy say, \"But that is how it is for me.\""
+    },
+    {
+     "see": "Says which one they are like.",
+     "means": "Your child is thinking of their own feeling.",
+     "next": "Say, \"So for you it is like that.\""
+    }
+   ],
+   "values": {
+    "covers its ears": "covers both ears",
+    "turns away and hugs its bear": "turns away and hugs a teddy bear",
+    "steps behind a grown-up": "steps behind a grown-up",
+    "a big, friendly dog whose owner says: yes, you may pet it": "a big, friendly dog whose owner says, \"Yes, you may pet it\""
+   },
+   "safety": "With a real dog, ask the owner first, let the dog sniff first and stay beside your child."
+  },
+  "that-is-not-how-it-is": {
+   "title": "That's not how it is",
+   "materials": "A toy to be Pip, and a second toy to be the grown-up.",
+   "setup": "Act this out: {event}. The grown-up toy says, kindly, \"{said}\" Pip feels something else.",
+   "say": "\"The grown-up got it wrong. What could Pip say?\" \"You be Pip.\" One way is for Pip to say {words} Then the grown-up toy says, \"Oh, I did not know. Thank you for telling me.\"",
+   "watch": [
+    {
+     "see": "Says for Pip what it is really like.",
+     "means": "Your child can put their own view next to another one's.",
+     "next": "Ask, \"What should the grown-up do now?\""
+    },
+    {
+     "see": "Says only, \"No!\"",
+     "means": "That is a clear start.",
+     "next": "Have the grown-up ask, \"No? What is it like, then?\""
+    },
+    {
+     "see": "Has Pip agree with the grown-up.",
+     "means": "Grown-ups are often right about things, so this is usual.",
+     "next": "Whisper as Pip, \"Inside it is not like that. What now?\""
+    },
+    {
+     "see": "Has Pip shout or push.",
+     "means": "Not being heard makes one cross.",
+     "next": "Say, \"Pip can be cross. No pushing. What words?\""
+    },
+    {
+     "see": "Says, \"You do that too.\"",
+     "means": "That may be true.",
+     "next": "Say, \"Yes, sometimes. Tell me when I'm wrong.\""
+    }
+   ],
+   "safety": "Keep this to pretend play. In real life, listen the first time, and do not make your child argue for a feeling.",
+   "values": {
+    "you are not scared!": "You are not scared!",
+    "you must be so happy!": "You must be so happy!",
+    "that is nothing to cry about!": "That is nothing to cry about!",
+    "you are angry with me!": "You are angry with me!"
+   }
+  },
+  "this-one-is-mine": {
+   "title": "This one is mine",
+   "materials": "Nothing.",
+   "setup": "Use a small, true moment, such as this one: {about}. Do not use something your child did.",
+   "say": "Say aloud, \"{about}, and I am a bit cross.\" Then say, \"This feeling is mine. You did not make it.\" \"You don't have to fix it.\" Then say, \"I will {do}.\" Go on with the day.",
+   "watch": [
+    {
+     "see": "Goes on as before.",
+     "means": "Your child has heard that it is not about them.",
+     "next": "Leave it."
+    },
+    {
+     "see": "Asks, \"Are you cross with me?\"",
+     "means": "Your child wants to be sure.",
+     "next": "Say, \"No. It is about this thing here.\""
+    },
+    {
+     "see": "Tries to cheer you up.",
+     "means": "Your child is being kind.",
+     "next": "Say, \"Thank you. I may be cross a bit.\" \"That is all right.\""
+    },
+    {
+     "see": "Is cross or sad too.",
+     "means": "Feelings can spread.",
+     "next": "Say, \"You may have one too.\" \"Is it yours, or did mine jump over?\""
+    },
+    {
+     "see": "Says \"this one is mine\" another day.",
+     "means": "Your child has taken up the idea.",
+     "next": "Say, \"Thank you for telling me. Want company?\""
+    }
+   ],
+   "safety": "Use small things only. If your own feeling is about something your child did, name what happened. Do not say, \"You make me sad.\"",
+   "values": {
+    "the bus left without us": "The bus left without us",
+    "I burned the toast": "I burned the toast",
+    "it is raining on my laundry": "It is raining on my laundry"
+   }
+  },
+  "ask-the-one-who-knows": {
+   "title": "Ask the one who knows",
+   "materials": "Three toys: Mo, Pip and Lulu.",
+   "setup": "Act this out: {looks}. Pip says, \"{one}.\" Lulu says, \"{two}.\"",
+   "say": "\"How could they find out?\" Wait. Then let someone ask Mo. Mo says, \"{says}.\" Ask, \"Who knew most about it?\" The answer is Mo, because the others could only guess. If they ask, Mo may also say, \"I do not know\" or \"I do not want to tell.\"",
+   "watch": [
+    {
+     "see": "Has someone ask Mo.",
+     "means": "Your child knows that the one who feels it can tell.",
+     "next": "Ask, \"How can we ask so Mo can answer?\""
+    },
+    {
+     "see": "Chooses Pip's guess or Lulu's.",
+     "means": "A guess can fit well.",
+     "next": "Say, \"Could be. Mo is right here.\" \"How can we be sure?\""
+    },
+    {
+     "see": "Makes a new guess.",
+     "means": "Your child is thinking of other reasons.",
+     "next": "Add it, then ask Mo."
+    },
+    {
+     "see": "Still does not believe Mo.",
+     "means": "Faces and words can seem not to match.",
+     "next": "Say, \"It can look like one thing.\" \"And be another.\""
+    }
+   ],
+   "values": {
+    "it does hurt; I laughed because everybody looked": "It does hurt. I laughed because everybody looked",
+    "I am fine; it is cozy here": "I am fine. It is cozy here",
+    "I loved it; I am still thinking about it": "I loved it. I am still thinking about it",
+    "I am so glad; I waited so long": "I am so glad. I waited so long"
+   }
+  },
+  "tell-draw-or-keep": {
+   "title": "Tell, draw or keep",
+   "materials": "Paper and crayons close by.",
+   "setup": "Settle down {when}. Use a feeling that is true for you.",
+   "say": "Say a small, true one of your own, such as, \"{own}.\" Then ask, \"Do you have one?\" \"You can tell it, draw it or keep it.\" All three are fine. If your child keeps it, say, \"That is yours. You can tell me any time.\" Say this too: \"Someone may say you must never tell.\" \"You can always tell me.\"",
+   "watch": [
+    {
+     "see": "Tells.",
+     "means": "Your child wants to share it.",
+     "next": "Listen and say back what you heard. Do not fix anything unless your child asks."
+    },
+    {
+     "see": "Draws.",
+     "means": "This is a way with no words.",
+     "next": "Sit by. Ask only, \"Do you want to tell me about it?\""
+    },
+    {
+     "see": "Keeps it.",
+     "means": "It is your child's to keep.",
+     "next": "Say, \"All right.\" Do not ask again today."
+    },
+    {
+     "see": "Says \"I don't have one\" or \"I don't know.\"",
+     "means": "That may be so.",
+     "next": "Say, \"That happens too.\""
+    },
+    {
+     "see": "Is upset very often, or for very long.",
+     "means": "It is worth a word with someone who knows children's health.",
+     "next": "Talk to your child's doctor."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Keep no score. Do not show the drawing to others without your child's yes, unless someone may be getting hurt and you need help. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "title": "Telling time to the minute",
+ "intro": "Your child is learning to read a clock with hands to the minute, using both hands together.",
+ "errors": {
+  "takes-the-next-hour": {
+   "means": "Your child may be going to the nearest number.",
+   "next": "Ask, \"Which hour has begun? Has the next one?\""
+  },
+  "drops-the-small-marks": {
+   "means": "Your child may be leaving out the small marks.",
+   "next": "Ask, \"Is the long hand right on a number?\""
+  },
+  "reads-the-number-as-minutes": {
+   "means": "Your child may be adding the number and the marks.",
+   "next": "Count by fives around the dial up to the last number it passed, then go on by ones."
+  },
+  "swaps-the-hands": {
+   "means": "Your child may not know yet which hand is which.",
+   "next": "Cover the long hand and ask, \"Which hour are we in?\""
+  },
+  "mixes-full-and-half": {
+   "means": "Your child may not be looking at the long hand.",
+   "next": "Ask, \"Is the long hand at the top or at the bottom?\""
+  },
+  "counts-one-five-too-many": {
+   "means": "Your child may start counting by fives at the 12.",
+   "next": "Show that the 1 is five minutes and the 12 is the start."
+  }
+ },
+ "tasks": {
+  "every-single-minute": {
+   "title": "Read every minute",
+   "about": "This checks whether your child reads a dial to the minute."
+  },
+  "hands-in-words": {
+   "title": "Hands in words",
+   "about": "This checks whether your child puts the two hands together when they are described."
+  },
+  "just-before-just-after": {
+   "title": "Just before, just after",
+   "materials": "Paper, a round lid to trace, a pencil and a ruler.",
+   "setup": "Draw two dials with numbers and small marks, or let your child do it.",
+   "say": "Say, \"Draw {a} on the first one and {b} on the second.\" Ask, \"Which hand moved a lot? Which hardly moved?\" Cover the long hands and ask, \"Can you still tell which is which? How many minutes lie between them?\" Answer: long hand {l}; short hand {p}. Between them lie {m}.",
+   "watch": [
+    {
+     "see": "Draws the short hand a whole number earlier for {a}.",
+     "means": "Your child may set it right on the hour that is over.",
+     "next": "Ask, \"Is that hour just starting or nearly done?\""
+    },
+    {
+     "see": "Draws the short hand right on the {n} both times.",
+     "means": "That is nearly right, since the difference is tiny.",
+     "next": "Ask, \"On which side of the {n} is it, if you look very closely?\""
+    },
+    {
+     "see": "Mixes up the two hands.",
+     "means": "Your child may need to say what each one does.",
+     "next": "Ask, \"Which hand goes around once in an hour?\""
+    },
+    {
+     "see": "Counts the minutes from {a} to {b} over the full hour.",
+     "means": "Your child may see the hour as a meeting point.",
+     "next": "Ask, \"How many to the hour, and how many after it?\""
+    }
+   ],
+   "safety": "Keep pencil points away from faces."
+  },
+  "catch-the-minute": {
+   "title": "Catch the minute",
+   "materials": "A wall clock or watch with hands that goes right. Without one, use a drawn dial with two paper hands, set by a phone.",
+   "setup": "Look at the clock together {w}.",
+   "say": "Ask, \"What time is it, to the minute? What will it be in one minute?\" Watch until the long hand gets there. Then ask, \"{q}\" Your child shows the place, then says the time. Look again when it is done. Read the answer off the clock together. On many clocks the hand creeps and is seldom right on a mark, so one minute off is fine.",
+   "watch": [
+    {
+     "see": "Says a time that is five minutes or an hour off.",
+     "means": "Your child may be losing one of the two steps.",
+     "next": "Ask, \"Which number did the long hand pass last? How many marks since?\""
+    },
+    {
+     "see": "Is a minute off.",
+     "means": "That is normal while the hand moves.",
+     "next": "Look straight at the clock, not from the side."
+    },
+    {
+     "see": "Guesses the time for later and is far off.",
+     "means": "Guessing how long something takes is another skill.",
+     "next": "Write guess and time down and try again tomorrow."
+    },
+    {
+     "see": "Reads the time from a phone.",
+     "means": "That is right, but it does not show the hands.",
+     "next": "Ask, \"Where must the hands be then?\""
+    }
+   ],
+   "safety": "Nobody climbs to reach a clock; a grown-up takes it down. A clock battery stays in the clock. A small round one that is swallowed, or maybe swallowed: emergency room at once, do not wait for signs, National Battery Ingestion Hotline 1-800-498-8666. Small paper hands are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "where will the long hand be when we have finished eating?": "Where will the long hand be when we have finished eating?",
+    "where will the long hand be when our shoes and coats are on?": "Where will the long hand be when our shoes and coats are on?",
+    "where will the long hand be when your teeth are brushed?": "Where will the long hand be when your teeth are brushed?"
+   }
+  }
+ },
+ "lines": {
+  "hands": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h4m52": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h4m52.why": "The short hand has passed the 4, not yet the 5, so the hour is 4. The long hand: 10 × 5 = 50, and 2 more is 52.",
+  "hands.h7m58": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h7m58.why": "The short hand has passed the 7, not yet the 8, so the hour is 7. The long hand: 11 × 5 = 55, and 3 more is 58.",
+  "hands.h2m09": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h2m09.why": "The short hand has passed the 2, not yet the 3, so the hour is 2. The long hand: 1 × 5 = 5, and 4 more is 9.",
+  "hands.h9m41": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h9m41.why": "The short hand has passed the 9, not yet the 10, so the hour is 9. The long hand: 8 × 5 = 40, and 1 more is 41.",
+  "hands.h11m48": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h11m48.why": "The short hand has passed the 11, not yet the 12, so the hour is 11. The long hand: 9 × 5 = 45, and 3 more is 48.",
+  "hands.h5m32": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h5m32.why": "The short hand has passed the 5, not yet the 6, so the hour is 5. The long hand: 6 × 5 = 30, and 2 more is 32.",
+  "hands.h1m54": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h1m54.why": "The short hand has passed the 1, not yet the 2, so the hour is 1. The long hand: 10 × 5 = 50, and 4 more is 54.",
+  "hands.h8m13": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h8m13.why": "The short hand has passed the 8, not yet the 9, so the hour is 8. The long hand: 2 × 5 = 10, and 3 more is 13.",
+  "hands.h12m37": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h12m37.why": "The short hand has passed the 12, not yet the 1, so the hour is 12. The long hand: 7 × 5 = 35, and 2 more is 37.",
+  "hands.h3m56": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h3m56.why": "The short hand has passed the 3, not yet the 4, so the hour is 3. The long hand: 11 × 5 = 55, and 1 more is 56.",
+  "hands.h6m19": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h6m19.why": "The short hand has passed the 6, not yet the 7, so the hour is 6. The long hand: 3 × 5 = 15, and 4 more is 19.",
+  "hands.h10m38": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h10m38.why": "The short hand has passed the 10, not yet the 11, so the hour is 10. The long hand: 7 × 5 = 35, and 3 more is 38.",
+  "hands.h2m47": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h2m47.why": "The short hand has passed the 2, not yet the 3, so the hour is 2. The long hand: 9 × 5 = 45, and 2 more is 47.",
+  "hands.h5m21": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h5m21.why": "The short hand has passed the 5, not yet the 6, so the hour is 5. The long hand: 4 × 5 = 20, and 1 more is 21.",
+  "hands.h12m53": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h12m53.why": "The short hand has passed the 12, not yet the 1, so the hour is 12. The long hand: 10 × 5 = 50, and 3 more is 53.",
+  "hands.h8m29": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h8m29.why": "The short hand has passed the 8, not yet the 9, so the hour is 8. The long hand: 5 × 5 = 25, and 4 more is 29."
+ }
+}

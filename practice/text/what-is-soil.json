@@ -1,0 +1,130 @@
+{
+ "title": "What soil is",
+ "intro": "Soil is a mixture of tiny bits of rock, bits of dead plants, water, air and small living things. It looks and feels different from place to place, and most land plants hold on with roots in it and take up water from it.",
+ "errors": {},
+ "tasks": {
+  "spoonful": {
+   "title": "A spoonful of soil",
+   "materials": "You need a spoonful of damp soil from {place}, white paper or a plate, and {tool}. Use soil from the ground. Bagged potting mix has little or no rock in it.",
+   "setup": "Spread the soil thin on the paper or plate.",
+   "say": "\"What can you find in it?\" Ask your child to pull it apart using {tool}. Then say, \"Put the ones that are alike together.\" Possible finds are small stones, sand, roots, leaf bits, twigs and an insect.",
+   "watch": [
+    {
+     "see": "Finds two or more kinds of thing.",
+     "means": "Your child may see that soil is a mixture.",
+     "next": "Ask, \"Which bits came from a plant? Which from rock?\""
+    },
+    {
+     "see": "Says \"dirt\" and stops.",
+     "means": "Your child may see soil as one single stuff.",
+     "next": "Pick out one root and one stone, and ask what else is hiding."
+    },
+    {
+     "see": "Looks only for insects.",
+     "means": "Insects are a good reason to look.",
+     "next": "Ask what the insect is living among."
+    },
+    {
+     "see": "Does not want to touch it.",
+     "means": "Some children dislike the feel.",
+     "next": "Offer a spoon, or do the moving yourself."
+    }
+   ],
+   "safety": "Wash hands after. Keep soil away from mouth and eyes. Use damp soil, never dusty soil. Avoid places used by cats or dogs. Take no soil from beside old painted walls or busy roads: lead can be higher there. Cover any cuts. Small stones are a choking risk for a child under 3 or one who mouths things. Put living things back."
+  },
+  "two-spoonfuls": {
+   "title": "Two spoonfuls",
+   "materials": "You need {a}, {b} and two plates.",
+   "setup": "Put one kind on each plate.",
+   "say": "Ask your child to {way}, first with {a} and then with {b}. \"What is different? What is the same?\" For you: {hint}.",
+   "watch": [
+    {
+     "see": "Tells or shows one difference.",
+     "means": "Your child may notice that {idea}.",
+     "next": "Ask for one thing that is the same."
+    },
+    {
+     "see": "Says they are the same.",
+     "means": "The difference may be small here.",
+     "next": "{test}"
+    },
+    {
+     "see": "Says one is nice and one is yucky.",
+     "means": "That is a fair feeling.",
+     "next": "Ask what makes it feel that way."
+    },
+    {
+     "see": "Mixes them together.",
+     "means": "Your child is exploring.",
+     "next": "Ask, \"Can you still find both?\""
+    }
+   ],
+   "safety": "Wash hands after. Keep soil away from mouth and eyes. Handle only damp soil. Avoid places used by cats or dogs. Take no soil from beside old painted walls or busy roads: lead can be higher there. Cover any cuts. Look at dried soil without rubbing, blowing or shaking it, and keep faces back.",
+   "values": {
+    "the soil is often darker, sticks together more, has plant bits": "the soil is often darker, sticks together more and has plant bits",
+    "they may differ in color, stones, plant bits": "they may differ in color, stones and plant bits",
+    "the dry soil is lighter in color; it may crumble, or go hard and lumpy if it has much clay": "the dry soil is lighter in color. It may crumble, or go hard and lumpy if it has much clay",
+    "squeeze each, damp, into a ball: which holds together?": "Squeeze each, damp, into a ball and ask which one holds together.",
+    "put them side by side: which is lighter in color?": "Put them side by side and ask which is lighter in color."
+   }
+  },
+  "what-was-underground": {
+   "title": "What was under the ground",
+   "materials": "You need {plant} growing in {ground}, one that you are allowed to pull up, and a cup of water.",
+   "setup": "First water the soil and loosen it with a spoon. Then pull the plant up slowly together, roots and all. Rinse the roots in the water. If the roots snap off, dig up another with the spoon.",
+   "say": "\"Which part was in the soil? Show me.\" Then ask, \"What do you think it does down there?\" For you: roots hold the plant in place and take up water.",
+   "watch": [
+    {
+     "see": "Shows the roots and says they hold or drink.",
+     "means": "Your child may be linking plants and soil.",
+     "next": "Put the plant back in soil, water it and see what happens."
+    },
+    {
+     "see": "Shows the roots but gives them no job.",
+     "means": "Your child has seen the part, and its job is hidden.",
+     "next": "Tug gently on another plant and ask what is holding it."
+    },
+    {
+     "see": "Thinks the roots are just dirt.",
+     "means": "Roots can look like dirt.",
+     "next": "Rinse them more and look for thin threads."
+    },
+    {
+     "see": "Feels sad for the plant.",
+     "means": "Your child cares about living things.",
+     "next": "Plant it again together."
+    }
+   ],
+   "safety": "Wash hands after. Keep soil away from mouth and eyes. Use damp soil, never dusty soil. Avoid places used by cats or dogs. Take no soil from beside old painted walls or busy roads: lead can be higher there. Cover any cuts. You pick the plant: nothing thorny, stinging or unknown, and nothing that may have been sprayed with weed killer. No tasting. Hold hands if you are near a path or street."
+  },
+  "shake-the-jar": {
+   "title": "Shake the jar",
+   "materials": "You need {jar} with a tight lid, two spoonfuls of garden soil and water. Take the soil from the ground. Most of a bagged potting mix floats.",
+   "setup": "Put the soil in, fill nearly to the top with water and screw the lid on tight.",
+   "say": "First ask, \"What will happen when we shake it?\" Shake it together. Look again after {wait}. \"What sank? What is on top? How does the water look?\" For you: stones and sand sink fast, plant bits may float, and the water can stay cloudy for days.",
+   "watch": [
+    {
+     "see": "Makes a guess, then compares it with what happened.",
+     "means": "Your child is testing an idea.",
+     "next": "Try soil from another place."
+    },
+    {
+     "see": "Notices layers or floating bits.",
+     "means": "Your child may see that soil has parts.",
+     "next": "Draw the jar together and look again tomorrow."
+    },
+    {
+     "see": "Says it is just muddy.",
+     "means": "That is right so far.",
+     "next": "Leave it still and look again later."
+    },
+    {
+     "see": "Only wants to shake it.",
+     "means": "Shaking is the best part.",
+     "next": "Shake again, then set it down and watch the bits fall."
+    }
+   ],
+   "safety": "Wash hands after. Keep soil away from mouth and eyes. Use damp soil, never dusty soil. Avoid places used by cats or dogs. Take no soil from beside old painted walls or busy roads: lead can be higher there. Cover any cuts. Use plastic, never glass. Do not drink the water. Wipe up spills."
+  }
+ }
+}

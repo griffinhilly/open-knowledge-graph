@@ -1,0 +1,177 @@
+{
+ "title": "Clear, cloudy or solid to light",
+ "intro": "Your child is learning three words for what light does: transparent, translucent and opaque, and how to choose a material for a job.",
+ "errors": {
+  "clear-means-colorless": {
+   "means": "Clear glass is the usual example, so colored things may seem not transparent.",
+   "next": "Look through a colored bottle and ask, \"Can you read through it?\""
+  },
+  "other-guess": {
+   "means": "This may be a guess, or a word may be new.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "some-light-means-transparent": {
+   "means": "Both kinds let light through, so they are easy to mix.",
+   "next": "Hold print a hand width behind it and ask, \"Can you read it?\""
+  },
+  "no-picture-means-opaque": {
+   "means": "Your child may be thinking of seeing, and not of light.",
+   "next": "Hold it in front of a lamp and ask, \"Does it glow?\""
+  },
+  "thin-lets-light-through": {
+   "means": "Thin paper lets light through, so all thin things may seem to.",
+   "next": "Hold up one sheet of kitchen foil."
+  },
+  "shiny-is-see-through": {
+   "means": "There is a room in a mirror, so it may seem see-through.",
+   "next": "Ask, \"Do you see what is behind it, or what is in front?\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Ask, \"What made you choose that one?\""
+  },
+  "light-is-gone": {
+   "means": "Stopped light cannot be seen any more, so it may seem gone.",
+   "next": "Ask, \"How can you see the thing, if no light comes from it?\""
+  },
+  "dark-glass-is-enough": {
+   "means": "Sunglasses do make things darker, so they may seem safe.",
+   "next": "Say, \"Never, not for a moment and not with sunglasses: it can burn the eye for good.\""
+  }
+ },
+ "tasks": {
+  "clear-cloudy-or-closed": {
+   "title": "Which of the three?",
+   "about": "This checks whether your child can sort things by what light does."
+  },
+  "light-at-work": {
+   "title": "Light at work",
+   "about": "This checks whether your child can use the three words to explain shadows and choose materials."
+  },
+  "how-far-can-you-read": {
+   "title": "How far can you read?",
+   "materials": "{sheet}, a page with large print, a ruler and a lamp.",
+   "setup": "Lay the page flat in good light.",
+   "say": "Your child lays the sheet on the print and reads, then lifts it slowly toward the eyes. Ask, \"At what height will the words be gone?\" Measure it in inches or centimeters and write it down. Usual result: {r}. Hold the sheet in front of the lamp too and ask, \"Does it glow? Which word fits, transparent, translucent or opaque? What made you decide?\"",
+   "watch": [
+    {
+     "see": "Uses both tests, reading and glowing.",
+     "means": "Your child keeps light and picture apart.",
+     "next": "Ask for a thing at home that lies between two of the words."
+    },
+    {
+     "see": "Says, \"You can see through it, so it is transparent.\"",
+     "means": "Near the print most thin sheets are readable.",
+     "next": "Lift it higher and read again."
+    },
+    {
+     "see": "Says opaque for the cloth.",
+     "means": "Your child is thinking of seeing, not of light.",
+     "next": "Hold it in front of the lamp."
+    },
+    {
+     "see": "Wants a word in between.",
+     "means": "That is right: there are steps, and no sharp line.",
+     "next": "Say, \"Put the sheets in a row, from clearest to most closed.\""
+    }
+   ],
+   "safety": "You hold plastic wrap: never over a face, and put it away after. Foil edges can cut. No cloth or paper close to a hot lamp. Do not look straight into the lamp."
+  },
+  "count-the-layers": {
+   "title": "Count the layers",
+   "materials": "A small flashlight, about 20 sheets of {sheet}, paper and pencil.",
+   "setup": "Dim the room. Stand the flashlight on the table, pointing at the ceiling. Lay the sheets on top, not held near the face.",
+   "say": "Lay on one sheet and look at the glow from the side. Ask, \"How many layers until no glow is left?\" Write the bet. Add one at a time and count. Ask, \"Was there one sheet that turned it from translucent to opaque?\" No: each sheet stops a part, and the change is slow. Ask, \"What happens to the light that does not get out at the top?\"",
+   "watch": [
+    {
+     "see": "Says each layer takes a part of what is left.",
+     "means": "Your child has seen the pattern.",
+     "next": "Ask, \"Is the first sheet or the tenth one easier to notice?\""
+    },
+    {
+     "see": "Wants to name the exact sheet.",
+     "means": "Your child likes a clear border.",
+     "next": "Do it again in a darker room and ask, \"Is it the same number?\""
+    },
+    {
+     "see": "Runs out of sheets.",
+     "means": "The lamp is bright and the sheets thin.",
+     "next": "Fold each one in half."
+    },
+    {
+     "see": "Says the light is used up.",
+     "means": "It has gone somewhere.",
+     "next": "Ask, \"Does the paper get a little brighter all round?\" It also gets a tiny bit warmer."
+    }
+   ],
+   "safety": "Use a small LED flashlight, never paper on a hot lamp or bulb. No light into eyes. Clear the floor in the dim room."
+  },
+  "hire-a-material": {
+   "title": "Hire a material",
+   "materials": "Paper and pencil, and a few sheets to try: clear plastic, white paper, cardboard, foil.",
+   "setup": "The job is {job}.",
+   "say": "Ask, \"What must the light do in this job, and what must it not do?\" Your child chooses from the sheets, tries it with a flashlight and says why. Ask, \"Which one would be the worst choice? Why?\" One good answer: {good}. Another material with a good reason is just as good.",
+   "watch": [
+    {
+     "see": "Starts from what the light must do.",
+     "means": "Your child thinks from the job to the material.",
+     "next": "Ask, \"Who would want just the opposite?\""
+    },
+    {
+     "see": "Chooses by color or beauty.",
+     "means": "That counts at home, too.",
+     "next": "Ask, \"And will it do the job in front of a lamp?\""
+    },
+    {
+     "see": "Says one word without a reason.",
+     "means": "It may be a guess.",
+     "next": "Ask, \"What would go wrong with clear plastic?\""
+    },
+    {
+     "see": "Mixes two materials.",
+     "means": "Engineers do that.",
+     "next": "Ask, \"What does each one do?\""
+    }
+   ],
+   "safety": "A plastic sheet is never put over a face. No paper on a real lamp: it can burn. Use a small LED flashlight for the trial. No light into eyes."
+  }
+ },
+ "lines": {
+  "light-in": "You hold it up in front of a lamp. What is it? Tap one. Then tap the check mark.",
+  "light-in.t": "Light goes nearly straight through, so you see clearly what is behind it.",
+  "light-in.l": "Light comes through, but it is scattered. So there is no clear picture.",
+  "light-in.o": "No light comes through. It bounces off or is taken in.",
+  "light-in.r4": "You see clearly through it, only everything is green.",
+  "light-in.r5": "It lets less light through, and the picture stays sharp.",
+  "light-in.r6": "It is yellow, and you can still read through it.",
+  "light-in.r12": "It glows when the lamp is on, and you cannot see the bulb clearly.",
+  "light-in.r14": "On a table it looks closed. In front of a lamp it glows.",
+  "light-in.r17": "It is very thin, and still no light gets through metal foil.",
+  "light-in.r18": "You see what is in front of it, not what is behind.",
+  "light-use.bath": "What kind of glass? Tap one. Then tap the check mark.",
+  "light-use.bath.why": "Light comes in, scattered, with no clear picture.",
+  "light-use.sleep": "What kind of curtain? Tap one. Then tap the check mark.",
+  "light-use.sleep.why": "Only a cloth that lets no light through makes the room dark.",
+  "light-use.red": "What is the sheet? Tap one. Then tap the check mark.",
+  "light-use.red.why": "What counts is the clear picture, not the color.",
+  "light-use.tissue": "What do you tell him? Tap one. Then tap the check mark.",
+  "light-use.tissue.why": "Light alone is not enough. You must be able to see clearly through it.",
+  "light-use.book": "Where does the light go? Tap one. Then tap the check mark.",
+  "light-use.book.why": "The light that bounces off lets you see the book. The rest warms it a tiny bit.",
+  "light-use.stack": "What happens? Tap one. Then tap the check mark.",
+  "light-use.stack.why": "There are steps between letting light through and stopping it.",
+  "light-use.shade": "Which one has the palest shadow? Tap one. Then tap the check mark.",
+  "light-use.shade.why": "Nearly all the light goes through clear glass, so little is missing behind it.",
+  "light-use.blur": "Why? Tap one. Then tap the check mark.",
+  "light-use.blur.why": "The farther the print is behind it, the more its light gets mixed up.",
+  "light-use.sunglasses": "May you look at the Sun? Tap one. Then tap the check mark.",
+  "light-use.sunglasses.why": "Too much still gets through. The Sun can burn an eye for good, and it does not hurt while it happens.",
+  "light-use.door": "What can you tell through the pane? Tap one. Then tap the check mark.",
+  "light-use.door.why": "You see light and a blurred shape.",
+  "light-use.hand": "What does this show? Tap one. Then tap the check mark.",
+  "light-use.hand.why": "The light is scattered inside, and red gets through best.",
+  "light-use.foil": "What does this show? Tap one. Then tap the check mark.",
+  "light-use.foil.why": "A metal stops light even in a very thin sheet.",
+  "light-in.r8": "It is clear glass. Hold it close to print and you read sharp, big letters."
+ }
+}

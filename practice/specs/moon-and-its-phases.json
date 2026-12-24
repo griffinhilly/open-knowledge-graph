@@ -1,0 +1,482 @@
+{
+ "topic": "moon-and-its-phases",
+ "understand": {
+  "light": "the moon makes no light of its own; sunlight bounces off it",
+  "half": "the sun always lights half of the moon (except in a lunar eclipse)",
+  "view": "the moon goes around Earth, so we see more or less of the lit half | new moon to new moon: about 29 and a half days",
+  "not-shadow": "phases are not Earth's shadow; that is a lunar eclipse, a few times a year at most for any one place",
+  "side": "everyone on Earth sees the same phase on the same day | north: the growing moon is lit on the right | south: on the left | near the equator: often from below or above, like a boat or a bowl",
+  "day": "the moon is up in the day about as much as at night"
+ },
+ "can": {
+  "own": {
+   "claim": "recognize",
+   "does": "tells things that make light from things that only send light on"
+  },
+  "names": {
+   "claim": "recognize",
+   "does": "links the shape of the lit part to its name"
+  },
+  "order": {
+   "claim": "recognize",
+   "does": "puts phases in the order they come"
+  },
+  "look": {
+   "claim": "produce",
+   "does": "draws the real moon twice and says whether the lit part is growing"
+  },
+  "model": {
+   "claim": "produce",
+   "does": "makes a phase with a ball and a lamp"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "tells what is wrong in another idea about phases"
+  }
+ },
+ "errors": {
+  "thinks-it-makes-light": {
+   "looks": "says that something makes its own light when it only sends light on",
+   "suggests": "may go by how bright it looks",
+   "next": "shine a flashlight at a spoon in a dim room, then switch it off: does the spoon still shine?"
+  },
+  "thinks-it-only-reflects": {
+   "looks": "says that a real light source only sends light on",
+   "suggests": "may be thinking of the moon, or tapped too fast",
+   "next": "ask: would it still shine in a completely dark place?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two names that belong together",
+   "next": "say both names and what is different about them | then play again"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name that does not fit the clue",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "read the clue again | look the word up in the lesson together"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the three steps in backward order",
+   "suggests": "may have started from the end, or read the task the other way",
+   "next": "ask: which of these comes before the others? put a finger on it"
+  },
+  "swaps-two-steps": {
+   "looks": "two of the three steps have changed places",
+   "suggests": "may not be sure of this part yet, or tapped too fast",
+   "next": "tell the whole line in your own words, then place these three"
+  }
+ },
+ "lines": {
+  "own-light": "does it make its own light, or does it only send on light from something else?",
+  "own-light.own": "it makes its own light, so it can shine in a dark place",
+  "own-light.sent": "it makes no light we can see; light from something else bounces off it",
+  "moon-names": "which name fits the clue?",
+  "moon-names.why": "phase names tell how much of the lit half we see, and whether it grows; an eclipse is Earth's shadow",
+  "from-new": "start with the new moon. what comes next, and next? put these in order",
+  "from-new.why": "from new moon the lit part grows until full moon, then it shrinks",
+  "from-full": "start with the full moon. what comes next, and next? put these in order",
+  "from-full.why": "from full moon the lit part shrinks until new moon, then it grows again"
+ },
+ "tasks": [
+  {
+   "id": "own-light-or-not",
+   "can": "own",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "own-light",
+    "groups": {
+     "own": "makes its own light",
+     "sent": "only sends light on"
+    },
+    "items": [
+     {
+      "t": "the sun",
+      "g": "own",
+      "e": {
+       "sent": "thinks-it-only-reflects"
+      }
+     },
+     {
+      "t": "a star at night",
+      "g": "own",
+      "e": {
+       "sent": "thinks-it-only-reflects"
+      }
+     },
+     {
+      "t": "a candle flame",
+      "g": "own",
+      "e": {
+       "sent": "thinks-it-only-reflects"
+      }
+     },
+     {
+      "t": "a flash of lightning",
+      "g": "own",
+      "e": {
+       "sent": "thinks-it-only-reflects"
+      }
+     },
+     {
+      "t": "a glowing firefly",
+      "g": "own",
+      "e": {
+       "sent": "thinks-it-only-reflects"
+      }
+     },
+     {
+      "t": "a lamp that is switched on",
+      "g": "own",
+      "e": {
+       "sent": "thinks-it-only-reflects"
+      }
+     },
+     {
+      "t": "the full moon",
+      "g": "sent",
+      "e": {
+       "own": "thinks-it-makes-light"
+      }
+     },
+     {
+      "t": "a thin moon",
+      "g": "sent",
+      "e": {
+       "own": "thinks-it-makes-light"
+      }
+     },
+     {
+      "t": "the planet Venus, bright in the evening",
+      "g": "sent",
+      "e": {
+       "own": "thinks-it-makes-light"
+      }
+     },
+     {
+      "t": "a mirror in the sun",
+      "g": "sent",
+      "e": {
+       "own": "thinks-it-makes-light"
+      }
+     },
+     {
+      "t": "a cat's eyes in the headlights",
+      "g": "sent",
+      "e": {
+       "own": "thinks-it-makes-light"
+      }
+     },
+     {
+      "t": "the reflector on a bike",
+      "g": "sent",
+      "e": {
+       "own": "thinks-it-makes-light"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "name-the-moon",
+   "can": "names",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "moon-names",
+    "pairs": [
+     {
+      "q": "The whole round face is lit.",
+      "a": "full moon",
+      "near": [
+       "gibbous moon"
+      ]
+     },
+     {
+      "q": "The lit half faces away from us.",
+      "a": "new moon",
+      "near": [
+       "full moon",
+       "lunar eclipse"
+      ]
+     },
+     {
+      "q": "Only a thin curved strip is lit.",
+      "a": "crescent moon",
+      "near": [
+       "quarter moon",
+       "gibbous moon"
+      ]
+     },
+     {
+      "q": "Exactly half of the round face is lit.",
+      "a": "quarter moon",
+      "near": [
+       "gibbous moon",
+       "crescent moon"
+      ]
+     },
+     {
+      "q": "More than half is lit, but not all.",
+      "a": "gibbous moon",
+      "near": [
+       "quarter moon",
+       "crescent moon"
+      ]
+     },
+     {
+      "q": "The lit part grows a little each night.",
+      "a": "waxing moon",
+      "near": [
+       "waning moon",
+       "full moon"
+      ]
+     },
+     {
+      "q": "The lit part shrinks a little each night.",
+      "a": "waning moon",
+      "near": [
+       "waxing moon",
+       "new moon"
+      ]
+     },
+     {
+      "q": "Earth's shadow falls on the moon.",
+      "a": "lunar eclipse",
+      "near": [
+       "new moon"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "moon-in-order",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "from-new",
+      "steps": [
+       "new moon",
+       "waxing crescent",
+       "first quarter",
+       "waxing gibbous",
+       "full moon",
+       "waning gibbous",
+       "last quarter"
+      ]
+     },
+     {
+      "id": "from-full",
+      "steps": [
+       "full moon",
+       "waning gibbous",
+       "last quarter",
+       "waning crescent",
+       "new moon",
+       "waxing crescent",
+       "first quarter"
+      ]
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "two-moons-apart",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "when": "in the evening, before bedtime",
+      "later": "three days later",
+      "answer": "in the days after new moon the lit part grows; after full moon it shrinks, and the moon rises later each evening"
+     },
+     {
+      "when": "in the early morning, soon after the sun is up",
+      "later": "three days later",
+      "answer": "a moon that is still up in the early morning comes after full moon, so the lit part shrinks from day to day; if you cannot see it the second time, stop looking: it is near new moon and close to the sun"
+     },
+     {
+      "when": "in the evening, after dark",
+      "later": "four days later",
+      "answer": "in the days after new moon the lit part grows; after full moon it shrinks, and the moon rises later each evening"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "find out when the moon can be seen this week: a calendar or a weather page gives the rise and set times | choose a day when it is up {when} | cloudy: wait a day",
+   "ask": "draw the moon: a circle, then shade the dark part; mark which side is lit | ask: what will it look like {later} at the same time? will the lit part be bigger or smaller? will it stand in the same place? draw your guess | look again and compare | answer: {answer}; at the same time of day it stands farther toward the east",
+   "watch": [
+    {
+     "see": "the drawing shows the shape and the lit side",
+     "means": "looks closely at the real thing",
+     "next": "ask: is it waxing or waning? how do you know?"
+    },
+    {
+     "see": "draws the crescent they know from picture books",
+     "means": "may be drawing the idea, not what is up there",
+     "next": "ask: look again, where exactly does the light stop?"
+    },
+    {
+     "see": "draws it lit on the other side than a book shows",
+     "means": "may be right: books mostly show the view from the north; in the south it is the other way round, near the equator it can lie on its back",
+     "next": "ask: where on Earth was that book made?"
+    },
+    {
+     "see": "cannot find the moon",
+     "means": "it may be hidden, not risen, or near new moon",
+     "next": "look up the rise time, or try again in three days"
+    }
+   ],
+   "safety": "an adult goes along in the dark; stay away from roads | in the day: stand in the shade of a building and look at the part of the sky away from the sun; never look at the sun, least of all through binoculars or a camera"
+  },
+  {
+   "id": "make-a-moon",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "phase": "a full moon",
+      "answer": "the lamp is behind you, the ball in front and higher than your head"
+     },
+     {
+      "phase": "a new moon",
+      "answer": "the ball is on the same side as the lamp, a little above or below it, so the side toward you is dark"
+     },
+     {
+      "phase": "a quarter moon",
+      "answer": "the lamp is straight to your left or straight to your right"
+     },
+     {
+      "phase": "a thin crescent",
+      "answer": "the ball is nearly on the same side as the lamp, a little to the left or right of it"
+     }
+    ]
+   },
+   "materials": "a small ball that is light in color and not shiny, a white table tennis ball on a stick or a ball of white paper | a lamp with a weak bulb and no shade, at about the height of the head",
+   "setup": "dark room | the lamp is the sun, child's head is Earth, the ball is the moon | child holds the ball at arm's length, a little higher than the head, two big steps from the lamp",
+   "ask": "say: your eyes are the people on Earth. turn slowly on the spot, with the ball in front of you, and watch the light on it | ask: can you make {phase}? where is the lamp now? | answer: {answer} | then ask: how much of the whole ball does the lamp light, counting the side you cannot see? | answer: always half",
+   "watch": [
+    {
+     "see": "finds it, and says where the lamp is",
+     "means": "may link the phase to where the moon stands",
+     "next": "ask: which way did you turn? make the next one"
+    },
+    {
+     "see": "the ball goes dark when the lamp is behind the back",
+     "means": "the head is in the way: that is a lunar eclipse",
+     "next": "hold the ball higher than the head | say: the real moon mostly passes above or below Earth's shadow"
+    },
+    {
+     "see": "says the ball is changing",
+     "means": "the look changes; the lit half does not",
+     "next": "come and look from where I stand: how much is lit?"
+    },
+    {
+     "see": "cannot see the edge of the light",
+     "means": "too much light in the room, or a shiny ball",
+     "next": "draw the curtains, use a dull ball"
+    }
+   ],
+   "safety": "bare bulb is hot and bright: do not touch it, do not stare at it; cord out of the way | clear floor, turn slowly, one turn at a time"
+  },
+  {
+   "id": "mend-the-moon-idea",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "idea": "The dark part of the moon is Earth's shadow.",
+      "answer": "no: we are looking at the side of the moon the sun does not reach; Earth's shadow falls on the moon only in a lunar eclipse",
+      "check": "look for a half moon in the daytime: sun and moon are both up, so Earth cannot be between them"
+     },
+     {
+      "idea": "Clouds cover part of the moon.",
+      "answer": "no: clouds have ragged edges and drift past in minutes; the shape of the lit part stays all night",
+      "check": "look on a clear night, and again an hour later"
+     },
+     {
+      "idea": "The moon gets smaller and then grows again.",
+      "answer": "no: it is the same ball all the time; only the part of the lit side that we see changes",
+      "check": "look at a thin moon just after dusk: the dark part can often be seen faintly"
+     },
+     {
+      "idea": "People in other countries see a different phase tonight.",
+      "answer": "no: everyone sees the same phase on the same day; but it is turned round, so what is lit on the right in the north is lit on the left in the south",
+      "check": "ask someone who lives far away for a photo or a drawing, or look at a moon page for a far city"
+     }
+    ]
+   },
+   "materials": "the ball and lamp from the moon model, if you like",
+   "setup": "read the idea aloud as if a friend had said it",
+   "ask": "say: a friend says: {idea} | ask: is the friend right? what would you show them? | answer: {answer} | ask: how could they check it themselves? | {check}",
+   "watch": [
+    {
+     "see": "explains that we see more or less of the lit half",
+     "means": "has the main idea",
+     "next": "ask: what would people on the moon see when they look at Earth? | Earth has phases too"
+    },
+    {
+     "see": "says it is wrong, and gives no reason",
+     "means": "may know the right words only",
+     "next": "ask: what would we see if the friend were right?"
+    },
+    {
+     "see": "agrees with the friend",
+     "means": "a common idea; many adults hold one like it",
+     "next": "do the check together before you explain"
+    },
+    {
+     "see": "says the moon goes around Earth, and stops there",
+     "means": "half of the reason",
+     "next": "ask: and where is the light coming from?"
+    }
+   ],
+   "safety": "never look at the sun | flashlight and lamp not into eyes"
+  }
+ ],
+ "left_out": {
+  "why the same side always faces us": "later topic",
+  "solar eclipse": "named only; unsafe to watch without special glasses",
+  "moon landing": "history",
+  "pictures of phases to tap": "no game draws the moon; the names game uses words"
+ },
+ "sources": [
+  "https://science.nasa.gov/moon/moon-phases/",
+  "https://science.nasa.gov/moon/top-moon-questions/",
+  "https://scholars.uky.edu/en/publications/young-children-do-not-hold-the-classic-earths-shadow-misconceptio/"
+ ]
+}

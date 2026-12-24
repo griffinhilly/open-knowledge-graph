@@ -1,0 +1,135 @@
+{
+ "title": "More words for feelings",
+ "intro": "A closer word for a feeling can help your learner see what is going on, and helps others know what they need. Two or more feelings can be there at once, and often no single word is the right one.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "The child may know the mood and not yet the difference between the two words.",
+   "next": "Ask, \"What has to happen for each of the two words?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "The word may be new.",
+   "next": "Use the word in three small sentences today."
+  },
+  "starts-at-the-end": {
+   "means": "The child may have started at the strong end.",
+   "next": "Ask, \"Which is the smallest feeling? Start there.\""
+  },
+  "swaps-two-steps": {
+   "means": "The two words may seem equally strong.",
+   "next": "Say both: \"a bit uneasy\" or \"terrified.\" Ask which would make you run."
+  }
+ },
+ "tasks": {
+  "which-word": {
+   "title": "Which word fits?",
+   "about": "Checks whether the child can match a feeling word to what happened."
+  },
+  "weak-to-strong": {
+   "title": "From weak to strong",
+   "about": "Checks whether the child can order feeling words by how strong they are."
+  },
+  "bad-how": {
+   "title": "Bad how?",
+   "materials": "Nothing",
+   "setup": "Tell this story: {story} Then say that {who} says, \"I feel {wide}.\"",
+   "say": "Ask, \"What kind of {wide}? Which closer words could fit? Find two.\" They could be: {words}. For each word ask, \"What in the story makes it fit?\" Then ask what {who} might need if it is the first word, and if it is the second.",
+   "watch": [
+    {
+     "see": "Finds two words and a reason for each.",
+     "means": "The child sees that one event can hold more than one feeling.",
+     "next": "Ask, \"How could {who} find out which it is?\""
+    },
+    {
+     "see": "Stays with {wide}.",
+     "means": "It is a true word, and a wide one.",
+     "next": "Offer two words and ask which is closer."
+    },
+    {
+     "see": "Finds a word that is not on your list.",
+     "means": "It may be better than ours.",
+     "next": "Ask what makes it fit, and write it down."
+    },
+    {
+     "see": "Makes up a word.",
+     "means": "That is a fine start.",
+     "next": "Ask what it means. Look together for a known word near it."
+    }
+   ]
+  },
+  "story-for-a-word": {
+   "title": "A story for a word",
+   "materials": "Slips of paper with the words",
+   "setup": "The word is {word}. It means: {means}.",
+   "say": "\"Make up a story of three sentences. Someone in it feels this word, but do not say the word.\" Someone else guesses the word. All guesses that fit the story are right. Then ask, \"What one thing would you change so that the word no longer fits?\"",
+   "watch": [
+    {
+     "see": "The story makes the word fit.",
+     "means": "The child can use the word in a new place.",
+     "next": "Ask for the opposite word."
+    },
+    {
+     "see": "The guess is another word that also fits.",
+     "means": "Stories leave room.",
+     "next": "Ask, \"Which sentence could you add to make it clear?\""
+    },
+    {
+     "see": "Uses the word itself.",
+     "means": "It slips in easily.",
+     "next": "Laugh, and try once more."
+    },
+    {
+     "see": "Tells something true from their own life.",
+     "means": "The word met something real.",
+     "next": "Listen. It need not be a game now."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "No one has to act a feeling with their face. Use true stories only if the child wants to.",
+   "values": {
+    "hoped for something that did not come": "hoping for something that did not come"
+   }
+  },
+  "collect-a-word": {
+   "title": "Collect a word",
+   "materials": "A notebook, or a sheet on the wall",
+   "setup": "Help the child ask {who}.",
+   "say": "The child asks, \"Is there a word for a feeling that you like, or that your family or language uses, and that we may not know? When do you feel it?\" The child writes the word and one example. Then ask, \"Do we have one word for it, or do we need a whole sentence?\"",
+   "watch": [
+    {
+     "see": "Brings back a word with an example.",
+     "means": "The child can learn a word from its use.",
+     "next": "Use the word at supper."
+    },
+    {
+     "see": "Says it cannot be translated.",
+     "means": "This is often true of feeling words.",
+     "next": "Ask, \"How many words do you need to explain it?\""
+    },
+    {
+     "see": "Brings back a common word.",
+     "means": "It counts too.",
+     "next": "Ask what that person means by it. People differ."
+    }
+   ],
+   "safety": "Go online only together with you, and only with people you know."
+  }
+ },
+ "lines": {
+  "word": "Which word fits this best? Tap one. Then tap the check mark.",
+  "word.why": "Try each word in \"I feel ..., because ...\". Only one of them fits the clue well.",
+  "cross": "How cross? Put them in order, from weakest to strongest. Tap them in order. Then tap the check mark.",
+  "cross.why": "Annoyed is small, angry is bigger, and furious is as big as it gets.",
+  "afraid": "How afraid? Put them in order, from weakest to strongest. Tap them in order. Then tap the check mark.",
+  "afraid.why": "Uneasy is small, scared is bigger, and terrified is as big as it gets.",
+  "down": "How sad? Put them in order, from weakest to strongest. Tap them in order. Then tap the check mark.",
+  "down.why": "A bit down is small, very sad is bigger, and heartbroken is about as big as it gets.",
+  "glad": "How glad? Put them in order, from weakest to strongest. Tap them in order. Then tap the check mark.",
+  "glad.why": "Pleased is small, very happy is bigger, and overjoyed is as big as it gets.",
+  "startled": "How surprised? Put them in order, from weakest to strongest. Tap them in order. Then tap the check mark.",
+  "startled.why": "A little is small, very is bigger. Thunderstruck means so surprised that you can hardly speak."
+ }
+}

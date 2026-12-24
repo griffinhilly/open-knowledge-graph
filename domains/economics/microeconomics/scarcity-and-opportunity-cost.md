@@ -19,41 +19,59 @@ status: validated
 # Scarcity and Opportunity Cost
 
 ## Core Idea
-Scarcity is the fundamental economic problem: resources are limited while human wants are unlimited. Because of scarcity, every choice involves a tradeoff, and the opportunity cost of any decision is the value of the best alternative foregone. Opportunity cost is not just monetary — it includes time, effort, and any sacrificed option. This concept underlies all of microeconomic reasoning about individual and firm behavior.
+Scarce means there is not enough of something for everything people would like to do with it. Time, money, space and materials can all be scarce. So people must choose, and each choice gives something up. The opportunity cost of a choice is the best thing you gave up for it. Only that one counts, not all the others together. It is not only about money: an hour, a seat or a spot on the shelf counts as well. Say you have one free hour. You like swimming best and drawing next. You swim. The opportunity cost is drawing.
 
 ## How It's Best Learned
-Work through concrete personal examples (time spent studying vs. working) before abstract ones. Practice identifying both explicit and implicit costs in scenarios. The production possibilities frontier provides a visual anchor for this concept.
+Keep to small choices. Nobody has to tell what the family can pay.
+
+1. Think of one free hour. Write four things you would like to do, one on each slip of paper.
+2. Put them in order with the best on top. The top one is your choice. The second one is its opportunity cost.
+3. Ask why slips three and four do not count. Without the first you would do the second, not all of them.
+4. Look for what is scarce in small stories. Two parties at the same hour is about time. A full suitcase is about space. One egg and two recipes is about materials.
+5. Look at something free. A free puppy costs time, food and room.
+6. Ask someone else to put the same slips in order. A different order is not wrong.
+
+Stuck? Take away the thing you chose and ask, "What would I do now?"
 
 ## Common Misconceptions
-- Opportunity cost is often confused with monetary cost alone; the full cost includes non-monetary alternatives.
-- Students often count only one foregone option, but opportunity cost is specifically the *best* alternative, not all alternatives combined.
+- Cost means money. (Time, space or work can be the cost.)
+- The opportunity cost is everything you did not choose. (Only the best of those counts, because you could have done only one.)
+- Free things cost nothing. (A free show costs the evening.)
+- Only poor people face scarcity. (A rich person too has 24 hours in a day.)
+- A good choice has no opportunity cost. (Every choice has one. A good choice is worth it.)
 
 ## Questions
 
 ```yaml
-- question: "You spend a Saturday afternoon playing video games instead of working a 4-hour shift at $15/hour or studying for an exam you feel prepared for. What is the opportunity cost of gaming?"
+- question: "Lena has one free afternoon. She likes the pool best, then the zoo, then a movie. She goes to the pool. What is the opportunity cost?"
   type: multiple-choice
-  options: ["$60, because that is what you could have earned", "The combined value of the work shift plus studying", "The value of whichever alternative you valued most — likely $60 if the job was your best option", "Zero, because you chose freely"]
+  options: ["The zoo and the movie together", "The price of the pool ticket", "The trip to the zoo", "Nothing, because she chose freely"]
   answer: 2
-  explanation: "Opportunity cost is the value of the single best alternative foregone, not the sum of all alternatives. If working ($60) was the most valuable option you gave up, that is the opportunity cost. Summing all alternatives is a common error — you could only have done one other thing with that time."
+  explanation: "The zoo is the best thing she gave up. She could not have done both others that afternoon. The ticket is money she paid. Choosing freely still gives something up."
 
-- question: "A student who attends a free university (zero tuition) still faces an opportunity cost of attending college."
+- question: "A free concert still has an opportunity cost for the people who go."
   type: true-false
   answer: true
-  explanation: "Opportunity cost is not just monetary. Even with free tuition, a student gives up the income they could have earned by working full-time, plus time that could go toward other pursuits. These foregone alternatives — especially foregone wages — are real opportunity costs even when no money changes hands."
+  explanation: "They pay no money, but the evening is gone. What it costs each of them is the best other thing they would have done that evening."
 
-- question: "Why does scarcity force every economic decision to have an opportunity cost?"
+- question: "Why does every choice about something scarce have an opportunity cost?"
   type: short-answer
-  answer: "Because resources (time, money, materials) are limited, choosing one use of a resource means giving up other possible uses. If resources were unlimited, all alternatives could be pursued simultaneously and nothing would need to be sacrificed."
-  explanation: "Scarcity is the root of all tradeoffs. The moment a resource is finite, allocating it to one purpose forecloses others — and the value of the best foreclosed option is the opportunity cost. This is why opportunity cost is present in every economic decision, even non-monetary ones."
+  answer: "Because there is not enough for everything. What you use for one thing cannot be used for another. The best other use is what you give up."
+  explanation: "With endless time, money and space you could do it all and give up nothing. An hour, a dollar or a shelf can be used only once."
 ```
 
 ## Explainer
 
-Scarcity does not mean poverty or shortage in the everyday sense — it means that no society has enough resources to satisfy all of the things its members want. Time, land, labor, and capital are all finite. This simple observation has a powerful implication: every use of a resource is a choice, and every choice comes at the expense of something else.
+Scarce does not mean rare, and it does not mean poor. It means there is not enough of something for everything we would like to do with it. The time before bed can be scarce. So can the seats in a car, the space on a shelf or the eggs for two recipes.
 
-The concept of opportunity cost makes that tradeoff concrete. When you choose one option, you give up the opportunity to pursue the alternatives. But opportunity cost is not the sum of everything you gave up — it is the value of the single best alternative you sacrificed. If you have an evening and could either earn $50 tutoring, watch a movie you would value at $20, or go to dinner you would value at $35, and you choose to tutor, your opportunity cost is $35 (the dinner), not $105. You only had one evening; you can only forgo one thing at a time.
+So we choose, and every choice gives something up. The best thing you give up is called the **opportunity cost**.
 
-This precision matters. A common mistake is to think of opportunity cost as either purely monetary (ignoring non-monetary value like enjoyment or rest) or as the sum of all alternatives (ignoring that you can only forgo the next-best, not everything at once). An economics student who attends college is giving up years of full-time earnings — even if tuition is free. A government that builds a highway is giving up whatever else that land and those funds could have produced. Neither calculation is about cash alone.
+Say you have one free evening. A movie is worth most to you, then a game with a friend, then a book. You go to the movie. The opportunity cost is the game. It is not the game and the book, because you had only one evening.
 
-Opportunity cost is the invisible price tag on every decision. Markets and prices often reveal it explicitly — when you pay $40 for a concert ticket, the market is signaling what others value that money for. But many of the most important opportunity costs in life are implicit: the career path not taken, the hours spent commuting rather than working, the research funding allocated to one disease rather than another. Learning to see these hidden costs is the first step in thinking like an economist.
+You can try it with numbers, too. You have one free hour. You can earn 8 dollars raking leaves, 5 dollars washing a car or 3 dollars walking a dog. You rake. The opportunity cost is 5 dollars, the best one you gave up. It is not 5 + 3 = 8.
+
+Cost is not only money. A free concert costs an evening. A town that turns an empty lot into a park gives up the library that could have stood there.
+
+People put things in different orders. That means the same choice can cost two people different things.
+
+This can help you decide. Before you choose, ask, "What is the best thing I give up? Is this worth more to me?" A cost does not make a choice bad. Good choices have one, too.

@@ -1,0 +1,394 @@
+{
+ "topic": "heart-and-blood",
+ "understand": {
+  "loop": "blood goes round and round: body, heart, lungs, heart again, body",
+  "load": "it picks things up in one place and drops them off in another: oxygen, food, water, waste",
+  "twice": "on each round it passes through the heart two times",
+  "red": "blood is always red: brighter with a lot of oxygen, darker with less; veins only look blue through skin",
+  "tubes": "it stays inside blood vessels, big ones near the heart, very thin ones elsewhere"
+ },
+ "can": {
+  "round": {
+   "claim": "produce",
+   "does": "puts the stops of the round trip in order"
+  },
+  "load": {
+   "claim": "recognize",
+   "does": "tells what blood picks up and what it drops off at a place"
+  },
+  "walk": {
+   "claim": "produce",
+   "does": "walks the round trip and carries the right load"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds the mistake in someone's map and says why it matters"
+  },
+  "myth": {
+   "claim": "transfer",
+   "does": "answers a common wrong idea about blood"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "ask: who has a lot of it here, and who needs it?"
+  },
+  "forgets-the-swap": {
+   "looks": "mixes up which way oxygen or waste gas goes",
+   "suggests": "may know that blood carries both, not yet where each gets on and off",
+   "next": "say: oxygen gets on at the lungs and off at the muscle; waste gas goes the other way"
+  },
+  "food-and-water-the-wrong-way": {
+   "looks": "mixes up where food or water gets on and off",
+   "suggests": "may think food goes straight from the stomach to the muscles",
+   "next": "trace it: small intestine, blood, muscle"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps in exactly the opposite order",
+   "suggests": "may be starting from the end, or may have read the question the other way round",
+   "next": "ask: where does the trip in the question begin?"
+  },
+  "swaps-two-steps": {
+   "looks": "has the steps in a mixed order",
+   "suggests": "may know the steps and not yet what leads to what | with three steps this can also be a guess",
+   "next": "draw the round trip and follow it with a finger"
+  }
+ },
+ "lines": {
+  "load": "does blood pick this up here, or drop it off?",
+  "load.on": "there is plenty of it here, so blood takes it away",
+  "load.off": "blood has brought it here and leaves it",
+  "toe": "start with blood in the toe. tap the stops in order",
+  "toe.why": "from the body to the heart, to the lungs, back to the heart, and out again",
+  "oxygen": "follow some oxygen from the air to a leg muscle. tap the steps in order",
+  "oxygen.why": "air, lungs, blood, heart, muscle",
+  "waste": "follow waste gas from a leg muscle out of the body. tap the steps in order",
+  "waste.why": "muscle, blood, heart, lungs, air"
+ },
+ "tasks": [
+  {
+   "id": "round-trip",
+   "can": "round",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "toe",
+      "steps": [
+       "Blood leaves the toe through a vein",
+       "It flows into the right side of the heart",
+       "The heart pumps it to the lungs",
+       "It picks up oxygen",
+       "It flows into the left side of the heart",
+       "The heart pumps it out to the body"
+      ]
+     },
+     {
+      "id": "oxygen",
+      "steps": [
+       "Air comes in through the nose",
+       "Air reaches tiny sacs in the lungs",
+       "Oxygen passes into the blood",
+       "The blood reaches the heart",
+       "The heart pumps the blood toward the leg",
+       "The leg muscle uses the oxygen"
+      ]
+     },
+     {
+      "id": "waste",
+      "steps": [
+       "A leg muscle makes waste gas",
+       "The blood in the leg picks up the gas",
+       "The blood reaches the heart",
+       "The heart pumps the blood to the lungs",
+       "The gas passes into the air in the lungs",
+       "You breathe the gas out"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "on-or-off",
+   "can": "load",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "load",
+    "groups": {
+     "on": "blood picks it up here",
+     "off": "blood drops it off here"
+    },
+    "items": [
+     {
+      "t": "Oxygen, in the lungs",
+      "g": "on",
+      "e": {
+       "off": "forgets-the-swap"
+      }
+     },
+     {
+      "t": "Waste gas, in a leg muscle",
+      "g": "on",
+      "e": {
+       "off": "forgets-the-swap"
+      }
+     },
+     {
+      "t": "Waste gas, in the brain",
+      "g": "on",
+      "e": {
+       "off": "forgets-the-swap"
+      }
+     },
+     {
+      "t": "Waste gas, in the skin of a toe",
+      "g": "on",
+      "e": {
+       "off": "forgets-the-swap"
+      }
+     },
+     {
+      "t": "Sugar from food, in the small intestine",
+      "g": "on",
+      "e": {
+       "off": "food-and-water-the-wrong-way"
+      }
+     },
+     {
+      "t": "Water, in the large intestine",
+      "g": "on",
+      "e": {
+       "off": "food-and-water-the-wrong-way"
+      }
+     },
+     {
+      "t": "Oxygen, in a leg muscle",
+      "g": "off",
+      "e": {
+       "on": "forgets-the-swap"
+      }
+     },
+     {
+      "t": "Oxygen, in the brain",
+      "g": "off",
+      "e": {
+       "on": "forgets-the-swap"
+      }
+     },
+     {
+      "t": "Oxygen, in the skin of a toe",
+      "g": "off",
+      "e": {
+       "on": "forgets-the-swap"
+      }
+     },
+     {
+      "t": "Waste gas, in the lungs",
+      "g": "off",
+      "e": {
+       "on": "forgets-the-swap"
+      }
+     },
+     {
+      "t": "Sugar from food, in a running muscle",
+      "g": "off",
+      "e": {
+       "on": "food-and-water-the-wrong-way"
+      }
+     },
+     {
+      "t": "Waste to be made into pee, in the kidneys",
+      "g": "off"
+     }
+    ]
+   }
+  },
+  {
+   "id": "walk-the-loop",
+   "can": "walk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "LEG",
+      "BRAIN",
+      "HAND"
+     ]
+    }
+   },
+   "materials": "four sheets of paper | a marker | about six small yellow things and six small green things, such as paper scraps",
+   "setup": "write LUNGS, HEART LEFT, HEART RIGHT and {place} on the sheets | lay the two heart sheets side by side, lungs on one side of them, {place} on the other | yellow is oxygen, green is waste gas; put yellow at the lungs, green at {place}",
+   "ask": "say: you are the blood. begin at {place}, and take along what has to go | tell what you pick up and drop off | how often do you pass the heart in one round? | answer: {place}, right heart, lungs, left heart, {place}; two times | green goes from {place} to the lungs, yellow from the lungs to {place}",
+   "watch": [
+    {
+     "see": "passes the heart twice and swaps the loads in the right places",
+     "means": "may see the round trip as a whole",
+     "next": "ask: why does it go back to the heart before the long trip?"
+    },
+    {
+     "see": "goes straight from the lungs to {place}",
+     "means": "very common: the heart seems needed only once",
+     "next": "ask: who gives it the push for the long way?"
+    },
+    {
+     "see": "carries both colors all the way",
+     "means": "knows that blood carries things, not yet where they get off",
+     "next": "stop at each sheet: who needs this here?"
+    },
+    {
+     "see": "asks why books draw blood in red and blue",
+     "means": "has looked at such a map",
+     "next": "say: the colors only show which blood has more oxygen; real blood is always red, bright or dark"
+    }
+   ],
+   "safety": "clear floor, walk, do not run | paper on a smooth floor slips: tape it down | small scraps: not for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "mend-the-map",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "map": "heart, then leg, then heart, then leg, and so on",
+      "answer": "the lungs are missing; the blood would get no new oxygen and could not get rid of waste gas",
+      "hint": "where does the blood get new oxygen?"
+     },
+     {
+      "map": "lungs, then heart, then leg, and there it stops",
+      "answer": "the way back is missing; blood is not used up in the leg, it returns to the heart and goes round again",
+      "hint": "what happens to the drop after the leg?"
+     },
+     {
+      "map": "heart, then lungs, then leg, then heart",
+      "answer": "after the lungs the blood goes back to the heart first; that gives it a strong push for the long way",
+      "hint": "who gives the blood its push after the lungs?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw or write this for child: {map} | say: someone drew this map of the way blood goes; one thing is wrong",
+   "ask": "ask: what is wrong? mend it | what would go wrong in a body like that? | answer: {answer}",
+   "watch": [
+    {
+     "see": "mends it and says what would go wrong",
+     "means": "may understand what each stop is for",
+     "next": "child draws a map with a new mistake for you"
+    },
+    {
+     "see": "mends it, gives no reason",
+     "means": "may remember a picture",
+     "next": "ask: what does the blood get there?"
+    },
+    {
+     "see": "finds another thing to mend, such as a missing part",
+     "means": "may be right: every map leaves things out",
+     "next": "say yes, and look at the arrows once more"
+    },
+    {
+     "see": "sees no mistake",
+     "means": "the map looks tidy",
+     "next": "follow one drop with a finger: {hint}"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "blood-questions",
+   "can": "myth",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "good light",
+      "q": "My veins look blue, so is the blood in them blue?",
+      "look": "look at the inside of a wrist, if veins show there",
+      "answer": "no; it is dark red; skin and light make the vein look blue; on some skins veins look green or hardly show"
+     },
+     {
+      "need": "none",
+      "q": "Is blood only in the places where I bleed?",
+      "look": "think of a scrape on a knee and one on an elbow",
+      "answer": "it is nearly everywhere in the body, in vessels, some thinner than a hair"
+     },
+     {
+      "need": "none",
+      "q": "Does the heart make the blood?",
+      "look": "think about what the heart does with it",
+      "answer": "no, it pumps it; new blood cells are made in the marrow, inside bones"
+     },
+     {
+      "need": "none",
+      "q": "Does the body use the blood up, so that it needs new blood every day?",
+      "look": "think of a bus that goes round",
+      "answer": "no; the same blood goes round again and again; only its worn-out cells are replaced, bit by bit"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "someone asks: \"{q}\"",
+   "ask": "ask: what would you answer? | {look} | answer: {answer} | how could you check it: which book, page or person?",
+   "watch": [
+    {
+     "see": "answers with a reason",
+     "means": "may be able to use what they know",
+     "next": "ask: how would you show it to a younger child?"
+    },
+    {
+     "see": "says yes, it is so",
+     "means": "many grown-ups think so too",
+     "next": "look at the evidence together, then ask again"
+    },
+    {
+     "see": "does not like to talk about blood",
+     "means": "many people feel queasy",
+     "next": "stop, or talk about it as a delivery service"
+    },
+    {
+     "see": "knows the answer, not why",
+     "means": "a good start",
+     "next": "look it up together"
+    }
+   ],
+   "safety": "only look at skin; do not press, tie or prick anything"
+  }
+ ],
+ "left_out": {
+  "pulse and counting": "my-heart-beats",
+  "length of all vessels": "the famous number is doubtful",
+  "names of the four chambers": "later",
+  "cuts and first aid": "another topic"
+ },
+ "sources": [
+  "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+  "https://askabiologist.asu.edu/questions/is-blood-blue (search summary)",
+  "https://scilit.com/publications/aaa128400f42bf865379baead88c0468 (Arnaudin and Mintzes 1985, record only)",
+  "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"
+ ]
+}

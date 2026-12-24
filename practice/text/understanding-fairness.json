@@ -1,0 +1,167 @@
+{
+ "title": "Fairness",
+ "intro": "Your child is learning that fair can mean the same for each, more for who needs more, or more for who did more, and that no one idea fits every time. Before judging it helps to ask what is not yet known.",
+ "errors": {
+  "mixes-same-and-need": {
+   "means": "Both sound friendly.",
+   "next": "Ask, \"Does each one get just as much here?\""
+  },
+  "mixes-need-and-deed": {
+   "means": "In both, somebody gets more.",
+   "next": "Ask, \"Does somebody get it because of what they did, or because of what they lack?\""
+  },
+  "mixes-same-and-deed": {
+   "means": "Your child has the word \"fair\" for both.",
+   "next": "Ask, \"Would each one get as much, whatever they did?\""
+  },
+  "goes-by-liking": {
+   "means": "Your child wants to stand by somebody.",
+   "next": "Ask, \"And if it were somebody you do not know?\""
+  },
+  "looks-only-at-own-part": {
+   "means": "Your child fears getting too little.",
+   "next": "Ask, \"What would somebody who is not in it want to know?\""
+  },
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and say what makes it belong there."
+  }
+ },
+ "tasks": {
+  "which-idea-of-fair": {
+   "title": "Which idea of fair?",
+   "about": "This checks whether your child can hear which idea of fair is behind a sentence."
+  },
+  "what-must-you-know-first": {
+   "title": "What must you know first?",
+   "about": "This checks whether your child can pick what one has to know before judging."
+  },
+  "three-boxes-at-the-fence": {
+   "title": "Boxes at the fence",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw a fence 130 cm high. Three people want to look over it. When they stand on the ground, Ana's eyes are at 140 cm, Ben's at 110 cm and Kim's at 75 cm. There are {boxes}, each 30 cm high.",
+   "say": "First give one box to each, as far as they go, and ask, \"Who can see now? Work it out.\" Then ask, \"Is there a way for all three to see?\" The answer: {answer} Ask, \"Which way do you find fair, and why?\" Then ask, \"What else could one change, apart from the boxes?\" Some answers: a fence with gaps, taking turns, looking from somewhere else.",
+   "watch": [
+    {
+     "see": "Reckons it out and gives a reason.",
+     "means": "Your child may tell equal from fair in this case.",
+     "next": "Ask, \"When would one box each be the fairer way?\" For instance, when all of them want to sit on them."
+    },
+    {
+     "see": "Says one each is fair.",
+     "means": "Your child goes by the same for each.",
+     "next": "Ask, \"Who can see now?\""
+    },
+    {
+     "see": "Says Ana needs none.",
+     "means": "Your child sees the need.",
+     "next": "Ask, \"What if Ana says, 'But I had one too'? What do you say to her?\""
+    },
+    {
+     "see": "Wants to try it with real boxes.",
+     "means": "Your child likes to do it.",
+     "next": "Try it only on the floor, with cups and dolls."
+    }
+   ],
+   "safety": "Do this on paper only. Nobody climbs on stacked boxes.",
+   "values": {
+    "one each: Ana 170, Ben 140, Kim 105, so Kim does not see; Ana none, Ben one, Kim two: 140, 140, 135, all see": "With one each, Ana is at 170, Ben at 140 and Kim at 105, so Kim does not see. With none for Ana, one for Ben and two for Kim, they are at 140, 140 and 135, and all see.",
+    "Ana and Ben one each: Kim does not see; both for Kim: 135, then Ben does not see; with two boxes there is no way for all three at once, so they need turns or another place": "With one box each for Ana and Ben, Kim does not see. With both for Kim, Kim is at 135, and then Ben does not see. With two boxes there is no way for all three at once, so they need turns or another place.",
+    "one each and one left over: Ana 170, Ben 140, Kim with two 135, all see; or Ana none and one box to sit on": "With one each and one left over for Kim, Ana is at 170, Ben at 140 and Kim, on two boxes, at 135, and all see. Or Ana takes none, and one box is left to sit on."
+   }
+  },
+  "you-do-not-know-which-one": {
+   "title": "Which one will you be?",
+   "materials": "Two slips of paper and a pencil.",
+   "setup": "Make a rule for {what}. But you do not know yet who you will be: {roles}. Write the roles on slips and turn them face down.",
+   "say": "Make the rule together, in three sentences at most. Only then does each of you draw a slip, and that is who you are now. Ask, \"Is the rule still all right for you? What would you change?\" Something to think of: {think}. Ask, \"How did it help not to know who you would be?\"",
+   "watch": [
+    {
+     "see": "Thinks of all roles while making the rule.",
+     "means": "Your child may see a rule from outside.",
+     "next": "Ask, \"Which rule at home should we look at like that?\" Then do it truthfully."
+    },
+    {
+     "see": "Makes a rule that suits themselves.",
+     "means": "Your child forgets the slips.",
+     "next": "Say, \"Careful, you may be the other one.\""
+    },
+    {
+     "see": "Wants to change the rule after drawing.",
+     "means": "Your child now sees the other side.",
+     "next": "Good. Ask, \"What had we not thought of?\""
+    },
+    {
+     "see": "Says, \"Then nobody gets anything.\"",
+     "means": "Your child is being careful.",
+     "next": "Ask, \"Is there a way in which it is good for both?\""
+    }
+   ]
+  },
+  "that-is-not-fair-what-now": {
+   "title": "Not fair. What now?",
+   "materials": "Nothing.",
+   "setup": "You tell and your child thinks along. Say, \"{story}\"",
+   "say": "Ask, \"What is unfair here? What would {who} like to have instead?\" Help your child say it in three short parts: what happened, why it is unfair, what I would like. One way: {way} Ask, \"Whom could {who} say it to?\" {end}",
+   "watch": [
+    {
+     "see": "Says what happened and what should be different.",
+     "means": "Your child may speak up without insulting anybody.",
+     "next": "Ask, \"And if they say no?\" Ask for the reason, or ask somebody else."
+    },
+    {
+     "see": "Says only, \"That is mean!\"",
+     "means": "Your child feels it and has no words for it yet.",
+     "next": "Ask, \"What exactly should be different tomorrow?\""
+    },
+    {
+     "see": "Says it is no use anyway.",
+     "means": "Your child may have tried it before.",
+     "next": "Ask, \"Who would listen?\" Take it seriously, and do something yourself if it is real."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Being treated worse for who one is, is not for a child to argue out alone. A grown-up steps in. Being hit, hurt or scared, or touched when you do not want it, is never a question of fair shares, turns or rules. Nobody has to give a good reason. Go, and tell a grown-up. If that one does not help, tell the next one.",
+   "values": {
+    "Some say to Omar: you talk funny, you cannot be in our play.": "Some say to Omar, 'You talk funny. You cannot be in our play.'",
+    "The coach says: girls may not be goalkeepers.": "The coach says, 'Girls may not be goalkeepers.'",
+    "I have set the table all week; he has not once; I would like us to take turns": "\"I have set the table all week. He has not once. I would like us to take turns.\"",
+    "you leave me out because of how I speak; that is unfair": "\"You leave me out because of how I speak. That is unfair.\"",
+    "I was quiet and still lost my free time; could only those who were loud put it right?": "\"I was quiet and still lost my free time. Could only those who were loud put it right?\"",
+    "I would like to try out for goalkeeper like everybody else": "\"I would like to try out for goalkeeper like everybody else.\"",
+    "say: such things can be settled at home; try it with a list": "Say, \"Such things can be settled at home. Try it with a list.\"",
+    "say: if he feels safe with that teacher, he can say it calmly after class, perhaps with a friend beside him; if not, he tells another grown-up": "Say, \"If Finn feels safe with that teacher, Finn can say it calmly after class, perhaps with a friend beside him. If not, Finn tells another grown-up.\"",
+    "say: that is not Omar's fault, and not for him to solve alone; he tells a teacher; if that one does not help, the next one: the principal, or a grown-up at home": "Say, \"That is not Omar's fault, and not for Omar to solve alone.\" Omar tells a teacher. If that one does not help, he tells the next one: the principal, or a grown-up at home.",
+    "say: being left out for being a girl is unfair; she tells a grown-up she trusts, who talks to the coach; if that does not help, the next one": "Say, \"Being left out for being a girl is unfair.\" Zoe tells a grown-up she trusts, who talks to the coach. If that does not help, she tells the next one."
+   }
+  }
+ },
+ "lines": {
+  "idea": "Which idea of fair is behind this sentence? Tap one. Then tap the check mark.",
+  "idea.same": "Each one gets just as much, whoever they are and whatever they did.",
+  "idea.need": "Somebody gets something because they lack it or cannot do without.",
+  "idea.did": "Somebody gets something because of what they did.",
+  "know.pay": "What would help you most to decide? Tap one. Then tap the check mark.",
+  "know.pay.why": "If both raked the same, it looks odd. If Kim raked twice as long, it looks different.",
+  "know.cookie": "What would help you most to decide? Tap one. Then tap the check mark.",
+  "know.cookie.why": "If all the others have had one, it is her turn.",
+  "know.recess": "What would help you most to decide? Tap one. Then tap the check mark.",
+  "know.recess.why": "Many people find it unfair to punish those who did nothing.",
+  "know.first": "What would help you most to decide? Tap one. Then tap the check mark.",
+  "know.first.why": "If a die decided it, it is luck. If Leo decided it himself, it is something else.",
+  "know.ball": "What would help you most to decide? Tap one. Then tap the check mark.",
+  "know.ball.why": "Maybe a window broke, or somebody sleeps by day. Then one can look for another place or time.",
+  "know.bed": "What would help you most to decide? Tap one. Then tap the check mark.",
+  "know.bed.why": "Younger children mostly need more sleep.",
+  "know.club": "What would help you most to decide? Tap one. Then tap the check mark.",
+  "know.club.why": "A full club is one reason. If it is because of how Sam looks, speaks or believes, it is unfair, and a grown-up has to know.",
+  "know.jobs": "What would help you most to decide? Tap one. Then tap the check mark.",
+  "know.jobs.why": "One day alone does not show it. Look at the whole week.",
+  "know.time": "What would help you most to decide? Tap one. Then tap the check mark.",
+  "know.time.why": "The teacher may say that there is a reason and keep it private. If you need more time too, ask for yourself."
+ }
+}

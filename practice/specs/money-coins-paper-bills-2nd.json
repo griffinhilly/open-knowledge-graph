@@ -1,0 +1,599 @@
+{
+ "topic": "money-coins-paper-bills-2nd",
+ "understand": {
+  "worth": "count what each piece is worth, not how many pieces there are",
+  "split": "count bills as dollars and coins as cents; 100 cents make one more dollar",
+  "trade": "small bills can be traded for a larger one, the amount stays",
+  "now": "the US has stopped making new pennies; those we have still count; where no pennies are at hand, cash may be rounded to the nearest 5 cents"
+ },
+ "can": {
+  "bills": {
+   "claim": "produce",
+   "does": "counts bills of $10, $5 and $1"
+  },
+  "coins": {
+   "claim": "produce",
+   "does": "counts quarters, dimes and nickels"
+  },
+  "more": {
+   "claim": "recognize",
+   "does": "tells which of two heaps is worth more"
+  },
+  "drawer": {
+   "claim": "transfer",
+   "does": "counts a cash drawer and makes the heap smaller"
+  },
+  "round": {
+   "claim": "transfer",
+   "does": "pays cash when there are no pennies"
+  }
+ },
+ "errors": {
+  "counts-each-kind-once": {
+   "looks": "counts one bill of each kind",
+   "suggests": "may read past the number in front",
+   "next": "lay out all the bills"
+  },
+  "counts-the-pieces": {
+   "looks": "goes by how many pieces there are",
+   "suggests": "may go by the number of pieces, not by their worth",
+   "next": "write the worth on each piece, then add"
+  },
+  "one-bill-off": {
+   "looks": "is off by one bill",
+   "suggests": "may have lost track",
+   "next": "touch each bill and say the running total"
+  },
+  "counts-the-coins": {
+   "looks": "gives the number of coins",
+   "suggests": "may count things, not cents",
+   "next": "write the cents under each coin, then add"
+  },
+  "one-off": {
+   "looks": "one too few or one too many",
+   "suggests": "may have lost count, or typed the wrong number",
+   "next": "count again, a finger on each step"
+  },
+  "swaps-dime-and-nickel": {
+   "looks": "takes 5 for a dime and 10 for a nickel",
+   "suggests": "may go by size: the nickel is larger",
+   "next": "lay two nickels beside one dime: a fair trade"
+  },
+  "goes-by-the-largest-piece": {
+   "looks": "goes by the largest bill or coin",
+   "suggests": "may stop at the first piece",
+   "next": "add up the other side to the end"
+  },
+  "adds-wrong": {
+   "looks": "calls them the same when they differ",
+   "suggests": "may have lost a piece while adding",
+   "next": "make both heaps from paper and count again"
+  }
+ },
+ "lines": {
+  "who": "Which is worth more?",
+  "who.a": "write the worth of every piece and add: the first comes to more",
+  "who.b": "write the worth of every piece and add: the second comes to more",
+  "who.same": "write the worth of every piece and add: both come to the same",
+  "bills.b17": "How much is that?",
+  "bills.b17.why": "10 + 5 + 2 × 1 = 17",
+  "bills.b13": "How much is that?",
+  "bills.b13.why": "2 × 5 + 3 × 1 = 13",
+  "bills.b21": "How much is that?",
+  "bills.b21.why": "10 + 2 × 5 + 1 = 21",
+  "bills.b24": "How much is that?",
+  "bills.b24.why": "2 × 10 + 4 × 1 = 24",
+  "bills.b16": "How much is that?",
+  "bills.b16.why": "3 × 5 + 1 = 16",
+  "bills.b11": "How much is that?",
+  "bills.b11.why": "5 + 6 × 1 = 11",
+  "bills.b28": "How much is that?",
+  "bills.b28.why": "2 × 10 + 5 + 3 × 1 = 28",
+  "bills.b25": "How much is that?",
+  "bills.b25.why": "10 + 3 × 5 = 25",
+  "bills.b22": "How much is that?",
+  "bills.b22.why": "4 × 5 + 2 × 1 = 22",
+  "bills.b35": "How much is that?",
+  "bills.b35.why": "3 × 10 + 5 = 35",
+  "bills.b19": "How much is that?",
+  "bills.b19.why": "10 + 9 × 1 = 19",
+  "bills.b14": "How much is that?",
+  "bills.b14.why": "2 × 5 + 4 × 1 = 14"
+ },
+ "tasks": [
+  {
+   "id": "a-stack-of-bills",
+   "can": "bills",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "bills",
+    "items": [
+     {
+      "id": "b17",
+      "show": "one $10 bill, one $5 bill, two $1 bills",
+      "a": "$17",
+      "no": {
+       "$18": "one-bill-off",
+       "$27": "one-bill-off"
+      }
+     },
+     {
+      "id": "b13",
+      "show": "two $5 bills, three $1 bills",
+      "a": "$13",
+      "no": {
+       "$5": "counts-the-pieces",
+       "$18": "one-bill-off"
+      }
+     },
+     {
+      "id": "b21",
+      "show": "one $10 bill, two $5 bills, one $1 bill",
+      "a": "$21",
+      "no": {
+       "$16": "counts-each-kind-once",
+       "$20": "one-bill-off"
+      }
+     },
+     {
+      "id": "b24",
+      "show": "two $10 bills, four $1 bills",
+      "a": "$24",
+      "no": {
+       "$25": "one-bill-off",
+       "$34": "one-bill-off"
+      }
+     },
+     {
+      "id": "b16",
+      "show": "three $5 bills, one $1 bill",
+      "a": "$16",
+      "no": {
+       "$6": "counts-each-kind-once",
+       "$17": "one-bill-off"
+      }
+     },
+     {
+      "id": "b11",
+      "show": "one $5 bill, six $1 bills",
+      "a": "$11",
+      "no": {
+       "$7": "counts-the-pieces",
+       "$6": "counts-each-kind-once"
+      }
+     },
+     {
+      "id": "b28",
+      "show": "two $10 bills, one $5 bill, three $1 bills",
+      "a": "$28",
+      "no": {
+       "$33": "one-bill-off",
+       "$38": "one-bill-off"
+      }
+     },
+     {
+      "id": "b25",
+      "show": "one $10 bill, three $5 bills",
+      "a": "$25",
+      "no": {
+       "$4": "counts-the-pieces",
+       "$30": "one-bill-off"
+      }
+     },
+     {
+      "id": "b22",
+      "show": "four $5 bills, two $1 bills",
+      "a": "$22",
+      "no": {
+       "$6": "counts-each-kind-once",
+       "$21": "one-bill-off"
+      }
+     },
+     {
+      "id": "b35",
+      "show": "three $10 bills, one $5 bill",
+      "a": "$35",
+      "no": {
+       "$40": "one-bill-off",
+       "$45": "one-bill-off"
+      }
+     },
+     {
+      "id": "b19",
+      "show": "one $10 bill, nine $1 bills",
+      "a": "$19",
+      "no": {
+       "$11": "counts-each-kind-once",
+       "$20": "one-bill-off"
+      }
+     },
+     {
+      "id": "b14",
+      "show": "two $5 bills, four $1 bills",
+      "a": "$14",
+      "no": {
+       "$6": "counts-the-pieces",
+       "$13": "one-bill-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "coins-without-pennies",
+   "can": "coins",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "coinSum",
+   "params": {
+    "coins": {
+     "quarter": [
+      1,
+      3
+     ],
+     "dime": [
+      1,
+      3
+     ],
+     "nickel": [
+      1,
+      2
+     ]
+    },
+    "mixed": true,
+    "max": 99
+   },
+   "items": 8
+  },
+  {
+   "id": "which-heap-is-worth-more",
+   "can": "more",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "who",
+    "groups": {
+     "a": "the first",
+     "b": "the second",
+     "same": "the same"
+    },
+    "items": [
+     {
+      "t": "First: one $10 bill. Second: six $1 bills.",
+      "g": "a",
+      "e": {
+       "b": "counts-the-pieces",
+       "same": "adds-wrong"
+      }
+     },
+     {
+      "t": "First: two $5 bills. Second: one $10 bill.",
+      "g": "same",
+      "e": {
+       "a": "counts-the-pieces",
+       "b": "goes-by-the-largest-piece"
+      }
+     },
+     {
+      "t": "First: 5 quarters. Second: one $1 bill.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-largest-piece",
+       "same": "adds-wrong"
+      }
+     },
+     {
+      "t": "First: one $5 bill. Second: four $1 bills, 2 quarters.",
+      "g": "a",
+      "e": {
+       "b": "counts-the-pieces",
+       "same": "adds-wrong"
+      }
+     },
+     {
+      "t": "First: one $5 bill, two $1 bills. Second: seven $1 bills.",
+      "g": "same",
+      "e": {
+       "a": "goes-by-the-largest-piece",
+       "b": "counts-the-pieces"
+      }
+     },
+     {
+      "t": "First: 3 quarters. Second: one $1 bill.",
+      "g": "b",
+      "e": {
+       "a": "counts-the-pieces",
+       "same": "adds-wrong"
+      }
+     },
+     {
+      "t": "First: one $10 bill, one $1 bill. Second: two $5 bills, two $1 bills.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-largest-piece",
+       "same": "adds-wrong"
+      }
+     },
+     {
+      "t": "First: 10 dimes. Second: one $1 bill.",
+      "g": "same",
+      "e": {
+       "a": "counts-the-pieces",
+       "b": "goes-by-the-largest-piece"
+      }
+     },
+     {
+      "t": "First: one $5 bill, five $1 bills. Second: one $10 bill.",
+      "g": "same",
+      "e": {
+       "a": "counts-the-pieces",
+       "b": "goes-by-the-largest-piece"
+      }
+     },
+     {
+      "t": "First: 9 nickels. Second: 2 quarters.",
+      "g": "b",
+      "e": {
+       "a": "counts-the-pieces",
+       "same": "adds-wrong"
+      }
+     },
+     {
+      "t": "First: three $5 bills. Second: one $10 bill, four $1 bills.",
+      "g": "a",
+      "e": {
+       "b": "counts-the-pieces",
+       "same": "adds-wrong"
+      }
+     },
+     {
+      "t": "First: 4 quarters, four $1 bills. Second: one $5 bill.",
+      "g": "same",
+      "e": {
+       "a": "counts-the-pieces",
+       "b": "goes-by-the-largest-piece"
+      }
+     },
+     {
+      "t": "First: one $10 bill, one $5 bill. Second: nine $1 bills.",
+      "g": "a",
+      "e": {
+       "b": "counts-the-pieces",
+       "same": "adds-wrong"
+      }
+     },
+     {
+      "t": "First: 8 quarters. Second: two $1 bills.",
+      "g": "same",
+      "e": {
+       "a": "counts-the-pieces",
+       "b": "goes-by-the-largest-piece"
+      }
+     },
+     {
+      "t": "First: one $5 bill. Second: 6 quarters, four $1 bills.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-largest-piece",
+       "same": "adds-wrong"
+      }
+     },
+     {
+      "t": "First: one $1 bill. Second: 9 dimes.",
+      "g": "a",
+      "e": {
+       "b": "counts-the-pieces",
+       "same": "adds-wrong"
+      }
+     },
+     {
+      "t": "First: two $10 bills. Second: three $5 bills, four $1 bills.",
+      "g": "a",
+      "e": {
+       "b": "counts-the-pieces",
+       "same": "adds-wrong"
+      }
+     },
+     {
+      "t": "First: two $5 bills, five $1 bills. Second: one $10 bill, one $5 bill.",
+      "g": "same",
+      "e": {
+       "a": "counts-the-pieces",
+       "b": "goes-by-the-largest-piece"
+      }
+     },
+     {
+      "t": "First: one $5 bill. Second: 8 dimes, four $1 bills.",
+      "g": "a",
+      "e": {
+       "b": "counts-the-pieces",
+       "same": "adds-wrong"
+      }
+     },
+     {
+      "t": "First: 6 quarters. Second: one $1 bill, 6 dimes.",
+      "g": "b",
+      "e": {
+       "a": "adds-wrong",
+       "same": "adds-wrong"
+      }
+     },
+     {
+      "t": "First: 20 nickels. Second: one $1 bill.",
+      "g": "same",
+      "e": {
+       "a": "counts-the-pieces",
+       "b": "goes-by-the-largest-piece"
+      }
+     },
+     {
+      "t": "First: one $5 bill, 3 quarters. Second: five $1 bills, 7 dimes.",
+      "g": "a",
+      "e": {
+       "b": "counts-the-pieces",
+       "same": "adds-wrong"
+      }
+     },
+     {
+      "t": "First: 12 dimes. Second: one $1 bill, 1 quarter.",
+      "g": "b",
+      "e": {
+       "a": "counts-the-pieces",
+       "same": "adds-wrong"
+      }
+     },
+     {
+      "t": "First: two $5 bills, 4 quarters. Second: one $10 bill, one $1 bill.",
+      "g": "same",
+      "e": {
+       "a": "counts-the-pieces",
+       "b": "goes-by-the-largest-piece"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-cash-drawer",
+   "can": "drawer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "one $10 bill, two $5 bills, seven $1 bills, 4 quarters",
+      "a": "$28",
+      "b": "two $10, one $5, three $1",
+      "q": "one quarter"
+     },
+     {
+      "d": "five $5 bills, six $1 bills, 10 dimes",
+      "a": "$32",
+      "b": "three $10, two $1",
+      "q": "one dime"
+     },
+     {
+      "d": "one $10 bill, one $5 bill, eight $1 bills, 8 quarters",
+      "a": "$25",
+      "b": "two $10, one $5",
+      "q": "one quarter"
+     }
+    ]
+   },
+   "materials": "paper bills and coins that you make together: slips with $1, $5, $10 and rounds with 25¢, 10¢, 5¢, 1¢ | paper and pencil",
+   "setup": "you two run a play shop; nobody talks about how much money a real family has | in the drawer: {d}",
+   "ask": "child counts the drawer aloud and writes the amount | say: now trade at the bank until there are as few bills and coins as you can | the bank has only $10, $5 and $1 bills and coins | ask: did the amount change? how could you check? | answer: {a}; after trading: {b}",
+   "watch": [
+    {
+     "see": "sees that the coins make full dollars",
+     "means": "joins cents and dollars",
+     "next": "ask: what if {q} were missing?"
+    },
+    {
+     "see": "trades two fives for a ten and goes on",
+     "means": "works from the worth",
+     "next": "ask: is there still a trade you can make?"
+    },
+    {
+     "see": "is off after trading",
+     "means": "a trade was not fair",
+     "next": "say what goes in and what comes out at each trade"
+    },
+    {
+     "see": "counts bills and coins in one go, such as 10, 20, 45 for two tens and a quarter",
+     "means": "mixes dollars and cents",
+     "next": "make two heaps: dollars and cents"
+    }
+   ],
+   "safety": "paper rounds: small pieces: choking risk for a child under 3 or one who mouths things; count them out and back in"
+  },
+  {
+   "id": "a-shop-without-pennies",
+   "can": "round",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "$2.31",
+      "r": "$2.30",
+      "w": "down",
+      "c": "1 cent"
+     },
+     {
+      "t": "$4.58",
+      "r": "$4.60",
+      "w": "up",
+      "c": "2 cents"
+     },
+     {
+      "t": "$1.97",
+      "r": "$1.95",
+      "w": "down",
+      "c": "2 cents"
+     },
+     {
+      "t": "$3.24",
+      "r": "$3.25",
+      "w": "up",
+      "c": "1 cent"
+     }
+    ]
+   },
+   "materials": "paper bills and coins that you make together: slips with $1, $5, $10 and rounds with 25¢, 10¢, 5¢, 1¢, but no 1¢ | paper and pencil",
+   "setup": "tell first: in 2025 the US stopped making new pennies for everyday use; pennies that are still around stay good money | in this play shop nobody has any | the bill is {t}",
+   "ask": "say: the shop has agreed to go to the nearest 5 cents when somebody pays cash | ask: which amounts can you pay with no pennies? which is nearest to {t}? | child pays it with paper money | ask: who wins, the buyer or the shop, and by how much? is it fair in the long run? | ask: what about someone who pays with a card? | answer: {r}, rounded {w} by {c}; by card it stays {t} | real shops may have their own rule",
+   "watch": [
+    {
+     "see": "counts by fives to the nearest amount",
+     "means": "may see that nickels are now the smallest step",
+     "next": "ask: what about an amount that ends in 0 or 5?"
+    },
+    {
+     "see": "always goes up",
+     "means": "may think that rounding means more",
+     "next": "ask: how many cents up, how many cents down?"
+    },
+    {
+     "see": "says that a penny is worth nothing now",
+     "means": "a common mix-up: new ones are not made, old ones still pay",
+     "next": "say: five pennies still pay for 5 cents"
+    },
+    {
+     "see": "says that it is not fair",
+     "means": "a good point to talk about",
+     "next": "try ten different totals: how often up, how often down?"
+    }
+   ],
+   "safety": "paper rounds: small pieces: choking risk for a child under 3 or one who mouths things; count them out and back in"
+  }
+ ],
+ "left_out": {
+  "coins that make a dollar": "counting-coins-and-bills",
+  "heaps with pennies": "counting-money-simple",
+  "giving change": "making-change-2nd"
+ },
+ "sources": [
+  "https://home.treasury.gov/news/featured-stories/penny-production-cessation-faqs",
+  "https://www.understood.org/en/articles/counting-money-why-some-kids-struggle-with-it"
+ ]
+}

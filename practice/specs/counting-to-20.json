@@ -1,0 +1,420 @@
+{
+ "topic": "counting-to-20",
+ "understand": {
+  "ten-first": "a number from eleven to nineteen is one ten and some more; twenty is two tens",
+  "go-on": "a count can stop and go on from where it was; no need to start again",
+  "one-more": "one more thing = the next number | one thing less = the number before",
+  "endings": "teen and ty at the end sound alike and mean very different amounts"
+ },
+ "can": {
+  "ten": {
+   "claim": "produce",
+   "does": "makes one group of ten from a loose pile and counts on from it"
+  },
+  "resume": {
+   "claim": "transfer",
+   "does": "goes on with a count after a break"
+  },
+  "total": {
+   "claim": "produce",
+   "does": "keeps a shared running total, up to exactly twenty"
+  },
+  "next": {
+   "claim": "explain",
+   "does": "tells the new total after one is added or taken away, without a full recount"
+  },
+  "hear": {
+   "claim": "recognize",
+   "does": "hears the difference between a teen number and a tens number"
+  },
+  "row": {
+   "claim": "recognize",
+   "does": "finds the number missing from a written row between ten and twenty"
+  }
+ },
+ "errors": {
+  "skips-the-gap": {
+   "looks": "picks a number from past the end of the row, or before its start",
+   "suggests": "may be going on from the end, and not looking at the gap",
+   "next": "say the row aloud, clap once for the gap"
+  },
+  "repeats-a-neighbor": {
+   "looks": "picks a number that is already in the row, beside the gap",
+   "suggests": "may be reading the row and not yet saying what is missing",
+   "next": "read the number before the gap, then say the one after it"
+  },
+  "far-off": {
+   "looks": "picks the number that comes before the row starts",
+   "suggests": "may be guessing",
+   "next": "go back to numbers that child counts easily"
+  }
+ },
+ "tasks": [
+  {
+   "id": "ten-in-the-bowl",
+   "can": "ten",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "things": [
+      "blocks",
+      "socks",
+      "spoons"
+     ]
+    },
+    "rows": [
+     {
+      "n": "12",
+      "more": "2"
+     },
+     {
+      "n": "13",
+      "more": "3"
+     },
+     {
+      "n": "14",
+      "more": "4"
+     },
+     {
+      "n": "15",
+      "more": "5"
+     },
+     {
+      "n": "16",
+      "more": "6"
+     },
+     {
+      "n": "17",
+      "more": "7"
+     }
+    ]
+   },
+   "materials": "{n} {things} | a bowl that holds ten of them",
+   "setup": "{things} in a loose pile | do not say how many there are",
+   "ask": "ask child to count ten into the bowl and stop | say: ten in here | ask: how many altogether, with the ones outside? | answer: {n}, ten and {more}",
+   "watch": [
+    {
+     "see": "says ten for the bowl, goes on with eleven",
+     "means": "may see ten as one group",
+     "next": "next time ask for a guess before counting the rest"
+    },
+    {
+     "see": "counts them all again from one, gets {n}",
+     "means": "a sure way to find out",
+     "next": "then say ten with a hand on the bowl, and go on from there"
+    },
+    {
+     "see": "says {more}",
+     "means": "may be telling only the ones outside",
+     "next": "tip your head to the bowl: these ones too"
+    },
+    {
+     "see": "puts more or fewer than ten in the bowl",
+     "means": "may lose track, or not stop at ten",
+     "next": "count the bowl again together, then go on"
+    },
+    {
+     "see": "says ten and {more}, not {n}",
+     "means": "has the idea | the usual word is missing",
+     "next": "say: yes, and we call it {n}"
+    }
+   ],
+   "safety": "small objects | choking risk for a child under 3 or one who mouths things | use big blocks, socks or spoons"
+  },
+  {
+   "id": "the-phone-rings",
+   "can": "resume",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "things": [
+      "blocks",
+      "socks",
+      "spoons"
+     ]
+    },
+    "rows": [
+     {
+      "total": "15",
+      "stop": "nine",
+      "next": "ten"
+     },
+     {
+      "total": "16",
+      "stop": "eleven",
+      "next": "twelve"
+     },
+     {
+      "total": "17",
+      "stop": "twelve",
+      "next": "thirteen"
+     },
+     {
+      "total": "18",
+      "stop": "fourteen",
+      "next": "fifteen"
+     },
+     {
+      "total": "19",
+      "stop": "sixteen",
+      "next": "seventeen"
+     }
+    ]
+   },
+   "materials": "{total} {things} | a basket",
+   "setup": "{things} in a pile beside the basket | adult counts along silently, to know the place",
+   "ask": "ask child to put them in the basket one at a time, counting aloud | when child has said {stop}, adult says: ring ring! It is for you | chat for a moment, no numbers in the chat | then: go on with your counting | right: goes on with {next}, ends at {total}",
+   "watch": [
+    {
+     "see": "goes on with {next}",
+     "means": "may hold the place in the count",
+     "next": "ring twice in one count another day"
+    },
+    {
+     "see": "starts at one with the next thing",
+     "means": "may treat a break as a new start | common",
+     "next": "say: {stop} are in the basket already; what comes next?"
+    },
+    {
+     "see": "tips everything out and counts from one",
+     "means": "a sure way",
+     "next": "let it be; next time ask if there is a quicker way"
+    },
+    {
+     "see": "asks: where was I?",
+     "means": "knows that the place matters",
+     "next": "say {stop}, and wait"
+    },
+    {
+     "see": "stops counting, wants to stay on the phone",
+     "means": "the pretend call may be more fun",
+     "next": "let child ring adult while adult counts"
+    }
+   ],
+   "safety": "small objects | choking risk for a child under 3 or one who mouths things | use big blocks, socks or spoons"
+  },
+  {
+   "id": "first-to-twenty",
+   "can": "total",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "things": [
+      "blocks",
+      "socks",
+      "spoons"
+     ],
+     "who": [
+      "your child",
+      "the grown-up"
+     ]
+    }
+   },
+   "materials": "20 {things} | a big bowl",
+   "setup": "one pile of 20, empty bowl between you | {who} starts",
+   "ask": "rule: on your turn put in one or two, your choice, and say how many are in the bowl now | adult plays too, says own numbers clearly | whoever puts in number twenty wins | right: the new total, one or two more than the last one said; saying only the total is fine, so is counting each one in, or counting the whole bowl again",
+   "watch": [
+    {
+     "see": "goes on from the number adult said",
+     "means": "may hear the count as one shared count",
+     "next": "ask before a turn: how many will there be if you put in two?"
+    },
+    {
+     "see": "puts in two, but the number goes up by only one",
+     "means": "may count the turn, not the things",
+     "next": "put them in one after the other, one word each"
+    },
+    {
+     "see": "says one, or one, two, for what they just put in",
+     "means": "may be counting only their own things",
+     "next": "say the last number again, slowly, and wait"
+    },
+    {
+     "see": "is upset at losing",
+     "means": "winning may matter more than the count",
+     "next": "play as one team: fill the bowl to twenty together"
+    }
+   ],
+   "safety": "small objects | choking risk for a child under 3 or one who mouths things | use big blocks, socks or spoons"
+  },
+  {
+   "id": "one-moves-under",
+   "can": "next",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "things": [
+      "blocks",
+      "socks",
+      "spoons"
+     ]
+    },
+    "rows": [
+     {
+      "all": "13",
+      "n": "12",
+      "act": "slide one more under the cloth",
+      "ans": "13",
+      "wrong": "11"
+     },
+     {
+      "all": "15",
+      "n": "14",
+      "act": "slide one more under the cloth",
+      "ans": "15",
+      "wrong": "13"
+     },
+     {
+      "all": "20",
+      "n": "19",
+      "act": "slide one more under the cloth",
+      "ans": "20",
+      "wrong": "18"
+     },
+     {
+      "all": "13",
+      "n": "13",
+      "act": "take one out and lay it beside the cloth",
+      "ans": "12",
+      "wrong": "14"
+     },
+     {
+      "all": "16",
+      "n": "16",
+      "act": "take one out and lay it beside the cloth",
+      "ans": "15",
+      "wrong": "17"
+     },
+     {
+      "all": "20",
+      "n": "20",
+      "act": "take one out and lay it beside the cloth",
+      "ans": "19",
+      "wrong": "21"
+     }
+    ]
+   },
+   "materials": "{all} {things} | a cloth",
+   "setup": "child counts {n} {things} | adult covers them all with the cloth | one spare beside it if one goes in",
+   "ask": "{act}, while child watches | ask: how many are under the cloth now? how do you know? | then lift and count | answer: {ans}",
+   "watch": [
+    {
+     "see": "says {ans} without counting",
+     "means": "may know the next number, or the one before, without starting again",
+     "next": "do it with two at a time"
+    },
+    {
+     "see": "says {n} again",
+     "means": "may still be holding on to the first count",
+     "next": "ask: is there more under there now, or less?"
+    },
+    {
+     "see": "says {wrong}",
+     "means": "may have the direction the other way round",
+     "next": "show it with three things first"
+    },
+    {
+     "see": "wants to lift the cloth and count",
+     "means": "a sure way to find out",
+     "next": "ask for a guess, then lift"
+    }
+   ],
+   "safety": "cloth stays on the table or floor, never round a neck or over a face | small objects | choking risk for a child under 3 or one who mouths things | use big blocks, socks or spoons"
+  },
+  {
+   "id": "teen-or-ty",
+   "can": "hear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "teen": "thirteen",
+      "tdraw": "one row of ten and three more",
+      "ty": "thirty",
+      "ydraw": "three rows of ten"
+     },
+     {
+      "teen": "fourteen",
+      "tdraw": "one row of ten and four more",
+      "ty": "forty",
+      "ydraw": "four rows of ten"
+     },
+     {
+      "teen": "sixteen",
+      "tdraw": "one row of ten and six more",
+      "ty": "sixty",
+      "ydraw": "six rows of ten"
+     }
+    ]
+   },
+   "materials": "two sheets of paper | crayon",
+   "setup": "adult draws dots in rows of ten | sheet one: {teen}, {tdraw} | sheet two: {ty}, {ydraw} | show each sheet and say its name twice",
+   "ask": "say: I will say a number. Touch its sheet | say {teen} or {ty}, clearly, looking at child and not at the sheets | four turns, mixed order | then ask: what did you listen for? | the clue: teen or ty at the end",
+   "watch": [
+    {
+     "see": "right each time, over several days",
+     "means": "may hear the ending",
+     "next": "child says one, adult touches the sheet"
+    },
+    {
+     "see": "right some of the times, wrong at others",
+     "means": "two sheets, so some will be right by luck",
+     "next": "say both names slowly, side by side, stretching the end"
+    },
+    {
+     "see": "always touches the fuller sheet",
+     "means": "may like the big one, or not hear the ending yet",
+     "next": "say only the two endings a few times, teen and ty, then play again"
+    },
+    {
+     "see": "starts to count the dots",
+     "means": "careful | the game is about hearing",
+     "next": "say: I counted them already; just listen"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "gap-between-ten-and-twenty",
+   "can": "row",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "gapNumber",
+   "params": {
+    "step": 1,
+    "min": 10,
+    "max": 20
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "counting a set, giving a number, messy layouts": "counting-objects-to-20",
+  "the words eleven to twenty in order, made-up words, ten fingers and some more": "counting-sequence-to-twenty",
+  "building a number from its card, digits": "numeral-recognition-11-20",
+  "gap in a row for a child who cannot read 11 to 20 yet": "the screen says each choice aloud when tapped, but the row itself has to be read"
+ }
+}

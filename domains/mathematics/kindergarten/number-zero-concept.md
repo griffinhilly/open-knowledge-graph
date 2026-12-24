@@ -22,13 +22,26 @@ status: validated
 # The Number Zero
 
 ## Core Idea
-Zero represents "nothing" or an empty set. It is the number we use when there are no objects to count. Zero is just as important as other numbers in helping us describe quantities.
+Zero is the number that tells how many things are in an empty group: none. It is the number we use when there are no objects to count. Zero is just as important as other numbers in helping us describe quantities.
 
 ## How It's Best Learned
-Start with concrete experiences: empty containers, empty hands, "no more blocks left." Use zero in real contexts like "zero cookies in the jar." Play games where children count backward to zero.
+Start once your child knows that zero means none.
+
+1. Count back with fingers: three, two, one, and a closed fist for zero. Ask which number comes just before one.
+2. Count real things where one answer is zero, such as pockets on pants and then pockets on a sock. Zero is an answer like any other.
+3. Keep score. Throw rolled-up socks at a basket and miss them all on purpose. Ask, "What is my score, and how will you write it?"
+4. Show the sign. Put cards marked 0, 1 and 3 beside tubs holding none, one and three.
+5. Lay cards 0 to 4 in a row on the floor. Start your child on 3, facing the 0 end. Call for three hops or steps forward toward 0 and ask where you land. It is zero.
+
+If your child is stuck at one when counting back, hold up one finger, fold it down and name what is left. If your child says an empty tub has no number, put one thing in, take it out and name both amounts.
+
+Tape the cards down. For a child under 3 or one who mouths things, use large things only.
 
 ## Common Misconceptions
-Children may not understand that zero is a real number. They might think counting always starts at one. Some may confuse zero with the letter O.
+- Your child stops at one when counting back. Fold down the last finger and name the fist zero.
+- Your child says one is the smallest number. Take the last one away and name what is left.
+- Your child leaves the score empty after missing every throw. It was a real turn, so say the score is zero.
+- Your child mixes up 0 and the letter O. They look much alike, so say that with numbers we call it zero.
 
 ## Questions
 
@@ -66,15 +79,15 @@ Children may not understand that zero is a real number. They might think countin
 - question: "Why do we call zero a 'number' if it means there is nothing there?"
   type: short-answer
   answer: "Zero is a number because it names a specific, precise amount: none. An empty bowl has a countable amount of fish in it — zero. Having a name for 'none' lets us describe, compare, and calculate with empty quantities the same way we do with any other amount."
-  explanation: "The power of zero is that it turns 'nothing' into something we can work with mathematically. Without zero, we couldn't write numbers like 10 (which uses zero as a placeholder), and we couldn't express the idea that a count or measurement has reached its lowest point. Zero is a genuine mathematical invention that was missing from early number systems."
+  explanation: "The power of zero is that it turns 'nothing' into something we can work with mathematically. In our way of writing numbers, zero also shows an empty place, as in 10. A count of things cannot go lower than zero. Many early number systems had no zero."
 ```
 
 ## Explainer
 
-Zero is the number of things in an empty collection. It sounds simple, but zero is one of the most powerful ideas in mathematics — and one of the most recently invented. For most of human history, people used numbers only to count things that were there, and "nothing" didn't seem to need a number. Recognizing zero as a number, not just an absence, is a genuine conceptual achievement.
+Zero is the number of things in an empty collection. It sounds simple, but zero is one of the most powerful ideas in mathematics — and it took people a long time to find it. People counted things for thousands of years before they treated zero as a number. One of the first known texts to do so was written in India about 1,400 years ago. Recognizing zero as a number, not just an absence, is a genuine conceptual achievement.
 
 Start with what you can see. If there are three apples on a plate and you eat all three, how many apples are left? **Zero** — the plate is empty. Zero isn't "nothing to say"; it's something precise to say: there are zero apples. The bowl, the jar, the hand can all be described with a number even when there's nothing in them. Zero is the name for that amount.
 
-Zero has a fixed location. It lives on the number line before 1, not after 10. When you count backward — 5, 4, 3, 2, 1, 0 — you land on zero after you pass 1. This is why we count down from zero in games and launches: zero is the arrival point, the moment before we start. Understanding where zero sits in the counting sequence helps you see that numbers don't have to start at 1 — you can always ask "what comes before 1?" and the answer is zero.
+Zero has a fixed location. Its place on the number line is just before 1. When you count backward — 5, 4, 3, 2, 1, 0 — you land on zero after you pass 1. This is why a countdown in a game or a launch goes down to zero: when the count reaches zero, the game or the launch begins. Understanding where zero sits in the counting sequence helps you see that numbers don't have to start at 1 — you can always ask "what comes before 1?" and the answer is zero.
 
 Later, zero will do even more work: it holds a place in numbers like 10 and 20 (the zero in "10" tells you there are no ones), it anchors the number line as the dividing point between positive and negative numbers, and it plays a special role in addition and multiplication. For now, the most important thing is simply that zero belongs — it is a real number, a member of the counting family, with its own place and its own meaning: none at all.

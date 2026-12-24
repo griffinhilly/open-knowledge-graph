@@ -1,0 +1,478 @@
+{
+ "topic": "measuring-in-feet-and-meters",
+ "understand": {
+  "big": "for a long thing a large unit gives a number that is easy to use",
+  "link": "1 foot is 12 inches, 1 yard is 3 feet, 1 meter is 100 centimeters",
+  "same": "the length stays; only the number and the unit change: 6 feet and 72 inches are the same",
+  "near": "a meter is a little longer than a yard: about 3 inches more",
+  "check": "a number that cannot be true often has the wrong unit"
+ },
+ "can": {
+  "unit": {
+   "claim": "recognize",
+   "does": "finds the unit that belongs to a number"
+  },
+  "change": {
+   "claim": "produce",
+   "does": "changes feet to inches, yards to feet, meters to centimeters, and back"
+  },
+  "see": {
+   "claim": "produce",
+   "does": "shows a length of some feet or meters on the floor, then measures"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a note with the wrong unit"
+  },
+  "yard": {
+   "claim": "explain",
+   "does": "says how a small difference between yard and meter grows"
+  }
+ },
+ "errors": {
+  "mixes-up-the-units": {
+   "looks": "chooses a unit that does not fit the number",
+   "suggests": "may not picture how long one of them is",
+   "next": "show one of that unit with your hands, or on a map; then count that many"
+  },
+  "goes-the-wrong-way": {
+   "looks": "multiplies where sharing out is needed, or the other way round",
+   "suggests": "may not picture which unit is larger",
+   "next": "ask: which unit is smaller? of the smaller one it takes more"
+  },
+  "keeps-the-number": {
+   "looks": "gives the same number with the new unit",
+   "suggests": "may think that only the word changes",
+   "next": "draw one large unit filled with small ones"
+  },
+  "adds-or-takes-instead": {
+   "looks": "adds or takes away the number that links the units",
+   "suggests": "may know the number, not what to do with it",
+   "next": "draw one large unit filled with small ones, then a second one"
+  },
+  "one-place-off": {
+   "looks": "a zero too many or too few",
+   "suggests": "may know the way, not the number that links the two units",
+   "next": "say the link first: how many of the small one make one of the large one?"
+  }
+ },
+ "lines": {
+  "unit": "Which unit belongs to this number?",
+  "unit.in": "an inch is about as wide as a grown-up's thumb: it takes many for a large thing",
+  "unit.ft": "a foot is 12 inches, a little longer than a sheet of letter paper",
+  "unit.cm": "a centimeter is about as wide as a fingernail: it takes very many for a large thing",
+  "unit.m": "a meter is a little more than a yard: it takes only a few, even for a large thing"
+ },
+ "tasks": [
+  {
+   "id": "one-thing-four-numbers",
+   "can": "unit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "unit",
+    "groups": {
+     "in": "inches",
+     "ft": "feet",
+     "cm": "centimeters",
+     "m": "meters"
+    },
+    "items": [
+     {
+      "t": "A room door, from floor to top: 80",
+      "g": "in",
+      "e": {
+       "ft": "mixes-up-the-units",
+       "cm": "mixes-up-the-units",
+       "m": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A basketball hoop, from the floor: 120",
+      "g": "in",
+      "e": {
+       "ft": "mixes-up-the-units",
+       "cm": "mixes-up-the-units",
+       "m": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A kitchen counter, from the floor: 36",
+      "g": "in",
+      "e": {
+       "ft": "mixes-up-the-units",
+       "cm": "mixes-up-the-units",
+       "m": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A bed for one person, from head to foot: 75",
+      "g": "in",
+      "e": {
+       "ft": "mixes-up-the-units",
+       "cm": "mixes-up-the-units",
+       "m": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "One lane of a highway, across: 144",
+      "g": "in",
+      "e": {
+       "ft": "mixes-up-the-units",
+       "cm": "mixes-up-the-units",
+       "m": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A room door, from floor to top: almost 7",
+      "g": "ft",
+      "e": {
+       "in": "mixes-up-the-units",
+       "cm": "mixes-up-the-units",
+       "m": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A basketball hoop, from the floor: 10",
+      "g": "ft",
+      "e": {
+       "in": "mixes-up-the-units",
+       "cm": "mixes-up-the-units",
+       "m": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A kitchen counter, from the floor: 3",
+      "g": "ft",
+      "e": {
+       "in": "mixes-up-the-units",
+       "cm": "mixes-up-the-units",
+       "m": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A bed for one person, from head to foot: a bit more than 6",
+      "g": "ft",
+      "e": {
+       "in": "mixes-up-the-units",
+       "cm": "mixes-up-the-units",
+       "m": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "One lane of a highway, across: 12",
+      "g": "ft",
+      "e": {
+       "in": "mixes-up-the-units",
+       "cm": "mixes-up-the-units",
+       "m": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A room door, from floor to top: about 200",
+      "g": "cm",
+      "e": {
+       "in": "mixes-up-the-units",
+       "ft": "mixes-up-the-units",
+       "m": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A basketball hoop, from the floor: 305",
+      "g": "cm",
+      "e": {
+       "in": "mixes-up-the-units",
+       "ft": "mixes-up-the-units",
+       "m": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A kitchen counter, from the floor: about 90",
+      "g": "cm",
+      "e": {
+       "in": "mixes-up-the-units",
+       "ft": "mixes-up-the-units",
+       "m": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A bed for one person, from head to foot: 190",
+      "g": "cm",
+      "e": {
+       "in": "mixes-up-the-units",
+       "ft": "mixes-up-the-units",
+       "m": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "One lane of a highway, across: about 370",
+      "g": "cm",
+      "e": {
+       "in": "mixes-up-the-units",
+       "ft": "mixes-up-the-units",
+       "m": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A room door, from floor to top: about 2",
+      "g": "m",
+      "e": {
+       "in": "mixes-up-the-units",
+       "ft": "mixes-up-the-units",
+       "cm": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A basketball hoop, from the floor: about 3",
+      "g": "m",
+      "e": {
+       "in": "mixes-up-the-units",
+       "ft": "mixes-up-the-units",
+       "cm": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A kitchen counter, from the floor: a bit less than 1",
+      "g": "m",
+      "e": {
+       "in": "mixes-up-the-units",
+       "ft": "mixes-up-the-units",
+       "cm": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "A bed for one person, from head to foot: almost 2",
+      "g": "m",
+      "e": {
+       "in": "mixes-up-the-units",
+       "ft": "mixes-up-the-units",
+       "cm": "mixes-up-the-units"
+      }
+     },
+     {
+      "t": "One lane of a highway, across: almost 4",
+      "g": "m",
+      "e": {
+       "in": "mixes-up-the-units",
+       "ft": "mixes-up-the-units",
+       "cm": "mixes-up-the-units"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "change-the-unit",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "changeUnits",
+   "params": {
+    "pairs": [
+     {
+      "big": "feet",
+      "small": "inches",
+      "k": 12
+     },
+     {
+      "big": "yards",
+      "small": "feet",
+      "k": 3
+     },
+     {
+      "big": "meters",
+      "small": "centimeters",
+      "k": 100
+     }
+    ],
+    "max": 6
+   },
+   "items": 8
+  },
+  {
+   "id": "show-me-ten-feet",
+   "can": "see",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "10 feet",
+      "m": "3 meters"
+     },
+     {
+      "n": "6 feet",
+      "m": "2 meters"
+     },
+     {
+      "n": "3 feet",
+      "m": "1 meter"
+     }
+    ]
+   },
+   "materials": "tape measure, 12 feet or longer | two pieces of tape or two socks as marks",
+   "setup": "clear a strip of floor | one mark lies at the start",
+   "ask": "say: put the second mark where you think {n} ends; no tape measure yet | then measure from mark to mark | ask: too far or too near? | put it right, look at it for a moment, take it away, and try again in another direction | then the same with {m}",
+   "watch": [
+    {
+     "see": "steps it out, or thinks of a thing whose length is known",
+     "means": "uses something known to guess",
+     "next": "ask: how long is one of your big steps?"
+    },
+    {
+     "see": "far too near or far too far the first time",
+     "means": "the picture of a foot or a meter is still loose",
+     "next": "lay one sheet of letter paper down: 11 inches, nearly a foot"
+    },
+    {
+     "see": "the second try is closer",
+     "means": "learning from the check is what counts",
+     "next": "ask: what did you change?"
+    },
+    {
+     "see": "reads the wrong side of the tape",
+     "means": "inches and centimeters stand side by side",
+     "next": "look for the letters ft, in, m or cm on the tape"
+    }
+   ],
+   "safety": "clear floor, shoes or bare feet, no socks on a slippery floor | let the metal tape run back slowly; its edge and end can cut or pinch"
+  },
+  {
+   "id": "mend-the-note",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "The door is 2 inches tall.",
+      "a": "2 meters; 2 inches is about the width of two grown-up thumbs"
+     },
+     {
+      "s": "The rug is 6 inches long.",
+      "a": "6 feet is likely; 6 inches is as long as a dollar bill"
+     },
+     {
+      "s": "My pencil is 19 meters long.",
+      "a": "19 centimeters; 19 meters is longer than a bus"
+     },
+     {
+      "s": "The room is 12 centimeters wide.",
+      "a": "12 feet is likely; 12 centimeters is as long as a soda can is high"
+     },
+     {
+      "s": "The bed is 6 feet long.",
+      "a": "nothing to mend: beds are about that long"
+     }
+    ]
+   },
+   "materials": "paper | pencil | tape measure or ruler, to check",
+   "setup": "write the note: {s}",
+   "ask": "say: somebody measured this and wrote it down | ask: can it be true? how do you know? | if not: the number is right, but the unit may be wrong; which unit would make sense? | show with your hands or on the floor how long it would be as written | answer: {a}",
+   "watch": [
+    {
+     "see": "pictures the length and says why it can or cannot be",
+     "means": "checks a number against real things",
+     "next": "ask your child to write a wrong note for you to mend"
+    },
+    {
+     "see": "changes the number and keeps the unit",
+     "means": "also makes a true note; here the number was right",
+     "next": "ask: and if we keep the number?"
+    },
+    {
+     "see": "says it is fine when it is not",
+     "means": "may read the number only",
+     "next": "show the length as written with two fingers or two steps"
+    },
+    {
+     "see": "mends a note that was right",
+     "means": "may expect a mistake each time",
+     "next": "measure the real thing together"
+    }
+   ],
+   "safety": "let the metal tape run back slowly; its edge and end can cut or pinch"
+  },
+  {
+   "id": "yard-against-meter",
+   "can": "yard",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "y": "1 yard",
+      "m": "1 meter",
+      "d": "about 3 inches, or 9 centimeters"
+     },
+     {
+      "y": "2 yards",
+      "m": "2 meters",
+      "d": "about 7 inches, or 17 centimeters"
+     },
+     {
+      "y": "3 yards",
+      "m": "3 meters",
+      "d": "about 10 inches, or 26 centimeters"
+     }
+    ]
+   },
+   "materials": "tape measure with feet and centimeters | string or strips of paper taped together | tape for marks",
+   "setup": "a yard is 3 feet, 36 inches; a meter is 100 centimeters | clear floor",
+   "ask": "ask: which is longer, {y} or {m}, or are they the same? | child lays out both from one start line, with a mark at each end | ask: how big is the difference? | then: a race of 100 yards or one of 100 meters: which one is shorter? why? | answer: {m} is longer, by {d}; 100 yards is the shorter race, by about 9 meters",
+   "watch": [
+    {
+     "see": "says the bit is small, but comes again with every yard",
+     "means": "may see how small differences add up",
+     "next": "ask: what would it be for 10 of them?"
+    },
+    {
+     "see": "says a yard and a meter are the same",
+     "means": "they are close, and people often use one for the other",
+     "next": "lay both from the same start: where do they end?"
+    },
+    {
+     "see": "starts the two at different places",
+     "means": "the difference then means nothing",
+     "next": "put both at the start line"
+    },
+    {
+     "see": "says the meter is longer because 100 is more than 36",
+     "means": "right answer, wrong reason: inches and centimeters cannot be compared by number",
+     "next": "ask: 36 what? 100 what? then lay 100 centimeters beside 100 inches of tape, or as much as you have"
+    }
+   ],
+   "safety": "string never around a neck; put it away after | clear floor | let the metal tape run back slowly; its edge and end can cut or pinch"
+  }
+ ],
+ "left_out": {
+  "inches and centimeters": "measuring-length-with-ruler-2nd-grade",
+  "miles and kilometers": "measurement-length-standard-units-3rd",
+  "guessing with things you know": "estimating-lengths",
+  "longer changes of units": "measurement-conversions-metric"
+ },
+ "sources": [
+  "https://www.nist.gov/pml/owm/metric-si/everyday-estimation",
+  "https://www.nist.gov/pml/owm/si-units-length",
+  "https://www.bobvila.com/articles/standard-countertop-height/",
+  "https://www.sleepfoundation.org/mattress-sizes/twin-size-bed"
+ ]
+}

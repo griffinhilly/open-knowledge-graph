@@ -1,0 +1,182 @@
+{
+ "title": "Holidays and celebrations",
+ "intro": "Your child is learning what sets the date of a special day, why people keep it and how to be a good guest. Some days are merry and some are quiet, and people keep them in different ways or not at all.",
+ "errors": {
+  "dates-stand-still": {
+   "means": "Your child may think each holiday has one date for ever, since many do.",
+   "next": "Lay two calendars side by side."
+  },
+  "forgets-the-weekday": {
+   "means": "Your child may see that the date changes and stop there, because the number jumps to the eye.",
+   "next": "Ask, \"Which day of the week was it both times?\""
+  },
+  "moon-moves-a-little": {
+   "means": "Your child may be taking a weekday rule for the Moon, or the other way round, since both dates move.",
+   "next": "Say, \"A weekday rule moves the date by less than a week. The Moon moves it by ten days or more.\""
+  },
+  "all-alike": {
+   "means": "Your child may think all people of a group do the same, because one family is what one knows.",
+   "next": "Ask, \"How is it in the next family?\""
+  },
+  "always-a-party": {
+   "means": "Your child may think each holiday is a merry feast, which is what shops show.",
+   "next": "Ask, \"What is the day for?\""
+  },
+  "mixes-up-the-reason": {
+   "means": "Your child may have heard only the name of the day, and gives it a wrong reason.",
+   "next": "Look it up together with somebody who keeps it."
+  },
+  "mine-is-normal": {
+   "means": "Your child may be taking their own way for the normal one, because it feels so.",
+   "next": "Ask, \"What would a guest find odd at our place?\""
+  },
+  "wrong-group": {
+   "means": "Your child picked another group, with no clear pattern. The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "what-sets-the-date": {
+   "title": "What sets the date?",
+   "about": "This checks whether your child can find out from two years what sets the date of a holiday."
+  },
+  "more-than-a-party": {
+   "title": "More than a party",
+   "about": "This checks what your child knows about reasons, moods and manners on special days."
+  },
+  "wheel-of-the-year": {
+   "title": "Wheel of the year",
+   "materials": "A large sheet of paper, pencils, and a calendar of this year and one of the next.",
+   "setup": "Draw a big ring and divide it into twelve months. Begin with {start}.",
+   "say": "Say, \"Choose six days from around the world.\" Look in the calendar or a library book, or ask people who like to tell. Your child writes each day at its place, with three words on what it is about. Then look at next year and ask, \"Which have moved, and by how much?\" Draw an arrow. Ask, \"What sets this date: a number, a weekday or the Moon? Which month has the most? Are there days here that are not merry?\"",
+   "watch": [
+    {
+     "see": "Sees that some days move.",
+     "means": "Your child has seen the main thing.",
+     "next": "Ask, \"What will it be in the year after?\""
+    },
+    {
+     "see": "Knows only the family's own days.",
+     "means": "Everybody starts there.",
+     "next": "Add two that neither of you has heard of."
+    },
+    {
+     "see": "Keeps no holidays, or does not want to say.",
+     "means": "That is private.",
+     "next": "The wheel can do without your own days."
+    },
+    {
+     "see": "Writes a day that is only in one country.",
+     "means": "That is fine.",
+     "next": "Write the country beside it."
+    }
+   ],
+   "safety": "Use blunt scissors if you cut. When you ask people, ask only people you know."
+  },
+  "tell-it-to-a-visitor": {
+   "title": "Tell it to a visitor",
+   "materials": "None, or paper to draw on.",
+   "setup": "You are a visitor who has never heard of the day. Your child chooses one: a day you keep, one from a book or a made-up one, and need not say which.",
+   "say": "Say, \"My first question is: {q}\" Your child explains in a few sentences. Ask on like a visitor: \"Why? Who does it? Does everybody do it like that? What may I not do?\" Your child also says one thing that is easy to get wrong. Then swap: you explain a day and your child is the visitor. Ask, \"Which question was hard to answer? Who could tell us?\"",
+   "watch": [
+    {
+     "see": "Gives a reason, not only food and presents.",
+     "means": "Your child knows what the day is for.",
+     "next": "Ask, \"Is there a story that goes with it?\""
+    },
+    {
+     "see": "Says that everybody does it like us.",
+     "means": "That is natural.",
+     "next": "Ask, \"How may another family do it?\""
+    },
+    {
+     "see": "Does not know why.",
+     "means": "Many grown-ups do not either.",
+     "next": "Look it up or ask somebody who keeps it."
+    },
+    {
+     "see": "Does not want to tell.",
+     "means": "That is their right.",
+     "next": "Take the made-up day."
+    }
+   ],
+   "safety": "Nobody has to tell what they believe or keep."
+  },
+  "a-holiday-for-an-island": {
+   "title": "A holiday for an island",
+   "materials": "Paper and pencils.",
+   "setup": "A made-up island needs a holiday of its own. The reason: {why}.",
+   "say": "Say, \"Think up a name. Make a rule for its date: a number, a weekday or the Moon. What do people do, eat or sing, and what do they not do? Who has to work that day, and how do we thank them? What about people on the island who do not want to join in? Draw a poster.\" Ask, \"How may the holiday look in 100 years? What do you hope will stay?\"",
+   "watch": [
+    {
+     "see": "Gives the day a reason.",
+     "means": "Your child knows what makes a holiday.",
+     "next": "Ask, \"How will small children learn the reason?\""
+    },
+    {
+     "see": "Copies clothes or signs of a real people.",
+     "means": "Your child has seen them somewhere.",
+     "next": "Say, \"Those belong to them. Think up new ones.\""
+    },
+    {
+     "see": "Chooses only candy and presents.",
+     "means": "Of course.",
+     "next": "Ask, \"What makes it different from a birthday?\""
+    },
+    {
+     "see": "Thinks of those who do not join in.",
+     "means": "That is fair.",
+     "next": "Ask, \"What is nice for them on that day?\""
+    }
+   ],
+   "safety": "No candles or fire."
+  }
+ },
+ "lines": {
+  "rule": "What sets the date of this day? Tap one. Then tap the check mark.",
+  "rule.r1": "It is always July 4, the day of the Declaration of Independence.",
+  "rule.r2": "It is always June 19. On that day in 1865, the army told the people of Texas that all enslaved people were free, about two and a half years after the president had declared it.",
+  "rule.r3": "The name means May 5, the day of a battle in 1862.",
+  "rule.r4": "It always begins on December 26.",
+  "rule.r5": "It is always January 26, the day India's constitution began in 1950.",
+  "rule.r6": "It is always July 1.",
+  "rule.r7": "It is always November 11, the day the fighting of World War I ended.",
+  "rule.r8": "It is always September 16.",
+  "rule.r9": "It is the fourth Thursday in November. The weekday stays and the number changes.",
+  "rule.r10": "It is the first Monday in September. The weekday stays and the number changes.",
+  "rule.r11": "It is the third Monday in January. The weekday stays and the number changes.",
+  "rule.r12": "It is the last Monday in May. The weekday stays and the number changes.",
+  "rule.r13": "It is the second Sunday in May. The weekday stays and the number changes.",
+  "rule.r14": "It is the second Monday in October. The weekday stays and the number changes.",
+  "rule.r15": "It is the third Sunday in June. The weekday stays and the number changes.",
+  "rule.r16": "It comes with a new moon in January or February.",
+  "rule.r17": "The Jewish calendar goes by the Moon and adds a month in some years to keep the seasons. The same weekday both times is chance. A weekday rule moves a day by less than a week, and this one moved by 20 days.",
+  "rule.r18": "It comes with the new crescent after Ramadan, about eleven days earlier each year. The day can differ by one from place to place.",
+  "rule.r19": "It comes with a full moon in the fall.",
+  "rule.r20": "It begins at a full moon in spring, since the Jewish calendar goes by the Moon. The same weekday both times is chance. A weekday rule moves a day by less than a week, and this one moved by 20 days.",
+  "rule.r21": "It comes with a new moon in the fall.",
+  "rule.r22": "It is the new year of the Jewish calendar, which goes by the Moon. The same weekday both times is chance. A weekday rule moves a day by less than a week, and this one moved by 20 days.",
+  "cel.may": "What is right? Tap one. Then tap the check mark.",
+  "cel.may.why": "Mexico's Independence Day is September 16. On May 5, 1862, a small Mexican army won against the French at Puebla.",
+  "cel.kwan": "Can that be? Tap one. Then tap the check mark.",
+  "cel.kwan.why": "Kwanzaa was started in 1966 to celebrate African American culture and family. It is not a religion.",
+  "cel.diw": "What is right? Tap one. Then tap the check mark.",
+  "cel.diw.why": "Hindus, Sikhs and Jains keep these days with lamps, each with reasons of their own.",
+  "cel.kip": "What kind of day is it? Tap one. Then tap the check mark.",
+  "cel.kip.why": "On Yom Kippur many Jewish people think about what they did wrong. One does not wish them \"have fun\".",
+  "cel.fast": "What is a good thing to do? Tap one. Then tap the check mark.",
+  "cel.fast.why": "Many do not mind at all, and asking is kind. Small children and ill people do not have to fast.",
+  "cel.same": "What does this show? Tap one. Then tap the check mark.",
+  "cel.same.why": "Many peoples in Asia and around the world keep this new year, with their own names, food and customs.",
+  "cel.head": "Why do many Native people mind that? Tap one. Then tap the check mark.",
+  "cel.head.why": "In some nations of the Plains, each feather is earned. Think of a medal that somebody gives out as a toy.",
+  "cel.none": "What do you say? Tap one. Then tap the check mark.",
+  "cel.none.why": "Some people keep many days, and some keep none.",
+  "cel.food": "What do you say? Tap one. Then tap the check mark.",
+  "cel.food.why": "Nobody has to eat everything. Kind words are enough.",
+  "cel.sign": "What is missing? Tap one. Then tap the check mark.",
+  "cel.sign.why": "\"Our\" should hold all who are there. Ask who would like to add a day.",
+  "cel.mourn": "What does this show? Tap one. Then tap the check mark.",
+  "cel.mourn.why": "Since 1970 they have met there to remember the people who died and the land that settlers took. Native people live today. Some Native families keep Thanksgiving too, each in their way."
+ }
+}

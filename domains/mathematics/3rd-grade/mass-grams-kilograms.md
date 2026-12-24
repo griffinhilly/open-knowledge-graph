@@ -26,11 +26,20 @@ status: validated
 Mass measures how much matter is in an object, using grams (g) and kilograms (kg) as metric units. A paperclip has a mass of about 1 gram; a textbook has a mass of about 1 kilogram. There are 1,000 grams in a kilogram. Students estimate masses, use a balance scale to measure, and solve word problems involving mass.
 
 ## How It's Best Learned
-Holding known masses (1 g and 1 kg reference objects) builds physical intuition. Estimating before measuring develops number sense. Balance scales make the comparison of masses concrete.
+1. Hold a US nickel. It is 5 grams. Hold a liter bottle of water. It is about 1 kilogram, which is 1,000 grams.
+2. Sort things from the house: like the nickel, use grams; like the bottle, use kilograms.
+3. Guess the mass of an apple, then weigh it on a kitchen scale set to grams. A medium one is about 180, a small one about 150.
+4. With no scale, hang a small bag from each end of a clothes hanger. Put a new bar of soap, about 100 grams, in one and nickels in the other until it hangs level. Count by fives. Keep bags away from faces and the hook away from eyes. Coins are a choking risk for a child under 3 or one who mouths things. Wash coins and hands, and count coins out and back in. If a coin is swallowed, or may have been, call a doctor at once, even if your child seems fine. If it could have been a button battery, go to the emergency room at once. If there is trouble breathing, or your child cannot cough or talk, call 911 at once.
+5. Find grams on food packages and put together as close to 1,000 grams as you can. Weigh things, not people.
+
+Stuck between grams and kilograms? 5 or 6 medium apples are about 1 kilogram. Kilograms times 1,000 gives grams: 3 kilograms are 3,000 grams. To go back, share 3,000 by 1,000. With two units, change all to grams first.
 
 ## Common Misconceptions
-- Students confuse mass and weight (mass is the amount of matter; weight depends on gravity — at this level, treated as equivalent).
-- Confusing grams and kilograms: a kilogram is much heavier than a gram.
+- You say kilograms for a light thing or grams for a heavy one. Compare with a nickel, 5 grams, and a liter of water, 1 kilogram.
+- You think 100 grams make a kilogram. It takes 1,000. A pile of 20 nickels is 100 grams, and ten such piles make 1 kilogram.
+- You add 500 grams and 2 kilograms and get 502. Change the kilograms first: 2,000 + 500.
+- You think a thing gets lighter when you flatten or break it. Weigh a ball of dough, press it flat and weigh it again.
+- You use one word for mass and weight. In everyday talk that is usual, but science keeps them apart, because weight depends on gravity.
 
 ## Questions
 
@@ -39,7 +48,7 @@ Holding known masses (1 g and 1 kg reference objects) builds physical intuition.
   type: multiple-choice
   options:
     - "None — 2 grams is a reasonable estimate for a bag of potatoes"
-    - "They confused grams and kilograms — a bag of potatoes has a mass of about 2 kilograms"
+    - "They mixed up grams and kilograms — it is about 2 kilograms"
     - "They should have used liters instead of grams for food"
     - "Grams can only be used for objects smaller than a coin"
   answer: 1
@@ -67,7 +76,7 @@ Holding known masses (1 g and 1 kg reference objects) builds physical intuition.
 
 - question: "Why is it important to choose the right unit — grams or kilograms — when estimating or measuring mass?"
   type: short-answer
-  answer: "Choosing the right unit keeps numbers manageable and avoids confusion. A strawberry's mass is sensibly expressed as 15 grams, not 0.015 kilograms. A person's mass is sensibly expressed as 60 kilograms, not 60,000 grams. Using the wrong unit produces numbers that are either absurdly large or absurdly small, making errors harder to catch and answers harder to interpret."
+  answer: "Choosing the right unit keeps numbers manageable and avoids confusion. A strawberry's mass is sensibly expressed as 15 grams, not 0.015 kilograms. A very large dog is sensibly expressed as 70 kilograms, not 70,000 grams. Using the wrong unit produces numbers that are either absurdly large or absurdly small, making errors harder to catch and answers harder to interpret."
   explanation: "Unit choice also matters for communication: saying 'the box has a mass of 0.002 kilograms' is less clear than '2 grams.' Part of mathematical fluency is selecting the unit that makes the quantity easiest to reason about and communicate — and then converting as needed for calculations."
 ```
 
@@ -75,8 +84,8 @@ Holding known masses (1 g and 1 kg reference objects) builds physical intuition.
 
 You already know how to compare the heaviness of objects — you can tell a book is heavier than an eraser just by picking them up. **Mass** is the measure of how much matter is in an object, and measuring it means assigning a number with a unit so that different people can communicate exactly how heavy something is without having to pass it back and forth. The metric system gives us two everyday units for mass: **grams** and **kilograms**.
 
-A **gram** (g) is a very small unit — a single standard paperclip has a mass of about 1 gram. Think of a gram as the unit for light, small things: a coin, a piece of candy, a pencil eraser. A **kilogram** (kg) is 1,000 times heavier than a gram — a textbook, a bag of sugar, or a liter bottle of water each have a mass of about 1 kilogram. The prefix *kilo-* always means 1,000 in the metric system, so 1 kg = 1,000 g. This relationship is the anchor for all metric mass calculations.
+A **gram** (g) is a very small unit — a single standard paperclip has a mass of about 1 gram. Think of a gram as the unit for light, small things: a coin, a piece of candy, a pencil eraser. A **kilogram** (kg) is 1,000 times heavier than a gram — a thick textbook or a liter bottle of water has a mass of about 1 kilogram. The prefix *kilo-* always means 1,000 in the metric system, so 1 kg = 1,000 g. This relationship is the anchor for all metric mass calculations.
 
-When you encounter a mass problem, the first step is deciding which unit makes sense. A strawberry is measured in grams; a person is measured in kilograms. Estimating before measuring trains your intuition: "Is this object more like a paperclip or more like a textbook?" If the answer is closer to paperclip, use grams; if closer to textbook, use kilograms. A **balance scale** makes mass concrete — you place the object on one side and known masses on the other until it balances, showing that the two sides have equal mass.
+When you encounter a mass problem, the first step is deciding which unit makes sense. A strawberry is measured in grams; a large dog is measured in kilograms. Estimating before measuring trains your intuition: "Is this object more like a paperclip or more like a textbook?" If the answer is closer to paperclip, use grams; if closer to textbook, use kilograms. A **balance scale** makes mass concrete — you place the object on one side and known masses on the other until it balances, showing that the two sides have equal mass.
 
 Word problems involving mass usually require adding or subtracting masses in the same unit. If one object has a mass of 350 g and another has 420 g, their combined mass is 770 g. If the total is more than 1,000 g, you can express it in kilograms (1,000 g = 1 kg, so 1,200 g = 1 kg 200 g). Keeping your units consistent — never mixing grams and kilograms in the same calculation without converting — is the key habit that carries forward into all measurement work.

@@ -1,0 +1,118 @@
+{
+ "title": "Counting by hundreds",
+ "intro": "Your child is learning that each step of one hundred leaves the tens and ones as they are. After 900 comes ten hundreds, which is 1,000.",
+ "errors": {
+  "counts-on-by-one": {
+   "means": "Your child may have dropped the jump and gone back to ones, counting on or back by one.",
+   "next": "Ask, \"How much is it from each number to the next?\" Then do that step again."
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may have lost the way the row runs.",
+   "next": "Ask, \"Do the numbers get larger or smaller?\""
+  },
+  "gives-the-step": {
+   "means": "Your child may have found the size of the jump and stopped there.",
+   "next": "Say, \"That is the jump. Now use it once.\""
+  },
+  "skips-the-gap": {
+   "means": "Your child may be going on from one end of the row without looking at the gap.",
+   "next": "Touch each number and say \"hm\" at the gap."
+  },
+  "back-to-ones": {
+   "means": "Your child may have gone back to counting by ones.",
+   "next": "Write the numbers under one another and ask, \"Which digits stay the same?\""
+  },
+  "far-off": {
+   "means": "Your child may be guessing.",
+   "next": "Read the numbers on both sides of the gap aloud."
+  },
+  "mixes-up-the-size-of-the-step": {
+   "means": "Your child may see that a digit went up, not which one.",
+   "next": "Write the numbers under one another and mark the digit that changes."
+  }
+ },
+ "tasks": {
+  "the-missing-hundred": {
+   "title": "The missing hundred",
+   "about": "This checks whether your child can find the missing hundred in a row."
+  },
+  "from-any-number": {
+   "title": "From any number",
+   "about": "This checks whether your child can count by 100s from any number, forward or back."
+  },
+  "how-big-is-the-step": {
+   "title": "How big is the step?",
+   "about": "This checks whether your child can tell steps of 1, 10 and 100 apart."
+  },
+  "listen-for-the-slip": {
+   "title": "Listen for the slip",
+   "materials": "Paper and a pencil.",
+   "setup": "Say slowly, then write: {said}.",
+   "say": "\"I tried to count by hundreds.\" Ask, \"Did I do it right? If not, where did it go wrong?\" Then ask, \"Which digits stay the same, and why?\" Answer: {f}. The right count is {w}. One hundred more or less leaves the tens and ones alone.",
+   "watch": [
+    {
+     "see": "Says which digit should change and why.",
+     "means": "Your child may think in hundreds, tens and ones.",
+     "next": "Ask, \"What comes next?\""
+    },
+    {
+     "see": "Hears that something is wrong but cannot say what.",
+     "means": "Your child may know the sound of the count.",
+     "next": "Write the numbers under one another and look down each place."
+    },
+    {
+     "see": "Says every row has a slip, or none has.",
+     "means": "Your child may be guessing.",
+     "next": "Draw a big square for each hundred and a line for each ten. Add one square."
+    },
+    {
+     "see": "Mends it by making all the numbers end in 00.",
+     "means": "Your child may think that a count by hundreds has to start at 100.",
+     "next": "Start at 45 together: 145, 245."
+    }
+   ],
+   "values": {
+    "the third number should be 545; the tens digit went up too": "the third number should be 545, because the tens digit went up too",
+    "after 900 comes 1,000; ten hundreds make one thousand": "after 900 comes 1,000, since ten hundreds make one thousand",
+    "from 360 it went up by only 10": "from 360 it went up by only 10",
+    "no slip": "there is no slip",
+    "no slip; the count goes back by 100 each time": "there is no slip. The count goes back by 100 each time"
+   }
+  },
+  "steps-by-the-hundred": {
+   "title": "Steps by the hundred",
+   "materials": "Paper and a pencil, or 10 small sticks.",
+   "setup": "Walk together {where}. Your child counts the steps, starts again at 1 after each hundred, and makes a mark or moves a stick.",
+   "say": "Before you go, ask, \"About how many steps will it be?\" At the end ask, \"How many full hundreds? How many steps on top? How many altogether? What would it be with one hundred more?\" Answer: the marks × 100 and the steps since the last mark; for example 4 marks and 35 steps make 435.",
+   "watch": [
+    {
+     "see": "Counts the marks by hundreds, then adds the steps on top.",
+     "means": "Your child may see a hundred as one thing that can be counted.",
+     "next": "Ask, \"How many tens are in one of your marks?\""
+    },
+    {
+     "see": "Loses count.",
+     "means": "That is normal on a long walk.",
+     "next": "Go on from the last mark, or take turns counting."
+    },
+    {
+     "see": "Has no full hundred.",
+     "means": "The way was short.",
+     "next": "Go again and count on."
+    },
+    {
+     "see": "Writes 40035 for 4 hundreds and 35.",
+     "means": "Your child may be writing each part as they hear it.",
+     "next": "Write 400 and under it 35, then add."
+    }
+   ],
+   "safety": "Outside: walk together, away from cars, on the sidewalk. Look up at each crossing, with no counting while crossing. Keep an easy pace and stop when your child is tired. At home: clear the floor, and no socks on a slippery floor."
+  }
+ },
+ "lines": {
+  "step": "How much is added each time? Tap one. Then tap the check mark.",
+  "step.one": "Each number is one more than the number before it.",
+  "step.ten": "There is one more ten each time. The ones digit stays.",
+  "step.hundred": "There is one more hundred each time. The tens and ones digits stay."
+ }
+}

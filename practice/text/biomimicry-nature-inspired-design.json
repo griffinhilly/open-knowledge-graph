@@ -1,0 +1,171 @@
+{
+ "title": "Ideas borrowed from nature",
+ "intro": "Your child is learning to find out how a part of a plant or animal works, then use the idea to solve a problem people have. People copy the part that does the job, or the way it works. The part helps the plant or animal itself and is not there for us.",
+ "errors": {},
+ "tasks": {
+  "what-do-the-hooks-hold": {
+   "title": "What do hooks hold",
+   "materials": "A shoe, bag or jacket with a hook-and-loop strap, {stuff}, a magnifying glass if you have one, and a photo of a burr from a book or one you found beforehand.",
+   "setup": "Open the strap a few times and listen. Touch both sides: one is scratchy and one is soft.",
+   "say": "\"How do the two sides hold on to each other? Look very closely.\" Then say, \"Here is {stuff}. Will the scratchy side hold on to it? Say your bet.\" Press and pull gently, then ask, \"Why?\" The usual result: {result}. Then tell: seeds of a plant called burdock ride in a burr with tiny hooks. A man found burrs on his dog, looked at them very closely and had the idea for this strap.",
+   "watch": [
+    {
+     "see": "Says the hooks catch in the loops or threads.",
+     "means": "Your child may see how the part works.",
+     "next": "Ask, \"What else in this room would it hold on to?\" Then try."
+    },
+    {
+     "see": "Says it is glue, or sticky.",
+     "means": "It does feel like that.",
+     "next": "Touch it with a dry finger and ask, \"Does anything come off on you?\""
+    },
+    {
+     "see": "Bets wrong, then sees what happens.",
+     "means": "That is what a test is for.",
+     "next": "Ask, \"What is different about this one?\""
+    },
+    {
+     "see": "Wants to open and close it over and over.",
+     "means": "Your child likes the noise and the feel.",
+     "next": "That is fine. Ask, \"Which bit makes the noise?\""
+    },
+    {
+     "see": "Cannot see the hooks.",
+     "means": "The hooks are small.",
+     "next": "Bend the strap over your finger and look along the edge in good light."
+    }
+   ],
+   "safety": "Use old cloth only, since hooks can pull threads. A light touch of the scratchy side with a fingertip is fine. Do not rub it on skin, and keep it off hair and faces. Look at real burrs without touching, as their tiny bristles can hurt eyes and skin. Never point the magnifying glass toward the sun, and put it away after."
+  },
+  "the-leaf-that-cleans-itself": {
+   "title": "The self-cleaning leaf",
+   "materials": "You need {leaf}, and {other}. You also need a pinch of dry soil from a bag of potting soil or a flowerpot, a little water in a plastic cup, a spoon and a tray.",
+   "setup": "Try the leaf yourself first. A drop should sit on it like a bead; if not, take another leaf. Washing and rubbing take the wax off. Lay both on the tray and sprinkle a few crumbs of soil on each.",
+   "say": "\"Both got dirty. Can one drop of water clean them?\" Ask, \"What will the drop do here? And here? Point to your bet.\" Your child lets a drop or two fall beside the crumbs, then tips it so the drop rolls over them. Ask, \"Where did the dirt go?\" Usually the drop rolls off the waxy leaf and takes some crumbs along, while {res}. Then say that a lotus leaf does this very well, and people made a paint for house walls that way, so that rain washes dirt off.",
+   "watch": [
+    {
+     "see": "Says the drop picked up the dirt.",
+     "means": "Your child may see what the waxy leaf does.",
+     "next": "Ask, \"What in our home should be able to do that?\""
+    },
+    {
+     "see": "Says the leaf is wet, or dry.",
+     "means": "Your child is looking well.",
+     "next": "Touch it and ask, \"Is it wet where the drop has been?\""
+    },
+    {
+     "see": "Finds that the drop does not take the crumbs.",
+     "means": "The crumbs may be too big, or the wax rubbed off.",
+     "next": "Use fewer and finer crumbs on another spot. Say, \"It did not work. Let us find out why.\""
+    },
+    {
+     "see": "Pours a lot.",
+     "means": "Your child likes water.",
+     "next": "Give one spoonful at a time, then let your child pour outside or over the sink."
+    }
+   ],
+   "safety": "Do not take soil from beside old painted walls or busy roads, or from where cats and dogs go. Nothing goes in the mouth, and the leaf is not for eating afterward. Wash hands after. Wipe up drips and empty the cup."
+  },
+  "dive-like-a-bird": {
+   "title": "Dive like a bird",
+   "materials": "Use {water}.",
+   "setup": "Push up any sleeves. Wait until the water is calm. Hold your hands a small way above it.",
+   "say": "\"Which makes the bigger splash: a flat hand coming down, or fingertips first, like a beak? Say your bet.\" Try one, wait for calm water, then try the other from the same height. Then {third}. Usually a flat hand makes a big splash and fingertips first only a small one. The other shape is yours to find out. Tell your child that a kingfisher dives for fish with its long pointed beak first. People who built a fast train in Japan tried many noses, and one like that beak was best, with less noise at the tunnels.",
+   "watch": [
+    {
+     "see": "Says the pointed one slips in.",
+     "means": "Your child may link the shape with what the water does.",
+     "next": "Ask, \"What else has a pointed front? Why might that be?\""
+    },
+    {
+     "see": "Sees no difference.",
+     "means": "One hand may have come down harder.",
+     "next": "Do it again, both slowly. Then you do it while your child watches."
+    },
+    {
+     "see": "Only wants to splash.",
+     "means": "Splashing is a way of trying things out too.",
+     "next": "Do three big ones, then ask, \"Can you make the smallest splash there is?\""
+    },
+    {
+     "see": "Says a train does not go into water.",
+     "means": "Quite right.",
+     "next": "Say, \"It pushes into air, and in a tunnel the air cannot get out of the way easily.\""
+    }
+   ],
+   "safety": "Stay within arm's reach the whole time. Use lukewarm water, not hot. No splashing into faces. Wipe up wet floors. Empty the water at once after. This is for hands only, and nobody dives."
+  },
+  "toy-copies-the-wrong-bit": {
+   "title": "Toy copies the wrong bit",
+   "materials": "A toy to be the inventor, and a photo of {animal} from a library book or one you found beforehand.",
+   "setup": "Look at the photo together first. Tell your child that {knows}.",
+   "say": "\"Toy wants to make {wish}, and wants to copy {animal}.\" Toy says, \"I know! {wrong} Done!\" Ask, \"Will that work? What should Toy copy? Show me in the photo, or tell me.\" The answer: {part}. Just as right: {also}. Then ask, \"And what is that good for, for {animal}?\" The answer: {own}. Then tell what people really did: {truth}.",
+   "watch": [
+    {
+     "see": "Names the part or what it does.",
+     "means": "Your child may know that the way it works is copied, not the look.",
+     "next": "Let your child be the inventor, and you ask, \"Which bit do you need?\""
+    },
+    {
+     "see": "Agrees with Toy.",
+     "means": "The look is what one sees first.",
+     "next": "Ask, \"Does that bit do the job? What does?\""
+    },
+    {
+     "see": "Wants to copy all of it.",
+     "means": "It is a likely first idea.",
+     "next": "Ask, \"Do we need every bit? Which bit does this job?\""
+    },
+    {
+     "see": "Says it is there so that people can copy it.",
+     "means": "It looks that way once we use it.",
+     "next": "Ask, \"Who used it first? What for?\""
+    },
+    {
+     "see": "Does not know.",
+     "means": "The animal or plant may be new to your child, or the part hard to see.",
+     "next": "Tell the answer as a story and ask again another day."
+    }
+   ],
+   "values": {
+    "the same people in Japan who built the train with the beak nose used it, and the arm got quieter": "the same people in Japan who built the train with the beak nose used the idea, and the arm got quieter",
+    "the top of the leaf, or: water runs off it": "the top of the leaf, or that water runs off it"
+   },
+   "safety": "This is a story and not to be tried: no climbing on windows, sills, walls or furniture. For the burr, use a photo only, and do not touch a real one."
+  },
+  "who-could-help-toy": {
+   "title": "Who could help Toy",
+   "materials": "A small, light, washable toy, too big to swallow, to be Toy. Things to build with: {things}.",
+   "setup": "Act it out: {trouble}.",
+   "say": "\"Which animal or plant has that worked out?\" Wait. Ideas if your child is stuck: {who}. Then ask, \"How does it do that?\" Then, \"Could we make something for Toy that works that way?\" Your child chooses from the things and builds. Try it out: {test} Ask, \"What would you change?\"",
+   "watch": [
+    {
+     "see": "Names a living thing and what helps it.",
+     "means": "Your child may be carrying an idea from nature over to a new problem.",
+     "next": "Ask, \"Is there another animal that does it in a different way?\""
+    },
+    {
+     "see": "Builds something good with no animal in mind.",
+     "means": "Your child is solving the problem.",
+     "next": "Say, \"That works! Does anything alive do it like that?\""
+    },
+    {
+     "see": "Makes Toy look like the animal or plant.",
+     "means": "Your child is starting from the look.",
+     "next": "Ask, \"Which bit does the job? Let us try only that.\""
+    },
+    {
+     "see": "Finds it does not work the first time.",
+     "means": "It goes that way for inventors too.",
+     "next": "Change one thing and test again."
+    },
+    {
+     "see": "Wants to play with the toy.",
+     "means": "That is fine.",
+     "next": "Play along. The problem may come up again."
+    }
+   ],
+   "safety": "Keep string, tape and cloth away from necks and faces. No plastic bags. An adult does the cutting and works the clothespin. Small bits are a choking risk for a child under 3 or one who mouths things. Use a spoon of water at a time, over a tray, and wipe up."
+  }
+ }
+}

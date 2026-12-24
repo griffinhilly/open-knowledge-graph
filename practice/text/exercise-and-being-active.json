@@ -1,0 +1,163 @@
+{
+ "title": "Exercise and being active",
+ "intro": "Your child is learning that anything that makes the body work counts, such as play, chores, walking, dancing or wheeling, and that pieces of the day add up.",
+ "errors": {
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and ask what it does or where it belongs."
+  },
+  "only-sport-counts": {
+   "means": "Your child may think it needs a team or a uniform.",
+   "next": "Ask, \"Which muscles are working there?\""
+  },
+  "near-sport-counts": {
+   "means": "Your child may go by the word in it.",
+   "next": "Ask, \"What is the body doing?\""
+  },
+  "pain-is-good": {
+   "means": "Your child may have heard \"no pain, no gain.\"",
+   "next": "Say, \"Tired is fine. Pain means stop and tell someone.\""
+  },
+  "picks-an-odd-reason": {
+   "means": "Your child may not link muscles, oxygen and heart yet.",
+   "next": "Move for one minute together and ask what the muscles need."
+  },
+  "thinks-tired-means-weaker": {
+   "means": "Your child may go by how it feels right after.",
+   "next": "Ask, \"What could you not do last year that you can do now?\""
+  },
+  "must-be-in-one-piece": {
+   "means": "Your child may think of one long training.",
+   "next": "Add up the pieces of a made-up day."
+  }
+ },
+ "lines": {
+  "active-or-not": "Is the body being active, or resting? Tap one. Then tap the check mark.",
+  "active-or-not.act": "The muscles are working here, so it counts, with or without a team.",
+  "active-or-not.rest": "The big muscles are resting here. Being near sport, or music, does not work the body.",
+  "move.heart": "Why? Tap one. Then tap the check mark.",
+  "move.heart.why": "Blood carries oxygen to the muscles. A faster heart brings more of it.",
+  "move.weeks": "What has changed? Tap one. Then tap the check mark.",
+  "move.weeks.why": "Heart and muscles answer to regular work by getting stronger.",
+  "move.tired": "What is true? Tap one. Then tap the check mark.",
+  "move.tired.why": "The tired feeling passes with food and rest. Regular moving builds the body up.",
+  "move.chest": "What do you do? Tap one. Then tap the check mark.",
+  "move.chest.why": "Chest pain while moving is a reason to stop. A grown-up calls a doctor now. If someone passes out or struggles for breath, call the emergency number.",
+  "move.head": "What is right? Tap one. Then tap the check mark.",
+  "move.head.why": "A hard knock to the head can do harm that nobody sees. No more play that day, and only again when a doctor says so. Signs such as being very sleepy, confused, or throwing up again and again mean: call the emergency number.",
+  "move.bits": "Does that make an hour of moving? Tap one. Then tap the check mark.",
+  "move.bits.why": "The body has worked in each of them.",
+  "move.bones": "Which gives them the most push? Tap one. Then tap the check mark.",
+  "move.bones.why": "Each landing sends a push through the bones.",
+  "move.wheels": "Is that exercise? Tap one. Then tap the check mark.",
+  "move.wheels.why": "His muscles turn the wheels and his heart beats faster."
+ },
+ "tasks": {
+  "active-or-resting": {
+   "title": "Active or resting",
+   "about": "Your child tells moving your own body from being near sport."
+  },
+  "what-is-going-on": {
+   "title": "What is going on",
+   "about": "Your child gives the reason for what the body does."
+  },
+  "three-jobs": {
+   "title": "Three jobs",
+   "materials": "A clear floor, paper and a pencil.",
+   "setup": "Say, \"Some moves make the heart beat faster, some make muscles work hard, and some give the bones a push. Today we look for {job}.\"",
+   "say": "Ask, \"Invent two moves, one standing and one sitting. Show me slowly. How can you tell that it does this job?\" A possible answer: {sign}. Ask, \"Which move does two jobs at once?\"",
+   "watch": [
+    {
+     "see": "Explains the choice by what the body feels.",
+     "means": "Your child may link a move with its job.",
+     "next": "Ask for one that a grandparent could do."
+    },
+    {
+     "see": "Shows one move for everything.",
+     "means": "Your child likes that one.",
+     "next": "Ask, \"Which part of you works hardest now?\""
+    },
+    {
+     "see": "Says it only counts with a coach or a gym.",
+     "means": "Your child has seen it so.",
+     "next": "Do it together, then ask, \"Did your muscles know that there was no coach?\""
+    },
+    {
+     "see": "Wants to show how strong or fast they are.",
+     "means": "Your child enjoys it.",
+     "next": "Say, \"We only look for what the move does. Nobody has to win.\""
+    },
+    {
+     "see": "Wheezes or struggles for air, or has lips that look blue or gray with no crying fit just before.",
+     "means": "This is an illness rather than a feeling.",
+     "next": "Call 911 or your emergency number now for any of these: struggling for each breath; a very tight wheeze; barely able to speak or cry; blue or gray lips or face; hard to wake, passed out or stopped breathing; may have choked on something; or it began suddenly after a sting, a medicine or a food. Go to the emergency room now if the wheeze is loud, the ribs pull in with each breath, or it gets worse. For any other wheeze, call your child's doctor now. Use the medicine plan if your child has one."
+    }
+   ],
+   "safety": "Clear the floor, with no socks on a slippery floor. Keep an easy pace at which your child can still talk in sentences; a sitting version counts just as much. Stop if dizzy, unwell, very short of breath or anything hurts. A child whose doctor limits activity follows that plan. If your child passes out while moving, call 911 or your emergency number. For chest pain while moving, stop and call your child's doctor now."
+  },
+  "a-game-for-here": {
+   "title": "A game for here",
+   "materials": "You need {things}, and paper for the rules.",
+   "setup": "The place is {place}. The game must make everybody move and be fair to players of different ages and bodies.",
+   "say": "Say, \"Invent a game for this place. What are the rules? How does it begin and end?\" Play it for a few minutes. Then say, \"Change one rule to make it better. What will you change?\" There is no wrong game.",
+   "watch": [
+    {
+     "see": "Changes a rule after trying it.",
+     "means": "Your child thinks like a designer.",
+     "next": "Ask, \"Who might not be able to play yet? What would help?\""
+    },
+    {
+     "see": "Makes a game where one person is out early.",
+     "means": "Most games do that.",
+     "next": "Ask, \"What could the person who is out do, so that they keep moving?\""
+    },
+    {
+     "see": "Has no idea how to begin.",
+     "means": "A blank page is hard.",
+     "next": "Begin with a game you both know, and change one thing."
+    },
+    {
+     "see": "Wheezes or struggles for air, or has lips that look blue or gray with no crying fit just before.",
+     "means": "This is an illness rather than a feeling.",
+     "next": "Call 911 or your emergency number now for any of these: struggling for each breath; a very tight wheeze; barely able to speak or cry; blue or gray lips or face; hard to wake, passed out or stopped breathing; may have choked on something; or it began suddenly after a sting, a medicine or a food. Go to the emergency room now if the wheeze is loud, the ribs pull in with each breath, or it gets worse. For any other wheeze, call your child's doctor now. Use the medicine plan if your child has one."
+    }
+   ],
+   "safety": "Clear the floor, with no socks on a slippery floor. Keep an easy pace at which your child can still talk in sentences; a sitting version counts just as much. Stop if dizzy, unwell, very short of breath or anything hurts. A child whose doctor limits activity follows that plan. If your child passes out while moving, call 911 or your emergency number. For chest pain while moving, stop and call your child's doctor now. Never put a scarf around a neck, and put it away after. Keep nothing breakable near, no running with things in the mouth, and stay away from stairs and windows."
+  },
+  "someone-says": {
+   "title": "Someone says",
+   "materials": "None.",
+   "setup": "Say, \"Someone tells you: {claim}.\"",
+   "say": "Ask, \"What would you answer? Give a reason.\" A possible answer: {answer}.",
+   "watch": [
+    {
+     "see": "Answers with what happens in the body.",
+     "means": "Your child may understand why moving helps.",
+     "next": "Ask, \"What would make that person want to try?\""
+    },
+    {
+     "see": "Agrees.",
+     "means": "Your child may feel the same.",
+     "next": "Ask, \"Which kind of moving do you like? Does that count?\""
+    },
+    {
+     "see": "Says people should move to be thin.",
+     "means": "Your child picks it up from others.",
+     "next": "Say, \"People of every size move, for strong hearts, for sleep and for fun.\""
+    },
+    {
+     "see": "Says they are bad at sport.",
+     "means": "Many children feel that.",
+     "next": "Say, \"Walking, dancing and climbing need no score.\""
+    }
+   ],
+   "safety": "Talk only. Make no remarks on anyone's body or fitness.",
+   "values": {
+    "playing, walking, dancing and helping at home all work the body": "Playing, walking, dancing and helping at home all work the body",
+    "no: moving can be fun and still help; pain is a sign to stop": "No. Moving can be fun and still help. Pain is a sign to stop",
+    "good for Saturday; the body does best with some every day": "Good for Saturday. The body does best with some every day",
+    "the heart is a muscle too, and bones, sleep and mood gain as well": "The heart is a muscle too, and bones, sleep and mood gain as well"
+   }
+  }
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "title": "The five senses",
+ "intro": "We can see with eyes, hear with ears, smell with the nose, taste with the tongue and touch with skin all over the body, and different questions need different senses, which often work together. Some people see, hear, smell, taste or feel little or not at all, and find out in other ways. Your child tastes only what you give.",
+ "errors": {},
+ "tasks": {
+  "how-can-we-find-out": {
+   "title": "How can we tell",
+   "materials": "You need {things}.",
+   "setup": "Get it ready where your child cannot see. Put them in front of your child. Use only senses that work for your child.",
+   "say": "\"{question} How could we find out? Nothing may be opened or uncovered.\" Wait, and let your child try first. A way that works: {way}.",
+   "watch": [
+    {
+     "see": "Goes straight to a sense that works.",
+     "means": "Your child may match the sense to the question.",
+     "next": "Ask, \"How did you find out?\" Then try another pair."
+    },
+    {
+     "see": "Only looks.",
+     "means": "Looking is what we do first.",
+     "next": "Say, \"Looking did not tell us. What else could you try?\""
+    },
+    {
+     "see": "Does it, but cannot say how.",
+     "means": "The doing often comes before the words.",
+     "next": "Give the word: \"You listened\" or \"You smelled.\""
+    },
+    {
+     "see": "Guesses without trying.",
+     "means": "Your child may like guessing.",
+     "next": "Ask, \"How could we be sure?\""
+    }
+   ],
+   "safety": "Closed things stay closed: rice, cotton and small stones are a choking risk for a child under 3. Check for allergies to all foods and smells. Your child tastes only what you give."
+  },
+  "who-told-you": {
+   "title": "Which part told you",
+   "materials": "You need {things}.",
+   "setup": "{do}. Leave out any sense your child does not use.",
+   "say": "\"Which part of you told you that?\" Ask your child to {how}. For you: the answer is their {part}. A doll may have no tongue or nose, so ask where it would be.",
+   "watch": [
+    {
+     "see": "Shows the right part.",
+     "means": "Your child may link that sense with its body part.",
+     "next": "Ask, \"What else did it tell you today?\""
+    },
+    {
+     "see": "Says mouth for tongue, or arm for skin.",
+     "means": "That is right enough.",
+     "next": "Say yes, and the tongue in it, or the skin on it."
+    },
+    {
+     "see": "Shows a part that did not do it.",
+     "means": "The idea may be new, or the question was unclear.",
+     "next": "Do it again, let that part rest and see if your child still notices."
+    },
+    {
+     "see": "Shows it, but does not say it.",
+     "means": "Showing is enough.",
+     "next": "Say the words: \"It was your {part}.\""
+    },
+    {
+     "see": "Names two parts.",
+     "means": "Your child may well be right, since senses work together.",
+     "next": "Ask, \"Which one could do it alone?\""
+    }
+   ],
+   "safety": "Check for allergies. Your child tastes only what you give. Keep sounds near ears soft. Give a bit of food that suits how your child chews.",
+   "values": {
+    "touch it on yourself": "touch it on their own body"
+   }
+  },
+  "slow-snack": {
+   "title": "A slow snack",
+   "materials": "You need {food}, or another food your child eats.",
+   "setup": "Sit down together with one piece each. Begin with the {start}.",
+   "say": "\"What does each part of you tell you about it?\" Go round: eyes, nose, fingers, ears when you bite, and tongue. Soft food may make no sound, so \"nothing\" for the ears is a true answer. After the first piece, your child leads the order.",
+   "watch": [
+    {
+     "see": "Tells something for three or more.",
+     "means": "Your child may see that senses give different news.",
+     "next": "Ask, \"Which told you most?\""
+    },
+    {
+     "see": "Says only yummy or yucky.",
+     "means": "Your child is telling what they like.",
+     "next": "Ask, \"Is it crunchy or soft? Sweet or sour?\""
+    },
+    {
+     "see": "Eats it at once.",
+     "means": "It is food, after all.",
+     "next": "Take another piece and start again."
+    },
+    {
+     "see": "Does not want to taste.",
+     "means": "That is your child's choice.",
+     "next": "Use eyes, nose and fingers only."
+    }
+   ],
+   "safety": "Sit to eat, and stay with your child. Cut food to suit your child: hard raw apple is a choking risk for young children. Check for allergies."
+  },
+  "another-sense": {
+   "title": "Find another way",
+   "materials": "You need {things}.",
+   "setup": "The sense that rests is {rest}. {who}. {prep}. Use a sense that works for whoever tries.",
+   "say": "\"{question} How could you find out without {rest}?\" Possible ways: {ways}.",
+   "watch": [
+    {
+     "see": "Finds a way.",
+     "means": "Your child may know that one question can have several senses.",
+     "next": "Ask, \"Is there one more way?\""
+    },
+    {
+     "see": "Uses the resting sense.",
+     "means": "Habit is strong.",
+     "next": "Laugh and begin again."
+    },
+    {
+     "see": "Says you cannot.",
+     "means": "It may be the only way your child has used.",
+     "next": "Give a start: \"What if you touched it?\""
+    },
+    {
+     "see": "Asks about people who cannot see or hear.",
+     "means": "That is a good question.",
+     "next": "Answer simply: they find out in other ways, by touch, sound, signs or a cane."
+    }
+   ],
+   "safety": "No blindfold: your child closes their eyes and can open them. Check that the drink is not hot. Check for allergies. Only an adult opens the front door.",
+   "values": {
+    "eyes closed first, then mix the two up": "whoever tries closes their eyes first, then the other one mixes the two up",
+    "stand inside with the door shut, eyes closed": "stand inside with the door shut, and whoever tries closes their eyes"
+   }
+  },
+  "three-with-one": {
+   "title": "Three with one sense",
+   "materials": "Nothing to gather.",
+   "setup": "Settle {place}. Choose a sense your child uses; this time it is {sense}.",
+   "say": "\"Let us find three things just by {sense}.\" Take turns, {first} first. Any true thing counts.",
+   "watch": [
+    {
+     "see": "Finds three and names them.",
+     "means": "Your child may be able to stay with one sense.",
+     "next": "Ask, \"Which was hardest to notice?\""
+    },
+    {
+     "see": "Mixes in other senses.",
+     "means": "Senses do work together.",
+     "next": "Say, \"True. And which part told you?\""
+    },
+    {
+     "see": "Stops after one.",
+     "means": "Staying with it is hard.",
+     "next": "Give one yourself, then ask for one more."
+    },
+    {
+     "see": "Finds it too loud, smelly or scratchy.",
+     "means": "Some children feel things strongly.",
+     "next": "Stop, and choose another sense or place."
+    }
+   ],
+   "safety": "At an open window, hold your child, with no climbing. Outdoors, hold hands near streets. In the kitchen, stay away from the stove. Never look at the sun, even with sunglasses or through cloud."
+  }
+ }
+}

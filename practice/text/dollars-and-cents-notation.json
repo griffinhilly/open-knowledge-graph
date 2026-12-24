@@ -1,0 +1,188 @@
+{
+ "title": "Writing dollars and cents",
+ "intro": "Your child is learning to write money with a point between the dollars and the cents. Cents always take two digits.",
+ "errors": {
+  "puts-the-zero-behind": {
+   "means": "Your child may not see that the first place behind the point is for tens of cents.",
+   "next": "Lay out 7 cents and 70 cents and ask, \"Which one is it?\""
+  },
+  "drops-the-zero": {
+   "means": "Your child may push the numbers together and leave the 0 out.",
+   "next": "Read aloud the amount that was written and ask, \"Is it the one you heard?\""
+  },
+  "point-in-the-wrong-place": {
+   "means": "Your child may write the digits first and then look for a place for the point.",
+   "next": "Say the dollars, write the point, then say the cents."
+  },
+  "leaves-the-dollars-out": {
+   "means": "Your child may stop after one part.",
+   "next": "Say it again and ask, \"How many dollars?\""
+  },
+  "puts-the-zero-in-front": {
+   "means": "Your child may put a zero in by habit.",
+   "next": "Ask, \"Is it 5 cents or 50 cents?\""
+  },
+  "takes-cents-for-dollars": {
+   "means": "Your child may read past the word cents.",
+   "next": "Ask, \"Is it more or less than one dollar?\""
+  },
+  "drops-a-digit": {
+   "means": "Your child may think that a zero must stand behind the point.",
+   "next": "Read back what was written and ask, \"How many cents is it?\""
+  },
+  "swaps-dollars-and-cents": {
+   "means": "Your child may not have the two sides apart yet.",
+   "next": "Cover what is behind the point and ask, \"How many dollars?\""
+  },
+  "mixes-the-two-places": {
+   "means": "Your child may mix up tens of cents and single cents, or dollars and cents.",
+   "next": "Read both aloud with dollars and cents."
+  },
+  "overlooks-the-place": {
+   "means": "Your child may read the digits, not their place.",
+   "next": "Lay out both with paper coins."
+  },
+  "the-sign-fools": {
+   "means": "Your child may think that $ is always more than ¢.",
+   "next": "Write both as cents."
+  }
+ },
+ "tasks": {
+  "how-to-write-it": {
+   "title": "Write the amount",
+   "about": "This checks whether your child can pick the right way to write an amount said in words."
+  },
+  "two-ways-of-writing": {
+   "title": "Which is more money?",
+   "about": "This checks whether your child can compare amounts written with $ and with ¢."
+  },
+  "a-tag-that-says-something-else": {
+   "title": "The wrong price tag",
+   "materials": "Paper and a pencil.",
+   "setup": "Write the tag: {t}. Say what it was meant to say: {m}.",
+   "say": "Ask, \"What does the tag really say? Who would be glad about it, the buyer or the shop?\" Your child writes the tag again. Ask, \"How can the reader be sure now?\" Then look for prices on a flyer or a package and see which way they are written. Answer: it says {s}, and {g}. Better: {r}.",
+   "watch": [
+    {
+     "see": "Reads what is written, not what is meant.",
+     "means": "Your child is looking closely.",
+     "next": "Ask, \"What would you pay if the shop held to the tag?\""
+    },
+    {
+     "see": "Says that everybody knows what is meant.",
+     "means": "That is often true, and still the tag is wrong.",
+     "next": "Say, \"A machine reads only what is there.\""
+    },
+    {
+     "see": "Writes one of the two right ways.",
+     "means": "Both are right.",
+     "next": "Ask, \"Can you write it with the other sign?\""
+    },
+    {
+     "see": "Leaves out the 0 in front of the point, such as $.99.",
+     "means": "It is often seen in shops, and the amount is the same.",
+     "next": "Say, \"With the 0 nobody overlooks the point.\""
+    }
+   ],
+   "values": {
+    "70 cents, and it should have two digits behind the point": "70 cents, since two digits belong behind the point",
+    "3 dollars and 50 cents, and it should have two digits behind the point": "3 dollars and 50 cents, since two digits belong behind the point",
+    "nothing clear: two signs, one says dollars, one says cents": "nothing clear, since one sign says dollars and the other says cents"
+   }
+  },
+  "the-calculator-shows-less": {
+   "title": "The calculator shows less",
+   "materials": "A calculator, or one on a phone, and paper and a pencil.",
+   "setup": "Write {s} and say, \"These are two prices in dollars.\"",
+   "say": "Ask, \"What will the calculator show? Guess.\" Your child types it in and writes down what it shows. Ask, \"How much money is that? Write it as a price. Why does the calculator leave something out?\" Answer: it shows {d}. That is {r}, not {w}. Zeros at the end behind the point change nothing, so it drops them.",
+   "watch": [
+    {
+     "see": "Writes {r} at once.",
+     "means": "Your child may know that cents take two digits.",
+     "next": "Ask, \"Which other sum would end with a 0 that is left out?\""
+    },
+    {
+     "see": "Reads it as {w}.",
+     "means": "Your child may count what is behind the point as cents, one by one.",
+     "next": "Work it out without the calculator, cents first."
+    },
+    {
+     "see": "Sees that the display shows the zeros after all.",
+     "means": "Some calculators do.",
+     "next": "Say, \"Good.\" Then ask what it would mean without them."
+    },
+    {
+     "see": "Thinks that the calculator is broken.",
+     "means": "That is a good question to have.",
+     "next": "Try 1.50 + 1.50 and look."
+    }
+   ]
+  },
+  "one-says-one-writes": {
+   "title": "Say it, write it",
+   "materials": "Paper and pencil, and paper rounds with 10¢ and 1¢ and slips with $1 to check.",
+   "setup": "Sit so that your child cannot see your paper.",
+   "say": "Say, \"{a}.\" Your child writes it. Say, \"{b}.\" Your child writes that too. Lay the two side by side and ask, \"Which is more? How can you tell by the numbers?\" Then your child says an amount and you write. Make a slip once. Does your child catch it? Answer: {x}, and {y}.",
+   "watch": [
+    {
+     "see": "Writes both with the right zeros.",
+     "means": "Your child may know what each place is for.",
+     "next": "Ask, \"What would happen if the zero were gone?\""
+    },
+    {
+     "see": "Writes both the same way.",
+     "means": "Your child may hear the digits, not the places.",
+     "next": "Lay out both with paper coins."
+    },
+    {
+     "see": "Uses the ¢ sign for an amount under a dollar.",
+     "means": "That is right.",
+     "next": "Ask, \"How does it look with the $ sign?\""
+    },
+    {
+     "see": "Catches your slip.",
+     "means": "Your child is reading with care.",
+     "next": "Ask, \"How much money would the slip have cost?\""
+    }
+   ],
+   "safety": "Paper rounds are small pieces, a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  }
+ },
+ "lines": {
+  "same": "Which is more? Tap one. Then tap the check mark.",
+  "same.first": "100 cents make a dollar. In cents, the first is larger.",
+  "same.second": "100 cents make a dollar. In cents, the second is larger.",
+  "same.both": "100 cents make a dollar, so both are the same money.",
+  "write.w307": "How do you write that? Tap one. Then tap the check mark.",
+  "write.w307.why": "Dollars go before the point. Cents go after it, always two digits: $3.07.",
+  "write.w409": "How do you write that? Tap one. Then tap the check mark.",
+  "write.w409.why": "Dollars go before the point. Cents go after it, always two digits: $4.09.",
+  "write.w250": "How do you write that? Tap one. Then tap the check mark.",
+  "write.w250.why": "Dollars go before the point. Cents go after it, always two digits: $2.50.",
+  "write.w7": "How do you write that? Tap one. Then tap the check mark.",
+  "write.w7.why": "Dollars go before the point. Cents go after it, always two digits: $0.07.",
+  "write.w1005": "How do you write that? Tap one. Then tap the check mark.",
+  "write.w1005.why": "Dollars go before the point. Cents go after it, always two digits: $10.05.",
+  "write.w640": "How do you write that? Tap one. Then tap the check mark.",
+  "write.w640.why": "Dollars go before the point. Cents go after it, always two digits: $6.40.",
+  "write.w90": "How do you write that? Tap one. Then tap the check mark.",
+  "write.w90.why": "Dollars go before the point. Cents go after it, always two digits: $0.90.",
+  "write.w508": "How do you write that? Tap one. Then tap the check mark.",
+  "write.w508.why": "Dollars go before the point. Cents go after it, always two digits: $5.08.",
+  "write.w1125": "How do you write that? Tap one. Then tap the check mark.",
+  "write.w1125.why": "Dollars go before the point. Cents go after it, always two digits: $11.25.",
+  "write.w5": "How do you write that? Tap one. Then tap the check mark.",
+  "write.w5.why": "Dollars go before the point. Cents go after it, always two digits: $0.05.",
+  "write.w860": "How do you write that? Tap one. Then tap the check mark.",
+  "write.w860.why": "Dollars go before the point. Cents go after it, always two digits: $8.60.",
+  "write.w203": "How do you write that? Tap one. Then tap the check mark.",
+  "write.w203.why": "Dollars go before the point. Cents go after it, always two digits: $2.03.",
+  "write.w48": "How do you write that? Tap one. Then tap the check mark.",
+  "write.w48.why": "Dollars go before the point. Cents go after it, always two digits: $0.48.",
+  "write.w1206": "How do you write that? Tap one. Then tap the check mark.",
+  "write.w1206.why": "Dollars go before the point. Cents go after it, always two digits: $12.06.",
+  "write.w720": "How do you write that? Tap one. Then tap the check mark.",
+  "write.w720.why": "Dollars go before the point. Cents go after it, always two digits: $7.20.",
+  "write.w104": "How do you write that? Tap one. Then tap the check mark.",
+  "write.w104.why": "Dollars go before the point. Cents go after it, always two digits: $1.04."
+ }
+}

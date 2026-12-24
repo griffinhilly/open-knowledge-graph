@@ -1,0 +1,247 @@
+{
+ "topic": "pencil-shading",
+ "understand": {
+  "form": "shading puts light and dark where the light puts them; the paper stays flat",
+  "ways": "hatching leaves lines, crossing them gets darker, blending makes it smooth; none is the right one",
+  "soft": "pressing harder does get darker, but each pencil has a limit, and hard pressing dents and polishes the paper; a softer pencil goes darker with less force",
+  "bounce": "the shadow side is seldom black all over: light comes back from things near by"
+ },
+ "can": {
+  "limit": {
+   "claim": "explain",
+   "does": "compares pressing harder with a softer pencil"
+  },
+  "ramp": {
+   "claim": "produce",
+   "does": "shades from dark to white without a step"
+  },
+  "ways": {
+   "claim": "transfer",
+   "does": "chooses lines or blending for a surface"
+  },
+  "bounce": {
+   "claim": "explain",
+   "does": "finds light that comes back into a shadow"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "press-or-switch",
+   "can": "limit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "hard": "an HB pencil, or an ordinary school pencil",
+      "soft": "a 4B pencil"
+     },
+     {
+      "hard": "a 2H pencil",
+      "soft": "a 2B pencil"
+     },
+     {
+      "hard": "an ordinary school pencil",
+      "soft": "a 6B pencil"
+     }
+    ]
+   },
+   "materials": "{hard} | {soft} | paper with a sheet of newspaper under it | an eraser",
+   "setup": "two boxes as big as a stamp",
+   "ask": "say: make both as dark as you can. box one with {hard}, pressing hard. box two with {soft}, with an easy hand | ask first: which one gets darker? | then turn the sheet over and feel the back. tilt the front to the light: which one shines? | then rub both out: what stays? | ask: when is pressing fine? when would you change the pencil?",
+   "watch": [
+    {
+     "see": "says that both get darker, but one has a limit and leaves a dent",
+     "means": "has the whole answer",
+     "next": "ask: which order would you use in one drawing?"
+    },
+    {
+     "see": "says that pressing does not help at all",
+     "means": "has heard a rule",
+     "next": "let the box show it: harder is darker, up to a point"
+    },
+    {
+     "see": "the paper tears",
+     "means": "strong hand",
+     "next": "fine as a finding: that is the limit"
+    },
+    {
+     "see": "there is only one kind of pencil",
+     "means": "common",
+     "next": "compare pressing once with three light layers on top of each other"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | sharpener: a closed one, no loose blade | wash hands after"
+  },
+  {
+   "id": "no-steps",
+   "can": "ramp",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "way": "small circles that overlap",
+      "becomes": "an evening sky"
+     },
+     {
+      "way": "short strokes side by side, always in one direction",
+      "becomes": "a curtain"
+     },
+     {
+      "way": "strokes first, then a clean paper towel",
+      "becomes": "deep water"
+     }
+    ]
+   },
+   "materials": "a soft pencil, such as 2B, or an ordinary one | paper | a scrap of paper with a small hole in it",
+   "setup": "draw a band as long as a hand and two fingers wide",
+   "ask": "say: as dark as you like at one end, white at the other, and nobody can say where it changes | one way: {way} | begin lightly over nearly all of it, then again over the darker half, then over the darkest end | slide the scrap with the hole along it: does the gray jump anywhere? mend that place | at last turn the band into {becomes} | ask: where was it hard? how did you mend the jump?",
+   "watch": [
+    {
+     "see": "goes over it in layers",
+     "means": "builds the dark slowly",
+     "next": "try the same with only half the length"
+    },
+    {
+     "see": "presses hard at once",
+     "means": "the dark end is then hard to join",
+     "next": "start at the white end this time"
+    },
+    {
+     "see": "one end is not white",
+     "means": "the hand smeared it",
+     "next": "lay a clean sheet under the hand"
+    },
+    {
+     "see": "says it is boring",
+     "means": "then it is long enough",
+     "next": "turn it into the picture now"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | wash hands after"
+  },
+  {
+   "id": "lines-or-smooth",
+   "can": "ways",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "an old wooden board",
+      "two": "a metal spoon"
+     },
+     {
+      "one": "a woolly sock",
+      "two": "a smooth plastic ball"
+     },
+     {
+      "one": "a loaf of bread",
+      "two": "an apple"
+     }
+    ]
+   },
+   "materials": "{one} | {two} | a soft pencil | paper | a paper towel, rolled to a point",
+   "setup": "look at both things in the same light",
+   "ask": "say: shade a patch of each, only the surface | ask first: which one wants lines you can see, and which one wants to be smooth? why? | your child does each one, then swaps the two ways | if you blend: first all the light and dark, then wipe softly | ask: what happens to {one} or {two} when you swap the ways? is it wrong, or a different story?",
+   "watch": [
+    {
+     "see": "chooses by the surface",
+     "means": "sees what each way can do",
+     "next": "ask: what would you use for smoke, for bark, for hair?"
+    },
+    {
+     "see": "blends at once and all turns the same gray",
+     "means": "too little dark on the paper yet",
+     "next": "add the darkest places again on top; then stop"
+    },
+    {
+     "see": "uses a finger",
+     "means": "works, and leaves smears elsewhere",
+     "next": "compare with the paper towel"
+    },
+    {
+     "see": "likes lines on everything",
+     "means": "a style",
+     "next": "ask: how can lines show that something shines?"
+    }
+   ],
+   "safety": "board: check for splinters first | pencils and pens: point down when walking about | wash hands after"
+  },
+  {
+   "id": "light-that-comes-back",
+   "can": "bounce",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a white egg, boiled and cold",
+      "col": "red"
+     },
+     {
+      "thing": "a white cup",
+      "col": "yellow"
+     },
+     {
+      "thing": "a ball of white paper, squeezed tight",
+      "col": "green"
+     }
+    ]
+   },
+   "materials": "{thing} | one lamp at the side | white, black and {col} paper | a soft pencil",
+   "setup": "the thing stands on the white paper; the room is dim",
+   "ask": "say: look at the shadow side. where is it darkest? is it darkest right at the edge? | hold white paper near that side, then black, then {col}. what changes? | your child bets before each | then shade the thing as it looks with the white paper: light, middle, darkest band, a little lighter again at the edge, and the shadow on the table | ask: where does the light in the shadow come from?",
+   "watch": [
+    {
+     "see": "sees that the edge gets lighter with white paper",
+     "means": "has found light that bounces back",
+     "next": "ask: what does snow do to faces?"
+    },
+    {
+     "see": "shades the edge darkest",
+     "means": "thinks that farther from the lamp is always darker",
+     "next": "hold the paper there again, near and far"
+    },
+    {
+     "see": "sees no difference",
+     "means": "the room is too bright, or the paper too far away",
+     "next": "darken the room more; hold the paper as near as a finger is long"
+    },
+    {
+     "see": "makes the bounced light as bright as the lit side",
+     "means": "has overdone a good thing",
+     "next": "say: nearly shut your eyes and compare the two"
+    }
+   ],
+   "safety": "a flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles | clear the floor in a dim room | egg: wash hands after; not for eating later if it lay about | pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "a strip with five grays, measuring with it": "value-and-tone",
+  "guessing where a lamp stood": "shape-and-form",
+  "crossed lines": "hatching-and-cross-hatching"
+ },
+ "sources": [
+  "https://www.winsornewton.com/blogs/guides/how-to-understand-pencil-grades",
+  "https://www.umass.edu/ehs/drawing-safety-arts"
+ ]
+}

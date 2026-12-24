@@ -1,0 +1,83 @@
+{
+ "title": "Web browser essentials",
+ "intro": "Your child is learning that a browser remembers visits, bookmarks and sign-ins, so on a shared computer others can meet them. The address in the bar tells whose page it is.",
+ "errors": {
+  "private-wipes-all": {"means": "Your child may think that everything vanishes, since the word private promises a lot.", "next": "Ask, \"Where did you put the file?\""},
+  "private-keeps-all": {"means": "Your child may think that it works like any other window, since it looks nearly the same.", "next": "Ask, \"What is different when you close it?\""},
+  "cleared-everywhere": {"means": "Your child may think that clearing here reaches the sites too, since it is gone from the own list.", "next": "Ask, \"Who else took part in the visit?\""},
+  "looks-prove-it": {"means": "Your child may trust the look of the page, since the look is what one sees first.", "next": "Cover the page and read only the bar."},
+  "all-browsers-share": {"means": "Your child may think that one browser knows what the other knows, since they are on the same computer.", "next": "Say, \"They are like two notebooks on one desk.\""},
+  "another-guess": {"means": "This may be a guess.", "next": "Look for it in the menu together."}
+ },
+ "lines": {
+  "kept": "The private window is closed. What is still on this computer? Tap one. Then tap the check mark.",
+  "kept.stay": "You took it out of the window yourself, so it stays until somebody erases it.",
+  "kept.gone": "The browser forgets this when the last private window is closed. The site may still know of the visit.",
+  "know.sound": "How do you find the tab? Tap one. Then tap the check mark.",
+  "know.sound.why": "Most browsers mark the tab that makes a sound. You can mute just that one.",
+  "know.lost": "What is the quickest way back? Tap one. Then tap the check mark.",
+  "know.lost.why": "The menu or the list of visited pages brings it back. Words typed into a form may be lost.",
+  "know.cleared": "Who can still know of her visits? Tap one. Then tap the check mark.",
+  "know.cleared.why": "The list was on her laptop. The sites and the network have their own notes.",
+  "know.two": "Where are the ten bookmarks? Tap one. Then tap the check mark.",
+  "know.two.why": "Each browser keeps its own. A grown-up can copy them over in the settings.",
+  "know.copy": "Whose page is it? Tap one. Then tap the check mark.",
+  "know.copy.why": "Pictures and colors can be copied. Type nothing there, close it and tell a grown-up.",
+  "know.suggest": "How does it know? Tap one. Then tap the check mark.",
+  "know.suggest.why": "So a birthday surprise is safer in a private window. That is a good use for it.",
+  "know.many": "What helps first? Tap one. Then tap the check mark.",
+  "know.many.why": "Open pages use memory. A bookmark keeps the address of one you want to see again.",
+  "know.extra": "What is wise? Tap one. Then tap the check mark.",
+  "know.extra.why": "An extra can see what you type. Only a grown-up adds one, and only one that is needed.",
+  "know.library": "What do you do at the end? Tap one. Then tap the check mark.",
+  "know.library.why": "The next person need not see what you read. If you signed in somewhere, sign out first.",
+  "know.home": "Can that be changed? Tap one. Then tap the check mark.",
+  "know.home.why": "The first page is only a choice. If it changed by itself, tell a grown-up."
+ },
+ "tasks": {
+  "what-is-still-there": {"title": "What is still there?", "about": "This checks whether your child can say what stays after a private window is closed."},
+  "what-does-the-browser-do": {"title": "What the browser does", "about": "This checks whether your child can say what a browser keeps and how to handle it."},
+  "eleven-tabs": {
+   "title": "Eleven tabs",
+   "materials": "Eleven slips of paper.",
+   "setup": "Write one open page on each slip: owl food, owl pictures, owls at night, bus times, weather on Saturday, park map, a game, a shop for shoes, a song, the first page of a search, a page that says only loading. Lay them in a long row: these are the open tabs. The goal: {goal}.",
+   "say": "Your child makes three piles: stays open, gets a bookmark, is closed. For each one ask, \"Why?\" One way: {keep}. Then ask for one page that was closed: \"How do we find it again?\" Answer: the list of visited pages, or the same search once more. Ask, \"How many open tabs can you still read at one glance?\"",
+   "watch": [
+    {"see": "Keeps all of them.", "means": "Closing feels like losing.", "next": "Ask, \"How would you find it again if you closed it?\""},
+    {"see": "Closes all of them.", "means": "It is quick, but the work has to start anew.", "next": "Ask, \"Which one took you longest to find?\""},
+    {"see": "Makes a bookmark for everything.", "means": "Then the bookmarks are as full as the tabs.", "next": "Ask, \"Which of them will you open next week?\""}
+   ]
+  },
+  "tabs-without-the-mouse": {
+   "title": "Tabs without a mouse",
+   "materials": "You need {sys}.",
+   "setup": "With a device, the owner has two harmless pages open, such as the weather and a map, and has saved other work. On paper, use two slips, weather and map. The ways: {keys}.",
+   "say": "Your child opens a new tab, goes from tab to tab, closes the new one, then closes the map and brings it back. First slowly with the list, then without. Call the order, mixed up. Ask, \"Which one will you use tomorrow?\" Write only that one on a slip beside the screen.",
+   "values": {
+    "a Windows computer or a Chromebook, with its owner beside learner": "a Windows computer or a Chromebook, with its owner beside your child",
+    "a Mac, with its owner beside learner": "a Mac, with its owner beside your child",
+    "a phone or a tablet, with its owner beside learner": "a phone or a tablet, with its owner beside your child",
+    "no keyboard: the number or the squares show all tabs; a plus sign opens one, a small cross closes one": "no keyboard; the number or the squares show all tabs, a plus sign opens one and a small cross closes one",
+    "you call: new, next, close, bring back; learner does it with slips in a row": "you call new, next, close or bring back, and your child does it with slips in a row"
+   },
+   "watch": [
+    {"see": "Closes the whole window.", "means": "The last tab takes the window along in many browsers.", "next": "Open the browser again, and bring the tab back."},
+    {"see": "Looks at the keys each time.", "means": "That is normal at the start.", "next": "Practice only one of them today."},
+    {"see": "Cannot bring a tab back.", "means": "An empty tab has nothing to bring back; private windows forget.", "next": "Try it with the page about the weather."}
+   ],
+   "safety": "The owner chooses the pages; your child opens no other sites."
+  },
+  "two-notebooks-on-one-desk": {
+   "title": "Two notebooks",
+   "materials": "Nothing.",
+   "setup": "You play somebody who says, \"{says}\"",
+   "say": "Your child says what is right in it and what is not, with an example. One view: {view}. Ask, \"How could we test it on our own computer, with the owner?\" Then change parts.",
+   "watch": [
+    {"see": "Says, \"Private is only for bad things.\"", "means": "That is heard often.", "next": "Ask, \"What about a present, or a shared computer?\""},
+    {"see": "Explains it with notebooks, windows or doors.", "means": "Your child has a picture of it in mind.", "next": "Ask, \"Where does your picture stop being right?\""},
+    {"see": "Agrees with everything.", "means": "Your child may not dare to say no.", "next": "Say, \"I am playing somebody who is mistaken.\""}
+   ],
+   "safety": "Use made-up examples, with no real names, passwords or accounts. If something you saw online frightens or puzzles you, tell a grown-up. You are not in trouble for having seen it, with or without a private window. If that grown-up does not listen, tell another."
+  }
+ }
+}

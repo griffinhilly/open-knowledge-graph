@@ -1,0 +1,360 @@
+{
+ "topic": "simple-sentence-understanding",
+ "understand": {
+  "who-does": "a sentence tells who does something, what they do, and often to whom or what",
+  "order": "in English the order of words matters | dog chases cat is not cat chases dog",
+  "listen": "go by the words, even when they say something silly",
+  "was-by": "some sentences turn it round: the cat was chased by the dog | here the dog does it"
+ },
+ "can": {
+  "act": {
+   "claim": "recognize",
+   "does": "acts out a sentence with the right one doing it"
+  },
+  "answer": {
+   "claim": "recognize",
+   "does": "answers who, what and where from one sentence"
+  },
+  "tell": {
+   "claim": "produce",
+   "does": "says a sentence that tells who did what to whom"
+  },
+  "odd": {
+   "claim": "transfer",
+   "does": "follows the words when they go against everyday sense"
+  },
+  "turned": {
+   "claim": "transfer",
+   "does": "works out who does it in a was ... by sentence"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "toy-theater",
+   "can": "act",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "does": [
+      "pushes",
+      "tickles",
+      "carries",
+      "pats",
+      "washes"
+     ]
+    },
+    "rows": [
+     {
+      "one": "bear",
+      "two": "rabbit"
+     },
+     {
+      "one": "dog",
+      "two": "cat"
+     },
+     {
+      "one": "duck",
+      "two": "pig"
+     }
+    ],
+    "swap": [
+     "one",
+     "two"
+    ]
+   },
+   "materials": "two soft toys to be the {one} and the {two} | a sock or spoon with a drawn face will do",
+   "setup": "name the toys together | lay both in front of child, side by side | hands still, no pointing",
+   "ask": "say once: the {one} {does} the {two} | child makes it happen; if it is hard to see, ask which one did it | put the toys back in the same places, so that a child who goes by place is not right both times | play some other sentences, then say: the {two} {does} the {one} | answer: the first one named does it",
+   "watch": [
+    {
+     "see": "the right toy does it, both ways round",
+     "means": "may use the order of the words",
+     "next": "a new action, or two new toys"
+    },
+    {
+     "see": "the same toy does it both times",
+     "means": "may have a favorite doer, or go by which toy is near",
+     "next": "swap toys; say who again: the {one}, it is the {one} who does it"
+    },
+    {
+     "see": "both toys do it to each other",
+     "means": "knows the action, may not have the who",
+     "next": "you act it once while saying the sentence slowly"
+    },
+    {
+     "see": "child does it to the {two} with own hand",
+     "means": "knows the action and who it happens to | may see self as the doer, common with toys",
+     "next": "hand child the {one}: make the {one} do it"
+    },
+    {
+     "see": "does something else with the toys",
+     "means": "may have a better story",
+     "next": "watch, say it as a sentence: the ... jumps on the ...; try yours later"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "eyes-shut-show",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "on the floor",
+      "on a bed or sofa",
+      "at the table"
+     ]
+    }
+   },
+   "materials": "two toys that child can name",
+   "setup": "child makes the toys do something, {place} | you shut your eyes",
+   "ask": "ask child to tell you what happened | open your eyes and do exactly what child said, no more | ask: like that? | if you need more, ask: who did it?",
+   "watch": [
+    {
+     "see": "says who, what and to whom",
+     "means": "may be able to put a whole event in a sentence",
+     "next": "swap: you hide and tell, child acts"
+    },
+    {
+     "see": "says one word, such as push",
+     "means": "tells the main thing",
+     "next": "push with the wrong toy, look puzzled, wait for more"
+    },
+    {
+     "see": "says he did it, without a name",
+     "means": "may forget that you did not see",
+     "next": "ask: who is he? my eyes were shut"
+    },
+    {
+     "see": "shows you instead",
+     "means": "knows what happened, words may come later",
+     "next": "say it as a sentence for child, then go on"
+    },
+    {
+     "see": "uses own grammar, such as pushed over him",
+     "means": "the message is what counts",
+     "next": "do it, say it back the usual way"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "sentence-detective",
+   "can": "answer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "The cat hid a spoon under the bed.",
+      "q1": "Who hid something?",
+      "q2": "What did the cat hide?",
+      "q3": "Where did it go?",
+      "answers": "the cat; a spoon; under the bed"
+     },
+     {
+      "line": "Grandpa found a frog in his shoe.",
+      "q1": "Who found something?",
+      "q2": "What did he find?",
+      "q3": "Where was it?",
+      "answers": "Grandpa; a frog; in his shoe"
+     },
+     {
+      "line": "The baby put a banana on the drum.",
+      "q1": "Who put something somewhere?",
+      "q2": "What was it?",
+      "q3": "Where did it go?",
+      "answers": "the baby; a banana; on the drum"
+     },
+     {
+      "line": "A bird dropped a sock in the soup.",
+      "q1": "Who dropped something?",
+      "q2": "What did it drop?",
+      "q3": "Where did it land?",
+      "answers": "a bird; a sock; in the soup"
+     }
+    ]
+   },
+   "materials": "none | works on a walk, in a line or at bath time",
+   "setup": "say you will tell something that happened, and child is the detective",
+   "ask": "say once: {line} | ask one at a time: {q1} | {q2} | {q3} | answers: {answers}",
+   "watch": [
+    {
+     "see": "answers all three from the sentence",
+     "means": "may keep hold of the whole sentence",
+     "next": "child makes up a sentence, you answer"
+    },
+    {
+     "see": "gives a usual answer, not the one you said",
+     "means": "may answer from everyday life",
+     "next": "say it again, ask only that question"
+    },
+    {
+     "see": "answers a where question with a name, or a who question with a place",
+     "means": "the question words may be mixed",
+     "next": "ask with a hint: where, which place?"
+    },
+    {
+     "see": "says the whole sentence back",
+     "means": "remembers it | does not show yet that it is understood",
+     "next": "ask: so who was it?"
+    },
+    {
+     "see": "says nothing or walks off",
+     "means": "may be tired, or the game may be too long",
+     "next": "stop there | another day, do one turn yourself first"
+    }
+   ],
+   "safety": "bath: stay within reach the whole time | walk: stop away from traffic"
+  },
+  {
+   "id": "silly-news",
+   "can": "odd",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "a ball | a soft toy bear",
+      "line": "The ball kicks the bear.",
+      "who": "the ball"
+     },
+     {
+      "things": "a small pillow | a soft toy bear",
+      "line": "The pillow sleeps on top of the bear.",
+      "who": "the pillow"
+     },
+     {
+      "things": "a hairbrush | a soft toy bear",
+      "line": "The brush does its hair with the bear.",
+      "who": "the brush"
+     },
+     {
+      "things": "a toy car, or a shoe that plays a car | a soft toy bear",
+      "line": "The car rides on the bear.",
+      "who": "the car"
+     }
+    ]
+   },
+   "materials": "{things}",
+   "setup": "say some of your news today is silly, child acts it out just as you say it",
+   "ask": "say once, with a straight face: {line} | child acts it out; if it is hard to see who does it, ask which one did it | then ask: what would be usual? | answer: {who} does it",
+   "watch": [
+    {
+     "see": "{who} does it, maybe laughing",
+     "means": "may trust the words over what usually happens",
+     "next": "child makes up silly news for you to act"
+    },
+    {
+     "see": "acts out the usual way round",
+     "means": "may use what makes sense in life | a good strategy most days",
+     "next": "say: that is the usual way; my news was sillier, listen again"
+    },
+    {
+     "see": "tells you that cannot happen",
+     "means": "understood it well enough to object",
+     "next": "say: quite right; show me what it would look like"
+    },
+    {
+     "see": "only laughs",
+     "means": "may have got the joke, cannot tell",
+     "next": "ask: what did {who} do?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "turned-round",
+   "can": "turned",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "done": [
+      "pushed",
+      "tickled",
+      "carried",
+      "washed"
+     ]
+    },
+    "rows": [
+     {
+      "one": "bear",
+      "two": "rabbit"
+     },
+     {
+      "one": "dog",
+      "two": "cat"
+     },
+     {
+      "one": "duck",
+      "two": "pig"
+     }
+    ],
+    "swap": [
+     "one",
+     "two"
+    ]
+   },
+   "materials": "two soft toys to be the {one} and the {two} | a sock or spoon with a drawn face will do",
+   "setup": "play toy theater first | then say these sentences are tricky for many people",
+   "ask": "say once: the {one} was {done} by the {two} | child makes it happen | answer: the {two} does it, though the {one} comes first",
+   "watch": [
+    {
+     "see": "the {two} does it",
+     "means": "may hear was and by | one turn can be luck",
+     "next": "mix in plain sentences, see if child tells them apart"
+    },
+    {
+     "see": "the {one} does it",
+     "means": "takes the first one named as the doer | works for most sentences, so very common",
+     "next": "act both: the {two} did it; the {one} had it done | then leave it for some weeks"
+    },
+    {
+     "see": "child does it to the {one} with own hand",
+     "means": "may know who it happened to | does not show who did it",
+     "next": "ask: which toy did it? let that toy do it"
+    },
+    {
+     "see": "stops and thinks, or asks you to repeat",
+     "means": "may have noticed something different",
+     "next": "say it again slowly, lean on by the {two}"
+    },
+    {
+     "see": "both toys join in",
+     "means": "may not be sure who",
+     "next": "ask: who got {done}?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "any screen task": "no generator can show two scenes with the doer changed over; toys do this well",
+  "repeating a sentence": "a child can copy the sounds without the meaning",
+  "directions in steps": "following-multi-step-directions covers them; spoken-language-basics has one-step odd jobs",
+  "sentences with hugs or meets": "both sides do the same thing, so the answer cannot be seen",
+  "correct grammar": "the message is what counts here"
+ }
+}

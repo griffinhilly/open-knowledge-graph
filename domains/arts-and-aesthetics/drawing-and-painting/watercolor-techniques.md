@@ -32,60 +32,81 @@ status: validated
 # Watercolor Fundamentals
 
 ## Core Idea
-Watercolor is a transparent, water-soluble medium in which pigment is suspended in a gum arabic binder and diluted with water to control value. Unlike opaque paints, watercolor preserves luminosity by allowing white paper to show through transparent glazes. The two foundational techniques are wet-on-wet (applying wet paint to a wet surface for soft, diffused edges) and wet-on-dry (applying wet paint to dry paper for sharp, controlled edges). Because watercolor dries lighter and cannot easily be darkened once dried, painters must plan ahead and preserve highlights from the start.
+Watercolor is see-through, so the white of the paper shines through the color. More water makes it paler. On wet paper the color spreads and the edges get soft. On dry paper it stays where the brush went, and the edges are sharp. It looks paler when it is dry. It is easy to go darker with another layer and hard to go lighter. So painters plan the light places and leave the paper white there.
 
 ## How It's Best Learned
-Practice flat washes, graded washes, and variegated washes on dampened paper before painting subjects. Then paint simple still-life studies working from light to dark, leaving paper white for highlights. Study how the paint behaves as it dries and adjusts accordingly.
+1. Put one dot of color on wet paper and one on dry paper. Watch the edges.
+2. Lay an even wash on a sloping board. Each stroke picks up the bead of paint from the one before.
+3. Lay a wash that fades, with a little more water each time.
+4. Let a yellow stripe dry, then cross it with a thin blue one.
+5. Paint a simple picture. Leave the lightest places white, put pale colors first and small dark things last.
+
+Use thick paper, taped down. Let each layer dry before the next one, or paint into it while it still shines all over. If you are stuck because it turned blotchy, leave it. When it is dry, look again, or begin a fresh sheet.
+
+Use paint made for children. A grown-up checks the label: the AP seal, the words "conforms to ASTM D4236" and no warning. Paint is not for eating. Cover cuts first. The CL seal means a warning label: it is never for children up to sixth grade. Keep the brush out of your mouth, and never shape its tip with your lips. Put paint water in a wide, marked jar that is no drinking cup. Food and drinks stay off the table. Pour the water away right after. Wash your hands after. Wipe wet floors.
 
 ## Common Misconceptions
-- Watercolor cannot easily be made lighter once it has dried — you cannot paint light over dark as with opaque media. Plan light areas in advance.
-- Over-working wet watercolor by repeatedly brushing into drying passages produces muddy, overworked passages. Commit to strokes and let them dry.
+- White is painted at the end. Here the white is the paper, so leave it free.
+- Dry watercolor can never be changed. Wet the place, wait and press a paper towel on it. Many colors get paler, and few get white.
+- A blotchy place gets better with more brushing. Keep your hands off until it is dry.
+- Color looks the same dry. It dries paler, so go a bit stronger.
+- Watercolor always runs. On dry paper it stays where the brush went.
 
 ## Questions
 
 ```yaml
-- question: "A watercolorist finishes a painting and realizes a passage in the sky is too dark. What is the best course of action?"
+- question: "The sky in a dry watercolor is a little too dark. What can you try first?"
   type: multiple-choice
   options:
-    - "Apply white paint over the area to lighten it back to the correct value"
-    - "Apply another layer of water over the area to dilute the pigment and lighten it"
-    - "Accept the result; watercolor cannot easily be made lighter once dry — plan light areas before painting next time"
-    - "Immediately use wet-on-wet technique to lift the pigment while the rest of the painting dries"
-  answer: 2
-  explanation: "Watercolor's transparency means the paper provides all your light values. Once a dark passage dries, you cannot paint lighter pigment over it — any new pigment will only darken it further. White paint (option A) would destroy the transparency and luminosity that define watercolor. Option B (water alone) may lift some pigment if done immediately but won't reliably restore the original value. The core lesson is that watercolorists must plan their light areas before touching brush to paper and preserve them throughout."
+    - "Paint white watercolor over it"
+    - "Wet it and dab with a paper towel"
+    - "Put a pale blue layer on top"
+    - "Rub it with a dry brush"
+  answer: 1
+  explanation: "Wet it gently and wait a little. Water loosens part of the color and the towel takes it away. How much comes off depends on the paint and the paper, and it seldom gets white again. So plan the light places first. A further layer only makes it darker."
 
-- question: "A painter wants sharp, crisp edges on detailed architectural lines in a cityscape. Which technique should they use?"
+- question: "You want to paint the thin, sharp lines of a ladder. How do you do it?"
   type: multiple-choice
   options:
-    - "Wet-on-wet, applied quickly before the paper dries"
-    - "A very thick wash with minimal water to keep pigment in place"
-    - "Wet-on-dry — applying paint to fully dried paper produces crisp, controlled edges wherever the brush touches"
-    - "Glazing over a wet underpainting to build up edge definition gradually"
+    - "On wet paper, before the shine is gone"
+    - "With a very wide brush full of water"
+    - "On dry paper, with a small, thin brush"
+    - "On wet paper, with the board tilted"
   answer: 2
-  explanation: "Wet-on-dry means applying wet paint to paper that has completely dried. Because there is no moisture in the paper to pull the pigment outward, the paint stays exactly where the brush touches, producing sharp, hard edges. Wet-on-wet (option A) does the opposite — it creates soft, diffused edges as pigment bleeds into the damp paper. Most watercolor paintings alternate between the two: wet-on-wet for atmospheric passages and wet-on-dry for precise details added on top."
+  explanation: "On dry paper the color stays where the brush went. On wet paper it spreads, and the edge gets soft: good for soft, hazy things."
 
-- question: "Applying a blue glaze over a fully dried yellow wash will produce a greenish passage, because watercolor glazes interact like layered transparent filters."
+- question: "A thin blue layer over dry yellow watercolor looks green."
   type: true-false
   answer: true
-  explanation: "This follows directly from watercolor's transparency. Each glaze is a thin, transparent film of pigment. When light passes through a blue glaze, then through a yellow glaze below, and reflects back off the white paper, it has been filtered by both colors — producing green, just as overlapping blue and yellow cellophane filters would. This is why glazing produces luminous, optically complex colors that cannot be mixed on a palette and why understanding color mixing is a prerequisite for watercolor work."
+  explanation: "Both layers are see-through. Light passes the blue and the yellow, and green is left. It looks a little different from green mixed on the plate."
 
-- question: "Watercolor is a forgiving medium ideal for spontaneous painting because its water-based nature allows you to correct mistakes by painting over them."
+- question: "In watercolor you can mend a dark place by painting a pale color over it."
   type: true-false
   answer: false
-  explanation: "This is the most damaging misconception newcomers bring to watercolor. It is actually one of the least forgiving painting media for corrections in the direction of lightness. Because it is transparent, every layer darkens what is beneath it — you can never paint a lighter value over a darker one the way you can with oils or acrylics. What watercolor offers is spontaneity in a different sense: the beautiful, unpredictable blooms and bleeds of wet-on-wet. But those effects require planning and commitment, not the ability to cover over mistakes."
+  explanation: "The pale layer is see-through, so the dark still shows. You can wet the place and dab some color off. An opaque white can cover, but it looks chalky beside bare paper. So leave the light places free from the start."
 
-- question: "Why must a watercolor painter plan their light areas before making any marks, and how does this differ from working with an opaque paint like acrylic or oil?"
+- question: "Why do you decide where the light places are before you start a watercolor?"
   type: short-answer
-  answer: "Because watercolor is transparent — the white of the paper is the only source of light in the painting, and once pigment covers paper, you cannot get that whiteness back by painting over it. Working light-to-dark and preserving whites from the start is not optional; it is built into the physics of the medium. With opaque paints, you can paint light over dark at any time, so you can correct and adjust freely throughout the process. Watercolorists must have the final value structure in mind before the first brushstroke."
-  explanation: "This fundamental difference in workflow is what makes watercolor demanding but also distinctive. The planning requirement forces watercolorists to understand their composition and value structure deeply before execution. The reward is a luminosity — light literally reflecting off the paper through transparent pigment — that opaque media cannot replicate. The most common beginner error is picking up watercolor and treating it like acrylic, expecting to paint darks first and lights later."
+  answer: "The white paper is the light in the picture. When color is on it, I can hardly get the white back."
+  explanation: "Watercolor is see-through, so pale paint does not hide dark paint. With thick acrylic you can put pale over dark later. So leave the paper free where it should shine."
 ```
 
 ## Explainer
 
-Watercolor behaves unlike any other painting medium because it is fundamentally **transparent** — the pigment particles are suspended in water and gum arabic, and when the water evaporates, a thin veil of color is left behind on the paper. This means the white of the paper itself acts as your lightest value. You already understand from color mixing that combining pigments absorbs more light and produces darker results; in watercolor this principle is absolute, because you cannot paint a lighter color over a darker one the way you can with oils or acrylics. Every brushstroke is essentially permanent in the direction of darkness, which is why watercolorists plan their value structure in advance and work from light to dark.
+Watercolor is colored powder with a gum from a tree. The gum glues the color to the paper, and water loosens it again. It works like a window of colored glass. Light goes through the color, hits the paper and comes back. So the paper is your lamp.
 
-The two foundational techniques control edge quality. In **wet-on-wet**, you load a brush with diluted pigment and touch it to paper that is already damp. The pigment bleeds outward into the moisture, creating soft, diffused edges — perfect for skies, fog, distant landscapes, and any passage where you want forms to merge gently. The less water on the paper, the less the pigment spreads; the more water, the more unpredictable and ethereal the result. In **wet-on-dry**, you apply wet paint to paper that has fully dried, producing crisp, sharp edges wherever the brush touches. This is how you render hard-edged details — architectural lines, leaf edges, facial features. Most watercolor paintings alternate between these two techniques, using wet-on-wet for large atmospheric passages and wet-on-dry for precise details layered on top.
+Try a boat on a lake. Leave the sail white. Wet the sky and let yellow and pink run together. Wait until it is dry. Paint the water in a wide layer around the boat, and wait again. Last, take a thin brush and add the oars and a fishing line on the dry paper.
 
-The core skill is the **wash** — a smooth, even application of diluted pigment over an area. A **flat wash** maintains consistent value across the surface; a **graded wash** transitions smoothly from dark to light (or one color to another) by progressively adding more water to the brush. Practice these on tilted paper, letting gravity pull the bead of paint downward in an even flow. Once a wash is drying, do not go back into it — disturbing a half-dry passage lifts partially dried pigment and creates blotchy, uneven textures called "blooms" or "cauliflowers." Patience is the watercolorist's most important virtue: let each layer dry completely before adding the next.
+A wide, even layer is called a wash. Tilt the board a little, and a bead of paint hangs at the lower edge. Each stroke takes the bead along.
 
-**Glazing** — layering one transparent wash over a dried previous wash — is how watercolorists build depth and complexity of color. Each successive glaze darkens the passage and modifies its hue, much the way stacking colored glass filters changes the light passing through. Because you understand how primary and secondary colors interact from your color mixing prerequisite, you can predict what a blue glaze over a dried yellow wash will produce (green), or how a warm glaze over a cool underpainting creates vibrant, luminous shadows. The transparency of watercolor makes these layered interactions visible in a way that opaque media cannot achieve, giving the medium its characteristic inner light.
+The shine tells you when. While it is wet and shiny, colors still run. When the shine is just going, keep your hands off. When it is dull and no longer cool to touch, it is dry, and you can add the next layer.
+
+A bloom happens when a drop of water falls into half-dry paint. It pushes the color away and leaves a rough edge, like a cauliflower. Some painters make them on purpose.
+
+Blue over dry yellow looks green. You see both colors at once, like two colored glasses.
+
+Not every color can be dabbed off again. Some come off well. Others have soaked into the paper and stay.
+
+Paint a test patch beside the picture and let it dry before you judge the color. Thin layers dry in some minutes. Much water takes longer, so a second picture beside the first helps you wait.
+
+Keep the brush out of your mouth, its tip too. The paint water is not for drinking.

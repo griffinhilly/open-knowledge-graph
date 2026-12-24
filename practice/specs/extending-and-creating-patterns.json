@@ -1,0 +1,367 @@
+{
+ "topic": "extending-and-creating-patterns",
+ "understand": {
+  "rule": "a repeating pattern has a part that comes again and again",
+  "own": "anyone can choose the part, then keep to it",
+  "same-rule": "one rule can be made with things, sounds or moves",
+  "check": "a rule lets you find a mistake"
+ },
+ "can": {
+  "make": {
+   "claim": "produce",
+   "does": "makes a pattern of own, tells the part that repeats"
+  },
+  "carry": {
+   "claim": "transfer",
+   "does": "builds with things the pattern heard as sounds"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds where a row breaks its rule and mends it"
+  },
+  "tell": {
+   "claim": "explain",
+   "does": "tells a row that follows a rule from one that does not"
+  },
+  "use": {
+   "claim": "produce",
+   "does": "uses a pattern to make something"
+  },
+  "extend": {
+   "claim": "recognize",
+   "does": "picks what comes next when the part has three places"
+  }
+ },
+ "errors": {
+  "repeats-the-last": {
+   "looks": "picks the thing already at the end",
+   "suggests": "may be copying what was seen last",
+   "next": "say the row aloud from the start, leave a pause for the next word"
+  },
+  "takes-turns": {
+   "looks": "picks the one before the last",
+   "suggests": "may be treating it as two things that take turns",
+   "next": "say the three places as one group, with a pause after each group"
+  }
+ },
+ "tasks": [
+  {
+   "id": "i-go-on-with-yours",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "need": [
+      "8 spoons and 8 socks",
+      "6 blocks, 6 spoons and 6 socks",
+      "8 paper circles and 8 paper squares"
+     ]
+    }
+   },
+   "materials": "{need}",
+   "setup": "all in one mixed pile | sit side by side",
+   "ask": "say: you make a pattern, and I will go on with it | child makes it | if there is only one round, ask for the same again | adult says the part that repeats, adds one round, with one mistake in it | ask: did I do it right? what is your rule?",
+   "watch": [
+    {
+     "see": "makes a part that comes again, catches your mistake",
+     "means": "may be holding a rule",
+     "next": "ask for a new rule with the same things"
+    },
+    {
+     "see": "makes a row with no part that comes again",
+     "means": "may be making something pretty | also good",
+     "next": "say: tell me the bit that comes again; if there is none, choose a bit together"
+    },
+    {
+     "see": "makes the two-things-take-turns row every time",
+     "means": "the first pattern most children make",
+     "next": "say: put two of one kind in your rule"
+    },
+    {
+     "see": "likes your mistake",
+     "means": "may be changing the rule on purpose",
+     "next": "ask: is that a new rule? then say it aloud"
+    },
+    {
+     "see": "lines up all of one kind",
+     "means": "sorting, not a pattern",
+     "next": "adult starts one round, child does the next"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | paper pieces: not for a child who mouths things; adult does the cutting"
+  },
+  {
+   "id": "build-what-you-hear",
+   "can": "carry",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "8 spoons and 8 cups that do not break",
+      "beat": "clap, stamp, stamp",
+      "eg": "cup, spoon, spoon"
+     },
+     {
+      "need": "8 spoons and 8 cups that do not break",
+      "beat": "clap, clap, stamp",
+      "eg": "spoon, spoon, cup"
+     },
+     {
+      "need": "5 spoons, 5 socks and 5 blocks",
+      "beat": "clap, stamp, pat your knees",
+      "eg": "spoon, sock, block"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "child has the things in a pile | adult out of view of the pile, or with eyes on child",
+   "ask": "adult does this three times over, with no longer stops between rounds: {beat} | ask: can you build that with these? | child chooses which thing stands for which sound | do it again as often as asked | one right way: {eg}, three times",
+   "watch": [
+    {
+     "see": "chooses a thing for each sound, keeps the order and the doubles",
+     "means": "may be hearing the rule itself",
+     "next": "swap: your child makes sounds, you build"
+    },
+    {
+     "see": "has the right kinds, loses a double or one of the sounds",
+     "means": "one sound is easy to miss",
+     "next": "do one round only; build it; then the next"
+    },
+    {
+     "see": "puts down one thing for every sound, in any order",
+     "means": "counting the sounds, not the rule",
+     "next": "give each sound its thing first: this is clap"
+    },
+    {
+     "see": "does the sounds back",
+     "means": "copying well | the step to things is new",
+     "next": "your child does the sounds, you put down the things together"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | stamp softly"
+  },
+  {
+   "id": "mend-the-row",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "8 spoons, 5 cups that do not break",
+      "row": "spoon, spoon, cup, spoon, spoon, cup, spoon, cup, spoon, spoon, cup",
+      "rule": "spoon, spoon, cup",
+      "ans": "a spoon is missing in the third group"
+     },
+     {
+      "need": "5 shoes, 9 books",
+      "row": "shoe, book, book, shoe, book, book, shoe, book, book, book, shoe, book, book",
+      "rule": "shoe, book, book",
+      "ans": "there is one book too many in the third group"
+     },
+     {
+      "need": "4 leaves, 4 big stones, 4 sticks",
+      "row": "leaf, stone, stick, leaf, stick, stone, leaf, stone, stick, leaf, stone, stick",
+      "rule": "leaf, stone, stick",
+      "ans": "in the second group the stick and the stone have changed places"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "sit side by side | row, from child's left to right: {row} | any extra things in a pile (sometimes there are none) | say how it is meant to go: {rule}, again and again",
+   "ask": "ask: something is wrong with this row; can you find the place? | then: can you mend it? | then read the whole row aloud | answer: {ans}",
+   "watch": [
+    {
+     "see": "goes along saying the rule, stops at the place, mends it",
+     "means": "may be checking with the rule",
+     "next": "your child breaks a row for you to mend"
+    },
+    {
+     "see": "finds the place, mends it another way that also keeps the rule",
+     "means": "right too",
+     "next": "ask your child to say the mended row"
+    },
+    {
+     "see": "changes something at the end only",
+     "means": "may think a pattern is about what comes next",
+     "next": "put a finger on the first thing; say the rule group by group"
+    },
+    {
+     "see": "says nothing is wrong",
+     "means": "may be looking at the kinds, not the order",
+     "next": "push only the first group a little apart: it is right; say it, then check the next group against it"
+    },
+    {
+     "see": "makes a new row",
+     "means": "may want own rule",
+     "next": "fine; ask what the new rule is"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | things from outdoors: wash hands after"
+  },
+  {
+   "id": "which-is-the-trick-row",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "need": [
+      "10 spoons and 10 socks",
+      "10 blocks and 10 spoons",
+      "10 paper circles and 10 paper squares"
+     ]
+    }
+   },
+   "materials": "{need}",
+   "setup": "adult makes one of each first, to show: a row that follows a rule, and a trick row that follows none | then child makes the two rows, adult looks away",
+   "ask": "say: make one row with a rule and one trick row; I have to find the trick | adult guesses aloud, says how: I look for a part that comes again | then ask: was I right? how do you know?",
+   "watch": [
+    {
+     "see": "makes one of each, can tell which is which",
+     "means": "may know what makes a pattern",
+     "next": "make the trick harder: a rule with one thing out of place"
+    },
+    {
+     "see": "both rows follow a rule",
+     "means": "making no rule can be hard: hands fall into one",
+     "next": "ask: which is the trick? then mix up one row together"
+    },
+    {
+     "see": "both rows are mixed up",
+     "means": "may still be finding out what a rule is",
+     "next": "make the rule row together, child makes the trick row"
+    },
+    {
+     "see": "tells you the answer at once",
+     "means": "cannot wait to share it",
+     "next": "fine; ask how you could have found out"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | paper pieces: not for a child who mouths things; adult does the cutting"
+  },
+  {
+   "id": "pattern-with-a-job",
+   "can": "use",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "a strip of paper and crayons",
+      "make": "a border for a picture"
+     },
+     {
+      "what": "room to move",
+      "make": "a dance with a part that comes again"
+     },
+     {
+      "what": "your voices and hands",
+      "make": "a song of two or three sounds that come again"
+     },
+     {
+      "what": "spoons, napkins and cups that do not break",
+      "make": "a pattern along the edge of the table"
+     }
+    ]
+   },
+   "materials": "{what}",
+   "setup": "ask child what the pattern should be made of",
+   "ask": "say: let us make {make} | child chooses the part that comes again and goes on as long as child likes | adult can join in at the other end or take a turn",
+   "watch": [
+    {
+     "see": "keeps to a part that comes again",
+     "means": "making a pattern on purpose",
+     "next": "ask someone else to go on with it"
+    },
+    {
+     "see": "starts with a pattern, then does what looks nice",
+     "means": "taste has taken over | nothing to mend",
+     "next": "ask which bit your child likes best"
+    },
+    {
+     "see": "changes the rule in the middle",
+     "means": "may have had a new idea",
+     "next": "ask where the new rule starts"
+    },
+    {
+     "see": "wants you to choose",
+     "means": "may like a start",
+     "next": "give two ideas, let your child pick"
+    }
+   ],
+   "safety": "clear floor for moving | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "three-place-patterns",
+   "can": "extend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "nextOne",
+   "params": {
+    "units": [
+     [
+      "sock",
+      "sock",
+      "shoe"
+     ],
+     [
+      "tree",
+      "bird",
+      "bird"
+     ],
+     [
+      "bell",
+      "cup",
+      "star"
+     ],
+     [
+      "carrot",
+      "carrot",
+      "hat"
+     ],
+     [
+      "moon",
+      "key",
+      "key"
+     ],
+     [
+      "fish",
+      "apple",
+      "leaf"
+     ]
+    ]
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "going on with a row, finding later or earlier places": "extending-patterns",
+  "taking turns with two things": "ab-repeating-patterns",
+  "hidden things and groups in three-thing rows": "abc-repeating-patterns",
+  "patterns by color only": "some children see colors differently",
+  "which pattern is nicest": "taste is never judged"
+ }
+}

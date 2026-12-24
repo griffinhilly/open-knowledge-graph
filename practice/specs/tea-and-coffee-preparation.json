@@ -1,0 +1,578 @@
+{
+ "topic": "tea-and-coffee-preparation",
+ "understand": {
+  "out": "water pulls taste out of leaves and beans; how much depends on amount, time, heat and size of the bits",
+  "one": "change one thing at a time, and you know what did it",
+  "taste": "there is no one right cup; the recipes are a place to start",
+  "caffeine": "coffee, black, green and white tea, matcha, cola and energy drinks have caffeine; most herbal teas do not; children are best off without",
+  "hot": "a fresh hot drink can burn for many minutes; a grown-up pours and carries near children"
+ },
+ "can": {
+  "know": {
+   "claim": "recognize",
+   "does": "tells which drinks have caffeine"
+  },
+  "fix": {
+   "claim": "transfer",
+   "does": "picks the change that mends a cup"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "changes one thing and tastes the difference"
+  },
+  "brew": {
+   "claim": "produce",
+   "does": "an adult makes coffee twice with one change"
+  },
+  "path": {
+   "claim": "produce",
+   "does": "plans the way of a hot drink so that nobody is burned"
+  },
+  "answer": {
+   "claim": "explain",
+   "does": "answers a saying about tea and coffee"
+  }
+ },
+ "errors": {
+  "overlooks-a-source": {
+   "looks": "misses a drink with caffeine",
+   "suggests": "may think only coffee has it",
+   "next": "read the list on a cola or energy drink together"
+  },
+  "tea-by-color": {
+   "looks": "thinks light or green tea has none",
+   "suggests": "the color looks mild",
+   "next": "say: black and green tea come from the same plant"
+  },
+  "cold-means-none": {
+   "looks": "thinks cold drinks have none",
+   "suggests": "may link caffeine with heat",
+   "next": "ask: where would it go when the tea gets cold?"
+  },
+  "decaf-means-none": {
+   "looks": "thinks decaf has none at all",
+   "suggests": "the name sounds like it",
+   "next": "say: it has much less, not none"
+  },
+  "all-tea-is-the-same": {
+   "looks": "thinks everything called tea has caffeine",
+   "suggests": "one word for many plants",
+   "next": "ask: which plant is in the bag?"
+  },
+  "wrong-way": {
+   "looks": "makes the problem bigger",
+   "suggests": "may mix up more and less, or may be guessing",
+   "next": "ask: is there too much taste in the water or too little?"
+  },
+  "forgets-the-scald": {
+   "looks": "does something that could burn somebody",
+   "suggests": "a cup looks harmless",
+   "next": "plan the way of the cup together"
+  }
+ },
+ "lines": {
+  "caffeine": "does this drink have caffeine?",
+  "caffeine.yes": "it is made with coffee, tea leaves or cola, or caffeine was added",
+  "caffeine.no": "it comes from plants or milk without caffeine, and none was added",
+  "caffeine.decaf": "most of it is taken out, but a little stays",
+  "caffeine.cocoa": "cocoa beans hold a little caffeine",
+  "fix-the-cup.bitter": "what about the next cup?",
+  "fix-the-cup.bitter.why": "the bitter, dry-tasting stuff goes on coming out as long as the leaves are in",
+  "fix-the-cup.weak": "what about the next pot?",
+  "fix-the-cup.weak.why": "more coffee for the same water makes it stronger",
+  "fix-the-cup.green": "what about the next cup?",
+  "fix-the-cup.green.why": "hot water pulls more of the bitter stuff out of green tea",
+  "fix-the-cup.fine": "what about the next pot?",
+  "fix-the-cup.fine.why": "small bits give everything up fast; larger ones give it up slowly",
+  "fix-the-cup.carry": "what do you do?",
+  "fix-the-cup.carry.why": "a hot drink can burn a child badly for many minutes, also with milk in it",
+  "fix-the-cup.kid": "which one?",
+  "fix-the-cup.kid.why": "doctors for children advise no caffeine for children, and peppermint tea has none",
+  "fix-the-cup.evening": "what could they try?",
+  "fix-the-cup.evening.why": "caffeine can keep people awake, and cold or green tea has it too",
+  "fix-the-cup.micro": "what now?",
+  "fix-the-cup.micro.why": "water can be hotter than it looks and burst out of the cup when it is moved"
+ },
+ "tasks": [
+  {
+   "id": "caffeine-or-not",
+   "can": "know",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "caffeine",
+    "groups": {
+     "yes": "caffeine",
+     "no": "no caffeine"
+    },
+    "items": [
+     {
+      "t": "black tea",
+      "g": "yes",
+      "e": {
+       "no": "overlooks-a-source"
+      }
+     },
+     {
+      "t": "green tea",
+      "g": "yes",
+      "e": {
+       "no": "tea-by-color"
+      }
+     },
+     {
+      "t": "coffee with milk",
+      "g": "yes",
+      "e": {
+       "no": "overlooks-a-source"
+      }
+     },
+     {
+      "t": "iced coffee",
+      "g": "yes",
+      "e": {
+       "no": "overlooks-a-source"
+      }
+     },
+     {
+      "t": "iced tea made from black tea",
+      "g": "yes",
+      "e": {
+       "no": "cold-means-none"
+      }
+     },
+     {
+      "t": "cola",
+      "g": "yes",
+      "e": {
+       "no": "overlooks-a-source"
+      }
+     },
+     {
+      "t": "matcha",
+      "g": "yes",
+      "e": {
+       "no": "tea-by-color"
+      }
+     },
+     {
+      "t": "an energy drink",
+      "g": "yes",
+      "e": {
+       "no": "overlooks-a-source"
+      }
+     },
+     {
+      "t": "decaf coffee",
+      "g": "yes",
+      "e": {
+       "no": "decaf-means-none"
+      },
+      "w": "decaf"
+     },
+     {
+      "t": "hot chocolate made with cocoa",
+      "g": "yes",
+      "e": {
+       "no": "overlooks-a-source"
+      },
+      "w": "cocoa"
+     },
+     {
+      "t": "peppermint tea",
+      "g": "no",
+      "e": {
+       "yes": "all-tea-is-the-same"
+      }
+     },
+     {
+      "t": "chamomile tea",
+      "g": "no",
+      "e": {
+       "yes": "all-tea-is-the-same"
+      }
+     },
+     {
+      "t": "rooibos tea",
+      "g": "no",
+      "e": {
+       "yes": "all-tea-is-the-same"
+      }
+     },
+     {
+      "t": "hot water with lemon",
+      "g": "no",
+      "e": {
+       "yes": "all-tea-is-the-same"
+      }
+     },
+     {
+      "t": "plain warm milk",
+      "g": "no",
+      "e": {
+       "yes": "all-tea-is-the-same"
+      }
+     },
+     {
+      "t": "apple juice",
+      "g": "no",
+      "e": {
+       "yes": "all-tea-is-the-same"
+      }
+     },
+     {
+      "t": "plain sparkling water",
+      "g": "no",
+      "e": {
+       "yes": "all-tea-is-the-same"
+      }
+     },
+     {
+      "t": "ginger root in hot water",
+      "g": "no",
+      "e": {
+       "yes": "all-tea-is-the-same"
+      }
+     },
+     {
+      "t": "rose hip tea",
+      "g": "no",
+      "e": {
+       "yes": "all-tea-is-the-same"
+      }
+     },
+     {
+      "t": "orange juice",
+      "g": "no",
+      "e": {
+       "yes": "all-tea-is-the-same"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-the-cup",
+   "can": "fix",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "fix-the-cup",
+    "items": [
+     {
+      "id": "bitter",
+      "show": "Black tea stood for 15 minutes with the bag in. It is bitter.",
+      "a": "Take the bag out sooner",
+      "no": {
+       "Squeeze the bag hard": "wrong-way",
+       "Leave the bag in even longer": "wrong-way"
+      }
+     },
+     {
+      "id": "weak",
+      "show": "The coffee is thin and watery.",
+      "a": "More coffee for the same water",
+      "no": {
+       "More water": "wrong-way",
+       "Less time in the water": "wrong-way"
+      }
+     },
+     {
+      "id": "green",
+      "show": "Green tea made with boiling water is harsh.",
+      "a": "Cooler water",
+      "no": {
+       "Boiling water and a longer time": "wrong-way",
+       "More leaves": "wrong-way"
+      }
+     },
+     {
+      "id": "fine",
+      "show": "Very fine coffee stood in water for ten minutes. It is bitter.",
+      "a": "A coarser grind",
+      "no": {
+       "A finer grind": "wrong-way",
+       "Five more minutes in the water": "wrong-way"
+      }
+     },
+     {
+      "id": "carry",
+      "show": "A cup of fresh tea must go to the sofa. A small child plays on the floor.",
+      "a": "Drink it at the table",
+      "no": {
+       "Carry it held high over the child": "forgets-the-scald",
+       "Put milk in first": "forgets-the-scald"
+      }
+     },
+     {
+      "id": "kid",
+      "show": "A child of eight wants a hot drink, like the grown-ups.",
+      "a": "Lukewarm peppermint tea",
+      "no": {
+       "Black tea with sugar": "overlooks-a-source",
+       "Half a cup of coffee with milk": "overlooks-a-source"
+      }
+     },
+     {
+      "id": "evening",
+      "show": "A grown-up sleeps badly. They drink strong tea at nine in the evening.",
+      "a": "A tea without caffeine",
+      "no": {
+       "The same tea, iced": "cold-means-none",
+       "Green tea, because it is lighter": "tea-by-color"
+      }
+     },
+     {
+      "id": "micro",
+      "show": "A cup of plain water was heated far too long in the microwave. It does not bubble.",
+      "a": "Leave it alone to cool",
+      "no": {
+       "Stir in the coffee powder right away": "forgets-the-scald",
+       "Lift it out quickly and look closely": "forgets-the-scald"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-change-two-cups",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "the bag stays in for 3 minutes",
+      "b": "the bag stays in for 10 minutes",
+      "what": "time in the water",
+      "see": "the longer one is darker and stronger; peppermint seldom gets bitter, black tea would"
+     },
+     {
+      "a": "one tea bag for 5 minutes",
+      "b": "two tea bags for 5 minutes",
+      "what": "amount",
+      "see": "the second is stronger, not only darker"
+     },
+     {
+      "a": "hot water, the bag stays in for 10 minutes",
+      "b": "cold water, the bag stays in for 10 minutes",
+      "what": "heat of the water",
+      "see": "cold water pulls out much less in the same time; left in the refrigerator overnight it would catch up"
+     }
+    ]
+   },
+   "materials": "peppermint tea bags or another tea without caffeine that suits you | two cups that look alike, labels, a timer",
+   "setup": "the only change is the {what} | cup 1: {a} | cup 2: {b} | the same amount of water in both | a grown-up pours the hot water; let hot cups cool until they are lukewarm",
+   "ask": "ask before: which will be darker? which stronger? | look, smell, taste | what did the {what} do? | likely: {see} | which one do you like? so what is your own recipe?",
+   "watch": [
+    {
+     "see": "describes the taste with more than good or bad",
+     "means": "may be learning to taste",
+     "next": "ask: where in the mouth do you feel it?"
+    },
+    {
+     "see": "goes by the color",
+     "means": "color comes out before much of the taste",
+     "next": "taste with closed eyes, sitting down"
+    },
+    {
+     "see": "two things were different by accident",
+     "means": "easily done",
+     "next": "ask: what made it unfair? do it again"
+    },
+    {
+     "see": "likes the weaker one",
+     "means": "taste is free",
+     "next": "say: then that is the right recipe for you"
+    }
+   ],
+   "safety": "kettle and hot water: grown-up only, cups on a flat table away from the edge | no plain water in the microwave: heated too long it can burst out when moved | taste only when lukewarm | herb tea: a kind sold for drinking, not leaves from outside; pregnant, or on medicine: ask a doctor or pharmacist which herbs suit | a burn: away from the heat, then cool running water for 20 minutes; no ice, butter, oil or cream; rings and wet clothes off, but leave what sticks; cover loosely with something clean, open no blisters; ask a doctor or nurse about any burn on a child; large, deep or on the face: 911 or your emergency number; a child tells a grown-up at once"
+  },
+  {
+   "id": "coffee-twice",
+   "can": "brew",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "change": "the time in the water: 4 minutes, then 7 minutes",
+      "see": "longer is stronger and often more bitter"
+     },
+     {
+      "change": "the amount: 1 spoon, then 2 spoons for the same cup",
+      "see": "more coffee is stronger and fuller"
+     },
+     {
+      "change": "the grind: coarse, then fine",
+      "see": "fine gives more taste in the same time, and can turn bitter or muddy"
+     }
+    ]
+   },
+   "materials": "for an adult | ground coffee, a spoon, a timer | a pot or press in which the coffee stands in the water, a fine strainer",
+   "setup": "an adult makes two small cups | start: about 1 rounded tablespoon (6 g) for a small cup (100 ml, a bit less than half a cup measure) of hot water, just off the boil | one change only: {change}",
+   "ask": "before tasting: which will be stronger? which more bitter? | taste both when they have cooled a little | likely: {see} | too bitter: shorter, coarser or a little cooler | thin and sour: longer, finer or hotter | weak: more coffee | write your own recipe in one line",
+   "watch": [
+    {
+     "see": "changes one thing and writes it down",
+     "means": "may be able to mend any pot",
+     "next": "try the same with another coffee"
+    },
+    {
+     "see": "mixes up strong and bitter",
+     "means": "many people do",
+     "next": "ask: is it too much coffee taste, or a harsh one?"
+    },
+    {
+     "see": "both taste alike",
+     "means": "small changes are hard to taste",
+     "next": "make the change bigger"
+    },
+    {
+     "see": "adds milk and sugar at once",
+     "means": "that is how they like it",
+     "next": "say: one sip without, then as you like"
+    }
+   ],
+   "safety": "coffee is for adults here; a child can smell the beans and hold the timer from 3 feet (1 meter) away | up to about 400 mg of caffeine a day is not linked with harm for most adults; pregnant, a heart problem or on medicine: ask a doctor | never use pure caffeine powder: less than half a teaspoon can cause seizures | press a plunger slowly, hot coffee can shoot out | a burn: away from the heat, then cool running water for 20 minutes; no ice, butter, oil or cream; rings and wet clothes off, but leave what sticks; cover loosely with something clean, open no blisters; ask a doctor or nurse about any burn on a child; large, deep or on the face: 911 or your emergency number; a child tells a grown-up at once"
+  },
+  {
+   "id": "the-way-of-the-cup",
+   "can": "path",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "room": "a toddler plays on the kitchen floor",
+      "plan": "toddler in a safe place first; drink at the table, cup in the middle"
+     },
+     {
+      "room": "the table has a long tablecloth and a crawling baby near it",
+      "plan": "take the cloth off; a small hand can pull everything down"
+     },
+     {
+      "room": "a guest wants tea on the sofa with a child on their lap",
+      "plan": "tea later, or the child off the lap; never both"
+     },
+     {
+      "room": "the kettle cord hangs over the edge of the counter",
+      "plan": "cord pushed back, kettle at the back"
+     }
+    ]
+   },
+   "materials": "an empty cup | a kettle, empty and unplugged",
+   "setup": "nothing is hot; we only plan | the room: {room}",
+   "ask": "ask: where could it go wrong between the kettle and the first sip? walk the way with the empty cup | what do you change? | one answer: {plan} | how long is a cup dangerous? (many minutes, also with milk)",
+   "watch": [
+    {
+     "see": "clears the way before pouring",
+     "means": "may think ahead",
+     "next": "ask: and who carries it when there is a crowd?"
+    },
+    {
+     "see": "says the child must be careful",
+     "means": "small children cannot be",
+     "next": "say: we make the room safe, not the child"
+    },
+    {
+     "see": "thinks milk makes it safe",
+     "means": "it does get cooler",
+     "next": "say: not cool enough for a small child's skin"
+    },
+    {
+     "see": "forgets the full pot",
+     "means": "it still holds a lot of heat",
+     "next": "ask: where does the pot stand?"
+    }
+   ],
+   "safety": "empty and cold things only | real kettle and hot drinks: a grown-up pours and carries | a scald: away from the heat, then cool running water for 20 minutes; no ice, butter, oil or cream; rings and wet clothes off, but leave what sticks; cover loosely with something clean, open no blisters; ask a doctor or nurse about any burn on a child; large, deep or on the face: 911 or your emergency number; a child tells a grown-up at once"
+  },
+  {
+   "id": "say-something-about-tea",
+   "can": "answer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "Boil it longer, then it is better",
+      "answer": "longer is stronger and often more bitter; taste decides"
+     },
+     {
+      "claim": "Green tea has no caffeine",
+      "answer": "it has, often less than coffee; peppermint and rooibos have none"
+     },
+     {
+      "claim": "Coffee helps children to wake up",
+      "answer": "sleep does; doctors for children advise no caffeine for children"
+     },
+     {
+      "claim": "Decaf is free of caffeine",
+      "answer": "a little is left, much less than in coffee"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: someone says: \"{claim}\"",
+   "ask": "ask: what is right in it, what is not? | answer: {answer} | how could you find out?",
+   "watch": [
+    {
+     "see": "separates taste from facts",
+     "means": "may see that one is yours and one can be checked",
+     "next": "ask: which part could we test with two cups?"
+    },
+    {
+     "see": "says: my family gives it to children",
+     "means": "customs differ",
+     "next": "say: many families do; doctors advise against caffeine for children, and each family can think about it"
+    },
+    {
+     "see": "believes the package",
+     "means": "it looks official",
+     "next": "read the small print together"
+    }
+   ],
+   "safety": "talk only | somebody had a lot of caffeine and has a racing or uneven heartbeat, shakes or breathes fast: medical help at once"
+  }
+ ],
+ "left_out": {
+  "coffee for children": "caffeine is not for them",
+  "rules of experts for the best cup": "taste differs; one good study found that brewing heat alone changes little when strength is the same"
+ },
+ "sources": [
+  "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much",
+  "https://healthychildren.org/English/healthy-living/nutrition/Pages/the-effects-of-caffeine-on-kids-a-parents-guide.aspx",
+  "https://www.seattlechildrens.org/health-safety/injury-prevention/preventing-scald-burns/",
+  "https://www.nhs.uk/conditions/burns-and-scalds/treatment/",
+  "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+  "https://pubmed.ncbi.nlm.nih.gov/19586723/ (summary only: tea and coffee above 65°C after 10 minutes, milk does not make it safe)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6356489/ (summary only: bitter stuff in green and black tea)",
+  "https://sca.coffee/sca-news/read/just-published-brewing-temperature-and-the-sensory-profile-of-brewed-coffee (summary only)",
+  "https://blogs.oregonstate.edu/wander/?p=4045 (summary only: green tea 160 to 176°F for 2 to 3 minutes)"
+ ]
+}

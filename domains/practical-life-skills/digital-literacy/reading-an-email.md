@@ -54,7 +54,7 @@ If you wait for an email and it is not there, a grown-up looks in the spam folde
   options:
     - "The library has a prize for you"
     - "It is fine, the name is right"
-    - "The library has moved into another building"
+    - "The library has moved, so this is its new address"
     - "Name and address do not fit: do not answer, ask a grown-up"
   answer: 3
   explanation: "The name can be typed by anybody. Also when both fit, that is no proof: an account can be taken over."

@@ -28,7 +28,15 @@ status: validated
 Students learn to identify and name common two-dimensional shapes like circles, triangles, rectangles, and squares. They recognize these shapes in the environment and understand basic properties like number of sides and corners.
 
 ## How It's Best Learned
-Take a shape walk around the room or school. The learner points to an object, such as a door, a clock or a yield sign, names the flat shape it shows, and proves it by counting sides and corners aloud. Back at the table, give them paper shapes in unusual sizes and tilted positions and ask them to name each one by counting.
+Start at a table with paper shapes: a circle, a triangle, a square and a long rectangle. Small paper pieces are a choking risk for a child under 3 or one who mouths things.
+
+1. Your child runs a finger around each shape, counts the straight sides and corners aloud and says the name.
+2. Turn each shape and ask again, "Is it still the same shape?" It is.
+3. Add odd ones: a long thin triangle, a very thin rectangle, an oval and a triangle with one curved side. Ask of each, "Does it follow the rule?"
+4. Test square corners with the corner of a sheet of paper.
+5. Then look around at home or outside. Ask, "Which shape does this remind you of, and what is not quite right about it?" Many real things have rounded corners. Near a street, hold hands and look from the sidewalk.
+
+If your child is stuck, take one shape and one rule. Ask, "Is every side straight? Does it close? How many sides?"
 
 ## Common Misconceptions
 - A triangle has to point up, and a tilted one is not a real triangle. (Turning a shape does not change it. Any closed shape with 3 straight sides is a triangle.)
@@ -43,7 +51,7 @@ Take a shape walk around the room or school. The learner points to an object, su
   options:
     - "The student is correct; triangles must have one flat side on the bottom to be identified correctly"
     - "The student should count corners instead of sides when a shape is rotated"
-    - "A shape's identity is determined by its attributes — number of sides and corners — not its orientation or position"
+    - "Sides and corners make a shape what it is, not the way it is turned"
     - "Triangles can be rotated up to 45 degrees before they are reclassified as a different shape"
   answer: 2
   explanation: "A triangle is defined as any closed shape with exactly 3 straight sides and 3 corners — regardless of how it's positioned, how big it is, or what it looks like at a glance. Rotating a triangle does not change its attributes. Relying on visual appearance ('pointing up') rather than counting attributes leads to incorrect identifications."
@@ -78,8 +86,8 @@ Take a shape walk around the room or school. The learner points to an object, su
 
 You already know that two-dimensional shapes are flat — they have length and width but no thickness, like a drawing on paper. You've also learned to sort shapes by their attributes, like how many sides or corners they have. Now we're putting names to those shapes and learning to recognize them anywhere, not just in a math workbook.
 
-Let's start with what makes each shape itself. A **triangle** always has exactly 3 straight sides and 3 corners. It doesn't matter if it's tall and skinny, short and wide, or tilted sideways — if you count 3 sides, it's a triangle. A **rectangle** has 4 sides and 4 square corners. Opposite sides are equal length. A **square** is a special rectangle where all 4 sides are the same length. So every square is a rectangle, but not every rectangle is a square — just like every square is a quadrilateral, but not every quadrilateral is a square. A **circle** has no straight sides and no corners at all — it's one smooth, curved line all the way around, perfectly round.
+Let's start with what makes each shape itself. A **triangle** always has exactly 3 straight sides and 3 corners. It doesn't matter if it's tall and skinny, short and wide, or tilted sideways — if it is closed, with 3 straight sides, it's a triangle. A **rectangle** has 4 sides and 4 square corners. Opposite sides are equal length. A **square** is a special rectangle where all 4 sides are the same length. So every square is a rectangle, but not every rectangle is a square — just like every square is a quadrilateral, but not every quadrilateral is a square. A **circle** has no straight sides and no corners at all — it's one smooth, curved line all the way around, perfectly round.
 
 The key skill is recognizing these shapes in different positions and sizes. A triangle is still a triangle when it's upside down. A rectangle is still a rectangle when it's lying on its long side. Shapes don't change their identity when you rotate or flip them — their *attributes* (sides and corners) stay the same. This is why we identify shapes by counting sides and corners, not just by how they "look."
 
-Once you can spot shapes in drawings, look for them in the world around you. A door is a rectangle. A window might be a square. A yield sign is a triangle. A clock face is a circle. Pizza slices are triangles. Recognizing that the math you're learning connects to the real world — that shapes are everywhere — is part of what makes geometry so useful. Every time you identify a shape by its sides and corners, you're doing real mathematical thinking: classifying by attributes, which is the same kind of thinking mathematicians use at every level.
+Once you can spot shapes in drawings, look for them in the world around you. A door is a rectangle. A window might be a square. A yield sign is nearly a triangle: its corners are rounded. Many clock faces are circles. A pizza slice reminds us of a triangle, but its crust is curved, so it is not one. Recognizing that the math you're learning connects to the real world — that shapes are everywhere — is part of what makes geometry so useful. Every time you identify a shape by its sides and corners, you're doing real mathematical thinking: classifying by attributes, which is the same kind of thinking mathematicians use at every level.

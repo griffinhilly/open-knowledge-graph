@@ -55,7 +55,7 @@ Do not make a cloud with hot water, matches or hairspray.
   type: multiple-choice
   options:
     - "It is full of dust and dirt"
-    - "It is thick, so little sunlight comes out below"
+    - "It is thick, so less light gets through"
     - "It is made of another kind of water"
     - "It is older than the white clouds"
   answer: 1

@@ -1,0 +1,150 @@
+{
+ "title": "Comets, asteroids and meteors",
+ "intro": "Your child is learning that the name of a space rock changes with where it is. A comet's tail points away from the sun, and space rocks are far apart.",
+ "errors": {
+  "mixes-rock-and-ice": {
+   "means": "Both go round the sun and are small.",
+   "next": "Ask, \"Does it have ice that turns to gas near the sun?\""
+  },
+  "mixes-sky-and-ground": {
+   "means": "The two words differ by only three letters.",
+   "next": "Say, \"A meteorite is on the ground, where you could pick it up.\""
+  },
+  "falling-star-is-a-star": {
+   "means": "It is called a shooting star, so your child may think it is a star, or as far away as one.",
+   "next": "Ask, \"How big is a star? Could one fall on us?\""
+  },
+  "tail-is-like-smoke": {
+   "means": "Things that move fast on Earth leave a trail.",
+   "next": "Ask, \"Is there wind in space? What does blow from the sun?\""
+  },
+  "space-is-crowded": {
+   "means": "Films show space rocks close together.",
+   "next": "Ask, \"How do spaceships get through without a scratch?\""
+  },
+  "mixes-space-air-ground": {
+   "means": "The three names sound alike.",
+   "next": "Ask, \"Where is it now: in space, in our air, or on the ground?\""
+  }
+ },
+ "tasks": {
+  "what-is-it": {
+   "title": "What is it?",
+   "about": "This checks whether your child can tell asteroid, comet, meteor and meteorite apart."
+  },
+  "space-rock-riddles": {
+   "title": "Space rock riddles",
+   "about": "This checks whether your child can explain tails, streaks and empty space."
+  },
+  "the-tail-game": {
+   "title": "The tail game",
+   "materials": "A lamp without a shade or a flashlight standing upright, as the sun, a ball of foil or crumpled paper, as the comet, and three short strips of paper or ribbon, no longer than a hand, taped to it.",
+   "setup": "Put the sun in the middle of the room. Walk slowly in a long, thin loop: far out, close to the sun, far out again.",
+   "say": "Say, \"You are the comet, and the strips are your tail. The sun blows them away from itself. Fly {part}.\" Ask at each stop, \"Is the tail right?\" The rule: it always points away from the sun. Then ask, \"{q}\"",
+   "values": {
+    "where was the tail when you flew away? (in front)": "Where was the tail when you flew away?",
+    "which way does the tail point now, and how do you know?": "Which way does the tail point now, and how do you know?",
+    "why does the tail grow near the sun? (more warmth, more ice turns to gas)": "Why does the tail grow near the sun?"
+   },
+   "watch": [
+    {
+     "see": "Turns the comet so that the tail points away from the lamp.",
+     "means": "Your child has the rule.",
+     "next": "Ask, \"What would a wrong drawing in a book look like?\""
+    },
+    {
+     "see": "Lets the tail trail behind.",
+     "means": "It does so on a kite or a train.",
+     "next": "Stop on the way out. Ask where the sun is, and which way it pushes."
+    },
+    {
+     "see": "Gets dizzy or loses the place.",
+     "means": "There were too many turns.",
+     "next": "Sit at a table and move the comet by hand."
+    }
+   ],
+   "safety": "Clear the floor. Walk, with no running and no spinning. The lamp is hot and bright: do not touch, do not stare into it, keep paper away. A flashlight is better. Strips never round a neck. Put them away after."
+  },
+  "make-a-crater": {
+   "title": "Make a crater",
+   "materials": "A deep tray or tub with sand a hand deep, two smooth stones, one the size of a walnut and one the size of an egg, and a ruler.",
+   "setup": "Work outdoors or on an old sheet. Smooth the sand. You both stand up straight, faces well back.",
+   "say": "Ask, \"Which crater will be wider?\" Let the stone drop, do not throw. Test {test}. Measure across, three times each. Usual result: {r}. Ask, \"{q}\" Say, \"Big rocks hit the Earth very, very seldom, and people keep watch for them.\"",
+   "values": {
+    "space rocks come far faster than that: what follows?": "Space rocks come far faster than that. What follows?",
+    "why are there so many more small craters than big ones on the moon?": "Why are there so many more small craters than big ones on the moon?",
+    "why does the moon keep its craters for so long, and Earth does not? (no rain, no wind)": "Why does the moon keep its craters for so long, and Earth does not?"
+   },
+   "watch": [
+    {
+     "see": "Keeps all but one thing the same.",
+     "means": "Your child plans a fair test.",
+     "next": "Ask, \"What else could we test?\""
+    },
+    {
+     "see": "Asks if a rock could hit our house.",
+     "means": "That is a fair worry.",
+     "next": "Say, \"It is very, very unlikely. Scientists look for big ones years ahead.\""
+    },
+    {
+     "see": "Measures the stone and not the crater.",
+     "means": "The two are close in size here.",
+     "next": "Run a finger round the rim and measure from rim to rim."
+    }
+   ],
+   "safety": "Drop, never throw. Nobody's hands, feet or face near the tray. Keep sand out of eyes. No blowing. No soil or sand from beside old painted walls or busy roads (lead), or places cats and dogs use. Wash hands after. Walnut-sized stones: choking risk for a child under 3 or one who mouths things. Sweep up sand: it is slippery."
+  },
+  "night-of-streaks": {
+   "title": "Night of streaks",
+   "materials": "A blanket or chairs, warm clothes, paper and a pencil.",
+   "setup": "Choose {when}. You go along the whole time. Find a dark, safe place away from roads and water. Let your eyes get used to the dark for twenty minutes, with no phone.",
+   "say": "Ask, \"How will you tell a meteor from a plane or a satellite?\" A meteor is gone in a second or so, planes blink, and satellites glide slowly. Look for half an hour and make a mark for each streak. You may see: {what}. Ask, \"What was that streak, really?\" None at all is a result too: write it down with the time and the clouds.",
+   "watch": [
+    {
+     "see": "Says dust that glows in our air.",
+     "means": "Your child knows what a meteor is.",
+     "next": "Ask, \"How high up was it?\" About 60 miles."
+    },
+    {
+     "see": "Makes a wish on a star.",
+     "means": "That is a nice custom.",
+     "next": "Make the wish, and still ask what it was made of."
+    },
+    {
+     "see": "Sees none and is sad.",
+     "means": "City light, moon or clouds hide most.",
+     "next": "Try another night, or look for planets instead."
+    }
+   ],
+   "safety": "A grown-up stays beside your child in the dark, away from roads, water and drops. Wear warm clothes and go in when cold. Thunder or lightning: go in at once, into a building or a closed car with a metal roof, and wait until 30 minutes after the last thunder. Never under a tree. Indoors stay away from windows, doors, taps, bath and plugged-in things."
+  }
+ },
+ "lines": {
+  "space-rocks": "Which one is it? Tap one. Then tap the check mark.",
+  "space-rocks.ast": "It is an asteroid: a lump of rock or metal that goes round the sun. Most are between Mars and Jupiter.",
+  "space-rocks.com": "It is a comet: ice with dust and rock. Near the sun some of the ice turns to gas and it grows a tail.",
+  "space-rocks.met": "It is a meteor: the streak of light when a bit of space rock races through our air.",
+  "space-rocks.mit": "It is a meteorite: a piece that came through the air and landed on the ground.",
+  "space-rocks.r5": "Jupiter's pull kept the rocks near it from joining into a planet.",
+  "space-rocks.r8": "A comet is far beyond our air and can be seen for many nights. A meteor is gone in seconds.",
+  "space-rocks.r14": "In August Earth passes through dust that a comet has left. The grains glow as they hit our air.",
+  "space-why.leave": "Where does its tail point? Tap one. Then tap the check mark.",
+  "space-why.leave.why": "Light and a stream of tiny bits from the sun push the tail away from it, whichever way the comet flies.",
+  "space-why.star": "How many stars are missing? Tap one. Then tap the check mark.",
+  "space-why.star.why": "It was a crumb of rock in our own air, not a star.",
+  "space-why.ship": "What do people on Earth expect? Tap one. Then tap the check mark.",
+  "space-why.ship.why": "The rocks are very far apart. Many spacecraft have passed without a hit.",
+  "space-why.names": "What is the piece in the field called? Tap one. Then tap the check mark.",
+  "space-why.names.why": "In the air the streak of light is a meteor. The piece on the ground is a meteorite.",
+  "space-why.hot": "Why does it glow? Tap one. Then tap the check mark.",
+  "space-why.hot.why": "The hot air makes the grain and the air round it glow.",
+  "space-why.invisible": "What does it look like out there? Tap one. Then tap the check mark.",
+  "space-why.invisible.why": "Only near the sun is it warm enough for its ice to turn to gas.",
+  "space-why.shower": "What do we see then? Tap one. Then tap the check mark.",
+  "space-why.shower.why": "The comet has left dust on its path. The grains glow in our air and do no harm.",
+  "space-why.museum": "Why do scientists love it? Tap one. Then tap the check mark.",
+  "space-why.museum.why": "Rocks on Earth have been melted and worn. Many meteorites have hardly changed.",
+  "space-why.size": "Why does nobody notice? Tap one. Then tap the check mark.",
+  "space-why.size.why": "The big number is made of a huge number of tiny grains."
+ }
+}

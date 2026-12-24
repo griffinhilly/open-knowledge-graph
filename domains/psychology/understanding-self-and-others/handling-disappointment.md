@@ -21,57 +21,68 @@ status: draft
 # Handling Disappointment
 
 ## Core Idea
-Disappointment is the let-down feeling you get when something you hoped for does not happen — you do not make the team, your plans get canceled, or a friend lets you down. Disappointment is painful but temporary. Learning to sit with it, name it, and eventually move forward is a key part of growing up. How you handle disappointment says more about your character than whether you experience it.
+Disappointment is the let-down feeling you get when something you hoped for does not happen. It can hurt a little or a lot, and for many people it gets smaller with time. It can help to name what you had hoped for, tell somebody, do something else for a while, and look for a part of the plan that can be saved. How you take it says nothing about what you are worth. You may be sad or cross. Hurting people or breaking things is not all right.
 
 ## How It's Best Learned
-Share a time you were disappointed and what you did about it. Role-play scenarios involving disappointment and brainstorm coping strategies. Discuss famous people who faced disappointment before succeeding to show that setbacks are part of every journey.
+1. With stories, ask: is this a hope that fell through, a worry, or a job that will not work?
+2. Take a lost plan apart. What was the best part? Which part is gone, and which could come in another way?
+3. Draw how the feeling might go through a week. No line is the right one.
+4. Talk about promises. Bad luck is one thing and a word broken again and again is another. A child does not have to be good at that.
+5. Tell a small one of your own. Your child may tell one too, or not.
+
+When it is fresh, listen first and say, "You really wanted that." Do not say "At least" or "Others have it worse." Ideas can wait. Hope is worth it, and it is all right to hope a bit less for a while.
+
+If nothing is fun any more for weeks, or your child talks of not wanting to live, contact your child's doctor or call or text 988. Call 911 if there is danger now. If your child is stuck, ask, "What had you looked forward to most?"
 
 ## Common Misconceptions
-- Thinking you should not feel disappointed because 'worse things happen to other people'; your feelings are valid regardless of what others experience.
-- Believing that expressing disappointment is the same as being ungrateful; you can be disappointed about one thing and grateful for others.
-- Assuming that if you handle disappointment well, it means it did not hurt; you can be strong and still feel the pain.
+- Your child says others have it worse, so they may not be sad. Say that somebody else's trouble does not make theirs smaller.
+- Your child thinks being let down means being ungrateful. Say that both can be there.
+- Your child thinks they have to be over it quickly. Say that it takes as long as it takes.
+- Your child thinks not being picked means being no good. Say that it was one choice on one day.
+- Your child thinks it is safer never to hope. Point out that the glad waiting would be gone too.
+- Your child puts up with broken promises without a word. Say, "You may say that it hurts, and tell somebody else."
 
 ## Questions
 
 ```yaml
 - question: "What is disappointment?"
   type: multiple-choice
-  options: ["Always being happy", "The sad, let-down feeling when something you wanted does not happen the way you hoped", "A sign you should never hope for anything", "Only happens to unlucky people"]
+  options: ["Always being happy", "Feeling let down when a hope fails", "A sign you should never hope for anything", "Only happens to unlucky people"]
   answer: 1
   explanation: "Disappointment is that sinking feeling when something you were looking forward to does not happen, or does not go the way you imagined. It is a normal part of life."
 
 - question: "If you feel disappointed, that means it is better to never hope for anything again."
   type: true-false
   answer: false
-  explanation: "Disappointment is part of hoping. If you never hoped, you would never feel disappointed — but you would also never feel happy anticipation. Hoping and being disappointed sometimes is worth it."
+  explanation: "If you never hoped, you would not be let down, but the glad waiting would be gone too. It is all right to hope a bit less for a while."
 
-- question: "True or false: When you are disappointed, it is good to keep it to yourself and not tell anyone."
+- question: "When you are disappointed, you have to keep it to yourself."
   type: true-false
   answer: false
-  explanation: "Talking about disappointment helps. Sharing your feelings with someone you trust helps you process the disappointment and feel better faster."
+  explanation: "You may tell somebody, and many people feel less alone then. You may also wait until you want to. Nobody has to talk about it right away."
 
-- question: "Your team loses the game you were really excited about winning. What is a healthy way to handle the disappointment?"
+- question: "Your team has lost the last game, and you are very let down. Which is a kind thing to do for yourself?"
   type: multiple-choice
-  options: ["Decide sports are stupid and never play again", "Acknowledge that you are sad, remember what went well, and think about next time", "Tell everyone how bad they played and it is their fault", "Refuse to go to any games ever again"]
+  options: ["Tell the goalkeeper that it was his fault", "Say: I really wanted that, and rest a bit", "Act as if you did not care at all", "Decide never to play again tonight"]
   answer: 1
-  explanation: "Feeling the disappointment, recognizing both good and bad parts of what happened, and looking forward to another chance helps you build resilience."
+  explanation: "It says what is true and gives it some time. Later you can think about what went well and about next time. You need not do so right away."
 
-- question: "Tell about a disappointment you had and what helped you feel better."
+- question: "Mia wanted to go to the lake with her cousin. It rains, and the trip is called off. What might she miss most, and what could she still do?"
   type: short-answer
-  answer: "I did not get invited to a birthday party I wanted to go to. It hurt at first, but my friend explained it was just a small party. We did something fun together later and I felt better."
-  explanation: "A good answer shows acknowledgment of the disappointment, some understanding of what happened, and taking action to feel better. It demonstrates resilience."
+  answer: "Maybe the swimming, maybe her cousin. The swimming is gone for today. She could call her cousin or plan another day. She may also just be sad for a while."
+  explanation: "A good answer finds what was hoped for and sees that a part of it may still be possible. There is more than one good answer. You can tell one of your own if you like, but you need not."
 ```
 
 ## Explainer
 
 **Disappointment** is that sinking feeling in your stomach when something you were really hoping for does not happen, or does not go the way you imagined. Maybe you did not get picked for a team, or a friend could not come to your party, or something fun got cancelled. That let-down feeling is disappointment, and it is completely normal.
 
-One of the hardest things about disappointment is that **it is impossible to avoid**. You will face disappointment your whole life. But here is the good news: you can get better at handling it. People who handle disappointment well are not people who never feel disappointed. They are people who feel it, sit with it for a bit, and then figure out what to do next.
+**Everybody is let down at times**, grown-ups too. It does not mean that you did something wrong. There are things that can help, and nobody has to be good at it. Feel it first. What to do next can wait.
 
-When you feel disappointed, the **first step is to let yourself feel it**. Do not try to be tough or pretend it does not hurt. Cry if you need to. Be mad if that is what comes up. Feel the disappointment fully. This might take an hour or a day, and that is okay. The disappointment will not last forever.
+You need not act tough. You may be sad, cross or quiet, and crying is all right. Hitting, breaking things or being mean to others is not. The feeling can take an hour, a day or longer, and it can come back for a while. If it stays heavy for weeks, tell a grown-up, who can get help. If it ever feels so bad that you want to hurt yourself or not be alive, tell a grown-up at once, and the next one if the first does not help. In the US you can call or text 988, day or night. Call 911 if you are in danger now.
 
-The **second step is to talk about it**. Tell someone you trust how you feel. They might help you see something you missed, or they might just listen and make you feel less alone. Sometimes just saying the disappointment out loud makes it feel smaller.
+**Telling somebody can help.** Somebody you trust may just listen, and you are less alone with it. You may also wait until you want to.
 
-The **third step is to look for what you can learn or what to do next**. Maybe the thing that disappointed you will happen another time. Maybe something else cool will happen instead. Maybe you tried something hard and it did not work out — and that is actually how learning happens. Every person who has accomplished anything has faced disappointment along the way.
+Later you can **look at the plan**. Which part is gone? Which part could come in another way or on another day? Sometimes nothing can be saved, and then it is just sad for a while.
 
-**Building resilience means facing disappointment, learning from it, and trying again**. Each time you handle disappointment, you are practicing. You are getting stronger. You are learning that disappointment is painful but not permanent, and you are capable of moving forward.
+**You get to know what helps you**. Some people talk, some run, some draw, and some want to be alone for a bit. Next time you can try that sooner. You do not have to be glad that it happened. If the same person lets you down again and again, that is not something you have to get better at. Tell a grown-up you trust.

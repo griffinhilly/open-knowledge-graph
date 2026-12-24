@@ -1,0 +1,126 @@
+{
+ "title": "Patterns in art",
+ "intro": "Your child is learning that in a repeating pattern the same part comes back in the same order. One shape can make a pattern by how it lies, its size or its spacing, rows under rows make a new one, and the rule tells you what is hidden.",
+ "errors": {},
+ "tasks": {
+  "one-shape-two-ways": {
+   "title": "One shape, two ways",
+   "materials": "You need 8 of the same thing: {thing}.",
+   "setup": "Lay four along the edge of a table: {a}, {b}, {a}, {b}. Put the spares beside them.",
+   "say": "Touch each one and say it along the row together: {a}, {b}, {a}, {b}. \"Can you keep it going along the edge?\" Then ask, \"They are all the same thing. What is changing?\" For you: how each one lies.",
+   "watch": [
+    {
+     "see": "Carries on and says or shows the turn.",
+     "means": "Your child may see that turning makes the pattern.",
+     "next": "Ask, \"Can you make a different one with the same things?\""
+    },
+    {
+     "see": "Lays them all the same way.",
+     "means": "Your child may see that the things are the same and not see the turning.",
+     "next": "Touch each one and say how it lies."
+    },
+    {
+     "see": "Turns them, not in order.",
+     "means": "Your child may enjoy turning. The order is not there yet.",
+     "next": "Say it aloud and take turns laying one each."
+    },
+    {
+     "see": "Turns a piece some third way.",
+     "means": "Your child may be mixing up, or starting a longer pattern.",
+     "next": "Ask, \"Can you read me your row?\""
+    }
+   ],
+   "safety": "Small pieces are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "standing": "pointing away",
+    "lying": "going across"
+   }
+  },
+  "under-my-hand": {
+   "title": "Under my hand",
+   "materials": "You need {thing}, and your hand or a piece of paper as a cover.",
+   "setup": "Look first and find the part that comes again and again. Then cover one place in the middle, with the pattern showing all around it.",
+   "say": "\"What is under here? How do you know?\" Your child tells, points to one like it or draws it. Then look.",
+   "watch": [
+    {
+     "see": "Tells what is there and points to the same part elsewhere.",
+     "means": "Your child may be using the rule.",
+     "next": "Cover a bigger piece."
+    },
+    {
+     "see": "Names one thing from it, not the right one.",
+     "means": "Your child may know what is in the pattern but not the order.",
+     "next": "Run a finger along the row and say each part aloud, up to the cover."
+    },
+    {
+     "see": "Says, I cannot see it.",
+     "means": "True. The question is about working it out.",
+     "next": "Lift the cover, look, and cover the next one."
+    },
+    {
+     "see": "Finds a place where the pattern goes wrong or is cut off.",
+     "means": "A sharp find. Seams and edges do that.",
+     "next": "Ask, \"What should be there?\""
+    }
+   ]
+  },
+  "the-next-row": {
+   "title": "The next row",
+   "materials": "You need two kinds of thing, {a} and {b}, and 8 of each.",
+   "setup": "Lay a row of four: {a}, {b}, {a}, {b}.",
+   "say": "\"Now we make a row right under it. It starts with {start}. It takes turns too.\" Your child lays it. Then lay two more rows the same way: the third like the first, the fourth like the second. \"Look down instead of across. What do you see?\" For you: {see}.",
+   "watch": [
+    {
+     "see": "Sees what happens in the columns.",
+     "means": "Your child may be looking two ways at once.",
+     "next": "Ask, \"What if the row starts with the other one?\""
+    },
+    {
+     "see": "Keeps each row right and does not see the columns.",
+     "means": "One direction at a time is usual.",
+     "next": "Run a finger down one column and say what it touches."
+    },
+    {
+     "see": "Starts a row with the other one.",
+     "means": "Your child may not have kept the start in mind.",
+     "next": "Say the start aloud together, then lay the row."
+    },
+    {
+     "see": "Makes a picture of it.",
+     "means": "A grid can become anything.",
+     "next": "Take a photo, then ask what it is."
+    }
+   ],
+   "safety": "Small pieces are a choking risk for a child under 3 or one who mouths things. Use blunt forks, sit down, keep them away from faces and put them away after. For a very young child, use paper shapes."
+  },
+  "my-own-wrapping-paper": {
+   "title": "My own wrapping paper",
+   "materials": "You need {sheet}. You also need crayons or washable markers, or something to print with and washable paint.",
+   "setup": "If your child wants a pattern, start with {part}.",
+   "say": "\"Let us make paper that goes on and on. Use my little part, or make your own.\" Then ask, \"What comes after it?\" Wait. Later, use the paper to wrap something.",
+   "watch": [
+    {
+     "see": "Repeats a part over the sheet.",
+     "means": "Your child is making a pattern.",
+     "next": "Cover one place and ask, \"What is under here?\""
+    },
+    {
+     "see": "Starts a pattern, then changes.",
+     "means": "A new idea came.",
+     "next": "That is fine. It is your child's paper."
+    },
+    {
+     "see": "Scatters marks all over.",
+     "means": "Decoration without a rule is good wrapping paper too.",
+     "next": "No need to call it a pattern. Say what you see."
+    },
+    {
+     "see": "Fills one corner and stops.",
+     "means": "Your child says when it is done.",
+     "next": "Wrap something small."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Use washable, child-safe materials, which are not for eating. Wash hands after paint."
+  }
+ }
+}

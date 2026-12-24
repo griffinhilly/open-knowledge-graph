@@ -1,0 +1,159 @@
+{
+ "title": "Giving reasons",
+ "intro": "Your child is learning to answer \"Why do you think so?\" A good reason is true and has to do with the opinion, and somebody else can have good reasons too.",
+ "errors": {
+  "repeats-the-opinion": {
+   "means": "Your child may hear \"because\" and stop there.",
+   "next": "Ask, \"Why? Does this tell me anything new?\""
+  },
+  "true-but-beside-the-point": {
+   "means": "Your child may think that true is enough.",
+   "next": "Ask, \"If this were not so, would you think otherwise?\""
+  },
+  "loud-or-many-is-no-reason": {
+   "means": "Your child may think that a strong voice makes a strong reason.",
+   "next": "Ask, \"What do these people know about it?\""
+  },
+  "for-taken-as-against": {
+   "means": "Your child may have thought of their own view, or lost the question.",
+   "next": "Say the idea again. Then ask, \"Does this make you want it more, or less?\""
+  },
+  "beside-the-point-taken-in": {
+   "means": "Your child may think that everything about the thing is a reason.",
+   "next": "Ask, \"Does it make the idea better or worse?\""
+  },
+  "sees-no-bearing": {
+   "means": "Your child may not see the step in between.",
+   "next": "Say the missing step: \"And so it would be better, or worse, because.\""
+  }
+ },
+ "tasks": {
+  "which-is-a-reason": {
+   "title": "Which is a reason?",
+   "about": "This checks whether your child can tell a reason from a repeat and from something beside the point."
+  },
+  "for-or-against": {
+   "title": "For or against?",
+   "about": "This checks whether your child can tell what a reason speaks for."
+  },
+  "two-for-one-against": {
+   "title": "Two for, one against",
+   "materials": "You need nothing, or paper for notes.",
+   "setup": "Ask the question: \"{q}\" Take the side that your child does not take.",
+   "say": "Ask, \"What do you think? Give two reasons, each with because.\" Then the hard part: \"What is the best reason on the other side?\" Do the same for yours. Some reasons: {o}. At the end ask, \"Did a reason from the other side make you stop and think?\"",
+   "watch": [
+    {
+     "see": "Gives a strong reason for the other side.",
+     "means": "Your child may see that a good reason on the other side does not make their own wrong.",
+     "next": "Ask, \"And what do you answer to it?\""
+    },
+    {
+     "see": "Picks a silly reason for the other side.",
+     "means": "It is an easy one to beat.",
+     "next": "Ask, \"What would the smartest person on that side say?\""
+    },
+    {
+     "see": "Says, \"Because it is better,\" or \"Because I like it.\"",
+     "means": "It is the opinion once more. For a pure matter of taste that is enough.",
+     "next": "Ask, \"What would I notice if I tried it?\""
+    },
+    {
+     "see": "Has an opinion and no words for the reason.",
+     "means": "Your child may feel it before knowing why.",
+     "next": "Say, \"Think of one time when it was so. What happened?\""
+    },
+    {
+     "see": "Has no opinion.",
+     "means": "That is fine. One can also not know yet.",
+     "next": "Ask, \"What would you need to know to decide?\""
+    }
+   ]
+  },
+  "what-would-change-your-mind": {
+   "title": "What would change it?",
+   "materials": "You need what it takes to try it out.",
+   "setup": "Each of you says what you think about {x}, and why. You need not agree.",
+   "say": "Before you try anything, each finishes this sentence: \"I would change my mind if...\" Then find out: {c}. After that each says, \"I still think so because...\" or \"I have changed my mind because...\"",
+   "watch": [
+    {
+     "see": "Names something that could really happen.",
+     "means": "Your child may see that a reason can be tested.",
+     "next": "Ask, \"How sure are you now, before we try?\""
+    },
+    {
+     "see": "Says, \"Nothing would change my mind.\"",
+     "means": "That can be said about taste. Here something can be tested.",
+     "next": "Ask, \"What if it went against you three times?\""
+    },
+    {
+     "see": "Changes the view to please you.",
+     "means": "Being kind is not a reason.",
+     "next": "Say, \"I only want to know what you think. Which reason moved you?\""
+    },
+    {
+     "see": "Keeps the view with a new reason.",
+     "means": "That is also good, if the reason fits what you both saw.",
+     "next": "Ask, \"What did we see that speaks for it?\""
+    }
+   ],
+   "safety": "Walk together and mind the traffic: finding the quickest way is no race. Keep airplanes away from faces."
+  },
+  "ask-for-something-with-reasons": {
+   "title": "Ask with reasons",
+   "materials": "You need nothing.",
+   "setup": "Choose something that is really open: {w}. Say at the start who decides, and that a no is possible.",
+   "say": "Say, \"Make a proposal with two reasons, one of them good for somebody else as well.\" Ask one real question. Then decide, and say which reason counted.",
+   "watch": [
+    {
+     "see": "Finds a reason that matters to the other person.",
+     "means": "Your child may be thinking about who is listening.",
+     "next": "Say which reason moved you, also if the answer is no."
+    },
+    {
+     "see": "Gives reasons only for their own gain.",
+     "means": "It is honest, and a start.",
+     "next": "Ask, \"What is in it for the others?\""
+    },
+    {
+     "see": "Gets loud, or begs.",
+     "means": "Your child may have learned that it works.",
+     "next": "Say, \"I will listen to reasons. Which is your best one?\""
+    },
+    {
+     "see": "Asks why you decided against it.",
+     "means": "It is a fair question.",
+     "next": "Give your true reason, in one sentence."
+    }
+   ],
+   "safety": "A grown-up moves heavy furniture."
+  }
+ },
+ "lines": {
+  "reason.recess": "Which one is a reason for it? Tap one. Then tap the check mark.",
+  "reason.recess.why": "Being rested speaks for a longer break. Not so short only says it again.",
+  "reason.bench": "Which one is a reason for it? Tap one. Then tap the check mark.",
+  "reason.bench.why": "It tells who would be helped, and how.",
+  "reason.pet": "Which one is a reason for it? Tap one. Then tap the check mark.",
+  "reason.pet.why": "It tells what makes a cat fit. Go well together only says it again.",
+  "reason.game": "Which one is a reason for it? Tap one. Then tap the check mark.",
+  "reason.game.why": "With cards missing, a card game does not work, and chess does.",
+  "reason.light": "Which one is a reason for it? Tap one. Then tap the check mark.",
+  "reason.light.why": "It tells what is wrong with the old one. Many voices do not make a thing so.",
+  "reason.book": "Which one is a reason for it? Tap one. Then tap the check mark.",
+  "reason.book.why": "It tells what makes the book fit a trip. Very good to take along only says it again.",
+  "reason.garden": "Which one is a reason for it? Tap one. Then tap the check mark.",
+  "reason.garden.why": "Quick growth helps somebody who is just beginning.",
+  "reason.door": "Which one is a reason for it? Tap one. Then tap the check mark.",
+  "reason.door.why": "A bright door is easy to see. A wish says that somebody wants it, not why it is good.",
+  "reason.walk": "Which one is a reason for it? Tap one. Then tap the check mark.",
+  "reason.walk.why": "It tells what walking would spare you.",
+  "reason.list": "Which one is a reason for it? Tap one. Then tap the check mark.",
+  "reason.list.why": "It tells what the list is good for.",
+  "reason.window": "Which one is a reason for it? Tap one. Then tap the check mark.",
+  "reason.window.why": "More light makes that place better for eating.",
+  "sunday": "The idea: the town library should open on Sundays. What does this sentence speak for? Tap one. Then tap the check mark.",
+  "sunday.pro": "It shows why the idea is good, or why it would work.",
+  "sunday.con": "It tells of a cost or a trouble, or makes one doubt that it is worth it.",
+  "sunday.off": "It may be true, but it makes the idea no better and no worse."
+ }
+}

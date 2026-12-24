@@ -1,0 +1,540 @@
+{
+ "topic": "clouds-and-rain",
+ "understand": {
+  "made": "clouds are tiny drops or ice crystals; they form when rising air cools",
+  "kinds": "heaps, flat layers, high wisps and giant towers each hint at the weather",
+  "dark": "a dark cloud is thick: little sunlight comes out below",
+  "rain": "most clouds give no rain; it falls when drops or ice crystals grow heavy"
+ },
+ "can": {
+  "kinds": {
+   "claim": "recognize",
+   "does": "tells four kinds of cloud by look and by weather"
+  },
+  "rain": {
+   "claim": "explain",
+   "does": "explains why a cloud rains, stays up or looks dark"
+  },
+  "drops": {
+   "claim": "explain",
+   "does": "shows with real drops why big ones fall and small ones stay"
+  },
+  "diary": {
+   "claim": "transfer",
+   "does": "names clouds outside and checks what came after"
+  },
+  "dark": {
+   "claim": "explain",
+   "does": "shows that thickness makes a cloud look dark from below"
+  }
+ },
+ "errors": {
+  "goes-by-the-color": {
+   "looks": "goes by the color alone",
+   "suggests": "gray looks like rain, white like sunshine",
+   "next": "ask: is it flat or a heap? high or low? then think about the color"
+  },
+  "mixes-heap-and-tower": {
+   "looks": "mixes up small heaps and giant towers",
+   "suggests": "both look like cauliflower; one is miles tall",
+   "next": "ask: is it wider than tall, or taller than wide? is the bottom dark?"
+  },
+  "mixes-the-layers": {
+   "looks": "mixes up the low gray sheet and the high thin streaks",
+   "suggests": "both can cover much of the sky",
+   "next": "ask: does it look near or very far up? do things on the ground still have sharp shadows?"
+  },
+  "every-cloud-rains": {
+   "looks": "thinks clouds bring rain sooner or later",
+   "suggests": "rain does come from clouds, so it seems to follow",
+   "next": "count the clouds you see this week, and how many rain"
+  },
+  "cloud-is-a-thing": {
+   "looks": "thinks of a cloud as cotton, smoke or a bag of water",
+   "suggests": "that is what it looks like from below",
+   "next": "remember fog: that is a cloud on the ground, and you can walk through it"
+  },
+  "names-not-firm": {
+   "looks": "does not yet link the clue to the cloud name",
+   "suggests": "may not know the four names well yet",
+   "next": "draw the four clouds side by side: heap, flat sheet, high wisp, giant tower; then read the clue again"
+  },
+  "misses-the-danger": {
+   "looks": "stays in the water or goes under a tree when a storm tower grows",
+   "suggests": "a storm may seem far off while it is still dry",
+   "next": "say the rule together: dark tower of cloud or thunder: out of the water, into a building, never under a tree"
+  }
+ },
+ "lines": {
+  "cloud-kinds": "which kind of cloud is it?",
+  "cloud-kinds.cu": "cumulus: white heaps with blue sky between them; mostly fair weather",
+  "cloud-kinds.st": "stratus: a low, flat, gray sheet; dull weather, sometimes drizzle",
+  "cloud-kinds.ci": "cirrus: thin wisps of ice very high up; often a change of weather is on its way",
+  "cloud-kinds.cb": "cumulonimbus: a giant tower with a dark base; thunderstorm",
+  "cloud-kinds.r5": "many cumulus clouds need sun-warmed ground; when it cools, they fade away",
+  "cloud-kinds.r10": "fog is a stratus cloud that touches the ground",
+  "cloud-kinds.r17": "the tower grows until it can rise no higher; then its top spreads out like an anvil",
+  "cloud-kinds.r20": "a cumulus that keeps growing can become a cumulonimbus: go into a building before it is overhead",
+  "cloud-why.dark": "why is it so dark?",
+  "cloud-why.dark.why": "in a thick cloud most light goes back up or to the sides; from a plane above, the same cloud shines white",
+  "cloud-why.up": "why does the cloud drop not fall on you?",
+  "cloud-why.up.why": "tiny drops sink so slowly that rising air holds them up",
+  "cloud-why.fair": "where did they go?",
+  "cloud-why.fair.why": "most clouds never rain; their drops dry up into the air again",
+  "cloud-why.grow": "what comes next, if this goes on?",
+  "cloud-why.grow.why": "rain begins when drops, or crystals of ice, have grown heavy",
+  "cloud-why.mount": "why just there?",
+  "cloud-why.mount.why": "air cools as it rises; cooler, its water gas turns to drops",
+  "cloud-why.fog": "what are you walking through?",
+  "cloud-why.fog.why": "fog is made like a cloud, of tiny drops; water as a gas cannot be seen",
+  "cloud-why.hair": "what would a careful sky watcher say?",
+  "cloud-why.hair.why": "cirrus often comes before a change; it is a hint and not a promise",
+  "cloud-why.tower": "what is the best thing to do?",
+  "cloud-why.tower.why": "a tower like this can send lightning before any rain falls",
+  "cloud-why.plane": "what do you see?",
+  "cloud-why.plane.why": "a cloud is mist: tiny drops with a lot of air between them"
+ },
+ "tasks": [
+  {
+   "id": "which-cloud",
+   "can": "kinds",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "cloud-kinds",
+    "groups": {
+     "cu": "cumulus",
+     "st": "stratus",
+     "ci": "cirrus",
+     "cb": "cumulonimbus"
+    },
+    "items": [
+     {
+      "t": "white puffs with blue sky between them",
+      "g": "cu",
+      "e": {
+       "cb": "mixes-heap-and-tower",
+       "st": "names-not-firm",
+       "ci": "names-not-firm"
+      }
+     },
+     {
+      "t": "cotton balls that drift past on a fine day",
+      "g": "cu",
+      "e": {
+       "cb": "mixes-heap-and-tower",
+       "st": "names-not-firm",
+       "ci": "names-not-firm"
+      }
+     },
+     {
+      "t": "small heaps with flat bottoms, about noon in summer",
+      "g": "cu",
+      "e": {
+       "cb": "mixes-heap-and-tower",
+       "st": "names-not-firm",
+       "ci": "names-not-firm"
+      }
+     },
+     {
+      "t": "fair weather, and the sky is full of white sheep",
+      "g": "cu",
+      "e": {
+       "cb": "mixes-heap-and-tower",
+       "st": "names-not-firm",
+       "ci": "names-not-firm"
+      }
+     },
+     {
+      "t": "puffs that shrink and vanish toward evening",
+      "g": "cu",
+      "e": {
+       "cb": "mixes-heap-and-tower",
+       "st": "names-not-firm",
+       "ci": "names-not-firm"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "one gray blanket over the whole sky",
+      "g": "st",
+      "e": {
+       "cb": "goes-by-the-color",
+       "cu": "names-not-firm",
+       "ci": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "a low, flat sheet that hides the hilltops",
+      "g": "st",
+      "e": {
+       "cb": "goes-by-the-color",
+       "cu": "names-not-firm",
+       "ci": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "no edges, no shapes, just dull gray",
+      "g": "st",
+      "e": {
+       "cb": "goes-by-the-color",
+       "cu": "names-not-firm",
+       "ci": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "light drizzle from a smooth, low ceiling",
+      "g": "st",
+      "e": {
+       "cb": "every-cloud-rains",
+       "cu": "every-cloud-rains",
+       "ci": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "like fog, but lifted off the ground",
+      "g": "st",
+      "e": {
+       "cb": "goes-by-the-color",
+       "cu": "names-not-firm",
+       "ci": "mixes-the-layers"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "thin white streaks, like combed hair",
+      "g": "ci",
+      "e": {
+       "cb": "names-not-firm",
+       "cu": "names-not-firm",
+       "st": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "made of ice, far above the other clouds",
+      "g": "ci",
+      "e": {
+       "cb": "names-not-firm",
+       "cu": "names-not-firm",
+       "st": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "feathers so thin that blue sky shows through",
+      "g": "ci",
+      "e": {
+       "cb": "names-not-firm",
+       "cu": "names-not-firm",
+       "st": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "curled wisps, higher than most mountains",
+      "g": "ci",
+      "e": {
+       "cb": "names-not-firm",
+       "cu": "names-not-firm",
+       "st": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "fine threads that hint at a change of weather",
+      "g": "ci",
+      "e": {
+       "cb": "names-not-firm",
+       "cu": "names-not-firm",
+       "st": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "a giant tower, miles tall, with a dark base",
+      "g": "cb",
+      "e": {
+       "cu": "mixes-heap-and-tower",
+       "st": "goes-by-the-color",
+       "ci": "names-not-firm"
+      }
+     },
+     {
+      "t": "its top spreads out flat, like an anvil",
+      "g": "cb",
+      "e": {
+       "cu": "mixes-heap-and-tower",
+       "st": "names-not-firm",
+       "ci": "names-not-firm"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "lightning flashes inside it",
+      "g": "cb",
+      "e": {
+       "cu": "mixes-heap-and-tower",
+       "st": "goes-by-the-color",
+       "ci": "names-not-firm"
+      }
+     },
+     {
+      "t": "hail and a sudden heavy shower fall from it",
+      "g": "cb",
+      "e": {
+       "cu": "mixes-heap-and-tower",
+       "st": "names-not-firm",
+       "ci": "names-not-firm"
+      }
+     },
+     {
+      "t": "a heap that has grown taller and taller all afternoon",
+      "g": "cb",
+      "e": {
+       "cu": "mixes-heap-and-tower",
+       "st": "goes-by-the-color",
+       "ci": "names-not-firm"
+      },
+      "w": "r20"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "rain-or-no-rain",
+   "can": "rain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "cloud-why",
+    "items": [
+     {
+      "id": "dark",
+      "show": "You look up at a storm cloud from the ground. Its bottom is nearly black.",
+      "a": "It is thick, so little light gets through.",
+      "no": {
+       "It has soaked up a lot of dirt and smoke.": "cloud-is-a-thing",
+       "It is older than the white ones near it.": "goes-by-the-color"
+      }
+     },
+     {
+      "id": "up",
+      "show": "A cloud drop is far thinner than a hair. A raindrop holds about a million of them.",
+      "a": "Rising air easily holds up such tiny drops.",
+      "no": {
+       "It weighs nothing at all, like all of the air.": "cloud-is-a-thing",
+       "The cloud is a bag that keeps them in.": "cloud-is-a-thing"
+      }
+     },
+     {
+      "id": "fair",
+      "show": "Small white clouds came at noon. By evening they are gone, and no drop fell.",
+      "a": "Their drops turned back into gas.",
+      "no": {
+       "All of them rained behind the hills.": "every-cloud-rains",
+       "They sank slowly down to the ground.": "cloud-is-a-thing"
+      }
+     },
+     {
+      "id": "grow",
+      "show": "Inside a cloud, drops bump into one another and join.",
+      "a": "Some get heavy enough to fall.",
+      "no": {
+       "The cloud bursts like a balloon.": "cloud-is-a-thing",
+       "Dirt makes the cloud turn dark.": "goes-by-the-color"
+      }
+     },
+     {
+      "id": "mount",
+      "show": "Moist wind blows against a mountain and has to climb. A cloud forms near the top.",
+      "a": "Rising air cools, and drops form.",
+      "no": {
+       "The rock squeezes water out of the wind.": "cloud-is-a-thing",
+       "Clouds are pulled to high places.": "cloud-is-a-thing"
+      }
+     },
+     {
+      "id": "fog",
+      "show": "You walk to school through thick fog.",
+      "a": "A cloud that lies on the ground",
+      "no": {
+       "Smoke that sank in the night": "cloud-is-a-thing",
+       "Water gas that we can see": "cloud-is-a-thing"
+      }
+     },
+     {
+      "id": "hair",
+      "show": "In the morning you see thin, high streaks of cloud. The day is sunny.",
+      "a": "The weather may change soon.",
+      "no": {
+       "It will start to rain in a few minutes.": "every-cloud-rains",
+       "Fine days will last for a week.": "goes-by-the-color"
+      }
+     },
+     {
+      "id": "tower",
+      "show": "At the pool you see a white heap growing into a tall tower. Its base turns dark.",
+      "a": "Leave the water and go to a building.",
+      "no": {
+       "Swim on until the first drops fall.": "misses-the-danger",
+       "Wait under the tallest tree near by.": "misses-the-danger"
+      }
+     },
+     {
+      "id": "plane",
+      "show": "A plane flies through a cloud. You look out of the window.",
+      "a": "Gray mist all around",
+      "no": {
+       "Soft white lumps like cotton": "cloud-is-a-thing",
+       "A wall of falling water": "every-cloud-rains"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "drops-that-join",
+   "can": "drops",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tool": "a spray bottle set to a fine mist",
+      "how": "spray twice from two hand widths away"
+     },
+     {
+      "tool": "your fingertips",
+      "how": "dip them in water and flick fine drops onto the lid, again and again"
+     }
+    ]
+   },
+   "materials": "a smooth, see-through plastic lid or a plastic plate | {tool}, with plain water | a towel",
+   "setup": "tilt the lid a little over the towel | {how}: many tiny drops should sit still",
+   "ask": "ask before: what must happen before a drop runs down? | add a little more water at a time | usual result: small drops stay; when some touch, they join; a big one suddenly runs and picks up others on its way | ask: how is that like a cloud that begins to rain? | ask: what is different? | in a cloud the drops float in air, and nothing tilts",
+   "watch": [
+    {
+     "see": "says that joined drops are heavier and then run",
+     "means": "has the main idea of how rain starts",
+     "next": "ask: so why do most clouds not rain?"
+    },
+    {
+     "see": "says the lid was full",
+     "means": "close: it fits what you see here",
+     "next": "ask: is a cloud a container that can be full? or is it about the size of the drops?"
+    },
+    {
+     "see": "water runs at once",
+     "means": "too much water, or the lid is too steep",
+     "next": "wipe it dry, hold it flatter, use finer drops"
+    }
+   ],
+   "safety": "plain water only, not a bottle that held a cleaner | not into faces | wipe the wet floor"
+  },
+  {
+   "id": "cloud-diary",
+   "can": "diary",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "when": "in the morning",
+      "then": "in the evening"
+     },
+     {
+      "when": "after school",
+      "then": "before bed"
+     }
+    ]
+   },
+   "materials": "paper and pencil | the four cloud names from the lesson, with a small sketch of each",
+   "setup": "stand in the shade of a building, or look out of a window, with your back to the sun",
+   "ask": "for five days, {when}: draw the clouds you see and write a name, or a question mark | write a guess: dry or rain by the time you look again | {then}: write what really came | on day five ask: which clouds were a good hint? which fooled us? | two or three kinds at once are common; a sky without clouds goes in the diary too",
+   "watch": [
+    {
+     "see": "uses shape and height, not only color",
+     "means": "looks as weather watchers do",
+     "next": "ask: which cloud would make you leave the pool?"
+    },
+    {
+     "see": "writes rain for every gray sky",
+     "means": "a common guess",
+     "next": "count at the end: how many gray skies stayed dry?"
+    },
+    {
+     "see": "no cloud fits the four names",
+     "means": "quite right: there are many more kinds",
+     "next": "write what it looks like; altocumulus, for example, is a high flock of small puffs"
+    }
+   ],
+   "safety": "never look at the sun, also not through cloud or sunglasses | thunder or lightning: go in at once, into a building or a closed car with a metal roof, and wait until 30 minutes after the last thunder; never under a tree; indoors stay away from windows, doors, taps, bath and plugged-in things | window: closed or guarded, no climbing"
+  },
+  {
+   "id": "why-is-it-dark",
+   "can": "dark",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "stuff": "white paper towels",
+      "n": "one, then three, then eight"
+     },
+     {
+      "stuff": "sheets of white paper",
+      "n": "one, then two, then five"
+     }
+    ]
+   },
+   "materials": "{stuff} | a flashlight | a dim room",
+   "setup": "hold one layer flat between you, a little above eye height; you shine the light on it from above, child looks from below",
+   "ask": "say: the light is the sun, this is a cloud | ask before: what will you see from below when the cloud gets thicker? | use {n} layers | result: it looks darker each time | then look at it from above: still white | ask: did it get dirty? so why is a storm cloud dark below? | ask: what would a pilot see from above?",
+   "watch": [
+    {
+     "see": "says that less light gets through",
+     "means": "has the reason",
+     "next": "ask: is a dark cloud always a rain cloud? (no, but a thick one has more water in it)"
+    },
+    {
+     "see": "says it is because of the shadow",
+     "means": "that is a good way to say it",
+     "next": "ask: whose shadow is it? (the cloud's own upper part)"
+    },
+    {
+     "see": "sees no difference",
+     "means": "the room is too bright, or the light too strong",
+     "next": "make it darker, or add layers"
+    }
+   ],
+   "safety": "flashlight never into eyes: hold the paper between the light and the face | clear floor in a dim room | no hot lamp near paper"
+  }
+ ],
+ "left_out": {
+  "a cloud from breath on a mirror": "covered by sunny-and-cloudy-days",
+  "evaporation, condensation, precipitation as words": "covered by water-cycle-basics",
+  "cloud in a jar with hot water and hairspray": "hot water scalds, hairspray burns easily and is bad to breathe"
+ },
+ "sources": [
+  "https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/types-of-clouds",
+  "https://www.weather.gov/safety/lightning-safety-overview",
+  "https://www.weather.gov/media/owlie/cloud_chart.pdf (summary only)",
+  "https://geo.libretexts.org/Bookshelves/Meteorology_and_Climate_Science/Atmospheric_Processes_and_Phenomena/07%3A_Precipitation_Processes/7.01%3A_Introduction"
+ ]
+}

@@ -1,0 +1,606 @@
+{
+ "topic": "magnetic-attraction-and-repulsion",
+ "understand": {
+  "near": "pull and push both grow quickly as the gap gets smaller, and fade quickly as it grows",
+  "both": "both things pull on each other, equally hard, also a big magnet and a small one, or a magnet and a clip",
+  "through": "what lies in the gap matters little if it is not iron or steel: paper, wood, glass, water, aluminum; it is the size of the gap that counts",
+  "iron": "a sheet of iron or steel in the gap takes up much of the pull",
+  "push": "like poles push apart; let go, and the free one turns round and snaps on",
+  "one": "pull and push are two sides of one force",
+  "iron_only_pulled": "plain iron is pulled by both poles and never pushed"
+ },
+ "can": {
+  "change": {
+   "claim": "recognize",
+   "does": "says whether the force grows, shrinks or stays"
+  },
+  "think": {
+   "claim": "explain",
+   "does": "explains gaps, sheets and equal pulls"
+  },
+  "gap": {
+   "claim": "explain",
+   "does": "measures how far the pull reaches"
+  },
+  "between": {
+   "claim": "explain",
+   "does": "tests what lies in the gap, in a fair way"
+  },
+  "build": {
+   "claim": "transfer",
+   "does": "uses pull or push to do a job"
+  }
+ },
+ "errors": {
+  "distance-does-not-count": {
+   "looks": "misses that the gap makes the force weaker or stronger",
+   "suggests": "the magnet itself stays the same",
+   "next": "feel it: bring them near and take them away"
+  },
+  "thinks-things-block-it": {
+   "looks": "says paper, wood, glass or water stops the force",
+   "suggests": "most pushes are stopped by a wall",
+   "next": "put a sheet of paper between and test"
+  },
+  "steel-is-like-paper": {
+   "looks": "misses that iron and steel in the gap take up much of the pull",
+   "suggests": "has learned: it goes through everything",
+   "next": "try a steel lid between, then a plastic one"
+  },
+  "push-gets-weaker-near": {
+   "looks": "says like poles push less when closer, or begin to pull",
+   "suggests": "near means pull in many minds",
+   "next": "press them together slowly: what does your hand say?"
+  },
+  "big-pulls-more": {
+   "looks": "says only the magnet pulls, or the stronger one pulls harder",
+   "suggests": "it is the clip that we see move",
+   "next": "hold the clip still and let the magnet hang free"
+  },
+  "pull-and-push-two-things": {
+   "looks": "takes pull and push for two different forces",
+   "suggests": "they feel so different",
+   "next": "turn one magnet round: what else did you change?"
+  },
+  "iron-can-be-pushed": {
+   "looks": "says plain iron can be pushed away",
+   "suggests": "magnets can, and they look alike",
+   "next": "try both ends of the magnet on a paper clip"
+  },
+  "needs-air": {
+   "looks": "says it needs air",
+   "suggests": "many things we know travel in air",
+   "next": "ask: does it work under water?"
+  },
+  "more-magnet-does-not-count": {
+   "looks": "misses that a stronger or a longer magnet pulls harder",
+   "suggests": "looks only at the gap, or thinks all magnets are alike",
+   "next": "lift clips with one magnet, then with two stacked: how many each time?"
+  }
+ },
+ "lines": {
+  "mag": "two magnets, or a magnet and a steel clip, with a small gap between them. what happens to the force?",
+  "mag.s": "the gap is smaller now, or there is more magnet",
+  "mag.w": "the gap is bigger now, or iron takes up some of the pull",
+  "mag.e": "the gap is as wide as before, and there is no iron in it",
+  "mag.stack": "two magnets that hold each other work together like one longer magnet",
+  "mag.plate": "steel is pulled itself and takes up much of the force, so less gets through",
+  "mag.both": "north faces south as before, or like faces like as before; only the names have changed places",
+  "mg.equal": "which one is pulled harder?",
+  "mg.equal.why": "every pull goes both ways, equally hard; the small one only moves more easily",
+  "mg.clip": "what does the magnet do?",
+  "mg.clip.why": "the clip pulls the magnet just as hard as the magnet pulls the clip",
+  "mg.half": "what does your hand feel?",
+  "mg.half.why": "the force grows quickly when the gap shrinks",
+  "mg.free": "what will it most likely do?",
+  "mg.free.why": "pushed away at one end, it turns until its south pole faces the north pole",
+  "mg.ring": "what holds it up?",
+  "mg.ring.why": "the push up balances the weight of the upper ring; the pencil keeps it from flipping",
+  "mg.moon": "would two magnets work there?",
+  "mg.moon.why": "the force needs nothing in the gap",
+  "mg.lid": "why?",
+  "mg.lid.why": "the pull goes into the steel; aluminum of that thickness would let it through",
+  "mg.nail": "what is true?",
+  "mg.nail.why": "both poles pull plain iron; only another magnet can be pushed away",
+  "mg.far": "what happens?",
+  "mg.far.why": "the pull fades so quickly that nothing you can feel is left",
+  "mg.one-force": "what do you feel now?",
+  "mg.one-force.why": "the same force, now the other way: what counts is which poles face each other",
+  "mg.chain": "what will the second clip most likely do?",
+  "mg.chain.why": "near the magnet the first clip acts as a magnet; away from it, that is nearly all gone",
+  "mg.train": "what must the magnets balance?",
+  "mg.train.why": "the train weighs as much as ever; the magnets hold it up",
+  "mag.air": "the force needs no air; the gap is as wide as before"
+ },
+ "tasks": [
+  {
+   "id": "stronger-weaker-the-same",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "mag",
+    "groups": {
+     "s": "it gets stronger",
+     "w": "it gets weaker",
+     "e": "it stays about the same"
+    },
+    "items": [
+     {
+      "t": "You halve the gap",
+      "g": "s",
+      "e": {
+       "w": "distance-does-not-count",
+       "e": "distance-does-not-count"
+      }
+     },
+     {
+      "t": "You swap both for stronger magnets, at the same distance",
+      "g": "s",
+      "e": {
+       "w": "more-magnet-does-not-count",
+       "e": "more-magnet-does-not-count"
+      }
+     },
+     {
+      "t": "You press two north poles closer together",
+      "g": "s",
+      "e": {
+       "w": "push-gets-weaker-near",
+       "e": "push-gets-weaker-near"
+      }
+     },
+     {
+      "t": "You take 10 of 20 cards out of the gap, and they close up",
+      "g": "s",
+      "e": {
+       "w": "distance-does-not-count",
+       "e": "distance-does-not-count"
+      }
+     },
+     {
+      "t": "You stack a second equal magnet on the first one, so that they hold each other",
+      "g": "s",
+      "e": {
+       "w": "more-magnet-does-not-count",
+       "e": "more-magnet-does-not-count"
+      },
+      "w": "stack"
+     },
+     {
+      "t": "The clip slides toward the magnet",
+      "g": "s",
+      "e": {
+       "w": "distance-does-not-count",
+       "e": "distance-does-not-count"
+      }
+     },
+     {
+      "t": "Two south poles are pushed nearer to each other",
+      "g": "s",
+      "e": {
+       "w": "push-gets-weaker-near",
+       "e": "push-gets-weaker-near"
+      }
+     },
+     {
+      "t": "You move them farther apart",
+      "g": "w",
+      "e": {
+       "s": "distance-does-not-count",
+       "e": "distance-does-not-count"
+      }
+     },
+     {
+      "t": "You make the stack of cards between them twice as thick",
+      "g": "w",
+      "e": {
+       "s": "distance-does-not-count",
+       "e": "distance-does-not-count"
+      }
+     },
+     {
+      "t": "Two north poles slip away from each other",
+      "g": "w",
+      "e": {
+       "s": "push-gets-weaker-near",
+       "e": "push-gets-weaker-near"
+      }
+     },
+     {
+      "t": "A thick steel plate stands in the gap, at the same distance",
+      "g": "w",
+      "e": {
+       "s": "steel-is-like-paper",
+       "e": "steel-is-like-paper"
+      },
+      "w": "plate"
+     },
+     {
+      "t": "A steel lid is held in the gap, at the same distance",
+      "g": "w",
+      "e": {
+       "s": "steel-is-like-paper",
+       "e": "steel-is-like-paper"
+      },
+      "w": "plate"
+     },
+     {
+      "t": "You add a thick book, so that the gap is wider",
+      "g": "w",
+      "e": {
+       "s": "distance-does-not-count",
+       "e": "distance-does-not-count"
+      }
+     },
+     {
+      "t": "The clip is lifted higher above the magnet",
+      "g": "w",
+      "e": {
+       "s": "distance-does-not-count",
+       "e": "distance-does-not-count"
+      }
+     },
+     {
+      "t": "A sheet of paper hangs in the gap, at the same distance",
+      "g": "e",
+      "e": {
+       "s": "thinks-things-block-it",
+       "w": "thinks-things-block-it"
+      }
+     },
+     {
+      "t": "You fill the gap with water, at the same distance",
+      "g": "e",
+      "e": {
+       "s": "thinks-things-block-it",
+       "w": "thinks-things-block-it"
+      }
+     },
+     {
+      "t": "A thin wooden board stands in the gap, at the same distance",
+      "g": "e",
+      "e": {
+       "s": "thinks-things-block-it",
+       "w": "thinks-things-block-it"
+      }
+     },
+     {
+      "t": "A sheet of aluminum foil goes into the gap, at the same distance",
+      "g": "e",
+      "e": {
+       "s": "thinks-things-block-it",
+       "w": "thinks-things-block-it"
+      }
+     },
+     {
+      "t": "A glass plate stands in the gap, at the same distance",
+      "g": "e",
+      "e": {
+       "s": "thinks-things-block-it",
+       "w": "thinks-things-block-it"
+      }
+     },
+     {
+      "t": "You pump all the air out of the gap",
+      "g": "e",
+      "e": {
+       "s": "needs-air",
+       "w": "needs-air"
+      },
+      "w": "air"
+     },
+     {
+      "t": "You turn BOTH magnets round, at the same distance",
+      "g": "e",
+      "e": {
+       "s": "pull-and-push-two-things",
+       "w": "pull-and-push-two-things"
+      },
+      "w": "both"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "gaps-and-equal-pulls",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "mg",
+    "items": [
+     {
+      "id": "equal",
+      "show": "A big strong magnet and a small weak magnet pull each other.",
+      "a": "Both are pulled equally hard.",
+      "no": {
+       "The small one, by the big one": "big-pulls-more",
+       "The big one, since it is stronger": "big-pulls-more"
+      }
+     },
+     {
+      "id": "clip",
+      "show": "You hold a steel clip firmly. A magnet hangs on a string beside it.",
+      "a": "It swings toward the clip.",
+      "no": {
+       "Nothing, as only magnets pull.": "big-pulls-more",
+       "It swings away from the clip.": "iron-can-be-pushed"
+      }
+     },
+     {
+      "id": "half",
+      "show": "You push two north poles together. The gap is now half as wide.",
+      "a": "A much stronger push",
+      "no": {
+       "A weaker push": "push-gets-weaker-near",
+       "The same push as before": "distance-does-not-count"
+      }
+     },
+     {
+      "id": "free",
+      "show": "You hold two north poles face to face. Then you let go of one of the magnets.",
+      "a": "Flip round and snap on",
+      "no": {
+       "Come closer without turning": "push-gets-weaker-near",
+       "Turn into a south pole": "pull-and-push-two-things"
+      }
+     },
+     {
+      "id": "ring",
+      "show": "Two ring magnets sit on an upright pencil. The upper one floats above the lower one.",
+      "a": "Like poles that push each other apart",
+      "no": {
+       "Air that is trapped between them": "needs-air",
+       "A pull from the lower ring": "pull-and-push-two-things"
+      }
+     },
+     {
+      "id": "moon",
+      "show": "There is no air on the Moon.",
+      "a": "Yes, just as well.",
+      "no": {
+       "No, they need air between them.": "needs-air",
+       "Only the pull would work, not the push.": "pull-and-push-two-things"
+      }
+     },
+     {
+      "id": "lid",
+      "show": "A magnet lifts a clip through a plastic lid. Through a steel lid, equally thick, it hardly lifts it.",
+      "a": "The steel takes up much of the pull.",
+      "no": {
+       "Steel is heavier than plastic.": "steel-is-like-paper",
+       "Nothing gets through any metal.": "thinks-things-block-it"
+      }
+     },
+     {
+      "id": "nail",
+      "show": "A friend says: one end of my magnet pulls plain iron, and the other end pushes plain iron away.",
+      "a": "Both ends pull plain iron.",
+      "no": {
+       "One end pulls it, the other pushes it.": "iron-can-be-pushed",
+       "Only the north end does anything to it.": "iron-can-be-pushed"
+      }
+     },
+     {
+      "id": "far",
+      "show": "A magnet lifts a clip from 1 inch away. You try it from 10 inches away.",
+      "a": "You notice nothing.",
+      "no": {
+       "The clip comes up, only more slowly.": "distance-does-not-count",
+       "The clip is pushed away.": "iron-can-be-pushed"
+      }
+     },
+     {
+      "id": "one-force",
+      "show": "You feel a pull between two magnets. You turn one of them round.",
+      "a": "A push of about the same size",
+      "no": {
+       "A pull in the other direction": "pull-and-push-two-things",
+       "Nothing, as the force is switched off": "pull-and-push-two-things"
+      }
+     },
+     {
+      "id": "chain",
+      "show": "A clip hangs on a magnet. A second clip hangs on the first one. You pull the magnet off the first clip.",
+      "a": "It soon drops off.",
+      "no": {
+       "It flies after the magnet, however far away.": "distance-does-not-count",
+       "It is pushed away hard.": "iron-can-be-pushed"
+      }
+     },
+     {
+      "id": "train",
+      "show": "Some trains float above the track, held by magnets.",
+      "a": "The weight of the train",
+      "no": {
+       "The air under the train": "needs-air",
+       "Nothing, as magnets take weight away": "big-pulls-more"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "the-jumping-clip",
+   "can": "gap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "extra": "a second magnet of the same kind",
+      "start": "one magnet at the far end",
+      "q": "from how far will it jump with two magnets stacked?",
+      "r": "from farther away, though not twice as far"
+     },
+     {
+      "extra": "nothing more",
+      "start": "the magnet with one end or face toward the clip",
+      "q": "what if another side of the magnet faces the clip?",
+      "r": "depends on where the poles are: at a pole it jumps from farther away"
+     },
+     {
+      "extra": "a sheet of sandpaper or a cloth",
+      "start": "clip on the bare table first",
+      "q": "and if the clip lies on the rough stuff?",
+      "r": "the magnet must come closer: more friction holds the clip"
+     }
+    ]
+   },
+   "materials": "a magnet in one piece, too big to swallow, not a thin bendy one from the refrigerator | one steel paper clip | a wooden or plastic ruler, not a steel one | paper and pencil | {extra}",
+   "setup": "ruler flat on a table that is not steel, clip at the 0 mark | {start}",
+   "ask": "say: slide the magnet slowly along the ruler toward the clip. stop when the clip jumps | write down the distance; five goes | ask before: {q} | try it | usual result: {r} | ask: what does the jump tell you? | answer: there the pull has grown stronger than the friction that holds the clip",
+   "watch": [
+    {
+     "see": "says the pull was there before, only too weak to move the clip",
+     "means": "sees a force that fades and does not just end",
+     "next": "ask: how could we notice a weaker pull? | hang the clip on a thread"
+    },
+    {
+     "see": "says the magnet has a fixed edge where it begins",
+     "means": "looks like it: a sudden jump",
+     "next": "put the clip on smoother paper: does it jump from farther away?"
+    },
+    {
+     "see": "distances differ a little",
+     "means": "normal: speed, angle and friction change",
+     "next": "use the middle one"
+    },
+    {
+     "see": "the clip follows the magnet about",
+     "means": "it has become a weak magnet itself, or the table is smooth",
+     "next": "use a fresh clip"
+    }
+   ],
+   "safety": "small magnets are dangerous when swallowed: two or more can pull together through the gut and tear it | use only magnets too big to swallow, in one piece, with nothing that can come loose; never magnet balls or a magnet out of a broken toy | count them before and after, then put them out of reach | swallowed, or maybe swallowed, even one: emergency room at once, do not wait for signs; say there that it may be a magnet; nothing to eat or drink, do not make child vomit; Poison Help 1-800-222-1222; 911 if child has trouble breathing | keep magnets away from a pacemaker or other medical device, and from bank cards | keep the magnet off phones, screens and watches | steel paper clips: choking risk for a child under 3 or one who mouths things | two magnets snap together fast: fingers from between them"
+  },
+  {
+   "id": "what-gets-in-the-way",
+   "can": "between",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "a sheet of paper, a plastic ruler, a flat steel spatula or ruler that the magnet sticks to",
+      "r": "paper and plastic change nothing; the steel makes the clip drop, or jumps to the magnet itself"
+     },
+     {
+      "things": "a piece of cloth, a piece of aluminum foil, the handle of a steel spoon",
+      "r": "cloth and foil change nothing; most steel spoons are pulled themselves or make the clip drop; some stainless spoons do nothing"
+     },
+     {
+      "things": "a playing card, a wooden craft stick, a steel table knife with a round end",
+      "r": "card and craft stick change nothing; most steel knives make the clip drop"
+     }
+    ]
+   },
+   "materials": "a magnet in one piece, too big to swallow, not a thin bendy one from the refrigerator | a steel paper clip on a thread, taped to the table | {things} | a stack of cards or a box to rest the magnet on",
+   "setup": "you set it up: magnet taped to the edge of a box so that it sticks out a little, clip floating below or beside it on its tight thread, not touching, a gap about as wide as a pencil is thick; if the clip will not stay up, make it smaller or stack two magnets",
+   "ask": "say: the clip hangs in the air. what holds it? | ask before: which of these will make it fall when it goes into the gap, without touching? {things} | try each | usual result: {r} | ask: so what matters more: what is in the gap, or how wide it is? how could we test the width?",
+   "watch": [
+    {
+     "see": "keeps the gap the same for each thing",
+     "means": "a fair test",
+     "next": "ask: why does that matter?"
+    },
+    {
+     "see": "says thick things block it",
+     "means": "it is often the wider gap that does it",
+     "next": "make the gap that wide with nothing in it: what happens?"
+    },
+    {
+     "see": "says all metals block it",
+     "means": "one of two did",
+     "next": "ask: what is each one made of? test it with the magnet"
+    },
+    {
+     "see": "the clip drops when bumped",
+     "means": "the thing touched it",
+     "next": "make the gap a bit wider and go in slowly"
+    }
+   ],
+   "safety": "small magnets are dangerous when swallowed: two or more can pull together through the gut and tear it | use only magnets too big to swallow, in one piece, with nothing that can come loose; never magnet balls or a magnet out of a broken toy | count them before and after, then put them out of reach | swallowed, or maybe swallowed, even one: emergency room at once, do not wait for signs; say there that it may be a magnet; nothing to eat or drink, do not make child vomit; Poison Help 1-800-222-1222; 911 if child has trouble breathing | keep magnets away from a pacemaker or other medical device, and from bank cards | keep the magnet off phones, screens and watches | steel paper clips: choking risk for a child under 3 or one who mouths things | thread never around a neck; cut and put away after | no glass, no sharp metal edges; hold steel things firmly, the magnet pulls them: keep fingers from between"
+  },
+  {
+   "id": "a-job-for-a-magnet",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "get a steel clip out of a cup of water",
+      "rule": "nothing gets wet but the clip",
+      "idea": "slide the magnet up along the outside of the cup and over the rim"
+     },
+     {
+      "job": "drive a paper car along a road drawn on cardboard",
+      "rule": "your hand stays under the cardboard",
+      "idea": "tape a clip under the paper car and move the magnet below"
+     },
+     {
+      "job": "make a figure dance on a box lid",
+      "rule": "nobody touches it from above",
+      "idea": "a paper figure with a clip as its foot; the magnet moves inside the box"
+     },
+     {
+      "job": "push one magnet along the table with another one",
+      "rule": "the two never touch",
+      "idea": "like poles face each other; keep the front one flat between two rulers so that it cannot flip"
+     }
+    ]
+   },
+   "materials": "a magnet in one piece, too big to swallow, not a thin bendy one from the refrigerator, or two of them | steel paper clips | cardboard, paper, tape, a plastic cup of water",
+   "setup": "the job: {job}",
+   "ask": "say: the rule: {rule} | child plans first, then builds | one way: {idea} | ask: is it a pull or a push that does it? what would happen with a wider gap?",
+   "watch": [
+    {
+     "see": "plans the gap: near enough to pull, not so near that it sticks",
+     "means": "uses what distance does",
+     "next": "ask: how thick could the cardboard be?"
+    },
+    {
+     "see": "tries plastic or aluminum things",
+     "means": "thinks a magnet moves everything",
+     "next": "ask: what could you fix to it so that it is pulled? | a steel clip"
+    },
+    {
+     "see": "moves the magnet too fast",
+     "means": "the pull is too weak to drag it along",
+     "next": "slower, or a thinner sheet"
+    }
+   ],
+   "safety": "small magnets are dangerous when swallowed: two or more can pull together through the gut and tear it | use only magnets too big to swallow, in one piece, with nothing that can come loose; never magnet balls or a magnet out of a broken toy | count them before and after, then put them out of reach | swallowed, or maybe swallowed, even one: emergency room at once, do not wait for signs; say there that it may be a magnet; nothing to eat or drink, do not make child vomit; Poison Help 1-800-222-1222; 911 if child has trouble breathing | keep magnets away from a pacemaker or other medical device, and from bank cards | keep the magnet off phones, screens and watches | steel paper clips: choking risk for a child under 3 or one who mouths things | plastic cup, not glass; wipe up spilled water | two magnets snap together fast: keep fingers from between them"
+  }
+ ],
+ "left_out": {
+  "which things are magnetic and the rule for poles": "magnets-and-magnetic-poles does it, with a drawn game"
+ },
+ "sources": [
+  "https://www.nsta.org/early-years-exploring-magnetism",
+  "https://www.education.vic.gov.au/school/teachers/teachingresources/discipline/science/continuum/Pages/magnetism.aspx (summary only)",
+  "https://www.nsta.org/sites/default/files/journal-articles/S%2BC_JulyAug_2022/teaching_teachers_tables.pdf (summary only)"
+ ]
+}

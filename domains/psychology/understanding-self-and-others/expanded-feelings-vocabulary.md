@@ -29,10 +29,22 @@ status: draft
 # Expanding Your Feelings Vocabulary
 
 ## Core Idea
-As you grow, you discover that feelings are more complicated than just happy, sad, angry, or scared. You might feel nostalgic, overwhelmed, content, resentful, hopeful, or bittersweet. Having more words for your feelings helps you understand yourself better and communicate more clearly with others. A richer feelings vocabulary is like having a bigger box of crayons — you can describe your inner world with more precision.
+As you grow, you discover that feelings are more complicated than just happy, sad, angry, or scared. You might feel nostalgic, overwhelmed, content, resentful, hopeful, or bittersweet. Having more words for your feelings can help you say what you need. It is not a must. A drawing, or saying that you do not know yet, is fine too. A richer feelings vocabulary is like having a bigger box of crayons — you can describe your inner world with more precision.
 
 ## How It's Best Learned
-Create a class feelings word wall that grows over time, adding new emotion words as they come up in reading or life. Play a feelings charades game using more nuanced emotions. When children say 'I feel bad,' gently explore: 'Bad how? Frustrated? Disappointed? Embarrassed? Left out?' to help them find the more specific word.
+Begin with stories. Someone says, "I feel bad." Ask, "Bad how?" Find two closer words together, and say what in the story makes each one fit.
+
+With your child's own feelings, offer words and never correct the word your child chose. You might ask, "Is it more like disappointed, or more like left out, or something else?"
+
+Next, put words in order of strength, such as a bit annoyed, angry, furious.
+
+Then use a new word in a small story of three sentences. Others guess the word.
+
+Collect words on a sheet at home, also from other languages your family speaks. Two words at once are fine, such as proud and nervous.
+
+Do not ask your child to act out feelings for others to read from the face. People show the same feeling in different ways.
+
+If your child is stuck, offer two words and a third choice, "not sure." Or leave it and come back later.
 
 ## Common Misconceptions
 - Thinking that complicated emotions are less real than basic ones; nuanced feelings are just as valid as simple ones.
@@ -44,40 +56,63 @@ Create a class feelings word wall that grows over time, adding new emotion words
 ```yaml
 - question: "Why is it helpful to have many words for feelings?"
   type: multiple-choice
-  options: ["Because using fancy words makes you sound smart", "Because it helps you understand exactly what you are feeling and express it to others", "Because feelings are not important", "Because you need to hide your real feelings"]
+  options: ["Because using fancy words makes you sound smart", "Because it can help you say what you need", "Because feelings are not important", "Because you need to hide your real feelings"]
   answer: 1
-  explanation: "Having more words for feelings helps you be more specific and honest. Saying 'I feel disappointed' is clearer than just saying 'I feel bad.' The clearer you are, the better people can understand and help you."
+  explanation: "Having more words for feelings helps you be more specific and honest. Saying 'I feel disappointed' is clearer than just saying 'I feel bad.' That can help others see what you need. A drawing, or 'I do not know yet', is fine too."
 
 - question: "Jealous and envious mean exactly the same thing."
   type: true-false
   answer: false
-  explanation: "Jealous means you are afraid of losing something or someone you care about. Envious means you wish you had something someone else has. They are similar but different feelings."
+  explanation: "Envious is used for wishing you had what someone else has. Jealous is used for that too, and also for the fear of losing the love or time of someone to another person. So the two words overlap and are not quite the same. If someone says jealous for both, that is not a mistake."
 
 - question: "If you feel ashamed, it is the same as feeling embarrassed."
   type: true-false
   answer: false
-  explanation: "Embarrassment is feeling self-conscious in front of others right now. Shame is a deeper feeling that something is wrong with you as a person. Embarrassment passes quickly, but shame can stick around longer."
+  explanation: "Embarrassed means you feel awkward because others saw something. Ashamed means you feel bad about yourself as a person. The feeling of shame is real, and it does not mean that something is wrong with you. Shame that stays is a good reason to tell someone you trust."
 
 - question: "Which of these words describes feeling frustrated?"
   type: multiple-choice
-  options: ["Feeling happy and excited", "Feeling annoyed, stuck, or unable to do something you want to do", "Feeling angry at all times", "Feeling sleepy"]
+  options: ["Feeling happy and excited", "Feeling stuck and annoyed", "Feeling angry at all times", "Feeling sleepy"]
   answer: 1
-  explanation: "Frustration is that annoying feeling when you are trying hard but cannot do something or things are not going the way you want. It often comes before anger if you do not do something about it."
+  explanation: "Frustration is that annoying feeling when you are trying hard but cannot do something or things are not going the way you want. It can grow into anger, and it does not have to."
 
 - question: "Name three different feelings and describe when you might feel each one."
   type: short-answer
   answer: "Proud: when I finish my homework well. Nervous: before a spelling test. Grateful: when someone helps me."
-  explanation: "A good answer shows understanding of at least three distinct feeling words and demonstrates awareness of situations that trigger each one. This shows growing emotional vocabulary and self-awareness."
+  explanation: "Any three words that fit their story are fine, also words from another language. It need not be about you. You can take someone from a book."
 ```
 
 ## Explainer
 
 Your feelings are like a rainbow — there are so many colors and shades, not just red and blue. When you have more **words for feelings**, you can understand yourself better and help other people understand you too. Instead of just saying 'I feel bad,' you can say 'I feel disappointed' or 'I feel frustrated' or 'I feel left out' — and each of these is different.
 
-Having a rich **feelings vocabulary** helps in many ways. First, it helps you understand what is actually going on inside you. If you notice you are feeling **envious** (wishing you had what someone else has) rather than **jealous** (afraid of losing someone), you might handle the feeling differently. If you recognize you are **frustrated** (stuck and annoyed) rather than angry, you might try a different solution.
+Here are some words and what they can mean:
 
-Second, it helps other people understand and help you. When you tell your teacher 'I am confused,' they can re-explain. When you tell your parent 'I feel anxious about the doctor's appointment,' they might calm your fears instead of thinking you just do not want to go. **Clear communication about feelings** makes relationships stronger.
+- **disappointed**: you hoped for something, and it did not happen
+- **frustrated**: something keeps getting in the way
+- **relieved**: a worry is over
+- **grateful**: somebody helped you, and you are glad they did
+- **guilty**: you think you did something wrong
+- **embarrassed**: you slipped up while people were watching
+- **homesick**: you are away and long for home
+- **nostalgic**: fond and a bit sad about long ago
+- **overwhelmed**: too much at once
+- **hopeful**: you think something good may still happen
+- **content**: all is well
+- **proud**: you did something hard, and you are pleased with yourself
 
-Third, having more feeling words helps you feel less alone. You realize that **embarrassment, disappointment, and frustration** are things everyone experiences. Other kids feel these things too. You are not weird or broken for feeling them; you are human.
+Some words are stronger than others:
 
-As you grow and experience more, your feeling vocabulary will keep expanding. You might discover that you can feel **proud and nervous at the same time**, or **grateful and sad together**. These mixed feelings are completely normal and show that emotions are complex and beautiful. The more words you collect for your feelings, the better you understand yourself — and that is one of the most important skills you can develop.
+- a bit annoyed, angry, furious
+- a bit uneasy, scared, terrified
+- a bit down, very sad, heartbroken
+- a bit pleased, very happy, overjoyed
+- a little surprised, very surprised, thunderstruck (so surprised that you can hardly speak)
+
+Closer words help you see what is going on inside you. You might want what someone has, or you might fear losing someone. Both are often called **jealous**, and they need different things. The first may need something to work toward or to let go. The second may need time with that person. Being **frustrated** (stuck and annoyed) may need another way of doing something. Being angry about something unfair may need words.
+
+Second, it helps other people understand and help you. When you tell your teacher 'I am confused,' they can re-explain. When you tell your parent 'I feel anxious about the doctor's appointment,' they might calm your fears instead of thinking you just do not want to go. A word is one way to **tell others what you need**. Pointing, drawing or writing can do it too.
+
+Third, having more feeling words can help you feel less alone. Many people know **embarrassment, disappointment, and frustration**, and not everybody feels them in the same way. You are not weird or broken if you feel them, and not if you do not.
+
+As you grow and experience more, you may collect more words. You might discover that you can feel **proud and nervous at the same time**, or **grateful and sad together**. These mixed feelings are normal. More words can be handy. Some people find it hard to name feelings, and that is all right.

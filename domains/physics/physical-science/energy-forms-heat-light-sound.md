@@ -19,10 +19,19 @@ status: validated
 # Forms of Energy: Heat, Light, and Sound
 
 ## Core Idea
-Energy comes in many forms. Heat energy makes things warm — you feel it from the Sun, a campfire, or a heater. Light energy lets you see — it travels from sources like the Sun, light bulbs, and screens to your eyes. Sound energy is created by vibrations and travels through air to your ears. These forms of energy are all around you, and they can change from one form into another.
+Energy is what makes things happen. It can make something move, glow, get warm or make a noise. You can notice three forms of it yourself. Your eyes pick up light, your ears pick up sound and your skin feels warmth. Sound begins with a shaking, called a **vibration**, which travels through air, water or solid things to your ear. One form of energy can change into another, and this happens around you all day long. Energy is never used up. It changes its form and spreads out.
 
 ## How It's Best Learned
-Feel the warmth of a light bulb (heat and light from the same source). Pluck a rubber band and listen (vibration makes sound). Use a flashlight to explore how light travels in straight lines. Discuss how a drum makes sound you can hear and feel.
+1. Look around one room. Name what you notice as light, sound and warmth, and say where each comes from.
+2. Rub your palms together fast. Motion turns into warmth. A minute later the warmth has spread.
+3. Hum with two fingers on your throat. Something shakes.
+4. Lay black paper and white paper side by side in the sunshine for 20 minutes. Feel both. Black takes in more light and gets warmer.
+5. Put a phone with light and quiet music at the bottom of a box. Cover it with cardboard, clear plastic or a blanket. Bet first: which gets through, light or sound?
+6. Mend an everyday sentence. "Close the door, you are letting the cold in" becomes "Warm air goes out and cooler air comes in, so the room loses warmth."
+
+If you are stuck, ask two things: what went in, and what came out?
+
+Never touch a light bulb, heater, stove or fire to feel the warmth, and never hold your hand near one. Never look at the sun, not even for a moment and not with sunglasses: it can burn the eye for good, and it does not hurt while it happens. Never send sunlight from a mirror or shiny thing into eyes. Keep a rubber band away from faces. Never play music loud close to an ear. No light into eyes: look into the box from the side. Cover the phone for only a few minutes, since it gets warm.
 
 ## Common Misconceptions
 - Heat and temperature are the same thing. (Temperature measures how hot something is; heat is the energy that flows between objects at different temperatures.)
@@ -33,11 +42,11 @@ Feel the warmth of a light bulb (heat and light from the same source). Pluck a r
 ## Questions
 
 ```yaml
-- question: "What form of energy do you feel when you hold your hands near a campfire?"
+- question: "What form of energy do you feel on your skin when you sit well back from a campfire with a grown-up?"
   type: multiple-choice
-  options: ["Sound energy", "Light energy", "Heat energy", "Kinetic energy"]
+  options: ["Sound energy", "Light energy", "Heat energy", "Energy of motion"]
   answer: 2
-  explanation: "The warmth you feel near a campfire is heat energy. The fire also produces light energy, but the warmth on your hands is heat."
+  explanation: "The warmth you feel from a campfire is heat energy. The fire also produces light energy, but the warmth on your skin is heat."
 
 - question: "Sound is produced by vibrations."
   type: true-false
@@ -51,10 +60,16 @@ Feel the warmth of a light bulb (heat and light from the same source). Pluck a r
 ```
 
 ## Explainer
-Energy does not come in just one flavor. It shows up in many different forms, and three of the most common are **heat**, **light**, and **sound**. You experience all three every single day, often without thinking about them.
+Warmth passes from something warmer to something cooler, never the other way by itself. Cocoa warms your fingers. Your hand melts the ice. Cold is not a stuff that comes in. It is what you feel when warmth leaves. A hat makes no warmth. It slows down the warmth that leaves you.
 
-**Heat energy** (also called thermal energy) is the energy of tiny particles vibrating inside a substance. The faster the particles move, the hotter the substance feels. When you warm your hands by a fire, heat energy travels from the hot flames to your cooler skin. Heat always flows from warmer objects to cooler ones. That is why a cup of hot chocolate slowly cools down — its heat is spreading out into the air around it.
+A tub of water and a cup of water can both be 30 degrees Celsius. The tub holds more warmth energy, since there is more water. Icy things have some warmth energy too.
 
-**Light energy** is what lets you see the world. Light travels in straight lines from a source — like the Sun, a lamp, or a candle — and bounces off objects into your eyes. Light is special because it can travel through empty space, which is how sunlight reaches Earth from millions of miles away. Different amounts of light energy produce different colors. White light is actually a mix of all visible colors, which you can see when a rainbow splits sunlight apart.
+Light lets you see. It crosses empty space, so it gets here from the Sun. Plants use it to make their food. A solar calculator runs on it, and it slowly fades cloth. Some light comes with hardly any warmth, like the light of a firefly, a glow stick or an LED.
 
-**Sound energy** starts with a vibration. When a guitar string vibrates, it pushes the air around it back and forth. These pushes travel through the air as waves until they reach your ears, where your brain interprets them as sound. Unlike light, sound cannot travel through empty space — it needs a medium like air, water, or solid material. That is why space is silent. Heat, light, and sound are constantly being produced and transformed around you, connecting to form the rich, sensory world you live in.
+Sound cannot cross empty space, so we hear nothing from the Sun. Bats find moths by the echo of their calls.
+
+Light is much faster than sound, so you see lightning first. Thunder takes about 5 seconds for a mile. When you hear thunder, go inside.
+
+Rubbing makes warmth. A TV turns electrical energy into light, sound and some warmth. A black shirt turns more light into warmth than a white one does.
+
+When a guitar string gets quiet, its energy is not lost. It is in the air and the walls as a little warmth.

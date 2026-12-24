@@ -1,0 +1,89 @@
+{
+ "topic": "measurement-comparison-weight",
+ "understand": {
+  "felt": "weight is felt, or shown by a balance | it cannot be seen",
+  "not-size": "a big thing can be light, a small thing can be heavy",
+  "three-words": "heavier, lighter, about the same",
+  "balance": "the heavier side goes down | level means about the same"
+ },
+ "can": {
+  "size-or-weight": {"claim":"explain","does":"changes a guess made by size after holding both"},
+  "same": {"claim":"recognize","does":"tells heavier, lighter or about the same when things look alike"},
+  "find": {"claim":"produce","does":"finds something heavier or lighter than a given thing by lifting"},
+  "balance": {"claim":"transfer","does":"uses a balance to check what the hands felt"},
+  "order": {"claim":"produce","does":"puts three in order of weight"}
+ },
+ "errors": {},
+ "tasks": [
+  {"id":"big-or-heavy","can":"size-or-weight","mode":"DO","judge":"adult","medium":"adult","level":1,"gen":"adultCard",
+   "params": {"slots":{"word":["heavier"],"other":["lighter"]},"swap":["word","other"],"rows":[
+     {"light": "a big empty cereal box", "heavy": "a small full can", "truth": "the smaller one is heavier", "size": "size may still rule", "sizenext": "swap hands, close eyes, hold again"},
+     {"light": "a paper bag, blown up and folded shut", "heavy": "a new bar of soap", "truth": "the smaller one is heavier", "size": "size may still rule", "sizenext": "swap hands, close eyes, hold again"},
+     {"light": "an empty plastic milk jug with its lid on", "heavy": "a large potato", "truth": "the smaller one is heavier", "size": "size may still rule", "sizenext": "swap hands, close eyes, hold again"},
+     {"light": "a new bar of soap", "heavy": "a full bottle of water, lid tight", "truth": "this time the bigger one is heavier", "size": "right this time, but it could be size or feel", "sizenext": "ask how they know; another day, use a pair where the smaller one is heavier"}]},
+   "materials": "{light} | {heavy}", "setup": "both on the floor, child has not lifted them | for the adult to know: heavier: {heavy} | lighter: {light} | {truth} | mix these pairs over the days, so small does not come to mean heavy",
+   "ask": "ask: which do you think is {word}? why? | then child holds one in each hand: which is {word} now? | then: and which is {other}?",
+   "watch": [
+    {"see":"after holding, answers by the feel, even if the first guess was different","means":"trusts the hands over the look","next":"ask why the guess and the hands did not agree, or did"},
+    {"see":"after holding, says the bigger one is heavier","means":"{size}","next":"{sizenext}"},
+    {"see":"right for heavier, mixed up for lighter","means":"the word lighter may be the hard part","next":"use both words in one turn, pointing"},
+    {"see":"asks to hold them before guessing","means":"may know that looking is not enough","next":"ask why holding helps"}],
+   "safety": "nothing heavier than child lifts easily | dropped things hurt toes: sit on the floor | can: no sharp edges"},
+  {"id":"look-alike-bags","can":"same","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard",
+   "params": {"slots":{},"rows":[
+     {"in1": "three potatoes", "in2": "crumpled paper", "truth": "the bag with potatoes is much heavier", "miss": "says they are about the same", "missmeans": "may have held them one after the other, or not know the words yet", "missnext": "one bag in each hand at the same time, say which arm is pulled down"},
+     {"in1": "a new bar of soap", "in2": "another bar of the same soap", "truth": "they are about the same", "miss": "says one is heavier", "missmeans": "may expect that one must always be heavier", "missnext": "take the two bars out, one in each hand, say about the same"},
+     {"in1": "one full can", "in2": "two full cans of the same kind", "truth": "the bag with two cans is heavier", "miss": "says they are about the same", "missmeans": "may have held them one after the other, or not know the words yet", "missnext": "one bag in each hand at the same time, say which arm is pulled down"}]},
+   "materials": "two matching cloth bags or pillowcases | {in1} | {in2}", "setup": "out of child's sight: {in1} in one bag, {in2} in the other | puff both out to look alike, close the tops | for the adult to know: {truth}",
+   "ask": "ask: what can you tell me by looking? | then child lifts both: heavier, lighter, or about the same? | then open the bags",
+   "watch": [
+    {"see":"lifts, compares, answers to match the feel","means":"may be using felt weight","next":"swap the bags behind your back, try again"},
+    {"see":"names one bag as heavier just from the look","means":"may expect to see weight","next":"ask what the hands say"},
+    {"see":"says you cannot tell by looking, or talks only about size or color","means":"a good answer to the first question","next":"lift and find out"},
+    {"see":"{miss}","means":"{missmeans}","next":"{missnext}"},
+    {"see":"lifts one only","means":"may not see that it takes two to compare","next":"one in each hand, at the same time"}],
+   "safety": "nothing heavier than child lifts easily | dropped things hurt toes: sit on the floor | cloth or paper bags only, never plastic: suffocation risk | no bag over a head"},
+  {"id":"heavier-than-this","can":"find","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard",
+   "params": {"slots":{"ref":["an orange","a shoe","a paperback book"],"place":["in the kitchen","in the bedroom","in the living room"]},"rows":[
+     {"word": "heavier", "wrong": "brings something lighter", "wrongmeans": "may have gone by size, or mixed up the two words"},
+     {"word": "lighter", "wrong": "brings something heavier", "wrongmeans": "lighter may be the harder word"}]},
+   "materials": "{ref}", "setup": "{place} | child holds {ref} first | many answers are right",
+   "ask": "ask child to find something {word} than {ref} | then: how do you know?",
+   "watch": [
+    {"see":"lifts things and compares with {ref}","means":"uses hands, not only eyes","next":"find something bigger than {ref} but lighter"},
+    {"see":"picks by size without lifting","means":"size may stand for weight","next":"put it in the other hand, ask again"},
+    {"see":"{wrong}","means":"{wrongmeans}","next":"hold it and {ref}, one in each hand, name each: lighter, heavier"},
+    {"see":"brings a favorite thing","means":"may be playing | fine","next":"compare that with {ref} together"}],
+   "safety": "small things | choking risk under 3 or if child mouths things | coins, small batteries and small toy parts out of reach | nothing heavier than child lifts easily | dropped things hurt toes: sit on the floor | show which shelves are allowed: no glass, knives, cleaning products or medicines | no pulling things from high up"},
+  {"id":"hanger-balance","can":"balance","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard",
+   "params": {"slots":{},"rows":[
+     {"one": "an orange", "two": "a sock", "result": "the orange side goes down", "guess": "says the orange side will go down because it is bigger", "guessmeans": "right, but size is not the reason", "guessnext": "hold both again: which one pulls the arm down more?"},
+     {"one": "a new bar of soap", "two": "a ball of crumpled paper bigger than the soap", "result": "the soap side goes down", "guess": "says the paper side will go down because it is bigger", "guessmeans": "size may stand for weight", "guessnext": "hold both again, then look at the hanger"},
+     {"one": "a new bar of soap", "two": "another bar of the same soap", "result": "it stays about level", "guess": "says one side must go down", "guessmeans": "may expect that one must always be heavier", "guessnext": "change the two bars over, look again"}],"swap":["one","two"]},
+   "materials": "a clothes hanger with a notch or clip at each end | two matching small paper or cloth bags with handles | a hook or rail it can swing from | {one} | {two}", "setup": "adult hangs the hanger with an empty bag at each end, checks it is level | for the adult to know: with {one} on one side and {two} on the other, {result}",
+   "ask": "child holds {one} and {two} first | ask: what will the hanger do? | child puts one in each bag, lets go | ask: what is it telling us?",
+   "watch": [
+    {"see":"says the heavier side goes down, or level means about the same","means":"links the balance to what the hands felt","next":"choose two things that are hard to tell by hand"},
+    {"see":"{guess}","means":"{guessmeans}","next":"{guessnext}"},
+    {"see":"thinks the higher side is heavier","means":"may read up as more | reading a balance is its own skill","next":"child is the balance: arms out, heavier arm sinks"},
+    {"see":"enjoys the swinging only","means":"finding out how it moves comes first","next":"press one side down: that is what heavy does"}],
+   "safety": "adult hangs it, low and away from faces | hanger hook: eye risk | no cords or strings round necks | cloth or paper bags only, never plastic"},
+  {"id":"light-to-heavy","can":"order","mode":"DO","judge":"adult","medium":"adult","level":3,"gen":"adultCard",
+   "params": {"slots":{},"rows":[{"x":"a big empty cereal box","y":"an orange","z":"a full can of soup or beans, about 15 ounces"},{"x":"a paper lunch bag loosely stuffed with crumpled paper","y":"a new bar of soap","z":"a full bottle of water, lid tight"},{"x":"a big empty milk jug with its lid on","y":"a large potato","z":"a bag of rice, about 2 pounds"}]},
+   "materials": "{x} | {y} | {z}", "setup": "three things on the floor, mixed up | for the adult to know, light to heavy: {x}, {y}, {z}",
+   "ask": "ask child to put them in order, lightest to heaviest, lifting as often as child likes | then: how did you find out?",
+   "watch": [
+    {"see":"lifts them two at a time, ends in the right order","means":"may have a plan for comparing","next":"add a fourth thing"},
+    {"see":"orders by size","means":"size may stand for weight","next":"hold the biggest and the smallest, one in each hand"},
+    {"see":"finds the heaviest, unsure about the other two","means":"a step on the way","next":"put the heaviest aside, compare the two left"},
+    {"see":"lifts each once and guesses","means":"may be hard to remember a feel","next":"always hold two at the same time"}],
+   "safety": "nothing heavier than child lifts easily | dropped things hurt toes: sit on the floor"}
+ ],
+ "left_out": {
+  "any screen task": "weight cannot be felt on a screen",
+  "picture of a balance": "tests reading a balance, not weight",
+  "which looks heavier?": "teaches that weight can be seen",
+  "same weight in two sizes, by hand": "the smaller one often feels heavier even to adults | same weight is shown with twin things",
+  "scales with numbers": "later"
+ }
+}

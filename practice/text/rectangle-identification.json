@@ -1,0 +1,172 @@
+{
+ "title": "Knowing rectangles",
+ "intro": "A rectangle is a closed shape with four straight sides and four square corners. Sides across from each other are the same length. Tall, wide, thin or tilted, it is still a rectangle. A square follows every one of these rules, so it is a special rectangle.",
+ "errors": {
+  "missed-a-plain-one": {
+   "means": "Your child may have stopped early, or may not know the name yet.",
+   "next": "Name two rectangles together, then look again."
+  },
+  "only-flat-ones": {
+   "means": "Your child may expect rectangles to lie flat and wide.",
+   "next": "Turn a book slowly and ask what shape it is at each stop."
+  },
+  "ignores-corners": {
+   "means": "Your child may be going by four sides, or by a long, thin look.",
+   "next": "Hold the corner of a sheet of paper against each corner."
+  },
+  "any-shape": {
+   "means": "Your child may not know the name yet, or may be picking everything.",
+   "next": "Offer two shapes only, one rectangle and one circle."
+  }
+ },
+ "tasks": {
+  "find-easy": {
+   "title": "Find the rectangles",
+   "about": "This checks whether your child can pick out the rectangles, some turned, from among circles and triangles."
+  },
+  "find-near-misses": {
+   "title": "Spot the real rectangles",
+   "about": "Now slanted four-sided shapes and triangles are mixed in. Can your child still find every rectangle, turned ones too?"
+  },
+  "corner-tester": {
+   "title": "Test the corners",
+   "materials": "An index card or a sheet of printer paper as a corner tester. Paper cut-outs, each glued to its own sheet: an ordinary rectangle and {shape}.",
+   "setup": "Show how a corner of the tester fits a corner of the ordinary rectangle exactly. For you to know, not to read out: {fact}",
+   "say": "Show the other one, {shape}. Ask, \"Is it a rectangle or something else?\" Then say, \"Test every corner. What did you find out?\"",
+   "watch": [
+    {
+     "see": "Tests all four corners and uses the answer, even if it changes the first guess.",
+     "means": "Your child may know that the corners decide.",
+     "next": "Test a book, a tile or a leaf."
+    },
+    {
+     "see": "{one}",
+     "means": "{one_means}",
+     "next": "{one_next}"
+    },
+    {
+     "see": "Tests, then keeps an answer that does not fit the test.",
+     "means": "The look may count for more than the corners.",
+     "next": "Put the ordinary rectangle beside it and compare corner by corner."
+    },
+    {
+     "see": "Cannot line up the tester.",
+     "means": "Lining it up is a hand skill, so this is no shape mistake.",
+     "next": "You hold the tester, and your child says whether it fits."
+    }
+   ],
+   "safety": "You do the cutting, and keep scissors out of reach.",
+   "values": {
+    "tests one corner that does not fit, and says it is not a rectangle": "Tests one corner that does not fit, and says it is not a rectangle.",
+    "tests one corner that fits, and stops": "Tests one corner that fits, and stops.",
+    "stops after one corner": "Stops after one corner.",
+    "right | one corner that does not fit settles it": "That is right. One corner that does not fit settles it.",
+    "may think one is enough | all four must fit": "Your child may think one is enough, but all four must fit.",
+    "a corner that does not fit settles it: not a rectangle | a corner that fits does not settle it": "A corner that does not fit settles it: not a rectangle. A corner that fits does not settle it.",
+    "ask: what would all four corners do on a rectangle?": "Ask, \"What would all four corners do on a rectangle?\"",
+    "number the corners together, test each": "Number the corners together and test each one.",
+    "if the corner did fit: number the corners together, test the rest": "If the corner did fit, number the corners together and test the rest."
+   }
+  },
+  "finish-it": {
+   "title": "Finish the rectangle",
+   "materials": "Paper and a crayon, or strips of tape on the floor.",
+   "setup": "Start a rectangle with crayon or tape. Make {start}, leaving {missing} still to go.",
+   "say": "\"This will be a rectangle. Can you finish it?\" Then ask, \"How did you know where to stop?\"",
+   "watch": [
+    {
+     "see": "Opposite sides come out about the same, with roughly square corners. Wobbly is fine.",
+     "means": "Your child has a clear picture of the whole shape.",
+     "next": "Start one that is tilted."
+    },
+    {
+     "see": "Closes it with a slant, or makes a triangle.",
+     "means": "Your child may be thinking only about closing it.",
+     "next": "Look at a book cover, count its corners and try again."
+    },
+    {
+     "see": "Leaves it open.",
+     "means": "Your child may not notice closing yet.",
+     "next": "Trace it with a finger and ask, \"Where does your finger fall out?\""
+    },
+    {
+     "see": "Makes a square.",
+     "means": "That is also right, because a square is a special rectangle.",
+     "next": "Make another one that is longer."
+    }
+   ],
+   "safety": "Pick up any tape afterward. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "fold-it-shorter": {
+   "title": "Fold it shorter",
+   "materials": "One sheet of paper.",
+   "setup": "Stand the sheet tall in front of your child and say the rule first: \"Four straight sides and four square corners make a rectangle.\" Then {fold}. For you to know: {fact}",
+   "say": "\"What changed? What stayed the same?\" Then ask, \"What does our rule say about this shape?\" Unfold it and let your child do the folding.",
+   "watch": [
+    {
+     "see": "Says it got shorter but still has four corners or sides.",
+     "means": "Your child may be using the rule.",
+     "next": "Fold it again, and again, and ask, \"What does our rule say now?\" For you to know: with straight folds it is always a rectangle."
+    },
+    {
+     "see": "{says}",
+     "means": "{says_means}",
+     "next": "{says_next}"
+    },
+    {
+     "see": "Names only what changed.",
+     "means": "Your child sees the change first, which is normal.",
+     "next": "Touch each corner before and after folding."
+    },
+    {
+     "see": "Wants only to fold.",
+     "means": "Noticing can come later.",
+     "next": "Fold together and name the shape at each stop."
+    }
+   ],
+   "values": {
+    "folds the bottom edge a little way up behind, so that the sheet looks a little shorter": "fold the bottom edge a little way up behind, so that the sheet looks a little shorter",
+    "folds the bottom edge straight up behind until what shows is as tall as it is wide, a square": "fold the bottom edge straight up behind until what shows is as tall as it is wide, a square",
+    "folds the sheet in half behind, bottom edge to top edge, then in half the same way again, so that a short wide strip shows": "fold the sheet in half behind, bottom edge to top edge, then in half the same way again, so that a short wide strip shows",
+    "says it is a square": "Says it is a square.",
+    "says it is a square, not a rectangle": "Says it is a square, not a rectangle.",
+    "says it is not a rectangle any more": "Says it is not a rectangle anymore.",
+    "close, but one way is still longer": "That is close, but one way is still longer.",
+    "a fair answer at first | everyday talk keeps the two names apart": "It is a fair answer at first. Everyday talk keeps the two names apart.",
+    "short and wide may not look like a rectangle to this child": "Short and wide may not look like a rectangle to your child.",
+    "lay a strip of paper along a short side, mark it, then try it on a long side; say: a rectangle, not a square": "Lay a strip of paper along a short side, mark it, then try it on a long side. Say, \"A rectangle, not a square.\"",
+    "count sides and check corners against the rule together; say it has both names": "Count the sides and check the corners against the rule together. Say it has both names.",
+    "count sides and check corners against the rule together": "Count the sides and check the corners against the rule together."
+   }
+  },
+  "tall-one-wide-one": {
+   "title": "Tall one, wide one",
+   "materials": "Nothing to gather.",
+   "setup": "Look around together {place}.",
+   "say": "\"Find a rectangle that is taller than wide.\" Then say, \"Now find one wider than tall.\" For each one, say, \"Show me its corners.\"",
+   "watch": [
+    {
+     "see": "Finds both and touches or points to four corners.",
+     "means": "Direction may not matter to your child.",
+     "next": "Find a very thin one, or one that is tilted."
+    },
+    {
+     "see": "Finds only wide ones.",
+     "means": "Your child may expect rectangles to lie down.",
+     "next": "Stand a book up, lay it down and ask, \"Did its corners change?\""
+    },
+    {
+     "see": "Picks something with rounded or slanted corners.",
+     "means": "Your child may be going by the general look. Many real things are only nearly rectangles.",
+     "next": "Compare it with a corner of a sheet of paper."
+    },
+    {
+     "see": "Is unsure which is tall or wide.",
+     "means": "The words may be the hard part, rather than the shape.",
+     "next": "Show with your arms: up and down, then side to side."
+    }
+   ],
+   "safety": "At a window, keep it closed or guarded and stay beside your child. No climbing to reach. In the kitchen, look and point only, away from the stove, hot things and knives."
+  }
+ }
+}

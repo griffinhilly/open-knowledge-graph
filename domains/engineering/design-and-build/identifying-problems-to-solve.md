@@ -20,41 +20,61 @@ status: validated
 # Identifying Problems to Solve
 
 ## Core Idea
-Every engineering project begins with a problem — something that does not work well, is missing, or could be better. Good engineers are careful observers: they notice when things are inconvenient, unsafe, wasteful, or unfair, and they ask "Could I design something to fix this?" Identifying the right problem is just as important as building a good solution, because a perfect solution to the wrong problem helps nobody. Engineers learn to ask who has the problem, what makes it a problem, and what constraints (rules and limits) any solution must follow.
+Every project begins with a problem. Something does not work well, is missing or could be better. Good designers watch closely. Finding the right problem matters as much as the answer, since a perfect answer to the wrong problem helps nobody. Ask four questions. Who has it? What happens, and when and where? How will we know that it is solved? Which limits must we keep to, such as money, time, size and safety?
 
 ## How It's Best Learned
-Take a "problem walk" around the school or home: have students observe and list things that could work better (a door that slams, a trash can that tips over, a water fountain that is too high for younger kids). Then practice narrowing broad complaints ("lunch is bad") into specific, solvable problems ("my sandwich gets squished in my backpack"). Introduce constraints by asking "What rules would a solution need to follow?" (must cost under five dollars, must fit on a desk, must be safe for a five-year-old).
+1. Choose a place at home or outside and watch it for ten minutes. Write what happens, not what you think of it.
+2. Pick one thing that came up more than once.
+3. Ask the person who has the trouble: What is the hardest part? What have you tried?
+4. Look for the cause: what happens just before it?
+5. Write four lines: who has it; what happens, when and where; it is solved when …; we must keep to …
+6. Only now collect ideas. Some need no thing at all: a new place, a new habit, a talk.
+
+All is foggy? Ask, What would I see if I stood there? Is your problem really an answer, such as We need a robot? Ask, What goes wrong without it? Too big? Take one small piece that happens near you.
+
+Watch from a spot that is out of the way of cars, doors and hot things. Ask before you write about people. If you find something dangerous, such as a loose wire, a gas smell or a broken railing, do not touch it. Tell a grown-up at once.
 
 ## Common Misconceptions
-- Any complaint is a good engineering problem. (A good engineering problem is specific and solvable. "School is boring" is a complaint; "students do not have a quiet place to read during recess" is an engineering problem.)
-- The problem is obvious and does not need careful study. (Many engineering failures happen because the builder assumed they knew the problem without asking the people who actually experience it.)
-- Constraints make problems harder. (Constraints actually help — they narrow the options and prevent wasted effort on solutions that would never work in the real world.)
+- Every complaint is a problem to work on. A complaint is a good start. Ask what happens, when, and to whom.
+- We need a bigger basket is a problem. It is an answer. Ask what goes wrong now.
+- I can see what the trouble is. Ask the person who has it, and look for what happens just before.
+- Limits are only a nuisance. They can make it harder, but they also show quickly which ideas are out.
+- A limit is the goal. Under ten dollars is a limit, and dry shoes are the goal.
+- The answer must be a thing. Sometimes a hook in another place or a new rule does it.
 
 ## Questions
 
 ```yaml
-- question: "Which of these is the best example of a specific, solvable engineering problem?"
+- question: "Which sentence tells a designer most clearly what goes wrong?"
   type: multiple-choice
-  options: ["Recess is too short", "The classroom is not fun enough", "Papers blow off the outdoor lunch tables when it is windy", "Everything at school is old"]
-  answer: 2
-  explanation: "Papers blowing off outdoor lunch tables is specific (we know exactly what happens), observable (we can see it), and solvable (we could design a clip, a weighted placemat, or a windscreen). The other options are too vague — what exactly would you build to make recess longer or the classroom more fun?"
+  options: ["The lunch place outside is not good enough", "Papers blow off the tables outside when it is windy", "We need heavy glass plates for the tables outside", "Everybody is cross about the tables, all of the time"]
+  answer: 1
+  explanation: "You could go there and see it. Heavy glass plates are already an answer, and there may be a better one, such as a clip."
 
-- question: "Engineers should start building a solution before fully understanding the problem so they do not waste time."
+- question: "We need a bigger shoe rack: this sentence names a problem."
   type: true-false
   answer: false
-  explanation: "Jumping to building before understanding the problem is one of the biggest causes of engineering failure. If you build a solution to the wrong problem — or to a vaguely defined problem — your work is wasted. Time spent understanding the problem and its constraints saves much more time than it costs."
+  explanation: "It names an answer. The problem may be: people trip over shoes in the hall. Then a rack is one way, and a shelf or a basket is another."
 
-- question: "What is a constraint, and why is it helpful when solving an engineering problem?"
+- question: "You plan a rain cover for a bike seat. Write one sentence that says how you will know that it works, and one limit."
   type: short-answer
-  answer: "A constraint is a rule or limit that a solution must follow, such as a budget, size, weight, or safety requirement. Constraints are helpful because they narrow the options and prevent wasted effort on solutions that would not work in the real world."
-  explanation: "Without constraints, engineers would have infinite possibilities and no way to choose between them. Constraints like 'must cost less than ten dollars' or 'must be safe for small children' immediately rule out many options and focus effort on ideas that could actually be used."
+  answer: "Example: it works if the seat is dry after a night of rain. Limit: it costs less than five dollars."
+  explanation: "Success is what you want to reach. A limit is something you must keep to, such as money, time, size or safety."
 ```
 
 ## Explainer
-Before you can solve a problem, you need to **find** a problem — and finding a good one is a skill. Engineers are trained observers. They walk through their day noticing small frustrations: a backpack zipper that always gets stuck, a park bench that collects rainwater and stays wet, a hallway where two groups of students always bump into each other going opposite directions. Each of these observations is the seed of an engineering project.
+Small troubles are everywhere. A zipper sticks. A bench stays wet. Two groups of people keep bumping into each other in a hall. Any of these could start a project.
 
-But noticing a frustration is not the same as having a good engineering problem. A good problem is **specific** and **solvable**. "School could be better" is a feeling, not a problem you can engineer a solution for. "Students' water bottles fall out of the shallow cubbies and roll across the floor" — that is specific. You know exactly what happens, you can watch it happen, and you can imagine designing something to fix it.
+Some troubles are clear and some are foggy. "School could be better" is a feeling. "Water bottles fall out of the low shelves and roll across the floor" is a clear problem, because you can go there and see it.
 
-Once you have a specific problem, the next step is understanding it deeply. Who experiences this problem? When and where does it happen? What makes it annoying, dangerous, or wasteful? If the problem is "the classroom trash can tips over," you need to know: does it tip because it is too tall and narrow? Because people bump it? Because it gets too full and top-heavy? Each cause would lead to a different solution. Engineers who skip this step often build something clever that completely misses the point.
+Watch out for answers that look like problems. "We need a bigger basket" is an answer. Ask what goes wrong without it.
 
-Finally, every real problem comes with **constraints** — rules and limits that any solution must follow. A solution might need to cost less than five dollars, fit on a desk, be safe for young children, or use only recycled materials. Constraints sound limiting, but they are actually helpful. Without them, you would face a paralyzing number of options. With them, many options are immediately ruled out, and you can focus your creativity on ideas that have a real chance of working. Constraints are not the enemy of creativity — they are the guardrails that keep creativity aimed at something useful.
+Then look for the cause. Say a trash can tips over. Is it tall and narrow? Do people bump it? Is it too full? Or is it an animal? Each cause needs a different answer.
+
+Ask the person who has the trouble. They know things you cannot see.
+
+Decide how you will know that it is solved. For example, no bottle has fallen for a week. Set your limits too, such as costing under five dollars and being safe for small children. A limit is something you keep to while you work, and the goal is the thing you want to happen.
+
+Some troubles need no thing at all. A new place, a new habit or a talk can fix them.
+
+A loose wire, a gas smell or a broken railing is no project: do not touch it, and tell a grown-up at once.

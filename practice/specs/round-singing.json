@@ -1,0 +1,606 @@
+{
+ "topic": "round-singing",
+ "understand": {
+  "what": "a round: all sing the same tune, but they start one after another and overlap",
+  "fit": "it works because each line fits on top of the others; most songs are not made that way",
+  "hold": "each singer keeps to the own line and still hears the others",
+  "loud": "to sing louder does not help; a steady beat and soft voices do",
+  "end": "the voices end one after another, or all stop at a sign",
+  "old": "rounds are very old: Three Blind Mice and Hey, Ho, Nobody Home were printed in 1609"
+ },
+ "can": {
+  "where": {
+   "claim": "recognize",
+   "does": "works out which line each voice is on"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells a round from other ways of singing together"
+  },
+  "sing": {
+   "claim": "produce",
+   "does": "keeps the own part in a short round"
+  },
+  "tricks": {
+   "claim": "explain",
+   "does": "finds out what helps to stay on the own line"
+  },
+  "test": {
+   "claim": "transfer",
+   "does": "tests whether a song works as a round"
+  }
+ },
+ "errors": {
+  "thinks-both-sing-the-same-line": {
+   "looks": "puts both voices on the same line",
+   "suggests": "may think of singing together as singing the same",
+   "next": "use two buttons on a drawn song and move them line by line"
+  },
+  "one-line-off": {
+   "looks": "is one line off",
+   "suggests": "may count the starting line twice",
+   "next": "put the second button on line one when the first is on the line named"
+  },
+  "one-tune-means-unison": {
+   "looks": "says unison because there is one tune",
+   "suggests": "right about the tune; the starts differ",
+   "next": "ask: do they sing the same word at the same moment?"
+  },
+  "later-means-echo": {
+   "looks": "mixes up a round and an echo",
+   "suggests": "in both the second voice comes later",
+   "next": "ask: does the first voice stop and wait?"
+  },
+  "many-voices-means-round": {
+   "looks": "says round whenever many sing",
+   "suggests": "may be the first name that comes to mind",
+   "next": "ask: same tune? same moment?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet, or it is a guess",
+   "next": "ask two things: is it one tune? do they sing at the same time?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-is-on-which-line",
+   "can": "where",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "line",
+    "items": [
+     {
+      "id": "k1",
+      "show": "A round has 4 lines. The second voice starts when the first voice begins line 2. Now the first voice begins line 4.",
+      "a": "line 3",
+      "no": {
+       "line 4": "thinks-both-sing-the-same-line",
+       "line 2": "one-line-off"
+      }
+     },
+     {
+      "id": "k2",
+      "show": "A round has 4 lines. The second voice starts when the first voice begins line 3. Now the first voice begins line 4.",
+      "a": "line 2",
+      "no": {
+       "line 4": "thinks-both-sing-the-same-line",
+       "line 3": "one-line-off"
+      }
+     },
+     {
+      "id": "k3",
+      "show": "A round has 5 lines. The second voice starts when the first voice begins line 2. Now the first voice begins line 5.",
+      "a": "line 4",
+      "no": {
+       "line 3": "one-line-off",
+       "line 2": "one-line-off"
+      }
+     },
+     {
+      "id": "k4",
+      "show": "A round has 5 lines. The second voice starts when the first voice begins line 3. Now the first voice begins line 5.",
+      "a": "line 3",
+      "no": {
+       "line 5": "thinks-both-sing-the-same-line",
+       "line 4": "one-line-off"
+      }
+     },
+     {
+      "id": "k5",
+      "show": "A round has 6 lines. The second voice starts when the first voice begins line 3. Now the first voice begins line 6.",
+      "a": "line 4",
+      "no": {
+       "line 6": "thinks-both-sing-the-same-line",
+       "line 3": "one-line-off"
+      }
+     },
+     {
+      "id": "k6",
+      "show": "A round has 6 lines. The second voice starts when the first voice begins line 4. Now the first voice begins line 5.",
+      "a": "line 2",
+      "no": {
+       "line 5": "thinks-both-sing-the-same-line",
+       "line 1": "one-line-off"
+      }
+     },
+     {
+      "id": "k7",
+      "show": "A round has 6 lines. The second voice starts when the first voice begins line 2. Now the first voice begins line 6.",
+      "a": "line 5",
+      "no": {
+       "line 4": "one-line-off",
+       "line 3": "one-line-off"
+      }
+     },
+     {
+      "id": "k8",
+      "show": "A round has 3 lines. The second voice starts when the first voice begins line 3. Now the first voice begins line 3.",
+      "a": "line 1",
+      "no": {
+       "line 3": "thinks-both-sing-the-same-line",
+       "line 2": "one-line-off"
+      }
+     },
+     {
+      "id": "k9",
+      "show": "A round has 6 lines. The second voice starts when the first voice begins line 5. Now the first voice begins line 6.",
+      "a": "line 2",
+      "no": {
+       "line 6": "thinks-both-sing-the-same-line",
+       "line 3": "one-line-off"
+      }
+     },
+     {
+      "id": "k10",
+      "show": "A round has 5 lines. The second voice starts when the first voice begins line 4. Now the first voice begins line 4.",
+      "a": "line 1",
+      "no": {
+       "line 4": "thinks-both-sing-the-same-line",
+       "line 2": "one-line-off"
+      }
+     },
+     {
+      "id": "k11",
+      "show": "A round has 6 lines. The second voice starts when the first voice begins line 3. Now the first voice begins line 5.",
+      "a": "line 3",
+      "no": {
+       "line 5": "thinks-both-sing-the-same-line",
+       "line 2": "one-line-off"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "round-or-something-else",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "r": "a round",
+     "u": "in unison",
+     "e": "an echo",
+     "p": "two songs at once"
+    },
+    "items": [
+     {
+      "t": "Eva starts. When she reaches line two, Ben starts the same song from the top.",
+      "g": "r",
+      "e": {
+       "u": "one-tune-means-unison",
+       "e": "later-means-echo",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "Three groups sing one song, each a line later than the one before.",
+      "g": "r",
+      "e": {
+       "u": "one-tune-means-unison",
+       "e": "later-means-echo",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "All sing one tune, but they start and stop one after another.",
+      "g": "r",
+      "e": {
+       "u": "one-tune-means-unison",
+       "e": "later-means-echo",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "Papa is already at the end while Tom still sings the last line.",
+      "g": "r",
+      "e": {
+       "u": "one-tune-means-unison",
+       "e": "later-means-echo",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "The same song comes in again and again on top of itself.",
+      "g": "r",
+      "e": {
+       "u": "one-tune-means-unison",
+       "e": "later-means-echo",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "You hear line one, line two and line three of one song at the same moment.",
+      "g": "r",
+      "e": {
+       "u": "one-tune-means-unison",
+       "e": "later-means-echo",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "All begin together, sing one tune and stop together.",
+      "g": "u",
+      "e": {
+       "r": "many-voices-means-round",
+       "e": "wrong-group",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "Fifty people sing Happy Birthday at the same time.",
+      "g": "u",
+      "e": {
+       "r": "many-voices-means-round",
+       "e": "wrong-group",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "Lena and her uncle sing each line at the same moment.",
+      "g": "u",
+      "e": {
+       "r": "many-voices-means-round",
+       "e": "wrong-group",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "The whole class is always on the same word.",
+      "g": "u",
+      "e": {
+       "r": "many-voices-means-round",
+       "e": "wrong-group",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "Two friends hum one tune side by side, note for note.",
+      "g": "u",
+      "e": {
+       "r": "many-voices-means-round",
+       "e": "wrong-group",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "Everybody starts line two together.",
+      "g": "u",
+      "e": {
+       "r": "many-voices-means-round",
+       "e": "wrong-group",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "Ana sings a line and stops. Then Sam sings that line, while Ana is silent.",
+      "g": "e",
+      "e": {
+       "r": "later-means-echo",
+       "u": "wrong-group",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "The leader sings, the others listen and copy it.",
+      "g": "e",
+      "e": {
+       "r": "later-means-echo",
+       "u": "wrong-group",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "First one voice, then the other; never both at once.",
+      "g": "e",
+      "e": {
+       "r": "later-means-echo",
+       "u": "wrong-group",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "She waits until his line is over, then sings it back.",
+      "g": "e",
+      "e": {
+       "r": "later-means-echo",
+       "u": "wrong-group",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "One line from you, silence, the same line from me.",
+      "g": "e",
+      "e": {
+       "r": "later-means-echo",
+       "u": "wrong-group",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "The teacher sings line one; we repeat it before she goes on.",
+      "g": "e",
+      "e": {
+       "r": "later-means-echo",
+       "u": "wrong-group",
+       "p": "wrong-group"
+      }
+     },
+     {
+      "t": "Half of us sing a song about frogs, the others a song about rain, at once.",
+      "g": "p",
+      "e": {
+       "r": "many-voices-means-round",
+       "u": "wrong-group",
+       "e": "wrong-group"
+      }
+     },
+     {
+      "t": "Two different tunes are sung at the same time and fit together.",
+      "g": "p",
+      "e": {
+       "r": "many-voices-means-round",
+       "u": "wrong-group",
+       "e": "wrong-group"
+      }
+     },
+     {
+      "t": "My tune is slow, yours is another one and quick, and we sing both at once.",
+      "g": "p",
+      "e": {
+       "r": "many-voices-means-round",
+       "u": "wrong-group",
+       "e": "wrong-group"
+      }
+     },
+     {
+      "t": "You have your song, I have mine, and we begin together.",
+      "g": "p",
+      "e": {
+       "r": "many-voices-means-round",
+       "u": "wrong-group",
+       "e": "wrong-group"
+      }
+     },
+     {
+      "t": "One group never sings the tune of the other, but both sing at once.",
+      "g": "p",
+      "e": {
+       "r": "many-voices-means-round",
+       "u": "wrong-group",
+       "e": "wrong-group"
+      }
+     },
+     {
+      "t": "Two songs, one moment.",
+      "g": "p",
+      "e": {
+       "r": "many-voices-means-round",
+       "u": "wrong-group",
+       "e": "wrong-group"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-round-from-our-kitchen",
+   "can": "sing",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Soup in the pot,",
+      "b": "steam on the glass,",
+      "c": "spoon, bowl and bread."
+     },
+     {
+      "a": "Boots by the door,",
+      "b": "mud on the mat,",
+      "c": "snow in the air."
+     },
+     {
+      "a": "Frog in the pond,",
+      "b": "moon on the reeds,",
+      "c": "splash, splash, splash, splash."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "made up for this page; four beats in each line | write three lines: {a} / {b} / {c}",
+   "ask": "speak it together, evenly, one tap for each beat, until it goes by itself | then as a round: child begins; when child begins line two, you begin line one; each says it twice | then with notes, if you like: line one on 1 1 3 3, line two on 3 3 5 5, line three on 5 3 1 1; the numbers are rungs of a ladder of notes, 1 is low | first sing it in unison | then as a round | ask: which two lines did you hear at the same time? | swap who begins",
+   "watch": [
+    {
+     "see": "keeps the own line and hears yours",
+     "means": "both ears are at work",
+     "next": "a third voice, or a phone that plays one voice softly"
+    },
+    {
+     "see": "slides into your line",
+     "means": "usual; a voice nearby pulls",
+     "next": "go back to speaking, softer and with a tap"
+    },
+    {
+     "see": "covers the ears and gets loud",
+     "means": "may want to hold on to the own line",
+     "next": "stand a step apart and both sing softly"
+    },
+    {
+     "see": "the notes are too much",
+     "means": "speaking rounds are real rounds",
+     "next": "stay with speaking and make up new lines"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  },
+  {
+   "id": "what-keeps-me-on-my-line",
+   "can": "tricks",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "song": [
+      "Three Blind Mice: the second voice begins when the first begins “see how they run”",
+      "a round that child knows from school",
+      "the spoken round from the card before"
+     ]
+    }
+   },
+   "materials": "",
+   "setup": "choose {song} | sing it in unison until it is easy",
+   "ask": "sing it as a round four times, each time with another trick: look at each other | look away | tap the beat on your own knees | listen on purpose to the other voice | child gives each trick zero to three points: how well did it help me? | you do the same | compare: is it the same for both? | sing it once more with the best trick of each",
+   "watch": [
+    {
+     "see": "finds that tapping helps",
+     "means": "the beat holds both together",
+     "next": "one of you taps for both"
+    },
+    {
+     "see": "finds that listening to the other makes it harder",
+     "means": "at first it does for most people",
+     "next": "say: a bit of you listens, most of you sings"
+    },
+    {
+     "see": "your points differ",
+     "means": "people differ",
+     "next": "each uses the own trick"
+    },
+    {
+     "see": "gets lost each time",
+     "means": "a round takes weeks for many people",
+     "next": "child sings with the recording or another voice on the same line"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  },
+  {
+   "id": "will-any-song-do",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "song": [
+      "Twinkle, Twinkle, Little Star",
+      "Happy Birthday",
+      "a song child sings at school",
+      "the song that is stuck in your head"
+     ]
+    }
+   },
+   "materials": "",
+   "setup": "choose {song}",
+   "ask": "bet: will it work as a round? each says yes or no and why | one begins, the other comes in one line later with the same tune, both softly | stop at the places that rub | ask: is it nice all the way, in some places, or not at all? | try coming in two lines later: better? | think: what would the writer of a round have to take care of? | each line must fit on top of the others",
+   "watch": [
+    {
+     "see": "finds places that rub",
+     "means": "hears the two notes together",
+     "next": "hold just that moment: which two notes are they?"
+    },
+    {
+     "see": "says it all sounds fine",
+     "means": "taste differs, and some songs do fit in part",
+     "next": "compare with Three Blind Mice sung as a round"
+    },
+    {
+     "see": "only the words clash",
+     "means": "also true: nobody can follow them",
+     "next": "try it on la"
+    },
+    {
+     "see": "wants to write one",
+     "means": "a fine idea",
+     "next": "use the kitchen round: change the words first"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  }
+ ],
+ "left_out": {
+  "Row, Row, Row Your Boat": "the oldest known print of the words, from 1852, has another tune and names a singer of Kunkel’s Nightingale Opera Troupe, a minstrel company; today’s tune is first found with the words in 1881; other rounds do as well",
+  "Kookaburra": "still under copyright",
+  "hearing a round from the page": "the page can play only single tones"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Round_(music)",
+  "https://en.wikipedia.org/wiki/Three_Blind_Mice",
+  "https://en.wikipedia.org/wiki/Kookaburra_(song)",
+  "https://cpdl.org/wiki/index.php/Hey,_ho,_nobody_at_home_(Thomas_Ravenscroft) (summary only)",
+  "https://www.themorgan.org/music-manuscripts-and-printed-music/222357 (summary only)",
+  "https://balladindex.org/Ballads/FSWB412C.html",
+  "https://en.wikipedia.org/wiki/George_Kunkel_(theatre_manager)",
+  "https://en.wikipedia.org/wiki/Row,_Row,_Row_Your_Boat"
+ ],
+ "lines": {
+  "kind": "how are they singing?",
+  "kind.r": "one tune, started one after another, so that different lines sound at the same time",
+  "kind.u": "one tune, and all are at the same place in it",
+  "kind.e": "the second voice waits until the first has stopped",
+  "kind.p": "two different tunes sound at the same time; in a round there is only one",
+  "line.k1": "which line does the second voice begin?",
+  "line.k1.why": "it stays 1 line behind: 4 take away 1 is 3",
+  "line.k2": "which line does the second voice begin?",
+  "line.k2.why": "it stays 2 lines behind: 4 take away 2 is 2",
+  "line.k3": "which line does the second voice begin?",
+  "line.k3.why": "it stays 1 line behind: 5 take away 1 is 4",
+  "line.k4": "which line does the second voice begin?",
+  "line.k4.why": "it stays 2 lines behind: 5 take away 2 is 3",
+  "line.k5": "which line does the second voice begin?",
+  "line.k5.why": "it stays 2 lines behind: 6 take away 2 is 4",
+  "line.k6": "which line does the second voice begin?",
+  "line.k6.why": "it stays 3 lines behind: 5 take away 3 is 2",
+  "line.k7": "which line does the second voice begin?",
+  "line.k7.why": "it stays 1 line behind: 6 take away 1 is 5",
+  "line.k8": "which line does the second voice begin?",
+  "line.k8.why": "it stays 2 lines behind: 3 take away 2 is 1",
+  "line.k9": "which line does the second voice begin?",
+  "line.k9.why": "it stays 4 lines behind: 6 take away 4 is 2",
+  "line.k10": "which line does the second voice begin?",
+  "line.k10.why": "it stays 3 lines behind: 4 take away 3 is 1",
+  "line.k11": "which line does the second voice begin?",
+  "line.k11.why": "it stays 2 lines behind: 5 take away 2 is 3"
+ }
+}

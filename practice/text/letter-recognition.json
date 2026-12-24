@@ -1,0 +1,158 @@
+{
+ "title": "Knowing letters",
+ "intro": "Your child is learning that each letter has a name, which stays the same in any size, color or style. Most letters have a capital and a small form, and which way a letter faces matters. Numbers, stars and pictures are marks too, but they are not letters.",
+ "errors": {
+  "letter-not-known": {
+   "means": "Your child may not know this letter name yet, or may be guessing.",
+   "next": "Use three letters only, with very different shapes. Name each one while your child touches it."
+  },
+  "look-alike": {
+   "means": "Your child knows the general shape, but may miss which way it faces or one small part.",
+   "next": "Work on one of the two letters alone for some days. Trace it with a finger while saying its name."
+  }
+ },
+ "tasks": {
+  "name-slips": {
+   "title": "Letters on slips",
+   "materials": "5 slips of paper and a pen.",
+   "setup": "Write one big capital on each slip: the first letter of your child's name, and {four}. If your child's letter is already there, add any other capital. Draw a line under each capital to show the bottom. Sit side by side. Lay the slips out mixed up, not in alphabet order, each one upright with its line at the bottom. This matters because a turned N looks like Z, and a turned M looks like W.",
+   "say": "Say one letter name and ask your child to find it. Do not look at the slip as you say it. Do this for each one. Later, point to a slip and ask, \"What is this one called?\"",
+   "watch": [
+    {
+     "see": "Finds letters and names them.",
+     "means": "Your child may know these letters.",
+     "next": "Swap in two new letters."
+    },
+    {
+     "see": "Finds a letter when you say it, but cannot name it.",
+     "means": "Finding comes before naming.",
+     "next": "Say the name each time you play, and ask for it again another day."
+    },
+    {
+     "see": "Sings or says the alphabet to reach an answer.",
+     "means": "Your child may know the song better than the shapes.",
+     "next": "That is fine as a help. Show one letter alone and say its name."
+    },
+    {
+     "see": "Calls many letters by the first letter of their own name.",
+     "means": "A child's own letter is often learned first.",
+     "next": "Put that letter beside one very different letter and name both."
+    },
+    {
+     "see": "Says a sound instead of a name.",
+     "means": "Your child knows something true about the letter, so this is no mistake.",
+     "next": "Say, \"Yes, that is its sound,\" and then give its name."
+    },
+    {
+     "see": "Walks off or says nothing.",
+     "means": "Your child may be tired, or five may be too many.",
+     "next": "Try another day with their own letter and one other."
+    }
+   ]
+  },
+  "letter-walk": {
+   "title": "Letter hunt",
+   "materials": "Anything with print on it.",
+   "setup": "Look together at letters {where}.",
+   "say": "Ask your child to find {hunt}. Then ask, \"Can you find something that isn't a letter?\" A number, an arrow, a star or a picture all count.",
+   "watch": [
+    {
+     "see": "Finds the letter in a new style or color.",
+     "means": "Your child may know the shape even when the letter looks different.",
+     "next": "Find the same letter in a third place. Ask what is different and what is the same."
+    },
+    {
+     "see": "Points to a number and calls it a letter.",
+     "means": "Letters and numbers may still be one group to your child. A zero is a fair match for the letter O, because the shape is the same.",
+     "next": "Say, \"That is a number. It tells how many or which one.\" Find one letter beside it."
+    },
+    {
+     "see": "Finds none.",
+     "means": "The letter may not be there, or there may be too much to look at.",
+     "next": "Choose one word in big print and look only there."
+    },
+    {
+     "see": "Reads a sign by its picture or color.",
+     "means": "Your child uses clues well, and may not be looking at the letters yet.",
+     "next": "Touch the first letter and name it."
+    }
+   ],
+   "safety": "Outside, stay back from traffic and hold hands near a street. In the kitchen, use closed packets only, away from the stove and sharp things.",
+   "values": {
+    "the first letter of child's name": "the first letter of their name",
+    "any letter child can name": "any letter they can name"
+   }
+  },
+  "big-and-small": {
+   "title": "Big and small partners",
+   "materials": "7 slips of paper and a pen.",
+   "setup": "Write these capitals in a row, one on each slip: {big}. Write these small letters and mix them up below, one on each slip: {small}. Draw a line under each small letter to show the bottom. One small letter has no partner.",
+   "say": "\"Each big letter has a small partner. One small letter is left over.\" Let your child put the partners together. Then ask, \"Can you name one pair?\"",
+   "watch": [
+    {
+     "see": "Pairs all three and leaves the extra one.",
+     "means": "Your child may know both forms of these letters.",
+     "next": "Use three other capitals."
+    },
+    {
+     "see": "Pairs by look, such as a tall one with a tall one.",
+     "means": "Your child may be matching shape instead of name.",
+     "next": "Show one pair and say its one name twice: once for big, once for small."
+    },
+    {
+     "see": "Can name the capitals but not the small ones.",
+     "means": "Capitals and small letters are learned separately.",
+     "next": "Add one small letter at a time."
+    },
+    {
+     "see": "Turns a slip upside down.",
+     "means": "Your child may not know yet that direction matters.",
+     "next": "Show the line that marks the bottom."
+    }
+   ]
+  },
+  "which-way": {
+   "title": "Which way around",
+   "materials": "8 slips of paper and a pen.",
+   "setup": "Write small letters, one on each slip: {one} three times, {two} three times and o twice. Draw a line under each letter to show the bottom. Sit side by side. Mix them up, keeping the lines at the bottom.",
+   "say": "\"Put the ones that match together.\" Then ask, \"Which pile is {one}?\"",
+   "watch": [
+    {
+     "see": "Sorts them all and finds {one}.",
+     "means": "Your child sees the difference and may know the name.",
+     "next": "Write new, smaller letters on fresh slips and try again."
+    },
+    {
+     "see": "Sorts well, but shows the wrong pile for {one}.",
+     "means": "Your child sees the difference, but the names are still mixed.",
+     "next": "Keep only {one} out for some days. Trace it with a finger and say its name."
+    },
+    {
+     "see": "Mixes {one} and {two} in one pile.",
+     "means": "This is very common. Most things keep their name whichever way they face, but these letters do not.",
+     "next": "Take away {two}. First have your child find {one} among letters of a very different shape, such as s, x and t."
+    },
+    {
+     "see": "Turns a slip around to make it match.",
+     "means": "{turn_means}",
+     "next": "{turn_next}"
+    }
+   ],
+   "values": {
+    "trying to make them match, but turning cannot do it | b and d are mirror images; b turned upside down is q, d turned upside down is p": "Your child is trying to make them match, but turning cannot do it. The letters b and d are mirror images. Upside down, b looks like q, and d looks like p.",
+    "trying to make them match, but turning cannot do it | p and q are mirror images; p turned upside down is d, q turned upside down is b": "Your child is trying to make them match, but turning cannot do it. The letters p and q are mirror images. Upside down, p looks like d, and q looks like b.",
+    "has noticed how the two are related | n and u: one turned upside down looks like the other": "Your child has noticed how the two are related. With n and u, one turned upside down looks like the other.",
+    "put the line back at the bottom; trace the stick, then the round part: which side is the round part on?": "Put the line back at the bottom. Trace the stick, then the round part, and ask, \"Which side is the round part on?\"",
+    "say: yes, turned upside down it looks the same; line at the bottom, now which is it?": "Say, \"Yes, turned upside down it looks the same. With the line at the bottom, which is it now?\""
+   }
+  },
+  "find-capitals": {
+   "title": "Find the capital",
+   "about": "This checks whether your child can hear a letter name and find that capital letter among others."
+  },
+  "find-small-look-alikes": {
+   "title": "Small look-alike letters",
+   "about": "The choices are small letters of nearly the same shape, such as b and d. Can your child find the right one?"
+  }
+ }
+}

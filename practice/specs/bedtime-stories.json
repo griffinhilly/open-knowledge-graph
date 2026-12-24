@@ -1,0 +1,294 @@
+{
+ "topic": "bedtime-stories",
+ "understand": {
+  "what": "a bedtime story is one shared before sleep | read from a book or told",
+  "slow-down": "a quiet voice and a slow pace can make the same story feel calmer",
+  "part": "a story can stop tonight and go on tomorrow",
+  "own-way": "families do it in different ways | any story the family enjoys can be one"
+ },
+ "can": {
+  "calm": {
+   "claim": "transfer",
+   "does": "changes voice or pace to make a story quieter for a sleepy toy"
+  },
+  "carry-on": {
+   "claim": "explain",
+   "does": "tells what happened so far when a story goes on the next night"
+  },
+  "picture": {
+   "claim": "produce",
+   "does": "listens without pictures and tells or shows what they imagined"
+  },
+  "lead": {
+   "claim": "produce",
+   "does": "leads one part of the story time"
+  },
+  "day": {
+   "claim": "produce",
+   "does": "turns the day into a small story"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "wide-awake-toy",
+   "can": "calm",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "line": [
+      "The little boat went home across the dark water.",
+      "The bear pulled up the blanket and shut one eye.",
+      "The snow came down on the roof, and the street was still.",
+      "The cat turned around three times and lay down."
+     ]
+    }
+   },
+   "materials": "a soft toy | a blanket or towel",
+   "setup": "child tucks the toy in | adult tells it much too fast and loudly: {line}",
+   "ask": "say: oh no, toy is wide awake; how could we tell it for sleeping time? | child tells it, or tells adult how to | slower, softer or lower are all good ways",
+   "watch": [
+    {
+     "see": "goes slower or softer",
+     "means": "may know how a voice can calm a story",
+     "next": "ask: what else could we make quiet?"
+    },
+    {
+     "see": "tells adult to whisper",
+     "means": "knows a way and gives it as a rule",
+     "next": "adult does it, child listens and decides if toy is sleepy"
+    },
+    {
+     "see": "makes it louder and sillier",
+     "means": "may like the joke more | fine, but it wakes everyone up",
+     "next": "play it in the daytime"
+    },
+    {
+     "see": "stops the story, just pats the toy",
+     "means": "another good way to calm",
+     "next": "adult says the line very slowly while child pats"
+    }
+   ],
+   "safety": "toy bedding is for the toy | keep soft toys and loose blankets out of the sleeping place of a baby under one"
+  },
+  {
+   "id": "two-night-story",
+   "can": "carry-on",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "Nia found a tiny door at the bottom of a tree. She knocked. A small voice said, \"Come back tomorrow, I am in the bath.\"",
+      "two": "Nia came back and knocked again. A mouse with wet ears opened the door. They had tea and toast, and Nia went home to bed.",
+      "key": "a tiny door, and a voice that said to come back"
+     },
+     {
+      "one": "A lighthouse was lonely at night. It blinked its light at the sea, and nobody blinked back. Then, far away, it saw one small light.",
+      "two": "The small light came closer. It was a fishing boat going home. The boat blinked good night, and the lighthouse was happy.",
+      "key": "a lonely lighthouse saw a small light"
+     },
+     {
+      "one": "An old bus had driven all day. It was slow and sleepy. One little hedgehog was still sitting on the back seat.",
+      "two": "The hedgehog had missed his stop. The bus drove him all the way to his hedge. Then they both slept there until morning.",
+      "key": "a hedgehog was still on the sleepy bus"
+     }
+    ]
+   },
+   "materials": "none | a book with a paper bookmark works too",
+   "setup": "first night, tell part one: {one} | say: the rest is for tomorrow",
+   "ask": "next night ask: what happened so far? | wait | then tell part two: {two} | the main thing from part one: {key}",
+   "watch": [
+    {
+     "see": "tells the main thing, in own words",
+     "means": "may be holding a story over a whole day",
+     "next": "ask what they think comes next, then tell part two"
+    },
+    {
+     "see": "remembers one small bit",
+     "means": "one bit is a way back in",
+     "next": "say that bit, then add the rest"
+    },
+    {
+     "see": "remembers nothing, or is too tired",
+     "means": "a day is long, and sleepy is not the same as forgetting",
+     "next": "tell part one again, then part two"
+    },
+    {
+     "see": "wants part two on the first night",
+     "means": "the story has caught them",
+     "next": "tell it; keep the two-night way for another time"
+    },
+    {
+     "see": "tells a different story",
+     "means": "may have made it up overnight",
+     "next": "enjoy it, then: in mine there was..."
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "eyes-shut-story",
+   "can": "picture",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "story": [
+      "A small cloud was tired of floating. It came down and lay on a hill. A sheep lay beside it, and they both slept.",
+      "A snail walked all day to see the sea. He got there when the moon came up. He listened to the waves, and then he went into his shell.",
+      "An old boat was tied up for the night. The water rocked it. A duck climbed in, tucked in her head, and stayed."
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "lights low, child lying down or on your lap | eyes shut only if child likes it | tell it slowly, no pictures: {story}",
+   "ask": "ask: what did you see in your head? | any picture is right | adult can tell own picture after",
+   "watch": [
+    {
+     "see": "tells you something they imagined",
+     "means": "may be making pictures from words",
+     "next": "ask about one thing: what color was it?"
+    },
+    {
+     "see": "adds things the story did not say",
+     "means": "imagining does that",
+     "next": "say: I like that; put it in tomorrow"
+    },
+    {
+     "see": "says \"nothing\"",
+     "means": "some people do not see pictures in their head | may be sleepy",
+     "next": "tell what you thought of, or stop there"
+    },
+    {
+     "see": "falls asleep",
+     "means": "the day is done",
+     "next": "nothing more tonight"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "story-helper",
+   "can": "lead",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "choose where we sit",
+      "needs": "a book or a told story",
+      "go": "go on as usual in that place"
+     },
+     {
+      "job": "put in the paper bookmark when we stop",
+      "needs": "a book too long for one night, and a paper bookmark",
+      "go": "read a part, stop, and let your child put the bookmark in"
+     },
+     {
+      "job": "say good night to everyone in the story",
+      "needs": "a book or a told story",
+      "go": "go on as usual, and at the end let your child say good night to each one"
+     },
+     {
+      "job": "choose which toy listens tonight",
+      "needs": "a book or a told story, and two or three soft toys",
+      "go": "go on as usual with that toy beside you"
+     }
+    ]
+   },
+   "materials": "{needs}",
+   "setup": "before the story, give child the job: {job}",
+   "ask": "say: tonight you do this part: {job} | then {go} | same job for a few nights if child likes it",
+   "watch": [
+    {
+     "see": "does the job own way",
+     "means": "taking a part in the story time",
+     "next": "thank them; keep it their job"
+    },
+    {
+     "see": "wants every job",
+     "means": "likes being in charge",
+     "next": "one job each; swap tomorrow"
+    },
+    {
+     "see": "does not want a job",
+     "means": "may just want to listen",
+     "next": "you do it; offer again another night"
+    },
+    {
+     "see": "uses the job to make bedtime longer",
+     "means": "a common thing to try",
+     "next": "say kindly: one time, then the light goes out"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "toy-had-a-day",
+   "can": "day",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "hero": [
+      "a toy bear",
+      "a small fox",
+      "a sleepy dragon",
+      "a very old turtle"
+     ]
+    }
+   },
+   "materials": "a soft toy, or none",
+   "setup": "lights low | the hero is {hero}",
+   "ask": "adult begins: today, {hero}... | tell one small thing that really happened today | child adds the next thing | adult ends it: and then {hero} went to bed",
+   "watch": [
+    {
+     "see": "adds something from the day",
+     "means": "may be turning the day into a story",
+     "next": "ask: and then?"
+    },
+    {
+     "see": "makes the hero do something silly",
+     "means": "playing with the story",
+     "next": "follow it; end it quietly"
+    },
+    {
+     "see": "brings up something hard from the day",
+     "means": "may want to talk about it",
+     "next": "listen, put the story down for now"
+    },
+    {
+     "see": "listens only",
+     "means": "fine at the end of a day",
+     "next": "adult tells three small things and ends it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "any screen task": "the point is a calm time with a person",
+  "which stories are the right kind for bedtime": "taste and family habit; no wrong answer",
+  "the order of the bedtime routine": "time-sequencing-daily-events covers order",
+  "how fast a child falls asleep": "not a skill and not a test of the story"
+ }
+}

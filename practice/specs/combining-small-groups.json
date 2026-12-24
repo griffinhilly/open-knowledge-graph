@@ -1,0 +1,383 @@
+{
+ "topic": "combining-small-groups",
+ "understand": {
+  "all": "two small groups can be put together and counted as one group, even when the things are of different kinds",
+  "once": "each thing gets one number word; the count does not start again at the second group",
+  "anything": "fingers and sounds can be put together too, not only things that can be pushed into a pile",
+  "from-one": "counting everything from one is a right way; going on from the first number is right too"
+ },
+ "can": {
+  "mixed": {
+   "claim": "recognize",
+   "does": "counts two kinds of things as one group"
+  },
+  "fingers": {
+   "claim": "produce",
+   "does": "joins fingers on two hands and shows the same number on one hand"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "tells why the count must not start again at the second group"
+  },
+  "heard": {
+   "claim": "transfer",
+   "does": "joins two groups of sounds"
+  },
+  "hidden": {
+   "claim": "recognize",
+   "does": "tells how many are under a cover after more went in"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "picks one more or one less than there are",
+   "suggests": "may have lost one in mind, or miscounted the dots",
+   "next": "cover two real blocks, slide one more under, count aloud together as you lift"
+  },
+  "shows-the-start": {
+   "looks": "picks as many as were there at first",
+   "suggests": "may not have followed the ones that slid under",
+   "next": "slide one more under and say: and one more goes in"
+  },
+  "shows-what-moved": {
+   "looks": "picks as many as slid under",
+   "suggests": "may show the ones seen last",
+   "next": "lift: these were in there too; cover, and try again"
+  }
+ },
+ "tasks": [
+  {
+   "id": "sock-and-spoon-soup",
+   "can": "mixed",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "2 socks",
+      "y": "3 spoons",
+      "t": 5
+     },
+     {
+      "x": "3 socks",
+      "y": "2 spoons",
+      "t": 5
+     },
+     {
+      "x": "1 sock",
+      "y": "4 spoons",
+      "t": 5
+     },
+     {
+      "x": "4 socks",
+      "y": "1 spoon",
+      "t": 5
+     },
+     {
+      "x": "1 sock",
+      "y": "3 spoons",
+      "t": 4
+     },
+     {
+      "x": "3 socks",
+      "y": "1 spoon",
+      "t": 4
+     }
+    ]
+   },
+   "materials": "{x} | {y} | a few more socks and spoons in the pile | a big empty pot or bowl",
+   "setup": "pot on the floor, never on the stove | pile beside it | child is the cook",
+   "ask": "say: I would like a soup with {x} and {y} in it, please | child puts them in | ask: how many things are in the soup? | answer: {t} | then child orders a soup from you, up to five things, and tells you before you fill the pot how many things it will be",
+   "watch": [
+    {
+     "see": "counts every thing, says {t}",
+     "means": "may count both kinds as one group",
+     "next": "ask: what if one more spoon falls in?"
+    },
+    {
+     "see": "says: {x} and {y}",
+     "means": "true: these are the two parts",
+     "next": "ask: and if we count everything in the pot, whatever it is?"
+    },
+    {
+     "see": "counts only the socks, or only the spoons",
+     "means": "may take: how many, to be about one kind",
+     "next": "say: a sock is one thing, a spoon is one thing; touch each thing in the pot"
+    },
+    {
+     "see": "puts another number of socks or spoons in",
+     "means": "may have lost the order while picking",
+     "next": "say the order again, one kind at a time"
+    },
+    {
+     "see": "goes on cooking, does not answer",
+     "means": "pretending is the fun",
+     "next": "ask as the taster: this tastes of many things; how many?"
+    }
+   ],
+   "safety": "small objects are a choking risk under 3 or if child mouths things | use things too big to swallow | pot stays off the stove"
+  },
+  {
+   "id": "two-hands-then-one",
+   "can": "fingers",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 1,
+      "b": 2,
+      "t": 3
+     },
+     {
+      "a": 2,
+      "b": 1,
+      "t": 3
+     },
+     {
+      "a": 1,
+      "b": 3,
+      "t": 4
+     },
+     {
+      "a": 3,
+      "b": 1,
+      "t": 4
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "both sit at a table, hands on it | a thumb is a finger here",
+   "ask": "say: show {a} on one hand and {b} on the other | ask: how many fingers are up altogether? | then: now show me just as many with one hand only | answer: {t}; on one hand: {t} up | if a finger will not stay up, child presses the others on the table",
+   "watch": [
+    {
+     "see": "says {t}, then shows {t} on one hand",
+     "means": "may know that the number stays when the fingers change",
+     "next": "ask: can you show {t} with two hands in another way?"
+    },
+    {
+     "see": "counts all the fingers that are up from one",
+     "means": "the usual first way, and a right one",
+     "next": "ask for the one hand before counting again"
+    },
+    {
+     "see": "shows {a} or {b} on the one hand",
+     "means": "may keep just one of the two groups",
+     "next": "touch each raised finger on both hands to a finger that goes up on yours"
+    },
+    {
+     "see": "puts up five fingers for any number",
+     "means": "may show a whole hand to mean many",
+     "next": "count the raised fingers of that hand together, fold down what is too many"
+    },
+    {
+     "see": "fingers will not do as told",
+     "means": "fingers are hard to steer",
+     "next": "use your hands: child lifts and folds your fingers"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "toy-starts-again",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 2,
+      "b": 3,
+      "t": 5,
+      "seq": "one, two; then: one, two, three",
+      "bw": "three",
+      "right": "one, two, three, four, five"
+     },
+     {
+      "a": 3,
+      "b": 2,
+      "t": 5,
+      "seq": "one, two, three; then: one, two",
+      "bw": "two",
+      "right": "one, two, three, four, five"
+     },
+     {
+      "a": 2,
+      "b": 2,
+      "t": 4,
+      "seq": "one, two; then: one, two",
+      "bw": "two",
+      "right": "one, two, three, four"
+     },
+     {
+      "a": 1,
+      "b": 3,
+      "t": 4,
+      "seq": "one; then: one, two, three",
+      "bw": "three",
+      "right": "one, two, three, four"
+     },
+     {
+      "a": 1,
+      "b": 4,
+      "t": 5,
+      "seq": "one; then: one, two, three, four",
+      "bw": "four",
+      "right": "one, two, three, four, five"
+     }
+    ]
+   },
+   "materials": "a soft toy | {t} large blocks",
+   "setup": "blocks in two groups, a little apart: {a} on the left, {b} on the right | tell child: Toy wants to know how many there are altogether",
+   "ask": "Toy touches the blocks, one word for each: {seq} | Toy says: {bw} blocks altogether! | ask: is Toy done, or is there something to put right? show Toy how you would count them | answer: {t}; one way: {right}; starting with the right-hand group is right too",
+   "watch": [
+    {
+     "see": "counts on without starting again",
+     "means": "may know that both groups belong to one count",
+     "next": "ask: what did Toy do that made it go wrong?"
+    },
+    {
+     "see": "pushes the blocks together and counts",
+     "means": "a sure way",
+     "next": "ask: did pushing them together change how many there are?"
+    },
+    {
+     "see": "says {a}, then goes on with the others",
+     "means": "a short way that is right too",
+     "next": "ask: how did you know the first group already?"
+    },
+    {
+     "see": "agrees with Toy",
+     "means": "may trust Toy, or have watched the finger and not heard the words",
+     "next": "push the blocks together: is {bw} enough words for all of these?"
+    },
+    {
+     "see": "counts the way Toy did",
+     "means": "may copy what was just heard",
+     "next": "count together, and make a loud voice when you cross to the second group"
+    }
+   ],
+   "safety": "large blocks, too big to swallow"
+  },
+  {
+   "id": "knock-knock-more",
+   "can": "heard",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 2,
+      "b": 3,
+      "t": 5
+     },
+     {
+      "a": 3,
+      "b": 2,
+      "t": 5
+     },
+     {
+      "a": 1,
+      "b": 3,
+      "t": 4
+     },
+     {
+      "a": 3,
+      "b": 1,
+      "t": 4
+     },
+     {
+      "a": 1,
+      "b": 2,
+      "t": 3
+     },
+     {
+      "a": 4,
+      "b": 1,
+      "t": 5
+     },
+     {
+      "a": 1,
+      "b": 4,
+      "t": 5
+     },
+     {
+      "a": 2,
+      "b": 1,
+      "t": 3
+     }
+    ]
+   },
+   "materials": "eight large blocks | a table to knock on",
+   "setup": "child has the blocks, hears you and does not need to see your hand | knock slowly, about one a second",
+   "ask": "say: put out one block for each person who knocks, but wait until all have knocked | knock this many times: {a} | say: and now some more | knock this many times: {b} | say: ready | ask: how many people knocked altogether? | answer: {t}",
+   "watch": [
+    {
+     "see": "puts out {t}",
+     "means": "may join what cannot be seen or pushed together",
+     "next": "child knocks for you; put out one too few and see if it is noticed"
+    },
+    {
+     "see": "puts out {b}",
+     "means": "may keep only the knocks heard last",
+     "next": "knock again, let child put out a block at every knock"
+    },
+    {
+     "see": "puts out two groups, {a} and {b}",
+     "means": "both parts are right",
+     "next": "ask: and all the people at the door together?"
+    },
+    {
+     "see": "puts out a block at each knock, does not wait",
+     "means": "a good way of keeping track",
+     "next": "fine; next time try to hold them on fingers"
+    },
+    {
+     "see": "puts out some other number",
+     "means": "may have missed a knock, or heard one twice",
+     "next": "slower, with a little pause; fewer knocks"
+    }
+   ],
+   "safety": "large blocks, too big to swallow | knock on the table, not close to an ear"
+  },
+  {
+   "id": "more-under-the-cover",
+   "can": "hidden",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "underCover",
+   "params": {
+    "kinds": [
+     "join"
+    ],
+    "max": 5
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "joining things of one kind up to nine, joining under a towel, order of the two groups, counting on from a shut box": "combining-sets-pre-addition; the two pages teach the same idea and should be one",
+  "plus sign": "addition-within-10",
+  "all the ways to split five": "number-bonds-within-5",
+  "2 and 2 on the knocking card": "a child who keeps only one group could not be told from one who mixes them up",
+  "2 and 3 on the two-hands card": "a child who always puts up a whole hand would look right"
+ }
+}

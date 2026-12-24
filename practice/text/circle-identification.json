@@ -1,0 +1,126 @@
+{
+ "title": "Knowing circles",
+ "intro": "A circle is perfectly round and closed, with no corners or straight parts, and the same width whichever way you measure. It is a circle whether tiny or huge. A circle is flat: a ball is solid, but the end of a can shows a circle.",
+ "errors": {
+  "missed-a-plain-one": {
+   "means": "Your child may have stopped early, or may not know the name yet.",
+   "next": "Name two circles together, then look again."
+  },
+  "oval-is-round": {
+   "means": "Your child may think anything round with no corners is a circle.",
+   "next": "Cut out a circle and an oval and draw around each one. Turn each shape inside its own outline. The circle always fits."
+  },
+  "ignores-gap": {
+   "means": "Your child may not have noticed the gap, which is common in young children.",
+   "next": "Run a finger around it and ask, \"Does your finger get all the way?\""
+  },
+  "any-shape": {
+   "means": "Your child may not know the name yet, or may be picking everything.",
+   "next": "Offer two shapes only, one circle and one square."
+  }
+ },
+ "tasks": {
+  "find-easy": {
+   "title": "Find the circles",
+   "about": "This checks whether your child can pick out the circles when they are mixed with squares and triangles."
+  },
+  "find-near-misses": {
+   "title": "Spot the real circles",
+   "about": "Now ovals, rings with a gap and squares are mixed in. Can your child still find every circle?"
+  },
+  "feel-in-a-bag": {
+   "title": "Circle in a bag",
+   "materials": "Thick cardboard cut-outs, each about as wide as your palm: {round}, a square and {near}. A cloth bag or pillowcase.",
+   "setup": "Put the cut-outs in the bag. Your child will feel inside without looking. For you to know, not to read out: {fact}",
+   "say": "\"Find the circle by feel. Pull it out.\" Then, right or wrong, ask, \"What did your fingers feel?\" Put it back, mix them up and do it once more.",
+   "watch": [
+    {
+     "see": "Pulls out the circle and gives a reason that fits, such as the same all around, no corners or no gap.",
+     "means": "Your child may be using the edge as well as the look.",
+     "next": "Ask what felt different about the other two."
+    },
+    {
+     "see": "Pulls out {near}.",
+     "means": "{near_means}",
+     "next": "Lay it beside the circle, run a finger around both edges and look for what is different."
+    },
+    {
+     "see": "Pulls out the square.",
+     "means": "Your child may not know the name circle yet, or grabbed the first one.",
+     "next": "Use only the circle and the square, and let your child look."
+    },
+    {
+     "see": "Finds the circle but gives no reason.",
+     "means": "Knowing it may come before the words for it.",
+     "next": "Offer words while tracing: smooth, round, corner, straight."
+    }
+   ],
+   "safety": "You do the cutting, and keep scissors out of reach. Use a cloth bag only, never plastic.",
+   "values": {
+    "a closed ring of the same size": "a closed ring of matching size",
+    "may be going by mostly round": "Your child may be going by mostly round.",
+    "one curved edge may be enough for this child": "One curved edge may be enough for your child.",
+    "may not have felt the gap": "Your child may not have felt the gap.",
+    "The ring with a gap does not close, so a finger cannot go all the way round. The closed ring is the circle.": "The ring with a gap does not close, so a finger cannot go all the way around. The closed ring is the circle."
+   }
+  },
+  "tiny-and-huge": {
+   "title": "Tiny and huge circles",
+   "materials": "You need {mat}.",
+   "setup": "Clear a space to work.",
+   "say": "\"Make a tiny circle {tiny}.\" Then say, \"Now make a much bigger one {big}.\" Leave both side by side and ask, \"What is the same about them?\"",
+   "watch": [
+    {
+     "see": "Both close up and are roughly round. Wobbly is fine.",
+     "means": "Your child has a picture of a circle at any size.",
+     "next": "Make an egg shape next to one and ask what is different."
+    },
+    {
+     "see": "Says both are round, or both are circles.",
+     "means": "Your child may know that size does not matter.",
+     "next": "Find the biggest circle in the room."
+    },
+    {
+     "see": "Uses a different name for the big one, or says nothing is the same.",
+     "means": "Size may count as part of the shape for your child.",
+     "next": "Put a small lid inside a big lid and trace both edges."
+    },
+    {
+     "see": "The ends do not meet.",
+     "means": "Your child may not notice closing yet, or their hands are still learning.",
+     "next": "Trace around a cup together and stop where you started."
+    }
+   ],
+   "safety": "String is a strangling risk, so stay close and put it away afterward. Playdough is not for eating. Use dough from a shop, or a recipe that cooks it. Raw-flour dough can carry germs, so it is not for play. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "circle-on-a-thing": {
+   "title": "Where is the circle",
+   "materials": "These things: {round}, {flat} and a ball. Paper and a crayon.",
+   "setup": "Put the three things in front of your child: {round}, {flat} and the ball. For you to know: the circle is the flat round end or rim of {round}. The ball is round all over but has no flat end.",
+   "say": "\"One has a flat circle on it. Show me where.\" Then help your child draw around it and look at the shape left on the paper.",
+   "watch": [
+    {
+     "see": "Points to the end or rim of {round}.",
+     "means": "Your child can see a flat shape on a solid thing.",
+     "next": "Ask, \"What else at home would leave a circle?\""
+    },
+    {
+     "see": "Picks the ball.",
+     "means": "Your child may use circle for anything round, which is very common in everyday talk.",
+     "next": "Agree that it is round and say a ball is solid. Compare it with the flat drawn circle."
+    },
+    {
+     "see": "Holds up the whole thing, {round}, and points to no part.",
+     "means": "Your child may have found the right thing but not the flat part.",
+     "next": "Ask which part to draw around."
+    },
+    {
+     "see": "Picks {flat}.",
+     "means": "Your child may not know the name yet.",
+     "next": "Draw around that and {round}, then compare a round edge with corners."
+    }
+   ],
+   "safety": "Use a ball larger than a fist. A thin tape core and other small things are a choking risk for a child under 3. Check a can for sharp edges."
+  }
+ }
+}

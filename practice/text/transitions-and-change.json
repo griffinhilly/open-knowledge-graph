@@ -1,0 +1,236 @@
+{
+ "title": "Transitions and change",
+ "intro": "Your child is learning to manage small switches, such as play to lunch, and big changes, such as a move or a new baby. A change can feel exciting, sad or annoying, or all of these, and not liking it is no fault.",
+ "errors": {},
+ "tasks": {
+  "one-last-thing": {
+   "title": "One last thing",
+   "materials": "Nothing.",
+   "setup": "You will soon have to leave or stop. Here is the moment: {where}. Go to your child, get down low and first look at what your child is doing.",
+   "say": "Say, \"We stop soon. What is your last thing?\" One idea: {last}. Wait while your child does it. Then say, \"That was the last one. Now {next}.\" Give your child something to do on the way: {job}. Keep to it, with no extra five unless you said so before.",
+   "watch": [
+    {
+     "see": "Does the last thing and comes along.",
+     "means": "A clear end may help today.",
+     "next": "Do it the same way next time."
+    },
+    {
+     "see": "Wants one more, and then one more.",
+     "means": "The end is hard.",
+     "next": "Say, \"You want to stay. It is over for today.\" Take their hand and start with the job."
+    },
+    {
+     "see": "Cries or shouts, and comes with you.",
+     "means": "Your child may be sad that it is over, and that is allowed.",
+     "next": "Say, \"It was so nice here.\" You need not cheer your child up."
+    },
+    {
+     "see": "Runs away or drops to the floor.",
+     "means": "It is too much at once, or your child is too tired.",
+     "next": "Keep your child safe and use few words. Leave earlier next time, before your child is worn out."
+    },
+    {
+     "see": "Is badly upset at nearly every switch, most days.",
+     "means": "It is worth a word with someone who knows children's health.",
+     "next": "Talk to your child's doctor. Tell them which switches go well."
+    }
+   ],
+   "safety": "Hold your child's hand near roads and water. Never threaten to leave your child behind, not even as a joke."
+  },
+  "plan-in-a-row": {
+   "title": "A plan in a row",
+   "materials": "Three things that stand for the plan: {things}. Also: {extra}. A bowl for what is over.",
+   "setup": "Lay the things in a row with the first on the left. Say, \"This is Pip's plan: {plan}.\" Touch each one.",
+   "say": "Ask, \"What comes after the first one?\" Put the first one in the bowl and say it is over. Then say, \"Oh, {change}.\" Ask, \"How do we change the row?\" Your child takes away, adds or moves things. Then ask, \"What stays just as it was?\" One way: {fix}. On another day, do this with your own real plan.",
+   "watch": [
+    {
+     "see": "Changes the row and says what stays.",
+     "means": "Your child may see that a plan can change in one place.",
+     "next": "Ask, \"What will Pip think of that?\""
+    },
+    {
+     "see": "Puts everything in the bowl.",
+     "means": "Your child may think the whole plan is off.",
+     "next": "Say, \"Only one thing is different. Which ones can still happen?\""
+    },
+    {
+     "see": "Wants the old plan back.",
+     "means": "Your child may feel with Pip, or like things orderly.",
+     "next": "Say, \"Pip would like that too.\" Then ask, \"What could Pip do about it?\""
+    },
+    {
+     "see": "Plays with the things.",
+     "means": "They are nice to play with.",
+     "next": "Use drawings for the plan in place of real things."
+    }
+   ],
+   "safety": "Use things too big to swallow."
+  },
+  "you-stop-me": {
+   "title": "You stop me",
+   "materials": "You need {need}.",
+   "setup": "Swap places. You are the busy one who does not want to stop. It is nearly time for {next}.",
+   "say": "Say, \"I am {busy}, and I love it. You have to get me to stop. How will you do that?\" Let your child try and grumble a little, in fun. Stop as soon as your child does something that would help you, and say what it was: \"You told me what comes next,\" \"You let me finish\" or \"You took my hand.\" Ask, \"Does that help you too?\"",
+   "watch": [
+    {
+     "see": "Lets you finish, tells you what comes next, or takes you by the hand.",
+     "means": "Your child may know what makes it easier.",
+     "next": "Use that very way with your child tomorrow, and say so."
+    },
+    {
+     "see": "Orders you about: \"Stop now.\"",
+     "means": "Your child is playing the boss as it can sound.",
+     "next": "Say kindly, \"Hm, that makes me want to stay. What else could you try?\""
+    },
+    {
+     "see": "Takes the thing away from you.",
+     "means": "It is quick, and it stings.",
+     "next": "Say, \"Oh, I was not done. What could you ask me first?\""
+    },
+    {
+     "see": "Joins in with what you are doing.",
+     "means": "That is fun too.",
+     "next": "Say, \"Now we both do not want to stop. Who helps us?\""
+    }
+   ],
+   "safety": "Keep it in fun, with no real shouting. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "what-changes-what-stays": {
+   "title": "Changes and stays",
+   "materials": "A toy to be Pip, a second toy as the grown-up, two bowls or two sheets of paper, and some blocks.",
+   "setup": "Say, \"Pip has news: {news}.\" One bowl is for what will be different and one for what stays the same. Blocks stand for the things you name.",
+   "say": "Ask, \"What will be different for Pip?\" Then ask, \"What stays the same?\" Drop in a block for each. Different things could be {different}. Things that stay could be {same}. Then ask, \"What might Pip not know yet? Whom can Pip ask?\" The grown-up toy may say, \"I do not know that yet. I will tell you when I know.\"",
+   "watch": [
+    {
+     "see": "Finds something for both bowls.",
+     "means": "Your child may see that a big change leaves some things as they were.",
+     "next": "Ask, \"How might that be for Pip?\" More than one feeling is fine."
+    },
+    {
+     "see": "Finds only what is different.",
+     "means": "The new part is the loud part.",
+     "next": "Ask, \"{keep}\""
+    },
+    {
+     "see": "Says Pip did something wrong, or could stop it.",
+     "means": "Young children often look for the cause in themselves.",
+     "next": "Say, \"No, grown-ups decided that. It is not because of anything Pip did, said or thought.\""
+    },
+    {
+     "see": "Tells about their own family.",
+     "means": "The story may have touched something.",
+     "next": "Leave the story and listen. Answer truly and briefly."
+    },
+    {
+     "see": "Does not want to play this.",
+     "means": "It may be too near.",
+     "next": "Put it away and do not ask why."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Do not play this on the day your child gets such news. Use blocks too big to swallow. Stop when your child wants to.",
+   "values": {
+    "who does Pip still live with? what does Pip take along?": "Who does Pip still live with? What does Pip take along?",
+    "where will Pip sleep? whose child is Pip still?": "Where will Pip sleep? Whose little one is Pip still?",
+    "who are still Pip's parents? which toy comes along to both homes?": "Who are still Pip's parents? Which toy comes along to both homes?",
+    "who picks Pip up? where does Pip go after class?": "Who picks Pip up? Where does Pip go after class?"
+   }
+  },
+  "goodbye-round": {
+   "title": "A goodbye round",
+   "materials": "You need: {need}.",
+   "setup": "Do this some days before you leave or give away {what}, when nobody is in a hurry.",
+   "say": "Say, \"Soon we leave this behind. Would you like to say goodbye?\" Go round slowly. Your child chooses what to wave to, touch, thank or skip. An idea: {idea}. Ask, \"What comes with us?\" Say one thing you will miss yourself, or one you will not. Do not say, \"The new one will be much better.\"",
+   "watch": [
+    {
+     "see": "Says goodbye to odd little things, such as a door handle.",
+     "means": "Those may be the ones your child knows best.",
+     "next": "Do it too."
+    },
+    {
+     "see": "Does not want to.",
+     "means": "Your child may not feel like it, or not yet.",
+     "next": "Say, \"That is fine. I will say goodbye once. Come if you like.\""
+    },
+    {
+     "see": "Is sad or cross.",
+     "means": "Saying goodbye can bring that.",
+     "next": "Stay close and say, \"It was good here.\""
+    },
+    {
+     "see": "Asks, \"When do we come back?\"",
+     "means": "Forever is hard to grasp.",
+     "next": "Tell the truth: \"We will not live here again,\" or \"We can visit.\" Say it only if it is so."
+    },
+    {
+     "see": "Asks the same thing again for days.",
+     "means": "Your child may need to hear it many times.",
+     "next": "Give the same short answer each time."
+    }
+   ],
+   "safety": "Take your child's hand on stairs and near roads. Use washable, child-safe crayons. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Keep small keepsakes from a child who mouths things."
+  },
+  "true-words-for-big-news": {
+   "title": "True words, big news",
+   "materials": "Yourself, and your child's comfort thing nearby if there is one.",
+   "setup": "Use this only when it is really so: {news}. Know the plan as far as it goes, and agree on the words with the other grown-ups if you can and if that is safe for you. {when} Sit close.",
+   "say": "Say it in two or three short sentences: {words}. Stop and wait. Answer what your child asks, truly and briefly. If you do not know, say, \"I do not know yet. I will tell you when I do.\" Say what happens today and tomorrow. Leave out this: {leave}. Talk about it again another day.",
+   "watch": [
+    {
+     "see": "Goes off to play, or says nothing.",
+     "means": "Children often take news in small bits.",
+     "next": "Stay near and say, \"You can ask me any time.\""
+    },
+    {
+     "see": "Asks the same question again and again.",
+     "means": "Your child may be trying to understand it.",
+     "next": "Give the same true answer each time."
+    },
+    {
+     "see": "Asks, \"Is it because of me?\"",
+     "means": "Many young children think so.",
+     "next": "Say, \"No. Nothing you did, said or thought made this happen.\""
+    },
+    {
+     "see": "Asks, after a death or about it, \"Will you die too? Will I?\"",
+     "means": "This is a common worry. Your child wants to know who will be there.",
+     "next": "Say, \"Everybody dies one day. Most people live until they are very old. I hope to be here with you for a long time.\" If you or someone close is very ill, change this so that it stays true. Name others who look after your child too. Do not promise that you will never die."
+    },
+    {
+     "see": "Is angry, cries, or is glad.",
+     "means": "All of these may come, also mixed.",
+     "next": "Say, \"That is all right. I am here.\" Do not try to cheer your child up."
+    },
+    {
+     "see": "Acts younger, clings, sleeps badly or wets the bed.",
+     "means": "This can happen after a big change.",
+     "next": "Keep meals and bedtime as they were. Give more closeness and no scolding."
+    },
+    {
+     "see": "It does not ease over some weeks, or your child stops playing or eating well.",
+     "means": "It is worth a word with someone who knows children's health.",
+     "next": "Talk to your child's doctor sooner rather than later. If someone has died, ask about help for grieving children."
+    },
+    {
+     "see": "Says they want to die, or want to hurt themselves.",
+     "means": "Some young children do say this, and it does not always mean what an adult would mean. Always take it seriously, also when it seems a joke.",
+     "next": "If your child has hurt themselves or is in danger now, call 911 or go to the emergency room now. If your child may have swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if your child is hard to wake, has a seizure or struggles to breathe. Then stay calm and keep your child with you. Do not leave your child alone. Say, \"I am glad you told me. I will help you.\" Ask once, calmly, in plain words: \"What do you mean? What made you feel like that?\" Do not say, \"You do not mean that.\" In the US, call or text 988, day or night, for advice as a parent or carer. Call your child's doctor today. With your child beside you, or with another grown-up's help, put out of reach all medicines, cleaning products, sharp things, cords, ropes and belts. Guns: keep them out of the home if possible. If not, keep them unloaded and locked, with the bullets locked apart."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Keep no score. Your child does not carry messages or take sides between grown-ups. Get support for yourself too. If you are afraid of the other grown-up, get advice before you tell them or your child about a plan to leave. Call the National Domestic Violence Hotline at 1-800-799-7233, day or night. Call 911 if there is danger now.",
+   "values": {
+    "a quiet time, not just before bed or school": "Choose a quiet time, not just before bed or school.",
+    "as soon as you can, before child hears it from somebody else; somewhere quiet": "Tell your child as soon as you can, before they hear it from somebody else. Go somewhere quiet."
+   }
+  }
+ }
+}

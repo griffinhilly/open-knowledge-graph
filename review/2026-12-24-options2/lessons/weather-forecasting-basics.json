@@ -1,0 +1,11 @@
+{
+ "id": "weather-forecasting-basics",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Forecasters try harder for tomorrow\"",
+   "new": "    - \"Forecasters try much harder for tomorrow\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

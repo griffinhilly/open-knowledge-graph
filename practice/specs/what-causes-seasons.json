@@ -1,0 +1,502 @@
+{
+ "topic": "what-causes-seasons",
+ "understand": {
+  "tilt": "Earth leans, and leans the same way all year | so on one side of its trip the north half leans toward the sun, half a year later the south half does",
+  "light": "high sun: its light lands on a small patch and warms it more | low sun: the same light is spread out",
+  "long": "in summer the sun is also up for longer",
+  "not-near": "Earth is nearest the sun in early January, when the north has winter",
+  "opposite": "the two halves have opposite seasons",
+  "middle": "near the equator the midday sun is high all year, so it stays warm; many places there have a wet and a dry season"
+ },
+ "can": {
+  "where": {
+   "claim": "transfer",
+   "does": "works out who has summer and who has winter in January and in July"
+  },
+  "cause": {
+   "claim": "recognize",
+   "does": "tells what is true about the cause of the seasons from what is not"
+  },
+  "spread": {
+   "claim": "explain",
+   "does": "finds that slanting light covers more ground"
+  },
+  "lean": {
+   "claim": "produce",
+   "does": "shows the season of each half with a leaning ball"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "answers a friend who says summer is when Earth is nearest the sun"
+  }
+ },
+ "errors": {
+  "thinks-january-is-winter-everywhere": {
+   "looks": "says winter for a southern place in January",
+   "suggests": "may think everyone has the same season",
+   "next": "find the place on a map: is it above or below the equator?"
+  },
+  "thinks-july-is-summer-everywhere": {
+   "looks": "says summer for a southern place in July",
+   "suggests": "may think everyone has the same season",
+   "next": "find the place on a map: is it above or below the equator?"
+  },
+  "mixes-the-two-halves": {
+   "looks": "gives a northern place the other season",
+   "suggests": "may not know where the place is, or has turned the halves round",
+   "next": "find it on a map | say: January is winter in the north, summer in the south"
+  },
+  "near-means-summer": {
+   "looks": "says that being near the sun makes summer",
+   "suggests": "this is the most common idea about seasons, also among adults",
+   "next": "ask: then why do Canada and Australia not have summer together?"
+  },
+  "tilt-changes": {
+   "looks": "says that Earth tips back and forth",
+   "suggests": "may have seen a picture that shows two leaning Earths",
+   "next": "carry a leaning ball round a lamp and keep the lean pointing at the same wall"
+  },
+  "other-wrong-idea": {
+   "looks": "calls a wrong statement true",
+   "suggests": "may be new, or sound right",
+   "next": "read the reason, then find it in the lesson"
+  },
+  "doubts-a-true-one": {
+   "looks": "calls a true statement false",
+   "suggests": "may not have met this fact yet",
+   "next": "read the reason, then find it in the lesson"
+  }
+ },
+ "lines": {
+  "summer-or-winter": "is it summer or winter there?",
+  "summer-or-winter.summer": "summer: that half of Earth is leaning toward the sun then",
+  "summer-or-winter.winter": "winter: that half of Earth is leaning away from the sun then",
+  "season-true": "is this true about the seasons?",
+  "season-true.yes": "true: Earth leans the same way all year while it goes around the sun on a path that is almost a circle",
+  "season-true.no": "not true: the seasons come from the way Earth leans, and the lean always points the same way in space",
+  "season-true.near": "true: Earth is nearest the sun in early January, when the north has winter and the south has summer",
+  "season-true.light": "true: in summer the sun stands higher and is up longer; high sun lands on a small patch, slanting light is spread out",
+  "season-true.far": "not true: Earth is nearest in early January, and then the north has winter while the south has summer",
+  "season-true.halves": "true: when one half of Earth leans toward the sun, the other half leans away",
+  "season-true.whole": "not true: when one half of Earth leans toward the sun, the other half leans away and has winter"
+ },
+ "tasks": [
+  {
+   "id": "january-and-july",
+   "can": "where",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "summer-or-winter",
+    "groups": {
+     "summer": "summer",
+     "winter": "winter"
+    },
+    "items": [
+     {
+      "t": "Australia in January",
+      "g": "summer",
+      "e": {
+       "winter": "thinks-january-is-winter-everywhere"
+      }
+     },
+     {
+      "t": "New Zealand in January",
+      "g": "summer",
+      "e": {
+       "winter": "thinks-january-is-winter-everywhere"
+      }
+     },
+     {
+      "t": "the south of Argentina in January",
+      "g": "summer",
+      "e": {
+       "winter": "thinks-january-is-winter-everywhere"
+      }
+     },
+     {
+      "t": "Cape Town, South Africa, in January",
+      "g": "summer",
+      "e": {
+       "winter": "thinks-january-is-winter-everywhere"
+      }
+     },
+     {
+      "t": "Canada in July",
+      "g": "summer",
+      "e": {
+       "winter": "mixes-the-two-halves"
+      }
+     },
+     {
+      "t": "Germany in July",
+      "g": "summer",
+      "e": {
+       "winter": "mixes-the-two-halves"
+      }
+     },
+     {
+      "t": "Japan in July",
+      "g": "summer",
+      "e": {
+       "winter": "mixes-the-two-halves"
+      }
+     },
+     {
+      "t": "Australia in July",
+      "g": "winter",
+      "e": {
+       "summer": "thinks-july-is-summer-everywhere"
+      }
+     },
+     {
+      "t": "New Zealand in July",
+      "g": "winter",
+      "e": {
+       "summer": "thinks-july-is-summer-everywhere"
+      }
+     },
+     {
+      "t": "the south of Chile in July",
+      "g": "winter",
+      "e": {
+       "summer": "thinks-july-is-summer-everywhere"
+      }
+     },
+     {
+      "t": "Cape Town, South Africa, in July",
+      "g": "winter",
+      "e": {
+       "summer": "thinks-july-is-summer-everywhere"
+      }
+     },
+     {
+      "t": "Canada in January",
+      "g": "winter",
+      "e": {
+       "summer": "mixes-the-two-halves"
+      }
+     },
+     {
+      "t": "Germany in January",
+      "g": "winter",
+      "e": {
+       "summer": "mixes-the-two-halves"
+      }
+     },
+     {
+      "t": "Japan in January",
+      "g": "winter",
+      "e": {
+       "summer": "mixes-the-two-halves"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "true-about-seasons",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "season-true",
+    "groups": {
+     "yes": "true",
+     "no": "not true"
+    },
+    "items": [
+     {
+      "t": "Earth leans as it goes around the sun.",
+      "g": "yes",
+      "e": {
+       "no": "doubts-a-true-one"
+      }
+     },
+     {
+      "t": "In Europe, the midday sun is highest in summer.",
+      "g": "yes",
+      "e": {
+       "no": "doubts-a-true-one"
+      },
+      "w": "light"
+     },
+     {
+      "t": "In Europe, summer days are longer than winter days.",
+      "g": "yes",
+      "e": {
+       "no": "doubts-a-true-one"
+      },
+      "w": "light"
+     },
+     {
+      "t": "When the north has summer, the south has winter.",
+      "g": "yes",
+      "e": {
+       "no": "doubts-a-true-one"
+      },
+      "w": "halves"
+     },
+     {
+      "t": "Earth is nearer the sun in January than July.",
+      "g": "yes",
+      "e": {
+       "no": "near-means-summer"
+      },
+      "w": "near"
+     },
+     {
+      "t": "The half that leans toward the sun has summer.",
+      "g": "yes",
+      "e": {
+       "no": "doubts-a-true-one"
+      },
+      "w": "halves"
+     },
+     {
+      "t": "Slanting sunlight warms the ground less.",
+      "g": "yes",
+      "e": {
+       "no": "doubts-a-true-one"
+      },
+      "w": "light"
+     },
+     {
+      "t": "Summer comes when Earth is nearest the sun.",
+      "g": "no",
+      "e": {
+       "yes": "near-means-summer"
+      },
+      "w": "far"
+     },
+     {
+      "t": "The sun gets hotter in summer.",
+      "g": "no",
+      "e": {
+       "yes": "other-wrong-idea"
+      }
+     },
+     {
+      "t": "The whole Earth has summer at the same time.",
+      "g": "no",
+      "e": {
+       "yes": "other-wrong-idea"
+      },
+      "w": "whole"
+     },
+     {
+      "t": "Earth tips back and forth during the year.",
+      "g": "no",
+      "e": {
+       "yes": "tilt-changes"
+      }
+     },
+     {
+      "t": "Earth stands up straight in winter.",
+      "g": "no",
+      "e": {
+       "yes": "tilt-changes"
+      }
+     },
+     {
+      "t": "Winter comes because Earth is far from the sun.",
+      "g": "no",
+      "e": {
+       "yes": "near-means-summer"
+      },
+      "w": "far"
+     },
+     {
+      "t": "Clouds are what makes winter.",
+      "g": "no",
+      "e": {
+       "yes": "other-wrong-idea"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "same-light-more-ground",
+   "can": "spread",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "paper": "squared paper",
+      "count": "count the squares inside each line"
+     },
+     {
+      "paper": "plain paper",
+      "count": "measure how long and how wide each patch is"
+     }
+    ]
+   },
+   "materials": "a flashlight | a paper tube that fits over the front, such as the core of a toilet roll | {paper} | a pencil | something to measure with, such as a hand's width or a ruler",
+   "setup": "paper flat on the table, dim room | tube over the front of the flashlight: the patch gets a sharper edge | hold the flashlight straight above, about one hand's length from the paper",
+   "ask": "say: this is the sun high in the sky. draw round the bright patch | ask: now I tip the flashlight and keep it just as far away. will the patch be bigger, smaller or the same? brighter or dimmer? | try it, draw round the new patch, compare | {count} | result: tipped, the patch is longer, covers more, and looks dimmer | then ask: which patch is a summer midday, which a winter midday? | answer: the small bright one is summer",
+   "watch": [
+    {
+     "see": "says the same light has to cover more, so each bit gets less",
+     "means": "may have the reason why a low sun warms less",
+     "next": "ask: when in a single day is the sun low? is that the warmest time?"
+    },
+    {
+     "see": "says the patch is smaller, or sees no difference",
+     "means": "the flashlight may have come nearer, or the edge is blurry",
+     "next": "keep the distance with a ruler | tip it more | draw round the brightest part only"
+    },
+    {
+     "see": "says the low sun is weaker, or farther away",
+     "means": "a natural reading of the dimmer patch",
+     "next": "ask: did I change the flashlight? what did I change?"
+    },
+    {
+     "see": "adds that winter days are shorter too",
+     "means": "right, and it matters as well",
+     "next": "ask: so which two things make winter cold?"
+    }
+   ],
+   "safety": "flashlight never into eyes"
+  },
+  {
+   "id": "the-leaning-ball",
+   "can": "lean",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "stop": "leans toward the lamp",
+      "answer": "summer in the north, winter in the south",
+      "then": "winter in the north, summer in the south",
+      "fair": "only the season where you live",
+      "fairmeans": "a right start",
+      "fairnext": "ask: and for someone on the other half?"
+     },
+     {
+      "stop": "leans away from the lamp",
+      "answer": "winter in the north, summer in the south",
+      "then": "summer in the north, winter in the south",
+      "fair": "only the season where you live",
+      "fairmeans": "a right start",
+      "fairnext": "ask: and for someone on the other half?"
+     },
+     {
+      "stop": "leans sideways, neither toward the lamp nor away",
+      "answer": "both halves get the same light: spring in one, fall in the other; standing still, the ball does not show which is which, so \"I cannot tell\" is right too",
+      "then": "again both the same, with spring and fall changed over",
+      "fair": "it is not summer or winter for anyone",
+      "fairmeans": "right, in the parts of the world that have four seasons",
+      "fairnext": "ask: so what do we call the two times in between?"
+     }
+    ]
+   },
+   "materials": "a ball | a paper straw and tape | a pencil line around the ball's middle | a lamp without a sharp glare",
+   "setup": "tape the straw to the top of the ball: it is the North Pole and shows the lean | lamp in the middle of the table or the floor | choose a wall: the straw always leans toward that wall",
+   "ask": "child walks the ball around the lamp, with the straw leaning toward the same wall the whole way | say: stop where the straw {stop} | ask: which half gets the high, strong light now? what season is it in the north? in the south? | answer: {answer} | then ask: walk on half a circle, still leaning toward the same wall. what now? | answer: {then}",
+   "watch": [
+    {
+     "see": "names both halves rightly, and says why",
+     "means": "may understand how one lean makes both seasons",
+     "next": "ask: where on the ball does it hardly change? | answer: around the middle, near the equator"
+    },
+    {
+     "see": "turns the straw so that it always leans to the lamp, or tips it back and forth",
+     "means": "the most usual slip in this model",
+     "next": "say: the straw keeps pointing at the wall | go round again together, slowly"
+    },
+    {
+     "see": "goes by which half is nearer to the lamp",
+     "means": "distance is the idea most people start with",
+     "next": "ask: is the light on that half straight on or slanting? | the real distance to the sun is so great that the lean makes no difference to it"
+    },
+    {
+     "see": "says {fair}",
+     "means": "{fairmeans}",
+     "next": "{fairnext}"
+    }
+   ],
+   "safety": "lamp gets hot: do not touch it, keep paper and cloth away; cord out of the way | no staring into the light"
+  },
+  {
+   "id": "answer-a-friend",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "push": "But closer is always warmer!",
+      "answer": "Earth is closest in early January, when Canada and Europe have winter; the small change in distance does not make the seasons"
+     },
+     {
+      "push": "So why is it hot, then?",
+      "answer": "your half leans toward the sun; the sun stands high, its light is not spread out, and it is up for longer"
+     },
+     {
+      "push": "Then what about Australia?",
+      "answer": "it has summer in January, while Canada has winter; both are the same distance from the sun, so distance cannot be the reason"
+     }
+    ]
+   },
+   "materials": "a map or a globe if you have one",
+   "setup": "play the friend yourself, and be hard to convince",
+   "ask": "say, as the friend: it is hot in summer because Earth is closer to the sun. it is like sitting by a fire | ask: what would you say to me? | push back once: {push} | a good answer: {answer}",
+   "watch": [
+    {
+     "see": "uses a fact that does not fit the friend's idea",
+     "means": "can test an idea against what we know",
+     "next": "change places: now you defend the lean, and your child asks the hard questions"
+    },
+    {
+     "see": "says: no, it is the tilt, and stops there",
+     "means": "knows the word; the reason may still be missing",
+     "next": "ask: what does the tilt do to the sunlight?"
+    },
+    {
+     "see": "agrees with the friend",
+     "means": "the idea makes sense near a fire, and many adults hold it",
+     "next": "say: then the whole Earth would have summer together. does it?"
+    },
+    {
+     "see": "says Earth is a bit nearer at some time of the year",
+     "means": "true: in early January",
+     "next": "ask: and which season does Canada have then?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the four seasons and their signs": "covered by four-seasons",
+  "wet and dry seasons, why the rains move": "later topic",
+  "23.5 degrees": "in the lesson; not needed to understand the cause",
+  "watching the midday shadow all year": "in the lesson: takes months"
+ },
+ "sources": [
+  "https://spaceplace.nasa.gov/seasons/en/",
+  "https://beyondpenguins.ehe.osu.edu/?p=524"
+ ]
+}

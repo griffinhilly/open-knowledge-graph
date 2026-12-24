@@ -1,0 +1,584 @@
+{
+ "topic": "urban-rural-and-suburban",
+ "understand": {
+  "what": "urban = many people and buildings close together; rural = few people, much space between; suburban = at the edge of a city and tied to it, mostly homes",
+  "slide": "there are no sharp lines: it is a scale; countries count differently, and the United States Census only knows urban and rural",
+  "jobs": "most people in the country are not farmers: about 6 in 100 rural jobs in the United States were on farms in 2015; and there are farms and gardens in cities",
+  "mix": "each kind has rich and poor people, apartments and houses, old families and newcomers",
+  "choose": "some choose where they live, others live where there is work, family, a home they can pay for, or land of their people; until 1968 many suburbs in the United States were closed to Black families by written rules",
+  "now": "rural is today, with phones and computers; many places also lack a doctor, a bus or fast internet, and people work to change that"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells from a description which kind of place it is"
+  },
+  "think": {
+   "claim": "recognize",
+   "does": "sees through common wrong ideas about the three"
+  },
+  "need": {
+   "claim": "transfer",
+   "does": "plans the same need in three places"
+  },
+  "near": {
+   "claim": "explain",
+   "does": "shows with counters what close together and far apart change"
+  },
+  "mine": {
+   "claim": "transfer",
+   "does": "judges a real place by several signs"
+  }
+ },
+ "errors": {
+  "one-sign-is-enough": {
+   "looks": "goes by one sign, such as a tree or a house",
+   "suggests": "one word jumps to the eye",
+   "next": "ask: how many people live close by? how far is the next house?"
+  },
+  "country-means-farmer": {
+   "looks": "thinks that all people in the country are farmers",
+   "suggests": "books show farms",
+   "next": "ask: who runs the school, the store, the clinic?"
+  },
+  "country-means-past": {
+   "looks": "thinks that the country is behind the times",
+   "suggests": "old pictures show it so",
+   "next": "ask: what does this person use every day?"
+  },
+  "one-is-better": {
+   "looks": "thinks that one kind is better or that all think so",
+   "suggests": "own place feels right",
+   "next": "ask: for whom, and for what?"
+  },
+  "free-choice": {
+   "looks": "thinks that everybody lives where they want to",
+   "suggests": "it is said so often",
+   "next": "ask: what if there is no work, or the rent is too high?"
+  },
+  "sharp-line": {
+   "looks": "thinks that each place is clearly one of the three",
+   "suggests": "there are three names",
+   "next": "draw a line from very empty to very full and put the place on it"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the little story does not say",
+   "suggests": "may have read fast, or may be guessing",
+   "next": "read the story again together and put a finger on the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-kind-of-place",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "urs",
+    "groups": {
+     "u": "urban",
+     "r": "rural",
+     "s": "suburban"
+    },
+    "items": [
+     {
+      "t": "30 floors, and a subway station in the cellar",
+      "g": "u",
+      "e": {
+       "r": "one-sign-is-enough",
+       "s": "one-sign-is-enough"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Eight bus lines meet at one corner.",
+      "g": "u",
+      "e": {
+       "r": "one-sign-is-enough",
+       "s": "one-sign-is-enough"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "2,000 people live on one block.",
+      "g": "u",
+      "e": {
+       "r": "one-sign-is-enough",
+       "s": "one-sign-is-enough"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "People grow tomatoes on the roof, high above the traffic.",
+      "g": "u",
+      "e": {
+       "r": "one-sign-is-enough",
+       "s": "one-sign-is-enough"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The street never gets dark, and shops close at midnight.",
+      "g": "u",
+      "e": {
+       "r": "one-sign-is-enough",
+       "s": "one-sign-is-enough"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A park lies between towers, and thousands sit in it.",
+      "g": "u",
+      "e": {
+       "r": "one-sign-is-enough",
+       "s": "one-sign-is-enough"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "City hall, three theaters and a hospital are on one street.",
+      "g": "u",
+      "e": {
+       "r": "one-sign-is-enough",
+       "s": "one-sign-is-enough"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The next house is three miles away, the next city a hundred.",
+      "g": "r",
+      "e": {
+       "u": "one-sign-is-enough",
+       "s": "one-sign-is-enough"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "One school bus drives an hour to collect 20 children.",
+      "g": "r",
+      "e": {
+       "u": "one-sign-is-enough",
+       "s": "one-sign-is-enough"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "At night one sees thousands of stars and no lamp.",
+      "g": "r",
+      "e": {
+       "u": "one-sign-is-enough",
+       "s": "one-sign-is-enough"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The nearest hospital is two hours away.",
+      "g": "r",
+      "e": {
+       "u": "one-sign-is-enough",
+       "s": "one-sign-is-enough"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A nurse visits ten homes and drives 150 miles.",
+      "g": "r",
+      "e": {
+       "u": "one-sign-is-enough",
+       "s": "one-sign-is-enough"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The city is far, and one store sells bread, boots and stamps.",
+      "g": "r",
+      "e": {
+       "u": "one-sign-is-enough",
+       "s": "one-sign-is-enough"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Forest all around, and 60 people in the village",
+      "g": "r",
+      "e": {
+       "u": "one-sign-is-enough",
+       "s": "one-sign-is-enough"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Rows of homes with yards; most people work downtown, 20 minutes away.",
+      "g": "s",
+      "e": {
+       "u": "one-sign-is-enough",
+       "r": "one-sign-is-enough"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Each morning a full train leaves for the city, 20 minutes away.",
+      "g": "s",
+      "e": {
+       "u": "one-sign-is-enough",
+       "r": "one-sign-is-enough"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "One of ten towns in a ring around a big city",
+      "g": "s",
+      "e": {
+       "u": "one-sign-is-enough",
+       "r": "one-sign-is-enough"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Homes with garages and a big mall, a short drive from downtown",
+      "g": "s",
+      "e": {
+       "u": "one-sign-is-enough",
+       "r": "one-sign-is-enough"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The city ends, and quiet streets with lawns begin.",
+      "g": "s",
+      "e": {
+       "u": "one-sign-is-enough",
+       "r": "one-sign-is-enough"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Low apartment houses and homes with yards, half an hour from downtown",
+      "g": "s",
+      "e": {
+       "u": "one-sign-is-enough",
+       "r": "one-sign-is-enough"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A town of homes where the city bus has its last stop",
+      "g": "s",
+      "e": {
+       "u": "one-sign-is-enough",
+       "r": "one-sign-is-enough"
+      },
+      "w": "r21"
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-that-so",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "plc",
+    "items": [
+     {
+      "id": "farm",
+      "show": "Ray lives in the country. “So your parents are farmers,” says Kit.",
+      "a": "They may do any kind of work.",
+      "no": {
+       "Of course, all are farmers there.": "country-means-farmer",
+       "There is no other work there.": "country-means-farmer"
+      }
+     },
+     {
+      "id": "net",
+      "show": "Ada lives on a ranch, 40 miles from town. She learns by computer in the morning and helps with the horses after lunch.",
+      "a": "It is a life of today.",
+      "no": {
+       "She lives as people did long ago.": "country-means-past",
+       "Ranches have no electricity.": "country-means-past"
+      }
+     },
+     {
+      "id": "best",
+      "show": "Tom loves the noise of the city. Una loves the quiet of the hills.",
+      "a": "Both, each for themselves.",
+      "no": {
+       "Tom, for more is going on there.": "one-is-better",
+       "Una, for nature is better.": "one-is-better"
+      }
+     },
+     {
+      "id": "pick",
+      "show": "Mr. Sand would like to live near the sea. His work, his mother and an apartment he can pay for are in the city.",
+      "a": "Not everybody can choose freely.",
+      "no": {
+       "He does not really like the sea.": "free-choice",
+       "People always live where they want.": "free-choice"
+      }
+     },
+     {
+      "id": "land",
+      "show": "Many Navajo families live far apart on the Navajo Nation. Some could move to a city. They stay.",
+      "a": "It is the land of their people.",
+      "no": {
+       "They have never seen a city.": "country-means-past",
+       "The city is closed to newcomers.": "not-in-the-story"
+      }
+     },
+     {
+      "id": "count",
+      "show": "In Sweden 200 people living close together count as urban. In Japan it takes 50,000.",
+      "a": "Each country draws the line itself.",
+      "no": {
+       "Sweden has larger people.": "sharp-line",
+       "One of the two has counted wrong.": "sharp-line"
+      }
+     },
+     {
+      "id": "edge",
+      "show": "Field End has 9,000 people, some farms, a train to the city and one tall building.",
+      "a": "something in between",
+      "no": {
+       "urban, for it has a tall building": "one-sign-is-enough",
+       "rural, for it has farms": "one-sign-is-enough"
+      }
+     },
+     {
+      "id": "empty",
+      "show": "“Nobody lives out there,” says Jo from the car window. In the last hour they passed four villages, a school and a clinic.",
+      "a": "Few people is not nobody.",
+      "no": {
+       "Jo is right, for she saw no one.": "one-sign-is-enough",
+       "Only farmers live out there.": "country-means-farmer"
+      }
+     },
+     {
+      "id": "sub",
+      "show": "Bea lives in a suburb, on the fourth floor. “Then it is no suburb,” says Lars. “There all have houses with yards.”",
+      "a": "Suburbs have apartments as well.",
+      "no": {
+       "Lars is right, for a suburb needs yards.": "one-sign-is-enough",
+       "Bea lives in the country, then.": "sharp-line"
+      }
+     },
+     {
+      "id": "doc",
+      "show": "A small town has had no doctor for a year. People get together and pay for a home for a new one.",
+      "a": "People there work on their problems.",
+      "no": {
+       "Nobody ever falls ill in small towns.": "not-in-the-story",
+       "They must like it without a doctor.": "free-choice"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-need-three-places",
+   "can": "need",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "need": [
+      "milk is out, and it is eight in the evening",
+      "a doctor for an earache",
+      "a friend to play with after school",
+      "a dark place to look at stars",
+      "a new book by tomorrow"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "draw three columns: city, suburb, country | the need: {need}",
+   "ask": "child plans for each column: where do you go? how do you get there, without a car and with one? how long does it take? whom do you meet? | mark where it is easiest and where it is hardest | ask: what could the hard place do about it? (a library bus, a doctor by video, sharing rides) | then find a need for which the order is the other way round",
+   "watch": [
+    {
+     "see": "finds something that is easier in the country",
+     "means": "looks at all sides",
+     "next": "ask: and what is easy in a suburb?"
+    },
+    {
+     "see": "gives each a car",
+     "means": "cars are normal to many",
+     "next": "ask: how does somebody of 80 or 12 get there?"
+    },
+    {
+     "see": "says one of them is the best",
+     "means": "most like what they know",
+     "next": "ask: for whom would it be the worst?"
+    },
+    {
+     "see": "knows such a place well",
+     "means": "good",
+     "next": "let child tell what is different from books"
+    }
+   ],
+   "safety": "nobody has to say where they live"
+  },
+  {
+   "id": "close-or-far-apart",
+   "can": "near",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "one store",
+      "one school",
+      "one clinic",
+      "one bus stop"
+     ]
+    }
+   },
+   "materials": "two sheets of paper of the same size | 24 dry beans, coins or paper dots | a ruler or a strip of paper",
+   "setup": "each sheet is a piece of land; each dot is a home: twelve homes per sheet | on sheet one child puts them close together in the middle, on sheet two spread out over the whole sheet",
+   "ask": "child places {thing} once on each sheet, where it is best for all | measures how far it is from the farthest home, on both sheets | ask: where can everybody walk? where does one need a bus or a car? | how long would the pipes and wires have to be? lay a line from home to home | which sheet has room for a field, a wood, a soccer game? | so: what is good and what is hard about each? | now make a sheet that is in between",
+   "watch": [
+    {
+     "see": "sees that each sheet is good for something",
+     "means": "weighs it up",
+     "next": "ask: how could one have a bit of both?"
+    },
+    {
+     "see": "puts the thing in a corner",
+     "means": "has not thought of the others",
+     "next": "ask: who has the longest way?"
+    },
+    {
+     "see": "says that spread out is always nicer",
+     "means": "sees the room",
+     "next": "ask: and if you are ill, or have no car?"
+    },
+    {
+     "see": "builds a town with a center on sheet two",
+     "means": "clever",
+     "next": "ask: is it still rural?"
+    }
+   ],
+   "safety": "beans and coins: choking risk for a child under 3 or one who mouths things; take paper dots then; put them away after"
+  },
+  {
+   "id": "put-it-on-the-line",
+   "can": "mine",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "where we live, without naming the street",
+      "where a person we know lives",
+      "a place from a book or a film",
+      "a place we once visited or saw from a train"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "draw a line: on the left very few people, on the right very many | the place: {place}",
+   "ask": "collect signs together: how far is the next house? how many floors? what do people work at? buses or trains? what is between the homes? what does one hear at night? | child puts the place on the line and gives three reasons | then you say one sign that speaks against it | ask: would a stop farther along the line change much? | what was here 50 years ago: farther left or right? how could you check it?",
+   "watch": [
+    {
+     "see": "uses several signs",
+     "means": "just what is needed",
+     "next": "ask: which one weighs the most?"
+    },
+    {
+     "see": "wants one of the three names",
+     "means": "names are handy",
+     "next": "say: put it between two names; most places are a mix"
+    },
+    {
+     "see": "says what is missing there",
+     "means": "sees a problem",
+     "next": "ask: who could change it?"
+    },
+    {
+     "see": "argues that you are wrong",
+     "means": "good, if there is a reason",
+     "next": "ask for the reason"
+    }
+   ],
+   "safety": "speak of the place, not of your address"
+  }
+ ],
+ "left_out": {
+  "your own address and street": "private",
+  "which kind is healthier or safer": "depends on too much",
+  "ghettos, wealthy areas": "no labels for people"
+ },
+ "sources": [
+  "https://www.census.gov/newsroom/press-releases/2022/urban-rural-populations.html",
+  "https://www.ers.usda.gov/data-products/charts-of-note/84237",
+  "https://ourworldindata.org/urbanization",
+  "https://en.wikipedia.org/wiki/Navajo_Nation",
+  "https://en.wikipedia.org/wiki/Racial_covenant",
+  "https://en.wikipedia.org/wiki/Levittown"
+ ],
+ "lines": {
+  "urs": "which kind of place is this?",
+  "urs.r1": "so many people live there that trains run underground",
+  "urs.r2": "so many buses need a great many riders",
+  "urs.r3": "very many people very close together",
+  "urs.r4": "the garden is in the middle of a city",
+  "urs.r5": "there are enough customers even at night",
+  "urs.r6": "the trees are a park in a city",
+  "urs.r7": "so much in one street needs many people nearby",
+  "urs.r8": "few people, much space",
+  "urs.r9": "the homes lie far apart",
+  "urs.r10": "no city light is near",
+  "urs.r11": "few people share one hospital over a wide area",
+  "urs.r12": "the homes are far apart; not all people there are farmers",
+  "urs.r13": "there are too few customers for three stores",
+  "urs.r14": "few people, much land",
+  "urs.r15": "homes at the edge of a city and tied to it",
+  "urs.r16": "people live here and work in the city nearby",
+  "urs.r17": "towns around a city are its suburbs",
+  "urs.r18": "built for people with cars, close to a city",
+  "urs.r19": "it lies right at the edge of the city",
+  "urs.r20": "suburbs have apartments, too",
+  "urs.r21": "it is tied to the city and lies at its edge",
+  "plc.farm": "what is right?",
+  "plc.farm.why": "in the United States about 6 in 100 rural jobs are on farms; others are in schools, clinics, stores, factories and offices",
+  "plc.net": "what is right?",
+  "plc.net.why": "computers and horses go together well",
+  "plc.best": "who is right?",
+  "plc.best.why": "it depends on what somebody needs and likes",
+  "plc.pick": "what does this show?",
+  "plc.pick.why": "work, money and family decide as well",
+  "plc.land": "what may be a reason?",
+  "plc.land.why": "more Navajo people live in other places than on the Navajo Nation; both are ways to be Navajo",
+  "plc.count": "what does this show?",
+  "plc.count.why": "there is no line in nature between the two",
+  "plc.edge": "what is it?",
+  "plc.edge.why": "one looks at several signs; many places do not fit one name",
+  "plc.empty": "what is right?",
+  "plc.empty.why": "about one person in five in the United States lives in a rural place",
+  "plc.sub": "what is right?",
+  "plc.sub.why": "what counts is that it lies at the edge of a city and is tied to it",
+  "plc.doc": "what does this show?",
+  "plc.doc.why": "far places often lack doctors; it can be changed"
+ }
+}

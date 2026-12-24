@@ -1,0 +1,11 @@
+{
+ "id": "animal-homes-and-habitats",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"To have a pretty house\", \"To have a safe place to lay eggs and raise their babies\", \"Because people taught them to\", \"To hide their food\"]",
+   "new": "  options: [\"To have a pretty house\", \"To have a safe place for eggs and chicks\", \"Because people taught them how to do it\", \"To hide their food\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

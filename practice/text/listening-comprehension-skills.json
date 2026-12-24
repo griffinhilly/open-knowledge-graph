@@ -1,0 +1,223 @@
+{
+ "title": "Listening and understanding",
+ "intro": "Your child is learning that listening means making sense of what is said, which does not require sitting still or looking at the speaker. A good listener asks when something is unclear, finds what a story is mostly about and passes things on in their own words.",
+ "errors": {
+  "small-thing": {
+   "means": "Your child may remember the story and not yet weigh what matters.",
+   "next": "Ask, \"Was it there all the time, or just for a moment?\""
+  },
+  "last-thing-heard": {
+   "means": "The last thing may have stayed in your child's mind.",
+   "next": "Tell the story again and ask at each sentence who or what it is about."
+  },
+  "not-in-story": {
+   "means": "Your child may be guessing, or may not have followed.",
+   "next": "Tell a shorter story yourself, with toys."
+  }
+ },
+ "tasks": {
+  "which-one-do-you-mean": {
+   "title": "Which one do you mean?",
+   "materials": "You need {things}.",
+   "setup": "Lay them out in front of your child. Say, \"If something is not clear, ask me. Good listeners ask.\" Mix in one or two clear requests, so that not every one is a riddle.",
+   "say": "Keep your hands still, look at your child and say once, \"{say}\" Wait about ten seconds. When your child asks, answer, \"{fix}.\" If your child just takes one, ask, \"How did you know what I meant?\" For you, what is missing: {gap}.",
+   "watch": [
+    {
+     "see": "Asks which one, where, or what you mean.",
+     "means": "Your child may notice that something is missing.",
+     "next": "Say, \"Good question, I did not tell you.\" Then let your child give you a riddle like this."
+    },
+    {
+     "see": "Takes one straight away.",
+     "means": "It is a sensible guess, and common.",
+     "next": "Say, \"I was thinking of something else. What could you have asked me?\""
+    },
+    {
+     "see": "Stops and looks from one to the other.",
+     "means": "The noticing has begun; the asking is still to come.",
+     "next": "Say, \"You look unsure. What do you need to know?\""
+    },
+    {
+     "see": "Holds up each one in turn.",
+     "means": "Your child is asking without words.",
+     "next": "Answer, and give the words: \"You were asking me, this one?\""
+    }
+   ],
+   "safety": "Use nothing sharp, hot or breakable.",
+   "values": {
+    "the one nearest to me": "The one nearest to me",
+    "the biggest one": "The biggest one",
+    "under the chair": "Under the chair",
+    "the towel, so the toy can be tucked in": "The towel, so the toy can be tucked in"
+   }
+  },
+  "build-what-i-build": {
+   "title": "Build what I build",
+   "materials": "Two of each, one for you and one for your child: a plastic cup, a spoon, a sock and a book. A big box, or one more book standing open, as a wall between you.",
+   "setup": "Sit side by side with the wall between you, so that in front and behind mean the same for both of you. Neither can see the other side. In front means the side near you. This round, {first}.",
+   "say": "The one who tells says each line once, and builds it too. To start with: \"{lines}\" The listener may ask. Lift the wall and compare. Ask, \"Where did we go different? Was it the telling or the listening?\" Then make up a new one and swap.",
+   "watch": [
+    {
+     "see": "Builds one that matches.",
+     "means": "Your child may have kept each part and its place.",
+     "next": "Use one more thing next time."
+    },
+    {
+     "see": "Has the things but in the wrong places.",
+     "means": "The place words are the hard part.",
+     "next": "Do that line again, with both of you looking."
+    },
+    {
+     "see": "Asks, \"This way or that way?\"",
+     "means": "That is a good listener.",
+     "next": "Answer, and say that the question helped."
+    },
+    {
+     "see": "When telling, says \"Put it here.\"",
+     "means": "It is hard to know what the other person cannot see.",
+     "next": "Say, \"I can't see here. Next to what?\""
+    },
+    {
+     "see": "Peeks.",
+     "means": "Your child wants to get it right.",
+     "next": "That is fine for a first go. Then turn the seats back to back."
+    }
+   ],
+   "safety": "Use an empty plastic cup. Set up the wall yourself so that it cannot fall.",
+   "values": {
+    "your child tells first: you whisper one line at a time, and build only what child then says aloud": "your child tells first: you whisper one line at a time, and build only what your child then says aloud"
+   }
+  },
+  "that-was-not-it": {
+   "title": "That was not it",
+   "materials": "Nothing to gather.",
+   "setup": "Sit close, with no pictures. Tell this once: \"{story}\"",
+   "say": "\"Now I tell it again. Shout stop if I get something wrong.\" The second time, say {wrong} in place of {right} wherever it comes, in the same voice. Ask, \"What was it before?\" It was {right}. Then tell it the first way, with other words that mean the same: {same}. Ask, \"Is it still the same story? Why?\" It is, because it means the same. A child who hears the new word has listened well.",
+   "watch": [
+    {
+     "see": "Stops you and says what it was.",
+     "means": "Your child may have kept the story in mind.",
+     "next": "Change two things next time."
+    },
+    {
+     "see": "Stops you and cannot say what it was.",
+     "means": "Your child noticed that it was different.",
+     "next": "Tell the first one again and let your child catch it."
+    },
+    {
+     "see": "Lets it go by.",
+     "means": "Your child missed it, or was too polite to say.",
+     "next": "Use a sillier change and say that you need help to get it right."
+    },
+    {
+     "see": "Stops you all the time.",
+     "means": "Stopping is the fun.",
+     "next": "Let the toy be the one who gets three stops."
+    },
+    {
+     "see": "Likes the new one better.",
+     "means": "Your child is following well.",
+     "next": "Tell on from there, together."
+    }
+   ],
+   "values": {
+    "say \"Nina's tooth came out\" for \"Nina lost a tooth\"": "say \"Nina's tooth came out\" for \"Nina lost a tooth\"",
+    "say \"took it home\" for \"led it home\"": "say \"took it home\" for \"led it home\"",
+    "say \"little\" for \"small\"": "say \"little\" for \"small\"",
+    "say \"in the middle\" as \"halfway across\"": "say \"halfway across\" for \"in the middle\""
+   }
+  },
+  "take-a-message": {
+   "title": "Take a message",
+   "materials": "Nothing to gather.",
+   "setup": "The message is for {to}. Tell your child who it is for before you say it.",
+   "say": "Say once, \"Please tell them: {msg}\" Your child goes and tells. Then find out what got there: ask the one who was told, or go by what you heard yourself. What has to get there: {core}. Your child's own words are just as good.",
+   "watch": [
+    {
+     "see": "Gets the main thing there, in their own words.",
+     "means": "Your child may have understood it as well as repeated it.",
+     "next": "Send a message with one more part."
+    },
+    {
+     "see": "Gets only the last part there.",
+     "means": "It was a lot to hold in mind.",
+     "next": "Send a shorter one, or have your child say it once to you before going."
+    },
+    {
+     "see": "Says it word for word but cannot say what it means.",
+     "means": "Your child has kept the sound of it.",
+     "next": "Ask, \"So what do they have to do?\""
+    },
+    {
+     "see": "Comes back to ask.",
+     "means": "That is just what a good listener does.",
+     "next": "Tell it again, gladly."
+    },
+    {
+     "see": "Forgets on the way.",
+     "means": "Something came in between.",
+     "next": "Draw one small picture for your child to carry."
+    }
+   ],
+   "safety": "Stay indoors, with no stairs or doors to the street on the way. Walk, on a clear floor.",
+   "values": {
+    "somebody else at home, in the next room": "somebody else at home who is in the next room",
+    "you play a neighbor in the next room: say the message, then go there and put on another voice": "you, playing a neighbor: after you say the message, go to the next room and answer in another voice",
+    "a toy sits in the next room, and you listen from the door": "a toy in the next room, while you listen from the door"
+   }
+  },
+  "in-one-breath": {
+   "title": "In one breath",
+   "materials": "A toy that comes late.",
+   "setup": "Tell this story, with no pictures: \"{story}\"",
+   "say": "The toy comes in and says, \"I missed it! What was it about? Tell me in one breath.\" For you, more or less: {main}. Small things that are not the main thing: {small}. Then the toy asks one question about the story.",
+   "watch": [
+    {
+     "see": "Tells who and what happened, in a few words.",
+     "means": "Your child may be able to pick out what matters.",
+     "next": "Do the same with a book you both know."
+    },
+    {
+     "see": "Tells every bit, one after another.",
+     "means": "Your child remembers well; choosing is the next step.",
+     "next": "Say, \"The toy has to go! Only the most important bit.\""
+    },
+    {
+     "see": "Tells one small thing.",
+     "means": "It was the best bit for your child.",
+     "next": "Say, \"That was in it. And what was the trouble?\""
+    },
+    {
+     "see": "Gives only a word, such as the tap, the soup or the dog.",
+     "means": "It is a start.",
+     "next": "Ask, \"And what happened?\""
+    },
+    {
+     "see": "Would rather act it out.",
+     "means": "It shows that the story was understood.",
+     "next": "Let your child act, and put it into one sentence yourself."
+    }
+   ]
+  },
+  "mostly-about": {
+   "title": "Mostly about what?",
+   "about": "Your child listens to a short story and taps the thing it is mostly about."
+  }
+ },
+ "lines": {
+  "kite-story": "A tree had caught Ana's kite. Dad shook a branch. Ana pulled the string. The wind gave a big puff, and it was free. A dog barked. What is this story mostly about? Tap it.",
+  "kite-story.why": "All of it is about the kite. It was stuck and then it was free. The dog comes in only at the end.",
+  "shoe-story": "Omar looked under the bed. He looked behind the chair. He hopped to the door on one foot, with only a sock on the other. There it was at last, beside the umbrella. What is this story mostly about? Tap it.",
+  "shoe-story.why": "Omar was looking for his shoe the whole time. The umbrella was only beside it.",
+  "snail-story": "A snail wanted to cross the path. Slowly it went round a rock. Slowly it went past a leaf. When the moon came up, it was across. What is this story mostly about? Tap it.",
+  "snail-story.why": "The snail crosses the path all through the story.",
+  "book-story": "Lily had read it three times. She read it on a chair. She read it in bed. She turned the last page and began again. Even the cat had to listen. What is this story mostly about? Tap it.",
+  "book-story.why": "Lily reads the book again and again. The cat only listens at the end.",
+  "drum-story": "Bang, bang! went Leo in the kitchen. Bang, bang! he went under the tree. Grandma laughed, put on her hat and marched behind him. What is this story mostly about? Tap it.",
+  "drum-story.why": "Leo bangs the drum all through the story.",
+  "rain-story": "It tapped on the roof of the bus. It ran down the windows. It filled an old cup in the yard. The frog was very happy. What is this story mostly about? Tap it.",
+  "rain-story.why": "The rain falls on everything in the story. The frog comes only at the end.",
+  "bicycle-story": "First the bell fell off Mia's bicycle. Then a wheel came off. Mia and Grandpa worked all day to mend it. Now she rides past the cow every morning. What is this story mostly about? Tap it.",
+  "bicycle-story.why": "The bicycle breaks, is mended and is ridden again. The cow comes only at the end."
+ }
+}

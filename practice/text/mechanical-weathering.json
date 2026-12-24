@@ -1,0 +1,146 @@
+{
+ "title": "Mechanical weathering",
+ "intro": "Your child is learning that ice, rubbing, roots, animals, heat and cold can break rock into smaller pieces of the same rock. Weathering breaks, and erosion carries away.",
+ "errors": {
+  "mixes-the-breakers": {
+   "means": "Several breakers can work on the same rock.",
+   "next": "Ask, \"What touches the rock here, and what does it do: push, rub or grow?\""
+  },
+  "breaking-makes-new-stuff": {
+   "means": "Powder looks quite different from a block.",
+   "next": "Rub two sugar cubes. Ask, \"Is the powder still sugar? How could we tell?\""
+  },
+  "weathering-is-carrying": {
+   "means": "The two often happen on the same day in the same place.",
+   "next": "Ask, \"Is it breaking where it is, or is it on the move?\""
+  },
+  "cold-alone-does-it": {
+   "means": "Frost and cold go together, so your child may think cold itself breaks rock.",
+   "next": "Ask, \"What happens in a crack that is dry?\""
+  },
+  "rock-never-breaks": {
+   "means": "Rock is a sign of hardness, so your child may think only a strong sudden force breaks it.",
+   "next": "Ask, \"How did the mountain stream get so many small stones?\""
+  }
+ },
+ "tasks": {
+  "who-broke-it": {
+   "title": "Who broke it?",
+   "about": "This checks whether your child can find out what broke the rock."
+  },
+  "think-like-a-crack": {
+   "title": "Think like a crack",
+   "about": "This checks whether your child can predict where rock breaks faster and what the pieces are."
+  },
+  "beans-that-push": {
+   "title": "Beans that push",
+   "materials": "A small plastic cup, dry beans to fill it to the brim, water, {load} and a bowl to stand it in.",
+   "setup": "Fill the cup with beans, pour in water until it reaches the rim, and stand it in the bowl. Cover it with {load}.",
+   "say": "Ask, \"What will be different tomorrow?\" Look in the evening and the next morning. Usual result: the beans swell, rise above the rim and lift or crack the cover. Ask, \"Nobody pushed hard or fast. What did it? What in a rock could push like that?\" A root that gets thicker, or water that freezes. Ask, {more}. Ask, \"What is different in a real rock?\" It is far harder, so it takes years.",
+   "values": {
+    "how much could they lift? next time add a second stone": "\"How much could they lift?\" Next time add a second stone",
+    "where did the lid crack first? why there?": "\"Where did the lid crack first? Why there?\""
+   },
+   "watch": [
+    {
+     "see": "Links the slow push to roots or ice.",
+     "means": "Your child has the idea behind splitting rock.",
+     "next": "Ask, \"Which would you bet on, one big push or a thousand small ones?\""
+    },
+    {
+     "see": "Says the beans grew like plants.",
+     "means": "They only soaked up water so far.",
+     "next": "Ask, \"Did they get leaves? What went into them?\""
+    },
+    {
+     "see": "Nothing moved.",
+     "means": "The cup was not full, or the load was too heavy.",
+     "next": "Fill it to the very top and use a lighter load. Very old beans swell less."
+    }
+   ],
+   "safety": "Dry beans: choking risk for a child under 3 or one who mouths things. A bean in the nose or ear swells when damp: do not poke or rinse, get medical help at once. Soaked raw beans are not for eating: throw them away after. Use a plastic cup, not glass. Use playdough from a shop, or a recipe that cooks the dough, never dough made with raw flour. It is not for eating. Many contain wheat: check for allergy. Keep it from pets (salt). Keep the stone low over the table, away from toes."
+  },
+  "rub-and-look": {
+   "title": "Rub and look",
+   "materials": "You need {pair}, a sheet of dark paper and a sheet of white paper.",
+   "setup": "Hold both low over the paper. Rub them slowly together thirty times.",
+   "say": "Ask, \"What will lie on the paper?\" Rub. Ask, \"Is that a new stuff, or the same in small? How could we find out?\" Then {test}. Answer: {ans}. Ask, \"Which edges got rounder? Where does nature rub stones like this, for years and years?\"",
+   "values": {
+    "look at the dust through a magnifying glass: the same colors and grains as in the stone?": "look at the dust through a magnifying glass and ask, \"Are the colors and grains the same as in the stone?\"",
+    "stir the dust into a spoon of water: does it vanish as sugar does?": "stir the dust into a spoon of water and ask, \"Does it vanish as sugar does?\"",
+    "compare the color of the dust with each of the two": "compare the color of the dust with each of the two"
+   },
+   "watch": [
+    {
+     "see": "Says it is the same stuff, only smaller.",
+     "means": "Your child has the most important point.",
+     "next": "Ask, \"And rust on a nail: is that the same stuff too?\""
+    },
+    {
+     "see": "Says it turned into sand.",
+     "means": "That is a good word for it.",
+     "next": "Ask, \"Sand of what? Where was it a minute ago?\""
+    },
+    {
+     "see": "Hardly any dust.",
+     "means": "Both are too hard or too smooth.",
+     "next": "Take rougher ones, or press a little more."
+    }
+   ],
+   "safety": "Rub slowly, only thirty times, faces well back, no blowing: dust and crumbs can get into eyes, and stone dust is bad to breathe. Take the dust up with a damp cloth after. No banging, no hammer. Small things: choking risk for a child under 3 or one who mouths things. Count them and put them away after. Magnifying glass away from the sun, also when put away: it can start a fire. Never look at the sun through it. Take stones only from where taking them is allowed. Wash hands after."
+  },
+  "crack-detective": {
+   "title": "Crack detective",
+   "materials": "Paper and a pencil.",
+   "setup": "Walk along {place} together. Choose three cracks or broken spots.",
+   "say": "Ask at each, \"What broke this? What is your evidence?\" Suspects: {sus}. Write it like a detective: suspect, clue, how sure. Ask, \"Is the bit that broke off still here? If not, who carried it away?\" That part is erosion. Ask, \"What will this spot look like in ten years?\"",
+   "watch": [
+    {
+     "see": "Names a clue, such as a root in the crack.",
+     "means": "Your child argues from evidence.",
+     "next": "Ask, \"Could there be two suspects who helped each other?\""
+    },
+    {
+     "see": "Says it is just old.",
+     "means": "Old is not a cause.",
+     "next": "Ask, \"What happened to it in all those years?\""
+    },
+    {
+     "see": "Names a suspect that cannot have been there.",
+     "means": "For example, frost where it never freezes.",
+     "next": "Ask, \"Does it ever get that cold here?\""
+    }
+   ],
+   "safety": "Streets: hold hands, stay off the road and driveways. Stay well back from the foot and the edge of cliffs, quarries and road cuts: stones can fall at any time. No climbing on old walls. No fingers in holes: animals may live there. Pull out nothing, break off nothing."
+  }
+ },
+ "lines": {
+  "who-broke-it": "What did the breaking? Tap one. Then tap the check mark.",
+  "who-broke-it.ice": "Ice did it: water got into cracks, froze, needed more room and pushed.",
+  "who-broke-it.rub": "Rubbing and knocking did it: hard bits hit or scrape and wear the rock down.",
+  "who-broke-it.life": "Living things did it: roots push as they grow thicker, and animals dig and drill.",
+  "who-broke-it.r2": "Water under the road froze and thawed many times. Cars then break the weak spots.",
+  "who-broke-it.r4": "Water needs about a tenth more room when it freezes.",
+  "who-broke-it.r10": "The ice only carries. The stones in it do the scraping.",
+  "who-broke-it.r11": "Each shoe with a little grit under it rubs off a tiny bit.",
+  "who-broke-it.r13": "The water spins stones in one place, and they drill.",
+  "mech-why.freeze": "Where does ice break more rock? Tap one. Then tap the check mark.",
+  "mech-why.freeze.why": "Each thaw lets new water into the crack, and each frost pushes again.",
+  "mech-why.dry": "What does the frost do to it? Tap one. Then tap the check mark.",
+  "mech-why.dry.why": "It is the freezing water that pushes, not the cold.",
+  "mech-why.granite": "What is the gravel made of? Tap one. Then tap the check mark.",
+  "mech-why.granite.why": "Breaking makes pieces smaller and changes nothing in what they are made of.",
+  "mech-why.carry": "Which part is erosion? Tap one. Then tap the check mark.",
+  "mech-why.carry.why": "Weathering breaks the rock, and erosion carries it off.",
+  "mech-why.desert": "Why? Tap one. Then tap the check mark.",
+  "mech-why.desert.why": "The outside warms and cools faster than the inside, and that strains the rock.",
+  "mech-why.help": "Why do the pieces wear away faster than the boulder? Tap one. Then tap the check mark.",
+  "mech-why.help.why": "Breaking makes new outsides. So mechanical weathering helps chemical weathering.",
+  "mech-why.pebble": "Which has been in the river longer, most likely? Tap one. Then tap the check mark.",
+  "mech-why.pebble.why": "Knocking takes the corners off bit by bit.",
+  "mech-why.level": "How can small forces lower a mountain? Tap one. Then tap the check mark.",
+  "mech-why.level.why": "A crumb a day adds up. Weathering breaks, and rivers carry the bits away.",
+  "mech-why.fill": "Why? Tap one. Then tap the check mark.",
+  "mech-why.fill.why": "With no water in the crack there is no ice and no push."
+ }
+}

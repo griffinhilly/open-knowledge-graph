@@ -1,0 +1,123 @@
+{
+ "title": "Showing what things are made of",
+ "intro": "Your child is learning how a picture shows what something is made of. Smooth, shiny things show small bright spots with sharp edges, or a mirror picture, while dull, rough things spread the light so it changes softly. Each stuff has its own signs, such as hairs for fur, and a painter can show them all with the same smooth paint.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two names that belong together.",
+   "next": "Say both names and what is different about them. Then play again."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or may have tapped too fast.",
+   "next": "Read the clue again and look the word up in the lesson together."
+  }
+ },
+ "tasks": {
+  "what-is-it-made-of": {
+   "title": "What is it made of?",
+   "about": "This checks whether your child can name the stuff from the way it is drawn."
+  },
+  "the-spot-that-follows-you": {
+   "title": "The spot that follows you",
+   "materials": "Two things to compare ({sh}, and {du}), one lamp, and paper and pencil.",
+   "setup": "Set both side by side under the lamp, in a dim room.",
+   "say": "Ask, \"Where is the brightest place on each? How sharp is its edge?\" Keep the things still, ask your child to move their head from side to side, and ask, \"What does the bright place do?\" Usually on {sh} it is small and sharp and moves with you, while on {du} the light is spread out and stays. Then draw both with the same pencil. Ask, \"What did you have to leave white, and where was it white with a hard edge?\"",
+   "watch": [
+    {
+     "see": "Leaves a small white spot with a sharp edge on the shiny one.",
+     "means": "Your child has found the sign of shine.",
+     "next": "Ask your child to draw the dull one as if it were wet."
+    },
+    {
+     "see": "Colors the shiny one all pale or gray.",
+     "means": "Shiny is not a color.",
+     "next": "Ask, \"What is the darkest place on it?\" It is often right beside the brightest."
+    },
+    {
+     "see": "Sees the window or the lamp in it.",
+     "means": "That is right: it is what the bright spot is.",
+     "next": "Ask, \"How many lamps can you find in it?\""
+    },
+    {
+     "see": "Sees no difference.",
+     "means": "Too much light comes from all sides.",
+     "next": "Turn off the others and come closer with the lamp."
+    }
+   ],
+   "safety": "Use a flashlight or a cool LED lamp, never into eyes. An ordinary bulb gets hot, so a grown-up moves the lamp. Put the cord where nobody trips. A lid or pan must be cold and clean, with no sharp edges. A grown-up holds a cup or plate that can break. Clear the floor in a dim room."
+  },
+  "fur-brass-and-wool": {
+   "title": "Fur, brass and beads",
+   "materials": "The Arnolfini Portrait by Jan van Eyck, 1434, which a grown-up opens at nationalgallery.org.uk, where one can zoom in, or a library book.",
+   "setup": "Look at the whole picture first, then find {find}.",
+   "say": "Ask, \"How would this feel, if it were real? What makes you think so?\" Go as close as the picture allows and ask, \"Which marks did the painter make to show that?\" For you, look for {see}. Then ask, \"How does the painting itself feel, do you think?\" It is flat, nearly smooth wood, and nobody may touch it. Your child tries the same marks on a scrap of paper.",
+   "watch": [
+    {
+     "see": "Points to marks, not only to the thing.",
+     "means": "Your child sees how it is done.",
+     "next": "Ask your child to find another stuff with quite other marks."
+    },
+    {
+     "see": "Says it looks like a photo.",
+     "means": "It was painted about 400 years before photography.",
+     "next": "Ask, \"What did the painter have to look at for so long?\""
+    },
+    {
+     "see": "Asks who the people are.",
+     "means": "Nobody is quite sure.",
+     "next": "Ask, \"What do their clothes and things tell you?\""
+    },
+    {
+     "see": "Cannot see it well.",
+     "means": "The screen is small.",
+     "next": "Zoom in on one part only."
+    }
+   ],
+   "safety": "In a museum, look, do not touch, and stay behind the line."
+  },
+  "the-wrong-skin": {
+   "title": "The wrong skin",
+   "materials": "Paper, and a pencil or pens.",
+   "setup": "Your child draws the plain outline of {thing}, as big as a hand.",
+   "say": "\"It is still {thing}, but it is covered all over in {skin}. Fill it so that one can nearly feel it.\" Show it to somebody without a word about it and ask, \"What is strange here?\" Ask your child, \"What would happen if you used it?\" Then invent another one.",
+   "watch": [
+    {
+     "see": "Makes the marks bend round the form.",
+     "means": "Your child is showing skin and form together.",
+     "next": "Ask, \"Where does the light come from?\""
+    },
+    {
+     "see": "Gets the other person to name both, the thing and the skin.",
+     "means": "The marks speak.",
+     "next": "Ask, \"Could you do it with half as many marks?\""
+    },
+    {
+     "see": "Writes the word on it.",
+     "means": "A word is quicker.",
+     "next": "Ask, \"And how would it look to somebody who cannot read?\""
+    },
+    {
+     "see": "Copies one mark all over.",
+     "means": "It is a start.",
+     "next": "Look at the real thing, or a photo of it, and ask, \"Where are the marks close, and where far apart?\""
+    },
+    {
+     "see": "Says, \"I cannot draw.\"",
+     "means": "The marks are the job, not the outline.",
+     "next": "Trace round the real thing, or draw a plain circle or box and fill that."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "which-stuff": "Somebody drew this. What is it? Tap one. Then tap the check mark.",
+  "which-stuff.why": "The marks show how this stuff is built, or what it does with light.",
+  "which-stuff.light": "Shiny metal throws the room back like a mirror. Clear water lets you see through, a little bent.",
+  "which-stuff.hair": "Fur lies in one direction on a body. Grass blades stand up from the ground.",
+  "which-stuff.thread": "Weaving crosses threads over and under. Knitting hooks loops into each other.",
+  "which-stuff.wood": "A cut board shows long lines and knots. Bark on the tree has ridges and cracks.",
+  "which-stuff.small": "Sand is many loose grains. A sponge is full of holes.",
+  "which-stuff.plates": "Fish scales overlap. Bricks lie side by side with gaps between.",
+  "which-stuff.print": "A tire turns, so the same blocks are pressed in again and again.",
+  "which-stuff.melt": "Ice cream melts, so it is soft and round and it drips."
+ }
+}

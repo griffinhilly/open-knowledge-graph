@@ -25,11 +25,19 @@ status: validated
 Non-standard units (paperclips, blocks, handspans) teach measurement concepts before introducing rulers. Students learn that consistent units are essential and that choosing different units changes the numerical result.
 
 ## How It's Best Learned
-Start with a strip of tape on the floor. The learner covers it with cubes placed end to end, touching but not stacked, and counts them aloud. Next, they measure the same strip with their own hand spans, and an adult does the same. Comparing the two hand-span counts shows why everyone needs the same unit.
+1. Tape a line as long as 5 equal strips or sticks. Your child lays them end to end, touching, not overlapping, and counts: 5 sticks long.
+2. Fold paper strips as long as your units in half and cut on the fold. Cover the same line with the halves. Guess first: more or fewer? It takes 10.
+3. Measure a table in hand spans, child first, then you. Both numbers are right, because hands differ.
+4. Harder: use one strip. Mark its end, move it, start at the mark.
+5. Tell someone in another room the number and unit.
+
+Things rarely come out even: say a bit more than 6. If stuck, use 3 units and slide them together.
+
+Paper clips and small cubes are a choking risk for a child under 3 or one who mouths things. Use strips, sticks, spoons or large blocks. Paper pieces and sticks are not for a child who mouths things. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. You do the cutting and keep scissors out of reach. Lift the tape afterward.
 
 ## Common Misconceptions
 - The person who got the bigger number measured a longer object. (If they used different units, the counts cannot be compared. Six large blocks and twelve small blocks can describe the same desk.)
-- Gaps between units make the count bigger. (Gaps make the count smaller, because fewer units fit along the object.)
+- Gaps between units make the count bigger. (Gaps make the count smaller, because fewer units fit along the object. Slide them together and ask: is there room for more now?)
 - You can start counting from anywhere along the object. (The first unit has to sit right at one end, and the units continue to the other end.)
 
 ## Questions
@@ -40,10 +48,10 @@ Start with a strip of tape on the floor. The learner covers it with cubes placed
   options:
     - "Amir — smaller counts are more accurate"
     - "Bianca — larger counts are more accurate"
-    - "Both — they used different-sized units, so different numbers are both correct"
+    - "Both — their blocks differ in size, so both counts fit"
     - "Neither — they should have used the same number of units"
   answer: 2
-  explanation: "The desk is the same length regardless of who measures it. Different unit sizes produce different numbers, and both numbers are correct as long as the unit name is included. '6 large blocks' and '12 small blocks' describe the same physical length. This is why the unit is always part of the measurement — the number alone means nothing without it."
+  explanation: "The desk is the same length regardless of who measures it. Different unit sizes produce different numbers, and both numbers are correct as long as the unit name is included. '6 large blocks' and '12 small blocks' describe the same physical length. This is why we say the unit too: the number alone does not tell how long the desk is."
 
 - question: "A student measures a pencil by laying down paper clips. She leaves a small gap between each paperclip. How will her measurement compare to the true length?"
   type: multiple-choice

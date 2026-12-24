@@ -1,0 +1,377 @@
+{
+ "topic": "texture-types-and-visual-communication",
+ "understand": {
+  "light": "smooth, shiny things show small bright spots with sharp edges, or a mirror picture; dull, rough things spread the light, so it changes softly",
+  "move": "a bright spot on a shiny thing moves when you move your head; the light on a dull thing stays",
+  "signs": "each stuff has its own signs: hairs for fur, crossing threads for cloth, a view through it for glass",
+  "flat": "a painter can show fur, brass and wool with the same smooth paint"
+ },
+ "can": {
+  "signs": {
+   "claim": "recognize",
+   "does": "names the stuff from the way it is drawn"
+  },
+  "shine": {
+   "claim": "explain",
+   "does": "finds what makes a thing look shiny"
+  },
+  "eyck": {
+   "claim": "transfer",
+   "does": "finds how a painter shows different stuffs"
+  },
+  "odd": {
+   "claim": "produce",
+   "does": "gives a thing the wrong skin"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two names that belong together",
+   "next": "say both names and what is different about them | then play again"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name that does not fit the clue",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "read the clue again | look the word up in the lesson together"
+  }
+ },
+ "lines": {
+  "which-stuff": "somebody drew this. what is it?",
+  "which-stuff.why": "the marks show how this stuff is built, or what it does with light",
+  "which-stuff.light": "shiny metal throws the room back like a mirror; clear water lets you see through, a little bent",
+  "which-stuff.hair": "fur lies in one direction on a body; grass blades stand up from the ground",
+  "which-stuff.thread": "weaving crosses threads over and under; knitting hooks loops into each other",
+  "which-stuff.wood": "a cut board shows long lines and knots; bark on the tree has ridges and cracks",
+  "which-stuff.small": "sand is many loose grains; a sponge is full of holes",
+  "which-stuff.plates": "fish scales overlap; bricks lie side by side with gaps between",
+  "which-stuff.print": "a tire turns, so the same blocks are pressed in again and again",
+  "which-stuff.melt": "it melts, so it is soft and round and it drips"
+ },
+ "tasks": [
+  {
+   "id": "what-is-it-made-of",
+   "can": "signs",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "params": {
+    "ask": "which-stuff",
+    "pairs": [
+     {
+      "q": "The whole room is mirrored in it, tiny and bent.",
+      "a": "A polished metal ball",
+      "near": [
+       "A glass of water",
+       "Fish skin"
+      ],
+      "w": "light"
+     },
+     {
+      "q": "Single hairs, all lying the same way.",
+      "a": "Fur",
+      "near": [
+       "A knitted scarf",
+       "Grass"
+      ],
+      "w": "hair"
+     },
+     {
+      "q": "Threads go over and under each other, flat and tight.",
+      "a": "Woven cloth",
+      "near": [
+       "A knitted scarf",
+       "A brick wall"
+      ],
+      "w": "thread"
+     },
+     {
+      "q": "Rows of small loops, each hooked into the next.",
+      "a": "A knitted scarf",
+      "near": [
+       "Woven cloth",
+       "Fur"
+      ],
+      "w": "thread"
+     },
+     {
+      "q": "Long wavy lines around a dark oval knot.",
+      "a": "A wooden board",
+      "near": [
+       "Tree bark",
+       "Marks of a tire"
+      ],
+      "w": "wood"
+     },
+     {
+      "q": "You see the table through it, and a straw looks broken.",
+      "a": "A glass of water",
+      "near": [
+       "A polished metal ball",
+       "Ice cream"
+      ],
+      "w": "light"
+     },
+     {
+      "q": "Thousands of grains, each with a tiny shadow.",
+      "a": "Dry sand",
+      "near": [
+       "A sponge",
+       "A brick wall"
+      ],
+      "w": "small"
+     },
+     {
+      "q": "Holes of all sizes, round and dark.",
+      "a": "A sponge",
+      "near": [
+       "Dry sand",
+       "Tree bark"
+      ],
+      "w": "small"
+     },
+     {
+      "q": "Thick ridges with deep dark cracks between them.",
+      "a": "Tree bark",
+      "near": [
+       "A wooden board",
+       "A sponge"
+      ],
+      "w": "wood"
+     },
+     {
+      "q": "Thin plates that overlap like roof tiles, wet and shiny.",
+      "a": "Fish skin",
+      "near": [
+       "A brick wall",
+       "A polished metal ball"
+      ],
+      "w": "plates"
+     },
+     {
+      "q": "Blocks of one size, with thin straight gaps.",
+      "a": "A brick wall",
+      "near": [
+       "Woven cloth",
+       "Dry sand"
+      ],
+      "w": "plates"
+     },
+     {
+      "q": "Many thin blades growing up, some of them bent.",
+      "a": "Grass",
+      "near": [
+       "Fur",
+       "Tree bark"
+      ],
+      "w": "hair"
+     },
+     {
+      "q": "The same zigzag blocks, pressed in mud, again and again.",
+      "a": "Marks of a tire",
+      "near": [
+       "Tree bark",
+       "A brick wall"
+      ],
+      "w": "print"
+     },
+     {
+      "q": "Soft round heaps, with drips running down a cone.",
+      "a": "Ice cream",
+      "near": [
+       "Dry sand",
+       "A sponge"
+      ],
+      "w": "melt"
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "the-spot-that-follows-you",
+   "can": "shine",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sh": "a metal spoon",
+      "du": "a wooden spoon"
+     },
+     {
+      "sh": "a shiny metal lid or a small pan",
+      "du": "a piece of plain cardboard"
+     },
+     {
+      "sh": "a shiny apple or a glazed cup",
+      "du": "a potato or a cardboard tube"
+     }
+    ]
+   },
+   "materials": "{sh} | {du} | one lamp | paper and pencil",
+   "setup": "both side by side under one lamp, in a dim room",
+   "ask": "ask: where is the brightest place on each? how sharp is its edge? | then keep the things still and move your head from side to side: what does the bright place do? | usual finding: on {sh} it is small and sharp, and it moves with you; on {du} the light is spread out and stays | then draw both with the same pencil | ask: what did you have to leave white, and where was it white with a hard edge?",
+   "watch": [
+    {
+     "see": "leaves a small white spot with a sharp edge on the shiny one",
+     "means": "has found the sign of shine",
+     "next": "ask: draw the dull one as if it were wet"
+    },
+    {
+     "see": "colors the shiny one all pale or gray",
+     "means": "shiny is not a color",
+     "next": "ask: what is the darkest place on it? it is often right beside the brightest"
+    },
+    {
+     "see": "sees the window or the lamp in it",
+     "means": "right: that is what the bright spot is",
+     "next": "ask: how many lamps can you find in it?"
+    },
+    {
+     "see": "sees no difference",
+     "means": "too much light from all sides",
+     "next": "turn off the others, come closer with the lamp"
+    }
+   ],
+   "safety": "a flashlight or a cool LED lamp, never into eyes; an ordinary bulb gets hot: a grown-up moves the lamp; cord where nobody trips | lid or pan: cold and clean, no sharp edges; cup or plate that can break: a grown-up holds it | clear the floor in a dim room"
+  },
+  {
+   "id": "fur-brass-and-wool",
+   "can": "eyck",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "find": "the fur of the little dog",
+      "see": "thin hairs, painted one by one"
+     },
+     {
+      "find": "the brass lamp that hangs from the ceiling",
+      "see": "small bright lights on the metal, beside dark places"
+     },
+     {
+      "find": "the round mirror on the back wall",
+      "see": "the whole room, tiny and bent, seen from behind"
+     },
+     {
+      "find": "the string of amber beads beside the mirror",
+      "see": "on each bead a small light dot on one side and a glow on the other"
+     }
+    ]
+   },
+   "materials": "The Arnolfini Portrait by Jan van Eyck, 1434: a grown-up opens it at nationalgallery.org.uk, where one can zoom in, or a library book",
+   "setup": "look at the whole picture first, then find {find}",
+   "ask": "ask: how would this feel, if it were real? what makes you think so? | go as close as the picture allows | ask: which marks did the painter make to show that? | for you: {see} | then ask: how does the painting itself feel, do you think? (flat, nearly smooth wood; nobody may touch it) | your child tries the same marks on a scrap of paper",
+   "watch": [
+    {
+     "see": "points to marks, not only to the thing",
+     "means": "sees how it is done",
+     "next": "ask: find another stuff with quite other marks"
+    },
+    {
+     "see": "says it looks like a photo",
+     "means": "it was painted about 400 years before photography",
+     "next": "ask: what did the painter have to look at for so long?"
+    },
+    {
+     "see": "asks who the people are",
+     "means": "nobody is quite sure",
+     "next": "ask: what do their clothes and things tell you?"
+    },
+    {
+     "see": "cannot see it well",
+     "means": "the screen is small",
+     "next": "zoom in on one part only"
+    }
+   ],
+   "safety": "in a museum: look, do not touch, stay behind the line"
+  },
+  {
+   "id": "the-wrong-skin",
+   "can": "odd",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a cup",
+      "skin": "fur"
+     },
+     {
+      "thing": "a pillow",
+      "skin": "stone"
+     },
+     {
+      "thing": "a banana",
+      "skin": "fish skin"
+     },
+     {
+      "thing": "a shoe",
+      "skin": "grass"
+     },
+     {
+      "thing": "a balloon",
+      "skin": "bricks"
+     }
+    ]
+   },
+   "materials": "paper | pencil or pens",
+   "setup": "your child draws the plain outline of {thing}, as big as a hand",
+   "ask": "say: it is still {thing}, but it is covered all over in {skin} | fill it so that one can nearly feel it | show it to somebody, without a word: what is strange here? | ask your child: what would happen if you used it? | then invent another one",
+   "watch": [
+    {
+     "see": "the marks bend round the form",
+     "means": "shows skin and form together",
+     "next": "ask: where does the light come from?"
+    },
+    {
+     "see": "the other person names both, the thing and the skin",
+     "means": "the marks speak",
+     "next": "ask: could you do it with half as many marks?"
+    },
+    {
+     "see": "writes the word on it",
+     "means": "a word is quicker",
+     "next": "ask: and how would it look to somebody who cannot read?"
+    },
+    {
+     "see": "copies one mark all over",
+     "means": "a start",
+     "next": "look at the real thing, or a photo of it: where are the marks close, where far apart?"
+    },
+    {
+     "see": "says: I cannot draw",
+     "means": "the marks are the job, not the outline",
+     "next": "trace round the real thing, or draw a plain circle or box and fill that"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "texture shows feelings": "people differ; a talk, not a test",
+  "real or only seen": "covered by texture-in-art",
+  "texture on screens and in letters": "for older learners; the page has it"
+ },
+ "sources": [
+  "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+  "https://www.getty.edu/education/teachers/building_lessons/formal_analysis.html",
+  "https://www.metmuseum.org/en/perspectives/metkids-microscope-touching-art (summary only)"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "area-of-rectangles-3rd",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Because the rectangle can be filled with rows and columns of unit squares, and multiplication counts that array\"",
+   "new": "    - \"Because unit squares fill it in rows, and multiplying counts that array\"",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

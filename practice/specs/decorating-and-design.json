@@ -1,0 +1,317 @@
+{
+ "topic": "decorating-and-design",
+ "understand": {
+  "look": "decorating changes how a thing looks",
+  "choose": "you choose what to add, where it goes and how much | plain space is a choice too",
+  "job": "decoration can do a job: show whose it is, or what it is for",
+  "done": "the maker decides when it is done"
+ },
+ "can": {
+  "notice": {
+   "claim": "recognize",
+   "does": "shows where a thing at home is decorated and where it is plain"
+  },
+  "place": {
+   "claim": "produce",
+   "does": "puts the same pieces in two different arrangements"
+  },
+  "tell": {
+   "claim": "transfer",
+   "does": "decorates so that two things that are the same can be told apart"
+  },
+  "stop": {
+   "claim": "produce",
+   "does": "adds a little, looks, and decides about more"
+  },
+  "for": {
+   "claim": "transfer",
+   "does": "chooses decorations that fit what a thing is for"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "somebody-chose-this",
+   "can": "notice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "a plate or bowl with a picture or pattern on it",
+      "a piece of clothing with a print on it",
+      "a towel or blanket with a pattern",
+      "a gift bag or a box with pictures on it"
+     ]
+    }
+   },
+   "materials": "{thing}",
+   "setup": "sit side by side, the thing between you | adult keeps hold of anything that can break",
+   "ask": "say: somebody decided how this should look | ask: what did they put on to decorate it? show me | then: is there a part they left plain? | then: why do you think they put it there? | any reason is fine | nothing plain at all is a true answer for some things",
+   "watch": [
+    {
+     "see": "points to the picture, pattern or border",
+     "means": "may see decoration as something added",
+     "next": "ask: what would it be like without it?"
+    },
+    {
+     "see": "finds a plain part too",
+     "means": "may notice where, not only what",
+     "next": "ask: what would you put there, or would you leave it?"
+    },
+    {
+     "see": "names the thing or says what it is used for",
+     "means": "the thing itself is more interesting than its looks",
+     "next": "find a plain one of the same kind, or cover the pattern with your hand: what is gone?"
+    },
+    {
+     "see": "points to words or a label",
+     "means": "words can be part of the look, so a fair answer",
+     "next": "ask: what is there besides the words?"
+    }
+   ],
+   "safety": "plates and bowls can break: adult holds, or use plastic"
+  },
+  {
+   "id": "same-pieces-two-ways",
+   "can": "place",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "pieces": [
+      "strips torn from colored paper",
+      "paper shapes cut from an old magazine",
+      "folded squares of colored paper"
+     ]
+    },
+    "rows": [
+     {
+      "one": "all close together in one place",
+      "two": "far apart, all over the paper"
+     },
+     {
+      "one": "only round the edge",
+      "two": "only in the middle"
+     },
+     {
+      "one": "in a straight line",
+      "two": "any way at all, not in a line"
+     }
+    ],
+    "swap": [
+     "one",
+     "two"
+    ]
+   },
+   "materials": "a plain sheet of paper | 6 pieces: {pieces} | no glue",
+   "setup": "pieces in a heap beside the paper",
+   "ask": "say: put them {one} | look at it together, or take a photo | then: now the same pieces {two} | ask: what changed? | then: which way do you want to keep, or is there a third way? | any choice is right | glue it only if child wants to",
+   "watch": [
+    {
+     "see": "makes two clearly different arrangements",
+     "means": "may see that the place of a piece is a choice",
+     "next": "ask: how many more ways could there be?"
+    },
+    {
+     "see": "says they are the same pieces, so nothing changed",
+     "means": "true about the pieces",
+     "next": "look at the photo, or lay a second set the first way: which parts of the paper are empty now?"
+    },
+    {
+     "see": "puts them the way they like, not the way you said",
+     "means": "is designing already",
+     "next": "say what you see, then ask for a name for that way"
+    },
+    {
+     "see": "wants more pieces",
+     "means": "more is tempting",
+     "next": "agree: first with six, then with as many as you like"
+    }
+   ],
+   "safety": "small pieces: choking risk under 3 or if child mouths things | scissors: blunt, sitting down; adult does the hard cutting"
+  },
+  {
+   "id": "whose-is-whose",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "way": [
+      "put them on the floor and walk to the other side of the room",
+      "ask someone else, or a toy, which one belongs to whom"
+     ]
+    },
+    "rows": [
+     {
+      "thing": "paper bags"
+     },
+     {
+      "thing": "envelopes"
+     },
+     {
+      "thing": "sheets of paper folded into cards"
+     },
+     {
+      "thing": "small cardboard boxes"
+     }
+    ]
+   },
+   "materials": "2 {thing}, plain and just the same | crayons or washable markers | scraps of colored paper and glue, if you like",
+   "setup": "one each | sit so that both can work",
+   "ask": "say: these two look the same. one is for you and one is for me | ask: how can we decorate them so that nobody mixes them up? | each decorates one | mix them, decorated side showing, then {way} | ask: whose is whose? how can you tell?",
+   "watch": [
+    {
+     "see": "the two can be told apart at once",
+     "means": "the decoration does its job",
+     "next": "ask: which bit helped the most?"
+    },
+    {
+     "see": "only the maker knows, because the marks are pale or tiny",
+     "means": "knowing your own work is easy; others cannot see it",
+     "next": "ask: what could we add so that someone else can see it?"
+    },
+    {
+     "see": "makes it the same as yours",
+     "means": "copying is friendly, and one way to learn",
+     "next": "say: now they match. what could we add to one of them?"
+    },
+    {
+     "see": "gets lost in decorating and forgets the job",
+     "means": "the making is the fun",
+     "next": "fine; play the mixing game when both are done"
+    }
+   ],
+   "safety": "small pieces, crayon bits and marker caps: choking risk under 3 or if child mouths things | washable, child-safe materials, not for eating | paper bag: not over the head | walk, and keep the floor clear"
+  },
+  {
+   "id": "three-things-then-look",
+   "can": "stop",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "base": [
+      "a folded paper card",
+      "a paper bag",
+      "a paper crown",
+      "an empty cardboard box"
+     ],
+     "add": [
+      "three drawn shapes",
+      "three pieces of torn paper",
+      "one big shape and two small ones"
+     ]
+    }
+   },
+   "materials": "{base} | crayons or washable markers | paper to tear, and glue",
+   "setup": "everything within reach | adult makes the crown first, if it is a crown",
+   "ask": "say: put on {add}, then we stop and look | look from close, then from a few steps away | ask: is it done, or does it want something more? | child decides, and may go on as long as they like",
+   "watch": [
+    {
+     "see": "says it is done",
+     "means": "a plain space can be part of the design",
+     "next": "ask: where would you like to put it?"
+    },
+    {
+     "see": "goes on and fills it all",
+     "means": "a full design is a design too",
+     "next": "say what you see: now there is no plain part left"
+    },
+    {
+     "see": "asks you if it is good",
+     "means": "is looking for your verdict",
+     "next": "say what you notice, then ask: which part do you like looking at?"
+    },
+    {
+     "see": "goes on without stopping to look",
+     "means": "the hands are busy",
+     "next": "hold it up yourself for a moment when child pauses"
+    }
+   ],
+   "safety": "small pieces, crayon bits and marker caps: choking risk under 3 or if child mouths things | washable, child-safe materials, not for eating | paper bag: not over the head | crown: paper, joined with tape, no string"
+  },
+  {
+   "id": "no-words-needed",
+   "can": "for",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "show": [
+      "draw on it",
+      "stick on torn paper",
+      "do both, drawing and sticking"
+     ]
+    },
+    "rows": [
+     {
+      "job": "a box for things that make a noise",
+      "base": "a box"
+     },
+     {
+      "job": "a bed for a toy that needs quiet",
+      "base": "a box"
+     },
+     {
+      "job": "a bag for a rainy day",
+      "base": "a paper bag"
+     },
+     {
+      "job": "a place to keep things you found outdoors",
+      "base": "a box or paper bag"
+     }
+    ]
+   },
+   "materials": "{base} | crayons or washable markers | scraps of paper and glue",
+   "setup": "put it, still plain, in front of child",
+   "ask": "say: this will be {job} | ask: what could we put on it, so that people can see what it is for, with no words? | child can {show} | then ask: which part tells it? | any idea counts, also one only child can explain",
+   "watch": [
+    {
+     "see": "draws a thing that belongs inside or with it",
+     "means": "links the look to the use",
+     "next": "ask: what else could give a clue?"
+    },
+    {
+     "see": "chooses colors or shapes and gives a reason",
+     "means": "looks can carry an idea",
+     "next": "ask someone else what they think it is for, and enjoy the answers"
+    },
+    {
+     "see": "decorates it with favorite things that have no link",
+     "means": "is making it their own",
+     "next": "fine; ask: where will it live?"
+    },
+    {
+     "see": "says I cannot draw that",
+     "means": "sees it in the mind and finds it hard to make",
+     "next": "ask: what color could it be? or tear a shape together"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | washable, child-safe materials, not for eating | small pieces: choking risk under 3 or if child mouths things | paper bag: not over the head"
+  }
+ ],
+ "left_out": {
+  "finish a pattern or a border": "covered by patterns-in-art",
+  "move pieces until it feels right, then glue": "covered by cutting-and-pasting-collage",
+  "a gift for someone": "covered by being-kind-to-others and art-as-gifts",
+  "is it pretty": "taste belongs to the child, never scored",
+  "glitter, buttons, beads, sequins": "choking and eye risks; paper does as well"
+ }
+}

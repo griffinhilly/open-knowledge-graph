@@ -1,0 +1,66 @@
+{
+ "topic": "day-and-night",
+ "understand": {
+  "light": "day is light because sunlight reaches us, even through cloud | night is dark outdoors because sunlight does not reach us",
+  "round": "day and night take turns, over and over | after night comes day",
+  "sun-stays": "the sun does not switch off at night | the why (Earth turning) comes later",
+  "moon": "the moon can sometimes be seen in the day too"
+ },
+ "can": {
+  "tell": {"claim": "explain", "does": "says from the light outside whether it is day or night, and how they know"},
+  "order": {"claim": "produce", "does": "acts out a day in order, through night to the next morning"},
+  "make-dark": {"claim": "transfer", "does": "changes a small place from day to night and back by changing the light"},
+  "idea": {"claim": "explain", "does": "shows own idea of what happens to the sun at night"}
+ },
+ "errors": {},
+ "tasks": [
+  {"id": "how-can-you-tell", "can": "tell", "mode": "DO", "judge": "adult", "medium": "adult", "level": 1, "gen": "adultCard",
+   "params": {"slots": {"when": ["just after waking up", "in the middle of the day", "just before bed", "when it is getting dark"], "place": ["a window", "the front door or balcony"]}},
+   "materials": "none", "setup": "go to {place} {when} | if it is dark out, turn the room light off first, or the glass mirrors the room | look out together",
+   "ask": "ask: what is it now, day, night or in between? | how can you tell? | in between is a real answer when the light is changing",
+   "watch": [
+    {"see": "talks about light, dark, the sun or the sky", "means": "uses what can be seen outside", "next": "look again at another time and compare"},
+    {"see": "talks about breakfast, pajamas or bed", "means": "uses the family routine | useful, but it can be light at bedtime", "next": "say: now look at the sky. what does the sky tell you?"},
+    {"see": "says night because the moon is there", "means": "if it is dark: a fair clue from the sky | if it is light: may think the moon comes only at night", "next": "if dark: ask what else tells you | then look for the moon in the daytime over the next weeks"},
+    {"see": "says it is not day because it is gray", "means": "at dawn or dusk: a good answer from the sky | in full daytime with cloud: may think day needs a sun that can be seen", "next": "at dawn or dusk: look again soon, is it lighter or darker? | in daytime with cloud: say the sun is behind the clouds; its light still gets through"}],
+   "safety": "never look straight at the sun, even with sunglasses | window: closed or guarded, no climbing | front door or balcony: stay beside child"},
+  {"id": "toys-whole-day", "can": "order", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"rows": [{"start": "waking up", "full": "plays on to bed, through the night, to waking up again", "stop": "stops at bedtime"}, {"start": "eating lunch", "full": "plays on through the night to lunch the next day", "stop": "stops at bedtime"}, {"start": "going to bed", "full": "plays through the night and the next day, back to bed", "stop": "stops with the toy asleep, no morning comes"}, {"start": "watching it get dark", "full": "plays through the night and the next day until it gets dark again", "stop": "stops at bedtime"}], "slots": {"toy": ["a soft toy", "a sock puppet", "a spoon with a drawn face"]}},
+   "materials": "{toy}", "setup": "act out {toy} {start}",
+   "ask": "ask child to play what the toy does next, then next, until it is back where it began | ask along the way: is it light or dark outside now?",
+   "watch": [
+    {"see": "{full}", "means": "may see that day and night go round", "next": "start at another time of day"},
+    {"see": "{stop}", "means": "the day may end there for now", "next": "ask: and when the toy opens its eyes?"},
+    {"see": "order is mixed up", "means": "may be playing freely, or a whole day may be long to hold", "next": "use only three moments: wake, play, sleep"},
+    {"see": "tells own day instead", "means": "is using what they know best", "next": "go with it, ask what it looked like outside"}],
+   "safety": ""},
+  {"id": "make-it-night", "can": "make-dark", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"rows": [{"place": "under a table", "start": "room light on or daytime, blanket folded beside the table so it is light underneath", "need": "a table and a blanket that can hang over it"}, {"place": "on the floor of a room with curtains", "start": "daytime, curtains wide open, room light off", "need": "curtains that child can reach from the floor"}, {"place": "inside a big box", "start": "room light on or daytime, box open at the top, blanket beside it", "need": "a big box and a blanket to go over it"}], "slots": {"who": ["a toy cat", "a toy bear", "a doll"]}},
+   "materials": "{who} | {need} | a flashlight, for making it day again or if child dislikes the dark", "setup": "start with it light: {start} | put {who} {place}",
+   "ask": "ask child: make it night for {who} | darker counts, it need not be black | when done: what did you change? | then: now make it day again",
+   "watch": [
+    {"see": "takes light away, then lets light in again", "means": "links night with dark and day with light", "next": "ask what makes it light outside"},
+    {"see": "puts {who} to sleep, light stays the same", "means": "night may mean sleeping time", "next": "say some people and animals are awake at night; what else is different at night?"},
+    {"see": "adds stars or a moon", "means": "knows things seen at night", "next": "ask: what about the light?"},
+    {"see": "does not like the dark", "means": "some children find it scary", "next": "stop, let light in, let child hold the flashlight"}],
+   "safety": "never cover a lamp with cloth: fire risk | do not shine the flashlight in eyes | keep the blanket or box open on one side for air | stop if child is scared | curtain and blind cords: strangling risk, keep child away, adult works any cord | no climbing to reach curtains"},
+  {"id": "where-is-the-sun", "can": "idea", "mode": "DO", "judge": "nobody", "medium": "adult", "level": 3, "gen": "adultCard",
+   "params": {"slots": {"ball": ["a ball", "an orange", "a rolled-up pair of socks"], "room": ["a dim room", "a hallway with the light off", "a room with the curtains closed"]}},
+   "materials": "{ball} | a small sticker or scrap of tape | a flashlight", "setup": "in {room} | sticker on {ball} = a tiny person | flashlight on a table or in adult's hand = the sun | start with the light on and shining on the sticker",
+   "ask": "say: this light is the sun. it is day for the tiny person | ask child to make it night for the tiny person | then: can you do it another way? | every way is interesting; none is wrong",
+   "watch": [
+    {"see": "moves the light far away", "means": "may think the sun goes away at night | many children do", "next": "ask: can you make night and leave the light where it is?"},
+    {"see": "covers the light, or switches it off", "means": "may think something hides the sun or it turns off", "next": "say the real sun keeps shining; try again with the light on"},
+    {"see": "carries the light around to the other side", "means": "may think the sun goes around us | it looks that way from the ground, and it does make night here", "next": "ask: can you make night and leave the light where it is?"},
+    {"see": "turns {ball}", "means": "has found, by plan or by chance, what really happens: our side turns away from the sun", "next": "turn it slowly, ask child to say day or night for the tiny person"},
+    {"see": "plays with the light", "means": "exploring comes first", "next": "make shadows together, try another day"}],
+   "safety": "sticker and tape: choking risk under 3 or if child mouths things | do not shine the flashlight in eyes | flashlight only, no hot lamp"}
+ ],
+ "left_out": {
+  "why Earth turns": "most children of 5 or 6 in one study still had other ideas | shown with a model, never scored",
+  "moon and stars mean night picture task": "the moon is often up in the day",
+  "picture of the day in order, on screen": "no generator yet",
+  "day here, night far away": "needs the turning ball idea first",
+  "what people do at night": "some people work at night and sleep in the day; not a right or wrong"
+ }
+}

@@ -20,61 +20,84 @@ status: validated
 # Email Etiquette
 
 ## Core Idea
-Email etiquette is the set of norms that make professional email communication clear, respectful, and effective. Key principles include writing descriptive subject lines, keeping messages concise, using appropriate salutations and sign-offs, responding within a reasonable timeframe, and avoiding all-caps, excessive exclamation marks, or overly casual language. Tone is notoriously hard to convey in text, so being explicit and courteous prevents misunderstandings.
+A good email is easy to understand and kind to the reader. Say early what you want. Greet the reader, say please and thank you, and put your name at the end. The reader cannot hear your voice, so a joke or a short word can be taken wrongly. Ways of being polite differ between families, jobs and countries.
 
 ## How It's Best Learned
-Compare pairs of emails on the same topic — one well-written and one poorly written — and articulate specifically what makes each effective or not. Then rewrite the poor example.
+1. Say the words interesting idea, once delighted and once bored. Then look at the words on paper. Which was it?
+2. Write it anew so that only the kind meaning is left.
+3. Take a bad email on paper, such as: hi can you do it by then. What does the reader not know?
+4. Mend it: a greeting, what you want in the first lines, by when, thank you, your name.
+5. Write the same news to a friend and to somebody you do not know. Compare the two.
+6. Read your email aloud in a flat voice before you send it.
+
+When you are angry, write it, do not send it, and read it tomorrow. Send real emails with a grown-up, to people the grown-up knows. If you are stuck, say it aloud to somebody, then write down what you said.
 
 ## Common Misconceptions
-- Long emails are not more thorough — they are often ignored or skimmed. Brevity is a professional courtesy.
-- Humor and sarcasm frequently misfire over text; when in doubt, be direct and neutral.
-- An immediate response is not always required — batch checking email at set intervals is often more productive.
+- You think a longer email is more polite. A long one hides the question, so say it at the top.
+- You expect readers to hear that you are joking. In studies people were often sure that their tone would come across, and it did not.
+- You think capitals only make it clearer. A whole message in capitals looks like shouting to many people.
+- You think no answer by noon means that they are angry. People read email when they have time, so wait a day or two, then ask kindly.
+- You think one word such as ok means that they are cross. It may mean busy, so ask.
 
 ## Questions
 
 ```yaml
-- question: "You send a colleague the email: 'Interesting approach.' They later tell you they were offended, thinking you were dismissive. What caused the misunderstanding?"
+- question: "Tom dropped the cake. You write to him: Great job! You mean it as a joke. Why can that go wrong?"
   type: multiple-choice
   options:
-    - "The message was too short to count as professional communication"
-    - "Text lacks vocal tone and facial expressions, so 'interesting' reads as ambiguous or sarcastic without the warmth you intended"
-    - "You should have copied your manager to add authority to the message"
-    - "The word 'approach' is too vague and caused the confusion"
-  answer: 1
-  explanation: "Email is asynchronous text without prosody — vocal inflection, facial expression, and immediate feedback are all absent. A word like 'interesting' that sounds warm in person can easily read as faint praise or sarcasm in writing. The fix is explicit courtesy: 'I found your approach genuinely useful — the section on X was especially clear.' The extra few words remove the ambiguity that text creates."
+    - "An email with two words is not allowed"
+    - "Tom will want a new cake"
+    - "You forgot to send it to everyone who was at the party"
+    - "Tom cannot hear your voice and may think that you mock him"
+  answer: 3
+  explanation: "On paper it is not clear how you mean it. Better: do not worry, that could happen to me too."
 
-- question: "You need to email a VP asking for approval on a budget decision. There is important context that explains why the decision is necessary. In what order should your email be structured?"
+- question: "You want to ask a neighbor to feed your cat from Friday to Sunday. What stands in the first lines?"
   type: multiple-choice
   options:
-    - "Context first, then the request — the VP needs to understand the background before deciding"
-    - "Request first in the opening lines, then the supporting context below"
-    - "Context and request should be interleaved throughout so they reinforce each other"
-    - "Attach a document with the context and keep the email body to one line"
+    - "How the cat got its name"
+    - "Can you feed the cat from Friday to Sunday?"
+    - "What the weather is like"
+    - "An excuse for writing such a long email to a busy person"
   answer: 1
-  explanation: "Email etiquette calls for leading with the main point — what you want and why you're emailing this person — within the first two sentences. Context and background follow. This respects the reader's time: if they need to act, they see the action item immediately. Burying the request after several paragraphs of context forces the reader to decode what you want, and busy recipients often stop reading before they get there."
+  explanation: "First say what you want, then the reasons. The reader sees at once what it is about."
 
-- question: "A longer, more detailed email reply is generally more professional and thorough than a concise one."
+- question: "A longer email is always more polite than a short one."
   type: true-false
   answer: false
-  explanation: "Length is not a proxy for quality in professional email. Long emails are often skimmed or ignored — brevity is a courtesy to the reader. The goal is to convey what's needed as efficiently as possible. A concise, well-structured reply that leads with the main point demonstrates more professional skill than a dense multi-paragraph email that buries the answer."
+  explanation: "Kind and clear is what counts. A greeting, a clear question and a thank you fit into four lines."
 
-- question: "Humor and sarcasm should be avoided in professional emails because text lacks the vocal cues that signal intent, making them likely to misfire."
+- question: "A joke in an email to somebody you hardly know can easily be taken wrongly."
   type: true-false
   answer: true
-  explanation: "This is correct. Unlike spoken conversation, email provides no tone of voice, facial expression, or immediate feedback that signals 'I'm joking.' Sarcasm in particular almost never lands as intended in text — it requires context and timing that text cannot supply. The professional default is directness and neutrality; reserve humor for relationships where shared context makes misinterpretation unlikely."
+  explanation: "The reader does not hear your voice or see your face. Between good friends it works more often. If it goes wrong, say sorry and explain."
 
-- question: "Why does email require more explicit expressions of courtesy than spoken conversation, even between people who know each other well?"
+- question: "You are very angry and have just written an email to a friend. What do you do before you send it, and why?"
   type: short-answer
-  answer: "Email is asynchronous text. It lacks the prosody — vocal tone, pacing, facial expression, gesture — that carries a large share of meaning in spoken conversation. In speech, 'sure' can sound warm, reluctant, or enthusiastic depending on delivery; in email it simply reads as 'sure.' Explicit courtesy fills the interpretive gap that tone of voice fills in person: 'I appreciate your time on this' signals warmth that a terse reply would not, regardless of the sender's actual mood."
-  explanation: "The key insight is that email strips communication down to text alone, and text is a thin channel compared to face-to-face speech. Good email etiquette is essentially compensation for that thinness — adding signals (courtesy phrases, clear structure, explicit tone) that spoken communication supplies automatically."
+  answer: "Wait and read it again later, or talk with the friend. What is sent can mostly not be called back."
+  explanation: "Most people change something the next day."
 ```
 
 ## Explainer
 
-You already know the mechanics of email — composing, sending, replying, forwarding, attaching files. Email etiquette is the layer on top of mechanics: the norms that determine whether your messages are perceived as professional, clear, and respectful, or as confusing and careless. The key insight is that email is **asynchronous text** — it lacks the vocal tone, facial expressions, and immediate feedback that make spoken conversation so forgiving of imprecision. The words have to carry all the meaning on their own, and the reader interprets them without context unless you provide it.
+Say: fine. You can say it happily or crossly. On the screen both look the same. The reader of an email has no voice and no face, only words.
 
-The **subject line** is the first professional signal your email sends. A subject like "question" or "hi" requires the recipient to open the message to understand what you want, then later search for it with no useful label. A subject like "Follow-up: Q2 budget approval needed by Friday" tells the recipient the topic, the action required, and any urgency — before they've opened anything. Treat the subject line as a one-sentence abstract of the message. Similarly, the opening lines should orient the reader quickly: who you are (if necessary), what you want, and why you're emailing this person — ideally within the first two sentences, before providing background or context.
+In studies, writers were often sure that readers would catch a joke or an angry tone. Readers often did not, also among friends. So say what you mean. Do not leave it to your voice, because nobody can hear it. Write: I like your idea, how did you think of it?
 
-**Tone** is where most professional email errors happen. Text lacks prosody — you cannot hear whether someone is being warm, neutral, or abrupt. A casually written sentence can easily read as curt or rude to someone who doesn't know you. The correction is not excessive formality, but explicit courtesy: "Would you be able to..." reads better than "Can you..."; "I appreciate your time on this" takes three seconds to add and costs nothing. Avoid sarcasm, which almost never lands as intended in text. Avoid all-caps, which reads as shouting. Limit exclamation marks in professional contexts; a string of them reads as performative. When in doubt, read your draft aloud — if it would sound abrupt or odd spoken to a colleague, revise it before sending.
+Say early what you want. Thirty lines before the question are hard work for the reader. This pattern mostly works:
 
-The structural principle is: lead with the main point, then support it. State what you need in the first paragraph; put background and context after. One topic per email makes it easier for recipients to respond, file, and find messages later. Reply within a reasonable window — one business day is a common professional norm — but batch-checking email at set intervals rather than responding to every message the instant it arrives is both more productive and widely accepted. Finally, use Reply All deliberately: not everyone on the original chain needs every subsequent message, and indiscriminate Reply All is one of the most reliably annoying habits in any workplace. Think of each recipient field as a decision you're making, not a default you're inheriting.
+greeting; what you want; why; by when; thank you; your name.
+
+Put one matter in one email, or number them.
+
+Some words sting: never, always, finally, silly, even you. Leave them out and read it again. A whole message in capitals looks like shouting.
+
+Answers take time, because people read email when they have time. If it is urgent, call.
+
+Somebody wrote you something personal? Ask before you send it on. If it says that somebody is in danger, show it to a grown-up at once.
+
+Angry? Write it, but wait before you send it.
+
+To a friend you can write hi. To an office, rather write hello and your name. People do it differently, and that is fine.
+
+Made a slip, such as a forgotten photo? Write one short line and say sorry.

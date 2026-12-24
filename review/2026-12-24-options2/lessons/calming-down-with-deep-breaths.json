@@ -1,0 +1,17 @@
+{
+ "id": "calming-down-with-deep-breaths",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"It may slow down a little\", \"It turns blue\", \"You grow taller\", \"You stop hearing\"]",
+   "new": "  options: [\"It may slow down\", \"It turns blue\", \"You grow taller\", \"You stop hearing\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"You need flowers and candles nearby\", \"You breathe in slowly, then breathe out slowly\", \"You cannot do deep breathing without them\", \"It is not a real breathing exercise\"]",
+   "new": "  options: [\"You need flowers and candles nearby\", \"You breathe in slowly, then breathe out slowly\", \"You cannot do deep breathing without these two\", \"It is not a real breathing exercise\"]",
+   "why": "Question 3: the right option was clearly the longest."
+  }
+ ]
+}

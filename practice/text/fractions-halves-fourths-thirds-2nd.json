@@ -1,0 +1,122 @@
+{
+ "title": "Halves, thirds and fourths: which is more?",
+ "intro": "Your child is learning that the same whole in more equal parts gives smaller parts. In 1/4 the bottom number (denominator) says there are 4 equal parts, and the top number (numerator) says you have 1.",
+ "errors": {
+  "bigger-bottom-is-bigger": {
+   "means": "Your child may be going by the size of the bottom number.",
+   "next": "Cut one strip into 3 and an equal one into 4, and compare one part of each."
+  },
+  "mixes-more-and-less": {
+   "means": "Your child may have missed the word more or less, or may not see that equal parts can simply be counted.",
+   "next": "Read the question again together, then count the parts."
+  },
+  "gives-the-other-part": {
+   "means": "Your child may have taken the wrong pile.",
+   "next": "Ask, \"Which pile did the question want?\""
+  },
+  "takes-away-the-bottom": {
+   "means": "Your child may be reading the 3 in 1/3 as three things, not as three equal shares.",
+   "next": "Deal the things out into that many piles."
+  },
+  "repeats-a-number": {
+   "means": "Your child may not know how to begin, or tapped too fast.",
+   "next": "Draw it, then read the question again."
+  }
+ },
+ "tasks": {
+  "which-part-is-more": {
+   "title": "Which part is more?",
+   "about": "This checks whether your child can tell which of two fractions of the same whole is more or less."
+  },
+  "part-of-a-pile": {
+   "title": "Part of a pile",
+   "about": "This checks whether your child can find one half, one third or one fourth of a number of things."
+  },
+  "which-would-you-rather": {
+   "title": "Which would you rather?",
+   "materials": "Two paper strips of the same width, {la} cm and {lb} cm long, a ruler and a pencil.",
+   "setup": "Lay both strips flat, not folded. Say, \"These are two long treats.\"",
+   "say": "Say, \"You may have {fa} of the {la} cm strip or {fb} of the {lb} cm strip. Which is more?\" Your child bets first and says why. Then ask, \"How can we find out?\" Fold or measure. Answer: {ans}.",
+   "watch": [
+    {
+     "see": "Looks at the length of the strips as well as at the fraction.",
+     "means": "Your child may see that a fraction belongs to its whole.",
+     "next": "Ask, \"How long would the other strip have to be to change the answer?\""
+    },
+    {
+     "see": "Goes by the name of the fraction alone.",
+     "means": "Your child may think that the word tells the amount.",
+     "next": "Fold both strips and lay the parts side by side."
+    },
+    {
+     "see": "Takes the longer strip without looking at the part.",
+     "means": "Your child may be going by the whole alone.",
+     "next": "Ask, \"Do you get all of it, or a part?\""
+    },
+    {
+     "see": "Is a few millimeters off.",
+     "means": "Folding and measuring are never exact.",
+     "next": "Round to whole centimeters."
+    }
+   ],
+   "safety": "The strips are paper only, not for eating. Small paper pieces are a choking risk for a child under 3 or one who mouths things."
+  },
+  "do-the-folds-meet": {
+   "title": "Do the folds meet?",
+   "materials": "Two paper strips, each 24 cm long and about 3 cm wide, a pencil and a ruler.",
+   "setup": "Your child folds one strip into {a} and the other into {b}: {how}. Draw a line along each fold, and keep the strips apart for now.",
+   "say": "Before they meet, ask, \"When we lay one strip under the other, ends level, which fold lines will meet? Why?\" Then lay them together and look. Answer: {ans}.",
+   "watch": [
+    {
+     "see": "Guesses, then uses the size of the parts to explain.",
+     "means": "Your child may be comparing fractions as amounts.",
+     "next": "Ask, \"How many parts fit into the whole strip here, and here?\""
+    },
+    {
+     "see": "Says every fold will meet, or none will, without a reason.",
+     "means": "Your child may be guessing.",
+     "next": "Color the first part of each strip and compare those two."
+    },
+    {
+     "see": "Gets folds that do not quite match.",
+     "means": "Folding by hand slips.",
+     "next": "Fold again on the ruler marks."
+    },
+    {
+     "see": "Says two fourths and one half are the same.",
+     "means": "That is right, and it helps later.",
+     "next": "Ask for the word for all the parts of one strip together."
+    }
+   ]
+  },
+  "guess-the-place": {
+   "title": "Guess the place",
+   "materials": "String or ribbon, masking tape, and {thing}.",
+   "setup": "Cut or pinch the string so that it is as long as {thing}.",
+   "say": "Say, \"Start at one end and go {f} of the way. Put a bit of tape there, just by eye.\" Ask, \"How did you choose the place?\" Then test: fold the string {fold}, and hold one part along the edge from the same end. Ask, \"Was your tape too far, or not far enough?\"",
+   "watch": [
+    {
+     "see": "Thinks of {n} equal pieces side by side.",
+     "means": "Your child may see the part inside its whole.",
+     "next": "Ask, \"Where would the other marks go?\""
+    },
+    {
+     "see": "Puts the tape close, but not exactly.",
+     "means": "That is very good for a guess by eye.",
+     "next": "Try once more on something else."
+    },
+    {
+     "see": "Puts the tape far off.",
+     "means": "Your child may not be thinking of {n} equal parts.",
+     "next": "Mark all the parts, then ask, \"Are they equal?\""
+    },
+    {
+     "see": "Starts from the other end.",
+     "means": "That is just as right.",
+     "next": "Measure from that end."
+    }
+   ],
+   "safety": "String never goes around a neck. Put it away after. Tape bits are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

@@ -1,0 +1,469 @@
+{
+ "topic": "dental-health",
+ "understand": {
+  "chain": "sugar or starch, germs, acid, hole | sugar itself does not bite the tooth; the germs make acid from it",
+  "early": "at the start the tooth can still mend: saliva and fluoride bring minerals back | a hole does not close by itself",
+  "often": "how often matters, not only how much: each snack or sip gives the germs more to work with",
+  "clean": "twice a day, two minutes, soft brush, light push, fluoride toothpaste, spit and do not rinse | something for the gaps between teeth once a day",
+  "gums": "bleeding gums need gentle cleaning and a dentist's look, not a rest from brushing",
+  "baby": "baby teeth matter too"
+ },
+ "can": {
+  "chain": {
+   "claim": "explain",
+   "does": "puts the steps from food to hole in order"
+  },
+  "words": {
+   "claim": "recognize",
+   "does": "names the parts and the troubles of a tooth"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "picks the better way in a small everyday scene"
+  },
+  "acid": {
+   "claim": "explain",
+   "does": "tests what acid does to something hard and links it to teeth"
+  },
+  "gaps": {
+   "claim": "produce",
+   "does": "finds the places own brushing misses"
+  },
+  "day": {
+   "claim": "transfer",
+   "does": "rearranges a day so that teeth get more rest"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two neighbors, or may be guessing",
+   "next": "say the two side by side and ask what differs"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this word yet, or may be guessing",
+   "next": "look the word up together and use it in a sentence today"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps in exactly the opposite order",
+   "suggests": "may have begun from the end, or read the question the other way round",
+   "next": "ask: what has to be there before anything else can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "has the steps in a mixed order",
+   "suggests": "may know the steps and not yet what leads to what; with three steps it can also be a guess",
+   "next": "tell it as a story: this happens, and because of that ..."
+  },
+  "counts-only-how-much": {
+   "looks": "looks at the amount and not at how often",
+   "suggests": "may think only the total sugar matters",
+   "next": "draw a line for the day and mark every sip"
+  },
+  "thinks-harder-is-better": {
+   "looks": "chooses more force or hotter water",
+   "suggests": "may think of scrubbing a pan",
+   "next": "brush the back of a hand lightly, then hard: which one hurts?"
+  },
+  "rinses-it-away": {
+   "looks": "rinses or swallows the toothpaste",
+   "suggests": "may have learned to rinse",
+   "next": "say: spit, and let the rest stay on and work"
+  },
+  "waits-with-a-tooth": {
+   "looks": "waits, or stops cleaning",
+   "suggests": "may think it heals by itself or does not matter",
+   "next": "say: a dentist can stop it while it is small"
+  },
+  "uses-something-sharp": {
+   "looks": "picks a sharp or stiff thing for the gaps",
+   "suggests": "may not know what floss is for",
+   "next": "look at floss together and try it with a grown-up"
+  },
+  "thinks-only-sweets-count": {
+   "looks": "thinks that only sweets, or no fruit drink, feed the germs",
+   "suggests": "may think sweet taste is the sign",
+   "next": "say: crackers and juice feed them as well; plain water does not"
+  }
+ },
+ "lines": {
+  "cavity": "how does a hole in a tooth begin? tap the steps in order, starting with the food",
+  "cavity.why": "food feeds the germs, the germs make acid, and the acid eats into the tooth",
+  "mouth-word": "what is this called?",
+  "mouth-word.why": "each of these words names a part of the mouth, something found there, or a helper in toothpaste",
+  "teeth.sip": "whose teeth meet acid for longer?",
+  "teeth.sip.why": "every sip gives the germs something to make acid from | with many sips the teeth get no rest",
+  "teeth.press": "what would clean better?",
+  "teeth.press.why": "the sticky film is soft and comes off with a light push | hard brushing can hurt gums",
+  "teeth.spit": "what now?",
+  "teeth.spit.why": "a little fluoride stays on the teeth and goes on helping | rinsing washes it off",
+  "teeth.baby": "what should happen?",
+  "teeth.baby.why": "a hole can hurt and get infected, in a baby tooth too",
+  "teeth.gums": "what helps?",
+  "teeth.gums.why": "sticky film at the edge can make gums sore, so the place needs gentle cleaning | a dentist can find out why they bleed",
+  "teeth.gap": "what is made for this?",
+  "teeth.gap.why": "floss is made to slide gently into the gap; sharp or hard things can hurt the gums",
+  "teeth.short": "what is missing?",
+  "teeth.short.why": "two minutes give you time to reach every side of every tooth",
+  "teeth.cracker": "can germs in the mouth use the crumbs?",
+  "teeth.cracker.why": "crackers are full of starch, and the germs make acid from it as well",
+  "teeth.drink": "which drink gives the germs nothing to use?",
+  "teeth.drink.why": "there is sugar in juice and in sports drinks | there is none in plain water"
+ },
+ "tasks": [
+  {
+   "id": "how-a-hole-begins",
+   "can": "chain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "cavity",
+      "steps": [
+       "Bits of sweet or starchy food stay on a tooth",
+       "Germs on the tooth feed on the crumbs",
+       "The germs make acid",
+       "The acid pulls minerals out of the enamel",
+       "A hole breaks open in the enamel",
+       "The nerve deep inside is reached"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "tooth-words",
+   "can": "words",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "matchUp",
+   "params": {
+    "ask": "mouth-word",
+    "pairs": [
+     {
+      "q": "the hard white outside of a tooth",
+      "a": "enamel",
+      "near": [
+       "dentin"
+      ]
+     },
+     {
+      "q": "the layer just under the hard outside",
+      "a": "dentin",
+      "near": [
+       "enamel",
+       "pulp"
+      ]
+     },
+     {
+      "q": "the soft middle, with nerves and blood",
+      "a": "pulp",
+      "near": [
+       "dentin",
+       "gums"
+      ]
+     },
+     {
+      "q": "the pink flesh around the teeth",
+      "a": "gums",
+      "near": [
+       "pulp"
+      ]
+     },
+     {
+      "q": "a soft, sticky film full of germs",
+      "a": "plaque",
+      "near": [
+       "tartar"
+      ]
+     },
+     {
+      "q": "a hardened crust that only a dentist can take off",
+      "a": "tartar",
+      "near": [
+       "plaque"
+      ]
+     },
+     {
+      "q": "a mineral in toothpaste that helps teeth resist acid",
+      "a": "fluoride",
+      "near": [
+       "saliva"
+      ]
+     },
+     {
+      "q": "the liquid in your mouth that washes teeth all day",
+      "a": "saliva",
+      "near": [
+       "fluoride"
+      ]
+     },
+     {
+      "q": "a hole in a tooth",
+      "a": "cavity"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-is-better",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "teeth",
+    "items": [
+     {
+      "id": "sip",
+      "show": "Ava drinks a glass of juice with lunch. Ben sips the same amount all afternoon.",
+      "a": "Ben's teeth",
+      "no": {
+       "Ava's teeth, she drank faster": "counts-only-how-much",
+       "Both": "counts-only-how-much"
+      }
+     },
+     {
+      "id": "press",
+      "show": "Max brushes so hard that the bristles bend.",
+      "a": "A light push on every side",
+      "no": {
+       "An even harder push at the back": "thinks-harder-is-better",
+       "A stiffer brush": "thinks-harder-is-better"
+      }
+     },
+     {
+      "id": "spit",
+      "show": "Lea has finished brushing and spits out the toothpaste.",
+      "a": "Nothing more, she is done",
+      "no": {
+       "Rinse well with a big glass of water": "rinses-it-away",
+       "Swallow the rest": "rinses-it-away"
+      }
+     },
+     {
+      "id": "baby",
+      "show": "There is a hole in one of Tim's baby teeth.",
+      "a": "A dentist looks at it soon",
+      "no": {
+       "Nothing, since it will fall out anyway": "waits-with-a-tooth",
+       "Brush it harder": "thinks-harder-is-better"
+      }
+     },
+     {
+      "id": "gums",
+      "show": "Ida's gums bleed a little when she brushes.",
+      "a": "Clean gently, and tell a grown-up",
+      "no": {
+       "Stop brushing there until it has healed": "waits-with-a-tooth",
+       "Press harder there": "thinks-harder-is-better"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "Something is stuck between two back teeth.",
+      "a": "Floss",
+      "no": {
+       "The tip of a pin": "uses-something-sharp",
+       "A small metal screw": "uses-something-sharp"
+      }
+     },
+     {
+      "id": "short",
+      "show": "Jo brushes for twenty seconds at bedtime.",
+      "a": "More time",
+      "no": {
+       "More pushing": "thinks-harder-is-better",
+       "Hotter water": "thinks-harder-is-better"
+      }
+     },
+     {
+      "id": "cracker",
+      "show": "Crackers do not taste sweet.",
+      "a": "Yes, they use starch too",
+      "no": {
+       "No, they can only use things like candy": "thinks-only-sweets-count",
+       "No, crackers are dry": "thinks-only-sweets-count"
+      }
+     },
+     {
+      "id": "drink",
+      "show": "You are thirsty between meals.",
+      "a": "Plain water",
+      "no": {
+       "Apple juice": "thinks-only-sweets-count",
+       "A sports drink": "thinks-only-sweets-count"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "acid-on-a-shell",
+   "can": "acid",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "before": [
+      "draw what the pieces look like now",
+      "tap a piece with the spoon and listen",
+      "press a piece gently with a fingertip"
+     ]
+    }
+   },
+   "materials": "two small plastic cups | plain water | white vinegar | the shell of one hard-boiled egg, in large pieces | a spoon | paper and pencil",
+   "setup": "first {before} | grown-up pours: water in one cup, vinegar in the other | half of the shell goes in each | write W and V on the cups, leave them overnight out of reach",
+   "ask": "ask before: what will be different tomorrow? | next day, you take the pieces out with the spoon and rinse them; then child does the same again: {before}; what has changed? | ask: what does this tell us about teeth, and what does it not tell us? | answer: the vinegar piece gets soft or thin, or is gone; the water piece stays hard; acid takes minerals out of hard things | not the same: a shell is not a tooth, germs make a different acid, and a mouth has saliva that helps",
+   "watch": [
+    {
+     "see": "links the soft shell with acid from germs",
+     "means": "may see the step in the middle of the story",
+     "next": "ask: where does the acid in a mouth come from, if nobody drinks vinegar?"
+    },
+    {
+     "see": "says sugar did it",
+     "means": "has heard that sugar makes holes",
+     "next": "ask: was there sugar in the cup?"
+    },
+    {
+     "see": "sees no difference yet",
+     "means": "the shell may need longer, or fresh vinegar",
+     "next": "give it another night"
+    },
+    {
+     "see": "says teeth go soft overnight too",
+     "means": "a fair worry",
+     "next": "say: no; a tooth is stronger, and saliva and fluoride keep mending it"
+    }
+   ],
+   "safety": "eggshell from a hard-boiled egg only; raw egg can carry germs; leave this out if anyone is allergic to egg | grown-up pours the vinegar: it stings in eyes and cuts; in an eye: rinse at once with lukewarm running water for at least 20 minutes, and call Poison Help 1-800-222-1222 meanwhile | nothing is tasted | wash hands, throw the shell away"
+  },
+  {
+   "id": "what-the-brush-missed",
+   "can": "gaps",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "test": "feels the teeth slowly with the tongue, every side"
+     },
+     {
+      "test": "looks in the mirror with good light, lips pulled aside"
+     }
+    ]
+   },
+   "materials": "own toothbrush, fluoride toothpaste, a clock or timer | a mirror | paper with two curved rows drawn on it for the upper and the lower teeth",
+   "setup": "child brushes in the usual way for two minutes; you say nothing | then clean hands, and child {test}",
+   "ask": "ask: where does it still feel rough or look dull? color those places on the paper | brush only those places again, with a light push | ask: which places does your brush always forget, and what could you change? | answer: often missed: the backs near the tongue, the last teeth, the edge at the gums; the gaps need floss or another tool for between teeth",
+   "watch": [
+    {
+     "see": "finds a place and changes the way of brushing",
+     "means": "may be able to check own work",
+     "next": "look at the same places again in a week"
+    },
+    {
+     "see": "says everything is clean",
+     "means": "may be so, or the front was the only place looked at",
+     "next": "ask about the backs, the last teeth and the gum edge one by one"
+    },
+    {
+     "see": "pushes hard to get it off",
+     "means": "wants it clean",
+     "next": "say: small circles, light push; time does the work"
+    },
+    {
+     "see": "a gum bleeds a little",
+     "means": "can happen where film has built up",
+     "next": "go on gently; if it comes back, ask the dentist"
+    }
+   ],
+   "safety": "stand or sit still with a brush in the mouth | a pea-sized amount of toothpaste, spit it out, no rinse | a grown-up goes on helping or watching until brushing goes well, often until about 8 to 10 | floss: a grown-up helps at first | each person has their own brush"
+  },
+  {
+   "id": "move-the-snacks",
+   "can": "day",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "day": "a bottle of juice, sipped from two until five",
+      "fix": "drink the juice with lunch, water in the afternoon"
+     },
+     {
+      "day": "one candy each hour from two until six",
+      "fix": "eat them together after a meal"
+     },
+     {
+      "day": "crackers on the sofa after the evening brushing",
+      "fix": "eat the crackers before brushing, then only water"
+     }
+    ]
+   },
+   "materials": "a strip of paper with a line for the day, from waking up to bedtime | about ten slips of paper or crayons for marking",
+   "setup": "make up a person, not anybody you know | on this day they have breakfast, lunch and supper, and also {day} | child marks every time something sweet or starchy meets the teeth",
+   "ask": "ask: when do the teeth get a rest? | change the day so that they rest longer, without taking all the treats away | ask: why does your new day help? | one answer: {fix} | what counts is how many times, and brushing at the end of the day",
+   "watch": [
+    {
+     "see": "moves things together, or puts water in between",
+     "means": "may see that the number of times counts",
+     "next": "ask: what if nothing could be moved? what else helps?"
+    },
+    {
+     "see": "takes everything sweet away",
+     "means": "helps teeth, and is hard to live with",
+     "next": "say: this person wants to keep one treat; where does it do least harm?"
+    },
+    {
+     "see": "adds brushing after every bite",
+     "means": "a caring idea",
+     "next": "say: twice a day is the plan; which other way is there?"
+    },
+    {
+     "see": "talks about what they or others eat",
+     "means": "sees own life in it",
+     "next": "stay with the made-up person; no remarks about anyone's food"
+    }
+   ],
+   "safety": "no food is called bad, and nobody's real eating is counted"
+  }
+ ],
+ "left_out": {
+  "how to hold the brush, toothpaste for small children": "brushing-teeth has it",
+  "plaque-coloring tablets": "fine with a dentist or grown-up; not in every home",
+  "gum disease and the heart": "a link, not a proven cause",
+  "a tooth knocked out": "needs its own source and card"
+ },
+ "sources": [
+  "https://www.nidcr.nih.gov/health-info/tooth-decay/more-info/tooth-decay-process",
+  "https://www.nidcr.nih.gov/health-info/gum-disease",
+  "https://www.ada.org/resources/ada-library/oral-health-topics/toothbrushes",
+  "https://www.ada.org/resources/ada-library/oral-health-topics/floss (summary only)",
+  "https://www.cdc.gov/oral-health/prevention/oral-health-tips-for-children.html",
+  "https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Brushing-Up-on-Oral-Health-Never-Too-Early-to-Start.aspx"
+ ]
+}

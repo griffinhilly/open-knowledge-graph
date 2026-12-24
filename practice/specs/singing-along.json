@@ -1,0 +1,285 @@
+{
+ "topic": "singing-along",
+ "understand": {
+  "what": "singing along = joining in with a song someone sings or plays",
+  "in": "one word, a hum, a move or only the last bit is joining in",
+  "tune": "singing in tune grows over years and is not marked",
+  "easy": "easier when the song is short, comes back often, is slow, and starts on a note that suits child"
+ },
+ "can": {
+  "join": {
+   "claim": "produce",
+   "does": "joins in with a song, in any way"
+  },
+  "tune": {
+   "claim": "recognize",
+   "does": "knows a song from its tune without the words"
+  },
+  "carry": {
+   "claim": "produce",
+   "does": "sings a known tune on one sound without the words"
+  },
+  "learn": {
+   "claim": "produce",
+   "does": "picks up a short new line over a few turns"
+  },
+  "own": {
+   "claim": "transfer",
+   "does": "puts own words to a known tune"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "your-note-first",
+   "can": "join",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "when": [
+      "in the bath",
+      "on a walk",
+      "while tidying up",
+      "at bedtime"
+     ],
+     "extra": [
+      "sing the same words as your child",
+      "only hum under your child's singing",
+      "pat along softly with one hand"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "{when} | wait for child to hum or sing, or ask child to start any song",
+   "ask": "adult listens first, then joins softly, at child's height and speed | let child's voice be the louder one | {extra} | when child stops, stop too",
+   "watch": [
+    {
+     "see": "sings on with you",
+     "means": "likes the company",
+     "next": "go on; add a clap if child does"
+    },
+    {
+     "see": "stops when you join",
+     "means": "may want to sing alone, or was surprised",
+     "next": "listen only; join next time if child looks at you"
+    },
+    {
+     "see": "sings another tune or mixed-up words",
+     "means": "sings own version",
+     "next": "follow it, no correcting"
+    },
+    {
+     "see": "does not sing",
+     "means": "listening comes before singing",
+     "next": "sing a short song yourself and leave it there"
+    }
+   ],
+   "safety": "in a bath: stay within arm's reach the whole time | on a walk: hold hands near streets, stop away from traffic to talk or play"
+  },
+  {
+   "id": "which-song-is-it",
+   "can": "tune",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "how": [
+      "humming",
+      "singing \"la\"",
+      "singing \"doo\" very slowly"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "choose three songs child knows very well | say their names first",
+   "ask": "adult gives the start of one, no words, {how} | ask: which song is that? | child may say it, sing it or do its moves | if not known, go on a bit longer | mix the three | then child does one for adult",
+   "watch": [
+    {
+     "see": "names it, sings it or does the moves",
+     "means": "knows the tune by itself",
+     "next": "use a song with a less known start, or fewer notes"
+    },
+    {
+     "see": "names another of the three",
+     "means": "may be guessing, or the start is alike",
+     "next": "sing a longer bit; add the first word"
+    },
+    {
+     "see": "sings along but gives no name",
+     "means": "knows the tune, the name is missing",
+     "next": "that counts; say the name"
+    },
+    {
+     "see": "wants the words",
+     "means": "words and tune belong together for child",
+     "next": "sing it with words, then again without"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-moo-song",
+   "can": "carry",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sound": [
+      "\"moo\"",
+      "\"la\"",
+      "\"boo\"",
+      "a hum with lips closed"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "sing the song once with its words",
+   "ask": "say: now the song has lost its words; it only has {sound} | sing it together so | then adult gets softer and lets child go on | listen for the voice going up and down where the song does | exact notes do not matter",
+   "watch": [
+    {
+     "see": "voice goes up and down like the song",
+     "means": "carries the tune without words",
+     "next": "child chooses the next sound"
+    },
+    {
+     "see": "keeps the rhythm on one note",
+     "means": "has the rhythm | the tune comes later",
+     "next": "show the ups and downs with a hand while you sing"
+    },
+    {
+     "see": "slips back to the words",
+     "means": "the words pull | normal",
+     "next": "sing one short line only"
+    },
+    {
+     "see": "laughs and stops",
+     "means": "it is funny",
+     "next": "fine; try once more, or leave it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-brand-new-line",
+   "can": "learn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "\"Shoes on, shoes on, out we go\"",
+      "move": "tap your feet"
+     },
+     {
+      "line": "\"Splash, splash, wash, wash, clean hands\"",
+      "move": "rub your hands together"
+     },
+     {
+      "line": "\"Up goes the sun, up get we\"",
+      "move": "lift your arms"
+     },
+     {
+      "line": "\"Good night, nose, good night, toes\"",
+      "move": "touch nose, then toes"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "adult makes up a tiny tune of two or three notes and keeps it the same each time",
+   "ask": "sing: {line} | do the move: {move} | sing it four or five times, slowly, no rush | say: come in when you like | then leave out the last word and wait | sing it again later the same day",
+   "watch": [
+    {
+     "see": "does the move first",
+     "means": "moves often come before words",
+     "next": "keep the move, keep singing"
+    },
+    {
+     "see": "sings the last word",
+     "means": "the end sticks first",
+     "next": "wait before the last two words"
+    },
+    {
+     "see": "sings all of it",
+     "means": "has learned the line",
+     "next": "child makes up the next line"
+    },
+    {
+     "see": "listens only",
+     "means": "is taking it in",
+     "next": "sing it again tomorrow; no asking"
+    }
+   ],
+   "safety": "clear floor when moving"
+  },
+  {
+   "id": "new-words-old-tune",
+   "can": "own",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "about": [
+      "breakfast",
+      "your child's shoes",
+      "a toy",
+      "what you see out of the window"
+     ],
+     "then": [
+      "sing it again and add a move",
+      "sing it to someone else, if your child wants to",
+      "sing it very quietly, just for a toy"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "use the tune of a song child knows well",
+   "ask": "say: let us make our own song, about {about} | adult sings the first line, child gives the next word or line | nonsense words are fine | {then}",
+   "watch": [
+    {
+     "see": "gives words that fit the tune",
+     "means": "plays with song",
+     "next": "sing the whole new song together"
+    },
+    {
+     "see": "gives words that do not fit",
+     "means": "ideas come first",
+     "next": "squeeze them in or stretch the tune; it is part of the fun"
+    },
+    {
+     "see": "says one word",
+     "means": "enough for a line",
+     "next": "sing that word all the way through"
+    },
+    {
+     "see": "wants the real words",
+     "means": "the known song is dear",
+     "next": "sing the real one"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "leave a word out": "sound-and-silence has a song with a hole",
+  "score for singing in tune": "accuracy grows over the school years; marking it can stop a child from singing",
+  "singing in front of others when child does not want to": "joining in is the skill, not performing",
+  "screen task": "a microphone does not judge young voices well"
+ }
+}

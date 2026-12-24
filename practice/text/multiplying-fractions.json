@@ -1,0 +1,158 @@
+{
+ "title": "Multiplying fractions",
+ "intro": "Your child is learning that 2/3 × 3/4 means two thirds of three fourths. Multiplying by a number less than 1 gives less, for numbers above 0.",
+ "errors": {
+  "stops-at-one-part": {
+   "means": "Your child took the first step of two, and gave one part when several were asked for.",
+   "next": "Ask, \"How many of these parts do we want?\""
+  },
+  "gives-the-other-part": {
+   "means": "Your child may have taken the wrong pile.",
+   "next": "Ask, \"Which pile did the question want?\""
+  },
+  "takes-away-the-bottom": {
+   "means": "Your child may be reading the 3 in 1/3 as three things, not as three equal shares.",
+   "next": "Deal the things out into that many piles."
+  },
+  "repeats-a-number": {
+   "means": "Your child may not know how to begin, or tapped too fast.",
+   "next": "Draw it, then read the question again."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be guessing.",
+   "next": "Work this one out together on paper."
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or worked too fast.",
+   "next": "Say the reason for each group aloud, then try again."
+  },
+  "times-always-grows": {
+   "means": "Your child may think that multiplying gives more, carried over from whole numbers. In one study most middle school students thought so of two decimals below 1.",
+   "next": "Say it as a part of the first number."
+  },
+  "fractions-always-shrink": {
+   "means": "Your child may take every fraction for less than 1.",
+   "next": "Ask, \"Is 5/4 more or less than 1?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may have slipped in multiplying or in making it simpler.",
+   "next": "Multiply again: top times top, bottom times bottom. These are the numerators and the denominators."
+  }
+ },
+ "tasks": {
+  "part-of-a-number": {
+   "title": "Part of a number",
+   "about": "This checks whether your child can find a fraction of a number."
+  },
+  "will-it-grow": {
+   "title": "Will it grow?",
+   "about": "This checks whether your child can tell whether a product is less than, as much as or more than the first number."
+  },
+  "a-part-of-a-part": {
+   "title": "A part of a part",
+   "about": "This checks whether your child can find the product of two fractions."
+  },
+  "fold-a-part-of-a-part": {
+   "title": "Fold a part of a part",
+   "materials": "A sheet of paper and two pencils of different colors.",
+   "setup": "Draw or fold {w1}, all running up and down. Shade {c1} of them lightly: that is {b} of the sheet.",
+   "say": "Say, \"Now we want {a} of the shaded part only.\" Ask, \"Will that be more or less than {b}? About how much of the sheet?\" Then draw or fold {w2} the other way, right across the sheet, and shade {c2} with the other color. Ask, \"How much of the whole sheet has both colors? Why are there {all} parts now?\" Answer: {ans}.",
+   "watch": [
+    {
+     "see": "Counts the parts with both colors out of the whole sheet.",
+     "means": "Your child may see a part of a part.",
+     "next": "Write {a} × {b} beside it and find the numbers in the drawing."
+    },
+    {
+     "see": "Counts all the parts with any color.",
+     "means": "Your child may be adding instead of taking a part of a part.",
+     "next": "Cover all but the part shaded first and ask, \"How much of that do we want?\""
+    },
+    {
+     "see": "Counts only within the shaded part.",
+     "means": "Your child may be losing the whole sheet.",
+     "next": "Ask, \"Of the whole sheet, how much is it?\""
+    },
+    {
+     "see": "Is surprised that the answer is so small.",
+     "means": "That is a good thing to notice.",
+     "next": "Ask, \"Could a part of {b} ever be more than {b}?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "cook-a-smaller-amount": {
+   "title": "Cook a smaller amount",
+   "materials": "Measuring cups (1, 1/2, 1/3 and 1/4), a bowl of water and a tray. Use plastic or metal cups.",
+   "setup": "Say, \"The recipe wants {amt}. We make only {part} of the recipe.\"",
+   "say": "Ask, \"How much do we need? More or less than the recipe says? How can you measure it with these cups?\" Your child pours. Answer: {ans}. To pour it: {how}.",
+   "watch": [
+    {
+     "see": "Thinks of the amount as so many equal cups and takes a part of them.",
+     "means": "Your child may be using the meaning and not only the rule.",
+     "next": "Ask, \"And for {part} of 3 cups?\""
+    },
+    {
+     "see": "Multiplies on paper first.",
+     "means": "That is just as good.",
+     "next": "Ask, \"Which cups show that amount?\""
+    },
+    {
+     "see": "Takes {part} of one full cup instead.",
+     "means": "Your child may be forgetting what the part is a part of.",
+     "next": "Measure out {amt} first, then share it."
+    },
+    {
+     "see": "Finds another way of pouring that comes to the same.",
+     "means": "That is right.",
+     "next": "Pour both ways into two equal plastic glasses and compare."
+    }
+   ],
+   "safety": "Stay beside your child. Use lukewarm or cool water, never hot. Empty the bowl straight after and wipe the floor. Use plastic or metal cups, not glass."
+  },
+  "find-the-slip": {
+   "title": "Find the slip",
+   "materials": "Paper and pencil.",
+   "setup": "Write it down as if somebody handed it in.",
+   "say": "Say, \"Somebody says: {says}. Do you agree? How can you be sure?\" Answer: {ans}.",
+   "watch": [
+    {
+     "see": "Asks first how big the answer should be.",
+     "means": "Your child has a check that catches many slips.",
+     "next": "Ask your child to hide a slip for you."
+    },
+    {
+     "see": "Works it out and compares.",
+     "means": "That is sound.",
+     "next": "Ask, \"Could you have seen it without working it out?\""
+    },
+    {
+     "see": "Calls the long way round wrong.",
+     "means": "Your child may think that only one way is allowed.",
+     "next": "Follow it step by step and ask, \"Is any step false?\""
+    },
+    {
+     "see": "Agrees with a false one.",
+     "means": "Most of these are well-known slips.",
+     "next": "Draw it, or try it with easier numbers."
+    }
+   ],
+   "values": {
+    "no: the bottoms must be multiplied too; 6/36, or 1/6": "No. The bottoms must be multiplied too; 6/36, or 1/6",
+    "yes: a detour, but right": "Yes. A detour, but right",
+    "no: tops and bottoms were added; 6/12, or 1/2": "No. Tops and bottoms were added; 6/12, or 1/2",
+    "no: half of 10 is 5; times a number less than 1 gives less": "No. Half of 10 is 5; times a number less than 1 gives less",
+    "yes: 4/3 is more than 1": "Yes. 4/3 is more than 1",
+    "no: the tops were multiplied, the bottoms added; 6/20, or 3/10": "No. The tops were multiplied, the bottoms added; 6/20, or 3/10"
+   }
+  }
+ },
+ "lines": {
+  "grow": "How big is the answer? Tap one. Then tap the check mark.",
+  "grow.less": "The second number is less than 1. So you take only part of the first.",
+  "grow.same": "The second number is exactly 1.",
+  "grow.more": "The second number is more than 1. So you take the whole first number and some more.",
+  "prod": "Which one is the same amount? Tap one. Then tap the check mark.",
+  "prod.why": "Multiply top times top and bottom times bottom, then use the simplest name. The answer is a part of a part."
+ }
+}

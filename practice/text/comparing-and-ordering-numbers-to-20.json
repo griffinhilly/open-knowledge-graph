@@ -1,0 +1,175 @@
+{
+ "title": "Comparing numbers to 20",
+ "intro": "Your child is learning to say which number is more or less, both ways around, and to find the numbers between two others. Equal numbers share one place in the order, and the size of the writing says nothing about how much a number is.",
+ "errors": {},
+ "tasks": {
+  "big-ink-small-ink": {
+   "title": "Big writing, small writing",
+   "materials": "Two sheets of paper of the same size, a crayon and a pencil.",
+   "setup": "Write {a} so that it fills one sheet. Write {b} very small on the other, still easy to read. Draw a line under each to show which way up it goes.",
+   "say": "\"Toy thinks bigger writing means a bigger number.\" Ask, \"What do you think? Which number is more?\" Then, \"How can you show Toy?\" Next, on the backs, your child writes, or asks you to write, {a} tiny and {b} huge. Ask, \"What has changed?\" The answer: {ans}. The size of the writing changes nothing.",
+   "watch": [
+    {
+     "see": "Tells which is more and shows it by counting, a row or fingers.",
+     "means": "Your child may know that the number decides.",
+     "next": "Your child writes two numbers to trick you."
+    },
+    {
+     "see": "Says, \"This one is written bigger.\"",
+     "means": "Your child goes by the look, which can be right by luck.",
+     "next": "Count together from one and ask, \"Which number do we reach later?\""
+    },
+    {
+     "see": "Says the right number and gives no reason.",
+     "means": "The idea may be there before the words.",
+     "next": "Ask, \"Which would you rather have, in crackers? Why?\""
+    },
+    {
+     "see": "Thinks the other number is more after the change.",
+     "means": "The look is strong.",
+     "next": "Your child shuts both eyes. You read both numbers aloud, then ask again."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "say-it-the-other-way-round": {
+   "title": "Say it both ways",
+   "materials": "A soft toy.",
+   "setup": "Sit together with no cards and no writing. The toy whispers in your ear.",
+   "say": "\"Toy says: {s}.\" Ask, \"What do you tell Toy?\" Once it is true, ask, \"Can you start with the other number?\" The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Mends the sentence or leaves it, then turns it around.",
+     "means": "Your child may know that more and less are two sides of one thing.",
+     "next": "Your child whispers one for you."
+    },
+    {
+     "see": "Once the sentence is true, turns the numbers around but keeps the word: 13 is more than 8, so 8 is more than 13.",
+     "means": "The sentence now says something else.",
+     "next": "Use fingers or blocks for 2 and 5. Say, \"5 is more than 2. So 2 is...?\""
+    },
+    {
+     "see": "Says every sentence is wrong, or every one is right.",
+     "means": "Your child may be waiting for the trick, or agreeing with Toy.",
+     "next": "Ask only, \"Which of the two numbers is more?\""
+    },
+    {
+     "see": "Knows which is more, but stumbles over less.",
+     "means": "Less is often learned later than more.",
+     "next": "Start the sentence with the smaller number: \"... is less than...\" Let your child finish it."
+    },
+    {
+     "see": "Wants to see the numbers.",
+     "means": "Hearing only is harder.",
+     "next": "Write both down, then go on."
+    }
+   ],
+   "values": {
+    "true; the other way round: 19 is more than 16": "true, and the other way around: 19 is more than 16",
+    "true; the other way round: 11 is less than 14": "true, and the other way around: 11 is less than 14"
+   },
+   "safety": "A soft toy should have no loose buttons or eyes for a child under 3 or one who mouths things."
+  },
+  "three-tries": {
+   "title": "Three tries",
+   "materials": "Paper and a pencil. If you build towers, about 20 large blocks.",
+   "setup": "Give your child three tries, and count the {move} each time. Stop at 20. In one try, call stop early so that the numbers differ.",
+   "say": "\"Count each try out loud.\" You or your child write each number on its own piece of paper. Ask, \"Which try had the fewest? Which had the most?\" Then, \"Lay the papers in order, fewest first.\" If two are equal, ask, \"Where do they go?\" The order depends on the tries. Equal numbers lie one on top of the other or side by side.",
+   "watch": [
+    {
+     "see": "Lays them fewest to most and reads them out.",
+     "means": "Your child may order numbers that stand for something real.",
+     "next": "Ask, \"What would a fourth try need to be the most?\""
+    },
+    {
+     "see": "Lays them in the order of the tries: first, second, third.",
+     "means": "Your child may be thinking of when, not of how many.",
+     "next": "Say, \"That is which came first. Now put the fewest first.\""
+    },
+    {
+     "see": "Two are equal and one is put before the other.",
+     "means": "No harm is done. Either way around is right.",
+     "next": "Ask, \"Is one of these two more?\" Then say, \"So they share a place.\""
+    },
+    {
+     "see": "Loses the count in a try.",
+     "means": "Moving and counting at once is hard.",
+     "next": "Count aloud together, or do fewer."
+    },
+    {
+     "see": "Only wants to beat the last number.",
+     "means": "Getting more is the fun part.",
+     "next": "Ask, \"How many more would beat it?\""
+    }
+   ],
+   "safety": "For jumping and walking, clear the floor and see that feet will not slip. Use blocks too big to swallow. Paper is a choking risk for a child under 3 or one who mouths things. For a tower, use light blocks, stop at your child's chin even before 20, and let nobody climb on anything to build higher."
+  },
+  "two-clues": {
+   "title": "Two clues",
+   "materials": "Paper and a pencil to help.",
+   "setup": "Sit together, at home or on a bus, with nothing written yet.",
+   "say": "\"I am thinking of a number, one we say when we count.\" Then, \"It is more than {lo} and less than {hi}.\" Ask, \"What could it be?\" Then, \"Could it be any other? How do you know you have them all?\" The answer is {ok}. A child who says a number and a half is right that it lies between. Say so, then ask for one we say when we count.",
+   "watch": [
+    {
+     "see": "Names all that fit and says why there are no more.",
+     "means": "Your child may hold both clues at once.",
+     "next": "Your child gives two clues for you."
+    },
+    {
+     "see": "Names {lo} or {hi}.",
+     "means": "Your child may take more than and less than to include the number itself.",
+     "next": "If your child named {lo}, ask, \"Is {lo} more than {lo}?\" If your child named {hi}, ask, \"Is {hi} less than {hi}?\""
+    },
+    {
+     "see": "Names a number that fits only one clue.",
+     "means": "Two clues are a lot to keep in mind.",
+     "next": "Write both down and check the number against each."
+    },
+    {
+     "see": "Names one that fits and stops.",
+     "means": "Your child has found a true one.",
+     "next": "If there are others, say, \"That fits. Could it be another?\""
+    },
+    {
+     "see": "Goes on guessing at random.",
+     "means": "The words may be too quick.",
+     "next": "Write the numbers from {lo} to {hi} in a row. Cross out what cannot be."
+    }
+   ]
+  },
+  "whose-number-is-it": {
+   "title": "Whose number?",
+   "materials": "Three soft toys, called Bear, Cat and Dog for this game, and three number cards: {cards}. Draw a line under each number to show which way up it goes.",
+   "setup": "Set the toys in a row, with the cards mixed in front of them.",
+   "say": "\"Each toy has one of these numbers.\" Say the clues slowly, twice: \"{c}.\" Ask, \"Which number goes with which toy?\" Then, \"Who has more, {q}? Nobody told us. How can we know?\" The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Gives each toy its number and tells how it follows.",
+     "means": "Your child may join two clues into one order.",
+     "next": "Your child makes up two clues for you."
+    },
+    {
+     "see": "Gets two toys right for the first clue and forgets the second.",
+     "means": "Two clues are a lot to keep in mind.",
+     "next": "Say one clue and move those two toys, the one with more to the right. Then say the next clue."
+    },
+    {
+     "see": "Gives the greatest number to another toy than {top}.",
+     "means": "Your child may have lost a clue, or may follow the order of the words.",
+     "next": "Say one clue again and ask, \"Who has less?\""
+    },
+    {
+     "see": "Says that a favorite toy should have the most, whatever the clues say.",
+     "means": "Being fair to a friend matters more.",
+     "next": "Say, \"Next round may be this one's turn. What do the clues say?\""
+    },
+    {
+     "see": "Says we cannot know about {q}.",
+     "means": "Your child is being careful, since nobody said it straight out.",
+     "next": "Stand the toys in order, least first, and look at both ends."
+    }
+   ],
+   "safety": "Paper cards are a choking risk for a child under 3 or one who mouths things. Soft toys should have no loose buttons or eyes for a child under 3 or one who mouths things."
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "id": "reading-body-language",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"A set of exercises that make your body strong\", \"What people show without words, such as with face or hands\", \"A sure way to know what other people think\", \"Something that only actors use on a stage\"]",
+   "new": "  options: [\"A set of exercises that make your body strong and healthy\", \"What people show without words, such as with face or hands\", \"A sure way to know what other people think\", \"Something that only actors use on a stage\"]",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"They are bored with you, because people look at someone they like\", \"They may be listening, thinking, shy or tired: you cannot tell without asking\", \"They are being rude, because everyone has to look at the speaker\", \"They are hiding something, because people who look down are lying\"]",
+   "new": "  options: [\"They are bored with you, because people look at someone they like\", \"They may be listening, shy or tired: you cannot tell without asking\", \"They are being rude, because everyone has to look at the speaker\", \"They are hiding something, because people who look down are lying\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

@@ -1,0 +1,569 @@
+{
+ "topic": "fantasy-stories-introduction",
+ "understand": {
+  "what": "in a fantasy something happens that could not happen in the real world, and in the story it is real",
+  "where": "it can turn up in our world, wait behind a door to another one, or fill a whole made-up world",
+  "rules": "the magic often has rules, limits or a price; they make trouble and a clever way out possible",
+  "loose": "some fantasies leave the magic a riddle; that is a choice too",
+  "true": "feelings, quarrels and choices in it can be like ours",
+  "pretend": "you know that it is not real and go along with it while you read",
+  "not": "no wizard or castle is needed; a story about real wolves in a dark wood is no fantasy"
+ },
+ "can": {
+  "door": {
+   "claim": "recognize",
+   "does": "says where the impossible thing happens: in our world, through a door, or in another world"
+  },
+  "rule": {
+   "claim": "recognize",
+   "does": "uses the rule of a made-up world to say what can happen"
+  },
+  "price": {
+   "claim": "produce",
+   "does": "gives a power a limit and shows what trouble comes of it"
+  },
+  "what-if": {
+   "claim": "explain",
+   "does": "follows one changed rule to what would come of it"
+  },
+  "hunt": {
+   "claim": "transfer",
+   "does": "finds the rules of a fantasy they know, and tests if they are kept"
+  }
+ },
+ "errors": {
+  "sees-a-door": {
+   "looks": "says that somebody crosses over, though nobody does",
+   "suggests": "may take any strange thing for another world",
+   "next": "ask: does anybody leave one place for the other?"
+  },
+  "overlooks-our-world": {
+   "looks": "misses the part that is in our world",
+   "suggests": "may stop at the strangest word",
+   "next": "ask: is there a place or a thing from our world in it?"
+  },
+  "misses-the-crossing": {
+   "looks": "misses that somebody goes into another world",
+   "suggests": "may see the start only",
+   "next": "ask: where are they at the end of the sentence?"
+  },
+  "puts-it-in-our-world": {
+   "looks": "puts a made-up world into ours",
+   "suggests": "may not know that the place is invented",
+   "next": "ask: could you find this place on a map?"
+  },
+  "can-taken-for-must": {
+   "looks": "thinks that what is allowed has to happen",
+   "suggests": "can and must are easy to mix",
+   "next": "ask: does the rule say that they have to?"
+  },
+  "fits-the-rule": {
+   "looks": "picks something that keeps to the rule",
+   "suggests": "may have looked for something odd and not for a break",
+   "next": "read the rule, then the choice, and ask: allowed or not?"
+  },
+  "forgets-the-limit": {
+   "looks": "leaves out the limit",
+   "suggests": "may hold on to the power only",
+   "next": "ask: when does it not work?"
+  },
+  "adds-new-magic": {
+   "looks": "brings in magic that the story does not name",
+   "suggests": "in a fantasy all seems possible",
+   "next": "ask: does the rule say so?"
+  },
+  "takes-the-magic-part": {
+   "looks": "picks something impossible",
+   "suggests": "may have missed that real people were asked for",
+   "next": "ask: could you feel that?"
+  },
+  "takes-the-real-part": {
+   "looks": "picks something that could be real",
+   "suggests": "may have missed what is strange here",
+   "next": "ask: which bit could not happen in your town?"
+  },
+  "not-in-the-text": {
+   "looks": "picks something the text does not say",
+   "suggests": "may be filling a gap with own ideas",
+   "next": "ask: which words say so?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-is-the-magic",
+   "can": "door",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "door",
+    "groups": {
+     "w": "magic turns up in our world",
+     "d": "somebody goes from our world to another",
+     "o": "all of it is in another world"
+    },
+    "items": [
+     {
+      "t": "A lamp in a New York shop grants one wish.",
+      "g": "w",
+      "e": {
+       "d": "sees-a-door",
+       "o": "overlooks-our-world"
+      }
+     },
+     {
+      "t": "Behind the school clock, Ana climbs into a land of giants.",
+      "g": "d",
+      "e": {
+       "w": "misses-the-crossing",
+       "o": "overlooks-our-world"
+      }
+     },
+     {
+      "t": "In the kingdom of Orr, each baby is born with a small dragon.",
+      "g": "o",
+      "e": {
+       "w": "puts-it-in-our-world",
+       "d": "sees-a-door"
+      }
+     },
+     {
+      "t": "On the school bus, a cat begins to speak.",
+      "g": "w",
+      "e": {
+       "d": "sees-a-door",
+       "o": "overlooks-our-world"
+      }
+     },
+     {
+      "t": "A train leaves Chicago and stops in the Moon King’s city.",
+      "g": "d",
+      "e": {
+       "w": "misses-the-crossing",
+       "o": "overlooks-our-world"
+      }
+     },
+     {
+      "t": "The three moons of Vey choose a new queen.",
+      "g": "o",
+      "e": {
+       "w": "puts-it-in-our-world",
+       "d": "sees-a-door"
+      }
+     },
+     {
+      "t": "A girl finds that her umbrella can really fly.",
+      "g": "w",
+      "e": {
+       "d": "sees-a-door",
+       "o": "overlooks-our-world"
+      }
+     },
+     {
+      "t": "He falls into a painting and lands in its snowy village.",
+      "g": "d",
+      "e": {
+       "w": "misses-the-crossing",
+       "o": "overlooks-our-world"
+      }
+     },
+     {
+      "t": "In the made-up land of Tul, all rivers run uphill.",
+      "g": "o",
+      "e": {
+       "w": "puts-it-in-our-world",
+       "d": "sees-a-door"
+      }
+     },
+     {
+      "t": "Grandpa’s clock in the hall can stop time.",
+      "g": "w",
+      "e": {
+       "d": "sees-a-door",
+       "o": "overlooks-our-world"
+      }
+     },
+     {
+      "t": "Two sisters step through a mirror and meet the Queen of Glass.",
+      "g": "d",
+      "e": {
+       "w": "misses-the-crossing",
+       "o": "overlooks-our-world"
+      }
+     },
+     {
+      "t": "In a world with no ground, cloud people quarrel.",
+      "g": "o",
+      "e": {
+       "w": "puts-it-in-our-world",
+       "d": "sees-a-door"
+      }
+     },
+     {
+      "t": "A dragon hatches in a kitchen in Texas.",
+      "g": "w",
+      "e": {
+       "d": "sees-a-door",
+       "o": "overlooks-our-world"
+      }
+     },
+     {
+      "t": "Under his bed he finds stairs, and climbs down to the moles’ kingdom.",
+      "g": "d",
+      "e": {
+       "w": "misses-the-crossing",
+       "o": "overlooks-our-world"
+      }
+     },
+     {
+      "t": "In a land that is on no map, trees vote for a king.",
+      "g": "o",
+      "e": {
+       "w": "puts-it-in-our-world",
+       "d": "sees-a-door"
+      }
+     },
+     {
+      "t": "One Monday the statues in the city park wake up.",
+      "g": "w",
+      "e": {
+       "d": "sees-a-door",
+       "o": "overlooks-our-world"
+      }
+     },
+     {
+      "t": "A whirlpool near Boston pulls a boat into the land of fish.",
+      "g": "d",
+      "e": {
+       "w": "misses-the-crossing",
+       "o": "overlooks-our-world"
+      }
+     },
+     {
+      "t": "A gnome and a giant walk to the edge of flat Um.",
+      "g": "o",
+      "e": {
+       "w": "puts-it-in-our-world",
+       "d": "sees-a-door"
+      }
+     },
+     {
+      "t": "The mirror in the hotel tells each guest the truth.",
+      "g": "w",
+      "e": {
+       "d": "sees-a-door",
+       "o": "overlooks-our-world"
+      }
+     },
+     {
+      "t": "She opens a library book and stands in its forest.",
+      "g": "d",
+      "e": {
+       "w": "misses-the-crossing",
+       "o": "overlooks-our-world"
+      }
+     },
+     {
+      "t": "Under Nim’s green sun, river folk pay with songs.",
+      "g": "o",
+      "e": {
+       "w": "puts-it-in-our-world",
+       "d": "sees-a-door"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "keep-to-the-rule",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "rule",
+    "items": [
+     {
+      "id": "shadow",
+      "show": "In Orrin’s land shadows can talk, but only at noon.",
+      "a": "A shadow sings at midnight.",
+      "no": {
+       "A shadow is quiet at noon.": "can-taken-for-must",
+       "A shadow tells a joke at noon.": "fits-the-rule"
+      }
+     },
+     {
+      "id": "well",
+      "show": "The well grants wishes. Each wish costs you one memory.",
+      "a": "He wishes twice and forgets nothing.",
+      "no": {
+       "She gets a hat and forgets a song.": "fits-the-rule",
+       "He makes no wish and forgets nothing.": "fits-the-rule"
+      }
+     },
+     {
+      "id": "boots",
+      "show": "The gray boots can walk on water. On land they will not take one step. Nell puts them on in the middle of a field.",
+      "a": "she cannot take a step",
+      "no": {
+       "she gets home very fast": "forgets-the-limit",
+       "the field turns to water": "adds-new-magic"
+      }
+     },
+     {
+      "id": "fire",
+      "show": "A dragon near the village can breathe fire, but the smallest rain puts it out.",
+      "a": "when it rains",
+      "no": {
+       "at midday": "forgets-the-limit",
+       "on a clear cold night": "forgets-the-limit"
+      }
+     },
+     {
+      "id": "cup",
+      "show": "Who drinks from the cup is as small as a thumb until the sun goes down. Ada drinks at noon.",
+      "a": "when the sun sets",
+      "no": {
+       "at one o’clock": "forgets-the-limit",
+       "as soon as she wants": "adds-new-magic"
+      }
+     },
+     {
+      "id": "ghost",
+      "show": "The ghost of the mill can go through walls, but it cannot lift even a feather. This morning the miller’s hat was on the roof.",
+      "a": "somebody else, or the wind",
+      "no": {
+       "the ghost, in the middle of the night": "forgets-the-limit",
+       "nobody, the hat flew up by magic": "adds-new-magic"
+      }
+     },
+     {
+      "id": "ears",
+      "show": "The people of Kesh get blue ears when they lie. “I have never seen your crown,” says the guard. His ears turn blue.",
+      "a": "he has seen the crown",
+      "no": {
+       "he is telling the truth": "forgets-the-limit",
+       "he has stolen the crown": "not-in-the-text"
+      }
+     },
+     {
+      "id": "heads",
+      "show": "A witch with three heads moves to a new town. Nobody greets her. At night all three heads look out at the lit windows.",
+      "a": "feeling alone",
+      "no": {
+       "having three heads": "takes-the-magic-part",
+       "doing magic": "takes-the-magic-part"
+      }
+     },
+     {
+      "id": "pencil",
+      "show": "Tess lives in a town like yours. On Tuesday, in math, her pencil starts to write by itself.",
+      "a": "what the pencil does",
+      "no": {
+       "the town where Tess lives": "takes-the-real-part",
+       "the day of the week": "takes-the-real-part"
+      }
+     },
+     {
+      "id": "carpet",
+      "show": "The carpet flies only while somebody sings. High over the sea, the singer loses her voice.",
+      "a": "the carpet will sink",
+      "no": {
+       "the carpet will start to sing": "adds-new-magic",
+       "it will never land": "forgets-the-limit"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "magic-has-a-price",
+   "can": "price",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "power": "stopping time",
+      "over": "they win every race and are never late"
+     },
+     {
+      "power": "understanding every animal",
+      "over": "they know every secret in the woods"
+     },
+     {
+      "power": "going through walls",
+      "over": "no door and no prison can hold them"
+     },
+     {
+      "power": "making anything grow",
+      "over": "nobody is ever hungry again"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or just talk",
+   "setup": "say: in your story somebody has this power: {power} | with no limit the story is over at once: {over}",
+   "ask": "child decides: when does it not work? what does it cost? who knows about it? | then child tells what goes wrong because of the limit, and how they get out of it without breaking the rule | you listen for a break; if you hear one, ask: how can that be, with your rule? | child may change the rule or the story",
+   "watch": [
+    {
+     "see": "the limit makes the trouble, and the rule is kept",
+     "means": "may see why made-up worlds have rules",
+     "next": "child writes the rule on a card and tells a second story with it"
+    },
+    {
+     "see": "new powers come whenever they are needed",
+     "means": "fun, and nothing is in danger any more",
+     "next": "ask: what if there were only this one power?"
+    },
+    {
+     "see": "the price is a cruel one",
+     "means": "old tales have such prices, too",
+     "next": "ask: is it worth it? would you pay it?"
+    },
+    {
+     "see": "mends the break when you ask",
+     "means": "that is what writers do",
+     "next": "say so"
+    }
+   ],
+   "safety": "powers stay in the story: no jumping, climbing or flying tests"
+  },
+  {
+   "id": "change-one-rule",
+   "can": "what-if",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "rule": [
+      "shadows could be sold",
+      "people grew younger in winter and older in summer",
+      "every lie made a sound",
+      "houses walked to another place at night"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "write in the middle: what if {rule}",
+   "ask": "all other things stay as they are in our world | child finds four things that would be different, each with because: at home, at school or at work, for animals, for somebody who is sad | you ask: and what comes of that? | then ask: what would people invent? what would be forbidden? | last: who in this world has a problem? that is the start of a story",
+   "watch": [
+    {
+     "see": "one thing leads to the next",
+     "means": "may be building a world that holds together",
+     "next": "draw a map or a street of it"
+    },
+    {
+     "see": "names funny pictures that do not hang together",
+     "means": "good raw stuff",
+     "next": "take one and ask: why? and then?"
+    },
+    {
+     "see": "changes a second rule",
+     "means": "tempting",
+     "next": "write it on another paper for later"
+    },
+    {
+     "see": "says that it cannot be",
+     "means": "right, and that is the game",
+     "next": "say: let us act as if it were so"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "rule-hunt",
+   "can": "hunt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "from": [
+      "a fairy tale with a spell in it",
+      "a film or a cartoon with magic in it",
+      "a fantasy that one of you has read",
+      "a game with powers that your child knows"
+     ]
+    }
+   },
+   "materials": "none; the story, if you have it",
+   "setup": "choose {from}",
+   "ask": "child names what is possible there and not here | then: what can the magic not do? who can use it, and who cannot? what does it cost? | child writes three rules | test: is there a place where a rule is broken? did the story explain it? | then: which feeling or quarrel in it could be in our street? | if the story never explains its magic, ask: do you like not knowing?",
+   "watch": [
+    {
+     "see": "finds a limit as well as a power",
+     "means": "may see how the story is made",
+     "next": "ask: what would happen without that limit?"
+    },
+    {
+     "see": "names powers only",
+     "means": "they shine more",
+     "next": "ask: why did they not simply use it at the worst moment?"
+    },
+    {
+     "see": "finds a break in the rules",
+     "means": "sharp reading",
+     "next": "ask: a mistake, or a secret of the story?"
+    },
+    {
+     "see": "knows no fantasy",
+     "means": "an old tale with a spell will do",
+     "next": "tell one, and hunt for the rule: until midnight, three wishes"
+    }
+   ],
+   "safety": "film or game: you choose it with your child"
+  }
+ ],
+ "left_out": {
+  "could it happen or not": "real-vs-make-believe covers it",
+  "magic or only a stretched truth": "tall-tales covers it",
+  "names of kinds of fantasy": "not needed at this age"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Fantasy_literature",
+  "https://en.wikipedia.org/wiki/The_Lion,_the_Witch_and_the_Wardrobe",
+  "https://en.wikipedia.org/wiki/Suspension_of_disbelief",
+  "https://readwritethink.org/classroom-resources/lesson-plans/genre-study-collaborative-approach"
+ ],
+ "lines": {
+  "door": "every fantasy has something impossible in it. where does it happen?",
+  "door.w": "it is our own world, and one impossible thing turns up in it",
+  "door.d": "somebody starts in our world and crosses over into another one",
+  "door.o": "the whole story is in a made-up world; nobody comes from ours",
+  "rule.shadow": "which of these would break the rule?",
+  "rule.shadow.why": "only at noon: a song at midnight is against it; they can talk at noon, but they do not have to",
+  "rule.well": "which of these would break the rule?",
+  "rule.well.why": "two wishes must cost two memories; who makes no wish does not pay",
+  "rule.boots": "what happens?",
+  "rule.boots.why": "a field is land, and there the boots will not move; the rule says nothing about changing the field",
+  "rule.fire": "when is the village safe from the fire?",
+  "rule.fire.why": "rain puts his fire out; that is his weak spot, and somebody in the story will use it",
+  "rule.cup": "when is Ada big again?",
+  "rule.cup.why": "until the sun goes down: the rule names the end",
+  "rule.ghost": "who put the hat there?",
+  "rule.ghost.why": "a hat weighs more than a feather, so it was something or somebody else, perhaps the wind",
+  "rule.ears": "what do we know now?",
+  "rule.ears.why": "blue ears mean a lie, so never seen is false; it does not show that he took it",
+  "rule.heads": "what in this do real people know, too?",
+  "rule.heads.why": "three heads are impossible; feeling left out in a new place is not",
+  "rule.pencil": "what makes this a fantasy?",
+  "rule.pencil.why": "the town, the day and the lesson could be real; a pencil that writes alone could not",
+  "rule.carpet": "what is the trouble now?",
+  "rule.carpet.why": "no song, no flying; a limit like this is what makes it exciting"
+ }
+}

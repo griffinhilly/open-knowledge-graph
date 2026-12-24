@@ -1,0 +1,184 @@
+{
+ "title": "How communities change",
+ "intro": "Your child is learning that towns change through nature, new machines and decisions of people. The same change can help some and harm others, and people can speak up.",
+ "errors": {
+  "nature-did-it": {
+   "means": "Your child may be putting down to nature what people decided, since no one is named.",
+   "next": "Ask, \"Who could have said no?\""
+  },
+  "people-did-it": {
+   "means": "Your child may be putting down to people what nature did, because people are in the story too.",
+   "next": "Ask, \"Would it have happened without them?\""
+  },
+  "invention-or-vote": {
+   "means": "Your child may be mixing up a new machine and a decision, as both are made by people.",
+   "next": "Ask, \"Was there a meeting or a vote? Or did people start to use something new?\""
+  },
+  "good-for-all": {
+   "means": "Your child may see only those who gain, because the plan names only them.",
+   "next": "Ask, \"Who had to move or pay?\""
+  },
+  "bad-for-all": {
+   "means": "Your child may see only the loss, since losing something hurts.",
+   "next": "Ask, \"Who has it better now?\""
+  },
+  "no-say": {
+   "means": "Your child may think nobody can do anything, because plans look finished.",
+   "next": "Ask, \"Whom could one write to? Who else thinks so?\""
+  },
+  "counts-the-lines": {
+   "means": "Your child gave the number of lines, not of people, and may not have looked at the scale.",
+   "next": "Ask, \"How much is one line worth here?\""
+  },
+  "adds-instead": {
+   "means": "Your child added the two bars, and may have missed the words \"how many more\".",
+   "next": "Count up from the smaller bar together."
+  },
+  "reads-one-bar": {
+   "means": "Your child gave the height of one bar, and may have stopped halfway.",
+   "next": "Ask, \"Which two years do we compare?\""
+  },
+  "one-line-off": {
+   "means": "The answer is one line too high or too low. Your child may have slipped a line.",
+   "next": "Follow the line across with a ruler."
+  },
+  "reads-the-wrong-bar": {
+   "means": "Your child gave the number of another year, and may have lost the column.",
+   "next": "Put a finger on the year first."
+  },
+  "wrong-group": {
+   "means": "Your child picked another group, with no clear pattern. The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "not-in-the-story": {
+   "means": "Your child picked something that the little story does not say. They may have read fast, or may be guessing.",
+   "next": "Read the story again together and put a finger on the words that show it."
+  },
+  "thinks-they-chose-it": {
+   "means": "Your child took a forced move for a free one. Signs often leave out who forced people.",
+   "next": "Ask, \"Who wanted them to go? Who had the soldiers?\""
+  },
+  "thinks-they-are-gone": {
+   "means": "Your child may think that Native people are gone, since many signs speak of them only in the past.",
+   "next": "Say, \"There are several Potawatomi nations today.\" Look at the page of one together."
+  }
+ },
+ "tasks": {
+  "what-set-it-off": {
+   "title": "What set it off?",
+   "about": "This checks whether your child can tell what set off a change."
+  },
+  "people-in-the-town": {
+   "title": "People in the town",
+   "about": "This checks whether your child can read from a bar graph how many people lived in a town over time."
+  },
+  "for-whom-is-it-good": {
+   "title": "For whom is it good?",
+   "about": "This checks whether your child can say for whom a change is good and who had a say."
+  },
+  "speak-at-the-meeting": {
+   "title": "Speak at the meeting",
+   "materials": "Paper slips and a pencil.",
+   "setup": "The town has a plan: {plan}. Write these people on slips: {people}.",
+   "say": "Each of you draws a slip and speaks one minute for this person. Say, \"What is good for me, what is bad, and what do I ask for?\" Draw again until all have spoken. Then say, \"Now we two are the council. Find a plan with one change in it that helps those who lose most.\" Ask, \"Who was not in the room? How could they be heard? In a real town, where could one say this?\"",
+   "watch": [
+    {
+     "see": "Speaks for somebody whose view your child does not share.",
+     "means": "Your child can step into another's shoes.",
+     "next": "Ask, \"What would this person say to you?\""
+    },
+    {
+     "see": "Votes with the majority at once.",
+     "means": "This is quick and usual.",
+     "next": "Ask, \"What do we owe those who lose?\""
+    },
+    {
+     "see": "Says they should all just be nice.",
+     "means": "Your child means well.",
+     "next": "Ask, \"What would you do with the bulldozer on Monday?\""
+    },
+    {
+     "see": "Finds a third way.",
+     "means": "That is what meetings are for.",
+     "next": "Write it down in two sentences."
+    }
+   ],
+   "safety": "This is a made-up town with made-up people."
+  },
+  "then-now-next": {
+   "title": "Then, now, next",
+   "materials": "Three sheets of paper and pencils.",
+   "setup": "Choose a place you can both see: {place}.",
+   "say": "Say, \"Sheet 1 is now. Draw the place as it is. Sheet 2 is then. What may have been here 100 years ago, and 1,000 years ago?\" Ask or look up one thing. Say, \"Sheet 3 is next. How could it be in 20 years, if you had a say? Mark what stays, what is new and what is gone.\" Ask, \"Who will be glad? Whom should we ask first? What is the smallest first step?\"",
+   "watch": [
+    {
+     "see": "Keeps something on sheet 3.",
+     "means": "Your child sees that not all has to be new.",
+     "next": "Ask, \"Why this?\""
+    },
+    {
+     "see": "Draws flying cars.",
+     "means": "That is fun.",
+     "next": "Ask, \"And where do people sit and talk?\""
+    },
+    {
+     "see": "Thinks of somebody who may lose something.",
+     "means": "Your child is weighing it up.",
+     "next": "Ask, \"What would make it fair?\""
+    },
+    {
+     "see": "Says nobody asks children.",
+     "means": "This is often true.",
+     "next": "Say, \"Some towns do. Let us find out who decides about this place.\""
+    }
+   ],
+   "safety": "Outside, your child stands beside you, away from the road."
+  }
+ },
+ "lines": {
+  "off": "What set this change off? Tap one. Then tap the check mark.",
+  "off.r1": "Water did it. Whether to build a new one is for people to decide.",
+  "off.r2": "Rivers move by themselves over the years.",
+  "off.r3": "The missing rain came first.",
+  "off.r4": "The ground moved.",
+  "off.r5": "The wind did it.",
+  "off.r6": "Waves carry the sand off.",
+  "off.r7": "Lightning began it.",
+  "off.r8": "The new lamps switch on by themselves.",
+  "off.r9": "Nobody voted on it. People simply stopped using the booths.",
+  "off.r10": "The tractor took over the work.",
+  "off.r11": "Homes could make their own cold.",
+  "off.r12": "A new way to watch came.",
+  "off.r13": "The car made the long way short.",
+  "off.r14": "Homes could now wash by machine.",
+  "off.r15": "People voted for it.",
+  "off.r16": "Elected people decided.",
+  "off.r17": "People asked, and the town said yes.",
+  "off.r18": "It was put to a vote.",
+  "off.r19": "The council decided it.",
+  "off.r20": "They agreed on it.",
+  "off.r21": "They decided at the ballot box.",
+  "town.read": "A made-up town. How many people lived there in {a}? Type the answer.",
+  "town.more": "A made-up town. How many more people lived there in {a} than in {b}? Type the answer.",
+  "say.rondo": "What is a fair way to put it? Tap one. Then tap the check mark.",
+  "say.rondo.why": "City officials chose this route. In many cities such highways were sent through Black neighborhoods, whose people had little say.",
+  "say.fest": "What does this show? Tap one. Then tap the check mark.",
+  "say.fest.why": "People keep it alive by meeting and telling.",
+  "say.rent": "Who has a problem? Tap one. Then tap the check mark.",
+  "say.rent.why": "The same change is nice for visitors and hard for some who live there.",
+  "say.mine": "What does this show? Tap one. Then tap the check mark.",
+  "say.mine.why": "It is one of many ways a town can go.",
+  "say.ramp": "What does this show? Tap one. Then tap the check mark.",
+  "say.ramp.why": "Kofi asked, others joined in, and the town acted.",
+  "say.new": "What is a fair way to put it? Tap one. Then tap the check mark.",
+  "say.new.why": "Newcomers bring something and need something, as newcomers always have.",
+  "say.native": "What should the sign add? Tap one. Then tap the check mark.",
+  "say.native.why": "In 1838 armed men made more than 850 Potawatomi people walk from Indiana to Kansas, and more than 40 died. There are several Potawatomi nations today.",
+  "say.bay": "What is missing? Tap one. Then tap the check mark.",
+  "say.bay.why": "The children are the ones who lose the field. They can come to the meeting or write.",
+  "say.lose": "What does this show? Tap one. Then tap the check mark.",
+  "say.lose.why": "Nobody knew it at the time. Without those thirty people, the pool may have been forgotten.",
+  "say.mix": "What should people ask? Tap one. Then tap the check mark.",
+  "say.mix.why": "It is often not one or the other."
+ }
+}

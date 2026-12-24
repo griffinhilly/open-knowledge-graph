@@ -1,0 +1,285 @@
+{
+ "topic": "handprints-and-footprints",
+ "understand": {
+  "press": "a print shows the part that touched, not the whole hand or foot",
+  "clue": "prints can tell who, which hand, and how someone moved",
+  "turn": "a print can become something else when you turn it or add to it",
+  "own": "no two hands are quite the same"
+ },
+ "can": {
+  "match": {
+   "claim": "explain",
+   "does": "works out which hand and what part of it made a print"
+  },
+  "steps": {
+   "claim": "explain",
+   "does": "reads how someone walked from a trail of prints"
+  },
+  "become": {
+   "claim": "produce",
+   "does": "turns a print into something else"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "says what is the same and what is different in two prints"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "what-did-my-hand-do",
+   "can": "match",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "part": [
+      "a flat hand with the fingers spread",
+      "a flat hand with the fingers together",
+      "just the fingertips",
+      "the side of a fist"
+     ]
+    }
+   },
+   "materials": "a large tray or a flattened box, dry and brown so that water shows | a shallow bowl with a little water, and a cloth",
+   "setup": "wet your hand, shake it once | child looks away while you press {part} on the box",
+   "ask": "ask: what did my hand do to make this? | child tries with own wet hand until it looks alike | answer: {part} | water prints fade, so make a new one when needed",
+   "watch": [
+    {
+     "see": "tries a way, looks, then tries another",
+     "means": "may be testing an idea",
+     "next": "swap: child makes one, you find out how"
+    },
+    {
+     "see": "says hand, and stops there",
+     "means": "right so far",
+     "next": "ask: which part of the hand touched?"
+    },
+    {
+     "see": "makes many prints of their own",
+     "means": "the printing is more fun than the question",
+     "next": "join in; then ask how you could make one of theirs"
+    },
+    {
+     "see": "looks at your hand to find the wet part",
+     "means": "a clever way to find out",
+     "next": "dry your whole hand next time"
+    }
+   ],
+   "safety": "water: only a little in the bowl, stay close, empty it after, wipe wet floors | box: no staples"
+  },
+  {
+   "id": "left-or-right-one",
+   "can": "match",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "side": [
+      "left",
+      "right"
+     ]
+    }
+   },
+   "materials": "paper and a crayon, or fingerpaint (or washable paint whose label allows it on hands) on a flat plate | a cloth",
+   "setup": "your own print or outline, back of the hand up, fingers pointing away from child: your {side} hand | child does not see you make it | with paint: wash and dry both hands before child looks",
+   "ask": "ask: which of my hands made this? how can we find out? | child may put your hands on it, palm down | answer: the {side} one; only that one fits with the thumb on the thumb | then do one of child's hands",
+   "watch": [
+    {
+     "see": "looks at where the thumb is",
+     "means": "may have found the clue",
+     "next": "ask: what if I turn the paper round?"
+    },
+    {
+     "see": "lays your hands on it to test",
+     "means": "a good way to be sure",
+     "next": "next time ask for a guess before testing"
+    },
+    {
+     "see": "finds it fits when your hand is palm up",
+     "means": "true: turned over, the other hand fits as well",
+     "next": "say: I kept my palm down; try that"
+    },
+    {
+     "see": "guesses correctly at once",
+     "means": "there are only two, so it can be luck",
+     "next": "try three more, mixed up"
+    }
+   ],
+   "safety": "washable, child-safe paint, not for eating | keep hands away from eyes until washed | cuts or sore skin: wait until healed | wash hands after | stay close to any bowl of water, empty it after | crayon bits and marker caps: choking risk under 3 or if child mouths things | hand and foot prints: fingerpaint, or washable paint whose label allows it on hands; try a dab first, wash off straight after, stop at itch or redness, never on sore skin or near eyes; outline instead if skin reacts easily"
+  },
+  {
+   "id": "what-is-hiding-in-it",
+   "can": "become",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "print": [
+      "a dry handprint in washable paint",
+      "an outline drawn round your child's hand, palm down"
+     ]
+    },
+    "rows": [
+     {
+      "turn": "pointing down",
+      "idea1": "an animal with legs",
+      "idea2": "a jellyfish"
+     },
+     {
+      "turn": "pointing up",
+      "idea1": "a bush",
+      "idea2": "a crown"
+     },
+     {
+      "turn": "pointing to one side",
+      "idea1": "a bird's wing",
+      "idea2": "a fish with a wavy tail"
+     }
+    ]
+   },
+   "materials": "{print} | crayons or washable markers",
+   "setup": "lay it with the fingers {turn}",
+   "ask": "say: here is a hand. what else could it be? | wait | if stuck: {idea1}, or {idea2}? | child adds anything they like, or turns it another way",
+   "watch": [
+    {
+     "see": "turns the paper to look for more",
+     "means": "each way up gives a new idea",
+     "next": "ask: what is it from the other side of the table?"
+    },
+    {
+     "see": "says it is a hand",
+     "means": "it is",
+     "next": "ask: whose hand could it be? what is it holding?"
+    },
+    {
+     "see": "decorates the hand with nails, rings or lines",
+     "means": "a hand can be the picture",
+     "next": "ask: who is it for?"
+    },
+    {
+     "see": "wants yours to copy",
+     "means": "may be unsure how to begin",
+     "next": "do yours another way up, or add one dot to theirs and wait"
+    }
+   ],
+   "safety": "washable, child-safe paint, not for eating | keep hands away from eyes until washed | cuts or sore skin: wait until healed | wash hands after | stay close to any bowl of water, empty it after | crayon bits and marker caps: choking risk under 3 or if child mouths things | hand and foot prints: fingerpaint, or washable paint whose label allows it on hands; try a dab first, wash off straight after, stop at itch or redness, never on sore skin or near eyes; outline instead if skin reacts easily"
+  },
+  {
+   "id": "who-walked-here",
+   "can": "steps",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "way": "on tiptoe",
+      "clue": "toes and the front of the foot, no heel"
+     },
+     {
+      "way": "with steps a little longer than usual",
+      "clue": "the prints are farther apart"
+     },
+     {
+      "way": "with tiny steps",
+      "clue": "the prints are close together, or touch"
+     }
+    ]
+   },
+   "materials": "flattened boxes laid in a path and taped down, or dry, cool pavement | a shallow tray with a damp cloth in it, to step on | a towel",
+   "setup": "child looks away | bare feet; step on the damp cloth, then go along the path {way} | hold on to something steady",
+   "ask": "ask: how did I walk here? show me | child tries it beside the trail | answer: {way} | clue: {clue} | then swap: child walks, you find out",
+   "watch": [
+    {
+     "see": "looks at the marks, then walks the same way",
+     "means": "may be reading the trail",
+     "next": "ask: which way was I going? how can you tell?"
+    },
+    {
+     "see": "gets it from the sound of your steps",
+     "means": "also a clue",
+     "next": "hum while you walk next time"
+    },
+    {
+     "see": "says feet, nothing more",
+     "means": "right, a good start",
+     "next": "put your own foot beside one: is it all there?"
+    },
+    {
+     "see": "sees only smudges",
+     "means": "water prints blur and dry fast",
+     "next": "use less water and look at once"
+    }
+   ],
+   "safety": "damp feet slip: walk, no running, dry feet and floor after | pavement: away from cars, clear of glass, and cool to the back of your hand | no plastic sheet to walk on | boxes: no staples | tray: where it cannot slide | hold child's hand on the path"
+  },
+  {
+   "id": "yours-and-mine",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "other": [
+      "yours",
+      "another person at home"
+     ],
+     "look": [
+      "how long each finger is",
+      "how far out the thumb goes",
+      "how wide the hand is"
+     ]
+    }
+   },
+   "materials": "one print or outline of child's hand and one of {other}, on the same kind of paper",
+   "setup": "lay them side by side, fingers pointing the same way",
+   "ask": "ask: what is the same? | then: what is different? | things to look at if stuck: {look} | then lay your real hands together, palm to palm",
+   "watch": [
+    {
+     "see": "finds something the same and something different",
+     "means": "may be comparing part by part",
+     "next": "ask: could you tell them apart if they were the same size?"
+    },
+    {
+     "see": "says only that one is bigger",
+     "means": "the easiest thing to see",
+     "next": "point to one finger on each: what about these?"
+    },
+    {
+     "see": "counts the fingers",
+     "means": "a good thing to check; some hands have more or fewer",
+     "next": "ask: which finger is longest on each?"
+    },
+    {
+     "see": "asks why theirs is small",
+     "means": "hands grow with the rest of the body",
+     "next": "keep the page with the date and look again in some months"
+    }
+   ],
+   "safety": "washable, child-safe paint, not for eating | keep hands away from eyes until washed | cuts or sore skin: wait until healed | wash hands after | stay close to any bowl of water, empty it after | crayon bits and marker caps: choking risk under 3 or if child mouths things | hand and foot prints: fingerpaint, or washable paint whose label allows it on hands; try a dab first, wash off straight after, stop at itch or redness, never on sore skin or near eyes; outline instead if skin reacts easily"
+  }
+ ],
+ "left_out": {
+  "any score for the picture": "there is no correct one",
+  "different parts of the hand as paint tools": "covered by finger-painting",
+  "how much a hand has grown": "covered by how-i-have-grown",
+  "fingerprints and who has which": "lines are too fine to see in paint",
+  "plaster keepsakes": "plaster heats up as it sets and can burn skin"
+ }
+}

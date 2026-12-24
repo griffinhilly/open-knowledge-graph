@@ -1,0 +1,133 @@
+{
+ "title": "Cups, pints, quarts and liters",
+ "intro": "Your child is learning the units for how much a container holds, and how they fit together. In the US, 2 cups make a pint, 2 pints a quart and 4 quarts a gallon.",
+ "errors": {
+  "goes-the-wrong-way": {
+   "means": "Your child may not picture which unit is larger.",
+   "next": "Ask, \"Which unit is smaller?\" Of the smaller one it takes more."
+  },
+  "keeps-the-number": {
+   "means": "Your child may think that only the word changes.",
+   "next": "A quart is 2 pints. Draw it, then count."
+  },
+  "adds-or-takes-instead": {
+   "means": "Your child may know the number, but not what to do with it.",
+   "next": "Draw one large unit filled with small ones, then a second one."
+  },
+  "one-place-off": {
+   "means": "Your child may be thinking of 100, or may slip with the zeros.",
+   "next": "Write one large unit and its 1,000 small ones, then count up by thousands."
+  },
+  "goes-by-the-number": {
+   "means": "Your child may be looking at the number before the unit.",
+   "next": "Turn both into cups, then compare."
+  },
+  "forgets-how-they-nest": {
+   "means": "Your child may not remember what makes a quart yet.",
+   "next": "Draw a quart, in it 2 pints, and in each pint 2 cups."
+  }
+ },
+ "tasks": {
+  "same-amount": {
+   "title": "Same amount, new unit",
+   "about": "This checks whether your child can change an amount into another unit."
+  },
+  "more-than-a-quart": {
+   "title": "Compare with a quart",
+   "about": "This checks whether your child can compare amounts in cups, pints, milliliters and liters with a quart."
+  },
+  "only-this-measure": {
+   "title": "Only this measure",
+   "materials": "You need {tool}, a large plastic or metal pot or pitcher, water, and something printed with its size to check against, such as an empty clean carton or bottle.",
+   "setup": "Say, \"The recipe asks for {amt} of water. This is the only measure we have.\"",
+   "say": "Ask, \"How many times must we fill it? Say how you know, before pouring.\" Then measure it out. Ask, \"How can we check?\" Answer: {n}.",
+   "watch": [
+    {
+     "see": "Goes step by step, from cups to pints to quarts.",
+     "means": "Your child uses what is known to find what is not.",
+     "next": "Ask, \"And with a tablespoon? Why would nobody do that?\""
+    },
+    {
+     "see": "Pours until it looks right.",
+     "means": "Your child is estimating, not counting.",
+     "next": "Ask, \"How would you tell a cook on the phone how much that is?\""
+    },
+    {
+     "see": "Fills the measure to different heights.",
+     "means": "Then no two fillings are the same.",
+     "next": "Ask, \"What does full mean here?\" Agree on a line."
+    },
+    {
+     "see": "Loses count.",
+     "means": "That happens to cooks too.",
+     "next": "Make a mark on paper for each filling."
+    }
+   ],
+   "safety": "Stay beside your child. Use plastic, not glass. Use lukewarm or cool water, never hot. Wipe wet floors. Empty everything at once after. Use only cartons and bottles that held food or drink."
+  },
+  "two-containers-one-riddle": {
+   "title": "Two containers, one riddle",
+   "materials": "Two different plastic containers, tape, a 1-cup measure for you, water, and a tray or the sink.",
+   "setup": "Out of sight, mark with tape how high {a} stand in one and {b} in the other. Then put the cup measure away. There are no other marks.",
+   "say": "Say, \"Full means up to the tape. You may fill, empty and pour from one to the other. Get exactly {goal}.\" Afterward ask, \"How did you do it? How do we know it is right?\" Then check with the cup measure. Answer: {how}. Other ways are fine.",
+   "watch": [
+    {
+     "see": "Plans it in words or on paper first.",
+     "means": "Your child is working with what is left over.",
+     "next": "Ask, \"Which other amounts can you make with these two?\""
+    },
+    {
+     "see": "Pours back and forth and finds it by luck.",
+     "means": "That is a good start.",
+     "next": "Ask, \"Can you do it again and tell me each step?\""
+    },
+    {
+     "see": "Guesses by eye.",
+     "means": "Half full is hard to see.",
+     "next": "Ask, \"Which line can you be sure of?\""
+    },
+    {
+     "see": "Gets stuck.",
+     "means": "That is normal. It is a riddle.",
+     "next": "Say, \"Fill the larger one. What happens when you fill the smaller one from it?\""
+    }
+   ],
+   "safety": "Stay beside your child. Use plastic, not glass. Use lukewarm or cool water, never hot. Wipe wet floors. Empty everything at once after."
+  },
+  "line-up-the-labels": {
+   "title": "Line up the labels",
+   "materials": "You need four closed bottles, cartons or cans of something liquid, of different sizes, and paper. Take them from {w}.",
+   "setup": "Tell your child that many US packages show two sizes. One is in fluid ounces, pints, quarts or gallons, and one in milliliters or liters. 8 fluid ounces make a cup.",
+   "say": "Ask, \"Before you read, put them in order by how much is inside.\" Then read the labels. Ask, \"Which one has the biggest number printed? Does it hold the most? Why not always?\" Answer: compare numbers only when the unit is the same. The milliliter numbers are easiest to compare.",
+   "watch": [
+    {
+     "see": "Compares only numbers with the same unit.",
+     "means": "Your child may be reading the unit first.",
+     "next": "Ask, \"What would a gallon jug say in liters?\" It is almost 4."
+    },
+    {
+     "see": "Puts the biggest number first, whatever the unit.",
+     "means": "This is very common.",
+     "next": "Cover the numbers and ask, \"Which carton would fill more cups?\""
+    },
+    {
+     "see": "Goes by the tallest.",
+     "means": "Height is only one part of it.",
+     "next": "Ask, \"How wide is it?\""
+    },
+    {
+     "see": "Finds ounces on a solid food.",
+     "means": "Some ounces tell weight, and fluid ounces tell volume.",
+     "next": "Look for the word \"fluid\" or the letters \"fl.\""
+    }
+   ],
+   "safety": "Use food and drink only, no cleaning products or medicines. You lift glass and heavy ones. In a shop, stay close and put things back."
+  }
+ },
+ "lines": {
+  "quart": "Here are US units and metric units. Compare with 1 quart. What is right? Tap one. Then tap the check mark.",
+  "quart.less": "A quart is 4 cups, or about 950 milliliters. This is under that.",
+  "quart.one": "In cups this comes to 4, and 4 cups make a quart.",
+  "quart.more": "A quart is 4 cups, or about 950 milliliters. This is over that."
+ }
+}

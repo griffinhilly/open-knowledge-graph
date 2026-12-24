@@ -1,0 +1,334 @@
+{
+ "topic": "counting-books",
+ "understand": {
+  "page-match": "on most pages the number tells how many things are there",
+  "total": "the last number said tells how many in all",
+  "one-more": "many counting books add one on each page | some go down, or jump",
+  "any-book": "any picture with several things in it can be counted"
+ },
+ "can": {
+  "count": {
+   "claim": "recognize",
+   "does": "counts the things on a page, then says how many"
+  },
+  "next": {
+   "claim": "explain",
+   "does": "uses the pattern of the book to say how many come next"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds a page where number and picture do not match, puts it right"
+  },
+  "hunt": {
+   "claim": "transfer",
+   "does": "chooses and counts one kind of thing in an ordinary picture"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes a counting page"
+  }
+ },
+ "errors": {
+  "missed-one": {
+   "looks": "answer one too few",
+   "suggests": "may have skipped one",
+   "next": "touch each picture on a real page, one number each"
+  },
+  "counted-one-twice": {
+   "looks": "answer one too many",
+   "suggests": "may have counted one twice, or mixed up two written numbers",
+   "next": "start at one side of the page; then say the written numbers together"
+  },
+  "far-off": {
+   "looks": "answer off by two or more",
+   "suggests": "may be guessing, or not know the written numbers yet",
+   "next": "ask how many aloud first; then find that number in a counting book"
+  }
+ },
+ "tasks": [
+  {
+   "id": "say-count-say",
+   "can": "count",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "kind": [
+      "in a row",
+      "scattered about",
+      "of different sizes"
+     ]
+    }
+   },
+   "materials": "a counting book, or a picture book or flyer with one to five things of a kind on a page",
+   "setup": "sit side by side | find pages where the things are {kind}, a small number first",
+   "ask": "you do the first page: say how many, count them with a finger, say how many again: three ducks; one, two, three; three ducks | child counts the next page | cover the page with your hand and ask: how many were there?",
+   "watch": [
+    {
+     "see": "counts once each and says the total",
+     "means": "may know that the last number tells how many",
+     "next": "a page with one more"
+    },
+    {
+     "see": "counts well, but when asked how many says one, two, three again, or moves your hand to count again",
+     "means": "the last number may not mean how many yet",
+     "next": "cover it, say the total yourself: three ducks; go to a page with two"
+    },
+    {
+     "see": "finger and numbers do not keep together",
+     "means": "matching one number to one thing is still new",
+     "next": "hold the finger still on each picture; start with two or three"
+    },
+    {
+     "see": "reads the numeral and does not count",
+     "means": "knows the numeral | useful",
+     "next": "say: let us check that the picture is right"
+    },
+    {
+     "see": "wants to look at the pictures",
+     "means": "part of the book too",
+     "next": "talk about them; count one thing in passing"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "before-you-turn",
+   "can": "next",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pages": "one, two, three and four dots",
+      "stop": "three",
+      "next": "four"
+     },
+     {
+      "pages": "five, four, three and two dots",
+      "stop": "three",
+      "next": "two"
+     },
+     {
+      "pages": "two, three, four and five dots",
+      "stop": "four",
+      "next": "five"
+     }
+    ]
+   },
+   "materials": "four sheets you draw yourself with {pages}, stacked in that order | when the numbers go up, a counting book works too",
+   "setup": "turn the pages together, say the total on each",
+   "ask": "when you have both seen the page with {stop}, wait | ask: how many will be on the next page? how do you know? | turn and count | answer: {next}, if the pages go on this way",
+   "watch": [
+    {
+     "see": "says {next} and gives a reason, such as one more or one less each time",
+     "means": "may see how the book grows",
+     "next": "make pages with another rule"
+    },
+    {
+     "see": "says {next}, gives no reason",
+     "means": "may know the number list, or the book by heart",
+     "next": "ask: what does each new page do?"
+    },
+    {
+     "see": "says a number already seen",
+     "means": "may not see the pattern yet",
+     "next": "lay sheets side by side; look at how they change"
+    },
+    {
+     "see": "wants to see it",
+     "means": "good reason to turn the page",
+     "next": "turn it, count, ask again at the next"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "page-gone-wrong",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "things": [
+      "balls",
+      "flowers",
+      "fish"
+     ]
+    },
+    "rows": [
+     {
+      "n": "3",
+      "wrong": "4",
+      "fix": "cross one out"
+     },
+     {
+      "n": "4",
+      "wrong": "3",
+      "fix": "draw one more"
+     },
+     {
+      "n": "5",
+      "wrong": "4",
+      "fix": "draw one more"
+     },
+     {
+      "n": "4",
+      "wrong": "5",
+      "fix": "cross one out"
+     }
+    ]
+   },
+   "materials": "paper | a pen",
+   "setup": "draw two pages for a counting book | one with a big {n} and {n} {things}; one with a big {n} and {wrong} {things} | large simple drawings, not in a line",
+   "ask": "say: one page went wrong; which one, and how can we mend it? | child may change the picture or the number | answer: the page with {wrong}; {fix}, or write {wrong}",
+   "watch": [
+    {
+     "see": "counts both and mends one",
+     "means": "may link number, count and picture",
+     "next": "child draws a wrong page for you"
+    },
+    {
+     "see": "picks without counting",
+     "means": "a quick look can be right for small numbers",
+     "next": "ask: how could we be sure?"
+    },
+    {
+     "see": "counts right, does not know the written number",
+     "means": "counting and reading numbers are learned separately",
+     "next": "say the number's name, write it again together"
+    },
+    {
+     "see": "adds or crosses out more than needed",
+     "means": "knows it needs changing",
+     "next": "count again after each change"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "count-any-book",
+   "can": "hunt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "what": [
+      "people",
+      "animals",
+      "things with wheels",
+      "red things"
+     ]
+    }
+   },
+   "materials": "any picture book, flyer or photo with a busy picture",
+   "setup": "choose a page with many things on it",
+   "ask": "ask child to choose something to count: {what} | child counts only those | ask: how many? | then: what else could we count here?",
+   "watch": [
+    {
+     "see": "chooses a kind, counts only those",
+     "means": "may hold a rule in mind while counting",
+     "next": "count a second kind; which has more?"
+    },
+    {
+     "see": "counts everything",
+     "means": "may have lost the rule",
+     "next": "say the rule before each touch: only {what}"
+    },
+    {
+     "see": "misses some or counts one twice",
+     "means": "a busy picture is hard to keep track of",
+     "next": "start at one side; lay a scrap of paper on each one counted"
+    },
+    {
+     "see": "chooses something there is none of",
+     "means": "zero is a fine answer",
+     "next": "say: none, zero; choose another"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "our-counting-page",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "stuff": [
+      "crayon drawings",
+      "big flat leaves and glue",
+      "fingertip prints in washable paint"
+     ]
+    }
+   },
+   "materials": "paper | crayons | {stuff}",
+   "setup": "child chooses a number from one to five | you write it big on the page, or child does",
+   "ask": "child puts that many on the page, using {stuff} | say the number and the things together, such as four leaves | keep the page, add others on other days",
+   "watch": [
+    {
+     "see": "puts on as many as the number",
+     "means": "number and amount go together here",
+     "next": "make the page for one more"
+    },
+    {
+     "see": "goes on until the page is full",
+     "means": "enjoying it | it is child's page",
+     "next": "count them, change the number to fit"
+    },
+    {
+     "see": "changes the number",
+     "means": "own plan",
+     "next": "write the new one"
+    },
+    {
+     "see": "wants to do it all day",
+     "means": "a whole book is on the way",
+     "next": "tape the pages together"
+    }
+   ],
+   "safety": "wash hands after leaves | paint only of the washable kind | nothing small near a child under 3 or one who mouths things"
+  },
+  {
+   "id": "dots-to-number",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "howMany",
+   "params": {
+    "min": 1,
+    "max": 5,
+    "layouts": [
+     "line",
+     "scatter"
+    ],
+    "answerAs": "numeral"
+   },
+   "items": 6
+  }
+ ],
+ "left_out": {
+  "counting above ten": "counting-objects-to-20 covers bigger sets",
+  "saying numbers in order without things": "counting-sequence-to-five covers it",
+  "counting by twos or fives": "skip-counting topics cover it",
+  "counting along with the book shut": "shows the number list, not the counting of things"
+ }
+}

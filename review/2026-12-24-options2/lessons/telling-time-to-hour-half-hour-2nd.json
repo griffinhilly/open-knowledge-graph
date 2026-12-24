@@ -1,0 +1,17 @@
+{
+ "id": "telling-time-to-hour-half-hour-2nd",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"4:30 — because the hour that started was 4, and 30 minutes have passed\"",
+   "new": "    - \"4:30 — because it is 30 minutes after 4\"",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"Because 30 minutes is exactly half of 60 minutes, so the hour hand has traveled halfway through its full one-hour journey\"",
+   "new": "    - \"Because 30 minutes is half an hour, so it has gone halfway\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

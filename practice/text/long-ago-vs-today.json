@@ -1,0 +1,204 @@
+{
+ "title": "Long ago and today",
+ "intro": "Your child is learning that long ago is not one time. Some things have changed a lot and others have stayed, and people then were as clever as people now.",
+ "errors": {
+  "older-than-you-think": {
+   "means": "Your child may think people long ago had almost nothing.",
+   "next": "Say, \"Eyeglasses are about 700 years old.\" Look up one more old thing."
+  },
+  "always-been-there": {
+   "means": "It may be hard for your child to imagine life without it.",
+   "next": "Ask, \"What does it need to work? Electricity? Plastic?\""
+  },
+  "all-worse": {
+   "means": "Your child may have heard mostly about the hard parts.",
+   "next": "Ask, \"What did they enjoy in this text?\""
+  },
+  "not-as-smart": {
+   "means": "Your child may take fewer machines to mean less brain.",
+   "next": "Ask, \"How did they solve it without our tools?\""
+  },
+  "one-long-ago": {
+   "means": "Long ago may be one word for many times.",
+   "next": "Draw a line with today, a grandparent's childhood and a castle on it."
+  },
+  "all-at-once": {
+   "means": "Your child may see time as a switch.",
+   "next": "Ask, \"Does everybody you know have the newest phone?\""
+  },
+  "one-picture-is-all": {
+   "means": "It may be the only thing your child sees of that time.",
+   "next": "Ask, \"Who is not in the picture?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have mixed up which end to start from.",
+   "next": "Read the question again and ask, \"What comes first?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may not have compared each pair.",
+   "next": "Take two at a time and ask, \"Which of these comes first?\""
+  }
+ },
+ "tasks": {
+  "two-hundred-years-ago": {
+   "title": "200 years ago",
+   "about": "Your child tells what people had 200 years ago from what came later."
+  },
+  "oldest-to-newest": {
+   "title": "Oldest to newest",
+   "about": "Your child puts ways of doing one thing in order from oldest to newest."
+  },
+  "what-can-we-tell": {
+   "title": "What can we tell",
+   "about": "Your child draws only what a source allows."
+  },
+  "ask-somebody-older": {
+   "title": "Ask somebody older",
+   "materials": "Paper and a pencil.",
+   "setup": "Find somebody a good deal older, such as a relative, a neighbor you know or a teacher. By phone is fine.",
+   "say": "\"The subject is {about}, when you were about ten.\" Your child asks, \"How was that? What was the same or different from today? What do you miss, or not? About which year, and where?\" Your child writes three answers. Then ask, \"Was that so for everybody then? How could we check?\"",
+   "watch": [
+    {
+     "see": "Asks for the year and the place.",
+     "means": "Your child may see that long ago is not one time.",
+     "next": "Put it on a line with your own childhood."
+    },
+    {
+     "see": "Asks only what was worse.",
+     "means": "Your child may expect that.",
+     "next": "Ask, \"What sounds good to you?\""
+    },
+    {
+     "see": "The older person tells something sad.",
+     "means": "That happens, and it is part of the past.",
+     "next": "Listen and thank them. Go on only if both want to."
+    },
+    {
+     "see": "The answer is that it was the same as today.",
+     "means": "Some things do stay.",
+     "next": "Write it down too. It is a finding."
+    }
+   ],
+   "safety": "Ask only people you know, with an adult there. The person may skip any question."
+  },
+  "do-it-the-old-way": {
+   "title": "Do it the old way",
+   "materials": "{mat}",
+   "setup": "The job is to {job}.",
+   "say": "\"First think up a way and try it.\" An old way: {way}. Long ago, {real}. Then ask, \"What was clever about it? What is harder than today? Is anything nicer? Why did people change to something else? What did they lose?\"",
+   "watch": [
+    {
+     "see": "Finds their own way and improves it.",
+     "means": "That is how people have always done it.",
+     "next": "Ask, \"What would you need to know to do it better?\""
+    },
+    {
+     "see": "Says, \"They were poor things.\"",
+     "means": "Your child sees the hard part.",
+     "next": "Ask, \"What could they do that we can no longer do?\""
+    },
+    {
+     "see": "Says the old way is better.",
+     "means": "It may be, for some things.",
+     "next": "Ask, \"Every day, or once?\""
+    },
+    {
+     "see": "It does not work well.",
+     "means": "That is usual at first. People learned it for years.",
+     "next": "Change one thing and try again."
+    }
+   ],
+   "safety": "{safe}",
+   "values": {
+    "two people, a cloth, paper and pencil for the signs": "You need two people, a cloth, and paper and pencil for the signs.",
+    "away from the street; the cloth is not worn around the neck": "Stay away from the street. The cloth is never worn around the neck.",
+    "never look at the sun, only at the shadow; hat and shade": "Never look at the sun, only at the shadow. Wear a hat and use shade.",
+    "a plastic bowl, lukewarm water, mild soap, two socks": "You need a plastic bowl, lukewarm water, mild soap and two socks.",
+    "lukewarm, never hot; stay with the water and empty the bowl at once; wipe the floor; nothing but mild soap": "Use lukewarm water, never hot, and nothing but mild soap. Stay with the water. Empty the bowl at once and wipe the floor.",
+    "a table, string, paper and pencil": "You need a table, string, paper and a pencil.",
+    "string never around a neck; put it away after": "Never put string around a neck. Put it away after.",
+    "a sunny day, a stick in the ground, pebbles, a clock you hide after the first hour": "You need a sunny day, a stick in the ground, pebbles and a clock you hide after the first hour.",
+    "use a clock once: mark where the shadow of a stick ends, and mark it again after one hour; then hide the clock, start from the second mark and guess the next hour by the shadow": "mark where a stick's shadow ends, and again one clock hour later. Then hide the clock and guess the next hour from the second mark"
+   }
+  },
+  "when-this-is-long-ago": {
+   "title": "A hundred years on",
+   "materials": "Paper and pencils.",
+   "setup": "Say, \"Make-believe: it is a hundred years from now, and today is long ago. The thing is {thing}.\"",
+   "say": "\"Draw {thing} as it is today and as it may be then. What will people then find strange about ours? What will be the same?\" Then ask, \"If they find only this drawing, what might they get wrong about us?\" Your child writes two sentences that would help them.",
+   "watch": [
+    {
+     "see": "Thinks of something that stays the same.",
+     "means": "Your child may see that change is only half of it.",
+     "next": "Ask the same about a thing from your grandparents' time."
+    },
+    {
+     "see": "Makes everything fly and shine.",
+     "means": "That is fun, and nobody knows.",
+     "next": "Ask, \"What does it still have to do?\""
+    },
+    {
+     "see": "Sees how one drawing can mislead.",
+     "means": "Your child is thinking like a historian.",
+     "next": "Ask, \"What else should we leave for them?\""
+    },
+    {
+     "see": "Is worried about the future.",
+     "means": "Your child may have heard bad news.",
+     "next": "Listen. Talk about what people are doing about it now."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "ago": "Could somebody have seen this 200 years ago? Tap one. Then tap the check mark.",
+  "ago.y": "People had this 200 years ago, though it may have looked different.",
+  "ago.n": "This was invented later.",
+  "travel": "Ways to travel, from oldest to newest. Tap them in order. Then tap the check mark.",
+  "travel.why": "Horses pulled carriages long before trains. Then came cars, airplanes and, in 1969, the moon.",
+  "light": "Kinds of light, from oldest to newest. Tap them in order. Then tap the check mark.",
+  "light.why": "Fire came first, then oil lamps. Gas street lamps came about 1806, electric bulbs about 1880, and LED lamps after 2000.",
+  "news": "Ways to send a message, from oldest to newest. Tap them in order. Then tap the check mark.",
+  "news.why": "Letters are very old. The telegram came in the 1840s, the telephone in 1876 and email in 1971. Cell phone video calls came last.",
+  "music": "Ways to hear music at home, from oldest to newest. Tap them in order. Then tap the check mark.",
+  "music.why": "People have always sung. Then came records, cassette tapes in 1963, CDs in 1982 and last, streaming.",
+  "tell.power": "What does this show? Tap one. Then tap the check mark.",
+  "tell.power.why": "The town got power 18 years before the farms. Change came at different times.",
+  "tell.diary": "What does the diary show? Tap one. Then tap the check mark.",
+  "tell.diary.why": "The washing was hard, and the evening was fun.",
+  "tell.stones": "What does this show? Tap one. Then tap the check mark.",
+  "tell.stones.why": "There was no engine, and still the walls stand. That takes planning and skill.",
+  "tell.king": "What does Tim mix up? Tap one. Then tap the check mark.",
+  "tell.king.why": "More than 600 years lie between them. Both may be called long ago.",
+  "tell.street": "What can we tell? Tap one. Then tap the check mark.",
+  "tell.street.why": "Horses, a car and a bicycle are all on one street.",
+  "tell.toys": "What does this show? Tap one. Then tap the check mark.",
+  "tell.toys.why": "The ball and the rope are in both lists. The tablet is new.",
+  "tell.plow": "What does this show? Tap one. Then tap the check mark.",
+  "tell.plow.why": "Both farms are from this year. Some farmers still work with horses.",
+  "tell.silk": "What can the painting not tell us? Tap one. Then tap the check mark.",
+  "tell.silk.why": "It shows only this family. To know about others we need other sources.",
+  "tell.milk": "What does this show? Tap one. Then tap the check mark.",
+  "tell.milk.why": "They kept milk cool because they knew it could go bad.",
+  "ago.glasses": "Eyeglasses were made in Italy more than 700 years ago.",
+  "ago.clock": "Clocks with hands are hundreds of years old. The pendulum clock came in 1656.",
+  "ago.paper": "Printed newspapers began about 1605.",
+  "ago.violin": "Violins were first made in the 1500s.",
+  "ago.balloon": "People first flew in a hot-air balloon in 1783.",
+  "ago.phone": "The telephone came in 1876.",
+  "ago.car": "Cars with gasoline engines came in the 1880s.",
+  "ago.zipper": "Zippers like ours were first sold in 1913. Before, coats had buttons or laces.",
+  "ago.bottle": "Plastic bottles were first sold in 1947. Before, bottles were glass or clay.",
+  "ago.radio": "Radio came in the 1890s.",
+  "ago.fridge": "Home fridges came about 1913. Before, people used cool cellars and ice.",
+  "ago.plane": "The Wright brothers first flew in 1903.",
+  "ago.lamp": "Home light bulbs came about 1880. Before, people used candles and oil lamps.",
+  "ago.piano": "The piano was invented in Italy about 1700.",
+  "ago.flash": "Flashlights came about 1899. Before, people carried candles and lanterns.",
+  "ago.tape": "Cassette tapes came in 1963."
+ }
+}

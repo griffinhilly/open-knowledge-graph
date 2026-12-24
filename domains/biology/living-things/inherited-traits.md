@@ -23,42 +23,55 @@ status: validated
 # Inherited Traits
 
 ## Core Idea
-Living things pass traits to their offspring. Traits are features like eye color, hair color, height, flower color, and leaf shape. You got your traits from your parents — that is why you might have your mother's nose or your father's curly hair. These passed-down features are called inherited traits.
+Living things pass traits to their offspring. Traits are features such as flower color, leaf shape or the pattern of a fur. Living things get some features through genes from the parents they come from. These are called inherited traits. Many features come from genes and life together, such as how tall a plant or an animal gets.
 
 ## How It's Best Learned
-Compare pictures of family members — which features do children share with their parents? Grow plants from seeds of different parent plants and observe which features the baby plants inherit. Draw your own face and label which features came from which parent.
+1. Look at ten leaves of one houseplant. What is the same on all of them, such as the shape? What happened to single leaves, such as holes or brown edges? Only the first is passed on.
+2. Sort these into inherited or not: a cat's stripes, a scar, a dog's trick, a flower's color.
+3. Make up two bugs that differ in legs, wings, back and feelers. Toss a coin for each: heads like the first, tails like the second. Draw three young ones. They have the same parents and a different mix.
+4. Sow seeds from one packet of mixed flowers and write down the colors.
+5. Think: you tie a plant down so that it grows flat. Will its seeds grow flat?
+
+Seeds and coins are a choking risk for a child under 3 or one who mouths things. Touch only plants you know are safe. Do not touch climbing plants on trunks (poison ivy, bare ones too). Take no berries or mushrooms, put nothing in your mouth, and wash your hands after.
+
+For a grown-up: do not compare the child with parents or relatives. Families are made in many ways.
+
+Stuck? Ask: was it taught, or did something happen to it, such as a cut or a sunburn? If neither, it probably came from the parents.
 
 ## Common Misconceptions
-- Children may think they should look exactly like one parent (traits come from both parents in a mix).
-- Some children confuse inherited traits with learned behaviors (speaking English is learned, eye color is inherited).
-- Children may think siblings should look identical since they have the same parents (siblings get different combinations of traits).
+- "A change in life is passed on." A dog that lost its tail in an accident still has puppies with whole tails.
+- "Young ones are a copy of one parent." With two parents, each gives about half of the instructions. Only some living things, such as a strawberry plant from a runner, are copies of one.
+- "A father gives to sons, and a mother to daughters." Explain that both give to all.
+- "What an animal does is always learned." A spider weaves its web without lessons, while a dog's trick is learned.
+- "A feature is either inherited or not." Many are both, such as size.
+- "One gene makes one feature." This is hardly ever so in people. Eye color has many genes, and tongue rolling is not a simple yes or no of one gene.
 
 ## Questions
 
 ```yaml
-- question: "A mother dog has brown fur and a father dog has black fur. Their puppy has brown fur. Where did the puppy get its brown fur?"
+- question: "A mother dog has brown fur and the father has black fur. One puppy is brown. How can that be?"
   type: multiple-choice
-  options: ["It chose brown because it is a nicer color", "It inherited the brown fur trait from its mother", "Someone painted the puppy brown", "Brown fur comes from eating certain foods"]
+  options: ["It chose the nicer color", "Its mix of genes gave brown", "Its mother licked it brown", "It ate brown food"]
   answer: 1
-  explanation: "The puppy inherited its brown fur from its mother. Traits like fur color are passed from parents to offspring. The puppy got traits from both parents, and in this case, the brown fur trait showed up instead of the black fur trait."
+  explanation: "A puppy gets instructions from both parents. Which color shows depends on the mix. The others may stay hidden and show up in its own puppies."
 
 - question: "Speaking English is an inherited trait."
   type: true-false
   answer: false
-  explanation: "Speaking a language is learned, not inherited. A baby born to English-speaking parents who is raised by Japanese-speaking parents will speak Japanese. Inherited traits are physical features like eye color, hair type, and body shape — things you are born with and did not learn."
+  explanation: "Speaking a language is learned, not inherited. A child learns the language that is spoken with it. Being able to learn a language is inherited, but which language is not. Inherited features come through genes, and some show only later, such as a deer's antlers. Some of what animals do is inherited too, such as a spider's web."
 
-- question: "Why do brothers and sisters sometimes look different from each other even though they have the same parents?"
+- question: "Why can kittens of one litter look different from each other?"
   type: short-answer
-  answer: "Each child gets a different combination of traits from their parents. One child might get the mother's eye color and the father's hair color, while another child gets a different mix."
-  explanation: "Parents have many traits to pass on, and each child gets a unique combination. Think of it like shuffling a deck of cards — the same cards are available, but each hand dealt is different. That is why siblings can look similar but not identical (unless they are identical twins)."
+  answer: "Each kitten gets a different mix of instructions from its parents."
+  explanation: "It is like dealing two hands from the same cards: the cards are the same, and the hands differ. Kittens of one litter can also have different fathers."
 ```
 
 ## Explainer
 
-Have you ever been told "you look just like your mom" or "you have your dad's smile"? That is because you **inherited** traits from your parents. Inherited traits are features that are passed from parents to their children — things like eye color, hair color, height, nose shape, and whether your earlobes hang free or attach directly to your head.
+Sow the seeds of a red-flowered bean in another garden, and they grow into beans, not into roses. Features passed on from parents to young through genes are **inherited**. The shape of a leaf, the stripes of a cat and the number of a spider's legs are examples.
 
-Every living thing inherits traits. A kitten inherits its fur color and pattern from its parents. A baby sunflower inherits the color of its petals from the parent plant. A tadpole inherits the ability to grow into a frog because its parents were frogs. Inherited traits are the reason babies always look like the same kind of creature as their parents — a robin's egg always hatches into a robin, never into a blue jay.
+Every living thing inherits traits. A kitten inherits its fur color and pattern from its parents. A sunflower seed gets its instructions from the plant it grew on and from the plant the pollen came from. A tadpole inherits the ability to grow into a frog because its parents were frogs. Inherited traits are the reason babies always grow into the same kind of creature as their parents — a robin's egg always hatches into a robin, never into a blue jay.
 
-You get traits from **both** your parents, which is why you might have your mother's brown eyes but your father's curly hair. You are a unique mix of traits from both sides. This also explains why brothers and sisters can look different from each other even though they have the same parents — each child receives a different **combination** of traits. It is like reaching into a big jar of mixed jellybeans with two hands — you get something from the jar both times, but you might pull out different flavors each time.
+A kitten gets genes from **both** parents, half from each. So it may show one parent's stripes and the other's long hair, or something that neither parent shows. Kittens of one litter get different **combinations** and look different. Picture two people dealing cards from their own decks: each kitten gets a new hand.
 
-Not everything about you is inherited. The language you speak, the food you like, and the sports you play are all **learned**, not inherited. A child born in France to Chinese parents who is raised in Brazil will speak Portuguese, not Chinese or French. Inherited traits are only the ones built into your body from birth — the physical features your parents' bodies passed to yours. Later in science, you will learn exactly how this passing-down works (it involves tiny instructions inside your cells called genes), but for now the big idea is simple: you look like your parents because they gave you their traits.
+Not everything is inherited: a dog's tricks, a scar and a language are not. A flamingo hatches gray and turns pink from its food. Some hydrangeas turn blue in sour soil. Wind can bend a tree. Many things are both. Genes set what is possible, and food, light and practice do the rest, so a plant in the dark stays pale. Some behavior is inherited too, such as weaving a web. In people, nearly every feature you can see has many genes behind it, so nobody can guess from eyes, ears or tongue who belongs to whom. The instructions are called genes, and later you will learn how they work. Living things resemble their kind because the instructions are passed on.

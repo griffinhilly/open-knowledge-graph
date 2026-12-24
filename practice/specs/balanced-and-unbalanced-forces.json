@@ -1,0 +1,528 @@
+{
+ "topic": "balanced-and-unbalanced-forces",
+ "understand": {
+  "sum": "what counts is what is left over when all the pushes and pulls are put together",
+  "bal": "balanced: nothing left over; the thing stays still, or goes on at the same speed in a straight line",
+  "un": "not balanced: the thing speeds up, slows down or turns",
+  "move": "a moving thing does not need a force to keep it going; a steady car needs a push only because road and air push back",
+  "count": "the size of the pushes counts, not how many there are",
+  "top": "still for a moment is not the same as balanced: a ball at the top of its throw is still being pulled down"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "says from the motion whether the forces balance"
+  },
+  "left": {
+   "claim": "explain",
+   "does": "puts pushes together and says what is left over"
+  },
+  "arrows": {
+   "claim": "explain",
+   "does": "draws forces as arrows of the right length"
+  },
+  "bands": {
+   "claim": "transfer",
+   "does": "makes forces balance and unbalance, and reads their size from a stretch"
+  }
+ },
+ "errors": {
+  "motion-needs-force": {
+   "looks": "says the forward push must be bigger because the thing moves",
+   "suggests": "at home nearly everything stops unless it is pushed",
+   "next": "ask: does it get faster? if not, is anything left over?"
+  },
+  "no-motion-no-force": {
+   "looks": "says there is no force, or that it must balance, because the thing is still",
+   "suggests": "stillness looks like nothing going on",
+   "next": "ask: what would happen if the floor or the string were gone?"
+  },
+  "steady-means-balanced": {
+   "looks": "says balanced although the thing turns",
+   "suggests": "the speed stays the same, so nothing seems to change",
+   "next": "ask: does it still go in the same direction?"
+  },
+  "misses-the-change": {
+   "looks": "does not notice that the thing speeds up or slows down",
+   "suggests": "the words are new",
+   "next": "ask: is it faster, slower or the same a moment later?"
+  },
+  "adds-all-forces": {
+   "looks": "adds pushes that go against each other",
+   "suggests": "adding is well practiced",
+   "next": "draw both arrows: do they help each other?"
+  },
+  "wrong-side": {
+   "looks": "says it goes toward the weaker side",
+   "suggests": "may have mixed up left and right",
+   "next": "draw the arrows and cross off equal parts"
+  },
+  "counts-the-pushers": {
+   "looks": "goes by how many push, or by the biggest single push",
+   "suggests": "more people often do win",
+   "next": "add up each side first"
+  },
+  "winner-needed": {
+   "looks": "says the push up must be bigger to hold a thing up",
+   "suggests": "holding looks like winning",
+   "next": "ask: what would the book do if the table pushed harder than gravity?"
+  }
+ },
+ "lines": {
+  "bal": "are the forces on it balanced?",
+  "bal.b": "it stays still, or it goes straight on at the same speed: nothing is left over",
+  "bal.u": "it speeds up, slows down or turns: something is left over",
+  "bal.bend": "it keeps changing direction, so something is left over that pulls it round",
+  "bal.top": "only gravity pulls on it, and nothing balances that: so the ball does not stay up there",
+  "net.sides": "what is left over?",
+  "net.sides.why": "20 of the 30 are balanced by the push from the other side; 10 are left",
+  "net.three": "what does the cart do?",
+  "net.three.why": "20 and 15 make 35, and 35 the other way balances that",
+  "net.steady": "which is bigger: the push forward, or the push of air and road backward?",
+  "net.steady.why": "the car gets no faster and no slower, so nothing is left over",
+  "net.gas": "which is bigger now?",
+  "net.gas.why": "it gets slower, so something is left over that points backward",
+  "net.chute": "what is true about the forces?",
+  "net.chute.why": "a steady speed means nothing is left over, on the way down as well",
+  "net.table": "how hard does the table push up?",
+  "net.table.why": "if the table pushed harder, the book would start to rise",
+  "net.second": "what does the table do now?",
+  "net.second.why": "both books stay still, so the push up must match the pull on both",
+  "net.probe": "what does it do?",
+  "net.probe.why": "nothing is there to change its motion, and it does not need a push to keep going",
+  "net.lamp": "what do you answer?",
+  "net.lamp.why": "take the cord away, and you see at once that gravity was pulling",
+  "net.join": "what does the rope do?",
+  "net.join.why": "340 against 300: 40 are left over, and that is enough",
+  "net.arrows": "how do you change the drawing so that the box starts to rise?",
+  "net.arrows.why": "something must be left over that points up",
+  "net.puck": "what does the puck do?",
+  "net.puck.why": "the two pushes balance, so its motion does not change"
+ },
+ "tasks": [
+  {
+   "id": "balanced-or-not",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "bal",
+    "groups": {
+     "b": "balanced",
+     "u": "not balanced"
+    },
+    "items": [
+     {
+      "t": "A book that lies on a shelf",
+      "g": "b",
+      "e": {
+       "u": "no-motion-no-force"
+      }
+     },
+     {
+      "t": "A lamp that hangs from the ceiling",
+      "g": "b",
+      "e": {
+       "u": "no-motion-no-force"
+      }
+     },
+     {
+      "t": "A car at a steady 60 on a straight road",
+      "g": "b",
+      "e": {
+       "u": "motion-needs-force"
+      }
+     },
+     {
+      "t": "A train at a steady speed on a straight track",
+      "g": "b",
+      "e": {
+       "u": "motion-needs-force"
+      }
+     },
+     {
+      "t": "A puck that glides straight on, no slower and no faster",
+      "g": "b",
+      "e": {
+       "u": "motion-needs-force"
+      }
+     },
+     {
+      "t": "A skydiver who falls straight down at a steady speed",
+      "g": "b",
+      "e": {
+       "u": "motion-needs-force"
+      }
+     },
+     {
+      "t": "An elevator on its way up at a steady speed",
+      "g": "b",
+      "e": {
+       "u": "motion-needs-force"
+      }
+     },
+     {
+      "t": "A rope that two teams pull, and it stays put",
+      "g": "b",
+      "e": {
+       "u": "no-motion-no-force"
+      }
+     },
+     {
+      "t": "A box that two people push from both sides, and it stays put",
+      "g": "b",
+      "e": {
+       "u": "no-motion-no-force"
+      }
+     },
+     {
+      "t": "A boat that lies still on a calm lake",
+      "g": "b",
+      "e": {
+       "u": "no-motion-no-force"
+      }
+     },
+     {
+      "t": "A truck that waits at a red light",
+      "g": "b",
+      "e": {
+       "u": "no-motion-no-force"
+      }
+     },
+     {
+      "t": "A car that pulls away from a green light",
+      "g": "u",
+      "e": {
+       "b": "misses-the-change"
+      }
+     },
+     {
+      "t": "A bike that brakes",
+      "g": "u",
+      "e": {
+       "b": "misses-the-change"
+      }
+     },
+     {
+      "t": "A car that goes round a bend at a steady speed",
+      "g": "u",
+      "e": {
+       "b": "steady-means-balanced"
+      },
+      "w": "bend"
+     },
+     {
+      "t": "The Moon on its way round the Earth",
+      "g": "u",
+      "e": {
+       "b": "steady-means-balanced"
+      },
+      "w": "bend"
+     },
+     {
+      "t": "A ball at the very top of its throw, still for a moment",
+      "g": "u",
+      "e": {
+       "b": "no-motion-no-force"
+      },
+      "w": "top"
+     },
+     {
+      "t": "An apple that drops straight down from a tree",
+      "g": "u",
+      "e": {
+       "b": "misses-the-change"
+      }
+     },
+     {
+      "t": "A sled that gets slower on a straight, snowy road",
+      "g": "u",
+      "e": {
+       "b": "misses-the-change"
+      }
+     },
+     {
+      "t": "A rope that begins to slide toward one team",
+      "g": "u",
+      "e": {
+       "b": "misses-the-change"
+      }
+     },
+     {
+      "t": "A rocket that lifts off",
+      "g": "u",
+      "e": {
+       "b": "misses-the-change"
+      }
+     },
+     {
+      "t": "A marble that rolls downhill, faster and faster",
+      "g": "u",
+      "e": {
+       "b": "misses-the-change"
+      }
+     },
+     {
+      "t": "A ball at the moment it bounces off a wall",
+      "g": "u",
+      "e": {
+       "b": "misses-the-change"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-is-left-over",
+   "can": "left",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "net",
+    "items": [
+     {
+      "id": "sides",
+      "show": "A boy pushes a box to the right with a force of 30. A girl pushes it to the left with 20.",
+      "a": "10 to the right",
+      "no": {
+       "50 to the right": "adds-all-forces",
+       "10 to the left": "wrong-side"
+      }
+     },
+     {
+      "id": "three",
+      "show": "A cart stands still. Two people push it to the left, with 20 and 15. One person pushes it to the right with 35.",
+      "a": "It stays where it is.",
+      "no": {
+       "It goes left, since two push that way.": "counts-the-pushers",
+       "It goes right, since 35 is the biggest.": "counts-the-pushers"
+      }
+     },
+     {
+      "id": "steady",
+      "show": "A car drives straight on at exactly 60 miles per hour.",
+      "a": "Both are the same size.",
+      "no": {
+       "The push forward, since the car moves.": "motion-needs-force",
+       "The push backward.": "wrong-side"
+      }
+     },
+     {
+      "id": "gas",
+      "show": "A car drives at a steady speed. The driver lifts a foot off the gas, and the car begins to slow down.",
+      "a": "The push backward",
+      "no": {
+       "The push forward, as it is still moving": "motion-needs-force",
+       "Neither one": "misses-the-change"
+      }
+     },
+     {
+      "id": "chute",
+      "show": "A jumper hangs on an open parachute and sinks at a steady speed.",
+      "a": "Air pushes up as hard as gravity pulls down.",
+      "no": {
+       "Gravity is stronger, since the jumper goes down.": "motion-needs-force",
+       "There are no forces while the speed is steady.": "no-motion-no-force"
+      }
+     },
+     {
+      "id": "table",
+      "show": "A book lies on a table. Gravity pulls the book down with a force of 20.",
+      "a": "20",
+      "no": {
+       "0, since a table cannot push": "no-motion-no-force",
+       "More than 20, to hold it up": "winner-needed"
+      }
+     },
+     {
+      "id": "second",
+      "show": "A book lies on a table. You lay another book, just as heavy, on top of it.",
+      "a": "It pushes up twice as hard.",
+      "no": {
+       "It pushes much more than twice as hard, to hold them up.": "winner-needed",
+       "It does nothing, since tables only stand there.": "no-motion-no-force"
+      }
+     },
+     {
+      "id": "probe",
+      "show": "A space probe is far from every star and planet. Its engine is off, and hardly any force acts on it.",
+      "a": "It goes straight on, as fast as before.",
+      "no": {
+       "It slows down and stops, since nothing pushes it.": "motion-needs-force",
+       "It gets a little slower each second.": "motion-needs-force"
+      }
+     },
+     {
+      "id": "lamp",
+      "show": "A friend says: the lamp hangs still, so nothing pulls on it.",
+      "a": "Gravity and the cord both pull on it.",
+      "no": {
+       "You are right.": "no-motion-no-force",
+       "Only the cord pulls on it, and it pulls up.": "no-motion-no-force"
+      }
+     },
+     {
+      "id": "join",
+      "show": "Two teams pull on a rope with 300 each. One more person joins the left team and pulls with 40.",
+      "a": "It starts to move left.",
+      "no": {
+       "It stays, since 40 is far less than 300.": "counts-the-pushers",
+       "It moves right.": "wrong-side"
+      }
+     },
+     {
+      "id": "arrows",
+      "show": "A box stands still. In your drawing an arrow 3 squares long points up, and one 3 squares long points down.",
+      "a": "Make only the up arrow longer.",
+      "no": {
+       "Make both arrows longer.": "adds-all-forces",
+       "Take both arrows away.": "no-motion-no-force"
+      }
+     },
+     {
+      "id": "puck",
+      "show": "A puck slides to the right. Then two pushes of the same size act on it at once, one from the left and one from the right.",
+      "a": "It goes on just as before.",
+      "no": {
+       "It stops at once.": "motion-needs-force",
+       "It goes back to the left.": "wrong-side"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "arrows-that-tell",
+   "can": "arrows",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "scene": "a cat asleep on a cushion",
+      "ans": "gravity down, cushion up, the same length",
+      "change": "a second cat lies down on top of the first one: what happens to both arrows? they both grow"
+     },
+     {
+      "scene": "a bike with a rider at a steady speed on a flat road",
+      "ans": "gravity down, road up, the same length; a push forward, and air and rubbing backward, the same length",
+      "change": "the rider stops pedaling: which arrow goes? the forward one, and the bike slows down"
+     },
+     {
+      "scene": "a balloon rising and speeding up",
+      "ans": "air pushes up, gravity pulls down; the up arrow is longer",
+      "change": "now it rises at a steady speed: gravity and the drag of the air down, together as long as the arrow up"
+     },
+     {
+      "scene": "a sled that slows down on flat snow",
+      "ans": "gravity down, snow up, the same length; an arrow backward from snow and air, and none forward",
+      "change": "someone pulls the sled along at a steady speed: an arrow forward, as long as the one backward"
+     }
+    ]
+   },
+   "materials": "paper and pencil | strips of paper, or craft sticks, as arrows",
+   "setup": "child draws the thing in the middle of a page: {scene}",
+   "ask": "say: lay one arrow for each push or pull. a longer arrow means a bigger force | child lays them, then explains | answer: {ans} | ask: are they balanced? how do you know from what the thing does? | then: {change}",
+   "watch": [
+    {
+     "see": "lays arrows of the length that fits, and says why from the motion",
+     "means": "reads the forces from what the thing does",
+     "next": "ask: which arrow would you change to make it turn?"
+    },
+    {
+     "see": "lays a longer arrow in the direction of motion, though the speed is steady",
+     "means": "the most common idea about motion",
+     "next": "ask: is it getting faster? what would a longer arrow do to it?"
+    },
+    {
+     "see": "forgets the ground, the table or the air",
+     "means": "things that do not look busy are easy to forget",
+     "next": "ask: what is touching it? take that away in your mind: what happens?"
+    },
+    {
+     "see": "draws an arrow for the motion itself",
+     "means": "motion is shown with arrows in many books",
+     "next": "ask: who or what gives this push? | no answer: then it is not a force"
+    },
+    {
+     "see": "adds more arrows than the answer names, each with something that pushes",
+     "means": "can be right: most things have many forces on them",
+     "next": "ask: which ones cancel?"
+    }
+   ],
+   "safety": "sticks: no pointed ones"
+  },
+  {
+   "id": "two-bands-one-box",
+   "can": "bands",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pull": "both bands stretched to the same length",
+      "result": "the box stays where it is: two equal pulls in opposite directions"
+     },
+     {
+      "pull": "your band clearly longer than the other one",
+      "result": "the box starts to slide toward the longer band"
+     },
+     {
+      "pull": "first both the same, then one of you slowly eases off",
+      "result": "the box moves toward the one who kept on pulling"
+     }
+    ]
+   },
+   "materials": "a light, empty shoebox | two equal rubber bands | two short pencils that have never been sharpened | tape | a ruler | a smooth table",
+   "setup": "you make a hole in the middle of each short end of the box; push a loop of a band through from outside, put a pencil through the loop inside the box and tape it, so that nothing can come loose | child holds one band and you hold the other; lay the ruler beside them",
+   "ask": "say: pull slowly and gently: {pull} | ask before: what will the box do? | do it | usual result: {result} | ask: what tells you how hard each of us pulls? | answer: the stretch; the bands are equal, so an equal stretch means an equal pull | ask: can you move the box and then have both bands equally long again?",
+   "watch": [
+    {
+     "see": "uses the stretch to say which pull is bigger",
+     "means": "has a way to see a force",
+     "next": "ask: how could you show a force of two and a force of one?"
+    },
+    {
+     "see": "says there is no force when the box stays",
+     "means": "goes by the motion",
+     "next": "ask: what are the two bands doing? then ease one off slowly until it is slack, still holding it"
+    },
+    {
+     "see": "box stays although one band is a bit longer",
+     "means": "right to see that: the table rubs and helps the weaker side",
+     "next": "ask: who else is holding the box? put a smooth sheet of paper under it"
+    },
+    {
+     "see": "pulls hard and fast",
+     "means": "wants to win",
+     "next": "say: the slowest hand wins this one | stop if a band is stretched far"
+    }
+   ],
+   "safety": "rubber bands near no face or eye; you put them on and take them off; put them away after | pull slowly, never let go of a stretched band; stretch to twice its length at most | heads well back, no face in line with the bands | small things: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "finding forces on still things": "pushes-and-pulls does it",
+  "net force as a word": "can be named in the lesson; not needed in the games"
+ },
+ "sources": [
+  "https://www.cpp.edu/respect/resources/documents_3rd/forces/gr3.forces_common_student_ideas.pdf",
+  "https://www.sciencelearn.org.nz/resources/294-alternative-conceptions-about-gravity"
+ ]
+}

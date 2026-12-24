@@ -1,0 +1,205 @@
+{
+ "title": "Knowing US coins",
+ "intro": "Your child is learning to tell US pennies, nickels, dimes and quarters apart by color, size and edge, and that they are worth 1, 5, 10 and 25 cents. Pictures can differ on the same kind of coin, and a bigger coin or more coins does not always mean more money.",
+ "errors": {},
+ "tasks": {
+  "sort-the-coins": {
+   "title": "Sort the coins",
+   "materials": "Three of each, real coins, washed: {kinds}. Use some old and some new if you have them.",
+   "setup": "Mix the coins on a cloth, some with one side up and some with the other. For you to know, this round is {level}.",
+   "say": "\"Put the same kinds of coin together.\" Then ask, \"How did you decide?\"",
+   "watch": [
+    {
+     "see": "Makes one group for each kind, with either side up.",
+     "means": "{good}",
+     "next": "Ask which groups have ridges on the edge, and feel them. The answer: {ridged}."
+    },
+    {
+     "see": "{mix}",
+     "means": "{mixmeans}",
+     "next": "{mixnext}"
+    },
+    {
+     "see": "Splits one kind because the pictures differ.",
+     "means": "Your child may think a new picture makes a new coin.",
+     "next": "Lay one on top of the other and ask, \"Same size? Same color?\""
+    },
+    {
+     "see": "Makes a pattern or a tower.",
+     "means": "Your child may have another plan, and that is fine.",
+     "next": "Ask about it, then sort the first few together."
+    }
+   ],
+   "safety": "Coins are a choking and swallowing risk for a child under 3 or one who mouths things. Wash coins and hands, and count the coins out and back in. If a coin is swallowed, or may have been, call a doctor at once, even if your child seems fine. If it could have been a button battery, go to the emergency room at once. If there is trouble breathing, or your child cannot cough or talk, call 911 at once.",
+   "values": {
+    "easiest: color and size both differ": "the easiest, because color and size both differ",
+    "harder: two are silver-colored": "harder, because two of the coins are silver-colored",
+    "hardest: three are silver-colored and not far apart in size": "the hardest, because three of the coins are silver-colored and not far apart in size",
+    "may be going by color, size or both; here color alone is enough": "Your child may be going by color, size or both. Here color alone is enough.",
+    "may see past the pictures to color and size": "Your child may see past the pictures to color and size.",
+    "puts pennies and quarters in one group": "Puts pennies and quarters in one group.",
+    "puts nickels and quarters in one group": "Puts nickels and quarters in one group.",
+    "puts silver-colored kinds in one group": "Puts silver-colored kinds in one group.",
+    "may be using another rule, such as old and new": "Your child may be using another rule, such as old and new.",
+    "may be sorting by color only, a true way to sort": "Your child may be sorting by color only, which is a true way to sort.",
+    "put one penny and one quarter side by side: what is different?": "Put one penny and one quarter side by side and ask, \"What is different?\"",
+    "stack a nickel and a quarter: is one bigger?": "Stack a nickel and a quarter and ask if one is bigger.",
+    "stack a dime and a quarter: is one bigger?": "Stack a dime and a quarter and ask if one is bigger."
+   }
+  },
+  "what-is-this-one": {
+   "title": "Coin in the bag",
+   "materials": "One each of a penny, nickel, dime and quarter, and a small cloth bag.",
+   "setup": "Put the four coins in the bag. For you to know: bring out the {first} first, then the {then}, then the other two.",
+   "say": "Bring out one coin and ask, \"What do we call this one?\" Do the same for the next. Give no list of names first.",
+   "watch": [
+    {
+     "see": "Names it at once.",
+     "means": "Your child knows this coin's name today.",
+     "next": "Turn it over and ask, \"And now?\""
+    },
+    {
+     "see": "Mixes up nickel, dime and quarter.",
+     "means": "Silver-colored coins are often mixed up.",
+     "next": "Use two coins only and say their names while comparing size."
+    },
+    {
+     "see": "Says \"money\" or \"coin.\"",
+     "means": "That is right, and your child does not have the special name yet.",
+     "next": "Say the name, put the coin back and ask later in the game."
+    },
+    {
+     "see": "Says a number of cents.",
+     "means": "Your child may know what it is worth before its name.",
+     "next": "Agree, then say the name too."
+    }
+   ],
+   "safety": "Coins are a choking and swallowing risk for a child under 3 or one who mouths things. Wash coins and hands, and count the coins out and back in. If a coin is swallowed, or may have been, call a doctor at once, even if your child seems fine. If it could have been a button battery, go to the emergency room at once. If there is trouble breathing, or your child cannot cough or talk, call 911 at once."
+  },
+  "help-the-toy": {
+   "title": "Help the mixed-up toy",
+   "materials": "A real {x} and a real {y}. If you have one, another {x} or {y} with a different picture. A soft toy.",
+   "setup": "Set both coins side by side. Name them once, then say the toy keeps mixing them up. For you to know: {tell}.",
+   "say": "Ask, \"How can the toy tell the {x} from the {y}?\" Then ask, \"What could it feel with its eyes shut?\"",
+   "watch": [
+    {
+     "see": "Tells about {clue}.",
+     "means": "Your child may be using what tells these two apart, whatever the picture.",
+     "next": "Try with the coin that has a different picture."
+    },
+    {
+     "see": "Tells something true of both coins, such as {same}.",
+     "means": "Your child may be describing, not comparing.",
+     "next": "Ask, \"Does the other one have that too? What is different?\""
+    },
+    {
+     "see": "Tells about the picture only.",
+     "means": "It is a good clue, but pictures can change.",
+     "next": "Turn both over and ask what else is different."
+    },
+    {
+     "see": "Points without words.",
+     "means": "Your child may see it before having the words.",
+     "next": "Offer words: {words}."
+    },
+    {
+     "see": "Says one is worth more.",
+     "means": "Your child may know the values.",
+     "next": "Agree or tell the value, then ask how they look different."
+    }
+   ],
+   "safety": "Coins are a choking and swallowing risk for a child under 3 or one who mouths things. Wash coins and hands, and count the coins out and back in. If a coin is swallowed, or may have been, call a doctor at once, even if your child seems fine. If it could have been a button battery, go to the emergency room at once. If there is trouble breathing, or your child cannot cough or talk, call 911 at once.",
+   "values": {
+    "nickel: bigger, thicker, smooth edge | dime: smaller, thinner, ridged edge": "the nickel is bigger and thicker, with a smooth edge, and the dime is smaller and thinner, with a ridged edge",
+    "nickel: smaller, smooth edge | quarter: bigger, ridged edge": "the nickel is smaller, with a smooth edge, and the quarter is bigger, with a ridged edge",
+    "penny: copper brown, smooth edge | dime: silver-colored, a little smaller, ridged edge": "the penny is copper brown with a smooth edge, and the dime is silver-colored and a little smaller, with a ridged edge",
+    "both silver-colored and ridged | quarter: much bigger": "both are silver-colored and ridged, and the quarter is much bigger",
+    "silver color": "the silver color",
+    "round shape": "the round shape",
+    "silver color or ridged edge": "the silver color or the ridged edge"
+   }
+  },
+  "which-buys-more": {
+   "title": "Which buys more",
+   "materials": "You need {left} and {right}. For afterward, have ten more pennies, one more nickel and one more dime.",
+   "setup": "Play store, with {left} on one side and {right} on the other. For you to know: {truth}.",
+   "say": "\"Which side buys more in the store, or do they buy the same?\" Then ask, \"How do you know?\"",
+   "watch": [
+    {
+     "see": "Is right and gives the cents.",
+     "means": "Your child may know the values.",
+     "next": "Ask your child to make a fair swap: two sides that buy the same."
+    },
+    {
+     "see": "{big}",
+     "means": "{bigmeans}",
+     "next": "Tell the values. Then in the store, swap one dime for ten pennies."
+    },
+    {
+     "see": "{count}",
+     "means": "Your child may be counting coins instead of cents.",
+     "next": "Tell the values, then put five pennies next to one nickel as a fair swap."
+    },
+    {
+     "see": "Knows the names but not the values.",
+     "means": "Names come first.",
+     "next": "Play store with pennies only, one cent each."
+    }
+   ],
+   "safety": "Coins are a choking and swallowing risk for a child under 3 or one who mouths things. Wash coins and hands, and count the coins out and back in. If a coin is swallowed, or may have been, call a doctor at once, even if your child seems fine. If it could have been a button battery, go to the emergency room at once. If there is trouble breathing, or your child cannot cough or talk, call 911 at once.",
+   "values": {
+    "the dime buys more: 10 cents against 5": "the dime buys more, 10 cents against 5",
+    "they buy the same: 5 cents each": "they buy the same, 5 cents each",
+    "the quarter buys more: 25 cents against 10": "the quarter buys more, 25 cents against 10",
+    "picks the nickel because it is bigger": "Picks the nickel because it is bigger.",
+    "picks the pennies because a penny is bigger than a dime": "Picks the pennies because a penny is bigger than a dime.",
+    "picks the quarter because it is bigger": "Picks the quarter because it is bigger.",
+    "says they buy the same, because there is one coin on each side": "Says they buy the same, because there is one coin on each side.",
+    "picks the pennies because there are more of them": "Picks the pennies because there are more of them.",
+    "picks the nickels because there are more of them": "Picks the nickels because there are more of them.",
+    "may read worth from size, a sensible guess": "Your child may read worth from size, which is a sensible guess.",
+    "the right side, but size alone gives it here, so it does not show the values": "It is the right side, but size alone gives it here, so it does not show whether your child knows the values."
+   }
+  },
+  "real-change": {
+   "title": "Find it in change",
+   "materials": "A handful of real mixed change, with at least two {coin} and some of the other kinds.",
+   "setup": "Do this {place}. Tip the change out just as it comes, old and new, either side up.",
+   "say": "\"Find all the {coin}.\" Then ask, \"How did you know this was one?\"",
+   "watch": [
+    {
+     "see": "Finds them all, old and new.",
+     "means": "Your child may know this coin whatever its picture.",
+     "next": "Ask for another kind."
+    },
+    {
+     "see": "Misses a worn or dark one, or one with another picture.",
+     "means": "One exact look may be what your child is after.",
+     "next": "Lay it on one already found and compare size and edge."
+    },
+    {
+     "see": "{also}",
+     "means": "{alsomeans}",
+     "next": "{alsonext}"
+    },
+    {
+     "see": "Picks at random.",
+     "means": "Your child may not know the name yet.",
+     "next": "Show one, name it and ask for more like it."
+    }
+   ],
+   "safety": "Coins are a choking and swallowing risk for a child under 3 or one who mouths things. Wash coins and hands, and count the coins out and back in. If a coin is swallowed, or may have been, call a doctor at once, even if your child seems fine. If it could have been a button battery, go to the emergency room at once. If there is trouble breathing, or your child cannot cough or talk, call 911 at once. In a store, stay close.",
+   "values": {
+    "before going to the shop": "before going to the store",
+    "picks silver-colored coins as well": "Picks silver-colored coins as well.",
+    "picks dimes or quarters as well": "Picks dimes or quarters as well.",
+    "picks nickels or quarters as well": "Picks nickels or quarters as well.",
+    "picks nickels or dimes as well": "Picks nickels or dimes as well.",
+    "may not know yet which coin is called a penny": "Your child may not know yet which coin is called a penny.",
+    "may be going by color only": "Your child may be going by color only.",
+    "show one penny, name it, look at its brown color together": "Show one penny, name it and look at its brown color together.",
+    "stack them: which one sticks out?": "Stack them and ask which one sticks out."
+   }
+  }
+ }
+}

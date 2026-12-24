@@ -1,0 +1,383 @@
+{
+ "topic": "number-bonds-to-20",
+ "understand": {
+  "twin": "each pair that makes ten gives pairs that make twenty: put ten more to one of the two",
+  "once": "only one of the two gets the ten; if both do, it makes thirty",
+  "full": "thirteen is a full ten and three; the next ten needs seven more",
+  "way": "counting on to twenty is right too; the pattern is shorter"
+ },
+ "can": {
+  "fingers": {
+   "claim": "recognize",
+   "does": "sees full ten and part of a ten in a number up to twenty"
+  },
+  "bet": {
+   "claim": "produce",
+   "does": "tells how many are free out of twenty"
+  },
+  "twin": {
+   "claim": "transfer",
+   "does": "uses a pair of ten to find pairs of twenty"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "tells why ten must be added to one partner only"
+  },
+  "written": {
+   "claim": "recognize",
+   "does": "finds the partner in a written sum"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "picks one more or one less than the partner",
+   "suggests": "may have counted the first number as a step, or lost one",
+   "next": "draw four rows of five boxes, cross out the first number, count what is free"
+  },
+  "adds-what-it-sees": {
+   "looks": "picks twenty and the written number added together",
+   "suggests": "may add whatever numbers there are",
+   "next": "say: twenty is all of them; show twenty boxes and cross some out"
+  },
+  "repeats-a-number": {
+   "looks": "picks a number that is already in the sum",
+   "suggests": "picked the number at the start: may not know yet what the question mark stands for | picked the total: may be saying where the count ended",
+   "next": "read it aloud: this many, and how many more, until there are twenty?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "four-hands",
+   "can": "fingers",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 12,
+      "s": 2,
+      "b": 8
+     },
+     {
+      "a": 13,
+      "s": 3,
+      "b": 7
+     },
+     {
+      "a": 14,
+      "s": 4,
+      "b": 6
+     },
+     {
+      "a": 16,
+      "s": 6,
+      "b": 4
+     },
+     {
+      "a": 17,
+      "s": 7,
+      "b": 3
+     },
+     {
+      "a": 18,
+      "s": 8,
+      "b": 2
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "sit side by side | thumbs count as fingers | both hold up all ten: twenty fingers together | child counts if in doubt",
+   "ask": "say: we show {a} together. I keep all ten up. How many do you need? | child holds up {s} | ask: how many fingers are folded? how many are up and folded together? | answer: {b} folded, still twenty in all | then: change who holds up all ten",
+   "watch": [
+    {
+     "see": "puts up {s} at once, tells {b}",
+     "means": "may see {a} as ten and {s}",
+     "next": "ask: which two numbers make our twenty now?"
+    },
+    {
+     "see": "counts all the raised fingers from one",
+     "means": "a right way",
+     "next": "ask: do we have to count my ten each time?"
+    },
+    {
+     "see": "says {s} for the folded ones",
+     "means": "may tell the ones child holds up",
+     "next": "stroke the folded ones: how many of these?"
+    },
+    {
+     "see": "says ten or more are folded",
+     "means": "may have looked at another hand, or guessed",
+     "next": "hold your ten away to the side: only your hands now"
+    },
+    {
+     "see": "fingers will not stay down",
+     "means": "some numbers are hard to show",
+     "next": "press hands on the table; folded ones tucked under"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "free-places",
+   "can": "bet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "parking spaces",
+      "seats on a bus",
+      "seats at a puppet show"
+     ]
+    },
+    "rows": [
+     {
+      "a": 12,
+      "b": 8,
+      "s": 2
+     },
+     {
+      "a": 13,
+      "b": 7,
+      "s": 3
+     },
+     {
+      "a": 14,
+      "b": 6,
+      "s": 4
+     },
+     {
+      "a": 16,
+      "b": 4,
+      "s": 6
+     },
+     {
+      "a": 17,
+      "b": 3,
+      "s": 7
+     },
+     {
+      "a": 18,
+      "b": 2,
+      "s": 8
+     }
+    ]
+   },
+   "materials": "paper, crayon",
+   "setup": "draw four rows of five boxes: twenty {place} | child counts them, or counts the rows by fives",
+   "ask": "say: {a} of the twenty {place} are taken | ask for a bet before anything is drawn: how many are free? write the bet down | child crosses out {a}, row after row | then count the free ones, compare with the bet | answer: {b} are free | the taken ones: two full rows, that is ten, and {s} more",
+   "watch": [
+    {
+     "see": "the bet is right, tells how",
+     "means": "may use a pair that makes ten",
+     "next": "ask: and if one more is taken?"
+    },
+    {
+     "see": "the bet is off, the count is right",
+     "means": "the picture gives the answer; the head comes later",
+     "next": "ask: which part could you see without counting?"
+    },
+    {
+     "see": "bets {s}",
+     "means": "may take the last digit for the answer",
+     "next": "say: these are the ones taken after the first ten; now point to the free ones"
+    },
+    {
+     "see": "crosses out boxes all over",
+     "means": "works, but is hard to read",
+     "next": "ask: how could we cross out so that we see it at once?"
+    },
+    {
+     "see": "takes any number as a bet",
+     "means": "a bet can be just that",
+     "next": "ask: more than ten free, or fewer?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "little-one-big-one",
+   "can": "twin",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 2,
+      "b": 8,
+      "A": 12,
+      "B": 18
+     },
+     {
+      "a": 3,
+      "b": 7,
+      "A": 13,
+      "B": 17
+     },
+     {
+      "a": 4,
+      "b": 6,
+      "A": 14,
+      "B": 16
+     },
+     {
+      "a": 6,
+      "b": 4,
+      "A": 16,
+      "B": 14
+     },
+     {
+      "a": 7,
+      "b": 3,
+      "A": 17,
+      "B": 13
+     },
+     {
+      "a": 8,
+      "b": 2,
+      "A": 18,
+      "B": 12
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "anywhere: on a walk, in the tub, waiting in line | child knows most pairs that make ten",
+   "ask": "ask one after the other: | what goes with {a} to make ten? | what goes with {A} to make twenty? | what goes with {a} to make twenty? | then: what do you notice? | answers: {b}, {b}, {B}",
+   "watch": [
+    {
+     "see": "answers the second from the first",
+     "means": "may see that the ten was put to one number, so the partner stays",
+     "next": "ask: can you make a pair like this for me?"
+    },
+    {
+     "see": "says {b} for the third as well",
+     "means": "may not have heard: twenty; {a} and {b} make only ten",
+     "next": "ask: is that ten or twenty? who needs the other ten?"
+    },
+    {
+     "see": "says {B} for the second",
+     "means": "may put ten to both",
+     "next": "say: {A} has its ten already; how far is it to twenty?"
+    },
+    {
+     "see": "counts on with fingers",
+     "means": "a right way",
+     "next": "fine; then look back: which two answers are the same?"
+    },
+    {
+     "see": "does not know the first",
+     "means": "the pairs of ten may need more time",
+     "next": "play with ten fingers first; twenty can wait"
+    }
+   ],
+   "safety": "when walking: hold hands near streets | in the tub: stay beside child"
+  },
+  {
+   "id": "toy-has-too-many-tens",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": 14,
+      "q": 16,
+      "o": 4,
+      "r": 6,
+      "fix": "14 and 6, or 4 and 16"
+     },
+     {
+      "p": 13,
+      "q": 17,
+      "o": 3,
+      "r": 7,
+      "fix": "13 and 7, or 3 and 17"
+     },
+     {
+      "p": 12,
+      "q": 18,
+      "o": 2,
+      "r": 8,
+      "fix": "12 and 8, or 2 and 18"
+     },
+     {
+      "p": 11,
+      "q": 19,
+      "o": 1,
+      "r": 9,
+      "fix": "11 and 9, or 1 and 19"
+     }
+    ]
+   },
+   "materials": "a soft toy | paper, crayon",
+   "setup": "agree: a long line is ten, a dot is one | draw 10 + 10 as two lines: twenty",
+   "ask": "Toy says: {o} and {r} make ten, so {p} and {q} make twenty! | draw it: a line and {o} dots, a line and {r} dots | ask: does Toy have twenty? what went wrong? how can Toy put it right? | answer: that is thirty; two lines, and the dots make another ten; right: {fix}",
+   "watch": [
+    {
+     "see": "sees three tens, takes one line away",
+     "means": "may know that only one number gets the ten",
+     "next": "ask: does it matter which line goes?"
+    },
+    {
+     "see": "counts every line as one",
+     "means": "a line for ten is new",
+     "next": "count the lines by tens: ten, twenty; then the dots"
+    },
+    {
+     "see": "says that Toy is right",
+     "means": "the numbers sound right",
+     "next": "ring all the dots: how many? and the two lines?"
+    },
+    {
+     "see": "counts on by ones up to thirty",
+     "means": "a sure way",
+     "next": "ask: could you see the tens at once?"
+    },
+    {
+     "see": "finds another pair that makes twenty",
+     "means": "right as well",
+     "next": "ask Toy's question again: why did these two not work?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "what-makes-twenty",
+   "can": "written",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sumPick",
+   "params": {
+    "kinds": [
+     "missing"
+    ],
+    "min": 20,
+    "max": 20
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "pairs that make ten": "number-bonds-to-10; this page adds one idea to it and could be its last part",
+  "two frames of ten": "the lesson text; ten-frames-for-addition",
+  "steps on a line": "number-line-0-to-20",
+  "15 and 5 on the finger card": "raised and folded fingers would be the same number"
+ }
+}

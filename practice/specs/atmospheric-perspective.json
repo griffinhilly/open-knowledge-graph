@@ -1,0 +1,411 @@
+{
+ "topic": "atmospheric-perspective",
+ "understand": {
+  "air": "between you and a far hill lies a lot of air; it holds tiny drops and dust and sends light of its own toward your eyes",
+  "look": "so a dark hill far away looks paler, its lights and darks move closer together, small things vanish, and its color shifts toward the color of the sky, often blue",
+  "not": "only the look changes, not the hill",
+  "weather": "clear air: a little; haze: a lot; white fog: toward white or gray; low sun: toward orange",
+  "picture": "a picture can use this: mix some sky color into far things; that is a choice, not a law"
+ },
+ "can": {
+  "why": {
+   "claim": "explain",
+   "does": "says what the air does to the look of a far thing"
+  },
+  "order": {
+   "claim": "recognize",
+   "does": "puts things in order by distance from their paleness"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "makes flat paper look deep with paleness alone"
+  },
+  "find": {
+   "claim": "transfer",
+   "does": "finds the change in a real view, a photo or a painting"
+  }
+ },
+ "errors": {
+  "turns-it-round": {
+   "looks": "makes the far thing darker or sharper",
+   "suggests": "may think of dark as far away and deep",
+   "next": "look at a real view or a photo of hills: which row is darkest?"
+  },
+  "goes-by-what-it-knows": {
+   "looks": "says all rows look alike",
+   "suggests": "may tell what the trees are like, not how they look from here",
+   "next": "ask: what color would you pick up to paint that one?"
+  },
+  "thinks-the-thing-changed": {
+   "looks": "says the hill itself changed",
+   "suggests": "may take the look for the thing",
+   "next": "ask: what would you see if you stood on it?"
+  },
+  "always-blue": {
+   "looks": "picks blue in any weather",
+   "suggests": "has learned blue as a rule",
+   "next": "ask: what color is the air today, over there by the sky?"
+  },
+  "forgets-the-distance": {
+   "looks": "sees the change across a room",
+   "suggests": "may not know that it takes a lot of air",
+   "next": "look across a room, then at something far off through a closed window"
+  },
+  "size-only": {
+   "looks": "says that only size shows distance",
+   "suggests": "knows one clue so far",
+   "next": "lay a dark and a pale tree of the same size side by side"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the question the other way round",
+   "next": "ask: which one is at the very start?"
+  },
+  "swaps-two-steps": {
+   "looks": "has one or two steps out of place",
+   "suggests": "may know the two ends but not the middle",
+   "next": "ask: which two are hardest to tell apart? what is different about them?"
+  }
+ },
+ "lines": {
+  "air.ridges": "which ridge looks darkest from here?",
+  "air.ridges.why": "there is less air in front of the nearest ridge, so its dark trees stay dark",
+  "air.walk": "what color is the grass?",
+  "air.walk.why": "the air in between made it look blue; now that air is gone from in front of you",
+  "air.fog": "what does the tree look like?",
+  "air.fog.why": "fog is white or gray, so far things shift toward white or gray, not blue",
+  "air.evening": "which way does their color shift?",
+  "air.evening.why": "far things shift toward the color of the lit air, and here that is orange",
+  "air.jump": "what could you try?",
+  "air.jump.why": "pale and simple looks farther; dark lines and small things pull it nearer",
+  "air.room": "how much paler does the air make it look?",
+  "air.room.why": "a few steps of clean air change next to nothing; it takes far distance, haze or fog",
+  "air.clear": "what has changed?",
+  "air.clear.why": "the hills are where they were; there is less haze in the air today",
+  "air.twins": "which one looks farther away to most people?",
+  "air.twins.why": "pale and blurry is how far trees look outside; size is only one clue",
+  "air.black": "what may happen?",
+  "air.black.why": "very dark spots are what near things have, so the mountain no longer looks far",
+  "air.snow": "close up, rocks and snow are very different. and from here?",
+  "air.snow.why": "the air makes darks lighter and dims the whites a bit, so they move closer together",
+  "hills": "the same hazy day. from the nearest to the farthest",
+  "hills.why": "the more air in between, the paler and simpler it looks, until it nearly melts into the sky",
+  "posts": "black posts stand in a row in white fog. from the nearest to the farthest",
+  "posts.why": "all the posts are equally black; more fog lies in front of the far ones"
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-air-do",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "air",
+    "items": [
+     {
+      "id": "ridges",
+      "show": "A hazy day. Three ridges stand one behind another. All have the same dark trees.",
+      "a": "The nearest one",
+      "no": {
+       "The farthest one": "turns-it-round",
+       "All three alike": "goes-by-what-it-knows"
+      }
+     },
+     {
+      "id": "walk",
+      "show": "A far hill looks pale blue. You walk there and stand on its grass.",
+      "a": "Green, like other grass",
+      "no": {
+       "Pale blue, as it looked before": "thinks-the-thing-changed",
+       "Half green and half blue": "thinks-the-thing-changed"
+      }
+     },
+     {
+      "id": "fog",
+      "show": "Thick white fog. A dark tree stands a short walk away.",
+      "a": "Pale gray, almost like the fog",
+      "no": {
+       "Bright blue": "always-blue",
+       "Darker than on a clear day": "turns-it-round"
+      }
+     },
+     {
+      "id": "evening",
+      "show": "Evening. The haze near the sky's edge glows orange. Dark hills stand far away in it.",
+      "a": "Toward orange",
+      "no": {
+       "Toward blue, as it always does": "always-blue",
+       "Toward black": "turns-it-round"
+      }
+     },
+     {
+      "id": "jump",
+      "show": "You paint three rows of hills. The farthest row seems to jump forward.",
+      "a": "Make that row paler and simpler",
+      "no": {
+       "Give that row dark outlines": "turns-it-round",
+       "Add tiny trees to that row": "turns-it-round"
+      }
+     },
+     {
+      "id": "room",
+      "show": "A red chair stands across the room. The air is clean.",
+      "a": "Too little to see",
+      "no": {
+       "Quite a lot": "forgets-the-distance",
+       "So much that it looks pink": "forgets-the-distance"
+      }
+     },
+     {
+      "id": "clear",
+      "show": "Yesterday was hazy and the far hills were pale. Today they look dark and sharp.",
+      "a": "The haze in the air",
+      "no": {
+       "The distance": "thinks-the-thing-changed",
+       "The trees on the hills": "thinks-the-thing-changed"
+      }
+     },
+     {
+      "id": "twins",
+      "show": "Two trees in a picture have the same size. One is dark and sharp, one is pale and blurry.",
+      "a": "The pale one",
+      "no": {
+       "The dark one": "turns-it-round",
+       "Neither: they have the same size": "size-only"
+      }
+     },
+     {
+      "id": "black",
+      "show": "You paint a far, pale mountain. Then you put a pitch-black shadow on it.",
+      "a": "It seems to come nearer.",
+      "no": {
+       "It seems to move away.": "turns-it-round",
+       "Nothing: only size shows distance.": "size-only"
+      }
+     },
+     {
+      "id": "snow",
+      "show": "A far mountain has dark rocks and white snow. The day is hazy.",
+      "a": "They look more alike.",
+      "no": {
+       "They look even more different.": "turns-it-round",
+       "They look just as different.": "goes-by-what-it-knows"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "from-near-to-far",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "hills",
+      "steps": [
+       "Nearly black trees, each branch to be seen",
+       "Dark green trees in soft clumps",
+       "Gray-green hills",
+       "Pale blue-gray hills",
+       "A ridge hardly darker than the sky"
+      ]
+     },
+     {
+      "id": "posts",
+      "steps": [
+       "A black post with every bolt to be seen",
+       "A dark gray post without bolts",
+       "A middle gray post",
+       "A light gray post",
+       "A post you can only just make out"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "hills-under-thin-paper",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "veil": "tracing paper",
+      "then": "take one thin sheet away: what has the weather done?"
+     },
+     {
+      "veil": "baking parchment",
+      "then": "lay the spare thin sheet on the farthest hill: what has the weather done?"
+     },
+     {
+      "veil": "thin white tissue paper",
+      "then": "use pale yellow or pale orange tissue instead: what time of day could it be?"
+     }
+    ]
+   },
+   "materials": "four strips of the same dark paper | four sheets of {veil}, one of them to spare | scissors | a light table or a white sheet",
+   "setup": "cut or tear a hill line along the top of each dark strip",
+   "ask": "bet first: all strips have the same color. will they still look the same? | lay the first strip high up on the white sheet, a thin sheet over it, the second strip a little lower, a thin sheet over it, and so on; the last strip lies on top, bare | press flat with your hand | ask: which hill is far away? what did you do to its color? (nothing: something lies in front of it) | then: {then} | ask: what does the thin paper stand for?",
+   "watch": [
+    {
+     "see": "says that the paper stands for air or fog",
+     "means": "sees that the look changed, not the hill",
+     "next": "ask: where would you look for that outside?"
+    },
+    {
+     "see": "the far strip has vanished",
+     "means": "too many layers, or paper that is too thick",
+     "next": "take one sheet away"
+    },
+    {
+     "see": "says that the far strip is a lighter paper",
+     "means": "goes by the look",
+     "next": "pull it out and lay it beside the others"
+    },
+    {
+     "see": "makes the bare strip the far one",
+     "means": "has not thought of the air as in between",
+     "next": "stand your two hands up, one behind the other: where is the air?"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | small pieces: choking risk for a child under 3 or one who mouths things | tissue paper colors can come off when wet: dry hands"
+  },
+  {
+   "id": "how-dark-is-far",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "view": "through a closed window with a long view",
+      "near": "something dark near by, such as a tree or a car tire",
+      "far": "something dark very far off"
+     },
+     {
+      "view": "across a big field or a park",
+      "near": "a dark thing close to you",
+      "far": "a dark thing at the far end"
+     },
+     {
+      "view": "at a photo of mountains in a library book or on a screen",
+      "near": "the darkest place in front",
+      "far": "the darkest place in the last row of hills"
+     },
+     {
+      "view": "at the Mona Lisa by Leonardo da Vinci in a book or on a screen, at the land behind her",
+      "near": "the darkest place in the land close to her",
+      "far": "the rocks and hills at the very back"
+     }
+    ]
+   },
+   "materials": "a scrap of black paper | paper and a pencil",
+   "setup": "look {view}",
+   "ask": "ask: find {near} and {far} | hold up the black scrap with a straight arm: which of the two is closer to the black of the scrap? | ask: which color would you pick for the far one, if you did not know what it is? | ask: how many small things can you count on each? | usual finding: the far one is paler and simpler; on a very clear day, or with little distance, there may be hardly a difference | come back on another day with other weather, or choose another picture: is it the same?",
+   "watch": [
+    {
+     "see": "says that the far dark is paler",
+     "means": "has compared, not guessed",
+     "next": "ask: toward which color has it moved?"
+    },
+    {
+     "see": "says that the tree is green, near and far",
+     "means": "tells what it knows",
+     "next": "look through a small ring made with your fingers, only at that spot"
+    },
+    {
+     "see": "finds no difference",
+     "means": "clear air or too little distance; a true finding",
+     "next": "ask: on what kind of day would you try again?"
+    },
+    {
+     "see": "the far thing is darker",
+     "means": "it may really be a darker thing, or lie in shade",
+     "next": "look for two things of the same kind"
+    }
+   ],
+   "safety": "window closed, no climbing | never look at the sun | outside: stand where no cars come"
+  },
+  {
+   "id": "one-view-three-weathers",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a hazy summer noon",
+      "mix": "pale blue"
+     },
+     {
+      "w": "thick white fog",
+      "mix": "white with a trace of gray"
+     },
+     {
+      "w": "an evening with orange haze",
+      "mix": "pale orange"
+     }
+    ]
+   },
+   "materials": "washable paint | white paper | a brush | a plate for mixing | water",
+   "setup": "draw three hill lines, one behind another",
+   "ask": "say: the weather today is {w} | first paint the sky with {mix} and keep a puddle of it | mix one dark color for the nearest hill | for the next hill: the same dark color with some of the sky puddle in it; for the last hill: much more of the sky puddle | let each one dry first | ask somebody: what weather is it? which hill is far? how do you know? | ask: which hill holds the most sky color?",
+   "watch": [
+    {
+     "see": "the last hill nearly melts into the sky",
+     "means": "uses the air",
+     "next": "ask: what would you add in front to push it even farther?"
+    },
+    {
+     "see": "the last hill came out too dark",
+     "means": "dark paint is strong",
+     "next": "start from the sky puddle and add only a touch of dark"
+    },
+    {
+     "see": "all three look the same",
+     "means": "steps too small",
+     "next": "lay a scrap with a hole on each and compare"
+    },
+    {
+     "see": "wants every tree on the last hill",
+     "means": "likes details",
+     "next": "fine as a picture; ask somebody which hill looks near now"
+    }
+   ],
+   "safety": "washable, child-safe paint with the AP seal and no warning on the label, not for eating | brush never in the mouth | no food or drink on the table | wash hands after"
+  }
+ ],
+ "left_out": {
+  "lines that lead to one point": "one-point-perspective",
+  "size, overlap and place on the page": "spatial-awareness-depth-on-flat-surfaces",
+  "warm comes forward, cool goes back": "not true for everybody; color-temperature tests it"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Aerial_perspective",
+  "https://aao.org/museum-eye-openers/atmospheric-perspective (summary only)",
+  "https://wtamu.edu/~cbaird/sq/2014/02/10/why-doesnt-the-outside-world-appear-blue-even-though-so-much-light-comes-from-the-blue-sky/"
+ ]
+}

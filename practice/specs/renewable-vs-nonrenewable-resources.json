@@ -1,0 +1,571 @@
+{
+ "topic": "renewable-vs-nonrenewable-resources",
+ "understand": {
+  "rule": "ask how fast it comes back, and how fast we use it",
+  "flow": "sunlight, wind, moving water, heat from inside the Earth: they keep coming; using them today leaves as much for tomorrow",
+  "grow": "wood, fish, crops, much fresh water: they come back if we do not take too much; soil and deep groundwater are very slow",
+  "fixed": "coal, oil, natural gas, uranium, metal ores: no new supply for a very long time",
+  "recycle": "metal can be used again and again, but the ore in the ground does not grow back; fuel is gone once it is burned",
+  "names": "natural gas is a fossil fuel; electricity is not a source, it is made from one",
+  "notfree": "renewable does not mean without limits or without harm; every way has costs"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "sorts resources by how they come back"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "reasons with rates, names and recycling"
+  },
+  "fish": {
+   "claim": "explain",
+   "does": "finds out with a game how much one can take"
+  },
+  "trace": {
+   "claim": "transfer",
+   "does": "follows a thing at home back to its source"
+  },
+  "island": {
+   "claim": "transfer",
+   "does": "weighs sources of power for a place"
+  }
+ },
+ "errors": {
+  "calls-flowing-things-limited": {
+   "looks": "thinks using wind or sun leaves less for tomorrow",
+   "suggests": "may think of a tank that gets empty",
+   "next": "ask: does the sun shine less tomorrow because we dried the laundry today?"
+  },
+  "does-not-see-it-renew": {
+   "looks": "says that something which can come back is gone for ever",
+   "suggests": "may not think of planting, growing or rain",
+   "next": "ask: what would have to happen for more of it to come?"
+  },
+  "goes-by-the-name": {
+   "looks": "goes by a word such as natural or clean",
+   "suggests": "the word natural in natural gas misleads many people",
+   "next": "ask: where does it come from? how long did it take?"
+  },
+  "mixes-recycled-and-renewable": {
+   "looks": "takes recycled for renewable, or thinks burned fuel can be recycled",
+   "suggests": "both have to do with using again",
+   "next": "ask: does the ore grow back, or do we use the same metal again?"
+  },
+  "takes-electricity-for-a-source": {
+   "looks": "takes electricity for something found in nature",
+   "suggests": "it comes out of the wall",
+   "next": "ask: what turns the machine that makes it?"
+  },
+  "thinks-it-grows-back": {
+   "looks": "thinks fuels or ores come back soon",
+   "suggests": "natural things seem to renew themselves",
+   "next": "say: it took millions of years; we use it up in hundreds"
+  },
+  "thinks-it-never-runs-out": {
+   "looks": "treats something that must grow or refill as endless",
+   "suggests": "there seems to be so much of it",
+   "next": "ask: how long does it take to grow back? how fast do we take it?"
+  }
+ },
+ "lines": {
+  "resource-kind": "does it come back when we use it?",
+  "resource-kind.flows": "using it today leaves just as much for tomorrow; this is renewable",
+  "resource-kind.grows": "living things must grow, and water must refill; taken too fast, it runs out",
+  "resource-kind.fixed": "it was made in the Earth over millions of years or more; this is nonrenewable",
+  "resource-kind.ore": "the ore does not grow back; the metal made from it can be melted and used again and again",
+  "resource-why.forest": "what happens in the long run?",
+  "resource-why.forest.why": "renewable means it can come back, not that it always does; 50 more go than come",
+  "resource-why.gas-name": "is it renewable?",
+  "resource-why.gas-name.why": "natural only says that it was found in nature; coal and oil are natural too",
+  "resource-why.can": "does that make the metal ore renewable?",
+  "resource-why.can.why": "recycling uses the same metal again, so less has to be dug out",
+  "resource-why.burned": "can we collect it and use it again?",
+  "resource-why.burned.why": "burning turns it into gases and heat; metal can be used again, burned fuel cannot",
+  "resource-why.plug": "what should one ask next?",
+  "resource-why.plug.why": "it is made from something: wind, sun, water, coal, gas, uranium",
+  "resource-why.wind-mill": "is there less wind for them tomorrow?",
+  "resource-why.wind-mill.why": "the sun warms the Earth unevenly every day, and that moves the air",
+  "resource-why.well": "what happens to the well?",
+  "resource-why.well.why": "three times as much goes out as comes in",
+  "resource-why.coal-new": "will there be new coal for our grandchildren?",
+  "resource-why.coal-new.why": "it needs swamps, deep burial, heat, pressure and a very long time",
+  "resource-why.plastic": "what is it?",
+  "resource-why.plastic.why": "most plastic is made from fossil material; some is made from plants"
+ },
+ "tasks": [
+  {
+   "id": "does-it-come-back",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "resource-kind",
+    "groups": {
+     "flows": "keeps coming, however much we use",
+     "grows": "comes back, if we take it slowly",
+     "fixed": "no new supply for a very long time"
+    },
+    "items": [
+     {
+      "t": "sunlight",
+      "g": "flows",
+      "e": {
+       "grows": "calls-flowing-things-limited",
+       "fixed": "calls-flowing-things-limited"
+      }
+     },
+     {
+      "t": "wind",
+      "g": "flows",
+      "e": {
+       "grows": "calls-flowing-things-limited",
+       "fixed": "calls-flowing-things-limited"
+      }
+     },
+     {
+      "t": "ocean waves",
+      "g": "flows",
+      "e": {
+       "grows": "calls-flowing-things-limited",
+       "fixed": "calls-flowing-things-limited"
+      }
+     },
+     {
+      "t": "tides",
+      "g": "flows",
+      "e": {
+       "grows": "calls-flowing-things-limited",
+       "fixed": "calls-flowing-things-limited"
+      }
+     },
+     {
+      "t": "the warmth of the sun on a roof",
+      "g": "flows",
+      "e": {
+       "grows": "calls-flowing-things-limited",
+       "fixed": "calls-flowing-things-limited"
+      }
+     },
+     {
+      "t": "wood from a forest",
+      "g": "grows",
+      "e": {
+       "flows": "thinks-it-never-runs-out",
+       "fixed": "does-not-see-it-renew"
+      }
+     },
+     {
+      "t": "fish in the sea",
+      "g": "grows",
+      "e": {
+       "flows": "thinks-it-never-runs-out",
+       "fixed": "does-not-see-it-renew"
+      }
+     },
+     {
+      "t": "water from a shallow well, filled by rain",
+      "g": "grows",
+      "e": {
+       "flows": "thinks-it-never-runs-out",
+       "fixed": "does-not-see-it-renew"
+      }
+     },
+     {
+      "t": "bamboo for baskets",
+      "g": "grows",
+      "e": {
+       "flows": "thinks-it-never-runs-out",
+       "fixed": "does-not-see-it-renew"
+      }
+     },
+     {
+      "t": "clams on a beach",
+      "g": "grows",
+      "e": {
+       "flows": "thinks-it-never-runs-out",
+       "fixed": "does-not-see-it-renew"
+      }
+     },
+     {
+      "t": "coal",
+      "g": "fixed",
+      "e": {
+       "flows": "thinks-it-grows-back",
+       "grows": "thinks-it-grows-back"
+      }
+     },
+     {
+      "t": "natural gas",
+      "g": "fixed",
+      "e": {
+       "flows": "goes-by-the-name",
+       "grows": "goes-by-the-name"
+      }
+     },
+     {
+      "t": "oil, from which gasoline is made",
+      "g": "fixed",
+      "e": {
+       "flows": "thinks-it-grows-back",
+       "grows": "thinks-it-grows-back"
+      }
+     },
+     {
+      "t": "iron ore",
+      "g": "fixed",
+      "e": {
+       "flows": "thinks-it-grows-back",
+       "grows": "thinks-it-grows-back"
+      },
+      "w": "ore"
+     },
+     {
+      "t": "copper ore",
+      "g": "fixed",
+      "e": {
+       "flows": "thinks-it-grows-back",
+       "grows": "thinks-it-grows-back"
+      },
+      "w": "ore"
+     },
+     {
+      "t": "uranium for nuclear power plants",
+      "g": "fixed",
+      "e": {
+       "flows": "goes-by-the-name",
+       "grows": "goes-by-the-name"
+      }
+     },
+     {
+      "t": "daylight",
+      "g": "flows",
+      "e": {
+       "grows": "calls-flowing-things-limited",
+       "fixed": "calls-flowing-things-limited"
+      }
+     },
+     {
+      "t": "a sea breeze",
+      "g": "flows",
+      "e": {
+       "grows": "calls-flowing-things-limited",
+       "fixed": "calls-flowing-things-limited"
+      }
+     },
+     {
+      "t": "wild berries",
+      "g": "grows",
+      "e": {
+       "flows": "thinks-it-never-runs-out",
+       "fixed": "does-not-see-it-renew"
+      }
+     },
+     {
+      "t": "gold ore",
+      "g": "fixed",
+      "e": {
+       "flows": "thinks-it-grows-back",
+       "grows": "thinks-it-grows-back"
+      },
+      "w": "ore"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "think-in-rates",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "resource-why",
+    "items": [
+     {
+      "id": "forest",
+      "a": "The wood gets smaller.",
+      "no": {
+       "Nothing, because wood is a renewable resource": "thinks-it-never-runs-out",
+       "The wood grows.": "thinks-it-never-runs-out"
+      },
+      "show": "In a wood 100 trees grow up each year. People cut 150 each year."
+     },
+     {
+      "id": "gas-name",
+      "a": "It is a fossil fuel.",
+      "no": {
+       "Everything natural comes back again.": "goes-by-the-name",
+       "It is only air.": "goes-by-the-name"
+      },
+      "show": "It is called natural gas. It lay deep under the ground for millions of years."
+     },
+     {
+      "id": "can",
+      "a": "The ore does not grow back.",
+      "no": {
+       "Whatever can be recycled is also renewable.": "mixes-recycled-and-renewable",
+       "It grows back, if the can is clean.": "mixes-recycled-and-renewable"
+      },
+      "show": "An old can is melted and becomes a new can."
+     },
+     {
+      "id": "burned",
+      "a": "It is no longer fuel.",
+      "no": {
+       "It can be used again if the smoke is caught.": "mixes-recycled-and-renewable",
+       "It is there again tomorrow.": "thinks-it-grows-back"
+      },
+      "show": "A liter of gasoline was burned in a car."
+     },
+     {
+      "id": "plug",
+      "a": "What makes the electricity?",
+      "no": {
+       "Nothing, electricity just comes from the wall": "takes-electricity-for-a-source",
+       "Is it on?": "takes-electricity-for-a-source"
+      },
+      "show": "A child says: our heater does not need any fuel, it uses electricity."
+     },
+     {
+      "id": "wind-mill",
+      "a": "The sun keeps making wind.",
+      "no": {
+       "They use up some each day.": "calls-flowing-things-limited",
+       "There is less, until none is left.": "calls-flowing-things-limited"
+      },
+      "show": "A village puts up ten wind turbines on a hill."
+     },
+     {
+      "id": "well",
+      "a": "Its water level sinks.",
+      "no": {
+       "Nothing, since rain falls again every year": "thinks-it-never-runs-out",
+       "It fills up faster.": "thinks-it-never-runs-out"
+      },
+      "show": "Rain fills the ground under a farm with 10 pools of water a year. The farm pumps out 30."
+     },
+     {
+      "id": "coal-new",
+      "a": "It takes millions of years.",
+      "no": {
+       "There will be, if we plant enough trees.": "thinks-it-grows-back",
+       "There will be, next to old mines.": "thinks-it-grows-back"
+      },
+      "show": "Coal was made from plants. There are many plants today."
+     },
+     {
+      "id": "plastic",
+      "a": "Crude oil or natural gas",
+      "no": {
+       "The sap of plants that were cut last summer": "thinks-it-grows-back",
+       "Sand from the beach": "goes-by-the-name"
+      },
+      "show": "Most plastic bottles come from the same stuff as gasoline."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "the-lake-with-twenty-fish",
+   "can": "fish",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "take": "4",
+      "res": "16 stay, 4 young ones come: 20 again, year after year",
+      "next": "what is the largest catch that can go on for ever here? (4)"
+     },
+     {
+      "take": "5",
+      "res": "after each year there are 18, 16, 13, 10, 6, 1; in the seventh year there are not 5 left to catch",
+      "next": "when would you have noticed the trouble? (early: 18 looks like nearly nothing lost)"
+     },
+     {
+      "take": "8",
+      "res": "after the first year 15, after the second 8; in the third year the last ones are caught",
+      "next": "how could the lake get well again? (stop for some years, or take very few)"
+     }
+    ]
+   },
+   "materials": "24 dry beans, buttons or paper fish | a bowl: the lake | pencil and paper",
+   "setup": "put 20 in the lake | the rule: each year the fisher takes some; then for every 4 that are left, 1 young one is added; parts of 4 do not count; there is room for 20 and no more",
+   "ask": "say: you are the fisher. in this village people want {take} fish each year | ask: how long will that go well? write down your guess | play it year by year and write the number | result: {res} | ask: fish are renewable. so why can they run out? | answer: what counts is how fast they are taken and how fast they come back | then ask: {next}",
+   "watch": [
+    {
+     "see": "says it depends on how much is taken",
+     "means": "has the main idea of the topic",
+     "next": "ask: where else is it like that? | wood, groundwater, soil"
+    },
+    {
+     "see": "blames the fisher",
+     "means": "people needed the food",
+     "next": "ask: what could the village eat, or do, in the meantime?"
+    },
+    {
+     "see": "the numbers do not fit",
+     "means": "often a young one too many or too few",
+     "next": "count the groups of 4 out loud, after the catch"
+    },
+    {
+     "see": "wants to change the rules",
+     "means": "very good",
+     "next": "change one thing: young ones for every 3, or two fishers who do not talk to each other"
+    }
+   ],
+   "safety": "beans and buttons: choking risk for a child under 3 or one who mouths things; a bean in the nose or ear swells when damp: do not poke or rinse, get medical help at once | count them back into the box"
+  },
+  {
+   "id": "where-did-this-come-from",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a plastic bottle or box",
+      "path": "mostly from oil or gas out of the ground",
+      "kind": "no new supply for a very long time",
+      "life": "use it again, or recycle it where that is possible; many plastics cannot be recycled often"
+     },
+     {
+      "thing": "a metal spoon",
+      "path": "from ore: iron and other metals, dug out and melted",
+      "kind": "the ore does not come back; the metal can be used for ever",
+      "life": "it can be melted again and again"
+     },
+     {
+      "thing": "a cotton shirt",
+      "path": "from the seed hairs of a plant that grows new each year, with water and soil",
+      "kind": "grows back, if soil and water last",
+      "life": "wear it long, pass it on, make rags of it"
+     },
+     {
+      "thing": "a wooden pencil or spoon",
+      "path": "from a tree; the gray part of a pencil is graphite and clay from the ground",
+      "kind": "the wood grows back if new trees are planted; graphite does not",
+      "life": "use it up; wood can also rot into soil"
+     },
+     {
+      "thing": "a drinking glass",
+      "path": "mostly from sand, melted with other minerals in a hot oven that needs a lot of fuel",
+      "kind": "there is much sand, but it does not come back quickly",
+      "life": "glass bottles and jars can be melted again; drinking glasses often go in another bin"
+     }
+    ]
+   },
+   "materials": "{thing} | paper and pencil",
+   "setup": "put it on the table | draw an arrow backward from it: what was it before? and before that?",
+   "ask": "ask: what is it made of? where was that before anybody made it into this? | answer: {path} | ask: does that come back? how fast? | answer: {kind} | ask: what else was needed to make it? | power, water, a truck | then ask: what could happen to it after us? | for example: {life}",
+   "watch": [
+    {
+     "see": "goes back to a plant, an animal or the ground",
+     "means": "sees that all things come from somewhere",
+     "next": "ask: can you find one thing in this room that comes from none of these?"
+    },
+    {
+     "see": "stops at the shop",
+     "means": "where things seem to begin",
+     "next": "ask: and who brought it to the shop? out of what?"
+    },
+    {
+     "see": "calls one thing bad",
+     "means": "there are often two sides",
+     "next": "ask: what would we use in its place, and where would that come from?"
+    },
+    {
+     "see": "asks for a fact that you do not know",
+     "means": "many paths are long",
+     "next": "write it down as a question, and look it up together"
+    }
+   ],
+   "safety": "glass: an adult holds it | nothing sharp"
+  },
+  {
+   "id": "power-for-an-island",
+   "can": "island",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "isle": "windy all year, often cloudy, with a small harbor",
+      "good": "wind turbines",
+      "but": "on still days there is no power without a store or another source; some people do not like the look or the sound, and birds need care in choosing the place"
+     },
+     {
+      "isle": "sunny nearly every day, with little wind",
+      "good": "solar panels",
+      "but": "nothing at night without batteries; panels need space and are made from mined materials"
+     },
+     {
+      "isle": "with a strong river that falls from a mountain",
+      "good": "a water power plant",
+      "but": "a dam changes the river; fish cannot pass easily, and people may have to move"
+     },
+     {
+      "isle": "with hot springs and a sleeping volcano",
+      "good": "heat from below ground",
+      "but": "drilling costs a great deal at the start, and it works only in some places"
+     }
+    ]
+   },
+   "materials": "paper and pencils",
+   "setup": "draw the island: it is {isle} | 500 people live there; until now a ship brings diesel fuel for a generator",
+   "ask": "say: the people ask you where their power should come from. you may mix sources | ask: what would you build? what speaks for it, what against it? | one good idea: {good} | the other side: {but} | for the diesel: it works day and night and is there already; but the fuel must be bought and brought, it makes smoke, and it does not come back | then ask: what do they do on a day when your source gives nothing? | then ask: who on the island might disagree with you? what would they say?",
+   "watch": [
+    {
+     "see": "names a good side and a bad side",
+     "means": "weighs, and does not only cheer",
+     "next": "ask: which side counts most for you, and why?"
+    },
+    {
+     "see": "chooses one source for everything",
+     "means": "simple and clear",
+     "next": "ask: what happens at night, or when there is no wind?"
+    },
+    {
+     "see": "chooses the diesel",
+     "means": "a possible choice, with reasons",
+     "next": "ask: what is your plan for the year when the fuel costs twice as much?"
+    },
+    {
+     "see": "says renewable, so no problem",
+     "means": "may take the word for a promise",
+     "next": "ask: what is a turbine made of? where does it stand?"
+    }
+   ],
+   "safety": "a drawing game only: no work with real electricity"
+  }
+ ],
+ "left_out": {
+  "what a family should buy or change": "each family's own matter; no blame",
+  "when oil will run out": "nobody knows the year: new finds, prices and use change it",
+  "climate": "linked, but a topic of its own"
+ },
+ "sources": [
+  "https://www.eia.gov/energyexplained/what-is-energy/sources-of-energy.php",
+  "https://eli.lehigh.edu/sites/eli.lehigh.edu/files/narst2011.pdf (summary only)"
+ ]
+}

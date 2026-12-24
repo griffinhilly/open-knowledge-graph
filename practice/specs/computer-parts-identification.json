@@ -1,0 +1,373 @@
+{
+ "topic": "computer-parts-identification",
+ "understand": {
+  "what": "each part has one main job: type, point, show, sound, power",
+  "inout": "some parts send things in, some bring things out, some do both",
+  "self": "on a desktop computer the screen is not the computer: the case is; in a laptop, tablet or phone all is in one body",
+  "trouble": "knowing the job tells you which part to check when something is missing"
+ },
+ "can": {
+  "inout": {
+   "claim": "recognize",
+   "does": "tells what goes in and what comes out, also for parts that do both"
+  },
+  "check": {
+   "claim": "transfer",
+   "does": "links something that is missing to the part to check"
+  },
+  "find": {
+   "claim": "produce",
+   "does": "finds the parts on a real machine and says what each does"
+  },
+  "without": {
+   "claim": "explain",
+   "does": "says what could stand in for a missing part"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "misses-the-second-way": {
+   "looks": "says in or out for a part that does both",
+   "suggests": "may be thinking of one of its two jobs",
+   "next": "ask: does anything also go the other way?"
+  },
+  "screen-does-both": {
+   "looks": "says a plain screen or speaker does both",
+   "suggests": "may be thinking of a phone",
+   "next": "ask: does this one feel your finger, or hear you?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close in place or job",
+   "suggests": "may mix up two neighbors",
+   "next": "ask: is the sound going to the other person, or coming to you?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this one yet",
+   "next": "name the parts on your own machine, one by one, with the job of each"
+  }
+ },
+ "lines": {
+  "inout": "does it send something into the computer, bring something out, or both?",
+  "inout.in": "it sends something into the computer: letters, movement, sound or a picture",
+  "inout.out": "it brings something out of the computer: a picture, sound or paper",
+  "inout.both": "it works both ways: it takes something in and gives something out",
+  "check": "which part would you check first?",
+  "check.why": "ask which job is not being done; the part that has this job is the first to check"
+ },
+ "tasks": [
+  {
+   "id": "in-out-or-both",
+   "can": "inout",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "inout",
+    "groups": {
+     "in": "sends in",
+     "out": "brings out",
+     "both": "does both"
+    },
+    "items": [
+     {
+      "t": "a keyboard",
+      "g": "in"
+     },
+     {
+      "t": "a mouse",
+      "g": "in"
+     },
+     {
+      "t": "a touchpad",
+      "g": "in"
+     },
+     {
+      "t": "a microphone",
+      "g": "in"
+     },
+     {
+      "t": "a camera",
+      "g": "in"
+     },
+     {
+      "t": "a monitor that does not feel touch",
+      "g": "out",
+      "e": {
+       "both": "screen-does-both"
+      }
+     },
+     {
+      "t": "loudspeakers",
+      "g": "out",
+      "e": {
+       "both": "screen-does-both"
+      }
+     },
+     {
+      "t": "headphones with no microphone",
+      "g": "out"
+     },
+     {
+      "t": "a printer that only prints",
+      "g": "out"
+     },
+     {
+      "t": "a projector",
+      "g": "out"
+     },
+     {
+      "t": "a touchscreen",
+      "g": "both",
+      "e": {
+       "in": "misses-the-second-way",
+       "out": "misses-the-second-way"
+      }
+     },
+     {
+      "t": "a headset with a microphone",
+      "g": "both",
+      "e": {
+       "in": "misses-the-second-way",
+       "out": "misses-the-second-way"
+      }
+     },
+     {
+      "t": "a printer that also scans",
+      "g": "both",
+      "e": {
+       "in": "misses-the-second-way",
+       "out": "misses-the-second-way"
+      }
+     },
+     {
+      "t": "a game controller that shakes in your hand",
+      "g": "both",
+      "e": {
+       "in": "misses-the-second-way",
+       "out": "misses-the-second-way"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-part-to-check",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "matchUp",
+   "params": {
+    "ask": "check",
+    "pairs": [
+     {
+      "q": "On a call they see you but cannot hear you",
+      "a": "the microphone",
+      "near": [
+       "the loudspeakers",
+       "the camera"
+      ]
+     },
+     {
+      "q": "The film plays but you hear nothing",
+      "a": "the loudspeakers",
+      "near": [
+       "the microphone",
+       "the monitor"
+      ]
+     },
+     {
+      "q": "On a call they hear you but cannot see you",
+      "a": "the camera",
+      "near": [
+       "the monitor",
+       "the microphone"
+      ]
+     },
+     {
+      "q": "The case hums and its light is on, but there is no picture",
+      "a": "the monitor",
+      "near": [
+       "the camera",
+       "the battery"
+      ]
+     },
+     {
+      "q": "You type, and no letters appear",
+      "a": "the keyboard",
+      "near": [
+       "the mouse",
+       "the monitor"
+      ]
+     },
+     {
+      "q": "You can type, but the arrow on the screen stays still",
+      "a": "the mouse",
+      "near": [
+       "the keyboard",
+       "the monitor"
+      ]
+     },
+     {
+      "q": "The laptop goes off the moment you unplug it",
+      "a": "the battery",
+      "near": [
+       "the USB port",
+       "the monitor"
+      ]
+     },
+     {
+      "q": "You choose Print and no paper comes out",
+      "a": "the printer",
+      "near": [
+       "the monitor",
+       "the USB port"
+      ]
+     },
+     {
+      "q": "A memory stick works in one slot, not in the next",
+      "a": "the USB port",
+      "near": [
+       "the battery",
+       "the printer"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-them-on-yours",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dev": "a desktop computer",
+      "look": "the case, the screen, the keyboard, the mouse, the power button, the loudspeakers",
+      "tricky": "the screen is not the computer; the case is. In some models all of it sits behind the screen"
+     },
+     {
+      "dev": "a laptop",
+      "look": "the screen, the keyboard, the touchpad, the power button, the camera, the holes for cables",
+      "tricky": "the computer itself lies under the keyboard"
+     },
+     {
+      "dev": "a tablet or a phone",
+      "look": "the screen, the power button, the volume buttons, the camera, the microphone hole, the loudspeaker holes",
+      "tricky": "the screen takes your touch and shows the picture, so it works both ways"
+     }
+    ]
+   },
+   "materials": "{dev} | paper and a pencil, or sticky notes",
+   "setup": "open the lid of a laptop, but take nothing apart; only look at the outside | find: {look} | not every machine has them all",
+   "ask": "for each part ask: what is it called? what does it do? does something go in, come out, or both? | then ask: which piece is the computer itself? | about this one: {tricky} | learner draws it and labels it",
+   "watch": [
+    {
+     "see": "points to a part and says its job",
+     "means": "may know the part and what it is for",
+     "next": "ask: what would you notice if it stopped working?"
+    },
+    {
+     "see": "says the screen is the computer",
+     "means": "a common idea, since everything happens there; on a phone or a laptop it is nearly true",
+     "next": "desktop computer: follow the cable from the screen: where does it go? | laptop, tablet or phone: say: here all the parts are in one body, so you are nearly right"
+    },
+    {
+     "see": "knows the job but not the name",
+     "means": "the job matters more",
+     "next": "say the name once, and use it again later"
+    },
+    {
+     "see": "says the name but not the job",
+     "means": "may have learned the word alone",
+     "next": "ask: when did you last use it?"
+    },
+    {
+     "see": "calls the case the hard drive or the modem",
+     "means": "many people say this",
+     "next": "say: the hard drive is one part inside it"
+    }
+   ],
+   "safety": "cords out of the way of feet; no drinks beside the machine | do not take apart the case, a laptop, a phone or a plug | keep fingers and metal out of the holes"
+  },
+  {
+   "id": "what-could-stand-in",
+   "can": "without",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "gone": "the keyboard",
+      "answer": "a keyboard shown on the screen, or speaking the words"
+     },
+     {
+      "gone": "the mouse",
+      "answer": "a touchpad or a touchscreen, or the Tab, arrow and Enter keys"
+     },
+     {
+      "gone": "the loudspeakers",
+      "answer": "headphones, or words shown under the film"
+     },
+     {
+      "gone": "the picture on a laptop screen",
+      "answer": "another screen joined by a cable, or a program that reads the screen aloud"
+     }
+    ]
+   },
+   "materials": "none, or your own machine to try it on",
+   "setup": "say: imagine that this stops working today: {gone}",
+   "ask": "ask: what can you no longer do? what still works? what could do the same job? | some answers: {answer} | ask: how could you check that yourself? | say: some people work this way every day, and well",
+   "watch": [
+    {
+     "see": "names another part with the same job",
+     "means": "may see that the job counts, not the part",
+     "next": "ask: which way would be quicker? which would be easier for you?"
+    },
+    {
+     "see": "says: buy a new one",
+     "means": "a fair answer",
+     "next": "ask: and until it comes?"
+    },
+    {
+     "see": "says the whole computer is broken",
+     "means": "may see it as one thing",
+     "next": "ask: is there still sound? does a light still burn?"
+    },
+    {
+     "see": "names a way you did not think of",
+     "means": "there are more than are listed here",
+     "next": "try it, if it is easy to try"
+    }
+   ],
+   "safety": "only try what needs no tools and no opening"
+  }
+ ],
+ "left_out": {
+  "inside parts, memory and storage": "computer-hardware-basics",
+  "holding a mouse, using a touchpad": "using-a-mouse and mouse-and-trackpad-control"
+ },
+ "sources": [
+  "https://cacm.acm.org/blogs/blog-cacm/231993-what-children-want-to-know-about-computers/fulltext (summary only: children know names of parts more than how they work together)",
+  "https://www.ifixit.com/Info/Device_Safety"
+ ]
+}

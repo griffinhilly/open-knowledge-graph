@@ -1,0 +1,192 @@
+{
+ "title": "Going to the doctor",
+ "intro": "Your child is learning that a checkup is for days when they feel fine, and that they are part of the visit: they tell what hurts, ask questions and may ask for a pause.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two neighbors, or may be guessing.",
+   "next": "Say the two side by side and ask what differs."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this word yet, or may be guessing.",
+   "next": "Look the word up together and use it in a sentence today."
+  },
+  "only-when-ill": {
+   "means": "Most visits your child remembers may have been for being ill.",
+   "next": "Ask, \"How would we know that both eyes see well?\""
+  },
+  "hides-it": {
+   "means": "Your child may be shy, or want to be brave.",
+   "next": "Say, \"The doctor cannot feel what you feel. Telling is your part of the work.\""
+  },
+  "vaccine-mix-up": {
+   "means": "Your child may have heard the word germ in both stories.",
+   "next": "Say, \"A vaccine is practice for the body, before the real thing.\""
+  },
+  "takes-medicine-alone": {
+   "means": "Sweet medicine can look like candy to your child.",
+   "next": "Say, \"Only a grown-up gives medicine, also medicine that helped before.\""
+  }
+ },
+ "lines": {
+  "tool": "Which tool is this? Tap one. Then tap the check mark.",
+  "tool.why": "Each tool shows or measures one thing that eyes alone cannot tell as well.",
+  "visit.fine": "What is it good for? Tap one. Then tap the check mark.",
+  "visit.fine.why": "Some things cannot be felt, such as an eye that sees less well than the other.",
+  "visit.word": "What can you do? Tap one. Then tap the check mark.",
+  "visit.word.why": "Doctors are used to questions. It is your body, so you may know what is going on.",
+  "visit.hurt": "What do you do? Tap one. Then tap the check mark.",
+  "visit.hurt.why": "Where it hurts is just what the doctor wants to find out.",
+  "visit.scared": "What is a good thing to do? Tap one. Then tap the check mark.",
+  "visit.scared.why": "Many people feel that way. You can look away, hold a hand, or breathe out slowly.",
+  "visit.before": "Why not wait until they are ill? Tap one. Then tap the check mark.",
+  "visit.before.why": "A vaccine gets the body ready before the germ comes.",
+  "visit.arm": "What does that most often mean? Tap one. Then tap the check mark.",
+  "visit.arm.why": "A sore arm or a short fever is common and goes away. Tell a grown-up, above all if it gets worse. A swollen face or hard breathing is an emergency.",
+  "visit.sweet": "What is right? Tap one. Then tap the check mark.",
+  "visit.sweet.why": "Too much medicine can harm, however good it tastes. If someone took extra, tell a grown-up at once.",
+  "visit.forgot": "What can you do? Tap one. Then tap the check mark.",
+  "visit.forgot.why": "A grown-up can call a doctor's office with a question."
+ },
+ "tasks": {
+  "tools-of-the-doctor": {
+   "title": "Tools of the doctor",
+   "about": "Your child links a tool with what it shows."
+  },
+  "at-the-doctor": {
+   "title": "At the doctor",
+   "about": "Your child decides what to do or say in a visit."
+  },
+  "tell-it-like-a-reporter": {
+   "title": "Tell it like a reporter",
+   "materials": "A toy patient, paper and a pencil.",
+   "setup": "The toy whispers its trouble to your child: {trouble}. Your child tells the doctor. You are the doctor, and you know nothing.",
+   "say": "Say, \"Hello, what brings you here?\" Let your child tell. Then ask only for what is missing: \"Where? Since when? How strong? What makes it better or worse? What else is different?\" At the end ask, \"Which of your answers helped me most?\"",
+   "watch": [
+    {
+     "see": "Says where, since when and what makes it worse.",
+     "means": "Your child may be able to do it for themselves.",
+     "next": "Swap: you tell, and your child asks."
+    },
+    {
+     "see": "Says, it hurts.",
+     "means": "That is how most people begin.",
+     "next": "Say, \"Show me with one finger. Is it there all day?\""
+    },
+    {
+     "see": "Says what illness it is.",
+     "means": "Your child has heard the names.",
+     "next": "Say, \"Finding the name is the doctor's job. You tell what you notice.\""
+    },
+    {
+     "see": "Tells about a real pain of their own.",
+     "means": "The game made room for it.",
+     "next": "Leave the game, listen and take it seriously. A grown-up decides whether to call the doctor."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use made-up troubles. Do not press on real bellies or look for illness in anybody. The game ends with, \"The doctor will take care of it.\""
+  },
+  "you-are-the-doctor": {
+   "title": "You are the doctor",
+   "materials": "A toy patient and {tool}.",
+   "setup": "Your child is the doctor, the toy is the patient and you speak for the toy. The toy says, \"{worry}\"",
+   "say": "Say, \"Tell your patient what you will do before you do it, and why.\" The patient may ask, and may say stop. After, ask, \"What did you do so that your patient felt safe?\"",
+   "watch": [
+    {
+     "see": "Explains first, then does it.",
+     "means": "Your child may know what a good doctor does.",
+     "next": "The toy asks something hard: \"Will it hurt?\""
+    },
+    {
+     "see": "Says it will not hurt, when it might.",
+     "means": "Your child wants to comfort.",
+     "next": "Say, \"A true answer helps more: it may sting for a moment, and I will be quick.\""
+    },
+    {
+     "see": "Goes on when the toy says stop.",
+     "means": "Your child is busy with the game.",
+     "next": "Let the toy say it again, and ask, \"What does a good doctor do now?\""
+    },
+    {
+     "see": "Is rough with the toy, or plays a bad visit.",
+     "means": "Your child may be playing something that was frightening.",
+     "next": "Stay calm and let the toy get comfort. Do not ask for details. If it goes on, talk with your child's doctor."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "No undressing in this game: clothes stay on. Say to your child, \"A doctor says what comes next and why. A grown-up you trust stays in the room. You may ask, say stop, or ask for a pause.\" No real needles or medicine, and nothing in ears, noses or mouths. No cord or string goes round a neck.",
+   "values": {
+    "what is that cold thing?": "What is that cold thing?",
+    "what if I read it wrong?": "What if I read it wrong?",
+    "will it squeeze me?": "Will it squeeze me?",
+    "I am scared of shots": "I am scared of shots."
+   }
+  },
+  "my-three-questions": {
+   "title": "My three questions",
+   "materials": "Paper and a pencil.",
+   "setup": "Think about {visit}. Your child tells, writes or draws. You may write for them.",
+   "say": "Say, \"What would you like to know? What should the doctor know about you? What would make it easier for you?\" Choose the most important one and put it first. Take the paper along, and your child asks if they want to.",
+   "watch": [
+    {
+     "see": "Has a question about their own body.",
+     "means": "Your child takes part.",
+     "next": "Write it as they say it."
+    },
+    {
+     "see": "Says, I do not want to go.",
+     "means": "Your child says what is so.",
+     "next": "Ask, \"Which bit is the worst?\" Plan for that bit: who comes along, what to hold, where to look."
+    },
+    {
+     "see": "Asks, will I get a shot?",
+     "means": "This is the big question.",
+     "next": "Find out and tell the truth, also if the answer is yes."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Your child decides who sees the paper. What hurts now or is getting worse is not kept for the next checkup: call the doctor."
+  },
+  "what-people-say": {
+   "title": "What people say",
+   "materials": "None.",
+   "setup": "Say, \"Someone tells you: {claim}.\"",
+   "say": "Ask, \"What would you answer?\" A possible answer: {answer}. Ask, \"Whom could we ask to be sure?\"",
+   "watch": [
+    {
+     "see": "Gives a reason in their own words.",
+     "means": "Your child may understand it.",
+     "next": "Ask, \"How would you tell a younger child who is afraid?\""
+    },
+    {
+     "see": "Agrees.",
+     "means": "Your child has perhaps heard it at home or from friends.",
+     "next": "Do not blame. Ask, \"Where could we look it up together?\""
+    },
+    {
+     "see": "Knows someone who was ill after a vaccine.",
+     "means": "That can happen: a short fever, or a cold caught at the same time.",
+     "next": "Say, \"Doctors want to know about that too.\""
+    },
+    {
+     "see": "Gets anxious.",
+     "means": "Shots are a big topic.",
+     "next": "Stop, and go on another day."
+    }
+   ],
+   "safety": "Questions about somebody's own vaccines and medicines go to their doctor."
+  }
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "title": "Singing along",
+ "intro": "Singing along means joining in with a song someone sings or plays. One word, a hum, a move or only the last bit all count. Singing in tune grows over years.",
+ "errors": {},
+ "tasks": {
+  "your-note-first": {
+   "title": "Join your child's song",
+   "materials": "Nothing but you.",
+   "setup": "{when}, wait for your child to hum or sing, or ask your child to start any song.",
+   "say": "Listen first, then join in softly, at your child's height and speed. Let your child's voice be the louder one. You can {extra}. When your child stops, stop too.",
+   "watch": [
+    {
+     "see": "Sings on with you.",
+     "means": "Your child likes the company.",
+     "next": "Go on, and add a clap if your child does."
+    },
+    {
+     "see": "Stops when you join.",
+     "means": "Your child may want to sing alone, or was surprised.",
+     "next": "Only listen. Join next time if your child looks at you."
+    },
+    {
+     "see": "Sings another tune or mixed-up words.",
+     "means": "Your child is singing their own version.",
+     "next": "Follow it without correcting."
+    },
+    {
+     "see": "Does not sing.",
+     "means": "Listening comes before singing.",
+     "next": "Sing a short song yourself and leave it there."
+    }
+   ],
+   "safety": "In a bath, stay within arm's reach the whole time. On a walk, hold hands near streets and stop away from traffic to talk or play."
+  },
+  "which-song-is-it": {
+   "title": "Guess the song",
+   "materials": "Nothing but you.",
+   "setup": "Choose three songs your child knows very well. Say their names first.",
+   "say": "Give the start of one with no words, {how}. Ask, \"Which song is that?\" Your child may say it, sing it or do its moves. If your child does not know it, go on a bit longer. Mix the three. Then your child does one for you.",
+   "watch": [
+    {
+     "see": "Names it, sings it or does the moves.",
+     "means": "Your child knows the tune by itself.",
+     "next": "Use a song with a less known start, or give fewer notes."
+    },
+    {
+     "see": "Names another of the three.",
+     "means": "Your child may be guessing, or the start is alike.",
+     "next": "Sing a longer bit and add the first word."
+    },
+    {
+     "see": "Sings along but gives no name.",
+     "means": "Your child knows the tune, and only the name is missing.",
+     "next": "That counts. Say the name."
+    },
+    {
+     "see": "Wants the words.",
+     "means": "Words and tune belong together for your child.",
+     "next": "Sing it with words, then again without."
+    }
+   ]
+  },
+  "the-moo-song": {
+   "title": "Song without words",
+   "materials": "Nothing but you.",
+   "setup": "Sing the song once with its words.",
+   "say": "\"Now the song has lost its words. It only has {sound}.\" Sing it together that way. Then get softer and let your child go on. Listen for the voice going up and down where the song does. Exact notes do not matter.",
+   "watch": [
+    {
+     "see": "Moves their voice up and down like the song.",
+     "means": "Your child is carrying the tune without words.",
+     "next": "Let your child choose the next sound."
+    },
+    {
+     "see": "Keeps the rhythm on one note.",
+     "means": "Your child has the rhythm. The tune comes later.",
+     "next": "Show the ups and downs with a hand while you sing."
+    },
+    {
+     "see": "Slips back to the words.",
+     "means": "The words pull, and that is normal.",
+     "next": "Sing one short line only."
+    },
+    {
+     "see": "Laughs and stops.",
+     "means": "It is funny.",
+     "next": "That is fine. Try once more, or leave it."
+    }
+   ],
+   "values": {
+    "\"moo\"": "moo",
+    "\"la\"": "la",
+    "\"boo\"": "boo"
+   }
+  },
+  "a-brand-new-line": {
+   "title": "A brand new line",
+   "materials": "Nothing but you.",
+   "setup": "Make up a tiny tune of two or three notes and keep it the same each time.",
+   "say": "Sing {line} and do the move: {move}. Sing it four or five times, slowly, with no rush. Say, \"Come in when you like.\" Then leave out the last word and wait. Sing it again later the same day.",
+   "watch": [
+    {
+     "see": "Does the move first.",
+     "means": "Moves often come before words.",
+     "next": "Keep the move and keep singing."
+    },
+    {
+     "see": "Sings the last word.",
+     "means": "The end sticks first.",
+     "next": "Wait before the last two words."
+    },
+    {
+     "see": "Sings all of it.",
+     "means": "Your child has learned the line.",
+     "next": "Let your child make up the next line."
+    },
+    {
+     "see": "Only listens.",
+     "means": "Your child is taking it in.",
+     "next": "Sing it again tomorrow, without asking your child to join."
+    }
+   ],
+   "safety": "Keep the floor clear when moving."
+  },
+  "new-words-old-tune": {
+   "title": "Our own song",
+   "materials": "Nothing but you.",
+   "setup": "Use the tune of a song your child knows well.",
+   "say": "\"Let us make our own song, about {about}.\" Sing the first line, and let your child give the next word or line. Nonsense words are fine. Then {then}.",
+   "watch": [
+    {
+     "see": "Gives words that fit the tune.",
+     "means": "Your child is playing with song.",
+     "next": "Sing the whole new song together."
+    },
+    {
+     "see": "Gives words that do not fit.",
+     "means": "Ideas come first.",
+     "next": "Squeeze them in or stretch the tune. It is part of the fun."
+    },
+    {
+     "see": "Says one word.",
+     "means": "One word is enough for a line.",
+     "next": "Sing that word all the way through."
+    },
+    {
+     "see": "Wants the real words.",
+     "means": "The known song is dear.",
+     "next": "Sing the real one."
+    }
+   ],
+   "values": {
+    "your child's shoes": "your shoes"
+   }
+  }
+ }
+}

@@ -1,0 +1,617 @@
+{
+ "topic": "cultural-celebrations-and-holidays",
+ "understand": {
+  "rule": "a holiday can follow a date in the calendar (July 4), a weekday (the fourth Thursday in November) or the Moon (Eid, Passover, Lunar New Year); then the date changes from year to year",
+  "why": "reasons differ: an event, a belief, a season, a person, thanks, mourning; one name can hold several reasons, as with Diwali",
+  "mood": "not every holy day is a party: some are for fasting, silence or grief",
+  "who": "within one country, one faith and one family people keep days in different ways or not at all; one can keep two",
+  "names": "say what a day is about and who keeps it: Cinco de Mayo is not Mexico’s Independence Day; Kwanzaa is a cultural holiday, not a faith",
+  "guest": "a guest asks, watches and may say no thank you; somebody else’s holy clothes and signs are not a costume or a craft"
+ },
+ "can": {
+  "rule": {
+   "claim": "recognize",
+   "does": "finds out from two years what sets the date"
+  },
+  "think": {
+   "claim": "recognize",
+   "does": "knows about reasons, moods and manners"
+  },
+  "year": {
+   "claim": "transfer",
+   "does": "puts days on a wheel of the year and sees which ones move"
+  },
+  "tell": {
+   "claim": "explain",
+   "does": "tells a stranger to the day what it is about"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes up a holiday with a reason and a rule for its date"
+  }
+ },
+ "errors": {
+  "dates-stand-still": {
+   "looks": "thinks that each holiday has one date for ever",
+   "suggests": "many do",
+   "next": "lay two calendars side by side"
+  },
+  "forgets-the-weekday": {
+   "looks": "sees that the date changes and stops there",
+   "suggests": "the number jumps to the eye",
+   "next": "ask: which day of the week was it both times?"
+  },
+  "moon-moves-a-little": {
+   "looks": "takes a weekday rule for the Moon or the other way round",
+   "suggests": "both dates move",
+   "next": "say: a weekday rule moves the date by less than a week; the Moon moves it by ten days or more"
+  },
+  "all-alike": {
+   "looks": "thinks that all people of a group do the same",
+   "suggests": "one family is what one knows",
+   "next": "ask: how is it in the next family?"
+  },
+  "always-a-party": {
+   "looks": "thinks that each holiday is a merry feast",
+   "suggests": "that is what shops show",
+   "next": "ask: what is the day for?"
+  },
+  "mixes-up-the-reason": {
+   "looks": "gives a wrong reason for the day",
+   "suggests": "has heard only the name",
+   "next": "look it up together with somebody who keeps it"
+  },
+  "mine-is-normal": {
+   "looks": "takes own way for the normal one",
+   "suggests": "it feels so",
+   "next": "ask: what would a guest find odd at our place?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-sets-the-date",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "rule",
+    "groups": {
+     "d": "the same date each year",
+     "w": "the same weekday",
+     "m": "the Moon"
+    },
+    "items": [
+     {
+      "t": "Fourth of July: Sat Jul 4 in 2026, Sun Jul 4 in 2027",
+      "g": "d",
+      "e": {
+       "w": "forgets-the-weekday",
+       "m": "forgets-the-weekday"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Juneteenth: Fri Jun 19 in 2026, Sat Jun 19 in 2027",
+      "g": "d",
+      "e": {
+       "w": "forgets-the-weekday",
+       "m": "forgets-the-weekday"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Cinco de Mayo: Tue May 5 in 2026, Wed May 5 in 2027",
+      "g": "d",
+      "e": {
+       "w": "forgets-the-weekday",
+       "m": "forgets-the-weekday"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Kwanzaa, first day: Sat Dec 26 in 2026, Sun Dec 26 in 2027",
+      "g": "d",
+      "e": {
+       "w": "forgets-the-weekday",
+       "m": "forgets-the-weekday"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Republic Day in India: Mon Jan 26 in 2026, Tue Jan 26 in 2027",
+      "g": "d",
+      "e": {
+       "w": "forgets-the-weekday",
+       "m": "forgets-the-weekday"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Canada Day: Wed Jul 1 in 2026, Thu Jul 1 in 2027",
+      "g": "d",
+      "e": {
+       "w": "forgets-the-weekday",
+       "m": "forgets-the-weekday"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Veterans Day: Wed Nov 11 in 2026, Thu Nov 11 in 2027",
+      "g": "d",
+      "e": {
+       "w": "forgets-the-weekday",
+       "m": "forgets-the-weekday"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Mexico’s Independence Day: Wed Sep 16 in 2026, Thu Sep 16 in 2027",
+      "g": "d",
+      "e": {
+       "w": "forgets-the-weekday",
+       "m": "forgets-the-weekday"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Thanksgiving in the United States: Thu Nov 26 in 2026, Thu Nov 25 in 2027",
+      "g": "w",
+      "e": {
+       "d": "dates-stand-still",
+       "m": "moon-moves-a-little"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Labor Day in the United States: Mon Sep 7 in 2026, Mon Sep 6 in 2027",
+      "g": "w",
+      "e": {
+       "d": "dates-stand-still",
+       "m": "moon-moves-a-little"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Martin Luther King Jr. Day: Mon Jan 19 in 2026, Mon Jan 18 in 2027",
+      "g": "w",
+      "e": {
+       "d": "dates-stand-still",
+       "m": "moon-moves-a-little"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Memorial Day: Mon May 25 in 2026, Mon May 31 in 2027",
+      "g": "w",
+      "e": {
+       "d": "dates-stand-still",
+       "m": "moon-moves-a-little"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Mother’s Day in the United States: Sun May 10 in 2026, Sun May 9 in 2027",
+      "g": "w",
+      "e": {
+       "d": "dates-stand-still",
+       "m": "moon-moves-a-little"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Thanksgiving in Canada: Mon Oct 12 in 2026, Mon Oct 11 in 2027",
+      "g": "w",
+      "e": {
+       "d": "dates-stand-still",
+       "m": "moon-moves-a-little"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Father’s Day in the United States: Sun Jun 21 in 2026, Sun Jun 20 in 2027",
+      "g": "w",
+      "e": {
+       "d": "dates-stand-still",
+       "m": "moon-moves-a-little"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Lunar New Year: Tue Feb 17 in 2026, Sat Feb 6 in 2027",
+      "g": "m",
+      "e": {
+       "d": "dates-stand-still",
+       "w": "moon-moves-a-little"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Hanukkah, first evening: Fri Dec 4 in 2026, Fri Dec 24 in 2027",
+      "g": "m",
+      "e": {
+       "d": "dates-stand-still",
+       "w": "moon-moves-a-little"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Eid al-Fitr, about: Fri Mar 20 in 2026, Wed Mar 10 in 2027",
+      "g": "m",
+      "e": {
+       "d": "dates-stand-still",
+       "w": "moon-moves-a-little"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Mid-Autumn Festival: Fri Sep 25 in 2026, Wed Sep 15 in 2027",
+      "g": "m",
+      "e": {
+       "d": "dates-stand-still",
+       "w": "moon-moves-a-little"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Passover, first evening: Wed Apr 1 in 2026, Wed Apr 21 in 2027",
+      "g": "m",
+      "e": {
+       "d": "dates-stand-still",
+       "w": "moon-moves-a-little"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Diwali, main day in most places: Sun Nov 8 in 2026, Fri Oct 29 in 2027",
+      "g": "m",
+      "e": {
+       "d": "dates-stand-still",
+       "w": "moon-moves-a-little"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Rosh Hashanah, first evening: Fri Sep 11 in 2026, Fri Oct 1 in 2027",
+      "g": "m",
+      "e": {
+       "d": "dates-stand-still",
+       "w": "moon-moves-a-little"
+      },
+      "w": "r22"
+     }
+    ]
+   }
+  },
+  {
+   "id": "more-than-a-party",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "cel",
+    "items": [
+     {
+      "id": "may",
+      "show": "“Happy Independence Day of Mexico!” says Tim on May 5.",
+      "a": "May 5 recalls a battle in 1862.",
+      "no": {
+       "He is right, it is Independence Day.": "mixes-up-the-reason",
+       "It is the new year of Mexico.": "mixes-up-the-reason"
+      }
+     },
+     {
+      "id": "kwan",
+      "show": "The Fords go to church on Christmas. From December 26 on they also light the seven candles of Kwanzaa.",
+      "a": "Yes, one can keep both.",
+      "no": {
+       "No, each family has only one.": "all-alike",
+       "No, Kwanzaa is for people without a church.": "mixes-up-the-reason"
+      }
+     },
+     {
+      "id": "diw",
+      "show": "On Diwali Mira’s family tells how Rama came home. Her friend Jas is Sikh. His family tells how a Guru got out of prison.",
+      "a": "One day can have several stories.",
+      "no": {
+       "One of the two families is wrong.": "all-alike",
+       "They must be keeping two different days.": "all-alike"
+      }
+     },
+     {
+      "id": "kip",
+      "show": "Noah’s mother does not eat or drink on Yom Kippur. She spends the day in the synagogue.",
+      "a": "a serious day to think and make up",
+      "no": {
+       "a party, for it is a holiday": "always-a-party",
+       "a day on which she is ill": "always-a-party"
+      }
+     },
+     {
+      "id": "fast",
+      "show": "It is Ramadan. Sami is grown up and fasts until sunset. Ed eats his lunch at the same table.",
+      "a": "Ask Sami whether he minds.",
+      "no": {
+       "Tell Sami that he must eat.": "mine-is-normal",
+       "Never speak to him before sunset.": "mine-is-normal"
+      }
+     },
+     {
+      "id": "same",
+      "show": "Lin’s family eats dumplings at Lunar New Year. Mai’s family eats sticky rice cakes and calls the day Tết.",
+      "a": "People keep one day in different ways.",
+      "no": {
+       "One of them has the wrong food.": "all-alike",
+       "Only one of them has a new year.": "all-alike"
+      }
+     },
+     {
+      "id": "head",
+      "show": "Some people wear feather headdresses in ceremonies of their nation. A store sells a paper one for a party.",
+      "a": "It stands for honor, not for fun.",
+      "no": {
+       "The paper one looks too real.": "mine-is-normal",
+       "It is too big to wear at a party.": "mine-is-normal"
+      }
+     },
+     {
+      "id": "none",
+      "show": "Lea’s family keeps no holidays. On Saturday they hike as always.",
+      "a": "That is one way to live, too.",
+      "no": {
+       "Then they have nothing to be glad about.": "mine-is-normal",
+       "They must have forgotten the date.": "mine-is-normal"
+      }
+     },
+     {
+      "id": "food",
+      "show": "You are a guest at a feast. There is a dish that you do not eat.",
+      "a": "No, thank you. It all looks lovely.",
+      "no": {
+       "That smells odd. What is it?": "mine-is-normal",
+       "We never eat things like that.": "mine-is-normal"
+      }
+     },
+     {
+      "id": "sign",
+      "show": "A school puts up a poster: “Our holidays: Christmas, Easter.” In the class are Jewish, Muslim and Hindu children and some who keep none.",
+      "a": "the days that others keep",
+      "no": {
+       "nothing, for most keep these two": "mine-is-normal",
+       "a picture of the biggest party": "always-a-party"
+      }
+     },
+     {
+      "id": "mourn",
+      "show": "On Thanksgiving Ann’s family eats turkey. The same day many Native people meet in Plymouth, Massachusetts, for a National Day of Mourning.",
+      "a": "One date can mean different things.",
+      "no": {
+       "One group has mixed up the date.": "all-alike",
+       "Mourning is another kind of party.": "always-a-party"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "wheel-of-the-year",
+   "can": "year",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "start": [
+      "days that are about the harvest",
+      "days that begin a new year somewhere",
+      "days that remember people",
+      "days with lights"
+     ]
+    }
+   },
+   "materials": "a large sheet of paper, pencils | a calendar of this year and one of the next",
+   "setup": "draw a big ring and divide it into twelve months | begin with {start}",
+   "ask": "choose six days from around the world; look in the calendar, in a library book, or ask people who like to tell | child writes each at its place, with three words: what it is about | then look at next year: which have moved, and by how much? draw an arrow | ask: what sets this date: a number, a weekday or the Moon? | ask: which month has the most? are there days here that are not merry?",
+   "watch": [
+    {
+     "see": "sees that some days move",
+     "means": "has seen the main thing",
+     "next": "ask: what will it be in the year after?"
+    },
+    {
+     "see": "knows only own days",
+     "means": "everybody starts there",
+     "next": "add two you both have never heard of"
+    },
+    {
+     "see": "keeps no holidays, or does not want to say",
+     "means": "private",
+     "next": "the wheel can do without your own days"
+    },
+    {
+     "see": "writes a day that is only in one country",
+     "means": "fine",
+     "next": "write the country beside it"
+    }
+   ],
+   "safety": "blunt scissors if you cut | when you ask people: only people you know"
+  },
+  {
+   "id": "tell-it-to-a-visitor",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "q": [
+      "what is this day for?",
+      "what do I have to bring?",
+      "is it a merry day or a quiet one?",
+      "when is it, and why just then?"
+     ]
+    }
+   },
+   "materials": "none, or paper to draw on",
+   "setup": "you are a visitor who has never heard of it | child chooses the day: one you keep, one from a book, or one that is made up; child need not say which | say: my first question is: {q}",
+   "ask": "child explains it in a few sentences | ask on like a visitor: why? who does it? does everybody do it like that? what may I not do? | child also says one thing that is easy to get wrong | then swap: you explain a day, child is the visitor | ask: which question was hard to answer? who could tell us?",
+   "watch": [
+    {
+     "see": "gives a reason, not only food and presents",
+     "means": "knows what it is for",
+     "next": "ask: is there a story that goes with it?"
+    },
+    {
+     "see": "says that everybody does it like us",
+     "means": "natural",
+     "next": "ask: how may another family do it?"
+    },
+    {
+     "see": "does not know why",
+     "means": "many grown-ups do not either",
+     "next": "look it up or ask somebody who keeps it"
+    },
+    {
+     "see": "does not want to tell",
+     "means": "their right",
+     "next": "take the made-up day"
+    }
+   ],
+   "safety": "nobody has to tell what they believe or keep"
+  },
+  {
+   "id": "a-holiday-for-an-island",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "why": [
+      "a storm is over, and everybody is safe",
+      "the harvest is in",
+      "the turtles come back to the beach",
+      "to remember people who have died"
+     ]
+    }
+   },
+   "materials": "paper, pencils",
+   "setup": "a made-up island needs a holiday of its own | the reason: {why}",
+   "ask": "child thinks up: a name | a rule for its date: a number, a weekday or the Moon | what people do, eat, sing or do not do | who has to work that day, and how do we thank them? | what about people on the island who do not want to join in? | draw a poster | ask: how may the holiday look in 100 years? what do you hope will stay?",
+   "watch": [
+    {
+     "see": "gives the day a reason",
+     "means": "knows what makes a holiday",
+     "next": "ask: how will small children learn the reason?"
+    },
+    {
+     "see": "copies clothes or signs of a real people",
+     "means": "has seen them somewhere",
+     "next": "say: those belong to them; think up new ones"
+    },
+    {
+     "see": "chooses only candy and presents",
+     "means": "of course",
+     "next": "ask: what makes it different from a birthday?"
+    },
+    {
+     "see": "thinks of those who do not join in",
+     "means": "fair",
+     "next": "ask: what is nice for them on that day?"
+    }
+   ],
+   "safety": "no candles or fire"
+  }
+ ],
+ "left_out": {
+  "which name belongs to which day": "holidays-and-traditions has that game",
+  "which days the child keeps": "private",
+  "what is true about a belief": "each family holds its own",
+  "tasting food of many days": "allergies, food rules and fasting; families decide"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Chinese_New_Year",
+  "https://en.wikipedia.org/wiki/Hanukkah",
+  "https://en.wikipedia.org/wiki/Eid_al-Fitr",
+  "https://en.wikipedia.org/wiki/Mid-Autumn_Festival",
+  "https://en.wikipedia.org/wiki/Passover",
+  "https://en.wikipedia.org/wiki/Rosh_Hashanah",
+  "https://en.wikipedia.org/wiki/Diwali",
+  "https://en.wikipedia.org/wiki/Kwanzaa",
+  "https://en.wikipedia.org/wiki/Cinco_de_Mayo",
+  "weekdays worked out by a script",
+  "https://en.wikipedia.org/wiki/Juneteenth",
+  "https://www.archives.gov/news/articles/juneteenth-original-document",
+  "https://en.wikipedia.org/wiki/Republic_Day_(India)",
+  "https://en.wikipedia.org/wiki/Veterans_Day",
+  "https://en.wikipedia.org/wiki/Yom_Kippur",
+  "https://en.wikipedia.org/wiki/War_bonnet",
+  "https://en.wikipedia.org/wiki/National_Day_of_Mourning_(United_States_protest)",
+  "http://www.uaine.org/"
+ ],
+ "lines": {
+  "rule": "what sets the date of this day?",
+  "rule.r1": "it always is July 4, the day of the Declaration of Independence",
+  "rule.r2": "it always is June 19; on that day in 1865 the army told the people of Texas that all enslaved people were free, about two and a half years after the president had declared it",
+  "rule.r3": "the name means May 5, the day of a battle in 1862",
+  "rule.r4": "it always begins on December 26",
+  "rule.r5": "it always is January 26, the day the country’s constitution began in 1950",
+  "rule.r6": "it always is July 1",
+  "rule.r7": "it always is November 11, the day the fighting of World War I ended",
+  "rule.r8": "it always is September 16",
+  "rule.r9": "it is the fourth Thursday in November, so the weekday stays and the number changes",
+  "rule.r10": "it is the first Monday in September, so the weekday stays and the number changes",
+  "rule.r11": "it is the third Monday in January, so the weekday stays and the number changes",
+  "rule.r12": "it is the last Monday in May, so the weekday stays and the number changes",
+  "rule.r13": "it is the second Sunday in May, so the weekday stays and the number changes",
+  "rule.r14": "it is the second Monday in October, so the weekday stays and the number changes",
+  "rule.r15": "it is the third Sunday in June, so the weekday stays and the number changes",
+  "rule.r16": "it comes with a new moon in January or February",
+  "rule.r17": "the Jewish calendar goes by the Moon and adds a month in some years to keep the seasons; that it is the same weekday both times is chance: a weekday rule moves a day by less than a week, and this one moved by 20 days",
+  "rule.r18": "it comes with the new crescent after Ramadan, about eleven days earlier each year; the day can differ by one from place to place",
+  "rule.r19": "it comes with a full moon in the fall",
+  "rule.r20": "it begins at a full moon in spring; the Jewish calendar goes by the Moon; that it is the same weekday both times is chance: a weekday rule moves a day by less than a week, and this one moved by 20 days",
+  "rule.r21": "it comes with a new moon in the fall",
+  "rule.r22": "it is the new year of the Jewish calendar, which goes by the Moon; that it is the same weekday both times is chance: a weekday rule moves a day by less than a week, and this one moved by 20 days",
+  "cel.may": "what is right?",
+  "cel.may.why": "Mexico’s Independence Day is September 16; on May 5, 1862, a small Mexican army won at Puebla against the French",
+  "cel.kwan": "can that be?",
+  "cel.kwan.why": "Kwanzaa was started in 1966 to celebrate African American culture and family; it is not a religion",
+  "cel.diw": "what is right?",
+  "cel.diw.why": "Hindus, Sikhs and Jains keep these days with lamps, each with reasons of their own",
+  "cel.kip": "what kind of day is it?",
+  "cel.kip.why": "on Yom Kippur many Jewish people think about what they did wrong; one does not wish “have fun”",
+  "cel.fast": "what is a good thing to do?",
+  "cel.fast.why": "many do not mind at all; asking is kind; small children and ill people do not have to fast",
+  "cel.same": "what does this show?",
+  "cel.same.why": "many peoples in Asia and around the world keep it, with own names, food and customs",
+  "cel.head": "why do many Native people mind that?",
+  "cel.head.why": "in some nations of the Plains each feather is earned; think of a medal that somebody gives out as a toy",
+  "cel.none": "what do you say?",
+  "cel.none.why": "some keep many days, some keep none",
+  "cel.food": "what do you say?",
+  "cel.food.why": "nobody has to eat everything; kind words are enough",
+  "cel.sign": "what is missing?",
+  "cel.sign.why": "“our” should hold all who are there; ask who would like to add a day",
+  "cel.mourn": "what does this show?",
+  "cel.mourn.why": "since 1970 they have met there to remember the people who died and the land that settlers took; Native people live today; some Native families keep Thanksgiving too, each in their way"
+ }
+}

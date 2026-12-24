@@ -26,57 +26,79 @@ status: validated
 Tally marks (||||) record data quickly. Groups of 5 (||||/) make counting and reading easier. A tally chart organizes categories with their tallies (e.g., favorite color: red, blue, green) and helps answer 'how many?' questions.
 
 ## How It's Best Learned
-Have the learner run a small survey. They write a question with three answer choices, ask about ten people, and make one mark in the right row as each person answers. When they reach the fifth mark in a row, it crosses the four before it. At the end they total each row and check that all the totals add up to the number of people asked.
+1. Let your child count something that happens while you watch. Roll a die 30 times, or drop a paper cup 25 times. A die is a choking risk for a child under 3 or one who mouths things.
+2. Write the rows first. For the die use low (1 or 2), middle (3 or 4) and high (5 or 6).
+3. Guess which row will get the most.
+4. Make one mark at once for each roll. After four marks, the fifth goes across them. That bundle is 5.
+5. Read each row by fives, then the single marks. Two bundles and 3 marks go 5, 10, 11, 12, 13.
+6. Add the rows. They must make 30, the number of rolls.
+7. Ask, "Which row has the most? How many more than the next?"
+8. Later, ask a few people or soft toys a question with three answers. Make one mark for each answer. The total must match the number asked. Ask only people your family knows, with a grown-up's yes.
+
+If your child is stuck, lay a bundle with five sticks, the fifth across, and count each stick.
 
 ## Common Misconceptions
-- The crossing line is extra and does not count. (The crossing line is the fifth mark. Four marks with a line across them stand for 5.)
-- You draw five straight marks and then cross them. (Draw four straight marks, and make the fifth mark the crossing line. Crossing five marks would show 6.)
+- Your child leaves out the line across, or counts it as one on top of five. Count each line of one bundle together. Four marks and the line make 5.
+- Your child counts a bundle as one. Write 5 above it.
+- Your child gives the number of rows for the number of people. Three rows can stand for twenty people, so point to one row and ask how many people it shows.
+- Your child waits and marks several at the end. Make one mark at once for each answer. A lost one shows when the total does not fit.
+- Your child trusts a total that fits as proof. One missed and one marked twice gives the right total too.
 
 ## Questions
 
 ```yaml
-- question: "A student draws ||||/ |||| under 'Blue' in a tally chart. How many votes does Blue have?"
+- question: "The blue row shows ||||/ ||||. How many votes does blue have?"
   type: multiple-choice
   options:
-    - "2 — there are 2 groups drawn"
-    - "5 — only the complete bundle of five counts"
-    - "9 — one bundle of five plus four single marks"
-    - "8 — four marks plus four marks, ignoring the diagonal"
+    - "2 votes"
+    - "5 votes"
+    - "9 votes"
+    - "8 votes"
   answer: 2
-  explanation: "The diagonal slash through four vertical marks creates a bundle of five. After it come four more individual marks. Total: 5 + 4 = 9. Option A misreads the number of groups as individual votes. Option D ignores the bundle-of-five structure entirely. The whole point of the diagonal mark is to visually separate groups of five so they can be counted quickly."
+  explanation: "The bundle is 5. Then count on: 6, 7, 8, 9. You get 2 if you count the bundle as one and the four as one. You get 8 if you leave out the line across."
 
-- question: "Why do tally marks use a diagonal fifth mark (||||/) instead of just five vertical marks (|||||)?"
+- question: "Why does the fifth tally mark go across the other four?"
   type: multiple-choice
   options:
-    - "It is traditional but has no practical advantage"
-    - "The diagonal groups marks into visible bundles of five, making totals fast to read"
-    - "Five vertical marks would be confused with Roman numeral V"
-    - "Diagonal marks take less space on the page"
+    - "It makes the marks look nice"
+    - "The bundles are quick to count"
+    - "It means that the row is full now"
+    - "It shows that one answer was wrong"
   answer: 1
-  explanation: "The diagonal cross groups the four vertical marks into a clearly visible unit of five. When reading the chart, you count bundles of five (using familiar skip-counting-by-fives) and add any remainders. Without this grouping, you'd count every individual mark from scratch. The visual bundling is the core efficiency of the system."
+  explanation: "You can count bundles by fives: 5, 10, 15. A long row of single marks must be counted one by one."
 
-- question: "A tally chart is built while data is being collected, with each mark recorded as each observation happens."
+- question: "You can make tally marks while the answers are still coming in."
   type: true-false
   answer: true
-  explanation: "This is the core purpose of tally marks — they are a real-time recording tool. Each mark is made the moment an observation is noted, ensuring no data is forgotten or missed. This is what makes tally charts more reliable than trying to remember all observations and write them down later."
+  explanation: "Make one mark at once for each answer, so none is forgotten. At the end, check that there are as many marks as answers."
 
-- question: "Tally charts show the same information as a plain list of answers, so there is no advantage to using them."
+- question: "A tally chart is no quicker to read than a long list of answers."
   type: true-false
   answer: false
-  explanation: "Tally charts do more than list answers — they organize observations into categories and bundle counts into groups of five, making totals easy to read and compare. A raw list of 'red, blue, blue, red, green...' requires re-reading and manual counting to find totals. A tally chart converts that stream into structured, instantly comparable counts."
+  explanation: "In a list such as red, blue, blue, red, green you must look for each color and count. In a tally chart each color has its row, and you count by fives."
 
-- question: "If a tally chart shows ||||/ ||||/ || for one category, how do you find the total, and why is this easier than counting every mark one by one?"
+- question: "A row shows ||||/ ||||/ ||. How many is that, and why is it quick to count?"
   type: short-answer
-  answer: "Count the complete bundles: two bundles of five = 10. Add the leftover single marks: 2 more. Total = 12. This is easier because counting by fives is faster than counting from 1, and the bundles let your eyes group marks at a glance instead of tracking individuals."
-  explanation: "The bundle-of-five rule converts tally reading from a counting task into a skip-counting-plus-addition task. Students who know how to count by fives can read even large tally totals quickly. This is why the system is designed this way — it leverages an existing skill to make a new one faster."
+  answer: "12. Two bundles are 5, 10, then 11, 12. Counting by fives is quicker than counting every mark."
+  explanation: "Each bundle is 5, with the line across counted in."
 ```
 
 ## Explainer
 
-Tally charts are a tool for turning a stream of observations into something organized and easy to count. Imagine you ask your classmates "What is your favorite color?" and want to track every answer. Instead of writing out every word — "red, blue, blue, red, green, blue..." — you make a quick mark next to the right category each time. That mark is a **tally mark**, and it lets you record answers fast without losing track or going back to recount.
+A tally chart helps you count while things happen. You make one mark for each answer.
 
-The most important trick with tally marks is the bundle-of-five rule. After you draw four straight marks (||||), the fifth one goes diagonally across them (||||/). This creates a **group of five** that is easy to spot at a glance. Because you already know how to count by fives, reading a tally chart becomes quick: count the bundles, multiply by five, then add any leftover single marks. A row showing ||||/ |||| means one group of five plus four more — that is nine.
+Each kind of answer has its own row. The row has a name. Write the names first.
 
-A **tally chart** arranges all of this into a simple table with categories down one side and tally marks in the next column. Once every answer has been recorded, you can look at the chart and immediately answer questions like "Which color got the most votes?" or "How many more people chose blue than red?" The chart has already done the counting work for you — you just read the totals.
+Four marks stand side by side. The fifth goes across them. That is one bundle. It is 5, with the line across counted in. The next mark starts beside the bundle. When there are four again, the next one goes across.
 
-Tally charts are especially useful because they are built while data is being collected, not afterward. Every mark captures a fact that would otherwise be forgotten. Later, when you make bar graphs or picture graphs, you will start from the totals in a tally chart — so learning to create and read them carefully now makes every future data task easier.
+To read a row, count the bundles by fives. Then count each single mark. Say there are 3 bundles and 4 single marks. Count 5, 10, 15. Then 16, 17, 18, 19.
+
+Which season do people like best? Summer has 2 bundles and 4 single marks. That is 14. Winter has 1 bundle. That is 5. Spring has no marks. That is 0. Nobody chose spring.
+
+How many more chose summer than winter? 14 − 5 = 9.
+
+How many altogether? 14 + 5 + 0 = 19 people. There are three rows, but not three people.
+
+Check it. You asked 19 people, so you need 19 marks. With 18, one mark may be missing. With 20, one answer may be marked twice.
+
+One more person says summer. The mark goes in the summer row, not in a new one. Four single marks are there, so it goes across them.

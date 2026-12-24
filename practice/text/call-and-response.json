@@ -1,0 +1,169 @@
+{
+ "title": "Call and response",
+ "intro": "One person starts with a call, and another person or a group answers. The answer can be an echo, something different, or one line that stays the same each time.",
+ "errors": {},
+ "tasks": {
+  "the-answer-stays-the-same": {
+   "title": "Same answer every time",
+   "materials": "Nothing.",
+   "setup": "Sit or stand face to face. Your child will always answer with the same words: {reply} Say them together twice before you start.",
+   "say": "Say, \"Whatever I call, you give the same answer.\" Remind your child of it: {reply} Then call, speaking or singing on two notes: {c1} Open a hand toward your child. Then call {c2} Then call {c3} After that, let your child make up a call.",
+   "watch": [
+    {
+     "see": "Gives this answer after each call: {reply}",
+     "means": "Your child may know when it is time to come in.",
+     "next": "Leave out the open hand. Does your child hear when it is time?"
+    },
+    {
+     "see": "Copies your call.",
+     "means": "An echo is an answer too, though this game asks for a different one.",
+     "next": "Say, \"I say mine, you say yours.\" Do two calls with a toy that answers first."
+    },
+    {
+     "see": "Talks along with you all the time.",
+     "means": "Your child likes to join in, and the turns may not be clear yet.",
+     "next": "Make the call shorter, stop, and hold your hand open."
+    },
+    {
+     "see": "Says nothing, but does the moves or smiles.",
+     "means": "Your child may be shy, or may need time.",
+     "next": "Let a knock on the floor be the answer."
+    },
+    {
+     "see": "Answers with something else that fits.",
+     "means": "Your child is playing with it.",
+     "next": "Take it as the new answer."
+    }
+   ],
+   "safety": "Clear the floor."
+  },
+  "answer-but-do-not-copy": {
+   "title": "Answer without copying",
+   "materials": "Nothing.",
+   "setup": "Sit facing each other. Your call is the same every round: {call}.",
+   "say": "Say, \"This is a talk with no words. I ask, you answer. Do not copy me. Make up your own.\" Do your call and wait about five seconds. Play three rounds with the same call. One answer that would do is {idea}. Then ask, \"Were your answers the same, or did they change?\" Both are fine.",
+   "watch": [
+    {
+     "see": "Answers with something new.",
+     "means": "Your child may know that an answer can be different.",
+     "next": "Swap. Your child asks and you answer."
+    },
+    {
+     "see": "Copies you.",
+     "means": "This is common. Copying is one kind of answer.",
+     "next": "Say, \"That was an echo. Now one that is not the same.\" Show two with a toy."
+    },
+    {
+     "see": "Goes on and on.",
+     "means": "Your child is enjoying making music.",
+     "next": "Let it end. Then agree, \"Short ones, as long as mine.\""
+    },
+    {
+     "see": "Asks, \"What shall I do?\"",
+     "means": "An open question can be hard.",
+     "next": "Offer two: \"A clap or a stamp?\" Then ask for one you have not heard."
+    }
+   ],
+   "safety": "Keep loud sounds away from ears. Clear the floor for stamping."
+  },
+  "you-are-the-caller": {
+   "title": "Your child calls",
+   "materials": "Who answers: {who}.",
+   "setup": "Your child is the caller and calls with {kind}. At first, everyone who answers gives an echo.",
+   "say": "Say, \"You call, we answer. What will you call?\" Answer the call just as it came. On the third call, answer too early, right into it. Wait and see what the caller does. Then ask, \"Would you like another kind of answer from us? Tell us.\"",
+   "watch": [
+    {
+     "see": "Calls, waits, and minds when you come in early.",
+     "means": "Your child may feel that a call needs room and an answer.",
+     "next": "Let the caller pass the job on by pointing at someone."
+    },
+    {
+     "see": "Does not mind the early answer, or goes on over it.",
+     "means": "That fits too. In many songs the answer begins before the call has ended.",
+     "next": "Ask, \"Shall we wait for the end, or come in early?\""
+    },
+    {
+     "see": "Calls again and again with no gap.",
+     "means": "Your child may forget that the answer is part of the game.",
+     "next": "Hold up a hand and ask, \"Our turn?\" Answer, then put your hand down."
+    },
+    {
+     "see": "Calls something very long.",
+     "means": "Your child has a lot to say.",
+     "next": "Answer only the end of it and ask, \"Is that all right?\""
+    },
+    {
+     "see": "Does not want to lead.",
+     "means": "Answering is a full part too.",
+     "next": "Let a toy be the caller while your child moves it."
+    }
+   ],
+   "safety": "Keep loud sounds away from ears. Clear the floor for stamping.",
+   "values": {
+    "anybody at home who wants to join": "anybody at home who wants to join",
+    "nobody else needed, only you two": "just the two of you",
+    "the voice": "the voice",
+    "hands and feet": "hands and feet",
+    "big moves and no sound": "big moves and no sound",
+    "two or three soft toys, you move them and give their answer": "two or three soft toys that you move and answer for"
+   }
+  },
+  "a-song-for-a-job": {
+   "title": "A song for chores",
+   "materials": "You need {need}.",
+   "setup": "Do a real job: {job}. You call, your child answers, and on the answer you both make the move. The words are made up, and any tune will do.",
+   "say": "Call {call} Your child answers {reply} On the answer, make the move together: {move}. Keep the same speed. After a few rounds your child may call. Then ask, \"Did it help us to move at the same time?\" You can tell your child, \"Sailors on big sailing ships did it like that. One sang and the crew answered while they pulled the ropes.\"",
+   "watch": [
+    {
+     "see": "Moves on the answer.",
+     "means": "Your child may use the answer as the sign to go.",
+     "next": "Let your child call now, faster or slower."
+    },
+    {
+     "see": "Moves all the time.",
+     "means": "Your child is busy with the job.",
+     "next": "Make the answer one short word: \"Hup.\""
+    },
+    {
+     "see": "Sings and forgets the job.",
+     "means": "The song is the better part.",
+     "next": "That is fine. Finish the song, then the job."
+    },
+    {
+     "see": "Moves just after you.",
+     "means": "Your child may be watching you instead of listening.",
+     "next": "Look away, or stand side by side."
+    }
+   ],
+   "safety": "Clear the floor and stay away from stairs. Keep cloth off faces and from around necks. Put no string on the box. Use a box without a heavy lid that can fall."
+  },
+  "echo-or-answer": {
+   "title": "Echo or answer",
+   "materials": "Two toys.",
+   "setup": "Make the toys face each other. You play both, with two different voices.",
+   "say": "Say, \"Listen to how they talk.\" First talk: {t1}. Second talk: {t2}. Ask, \"In which talk was it an echo? How did you hear that?\" Do both again if your child likes. The echo is the talk where the second toy did just the same as the first.",
+   "watch": [
+    {
+     "see": "Finds the echo and says it was the same.",
+     "means": "Your child may hear the difference between an echo and another answer.",
+     "next": "Let your child play the second toy while you guess: echo or not?"
+    },
+    {
+     "see": "Finds it but cannot say why.",
+     "means": "Your child hears it, and words may come later.",
+     "next": "Ask, \"Can you do the echo for me?\""
+    },
+    {
+     "see": "Chooses the other talk.",
+     "means": "Your child may mean that it has the better answer.",
+     "next": "Ask, \"Which one said the same thing back?\""
+    },
+    {
+     "see": "Mixes up which talk was first.",
+     "means": "Two talks are a lot to hold.",
+     "next": "Play only one and ask, \"Same, or something different?\""
+    }
+   ]
+  }
+ }
+}

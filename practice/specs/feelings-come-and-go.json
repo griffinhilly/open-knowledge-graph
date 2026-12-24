@@ -1,0 +1,335 @@
+{
+ "topic": "feelings-come-and-go",
+ "understand": {
+  "what": "feelings change: some pass in minutes, some stay long, some go and come back",
+  "day": "one day can hold many feelings, and that is normal",
+  "no-rush": "nobody has to hurry a feeling away, and it is fine to do something that helps",
+  "no-promise": "an adult cannot promise when a feeling will pass, or that a happy one comes next"
+ },
+ "can": {
+  "day": {
+   "claim": "explain",
+   "does": "follows a toy through a day and gives it more than one feeling"
+  },
+  "back": {
+   "claim": "explain",
+   "does": "accepts that a feeling can come back, with nothing wrong"
+  },
+  "length": {
+   "claim": "explain",
+   "does": "gives a reason why one feeling may stay longer than another"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws a day, own way"
+  },
+  "share": {
+   "claim": "produce",
+   "does": "hears how an adult's feeling changed, tells own if child wants to"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "pip-goes-through-the-day",
+   "can": "day",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "morning": "Pip cannot find a shoe",
+      "midday": "a friend shares a snack with Pip",
+      "evening": "Pip hears an owl outside the window"
+     },
+     {
+      "morning": "Pip wakes up and it has snowed",
+      "midday": "Pip's snowman falls over",
+      "evening": "Pip has a warm bath"
+     },
+     {
+      "morning": "Pip says goodbye at the door",
+      "midday": "Pip builds a very high tower",
+      "evening": "Pip's grown-up comes back"
+     },
+     {
+      "morning": "Pip helps to make pancakes",
+      "midday": "a loud truck goes by, close",
+      "evening": "Pip is too tired to find the right pajamas"
+     }
+    ]
+   },
+   "materials": "a toy as Pip | three cushions or sheets of paper on the floor",
+   "setup": "three spots: morning, midday, evening | walk Pip from one to the next",
+   "ask": "at each spot tell it and ask: how might Pip feel now? | morning: {morning} | midday: {midday} | evening: {evening} | at the end: how many feelings did Pip have today? is that ok? | yes; and the same feeling twice is ok too",
+   "watch": [
+    {
+     "see": "gives Pip different feelings along the way",
+     "means": "sees that feelings change in a day",
+     "next": "ask: what might tomorrow's first feeling be?"
+    },
+    {
+     "see": "gives one feeling for the whole day",
+     "means": "one part may have filled the story",
+     "next": "go back to one spot and tell only that part"
+    },
+    {
+     "see": "gives a feeling you did not expect",
+     "means": "may have a reason",
+     "next": "ask: what makes Pip feel that?"
+    },
+    {
+     "see": "moves Pip and plays",
+     "means": "acting it may be the answer",
+     "next": "tell the day while child plays it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "it-came-back",
+   "can": "back",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "first": "Mo misses Grandma, who went home",
+      "again": "Mo sees Grandma's empty chair at supper"
+     },
+     {
+      "first": "Mo is scared after a bad dream",
+      "again": "it is bedtime again"
+     },
+     {
+      "first": "Mo is sad that a friend moved away",
+      "again": "Mo walks past the friend's old house"
+     },
+     {
+      "first": "Mo is cross that a tower broke",
+      "again": "Mo steps on one of the blocks"
+     }
+    ]
+   },
+   "materials": "a toy as Mo",
+   "setup": "tell it in three parts: {first} | then Mo plays and laughs | then {again}, and the feeling is back",
+   "ask": "ask: what is going on for Mo? | Mo says: I thought it was gone; is something wrong with me? | ask: what would you tell Mo? | answer: nothing is wrong; a feeling can go and come back | ask: what might Mo like now?",
+   "watch": [
+    {
+     "see": "says it can come back, or comforts Mo",
+     "means": "knows a feeling can return",
+     "next": "ask: who could Mo tell?"
+    },
+    {
+     "see": "says Mo was only pretending to be happy",
+     "means": "may think only one feeling is the real one",
+     "next": "say: Mo really laughed, and Mo really feels this now"
+    },
+    {
+     "see": "says Mo should forget it",
+     "means": "may have heard that said",
+     "next": "say: Mo tried, and it came back; we can keep Mo company while it is here"
+    },
+    {
+     "see": "tells about own missing or fear",
+     "means": "it touches something",
+     "next": "listen; leave Mo"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "choose another story if child has just lost someone or something like this | stop when child wants"
+  },
+  {
+   "id": "short-or-long",
+   "can": "length",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "small": "dropped a cracker and is upset",
+      "big": "has moved to a new home and misses the old one",
+      "likely": "the cracker for a short time, the old home for longer"
+     },
+     {
+      "small": "got a fright when a door banged",
+      "big": "is scared of thunder, and the storm goes on all evening",
+      "likely": "the bang for a short time, the storm for longer"
+     },
+     {
+      "small": "is cross because a sock is twisted",
+      "big": "is cross because nobody let Lulu play all morning",
+      "likely": "the sock for a short time, being left out for longer"
+     },
+     {
+      "small": "is glad about a sticker",
+      "big": "is happy that a best friend is staying all week",
+      "likely": "the sticker for a short time, the visit for longer"
+     }
+    ]
+   },
+   "materials": "two toys, Pip and Lulu | a short string or strip of paper and a long one",
+   "setup": "say: Pip {small} | Lulu {big}",
+   "ask": "ask: whose feeling might stay for a short time, whose for a long time? give each a strip | ask why | likely: {likely}; other answers with a reason are fine | say: nobody knows just how long",
+   "watch": [
+    {
+     "see": "gives strips and a reason",
+     "means": "thinks about what lies behind a feeling",
+     "next": "ask: what could keep Lulu company in the long one?"
+    },
+    {
+     "see": "gives both the same",
+     "means": "may be fair",
+     "next": "ask: what makes you think so?"
+    },
+    {
+     "see": "gives the long one to Pip with a reason",
+     "means": "small things can feel very big",
+     "next": "take it: for Pip it is big"
+    },
+    {
+     "see": "plays with the strips",
+     "means": "words long and short for time are hard",
+     "next": "tell the next day: Pip has forgotten it; Lulu is still thinking of it"
+    }
+   ],
+   "safety": "string or strips under 6 inches, not round the neck, put away after"
+  },
+  {
+   "id": "my-day-in-a-line",
+   "can": "draw",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "when": [
+      "before supper",
+      "after a day out",
+      "on a quiet afternoon"
+     ],
+     "line": [
+      "go up, down and round",
+      "be thick, thin or full of zigzags",
+      "change color whenever you like"
+     ]
+    }
+   },
+   "materials": "paper | crayons",
+   "setup": "{when} | adult draws own line beside child's",
+   "ask": "say: let us draw how today went, in one long line | it can {line} | no right way | ask only: do you want to tell me about it?",
+   "watch": [
+    {
+     "see": "draws and tells a bit",
+     "means": "looks back over the day",
+     "next": "say child's words back"
+    },
+    {
+     "see": "draws without telling",
+     "means": "the line is enough",
+     "next": "say what you see: here it jumps"
+    },
+    {
+     "see": "draws something else",
+     "means": "fine",
+     "next": "ask nothing; enjoy it"
+    },
+    {
+     "see": "does not want to",
+     "means": "not today",
+     "next": "draw yours and leave the paper out"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "washable crayons, away from the mouth | crayon bits and marker caps: choking risk under 3 or if child mouths things | do not explain to child what the line means | keep no chart of it"
+  },
+  {
+   "id": "mine-changed-too",
+   "can": "share",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "time": [
+      "at bedtime",
+      "on the way home",
+      "over a snack"
+     ],
+     "mine": [
+      "I was grumpy this morning, and after my walk I felt lighter",
+      "I was looking forward to today, and then I got a bit nervous",
+      "I was sad about something, then I forgot it, and now I think of it again"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "close together {time}",
+   "ask": "adult tells a small true change from today, such as: {mine} | then: did yours change today? | any answer or none | no cheering up, no: see, it always passes",
+   "watch": [
+    {
+     "see": "tells a change of own",
+     "means": "wants to share it",
+     "next": "listen; say it back"
+    },
+    {
+     "see": "says own feeling is still there",
+     "means": "it may well be",
+     "next": "say: it is still here; I will keep you company"
+    },
+    {
+     "see": "says nothing",
+     "means": "listening is enough",
+     "next": "tell one again another day"
+    },
+    {
+     "see": "seems sad, worried or angry most days, or it does not lift",
+     "means": "worth a word with someone who knows children's health",
+     "next": "talk to child's doctor"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "a talk, not a test | no score | stop when child wants"
+  }
+ ],
+ "left_out": {
+  "feelings chart by the hour": "can turn into a test or a record; the drawing does it without",
+  "a sad feeling that eases with comfort": "feeling-sad has it",
+  "excited before, calm after": "feeling-excited has it",
+  "how long a feeling should last": "nobody can say, and a number could make a child feel wrong",
+  "any screen task": "a child's own feelings have no key"
+ }
+}

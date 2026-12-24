@@ -1,0 +1,96 @@
+{
+ "title": "Backups: keeping a second copy",
+ "intro": "Your child is learning that a backup is a second copy, kept so that a lost or spoiled file can come back. A copy in the same place can be lost together with the first one.",
+ "errors": {
+  "same-place-counts": {"means": "Your child may think that two files are two chances, even if both broke with the laptop.", "next": "Ask, \"Where is it, if this laptop is at the bottom of a lake?\""},
+  "overlooks-the-other-place": {"means": "Your child may not see the other place in the sentence.", "next": "Read it again together and ask which other place is named."},
+  "a-match-is-a-backup": {"means": "Your child may trust a folder that mirrors, or a drive that is always joined. It does look like a second copy.", "next": "Ask, \"If I erase it here, what happens there?\""},
+  "copy-grows-by-itself": {"means": "Your child may see a copy as tied to the first file, so that it takes in later work.", "next": "Copy a line on paper, change the first line and look at both."},
+  "trusts-the-message": {"means": "Your child may believe the word \"finished\", since messages sound sure.", "next": "Ask, \"What would show it, and not only say it?\""},
+  "gives-up-early": {"means": "Your child may think that nothing can be done. Losing work feels final.", "next": "Ask, \"Is there an older copy anywhere?\""},
+  "another-guess": {"means": "This may be a guess.", "next": "Ask, \"How would that bring the file back?\""}
+ },
+ "lines": {
+  "there": "The laptop is broken for good. Can you still get it? Tap one. Then tap the check mark.",
+  "there.yes": "It is also kept somewhere else, not only on this laptop.",
+  "there.no": "Everything that is left of it was on the laptop.",
+  "there.sign": "This only points to the file. It does not hold what is in it.",
+  "there.moved": "Moved means it left the old place. Nothing stayed there.",
+  "there.gone": "The other copy has been erased, so it cannot help any more.",
+  "there.never": "It was never saved, so there was no file to copy.",
+  "copy.mirror": "What happens to the photo online? Tap one. Then tap the check mark.",
+  "copy.mirror.why": "A mirror repeats what you do, mistakes too. Many services keep it in an online bin for some weeks. So tell a grown-up soon.",
+  "copy.sunday": "What is on the drive? Tap one. Then tap the check mark.",
+  "copy.sunday.why": "A copy is as new as the day it was made.",
+  "copy.bus": "What is lost? Tap one. Then tap the check mark.",
+  "copy.bus.why": "Both were in one place. One copy should live somewhere else.",
+  "copy.test": "How do you find out whether the copy works? Tap one. Then tap the check mark.",
+  "copy.test.why": "Opening a file from the copy shows it. A message only says it.",
+  "copy.first": "Which folder do you copy first? Tap one. Then tap the check mark.",
+  "copy.first.why": "Nobody can give you these photos again. The others can be fetched again.",
+  "copy.forget": "What helps most? Tap one. Then tap the check mark.",
+  "copy.forget.why": "A program does not forget. Still, look now and then whether it works.",
+  "copy.locked": "Which copy is still good? Tap one. Then tap the check mark.",
+  "copy.locked.why": "The program cannot reach what is not joined to the computer.",
+  "copy.twins": "Where is the film now? Tap one. Then tap the check mark.",
+  "copy.twins.why": "The second drive helps when one drive breaks. It does not help against a mistake.",
+  "copy.half": "What do you do? Tap one. Then tap the check mark.",
+  "copy.half.why": "An older copy still holds what you erased today.",
+  "copy.sick": "What is the best next step? Tap one. Then tap the check mark.",
+  "copy.sick.why": "A drive with errors may stop for good. What can still be read should be copied first."
+ },
+ "words": {
+  "Photos moved from the laptop to the computer of Grandma": "Photos moved from the laptop to Grandma's computer"
+ },
+ "tasks": {
+  "the-laptop-is-broken": {"title": "The laptop is broken", "about": "This checks whether your child can tell which files are also kept in another place."},
+  "what-can-the-copy-do": {"title": "What can the copy do?", "about": "This checks whether your child can say what a copy saves and what to do next."},
+  "three-copies-against-bad-luck": {
+   "title": "Copies against bad luck",
+   "materials": "Four sheets of paper, a pencil and small slips for the names of places.",
+   "setup": "Your child draws a small picture on one sheet: that is the file. They copy it twice by hand, quickly. With slips such as desk, bag, shelf, home of a friend or online, they put each sheet where it should live.",
+   "say": "Say, \"{luck}.\" Your child turns over every lost sheet; nothing is really spoiled. What must be so: {view}. Ask, \"Is one good copy left?\" If not, your child moves one sheet and you try again. Ask, \"What is the smallest number of copies that would do? Where must they be?\" Then your child thinks up bad luck for your plan.",
+   "values": {
+    "the bag with the laptop is left on a train": "The bag with the laptop is left on a train",
+    "water runs over the desk": "Water runs over the desk",
+    "you scribble over the drawing by mistake, and one copy is a mirror that does the same": "You scribble over the drawing by mistake, and one copy is a mirror that does the same",
+    "nobody can get into the home for a week": "Nobody can get into the home for a week"
+   },
+   "watch": [
+    {"see": "Puts all sheets close together.", "means": "Your child may think that the number alone protects.", "next": "Play the bad luck once and ask, \"What would you move?\""},
+    {"see": "Makes ten copies.", "means": "More feels safer.", "next": "Ask, \"Which two places would already be enough here?\""},
+    {"see": "Puts one sheet with a friend or online.", "means": "Your child may see that place matters.", "next": "Ask, \"Who may look at it there?\""},
+    {"see": "Says that such things never happen.", "means": "Your child may not have lost anything yet.", "next": "Ask, \"What was lost or broken in this family last year?\""}
+   ],
+   "safety": "Use only paper in this game, with no water and no real devices."
+  },
+  "bring-the-old-one-back": {
+   "title": "Bring the old one back",
+   "materials": "You need {way}. Also a practice file or a sheet with one line, nothing that matters.",
+   "setup": "With a device, a grown-up sits beside your child and has agreed to its use. The file or sheet holds one line, such as \"The owl is in the tree.\" Make the copy: {copy}.",
+   "say": "Your child changes the first one to \"The owl is in the soup\" and, on a device, saves it. Ask, \"What will the copy say?\" Then {back}. Read it aloud. Ask, \"Which day does the copy show? When is it time for a new copy?\"",
+   "watch": [
+    {"see": "Bets that the copy has changed too.", "means": "Your child may think that the two are tied together.", "next": "Open both side by side."},
+    {"see": "Opens the first one by mistake.", "means": "They have the same name.", "next": "Ask, \"Where are you now?\" Read the folder."},
+    {"see": "Says, \"Now I must copy again.\"", "means": "Your child may see that a copy gets old.", "next": "Ask, \"How often, for homework? For photos?\""},
+    {"see": "Wants to try it with real photos.", "means": "Your child is interested.", "next": "Do that together with the owner, and keep the first ones where they are."}
+   ],
+   "safety": "Use practice files only. The owner of the device decides what is copied and where. A USB drive that you found somewhere is never plugged in: give it to a grown-up."
+  },
+  "is-that-enough": {
+   "title": "Is that enough?",
+   "materials": "Nothing.",
+   "setup": "You play somebody who says, \"{says}\"",
+   "say": "Ask, \"What is good about this? What could still go wrong?\" One view: {view}. Play on and ask, \"Why?\" Then ask for one small tip that could be done today.",
+   "watch": [
+    {"see": "Says at once, \"Wrong.\"", "means": "Your child may expect a mistake each time.", "next": "Ask, \"What does this copy protect against?\""},
+    {"see": "Names one kind of bad luck that gets through.", "means": "Your child may be testing a plan by trying to break it.", "next": "Ask, \"And what would stop that one?\""},
+    {"see": "Finds something wrong with the good plan too.", "means": "No plan is perfect.", "next": "Ask, \"Is it good enough for photos? Why?\""}
+   ],
+   "values": {
+    "I have one copy at home and one at the home of my sister, and I opened both last week.": "I have one copy at home and one at my sister's home, and I opened both last week."
+   },
+   "safety": "Use made-up people only. Say no names of real accounts and no sign-in words aloud."
+  }
+ }
+}

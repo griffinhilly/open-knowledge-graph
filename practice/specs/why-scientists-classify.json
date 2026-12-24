@@ -1,0 +1,516 @@
+{
+ "topic": "why-scientists-classify",
+ "understand": {
+  "why": "groups show who is related to whom, let us guess what we have not yet seen, and give one name to one kind",
+  "useful": "there are many ways to sort; body plan and DNA tell more about relatives than color, size or the place where one lives",
+  "nested": "groups lie inside groups: a wolf is a dog-family animal, a mammal and an animal, all at once",
+  "names": "everyday names mix things up: robin is one bird in America and another in Europe; a scientific name is the same everywhere",
+  "change": "groups change when new evidence comes, today above all DNA",
+  "looks": "look-alikes need not be relatives: a dolphin is closer to a cow than to a shark"
+ },
+ "can": {
+  "clue": {
+   "claim": "explain",
+   "does": "judges which clues help to find relatives"
+  },
+  "nest": {
+   "claim": "produce",
+   "does": "orders groups from the widest to the narrowest"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses groups to predict, to compare and to name"
+  },
+  "drawer": {
+   "claim": "explain",
+   "does": "finds out that some ways of sorting let you guess more"
+  },
+  "names": {
+   "claim": "explain",
+   "does": "finds out why everybody needs the same name"
+  }
+ },
+ "errors": {
+  "goes-by-looks-or-place": {
+   "looks": "trusts color, size, place or use",
+   "suggests": "may sort by what is seen first",
+   "next": "ask: a whale and a tuna both live in the sea. who breathes air?"
+  },
+  "misses-a-good-clue": {
+   "looks": "thinks a body clue tells little",
+   "suggests": "may not know what this clue is good for",
+   "next": "ask: how many animals do you know that have it? are they alike in other ways too?"
+  },
+  "predicts-too-much": {
+   "looks": "guesses things that the group does not tell",
+   "suggests": "may take one mammal as the picture of all",
+   "next": "ask: do all mammals live on land? what about a whale?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the question the other way round, or started from the end",
+   "next": "ask: which one is at the very start?"
+  },
+  "swaps-two-steps": {
+   "looks": "has one or two steps out of place",
+   "suggests": "may know the start and the end but not the middle",
+   "next": "ask: could this step happen if that one had not happened yet?"
+  },
+  "thinks-groups-never-change": {
+   "looks": "thinks a change in the groups means somebody lied or the animal changed",
+   "suggests": "may think of science as a finished list",
+   "next": "ask: what if somebody finds a new clue tomorrow?"
+  },
+  "thinks-one-group-only": {
+   "looks": "thinks an animal belongs in one group only",
+   "suggests": "may think of groups as boxes side by side",
+   "next": "say: you live in a street, a town and a country at once"
+  },
+  "trusts-everyday-names": {
+   "looks": "thinks the same everyday name means the same animal",
+   "suggests": "may not know that names differ by place",
+   "next": "ask: what does football mean here, and what in England?"
+  }
+ },
+ "lines": {
+  "kin-clue": "you found an animal that nobody knows. does this clue help much to find its relatives?",
+  "kin-clue.good": "this belongs to the plan of the body, and relatives share it",
+  "kin-clue.weak": "animals that are not related at all can share this",
+  "wolf-groups": "from the widest group to the narrowest. put these in order",
+  "wolf-groups.why": "each group lies inside the one before: all wolves are mammals, but not all mammals are wolves",
+  "apple-groups": "from the widest group to the narrowest. put these in order",
+  "apple-groups.why": "each group lies inside the one before: every apple tree is a flowering plant, but not the other way round",
+  "group-why.new-mammal": "what can you predict?",
+  "group-why.new-mammal.why": "all known mammals have a backbone; food and home differ from kind to kind",
+  "group-why.dolphin": "who is its closer relative?",
+  "group-why.dolphin.why": "milk, lungs and bones tell more than shape and place; the DNA says the same",
+  "group-why.bat": "who is its closer relative?",
+  "group-why.bat.why": "fur, milk and finger bones make it a mammal",
+  "group-why.robin": "what would help?",
+  "group-why.robin.why": "the same word is used for two birds; each has its own scientific name, the same in every language",
+  "group-why.both-names": "who is right?",
+  "group-why.both-names.why": "mammals are a group inside the animals",
+  "group-why.mushroom": "why did that change?",
+  "group-why.mushroom.why": "mushrooms make no food from light, and their DNA is closer to that of animals",
+  "group-why.crocodile": "who is the closest living relative of the crocodile here?",
+  "group-why.crocodile.why": "birds and crocodiles share older relatives that lizards do not share; looks can fool us",
+  "group-why.first-word": "what does the same first word tell you?",
+  "group-why.first-word.why": "the first word names the narrow group, the second the kind within it",
+  "group-why.pill-bug": "who is its closer relative?",
+  "group-why.pill-bug.why": "legs, shell and gills show that it belongs with the crabs and shrimps",
+  "kin-clue.dna": "DNA is passed on from parents to young; close relatives have DNA that is much alike"
+ },
+ "tasks": [
+  {
+   "id": "does-this-clue-help",
+   "can": "clue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "kin-clue",
+    "groups": {
+     "good": "helps a lot",
+     "weak": "tells little"
+    },
+    "items": [
+     {
+      "t": "It has a backbone.",
+      "g": "good",
+      "e": {
+       "weak": "misses-a-good-clue"
+      }
+     },
+     {
+      "t": "It has feathers.",
+      "g": "good",
+      "e": {
+       "weak": "misses-a-good-clue"
+      }
+     },
+     {
+      "t": "It feeds its young with milk.",
+      "g": "good",
+      "e": {
+       "weak": "misses-a-good-clue"
+      }
+     },
+     {
+      "t": "It has six legs and three body parts.",
+      "g": "good",
+      "e": {
+       "weak": "misses-a-good-clue"
+      }
+     },
+     {
+      "t": "Its DNA is very much like a cat's.",
+      "g": "good",
+      "e": {
+       "weak": "misses-a-good-clue"
+      },
+      "w": "dna"
+     },
+     {
+      "t": "The bones in its wing are like those in your hand.",
+      "g": "good",
+      "e": {
+       "weak": "misses-a-good-clue"
+      }
+     },
+     {
+      "t": "It has eight legs and no feelers.",
+      "g": "good",
+      "e": {
+       "weak": "misses-a-good-clue"
+      }
+     },
+     {
+      "t": "It is brown.",
+      "g": "weak",
+      "e": {
+       "good": "goes-by-looks-or-place"
+      }
+     },
+     {
+      "t": "It lives in the sea.",
+      "g": "weak",
+      "e": {
+       "good": "goes-by-looks-or-place"
+      }
+     },
+     {
+      "t": "It is as big as a cow.",
+      "g": "weak",
+      "e": {
+       "good": "goes-by-looks-or-place"
+      }
+     },
+     {
+      "t": "It is awake at night.",
+      "g": "weak",
+      "e": {
+       "good": "goes-by-looks-or-place"
+      }
+     },
+     {
+      "t": "People like to keep it as a pet.",
+      "g": "weak",
+      "e": {
+       "good": "goes-by-looks-or-place"
+      }
+     },
+     {
+      "t": "It can fly.",
+      "g": "weak",
+      "e": {
+       "good": "goes-by-looks-or-place"
+      }
+     },
+     {
+      "t": "It eats fish.",
+      "g": "weak",
+      "e": {
+       "good": "goes-by-looks-or-place"
+      }
+     },
+     {
+      "t": "It has hair on its body.",
+      "g": "good",
+      "e": {
+       "weak": "misses-a-good-clue"
+      }
+     },
+     {
+      "t": "It has a beak and lays eggs with hard shells.",
+      "g": "good",
+      "e": {
+       "weak": "misses-a-good-clue"
+      }
+     },
+     {
+      "t": "It has jointed legs and a hard outer skin.",
+      "g": "good",
+      "e": {
+       "weak": "misses-a-good-clue"
+      }
+     },
+     {
+      "t": "It runs very fast.",
+      "g": "weak",
+      "e": {
+       "good": "goes-by-looks-or-place"
+      }
+     },
+     {
+      "t": "It lives in a cave.",
+      "g": "weak",
+      "e": {
+       "good": "goes-by-looks-or-place"
+      }
+     },
+     {
+      "t": "It eats leaves.",
+      "g": "weak",
+      "e": {
+       "good": "goes-by-looks-or-place"
+      }
+     }
+    ]
+   },
+   "items": 12
+  },
+  {
+   "id": "groups-in-groups",
+   "can": "nest",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "wolf-groups",
+      "steps": [
+       "all living things",
+       "all animals",
+       "animals with a backbone",
+       "mammals",
+       "the dog family",
+       "gray wolves"
+      ]
+     },
+     {
+      "id": "apple-groups",
+      "steps": [
+       "all living things",
+       "all plants",
+       "flowering plants",
+       "the rose family",
+       "apple trees"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "use-the-groups",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "group-why",
+    "items": [
+     {
+      "id": "new-mammal",
+      "a": "It has a backbone.",
+      "no": {
+       "It eats grass and sleeps at night.": "predicts-too-much",
+       "It lives on land.": "predicts-too-much"
+      },
+      "show": "Somebody finds a new animal. It has hair and feeds its young with milk. Nobody has seen its bones."
+     },
+     {
+      "id": "dolphin",
+      "a": "A cow",
+      "no": {
+       "A great white shark": "goes-by-looks-or-place",
+       "A tuna": "goes-by-looks-or-place"
+      },
+      "show": "A dolphin has fins and lives in the sea. It breathes air and drinks milk when it is young."
+     },
+     {
+      "id": "bat",
+      "a": "A horse",
+      "no": {
+       "An owl, which also flies at night": "goes-by-looks-or-place",
+       "A moth": "goes-by-looks-or-place"
+      },
+      "show": "A bat flies at night and has fur. Its wings are made of skin over long finger bones."
+     },
+     {
+      "id": "robin",
+      "a": "The scientific name",
+      "no": {
+       "Writing robin with a capital letter": "trusts-everyday-names",
+       "A better camera": "trusts-everyday-names"
+      },
+      "show": "Ann in England and Joe in Ohio both write about a robin. Their photos show two different birds."
+     },
+     {
+      "id": "both-names",
+      "a": "Both of them are.",
+      "no": {
+       "Only the first, since it cannot be two things": "thinks-one-group-only",
+       "Only the second": "thinks-one-group-only"
+      },
+      "show": "One child says a dog is an animal. Another says a dog is a mammal."
+     },
+     {
+      "id": "mushroom",
+      "a": "New evidence was found.",
+      "no": {
+       "The mushrooms turned into something else.": "thinks-groups-never-change",
+       "Somebody lied.": "thinks-groups-never-change"
+      },
+      "show": "Mushrooms used to be counted as plants. Now they have a group of their own, nearer to animals."
+     },
+     {
+      "id": "crocodile",
+      "a": "The chicken",
+      "no": {
+       "The lizard, since both have scales": "goes-by-looks-or-place",
+       "The two are equal": "goes-by-looks-or-place"
+      },
+      "show": "A crocodile, a lizard, a chicken. Scientists compared bones and DNA."
+     },
+     {
+      "id": "first-word",
+      "a": "They are close relatives.",
+      "no": {
+       "They are the same animal, seen in two places.": "trusts-everyday-names",
+       "They bark alike.": "goes-by-looks-or-place"
+      },
+      "show": "The gray wolf is Canis lupus. The coyote is Canis latrans."
+     },
+     {
+      "id": "pill-bug",
+      "a": "A crab from the sea",
+      "no": {
+       "An ant that lives under the very same stone": "goes-by-looks-or-place",
+       "A worm": "goes-by-looks-or-place"
+      },
+      "show": "A pill bug lives under a stone. It has fourteen legs and breathes with a kind of gills."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "the-unseen-thing",
+   "can": "drawer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "stuff": "about fifteen things from the kitchen: spoons, lids, cloths, brushes, cups",
+      "use": "by what they are for",
+      "new": "a whisk, or another tool that was not there before"
+     },
+     {
+      "stuff": "about fifteen pieces of clothing",
+      "use": "by where on the body they go",
+      "new": "a scarf, or another piece that was not there before"
+     },
+     {
+      "stuff": "about fifteen toys or games",
+      "use": "by how one plays with them",
+      "new": "one more toy that was not there before"
+     }
+    ]
+   },
+   "materials": "{stuff} | one extra thing, hidden: {new}",
+   "setup": "lay the things on the floor in one heap | nothing sharp or breakable among them",
+   "ask": "say: sort these by color | then mix them and say: now sort them in a way that would help a stranger to find things | one useful way: {use} | now bring out the new thing | ask: where does it go in each way of sorting? | then: say I only tell you its group. in which way of sorting could you guess more about it? | answer: color tells you nearly nothing else; a useful group lets you guess what it is for | ask: which would be the color way for animals, and which the useful way? | by body plan and relatives",
+   "watch": [
+    {
+     "see": "says a good group lets you guess more",
+     "means": "may have the main idea",
+     "next": "ask: I have an animal with feathers behind my back. what else do you know about it? | eggs, beak, two legs"
+    },
+    {
+     "see": "says all ways are equally good",
+     "means": "all are allowed; not all are equally useful",
+     "next": "ask: which one helps when it is dark and you need a cup?"
+    },
+    {
+     "see": "argues about where one thing goes",
+     "means": "just what scientists do",
+     "next": "say: write down your rule, then try it"
+    },
+    {
+     "see": "makes one group for each thing",
+     "means": "sees every difference",
+     "next": "ask: which two are most alike?"
+    }
+   ],
+   "safety": "no knives, glass or cleaning products in the heap | small things: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "one-name-for-one-thing",
+   "can": "names",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "word": "robin",
+      "means": "in North America a large thrush with an orange breast; in Europe a small round bird with an orange-red face",
+      "pic": "a bird with a red breast"
+     },
+     {
+      "word": "daddy longlegs",
+      "means": "for some people a long-legged fly (crane fly), for others a harvestman, for others a thin cellar spider",
+      "pic": "a bug with long thin legs"
+     },
+     {
+      "word": "buffalo",
+      "means": "in North America often the bison; in Africa and Asia other large cattle",
+      "pic": "a large animal with horns"
+     }
+    ]
+   },
+   "materials": "paper and pencils for two",
+   "setup": "sit back to back | each draws {pic} and gives it an invented name; do not say the name yet",
+   "ask": "say: you call yours by your name, I call mine by mine. now tell me about yours, only with its name | ask: do I know what you drew? do we need two names, or one? | then tell: people have the same trouble with the word {word}: {means} | ask: what could people around the world do, so that nobody mixes them up? | answer: give each kind one scientific name with two words, the same in all languages",
+   "watch": [
+    {
+     "see": "says that everybody must use the same name",
+     "means": "sees what the names are for",
+     "next": "ask: who would need that most? | doctors, farmers, people who protect animals"
+    },
+    {
+     "see": "says: just add a picture",
+     "means": "good, and scientists do that too",
+     "next": "ask: and on the phone?"
+    },
+    {
+     "see": "finds one of your family's own words for a thing",
+     "means": "a lovely example",
+     "next": "ask: would a guest know it?"
+    },
+    {
+     "see": "says the Latin name is the real name",
+     "means": "people think so; it is an agreement",
+     "next": "say: the animal has no name for itself; people agreed on one"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "sorting animals into fish, bird, mammal": "covered by animal-groups",
+  "learning Latin names by heart": "not the point",
+  "kingdoms": "a later topic; experts count them in different ways"
+ },
+ "sources": [
+  "https://beyondpenguins.ehe.osu.edu/?p=1936",
+  "https://eprints.kingston.ac.uk/id/eprint/27578/1/Allen-M-27578.docx (summary only)",
+  "https://www.catalogueoflife.org/2025/07/09/annual-release (summary only)"
+ ]
+}

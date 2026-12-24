@@ -21,48 +21,60 @@ status: draft
 # Maps and Directions Basics
 
 ## Core Idea
-A map is a drawing that shows what a place looks like from above, as if you were a bird looking down. Maps use symbols to represent real things like roads, buildings, and rivers. Cardinal directions — north, south, east, and west — help us describe where things are. Learning to read maps helps you find your way and understand the world around you.
+A map is drawn as if seen from straight above. It is simplified: it keeps what is needed, and the key says what the signs mean. North, south, east and west stay where they are when you turn, while left and right turn with you. Most maps have north at the top because people agreed on it, so look for the arrow. Turn the map until it lies like the place.
 
 ## How It's Best Learned
-Draw a simple map of the classroom from a bird's-eye view. Practice using cardinal directions by labeling the classroom walls. Go on a scavenger hunt using a simple hand-drawn map of the school. Read a map legend together and decode what different symbols mean. Use "near" and "far" to describe distances between places on a map.
+1. Put a cup on the floor and look straight down: you see a ring with a handle. Draw a table, a chair and a bed like that.
+2. Draw a map of a room: walls, door and window, then large things. Make a key.
+3. Somebody hides a thing and marks it with an X. Hold the map so that it lies like the room, and find it.
+4. Now get the map upside down. Put your finger on the door, point to the real door and turn the map.
+5. Find north with a grown-up's compass. Put N on that wall, then E, S and W, clockwise.
+6. Turn around. What is at your right hand now? Where is north?
+7. Turn with your body: face north, turn right, and you face east.
+
+If you are stuck, stand up and do the turn with your body.
+
+Walk a new way only with your grown-up, map or no map. Never look at the sun. Look at which side of the sky is bright in the morning: that is roughly east. A map with your address is not for posting, and not for people you do not know.
 
 ## Common Misconceptions
-- Children may think maps show how things look from the side, not from above.
-- Some children confuse left/right with east/west, not understanding that cardinal directions stay the same regardless of which way you face.
-- Children may think maps are always perfectly accurate pictures of a place rather than simplified representations.
+- You may think a house on a map shows its door. (From above you see the roof.)
+- You may think north is in front of you. (It stays where it is when you turn.)
+- You may think north is up. (It is at the top of most maps because people agreed on it. Lay the map flat and it points across the floor.)
+- You may think all maps have north at the top. (Some older maps had east or south there. Look for the arrow.)
+- You may think you must not turn a map. (Good map readers do it all the time.)
+- You may think a red square means a red building. (The key says what a sign means.)
+- You may think a map is always right. (It shows the place as it was when the map was made.)
 
 ## Questions
 
 ```yaml
-- question: "What is a map?"
+- question: "How does a map show a table?"
   type: multiple-choice
   options:
-    - "A photograph of a city"
-    - "A drawing that shows what a place looks like from above"
-    - "A list of directions"
-    - "A picture of people in a town"
-  answer: 1
-  explanation: "A map is a drawing that shows a place from above, as if a bird were looking straight down. It uses symbols like lines for roads and squares for buildings to represent real things in a simplified way."
+    - "A rectangle with no legs"
+    - "A line with four legs"
+    - "A table with a cloth hanging down"
+  answer: 0
+  explanation: "A map looks straight down. From above the top hides the legs."
 
 - question: "North, south, east, and west are called cardinal directions."
   type: true-false
   answer: true
   explanation: "The four cardinal directions are north, south, east, and west. They help us describe where things are located. On most maps, north is at the top, south is at the bottom, west is on the left, and east is on the right."
 
-- question: "Why are maps useful? Give an example of when you might use one."
+- question: "Your map lies the wrong way round. What do you do, and why does it help?"
   type: short-answer
-  answer: "Maps are useful because they help you find where things are and how to get from one place to another. You might use a map to find your way to a friend's house, to see where different countries are in the world, or to navigate a hiking trail."
-  explanation: "A good answer explains that maps help people understand where things are and how to get places. Any real-world example of using a map to find something or navigate somewhere shows understanding."
+  answer: "I turn the map until the door on the map points to the real door. Then left on the map is left in the room."
+  explanation: "A good answer finds one thing on the map and in the place and turns the map until they fit."
 
-- question: "On most maps, which direction is at the top?"
+- question: "You face north and turn right by a quarter. Where do you look?"
   type: multiple-choice
   options:
-    - "South"
-    - "East"
     - "West"
+    - "East"
     - "North"
-  answer: 3
-  explanation: "On most maps, north is at the top. This is a convention — a shared agreement — that mapmakers follow so everyone reads maps the same way. South is at the bottom, west is on the left, and east is on the right."
+  answer: 1
+  explanation: "Facing north, east is at your right hand. North stays where it was."
 
 - question: "If you turn around to face a different direction, north moves too."
   type: true-false
@@ -72,10 +84,18 @@ Draw a simple map of the classroom from a bird's-eye view. Practice using cardin
 
 ## Explainer
 
-Imagine you could fly straight up like a bird and look down at your school. You would see the roof of the building, the playground, the parking lot, and the streets around it — all from above. That bird's-eye view is exactly what a **map** shows. A map is a drawing of a place seen from above, and it uses special **symbols** (small pictures or shapes) to stand for real things like roads, buildings, parks, and rivers.
+Imagine you are a fly on the ceiling. What does the table look like? It is a rectangle without legs. A tree is a round blot, a car is a roof with two mirrors, and a person is a head and two shoulders. From the side you see legs, wheels, doors and faces. A **map** is drawn from above.
 
-Most maps include a **legend** (sometimes called a key) that tells you what each symbol means. A small blue line might mean a river. A little tree shape might mean a park. A thick gray line might mean a highway. Once you know how to read the legend, you can understand any map.
+Signs on a map stand for things, and the **key** tells you what they mean. A red square can mean school, though the school is yellow.
 
-Maps also use **cardinal directions** to help you describe where things are. The four cardinal directions are **north**, **south**, **east**, and **west**. On most maps, north points toward the top of the page. South is at the bottom, west is on the left, and east is on the right. You can remember this with the phrase "**N**ever **E**at **S**oggy **W**affles" — starting at the top and going clockwise: North, East, South, West. Cardinal directions are very helpful because they never change. North is always north, no matter which way your body is facing.
+There are four directions. Going clockwise they are **north, east, south and west**. With north at the top, W is on the left and E on the right, as in WE.
 
-When looking at a map, you can also talk about things being **near** (close together) or **far** (a long way apart). Your school might be near your house but far from the ocean. A good map helps you see these distances and plan how to get from one place to another. Maps are powerful tools — they shrink the whole world down to a size you can hold in your hands.
+Face north. East is at your right hand, west is at your left and south is behind you. Turn right from north and you face east. Turn right again and you face south. A right turn and then a left turn bring you back. North does not turn with you: a sign on the north wall stays there.
+
+From here to there: if the school is north of the park, the park is south of the school. Put your finger on the place after the word "from."
+
+Turn the map until it fits. Then left on the map is left in the street.
+
+North at the top is an agreement. There are maps with south at the top, so the arrow decides.
+
+Maps get old, too. A bridge on a map from 1998 may be gone.

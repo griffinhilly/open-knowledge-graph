@@ -1,0 +1,386 @@
+{
+ "topic": "counting-to-10",
+ "understand": {
+  "order": "one to ten, always the same order; it can also be said backward",
+  "one-more": "each number is one more than the one before",
+  "keeps": "a count tells how many, and can show whether something is missing",
+  "any-things": "seven is seven, whether the things are big or small"
+ },
+ "can": {
+  "words": {
+   "claim": "produce",
+   "does": "says the next word when speakers take turns"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses a count to find out whether something is missing"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "compares two sets by counting, not by size"
+  },
+  "next": {
+   "claim": "explain",
+   "does": "tells how many the next row will have"
+  },
+  "back": {
+   "claim": "produce",
+   "does": "counts back to zero"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "puts out five to ten things from a bigger pile"
+  }
+ },
+ "errors": {
+  "gave-all": {
+   "looks": "puts out the whole pile",
+   "suggests": "may not stop at the number yet",
+   "next": "count aloud together, stop at the number"
+  },
+  "off-by-one": {
+   "looks": "one too many or one too few",
+   "suggests": "may have lost track while counting",
+   "next": "count the finished set again, move each one aside"
+  },
+  "gave-a-handful": {
+   "looks": "puts out an amount far from the number",
+   "suggests": "this number may not be exact for your child yet",
+   "next": "go down to three or four, then one more at a time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "your-word-my-word",
+   "can": "words",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "ball": [
+      "a soft ball",
+      "a rolled-up pair of socks"
+     ],
+     "who": [
+      "your child",
+      "the grown-up"
+     ]
+    }
+   },
+   "materials": "{ball}",
+   "setup": "sit on the floor facing each other | send {ball} back and forth",
+   "ask": "say one number each time it goes across: one says one, the other says two, and so on to ten | {who} starts | child has to listen, since adult's words are part of the count",
+   "watch": [
+    {
+     "see": "says the next number each time",
+     "means": "may know the order without a run from one",
+     "next": "change who starts: now your child has the other numbers"
+    },
+    {
+     "see": "says your number again",
+     "means": "may be echoing",
+     "next": "say your number and the start of the next word together"
+    },
+    {
+     "see": "whispers from one each time",
+     "means": "a good way to find it | the list still runs from the start",
+     "next": "slow down, there is time"
+    },
+    {
+     "see": "leaves out a number",
+     "means": "may be one weak spot in the list | see whether it is the same one again",
+     "next": "say the three numbers round that spot together"
+    },
+    {
+     "see": "only wants to roll the ball",
+     "means": "the ball is the fun part",
+     "next": "you say the numbers, your child rolls"
+    }
+   ],
+   "safety": "ball too big to swallow"
+  },
+  {
+   "id": "did-they-all-come-back",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "things": [
+      "blocks",
+      "socks",
+      "spoons"
+     ]
+    },
+    "rows": [
+     {
+      "n": "6",
+      "hid": "1",
+      "left": "5"
+     },
+     {
+      "n": "7",
+      "hid": "1",
+      "left": "6"
+     },
+     {
+      "n": "8",
+      "hid": "2",
+      "left": "6"
+     },
+     {
+      "n": "9",
+      "hid": "1",
+      "left": "8"
+     },
+     {
+      "n": "10",
+      "hid": "2",
+      "left": "8"
+     }
+    ]
+   },
+   "materials": "{n} {things} | a bag | a cloth",
+   "setup": "child counts the {things} into the bag: {n} | walk the bag round the room | while child looks away, adult hides {hid} under the cloth",
+   "ask": "tip the bag out | ask: did they all come back? how can we find out? | then: how many are missing? | answer: {left} came back, {hid} hidden",
+   "watch": [
+    {
+     "see": "counts, says it should be {n}",
+     "means": "may be using the first count to check",
+     "next": "your child hides some, you find out"
+    },
+    {
+     "see": "counts to {left}, does not link it to before",
+     "means": "the count is there | what to do with it is new",
+     "next": "ask: how many went in?"
+    },
+    {
+     "see": "says yes or no without counting",
+     "means": "may be going by the look",
+     "next": "say: let us make sure; count together"
+    },
+    {
+     "see": "looks for the hidden ones",
+     "means": "a good way to solve it",
+     "next": "ask before lifting the cloth: how many are under there?"
+    }
+   ],
+   "safety": "things too big to swallow"
+  },
+  {
+   "id": "big-things-small-things",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "6",
+      "big": "shoes",
+      "b": "6",
+      "small": "spoons",
+      "ans": "the same, 6 of each"
+     },
+     {
+      "a": "5",
+      "big": "shoes",
+      "b": "7",
+      "small": "spoons",
+      "ans": "more spoons: 7 against 5"
+     },
+     {
+      "a": "7",
+      "big": "books",
+      "b": "7",
+      "small": "socks, each rolled up",
+      "ans": "the same, 7 of each"
+     },
+     {
+      "a": "6",
+      "big": "books",
+      "b": "8",
+      "small": "crayons",
+      "ans": "more crayons: 8 against 6"
+     }
+    ]
+   },
+   "materials": "{a} {big} | {b} {small}",
+   "setup": "{big} in one long row | {small} close together in another",
+   "ask": "ask: are there more {big}, more {small}, or the same of each? how can we find out? | answer: {ans}",
+   "watch": [
+    {
+     "see": "counts both, or pairs them up, then tells",
+     "means": "may know that number, not size, decides",
+     "next": "put one more in the short row: and now?"
+    },
+    {
+     "see": "says there are more {big} at once",
+     "means": "may be going by the size or the long row | very common",
+     "next": "put one of the small things on each big one: any left?"
+    },
+    {
+     "see": "counts all of them as one set",
+     "means": "may have heard: how many altogether",
+     "next": "cover one row, count the other, then swap"
+    },
+    {
+     "see": "counts both, then still picks the big ones",
+     "means": "the count is right | the look is strong",
+     "next": "say both numbers again: are they the same, or does one come later when we count?"
+    }
+   ],
+   "safety": "things too big to swallow | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "the-next-row",
+   "can": "next",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "3",
+      "b": "4",
+      "c": "5",
+      "d": "6"
+     },
+     {
+      "a": "4",
+      "b": "5",
+      "c": "6",
+      "d": "7"
+     },
+     {
+      "a": "5",
+      "b": "6",
+      "c": "7",
+      "d": "8"
+     },
+     {
+      "a": "7",
+      "b": "8",
+      "c": "9",
+      "d": "10"
+     }
+    ]
+   },
+   "materials": "paper | dark crayon",
+   "setup": "adult draws three rows of circles, all starting level at the child's left: {a}, then {b} under it, then {c} | child counts each row",
+   "ask": "ask, before anything is drawn: how many will the next row need? how do you know? | then child draws it and counts | answer: {d}",
+   "watch": [
+    {
+     "see": "says {d}, because it is one more",
+     "means": "may see how the numbers grow",
+     "next": "ask: and the row after that?"
+    },
+    {
+     "see": "says {c}",
+     "means": "may be thinking of the last row",
+     "next": "touch the end of each row: what happens every time?"
+    },
+    {
+     "see": "draws one longer, then counts to find out",
+     "means": "the picture shows it | the number comes after",
+     "next": "another day, ask with the rows covered"
+    },
+    {
+     "see": "draws a row with a very different number",
+     "means": "may like a long row",
+     "next": "draw the next one yourself, ask what changed"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "rocket",
+   "can": "back",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "start": "three",
+      "list": "three, two, one, zero"
+     },
+     {
+      "start": "five",
+      "list": "five, four, three, two, one, zero"
+     },
+     {
+      "start": "ten",
+      "list": "ten, nine, eight, seven, six, five, four, three, two, one, zero"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "clear floor, or in the bath or on a walk, sitting or standing still | child is the rocket: crouch, or fold arms like a point",
+   "ask": "count back together from {start} to zero: {list}, blast off! | next time child counts alone",
+   "watch": [
+    {
+     "see": "counts back to zero alone",
+     "means": "may have the order both ways",
+     "next": "start from a bigger number, or stop halfway and ask what comes next"
+    },
+    {
+     "see": "goes forward again after a few",
+     "means": "the forward list is much stronger | usual",
+     "next": "start from three; fold down a finger for each number"
+    },
+    {
+     "see": "leaves out a number",
+     "means": "may need to see it",
+     "next": "put up that many fingers, fold one down for each number"
+    },
+    {
+     "see": "jumps early",
+     "means": "waiting is hard for a rocket",
+     "next": "make the last three numbers a whisper"
+    }
+   ],
+   "safety": "clear floor, non-slip feet | bath: sitting only, stay beside child | on a walk: hold hands near streets, stop away from traffic to talk or play"
+  },
+  {
+   "id": "put-out-five-to-ten",
+   "can": "make",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "giveN",
+   "params": {
+    "min": 5,
+    "max": 10,
+    "things": [
+     "star",
+     "leaf",
+     "cookie"
+    ]
+   },
+   "items": 6
+  }
+ ],
+ "left_out": {
+  "counting on from the middle, a missing word, a toy that slips": "counting-sequence-to-ten",
+  "touching each thing once, rings and messy layouts": "one-to-one-counting-correspondence",
+  "counting out up to five, what the last number means": "counting-to-five",
+  "a screen row of written numbers with a gap": "reading numbers is another skill"
+ }
+}

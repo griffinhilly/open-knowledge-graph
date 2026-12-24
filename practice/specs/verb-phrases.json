@@ -1,0 +1,600 @@
+{
+ "topic": "verb-phrases",
+ "understand": {
+  "what": "a main verb can have helping verbs: has been waiting; will stay",
+  "helpers": "be, have, do; and will, would, can, could, may, might, must, shall, should",
+  "last": "the main verb comes last of them and carries the meaning",
+  "both": "be, have and do can also be the only verb: she has a kite; she has lost her kite",
+  "between": "not, always and the subject can stand in between: should always lock; did Femi call",
+  "say": "helpers tell when, whether it is done or going on, and how sure or how needed it is",
+  "question": "for a question the first helper moves to the front; if there is none, do comes to help; be moves by itself, also as the only verb: he is a singer, is he a singer?"
+ },
+ "can": {
+  "all": {
+   "claim": "recognize",
+   "does": "finds all verbs that work together"
+  },
+  "help": {
+   "claim": "recognize",
+   "does": "tells a helper from an only verb"
+  },
+  "plate": {
+   "claim": "explain",
+   "does": "tells what a helper says about time"
+  },
+  "sure": {
+   "claim": "produce",
+   "does": "chooses a helper for how sure one is"
+  },
+  "ask": {
+   "claim": "transfer",
+   "does": "finds the helper by asking a question"
+  }
+ },
+ "errors": {
+  "main-verb-only": {
+   "looks": "takes only the last verb",
+   "suggests": "has found what is done; the helpers belong to it",
+   "next": "ask: when? is it done? which words tell?"
+  },
+  "helpers-only": {
+   "looks": "takes the helpers without the main verb",
+   "suggests": "may stop at the small words",
+   "next": "ask: has been what?"
+  },
+  "leaves-a-helper-out": {
+   "looks": "leaves the first helper out",
+   "suggests": "it stands farther away or looks small",
+   "next": "read it without that word: does it still work?"
+  },
+  "takes-other-words-in": {
+   "looks": "takes in a word that is not a verb",
+   "suggests": "it stands between the verbs or next to them",
+   "next": "ask of each word: is it a verb?"
+  },
+  "describing-word-as-verb": {
+   "looks": "takes broken in the broken chair for the verb",
+   "suggests": "it comes from a verb; here it tells which chair",
+   "next": "ask: what happened to the chair in this sentence?"
+  },
+  "always-a-helper": {
+   "looks": "calls has in she has a kite a helper",
+   "suggests": "may know has from a list of helpers",
+   "next": "ask: which verb does it help?"
+  },
+  "never-a-helper": {
+   "looks": "calls has in has lost an only verb",
+   "suggests": "may not have seen the second verb",
+   "next": "read on: is there another verb?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be guessing, or may go by the word alone",
+   "next": "read the whole sentence aloud and ask what the word does there"
+  }
+ },
+ "tasks": [
+  {
+   "id": "all-the-verbs",
+   "can": "all",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "all",
+    "items": [
+     {
+      "id": "wait",
+      "show": "Nadia has been waiting for an hour.",
+      "a": "has been waiting",
+      "no": {
+       "waiting": "main-verb-only",
+       "been waiting for an hour": "leaves-a-helper-out"
+      }
+     },
+     {
+      "id": "stay",
+      "show": "The soup will not stay hot.",
+      "a": "will stay",
+      "no": {
+       "will not": "helpers-only",
+       "stay hot": "leaves-a-helper-out"
+      }
+     },
+     {
+      "id": "call",
+      "show": "Did Femi call you?",
+      "a": "did call",
+      "no": {
+       "did Femi": "helpers-only",
+       "call": "main-verb-only"
+      }
+     },
+     {
+      "id": "lock",
+      "show": "You should always lock the gate.",
+      "a": "should lock",
+      "no": {
+       "should always": "helpers-only",
+       "lock": "main-verb-only"
+      }
+     },
+     {
+      "id": "fell",
+      "show": "The broken chair fell.",
+      "a": "fell",
+      "no": {
+       "broken": "describing-word-as-verb",
+       "broken fell": "describing-word-as-verb"
+      }
+     },
+     {
+      "id": "broke",
+      "show": "The chair was broken by a giant.",
+      "a": "was broken",
+      "no": {
+       "broken": "leaves-a-helper-out",
+       "was": "helpers-only"
+      }
+     },
+     {
+      "id": "sleep",
+      "show": "They might have been sleeping.",
+      "a": "might have been sleeping",
+      "no": {
+       "have been sleeping": "leaves-a-helper-out",
+       "might have been": "helpers-only"
+      }
+     },
+     {
+      "id": "lunch",
+      "show": "We are having lunch outside.",
+      "a": "are having",
+      "no": {
+       "having lunch": "takes-other-words-in",
+       "having lunch outside": "takes-other-words-in"
+      }
+     },
+     {
+      "id": "kite",
+      "show": "She has a red kite.",
+      "a": "has",
+      "no": {
+       "has red": "takes-other-words-in",
+       "has a red kite": "takes-other-words-in"
+      }
+     },
+     {
+      "id": "walk",
+      "show": "Can the baby walk yet?",
+      "a": "can walk",
+      "no": {
+       "can the baby": "helpers-only",
+       "walk": "main-verb-only"
+      }
+     },
+     {
+      "id": "eat",
+      "show": "The dogs have already eaten.",
+      "a": "have eaten",
+      "no": {
+       "have already": "helpers-only",
+       "eaten": "main-verb-only"
+      }
+     },
+     {
+      "id": "home",
+      "show": "I do my homework early.",
+      "a": "do",
+      "no": {
+       "do homework": "takes-other-words-in",
+       "do my homework early": "takes-other-words-in"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "helper-or-only-verb",
+   "can": "help",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "help",
+    "groups": {
+     "h": "helps another verb",
+     "o": "is the only verb"
+    },
+    "items": [
+     {
+      "t": "She HAS lost her kite.",
+      "g": "h",
+      "e": {
+       "o": "never-a-helper"
+      }
+     },
+     {
+      "t": "He IS singing.",
+      "g": "h",
+      "e": {
+       "o": "never-a-helper"
+      }
+     },
+     {
+      "t": "They DID not come.",
+      "g": "h",
+      "e": {
+       "o": "never-a-helper"
+      }
+     },
+     {
+      "t": "I HAVE fed the cats.",
+      "g": "h",
+      "e": {
+       "o": "never-a-helper"
+      }
+     },
+     {
+      "t": "We ARE leaving.",
+      "g": "h",
+      "e": {
+       "o": "never-a-helper"
+      }
+     },
+     {
+      "t": "DO you swim?",
+      "g": "h",
+      "e": {
+       "o": "never-a-helper"
+      }
+     },
+     {
+      "t": "It WAS found under the bed.",
+      "g": "h",
+      "e": {
+       "o": "never-a-helper"
+      }
+     },
+     {
+      "t": "She HAD left.",
+      "g": "h",
+      "e": {
+       "o": "never-a-helper"
+      }
+     },
+     {
+      "t": "I DO like rice!",
+      "g": "h",
+      "e": {
+       "o": "never-a-helper"
+      }
+     },
+     {
+      "t": "It IS raining.",
+      "g": "h",
+      "e": {
+       "o": "never-a-helper"
+      }
+     },
+     {
+      "t": "They WERE playing chess.",
+      "g": "h",
+      "e": {
+       "o": "never-a-helper"
+      }
+     },
+     {
+      "t": "She HAS a kite.",
+      "g": "o",
+      "e": {
+       "h": "always-a-helper"
+      }
+     },
+     {
+      "t": "He IS a singer.",
+      "g": "o",
+      "e": {
+       "h": "always-a-helper"
+      }
+     },
+     {
+      "t": "They DID the dishes.",
+      "g": "o",
+      "e": {
+       "h": "always-a-helper"
+      }
+     },
+     {
+      "t": "I HAVE two cats.",
+      "g": "o",
+      "e": {
+       "h": "always-a-helper"
+      }
+     },
+     {
+      "t": "We ARE cold.",
+      "g": "o",
+      "e": {
+       "h": "always-a-helper"
+      }
+     },
+     {
+      "t": "DO your best!",
+      "g": "o",
+      "e": {
+       "h": "always-a-helper"
+      }
+     },
+     {
+      "t": "It WAS under the bed.",
+      "g": "o",
+      "e": {
+       "h": "always-a-helper"
+      }
+     },
+     {
+      "t": "She HAD soup.",
+      "g": "o",
+      "e": {
+       "h": "always-a-helper"
+      }
+     },
+     {
+      "t": "I DO the cooking.",
+      "g": "o",
+      "e": {
+       "h": "always-a-helper"
+      }
+     },
+     {
+      "t": "It IS late.",
+      "g": "o",
+      "e": {
+       "h": "always-a-helper"
+      }
+     },
+     {
+      "t": "They WERE hungry.",
+      "g": "o",
+      "e": {
+       "h": "always-a-helper"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-plate-tells-the-time",
+   "can": "plate",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "the bowl",
+      "a": "Ola will eat the soup.",
+      "b": "Ola is eating the soup.",
+      "c": "Ola has eaten the soup.",
+      "ans": "full; half full, with a spoon in it; empty"
+     },
+     {
+      "thing": "the wall",
+      "a": "They will paint the wall.",
+      "b": "They are painting the wall.",
+      "c": "They have painted the wall.",
+      "ans": "plain; half painted, with a brush; painted all over"
+     },
+     {
+      "thing": "the candle",
+      "a": "It will burn down.",
+      "b": "It is burning down.",
+      "c": "It has burned down.",
+      "ans": "tall, no flame; shorter, with a flame; a small stump"
+     }
+    ]
+   },
+   "materials": "paper and pencils",
+   "setup": "write three lines: {a} | {b} | {c}",
+   "ask": "child draws {thing} for each line: how does it look at that moment? | a fair drawing: {ans} | ask: which small word told you? | then you draw one and child writes the line for it",
+   "watch": [
+    {
+     "see": "draws three different moments and points to the helper",
+     "means": "may see that helpers carry the time",
+     "next": "add: {thing} might be ... what then?"
+    },
+    {
+     "see": "draws the same picture each time",
+     "means": "may look only at the main verb",
+     "next": "cover the main verb: what do is, has and will tell?"
+    },
+    {
+     "see": "mixes up is and has",
+     "means": "they look small and alike",
+     "next": "act it: going on now; done"
+    },
+    {
+     "see": "leaves the helper out when talking: he eating",
+     "means": "some ways of speaking English do that, by a rule of their own",
+     "next": "draw first; then say how school writing puts it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-sure-are-you",
+   "can": "sure",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "scene": "dark clouds are coming",
+      "ex": "It might rain. It will rain. We should go in"
+     },
+     {
+      "scene": "there are wet paw prints on the floor",
+      "ex": "It might be the cat. It must be the cat: nobody else here has paws that big. It cannot be the fish"
+     },
+     {
+      "scene": "a friend wants to ride a bike down a steep hill",
+      "ex": "You can go slowly. You should wear a helmet. You must stop at the road"
+     }
+    ]
+   },
+   "materials": "paper, pencil; six slips",
+   "setup": "write on slips: will, might, can, should, must, cannot | say: {scene}",
+   "ask": "child makes a sentence about it with each slip that fits | then lays them in a row from least sure to most sure, or from free to choose to no choice | ask: which one would you use if you had seen it yourself? | for example: {ex}",
+   "watch": [
+    {
+     "see": "says how two of them differ",
+     "means": "may feel what the helper adds",
+     "next": "look at a weather report: which helpers are there?"
+    },
+    {
+     "see": "puts might and can together",
+     "means": "close: can says it is possible at all, might says perhaps this time",
+     "next": "ask for a sentence with each"
+    },
+    {
+     "see": "says might could or used to could",
+     "means": "said in parts of the American South; school writing takes one of them",
+     "next": "say so; both have a place"
+    },
+    {
+     "see": "lays them in another order than you",
+     "means": "must can mean no choice, or I am nearly sure",
+     "next": "ask what the sentence means"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "make-it-a-question",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Zoe can whistle.",
+      "q": "Can Zoe whistle?",
+      "n": "Zoe cannot whistle",
+      "h": "can"
+     },
+     {
+      "s": "The bus has left.",
+      "q": "Has the bus left?",
+      "n": "The bus has not left",
+      "h": "has"
+     },
+     {
+      "s": "They play chess.",
+      "q": "Do they play chess?",
+      "n": "They do not play chess",
+      "h": "do"
+     },
+     {
+      "s": "He likes soup.",
+      "q": "Does he like soup?",
+      "n": "He does not like soup",
+      "h": "does"
+     },
+     {
+      "s": "The baby was sleeping.",
+      "q": "Was the baby sleeping?",
+      "n": "The baby was not sleeping",
+      "h": "was"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {s}",
+   "ask": "child turns it into a question that one can answer with yes or no, then into a sentence with not | answer: {q} | {n} | ask: which word went to the front? was the word {h} there before, or did it come in to help?",
+   "watch": [
+    {
+     "see": "moves the helper to the front",
+     "means": "may have a test that finds the helper",
+     "next": "try: She has a kite; people do it in two ways"
+    },
+    {
+     "see": "puts do in front and changes the verb back",
+     "means": "does what speakers of English do without thinking",
+     "next": "ask: why do and not another word?"
+    },
+    {
+     "see": "says plays she chess?",
+     "means": "many languages ask that way, and English once did",
+     "next": "say it with does and go on"
+    },
+    {
+     "see": "only lifts the voice: they play chess?",
+     "means": "a real way to ask when talking",
+     "next": "ask how to write it for school"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "names such as perfect, progressive, passive": "later pages",
+  "is as helper or not in he is a singer": "some grammars call be a helper even there; the game asks only whether another verb follows",
+  "verb phrase in the wide sense": "many grammars count the object in; the page uses the school sense"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/English_auxiliary_verbs",
+  "https://en.wikipedia.org/wiki/African-American_Vernacular_English",
+  "https://en.wikipedia.org/wiki/Southern_American_English",
+  "https://news-archive.exeter.ac.uk/2017/december/title_629925_en.html",
+  "https://en.wikipedia.org/wiki/Subject%E2%80%93auxiliary_inversion"
+ ],
+ "lines": {
+  "all.wait": "which words are the verbs that work together?",
+  "all.wait.why": "waiting is the main verb; has and been help it",
+  "all.stay": "which words are the verbs that work together?",
+  "all.stay.why": "will helps stay; not stands in between and is no verb; hot tells about the soup",
+  "all.call": "which words are the verbs that work together?",
+  "all.call.why": "did helps call; in a question the name stands in between",
+  "all.lock": "which words are the verbs that work together?",
+  "all.lock.why": "should helps lock; always tells how often",
+  "all.fell": "which word or words are the verb?",
+  "all.fell.why": "broken tells which chair; the chair fell",
+  "all.broke": "which word or words are the verb?",
+  "all.broke.why": "here somebody broke it: was helps broken",
+  "all.sleep": "which words are the verbs that work together?",
+  "all.sleep.why": "sleeping is the main verb; three helpers stand before it",
+  "all.lunch": "which words are the verbs that work together?",
+  "all.lunch.why": "are helps having; lunch is what we have",
+  "all.kite": "which word or words are the verb?",
+  "all.kite.why": "has is the only verb here; it helps nobody",
+  "all.walk": "which words are the verbs that work together?",
+  "all.walk.why": "can helps walk; the baby stands in between, because it is a question",
+  "all.eat": "which words are the verbs that work together?",
+  "all.eat.why": "have helps eaten; already tells about the time",
+  "all.home": "which word or words are the verb?",
+  "all.home.why": "do is the only verb here; homework is a noun",
+  "help": "what does the verb in capitals do in this sentence?",
+  "help.h": "another verb belongs with it: the two work together, and this one is the helper",
+  "help.o": "no other verb works with it; it does the whole job itself"
+ }
+}

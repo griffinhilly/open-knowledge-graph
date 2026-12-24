@@ -1,0 +1,120 @@
+{
+ "title": "Asking questions about stories",
+ "intro": "Your child is learning that a listener can ask about anything in a story, during it or after it. Some answers are in the story, some come later, and some you make up together. A quiet listener may be thinking hard.",
+ "errors": {},
+ "tasks": {
+  "puppet-secret": {
+   "title": "The puppet's secret",
+   "materials": "A sock or soft toy to be a puppet.",
+   "setup": "Your puppet knows a secret and tells only the start. The start is: {start} The secret is that {secret}.",
+   "say": "In the puppet's voice, say the start, then \"Ask me anything.\" Wait about ten seconds. Answer only what is asked, in a few words. Make up any answers the secret does not cover. If your child is stuck, ask one question yourself, then wait again.",
+   "watch": [
+    {
+     "see": "Asks what, who, where or why.",
+     "means": "Your child may be asking in order to find out.",
+     "next": "Let the puppet answer and add one new puzzle."
+    },
+    {
+     "see": "Guesses instead of asking.",
+     "means": "A guess is a way of wondering too.",
+     "next": "Have the puppet say, \"Good idea, but no. What could you ask me?\""
+    },
+    {
+     "see": "Asks one question, then stops.",
+     "means": "Your child may have found out enough.",
+     "next": "Have the puppet say, \"There is more.\" Then wait."
+    },
+    {
+     "see": "Looks but says nothing.",
+     "means": "Your child may be shy, or may not know that asking is the game.",
+     "next": "Ask the puppet two questions yourself. Try again another day."
+    }
+   ]
+  },
+  "stop-the-story": {
+   "title": "Stop me there",
+   "materials": "Nothing but your voice.",
+   "setup": "Sit close. Before you start, say, \"Put your hand up to stop me when you hear a word you do not know.\" For you only, and never said before the story: the new word is {word}.",
+   "say": "Tell the story at a normal pace, without stressing the new word: \"{story}\" Pause a moment at the end. When your child asks, explain that {word} means {meaning}. If your child did not stop you, ask, \"What do you think {word} means?\"",
+   "watch": [
+    {
+     "see": "Stops you or asks about the word.",
+     "means": "Your child may be noticing when something is not clear.",
+     "next": "Explain it, then use the word again later today."
+    },
+    {
+     "see": "Does not stop you, then says they do not know the word.",
+     "means": "Noticing a new word and stopping you for it are two separate steps.",
+     "next": "Tell it again. Stop at the word yourself and ask, \"What is that?\""
+    },
+    {
+     "see": "Does not stop you, and explains the word well.",
+     "means": "Your child already knows it, so there was nothing to ask.",
+     "next": "Use another story, or a new word from a book."
+    },
+    {
+     "see": "Does not stop you, and gives a guess that fits.",
+     "means": "Your child may be working it out from the story.",
+     "next": "Say, \"That is a good clue.\" Then tell the meaning."
+    },
+    {
+     "see": "Stops you at lots of words.",
+     "means": "Your child may like the stopping game.",
+     "next": "Enjoy it. Answer in a few words and go on."
+    }
+   ]
+  },
+  "did-it-say": {
+   "title": "Did the story say?",
+   "materials": "Your voice.",
+   "setup": "Tell the story slowly, one time: \"{story}\"",
+   "say": "Ask, \"{told}\" Then ask, \"{untold}\" After each answer ask, \"Did the story tell us, or is that our own idea?\" The story answers the first question: {answer}. It does not answer the second, so any idea is fine.",
+   "watch": [
+    {
+     "see": "Gives the first answer from the story, and says the second is an own idea or was not told.",
+     "means": "Your child may be keeping the story and their own ideas apart.",
+     "next": "Let your child ask you one question of each kind."
+    },
+    {
+     "see": "Makes up an answer to the second and says the story told it.",
+     "means": "Ideas and story can blend together.",
+     "next": "Tell the story again and listen for it together."
+    },
+    {
+     "see": "Says \"I don't know\" to the second.",
+     "means": "It is a good answer, because the story does not say.",
+     "next": "Ask, \"What would you like it to be?\""
+    },
+    {
+     "see": "Misses the first one.",
+     "means": "The story may have gone by too fast.",
+     "next": "Tell it again, acting it out with two toys."
+    }
+   ]
+  },
+  "what-if": {
+   "title": "What if?",
+   "materials": "A book or told story your child knows well.",
+   "setup": "Talk after the story, or on a walk.",
+   "say": "Ask, \"What if {change}?\" Make up what happens together. Then say, \"Your turn. Ask me a what-if.\"",
+   "watch": [
+    {
+     "see": "Asks a what-if of their own.",
+     "means": "Your child may be enjoying changing a story.",
+     "next": "Answer it, then ask what happens after that."
+    },
+    {
+     "see": "Tells what would happen but asks nothing.",
+     "means": "Your child is joining in through ideas.",
+     "next": "Say, \"That makes me wonder.\" Then ask one more."
+    },
+    {
+     "see": "Says, \"That is not how it goes.\"",
+     "means": "Your child may know the story well and like it that way.",
+     "next": "Agree, and tell it the real way."
+    }
+   ],
+   "safety": "On a walk, hold hands near streets and stop away from traffic to talk or play."
+  }
+ }
+}

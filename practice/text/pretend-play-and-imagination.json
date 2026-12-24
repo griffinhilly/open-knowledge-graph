@@ -1,0 +1,151 @@
+{
+ "title": "Pretend play",
+ "intro": "Your child is learning that one thing can stand for another, so a box can be a boat, and that pretending also works with empty hands. A toy or a person can have a part, with wants of their own. Your child makes the rules and can stop at any time.",
+ "errors": {},
+ "tasks": {
+  "what-is-it-today": {
+   "title": "What is it today",
+   "materials": "You need {thing}.",
+   "setup": "Sit on the floor, with room to move.",
+   "say": "\"This could be anything. What is it today?\" Wait. If your child is stuck, offer two ideas: \"Is it {idea1}, or {idea2}?\" Or start pretending yourself and stop halfway.",
+   "watch": [
+    {
+     "see": "Uses it as something else.",
+     "means": "Your child can let one thing stand for another.",
+     "next": "Join in and ask what your part is."
+    },
+    {
+     "see": "Says it is just what it is.",
+     "means": "True, and a fair answer.",
+     "next": "Start pretending with it yourself. Your child may join."
+    },
+    {
+     "see": "Uses it in the ordinary way.",
+     "means": "Your child may want to know the real thing first.",
+     "next": "Leave it out. It may turn into something later."
+    },
+    {
+     "see": "Changes what it is every minute.",
+     "means": "The ideas are running.",
+     "next": "Keep up and ask nothing."
+    }
+   ],
+   "safety": "Never tie cloth around the neck or put it over a face. Keep a box away from stairs and steps. Keep a block or stick away from eyes. No plastic bags. Take staples, tape and packing out of a box first, and never shut the lid on a child. No running with a spoon, and keep it out of the mouth while moving. Cake and other pretend food is not bitten."
+  },
+  "nothing-in-my-hands": {
+   "title": "Nothing in my hands",
+   "materials": "You need nothing at all.",
+   "setup": "Play this {place}.",
+   "say": "Without a word, pretend to {act}. Hold out your hands to your child so there is a part to take. Do not explain.",
+   "watch": [
+    {
+     "see": "Takes the part.",
+     "means": "Your child is following a thing that is not there.",
+     "next": "Add something: \"Careful, {more}.\""
+    },
+    {
+     "see": "Uses a hand or finger as the thing.",
+     "means": "A usual way to do it.",
+     "next": "That is fine. Go on."
+    },
+    {
+     "see": "Looks for the real one.",
+     "means": "Your child may not see the game yet.",
+     "next": "Do it once with something real in your hands, then without."
+    },
+    {
+     "see": "Says there is nothing there.",
+     "means": "Your child knows real from pretend.",
+     "next": "Whisper, \"I know. Shall we pretend?\""
+    }
+   ]
+  },
+  "toy-has-an-idea": {
+   "title": "The toy has an idea",
+   "materials": "You need a soft toy, or a sock on your hand.",
+   "setup": "Let the toy whisper in your ear.",
+   "say": "\"{toyname} says: {wish}.\" Then ask, \"What shall we do?\" Hand the toy over and ask, \"What does {toyname} say now?\"",
+   "watch": [
+    {
+     "see": "Talks for the toy or helps it.",
+     "means": "In this story the toy has wants of its own.",
+     "next": "Answer the toy instead of your child."
+    },
+    {
+     "see": "Talks to the toy.",
+     "means": "The toy is somebody.",
+     "next": "Let the toy answer in a small voice."
+    },
+    {
+     "see": "Says toys cannot talk.",
+     "means": "That is true.",
+     "next": "Say, \"This one only talks in our game.\""
+    },
+    {
+     "see": "Puts the toy down and plays something else.",
+     "means": "Not today.",
+     "next": "Leave the toy in sight."
+    }
+   ],
+   "safety": "Use a toy with no loose eyes or buttons, which are a choking risk for a child under 3 or one who mouths things."
+  },
+  "oh-no": {
+   "title": "Oh no",
+   "materials": "Use whatever your child is already playing with.",
+   "setup": "Wait until a pretend game is going, or start one: \"We are in {place}.\"",
+   "say": "Take a part inside the game. Then say, \"Oh no, {trouble}. What do we do?\" In a game your child made up, choose a trouble that fits it. Go along with whatever your child decides.",
+   "watch": [
+    {
+     "see": "Finds a way out, however odd.",
+     "means": "The story can hold a surprise.",
+     "next": "Thank the rescuer from inside the game."
+    },
+    {
+     "see": "Says no, that did not happen.",
+     "means": "Your child is leading this story.",
+     "next": "Say, \"You are right, my mistake.\""
+    },
+    {
+     "see": "Looks worried.",
+     "means": "The trouble may feel too real.",
+     "next": "Make it small and silly, or stop and say, \"We are only pretending.\""
+    },
+    {
+     "see": "Makes a bigger problem.",
+     "means": "Your child enjoys steering the story.",
+     "next": "Ask your child for help with it."
+    }
+   ],
+   "safety": "Keep the running and climbing low and clear of furniture. Stop when your child wants."
+  },
+  "you-be-the-grown-up": {
+   "title": "Swap parts",
+   "materials": "Use whatever is around.",
+   "setup": "Ask your child to be {part}. You are {other}.",
+   "say": "\"I am {other}. What do I do?\" Let your child tell you what to do and say. Get a small thing wrong on purpose and see what happens.",
+   "watch": [
+    {
+     "see": "Tells you your lines.",
+     "means": "Your child is running the story and both parts.",
+     "next": "Ask, \"Like this?\""
+    },
+    {
+     "see": "Acts the part with voice or walk.",
+     "means": "Your child knows something about how that person is.",
+     "next": "Answer as your own part."
+    },
+    {
+     "see": "Wants another part.",
+     "means": "The choice belongs to your child.",
+     "next": "Swap."
+    },
+    {
+     "see": "Stops and wants a cuddle or a snack.",
+     "means": "The game is over.",
+     "next": "Stop. There is no need to finish."
+    }
+   ],
+   "safety": "Patients are toys, with no undressing and no real medicine. Stop when your child wants."
+  }
+ }
+}

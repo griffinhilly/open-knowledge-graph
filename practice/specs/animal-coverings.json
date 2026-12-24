@@ -1,0 +1,457 @@
+{
+ "topic": "animal-coverings",
+ "understand": {
+  "outside": "an animal's outside is its covering: fur or hair, feathers, scales, bare skin, a shell or a hard outer coat",
+  "jobs": "a covering has jobs: keep warm, keep water out or let it in, protect, hide, show off; one covering can do several",
+  "same": "fur and hair are the same stuff; people have it too",
+  "warm": "fur and feathers make no heat; they hold still air, which keeps the body's own heat in",
+  "traps": "bat: fur, with bare skin on the wings | penguin: short, close feathers | whale: smooth skin, a few hairs on some | snake: dry scales, not slimy | frog: bare damp skin | bird: feathers, and scales on the legs"
+ },
+ "can": {
+  "warm": {
+   "claim": "explain",
+   "does": "feels what a covering does, and says how it helps an animal"
+  },
+  "wet": {
+   "claim": "transfer",
+   "does": "bets which surface keeps water off, tests it, and links it to a duck"
+  },
+  "fix": {
+   "claim": "explain",
+   "does": "tells what goes wrong when an animal has the wrong covering"
+  },
+  "clue": {
+   "claim": "recognize",
+   "does": "bets on the covering of a tricky animal and checks it in a photo"
+  },
+  "self": {
+   "claim": "transfer",
+   "does": "finds hair and bare skin on own body, and links it to fur"
+  },
+  "pick": {
+   "claim": "recognize",
+   "does": "picks the animal with a named covering"
+  }
+ },
+ "errors": {
+  "flies-so-feathers": {
+   "looks": "picks a bee for feathers",
+   "suggests": "may think that everything that flies has feathers",
+   "next": "look at a photo of a bee's wing and a feather side by side"
+  },
+  "water-so-scales": {
+   "looks": "picks a whale or frog for scales",
+   "suggests": "may think that everything in water has scales",
+   "next": "play bet on the coat with a whale and a frog"
+  },
+  "soft-so-shell": {
+   "looks": "picks a worm for the shell",
+   "suggests": "may see worm and snail as nearly the same",
+   "next": "ask: which of the two could pull itself inside something?"
+  },
+  "other-covering": {
+   "looks": "picks an animal with another covering",
+   "suggests": "may be a guess, or the word for the covering is new",
+   "next": "name the covering on photos: fur, feathers, scales, shell"
+  }
+ },
+ "tasks": [
+  {
+   "id": "coat-on-coat-off",
+   "can": "warm",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "cover": "a thick sock",
+      "like": "fur, as on a polar bear or a sheep"
+     },
+     {
+      "cover": "a padded mitten, or the sleeve of a padded jacket pulled over the hand",
+      "like": "the soft down of a goose or duck; some jackets are filled with it"
+     },
+     {
+      "cover": "a knitted hat used as a glove",
+      "like": "fur, as on a fox in winter"
+     }
+    ]
+   },
+   "materials": "{cover} | a cold can or closed plastic bottle from the refrigerator",
+   "setup": "one hand in {cover}, the other hand bare",
+   "ask": "ask: which hand will feel the cold first? | child holds the can between both hands while you count slowly to ten | ask: what did each hand feel? | then: which animal wears something like that? how does it help? | usual result: the bare hand feels cold at once, the covered one hardly | it is like {like} | the cover is not warm by itself: it keeps the hand's own warmth in",
+   "watch": [
+    {
+     "see": "says the covered hand stayed warm and names an animal",
+     "means": "may link a covering with its job",
+     "next": "ask: what would that animal do on a very hot day? possible: rest in the shade, drink, get wet, pant; many lose part of their thick winter coat"
+    },
+    {
+     "see": "says the cover is hot, or makes heat",
+     "means": "what it feels like to all of us",
+     "next": "lay the cover on the table for a while, then touch it: is it warm by itself?"
+    },
+    {
+     "see": "says both hands are cold",
+     "means": "held long enough the cold comes through | or the cover is thin",
+     "next": "use a thicker cover and a shorter count"
+    },
+    {
+     "see": "names an animal and gives no reason",
+     "means": "the matching often comes before the words",
+     "next": "ask: where does that animal live? is it cold there?"
+    }
+   ],
+   "safety": "refrigerator cold only, nothing from the freezer | stop when child wants"
+  },
+  {
+   "id": "drop-on-the-coat",
+   "can": "wet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "coat": "paper colored over thickly with wax crayon, pressed hard, with no gaps",
+      "why": "wax keeps water off"
+     },
+     {
+      "coat": "a piece of wax paper or baking paper",
+      "why": "its coating keeps water off"
+     },
+     {
+      "coat": "a flat piece of kitchen foil",
+      "why": "water cannot get through metal"
+     }
+    ]
+   },
+   "materials": "{coat} | a paper towel | a little water in a plastic cup | a spoon | a tray",
+   "setup": "lay both flat on the tray | if you use the crayon sheet, color it before you start",
+   "ask": "ask: a drop of water is coming. what will it do here? and here? | on which sheet will the drop stay on top? put a finger on that one | child lets one drop fall on each from the spoon | tip the tray | ask: which coat would you want if you were a duck? why? | usual result: the paper towel soaks it up; on the other it stays in a drop and rolls: {why} | a duck's feathers hook together tightly, and the duck combs them and spreads oil on them to keep them in good shape, so most water rolls off",
+   "watch": [
+    {
+     "see": "bets, looks, and links it to staying dry or warm",
+     "means": "may see that a covering can keep water out",
+     "next": "ask: which animal needs the water to come in? a frog drinks through its skin"
+    },
+    {
+     "see": "bets that the drop will stay on the paper towel, then changes",
+     "means": "found out by testing, which is the point",
+     "next": "ask: what else could we test?"
+    },
+    {
+     "see": "pours a lot of water",
+     "means": "the pouring is the fun part",
+     "next": "let it be, wipe up, then one drop each"
+    },
+    {
+     "see": "likes the soft one better for a duck",
+     "means": "soft is a good thing in a coat too",
+     "next": "say: a duck has soft down under the smooth outside: both kinds"
+    }
+   ],
+   "safety": "stay beside child, empty the cup after, wipe wet floors | foil can have sharp edges: you cut it | crayon bits: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "mixed-up-coats",
+   "can": "fix",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "animal": "a fish",
+      "wrong": "a thick wool coat",
+      "trouble": "wool soaks up water, gets heavy and drags, so it is hard to swim",
+      "right": "scales and a slippery outside; most fish have scales",
+      "likes": "a sheep"
+     },
+     {
+      "animal": "a frog",
+      "wrong": "a raincoat that never comes off",
+      "trouble": "a frog takes in water and air through its skin, and the coat keeps them out",
+      "right": "bare, damp skin",
+      "likes": "a duck on land might, though its feathers already keep rain off"
+     },
+     {
+      "animal": "a polar bear",
+      "wrong": "thin, bare skin like a worm's",
+      "trouble": "it would freeze on the ice",
+      "right": "thick fur, and fat under the skin",
+      "likes": "an earthworm, in damp soil"
+     },
+     {
+      "animal": "a duck",
+      "wrong": "a coat of sponges",
+      "trouble": "the sponges fill with water, so it gets cold and heavy",
+      "right": "feathers that lie close and keep most water off",
+      "likes": "perhaps a frog: it likes to stay damp"
+     },
+     {
+      "animal": "a snail",
+      "wrong": "a fluffy fur coat and no shell",
+      "trouble": "it has nothing hard to pull back into, and it dries out more easily",
+      "right": "a soft damp body with a hard shell",
+      "likes": "a rabbit"
+     }
+    ]
+   },
+   "materials": "none | a toy to be the tailor, if you like",
+   "setup": "say: Toy makes coats for animals, and Toy mixed them up",
+   "ask": "Toy says: here you are! {animal} gets {wrong} | ask: what will go wrong? show me | then: what should Toy make? | answer: {trouble} | right coat: {right} | then child gives you a wrong coat for some animal, and you say what goes wrong",
+   "watch": [
+    {
+     "see": "says what goes wrong, and what would be better",
+     "means": "may be thinking of what the covering does",
+     "next": "ask: is there an animal that would like Toy's coat? possible: {likes}; other answers with a reason count"
+    },
+    {
+     "see": "says what it should have, no reason",
+     "means": "knows the animal",
+     "next": "ask: and if it had to wear Toy's coat for a day?"
+    },
+    {
+     "see": "says it looks funny",
+     "means": "it does",
+     "next": "ask: could it still swim, keep warm or hide?"
+    },
+    {
+     "see": "finds something good about the wrong coat",
+     "means": "good thinking: every coat has a good side",
+     "next": "say: true. and what else would happen?"
+    },
+    {
+     "see": "does not know what this animal is like",
+     "means": "a fact to learn, not to guess",
+     "next": "tell it, then ask again tomorrow"
+    }
+   ],
+   "safety": "only in words and play: never put clothes, water or anything else on a real animal"
+  },
+  {
+   "id": "bet-on-the-coat",
+   "can": "clue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "animal": "a bat",
+      "truth": "fur on its body, and thin bare skin on its wings",
+      "tempt": "feathers",
+      "because": "it flies"
+     },
+     {
+      "animal": "a penguin",
+      "truth": "feathers: short, stiff and very close together",
+      "tempt": "fur or bare skin",
+      "because": "it looks smooth and does not fly"
+     },
+     {
+      "animal": "a whale",
+      "truth": "smooth bare skin; some kinds have a few hairs",
+      "tempt": "scales",
+      "because": "it lives in the sea like a fish"
+     },
+     {
+      "animal": "a snake",
+      "truth": "dry scales",
+      "tempt": "bare skin",
+      "because": "it shines and looks like a big worm"
+     },
+     {
+      "animal": "a frog",
+      "truth": "bare, damp skin",
+      "tempt": "scales",
+      "because": "it lives near water"
+     }
+    ]
+   },
+   "materials": "a clear close photo of {animal}, from a library book or found by you beforehand, face down | four quick drawings on paper: fur, a feather, scales, bare skin | a big block as a token",
+   "setup": "name the four drawings together",
+   "ask": "say: under here is {animal} | ask: what covers it? put the block on your bet | ask: what made you think so? | turn the photo over and look closely together | ask: what do you see? do you want to move the block? | answer: {truth}",
+   "watch": [
+    {
+     "see": "bets right and gives a reason about the body",
+     "means": "may know the animal by its covering",
+     "next": "ask: what does that covering do for it?"
+    },
+    {
+     "see": "bets on {tempt}",
+     "means": "may go by this: {because} | a sensible bet",
+     "next": "look at the photo together; say: good reason, and the animal is a surprise"
+    },
+    {
+     "see": "puts the block between two drawings",
+     "means": "some animals do have two kinds",
+     "next": "ask: which part has which? then turn the photo over and see whether it really has two"
+    },
+    {
+     "see": "changes the bet after looking",
+     "means": "learns from what is there",
+     "next": "say: looking closely helps. do another one"
+    },
+    {
+     "see": "is afraid of the photo",
+     "means": "some animals feel scary",
+     "next": "choose another one"
+    }
+   ],
+   "safety": "paper too big to swallow | crayon bits and marker caps: choking risk under 3 or if child mouths things | block too big to swallow | bats: photos only; never touch a real bat, alive or dead: it can carry rabies, and its bite can be too small to see; if a child touched one or was alone in a room with one, call a doctor straight away"
+  },
+  {
+   "id": "your-own-fur",
+   "can": "self",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "where": [
+      "by a window, with light from the side",
+      "in the bathroom, by the mirror"
+     ]
+    }
+   },
+   "materials": "your own arm and child's arm",
+   "setup": "sit {where} | you look at your own arm first",
+   "ask": "ask: can you find any fur on me? and on you? | look at arms, legs, eyebrows, head | then: where is there none at all? | answer: tiny hairs nearly everywhere; none on the palms, the soles of the feet and the lips | say: hair and fur are the same stuff; people have less of it than a dog | then: what do we use when our hair is not enough?",
+   "watch": [
+    {
+     "see": "finds the small hairs and says it is like fur",
+     "means": "may see that people belong with the furry animals",
+     "next": "ask: what do your eyebrows do when it rains?"
+    },
+    {
+     "see": "says people have no fur, only hair",
+     "means": "the usual words | both are right",
+     "next": "say: two words, same stuff. on a dog we say fur"
+    },
+    {
+     "see": "says: clothes",
+     "means": "yes, that is our extra coat",
+     "next": "ask: which animals cannot take their coat off?"
+    },
+    {
+     "see": "asks why somebody has little hair, or none",
+     "means": "a fair question",
+     "next": "say: people are different; some have a lot, some none, and that is fine"
+    }
+   ],
+   "safety": "no pulling hair | hands off anyone who does not want it"
+  },
+  {
+   "id": "who-has-this-coat",
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "pickOne",
+   "items": 8,
+   "params": {
+    "sets": [
+     {
+      "id": "feathers",
+      "yes": [
+       "duck",
+       "bird"
+      ],
+      "no": {
+       "bee": "flies-so-feathers",
+       "whale": "other-covering",
+       "frog": "other-covering",
+       "cow": "other-covering",
+       "fish": "other-covering",
+       "snail": "other-covering",
+       "worm": "other-covering"
+      }
+     },
+     {
+      "id": "fur",
+      "yes": [
+       "dog",
+       "cat",
+       "cow",
+       "camel"
+      ],
+      "no": {
+       "duck": "other-covering",
+       "frog": "other-covering",
+       "snail": "other-covering",
+       "bird": "other-covering",
+       "worm": "other-covering"
+      }
+     },
+     {
+      "id": "scales",
+      "yes": [
+       "fish"
+      ],
+      "no": {
+       "whale": "water-so-scales",
+       "frog": "water-so-scales",
+       "dog": "other-covering",
+       "worm": "other-covering",
+       "cat": "other-covering",
+       "camel": "other-covering",
+       "snail": "other-covering"
+      }
+     },
+     {
+      "id": "shell",
+      "yes": [
+       "snail"
+      ],
+      "no": {
+       "worm": "soft-so-shell",
+       "frog": "other-covering",
+       "fish": "other-covering",
+       "cat": "other-covering",
+       "dog": "other-covering",
+       "camel": "other-covering",
+       "duck": "other-covering",
+       "bird": "other-covering",
+       "whale": "other-covering"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "touching feathers found outdoors": "US law does not let people keep feathers of most wild birds, and they can carry germs; craft-shop feathers are fine",
+  "touching live animals as a test": "covered by safety: reptiles, frogs and chicks carry germs; a pet only with the owner",
+  "color that hides an animal": "a good talk with the photos; a topic of its own",
+  "sorting animals into groups by covering": "covered by animal-groups",
+  "bat, penguin and snake on screen": "no pictures yet; they are on the cards"
+ },
+ "lines": {
+  "feathers": "which one has feathers?",
+  "feathers.why": "only birds have feathers; a bee flies with thin wings that have none",
+  "fur": "which one is covered with fur or hair?",
+  "fur.why": "dogs, cats, cows and camels are covered with hair",
+  "scales": "which one is covered with scales?",
+  "scales.why": "this fish has scales; a whale has smooth skin, and a frog has bare damp skin",
+  "shell": "which one has a hard shell on its back?",
+  "shell.why": "a snail has a shell and can pull itself inside"
+ }
+}

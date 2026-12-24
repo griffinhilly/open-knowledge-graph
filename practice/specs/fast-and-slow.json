@@ -1,0 +1,309 @@
+{
+ "topic": "fast-and-slow",
+ "understand": {
+  "speed": "fast and slow = how quickly the beats come one after another | musicians call it tempo",
+  "separate": "fast does not mean loud, high, short or happy",
+  "control": "the same song can be sung fast or slow and is still the same song"
+ },
+ "can": {
+  "follow": {
+   "claim": "recognize",
+   "does": "changes own movement when the beat gets faster or slower, by ear"
+  },
+  "lead": {
+   "claim": "produce",
+   "does": "sets a fast or slow speed for someone else"
+  },
+  "song": {
+   "claim": "produce",
+   "does": "sings the same song at two speeds"
+  },
+  "split": {
+   "claim": "transfer",
+   "does": "keeps speed apart from loudness"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "tells which of two beats is faster or slower"
+  }
+ },
+ "errors": {
+  "picks-faster-always": {
+   "looks": "picks the faster sound even when asked for the slower",
+   "suggests": "may not know the word slower yet | does not show that your child cannot hear a difference",
+   "next": "do slow things together and say slow: slow steps, slow stirring"
+  },
+  "picks-slower-always": {
+   "looks": "picks the slower sound even when asked for the faster",
+   "suggests": "may not know the word faster yet | does not show that your child cannot hear a difference",
+   "next": "do quick things together and say fast: fast pats, quick little steps"
+  },
+  "mixed-up": {
+   "looks": "picks the opposite of what was asked, again and again",
+   "suggests": "may hear the two sounds well and have the words faster and slower the wrong way round",
+   "next": "pat knees fast, then slow, and name each one"
+  },
+  "follows-the-loudness": {
+   "looks": "picks by loudness and not by speed",
+   "suggests": "may be mixing up speed and loudness",
+   "next": "pat fast and very quietly, then slow and loud"
+  }
+ },
+ "tasks": [
+  {
+   "id": "hands-follow",
+   "can": "follow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sound": [
+      "tap a table",
+      "say \"la la la\" on the beat",
+      "clap"
+     ],
+     "move": [
+      "pat knees",
+      "march on the spot",
+      "rock from side to side"
+     ]
+    },
+    "avoid": [
+     {
+      "sound": "clap",
+      "move": "pat knees"
+     }
+    ],
+    "rows": [
+     {
+      "change": "a little faster",
+      "mixed": "fast may mean big or strong for now",
+      "help": "go fast and very quiet"
+     },
+     {
+      "change": "a little slower",
+      "mixed": "slow may mean small or soft for now",
+      "help": "go slow and a little louder"
+     }
+    ]
+   },
+   "materials": "hands and voice",
+   "setup": "watch the speed child already moves at and start there | child faces you first; later, adult sits behind child",
+   "ask": "adult asks child to {move} with the sound | adult makes the sound ({sound}) at the speed child is already moving, about ten beats | then go {change}, equally loud | child follows | go back to the first speed",
+   "watch": [
+    {
+     "see": "changes speed within a few beats",
+     "means": "may be following the sound",
+     "next": "sit behind child, or make the change smaller"
+    },
+    {
+     "see": "keeps own speed whatever you do",
+     "means": "joining an outside beat is hard for many young children",
+     "next": "adult joins child speed again and stays there longer"
+    },
+    {
+     "see": "changes how big or hard the movements are, and not the speed",
+     "means": "{mixed}",
+     "next": "{help}"
+    },
+    {
+     "see": "goes faster and faster, all the time",
+     "means": "excited, or slowing down is the hard part",
+     "next": "stop, breathe, start again with slow rocking"
+    }
+   ],
+   "safety": "clear floor space"
+  },
+  {
+   "id": "you-set-the-speed",
+   "can": "lead",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "move": [
+      "walk across the room",
+      "stir a pretend pot",
+      "wave a scarf or a dish towel",
+      "make a toy hop along the floor"
+     ],
+     "follow": [
+      "claps",
+      "taps on a box",
+      "sings \"la\" for each move"
+     ]
+    }
+   },
+   "materials": "things for the movement, if any: {move}",
+   "setup": "child is the leader | adult follows",
+   "ask": "child is asked to {move} at any speed | adult follows each move with sound: {follow} | then say: can you make me go slow? can you make me go fast?",
+   "watch": [
+    {
+     "see": "changes speed and checks that adult follows",
+     "means": "may be using speed on purpose",
+     "next": "ask for a change halfway: slow, then fast"
+    },
+    {
+     "see": "moves at one speed only",
+     "means": "may not see yet that the speed is own to choose",
+     "next": "adult shows one very slow move, then one very quick one"
+    },
+    {
+     "see": "stops and starts, laughing",
+     "means": "has found that own movement makes the sound",
+     "next": "enjoy it, then ask for a slow one"
+    },
+    {
+     "see": "goes fast each time slow is asked",
+     "means": "slow may be a new word, or hard to hold back for",
+     "next": "move like something heavy, together"
+    }
+   ],
+   "safety": "clear floor space | scarf or towel stays in the hands, not round the neck"
+  },
+  {
+   "id": "same-song-two-speeds",
+   "can": "song",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "song": [
+      "a song your child knows well",
+      "a counting song",
+      "a made-up tune with one word"
+     ],
+     "first": [
+      "slowly",
+      "fast"
+     ]
+    }
+   },
+   "materials": "voices",
+   "setup": "sing the song once at the usual speed",
+   "ask": "sing {song} together {first} | then the other way, slow if it was fast, fast if it was slow | same words, same tune | child chooses the speed for the third time and starts the song",
+   "watch": [
+    {
+     "see": "starts the song clearly faster or slower than usual",
+     "means": "may be choosing a speed and holding it",
+     "next": "begin slowly and speed up little by little"
+    },
+    {
+     "see": "gets louder when going fast",
+     "means": "fast and loud may go together for now",
+     "next": "a fast song in a tiny voice"
+    },
+    {
+     "see": "drifts back to the usual speed",
+     "means": "the known song pulls them back",
+     "next": "sing only the first line"
+    },
+    {
+     "see": "loses the words when it is fast",
+     "means": "the mouth may not keep up, the idea can still be there",
+     "next": "use \"la\" for every word"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "fast-whisper",
+   "can": "split",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "words": [
+      "stir the soup, stir the soup",
+      "rain on the window, rain on the window",
+      "up the stairs, up the stairs"
+     ],
+     "a": [
+      "quietly and fast"
+     ],
+     "b": [
+      "loudly and slowly"
+     ]
+    },
+    "swap": [
+     "a",
+     "b"
+    ]
+   },
+   "materials": "voices",
+   "setup": "sit facing each other",
+   "ask": "adult says \"{words}\" {a}, then {b} | ask child to do only the fast one | the fast one was the quiet one | then ask for a new one: slow and quiet",
+   "watch": [
+    {
+     "see": "does the quiet fast one, then finds slow and quiet",
+     "means": "may be keeping speed and loudness apart",
+     "next": "ask for loud and fast"
+    },
+    {
+     "see": "does the loud one as the fast one",
+     "means": "loud and fast may go together for now",
+     "next": "same loudness twice, once fast, once slow"
+    },
+    {
+     "see": "does both",
+     "means": "copying is the fun part, or the question is long",
+     "next": "adult does one only: was that my fast way or my slow way?"
+    },
+    {
+     "see": "fast one comes out loud",
+     "means": "fast and quiet together is hard to do | child may still hear it",
+     "next": "tap it with one finger, not the voice"
+    }
+   ],
+   "safety": "no shouting near ears"
+  },
+  {
+   "id": "two-beats-far",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "soundPair",
+   "params": {
+    "by": "speed",
+    "ratio": 3
+   },
+   "items": 8,
+   "note": "two sounds, one after the other, on a phone or tablet | loudness changes a little by chance and is not the clue | wrong answers may come from the words, the tapping or a tired moment | they do not show what your child can hear | play the card games first | keep the volume low, no earbuds | one beat is much faster than the other | sometimes the faster one has more beats, sometimes it ends sooner"
+  },
+  {
+   "id": "two-beats-closer",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "soundPair",
+   "params": {
+    "by": "speed",
+    "ratio": 1.5
+   },
+   "items": 10,
+   "note": "two sounds, one after the other, on a phone or tablet | loudness changes a little by chance and is not the clue | wrong answers may come from the words, the tapping or a tired moment | they do not show what your child can hear | play the card games first | keep the volume low, no earbuds | the two speeds are closer, so this is harder"
+  }
+ ],
+ "left_out": {
+  "happy or sad": "mood is not speed, and how music feels has no wrong answer",
+  "walking to loud and slow drumming": "covered by loud and quiet",
+  "tap exactly on the beat": "no sound pass mark is known for young children",
+  "rabbit and tortoise pictures": "the link has to be learned first"
+ }
+}

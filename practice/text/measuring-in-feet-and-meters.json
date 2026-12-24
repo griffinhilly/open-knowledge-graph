@@ -1,0 +1,130 @@
+{
+ "title": "Measuring in feet and meters",
+ "intro": "Your child is learning to use feet and meters for long things, and to change units. A foot is 12 inches, a yard 3 feet and a meter 100 centimeters. The length stays the same when the unit changes.",
+ "errors": {
+  "mixes-up-the-units": {
+   "means": "Your child may not picture how long one of these units is.",
+   "next": "Show one of that unit with your hands, or on a map. Then count that many."
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may not picture which unit is larger.",
+   "next": "Ask, \"Which unit is smaller?\" It takes more of the smaller one."
+  },
+  "keeps-the-number": {
+   "means": "Your child may think that only the word changes.",
+   "next": "Draw one large unit filled with small ones."
+  },
+  "adds-or-takes-instead": {
+   "means": "Your child may know the number that links the units, but not what to do with it.",
+   "next": "Draw one large unit filled with small ones, then a second one."
+  },
+  "one-place-off": {
+   "means": "Your child may know the way, but not the number that links the two units.",
+   "next": "Say the link first. Ask, \"How many of the small one make one of the large one?\""
+  }
+ },
+ "tasks": {
+  "one-thing-four-numbers": {
+   "title": "Which unit?",
+   "about": "This checks whether your child can find the unit that belongs to a number."
+  },
+  "change-the-unit": {
+   "title": "Change the unit",
+   "about": "This checks whether your child can change feet to inches, yards to feet, meters to centimeters, and back."
+  },
+  "show-me-ten-feet": {
+   "title": "Show me the length",
+   "materials": "You need a tape measure, 12 feet or longer, and two pieces of tape or two socks as marks.",
+   "setup": "Clear a strip of floor. Lay one mark at the start.",
+   "say": "Say, \"Put the second mark where you think {n} ends. No tape measure yet.\" Then measure from mark to mark. Ask, \"Too far or too near?\" Put it right, look at it for a moment, take it away and try again in another direction. Then do the same with {m}.",
+   "watch": [
+    {
+     "see": "Steps it out, or thinks of a thing whose length is known.",
+     "means": "Your child uses something known to guess.",
+     "next": "Ask, \"How long is one of your big steps?\""
+    },
+    {
+     "see": "Is far too near or far too far the first time.",
+     "means": "The picture of a foot or a meter is still loose.",
+     "next": "Lay down one sheet of letter paper. It is 11 inches, nearly a foot."
+    },
+    {
+     "see": "The second try is closer.",
+     "means": "Learning from the check is what counts.",
+     "next": "Ask, \"What did you change?\""
+    },
+    {
+     "see": "Reads the wrong side of the tape.",
+     "means": "Inches and centimeters stand side by side.",
+     "next": "Look for the letters ft, in, m or cm on the tape."
+    }
+   ],
+   "safety": "Clear the floor. Wear shoes or go barefoot, with no socks on a slippery floor. Let the metal tape run back slowly, since its edge and end can cut or pinch."
+  },
+  "mend-the-note": {
+   "title": "Mend the note",
+   "materials": "You need paper, a pencil, and a tape measure or ruler to check.",
+   "setup": "Write the note: {s}",
+   "say": "Say, \"Somebody measured this and wrote it down. Can it be true? How do you know?\" If not, the number is right but the unit may be wrong. Ask, \"Which unit would make sense?\" Your child shows with hands or on the floor how long it would be as written. Answer: {a}.",
+   "watch": [
+    {
+     "see": "Pictures the length and says why it can or cannot be.",
+     "means": "Your child checks a number against real things.",
+     "next": "Ask your child to write a wrong note for you to mend."
+    },
+    {
+     "see": "Changes the number and keeps the unit.",
+     "means": "This also makes a true note, but here the number was right.",
+     "next": "Ask, \"And if we keep the number?\""
+    },
+    {
+     "see": "Says it is fine when it is not.",
+     "means": "Your child may be reading the number only.",
+     "next": "Show the length as written with two fingers or two steps."
+    },
+    {
+     "see": "Mends a note that was right.",
+     "means": "Your child may expect a mistake each time.",
+     "next": "Measure the real thing together."
+    }
+   ],
+   "safety": "Let the metal tape run back slowly. Its edge and end can cut or pinch."
+  },
+  "yard-against-meter": {
+   "title": "Yard against meter",
+   "materials": "You need a tape measure with feet and centimeters, string or strips of paper taped together, and tape for marks.",
+   "setup": "A yard is 3 feet, or 36 inches. A meter is 100 centimeters. Clear the floor.",
+   "say": "Ask, \"Which is longer, {y} or {m}, or are they the same?\" Your child lays out both from one start line, with a mark at each end. Ask, \"How big is the difference?\" Then ask, \"In a race of 100 yards or one of 100 meters, which is shorter? Why?\" Answer: {m} is longer, by {d}. The 100 yard race is shorter, by about 9 meters.",
+   "watch": [
+    {
+     "see": "Says the bit is small, but comes again with every yard.",
+     "means": "Your child may see how small differences add up.",
+     "next": "Ask, \"What would it be for 10 of them?\""
+    },
+    {
+     "see": "Says a yard and a meter are the same.",
+     "means": "They are close, and people often use one for the other.",
+     "next": "Lay both from the same start and ask, \"Where do they end?\""
+    },
+    {
+     "see": "Starts the two at different places.",
+     "means": "The difference then means nothing.",
+     "next": "Put both at the start line."
+    },
+    {
+     "see": "Says the meter is longer because 100 is more than 36.",
+     "means": "The answer is right, but the reason is wrong. Inches and centimeters cannot be compared by number.",
+     "next": "Ask, \"36 what? 100 what?\" Then lay 100 centimeters beside 100 inches of tape, or as much as you have."
+    }
+   ],
+   "safety": "Never put string around a neck, and put it away after. Clear the floor. Let the metal tape run back slowly, since its edge and end can cut or pinch."
+  }
+ },
+ "lines": {
+  "unit": "Which unit belongs to this number? Tap one. Then tap the check mark.",
+  "unit.in": "An inch is about as wide as a grown-up's thumb. It takes many for a large thing.",
+  "unit.ft": "A foot is 12 inches, a little longer than a sheet of letter paper.",
+  "unit.cm": "A centimeter is about as wide as a fingernail. It takes very many for a large thing.",
+  "unit.m": "A meter is a little more than a yard. It takes only a few, even for a large thing."
+ }
+}

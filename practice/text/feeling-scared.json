@@ -1,0 +1,226 @@
+{
+ "title": "Feeling scared",
+ "intro": "The scared feeling can come when something seems dangerous, strange or too much. It can help keep a person safe, though sometimes it comes when there is no danger. Grown-ups feel it too, brave and scared can come together, and company, light, knowing what will happen and small steps can help.",
+ "errors": {},
+ "tasks": {
+  "stay-with-pip": {
+   "title": "Help scared Pip",
+   "materials": "A soft toy to be Pip and a small blanket.",
+   "setup": "Show that Pip is scared of {fear}. Pip {sign}.",
+   "say": "\"What could we do for Pip?\" Let your child do it.",
+   "watch": [
+    {
+     "see": "Stays with Pip, holds Pip, brings a light, explains or finds help.",
+     "means": "Your child has a way to help.",
+     "next": "Ask Pip, \"Is that better? What else?\""
+    },
+    {
+     "see": "Says there is nothing to be scared of.",
+     "means": "Your child may have heard this said.",
+     "next": "Say, \"It feels scary to Pip. We can stay with Pip.\""
+    },
+    {
+     "see": "Laughs at Pip, or pushes Pip toward the scary thing.",
+     "means": "It may be a joke, or something your child has seen or heard.",
+     "next": "Have Pip say, \"That makes it bigger. Please go slowly.\""
+    },
+    {
+     "see": "Chases the scary thing away.",
+     "means": "It is a strong idea, and a kind one.",
+     "next": "Ask, \"And what does Pip need now?\""
+    },
+    {
+     "see": "Looks worried.",
+     "means": "The story may be too close.",
+     "next": "Stop, give a hug and choose a cozy story."
+    }
+   ],
+   "safety": "If your child has this fear, choose another one. Stop when your child wants to."
+  },
+  "scared-and-brave": {
+   "title": "Scared and brave together",
+   "materials": "A toy to be Lulu, and things at home for the story.",
+   "setup": "Tell your child that Lulu wants to try {thing}. Lulu's knees shake. Lulu {step}.",
+   "say": "\"How might Lulu feel?\" Then ask, \"Which part was brave?\" For you to know: Lulu is scared and brave together, and a small step counts.",
+   "watch": [
+    {
+     "see": "Finds something brave and still calls Lulu scared.",
+     "means": "Your child may see that both can be true.",
+     "next": "Ask, \"What might Lulu want to do next time?\" Staying at this step is fine too."
+    },
+    {
+     "see": "Says Lulu is not brave because Lulu is scared.",
+     "means": "Your child may think brave means no fear.",
+     "next": "Say, \"Lulu was scared and did a little. That is brave.\""
+    },
+    {
+     "see": "Says Lulu is not scared, Lulu is brave.",
+     "means": "One word may be pushing out the other.",
+     "next": "Look at the shaking knees and say, \"Both.\""
+    },
+    {
+     "see": "Wants Lulu to do all of it.",
+     "means": "Your child likes a big ending.",
+     "next": "Say, \"Lulu says not today, and that is okay too.\""
+    }
+   ],
+   "values": {
+    "holds a cloth over the eyes and says: go slowly": "holds a cloth over both eyes and says to go slowly"
+   }
+  },
+  "what-is-it-for": {
+   "title": "What scared is for",
+   "materials": "A toy to be Mo.",
+   "setup": "Act this out: Mo {event}. Mo feels scared and stops.",
+   "say": "\"What might the scared feeling help Mo do?\" For you to know, a likely answer: {answer}. Then have Mo say, \"Thank you, scared feeling.\"",
+   "watch": [
+    {
+     "see": "Says stop, step back, look or get help.",
+     "means": "Your child sees that fear can be useful.",
+     "next": "{after}"
+    },
+    {
+     "see": "Says run away.",
+     "means": "{run_means}",
+     "next": "{run_next}"
+    },
+    {
+     "see": "Says Mo should not be scared.",
+     "means": "Your child may think fear is a fault.",
+     "next": "Say, \"This feeling is looking after Mo.\""
+    },
+    {
+     "see": "Tells about a time they were scared.",
+     "means": "Your child wants to share it.",
+     "next": "Listen first and leave the toy."
+    }
+   ],
+   "safety": "Only pretend, with toys. Use no real walls, stoves or dogs.",
+   "values": {
+    "step back slowly, hold a hand": "step back slowly and hold a hand",
+    "stand still, do not run, call a grown-up": "stand still, do not run and call a grown-up",
+    "keep away, tell a grown-up": "keep away and tell a grown-up",
+    "stop and look, call someone, put on a light | no danger this time": "stop and look, call someone and put on a light. This time there is no danger",
+    "ask: where is a safe place to stand? who could Mo tell?": "Ask, \"Where is a safe place to stand? Who could Mo tell?\"",
+    "ask: who could Mo call? | the dog may still be cross, so Mo does not go near": "Ask, \"Who could Mo call?\" The dog may still be cross, so Mo does not go near.",
+    "ask: who could Mo tell? | the pan is still hot, so Mo stays away": "Ask, \"Who could Mo tell?\" The pan is still hot, so Mo stays away.",
+    "ask: it was only a coat; what could Mo do now?": "Say, \"It was only a coat. What could Mo do now?\"",
+    "getting away is right, running is not: a slip near an edge is dangerous": "Getting away is right, but running is not. A slip near an edge is dangerous.",
+    "getting away is right, running is not: a dog may chase": "Getting away is right, but running is not. A dog may chase.",
+    "getting away is right; walking is safer than running in a kitchen": "Getting away is right. Walking is safer than running in a kitchen.",
+    "sometimes right when you do not know what it is": "That is sometimes right when you do not know what it is.",
+    "show Mo stepping back slowly, then holding a grown-up's hand": "Show Mo stepping back slowly, then holding a grown-up's hand.",
+    "show Mo standing still like a tree, arms in, not staring; then backing away slowly when the dog loses interest": "Show Mo standing still like a tree, arms in and not staring. Then, when the dog loses interest, Mo backs away slowly.",
+    "show Mo walking away and telling a grown-up": "Show Mo walking away and telling a grown-up.",
+    "ask: where to? who could Mo go to?": "Ask, \"Where to? Who could Mo go to?\""
+   }
+  },
+  "call-for-help": {
+   "title": "Pip asks for help",
+   "materials": "A toy to be Pip and a second toy to be Pip's grown-up.",
+   "setup": "Tell your child Pip is {place}. Then this happens: {event}. Pip {can}. The grown-up is near but does not know.",
+   "say": "\"How can Pip tell the grown-up? Show me.\" Then bring the grown-up toy over to stay with Pip.",
+   "watch": [
+    {
+     "see": "Gives Pip words, such as \"I am scared, please stay.\"",
+     "means": "{words_means}",
+     "next": "{words_next}"
+    },
+    {
+     "see": "Makes Pip {signs}.",
+     "means": "All of these ask for help.",
+     "next": "{signs_next}"
+    },
+    {
+     "see": "Makes Pip manage alone.",
+     "means": "It is one way. Your child may also think asking is not allowed.",
+     "next": "Say, \"Pip can always ask, even for a small scare.\""
+    },
+    {
+     "see": "Is not sure.",
+     "means": "Your child may not have tried it.",
+     "next": "Make up a signal together that can be heard from another room, such as three knocks or three claps. Practice it at home."
+    }
+   ],
+   "values": {
+    "can say what is wrong and what is needed": "Your child can say what is wrong and what is needed.",
+    "has good words, but Pip cannot say them just now": "Your child has good words, but Pip cannot say them just now.",
+    "ask: what does the grown-up do that helps?": "Ask, \"What does the grown-up do that helps?\"",
+    "say: Pip's voice will not come out; how else could Pip tell?": "Say, \"Pip's voice will not come out. How else could Pip tell?\"",
+    "add the words quietly: Pip is telling you something": "Add the words quietly: \"Pip is telling you something.\"",
+    "grown-up toy comes at once and says: you told me without words": "Have the grown-up toy come at once and say, \"You told me without words.\""
+   }
+  },
+  "boss-of-the-light": {
+   "title": "Boss of the light",
+   "materials": "A flashlight, or the light on a phone.",
+   "setup": "Make the room a little dim, with the door open and another light on nearby. Sit near a plain wall. Give your child the light to hold.",
+   "say": "Start the game: {play}. Say, \"You are the boss of the light. Say stop, and the big light goes on.\" Stop at once when your child says so.",
+   "watch": [
+    {
+     "see": "Plays and wants it darker.",
+     "means": "Your child enjoys being in charge.",
+     "next": "Let your child decide how dark."
+    },
+    {
+     "see": "Turns the big light on.",
+     "means": "Your child took charge, which is good.",
+     "next": "Play with the light on and make no comment."
+    },
+    {
+     "see": "Stays close or holds on.",
+     "means": "Company helps.",
+     "next": "Play with your child on your lap."
+    },
+    {
+     "see": "Does not want to.",
+     "means": "Not today is fine.",
+     "next": "Never push. Try shadows outside in the sun."
+    }
+   ],
+   "safety": "Never shut your child in the dark or use the dark as a test. Keep the light out of eyes and the floor clear. Check that the battery cover is screwed shut, because button batteries are very dangerous if swallowed.",
+   "values": {
+    "child shines the light on the wall, adult makes shadow animals with their hands; then swap": "your child shines the light on the wall while you make shadow animals with your hands, and then you swap",
+    "child moves the light nearer to a toy and away again, to make its shadow grow and shrink": "your child moves the light nearer to a toy and away again, to make its shadow grow and shrink",
+    "find three things with the light": "your child finds three things with the light"
+   }
+  },
+  "me-too": {
+   "title": "Grown-ups get scared too",
+   "materials": "Nothing but a calm moment, not right before sleep.",
+   "setup": "Be close together {time}.",
+   "say": "Tell one small, true thing that scared you {when}, and what helped. Choose something light that will not give your child a new worry. Then say, \"People are scared of different things.\" Your child may say something or nothing.",
+   "watch": [
+    {
+     "see": "Tells of something scary.",
+     "means": "Your child trusts you with it.",
+     "next": "Believe it. Say, \"That sounds scary,\" and ask what would help."
+    },
+    {
+     "see": "Tells of something that seems silly to you.",
+     "means": "It is real to your child.",
+     "next": "Do not laugh or explain it away. Stay with it."
+    },
+    {
+     "see": "Says, \"I am never scared.\"",
+     "means": "That may be true today, or it may be hard to say.",
+     "next": "Say, \"Okay,\" and leave it."
+    },
+    {
+     "see": "Fear often stops sleep, play, eating or leaving home.",
+     "means": "It is worth a word with someone who knows children's health.",
+     "next": "Talk to your child's doctor."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Keep this as a relaxed talk with no testing and no score. Stop when your child wants to. On a walk, hold hands near streets and stop away from traffic to talk or play.",
+   "values": {
+    "in a cuddle": "during a cuddle"
+   }
+  }
+ }
+}

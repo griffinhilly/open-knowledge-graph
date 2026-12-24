@@ -1,0 +1,177 @@
+{
+ "title": "Ordering two-digit numbers",
+ "intro": "Your child is learning to sort numbers by the tens first, and to use the ones only when the tens match. The same two digits the other way around make another number, and greatest to least is the same order from the other end.",
+ "errors": {},
+ "tasks": {
+  "one-row-for-each-ten": {
+   "title": "Tens first",
+   "materials": "Five number cards: {mix}. Draw a line under each number to show which way up it goes.",
+   "setup": "Mix the cards up in front of your child.",
+   "say": "\"First, put cards with the same tens together.\" Then say, \"Now make one long row. Least goes first.\" Ask, \"Which cards made you look at the ones?\" Then, \"Why not the others?\" The answer is {ord}. The ones were needed for {tie}.",
+   "watch": [
+    {
+     "see": "Groups by tens, orders inside each group, and says where the ones were needed.",
+     "means": "Your child may know what each digit does in the order.",
+     "next": "Try seven cards, three of them with the same tens."
+    },
+    {
+     "see": "Has the tens right, but two with the same tens are the wrong way around.",
+     "means": "The tens may be clear, and the second step is missing.",
+     "next": "Take out just those two. Say, \"Both have the same tens. So what now?\""
+    },
+    {
+     "see": "Groups the cards that end in nearly the same digit.",
+     "means": "Your child may be looking at the ones first.",
+     "next": "Cover the right digits with a strip of paper. Say, \"Put them in order now.\""
+    },
+    {
+     "see": "Lays a right row without making groups first.",
+     "means": "Your child needs no groups.",
+     "next": "Ask, \"Which two were hardest to call?\""
+    },
+    {
+     "see": "Needs a long time to read the cards.",
+     "means": "Reading them is a skill of its own.",
+     "next": "Read them aloud together first, then order three."
+    }
+   ],
+   "safety": "Paper cards are a choking risk for a child under 3 or one who mouths things."
+  },
+  "same-digits-turned-round": {
+   "title": "Same digits, swapped",
+   "materials": "Three number cards: {mix}. Draw a line under each number to show which way up it goes. Have paper and a pencil too.",
+   "setup": "Mix the cards up in front of your child.",
+   "say": "\"Put them in order. Least goes first.\" Then say, \"Look at {tw}. They use the same two digits. Why are they in different places?\" Your child may draw a long line for each ten and a dot for each one. The answer is {ord}.",
+   "watch": [
+    {
+     "see": "Lays {ord} and talks about tens.",
+     "means": "Your child may know that the place of a digit matters.",
+     "next": "Ask, \"Can two of these digits make another number? Where does it go?\""
+    },
+    {
+     "see": "Lays {ones}.",
+     "means": "Your child may order by the right digit.",
+     "next": "Ask, \"How many tens are in each?\" Have your child put a finger on that digit."
+    },
+    {
+     "see": "Says that {tw} are the same.",
+     "means": "Your child sees the same two signs.",
+     "next": "Draw both with long lines and dots, then look again."
+    },
+    {
+     "see": "Lays them greatest first.",
+     "means": "It is a true order, from the other end.",
+     "next": "Say, \"Read it to me from the other side.\""
+    },
+    {
+     "see": "Lays {ord} and cannot say why.",
+     "means": "The order can be known from counting, without thinking of tens.",
+     "next": "Draw two of them together and compare."
+    }
+   ],
+   "safety": "Paper cards are a choking risk for a child under 3 or one who mouths things."
+  },
+  "numbers-from-the-wild": {
+   "title": "Number hunt",
+   "materials": "Paper, a pencil and something with numbers. Look {place}.",
+   "setup": "Check first that numbers from 10 to 99 can be found there.",
+   "say": "\"Find four different numbers with two digits {place}. Read them to me.\" Write each on its own piece of paper, with a line under it. Say, \"Lay them with the least first.\" Ask, \"How did you decide?\" Then say, \"Find one more that goes in the middle, not at an end.\" The right order depends on your numbers: tens first, then ones.",
+   "watch": [
+    {
+     "see": "Orders them and finds a fifth that goes inside the row.",
+     "means": "Your child may use the order on any numbers.",
+     "next": "Ask, \"Which two neighbors are closest together?\""
+    },
+    {
+     "see": "Reads two digits out of a longer number, or out of a price.",
+     "means": "The digits are there, and the number is another one.",
+     "next": "Cover the rest together and talk about what the whole number says."
+    },
+    {
+     "see": "Reads a number the wrong way around, such as 24 for 42.",
+     "means": "Reading order may still be shaky.",
+     "next": "From 20 up, say, \"Tens first, then ones,\" and read it again together. From 13 to 19, English says the ones first, as in fourteen, so ask, \"How many tens?\" A child who also counts in a language that says the ones first, such as German or Arabic, may be reading it that way. Read it once in each language."
+    },
+    {
+     "see": "The fifth number lands at an end.",
+     "means": "It has a true place, though not the one you asked for.",
+     "next": "Ask, \"What must it be more than? And less than?\""
+    },
+    {
+     "see": "Collects more and more numbers.",
+     "means": "Hunting is the fun part.",
+     "next": "That is fine. Pick out four of them to put in order."
+    }
+   ],
+   "safety": "Paper is a choking risk for a child under 3 or one who mouths things. You lift down the boxes and packets. Include nothing sharp, no cleaning products and no medicine."
+  },
+  "coming-down": {
+   "title": "Greatest to least",
+   "materials": "Five number cards: {shown}. Draw a line under each number to show which way up it goes.",
+   "setup": "Before your child looks, lay the cards just so, from your child's left to right: {shown}.",
+   "say": "\"Toy wanted the greatest first, down to the least.\" Then, \"Sometimes Toy gets it right. Sometimes two cards are swapped.\" Ask, \"What do you find? Show me how you checked.\" The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Checks step by step, mends the row or leaves it, and says why.",
+     "means": "Your child may test each number against the next.",
+     "next": "Your child lays a row for you, right or wrong."
+    },
+    {
+     "see": "Turns the whole row around to put the least first.",
+     "means": "Your child may be used to that direction.",
+     "next": "Say, \"Today we go down, like stairs. Which goes at the top?\""
+    },
+    {
+     "see": "Checks only the first and the last.",
+     "means": "The ends can be right while the middle is not.",
+     "next": "Put a finger on two neighbors and ask, \"Does it go down here?\""
+    },
+    {
+     "see": "Changes something in every row.",
+     "means": "Your child may expect a mistake each time.",
+     "next": "Ask, \"Which step goes up instead of down? Show me.\""
+    },
+    {
+     "see": "Goes by the right digits.",
+     "means": "Your child may forget the tens in the middle of a row.",
+     "next": "Cover the right digits and ask, \"Do the tens go down?\" Then uncover the cards that have the same tens and compare the ones."
+    }
+   ],
+   "safety": "Paper cards are a choking risk for a child under 3 or one who mouths things."
+  },
+  "the-smudged-digit": {
+   "title": "The smudged digit",
+   "materials": "Three cards and a pencil. Write {lo} on one, {b} with an empty box to its right on the next, and {hi} on the last. Draw a line under each number to show which way up it goes.",
+   "setup": "Lay them in this order, from your child's left: {lo}, then {b} with the box, then {hi}.",
+   "say": "\"These three are in order, least first.\" Then, \"The last digit of the middle one is smudged. The middle number has {b} tens.\" Ask, \"Which digit could it be?\" Then, \"Which others? How do you know you have them all?\" The answer is {ok}: {why}.",
+   "watch": [
+    {
+     "see": "Finds them all and looks at both sides.",
+     "means": "Your child may use tens and ones together.",
+     "next": "Ask, \"Which end cards would let every digit in? Or only one?\""
+    },
+    {
+     "see": "Finds one that fits and stops.",
+     "means": "Your child has found a true one.",
+     "next": "Say, \"That one fits. Try one more, then one less.\""
+    },
+    {
+     "see": "Checks against only one side.",
+     "means": "Two neighbors are a lot to keep in mind.",
+     "next": "Write the digit in, then read all three aloud."
+    },
+    {
+     "see": "Names a digit that makes it the same as {lo} or {hi}, or outside them.",
+     "means": "Your child may be guessing, or may count the end number as fitting.",
+     "next": "Write it in. Ask, \"Is it more than {lo}? Is it less than {hi}?\""
+    },
+    {
+     "see": "Tries the digits from 0 to 9 one by one.",
+     "means": "It is a careful way that finds them all.",
+     "next": "Ask, \"Could you have stopped sooner, or skipped some?\""
+    }
+   ],
+   "safety": "Paper cards are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

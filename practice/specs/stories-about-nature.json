@@ -1,0 +1,297 @@
+{
+ "topic": "stories-about-nature",
+ "understand": {
+  "true-or-made": "a story about nature can hold things that are true and things that are made up",
+  "look": "you can go and look at the real thing",
+  "everywhere": "nature is in a city too: a bird, a weed, the sky",
+  "slow": "some nature stories are slow: a tree changes over months"
+ },
+ "can": {
+  "check": {
+   "claim": "transfer",
+   "does": "compares something in a story with the real thing"
+  },
+  "parts": {
+   "claim": "explain",
+   "does": "tells what in a nature story is true of the real thing and what is made up"
+  },
+  "watch": {
+   "claim": "produce",
+   "does": "watches something real and tells what happened to it"
+  },
+  "slow": {
+   "claim": "explain",
+   "does": "tells what has changed in a plant or tree since last time"
+  },
+  "tale": {
+   "claim": "produce",
+   "does": "makes up a story outdoors"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "hear-it-then-see-it",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "Ant found a crumb as big as her head. She dropped it. She picked it up again and went on home.",
+      "where": "a path, a wall or a crack in the pavement on a warm day",
+      "look": "where is it going? is it carrying something?",
+      "none": "ants keep out of sight in cold or wet weather, so look for another small animal or try on a warm day"
+     },
+     {
+      "story": "Sparrow wanted a bath. She hopped into a puddle, shook her wings and got everyone wet.",
+      "where": "a roof, a tree, a street or a park",
+      "look": "what is it doing with its feet and its beak?",
+      "none": "keep still and listen for one, or try in the morning"
+     },
+     {
+      "story": "Cloud had no plans. The wind pushed her over the town, and by supper she had another shape.",
+      "where": "the sky, from a window or lying on the ground, away from the sun",
+      "look": "which way is it going? what is changing?",
+      "none": "a clear or an all-gray sky has no single cloud to follow, so try on another day"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "tell it by a window or outdoors: {story} | then look for the real thing: {where}",
+   "ask": "watch for a minute or two | ask: {look} | then: what is like the story? what is not? | if there is none: {none}",
+   "watch": [
+    {
+     "see": "tells something alike or different",
+     "means": "may be putting the story next to the real thing",
+     "next": "tell the story again with what you saw in it"
+    },
+    {
+     "see": "tells what it is doing now",
+     "means": "watching closely",
+     "next": "add: in the story it did this; and here?"
+    },
+    {
+     "see": "tells the story, does not look",
+     "means": "the story is strong",
+     "next": "point and wait; say one thing you see"
+    },
+    {
+     "see": "runs off to something else",
+     "means": "outdoors is full",
+     "next": "look at that instead; make a story of it later"
+    }
+   ],
+   "safety": "stay with your child, away from traffic | look at small animals, do not touch: some bite or sting | never look at the sun | wash hands after touching soil or plants | at a window: closed or guarded, no climbing | sun can make pavement hot enough to burn: test with the back of your hand"
+  },
+  {
+   "id": "true-of-real-ones",
+   "can": "parts",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "An acorn fell from the oak and lay under wet leaves. \"I will wait here,\" it said. In time, a root pushed down into the soil.",
+      "fact": "acorns fall from oaks, and a root grows down",
+      "made": "the acorn talked"
+     },
+     {
+      "story": "It rained, and Snail came out. She left a shiny trail all the way to the lettuce. At the end she signed her name.",
+      "fact": "snails come out when it is wet, leave a trail and eat plants",
+      "made": "she signed her name"
+     },
+     {
+      "story": "Wind was bored. It blew all the leaves off the path. Then it said sorry to the tree.",
+      "fact": "wind can blow leaves along",
+      "made": "it was bored and said sorry"
+     },
+     {
+      "story": "Caterpillar ate leaf after leaf and grew and grew. She wrote it all down on a list.",
+      "fact": "caterpillars eat leaves and grow",
+      "made": "she wrote a list"
+     }
+    ]
+   },
+   "materials": "none | a book of facts to check in, if you have one",
+   "setup": "tell it once: {story}",
+   "ask": "ask: which part do real ones do too? | true: {fact} | then: which part did somebody make up? | made up: {made} | then: how could we find out more? | by watching, asking or looking in a book of facts",
+   "watch": [
+    {
+     "see": "finds a true part and a made-up part",
+     "means": "may know that a story can hold both",
+     "next": "child tells one more true thing, you add a made-up one"
+    },
+    {
+     "see": "finds only the made-up part",
+     "means": "the made-up part stands out",
+     "next": "say: yes; and what about the rest?"
+    },
+    {
+     "see": "does not know if it is true",
+     "means": "a gap in facts, not in the idea",
+     "next": "say: I will tell you, or let us look it up"
+    },
+    {
+     "see": "says it is all true, or all made up",
+     "means": "one part may color the rest",
+     "next": "take one part at a time"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-minutes-of-news",
+   "can": "watch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "what": [
+      "a bird, seen from a window or a bench",
+      "an ant or a beetle on the ground",
+      "a leaf or a bit of grass that the wind moves",
+      "a puddle, a wet window or a drip after rain"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "settle down near {what} | watch for about two minutes and say little | if it goes away sooner, that is the end of the story",
+   "ask": "then turn away and ask: what happened? tell it like a story | if stuck: what did it do first? and then? | anything you both saw is right",
+   "watch": [
+    {
+     "see": "tells two or more things that happened, in order",
+     "means": "may be able to make a story from what they saw",
+     "next": "write it down in child's words and read it back"
+    },
+    {
+     "see": "tells one thing",
+     "means": "one thing is a start",
+     "next": "say what came next, then ask: and then?"
+    },
+    {
+     "see": "adds things that did not happen",
+     "means": "a story is growing",
+     "next": "ask: which part did we see?"
+    },
+    {
+     "see": "nothing happened out there",
+     "means": "often true with nature",
+     "next": "tell that: it sat, and it sat; or find something that moves more"
+    }
+   ],
+   "safety": "stay with your child, away from traffic | look at small animals, do not touch: some bite or sting | never look at the sun | wash hands after touching soil or plants | at a window: closed or guarded, no climbing | sun can make pavement hot enough to burn: test with the back of your hand"
+  },
+  {
+   "id": "the-slowest-story",
+   "can": "slow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "plant": [
+      "a tree that you pass often",
+      "a weed in a crack or by a wall",
+      "a plant in a pot"
+     ]
+    }
+   },
+   "materials": "{plant} | paper and crayons, or a phone to take a picture",
+   "setup": "today: look closely and draw it or take a picture | come back in about two weeks",
+   "ask": "on the second visit, look at it before the picture | ask: what do you think is different? | then compare with the picture | then: what might come next in its story? | nothing changed is a true answer too",
+   "watch": [
+    {
+     "see": "finds something that changed",
+     "means": "may be comparing now with then",
+     "next": "keep the pictures in a row; go again in two weeks"
+    },
+    {
+     "see": "says it is the same",
+     "means": "may be right: some plants rest for months",
+     "next": "look for one small thing: a bud, a leaf, a hole"
+    },
+    {
+     "see": "notices something else, such as a bug or a bag",
+     "means": "a story has more than one thing in it",
+     "next": "add it to the picture"
+    },
+    {
+     "see": "it has gone, cut or dried up",
+     "means": "that happens to plants",
+     "next": "say so plainly; choose another one"
+    }
+   ],
+   "safety": "stay with your child, away from traffic | do not taste any part of a plant | wash hands after touching soil or plants | touch only plants you know are safe; no climbing plants on trunks or walls | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "a-tale-from-the-ground",
+   "can": "tale",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "a fallen leaf",
+      "a stone as big as your fist",
+      "a short, blunt stick"
+     ],
+     "wants": [
+      "wants to get to the other side of the path",
+      "is looking for a dry place to sleep",
+      "has never seen the sky from up high",
+      "is waiting for the wind"
+     ]
+    }
+   },
+   "materials": "things that are lying on the ground outdoors",
+   "setup": "on a walk or in a park, find {who}",
+   "ask": "say: this one is in a story. it {wants} | ask: what happens? | move it along as child tells | leave it there at the end",
+   "watch": [
+    {
+     "see": "moves it and tells",
+     "means": "story and play in one",
+     "next": "be someone it meets"
+    },
+    {
+     "see": "collects more things",
+     "means": "more characters, or just collecting",
+     "next": "ask: do these two know each other?"
+    },
+    {
+     "see": "tells you about the thing, not a story",
+     "means": "looking closely",
+     "next": "join in: what else can you see on it?"
+    },
+    {
+     "see": "does not want to",
+     "means": "a walk is enough",
+     "next": "walk on"
+    }
+   ],
+   "safety": "nothing small enough to fit in a mouth, no berries, nuts or mushrooms | no sharp sticks | stay away from traffic | wash hands after | only leaves from plants you know are safe"
+  }
+ ],
+ "left_out": {
+  "any screen task": "the point is to look at the real thing",
+  "story animals that act like people": "animal-characters covers it",
+  "could it happen at all": "real-vs-make-believe covers it",
+  "names of trees, birds or insects": "nice to hear, not needed for a story"
+ }
+}

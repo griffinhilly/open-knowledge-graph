@@ -1,0 +1,130 @@
+{
+ "title": "First steps with oil colors",
+ "intro": "Your child is learning that oil paint hardens slowly by taking in oxygen, which gives time to blend. At this age a child works with oil pastels that have the AP seal and no warning. Oil paint from a tube, also the kind that mixes with water, waits until after sixth grade.",
+ "errors": {
+  "mixes-up-how-they-dry": {
+   "means": "Your child may know only paints with water.",
+   "next": "Put a drop of water and a drop of cooking oil on a plastic lid and look tomorrow."
+  },
+  "turns-the-layers-round": {
+   "means": "Your child may be thinking only of color.",
+   "next": "Ask, \"Which one is still moving next week?\""
+  },
+  "takes-a-risk": {
+   "means": "Your child may be trusting a smell, a glove or an open window.",
+   "next": "Read the label together and say who does what."
+  },
+  "does-not-know-it-yet": {
+   "means": "It may be a guess.",
+   "next": "Look it up in the lesson."
+  }
+ },
+ "tasks": {
+  "slow-paint-questions": {
+   "title": "Slow paint questions",
+   "about": "This checks whether your child knows how oil paint dries, how layers go and what is only for grown-ups."
+  },
+  "water-goes-oil-stays": {
+   "title": "Water goes, oil stays",
+   "materials": "You need {paper}, a drop of water, a drop of cooking oil and two teaspoons.",
+   "setup": "Make one drop of each, a hand apart. Leave it on a table where nobody bumps it.",
+   "say": "Ask, \"What will be left of each tomorrow?\" Your child marks a bet on paper. Look after an hour, at bedtime and tomorrow, and touch each with a finger. Usually the water is gone, while the oil is still there and still slippery. Ask, \"Where did the water go? Why could the oil not do that?\" Then tell them: the oil in oil paint does not fly off either. It takes in oxygen and turns solid. Cooking oil does this far too slowly for paint.",
+   "watch": [
+    {
+     "see": "Says that water goes into the air and oil stays.",
+     "means": "Your child sees the difference.",
+     "next": "Ask, \"So how can a painting with oil ever get dry?\""
+    },
+    {
+     "see": "Thinks the oil will be gone in a week.",
+     "means": "It is a fair guess.",
+     "next": "Leave it and look again."
+    },
+    {
+     "see": "Finds that the water is still there.",
+     "means": "The drop was big or the air damp.",
+     "next": "Wait some hours more."
+    }
+   ],
+   "safety": "Use only one drop of oil. Wash it off with dish soap and lukewarm water under the tap, with no cloth or paper towel. Wipe the floor if any drips, since oil is slippery. Wash hands after."
+  },
+  "soft-edge-with-oil-pastels": {
+   "title": "Soft edge with oil pastels",
+   "materials": "You need oil pastels with the AP seal in {a} and {b}, wax crayons in the same colors, thick paper and scraps of paper.",
+   "setup": "Take two sheets, one for oil pastel and one for wax crayon.",
+   "say": "Say, \"We want {pic}. Start with {a} at one end and {b} at the other, with no line where they meet.\" Let the colors overlap, then rub softly from the pale side to the dark one, with a clean finger or a rolled scrap of paper. Do the same with crayon. Ask, \"Which one lets itself be moved?\" Look again tomorrow, rub once more and ask, \"Is it dry? When is it good that a color stays soft? When is it a nuisance?\"",
+   "watch": [
+    {
+     "see": "Gets a middle that changes softly.",
+     "means": "Your child keeps the finger clean and works from the pale side.",
+     "next": "Try three colors."
+    },
+    {
+     "see": "Ends up with one brownish smear.",
+     "means": "The finger was dirty or there were too many rubs.",
+     "next": "Wipe the finger on scrap paper after each stroke."
+    },
+    {
+     "see": "Prefers the crayon with its marks.",
+     "means": "That is taste.",
+     "next": "Ask, \"What does it do better?\""
+    },
+    {
+     "see": "Finds that the pastel smears again the next day.",
+     "means": "That is usual, as it stays soft.",
+     "next": "Lay a clean sheet over it."
+    }
+   ],
+   "safety": "Use materials for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label. They are not for eating. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Wash with soap and water, never with thinner."
+  },
+  "make-it-crack": {
+   "title": "Make it crack",
+   "materials": "You need thick cardboard painted {under} and dry, white school glue, {top} acrylic paint for children, two brushes, water and a clock.",
+   "setup": "Your child brushes a thick coat of glue on half A and lets it dry overnight. The next day they do the same on half B and wait only until it is sticky, not wet.",
+   "say": "Say, \"Now paint {top} over both halves, one coat, few strokes. On one half the layer below is hard, on the other it is still soft. Which one will crack?\" Your child bets. Wait an hour or two. Usually it cracks where the glue was still soft. Ask, \"Which layer set first there? What did the other one do meanwhile? A painter puts a quick layer over a slow one. What do you tell the painter?\" This is a model with glue. In oil paint the same can take months or years.",
+   "watch": [
+    {
+     "see": "Says that the top set while the bottom still moved.",
+     "means": "Your child has the reason.",
+     "next": "Ask, \"Which order would you paint in?\""
+    },
+    {
+     "see": "Finds that nothing cracks.",
+     "means": "The glue was too thin, too dry or too wet. It does not work every time.",
+     "next": "Try thicker glue and wait less long."
+    },
+    {
+     "see": "Finds that half A cracks too.",
+     "means": "The glue was thick and not dry through.",
+     "next": "Wait two days for that half."
+    },
+    {
+     "see": "Is delighted with the cracks.",
+     "means": "Cracks are used on purpose too.",
+     "next": "Ask, \"What could look old in your next picture?\""
+    }
+   ],
+   "safety": "Use paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label. It is not for eating. Cover cuts first. Use white school glue only, no super glue. The brush never goes in the mouth, and nobody shapes its tip with the lips. Put paint water in a wide, marked jar that is no drinking cup. Food and drinks stay off the table. Pour the water away right after. Wear an old shirt: dried acrylic does not wash out. Wash hands after. Use no hair dryer near water."
+  }
+ },
+ "lines": {
+  "oil.dry": "Which one can you still move at supper? Tap one. Then tap the check mark.",
+  "oil.dry.why": "Oil paint turns solid slowly, as the oil takes in oxygen from the air. Acrylic dries as its water leaves.",
+  "oil.how": "What does the oil take in? Tap one. Then tap the check mark.",
+  "oil.how.why": "Linseed oil and oxygen join and form a solid skin called a film. That takes days, in thick paint much longer.",
+  "oil.order": "Which one goes underneath? Tap one. Then tap the check mark.",
+  "oil.order.why": "If the top hardens first, it can crack while the layer below still moves. Painters say fat over lean: more oil goes on top.",
+  "oil.skin": "What is it like inside? Tap one. Then tap the check mark.",
+  "oil.skin.why": "The air reaches the surface first.",
+  "oil.seal": "Which one is for a ten-year-old? Tap one. Then tap the check mark.",
+  "oil.seal.why": "A warning label means: not for children up to and including sixth grade. Gloves or an open window do not change that. Take the box with the AP seal and no warning.",
+  "oil.rag": "What can happen? Tap one. Then tap the check mark.",
+  "oil.rag.why": "Linseed oil gives off heat while it takes in oxygen, and in a heap the heat cannot get out. A grown-up takes care of such cloths at once: flat on concrete outdoors, or under water in a metal can with a tight lid.",
+  "oil.smell": "Who may open it? Tap one. Then tap the check mark.",
+  "oil.smell.why": "What you do not smell can still harm you when you breathe it in. Children paint without thinner.",
+  "oil.wash": "What takes it off? Tap one. Then tap the check mark.",
+  "oil.wash.why": "Soap loosens the oily color from skin and water carries it off. Thinner never goes on skin.",
+  "oil.glaze": "What color do you see? Tap one. Then tap the check mark.",
+  "oil.glaze.why": "Both layers change the light. Painters call a see-through layer a glaze."
+ }
+}

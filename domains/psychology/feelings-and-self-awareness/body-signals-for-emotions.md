@@ -28,24 +28,35 @@ status: draft
 # Body Signals for Emotions
 
 ## Core Idea
-Your body sends you signals when you have a feeling. Butterflies in your tummy might mean you are nervous. Clenched fists might mean you are angry. A racing heart might mean you are scared or excited. Learning to notice these body signals helps you figure out what you are feeling before the feeling gets too big.
+Bodies often feel different when a feeling comes, with a fluttery tummy, tight hands or a fast heart. One signal can mean many things. A fast heart can come from running, fear or joy, and a tummy that feels odd can be hunger, worry or illness. People feel things in different places, or notice nothing. A signal is a clue, and what happened just before helps to work it out.
 
 ## How It's Best Learned
-Do a body scan activity where children close their eyes and notice how different parts of their body feel. Draw an outline of a body and color in where different feelings live — red in the face for angry, butterflies in the belly for nervous. Play a game where you name a feeling and children show where they feel it in their body.
+Start with something your child can really feel. Have them put a hand on their chest, then do about 20 jumps, or jump for half a minute, and stop sooner if either of you wants to. If your child has a heart or breathing illness, follow the doctor's advice. Stop for coughing, wheezing, trouble breathing, dizziness or pain, and call 911 if breathing stays hard. With the hand back on the chest, ask, "What do you notice?" Rest for one song and feel again.
+
+1. Say, "Mo's tummy rumbles," or "Mo's arms are shivery." Ask, "What might Mo's body be asking for?"
+2. Say, "Mo's heart goes very fast." Ask, "What might have happened? And what else?" It could be running, a fright or a happy surprise.
+3. Two toys are both excited. One hops and one goes quiet. Both are true.
+4. Your child draws what it is like inside, in any colors. No color belongs to a feeling. Do not explain the drawing.
+
+Say what you notice in yourself: "My shoulders are up. I think I am worried about being late." Your child may answer or not.
+
+If your child notices nothing, that is fine. Let them feel your heartbeat, or move more first. Never tell your child which feeling a signal is, and never mark their own feelings right or wrong. If tummy aches, headaches or a racing heart come often, talk to your child's doctor.
 
 ## Common Misconceptions
-- Thinking that body signals mean something is wrong with you; a racing heart or tummy butterflies are normal responses to feelings.
-- Believing everyone feels emotions in the same body parts; one child might feel anger in their fists while another feels it in their face.
-- Assuming body signals only happen with bad feelings; excitement and happiness have body signals too, like bouncy legs or a big smile.
+- Your child thinks a signal has one meaning, such as a fast heart means scared. Run together, then feel the heart and ask, "What was it this time?"
+- Your child says everything is in the tummy. This is usual. Ask what the hands or face are doing, or leave it.
+- Your child thinks a fast heart or fluttery tummy means being ill. Say, "It often passes. Tell me if it hurts or does not stop."
+- Your child thinks everyone feels it in the same place. Tell them where you feel it. Both are right.
+- Your child thinks only hard feelings show in the body. Ask about something funny or exciting.
 
 ## Questions
 
 ```yaml
-- question: "What might butterflies in your tummy mean?"
+- question: "A fluttery feeling in your tummy, called butterflies, can come with which of these?"
   type: multiple-choice
-  options: ["You are angry", "You are nervous or scared", "You are too full", "You should not feel anything"]
+  options: ["Only being angry", "Being nervous, scared or excited", "Only being sad", "Nothing, a tummy cannot feel anything"]
   answer: 1
-  explanation: "Butterflies in your tummy are a body signal that you might be nervous or scared. Your body tells you when you have feelings through these signals."
+  explanation: "Many people feel butterflies when they are nervous, scared or excited. Not everyone does. A tummy can also feel odd from hunger, too much food or illness. Think about what happened just before, and tell a grown-up if it hurts."
 
 - question: "Everyone feels feelings in the same parts of their body."
   type: true-false
@@ -54,29 +65,29 @@ Do a body scan activity where children close their eyes and notice how different
 
 - question: "What are body signals?"
   type: multiple-choice
-  options: ["Messages your body sends to show you how you feel", "Things you should ignore", "Only bad things", "Things only grown-ups have"]
+  options: ["Clues you can notice in your body", "Things you should ignore", "Only bad things", "Things that only grown-ups have"]
   answer: 0
-  explanation: "Body signals are the way your body tells you about your feelings! A racing heart, butterflies, clenched fists, or a big smile are all body signals."
+  explanation: "Body signals are clues. They can come with a feeling, a need, having moved or being ill. A racing heart can come with fear, joy or running, and what happened just before helps to work it out. A racing heart, butterflies, clenched fists, or a big smile are all body signals."
 
-- question: "Only bad feelings have body signals. Good feelings like happiness do not show in your body."
+- question: "Only hard feelings have body signals. Pleasant feelings like happiness do not show in your body."
   type: true-false
   answer: false
-  explanation: "This is not true. Happiness has body signals too! You might have bouncy legs, a big smile, or a warm feeling in your chest when you are happy."
+  explanation: "This is not true. Pleasant feelings can show in the body too. Some people notice this and some do not. You might have bouncy legs, a big smile, or a warm feeling in your chest when you are happy."
 
 - question: "Where do YOU feel your feelings in your body?"
   type: short-answer
-  answer: "I feel happy in my whole body, I feel angry in my fists, I feel scared in my belly"
-  explanation: "A good answer tells where different feelings show up in your body. Everyone is different, and that is okay. Your body's signals are uniquely yours."
+  answer: "I feel happy in my whole body. I feel angry in my fists. I do not know. Nowhere. Or no answer at all"
+  explanation: "For grown-ups: any answer is fine, also none, 'I do not know' or 'nowhere'. Do not mark it. Everyone is different, and that is okay. Your body's signals are uniquely yours."
 ```
 
 ## Explainer
 
-Your body is always sending you signals about your feelings. When you are nervous or scared, you might feel **butterflies in your tummy** or a racing heart. When you are angry, your **fists might clench** or your face might get hot. When you are happy, you might have a big smile or feel bouncy and jumpy. Your body has its own way of showing you what you are feeling inside.
+Your body can feel different when a feeling comes. When nervous or scared, some people get a fluttery tummy or a fast heart. When angry, some get tight hands or a hot face. When happy, some smile or feel bouncy. Some notice very little, and that is fine too. The same signs come at other times, like a fast heart after running or a hot face in the sun.
 
-Learning to notice these body signals is like learning a secret language your body speaks to you. When you feel butterflies, you know to say "I am nervous." When your fists clench, you know to say "I am angry." When you learn to read your body's signals early, you can understand your feelings before they get too big. It is easier to calm down anger before it explodes if you notice the first signs in your body.
+A body signal is a clue. It does not give you the answer by itself. Butterflies could mean you are nervous, excited or hungry. Tight fists could mean you are angry, cold or holding on to something. Ask yourself, "What just happened?" A grown-up can help you think. Noticing early may help you ask for what you need. Strong feelings still come, and that is okay.
 
 Here is something interesting: **not everyone feels their feelings in the same places.** One person might feel anger in their fists while another person feels it in their face. One friend might feel scared in their belly, while you feel it in your chest. Your body's signals are special and unique to you. That is perfect and normal!
 
-Another wonderful thing to know: **all feelings have body signals, not just the hard ones.** Happiness makes your legs bouncy. Excitement makes you wiggle. Love makes you feel warm. Even calm feelings like peacefulness have signals — maybe a relaxed jaw or soft shoulders. All the colors of feelings show up somewhere in your amazing body.
+Pleasant feelings can show in the body too, as hard ones can. When happy, some people feel bouncy, some warm and some quiet. When excited, some wiggle and some go still. When calm, shoulders or a jaw may feel loose. Some people notice nothing much, and they still have the feeling.
 
-When you learn to notice your body's signals, you become a body-feeling detective! You can pay attention to what your body is telling you and say what you need. "My heart is racing, and I am scared. I need a hug." Or "My fists are tight, and I am angry. I need to squeeze something." Your body knows so much — just listen!
+You can say what you notice, what you think it is and what you want. "My heart is fast and I heard a loud bang. I think I am scared. I want a hug." Or, "My hands are tight and my tower fell. I think I am angry. I want to squeeze a cushion." Not sure is fine too: "My tummy feels funny and I do not know why." Tell a grown-up if something hurts or does not stop.

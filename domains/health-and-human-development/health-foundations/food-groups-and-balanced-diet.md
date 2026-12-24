@@ -20,46 +20,68 @@ status: validated
 
 ## Core Idea
 
-Foods are organized into five major groups -- fruits, vegetables, grains, protein foods, and dairy -- because each group provides a different mix of nutrients your body needs. A balanced diet means eating foods from all five groups in the right proportions each day, not just eating the same foods over and over. The MyPlate model shows roughly how much of each group should fill your plate: about half fruits and vegetables, about a quarter grains, and about a quarter protein, with a small serving of dairy on the side. Understanding food groups is the foundation for making smart food choices and for later learning about specific nutrients like vitamins, minerals, and macronutrients.
+Foods that bring similar things to your body are put into groups. A common list has five: fruits, vegetables, grains, protein foods, and dairy (or soy drink with added calcium). Balanced means a mix from the groups over the day and the week. It does not mean the same amount of each, or every group at each meal. The groups help you to choose and to swap. People who leave out milk, meat or wheat can get what they need from other foods. No food is good or bad.
 
 ## How It's Best Learned
 
-Start with sorting activities: give students pictures of foods and have them sort into the five groups. Then introduce the MyPlate diagram and discuss why the sections are different sizes. Have students plan a balanced meal using all five groups. Compare typical meals they eat to the MyPlate model -- where are the gaps? Use food journals for a few days to see patterns.
+Work with made-up people. Nobody has to write down or show what they eat, there is no counting, and no food is good or bad. If you have a food allergy or a plan from a doctor, that comes first: never swap in a food you are allergic to. If you worry a lot about food or your body, or there is not always enough food at home, tell a grown-up you trust. It is not your fault. In the US a grown-up can call 211 to find food.
+
+1. Sort foods from pictures or a shopping list. Notice the ones that fit two groups, such as beans, which can be a protein food or a vegetable.
+2. Take a dish apart. Pizza has grain, dairy and vegetable.
+3. Plan a day for a made-up guest who has had breakfast and lunch. What has not turned up yet?
+4. Give the guest a limit: no milk, no meat, or little money.
+5. Draw two pictures of the same advice, the plate and the new pyramid. What is the same in both?
+
+If you are stuck, ask of each food: what is it made from?
 
 ## Common Misconceptions
 
-- Thinking that juice counts the same as whole fruit (juice lacks fiber and is easy to overconsume).
-- Believing that potatoes are vegetables in the same nutritional sense as leafy greens (they are starchy vegetables, closer to grains nutritionally).
-- Assuming "balanced" means equal portions of every food group -- the groups are intentionally unequal in recommended amounts.
+- You may think balanced means the same amount of each. It is a mix, and most advice shows a lot of vegetables and fruits.
+- You may think each meal needs every group. The day and the week count.
+- You may think juice is the same as fruit. Most of the fiber is gone, so have small amounts.
+- You may think a potato is no vegetable. It is one, with much starch, so it works in the body a lot like grains. Mix it with other vegetables.
+- You may think eggs are dairy. Dairy is made from milk.
+- You may think somebody who has no milk or meat cannot eat well. Other foods bring the same things.
+- You may think some foods are bad. Some are for most days, and some for now and then.
 
 ## Questions
 
 ```yaml
-- question: "A student's lunch is a turkey sandwich on white bread with a glass of milk. Which food group is missing from this meal?"
+- question: "A lunch is a turkey sandwich and a glass of milk. Which group has not turned up yet?"
   type: multiple-choice
-  options: ["Grains", "Protein", "Fruits or vegetables", "Dairy"]
+  options: ["Grains, such as bread", "Meat, eggs or beans", "Fruits and vegetables", "Milk, yogurt or cheese"]
   answer: 2
-  explanation: "The sandwich has grains (bread) and protein (turkey), and the milk covers dairy. What's missing is any fruit or vegetable. A balanced meal according to MyPlate should have fruits and vegetables filling about half the plate. Adding an apple or carrot sticks would complete this meal."
+  explanation: "Bread is grain, turkey is a protein food and milk is dairy. Fruits and vegetables can come with this meal, such as an apple or carrot sticks, or later in the day. No single meal has to have everything."
 
 - question: "A balanced diet means eating exactly the same amount of food from each of the five food groups."
   type: true-false
   answer: false
-  explanation: "The five food groups are not meant to be eaten in equal amounts. MyPlate shows that fruits and vegetables should make up about half your plate, grains about a quarter, and protein about a quarter, with a side of dairy. The proportions differ because your body needs different amounts of the nutrients each group provides."
+  explanation: "Balanced means a mix. Most advice shows a lot of vegetables and fruits and smaller parts of other groups. The plate used from 2011 to 2025 and the pyramid used since 2026 both do so. How much a person needs differs with age and with how much they move."
 
-- question: "Why are foods organized into groups instead of just listing individual foods you should eat?"
+- question: "Why do people put foods into groups?"
   type: short-answer
-  answer: "Foods within the same group provide similar types of nutrients, so grouping them helps people make substitutions and build variety. Instead of memorizing hundreds of individual foods, you can learn the five groups and choose different foods within each group to get the nutrients you need."
-  explanation: "The grouping system works because nutritional similarity within groups means any fruit can partially substitute for another fruit, any protein for another protein, and so on. This makes planning a balanced diet practical rather than requiring a rigid food list."
+  answer: "Foods in one group bring similar things to the body, so you can swap one for another and mix."
+  explanation: "No carrots in the shop? Another vegetable will do. You need not learn a long list. Foods in a group are alike, not the same, so eat different ones. With an allergy, check each swap."
 ```
 
 ## Explainer
 
-You already know that some foods are healthier than others -- you learned about making good food choices in earlier grades. Now you're ready to understand the system behind those choices: the five food groups.
+Each group brings something to your body.
 
-Every food you eat fits into one (or sometimes more) of five groups: **fruits**, **vegetables**, **grains**, **protein foods**, and **dairy**. These groups exist because the foods within each group deliver similar nutrients. Fruits and vegetables are packed with vitamins, minerals, and fiber. Grains provide energy through carbohydrates. Protein foods (meat, beans, eggs, nuts) supply the building blocks your body needs to grow and repair itself. Dairy provides calcium for strong bones. Each group does a job the others can't fully replace, which is why you need all five.
+**Fruits and vegetables** bring vitamins, minerals and fiber.
 
-The **MyPlate** model is the easiest way to remember how much of each group to eat. Imagine your dinner plate divided into four sections: about half the plate should be fruits and vegetables (with vegetables getting the slightly bigger share), about a quarter should be grains (ideally whole grains like brown rice or whole wheat bread), and about a quarter should be protein. A small circle off to the side represents dairy -- a glass of milk or a serving of yogurt. The sections aren't equal because your body needs more of some nutrients than others.
+**Grains**, such as bread, rice, noodles, oats and tortillas, give energy. Whole grains also give fiber.
 
-A common mistake is thinking "balanced" means "equal." It doesn't. Your body needs a lot of vitamins and fiber from fruits and vegetables, a moderate amount of energy from grains, a moderate amount of protein for growth and repair, and calcium from dairy. The proportions reflect what your body actually uses, not a fairness rule. Another mistake is thinking you must include every group at every single meal. What matters is the pattern across the whole day and week -- if lunch is light on vegetables, dinner can make up for it.
+**Protein foods**, such as meat, fish, eggs, beans and nuts, are building material for growing and mending.
 
-Understanding food groups gives you a practical tool you'll use for the rest of your life. When you learn about macronutrients (carbohydrates, protein, and fat), food labels, and calories, you'll see that each food group connects to these deeper nutritional concepts. For now, the five-group framework gives you a simple, reliable way to check whether your eating pattern is giving your body what it needs.
+**Dairy**, such as milk, yogurt and cheese, and soy drink with added calcium, bring calcium for bones.
+
+Some foods take a moment to place. Eggs are not dairy. Beans fit two groups. Oil, water and sugar fit none. Many dishes hold several groups, so ask what a dish is made from.
+
+People draw pictures of the mix. In the US, **MyPlate** was used from 2011 to 2025. It showed half vegetables and fruits, a quarter grains and a quarter protein foods, with dairy beside it. Since January 2026 the official US picture is an upside-down **pyramid**. Protein foods, dairy and fats, and vegetables and fruits are at the wide top, and whole grains are at the point. Experts argue about parts of it, and other countries draw their own. What they share is many vegetables and fruits, whole grains, foods with protein, and different kinds of each.
+
+If lunch has no vegetables, supper can. How much you need differs with age, with how much you move and from person to person.
+
+The groups do not tell whether a person is healthy. That is a question for a doctor.
+
+With a food allergy, never swap in a food you are allergic to. If somebody leaves out a whole group, a doctor or dietitian can help. If you worry a lot about food or your body, or there is not always enough food at home, tell a grown-up you trust. It is not your fault.

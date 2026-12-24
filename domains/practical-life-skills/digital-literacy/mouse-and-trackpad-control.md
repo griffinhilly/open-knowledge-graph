@@ -18,15 +18,27 @@ status: validated
 # Using a Mouse & Trackpad Effectively
 
 ## Core Idea
-A mouse or trackpad controls the pointer on screen to select and navigate. Proper technique helps you click accurately and reduces strain. Different clicks (single, double, right-click) do different things.
+A mouse or trackpad controls the pointer on screen to select and navigate. Proper technique helps you click accurately and reduces strain. One click, two quick clicks and a right-click do different things. On a touchpad the number of fingers counts: one finger moves the pointer, two fingers scroll, and a tap with two fingers opens a list.
 
 ## How It's Best Learned
-Practice clicking on targets of different sizes. Try double-clicking to open programs. Practice right-clicking to see context menus. Develop a hand position that feels natural.
+Take a touchpad and a page you only read. Keep your hand loose and your wrist straight.
+
+Slide one finger, and the pointer moves. Tap once to click; on some machines you must press, since tapping is turned off. Slide two fingers side by side up and down to scroll the page. On a map, move two fingers apart and together to make it bigger and smaller.
+
+Tap with two fingers for the list that the right button gives. On Windows you can also press in the lower right corner, on a Mac use Control and click, and on a Chromebook Alt and click.
+
+Press, stay down and slide to pull a file, using one made for practice.
+
+Then do one job on two devices, such as a mouse and a touchpad, and say what is the same. Change one setting, such as the pointer speed, and count your misses before and after.
+
+If you are stuck, use one finger only and go slowly. If the page scrolls the wrong way, that is a setting, not your mistake. Stop if anything hurts.
 
 ## Common Misconceptions
-- The pointer is moved by pressing keys. (It's moved by moving the mouse or finger on the trackpad.)
-- Double-click is always required to open things. (Context determines; often single-click works.)
-- Right-clicking will delete something. (Right-click shows options; you choose what to do.)
+- "One finger should scroll on a touchpad, as on a phone." On a touchpad it moves the pointer. Use two fingers.
+- "The screen of every laptop feels touch." Many do not.
+- "Two clicks are always needed to open things." Only icons in most computer windows need two. Links, buttons and phones need one.
+- "Right-clicking deletes something." It shows a list, and you choose.
+- "The pointer is too fast, so I am clumsy." The speed can be set.
 
 ## Questions
 
@@ -36,8 +48,8 @@ Practice clicking on targets of different sizes. Try double-clicking to open pro
   options:
     - "The file is immediately deleted"
     - "The file opens in its default program"
-    - "A context menu appears showing available actions — the file is unchanged until you choose an option"
-    - "The file is moved to a new folder"
+    - "A list appears, and the file stays as it is"
+    - "The file is moved into a brand new folder"
   answer: 2
   explanation: "Right-clicking opens a context menu — a list of things you can do to the item you clicked. Nothing happens to the file until you select an option from the menu. This is one of the most important things to understand about right-clicking: it is always safe to try, because it only shows options, never performs them automatically."
 
@@ -45,11 +57,11 @@ Practice clicking on targets of different sizes. Try double-clicking to open pro
   type: multiple-choice
   options:
     - "Press the spacebar to confirm the selection"
-    - "Double-click the file icon, or right-click and choose 'Open' — a single click only selects the file without opening it"
+    - "Double-click the icon, or right-click it and choose Open"
     - "Drag the file to a different location first"
     - "Click with two fingers at the same time to simulate a double-click"
   answer: 1
-  explanation: "On the desktop and in file managers, a single click selects an item (highlights it), while a double-click opens or launches it. The student has correctly selected the file but has not yet activated it. Double-clicking is the standard way to open files from the desktop. Note: this is different from web browser links, which typically open on a single click."
+  explanation: "On the desktop, one click only marks the file, and two quick clicks open it. A click with two fingers on a touchpad opens a list; it is not a double-click. Links on a web page open with one click."
 
 - question: "Right-clicking a file icon permanently changes or deletes the file."
   type: true-false
@@ -69,10 +81,10 @@ Practice clicking on targets of different sizes. Try double-clicking to open pro
 
 ## Explainer
 
-The mouse or trackpad acts as a bridge between your physical hand and the digital world on screen. When you move the mouse across your desk, the **pointer** (the small arrow on screen) moves a corresponding distance in the same direction. On a trackpad, dragging one or two fingers translates into the same kind of movement. The key insight is that the pointer is always exactly where your hand points it — there is no memorization involved, just physical coordination, like pointing at something with your finger.
+The mouse and the touchpad move the **pointer**, the small arrow on the screen. The pointer follows the movement, not the place: you can lift the mouse or your finger, set it down elsewhere and go on. On a touchpad one finger moves the pointer and two fingers scroll the page. The speed can be set, so your hand and the pointer do not go equally far. A touchscreen is different: there you touch the thing itself. Hold a finger on the thing for the list. Most mice have a small wheel that scrolls.
 
 Clicking is the action that makes things happen. A **single click** selects or highlights something — think of it as "touching" an object to indicate which one you mean. A **double-click** opens or activates something — it tells the computer "I don't just want to select this, I want to launch it." The distinction matters: clicking once on a file icon selects it; double-clicking opens it. Clicking once on a button or link is usually sufficient to activate it. When in doubt, try a single click first.
 
 **Right-clicking** opens a context menu — a list of things you *can* do to whatever you clicked on. This is one of the most powerful and underused techniques for new users. Right-clicking a file shows options like "open," "rename," "delete," "copy," and more. Right-clicking the desktop might show display settings. The menu is always context-sensitive, meaning it shows only the options that make sense for what you clicked. Nothing happens until you choose an option from the menu — right-clicking alone never deletes or changes anything.
 
-Accurate clicking develops with practice. When learning, slow down and aim deliberately — speed follows naturally. If you miss a button and click the wrong thing, the undo command (Ctrl+Z on most systems) reverses most accidental actions. Building the habit of clicking precisely rather than frantically clicking anywhere is the foundation for everything else you will do with a computer.
+Aim first, then click; speed comes with practice. After a wrong click, stop and look at what changed. **Undo** (Ctrl and Z, or on a Mac Command and Z) takes back many steps in a text or a folder. It does not take back a message you sent or a thing you bought. When a window asks a question, read it before you click.

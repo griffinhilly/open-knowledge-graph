@@ -1,0 +1,145 @@
+{
+ "title": "Number patterns and their rules",
+ "intro": "Your child is learning that rows of numbers follow different kinds of rules, and that a rule needs a start and what to do. A few numbers never settle the rule.",
+ "errors": {
+  "counts-on-by-one": {
+   "means": "Your child may have dropped the jump and gone back to ones.",
+   "next": "Ask how much it is from each number to the next. Add that again."
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may have lost the way the row runs.",
+   "next": "Ask, \"Do the numbers get larger or smaller?\""
+  },
+  "adds-the-first-step-again": {
+   "means": "Your child may expect every row to go on by adding the same.",
+   "next": "Write the jumps between the numbers and ask, \"Are they all the same?\""
+  },
+  "gives-the-step": {
+   "means": "Your child may have found the rule and stopped there.",
+   "next": "Say, \"That is the rule. Now use it once.\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip, or a guess.",
+   "next": "Write the jump between each two numbers."
+  },
+  "mixes-adding-and-multiplying": {
+   "means": "Your child may be mixing up the two kinds.",
+   "next": "Write the jumps. All the same means adding or taking away."
+  },
+  "takes-any-rule-for-the-same-jump": {
+   "means": "Your child may expect every row to have equal jumps.",
+   "next": "Write the jumps between the numbers and ask, \"Are they all the same?\""
+  },
+  "trusts-the-first-jumps": {
+   "means": "Your child may be looking at one jump only.",
+   "next": "Write down every jump, up to the last."
+  }
+ },
+ "tasks": {
+  "find-the-missing-number": {
+   "title": "Find the missing number",
+   "about": "This checks whether your child can find a missing number in rows that add, take away or double."
+  },
+  "what-kind-of-rule": {
+   "title": "What kind of rule?",
+   "about": "This checks whether your child can tell rows that add from rows that multiply and from others."
+  },
+  "say-it-so-that-nobody-can-get-it-wrong": {
+   "title": "Say the whole rule",
+   "materials": "Paper and pencil for each of you.",
+   "setup": "Only your child sees this row: {r} ... Sit so that you cannot see each other's paper.",
+   "say": "Say, \"Tell me a rule, so that I can write your row. I do just what you say.\" If no start is given, start at any other number. Compare rows and ask, \"What did I have to know? Is {v} in your row? At which place? And {u}?\" Start at {a}, add {s} each time. {v} is number {k} in the row: from {a} it is {d}, that is {k1} jumps of {s}. {u} is not in it.",
+   "watch": [
+    {
+     "see": "Tells the start and the jump.",
+     "means": "Your child may know that a rule needs both.",
+     "next": "Ask, \"Tell me a row that goes down.\""
+    },
+    {
+     "see": "Tells only: add {s}.",
+     "means": "That is half of the rule, and the usual thing to leave out.",
+     "next": "Show your row and say, \"I did what you said. What was missing?\""
+    },
+    {
+     "see": "Reads out all the numbers.",
+     "means": "That works for four numbers.",
+     "next": "Ask, \"And how do I know the fifth?\""
+    },
+    {
+     "see": "Says that {v} is number {k1} in the row.",
+     "means": "Your child may count the jumps and forget the first number.",
+     "next": "Ask, \"After one jump, at which place are you?\""
+    }
+   ]
+  },
+  "sticks-for-the-tenth-one": {
+   "title": "Sticks for the tenth",
+   "materials": "Toothpicks, or pencil lines on paper.",
+   "setup": "Build or draw {sh}. Make 1 of the {un} first, then 2, then 3.",
+   "say": "Your child counts the sticks for 1, 2 and 3 {un}. Ask, \"How many for 10 {un}? Can you tell without building it? And for 100? Where in the picture do you see your rule?\" The counts are {a}, {b}, {c}. 10 {un} need {t} and 100 {un} need {h}. The rule is {rule}.",
+   "watch": [
+    {
+     "see": "Finds a rule from the number of {un} and shows it in the picture.",
+     "means": "Your child may see how the shape is built.",
+     "next": "Ask, \"How many {un} can you make with 60 sticks? How many are left?\""
+    },
+    {
+     "see": "Goes on adding {s} up to ten {un}.",
+     "means": "That is right for 10 and too long for 100.",
+     "next": "Ask, \"How many times did you add {s}?\""
+    },
+    {
+     "see": "Says {w}.",
+     "means": "Your child may not have looked at what the shapes share and what is new each time.",
+     "next": "Build 2 {un} and compare with twice the sticks of 1."
+    },
+    {
+     "see": "Counts sticks inside the row twice.",
+     "means": "That is easy to do.",
+     "next": "Use another color for each new one."
+    }
+   ],
+   "safety": "Toothpicks are sharp. Keep the points away from eyes, and count them back in after. They are a choking risk for a child under 3 or one who mouths things: use pencil lines instead."
+  },
+  "same-start-another-rule": {
+   "title": "Same start, new rule",
+   "materials": "Paper and pencil.",
+   "setup": "Write {s}.",
+   "say": "Ask, \"How could this go on? What rule are you using? Give the next two numbers. Can you find another rule that starts the same way? Which of the two is right? What would you have to know to be sure?\" Both are, if the rule fits the numbers you can see. One: {r1}, giving {x1}, {y1}. Two: {r2}, giving {x2}, {y2}. Other rules are possible. Only the rule itself settles it.",
+   "watch": [
+    {
+     "see": "Finds two rules that both fit.",
+     "means": "Your child may know that a few numbers do not fix a rule.",
+     "next": "Ask, \"Can you write a rule that nobody can misread?\""
+    },
+    {
+     "see": "Finds one and says that it is the only one.",
+     "means": "Most people do at first.",
+     "next": "Show {x2} as the next number and ask, \"Which rule could that be?\""
+    },
+    {
+     "see": "Makes up a third rule that fits.",
+     "means": "That is right.",
+     "next": "Test it together on every number in the row."
+    },
+    {
+     "see": "Goes on with any numbers, with no rule.",
+     "means": "Your child may take it as a guessing game.",
+     "next": "Ask, \"How would I find the tenth number?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "What happens from each number to the next? Tap one. Then tap the check mark.",
+  "kind.add": "Every jump is the same size.",
+  "kind.times": "Each number is multiplied by the same number to give the next.",
+  "kind.other": "The jumps are not equal, and the numbers are not multiplied by the same number.",
+  "kind.half": "Each number is half of the one before.",
+  "kind.grow": "The jumps change by the same amount each time.",
+  "kind.prev": "From the third number on, each is the sum of the two before it.",
+  "kind.turns": "It takes turns: up by one amount, then down by a smaller one.",
+  "kind.turns2": "It takes turns: double, then take away 3.",
+  "kind.third": "Each number is the one before divided by 3."
+ }
+}

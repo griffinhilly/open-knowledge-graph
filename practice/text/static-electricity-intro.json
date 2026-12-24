@@ -1,0 +1,174 @@
+{
+ "title": "Static electricity",
+ "intro": "Your child is learning that rubbing can move a little charge from one thing to another. Unlike charges pull together, like charges push apart, and a charged thing also pulls paper or water.",
+ "errors": {
+  "like-charges-pull": {
+   "means": "The rule goes against the idea that like goes with like.",
+   "next": "Rub two things in the same way and ask, \"Are they charged alike?\""
+  },
+  "plain-is-not-pulled": {
+   "means": "The rule speaks of two charges only. In one study only 5 of 80 students explained the paper bits well.",
+   "next": "Hold a rubbed comb near paper that nobody rubbed."
+  },
+  "rubbing-makes-charge": {
+   "means": "The charge was not there to see before, so it may seem new.",
+   "next": "Ask, \"If the comb gained some, where did it come from?\""
+  },
+  "heat-does-it": {
+   "means": "Rubbing does make things warm.",
+   "next": "Warm the comb in your hands without rubbing. Ask, \"Does it pull?\""
+  },
+  "mixes-with-magnets": {
+   "means": "Both pull without touch, so your child may take it for magnetism.",
+   "next": "Ask, \"Does a magnet pick up paper?\""
+  },
+  "damp-helps": {
+   "means": "Water and electricity belong together in warnings, so your child may think water helps.",
+   "next": "Breathe on the comb and try again."
+  },
+  "another-kind": {
+   "means": "One shocks for a moment and one runs a lamp, so they may seem to be two things.",
+   "next": "Ask, \"What moves in a spark? What moves in a wire?\""
+  },
+  "plain-means-empty": {
+   "means": "No extra charge sounds like no charge.",
+   "next": "Draw a spoon with five plus and five minus signs. Ask, \"How much is left over?\""
+  },
+  "comb-always-charged": {
+   "means": "Your child may have seen a comb pull only after combing.",
+   "next": "Try it with a comb that has lain about all day."
+  }
+ },
+ "tasks": {
+  "together-or-apart": {
+   "title": "Together or apart",
+   "about": "Your child says whether two things pull together or push apart."
+  },
+  "what-did-rubbing-do": {
+   "title": "What rubbing did",
+   "about": "Your child explains what rubbing does."
+  },
+  "a-pull-without-touch": {
+   "title": "Pull without touch",
+   "materials": "A plastic comb or ruler, something of wool or clean, dry hair, and {target}.",
+   "setup": "Choose a dry day. Do it first without rubbing: {how}.",
+   "say": "\"What happens?\" Nothing should yet. Rub the comb hard on the wool or hair, about twenty strokes. \"What will happen now?\" Then {how}. What happens: {result}. \"Did we rub this one too? So what is doing the pulling? Is it a magnet? How could you test that?\"",
+   "watch": [
+    {
+     "see": "Says the rubbed comb pulls, though the other thing was not rubbed.",
+     "means": "Your child sees that one charged thing is enough.",
+     "next": "Ask, \"What else will it pull?\" Test five things."
+    },
+    {
+     "see": "Says it is a magnet.",
+     "means": "Both pull without touch.",
+     "next": "Ask, \"What does a magnet pick up?\" It picks up iron and steel, not paper, water or an aluminum can."
+    },
+    {
+     "see": "Nothing happens after rubbing.",
+     "means": "The air is damp, the comb is wet or oily, or there were too few strokes.",
+     "next": "Dry the comb, rub it on wool and hold it nearer."
+    },
+    {
+     "see": "The bits jump off again, or fly away.",
+     "means": "They picked up charge from the comb. Now they are alike.",
+     "next": "Ask, \"What does the rule say about like charges?\""
+    }
+   ],
+   "safety": "Use a comb of their own for each person. Keep the tiny scraps from a child under 3 or one who mouths things. Use cold water only and wipe up drops. No plugs, wires or sockets in this: that electricity can kill. If you test with a magnet: small magnets are dangerous when swallowed, as two or more can pull together through the gut and tear it. Use only magnets too big to swallow, in one piece, with nothing that can come loose. Never use magnet balls or a magnet out of a broken toy. Count them before and after, then put them out of reach. If one is swallowed, or maybe swallowed, even one: go to the emergency room at once and do not wait for signs. Give nothing to eat or drink, and do not make your child vomit. Call Poison Help at 1-800-222-1222, and 911 if your child has trouble breathing. Keep magnets away from a pacemaker or other medical device, and from bank cards."
+  },
+  "two-tapes": {
+   "title": "Two tapes",
+   "materials": "Clear sticky tape, a smooth, dry table and scissors.",
+   "setup": "Cut two strips as long as a hand, with one end of each folded over as a handle.",
+   "say": "\"Now {make}.\" Hold them by the handles, hanging down, and bring them near each other, not touching. \"Together or apart?\" What usually happens: {does}. \"What must the charges be, alike or unlike? How do you know?\"",
+   "watch": [
+    {
+     "see": "Reasons from what they do to what the charges are.",
+     "means": "Your child uses the rule backward, which is harder.",
+     "next": "Ask, \"What will each strip do near your hand?\" Both are pulled, since a hand has no extra charge."
+    },
+    {
+     "see": "Says they are sticky, so of course they stick.",
+     "means": "That is a fair thought.",
+     "next": "Hold them with the smooth sides facing. Ask, \"Does it still happen?\""
+    },
+    {
+     "see": "Both only curl to the hand.",
+     "means": "A hand pulls any charged strip.",
+     "next": "Hold them by the very end, arms out."
+    },
+    {
+     "see": "Nothing happens.",
+     "means": "The air is damp, or they were pulled off too slowly.",
+     "next": "Use new strips and pull faster."
+    }
+   ],
+   "safety": "Use the scissors sitting down. Keep tape off skin, hair and painted walls."
+  },
+  "why-did-it-fail": {
+   "title": "Why did it fail",
+   "materials": "A plastic comb or ruler that works well with bits of paper, wool or dry hair, and a slightly damp cloth.",
+   "setup": "Check that it works: rub, then lift some bits.",
+   "say": "\"Watch what I do now.\" Rub the comb again, then {spoil}. Hold it over the bits. Few or none come. \"What did I change? Why might that matter?\" Your child plans a test with only one thing changed. (The reason: {why}.) \"Why are there more little shocks in winter?\" (Heated winter air indoors is often very dry.)",
+   "watch": [
+    {
+     "see": "Changes one thing and leaves the rest.",
+     "means": "Your child is planning a fair test.",
+     "next": "Ask, \"How many times will you try before you believe it?\""
+    },
+    {
+     "see": "Says the comb is used up or broken.",
+     "means": "Your child may be thinking of a battery.",
+     "next": "Dry it, rub it again and see."
+    },
+    {
+     "see": "It still works.",
+     "means": "It is not damp enough, and the charge is still there.",
+     "next": "Do it once more, slowly."
+    },
+    {
+     "see": "Says water makes electricity stronger.",
+     "means": "This comes from warnings about sockets, and those are right.",
+     "next": "Say, \"Near a socket wet hands are dangerous, as water lets charge through. That is why it leaks away here.\""
+    }
+   ],
+   "safety": "Use nothing with a plug, wire or socket. Keep the tiny scraps from a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "pull-push": "Do they pull together or push apart? Tap one. Then tap the check mark.",
+  "pull-push.t": "Plus and minus pull each other. A charged thing also pulls things with no extra charge.",
+  "pull-push.a": "Both have the same kind of charge, and like charges push each other away.",
+  "pull-push.bits": "The paper has no extra charge, and still the charged comb pulls it.",
+  "pull-push.swap": "One gained minus and the other lost it. Now they are unlike.",
+  "static.where-from": "Where did it come from? Tap one. Then tap the check mark.",
+  "static.where-from.why": "Charge moved from the wool to the comb. Nothing was made.",
+  "static.left-wool": "What is the scarf like now? Tap one. Then tap the check mark.",
+  "static.left-wool.why": "Before, plus and minus were equal. Now some minus is gone, so there is more plus than minus.",
+  "static.wall": "Why does it stick? Tap one. Then tap the check mark.",
+  "static.wall.why": "Charges in the wall shift a tiny bit toward or away from the balloon. That is enough for a pull.",
+  "static.magnet": "Would a magnet pick them up as well? Tap one. Then tap the check mark.",
+  "static.magnet.why": "A magnet pulls iron and steel, not paper. This pull comes from electric charge.",
+  "static.damp": "When does it work better? Tap one. Then tap the check mark.",
+  "static.damp.why": "In damp air the charge leaks away.",
+  "static.spark": "What happened? Tap one. Then tap the check mark.",
+  "static.spark.why": "Your body had picked up extra charge. It jumped through the air as a spark.",
+  "static.lightning": "What do they have in common? Tap one. Then tap the check mark.",
+  "static.lightning.why": "In both, built-up charge jumps through the air. Lightning is immensely stronger and can kill.",
+  "static.wire": "What is the same in both? Tap one. Then tap the check mark.",
+  "static.wire.why": "In static electricity charge has built up in one place. In a lit lamp it keeps moving round.",
+  "static.hairs": "What do you know about their charge? Tap one. Then tap the check mark.",
+  "static.hairs.why": "They push each other away, and only like charges do that.",
+  "static.straws": "What do they do? Tap one. Then tap the check mark.",
+  "static.straws.why": "Both got the same kind of charge from the same cloth.",
+  "static.equal": "What do we say about it? Tap one. Then tap the check mark.",
+  "static.equal.why": "The charges are there, and they balance. Most things are like that.",
+  "static.wet": "What does it do now? Tap one. Then tap the check mark.",
+  "static.wet.why": "On a wet comb the charge leaks away.",
+  "static.proof": "What shows that it is not? Tap one. Then tap the check mark.",
+  "static.proof.why": "Magnets pull things without touch as well, but they do not pull paper.",
+  "static.not-rubbed": "What do the bits do? Tap one. Then tap the check mark.",
+  "static.not-rubbed.why": "Plus and minus are balanced in the comb until something rubs it."
+ }
+}

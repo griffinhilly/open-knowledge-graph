@@ -1,0 +1,322 @@
+{
+ "topic": "even-and-odd-patterns",
+ "understand": {
+  "turns": "even and odd take turns, with no exception",
+  "last": "only the ones digit decides, since every ten is five pairs",
+  "size": "large or small has nothing to do with it",
+  "zero": "0 is even"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells odd from even up to 99"
+  },
+  "large": {
+   "claim": "recognize",
+   "does": "does the same with long numbers"
+  },
+  "predict": {
+   "claim": "produce",
+   "does": "uses the taking turns to look ahead"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains why only the last digit matters"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses odd and even for house numbers"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "mixes up odd and even",
+   "suggests": "may be a slip, or a guess between two",
+   "next": "say: even, none left; odd, one left"
+  },
+  "first-digit-decides": {
+   "looks": "goes by the first digit, so 74 is odd",
+   "suggests": "may not know which digit decides",
+   "next": "cover all but the last digit"
+  }
+ },
+ "tasks": [
+  {
+   "id": "odd-or-even",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "number",
+    "groups": {
+     "even": "even",
+     "odd": "odd"
+    },
+    "fresh": "parity",
+    "max": 99
+   },
+   "items": 8
+  },
+  {
+   "id": "odd-or-even-with-long-numbers",
+   "can": "large",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "number",
+    "groups": {
+     "even": "even",
+     "odd": "odd"
+    },
+    "fresh": "parity",
+    "max": 9999
+   },
+   "items": 8
+  },
+  {
+   "id": "who-will-say-it",
+   "can": "predict",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 17,
+      "two": "you",
+      "kind": "odd",
+      "three": "your child",
+      "r": "two after a full round"
+     },
+     {
+      "n": 20,
+      "two": "your child",
+      "kind": "even",
+      "three": "your child",
+      "r": "two after a full round"
+     },
+     {
+      "n": 25,
+      "two": "you",
+      "kind": "odd",
+      "three": "you",
+      "r": "one after a full round"
+     },
+     {
+      "n": 27,
+      "two": "you",
+      "kind": "odd",
+      "three": "the third player",
+      "r": "the end of a full round"
+     }
+    ]
+   },
+   "materials": "none | a toy or another person as the third player",
+   "setup": "you say 1, your child says 2, you say 3, and so on",
+   "ask": "stop after 6 | ask: who will say {n}? how do you know, without counting on? | then count and see | then a third player joins after your child, start again from 1 | ask: does it still go by odd and even? who will say {n} now? | answer: with two: {two}, for {n} is {kind} | with three: {three}; {n} is {r}",
+   "watch": [
+    {
+     "see": "says it from odd and even, with two players",
+     "means": "may use the taking turns of odd and even",
+     "next": "ask: who will say 99? and 100?"
+    },
+    {
+     "see": "counts on to find out",
+     "means": "right and slow",
+     "next": "ask: which numbers have you said so far? what is the same about them?"
+    },
+    {
+     "see": "uses odd and even with three players too",
+     "means": "the rule was for two",
+     "next": "write down who says 1 to 9: which numbers does the third player say?"
+    },
+    {
+     "see": "finds that the third player says 3, 6, 9",
+     "means": "a pattern of threes",
+     "next": "ask: and the one who says 1?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "which-side-of-the-street",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 14,
+      "b": 58,
+      "s": "the same side",
+      "ka": "even",
+      "kb": "even",
+      "nx": 16,
+      "pv": 12
+     },
+     {
+      "a": 26,
+      "b": 73,
+      "s": "the other side",
+      "ka": "even",
+      "kb": "odd",
+      "nx": 28,
+      "pv": 24
+     },
+     {
+      "a": 9,
+      "b": 46,
+      "s": "the other side",
+      "ka": "odd",
+      "kb": "even",
+      "nx": 11,
+      "pv": 7
+     },
+     {
+      "a": 31,
+      "b": 75,
+      "s": "the same side",
+      "ka": "odd",
+      "kb": "odd",
+      "nx": 33,
+      "pv": 29
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw a street with houses on both sides | on many streets the odd numbers are on one side and the even numbers on the other: this is such a street | write {a} on a house",
+   "ask": "ask: what numbers have the two houses next to it on the same side? | then: on which side is number {b}? how do you know? | then: is there a house 0 that would fit in? on which side? | answer: {pv} and {nx} | {b} is on {s}: {a} is {ka}, {b} is {kb} | 0 is even",
+   "watch": [
+    {
+     "see": "goes by odd and even, not by counting houses",
+     "means": "may use the rule in a new place",
+     "next": "next time you are out: check a real street; some streets are numbered in another way"
+    },
+    {
+     "see": "says that {b} is far away, so you cannot tell",
+     "means": "may think about distance",
+     "next": "ask: which numbers can never be on this side?"
+    },
+    {
+     "see": "says that 0 is neither, because it is nothing",
+     "means": "a very common idea | 0 fits the taking turns: 0, 1, 2 is even, odd, even",
+     "next": "count back by twos: 6, 4, 2, and then?"
+    },
+    {
+     "see": "writes {a} and one more, or one less, for a house next to it",
+     "means": "may count by ones",
+     "next": "ask: who lives across the street?"
+    }
+   ],
+   "safety": "look at real house numbers from the sidewalk, together"
+  },
+  {
+   "id": "why-only-the-last-digit",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 34,
+      "l": 4,
+      "t": 3,
+      "k": "even",
+      "e": "no one is left over"
+     },
+     {
+      "n": 57,
+      "l": 7,
+      "t": 5,
+      "k": "odd",
+      "e": "one is left over"
+     },
+     {
+      "n": 72,
+      "l": 2,
+      "t": 7,
+      "k": "even",
+      "e": "no one is left over"
+     },
+     {
+      "n": 95,
+      "l": 5,
+      "t": 9,
+      "k": "odd",
+      "e": "one is left over"
+     },
+     {
+      "n": 38,
+      "l": 8,
+      "t": 3,
+      "k": "even",
+      "e": "no one is left over"
+     },
+     {
+      "n": 63,
+      "l": 3,
+      "t": 6,
+      "k": "odd",
+      "e": "one is left over"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw {n} as lines and dots: {t} long lines, ten in each, and {l} dots",
+   "ask": "say: everybody in this picture looks for a partner | ask: how many pairs are in one line? is anybody in a line left over? | cover all the lines | ask: what do you still have to look at? so is {n} even or odd? | then: and what about 1 million and {l}? | answer: a line of ten is 5 pairs, always | only the {l} counts: {n} is {k}, {e} | so is 1 million and {l}",
+   "watch": [
+    {
+     "see": "says that tens always pair up, so only the ones matter",
+     "means": "may know why the short way works",
+     "next": "ask: why does the same hold for hundreds?"
+    },
+    {
+     "see": "goes by the last digit, no reason",
+     "means": "may know the rule only",
+     "next": "draw one line as ten dots and ring the pairs"
+    },
+    {
+     "see": "goes by the first digit, or by most of the digits",
+     "means": "may think every digit has a say",
+     "next": "cover all but the dots"
+    },
+    {
+     "see": "pairs up everything one by one",
+     "means": "right and slow",
+     "next": "ask: what did you find in each line?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "first pairs, sharing, steps": "even-and-odd-numbers",
+  "odd and even in sums": "odd-and-even-numbers-patterns-3rd"
+ },
+ "sources": [
+  "https://mrbartonmaths.com/odd-and-even-number-probing-questions/",
+  "https://www.terc.edu/?p=48110"
+ ],
+ "lines": {
+  "number": "Is this number odd or even?",
+  "number.even": "the last digit is 0, 2, 4, 6 or 8; everything makes pairs",
+  "number.odd": "the last digit is 1, 3, 5, 7 or 9; one is left over"
+ }
+}

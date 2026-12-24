@@ -48,7 +48,7 @@ Sealing round a hot flue is for a heating professional. If gas, oil or wood burn
   options:
     - "Yes, caulk works in any gap"
     - "No, a door edge needs weatherstripping"
-    - "Yes, if you use silicone caulk"
+    - "Yes, if you use a silicone caulk"
     - "No, only a new door will help"
   answer: 1
   explanation: "A door edge moves every day. Caulk sticks to both sides, so it would tear or glue the door shut. Weatherstripping is squeezed and springs back. Foam tape, V-strip and door sweeps are kinds of it."

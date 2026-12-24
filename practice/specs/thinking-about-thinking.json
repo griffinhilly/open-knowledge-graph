@@ -1,0 +1,554 @@
+{
+ "topic": "thinking-about-thinking",
+ "understand": {
+  "notice": "you can notice what your mind is doing: guessing, remembering, mixing things up, drifting off",
+  "sure": "feeling sure and being right are two things; a check tells",
+  "test": "reading something again makes it feel known; saying it without the book shows whether it is",
+  "use": "noticing helps when you do something with it: ask, slow down, try another way",
+  "kind": "being stuck or wrong is a part of thinking and does not mean that you are not clever",
+  "worry": "a thought is not a fact; a thought that scares you or keeps coming back can be told to a grown-up"
+ },
+ "can": {
+  "notice": {
+   "claim": "recognize",
+   "does": "tells noticing one’s own thinking from other remarks"
+  },
+  "help": {
+   "claim": "explain",
+   "does": "picks a step that fits the trouble"
+  },
+  "sure": {
+   "claim": "transfer",
+   "does": "says how sure, checks, and compares"
+  },
+  "first": {
+   "claim": "explain",
+   "does": "stops at a first answer that comes too fast"
+  },
+  "recall": {
+   "claim": "produce",
+   "does": "finds out what is still in the mind without looking"
+  }
+ },
+ "errors": {
+  "thing-for-thinking": {
+   "looks": "takes a remark about the world for one about thinking",
+   "suggests": "may go by a word such as hard or right",
+   "next": "ask: does it tell what is going on in the mind?"
+  },
+  "thinking-for-thing": {
+   "looks": "misses that somebody notices their own thinking",
+   "suggests": "may look for the word think",
+   "next": "ask: what has this person found out about their own mind?"
+  },
+  "does-the-same-again": {
+   "looks": "picks more of what did not work",
+   "suggests": "may think that trying harder always helps",
+   "next": "ask: what would be different this time?"
+  },
+  "trusts-the-feeling-of-knowing": {
+   "looks": "takes feeling sure for knowing",
+   "suggests": "common at every age",
+   "next": "ask: how could you find out before it matters?"
+  },
+  "gives-it-away": {
+   "looks": "gives up, or lets somebody else do the thinking",
+   "suggests": "may feel stuck",
+   "next": "ask: what is the smallest thing you could ask or try?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "noticing-or-not",
+   "can": "notice",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "notice",
+    "groups": {
+     "yes": "noticing their own thinking",
+     "no": "talking about something else"
+    },
+    "items": [
+     {
+      "t": "I read the page, but I was dreaming about lunch.",
+      "g": "yes",
+      "e": {
+       "no": "thinking-for-thing"
+      }
+     },
+     {
+      "t": "I keep mixing up b and d.",
+      "g": "yes",
+      "e": {
+       "no": "thinking-for-thing"
+      }
+     },
+     {
+      "t": "That was a guess. I did not work it out.",
+      "g": "yes",
+      "e": {
+       "no": "thinking-for-thing"
+      }
+     },
+     {
+      "t": "I was sure, and now I am not.",
+      "g": "yes",
+      "e": {
+       "no": "thinking-for-thing"
+      }
+     },
+     {
+      "t": "It helps me to draw the problem.",
+      "g": "yes",
+      "e": {
+       "no": "thinking-for-thing"
+      }
+     },
+     {
+      "t": "I remember it better when I say it aloud.",
+      "g": "yes",
+      "e": {
+       "no": "thinking-for-thing"
+      }
+     },
+     {
+      "t": "I got lost at the second step.",
+      "g": "yes",
+      "e": {
+       "no": "thinking-for-thing"
+      }
+     },
+     {
+      "t": "The answer popped up so fast that I had better check it.",
+      "g": "yes",
+      "e": {
+       "no": "thinking-for-thing"
+      }
+     },
+     {
+      "t": "I only looked for proof that I was right.",
+      "g": "yes",
+      "e": {
+       "no": "thinking-for-thing"
+      }
+     },
+     {
+      "t": "The word is on the tip of my tongue.",
+      "g": "yes",
+      "e": {
+       "no": "thinking-for-thing"
+      }
+     },
+     {
+      "t": "With music on, I lose my place in the book.",
+      "g": "yes",
+      "e": {
+       "no": "thinking-for-thing"
+      }
+     },
+     {
+      "t": "I see a picture of a boat on this page.",
+      "g": "no",
+      "e": {
+       "yes": "thing-for-thinking"
+      }
+     },
+     {
+      "t": "The letter b has a round part.",
+      "g": "no",
+      "e": {
+       "yes": "thing-for-thinking"
+      }
+     },
+     {
+      "t": "I have a puzzle with 100 pieces.",
+      "g": "no",
+      "e": {
+       "yes": "thing-for-thinking"
+      }
+     },
+     {
+      "t": "I wrote a 12 on the line.",
+      "g": "no",
+      "e": {
+       "yes": "thing-for-thinking"
+      }
+     },
+     {
+      "t": "Tomorrow we go to the pool.",
+      "g": "no",
+      "e": {
+       "yes": "thing-for-thinking"
+      }
+     },
+     {
+      "t": "I heard a hard knock on the door.",
+      "g": "no",
+      "e": {
+       "yes": "thing-for-thinking"
+      }
+     },
+     {
+      "t": "I drew a boat with chalk.",
+      "g": "no",
+      "e": {
+       "yes": "thing-for-thinking"
+      }
+     },
+     {
+      "t": "I have a test on Friday.",
+      "g": "no",
+      "e": {
+       "yes": "thing-for-thinking"
+      }
+     },
+     {
+      "t": "My brother is good at chess.",
+      "g": "no",
+      "e": {
+       "yes": "thing-for-thinking"
+      }
+     },
+     {
+      "t": "I sat down on the second step of the stairs.",
+      "g": "no",
+      "e": {
+       "yes": "thing-for-thinking"
+      }
+     },
+     {
+      "t": "I turned the radio down.",
+      "g": "no",
+      "e": {
+       "yes": "thing-for-thinking"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-would-help",
+   "can": "help",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "help",
+    "items": [
+     {
+      "id": "dream",
+      "show": "Ana gets to the end of the page. She has no idea what it said.",
+      "a": "Go back to the last line that she remembers.",
+      "no": {
+       "Read on, and hope that it gets clear.": "does-the-same-again",
+       "Be happy: the page is done.": "trusts-the-feeling-of-knowing"
+      }
+     },
+     {
+      "id": "words",
+      "show": "Ben has read his list of ten words four times. It feels easy. The quiz is tomorrow.",
+      "a": "Cover it and write them down.",
+      "no": {
+       "Read the list a fifth and a sixth time.": "does-the-same-again",
+       "Stop, because it feels easy.": "trusts-the-feeling-of-knowing"
+      }
+     },
+     {
+      "id": "stuck",
+      "show": "Lea has tried the same way three times. The sum still does not come out.",
+      "a": "Try it with smaller numbers, or draw it.",
+      "no": {
+       "Do the very same thing, but faster.": "does-the-same-again",
+       "Write any number.": "gives-it-away"
+      }
+     },
+     {
+      "id": "fast",
+      "show": "Tom has the answer after one second. The puzzle says: “Careful, a trick.”",
+      "a": "Read the question once more.",
+      "no": {
+       "Keep it: the first idea is the best.": "trusts-the-feeling-of-knowing",
+       "Ask his sister to solve it.": "gives-it-away"
+      }
+     },
+     {
+      "id": "mix",
+      "show": "Kim keeps mixing up left and right on the map.",
+      "a": "Mark one side with a sticker.",
+      "no": {
+       "Tell herself to be cleverer.": "does-the-same-again",
+       "Let others read all maps from now on.": "gives-it-away"
+      }
+     },
+     {
+      "id": "ask",
+      "show": "Max did not understand the word “orbit” in the story. The rest is clear.",
+      "a": "Ask or look up that one word.",
+      "no": {
+       "Say that he understood nothing at all.": "gives-it-away",
+       "Pretend that he knows it.": "trusts-the-feeling-of-knowing"
+      }
+     },
+     {
+      "id": "friend",
+      "show": "Zoe thinks Sam is angry with her. He has not said so.",
+      "a": "Ask Sam how he is feeling today.",
+      "no": {
+       "Be sure of it.": "trusts-the-feeling-of-knowing",
+       "Think about it all evening.": "does-the-same-again"
+      }
+     },
+     {
+      "id": "sleep",
+      "show": "Omar cannot get the poem into his head tonight. He is very tired.",
+      "a": "Sleep, and try again tomorrow.",
+      "no": {
+       "Repeat it until midnight.": "does-the-same-again",
+       "Decide that he is no good at poems.": "gives-it-away"
+      }
+     },
+     {
+      "id": "noise",
+      "show": "Ida reads by the open door. After each noise she starts the line again.",
+      "a": "Find a quieter place.",
+      "no": {
+       "Start the line again each time.": "does-the-same-again",
+       "Say that she cannot read.": "gives-it-away"
+      }
+     },
+     {
+      "id": "wrong",
+      "show": "Leo was sure, and it was wrong.",
+      "a": "Find out at which step it went wrong.",
+      "no": {
+       "Be sure again next time, only louder.": "trusts-the-feeling-of-knowing",
+       "Never answer again.": "gives-it-away"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-sure-are-you",
+   "can": "sure",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "How many steps is it from this chair to the door?",
+      "b": "Which is longer: the way around this cup, or the cup from bottom to top? (Test it with a strip of paper.)",
+      "c": "How many spoons are in the drawer?",
+      "s": "a grown-up looks into the drawer first and takes out knives"
+     },
+     {
+      "a": "How many letters are in the longest word on this page?",
+      "b": "What stands on the last page of this book?",
+      "c": "How many pages does it have?",
+      "s": "none"
+     },
+     {
+      "a": "How many windows does your home have?",
+      "b": "Which holds more: this cup or that bowl?",
+      "c": "What color is the front of the building across the street?",
+      "s": "cup and bowl of plastic; wipe up spilled water; look out of the window with both feet on the floor"
+     },
+     {
+      "a": "How many seconds can a coin spin on the table?",
+      "b": "Which is heavier: this book or this shoe?",
+      "c": "How many coins fit on this sheet of paper in one layer?",
+      "s": "coins: choking risk for a child under 3 or one who mouths things"
+     }
+    ]
+   },
+   "materials": "paper | pencil | what the questions name",
+   "setup": "write three questions: {a} {b} {c}",
+   "ask": "for each one, both of you write an answer and how sure you are: 0 for a pure guess, 1 for a bit sure, 2 for quite sure, 3 for completely sure | then check all three | ask: were you right more often where you were surer? where did the feeling fool you?",
+   "watch": [
+    {
+     "see": "was sure and right, unsure and wrong",
+     "means": "the feeling of being sure fits well today",
+     "next": "ask: how did you know that you did not know?"
+    },
+    {
+     "see": "was very sure and wrong",
+     "means": "happens to everybody; it is the most useful line on the paper",
+     "next": "ask: where did that feeling come from?"
+    },
+    {
+     "see": "writes 3 everywhere",
+     "means": "may think that being unsure is bad",
+     "next": "write an honest 0 yourself and say it aloud"
+    },
+    {
+     "see": "writes 0 everywhere, though right",
+     "means": "may not trust the own thinking yet",
+     "next": "ask: what made you write just this number? then it was not a pure guess"
+    }
+   ],
+   "safety": "safety for these questions: {s}"
+  },
+  {
+   "id": "the-first-answer-and-the-second",
+   "can": "first",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "A farmer has 7 ducks. All but 3 fly away. How many are left?",
+      "f": "4",
+      "a": "3: all but 3 means that 3 stay"
+     },
+     {
+      "p": "Ana’s father has three children. Two are called Mo and Bo. What is the third one called?",
+      "f": "something like Jo",
+      "a": "Ana"
+     },
+     {
+      "p": "It takes 5 minutes to boil one egg. How long does it take to boil 3 eggs together in one pot?",
+      "f": "15 minutes",
+      "a": "5 minutes: they boil at the same time"
+     },
+     {
+      "p": "You are in a race and pass the runner in second place. Which place are you in now?",
+      "f": "first",
+      "a": "second: the first runner is still ahead"
+     },
+     {
+      "p": "A ladybug is at the bottom of a wall 5 feet high. Each day it climbs 3 feet, and each night it slides down 2. On which day does it get to the top?",
+      "f": "day 5",
+      "a": "day 3: it starts day 3 at 2 feet and climbs 3"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "read it aloud, just once: {p}",
+   "ask": "say: what popped into your head first? just say it, it need not be right | many people say {f} | then: read it again slowly, or draw it. do you stay with it? | answer: {a} | ask: what in the words led you there? how could you notice that the next time?",
+   "watch": [
+    {
+     "see": "finds what fooled the first idea",
+     "means": "may watch the own thinking",
+     "next": "ask: make a puzzle of your own that fools me"
+    },
+    {
+     "see": "has it right at once",
+     "means": "may know it, or read with care",
+     "next": "ask: which wrong answer would many people give, and why?"
+    },
+    {
+     "see": "is cross about being fooled",
+     "means": "the puzzle is made for that",
+     "next": "say that these catch grown-ups as well, and tell of one that caught you"
+    },
+    {
+     "see": "stays with the first answer",
+     "means": "may not see yet what the words say",
+     "next": "act it out or draw it, one step at a time"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "close-the-book",
+   "can": "recall",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a page of a book that your child finds interesting"
+     },
+     {
+      "w": "how to play a game that you both know"
+     },
+     {
+      "w": "the way to a place you often go to"
+     },
+     {
+      "w": "a short video or a program that you watched today"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "choose something to remember: {w} | first your child says how much of it will be left: a lot, half, a little",
+   "ask": "put it away | your child tells or draws all that comes to mind, with no help | then look again: what was there? what was missing? what had changed? | ask: how close was your guess? | try the same again tomorrow, without looking first",
+   "watch": [
+    {
+     "see": "remembers less than expected",
+     "means": "that is what looking away is good for: now it is clear what to look at again",
+     "next": "ask: which part do you want to look at once more?"
+    },
+    {
+     "see": "uses a trick: a picture, a rhyme, the order",
+     "means": "may know what helps the own memory",
+     "next": "ask: when does this trick work, and when not?"
+    },
+    {
+     "see": "says: I know it, I just cannot say it",
+     "means": "a true feeling, and a sign to try once more",
+     "next": "ask: say only the first bit; what comes after it?"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what the brain does in the body": "my-brain-thinks",
+  "memories that change": "imagination-vs-reality"
+ },
+ "sources": [
+  "https://www.frontiersin.org/articles/10.3389/fpsyg.2018.02253/full",
+  "https://boris.unibe.ch/188949/1/kolloff-et-al-2023-7-and-8-year-olds-struggle-with-monitoring.pdf (summary only)"
+ ],
+ "lines": {
+  "notice": "Is this person noticing their own thinking?",
+  "notice.yes": "it tells what the mind is doing: guessing, mixing up, remembering, drifting off or changing",
+  "notice.no": "it tells about a thing, a plan or something done, not about what the mind is doing",
+  "help.dream": "What would help most now?",
+  "help.dream.why": "she noticed it; now she can repair it at the place where it broke",
+  "help.words": "What would help most now?",
+  "help.words.why": "seeing a word again feels like knowing it; writing it without the list shows whether he does",
+  "help.stuck": "What would help most now?",
+  "help.stuck.why": "another way in shows where the trouble is",
+  "help.fast": "What would help most now?",
+  "help.fast.why": "a fast answer may be right; a trick puzzle is made to catch it",
+  "help.mix": "What would help most now?",
+  "help.mix.why": "she knows what she mixes up, so she can put a sign there",
+  "help.ask": "What would help most now?",
+  "help.ask.why": "he knows exactly what is missing, and that makes a good question",
+  "help.friend": "What would help most now?",
+  "help.friend.why": "it is her idea about him; only he can tell",
+  "help.sleep": "What would help most now?",
+  "help.sleep.why": "he noticed that he is tired; a rested mind takes in more",
+  "help.noise": "What would help most now?",
+  "help.noise.why": "she knows what pulls her away and can change that",
+  "help.wrong": "What would help most now?",
+  "help.wrong.why": "a mistake that has been looked at is of use; it says nothing about how clever he is"
+ }
+}

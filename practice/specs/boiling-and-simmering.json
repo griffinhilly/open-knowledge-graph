@@ -1,0 +1,400 @@
+{
+ "topic": "boiling-and-simmering",
+ "understand": {
+  "top": "boiling water stays at one heat, about 212°F (100°C) near the sea; more fire only makes more steam",
+  "simmer": "a simmer is a little below that: a few small bubbles",
+  "mountain": "high up water boils at a lower heat, so food takes longer",
+  "test": "the clock says when to test, the food says when it is done",
+  "who": "a grown-up does all the work at the stove; a child knows the signs, plans, asks and keeps away from it"
+ },
+ "can": {
+  "why": {
+   "claim": "explain",
+   "does": "says what more heat, a lid, height or salt changes"
+  },
+  "order": {
+   "claim": "recognize",
+   "does": "puts the steps and signs in order"
+  },
+  "bet": {
+   "claim": "transfer",
+   "does": "sees whether a test of two pots is fair"
+  },
+  "done": {
+   "claim": "transfer",
+   "does": "puts the signs of cooked food in order"
+  },
+  "answer": {
+   "claim": "explain",
+   "does": "answers a wrong saying about boiling"
+  }
+ },
+ "errors": {
+  "more-heat-is-hotter": {
+   "looks": "expects boiling water to get hotter with more heat",
+   "suggests": "may think of the burner as setting the heat of the water",
+   "next": "say: water that boils turns to steam faster; it does not get hotter in an open pot"
+  },
+  "misses-where-heat-goes": {
+   "looks": "leaves out where the heat or the water went",
+   "suggests": "may think heat and steam just vanish",
+   "next": "ask: where is it now? what did it warm up?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look at a picture together and ask what it does"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more heat or more of a thing",
+   "suggests": "may think more always works better",
+   "next": "ask: what does the extra do to the thing itself?"
+  },
+  "trusts-the-clock-only": {
+   "looks": "goes by the time and not by the food",
+   "suggests": "may think the pack is always right",
+   "next": "say: the clock says when to test; the food says when it is done"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in the opposite order",
+   "suggests": "may have tapped from the last to the first, or may be guessing",
+   "next": "ask: what must be there before anything else can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "has two of the three steps the wrong way round",
+   "suggests": "may know the steps but not what each one needs, or may be guessing",
+   "next": "act the steps out once and say each one aloud"
+  }
+ },
+ "lines": {
+  "boil.still": "what does it say now?",
+  "boil.still.why": "boiling water in an open pot stays at one heat; the extra heat leaves with the steam",
+  "boil.high": "where do potatoes need longer?",
+  "boil.high.why": "the water is less hot up there, so the food cooks more slowly",
+  "boil.lid": "which boils first?",
+  "boil.lid.why": "the lid keeps heat and steam in",
+  "boil.salt": "what does the salt really do?",
+  "boil.salt.why": "a spoon of salt changes the heat so little that you cannot notice it; the pasta drinks salty water and tastes better",
+  "boil.much": "which boils first?",
+  "boil.much.why": "less water needs less heat to reach the boil",
+  "boil.stop": "why?",
+  "boil.stop.why": "cold food cools the water; after a while it boils again",
+  "boil.less": "where is the missing water?",
+  "boil.less.why": "it left as steam; some turns to drops on a cold window",
+  "boil.fork": "what does the grown-up do now?",
+  "boil.fork.why": "big pieces take longer; the fork tells more than the clock",
+  "boil.soup": "what happens?",
+  "boil.soup.why": "big bubbles knock soft food about; they are hardly hotter than small ones",
+  "pasta-day": "A grown-up cooks pasta | what is the order?",
+  "pasta-day.why": "pasta goes into water that already boils, and somebody tests it before the water is poured off",
+  "water-warms": "a pot of cold water stands on a hot burner | what does the cook see, in which order?",
+  "water-warms.why": "water shows small signs before it boils: bubbles that cling, bubbles that rise, bubbles that break all over"
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-water-do",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "boil",
+    "items": [
+     {
+      "id": "still",
+      "show": "Near the sea. The water boils hard, and a thermometer in it says 212°F. It boils for five more minutes.",
+      "a": "About 212°F, as before",
+      "no": {
+       "About 250°F": "more-heat-is-hotter",
+       "About 424°F, because it had twice the time": "more-heat-is-hotter"
+      }
+     },
+     {
+      "id": "high",
+      "show": "High in the mountains water boils at 203°F. By the sea it boils at 212°F.",
+      "a": "In the mountains",
+      "no": {
+       "By the sea": "more-heat-is-hotter",
+       "The same in both, since boiling is boiling": "misses-where-heat-goes"
+      }
+     },
+     {
+      "id": "lid",
+      "show": "Two equal pots, the same cold water, the same heat. One has a lid.",
+      "a": "The one with the lid",
+      "no": {
+       "The open one": "misses-where-heat-goes",
+       "Both at the same moment": "misses-where-heat-goes"
+      }
+     },
+     {
+      "id": "salt",
+      "show": "A cook drops a spoon of salt into the pasta water.",
+      "a": "It gives the pasta taste",
+      "no": {
+       "It makes the water far hotter": "more-heat-is-hotter",
+       "It lets water boil with no heat": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "much",
+      "show": "Pot A holds one cup of water. Pot B holds eight cups. Same pots, same heat.",
+      "a": "Pot A",
+      "no": {
+       "Pot B": "more-is-better",
+       "Both together, since the heat is the same": "misses-where-heat-goes"
+      }
+     },
+     {
+      "id": "stop",
+      "show": "The water boils. In go cold carrots, and the bubbles stop.",
+      "a": "The cold carrots took some of its heat",
+      "no": {
+       "The bubbles were used up": "does-not-know-it-yet",
+       "The carrots keep the steam under the water": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "less",
+      "show": "A pot has boiled for 20 minutes with no lid. There is less water in it now.",
+      "a": "In the air of the kitchen",
+      "no": {
+       "Inside the metal of the pot": "misses-where-heat-goes",
+       "Nowhere, the heat has used it up": "misses-where-heat-goes"
+      }
+     },
+     {
+      "id": "fork",
+      "show": "The timer rings. The grown-up pokes a potato, and the fork stops halfway.",
+      "a": "Cook on, then test again",
+      "no": {
+       "Serve them, the timer is right": "trusts-the-clock-only",
+       "Turn the burner to the top to finish them": "more-heat-is-hotter"
+      }
+     },
+     {
+      "id": "soup",
+      "show": "A soup recipe says: simmer. The cook lets it boil hard for an hour.",
+      "a": "Soft pieces break apart",
+      "no": {
+       "The soup gets much hotter than 212°F": "more-heat-is-hotter",
+       "The soup cooks in half of the time": "more-heat-is-hotter"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-cold-to-done",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 6,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "pasta-day",
+      "steps": [
+       "The grown-up reads the minutes on the pack",
+       "The grown-up heats a pot of water",
+       "Big bubbles break all over the top",
+       "The grown-up tips the pasta in",
+       "The grown-up tests one cooled piece",
+       "The grown-up pours off the water"
+      ]
+     },
+     {
+      "id": "water-warms",
+      "steps": [
+       "The water lies still",
+       "Tiny bubbles cling to the bottom",
+       "A few small bubbles rise and break",
+       "Large bubbles break all over the top"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "fair-or-not",
+   "can": "bet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "notes": "Pot 1 had no lid and took 9 minutes to boil. Pot 2 had a lid and took 7 minutes. Both held 2 cups of cold water, and the burner was cold each time",
+      "flaw": "yes, it was fair, because only the lid was different; the lid keeps the heat in"
+     },
+     {
+      "notes": "Pot 1 had no lid and held 4 cups. Pot 2 had a lid and held 2 cups. Pot 2 boiled sooner",
+      "flaw": "no, because the lid and the amount were both different, so nobody can tell which one made pot 2 quicker"
+     },
+     {
+      "notes": "Pot 1 started on a cold burner. Pot 2 went on the same burner while it was still hot. Pot 2 boiled sooner",
+      "flaw": "no, because the hot burner gave pot 2 a head start"
+     },
+     {
+      "notes": "For pot 1 the clock stopped at the first steam. For pot 2 it stopped when big bubbles broke all over. Pot 1 was quicker",
+      "flaw": "no, because steam comes before boiling, so the two clocks stopped at different signs"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "sit at the table | say that a cook wanted to find out what makes water boil sooner, and wrote made-up notes | read them aloud, twice if needed: {notes}",
+   "ask": "\"What did the cook change? | what stayed the same? | was the test fair?\" | answer: {flaw} | then ask, \"How would you plan a fair test of two pots? | what does the cook write down?\" | your child draws the two pots and marks the one thing that is different | last question: \"Would a hotter burner make the boiling water hotter?\" (No, the water only gets to the boil sooner.)",
+   "watch": [
+    {
+     "see": "says what must stay the same",
+     "means": "your child may understand a fair test",
+     "next": "ask, \"What else could the cook test this way?\""
+    },
+    {
+     "see": "looks only at which pot was quicker",
+     "means": "the winner is easier to see than the plan",
+     "next": "ask, \"Was anything else different?\""
+    },
+    {
+     "see": "says the fair test was unfair",
+     "means": "your child may expect a trick",
+     "next": "go through the notes together and tick off what was the same"
+    },
+    {
+     "see": "wants to try it on the stove",
+     "means": "that is a good wish",
+     "next": "say, \"A grown-up may do that one day and bring you the minutes | we plan it here.\""
+    }
+   ],
+   "safety": "paper only | no stove is needed"
+  },
+  {
+   "id": "three-plates",
+   "can": "done",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "food": "small pasta shells",
+      "plates": "Plate A is soft and swollen. Plate B is hard with a white middle. Plate C is firm but not chalky",
+      "order": "B, then C, then A"
+     },
+     {
+      "food": "carrot sticks",
+      "plates": "Plate A bends a little. Plate B can be mashed with a fork. Plate C is crunchy",
+      "order": "C, then A, then B"
+     },
+     {
+      "food": "potato cubes",
+      "plates": "Plate A falls apart. Plate B lets a fork slide in. Plate C is hard and pale inside",
+      "order": "C, then B, then A"
+     },
+     {
+      "food": "small pieces of broccoli",
+      "plates": "Plate A is bright and crunchy. Plate B is dull and soft. Plate C is bright and tender",
+      "order": "A, then C, then B"
+     }
+    ]
+   },
+   "materials": "three slips of paper marked A, B and C, and a pencil",
+   "setup": "sit at the table | say that a cook took some {food} out of the water at three times | read aloud and let your child write or draw each sign on its slip: {plates}",
+   "ask": "\"Which plate came out first, and which came last? | how can you tell?\" | your child lays the slips in order | answer: {order} | ask, \"Which would you serve? | why does the pack give only a time to test?\" (Pieces and pots differ | the food shows when it is done.)",
+   "watch": [
+    {
+     "see": "puts the three in order and names a sign",
+     "means": "your child may be judging by the food and not by the clock",
+     "next": "ask, \"What would a cook check in rice? | in an egg?\""
+    },
+    {
+     "see": "would serve the hard or the very soft one",
+     "means": "taste is not an error",
+     "next": "say, \"Fine | then you know when yours is ready.\""
+    },
+    {
+     "see": "mixes up the middle one",
+     "means": "the middle sign may be the hardest to picture",
+     "next": "at a normal meal, look at the cooked food on the plate and find words for it"
+    }
+   ],
+   "safety": "paper only | no stove is needed"
+  },
+  {
+   "id": "answer-the-saying",
+   "can": "answer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "Turn it to the top. Then the water gets even hotter",
+      "answer": "in an open pot boiling water stays at about 212°F (100°C) by the sea; it only turns to steam faster"
+     },
+     {
+      "claim": "Up in the mountains water boils sooner, so dinner is ready sooner",
+      "answer": "it boils at a lower heat there, so the food takes longer"
+     },
+     {
+      "claim": "I see steam, so it boils",
+      "answer": "steam and mist come before boiling; look for big bubbles all over the top"
+     },
+     {
+      "claim": "A simmer is just a slow boil, so I can walk away",
+      "answer": "it can run over, boil dry or burn; a grown-up stays in the kitchen, and turns the burner off before leaving"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "somebody says: \"{claim}\"",
+   "ask": "ask: is that true? what would you tell them? | answer: {answer} | ask: whom could we ask, or where could we look it up?",
+   "watch": [
+    {
+     "see": "gives a reason with heat, steam or time",
+     "means": "may understand more than the rule",
+     "next": "ask for one more example"
+    },
+    {
+     "see": "says only: wrong",
+     "means": "may know it, or may guess",
+     "next": "ask: what do you think the water does?"
+    },
+    {
+     "see": "believes the saying",
+     "means": "most people have said one of these",
+     "next": "tell the answer, then swap: your child says it and you answer"
+    }
+   ],
+   "safety": "talk only, stove off"
+  }
+ ],
+ "left_out": {
+  "a real pot": "boiling water, steam and a hot pot are grown-up work; the fair test and the signs are done on paper",
+  "reading the bubbles beside the knob": "the page on burner heat",
+  "which food wants which bubbles": "the page on water-based cooking has it"
+ },
+ "sources": [
+  "https://extension.colostate.edu/resource/high-elevation-food-preparation/",
+  "https://nchfp.uga.edu/how/freeze/freeze-generalinformation/blanching-vegetables/",
+  "https://fireline.seattle.gov/?p=7820",
+  "https://www.fsis.usda.gov/es/node/3340 (summary only: more heat does not cook faster high up)",
+  "https://edu.rsc.org/download?ac=542041 (summary only: children mix up boiling and evaporating)",
+  "from memory: a little salt changes the boiling heat by less than 2°F"
+ ]
+}

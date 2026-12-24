@@ -23,27 +23,39 @@ status: draft
 Your body can make art too! When you dance, spin, jump, sway, and move to music or feelings, you are expressing yourself with your whole body. Dance does not have to follow rules. Any way you move to express how you feel is dance.
 
 ## How It's Best Learned
-Play different kinds of music and let children move freely. Use prompts like "Move like a butterfly" or "Dance like you are in a storm." Use scarves and ribbons to extend movement. Freeze dance games help children connect movement with music. Never criticize how a child dances. Celebrate all movement as expression.
+1. Clear the floor of rugs that slide and use bare feet or shoes, with no socks on smooth floors. Play one song, not loud, and move too, in your own way.
+2. Say, "Listen. What does your body want to do with this?" Standing still or swaying counts.
+3. Ask, "How would honey dripping off a spoon dance? A creaky door?"
+4. Be a mirror. Your child moves slowly and you follow. Then swap.
+5. Later, tell a small story with no words, such as a seed that wakes and grows. Say what you saw, not how good it was.
+6. Choose two moves, do them in a row, do them again and give the dance a name.
+
+If your child is stuck or shy, go on dancing beside them, or try sitting down and using only hands. Watching is fine. Never make a child perform.
+
+Stay away from stairs, hard corners and hot things. Stop spinning before anyone is dizzy. Keep the sound low, with nothing loud near ears. Keep your eyes open, and stop when your child wants.
 
 ## Common Misconceptions
-- Dance requires special training or lessons; all children dance naturally when they move to music or express feelings.
-- There is a right way to dance; every way of moving your body is valid expression.
-- Dance is only for girls; dance is for everyone, regardless of gender.
+- Your child copies your moves. This is a usual way to start. Stop and ask, "What does yours do next?"
+- Your child says, "I cannot dance." Do one tiny move with one finger, together.
+- Your child does the same move to everything. Enjoy it, then try two very different sounds.
+- Your child runs and shouts. Clear more room or go outdoors, then ask how it would dance when tired.
+- Your child says dance is only for girls or only for boys. Say that dance is for everyone.
+- Moves do not tell you for sure how a child feels. Ask, or let it be.
 
 ## Questions
 
 ```yaml
 - question: "What is one way you can express yourself through movement?"
   type: multiple-choice
-  options: ["Sitting perfectly still", "Dancing, jumping, spinning, or swaying to music", "Only watching others move", "Reading a book"]
+  options: ["Watching television", "Dancing or swaying to music", "Only watching others move", "Reading a book"]
   answer: 1
-  explanation: "Moving your body to music or feelings is expression through movement! Dancing, jumping, spinning, and swaying are all ways to express yourself."
+  explanation: "Moving your body to music or feelings is a way to express yourself. Dancing, jumping, spinning and swaying all count."
 
-- question: "What might you do if you heard slow, gentle music?"
+- question: "Many people move in a certain way to slow, gentle music. Which one is it?"
   type: multiple-choice
-  options: ["Jump up and down very fast", "Move slowly, sway, and float like a feather", "Sit still and not move", "Run in circles"]
+  options: ["Stamp as hard as they can", "Sway and move slowly", "Run as fast as they can", "Jump up and down very fast"]
   answer: 1
-  explanation: "Slow, gentle music often makes us want to move slowly and smoothly. You might sway, float your arms, or tiptoe softly. Your body responds to the music!"
+  explanation: "Slow, gentle music often makes people sway or float their arms. You may move another way, and that is fine."
 
 - question: "There is a right and wrong way to dance."
   type: true-false
@@ -63,10 +75,10 @@ Play different kinds of music and let children move freely. Use prompts like "Mo
 
 ## Explainer
 
-**Dance and movement are some of the oldest forms of art in the world.** Long before people painted on walls or wrote stories, they danced. They moved their bodies to celebrate, to express feelings, and to tell stories. When you dance, you are part of this ancient tradition!
+**People have danced for a very long time, in many parts of the world.** They dance to celebrate, to tell stories, or for fun.
 
-**You do not need to know any special dance moves.** If you hear music and your body starts to wiggle, sway, or bounce, that is dancing! If you spin in circles until you are dizzy, that is dancing. If you stomp your feet and clap your hands, that is dancing. There are no rules. Your body knows how it wants to move.
+**You do not need to know any special dance moves.** When you wiggle, sway, bounce, stomp or clap, that is dancing. Turning around is dancing too, and you stop before you get dizzy. Standing still and then moving can be part of a dance. Make up your own.
 
 **Different music makes your body want to move in different ways.** Fast, loud music might make you jump and spin. Slow, soft music might make you sway gently and float your arms. Drumbeats might make you stomp and march. Try listening to different kinds of music and see how your body responds. You might be surprised!
 
-**Dancing can also express your feelings.** When you feel happy, you might leap and twirl. When you feel sad, you might move slowly and curl up small. When you feel angry, you might stomp and punch the air. Dancing your feelings is a healthy way to let them out. Your body is an amazing tool for expression, and when you dance, the whole world can see how you feel inside!
+**A dance can be about a feeling.** You might show one with big leaps, slow small curls or stomps. People show the same feeling in different ways, so a dance is only a hint, and others can ask. Dancing an angry story is fine. When you are angry right now, slowing down helps more than stirring your body up.

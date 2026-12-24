@@ -1,0 +1,443 @@
+{
+ "topic": "feeling-anxious",
+ "understand": {
+  "what": "anxious = worried and uneasy about something that might happen",
+  "body": "it can be felt in the body: fast heart, sore stomach, tight or shaky; the same signs have other causes too",
+  "useful": "a little worry can help you get ready; a lot can get in the way",
+  "thought": "a worried thought can sound certain; it is still a guess",
+  "real": "some worries are about something real and wrong, such as being hurt or bullied; that needs a grown-up to act, not courage",
+  "steps": "small steps that you agree to, with help, often make a fear smaller; being forced does not help",
+  "help": "worry that is strong, goes on, or stops sleep, school, food or play: talk to child's doctor"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells what has happened from what might happen"
+  },
+  "plan": {
+   "claim": "explain",
+   "does": "splits a worry into what can be done, by whom, and what is left"
+  },
+  "steps": {
+   "claim": "transfer",
+   "does": "builds small steps toward something scary"
+  },
+  "box": {
+   "claim": "produce",
+   "does": "puts a worry somewhere outside own head, if child wants to"
+  },
+  "said": {
+   "claim": "explain",
+   "does": "finds words that help somebody who is worried, and says why"
+  }
+ },
+ "errors": {
+  "takes-a-thought-for-a-fact": {
+   "looks": "puts a worry about later with things that are or were",
+   "suggests": "a thought that says will can sound like news",
+   "next": "ask: has that day come yet?"
+  },
+  "takes-a-fact-for-a-thought": {
+   "looks": "puts something felt right now with what might happen",
+   "suggests": "may think worry signs in the body are not real",
+   "next": "say: the stomach ache is real; let us find out what it is about"
+  },
+  "thinks-once-means-again": {
+   "looks": "puts something that is over with what might happen",
+   "suggests": "may expect it to happen again",
+   "next": "say: it was so then; next time is not here yet; if it keeps happening, tell me and we change something"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "is-was-might",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "about": "story",
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "when",
+    "groups": {
+     "past": "it has happened",
+     "now": "it is happening now",
+     "may": "it might happen"
+    },
+    "items": [
+     {
+      "t": "What if nobody sits with me at lunch?",
+      "g": "may"
+     },
+     {
+      "t": "Tomorrow I will forget all my lines.",
+      "g": "may",
+      "e": {
+       "now": "takes-a-thought-for-a-fact",
+       "past": "takes-a-thought-for-a-fact"
+      },
+      "w": "sure"
+     },
+     {
+      "t": "Everyone will laugh at my haircut on Monday.",
+      "g": "may",
+      "e": {
+       "now": "takes-a-thought-for-a-fact",
+       "past": "takes-a-thought-for-a-fact"
+      },
+      "w": "sure"
+     },
+     {
+      "t": "I am sure to fail on Friday.",
+      "g": "may",
+      "e": {
+       "now": "takes-a-thought-for-a-fact",
+       "past": "takes-a-thought-for-a-fact"
+      },
+      "w": "sure"
+     },
+     {
+      "t": "Maybe the bus will not come.",
+      "g": "may"
+     },
+     {
+      "t": "I am on stage and I cannot find my next line.",
+      "g": "now"
+     },
+     {
+      "t": "The dog is standing in front of me, barking.",
+      "g": "now"
+     },
+     {
+      "t": "My stomach hurts and my hands are shaking.",
+      "g": "now",
+      "e": {
+       "may": "takes-a-fact-for-a-thought"
+      }
+     },
+     {
+      "t": "The bus has a flat tire, and we are standing here.",
+      "g": "now"
+     },
+     {
+      "t": "The thunder is so loud that I cover my ears.",
+      "g": "now"
+     },
+     {
+      "t": "Last week I forgot a line in the play.",
+      "g": "past"
+     },
+     {
+      "t": "The dog next door barked at me yesterday.",
+      "g": "past"
+     },
+     {
+      "t": "I failed one test in the fall.",
+      "g": "past",
+      "e": {
+       "may": "thinks-once-means-again"
+      }
+     },
+     {
+      "t": "Nobody sat with me on my first day.",
+      "g": "past",
+      "e": {
+       "may": "thinks-once-means-again"
+      }
+     },
+     {
+      "t": "We missed the bus this morning.",
+      "g": "past"
+     }
+    ]
+   }
+  },
+  {
+   "id": "take-the-worry-apart",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Ana",
+      "worry": "what if I do not know anybody at the new school?",
+      "me": "learn the way in, think of one question to ask",
+      "other": "show her round, tell the teacher she is new",
+      "wait": "who will sit beside her"
+     },
+     {
+      "who": "Omar",
+      "worry": "what if the needle hurts at the doctor's?",
+      "me": "choose where to look, say when he is ready",
+      "other": "sit with him, tell him the truth about it",
+      "wait": "how much he will feel it"
+     },
+     {
+      "who": "Mia",
+      "worry": "what if there is a storm while we camp?",
+      "me": "pack a flashlight, know where to go",
+      "other": "watch the forecast, decide to go inside",
+      "wait": "the weather itself"
+     },
+     {
+      "who": "Sam",
+      "worry": "what if I forget my words in the play?",
+      "me": "practice, keep a card in a pocket",
+      "other": "stand at the side and whisper the line",
+      "wait": "how the evening goes"
+     }
+    ]
+   },
+   "materials": "paper with three boxes: me, someone else, wait and see",
+   "setup": "say: {who} is worried: {worry}",
+   "ask": "child puts ideas in the boxes: what can {who} do? what can someone else do? what can nobody know or change? | could be, me: {me}; someone else: {other}; wait and see: {wait} | then: which one thing first?",
+   "watch": [
+    {
+     "see": "puts something in each box",
+     "means": "sees a worry in parts",
+     "next": "ask: what could {who} do while waiting?"
+    },
+    {
+     "see": "puts all of it on {who}",
+     "means": "may feel that everything is own job",
+     "next": "ask: what is a grown-up there for?"
+    },
+    {
+     "see": "says: just do not think about it",
+     "means": "hard to do for anyone",
+     "next": "ask: what could {who} do in its place?"
+    },
+    {
+     "see": "says it will all go well",
+     "means": "kind, and nobody can promise it",
+     "next": "say: maybe; and if not, what then?"
+    },
+    {
+     "see": "puts an idea in another box than ours",
+     "means": "the boxes can overlap",
+     "next": "ask for the reason; a good reason is enough"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "steps-for-pip",
+   "can": "steps",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Leo",
+      "goal": "sleep at a cousin's house",
+      "first": "look at the room in the daytime"
+     },
+     {
+      "who": "Kim",
+      "goal": "say a poem in front of the class",
+      "first": "say it to a wall"
+     },
+     {
+      "who": "Raj",
+      "goal": "be in a room with a calm dog",
+      "first": "look at a picture of a dog"
+     },
+     {
+      "who": "Eva",
+      "goal": "order her own food in a cafe",
+      "first": "read the menu aloud at home"
+     }
+    ]
+   },
+   "materials": "six slips of paper, a pencil",
+   "setup": "say: {who} would like to {goal}, and is scared of it | nobody will make {who} do it",
+   "ask": "child writes or draws steps from very easy to the whole thing, one on each slip, and lays them in order | first idea if stuck: {first} | ask: which step would {who} start with? who goes along? what if a step is too big? | answer to the last: make it smaller, or stay at the step before",
+   "watch": [
+    {
+     "see": "makes small steps and keeps a way back",
+     "means": "sees that a fear can be met bit by bit",
+     "next": "ask: how would {who} know it is time for the next one?"
+    },
+    {
+     "see": "jumps from the first to the last",
+     "means": "the middle is hard to picture",
+     "next": "ask: what comes just before that?"
+    },
+    {
+     "see": "says {who} should just do it",
+     "means": "works for some people, not for all",
+     "next": "ask: what if it is too much?"
+    },
+    {
+     "see": "says {who} need not do it at all",
+     "means": "may be right",
+     "next": "ask: does {who} want to? if yes, what would make it easier?"
+    },
+    {
+     "see": "starts to talk about an own fear",
+     "means": "the story came close",
+     "next": "listen; ask if child wants steps too, and let child decide on each one"
+    }
+   ],
+   "safety": "a story | in real life no step without child's yes | never steps toward a person or place that has hurt child"
+  },
+  {
+   "id": "a-place-for-worries",
+   "can": "box",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "a box with a lid",
+      "an envelope",
+      "a notebook"
+     ],
+     "when": [
+      "after school",
+      "after supper",
+      "on a quiet weekend morning"
+     ]
+    }
+   },
+   "materials": "{thing} | slips of paper | pencil",
+   "setup": "a calm time {when}, not right before sleep | you put in a small worry of your own first, one that is fit for child to hear",
+   "ask": "say: a worry can go in here, written, drawn or only whispered | ask: do you want to put one in? shall I read it, or is it yours alone? | once a week, if child wants: take them out; which are over? which need a plan? which can go in the bin?",
+   "watch": [
+    {
+     "see": "puts one in and wants to talk",
+     "means": "wants company with it",
+     "next": "listen first; then ask: do you want ideas, or just to tell me?"
+    },
+    {
+     "see": "puts one in and keeps it private",
+     "means": "may only need a place for it",
+     "next": "say: you can always show me; if it is about someone hurting you, please do"
+    },
+    {
+     "see": "puts in none",
+     "means": "no worry, or not now",
+     "next": "fine; leave it standing there"
+    },
+    {
+     "see": "has the same worry week after week, or worries keep child from sleep, food, school or play",
+     "means": "more than a passing worry",
+     "next": "talk to child's doctor, and to the teacher if it is about school"
+    },
+    {
+     "see": "has a sore stomach or headache again and again",
+     "means": "worry can do that, and so can illness",
+     "next": "talk to child's doctor"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "says they want to die, or want to hurt themselves",
+     "means": "some young children do say this; it does not always mean what an adult would mean | always taken seriously, also when it seems a joke",
+     "next": "911 or the emergency room now if child has hurt themselves or is in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if child is hard to wake, has a seizure or struggles to breathe | then: stay calm and keep child with you; do not leave child alone | say: I am glad you told me; I will help you | ask once, calmly, in plain words: what do you mean? what made you feel like that? | do not say: you do not mean that | call or text 988 in the US, day or night, for advice as a parent or carer, and call child's doctor today | with child beside you, or with another grown-up's help, put out of reach: all medicines, cleaning products, sharp things, cords, ropes and belts | guns: out of the home if possible; if not, unloaded, locked, bullets locked apart"
+    }
+   ],
+   "safety": "no reading in secret, unless you fear that child is in danger | nobody is made to share, least of all in a group"
+  },
+  {
+   "id": "what-would-help-to-hear",
+   "can": "said",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Ben",
+      "what": "the first day at swimming class",
+      "says": "There is nothing to be scared of!",
+      "better": "New things can feel like that. What are you thinking about most?"
+     },
+     {
+      "who": "Nora",
+      "what": "a sick grandpa",
+      "says": "He will be fine, I promise.",
+      "better": "I hope he gets better. Do you want company?"
+     },
+     {
+      "who": "Finn",
+      "what": "a spelling test",
+      "says": "Imagine if you get them all wrong!",
+      "better": "Which words are the tricky ones? I can ask you them."
+     },
+     {
+      "who": "Zoe",
+      "what": "thunder at night",
+      "says": "You are such a baby.",
+      "better": "It is loud. What helps you when it starts?"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: {who} is worried about {what} | a friend says: {says}",
+   "ask": "ask: how might that sound to {who}? | then: what could the friend say or ask instead? | one way: {better} | ask: why might that be easier to hear?",
+   "watch": [
+    {
+     "see": "finds words that take the worry seriously",
+     "means": "hears it from the other side",
+     "next": "ask: what would you like to hear?"
+    },
+    {
+     "see": "likes the friend's words",
+     "means": "people differ; it may work for child",
+     "next": "say: good to know; {who} might like another kind"
+    },
+    {
+     "see": "wants to fix it",
+     "means": "that can help too",
+     "next": "ask: how would you find out if {who} wants that?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "asking child for the worst that could happen": "can make a worry bigger; the plan card asks what can be done instead",
+  "is this worry silly or real?": "no worry is laughed at, and some are true",
+  "slow breathing": "mindfulness-and-relaxation and calming-down-with-deep-breaths have it"
+ },
+ "sources": [
+  "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/anxiety-in-children/"
+ ],
+ "lines": {
+  "when": "has this happened, is it happening now, or might it happen?",
+  "when.past": "it is over; it does not tell for sure what comes next",
+  "when.now": "it is going on right at this moment",
+  "when.may": "nobody knows yet; it may happen or not",
+  "when.sure": "it sounds sure, but that day has not come yet; it is a worried guess"
+ }
+}

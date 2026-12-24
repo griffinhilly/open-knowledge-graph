@@ -1,0 +1,325 @@
+{
+ "topic": "number-recognition-1-10",
+ "understand": {
+  "message": "a written number tells how many, even when nobody speaks",
+  "three": "the word, the sign and the amount belong together: five, 5, five things",
+  "any-hand": "the same number can be written big, small, thin or fat"
+ },
+ "can": {
+  "match": {
+   "claim": "recognize",
+   "does": "matches the same number in different writing, and names it"
+  },
+  "check": {
+   "claim": "transfer",
+   "does": "uses a written list to find and mend a wrong amount"
+  },
+  "pair": {
+   "claim": "recognize",
+   "does": "pairs a written number with that many dots"
+  },
+  "clues": {
+   "claim": "explain",
+   "does": "tells about a number without saying its name"
+  },
+  "hear": {
+   "claim": "recognize",
+   "does": "hears a number from 1 to 10 and picks it out among its neighbors"
+  },
+  "row": {
+   "claim": "recognize",
+   "does": "finds the number missing from a row"
+  }
+ },
+ "errors": {
+  "next-door-number": {
+   "looks": "picks the number just before or after the one named, or two away",
+   "suggests": "may know the order better than each sign, or be guessing",
+   "next": "use two cards that are neighbors, name each while touching it"
+  },
+  "skips-the-gap": {
+   "looks": "picks a number from past the end of the row, or before its start",
+   "suggests": "may be going on from the end, and not looking at the gap",
+   "next": "say the row aloud, clap once for the gap"
+  },
+  "repeats-a-neighbor": {
+   "looks": "picks a number that is already in the row, beside the gap",
+   "suggests": "may be reading the row and not yet saying what is missing",
+   "next": "read the number before the gap, then say the one after it"
+  },
+  "far-off": {
+   "looks": "picks the number that comes before the row starts",
+   "suggests": "may be guessing",
+   "next": "go back to numbers that child counts easily"
+  }
+ },
+ "tasks": [
+  {
+   "id": "post-round",
+   "can": "match",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "houses": "1, 2, 4, 5, 8, 10",
+      "twice": "4",
+      "pair": "2 and 5"
+     },
+     {
+      "houses": "1, 3, 5, 6, 9, 10",
+      "twice": "3",
+      "pair": "6 and 9"
+     },
+     {
+      "houses": "2, 3, 4, 7, 8, 9",
+      "twice": "7",
+      "pair": "3 and 8"
+     },
+     {
+      "houses": "1, 4, 6, 7, 8, 10",
+      "twice": "8",
+      "pair": "1 and 7"
+     }
+    ]
+   },
+   "materials": "6 sheets of paper as houses: {houses}, big and dark | 7 folded papers as letters: one for each house and a second one for {twice} | write the letters small, thin or in another color | a line under each number, on houses and letters, to show which way up",
+   "setup": "houses about the room, not in counting order, right way up, low enough to reach | letters in a pile, mixed, numbers facing up",
+   "ask": "child is the letter carrier | ask child to take one letter at a time to the house with the same number, and to say the number at the door | at the end ask: which house got two letters? | answer: {twice}",
+   "watch": [
+    {
+     "see": "finds the house and says the number",
+     "means": "may know the sign and its name",
+     "next": "send child out with two letters at once"
+    },
+    {
+     "see": "finds the house, does not say the number",
+     "means": "matching often comes before naming",
+     "next": "say it together at the door: letter for number ..."
+    },
+    {
+     "see": "mixes up {pair}",
+     "means": "these two look alike | common",
+     "next": "lay the letter beside both houses: what is different?"
+    },
+    {
+     "see": "delivers anywhere, runs on",
+     "means": "the running round may be the fun part",
+     "next": "adult lives in one house and says: is this one for me?"
+    }
+   ],
+   "safety": "clear floor, non-slip feet | papers on the floor can slip: tape them down or prop them up | paper: not for a child who mouths things"
+  },
+  {
+   "id": "two-that-belong",
+   "can": "pair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "nums": "1, 2, 4, 6"
+     },
+     {
+      "nums": "2, 3, 5, 7"
+     },
+     {
+      "nums": "3, 4, 6, 9"
+     },
+     {
+      "nums": "3, 5, 8, 10"
+     }
+    ]
+   },
+   "materials": "8 paper cards, all the same size: four with a number ({nums}), four with that many big dots | dots spread about, not as on a die | a line under each number to show which way up",
+   "setup": "all cards face down, numbers on the left, dots on the right, mixed",
+   "ask": "play as one team | turn over one card from each side | ask: how many dots? which number is that? keep these two, or turn them back? | a pair stays face up, others go back face down | go on until all are paired | pairs: same amount",
+   "watch": [
+    {
+     "see": "counts the dots, then looks at the number",
+     "means": "may link the sign and the amount",
+     "next": "next time say the number first, then look for its dots"
+    },
+    {
+     "see": "knows the small ones at a glance, counts the big ones",
+     "means": "usual: up to three can often be seen at once",
+     "next": "fine as it is; add another pair"
+    },
+    {
+     "see": "says they belong together when they do not",
+     "means": "may have missed a dot, or not know this number yet",
+     "next": "touch each dot together, then say the name of the number"
+    },
+    {
+     "see": "forgets where the cards were",
+     "means": "remembering places is another skill",
+     "next": "play with all the cards face up"
+    }
+   ],
+   "safety": "paper cards: not for a child who mouths things"
+  },
+  {
+   "id": "check-the-bag",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "list": "4 socks, 2 spoons, 6 blocks",
+      "bag": "4 socks, 3 spoons, 6 blocks",
+      "spare": "one more sock, spoon and block",
+      "ans": "one spoon too many: take one out"
+     },
+     {
+      "list": "5 blocks, 1 cup, 3 socks",
+      "bag": "5 blocks, 1 cup, 2 socks",
+      "spare": "one more block, cup and sock",
+      "ans": "one sock is missing: put one in"
+     },
+     {
+      "list": "7 blocks, 3 spoons, 2 socks",
+      "bag": "6 blocks, 3 spoons, 2 socks",
+      "spare": "one more block, spoon and sock",
+      "ans": "one block is missing: put one in"
+     },
+     {
+      "list": "4 spoons, 1 book, 9 blocks",
+      "bag": "4 spoons, 1 book, 10 blocks",
+      "spare": "one more spoon, book and block",
+      "ans": "one block too many: take one out"
+     }
+    ]
+   },
+   "materials": "an open cloth or paper bag | a soft toy | a list: {list}; draw the thing beside each number | in the bag: {bag} | kept aside: {spare}",
+   "setup": "Toy packed the bag from the list, and made one mistake",
+   "ask": "give child the list and the bag | say: Toy packed this, and one thing went wrong. Find out what, and mend it | then: how did you find it? | answer: {ans}",
+   "watch": [
+    {
+     "see": "checks each thing against its number, mends the wrong one",
+     "means": "may use the written number as a message",
+     "next": "child writes or draws a list for adult to pack"
+    },
+    {
+     "see": "counts well, does not look at the list",
+     "means": "may count without using the sign",
+     "next": "point to one number: what does this one tell us?"
+    },
+    {
+     "see": "reads a number as another one",
+     "means": "this sign may be new, or look like another",
+     "next": "say its name, go on with the game"
+    },
+    {
+     "see": "finds the wrong one, is not sure how to mend it",
+     "means": "knowing how many is one step; making it right is another",
+     "next": "ask: too many, or not enough?"
+    }
+   ],
+   "safety": "no plastic bag, no bag over a head | things too big to swallow | a cup: one that does not break"
+  },
+  {
+   "id": "secret-number",
+   "can": "clues",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "kind": "with claps or fingers, no words",
+      "eg": "that many claps, or that many fingers up"
+     },
+     {
+      "kind": "about its neighbors",
+      "eg": "it comes just after 6; it is before 3"
+     },
+     {
+      "kind": "about how it looks",
+      "eg": "it has two loops; it is only a straight line; it is made of two signs"
+     },
+     {
+      "kind": "about something there is that many of",
+      "eg": "as many as my feet; as many as the chairs in our kitchen"
+     }
+    ]
+   },
+   "materials": "number cards 1 to 10, a line under each to show which way up | ten folded papers with the same numbers, also with a line under each",
+   "setup": "cards face up, mixed, both can see them | child draws one folded paper and looks at it in secret",
+   "ask": "say: do not tell me the number, and do not point. Give me a clue {kind} | adult guesses by touching a card, thinks aloud | child says whether it is right, gives another clue if not | worth hearing: {eg} | if no clue of this kind fits the number, draw another paper",
+   "watch": [
+    {
+     "see": "gives a clue that fits the number",
+     "means": "may know more about it than its name",
+     "next": "ask for a second clue of another kind"
+    },
+    {
+     "see": "says the number at once",
+     "means": "keeping a secret is hard",
+     "next": "laugh, draw a new one; adult gives the clues this time"
+    },
+    {
+     "see": "gives a clue that fits another number",
+     "means": "may have misread the paper, or miscounted",
+     "next": "look at the secret together after the round"
+    },
+    {
+     "see": "cannot think of a clue",
+     "means": "may know the number, not how to talk about it",
+     "next": "adult takes a turn first, so child hears some clues"
+    }
+   ],
+   "safety": "paper: not for a child who mouths things"
+  },
+  {
+   "id": "hear-it-among-neighbors",
+   "can": "hear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "numeralPick",
+   "params": {
+    "min": 1,
+    "max": 10,
+    "foils": "near"
+   },
+   "items": 6
+  },
+  {
+   "id": "what-is-missing",
+   "can": "row",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "gapNumber",
+   "params": {
+    "step": 1,
+    "min": 1,
+    "max": 10
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "finding and naming single cards, doing what a card says, labels for groups, turning a number upside down": "numeral-recognition-and-matching-0-10",
+  "how the signs are built, letters and numbers, zero": "numeral-recognition-0-10",
+  "writing numbers": "numeral-formation-0-10"
+ }
+}

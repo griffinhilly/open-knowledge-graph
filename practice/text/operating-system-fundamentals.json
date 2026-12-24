@@ -1,0 +1,123 @@
+{
+ "title": "What the operating system does",
+ "intro": "Your child is learning that the operating system stands between the programs and the parts of the machine. It shares out memory, time, screen and printer.",
+ "errors": {
+  "program-does-it-all": {
+   "means": "Your child may give a job of the system to one program, since you see the program and not the system under it.",
+   "next": "Ask, \"Do other programs need that too?\""
+  },
+  "system-does-it-all": {
+   "means": "Your child may give the job of one program to the system, since both came with the computer.",
+   "next": "Ask, \"Would the computer still run without it?\""
+  },
+  "mixes-the-kinds": {
+   "means": "Your child may put it into another group, since names of systems and programs sound alike.",
+   "next": "Ask, \"Can you touch it? Does it do one job, or run everything?\""
+  },
+  "only-looks-count": {
+   "means": "Your child may judge an update by what looks new, since that is all one can see.",
+   "next": "Ask, \"What about a lock that was mended?\""
+  },
+  "all-alike": {
+   "means": "Your child may expect the same place or program everywhere, perhaps knowing one system so far.",
+   "next": "Ask, \"What could it be called here?\""
+  },
+  "another-guess": {
+   "means": "This may be a guess.",
+   "next": "Ask, \"Who shares things out in this story?\""
+  }
+ },
+ "lines": {
+  "who": "Who does this: the operating system, or one program? Tap one. Then tap the check mark.",
+  "who.system": "Every program needs it, so the system does it once for all.",
+  "who.program": "This is the special job of one program. The others do not need it.",
+  "kind": "What is it? Tap one. Then tap the check mark.",
+  "kind.system": "It is an operating system. It runs a whole device and all programs on it.",
+  "kind.program": "It is a program for one job. It runs on top of the system.",
+  "kind.part": "It is a real part of the machine and not a program. The system controls it.",
+  "os.update": "What may the update have done? Tap one. Then tap the check mark.",
+  "os.update.why": "Many updates mend faults and close ways in for harmful programs.",
+  "os.five": "What is the system busy with? Tap one. Then tap the check mark.",
+  "os.five.why": "The memory and the time are limited. Close what you do not need, after saving.",
+  "os.both": "What will most likely happen? Tap one. Then tap the check mark.",
+  "os.both.why": "A program is made for a system. Often the makers offer a version for each.",
+  "os.mic": "Why can the app not simply listen? Tap one. Then tap the check mark.",
+  "os.mic.why": "The system asks the owner first. A coloring app does not need to hear you.",
+  "os.bin": "What do you do? Tap one. Then tap the check mark.",
+  "os.bin.why": "Nearly every system has one. It may be called Trash or Bin.",
+  "os.old": "What should it no longer be used for? Tap one. Then tap the check mark.",
+  "os.old.why": "New holes stay open. Things without secrets and without internet are less of a risk. A grown-up decides.",
+  "os.frozen": "What does that show? Tap one. Then tap the check mark.",
+  "os.frozen.why": "The system keeps programs apart, so one can stop and the others go on.",
+  "os.bare": "What can you do with it? Tap one. Then tap the check mark.",
+  "os.bare.why": "Without a system no program finds the screen, the files or the keys you press. It shows only a few bare lines.",
+  "os.turn": "Who puts them in a row? Tap one. Then tap the check mark.",
+  "os.turn.why": "The system keeps a waiting line for the printer, one after the other."
+ },
+ "tasks": {
+  "system-or-program": {
+   "title": "System or program?",
+   "about": "This checks whether your child can tell the jobs of the system from the job of one program."
+  },
+  "system-program-or-part": {
+   "title": "What is it?",
+   "about": "This checks whether your child can tell a system, a program and a part apart."
+  },
+  "what-does-the-system-do-here": {
+   "title": "The system at work",
+   "about": "This checks whether your child can explain what the system has to do with what happens."
+  },
+  "you-are-the-system": {
+   "title": "You are the system",
+   "materials": "A table, one pencil, paper and a small box with the word photos. Toys can play programs if you are only two.",
+   "setup": "Your child is the operating system and wears a paper sign. You and some toys are programs with a job each: one draws, one writes a list, one folds paper. The table is the memory, the pencil is the printer.",
+   "say": "Say, \"Now this happens: {want}.\" Programs may only speak to the system, never take things. Your child decides and says why. One way: {view}. Ask, \"Was that fair? Was it quick? What on a real computer is like that?\"",
+   "watch": [
+    {
+     "see": "Does the drawing for the program.",
+     "means": "Your child may think that the system does all the work.",
+     "next": "Say, \"You share out. The program draws.\""
+    },
+    {
+     "see": "Gives all to the first one.",
+     "means": "It is a simple rule, but the others stand still.",
+     "next": "Ask, \"What does the owner of the computer notice?\""
+    },
+    {
+     "see": "Makes a waiting line.",
+     "means": "That is just what a real system does for a printer.",
+     "next": "Ask, \"What if one job takes an hour?\""
+    },
+    {
+     "see": "Asks the owner before opening the box.",
+     "means": "Your child understands the gate.",
+     "next": "Ask, \"Who would be sorry if you did not?\""
+    }
+   ]
+  },
+  "same-thing-two-systems": {
+   "title": "One thing, two systems",
+   "materials": "Two devices with different systems, with their owners. With one device, look at it and at pictures of another in a library book or a manual. With none, visit a library.",
+   "setup": "The owners sit beside your child and have agreed. Look and change nothing, except brightness, which you set back.",
+   "say": "Say, \"Find on both: {seek}.\" Ask first, \"Will it have the same name? The same place?\" Find it on each. Draw a small table: name here, name there. Ask, \"Which was easier to find? What helped you to guess right?\" If you do not find it, use the search box in the settings.",
+   "watch": [
+    {
+     "see": "Looks in the same corner on both.",
+     "means": "Your child may expect all systems to be alike.",
+     "next": "Ask, \"What other word could they use?\""
+    },
+    {
+     "see": "Uses the search box of the settings.",
+     "means": "That way works on every system.",
+     "next": "Ask, \"Which words did you try?\""
+    },
+    {
+     "see": "Taps through the settings quickly.",
+     "means": "Your child may change something by chance.",
+     "next": "Say aloud before each tap what it will do."
+    }
+   ],
+   "safety": "The owner is beside your child. Nothing is switched off, erased or updated in this game."
+  }
+ }
+}

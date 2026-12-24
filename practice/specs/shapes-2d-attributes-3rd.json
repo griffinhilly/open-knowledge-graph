@@ -1,0 +1,457 @@
+{
+ "topic": "shapes-2d-attributes-3rd",
+ "understand": {
+  "attributes": "sides, angles, parallel sides and fold lines describe a shape better than its look",
+  "nested": "a square keeps every rule for a rectangle and one more",
+  "enough": "one clue may fit several shapes; it takes the right clues together to leave only one",
+  "change": "leaning a square keeps its four equal sides, but the right angles and two of the four fold lines are lost"
+ },
+ "can": {
+  "find": {
+   "claim": "recognize",
+   "does": "finds a drawn rhombus or rectangle, turned or special"
+  },
+  "fold": {
+   "claim": "recognize",
+   "does": "finds the line of symmetry, not the diagonal of a rectangle"
+  },
+  "enough": {
+   "claim": "explain",
+   "does": "tells whether a clue leaves only the square"
+  },
+  "lean": {
+   "claim": "transfer",
+   "does": "leans a shape of strips and tells what stays and what changes"
+  },
+  "clues": {
+   "claim": "produce",
+   "does": "describes a shape in as few clues as possible"
+  },
+  "alike": {
+   "claim": "explain",
+   "does": "names what two shapes share and what sets them apart"
+  }
+ },
+ "errors": {
+  "mixes-two-names": {
+   "looks": "taps another four-sided shape with a name of its own",
+   "suggests": "may mix up two rules",
+   "next": "say the rule: rhombus, 4 equal sides; rectangle, 4 right angles"
+  },
+  "goes-by-the-look": {
+   "looks": "taps a shape that only looks a little like it",
+   "suggests": "may go by the look",
+   "next": "compare its sides, hold a paper corner in it"
+  },
+  "folds-corner-to-corner": {
+   "looks": "takes the diagonal of a rectangle for a line of symmetry",
+   "suggests": "may think that two equal halves are enough",
+   "next": "fold a sheet of paper that way: do the edges meet?"
+  },
+  "any-line-through-the-middle": {
+   "looks": "takes a line through the middle that does not match",
+   "suggests": "may look for the middle only",
+   "next": "trace the shape, cut it out and fold it there"
+  },
+  "cuts-beside-the-middle": {
+   "looks": "takes a line beside the middle",
+   "suggests": "may not compare the two sides",
+   "next": "compare how much of the shape lies on each side of the line"
+  },
+  "misses-that-it-is-enough": {
+   "looks": "says no although the clues leave only the square",
+   "suggests": "may not put the two clues together",
+   "next": "try to draw another shape that fits all of it"
+  },
+  "stops-at-the-first-shape": {
+   "looks": "says it must be a square because a square fits",
+   "suggests": "may stop at the first shape that comes to mind",
+   "next": "try to draw one that fits and is not a square"
+  }
+ },
+ "tasks": [
+  {
+   "id": "find-the-shape-by-its-rule",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "quadPick",
+   "params": {
+    "names": [
+     "rhombus",
+     "rectangle"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "where-would-it-fold",
+   "can": "fold",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "symLine",
+   "params": {
+    "shapes": [
+     "rect",
+     "isosceles"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "must-it-be-a-square",
+   "can": "enough",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "enough",
+    "groups": {
+     "yes": "yes, it must be",
+     "no": "no"
+    },
+    "items": [
+     {
+      "t": "4 equal sides and 4 right angles",
+      "g": "yes",
+      "e": {
+       "no": "misses-that-it-is-enough"
+      }
+     },
+     {
+      "t": "a rectangle with 4 equal sides",
+      "g": "yes",
+      "e": {
+       "no": "misses-that-it-is-enough"
+      }
+     },
+     {
+      "t": "a rhombus with a right angle",
+      "g": "yes",
+      "e": {
+       "no": "misses-that-it-is-enough"
+      }
+     },
+     {
+      "t": "a rectangle with 4 lines of symmetry",
+      "g": "yes",
+      "e": {
+       "no": "misses-that-it-is-enough"
+      }
+     },
+     {
+      "t": "a rhombus that is also a rectangle",
+      "g": "yes",
+      "e": {
+       "no": "misses-that-it-is-enough"
+      }
+     },
+     {
+      "t": "4 sides and exactly 4 lines of symmetry",
+      "g": "yes",
+      "e": {
+       "no": "misses-that-it-is-enough"
+      }
+     },
+     {
+      "t": "a rectangle whose length and width are the same",
+      "g": "yes",
+      "e": {
+       "no": "misses-that-it-is-enough"
+      }
+     },
+     {
+      "t": "a rhombus with 2 right angles",
+      "g": "yes",
+      "e": {
+       "no": "misses-that-it-is-enough"
+      }
+     },
+     {
+      "t": "4 right angles, and all sides 3 inches long",
+      "g": "yes",
+      "e": {
+       "no": "misses-that-it-is-enough"
+      }
+     },
+     {
+      "t": "a rectangle you can fold corner to corner so that it matches",
+      "g": "yes",
+      "e": {
+       "no": "misses-that-it-is-enough"
+      }
+     },
+     {
+      "t": "4 equal sides",
+      "g": "no",
+      "e": {
+       "yes": "stops-at-the-first-shape"
+      }
+     },
+     {
+      "t": "4 right angles",
+      "g": "no",
+      "e": {
+       "yes": "stops-at-the-first-shape"
+      }
+     },
+     {
+      "t": "a rhombus with 2 pairs of parallel sides",
+      "g": "no",
+      "e": {
+       "yes": "stops-at-the-first-shape"
+      }
+     },
+     {
+      "t": "4 sides and 4 corners",
+      "g": "no",
+      "e": {
+       "yes": "stops-at-the-first-shape"
+      }
+     },
+     {
+      "t": "a rectangle with 2 long and 2 short sides",
+      "g": "no",
+      "e": {
+       "yes": "stops-at-the-first-shape"
+      }
+     },
+     {
+      "t": "4 right angles and 2 pairs of parallel sides",
+      "g": "no",
+      "e": {
+       "yes": "stops-at-the-first-shape"
+      }
+     },
+     {
+      "t": "4 equal sides and 2 pairs of parallel sides",
+      "g": "no",
+      "e": {
+       "yes": "stops-at-the-first-shape"
+      }
+     },
+     {
+      "t": "a rhombus with exactly 2 lines of symmetry",
+      "g": "no",
+      "e": {
+       "yes": "stops-at-the-first-shape"
+      }
+     },
+     {
+      "t": "a shape with exactly 2 right angles",
+      "g": "no",
+      "e": {
+       "yes": "stops-at-the-first-shape"
+      }
+     },
+     {
+      "t": "a parallelogram with 4 equal sides",
+      "g": "no",
+      "e": {
+       "yes": "stops-at-the-first-shape"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "lean-it-over",
+   "can": "lean",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sides": "4 strips, all the same length",
+      "start": "a square",
+      "now": "a rhombus",
+      "stay": "4 equal sides, 2 pairs of parallel sides",
+      "go": "the right angles; and of 4 lines of symmetry only 2 are left, the ones from corner to corner"
+     },
+     {
+      "sides": "2 long and 2 short strips",
+      "start": "a rectangle, long and short sides taking turns",
+      "now": "a parallelogram",
+      "stay": "opposite sides equally long, 2 pairs of parallel sides",
+      "go": "the right angles and both lines of symmetry"
+     }
+    ]
+   },
+   "materials": "{sides}, of stiff cardboard, with a hole near each end | 4 paper fasteners | a sheet with a square corner | paper, pencil and blunt scissors",
+   "setup": "join the strips at the ends so that they can turn | push the shape into {start}",
+   "ask": "ask: what can you tell me about its sides, its angles, its fold lines? | ask before pushing: if we lean it over, what will stay the same and what will change? | draw along the inside edges on paper, lean it gently, draw along the inside again; cut out both drawings and fold them to check the fold lines | answer: it becomes {now} | stays: {stay} | gone: {go}",
+   "watch": [
+    {
+     "see": "checks sides, angles and fold lines one after the other",
+     "means": "may think in attributes",
+     "next": "ask: can you make all four angles acute? (no: two are always obtuse once it leans)"
+    },
+    {
+     "see": "says that it is a completely new shape and nothing stayed",
+     "means": "may go by the look",
+     "next": "lay a finger on one side: is it longer now?"
+    },
+    {
+     "see": "thinks that the angles stayed the same, since the strips did",
+     "means": "may mix up side and angle",
+     "next": "hold the paper corner in it before and after"
+    },
+    {
+     "see": "gives it a homemade name, such as slanted box",
+     "means": "may see what changed, but not know the word",
+     "next": "say: that fits; the name for it is {now}"
+    }
+   ],
+   "safety": "paper fasteners: choking risk for a child under 3 or one who mouths things; sharp ends: you make the holes and put the fasteners away after | fingers out of the corners when it leans | blunt scissors, sitting down"
+  },
+  {
+   "id": "as-few-clues-as-you-can",
+   "can": "clues",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "shape": "a rectangle that is not a square",
+      "clue": "4 right angles; sides not all equal",
+      "slip": "only 4 right angles: a square fits too"
+     },
+     {
+      "shape": "a rhombus that is not a square",
+      "clue": "4 equal sides; no right angle",
+      "slip": "only 4 equal sides: a square fits too"
+     },
+     {
+      "shape": "a triangle with one right angle",
+      "clue": "3 sides; one right angle",
+      "slip": "only one right angle: some shapes with 4 sides fit too"
+     },
+     {
+      "shape": "a hexagon",
+      "clue": "closed, 6 straight sides; they need not be equal",
+      "slip": "only closed with straight sides: a triangle fits too"
+     }
+    ]
+   },
+   "materials": "paper and pencil for both of you",
+   "setup": "write on a slip and give it to your child: {shape} | play as if you did not know what is on it",
+   "ask": "say: tell me about your shape, but not its name. Use as few clues as you can | you draw something that fits the words but is, if possible, not what your child had in mind | ask: is that your shape? if not, which clue is missing? | clues that will do: {clue} | not enough: {slip}",
+   "watch": [
+    {
+     "see": "adds just the clue that shuts out your drawing",
+     "means": "may see what a clue does",
+     "next": "ask: is there a clue you could leave out now?"
+    },
+    {
+     "see": "says what it looks like, such as a door or a roof",
+     "means": "a natural start",
+     "next": "ask: how would you say it with sides and angles?"
+    },
+    {
+     "see": "gives many clues, all true",
+     "means": "right, only more than needed",
+     "next": "cross out one at a time: does it still have to be that shape?"
+    },
+    {
+     "see": "gives a clue that is not true of the shape",
+     "means": "may mix up two shapes",
+     "next": "draw the shape and test the clue on it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "alike-and-not-alike",
+   "can": "alike",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a square",
+      "b": "a long rectangle",
+      "same": "4 sides, 4 right angles, 2 pairs of parallel sides",
+      "diff": "the square has 4 equal sides and 4 fold lines, the long rectangle has 2 fold lines"
+     },
+     {
+      "a": "a square",
+      "b": "a leaning rhombus",
+      "same": "4 equal sides, 2 pairs of parallel sides",
+      "diff": "only the square has right angles"
+     },
+     {
+      "a": "a triangle with 3 equal sides",
+      "b": "a square",
+      "same": "all sides equal, all angles equal, as many fold lines as sides",
+      "diff": "3 sides against 4; the triangle has no parallel sides and no right angle"
+     },
+     {
+      "a": "a triangle with a right angle",
+      "b": "a long rectangle",
+      "same": "a right angle, straight sides",
+      "diff": "3 sides against 4; only the rectangle has parallel sides"
+     }
+    ]
+   },
+   "materials": "paper, blunt scissors | a sheet with a square corner",
+   "setup": "cut out {a} and {b}",
+   "ask": "say: find as many things as you can that are true of both. Then find what is true of only one | test with folding and with the paper corner | answer: both: {same} | not both: {diff}",
+   "watch": [
+    {
+     "see": "tests before saying it",
+     "means": "may trust attributes more than the look",
+     "next": "ask: which third shape would share all of the first list?"
+    },
+    {
+     "see": "names color, size or what it looks like",
+     "means": "true, but it does not tell the kind of shape",
+     "next": "ask: would that still be so if I drew it larger?"
+    },
+    {
+     "see": "finds something not on this list",
+     "means": "good, if a test shows it",
+     "next": "test it together"
+    },
+    {
+     "see": "stops after the number of sides",
+     "means": "the easiest thing to see",
+     "next": "ask: what about the corners? and folding?"
+    }
+   ],
+   "safety": "scissors: blunt ones, sitting down | small paper pieces: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "always, sometimes, never; the family tree": "classifying-2d-shapes",
+  "sorting by one or two rules": "2d-shapes-attributes-2nd",
+  "finding all fold lines": "line-symmetry"
+ },
+ "sources": [
+  "https://topdrawer.aamt.edu.au/Geometric-reasoning/Misunderstandings/Classifying-polygons",
+  "https://eprints.soton.ac.uk/49731/ (summary only)"
+ ],
+ "lines": {
+  "enough": "This is a clue to a closed shape with 4 straight sides. Must it be a square?",
+  "enough.yes": "the clues together give 4 equal sides and 4 right angles; only a square has both",
+  "enough.no": "another shape fits the clue too, or a square does not fit it at all"
+ }
+}

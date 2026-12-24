@@ -1,0 +1,195 @@
+{
+ "title": "Sounds that repeat",
+ "intro": "In much music something comes back, such as a few sounds, a tune, a line or a chorus. When your child knows the part, they can guess what comes and join in, even if it returns a little changed.",
+ "errors": {},
+ "tasks": {
+  "sock-up-when-it-comes-back": {
+   "title": "Sock up for the line",
+   "materials": "A sock for your child to hold.",
+   "setup": "The song is {song}. Use it only if your child knows it. If not, use one your child knows with a line that comes back. First say the line alone: {line}",
+   "say": "Say, \"Each time you hear that, hold up the sock.\" Sing one verse, slowly, with an even voice. The line comes {n}. Then sing another verse, and this time your child sings that line or hums it.",
+   "watch": [
+    {
+     "see": "The sock goes up each time.",
+     "means": "Your child may know the line when it comes back.",
+     "next": "{more}"
+    },
+    {
+     "see": "The sock goes up a bit late.",
+     "means": "Your child had to hear it first, which is quite right.",
+     "next": "A known song makes it easier to be ready. Sing one more verse."
+    },
+    {
+     "see": "The sock stays down, or waves all through.",
+     "means": "Your child likes the song, or the task is not clear.",
+     "next": "Do one verse together, each with a sock."
+    },
+    {
+     "see": "Sings along and forgets the sock.",
+     "means": "Joining in shows it too.",
+     "next": "Leave the sock. Stop before the line and ask, \"Who sings it?\""
+    }
+   ],
+   "safety": "Keep the sock off faces.",
+   "values": {
+    "sing it with no words, only la: does it still work?": "Sing it with no words, only la. Does it still work?",
+    "sing it very softly: does it still work? (not on la: the tune of this line changes each time)": "Sing it very softly. Does it still work? Do not sing it on la, because the tune of this line changes each time."
+   }
+  },
+  "come-in-when-you-know-it": {
+   "title": "Join the loop",
+   "materials": "Nothing, or a table to tap on.",
+   "setup": "Sit facing each other. Do not say what is coming.",
+   "say": "Say, \"Listen, and come in when you know it.\" Do this again and again, evenly and not too fast: {loop}. When your child is in, get softer and stop. Does your child go on? Listen for about four rounds. Then ask, \"How does it go?\" Your child can say it or do it once.",
+   "watch": [
+    {
+     "see": "Comes in after some rounds and carries on alone.",
+     "means": "Your child may have found the part that repeats.",
+     "next": "Your child changes one thing in it and you find it."
+    },
+    {
+     "see": "Comes in, then stops when you stop.",
+     "means": "This is common. Your child may lean on you.",
+     "next": "Stop only every second time, and come back in at once."
+    },
+    {
+     "see": "Does the right sounds but runs them together without the wait.",
+     "means": "Your child may have the sounds but not yet the gap.",
+     "next": "Breathe in loudly in the wait, or nod."
+    },
+    {
+     "see": "Plays something of their own.",
+     "means": "Your child is making music.",
+     "next": "Join your child's music. Is there something in it that repeats?"
+    },
+    {
+     "see": "Only watches or listens.",
+     "means": "That may be how your child learns it.",
+     "next": "Go on a bit, and ask again another day."
+    }
+   ],
+   "safety": "Keep loud sounds away from ears. Clear the floor for stamping."
+  },
+  "something-was-different": {
+   "title": "Spot the change",
+   "materials": "Nothing.",
+   "setup": "Your child looks away, or closes their eyes if they like. Do this four rounds just the same: {loop}.",
+   "say": "Say, \"This goes round and round. Put your hand up when something is different.\" Do four rounds the same, then one round with this change: {change}. Then go on as before. Ask, \"What was different? Do it for me.\" Then ask, \"Was it still the same piece?\" The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Puts a hand up at that round and shows what changed.",
+     "means": "Your child may be holding the part in mind and comparing.",
+     "next": "Try two changes in a longer row, or let your child change it while you listen."
+    },
+    {
+     "see": "Puts a hand up but cannot say what changed.",
+     "means": "Your child heard that something was off.",
+     "next": "Do the two one after the other and say, \"This, and this.\""
+    },
+    {
+     "see": "Puts a hand up again and again.",
+     "means": "Your child may be guessing, or likes to do it.",
+     "next": "Say, \"Do it only when it is not the same.\" Go slower."
+    },
+    {
+     "see": "Notices nothing.",
+     "means": "Your child may be drifting along, or the change is too small.",
+     "next": "Make it bigger, with one round very loud on the table."
+    },
+    {
+     "see": "Says you did it wrong.",
+     "means": "Your child noticed it.",
+     "next": "Say, \"I did it on purpose. What did I do?\""
+    }
+   ],
+   "safety": "Keep loud sounds away from ears."
+  },
+  "sounds-that-go-round": {
+   "title": "Sounds around us",
+   "materials": "Nothing.",
+   "setup": "Listen {where}. Listen yourself first to check that something repeats. If nothing does, choose another place.",
+   "say": "Say, \"Let us listen. Is there something that comes again and again?\" Wait, and listen for as long as your child likes. Things you might hear there: {hear}. Ask, \"How does it go? Do it with your mouth or hands.\" Then both play it together for a few rounds. Ask, \"Is it always just the same?\"",
+   "watch": [
+    {
+     "see": "Finds one and plays it.",
+     "means": "Your child may hear the part that repeats in everyday sound.",
+     "next": "Ask, \"Could we sing or dance to that?\""
+    },
+    {
+     "see": "Names a sound that comes only once.",
+     "means": "Your child is listening well.",
+     "next": "Say, \"A dog, yes. Does it come again in the same way?\""
+    },
+    {
+     "see": "Names the thing and not its sound.",
+     "means": "Your child knows where the sound comes from.",
+     "next": "Ask, \"And how does it go?\""
+    },
+    {
+     "see": "Does not like the noise.",
+     "means": "It may be too loud for your child.",
+     "next": "Go further off, or choose a quiet sound."
+    }
+   ],
+   "safety": "By the washing machine, the door stays shut. In the kitchen, keep away from the stove and hot pots. Outdoors, hold hands near roads. In a car, your child stays buckled in and the driver does not play along. Never run a car engine in a garage, also with the door open, because of carbon monoxide."
+  },
+  "a-sock-for-each-part": {
+   "title": "A sock for each part",
+   "materials": "A pile with at least four socks, four spoons, four plastic cups and four sheets of paper.",
+   "setup": "The song is {song}. It has {k} parts here: {parts}. Sing these parts once right through.",
+   "say": "Say, \"We lay the song on the floor. Parts that sound the same get the same thing.\" Sing part 1 and let your child lay something down. Sing part 2 and ask, \"The same as before, or something new?\" Go on, from left to right. Then point along the row and sing it. The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Lays the same thing for the same part.",
+     "means": "Your child may hear how the song is built.",
+     "next": "Change the row and ask, \"Can you sing it that way?\""
+    },
+    {
+     "see": "Lays something new for each part.",
+     "means": "Your child may go by the words, or by what comes next.",
+     "next": "Hum two parts that match, one after the other, with no words."
+    },
+    {
+     "see": "Lays the same thing for all.",
+     "means": "It is one song, which is quite true.",
+     "next": "Sing only the first two parts."
+    },
+    {
+     "see": "Asks to hear it again.",
+     "means": "This is a good way.",
+     "next": "Sing the two parts your child wants to compare."
+    }
+   ],
+   "safety": "Keep the socks off faces."
+  },
+  "can-they-guess-what-comes": {
+   "title": "Guess what comes next",
+   "materials": "You need {stuff}.",
+   "setup": "Your child makes the music and somebody else guesses: {who}.",
+   "say": "Say, \"Make up something short that goes round and round, so that they can guess what comes next.\" Your child tries it out first. Then they play it three times round and stop in the middle. The other person guesses and plays or says the next sound. Ask your child, \"Was that right?\" Then swap.",
+   "watch": [
+    {
+     "see": "Keeps it the same, and it can be guessed.",
+     "means": "Your child may know that repeating makes guessing possible.",
+     "next": "Add a surprise at the end and ask, \"How do they look?\""
+    },
+    {
+     "see": "Plays something else each time round.",
+     "means": "This is free playing, and it is music too, but it cannot be guessed.",
+     "next": "Ask, \"Which bit do you like best? Only that, again and again.\""
+    },
+    {
+     "see": "Makes it very long.",
+     "means": "It is hard to keep, also for you.",
+     "next": "Say, \"Just two or three sounds.\""
+    },
+    {
+     "see": "Does not want to be listened to.",
+     "means": "Your child may like to play alone.",
+     "next": "Let it be. Another day your child may choose who listens."
+    }
+   ],
+   "safety": "Use nothing glass. No small loose things for a child under 3 or one who mouths things. Keep loud sounds away from ears."
+  }
+ }
+}

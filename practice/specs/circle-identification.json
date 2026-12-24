@@ -1,0 +1,67 @@
+{
+ "topic": "circle-identification",
+ "understand": {
+  "round": "circle = perfectly round, closed, no corners, no straight part",
+  "same-across": "same width across whichever way you measure | an oval is longer one way",
+  "any-size": "tiny or huge, still a circle",
+  "flat": "a circle is flat | a ball is solid, but the end of a can shows a circle"
+ },
+ "can": {
+  "find": {"claim":"recognize","does":"finds every circle among other shapes and ovals"},
+  "feel": {"claim":"explain","does":"tells a circle from a near-miss by touch, says what the edge was like"},
+  "make": {"claim":"produce","does":"makes a small and a big circle, says what is the same"},
+  "hidden": {"claim":"transfer","does":"finds the flat circle on a solid thing"}
+ },
+ "errors": {
+  "missed-a-plain-one": {"looks":"leaves out an ordinary circle","suggests":"may have stopped early, or name not known yet","next":"name two together, then look again"},
+  "oval-is-round": {"looks":"picks an oval","suggests":"may think anything round with no corners is a circle","next":"cut out a circle and an oval, turn each on its own outline: the circle always fits"},
+  "ignores-gap": {"looks":"picks a ring that does not close","suggests":"may not have noticed the gap | common in young children","next":"run a finger round it: does the finger get all the way?"},
+  "any-shape": {"looks":"picks a clearly different shape","suggests":"name not known yet, or picking everything","next":"two shapes only: one circle, one square"}
+ },
+ "tasks": [
+  {"id":"find-easy","can":"find","mode":"CHECK","judge":"screen","medium":"screen","level":1,"gen":"findShapes","params":{"targets":["circle"],"no":["square","triangle"],"count":5},"items":6},
+  {"id":"find-near-misses","can":"find","mode":"CHECK","judge":"screen","medium":"screen","level":3,"gen":"findShapes","params":{"targets":["circle"],"no":["oval","open-circle","square"]},"items":6},
+  {"id":"feel-in-a-bag","can":"feel","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard",
+   "params": {"slots": {}, "rows": [
+     {"near": "an oval", "round": "a circle", "near_means": "may be going by mostly round", "fact": "The oval has no corners, but it is longer one way than the other."},
+     {"near": "a half circle", "round": "a circle", "near_means": "one curved edge may be enough for this child", "fact": "The half circle has one long straight edge and two corners."},
+     {"near": "a circle with a small slice cut off one side", "round": "a circle", "near_means": "may be going by mostly round", "fact": "The slice leaves a short straight edge, so it is not a circle."},
+     {"near": "a ring with a gap in it", "round": "a closed ring of the same size", "near_means": "may not have felt the gap", "fact": "The ring with a gap does not close, so a finger cannot go all the way round. The closed ring is the circle."}]},
+   "materials": "thick cardboard cut-outs, each about as wide as an adult palm: {round}, a square, {near} | a cloth bag or pillowcase", "setup": "cut-outs in the bag | child feels inside without looking | for the adult to know, not to read out: {fact}",
+   "ask": "ask child to find the circle by feel and pull it out | then, right or wrong: what did your fingers feel? | put it back, mix, do it once more",
+   "watch": [
+    {"see": "pulls out the circle and gives a reason, such as the same all round, no corners, no gap", "means": "may be using the edge, not only the look", "next": "ask what felt different about the other two"},
+    {"see": "pulls out {near}", "means": "{near_means}", "next": "lay it beside the circle, run a finger round both edges, look for what is different"},
+    {"see": "pulls out the square", "means": "may not know the name circle yet, or grabbed the first one", "next": "only the circle and the square, looking allowed"},
+    {"see": "finds the circle but gives no reason", "means": "may know it before having words for it", "next": "offer words while tracing: smooth, round, corner, straight"}],
+   "safety": "adult does the cutting | keep scissors out of reach | cloth bag only, never plastic"},
+  {"id":"tiny-and-huge","can":"make","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard",
+   "params": {"slots": {}, "rows": [
+     {"mat": "playdough rolled into two snakes, one short and one much longer", "tiny": "with the short snake", "big": "with the long snake"},
+     {"mat": "two open pieces of string, one short and one much longer", "tiny": "with the short string, on the floor", "big": "with the long string, on the floor"},
+     {"mat": "a crayon and a big sheet of paper", "tiny": "with the crayon", "big": "with the crayon, on the same sheet"}]},
+   "materials": "{mat}", "setup": "clear space to work",
+   "ask": "ask child to make a tiny circle {tiny} | then a much bigger one {big} | both stay side by side | then: what is the same about them?",
+   "watch": [
+    {"see":"both close up and are roughly round | wobbly is fine","means":"has a picture of a circle at any size","next":"make an egg shape next to it, ask what is different"},
+    {"see":"says both are round, or both are circles","means":"may know that size does not matter","next":"find the biggest circle in the room"},
+    {"see":"uses a different name for the big one, or says nothing is the same","means":"size may count as part of the shape for this child","next":"put a small lid inside a big lid, trace both edges"},
+    {"see":"ends do not meet","means":"closing may not be noticed yet, or hands still learning","next":"trace round a cup together, stop where you started"}],
+   "safety": "string | strangling risk | stay close, put it away afterwards | playdough: not for eating, shop-bought or from a recipe that cooks the dough, never raw-flour dough (it can carry germs) | crayon bits and marker caps: choking risk under 3 or if child mouths things"},
+  {"id":"circle-on-a-thing","can":"hidden","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard",
+   "params": {"slots":{"round":["a full can","a cup","a roll of tape"],"flat":["a plain box","a closed book"]}},
+   "materials": "{round} | {flat} | a ball | paper and crayon", "setup": "three things in front of child | for the adult to know: the circle is the flat round end or rim of {round}; the ball is round all over but has no flat end",
+   "ask": "ask: one of these has a flat circle on it. Can you show me where? | then help child draw round it and look at the shape left on the paper",
+   "watch": [
+    {"see":"points to the end or rim of {round}","means":"can see a flat shape on a solid thing","next":"which other thing at home would leave a circle?"},
+    {"see":"picks the ball","means":"may use circle for anything round | very common in everyday talk","next":"agree that it is round; say a ball is solid; compare it with the flat drawn circle"},
+    {"see":"holds up all of {round}, points to no part","means":"may have found it but not the flat part","next":"ask which part to draw round"},
+    {"see":"picks {flat}","means":"name may not be known yet","next":"draw round both, compare round with corners"}],
+   "safety": "ball larger than a fist | thin tape core and small things: choking risk under 3 | check a can for sharp edges"}
+ ],
+ "left_out": {
+  "yes/no: is this one?": "young children may lean to one answer whatever the question",
+  "half circle and sliced circle on screen": "no such drawing in the generator | done by touch instead",
+  "circles in the street or in books": "an ordinary hunt works for any shape; recognizing-2d-shapes covers mixed real shapes"
+ }
+}

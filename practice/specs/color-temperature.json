@@ -1,0 +1,429 @@
+{
+ "topic": "color-temperature",
+ "understand": {
+  "word": "warm and cool are painters' words for a look, not for heat: red, orange and yellow are called warm, blue and many greens and violets cool",
+  "relative": "it is a comparison: one green is warmer than another; the neighbor counts too",
+  "blues": "painters do not agree which blues are warm; there is no fixed rule",
+  "depth": "warm colors often seem a little nearer, but not for everybody and not always; light and dark, size and overlap often count more"
+ },
+ "can": {
+  "heat": {
+   "claim": "explain",
+   "does": "keeps color words and real heat apart"
+  },
+  "row": {
+   "claim": "produce",
+   "does": "lays one color family from warmer to cooler and gives a reason"
+  },
+  "near": {
+   "claim": "explain",
+   "does": "tests with people whether warm colors come forward"
+  },
+  "gray": {
+   "claim": "explain",
+   "does": "sees that the color around a gray changes how it looks"
+  },
+  "two": {
+   "claim": "transfer",
+   "does": "paints one scene in warm and in cool colors"
+  }
+ },
+ "errors": {
+  "takes-the-word-for-heat": {
+   "looks": "thinks a warm color is hot, or a cool one is cold",
+   "suggests": "the words come from fire and water",
+   "next": "feel a red cup and a blue cup from the same shelf"
+  },
+  "thinks-it-is-fixed": {
+   "looks": "gives each color one temperature for good",
+   "suggests": "may have learned the wheel in two halves",
+   "next": "lay a yellow-green beside a yellow, then beside a blue: what is it now?"
+  },
+  "paint-changes": {
+   "looks": "says the wall or the hill itself has changed color",
+   "suggests": "may not think of the light or the air in between",
+   "next": "look at a white sheet by day and by a lamp at night"
+  },
+  "light-goes-the-other-way": {
+   "looks": "does not know that bluer light comes from a hotter star or a bulb with a higher number",
+   "suggests": "may not know this about light yet, or may be guessing",
+   "next": "compare the numbers on two bulb boxes: which is higher? which light is bluer?"
+  }
+ },
+ "lines": {
+  "warm-cool.cups": "which one is warmer to touch?",
+  "warm-cool.cups.why": "both have the warmth of the room; the color name says nothing about it",
+  "warm-cool.stars": "which star is hotter?",
+  "warm-cool.stars.why": "with stars it is the other way round from the painter's words: blue ones are the hottest",
+  "warm-cool.greens": "which would painters call warmer?",
+  "warm-cool.greens.why": "more yellow makes a green warmer, more blue makes it cooler",
+  "warm-cool.reds": "which would painters call cooler?",
+  "warm-cool.reds.why": "a red that leans to violet is nearer to blue on the wheel",
+  "warm-cool.blues": "who is right?",
+  "warm-cool.blues.why": "there is no fixed rule for blues; it depends on what you compare",
+  "warm-cool.hills": "why?",
+  "warm-cool.hills.why": "the air between you and them scatters blue light",
+  "warm-cool.wall": "what has changed?",
+  "warm-cool.wall.why": "low sunlight has more orange in it; the wall sends back what it gets",
+  "warm-cool.bulbs": "which one looks bluer?",
+  "warm-cool.bulbs.why": "the higher the number, the bluer the light, though shops call it cool",
+  "warm-cool.between": "what is it now?",
+  "warm-cool.between.why": "warm and cool are comparisons",
+  "warm-cool.tap": "what does the color tell you?",
+  "warm-cool.tap.why": "red and blue on a tap are a code people agreed on; the metal has no heat of its own from it"
+ },
+ "tasks": [
+  {
+   "id": "warm-word-or-real-heat",
+   "can": "heat",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "warm-cool",
+    "items": [
+     {
+      "id": "cups",
+      "show": "A red cup and a blue cup, otherwise the same, have stood empty on one shelf all night.",
+      "a": "Neither",
+      "no": {
+       "The red one": "takes-the-word-for-heat",
+       "The blue one": "takes-the-word-for-heat"
+      }
+     },
+     {
+      "id": "stars",
+      "show": "Through a telescope you see a reddish star and a bluish star.",
+      "a": "The bluish one",
+      "no": {
+       "The reddish one": "takes-the-word-for-heat",
+       "All stars are equally hot": "light-goes-the-other-way"
+      }
+     },
+     {
+      "id": "greens",
+      "show": "One green has a lot of yellow in it. The other has a lot of blue in it.",
+      "a": "The one with yellow",
+      "no": {
+       "The one with blue": "thinks-it-is-fixed",
+       "Neither: green is always cool": "thinks-it-is-fixed"
+      }
+     },
+     {
+      "id": "reds",
+      "show": "One red leans toward orange. The other red leans toward violet.",
+      "a": "The violet one",
+      "no": {
+       "The orange one": "thinks-it-is-fixed",
+       "Neither: all reds are equally warm": "thinks-it-is-fixed"
+      }
+     },
+     {
+      "id": "blues",
+      "show": "One painter calls a violet-looking blue warm. Another painter calls the same blue cool.",
+      "a": "Both can be",
+      "no": {
+       "Only the first, because violet has red in it": "thinks-it-is-fixed",
+       "Only the second, because blue is always cool": "thinks-it-is-fixed"
+      }
+     },
+     {
+      "id": "hills",
+      "show": "Green hills far away look bluish. Close up they are green.",
+      "a": "There is a lot of air in between.",
+      "no": {
+       "It is colder over there, so they turn blue.": "takes-the-word-for-heat",
+       "The grass there is a blue kind.": "paint-changes"
+      }
+     },
+     {
+      "id": "wall",
+      "show": "A white wall looks orange just before sunset.",
+      "a": "The light on it",
+      "no": {
+       "The paint, which warms up in the sun": "takes-the-word-for-heat",
+       "The paint, which gets older every day": "paint-changes"
+      }
+     },
+     {
+      "id": "bulbs",
+      "show": "One light bulb says 2700 K, warm white. The other says 6500 K, cool daylight.",
+      "a": "The 6500 K one",
+      "no": {
+       "The 2700 K one": "light-goes-the-other-way",
+       "Both look the same; only the heat is different": "takes-the-word-for-heat"
+      }
+     },
+     {
+      "id": "between",
+      "show": "You lay a yellow-green paper beside a yellow one. It looks cool. Now you lay it beside a blue one.",
+      "a": "Warm, next to that blue",
+      "no": {
+       "Still cool, since green is a cool color": "thinks-it-is-fixed",
+       "Neither: a color has no temperature beside blue": "thinks-it-is-fixed"
+      }
+     },
+     {
+      "id": "tap",
+      "show": "A tap has a red dot on one side. Nobody has used the water for days.",
+      "a": "Which way hot water comes",
+      "no": {
+       "That the metal there is hot now": "takes-the-word-for-heat",
+       "That red things keep water hot": "takes-the-word-for-heat"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "warmest-to-coolest",
+   "can": "row",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "fam": "green",
+      "lean": "toward yellow: warmer; toward blue: cooler"
+     },
+     {
+      "fam": "red and pink",
+      "lean": "toward orange: warmer; toward violet: cooler"
+     },
+     {
+      "fam": "yellow",
+      "lean": "toward orange: warmer; toward green: cooler"
+     },
+     {
+      "fam": "violet and purple",
+      "lean": "toward red: warmer; toward blue: cooler"
+     }
+    ]
+   },
+   "materials": "five or six different kinds of {fam}: scraps from magazines, crayon patches, socks, book covers",
+   "setup": "heap them in daylight",
+   "ask": "say: lay them in a row, from the warmest to the coolest | ask of two neighbors in the row: why is this one warmer? | guide for you: {lean} | then hold the middle one beside the warmest, then beside the coolest: does it change its look? | ask: could somebody else lay the row another way?",
+   "watch": [
+    {
+     "see": "gives a reason, such as it has more yellow in it",
+     "means": "looks at which way a color leans",
+     "next": "try blues: painters themselves do not agree there. what would you go by?"
+    },
+    {
+     "see": "sorts from light to dark",
+     "means": "that is value, another way to sort",
+     "next": "ask: which two are equally dark? now which of them leans to the warmer side?"
+    },
+    {
+     "see": "says they are all warm, or all cool",
+     "means": "may know the wheel in two halves",
+     "next": "put two side by side: which is a bit nearer to orange?"
+    },
+    {
+     "see": "two people lay it differently",
+     "means": "some neighbors are too close to call",
+     "next": "agree on the two ends and leave the middle open"
+    },
+    {
+     "see": "mixes up the same colors again and again, such as red and green",
+     "means": "some people see these colors differently; that is not a mistake",
+     "next": "name the colors aloud, go by lighter and darker | ask about an eye check at the next visit"
+    }
+   ],
+   "safety": "small pieces: choking risk for a child under 3 or one who mouths things | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "who-comes-forward",
+   "can": "near",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "pair": [
+      "orange and blue",
+      "red and green-blue",
+      "yellow and violet"
+     ]
+    },
+    "rows": [
+     {
+      "bg": "black"
+     },
+     {
+      "bg": "white"
+     },
+     {
+      "bg": "middle gray"
+     }
+    ]
+   },
+   "materials": "two paper squares, the same size: {pair} | a sheet of {bg} paper, or paper colored in | tape",
+   "setup": "tape the squares side by side on the {bg} sheet, on a wall, as high as eyes | stand far back",
+   "ask": "your child bets first: which one will seem nearer to people? | ask three people, one at a time: which square seems nearer to you, or are they the same? | write it down | then change one thing: other background paper, or swap the sides, and ask again | ask: what is your finding? | for you: many books say warm colors come forward; in one study plain red patches did seem nearer than cool ones, but with drawn teapots color no longer decided; so no answer here is wrong",
+   "watch": [
+    {
+     "see": "writes down answers that go against the bet",
+     "means": "lets the test decide",
+     "next": "ask: what else is different between the squares, apart from warm and cool? (one may also be lighter)"
+    },
+    {
+     "see": "says the test is broken when people disagree",
+     "means": "may expect a rule without exceptions",
+     "next": "ask: how many of how many said so?"
+    },
+    {
+     "see": "tells people what they should see",
+     "means": "wants the bet to win",
+     "next": "ask: how could you ask so that they cannot guess your bet?"
+    },
+    {
+     "see": "nobody sees a difference",
+     "means": "that is a finding too",
+     "next": "stand farther away, or close one eye"
+    },
+    {
+     "see": "mixes up the same colors again and again, such as red and green",
+     "means": "some people see these colors differently; that is not a mistake",
+     "next": "name the colors aloud, go by lighter and darker | ask about an eye check at the next visit"
+    }
+   ],
+   "safety": "clear the floor before stepping back | grown-up tapes up high; no climbing"
+  },
+  {
+   "id": "the-same-gray-twice",
+   "can": "gray",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "orange",
+      "b": "blue",
+      "see": "on orange it tends to look a little bluish, on blue a little yellowish"
+     },
+     {
+      "a": "red",
+      "b": "green",
+      "see": "on red it tends to look a little greenish, on green a little pinkish"
+     },
+     {
+      "a": "yellow",
+      "b": "violet",
+      "see": "on yellow it tends to look a little violet and darker, on violet a little yellowish and lighter"
+     }
+    ]
+   },
+   "materials": "one big sheet of strong {a} and one of {b} | two small squares cut from the same sheet of plain gray paper",
+   "setup": "let your child cut the gray squares, so that both are known to be the same | lay one on each sheet, the sheets side by side",
+   "ask": "look at both for a while without talking | ask: is the gray the same on both? describe each | usual result, often faint: {see} | then slide the two grays together until they touch: what now? | ask: what does this mean for a painter who picks a color on a white plate?",
+   "watch": [
+    {
+     "see": "sees a change and knows that the paper has not changed",
+     "means": "keeps what it is and how it looks apart",
+     "next": "ask: where could you use this trick in a picture?"
+    },
+    {
+     "see": "says they are two different grays",
+     "means": "the eye is fooled, as it should be",
+     "next": "slide them together again"
+    },
+    {
+     "see": "sees no difference",
+     "means": "it can be faint; light and paper matter",
+     "next": "use stronger colors and smaller squares, and look a little longer"
+    },
+    {
+     "see": "wants to know why",
+     "means": "the eye always compares a patch with what is around it",
+     "next": "try it with a white and a black sheet: which gray looks lighter?"
+    },
+    {
+     "see": "mixes up the same colors again and again, such as red and green",
+     "means": "some people see these colors differently; that is not a mistake",
+     "next": "name the colors aloud, go by lighter and darker | ask about an eye check at the next visit"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "same-place-warm-and-cool",
+   "can": "two",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "your street",
+      "a table with a cup on it",
+      "a hill with one tree",
+      "a room at night"
+     ]
+    },
+    "rows": [
+     {
+      "first": "mostly reds, oranges and yellows",
+      "second": "mostly blues, blue-greens and violets"
+     },
+     {
+      "first": "mostly blues, blue-greens and violets",
+      "second": "mostly reds, oranges and yellows"
+     }
+    ]
+   },
+   "materials": "two sheets | washable paint, crayons or colored pencils",
+   "setup": "the same few lines on both sheets: {place}",
+   "ask": "color the first with {first} | color the second with {second} | hang them side by side | ask: what could be going on in each picture? what time is it, what is the weather? | ask someone else too: do they say the same? | no answer is wrong; people do not all feel the same with a color",
+   "watch": [
+    {
+     "see": "tells two different stories",
+     "means": "the colors have given an idea",
+     "next": "put one small spot of the other kind in: what does it do?"
+    },
+    {
+     "see": "says both feel the same",
+     "means": "that can be so; a pale color and a strong one can matter more than warm and cool",
+     "next": "make one of them much paler or much stronger"
+    },
+    {
+     "see": "mixes in other colors",
+     "means": "the picture asked for it",
+     "next": "ask: is it still mostly warm, or mostly cool?"
+    },
+    {
+     "see": "does only one",
+     "means": "one is a picture too",
+     "next": "keep it, do the other another day"
+    }
+   ],
+   "safety": "washable, child-safe paint, not for eating | wash hands after | wipe up spills | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "warm makes you lively, cool makes you calm, as a quiz": "in one careful study strength and lightness of a color mattered as well as hue; people differ",
+  "which blue is warm": "painters disagree; shown as such",
+  "air and distance in landscapes": "atmospheric-perspective"
+ },
+ "sources": [
+  "https://eu.winsornewton.com/blogs/guides/understanding-warm-and-cool-colours",
+  "https://cindygr.github.io/files/tech200617.pdf",
+  "https://www.staff.uni-mainz.de/oberfeld/downloads/Wilms-Oberfeld2018_Article_ColorAndEmotionEffectsOfHueSat.pdf",
+  "https://webexhibits.org/colorart/contrast.html (summary only)"
+ ]
+}

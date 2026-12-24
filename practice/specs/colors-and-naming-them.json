@@ -1,0 +1,72 @@
+{
+ "topic": "colors-and-naming-them",
+ "understand": {
+  "name": "a color word names a color, whatever the object",
+  "shades": "one color word covers many shades, light and dark",
+  "fuzzy": "colors have no sharp edges | people may disagree where red stops and orange starts"
+ },
+ "can": {
+  "hear": {"claim": "recognize", "does": "picks the color that was named"},
+  "say": {"claim": "produce", "does": "says the color of a thing"},
+  "match": {"claim": "transfer", "does": "finds a different kind of thing in the same color"},
+  "range": {"claim": "transfer", "does": "finds several shades that share one color word"},
+  "edge": {"claim": "explain", "does": "puts colors in a row from one to another, says where the name changes"}
+ },
+ "errors": {
+  "other-color": {"looks": "picks a very different color", "suggests": "the word may be new, or a guess | red mixed with green can also come from how the eyes see color", "next": "use two colors only for a while, such as blue and yellow | if the same mix-up comes back on different days while blue and yellow are easy, ask about it at an eye check"},
+  "neighbor-color": {"looks": "picks a close color, such as orange for red", "suggests": "may stretch a known word over near colors | common", "next": "put the two side by side, name each | if the same mix-up comes back on different days while blue and yellow are easy, ask about it at an eye check"}
+ },
+ "tasks": [
+  {"id": "what-color-is-it", "can": "say", "mode": "DO", "judge": "adult", "medium": "adult", "level": 1, "gen": "adultCard",
+   "params": {"slots": {"color": ["red", "blue", "yellow", "green", "white", "black"], "thing": ["a sock", "a cup", "a toy", "a piece of clothing"], "when": ["while tidying up", "during play", "on the way out"]}},
+   "materials": "{thing}, {color} all over", "setup": "{when} | hold up {thing}",
+   "ask": "ask: what color is this? | wait | answer: {color} | if child says nothing: put {thing} out of sight, then ask, can you find me something {color}? no pointing",
+   "watch": [
+    {"see": "says {color}", "means": "may have the word | one try cannot show it", "next": "ask with another {color} thing another day"},
+    {"see": "says another color word", "means": "knows it is a color question; the exact word is still coming", "next": "say: this is {color}. find one more {color} thing together"},
+    {"see": "uses one color word for everything", "means": "a usual step", "next": "put {color} beside that color, name both"},
+    {"see": "says nothing, then finds something {color} when asked", "means": "may understand the word before saying it | usual", "next": "keep naming colors while you play"},
+    {"see": "says nothing, and finds nothing or another color", "means": "the word may be new, or child may not feel like it", "next": "say: this is {color}. go on playing"}],
+   "safety": "small toys: choking risk under 3 or if child mouths things"},
+  {"id": "same-color-other-thing", "can": "match", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"rows": [{"kind": "sock", "a": "red", "b": "blue"}, {"kind": "sock", "a": "black", "b": "white"}, {"kind": "cup", "a": "blue", "b": "yellow"}, {"kind": "cup", "a": "white", "b": "red"}, {"kind": "block", "a": "yellow", "b": "blue"}, {"kind": "block", "a": "green", "b": "yellow"}], "slots": {"other": ["lid", "shirt", "crayon", "toy"]}},
+   "materials": "a {a} {kind} | a {b} {kind} | a {a} {other} | one more thing in a third color", "setup": "hold up the {a} {kind} | the other three in front of child",
+   "ask": "ask: which one is the same color as this? | do not say the color word | answer: the {a} {other}, not the {b} {kind}",
+   "watch": [
+    {"see": "picks the {a} {other}", "means": "may see color apart from the kind of thing", "next": "take turns: child holds one up"},
+    {"see": "picks the {b} {kind}", "means": "matched the kind of thing | matching different things by color can come later than naming", "next": "say: same kind. now look at the color: {a}, {a}"},
+    {"see": "picks the third thing", "means": "may be guessing, or may like it", "next": "take one away, ask again with two"}],
+   "safety": "crayons, lids, blocks, small toys: choking risk under 3 or if child mouths things"},
+  {"id": "many-kinds-of-one-color", "can": "range", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"slots": {"color": ["red", "blue", "green", "yellow", "brown"], "place": ["in one room", "in a picture book", "on a walk", "in the clothes pile"]}},
+   "materials": "none", "setup": "look {place}",
+   "ask": "ask child to find three {color} things that are not all the same {color} | then: which is the lightest? which is the darkest? | any shade that people would call {color} counts",
+   "watch": [
+    {"see": "finds light and dark ones", "means": "may know that one word covers many shades", "next": "ask for a made-up name for each shade"},
+    {"see": "finds only one shade of {color}", "means": "the word may mean one strong shade for now", "next": "show a lighter or darker one: this is {color} too"},
+    {"see": "brings a close color, such as orange for red", "means": "near colors share an edge", "next": "hold them side by side: what would you call each?"},
+    {"see": "mixes red with green, green with brown, or blue with purple", "means": "can happen while learning, and can also come from how the eyes see color", "next": "if the same mix-up comes back on different days while blue and yellow are easy, ask about it at an eye check"}],
+   "safety": "on a walk: hold hands near streets | look at plants, do not taste"},
+  {"id": "named-color-easy", "can": "hear", "mode": "CHECK", "judge": "screen", "medium": "screen", "level": 1, "gen": "colorPick",
+   "params": {"colors": ["red", "blue", "yellow", "black"], "near": 0}, "items": 6},
+  {"id": "named-color-close", "can": "hear", "mode": "CHECK", "judge": "screen", "medium": "screen", "level": 3, "gen": "colorPick",
+   "params": {"colors": ["red", "orange", "yellow", "green", "blue", "purple", "pink", "brown"], "near": 0.6}, "items": 10},
+  {"id": "where-does-it-change", "can": "edge", "mode": "DO", "judge": "nobody", "medium": "adult", "level": 3, "gen": "adultCard",
+   "params": {"rows": [{"a": "red", "b": "yellow", "mid": "orange"}, {"a": "blue", "b": "red", "mid": "purple"}, {"a": "yellow", "b": "blue", "mid": "green"}, {"a": "white", "b": "red", "mid": "pink"}], "slots": {"stuff": ["crayons", "scraps torn from old magazines", "small clothes and socks"]}},
+   "materials": "{stuff}: about 6, from {a} through {mid} to {b}", "setup": "put the most {a} one at one end, the most {b} one at the other",
+   "ask": "ask child to put the rest in between, any way that looks right | then: where does it stop being {a}? | adult says own idea too | no wrong answer",
+   "watch": [
+    {"see": "makes a slow change from one end to the other", "means": "sees small steps between colors", "next": "find one more that fits in a gap"},
+    {"see": "makes groups", "means": "sorts by name | fair too", "next": "ask which one in this group is nearly the next color"},
+    {"see": "adult and child disagree", "means": "people do | color words have soft edges", "next": "ask a third person"},
+    {"see": "makes a pattern or a picture", "means": "has another idea", "next": "look at it together, name colors as you go"}],
+   "safety": "crayons and small scraps: choking risk under 3 or if child mouths things"}
+ ],
+ "left_out": {
+  "how many colors are there": "no answer a child can check",
+  "banana is yellow questions": "tests knowledge of bananas, not of colors",
+  "gray, turquoise, gold": "can wait; not in this topic's first ten",
+  "matching colors on screen": "screens shift shades; real things do it better",
+  "mixing paint": "its own topic"
+ }
+}

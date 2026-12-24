@@ -1,0 +1,148 @@
+{
+ "title": "Cleaning at home",
+ "intro": "Your child is learning to match the cleaner to the mess, to give it time on the surface and to plan small tasks. Two cleaning products are never mixed: bleach with acid or ammonia makes poison gas.",
+ "errors": {
+  "stays-in-danger": {
+   "means": "Your child may not see yet who could get hurt.",
+   "next": "Ask, \"Who could get hurt here, and what moves them away from the danger?\""
+  },
+  "mixes-products": {
+   "means": "Your child may think two cleaners are stronger than one.",
+   "next": "Say, \"One product at a time. Some pairs make poison gas.\""
+  },
+  "more-is-better": {
+   "means": "Your child may think more always works better.",
+   "next": "Ask, \"Where does the extra go?\""
+  },
+  "wrong-tool": {
+   "means": "Your child may think that only force takes dirt off.",
+   "next": "Ask, \"What will that do to the shiny surface?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Look at a picture together and ask what it does."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have started from the finished job.",
+   "next": "Ask, \"What is there before anyone has done anything?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may not see why one step needs the other.",
+   "next": "Ask, \"Could you do this one if the other were not done yet?\""
+  }
+ },
+ "tasks": {
+  "clean-then-disinfect": {
+   "title": "Clean, then disinfect",
+   "about": "This checks whether your child can put cleaning and disinfecting in order."
+  },
+  "which-is-wise": {
+   "title": "Which step is wise?",
+   "about": "This checks whether your child can pick the wise step and the reason."
+  },
+  "now-or-tomorrow": {
+   "title": "Now or tomorrow?",
+   "materials": "Two old plates, {mess} for each, {tool}, and paper for a tally.",
+   "setup": "Today, spread the same amount on both plates. Wipe one plate clean now and count the strokes. Leave the other in the open, out of reach of pets, until tomorrow.",
+   "say": "Ask, \"How many strokes will the dry one need?\" Write it down. Tomorrow, wipe it the same way, count and compare. Ask, \"Which jobs at home are like this?\" Pick one that is worth doing each day. A child may do all of it: spread, wipe and count.",
+   "watch": [
+    {
+     "see": "The dry one takes many more strokes.",
+     "means": "This is the usual result.",
+     "next": "Choose one daily minute at home that saves such work."
+    },
+    {
+     "see": "The difference is small.",
+     "means": "The air was damp, or the layer was thin.",
+     "next": "Leave it a second day, or put more on."
+    },
+    {
+     "see": "Rubs harder the second time without noticing.",
+     "means": "This is natural.",
+     "next": "Count again, or lay a wet cloth on it for five minutes first. Ask, \"What does soaking do?\""
+    },
+    {
+     "see": "Says that everything must then be done daily.",
+     "means": "That is a big jump.",
+     "next": "Ask, \"Does dust on a shelf get harder in one day?\" Some jobs can wait."
+    }
+   ],
+   "safety": "Use food only, and nobody eats it after. With a food allergy, choose another mess. Wash hands and plates after."
+  },
+  "read-before-you-spray": {
+   "title": "Read before you spray",
+   "materials": "Paper and a pencil. No real product.",
+   "setup": "Write this pretend label on the paper: {label}.",
+   "say": "Say, \"Find four things on the label: what it is for, how long it stays on, what never to mix it with, and what to do if it gets in the eyes or is swallowed. Is one of them missing?\" Answer: {watch}. Then ask, \"Where should a grown-up keep it?\" It belongs up high or locked, in its own container.",
+   "watch": [
+    {
+     "see": "Finds what is there and what is missing.",
+     "means": "Your child may be reading, not guessing.",
+     "next": "Ask, \"What should the grown-up open before starting?\" A window."
+    },
+    {
+     "see": "Goes by the name of the product.",
+     "means": "This is quick, and it can be wrong.",
+     "next": "Ask, \"Which words on the label tell you?\""
+    },
+    {
+     "see": "Asks about a bottle with no label.",
+     "means": "This happens in many homes.",
+     "next": "Say, \"Do not touch it or smell it. Tell a grown-up.\""
+    }
+   ],
+   "safety": "Paper only. Real cleaners stay locked away, and nobody ever mixes two. If it gets in the eyes or on the skin, rinse at once with lukewarm running water for at least 20 minutes, and call Poison Help 1-800-222-1222 meanwhile. If it is swallowed, call Poison Help at once and never make the person throw up. Call 911 if someone collapses, has a seizure, has trouble breathing or cannot be woken. With stinging fumes, everyone goes out to fresh air at once, then call."
+  },
+  "a-plan-that-fits": {
+   "title": "A plan that fits",
+   "materials": "Paper, a pencil, tape and a timer.",
+   "setup": "Choose a space: {space}. Everyone who lives there takes part in the plan. Set 10 minutes.",
+   "say": "Make three columns: each day, each week, now and then. Ideas for each day: {daily}. For each week: {weekly}. Put a name to each task that fits the person. Ask, \"Shall we try it for one week?\" Then cross out what nobody missed. Children take dry jobs and soap-and-water jobs. Bleach, toilet cleaner, oven cleaner and drain cleaner are for grown-ups.",
+   "watch": [
+    {
+     "see": "The list is long.",
+     "means": "This is a keen start.",
+     "next": "Keep three daily tasks and see whether they last a week."
+    },
+    {
+     "see": "One person has all the names.",
+     "means": "This is common.",
+     "next": "Swap one task this week."
+    },
+    {
+     "see": "A day was missed.",
+     "means": "This happens to everyone.",
+     "next": "Go on the next day. Nothing is made up for."
+    },
+    {
+     "see": "The plan is changed after a week.",
+     "means": "This is how a good plan grows.",
+     "next": "Date the new one."
+    }
+   ],
+   "safety": "Do not judge anyone's home; there is no single right standard. Cleaners stay locked away, with gloves and an open window for strong ones. If the floor is wet, keep shoes off the wet part and wipe it dry. No one climbs on a counter."
+  }
+ },
+ "lines": {
+  "disinfect": "A grown-up cleans a dirty counter that held raw meat. The window is open and thinned bleach is ready. What is the order? Tap them in order. Then tap the check mark.",
+  "disinfect.why": "Dirt keeps bleach from the germs, so it goes off first. Then the bleach needs time while wet.",
+  "clean.mix": "What should they do? Tap one. Then tap the check mark.",
+  "clean.mix.why": "Bleach and an acid make chlorine gas, which harms the lungs. After bleach, use no other cleaner there that day.",
+  "clean.ammonia": "What does she do? Tap one. Then tap the check mark.",
+  "clean.ammonia.why": "Some glass cleaners hold ammonia, which makes poison gas with bleach. Rinsing may miss some, so no second cleaner today.",
+  "clean.cough": "What comes first? Tap one. Then tap the check mark.",
+  "clean.cough.why": "The gas is in the air. Everyone goes out and shuts the door, then calls Poison Help, or 911 if breathing is hard.",
+  "clean.crust": "What does a grown-up use? Tap one. Then tap the check mark.",
+  "clean.crust.why": "The crust is minerals from hard water. A weak acid breaks it down, but never use it where bleach was used that day.",
+  "clean.stone": "Why is this a bad idea? Tap one. Then tap the check mark.",
+  "clean.stone.why": "Marble is a stone that acid eats. Use mild soap and water.",
+  "clean.dose": "What comes of it? Tap one. Then tap the check mark.",
+  "clean.dose.why": "Extra product stays behind as a film, and dirt sticks to it. Time on the surface helps more.",
+  "clean.bottle": "What is wrong? Tap one. Then tap the check mark.",
+  "clean.bottle.why": "Someone may take it for a drink. Cleaners stay in their own bottle, with the label, locked up.",
+  "clean.wait": "Why did it work so badly? Tap one. Then tap the check mark.",
+  "clean.wait.why": "The time while wet does the work. The label says how long.",
+  "clean.grease": "What does a grown-up use first? Tap one. Then tap the check mark.",
+  "clean.grease.why": "Soap surrounds fat so that water can carry it off. Vinegar and bleach are not made for grease."
+ }
+}

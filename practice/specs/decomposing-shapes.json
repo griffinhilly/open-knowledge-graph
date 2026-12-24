@@ -1,0 +1,439 @@
+{
+ "topic": "decomposing-shapes",
+ "understand": {
+  "where": "where the cut goes decides which shapes come out",
+  "many": "one shape can be taken apart in many ways",
+  "inside": "a shape can hold smaller shapes, and small ones can go together inside it to make middle-sized ones",
+  "cross": "two straight cuts give four pieces if they cross and three if they do not"
+ },
+ "can": {
+  "foresee": {
+   "claim": "explain",
+   "does": "says what shapes a cut will make before it is made"
+  },
+  "place": {
+   "claim": "produce",
+   "does": "places a cut to get the pieces that were ordered"
+  },
+  "count-cuts": {
+   "claim": "explain",
+   "does": "places two cuts to get a chosen number of pieces"
+  },
+  "see-inside": {
+   "claim": "recognize",
+   "does": "finds small shapes, and shapes made of small ones, inside a bigger one"
+  },
+  "real": {
+   "claim": "transfer",
+   "does": "finds lines that split real things into smaller shapes"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "what-will-fall-out",
+   "can": "foresee",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "shape": "a paper square with 6-inch sides",
+      "line": "from one corner to the corner across from it",
+      "ans": "two triangles",
+      "slip": "says two squares",
+      "slipm": "may think that pieces look like the whole"
+     },
+     {
+      "shape": "a paper square with 6-inch sides",
+      "line": "straight across the middle",
+      "ans": "two rectangles, long and thin",
+      "slip": "says two squares",
+      "slipm": "may think that pieces look like the whole"
+     },
+     {
+      "shape": "a paper rectangle, 6 inches by 3",
+      "line": "straight across the middle, from long side to long side",
+      "ans": "two squares; a child who says two rectangles is right too, as squares are a kind of rectangle",
+      "slip": "says two triangles",
+      "slipm": "may be thinking of another cut"
+     },
+     {
+      "shape": "a paper rectangle, 6 inches by 3",
+      "line": "from one corner to the corner across from it",
+      "ans": "two long triangles",
+      "slip": "says two rectangles",
+      "slipm": "may think that pieces look like the whole"
+     },
+     {
+      "shape": "half of a paper square with 6-inch sides, cut from corner to corner; long side at the bottom",
+      "line": "from the top corner straight down to the middle of the long side",
+      "ans": "two smaller triangles",
+      "slip": "says two squares or two rectangles",
+      "slipm": "may be thinking of the straight-down line only"
+     },
+     {
+      "shape": "half of a paper square with 6-inch sides, cut from corner to corner; long side at the bottom",
+      "line": "straight across, about halfway up, from slanted side to slanted side, running the same way as the long side",
+      "ans": "a small triangle on top and a shape with four sides below",
+      "slip": "says two triangles",
+      "slipm": "may think that pieces look like the whole"
+     }
+    ]
+   },
+   "materials": "{shape} | pencil | scissors, for the adult | a spare sheet of paper",
+   "setup": "adult draws the cutting line: {line}",
+   "ask": "ask: when I cut along this line, what shapes will I have? child draws them, tells, or shows with fingers | adult cuts | look: turn the pieces about, name them | then: put them back together the way they were | answer: {ans}",
+   "watch": [
+    {
+     "see": "tells or draws the right shapes before the cut",
+     "means": "may see the pieces while they are still together",
+     "next": "ask: where else could we cut it? what would we get then?"
+    },
+    {
+     "see": "{slip}",
+     "means": "{slipm}",
+     "next": "put a finger on one side of the line and trace all round that part"
+    },
+    {
+     "see": "tells only the number: two",
+     "means": "true, and half of the answer",
+     "next": "ask: two what? how many corners has each?"
+    },
+    {
+     "see": "names the pieces by what they look like: a roof, a slide",
+     "means": "sees the shape, uses own words",
+     "next": "ask: how many sides has your roof?"
+    },
+    {
+     "see": "cannot put the pieces back",
+     "means": "the way back can be harder",
+     "next": "lay one piece in place; the cut edges go together"
+    }
+   ],
+   "safety": "adult does the cutting, scissors out of reach after | small paper pieces: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "you-place-the-cut",
+   "can": "place",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "shape": "a paper square with 5-inch sides",
+      "want": "two triangles",
+      "where": "from one corner to the corner across from it; two ways",
+      "else": "a cut from a corner that misses the far corner gives one triangle and one shape with four sides; a cut between opposite sides gives two shapes with four sides"
+     },
+     {
+      "shape": "a paper square with 5-inch sides",
+      "want": "two rectangles that are not the same size",
+      "where": "straight across or straight down, anywhere but the middle",
+      "else": "a cut in the middle makes them the same size; a slanted cut leaves slanted sides"
+     },
+     {
+      "shape": "a paper rectangle, 6 inches by 3",
+      "want": "one triangle and one shape with four sides",
+      "where": "from a corner to a place partway along a side that does not touch that corner",
+      "else": "corner to corner gives two triangles; cutting off a corner leaves five sides"
+     },
+     {
+      "shape": "a paper triangle with sides of about 6 inches",
+      "want": "two triangles",
+      "where": "from any corner to any place on the side across from it",
+      "else": "a cut that misses all the corners leaves a shape with four sides"
+     },
+     {
+      "shape": "a paper triangle with sides of about 6 inches",
+      "want": "one triangle and one shape with four sides",
+      "where": "from one side to another side, not through a corner",
+      "else": "a cut through a corner gives two triangles"
+     }
+    ]
+   },
+   "materials": "two or three of these, all the same: {shape} | a drinking straw or a pencil to show the cut | scissors, for the adult",
+   "setup": "shape flat in front of child, straw beside it | the straw is the cutting line; the cut goes on to the edge at both ends",
+   "ask": "say: I need {want}. One straight cut. Lay the straw where I should cut | wait until child says ready | adult cuts just there, even if it will not work | ask: is that what I ordered? | answer: {where}",
+   "watch": [
+    {
+     "see": "places it, checks by looking, then says ready",
+     "means": "may see the pieces before the cut",
+     "next": "ask: is there another place that would work too?"
+    },
+    {
+     "see": "gets other pieces",
+     "means": "now there is something to learn from: {else}",
+     "next": "keep the pieces beside a new one; move the straw and try again"
+    },
+    {
+     "see": "moves the straw about and asks each time",
+     "means": "is testing in the mind",
+     "next": "wait; then: what would we get from there?"
+    },
+    {
+     "see": "holds back because the cut cannot be undone",
+     "means": "wants to be right",
+     "next": "say: we have more paper; wrong cuts teach us"
+    }
+   ],
+   "safety": "adult does the cutting, scissors out of reach after | straw and small paper pieces: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "two-cuts-how-many",
+   "can": "count-cuts",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a paper circle, about 6 inches across",
+      "do": "adult cuts it",
+      "n": "4",
+      "m": "3",
+      "how": "for 4 the cuts cross on it",
+      "how2": "for 3 they do not cross on it",
+      "care": "adult cuts it: scissors are for the adult"
+     },
+     {
+      "thing": "a paper circle, about 6 inches across",
+      "do": "adult cuts it",
+      "n": "3",
+      "m": "4",
+      "how": "for 3 the cuts do not cross on it",
+      "how2": "for 4 they do",
+      "care": "adult cuts it: scissors are for the adult"
+     },
+     {
+      "thing": "a slice of bread or toast",
+      "do": "adult cuts it with a table knife",
+      "n": "4",
+      "m": "3",
+      "how": "for 4 the cuts cross on it",
+      "how2": "for 3 they do not cross on it",
+      "care": "table knife: adult only; check for allergy, sit down to eat, small bites"
+     },
+     {
+      "thing": "a slice of bread or toast",
+      "do": "adult cuts it with a table knife",
+      "n": "3",
+      "m": "4",
+      "how": "for 3 the cuts do not cross on it",
+      "how2": "for 4 they do",
+      "care": "table knife: adult only; check for allergy, sit down to eat, small bites"
+     },
+     {
+      "thing": "a flat pancake of playdough, as big as a hand",
+      "do": "child presses the edge of a ruler down along each straw",
+      "n": "4",
+      "m": "3",
+      "how": "for 4 the cuts cross on it",
+      "how2": "for 3 they do not cross on it",
+      "care": "playdough: from a shop, or a recipe that cooks the dough; never dough made with raw flour: it can carry germs and hands go to mouths; not for eating; many contain wheat: check for allergy; keep from pets (salt)"
+     },
+     {
+      "thing": "a flat pancake of playdough, as big as a hand",
+      "do": "child presses the edge of a ruler down along each straw",
+      "n": "3",
+      "m": "4",
+      "how": "for 3 the cuts do not cross on it",
+      "how2": "for 4 they do",
+      "care": "playdough: from a shop, or a recipe that cooks the dough; never dough made with raw flour: it can carry germs and hands go to mouths; not for eating; many contain wheat: check for allergy; keep from pets (salt)"
+     }
+    ]
+   },
+   "materials": "{thing} | 2 straws or 2 lengths of dry spaghetti, longer than it is wide",
+   "setup": "lay it flat on the table | straws beside it: they are the cuts, both go all the way across",
+   "ask": "say: two straight cuts, and I want {n} pieces. Where do they go? | child lays both straws | count the pieces together, a finger in each | then do it: {do} | then: could two cuts make {m}? | answer: {how}; {how2}",
+   "watch": [
+    {
+     "see": "lays them so that it works, can say why",
+     "means": "may see what crossing does",
+     "next": "ask: can two cuts ever make five? no, four is the most"
+    },
+    {
+     "see": "says two cuts make two pieces",
+     "means": "sensible: two and two",
+     "next": "lay one straw: how many? then lay the second"
+    },
+    {
+     "see": "lays the straws by trying and counting",
+     "means": "a good way to find out",
+     "next": "ask: what did you change to get {n}?"
+    },
+    {
+     "see": "puts both straws in the same place, or not all the way across",
+     "means": "may not have the rule of the game yet",
+     "next": "say: each cut goes from edge to edge, in its own place"
+    }
+   ],
+   "safety": "straws, spaghetti and small pieces: choking risk under 3 or if child mouths things | {care}"
+  },
+  {
+   "id": "shapes-hiding-in-shapes",
+   "can": "see-inside",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "drawn": "a triangle, with one line from the top corner down to the bottom side",
+      "kind": "triangles",
+      "n": "3",
+      "list": "2 small ones and the whole",
+      "small": "2",
+      "miss": "forgets the whole outside shape",
+      "missm": "may be looking only inside",
+      "missn": "run a finger round the very outside"
+     },
+     {
+      "drawn": "a square, with lines from corner to corner both ways",
+      "kind": "triangles",
+      "n": "8",
+      "list": "4 small ones, and 4 made of two small ones side by side",
+      "small": "4",
+      "miss": "counts the whole outside too",
+      "missm": "it is a shape, but not one of these",
+      "missn": "ask: how many sides has the outside one? four: a square"
+     },
+     {
+      "drawn": "a long rectangle, with one line straight down the middle",
+      "kind": "rectangles",
+      "n": "3",
+      "list": "2 small ones and the whole; squares count too",
+      "small": "2",
+      "miss": "forgets the whole outside shape",
+      "missm": "may be looking only inside",
+      "missn": "run a finger round the very outside"
+     },
+     {
+      "drawn": "a long rectangle, with one line down the middle and one across the middle",
+      "kind": "rectangles",
+      "n": "9",
+      "list": "4 small ones, 4 made of two side by side or one above the other, and the whole; squares count too",
+      "small": "4",
+      "miss": "forgets the whole outside shape",
+      "missm": "may be looking only inside",
+      "missn": "run a finger round the very outside"
+     }
+    ]
+   },
+   "materials": "paper | pencil | crayons, a few colors",
+   "setup": "adult draws it, bigger than a hand: {drawn}",
+   "ask": "ask: how many {kind} can you find in here? run a finger round each one | small ones can go together to make a bigger one | child draws round each new one in another color, or on a new copy | answer: {n}: {list}",
+   "watch": [
+    {
+     "see": "finds bigger ones made of small ones",
+     "means": "may see parts and whole at the same time",
+     "next": "draw one more line together and count again"
+    },
+    {
+     "see": "finds only the smallest ones: {small}",
+     "means": "very common: each line looks like a wall",
+     "next": "trace round two that lie side by side: what shape is that?"
+    },
+    {
+     "see": "counts the same one twice",
+     "means": "hard to keep track",
+     "next": "make a mark or a small copy for each one found"
+    },
+    {
+     "see": "{miss}",
+     "means": "{missm}",
+     "next": "{missn}"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "split-things-around-us",
+   "can": "real",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "indoors",
+      "eg": "a door with panels, floor tiles, a cupboard with two doors, a drawer front"
+     },
+     {
+      "place": "on a walk",
+      "eg": "a brick wall, a gate, paving stones, a garage door"
+     },
+     {
+      "place": "in the kitchen",
+      "eg": "wall tiles, a baking rack, a waffle, the front of a cupboard"
+     },
+     {
+      "place": "in picture books",
+      "eg": "a barn door, a kite with crossed sticks, a pie in slices, a quilt"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "look {place} together | show one of your own first",
+   "ask": "ask child to find something that lines split into smaller shapes, such as {eg} | for each: what is the big shape? trace it in the air | what smaller shapes do the lines make? | many answers are right; look at your own things",
+   "watch": [
+    {
+     "see": "tells the big shape and the small ones",
+     "means": "may hold the whole and the parts together",
+     "next": "ask: which line would you take away, and what shapes are left then?"
+    },
+    {
+     "see": "tells only the small shapes",
+     "means": "the parts stand out more",
+     "next": "step back, trace round the whole outside together"
+    },
+    {
+     "see": "tells only the big shape",
+     "means": "may not take the lines for edges",
+     "next": "run a finger in the air along one line: what is on each side of it?"
+    },
+    {
+     "see": "finds pieces with no easy name",
+     "means": "real things are like that",
+     "next": "count the sides together, make up a name"
+    }
+   ],
+   "safety": "stay away from cars, driveways and the road | no climbing | wall tiles near a stove: only when it is cold | food pictures or waffles: check for allergy before eating"
+  }
+ ],
+ "left_out": {
+  "equal pieces, halves and quarters": "halves-and-quarters",
+  "snipping off one corner": "shape-attributes-2d",
+  "putting pieces together into a new shape": "composing-shapes",
+  "same paper, new shape": "building-and-decomposing-shapes"
+ },
+ "wanted_games": [
+  {
+   "name": "cutWhere",
+   "shown": "one shape drawn three times, each with a different dotted line; ask: which cut makes two triangles? or: which makes a triangle and a shape with four sides?",
+   "right": "square: corner to corner makes two triangles; triangle: corner to the side across makes two triangles; rectangle: corner to partway along a far side makes a triangle and four sides",
+   "wrong": {
+    "a slanted line that starts at a corner but ends partway along a side, for two triangles": "looks for a slanted line, does not check both ends",
+    "a line straight across the middle": "thinks of cutting in half, not of the shapes",
+    "a slanted line from side to side through no corner": "looks for a slant only"
+   }
+  }
+ ]
+}

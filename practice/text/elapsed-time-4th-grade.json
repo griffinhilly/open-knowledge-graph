@@ -1,0 +1,144 @@
+{
+ "title": "Elapsed time: how long it takes",
+ "intro": "Your child is learning to find how long something takes, when it ends and when it starts. An hour has 60 minutes, so clock times cannot be added or taken away like plain numbers.",
+ "errors": {
+  "counts-an-hour-as-100": {
+   "means": "Your child may be treating a time like a plain number.",
+   "next": "Ask, \"What does the clock show after 2:59?\" Go to the full hour first."
+  },
+  "looks-at-minutes-only": {
+   "means": "Your child may be leaving out the hour.",
+   "next": "Draw a line with the start, the full hour and the end."
+  },
+  "reads-the-end-time": {
+   "means": "Your child may start counting at the full hour.",
+   "next": "Ask, \"What happened before the full hour?\""
+  },
+  "one-step-off": {
+   "means": "Your child may count the starting mark, or lose one step.",
+   "next": "Write each jump and its minutes on a line."
+  },
+  "wrong-hour": {
+   "means": "Your child may not notice whether the full hour was passed.",
+   "next": "Ask, \"Did we go past the 12 or not?\""
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may be adding because there are two numbers.",
+   "next": "Ask, \"Was the start before or after this time?\""
+  },
+  "takes-the-smaller-from-the-larger": {
+   "means": "Your child may be working with two plain numbers, not with a stretch of time.",
+   "next": "Go to the full hour first, then do the rest."
+  },
+  "one-hour-off": {
+   "means": "Your child may be losing count of the full hours.",
+   "next": "Jump from hour to hour with a finger: 60, 120, and then the minutes."
+  }
+ },
+ "tasks": {
+  "within-two-hours": {
+   "title": "Minutes between two times",
+   "about": "This checks whether your child can find how many minutes lie between two times."
+  },
+  "longer-than-an-hour": {
+   "title": "More than an hour",
+   "about": "This checks whether your child can find a stretch longer than an hour, in minutes."
+  },
+  "when-does-it-start-or-end": {
+   "title": "Start or end?",
+   "about": "This checks whether your child can find the end from the start, or the start from the end."
+  },
+  "find-the-step-that-went-wrong": {
+   "title": "Find the wrong step",
+   "materials": "Paper and pencil, and a clock with hands if you like.",
+   "setup": "Write down the question and the work of a made-up student, Kim. The question: {q}. Kim wrote: {w}.",
+   "say": "Ask, \"Is Kim right? Check it in your own way first.\" Then ask, \"If not, which step went wrong, and what would you tell Kim?\" Answer: {e}.",
+   "watch": [
+    {
+     "see": "Finds the step and says why it cannot be.",
+     "means": "Your child may understand how the hour is built.",
+     "next": "Ask, \"How could Kim check the next one alone?\""
+    },
+    {
+     "see": "Gets another answer but does not find the step.",
+     "means": "Your child can do it. Explaining is harder.",
+     "next": "Go through Kim's steps one by one with a clock."
+    },
+    {
+     "see": "Says Kim is right when that is not so.",
+     "means": "Your child may have checked the adding only.",
+     "next": "Draw a line with the start and end and make the jumps."
+    },
+    {
+     "see": "Looks for a mistake where there is none.",
+     "means": "In one of the four versions, Kim is right.",
+     "next": "Ask, \"Does your own way give the same?\""
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  },
+  "backward-from-the-bell": {
+   "title": "Plan backward",
+   "materials": "Paper and pencil.",
+   "setup": "Say, \"We want to {end}. It takes this, one thing after the other: {s}.\"",
+   "say": "Ask, \"When must we start? Write the plan with a time for each step.\" Then ask, \"How can you check it?\" Later, make a plan for something real tomorrow, with your own times, and see whether it held. Answer: {a}. Check by going forward from the start.",
+   "watch": [
+    {
+     "see": "Goes back step by step, or adds first and goes back once.",
+     "means": "Both ways are right.",
+     "next": "Ask, \"We are ten minutes late already. What now?\""
+    },
+    {
+     "see": "Writes PM for a start before noon, or AM for one after it.",
+     "means": "Your child may not change it at noon.",
+     "next": "Ask, \"Is that before or after 12:00 noon?\""
+    },
+    {
+     "see": "Adds the time to the end.",
+     "means": "Your child is going forward.",
+     "next": "Ask, \"Would we be there on time if we started then?\""
+    },
+    {
+     "see": "Gets lost at the full hour.",
+     "means": "This is the hard spot.",
+     "next": "Go back to the full hour first, then do the rest."
+    },
+    {
+     "see": "Leaves some extra time.",
+     "means": "That is good sense, not an error.",
+     "next": "Ask, \"How much did you add, and for what?\""
+    }
+   ],
+   "safety": "This is a plan on paper. The oven and knives are for a grown-up."
+  },
+  "how-long-did-it-really-take": {
+   "title": "How long did it take?",
+   "materials": "Any clock, and paper.",
+   "setup": "Choose this to time: {x}. Before it begins, your child writes a guess in minutes. Your child notes the start on paper and later the end, with no timer.",
+   "say": "Afterward ask, \"How long was it? Show how you found out.\" Compare with the guess. Ask, \"Did it feel longer or shorter than that?\" Do it on three days. Your own times give the answer. Check by jumping from start to end.",
+   "watch": [
+    {
+     "see": "Jumps to the full hour and on.",
+     "means": "Your child has a way that holds.",
+     "next": "Ask, \"What if you forgot to write down the start, but know how long it takes?\""
+    },
+    {
+     "see": "Forgets to look at the clock at the end.",
+     "means": "That happens to everyone.",
+     "next": "Ask, \"What else tells us about when it was?\""
+    },
+    {
+     "see": "Feels it was much longer or shorter than the clock says.",
+     "means": "Time does feel that way.",
+     "next": "Ask, \"When does time run fast for you?\""
+    },
+    {
+     "see": "Gets more than 60 minutes.",
+     "means": "It may be right in another form: 75 minutes is 1 hour 15.",
+     "next": "Ask, \"How would you say it in hours and minutes?\""
+    }
+   ],
+   "safety": "For the walk or trip, a grown-up comes along."
+  }
+ }
+}

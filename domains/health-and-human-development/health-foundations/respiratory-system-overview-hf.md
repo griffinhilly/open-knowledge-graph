@@ -19,48 +19,56 @@ status: validated
 
 ## Core Idea
 
-The respiratory system brings oxygen into your body and removes carbon dioxide -- a waste gas produced by your cells. When you breathe in (inhale), air travels through your nose or mouth, down your trachea (windpipe), through branching tubes called bronchi, and into your lungs. Inside each lung, the bronchi divide into millions of tiny air sacs called alveoli, where oxygen passes into your blood and carbon dioxide passes out. When you breathe out (exhale), you push that carbon dioxide back into the air. This gas exchange happens automatically about 15-20 times per minute, delivering the oxygen your cells need to produce energy from the food you eat.
+The respiratory system brings oxygen in and takes carbon dioxide, a waste gas, out. Air goes through your nose or mouth, down the windpipe (trachea), into two large tubes (bronchi), along thinner and thinner branches, to hundreds of millions of tiny air sacs (alveoli). In the sacs oxygen passes into the blood and carbon dioxide passes out, and then you breathe out. It runs by itself. Grown-ups at rest breathe about 12 to 20 times a minute, children often faster, and everybody faster when moving.
 
 ## How It's Best Learned
 
-Have students breathe onto a cold mirror to see the water vapor they exhale (proof that gas exchange is happening). Use a balloon inside a bottle with a rubber sheet on the bottom to model the diaphragm and lung expansion. Count breathing rates at rest vs. after exercise to show how the body adjusts oxygen delivery. Trace the path of air using a branching-tree diagram: trachea splits into two bronchi, which split into smaller bronchioles, which end in clusters of alveoli like grapes on a vine.
+Do not hold your breath and have no contests. A sitting version of the marching counts just as much. Stop if you are dizzy, unwell, very short of breath or anything hurts. If a doctor has set limits, follow that plan. If you wheeze or struggle for air, stop, tell a grown-up at once, and use your medicine as your plan says. If you have asthma, keep the inhaler near. Call 911 if each breath is a struggle, you can barely speak, lips or face turn blue or gray, or somebody passes out. If your chest hurts while you move, stop, and a grown-up calls the doctor now.
+
+1. Follow the way of the air with a finger on your own body: nose, throat, windpipe, chest. Draw it as a tree standing on its head.
+2. Put a hand on your belly. What moves first when you breathe in? It is the muscle under the lungs.
+3. Build a block of 8 cubes and count the squares on the outside. Pull it apart and count again. That is why lungs have millions of tiny sacs.
+4. Let somebody count your breaths for half a minute at rest and after a minute of easy marching. You should not know when they start.
+5. Look at a drawing of a model, such as two balloons on a forked straw. No real balloon is needed: balloons are a choking danger for children under 8. What is right in the model, and what is wrong?
+
+Fog on a cold spoon is water from your breath, not carbon dioxide. If you are stuck, ask: how does this part help oxygen to get into the blood?
 
 ## Common Misconceptions
 
-- Thinking the lungs are hollow bags that fill up like balloons -- they are spongy tissue filled with millions of tiny air sacs (alveoli).
-- Believing you breathe in oxygen and breathe out carbon dioxide exclusively -- inhaled air is about 21% oxygen and exhaled air still contains about 16% oxygen.
-- Thinking breathing is powered by the lungs themselves -- the lungs have no muscles. The diaphragm (a dome-shaped muscle below the lungs) and rib muscles do the work.
+- You may think lungs are empty bags. They are springy and full of tiny sacs, more like a sponge.
+- You may think you breathe in oxygen and breathe out only carbon dioxide. Air going in has about 21 parts oxygen in a hundred. Air going out has about 16 or 17, and about 4 or 5 parts carbon dioxide. Most of it is nitrogen.
+- You may think lungs pull the air in. The diaphragm and muscles between the ribs make room.
+- You may think the fog on a mirror is carbon dioxide. It is water.
+- You may think food and air go down the same tube. They part in the throat. The windpipe lies in front and the food pipe behind.
 
 ## Questions
 
 ```yaml
-- question: "What actually powers the act of breathing -- what muscle does most of the work?"
+- question: "Which muscle does most of the work when you breathe in?"
   type: multiple-choice
   options: ["The lungs themselves", "The heart", "The diaphragm", "The stomach"]
   answer: 2
-  explanation: "The diaphragm is a dome-shaped muscle located below the lungs. When it contracts, it flattens and pulls downward, creating more space in the chest cavity. This drop in pressure causes air to rush into the lungs (inhalation). When it relaxes, it pushes upward, compressing the lungs and pushing air out (exhalation). The lungs themselves have no muscles -- they expand and contract passively."
+  explanation: "The diaphragm is a dome-shaped muscle under the lungs. When it pulls, it gets flatter and moves down, the chest gets bigger and air flows in. When it lets go, the springy lungs get smaller and air flows out. Muscles between the ribs help. The lungs cannot pull air in by themselves."
 
-- question: "The air you exhale is 100% carbon dioxide."
+- question: "The air you breathe out is nothing but carbon dioxide."
   type: true-false
   answer: false
-  explanation: "The air you inhale is about 21% oxygen and 0.04% carbon dioxide. The air you exhale is still about 16% oxygen and about 4% carbon dioxide. Your lungs extract only a portion of the available oxygen from each breath. This is why mouth-to-mouth resuscitation works -- exhaled air still contains enough oxygen to help someone who isn't breathing."
+  explanation: "The air you breathe in has about 21 parts oxygen in a hundred and hardly any carbon dioxide. The air you breathe out has about 16 or 17 parts oxygen and 4 or 5 carbon dioxide. The rest is mostly nitrogen, which goes in and out unchanged. So the body takes only a part of the oxygen from each breath."
 
 - question: "Why do your lungs contain millions of tiny alveoli instead of just being two big hollow sacs?"
   type: short-answer
-  answer: "Millions of tiny alveoli create an enormous total surface area (about the size of a tennis court) compared to what two large sacs would provide. More surface area means more oxygen can pass into the blood and more carbon dioxide can pass out simultaneously, making gas exchange much more efficient."
-  explanation: "This is the same principle as crumpling a piece of paper: the total surface area of all the folds and creases is much greater than the flat sheet. The alveoli provide about 70 square meters of surface area -- roughly 40 times the surface area of your skin. This massive area is necessary because your cells demand a constant, large supply of oxygen."
+  answer: "Many tiny sacs have much more wall than two big bags would. Oxygen and carbon dioxide pass through that wall, so more can pass at the same time."
+  explanation: "Try it with 8 cubes: as one block they show 24 squares, and pulled apart 48. The walls of all air sacs together would cover about half a tennis court, though numbers in books differ."
 ```
 
 ## Explainer
 
-You learned earlier that your lungs help you breathe. Now you're going to understand the full system behind that process and why it matters for every cell in your body.
+Every part of your body needs **oxygen** to get energy out of food. That makes a waste gas, **carbon dioxide**. The respiratory system brings oxygen in and takes carbon dioxide out, day and night.
 
-Every cell in your body needs **oxygen** to convert the food you eat into usable energy. That energy-producing process also creates a waste product: **carbon dioxide**. The respiratory system's job is straightforward -- get oxygen in and carbon dioxide out, continuously, every minute of every day.
+Air comes in through the **nose**, which cleans, warms and dampens it, or through the **mouth**. It then goes through the **windpipe**, also called the **trachea**. Stiff rings of cartilage, shaped like a C, keep it open. At its lower end it parts into two **bronchi**, one for each lung. They branch again and again into thinner tubes, the **bronchioles**, like a tree standing on its head.
 
-When you inhale, air enters through your **nose** (which filters, warms, and moistens it) or your **mouth**. It then passes through the **trachea** (windpipe), a tube about 4-5 inches long reinforced with C-shaped rings of cartilage that keep it from collapsing. At the bottom of the trachea, the airway splits into two **bronchi** -- one going to each lung. Inside each lung, the bronchi continue branching into smaller and smaller tubes called **bronchioles**, like the branches of an upside-down tree getting thinner and thinner.
+At the ends of the thinnest tubes sit tiny air sacs, the **alveoli**, hundreds of millions in both lungs. Each is wrapped in tiny blood vessels, **capillaries**. The walls are so thin that gases pass through: oxygen goes into the blood, and carbon dioxide comes out of it. This swap is called **gas exchange**. It takes less than a second.
 
-At the end of the smallest bronchioles are clusters of tiny air sacs called **alveoli** -- about 300 million of them in each lung. Each alveolus is wrapped in a web of tiny blood vessels called capillaries. The walls of the alveoli are only one cell thick, thin enough for gases to pass right through. Oxygen from the air you inhaled crosses through the alveolar wall into the blood, while carbon dioxide crosses from the blood back into the alveolus to be exhaled. This swap is called **gas exchange**, and it happens in a fraction of a second.
+Here is something surprising: your lungs cannot fill themselves. The **diaphragm**, a dome-shaped muscle under the lungs, pulls and gets flatter. The chest gets bigger and air flows in, and muscles between the ribs help. When these muscles let go, the springy lungs get smaller again and air flows out. When you blow out a candle or run, belly and rib muscles help to push air out.
 
-Here's something surprising: your lungs don't have muscles. They can't pump themselves. The work of breathing is done by the **diaphragm**, a large dome-shaped muscle sitting below your lungs. When it contracts and flattens, it creates more space in your chest cavity, dropping the air pressure inside. Air rushes in to fill the lower-pressure space -- that's inhalation. When the diaphragm relaxes and pushes back up, it compresses the lungs and pushes air out -- that's exhalation. Your rib muscles assist with deeper breaths.
-
-Your breathing rate adjusts automatically based on demand. At rest, you breathe about 15-20 times per minute. During exercise, your cells burn more fuel and produce more carbon dioxide, so your brain signals the diaphragm to work faster and harder -- breathing rate can more than double. You don't have to think about this adjustment; your brain monitors carbon dioxide levels in your blood and responds automatically.
+Your brain sets the speed of your breathing without your thinking of it. At rest grown-ups breathe about 12 to 20 times a minute, and children often faster. When muscles work they need more oxygen and make more carbon dioxide. The brain notices that, and you breathe faster and deeper. You can take over for a while, for singing or talking.

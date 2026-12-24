@@ -1,0 +1,155 @@
+{
+ "title": "Beginning, middle and end",
+ "intro": "Your child is learning that many stories start with a want or a problem, then something happens, and then we find out how it turned out. One thing leads to the next. Some stories, songs and picture books are built another way.",
+ "errors": {},
+ "tasks": {
+  "act-it-out": {
+   "title": "Act it out",
+   "materials": "A soft toy, and {things}.",
+   "setup": "Call the toy Toy. While your child watches, act out this story once and tell it as you go: \"{story}\" Then put everything back in a heap.",
+   "say": "\"Now you do the story.\" Wait. The only help to give is \"And then?\" Look for the start ({start}), the middle ({middle}) and the end ({end}).",
+   "watch": [
+    {
+     "see": "Acts out all three in order.",
+     "means": "Your child may be holding the whole story in mind.",
+     "next": "Tell a new one with other things."
+    },
+    {
+     "see": "Goes straight to the end.",
+     "means": "The end or the best bit is often what sticks.",
+     "next": "Ask, \"What was wrong at the start?\""
+    },
+    {
+     "see": "Leaves out the middle.",
+     "means": "Your child may not yet see what made the change.",
+     "next": "Ask, \"How did we get from the start to there?\""
+    },
+    {
+     "see": "Plays a new story with the things.",
+     "means": "Your child has gone on to a story of their own.",
+     "next": "Watch it, then ask, \"Can you show me mine once more?\""
+    },
+    {
+     "see": "Acts it out but does not talk.",
+     "means": "Showing counts.",
+     "next": "Say the words while your child moves the things."
+    }
+   ],
+   "safety": "Use toys and things too big to fit in a mouth."
+  },
+  "what-made-it-happen": {
+   "title": "What made it happen?",
+   "materials": "Nothing needed.",
+   "setup": "Tell the story once: \"{story}\"",
+   "say": "Ask, \"{why}\" Wait. Then ask, \"How do you know?\" The story's reason is this: {answer}. Also right: {also}. Any reason that fits the story is right.",
+   "watch": [
+    {
+     "see": "Gives the reason from the story, or another that fits it.",
+     "means": "Your child may be joining the parts together.",
+     "next": "Ask, \"What if that had not happened?\""
+    },
+    {
+     "see": "Gives a reason from everyday life.",
+     "means": "It is a sensible idea, though it comes from outside this story.",
+     "next": "Say, \"That could be. What happened in this story?\""
+    },
+    {
+     "see": "Tells the whole story again with no reason.",
+     "means": "Your child has the order, and the reason may come next.",
+     "next": "Tell it again, stop just before the end and ask, \"So what might happen?\""
+    },
+    {
+     "see": "Says only \"because.\"",
+     "means": "Your child may not have the words for it yet.",
+     "next": "Act it out with toys and ask your child to show you."
+    }
+   ]
+  },
+  "missing-part": {
+   "title": "The story with a hole",
+   "materials": "Nothing needed.",
+   "setup": "Say, \"This story has a hole in it.\" The hole is the {part}. Then tell what there is: \"{told}\"",
+   "say": "Ask, \"What could have happened in the {part}?\" Then tell the whole story together with the new part in it. Many answers are right, as long as they fit. If you need an idea, try this one: {idea}.",
+   "watch": [
+    {
+     "see": "Makes up a part that fits the rest.",
+     "means": "Your child may be seeing how the parts join.",
+     "next": "Leave out another part next time."
+    },
+    {
+     "see": "Makes up something that does not join up.",
+     "means": "The ideas are coming, and joining them may be next.",
+     "next": "Ask, \"And how does that get us to the next bit?\""
+    },
+    {
+     "see": "Repeats what you said.",
+     "means": "Your child may not have noticed the hole.",
+     "next": "Act it with toys and leave an empty space for the hole."
+    },
+    {
+     "see": "Tells a part from a book they know.",
+     "means": "Your child is using a story already in mind.",
+     "next": "Ask, \"Could that work here?\""
+    }
+   ]
+  },
+  "walk-the-story": {
+   "title": "Walk through a book",
+   "materials": "A closed book your child knows well, and {spots}.",
+   "setup": "For your three stops, use {spots}. Start by the first one.",
+   "say": "At the first, ask, \"How did it start?\" At the second, \"What changed?\" At the last, \"How did it turn out?\" Then open the book and look together. An answer is right if it goes as in the book, in your child's own words.",
+   "watch": [
+    {
+     "see": "Tells all three from memory.",
+     "means": "Your child may be seeing the shape of a whole book.",
+     "next": "Try a longer book."
+    },
+    {
+     "see": "Tells lots at the first and nothing at the last.",
+     "means": "The start may be clearest, or your child may be tired.",
+     "next": "Begin at the last one and ask, \"How did it end?\""
+    },
+    {
+     "see": "Names things in the pictures.",
+     "means": "Your child may be telling the pictures and leaving out what happened.",
+     "next": "Ask, \"What did they want? Then what happened?\""
+    },
+    {
+     "see": "The book does not fit three parts.",
+     "means": "Some books are lists, songs or a day.",
+     "next": "Say so, and choose a book where something goes wrong."
+    }
+   ],
+   "safety": "Outdoors, stay close, away from the road and water."
+  },
+  "three-picture-strip": {
+   "title": "Three-picture story",
+   "materials": "Paper folded into three, and crayons.",
+   "setup": "Let your child choose who the story is about. If your child wants a problem to start from, offer this one: {trouble}.",
+   "say": "\"Draw how it starts, then what happens, then how it turns out.\" One bit goes in each part. Write down the words your child says. Then your child tells it to someone.",
+   "watch": [
+    {
+     "see": "Draws three pictures that go together.",
+     "means": "Your child is making a story with a shape.",
+     "next": "Ask who would like to hear it."
+    },
+    {
+     "see": "Draws one big picture over all three parts.",
+     "means": "The drawing is the story.",
+     "next": "Ask your child to tell it, and write it down."
+    },
+    {
+     "see": "Draws three separate things.",
+     "means": "Each picture may have its own story.",
+     "next": "Ask, \"Could these meet?\""
+    },
+    {
+     "see": "Scribbles and talks.",
+     "means": "The talk may hold the story.",
+     "next": "Write down the words."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

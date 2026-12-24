@@ -1,0 +1,330 @@
+{
+ "topic": "color-mixing",
+ "understand": {
+  "level": "for a child who has already mixed two paints and seen a color ring, about 5 to 7",
+  "recipe": "a color can be made again if you know what went in and how much",
+  "share": "how much of each compared with the other decides the color; more of everything gives more paint, not a stronger color",
+  "quiet": "a little of the color across the ring makes a color duller",
+  "browns": "there are many browns, and they can be mixed",
+  "through": "seeing through two colors also gives a new color, and that one can be taken apart again"
+ },
+ "can": {
+  "recipe": {
+   "claim": "transfer",
+   "does": "writes down a mix so that it can be made again, and tests it"
+  },
+  "share": {
+   "claim": "explain",
+   "does": "tells what happens when both amounts are doubled, and when one more of each is added"
+  },
+  "quiet": {
+   "claim": "explain",
+   "does": "makes a bright color duller on purpose and compares two ways"
+  },
+  "tune": {
+   "claim": "transfer",
+   "does": "changes a brown step by step to get near a color in front of them"
+  },
+  "through": {
+   "claim": "explain",
+   "does": "guesses the color seen through two colors, and finds that it comes apart again"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "make-it-again",
+   "can": "recipe",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "note": [
+      "one colored dot for each spoonful",
+      "one line for each spoonful, in two rows"
+     ]
+    },
+    "rows": [
+     {
+      "a": "yellow",
+      "b": "blue"
+     },
+     {
+      "a": "yellow",
+      "b": "red"
+     },
+     {
+      "a": "white",
+      "b": "blue"
+     },
+     {
+      "a": "white",
+      "b": "red"
+     }
+    ]
+   },
+   "materials": "{a} and {b} washable paint | one small measuring spoon for each | two white plates | paper and a crayon",
+   "setup": "level spoonfuls, the same each time | keep a dab of the first mix on the edge of its plate",
+   "ask": "say: invent a color with these two, by spoonfuls | ask: how can we make just this color again when it is all gone? | child finds a way to keep count, such as {note} | cover the first plate | make it again from the notes on the second plate | hold the two side by side: how near are they? | usual result: close, not always the same",
+   "watch": [
+    {
+     "see": "counts and marks each spoonful of both colors",
+     "means": "may see that the amounts make the color",
+     "next": "give the notes to somebody else: can they make it?"
+    },
+    {
+     "see": "notes the colors, not how much",
+     "means": "knows which, not yet how much",
+     "next": "follow the notes just as they are, one spoonful of each: is it the same?"
+    },
+    {
+     "see": "the second comes out different",
+     "means": "spoons were not level, or paint was left behind",
+     "next": "ask: what was not the same this time? a good finding, not a mistake"
+    },
+    {
+     "see": "mixes on and on, loses count",
+     "means": "the mixing is the fun",
+     "next": "you keep count this time, child makes it again"
+    }
+   ],
+   "safety": "washable, child-safe paint, not for eating | wash hands after | wipe up spills | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "twice-as-much",
+   "can": "share",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "first": "yellow",
+      "second": "red",
+      "n1": "2",
+      "n2": "1",
+      "d1": "4",
+      "d2": "2"
+     },
+     {
+      "first": "white",
+      "second": "blue",
+      "n1": "3",
+      "n2": "1",
+      "d1": "6",
+      "d2": "2"
+     },
+     {
+      "first": "yellow",
+      "second": "blue",
+      "n1": "3",
+      "n2": "1",
+      "d1": "6",
+      "d2": "2"
+     }
+    ]
+   },
+   "materials": "{first} and {second} washable paint | a small measuring spoon for each | two white plates",
+   "setup": "level spoonfuls | on the first plate child mixes {n1} spoonfuls of {first} and {n2} of {second}",
+   "ask": "ask: now a big lot: {d1} of {first} and {d2} of {second}. will it be the same color, stronger or paler? | bet, then mix it on the other plate and compare | answer: about the same color, only more of it | next add one spoonful of each color to the first plate | ask: same or different now? | answer: it moves a little toward {second}, because {second} grew more, compared with what was there",
+   "watch": [
+    {
+     "see": "bets that the big lot will be stronger or darker",
+     "means": "very common: more paint seems to mean more color",
+     "next": "put a dab of each side by side on white paper"
+    },
+    {
+     "see": "bets on the same, and says both were doubled",
+     "means": "may be thinking of the two amounts together",
+     "next": "ask: how would you make half as much?"
+    },
+    {
+     "see": "is right on the first and surprised by the second",
+     "means": "one more of each sounds fair, but it is not the same mix",
+     "next": "look at the two plates again: which one looks more {second}? | answer: the first; both now hold 2 spoonfuls of {second}, but the first has less {first} with it"
+    },
+    {
+     "see": "cannot see a change after one more of each",
+     "means": "the change can be small",
+     "next": "add one more spoonful of {second} and look again"
+    }
+   ],
+   "safety": "washable, child-safe paint, not for eating | wash hands after | wipe up spills"
+  },
+  {
+   "id": "make-it-quieter",
+   "can": "quiet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "loud": "orange",
+      "across": "blue",
+      "black": "darker and brownish"
+     },
+     {
+      "loud": "yellow",
+      "across": "purple",
+      "black": "darker, often greenish"
+     },
+     {
+      "loud": "green",
+      "across": "red",
+      "black": "a darker green"
+     }
+    ]
+   },
+   "materials": "{loud}, {across} and black washable paint | a white plate | a brush or cotton swab for each color",
+   "setup": "three small puddles of {loud}, the same size | leave one as it is",
+   "ask": "say: this {loud} is very loud. let us make it quieter in two ways | child adds a tiny bit of {across} to one, and a tiny bit of black to the other | ask before each: what will it do? | put the three in a row: what is different? | usual result: with {across} it gets duller, toward brown or gray; with black it is {black} | ask: which would you take for a shadow, or for a rainy day? any choice is right",
+   "watch": [
+    {
+     "see": "says duller, darker, browner or muddier",
+     "means": "sees what the second color did",
+     "next": "ask: how much would it take until nobody can tell it was {loud}?"
+    },
+    {
+     "see": "expects a bright new color",
+     "means": "that is how the first mixes went",
+     "next": "look at the ring: these two sit across from each other"
+    },
+    {
+     "see": "it went dark at once",
+     "means": "black and dark paints are strong",
+     "next": "start a new puddle, touch the paint with only the tip of the brush"
+    },
+    {
+     "see": "sees little difference between them",
+     "means": "it may be the paint, or how child sees colors",
+     "next": "ask which is darker; if pairs such as red and green are mixed up often, ask about an eye check"
+    }
+   ],
+   "safety": "washable, child-safe paint, not for eating | wash hands after | wipe up spills | cotton swab: not in ears, nose or mouth"
+  },
+  {
+   "id": "near-to-a-hand",
+   "can": "tune",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "whose": [
+      "the back of your child's hand",
+      "the back of your hand"
+     ]
+    }
+   },
+   "materials": "washable paint: red, yellow, blue and white | a white plate | scraps of white paper",
+   "setup": "mix a brown together first: red and yellow, then a very little blue | put a spot of it on a scrap of paper",
+   "ask": "hold the paper beside {whose} | ask: what does it need now? lighter, darker, more red, more yellow? | child changes the brown and makes a new spot | go on for as long as child likes; near enough is enough | say: nobody has just this color; everyone's is a mix | adult note: white makes it lighter, a little more blue makes it darker, red or yellow makes it warmer",
+   "watch": [
+    {
+     "see": "looks, says what is missing, changes that",
+     "means": "may be steering the mix by eye",
+     "next": "keep the notes: what went in?"
+    },
+    {
+     "see": "adds white again and again",
+     "means": "right while the spot is still darker than the hand; a light hand needs a lot of white | if the spot is already lighter than the hand, lighter may be the only change child knows so far",
+     "next": "hold the spot beside the hand: is it lighter or darker now? is it too pink, too gray, too yellow?"
+    },
+    {
+     "see": "it turns gray or green",
+     "means": "too much blue",
+     "next": "add a little red and yellow, or start again with less blue"
+    },
+    {
+     "see": "says one hand is nicer than another, or asks why skin differs",
+     "means": "noticing is usual",
+     "next": "say: skin comes in many colors, and every one is a good one"
+    },
+    {
+     "see": "says it is not the same",
+     "means": "right: paint never is, quite",
+     "next": "ask: which spot is nearest?"
+    }
+   ],
+   "safety": "washable, child-safe paint, not for eating | wash hands after | wipe up spills | paint stays on paper, not on skin"
+  },
+  {
+   "id": "look-through-two",
+   "can": "through",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "yellow",
+      "b": "blue",
+      "see": "green"
+     },
+     {
+      "a": "yellow",
+      "b": "red",
+      "see": "orange, or red when the red is strong"
+     },
+     {
+      "a": "red",
+      "b": "blue",
+      "see": "purple, sometimes very dark"
+     }
+    ],
+    "swap": [
+     "a",
+     "b"
+    ]
+   },
+   "materials": "2 clear plastic cups half full of water | food coloring | white paper",
+   "setup": "you put 2 drops of {a} in one cup and 2 of {b} in the other: pale enough to see through | stand the paper up behind them in daylight",
+   "ask": "ask: if we put one cup behind the other and look through both, what will we see? | child guesses, moves the cups, looks low, from the front | usual result: {see} | too dark to tell: add water | then move them apart: what happened to it? | answer: the two colors are back; nothing was mixed | ask: could we do that with paint? | answer: no",
+   "watch": [
+    {
+     "see": "guesses from what paint does",
+     "means": "uses what child knows, and it works here",
+     "next": "ask: does it matter which cup is in front? try it"
+    },
+    {
+     "see": "thinks the water has mixed",
+     "means": "it does look like it",
+     "next": "look from above: still two cups, two colors"
+    },
+    {
+     "see": "sees only the front color",
+     "means": "may be looking from above or from the side, or one color is so strong that it hides the other, as red can hide yellow",
+     "next": "get your eyes level with the cups; bring them closer together; add water to the stronger one"
+    },
+    {
+     "see": "wants to pour them together",
+     "means": "a good next test",
+     "next": "let child: is it the same color? can we get it back now?"
+    }
+   ],
+   "safety": "food coloring stains skin and cloth, not for drinking in this game | adult handles the bottles | plastic, not glass | stay beside child, empty the cups after | wipe up spills | daylight, but never look at the sun"
+  }
+ ],
+ "left_out": {
+  "what two paints make, which two made it, white for paler, mud": "covered by mixing-colors",
+  "where a color sits in the ring": "covered by color-wheel-basics",
+  "light waves, additive and subtractive as words": "for the adult and for later; the page names them",
+  "mixing on a screen or with lamps": "screens and lamps add light and give other results | home lamps with colored covers are often too weak to show it, and get hot",
+  "naming skin after foods": "everyone is just a person with a color of their own"
+ }
+}

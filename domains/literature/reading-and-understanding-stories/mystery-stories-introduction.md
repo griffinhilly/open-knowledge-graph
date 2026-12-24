@@ -21,54 +21,76 @@ status: draft
 # Mystery: Solving the Puzzle
 
 ## Core Idea
-A mystery story has a puzzle or question at the center -- something is missing, someone did something suspicious, or a strange event needs explaining. As you read, you gather clues alongside the characters and try to solve the mystery before the answer is revealed. Mystery stories are exciting because they turn reading into active detective work.
+A mystery is a story built around a puzzle. Something is missing, something strange happens, or somebody has a secret. The people in the story look for the answer, and you look with them. The writer puts clues in the story. These are small things that help to find the answer. You collect them and make a guess. When a new clue does not fit your guess, you change it. The answer mostly comes near the end. It is fine if you do not find it before then.
 
 ## How It's Best Learned
-Read a mystery and keep a list of clues as you find them. At the halfway point, write down who you think did it and why. After finishing, go back and find the clues you missed. Discuss with someone: Were the clues fair? Could you have figured it out?
+Take a mystery to read, hear or watch.
+
+1. Write the question at the top: who, what, where, how or why?
+2. Make a table with what I noticed, what it may show, and what else could explain it.
+3. Stop at the middle. Which answer fits most of the clues? How sure are you?
+4. Cross out what cannot be.
+5. Stop once more just before the end. Keep or change your guess.
+6. Afterward go back. Which clue did you pass by? What was the false trail?
+7. Ask if it was fair. Could you have known?
+
+If there are too many clues, mark the ones that surprise you. If you have no idea, say we cannot tell yet, and read on. That is what detectives do.
+
+Solving is for stories and games. In real life do not follow people, search their things or go into empty houses. Take a real worry to a grown-up.
 
 ## Common Misconceptions
-- Thinking mysteries are only about crimes; mysteries can be about any kind of puzzle, from a missing pet to a strange noise in the attic.
-- Believing you should figure out the answer early or you are not a good reader; many mysteries are designed to surprise even careful readers.
-- Assuming all the clues are obvious; good mystery writers hide important clues among less important details.
+- You may think one clue is proof. Ask who or what else it fits.
+- You may think the one who looks suspicious did it. Look for what shows it.
+- Every detail may seem to be a clue. Ask what it explains, because some are only there to mislead.
+- You may think a good reader always solves it. Go back and enjoy finding the clue.
+- You may expect a crime. Look for any riddle: a noise, a lost key, a letter with no name.
 
 ## Questions
 
 ```yaml
-- question: "What is a **mystery**?"
+- question: "What does every mystery story have at its heart?"
   type: multiple-choice
-  options: ["A boring story", "A puzzle to solve—something unknown that characters work to figure out", "A story with magic", "A very long book"]
+  options: ["A robber who has to be caught", "A question that needs an answer", "A dark and very old house", "A detective with a dog"]
   answer: 1
-  explanation: "A mystery is a puzzle. The characters try to figure out who did something, why it happened, or what is hidden."
+  explanation: "The question can be about a crime, but also about a lost cat or a strange noise."
 
-- question: "In a mystery story, the reader usually figures out the answer before the characters do."
+- question: "A clue that fits three people proves which one of them did it."
   type: true-false
   answer: false
-  explanation: "False. Usually the characters figure it out, and you are trying to guess along with them. Sometimes the reader figures it out first!"
+  explanation: "You need another clue that rules out two of them. Until then say: we cannot tell yet."
 
-- question: "What might be a mystery in a story?"
+- question: "The candle is out, but the wax is still soft and warm. What does this clue show?"
   type: multiple-choice
-  options: ["Where a lost dog is hiding", "Who stole something valuable", "What secret the character is hiding", "All of the above"]
+  options: ["Nobody has been here for years", "The candle was very expensive", "It is going to rain tonight", "Someone was here a short time ago"]
   answer: 3
-  explanation: "Mysteries can be about lost things, crimes, secrets, or any puzzle the characters need to solve."
+  explanation: "Wax gets hard as it cools, so the candle has only just gone out."
 
-- question: "The best mystery stories are very complicated and confusing."
+- question: "A writer may put in a trail that points the wrong way."
   type: true-false
-  answer: false
-  explanation: "False. Good mysteries are challenging but fair. The clues make sense when you think back on them."
+  answer: true
+  explanation: "It is called a false trail or a red herring. It makes the answer a surprise."
 
-- question: "Describe a mystery from a story you know. What was the puzzle, and how was it solved?"
+- question: "Think of a mystery you know, or make up a small one. What is the question, which clue helps, and what is the answer?"
   type: short-answer
-  answer: "Example: Nancy Drew was solving a case about a missing emerald. She found clues and figured out the thief."
-  explanation: "Good responses show the mystery clearly and explain how the character(s) solved it."
+  answer: "Example: the bell rings, though nobody is in the tower. The rope hangs outside and its end is chewed. The goat did it."
+  explanation: "A good answer has the question, at least one clue that is given before the end, and an answer that fits it."
 
 ```
 
 ## Explainer
 
-A **mystery** is a puzzle hidden in a story. Something is unknown—a lost object, a secret, a crime—and the characters work to figure it out. As a reader, you try to solve the puzzle too! Maybe the mystery is: Who stole the jewels? Where is the missing cat? What is the character hiding? Or even: Why did the character act that way? Mysteries are exciting because you are curious and want to know the answer.
+Every mystery has a question at its heart. Who took the last cake? What knocks in the wall every night? Where is the cat?
 
-Good mysteries give you **clues**. These clues might be obvious or hidden. Maybe a character mentions seeing something important, or a strange footprint is found, or a character acts guilty. Your job as a reader is to pay attention to the clues, think about what they mean, and try to solve the mystery before the characters do. Sometimes you will guess right! Sometimes you will be surprised. That is the fun of mystery stories.
+A clue can be something you see or hear. Warm wax on a candle shows that somebody was here a short time ago.
 
-Mystery books come in many levels. Early readers might read *Cam Jansen* stories, where the mystery is simple and solved by the end of each short book. As you get older, you might read *Nancy Drew* or *The Baby-Sitters Club Mystery* series, where the puzzles are more complex. Eventually you might read longer mysteries or detective stories where the puzzle takes the whole book to solve.
+One clue is seldom proof. Muddy boots fit Tom, Eve and Max. Put clues together and cross out what cannot be. The print is small, so it was not Dad. The cat was outside.
 
-**The best thing about mystery stories is that they teach you to think like a detective.** You pay close attention to details. You notice what seems strange or important. You think about motives: why would someone do this? You use logic: if this clue is true, what else must be true? Reading mysteries makes you a sharper thinker and a more careful observer. And the satisfaction of solving a mystery—figuring it out before the big reveal—is one of the greatest pleasures of reading.
+A false trail, also called a red herring, leads you the wrong way. A stranger asked for the way, but the watch was in Gran's coat.
+
+Here is a good test. Something knocks in the wall every night. On Sunday the heating is off, and nothing knocks. On Monday it is on, and the knock is back. So the heating pipes most likely make the noise.
+
+When you know the answer, you can go back and find the clue you passed by. Solving it is fun, and being fooled is fun, too.
+
+Mysteries can be funny, spooky or quiet. They can be set long ago or in the future. In the *Cam Jansen* books by David A. Adler, a girl remembers what she sees as if she had taken a photo, and uses it to solve cases.
+
+How a person looks is no clue. In real life ask a grown-up. Do not follow or accuse people.

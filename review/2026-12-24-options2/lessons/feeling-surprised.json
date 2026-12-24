@@ -1,0 +1,11 @@
+{
+ "id": "feeling-surprised",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"They are the same thing\", \"Surprise is about something unexpected, while fear is about danger\", \"Scared is more fun than surprised\", \"Only kids feel surprised\"]",
+   "new": "  options: [\"They are the same thing\", \"Surprise is unexpected; fear is danger\", \"Scared is more fun than surprised\", \"Only kids feel surprised\"]",
+   "why": "Question 3: the right option was clearly the longest."
+  }
+ ]
+}

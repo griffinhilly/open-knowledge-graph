@@ -1,0 +1,241 @@
+{
+ "topic": "doubles-facts-within-10",
+ "understand": {
+  "twice": "a double is the same number twice: 4 and 4",
+  "not": "double 4 is not 4 and 2 more",
+  "back": "the total can be split again into the same two parts",
+  "ways": "counting all from one, counting on, using ten, using a known sum: every way that gives the right number is right"
+ },
+ "can": {
+  "show": {
+   "claim": "produce",
+   "does": "makes the same number again and tells the total"
+  },
+  "half": {
+   "claim": "explain",
+   "does": "tells each part when only the total is known"
+  },
+  "find": {
+   "claim": "transfer",
+   "does": "finds doubles in real things"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "picks the number one below or one above the right one",
+   "suggests": "may have counted the starting number as the first step, or lost one count",
+   "next": "lay it out with blocks: name the first pile, then touch only the others while counting on"
+  },
+  "other-way-round": {
+   "looks": "picks what is left when one number is taken from the other",
+   "suggests": "may have mixed up plus and minus",
+   "next": "act it out: more come in; will there be more or fewer than before?"
+  },
+  "repeats-a-number": {
+   "looks": "picks one of the two numbers in the sum",
+   "suggests": "may have kept only one part in mind, or be guessing",
+   "next": "put out both piles, move a finger round all of them: how many in all?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-same-on-the-other-hand",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "1",
+      "t": 2,
+      "p": 3
+     },
+     {
+      "n": "3",
+      "t": 6,
+      "p": 5
+     },
+     {
+      "n": "4",
+      "t": 8,
+      "p": 6
+     },
+     {
+      "n": "5",
+      "t": 10,
+      "p": 7
+     }
+    ]
+   },
+   "materials": "none | {t} large blocks for checking, if wanted",
+   "setup": "child holds up {n} on one hand; help the fingers if needed",
+   "ask": "say: now the same on your other hand | ask: how many fingers are up altogether? how did you find out? | then you do it too, both of you together: were we right? | answer: {t}",
+   "watch": [
+    {
+     "see": "says {t} without counting each finger",
+     "means": "may know this double, or see it at a glance",
+     "next": "hands behind the back: tell me without looking"
+    },
+    {
+     "see": "counts everything from one, gets {t}",
+     "means": "right | a sure way with more counting",
+     "next": "ask: how many on this hand? can you go on from there?"
+    },
+    {
+     "see": "says {n}",
+     "means": "may tell one hand only",
+     "next": "wiggle the fingers of both hands: all of these"
+    },
+    {
+     "see": "says {p}, though both hands show {n}",
+     "means": "may have lost count, or added two more and not the same number",
+     "next": "lay it out: a row of {n}, and under it the same row again"
+    },
+    {
+     "see": "puts up a different number on the other hand",
+     "means": "may be a slip, or hard for the fingers",
+     "next": "put the hands palm to palm: does each finger have a partner?"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "one-dot-page-is-shut",
+   "can": "half",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 2,
+      "t": 4
+     },
+     {
+      "n": 3,
+      "t": 6
+     },
+     {
+      "n": 4,
+      "t": 8
+     },
+     {
+      "n": 5,
+      "t": 10
+     }
+    ]
+   },
+   "materials": "a sheet of thick paper | pencil or crayon | {t} large blocks for checking",
+   "setup": "before child looks: fold the paper like a book, open it, draw {n} big dots on the left page and {n} on the right, shut it | keep it flat on the table, so that no dots show through",
+   "ask": "say: there are {t} dots in this book, and just as many on one page as on the other | ask: how many are on one page? how did you work it out? | then open it and look | answer: {n} on each page",
+   "watch": [
+    {
+     "see": "says {n}, tells: {n} and {n} is {t}",
+     "means": "may use a double from the other end",
+     "next": "child makes a dot book for you"
+    },
+    {
+     "see": "says {t}",
+     "means": "may tell the whole and not one page",
+     "next": "give {t} blocks to share out on two sheets of paper"
+    },
+    {
+     "see": "shares out fingers or blocks to find it",
+     "means": "right | a sure way",
+     "next": "ask: so what is {n} and {n}?"
+    },
+    {
+     "see": "says a number for one page that would not match the other",
+     "means": "may be guessing",
+     "next": "ask: and how many on the other page then? is it the same number on both?"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks | pencil or crayon: sitting down; crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "doubles-we-can-find",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "on your own bodies",
+      "show": "one ear and one ear",
+      "more": "5 fingers and 5 fingers"
+     },
+     {
+      "place": "in the kitchen, from where you stand",
+      "show": "one mug and one mug, side by side",
+      "more": "4 legs on one chair and 4 on the next"
+     },
+     {
+      "place": "in the clothes drawer",
+      "show": "one sock and one sock",
+      "more": "2 sleeves and 2 sleeves on two shirts"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "look {place} | show one: {show}",
+   "ask": "say: here is a number and the same number again. Find more like that | for each ask: how many here, how many there, how many altogether? | one that is easy to miss: {more} | anything with the same number twice is right",
+   "watch": [
+    {
+     "see": "finds one, tells all three numbers",
+     "means": "may see two equal parts and the whole",
+     "next": "ask: what is the biggest double that you can find?"
+    },
+    {
+     "see": "finds two things that go together, but not the same number",
+     "means": "may be thinking of pairs, not of numbers",
+     "next": "count each part: is it the same number?"
+    },
+    {
+     "see": "finds a pair and says: one and one",
+     "means": "right | a double too",
+     "next": "ask for one with more than one in each part"
+    },
+    {
+     "see": "finds none",
+     "means": "may be a hard thing to look for",
+     "next": "make one: put 3 spoons here and ask for the same there"
+    }
+   ],
+   "safety": "no climbing on furniture | knives and hot things out of reach | small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "doubles-to-ten",
+   "can": "show",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sumPick",
+   "params": {
+    "kinds": [
+     "double"
+    ],
+    "max": 10
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "2 and 2 on the fingers card": "two more and the same again both make 4, so a mix-up would not show",
+  "one more or one fewer than a double": "doubles-and-near-doubles",
+  "even numbers": "even-and-odd-numbers",
+  "many different sums on the screen": "there are only four doubles from 2 and 2 to 5 and 5, so each comes back",
+  "which way the child used on the screen": "a right answer does not show it; the cards ask"
+ }
+}

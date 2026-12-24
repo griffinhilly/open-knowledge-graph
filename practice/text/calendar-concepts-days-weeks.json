@@ -1,0 +1,211 @@
+{
+ "title": "Days and weeks",
+ "intro": "Your child is learning that the seven days always come in the same order, and after the seventh the first comes again. Today moves on each night, and yesterday and tomorrow move with it.",
+ "errors": {},
+ "tasks": {
+  "the-day-i-left-out": {
+   "title": "The day I left out",
+   "materials": "Nothing is needed.",
+   "setup": "Sit or walk together, with no calendar in view.",
+   "say": "Say slowly, like a list, \"{said}.\" Say, \"Somewhere in the middle I jumped over a day.\" Ask, \"Which one?\" Then, \"Go on from the last day I said. Tell me the next three.\" The day left out was {miss}. Then come {go}.",
+   "watch": [
+    {
+     "see": "Names {miss} and goes on.",
+     "means": "Your child may know the days as a ring, from any day.",
+     "next": "Have your child say a list with a day left out, for you to catch."
+    },
+    {
+     "see": "Starts the days again from the first one to find out.",
+     "means": "It is a good way. The days may still be one long song.",
+     "next": "Give a shorter run-up: only the day before."
+    },
+    {
+     "see": "Finds {miss}, but stops when asked to go on.",
+     "means": "Going on without a song is harder.",
+     "next": "Say the three days before it together, then let your child add one."
+    },
+    {
+     "see": "Names a day that comes after the last one said.",
+     "means": "That is right too: that one was not said either.",
+     "next": "Say, \"True. I also jumped over one in the middle.\" Say the list again slowly."
+    },
+    {
+     "see": "Cannot tell which one.",
+     "means": "Your child may not have the order yet, or lost track of the list.",
+     "next": "Say it again more slowly and stop right after the gap."
+    }
+   ],
+   "safety": "On a walk, keep away from traffic."
+  },
+  "mark-each-morning": {
+   "title": "Mark each morning",
+   "materials": "One sheet of paper and a crayon.",
+   "setup": "Hang the sheet {place}, with tape. At the top write the name of today. Make no mark today.",
+   "say": "\"Today has a name. How many mornings until a day has this name again?\" Write down the guess. Each morning say the name of the day together, and your child makes {mark}. Stop when the first name comes back, and give that morning a mark too. Count the marks. The answer is seven.",
+   "watch": [
+    {
+     "see": "Guesses seven, or says a week.",
+     "means": "Your child may know how long a week is.",
+     "next": "Ask, \"And if we went on until the name comes back once more?\" That makes fourteen."
+    },
+    {
+     "see": "Guesses five.",
+     "means": "Your child may think of the days on which people go to work or school.",
+     "next": "At the end, ask which days the guess had left out."
+    },
+    {
+     "see": "Guesses six.",
+     "means": "Your child may count only the days in between, and there are six of those.",
+     "next": "At the end count the marks. The morning when the name comes back is the seventh."
+    },
+    {
+     "see": "Makes any other guess, or none.",
+     "means": "The guess is only there to be tested.",
+     "next": "Count the marks together at the end and compare."
+    },
+    {
+     "see": "Ends with eight marks.",
+     "means": "The first day may have been marked too.",
+     "next": "Ask, \"Which morning was the first one after we began?\""
+    },
+    {
+     "see": "Forgets a morning.",
+     "means": "This happens in every home.",
+     "next": "Fill it in together and ask, \"Which day comes between?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Put the crayon away after. No small magnets and no pins: a small magnet can be swallowed or choked on."
+  },
+  "how-many-sleeps": {
+   "title": "How many sleeps",
+   "materials": "Two rows of seven squares on paper, with the names of the days written in order in both rows, starting with the same day as calendars at home. Also a paper arrow.",
+   "setup": "Put the arrow on {s} in the top row. Read the names of the days aloud together once. It is a pretend week.",
+   "say": "\"Let us pretend today is {s}. In {n} days {what}. Which day is that?\" Your child may move the arrow. The answer is {e}, because the first hop lands on {first}.",
+   "watch": [
+    {
+     "see": "Lands on {e}.",
+     "means": "Your child may count the hops and not the squares.",
+     "next": "Now without the paper, ask, \"Which day is two days after that?\""
+    },
+    {
+     "see": "Counts {s} as one, and says {short}.",
+     "means": "Your child may have counted {s} as day one.",
+     "next": "Ask, \"How many times do we go to sleep until {first}?\" That is one. Go on from there with two."
+    },
+    {
+     "see": "Stops at the end of the row, or goes back along the same row.",
+     "means": "Your child may not see that the week goes on in the next row.",
+     "next": "Trace from the end of the top row to the start of the next one."
+    },
+    {
+     "see": "Answers without moving the arrow.",
+     "means": "Your child may see it or say it in the head.",
+     "next": "Ask, \"How did you find it?\" Then check with the arrow."
+    }
+   ],
+   "safety": "Paper arrows are a choking risk for a child under 3 or one who mouths things. You do the cutting. Keep scissors out of reach."
+  },
+  "a-week-later": {
+   "title": "A week later",
+   "materials": "A calendar page for one month, on paper or on a phone, with the weeks in rows.",
+   "setup": "Your child puts a finger on {d}. Read together which day of the week that is.",
+   "say": "\"Which date is it exactly one week later? And one more week later?\" Then, \"What do you notice about where they are, and about the day of the week?\" The answers are {x}, then {y}. They go straight down, always the same day of the week.",
+   "watch": [
+    {
+     "see": "Goes straight down, and says why.",
+     "means": "Your child may know that a row is seven days.",
+     "next": "Ask, \"Which date was a week before {x}?\""
+    },
+    {
+     "see": "Counts seven squares on.",
+     "means": "It is right, and slower.",
+     "next": "Do it again, and look where the finger began and where it stops."
+    },
+    {
+     "see": "Is one away from {x}.",
+     "means": "Your child may have counted the first square, or slipped by one.",
+     "next": "Count again. The first hop goes to {next}."
+    },
+    {
+     "see": "Says {next}.",
+     "means": "Your child may hear it as a day later.",
+     "next": "Ask, \"How many days are in a week? Hop that many.\""
+    }
+   ]
+  },
+  "the-toy-slept-too-long": {
+   "title": "The toy slept too long",
+   "materials": "You need {who}, and the names of the seven days on a strip of paper, in order.",
+   "setup": "The toy fell asleep on {a} and wakes up on {b}. You play the toy, and tell your child which day it really is: {b}.",
+   "say": "Make the toy say, \"Good morning. Today is {a}, yesterday was {ay}, tomorrow will be {at}.\" Ask, \"What do you tell the toy?\" Your child may use the strip. The answer: today is {b}, yesterday was {by}, tomorrow will be {bt}.",
+   "watch": [
+    {
+     "see": "Puts all three right.",
+     "means": "Your child may see that the three words move along together.",
+     "next": "Say that the toy sleeps one more night and ask, \"What now?\""
+    },
+    {
+     "see": "Puts only today right.",
+     "means": "Three words that move are a lot at once.",
+     "next": "Put a finger on {b} and ask, \"Which day is just before? Which comes next?\""
+    },
+    {
+     "see": "Mixes up yesterday and tomorrow.",
+     "means": "This is very common. The exact meaning often comes late.",
+     "next": "Leave the game. Tonight say one thing from yesterday and one for tomorrow."
+    },
+    {
+     "see": "Needs help to read the names.",
+     "means": "That is reading, not days.",
+     "next": "Read the strip aloud from the start, and your child stops you."
+    }
+   ],
+   "safety": "Paper strips are a choking risk for a child under 3 or one who mouths things. You do the cutting. Keep scissors out of reach."
+  },
+  "fill-in-the-month": {
+   "title": "Fill in the month",
+   "materials": "Paper with six rows of seven empty squares, the names of the days along the top, and a pencil.",
+   "setup": "Write no numbers yet. Take turns with your child to write, so that it does not get long.",
+   "say": "\"This month begins on a {s} and has {n} days. Where does the 1 go?\" Fill in the days in order. Then ask, \"On which day of the week is the last one? Is this month four weeks long, or more?\" The 1 goes under {s}, and day {n} is a {last}. The month is {more}.",
+   "watch": [
+    {
+     "see": "Puts the 1 under {s}, and goes on in the next row at the end of a row.",
+     "means": "Your child may see how a month sits on the week.",
+     "next": "Ask, \"On which day does the next month begin?\" It is {after}."
+    },
+    {
+     "see": "Puts the 1 in the very first square, though that is not under {s}.",
+     "means": "Your child may think every month begins at the left.",
+     "next": "Look at three months on a real calendar and ask, \"Where is the 1?\""
+    },
+    {
+     "see": "Starts a new row before the end of the row.",
+     "means": "Your child may count seven from the 1.",
+     "next": "Say the names along the top while writing."
+    },
+    {
+     "see": "{odd}",
+     "means": "Only February can be exactly four weeks long, and not every year.",
+     "next": "{oddn}"
+    },
+    {
+     "see": "Says five weeks, or six.",
+     "means": "Your child may count the rows. That is right for the rows, but some of them are not full.",
+     "next": "Begin at the 1 and ring seven days at a time. Ask, \"How many full rings?\""
+    },
+    {
+     "see": "Writes a number the wrong way around.",
+     "means": "This is common while learning to write. The calendar can still be right.",
+     "next": "Leave it, and ask what the number says."
+    }
+   ],
+   "safety": "Use the pencil sitting down.",
+   "values": {
+    "thinks that this month is exactly four weeks": "Thinks that this month is exactly four weeks.",
+    "thinks that every month ends like this": "Thinks that every month ends like this.",
+    "ring four full weeks of seven days, look at what is left": "Ring four full weeks of seven days and look at what is left.",
+    "look at two more months on a real calendar": "Look at two more months on a real calendar."
+   }
+  }
+ }
+}

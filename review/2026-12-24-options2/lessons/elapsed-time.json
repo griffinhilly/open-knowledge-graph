@@ -1,0 +1,17 @@
+{
+ "id": "elapsed-time",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"4 hours and 30 minutes — the end time on the clock\"",
+   "new": "    - \"4 hours and 30 minutes — read from the end time on the clock\"",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"6 hours and 30 minutes — counted forward by whole hours then a half-hour\"",
+   "new": "    - \"6 hours and 30 minutes — counted forward\"",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

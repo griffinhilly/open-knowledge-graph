@@ -25,40 +25,53 @@ status: draft
 # Musical Games
 
 ## Core Idea
-Musical games are activities where music and play combine. Games like "Musical Chairs," "Ring Around the Rosie," and "London Bridge" teach children to listen, take turns, and respond to music. Through play, children practice musical skills without even realizing it.
+A musical game is a game where a song, a beat or the music tells you what to do. Ring Around the Rosie, London Bridge, freeze dance and clapping games are examples. Playing them gives practice in listening for a signal, waiting for it and doing something together. Rules can be changed so that everybody can play, also someone who does not hear or does not walk.
 
 ## How It's Best Learned
-Play classic musical games together as a group. After each game, talk about what musical skills were used, like listening for when the music stops or moving to the beat. Let children suggest new rules or invent their own musical games.
+Clear the floor, away from stairs and hard corners. Play in bare feet or shoes, with no socks on smooth floors. Watch your child the whole time. If circling makes your child dizzy, stop and sit down. Nobody pulls anybody by the hands or arms, and no arms go around a neck. Keep music at low to middle volume. Two people are enough, and toys can be the others.
+
+1. Sing Ring Around the Rosie. At "down" you both sink to the floor slowly. Then make a long stop before the word. Later sing "up" in its place and laugh.
+2. Hide a rolled-up pair of socks, too big to swallow, low down in the room. No climbing, and keep away from the stove, the bathroom and cords. Sing softly when your child is far and louder when near, without shouting or singing close to an ear. Then your child hides and sings.
+3. Give three toys two cushions, on the floor and never over a face. The toy without one has to sit out. Ask, "How can we change the rule, so that nobody is out?" They can share the cushions.
+4. Let your child teach a toy or you a game, and do only what your child says.
+5. Make up a game from a dish towel and a pot to drum on. Ask what to do while it sounds, what the signal is and what happens then. Keep the towel away from necks and faces, and throw nothing hard.
+
+A child who does not hear well can watch for a sign, such as a raised hand. A child who does not walk or fall down can use hands, head or a toy for the move. Ask your child what works.
+
+If your child is stuck or only watches, let a toy play, make it shorter or go back to the song your child knows best. Watching is taking part.
 
 ## Common Misconceptions
-- Thinking musical games are just for fun and have nothing to do with learning; they build listening, timing, and coordination.
-- Believing there is only one right way to play each game; games can be adapted and reinvented.
-- Assuming musical games require special equipment; most need only voices and bodies.
+- Your child moves before the word. They know the song and cannot wait. Make the stop shorter, then longer.
+- Your child does what you do and not what the song says. Sit still yourself, or let your child lead.
+- Your child is out and cries. Change the rule so that nobody is out.
+- Your child changes the rules in the middle. Ask, "Is that a new rule? Then we all need to know it."
+- Your child says a friend plays it wrong. There are many versions of old singing games, so choose one for today.
+- For the adult: the tale that Ring Around the Rosie is about the plague has no support. Folklorists find no sign of that idea before the middle of the 20th century.
 
 ## Questions
 
 ```yaml
 - question: "What is a musical game?"
   type: multiple-choice
-  options: ["A game with no music", "A game that uses music, singing, or sounds", "A game you play alone", "A game that is only for adults"]
+  options: ["A game where nobody may make a sound", "A game that uses music, singing, or sounds", "A game that needs a ball", "A game that is only for grown-ups to play"]
   answer: 1
   explanation: "A musical game uses music, singing, or sounds as part of playing. Freeze dance, Simon Says with sounds, and singing games are all musical games!"
 
-- question: "What do musical games teach you?"
+- question: "What can you practice when you play a musical game?"
   type: multiple-choice
-  options: ["Nothing important", "Listening skills, rhythm, turn-taking, and having fun together", "Only how to be loud", "Only how to be quiet"]
+  options: ["Nothing at all", "Listening for a signal, keeping a beat, and taking turns", "Only how to be as loud as you can, all of the time", "Only how to run fast"]
   answer: 1
-  explanation: "Musical games teach you to listen, feel rhythm, take turns, work together, and have fun! You learn music skills while playing and laughing."
+  explanation: "In many of these games you wait for a word or a sound, move to a beat, or take turns. Different games practice different things."
 
-- question: "Musical games are a fun way to practice music and learn together."
+- question: "You can practice listening or keeping a beat in a musical game."
   type: true-false
   answer: true
-  explanation: "Yes! Games make learning music fun. When you play musical games, you are practicing music skills without even thinking you are 'learning'—you are just having fun!"
+  explanation: "Yes! While you play, you practice listening, moving to a beat or singing. Not everybody likes the same game, so choose one that suits you, or change the rules."
 
 - question: "Musical games are only for children who are already good musicians."
   type: true-false
   answer: false
-  explanation: "No! Musical games are for everyone, whether you are just starting out or you are experienced. They are meant to be joyful and playful for all!"
+  explanation: "No! You need no practice before you start. Not everybody likes the same game. You can choose one, change a rule or watch."
 
 - question: "Describe a musical game you know or could create. What makes it fun?"
   type: short-answer
@@ -71,11 +84,11 @@ Play classic musical games together as a group. After each game, talk about what
 
 **Musical games are games that use music, singing, or sounds as part of the fun.** They might be silly, competitive, creative, or just joyful. Freeze dance is a musical game. So is Simon Says with sounds, or singing in a circle and passing around a toy. Musical games turn learning into play!
 
-**Musical games teach important skills without feeling like work.** When you play freeze dance, you are practicing listening and reacting quickly. When you play a clapping game, you are practicing rhythm and taking turns. When you sing in a circle, you are practicing your voice and working together with others. But it does not feel like practicing—it feels like playing and having fun!
+**Musical games are a way to practice.** In freeze dance, you listen for the stop. In a clapping game, you practice the beat and taking turns. In Ring Around the Rosie, you wait for the word "down." In a singing game, you remember words and sing with others.
 
-**Games bring people together through music and sound.** Musical games are social. You play with friends or family. You take turns. You listen to each other. You laugh together. Music and games together create joy and connection. When you play a musical game, you are not alone—you are part of a group making sounds and having fun together.
+**Many musical games are for two or more.** You take turns and watch or listen for each other. Some you can play alone, such as clapping to a song. A good game has something to do for everyone. A friend who does not hear can watch for a raised hand. A friend in a wheelchair can do the move with the arms or choose another one. If somebody has nothing to do, change a rule.
 
-**There are musical games from all over the world.** Some cultures have traditional games played for hundreds of years. Some are simple games you can create yourself. You can play musical games with instruments, with your voice, with your body, or with objects around you. The possibilities are endless! The most important thing is that everyone is having fun and listening to the music together.
+**There are musical games in many parts of the world.** Many singing games are old and come in many versions, and the way your family plays is one of them. Ask grandparents or neighbors which ones they played. You can play with voices, hands, a pot and a spoon, or an instrument.
 
-**You can create your own musical games!** With a friend or group, think of a music idea and turn it into a game. Maybe you pass a musical instrument around a circle and everyone plays it when it comes to them. Maybe you make up silly sounds and everyone copies them. Maybe you dance in different ways when you hear different songs. The best musical games are the ones that make you laugh, move, listen, and feel connected to the people you are playing with!
+**You can create your own musical games!** With a friend or group, think of a music idea and turn it into a game. Maybe you pass a musical instrument around a circle and everyone plays it when it comes to them. Maybe you make up silly sounds and everyone copies them. Maybe you dance in different ways when you hear different songs. A game is good when the ones who play want to play it again. Everybody has something to do. You can also play alone or watch.
 

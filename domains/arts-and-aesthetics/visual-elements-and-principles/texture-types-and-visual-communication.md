@@ -23,53 +23,70 @@ status: validated
 Texture describes surface quality—rough, smooth, bumpy, soft, shiny—and exists in two forms: visual texture (the illusion of texture on a flat surface through marks, lines, and shading) and tactile texture (actual physical surface variation you can feel). Different textures in a composition create interest, suggest materials and tactile qualities, and communicate emotion and authenticity.
 
 ## How It's Best Learned
-Create texture studies using various media—pencil, paint, ink, collage, mixed media—to build a vocabulary of how different tools and techniques create different visual textures. Feel actual textured surfaces while observing their appearance to understand the relationship between tactile and visual texture.
+1. Put a metal spoon and a wooden spoon under one lamp. Find the brightest place on each.
+2. Move your head. On the shiny one the bright spot moves; on the dull one the light stays.
+3. Draw both with one pencil. Leave a small white spot with a sharp edge on one and let the light fade softly on the other.
+4. Choose fur, bark, cloth and glass. Look for the sign of each: single hairs, deep cracks, crossing threads, things seen through it.
+5. Try the same surface with pencil, brush and torn paper.
+6. Give a thing the wrong skin, such as a furry cup or a pillow of stone.
+
+If you are stuck, choose a patch of the thing no bigger than a stamp and draw it as big as your hand.
+
+Use washable, child-safe paint, not for eating. For sixth grade and younger, look for the AP seal. Use no solvents or paint thinner. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Use a flashlight or a cool lamp, never into eyes.
 
 ## Questions
 
 ```yaml
-- question: "A photorealistic oil painting depicts a rough stone wall. When you run your hand across the painting's canvas, it feels smooth. What does this demonstrate?"
+- question: "A poster shows a rough stone wall. The poster itself is smooth. What does this show?"
   type: multiple-choice
   options:
-    - "The painting is unfinished — a truly skilled artist would add actual texture to the surface"
-    - "Visual texture creates the illusion of tactile qualities on a physically smooth surface"
-    - "Texture in paintings is purely decorative and doesn't communicate anything meaningful"
-    - "The painter failed to render the stone convincingly"
+    - "The poster is badly printed and should be rough."
+    - "A flat picture can look rough and feel smooth."
+    - "Texture in pictures is only decoration."
+    - "The person who made it did not show the stone well."
   answer: 1
-  explanation: "This is the defining difference between visual and tactile texture. Visual texture is an illusion produced through marks, patterns, and value changes — the painting looks rough but the canvas surface is smooth. The brain interprets visual cues about light scattering and surface irregularity and generates the perception of roughness even with no physical roughness present. Photographs work the same way: a photo of sandpaper looks gritty but feels like glossy paper."
+  explanation: "Light and dark marks make your eye think of rough stone. Your fingers feel only paper. This is called visual texture."
 
-- question: "An artist wants to create maximum textural contrast in a still life composition. Which pairing of objects would be most effective?"
+- question: "Which two things differ most in texture?"
   type: multiple-choice
   options:
-    - "A white ceramic vase next to a gray ceramic bowl"
-    - "A large sphere next to a small cube of the same material"
-    - "A smooth glass bottle next to a rough burlap sack"
-    - "Two flowers of different colors"
+    - "A white china cup and a gray china bowl"
+    - "A big wooden ball and a small wooden box"
+    - "A smooth glass bottle and a rough cloth sack"
+    - "A red tulip and a yellow tulip"
   answer: 2
-  explanation: "Textural contrast requires pairing surfaces with opposing qualities. Glass (smooth, reflective, producing sharp highlights) against burlap (rough, matte, scattering light into soft gradations) maximizes the contrast. The other pairings create contrast in color or shape, not texture. Placing opposite textures adjacent to each other makes both more visually prominent — the same principle as placing light next to dark."
+  explanation: "The glass is smooth and shiny, and the sack is rough and dull. The other pairs differ in color, size or shape, but are made of the same kind of stuff."
 
-- question: "Smooth surfaces and rough surfaces interact with light differently: smooth surfaces produce sharp, bright highlights while rough surfaces scatter light and create softer gradations."
+- question: "A polished spoon shows small, sharp bright spots. On a rough stone the light is spread out softly."
   type: true-false
   answer: true
-  explanation: "This is the physical basis for rendering visual texture convincingly. A smooth, reflective surface (glass, polished metal) concentrates reflected light into sharp, localized highlights with abrupt edges. A rough surface (stone, bark, fabric) scatters light in many directions, producing diffuse, softer value transitions with irregular patterns of tiny lights and darks. Understanding this light behavior is what lets artists render any surface from observation."
+  explanation: "A smooth, shiny surface sends light off in one direction, like a mirror. A rough, dull one sends it in all directions. That difference helps you to draw the two."
 
-- question: "Visual texture and tactile texture usually match — a surface that looks rough in an artwork will also feel rough when physically touched."
+- question: "If something looks rough in a picture, it always feels rough too."
   type: true-false
   answer: false
-  explanation: "Visual and tactile texture are independent properties. A photograph of sandpaper looks gritty but feels like glossy photo paper. A charcoal drawing of rough bark has a smooth paper surface. They can align (as in impasto painting, where built-up paint creates actual physical ridges) or diverge entirely (as in any flat medium). Tactile texture is physical reality; visual texture is an illusion constructed through marks and value."
+  explanation: "A photo of sandpaper looks rough and feels smooth. Thick paint can look rough and be rough. So looking and feeling can agree, but they need not."
 
-- question: "An artist is drawing a glass bottle next to a piece of rough driftwood. Explain how the approach to rendering visual texture should differ between the two objects."
+- question: "You draw a glass bottle beside a dry, rough piece of wood. How do you show that they are made of different stuff?"
   type: short-answer
-  answer: "Glass is smooth and reflective: render it with sharp, high-contrast highlights, abrupt value transitions, and areas of transparency where underlying forms show through. Driftwood is rough: render it with soft, gradual value transitions, irregular patterns of tiny lights and darks, and no sharp highlights — rough surfaces scatter light rather than concentrating it. Different mark-making strategies simulate the specific way each surface interacts with light."
-  explanation: "Visual texture is created by replicating the optical signature of each surface type. The key is observation: study how light actually behaves on a given material, then find marks in your medium that reproduce those patterns. Glass, stone, fabric, and skin each have a distinct 'visual recipe.' Applying the wrong recipe — sharp highlights on rough stone, for instance — immediately looks unconvincing."
+  answer: "Give the glass small white spots with sharp edges, and show things seen through it. Give the wood long uneven lines, cracks and many small lights and darks, with no sharp bright spot."
+  explanation: "Look at the real things first and copy the signs you see. A sharp white spot on the dry wood would make it look wet or polished. Any two signs that fit make a good answer."
 ```
 
 ## Explainer
 
-Texture is the visual element that appeals most directly to the sense of touch. Even when you cannot physically feel a surface — when looking at a painting, a photograph, or a screen — your brain interprets visual cues and tells you what that surface would feel like. This connection between sight and touch is what makes texture such a powerful communicative tool: it brings a sense of physical reality into flat, two-dimensional work.
+A flat picture can tell you what a thing is made of. The painter copies the signs that your eyes know. In a picture, the thing only looks rough or soft. That is **visual texture**. With **actual texture**, your fingers can feel it.
 
-The two categories of texture work very differently. **Tactile texture** is actual, physical surface variation — the weave of canvas, the rough grain of handmade paper, the raised ridges of impasto paint, or the bumps in a collage of found materials. You can feel it with your fingertips. In mixed media, sculpture, and textile art, tactile texture is often a primary expressive element. **Visual texture**, by contrast, is an illusion created entirely through marks, patterns, and value changes on a flat surface. When a pencil drawing shows the rough bark of a tree trunk through carefully varied cross-hatching, that is visual texture — it looks rough but the paper surface is smooth. Photographs are entirely visual texture: a picture of sandpaper looks gritty but feels like glossy photo paper.
+On smooth, shiny things, light bounces off in one direction, as from a mirror. So you see small bright spots with sharp edges. Polished metal is a good example, and a shiny metal ball can show a tiny picture of the room.
 
-The skill of creating convincing visual texture comes down to observation and mark-making. Different textures have characteristic visual signatures. Smooth, reflective surfaces show sharp highlights with abrupt value transitions. Rough surfaces scatter light, producing soft gradations and irregular patterns of tiny lights and darks. Soft textures like fabric or fur show gentle, flowing value transitions with indistinct edges. Translucent textures like glass or water let underlying forms show through with distortion. To render any texture convincingly, study its specific pattern of light, shadow, and surface detail — then find marks in your medium that replicate those patterns.
+On dull, rough things, such as wood, cardboard or wool, light bounces off in all directions. Light and dark change softly, and there is no mirror picture.
 
-In composition, texture serves several purposes. It creates **variety and contrast** — placing a smooth area next to a rough one makes both more noticeable, just as placing light next to dark increases the impact of both values. It communicates **material identity** — we recognize wood, metal, stone, and skin largely through texture. And it generates **visual interest** — a uniformly smooth composition feels sterile, while one with varied textures feels rich and engaging. Even in graphic design, where literal texture is rare, designers use visual texture through background patterns, paper-like grain effects, and typographic texture (the overall pattern created by blocks of text) to add depth and warmth to otherwise flat layouts.
+You can look through a glass of water. A pencil in it looks bent, because light changes direction where water and air meet.
+
+Some signs show how a thing is built. Fur is single hairs that mostly lie one way. Grass is thin blades that stand up. In woven cloth, threads cross over and under each other. Knitting is rows of loops, each pulled through another.
+
+A cut wooden board shows long lighter and darker lines, and sometimes a dark round knot where a branch grew. The bark of many old trees has thick ridges and deep cracks.
+
+Sand is many loose grains. A sponge is full of holes. On many fish the scales are thin plates that overlap. Bricks are blocks with thin gaps between them. A tire leaves the same print again and again. Ice cream melts, so it is soft and it drips.
+
+Let your marks follow the form, too. Hairs on a round cat go round with it. With signs like these, one pencil can show nearly any stuff.

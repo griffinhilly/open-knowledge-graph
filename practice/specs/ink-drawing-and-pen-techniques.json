@@ -1,0 +1,578 @@
+{
+ "topic": "ink-drawing-and-pen-techniques",
+ "understand": {
+  "stay": "most ink cannot be rubbed out, so think where the paper stays white before you begin",
+  "gray": "a pen makes only full lines; gray comes from how much white shows between the marks",
+  "marks": "lines side by side: hatching; lines across them: cross-hatching; dots: stippling; curved lines round the form: contour hatching; loops: scribble shading",
+  "weight": "thick and dark comes forward, fine and pale stays back: a habit that works often, not a law",
+  "order": "light first, darkest last: you can always add, never take away",
+  "slip": "a line that went wrong can become part of the picture"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "names ways of making marks"
+  },
+  "plan": {
+   "claim": "explain",
+   "does": "plans for a tool that cannot be erased"
+  },
+  "match": {
+   "claim": "produce",
+   "does": "makes the same gray with different marks"
+  },
+  "form": {
+   "claim": "produce",
+   "does": "lets lines follow a round form"
+  },
+  "tools": {
+   "claim": "produce",
+   "does": "tries a pen that is dipped"
+  },
+  "slip": {
+   "claim": "transfer",
+   "does": "turns a slip into part of the picture"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses a way that is close to the right one",
+   "suggests": "the names are alike",
+   "next": "draw both, side by side, and say the names"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses a way that does not fit",
+   "suggests": "may be a new word, or a guess",
+   "next": "try the mark on scrap paper"
+  },
+  "presses-for-dark": {
+   "looks": "wants to press harder or go over the same line for a darker gray",
+   "suggests": "works with a pencil",
+   "next": "make two boxes: pressing, and more lines"
+  },
+  "thinks-it-can-be-erased": {
+   "looks": "wants to rub, scrape or wash it away",
+   "suggests": "used to a pencil",
+   "next": "try an eraser on a dry pen line"
+  },
+  "dark-first": {
+   "looks": "begins with the darkest places",
+   "suggests": "they stand out most",
+   "next": "ask: and what if it gets too dark?"
+  },
+  "smears-it": {
+   "looks": "touches ink that is wet or drags a hand through it",
+   "suggests": "ink takes time to dry",
+   "next": "lay a clean sheet under the hand"
+  },
+  "wrong-group": {
+   "looks": "does not see what the thickness does",
+   "suggests": "may not have looked for it",
+   "next": "draw two trees, one thick, one fine: which is near?"
+  }
+ },
+ "lines": {
+  "mark": "what is this way of drawing called?",
+  "mark.why": "look at what the marks are and how they lie",
+  "mark.p0": "one set of straight lines; closer together looks darker",
+  "mark.p1": "all strokes run the same way",
+  "mark.p2": "the lines cross; that is where the name comes from",
+  "mark.p3": "less white shows through the net",
+  "mark.p4": "many dots look dark, few look pale",
+  "mark.p5": "each tap leaves one dot",
+  "mark.p6": "the lines bend as the ball bends",
+  "mark.p7": "they show which way the surface turns",
+  "mark.p8": "also called scumbling; good for wool and bushes",
+  "mark.p9": "the more tangle, the darker",
+  "mark.p10": "more water makes a paler gray",
+  "mark.p11": "the water spreads the ink evenly",
+  "mark.p12": "the darkest a pen can do",
+  "mark.p13": "no white is left between the marks",
+  "ink.cat": "what do you settle first?",
+  "ink.cat.why": "the white cat is bare paper | once there is ink on it, the white is gone",
+  "ink.darker": "what makes it darker?",
+  "ink.darker.why": "less white between the lines looks darker | pressing hurts the tip and dents the paper",
+  "ink.left": "on which side does she begin?",
+  "ink.left.why": "then her hand moves away from the fresh lines | for a right hand it is the other way round",
+  "ink.slip": "what works best?",
+  "ink.slip.why": "ink sits in the paper; scratching tears it, and a sharp point can slip | nobody else knows what you had planned",
+  "ink.pencil": "when do you erase?",
+  "ink.pencil.why": "an eraser smears wet ink | touch a dot in a corner first to see if it is dry",
+  "ink.order": "which marks do you make last?",
+  "ink.order.why": "you can add more dark at any time, but you cannot take it away",
+  "ink.far": "how could lines alone show this?",
+  "ink.far.why": "thick and dark comes forward, fine stays back | it works often, but it is no law",
+  "ink.drop": "what do you do?",
+  "ink.drop.why": "the rim takes the drop | shaking sends ink into eyes and onto walls",
+  "ink.wet": "what do you try first?",
+  "ink.wet.why": "many felt-tip pens run even when dry, others do not | a test takes one minute"
+ },
+ "tasks": [
+  {
+   "id": "name-the-marks",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "matchUp",
+   "params": {
+    "ask": "mark",
+    "pairs": [
+     {
+      "q": "Lines side by side, all in one direction",
+      "a": "hatching",
+      "near": [
+       "cross-hatching",
+       "contour hatching"
+      ],
+      "w": "p0"
+     },
+     {
+      "q": "One set of straight strokes, like rain in the wind",
+      "a": "hatching",
+      "near": [
+       "cross-hatching",
+       "scribble shading"
+      ],
+      "w": "p1"
+     },
+     {
+      "q": "A second set of lines goes over the first at a slant",
+      "a": "cross-hatching",
+      "near": [
+       "hatching",
+       "contour hatching"
+      ],
+      "w": "p2"
+     },
+     {
+      "q": "It looks like a net, and each new layer makes it darker",
+      "a": "cross-hatching",
+      "near": [
+       "stippling",
+       "hatching"
+      ],
+      "w": "p3"
+     },
+     {
+      "q": "Nothing but dots",
+      "a": "stippling",
+      "near": [
+       "scribble shading",
+       "hatching"
+      ],
+      "w": "p4"
+     },
+     {
+      "q": "Tap, tap, tap: slow work, with a grainy look",
+      "a": "stippling",
+      "near": [
+       "cross-hatching",
+       "solid black"
+      ],
+      "w": "p5"
+     },
+     {
+      "q": "Curved lines that go round a ball",
+      "a": "contour hatching",
+      "near": [
+       "hatching",
+       "scribble shading"
+      ],
+      "w": "p6"
+     },
+     {
+      "q": "Strokes that bend with the form, like stripes on a sock",
+      "a": "contour hatching",
+      "near": [
+       "cross-hatching",
+       "hatching"
+      ],
+      "w": "p7"
+     },
+     {
+      "q": "Small loops and curls on top of each other",
+      "a": "scribble shading",
+      "near": [
+       "stippling",
+       "contour hatching"
+      ],
+      "w": "p8"
+     },
+     {
+      "q": "A tangle of round marks, good for a woolly sheep",
+      "a": "scribble shading",
+      "near": [
+       "cross-hatching",
+       "stippling"
+      ],
+      "w": "p9"
+     },
+     {
+      "q": "Very thin, watery gray, put on with a brush",
+      "a": "ink wash",
+      "near": [
+       "solid black",
+       "scribble shading"
+      ],
+      "w": "p10"
+     },
+     {
+      "q": "A smooth gray with no lines or dots to be seen",
+      "a": "ink wash",
+      "near": [
+       "solid black",
+       "stippling"
+      ],
+      "w": "p11"
+     },
+     {
+      "q": "No bit of paper shows through",
+      "a": "solid black",
+      "near": [
+       "ink wash",
+       "cross-hatching"
+      ],
+      "w": "p12"
+     },
+     {
+      "q": "A shadow filled in completely, all one dark shape",
+      "a": "solid black",
+      "near": [
+       "ink wash",
+       "hatching"
+      ],
+      "w": "p13"
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-eraser",
+   "can": "plan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "ink",
+    "items": [
+     {
+      "id": "cat",
+      "show": "You want to draw a white cat in a dark room, with a pen.",
+      "a": "Where the paper stays white",
+      "no": {
+       "How to paint the cat white at the end": "thinks-it-can-be-erased",
+       "How black the darkest corner of the room should be": "dark-first"
+      }
+     },
+     {
+      "id": "darker",
+      "show": "Your shadow made of lines is too pale.",
+      "a": "More lines, crossing the first ones",
+      "no": {
+       "The same lines, pressed harder": "presses-for-dark",
+       "Finer lines, farther apart": "wrong-group"
+      }
+     },
+     {
+      "id": "left",
+      "show": "Ola draws with her left hand. Her hand wipes through the wet ink.",
+      "a": "On the right",
+      "no": {
+       "On the left, because everybody begins there": "smears-it",
+       "It makes no difference": "smears-it"
+      }
+     },
+     {
+      "id": "slip",
+      "show": "You draw a fence with a pen. One line goes crooked.",
+      "a": "Make it a loose board or a twig",
+      "no": {
+       "Scratch it out with a pin": "thinks-it-can-be-erased",
+       "Rub it with an eraser": "thinks-it-can-be-erased"
+      }
+     },
+     {
+      "id": "pencil",
+      "show": "You drew lightly in pencil and went over it in ink. Now the pencil should go.",
+      "a": "When the ink is quite dry",
+      "no": {
+       "Right after the last line, while you remember it": "smears-it",
+       "Before you ink it": "thinks-it-can-be-erased"
+      }
+     },
+     {
+      "id": "order",
+      "show": "A drawing needs white, pale gray, dark gray and black places.",
+      "a": "The blackest ones",
+      "no": {
+       "The palest ones, to lighten what got too dark": "thinks-it-can-be-erased",
+       "It does not matter, ink is ink": "dark-first"
+      }
+     },
+     {
+      "id": "far",
+      "show": "A big tree stands close to you. Hills lie far behind it.",
+      "a": "Bold lines for the tree, fine ones for the hills",
+      "no": {
+       "The same line for both, as the pen is the same": "wrong-group",
+       "Bold lines for the hills, since hills are bigger": "wrong-group"
+      }
+     },
+     {
+      "id": "drop",
+      "show": "You dip a pen, and a fat drop hangs from its tip.",
+      "a": "Touch the tip to the rim of the jar",
+      "no": {
+       "Shake the pen": "smears-it",
+       "Draw quickly before the drop can fall on the paper": "smears-it"
+      }
+     },
+     {
+      "id": "wet",
+      "show": "You want to paint with water over your pen lines.",
+      "a": "A drop of water on a line on scrap paper",
+      "no": {
+       "Nothing, since ink that has dried never runs": "smears-it",
+       "A thicker pen": "presses-for-dark"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-gray-other-marks",
+   "can": "match",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "straight lines side by side",
+      "two": "dots",
+      "where": "one for a smooth wall, one for sand"
+     },
+     {
+      "one": "lines that cross each other",
+      "two": "small loops",
+      "where": "one for a basket, one for a bush"
+     },
+     {
+      "one": "short strokes like grass",
+      "two": "dots",
+      "where": "one for fur, one for a stone"
+     }
+    ]
+   },
+   "materials": "a fine felt-tip pen, water-based, or an ordinary ballpoint pen; neither with a strong smell | paper | a pencil",
+   "setup": "draw two rows of three boxes, each box as big as a stamp",
+   "ask": "row one with {one}: pale, middle, dark | row two with {two}: the same three grays | put the sheet across the room and nearly shut your eyes: do the pairs match? | add marks where they do not; nothing can be taken away | ask: which was quicker? which one looks soft, which one rough? | one idea: {where}. draw a small picture with both",
+   "watch": [
+    {
+     "see": "compares from far off and adds a little",
+     "means": "sees gray and not single marks",
+     "next": "ask: could a third kind of mark join in?"
+    },
+    {
+     "see": "presses harder for dark",
+     "means": "as with a pencil",
+     "next": "say: same pressure; more marks"
+    },
+    {
+     "see": "the middle box is as dark as the dark one",
+     "means": "happens; ink only goes one way",
+     "next": "make the dark one darker, or begin a new row"
+    },
+    {
+     "see": "tires of dots",
+     "means": "they are slow",
+     "next": "make the box half as big"
+    }
+   ],
+   "safety": "water-based felt-tip or ordinary ballpoint, no permanent marker; not on skin | marker caps: choking risk for a child under 3 or one who mouths things | pencils and pens: point down when walking about | hands tired: stop and shake them out | an everyday pen for writing, such as a ballpoint, is fine; felt-tips and other art things, up to and including sixth grade: only with the AP seal, no warning on the label and the words \"conforms to ASTM D4236\""
+  },
+  {
+   "id": "lines-that-go-round",
+   "can": "form",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "an egg, boiled and cold, or a potato",
+      "how": "curves that bend over the top, as if a thread were wound round it"
+     },
+     {
+      "thing": "a mug or a paper roll",
+      "how": "curves like the rim, one below the other"
+     },
+     {
+      "thing": "a bunched-up sock or towel",
+      "how": "lines that go up each fold and down the other side"
+     }
+    ]
+   },
+   "materials": "{thing} | a water-based felt-tip pen or an ordinary ballpoint pen | paper | a pencil for the edge",
+   "setup": "draw the edge of {thing} twice, lightly in pencil | light from one side",
+   "ask": "first one: fill the shadow side with straight lines, all one way | second one: slide a finger over {thing} and let the lines go the same way: {how} | closer together where it is dark; leave the lightest place white | look at both from across the room: which one is flat, which one is round? | ask: when would you want the flat one?",
+   "watch": [
+    {
+     "see": "the lines bend with the form",
+     "means": "the finger and the pen say the same",
+     "next": "ask: what would the lines do on a box?"
+    },
+    {
+     "see": "the lines bend the wrong way, like a bowl",
+     "means": "the direction is hard to see",
+     "next": "draw one line on a paper roll and look at it from the side"
+    },
+    {
+     "see": "fills the whole thing",
+     "means": "forgets the light",
+     "next": "mark the white place in pencil first"
+    },
+    {
+     "see": "prefers the straight lines",
+     "means": "they look bold and clear",
+     "next": "say: many artists do; what do they do well?"
+    }
+   ],
+   "safety": "a flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles | egg: not for eating later if it lay about; wash hands after | marker caps: choking risk for a child under 3 or one who mouths things | pencils and pens: point down when walking about | an everyday pen for writing, such as a ballpoint, is fine; felt-tips and other art things, up to and including sixth grade: only with the AP seal, no warning on the label and the words \"conforms to ASTM D4236\""
+  },
+  {
+   "id": "pens-from-the-kitchen",
+   "can": "tools",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pen": "a cotton swab",
+      "who": "your child may dip it alone, with you in the room",
+      "hint": "soft, wide lines and good dots"
+     },
+     {
+      "pen": "a dry twig from a tree that you know is safe, its end rubbed blunt on a stone by you",
+      "who": "your child may dip it alone, with you in the room",
+      "hint": "scratchy; dark at first, then broken"
+     },
+     {
+      "pen": "a paper straw, cut slantwise by you",
+      "who": "your child may dip it alone, with you in the room",
+      "hint": "thick with the flat side, thin with the edge"
+     },
+     {
+      "pen": "a metal nib in a holder",
+      "who": "only with you beside your child: you put the nib in and take it out",
+      "hint": "pull it, do not push it: pushed, it catches in the paper and spits; a little pressure makes the line thicker"
+     }
+    ]
+   },
+   "materials": "{pen} | ink for children, or watercolor paint mixed strong and dark | a low, wide jar in the middle of a tray, with only a spoonful in it | thick, smooth paper, newspaper, a damp cloth, old clothes",
+   "setup": "{who} | you pour the ink and close the bottle at once",
+   "ask": "dip only the tip, touch it to the rim of the jar, then draw | try: a long line until it runs dry; thick and thin; ten dots; a wavy line | for you: {hint} | ask: how many lines does one dip give? where is the line darkest? | then a small picture that suits this pen: what is it good at? | at the end rinse and dry the pen",
+   "watch": [
+    {
+     "see": "uses what the pen does by itself",
+     "means": "listens to the tool",
+     "next": "ask: what could no other pen do like this?"
+    },
+    {
+     "see": "a big blot",
+     "means": "too much ink",
+     "next": "touch the rim; then turn the blot into something"
+    },
+    {
+     "see": "the tip catches and spits",
+     "means": "pushed or too steep",
+     "next": "turn the paper and pull the line toward you"
+    },
+    {
+     "see": "the ink smears",
+     "means": "still wet",
+     "next": "lay a clean sheet under the hand; begin on the far side"
+    }
+   ],
+   "safety": "ink with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; water-based, no permanent marker; not for eating; old clothes, newspaper under it | ink in an eye: do not rub, tell a grown-up at once, rinse at once with lukewarm running water for at least 20 minutes; the grown-up calls Poison Help 1-800-222-1222 | pen never into or onto skin | wash hands after | metal nib: sharp; only with a grown-up beside your child, who puts it in and takes it out; point away from faces, nobody bends low over the pen, never carry it about, never shake it; a stab with a pen: tell a grown-up, wash it with soap, soak it in warm soapy water for 15 minutes; a doctor if a bit may still be inside or the tetanus shots are not up to date | nothing in the mouth: no blowing through the straw, no licking of the tip; food and drinks off the table | pour the rest away and wash the jar right after | twigs and swabs: point down, no running"
+  },
+  {
+   "id": "the-line-that-went-wrong",
+   "can": "slip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "slip": "a long, crooked line right across",
+      "idea": "the edge of a hill, a crack in the ice, the back of a dragon"
+     },
+     {
+      "slip": "a fat blot in a corner",
+      "idea": "a beetle, a hole, a hat seen from above"
+     },
+     {
+      "slip": "three lines that miss each other",
+      "idea": "a gate that hangs open, a nest, a beak"
+     }
+    ]
+   },
+   "materials": "two pens, water-based | paper; no eraser",
+   "setup": "you make {slip}, without a word, on a clean sheet",
+   "ask": "say: oh dear. what could that become? | your child draws on until nobody can tell that it was a slip | a few ideas if needed: {idea} | then your child makes a slip for you | at last each of you draws something real, such as a chair, with a pen and no pencil first; every wrong line has to be used | ask: did you draw slower than with a pencil? what did you think of before each line?",
+   "watch": [
+    {
+     "see": "turns the paper round to find something",
+     "means": "free and clever",
+     "next": "ask: what else could it have been?"
+    },
+    {
+     "see": "wants a new sheet at once",
+     "means": "used to clean pages",
+     "next": "you go first with an awful blot"
+    },
+    {
+     "see": "covers it with black",
+     "means": "one way out",
+     "next": "ask: and now, what is the black?"
+    },
+    {
+     "see": "slows down before each line",
+     "means": "plans",
+     "next": "say: that is what ink teaches"
+    }
+   ],
+   "safety": "water-based pens, no permanent marker; not on skin, not on the table | marker caps: choking risk for a child under 3 or one who mouths things | pencils and pens: point down when walking about | an everyday pen for writing, such as a ballpoint, is fine; felt-tips and other art things, up to and including sixth grade: only with the AP seal, no warning on the label and the words \"conforms to ASTM D4236\""
+  }
+ ],
+ "left_out": {
+  "a strip of five measured grays": "value-and-tone",
+  "edges without shading": "contour-drawing",
+  "permanent markers and spray": "strong smell, not for children; see practice/SAFETY-FACTS.md"
+ },
+ "sources": [
+  "https://human.libretexts.org/Courses/Palo_Verde_College/Beginning_Drawing/05:_Mark_Making/5.01:_Techniques_in_Mark_Making",
+  "https://poison.org/articles/pens-and-ink",
+  "https://www.cpsc.gov/s3fs-public/5015.pdf (opened for practice/SAFETY-FACTS.md, not again here)"
+ ]
+}

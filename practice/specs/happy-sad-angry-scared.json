@@ -1,0 +1,95 @@
+{
+ "topic": "happy-sad-angry-scared",
+ "understand": {
+  "four": "happy, sad, angry and scared are four common feelings | everyone has them, grown-ups too",
+  "signal": "a feeling can tell something about what is happening | good thing, loss, something unfair or in the way, possible danger",
+  "no-bad": "no feeling is bad to have | what a person does with it can hurt or help",
+  "mix": "two feelings can come together | two people can feel differently about one thing"
+ },
+ "can": {
+  "name": {"claim":"produce","does":"gives a fitting feeling word for a story event"},
+  "cause": {"claim":"transfer","does":"makes up an event that could lead to a given feeling"},
+  "differ": {"claim":"explain","does":"says two characters can feel differently about the same event, uses a clue"},
+  "act": {"claim":"explain","does":"keeps the feeling, changes the hurtful act"},
+  "share": {"claim":"produce","does":"talks about own feelings if child wants to"}
+ },
+ "errors": {},
+ "tasks": [
+  {"id":"what-might-mo-feel","can":"name","mode":"DO","judge":"adult","medium":"adult","level":1,"about":"story","gen":"adultCard",
+   "params": {"slots": {}, "rows": [
+     {"event": "Mo's friend knocks on the door and has come to play", "fits": "happy, excited, or shy", "closer": "happy or excited"},
+     {"event": "someone kicks over Mo's tower and laughs", "fits": "angry, sad, or both", "closer": "angry or sad"},
+     {"event": "Mo hears a very loud bang in the night", "fits": "scared or surprised", "closer": "scared or surprised"},
+     {"event": "Mo's best-loved toy is lost and cannot be found", "fits": "sad, worried or angry", "closer": "sad or worried"}]},
+   "materials": "two fingers with faces drawn on them, or a soft toy",
+   "setup": "this is Mo | act out: {event} | keep your own face plain",
+   "ask": "ask: how might Mo feel? | then: could Mo feel something else too? | words that fit: {fits} | others can fit with a reason",
+   "watch": [
+    {"see": "gives a word that fits", "means": "links what happened to a feeling", "next": "ask what in the story made child think so"},
+    {"see": "says good or bad", "means": "a fair start | many feelings begin as just good or bad", "next": "offer one closer word, such as {closer}; use it again today"},
+    {"see": "uses the same word for every story", "means": "may have one word for many feelings", "next": "act two very different stories one after the other"},
+    {"see": "says how child would feel", "means": "thinking from own side", "next": "say: you would feel that; what about Mo?"},
+    {"see": "says nothing", "means": "may be shy, or may want to see it again", "next": "act it again; let child move Mo"},
+    {"see": "gives a word that does not seem to fit", "means": "may have a reason you have not heard", "next": "ask: what makes Mo feel that?"}],
+   "safety": ""},
+  {"id":"feeling-first","can":"cause","mode":"DO","judge":"adult","medium":"adult","level":2,"about":"story","gen":"adultCard",
+   "params": {"slots":{"feeling":["happy","sad","angry","scared"],"where":["at the playground","at home in the morning","in the rain"]}},
+   "materials": "a spoon, a stick or a toy as Pip",
+   "setup": "say: Pip is {where}, and Pip feels {feeling}",
+   "ask": "ask: what might have happened to Pip? show me | child may move Pip or tell",
+   "watch": [
+    {"see":"makes up something that could lead to {feeling}","means":"links a feeling to a cause","next":"ask: what could Pip do next?"},
+    {"see":"makes up something that seems not to fit","means":"there may be a reason you have not heard","next":"ask: how did that make Pip feel {feeling}?"},
+    {"see":"acts the feeling, gives no cause","means":"knows how {feeling} can look or sound","next":"ask: and what happened just before?"},
+    {"see":"has no idea","means":"starting from nothing is hard","next":"offer a beginning: Pip was holding something, and then ..."}],
+   "safety": ""},
+  {"id":"two-friends","can":"differ","mode":"DO","judge":"adult","medium":"adult","level":2,"about":"story","gen":"adultCard",
+   "params": {"slots": {}, "rows": [
+     {"event": "a friend comes by with a calm dog on a leash, and the friend says petting is ok", "one": "laughs and pets it gently", "two": "steps behind a grown-up"},
+     {"event": "the lights go out at home", "one": "giggles and makes shadow shapes", "two": "calls out and holds on to someone"},
+     {"event": "it is time to go home from the park", "one": "waves and skips to the gate", "two": "sits down and shouts no"},
+     {"event": "a new baby comes to stay", "one": "sings to the baby", "two": "sits alone and is very quiet"}], "swap": ["one", "two"]},
+   "materials": "two toys, or two socks on your hands",
+   "setup": "these are Mo and Lulu | act out: {event} | Mo {one} | Lulu {two}",
+   "ask": "ask: how might Mo feel? how might Lulu feel? what tells you? | no single right answer; a clue from the story is what counts",
+   "watch": [
+    {"see":"gives each a feeling and points to what they did","means":"uses clues, accepts that two can differ","next":"ask: how could we find out for sure? | answer: ask them"},
+    {"see":"gives both the same feeling","means":"may be thinking of own feeling about it","next":"act out only what Lulu did; ask again"},
+    {"see":"says one of them is wrong or silly","means":"may expect everyone to feel the same","next":"say: both are fine; same thing, different feelings"},
+    {"see":"mixes up who did what","means":"a lot to hold in mind","next":"let child hold one toy and act that one"}],
+   "safety": "dog story: say that we ask the owner and our own grown-up before touching any dog"},
+  {"id":"keep-the-feeling","can":"act","mode":"DO","judge":"adult","medium":"adult","level":3,"about":"story","gen":"adultCard",
+   "params": {"slots": {}, "rows": [
+     {"feel": "angry", "act": "throws a cup", "harm": "the cup could break or hit someone"},
+     {"feel": "scared", "act": "pushes a friend out of the way", "harm": "pushing can hurt a friend"},
+     {"feel": "happy", "act": "jumps onto a sleeping cat", "harm": "the cat got a fright and could be hurt"},
+     {"feel": "sad", "act": "shouts go away at a friend who wants to help", "harm": "shouting go away can hurt a friend's feelings"}]},
+   "materials": "a toy as Pip | other toys for the story",
+   "setup": "act out gently: Pip feels {feel}, and {act}",
+   "ask": "say: feeling {feel} is ok | ask: what could Pip do instead when Pip feels {feel}? show me",
+   "watch": [
+    {"see": "shows another thing Pip could do", "means": "keeps the feeling, changes the act", "next": "act it out with the new ending"},
+    {"see": "says Pip must not be {feel}", "means": "may think some feelings are not allowed", "next": "say: Pip can be {feel}; it is what Pip does that has to change"},
+    {"see": "says Pip is bad", "means": "may mix up the act and the person", "next": "say: {harm}; Pip is not bad, and can try another way"},
+    {"see": "copies what Pip did", "means": "trying it out in play", "next": "use the toys; show a safe way and invite child to join"}],
+   "safety": "throw nothing real that can break or hurt: a paper cup, or only pretend"},
+  {"id":"any-word","can":"share","mode":"DO","judge":"nobody","medium":"adult","level":1,"about":"child","gen":"adultCard",
+   "params": {"slots":{"time":["at bedtime","over a meal","on the way home"]}},
+   "materials": "none | a calm moment",
+   "setup": "close together {time}",
+   "ask": "adult says one small true feeling from today and why | then: how about you? | any word, two words or none",
+   "watch": [
+    {"see": "names a feeling", "means": "wants to share it", "next": "say it back; do not correct it"},
+    {"see": "names two feelings that seem opposite", "means": "feelings can mix", "next": "say: both at once, that happens"},
+    {"see": "says nothing or talks of something else", "means": "fine", "next": "share yours again another day"},
+    {"see": "feelings seem to get in the way of play, sleep or eating most days", "means": "worth a word with someone who knows children's health", "next": "talk to child's doctor"},
+    {"see": "says something that worries you", "means": "needs a calm listener", "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"}],
+   "safety": "a talk, not a test | no score | stop when child wants"}
+ ],
+ "left_out": {
+  "any screen task": "marking a feeling right or wrong can teach hiding it",
+  "match the feeling to a face card": "one face does not mean one feeling; people show feelings in different ways",
+  "where feelings sit in the body": "body-signals-for-emotions covers it",
+  "more on each feeling": "feeling-happy, feeling-sad, feeling-angry and feeling-scared each go deeper"
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "title": "Measuring and cutting",
+ "intro": "Your child is learning to measure from the zero mark, check before cutting and leave room for trimming.",
+ "errors": {
+  "reads-only-the-end": {
+   "means": "Your child may not be looking at where it starts.",
+   "next": "Count the steps from start to end with a finger."
+  },
+  "counts-the-marks": {
+   "means": "Your child may be counting the lines and not the spaces.",
+   "next": "Put a finger in each space."
+  },
+  "one-off": {
+   "means": "This may be a slip.",
+   "next": "Count once more from the start."
+  },
+  "starts-at-the-edge": {
+   "means": "Overlooking the blank bit before zero is very common.",
+   "next": "Find the 0 on three rulers in the house."
+  },
+  "forgets-it-adds-up": {
+   "means": "Each small mistake may look too small to matter.",
+   "next": "Lay four strips, each a little too long, end to end."
+  },
+  "thinks-it-can-be-undone": {
+   "means": "Your child may hope to save the work.",
+   "next": "Ask, \"Where should the missing bit come from?\""
+  },
+  "cuts-by-eye": {
+   "means": "Your child may be in a hurry.",
+   "next": "Compare one strip cut by eye with one cut on a line."
+  },
+  "takes-a-grown-ups-tool": {
+   "means": "Your child may want to do it all alone.",
+   "next": "Say, \"You measure and mark. A grown-up cuts.\""
+  }
+ },
+ "tasks": {
+  "longer-than-it-looks": {
+   "title": "Longer than it looks",
+   "about": "This checks whether your child can read a length that does not start at 0."
+  },
+  "before-the-cut": {
+   "title": "Before the cut",
+   "about": "This checks whether your child sees what a mistake in measuring does to the piece."
+  },
+  "fill-the-gap": {
+   "title": "Fill the gap",
+   "materials": "An open cardboard box, such as a shoe box, thin cardboard, a ruler, a sharp pencil and scissors.",
+   "setup": "The job is a wall across the inside of the box that stands by itself and does not bulge.",
+   "say": "Your child takes the length {way}. Say, \"Look a second time before you cut.\" Draw the line with two marks and a ruler, then cut. Try it in the box: does it fall over, fit or bulge? Trim if needed. Too short means a new piece. For you: {think}. Ask, \"Is the box as wide at the bottom as at the top?\" Make a second wall another way and compare.",
+   "watch": [
+    {
+     "see": "Cuts a hair too long and trims.",
+     "means": "Your child may know which mistake can be mended.",
+     "next": "Ask, \"How much did you leave on purpose?\""
+    },
+    {
+     "see": "Cuts it too short.",
+     "means": "This is the commonest way to learn it.",
+     "next": "Ask, \"Where did it get lost: reading, marking or cutting?\""
+    },
+    {
+     "see": "Starts at the edge of the ruler.",
+     "means": "Your child may be overlooking the zero.",
+     "next": "Ask, \"Show me the 0.\""
+    },
+    {
+     "see": "The cut wanders off the line.",
+     "means": "The scissors or the paper turned.",
+     "next": "Make long strokes, and let the other hand steer the paper."
+    }
+   ],
+   "safety": "Scissors with round tips: sitting down, blades closed in the palm when carried, a grown-up in the room. Thick box cardboard: a grown-up cuts it. Pencils and pens: point down when walking about."
+  },
+  "only-what-the-list-says": {
+   "title": "Only what the list says",
+   "materials": "Stiff paper, a ruler, scissors, paper and a pencil.",
+   "setup": "Your child plans {thing} and writes a cutting list. A sketch with numbers is allowed.",
+   "say": "Cut exactly what the list says and nothing else, and ask nothing. If a number has no unit, choose the odd one, inches or centimeters. Lay the pieces beside the plan. For you, a list needs this: {check}. Your child mends the list, and you cut again. Then change places.",
+   "watch": [
+    {
+     "see": "Gives numbers, units and which side is which.",
+     "means": "Your child may be able to hand over a plan.",
+     "next": "Ask, \"What would a machine still ask?\""
+    },
+    {
+     "see": "Forgets the unit.",
+     "means": "This is very common, for grown-ups too.",
+     "next": "Cut it in the other unit and laugh together."
+    },
+    {
+     "see": "Tells you by mouth what is missing.",
+     "means": "Your child knows it.",
+     "next": "Say, \"Write it down. I cannot hear today.\""
+    },
+    {
+     "see": "Gets cross at your cuts.",
+     "means": "It feels like a trick.",
+     "next": "Change places at once."
+    }
+   ],
+   "safety": "Scissors with round tips: sitting down, blades closed in the palm when carried, a grown-up in the room. Pencils and pens: point down when walking about. Small pieces: choking risk for a child under 3 or one who mouths things."
+  },
+  "which-side-of-the-line": {
+   "title": "Which side of the line",
+   "materials": "A thin strip of soft wood, as long as an arm, with no paint and no nails in it. A small hand saw with fine teeth, two clamps, a sturdy bench, a sharp pencil and a ruler. Safety glasses for both of you, and a dust mask if anybody coughs easily.",
+   "setup": "You pick the wood. Your child marks a line all the way across, 4 inches from the end. The short piece is the one you want, so a cross for waste goes on the long side. You clamp the strip so that it cannot move, with the line past the edge of the bench, and start the cut.",
+   "say": "\"Both hands on the saw, or the other one behind your back, well away from the line.\" Your child saws {side}, with long, slow strokes and no pushing down. You hold the end that will drop, away from the blade, and finish the last bit. Is it 4 inches? Then mark, clamp and start a second piece in the same way. Your child saws this one {other}. Ask, \"Where did the missing bit go?\" The saw turns a strip as wide as its teeth to dust.",
+   "watch": [
+    {
+     "see": "One piece is a hair shorter, and your child says why.",
+     "means": "Your child may see that the cut has a width.",
+     "next": "Ask, \"How long must a board be for five pieces of 4 inches?\" A bit more than 20."
+    },
+    {
+     "see": "No difference shows.",
+     "means": "A fine saw eats very little.",
+     "next": "Saw a groove halfway in and lay the ruler across it."
+    },
+    {
+     "see": "The saw jams or jumps.",
+     "means": "Your child is pushing down, or the saw is crooked.",
+     "next": "Stop. Use lighter, longer strokes."
+    },
+    {
+     "see": "A hand comes near the blade.",
+     "means": "Your child may want to steady the wood.",
+     "next": "Stop at once. That is the job of the clamps."
+    }
+   ],
+   "safety": "A hand saw is only for use with a grown-up within arm’s reach, one saw and one child at a time. Safety glasses for everybody near, also for the one who watches. You pick the wood, clamp it and start each cut; it is never held by hand or knee; the other hand stays well away from the line. Hair and sleeves back, closed shoes, floor clear. A small end that drops: nobody’s feet under it. Old, painted or treated wood: never. Wipe the dust up with a damp cloth, do not blow. Tired arms: stop. The saw goes back to the grown-up right after. A cut: press a clean cloth on it; heavy bleeding: keep pressing, 911 or your emergency number at once. Power saw, utility knife and loose blades: a grown-up only."
+  }
+ },
+ "lines": {
+  "cut.short": "What can you do? Tap one. Then tap the check mark.",
+  "cut.short.why": "Cutting only takes away. A piece that is too long can be trimmed, a short one cannot grow.",
+  "cut.edge": "How long is your piece? Tap one. Then tap the check mark.",
+  "cut.edge.why": "The blank bit is part of the piece too. So the piece is 6 inches and the blank bit.",
+  "cut.read": "How long is the crayon? Tap one. Then tap the check mark.",
+  "cut.read.why": "The crayon also covers the blank bit before 0. The ruler did not count it.",
+  "cut.dust": "What happens? Tap one. Then tap the check mark.",
+  "cut.dust.why": "Three cuts eat three thin strips. That wood must come from somewhere, so there are not 20 inches left for the pieces.",
+  "cut.four": "How much too long is the row? Tap one. Then tap the check mark.",
+  "cut.four.why": "Four quarters make one whole inch. Small mistakes add up.",
+  "cut.copies": "How do you mark the other nine? Tap one. Then tap the check mark.",
+  "cut.copies.why": "Every copy is a hair off. Copies of copies drift away. Copies of the first one do not.",
+  "cut.differ": "What now? Tap one. Then tap the check mark.",
+  "cut.differ.why": "One of the two is wrong, and you do not know which. Another look is cheap, a new board is not.",
+  "cut.line": "How do you get a straight line? Tap one. Then tap the check mark.",
+  "cut.line.why": "One mark tells where, two marks tell which way. Lay the ruler along both.",
+  "cut.circle": "What moves? Tap one. Then tap the check mark.",
+  "cut.circle.why": "The scissors keep pointing away from you. The other hand feeds the paper in and stays behind the blades.",
+  "cut.knife": "What do you do? Tap one. Then tap the check mark.",
+  "cut.knife.why": "A utility knife is for a grown-up only. Measuring and marking is the part that needs a good eye, and that part is yours."
+ }
+}

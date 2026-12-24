@@ -1,0 +1,182 @@
+{
+ "title": "Skin is an organ",
+ "intro": "Your child is learning that skin is an organ: several kinds of tissue that work together. It keeps water in and germs out, feels, helps to cool and warm, and mends itself.",
+ "errors": {
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Think of three floors together: a thin roof, a busy middle floor and a soft cellar."
+  },
+  "outer-does-everything": {
+   "means": "Your child may think of skin as the part one can see.",
+   "next": "Say, \"The busy parts lie below, in the middle layer. Sweat only comes out at the top.\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two neighbors.",
+   "next": "Say the two jobs side by side and ask which one it is."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet.",
+   "next": "Look at a drawing of skin cut through, and find it there."
+  }
+ },
+ "tasks": {
+  "which-layer": {
+   "title": "Which layer",
+   "about": "Your child says in which layer of skin something lies."
+  },
+  "part-of-skin": {
+   "title": "Parts of skin",
+   "about": "Your child links a part of skin to its job."
+  },
+  "organ-or-not": {
+   "title": "Organ or not",
+   "materials": "Nothing needed.",
+   "setup": "Say the rule together: an organ is a part of the body, made of several kinds of tissue, that work together on a job.",
+   "say": "\"Is this an organ: {thing}? Go through the rule bit by bit. What is your reason?\" One answer: {answer}. Being inside the body does not matter, since the rule does not say so.",
+   "watch": [
+    {
+     "see": "Uses each bit of the rule.",
+     "means": "Your child may understand the word, not only know a list.",
+     "next": "Ask your child to find a hard case for you."
+    },
+    {
+     "see": "Says organs are inside.",
+     "means": "The ones we hear about mostly are.",
+     "next": "Read the rule again and ask, \"Does it say where?\""
+    },
+    {
+     "see": "Decides by size.",
+     "means": "Big things seem important.",
+     "next": "Ask, \"Is a leg an organ?\" No, it is a part with many organs and tissues, such as skin, muscles and bones."
+    },
+    {
+     "see": "Asks what tissue is.",
+     "means": "The word is new.",
+     "next": "Say, \"A kind of building stuff made of cells, such as muscle, fat or nerve.\""
+    }
+   ],
+   "values": {
+    "yes: it has a covering, stretchy tissue, nerves and tiny muscles, and they guard, feel and cool": "yes, because its covering, stretchy tissue, nerves and tiny muscles guard, feel and cool",
+    "yes: lining, muscle, nerves and glands work together to break food down": "yes, because lining, muscle, nerves and glands work together to break food down",
+    "no: it keeps water out as skin does, but it is not a living part of a body": "no, it keeps water out as skin does, but it is not a living part of a body",
+    "yes: muscle, valves and nerves work together to pump blood": "yes, because muscle, valves and nerves work together to pump blood",
+    "no: it was part of an organ, but it is only a bit of one kind of tissue and does no work any more": "no, it was part of an organ, but it is a bit of one kind of tissue and does no work any more"
+   }
+  },
+  "damp-hand-dry-hand": {
+   "title": "Damp hand, dry hand",
+   "materials": "A damp cloth with room-warm water, and {fan}.",
+   "setup": "Make the back of one hand damp and keep the other dry. Hold both side by side. {air}, the same for both.",
+   "say": "\"Which will feel colder?\" After, \"Which one did, and where did the water go? When does your body do this by itself? What if the air is so damp that sweat cannot dry?\" The damp one, as water takes heat along when it dries. Sweat does this, and works less well on a sticky day.",
+   "watch": [
+    {
+     "see": "Says the water takes heat away as it dries.",
+     "means": "Your child may see how sweat cools.",
+     "next": "Ask, \"Why do we feel cold when we come out of a pool?\""
+    },
+    {
+     "see": "Says the water was cold.",
+     "means": "A fair doubt.",
+     "next": "Use water that has stood in the room, or is slightly warm, and try again."
+    },
+    {
+     "see": "Feels no difference.",
+     "means": "Too little air, or the hand was too wet.",
+     "next": "Make it only damp, not dripping, and use more air."
+    },
+    {
+     "see": "Says sweat is dirty or bad.",
+     "means": "Your child has heard that.",
+     "next": "Say, \"Sweat is the body cooling itself. Everyone does it.\""
+    }
+   ],
+   "safety": "Use room-warm water and no ice. Only an adult runs an electric fan; keep fingers, hair and the wet cloth away from it. Wipe up drops.",
+   "values": {
+    "nothing else": "nothing else",
+    "an electric fan on low, which only you switch and move": "an electric fan on low, which only you switch and move",
+    "someone fans both hands with the card": "Someone fans both hands with the card",
+    "hold both hands an arm's length from the fan": "Hold both hands an arm's length from the fan",
+    "blow softly over both, a few breaths; stop if dizzy": "Your child blows softly over both for a few breaths, stopping if dizzy"
+   }
+  },
+  "two-places-on-me": {
+   "title": "Two places on me",
+   "materials": "Paper and pencil, a magnifying glass if you have one, and good light indoors.",
+   "setup": "Your child looks closely at their own skin in two places: {a} and {b}. They draw a small square of each, big on the paper.",
+   "say": "\"What is different: lines, hairs, thickness, feel? Why might it be good that they differ?\" One answer: {why}.",
+   "watch": [
+    {
+     "see": "Links a difference with a job.",
+     "means": "Your child may see that skin is built for its place.",
+     "next": "Ask, \"What would go wrong if you swapped them?\""
+    },
+    {
+     "see": "Draws well but gives no reason.",
+     "means": "Looking comes first.",
+     "next": "Ask, \"What does this place do all day?\""
+    },
+    {
+     "see": "Finds a spot, scar or freckle.",
+     "means": "Skin tells a story.",
+     "next": "Say, \"Marks are ordinary. If one is new, sore or changing, show a grown-up, who can ask a doctor.\""
+    },
+    {
+     "see": "Wants to look at someone else.",
+     "means": "Your child is curious.",
+     "next": "Keep to your child's own skin. That is enough to look at."
+    }
+   ],
+   "safety": "Own skin only, and only hands, arms, feet or knees. Keep the magnifying glass out of the sun, also when put away: it can burn skin and start a fire, and can hurt eyes. Never look at the sun, with or without it. No remarks about anybody's skin.",
+   "values": {
+    "ridges on the fingertip help with touch and grip, and no hairs grow there; the back is thin and folds when you make a fist": "fingertip ridges help with touch and grip and grow no hairs, while the back of the hand is thin and folds in a fist",
+    "the sole is thick, since it is walked on; the arm is thin and bends easily": "the sole is thick because it is walked on, while the arm is thin and bends easily",
+    "the knee has loose folds, so that it can bend; the palm has lines where it folds, and no hairs": "the knee has loose folds so it can bend, while the palm has lines where it folds and no hairs"
+   }
+  },
+  "sun-advice": {
+   "title": "Sun advice",
+   "materials": "Nothing needed.",
+   "setup": "Say, \"Before a day outside, someone says: {claim}.\"",
+   "say": "\"What would you answer? What would you take along?\" One answer: {answer}. Pack for it: a hat, light clothes that cover, sunscreen put on with an adult and a plan for shade.",
+   "watch": [
+    {
+     "see": "Gives a reason and a plan.",
+     "means": "Your child may be able to use it on a real day.",
+     "next": "Let your child pack the bag."
+    },
+    {
+     "see": "Agrees with the speaker.",
+     "means": "Many people say so.",
+     "next": "Say, \"{hint}\""
+    },
+    {
+     "see": "Says only sunscreen.",
+     "means": "It is one good help of several.",
+     "next": "Ask, \"What if it rubs off or you forget a place?\""
+    },
+    {
+     "see": "Says the sun is bad.",
+     "means": "Partly.",
+     "next": "Say, \"Being outdoors is good. We keep the strongest rays off.\""
+    }
+   ],
+   "safety": "Never look at the sun. An adult helps with sunscreen, and keeps it out of eyes. For babies under 6 months, use shade and clothes.",
+   "values": {
+    "a tan is the skin's answer to being hurt": "A tan is the skin's answer to being hurt.",
+    "the rays come through clouds, also on a cool day": "The rays come through clouds, also on a cool day.",
+    "every skin color can be hurt by the sun": "Every skin color can be hurt by the sun.",
+    "a tan means the skin has already been hurt by the rays; it guards only a little": "a tan means the rays have already hurt the skin, and it guards only a little",
+    "many of the rays come through clouds; still cover up": "many of the rays come through clouds, so still cover up",
+    "darker skin has more melanin, which guards more, but it can burn and be harmed too": "darker skin has more melanin, which guards more, but it can burn and be harmed too"
+   }
+  }
+ },
+ "lines": {
+  "which-layer": "Which layer of skin fits this? Tap one. Then tap the check mark.",
+  "which-layer.top": "This belongs to the outer layer, the thin part you see and touch.",
+  "which-layer.mid": "This belongs to the middle layer, the thick and busy one.",
+  "which-layer.deep": "This belongs to the deepest layer, soft and made mostly of fat.",
+  "skin-part": "Which part of skin does this? Tap one. Then tap the check mark.",
+  "skin-part.why": "Skin has many parts that work together. That makes it an organ."
+ }
+}

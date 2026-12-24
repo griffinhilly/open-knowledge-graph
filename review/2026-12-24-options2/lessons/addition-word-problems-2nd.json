@@ -1,0 +1,11 @@
+{
+ "id": "addition-word-problems-2nd",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"45 — add because 'more' signals addition\"",
+   "new": "    - \"45 — add, because the word 'more' always means addition\"",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

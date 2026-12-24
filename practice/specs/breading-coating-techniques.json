@@ -1,0 +1,479 @@
+{
+ "topic": "breading-coating-techniques",
+ "understand": {
+  "layers": "each layer has a job: flour dries, egg glues, crumbs crunch",
+  "glue": "the egg, or another wet glue, matters most; flour helps it lie evenly, and some good recipes leave the flour out",
+  "thin": "thin and even beats thick",
+  "raw": "whatever touched raw meat, raw egg or raw flour is not clean",
+  "done": "a brown crust says nothing about the middle"
+ },
+ "can": {
+  "why": {
+   "claim": "recognize",
+   "does": "finds the cause of a coating that failed"
+  },
+  "order": {
+   "claim": "recognize",
+   "does": "puts the steps in order"
+  },
+  "coat": {
+   "claim": "produce",
+   "does": "coats a piece evenly with one wet and one dry hand"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "changes one layer and explains the difference"
+  },
+  "clean": {
+   "claim": "transfer",
+   "does": "finds everything the raw egg touched"
+  },
+  "done": {
+   "claim": "produce",
+   "does": "reads a thermometer to decide when food is done"
+  }
+ },
+ "errors": {
+  "picks-by-look": {
+   "looks": "blames something that did not cause it",
+   "suggests": "may not yet link each layer with its job, or may be guessing",
+   "next": "coat one real slice and say aloud what each bowl does"
+  },
+  "trusts-the-crust": {
+   "looks": "takes color or juice as the sign that it is cooked",
+   "suggests": "has probably heard this often",
+   "next": "say: color tells about the outside, a thermometer about the inside"
+  },
+  "keeps-what-touched-raw": {
+   "looks": "keeps or tastes something that touched raw food",
+   "suggests": "may think wiping, cold or a small taste makes it safe",
+   "next": "trace together what the raw egg or meat touched"
+  },
+  "mixes-up-the-heat": {
+   "looks": "mixes up too hot and too cool",
+   "suggests": "may not yet link the look of the crust with the heat",
+   "next": "ask: which burns first, the outside or the middle?"
+  },
+  "more-is-better": {
+   "looks": "thinks a thicker coat is always better",
+   "suggests": "may expect more crumbs to mean more crunch",
+   "next": "bake one thin and one thick piece and cut both open"
+  },
+  "misses-hidden-egg": {
+   "looks": "picks something that has egg in it",
+   "suggests": "may not know that whites and mayonnaise count",
+   "next": "read the list on a jar together"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in the opposite order",
+   "suggests": "may have tapped from the last to the first, or may be guessing",
+   "next": "ask: what must be there before anything else can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "has two of the three steps the wrong way round",
+   "suggests": "may know the steps but not what each one needs, or may be guessing",
+   "next": "do it with real things once and say each step aloud"
+  }
+ },
+ "lines": {
+  "coat.patches": "what went wrong?",
+  "coat.patches.why": "wet egg is the glue between the food and the crumbs",
+  "coat.lumps": "what helps next time?",
+  "coat.lumps.why": "the wet hand does only the egg, so the flour and the crumbs stay dry",
+  "coat.done": "what shows that the chicken is done?",
+  "coat.done.why": "the crust browns long before the middle is safe | only a food thermometer in the thickest part can tell",
+  "coat.leftover": "what now?",
+  "coat.leftover.why": "the flour may now hold germs from the chicken, and sifting or cold does not kill them",
+  "coat.greasy": "what went wrong?",
+  "coat.greasy.why": "in cool oil the crust sets slowly and soaks up fat",
+  "coat.dark": "what went wrong?",
+  "coat.dark.why": "the outside burned before the heat reached the middle",
+  "coat.thick": "what is likely to happen?",
+  "coat.thick.why": "a very thick coat stays doughy inside and breaks away from the food",
+  "coat.plate": "where does it go?",
+  "coat.plate.why": "germs from the raw chicken are still on the first plate",
+  "coat.allergy": "which glue can the cook use?",
+  "coat.allergy.why": "the white is egg too, and mayonnaise is usually made with egg | always read the label and ask the guest",
+  "coat.taste": "how does the cook check the salt?",
+  "coat.taste.why": "raw flour and raw egg can both make you ill, also in small tastes",
+  "three-bowls": "what is the order for coating a slice of zucchini?",
+  "three-bowls.why": "flour dries the outside, egg sticks to it, crumbs stick to the egg, and heat sets it all",
+  "raw-chicken": "what is the order for breaded chicken?",
+  "raw-chicken.why": "the chicken stays cold until it is coated, and the thermometer has the last word before it is served"
+ },
+ "tasks": [
+  {
+   "id": "what-went-wrong",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "coat",
+    "items": [
+     {
+      "id": "patches",
+      "show": "The crumbs fall off in big patches. The cook used no egg.",
+      "a": "There was nothing to glue them on",
+      "no": {
+       "The oven was much too clean": "picks-by-look",
+       "The crumbs were a little too large": "picks-by-look"
+      }
+     },
+     {
+      "id": "lumps",
+      "show": "One hand did every step. Now the crumb bowl is full of wet lumps.",
+      "a": "One hand wet, one hand dry",
+      "no": {
+       "A bigger bowl of crumbs": "picks-by-look",
+       "More egg on each of the pieces": "picks-by-look"
+      }
+     },
+     {
+      "id": "done",
+      "show": "The crust on the chicken is golden brown.",
+      "a": "165°F (74°C) in the thickest part",
+      "no": {
+       "A deep brown crust": "trusts-the-crust",
+       "Clear juice that runs out": "trusts-the-crust"
+      }
+     },
+     {
+      "id": "leftover",
+      "show": "Raw chicken went through the flour bowl. Half of the flour is left.",
+      "a": "Throw it away",
+      "no": {
+       "Sift it and put it back in the bag": "keeps-what-touched-raw",
+       "Keep it in the refrigerator for next time": "keeps-what-touched-raw"
+      }
+     },
+     {
+      "id": "greasy",
+      "show": "The crust is pale, heavy and greasy. The oil was barely warm.",
+      "a": "The oil was too cool",
+      "no": {
+       "The crumbs were old": "mixes-up-the-heat",
+       "There was not enough salt in the crumbs": "picks-by-look"
+      }
+     },
+     {
+      "id": "dark",
+      "show": "The crust is almost black. The middle is still raw.",
+      "a": "The heat was too high",
+      "no": {
+       "The heat was too low": "mixes-up-the-heat",
+       "The coating was too thin to brown": "picks-by-look"
+      }
+     },
+     {
+      "id": "thick",
+      "show": "A cook coats one piece three times. The crust is as thick as a thumb.",
+      "a": "The crust breaks away and stays doughy",
+      "no": {
+       "It gets crisper with every coat": "more-is-better",
+       "Nothing, it never matters": "more-is-better"
+      }
+     },
+     {
+      "id": "plate",
+      "show": "Raw coated chicken lay on a plate. Now the chicken is cooked.",
+      "a": "On a clean plate",
+      "no": {
+       "On the same plate, wiped with a paper towel": "keeps-what-touched-raw",
+       "Back on the first one, the hot food cleans it": "keeps-what-touched-raw"
+      }
+     },
+     {
+      "id": "allergy",
+      "show": "A guest must not eat egg.",
+      "a": "Flour mixed with water",
+      "no": {
+       "Only the egg white": "misses-hidden-egg",
+       "Mayonnaise from a new jar": "misses-hidden-egg"
+      }
+     },
+     {
+      "id": "taste",
+      "show": "The coating mix holds flour and raw egg.",
+      "a": "Fry or bake a tiny bit first",
+      "no": {
+       "Lick a little off one finger": "keeps-what-touched-raw",
+       "Taste a little and spit it out again": "keeps-what-touched-raw"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-comes-next",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 6,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "three-bowls",
+      "steps": [
+       "Cut the zucchini into slices",
+       "Turn the slice in flour",
+       "Dip the slice in egg",
+       "Press the slice into crumbs",
+       "Bake the slice until golden"
+      ]
+     },
+     {
+      "id": "raw-chicken",
+      "steps": [
+       "Take the chicken out of the refrigerator",
+       "Coat the chicken with crumbs",
+       "Cook the chicken",
+       "Measure the heat in the middle",
+       "Serve the chicken on a clean plate"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-bowls-two-hands",
+   "can": "coat",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "food": "zucchini slices as thick as a finger",
+      "tip": "salt them only just before, or they get wet"
+     },
+     {
+      "food": "small cauliflower pieces",
+      "tip": "a grown-up boils them for 3 minutes first; let them cool and dry"
+     },
+     {
+      "food": "slices of firm tofu",
+      "tip": "pat them dry with a clean towel"
+     },
+     {
+      "food": "mushroom halves",
+      "tip": "wipe them clean and dry"
+     }
+    ]
+   },
+   "materials": "three shallow bowls, a fork, a baking sheet, a little oil | half a cup of flour, 1 beaten egg, 1 cup of dry breadcrumbs, enough for one zucchini or two handfuls of pieces; crushed dry toast or plain crackers do as crumbs | {food}",
+   "setup": "start with vegetables or tofu, not raw meat | today: {food}; {tip} | a grown-up cuts and uses the oven: 425°F (220°C); a toaster oven works too | the bowls stand in a row: flour, egg, crumbs",
+   "ask": "say: one hand only for the egg, the other only for the dry bowls | flour, shake off; egg, let it drip; crumbs, press lightly | watch one thing: can you see bare spots? | bake about 20 minutes on an oiled sheet, turn once (the grown-up), until the crust is golden, dry and firm",
+   "watch": [
+    {
+     "see": "the coat is thin, even, no bare spots",
+     "means": "may feel how much each layer needs",
+     "next": "ask: which bowl did the most work? then try a new food"
+    },
+    {
+     "see": "both hands are thick with paste",
+     "means": "happens to every cook; the hands swapped jobs",
+     "next": "wash, dry, start again with one hand on your back"
+    },
+    {
+     "see": "crumbs do not stick",
+     "means": "the piece may be wet, or the egg missed a spot",
+     "next": "pat dry, a dusting of flour, all of it through the egg"
+    },
+    {
+     "see": "wants to lick fingers or taste the mix",
+     "means": "it looks like cake batter",
+     "next": "say: raw flour and raw egg can make you ill; we taste when it is baked"
+    }
+   ],
+   "safety": "check allergies: egg, wheat, soy | nobody tastes raw egg, flour or used crumbs | wash hands with soap for 20 seconds before and after | bowls, fork and counter: hot soapy water | the knife, the hot oven and the hot sheet are for a grown-up; an older child uses the knife only with a grown-up beside them | flames in the oven: heat off, door stays closed; not out at once: everyone out, close the door, 911 or your emergency number from outside | a burn: cool running water for 20 minutes, no ice, no butter; tell a grown-up at once; ask a doctor or nurse about any burn on a child"
+  },
+  {
+   "id": "change-one-layer",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "change": "no flour on half of the pieces",
+      "see": "often little difference: egg and crumbs can hold without flour; on a wet or slippery piece the flour helps"
+     },
+     {
+      "change": "no egg on half of the pieces",
+      "see": "most crumbs fall off: the glue is missing"
+     },
+     {
+      "change": "coarse, flaky crumbs on half of the pieces, fine crumbs on the others",
+      "see": "the coarse ones are usually crunchier, the fine ones make a closed crust"
+     },
+     {
+      "change": "two coats of egg and crumbs on half of the pieces",
+      "see": "more crunch, but it breaks away more easily and can stay soft inside"
+     }
+    ]
+   },
+   "materials": "the three bowls again | 6 to 8 slices of one vegetable, all cut the same | paper to label the two halves of the sheet",
+   "setup": "change one thing: {change} | all else stays the same: same slices, same sheet, same time | a grown-up uses the oven, 425°F (220°C)",
+   "ask": "ask before: which half will hold better, which will be crisper? write it down | bake about 20 minutes, the grown-up turns them once; cool a little, then shake a piece, bite a piece, look at the cut side | what happened, and why? | likely: {see} | your kitchen may say something else: then ask what else was different",
+   "watch": [
+    {
+     "see": "explains the result by the job of a layer",
+     "means": "may see the coating as a system",
+     "next": "ask: what would you change for a very wet food?"
+    },
+    {
+     "see": "changed two things at once",
+     "means": "easy to do",
+     "next": "ask: how do we know which one did it?"
+    },
+    {
+     "see": "the result does not match the likely one",
+     "means": "that is a real result",
+     "next": "do it once more with two new slices before you decide"
+    },
+    {
+     "see": "says the prediction was wrong and feels bad",
+     "means": "many people do",
+     "next": "say: a wrong guess is what a test is for"
+    }
+   ],
+   "safety": "check allergies: egg, wheat | nothing raw is tasted | the hot sheet is for a grown-up; let pieces cool before biting | wash hands with soap for 20 seconds before and after | a burn: cool running water for 20 minutes, no ice, no butter; tell a grown-up at once; ask a doctor or nurse about any burn on a child | flames in the oven: heat off, door stays closed; not out at once: everyone out, close the door, 911 or your emergency number from outside"
+  },
+  {
+   "id": "where-did-the-egg-go",
+   "can": "clean",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "the faucet handle"
+     },
+     {
+      "place": "the outside of the flour bag"
+     },
+     {
+      "place": "the drawer handle"
+     },
+     {
+      "place": "the phone or the recipe page"
+     }
+    ]
+   },
+   "materials": "the kitchen right after a real breading session | hot soapy water, clean cloth, trash can",
+   "setup": "before anyone cleans up, stand still and look | the grown-up tells nothing yet",
+   "ask": "ask: what did raw egg or raw flour touch? point to each thing | did anyone touch {place}? how could we know? | then clean: throw out what is left of the flour, egg and crumbs; wash bowls, fork, board, counter with hot soapy water; hands last | ask: which thing would you have missed?",
+   "watch": [
+    {
+     "see": "finds things that look clean",
+     "means": "may follow the hands, not the stains",
+     "next": "ask: how could we set things up so that less gets touched? (flour out of the bag first, towel ready)"
+    },
+    {
+     "see": "names only the bowls",
+     "means": "sees what is dirty to the eye",
+     "next": "walk the way of one hand again, step by step"
+    },
+    {
+     "see": "wants to keep the leftover flour",
+     "means": "does not like waste",
+     "next": "say: this bowl has met raw egg; next time pour out less"
+    },
+    {
+     "see": "remembers that nobody touched {place}",
+     "means": "can be right",
+     "next": "say: good, then what makes you sure?"
+    }
+   ],
+   "safety": "used flour, egg and crumbs go in the trash, never back in the bag | cleaning products are for a grown-up; soap and hot water are enough here | wipe wet floors"
+  },
+  {
+   "id": "is-the-middle-done",
+   "can": "done",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "food": "breaded chicken pieces",
+      "heat": "165°F (74°C)"
+     },
+     {
+      "food": "breaded fish fillets",
+      "heat": "145°F (63°C)"
+     },
+     {
+      "food": "breaded patties of ground beef",
+      "heat": "160°F (71°C)"
+     },
+     {
+      "food": "breaded pork chops",
+      "heat": "145°F (63°C), then 3 minutes of rest"
+     }
+    ]
+   },
+   "materials": "{food} | a food thermometer | a clean plate and a clean spatula",
+   "setup": "a grown-up handles the raw food and the hot pan or oven; baking on a sheet is easier than frying | a child stays 3 feet (1 meter) from the stove and reads the number once the food is off the heat",
+   "ask": "say: the crust is brown; is it done? how can we find out? | put the thermometer into the thickest part, from the side | the number to reach: {heat} | not there yet? back into the heat, then measure again with a washed thermometer",
+   "watch": [
+    {
+     "see": "waits for the number though the crust looks ready",
+     "means": "may trust the measuring more than the color",
+     "next": "ask: how would you know without a thermometer? answer: you would not know for sure"
+    },
+    {
+     "see": "the tip pokes through or touches the pan",
+     "means": "thin pieces are hard to measure",
+     "next": "go in from the side, to the middle of the thickest part"
+    },
+    {
+     "see": "cuts it open and looks at the color",
+     "means": "an old kitchen habit",
+     "next": "say: color can fool us; then measure"
+    },
+    {
+     "see": "the crust is dark and the middle too cool",
+     "means": "the heat was too high or the piece too thick",
+     "next": "finish it in the oven at 350°F (175°C) and measure again"
+    }
+   ],
+   "safety": "raw meat and hot oil: grown-up only | do not rinse raw chicken: it splashes germs about | frying: never leave the pan; oil that smokes is too hot: burner off | keep a lid beside the pan | small fire in the pan: a grown-up turns the burner off if it can be reached safely, slides a lid or baking sheet on from the side and leaves it on until the pan is cold; never water, never carry the pan; not out at once, bigger, or unsure: everyone out, close the door, 911 or your emergency number from outside; a child gets out and shouts | a burn: away from the heat, then cool running water for 20 minutes; no ice, butter, oil or cream; rings and wet clothes off, but leave what sticks; cover loosely with something clean, open no blisters; ask a doctor or nurse about any burn on a child; large, deep or on the face: 911 or your emergency number; a child tells a grown-up at once"
+  }
+ ],
+ "left_out": {
+  "deep frying by the learner": "a pot of hot oil is not practice for a beginner; the oven shows the same layers",
+  "exact frying times": "they depend on thickness; the thermometer decides"
+ },
+ "sources": [
+  "https://www.americastestkitchen.com/articles/511-crispy-pan-fried-chicken-cutlets",
+  "https://www.americastestkitchen.com/how-tos/8970-test-kitchen-tips-for-any-breaded-meat-cutlet (summary only)",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://www.cdc.gov/food-safety/foods/chicken.html",
+  "https://www.cdc.gov/food-safety/foods/no-raw-dough.html",
+  "https://longmontcolorado.gov/news/what-to-do-if-you-have-a-cooking-fire/",
+  "https://in.gov/dhs/get-prepared/fire-safety/cooking-safety",
+  "https://www.nhs.uk/conditions/burns-and-scalds/treatment/"
+ ]
+}

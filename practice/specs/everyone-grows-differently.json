@@ -1,0 +1,257 @@
+{
+ "topic": "everyone-grows-differently",
+ "understand": {
+  "many": "healthy bodies come in many sizes and grow at different speeds",
+  "why": "mostly what comes down in the family, and when the quick growing begins; food, sleep and illness matter too",
+  "not-told": "size does not tell how old, how strong, how clever or how healthy someone is",
+  "also": "some people stay smaller or larger than most, and that is not a wait for something better",
+  "kind": "we do not comment on bodies; who is worried can ask a doctor"
+ },
+ "can": {
+  "time": {
+   "claim": "explain",
+   "does": "tells the story of two made-up children who grow at different times"
+  },
+  "say": {
+   "claim": "produce",
+   "does": "finds words for a remark about a body"
+  },
+  "fit": {
+   "claim": "transfer",
+   "does": "changes a thing so that it fits many bodies"
+  },
+  "seeds": {
+   "claim": "explain",
+   "does": "watches how things from one packet grow at different speeds"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "two-lines",
+   "can": "time",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Ada: 118, 130, 142, 157, 162, 163, 163",
+      "b": "Bo: 112, 123, 133, 143, 158, 171, 174",
+      "end": "Ada had her quick time early and Bo had it late; for years Bo was the smaller one, later the taller one"
+     },
+     {
+      "a": "Cy: 114, 126, 137, 148, 163, 173, 175",
+      "b": "Dee: 106, 117, 127, 140, 149, 151, 151",
+      "end": "Dee was the smaller one all along and stayed so; Cy had a quick time after twelve, Dee an earlier one; both are well"
+     },
+     {
+      "a": "Eli: 118, 130, 141, 153, 167, 176, 177",
+      "b": "Flo: 114, 126, 138, 152, 160, 162, 162",
+      "end": "up to twelve their heights were close; after that Eli grew for longer; nobody could have told at ten"
+     }
+    ]
+   },
+   "materials": "squared paper | two colored pencils",
+   "setup": "two made-up friends, heights in centimeters at ages 6, 8, 10, 12, 14, 16, 18 | {a} | {b} | draw a line for each",
+   "ask": "say: tell me their story | ask: at which age would you have guessed wrong about later? what did their heights not tell anyone? | what happened: {end}",
+   "watch": [
+    {
+     "see": "says you could not have known from one age",
+     "means": "sees that it takes time",
+     "next": "ask: what would you have told them when they were ten?"
+    },
+    {
+     "see": "says the tall one won",
+     "means": "sounds like a race",
+     "next": "say: there is nothing to win; what were the two friends good at? make it up"
+    },
+    {
+     "see": "talks about being tall or small themselves",
+     "means": "it is about them now",
+     "next": "listen first; say: thank you for telling me; what is that like?"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "made-up friends only; do not draw a line for child, a brother, a sister or a classmate | no remarks about anybody's body"
+  },
+  {
+   "id": "when-someone-says-it",
+   "can": "say",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "remark": "You are so small, you must be in kindergarten",
+      "ways": "I am eight, and I am playing; or walk off to a friend; the third one says: leave it, come and play"
+     },
+     {
+      "remark": "Wow, you are huge for your age",
+      "ways": "please do not talk about my body; or: I like drawing, what do you like?; the third one changes the subject"
+     },
+     {
+      "remark": "You eat so little, no wonder you do not grow",
+      "ways": "my body is fine, thank you; or tell a grown-up; the third one says: that is not your business"
+     },
+     {
+      "remark": "You are tall, so you have to be the brave one",
+      "ways": "tall is not the same as brave, I am scared too; the third one says: we go together"
+     }
+    ]
+   },
+   "materials": "two toys or two paper figures",
+   "setup": "one figure says to the other: \"{remark}\"",
+   "ask": "ask: how might that feel? it can be more than one thing | what could the other one say or do? | and a third one who hears it? | try two or three ways and let child choose the one they like | some ways: {ways}",
+   "watch": [
+    {
+     "see": "finds words",
+     "means": "has a way to use one day",
+     "next": "ask: what if they say it again tomorrow?"
+    },
+    {
+     "see": "laughs along with the remark",
+     "means": "that is often easiest",
+     "next": "say: laughing is one way; is there also a way that makes it stop?"
+    },
+    {
+     "see": "says it was meant kindly",
+     "means": "it can be, and still sting",
+     "next": "ask: what could one say about a person instead of about the body?"
+    },
+    {
+     "see": "says: that happened to me",
+     "means": "trusts you",
+     "next": "listen; ask what would help; if it goes on at school, a grown-up there has to know"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "do not ask child to tell a painful event | no figure is made to look like someone you know"
+  },
+  {
+   "id": "fits-more-people",
+   "can": "fit",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "the hooks for coats"
+     },
+     {
+      "thing": "a chair and a table"
+     },
+     {
+      "thing": "the kitchen shelf with the cups"
+     },
+     {
+      "thing": "a tap and a sink"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "look at {thing}, at home or in your mind",
+   "ask": "ask: for whom is it just right? for whom not? | change it, or invent something, so that more people can use it | draw it | any idea counts, also a funny one",
+   "watch": [
+    {
+     "see": "thinks of people who are not like them",
+     "means": "sees that the thing can be the trouble, not the body",
+     "next": "ask: whom could we ask if it works?"
+    },
+    {
+     "see": "says small people should just wait until they grow",
+     "means": "some never will be tall",
+     "next": "say: many grown-ups are small, or sit in a wheelchair; what about them?"
+    },
+    {
+     "see": "makes one for each size",
+     "means": "one good way",
+     "next": "ask: is there one that can change its size?"
+    }
+   ],
+   "safety": "only draw it; do not climb on furniture to test"
+  },
+  {
+   "id": "one-packet-many-speeds",
+   "can": "seeds",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "seed": "bean seeds",
+      "days": "two weeks"
+     },
+     {
+      "seed": "pea seeds",
+      "days": "two weeks"
+     },
+     {
+      "seed": "sunflower seeds in their shells",
+      "days": "two or three weeks"
+     }
+    ]
+   },
+   "materials": "six {seed} from one packet | a pot or cup with holes and bought potting soil | a saucer | water",
+   "setup": "push the seeds in on the same day, at the same depth, and give all the same light and water | look every two days for {days}",
+   "ask": "ask: did they all come up on one day? are they all the same size? they came from the same packet and got the same things, so why? | say: which one is the right one? | answer: none is; each seed is a little different inside | then: what is the same with people, and what is not? | one answer: a plant that stays small may lack light; with people nobody can tell from looking",
+   "watch": [
+    {
+     "see": "says they are different inside",
+     "means": "sees that the same care does not make things the same",
+     "next": "ask: what else could differ?"
+    },
+    {
+     "see": "picks a favorite, or feels sorry for the smallest",
+     "means": "kind",
+     "next": "let child look after it; do not call it weak"
+    },
+    {
+     "see": "some never come up",
+     "means": "happens in every packet",
+     "next": "say: seeds are not people; some seeds are too old or dry, that is all"
+    },
+    {
+     "see": "says the last one will catch up",
+     "means": "perhaps, perhaps not",
+     "next": "wait and see; both are fine"
+    }
+   ],
+   "safety": "seeds from a packet meant for eating or growing at home; not eaten; choking risk for a child under 3 or one who mouths things; swelling seeds never in a nose or ear | bought soil; wash hands after | wipe up water"
+  }
+ ],
+ "left_out": {
+  "any game or score": "feelings and bodies are not scored",
+  "measuring the people in a class or a family": "it ranks bodies",
+  "what height one will reach": "nobody can promise it",
+  "puberty in detail": "its own page"
+ },
+ "sources": [
+  "https://www.nemours.org/kidshealth/parents/articles/growth-6-12.html",
+  "https://www.nemours.org/kidshealth/parents/articles/growth-charts.html",
+  "https://www.healthychildren.org/English/ages-stages/gradeschool/puberty/Pages/Physical-Development-Whats-Normal-Whats-Not.aspx"
+ ]
+}

@@ -1,0 +1,527 @@
+{
+ "topic": "tectonic-boundaries",
+ "understand": {
+  "three": "plates move apart (divergent), toward each other (convergent) or past each other (transform)",
+  "apart": "apart: melted rock rises, hardens and makes new sea floor; on land a long valley opens (rift)",
+  "together": "together: the heavier sea plate goes down under the other one (subduction): deep trench, volcanoes, the strongest earthquakes; two land plates: neither sinks far, high mountains fold up",
+  "past": "past: earthquakes, hardly any volcanoes; land is neither made nor lost",
+  "edge": "plate edges are not the coasts: many plates carry both land and sea floor",
+  "speed": "a few centimeters a year, about as fast as fingernails grow",
+  "solid": "plates ride on hot rock that is solid but can creep, not on a sea of lava",
+  "spots": "some volcanoes, as in Hawaii, stand far from any edge"
+ },
+ "can": {
+  "motion": {
+   "claim": "recognize",
+   "does": "names the movement from a place or a sign"
+  },
+  "predict": {
+   "claim": "explain",
+   "does": "works out what must be found at an edge, and why"
+  },
+  "model": {
+   "claim": "explain",
+   "does": "makes the three movements with towels and tells what they show"
+  },
+  "speed": {
+   "claim": "transfer",
+   "does": "works out how far a plate goes in a life"
+  },
+  "map": {
+   "claim": "transfer",
+   "does": "reads plate edges from dots on a map"
+  }
+ },
+ "errors": {
+  "expects-volcanoes-at-every-edge": {
+   "looks": "expects volcanoes at every plate edge",
+   "suggests": "volcanoes and earthquakes are often shown together",
+   "next": "ask: does anything open here, or go down, so that rock can melt?"
+  },
+  "forgets-sliding-past": {
+   "looks": "does not think of plates that slide past each other",
+   "suggests": "there is no mountain or gap to see",
+   "next": "ask: is anything higher or wider now, or only shifted sideways?"
+  },
+  "mixes-apart-and-together": {
+   "looks": "mixes up moving apart and pushing together",
+   "suggests": "both have volcanoes; the drawings look alike",
+   "next": "show it with two hands: gap, or pile?"
+  },
+  "thinks-coasts-are-edges": {
+   "looks": "takes the coast for the edge of the plate",
+   "suggests": "on a map the coast is the clearest line",
+   "next": "ask: the middle of the Atlantic Ocean has an edge. what about the coast of Brazil?"
+  },
+  "thinks-it-is-over": {
+   "looks": "thinks plates moved long ago and stopped",
+   "suggests": "nothing seems to move",
+   "next": "say: satellites measure it every day"
+  },
+  "thinks-land-can-sink-too": {
+   "looks": "lets a thick land plate dive like a sea plate",
+   "suggests": "may not know that land plates are lighter",
+   "next": "push two towels together: do they go down or up?"
+  },
+  "thinks-plates-swim-on-lava": {
+   "looks": "thinks there is a sea of melted rock below",
+   "suggests": "many drawings show it like that",
+   "next": "say: the rock below is solid, but so hot that it creeps, a little like cold honey or clay"
+  }
+ },
+ "lines": {
+  "plate-motion": "how do the plates move here?",
+  "plate-motion.apart": "divergent: the plates move away from each other; hot rock rises into the gap, and some of it melts",
+  "plate-motion.together": "convergent: one goes down under the other, or both crumple up into mountains",
+  "plate-motion.past": "transform: they slide sideways; nothing is made or lost, but the ground shakes",
+  "plate-why.ocean-land": "what happens at the edge?",
+  "plate-why.ocean-land.why": "the heavier plate sinks: a deep trench forms, and volcanoes stand on the land side",
+  "plate-why.land-land": "what will you find?",
+  "plate-why.land-land.why": "neither is heavy enough to sink far, so the crust folds and piles up",
+  "plate-why.fault-volcano": "what will you hardly find here?",
+  "plate-why.fault-volcano.why": "no rock melts here; but the sides catch and slip, so there are earthquakes",
+  "plate-why.atlantic": "where is the new sea floor made?",
+  "plate-why.atlantic.why": "the plates move apart at the ridge in the middle; that is why the oldest floor lies near the coasts",
+  "plate-why.new-york": "is it near the edge of its plate?",
+  "plate-why.new-york.why": "the North American plate goes on under the sea to the middle of the Atlantic",
+  "plate-why.below": "what is right?",
+  "plate-why.below.why": "only a little of it is melted, in some places; over long times the hot rock moves like very stiff dough",
+  "plate-why.hawaii": "what does that show?",
+  "plate-why.hawaii.why": "below Hawaii very hot rock comes up in one place; most volcanoes, but not all, are near edges",
+  "plate-why.today": "what is right?",
+  "plate-why.today.why": "satellites measure a few centimeters each year; that is too slow to feel",
+  "plate-why.split": "what could be there in many millions of years?",
+  "plate-why.split.why": "if the land goes on splitting, sea water can flow in; the Atlantic began like that"
+ },
+ "tasks": [
+  {
+   "id": "apart-together-or-past",
+   "can": "motion",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "plate-motion",
+    "groups": {
+     "apart": "apart",
+     "together": "toward each other",
+     "past": "past each other"
+    },
+    "items": [
+     {
+      "t": "A mountain chain down the middle of the Atlantic",
+      "g": "apart",
+      "e": {
+       "together": "mixes-apart-and-together",
+       "past": "mixes-apart-and-together"
+      }
+     },
+     {
+      "t": "Iceland, which gets a little wider every year",
+      "g": "apart",
+      "e": {
+       "together": "mixes-apart-and-together",
+       "past": "mixes-apart-and-together"
+      }
+     },
+     {
+      "t": "New sea floor forms along a crack.",
+      "g": "apart",
+      "e": {
+       "together": "mixes-apart-and-together",
+       "past": "mixes-apart-and-together"
+      }
+     },
+     {
+      "t": "A long valley where Africa is slowly splitting",
+      "g": "apart",
+      "e": {
+       "together": "mixes-apart-and-together",
+       "past": "mixes-apart-and-together"
+      }
+     },
+     {
+      "t": "The Red Sea, which is getting wider",
+      "g": "apart",
+      "e": {
+       "together": "mixes-apart-and-together",
+       "past": "mixes-apart-and-together"
+      }
+     },
+     {
+      "t": "The Himalayas, still being pushed up",
+      "g": "together",
+      "e": {
+       "apart": "mixes-apart-and-together",
+       "past": "mixes-apart-and-together"
+      }
+     },
+     {
+      "t": "The Mariana Trench, the deepest place in the sea",
+      "g": "together",
+      "e": {
+       "apart": "mixes-apart-and-together",
+       "past": "mixes-apart-and-together"
+      }
+     },
+     {
+      "t": "Sea floor goes down under Japan.",
+      "g": "together",
+      "e": {
+       "apart": "mixes-apart-and-together",
+       "past": "mixes-apart-and-together"
+      }
+     },
+     {
+      "t": "The Andes, with volcanoes along a deep trench",
+      "g": "together",
+      "e": {
+       "apart": "mixes-apart-and-together",
+       "past": "mixes-apart-and-together"
+      }
+     },
+     {
+      "t": "Two lands meet and crumple up.",
+      "g": "together",
+      "e": {
+       "apart": "mixes-apart-and-together",
+       "past": "mixes-apart-and-together"
+      }
+     },
+     {
+      "t": "The San Andreas Fault in California",
+      "g": "past",
+      "e": {
+       "apart": "forgets-sliding-past",
+       "together": "forgets-sliding-past"
+      }
+     },
+     {
+      "t": "A stream bends sharply sideways where it crosses the fault.",
+      "g": "past",
+      "e": {
+       "apart": "forgets-sliding-past",
+       "together": "forgets-sliding-past"
+      }
+     },
+     {
+      "t": "A fence is cut, and one half stands farther left.",
+      "g": "past",
+      "e": {
+       "apart": "forgets-sliding-past",
+       "together": "forgets-sliding-past"
+      }
+     },
+     {
+      "t": "The North Anatolian Fault in Turkey",
+      "g": "past",
+      "e": {
+       "apart": "forgets-sliding-past",
+       "together": "forgets-sliding-past"
+      }
+     },
+     {
+      "t": "Two plates grind sideways; there are no volcanoes.",
+      "g": "past",
+      "e": {
+       "apart": "forgets-sliding-past",
+       "together": "forgets-sliding-past"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-will-you-find",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "plate-why",
+    "items": [
+     {
+      "id": "ocean-land",
+      "a": "The sea floor dives down.",
+      "no": {
+       "The land dives under the sea floor.": "thinks-land-can-sink-too",
+       "A gap opens.": "mixes-apart-and-together"
+      },
+      "show": "A plate with sea floor pushes against a plate with land. The sea floor is heavier."
+     },
+     {
+      "id": "land-land",
+      "a": "Very high mountains",
+      "no": {
+       "A deep trench, where India disappears into the Earth": "thinks-land-can-sink-too",
+       "A new sea": "mixes-apart-and-together"
+      },
+      "show": "India pushes against Asia. Both plates are thick, light land there."
+     },
+     {
+      "id": "fault-volcano",
+      "a": "Volcanoes",
+      "no": {
+       "Earthquakes that people can feel": "expects-volcanoes-at-every-edge",
+       "Cracks and shifted streams": "expects-volcanoes-at-every-edge"
+      },
+      "show": "Two plates slide sideways past each other. Nothing opens and nothing goes down."
+     },
+     {
+      "id": "atlantic",
+      "a": "In a line down its middle",
+      "no": {
+       "Along the coasts, where the land breaks off": "thinks-coasts-are-edges",
+       "All over the floor": "mixes-apart-and-together"
+      },
+      "show": "The Atlantic Ocean gets a few centimeters wider each year."
+     },
+     {
+      "id": "new-york",
+      "a": "The edge is far out at sea.",
+      "no": {
+       "The plate ends right at the beach.": "thinks-coasts-are-edges",
+       "The coast is the edge.": "thinks-coasts-are-edges"
+      },
+      "show": "New York lies on the coast of the Atlantic."
+     },
+     {
+      "id": "below",
+      "a": "Hot rock that creeps",
+      "no": {
+       "A deep sea of melted lava": "thinks-plates-swim-on-lava",
+       "Water": "thinks-plates-swim-on-lava"
+      },
+      "show": "A child asks: what are the plates lying on?"
+     },
+     {
+      "id": "hawaii",
+      "a": "Some volcanoes are not at edges.",
+      "no": {
+       "There must be a hidden edge there.": "expects-volcanoes-at-every-edge",
+       "Islands are edges.": "thinks-coasts-are-edges"
+      },
+      "show": "Hawaii has some of the busiest volcanoes in the world. It lies in the middle of a plate."
+     },
+     {
+      "id": "today",
+      "a": "They are still moving.",
+      "no": {
+       "That is true, or we would feel it.": "thinks-it-is-over",
+       "That is true, since the maps are finished.": "thinks-it-is-over"
+      },
+      "show": "Somebody says: the plates moved in the time of the dinosaurs, and now they are in place."
+     },
+     {
+      "id": "split",
+      "a": "A new sea",
+      "no": {
+       "A mountain chain higher than the Himalayas": "mixes-apart-and-together",
+       "The same valley": "thinks-it-is-over"
+      },
+      "show": "A long valley in East Africa gets wider. It has volcanoes and small earthquakes."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "towels-for-plates",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "move": "push the two short ends slowly toward each other",
+      "see": "both pile up in folds, and one often slides over the other",
+      "real": "two land plates that meet, as in the Himalayas",
+      "limit": "a sea plate would sink down, and here the table is in the way"
+     },
+     {
+      "move": "lay them edge to edge over a third, bright cloth, then pull them apart",
+      "see": "the bright cloth shows in the gap",
+      "real": "a ridge in the sea, where new rock comes up",
+      "limit": "real rock wells up and hardens; the cloth only lies there"
+     },
+     {
+      "move": "lay them side by side with a strip of tape across the line, cut the tape on the line, then slide one along the other",
+      "see": "the two halves of the tape no longer meet; no gap, no pile",
+      "real": "the San Andreas Fault, where roads and fences are shifted",
+      "limit": "towels slide smoothly; real rock catches and jumps"
+     },
+     {
+      "move": "lay one towel flat with a flat, thin book on the other; push the thin edge of the first one under the book",
+      "see": "one goes down and under, and the other is lifted a little",
+      "real": "sea floor that goes down under land, as along the Andes",
+      "limit": "real sea floor goes down for hundreds of miles, and volcanoes form above it"
+     }
+    ]
+   },
+   "materials": "two towels | a bright cloth, tape, scissors or a thin book for some of the versions | a table or a smooth floor",
+   "setup": "the towels are two plates | say the movement: {move}",
+   "ask": "ask before: what will happen at the edge: a gap, a pile, or neither? | do it slowly | usual result: {see} | ask: where in the world does it look like that? | for example: {real} | ask: what does our model not show? | answer: {limit} | then your child makes one of the other movements and you say which one it is",
+   "watch": [
+    {
+     "see": "names the movement and what it leaves behind",
+     "means": "may have the three kinds",
+     "next": "ask: at which of them is new crust made? at which does crust go down?"
+    },
+    {
+     "see": "mixes up the names divergent and convergent",
+     "means": "the words are hard; the movement counts",
+     "next": "say: con means together, di means apart"
+    },
+    {
+     "see": "pushes so fast that all is a heap",
+     "means": "the usual fun",
+     "next": "ask: how fast are real plates? | as fast as fingernails grow; try it that slowly for ten seconds"
+    },
+    {
+     "see": "says plates are flat pieces floating on lava",
+     "means": "the usual picture",
+     "next": "say: the plate is a hundred kilometers thick or so, and the rock below it is hot but mostly solid"
+    }
+   ],
+   "safety": "an adult uses the scissors | clear the floor, no running on towels: they slip"
+  },
+  {
+   "id": "as-fast-as-fingernails",
+   "can": "speed",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "the Atlantic Ocean at its middle ridge",
+      "rate": "about 2 and a half centimeters a year",
+      "ten": "25 centimeters",
+      "hundred": "2 and a half meters"
+     },
+     {
+      "place": "the two big plates on either side of the San Andreas Fault",
+      "rate": "about 5 centimeters a year",
+      "ten": "50 centimeters",
+      "hundred": "5 meters"
+     },
+     {
+      "place": "a fast edge, a ridge in the eastern Pacific",
+      "rate": "about 12 centimeters a year",
+      "ten": "1 meter 20",
+      "hundred": "12 meters"
+     }
+    ]
+   },
+   "materials": "tape measure | tape or two shoes for marking | pencil and paper",
+   "setup": "the place: {place} | the speed: {rate} | make a mark on the floor: here are the two sides today",
+   "ask": "ask: how far will they have moved in ten years? stand where you think | then work it out and measure | answer: {ten} | ask: and in a hundred years? | answer: {hundred} | then ask: why does nobody notice? how could one measure it? | with satellites, or with a line painted over the fault | then ask: how can something so slow make an ocean? | time: a million years at 2 and a half centimeters a year makes 25 kilometers",
+   "watch": [
+    {
+     "see": "multiplies the years by the speed",
+     "means": "can use a rate",
+     "next": "ask: how long until a gap of 4 centimeters a year is as wide as this room?"
+    },
+    {
+     "see": "guesses miles",
+     "means": "may think plates race",
+     "next": "say: like fingernails; look at yours today and in a week"
+    },
+    {
+     "see": "guesses nothing at all",
+     "means": "may think it is over",
+     "next": "measure one year on the ruler first"
+    },
+    {
+     "see": "asks if the ground will break under us",
+     "means": "a worry, perhaps",
+     "next": "say: most of this is slow and quiet; we know what to do if it shakes: drop, cover, hold on"
+    }
+   ],
+   "safety": "tape and shoes off the floor again after"
+  },
+  {
+   "id": "dots-on-the-map",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "Japan",
+      "ans": "many of both: a sea plate goes down there"
+     },
+     {
+      "place": "Iceland",
+      "ans": "many of both: two plates move apart there"
+     },
+     {
+      "place": "the middle of Brazil, or of Australia",
+      "ans": "hardly any: it lies far from every edge"
+     },
+     {
+      "place": "the west coast of South America",
+      "ans": "many of both: a sea plate goes down under the land"
+     },
+     {
+      "place": "the coast of West Africa",
+      "ans": "few: the coast is no edge; the edge is out in the middle of the ocean"
+     }
+    ]
+   },
+   "materials": "a world map | a map of earthquakes and volcanoes from a book or from the USGS website, opened by you",
+   "setup": "look first only at the plain map and find {place}",
+   "ask": "ask: do you expect many earthquakes and volcanoes here, or few? why? | then open the map with the dots and check | usual: {ans} | ask: what do the dots do on the whole map? | they make long narrow lines | lay a finger on one line and follow it | then ask: which place would you choose for a town with few earthquakes? how sure can you be? | few is not none",
+   "watch": [
+    {
+     "see": "sees lines, and links them to plate edges",
+     "means": "reads a pattern, the way it was discovered",
+     "next": "ask: find dots far away from every line. what could that be? | Hawaii, for example"
+    },
+    {
+     "see": "thinks every coast has many",
+     "means": "takes coasts for edges",
+     "next": "compare the west and the east coast of South America"
+    },
+    {
+     "see": "goes by hot or cold countries",
+     "means": "may think that volcanoes belong to warm places",
+     "next": "look at Iceland and Alaska"
+    },
+    {
+     "see": "is worried about your own town",
+     "means": "a fair question",
+     "next": "look it up together, and say what to do if it shakes: drop, cover, hold on"
+    }
+   ],
+   "safety": "an adult opens the website"
+  }
+ ],
+ "left_out": {
+  "transform faults and ridge pieces": "too far for a first look; in the lesson",
+  "why wet rock melts more easily": "in the lesson",
+  "densities": "heavier and lighter is enough",
+  "what drives the plates": "not needed for telling the three kinds"
+ },
+ "sources": [
+  "https://www.nps.gov/subjects/geology/plate-tectonics-types-of-plate-boundaries.htm",
+  "https://serc.carleton.edu/NAGTWorkshops/intro/misconception_list.html",
+  "https://oceanexplorer.noaa.gov/ocean-fact/volcanoes/"
+ ]
+}

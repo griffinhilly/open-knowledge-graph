@@ -1,0 +1,173 @@
+{
+ "title": "Kitchen safety and clean hands",
+ "intro": "Your cook is learning how germs travel to food, when to wash, and what to do, and leave to others, when something catches fire.",
+ "errors": {
+  "feeds-the-fire": {
+   "means": "Your cook may be doing what works for a campfire.",
+   "next": "Do the pretend pan drill together."
+  },
+  "child-fights-fire": {
+   "means": "Your cook is brave and wants to help.",
+   "next": "Say, \"Your job is to get out and get help. That is the brave thing.\""
+  },
+  "spreads-the-germs": {
+   "means": "Your cook may go by what looks clean.",
+   "next": "Ask, \"What did that hand or board touch before?\""
+  },
+  "gloves-are-magic": {
+   "means": "Your cook has seen cooks wear gloves and may trust them.",
+   "next": "Ask, \"When did the glove last meet soap?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your cook may have tapped from the last step to the first, or may be guessing.",
+   "next": "Ask, \"What must be there before anything else can happen?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your cook may know the steps but not what each one needs, or may be guessing.",
+   "next": "Do it once with toy things and say each step aloud."
+  }
+ },
+ "tasks": {
+  "what-now-in-the-kitchen": {
+   "title": "What now?",
+   "about": "This checks whether your cook can pick the safe step when germs or fire are a risk."
+  },
+  "safe-order": {
+   "title": "Safe order",
+   "about": "This checks whether your cook can put kitchen steps in a safe order."
+  },
+  "cocoa-hands": {
+   "title": "Cocoa hands",
+   "materials": "One spoon of cocoa powder on a plate, a damp cloth and soap.",
+   "setup": "The cocoa is our raw chicken juice. The cook presses both hands into it, shakes them off over the plate, and then does this job: {job}.",
+   "say": "Ask first, \"How many brown spots will there be?\" Afterwards look for them. Ask, \"Which one surprised you? At what point should the hands have been washed?\" Then wash the hands for 20 seconds and do the job again. Ask, \"Any spots now?\" Wipe everything clean together.",
+   "watch": [
+    {
+     "see": "Says to wash before the first touch of anything clean.",
+     "means": "Your cook may have the rule behind the rules.",
+     "next": "Ask, \"What else could you set ready before you touch the chicken?\""
+    },
+    {
+     "see": "Wipes the hands on trousers or apron.",
+     "means": "That is quick and common.",
+     "next": "Ask, \"Where is the chicken juice now?\""
+    },
+    {
+     "see": "Uses one clean hand for the job.",
+     "means": "That is a clever cook's trick.",
+     "next": "Say, \"It works well. And what about the faucet?\""
+    },
+    {
+     "see": "Is worried that everything is full of germs.",
+     "means": "The picture is strong.",
+     "next": "Say, \"Soap and heat deal with them. We only need the right moment.\""
+    }
+   ],
+   "safety": "Use cocoa, not flour, because raw flour can carry germs. Cocoa stains, so wear old clothes. Check allergies: some cocoa drinks hold milk, so use plain cocoa. Wipe the floor."
+  },
+  "cold-pan-drill": {
+   "title": "Pretend pan drill",
+   "materials": "A table as the stove, a paper circle as the pan and a piece of cardboard as the lid.",
+   "setup": "Say, \"Let's pretend. This happens: {event}.\"",
+   "say": "Each one shows their own part, slowly, then once more without talking. The grown-up's part: {grown}. The child's part: {part}. Then ask, \"{why}\" Answer: {because}.",
+   "watch": [
+    {
+     "see": "Steps back at once and shouts.",
+     "means": "Your child may know their part.",
+     "next": "Ask, \"Where is our meeting place outside?\""
+    },
+    {
+     "see": "Wants to do the lid part.",
+     "means": "Your child wants to help.",
+     "next": "Say, \"You can fetch help faster than anyone. That is your part.\""
+    },
+    {
+     "see": "Would run for the fire extinguisher.",
+     "means": "That is not wrong for other fires.",
+     "next": "Say, \"A strong jet can spray burning oil about. Only a trained grown-up uses one. Everybody else gets out.\""
+    }
+   ],
+   "safety": "A game at a table: no stove, no pan, no fire. If a child is frightened, stop and talk about the smoke alarm and the way out. Smoke or fire: Everybody gets out at once, takes nothing and shuts doors behind them. Feel a shut door with the back of your hand. If it is hot or has smoke behind it, it stays shut: use another way out. If there is no other way out, stay behind the shut door, call 911 and signal at the window. Crawl low under smoke only if that is the only way out. Go to the meeting place, call 911 from outside and never go back in. Outside the US, use your own emergency number."
+  },
+  "one-board-one-meal": {
+   "title": "One board, one meal",
+   "materials": "Paper and pencil, or slips with one step on each.",
+   "setup": "There is one board, one knife and one cook. The meal: {meal}.",
+   "say": "Say, \"Write or draw the steps in an order that keeps the raw food away from what nobody cooks. The raw part here: {raw}. Where do hands get washed? Where do the board and bowls?\" A possible order: hands, the fresh food, put it aside, then the raw food. Then wash board, knife, counter and hands, and then cook.",
+   "watch": [
+    {
+     "see": "Puts the fresh food first.",
+     "means": "Your cook may see which way germs would go.",
+     "next": "Ask, \"What if the raw food has to go first?\" The answer is to wash in between."
+    },
+    {
+     "see": "Washes after every step.",
+     "means": "That is safe, if a little slow.",
+     "next": "Ask, \"Which two washes matter most?\""
+    },
+    {
+     "see": "Forgets the hands or the cloth.",
+     "means": "They are easy to forget.",
+     "next": "Ask, \"What touched everything in this kitchen?\""
+    },
+    {
+     "see": "Sees no raw danger in egg or flour.",
+     "means": "Many people do not know.",
+     "next": "Say, \"Both can carry germs until they are cooked.\""
+    }
+   ],
+   "safety": "This is planning only. When you cook it, raw meat is for a grown-up, and it is not rinsed. Heat poultry to 165°F (74°C), ground meat to 160°F (71°C) and fish to 145°F (63°C).",
+   "values": {
+    "the egg and the flour": "the egg and the flour"
+   }
+  },
+  "answer-it-kindly": {
+   "title": "Answer it kindly",
+   "materials": "Nothing is needed.",
+   "setup": "Say, \"Somebody in the kitchen says: {claim}.\"",
+   "say": "Ask, \"What would you answer, without making them feel silly?\" One answer: {answer}. Ask, \"What could you show them?\"",
+   "watch": [
+    {
+     "see": "Explains how the germs would travel.",
+     "means": "Your cook may be using the reason, not only the rule.",
+     "next": "Ask, \"What would you do in their kitchen?\""
+    },
+    {
+     "see": "Only says that it is wrong.",
+     "means": "Your cook knows the rule.",
+     "next": "Ask, \"What would you tell them to do, and why?\""
+    },
+    {
+     "see": "Agrees, because an older person said it.",
+     "means": "Respect is a good thing.",
+     "next": "Say, \"People did their best with what was known. We know more now.\""
+    }
+   ],
+   "safety": "This is talk only."
+  }
+ },
+ "lines": {
+  "kitchen-rule.panfire": "What does the grown-up do? Tap one. Then tap the check mark.",
+  "kitchen-rule.panfire.why": "Without air the fire goes out. Water makes burning oil shoot up, and moving the pan spills it.",
+  "kitchen-rule.childfire": "What do you do? Tap one. Then tap the check mark.",
+  "kitchen-rule.childfire.why": "Fires are for grown-ups and firefighters. Flour can catch fire.",
+  "kitchen-rule.ovenfire": "What does the grown-up do? Tap one. Then tap the check mark.",
+  "kitchen-rule.ovenfire.why": "With the door closed the fire runs out of air.",
+  "kitchen-rule.rinse": "What about rinsing it? Tap one. Then tap the check mark.",
+  "kitchen-rule.rinse.why": "Water splashes the germs about the sink. The heat of cooking is what kills them.",
+  "kitchen-rule.board": "What now? Tap one. Then tap the check mark.",
+  "kitchen-rule.board.why": "Germs from the meat would go into the salad, which nobody cooks.",
+  "kitchen-rule.gloves": "What is wrong? Tap one. Then tap the check mark.",
+  "kitchen-rule.gloves.why": "A glove picks up germs like a hand. Gloves off, hands washed, then the bread.",
+  "kitchen-rule.spoon": "What next? Tap one. Then tap the check mark.",
+  "kitchen-rule.spoon.why": "Germs from the mouth would get into the pot.",
+  "kitchen-rule.sick": "What do you do? Tap one. Then tap the check mark.",
+  "kitchen-rule.sick.why": "Stomach germs pass easily from hands to food. Wait until two days after it has stopped.",
+  "kitchen-rule.phone": "What first? Tap one. Then tap the check mark.",
+  "kitchen-rule.phone.why": "What you touch now, others touch later.",
+  "one-board": "A grown-up makes a salad and raw chicken. There is one cutting board, and it is washed only once, at the end. What is a safe order? Tap them in order. Then tap the check mark.",
+  "one-board.why": "Food that nobody cooks comes first and raw meat last. Then everything is washed.",
+  "handwash": "What is the order for washing hands? Tap them in order. Then tap the check mark.",
+  "handwash.why": "Soap needs wet hands and 20 seconds of rubbing. Then the water takes the germs away."
+ }
+}

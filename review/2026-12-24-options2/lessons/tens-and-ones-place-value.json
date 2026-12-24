@@ -1,0 +1,11 @@
+{
+ "id": "tens-and-ones-place-value",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"72 is larger because its 7 is in the tens place (= 70), while 27 has only 2 tens (= 20).\"",
+   "new": "    - \"72 is larger because it has 7 tens and 27 has only 2.\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

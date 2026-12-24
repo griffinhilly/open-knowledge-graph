@@ -1,0 +1,136 @@
+{
+ "title": "Understanding how others feel",
+ "intro": "Empathy means trying to understand how something is for another person, and letting it matter to you. Imagining is a start and only a guess, so your learner also practices asking.",
+ "errors": {
+  "gives-everyone-the-same": {
+   "means": "The child may expect people to feel alike.",
+   "next": "Ask, \"What does the story tell us about this one?\""
+  },
+  "leaves-the-story": {
+   "means": "The child may have lost track of who is who.",
+   "next": "Read the story again and point to the name each time."
+  }
+ },
+ "tasks": {
+  "whose-side": {
+   "title": "Whose side of it",
+   "about": "Checks whether the child uses what a story tells about a person, and not their own taste."
+  },
+  "guess-then-ask": {
+   "title": "Guess, then ask",
+   "materials": "Paper and a pencil",
+   "setup": "Find somebody at home or on the phone who agrees to be asked. Choose something ordinary to ask about: {topic}.",
+   "say": "\"Write your guess. What was {best} for this person? And what was {worst}?\" Then the child asks the person, and asks one more thing: \"What made it so?\" Compare the guess and the answer. Ask, \"What did you find out that you could not have guessed?\"",
+   "watch": [
+    {
+     "see": "The guess and the answer differ.",
+     "means": "That is usual. People who know each other well guess wrong too.",
+     "next": "Ask, \"What did you go by? Was it what you would like?\""
+    },
+    {
+     "see": "The guess was right.",
+     "means": "The child knows the person, or was lucky.",
+     "next": "Ask, \"How could you tell?\" Then guess again about something harder."
+    },
+    {
+     "see": "Tells the person they are wrong.",
+     "means": "The child may be sure of their own picture.",
+     "next": "Say, \"They were there. What do they know that we do not?\""
+    },
+    {
+     "see": "Does not want to ask face to face.",
+     "means": "Asking can be hard.",
+     "next": "Let the child write the question on paper, or ask by message with you."
+    }
+   ],
+   "safety": "Ask no question about painful things. The person may say, \"I would rather not.\""
+  },
+  "both-true": {
+   "title": "Both can be true",
+   "materials": "Nothing",
+   "setup": "Tell this story: {story}",
+   "say": "Ask, \"How might it have been for {who}?\" It could be: {inside}. Then ask, \"Does that make it all right?\" The answer: no, {act} still was not fair, and we can understand it all the same. Then ask, \"What could {who} do now?\"",
+   "watch": [
+    {
+     "see": "Gives a reason from inside the story and still says it was wrong.",
+     "means": "The child keeps understanding and agreeing apart.",
+     "next": "Ask, \"Would knowing that change how you talk to {who}?\""
+    },
+    {
+     "see": "Says it was fine, because {who} felt bad.",
+     "means": "The child may think a good reason makes the act right.",
+     "next": "Ask, \"How was it for the other one?\""
+    },
+    {
+     "see": "Says {who} is just mean.",
+     "means": "The child stops at the act.",
+     "next": "Ask, \"What happened just before?\""
+    },
+    {
+     "see": "Says you cannot know.",
+     "means": "That is right.",
+     "next": "Ask, \"What would you ask {who}?\""
+    }
+   ],
+   "values": {
+    "upset about own drawing, or could not bear to see a good one": "upset about their own drawing, or unable to bear seeing a good one",
+    "saying it": "saying that Ed had cheated"
+   },
+   "safety": "If someone hurts your child, understanding that person is not your child's job. Say, \"It is not your fault. Tell me, and I will help.\""
+  },
+  "how-did-that-land": {
+   "title": "How did that land?",
+   "materials": "Nothing",
+   "setup": "You play a friend and say, \"{line}\" The child is the friend who listens.",
+   "say": "The child tries a reply. Say honestly, in one sentence, how that reply was for you. Then try these two on each other: \"{quick}\" and \"{near}\" Ask, \"What is different?\" No one reply is the right one. You can also ask, \"Do you want to talk, or do something else?\"",
+   "watch": [
+    {
+     "see": "Says back what they heard, or asks a question.",
+     "means": "The child takes the feeling seriously.",
+     "next": "Ask, \"And if your friend wants to be quiet?\""
+    },
+    {
+     "see": "Gives good advice at once.",
+     "means": "The child wants to help.",
+     "next": "Say, \"Maybe later. First tell me you heard me.\""
+    },
+    {
+     "see": "Makes a joke.",
+     "means": "It may be a way to be kind.",
+     "next": "Say how it was for you. Ask, \"When would a joke help?\""
+    },
+    {
+     "see": "Does something, such as bringing water or sitting near.",
+     "means": "That is a real answer with no words.",
+     "next": "Say, \"That helped too.\""
+    },
+    {
+     "see": "Does not know what to say.",
+     "means": "This happens to everyone.",
+     "next": "Say, \"You can say just that: I do not know what to say, but I am here.\""
+    }
+   ],
+   "safety": "Play your part lightly. Do not use something that is really going on."
+  }
+ },
+ "lines": {
+  "side.dog": "What fits Omar best? Tap one. Then tap the check mark.",
+  "side.dog.why": "The story says Omar is afraid of dogs. What Lena likes tells you nothing about him.",
+  "side.stage": "What fits Ben best? Tap one. Then tap the check mark.",
+  "side.stage.why": "Ben said he does not like being on stage. Liking it is Ana.",
+  "side.rain": "What fits Tom best? Tap one. Then tap the check mark.",
+  "side.rain.why": "Tom's field is dry, so rain helps him. The picnic is Mia's.",
+  "side.spicy": "What fits Kim best? Tap one. Then tap the check mark.",
+  "side.spicy.why": "Kim said peppers burn her mouth. It is Raj who likes them.",
+  "side.quiet": "What fits Eva best? Tap one. Then tap the check mark.",
+  "side.quiet.why": "Eva said she needs quiet. Loud music suits Sam.",
+  "side.move": "What fits Ida best? Tap one. Then tap the check mark.",
+  "side.move.why": "Ida said she will miss her friends. The one who is excited is Leo.",
+  "side.party": "What fits Finn best? Tap one. Then tap the check mark.",
+  "side.party.why": "Finn said he hates surprises. Nora is thinking of what Nora likes.",
+  "side.game": "What fits Zoe best? Tap one. Then tap the check mark.",
+  "side.game.why": "Zoe wanted her own team to win, and it lost.",
+  "side.snow": "What fits Mr. Bell best? Tap one. Then tap the check mark.",
+  "side.snow.why": "Mr. Bell said snow makes his work hard. The one who waits for snow is Pia."
+ }
+}

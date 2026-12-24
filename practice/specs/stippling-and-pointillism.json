@@ -1,0 +1,238 @@
+{
+ "topic": "stippling-and-pointillism",
+ "understand": {
+  "dots": "stippling makes gray from dots: more dots, or bigger ones, look darker; more white looks lighter",
+  "far": "from far enough away the eye no longer sees each dot; bigger dots need more distance",
+  "color": "dots of two colors side by side also mix in the eye, more or less; the result is often paler or grayer than mixed paint",
+  "print": "printed pictures use the same trick"
+ },
+ "can": {
+  "far": {
+   "claim": "transfer",
+   "does": "predicts and measures from where dots melt together"
+  },
+  "form": {
+   "claim": "produce",
+   "does": "makes a thing look round with dots only"
+  },
+  "color": {
+   "claim": "explain",
+   "does": "compares colored dots with mixed paint"
+  },
+  "print": {
+   "claim": "recognize",
+   "does": "finds dots in printed pictures"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "steps-until-it-melts",
+   "can": "far",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "small": "a sharp pencil",
+      "big": "a thick felt-tip pen"
+     },
+     {
+      "small": "a ballpoint pen",
+      "big": "a cotton swab dipped in washable paint"
+     },
+     {
+      "small": "a thin felt-tip pen",
+      "big": "a finger dipped in washable paint"
+     }
+    ]
+   },
+   "materials": "{small} | {big} | two sheets of paper | tape",
+   "setup": "your child fills two squares, each as big as a playing card, with dots, one with each; about as much white as dark in both; hang them up at eye height",
+   "ask": "say: we walk back until the dots melt into one even tone. for which one do we have to go farther? | your child bets, walks, counts the steps for each, writes them down | then somebody else does it: the same number? | usual result: bigger dots need more steps; people differ, glasses count too | ask: how big could dots be on the side of a house? | if the room is too short: use a phone camera and make the picture very small",
+   "watch": [
+    {
+     "see": "links the size of the dots with the distance",
+     "means": "has the rule",
+     "next": "ask: how many steps for dots of a middle size? guess, then test"
+    },
+    {
+     "see": "never sees them melt",
+     "means": "the room is short, or the dots far apart",
+     "next": "half-close the eyes, or put them closer together"
+    },
+    {
+     "see": "makes lines instead of dots",
+     "means": "in a hurry",
+     "next": "lift the pen each time; a smaller square is fine"
+    }
+   ],
+   "safety": "clear the floor before walking back; look behind you | paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first; food and drinks off the table (if paint is used) | cotton swab: not in ears, nose or mouth; small pieces: choking risk for a child under 3 or one who mouths things | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things | finger dipped in paint: only washable paint whose label allows it on hands; wash it straight off; not on sore skin, not near eyes"
+  },
+  {
+   "id": "round-with-dots",
+   "can": "form",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "an orange",
+      "extra": "the skin has little dents: how could dots show them?"
+     },
+     {
+      "thing": "a round stone",
+      "extra": "the stone has specks: which dots are specks and which are shadow?"
+     },
+     {
+      "thing": "an egg, boiled and cold",
+      "extra": "the egg is smooth: how even do the dots have to be?"
+     }
+    ]
+   },
+   "materials": "{thing} | a lamp or window at the side | a thin felt-tip pen or ballpoint pen | paper",
+   "setup": "your child draws a circle or an oval as big as a coin, very lightly",
+   "ask": "say: no lines, only dots. begin with the darkest place, let the dots thin out toward the light, leave the lightest place empty | every two minutes hold it at the end of your arm | {extra} | ask: what did you do to make it darker? there is more than one way | stop when it is round enough; small is good, dots take time",
+   "watch": [
+    {
+     "see": "dots thin out slowly toward the light",
+     "means": "steers the gray",
+     "next": "ask: could you leave out the outline?"
+    },
+    {
+     "see": "puts dots in neat rows",
+     "means": "then you see stripes",
+     "next": "say: like rain on a sidewalk"
+    },
+    {
+     "see": "taps very hard and fast",
+     "means": "the tip suffers",
+     "next": "set each dot down gently; use bigger or closer dots to go darker"
+    },
+    {
+     "see": "stops after a short while",
+     "means": "it is slow work",
+     "next": "only the shadow side; that is enough"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things | a flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles | egg: wash hands after"
+  },
+  {
+   "id": "dots-against-stirring",
+   "can": "color",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "yellow",
+      "b": "blue",
+      "see": "from far the dots often look gray-green or pale; the stirred paint is a clear green"
+     },
+     {
+      "a": "yellow",
+      "b": "red",
+      "see": "from far the dots look orange, often a lighter one than the stirred paint"
+     },
+     {
+      "a": "red",
+      "b": "blue",
+      "see": "from far the dots look violet, often a clearer one than the stirred paint"
+     }
+    ]
+   },
+   "materials": "washable paint: {a}, {b} | cotton swabs | white paper | a plate | tape",
+   "setup": "square one: dots of {a} and {b} close together, not touching. square two: the same two stirred together",
+   "ask": "ask: from far away, will both look the same? | your child bets, then walks back step by step and says what changes | usual result: {see} | ask: what is between the dots that is not in the stirred paint? the white paper | ask: what would happen on black paper? | in the big picture of a Sunday on an island in the Art Institute of Chicago you can see such dots; a grown-up opens the page of the museum",
+   "watch": [
+    {
+     "see": "says that the dots stay apart on the paper and mix only in the eye",
+     "means": "has the main idea",
+     "next": "ask: what do you see when you go close again?"
+    },
+    {
+     "see": "says the dots never quite mix",
+     "means": "true for many people and most distances",
+     "next": "say: painters liked that shimmer"
+    },
+    {
+     "see": "dots run together",
+     "means": "too much paint",
+     "next": "dab the swab on the plate first"
+    },
+    {
+     "see": "sees another color than you do",
+     "means": "eyes and paints differ",
+     "next": "write both down"
+    }
+   ],
+   "safety": "paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first; food and drinks off the table | cotton swab: not in ears, nose or mouth; small pieces: choking risk for a child under 3 or one who mouths things | clear the floor before walking back | wash hands after | the museum page: a grown-up opens it and stays"
+  },
+  {
+   "id": "dots-in-the-kitchen",
+   "can": "print",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "a cereal box or another food package"
+     },
+     {
+      "where": "a newspaper or an advertising flyer"
+     },
+     {
+      "where": "a comic book or a bag with a printed picture"
+     }
+    ]
+   },
+   "materials": "{where} | a magnifying glass, or a phone camera held by you | paper and colored pens",
+   "setup": "sit indoors in good light, out of the sun",
+   "ask": "say: find a pale color, a skin color or a gray. go very close | ask: what is it made of? how many different colors of dots can you find? | your child draws a tiny piece, very big | then find a dark place: are there more dots or bigger ones? | ask: how can a printer with a few inks show so many colors?",
+   "watch": [
+    {
+     "see": "finds dots of different colors",
+     "means": "sees how the print works",
+     "next": "ask: is there a place with no dots at all?"
+    },
+    {
+     "see": "sees no dots",
+     "means": "some prints are too fine, some use a solid ink",
+     "next": "try another picture, or a stronger glass"
+    },
+    {
+     "see": "finds letters without dots",
+     "means": "often printed solid",
+     "next": "ask: why would letters be made without dots? sharp edges"
+    }
+   ],
+   "safety": "magnifying glass: only indoors, out of the sun, put away after; never look at the sun | wash hands after | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "names of the painters": "a search for them also shows unclothed figures; the picture is named by its museum",
+  "lines instead of dots": "hatching-and-cross-hatching",
+  "scales of gray": "value-and-tone"
+ },
+ "sources": [
+  "https://www.tate.org.uk/art/art-terms/n/neo-impressionism",
+  "https://smarthistory.org/?p=47654 (summary only)",
+  "https://www.artic.edu/artworks/27992/a-sunday-on-la-grande-jatte-1884 (summary only)"
+ ]
+}

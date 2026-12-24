@@ -1,0 +1,375 @@
+{
+ "topic": "ordering-two-digit-numbers",
+ "understand": {
+  "tens": "sort by the tens first; that settles most of the order",
+  "ones": "the ones decide only among numbers with the same tens",
+  "place": "the same two digits the other way round make another number, with another place in the order",
+  "down": "greatest to least is the same order from the other end"
+ },
+ "can": {
+  "street": {
+   "claim": "produce",
+   "does": "orders five numbers by tens, then by ones, and tells where the ones were needed"
+  },
+  "turned": {
+   "claim": "explain",
+   "does": "orders three numbers built from nearly the same digits"
+  },
+  "found": {
+   "claim": "transfer",
+   "does": "orders two-digit numbers found in real places"
+  },
+  "down": {
+   "claim": "explain",
+   "does": "checks and mends a row that runs from greatest to least"
+  },
+  "digit": {
+   "claim": "produce",
+   "does": "finds every digit that keeps a row in order"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "one-row-for-each-ten",
+   "can": "street",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mix": "47, 23, 51, 29 and 42",
+      "ord": "23, 29, 42, 47, 51",
+      "tie": "23 and 29, and 42 and 47"
+     },
+     {
+      "mix": "68, 35, 61, 80 and 39",
+      "ord": "35, 39, 61, 68, 80",
+      "tie": "35 and 39, and 61 and 68"
+     },
+     {
+      "mix": "74, 19, 70, 16 and 52",
+      "ord": "16, 19, 52, 70, 74",
+      "tie": "16 and 19, and 70 and 74"
+     },
+     {
+      "mix": "93, 58, 27, 55 and 90",
+      "ord": "27, 55, 58, 90, 93",
+      "tie": "55 and 58, and 90 and 93"
+     }
+    ]
+   },
+   "materials": "five number cards, a line under each number to show which way up: {mix}",
+   "setup": "cards mixed in front of child",
+   "ask": "say: first put together the cards that have the same number of tens | then: lay them all in one long row, least first | ask: for which cards did you have to look at the ones? why not for the others? | answer: {ord}; the ones were needed for {tie}",
+   "watch": [
+    {
+     "see": "groups by tens, orders inside each group, says where the ones were needed",
+     "means": "may know what each digit does in the order",
+     "next": "seven cards, three of them with the same tens"
+    },
+    {
+     "see": "has the tens right, but two with the same tens the wrong way round",
+     "means": "the tens may be clear; the second step is missing",
+     "next": "take just those two: both have the same tens, so what now?"
+    },
+    {
+     "see": "groups the cards that end in nearly the same digit",
+     "means": "may be looking at the ones first",
+     "next": "cover the right digits with a strip of paper: put them in order now"
+    },
+    {
+     "see": "lays a right row without making groups first",
+     "means": "needs no groups",
+     "next": "ask: which two were closest to call?"
+    },
+    {
+     "see": "needs a long time to read the cards",
+     "means": "reading them is a skill of its own",
+     "next": "read them aloud together first, then order three"
+    }
+   ],
+   "safety": "paper cards: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "same-digits-turned-round",
+   "can": "turned",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mix": "12, 21 and 13",
+      "ord": "12, 13, 21",
+      "ones": "21, 12, 13",
+      "tw": "12 and 21"
+     },
+     {
+      "mix": "34, 43 and 31",
+      "ord": "31, 34, 43",
+      "ones": "31, 43, 34",
+      "tw": "34 and 43"
+     },
+     {
+      "mix": "56, 65 and 52",
+      "ord": "52, 56, 65",
+      "ones": "52, 65, 56",
+      "tw": "56 and 65"
+     },
+     {
+      "mix": "78, 87 and 71",
+      "ord": "71, 78, 87",
+      "ones": "71, 87, 78",
+      "tw": "78 and 87"
+     },
+     {
+      "mix": "19, 91 and 90",
+      "ord": "19, 90, 91",
+      "ones": "90, 91, 19",
+      "tw": "19 and 91"
+     }
+    ]
+   },
+   "materials": "three number cards, a line under each number to show which way up: {mix} | paper and pencil",
+   "setup": "cards mixed in front of child",
+   "ask": "ask child to lay them least first | then: {tw} have the same two digits; why are they not in the same place? | child may draw: a long line for each ten, a dot for each one | answer: {ord}",
+   "watch": [
+    {
+     "see": "lays {ord}, talks about tens",
+     "means": "may know that the place of a digit matters",
+     "next": "ask: which other number could you make from two of these digits? where does it go?"
+    },
+    {
+     "see": "lays {ones}",
+     "means": "may order by the right digit",
+     "next": "ask: how many tens are in each? put a finger on that digit"
+    },
+    {
+     "see": "says that {tw} are the same",
+     "means": "sees the same two signs",
+     "next": "draw both with long lines and dots, then look again"
+    },
+    {
+     "see": "lays them greatest first",
+     "means": "a true order from the other end",
+     "next": "say: read it to me from the other side"
+    },
+    {
+     "see": "lays {ord}, cannot say why",
+     "means": "the order can be known from counting, without thinking of tens",
+     "next": "draw two of them together and compare"
+    }
+   ],
+   "safety": "paper cards: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "numbers-from-the-wild",
+   "can": "found",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "on boxes and packets in the kitchen",
+      "on the pages of a thick book, opened anywhere",
+      "on a ruler or a tape measure and on a calendar"
+     ]
+    }
+   },
+   "materials": "paper and pencil | something with numbers: look {place}",
+   "setup": "you check first that numbers from 10 to 99 can be found there",
+   "ask": "child finds four different numbers with two digits {place} and reads them to you | write each on its own piece of paper, a line under it | ask: lay them least first; how did you decide? | then: find one more number that belongs somewhere in the middle, not at an end | answer: it depends on your numbers: tens first, then ones",
+   "watch": [
+    {
+     "see": "orders them, finds a fifth that goes inside the row",
+     "means": "may use the order on any numbers",
+     "next": "ask: which of your neighbors are closest together?"
+    },
+    {
+     "see": "reads two digits out of a longer number, or out of a price",
+     "means": "the digits are there, the number is another one",
+     "next": "cover the rest together and talk about what the whole one says"
+    },
+    {
+     "see": "reads a number the wrong way round, such as 24 for 42",
+     "means": "reading order may still be shaky",
+     "next": "from 20 up: say: tens first, then ones; read it again together | 13 to 19: English says the ones first (fourteen), so ask: how many tens? | child who also counts in a language that says the ones first, such as German or Arabic: may be reading it that way; read it once in each language"
+    },
+    {
+     "see": "the fifth number lands at an end",
+     "means": "has a true place, not the one asked for",
+     "next": "ask: what must it be more than? and less than?"
+    },
+    {
+     "see": "collects more and more numbers",
+     "means": "hunting is the fun part",
+     "next": "fine; pick out four of them to put in order"
+    }
+   ],
+   "safety": "paper: choking risk for a child under 3 or one who mouths things | adult lifts down boxes and packets; nothing sharp, no cleaning products or medicine"
+  },
+  {
+   "id": "coming-down",
+   "can": "down",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "shown": "85, 62, 67, 41, 30",
+      "ans": "62 and 67 change places: 85, 67, 62, 41, 30"
+     },
+     {
+      "shown": "93, 79, 84, 56, 50",
+      "ans": "79 and 84 change places: 93, 84, 79, 56, 50"
+     },
+     {
+      "shown": "71, 48, 44, 39, 17",
+      "ans": "it is right as it is"
+     },
+     {
+      "shown": "54, 58, 36, 33, 20",
+      "ans": "54 and 58 change places: 58, 54, 36, 33, 20"
+     },
+     {
+      "shown": "96, 72, 65, 28, 29",
+      "ans": "28 and 29 change places: 96, 72, 65, 29, 28"
+     }
+    ]
+   },
+   "materials": "five number cards, a line under each number to show which way up: {shown}",
+   "setup": "before child looks, lay them just so, from child's left to right: {shown}",
+   "ask": "say: Toy wanted greatest to least; sometimes Toy gets it right, sometimes two cards are the wrong way round | ask: what do you find? show me how you checked | answer: {ans}",
+   "watch": [
+    {
+     "see": "checks step by step, mends it or leaves it, says why",
+     "means": "may test each number against the next",
+     "next": "child lays one for you, right or wrong"
+    },
+    {
+     "see": "turns the whole row round to least first",
+     "means": "may be used to that direction",
+     "next": "say: today we go down, like stairs; which should be at the top?"
+    },
+    {
+     "see": "checks only the first and the last",
+     "means": "the ends can be right while the middle is not",
+     "next": "put a finger on two neighbors: does it go down here?"
+    },
+    {
+     "see": "changes something in every row",
+     "means": "may expect a mistake each time",
+     "next": "ask: which step goes up instead of down? show me"
+    },
+    {
+     "see": "goes by the right digits",
+     "means": "may forget the tens in the middle of a row",
+     "next": "cover the right digits: do the tens go down? | then uncover the cards that have the same tens and compare the ones"
+    }
+   ],
+   "safety": "paper cards: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "the-smudged-digit",
+   "can": "digit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "lo": "38",
+      "b": "4",
+      "hi": "45",
+      "ok": "0, 1, 2, 3 or 4",
+      "why": "any ones will do to be more than 38, but it has to stay under 45"
+     },
+     {
+      "lo": "52",
+      "b": "5",
+      "hi": "57",
+      "ok": "3, 4, 5 or 6",
+      "why": "all three have 5 tens, so the ones decide on both sides"
+     },
+     {
+      "lo": "69",
+      "b": "7",
+      "hi": "73",
+      "ok": "0, 1 or 2",
+      "why": "any ones will do to be more than 69, but it has to stay under 73"
+     },
+     {
+      "lo": "26",
+      "b": "3",
+      "hi": "40",
+      "ok": "any digit from 0 to 9",
+      "why": "3 tens lie between 2 tens and 4 tens, whatever the ones are"
+     },
+     {
+      "lo": "81",
+      "b": "8",
+      "hi": "84",
+      "ok": "2 or 3",
+      "why": "all three have 8 tens, so the ones decide on both sides"
+     }
+    ]
+   },
+   "materials": "three cards, a line under each number to show which way up: {lo}, then {b} with an empty box to the right of it, then {hi} | pencil",
+   "setup": "lay them in this order, from child's left: {lo}, {b} with the box, {hi}",
+   "ask": "say: these three are in order, least first, but the last digit of the middle one is smudged; the middle number has {b} tens | ask: which digit could it be? | then: which others? how do you know that you have them all? | answer: {ok}; {why}",
+   "watch": [
+    {
+     "see": "finds them all, looks at both sides",
+     "means": "may use tens and ones together",
+     "next": "ask: which end cards would let every digit in? would let only one in?"
+    },
+    {
+     "see": "finds one that fits and stops",
+     "means": "has found a true one",
+     "next": "say: that one fits; try one more, then one less"
+    },
+    {
+     "see": "checks against only one side",
+     "means": "two neighbors are a lot to keep",
+     "next": "write the digit in, then read all three aloud"
+    },
+    {
+     "see": "names a digit that makes it the same as {lo} or {hi}, or outside them",
+     "means": "may be guessing, or take in the end itself",
+     "next": "write it in: is it more than {lo}? is it less than {hi}?"
+    },
+    {
+     "see": "tries the digits from 0 to 9 one by one",
+     "means": "a careful way that finds them all",
+     "next": "ask: could you have stopped earlier, or left some out?"
+    }
+   ],
+   "safety": "paper cards: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "comparing just two numbers, signs, covered digits": "comparing-two-digit-numbers",
+  "numbers to 20": "ordering-numbers-to-20",
+  "strips for tens and single squares": "comparing-two-digit-numbers and tens-and-ones-place-value",
+  "a number line to 100": "later",
+  "any screen task": "no game that puts loose numbers in order yet"
+ }
+}

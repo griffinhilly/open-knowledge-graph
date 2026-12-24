@@ -1,0 +1,545 @@
+{
+ "topic": "food-groups-and-balanced-diet",
+ "understand": {
+  "tool": "food groups are a tool: foods that bring similar things to the body are put together, so that you can swap and mix",
+  "mix": "balanced = a mix from different groups over days, not the same amount of each and not every group at every meal",
+  "pictures": "the picture changes: the US used a plate from 2011 and a new pyramid from January 2026; other countries draw their own; experts argue about parts of it",
+  "same": "what most pictures share: many vegetables and fruits, whole grains, foods with protein, and different kinds of each",
+  "more": "some foods sit in two groups (beans), and many dishes hold several",
+  "anyone": "people who eat no meat, no milk or no wheat can get what they need from other foods",
+  "words": "no food is good or bad, and nobody's plate or body is judged"
+ },
+ "can": {
+  "gap": {
+   "claim": "recognize",
+   "does": "finds the group that has not turned up yet, also when others are hidden"
+  },
+  "dish": {
+   "claim": "recognize",
+   "does": "tells a single food from a dish that holds several groups"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "plans the rest of a made-up day"
+  },
+  "picture": {
+   "claim": "explain",
+   "does": "compares two pictures of the same advice"
+  },
+  "say": {
+   "claim": "transfer",
+   "does": "answers a common saying about balance"
+  }
+ },
+ "errors": {
+  "overlooks-a-hidden-food": {
+   "looks": "says a group is missing that is there under another name",
+   "suggests": "may not link bread, noodles or tortillas with grain, or yogurt with milk",
+   "next": "go through the foods one by one: what is it made from?"
+  },
+  "goes-by-the-name": {
+   "looks": "takes a dish for one food because it has one name",
+   "suggests": "the name hides the parts",
+   "next": "ask: what would I have to buy to make it?"
+  },
+  "splits-a-single-food": {
+   "looks": "says a single food holds several groups",
+   "suggests": "may think of what it is often eaten with",
+   "next": "ask: if you eat only this, with nothing on it, what is in it?"
+  },
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and say what makes it belong there"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-is-not-here-yet",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "gap",
+    "items": [
+     {
+      "id": "oat",
+      "show": "Oatmeal with milk, a banana and walnuts.",
+      "a": "vegetables",
+      "no": {
+       "dairy foods": "overlooks-a-hidden-food",
+       "protein foods": "overlooks-a-hidden-food"
+      }
+     },
+     {
+      "id": "taco",
+      "show": "A corn tortilla with black beans, cheese and lettuce.",
+      "a": "fruits",
+      "no": {
+       "grains": "overlooks-a-hidden-food",
+       "protein foods": "overlooks-a-hidden-food"
+      }
+     },
+     {
+      "id": "egg",
+      "show": "Scrambled eggs, toast, spinach and an orange.",
+      "a": "dairy foods",
+      "no": {
+       "vegetables": "overlooks-a-hidden-food",
+       "protein foods": "overlooks-a-hidden-food"
+      }
+     },
+     {
+      "id": "yog",
+      "show": "Yogurt with berries, carrot sticks and a boiled egg.",
+      "a": "grains",
+      "no": {
+       "dairy foods": "overlooks-a-hidden-food",
+       "protein foods": "overlooks-a-hidden-food"
+      }
+     },
+     {
+      "id": "rice",
+      "show": "Rice with broccoli, an apple and a glass of milk.",
+      "a": "protein foods",
+      "no": {
+       "grains": "overlooks-a-hidden-food",
+       "dairy foods": "overlooks-a-hidden-food"
+      }
+     },
+     {
+      "id": "soup",
+      "show": "Chicken soup with noodles and carrots, and a pear.",
+      "a": "dairy foods",
+      "no": {
+       "grains": "overlooks-a-hidden-food",
+       "vegetables": "overlooks-a-hidden-food"
+      }
+     },
+     {
+      "id": "fish",
+      "show": "Fish with rice and green beans, and a glass of milk.",
+      "a": "fruits",
+      "no": {
+       "vegetables": "overlooks-a-hidden-food",
+       "dairy foods": "overlooks-a-hidden-food"
+      }
+     },
+     {
+      "id": "tuna",
+      "show": "A tuna sandwich, grapes and a cup of yogurt.",
+      "a": "vegetables",
+      "no": {
+       "protein foods": "overlooks-a-hidden-food",
+       "grains": "overlooks-a-hidden-food"
+      }
+     },
+     {
+      "id": "stew",
+      "show": "Lentil stew with spinach, a slice of melon and cheese cubes.",
+      "a": "grains",
+      "no": {
+       "protein foods": "overlooks-a-hidden-food",
+       "vegetables": "overlooks-a-hidden-food"
+      }
+     },
+     {
+      "id": "pasta",
+      "show": "Spaghetti with broccoli, a plum and a glass of milk.",
+      "a": "protein foods",
+      "no": {
+       "grains": "overlooks-a-hidden-food",
+       "fruits": "overlooks-a-hidden-food"
+      }
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "one-group-or-more",
+   "can": "dish",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "dish",
+    "groups": {
+     "one": "just one group",
+     "more": "more than one"
+    },
+    "items": [
+     {
+      "t": "a boiled egg",
+      "g": "one"
+     },
+     {
+      "t": "a baked potato with nothing on it",
+      "g": "one"
+     },
+     {
+      "t": "a glass of milk",
+      "g": "one"
+     },
+     {
+      "t": "plain rice",
+      "g": "one"
+     },
+     {
+      "t": "a handful of blueberries",
+      "g": "one"
+     },
+     {
+      "t": "frozen peas and carrots",
+      "g": "one",
+      "e": {
+       "more": "splits-a-single-food"
+      },
+      "w": "twoveg"
+     },
+     {
+      "t": "grilled chicken",
+      "g": "one"
+     },
+     {
+      "t": "slices of cucumber",
+      "g": "one"
+     },
+     {
+      "t": "a chunk of cheese",
+      "g": "one"
+     },
+     {
+      "t": "apple and pear slices",
+      "g": "one",
+      "e": {
+       "more": "splits-a-single-food"
+      },
+      "w": "twofruit"
+     },
+     {
+      "t": "a cheese pizza",
+      "g": "more",
+      "e": {
+       "one": "goes-by-the-name"
+      },
+      "w": "m1"
+     },
+     {
+      "t": "macaroni and cheese",
+      "g": "more",
+      "e": {
+       "one": "goes-by-the-name"
+      },
+      "w": "m2"
+     },
+     {
+      "t": "a ham sandwich",
+      "g": "more",
+      "e": {
+       "one": "goes-by-the-name"
+      },
+      "w": "m3"
+     },
+     {
+      "t": "strawberry yogurt with real berries",
+      "g": "more",
+      "e": {
+       "one": "goes-by-the-name"
+      },
+      "w": "m4"
+     },
+     {
+      "t": "a bowl of cereal with milk",
+      "g": "more",
+      "e": {
+       "one": "goes-by-the-name"
+      },
+      "w": "m5"
+     },
+     {
+      "t": "peanut butter on toast",
+      "g": "more",
+      "e": {
+       "one": "goes-by-the-name"
+      },
+      "w": "m6"
+     },
+     {
+      "t": "dumplings filled with cabbage",
+      "g": "more",
+      "e": {
+       "one": "goes-by-the-name"
+      },
+      "w": "m7"
+     },
+     {
+      "t": "chicken noodle soup",
+      "g": "more",
+      "e": {
+       "one": "goes-by-the-name"
+      },
+      "w": "m8"
+     },
+     {
+      "t": "a cheeseburger in a bun",
+      "g": "more",
+      "e": {
+       "one": "goes-by-the-name"
+      },
+      "w": "m9"
+     },
+     {
+      "t": "an omelet with peppers",
+      "g": "more",
+      "e": {
+       "one": "goes-by-the-name"
+      },
+      "w": "m10"
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "finish-the-day",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sofar": "oatmeal with milk and raisins; a cheese sandwich and an apple",
+      "guest": "eats everything",
+      "idea": "bean soup with carrots and peas, or fish with green beans and potatoes"
+     },
+     {
+      "sofar": "toast with egg; rice with chicken and corn",
+      "guest": "cannot have milk",
+      "idea": "noodles with tomato sauce and lentils, a peach, soy drink with added calcium"
+     },
+     {
+      "sofar": "yogurt with banana; vegetable soup with bread",
+      "guest": "eats no meat or fish",
+      "idea": "rice and beans with peppers, or an omelet with spinach"
+     },
+     {
+      "sofar": "corn tortillas with beans; a pear and nuts",
+      "guest": "cannot have wheat, and has little money this week",
+      "idea": "potatoes with cabbage and egg, yogurt"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a made-up guest has had this so far today: {sofar} | the guest: {guest}",
+   "ask": "ask: which groups have turned up already? which not yet? | plan the supper for this guest, and perhaps a snack | one idea: {idea} | then: what if the shop has no fresh vegetables today? some answers: frozen or canned ones do the job too | ask: does it all have to fit into one day? answer: no, the week counts",
+   "watch": [
+    {
+     "see": "looks at the whole day and fits the guest",
+     "means": "may see balance as something that adds up",
+     "next": "ask: what would you change if the guest had been swimming and is very hungry? answer: more of it, from the same groups"
+    },
+    {
+     "see": "wants every group at supper",
+     "means": "takes it for a rule at each meal",
+     "next": "ask: what came at breakfast? does it count?"
+    },
+    {
+     "see": "plans own favorite, which does not fit",
+     "means": "thinks from own taste",
+     "next": "read the guest again; say: what would this guest say?"
+    },
+    {
+     "see": "wants to give the same amount of each group",
+     "means": "takes balanced for equal",
+     "next": "say: a mix is meant; most pictures show a lot of vegetables and fruits and less of others"
+    },
+    {
+     "see": "talks about own body, about getting fat, or skips meals",
+     "means": "can be a real worry",
+     "next": "no comment on bodies; say: your body needs food to grow; ask what your child has heard; skips meals, is afraid of food, or throws up after eating: call your child's doctor this week, do not wait to see; faints, is confused, chest pain or uneven heartbeat, throws up blood or cannot stop throwing up: emergency room now; hard to wake, seizure or struggles to breathe: 911; other worries that stay: the doctor too"
+    },
+    {
+     "see": "says there is not always enough food at home",
+     "means": "is trusting you with something real",
+     "next": "say: thank you for telling me; it happens in many families, and it is not your fault | do not ask in front of others | help in the US: call 211, it finds food near you; many schools give meals; no blame for the family"
+    }
+   ],
+   "safety": "a made-up guest; do not ask what your child ate or talk about how much anyone eats | if you cook it: allergies checked, clean hands, a grown-up at stove and knives"
+  },
+  {
+   "id": "two-pictures-of-one-idea",
+   "can": "picture",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "a round plate: half of it vegetables and fruits, a quarter grains, a quarter protein foods, and a small cup of milk beside it",
+      "two": "a triangle standing on its point: at the wide top vegetables and fruits on one side, protein foods, dairy and fats on the other; whole grains at the narrow bottom",
+      "answer": "the plate was used in the US from 2011 to 2025, the triangle is from 2026; both have a lot of vegetables and fruits, protein foods, dairy and whole grains; the triangle shows more protein and dairy, and the grains smaller"
+     },
+     {
+      "one": "a round plate: half of it vegetables and fruits, a quarter grains, a quarter protein foods, and a small cup of milk beside it",
+      "two": "a bowl of rice with many small dishes around it: cooked greens, pickles, fish, beans, soup",
+      "answer": "both mix groups and have vegetables; one puts everything on one plate, the other in many small bowls; milk is not part of every kitchen, and calcium can come from greens, small fish with bones or tofu made with calcium"
+     }
+    ]
+   },
+   "materials": "paper, colored pencils",
+   "setup": "each of you draws one from these words, not from a real picture: one of you draws {one}, the other draws {two} | lay them side by side",
+   "ask": "ask: what is the same in both? what is different? | answer: {answer} | ask: why might people draw it in different ways? some answers: new studies, other foods at home, people who judge the studies in different ways | now draw your own picture that a friend could use | ask: what does your picture not tell? how could we check where such advice comes from?",
+   "watch": [
+    {
+     "see": "finds what both share",
+     "means": "may see the idea behind the picture",
+     "next": "ask: which would be easier to use at the table, a plate or a pyramid?"
+    },
+    {
+     "see": "asks which one is right",
+     "means": "a fair question",
+     "next": "say: they agree on a lot; where they differ, experts argue, and the advice is changed every few years"
+    },
+    {
+     "see": "says ours at home looks different",
+     "means": "that is so in many homes",
+     "next": "say: people eat well in many ways; ask which groups are in a dish you both know"
+    },
+    {
+     "see": "counts and measures the parts",
+     "means": "takes it for a rule",
+     "next": "say: it shows roughly how, over days, not an exact amount"
+    }
+   ],
+   "safety": "no talk of anybody's weight or size"
+  },
+  {
+   "id": "is-that-balanced",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "Balanced means the same amount from every group",
+      "answer": "no: it means a mix that fits what the body needs; most advice has much more vegetables and fruits than, say, nuts"
+     },
+     {
+      "claim": "A glass of juice is just the same as an orange",
+      "answer": "juice comes from fruit and brings vitamins; but most of the fiber is gone, and it is quickly drunk; so whole fruit most of the time, and juice in small amounts"
+     },
+     {
+      "claim": "A meal without all the groups is a bad meal",
+      "answer": "no: the groups can come at different times; the day and the week count"
+     },
+     {
+      "claim": "Potatoes are vegetables, so fries every day will do",
+      "answer": "a potato is a vegetable with much starch, so in the body it works a lot like bread or rice; other vegetables bring other things, so mix them"
+     },
+     {
+      "claim": "Without milk you cannot have strong bones",
+      "answer": "milk is an easy way to get calcium; soy drink with added calcium, tofu made with calcium, some greens and small fish with bones bring it too"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: somebody tells you: \"{claim}\"",
+   "ask": "ask: what is right in it? what is not? what would you answer, kindly? | answer: {answer} | ask: what example would help this person to see it?",
+   "watch": [
+    {
+     "see": "explains it with an example",
+     "means": "may be able to use the idea on something new",
+     "next": "let your child make up a claim for you, half right and half wrong"
+    },
+    {
+     "see": "says it is all wrong",
+     "means": "quick",
+     "next": "ask: is there a bit of truth in it?"
+    },
+    {
+     "see": "sorts foods into good and bad",
+     "means": "has heard it so",
+     "next": "say: no food is bad; some are for most days, some for now and then"
+    },
+    {
+     "see": "asks about own eating or weight",
+     "means": "may be worried",
+     "next": "listen; no comment on size; for worries that stay, ask the child's doctor"
+    }
+   ],
+   "safety": "talk only: no diets, no leaving out of foods"
+  }
+ ],
+ "left_out": {
+  "which group a food belongs to; swaps for one person; taking a dish apart": "healthy-foods-and-nutrition has the games and cards",
+  "servings, grams, calories": "not counted here",
+  "what the child ate today": "nobody's plate is judged"
+ },
+ "sources": [
+  "Dietary Guidelines for Americans 2025-2030, https://sandovalextension.nmsu.edu/documents/Dietary-Guidelines-for-Americans-2025-2030.pdf",
+  "https://nutritionsource.hsph.harvard.edu/2026/01/09/dietary-guidelines-for-americans-2025-2030/",
+  "https://myplate.gov/eat-healthy/protein-foods/beans-and-peas (summary only)",
+  "https://www.myplate.gov/eat-healthy/dairy (summary only: soy milk with added calcium counts as dairy)",
+  "https://www.211.org/",
+  "https://www.nemours.org/kidshealth/parents/articles/eating-disorders.html; emergency signs: https://feast-ed.org/wp-content/uploads/2026/06/FamilyGuide_EmergencyCare_2026_v1.3.pdf and https://health.choc.org/guide/eating-disorders/"
+ ],
+ "lines": {
+  "gap.oat": "Which group is not here yet?",
+  "gap.oat.why": "oats: grain; milk: dairy; banana: fruit; walnuts: protein food | vegetables can come at another meal",
+  "gap.taco": "Which group is not here yet?",
+  "gap.taco.why": "tortilla: grain; beans: protein food; cheese: dairy; lettuce: vegetable | a fruit can come later",
+  "gap.egg": "Which group is not here yet?",
+  "gap.egg.why": "eggs: protein food; toast: grain; spinach: vegetable; orange: fruit | eggs are not dairy: they come from birds, not from milk",
+  "gap.yog": "Which group is not here yet?",
+  "gap.yog.why": "yogurt: dairy; berries: fruit; carrots: vegetable; egg: protein food | bread, rice or noodles can come later",
+  "gap.rice": "Which group is not here yet?",
+  "gap.rice.why": "rice: grain; broccoli: vegetable; apple: fruit; milk: dairy | milk brings protein too, but in this list it has a group of its own",
+  "gap.soup": "Which group is not here yet?",
+  "gap.soup.why": "chicken: protein food; noodles: grain; carrots: vegetable; pear: fruit | dairy, or soy milk with added calcium, can come later",
+  "gap.fish": "Which group is not here yet?",
+  "gap.fish.why": "fish: protein food; rice: grain; green beans: vegetable; milk: dairy | a fruit can come later",
+  "gap.tuna": "Which group is not here yet?",
+  "gap.tuna.why": "tuna: protein food; bread: grain; grapes: fruit; yogurt: dairy | vegetables can come at supper",
+  "gap.stew": "Which group is not here yet?",
+  "gap.stew.why": "lentils: protein food; spinach: vegetable; melon: fruit; cheese: dairy | rice, bread or noodles can come later",
+  "gap.pasta": "Which group is not here yet?",
+  "gap.pasta.why": "spaghetti: grain; broccoli: vegetable; plum: fruit; milk: dairy | beans, eggs, fish or meat can come later",
+  "dish": "eaten just as it is: one food group, or more than one?",
+  "dish.one": "it is a single food with nothing from another group in it",
+  "dish.more": "take it apart: foods from different groups are in it",
+  "dish.twoveg": "two foods, and both are vegetables: still one group",
+  "dish.twofruit": "two foods, and both are fruits: still one group",
+  "dish.m1": "crust: grain; cheese: dairy; tomato sauce: vegetable",
+  "dish.m2": "macaroni: grain; cheese: dairy",
+  "dish.m3": "bread: grain; ham: protein food",
+  "dish.m4": "yogurt: dairy; berries: fruit",
+  "dish.m5": "cereal: grain; milk: dairy",
+  "dish.m6": "toast: grain; peanut butter: protein food",
+  "dish.m7": "the wrap is dough: grain; cabbage: vegetable",
+  "dish.m8": "chicken: protein food; noodles: grain",
+  "dish.m9": "bun: grain; meat: protein food; cheese: dairy",
+  "dish.m10": "egg: protein food; peppers: vegetable"
+ }
+}

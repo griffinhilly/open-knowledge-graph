@@ -1,0 +1,193 @@
+{
+ "title": "Adding tens",
+ "intro": "Your child is learning that 20 is two tens, so it joins the tens, while 2 joins the ones. Adding tens leaves the single ones as they are.",
+ "errors": {
+  "one-ten-off": {
+   "means": "Your child may have slipped while counting the rods. If it is the first number again, your child may have left out the second group.",
+   "next": "Count the rods of both groups by tens, touching each one."
+  },
+  "loses-the-ones": {
+   "means": "Your child may have stopped after the rods.",
+   "next": "Ask what the single blocks still add."
+  },
+  "adds-tens-to-the-ones": {
+   "means": "Your child may count a rod as one and not as ten.",
+   "next": "Lay ten single blocks beside a rod, and count the rods by tens."
+  },
+  "adds-to-both-digits": {
+   "means": "Your child may work with digits and not with blocks.",
+   "next": "Build both numbers, and ask what the second one brings: rods, single blocks or both."
+  }
+ },
+ "tasks": {
+  "the-ones-are-asleep": {
+   "title": "The ones are asleep",
+   "materials": "{at} and {k} more, and two spare strips, each strip ten squares long with the squares marked. Also ten single squares of the same size, of which the number needs {o}, and a cloth.",
+   "setup": "Build {a} with {at} and {o}. Your child tells the number. Cover only the single squares with the cloth and say that they are asleep.",
+   "say": "\"I add {k}. That is {kk} more.\" Before anybody counts, ask, \"What number is it now? How do you know?\" Then lift the cloth and count. The answer is {s}. The ones under the cloth stayed the same.",
+   "watch": [
+    {
+     "see": "Says {s}, and tells that the ones did not change.",
+     "means": "Your child may add tens to tens.",
+     "next": "Ask, \"And with one strip more? And one more still?\""
+    },
+    {
+     "see": "Says {ten}.",
+     "means": "Your child may forget the ones that are out of sight.",
+     "next": "Ask, \"Who is still asleep under the cloth?\""
+    },
+    {
+     "see": "Says {wrong}.",
+     "means": "Your child may count each new strip as one.",
+     "next": "Lay ten single squares along one strip."
+    },
+    {
+     "see": "Counts on by ten from {a}.",
+     "means": "This is a good way.",
+     "next": "Ask, \"Which part of the number did you keep saying?\""
+    },
+    {
+     "see": "Wants to count everything first.",
+     "means": "Sure is sure.",
+     "next": "Let your child count. Then add one more strip and ask again."
+    }
+   ],
+   "safety": "Paper squares are a choking risk for a child under 3 or one who mouths things. Put nothing over a face with the cloth. You do the cutting. Keep scissors out of reach."
+  },
+  "torn-number-chart": {
+   "title": "The torn number chart",
+   "materials": "Paper with three rows of three squares, and a pencil.",
+   "setup": "Say how a number chart goes: ten numbers in each row, 1 to 10, and below it 11 to 20. This is a small piece torn out of the middle. In the top row write {l}, {n} and {m}. Leave the other squares empty.",
+   "say": "\"Which number is right under {n}? And under that one? How do you know?\" Then let your child fill in the rest. Under {n} come {a}, then {b}. The middle row is {wl}, {a}, {wm}.",
+   "watch": [
+    {
+     "see": "Writes {a}, then {b}, and tells that it is ten more each time.",
+     "means": "Your child may see a row as ten.",
+     "next": "Ask, \"What was right above {n}?\""
+    },
+    {
+     "see": "Writes {w} under {n}, going on in the next row.",
+     "means": "That is right for a chart with only three in a row. Your child may have missed that a piece is torn off.",
+     "next": "Draw the missing squares at the sides, up to ten in a row, and count along."
+    },
+    {
+     "see": "Counts on ten one by one.",
+     "means": "It is right, and slower.",
+     "next": "Ask, \"Which digit has changed? Which has not?\""
+    },
+    {
+     "see": "Fills in the squares beside the numbers first.",
+     "means": "That is a good way too.",
+     "next": "Ask, \"What do you notice when you look down?\""
+    }
+   ],
+   "safety": "Use the pencil sitting down."
+  },
+  "two-or-twenty": {
+   "title": "Two or twenty",
+   "materials": "Paper and a pencil.",
+   "setup": "Agree that a long line is ten and a dot is one. Your child draws {a} two times, one beside the other.",
+   "say": "\"Add {k} to the first one, and {K} to the second one. Will they come out the same? What do you have to draw for each?\" Then ask, \"Which digit has changed in the first one? Which in the second?\" The answers: {a} and {k} make {x}, and the right digit changes. {a} and {K} make {y}, and the left digit changes.",
+   "watch": [
+    {
+     "see": "Draws dots for {k} and lines for {K}, and tells which digit changes.",
+     "means": "Your child may know that the two are added in different places.",
+     "next": "Ask, \"What must I add to {a} so that both digits change?\" Many answers work, such as 11."
+    },
+    {
+     "see": "Draws the same for both.",
+     "means": "Your child may see the {k} and pass over the 0.",
+     "next": "Ask, \"How many dots would {K} be? How many lines is that?\""
+    },
+    {
+     "see": "Draws {K} dots.",
+     "means": "It is the right amount, and a lot of work.",
+     "next": "Ring ten dots and change the ring into one line."
+    },
+    {
+     "see": "Draws it right, but is not sure about the digits.",
+     "means": "The drawing comes first.",
+     "next": "Write {a}, {x} and {y} one below the other and ask, \"Where do they differ?\""
+    }
+   ]
+  },
+  "the-toy-adds-tens": {
+   "title": "The toy adds tens",
+   "materials": "You need {who}, paper and a pencil.",
+   "setup": "Write {a} + {b}. Then write {x} as the answer, as if the toy had done it.",
+   "say": "Make the toy say, \"{a} and {b} more, that makes {x}.\" Ask, \"Is that right? How can you check?\" If it is not, ask, \"What did the toy do?\" {ans}",
+   "watch": [
+    {
+     "see": "Tells whether it is right and shows why.",
+     "means": "Your child may think in tens and ones.",
+     "next": "Have your child make the next one for the toy, right or wrong."
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "Draw {a} with lines and dots, add the lines for {b}, and count again."
+    },
+    {
+     "see": "Works it out alone first, then compares.",
+     "means": "This is a good way to check.",
+     "next": "Ask, \"Which digit has to stay the same?\""
+    },
+    {
+     "see": "Knows whether it is right, but cannot show why.",
+     "means": "Showing why is harder than finding the number.",
+     "next": "Draw {a} in lines and dots, add the lines for {b}, and ask, \"Which digit has to change?\""
+    }
+   ],
+   "values": {
+    "it is 73; Toy added the 5 to both digits": "The answer is 73. The toy added the 5 to both digits.",
+    "it is 76; Toy added three ones, not three tens": "The answer is 76. The toy added three ones in place of three tens.",
+    "Toy is right: 92": "The toy is right: 92.",
+    "it is 47; Toy left out the seven ones": "The answer is 47. The toy left out the seven ones.",
+    "it is 73; Toy added one, not ten": "The answer is 73. The toy added one in place of ten.",
+    "Toy is right: 95": "The toy is right: 95.",
+    "agrees with Toy": "Agrees with the toy.",
+    "says that Toy is wrong": "Says that the toy is wrong.",
+    "may not have checked, or may add in the same way": "Your child may not have checked, or may add in the same way.",
+    "toys are often wrong in games, so it is easy to say so": "Toys are often wrong in games, so it is easy to say so."
+   }
+  },
+  "how-old-will-they-be": {
+   "title": "How old will they be",
+   "materials": "Nothing is needed.",
+   "setup": "Talk while walking, eating or waiting. The people are made up.",
+   "say": "\"Let's pretend {p} is {a} years old. How old in ten years? In twenty years? In thirty?\" Then ask, \"How old was this person ten years ago?\" The answers are {x}, {y} and {z}. Ten years ago: {q}.",
+   "watch": [
+    {
+     "see": "Tells the ages and keeps the last digit.",
+     "means": "Your child may add tens in the head.",
+     "next": "Ask about somebody you both know, in ten years."
+    },
+    {
+     "see": "Counts up year by year.",
+     "means": "It is right, and slow.",
+     "next": "Ask, \"What will the last digit be? Why?\""
+    },
+    {
+     "see": "Goes up when asked about ten years ago.",
+     "means": "The word ago is one more thing to think of.",
+     "next": "Ask, \"Was this person older or younger then?\""
+    },
+    {
+     "see": "Gets the first one, and loses track later.",
+     "means": "There are many steps to do in the head.",
+     "next": "Use fingers: one finger for each ten years."
+    },
+    {
+     "see": "Laughs, or talks about being old or about dying.",
+     "means": "It is a good talk. A thought about dying is fair, not a slip.",
+     "next": "Answer in plain words, and go on when your child wants to."
+    }
+   ],
+   "safety": "On a walk, keep away from traffic."
+  },
+  "rods-and-blocks-together": {
+   "title": "Adding rods of ten",
+   "about": "This checks whether your child can pick the total when rods of ten are added to a number shown in rods and single blocks."
+  }
+ }
+}

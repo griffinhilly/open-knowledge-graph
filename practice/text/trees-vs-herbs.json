@@ -1,0 +1,158 @@
+{
+ "title": "Trees, shrubs and herbs",
+ "intro": "Your child is learning to look at the stem first: is there wood, and is there one main trunk or many stems? Height comes last, and there is no sharp line between the groups.",
+ "errors": {
+  "does-not-see-what-wood-does": {
+   "means": "Your child may not know that wood is added layer by layer and carries the weight.",
+   "next": "Look at the end of a cut log or a wooden board together. Ask, \"Where are the rings?\""
+  },
+  "goes-by-flowers": {
+   "means": "Your child may think of flowers as soft garden plants.",
+   "next": "Ask, \"Does it lose its stems in winter, or do they stay?\""
+  },
+  "goes-by-height": {
+   "means": "Your child may go by height, the most common way to sort plants.",
+   "next": "Ask, \"Is there wood in the stem? What is left of it in winter?\""
+  },
+  "mixes-tree-and-shrub": {
+   "means": "Your child may not look at the number of stems.",
+   "next": "Ask, \"Is there one main trunk, or are there many stems from the ground?\""
+  },
+  "takes-the-kitchen-meaning": {
+   "means": "Your child may know herb only as something for cooking.",
+   "next": "Say, \"The same word has two meanings. Here we ask about wood.\""
+  },
+  "thinks-it-is-dead-in-winter": {
+   "means": "Your child may not think of the roots.",
+   "next": "Ask, \"What is still under the ground?\""
+  },
+  "thinks-wood-is-for-the-old": {
+   "means": "Your child may think that herbs turn into trees.",
+   "next": "Ask, \"Could an old daisy become a tree?\""
+  },
+  "wrong-group": {
+   "means": "Your child may not know this plant.",
+   "next": "Look at a photo of the whole plant. Ask, \"How many stems are there, and is there bark?\""
+  }
+ },
+ "tasks": {
+  "tree-shrub-or-herb": {
+   "title": "Tree, shrub or herb",
+   "about": "This checks whether your child sorts plants by stem and way of growing, and not by height."
+  },
+  "decide-from-the-clue": {
+   "title": "Decide from the clue",
+   "about": "This checks whether your child can decide what a plant is from a description."
+  },
+  "feel-the-stem": {
+   "title": "Feel the stem",
+   "materials": "Paper and pencil.",
+   "setup": "Go and look {where}. Find {find}. Make three columns: wood or not, how many main stems, and how high.",
+   "say": "\"Is there wood? Look for bark. Then press the stem gently with a fingertip.\" \"One main trunk, or many stems?\" \"So what do you call it?\" Then look for a hard case, for example {hard}. \"How could you find out what it will be like next winter?\" Come back and look.",
+   "watch": [
+    {
+     "see": "Goes by stem and number of trunks, and height last.",
+     "means": "Your child uses the clues in a useful order.",
+     "next": "Ask, \"Is a tree seedling an herb? What would you say to somebody who thinks so?\""
+    },
+    {
+     "see": "Goes by height alone.",
+     "means": "This is the usual way.",
+     "next": "Find a tall soft plant, or a tiny tree, and compare."
+    },
+    {
+     "see": "Cannot decide.",
+     "means": "Your child is often right, since there is no sharp line.",
+     "next": "Say, \"Experts argue about some of them too.\" Write what speaks for each."
+    },
+    {
+     "see": "Wants to break a twig to see.",
+     "means": "It is a good test, but it harms the plant.",
+     "next": "Look at a fallen twig instead."
+    }
+   ],
+   "safety": "Use only plants you know are safe: no climbing plants on trunks (poison ivy, bare ones too), no berries, no mushrooms, nothing in the mouth. Mind thorns. Do not break or cut living plants. Stay away from cars. Wash hands after."
+  },
+  "limp-and-stiff": {
+   "title": "Limp and stiff",
+   "materials": "You need {soft}, a fallen twig as long as a pencil, and a plastic cup of cool water.",
+   "setup": "Put one of the two in the water, leave the other on a plate, and lay the twig beside it. Look again in the evening and the next day.",
+   "say": "Ask before, \"Which of the three will bend tomorrow?\" Then compare. Usually the one on the plate goes limp: {wait}. The twig stays stiff, wet or dry. \"What holds the soft one up? And the twig?\" (Water that presses from inside its tiny cells. Wood.) \"So why can a tree stand through a dry winter, and a daisy cannot?\"",
+   "watch": [
+    {
+     "see": "Says water holds the soft one up, and wood holds the twig.",
+     "means": "Your child may know what wood is good for.",
+     "next": "Ask, \"What will a big tomato plant do on a hot day without water?\""
+    },
+    {
+     "see": "Says the limp one is dead.",
+     "means": "That is sometimes true, and often not.",
+     "next": "Put it in cool water and look again in a few hours."
+    },
+    {
+     "see": "The twig snaps.",
+     "means": "The twig is dry and dead.",
+     "next": "Ask, \"Did it bend first? Wood breaks, and a limp stem folds.\""
+    },
+    {
+     "see": "Nothing went limp.",
+     "means": "The room may be cool or damp, or the stalk thick.",
+     "next": "Wait another day."
+    }
+   ],
+   "safety": "Use a twig from a tree you know is safe, and keep it away from eyes. You do any cutting. Use a plastic cup, not glass. Wipe up spills, and stay near water with a small child about. Do not eat what was in the test. Wash hands after."
+  },
+  "judge-the-hard-case": {
+   "title": "Judge the hard case",
+   "materials": "Nothing, or a photo of the plant.",
+   "setup": "Tell your child about {case}. One of you speaks for tree, the other against. Then change sides.",
+   "say": "\"Is it a tree? Give the best reason you can.\" For: {pro}. Against: {con}. When both have spoken ask, \"What would you write on the sign in the garden?\" What is said about it: {real}. Then ask, \"Why do people make such groups at all, if some plants do not fit?\"",
+   "watch": [
+    {
+     "see": "Finds a reason for both sides.",
+     "means": "Your child may see that groups are made by people, to be useful.",
+     "next": "Ask, \"Who would care about the wood? Who about the height?\" (A builder, and a gardener.)"
+    },
+    {
+     "see": "Wants to know the one right answer.",
+     "means": "That is how most school questions work.",
+     "next": "Say, \"Here it depends on which rule you choose. Tell me your rule.\""
+    },
+    {
+     "see": "Changes the rule in the middle.",
+     "means": "This is easy to do.",
+     "next": "Write the rule down, then test an oak and a daisy with it."
+    },
+    {
+     "see": "Says the group does not matter to the plant.",
+     "means": "That is quite right.",
+     "next": "Ask, \"Whom does it help, then?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "plant-kind": "Go by the stem of the plant. Is it a tree, a shrub or an herb? Tap one. Then tap the check mark.",
+  "plant-kind.tree": "This kind has wood, usually one main trunk, and grows tall. A young one is still a tree.",
+  "plant-kind.shrub": "It has wood, usually several stems from near the ground. It stays lower than a tree.",
+  "plant-kind.herb": "There is no wood in its stem above the ground, however tall it gets.",
+  "plant-clue.sunflower": "Why is it not a tree? Tap one. Then tap the check mark.",
+  "plant-clue.sunflower.why": "Wood stays and grows on year after year. This stem lasts one summer.",
+  "plant-clue.small-oak": "What is it? Tap one. Then tap the check mark.",
+  "plant-clue.small-oak.why": "The kind counts. A small oak will not stay small.",
+  "plant-clue.banana": "What is the plant? Tap one. Then tap the check mark.",
+  "plant-clue.banana.why": "Its trunk is made of the lower ends of leaves. It dies down after fruiting, and new shoots come up.",
+  "plant-clue.rosemary": "What would a plant scientist call it? Tap one. Then tap the check mark.",
+  "plant-clue.rosemary.why": "The kitchen word is about flavor. The plant word is about wood.",
+  "plant-clue.winter-herb": "What does this tell you? Tap one. Then tap the check mark.",
+  "plant-clue.winter-herb.why": "Many herbs die down to the roots and come back. Only some live for one summer.",
+  "plant-clue.hedge": "What is it? Tap one. Then tap the check mark.",
+  "plant-clue.hedge.why": "Wood says tree or shrub. Many stems and a low height say shrub.",
+  "plant-clue.stump": "What made the rings? Tap one. Then tap the check mark.",
+  "plant-clue.stump.why": "Where there are seasons, a tree or shrub adds a layer of wood each year. An herb does not.",
+  "plant-clue.old-daisy": "What is right? Tap one. Then tap the check mark.",
+  "plant-clue.old-daisy.why": "What kind of stem a plant can make belongs to its kind.",
+  "plant-clue.why-tall": "What lets them stand so high? Tap one. Then tap the check mark.",
+  "plant-clue.why-tall.why": "Wood holds the weight and grows thicker each year."
+ }
+}

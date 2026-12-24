@@ -1,0 +1,235 @@
+{
+ "topic": "instruments-you-strum",
+ "understand": {
+  "how": "some instruments have strings | strum = brush across several strings, pluck = pull and let go of one",
+  "why": "the string wobbles fast and that makes the sound | when the wobble stops, the sound stops",
+  "box": "the body of the instrument helps to make the sound louder",
+  "change": "on the same string, a shorter part that is free to wobble sounds higher"
+ },
+ "can": {
+  "move": {
+   "claim": "produce",
+   "does": "makes a light brushing move across strings, in time with a slow or fast song"
+  },
+  "two": {
+   "claim": "recognize",
+   "does": "tells by ear one plucked band from a strum across all"
+  },
+  "stop": {
+   "claim": "explain",
+   "does": "shows what makes the sound go on and what stops it"
+  },
+  "higher": {
+   "claim": "recognize",
+   "does": "hears that a shorter part of the band sounds higher"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "air-strings",
+   "can": "move",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "pretend": [
+      "a guitar held across your tummy",
+      "a tiny ukulele held up against your chest",
+      "a guitar lying flat on your knees"
+     ],
+     "song": [
+      "a slow sleepy song",
+      "a quick marching song",
+      "a song your child picks"
+     ]
+    }
+   },
+   "materials": "voices, or music played quietly",
+   "setup": "adult shows the move once: loose hand, brushing down across pretend strings",
+   "ask": "say: here is {pretend} | adult sings {song} and child strums along | then change the speed of the song without saying so | then child strums and adult sings at child speed",
+   "watch": [
+    {
+     "see": "light brushing move, and it changes with the song",
+     "means": "may have the strumming move and be listening",
+     "next": "down and up, not only down"
+    },
+    {
+     "see": "pokes or bangs",
+     "means": "may be playing a drum or keys in mind",
+     "next": "brush your own sleeve with loose fingers, feel how light"
+    },
+    {
+     "see": "strums at one speed",
+     "means": "busy with the move, which is new",
+     "next": "adult follows child speed"
+    },
+    {
+     "see": "sings and dances and forgets the strings",
+     "means": "the song wins",
+     "next": "join the dance, strum at the end"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-or-all",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sounds": [
+      "one, all, all, one",
+      "all, one, all",
+      "one, one, all, one"
+     ],
+     "tell": [
+      "hold up one finger for one and a whole hand for all",
+      "play the same on the box"
+     ]
+    }
+   },
+   "materials": "an open box or a loaf pan | three or four wide rubber bands that fit round it without a hard stretch",
+   "setup": "adult puts the bands on, a little apart, across the open side | child first plays: pluck one, then brush across all",
+   "ask": "adult turns so that child cannot see the bands | adult plays one at a time, in this order: {sounds} | after each, child answers: {tell} | then child plays and adult answers",
+   "watch": [
+    {
+     "see": "tells one from all with the bands out of sight",
+     "means": "may be hearing one note against several",
+     "next": "two bands, or all of them?"
+    },
+    {
+     "see": "right only when child can see",
+     "means": "eyes may be doing the work",
+     "next": "play both ways in sight, then hide only the last one"
+    },
+    {
+     "see": "says all when it is loud",
+     "means": "may be going by loudness",
+     "next": "one band firmly, then all very lightly"
+    },
+    {
+     "see": "wants to play, not guess",
+     "means": "exploring first is good",
+     "next": "take turns: child plays two, adult plays one"
+    }
+   ],
+   "safety": "rubber bands can snap: adult puts them on, eyes well back, no old or cracked bands | not for a child who mouths things | not round fingers, wrists or necks | count the bands and put them away after"
+  },
+  {
+   "id": "make-it-stop",
+   "can": "stop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "look": [
+      "watch the band from the side, at arm's length",
+      "lay a flat hand on the box"
+     ]
+    }
+   },
+   "materials": "an open box or a loaf pan with one or two wide rubber bands round it | a cool metal pot lid with a knob | a wooden spoon",
+   "setup": "adult puts the band on | adult tries the lid first: held up by the knob and tapped once, it should ring while you count to three; if not, try another lid",
+   "ask": "adult or child plucks the band gently, once | {look} | ask: what is the band doing? child may show it with a finger or own body | the band goes quiet too fast to be stopped in time, so the stopping game uses the lid, which shakes too, too small to see | adult holds the lid up by the knob and taps once | say: make it stop quickly | child finds a way | then: how do we make it start again?",
+   "watch": [
+    {
+     "see": "lays a hand on the lid and the ringing stops",
+     "means": "may be finding that a touch stops the shaking and the sound",
+     "next": "tap again and touch the edge with one fingertip: what do you feel?"
+    },
+    {
+     "see": "covers own ears, or takes the spoon away",
+     "means": "a fair try at stopping a sound",
+     "next": "tap, lay your own hand on the lid, listen"
+    },
+    {
+     "see": "the ringing is over before child gets there",
+     "means": "the lid rings too briefly; not a mistake by child",
+     "next": "start with child's hand close to the lid, or try a bigger lid"
+    },
+    {
+     "see": "sees the band wobble, does not link it to the sound",
+     "means": "it is over quickly",
+     "next": "pluck, and both wiggle a finger until it is quiet"
+    },
+    {
+     "see": "pulls the band hard",
+     "means": "may want a bigger sound",
+     "next": "hook one finger, small pull, let go"
+    }
+   ],
+   "safety": "rubber bands can snap: adult puts them on, small pulls only, faces and eyes well back | not for a child who mouths things | not round fingers, wrists or necks | put the bands away after | tap the lid softly, away from ears"
+  },
+  {
+   "id": "pinch-the-band",
+   "can": "higher",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "show": [
+      "your voice",
+      "a hand held high or low",
+      "a stretch or a crouch"
+     ]
+    },
+    "rows": [
+     {
+      "spot": "in the middle",
+      "part": "one half"
+     },
+     {
+      "spot": "near one end",
+      "part": "the short part"
+     }
+    ]
+   },
+   "materials": "an open box or a loaf pan with one wide rubber band round it",
+   "setup": "adult tries it first | answer: the pinched, shorter part sounds higher than the whole band | stretching a band tighter often changes the sound very little, so use the pinch",
+   "ask": "child plucks the whole band | adult pinches the band {spot} and holds it still, child plucks {part} | ask: what happened to the sound? show it with {show} | go back and forth a few times | then adult plays one of the two out of sight: whole or pinched?",
+   "watch": [
+    {
+     "see": "shows higher for the short part, also when it is hidden",
+     "means": "may be hearing the change in pitch",
+     "next": "pinch in a new place: guess first, then pluck"
+    },
+    {
+     "see": "says louder, or bigger",
+     "means": "high and loud may go together for now",
+     "next": "sing the two sounds together"
+    },
+    {
+     "see": "says it is different, no more",
+     "means": "hearing the difference comes first, the word high later",
+     "next": "slide your voice from one to the other"
+    },
+    {
+     "see": "no clear sound when pinched",
+     "means": "the pinch may be loose, not a mistake by child",
+     "next": "press the band onto the edge of the box, or onto a pencil laid under it"
+    }
+   ],
+   "safety": "rubber bands can snap: adult puts them on and does the pinching, eyes well back, no old or cracked bands | not for a child who mouths things | not round fingers, wrists or necks | put the bands away after"
+  }
+ ],
+ "left_out": {
+  "thick band against thin band": "rubber bands do not behave like guitar strings, and the result can go either way",
+  "violin": "mostly played with a bow",
+  "naming instruments from pictures": "tests seen before, not how they are played",
+  "screen task": "needs good recordings of real instruments, which the page does not have yet"
+ }
+}

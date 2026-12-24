@@ -1,0 +1,531 @@
+{
+ "topic": "listening-comprehension-skills",
+ "understand": {
+  "active": "listening = making sense of what is said, not sitting still or looking at the speaker",
+  "ask": "a good listener notices when something is missing or unclear, and asks",
+  "main": "a story has one thing it is mostly about, and small things along the way",
+  "pass_on": "you can pass on what you heard in your own words",
+  "listener": "speaker and listener work it out together"
+ },
+ "can": {
+  "ask": {
+   "claim": "transfer",
+   "does": "notices that a request cannot be done as said, and asks"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds what is told, and tells so that someone else can build it"
+  },
+  "hold": {
+   "claim": "recognize",
+   "does": "notices what is different when a story is told again"
+  },
+  "carry": {
+   "claim": "produce",
+   "does": "carries a message to somebody and keeps its meaning"
+  },
+  "main": {
+   "claim": "explain",
+   "does": "tells in few words what a story was mostly about"
+  },
+  "topic": {
+   "claim": "recognize",
+   "does": "picks the thing a story is mostly about"
+  }
+ },
+ "errors": {
+  "small-thing": {
+   "looks": "picks something that was named once on the way",
+   "suggests": "may remember the story, not yet weigh what matters",
+   "next": "ask: was it there all the time, or just for a moment?"
+  },
+  "last-thing-heard": {
+   "looks": "picks the thing named at the end",
+   "suggests": "the last thing may have stayed in mind",
+   "next": "tell it again; ask at each sentence who or what it is about"
+  },
+  "not-in-story": {
+   "looks": "picks something that was not in the story",
+   "suggests": "may be guessing, or not have followed",
+   "next": "a shorter story, told by you, with toys"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-one-do-you-mean",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "two different cups, plastic and empty, and a spoon",
+      "say": "Please put the spoon in the cup.",
+      "gap": "which cup",
+      "fix": "the one nearest to me"
+     },
+     {
+      "things": "three books of different sizes",
+      "say": "Please bring me that book.",
+      "gap": "which book",
+      "fix": "the biggest one"
+     },
+     {
+      "things": "a sock, a box and a chair",
+      "say": "Please put the sock there.",
+      "gap": "where",
+      "fix": "under the chair"
+     },
+     {
+      "things": "a towel, a cup and a toy",
+      "say": "Please give the toy the thing.",
+      "gap": "what the thing is",
+      "fix": "the towel, so the toy can be tucked in"
+     }
+    ]
+   },
+   "materials": "{things}",
+   "setup": "lay them out in front of child | say first: if something is not clear, ask me; good listeners ask | mix in one or two clear requests, so that not every one is a riddle",
+   "ask": "say once, hands still, eyes on child: {say} | wait about ten seconds | when child asks, answer: {fix} | if child just takes one, ask: how did you know what I meant? | what is missing: {gap}",
+   "watch": [
+    {
+     "see": "asks which one, where, or what you mean",
+     "means": "may notice that something is missing",
+     "next": "say: good question, I did not tell you. then child gives you a riddle like this"
+    },
+    {
+     "see": "takes one straight away",
+     "means": "a sensible guess, and common",
+     "next": "say: I was thinking of something else. what could you have asked me?"
+    },
+    {
+     "see": "stops, looks from one to the other",
+     "means": "noticing has begun; the asking is still to come",
+     "next": "say: you look unsure. what do you need to know?"
+    },
+    {
+     "see": "holds up each one in turn",
+     "means": "asks without words",
+     "next": "answer, and give the words: you were asking me, this one?"
+    }
+   ],
+   "safety": "nothing sharp, hot or breakable"
+  },
+  {
+   "id": "build-what-i-build",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "first": [
+      "you tell first",
+      "your child tells first: you whisper one line at a time, and build only what child then says aloud"
+     ]
+    },
+    "rows": [
+     {
+      "lines": "The book lies flat. The cup stands on the book. The spoon is in the cup."
+     },
+     {
+      "lines": "The cup is upside down. The sock is on top of the cup. The spoon lies in front."
+     },
+     {
+      "lines": "The book lies open. The sock is on the open book. The cup stands behind the book."
+     }
+    ]
+   },
+   "materials": "two of each, one for you and one for child: a plastic cup, a spoon, a sock, a book | a big box, or one more book standing open, as a wall between you",
+   "setup": "sit side by side with the wall between you, so that in front and behind mean the same for both | neither can see the other side | in front: the side near you | {first}",
+   "ask": "the one who tells says each line once, and builds it too | to start with: {lines} | the listener may ask | lift the wall and compare | ask: where did we go different? was it the telling or the listening? | then make up a new one and swap",
+   "watch": [
+    {
+     "see": "it matches",
+     "means": "may have kept each part and its place",
+     "next": "use one more thing next time"
+    },
+    {
+     "see": "right things, wrong places",
+     "means": "the place words are the hard part",
+     "next": "do that line again, both looking"
+    },
+    {
+     "see": "asks: this way or that way?",
+     "means": "a good listener",
+     "next": "answer; say that the question helped"
+    },
+    {
+     "see": "when telling, says: put it here",
+     "means": "it is hard to know what the other cannot see",
+     "next": "say: I cannot see here. next to what?"
+    },
+    {
+     "see": "peeks",
+     "means": "wants to get it right",
+     "next": "fine for a first go; then turn the seats back to back"
+    }
+   ],
+   "safety": "plastic cup, empty | box: adult sets it so that it cannot fall"
+  },
+  {
+   "id": "that-was-not-it",
+   "can": "hold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "Nina lost a tooth. She put it in a little tin. Her brother took it to school, and the class counted twelve lost teeth that week.",
+      "right": "a little tin",
+      "wrong": "a teapot",
+      "same": "say \"Nina's tooth came out\" for \"Nina lost a tooth\""
+     },
+     {
+      "story": "A goat got into the bakery. It ate three rolls and a paper bag. The baker gave it a carrot and led it home.",
+      "right": "a carrot",
+      "wrong": "a shoe",
+      "same": "say \"took it home\" for \"led it home\""
+     },
+     {
+      "story": "Uncle Ray painted the gate green. A bird sat on it before it was dry. Now there is a small green bird track on the path.",
+      "right": "green",
+      "wrong": "orange",
+      "same": "say \"little\" for \"small\""
+     },
+     {
+      "story": "The bus stopped in the middle of the bridge. A duck was crossing with six ducklings. Everyone got out to watch.",
+      "right": "a duck",
+      "wrong": "a cow",
+      "same": "say \"in the middle\" as \"halfway across\""
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "sitting close, no pictures | tell it once: {story}",
+   "ask": "say: now I tell it again. shout stop if I get something wrong | second time say {wrong} in place of {right} wherever it comes, in the same voice | ask: what was it before? | answer: {right} | then tell it right, with other words that mean the same: {same} | ask: is it still the same story? why? | answer: yes, it means the same; a child who hears the new word has listened well",
+   "watch": [
+    {
+     "see": "stops you and says what it was",
+     "means": "may have kept the story in mind",
+     "next": "change two things next time"
+    },
+    {
+     "see": "stops you and cannot say what it was",
+     "means": "noticed that it was different",
+     "next": "tell the first one again, let child catch it"
+    },
+    {
+     "see": "lets it go by",
+     "means": "missed it, or was too polite to say",
+     "next": "use a sillier change; say that you need help to get it right"
+    },
+    {
+     "see": "stops you all the time",
+     "means": "stopping is the fun",
+     "next": "let the toy be the one who gets three stops"
+    },
+    {
+     "see": "likes the new one better",
+     "means": "is following well",
+     "next": "tell on from there, together"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "take-a-message",
+   "can": "carry",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "to": [
+      "somebody else at home, in the next room",
+      "you play a neighbor in the next room: say the message, then go there and put on another voice",
+      "a toy sits in the next room, and you listen from the door"
+     ]
+    },
+    "rows": [
+     {
+      "msg": "Supper will be late, because the oven was cold. Have an apple first.",
+      "core": "supper is late; have an apple"
+     },
+     {
+      "msg": "The blue chair is wet. Please sit on another one.",
+      "core": "the blue chair is wet; do not sit on it"
+     },
+     {
+      "msg": "We are leaving after lunch. Please bring a hat, because it is windy.",
+      "core": "leaving after lunch; bring a hat"
+     },
+     {
+      "msg": "The baby is asleep. Please close the door softly.",
+      "core": "baby asleep; close the door softly"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "{to} | tell child who it is for before you say it",
+   "ask": "say once: please tell them: {msg} | child goes and tells | then find out what got there: ask the one who was told, or go by what you heard yourself | what has to get there: {core} | own words are just as good",
+   "watch": [
+    {
+     "see": "the main thing gets there, in own words",
+     "means": "may have understood it, not only repeated it",
+     "next": "send a message with one part more"
+    },
+    {
+     "see": "only the last part gets there",
+     "means": "a lot to hold in mind",
+     "next": "a shorter one; or child says it once to you before going"
+    },
+    {
+     "see": "says it word for word, cannot say what it means",
+     "means": "has kept the sound of it",
+     "next": "ask: so what do they have to do?"
+    },
+    {
+     "see": "comes back to ask",
+     "means": "just what a good listener does",
+     "next": "tell it again, gladly"
+    },
+    {
+     "see": "forgets on the way",
+     "means": "something came in between",
+     "next": "draw one small picture to carry"
+    }
+   ],
+   "safety": "indoors, no stairs or doors to the street on the way | walk, clear floor"
+  },
+  {
+   "id": "in-one-breath",
+   "can": "main",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "Tess wanted to sleep, but the tap went drip, drip, drip. She put her hands over her ears. She hummed a song. Then she put a sponge under the tap, and it was quiet.",
+      "main": "a girl could not sleep because of a dripping tap, and a sponge fixed it",
+      "small": "the song, the hands over her ears"
+     },
+     {
+      "story": "The whole street was dark. No lamp, no fridge, no music. Mr. Ortiz brought out soup, the twins brought spoons, and everyone ate together under the stars.",
+      "main": "the power went out, and the neighbors ate together outside",
+      "small": "the spoons, the twins"
+     },
+     {
+      "story": "Bo the dog was afraid of the stairs. On Monday he did one step. On Tuesday he did two, and got a pat. By Sunday he ran all the way up and slept on the best rug.",
+      "main": "a dog was afraid of the stairs and learned to climb them bit by bit",
+      "small": "the rug, the pat"
+     }
+    ]
+   },
+   "materials": "a toy that comes late",
+   "setup": "tell it, no pictures: {story}",
+   "ask": "the toy comes in: I missed it! what was it about? tell me in one breath | answer, more or less: {main} | small things that are not the main thing: {small} | then the toy asks one question about it",
+   "watch": [
+    {
+     "see": "tells who and what happened, in a few words",
+     "means": "may be able to pick out what matters",
+     "next": "do the same with a book you both know"
+    },
+    {
+     "see": "tells every bit, one after another",
+     "means": "remembers well; choosing is the next step",
+     "next": "say: the toy has to go! only the most important bit"
+    },
+    {
+     "see": "tells one small thing",
+     "means": "it was the best bit for child",
+     "next": "say: that was in it. and what was the trouble?"
+    },
+    {
+     "see": "gives only a word, such as the tap, the soup or the dog",
+     "means": "a start",
+     "next": "ask: and what happened?"
+    },
+    {
+     "see": "would rather act it out",
+     "means": "shows that it was understood",
+     "next": "let child; you put it into one sentence"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "mostly-about",
+   "can": "topic",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "pickOne",
+   "items": 8,
+   "params": {
+    "sets": [
+     {
+      "id": "kite-story",
+      "yes": [
+       "kite"
+      ],
+      "no": {
+       "tree": "small-thing",
+       "dog": "last-thing-heard",
+       "drum": "not-in-story",
+       "bus": "not-in-story",
+       "shoe": "not-in-story",
+       "book": "not-in-story",
+       "bicycle": "not-in-story",
+       "snail": "not-in-story",
+       "rain": "not-in-story"
+      }
+     },
+     {
+      "id": "shoe-story",
+      "yes": [
+       "shoe"
+      ],
+      "no": {
+       "bed": "small-thing",
+       "chair": "small-thing",
+       "umbrella": "last-thing-heard",
+       "fish": "not-in-story",
+       "book": "not-in-story",
+       "rain": "not-in-story",
+       "bicycle": "not-in-story",
+       "kite": "not-in-story",
+       "snail": "not-in-story",
+       "drum": "not-in-story"
+      }
+     },
+     {
+      "id": "snail-story",
+      "yes": [
+       "snail"
+      ],
+      "no": {
+       "rock": "small-thing",
+       "leaf": "small-thing",
+       "moon": "last-thing-heard",
+       "bell": "not-in-story",
+       "shoe": "not-in-story",
+       "bicycle": "not-in-story",
+       "drum": "not-in-story",
+       "kite": "not-in-story",
+       "book": "not-in-story",
+       "rain": "not-in-story"
+      }
+     },
+     {
+      "id": "book-story",
+      "yes": [
+       "book"
+      ],
+      "no": {
+       "chair": "small-thing",
+       "bed": "small-thing",
+       "cat": "last-thing-heard",
+       "key": "not-in-story",
+       "rain": "not-in-story",
+       "kite": "not-in-story",
+       "shoe": "not-in-story",
+       "snail": "not-in-story",
+       "drum": "not-in-story",
+       "bicycle": "not-in-story"
+      }
+     },
+     {
+      "id": "drum-story",
+      "yes": [
+       "drum"
+      ],
+      "no": {
+       "tree": "small-thing",
+       "hat": "last-thing-heard",
+       "snail": "not-in-story",
+       "book": "not-in-story",
+       "rain": "not-in-story",
+       "bicycle": "not-in-story",
+       "kite": "not-in-story",
+       "shoe": "not-in-story"
+      }
+     },
+     {
+      "id": "rain-story",
+      "yes": [
+       "rain"
+      ],
+      "no": {
+       "bus": "small-thing",
+       "cup": "small-thing",
+       "frog": "last-thing-heard",
+       "apple": "not-in-story",
+       "shoe": "not-in-story",
+       "book": "not-in-story",
+       "snail": "not-in-story",
+       "kite": "not-in-story",
+       "drum": "not-in-story",
+       "bicycle": "not-in-story"
+      }
+     },
+     {
+      "id": "bicycle-story",
+      "yes": [
+       "bicycle"
+      ],
+      "no": {
+       "bell": "small-thing",
+       "cow": "last-thing-heard",
+       "kite": "not-in-story",
+       "shoe": "not-in-story",
+       "book": "not-in-story",
+       "rain": "not-in-story",
+       "drum": "not-in-story",
+       "snail": "not-in-story"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "odd two- and three-step requests, usual-reason traps, before and after, clues the story does not say": "covered by listening-comprehension",
+  "questions about a story, told or not told": "covered by asking-questions-about-stories",
+  "a full retelling": "covered by retelling-a-story",
+  "eye contact and sitting still as signs of listening": "they show manners, not understanding; some children listen better when they move or look away"
+ },
+ "lines": {
+  "kite-story": "A tree had caught Ana's kite. Dad shook a branch. Ana pulled the string. The wind gave a big puff, and it was free. A dog barked. what is this story mostly about?",
+  "kite-story.why": "all of it is about the kite: it was stuck and then it was free; the dog comes in only at the end",
+  "shoe-story": "Omar looked under the bed. He looked behind the chair. He hopped to the door on one foot, with only a sock on the other. There it was at last, beside the umbrella. what is this story mostly about?",
+  "shoe-story.why": "Omar was looking for his shoe the whole time; the umbrella was only beside it",
+  "snail-story": "A snail wanted to cross the path. Slowly it went round a rock. Slowly it went past a leaf. When the moon came up, it was across. what is this story mostly about?",
+  "snail-story.why": "the snail crosses the path all through the story",
+  "book-story": "Lily had read it three times. She read it on a chair. She read it in bed. She turned the last page and began again. Even the cat had to listen. what is this story mostly about?",
+  "book-story.why": "Lily reads the book again and again; the cat only listens at the end",
+  "drum-story": "Bang, bang! went Leo in the kitchen. Bang, bang! he went under the tree. Grandma laughed, put on her hat and marched behind him. what is this story mostly about?",
+  "drum-story.why": "Leo bangs the drum all through the story",
+  "rain-story": "It tapped on the roof of the bus. It ran down the windows. It filled an old cup in the yard. The frog was very happy. what is this story mostly about?",
+  "rain-story.why": "the rain falls on everything in the story; the frog comes only at the end",
+  "bicycle-story": "First the bell fell off Mia's bicycle. Then a wheel came off. Mia and Grandpa worked all day to mend it. Now she rides past the cow every morning. what is this story mostly about?",
+  "bicycle-story.why": "the bicycle breaks, is mended and is ridden again; the cow comes only at the end"
+ }
+}

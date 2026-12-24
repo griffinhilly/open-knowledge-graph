@@ -1,0 +1,160 @@
+{
+ "title": "Reading numbers 1 to 10",
+ "intro": "Your child is learning that a written number tells how many, even when nobody speaks. The word five, the sign 5 and five things belong together, however big, small, thin or fat the number is written.",
+ "errors": {
+  "next-door-number": {
+   "means": "Your child may know the order better than each sign, or be guessing.",
+   "next": "Use two cards that are neighbors, and name each while your child touches it."
+  },
+  "skips-the-gap": {
+   "means": "Your child may be going on from the end of the row, and not looking at the gap.",
+   "next": "Say the row aloud together and clap once for the gap."
+  },
+  "repeats-a-neighbor": {
+   "means": "Your child may be reading the row and not yet saying what is missing.",
+   "next": "Read the number before the gap, then say the one that comes after it."
+  },
+  "far-off": {
+   "means": "Your child may be guessing.",
+   "next": "Go back to numbers your child counts easily."
+  }
+ },
+ "tasks": {
+  "post-round": {
+   "title": "The letter carrier",
+   "materials": "Six sheets of paper as houses, numbered {houses}, big and dark. Seven folded papers as letters: one for each house and a second one for {twice}. Write the letters small, thin or in another color. Draw a line under each number, on houses and letters, to show which way up.",
+   "setup": "Put the houses about the room, not in counting order, the right way up and low enough to reach. Leave the letters in a mixed pile, numbers facing up.",
+   "say": "\"You are the letter carrier. Take one letter at a time to the house with the same number. Say the number at the door.\" At the end ask, \"Which house got two letters?\" The answer is {twice}.",
+   "watch": [
+    {
+     "see": "Finds the house and says the number.",
+     "means": "Your child may know the sign and its name.",
+     "next": "Send your child out with two letters at once."
+    },
+    {
+     "see": "Finds the house and does not say the number.",
+     "means": "Matching often comes before naming.",
+     "next": "At the door say together, \"A letter for number ...\""
+    },
+    {
+     "see": "Mixes up {pair}.",
+     "means": "These two look alike. This is common.",
+     "next": "Lay the letter beside both houses and ask what is different."
+    },
+    {
+     "see": "Delivers anywhere and runs on.",
+     "means": "The running around may be the fun part.",
+     "next": "Live in one house yourself and ask, \"Is this one for me?\""
+    }
+   ],
+   "safety": "Clear the floor and check that feet will not slip. Papers on the floor can slip, so tape them down or prop them up. Paper is not for a child who mouths things."
+  },
+  "two-that-belong": {
+   "title": "Two that belong",
+   "materials": "Eight paper cards, all the same size. Write the numbers {nums} on four. On the other four draw that many big dots, spread about and not as on a die. Draw a line under each number to show which way up.",
+   "setup": "Turn all the cards face down and mix them, numbers on the left and dots on the right.",
+   "say": "Play as one team. Turn over one card from each side and ask, \"How many dots? Which number is that? Do we keep these two, or turn them back?\" A pair with the same amount stays face up. Others go back face down. Go on until all are paired.",
+   "watch": [
+    {
+     "see": "Counts the dots, then looks at the number.",
+     "means": "Your child may link the sign and the amount.",
+     "next": "Next time say the number first, then look for its dots."
+    },
+    {
+     "see": "Knows the small ones at a glance and counts the big ones.",
+     "means": "This is usual: up to three can often be seen at once.",
+     "next": "It is fine as it is. Add another pair."
+    },
+    {
+     "see": "Says two belong together when they do not.",
+     "means": "Your child may have missed a dot, or not know this number yet.",
+     "next": "Touch each dot together, then say the name of the number."
+    },
+    {
+     "see": "Forgets where the cards were.",
+     "means": "Remembering places is another skill.",
+     "next": "Play with all the cards face up."
+    }
+   ],
+   "safety": "Paper cards are not for a child who mouths things."
+  },
+  "check-the-bag": {
+   "title": "Toy packed the bag",
+   "materials": "An open cloth or paper bag, a soft toy and a written list: {list}. Draw the thing beside each number. In the bag, put {bag}. Spare things, kept aside: {spare}.",
+   "setup": "Tell your child that Toy packed the bag from the list, and made one mistake.",
+   "say": "Give your child the list and the bag. \"Toy packed this, and one thing went wrong. Find out what, and mend it.\" Then, \"How did you find it?\" Here is the answer: {ans}.",
+   "watch": [
+    {
+     "see": "Checks each thing against its number and mends the wrong one.",
+     "means": "Your child may use the written number as a message.",
+     "next": "Let your child write or draw a list for you to pack."
+    },
+    {
+     "see": "Counts well and does not look at the list.",
+     "means": "Your child may count without using the sign.",
+     "next": "Point to one number and ask, \"What does this one tell us?\""
+    },
+    {
+     "see": "Reads a number as another one.",
+     "means": "This sign may be new, or look like another.",
+     "next": "Say its name and go on with the game."
+    },
+    {
+     "see": "Finds the wrong one and is not sure how to mend it.",
+     "means": "Knowing how many is one step, and making it right is another.",
+     "next": "Ask, \"Too many, or not enough?\""
+    }
+   ],
+   "safety": "No plastic bag, and no bag over a head. Use things too big to swallow, and a cup that does not break.",
+   "values": {
+    "one spoon too many: take one out": "one spoon too many, so take one out",
+    "one sock is missing: put one in": "one sock is missing, so put one in",
+    "one block is missing: put one in": "one block is missing, so put one in",
+    "one block too many: take one out": "one block too many, so take one out"
+   }
+  },
+  "secret-number": {
+   "title": "The secret number",
+   "materials": "Number cards 1 to 10, with a line under each to show which way up, and ten folded papers with the same numbers, also with a line under each.",
+   "setup": "Lay the cards face up, mixed, where you both can see them. Your child draws one folded paper and looks at it in secret.",
+   "say": "\"Do not tell me the number, and do not point. Give me a clue {kind}.\" Guess by touching a card, and think aloud. Your child says whether you are right, and gives another clue if not. Clues worth hearing: {eg}. If no clue of this kind fits the number, draw another paper.",
+   "watch": [
+    {
+     "see": "Gives a clue that fits the number.",
+     "means": "Your child may know more about it than its name.",
+     "next": "Ask for a second clue of another kind."
+    },
+    {
+     "see": "Says the number at once.",
+     "means": "Keeping a secret is hard.",
+     "next": "Laugh, let your child draw a new one, and give the clues yourself this time."
+    },
+    {
+     "see": "Gives a clue that fits another number.",
+     "means": "Your child may have misread the paper, or miscounted.",
+     "next": "Look at the secret together after the round."
+    },
+    {
+     "see": "Cannot think of a clue.",
+     "means": "Your child may know the number, and not how to talk about it.",
+     "next": "Take a turn first, so your child hears some clues."
+    }
+   ],
+   "safety": "Paper is not for a child who mouths things.",
+   "values": {
+    "about something there is that many of": "using something we have that many of",
+    "it comes just after 6; it is before 3": "\"it comes just after 6\" or \"it is before 3\"",
+    "it has two loops; it is only a straight line; it is made of two signs": "\"it has two loops\", \"it is only a straight line\" or \"it is made of two signs\"",
+    "as many as my feet; as many as the chairs in our kitchen": "\"as many as my feet\" or \"as many as the chairs in our kitchen\""
+   }
+  },
+  "hear-it-among-neighbors": {
+   "title": "Hear it, tap it",
+   "about": "Your child hears a number from 1 to 10 and taps it among numbers that are close to it in the count."
+  },
+  "what-is-missing": {
+   "title": "The missing number",
+   "about": "Your child picks the number missing from a short row of numbers between 1 and 10."
+  }
+ }
+}

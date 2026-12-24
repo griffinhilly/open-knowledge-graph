@@ -1,0 +1,396 @@
+{
+ "topic": "comfort-objects-and-routines",
+ "understand": {
+  "object": "a comfort thing = something a person likes to have near when tired, sad or in a new place: a blanket, a soft toy, a T-shirt that smells of home",
+  "routine": "a routine = a few things done in much the same order, so that a person can tell what comes next",
+  "change": "a routine may change a little and still be the routine; telling child about a change beforehand can help",
+  "differ": "many children have a comfort thing, many never do, and both are ordinary | it can also be a song, a place or a person | big ones and grown-ups may have one too",
+  "adult": "never take it away as a punishment, never use it as a prize, never laugh at it | child decides who may hold it",
+  "no_promise": "it may help or not; the feeling may stay",
+  "how_sure": "children with a regular bedtime routine sleep better on the whole, in large surveys that cannot show the cause alone; beyond sleep the evidence is thinner | how many children have a comfort thing differs a lot between countries"
+ },
+ "can": {
+  "next": {
+   "claim": "produce",
+   "does": "says or does the next step of an everyday routine"
+  },
+  "change": {
+   "claim": "transfer",
+   "does": "finds what can stay the same when a routine changes"
+  },
+  "without": {
+   "claim": "explain",
+   "does": "finds something that might help a toy whose comfort thing is not there"
+  },
+  "differ": {
+   "claim": "explain",
+   "does": "lets a toy have its own comfort thing, or none"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "tells or shows what child likes to have near, if child wants to"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "makes a small routine with the adult"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "what-do-we-do-now",
+   "can": "next",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "routine": [
+      "getting ready to go out",
+      "coming home and through the door",
+      "getting ready for bed",
+      "getting ready to eat"
+     ]
+    }
+   },
+   "materials": "whatever that routine needs",
+   "setup": "a real, ordinary day | {routine} | do the first two steps just as you always do | then stop, with nothing in your hands and no look toward the next thing",
+   "ask": "say: now I am stuck; what do we do now? | wait for about five slow breaths | child may say it, fetch it or do it | the answer is what you do in your home, no other order is better | go on with it at once",
+   "watch": [
+    {
+     "see": "says or does your usual next step",
+     "means": "may hold the order in mind",
+     "next": "stop one step later tomorrow, or ask: and what comes after that?"
+    },
+    {
+     "see": "says a step that comes later",
+     "means": "knows a part of it, not yet its place",
+     "next": "say: yes, that comes too; first this, then that"
+    },
+    {
+     "see": "looks at you and waits",
+     "means": "may be used to you leading, or may not see what you ask",
+     "next": "put out two real things: which one now?"
+    },
+    {
+     "see": "says nothing fits, that it is different every day, or tells how it goes in another home or at preschool",
+     "means": "may be quite right",
+     "next": "choose two or three steps you could keep the same from now on"
+    },
+    {
+     "see": "wants to skip a step",
+     "means": "knows the order well enough to bargain",
+     "next": "say: you know it well; this one stays, and you may choose the next song or book"
+    }
+   ],
+   "safety": "stop only where it is safe to wait: no running water, child not in or near a bath, street door shut, nothing hot in reach"
+  },
+  {
+   "id": "tonight-is-different",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "change": "the storybook was left on the bus",
+      "idea": "tell the story without the book"
+     },
+     {
+      "change": "there is no water for a wash",
+      "idea": "wipe Pip with a dry cloth, then go on as always"
+     },
+     {
+      "change": "it is very late, and there is time for only one thing",
+      "idea": "choose the song, and sing it on the way to bed"
+     },
+     {
+      "change": "Pip is sleeping in a new place",
+      "idea": "the same song and the same story, in the new room"
+     }
+    ]
+   },
+   "materials": "a toy as Pip | a small dry cloth to wash Pip | an empty cup as the wash bowl | a book | a cushion as the bed",
+   "setup": "say: every evening Pip has a wash, a story, a song and bed | act it out once, quickly | say: but tonight {change}",
+   "ask": "ask: what can still be the same for Pip tonight? what could be done another way? | child acts it out | one idea: {idea} | many answers fit",
+   "watch": [
+    {
+     "see": "keeps something the same, or finds another way to do a step",
+     "means": "sees that a routine can bend",
+     "next": "ask: who should tell Pip about it before it starts?"
+    },
+    {
+     "see": "says Pip cannot go to bed now",
+     "means": "it may feel as if one missing part breaks the whole",
+     "next": "say: Pip feels that too; then start: what could Pip do first?"
+    },
+    {
+     "see": "says Pip is sad or cross about it",
+     "means": "a true part of the story",
+     "next": "say: yes, Pip wanted it the old way; what might help?"
+    },
+    {
+     "see": "makes a wild new evening",
+     "means": "is enjoying the change",
+     "next": "play it; then ask: which bit would Pip know from before?"
+    }
+   ],
+   "safety": "cloth not over a face or round a neck | toy bedding is for the toy; a baby under 12 months sleeps with nothing soft in the crib: no toy, blanket or pillow; if an older child lays a toy or blanket beside a baby, take it out"
+  },
+  {
+   "id": "blanket-is-not-here",
+   "can": "without",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "it is wet from the wash, and it needs all night to dry",
+      "idea": "go and see it hanging there, and hold another cloth for tonight"
+     },
+     {
+      "event": "it was left at a friend's home, and it comes back tomorrow",
+      "idea": "call the friend, and choose something else for tonight"
+     },
+     {
+      "event": "it is lost, and nobody can find it",
+      "idea": "talk about it, draw it, and sit close together"
+     },
+     {
+      "event": "it has a big hole, and it needs mending",
+      "idea": "watch from beside while a grown-up mends it, and hold it when the needle is put away"
+     }
+    ]
+   },
+   "materials": "a toy as Pip | a small cloth as Pip's blanket | a second toy as the grown-up",
+   "setup": "say: Pip loves this little blanket | but now {event} | hide the cloth | Pip says: I want my blanket!",
+   "ask": "ask: how might that be for Pip? | then: what could help until it is back, or if it does not come back? show me | child plays Pip or the grown-up | one idea: {idea} | give back no blanket by magic unless child does it",
+   "watch": [
+    {
+     "see": "finds something that might help, such as another cloth, a hug, a song or going to look",
+     "means": "has an idea for a time without it",
+     "next": "Pip tries it and says: I still miss it, and this helps a bit"
+    },
+    {
+     "see": "says get a new one",
+     "means": "one way",
+     "next": "ask: would it be the same to Pip? both answers are fine"
+    },
+    {
+     "see": "says Pip does not need it",
+     "means": "may have heard that said",
+     "next": "Pip says: I would like it all the same; what could I do?"
+    },
+    {
+     "see": "brings the blanket back",
+     "means": "wants a good end",
+     "next": "fine; Pip hugs it; ask: what did Pip do while it was away?"
+    },
+    {
+     "see": "gets upset, or runs for own comfort thing",
+     "means": "the story is close to home",
+     "next": "stop the story; let child hold it"
+    }
+   ],
+   "safety": "cloth not over a face or round a neck | choose another card if child has just lost own comfort thing"
+  },
+  {
+   "id": "mo-says-that-is-for-babies",
+   "can": "differ",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "scene": "Pip carries an old blanket everywhere",
+      "says": "only babies carry a blanket about!",
+      "answer": "no; people of any age may have something they like to hold"
+     },
+     {
+      "scene": "Mo has a soft bear, and Pip has none",
+      "says": "something is wrong with you, everybody has one!",
+      "answer": "no; many people have none, and they are fine"
+     },
+     {
+      "scene": "Pip likes to hold a big smooth wooden spoon when tired",
+      "says": "that is not soft, so it does not count!",
+      "answer": "it counts if Pip likes it"
+     },
+     {
+      "scene": "Pip hums one little song when a room is new",
+      "says": "a song is not a thing, that is silly!",
+      "answer": "a song can do the same job, and you have it with you"
+     }
+    ]
+   },
+   "materials": "two toys, Pip and Mo",
+   "setup": "say: {scene} | Mo says: {says}",
+   "ask": "ask: what would you tell the two of them? | child tells them, or lets the toys do it | one answer: {answer}",
+   "watch": [
+    {
+     "see": "lets Pip and Mo each have it their own way",
+     "means": "accepts that people differ",
+     "next": "ask: what could Mo say in place of that?"
+    },
+    {
+     "see": "agrees with Mo",
+     "means": "may have heard it from someone",
+     "next": "say: I know grown-ups who have one too | tell a true one of yours if you have it"
+    },
+    {
+     "see": "is cross with Mo",
+     "means": "stands by Pip",
+     "next": "ask: what does Pip want to tell Mo?"
+    },
+    {
+     "see": "tells about own thing",
+     "means": "it is close to child",
+     "next": "listen; leave the toys"
+    }
+   ],
+   "safety": "if child copies it: a blanket or cloth never round a neck or over a face; no wooden spoon in the mouth, and no walking or running with it"
+  },
+  {
+   "id": "meet-my-special-thing",
+   "can": "own",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "me",
+      "a soft toy that has just moved in",
+      "someone you both like, on the phone"
+     ],
+     "ask": [
+      "what is it like when it is near?",
+      "how did you come to like it?",
+      "when do you like to have it near?"
+     ]
+    }
+   },
+   "materials": "child's own special thing, if there is one | for a call: a phone",
+   "setup": "ask child first: would you like to? | only things child wants to show or name",
+   "ask": "say: would you like to tell {who} about something you like to have near? it may be a thing, a place, a song or a person, or nothing at all | then: {ask} | adult tells own first if child likes that | nobody touches it without child's yes",
+   "watch": [
+    {
+     "see": "tells or shows",
+     "means": "lets you see what is dear",
+     "next": "say back one thing you heard; hand nothing round"
+    },
+    {
+     "see": "has nothing like that",
+     "means": "ordinary",
+     "next": "say: some people do, some do not; is there a spot you like to sit?"
+    },
+    {
+     "see": "hides it or says no",
+     "means": "it is private",
+     "next": "say: ok, that is yours"
+    },
+    {
+     "see": "suddenly clings to it far more than before, for many days",
+     "means": "something may be new or hard, or child may be getting ill",
+     "next": "let child have it; stay near; talk to child's doctor if it goes on or worries you"
+    },
+    {
+     "see": "names a person who is away or has died",
+     "means": "may be missing them",
+     "next": "say: you like them near; stay close; promise no visit you cannot keep"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no score | a comfort thing has no cord, ribbon, button battery or part that could come off; mend or put away a torn one | nothing round a neck, and no long strap | a baby under 12 months sleeps with nothing soft in the crib: no toy, blanket or pillow; if an older child lays a toy or blanket beside a baby, take it out"
+  },
+  {
+   "id": "our-little-routine",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "moment": [
+      "when we say goodbye in the morning",
+      "when we see each other again",
+      "before the light goes out"
+     ],
+     "move": [
+      "two squeezes of the hand",
+      "a wave with both hands",
+      "tapping elbows",
+      "drawing a tiny circle in your own palm"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "a calm time, not the moment itself | this is for: {moment} | keep it short: three small parts",
+   "ask": "say: let us make up something that we always do {moment} | one part is a move, one is a word, one is up to you | an idea for the move: {move} | child is the boss: child says what you do, and in which order | try it twice | then do it for real, the same way for some days | child may change it",
+   "watch": [
+    {
+     "see": "makes up parts and leads you",
+     "means": "likes having a hand in what comes next",
+     "next": "do it just as child said, every time you can"
+    },
+    {
+     "see": "makes it very long",
+     "means": "it is a fine game",
+     "next": "say: which three are for every day? the rest is for weekends"
+    },
+    {
+     "see": "wants yours, not own",
+     "means": "fine",
+     "next": "you make it; child chooses the last part"
+    },
+    {
+     "see": "is still sad or cross at the real moment",
+     "means": "the routine does not take a feeling away",
+     "next": "do it anyway, gently, and stay a moment"
+    },
+    {
+     "see": "has had enough of it after some days",
+     "means": "it has done its work, or never fitted",
+     "next": "change it or drop it"
+    }
+   ],
+   "safety": "ask before any touch; child may always choose a move without touch | tell the truth about when you will be back; do not slip away"
+  }
+ ],
+ "left_out": {
+  "putting a toy to bed in the right order": "sleep-and-rest has it",
+  "box of things for hard days": "calming-down-strategies has it",
+  "order of a whole day in pictures": "time-sequencing-daily-events has it",
+  "giving up a comfort thing": "the family's own matter; no date is right for all",
+  "score or sticker for managing without it": "turns comfort into a test",
+  "any screen task": "what comforts a child has no key"
+ }
+}

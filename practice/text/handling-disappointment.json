@@ -1,0 +1,177 @@
+{
+ "title": "Disappointment",
+ "intro": "Your child is learning that being disappointed means feeling let down because something hoped for did not come. It may hurt a lot or a little, and there are things that can help.",
+ "errors": {
+  "mixes-before-and-after": {
+   "means": "Both feel bad.",
+   "next": "Ask, \"Has it happened already?\""
+  },
+  "mixes-let-down-and-stuck": {
+   "means": "The words are often used for both.",
+   "next": "Ask, \"Is there still something to try with your hands?\""
+  },
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and say what makes it belong there."
+  }
+ },
+ "tasks": {
+  "what-is-going-on": {
+   "title": "What is going on?",
+   "about": "This checks whether your child can tell a hope that fell through from a worry and from being stuck."
+  },
+  "the-best-part": {
+   "title": "The best part",
+   "materials": "Paper and a pencil.",
+   "setup": "Say, \"{story}\"",
+   "say": "Ask, \"What might {who} have looked forward to most?\" Find three different things. For each ask, \"Is that gone, or could it come in another way?\" Some ideas: {ideas}. Then ask, \"What if {who} does not want any of that today?\" That is all right. First comes a while of being sad, and ideas can wait. Ask, \"What would not help to hear now?\"",
+   "watch": [
+    {
+     "see": "Finds a part that can be saved, and a part that is gone.",
+     "means": "Your child may see a plan in pieces.",
+     "next": "Ask, \"Which one would you try for first?\""
+    },
+    {
+     "see": "Jumps to a solution.",
+     "means": "Your child wants it to be good again.",
+     "next": "Ask, \"What about the sad part? May it stay for a while?\""
+    },
+    {
+     "see": "Says, \"It is all ruined.\"",
+     "means": "That is how it feels in the first hour.",
+     "next": "Say, \"It may feel like that. Let us leave the paper here and look at it later.\""
+    },
+    {
+     "see": "Says it is not so bad, since others have it worse.",
+     "means": "Your child may have heard that often.",
+     "next": "Say, \"Somebody else's trouble does not make this one smaller.\""
+    }
+   ],
+   "safety": "Use stories only. Do not say \"Cheer up\" or \"At least.\""
+  },
+  "a-line-through-the-week": {
+   "title": "A line through the week",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw a line from left to right with the days on it, {days}. Up means very let down, and down means hardly at all. Say, \"{story}\"",
+   "say": "Each of you draws how it might go for {who}, without looking at the other's line. Compare and ask, \"Where do they differ? What might make the line go up again on some day?\" One answer: {again}. Ask, \"What might bring it down?\" Say, \"No line is the right one. It can go faster or slower, and it can come back for a while.\"",
+   "watch": [
+    {
+     "see": "Draws ups and downs and gives reasons.",
+     "means": "Your child may know that feelings move.",
+     "next": "Ask, \"What could a friend do on the worst day?\""
+    },
+    {
+     "see": "Draws a line that never goes down.",
+     "means": "It can feel endless.",
+     "next": "Ask, \"How was it with something from last year?\" If your child's own line looks like that for weeks, talk with your child's doctor."
+    },
+    {
+     "see": "Draws it down to nothing at once.",
+     "means": "Your child thinks one has to be over it, or it is so for them.",
+     "next": "Say, \"That can be. For others it takes longer.\""
+    },
+    {
+     "see": "Begins to draw their own line.",
+     "means": "Your child has something in mind.",
+     "next": "Let your child. Ask nothing, or ask only, \"Do you want to tell me about it?\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use stories first. Use your child's own things only if your child wants to.",
+   "values": {
+    "somebody asks: and, how was it?": "somebody asks, \"And how was it?\""
+   }
+  },
+  "bad-luck-or-broken-word": {
+   "title": "Bad luck or broken word?",
+   "materials": "Nothing.",
+   "setup": "Say, \"{story}\"",
+   "say": "Ask, \"Was that bad luck, or did somebody break a promise? What would you like to know before you say?\" Our thoughts: {think}. Ask, \"What could {who} say, and to whom?\" One way: {say} Say, \"A child does not have to be good at being let down by grown-ups.\"",
+   "watch": [
+    {
+     "see": "Asks what happened before.",
+     "means": "Your child looks at the pattern.",
+     "next": "Ask, \"What would a good excuse sound like, and what would come after it?\""
+    },
+    {
+     "see": "Says {who} must understand it.",
+     "means": "Your child wants to be fair to the grown-up.",
+     "next": "Say, \"{who} can understand it and still be sad or cross.\""
+    },
+    {
+     "see": "Says, \"They never keep their word.\"",
+     "means": "Your child may be speaking of somebody they know.",
+     "next": "Listen, and do not defend anybody at once. Ask, \"What would you like me to do?\""
+    },
+    {
+     "see": "Asks whether you do that too.",
+     "means": "Your child trusts you with a hard question.",
+     "next": "Answer truthfully. If you did, say what you will do about it, something small and sure."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Make no promise in this talk that you cannot keep.",
+   "values": {
+    "I looked for you the whole time; can you come next Saturday?": "\"I looked for you the whole time. Can you come next Saturday?\"",
+    "when you say maybe, I hope for it very much; can you tell me when you know?": "\"When you say maybe, I hope for it very much. Can you tell me when you know?\"",
+    "if she feels safe with him: you said it four times; I do not believe it any more, and that hurts; or she tells another grown-up: it makes me sad each time": "if Eva feels safe with him, \"You said it four times. I do not believe it anymore, and that hurts.\" Or Eva tells another grown-up, \"It makes me sad each time.\""
+   }
+  },
+  "a-small-one-of-mine": {
+   "title": "A small one of mine",
+   "materials": "Nothing.",
+   "setup": "Do this {when}. Do not choose a time when your child has just been let down.",
+   "say": "Begin with a small one of your own, such as this: {mine}. Say what you had hoped for, how it was, and what you did, also if it did not help. Then ask, \"Would you like to tell one? No is fine.\" If your child tells, listen. Say back what your child had hoped for. Give no advice unless your child asks for it.",
+   "watch": [
+    {
+     "see": "Tells one.",
+     "means": "Your child trusts you.",
+     "next": "Say, \"You really wanted that.\" Ask, \"Would you like an idea, or just that I know?\""
+    },
+    {
+     "see": "Tells a big one.",
+     "means": "Your child needs time.",
+     "next": "Stay, put other things away, and ask, \"What would help now?\""
+    },
+    {
+     "see": "Says no, or changes the subject.",
+     "means": "Your child does not want to now.",
+     "next": "Leave it. You have shown how it can be told."
+    },
+    {
+     "see": "Says, \"I never hope for anything.\"",
+     "means": "Your child may be protecting themselves.",
+     "next": "Say, \"That sounds as if you have been let down a lot. I am glad you tell me.\" Keep an eye on it. If it lasts two weeks, or nothing is fun any more, call your child's doctor."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "Says they want to die, or want to hurt themselves.",
+     "means": "Some young children do say this. It does not always mean what an adult would mean. Always take it seriously, also when it seems a joke.",
+     "next": "If your child has hurt themselves or is in danger now, call 911 or go to the emergency room now. If your child may have swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if your child is hard to wake, has a seizure or struggles to breathe. Then stay calm and keep your child with you. Do not leave your child alone. Say, \"I am glad you told me. I will help you.\" Ask once, calmly, in plain words: \"What do you mean? What made you feel like that?\" Do not say, \"You do not mean that.\" In the US, call or text 988, day or night, for advice as a parent or carer. Call your child's doctor today. With your child beside you, or with another grown-up's help, put out of reach all medicines, cleaning products, sharp things, cords, ropes and belts. Guns: keep them out of the home if possible. If not, keep them unloaded and locked, with the bullets locked apart."
+    }
+   ],
+   "safety": "Tell no grown-up worries that your child would have to carry.",
+   "values": {
+    "while you wash up together": "while you wash dishes together"
+   }
+  }
+ },
+ "lines": {
+  "going": "What is going on here? Tap one. Then tap the check mark.",
+  "going.fell": "Something was hoped for, and now it is clear that it will not come this time. Many people feel let down.",
+  "going.may": "It has not happened yet, and nobody knows how it will be. Many people feel worried.",
+  "going.stuck": "Somebody is in the middle of doing it and something is in the way. Many people get annoyed."
+ }
+}

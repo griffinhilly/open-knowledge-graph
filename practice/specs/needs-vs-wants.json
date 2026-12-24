@@ -1,0 +1,510 @@
+{
+ "topic": "needs-vs-wants",
+ "understand": {
+  "need": "a need is something people must have to stay alive and well: water, enough food, a safe place to be, clothes against cold and sun, sleep, care when they are ill",
+  "want": "a want is something we would like to have and can live well without; wishing hard does not turn it into a need, and there is nothing bad about wants",
+  "line": "the line is not sharp: a phone, a car, a bike, a haircut; it depends on who, where and when, and thoughtful people disagree",
+  "both": "one need can be met in many ways: any warm coat keeps you warm",
+  "choose": "money, time and room run out, so we choose; what we give up is the price of the choice",
+  "not": "what a family can buy says nothing about how good or careful it is"
+ },
+ "can": {
+  "clear": {
+   "claim": "recognize",
+   "does": "tells clear needs from clear wants"
+  },
+  "cost": {
+   "claim": "recognize",
+   "does": "works out what a choice costs and what is left"
+  },
+  "depends": {
+   "claim": "explain",
+   "does": "says on what it depends and argues both sides"
+  },
+  "pack": {
+   "claim": "transfer",
+   "does": "chooses what matters most when there is room for only a few things"
+  },
+  "ways": {
+   "claim": "produce",
+   "does": "finds several ways to meet one need"
+  }
+ },
+ "errors": {
+  "strong-wish-is-need": {
+   "looks": "calls something a need because somebody wishes for it very much",
+   "suggests": "in everyday talk we say I need it for both",
+   "next": "ask: what happens to the body without it?"
+  },
+  "dislike-is-want": {
+   "looks": "calls a need a want because nobody likes it, or because it is cheap or free",
+   "suggests": "may be going by joy or by price",
+   "next": "ask: can one stay well without it?"
+  },
+  "names-what-was-chosen": {
+   "looks": "names what was chosen, not what was given up",
+   "suggests": "may not yet see the thing left behind as part of the choice",
+   "next": "ask: what could they have had instead?"
+  },
+  "choice-costs-nothing": {
+   "looks": "says nothing was given up",
+   "suggests": "may think only of money",
+   "next": "ask: what else could they have done with that hour, or that money?"
+  },
+  "forgets-a-part": {
+   "looks": "leaves out one of the amounts",
+   "suggests": "may have stopped one step early",
+   "next": "write each amount down and add them one by one"
+  },
+  "wants-are-bad": {
+   "looks": "says it is because wants are bad",
+   "suggests": "may have learned needs good, wants bad",
+   "next": "ask: is there anything wrong with the game?"
+  },
+  "same-for-everybody": {
+   "looks": "says it is the same for everybody",
+   "suggests": "may take the lists in books for the whole truth",
+   "next": "ask: how does each of them get there?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "must-have-or-nice",
+   "can": "clear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "need",
+    "groups": {
+     "n": "people must have it",
+     "w": "nice to have"
+    },
+    "items": [
+     {
+      "t": "clean water to drink",
+      "g": "n"
+     },
+     {
+      "t": "enough food",
+      "g": "n"
+     },
+     {
+      "t": "a safe, dry place to sleep",
+      "g": "n"
+     },
+     {
+      "t": "clothes that keep out the winter cold",
+      "g": "n"
+     },
+     {
+      "t": "sleep, even when one would like to stay up",
+      "g": "n",
+      "e": {
+       "w": "dislike-is-want"
+      }
+     },
+     {
+      "t": "bitter medicine for a dangerous illness",
+      "g": "n",
+      "e": {
+       "w": "dislike-is-want"
+      }
+     },
+     {
+      "t": "air to breathe, though it is free",
+      "g": "n",
+      "e": {
+       "w": "dislike-is-want"
+      }
+     },
+     {
+      "t": "a second video game",
+      "g": "w"
+     },
+     {
+      "t": "a gold watch",
+      "g": "w"
+     },
+     {
+      "t": "a sixth pair of sneakers",
+      "g": "w"
+     },
+     {
+      "t": "a toy somebody has wished for all year",
+      "g": "w",
+      "e": {
+       "n": "strong-wish-is-need"
+      }
+     },
+     {
+      "t": "a ride at the fair that all the friends love",
+      "g": "w",
+      "e": {
+       "n": "strong-wish-is-need"
+      }
+     },
+     {
+      "t": "a TV as big as a wall",
+      "g": "w"
+     },
+     {
+      "t": "the newest stickers, which everybody in class has",
+      "g": "w",
+      "e": {
+       "n": "strong-wish-is-need"
+      }
+     },
+     {
+      "t": "a doctor for somebody who is badly hurt",
+      "g": "n"
+     },
+     {
+      "t": "somebody to look after a baby",
+      "g": "n"
+     },
+     {
+      "t": "candy after dinner",
+      "g": "w",
+      "e": {
+       "n": "strong-wish-is-need"
+      }
+     },
+     {
+      "t": "music at breakfast",
+      "g": "w"
+     },
+     {
+      "t": "a clean toilet, though few people talk about it",
+      "g": "n",
+      "e": {
+       "w": "dislike-is-want"
+      }
+     },
+     {
+      "t": "a plastic ring that costs ten cents",
+      "g": "w",
+      "e": {
+       "n": "wrong-group"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-it-cost",
+   "can": "cost",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "cost",
+    "items": [
+     {
+      "id": "ball",
+      "show": "Ben has $10. The ball costs $8, and the book costs $7. He would like both. He buys the ball.",
+      "a": "the book",
+      "no": {
+       "the ball": "names-what-was-chosen",
+       "nothing": "choice-costs-nothing"
+      }
+     },
+     {
+      "id": "three",
+      "show": "Mia has $12. Bread costs $4, the bus home $3, and a toy $6.",
+      "a": "No, she is $1 short.",
+      "no": {
+       "Yes, and $1 is left.": "forgets-a-part",
+       "Yes, and $2 are left.": "forgets-a-part"
+      }
+     },
+     {
+      "id": "left",
+      "show": "Mia has $12. First she pays $4 for bread and $3 for the bus home.",
+      "a": "$5",
+      "no": {
+       "$8": "forgets-a-part",
+       "$9": "forgets-a-part"
+      }
+     },
+     {
+      "id": "pool",
+      "show": "On Saturday morning Leo can go to the pool or help his friend build a cart. He goes to the pool. It is free.",
+      "a": "building the cart",
+      "no": {
+       "the pool": "names-what-was-chosen",
+       "nothing, it was free": "choice-costs-nothing"
+      }
+     },
+     {
+      "id": "vote",
+      "show": "The class has one hour. The film takes an hour, and the game takes an hour. Most vote for the game.",
+      "a": "the film",
+      "no": {
+       "the game": "names-what-was-chosen",
+       "nothing": "choice-costs-nothing"
+      }
+     },
+     {
+      "id": "kite",
+      "show": "Ada saves $2 a week for a kite. After three weeks she takes $4 for ice cream with a friend.",
+      "a": "$2",
+      "no": {
+       "$6": "forgets-a-part",
+       "$4": "names-what-was-chosen"
+      }
+     },
+     {
+      "id": "coat",
+      "show": "Sam has money for one thing. It is January, and his only coat is torn. He also wants a game. He picks a coat.",
+      "a": "Cold can harm him now.",
+      "no": {
+       "Games are bad for children.": "wants-are-bad",
+       "He never liked the game.": "names-what-was-chosen"
+      }
+     },
+     {
+      "id": "car",
+      "show": "The Bell family lives next to a bus stop. The Hill family lives 20 miles from a doctor, and no bus goes there.",
+      "a": "the Hill family",
+      "no": {
+       "the Bell family": "names-what-was-chosen",
+       "both just the same": "same-for-everybody"
+      }
+     },
+     {
+      "id": "tree",
+      "show": "There is room for one tree. A pear tree gives fruit in some years’ time. A willow gives shade sooner. They plant the pear.",
+      "a": "shade soon",
+      "no": {
+       "pears later": "names-what-was-chosen",
+       "nothing": "choice-costs-nothing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "it-depends-on",
+   "can": "depends",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a phone",
+      "a": "a want, because people lived without phones for thousands of years",
+      "b": "a need, because today one gets work, help and doctors by phone",
+      "on": "who has it, whether there is another way to call for help, what kind of phone"
+     },
+     {
+      "thing": "soap",
+      "a": "a need, because it keeps germs from spreading",
+      "b": "a want, because nobody dies on a day without it",
+      "on": "plain soap or a fancy one, one day or a year"
+     },
+     {
+      "thing": "eyeglasses",
+      "a": "a want, because they are not food, water or a home",
+      "b": "a need, because without them some people cannot cross a street safely",
+      "on": "how well a person sees without them"
+     },
+     {
+      "thing": "time to play",
+      "a": "a need, because children grow, learn and make friends by playing",
+      "b": "a want, because one can live without it",
+      "on": "what well means: only alive, or also growing and glad"
+     },
+     {
+      "thing": "a bicycle",
+      "a": "a want, because it is for fun",
+      "b": "a need, because it may be the only way to get to work or school",
+      "on": "how far it is, and whether there is a bus"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "the thing: {thing} | two people talk about it | one says: {a} | the other says: {b}",
+   "ask": "ask: what is right in each? | then: on what does it depend? | for example on: {on} | child makes up one person for whom it is a need and one for whom it is a want | there is no key for this one; the reasons count",
+   "watch": [
+    {
+     "see": "says on what it depends",
+     "means": "may see that the line is not sharp",
+     "next": "let child choose the next thing to argue about"
+    },
+    {
+     "see": "stays with one side and has a reason",
+     "means": "fair",
+     "next": "ask: what would the other one say to that?"
+    },
+    {
+     "see": "says a need is only food, water, clothes and a home",
+     "means": "that is the list in many books",
+     "next": "ask: and medicine? and somebody who looks after a baby?"
+    },
+    {
+     "see": "tells that something is missing at home",
+     "means": "may be a worry",
+     "next": "listen, do not make it a lesson; a school or a doctor can say where a family gets help"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "room-for-six",
+   "can": "pack",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "trip": "a week in a hut on a cold mountain",
+      "there": "a stove, wood and beds; no shop",
+      "things": "water bottle, rice and beans, warm blanket, matches in the grown-up’s bag, card game, first-aid kit, radio, chocolate, warm hat, storybook",
+      "worst": "the blankets there are wet"
+     },
+     {
+      "trip": "a week on a sunny island",
+      "there": "a hut with beds; no water to drink",
+      "things": "big water cans, food for a week, sun hat, sunscreen, first-aid kit, ball, camera, swimsuit, storybook, music player",
+      "worst": "the boat comes two days late"
+     },
+     {
+      "trip": "three days without electricity at home",
+      "there": "your own beds and clothes; the tap works",
+      "things": "food that needs no cooking, flashlight, batteries, blanket, card game, radio with batteries, first-aid kit, candy, drawing things, storybook",
+      "worst": "it gets very cold"
+     }
+    ]
+   },
+   "materials": "ten slips of paper, pencil",
+   "setup": "the trip, only in the mind: {trip} | what is there: {there} | write each on a slip: {things}",
+   "ask": "say: we have room for six | child chooses and says why for each | then: surprise, {worst}. would you change one? | last, room for only four: what goes, and what does it cost to leave it behind? | ask: is there one thing here that is only for joy and still worth its place?",
+   "watch": [
+    {
+     "see": "starts with what keeps people safe and well, and gives reasons",
+     "means": "may be able to put things in order of weight",
+     "next": "child plans a trip for you, with a surprise"
+    },
+    {
+     "see": "takes a game or a book among the six",
+     "means": "a week is long; joy counts too",
+     "next": "ask: what did it push out? is that all right?"
+    },
+    {
+     "see": "takes the things they like and forgets water or food",
+     "means": "may be thinking of a holiday",
+     "next": "go through one day there, from waking up to night"
+    },
+    {
+     "see": "uses one thing for two jobs",
+     "means": "clever; it saves room",
+     "next": "look for one more like that"
+    }
+   ],
+   "safety": "a game in the mind only; matches and stoves are for grown-ups"
+  },
+  {
+   "id": "three-ways-to-meet-it",
+   "can": "ways",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "need": [
+      "staying dry in the rain",
+      "something to drink on a long walk",
+      "staying warm at night",
+      "getting to a friend who lives far away",
+      "light to read by in the evening"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "the need: {need}",
+   "ask": "child finds three ways: one that costs little or nothing, one in the middle, one very fancy | ask: do all three do the job? what more does the fancy one give? | is that worth it, and to whom? | then child draws an ad that tries to make the fancy one look like something everybody must have | ask: which words does the ad use?",
+   "watch": [
+    {
+     "see": "sees what all three do and what the fancy one adds",
+     "means": "may be able to look behind a price",
+     "next": "look at a real ad together with the same question"
+    },
+    {
+     "see": "says the dearest is the best",
+     "means": "ads say so all day",
+     "next": "ask: how would you test that?"
+    },
+    {
+     "see": "says the cheap one is always right",
+     "means": "sometimes a better one lasts longer",
+     "next": "ask: how long will each one last?"
+    },
+    {
+     "see": "finds a way that uses what is already there",
+     "means": "very good",
+     "next": "try it out together, if it is safe"
+    }
+   ],
+   "safety": "light: no candles; use lamps in the examples child tries out"
+  }
+ ],
+ "left_out": {
+  "what your family can afford": "private",
+  "phones, cars, school and the like in the game": "arguable; they are on a card",
+  "is it wrong to want things": "no"
+ },
+ "sources": [
+  "https://www.socialstudies.org/system/files/publications/articles/yl_220314.pdf",
+  "https://www.fdic.gov/resources/consumers/money-smart/documents/parent-caregiver-guides/fdic-prek-2-parent-guide-module-3.pdf (summary only)"
+ ],
+ "lines": {
+  "need": "is this something people must have to stay alive and well, or something nice to have?",
+  "need.n": "without it people get ill or are in danger, whether they like it or not and whatever it costs",
+  "need.w": "it can be a great joy, but people stay alive and well without it, however much they wish for it",
+  "cost.ball": "what does Ben give up?",
+  "cost.ball.why": "with $10 he cannot have both; choosing the ball means no book",
+  "cost.three": "can she pay for all three?",
+  "cost.three.why": "4 and 3 and 6 make 13, and she has 12",
+  "cost.left": "how much is left to choose with?",
+  "cost.left.why": "4 and 3 make 7, and 12 take away 7 leaves 5",
+  "cost.pool": "what does he give up?",
+  "cost.pool.why": "time runs out too; the same morning cannot be spent twice",
+  "cost.vote": "what does the class give up?",
+  "cost.vote.why": "the hour is enough for one of them",
+  "cost.kite": "how much does she have for the kite now?",
+  "cost.kite.why": "three weeks make $6; take away $4, and $2 are left; the ice cream was fun, and the kite comes later",
+  "cost.coat": "what is a good reason for that?",
+  "cost.coat.why": "the coat guards him against the cold, and the game can wait; there is nothing wrong with the game",
+  "cost.car": "who would find it harder to do without a car?",
+  "cost.car.why": "the Bells can take the bus; without a car the Hills cannot easily get to a doctor",
+  "cost.tree": "what do they give up?",
+  "cost.tree.why": "room runs out too; the pear tree stands where the willow could have been"
+ }
+}

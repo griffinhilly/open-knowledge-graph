@@ -1,0 +1,11 @@
+{
+ "id": "measuring-capacity-liquid-containers-3rd",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"8 cups — because that's how many are in a half-gallon\"",
+   "new": "    - \"8 cups — because that is how many are in a half-gallon jug\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

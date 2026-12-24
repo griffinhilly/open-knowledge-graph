@@ -1,0 +1,11 @@
+{
+ "id": "feeling-scared",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Only little kids\", \"Only grown-ups\", \"Only very nervous people\", \"Everyone feels scared sometimes\"]",
+   "new": "  options: [\"Only little kids\", \"Only grown-ups\", \"Only people who are very nervous\", \"Everyone feels scared sometimes\"]",
+   "why": "Question 3: the right option was clearly the longest."
+  }
+ ]
+}

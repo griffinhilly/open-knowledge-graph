@@ -1,0 +1,531 @@
+{
+ "topic": "visual-fundamentals-elements-and-principles",
+ "understand": {
+  "two": "elements are what a picture is made of; principles are ways to put it together",
+  "lists": "the page names seven and seven; other books and museums count a little differently, so the lists are tools and not laws",
+  "how": "a principle always works on elements: contrast needs two tones, two sizes or two colors",
+  "free": "artists may break a principle on purpose"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells what a picture is made of from how it is put together"
+  },
+  "name": {
+   "claim": "recognize",
+   "does": "names the element or principle from what it does"
+  },
+  "order": {
+   "claim": "transfer",
+   "does": "lays the same pieces by different principles"
+  },
+  "say": {
+   "claim": "explain",
+   "does": "says which element does which job in a picture"
+  },
+  "brk": {
+   "claim": "produce",
+   "does": "breaks one principle on purpose"
+  }
+ },
+ "errors": {
+  "takes-an-element-for-a-principle": {
+   "looks": "calls a thing one can point to a way of arranging",
+   "suggests": "both lists are often learned at once",
+   "next": "ask: can you put a finger on it, or is it about how things stand to each other?"
+  },
+  "takes-a-principle-for-an-element": {
+   "looks": "calls a way of arranging a thing one can point to",
+   "suggests": "you see the result in the picture, so it seems to be a part",
+   "next": "ask: is it there with only one piece on the page, or do you need several?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two names that belong together",
+   "next": "say both names and what is different about them | then play again"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name that does not fit the clue",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "read the clue again | look the word up in the lesson together"
+  }
+ },
+ "lines": {
+  "made-or-arranged": "what it is made of, or how it is put together?",
+  "made-or-arranged.el": "an element: a part or quality you can point to",
+  "made-or-arranged.pr": "a principle: it tells how the parts stand to each other",
+  "which-word": "which word is it?",
+  "which-word.flip": "what does this word mean?",
+  "which-word.why": "elements are the parts: line, shape, form, color, value, texture, space; principles are the ways of arranging: balance, contrast, emphasis, movement, pattern, rhythm, unity",
+  "which-word.line": "a line is a mark on the page; movement is the way your eye goes",
+  "which-word.solid": "shape is flat; form is solid",
+  "which-word.light": "color is red, blue and so on; value is only how light or dark",
+  "which-word.surface": "texture is how a surface feels or seems to feel; pattern is a piece that repeats",
+  "which-word.room": "space is the room around and between things, not the things",
+  "which-word.whole": "balance is about weight on the two sides; unity is about belonging together",
+  "which-word.differ": "contrast is a strong difference; emphasis is one part seen before the rest"
+ },
+ "tasks": [
+  {
+   "id": "made-of-or-put-together",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "made-or-arranged",
+    "groups": {
+     "el": "What it is made of",
+     "pr": "How it is put together"
+    },
+    "items": [
+     {
+      "t": "Color",
+      "g": "el",
+      "e": {
+       "pr": "takes-an-element-for-a-principle"
+      }
+     },
+     {
+      "t": "Line",
+      "g": "el",
+      "e": {
+       "pr": "takes-an-element-for-a-principle"
+      }
+     },
+     {
+      "t": "Texture",
+      "g": "el",
+      "e": {
+       "pr": "takes-an-element-for-a-principle"
+      }
+     },
+     {
+      "t": "Shape",
+      "g": "el",
+      "e": {
+       "pr": "takes-an-element-for-a-principle"
+      }
+     },
+     {
+      "t": "A thin black line",
+      "g": "el",
+      "e": {
+       "pr": "takes-an-element-for-a-principle"
+      }
+     },
+     {
+      "t": "The wall looks rough",
+      "g": "el",
+      "e": {
+       "pr": "takes-an-element-for-a-principle"
+      }
+     },
+     {
+      "t": "A flat blue circle",
+      "g": "el",
+      "e": {
+       "pr": "takes-an-element-for-a-principle"
+      }
+     },
+     {
+      "t": "The hill is dark gray",
+      "g": "el",
+      "e": {
+       "pr": "takes-an-element-for-a-principle"
+      }
+     },
+     {
+      "t": "There is empty sky around the kite",
+      "g": "el",
+      "e": {
+       "pr": "takes-an-element-for-a-principle"
+      }
+     },
+     {
+      "t": "A ball of clay",
+      "g": "el",
+      "e": {
+       "pr": "takes-an-element-for-a-principle"
+      }
+     },
+     {
+      "t": "Balance",
+      "g": "pr",
+      "e": {
+       "el": "takes-a-principle-for-an-element"
+      }
+     },
+     {
+      "t": "Contrast",
+      "g": "pr",
+      "e": {
+       "el": "takes-a-principle-for-an-element"
+      }
+     },
+     {
+      "t": "Emphasis",
+      "g": "pr",
+      "e": {
+       "el": "takes-a-principle-for-an-element"
+      }
+     },
+     {
+      "t": "Unity",
+      "g": "pr",
+      "e": {
+       "el": "takes-a-principle-for-an-element"
+      }
+     },
+     {
+      "t": "A big one next to a tiny one",
+      "g": "pr",
+      "e": {
+       "el": "takes-a-principle-for-an-element"
+      }
+     },
+     {
+      "t": "One red dot among forty gray ones",
+      "g": "pr",
+      "e": {
+       "el": "takes-a-principle-for-an-element"
+      }
+     },
+     {
+      "t": "Left and right, equally heavy",
+      "g": "pr",
+      "e": {
+       "el": "takes-a-principle-for-an-element"
+      }
+     },
+     {
+      "t": "All the parts look as if they belong together",
+      "g": "pr",
+      "e": {
+       "el": "takes-a-principle-for-an-element"
+      }
+     },
+     {
+      "t": "The same leaf again and again, all over",
+      "g": "pr",
+      "e": {
+       "el": "takes-a-principle-for-an-element"
+      }
+     },
+     {
+      "t": "Your eye goes from the door to the lake",
+      "g": "pr",
+      "e": {
+       "el": "takes-a-principle-for-an-element"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "find-the-word",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "which-word",
+    "flip": true,
+    "pairs": [
+     {
+      "q": "A path made by a moving point",
+      "a": "Line",
+      "near": [
+       "Shape",
+       "Movement"
+      ],
+      "w": "line"
+     },
+     {
+      "q": "A flat area with an edge around it",
+      "a": "Shape",
+      "near": [
+       "Form",
+       "Line"
+      ],
+      "w": "solid"
+     },
+     {
+      "q": "Something solid you can walk around",
+      "a": "Form",
+      "near": [
+       "Shape",
+       "Space"
+      ],
+      "w": "solid"
+     },
+     {
+      "q": "Red, blue, green and all the others",
+      "a": "Color",
+      "near": [
+       "Value",
+       "Texture"
+      ],
+      "w": "light"
+     },
+     {
+      "q": "How light or dark it is",
+      "a": "Value",
+      "near": [
+       "Color",
+       "Contrast"
+      ],
+      "w": "light"
+     },
+     {
+      "q": "How a surface feels, or seems to feel",
+      "a": "Texture",
+      "near": [
+       "Pattern",
+       "Value"
+      ],
+      "w": "surface"
+     },
+     {
+      "q": "The room around, between and behind things",
+      "a": "Space",
+      "near": [
+       "Form",
+       "Balance"
+      ],
+      "w": "room"
+     },
+     {
+      "q": "Both sides seem equally heavy",
+      "a": "Balance",
+      "near": [
+       "Unity",
+       "Contrast"
+      ],
+      "w": "whole"
+     },
+     {
+      "q": "Very different things side by side",
+      "a": "Contrast",
+      "near": [
+       "Emphasis",
+       "Unity"
+      ],
+      "w": "differ"
+     },
+     {
+      "q": "One part catches the eye before all others",
+      "a": "Emphasis",
+      "near": [
+       "Contrast",
+       "Movement"
+      ],
+      "w": "differ"
+     },
+     {
+      "q": "The way your eye goes through the picture",
+      "a": "Movement",
+      "near": [
+       "Emphasis",
+       "Line"
+      ],
+      "w": "line"
+     },
+     {
+      "q": "One motif, repeated all over the page",
+      "a": "Pattern",
+      "near": [
+       "Texture",
+       "Unity"
+      ],
+      "w": "surface"
+     },
+     {
+      "q": "All the parts belong together",
+      "a": "Unity",
+      "near": [
+       "Balance",
+       "Pattern"
+      ],
+      "w": "whole"
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "same-pieces-new-rule",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p1": "balance: both sides seem equally heavy",
+      "p2": "emphasis: one piece is seen before all the others"
+     },
+     {
+      "p1": "pattern: the pieces come back in a regular way",
+      "p2": "movement: an eye wanders from one corner to another"
+     },
+     {
+      "p1": "unity: all pieces look like one family or one thing",
+      "p2": "contrast: as different as can be, side by side"
+     }
+    ]
+   },
+   "materials": "nine paper pieces: three big, three middle, three small; some dark, some light | a sheet as a background",
+   "setup": "the pieces stay the same the whole time; nothing may be added",
+   "ask": "say: lay them for {p1} | take a photo or remember it | then the same pieces for {p2} | show the two to somebody and read both rules aloud: which is which? | ask: what did you change, if the pieces are the same? | say: the pieces are the elements, the way they lie is the principle",
+   "watch": [
+    {
+     "see": "the other person can match rule and layout",
+     "means": "the arrangement shows the idea",
+     "next": "let the other person choose the next rule"
+    },
+    {
+     "see": "asks for more pieces",
+     "means": "thinks of what, not yet of how",
+     "next": "say: the job is to use only the places"
+    },
+    {
+     "see": "the viewer mixes them up",
+     "means": "one layout can hold several principles at once, and that is true of most pictures",
+     "next": "ask: which one is strongest here? push it further"
+    },
+    {
+     "see": "folds or tears a piece",
+     "means": "found a new way to change it",
+     "next": "allowed as a second round: what is different now, the element or the principle?"
+    }
+   ],
+   "safety": "small pieces: choking risk for a child under 3 or one who mouths things | scissors blunt, sitting down"
+  },
+  {
+   "id": "who-does-the-job",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a cereal box or another food package"
+     },
+     {
+      "thing": "the cover of a book or a game"
+     },
+     {
+      "thing": "a poster or a sign you can see from where you are"
+     },
+     {
+      "thing": "a picture your child made some time ago"
+     }
+    ]
+   },
+   "materials": "{thing}",
+   "setup": "look at it for as long as three slow breaths, then turn away or close your eyes",
+   "ask": "ask: what do you still remember? | then look again and finish this sentence together: the ... makes the ... | give one example of your own first, such as: the thick line makes the name stand out | three sentences, each with another element: line, shape, color, light and dark, texture, space | then ask: what would you change to make something else stand out?",
+   "watch": [
+    {
+     "see": "joins an element to what it does",
+     "means": "sees how the picture works",
+     "next": "ask: what if that color were gray?"
+    },
+    {
+     "see": "only names things: red, a circle",
+     "means": "has the first half",
+     "next": "ask: and what does the red do there?"
+    },
+    {
+     "see": "says I like it",
+     "means": "a start",
+     "next": "ask: which part do you like, and what is it made of?"
+    },
+    {
+     "see": "uses other words than the lists",
+     "means": "what counts is the idea",
+     "next": "say the book word once, and go on"
+    }
+   ],
+   "safety": "signs on a street: stay on the sidewalk with a grown-up"
+  },
+  {
+   "id": "break-it-on-purpose",
+   "can": "brk",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rule": "balance",
+      "how": "it looks as if it will tip over any moment"
+     },
+     {
+      "rule": "unity",
+      "how": "one thing does not belong there at all"
+     },
+     {
+      "rule": "emphasis",
+      "how": "nothing stands out, wherever you look"
+     },
+     {
+      "rule": "pattern",
+      "how": "it starts out regular and then falls apart"
+     }
+    ]
+   },
+   "materials": "paper | anything to draw, paint or glue with",
+   "setup": "talk for a moment about what {rule} means",
+   "ask": "say: rules can be broken, if you know which one | make a picture that breaks {rule}: {how} | what it shows is up to you | then show it to somebody and ask only: how does it seem to you? | ask your child: when would that be just the right thing? (a storm, a joke, a bad dream, a hiding place)",
+   "watch": [
+    {
+     "see": "breaks one thing and keeps the rest",
+     "means": "does it on purpose",
+     "next": "ask: how little change is enough?"
+    },
+    {
+     "see": "everything is wild",
+     "means": "hard to see which rule it was",
+     "next": "ask: which one thing would you put back in order?"
+    },
+    {
+     "see": "the viewer does not notice",
+     "means": "the eye is forgiving",
+     "next": "push it further"
+    },
+    {
+     "see": "does not like to do it wrong",
+     "means": "it is not wrong, it is a choice",
+     "next": "do one together, then one that is as calm as can be"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things | washable, child-safe paint, not for eating | wash hands after | wipe up spills"
+  }
+ ],
+ "left_out": {
+  "how many there are": "lists differ; no quiz on the number",
+  "rhythm in the word game": "too close to pattern and movement for one short clue",
+  "history of the lists": "for older learners"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/formal_analysis.html",
+  "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf"
+ ]
+}

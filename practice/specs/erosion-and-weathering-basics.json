@@ -1,0 +1,544 @@
+{
+ "topic": "erosion-and-weathering-basics",
+ "understand": {
+  "two": "weathering breaks rock down where it is; erosion carries the bits away; deposition is where they are dropped",
+  "break_": "ice in cracks, roots, heat and cold, slightly sour rain, knocking and rubbing",
+  "carry": "water, wind, ice, and downhill pull",
+  "drop": "where water, wind or ice slows down or melts",
+  "time": "mostly far too slow to watch; sometimes sudden, as in a flood or a landslide",
+  "plants": "roots and cover hold soil; bare soil washes away",
+  "both": "often one thing does more than one job: a river breaks, carries and drops"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells breaking, carrying and dropping apart"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "reads the signs in a landscape and gives the reason"
+  },
+  "knock": {
+   "claim": "explain",
+   "does": "sees how knocking makes bits small and round"
+  },
+  "ice": {
+   "claim": "explain",
+   "does": "measures that freezing water takes more room"
+  },
+  "hold": {
+   "claim": "transfer",
+   "does": "protects a slope from rain and tests it"
+  }
+ },
+ "errors": {
+  "does-not-see-what-plants-do": {
+   "looks": "does not link plants and firm soil",
+   "suggests": "may not think of roots",
+   "next": "pull up a weed that you know is safe together: what hangs on its roots?"
+  },
+  "mixes-breaking-and-carrying": {
+   "looks": "mixes up breaking and carrying",
+   "suggests": "the most common mix-up; the two words are often used as one",
+   "next": "ask: is the bit still in its place, or on a journey?"
+  },
+  "mixes-breaking-and-dropping": {
+   "looks": "mixes up breaking and dropping",
+   "suggests": "may not know what is being asked",
+   "next": "act it out with a cookie: break, carry, put down"
+  },
+  "mixes-carrying-and-dropping": {
+   "looks": "mixes up carrying and dropping",
+   "suggests": "both have to do with moving bits",
+   "next": "ask: is the bit on its way, or has it come to rest?"
+  },
+  "thinks-it-happens-at-once": {
+   "looks": "thinks a valley was made in one go",
+   "suggests": "our own time feels like the whole time",
+   "next": "ask: how much does a river take off in one day? and in a million years?"
+  },
+  "thinks-rivers-only-flow-through": {
+   "looks": "thinks the valley was there first, and the river only uses it",
+   "suggests": "a river looks far too weak for that",
+   "next": "stay away from streams and rivers after rain; look at brown rain water running down a path: what is it carrying?"
+  },
+  "thinks-rock-never-changes": {
+   "looks": "thinks rock stays as it is",
+   "suggests": "nobody sees it happen",
+   "next": "look for a worn stone step or an old wall"
+  }
+ },
+ "lines": {
+  "rock-moves": "what is happening here?",
+  "rock-moves.break": "weathering: the rock cracks, crumbles or dissolves, but the bits have not gone on a journey yet",
+  "rock-moves.carry": "erosion: water, wind, ice or the pull downhill takes the bits along",
+  "rock-moves.drop": "deposition: what carried them slows down or melts, and the bits stay there",
+  "erosion-why.canyon": "how did the canyon come about?",
+  "erosion-why.canyon.why": "layers that match show that the rock was once joined; the river carried the middle away in the course of millions of years",
+  "erosion-why.steps": "what made them so?",
+  "erosion-why.steps.why": "each step rubs off very little; many little bits add up",
+  "erosion-why.two-hills": "which one loses more soil?",
+  "erosion-why.two-hills.why": "leaves soften the rain and roots hold the soil",
+  "erosion-why.brown-river": "what makes it brown?",
+  "erosion-why.brown-river.why": "the rain washed soil into it; the river carries it on",
+  "erosion-why.delta": "where does the new land come from?",
+  "erosion-why.delta.why": "slow water cannot carry as much, so it drops its load",
+  "erosion-why.potholes": "what helped to break it?",
+  "erosion-why.potholes.why": "water takes more room when it freezes, and pushes the crack wider each time",
+  "erosion-why.mountains": "what is a good reason?",
+  "erosion-why.mountains.why": "rain, ice and rivers have had more time to work on the older ones",
+  "erosion-why.beach-pebble": "what happened to the pebble?",
+  "erosion-why.beach-pebble.why": "corners stick out, so they break off first",
+  "erosion-why.good-or-bad": "what could you answer?",
+  "erosion-why.good-or-bad.why": "what is lost in one place is dropped in another; losing soil from fields is the harmful side"
+ },
+ "tasks": [
+  {
+   "id": "break-carry-drop",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "rock-moves",
+    "groups": {
+     "break": "rock breaks where it is",
+     "carry": "bits are carried away",
+     "drop": "bits are dropped in a new place"
+    },
+    "items": [
+     {
+      "t": "Ice in a crack pushes the rock apart.",
+      "g": "break",
+      "e": {
+       "carry": "mixes-breaking-and-carrying",
+       "drop": "mixes-breaking-and-dropping"
+      }
+     },
+     {
+      "t": "A tree root grows and splits a boulder.",
+      "g": "break",
+      "e": {
+       "carry": "mixes-breaking-and-carrying",
+       "drop": "mixes-breaking-and-dropping"
+      }
+     },
+     {
+      "t": "Sour rain slowly eats into limestone.",
+      "g": "break",
+      "e": {
+       "carry": "mixes-breaking-and-carrying",
+       "drop": "mixes-breaking-and-dropping"
+      }
+     },
+     {
+      "t": "Hot days and cold nights crack a desert rock.",
+      "g": "break",
+      "e": {
+       "carry": "mixes-breaking-and-carrying",
+       "drop": "mixes-breaking-and-dropping"
+      }
+     },
+     {
+      "t": "Moss makes the top of a stone crumble.",
+      "g": "break",
+      "e": {
+       "carry": "mixes-breaking-and-carrying",
+       "drop": "mixes-breaking-and-dropping"
+      }
+     },
+     {
+      "t": "A brown river rushes along, full of mud.",
+      "g": "carry",
+      "e": {
+       "break": "mixes-breaking-and-carrying",
+       "drop": "mixes-carrying-and-dropping"
+      }
+     },
+     {
+      "t": "Wind blows dust off a dry field.",
+      "g": "carry",
+      "e": {
+       "break": "mixes-breaking-and-carrying",
+       "drop": "mixes-carrying-and-dropping"
+      }
+     },
+     {
+      "t": "A moving glacier drags boulders with it.",
+      "g": "carry",
+      "e": {
+       "break": "mixes-breaking-and-carrying",
+       "drop": "mixes-carrying-and-dropping"
+      }
+     },
+     {
+      "t": "A muddy slope slides down into the valley.",
+      "g": "carry",
+      "e": {
+       "break": "mixes-breaking-and-carrying",
+       "drop": "mixes-carrying-and-dropping"
+      }
+     },
+     {
+      "t": "Rain washes soil down the garden path.",
+      "g": "carry",
+      "e": {
+       "break": "mixes-breaking-and-carrying",
+       "drop": "mixes-carrying-and-dropping"
+      }
+     },
+     {
+      "t": "Sand settles where a river meets the calm sea.",
+      "g": "drop",
+      "e": {
+       "break": "mixes-breaking-and-dropping",
+       "carry": "mixes-carrying-and-dropping"
+      }
+     },
+     {
+      "t": "Mud lies on a meadow after the flood.",
+      "g": "drop",
+      "e": {
+       "break": "mixes-breaking-and-dropping",
+       "carry": "mixes-carrying-and-dropping"
+      }
+     },
+     {
+      "t": "Melting ice leaves a boulder in a field.",
+      "g": "drop",
+      "e": {
+       "break": "mixes-breaking-and-dropping",
+       "carry": "mixes-carrying-and-dropping"
+      }
+     },
+     {
+      "t": "Sand piles up behind a bush as wind slows.",
+      "g": "drop",
+      "e": {
+       "break": "mixes-breaking-and-dropping",
+       "carry": "mixes-carrying-and-dropping"
+      }
+     },
+     {
+      "t": "Waves leave sand in a quiet bay.",
+      "g": "drop",
+      "e": {
+       "break": "mixes-breaking-and-dropping",
+       "carry": "mixes-carrying-and-dropping"
+      }
+     },
+     {
+      "t": "Salt crystals grow in a stone wall and crumble it.",
+      "g": "break",
+      "e": {
+       "carry": "mixes-breaking-and-carrying",
+       "drop": "mixes-breaking-and-dropping"
+      }
+     },
+     {
+      "t": "Water freezes in a cliff and splits it.",
+      "g": "break",
+      "e": {
+       "carry": "mixes-breaking-and-carrying",
+       "drop": "mixes-breaking-and-dropping"
+      }
+     },
+     {
+      "t": "A stream rolls pebbles along its bed.",
+      "g": "carry",
+      "e": {
+       "break": "mixes-breaking-and-carrying",
+       "drop": "mixes-carrying-and-dropping"
+      }
+     },
+     {
+      "t": "Waves pull sand along the coast.",
+      "g": "carry",
+      "e": {
+       "break": "mixes-breaking-and-carrying",
+       "drop": "mixes-carrying-and-dropping"
+      }
+     },
+     {
+      "t": "Gravel stays behind where a stream slows down.",
+      "g": "drop",
+      "e": {
+       "break": "mixes-breaking-and-dropping",
+       "carry": "mixes-carrying-and-dropping"
+      }
+     },
+     {
+      "t": "Dust comes to rest when the storm ends.",
+      "g": "drop",
+      "e": {
+       "break": "mixes-breaking-and-dropping",
+       "carry": "mixes-carrying-and-dropping"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "read-the-land",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "erosion-why",
+    "items": [
+     {
+      "id": "canyon",
+      "a": "The river cut down, bit by bit",
+      "no": {
+       "The ground tore open in a single day": "thinks-it-happens-at-once",
+       "It was always there": "thinks-rivers-only-flow-through"
+      },
+      "show": "A river runs at the bottom of a canyon a mile deep. The rock layers match on both sides."
+     },
+     {
+      "id": "steps",
+      "a": "Millions of footsteps, grain by grain",
+      "no": {
+       "The builders, since rock cannot wear away": "thinks-rock-never-changes",
+       "One flood": "thinks-it-happens-at-once"
+      },
+      "show": "The stone steps of an old church are hollow in the middle."
+     },
+     {
+      "id": "two-hills",
+      "a": "The bare one",
+      "no": {
+       "The grassy one, since the roots loosen the soil": "does-not-see-what-plants-do",
+       "The two lose the same": "does-not-see-what-plants-do"
+      },
+      "show": "Two hills have the same shape and the same rain. One is covered with grass, one is bare."
+     },
+     {
+      "id": "brown-river",
+      "a": "Soil from the land",
+      "no": {
+       "The color of the storm clouds in the water": "thinks-rivers-only-flow-through",
+       "Old water": "thinks-rivers-only-flow-through"
+      },
+      "show": "After a storm the river is brown. Yesterday it was clear."
+     },
+     {
+      "id": "delta",
+      "a": "Mud and sand from upstream",
+      "no": {
+       "The sea floor, which is swelling up": "thinks-rivers-only-flow-through",
+       "Sea salt": "thinks-rivers-only-flow-through"
+      },
+      "show": "A river slows down where it meets the sea. New land grows there year by year."
+     },
+     {
+      "id": "potholes",
+      "a": "Water that froze in cracks",
+      "no": {
+       "Nothing, since rock and road never change by themselves": "thinks-rock-never-changes",
+       "The snowmen": "thinks-rock-never-changes"
+      },
+      "show": "In spring there are more holes in the road than in fall."
+     },
+     {
+      "id": "mountains",
+      "a": "They have worn down for longer.",
+      "no": {
+       "Old mountains shrink, as old people do.": "thinks-it-happens-at-once",
+       "They were always round and never changed.": "thinks-rock-never-changes"
+      },
+      "show": "The Rocky Mountains are high and pointed. The Appalachians are lower and rounder, and much older."
+     },
+     {
+      "id": "beach-pebble",
+      "a": "Waves knocked it about for years",
+      "no": {
+       "It was already round inside the cliff": "thinks-rock-never-changes",
+       "It melted": "thinks-it-happens-at-once"
+      },
+      "show": "On a beach you find a round pebble. The cliff behind it has sharp, broken edges."
+     },
+     {
+      "id": "good-or-bad",
+      "a": "It makes beaches too.",
+      "no": {
+       "Right, it only destroys land.": "thinks-rivers-only-flow-through",
+       "True, except in deserts.": "thinks-rivers-only-flow-through"
+      },
+      "show": "A child says: erosion is always bad."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "shake-the-corners-off",
+   "can": "knock",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "stuff": "ten sugar cubes",
+      "res": "corners go first; the cubes get rounder and smaller, and sugar dust gathers at the bottom"
+     },
+     {
+      "stuff": "six short pieces of chalk",
+      "res": "edges go first; the pieces get rounder, and there is colored dust in the box"
+     },
+     {
+      "stuff": "ten dry croutons or small pieces of hard toast",
+      "res": "corners go first; the pieces get smaller, and crumbs gather"
+     }
+    ]
+   },
+   "materials": "{stuff} | a plastic box with a tight lid | dark paper",
+   "setup": "put one piece aside, to compare | the rest go into the box, lid on tight",
+   "ask": "ask: what will change after 50 shakes? and after 200? draw your guess | shake 50, open and look; shake 150 more and look | usual result: {res} | ask: which part went first? why? | corners stick out and get hit most | ask: what was breaking here, and what would be carrying? | answer: breaking: the knocking; carrying: only if you pour the dust away | then ask: where in nature do stones get knocked like that? | in rivers, in waves, under ice",
+   "watch": [
+    {
+     "see": "says corners go first because they stick out",
+     "means": "may see why river stones are round",
+     "next": "ask: what would the pieces look like after a whole day?"
+    },
+    {
+     "see": "says the pieces melted",
+     "means": "sugar makes one think of water",
+     "next": "ask: was there any water in the box?"
+    },
+    {
+     "see": "sees no change",
+     "means": "too soft a shake",
+     "next": "more shakes, or fewer pieces, so that they fly farther"
+    },
+    {
+     "see": "wants to eat the sugar or toast",
+     "means": "may do so with a clean box, if you allow it",
+     "next": "keep one of each to compare first"
+    }
+   ],
+   "safety": "open the box away from the face: dust | hold the lid tight | small pieces: choking risk for a child under 3 or one who mouths things | not above a baby or a pet"
+  },
+  {
+   "id": "ice-needs-more-room",
+   "can": "ice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "more": "let the ice thaw, and look again. where is the water line now? (back at the mark, or a little below)",
+      "link": "the crack in a rock: water gets in, freezes, pushes, thaws, and more water gets in"
+     },
+     {
+      "more": "freeze a second cup only half as full. does the ice rise half as much? (about that)",
+      "link": "a wide crack with more water gets a stronger push"
+     },
+     {
+      "more": "stand a small plastic lid on the water before you freeze it. what happens to it? (it is lifted a little)",
+      "link": "ice can lift stones out of the ground in a garden"
+     }
+    ]
+   },
+   "materials": "a soft, clear plastic cup | water | a pen that writes on plastic, or tape | a freezer",
+   "setup": "fill the cup half full | mark the water line exactly, at eye level, on a flat table | an adult stands it level in the freezer, with no lid | wait until the next day",
+   "ask": "ask before: where will the line be when it is ice: higher, lower or the same? mark your bet | the next day look | usual result: the ice stands higher than the mark, often with a bump in the middle | ask: did somebody add water? so what happened? | answer: the same water takes up more room as ice | ask: what if this water sat in a crack in a rock? | think of: {link} | then: {more}",
+   "watch": [
+    {
+     "see": "links it to rock that splits",
+     "means": "can use the test for a new place",
+     "next": "ask: where would this break more rocks: where it is always frozen, or where it freezes and thaws all the time? | the second"
+    },
+    {
+     "see": "says there is more water now",
+     "means": "natural: it looks like more",
+     "next": "let it thaw and look at the line again"
+    },
+    {
+     "see": "the line did not change",
+     "means": "not frozen through, or the cup stood crooked",
+     "next": "wait longer, stand it level"
+    },
+    {
+     "see": "says ice is stronger than rock",
+     "means": "sounds right",
+     "next": "say: it does not have to be stronger all at once; it pushes a little, again and again"
+    }
+   ],
+   "safety": "never glass, never a full or closed bottle: ice can burst them | do not touch or lick things straight from the freezer | ice pieces: choking risk for a child under 3 or one who mouths things | wipe up water"
+  },
+  {
+   "id": "save-the-slope",
+   "can": "hold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "cover": "a thick layer of dead leaves or straw"
+     },
+     {
+      "cover": "a piece of turf or moss, or a sponge cloth in its place"
+     },
+     {
+      "cover": "rows of small stones and twigs across the slope"
+     }
+    ]
+   },
+   "materials": "two trays or baking dishes | damp soil or sand | {cover} | a plastic bottle with small holes in the lid, made by you | two plastic cups or bowls",
+   "setup": "outdoors, or on an old towel | make the same slope in both trays: soil pressed down, one end propped on a book in a bag | leave one bare, and protect the other with {cover} | a bowl under each low end",
+   "ask": "say: this is rain on two hills | ask: which hill will lose more soil? what will the water in the bowls look like? | pour the same amount from the same height on each | usual result: the bare one loses more, and its water is darker | ask: what did the cover do? | answer: it softened the drops and slowed the water | then say: now you protect the bare hill in your own way; use what you find, and test it with the same rain",
+   "watch": [
+    {
+     "see": "keeps rain and slope the same, and changes only the cover",
+     "means": "tests fairly",
+     "next": "ask: what if it rains three times as long?"
+    },
+    {
+     "see": "makes the bare hill flat or builds a wall",
+     "means": "that works too",
+     "next": "ask: where does the water go now? who has it instead?"
+    },
+    {
+     "see": "both lose the same",
+     "means": "too much water at once, or a thin cover",
+     "next": "less water, a thicker cover, a gentler slope"
+    },
+    {
+     "see": "says the water made the soil",
+     "means": "sees brown water coming out",
+     "next": "let the bowl stand for an hour: what is at the bottom?"
+    }
+   ],
+   "safety": "no soil from beside old painted walls or busy roads (lead), or places cats and dogs use; wash hands after | an adult makes the holes | plastic, not glass; stay near water with a small child about, empty all bowls at once after | wipe wet floors | turf and leaves only from plants you know are safe | keep soil out of the drain"
+  }
+ ],
+ "left_out": {
+  "kinds of weathering by name": "a later topic",
+  "freezing glass or a closed bottle": "can break and cut",
+  "coast and glacier landforms": "later topics"
+ },
+ "sources": [
+  "https://beyondpenguins.ehe.osu.edu/?p=1768",
+  "https://www.nps.gov/grca/learn/nature/grca-geology.htm",
+  "https://serc.carleton.edu/NAGTWorkshops/intro/misconception_list.html"
+ ]
+}

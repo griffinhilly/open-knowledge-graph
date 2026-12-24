@@ -1,0 +1,246 @@
+{
+ "title": "Telling a grown-up how you feel",
+ "intro": "Your child is learning that a feeling can be told in many ways, such as words, a drawing, pointing or coming close. Your child chooses whom to tell, may keep an ordinary feeling private, and can tell another grown-up if one does not help.",
+ "errors": {},
+ "tasks": {
+  "pip-lost-its-voice": {
+   "title": "Pip has no words",
+   "materials": "A toy to be Pip and a second toy to be the grown-up. Also needed: {need}.",
+   "values": {
+    "paper | a crayon": "paper and a crayon"
+   },
+   "setup": "Say, \"Pip has no words today, not one.\" Act this out: {event}. The grown-up toy did not see it and asks, \"What is it, Pip?\"",
+   "say": "\"How can Pip tell, with no words?\" Give your child this way to do it: {way}. Have the grown-up toy guess and get one thing wrong, so Pip can show it again. In the end the grown-up toy says, \"Thank you for telling me.\"",
+   "watch": [
+    {
+     "see": "Draws, acts, points or makes a face for Pip.",
+     "means": "Your child sees that telling can go without words.",
+     "next": "Ask, \"Is there one more way?\""
+    },
+    {
+     "see": "Says it in words.",
+     "means": "Words come easily to your child.",
+     "next": "Say, \"Pip has no words. Can Pip's hands say it?\""
+    },
+    {
+     "see": "Stops when the toy guesses wrong.",
+     "means": "Not being understood is hard.",
+     "next": "Say, \"The grown-up wants to know.\" \"Pip can try again, or lead the way by hand.\""
+    },
+    {
+     "see": "Has Pip only sit close to the grown-up.",
+     "means": "That tells something too.",
+     "next": "Have the grown-up toy say, \"I see you came to me. I will sit with you.\""
+    }
+   ],
+   "safety": "Keep this to pretend play. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "teach-the-grown-up-to-listen": {
+   "title": "Teach the grown-up",
+   "materials": "A toy to be Pip and a second toy to be the grown-up.",
+   "setup": "Say, \"Pip tells a grown-up: {tells}.\" The grown-up toy {does}",
+   "say": "\"Is that how Pip wants to be heard?\" Then say, \"You are the boss of this grown-up.\" \"Tell the grown-up what to do.\" Have the toy do exactly what your child says and no more. Let Pip tell again, with the better listening. One way is a grown-up who {better}",
+   "values": {
+    "goes on tapping on a phone": "goes on tapping on a phone.",
+    "laughs out loud": "laughs out loud.",
+    "asks: why? who? when? what did you do?": "asks, \"Why? Who? When? What did you do?\"",
+    "says: well, that was silly of you": "says, \"Well, that was silly of you.\"",
+    "puts the phone away and looks at Pip": "puts the phone away and looks at Pip.",
+    "says: that slide is high; tell me more if you like": "says, \"That slide is high. Tell me more if you like.\"",
+    "asks nothing for a while, and sits with Pip": "asks nothing for a while, and sits with Pip.",
+    "says: thank you for telling me": "says, \"Thank you for telling me.\""
+   },
+   "watch": [
+    {
+     "see": "Tells the grown-up to look, wait, ask or be kind.",
+     "means": "Your child has a picture of good listening.",
+     "next": "Ask, \"Do I do that?\" \"What could I do better?\" Take the answer as it comes."
+    },
+    {
+     "see": "Says the grown-up is fine.",
+     "means": "Your child may be used to it, or may not have seen it.",
+     "next": "Play it again, bigger."
+    },
+    {
+     "see": "Has Pip go to someone else.",
+     "means": "That is a good answer too.",
+     "next": "Let that one listen well."
+    },
+    {
+     "see": "Says, \"You do that.\"",
+     "means": "That is an honest word.",
+     "next": "Say, \"You are right.\" \"When you tell me something, I will try to listen better.\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Keep this to pretend play. Stop when your child wants to."
+  },
+  "is-that-tattling": {
+   "title": "Is that tattling?",
+   "materials": "Two toys, Pip and Lulu, and a third toy to be the grown-up.",
+   "setup": "Tell your child this: {event}. Pip wants to tell the grown-up. Lulu says, {says}",
+   "say": "\"What would you tell Pip?\" One answer: Pip may tell. Then let Pip go to the grown-up. You play a grown-up who listens and says, \"I am glad you told me. I will see to it.\" Then tell your child the rule: \"You may always tell me, or another grown-up.\" \"Big or small, you can tell.\"",
+   "values": {
+    "Pip may say: stop! and may also tell": "\"Pip may say stop, and may also tell.\"",
+    "Pip may try, and may also tell": "\"Pip may try, and may also tell.\"",
+    "Pip does not climb up after Mo; Pip calls a grown-up at once": "\"Pip does not climb up after Mo. Pip calls a grown-up at once.\"",
+    "Pip does not touch the pieces; Pip calls a grown-up": "\"Pip does not touch the pieces. Pip calls a grown-up.\"",
+    "that is tattling!": "\"That is tattling.\"",
+    "do not make a fuss!": "\"Do not make a fuss.\"",
+    "mind your own business!": "\"Mind your own business.\"",
+    "do not tell, or you will be in trouble!": "\"Do not tell, or you will be in trouble.\""
+   },
+   "watch": [
+    {
+     "see": "Lets Pip tell.",
+     "means": "Your child sees telling as allowed.",
+     "next": "Ask, \"How could Pip begin?\""
+    },
+    {
+     "see": "Says that is tattling.",
+     "means": "Your child may have been told so.",
+     "next": "Say, \"With me you may always tell.\" \"It is my job to see what to do.\""
+    },
+    {
+     "see": "Has Pip sort it out alone.",
+     "means": "Your child may like a Pip who manages, or may not think of telling.",
+     "next": "Say, {alone}"
+    },
+    {
+     "see": "Is afraid someone will get into trouble.",
+     "means": "It is a real worry.",
+     "next": "Say, \"Pip is not in trouble for telling. Grown-ups sort out what happens then.\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use small troubles only, with no frightening story. In daily life, do not call your child a tattler."
+  },
+  "not-this-one-then-who": {
+   "title": "Who can Pip tell next?",
+   "materials": "A toy to be Pip, four cups that look alike to be four different grown-ups, and a small cloth.",
+   "setup": "Say, \"Pip feels bad and wants to tell.\" Pip goes to the first cup, but {why} Lay the cloth over that cup.",
+   "say": "\"What can Pip do now?\" Let your child move Pip. The second cup may say, \"Not now.\" The last cup always listens, believes Pip and helps. Say, \"Pip was right to go on.\" Then tell your child, \"You can tell me.\" \"You can tell other grown-ups too.\" \"Go on until someone helps.\"",
+   "values": {
+    "Pip need not go back there; Pip can tell another one now": "\"Pip need not go back there. Pip can tell another one now.\"",
+    "Pip can try again later, and can tell another one now": "\"Pip can try again later. Pip can tell another one now.\"",
+    "nobody may make Pip keep it secret; Pip can tell another one now": "\"Nobody may make Pip keep it secret. Pip can tell another one now.\"",
+    "that is the very one Pip feels bad about": "that is the very one Pip feels bad about.",
+    "that one says: do not be silly": "that one says, \"Do not be silly.\"",
+    "that one is not there today": "that one is not there today.",
+    "that one says: do not tell anyone else": "that one says, \"Do not tell anyone else.\""
+   },
+   "watch": [
+    {
+     "see": "Takes Pip to another cup, or to you.",
+     "means": "Your child has a way to go on.",
+     "next": "If it is to you, listen to Pip and help. Ask, \"And if that one does not help either?\""
+    },
+    {
+     "see": "Goes back to the first cup.",
+     "means": "Your child may want that one most.",
+     "next": "Say, {back}"
+    },
+    {
+     "see": "Has Pip keep it inside.",
+     "means": "One try can feel like enough.",
+     "next": "Say, \"Pip was right to try to tell. The next one may be better.\" Walk there together."
+    },
+    {
+     "see": "Asks which cup is the good one.",
+     "means": "Your child would like to know beforehand.",
+     "next": "Say, \"Nobody can tell from outside.\" \"Pip can go on until someone helps.\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Give the cups no names, and let them stand for no real person. Use no frightening story, and always end with help."
+  },
+  "a-letter-for-you": {
+   "title": "Our letter box",
+   "materials": "A box or a big envelope, paper and crayons.",
+   "setup": "Set up a letter box together {place}.",
+   "say": "\"You can put in a drawing or a mark.\" \"Any time, or not at all.\" \"I will look every evening.\" \"I will not show it round.\" \"If somebody may be getting hurt, I will get help.\" Put the first letter in yourself, for your child, and say what it is, such as, \"Here is {mine}.\" Read it together. After that, look every day. Answer each letter with a drawing back, a hug if your child wants one, or \"Thank you, I saw it.\" Ask only, \"Do you want to tell me about it?\"",
+   "watch": [
+    {
+     "see": "Puts something in.",
+     "means": "Your child has found a way that suits.",
+     "next": "Answer the same day, every time."
+    },
+    {
+     "see": "Puts in twenty scribbles for fun.",
+     "means": "Your child is finding out if it works.",
+     "next": "Answer with one drawing for all of them."
+    },
+    {
+     "see": "Never uses it.",
+     "means": "Your child likes other ways, or has nothing to send.",
+     "next": "Leave a letter for your child now and then."
+    },
+    {
+     "see": "Does not want to say what it is.",
+     "means": "That is allowed.",
+     "next": "Say, \"Thank you for sending it.\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Do not guess aloud what a drawing means. Keep no score and do not count the letters."
+  },
+  "side-by-side": {
+   "title": "Side by side",
+   "materials": "What you need for the job or the walk.",
+   "setup": "Do this side by side, with no sitting face to face: {doing}. Put your phone away.",
+   "say": "First say one small true thing of your own: \"{mine}.\" Wait. Then ask once, \"Is there anything from your day?\" \"Something you want me to know?\" \"Big, small or nothing.\" Take any answer, or none. Do not say, \"Come on, tell me.\"",
+   "values": {
+    "walk to somewhere near": "walk somewhere nearby"
+   },
+   "watch": [
+    {
+     "see": "Tells you something.",
+     "means": "It is easier when nobody stares.",
+     "next": "Listen, and say it back in a few words. Hold your advice for now."
+    },
+    {
+     "see": "Says, \"Nothing.\"",
+     "means": "That may be true, or something may come later.",
+     "next": "Say, \"Okay. I am here if something comes.\""
+    },
+    {
+     "see": "Tells it at the worst moment, such as at lights out.",
+     "means": "Quiet lets things come up.",
+     "next": "Listen for a little then too. If you must stop, say when you will go on, and keep to it."
+    },
+    {
+     "see": "Says, \"Do not tell anyone.\"",
+     "means": "Your child wants it kept close.",
+     "next": "Say, \"I will not chat about it. If someone may be getting hurt, I will get help.\""
+    },
+    {
+     "see": "Is upset very often, or for very long.",
+     "means": "It is worth a word with someone who knows children's health.",
+     "next": "Talk to your child's doctor."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Keep no score. Stop when your child wants to. Keep your own words to small things. Your child is not there to carry your worries. On a walk, hold hands near cars. If you draw, crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

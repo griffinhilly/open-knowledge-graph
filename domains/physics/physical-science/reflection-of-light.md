@@ -18,14 +18,22 @@ status: validated
 # Reflection of Light
 
 ## Core Idea
-Reflection happens when light bounces off a surface. When light hits a smooth, shiny surface like a mirror, it bounces off in a very organized way, creating a clear image. When light hits a rough surface like a brick wall, it bounces off in many different directions, which is called diffuse reflection. You see yourself in a mirror because light bouncing off you hits the mirror and bounces back in an orderly pattern to your eyes.
+Light bounces off things, and this is called **reflection**. You see most things because light bounces off them into your eyes. A very smooth surface, such as a mirror, sends the light away in the same order as it came. That is why you see a picture in it. A rough surface sends the light off to all sides. There you see the thing itself, with no picture in it. Never look at the sun, and never use a mirror to send sunlight into anyone's eyes.
 
 ## How It's Best Learned
-Use a small mirror and a flashlight in a dark room to bounce a light beam off the mirror. Change the angle and observe how the reflected beam changes direction. Compare reflections in a flat mirror, a curved spoon, and aluminum foil. Look at reflections in still water vs. rippled water.
+1. Look for pictures of yourself in a spoon, a dark phone screen, foil and a bowl of still water. Which show one, and which do not? A grown-up fills the bowl, stays beside you and empties it at once after. Never go to a pond or pool for this.
+2. Look into smooth foil. Crumple it softly, open it and look again. It shines as before, and the picture is gone.
+3. Lay a flashlight on a table in a dim room and shine it on a small mirror. Turn only the mirror until the spot lands on a sticky note.
+4. Find the rule: the light leaves at the same slant, on the other side.
+5. At a mirror on the wall, mark where your hair and chin appear. Bet what happens when you step straight back. Then look: the marks still fit.
+
+If you are stuck, think of a ball rolled at a wall.
+
+No light into anyone’s eyes, not by way of a mirror either. Use no laser, also no laser pointer or laser toy: the beam can harm an eye for good, also when it bounces off something shiny. Clear the floor before the room goes dark. Never look at the sun, not even for a moment and not with sunglasses: it can burn the eye for good, and it does not hurt while it happens. Never send sunlight from a mirror or shiny thing into eyes. Use a mirror that cannot break, or one with a frame. If glass breaks, step back, and a grown-up picks it up. Put mirrors out of the sun after: a magnifying mirror, such as one for make-up, can start a fire. Foil edges can cut: fold them over.
 
 ## Common Misconceptions
 - Only mirrors reflect light. (All surfaces reflect light — mirrors just reflect it in an organized way. You can see a book because it reflects light too.)
-- Light always reflects at the same angle no matter what. (The angle of reflection equals the angle at which the light hits the surface, but it changes when you change the incoming angle.)
+- A mirror sends light back the way it came. (Only light that comes straight on goes straight back. Light that comes at a slant leaves at the same slant on the other side.)
 - You see things because your eyes send out light. (You see because light from a source reflects off objects and enters your eyes.)
 - Colored objects make their own colored light. (They reflect certain colors of light and absorb others.)
 
@@ -34,26 +42,38 @@ Use a small mirror and a flashlight in a dark room to bounce a light beam off th
 ```yaml
 - question: "Why can you see a clear image of yourself in a flat mirror but not in a rough wall?"
   type: multiple-choice
-  options: ["The mirror is thicker", "The mirror's smooth surface reflects light in an organized pattern", "The wall absorbs all light", "The mirror produces its own light"]
+  options: ["The mirror is much thicker than the wall", "The smooth mirror keeps the light in order", "The wall takes in all of the light", "The mirror makes light of its own"]
   answer: 1
-  explanation: "A smooth surface reflects light rays in an orderly way, preserving the pattern of light so your eyes see a clear image. A rough surface scatters light in many directions."
+  explanation: "A mirror is so smooth that the light leaves it in the same order in which it came, so you see a picture. The tiny bumps of a wall send the light to all sides and mix it up."
 
 - question: "All objects reflect at least some light."
   type: true-false
   answer: true
-  explanation: "You can see any object because it reflects some light to your eyes. Even dark objects reflect a small amount of light."
+  explanation: "Things that make no light of their own are seen by the light they send on. Even black things send on a little. A lamp or a fire you see by its own light."
 
 - question: "What happens when you shine a flashlight at a mirror at an angle?"
   type: short-answer
-  answer: "The light bounces off the mirror at the same angle on the other side."
-  explanation: "The angle at which light hits a surface (the angle of incidence) equals the angle at which it bounces off (the angle of reflection)."
+  answer: "The light bounces off the mirror at the same slant on the other side."
+  explanation: "It is like a ball rolled at a wall. Straight on, it comes straight back. At a slant, it goes off at the same slant on the other side. Do not send the light into anyone's eyes."
 ```
 
 ## Explainer
-Every time you look in a mirror, comb your hair, or check your teeth, you are relying on the **reflection** of light. Reflection happens whenever light hits a surface and bounces back. In fact, reflection is how you see almost everything — light from a source bounces off objects and into your eyes, and your brain turns that into the images you see.
+Light bounces off nearly everything. A book and the Moon make no light of their own, and you still see them.
 
-Not all reflections are the same. When light hits a very smooth surface like a **mirror** or still water, all the light rays bounce in the same organized direction. This is called **regular reflection** (or specular reflection), and it creates a clear, sharp image — that is why you can see your face in a mirror. When light hits a rough surface like a piece of paper or a brick wall, the tiny bumps scatter the light in many different directions. This is called **diffuse reflection**. You can still see the object, but you do not see a mirror-like image.
+You can see a picture in a mirror, still water, a spoon, black polished stone and a dark window at night.
 
-There is a simple rule that governs reflection: light bounces off a surface at the **same angle** it arrives. Imagine rolling a ball at a wall. If you roll it straight on, it bounces straight back. If you roll it at an angle, it bounces away at the same angle on the other side. Light behaves the same way. Scientists call the incoming angle the "angle of incidence" and the bouncing angle the "angle of reflection," and they are always equal.
+Paper, snow, crumpled foil, a wall and rippled water show no picture. Tiny bumps, threads or ripples mix up the light.
 
-Understanding reflection explains many everyday things. Rearview mirrors in cars let drivers see behind them by reflecting light from behind into their eyes. Reflective vests worn by road workers bounce car headlights back toward drivers, making the workers visible at night. The Moon does not make its own light — you see it because it reflects sunlight. Even the colors you see are a type of reflection: a red apple absorbs most colors of light but reflects red light to your eyes. Reflection is not just about mirrors — it is about how you see the entire world.
+Here is the rule. Light that goes straight at a mirror comes straight back. Light that comes at a slant leaves on the other side at the same slant, like a rolled ball.
+
+It works both ways. If you see your friend’s eyes in a mirror, your friend sees yours. If you cannot see a driver’s mirror, the driver cannot see you. Even if you can see it, the driver may not be looking, so keep well away from a car that may move.
+
+A mirror makes no light. In a fully dark room it shows nothing.
+
+Raise your left hand, and the hand on your left side goes up in the picture. The mirror swaps front and back. Mirror writing on an ambulance looks right in a car’s mirror.
+
+Stepping straight back from a flat mirror does not show more of you. To see all of you, it must be about half as tall as you.
+
+A red apple sends on the red part of the light and takes in most of the rest. A black shirt takes in most and sends on a little. A road worker’s vest sends light back to the car it came from.
+
+Never look at the sun, not even for a moment and not with sunglasses: it can burn the eye for good, and it does not hurt while it happens. Never send sunlight from a mirror or shiny thing into eyes.

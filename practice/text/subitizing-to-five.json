@@ -1,0 +1,143 @@
+{
+ "title": "Seeing small numbers at a glance",
+ "intro": "Your child is learning to name one, two or three things at a glance, in any arrangement, without counting. Four and five are often easier to see as two small groups, such as three and two.",
+ "errors": {
+  "missed-one": {
+   "means": "Your child may have made a close guess from a short look.",
+   "next": "Show the same number with real things, with a slightly longer look."
+  },
+  "counted-one-twice": {
+   "means": "Your child may have made a close guess from a short look.",
+   "next": "Show the same number with real things, with a slightly longer look."
+  },
+  "far-off": {
+   "means": "Your child may have missed the look, or be guessing.",
+   "next": "Use one or two things only, and say \"Look\" before you show them."
+  }
+ },
+ "tasks": {
+  "peek": {
+   "title": "Peek under the cloth",
+   "materials": "Up to 4 {things} and a cloth.",
+   "setup": "Hide some of the {things} under the cloth. Number to hide: {n}. Arrange it like this: {way}.",
+   "say": "\"Look fast.\" Lift the cloth for about two seconds, then cover again. Ask, \"How many did you see?\" The answer is {n}.",
+   "watch": [
+    {
+     "see": "Says {n} at once.",
+     "means": "Your child may have seen it at a glance.",
+     "next": "Use the same number in a new layout, then try one more."
+    },
+    {
+     "see": "Moves lips or a finger, then says {n}.",
+     "means": "Your child may be counting from memory. It is a good way, and a different skill.",
+     "next": "Use fewer things and a shorter look."
+    },
+    {
+     "see": "Says a number one away.",
+     "means": "It may be a close guess.",
+     "next": "Look again together and name the number, then try fewer."
+    },
+    {
+     "see": "Did not look in time.",
+     "means": "Your child was not ready yet, so this tells nothing about number.",
+     "next": "Say \"Ready,\" wait until your child is looking, then lift."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "finger-flash": {
+   "title": "Finger flash",
+   "materials": "Just your hands.",
+   "setup": "Sit facing each other with your hands hidden.",
+   "say": "Show {n} this way: {way}. Hide your hands after about two seconds. Say, \"Show me the same number.\" Then ask, \"Can you use different fingers?\"",
+   "watch": [
+    {
+     "see": "Shows {n}, then {n} another way.",
+     "means": "Your child may see the number as well as the hand shape.",
+     "next": "Ask how many, or let your child flash fingers for you."
+    },
+    {
+     "see": "Copies your hand shape and is stuck on another way.",
+     "means": "Your child may know the picture more than the number so far.",
+     "next": "Show both ways side by side and name the number."
+    },
+    {
+     "see": "Shows a different number.",
+     "means": "The look may be too short, or the number too big.",
+     "next": "Use two fingers and a longer look."
+    },
+    {
+     "see": "Has fingers that will not stay up.",
+     "means": "Finger control is a separate skill.",
+     "next": "Let your child say the number, or hold up blocks."
+    }
+   ]
+  },
+  "two-groups": {
+   "title": "Two little groups",
+   "materials": "5 {things} and a cloth or towel.",
+   "setup": "Under the cloth, make two groups with a gap between them. Left group: {a}. Right group: {b}.",
+   "say": "Lift the cloth for about two seconds, then cover. Ask, \"What did you see?\" Then, \"How many altogether?\" The answer is {a} and {b}, {n} altogether.",
+   "watch": [
+    {
+     "see": "Tells both groups, then says {n}.",
+     "means": "Your child may be seeing small groups and joining them.",
+     "next": "Swap the sides, or close the gap."
+    },
+    {
+     "see": "Tells both groups but not the total.",
+     "means": "Your child may see the parts. Joining them is a next step.",
+     "next": "Uncover, push the groups together and ask again."
+    },
+    {
+     "see": "Says one group only.",
+     "means": "Only one side may have caught the eye.",
+     "next": "Give a longer look and point to both sides before lifting."
+    },
+    {
+     "see": "Counts each one from memory.",
+     "means": "Your child may be using counting, which gets there but is not a glance.",
+     "next": "Use smaller groups, two and one."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "spot-it": {
+   "title": "Spot a group",
+   "materials": "Nothing needed, or a picture book.",
+   "setup": "Look around together {place}.",
+   "say": "Find a group of {n} yourself and show it. Ask, \"Can you find another group of {n}?\" Then ask, \"How did you know it was {n}?\"",
+   "watch": [
+    {
+     "see": "Points to a group of {n} quickly.",
+     "means": "Your child may see {n} at a glance.",
+     "next": "Look for a group of {n} in a jumble instead of a row."
+    },
+    {
+     "see": "Counts to check each group.",
+     "means": "Your child may trust counting more than looking, which is fine.",
+     "next": "Cover the group quickly and ask what your child saw."
+    },
+    {
+     "see": "Points to a group that is not {n}.",
+     "means": "Your child may be drawn by the things more than the number.",
+     "next": "Hold up {n} fingers beside the group and compare."
+    },
+    {
+     "see": "Picks {n} things that are not together.",
+     "means": "It is a fair answer: your child made their own group.",
+     "next": "Ask your child to draw a ring around the group in the air."
+    }
+   ],
+   "safety": "On a walk, stand still to look, away from traffic."
+  },
+  "flash-to-3": {
+   "title": "Quick look, up to 3",
+   "about": "This checks whether your child can tell how many dots there were, from one to three, after a two-second look."
+  },
+  "flash-dice": {
+   "title": "Quick look, dice patterns",
+   "about": "Now three to five dots sit in dice patterns, with a shorter look. Can your child tell how many there were?"
+  }
+ }
+}

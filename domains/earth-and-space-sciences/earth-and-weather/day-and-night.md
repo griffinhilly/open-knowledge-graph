@@ -29,12 +29,25 @@ status: validated
 Day happens when your part of Earth faces the sun and receives sunlight. Night happens when your part of Earth faces away from the sun and is in darkness. This cycle of day and night repeats every 24 hours because Earth is constantly spinning (rotating). The sun does not move around the Earth -- instead, Earth spins and different parts take turns facing the sun.
 
 ## How It's Best Learned
-Use a globe and a flashlight in a darkened room. Shine the flashlight (sun) at the globe and slowly spin it, showing that only half the globe is lit at any time. Mark the student's home on the globe and spin to show it moving from the lit side (day) to the dark side (night). Discuss sunrise and sunset as moments when your location is moving into or out of the sunlit side.
+Start with what your child can see. In a study of 46 kindergartners in Turkey, aged 5 to 6, about 13% gave the scientific account of day and night. The most common idea was that the sun is far away at night. The spinning Earth is something to explore, not to test.
+
+1. At different times, look out of the window. Is it day, night or in between? How can you tell?
+2. Play a toy's whole day, from waking up through night to the next morning. Ask if it is light or dark outside.
+3. Make night for the toy under a blanket-covered table, then make it day again with light.
+4. Later, dim the room. Set a flashlight on a table as the sun. Put a small sticker on a ball as a tiny person. Ask your child to make it night for that person, then ask for another way.
+
+Many children move or cover the light. Ask if they can make night and leave it where it is. If nothing comes, turn the ball slowly while they say day or night. Look for the moon in the daytime too.
+
+Never look straight at the sun. Do not shine the flashlight in eyes or cover a lamp with cloth. Stop if your child is scared of the dark.
 
 ## Common Misconceptions
-- The sun moves around the Earth, rising in the morning and setting at night. The sun appears to move across the sky because Earth is spinning, not because the sun is orbiting us.
-- It is dark at night because the sun "turns off" or goes away. The sun is always shining -- at night, your part of Earth is just facing away from it.
-- The entire world has day or night at the same time. When it is day where you are, it is night on the opposite side of the world.
+None of these is a failure at this age.
+
+- Your child says the sun goes far away, goes to sleep or switches off at night. This is common. Say the sun keeps shining and our side of Earth is turned away. Show it with a ball and flashlight.
+- Your child says the sun goes behind hills or clouds. It does look that way. Point out that clouds can hide the sun in the day and it is still light.
+- Your child says the sun goes round Earth. It looks that way from the ground, but Earth turns. Let your child turn slowly on the spot and watch a lamp come into view and pass out of it.
+- Your child says it is night because the moon is out. The moon can often be seen by day, so look for it together.
+- Your child thinks it is night everywhere at once. Tell them that on the other side of the world it is day.
 
 ## Questions
 
@@ -44,15 +57,15 @@ Use a globe and a flashlight in a darkened room. Shine the flashlight (sun) at t
   options:
     - "The sun turns off at night and turns back on in the morning"
     - "Clouds cover the sun every night"
-    - "Earth spins, and at night your part of Earth faces away from the sun, so you are in the shadow"
+    - "Earth spins, so your side turns away from the sun"
     - "The moon blocks the sun every night"
   answer: 2
-  explanation: "Earth is always spinning (rotating), completing one full turn every 24 hours. When your part of Earth faces toward the sun, you experience day -- sunlight reaches you. As Earth keeps spinning, your part turns away from the sun, and you enter the shadow -- that is night. The sun never stops shining; you just cannot see it because you are facing the wrong direction."
+  explanation: "Earth is always turning, and one day and night together take about 24 hours. When our part faces the sun, sunlight reaches us, and it is day. When our part has turned away, we are in Earth's own shadow, and it is night. The sun keeps shining all the time."
 
-- question: "The sun moves across the sky from east to west most days."
+- question: "The sun looks as if it moves across the sky because Earth is turning."
   type: true-false
-  answer: false
-  explanation: "It looks like the sun moves across the sky, but it is actually Earth that is moving. Earth spins (rotates) from west to east, which makes the sun appear to move from east to west -- like how trees seem to move backward when you look out a car window. The sun stays roughly in place; Earth's rotation creates the illusion of a moving sun."
+  answer: true
+  explanation: "Yes. From the ground the sun seems to travel from the east side of the sky to the west side. What really turns is Earth. It is like trees that seem to slide backward when you look out of a moving car."
 
 - question: "If it is daytime where you live, is it also daytime everywhere else on Earth? Explain."
   type: short-answer
@@ -64,8 +77,8 @@ Use a globe and a flashlight in a darkened room. Shine the flashlight (sun) at t
 
 Every day, the world around you changes in a dramatic way: it goes from bright daylight to dark nighttime and back again. This happens so reliably that you probably do not think much about it. But there is an amazing reason behind it: **Earth is spinning**.
 
-Imagine Earth as a ball that is slowly rotating -- spinning on an invisible pole running from the North Pole to the South Pole. It takes exactly 24 hours to complete one full spin. As it spins, different parts of Earth take turns facing the sun. When **your** part of Earth faces the sun, sunlight reaches you and you experience **day**. When Earth keeps spinning and your part faces away from the sun, the sunlight cannot reach you, and you experience **night**.
+Imagine Earth as a ball that is turning on an invisible line running from the North Pole to the South Pole. One day and night together last about 24 hours. As Earth turns, different parts of it take turns facing the sun. When **your** part of Earth faces the sun, sunlight reaches you and you have **day**. When your part faces away from the sun, you have **night**.
 
 This means that the sun is **not** moving across the sky the way it appears to. It looks like the sun rises in the east, travels across the sky, and sets in the west. But what is actually happening is that Earth is spinning from west to east, making the sun **appear** to move in the opposite direction. It is the same illusion as looking out the window of a moving car -- the trees seem to move backward, but really you are the one moving.
 
-Here is something to think about: when it is daytime where you live, it is nighttime on the other side of the world. Right now, as you read this in the light of day, someone on the opposite side of the planet is sleeping in darkness. And in about 12 hours, you will swap -- you will be in the dark and they will be in the sun. Earth is always half in daylight and half in shadow. The spinning just determines whose turn it is.
+Here is something to think about: when it is daytime where you live, it is nighttime on the other side of the world. If it is night where you are as you read this, it is day over there. As Earth turns, the two sides swap. Earth is always half in daylight and half in shadow. The spinning just determines whose turn it is.

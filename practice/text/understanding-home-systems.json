@@ -1,0 +1,120 @@
+{
+ "title": "How home systems connect",
+ "intro": "Your child is learning that a home has systems for electricity, plumbing, heating and cooling, and structure and shell. A fault in one can show up in another, and one sign can have several causes.",
+ "errors": {
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Read it aloud and ask what it does or what could go wrong."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be mixing up two names.",
+   "next": "Look at pictures of both, side by side."
+  }
+ },
+ "tasks": {
+  "which-system": {
+   "title": "Which system?",
+   "about": "This checks whether your child can put parts into their system."
+  },
+  "one-sign-three-causes": {
+   "title": "One sign, three causes",
+   "materials": "Paper and a pencil.",
+   "setup": "Play detective. The sign: {sign}. Nobody says the cause yet.",
+   "say": "Ask, \"Can you write three possible causes, each from another system if you can?\" Some answers: {causes}. Then read out the notes that a grown-up in a story made: {check}. Ask, \"Which cause fits now? Which one can you cross out?\" The notes point to {points}. Ask, \"What would you tell a professional: what, where, since when, and when it gets worse?\"",
+   "watch": [
+    {
+     "see": "Has more than one cause.",
+     "means": "Your child may see that systems touch each other.",
+     "next": "Ask, \"What note would you still like to have?\""
+    },
+    {
+     "see": "Is sure of the first idea.",
+     "means": "Everyone does this.",
+     "next": "Ask, \"What would you expect to see if you were wrong?\""
+    },
+    {
+     "see": "Finds a cause that is not listed.",
+     "means": "That is good.",
+     "next": "Ask for the note that would show it."
+    },
+    {
+     "see": "Wants to open the wall.",
+     "means": "Your child is in a hurry to know.",
+     "next": "Say, \"Walls hold wires and pipes. That is for a trained person.\""
+    }
+   ],
+   "safety": "This is paper only. At home, touch nothing and tell a grown-up what you see."
+  },
+  "if-this-one-stops": {
+   "title": "If this one stops",
+   "materials": "Paper and a pencil.",
+   "setup": "Nothing is switched off for this.",
+   "say": "Say, \"Pretend {stop} stops for a day. What else stops? What goes on?\" Draw arrows from one system to the next. Answer: {then}. Ask, \"What would you need?\" Answer: {need}. Then find one arrow that is true for your own home only.",
+   "watch": [
+    {
+     "see": "Finds a second system that is hit.",
+     "means": "May see how the systems hang together.",
+     "next": "Ask for a third."
+    },
+    {
+     "see": "Thinks gas heat goes on without power.",
+     "means": "This is very common.",
+     "next": "Say, \"Something has to blow the air and light the flame.\""
+    },
+    {
+     "see": "Thinks of comfort only.",
+     "means": "This is natural.",
+     "next": "Ask, \"What could be damaged if nobody acts?\""
+    },
+    {
+     "see": "Does not know what the home has.",
+     "means": "This is common.",
+     "next": "Find out: \"City water or well? Gas or electric heat?\" Write it on your map."
+    }
+   ],
+   "safety": "Think and draw, and switch nothing off. Carbon monoxide has no smell, so never use a grill, generator or camp stove indoors. If the alarm sounds, everyone goes out to fresh air at once, also when nobody feels ill. Then call 911 from outside. Go back only when the responders say so.",
+   "values": {
+    "the heating, in a hard frost": "the heating, in a hard frost,"
+   }
+  },
+  "tell-the-repair-person": {
+   "title": "Tell the repair person",
+   "materials": "A second person as the one who answers, and paper.",
+   "setup": "You call about {fault}. The other person has never seen your home and may ask only three questions.",
+   "say": "Tell it in one minute, facts first, with no guess about the cause. The listener draws or repeats it. A good report has: {best}. Then ask, \"Is it urgent? What would make it urgent tonight?\" Some answers: smell of gas or burning, smoke, water near electricity, a ceiling that bulges.",
+   "watch": [
+    {
+     "see": "Gives place, time and change.",
+     "means": "May get the right help the first time.",
+     "next": "Add a photo with a coin or a ruler beside it."
+    },
+    {
+     "see": "Starts with the cause.",
+     "means": "This is common.",
+     "next": "Say, \"The cause is the expert's part. What did you see?\""
+    },
+    {
+     "see": "Says, it is broken.",
+     "means": "That is too little to act on.",
+     "next": "Ask, \"What did it do before, and what does it do now?\""
+    },
+    {
+     "see": "The listener draws something else.",
+     "means": "The words were not clear enough.",
+     "next": "Say it again from the door inward."
+    }
+   ],
+   "safety": "This is a pretend call. In real danger do not describe, act: go out for gas, smoke or a carbon monoxide alarm, then call from outside. A coin is a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "sys": "Which system does this belong to? Tap one. Then tap the check mark.",
+  "sys.power": "It carries, switches or guards electricity.",
+  "sys.water": "It brings water in, holds it or lets it out.",
+  "sys.air": "It warms, cools, cleans or moves the air.",
+  "sys.frame": "It holds the house up or keeps the weather out.",
+  "sys.vent": "It lets air into the drains, so that used water runs off well.",
+  "sys.flue": "It belongs to the furnace and takes its smoke and poison gas out of the house.",
+  "sys.thermostat": "It runs on electricity, but its job is to tell heating and cooling when to start."
+ }
+}

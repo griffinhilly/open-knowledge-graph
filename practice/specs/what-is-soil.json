@@ -1,0 +1,63 @@
+{
+ "topic": "what-is-soil",
+ "understand": {
+  "mix": "soil is a mixture | tiny bits of rock, bits of dead plants, water, air, small living things",
+  "differs": "soil looks and feels different from place to place",
+  "plants": "most land plants hold on with roots in soil and take up water from it"
+ },
+ "can": {
+  "parts": {"claim": "recognize", "does": "finds more than one kind of thing in a spoonful of soil"},
+  "compare": {"claim": "explain", "does": "says how soil differs from sand, or from soil of another place"},
+  "roots": {"claim": "explain", "does": "shows the part of a plant that was in the soil, and says what it does"},
+  "predict": {"claim": "transfer", "does": "guesses what will sink and float when soil is shaken in water, then looks"}
+ },
+ "errors": {},
+ "tasks": [
+  {"id": "spoonful", "can": "parts", "mode": "DO", "judge": "adult", "medium": "adult", "level": 1, "gen": "adultCard",
+   "params": {"slots": {"place": ["under a tree", "a flower bed away from the house walls", "the edge of a park path"], "tool": ["a stick", "an old spoon", "two fingers"]}},
+   "materials": "a spoonful of damp soil from {place} | from the ground, not bagged potting mix: that has little or no rock in it | white paper or a plate | {tool}", "setup": "spread the soil thin on the white paper",
+   "ask": "ask: what can you find in it? use {tool} to pull it apart | then: put the things that are alike together | possible finds: small stones, sand, roots, leaf bits, twigs, an insect",
+   "watch": [
+    {"see": "finds two or more kinds of thing", "means": "may see that soil is a mixture", "next": "ask: which bits came from a plant? which from rock?"},
+    {"see": "says dirt, and stops", "means": "may see soil as one single stuff", "next": "pick out one root and one stone, ask what else is hiding"},
+    {"see": "looks only for insects", "means": "a good reason to look", "next": "ask what the insect is living among"},
+    {"see": "does not want to touch it", "means": "some children dislike the feel", "next": "use a spoon, or let adult do the moving"}],
+   "safety": "wash hands after | keep soil away from mouth and eyes | use damp soil, not dusty | avoid places used by cats or dogs | no soil from beside old painted walls or busy roads: lead can be higher there | cover cuts | small stones: choking risk under 3 or if child mouths things | put living things back"},
+  {"id": "two-spoonfuls", "can": "compare", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"rows": [{"a": "soil from under a tree", "b": "sand", "hint": "the soil is often darker, sticks together more, has plant bits", "idea": "soil is not the same stuff as sand", "test": "squeeze each, damp, into a ball: which holds together?"}, {"a": "soil from under a tree", "b": "soil from the edge of a park path", "hint": "they may differ in color, stones, plant bits", "idea": "not all ground is alike", "test": "squeeze each, damp, into a ball: which holds together?"}, {"a": "damp soil", "b": "soil dried on a plate for a day", "hint": "the dry soil is lighter in color; it may crumble, or go hard and lumpy if it has much clay", "idea": "water changes how the same soil looks", "test": "put them side by side: which is lighter in color?"}], "slots": {"way": ["look closely", "squeeze a pinch", "rub a little between two fingers"]}, "swap": ["a", "b"], "avoid": [{"a": "soil dried on a plate for a day", "way": "squeeze a pinch"}, {"a": "soil dried on a plate for a day", "way": "rub a little between two fingers"}, {"b": "soil dried on a plate for a day", "way": "squeeze a pinch"}, {"b": "soil dried on a plate for a day", "way": "rub a little between two fingers"}]},
+   "materials": "{a} | {b} | two plates", "setup": "one kind on each plate",
+   "ask": "ask child to {way}: first {a}, then {b} | ask: what is different? what is the same? | adult note: {hint}",
+   "watch": [
+    {"see": "tells or shows one difference", "means": "may notice that {idea}", "next": "ask for one thing that is the same"},
+    {"see": "says they are the same", "means": "the difference may be small here", "next": "{test}"},
+    {"see": "says one is nice and one is yucky", "means": "a fair feeling", "next": "ask what makes it feel that way"},
+    {"see": "mixes them together", "means": "exploring", "next": "ask: can you still find both?"}],
+   "safety": "wash hands after | keep soil away from mouth and eyes | handle only damp soil | avoid places used by cats or dogs | no soil from beside old painted walls or busy roads: lead can be higher there | cover cuts | dried soil: look, do not rub, blow or shake it, keep faces back"},
+  {"id": "what-was-underground", "can": "roots", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"slots": {"plant": ["a small weed", "a clump of grass"], "ground": ["a flower bed", "a pot", "a patch of loose soil"]}},
+   "materials": "{plant} growing in {ground}, one that you may pull up | a cup of water", "setup": "adult waters the soil and loosens it with a spoon first | pull it up slowly together, with its roots | rinse the roots in the water | if the roots snap off, dig up another with the spoon",
+   "ask": "ask: which part was in the soil? show me | then: what do you think it does down there? | answer: roots hold the plant in place and take up water",
+   "watch": [
+    {"see": "shows the roots and says hold or drink", "means": "may link plants and soil", "next": "put it back in soil, water it, see what happens"},
+    {"see": "shows the roots, gives no job", "means": "has seen the part; the job is hidden", "next": "tug gently on another plant: what is holding it?"},
+    {"see": "thinks the roots are just dirt", "means": "roots can look like dirt", "next": "rinse more, look for thin threads"},
+    {"see": "feels sad for the plant", "means": "cares about living things", "next": "plant it again together"}],
+   "safety": "wash hands after | keep soil away from mouth and eyes | use damp soil, not dusty | avoid places used by cats or dogs | no soil from beside old painted walls or busy roads: lead can be higher there | cover cuts | adult picks the plant: nothing thorny, stinging or unknown, nothing that may have been sprayed with weed killer | do not taste | near a path or street: hold hands"},
+  {"id": "shake-the-jar", "can": "predict", "mode": "DO", "judge": "adult", "medium": "adult", "level": 3, "gen": "adultCard",
+   "params": {"slots": {"jar": ["a clear plastic jar", "a clear plastic bottle"], "wait": ["a few minutes", "an hour", "one night"]}},
+   "materials": "{jar} with a tight lid | two spoonfuls of garden soil, from the ground, not bagged potting mix: most of that floats | water", "setup": "soil in, water nearly to the top, lid on tight",
+   "ask": "ask first: what will happen when we shake it? | shake together | look after {wait} | ask: what sank? what floats? what does the water look like? | adult note: stones and sand sink fast, plant bits may float, water can stay cloudy for days",
+   "watch": [
+    {"see": "makes a guess, then compares it with what happened", "means": "is testing an idea", "next": "try soil from another place"},
+    {"see": "notices layers or floating bits", "means": "may see that soil has parts", "next": "draw the jar, look again tomorrow"},
+    {"see": "says it is just muddy", "means": "right so far", "next": "leave it still, look again later"},
+    {"see": "only wants to shake", "means": "shaking is the best part", "next": "shake again, then set it down and watch the bits fall"}],
+   "safety": "wash hands after | keep soil away from mouth and eyes | use damp soil, not dusty | avoid places used by cats or dogs | no soil from beside old painted walls or busy roads: lead can be higher there | cover cuts | plastic, not glass | do not drink | wipe up spills"}
+ ],
+ "left_out": {
+  "how soil forms, soil layers in the ground": "too slow to see; beyond a fair score at this age | the jar shows sorting by size, not the layers underground",
+  "living things too small to see": "cannot be shown at home; may be told",
+  "screen task": "soil is learned by looking close and touching",
+  "bagged potting mix": "often has little or no real soil in it, so the finds could mislead"
+ }
+}

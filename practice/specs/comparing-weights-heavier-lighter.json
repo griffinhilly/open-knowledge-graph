@@ -1,0 +1,325 @@
+{
+ "topic": "comparing-weights-heavier-lighter",
+ "understand": {
+  "pull": "weight is the pull felt in hand and arm",
+  "words": "heavier and lighter compare two things, or one thing before and after",
+  "changes": "more put in makes it heavier; some taken out makes it lighter",
+  "both": "for one pair, one is heavier and the other is lighter, or they are about the same"
+ },
+ "can": {
+  "change": {
+   "claim": "produce",
+   "does": "says heavier or lighter when one bag changes"
+  },
+  "show": {
+   "claim": "recognize",
+   "does": "shows with the arms which of two is heavier, which is lighter"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "tells why the same cloth got heavier"
+  },
+  "pack": {
+   "claim": "produce",
+   "does": "packs a bag heavier or lighter than another and checks it"
+  },
+  "think": {
+   "claim": "transfer",
+   "does": "thinks of something heavier or lighter without having it there"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "the-bag-changes",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "large potato",
+      "paperback book",
+      "small full can"
+     ]
+    },
+    "rows": [
+     {
+      "act": "puts one more in",
+      "word": "heavier",
+      "other": "lighter"
+     },
+     {
+      "act": "takes one out",
+      "word": "lighter",
+      "other": "heavier"
+     }
+    ]
+   },
+   "materials": "a strong cloth bag | 3 of these: {thing}",
+   "setup": "two in the bag to start: {thing} and {thing} | child holds it by the handles, feels it, gives it back",
+   "ask": "adult {act} while child watches | child holds it again | ask: how does it feel now? | answer: {word}",
+   "watch": [
+    {
+     "see": "says {word}",
+     "means": "may have the word for the change felt",
+     "next": "do the opposite: now it is {other}"
+    },
+    {
+     "see": "says heavy, or not so heavy",
+     "means": "right | tells how it feels, not yet a comparison",
+     "next": "say: {word} than before"
+    },
+    {
+     "see": "says fuller, bigger or emptier",
+     "means": "true | tells what is seen, not what is felt",
+     "next": "ask what the arm feels; offer the word {word}"
+    },
+    {
+     "see": "says {other}",
+     "means": "feels a change, the two words may be mixed up",
+     "next": "use both words in one turn: now {word}, then {other}"
+    },
+    {
+     "see": "shows it with the arm, says nothing",
+     "means": "may feel it before having the word",
+     "next": "say it for child: {word}; change the bag again"
+    }
+   ],
+   "safety": "nothing heavier than child lifts easily | dropped things hurt toes: sit on the floor | cans: no sharp edges | cloth bag only, never plastic | no bag over a head"
+  },
+  {
+   "id": "be-the-balance",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "one small full can",
+      "two": "a rolled-up sock",
+      "result": "the side with the can is heavier, the side with the sock lighter; the arm with the can may sink, or stay level if the child holds it up",
+      "ms": "keeps both arms level, says the right side is heavier",
+      "mm": "right | strong arms hold still; the words are the answer",
+      "mn": "let the arms go loose: which one gets pulled down?"
+     },
+     {
+      "one": "a large potato",
+      "two": "a ball of crumpled paper",
+      "result": "the side with the potato is heavier, the side with the paper lighter; the arm with the potato may sink, or stay level if the child holds it up",
+      "ms": "keeps both arms level, says the right side is heavier",
+      "mm": "right | strong arms hold still; the words are the answer",
+      "mn": "let the arms go loose: which one gets pulled down?"
+     },
+     {
+      "one": "one small full can",
+      "two": "another can of the same kind",
+      "result": "about the same; the arms stay about level",
+      "ms": "says one side must be heavier",
+      "mm": "may think there is always a heavier one",
+      "mn": "swap the bags over: did anything change? say about the same"
+     }
+    ]
+   },
+   "materials": "two matching small cloth or paper bags with handles | {one} | {two}",
+   "setup": "adult first plays the balance with own arms: the side with more pull sinks, the other rises | child stands, arms low and a little out from the body, elbows may bend | adult hangs a bag on each hand: {one} in one, {two} in the other",
+   "ask": "say: you are the balance. Let your arms show me what they feel | then: tell me about the two sides: heavier, lighter, or about the same? | answer: {result}",
+   "watch": [
+    {
+     "see": "says the right thing about both sides, with or without the arms moving",
+     "means": "may link the feeling and the words",
+     "next": "change what is in one bag"
+    },
+    {
+     "see": "{ms}",
+     "means": "{mm}",
+     "next": "{mn}"
+    },
+    {
+     "see": "right for heavier, mixed up for lighter",
+     "means": "lighter may be the harder word",
+     "next": "point to one side at a time: heavier, lighter"
+    }
+   ],
+   "safety": "nothing heavier than child lifts easily | feet clear in case a bag drops | cans: no sharp edges | cloth or paper bags only, never plastic"
+  },
+  {
+   "id": "wet-and-dry",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "cloth": [
+      "face cloths",
+      "thick socks"
+     ]
+    },
+    "rows": [
+     {
+      "who": "your child",
+      "word": "heavier"
+     },
+     {
+      "who": "you",
+      "word": "lighter"
+     }
+    ]
+   },
+   "materials": "two matching {cloth} | a bowl of cool water | a towel for drips",
+   "setup": "child holds both dry ones: about the same | one goes in the water, comes out, big drips fall off, not squeezed | whose turn to dip: {who}",
+   "ask": "child holds the wet one and the dry one | ask: which one is {word} now? | then: they were the same before. What happened? | answer: the wet one is heavier, the dry one lighter; the water in it adds weight",
+   "watch": [
+    {
+     "see": "says the water makes it heavier",
+     "means": "may see that something was added",
+     "next": "ask how to make it lighter again: squeeze, feel, hang it up"
+    },
+    {
+     "see": "right on which one, no reason",
+     "means": "may feel it well | the reason can come later",
+     "next": "squeeze it over the bowl: look what was in there"
+    },
+    {
+     "see": "talks about wet and cold",
+     "means": "true | that feeling may be the strongest",
+     "next": "put each one in a small bowl, lift the bowls"
+    },
+    {
+     "see": "picks the other one for {word}",
+     "means": "may be mixing the two words up",
+     "next": "lift one at a time: heavier, lighter"
+    }
+   ],
+   "safety": "stay within reach of the water, empty the bowl after | wipe drips: floors get slippery"
+  },
+  {
+   "id": "pack-me-a-bag",
+   "can": "pack",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "word": [
+      "heavier",
+      "lighter"
+     ],
+     "ref": [
+      "one full can",
+      "two large potatoes"
+     ]
+    }
+   },
+   "materials": "two matching cloth bags | {ref} | a pile to choose from: more cans, potatoes, a sponge, socks, a paperback book",
+   "setup": "{ref} in adult's bag | child holds it first | child's bag is empty",
+   "ask": "ask child to pack a bag {word} than this one | at least one thing in it | then: how can you check? | right: child's bag feels {word} when both are held | many ways are right",
+   "watch": [
+    {
+     "see": "packs, holds both, changes it if needed",
+     "means": "may be using the hands to check",
+     "next": "now one that feels about the same"
+    },
+    {
+     "see": "goes by how full the bags look, does not lift them",
+     "means": "may go by looks | the bag can still be right",
+     "next": "hold both to check; then fill one bag with socks and hold both again"
+    },
+    {
+     "see": "makes it the other way",
+     "means": "may be mixing the two words up",
+     "next": "hold both, name each: heavier, lighter"
+    },
+    {
+     "see": "packs favorites",
+     "means": "may be playing shop",
+     "next": "hold that bag and mine: what do you notice?"
+    }
+   ],
+   "safety": "nothing heavier than child lifts easily | dropped things hurt toes: sit on the floor | cans: no sharp edges | cloth bags only, never plastic | no bag over a head"
+  },
+  {
+   "id": "think-of-something",
+   "can": "think",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "where": [
+      "on a walk",
+      "while waiting",
+      "at bath time"
+     ]
+    },
+    "rows": [
+     {
+      "word": "heavier",
+      "ref": "a chair",
+      "eg": "a car, a bed, a house"
+     },
+     {
+      "word": "lighter",
+      "ref": "a spoon",
+      "eg": "a small leaf, a thread, a crumb"
+     },
+     {
+      "word": "heavier",
+      "ref": "a full cup",
+      "eg": "a full bucket, a chair"
+     },
+     {
+      "word": "lighter",
+      "ref": "a shoe",
+      "eg": "a sheet of paper, a small leaf, a spoon"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "{where} | nothing to hold",
+   "ask": "ask: can you think of something {word} than {ref}? | then: how do you know? | for example: {eg} | take turns, make it sillier each time",
+   "watch": [
+    {
+     "see": "names one that fits, says what lifting it is like",
+     "means": "may be remembering how things feel",
+     "next": "ask for something even {word} than that"
+    },
+    {
+     "see": "names something bigger or smaller, not {word}",
+     "means": "size may stand for weight",
+     "next": "later at home, hold a big empty cereal box and a small full can: which is heavier?"
+    },
+    {
+     "see": "names something very much {word} than {ref}",
+     "means": "true | a safe answer",
+     "next": "ask for one that is only a little {word}"
+    },
+    {
+     "see": "says I do not know",
+     "means": "hard without the things there",
+     "next": "give two to choose from, then try again another day"
+    }
+   ],
+   "safety": "on a walk: away from traffic | in the bath: stay within reach the whole time"
+  }
+ ],
+ "left_out": {
+  "big against heavy, look-alike bags, finding things, hanger balance, putting three in order": "measurement-comparison-weight",
+  "eyes shut, stretchy tights, matching a weight, fair tests": "weight-comparison",
+  "any screen task": "weight cannot be felt on a screen"
+ }
+}

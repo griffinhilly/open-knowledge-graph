@@ -1,0 +1,389 @@
+{
+ "topic": "skin-and-touch",
+ "understand": {
+  "cover": "skin covers the outside of the body and helps keep water and germs out",
+  "feels": "skin tells the brain about touch, pressing, warm, cold and pain",
+  "where": "some places notice small things better: fingertips and lips more than arms, legs and back",
+  "alive": "skin is alive: it grows, and small scrapes usually mend",
+  "kinds": "skin has many colors, and hair, lines, freckles and scars | all of them are skin doing its job",
+  "care": "sun, heat and cold can hurt it: shade, clothes, telling a grown-up"
+ },
+ "can": {
+  "where": {
+   "claim": "recognize",
+   "does": "shows where on the body a light touch was, without looking"
+  },
+  "kinds": {
+   "claim": "produce",
+   "does": "tells what kind of touch it was, without looking"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "finds that a fingertip notices small things an elbow does not"
+  },
+  "water": {
+   "claim": "explain",
+   "does": "compares what water does on skin and on paper or cloth"
+  },
+  "alive": {
+   "claim": "explain",
+   "does": "tells a toy how skin differs from a shirt"
+  },
+  "care": {
+   "claim": "transfer",
+   "does": "finds what a toy can do to look after its skin"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "where-was-it",
+   "can": "where",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "the back of a hand",
+      "an arm",
+      "a knee",
+      "a foot"
+     ],
+     "tool": [
+      "a fingertip",
+      "a corner of soft cloth"
+     ]
+    }
+   },
+   "materials": "{tool}",
+   "setup": "ask first: may I touch your hands, arms, knees and feet with {tool}? no is fine | child closes eyes | begin on {place}, then mix the places",
+   "ask": "touch once, lightly, with {tool} | say: open your eyes and point to where it was | child may point on you or a doll if they do not want to be touched | about five turns, then swap: child touches you",
+   "watch": [
+    {
+     "see": "points to the place or close by",
+     "means": "may be able to tell where a touch is | a finger's width off is usual",
+     "next": "make two touches: were they the same place?"
+    },
+    {
+     "see": "points to the arm or leg you touched, not the spot",
+     "means": "that part is near enough for a start",
+     "next": "touch the hand, then the arm, and compare"
+    },
+    {
+     "see": "giggles and pulls away",
+     "means": "light touch can tickle",
+     "next": "press a little more firmly, or swap"
+    },
+    {
+     "see": "does not want to be touched",
+     "means": "that is theirs to say",
+     "next": "stop; let child touch your hand while you guess"
+    }
+   ],
+   "safety": "hands, arms, knees and feet only | stop at once when either says stop | leave out sore skin"
+  },
+  {
+   "id": "what-kind-of-touch",
+   "can": "kinds",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "where": [
+      "the back of the hand",
+      "the inside of the arm"
+     ]
+    },
+    "rows": [
+     {
+      "a": "one finger pressing",
+      "b": "a soft cloth stroking",
+      "words": "pressing, still, soft, moving",
+      "pair": "pressing or stroking"
+     },
+     {
+      "a": "a spoon that has been in cold water",
+      "b": "a spoon that has lain in the room",
+      "words": "cold, colder, smooth",
+      "pair": "very cold or only a little cool"
+     },
+     {
+      "a": "three quick little taps",
+      "b": "one long, slow touch",
+      "words": "quick, slow, three, one, tapping, stroking",
+      "pair": "quick or slow"
+     }
+    ],
+    "swap": [
+     "a",
+     "b"
+    ]
+   },
+   "materials": "what you need for {a} and {b}",
+   "setup": "ask first: may I? no is fine | child looks away or shuts eyes | on {where}: first {a}, then {b}",
+   "ask": "ask after each: what was that like? | then: how were they different? which part of you told you? | words that may fit: {words} | any word is good | answer: the skin told you | then swap",
+   "watch": [
+    {
+     "see": "tells a difference",
+     "means": "may know that skin gives more than one kind of news",
+     "next": "ask: what else can skin tell you? warm? wet?"
+    },
+    {
+     "see": "says only nice or not nice",
+     "means": "tells how they liked it",
+     "next": "offer two words: was it {pair}?"
+    },
+    {
+     "see": "names the thing, such as a spoon",
+     "means": "has worked it out from the feel",
+     "next": "ask: how did your skin know it was that?"
+    },
+    {
+     "see": "peeks",
+     "means": "eyes help",
+     "next": "do it behind a cushion, or let them look and tell"
+    }
+   ],
+   "safety": "cold water, never ice left on the skin, nothing hot | stop when child says stop"
+  },
+  {
+   "id": "fingertip-or-elbow",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "other": [
+      "an elbow",
+      "the back of the arm",
+      "a knee, kneeling on the floor"
+     ]
+    },
+    "rows": [
+     {
+      "hide": "a short piece of sewing thread, curled up",
+      "cover": "one sheet of thin paper"
+     },
+     {
+      "hide": "a pinch of salt",
+      "cover": "one sheet of thin paper"
+     },
+     {
+      "hide": "a flat button",
+      "cover": "a folded cotton cloth"
+     }
+    ]
+   },
+   "materials": "{hide} | {cover}",
+   "setup": "out of sight, lay {hide} under {cover}: on a table for an elbow or arm, on the floor for a knee | try it yourself first",
+   "ask": "say: something is under here. find it with {other}, no looking under | then: now use a fingertip | ask: which part told you more? | usual result: the fingertip finds it more easily; it can feel smaller things",
+   "watch": [
+    {
+     "see": "says the fingertip tells more",
+     "means": "may notice that skin is not the same everywhere",
+     "next": "try the lips or a cheek on a clean cloth: how well do they feel?"
+    },
+    {
+     "see": "finds it at once, before using a fingertip",
+     "means": "it is too easy to feel",
+     "next": "use something thinner, or a thicker cover"
+    },
+    {
+     "see": "lifts the cover to look",
+     "means": "looking is quicker",
+     "next": "laugh, hide it again: this one is for skin only"
+    },
+    {
+     "see": "pushes hard",
+     "means": "trying to feel more",
+     "next": "ask: does a light touch work better?"
+    }
+   ],
+   "safety": "thread and button: adult keeps them and puts them away; choking risk for a child under 3 or one who mouths things | salt: not for eating, keep from eyes and sore skin, wipe up and wash hands after"
+  },
+  {
+   "id": "drop-on-skin",
+   "can": "water",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "on": [
+      "the back of the hand",
+      "the inside of the arm"
+     ],
+     "other": [
+      "a paper towel",
+      "a piece of cotton cloth"
+     ]
+    }
+   },
+   "materials": "a cup of water | a spoon | {other} | a towel",
+   "setup": "lay {other} flat | child holds out {on}, clean and dry, with no cream on",
+   "ask": "put one drop on {on} and one on {other} | ask: what does each drop do? | wipe both with a dry finger: where is the water now? | then: what would happen in the rain if your skin were like {other}? | answer: the drop sits on the skin and wipes away; it soaks into the other",
+   "watch": [
+    {
+     "see": "says it stays on top of the skin",
+     "means": "may see that skin keeps water out",
+     "next": "ask: what else does skin keep out?"
+    },
+    {
+     "see": "says the skin is wet too",
+     "means": "true: wet on the outside",
+     "next": "wipe it off: is it wet inside?"
+    },
+    {
+     "see": "asks about wrinkled fingers in the bath",
+     "means": "a sharp question",
+     "next": "say: long soaking does change fingertips for a while; they go back"
+    },
+    {
+     "see": "wants more and more drops",
+     "means": "is finding out how much stays",
+     "next": "ask: how many before it runs off?"
+    }
+   ],
+   "safety": "water no warmer than the hand | wipe up spills; empty the cup after"
+  },
+  {
+   "id": "skin-is-not-a-shirt",
+   "can": "alive",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "a toy bear",
+      "a sock puppet"
+     ]
+    },
+    "rows": [
+     {
+      "claim": "My skin is only a shirt",
+      "look": "pinch a sleeve gently, then the back of your own hand: which one do you feel?",
+      "answer": "a shirt cannot feel; skin can"
+     },
+     {
+      "claim": "I will need new skin when I grow",
+      "look": "think of a shirt that got too small",
+      "answer": "a shirt stays the same size; skin grows with you"
+     },
+     {
+      "claim": "If I scrape my knee, the hole stays, as in my shirt",
+      "look": "find a place where a scrape or scratch of yours has healed, or tell of one",
+      "answer": "skin usually mends itself; a shirt has to be sewn"
+     }
+    ]
+   },
+   "materials": "{who} | a shirt",
+   "setup": "sit with {who}",
+   "ask": "speak for {who}: {claim}! | ask child: what would you tell {who}? | look for help: {look} | one good answer: {answer}",
+   "watch": [
+    {
+     "see": "tells that skin feels, grows or mends",
+     "means": "may see skin as a living part",
+     "next": "ask: what do you think your skin is doing right now?"
+    },
+    {
+     "see": "says you cannot take it off",
+     "means": "true, and a good difference",
+     "next": "ask: and what can skin do that a shirt cannot?"
+    },
+    {
+     "see": "agrees with {who}",
+     "means": "skin does cover us as clothes do",
+     "next": "do the looking part together, then ask again"
+    },
+    {
+     "see": "shows a sore place or a scar",
+     "means": "is telling you a story",
+     "next": "listen; say how it changed as it healed"
+    }
+   ],
+   "safety": "gentle pinch, only on themselves | talk of anybody's skin with respect: every color and mark is ordinary"
+  },
+  {
+   "id": "help-bears-skin",
+   "can": "care",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "a toy bear",
+      "a doll"
+     ]
+    },
+    "rows": [
+     {
+      "what": "plays in strong sun at noon",
+      "help": "go into the shade, wear a hat and light long sleeves; a grown-up puts on sunscreen"
+     },
+     {
+      "what": "has a scraped knee with dirt on it",
+      "help": "tell a grown-up, who washes it with clean water and covers it"
+     },
+     {
+      "what": "has bare hands in an icy wind",
+      "help": "mittens, hands in pockets, or go inside"
+     },
+     {
+      "what": "reaches for a pan that was just on the stove",
+      "help": "stop, hands back: it can be hot with nothing to show for it; ask a grown-up"
+     }
+    ]
+   },
+   "materials": "{who} | a cloth or a sock to help with",
+   "setup": "the story: {who} {what}",
+   "ask": "ask: what could this do to the skin of {who}? what could we do? show me | good ways: {help}",
+   "watch": [
+    {
+     "see": "finds a way that protects or helps",
+     "means": "may know that skin needs care",
+     "next": "ask: is there another way too?"
+    },
+    {
+     "see": "says put on a bandage",
+     "means": "the best known help",
+     "next": "ask: would that help with this? what comes first?"
+    },
+    {
+     "see": "says it does not matter, it is a toy",
+     "means": "true",
+     "next": "ask: and if it were you?"
+    },
+    {
+     "see": "is upset by the hurt",
+     "means": "remembers a hurt of their own",
+     "next": "say the toy is better now; tell what helped you"
+    }
+   ],
+   "safety": "pretend only: no real stove, sun or scrapes | cloth: never around the neck | a real burn: cool running water at once, no ice, and medical advice"
+  }
+ ],
+ "left_out": {
+  "words for rough, smooth, fluffy; feeling in a bag": "covered by texture and touch in art",
+  "warm and cold places, order of three cups": "covered by temperature and weather",
+  "the biggest organ": "a fact to say, not a skill; it depends on how you count",
+  "who may touch you": "a safety talk with its own rules and its own topic; these cards ask before any touch",
+  "compare skin colors between children": "no ranking and no guessing about people"
+ }
+}

@@ -23,10 +23,18 @@ status: validated
 Students measure weight using scales in ounces, pounds (customary) or grams, kilograms (metric). Comparing known objects (a pencil weighs about 5 grams; a pound of butter) builds referents for unit sizes.
 
 ## How It's Best Learned
-Hand the learner two benchmarks to hold, a paper clip (about 1 gram) and a textbook (about 1 kilogram). They then predict the weight of several classroom objects, such as a glue stick or a lunch box, and weigh each one on a kitchen scale that shows grams and ounces. Recording each prediction next to the result sharpens their sense of unit size over several rounds.
+1. Set a kitchen scale on a flat table. Find its unit: oz, lb, g or kg. It must show 0 before you start. Weigh things, not people or pets.
+2. Hold two known weights: a stick of butter is 4 ounces, and a bag or box of pasta marked 16 ounces is about 1 pound. In grams, a nickel is 5. A coin is a choking risk for a child under 3 or one who mouths things.
+3. Hold a known weight in one hand and something else in the other. Guess, weigh, then write both numbers with the unit.
+4. Do four or five things. Your guesses get closer.
+5. To weigh something in a bowl, weigh the empty bowl too and take it away, or set the scale to 0 with the empty bowl on it.
+6. For pounds into ounces, take them times 16, so 3 pounds are 48 ounces. To go back, find how many 16s there are.
+7. Change the scale from ounces to grams. The number changes, but the thing does not.
+
+If stuck, ask if it is heavier or lighter than the butter, then guess. If a number cannot be right, check the unit first.
 
 ## Common Misconceptions
-- A bigger object always weighs more. (A large pillow can weigh less than a small rock. Size and weight are different attributes, so you weigh both to compare.)
+- A bigger object always weighs more. (A large empty cereal box weighs less than a small full can of soup. Size and weight are different attributes, so you weigh both to compare.)
 - A pound has 10 or 100 ounces, the way a meter has 100 centimeters. (Customary units do not group by tens. There are 16 ounces in a pound.)
 - An ounce and a gram are about the same. (An ounce is about 28 grams, so a gram is a much smaller unit.)
 
@@ -37,11 +45,11 @@ Hand the learner two benchmarks to hold, a paper clip (about 1 gram) and a textb
   type: multiple-choice
   options:
     - "It is reasonable — 250 kg is a standard amount for a large batch"
-    - "250 kilograms is roughly the weight of three adult people — far too much for any kitchen recipe"
+    - "250 kilograms is as heavy as 250 one-liter bottles of water"
     - "Kilograms are a liquid measurement and cannot apply to flour"
     - "The metric system is not used in cooking"
   answer: 1
-  explanation: "Mental benchmarks let you check whether an answer is reasonable. One kilogram is about the weight of a textbook. 250 kilograms would be an enormous, room-filling pile of flour — obviously wrong for a recipe. The correct unit is almost certainly grams (250 g is about 2 cups of flour) or possibly pounds. Matching the unit to the expected scale of the object is the core judgment skill this topic develops."
+  explanation: "Mental benchmarks let you check whether an answer is reasonable. One kilogram is about the weight of a textbook. 250 kilograms would be 250 bags of 1 kilogram each — obviously wrong for a recipe. The missing unit is almost certainly grams: 250 g is about 2 cups of flour. Matching the unit to the expected scale of the object is the core judgment skill this topic develops."
 
 - question: "You need to weigh a paper clip. Which unit is most appropriate?"
   type: multiple-choice
@@ -61,7 +69,7 @@ Hand the learner two benchmarks to hold, a paper clip (about 1 gram) and a textb
 - question: "A student says a textbook weighs about 1 gram. This is a reasonable estimate."
   type: true-false
   answer: false
-  explanation: "One gram is about the weight of a paper clip or a small raisin. A textbook weighs roughly 1 kilogram (1,000 grams). The estimate is off by a factor of 1,000. Building correct mental benchmarks — paper clip ≈ 1 g, textbook ≈ 1 kg, loaf of bread ≈ 1 lb, letter ≈ 1 oz — is essential for catching unreasonable answers."
+  explanation: "One gram is about the weight of a paper clip. A textbook weighs roughly 1 kilogram (1,000 grams). The estimate is off by a factor of 1,000. Building correct mental benchmarks — paper clip ≈ 1 g, textbook ≈ 1 kg, loaf of bread ≈ 1 lb, letter ≈ 1 oz — is essential for catching unreasonable answers."
 
 - question: "Why is it useful to have mental benchmarks for weight units, such as knowing a paper clip weighs about 1 gram? Explain how you would use a benchmark to check whether an answer is reasonable."
   type: short-answer
@@ -75,6 +83,6 @@ You've already compared weights by picking things up and deciding which feels he
 
 There are two measurement systems you'll use. The **customary** system (used in the United States) measures weight in **ounces** and **pounds** — there are 16 ounces in a pound. A letter weighs about 1 ounce; a loaf of bread weighs about 1 pound. The **metric** system measures in **grams** and **kilograms** — there are 1,000 grams in a kilogram. A paper clip weighs about 1 gram; a textbook weighs about 1 kilogram. Knowing these mental benchmarks lets you estimate before you measure, and check whether an answer is reasonable after.
 
-A **scale** is the tool for measuring weight. A simple balance scale works by comparing: you put the object on one side and known weights on the other until they balance. A spring scale (like a bathroom scale) reads a number directly. Either way, you're finding how much gravitational pull the object exerts — that's what weight measures. (Mass, a related idea, is how much matter is in an object regardless of gravity — but at this level, weight and mass are treated as equivalent.)
+A **scale** is the tool for measuring weight. A simple balance scale works by comparing: you put the object on one side and known weights on the other until they balance. A spring scale (like a bathroom scale) reads a number directly. Either way, you find how heavy the object is: how strongly the Earth pulls on it. (Mass, a related idea, is how much matter is in an object regardless of gravity — but at this level, weight and mass are treated as equivalent.)
 
 The core skill here is choosing the right unit for the job. You wouldn't measure the weight of a strawberry in kilograms (it would be a fraction), and you wouldn't measure a car in ounces (the number would be enormous). Matching the unit to the object — grams for small things, kilograms for large things, ounces for small things, pounds for medium things — is a judgment skill built from experience with real objects. When a problem gives you a weight, always ask: does this number make sense with that unit for that object?

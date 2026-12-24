@@ -1,0 +1,164 @@
+{
+ "title": "What a file is",
+ "intro": "A file is one stored thing with a name, such as a letter, a photo or a song. The learner is practicing how the ending of a name tells the kind, and what stays stored.",
+ "errors": {
+  "goes-by-the-name": {
+   "means": "The word in the name is easier to read than the ending.",
+   "next": "Cover the name and look only at the end."
+  },
+  "takes-the-first-ending": {
+   "means": "Two dots can confuse.",
+   "next": "Say, \"Only the last one counts.\""
+  },
+  "close-means-gone": {
+   "means": "It vanishes from sight, so it may seem erased.",
+   "next": "Close it, then open it again."
+  },
+  "typed-means-saved": {
+   "means": "Some programs do save by themselves.",
+   "next": "Ask, \"Did it say saved?\""
+  },
+  "name-changes-the-inside": {
+   "means": "Name and thing can feel like one.",
+   "next": "Rename it, open it and look."
+  },
+  "window-is-the-file": {
+   "means": "One sees them only together.",
+   "next": "Open the same file twice in turn and ask, \"Where does it live in between?\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "another-guess": {
+   "means": "This may be a guess.",
+   "next": "Read it again together and ask, \"Which words matter?\""
+  }
+ },
+ "tasks": {
+  "what-kind-of-file": {
+   "title": "What kind of file?",
+   "about": "This checks whether the learner can tell the kind of a file by its ending."
+  },
+  "what-is-in-it-now": {
+   "title": "What is in it now?",
+   "about": "This checks whether the learner can say what is in the file after something has happened."
+  },
+  "one-name-another-name": {
+   "title": "One name, another name",
+   "materials": "A computer, and a practice file with one line of writing. The system on it: {sys}.",
+   "setup": "About the ending: {note}. Open the practice file, read the line and close it.",
+   "say": "Ask, \"What will be inside after a new name?\" The learner changes only the name, not the ending: {way}. Then the learner opens it and looks. Ask, \"What has changed, what has not? What happens to the ending, and why do we leave it alone?\"",
+   "watch": [
+    {
+     "see": "Changes the name and keeps the ending.",
+     "means": "The learner may see two parts of the name.",
+     "next": "Ask, \"Which part is for you, and which for the computer?\""
+    },
+    {
+     "see": "Takes the ending away too.",
+     "means": "That is easy to do.",
+     "next": "The computer may warn. Press undo or type the ending again. Nothing inside is lost."
+    },
+    {
+     "see": "Thinks it is now a second file.",
+     "means": "A new name looks like a new thing.",
+     "next": "Count the files in the folder."
+    },
+    {
+     "see": "Finds that the file is open and cannot be renamed.",
+     "means": "Some programs hold it.",
+     "next": "Close it first."
+    }
+   ],
+   "safety": "Use practice files only. A child uses only a machine and an account that a grown-up has allowed. A grown-up decides about settings.",
+   "values": {
+    "a Mac": "macOS",
+    "a Chromebook": "ChromeOS"
+   }
+  },
+  "find-four-kinds": {
+   "title": "Find four kinds",
+   "materials": "A computer or phone, with its owner.",
+   "setup": "Start in the program for files: File Explorer on Windows, Finder on a Mac, Files on a Chromebook or a phone. On a phone the pictures are in Photos.",
+   "say": "Say, \"Find {kind}. Open it, close it, and find it again.\" Ask, \"What is its name? Which ending?\" Look for one of these endings: {ends}. Ask, \"Where was it while it was closed?\"",
+   "watch": [
+    {
+     "see": "Finds it again without help after closing.",
+     "means": "The learner may know that the file has a place.",
+     "next": "Ask, \"And after a restart?\""
+    },
+    {
+     "see": "Finds a sign, but no ending.",
+     "means": "Endings are often hidden.",
+     "next": "Right-click it for its details. On a phone it may not be shown."
+    },
+    {
+     "see": "Opens a program instead.",
+     "means": "The signs look alike.",
+     "next": "Ask, \"Which thing did you make yourself with it?\""
+    },
+    {
+     "see": "Says: it is in the program.",
+     "means": "Many people think so, and on phones it looks so.",
+     "next": "Search for its name in the program for files."
+    }
+   ],
+   "safety": "A child uses only a machine and an account that a grown-up has allowed. A grown-up decides about settings. Look only at files that the owner is glad to show."
+  },
+  "is-this-a-file": {
+   "title": "Is this a file?",
+   "materials": "Paper and a pencil.",
+   "setup": "Say, \"Is this a file? Think of {thing}.\"",
+   "say": "The learner says yes, no or not yet, and why. One view: {view}. Ask, \"How could you check that on a real computer?\" Then the learner explains to somebody who never used a computer what a file is, without the word file.",
+   "watch": [
+    {
+     "see": "Asks whether it was saved.",
+     "means": "The learner may have the main idea.",
+     "next": "Ask, \"How can you see it?\""
+    },
+    {
+     "see": "Says: everything on the screen is a file.",
+     "means": "That is a fair first idea.",
+     "next": "Close the window and ask, \"What is left?\""
+    },
+    {
+     "see": "Explains with paper and drawers.",
+     "means": "That is a good picture.",
+     "next": "Ask, \"Where does the picture stop being true?\" On a computer, copies cost nothing."
+    },
+    {
+     "see": "Says: the song is in the phone.",
+     "means": "Some programs do store songs.",
+     "next": "Turn the Wi-Fi and mobile data off and ask, \"Does it still play?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "What is in this file? Tap one. Then tap the check mark.",
+  "kind.pic": "The endings jpg, png and gif stand for pictures.",
+  "kind.snd": "The endings mp3, wav and m4a stand for sound.",
+  "kind.txt": "Files that end in txt, docx or pdf mostly hold writing.",
+  "kind.vid": "The endings mp4 and mov stand for video.",
+  "then.close": "Where is the letter? Tap one. Then tap the check mark.",
+  "then.close.why": "Closing only puts it away.",
+  "then.typed": "The program does not save by itself. What is in the file? Tap one. Then tap the check mark.",
+  "then.typed.why": "Only what was saved is in the file.",
+  "then.name": "What is inside after that? Tap one. Then tap the check mark.",
+  "then.name.why": "A name is a label.",
+  "then.off": "The letter was saved. Where is it in the morning? Tap one. Then tap the check mark.",
+  "then.off.why": "Saved files stay without power.",
+  "then.end": "What have you got? Tap one. Then tap the check mark.",
+  "then.end.why": "A new ending does not make a new kind. The inside is still the photo.",
+  "then.same": "What will the computer do? Tap one. Then tap the check mark.",
+  "then.same.why": "One folder cannot hold two files with exactly the same name. Replace means that the old one is gone, so press Cancel and choose another name.",
+  "then.auto": "What is in the file? Tap one. Then tap the check mark.",
+  "then.auto.why": "It said saved, so it is in.",
+  "then.open": "How many letters are stored? Tap one. Then tap the check mark.",
+  "then.open.why": "The window shows it. The file is one.",
+  "then.program": "What must you do to look at it? Tap one. Then tap the check mark.",
+  "then.program.why": "A file needs a program that can show its kind.",
+  "kind.last": "Only the ending after the last dot counts."
+ }
+}

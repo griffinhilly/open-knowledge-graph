@@ -22,56 +22,76 @@ status: validated
 A line is a mark that has length but minimal width, created by a moving point. Lines exist naturally in the world—in edges of objects, horizons, plant stems, and cracks—and artists use them intentionally to create visual structure and expression. By observing lines in the world before drawing from imagination, students learn that line is a fundamental building block of visual communication.
 
 ## How It's Best Learned
-Take a sketchbook outside and draw lines observed in nature and architecture—leaf veins, tree branches, building edges, shadows—before attempting to draw lines from imagination. Notice how varied natural lines can be.
+1. Stay in one place and find lines with a finger in the air: edges, a horizon, a row of posts, cracks.
+2. Say what each is like: straight or bent, wide or thin, long or short, broken or whole.
+3. Fold a sheet into six boxes. Draw one line in each, as different as can be, only the line and not the thing.
+4. Draw slowly. Look at the edge of a shoe or your hand and let the pencil creep as slowly as your eye, without looking at the paper. It will look funny, and you will see more.
+5. Draw it again, looking at both.
+6. Draw a thing with only five lines. Which five does somebody need?
+
+If it does not look right, choose a smaller piece, such as one leaf edge.
+
+Outdoors, go with a grown-up, away from cars. Look at plants, and do not touch those you do not know. Never look at the sun. Put the pencil down when you walk.
 
 ## Common Misconceptions
-Lines must be straight. Lines are used only to outline objects rather than being expressive elements in their own right. A hand-drawn line must be perfectly uniform.
+- Lines are straight. Look at a river, a hair or a vine.
+- A line is only an outline. It can also show fur, wind, wrinkles or light.
+- A good line is even. Hand-drawn lines change in width, and artists use that.
+- There are no lines in the world, only on paper. We see them where two things meet and in things that stand in a row.
 
 ## Questions
 
 ```yaml
-- question: "One artist draws a portrait using thin, smooth, perfectly even lines. Another uses thick, jagged, broken lines. What is the most accurate statement about these two approaches?"
+- question: "One artist draws a face with thin, smooth lines. Another uses thick, broken lines. Which sentence is right?"
   type: multiple-choice
   options:
-    - "The thin-line artist is more skilled because uniform lines are technically harder to produce"
-    - "The thick, jagged lines are mistakes — lines should always outline shapes cleanly"
-    - "Both artists are using line as an expressive element — their different qualities convey different emotional meanings"
-    - "Line quality doesn't matter in a portrait; only likeness counts"
+    - "The artist who uses thin lines is the better artist of the two."
+    - "The thick, broken lines are mistakes and should be rubbed out."
+    - "Both chose a kind of line, and the faces will look different."
+    - "The kind of line makes no difference at all to how a face looks."
   answer: 2
-  explanation: "Line is not just a tool for outlining — it is an expressive element in its own right. Thick, jagged lines might convey psychological tension or raw energy (as in Egon Schiele's work); thin, smooth lines might convey delicacy or calm (as in Matisse's). Neither is a mistake — both are deliberate choices. Judging one as more 'correct' misunderstands what line quality communicates."
+  explanation: "Thick or thin, smooth or broken: each is a choice. Thick broken lines may seem rough or strong, and thin smooth ones light or calm. People do not all feel the same."
 
 - question: "You look at a photograph of a river winding through a plain. A student says 'there are no lines in this photo.' How would you respond?"
   type: multiple-choice
   options:
     - "The student is correct — lines only exist in drawings and diagrams"
-    - "The student is wrong — the river's edges and the horizon are implied lines created by boundaries and contrasts in the scene"
-    - "The student is correct — implied lines don't count as real lines in art"
+    - "The student is wrong — we see lines at the river's edges and at the horizon"
+    - "The student is correct — an edge does not count as a line in art"
     - "The student is wrong — all photographs contain lines because of the pixel grid"
   answer: 1
-  explanation: "Implied lines are created by edges, boundaries, and contrasts between areas — they don't need to be drawn. The edge of a tabletop, a horizon, the bank of a river, the silhouette of a tree against sky — all are implied lines present in the real world. Learning to see them is the foundation of observational drawing: you can't draw what you haven't trained yourself to notice."
+  explanation: "Nobody has to draw a line for us to see one. Where two things or two colors meet, we see an edge: a table top, the horizon, a river bank, a tree against the sky. Books call these edges or contours; the name implied line is mostly used where there is a gap and the eye joins things, such as posts in a row. Seeing them is the start of drawing from looking."
 
-- question: "Lines in art are primarily useful for outlining shapes and have little expressive character of their own."
+- question: "Lines in a drawing are only good for outlines."
   type: true-false
   answer: false
-  explanation: "This is the most common misconception about line in visual art. Line has many qualities — thickness, smoothness, direction, continuity, pressure — and each communicates something different. A single curved line can suggest grace or speed; a cluster of agitated lines can suggest anxiety. Artists like Schiele and Matisse built their entire styles on the expressive character of line quality, using it independently of what it outlines."
+  explanation: "Lines can also show what is inside or on a thing. Many short lines close together can show fur, grass or rain. Lines can show wrinkles, wind or a shadow."
 
-- question: "A thick, dark line tends to feel heavier and more assertive than a thin, light line."
+- question: "To many people a thick, dark line seems heavier than a thin, light one."
   type: true-false
   answer: true
-  explanation: "This follows from the expressive qualities of line. Thickness and darkness both add visual weight — they draw the eye and communicate force, solidity, or emphasis. Thin, light lines feel delicate and quiet by contrast. Artists and designers exploit this relationship constantly: thick outlines make forms feel bold and grounded, while thin lines create a sense of lightness or fragility."
+  explanation: "Many people say so, because a thick dark line stands out more from white paper. Try it: draw one of each and ask somebody which looks heavier."
 
-- question: "What does it mean to say that a line has 'character,' and why does observing lines in nature help develop sensitivity to it?"
+- question: "Name three ways in which two lines can differ. Why does it help to look at real things before you draw?"
   type: short-answer
-  answer: "A line's character is the combination of its visual qualities — thickness, smoothness, curvature, continuity, and evenness — each of which communicates a different feeling. Observing lines in nature (tree bark, flowing water, leaf veins, cracked concrete) exposes you to enormous variety in these qualities within real contexts, building an intuitive vocabulary of what different line characters look and feel like before you try to reproduce them from imagination."
-  explanation: "Without observation, students tend to draw generic, uniform lines because they haven't yet noticed that lines in the world vary enormously in character. Observational drawing trains the eye to see this variety — and once you can see it, you can intentionally choose line qualities that serve your expressive intent rather than defaulting to whatever your hand produces automatically."
+  answer: "Any three of these: width, direction, length, bend, smooth or rough, whole or broken. Real things show you lines that you would not think of by yourself."
+  explanation: "Without looking, many people draw the same kind of line for everything. A leaf, a crack and a rope each run in another way. The ideas can be in any words."
 ```
 
 ## Explainer
 
-Before you ever pick up a pencil to draw, it helps to understand what a **line** actually is in visual terms. A line is the path traced by a moving point — the simplest possible mark, having length and direction but almost no width. It is the most fundamental visual element, the starting point for every drawing, diagram, letter, and design. But line is not just an abstract concept — it is everywhere in the visible world, waiting to be noticed.
+A **line** is like the path of a moving point, such as the tip of your pencil.
 
-Look at any scene around you and you will find lines of astonishing variety. The edge of a tabletop is a straight, hard line. A vine climbing a wall is a curving, organic line. The horizon where sky meets land is a long horizontal line that conveys calm and stillness. A bolt of lightning is a jagged diagonal line that conveys energy and violence. The veins in a leaf form a branching network of delicate lines; the cracks in old concrete form irregular lines that suggest age and decay. None of these "lines" have been drawn by an artist — they are **implied lines** created by edges, boundaries, and contrasts in the real world. Learning to see them is the first step toward being able to draw them.
+Some lines are marks. Somebody drew, painted or scratched them. A wiggle of icing on a cake is one. So is the track of a finger on a dusty shelf.
 
-What makes observational line study so valuable is that it trains your eye to see the **character** of a line, not just its position. A line is never just "there" — it has qualities. It can be thick or thin, smooth or rough, straight or curved, continuous or broken, bold or tentative. Each quality communicates something different. A thick, dark line feels heavy and assertive; a thin, light line feels delicate and quiet. A perfectly straight line suggests precision and human construction; an irregular, wobbling line suggests natural growth or hand-made warmth. When you sit with a sketchbook and draw the lines you observe in tree bark, building facades, or flowing water, you are building a vocabulary of line qualities that will inform every mark you make as an artist.
+Many lines were never drawn. They are edges, where two things meet, or where light meets dark. Look at a cupboard against the wall, or the end of a sunny patch on the grass. Look at the horizon, which is where the sky seems to meet the land or the sea.
 
-The key insight is that line is not just a tool for outlining shapes — it is an **expressive element in its own right**. A single curved line can suggest grace, speed, or growth. A cluster of short, agitated lines can suggest anxiety or texture. Artists like Egon Schiele used raw, angular lines to convey psychological tension, while Henri Matisse used flowing, minimal lines to convey ease and beauty — both working with nothing more than the character of the line itself. By starting with careful observation of lines in nature and the built environment, you develop the sensitivity to line quality that makes all subsequent drawing and design work more intentional and expressive.
+Some lines are single things in a row, with gaps between them. Your eye joins them. Think of birds side by side on a roof, or footprints in snow. Here is a test: could you put a hand between them? Some books call this kind an implied line.
+
+Now look closely at one line and ask four things. How wide is it? Which direction does it go? How long is it? How does it bend? A leaf vein is thin and branches. A crack in a wall jumps this way and that. A hanging rope bends in one smooth curve.
+
+When you draw from looking, draw what you see. You may know that a cup has a round top. From the side, though, you see an oval or a flat line.
+
+A drawing never holds every line. The artist chooses which ones to keep. For a cat, the ears, back and tail may be enough.
+
+Lines can also seem calm, quick or nervous. People do not all feel the same about them, so ask somebody else what your lines seem like.

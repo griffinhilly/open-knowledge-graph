@@ -1,0 +1,537 @@
+{
+ "topic": "germs-bacteria-and-viruses",
+ "understand": {
+  "two": "bacteria are living cells; a virus is a bit of genetic material in a coat and is much smaller, often about ten times smaller across",
+  "copy": "bacteria split in two by themselves; a virus makes copies only inside a living cell",
+  "most": "most kinds of bacteria do no harm, and some help: in the gut, in yogurt, in soil",
+  "treat": "antibiotics work on bacteria and not on viruses | only a doctor decides; nobody takes or shares leftover pills",
+  "guard": "washing hands, vaccines, staying home when ill; the body's own defenses do much of the work"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells bacteria and viruses apart by what they are and do"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "gives the reason in an everyday scene"
+  },
+  "copy": {
+   "claim": "explain",
+   "does": "shows with paper how each kind becomes many"
+  },
+  "size": {
+   "claim": "produce",
+   "does": "draws the sizes in the right proportion"
+  },
+  "answer": {
+   "claim": "transfer",
+   "does": "answers a wrong idea about germs"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and ask what it does or where it belongs"
+  },
+  "mixes-the-two-kinds": {
+   "looks": "gives a fact about one kind to the other",
+   "suggests": "may use germ as one word for everything, or may be guessing",
+   "next": "ask: does it need somebody else's cell?"
+  },
+  "all-bacteria-are-bad": {
+   "looks": "treats every kind of bacteria as harmful",
+   "suggests": "has mostly heard of the bad ones",
+   "next": "find yogurt with live cultures on a label"
+  },
+  "pills-for-everything": {
+   "looks": "thinks antibiotics help with any illness, or takes pills without a doctor",
+   "suggests": "may have seen pills help before",
+   "next": "ask: which kind of germ gives you a cold?"
+  },
+  "goes-by-what-it-sees": {
+   "looks": "trusts clean looks or cold air",
+   "suggests": "may think a cause has to be seen or felt",
+   "next": "ask: how small is a germ?"
+  },
+  "thinks-a-virus-grows-alone": {
+   "looks": "lets a virus multiply on a door handle or in soup",
+   "suggests": "may think of viruses as tiny animals",
+   "next": "say: a virus is like a plan with no workshop; it needs a cell"
+  }
+ },
+ "lines": {
+  "bac-or-vir": "bacteria or virus?",
+  "bac-or-vir.bac": "this fits bacteria: living cells that can grow and split on their own",
+  "bac-or-vir.vir": "this fits a virus: genes in a coat of protein, which needs a living cell to make copies",
+  "germs.cold": "why?",
+  "germs.cold.why": "antibiotics work on bacteria only | a cold comes from a virus, and the body fights it off",
+  "germs.leftover": "what is right?",
+  "germs.leftover.why": "many sore throats come from viruses | the wrong medicine can do harm, so a doctor decides",
+  "germs.clean": "why wash them before lunch?",
+  "germs.clean.why": "looking cannot tell you whether germs are there",
+  "germs.spray": "is that good news?",
+  "germs.spray.why": "bacteria help us break down food and turn dead leaves into soil | and viruses would still be there",
+  "germs.soap": "what happens to the germs?",
+  "germs.soap.why": "soap loosens dirt, oil and germs, and the water carries them off",
+  "germs.coat": "what is the cold caused by?",
+  "germs.coat.why": "without the virus there is no cold, however chilly it is",
+  "germs.handle": "does it make more of itself there?",
+  "germs.handle.why": "a virus needs a living cell to make copies | it can still be carried from the handle to a nose, so wash your hands",
+  "germs.soup": "what can happen?",
+  "germs.soup.why": "bacteria find food in the soup and split again and again | that is why food goes in the fridge",
+  "germs.vaccine": "what does it do?",
+  "germs.vaccine.why": "the body learns to know the germ, so it can fight fast later",
+  "bac-or-vir.useful": "this is useful work done by bacteria | most kinds of bacteria do no harm",
+  "bac-or-vir.strep": "strep throat comes from bacteria | many other sore throats come from viruses, so a doctor tests",
+  "bac-or-vir.ill": "this illness comes from a virus | antibiotics do nothing to it",
+  "bac-or-vir.works": "antibiotics attack parts that bacteria have and viruses do not",
+  "bac-or-vir.nothing": "a virus has none of the parts that antibiotics attack",
+  "bac-or-vir.size": "a virus is much smaller than a bacterium, often about ten times smaller across"
+ },
+ "tasks": [
+  {
+   "id": "which-kind",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "bac-or-vir",
+    "groups": {
+     "bac": "bacteria",
+     "vir": "virus"
+    },
+    "items": [
+     {
+      "t": "one whole living cell",
+      "g": "bac",
+      "e": {
+       "vir": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "can split in two on its own",
+      "g": "bac",
+      "e": {
+       "vir": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "the kind that antibiotics can work against",
+      "g": "bac",
+      "e": {
+       "vir": "pills-for-everything"
+      },
+      "w": "works"
+     },
+     {
+      "t": "turns milk into yogurt",
+      "g": "bac",
+      "e": {
+       "vir": "all-bacteria-are-bad"
+      },
+      "w": "useful"
+     },
+     {
+      "t": "helps in your gut to break down food",
+      "g": "bac",
+      "e": {
+       "vir": "all-bacteria-are-bad"
+      },
+      "w": "useful"
+     },
+     {
+      "t": "what causes strep throat",
+      "g": "bac",
+      "e": {
+       "vir": "mixes-the-two-kinds"
+      },
+      "w": "strep"
+     },
+     {
+      "t": "helps turn dead leaves into soil",
+      "g": "bac",
+      "e": {
+       "vir": "all-bacteria-are-bad"
+      },
+      "w": "useful"
+     },
+     {
+      "t": "a bit of genetic material in a coat",
+      "g": "vir",
+      "e": {
+       "bac": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "can only make copies inside a living cell",
+      "g": "vir",
+      "e": {
+       "bac": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "the smaller one of the two",
+      "g": "vir",
+      "e": {
+       "bac": "mixes-the-two-kinds"
+      },
+      "w": "size"
+     },
+     {
+      "t": "what causes the flu",
+      "g": "vir",
+      "e": {
+       "bac": "mixes-the-two-kinds"
+      },
+      "w": "ill"
+     },
+     {
+      "t": "what causes the common cold",
+      "g": "vir",
+      "e": {
+       "bac": "mixes-the-two-kinds"
+      },
+      "w": "ill"
+     },
+     {
+      "t": "what causes chickenpox",
+      "g": "vir",
+      "e": {
+       "bac": "mixes-the-two-kinds"
+      },
+      "w": "ill"
+     },
+     {
+      "t": "the kind that antibiotics do nothing to",
+      "g": "vir",
+      "e": {
+       "bac": "pills-for-everything"
+      },
+      "w": "nothing"
+     },
+     {
+      "t": "the larger one of the two",
+      "g": "bac",
+      "w": "size",
+      "e": {
+       "vir": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "takes in food and makes waste",
+      "g": "bac",
+      "e": {
+       "vir": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "can become very many in warm soup",
+      "g": "bac",
+      "e": {
+       "vir": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "what causes COVID-19",
+      "g": "vir",
+      "w": "ill",
+      "e": {
+       "bac": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "has no cell of its own",
+      "g": "vir",
+      "e": {
+       "bac": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "t": "makes a cell build copies of it",
+      "g": "vir",
+      "e": {
+       "bac": "mixes-the-two-kinds"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-is-that",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "germs",
+    "items": [
+     {
+      "id": "cold",
+      "show": "A man has a cold and asks for antibiotics. The doctor says no.",
+      "a": "A cold comes from a virus",
+      "no": {
+       "His cold is caused by very strong bacteria": "mixes-the-two-kinds",
+       "They are for children": "pills-for-everything"
+      }
+     },
+     {
+      "id": "leftover",
+      "show": "Your cousin has pills left from last winter. She offers them for your sore throat.",
+      "a": "No pills without a doctor",
+      "no": {
+       "Take them, a sore throat is a sore throat": "pills-for-everything",
+       "Take only half": "pills-for-everything"
+      }
+     },
+     {
+      "id": "clean",
+      "show": "You petted a dog. Your hands look clean.",
+      "a": "Germs are too small to see",
+      "no": {
+       "Dogs have more germs than anything else": "goes-by-what-it-sees",
+       "Food tastes better": "goes-by-what-it-sees"
+      }
+     },
+     {
+      "id": "spray",
+      "show": "A made-up spray kills all bacteria on Earth.",
+      "a": "No, we need many of them",
+      "no": {
+       "Yes, then nobody is ever ill again": "all-bacteria-are-bad",
+       "Yes, bacteria do nothing except make us ill": "all-bacteria-are-bad"
+      }
+     },
+     {
+      "id": "soap",
+      "show": "You rub your hands with soap, then rinse.",
+      "a": "They come loose and wash away",
+      "no": {
+       "They turn into soap": "goes-by-what-it-sees",
+       "They go deep into the skin and sleep there": "goes-by-what-it-sees"
+      }
+     },
+     {
+      "id": "coat",
+      "show": "Ella forgot her coat. Two days later she has a cold.",
+      "a": "A virus",
+      "no": {
+       "The cold wind": "goes-by-what-it-sees",
+       "Bacteria in the coat": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "id": "handle",
+      "show": "A flu virus lies on a door handle.",
+      "a": "No, there is no living cell",
+      "no": {
+       "Yes, it doubles every few minutes": "thinks-a-virus-grows-alone",
+       "Yes, if it is warm": "thinks-a-virus-grows-alone"
+      }
+     },
+     {
+      "id": "soup",
+      "show": "A pot of soup stands on a warm table all day. A few bacteria have fallen in.",
+      "a": "They can become very many",
+      "no": {
+       "Nothing, they need a person to grow in": "mixes-the-two-kinds",
+       "They all turn into viruses": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "id": "vaccine",
+      "show": "A vaccine is given before you ever meet the germ.",
+      "a": "It trains the body to fight it",
+      "no": {
+       "It kills all the germs in your room": "goes-by-what-it-sees",
+       "It is a pill that works like an antibiotic": "pills-for-everything"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-one-to-many",
+   "can": "copy",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "kind": "bacteria",
+      "extra": "nothing else",
+      "rule": "in every round each dot splits into two",
+      "count": "1, 2, 4, 8, 16, 32",
+      "need": "food, water and a place that suits it, but nobody else's cell"
+     },
+     {
+      "kind": "a virus",
+      "extra": "six large circles drawn on paper, as living cells",
+      "rule": "a dot does nothing until it gets into a circle; then the circle makes five new dots and is used up; only one of them gets into a new circle in each round",
+      "count": "21 dots lying free after five rounds: each round five are made and one goes in, and the sixth circle is still whole",
+      "need": "a living cell each time; with no free circle it stops"
+     }
+    ]
+   },
+   "materials": "about 40 small paper scraps or dots drawn with a pen | paper | {extra}",
+   "setup": "show {kind} | start with one",
+   "ask": "ask first: how many after five rounds? write down your guess | then play it: {rule} | count after each round | answer: {count} | ask: what does this kind of germ need, so that it can go on? | answer: {need}",
+   "watch": [
+    {
+     "see": "guesses 5 or 10, and is surprised",
+     "means": "very common: growing by rounds is hard to feel",
+     "next": "go on to round six on paper and see what happens to the pile"
+    },
+    {
+     "see": "says what the germ needs",
+     "means": "may see the difference between the two kinds",
+     "next": "ask: so what would stop it?"
+    },
+    {
+     "see": "lets the virus split by itself",
+     "means": "mixes the two kinds",
+     "next": "ask: who does the work of copying here?"
+    },
+    {
+     "see": "asks if this happens in the body right now",
+     "means": "a good question",
+     "next": "say: most kinds in us are harmless, and the body's defenses keep watch"
+    }
+   ],
+   "safety": "small scraps: not for a child under 3 or one who mouths things | a made-up speed, real germs differ"
+  },
+  {
+   "id": "how-small",
+   "can": "size",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pen": "a sharp pencil",
+      "start": "a dot 1 millimeter wide",
+      "sizes": "1 millimeter, 1 centimeter, 10 centimeters or more"
+     },
+     {
+      "pen": "a thick pen and string or chalk for the large one",
+      "start": "a dot 2 millimeters wide",
+      "sizes": "2 millimeters, 2 centimeters, 20 centimeters or more"
+     }
+    ]
+   },
+   "materials": "a ruler | a large sheet of paper | {pen}",
+   "setup": "the real ones are far too small to see, so draw them much larger | the smallest comes first: draw {start} as a virus",
+   "ask": "say: a middling bacterium is about ten times as wide. draw it | a cell from your body is often about ten times as wide as that, or more. does it fit on the paper? | answer: {sizes} | ask: why can a virus fit inside a cell, and even inside a bacterium?",
+   "watch": [
+    {
+     "see": "measures ten times the width, twice",
+     "means": "may have a feel for the sizes",
+     "next": "ask: what would you need for a grain of sand? (a hall, not a sheet)"
+    },
+    {
+     "see": "draws a bit larger each time",
+     "means": "ten times is hard to picture",
+     "next": "lay ten of the small ones side by side along the ruler"
+    },
+    {
+     "see": "draws faces and legs on them",
+     "means": "like in cartoons",
+     "next": "fun; then ask which part a real one does not have"
+    },
+    {
+     "see": "says a germ is a kind of insect",
+     "means": "has seen such pictures",
+     "next": "say: bacteria are single cells, much smaller than any insect"
+    }
+   ],
+   "safety": "pencil points down when walking about"
+  },
+  {
+   "id": "what-would-you-say",
+   "can": "answer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "I feel fine, so I cannot pass any germs on",
+      "answer": "feeling fine is good, but some germs can be passed on before a person feels ill; washing hands helps all the time"
+     },
+     {
+      "claim": "The best house has no bacteria at all",
+      "answer": "clean is good where we eat and use the toilet; but no home is without bacteria, and most kinds do no harm"
+     },
+     {
+      "claim": "I feel better, so I will keep the rest of the antibiotic for next time",
+      "answer": "no: never keep or share it; ask the doctor or pharmacist how long to take it and where leftovers go"
+     },
+     {
+      "claim": "Bacteria and viruses are two words for the same thing",
+      "answer": "both are too small to see and both can make us ill; but one is a living cell and the other needs a cell, and antibiotics work on only one"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: someone tells you: \"{claim}\"",
+   "ask": "ask: what is right in it, and what is not? what would you answer? | answer: {answer} | ask: how could you check it?",
+   "watch": [
+    {
+     "see": "finds the part that is right as well",
+     "means": "may think carefully",
+     "next": "let child make up a claim for you, half right and half wrong"
+    },
+    {
+     "see": "says it is all wrong",
+     "means": "quick",
+     "next": "ask: is there anything true in it?"
+    },
+    {
+     "see": "agrees",
+     "means": "many people do",
+     "next": "go back: which kind of germ is it, and what does it need?"
+    },
+    {
+     "see": "worries about germs everywhere",
+     "means": "can become a fear",
+     "next": "say: most do us no harm; washing hands at the right moments is enough"
+    }
+   ],
+   "safety": "no scary talk | nobody is dirty or to blame for being ill | questions about medicine go to a doctor or pharmacist"
+  }
+ ],
+ "left_out": {
+  "how germs travel, hand washing step by step": "washing-hands-and-hygiene and how-diseases-spread",
+  "is a virus alive": "people who study it do not all answer the same way",
+  "which illness somebody has": "only a doctor"
+ },
+ "sources": [
+  "https://medlineplus.gov/bacterialinfections.html",
+  "https://medlineplus.gov/viralinfections.html",
+  "https://www.cdc.gov/antibiotic-use/about/index.html",
+  "https://www.genome.gov/genetics-glossary/Virus",
+  "https://bio.libretexts.org/Bookshelves/Microbiology/Microbiology_(Kaiser)/Unit_4%3A_Eukaryotic_Microorganisms_and_Viruses/10%3A_Viruses/10.02%3A_Size_and_Shapes_of_Viruses (summary only: sizes)",
+  "https://www.cdc.gov/vaccines-children/about/index.html",
+  "https://doi.org/10.1007/s11165-009-9140-2 (summary only: children's ideas about microbes)",
+  "https://par.nsf.gov/servlets/purl/10501910 (summary only: children's ideas about germs)"
+ ]
+}

@@ -27,10 +27,19 @@ status: validated
 # Earth's Spheres and How They Interact
 
 ## Core Idea
-Scientists often describe Earth as four connected systems, or spheres: the geosphere (rock, soil, and Earth's interior), the hydrosphere (all water, including ice), the atmosphere (the layer of air), and the biosphere (all living things). Matter and energy move constantly between these spheres. A single event, such as a volcanic eruption or a rainstorm, affects all four. Thinking in terms of these interactions helps explain why changing one part of Earth often causes changes somewhere else.
+Scientists often sort the Earth into four parts, called spheres. The **geosphere** is rock, soil and the inside of the Earth. The **hydrosphere** is all the water, ice too. The **atmosphere** is the air. The **biosphere** is all living things. The four touch and change one another all the time. One event, such as a volcano or a heavy rain, can change all four. So when one part of the Earth changes, something often changes somewhere else as well.
 
 ## How It's Best Learned
-Have students take one real event, such as a hurricane, a forest fire, or a volcanic eruption, and draw arrows showing how it changes each sphere and how those changes affect the others. Use a sealed jar terrarium as a small model with soil, water, air, and plants. Ask students to trace one substance, such as water or carbon, through all four spheres.
+1. Take a handful of soil and look for all four: rock, water, air, living things.
+2. Write the four names on scraps of paper. Choose an event, such as a year with no rain. Draw arrows: what does it change first, and what then?
+3. Follow one drop of water: sea, air, hill, tree, air.
+4. If you like, plant a small garden in a clear plastic jar with a lid: pebbles, damp soil, a small moss or fern. Stand it in a light place out of strong sun and watch the drops. If there is mold, leave the lid shut and throw it all away.
+
+Stuck on where something belongs? Ask what it is made of, not where it is.
+
+**Safety.** No soil or sand from beside old painted walls or busy roads (lead), or places cats and dogs use; wash hands after; plants only that you know are safe; no berries or mushrooms. Plastic jar, not glass; pebbles: choking risk for a child under 3 or one who mouths things. Animals: look, do not pick up; put worms back.
+
+**Near water.** Rivers, lakes and the sea only with a grown-up within reach; stay out of fast, deep or muddy water and off ice.
 
 ## Common Misconceptions
 - The spheres are separate layers that do not mix. (They overlap and exchange matter all the time; soil contains air, water, rock, and living things at once.)
@@ -40,15 +49,15 @@ Have students take one real event, such as a hurricane, a forest fire, or a volc
 ## Questions
 
 ```yaml
-- question: "Rain falls on a hillside, washes soil into a river, and the muddy water flows to a lake where fish live. Which spheres are involved?"
+- question: "Rain washes soil from a hill into a lake where fish live. Which parts of the Earth have a share in it?"
   type: multiple-choice
   options:
-    - "Only the hydrosphere"
-    - "The atmosphere and hydrosphere only"
-    - "The atmosphere, hydrosphere, geosphere, and biosphere"
-    - "The geosphere and biosphere only"
+    - "Only the water"
+    - "Only the air and the water"
+    - "All four"
+    - "Only the rock and the living things"
   answer: 2
-  explanation: "Rain forms in the atmosphere, falls as part of the hydrosphere, moves soil from the geosphere, and affects fish in the biosphere. Most events on Earth involve several spheres at once."
+  explanation: "Rain comes out of the air, and it is water. The soil belongs to the solid Earth, the geosphere. Fish are part of the biosphere. Most events touch several of the four."
 
 - question: "Groundwater and glacier ice are part of the hydrosphere."
   type: true-false
@@ -57,31 +66,31 @@ Have students take one real event, such as a hurricane, a forest fire, or a volc
 
 - question: "Describe one way a large volcanic eruption can affect each of the four spheres."
   type: short-answer
-  answer: "Geosphere: lava and ash build new rock and bury land. Atmosphere: ash and gases such as sulfur dioxide enter the air, and sulfur particles can cool the climate for a year or two. Hydrosphere: ash can clog rivers, and gases can make rain more acidic. Biosphere: plants and animals near the volcano can be killed, and over time new life colonizes the fresh rock."
-  explanation: "The eruption starts in the geosphere but spreads its effects into every other sphere, which then affect each other. This is the main idea of Earth system science."
+  answer: "Rock: lava and ash make new ground. Air: ash and gas dim the sunlight, and the next summer can be cooler. Water: ash clogs rivers. Life: plants and animals near by die, and later new ones grow on the new ground."
+  explanation: "The eruption starts in the rock but reaches every other sphere, and they change one another."
 
 - question: "Which example shows the biosphere changing the atmosphere?"
   type: multiple-choice
   options:
     - "Wind shaping sand dunes"
-    - "Plants taking in carbon dioxide and releasing oxygen during photosynthesis"
+    - "Plants giving off oxygen into the air"
     - "A river carving a canyon"
-    - "An earthquake shaking the ground"
+    - "An earthquake shaking the ground and rocks"
   answer: 1
-  explanation: "Photosynthesis by plants, algae, and some bacteria removes carbon dioxide from the air and adds oxygen. Over Earth's history this process changed the makeup of the whole atmosphere."
+  explanation: "Plants are alive. They take one gas out of the air and give off oxygen. Nearly all the oxygen we breathe came from living things."
 ```
 
 ## Explainer
-Earth is a planet of connected parts. To make it easier to study, scientists group those parts into four **spheres**.
+Scientists sort all of the Earth into four parts, called **spheres**. Sphere means ball, and each of the four goes round the whole Earth.
 
-The **geosphere** is the solid Earth: rocks, minerals, soil, mountains, and the hot interior beneath your feet. The **hydrosphere** is all of Earth's water. About 97 percent of it is salty ocean water. Most of the fresh water is frozen in glaciers and ice sheets, and much of the rest is underground. Only a small share is in lakes, rivers, and the air. The **atmosphere** is the layer of gases around Earth, mostly nitrogen and oxygen. The **biosphere** includes every living thing, from bacteria to whales to people.
+The **geosphere** is rock, sand and soil, all the way down to the hot metal core. The **hydrosphere** is all the water: seas, rivers, ice and water in the ground. About 97 percent of it is salty. The **atmosphere** is the air, mostly nitrogen and oxygen. The **biosphere** is everything alive: germs, mushrooms, trees, whales and you.
 
-These spheres are not sealed off from each other. They overlap and trade matter and energy. A handful of soil holds pieces of rock, pockets of air, drops of water, and countless tiny organisms, all four spheres in one place.
+The four are not layers like a cake. A handful of soil has grains of rock, water, air and tiny living things. So ask what something is made of, not where it is. A whale is in the water, and it belongs to the living things.
 
-Two energy sources drive most of these exchanges. Energy from the Sun warms the air and oceans, drives winds and the water cycle, and powers plants. Heat from Earth's interior moves the plates, builds mountains, and feeds volcanoes.
+A change in one sphere goes on into the others. Beavers build a dam, a pond fills, frogs come and trees drown. Plants change the air, because they give off oxygen. Roots split rock. A big volcano can dim the sunlight, and the next summer is cooler.
 
-Follow one water molecule to see the spheres at work. It evaporates from the ocean (hydrosphere) into the air (atmosphere). It falls as rain on a mountain, where it helps break down rock into soil (geosphere). A tree takes it up through its roots (biosphere) and releases it from its leaves back into the air. The molecule has visited all four spheres.
+Follow one drop of water. It leaves the sea for the air and rains on a hill. A tree drinks it, and a leaf gives it off into the air again.
 
-Some interactions build on themselves. When warming melts bright snow and ice, darker land or water is exposed. The darker surface absorbs more sunlight, which causes more warming and more melting. A loop like this, where a change comes back to affect itself, is called a **feedback**. This one strengthens the change, so it is a positive feedback. Other feedbacks weaken a change.
+Sometimes a change comes back. Bright ice melts, the dark sea below warms more, and so more ice melts. This is called **feedback**.
 
-Humans are part of the biosphere, and our activities now affect every sphere. Burning fuels adds carbon dioxide to the atmosphere. Farming and building change the land surface. Dams change the flow of rivers. Thinking about Earth as a set of interacting spheres helps you predict how a change in one place can ripple through the whole planet.
+People belong to the biosphere, and we change all four with dams, fields, streets and smoke from fuel. We can help too, by planting trees and keeping streams clean.

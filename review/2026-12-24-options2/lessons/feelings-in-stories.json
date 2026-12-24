@@ -1,0 +1,17 @@
+{
+ "id": "feelings-in-stories",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"No feelings at all\", \"Only happy feelings\", \"Happy, sad, scared, angry, excited, and many other feelings\", \"Only silly feelings\"]",
+   "new": "  options: [\"No feelings at all\", \"Only happy feelings\", \"All sorts of feelings\", \"Only silly feelings\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"Only the words that name a feeling\", \"What happened, what they say and do, their body and their face\", \"Nothing can help you guess\", \"Only a smile or a frown\"]",
+   "new": "  options: [\"Only the words that name a feeling\", \"What happens and how they act\", \"Nothing can help you guess\", \"Only a smile or a frown\"]",
+   "why": "Question 4: the right option was clearly the longest."
+  }
+ ]
+}

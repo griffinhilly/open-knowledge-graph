@@ -1,0 +1,529 @@
+{
+ "topic": "properties-of-gases",
+ "understand": {
+  "fill": "a gas spreads until it fills all of the space it is in; half as much gas fills the same jar, only thinner",
+  "squeeze": "a gas can be pressed into much less room, and then it pushes back harder; liquids and solids hardly at all",
+  "weight": "gas is stuff and has weight: a liter of air is a bit more than 1 gram",
+  "push": "air pushes on everything from all sides; we do not notice because it pushes equally from within",
+  "straw": "a straw does not pull: you take air out, and the air outside pushes the drink up",
+  "warm": "warm air takes up more room, cold air less",
+  "hidden": "much that seems empty or solid holds gas: a bottle, a sponge, bread, a bag of chips"
+ },
+ "can": {
+  "squeeze": {
+   "claim": "explain",
+   "does": "finds where gas is hidden by asking what can be squeezed"
+  },
+  "explain": {
+   "claim": "explain",
+   "does": "explains things that happen with weight, push and spreading of gas"
+  },
+  "room": {
+   "claim": "explain",
+   "does": "finds that air must get out before water gets in"
+  },
+  "warm": {
+   "claim": "explain",
+   "does": "explains why closed air shrinks in the cold"
+  },
+  "straw": {
+   "claim": "explain",
+   "does": "explains why a straw works by making it fail"
+  }
+ },
+ "errors": {
+  "empty-means-nothing": {
+   "looks": "says there is nothing in it",
+   "suggests": "one says empty every day",
+   "next": "push the open bottle upside down into water: what keeps the water out?"
+  },
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "liquids-squeeze-too": {
+   "looks": "says water or a solid can be squeezed as well",
+   "suggests": "soft bottles give way, so it seems so",
+   "next": "squeeze a bottle that is full to the brim, lid on"
+  },
+  "wrong-group": {
+   "looks": "puts it in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "ask: what made you choose that one?"
+  },
+  "gas-sits-at-one-end": {
+   "looks": "leaves the gas at one end, or lets it sink like water",
+   "suggests": "thinks of a liquid",
+   "next": "ask: where in the room can you breathe?"
+  },
+  "gas-has-no-weight": {
+   "looks": "says air weighs nothing, or makes things lighter",
+   "suggests": "one never feels it",
+   "next": "ask: what is heavier, a flat ball or the same ball pumped up?"
+  },
+  "suck-pulls": {
+   "looks": "says sucking pulls the drink",
+   "suggests": "it feels like pulling",
+   "next": "ask: would it work if the glass were closed tight, with no air above the drink?"
+  },
+  "air-does-not-push": {
+   "looks": "does not think of the air as pushing",
+   "suggests": "it pushes from all sides, so nothing is felt",
+   "next": "ask: what pushes on the drink in the glass?"
+  }
+ },
+ "lines": {
+  "squeeze": "can it be pressed into much less room?",
+  "squeeze.y": "the bits of a gas are far apart, so they can be pushed closer together",
+  "squeeze.n": "liquids and hard solids have hardly any room between their bits; they may bend, but they do not get much smaller",
+  "squeeze.r3": "it is full of air",
+  "squeeze.r7": "its holes are full of air, and the air is pressed out",
+  "squeeze.r8": "most of the bag is gas",
+  "squeeze.r9": "it is full of little holes with gas in them",
+  "squeeze.r10": "there is a lot of air between the flakes; that is why a snowball gets so small",
+  "gas.half": "where is the rest?",
+  "gas.half.why": "a gas always spreads through all the space it has",
+  "gas.ball": "what does the scale show?",
+  "gas.ball.why": "the added air weighs a few grams",
+  "gas.straw": "what pushes the juice up?",
+  "gas.straw.why": "you take air out of the straw; the air outside still pushes, and up it goes",
+  "gas.hole": "why?",
+  "gas.hole.why": "with air in the straw, it pushes inside as well as outside, so the juice stays down",
+  "gas.funnel": "why?",
+  "gas.funnel.why": "poke a hole in the clay: air comes out, and water goes in",
+  "gas.cold": "why?",
+  "gas.cold.why": "in the warm room it goes back to its old shape",
+  "gas.soda": "what does a good scale show?",
+  "gas.soda.why": "the bubbles were gas, and gas has weight; it is in the room now",
+  "gas.room": "about how heavy is the air in it?",
+  "gas.room.why": "50,000 liters are about 60 kilograms of air",
+  "gas.skin": "why do you not feel it?",
+  "gas.skin.why": "your body and the air in your lungs push back just as hard",
+  "gas.pump": "what do you feel?",
+  "gas.pump.why": "the same air in less room pushes harder; that is how a tire holds you up",
+  "gas.suction": "what holds it?",
+  "gas.suction.why": "pressing drove out most of the air behind it; now the push from outside wins",
+  "explain.cold.why": "the air outside pushes the sides in; in the warm room the bottle goes back to its old shape"
+ },
+ "tasks": [
+  {
+   "id": "can-you-squeeze-it",
+   "can": "squeeze",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "squeeze",
+    "groups": {
+     "y": "yes, there is gas in it",
+     "n": "no, hardly at all"
+    },
+    "items": [
+     {
+      "t": "A beach ball full of air",
+      "g": "y"
+     },
+     {
+      "t": "The air in a bike pump, hose held shut",
+      "g": "y"
+     },
+     {
+      "t": "An \"empty\" plastic bottle, lid on",
+      "g": "y",
+      "e": {
+       "n": "empty-means-nothing"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "An air mattress",
+      "g": "y"
+     },
+     {
+      "t": "A balloon full of helium",
+      "g": "y"
+     },
+     {
+      "t": "A soccer ball",
+      "g": "y"
+     },
+     {
+      "t": "A dry kitchen sponge",
+      "g": "y",
+      "e": {
+       "n": "empty-means-nothing"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A puffed-up bag of chips",
+      "g": "y",
+      "e": {
+       "n": "empty-means-nothing"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A slice of soft bread",
+      "g": "y",
+      "e": {
+       "n": "other-guess"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Loose, fresh snow",
+      "g": "y",
+      "e": {
+       "n": "other-guess"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A sheet of bubble wrap",
+      "g": "y"
+     },
+     {
+      "t": "A bottle full to the brim with water, lid on",
+      "g": "n",
+      "e": {
+       "y": "liquids-squeeze-too"
+      }
+     },
+     {
+      "t": "A steel ball",
+      "g": "n"
+     },
+     {
+      "t": "A brick",
+      "g": "n"
+     },
+     {
+      "t": "A tube full of cooking oil, no bubble in it",
+      "g": "n",
+      "e": {
+       "y": "liquids-squeeze-too"
+      }
+     },
+     {
+      "t": "A glass marble",
+      "g": "n"
+     },
+     {
+      "t": "A block of ice",
+      "g": "n",
+      "e": {
+       "y": "other-guess"
+      }
+     },
+     {
+      "t": "A coin",
+      "g": "n"
+     },
+     {
+      "t": "A jar full to the brim with honey",
+      "g": "n",
+      "e": {
+       "y": "liquids-squeeze-too"
+      }
+     },
+     {
+      "t": "A syringe full of water, end held shut",
+      "g": "n",
+      "e": {
+       "y": "liquids-squeeze-too"
+      }
+     },
+     {
+      "t": "A smooth pebble",
+      "g": "n"
+     },
+     {
+      "t": "A full, closed juice bottle with no air left",
+      "g": "n",
+      "e": {
+       "y": "liquids-squeeze-too"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-does-the-gas-do",
+   "can": "explain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "gas",
+    "items": [
+     {
+      "id": "half",
+      "show": "A closed jar is full of a green gas. Half of the gas is pumped out. No air gets in.",
+      "a": "All through the jar, only paler",
+      "no": {
+       "In the lower half of the jar": "gas-sits-at-one-end",
+       "In the upper half of the jar": "gas-sits-at-one-end"
+      }
+     },
+     {
+      "id": "ball",
+      "show": "A flat ball is weighed. Then it is pumped up hard and weighed again on a very good scale.",
+      "a": "A little more",
+      "no": {
+       "A little less, since air makes things light": "gas-has-no-weight",
+       "Just the same": "gas-has-no-weight"
+      }
+     },
+     {
+      "id": "straw",
+      "show": "You drink juice through a straw.",
+      "a": "The air outside, on the juice in the glass",
+      "no": {
+       "Nothing, as my mouth pulls it up": "suck-pulls",
+       "The juice itself": "other-guess"
+      }
+     },
+     {
+      "id": "hole",
+      "show": "A straw has a hole in the side, above the drink. You can hardly get any juice.",
+      "a": "Air comes in through the hole.",
+      "no": {
+       "The juice runs out through the hole.": "other-guess",
+       "The hole makes the straw too long for the mouth to pull.": "suck-pulls"
+      }
+     },
+     {
+      "id": "funnel",
+      "show": "A funnel sits in a bottle, and clay closes the gap all round. You pour in water, and it stops in the funnel.",
+      "a": "The air in the bottle cannot get out.",
+      "no": {
+       "The bottle is empty, so nothing holds the water.": "empty-means-nothing",
+       "Water does not run through funnels.": "other-guess"
+      }
+     },
+     {
+      "id": "cold",
+      "show": "A closed plastic bottle full of air stands in the freezer. After an hour its sides are bent inward.",
+      "a": "Cold air takes up less room.",
+      "no": {
+       "The air has turned to ice.": "other-guess",
+       "Some of the air has leaked out through the plastic.": "other-guess"
+      }
+     },
+     {
+      "id": "soda",
+      "show": "A bottle of soda is weighed, opened, left to bubble and weighed again with its lid.",
+      "a": "A little less",
+      "no": {
+       "Just the same": "gas-has-no-weight",
+       "A little more": "gas-has-no-weight"
+      }
+     },
+     {
+      "id": "room",
+      "show": "Ordinary air weighs a bit more than 1 gram a liter. A living room holds about 50,000 liters.",
+      "a": "About as heavy as a grown-up",
+      "no": {
+       "About as heavy as a feather": "gas-has-no-weight",
+       "It weighs nothing, since it floats": "gas-has-no-weight"
+      }
+     },
+     {
+      "id": "skin",
+      "show": "Air pushes hard on every part of your skin.",
+      "a": "It pushes just as hard from inside.",
+      "no": {
+       "It does not push on people.": "air-does-not-push",
+       "Skin is stronger than steel.": "other-guess"
+      }
+     },
+     {
+      "id": "pump",
+      "show": "You hold a finger on the end of a bike pump and push the handle.",
+      "a": "The air pushes back harder and harder.",
+      "no": {
+       "Nothing, as there is only air in it.": "empty-means-nothing",
+       "The air is gone, so the handle slides in.": "empty-means-nothing"
+      }
+     },
+     {
+      "id": "suction",
+      "show": "A suction cup is pressed on a tile, and it stays there.",
+      "a": "The air outside pushes it on.",
+      "no": {
+       "Glue on the tile": "other-guess",
+       "Nothing: an empty space sucks by itself.": "suck-pulls"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "the-bottle-that-will-not-fill",
+   "can": "room",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "way": "the clay closes the gap tightly all round",
+      "r": "a little runs in, then the water stays in the funnel, or gulps in slowly with bubbles"
+     },
+     {
+      "way": "leave a gap in the clay as wide as a pencil",
+      "r": "the water runs in quickly, and you can feel air come out at the gap"
+     }
+    ]
+   },
+   "materials": "a plastic bottle | a funnel with a narrow end | modeling clay or playdough | a cup of water | a tray",
+   "setup": "funnel in the neck of the bottle; {way}",
+   "ask": "say: this bottle is empty, is it not? | ask before: what will happen when I pour? | pour quickly until the funnel is full, then stop | usual result: {r} | ask: what is in the way? how can you help the water in without touching the funnel? | child changes one thing and tries again | ask: why does juice gulp out of a carton with one small hole, and run smoothly with two?",
+   "watch": [
+    {
+     "see": "says the air has to get out first",
+     "means": "sees air as stuff that takes up room",
+     "next": "ask: how could you catch the air that comes out?  under water, in a cup"
+    },
+    {
+     "see": "says the funnel is blocked",
+     "means": "a fair guess",
+     "next": "take it out and look through it"
+    },
+    {
+     "see": "the water runs straight in",
+     "means": "a gap in the clay, or a wide funnel",
+     "next": "press the clay round it once more and pour faster"
+    },
+    {
+     "see": "says the bottle was empty",
+     "means": "that is how we talk",
+     "next": "hold it upside down under water and tip it: what comes out?"
+    }
+   ],
+   "safety": "stay beside child at the water; empty every tub, bowl and cup at once after | never leave the water standing alone: a small child can drown even in a little water | wipe the wet floor | clay: choking risk for a child under 3 or one who mouths things | playdough from a shop or cooked, never with raw flour; many contain wheat: check for allergy"
+  },
+  {
+   "id": "shrink-the-bottle",
+   "can": "warm",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "cold": "lay it in the freezer for 20 minutes",
+      "back": "leave it on the table for ten minutes",
+      "r": "the sides are pushed in, and it may crackle"
+     },
+     {
+      "cold": "push it under cold water with ice cubes in a tub, with a big spoon and not with the hand, for five minutes",
+      "back": "hold it in both warm hands, or under lukewarm water",
+      "r": "it feels softer, and the sides may be pushed in a little"
+     }
+    ]
+   },
+   "materials": "an empty, thin plastic water bottle with a tight lid | a cold place",
+   "setup": "let warm room air into it, close the lid tightly",
+   "ask": "squeeze it: how does it feel? | ask before: we will {cold}. what will the bottle look like then? draw it | usual result: {r} | ask: did any air get out? how can you find out? | {back}: it goes back to its old shape | answer: the same air takes up less room when it is cold, and the air outside pushes the sides in | ask: what does a ball do that lies outside in winter?",
+   "watch": [
+    {
+     "see": "says the air inside needs less room",
+     "means": "has the reason",
+     "next": "ask: what if we opened the lid while it is cold and closed it again? what would happen in the warm room?"
+    },
+    {
+     "see": "says the air has leaked out",
+     "means": "a good thing to check",
+     "next": "let it warm up with the lid closed: is it full again?"
+    },
+    {
+     "see": "says the cold pulled it in",
+     "means": "the word cold does the work here",
+     "next": "ask: what is outside the bottle that could push?"
+    },
+    {
+     "see": "nothing happens",
+     "means": "thick plastic or a loose lid",
+     "next": "take a thinner bottle and close it more tightly"
+    }
+   ],
+   "safety": "stay beside child at the water; empty every tub, bowl and cup at once after | never leave the water standing alone: a small child can drown even in a little water | wipe the wet floor | no hot water and no heating of a closed bottle: it can burst or scald | nothing with bubbles and nothing made of glass in the freezer: it can burst | bottle lid: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "straw-riddle",
+   "can": "straw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "trick": "a straw with a small hole, two finger widths below the mouth end",
+      "r": "hardly any drink comes, and air hisses in; with a finger on the hole it works again",
+      "ans": "air comes in at the hole, so there is as much push inside as outside"
+     },
+     {
+      "trick": "two straws in the mouth at once, one in the drink and one outside the glass",
+      "r": "hardly any drink comes; with a finger over the end of the outside straw it works again",
+      "ans": "air comes in through the second straw, so there is as much push inside the mouth as outside"
+     }
+    ]
+   },
+   "materials": "drinking straws, a new one for each person | a plastic cup of water | {trick}",
+   "setup": "you make the hole with scissors or a pin, away from your child",
+   "ask": "first drink with a good straw | then with this: {trick} | ask before: will it work? | usual result: {r} | ask: why? who is really pushing the drink up? | answer: {ans} | ask: could an astronaut outside the station drink from an open glass with a straw? | answer: no, without air nothing pushes the drink up",
+   "watch": [
+    {
+     "see": "says the air outside pushes the drink up",
+     "means": "the hard idea is there",
+     "next": "ask: would a straw as tall as a house work? no: the air can push water up only about 10 meters"
+    },
+    {
+     "see": "says the hole lets the drink out",
+     "means": "look: does anything drip?",
+     "next": "hold a finger on the hole and then lift it"
+    },
+    {
+     "see": "says you must suck harder",
+     "means": "it is a matter of air, not of strength",
+     "next": "try as hard as is comfortable, once"
+    },
+    {
+     "see": "it still works a little",
+     "means": "a tiny hole, or a finger near it",
+     "next": "make the hole bigger"
+    }
+   ],
+   "safety": "you use the pin or scissors and put them away | sit still while drinking; no running with a straw in the mouth | stop when dizzy | plain water"
+  }
+ ],
+ "left_out": {
+  "the dry paper under water": "solids-liquids-gases",
+  "numbers for pressure": "gas laws, later"
+ },
+ "sources": [
+  "https://edu.rsc.org/resources/states-of-matter-beyond-appearances/4017762.article",
+  "https://van.physics.illinois.edu/ask/listing/2205 (summary only)",
+  "https://www.acer.org/au/news/article/three-science-concepts-primary-students-struggle-to-grasp (summary only)",
+  "https://www.cpsc.gov/Newsroom/News-Releases/2023/CPSC-Reminds-Early-Holiday-Shoppers-to-Follow-These-Top-Safety-Tips",
+  "https://www.engineeringtoolbox.com/air-density-specific-weight-d_600.html"
+ ]
+}

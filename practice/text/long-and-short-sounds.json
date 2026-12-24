@@ -1,0 +1,150 @@
+{
+ "title": "Long and short sounds",
+ "intro": "Long and short are about how much time a sound lasts. Long does not mean loud or slow, and a quiet sound can last a long time. Your child is learning that a singer or player can choose when a sound stops.",
+ "errors": {
+  "picks-longer-always": {
+   "means": "Your child may not know the word shorter yet. It does not show that your child cannot hear a difference.",
+   "next": "Make tiny short sounds together, such as beep and pop, and say short."
+  },
+  "picks-shorter-always": {
+   "means": "Your child may not know the word longer yet. It does not show that your child cannot hear a difference.",
+   "next": "Hold a hum together and say long while it lasts."
+  },
+  "mixed-up": {
+   "means": "Your child may hear the two sounds well and have the words longer and shorter the wrong way around.",
+   "next": "Make one long hum and one short hum, and name each."
+  },
+  "follows-the-loudness": {
+   "means": "Your child may be mixing up length and loudness.",
+   "next": "Hum long and quiet, then short and loud."
+  }
+ },
+ "tasks": {
+  "line-while-it-lasts": {
+   "title": "Go while you hear it",
+   "materials": "Something to show how long with. Today your child will {trace}.",
+   "setup": "Let your child get ready. Hide your mouth behind a hand or a book, so ears do the work.",
+   "say": "\"Go while you hear it. Stop when it stops.\" Make {sound} four times, such as long, short, short, long. Loudness this time: {loud}. Your child's job is to {trace}. Watch when your child stops. How far the line went does not matter.",
+   "watch": [
+    {
+     "see": "Starts and stops with the sound, long or short.",
+     "means": "Your child may be following the length.",
+     "next": "Let your child make the sounds while you draw."
+    },
+    {
+     "see": "Makes the same length every time.",
+     "means": "Your child may be enjoying the movement, or copying the first one.",
+     "next": "Make one very long sound, then one tiny one."
+    },
+    {
+     "see": "Goes on after the sound has stopped.",
+     "means": "Stopping is often harder than starting.",
+     "next": "Lift your hands together at the end."
+    },
+    {
+     "see": "Stops early in a quiet long sound.",
+     "means": "Quiet may count as finished for now.",
+     "next": "Use the same loudness for all, then try quiet again."
+    }
+   ],
+   "safety": "Use a crayon on paper for drawing. Give no small toys to a child who mouths things.",
+   "values": {
+    "move a finger along your arm": "move a finger along their own arm"
+   }
+  },
+  "open-and-shut": {
+   "title": "Open and shut",
+   "materials": "Your voices. For the signal, you will {sign}.",
+   "setup": "The sound lasts from the first part of the signal to the last.",
+   "say": "The signal is this: {sign}. Your child gives the signals first and you make {sound} from the first part to the last. Then swap, and your child makes the sound. Mix long and very short. Then ask for a long one with no signal, and a short one.",
+   "watch": [
+    {
+     "see": "Makes a long one and a short one with no signal.",
+     "means": "Your child may be choosing the length.",
+     "next": "Try a middle one."
+    },
+    {
+     "see": "Gets louder but no longer.",
+     "means": "Long and loud may go together for now.",
+     "next": "Make a long, very quiet sleepy sound."
+    },
+    {
+     "see": "Makes many short sounds in a row for a long one.",
+     "means": "Your child may mean a lot of sound, or be short of breath.",
+     "next": "Breathe in together, then make one sound only."
+    },
+    {
+     "see": "Gives signals but does not want to sing.",
+     "means": "Leading can show the idea too.",
+     "next": "Keep your child as leader and see if the signals make long and short."
+    }
+   ],
+   "safety": "Rest after a few long sounds, and stop if your child feels dizzy."
+  },
+  "one-thing-two-lengths": {
+   "title": "Long and short from one thing",
+   "materials": "Get {thing}. If it is a pot lid, you also need a wooden spoon.",
+   "setup": "Put it where your child can try it: {thing}. One way you can use if needed: {tip}. Do not show it yet.",
+   "say": "\"Can you find a short sound in this? Now a long one.\" Your child tries things out. If your child is stuck, show one way and let your child find another. Then ask, \"How did you make it stop?\"",
+   "watch": [
+    {
+     "see": "Finds a short one and a long one, and shows which is which.",
+     "means": "Your child may be using length on purpose.",
+     "next": "Try another thing in the room."
+    },
+    {
+     "see": "Makes many quick sounds and calls it long.",
+     "means": "A long time of sounds is a fair idea of long.",
+     "next": "Ask for one sound that does not stop."
+    },
+    {
+     "see": "Makes loud and quiet ones.",
+     "means": "Your child may be mixing up long and loud, or just exploring.",
+     "next": "Copy one softly and ask, \"Is it long now?\""
+    },
+    {
+     "see": "Plays but does not answer.",
+     "means": "The hands are busy, which is fine.",
+     "next": "Say \"long\" or \"short\" as each sound comes."
+    }
+   ],
+   "safety": "Tap softly and not near ears. Watch fingers and skin at a zipper."
+  },
+  "long-short-pattern": {
+   "title": "Sing it back",
+   "materials": "Your voices.",
+   "setup": "Sit facing each other.",
+   "say": "Sing {sound} in this order: {pattern}. Do it twice, with a small gap between sounds. Your child sings it back. The order counts, and the speed and tune do not. Then your child makes one for you to copy.",
+   "watch": [
+    {
+     "see": "Keeps the same order of long and short.",
+     "means": "Your child may be holding the pattern in mind.",
+     "next": "Add one more sound."
+    },
+    {
+     "see": "Gets the number of sounds right, but all the same length.",
+     "means": "Your child may have heard how many and not yet how long.",
+     "next": "Draw it, with a line for long and a dot for short."
+    },
+    {
+     "see": "Sings on and on.",
+     "means": "Stopping may be hard.",
+     "next": "Use two sounds only, long then short."
+    },
+    {
+     "see": "Their own pattern has long and short, but the copy does not.",
+     "means": "Your child can make the lengths. Remembering a pattern is a separate skill.",
+     "next": "Copy your child's patterns for a while."
+    }
+   ]
+  },
+  "two-lengths-far": {
+   "title": "Which sound is longer",
+   "about": "Your child hears two sounds, one after the other, on a phone or tablet, and taps one. Play the card games first, keep the volume low and do not use earbuds. Loudness changes a little by chance and is not the clue. A wrong answer may come from the words, the tapping or a tired moment, and does not show what your child can hear. Here one sound lasts three times as long as the other."
+  },
+  "two-lengths-closer": {
+   "title": "Closer sound lengths",
+   "about": "Your child hears two sounds, one after the other, on a phone or tablet, and taps one. Play the card games first, keep the volume low and do not use earbuds. Loudness changes a little by chance and is not the clue. A wrong answer may come from the words, the tapping or a tired moment, and does not show what your child can hear. Here one sound lasts twice as long as the other, so this is harder."
+  }
+ }
+}

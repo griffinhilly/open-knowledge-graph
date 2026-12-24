@@ -1,0 +1,294 @@
+{
+ "topic": "finger-painting",
+ "understand": {
+  "tool": "a hand is many tools: fingertip, knuckles, palm and fist each leave a different mark",
+  "feel": "paint tells the hand something: wet, cool, slippery, gritty",
+  "again": "on a tray, marks can be wiped away and made again; pressing paper on top keeps one"
+ },
+ "can": {
+  "parts": {
+   "claim": "produce",
+   "does": "makes marks with different parts of the hand"
+  },
+  "again": {
+   "claim": "produce",
+   "does": "makes, wipes out and makes again"
+  },
+  "feel": {
+   "claim": "explain",
+   "does": "says or shows how the paint feels and what changed"
+  },
+  "print": {
+   "claim": "explain",
+   "does": "says what came out on the pressed paper and how it differs"
+  },
+  "bag": {
+   "claim": "transfer",
+   "does": "makes marks through a bag, with clean hands"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "this-bit-of-your-hand",
+   "can": "parts",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "part": [
+      "one fingertip",
+      "your knuckles",
+      "the side of your fist",
+      "your flat palm",
+      "all your fingertips at once"
+     ],
+     "surface": [
+      "a big sheet of paper",
+      "a flattened box",
+      "a smooth tray"
+     ]
+    }
+   },
+   "materials": "washable finger paint, two spoonfuls on a flat plate, a color that shows up on what you paint on | {surface}, taped down",
+   "setup": "old clothes, sleeves up, a wet cloth within reach | no brush today",
+   "ask": "say: I wonder what marks you can make with {part} | then wait | child may use any other part",
+   "watch": [
+    {
+     "see": "tries it, then other parts",
+     "means": "finding out that a hand is many tools",
+     "next": "say what you see, such as wide, thin or dotted"
+    },
+    {
+     "see": "uses both arms up to the elbow",
+     "means": "the whole body has joined in",
+     "next": "fine; move the cloth closer"
+    },
+    {
+     "see": "dips one finger and wipes it off",
+     "means": "wants to stay clean",
+     "next": "offer the paint-in-a-bag game, or a brush"
+    },
+    {
+     "see": "stops after a minute",
+     "means": "finished is for the child to say",
+     "next": "wash hands together; that is part of it"
+    }
+   ],
+   "safety": "washable, child-safe finger paint, not for eating | keep hands away from eyes until washed | cuts or sore skin: wait until healed | wash hands after | wipe wet floors dry | stay close to any bowl or sink of water"
+  },
+  {
+   "id": "make-it-and-wipe-it",
+   "can": "again",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "world": [
+      "the sea on a windy day",
+      "a road going somewhere",
+      "a snowy field",
+      "the sky at night"
+     ]
+    }
+   },
+   "materials": "a smooth tray or a wipe-clean table | washable finger paint, a color that shows up on it | try a corner first: some tables stain",
+   "setup": "spread the paint thin over the tray together",
+   "ask": "say: this is {world}. what happens here? | child draws in the paint with fingers | smooth it over with a flat hand: all gone. what happens next?",
+   "watch": [
+    {
+     "see": "makes marks and tells what is happening",
+     "means": "marks and story go together",
+     "next": "ask: and then?"
+    },
+    {
+     "see": "wipes it over at once, again and again",
+     "means": "wiping may be the best part",
+     "next": "join in; say gone, and back"
+    },
+    {
+     "see": "is sorry that it is gone",
+     "means": "wanted to keep that one",
+     "next": "press paper on the next one before wiping"
+    },
+    {
+     "see": "makes marks and says nothing",
+     "means": "no story is needed",
+     "next": "watch, or make marks beside"
+    }
+   ],
+   "safety": "washable, child-safe finger paint, not for eating | keep hands away from eyes until washed | cuts or sore skin: wait until healed | wash hands after | wipe wet floors dry | stay close to any bowl or sink of water"
+  },
+  {
+   "id": "how-does-it-feel-now",
+   "can": "feel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "add": "a spoonful of clean sand",
+      "how": "mix in the sand",
+      "words": "gritty, scratchy, rough",
+      "word": "gritty"
+     },
+     {
+      "add": "a spoonful of water",
+      "how": "mix in the water, on a tray with a rim",
+      "words": "thinner, runnier, wetter",
+      "word": "runny"
+     },
+     {
+      "add": "a small metal cup, and a bowl of cold water from the fridge",
+      "how": "put this heap in the cup and stand the cup in the cold water for ten minutes, stirring now and then",
+      "words": "colder; still slippery",
+      "word": "cold"
+     }
+    ]
+   },
+   "materials": "washable finger paint, two heaps of a spoonful each | {add}",
+   "setup": "leave the first heap plain, on a tray",
+   "ask": "child feels the plain paint with a finger. ask: how does it feel? | wipe the finger | then change the second heap: {how} | ask: how does this one feel? what is different? | words that fit: {words} | liking it or not is up to child",
+   "watch": [
+    {
+     "see": "uses a feel word of any kind, made up or not",
+     "means": "has words for touch",
+     "next": "ask: what else feels like that?"
+    },
+    {
+     "see": "says nice or yucky",
+     "means": "tells what child thinks of it, not how it feels",
+     "next": "say: you think it is yucky. I think it feels {word}. what do you feel?"
+    },
+    {
+     "see": "says they are the same",
+     "means": "the change may be too small",
+     "next": "make the change bigger, and feel one with each hand"
+    },
+    {
+     "see": "shows with face or fingers",
+     "means": "feels it, the word may come later",
+     "next": "give one word for what you both feel"
+    },
+    {
+     "see": "will not touch it",
+     "means": "some children dislike the feel",
+     "next": "you touch it and tell; child may stir with a stick"
+    }
+   ],
+   "safety": "washable, child-safe finger paint, not for eating | keep hands away from eyes until washed | cuts or sore skin: wait until healed | wash hands after | wipe wet floors dry | stay close to any bowl or sink of water | sand: play sand, keep from eyes | no ice cubes: choking risk for small children"
+  },
+  {
+   "id": "press-and-peel",
+   "can": "print",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mark": "one big spot near the left edge",
+      "happens": "the spot is now near the right edge; a print comes out flipped"
+     },
+     {
+      "mark": "a line that leans to one side",
+      "happens": "the line leans the other way; a print comes out flipped"
+     },
+     {
+      "mark": "a hook, like the top of a walking stick",
+      "happens": "the hook opens to the other side; a print comes out flipped"
+     }
+    ]
+   },
+   "materials": "a smooth tray with a thin layer of washable finger paint, in a color that shows up on both the tray and the paper | plain paper, about the size of the painted part",
+   "setup": "try one yourself first: a thick layer gives only a blot | ask child to draw in the paint with a finger: {mark}",
+   "ask": "ask: what will we see on the paper if we press it on top? | lay it down, rub gently, peel it off and turn it over like a page of a book | hold it beside the tray, the same way up | ask: what is the same? what is different? | adult note: {happens}",
+   "watch": [
+    {
+     "see": "sees that it is the other way round",
+     "means": "compares the two closely",
+     "next": "ask: what must you draw to make the print come out like this one?"
+    },
+    {
+     "see": "says it is the same",
+     "means": "sees the main shape first",
+     "next": "point to the same part on the tray and on the paper"
+    },
+    {
+     "see": "notices something else, such as fainter or blotchy",
+     "means": "also true",
+     "next": "agree, then look for one more difference"
+    },
+    {
+     "see": "wants to peel and press again",
+     "means": "the peeling is a surprise each time",
+     "next": "press a second sheet: fainter, or the same?"
+    }
+   ],
+   "safety": "washable, child-safe finger paint, not for eating | keep hands away from eyes until washed | cuts or sore skin: wait until healed | wash hands after | wipe wet floors dry | stay close to any bowl or sink of water"
+  },
+  {
+   "id": "paint-in-a-bag",
+   "can": "bag",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "on a table",
+      "on the floor",
+      "on a tray"
+     ]
+    }
+   },
+   "materials": "a strong zip-top bag | two spoonfuls of washable paint | wide tape | white paper to go under the bag",
+   "setup": "put the paint in, press the air out, close it, lay it on the white paper, tape all four edges down flat {place}",
+   "ask": "say: we can paint with no paint on us | make one slow line with a finger, then let child have it",
+   "watch": [
+    {
+     "see": "draws, rubs it flat, draws again",
+     "means": "making marks without the mess",
+     "next": "ask what a knuckle or an elbow does"
+    },
+    {
+     "see": "pokes hard at one spot",
+     "means": "testing how strong it is",
+     "next": "say: soft fingers keep the paint in; add tape"
+    },
+    {
+     "see": "wants the real paint now",
+     "means": "ready to touch it",
+     "next": "open some on a tray; keep the cloth near"
+    },
+    {
+     "see": "prefers this every time",
+     "means": "a good way to paint",
+     "next": "leave it there"
+    }
+   ],
+   "safety": "plastic bag: suffocation risk. never leave child alone with it, keep it taped down, throw it away after | paint: washable, child-safe, not for eating"
+  }
+ ],
+ "left_out": {
+  "any score for the painting": "there is no correct painting",
+  "handprints and footprints": "a topic of its own",
+  "mixing two colors": "covered by mixing colors",
+  "food as paint": "some families do not play with food, and allergies differ"
+ }
+}

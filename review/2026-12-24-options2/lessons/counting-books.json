@@ -1,0 +1,17 @@
+{
+ "id": "counting-books",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Writing letters\", \"Counting and numbers\", \"Singing songs\", \"Jumping\"]",
+   "new": "  options: [\"Writing your letters\", \"Counting and numbers\", \"Singing songs\", \"Jumping\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"True, they all go 1 to 10\", \"False, some count higher, backwards, or by different numbers\", \"Only for little kids\", \"Only at school\"]",
+   "new": "  options: [\"True, they all go from 1 to 10\", \"False, some count in other ways\", \"Only for little kids\", \"Only at school\"]",
+   "why": "Question 4: the right option was clearly the longest."
+  }
+ ]
+}

@@ -1,0 +1,421 @@
+{
+ "topic": "kindness-and-compassion",
+ "understand": {
+  "kind": "kindness = doing something that helps or comforts somebody; compassion = noticing that somebody has it hard and wanting to help",
+  "fits": "kind help fits the other one: ask, look, listen; what I would like is only a guess",
+  "leave": "help can be too much: doing it for somebody who wants to do it, hugging somebody who does not like hugs",
+  "no": "you may say no and be kind; you need not give away what you need",
+  "harm": "being kind does not mean putting up with somebody who hurts you: go away, tell a grown-up, tell again if nobody listens",
+  "small": "small and unseen counts too; nobody has to tell about it",
+  "self": "being kind to yourself counts as well"
+ },
+ "can": {
+  "fit": {
+   "claim": "transfer",
+   "does": "picks the help that fits the person"
+  },
+  "no": {
+   "claim": "produce",
+   "does": "says a no that is friendly and clear"
+  },
+  "limit": {
+   "claim": "explain",
+   "does": "tells kindness from putting up with harm"
+  },
+  "see": {
+   "claim": "explain",
+   "does": "sees from the other side whether help was welcome"
+  },
+  "mine": {
+   "claim": "produce",
+   "does": "may do one kind thing in own way"
+  }
+ },
+ "errors": {
+  "does-it-for-them": {
+   "looks": "picks doing the whole thing for the person",
+   "suggests": "wants to help fast",
+   "next": "ask: what would they like to do themselves?"
+  },
+  "goes-by-own-taste": {
+   "looks": "picks what they would like themselves",
+   "suggests": "takes own wish for everybody's wish",
+   "next": "ask: how do you know that they like that too?"
+  },
+  "walks-past": {
+   "looks": "picks doing nothing",
+   "suggests": "may be shy, or think that it is not allowed to help",
+   "next": "say: a question is enough: shall I help?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "help-that-helps",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "fithelp",
+    "items": [
+     {
+      "id": "jacket",
+      "show": "Little Ben is fighting with his zipper. He says: I can do it!",
+      "a": "Wait, and be near",
+      "no": {
+       "Close it for him": "does-it-for-them",
+       "Give him your jacket, it is nicer": "goes-by-own-taste"
+      }
+     },
+     {
+      "id": "hug",
+      "show": "Kim is sad. Kim does not like hugs. You love them.",
+      "a": "Ask: shall I sit with you?",
+      "no": {
+       "Give her a long hug": "goes-by-own-taste",
+       "Go away and say nothing": "walks-past"
+      }
+     },
+     {
+      "id": "wheel",
+      "show": "Omar uses a wheelchair and is rolling to the door.",
+      "a": "Ask: shall I hold the door?",
+      "no": {
+       "Push his chair without asking him": "does-it-for-them",
+       "Look away, so that he is not ashamed": "walks-past"
+      }
+     },
+     {
+      "id": "books",
+      "show": "Mrs. Lee from next door has dropped her shopping. Apples roll about.",
+      "a": "Pick up the apples with her",
+      "no": {
+       "Tell her which bags do not tear": "goes-by-own-taste",
+       "Walk round them carefully": "walks-past"
+      }
+     },
+     {
+      "id": "math",
+      "show": "Ida does not get the homework. She asks you.",
+      "a": "Do the first one together",
+      "no": {
+       "Let her copy yours": "does-it-for-them",
+       "Tell her it is easy": "goes-by-own-taste"
+      }
+     },
+     {
+      "id": "ill",
+      "show": "Raj is ill at home. He likes comics. You like music.",
+      "a": "Lend him a comic",
+      "no": {
+       "Send him ten songs that you love": "goes-by-own-taste",
+       "Wait until he is back": "walks-past"
+      }
+     },
+     {
+      "id": "new",
+      "show": "Eva is new. She stands at the edge of the game and looks on.",
+      "a": "Ask if she wants to play",
+      "no": {
+       "Pull her into the game": "does-it-for-them",
+       "Wait for her to ask": "walks-past"
+      }
+     },
+     {
+      "id": "talk",
+      "show": "Finn's cat has died. He begins to tell you about it.",
+      "a": "Listen to him",
+      "no": {
+       "Tell him about your own cat": "goes-by-own-taste",
+       "Say quickly that he can get another": "does-it-for-them"
+      }
+     },
+     {
+      "id": "tower",
+      "show": "Your sister's tower has fallen. She is building it up again.",
+      "a": "Ask what you can hand her",
+      "no": {
+       "Build it for her while she eats": "does-it-for-them",
+       "Build a better one": "goes-by-own-taste"
+      }
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "a-kind-no",
+   "can": "no",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a friend",
+      "ask": "can I have your new pencils for the weekend?",
+      "way": "no, I need them; you can use them here with me"
+     },
+     {
+      "who": "an aunt",
+      "ask": "come, give me a big kiss!",
+      "way": "no, thank you; I will wave to you"
+     },
+     {
+      "who": "a classmate",
+      "ask": "can you do my part of the poster too?",
+      "way": "no, I have my own part; I can look at yours with you"
+     },
+     {
+      "who": "a small cousin",
+      "ask": "play horse with me, again, again!",
+      "way": "no, my back is tired; I will read to you"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you are {who}, and you ask: {ask}",
+   "ask": "your child says no in own words: friendly, short, clear | you ask once more: oh, please! | your child says it again without a new reason | one way: {way} | then swap: your child asks, you say no | ask: how can you hear that it is a no, and that the person still likes you?",
+   "watch": [
+    {
+     "see": "says a clear no in a friendly way",
+     "means": "may see that both go together",
+     "next": "ask: and if the other one is let down? answer: that is all right, and it is not your fault"
+    },
+    {
+     "see": "gives five reasons",
+     "means": "wants to make up for it",
+     "next": "say: one is enough, or none"
+    },
+    {
+     "see": "says yes though it does not want to",
+     "means": "finds a no hard",
+     "next": "say: with me you can try it out; I will not be cross"
+    },
+    {
+     "see": "says it very sharply",
+     "means": "is tired of being asked, or plays it",
+     "next": "ask: how would you say it to somebody you like?"
+    },
+    {
+     "see": "says: kind people do not say no",
+     "means": "has learned it so",
+     "next": "say: a no to one thing is not a no to the person"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "your child may say no to a hug or a kiss from anybody, also from family | this is for people who mean well | to somebody who hurts, scares or touches you in a way you do not want, a no need not be kind or short: shout, go, tell a grown-up, and tell the next one if the first does not help"
+  },
+  {
+   "id": "kind-does-not-mean-putting-up",
+   "can": "limit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Leo",
+      "story": "Sam takes Leo's snack every day. Leo has heard: be kind, maybe he is having a hard time.",
+      "end": "Leo told the teacher; she stopped it and also looked into why Sam does it"
+     },
+     {
+      "who": "Mia",
+      "story": "A cousin pinches Mia at each visit. An aunt says: do not make a fuss, he likes you.",
+      "end": "Mia told her father; he said: thank you for telling me, and saw to it that it stopped"
+     },
+     {
+      "who": "Omar",
+      "story": "Two boys call Omar names. A helper says: just smile. It goes on.",
+      "end": "Omar told another grown-up, the school nurse; that one listened and got help"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you tell, your child thinks along; no quiz | say: {story}",
+   "ask": "ask: what could somebody think who says: just be kind? what is wrong with that? | say: {who} does not have to be nice, wait or forgive | what helped: {end} | say: if somebody hurts or scares you, you may leave, say no and tell; if nobody listens, tell the next one | ask: name two people {who} could tell, in two different places",
+   "watch": [
+    {
+     "see": "says that {who} may go and get help",
+     "means": "may know where kindness ends",
+     "next": "ask: can {who} still be a kind person? answer: yes"
+    },
+    {
+     "see": "says {who} should be extra nice, then it stops",
+     "means": "is often told to children",
+     "next": "say: it is not {who}'s job to make somebody stop by being nice"
+    },
+    {
+     "see": "wants to hurt back",
+     "means": "is angry about what is unfair",
+     "next": "say: being angry is right; hitting back can hurt you too; a grown-up has to step in"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "made-up children | if it is so for your child now: listen, believe, act yourself; do not leave it to your child"
+  },
+  {
+   "id": "was-it-welcome",
+   "can": "see",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "giver": "Zoe",
+      "who": "Tom",
+      "story": "Tom stutters. Zoe finishes his sentences for him, so that he is done sooner.",
+      "signs": "he looks away, stops talking, shakes his head",
+      "now": "say: sorry, I will wait; you say it"
+     },
+     {
+      "giver": "Ana",
+      "who": "Kim",
+      "story": "Kim got a bad mark. Ana tells the whole table, so that they all comfort Kim.",
+      "signs": "Kim turns red, leaves, says: stop",
+      "now": "say: I should have asked you first; I am sorry"
+     },
+     {
+      "giver": "Raj",
+      "who": "his grandmother",
+      "story": "Raj tidies his grandmother's desk as a surprise. Now she cannot find anything.",
+      "signs": "she searches, sighs, shakes her head",
+      "now": "say: I will help you look; next time I will ask which things may move"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: {story}",
+   "ask": "ask: what did {giver} want? how was it for {who}? how could {giver} have noticed? | some signs: {signs} | ask: what could {giver} say or do now? | one way: {now}",
+   "watch": [
+    {
+     "see": "sees the good wish and the trouble",
+     "means": "may hold two sides at once",
+     "next": "ask: how do you like to be helped?"
+    },
+    {
+     "see": "says {who} should be thankful",
+     "means": "has been taught to say thank you",
+     "next": "say: one can say thanks and still not want it"
+    },
+    {
+     "see": "says {giver} was mean",
+     "means": "sees only what came out",
+     "next": "ask: what might {giver} have been thinking?"
+    },
+    {
+     "see": "says: then I had better not help anybody",
+     "means": "fears doing it wrong",
+     "next": "say: asking first is nearly all you need"
+    }
+   ],
+   "safety": "stories only"
+  },
+  {
+   "id": "one-kind-thing",
+   "can": "mine",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "when": "on an ordinary morning",
+      "idea": "put somebody's shoes in a row"
+     },
+     {
+      "when": "on a day when you visit somebody",
+      "idea": "take along a drawing"
+     },
+     {
+      "when": "on a day when much went wrong",
+      "idea": "be kind to yourself: a warm drink, a break, a kind sentence"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "only if your child likes; you do one too | {when}",
+   "ask": "ask: is there somebody you would like to do something kind for, big or small, seen or unseen? yourself counts too | your child chooses alone; if it wants an idea: {idea} | nobody has to tell about it | later, only if your child wants to talk: how was it?",
+   "watch": [
+    {
+     "see": "does something and tells you",
+     "means": "likes to share it",
+     "next": "ask: how did you come upon that?"
+    },
+    {
+     "see": "does something and says nothing",
+     "means": "that counts just the same",
+     "next": "leave it at that"
+    },
+    {
+     "see": "does not want to",
+     "means": "has no room for it today",
+     "next": "fine; do not come back to it"
+    },
+    {
+     "see": "always gives and never keeps anything",
+     "means": "may be afraid not to be liked",
+     "next": "say: you are liked also when you say no; watch it; talk to somebody if it goes on"
+    }
+   ],
+   "safety": "no money, no going to strangers, no meeting anyone your child knows only online"
+  }
+ ],
+ "left_out": {
+  "was the child kind today?": "nobody is judged",
+  "what somebody feels": "empathy-understanding-how-others-feel",
+  "sharing things": "sharing-and-turn-taking"
+ },
+ "sources": [
+  "Layous and others 2012, told in https://greatergood.berkeley.edu/article/item/fixing_the_mean_girl_syndrome",
+  "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0051380"
+ ],
+ "lines": {
+  "fithelp.jacket": "What is kind help here?",
+  "fithelp.jacket.why": "he wants to do it; you are there if he asks",
+  "fithelp.hug": "What is kind help here?",
+  "fithelp.hug.why": "a question lets Kim choose what helps",
+  "fithelp.wheel": "What is kind help here?",
+  "fithelp.wheel.why": "the chair is like a part of him; ask before you touch it",
+  "fithelp.books": "What is kind help here?",
+  "fithelp.books.why": "it can be seen what is needed: many hands",
+  "fithelp.math": "What is kind help here?",
+  "fithelp.math.why": "then she can do the next one alone",
+  "fithelp.ill": "What is kind help here?",
+  "fithelp.ill.why": "it fits him, not you",
+  "fithelp.new": "What is kind help here?",
+  "fithelp.new.why": "she may say yes, or: I would rather look on for now",
+  "fithelp.talk": "What is kind help here?",
+  "fithelp.talk.why": "nothing has to be mended here; it is good not to be alone with it",
+  "fithelp.tower": "What is kind help here?",
+  "fithelp.tower.why": "it stays her tower, and she is not alone with it"
+ }
+}

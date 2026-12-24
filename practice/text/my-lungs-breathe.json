@@ -1,0 +1,142 @@
+{
+ "title": "My lungs breathe",
+ "intro": "Your child is learning that a muscle under the lungs makes the chest bigger, so air flows in. Breathing runs by itself, and we can also change it for a while.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two neighbors.",
+   "next": "Trace the way of the air with a finger from nose to chest, and name each part."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet.",
+   "next": "Find it in a picture of the chest, then show the place on yourself."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may be starting from the end, or may have read the question the other way round.",
+   "next": "Say, \"We start with a breath in. What moves first?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may think that air blows the chest up. It can also be a guess.",
+   "next": "Use the squeeze bottle and ask, \"Does it get big first, or does the air come first?\""
+  }
+ },
+ "tasks": {
+  "parts-for-breathing": {
+   "title": "Parts for breathing",
+   "about": "Your child links each part on the way of the air to its job."
+  },
+  "one-breath": {
+   "title": "One breath",
+   "about": "Your child puts one breath in order, starting with the muscle."
+  },
+  "bottle-that-breathes": {
+   "title": "Bottle that breathes",
+   "materials": "A clean, dry, empty squeeze bottle with a hole in its cap, and a thin strip of tissue.",
+   "setup": "{who}. Squeeze the bottle flat, hold the tissue just in front of the hole, then let the bottle get round again.",
+   "say": "\"Which way will the tissue move?\" Try it three times. \"Did air make the bottle big, or did getting big pull air in? What happens first when you breathe in?\" \"Squeeze the round bottle. Which way does the tissue go?\" As the bottle grows, air goes in and pulls the tissue to the hole. Squeezing blows it away. In a body, muscles make the chest bigger, and air flows in.",
+   "watch": [
+    {
+     "see": "Says getting bigger pulls the air in.",
+     "means": "Your child may have the idea most people miss.",
+     "next": "Ask, \"What makes your chest bigger?\" The muscle under the lungs moves down, and muscles between the ribs help."
+    },
+    {
+     "see": "Says the air blows the bottle up.",
+     "means": "That is what happens with a balloon.",
+     "next": "Ask, \"Who was blowing?\""
+    },
+    {
+     "see": "The tissue does not move.",
+     "means": "The strip is too heavy or too far away, or the bottle is too stiff.",
+     "next": "Use one layer of tissue, close to the hole, and try a softer bottle."
+    },
+    {
+     "see": "Asks if lungs are empty bags like this.",
+     "means": "A good question.",
+     "next": "Say, \"No, they are more like a sponge with very many tiny air sacs.\""
+    }
+   ],
+   "safety": "Use a bottle that held only food, drink or water, never one from a cleaning product. Nobody blows into it or sucks on it, and no squirting at a face. Tissue and cap are not for a child under 3 or one who mouths things.",
+   "values": {
+    "your child squeezes, you hold the tissue": "Your child squeezes and you hold the tissue",
+    "you squeeze, your child holds the tissue": "You squeeze and your child holds the tissue"
+   }
+  },
+  "paper-belt": {
+   "title": "Paper belt",
+   "materials": "A long strip of paper, or several taped together, and a pencil.",
+   "setup": "Wrap the strip {where}, over a thin shirt, snug but not tight, touching all round. Your child holds the ends so they can slide, with nothing taped or tied. Your child breathes out as usual, and you mark where the ends meet. They breathe in slowly, and you mark again.",
+   "say": "\"Will the belt need to be longer, shorter or the same?\" After, ask, \"How far apart are the marks? What moved them apart?\" Compare with one quiet breath. Here {answer}.",
+   "watch": [
+    {
+     "see": "Says the belt slides because the chest or belly gets bigger.",
+     "means": "Your child may link breath with room inside.",
+     "next": "Ask, \"Where does the belly go when you breathe in, if no air goes there?\" The muscle under the lungs moves down and pushes it out."
+    },
+    {
+     "see": "The marks go the other way.",
+     "means": "Some people pull the belly in when they take a big breath.",
+     "next": "Sit, let the shoulders drop and breathe quietly."
+    },
+    {
+     "see": "Says air goes into the belly.",
+     "means": "It does look like that.",
+     "next": "Say, \"The air stays in the chest. The belly makes room.\""
+    },
+    {
+     "see": "Wants to know how big the belt is round.",
+     "means": "A measuring question.",
+     "next": "Say, \"We only look at the gap between two marks, not at anybody's size.\""
+    }
+   ],
+   "safety": "Take a few breaths at a time, of ordinary size. Stop if dizzy or tingly. Never hold the breath as a contest or for as long as you can, above all not in or near water: a person can pass out without warning. Nothing tight and nothing round the neck. Mark only the gap, and do not measure or compare bodies.",
+   "values": {
+    "the marks move apart on the way in; muscles make the chest wider, then air fills it": "the marks move apart on the way in, as muscles make the chest wider and then air fills it",
+    "the marks move apart on the way in; the muscle under the lungs moves down and pushes the belly out; no air goes into the belly": "the marks move apart on the way in, as the muscle under the lungs moves down and pushes the belly out, though no air goes into the belly"
+   }
+  },
+  "secret-breath-count": {
+   "title": "Secret breath count",
+   "materials": "A clock or timer and a book.",
+   "setup": "Breathing changes when you think about it. First your child counts their own breaths for 30 seconds. Then: {how}.",
+   "say": "\"Will the two counts be the same?\" After, ask, \"Which is closer to how you breathe when nobody is looking? Why? Who is in charge of your breathing?\" It runs by itself, from the brain, and you can take over for a while.",
+   "watch": [
+    {
+     "see": "Says that counting your own breath changes it.",
+     "means": "Your child may see that breathing is both by itself and on purpose.",
+     "next": "Ask, \"What else is like that?\" Blinking, for example."
+    },
+    {
+     "see": "Both counts are the same.",
+     "means": "That can happen.",
+     "next": "Ask, \"Did you try to breathe as usual?\" Try again another time."
+    },
+    {
+     "see": "Counts in and out as two.",
+     "means": "That is a fair way to count, but then all counts must do it.",
+     "next": "Say, \"In and out together make one.\""
+    },
+    {
+     "see": "Asks if the number is good.",
+     "means": "Breathing rates differ and change all day.",
+     "next": "Say, \"This is about how to count, not about what is right.\""
+    },
+    {
+     "see": "Wheezes or struggles for air, or has lips that look blue or gray with no crying fit just before.",
+     "means": "This is an illness rather than a feeling.",
+     "next": "Call 911 or your emergency number now for any of these: struggling for each breath; a very tight wheeze; barely able to speak or cry; blue or gray lips or face; hard to wake, passed out or stopped breathing; may have choked on something; or it began suddenly after a sting, a medicine or a food. Go to the emergency room now if the wheeze is loud, the ribs pull in with each breath, or it gets worse. For any other wheeze, call your child's doctor now. Use the medicine plan if your child has one."
+    }
+   ],
+   "safety": "Take a few breaths at a time, of ordinary size. Stop if dizzy or tingly. Never hold the breath as a contest or for as long as you can, above all not in or near water: a person can pass out without warning.",
+   "values": {
+    "you count your child's breaths for 30 seconds while your child reads; you agree on it before, but do not say when": "you count your child's breaths for 30 seconds while they read, having agreed on it but not on when",
+    "your child counts your breaths for 30 seconds while you read; you agree on it before, but your child does not say when": "your child counts your breaths for 30 seconds while you read, having agreed on it but not on when"
+   }
+  }
+ },
+ "lines": {
+  "air-part": "Which part is it? Tap one. Then tap the check mark.",
+  "air-part.why": "Each part has its own place and job. Find it in a chest picture.",
+  "breath": "Put one breath in order. Begin with the breath in. Tap them in order. Then tap the check mark.",
+  "breath.why": "The muscle moves first, the chest grows, then air flows in. Then the muscle relaxes, the chest gets smaller, and air flows out."
+ }
+}

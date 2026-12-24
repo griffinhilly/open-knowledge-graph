@@ -1,0 +1,180 @@
+{
+ "title": "Water and how much we need",
+ "intro": "Your child is learning that water goes out of the body all day and that drinks and food put it back. Heat, moving a lot and illness take more out, and very much water in a short time is dangerous.",
+ "errors": {
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and ask what it does or where it belongs."
+  },
+  "misses-lost-water": {
+   "means": "Your child may think only of thirst, not of what goes out.",
+   "next": "Ask, \"Where does water leave the body here?\""
+  },
+  "waits-for-trouble": {
+   "means": "Your child may think drinking is a cure, not a habit.",
+   "next": "Say, \"In heat and hard play, take small drinks at every break.\""
+  },
+  "thinks-more-is-always-better": {
+   "means": "Your child may have heard that water is always healthy.",
+   "next": "Say, \"The body can only get rid of so much at once. Sip, do not race.\""
+  },
+  "one-number-for-all": {
+   "means": "Your child has heard of 8 glasses.",
+   "next": "Ask, \"Does a small child in the shade need as much as a big one in the sun?\""
+  },
+  "picks-a-sweet-drink": {
+   "means": "Advertising may have told your child so.",
+   "next": "Say, \"Water does the job for ordinary play.\""
+  },
+  "does-not-get-help": {
+   "means": "Your child may not know that heat can make a person very ill.",
+   "next": "Say, \"Hot and confused means call the emergency number.\""
+  },
+  "counts-the-lines": {
+   "means": "Your child may not have looked at the scale.",
+   "next": "Ask, \"How much is one line worth here?\""
+  },
+  "adds-instead": {
+   "means": "Your child may have missed the words how many more.",
+   "next": "Lay a finger at the top of the smaller bar and count up."
+  },
+  "reads-one-bar": {
+   "means": "Your child may have stopped halfway.",
+   "next": "Ask, \"Which two days are we comparing?\""
+  },
+  "one-line-off": {
+   "means": "Your child may have slipped a line.",
+   "next": "Follow the line across with a ruler."
+  },
+  "reads-the-wrong-bar": {
+   "means": "Your child may lose track of which bar is asked for.",
+   "next": "Say, \"Put a finger on the name first, then follow it to the end of the bar.\""
+  }
+ },
+ "lines": {
+  "more-water": "Does the body need more water than on a quiet day, or about as much? Tap one. Then tap the check mark.",
+  "more-water.more": "The body loses extra water here, so it needs more than usual.",
+  "more-water.usual": "The body loses about as much as on a quiet day. So the usual drinks are enough.",
+  "cooler.read": "The team takes cups of water from its jug each day. How many on {a}? Type the answer.",
+  "cooler.more": "The team takes cups of water from its jug each day. How many more on {a} than on {b}? Type the answer.",
+  "water.break": "What is a good idea? Tap one. Then tap the check mark.",
+  "water.break.why": "In heat and hard play the body loses water fast. Small drinks along the way keep up with it.",
+  "water.contest": "What do you say? Tap one. Then tap the check mark.",
+  "water.contest.why": "Far too much water in a short time upsets the salt in the blood. It can make a person very ill.",
+  "water.cousins": "What can you tell from that? Tap one. Then tap the check mark.",
+  "water.cousins.why": "Size, heat, food and moving all change how much a person needs.",
+  "water.tag": "Which drink does the job? Tap one. Then tap the check mark.",
+  "water.tag.why": "For ordinary play, water is enough. The other two bring sugar you do not need for this.",
+  "water.confused": "What now? Tap one. Then tap the check mark.",
+  "water.confused.why": "Very hot and confused can mean heat stroke, an emergency. Someone stays with him, gets him into the shade and cools him with water on the skin. No drink while he is confused.",
+  "water.shirt": "Where did that water come from? Tap one. Then tap the check mark.",
+  "water.shirt.why": "Sweat is water from the body. As it dries it takes heat along.",
+  "water.fog": "What does the fog show? Tap one. Then tap the check mark.",
+  "water.fog.why": "The air you breathe out carries water. On cold glass it turns into tiny drops.",
+  "water.sea": "Can sea water help? Tap one. Then tap the check mark.",
+  "water.sea.why": "To get rid of the salt, the body needs more water than you drank.",
+  "water.sick": "What now? Tap one. Then tap the check mark.",
+  "water.sick.why": "A sick person who is hard to wake needs medical help now. If no grown-up is near, call the emergency number."
+ },
+ "tasks": {
+  "more-than-usual": {
+   "title": "More than usual",
+   "about": "Your child tells when the body loses extra water."
+  },
+  "what-would-you-do": {
+   "title": "What would you do",
+   "about": "Your child decides about drinking in a real scene."
+  },
+  "the-water-jug": {
+   "title": "The water jug",
+   "about": "Your child reads and compares amounts on a graph."
+  },
+  "where-did-the-water-go": {
+   "title": "Where did the water go",
+   "materials": "You need {food}, two plates and a piece of paper to draw round them.",
+   "setup": "You do the cutting. Lay both on plates, draw round each piece and leave them in an airy place, out of reach, until {time}.",
+   "say": "Before, ask, \"Which will change more, and why?\" After, draw round them again on the same paper and feel both. Ask, \"Where did the water go? What does that tell you about what you eat?\" The juicy one shrinks a lot, since most of it was water that went into the air. The dry one changes little. Juicy food counts as part of what you drink.",
+   "watch": [
+    {
+     "see": "Says the water went into the air.",
+     "means": "Your child may see that food holds water.",
+     "next": "Ask, \"Which food at home would shrink the most? Which the least?\""
+    },
+    {
+     "see": "Says somebody ate a bit, or it shrank by itself.",
+     "means": "It is a fair guess.",
+     "next": "Draw it earlier the next time, or put a second piece in a closed box."
+    },
+    {
+     "see": "Finds mold or fruit flies.",
+     "means": "It lay too long or too damp.",
+     "next": "Throw it away without touching it, and try a thinner slice in a warmer, airier place."
+    },
+    {
+     "see": "Sees little change.",
+     "means": "The slices may be too thick or the air too damp.",
+     "next": "Use thinner slices and give it one more day."
+    }
+   ],
+   "safety": "A grown-up uses the knife. Nobody eats these pieces afterwards. Wash hands before and after. Leave out foods that anyone is allergic to."
+  },
+  "plan-the-water": {
+   "title": "Plan the water",
+   "materials": "Paper and a pencil.",
+   "setup": "Make a plan for {who}, for {trip}.",
+   "say": "Ask, \"When does the water go out of their bodies? When and how do they put it back? What do you pack? What if the bottle is empty?\" Then, \"What would tell you that someone needs help?\" Things a good plan may hold: {idea}; small drinks at every break; knowing where to fill up; shade; a grown-up who knows.",
+   "watch": [
+    {
+     "see": "Plans drinks before and during, not only after.",
+     "means": "Your child may see water as a balance.",
+     "next": "Change one thing, such as the weather or the length of the trip. Ask, \"What changes in the plan?\""
+    },
+    {
+     "see": "Writes one number for everybody.",
+     "means": "Your child has heard a rule.",
+     "next": "Ask, \"Are they all the same size? Does each of them move as much?\""
+    },
+    {
+     "see": "Packs only juice or soda.",
+     "means": "Your child likes it.",
+     "next": "Say, \"Take water for the thirst. The other one can be a treat at lunch.\""
+    },
+    {
+     "see": "Plans to drink it all at the start.",
+     "means": "Your child wants to be safe.",
+     "next": "Say, \"Take sips along the way. A big load at once does not stay, and far too much is dangerous.\""
+    }
+   ],
+   "safety": "Use a made-up trip; nobody's own drinking is counted or judged. A child whose doctor sets how much to drink follows that. Very hot and confused, passes out, or has a seizure: call 911 or your emergency number. Until help comes, stay with them, get them into shade or a cool place, put cool water on their skin and give nothing to drink."
+  },
+  "is-the-saying-true": {
+   "title": "Is the saying true",
+   "materials": "None.",
+   "setup": "Say, \"People often say: {claim}.\"",
+   "say": "Ask, \"What is right in it? What is not? How would you say it better?\" A possible answer: {answer}.",
+   "watch": [
+    {
+     "see": "Finds what is right and what is not.",
+     "means": "Your child may be able to weigh a claim.",
+     "next": "Ask, \"Who might like you to believe it?\""
+    },
+    {
+     "see": "Says true or false and stops.",
+     "means": "It is a start.",
+     "next": "Ask, \"True for whom? True when?\""
+    },
+    {
+     "see": "Says a teacher or coach said so.",
+     "means": "Your child trusts them.",
+     "next": "Say, \"Good people pass on simple rules. The real answer is a little longer.\""
+    },
+    {
+     "see": "Asks about the color of pee.",
+     "means": "It is a useful sign.",
+     "next": "Say, \"Pale yellow often goes with enough water. Dark yellow can mean drink some more. Food and vitamins can change it too.\""
+    }
+   ],
+   "safety": "Talk only. Nobody holds back a drink from someone who is thirsty."
+  }
+ }
+}

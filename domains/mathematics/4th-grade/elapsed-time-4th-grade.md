@@ -24,12 +24,22 @@ status: validated
 Elapsed time is the amount of time that passes between a start time and an end time. Calculating elapsed time is tricky because time uses a base-60 system (60 minutes in an hour, 60 seconds in a minute) rather than base-10. Students learn to find elapsed time, end times, and start times in problems like "A movie starts at 2:45 PM and is 1 hour 35 minutes long. When does it end?" This is a practical life skill and also reinforces flexible reasoning with non-decimal number systems.
 
 ## How It's Best Learned
-Use open number lines: jump from the start time to the end time in convenient chunks (jump to the next hour, then add remaining minutes). Analog clocks help students see the movement of time visually. Practice with real schedules (bus timetables, class schedules, cooking times). Avoid teaching a single algorithm -- flexible "jump" strategies build better number sense.
+1. Draw a line. Write the start time at the left end and the end time at the right.
+2. Jump to the next full hour first, then take whole hours, then the minutes that are left. Write the size of each jump above it, and add the jumps.
+3. Try 10:45 to 1:20. The jumps are 15 minutes, 2 hours and 20 minutes, which make 2 hours 35 minutes.
+4. Past noon or midnight, write 12:00 on the line, and AM or PM at each time.
+5. To find an end time, jump forward from the start. To find a start time, jump back from the end, to the full hour first.
+6. Use real times, such as a movie, a bus or baking. The oven is a job for a grown-up.
+7. Check by going the other way. Other ways of jumping are fine if they agree.
+
+If you are stuck, set a clock with hands to the start. Turn it on to the end, saying the time at each stop. If you get 60 minutes or more, trade 60 of them for an hour.
 
 ## Common Misconceptions
-- Treating time as base-10 (computing 2:45 + 1:35 = 3:80 instead of 4:20).
-- Confusing AM and PM when crossing noon or midnight.
-- Difficulty with "counting backwards" to find a start time.
+- You add times like plain numbers, so 2:45 and 1 hour 35 minutes make 3:80. The minutes go back to 0 after 59, so the answer is 4:20.
+- You take away like plain numbers, so 9:10 minus 7:35 gives 1:75. Jump instead: 25 minutes to 8:00, then 1 hour, then 10 minutes, which is 1 hour 35 minutes.
+- You count the hours from number to number. From 4:50 to 6:15 is not 2 hours and some. Go to the full hour first.
+- You keep AM after noon. 11:50 AM and 40 minutes is 12:30 PM. Mark noon on your line.
+- You go forward when the start is asked for. Ask yourself: is the start before or after this time?
 
 ## Questions
 
@@ -38,7 +48,7 @@ Use open number lines: jump from the start time to the end time in convenient ch
   type: multiple-choice
   options:
     - "The student forgot to add the hours portion correctly"
-    - "3:80 is not a real time — minutes go up to 60, so the correct answer is 4:20 PM"
+    - "3:80 is not a real time; the movie ends at 4:20 PM"
     - "The student should have subtracted 1:35 instead of adding it"
     - "The answer is almost right; 3:80 PM simply means 3 hours and 80 minutes"
   answer: 1
@@ -48,7 +58,7 @@ Use open number lines: jump from the start time to the end time in convenient ch
   type: multiple-choice
   options:
     - "It avoids needing to know any multiplication"
-    - "It provides a clean anchor point that keeps you working with real clock positions, preventing base-60 errors"
+    - "It gives an anchor point that helps you avoid base-60 errors"
     - "It only works for problems where the elapsed time is less than one hour"
     - "It only applies when working with AM times, not PM"
   answer: 1
@@ -76,4 +86,4 @@ Use open number lines: jump from the start time to the end time in convenient ch
 
 The most powerful tool for elapsed time is an **open number line**. Draw a line, mark the start time on the left, and jump toward the right in convenient chunks — first to the next whole hour, then in larger hour-sized hops, then in smaller minute-sized adjustments at the end. For example, to find how long it takes from 10:45 AM to 1:20 PM: jump 15 minutes to get to 11:00 (a clean hour boundary), then jump 2 hours to get to 1:00 PM, then jump 20 minutes to 1:20 PM. Total: 15 min + 2 hr + 20 min = 2 hours 35 minutes. Notice how hitting the "clean hour" first simplifies everything — it is the same strategy as making change by counting up to a round dollar. The number line makes the jumps visible and prevents the base-60 trap.
 
-The base-60 trap looks like this: a movie starts at 2:45 and lasts 1 hour 35 minutes, so you try to compute 2:45 + 1:35. If you treat the minutes like a normal base-10 addition, you get 3:80 — but 3:80 is not a real time. The correct answer is 4:20, because when the minutes exceed 60, you carry one hour and keep the remainder: 45 + 35 = 80 minutes = 1 hour and 20 minutes, then 2 + 1 + 1 = 4 hours. The jump strategy sidesteps this problem by keeping you anchored to real clock positions throughout, rather than doing raw arithmetic that might violate the 60-minute boundary. Once you are fluent with forward jumps, you can run the same process in reverse — jumping backwards from an end time to find when something started.
+The base-60 trap looks like this: a movie starts at 2:45 and lasts 1 hour 35 minutes, so you try to compute 2:45 + 1:35. If you treat the minutes like a normal base-10 addition, you get 3:80 — but 3:80 is not a real time. The correct answer is 4:20, because when the minutes reach 60 or more, 60 of them become one hour and the rest stay: 45 + 35 = 80 minutes = 1 hour and 20 minutes, then 2 + 1 + 1 = 4 hours. The jump strategy sidesteps this problem by keeping you anchored to real clock positions throughout, rather than doing raw arithmetic that might violate the 60-minute boundary. Once you are fluent with forward jumps, you can run the same process in reverse — jumping backwards from an end time to find when something started.

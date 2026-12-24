@@ -1,0 +1,234 @@
+{
+ "topic": "charcoal-drawing",
+ "understand": {
+  "dust": "charcoal is burnt wood that lies loosely on the paper; so it covers fast, smears and wipes off",
+  "back": "you can start with a gray sheet and take light out with an eraser: the eraser draws",
+  "two": "soft sticks come off easily; compressed charcoal has a binder, gets blacker and stays more",
+  "edges": "a sharp edge and a soft edge say different things; blending everything makes things hard to find"
+ },
+ "can": {
+  "light": {
+   "claim": "produce",
+   "does": "draws with an eraser out of gray"
+  },
+  "edge": {
+   "claim": "transfer",
+   "does": "chooses sharp or soft edges for a purpose"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "brings back a drawing that turned to fog"
+  },
+  "tool": {
+   "claim": "explain",
+   "does": "tests which marks can be taken back"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "draw-with-the-eraser",
+   "can": "light",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pic": "a moon behind clouds",
+      "first": "the round of the moon"
+     },
+     {
+      "pic": "a candle flame, from imagination, not lit",
+      "first": "the tall drop of the flame"
+     },
+     {
+      "pic": "a window with light in a dark street",
+      "first": "the four panes"
+     }
+    ]
+   },
+   "materials": "soft charcoal (willow or vine) with the AP seal, or any pencil laid on its side (a soft one gets darker, a school pencil gives a paler gray) | rough paper or printer paper, taped down over newspaper | a kneaded eraser or a clean piece of ordinary eraser | a paper towel",
+   "setup": "your child covers the sheet with a middle gray and wipes it softly with the paper towel",
+   "ask": "say: today light is what you draw. nothing dark yet | your child takes out {pic} with the eraser; one place to start: {first} | press, lift, turn the eraser to a clean side | only then add the few darkest places | ask: what was different from drawing dark lines on white? | the drawing was gray all over at first: what did the eraser do?",
+   "watch": [
+    {
+     "see": "makes light shapes, then darkens beside them",
+     "means": "works from both ends",
+     "next": "ask: where is the lightest place? is it next to the darkest?"
+    },
+    {
+     "see": "draws an outline first",
+     "means": "the way of a pencil; it is allowed",
+     "next": "say: try the next one with no line at all"
+    },
+    {
+     "see": "the eraser only smears",
+     "means": "it is full",
+     "next": "fold it over, or cut off the dirty bit"
+    },
+    {
+     "see": "it does not get white again",
+     "means": "the paper keeps some",
+     "next": "say: then leave the whitest places bare from the start"
+    }
+   ],
+   "safety": "charcoal with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; do not blow the dust: tap the sheet over newspaper, wipe the table with a damp cloth; hands off the face, wash them after; for a child with asthma or a cough take a soft pencil, no charcoal | small pieces: choking risk for a child under 3 or one who mouths things (eraser) | no fixative spray and no hairspray: put a clean sheet over the drawing instead"
+  },
+  {
+   "id": "found-and-lost",
+   "can": "edge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a white cup",
+      "soft": "on the shadow side"
+     },
+     {
+      "thing": "a round stone or a potato",
+      "soft": "where it turns away from the light"
+     },
+     {
+      "thing": "a teddy bear",
+      "soft": "where the fur meets the dark"
+     }
+    ]
+   },
+   "materials": "{thing} | one lamp at the side | soft charcoal (willow or vine) with the AP seal, or any pencil laid on its side (a soft one gets darker, a school pencil gives a paler gray) | paper over newspaper, a paper towel, an eraser",
+   "setup": "set {thing} against a dark cloth or a dark box",
+   "ask": "your child draws it with broad gray areas | say: now choose one edge that is sharp and one that gets lost: smudge that one until you can hardly tell where the thing stops. one place that suits: {soft} | show it to somebody: where do you look first? can you still tell what it is? | ask: what does the eye do where the edge is lost? | then sharpen the lost one: is it better or only different? any answer is right",
+   "watch": [
+    {
+     "see": "chooses the edges on purpose",
+     "means": "uses them to lead the eye",
+     "next": "ask: what if the sharp one were on the other side?"
+    },
+    {
+     "see": "smudges everything",
+     "means": "it is fun",
+     "next": "say: now bring one edge back with the eraser"
+    },
+    {
+     "see": "the other person cannot tell what it is",
+     "means": "too much is lost",
+     "next": "one sharp line at the place that only this thing has"
+    }
+   ],
+   "safety": "charcoal with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; do not blow the dust: tap the sheet over newspaper, wipe the table with a damp cloth; hands off the face, wash them after; for a child with asthma or a cough take a soft pencil, no charcoal | a flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles | eraser: a small piece, choking risk for a child under 3 or one who mouths things | no fixative spray and no hairspray: put a clean sheet over the drawing instead"
+  },
+  {
+   "id": "fog-rescue",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pic": "two houses and a tree"
+     },
+     {
+      "pic": "a jug and two apples"
+     },
+     {
+      "pic": "a boat and its reflection"
+     }
+    ]
+   },
+   "materials": "soft charcoal (willow or vine) with the AP seal, or any pencil laid on its side (a soft one gets darker, a school pencil gives a paler gray) | an eraser | paper over newspaper, a paper towel",
+   "setup": "your child draws {pic} quickly; then you both wipe over it until all is gray fog and things can only be guessed",
+   "ask": "say: it is not lost. you have six strokes: three with the eraser, three with the darkest black | your child thinks first where each one goes | after each stroke step back | ask: which stroke brought most back? | ask: would six strokes all over have done the same?",
+   "watch": [
+    {
+     "see": "puts light right beside dark",
+     "means": "knows what makes a thing stand out",
+     "next": "try it with four strokes"
+    },
+    {
+     "see": "traces the old outlines",
+     "means": "brings the lines back, not the light",
+     "next": "say: turn the stick on its side"
+    },
+    {
+     "see": "uses up the strokes at once",
+     "means": "fast hand",
+     "next": "begin again: fog is quickly made"
+    },
+    {
+     "see": "likes the fog better",
+     "means": "taste",
+     "next": "keep one like that"
+    }
+   ],
+   "safety": "charcoal with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; do not blow the dust: tap the sheet over newspaper, wipe the table with a damp cloth; hands off the face, wash them after; for a child with asthma or a cough take a soft pencil, no charcoal | small pieces: choking risk for a child under 3 or one who mouths things (eraser) | no fixative spray and no hairspray: put a clean sheet over the drawing instead"
+  },
+  {
+   "id": "can-you-take-it-back",
+   "can": "tool",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "test": "wipe it once with a dry paper towel"
+     },
+     {
+      "test": "press a clean eraser on it three times"
+     },
+     {
+      "test": "lay a clean paper on it and rub with a spoon"
+     }
+    ]
+   },
+   "materials": "a soft pencil | soft charcoal with the AP seal | compressed charcoal or a charcoal pencil with the AP seal | rough or printer paper over newspaper | a paper towel, an eraser, a spoon",
+   "setup": "this card needs both kinds of charcoal: without them, leave it out | a patch of each as big as a coin, all as dark as possible; write the names under them",
+   "ask": "ask: which one is the blackest? | say: now the test: {test}. which one will lose the most? | your child bets, tests, looks | usual result: soft charcoal loses the most, compressed charcoal is blacker and holds on more; the pencil shines | ask: which one would you take for the first idea, which one for the last darkest place? | ask: what does that mean for where you put your hand while you draw?",
+   "watch": [
+    {
+     "see": "chooses the loose one first and the firm one last",
+     "means": "uses the difference",
+     "next": "ask: what happens if you do it the other way round?"
+    },
+    {
+     "see": "two come out the same",
+     "means": "sticks differ",
+     "next": "write down what you saw; try another test"
+    },
+    {
+     "see": "smears it with the sleeve",
+     "means": "found out by accident",
+     "next": "ask: how could you protect it? a clean sheet under the hand"
+    }
+   ],
+   "safety": "charcoal with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; do not blow the dust: tap the sheet over newspaper, wipe the table with a damp cloth; hands off the face, wash them after | eraser: a small piece, choking risk for a child under 3 or one who mouths things | no fixative spray and no hairspray: put a clean sheet over the drawing instead | for a child with asthma or a cough: leave this card out"
+  }
+ ],
+ "left_out": {
+  "scales of gray": "value-and-tone",
+  "fixing the drawing with a spray": "grown-ups only, outdoors, children away",
+  "faces and figures": "not needed here"
+ },
+ "sources": [
+  "https://www.umass.edu/ehs/drawing-safety-arts",
+  "https://www.cpsc.gov/s3fs-public/5015.pdf",
+  "https://oehha.ca.gov/sites/default/files/media/downloads/risk-assessment/document/guidelines2019.pdf",
+  "https://en.wikipedia.org/wiki/Charcoal_(art)",
+  "https://www.metmuseum.org/about-the-met/Collection-Areas/drawings-and-prints/materials-and-techniques/drawing/charcoal (summary only)"
+ ]
+}

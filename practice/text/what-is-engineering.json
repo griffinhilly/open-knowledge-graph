@@ -1,0 +1,141 @@
+{
+ "title": "What is engineering",
+ "intro": "Your child is learning that engineers design things, or ways of doing things, that solve a problem. It starts with the problem and the people who have it.",
+ "errors": {
+  "mixes-science-and-design": {
+   "means": "Finding out and designing work hand in hand, so your child may mix them up.",
+   "next": "Ask, \"At the end, is there an answer, or a thing that does a job?\""
+  },
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Ask, \"What made you choose that one?\""
+  },
+  "repair-is-the-same": {
+   "means": "This is the most common picture. In one study 78 in 100 children said engineers repair cars.",
+   "next": "Ask, \"Is there a new idea in it, or is the old one working again?\""
+  },
+  "only-with-a-plug": {
+   "means": "Many think of machines and electricity. Few children in one study picked a cup or a shoe.",
+   "next": "Ask, \"Who decided how thick the handle should be?\""
+  },
+  "nature-made-it": {
+   "means": "It is useful or neatly made, so it may look designed.",
+   "next": "Ask, \"Did a person plan its shape?\""
+  }
+ },
+ "tasks": {
+  "what-is-the-job": {
+   "title": "What is the job",
+   "about": "Your child tells designing from finding out and from repairing."
+  },
+  "did-people-design-it": {
+   "title": "Did people design it",
+   "about": "Your child tells what people designed from what nature made."
+  },
+  "why-is-it-like-that": {
+   "title": "Why is it so",
+   "materials": "The thing itself, or a picture of one: {part}.",
+   "setup": "Look at it and use it for a moment, empty and cold.",
+   "say": "\"Look at {part}. Which problem does it solve? What would happen without it?\" One answer: {why}. \"Who has trouble with it as it is?\" Think of someone with one free hand, with gloves on, or who cannot see. \"What would you change for that person? Draw it.\"",
+   "watch": [
+    {
+     "see": "Names a person and their trouble.",
+     "means": "Your child begins with the problem, as engineers do.",
+     "next": "Ask, \"What would your change make worse? Weight, price, washing?\""
+    },
+    {
+     "see": "Says it is there to look nice.",
+     "means": "That can be a reason, too.",
+     "next": "Ask, \"If it were gone, who would notice first?\""
+    },
+    {
+     "see": "Says it was always like that.",
+     "means": "Your child does not see that somebody decided it.",
+     "next": "Find an older or a different one and compare."
+    },
+    {
+     "see": "Names a reason that is not on this card.",
+     "means": "It may be just as right.",
+     "next": "Ask, \"How could we test it?\""
+    }
+   ],
+   "safety": "Put nothing hot in the mug. A bottle cap is a choking risk for a child under 3 or one who mouths things. Do not rock the lamp or the highchair. Keep the zipper away from skin and hair. Do not use the suitcase on stairs."
+  },
+  "ask-the-customer": {
+   "title": "Ask the customer",
+   "materials": "Paper and pencil.",
+   "setup": "You play the customer. Keep this to yourself: {secret}. Tell it only when a question asks about it.",
+   "say": "\"Please design {wish} for me.\" Then wait. If your child draws at once, let it happen, then say what does not fit. Your child may ask anything, best before drawing. At the end they show the plan, and you say what works for you. \"Which question helped the most?\" Then change places: your child has a secret.",
+   "watch": [
+    {
+     "see": "Asks who, where, when or what for before drawing.",
+     "means": "Your child looks for the problem first.",
+     "next": "Ask, \"What else might a customer forget to say?\""
+    },
+    {
+     "see": "Draws at once.",
+     "means": "Ideas come fast. Most people start that way.",
+     "next": "Say one thing in the plan that does not fit your secret, without telling why. Ask, \"What would you ask me now?\""
+    },
+    {
+     "see": "Asks only about color.",
+     "means": "This is a start.",
+     "next": "Say, \"Ask me how I will use it.\""
+    },
+    {
+     "see": "Is annoyed that you did not tell.",
+     "means": "It is a trick of the game.",
+     "next": "Say, \"Customers often do not know what they left out. Shall I be the designer?\""
+    }
+   ]
+  },
+  "fail-change-test": {
+   "title": "Fail, change, test",
+   "materials": "{stuff}, and no more than that, plus the thing it is for.",
+   "setup": "The job: {job}. Before anybody builds, say what counts as done: {test}.",
+   "say": "\"Plan first. Draw two ideas and choose one.\" Your child builds and tests. \"What exactly went wrong or was weak? Change only one thing, then test again.\" If stuck: {tip}. \"What did the first try teach you?\"",
+   "watch": [
+    {
+     "see": "Looks at where it failed and changes that place.",
+     "means": "Your child uses a failure as a clue.",
+     "next": "Ask, \"What would you do with twice the paper? And with half?\""
+    },
+    {
+     "see": "Starts all over after one failure.",
+     "means": "Your child may think failure means a bad idea.",
+     "next": "Ask, \"Which part was still good?\""
+    },
+    {
+     "see": "Changes many things at once.",
+     "means": "Your child cannot tell what helped.",
+     "next": "Say, \"One change, one test.\""
+    },
+    {
+     "see": "It works the first time.",
+     "means": "The plan was good, or the job was easy.",
+     "next": "Make it harder, with a second light book, a longer way or less paper."
+    },
+    {
+     "see": "Uses more stuff than was allowed.",
+     "means": "The limit is the hard part.",
+     "next": "Say, \"Engineers always have limits. What can you save?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Use a soft or light book, over the table and not over feet. Keep tape bits off the floor."
+  }
+ },
+ "lines": {
+  "goal": "What is this person doing? Tap one. Then tap the check mark.",
+  "goal.find": "The goal is an answer, to know how the world works. That is science.",
+  "goal.make": "The goal is a new thing or a better way that solves a problem. That is engineering.",
+  "goal.fix": "The thing exists already. The goal is to keep it working.",
+  "designed": "Did people design it? Tap one. Then tap the check mark.",
+  "designed.y": "Somebody had a problem and planned this to solve it.",
+  "designed.n": "It grows, or an animal or the weather makes it.",
+  "designed.lightning": "It is electric, and nobody planned it. It comes from storm clouds.",
+  "designed.web": "It is clever work, made by an animal and not planned by people.",
+  "designed.nest": "A bird builds it. No person planned it.",
+  "designed.comb": "Bees build it. No person planned its shape.",
+  "designed.cave": "The waves wore it out of the rock. Nobody planned it."
+ }
+}

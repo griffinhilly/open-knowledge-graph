@@ -1,0 +1,524 @@
+{
+ "topic": "calendar-concepts-days-weeks",
+ "understand": {
+  "ring": "the seven days always come in the same order, and after the seventh the first comes again",
+  "count": "counting days ahead starts with the day after today",
+  "moving": "today moves on each night, and yesterday and tomorrow move with it",
+  "down": "one row down on a calendar is seven days later, on the same day of the week",
+  "month": "a month can begin on any day of the week; most months are a little longer than four weeks"
+ },
+ "can": {
+  "order": {
+   "claim": "produce",
+   "does": "hears which day was left out, goes on past the end of the week"
+  },
+  "week": {
+   "claim": "explain",
+   "does": "finds out by marking that a week takes seven mornings"
+  },
+  "hop": {
+   "claim": "produce",
+   "does": "counts days ahead on a calendar, also into the next row"
+  },
+  "row": {
+   "claim": "transfer",
+   "does": "finds the date one week and two weeks later"
+  },
+  "now": {
+   "claim": "explain",
+   "does": "puts today, yesterday and tomorrow right after the day has changed"
+  },
+  "month": {
+   "claim": "produce",
+   "does": "fills in a month that begins in the middle of a week"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "the-day-i-left-out",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "said": "Sunday, Monday, Wednesday, Thursday",
+      "miss": "Tuesday",
+      "go": "Friday, Saturday, Sunday"
+     },
+     {
+      "said": "Monday, Tuesday, Thursday, Friday",
+      "miss": "Wednesday",
+      "go": "Saturday, Sunday, Monday"
+     },
+     {
+      "said": "Tuesday, Wednesday, Friday, Saturday",
+      "miss": "Thursday",
+      "go": "Sunday, Monday, Tuesday"
+     },
+     {
+      "said": "Saturday, Sunday, Tuesday, Wednesday",
+      "miss": "Monday",
+      "go": "Thursday, Friday, Saturday"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "sit or walk together | no calendar in view",
+   "ask": "say slowly, like a list: {said} | say: somewhere in the middle I jumped over a day | ask: which one? | then: go on from the last day I said; tell me the next three | answer: {miss} was left out; then {go}",
+   "watch": [
+    {
+     "see": "names {miss} and goes on",
+     "means": "may know the days as a ring, from any day",
+     "next": "child says a list with a day left out, for you to catch"
+    },
+    {
+     "see": "starts the days again from the first one to find out",
+     "means": "a good way | the days may still be one long song",
+     "next": "give a shorter run-up: only the day before"
+    },
+    {
+     "see": "finds {miss}, stops when asked to go on",
+     "means": "going on without a song is harder",
+     "next": "say the three days before it together, then let child add one"
+    },
+    {
+     "see": "names a day that comes after the last one said",
+     "means": "right, that one was not said either",
+     "next": "say: true; I also jumped over one in the middle; say the list again slowly"
+    },
+    {
+     "see": "cannot tell which one",
+     "means": "may not have the order yet, or lost track of the list",
+     "next": "say it again more slowly; stop right after the gap"
+    }
+   ],
+   "safety": "on a walk: away from traffic"
+  },
+  {
+   "id": "mark-each-morning",
+   "can": "week",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "on the fridge door",
+      "beside the bed",
+      "near the breakfast table"
+     ],
+     "mark": [
+      "a big dot",
+      "a small drawing of something from that day"
+     ]
+    }
+   },
+   "materials": "one sheet of paper | crayon",
+   "setup": "hang the sheet {place}, with tape | at the top adult writes the name of today | no mark today",
+   "ask": "say: today has a name. How many mornings until a day has this name again? | write down the guess | each morning: say the name of the day together, child makes {mark} | stop when the first name comes back, that morning gets a mark too | count the marks | answer: seven",
+   "watch": [
+    {
+     "see": "guess is seven, or says: a week",
+     "means": "may know how long a week is",
+     "next": "ask: and if we went on until the name comes back once more? (fourteen)"
+    },
+    {
+     "see": "guess is five",
+     "means": "may think of the days on which people go to work or school",
+     "next": "at the end, ask which days the guess had left out"
+    },
+    {
+     "see": "guess is six",
+     "means": "may count only the days in between, and there are six of those",
+     "next": "at the end count the marks: the morning when the name comes back is the seventh"
+    },
+    {
+     "see": "any other guess, or none",
+     "means": "the guess is only there to be tested",
+     "next": "count the marks together at the end, compare"
+    },
+    {
+     "see": "there are eight marks",
+     "means": "the first day may have been marked too",
+     "next": "ask: which morning was the first one after we began?"
+    },
+    {
+     "see": "a morning is forgotten",
+     "means": "this happens in every home",
+     "next": "fill it in together: which day comes between?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | put crayon away after | no small magnets, no pins: a small magnet can be swallowed or choked on"
+  },
+  {
+   "id": "how-many-sleeps",
+   "can": "hop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "what": [
+      "a friend comes to play",
+      "a parcel arrives",
+      "we go to the park"
+     ]
+    },
+    "rows": [
+     {
+      "s": "Wednesday",
+      "n": "five",
+      "e": "Monday",
+      "short": "Sunday",
+      "first": "Thursday"
+     },
+     {
+      "s": "Thursday",
+      "n": "four",
+      "e": "Monday",
+      "short": "Sunday",
+      "first": "Friday"
+     },
+     {
+      "s": "Friday",
+      "n": "three",
+      "e": "Monday",
+      "short": "Sunday",
+      "first": "Saturday"
+     },
+     {
+      "s": "Friday",
+      "n": "five",
+      "e": "Wednesday",
+      "short": "Tuesday",
+      "first": "Saturday"
+     },
+     {
+      "s": "Saturday",
+      "n": "four",
+      "e": "Wednesday",
+      "short": "Tuesday",
+      "first": "Sunday"
+     },
+     {
+      "s": "Thursday",
+      "n": "six",
+      "e": "Wednesday",
+      "short": "Tuesday",
+      "first": "Friday"
+     }
+    ]
+   },
+   "materials": "two rows of seven squares on paper, the names of the days written in order in both rows, starting with the same day as calendars at home | a paper arrow",
+   "setup": "arrow on {s} in the top row | read the names of the days aloud together once | it is a pretend week",
+   "ask": "say: let us pretend today is {s}. In {n} days {what}. Which day is that? | child may move the arrow | answer: {e}, because the first hop lands on {first}",
+   "watch": [
+    {
+     "see": "lands on {e}",
+     "means": "may count the hops, not the squares",
+     "next": "now without the paper: which day is two days after that?"
+    },
+    {
+     "see": "counts {s} as one, and says {short}",
+     "means": "may have counted {s} as day one",
+     "next": "ask: how many times do we go to sleep until {first}? | that is one; go on from there with two"
+    },
+    {
+     "see": "stops at the end of the row, or goes back along the same row",
+     "means": "may not see that the week goes on in the next row",
+     "next": "trace the end of the top row to the start of the next one"
+    },
+    {
+     "see": "answers without moving the arrow",
+     "means": "may see it or say it in the head",
+     "next": "ask: how did you find it? then check with the arrow"
+    }
+   ],
+   "safety": "paper arrow: choking risk for a child under 3 or one who mouths things | adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "a-week-later",
+   "can": "row",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": 2,
+      "x": 9,
+      "y": 16,
+      "next": 3
+     },
+     {
+      "d": 3,
+      "x": 10,
+      "y": 17,
+      "next": 4
+     },
+     {
+      "d": 5,
+      "x": 12,
+      "y": 19,
+      "next": 6
+     },
+     {
+      "d": 6,
+      "x": 13,
+      "y": 20,
+      "next": 7
+     },
+     {
+      "d": 8,
+      "x": 15,
+      "y": 22,
+      "next": 9
+     },
+     {
+      "d": 9,
+      "x": 16,
+      "y": 23,
+      "next": 10
+     },
+     {
+      "d": 11,
+      "x": 18,
+      "y": 25,
+      "next": 12
+     },
+     {
+      "d": 12,
+      "x": 19,
+      "y": 26,
+      "next": 13
+     }
+    ]
+   },
+   "materials": "a calendar page for one month, on paper or on a phone, with the weeks in rows",
+   "setup": "child puts a finger on {d} | read together which day of the week that is",
+   "ask": "ask: which date is it exactly one week later? | then: and one more week later? | ask: what do you notice about where they are, and about the day of the week? | answer: {x}, then {y}; straight down, always the same day of the week",
+   "watch": [
+    {
+     "see": "goes straight down, says why",
+     "means": "may know that a row is seven days",
+     "next": "ask: which date was a week before {x}?"
+    },
+    {
+     "see": "counts seven squares on",
+     "means": "right, and slower",
+     "next": "do it again, look where the finger began and where it stops"
+    },
+    {
+     "see": "is one away from {x}",
+     "means": "may have counted the first square, or slipped by one",
+     "next": "count again: the first hop goes to {next}"
+    },
+    {
+     "see": "says {next}",
+     "means": "may hear a day later",
+     "next": "ask: how many days are in a week? hop that many"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-toy-slept-too-long",
+   "can": "now",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "a soft toy",
+      "a sock puppet"
+     ]
+    },
+    "rows": [
+     {
+      "a": "Tuesday",
+      "ay": "Monday",
+      "at": "Wednesday",
+      "b": "Friday",
+      "by": "Thursday",
+      "bt": "Saturday"
+     },
+     {
+      "a": "Friday",
+      "ay": "Thursday",
+      "at": "Saturday",
+      "b": "Sunday",
+      "by": "Saturday",
+      "bt": "Monday"
+     },
+     {
+      "a": "Sunday",
+      "ay": "Saturday",
+      "at": "Monday",
+      "b": "Tuesday",
+      "by": "Monday",
+      "bt": "Wednesday"
+     },
+     {
+      "a": "Wednesday",
+      "ay": "Tuesday",
+      "at": "Thursday",
+      "b": "Sunday",
+      "by": "Saturday",
+      "bt": "Monday"
+     },
+     {
+      "a": "Saturday",
+      "ay": "Friday",
+      "at": "Sunday",
+      "b": "Monday",
+      "by": "Sunday",
+      "bt": "Tuesday"
+     }
+    ]
+   },
+   "materials": "{who} | the names of the seven days on a strip of paper, in order",
+   "setup": "toy fell asleep on {a} and wakes up on {b} | adult plays the toy and tells child which day it really is: {b}",
+   "ask": "toy says: good morning! Today is {a}, yesterday was {ay}, tomorrow will be {at} | ask: what do you tell the toy? | child may use the strip | answer: today is {b}, yesterday was {by}, tomorrow will be {bt}",
+   "watch": [
+    {
+     "see": "puts all three right",
+     "means": "may see that the three words move along together",
+     "next": "toy sleeps one more night: what now?"
+    },
+    {
+     "see": "puts only today right",
+     "means": "three words that move are a lot at once",
+     "next": "put a finger on {b}: which day is just before? which comes next?"
+    },
+    {
+     "see": "mixes up yesterday and tomorrow",
+     "means": "very common | the exact meaning often comes late",
+     "next": "leave the game; tonight say one thing from yesterday and one for tomorrow"
+    },
+    {
+     "see": "needs help to read the names",
+     "means": "that is reading, not days",
+     "next": "read the strip aloud from the start, child stops you"
+    }
+   ],
+   "safety": "paper strip: choking risk for a child under 3 or one who mouths things | adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "fill-in-the-month",
+   "can": "month",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Wednesday",
+      "n": 30,
+      "last": "Thursday",
+      "more": "four weeks and two more days",
+      "odd": "thinks that this month is exactly four weeks",
+      "oddn": "ring four full weeks of seven days, look at what is left",
+      "after": "Friday"
+     },
+     {
+      "s": "Friday",
+      "n": 31,
+      "last": "Sunday",
+      "more": "four weeks and three more days",
+      "odd": "thinks that this month is exactly four weeks",
+      "oddn": "ring four full weeks of seven days, look at what is left",
+      "after": "Monday"
+     },
+     {
+      "s": "Tuesday",
+      "n": 31,
+      "last": "Thursday",
+      "more": "four weeks and three more days",
+      "odd": "thinks that this month is exactly four weeks",
+      "oddn": "ring four full weeks of seven days, look at what is left",
+      "after": "Friday"
+     },
+     {
+      "s": "Thursday",
+      "n": 30,
+      "last": "Friday",
+      "more": "four weeks and two more days",
+      "odd": "thinks that this month is exactly four weeks",
+      "oddn": "ring four full weeks of seven days, look at what is left",
+      "after": "Saturday"
+     },
+     {
+      "s": "Monday",
+      "n": 28,
+      "last": "Sunday",
+      "more": "exactly four weeks, no days left over",
+      "odd": "thinks that every month ends like this",
+      "oddn": "look at two more months on a real calendar",
+      "after": "Monday"
+     }
+    ]
+   },
+   "materials": "paper with six rows of seven empty squares, the names of the days along the top | pencil",
+   "setup": "no numbers yet | child and adult take turns to write, so that it does not get long",
+   "ask": "say: this month begins on a {s} and has {n} days. Where does the 1 go? | fill in the days in order | then: on which day of the week is the last one? is this month four weeks long, or more? | answer: 1 goes under {s}; day {n} is a {last}; {more}",
+   "watch": [
+    {
+     "see": "puts the 1 under {s}, goes on in the next row at the end of a row",
+     "means": "may see how a month sits on the week",
+     "next": "ask: on which day does the next month begin? ({after})"
+    },
+    {
+     "see": "puts the 1 in the very first square, though that is not under {s}",
+     "means": "may think every month begins at the left",
+     "next": "look at three months on a real calendar: where is the 1?"
+    },
+    {
+     "see": "starts a new row before the end of the row",
+     "means": "may count seven from the 1",
+     "next": "say the names along the top while writing"
+    },
+    {
+     "see": "{odd}",
+     "means": "only February can be exactly four weeks long, and not every year",
+     "next": "{oddn}"
+    },
+    {
+     "see": "says five weeks, or six",
+     "means": "may count the rows | right for the rows, but some of them are not full",
+     "next": "begin at the 1 and ring seven days at a time: how many full rings?"
+    },
+    {
+     "see": "writes a number the wrong way round",
+     "means": "common while learning to write | the calendar can still be right",
+     "next": "leave it, ask what the number says"
+    }
+   ],
+   "safety": "pencil: used sitting down"
+  }
+ ],
+ "left_out": {
+  "the order of things in one day": "time-sequencing-daily-events",
+  "the names and order of the months, writing full dates": "later topics",
+  "exact yesterday and tomorrow as a test": "often comes after age 7 in studies; one card uses it, with the week in view",
+  "any screen task": "no game for this yet"
+ }
+}

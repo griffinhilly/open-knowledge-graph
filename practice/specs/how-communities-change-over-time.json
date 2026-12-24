@@ -1,0 +1,614 @@
+{
+ "topic": "how-communities-change-over-time",
+ "understand": {
+  "cause": "communities change through nature, through new machines and through decisions of people; often several work together",
+  "whom": "the same change helps some and harms others; ask who decided and who was asked",
+  "say": "people can speak up: meetings, letters, votes, art, court; they do not always win, and it still counts",
+  "move": "people come and go: by choice, for work, for safety, or because they are forced; soldiers and settlers forced Native nations off much land; these nations live today",
+  "bend": "places grow, shrink and grow again",
+  "rondo": "in St. Paul, Minnesota, a highway cut the Black neighborhood of Rondo in half between 1956 and 1968; people resisted and got the highway built below street level, not raised; since 1983 a festival keeps the memory"
+ },
+ "can": {
+  "cause": {
+   "claim": "recognize",
+   "does": "tells what set off a change"
+  },
+  "graph": {
+   "claim": "recognize",
+   "does": "reads how many people lived in a town over time"
+  },
+  "think": {
+   "claim": "recognize",
+   "does": "says for whom a change is good and who had a say"
+  },
+  "hear": {
+   "claim": "explain",
+   "does": "speaks for somebody at a meeting about a plan"
+  },
+  "next": {
+   "claim": "produce",
+   "does": "draws a place then, now and next"
+  }
+ },
+ "errors": {
+  "nature-did-it": {
+   "looks": "puts down to nature what people decided",
+   "suggests": "no one is named",
+   "next": "ask: who could have said no?"
+  },
+  "people-did-it": {
+   "looks": "puts down to people what nature did",
+   "suggests": "people are in the story too",
+   "next": "ask: would it have happened without them?"
+  },
+  "invention-or-vote": {
+   "looks": "mixes up a new machine and a decision",
+   "suggests": "both are made by people",
+   "next": "ask: was there a meeting or a vote? or did people start to use something new?"
+  },
+  "good-for-all": {
+   "looks": "sees only those who gain",
+   "suggests": "the plan names only them",
+   "next": "ask: who had to move or pay?"
+  },
+  "bad-for-all": {
+   "looks": "sees only the loss",
+   "suggests": "losing something hurts",
+   "next": "ask: who has it better now?"
+  },
+  "no-say": {
+   "looks": "thinks that nobody can do anything",
+   "suggests": "plans look finished",
+   "next": "ask: whom could one write to? who else thinks so?"
+  },
+  "counts-the-lines": {
+   "looks": "gives the number of lines, not of people",
+   "suggests": "may not have looked at the scale",
+   "next": "ask: how much is one line worth here?"
+  },
+  "adds-instead": {
+   "looks": "adds the two bars",
+   "suggests": "may have missed: how many more",
+   "next": "count up from the smaller bar"
+  },
+  "reads-one-bar": {
+   "looks": "gives the height of one bar",
+   "suggests": "may have stopped halfway",
+   "next": "ask: which two years do we compare?"
+  },
+  "one-line-off": {
+   "looks": "is a line too high or too low",
+   "suggests": "may have slipped a line",
+   "next": "follow the line across with a ruler"
+  },
+  "reads-the-wrong-bar": {
+   "looks": "gives the number of another year",
+   "suggests": "may have lost the column",
+   "next": "put a finger on the year first"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the little story does not say",
+   "suggests": "may have read fast, or may be guessing",
+   "next": "read the story again together and put a finger on the words that show it"
+  },
+  "thinks-they-chose-it": {
+   "looks": "takes a forced move for a free one",
+   "suggests": "signs often leave out who forced people",
+   "next": "ask: who wanted them to go? who had the soldiers?"
+  },
+  "thinks-they-are-gone": {
+   "looks": "thinks that Native people are gone",
+   "suggests": "many signs speak of them only in the past",
+   "next": "say: there are several Potawatomi nations today; look at the page of one together"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-set-it-off",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "off",
+    "groups": {
+     "n": "nature",
+     "m": "a new machine or invention",
+     "p": "a decision by people of the town"
+    },
+    "items": [
+     {
+      "t": "A flood washes the old bridge away.",
+      "g": "n",
+      "e": {
+       "m": "people-did-it",
+       "p": "people-did-it"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The river finds a new bed two miles west, and the harbor dries up.",
+      "g": "n",
+      "e": {
+       "m": "people-did-it",
+       "p": "people-did-it"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "After ten dry years the wells are empty, and farmers move away.",
+      "g": "n",
+      "e": {
+       "m": "people-did-it",
+       "p": "people-did-it"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "An earthquake cracks the church tower.",
+      "g": "n",
+      "e": {
+       "m": "people-did-it",
+       "p": "people-did-it"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A hurricane tears the roofs off a whole street.",
+      "g": "n",
+      "e": {
+       "m": "people-did-it",
+       "p": "people-did-it"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The sea takes a few feet of the beach each winter.",
+      "g": "n",
+      "e": {
+       "m": "people-did-it",
+       "p": "people-did-it"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Lightning sets fire to the forest beside the town.",
+      "g": "n",
+      "e": {
+       "m": "people-did-it",
+       "p": "people-did-it"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Electric lamps come, and the lamplighter is not needed.",
+      "g": "m",
+      "e": {
+       "n": "invention-or-vote",
+       "p": "invention-or-vote"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Everybody gets a phone, and the phone booths vanish.",
+      "g": "m",
+      "e": {
+       "n": "invention-or-vote",
+       "p": "invention-or-vote"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Tractors do the work of forty people, and many leave the farms.",
+      "g": "m",
+      "e": {
+       "n": "invention-or-vote",
+       "p": "invention-or-vote"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Refrigerators spread, and the ice house closes.",
+      "g": "m",
+      "e": {
+       "n": "invention-or-vote",
+       "p": "invention-or-vote"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Movies can be watched at home, and the theater gets empty.",
+      "g": "m",
+      "e": {
+       "n": "invention-or-vote",
+       "p": "invention-or-vote"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Cars get cheap, and people move farther from work.",
+      "g": "m",
+      "e": {
+       "n": "invention-or-vote",
+       "p": "invention-or-vote"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Washing machines get cheap, and the laundry on the corner closes.",
+      "g": "m",
+      "e": {
+       "n": "invention-or-vote",
+       "p": "invention-or-vote"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "At a meeting most hands go up for a new library.",
+      "g": "p",
+      "e": {
+       "n": "invention-or-vote",
+       "m": "invention-or-vote"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The mayor and the council give the park a new name.",
+      "g": "p",
+      "e": {
+       "n": "invention-or-vote",
+       "m": "invention-or-vote"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Neighbors collect 900 names, and the street gets a crosswalk.",
+      "g": "p",
+      "e": {
+       "n": "invention-or-vote",
+       "m": "invention-or-vote"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The town votes to keep cars off Main Street.",
+      "g": "p",
+      "e": {
+       "n": "invention-or-vote",
+       "m": "invention-or-vote"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The council says yes to forty new homes for families.",
+      "g": "p",
+      "e": {
+       "n": "invention-or-vote",
+       "m": "invention-or-vote"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Families plan a garden together on an empty lot.",
+      "g": "p",
+      "e": {
+       "n": "invention-or-vote",
+       "m": "invention-or-vote"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Voters choose to pay a little more tax for a new school.",
+      "g": "p",
+      "e": {
+       "n": "invention-or-vote",
+       "m": "invention-or-vote"
+      },
+      "w": "r21"
+     }
+    ]
+   }
+  },
+  {
+   "id": "people-in-the-town",
+   "can": "graph",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "barGraph",
+   "params": {
+    "labels": [
+     "1900",
+     "1940",
+     "1980",
+     "2020"
+    ],
+    "keep": true,
+    "scale": [
+     100,
+     200
+    ],
+    "tall": [
+     2,
+     8
+    ],
+    "asks": [
+     "read",
+     "more"
+    ],
+    "line": "town"
+   }
+  },
+  {
+   "id": "for-whom-is-it-good",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "say",
+    "items": [
+     {
+      "id": "rondo",
+      "show": "Rondo was a Black neighborhood in St. Paul with shops, churches and clubs. A highway was planned through the middle. People protested and got it built lower, not raised on posts. It still cut Rondo in two, and many had to leave.",
+      "a": "Drivers gained, and Rondo paid for it.",
+      "no": {
+       "It was good for the town, for roads are useful.": "good-for-all",
+       "The road simply came by itself.": "nature-did-it"
+      }
+     },
+     {
+      "id": "fest",
+      "show": "Since 1983 people from Rondo have met every summer for a festival, and there is a library with the old name.",
+      "a": "A community can outlast its streets.",
+      "no": {
+       "The highway was never built after all.": "not-in-the-story",
+       "The people of Rondo have forgotten it.": "not-in-the-story"
+      }
+     },
+     {
+      "id": "rent",
+      "show": "Artists make an old street pretty. Cafés open. Now the rent goes up, and Mrs. Lopez cannot pay it any more.",
+      "a": "people who have rented there for years",
+      "no": {
+       "nobody, for the street looks better": "good-for-all",
+       "everybody, for cafés are bad": "bad-for-all"
+      }
+     },
+     {
+      "id": "mine",
+      "show": "The mine closed, and most people left. Twenty years later people came back for the quiet, the old houses and the hills.",
+      "a": "A place can shrink and grow again.",
+      "no": {
+       "Once people leave, a town is dead.": "bad-for-all",
+       "The mine opened again.": "not-in-the-story"
+      }
+     },
+     {
+      "id": "ramp",
+      "show": "Kofi uses a wheelchair and could not get into the town hall. He wrote a letter. Three classes signed it. Now there is a ramp.",
+      "a": "One voice can start a change.",
+      "no": {
+       "Ramps grow where they are needed.": "nature-did-it",
+       "Only the mayor can change things.": "no-say"
+      }
+     },
+     {
+      "id": "new",
+      "show": "Families from Somalia move to a small town. There is a new bakery and a new soccer team. The school needs more teachers.",
+      "a": "It brings new things and new work.",
+      "no": {
+       "Only the newcomers must get used to things.": "good-for-all",
+       "It leaves the town just as it was before.": "not-in-the-story"
+      }
+     },
+     {
+      "id": "native",
+      "show": "A sign says: “Until 1838 Potawatomi people lived here.” Soldiers had forced them to go. Today some of them live in the city next door.",
+      "a": "They were driven out and are still here.",
+      "no": {
+       "They moved to find better land.": "thinks-they-chose-it",
+       "Their story ended in 1838.": "thinks-they-are-gone"
+      }
+     },
+     {
+      "id": "bay",
+      "show": "The council wants a parking lot where the ball field is. Drivers are for it. Children play there each day, and nobody has asked them.",
+      "a": "the voice of the children",
+      "no": {
+       "a larger parking lot": "good-for-all",
+       "nothing, for the council decides": "no-say"
+      }
+     },
+     {
+      "id": "lose",
+      "show": "Thirty people spoke against closing the pool. It closed. Two years later the town opened it again, and the thirty names were read out.",
+      "a": "Speaking up can work late.",
+      "no": {
+       "Speaking up is a waste of time.": "no-say",
+       "The pool opened by itself.": "not-in-the-story"
+      }
+     },
+     {
+      "id": "mix",
+      "show": "A new factory brings 200 jobs. Its trucks are loud, and the creek smells.",
+      "a": "how to keep the jobs and stop the harm",
+      "no": {
+       "only how to get more jobs": "good-for-all",
+       "only how to close the factory": "bad-for-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "speak-at-the-meeting",
+   "can": "hear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "plan": "a wide road to the hospital, right through a small wood",
+      "people": "a nurse on night duty, a boy with a hut in the wood, a bus driver, a woman whose house stands at the edge, somebody who counts owls"
+     },
+     {
+      "plan": "forty homes on the empty lot where people grow vegetables",
+      "people": "a family in one room, a gardener, the builder, the teacher of a class that will get bigger, a neighbor who likes it quiet"
+     },
+     {
+      "plan": "one market day a week on Main Street without cars",
+      "people": "a farmer, a shop owner, a man who can only come by car, a child with a scooter, the street sweeper"
+     }
+    ]
+   },
+   "materials": "paper slips, pencil",
+   "setup": "the town has a plan: {plan} | write these people on slips: {people}",
+   "ask": "each of you draws a slip and speaks one minute for this person: what is good for me, what is bad, what do I ask for? | then draw again, until all have spoken | now you two are the council: find a plan with one change in it that helps those who lose most | ask: who was not in the room? how could they be heard? | in a real town: where could one say this?",
+   "watch": [
+    {
+     "see": "speaks for somebody whose view child does not share",
+     "means": "can step into another’s shoes",
+     "next": "ask: what would this person say to you?"
+    },
+    {
+     "see": "votes with the majority at once",
+     "means": "quick and usual",
+     "next": "ask: what do we owe those who lose?"
+    },
+    {
+     "see": "says they should all just be nice",
+     "means": "means well",
+     "next": "ask: what would you do with the bulldozer on Monday?"
+    },
+    {
+     "see": "finds a third way",
+     "means": "that is what meetings are for",
+     "next": "write it down in two sentences"
+    }
+   ],
+   "safety": "made-up town, made-up people"
+  },
+  {
+   "id": "then-now-next",
+   "can": "next",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "the street in front of the door",
+      "a playground or a park",
+      "an empty lot or an empty shop",
+      "a bus stop"
+     ]
+    }
+   },
+   "materials": "three sheets of paper, pencils",
+   "setup": "choose a place you can both see: {place}",
+   "ask": "sheet 1, now: child draws it as it is | sheet 2, then: what may have been here 100 years ago, and 1,000 years ago? ask or look up one thing | sheet 3, next: how could it be in 20 years, if you had a say? | on sheet 3 mark: what stays, what is new, what is gone | ask: who will be glad? whom should we ask first? | what is the smallest first step?",
+   "watch": [
+    {
+     "see": "keeps something on sheet 3",
+     "means": "sees that not all has to be new",
+     "next": "ask: why this?"
+    },
+    {
+     "see": "draws flying cars",
+     "means": "fun",
+     "next": "ask: and where do people sit and talk?"
+    },
+    {
+     "see": "thinks of somebody who may lose something",
+     "means": "weighs it up",
+     "next": "ask: what would make it fair?"
+    },
+    {
+     "see": "says nobody asks children",
+     "means": "often true",
+     "next": "say: some towns do; let us find out who decides about this place"
+    }
+   ],
+   "safety": "outside: child stands beside you, away from the road"
+  }
+ ],
+ "left_out": {
+  "why the child’s own family moved": "private, and it can hurt",
+  "clues in old streets": "community-history has them",
+  "whether a real plan in your town is good": "families judge for themselves"
+ },
+ "sources": [
+  "https://www.mnhs.org/mnopedia/search/index/place/rondo-neighborhood-st-paul",
+  "https://www.historians.org/perspectives-article/preparing-history-teachers-to-develop-young-peoples-historical-thinking-may-2012/",
+  "https://en.wikipedia.org/wiki/Potawatomi_Trail_of_Death",
+  "https://en.wikipedia.org/wiki/Potawatomi",
+  "https://www.potawatomi.org/?p=39505",
+  "https://www.potawatomi.org/blog/2024/01/31/tribal-members-visit-sacred-ground/"
+ ],
+ "lines": {
+  "off": "what set this change off?",
+  "off.r1": "water did it; whether to build a new one is for people to decide",
+  "off.r2": "rivers move by themselves over the years",
+  "off.r3": "the missing rain came first",
+  "off.r4": "the ground moved",
+  "off.r5": "the wind did it",
+  "off.r6": "waves carry the sand off",
+  "off.r7": "lightning began it",
+  "off.r8": "the lamp switched itself on",
+  "off.r9": "nobody voted on it; people simply stopped using them",
+  "off.r10": "the tractor took over the work",
+  "off.r11": "homes could make their own cold",
+  "off.r12": "a new way to watch came",
+  "off.r13": "the car made the long way short",
+  "off.r14": "homes could now wash by machine",
+  "off.r15": "people voted for it",
+  "off.r16": "elected people decided",
+  "off.r17": "people asked, and the town said yes",
+  "off.r18": "it was put to a vote",
+  "off.r19": "the council decided it",
+  "off.r20": "they agreed on it",
+  "off.r21": "they decided at the ballot box",
+  "town.read": "a made-up town: how many people lived there in {a}?",
+  "town.more": "a made-up town: how many people lived there in each year. how many more in {a} than in {b}?",
+  "say.rondo": "what is a fair way to put it?",
+  "say.rondo.why": "city officials chose this route; in many cities such highways were sent through Black neighborhoods, whose people had little say",
+  "say.fest": "what does this show?",
+  "say.fest.why": "people keep it alive by meeting and telling",
+  "say.rent": "who has a problem?",
+  "say.rent.why": "the same change is nice for visitors and hard for some who live there",
+  "say.mine": "what does this show?",
+  "say.mine.why": "it is one of many ways a town can go",
+  "say.ramp": "what does this show?",
+  "say.ramp.why": "he asked, others joined in, and the town acted",
+  "say.new": "what is a fair way to put it?",
+  "say.new.why": "newcomers bring something and need something, as newcomers always have",
+  "say.native": "what should the sign add?",
+  "say.native.why": "in 1838 armed men made more than 850 Potawatomi people walk from Indiana to Kansas, and more than 40 died; there are several Potawatomi nations today",
+  "say.bay": "what is missing?",
+  "say.bay.why": "they are the ones who lose the field; they can come to the meeting or write",
+  "say.lose": "what does this show?",
+  "say.lose.why": "nobody knew it at the time; without them it may have been forgotten",
+  "say.mix": "what should people ask?",
+  "say.mix.why": "it is often not one or the other"
+ }
+}

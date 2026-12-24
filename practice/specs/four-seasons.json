@@ -1,0 +1,402 @@
+{
+ "topic": "four-seasons",
+ "understand": {
+  "pattern": "a season is a part of the year with its own usual weather and signs | seasons come round again in the same order",
+  "names": "in many places four: winter, spring, summer, fall (autumn) | in many warm places a rainy season and a dry season",
+  "place": "signs depend on where you live | snow, bare trees and hot summers do not happen everywhere",
+  "slow": "seasons blend into each other | one warm day does not change the season",
+  "other": "when it is summer north of the equator it is winter south of it"
+ },
+ "can": {
+  "signs": {
+   "claim": "produce",
+   "does": "finds signs outdoors of the time of year it is here"
+  },
+  "before": {
+   "claim": "explain",
+   "does": "tells what is different at another time of the year"
+  },
+  "same": {
+   "claim": "transfer",
+   "does": "guesses how one spot will look later in the year, then checks"
+  },
+  "next": {
+   "claim": "recognize",
+   "does": "says which season comes next in the ring"
+  },
+  "odd": {
+   "claim": "explain",
+   "does": "tells a toy why one odd day does not change the season"
+  },
+  "far": {
+   "claim": "transfer",
+   "does": "plays that it is another season somewhere else"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "signs-out-there",
+   "can": "signs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "look": [
+      "the trees and plants",
+      "the clothes people have on",
+      "how light or dark it is right now",
+      "the ground"
+     ],
+     "place": [
+      "on the doorstep",
+      "on a walk",
+      "at a window"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "{place} | first look yourself for one thing that belongs to this time of year where you live | use the season names people use there; rainy season and dry season are as good as winter and summer | for light or dark, go at breakfast or supper time | child who sees little: go outdoors and start with the air on the face, smells, sounds and what is underfoot",
+   "ask": "say: it is (season name) now | ask: what can you find that shows it? start with {look} | take turns",
+   "watch": [
+    {
+     "see": "finds something that fits this time of year here",
+     "means": "may link the season with its signs",
+     "next": "ask: was it like this at your last birthday?"
+    },
+    {
+     "see": "tells today's weather only",
+     "means": "weather is part of it",
+     "next": "ask: is it often like this now, or only today?"
+    },
+    {
+     "see": "names a sign from books, such as snow, that is not here",
+     "means": "knows the picture-book season",
+     "next": "say: in some places, yes; what do we have here?"
+    },
+    {
+     "see": "finds nothing",
+     "means": "some signs are small, or change little where you live",
+     "next": "show one you found, then swap turns"
+    }
+   ],
+   "safety": "streets: hold hands | window: closed or guarded, no climbing | never look at the sun, even with sunglasses | thunder: stay indoors, away from windows and doors, until 30 minutes after the last thunder"
+  },
+  {
+   "id": "other-time-of-year",
+   "can": "before",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "help": [
+      "a photo from that time",
+      "something you wear or use only then",
+      "a true story about you both"
+     ]
+    },
+    "rows": [
+     {
+      "when": "the hottest time of the year",
+      "think": "what you wear, drink, or do to cool down"
+     },
+     {
+      "when": "the coldest time of the year",
+      "think": "what you put on, or do to get warm"
+     },
+     {
+      "when": "the rainiest time of the year",
+      "think": "where the water goes, what you do indoors"
+     }
+    ]
+   },
+   "materials": "{help}",
+   "setup": "sit together | begin with {help} | choose a time of year that is different from now, and that happens where you live or have lived",
+   "ask": "say: think of {when} | ask: what do we do then that we do not do now? what does it look like outside? | ideas for you: {think} | many answers are right",
+   "watch": [
+    {
+     "see": "tells something that fits that time",
+     "means": "may remember the year as having different parts",
+     "next": "ask: will that time come again?"
+    },
+    {
+     "see": "tells about a birthday, a trip or a party",
+     "means": "people remember seasons by what happened",
+     "next": "ask: was it hot or cold, wet or dry, that day?"
+    },
+    {
+     "see": "tells about now",
+     "means": "last year is far away for a young child",
+     "next": "hold up {help} again, tell one thing you remember"
+    },
+    {
+     "see": "says nothing",
+     "means": "may have no memory of it yet",
+     "next": "tell it as a story; ask again when that time comes"
+    }
+   ],
+   "safety": "photos of people or homes that are missed can bring sadness: stop or choose another"
+  },
+  {
+   "id": "one-spot-all-year",
+   "can": "same",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "spot": [
+      "a tree you often pass",
+      "a patch of ground with plants",
+      "the view from one window"
+     ],
+     "keep": [
+      "a photo",
+      "a drawing with the date"
+     ]
+    }
+   },
+   "materials": "what you need for {keep}",
+   "setup": "choose {spot} | keep {keep} | come back when the season has changed, about three months later with four seasons; with a rainy and a dry season, when the other one is well under way | mark the day on a calendar",
+   "ask": "today ask: what do you think it will look like then? why? | when you come back ask: what is different? what is the same? | some trees keep their leaves all year, and in some places little changes; the same is a true answer too",
+   "watch": [
+    {
+     "see": "guesses a change that belongs to the season",
+     "means": "may expect the year to change things",
+     "next": "ask: and after that, what will it do next?"
+    },
+    {
+     "see": "guesses it will be bigger",
+     "means": "plants do grow, so that is good thinking",
+     "next": "ask: will the leaves be the same?"
+    },
+    {
+     "see": "says it will stay the same",
+     "means": "may be right for this spot",
+     "next": "keep the record and see"
+    },
+    {
+     "see": "has forgotten the first look",
+     "means": "that is a very long time",
+     "next": "look at {keep} first, then at the spot"
+    }
+   ],
+   "safety": "streets: hold hands | window: closed or guarded, no climbing | wash hands after soil and plants; no tasting"
+  },
+  {
+   "id": "season-ring",
+   "can": "next",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "toy": [
+      "a toy bear",
+      "a toy car",
+      "two walking fingers"
+     ]
+    },
+    "rows": [
+     {
+      "now": "winter",
+      "next": "spring",
+      "after": "summer"
+     },
+     {
+      "now": "spring",
+      "next": "summer",
+      "after": "fall"
+     },
+     {
+      "now": "summer",
+      "next": "fall",
+      "after": "winter"
+     },
+     {
+      "now": "fall",
+      "next": "winter",
+      "after": "spring"
+     }
+    ]
+   },
+   "materials": "four sheets of paper | crayons | {toy} | if your place has a rainy and a dry season, use two sheets and those names; start from the season you are in now, and the other one is always the answer, so naming it shows little; ask what it is like outside then",
+   "setup": "together draw one sign of each season as it is where you live | lay the sheets in a ring: winter, spring, summer, fall | put a paper arrow in the middle for the way round | move {toy} once round, saying the names | then turn over every sheet but {now}, and put {toy} there",
+   "ask": "ask: it is {now}. what comes next? turn it over and see | then: and after that? | answer: {next}, then {after} | go on past the start: it never ends",
+   "watch": [
+    {
+     "see": "says {next}",
+     "means": "may know this step of the ring | one right answer can be luck",
+     "next": "start from another season"
+    },
+    {
+     "see": "says the names from the beginning to get there",
+     "means": "a good way to find it",
+     "next": "let child do it, then ask: and before {now}?"
+    },
+    {
+     "see": "names a season, but not the next one",
+     "means": "the names may be known and the order still new, or child went round the other way",
+     "next": "leave the sheets face up and move {toy} round together along the arrow"
+    },
+    {
+     "see": "says a holiday or a month",
+     "means": "holidays mark the year for children",
+     "next": "ask: what is it like outside then? find its sheet"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "bear-is-fooled",
+   "can": "odd",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "a toy bear",
+      "a sock puppet"
+     ]
+    },
+    "rows": [
+     {
+      "season": "winter",
+      "day": "one warm, sunny day",
+      "shout": "Summer is here",
+      "truth": "still winter; most days around it are cold, and spring comes before summer"
+     },
+     {
+      "season": "summer",
+      "day": "one cool, rainy day",
+      "shout": "Summer is over",
+      "truth": "still summer; more warm days will come"
+     },
+     {
+      "season": "spring",
+      "day": "one icy morning",
+      "shout": "Winter is back for good",
+      "truth": "still spring; cold days get fewer bit by bit"
+     },
+     {
+      "season": "the dry season",
+      "day": "one short shower",
+      "shout": "The rainy season has begun",
+      "truth": "may still be the dry season; one shower is not a season"
+     }
+    ]
+   },
+   "materials": "{who}",
+   "setup": "use a season your child knows | the story: it is {season}, and there is {day}",
+   "ask": "speak for {who}: {shout}! | ask: what would you tell {who}? how could we find out? | answer: {truth}; wait and look at more days",
+   "watch": [
+    {
+     "see": "says it is only one day, or wait",
+     "means": "may see a season as many days",
+     "next": "{who} asks: how many days should I wait?"
+    },
+    {
+     "see": "agrees with {who}",
+     "means": "one day feels like everything",
+     "next": "say: look again tomorrow, and the day after; which kind of day comes most?"
+    },
+    {
+     "see": "says no, with no reason",
+     "means": "the knowing may come before the words",
+     "next": "ask: what else would you see if it were true?"
+    },
+    {
+     "see": "laughs and joins the shouting",
+     "means": "it is a good joke",
+     "next": "let {who} be wrong again tomorrow about something else"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "call-far-away",
+   "can": "far",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "phone": [
+      "a block",
+      "a shoe",
+      "your hand"
+     ]
+    },
+    "rows": [
+     {
+      "here": "summer",
+      "there": "winter",
+      "why": "the two toys live on opposite halves of the world"
+     },
+     {
+      "here": "spring",
+      "there": "fall",
+      "why": "the two toys live on opposite halves of the world"
+     },
+     {
+      "here": "winter, with cold days",
+      "there": "the dry season, with hot days",
+      "why": "one toy lives where it is warm all year"
+     }
+    ],
+    "swap": [
+     "here",
+     "there"
+    ]
+   },
+   "materials": "two toys | {phone} as a phone",
+   "setup": "one toy sits with child, one with you, far apart | tell child: it is one and the same day for both | your toy's place: {here} | child's toy's place: {there}",
+   "ask": "play the call: hello, what is it like outside? what have you got on? what will you do today? | then ask: how can it be different on the same day? | adult note: {why} | no need to explain more",
+   "watch": [
+    {
+     "see": "gives an answer that fits their toy's season",
+     "means": "may accept that places differ on the same day",
+     "next": "swap places and call again"
+    },
+    {
+     "see": "gives the same weather as your toy",
+     "means": "it is natural to think it is like here everywhere",
+     "next": "say: look out of your window over there; it is {there}"
+    },
+    {
+     "see": "talks about other things on the phone",
+     "means": "is enjoying the call",
+     "next": "ask once: do you need a coat over there?"
+    },
+    {
+     "see": "asks why",
+     "means": "a big question",
+     "next": "say: Earth is big and leans, so its two halves get summer at different times; near the middle most places stay warm"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "why there are seasons": "tilt and light are beyond a fair score at this age | what causes seasons is its own topic",
+  "match the snowy or leafy picture to a season": "fails children who live where that does not happen",
+  "dress for the weather": "covered by what is weather",
+  "holidays as the sign of a season": "they differ between families and between halves of the world",
+  "order pictures of the seasons on screen": "no season pictures yet, and signs differ from place to place"
+ }
+}

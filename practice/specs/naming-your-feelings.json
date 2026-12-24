@@ -1,0 +1,355 @@
+{
+ "topic": "naming-your-feelings",
+ "understand": {
+  "what": "naming a feeling = finding a word, sign, picture or sound for it",
+  "any": "any word will do: bad, yucky, mixed-up | the person who feels it decides on the word",
+  "more": "closer words help others understand: disappointed, left out, bored, worried, proud, shy, embarrassed",
+  "two": "two feelings can come together",
+  "need": "a word lets others know and helps with asking | it does not have to make the feeling go away",
+  "choice": "nobody has to say what they feel"
+ },
+ "can": {
+  "closer": {
+   "claim": "produce",
+   "does": "finds a closer word than good or bad for a story"
+  },
+  "two": {
+   "claim": "explain",
+   "does": "says a character can have two feelings at once and why"
+  },
+  "need": {
+   "claim": "produce",
+   "does": "joins a feeling word to what a character wants"
+  },
+  "noword": {
+   "claim": "produce",
+   "does": "shows a feeling with a sound, color or move when there is no word"
+  },
+  "check": {
+   "claim": "produce",
+   "does": "says yes, no or something else to an adult's guess about own feeling"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "more-than-bad",
+   "can": "closer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "The trip to the park is called off because of rain",
+      "words": "disappointed, sad, cross"
+     },
+     {
+      "event": "The others play, and nobody asks Mo",
+      "words": "left out, lonely, sad"
+     },
+     {
+      "event": "Mo has to wait and wait, and there is nothing to do",
+      "words": "bored, tired, impatient"
+     },
+     {
+      "event": "Mo spills juice, and everybody looks",
+      "words": "embarrassed, shy, upset"
+     },
+     {
+      "event": "Mo puts on both shoes without help",
+      "words": "proud, happy, surprised"
+     }
+    ]
+   },
+   "materials": "a toy as Mo, or a picture book page",
+   "setup": "tell or act: {event} | Mo says: I feel ... I do not know the word",
+   "ask": "ask: which word could Mo use? | wait | if none comes, offer two words and let child choose or find another | could be: {words}",
+   "watch": [
+    {
+     "see": "uses a closer word",
+     "means": "has it ready",
+     "next": "use the same word about yourself this week"
+    },
+    {
+     "see": "says only good or bad",
+     "means": "a fair word",
+     "next": "say: yes; then offer one of these: {words}"
+    },
+    {
+     "see": "picks the last word you said",
+     "means": "may be echoing",
+     "next": "another day, say the words in another order"
+    },
+    {
+     "see": "says a word you did not expect",
+     "means": "may have a reason",
+     "next": "ask: what makes Mo feel that?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "both-at-once",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "Lulu is going to sleep at Grandpa's for the first time",
+      "pair": "excited, and a bit worried"
+     },
+     {
+      "event": "Lulu's friend gets the very toy that Lulu wanted",
+      "pair": "glad for the friend, and jealous"
+     },
+     {
+      "event": "Lulu finishes the best book ever",
+      "pair": "happy, and sad that it is over"
+     },
+     {
+      "event": "Lulu gives a baby jacket away to a new baby",
+      "pair": "proud, and a little sad"
+     }
+    ]
+   },
+   "materials": "a toy as Lulu | two cups or two cushions",
+   "setup": "say: {event} | each cup is one feeling Lulu might have",
+   "ask": "ask: what goes in the first cup? is there another feeling for the second? | could be: {pair} | one cup may stay empty",
+   "watch": [
+    {
+     "see": "gives two feelings, or one for each cup",
+     "means": "may see that feelings can mix",
+     "next": "ask: which one is bigger just now?"
+    },
+    {
+     "see": "gives one",
+     "means": "one is fine",
+     "next": "say: Lulu whispers that there is a little one too"
+    },
+    {
+     "see": "says Lulu has to choose",
+     "means": "may think one feeling pushes out the other",
+     "next": "hold both cups up: Lulu has both"
+    },
+    {
+     "see": "fills the cups with toys",
+     "means": "the cups are nice",
+     "next": "let it be; tell the story again without cups"
+    }
+   ],
+   "safety": "plastic cups"
+  },
+  {
+   "id": "i-feel-and-i-want",
+   "can": "need",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "Pip is tired of the noise",
+      "feel": "I feel grumpy",
+      "want": "I want some quiet"
+     },
+     {
+      "event": "Pip cannot find Pip's blanket",
+      "feel": "I feel worried",
+      "want": "please look with me"
+     },
+     {
+      "event": "Pip sees that you are home again",
+      "feel": "I feel so happy",
+      "want": "I want a cuddle or a dance"
+     },
+     {
+      "event": "Pip's puzzle will not fit",
+      "feel": "I feel cross",
+      "want": "I want help, or a break"
+     }
+    ]
+   },
+   "materials": "a sock on your hand as Pip",
+   "setup": "act out: {event} | Pip only makes a noise: mmmgh",
+   "ask": "say: I hear you, Pip, and I do not know what you mean | ask child: what could Pip say? | one way: {feel}; {want} | then do what Pip asks",
+   "watch": [
+    {
+     "see": "gives Pip a feeling and a wish",
+     "means": "joins the two",
+     "next": "ask: what if the answer is not now?"
+    },
+    {
+     "see": "gives only a wish",
+     "means": "that already helps",
+     "next": "say the wish back, then the feeling as a guess: {feel}"
+    },
+    {
+     "see": "gives only a feeling",
+     "means": "half of it",
+     "next": "Pip says: yes! and I want ... ; child ends it"
+    },
+    {
+     "see": "goes on making the noise",
+     "means": "noises tell something too",
+     "next": "make it together, then you say one sentence for Pip"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "no-word-needed",
+   "can": "noword",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "way": [
+      "a sound",
+      "a color or a scribble",
+      "a way of walking",
+      "some weather, such as sun, fog or a storm"
+     ],
+     "time": [
+      "after a nap or in the morning",
+      "after coming home",
+      "before supper"
+     ]
+    }
+   },
+   "materials": "paper and crayons, if the way is a color",
+   "setup": "a calm moment {time} | adult goes first",
+   "ask": "say: if today were {way}, mine would be like this | show yours | then: do you want to do one? | do not guess what it means",
+   "watch": [
+    {
+     "see": "shows one",
+     "means": "found a way to tell",
+     "next": "copy it with care; say: like this?"
+    },
+    {
+     "see": "shows one and gives a word",
+     "means": "has both",
+     "next": "say the word back"
+    },
+    {
+     "see": "does something silly",
+     "means": "fine",
+     "next": "do it too"
+    },
+    {
+     "see": "does not want to",
+     "means": "fine | nobody has to tell",
+     "next": "say: ok; do yours again another day"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "a talk, not a test | no score | stop when child wants | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "is-my-guess-right",
+   "can": "check",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "saw": [
+      "you went quiet when the game stopped",
+      "you are jumping up and down",
+      "you pushed the plate away"
+     ],
+     "guess": [
+      "I wonder if you are disappointed",
+      "I wonder if you are excited",
+      "I wonder if you are tired"
+     ]
+    },
+    "avoid": [
+     {
+      "saw": "you are jumping up and down",
+      "guess": "I wonder if you are disappointed"
+     },
+     {
+      "saw": "you are jumping up and down",
+      "guess": "I wonder if you are tired"
+     },
+     {
+      "saw": "you pushed the plate away",
+      "guess": "I wonder if you are excited"
+     },
+     {
+      "saw": "you went quiet when the game stopped",
+      "guess": "I wonder if you are excited"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "use it when something like this really happens | small feelings first | if child is hurt or very upset, comfort first and talk later",
+   "ask": "say what you saw, then your guess, such as: {saw}; {guess} | then: or is it something else? | wait | child's word wins",
+   "watch": [
+    {
+     "see": "says yes",
+     "means": "the word may fit, or yes is easy to say",
+     "next": "use the word once more later that day"
+    },
+    {
+     "see": "says no, or gives another word",
+     "means": "knows better than you",
+     "next": "say: ah, thank you; use child's word"
+    },
+    {
+     "see": "gets more upset",
+     "means": "talking is too much now",
+     "next": "stop talking; stay near"
+    },
+    {
+     "see": "says nothing",
+     "means": "may not know, or may not want to say",
+     "next": "say: you do not have to tell me"
+    },
+    {
+     "see": "strong feelings get in the way of play, sleep or eating on most days",
+     "means": "worth a word with someone who knows children's health",
+     "next": "talk to child's doctor"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "never tell child what child feels | no score"
+  }
+ ],
+ "left_out": {
+  "feelings chart to point at each day": "can turn into a test, and one face does not mean one feeling",
+  "the four first words and causes": "happy-sad-angry-scared covers them",
+  "any screen task": "marking a feeling right or wrong can teach hiding it",
+  "where feelings sit in the body": "body-signals-for-emotions covers it"
+ }
+}

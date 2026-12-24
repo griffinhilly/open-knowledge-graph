@@ -1,0 +1,350 @@
+{
+ "topic": "mixing-colors",
+ "understand": {
+  "new": "two paints mixed make a new color",
+  "amount": "how much of each decides which orange or green it is",
+  "light": "white makes a paint paler",
+  "mud": "many colors together usually make brown or gray",
+  "oneway": "mixed paint cannot be pulled apart by hand",
+  "varies": "real paints differ: red and blue may give a dull or brownish purple"
+ },
+ "can": {
+  "predict": {
+   "claim": "explain",
+   "does": "guesses what a mix will be, looks, compares with the guess"
+  },
+  "parents": {
+   "claim": "recognize",
+   "does": "picks the two colors that will make a third"
+  },
+  "amount": {
+   "claim": "explain",
+   "does": "says what one more dab will do"
+  },
+  "match": {
+   "claim": "transfer",
+   "does": "mixes toward a color child can see, and changes the mix to get nearer"
+  },
+  "undo": {
+   "claim": "explain",
+   "does": "finds out that a mix cannot be undone, and says what to do instead"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "guess-the-mix",
+   "can": "predict",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "yellow",
+      "b": "red",
+      "kind": "washable paint on a white plate",
+      "set": "put a dab of each side by side, not touching",
+      "mix": "pull a little red into the yellow, then more",
+      "makes": "orange",
+      "also": "a close name counts too, such as reddish yellow or peach"
+     },
+     {
+      "a": "yellow",
+      "b": "blue",
+      "kind": "washable paint on a white plate",
+      "set": "put a dab of each side by side, not touching",
+      "mix": "pull a little blue into the yellow, then more",
+      "makes": "green",
+      "also": "a close name counts too, such as lime or turquoise"
+     },
+     {
+      "a": "red",
+      "b": "blue",
+      "kind": "washable paint on a white plate",
+      "set": "put a dab of each side by side, not touching",
+      "mix": "pull a little blue into the red, then more",
+      "makes": "purple, sometimes a dull or brownish one",
+      "also": "a close name counts too, such as dark red, violet or brown"
+     },
+     {
+      "a": "white",
+      "b": "red",
+      "kind": "washable paint on a white plate",
+      "set": "put a dab of each side by side, not touching",
+      "mix": "pull a little red into the white, then more",
+      "makes": "pink",
+      "also": "a close name counts too, such as light red"
+     },
+     {
+      "a": "yellow",
+      "b": "blue",
+      "kind": "food coloring, a few drops in each of two clear plastic cups of water, and an empty clear cup",
+      "set": "the two cups side by side, the empty one in front",
+      "mix": "pour in some yellow, then blue a little at a time",
+      "makes": "green",
+      "also": "a close name counts too, such as lime or turquoise"
+     },
+     {
+      "a": "yellow",
+      "b": "red",
+      "kind": "food coloring, a few drops in each of two clear plastic cups of water, and an empty clear cup",
+      "set": "the two cups side by side, the empty one in front",
+      "mix": "pour in some yellow, then red a little at a time",
+      "makes": "orange",
+      "also": "a close name counts too, such as reddish yellow or peach"
+     }
+    ]
+   },
+   "materials": "{a} and {b}: {kind}",
+   "setup": "{set}",
+   "ask": "ask: what do you think will happen if these two mix? | any guess is welcome | child mixes slowly: {mix} | ask: what happened? | usual result: {makes} | {also} | if yours comes out another way, say so: paints differ",
+   "watch": [
+    {
+     "see": "names the color it turns into",
+     "means": "may remember it, or may have seen it before",
+     "next": "mix a different pair"
+    },
+    {
+     "see": "says one of the two it started with",
+     "means": "may expect the stronger one to win",
+     "next": "mix again very slowly and watch; same pair again tomorrow"
+    },
+    {
+     "see": "names a favorite color",
+     "means": "may be wishing, not predicting",
+     "next": "mix and see; say what each of you guessed"
+    },
+    {
+     "see": "has no guess",
+     "means": "may not have words for it yet",
+     "next": "look round the room: point to something you think it will match"
+    }
+   ],
+   "safety": "washable, child-safe paint, not for eating | wash hands after | food coloring stains skin and cloth, not for drinking in this game | wipe up spills | water: stay beside child, empty the cups after"
+  },
+  {
+   "id": "which-two-made-it",
+   "can": "parents",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "goal": "orange",
+      "parents": "red and yellow"
+     },
+     {
+      "goal": "green",
+      "parents": "blue and yellow"
+     },
+     {
+      "goal": "purple",
+      "parents": "red and blue"
+     },
+     {
+      "goal": "pink",
+      "parents": "red and white"
+     },
+     {
+      "goal": "light blue",
+      "parents": "blue and white"
+     }
+    ]
+   },
+   "materials": "washable paint in red, yellow, blue and white | a white plate",
+   "setup": "mix {goal} yourself, from these same paints, while child looks away | put a clean dab on the plate and hide the mess | purple: try it before the game; if it comes out brown, choose another color | the four paints in a row",
+   "ask": "ask: I made this from two of these. which two? | child picks two, mixes them and looks | answer: {parents} | the match need not be exact",
+   "watch": [
+    {
+     "see": "picks both and mixes to check",
+     "means": "may know which two make it",
+     "next": "swap: child mixes a secret color for you"
+    },
+    {
+     "see": "gets one of the two",
+     "means": "part of the way there",
+     "next": "keep that one, try it with each of the others"
+    },
+    {
+     "see": "picks two others, or only one",
+     "means": "may be guessing",
+     "next": "mix them anyway: what did we get? then try again"
+    },
+    {
+     "see": "asks for a pot of that color",
+     "means": "may think colors only come ready made",
+     "next": "mix it again slowly while child watches"
+    }
+   ],
+   "safety": "washable, child-safe paint, not for eating | wash hands after | wipe up spills"
+  },
+  {
+   "id": "one-more-dab",
+   "can": "amount",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "first": "yellow",
+      "second": "blue",
+      "goes": "yellow, yellowish green, green, bluish green"
+     },
+     {
+      "first": "white",
+      "second": "red",
+      "goes": "white, pale pink, strong pink"
+     },
+     {
+      "first": "yellow",
+      "second": "red",
+      "goes": "yellow, golden, orange, reddish orange"
+     },
+     {
+      "first": "white",
+      "second": "blue",
+      "goes": "white, very pale blue, stronger blue"
+     }
+    ]
+   },
+   "materials": "{first} and {second} washable paint | a plate or cardboard on which {first} shows up | a brush or finger",
+   "setup": "start with a big spoonful of {first} | leave a dab of it at the edge so you can compare",
+   "ask": "before each dab ask: what will one more bit of {second} do? | child adds a tiny dab and mixes | put a spot of each new color in a row | adult note: {goes} | ask: which spot has the most {second} in it? which has the least?",
+   "watch": [
+    {
+     "see": "says it will get darker, stronger or more like the second color",
+     "means": "links amount to color",
+     "next": "ask: how could we go back the other way? answer: more {first} moves it back toward {first}, but never all the way"
+    },
+    {
+     "see": "points to the right ends of the row",
+     "means": "may read the row as less to more, or may only recall which came last",
+     "next": "make one more spot out of sight: where in the row does it belong?"
+    },
+    {
+     "see": "tips in a lot at once",
+     "means": "more is tempting",
+     "next": "start a new spoonful; compare the two plates"
+    },
+    {
+     "see": "says each spot is a new color with own name",
+     "means": "sees the steps clearly",
+     "next": "collect the names"
+    }
+   ],
+   "safety": "washable, child-safe paint, not for eating | wash hands after | wipe up spills"
+  },
+  {
+   "id": "get-close-to-this",
+   "can": "match",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "target": [
+      "a leaf",
+      "a stone",
+      "an old sock",
+      "the peel of a fruit"
+     ]
+    }
+   },
+   "materials": "{target}, of a color you can get near: not neon or shiny | washable paint: red, yellow, blue, white and a little black | a white plate",
+   "setup": "lay {target} beside the plate, where paint will not touch it",
+   "ask": "ask: can we make a color close to this one? what shall we start with? | after each mix hold them side by side: what does it need now? | there is no exact answer | stop when child says it is close enough",
+   "watch": [
+    {
+     "see": "looks, adds, looks again",
+     "means": "is changing the plan by what the eyes say",
+     "next": "try another part of the same thing"
+    },
+    {
+     "see": "adds colors without comparing",
+     "means": "the mixing is the fun",
+     "next": "put a dab right beside it: lighter or darker?"
+    },
+    {
+     "see": "it turns brown, and the thing is not brown",
+     "means": "often three colors have met; red and blue alone can do it too, with some paints",
+     "next": "keep the brown, start a clean spot with two colors, the paler one first"
+    },
+    {
+     "see": "is unhappy that it is not the same",
+     "means": "wants it exact",
+     "next": "say: paint makers find this hard too. which one is nearest?"
+    }
+   ],
+   "safety": "washable, child-safe paint, not for eating | wash hands after | wipe up spills | leaves: from a plant you know is safe | fruit: use a piece of peel already taken off, nobody eats it after | stone: too big to fit in a mouth"
+  },
+  {
+   "id": "can-we-get-it-back",
+   "can": "undo",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "one": [
+      "yellow",
+      "red",
+      "blue"
+     ],
+     "surface": [
+      "a white plate",
+      "thick white paper",
+      "a piece of pale cardboard"
+     ]
+    }
+   },
+   "materials": "dabs of red, yellow and blue washable paint, and any others you have | {surface}",
+   "setup": "dabs apart from each other, about the same size",
+   "ask": "ask: what will we get if we mix them all? | child mixes | usual result: brown, gray or a dark muddy color | ask: how could we get the {one} back? | let child try | answer: we cannot take it out again; we can take a fresh dab from the pot",
+   "watch": [
+    {
+     "see": "says it cannot come back, or fetches fresh paint",
+     "means": "may know that mixing goes one way",
+     "next": "ask: what else cannot be unmixed? such as milk in a drink"
+    },
+    {
+     "see": "tries to scrape or wash it out",
+     "means": "testing the idea",
+     "next": "let it run: what came off?"
+    },
+    {
+     "see": "adds more {one}",
+     "means": "clever: it shifts the mix, but does not undo it",
+     "next": "say what changed"
+    },
+    {
+     "see": "expected a rainbow",
+     "means": "knows a rainbow has many colors",
+     "next": "lay fresh dabs side by side, not mixed: compare"
+    }
+   ],
+   "safety": "washable, child-safe paint, not for eating | wash hands after | wipe up spills"
+  }
+ ],
+ "left_out": {
+  "mixing on a screen": "screens add light: blue and yellow light do not make green",
+  "primary and secondary as words": "names for grown-ups to know, not needed for the finding out",
+  "darker with black as a rule": "black dulls some colors in odd ways: with yellow it can turn greenish",
+  "painting a picture with the mix": "belongs to the child, never checked"
+ }
+}

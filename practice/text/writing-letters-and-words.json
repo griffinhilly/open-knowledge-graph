@@ -1,0 +1,147 @@
+{
+ "title": "Writing letters and words",
+ "intro": "Your child is learning to hear the sounds in a word and write something for each one, and to make letters so that others can read them.",
+ "errors": {
+  "misses-the-gap": {
+   "means": "A sound beside another consonant is easy to miss.",
+   "next": "Say the word slowly and put down a finger for each sound."
+  },
+  "sound-spelling-is-book": {
+   "means": "Your child may not have met the word in print often.",
+   "next": "Find the word in a book and compare."
+  },
+  "other-is-missing": {
+   "means": "Your child may know the book spelling and miss a letter, not a sound.",
+   "next": "Say each sound, point to its letter and ask, \"Is any sound left over?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be settling on the first one that seems to fit.",
+   "next": "Read all three, then try each one before choosing."
+  },
+  "does-not-know-it-yet": {
+   "means": "The word or sound may be new, or it may be a guess.",
+   "next": "Read the clue again and say in your own words what it tells."
+  }
+ },
+ "tasks": {
+  "what-did-they-want-to-write": {
+   "title": "Read by sound",
+   "about": "Your child reads words that are written by their sounds."
+  },
+  "is-every-sound-there": {
+   "title": "Is every sound there",
+   "about": "Your child tells book spelling, sound spelling and a missing sound apart."
+  },
+  "same-way-every-time": {
+   "title": "Same way each time",
+   "materials": "Lined paper and a pencil.",
+   "setup": "The letter is {l}. Draw it large, as a small letter, not a capital. One way that works: {path}. Another path is fine if your school or country teaches it.",
+   "say": "\"Make it once in the air with your whole arm, once as big as your hand, then five on the line.\" Your child dots the clearest and says why. It is easy to mix up with {mix}. Then write the word {w}, and a word of their own with that letter. Stop after about ten minutes.",
+   "watch": [
+    {
+     "see": "Makes it the same way each time and picks a clear one.",
+     "means": "Your child's hand may be learning the path.",
+     "next": "Use it in a real note today."
+    },
+    {
+     "see": "Turns it around.",
+     "means": "That is common. It does not mean poor eyesight or little effort.",
+     "next": "Practice this one for some days, before the one it gets mixed up with."
+    },
+    {
+     "see": "The hand hurts or cramps.",
+     "means": "Your child may be pressing or gripping hard.",
+     "next": "Pause, shake the hand and try a softer pencil. If it goes on, ask the teacher or the doctor."
+    },
+    {
+     "see": "Uses a different path, and it is quick and clear.",
+     "means": "That is fine.",
+     "next": "Leave it."
+    },
+    {
+     "see": "Uses the left hand.",
+     "means": "The left hand is just as good.",
+     "next": "Turn the paper a little so the hand does not cover the line."
+    }
+   ]
+  },
+  "a-real-reader": {
+   "title": "A real reader",
+   "materials": "Paper and a pencil, or a keyboard.",
+   "setup": "The job is {job}.",
+   "say": "\"Write it on your own. Spell by sound where you don't know.\" Then somebody who was not there reads it aloud and does what it says. Ask, \"Which word was hard for the reader?\" Your child mends that word first, with a book, a word list or your help. Keep it in use for a week.",
+   "watch": [
+    {
+     "see": "Writes on without asking for every word.",
+     "means": "Your child may trust the sounds.",
+     "next": "Choose one or two words together and learn the book spelling."
+    },
+    {
+     "see": "Stops at each word and asks.",
+     "means": "Your child may be afraid of mistakes.",
+     "next": "Say, \"Write what you hear. We will look at it afterward.\""
+    },
+    {
+     "see": "The reader cannot read it.",
+     "means": "The letters or a missing sound may be the reason.",
+     "next": "Ask the reader, \"Which bit?\" Then work on only that."
+    },
+    {
+     "see": "Wants every word right.",
+     "means": "That is good, and it is the next step.",
+     "next": "Look the words up together after the first try."
+    },
+    {
+     "see": "Writes one word, or draws.",
+     "means": "Writing is hard work.",
+     "next": "You write some of it, and your child writes the most important word."
+    }
+   ]
+  },
+  "a-finger-for-each-sound": {
+   "title": "Finger for each sound",
+   "materials": "Paper and a pencil.",
+   "setup": "Do not show the word. Say it as you usually do, then slowly: {w}",
+   "say": "\"Put up a finger for each sound.\" Your child draws a box for each sound and writes its letter or letters inside. Ask, \"Why did you choose these letters?\" There are {n} sounds: {s}. Show the book spelling and look at what differs. Point out that {say}. Then try a word of their own.",
+   "watch": [
+    {
+     "see": "Has a box for every sound and can explain the letters.",
+     "means": "Your child may hear the word from inside.",
+     "next": "Take a longer word, one beat at a time."
+    },
+    {
+     "see": "Writes one letter where the book has two.",
+     "means": "Your child heard it right.",
+     "next": "Say, \"You have the sound. In books these two letters share the job.\""
+    },
+    {
+     "see": "Counts letters from memory.",
+     "means": "Your child knows the word from print.",
+     "next": "Ask, \"Which letters do you not hear?\""
+    },
+    {
+     "see": "Leaves out a sound beside another.",
+     "means": "These are the hardest ones to hear.",
+     "next": "Say the word slowly and feel your mouth move."
+    },
+    {
+     "see": "Hears it a different way from the one given here.",
+     "means": "Accents differ.",
+     "next": "Go by how your child says it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "read": "Somebody wrote a word by its sounds. Which word is it? Tap one. Then tap the check mark.",
+  "read.why": "Say each letter's sound and join them. A book may spell it differently.",
+  "check": "Look at the word and what was written. What do you see? Tap one. Then tap the check mark.",
+  "check.b": "It is written as in a book.",
+  "check.s": "You can hear every sound in it. Books spell it another way.",
+  "check.m": "Say the word slowly. One sound has no letter."
+ }
+}

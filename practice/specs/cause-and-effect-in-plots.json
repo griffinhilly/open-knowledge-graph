@@ -1,0 +1,543 @@
+{
+ "topic": "cause-and-effect-in-plots",
+ "understand": {
+  "words": "a cause makes something happen; an effect is what happens because of it",
+  "test": "to test it, take the first thing away: would the second still have happened?",
+  "after": "that B comes after A does not show that A made it happen",
+  "order": "a story can tell the effect first and the cause later",
+  "many": "one event can have several causes, and one cause several effects; an effect can be the cause of the next thing",
+  "inside": "what people feel, want or believe can be a cause; so can something nobody did",
+  "chance": "some things in stories happen by chance; the story still shows what comes of them"
+ },
+ "can": {
+  "link": {
+   "claim": "recognize",
+   "does": "tells cause first, effect first, and no cause at all apart"
+  },
+  "why": {
+   "claim": "recognize",
+   "does": "finds causes in a short text, also hidden, joint and early ones"
+  },
+  "back": {
+   "claim": "produce",
+   "does": "builds a chain of causes backward from an ending"
+  },
+  "out": {
+   "claim": "explain",
+   "does": "takes a link out and says what would fall and what would stay"
+  },
+  "day": {
+   "claim": "transfer",
+   "does": "finds a chain in something that really happened"
+  }
+ },
+ "errors": {
+  "turns-the-arrow": {
+   "looks": "takes the effect for the cause",
+   "suggests": "may go by the order of telling, or by which one is nearer",
+   "next": "ask: which one had to be there first?"
+  },
+  "after-is-because": {
+   "looks": "takes something that only came before for the cause",
+   "suggests": "a very common mistake, also for grown-ups",
+   "next": "take the first thing away in your mind: does the second still happen?"
+  },
+  "misses-the-link": {
+   "looks": "sees no link where there is one",
+   "suggests": "may be looking for the word because",
+   "next": "ask: what would have happened without it?"
+  },
+  "skips-a-link": {
+   "looks": "names a link further back or further on",
+   "suggests": "has the chain, but not the step asked for",
+   "next": "say the steps one by one with so between them"
+  },
+  "one-cause-only": {
+   "looks": "names one of several causes",
+   "suggests": "may stop at the first one",
+   "next": "ask: was there anything else that helped it happen?"
+  },
+  "takes-the-words": {
+   "looks": "believes what a person says about why",
+   "suggests": "may not look behind the words yet",
+   "next": "ask: what else do we see in the scene?"
+  },
+  "breaks-the-wrong-link": {
+   "looks": "takes away something that would be there anyway",
+   "suggests": "may have mixed up a cause with something near it",
+   "next": "ask: does that need the first thing to be there?"
+  },
+  "not-in-the-text": {
+   "looks": "picks something the text does not say",
+   "suggests": "may be filling a gap with own ideas",
+   "next": "ask: which words say so?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-made-which",
+   "can": "link",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "link",
+    "groups": {
+     "c": "the first made the second happen",
+     "r": "the second made the first happen",
+     "n": "neither one made the other happen"
+    },
+    "items": [
+     {
+      "t": "The rope broke. The boat drifted away.",
+      "g": "c",
+      "e": {
+       "r": "turns-the-arrow",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "Ben’s feet were wet. His boot had a hole.",
+      "g": "r",
+      "e": {
+       "c": "turns-the-arrow",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "The rope broke. A gull sat on the roof.",
+      "g": "n",
+      "e": {
+       "c": "after-is-because",
+       "r": "after-is-because"
+      }
+     },
+     {
+      "t": "Ana left the gate open. The goat walked out.",
+      "g": "c",
+      "e": {
+       "r": "turns-the-arrow",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "The boat drifted away. The knot was loose.",
+      "g": "r",
+      "e": {
+       "c": "turns-the-arrow",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "Ana ate an apple. The phone had rung twice that day.",
+      "g": "n",
+      "e": {
+       "c": "after-is-because",
+       "r": "after-is-because"
+      }
+     },
+     {
+      "t": "The baby woke up. Dad stopped playing his drum.",
+      "g": "c",
+      "e": {
+       "r": "turns-the-arrow",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "The street was dark. A storm had cut the power.",
+      "g": "r",
+      "e": {
+       "c": "turns-the-arrow",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "The clock struck nine. A cow was born.",
+      "g": "n",
+      "e": {
+       "c": "after-is-because",
+       "r": "after-is-because"
+      }
+     },
+     {
+      "t": "It had rained for a week. The river came over the road.",
+      "g": "c",
+      "e": {
+       "r": "turns-the-arrow",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "Mia smiled all day. A letter from her aunt had come.",
+      "g": "r",
+      "e": {
+       "c": "turns-the-arrow",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "Ben sang a song. A cloud looked like a horse.",
+      "g": "n",
+      "e": {
+       "c": "after-is-because",
+       "r": "after-is-because"
+      }
+     },
+     {
+      "t": "Lu told the secret. Her friend stopped trusting her.",
+      "g": "c",
+      "e": {
+       "r": "turns-the-arrow",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "The bus was late. A cow stood on the road.",
+      "g": "r",
+      "e": {
+       "c": "turns-the-arrow",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "The king put on his red socks. A ship came in.",
+      "g": "n",
+      "e": {
+       "c": "after-is-because",
+       "r": "after-is-because"
+      }
+     },
+     {
+      "t": "The cook burned the soup. Everybody ate bread that night.",
+      "g": "c",
+      "e": {
+       "r": "turns-the-arrow",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "Nobody could sleep. The dog barked at the moon.",
+      "g": "r",
+      "e": {
+       "c": "turns-the-arrow",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "Dad washed a cup. The neighbors had painted their door.",
+      "g": "n",
+      "e": {
+       "c": "after-is-because",
+       "r": "after-is-because"
+      }
+     },
+     {
+      "t": "The king laughed at the wizard. The wizard left the castle.",
+      "g": "c",
+      "e": {
+       "r": "turns-the-arrow",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "The cake fell flat. Tom had opened the oven too soon.",
+      "g": "r",
+      "e": {
+       "c": "turns-the-arrow",
+       "n": "misses-the-link"
+      }
+     },
+     {
+      "t": "Tom sneezed. In the next town a baker shut his shop.",
+      "g": "n",
+      "e": {
+       "c": "after-is-because",
+       "r": "after-is-because"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-did-it-happen",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "why",
+    "items": [
+     {
+      "id": "horn",
+      "show": "The captain blew the horn. Seals slid into the water. The splash woke the baby on deck, and she cried until noon.",
+      "a": "the splash",
+      "no": {
+       "the horn itself": "skips-a-link",
+       "her own crying": "turns-the-arrow"
+      }
+     },
+     {
+      "id": "note",
+      "show": "Jo wrote “Sorry” on a note and put it in Kim’s boot. Kim wore her sandals that day. She thought that Jo did not care.",
+      "a": "she never saw the note",
+      "no": {
+       "Jo did not say sorry": "misses-the-link",
+       "she read the note": "not-in-the-text"
+      }
+     },
+     {
+      "id": "bread",
+      "show": "Mr. Wu forgot the salt. His bread tasted of nothing, so the ducks got it. More and more ducks came. Now people travel to see Mr. Wu’s ducks.",
+      "a": "with the forgotten salt",
+      "no": {
+       "with the many visitors": "turns-the-arrow",
+       "with the ducks": "skips-a-link"
+      }
+     },
+     {
+      "id": "tower",
+      "show": "Three friends built a tower. The wind blew, the table shook, and Sam had left out the bottom block. The tower fell.",
+      "a": "three things came together",
+      "no": {
+       "only because of the wind": "one-cause-only",
+       "it was the tallest tower ever": "not-in-the-text"
+      }
+     },
+     {
+      "id": "race",
+      "show": "Ivy wore her lucky socks. She had also trained all winter. She won the race by ten steps.",
+      "a": "the training",
+      "no": {
+       "the socks": "after-is-because",
+       "the ten steps": "turns-the-arrow"
+      }
+     },
+     {
+      "id": "door",
+      "show": "“I am not hungry,” said Leo, and left the table. Under the table lay the letter from his old school, open.",
+      "a": "the letter upset him",
+      "no": {
+       "he had just eaten a lot": "takes-the-words",
+       "the table was broken": "not-in-the-text"
+      }
+     },
+     {
+      "id": "key",
+      "show": "Ada lost her key, so she sat down on the step. There she met the new neighbor. They talked until dark. Now they sing together every week.",
+      "a": "the talk on the step",
+      "no": {
+       "the new neighbor’s house": "breaks-the-wrong-link",
+       "the door of her home": "breaks-the-wrong-link"
+      }
+     },
+     {
+      "id": "bell",
+      "show": "The rooster crowed, and the sun came up. The hens were sure that he had pulled it up with his song. One day he was ill and silent. The sun came up.",
+      "a": "his song does not lift the sun",
+      "no": {
+       "the sun was ill, too": "not-in-the-text",
+       "the sun waits for his song": "after-is-because"
+      }
+     },
+     {
+      "id": "lie",
+      "show": "Max said that he had fed the fish. He had not. His sister believed him, so she did not feed them. At night the fish were very hungry.",
+      "a": "she believed what Max said",
+      "no": {
+       "she forgot all about them": "not-in-the-text",
+       "the fish were not hungry": "not-in-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "chain-from-the-end",
+   "can": "back",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "end": [
+      "the whole village ate soup in the street at midnight",
+      "the king gave his crown to a goat",
+      "two people who never talked danced in the rain",
+      "the lighthouse was painted pink"
+     ]
+    }
+   },
+   "materials": "paper strips, pencil, tape",
+   "setup": "write the end of a story on a strip: {end}",
+   "ask": "child thinks: what made that happen? writes or tells it, and tapes that strip into a ring | the next ring goes through it: and what made that happen? | four or five rings back | then read the chain from the oldest ring, with so between the rings | ask at each ring: does this really make the next one happen, or does it only come before it?",
+   "watch": [
+    {
+     "see": "each ring makes the next one happen",
+     "means": "may be able to build a plot",
+     "next": "add a second cause beside one ring"
+    },
+    {
+     "see": "a ring only comes before the next",
+     "means": "then has slipped in for so",
+     "next": "ask: if this had not happened, would the next one still have?"
+    },
+    {
+     "see": "stops after two rings",
+     "means": "going backward is hard",
+     "next": "ask: and why was that so?"
+    },
+    {
+     "see": "uses a feeling as a cause",
+     "means": "right; feelings make people act",
+     "next": "ask: and what made them feel that way?"
+    }
+   ],
+   "safety": "tape and strips are for the table: no strip around a neck"
+  },
+  {
+   "id": "take-a-link-out",
+   "can": "out",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "Rain washed out the path. So the mail carrier took the way past the old mill. There he heard a kitten. He took it home in his bag. His daughter stopped asking for a dog.",
+      "out": "the rain",
+      "falls": "the other way, finding the kitten, the end of the asking",
+      "stays": "the kitten at the mill, the daughter’s wish for a dog"
+     },
+     {
+      "story": "Rosa was proud and told nobody that she was lost. She walked in circles until dark. A farmer saw her go by for the third time and called out. She laughed at last, and he showed her the road.",
+      "out": "her being too proud to ask",
+      "falls": "the circles until dark, the farmer’s call",
+      "stays": "that she is lost; but she could ask sooner"
+     },
+     {
+      "story": "The baker’s clock stopped at four. He slept too long, and there was no bread. Two neighbors who never spoke stood in front of the shut door. One had eggs, the other had flour. They made pancakes for the street.",
+      "out": "the clock that stopped",
+      "falls": "the long sleep, the shut door, the meeting, the pancakes",
+      "stays": "the eggs and the flour, and two neighbors who do not speak"
+     }
+    ]
+   },
+   "materials": "none; paper for a list if you like",
+   "setup": "read or tell: {story}",
+   "ask": "say: now {out} never happened. what falls away? what is still there? | one view, falls away: {falls} | still there: {stays} | child tells the new story in a few sentences | then child takes out another link and asks you",
+   "watch": [
+    {
+     "see": "follows the change step by step",
+     "means": "may see what depends on what",
+     "next": "ask: which link could you take out so that nearly nothing changes?"
+    },
+    {
+     "see": "says that everything would be different",
+     "means": "may feel the chain and not yet its limits",
+     "next": "ask: would the people still live there? would it still rain?"
+    },
+    {
+     "see": "says that it would have happened anyway, in another way",
+     "means": "good thinking; many things have more than one way to come about",
+     "next": "ask: what would have to cause it now?"
+    },
+    {
+     "see": "changes the story to be kinder",
+     "means": "a wish, and a fine one",
+     "next": "ask: which link did you have to change for that?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "why-was-it-so",
+   "can": "day",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "what": [
+      "how a dish on your table got there",
+      "why you laughed hard one day this week",
+      "how you met a friend or a neighbor",
+      "how something in your home got its place"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "choose something harmless that really happened: {what}",
+   "ask": "child writes it in the middle of the paper | on the left: everything that helped it happen, also small things | on the right: what came of it | at each cause ask: if this had been missing, would it still have happened? | look for one thing that only came before, and cross it out | ask: which cause could nobody have planned?",
+   "watch": [
+    {
+     "see": "finds more than one cause and tests each",
+     "means": "may be ready to use this on news and history",
+     "next": "do the same with something from the past that you both read about"
+    },
+    {
+     "see": "starts to look for who is to blame",
+     "means": "cause and blame get mixed easily",
+     "next": "say: we are looking for what, not for whose fault"
+    },
+    {
+     "see": "writes the story from start to end",
+     "means": "has the order; the arrows are missing",
+     "next": "draw an arrow only where you can say so"
+    },
+    {
+     "see": "picks something sad or angry",
+     "means": "may want to talk about it",
+     "next": "put the paper aside and listen; take something light another day"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "then or so on a line": "sequence-of-events covers it",
+  "whose fault it was": "blame is not the same as cause; not asked"
+ },
+ "sources": [
+  "https://www.cambridge.org/core/product/0DCA3B1BBF4F9C3934DC3647C95B03D2/core-reader",
+  "https://www.education.ne.gov/wp-content/uploads/2019/03/Improving-Reading-Comprehension-in-Kindergarten-through-3rd-Grade-Recommendation-2.pdf",
+  "https://www.edweek.org/teaching-learning/one-key-question-may-help-children-get-deeper-meaning-from-stories/2017/08"
+ ],
+ "lines": {
+  "link": "two things happened. how do they belong together?",
+  "link.c": "without the first thing, the second would most likely not have happened",
+  "link.r": "the story tells the second thing last, but it came earlier and made the first one happen",
+  "link.n": "one comes after the other, but nothing shows that one made the other happen",
+  "why.horn": "what woke the baby?",
+  "why.horn.why": "the horn scared the seals, and their splash woke her; the horn is one step further back",
+  "why.note": "why did Kim think that Jo did not care?",
+  "why.note.why": "the note was in the boot, and she wore sandals; something that does not happen can be a cause too",
+  "why.bread": "where does this chain start?",
+  "why.bread.why": "no salt, dull bread, bread for the ducks, more ducks, visitors: the salt is the first link",
+  "why.tower": "why did the tower fall?",
+  "why.tower.why": "the wind, the table and the missing block are all named; an event can have more than one cause",
+  "why.race": "what most likely helped her win?",
+  "why.race.why": "training makes a runner faster; she wore the socks too, but nothing shows that they did anything",
+  "why.door": "why did Leo most likely leave the table?",
+  "why.door.why": "nobody says why; the open letter is the clue; a feeling can be a cause",
+  "why.key": "what would most likely be missing if Ada had not lost her key?",
+  "why.key.why": "without the lost key she would have gone inside; the neighbor would still live there",
+  "why.bell": "what did the hens learn?",
+  "why.bell.why": "the sun came up without the song; that one thing comes before another does not make it the cause",
+  "why.lie": "why did his sister not feed the fish?",
+  "why.lie.why": "she trusted his words; what people believe makes them act"
+ }
+}

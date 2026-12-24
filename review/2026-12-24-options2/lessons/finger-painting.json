@@ -1,0 +1,17 @@
+{
+ "id": "finger-painting",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"A paintbrush\", \"Your fingers and hands\", \"A sponge\", \"A pencil\"]",
+   "new": "  options: [\"A paintbrush\", \"Your fingers\", \"A sponge\", \"A pencil\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"Pull a ruler through it\", \"Use your fingertip to make dots and swirls\", \"Drag a comb through it\", \"Press a sponge on it\"]",
+   "new": "  options: [\"Pull a ruler through it\", \"Dot it with a fingertip\", \"Drag a comb through it\", \"Press a sponge on it\"]",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

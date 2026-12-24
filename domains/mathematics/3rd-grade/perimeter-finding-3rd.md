@@ -21,10 +21,21 @@ status: validated
 Perimeter is the distance around a shape. Measure each side and add them. A rectangle with sides 4 cm and 3 cm has perimeter 4 + 3 + 4 + 3 = 14 cm.
 
 ## How It's Best Learned
-Measure each side with a ruler. Use string traced around the shape.
+1. Draw a shape with straight sides, such as a house with a pointed roof.
+2. Mark one corner as the start. Measure the first side with a ruler and write the number on it. Go on to the next side until you are back at the start.
+3. Count the sides and count your numbers. Both must be the same. Then add.
+4. Check with string. Lay it along the line all the way around, then measure the string. The two numbers should be close. Never put string around a neck, and put it away after.
+5. For a round thing, such as a plate, string does the whole job.
+
+If you are stuck, go around with a finger and say each number as you touch the side. If your number is too small, look for a side without a number. If a rectangle has a side missing, say the way around is 20 and one side is 6, take away 6 twice. That leaves 8 for two sides, so each is 4.
 
 ## Common Misconceptions
-Confusing perimeter with area; forgetting sides; misaligning the measuring tool.
+- You multiply two sides and get the area. Ask yourself: do I go around it or cover it?
+- You add only the two sides that have numbers. A rectangle has four sides: 8 + 3 + 8 + 3.
+- You miss a short side of an odd shape. Mark the start and tick off each side.
+- You start at the edge of the ruler or at the 1. Put the 0 at the corner.
+- You write square centimeters. A way around is a length, so write centimeters.
+- You think a longer way around means more space inside. A 10 by 1 goes 22 around and holds 10 squares. A 5 by 5 goes only 20 around and holds 25.
 
 ## Questions
 
@@ -71,6 +82,6 @@ You've already learned what perimeter means — the total distance around a shap
 
 The procedure is straightforward, but the discipline matters. Start at any corner of the shape, measure that side, record the length, then move to the next side. Work your way all the way around until you're back where you started. **Every side counts** — for an irregular polygon with five sides, that means five measurements; for a rectangle, four (even though two pairs are equal). A common mistake is stopping after measuring the sides you can see in a diagram and forgetting sides that aren't labeled.
 
-Rectangles offer a useful shortcut worth understanding: opposite sides are equal, so a rectangle with length 6 cm and width 4 cm has perimeter 6 + 4 + 6 + 4 = 20 cm. You can also compute this as 2 × (6 + 4) = 2 × 10 = 20 cm. This "double the sum of length and width" formula works because of the structure of rectangles — but for any other shape, just add all the sides individually.
+Rectangles offer a useful shortcut worth understanding: opposite sides are equal, so a rectangle with length 6 cm and width 4 cm has perimeter 6 + 4 + 6 + 4 = 20 cm. You can also compute this as 2 × (6 + 4) = 2 × 10 = 20 cm. This "double the sum of length and width" shortcut works because a rectangle has two equal lengths and two equal widths. When all sides of a shape are equal, you can multiply one side by the number of sides. For other shapes, add the sides one by one.
 
 The key distinction to keep sharp is **perimeter vs. area**. Perimeter is a length — measured in cm, inches, meters — because it's a distance along the boundary. Area is a surface — measured in square cm, square inches — because it covers a region. A wide, flat rectangle and a tall, narrow rectangle can have the same perimeter but very different areas. When a problem asks "how far around?", that's perimeter. When it asks "how much surface?", that's area. Labeling your answer with the correct unit (cm, not cm²) is an easy way to check which one you computed.

@@ -1,0 +1,11 @@
+{
+ "id": "storytelling-basics",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"A problem that arises and a resolution, so the events have a meaningful connection\"",
+   "new": "    - \"A problem that comes up, and how it gets solved\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

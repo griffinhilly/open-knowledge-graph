@@ -1,0 +1,530 @@
+{
+ "topic": "water-as-a-resource",
+ "understand": {
+  "little": "most water is salty; most fresh water is ice or deep in the ground; rivers and lakes hold only a tiny part",
+  "ground": "groundwater fills the gaps between grains, as in a sponge; it is no hidden lake",
+  "rate": "water comes round again, but a place can use it faster than it comes back, or spoil it",
+  "share": "it is spread unevenly: some places have plenty, others too little"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "sorts water into salty, frozen and liquid fresh water"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains why water can run short and what helps"
+  },
+  "liter": {
+   "claim": "produce",
+   "does": "shows how little fresh water there is"
+  },
+  "gaps": {
+   "claim": "explain",
+   "does": "shows how ground that looks full can hold water"
+  },
+  "drip": {
+   "claim": "transfer",
+   "does": "measures water and works out what it comes to"
+  }
+ },
+ "errors": {
+  "all-water-will-do": {
+   "looks": "counts salt water as water we can use",
+   "suggests": "water is water at first sight",
+   "next": "ask: could you drink it, or water a plant with it?"
+  },
+  "forgets-the-ice": {
+   "looks": "forgets ice, or thinks lakes and rivers hold most fresh water",
+   "suggests": "we see lakes and not Antarctica",
+   "next": "ask: where on Earth is ice kilometers thick?"
+  },
+  "lake-under-the-ground": {
+   "looks": "thinks of a lake or river below the ground",
+   "suggests": "a well looks like a hole with a pool in it",
+   "next": "pour water into a cup of pebbles: where is it?"
+  },
+  "never-runs-short": {
+   "looks": "thinks water cannot run short, as it goes round",
+   "suggests": "the total does stay the same",
+   "next": "ask: does it come back to this well, and how soon?"
+  },
+  "mixes-the-waters": {
+   "looks": "mixes salty, frozen and liquid fresh water",
+   "suggests": "there are two questions in one: salty or fresh? frozen or liquid?",
+   "next": "ask one after the other: does it come from the sea, or from rain and snow? then: is it frozen?"
+  }
+ },
+ "lines": {
+  "which-water": "what kind of water is this?",
+  "which-water.salt": "salty: too much salt to drink or to water most plants",
+  "which-water.ice": "fresh, but frozen: most of the fresh water on Earth is ice, far from most people",
+  "which-water.fresh": "fresh and liquid: the kind that people, animals and fields need",
+  "which-water.r4": "it is filled by the sea",
+  "which-water.r5": "a lake with no way out: water dries up and the salt stays",
+  "which-water.r9": "it broke off a glacier, and glaciers are made of snow: fresh water",
+  "which-water.r16": "it is water from the ground",
+  "which-water.r18": "fresh does not mean clean: do not drink it",
+  "water-why.well": "what happens?",
+  "water-why.well.why": "it comes back far too slowly; it is like a bank account with more going out than in",
+  "water-why.sponge": "where was the water before?",
+  "water-why.sponge.why": "it seeps out of the wet sand into the hole",
+  "water-why.sea": "why does it not just drink the sea?",
+  "water-why.sea.why": "some towns do it, but it costs a lot; drinking sea water makes you thirstier and ill",
+  "water-why.oil": "why is that bad for the well next door?",
+  "water-why.oil.why": "spoiled water is still there, but nobody can use it",
+  "water-why.same": "how can people still run short?",
+  "water-why.same.why": "what counts is clean fresh water in the right place",
+  "water-why.field": "which takes the most?",
+  "water-why.field.why": "about 70 percent goes to fields and animals; food needs water",
+  "water-why.lake": "what is the best answer?",
+  "water-why.lake.why": "about 69 percent is ice and snow, about 30 percent is in the ground; lakes and rivers hold less than one percent of fresh water",
+  "water-why.paving": "what does that do to the groundwater below?",
+  "water-why.paving.why": "the rain runs off into drains and streams",
+  "water-why.drip": "how much is that in a year?",
+  "water-why.drip.why": "it is more than 3,000 gallons a year, says the EPA"
+ },
+ "tasks": [
+  {
+   "id": "can-we-use-it",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "which-water",
+    "groups": {
+     "salt": "salty",
+     "ice": "fresh, but frozen",
+     "fresh": "fresh and liquid"
+    },
+    "items": [
+     {
+      "t": "the Pacific Ocean",
+      "g": "salt",
+      "e": {
+       "ice": "mixes-the-waters",
+       "fresh": "all-water-will-do"
+      }
+     },
+     {
+      "t": "water at the beach in a bucket",
+      "g": "salt",
+      "e": {
+       "ice": "mixes-the-waters",
+       "fresh": "all-water-will-do"
+      }
+     },
+     {
+      "t": "the water a whale swims in",
+      "g": "salt",
+      "e": {
+       "ice": "mixes-the-waters",
+       "fresh": "all-water-will-do"
+      }
+     },
+     {
+      "t": "a tide pool between rocks",
+      "g": "salt",
+      "e": {
+       "ice": "mixes-the-waters",
+       "fresh": "all-water-will-do"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "the Great Salt Lake",
+      "g": "salt",
+      "e": {
+       "ice": "mixes-the-waters",
+       "fresh": "all-water-will-do"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "the Dead Sea",
+      "g": "salt",
+      "e": {
+       "ice": "mixes-the-waters",
+       "fresh": "all-water-will-do"
+      }
+     },
+     {
+      "t": "about 97 of every 100 drops on Earth",
+      "g": "salt",
+      "e": {
+       "ice": "mixes-the-waters",
+       "fresh": "all-water-will-do"
+      }
+     },
+     {
+      "t": "the ice on Antarctica",
+      "g": "ice",
+      "e": {
+       "salt": "mixes-the-waters",
+       "fresh": "forgets-the-ice"
+      }
+     },
+     {
+      "t": "an iceberg in the sea",
+      "g": "ice",
+      "e": {
+       "salt": "mixes-the-waters",
+       "fresh": "forgets-the-ice"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "a glacier in the Alps",
+      "g": "ice",
+      "e": {
+       "salt": "mixes-the-waters",
+       "fresh": "forgets-the-ice"
+      }
+     },
+     {
+      "t": "the ice sheet on Greenland",
+      "g": "ice",
+      "e": {
+       "salt": "mixes-the-waters",
+       "fresh": "forgets-the-ice"
+      }
+     },
+     {
+      "t": "snow that stays all year on a high peak",
+      "g": "ice",
+      "e": {
+       "salt": "mixes-the-waters",
+       "fresh": "forgets-the-ice"
+      }
+     },
+     {
+      "t": "about two thirds of all fresh water",
+      "g": "ice",
+      "e": {
+       "salt": "mixes-the-waters",
+       "fresh": "forgets-the-ice"
+      }
+     },
+     {
+      "t": "a mountain stream",
+      "g": "fresh",
+      "e": {
+       "salt": "mixes-the-waters",
+       "ice": "mixes-the-waters"
+      }
+     },
+     {
+      "t": "the Mississippi, in the middle of the country",
+      "g": "fresh",
+      "e": {
+       "salt": "mixes-the-waters",
+       "ice": "mixes-the-waters"
+      }
+     },
+     {
+      "t": "water in a deep well in a field",
+      "g": "fresh",
+      "e": {
+       "salt": "mixes-the-waters",
+       "ice": "mixes-the-waters"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Lake Superior in summer",
+      "g": "fresh",
+      "e": {
+       "salt": "mixes-the-waters",
+       "ice": "mixes-the-waters"
+      }
+     },
+     {
+      "t": "rain in a barrel",
+      "g": "fresh",
+      "e": {
+       "salt": "mixes-the-waters",
+       "ice": "mixes-the-waters"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "water in the gaps between grains of sand, far inland",
+      "g": "fresh",
+      "e": {
+       "salt": "mixes-the-waters",
+       "ice": "mixes-the-waters"
+      }
+     },
+     {
+      "t": "what comes out of the kitchen tap",
+      "g": "fresh",
+      "e": {
+       "salt": "mixes-the-waters",
+       "ice": "mixes-the-waters"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "will-there-be-enough",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "water-why",
+    "items": [
+     {
+      "id": "well",
+      "show": "Under a dry plain lies water that took a very long time to gather. Farms pump out more each year than rain puts in.",
+      "a": "The water in the ground sinks.",
+      "no": {
+       "Nothing: water always comes back.": "never-runs-short",
+       "A river down there refills it fast.": "lake-under-the-ground"
+      }
+     },
+     {
+      "id": "sponge",
+      "show": "A well is dug in sand. Water stands in it.",
+      "a": "In the gaps between the grains",
+      "no": {
+       "In a big lake below the sand": "lake-under-the-ground",
+       "In a river that runs below": "lake-under-the-ground"
+      }
+     },
+     {
+      "id": "sea",
+      "show": "A town by the sea has too little water.",
+      "a": "It is hard to get the salt out.",
+      "no": {
+       "It could: all water is good to drink.": "all-water-will-do",
+       "No need: water always comes back.": "never-runs-short"
+      }
+     },
+     {
+      "id": "oil",
+      "show": "A can of old motor oil is poured on the ground.",
+      "a": "Rain washes it down.",
+      "no": {
+       "It makes the well fill up too fast.": "lake-under-the-ground",
+       "Rain turns the oil into clean water.": "never-runs-short"
+      }
+     },
+     {
+      "id": "same",
+      "show": "There is as much water on Earth today as in the time of the dinosaurs.",
+      "a": "It is not where they need it.",
+      "no": {
+       "Nobody can: there is enough for all.": "never-runs-short",
+       "They do not: the lakes are full.": "forgets-the-ice"
+      }
+     },
+     {
+      "id": "field",
+      "show": "In all the world, people take fresh water for farms, factories and homes.",
+      "a": "Farms",
+      "no": {
+       "Homes": "never-runs-short",
+       "Factories": "never-runs-short"
+      }
+     },
+     {
+      "id": "lake",
+      "show": "A friend says: most fresh water is in lakes.",
+      "a": "Most of it is ice.",
+      "no": {
+       "Yes, lakes are so big.": "forgets-the-ice",
+       "No, most is in rivers.": "forgets-the-ice"
+      }
+     },
+     {
+      "id": "paving",
+      "show": "A field that soaks up rain is covered with a parking lot.",
+      "a": "Less water gets down to it.",
+      "no": {
+       "It rises, as nothing can dry up.": "lake-under-the-ground",
+       "Nothing, as rain is rain.": "never-runs-short"
+      }
+     },
+     {
+      "id": "drip",
+      "show": "A tap drips once each second, day and night.",
+      "a": "More than fifty full bathtubs",
+      "no": {
+       "About one full bathtub": "never-runs-short",
+       "Just one full bucket": "never-runs-short"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "all-the-water-in-one-bottle",
+   "can": "liter",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "which of these cups could a farm use at once?",
+      "more": "only the drop, and a part of the ground cup, if someone digs a well; the ice is too far away, and the bottle is salty"
+     },
+     {
+      "q": "what if the drop gets dirty?",
+      "more": "then there is hardly any left in easy reach; that is why clean rivers matter"
+     },
+     {
+      "q": "why is there still water in the river every year?",
+      "more": "rain keeps filling it; the drop is small, but it is renewed again and again"
+     }
+    ]
+   },
+   "materials": "a bottle with 1 liter of water, a little blue color if you like | four small clear plastic cups, marked guess, ice, ground, drop; the bottle is marked salt | a tablespoon (15 milliliters) and a teaspoon (5 milliliters) | a dropper or a straw",
+   "setup": "this liter is all the water on Earth",
+   "ask": "ask before: how much of it is fresh? pour your guess into the guess cup, mark its height, pour it back | then show: only 5 teaspoons are fresh; what stays in the bottle is salty | from the bottle into the cups: ice: 1 tablespoon and half a teaspoon; ground: a teaspoon and a half; drop: one or two drops, for all lakes and rivers together | ask: what surprises you? | ask: {q} | a fair answer: {more}",
+   "watch": [
+    {
+     "see": "sees that the drop is what we mostly live on",
+     "means": "has the main idea",
+     "next": "ask: how would you look after that drop?"
+    },
+    {
+     "see": "says we shall run out of water",
+     "means": "the drop looks frightening",
+     "next": "say: it rains again and again; the trouble is using it too fast or making it dirty"
+    },
+    {
+     "see": "mixes up the cups",
+     "means": "the small cups look alike",
+     "next": "read the labels together: the bottle is salt; the cups are ice, ground, drop"
+    }
+   ],
+   "safety": "stay beside child at the water; empty every tub, bowl and cup at once after: a small child can drown even in a little water | wipe the wet floor | plastic cups | food color stains; none of it is drunk | the straw is for dipping with a finger on top, not for sucking"
+  },
+  {
+   "id": "the-full-cup",
+   "can": "gaps",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "fill": "pebbles",
+      "q": "where did the water go?",
+      "a": "into the gaps between the pebbles"
+     },
+     {
+      "fill": "dry sand",
+      "q": "does the water sink in quickly or slowly? why?",
+      "a": "slowly, since the gaps between the grains are small"
+     },
+     {
+      "fill": "pebbles, with a straw standing in the middle as a well",
+      "q": "put a finger on top of the straw and lift it: what is in it?",
+      "a": "water from between the pebbles, as in a well"
+     }
+    ]
+   },
+   "materials": "two clear plastic cups of the same size | {fill} | water | a marker",
+   "setup": "fill one cup to the rim with {fill} | fill the other with water and mark how high it stands",
+   "ask": "ask: is the first cup full? will any water go in? how much? | your child pours slowly from the second cup until water shows at the top | see how much is missing in the second | ask: {q} | answer: {a} | ask: so what does water under the ground look like? | wet sand or stone, not a dark lake | ask: what if someone pumps out more than rain puts in?",
+   "watch": [
+    {
+     "see": "says that the water is in the gaps",
+     "means": "has the right picture of groundwater",
+     "next": "ask: what would be bad ground for a well? (clay or solid rock with no cracks)"
+    },
+    {
+     "see": "still thinks of a lake",
+     "means": "caves with lakes do exist, but they are rare",
+     "next": "ask: point to the lake in this cup"
+    },
+    {
+     "see": "pours too fast and it spills",
+     "means": "a cup is small",
+     "next": "use a spoon"
+    }
+   ],
+   "safety": "plastic cups | stay beside child at the water; empty every tub, bowl and cup at once after: a small child can drown even in a little water | wipe the wet floor | pebbles: choking risk for a child under 3 or one who mouths things | no soil or sand from beside old painted walls or busy roads (lead), or places cats and dogs use; wash hands after | do not blow in dry sand; the straw is not for sucking; stay away from real wells: a fall into one can kill"
+  },
+  {
+   "id": "catch-the-drip",
+   "can": "drip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "a tap set to drip slowly, for 10 minutes",
+      "calc": "times 6 is one hour; times 24 is one day",
+      "idea": "close the tap well; a grown-up changes a worn washer"
+     },
+     {
+      "what": "the tap running in a thin stream, for 10 seconds",
+      "calc": "times 6 is one minute; times 2 for two minutes of brushing",
+      "idea": "turn it off while you brush"
+     },
+     {
+      "what": "the tap running in a strong stream, for 5 seconds",
+      "calc": "times 12 is one minute; times the minutes it takes to wash some carrots",
+      "idea": "wash them in a bowl of water, and pour that on the plants"
+     }
+    ]
+   },
+   "materials": "a measuring cup | a clock with seconds | paper and pencil | a bowl",
+   "setup": "cold water only | you set the tap: {what}",
+   "ask": "ask before: how much will it be? | catch it and measure | work it out: {calc} | compare with something you know: glasses, buckets | ask: is that a lot? for whom? | ask: what could we do? | one idea: {idea} | use the caught water for plants | say: washing hands and drinking is no waste",
+   "watch": [
+    {
+     "see": "works it out and compares",
+     "means": "uses numbers to judge",
+     "next": "ask: which would save more, this or a shorter shower? how could we find out?"
+    },
+    {
+     "see": "wants to stop washing hands",
+     "means": "goes too far",
+     "next": "say: health first; save where nobody misses it"
+    },
+    {
+     "see": "the sum is too long",
+     "means": "many zeros",
+     "next": "do one step a day, or use a calculator"
+    }
+   ],
+   "safety": "cold tap only: hot water can burn; you turn the taps | stay beside child at the water; empty every tub, bowl and cup at once after: a small child can drown even in a little water | wipe the wet floor | no child on a chair at the sink without you beside it"
+  }
+ ],
+ "left_out": {
+  "the water cycle itself": "covered by water-cycle-basics",
+  "salt and fresh in seas, lakes and rivers": "covered by rivers-lakes-and-oceans",
+  "cleaning dirty water at home": "someone may drink it; no home filter makes water safe"
+ },
+ "sources": [
+  "https://www.usgs.gov/special-topics/water-science-school/science/how-much-water-there-earth",
+  "https://www.usgs.gov/special-topics/water-science-school/science/groundwater-what-groundwater",
+  "https://www.epa.gov/watersense/fix-leak-week",
+  "https://www.who.int/news/item/26-08-2025-1-in-4-people-globally-still-lack-access-to-safe-drinking-water---who--unicef",
+  "https://news.un.org/en/story/2025/12/1166582",
+  "https://www.usgs.gov/news/usgs-high-plains-aquifer-groundwater-levels-continue-decline (summary only)"
+ ]
+}

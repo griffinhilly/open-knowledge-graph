@@ -1,0 +1,323 @@
+{
+ "topic": "weight-or-mass-comparison-1st",
+ "understand": {
+  "shape": "pressing or rolling a thing into a new shape does not change its weight, as long as nothing is added or taken away",
+  "units": "how heavy a thing is can be told by how many equal things balance it",
+  "between": "the same thing is heavier than one thing and lighter than another",
+  "drawings": "on a balance the lower side is the heavier one; two results together can settle a third, but not always",
+  "fair": "two loads can weigh about the same with different things in them"
+ },
+ "can": {
+  "keep": {
+   "claim": "explain",
+   "does": "bets on and tests what a new shape does to the weight"
+  },
+  "units": {
+   "claim": "transfer",
+   "does": "tells the weight of a thing in spoons or socks"
+  },
+  "between": {
+   "claim": "explain",
+   "does": "finds one heavier and one lighter thing, and says what that means for the thing in the middle"
+  },
+  "split": {
+   "claim": "produce",
+   "does": "shares things out into two bags that feel about the same"
+  },
+  "read": {
+   "claim": "transfer",
+   "does": "puts three parcels in order from two drawings, or says what the drawings do not tell"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "one-in-the-middle",
+   "can": "between",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "one of your child's shoes",
+      "h": "a full plastic bottle of water",
+      "l": "a sock"
+     },
+     {
+      "x": "an orange",
+      "h": "a full can",
+      "l": "a paper napkin"
+     },
+     {
+      "x": "a thin paperback book",
+      "h": "a full plastic bottle of water",
+      "l": "a spoon"
+     }
+    ]
+   },
+   "materials": "{x} | things from around the room",
+   "setup": "{x} lies on the floor | show which shelves are allowed",
+   "ask": "ask child to find one thing that is heavier than {x} and one that is lighter, and to check by holding | lay the three in a row | ask: so is it heavy or light, the one in the middle? | many things are right, for example: heavier: {h}; lighter: {l} | answer: it is heavier than one and lighter than the other; both words fit, it depends on what it is beside",
+   "watch": [
+    {
+     "see": "says that it depends, or: heavier than this one, lighter than that one",
+     "means": "may use the words for two things together",
+     "next": "take the lightest one: can you find something lighter still?"
+    },
+    {
+     "see": "says only heavy, or only light",
+     "means": "may think of how it feels in the hand | that is how people often talk",
+     "next": "ask: next to this one, what is it? and next to that one?"
+    },
+    {
+     "see": "brings something bigger as the heavier one",
+     "means": "may go by size | sometimes right",
+     "next": "hold both, one in each hand"
+    },
+    {
+     "see": "brings two heavier things, or two lighter ones",
+     "means": "may have held them one after the other, or mixed up the words",
+     "next": "hold it together with {x}, one in each hand"
+    }
+   ],
+   "safety": "nothing heavier than child lifts easily | dropped things hurt toes: sit on the floor | no glass, knives, cleaning products or medicines | no pulling things from high up | small things: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "same-dough-new-shape",
+   "can": "keep",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a flat pancake",
+      "odd": "says the pancake is lighter now because it is thin, or heavier because it is wide"
+     },
+     {
+      "s": "a long snake",
+      "odd": "says the snake is heavier now because it is long, or lighter because it is thin"
+     },
+     {
+      "s": "five small balls",
+      "odd": "says five are heavier than one"
+     }
+    ]
+   },
+   "materials": "a clothes hanger with a notch or clip at each end | two matching small paper or cloth bags with handles | a hook or rail it can swing from | playdough, enough for two balls as big as a small orange",
+   "setup": "adult checks first that the hanger is level with both bags empty | make two balls of playdough, each about as big as a small orange, one in each bag; take off or add pinches until the hanger is about level | tap the hanger lightly each time: the hook can stick",
+   "ask": "child takes one ball out and makes {s} of it, all of the dough | ask: what will the hanger do when we put it back? why? | put it in, let go gently | answer: it stays about level; no dough came, none went | if one side sinks a little: look for bits on hands or table, or move the bag back to its place",
+   "watch": [
+    {
+     "see": "says that it stays level because it is the same dough",
+     "means": "may know that shape does not matter",
+     "next": "ask: what could we do to make that side go up? | taking off a big lump shows; a small pinch may not"
+    },
+    {
+     "see": "{odd}",
+     "means": "may go by the look | very common",
+     "next": "try it; then roll it back into a ball and try once more"
+    },
+    {
+     "see": "says it stays level, no reason",
+     "means": "may know it, or be guessing",
+     "next": "ask: how would you tell a friend who thinks it is wrong?"
+    },
+    {
+     "see": "wants to go on making shapes",
+     "means": "that is what dough is for",
+     "next": "hang up each new shape and guess first"
+    }
+   ],
+   "safety": "playdough: from a shop, or a recipe that cooks the dough; never dough made with raw flour, it can carry germs and hands go to mouths | not for eating | many contain wheat: check for allergy | keep from pets, it is salty | small balls: choking risk under 3 or if child mouths things | adult hangs it, low and away from faces | hanger hook: eye risk | no cords or strings round necks | cloth or paper bags only, never plastic | adult holds the hanger level while child puts things in or takes them out, then lets go slowly; faces back: with one bag empty it tips steeply and one end shoots up"
+  },
+  {
+   "id": "how-many-spoons-does-it-weigh",
+   "can": "units",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "x": [
+      "a small orange",
+      "a new bar of soap",
+      "a small apple"
+     ]
+    },
+    "rows": [
+     {
+      "u": "metal teaspoons, all the same"
+     },
+     {
+      "u": "pairs of small socks, all about the same, each rolled into a ball"
+     }
+    ]
+   },
+   "materials": "a clothes hanger with a notch or clip at each end | two matching paper or cloth bags with handles, big enough for ten small balls of socks | a hook or rail it can swing from | {x} | about eight {u}",
+   "setup": "adult checks first that the hanger is level with both bags empty, and tries out that there are enough things to balance {x}; if not, takes something lighter | {x} in one bag, the other bag empty",
+   "ask": "ask: how many will it take until the hanger is level? | child puts them in one at a time and counts | stop when it is level, or when the other side just goes down | say together: it weighs about as much as so many | answer: your own count; about is good enough",
+   "watch": [
+    {
+     "see": "adds one at a time, stops when it is level or just past it",
+     "means": "may see that equal things can be used to tell a weight",
+     "next": "ask: which would need more of them, {x} or your shoe? try it"
+    },
+    {
+     "see": "drops in a handful",
+     "means": "the count gets lost",
+     "next": "take them out, begin again: one, look, one, look"
+    },
+    {
+     "see": "goes on after that side has gone down",
+     "means": "may want to use them all up",
+     "next": "ask: which side is heavier now? how do you make it level?"
+    },
+    {
+     "see": "is sure that it must be exactly level",
+     "means": "often it lies between two numbers",
+     "next": "say: more than five, less than six, or whatever yours is"
+    }
+   ],
+   "safety": "nothing heavier than child lifts easily | dropped things hurt toes: sit on the floor | adult hangs it, low and away from faces | hanger hook: eye risk | no cords or strings round necks | cloth or paper bags only, never plastic | adult holds the hanger level while child puts things in or takes them out, then lets go slowly; faces back: with one bag empty it tips steeply and one end shoots up"
+  },
+  {
+   "id": "two-fair-bags",
+   "can": "split",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "set": "two full cans of the same kind, two potatoes, a paperback book, a clean shoe"
+     },
+     {
+      "set": "two new bars of soap, two oranges, a paperback book, a clean shoe"
+     },
+     {
+      "set": "two small full plastic bottles of water, lids tight, two apples, a clean shoe, a wooden spoon"
+     }
+    ]
+   },
+   "materials": "two matching strong cloth bags | {set}",
+   "setup": "everything lies on the floor, mixed up | both bags empty",
+   "ask": "say: two people carry this home, and nobody should have more to carry | ask child to put everything into the two bags so that they feel about the same | then: how did you check? | many ways are right; the number of things may differ",
+   "watch": [
+    {
+     "see": "lifts both, moves things over, lifts again",
+     "means": "may use the feel to make the two sides alike",
+     "next": "add one more thing from the room: how do you share now?"
+    },
+    {
+     "see": "puts three things in each bag, does not lift",
+     "means": "may share by number, not by weight",
+     "next": "say: carry both for a moment; who has more?"
+    },
+    {
+     "see": "puts one of each pair in each bag first",
+     "means": "a clever start",
+     "next": "ask: and the two things that are left? | if one of them is much heavier, something else has to move over too"
+    },
+    {
+     "see": "says it is fair, one bag feels heavier to you",
+     "means": "small differences are hard to feel, for you too",
+     "next": "swap hands and try again; about the same is enough"
+    }
+   ],
+   "safety": "nothing heavier than child lifts easily | dropped things hurt toes: sit on the floor | cans: no sharp edges | cloth bags only, never plastic | no bag over a head | wash fruit and potatoes before anyone eats them"
+  },
+  {
+   "id": "what-the-seesaw-tells",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "circle low, square high",
+      "q": "square low, star high",
+      "ans": "circle, then square, then star; nothing is left open",
+      "odd": "says that the first and the last cannot be compared, since they were never together",
+      "oddm": "careful | may not yet use the one in the middle",
+      "oddn": "play it with three real things, one clearly heavier than the next"
+     },
+     {
+      "p": "star low, circle high",
+      "q": "circle low, square high",
+      "ans": "star, then circle, then square; nothing is left open",
+      "odd": "says that the first and the last cannot be compared, since they were never together",
+      "oddm": "careful | may not yet use the one in the middle",
+      "oddn": "play it with three real things, one clearly heavier than the next"
+     },
+     {
+      "p": "circle low, square high",
+      "q": "circle low, star high",
+      "ans": "circle is the heaviest; square and star were never compared, so nobody can tell which of the two is heavier",
+      "odd": "puts square and star in an order",
+      "oddm": "may fill in what is not known",
+      "oddn": "ask: which drawing shows those two? what would we have to do to find out?"
+     },
+     {
+      "p": "square and star level",
+      "q": "circle low, square high",
+      "ans": "circle is the heaviest; square and star weigh the same",
+      "odd": "puts square and star in an order",
+      "oddm": "may expect that one is always heavier",
+      "oddn": "point to the level seesaw: what does it tell about those two?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "adult draws two seesaws with parcels, all the same size, one with a circle on it, one with a square, one with a star | first drawing: {p} | second drawing: {q} | first show with a hanger or your arms: the heavier side goes down",
+   "ask": "ask: what does each drawing tell? | then: can you put the three parcels in order, heaviest first? is there something the drawings do not tell? | answer: {ans}",
+   "watch": [
+    {
+     "see": "reads both drawings, tells the right order or what is still open",
+     "means": "may join two results",
+     "next": "child draws two seesaws for you to work out"
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "{oddn}"
+    },
+    {
+     "see": "says that the parcel up high is the heaviest",
+     "means": "may read high as more",
+     "next": "hold a full bag in one hand and an empty one in the other: which arm gets pulled down?"
+    },
+    {
+     "see": "asks how heavy they are in real life",
+     "means": "the drawings give no numbers",
+     "next": "say: we only know what the seesaws show"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "big against heavy, look-alike bags, finding things, hanger balance, three in order": "measurement-comparison-weight",
+  "first words, one bag that changes, wet and dry": "comparing-weights-heavier-lighter",
+  "eyes shut, tights, hidden spoons, fair tests, a pair that was not tried": "weight-comparison",
+  "any screen task": "weight cannot be felt on a screen; a drawn balance only tests reading a balance, and one paper card does that",
+  "the difference between weight and mass": "later",
+  "pounds and grams": "later"
+ }
+}

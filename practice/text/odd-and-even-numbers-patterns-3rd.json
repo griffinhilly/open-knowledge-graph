@@ -1,0 +1,149 @@
+{
+ "title": "Odd and even: what happens when you add",
+ "intro": "Your child is learning that an even number makes pairs with none left, and an odd number has one left over. That tells whether a total is odd or even before adding.",
+ "errors": {
+  "first-digit-decides": {
+   "means": "Your child may not know which digit decides.",
+   "next": "Cover all but the last digit. Hundreds and tens always make pairs."
+  },
+  "zero-is-special": {
+   "means": "Your child may think that zero is nothing or does not count.",
+   "next": "Count back from 6 in twos together: 6, 4, 2, 0."
+  },
+  "two-odds-stay-odd": {
+   "means": "Your child may go by the sound of the words.",
+   "next": "Draw 3 and 5 in pairs, then push the two leftovers together."
+  },
+  "overlooks-the-one-left-over": {
+   "means": "Your child may be looking at one of the two numbers only.",
+   "next": "Ask of each number, \"Does it have one left over?\""
+  },
+  "wrong-group": {
+   "means": "It may be a slip, or a guess between two choices.",
+   "next": "Say together, \"Even, none left. Odd, one left.\""
+  }
+ },
+ "tasks": {
+  "odd-or-even": {
+   "title": "Odd or even?",
+   "about": "This checks whether your child can tell if a number up to the hundreds is odd or even."
+  },
+  "without-adding": {
+   "title": "Without adding",
+   "about": "This checks whether your child can tell if a total is odd or even without adding."
+  },
+  "the-secret-number": {
+   "title": "The secret number",
+   "materials": "A paper bag or a sock to hide things in, and about 20 spoons, pencils or large blocks.",
+   "setup": "Secretly put {hid} number of things in the bag. Give your child {c} of the same things.",
+   "say": "Say, \"In my bag is {hid} number of things. I do not tell you how many.\" Ask, \"If we put yours and mine together, is the total odd or even? Can you be sure? Why?\" Then tip them out and make pairs. Answer: {res}, whatever is in the bag, because {why}.",
+   "watch": [
+    {
+     "see": "Says {res} and explains with leftovers.",
+     "means": "Your child may have a reason that works for every number.",
+     "next": "Ask, \"Would it still be so with {big} things in the bag?\""
+    },
+    {
+     "see": "Says that nobody can know.",
+     "means": "That is fair, as the number is secret.",
+     "next": "Ask, \"What do you know about the things in my bag when they are in pairs?\""
+    },
+    {
+     "see": "Tries one number, then decides.",
+     "means": "It is a good start. One example is not every number.",
+     "next": "Ask, \"And if there were two more in the bag?\""
+    },
+    {
+     "see": "Says the right word, with no reason.",
+     "means": "With only two words, it may be a guess.",
+     "next": "Lay your child's things in pairs. Ask, \"Is one left over? And in my bag?\""
+    }
+   ],
+   "safety": "Use a paper bag, not plastic, and keep it off faces. Small things are a choking risk for a child under 3 or one who mouths things. Use large blocks, spoons or socks."
+  },
+  "is-that-always-so": {
+   "title": "Is that always so?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write down: {claim}.",
+   "say": "\"Someone says that this is always so.\" Ask, \"Is it? How could you find out? How can you be sure?\" Answer: {ans}.",
+   "watch": [
+    {
+     "see": "{see}",
+     "means": "{m}",
+     "next": "{nx}"
+    },
+    {
+     "see": "Says yes at once, and tries nothing.",
+     "means": "Your child may go by how it sounds.",
+     "next": "Say, \"Try some numbers. What do you get? Could there be some that do not fit?\""
+    },
+    {
+     "see": "Knows the rule by heart.",
+     "means": "That is good to know, but it is not a reason yet.",
+     "next": "Ask, \"How would you show it with dots in pairs?\""
+    },
+    {
+     "see": "Tries only small numbers.",
+     "means": "That is a good place to start.",
+     "next": "Ask, \"What about a number over 100?\""
+    }
+   ],
+   "values": {
+    "no: 3 + 5 = 8 | it is always even": "no. 3 + 5 = 8, and it is always even",
+    "yes: both are all pairs, so the total is all pairs": "yes. Both are all pairs, so the total is all pairs",
+    "no: 3 + 5 = 8 | they may both be odd": "no. 3 + 5 = 8, so both numbers may be odd",
+    "yes: just one is left over": "yes. Just one is left over",
+    "no: 1 + 1 + 1 = 3 | two of the leftovers pair up, one stays, so it is always odd": "no. 1 + 1 + 1 = 3. Two of the leftovers pair up and one stays, so it is always odd",
+    "finds one example that breaks it": "Finds one example that breaks it.",
+    "tries a few examples, then gives a reason with pairs": "Tries a few examples, then gives a reason with pairs.",
+    "one is enough to show that a claim with always is wrong": "One is enough to show that a claim with \"always\" is wrong.",
+    "examples alone cannot show always; a reason can": "Examples alone cannot show \"always\". A reason can.",
+    "ask: can you mend the claim so that it is true?": "Ask, \"Can you mend the claim so that it is true?\"",
+    "ask: does your reason work for very large numbers too?": "Ask, \"Does your reason work for very large numbers too?\""
+   }
+  },
+  "a-bet-on-two-dice": {
+   "title": "A bet on two dice",
+   "materials": "Two dice, paper and a pencil.",
+   "setup": "Agree on the game: roll both dice, then {do}.",
+   "say": "Before rolling, ask, \"Will the result be even more often, odd more often, or each about as often?\" Write the guess down. Roll 20 times and make a mark for each, even or odd. Then ask, \"Why did it come out like this?\" Answer: {ans}.",
+   "watch": [
+    {
+     "see": "Makes a guess, compares and looks for a reason.",
+     "means": "Your child may link the rolls to what odd and even do.",
+     "next": "Ask, \"Can you change the game so that it comes out differently?\""
+    },
+    {
+     "see": "Changes the guess after a few rolls.",
+     "means": "Watching what happens is good.",
+     "next": "Say, \"Let the first guess stand, and write the new one beside it.\""
+    },
+    {
+     "see": "Is puzzled that the marks do not fit the answer exactly.",
+     "means": "20 rolls are few, and luck moves them about.",
+     "next": "Roll 20 more and put both lists together."
+    },
+    {
+     "see": "Looks only at who wins.",
+     "means": "It is a game after all.",
+     "next": "Play it out, then ask for one reason."
+    }
+   ],
+   "safety": "Dice are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "each about as often: 18 of the 36 pairs of numbers give even, 18 odd": "each about as often. Of the 36 pairs of numbers, 18 give even and 18 odd",
+    "each about as often: 18 of the 36 pairs give even, 18 odd | two equal numbers give 0, which is even": "each about as often. Of the 36 pairs, 18 give even and 18 odd. Two equal numbers give 0, which is even",
+    "always even: a number and the same number again make pairs": "always even. A number and the same number again make pairs",
+    "even far more often: 27 of the 36 pairs | odd only when both numbers are odd": "even far more often, in 27 of the 36 pairs. It is odd only when both numbers are odd"
+   }
+  }
+ },
+ "lines": {
+  "number": "Is this number odd or even? Tap one. Then tap the check mark.",
+  "number.even": "The last digit is 0, 2, 4, 6, or 8. Everything makes pairs.",
+  "number.odd": "The last digit is 1, 3, 5, 7, or 9. One is left over.",
+  "total": "Do not add. Will the total be odd or even? Tap one. Then tap the check mark.",
+  "total.even": "Both numbers are even, or both are odd. Nothing is left over.",
+  "total.odd": "One number is odd and one is even. One is left over."
+ }
+}

@@ -1,0 +1,378 @@
+{
+ "topic": "discovering-color-through-observation",
+ "understand": {
+  "name": "a name such as white tells the usual color; your eyes see the color here and now",
+  "light": "the light changes what you see: lamp, evening, shade; so does light that bounces off a colored thing near by",
+  "shadow": "a shadow on something white is not always plain gray; outside under a blue sky it can look bluish",
+  "one": "one thing seldom has one color; there are lighter, darker and different places on it",
+  "people": "people do not all see colors alike"
+ },
+ "can": {
+  "cause": {
+   "claim": "explain",
+   "does": "tells a change in the light from a change in the thing"
+  },
+  "look": {
+   "claim": "recognize",
+   "does": "sees the color of one spot without its name"
+  },
+  "match": {
+   "claim": "produce",
+   "does": "finds a crayon for each spot, not for the thing"
+  },
+  "light": {
+   "claim": "transfer",
+   "does": "predicts what other light will do"
+  }
+ },
+ "errors": {
+  "thinks-the-thing-changed": {
+   "looks": "says the thing itself changed",
+   "suggests": "may take each new look for a new color of the thing",
+   "next": "ask: what will it look like tomorrow at noon?"
+  },
+  "blames-the-light": {
+   "looks": "says it was only the light",
+   "suggests": "may have learned that light changes everything",
+   "next": "carry it to the window in your mind: is the old color back?"
+  }
+ },
+ "lines": {
+  "why": "the color you see has changed. did the thing itself change, or only the light on it?",
+  "why.self": "its stuff has changed, or something new is on it; it looks different in any light",
+  "why.light": "the thing is as it was; other light falls on it, or light bounces onto it from something near by"
+ },
+ "tasks": [
+  {
+   "id": "the-thing-or-the-light",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "why",
+    "groups": {
+     "self": "The thing changed",
+     "light": "Only the light changed"
+    },
+    "items": [
+     {
+      "t": "A green banana is yellow a week later.",
+      "g": "self",
+      "e": {
+       "light": "blames-the-light"
+      }
+     },
+     {
+      "t": "A white sock looks pink after a wash with a red one.",
+      "g": "self",
+      "e": {
+       "light": "blames-the-light"
+      }
+     },
+     {
+      "t": "A red curtain looks pale after ten summers.",
+      "g": "self",
+      "e": {
+       "light": "blames-the-light"
+      }
+     },
+     {
+      "t": "A pale stone looks dark once you have wet it.",
+      "g": "self",
+      "e": {
+       "light": "blames-the-light"
+      }
+     },
+     {
+      "t": "Bread comes brown out of the toaster.",
+      "g": "self",
+      "e": {
+       "light": "blames-the-light"
+      }
+     },
+     {
+      "t": "An iron gate looks orange, for it is full of rust.",
+      "g": "self",
+      "e": {
+       "light": "blames-the-light"
+      }
+     },
+     {
+      "t": "A green tomato is red two weeks later.",
+      "g": "self",
+      "e": {
+       "light": "blames-the-light"
+      }
+     },
+     {
+      "t": "A brown fence is white after painting.",
+      "g": "self",
+      "e": {
+       "light": "blames-the-light"
+      }
+     },
+     {
+      "t": "A gray sidewalk has yellow chalk all over it.",
+      "g": "self",
+      "e": {
+       "light": "blames-the-light"
+      }
+     },
+     {
+      "t": "A shiny new penny is dull brown years later.",
+      "g": "self",
+      "e": {
+       "light": "blames-the-light"
+      }
+     },
+     {
+      "t": "A white wall is orange in the evening sun.",
+      "g": "light",
+      "e": {
+       "self": "thinks-the-thing-changed"
+      }
+     },
+     {
+      "t": "A green car looks black on a dark night.",
+      "g": "light",
+      "e": {
+       "self": "thinks-the-thing-changed"
+      }
+     },
+     {
+      "t": "A white shirt turns yellowish under an old lamp.",
+      "g": "light",
+      "e": {
+       "self": "thinks-the-thing-changed"
+      }
+     },
+     {
+      "t": "Snow is bluish in the shade of a house.",
+      "g": "light",
+      "e": {
+       "self": "thinks-the-thing-changed"
+      }
+     },
+     {
+      "t": "A white cup shows a red glow next to a red book.",
+      "g": "light",
+      "e": {
+       "self": "thinks-the-thing-changed"
+      }
+     },
+     {
+      "t": "A gray street shines gold just after sunrise.",
+      "g": "light",
+      "e": {
+       "self": "thinks-the-thing-changed"
+      }
+     },
+     {
+      "t": "A white tent looks green under leafy trees.",
+      "g": "light",
+      "e": {
+       "self": "thinks-the-thing-changed"
+      }
+     },
+     {
+      "t": "On a stage, a white dress is blue, and pink a second later.",
+      "g": "light",
+      "e": {
+       "self": "thinks-the-thing-changed"
+      }
+     },
+     {
+      "t": "A red apple looks nearly black in a dim room.",
+      "g": "light",
+      "e": {
+       "self": "thinks-the-thing-changed"
+      }
+     },
+     {
+      "t": "A white cat on a green lawn has a green shine on its belly.",
+      "g": "light",
+      "e": {
+       "self": "thinks-the-thing-changed"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "through-the-peephole",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "spot": "a shadow on a white sheet or a white wall",
+      "name": "white, or gray",
+      "look": "often bluish, yellowish or brownish, by the light in the room"
+     },
+     {
+      "spot": "the trunk of a tree",
+      "name": "brown",
+      "look": "often gray or greenish"
+     },
+     {
+      "spot": "the darkest and the lightest place on one banana or one orange",
+      "name": "yellow, or orange",
+      "look": "the dark place leans toward brown or green, the light place may be nearly white"
+     },
+     {
+      "spot": "a green houseplant or a patch of grass",
+      "name": "green",
+      "look": "often yellowish where light falls on it, dark and bluish or brownish in the shade"
+     }
+    ]
+   },
+   "materials": "a sheet of white paper with a hole as big as a pea | crayons or colored pencils",
+   "setup": "say first: what color is {spot}? write down the answer",
+   "ask": "then look at it through the hole, at arm's length, so that you see only a spot of color and not the thing | ask: if this were a crayon, which one would it be? lighter or darker? | find the nearest crayon; mix two if none fits | compare with the first answer; many people say {name} | often seen: {look} | ask: what did the hole hide from you?",
+   "watch": [
+    {
+     "see": "names a color that surprised them",
+     "means": "sees the spot, not the name",
+     "next": "ask: where else could a name fool us?"
+    },
+    {
+     "see": "says the usual name again",
+     "means": "knows the thing too well",
+     "next": "move the hole so that no edge can be seen"
+    },
+    {
+     "see": "no crayon fits",
+     "means": "that is normal",
+     "next": "lay two over each other lightly"
+    },
+    {
+     "see": "mixes up the same colors again and again, such as red and green",
+     "means": "some people see these colors differently; that is not a mistake",
+     "next": "go by lighter and darker | ask about an eye check at the next visit"
+    }
+   ],
+   "safety": "window closed or guarded, no climbing | never look at the sun | outside: stand where no cars come | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "one-thing-three-lights",
+   "can": "light",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a white cup or a plain white sock"
+     },
+     {
+      "thing": "a plain gray stone or a piece of gray cardboard"
+     },
+     {
+      "thing": "a yellow lemon or a yellow toy"
+     }
+    ]
+   },
+   "materials": "{thing} | crayons | paper with three boxes | a lamp | sheets of red, green and blue paper",
+   "setup": "choose three places: at the window by day, under a lamp in the evening, and close beside a sheet of colored paper in bright light",
+   "ask": "bet first: in which place will {thing} look most different? | at each place color one box with the color of its brightest side and of its shadow side | later lay the boxes side by side | ask: did {thing} change? what did? | ask: what color would you say it is, if a friend asked? both answers can be right: the usual color, and the one you saw there | if hardly a difference is seen: move the colored paper closer, nearly touching",
+   "watch": [
+    {
+     "see": "tells the light from the thing",
+     "means": "sees two reasons for a color",
+     "next": "ask: what would a blue lamp do?"
+    },
+    {
+     "see": "colors all three boxes alike",
+     "means": "the brain evens it out; that happens to everybody",
+     "next": "look through a small paper hole at each"
+    },
+    {
+     "see": "says that one of the boxes is wrong",
+     "means": "looks for the one true color",
+     "next": "ask: which light is the right one, then?"
+    },
+    {
+     "see": "sees no glow from the paper",
+     "means": "the light is too weak",
+     "next": "stand the paper where the light falls on it, close to the thing"
+    }
+   ],
+   "safety": "a flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles | window closed or guarded, no climbing | never look at the sun | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "how-many-crayons-in-an-orange",
+   "can": "match",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "an orange or a lemon"
+     },
+     {
+      "thing": "a brown shoe"
+     },
+     {
+      "thing": "a green pepper or a cucumber"
+     },
+     {
+      "thing": "a slice of bread"
+     }
+    ]
+   },
+   "materials": "{thing} | all the crayons you have | paper",
+   "setup": "a lamp or a window at the side",
+   "ask": "ask first: how many crayons do you need for {thing}? | then go over it slowly: the lightest spot, the darkest, a spot near the edge, a spot next to the table | for each, hold crayons beside it until one is near enough, and make a small patch | ask: how many now? which one surprised you? | then draw {thing} with those patches, and once more with one crayon only | lay the two side by side: what does each one tell? neither is wrong",
+   "watch": [
+    {
+     "see": "finds four or more",
+     "means": "looks at spots",
+     "next": "ask: which patch is the farthest from the name?"
+    },
+    {
+     "see": "says it is all one color",
+     "means": "goes by the name",
+     "next": "cover all but two spots: are they really the same?"
+    },
+    {
+     "see": "picks black for the shadow",
+     "means": "a habit",
+     "next": "hold the black crayon there: is it that dark?"
+    },
+    {
+     "see": "likes the one-crayon drawing better",
+     "means": "a good way to draw too",
+     "next": "ask: what is it good for? signs, comics, a quick note"
+    }
+   ],
+   "safety": "food: do not eat it after crayons or dirty hands touched it | small pieces: choking risk for a child under 3 or one who mouths things | a flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles"
+  }
+ ],
+ "left_out": {
+  "the three words for a color": "color-hue-saturation-and-value",
+  "a gray on two grounds": "color-temperature shows it",
+  "the color of skin as an exercise": "needs a trusted group; not a card for strangers"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/formal_analysis.html",
+  "https://wtamu.edu/~cbaird/sq/2014/02/10/why-doesnt-the-outside-world-appear-blue-even-though-so-much-light-comes-from-the-blue-sky/",
+  "https://opg.optica.org/ao/abstract.cfm?URI=AO-33-21-4719 (summary only)",
+  "https://en.wikipedia.org/wiki/Purkinje_effect"
+ ]
+}

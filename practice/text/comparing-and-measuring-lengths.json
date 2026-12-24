@@ -1,0 +1,189 @@
+{
+ "title": "Which is longer",
+ "intro": "Your child is learning to compare lengths, sometimes by counting units for things that are far apart. About the same is an answer too, if you say how close is close enough.",
+ "errors": {},
+ "tasks": {
+  "close-enough": {
+   "title": "Close enough",
+   "materials": "Take {model} and about eight things from the room, some close to that length.",
+   "setup": "Make three places on the floor: longer, shorter and about the same. Say, \"About the same means less than a finger width apart.\"",
+   "say": "Have your child hold each thing against {model} and put it in its place. Then hold up one from about the same and ask, \"Is it exactly the same? How do you know?\" To check, put one end of each level and look at the other ends.",
+   "watch": [
+    {
+     "see": "Puts one end of each level and checks the gap with a finger.",
+     "means": "Your child may know how to compare fairly, and that close has a limit.",
+     "next": "Look for something that only just misses the finger width."
+    },
+    {
+     "see": "Puts nothing in about the same.",
+     "means": "Your child may keep it for things that match exactly.",
+     "next": "Lay a finger in the gap and ask, \"Is the gap smaller than your finger?\" If so, it is close enough."
+    },
+    {
+     "see": "Puts a lot in about the same.",
+     "means": "Your child may be going by eye.",
+     "next": "Check one of them with both ends."
+    },
+    {
+     "see": "Sorts by how big or heavy it is.",
+     "means": "Longer may mean bigger here.",
+     "next": "Run a finger from end to end and say, \"This is what we compare.\""
+    }
+   ],
+   "safety": "No glass and nothing sharp. Small objects are a choking risk for a child under 3 or one who mouths things. You do the cutting and keep the scissors out of reach."
+  },
+  "one-here-one-there": {
+   "title": "One here, one there",
+   "materials": "12 sheets of paper, all the same size, more paper and a crayon.",
+   "setup": "The two things to compare are {a} and {b}. They stay where they are.",
+   "say": "\"Which is longer, or are they about the same? Guess first.\" Your child lays sheets along {a}, the long side of each sheet along the edge, counts them and writes or draws the number. Then do the same along {b}. Ask, \"Is one longer, or are they about the same? By how many sheets?\" Measure too, since the answer depends on your things.",
+   "watch": [
+    {
+     "see": "Measures both the same way and compares the numbers.",
+     "means": "Your child may see that numbers can bring two far things together.",
+     "next": "Ask, \"Could we do it with only one sheet?\""
+    },
+    {
+     "see": "Turns the sheets the other way for the second one.",
+     "means": "That makes another unit.",
+     "next": "Lay two sheets side by side, one turned, and ask, \"Do they cover the same?\""
+    },
+    {
+     "see": "Gets the same number for both.",
+     "means": "It can be so: they are about the same.",
+     "next": "Ask, \"Which one had more left over at the end?\""
+    },
+    {
+     "see": "Decides by looking and does not need the numbers.",
+     "means": "A big difference can be seen.",
+     "next": "Ask, \"How many sheets longer? Can you see that?\""
+    },
+    {
+     "see": "Leaves gaps, or lets sheets overlap.",
+     "means": "Your child may be counting sheets rather than covering the edge.",
+     "next": "Run a finger along and ask, \"Is every bit covered, only once?\""
+    }
+   ],
+   "safety": "Paper on the floor slips, so no running over it. Keep nothing breakable on the table edge."
+  },
+  "how-many-must-i-bring": {
+   "title": "How many to bring",
+   "materials": "{all} paper strips, all the same length, and paper tape.",
+   "setup": "Lay nothing out yet. Say, \"Road one is {a} strips long and road two is {b} strips long. I want both to be the same length.\"",
+   "say": "\"Which road is shorter? How many strips must I bring to make it as long as the other?\" Your child says first. Then lay both roads side by side, both starting at a tape mark, and add the strips. The answer: road two, {d}.",
+   "watch": [
+    {
+     "see": "Says {d} before anything is laid.",
+     "means": "Your child may see the difference in the numbers.",
+     "next": "Ask, \"What if I may only take strips away?\""
+    },
+    {
+     "see": "Lays both roads and counts the part that has no partner.",
+     "means": "That is a sure way.",
+     "next": "Cover the part they share and say, \"This much is the same in both.\""
+    },
+    {
+     "see": "Says {a}.",
+     "means": "Your child may hear it as how long the longer one is.",
+     "next": "Ask, \"How many are there already in road two?\""
+    },
+    {
+     "see": "Says {s}.",
+     "means": "Your child may be putting both numbers together.",
+     "next": "Lay the roads and ask, \"Do we need a new road, or only a piece?\""
+    },
+    {
+     "see": "Does not start the roads at the same mark.",
+     "means": "Then the ends cannot show it.",
+     "next": "Push both to the tape mark and look again."
+    }
+   ],
+   "safety": "Paper pieces are not for a child who mouths things. You do the cutting and keep the scissors out of reach. Paper tape is not for a child who mouths things, and lift it after."
+  },
+  "longer-than-this-shorter-than-that": {
+   "title": "Longer and shorter than",
+   "materials": "{hi} large spoons, all the same length.",
+   "setup": "Put spoons on the floor as a start. Say, \"It has to be longer than {lo} and shorter than {hi} of these spoons.\"",
+   "say": "\"What in this room could it be? Guess first.\" Your child finds something, then measures it with the spoons. Next, find one that is too long and one that is too short. Possible places to look: {ex}. The spoons decide.",
+   "watch": [
+    {
+     "see": "Guesses, measures and changes the guess.",
+     "means": "Your child may be using the measure to think ahead.",
+     "next": "Ask for something that is just under {hi}."
+    },
+    {
+     "see": "Shows with their hands how long {lo} and {hi} are, then looks around.",
+     "means": "That is a good way to carry a length in mind.",
+     "next": "Ask, \"Which of the two is it nearer to?\""
+    },
+    {
+     "see": "Finds something longer than {hi}.",
+     "means": "Your child may keep only the first half of the rule in mind.",
+     "next": "Say the rule in two parts. Make the short row and say, \"Longer than this.\" Then make the long row and say, \"Shorter than this.\""
+    },
+    {
+     "see": "Finds something exactly {lo} or exactly {hi} long.",
+     "means": "It is just on the edge. Between leaves these out.",
+     "next": "Ask, \"What could be a little longer, or a little shorter?\""
+    },
+    {
+     "see": "Brings something and does not measure.",
+     "means": "The hunt may be the fun part.",
+     "next": "Lay the spoons along it together."
+    }
+   ],
+   "safety": "No spoons in the mouth while walking. Nothing heavy, sharp or breakable is carried, and no climbing."
+  },
+  "do-the-numbers-tell": {
+   "title": "Do the numbers tell",
+   "materials": "One large spoon and one crayon, clearly shorter than the spoon.",
+   "setup": "There are no lines to look at. Put the spoon and crayon in front of your child and say, \"Somebody phoned and told me about two lines in another house.\"",
+   "say": "\"{m}.\" Ask, \"Which line is longer, or can we not tell? How do you know?\" The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Gives an answer that fits, with a reason that names the number and the unit.",
+     "means": "Your child may be weighing both together.",
+     "next": "Let your child make up a message for you."
+    },
+    {
+     "see": "{odd}.",
+     "means": "{oddm}.",
+     "next": "{oddn}"
+    },
+    {
+     "see": "Gives the right answer but no reason.",
+     "means": "It may be a guess.",
+     "next": "Say, \"Show me with the spoon and the crayon.\""
+    },
+    {
+     "see": "Wants to see the lines.",
+     "means": "That would settle it.",
+     "next": "Say, \"They are far away. What could we ask on the phone?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "line one is 5 spoons long, line two is 8 spoons long": "Line one is 5 spoons long, line two is 8 spoons long",
+    "line one is 4 spoons long, line two is 9 crayons long": "Line one is 4 spoons long, line two is 9 crayons long",
+    "line one is 5 spoons long, line two is 5 crayons long": "Line one is 5 spoons long, line two is 5 crayons long",
+    "line one is 7 spoons long, line two is 4 crayons long": "Line one is 7 spoons long, line two is 4 crayons long",
+    "line two: the same unit, and more of them": "line two, because the unit is the same and there are more of them",
+    "line one: just as many, and a spoon is longer than a crayon": "line one, because there are just as many, and a spoon is longer than a crayon",
+    "line one: more of them, and each one is longer": "line one, because there are more of them, and each one is longer",
+    "says line one, or that nobody can tell": "Says line one, or that nobody can tell",
+    "says line two, because 9 is more": "Says line two, because 9 is more",
+    "says they are the same": "Says they are the same",
+    "says that nobody can tell": "Says that nobody can tell",
+    "may not see that both are spoons": "Your child may not see that both are spoons",
+    "may go by the bigger number": "Your child may be going by the bigger number",
+    "may go by the number only": "Your child may be going by the number only",
+    "sensible, two different units | here both facts point the same way": "A sensible idea with two different units. Here both facts point the same way",
+    "ask: 5 what? 8 what?": "Ask, \"5 what? 8 what?\"",
+    "put a spoon and a crayon side by side; what would you need to find out?": "Put a spoon and a crayon side by side and ask, \"What would you need to find out?\"",
+    "lay one spoon and one crayon side by side: which row of five gets longer?": "Lay one spoon and one crayon side by side and ask, \"Which row of five gets longer?\"",
+    "ask: which one is longer, a spoon or a crayon? which line has more of them?": "Ask, \"Which one is longer, a spoon or a crayon? Which line has more of them?\"",
+    "the numbers alone do not tell: we need to know how many crayons are as long as a spoon; if child lays the crayon along the spoon and works it out from there, that is right too": "the numbers alone do not tell. We need to know how many crayons are as long as a spoon. If your child lays the crayon along the spoon and works it out from there, that is right too"
+   }
+  }
+ }
+}

@@ -19,17 +19,28 @@ status: validated
 
 ## Core Idea
 
-An allergy is an overreaction by the immune system to a substance that is normally harmless -- like pollen, pet dander, certain foods, or insect stings. The immune system mistakenly treats these substances (called allergens) as dangerous invaders and launches a defensive response: releasing chemicals like histamine that cause symptoms such as sneezing, itchy eyes, hives, swelling, or in severe cases, anaphylaxis (a life-threatening whole-body reaction). Allergies are not infections -- you can't catch them from someone else. They tend to run in families and can appear at any age. Managing allergies involves avoiding known triggers, using medications (like antihistamines) to control symptoms, and carrying emergency medication (like an EpiPen) for severe allergies.
+An allergy is an overreaction by the immune system to a substance that is normally harmless -- like pollen, pet dander, certain foods, or insect stings. The immune system mistakenly treats these substances (called allergens) as dangerous invaders and launches a defensive response: releasing chemicals like histamine that cause symptoms such as sneezing, itchy eyes, hives, swelling, or in severe cases, anaphylaxis (a life-threatening whole-body reaction). Allergies are not infections -- you can't catch them from someone else. They tend to run in families and can appear at any age. If you live with an allergy, keep away from the trigger. Medicines called antihistamines can ease mild signs such as itching and sneezing. People with severe allergies always carry epinephrine, the emergency medicine. It comes as an injector or, for some people, a nose spray. Antihistamines never replace epinephrine in a severe reaction.
 
 ## How It's Best Learned
 
-Use the "false alarm" analogy: the immune system is like a security system that mistakes a harmless visitor (pollen, peanut protein) for a burglar and triggers a full alarm response. Discuss common allergens with real-world examples students may encounter: peanut-free tables at lunch, classmates with EpiPens, seasonal allergy symptoms. Emphasize that allergies vary in severity -- hay fever is uncomfortable but manageable, while severe food allergies can be life-threatening. Teach students to take others' allergies seriously even if they seem minor.
+Start with a picture. A smoke alarm is meant for fire, but it can go off because of toast. Your body does the same kind of thing with pollen or peanut. Then find where the picture fails: a toast alarm only makes noise, while an allergy can really hurt someone.
+
+Next, read closed food packages and look for milk, egg, wheat or nuts in the list. Nothing is opened or tasted, and leave out any food that somebody at home is allergic to. The picture on the front does not tell you. For someone with that allergy, "may contain" and no list both mean no.
+
+Practice with a toy friend who feels strange after eating. Tell a grown-up who it is, what happened just before and what is wrong. Interrupt; do not wait politely. If no grown-up is near, call the emergency number: 911 in the US, 112 across the EU, 999 in the UK. Other countries have others, so look yours up. Make no real call for practice. A grown-up or someone trained for it gives the medicine.
+
+Never taste, touch or sniff something to test an allergy, and never swap food with someone who has a food allergy. If you have an allergy yourself, the plan from your doctor comes before anything on this page.
+
+Stuck? Go back to the smoke alarm. What is the harmless thing, and what does the body do?
 
 ## Common Misconceptions
 
-- Thinking allergies are a sign of a weak immune system -- allergies actually involve an overactive immune system, not a weak one.
-- Believing people with food allergies are exaggerating or being picky -- severe food allergies can cause anaphylaxis, which can be fatal without immediate treatment.
-- Thinking you're born with all the allergies you'll ever have -- allergies can develop at any age, and some childhood allergies are outgrown.
+- You may think allergies come from a weak body. The body's defenses work hard, but against the wrong thing.
+- You may think a small taste cannot hurt. With a food allergy, a small amount can be enough.
+- You may think a mild reaction last time means a mild one next time. Nobody can tell from the last one.
+- You may think people with food allergies are just picky. A severe reaction can kill if it is not treated at once.
+- You may think you can catch an allergy. There is no germ.
+- You may think you are born with all your allergies. They can begin at any age, and some children outgrow some. Only a doctor can find that out, never a test at home.
 
 ## Questions
 
@@ -37,12 +48,12 @@ Use the "false alarm" analogy: the immune system is like a security system that 
 - question: "Why does a person with a pollen allergy sneeze and get watery eyes in spring, even though pollen is not a germ or a dangerous substance?"
   type: multiple-choice
   options:
-    - "Pollen contains tiny bacteria that cause infection"
-    - "The immune system mistakenly identifies pollen as a threat and releases chemicals like histamine that cause inflammation"
-    - "Pollen is actually toxic to humans in small amounts"
-    - "The nose is allergic to all plant materials"
+    - "Pollen carries tiny bacteria that infect the nose"
+    - "The body fights pollen as if it were dangerous"
+    - "Pollen is poisonous to all people in small amounts"
+    - "The nose cannot cope with any kind of plant"
   answer: 1
-  explanation: "In a person with a pollen allergy, the immune system has incorrectly classified pollen proteins as dangerous. When pollen enters the nose, the immune system releases histamine and other inflammatory chemicals as if fighting an infection. These chemicals cause blood vessels to swell (stuffiness), mucus production to increase (runny nose), and nerves to become irritated (sneezing, itching). The pollen itself is harmless -- the symptoms are caused entirely by the immune system's overreaction."
+  explanation: "Pollen does not harm most people. In someone with this allergy, the immune system takes it for a danger and lets out histamine and other chemicals. They make the nose run and swell, and make it itch and sneeze."
 
 - question: "Allergies are caused by a weak immune system that can't handle normal substances."
   type: true-false
@@ -51,8 +62,8 @@ Use the "false alarm" analogy: the immune system is like a security system that 
 
 - question: "Why is it important to take a classmate's food allergy seriously, even if the food seems harmless to you?"
   type: short-answer
-  answer: "A food that is harmless to you can trigger a severe allergic reaction (anaphylaxis) in someone with a food allergy. Anaphylaxis can cause throat swelling, breathing difficulty, a dangerous drop in blood pressure, and can be fatal within minutes without emergency treatment. Even trace amounts of the allergen can trigger a reaction in sensitive individuals."
-  explanation: "This question addresses the social responsibility aspect of allergy awareness. Severe food allergies are a medical condition, not a preference. A child with a peanut allergy who is exposed to peanut residue on a shared surface could experience anaphylaxis. Understanding this transforms allergy awareness from a rule you follow to a responsibility you understand."
+  answer: "A food that is harmless to you can cause a severe reaction (anaphylaxis) in someone else: swelling in the throat, trouble breathing, passing out. It can kill within minutes if it is not treated. Even a small amount eaten can be enough."
+  explanation: "A food allergy is an illness, not a taste. Swallowing the food is the main danger. A trace on a table matters because hands go from there to food and mouth, above all in young children. So do not share food, wash hands with soap, wipe tables, and tell a grown-up at once if a friend feels strange."
 ```
 
 ## Explainer
@@ -63,8 +74,8 @@ In a person with allergies, the immune system identifies a harmless substance --
 
 Histamine is the chemical responsible for most allergy symptoms. It causes blood vessels to dilate and become leaky (leading to swelling and redness), stimulates mucus production (runny nose), irritates nerves (itching and sneezing), and can constrict airways (wheezing and difficulty breathing). All of these responses are the same tools the immune system uses to fight real infections -- they're just being deployed against something that isn't actually dangerous.
 
-Allergy severity ranges enormously. **Seasonal allergies** (hay fever) cause sneezing, itchy eyes, and congestion -- uncomfortable but not dangerous. **Mild food allergies** might cause hives or stomach upset. But **severe allergies** can trigger **anaphylaxis** -- a rapid, whole-body reaction where the throat swells shut, blood pressure drops dangerously, and the person can die within minutes without treatment. People at risk for anaphylaxis carry **epinephrine auto-injectors** (EpiPens), which counteract the reaction long enough to get to an emergency room.
+Allergy severity ranges enormously. **Seasonal allergies** (hay fever) cause sneezing, itchy eyes and a stuffy nose. Hay fever is mostly a nuisance, but wheezing or trouble breathing needs a doctor. A **food allergy** can cause only hives or a stomach ache one time and a severe reaction the next, so no food allergy is called safely mild. But **severe allergies** can cause **anaphylaxis**, a fast reaction of the whole body, with swelling in the throat, trouble breathing or faintness. Without treatment a person can die within minutes. Tell a grown-up at once. **Epinephrine** must be given straight away, by the person, a grown-up or someone trained. Then call the emergency number: 911 in the US, 112 across the EU, 999 in the UK. Other countries have others, so look yours up. The person lies down and does not stand up or walk; if breathing is hard, they may sit up. Someone who is pregnant lies on the left side. If they are no better after 5 minutes, give a second dose, if there is one. They go to the hospital even when they feel better, because the reaction can come back. People at risk carry two doses, as an injector or a nose spray. Antihistamine pills are not a treatment for anaphylaxis.
 
-**Antihistamines** are the most common allergy medications. They work by blocking histamine from binding to cells, preventing or reducing symptoms. Some are taken daily during allergy season; others are taken as needed. For severe or persistent allergies, doctors may recommend **allergy shots** (immunotherapy), which gradually expose the immune system to increasing amounts of the allergen to desensitize it over time.
+**Antihistamines** are the most common allergy medications. They work by blocking histamine from binding to cells, preventing or reducing symptoms. Some are taken daily during allergy season; others are taken as needed. Some people get **allergy shots** or a similar treatment. A doctor gives tiny amounts of the trigger that grow slowly, over a long time. It is done only with a doctor and never tried at home, because it can set off a severe reaction.
 
-Allergies tend to run in families -- if your parents have allergies, you're more likely to develop them, though not necessarily to the same substances. Some childhood allergies (like milk or egg allergies) are commonly outgrown, while others (like peanut or shellfish allergies) tend to be lifelong. Allergies can also develop for the first time at any age, even to substances you've been exposed to before without problems.
+Allergies tend to run in families -- if your parents have allergies, you're more likely to develop them, though not necessarily to the same substances. Many children outgrow allergies to milk, egg, wheat or soy, while peanut, tree nut and shellfish allergies mostly stay. Only a doctor tests whether an allergy is gone, never a taste at home. Allergies can also develop for the first time at any age, even to substances you've been exposed to before without problems.

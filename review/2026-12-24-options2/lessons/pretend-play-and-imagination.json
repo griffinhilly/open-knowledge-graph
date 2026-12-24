@@ -1,0 +1,17 @@
+{
+ "id": "pretend-play-and-imagination",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"To copy exactly what someone else is doing\", \"To think of things in your mind that are not really there\", \"To only play with real things\", \"To sit still and do nothing\"]",
+   "new": "  options: [\"To copy exactly what someone else is doing with their hands\", \"To think of things in your mind that are not really there\", \"To only play with real things\", \"To sit still and do nothing\"]",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"Nothing, it is just a box\", \"A spaceship, a car, a house, or almost anything\", \"Only a box\", \"A real car\"]",
+   "new": "  options: [\"Nothing, because it is just a box\", \"Almost anything, like a spaceship\", \"Only a box\", \"A real car\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

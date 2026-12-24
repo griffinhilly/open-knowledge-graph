@@ -24,60 +24,78 @@ status: validated
 # Value Perception: Lights and Darks
 
 ## Core Idea
-Value refers to the lightness or darkness of a color or tone on a scale from white to black. Effective use of value creates visual interest, directs attention, and establishes spatial depth. Value is independent of color; any color can be light or dark depending on its value.
+Value means how light or dark something looks. A color name does not tell you the value: sky blue is light and navy is dark, though both are blue. One thing can have many values. A white cup, for example, has a darker side. To see value, nearly shut your eyes or look at a black-and-white photo. This is different from asking what color it is, or what the thing is called. You can ask about each spot by itself: is it light, dark or somewhere in between?
 
 ## How It's Best Learned
-Create value scales using graphite or paint, progressing from light to dark. Observe light and shadow on three-dimensional objects. Squint at images to see value relationships more clearly without the distraction of color.
+1. Nearly shut your eyes and look around the room. Where is it lightest, and where darkest?
+2. Dim the room, with one light from one side. Set a shiny black shoe beside a white sock. Find the lightest spot on the shoe and the darkest spot on the sock.
+3. Cut two small holes in dark paper. Use one light only, with one thing in the light and the other close beside it in deep shade. Look through the holes so that you see only one spot of each of the two things. Which spot is lighter?
+4. Take the paper away. Does your eye change its mind?
+5. In the evening, let the room get darker. What goes first, the names of the colors or light and dark?
+6. Check with a black-and-white photo.
+
+Never look at the sun, and never through the holes at the sun or a lamp. A flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles. Window closed or guarded, no climbing. Clear the floor before it gets dark.
+
+Stuck? Do not ask what the thing is. Ask how gray it would be in a photo.
 
 ## Common Misconceptions
-- Value is the same as brightness; value specifically refers to the light-dark position on a grayscale.
-- Colors of the same hue always have the same value; a blue can be much lighter or darker than another blue.
+- "Vivid means light." A ripe tomato is vivid, and darker than an egg.
+- "Both are blue, so they are equally dark." Compare sky blue and navy.
+- "White things are white all over." The side away from the lamp is darker.
+- "I can trust my eye." Two equal grays can look different, because the eye counts in the shadow and the neighbors.
+- "A dark color has no light spots." Look at a shiny black shoe.
 
 ## Questions
 
 ```yaml
-- question: "An artist paints a bright yellow sun and a bright purple grape. When photographed in black and white, the sun appears nearly white and the grape appears very dark. What explains this difference?"
+- question: "A ripe red tomato and a white egg lie in the same light. You take a black-and-white photo. What do you see?"
   type: multiple-choice
   options:
-    - "The camera malfunctioned and altered the colors inaccurately"
-    - "Yellow and purple have very different values — yellow is inherently high-value (light) and purple is inherently low-value (dark), regardless of saturation"
-    - "The two colors have identical values because both are fully saturated and vivid"
-    - "The grape absorbed more light from the environment than the sun did"
+    - "The tomato is lighter, since it is bright"
+    - "The egg is lighter"
+    - "Both are the same gray"
+    - "Both are black"
   answer: 1
-  explanation: "Value is independent of how vivid or saturated a color appears. Yellow is inherently a high-value color (light on the grayscale) and violet/purple is inherently a low-value color (dark on the grayscale) — even when both are at full saturation. A black-and-white photograph strips away hue information, leaving only value, which is why yellow reads as near-white and purple reads as near-black."
+  explanation: "A strong color need not be light. The red of the tomato turns into a rather dark gray."
 
-- question: "An artist squints her eyes while studying a landscape painting. What is she trying to see by doing this?"
+- question: "Why do painters look at a view with their eyes nearly shut?"
   type: multiple-choice
   options:
-    - "Fine brushwork details that are too small to see with fully open eyes"
-    - "A simplified value map — the broad areas of light and dark stripped of color and detail"
-    - "Color temperature differences between warm and cool areas of the painting"
-    - "Perspective lines that create the illusion of spatial depth"
-  answer: 1
-  explanation: "Squinting blurs the image, suppressing color detail and fine texture. What remains visible is the simplified pattern of light and dark values — the value structure of the scene. This is a standard technique for analyzing whether a composition's values create a clear, readable organization, and for overcoming the brain's tendency to prioritize color and object recognition over value."
+    - "To see the smallest details"
+    - "To rest from the colors"
+    - "To see the big light and dark parts"
+    - "To find out how far away things are"
+  answer: 2
+  explanation: "Details melt away, and the large lights and darks are left."
 
-- question: "Two colors with completely different hues can appear nearly identical in a black-and-white photograph."
+- question: "Two spots in a picture can be printed in the same gray and still look different."
   type: true-false
   answer: true
-  explanation: "If two colors share the same value (the same position on the light-to-dark scale), removing their hue information in a grayscale image leaves them looking the same. This is why a vivid red and a vivid green can appear nearly identical in black and white — they may differ dramatically in hue but share a similar middle value. Recognizing this is key to understanding that value and hue are independent."
+  explanation: "The eye compares each with its neighbors and thinks of the shadow. Cover everything else and they match."
 
-- question: "Adding more vivid color to a drawing always makes it look more three-dimensional."
+- question: "A black shoe looks equally black in every spot when a lamp shines on it."
   type: true-false
   answer: false
-  explanation: "Value — not color — is what primarily creates the illusion of three-dimensional form. A sphere looks round because one side is lighter (facing the light source) and the other is darker (facing away). A grayscale drawing can look fully three-dimensional; a uniformly mid-value image in vivid colors looks flat. Color enhances form, but value creates it."
+  explanation: "Where the light falls it can look gray or even white, above all if the shoe is shiny."
 
-- question: "What does it mean to say that value is 'independent of hue'? Give an example that illustrates this."
+- question: "Two things are both called blue. How can one be light and one dark? Give an example."
   type: short-answer
-  answer: "It means a color's lightness or darkness is a separate property from what color it is. For example, bright yellow and bright violet are completely different hues, but yellow is naturally a very light (high) value while violet is naturally a very dark (low) value. You could also have two blues — light sky blue and dark navy blue — with very different values despite sharing the same hue."
-  explanation: "This is one of the most transformative insights in visual art training. Students tend to think of color and value as one thing — a 'dark red' seems obviously different from a 'light yellow.' But value can be isolated from hue entirely: the same red can be light pink or deep burgundy; the same blue can be near-white or near-black. Learning to see them separately allows artists to control form, depth, and contrast independent of their color choices."
+  answer: "Blue is the hue. How light or dark it is, is the value. Sky blue is light, navy is dark."
+  explanation: "Color name and value are two different questions about one spot."
 ```
 
 ## Explainer
 
-From your introduction to visual fundamentals, you know that value is one of the core elements of art and design. Here we focus on the foundational skill of **perceiving** value — training your eye to see the lightness and darkness that is always present in everything you look at, even when vivid colors distract your attention.
+Squint until your eyes are almost closed. Tiny details fade away, but the pale patches and the dim ones remain. What you are seeing now is value.
 
-Value exists on a continuous scale from the lightest light (white) to the darkest dark (black), with every shade of gray in between. Every surface, every object, every area in your field of vision has a value position on this scale. The challenge is that your brain is wired to prioritize color and object recognition over value information. You see "red apple" before you see "medium-dark value on the light side, very dark value in the shadow." The classic technique for overcoming this bias is **squinting** — narrowing your eyes until colors blur and merge, leaving only the broad pattern of light and dark areas visible. Try it right now on whatever is in front of you: squint until details dissolve and you see only a simplified map of lighter and darker zones. That simplified map is the value structure of the scene.
+A color's name will not tell you this. Sky blue and navy share a name, yet one is pale and one is deep. The same goes for pink and dark red. A bold color need not be a light one: a tomato comes out darker than an egg in a gray photo.
 
-Why does value matter so much? Because **value does most of the visual work** in creating the illusion of form, depth, and focus. A sphere looks three-dimensional because one side is lighter (facing the light source) and the other side is darker (facing away). A landscape has depth because near objects are higher in contrast and distant objects fade toward a narrow middle-value range. A poster grabs your eye at a specific point because that is where the strongest value contrast occurs — the lightest light meets the darkest dark. Color enhances all of these effects, but value creates them. A grayscale photograph still looks fully three-dimensional; a uniformly mid-value image in vivid colors looks flat.
+One object holds many values. A white cup gets dim on the side away from the lamp, and a black shoe can flash a bright glint. That is why it helps to ask about one spot at a time.
 
-The key insight to internalize is that value is **independent of hue**. Yellow is inherently a high-value (light) color, while violet is inherently a low-value (dark) color, even at full saturation. A bright red and a bright green may feel equally vivid, but in grayscale the red is often notably darker. This is why two colors that seem dramatically different can disappear into each other when photographed in black and white — they differ in hue but share the same value. Learning to see value separately from hue is one of the most transformative perceptual skills in visual art, and it begins with the simple practice of squinting, comparing, and asking: which area is lighter, which is darker?
+Your eyes can be tricked. Edward Adelson made a well-known checkerboard picture in which two squares are the same gray. One lies in a shadow, and it seems much lighter than the other. This is not a flaw. Your eyes are working to tell you what each thing is really like, and usually they do it well. Looking through two small holes in a sheet hides the things and leaves just the spots.
+
+Wait for evening, and you may lose the color names before you lose light and dark.
+
+Try it in a dim room with one light, on a shiny black shoe and a white sock set side by side. Hunt for the palest spot on the shoe and the dimmest one on the sock.
+
+This skill helps you shade and read signs. It is for pictures and dim rooms. Light clothes do not make you safe on a road at night, so go there only with a grown-up. The page on the value scale sorts the grays into steps.

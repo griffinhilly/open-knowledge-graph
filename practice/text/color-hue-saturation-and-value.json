@@ -1,0 +1,120 @@
+{
+ "title": "Hue, saturation and value",
+ "intro": "Your child is learning three ways to talk about a color: hue is which color it is, its place on the color wheel; saturation is how vivid or grayish it is; value is how light or dark. A dull pale green and a vivid dark green share a hue. Plain gray has a value and no hue.",
+ "errors": {
+  "takes-dull-for-dark": {
+   "means": "One word, bright, is used for both vivid and light, and your child may be mixing them up.",
+   "next": "Lay a dull light color beside a vivid dark one. Ask of each, \"How gray? How dark?\""
+  },
+  "goes-by-the-name": {
+   "means": "A new name such as navy may sound like a new hue, though it is still blue.",
+   "next": "Ask, \"Where on the wheel was it, and where is it now?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way round.",
+   "next": "Ask, \"Which one is at the very start?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the two ends but not the middle.",
+   "next": "Ask, \"Which two are hardest to tell apart? What is different about them?\""
+  },
+  "misses-the-new-hue": {
+   "means": "The color moved to another place on the wheel. Your child may have gone by how strong or dark it is, which stayed the same.",
+   "next": "Ask, \"Where on the wheel was it, and where is it now?\" Point to both places."
+  }
+ },
+ "tasks": {
+  "what-has-changed": {
+   "title": "What has changed?",
+   "about": "This checks whether your child can tell if the hue, the saturation or the value of a color has changed."
+  },
+  "from-end-to-end": {
+   "title": "From end to end",
+   "about": "This checks whether your child can put paint mixes in order, from vivid to gray or from light to dark."
+  },
+  "one-thing-at-a-time": {
+   "title": "Change one thing",
+   "materials": "Washable paint ({c}, white and the paints named below), a white plate or thick white paper, brushes and water to rinse.",
+   "setup": "Put four small puddles of {c} in a row, all the same size. Leave the first as it is.",
+   "say": "\"Make three new ones. In each, try to change only one thing.\" For hue, add {hue}, and it moves toward {goes}. For saturation, add {dull}, and it gets duller. For value, {light}. After each, ask, \"What changed? Did anything else change too?\" Often white also makes the color less vivid, and the dull one gets a bit darker. With paint it is hard to change just one.",
+   "watch": [
+    {
+     "see": "Says that two things moved at once.",
+     "means": "Your child sees the three apart from each other.",
+     "next": "Ask, \"What could you add to bring one of them back?\""
+    },
+    {
+     "see": "Calls the dull one dark.",
+     "means": "Dull and dark often come together.",
+     "next": "Hold the dull one and the first one side by side and look with nearly shut eyes. Is one really darker?"
+    },
+    {
+     "see": "Turns one puddle to mud.",
+     "means": "Too much of the second color went in.",
+     "next": "Start a new puddle and touch the paint with only the tip of the brush."
+    },
+    {
+     "see": "Cannot see the change.",
+     "means": "Too little was added, or the paints differ.",
+     "next": "Add one more dab, then compare again."
+    },
+    {
+     "see": "Mixes up the same colors again and again, such as red and green.",
+     "means": "Some people see these colors differently. That is not a mistake.",
+     "next": "Name the colors aloud and go by lighter and darker. Ask about an eye check at the next visit."
+    }
+   ],
+   "safety": "Use washable, child-safe paint. It is not for eating. Wash hands after and wipe up spills.",
+   "values": {
+    "add white: it gets lighter": "add white, and it gets lighter",
+    "add white: only a little lighter, because yellow is very light already": "add white, and it gets only a little lighter, because yellow is very light already"
+   }
+  },
+  "find-my-color": {
+   "title": "Find my color",
+   "materials": "The things to look at: {place}.",
+   "setup": "Your child secretly picks {thing}. You do not know which.",
+   "say": "\"Describe only the color, never the thing. Say the hue first, then how vivid or grayish it is, then how light or dark.\" Point at what you think it is. Then swap: you describe and your child finds. Ask, \"Which of the three words helped most here?\"",
+   "watch": [
+    {
+     "see": "Gives all three, and you find it.",
+     "means": "Your child is using the three as three different clues.",
+     "next": "Pick two things with the same hue and ask, \"Which word tells them apart now?\""
+    },
+    {
+     "see": "Says only a name such as blue.",
+     "means": "That is the hue. Two clues are missing.",
+     "next": "Ask, \"A strong blue or a grayish one? Light or dark?\""
+    },
+    {
+     "see": "Uses a comparison, such as \"like wet sand.\"",
+     "means": "It is a good clue in your child's own words.",
+     "next": "Ask, \"And what would the three words be?\""
+    },
+    {
+     "see": "Gives a clue, and you point at the wrong one.",
+     "means": "The clue fits both, or the light plays a trick.",
+     "next": "Hold the two side by side if you can, and find the word that was missing."
+    },
+    {
+     "see": "Mixes up the same colors again and again, such as red and green.",
+     "means": "Some people see these colors differently. That is not a mistake.",
+     "next": "Name the colors aloud and go by lighter and darker. Ask about an eye check at the next visit."
+    }
+   ],
+   "safety": "If you look out of a window, keep it closed or guarded, with no climbing. Leave cans and glass on the shelf and only point."
+  }
+ },
+ "lines": {
+  "what-changed": "Only one thing has changed: the hue (which color), the saturation (how vivid) or the value (how light or dark)? Tap one. Then tap the check mark.",
+  "what-changed.hue": "The color moved to another place on the wheel. How vivid and how dark it is stayed the same.",
+  "what-changed.sat": "It has the same place on the wheel and the same lightness. It became more grayish or more vivid.",
+  "what-changed.val": "Only light and dark changed.",
+  "what-changed.gray": "Black, white and gray have no hue. Between them only the value can change.",
+  "fade-red": "Go from the most vivid red to no color at all. Tap them in order. Then tap the check mark.",
+  "fade-red.why": "More gray in the mix means less saturation, so the color is less vivid. Plain gray has none.",
+  "deep-blue": "Go from the lightest to the darkest. Tap them in order. Then tap the check mark.",
+  "deep-blue.why": "White makes a paint lighter, and black makes it darker.",
+  "what-changed.gone": "No color is left, so its strength went down to nothing. Light and dark stayed."
+ }
+}

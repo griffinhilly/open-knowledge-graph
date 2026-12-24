@@ -1,0 +1,520 @@
+{
+ "topic": "what-is-a-folder",
+ "understand": {
+  "holds": "a folder holds files and other folders; it has no writing or picture of its own",
+  "one": "a file lies in one folder at a time; a copy is a second file",
+  "up": "go in with a double click, go up to the folder around it",
+  "erase": "erasing a folder erases everything in it",
+  "name": "a good name says what is inside, to you and to others"
+ },
+ "can": {
+  "tree": {
+   "claim": "transfer",
+   "does": "reads a small tree of folders"
+  },
+  "name": {
+   "claim": "recognize",
+   "does": "tells a useful folder name from an empty one"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes a folder and moves a file into it"
+  },
+  "order": {
+   "claim": "explain",
+   "does": "sorts the same things in two ways and compares"
+  },
+  "boss": {
+   "claim": "explain",
+   "does": "gives exact directions to a file"
+  }
+ },
+ "errors": {
+  "looks-one-deep": {
+   "looks": "sees only what lies on top",
+   "suggests": "inner folders are closed boxes",
+   "next": "ask: what is in the box in the box?"
+  },
+  "mixes-the-levels": {
+   "looks": "mixes up inside and beside",
+   "suggests": "a list looks flat",
+   "next": "draw it as boxes"
+  },
+  "folder-is-a-file": {
+   "looks": "takes the folder for a file",
+   "suggests": "both have a name and a sign",
+   "next": "ask: does it open to a list, or to a thing?"
+  },
+  "things-stay-behind": {
+   "looks": "thinks that the things inside stay behind",
+   "suggests": "may think of the folder as a label only",
+   "next": "carry a box: what comes along?"
+  },
+  "empty-name": {
+   "looks": "thinks that this name says enough",
+   "suggests": "today you still know it",
+   "next": "ask: what would you expect in it next year?"
+  },
+  "good-name-refused": {
+   "looks": "thinks that this name says too little",
+   "suggests": "may expect more words",
+   "next": "ask: what would you put in it?"
+  }
+ },
+ "lines": {
+  "tree.bee": "you are in Home. which folders do you open to get to bee.jpg?",
+  "tree.bee.why": "go in from the outside",
+  "tree.up": "you are in Bugs. you go one folder up. where are you?",
+  "tree.up.why": "up leads to the folder around it",
+  "tree.count": "how many files are in Garden, with everything deeper inside?",
+  "tree.count.why": "plan.pdf, ant.jpg and bee.jpg; Bugs is a folder, not a file",
+  "tree.erase": "you erase the folder Garden. what goes with it?",
+  "tree.erase.why": "everything inside goes, also what lies deeper",
+  "tree.move": "you move Bugs into Songs. where is ant.jpg now?",
+  "tree.move.why": "a folder takes its things along",
+  "tree.beside": "which one lies right beside Bugs?",
+  "tree.beside.why": "both lie in Garden, one step in",
+  "tree.empty": "you erase ant.jpg and bee.jpg. what about Bugs?",
+  "tree.empty.why": "a folder may be empty; it stays until you erase it",
+  "tree.rename": "you call Songs from now on Music. where is rain.mp3?",
+  "tree.rename.why": "a new name for the box, the same things inside",
+  "tree.open": "you double-click Garden. what do you see?",
+  "tree.open.why": "a folder opens to a list of what lies in it",
+  "fname": "will you know next year what is in this folder?",
+  "fname.yes": "it says what is inside, sometimes with a year",
+  "fname.no": "it fits any folder, or it is only true today"
+ },
+ "tasks": [
+  {
+   "id": "read-the-tree",
+   "can": "tree",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "tree",
+    "items": [
+     {
+      "id": "bee",
+      "show": "Home holds the folders Garden and Songs. Garden holds a folder Bugs and the file plan.pdf. Bugs holds ant.jpg and bee.jpg. Songs holds rain.mp3.",
+      "a": "Garden, then Bugs",
+      "no": {
+       "Bugs, then Garden": "mixes-the-levels",
+       "Songs, then Garden, and then Bugs": "mixes-the-levels"
+      }
+     },
+     {
+      "id": "up",
+      "show": "Home holds the folders Garden and Songs. Garden holds a folder Bugs and the file plan.pdf. Bugs holds ant.jpg and bee.jpg. Songs holds rain.mp3.",
+      "a": "in Garden",
+      "no": {
+       "in Home, the outer one": "mixes-the-levels",
+       "in Songs": "mixes-the-levels"
+      }
+     },
+     {
+      "id": "count",
+      "show": "Home holds the folders Garden and Songs. Garden holds a folder Bugs and the file plan.pdf. Bugs holds ant.jpg and bee.jpg. Songs holds rain.mp3.",
+      "a": "three",
+      "no": {
+       "one": "looks-one-deep",
+       "four, with Bugs": "folder-is-a-file"
+      }
+     },
+     {
+      "id": "erase",
+      "show": "Home holds the folders Garden and Songs. Garden holds a folder Bugs and the file plan.pdf. Bugs holds ant.jpg and bee.jpg. Songs holds rain.mp3.",
+      "a": "plan.pdf, Bugs, ant.jpg and bee.jpg",
+      "no": {
+       "only plan.pdf": "looks-one-deep",
+       "nothing, only the name Garden; the files go to Home": "things-stay-behind"
+      }
+     },
+     {
+      "id": "move",
+      "show": "Home holds the folders Garden and Songs. Garden holds a folder Bugs and the file plan.pdf. Bugs holds ant.jpg and bee.jpg. Songs holds rain.mp3.",
+      "a": "in Bugs, inside Songs",
+      "no": {
+       "in Garden, where it was": "things-stay-behind",
+       "in Songs, beside rain.mp3": "mixes-the-levels"
+      }
+     },
+     {
+      "id": "beside",
+      "show": "Home holds the folders Garden and Songs. Garden holds a folder Bugs and the file plan.pdf. Bugs holds ant.jpg and bee.jpg. Songs holds rain.mp3.",
+      "a": "plan.pdf",
+      "no": {
+       "ant.jpg and bee.jpg": "mixes-the-levels",
+       "Songs": "mixes-the-levels"
+      }
+     },
+     {
+      "id": "empty",
+      "show": "Home holds the folders Garden and Songs. Garden holds a folder Bugs and the file plan.pdf. Bugs holds ant.jpg and bee.jpg. Songs holds rain.mp3.",
+      "a": "it is still there, empty",
+      "no": {
+       "it goes by itself, since nothing is in it": "folder-is-a-file",
+       "it becomes a file": "folder-is-a-file"
+      }
+     },
+     {
+      "id": "rename",
+      "show": "Home holds the folders Garden and Songs. Garden holds a folder Bugs and the file plan.pdf. Bugs holds ant.jpg and bee.jpg. Songs holds rain.mp3.",
+      "a": "in Music",
+      "no": {
+       "lost, Songs is no longer there": "things-stay-behind",
+       "in Home": "things-stay-behind"
+      }
+     },
+     {
+      "id": "open",
+      "show": "Home holds the folders Garden and Songs. Garden holds a folder Bugs and the file plan.pdf. Bugs holds ant.jpg and bee.jpg. Songs holds rain.mp3.",
+      "a": "a list: Bugs and plan.pdf",
+      "no": {
+       "a page of writing about the garden": "folder-is-a-file",
+       "all pictures of bugs, one beside the other": "looks-one-deep"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-the-name-help",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "fname",
+    "groups": {
+     "yes": "yes, the name tells",
+     "no": "no, it could be anything"
+    },
+    "items": [
+     {
+      "t": "Soup recipes",
+      "g": "yes",
+      "e": {
+       "no": "good-name-refused"
+      }
+     },
+     {
+      "t": "Photos summer 2025",
+      "g": "yes",
+      "e": {
+       "no": "good-name-refused"
+      }
+     },
+     {
+      "t": "Math homework grade 4",
+      "g": "yes",
+      "e": {
+       "no": "good-name-refused"
+      }
+     },
+     {
+      "t": "Letters to Grandma",
+      "g": "yes",
+      "e": {
+       "no": "good-name-refused"
+      }
+     },
+     {
+      "t": "Songs for the choir",
+      "g": "yes",
+      "e": {
+       "no": "good-name-refused"
+      }
+     },
+     {
+      "t": "Bike repair bills",
+      "g": "yes",
+      "e": {
+       "no": "good-name-refused"
+      }
+     },
+     {
+      "t": "Whale report",
+      "g": "yes",
+      "e": {
+       "no": "good-name-refused"
+      }
+     },
+     {
+      "t": "Birthday party 2024",
+      "g": "yes",
+      "e": {
+       "no": "good-name-refused"
+      }
+     },
+     {
+      "t": "Drawings of horses",
+      "g": "yes",
+      "e": {
+       "no": "good-name-refused"
+      }
+     },
+     {
+      "t": "Soccer team lists",
+      "g": "yes",
+      "e": {
+       "no": "good-name-refused"
+      }
+     },
+     {
+      "t": "Stuff",
+      "g": "no",
+      "e": {
+       "yes": "empty-name"
+      }
+     },
+     {
+      "t": "New folder",
+      "g": "no",
+      "e": {
+       "yes": "empty-name"
+      }
+     },
+     {
+      "t": "New folder (7)",
+      "g": "no",
+      "e": {
+       "yes": "empty-name"
+      }
+     },
+     {
+      "t": "Things",
+      "g": "no",
+      "e": {
+       "yes": "empty-name"
+      }
+     },
+     {
+      "t": "Misc",
+      "g": "no",
+      "e": {
+       "yes": "empty-name"
+      }
+     },
+     {
+      "t": "Important",
+      "g": "no",
+      "e": {
+       "yes": "empty-name"
+      }
+     },
+     {
+      "t": "aaa",
+      "g": "no",
+      "e": {
+       "yes": "empty-name"
+      }
+     },
+     {
+      "t": "Today",
+      "g": "no",
+      "e": {
+       "yes": "empty-name"
+      }
+     },
+     {
+      "t": "Old new last one",
+      "g": "no",
+      "e": {
+       "yes": "empty-name"
+      }
+     },
+     {
+      "t": "Look at this",
+      "g": "no",
+      "e": {
+       "yes": "empty-name"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-folder-of-your-own",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sys": "Windows",
+      "way": "in File Explorer press Ctrl, Shift and N, type a name, press Enter",
+      "up": "the arrow that points up"
+     },
+     {
+      "sys": "a Mac",
+      "way": "in Finder press Shift, Command and N, type a name, press Return",
+      "up": "Command and the arrow up"
+     },
+     {
+      "sys": "a Chromebook",
+      "way": "in Files open Downloads, press Ctrl and E, or right-click and choose New folder; type a name",
+      "up": "click the outer folder in the row of names at the top"
+     }
+    ]
+   },
+   "materials": "a computer with {sys} | two practice files",
+   "setup": "open a place where learner may work, such as Documents or Downloads",
+   "ask": "learner makes a folder: {way} | makes a second folder inside it | drags one practice file into the outer and one into the inner folder | goes back up: {up} | ask: what do you see in each? | ask: where is each file, in words, from the outside in?",
+   "watch": [
+    {
+     "see": "looks into both folders to check",
+     "means": "checks what cannot be seen from outside",
+     "next": "ask: how could you see it without opening?"
+    },
+    {
+     "see": "the file lands beside the folder",
+     "means": "the drop was a little off",
+     "next": "drag until the folder changes color, then let go; undo if it went wrong"
+    },
+    {
+     "see": "gets lost inside",
+     "means": "one sees only one step at a time",
+     "next": "read the row of names above the files"
+    },
+    {
+     "see": "leaves the name New folder",
+     "means": "quick now, slow later",
+     "next": "ask: which one is it, when there are nine?"
+    }
+   ],
+   "safety": "practice files only; no folder of the system or of somebody else is moved or erased | a child uses only a machine and an account that a grown-up has allowed; a grown-up decides about settings"
+  },
+  {
+   "id": "two-ways-to-sort",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "first": "by kind: photos, letters, songs",
+      "second": "by event: party, trip, school"
+     },
+     {
+      "first": "by person: whose is it?",
+      "second": "by year"
+     },
+     {
+      "first": "five big folders",
+      "second": "two big folders with smaller ones inside"
+     },
+     {
+      "first": "your own way",
+      "second": "the way of the other person"
+     }
+    ]
+   },
+   "materials": "twelve paper slips | a pencil | sheets of paper as folders",
+   "setup": "write names of made-up files on the slips, each with a person and a year, such as Mia-party-photo-2024.jpg, Tom-trip-song-2025.mp3, Mia-school-letter-2025.docx; some should fit in two places",
+   "ask": "sort them once: {first} | somebody asks for three files; count how many folders you open | sort them again: {second} | ask for the same three, count again | ask: which way was better, and for whom? where did you put the slip that fits in two places?",
+   "watch": [
+    {
+     "see": "says that it depends on what one looks for",
+     "means": "may see that order serves a purpose",
+     "next": "ask: which way for photos? which for bills?"
+    },
+    {
+     "see": "makes a folder for each slip",
+     "means": "then one searches in folders",
+     "next": "ask: how many would a hundred slips need?"
+    },
+    {
+     "see": "puts one slip in two folders",
+     "means": "on a computer that needs a copy",
+     "next": "ask: and if you change one of them?"
+    },
+    {
+     "see": "has a folder for the rest",
+     "means": "useful, if it stays small",
+     "next": "ask: when would you tidy it?"
+    }
+   ],
+   "safety": "paper slips away from a child under 3 or one who puts things in the mouth"
+  },
+  {
+   "id": "do-exactly-what-i-say",
+   "can": "boss",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "find": "a practice file two folders deep",
+      "slip": "open the wrong one of two folders with nearly the same name"
+     },
+     {
+      "find": "a practice file that lies in the outer folder",
+      "slip": "go one folder too deep"
+     },
+     {
+      "find": "an empty folder that should be renamed",
+      "slip": "wait and do nothing when a word is unclear"
+     }
+    ]
+   },
+   "materials": "a computer with practice folders, or boxes in boxes with slips",
+   "setup": "learner looks away from the screen or sits with the back to it, and has a drawing of the folders | to find: {find}",
+   "ask": "learner tells you every step; you do exactly that, no more | if the words leave room for it, do this: {slip} | learner may ask what you see | ask at the end: which words left no doubt?",
+   "watch": [
+    {
+     "see": "uses the names of the folders and says in, up, beside",
+     "means": "may have the tree in the head",
+     "next": "ask: say the whole way in one line"
+    },
+    {
+     "see": "says: there, no, the other one",
+     "means": "clear only with a finger",
+     "next": "say: I see four of them"
+    },
+    {
+     "see": "asks: where are you now?",
+     "means": "a good question in every kind of help",
+     "next": "ask: how could I tell you?"
+    },
+    {
+     "see": "gets annoyed with you",
+     "means": "exact orders are hard",
+     "next": "change parts"
+    }
+   ],
+   "safety": "practice folders only | small boxes and slips away from a child under 3 or one who puts things in the mouth"
+  }
+ ],
+ "left_out": {
+  "paths with slashes": "file-system-basics",
+  "names for files": "file-naming-and-organization-practices",
+  "order for a whole computer": "organizing-files-into-folders"
+ },
+ "sources": [
+  "https://support.apple.com/guide/mac-help/mh26885/mac",
+  "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+  "https://support.google.com/chromebook/answer/1700055",
+  "https://works.bepress.com/asettle/41 (summary only)",
+  "https://pcgamer.com/students-dont-know-what-files-and-folders-are-professors-say (summary only)",
+  "going up on a Mac: from memory"
+ ]
+}

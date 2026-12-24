@@ -1,0 +1,704 @@
+{
+ "topic": "digital-accessibility-basics",
+ "understand": {
+  "ways": "people use the same page by eye, by ear, by touch, by keyboard or by voice",
+  "built": "most phones and computers have these helps built in; they only need to be turned on",
+  "alt": "alt text says in a few words what a picture tells the reader",
+  "struct": "real headings, clear link names, captions and strong contrast let everybody in",
+  "ask": "the person who uses it knows best; ask, do not guess"
+ },
+ "can": {
+  "tool": {
+   "claim": "recognize",
+   "does": "matches a barrier with a feature that removes it"
+  },
+  "alt": {
+   "claim": "transfer",
+   "does": "chooses alt text that fits what the picture is for"
+  },
+  "link": {
+   "claim": "recognize",
+   "does": "tells link words that make sense alone"
+  },
+  "ear": {
+   "claim": "produce",
+   "does": "uses a page by ear with a screen reader"
+  },
+  "describe": {
+   "claim": "produce",
+   "does": "describes a picture so that another person can use it"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds barriers in an own page and mends them"
+  }
+ },
+ "errors": {
+  "says-only-what-it-is": {
+   "looks": "picks words that only say that there is a picture",
+   "suggests": "may think that any words will do",
+   "next": "ask: what do you know now that you did not know before?"
+  },
+  "says-too-much": {
+   "looks": "picks a long list of details",
+   "suggests": "more can feel kinder",
+   "next": "ask: which part does the reader need here?"
+  },
+  "adds-a-guess": {
+   "looks": "picks something the picture does not show",
+   "suggests": "it is tempting to tell a story",
+   "next": "ask: can you see that, or do you think it?"
+  },
+  "link-says-nothing": {
+   "looks": "thinks that these words are clear",
+   "suggests": "beside the text around them they are",
+   "next": "cover everything but the link: where does it lead?"
+  },
+  "good-link-refused": {
+   "looks": "thinks that these words are not enough",
+   "suggests": "may expect a whole sentence",
+   "next": "ask: do you know what opens?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks one that is close",
+   "suggests": "the two are easy to confuse",
+   "next": "put the two side by side: what does one do that the other does not?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that is far off",
+   "suggests": "the word may be new",
+   "next": "show it once on a real screen"
+  }
+ },
+ "lines": {
+  "tool": "which feature helps most here?",
+  "tool.why": "each feature opens one way in; many people use several, and everybody may use them",
+  "alt.map": "the picture stands beside the words: how to find us. which alt text helps most?",
+  "alt.map.why": "the reader wants to get there, so the way is what counts",
+  "alt.cat": "a page asks: is this your lost cat? which alt text helps most?",
+  "alt.cat.why": "to know the cat again you need its marks",
+  "alt.plant": "a page shows how to water a plant. which alt text helps most?",
+  "alt.plant.why": "the step is what the reader needs",
+  "alt.button": "the picture is a button that starts a search. which alt text helps most?",
+  "alt.button.why": "for a button, say what it does, not how it looks",
+  "alt.sign": "the picture is a photo of a sign. nothing else tells the hours. which alt text helps most?",
+  "alt.sign.why": "words that stand only in the picture must be in the alt text",
+  "alt.chart": "a page is about how a class comes to school. which alt text helps most?",
+  "alt.chart.why": "the message of the chart is what counts; the numbers can stand in the text",
+  "alt.line": "a wavy line only decorates the page. what is best?",
+  "alt.line.why": "a picture that tells nothing gets empty alt text, so that nobody has to listen to it",
+  "alt.bridge": "a news page tells of a storm. which alt text helps most?",
+  "alt.bridge.why": "say what the news is about and what can be seen",
+  "alt.stairs": "a page tells how to get into a museum. which alt text helps most?",
+  "alt.stairs.why": "somebody with a wheelchair or a stroller needs to know the way in",
+  "link": "you hear only this link. do you know what it opens?",
+  "link.yes": "the words name the thing that opens",
+  "link.no": "heard alone, these words could open anything",
+  "tool.cap": "captions show the spoken words while the picture runs",
+  "tool.reader": "a screen reader says aloud what is on the screen",
+  "tool.mag": "a magnifier makes one part of the screen big",
+  "tool.voice": "with voice typing you speak and the words are written",
+  "tool.keys": "with keyboard control Tab goes from link to link and Enter opens",
+  "tool.contrast": "strong contrast sets dark against pale",
+  "tool.motion": "less motion stops things from sliding and flashing",
+  "tool.alt": "alt text holds the words for a picture",
+  "tool.script": "a transcript is all the spoken words to read",
+  "tool.heads": "a screen reader jumps from one real heading to the next"
+ },
+ "tasks": [
+  {
+   "id": "which-feature-helps",
+   "can": "tool",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "matchUp",
+   "params": {
+    "ask": "tool",
+    "pairs": [
+     {
+      "q": "Someone who cannot hear wants to follow a film",
+      "a": "captions",
+      "near": [
+       "transcript",
+       "screen reader"
+      ],
+      "w": "cap"
+     },
+     {
+      "q": "A loud train, and no headphones for the video",
+      "a": "captions",
+      "near": [
+       "voice typing",
+       "transcript"
+      ],
+      "w": "cap"
+     },
+     {
+      "q": "Someone who cannot see wants to know what stands on the screen",
+      "a": "screen reader",
+      "near": [
+       "magnifier",
+       "alt text"
+      ],
+      "w": "reader"
+     },
+     {
+      "q": "Someone sees a little and needs one part of the screen much bigger",
+      "a": "magnifier",
+      "near": [
+       "screen reader",
+       "strong contrast"
+      ],
+      "w": "mag"
+     },
+     {
+      "q": "Someone cannot use the hands and wants to write a letter",
+      "a": "voice typing",
+      "near": [
+       "keyboard control",
+       "captions"
+      ],
+      "w": "voice"
+     },
+     {
+      "q": "Someone cannot hold a mouse still and moves through links with keys",
+      "a": "keyboard control",
+      "near": [
+       "voice typing",
+       "magnifier"
+      ],
+      "w": "keys"
+     },
+     {
+      "q": "Pale gray words on white are too hard to read",
+      "a": "strong contrast",
+      "near": [
+       "magnifier",
+       "less motion"
+      ],
+      "w": "contrast"
+     },
+     {
+      "q": "Things that slide and flash on the screen make someone dizzy",
+      "a": "less motion",
+      "near": [
+       "strong contrast",
+       "magnifier"
+      ],
+      "w": "motion"
+     },
+     {
+      "q": "A screen reader comes to a picture and needs words for it",
+      "a": "alt text",
+      "near": [
+       "captions",
+       "transcript"
+      ],
+      "w": "alt"
+     },
+     {
+      "q": "A podcast has no picture; someone who cannot hear wants to read it",
+      "a": "transcript",
+      "near": [
+       "captions",
+       "alt text"
+      ],
+      "w": "script"
+     },
+     {
+      "q": "A long page; a screen reader user wants to jump from part to part",
+      "a": "real headings",
+      "near": [
+       "alt text",
+       "keyboard control"
+      ],
+      "w": "heads"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-words-for-the-picture",
+   "can": "alt",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "alt",
+    "items": [
+     {
+      "id": "map",
+      "show": "A small map with a red dot, a station and a school.",
+      "a": "left of the station, beside the school",
+      "no": {
+       "map": "says-only-what-it-is",
+       "a map with gray lines, parks and a red dot": "says-too-much"
+      }
+     },
+     {
+      "id": "cat",
+      "show": "A photo of a cat on a blue chair.",
+      "a": "gray cat, white front paws, torn left ear",
+      "no": {
+       "photo of a cat on a chair, in color": "says-only-what-it-is",
+       "a sad cat that misses its family very much": "adds-a-guess"
+      }
+     },
+     {
+      "id": "plant",
+      "show": "A hand pours water on the soil, under the leaves.",
+      "a": "pour the water on the soil, not on the leaves",
+      "no": {
+       "watering": "says-only-what-it-is",
+       "a kind person who loves this plant more than anything": "adds-a-guess"
+      }
+     },
+     {
+      "id": "button",
+      "show": "A small magnifying glass that you can press.",
+      "a": "search",
+      "no": {
+       "gray circle with a short slanted line": "says-too-much",
+       "picture of a button": "says-only-what-it-is"
+      }
+     },
+     {
+      "id": "sign",
+      "show": "A sign on a shop door: Open 9 to 5, closed Monday.",
+      "a": "open 9 to 5, closed Monday",
+      "no": {
+       "a white sign that hangs on a door": "says-only-what-it-is",
+       "a friendly shop that is glad to see you": "adds-a-guess"
+      }
+     },
+     {
+      "id": "chart",
+      "show": "Bars: 14 walk, 6 come by bus, 3 by bike.",
+      "a": "most walk: 14; bus 6; bike 3",
+      "no": {
+       "bar chart": "says-only-what-it-is",
+       "a blue bar, a green bar and a yellow bar": "says-too-much"
+      }
+     },
+     {
+      "id": "line",
+      "show": "A thin wavy line between two parts of a page.",
+      "a": "leave the alt text empty",
+      "no": {
+       "write: a pretty wavy line in soft colors": "says-too-much",
+       "write: picture of a line": "says-only-what-it-is"
+      }
+     },
+     {
+      "id": "bridge",
+      "show": "A bridge lies broken in a river. Nobody is there.",
+      "a": "bridge broken in two, lying in the river",
+      "no": {
+       "river": "says-only-what-it-is",
+       "everybody was very frightened when the old bridge fell down": "adds-a-guess"
+      }
+     },
+     {
+      "id": "stairs",
+      "show": "Six steps lead to a red door. A ramp is on the right.",
+      "a": "six steps to the door, ramp on the right",
+      "no": {
+       "the entrance": "says-only-what-it-is",
+       "a grand red door with a lamp and old stone": "says-too-much"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-the-link-stand-alone",
+   "can": "link",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "link",
+    "groups": {
+     "yes": "yes, it stands alone",
+     "no": "no, it needs the text around it"
+    },
+    "items": [
+     {
+      "t": "Opening hours of the library",
+      "g": "yes",
+      "e": {
+       "no": "good-link-refused"
+      }
+     },
+     {
+      "t": "Recipe for bean soup",
+      "g": "yes",
+      "e": {
+       "no": "good-link-refused"
+      }
+     },
+     {
+      "t": "Bus times for line 12",
+      "g": "yes",
+      "e": {
+       "no": "good-link-refused"
+      }
+     },
+     {
+      "t": "Map of the zoo",
+      "g": "yes",
+      "e": {
+       "no": "good-link-refused"
+      }
+     },
+     {
+      "t": "How to feed a hamster",
+      "g": "yes",
+      "e": {
+       "no": "good-link-refused"
+      }
+     },
+     {
+      "t": "Photos of the school play",
+      "g": "yes",
+      "e": {
+       "no": "good-link-refused"
+      }
+     },
+     {
+      "t": "Swimming lessons in June",
+      "g": "yes",
+      "e": {
+       "no": "good-link-refused"
+      }
+     },
+     {
+      "t": "Report on the river, 2 pages",
+      "g": "yes",
+      "e": {
+       "no": "good-link-refused"
+      }
+     },
+     {
+      "t": "Phone number of the front desk",
+      "g": "yes",
+      "e": {
+       "no": "good-link-refused"
+      }
+     },
+     {
+      "t": "Lost and found list",
+      "g": "yes",
+      "e": {
+       "no": "good-link-refused"
+      }
+     },
+     {
+      "t": "Click here",
+      "g": "no",
+      "e": {
+       "yes": "link-says-nothing"
+      }
+     },
+     {
+      "t": "Read more",
+      "g": "no",
+      "e": {
+       "yes": "link-says-nothing"
+      }
+     },
+     {
+      "t": "This page",
+      "g": "no",
+      "e": {
+       "yes": "link-says-nothing"
+      }
+     },
+     {
+      "t": "More",
+      "g": "no",
+      "e": {
+       "yes": "link-says-nothing"
+      }
+     },
+     {
+      "t": "Here",
+      "g": "no",
+      "e": {
+       "yes": "link-says-nothing"
+      }
+     },
+     {
+      "t": "Learn more about it",
+      "g": "no",
+      "e": {
+       "yes": "link-says-nothing"
+      }
+     },
+     {
+      "t": "See this",
+      "g": "no",
+      "e": {
+       "yes": "link-says-nothing"
+      }
+     },
+     {
+      "t": "Continue to the next one",
+      "g": "no",
+      "e": {
+       "yes": "link-says-nothing"
+      }
+     },
+     {
+      "t": "Link",
+      "g": "no",
+      "e": {
+       "yes": "link-says-nothing"
+      }
+     },
+     {
+      "t": "The one we talked about above",
+      "g": "no",
+      "e": {
+       "yes": "link-says-nothing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-page-by-ear",
+   "can": "ear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dev": "a Windows computer",
+      "tool": "Narrator",
+      "on": "Windows key, Ctrl and Enter",
+      "off": "the same three keys again",
+      "move": "Tab goes from link to link, Enter opens"
+     },
+     {
+      "dev": "an iPhone or an iPad",
+      "tool": "VoiceOver",
+      "on": "tell the voice assistant: turn on VoiceOver, or go to Settings, Accessibility, VoiceOver",
+      "off": "tell the voice assistant: turn off VoiceOver",
+      "move": "a tap only reads a thing aloud; a double tap opens it; a swipe to the right goes to the next one"
+     },
+     {
+      "dev": "an Android phone",
+      "tool": "TalkBack",
+      "on": "Settings, Accessibility, TalkBack",
+      "off": "tell the voice assistant to turn it off; or both volume buttons for some seconds, if that shortcut is set up; or Settings, Accessibility, TalkBack: tap an entry once, then double tap it",
+      "move": "a tap only reads a thing aloud; a double tap opens it; a swipe to the right goes to the next one"
+     },
+     {
+      "dev": "a Mac",
+      "tool": "VoiceOver",
+      "on": "Command and F5, or with a fingerprint key: hold Command and press that key three times quickly",
+      "off": "the same keys again",
+      "move": "Tab goes from link to link, Return opens"
+     },
+     {
+      "dev": "a Chromebook",
+      "tool": "ChromeVox",
+      "on": "Ctrl, Alt and Z",
+      "off": "the same three keys again",
+      "move": "Tab goes from link to link, Enter opens"
+     }
+    ]
+   },
+   "materials": "{dev}, with its owner | a page you both know, such as a weather page",
+   "setup": "practice first how to turn it off: {off} | {tool} changes how the device answers | turn it on: {on} | moving: {move}",
+   "ask": "learner looks away from the screen and finds one thing by ear, for example tomorrow's weather | help is allowed | after five minutes turn it off | ask: what was easy to find? where did you get stuck? was that the tool, or the way the page was made?",
+   "watch": [
+    {
+     "see": "finds it by jumping from link to link",
+     "means": "may have met the way many people really move through a page",
+     "next": "ask: what did the page do well?"
+    },
+    {
+     "see": "gets stuck and is annoyed",
+     "means": "a first try is always slow; practiced users are fast",
+     "next": "say: this is a new tool for you; five minutes do not show what it is like to be blind"
+    },
+    {
+     "see": "says: poor people, how hard",
+     "means": "pity is easy to feel here",
+     "next": "ask: which mistake of the page would you mend?"
+    },
+    {
+     "see": "knows this tool already and uses it every day",
+     "means": "is the expert",
+     "next": "change parts: learner teaches you"
+    },
+    {
+     "see": "hears: image, or a long file name",
+     "means": "the picture has no alt text",
+     "next": "write one together for it"
+    }
+   ],
+   "safety": "a child uses only a machine and an account that a grown-up has allowed; a grown-up decides about settings | quiet volume before headphones go on | know the way to turn it off before you start"
+  },
+  {
+   "id": "draw-what-i-say",
+   "can": "describe",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pic": "a photo of a room",
+      "use": "the listener wants to know where to sit"
+     },
+     {
+      "pic": "a weather map or a drawing of one",
+      "use": "the listener wants to know whether to take a coat"
+     },
+     {
+      "pic": "a picture that shows one step of building or cooking something",
+      "use": "the listener wants to do that step"
+     },
+     {
+      "pic": "a picture from a story book",
+      "use": "the listener wants to know what happens in the story"
+     }
+    ]
+   },
+   "materials": "{pic} | paper and a pencil for the listener",
+   "setup": "sit so that the listener cannot see the picture | {use}",
+   "ask": "learner tells what the picture shows in two sentences | listener says back what is clear, and draws it if there is time | compare with the picture | then make it one sentence: what must stay?",
+   "watch": [
+    {
+     "see": "starts with what the listener wants to know",
+     "means": "may think of the reader",
+     "next": "ask: what did you leave out, and why?"
+    },
+    {
+     "see": "lists every color and thing",
+     "means": "careful, but the point gets lost",
+     "next": "ask: which three words would you keep?"
+    },
+    {
+     "see": "says how it feels, not what is there",
+     "means": "fine for a story picture, too little for a map",
+     "next": "ask: what can you see that makes you feel so?"
+    },
+    {
+     "see": "the listener does not know colors by sight, or does not see",
+     "means": "then the listener is the best judge",
+     "next": "ask the listener what was useful"
+    },
+    {
+     "see": "points at the picture",
+     "means": "natural",
+     "next": "say: I am on the phone"
+    }
+   ],
+   "safety": "no photos of real people from the web; use your own pictures or a book"
+  },
+  {
+   "id": "mend-this-notice",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "bad": "pale yellow words on white paper",
+      "good": "dark words on a pale ground",
+      "who": "somebody who sees little, and everybody in bright sun"
+     },
+     {
+      "bad": "one long block of words without a heading",
+      "good": "a short heading over each part; on a computer use the heading style, not only big letters",
+      "who": "somebody who is in a hurry, and a screen reader user who jumps from heading to heading"
+     },
+     {
+      "bad": "red means closed, green means open, and nothing else says so",
+      "good": "write the words open and closed as well",
+      "who": "somebody who cannot tell red from green, and anybody with a black and white print"
+     },
+     {
+      "bad": "the time and place stand only in a photo of a poster",
+      "good": "write time and place as words too",
+      "who": "a screen reader user, and anybody with a tiny screen"
+     },
+     {
+      "bad": "a video in which a person only talks, with no words on the screen",
+      "good": "add captions and read them through, since automatic ones make mistakes",
+      "who": "somebody who does not hear, and anybody in a quiet library"
+     }
+    ]
+   },
+   "materials": "paper and pens, or a practice page on a computer",
+   "setup": "draw a notice, or a screen with a video, for a made-up party, with this fault: {bad}",
+   "ask": "ask: who cannot use this notice? | learner mends it | one way: {good} | it helps: {who} | ask: did mending it make it worse for anybody?",
+   "watch": [
+    {
+     "see": "names a person in a situation, not only an illness",
+     "means": "may see that the page makes the barrier",
+     "next": "ask: who else?"
+    },
+    {
+     "see": "says: there is nobody like that here",
+     "means": "you often cannot see it",
+     "next": "say: more than one in four grown-ups in the US has a disability; many do not show"
+    },
+    {
+     "see": "mends it in another way",
+     "means": "there are many good ways",
+     "next": "test it: read it from far away, or listen to it"
+    },
+    {
+     "see": "makes the letters bigger only",
+     "means": "helps some people, not all",
+     "next": "ask: what about somebody who listens?"
+    }
+   ],
+   "safety": "marker caps away from a child under 3 or one who puts things in the mouth"
+  }
+ ],
+ "left_out": {
+  "all tools in detail": "digital-accessibility-tools",
+  "how far from the screen": "screen-ergonomics-eye-care",
+  "numbers for contrast": "in the lesson only"
+ },
+ "sources": [
+  "https://www.w3.org/WAI/tips/writing/",
+  "https://www.w3.org/WAI/tutorials/images/decision-tree/",
+  "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+  "https://www.cdc.gov/disability-and-health/articles-documents/disability-impacts-all-of-us-infographic.html",
+  "https://accessibility.blog.gov.uk/2017/02/24/what-we-found-when-we-tested-tools-on-the-worlds-least-accessible-webpage/",
+  "https://www.deque.com/automated-accessibility-testing-coverage/ (summary only)",
+  "https://support.microsoft.com/en-us/windows/chapter-1-introducing-narrator-7fe8fd72-541f-4536-7658-bfc37ddaf9c6",
+  "https://support.apple.com/guide/iphone/turn-on-and-practice-voiceover-iph3e2e415f/16/ios",
+  "https://support.google.com/accessibility/android/answer/6007100",
+  "https://www.eurekalert.org/news-releases/778148 (summary only)",
+  "https://support.apple.com/guide/voiceover/turn-voiceover-on-or-off-vo2682/mac",
+  "https://support.google.com/chromebook/answer/183101"
+ ]
+}

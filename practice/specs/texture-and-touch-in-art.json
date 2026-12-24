@@ -1,0 +1,321 @@
+{
+ "topic": "texture-and-touch-in-art",
+ "understand": {
+  "what": "texture is how a surface feels: smooth, rough, bumpy, soft, squishy",
+  "eyes": "eyes can guess a texture; a picture can look furry and feel flat",
+  "catch": "a crayon rubbing shows the raised parts of what is under the paper",
+  "use": "textures can be chosen for a picture as colors are"
+ },
+ "can": {
+  "find": {
+   "claim": "recognize",
+   "does": "finds a named texture by touch alone"
+  },
+  "say": {
+   "claim": "produce",
+   "does": "says how two things feel different"
+  },
+  "rub": {
+   "claim": "explain",
+   "does": "works out which surface made a rubbing"
+  },
+  "look": {
+   "claim": "explain",
+   "does": "tells apart how a thing looks as if it feels and how it really feels"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "chooses textures for a picture made for fingers"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "fingers-only",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "word": "rough",
+      "yes": "a clean, dry kitchen scrubbing pad",
+      "no1": "a piece of magazine cover",
+      "no2": "a folded piece of thin cotton cloth"
+     },
+     {
+      "word": "smooth",
+      "yes": "a piece of magazine cover",
+      "no1": "a piece of towel",
+      "no2": "a clean, dry kitchen scrubbing pad"
+     },
+     {
+      "word": "fluffy",
+      "yes": "a piece of towel or fleece",
+      "no1": "a piece of magazine cover",
+      "no2": "a piece of cardboard"
+     },
+     {
+      "word": "squishy",
+      "yes": "a clean, dry sponge",
+      "no1": "a piece of cardboard",
+      "no2": "a piece of magazine cover"
+     }
+    ]
+   },
+   "materials": "pieces about half as big as your hand, all much the same shape: {yes}, {no1}, {no2} | a pillowcase or cloth bag",
+   "setup": "let child feel and see all three first | then put them in the bag",
+   "ask": "ask: put your hand in and find the {word} one, no looking | then: how did you know? | answer: {yes} | with three things, one right pick can be luck: play a few rounds",
+   "watch": [
+    {
+     "see": "feels all of them, then pulls out the right one",
+     "means": "compares by touch",
+     "next": "child hides three things for you"
+    },
+    {
+     "see": "pulls out the first thing touched",
+     "means": "may have taken it as grab one",
+     "next": "say: feel all three before you choose"
+    },
+    {
+     "see": "pulls out another one",
+     "means": "the word may be new",
+     "next": "press and rub both together: this one is {word}, this one is not"
+    },
+    {
+     "see": "does not want to reach in",
+     "means": "not seeing can be unpleasant",
+     "next": "lay them under a thin cloth, or play with eyes open"
+    }
+   ],
+   "safety": "cloth bag only, no plastic bags | sponge and pad: no biting off bits | scrubbing pad: plastic, not steel wool, not on skin or face | never push a child to touch"
+  },
+  {
+   "id": "how-is-this-one-different",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "the trunk of a tree",
+      "b": "a loose leaf",
+      "words": "rough, bumpy, cracked; smooth, thin, waxy"
+     },
+     {
+      "a": "a towel",
+      "b": "the top of a table",
+      "words": "soft, fluffy; smooth, hard"
+     },
+     {
+      "a": "a clean sponge",
+      "b": "a stone too big to fit in a mouth",
+      "words": "squishy, full of holes; hard, smooth or gritty"
+     },
+     {
+      "a": "the sole of a clean shoe",
+      "b": "the outside of a plastic bowl",
+      "words": "bumpy, with ridges; smooth, slippery"
+     }
+    ]
+   },
+   "materials": "{a} | {b}",
+   "setup": "feel one with each hand, or one after the other",
+   "ask": "ask: how does this one feel? and this one? what is different? | words that may fit: {words} | child may make up words",
+   "watch": [
+    {
+     "see": "uses a feel word for each",
+     "means": "has words for touch",
+     "next": "ask: what else feels like that?"
+    },
+    {
+     "see": "says nice or yucky",
+     "means": "tells about liking, not texture",
+     "next": "say: you think so. and is it bumpy or smooth?"
+    },
+    {
+     "see": "names the things, or their color",
+     "means": "the question may be new",
+     "next": "close eyes, both of you, and ask again"
+    },
+    {
+     "see": "says hard or cold",
+     "means": "true, and also found by touch",
+     "next": "now slide a finger along it: bumpy or smooth?"
+    }
+   ],
+   "safety": "outdoors: only plants you know are safe, fallen leaves too, and a trunk with no climbing plant on it, wash hands after | rough bark: gentle hands, watch for splinters | small stones: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "who-made-this-rubbing",
+   "can": "rub",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "made": "the leaf, veins up",
+      "clue": "lines that branch from a middle line"
+     },
+     {
+      "made": "the torn piece of box",
+      "clue": "straight stripes side by side"
+     },
+     {
+      "made": "the woven mat or lid",
+      "clue": "a pattern of crossing lines or small squares"
+     },
+     {
+      "made": "the shoe",
+      "clue": "the same shapes as on the sole"
+     }
+    ]
+   },
+   "materials": "four flat things: a fresh leaf, a torn piece of box with the wavy inside showing, a woven place mat or basket lid, a clean shoe with a patterned sole | thin white paper | a dark crayon with the wrapper off",
+   "setup": "try one yourself first | child looks away | lay the paper over {made} and rub with the side of the crayon | move all four things about, then put them in a row",
+   "ask": "ask: which one is this a picture of? feel them to find out | then: how do you know? | answer: {made} | clue: {clue} | then child makes the next one for you | tape the paper down; press it flat on the shoe",
+   "watch": [
+    {
+     "see": "feels the things and points to matching marks",
+     "means": "links bumps under the paper to marks on top",
+     "next": "use only a small corner of a rubbing"
+    },
+    {
+     "see": "goes by looks only and gets it",
+     "means": "eyes can do it too",
+     "next": "now feel the bumps that made the lines"
+    },
+    {
+     "see": "picks another one",
+     "means": "the link may be new",
+     "next": "rub it again while child watches"
+    },
+    {
+     "see": "the rubbing is a blur",
+     "means": "the paper slid, or the crayon was on its tip",
+     "next": "tape it down, lay the crayon on its side"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | leaf: from a plant you know is safe | wash hands after"
+  },
+  {
+   "id": "looks-like-feels-like",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pic": "an animal with fur",
+      "looks": "furry"
+     },
+     {
+      "pic": "a stone wall or a rock",
+      "looks": "rough"
+     },
+     {
+      "pic": "a tree trunk",
+      "looks": "bumpy"
+     },
+     {
+      "pic": "a hedgehog or a cactus",
+      "looks": "prickly"
+     }
+    ]
+   },
+   "materials": "a picture of {pic}, in a book with plain flat pages or on a packet",
+   "setup": "look at it together before anyone touches it",
+   "ask": "ask: if this were real, how would it feel? | any word that suits the real thing is right | now touch the page: how does it feel? | adult note: {pic} looks {looks}, the page is flat and smooth | ask: how did the picture make it look {looks}?",
+   "watch": [
+    {
+     "see": "tells the two apart",
+     "means": "knows that eyes can guess a feel that fingers do not find",
+     "next": "look for the lines or shadows that do it"
+    },
+    {
+     "see": "says the page feels {looks}",
+     "means": "may be telling about the real thing, or pretending",
+     "next": "touch something with a strong feel, such as a towel, then the page"
+    },
+    {
+     "see": "only says what is in the picture",
+     "means": "the question is an odd one",
+     "next": "ask with a real thing first, then the picture"
+    },
+    {
+     "see": "strokes the picture and plays with it",
+     "means": "is imagining it",
+     "next": "play along"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-picture-for-fingers",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "stuff": [
+      "cloth scraps, foil and torn box pieces",
+      "paper to crumple, pleat and tear",
+      "loose leaves, dry grass and sand"
+     ]
+    }
+   },
+   "materials": "{stuff} | cardboard | washable glue",
+   "setup": "let child feel everything first and leave out what child does not like",
+   "ask": "say: let us make a picture for fingers, not for eyes | child chooses what goes where | glue needs hours to dry, so next day close your own eyes and feel it: tell child what you notice",
+   "watch": [
+    {
+     "see": "chooses by feel",
+     "means": "textures are a choice, like colors",
+     "next": "ask: what goes next to this bit?"
+    },
+    {
+     "see": "chooses by color or shape",
+     "means": "a good way too",
+     "next": "feel it together at the end"
+    },
+    {
+     "see": "is most interested in the glue",
+     "means": "glue has a texture as well",
+     "next": "let it be a glue picture"
+    },
+    {
+     "see": "wants you to guess what it is",
+     "means": "it has become a game",
+     "next": "guess slowly, by touch"
+    }
+   ],
+   "safety": "small bits: choking risk under 3 or if child mouths things | washable, child-safe glue, not for eating | you do any cutting | foil: fold sharp edges in | sand and glue: keep from eyes, wash hands after | leaves: only from plants you know, fallen and dead ones too; poison ivy and its relatives can give a rash even when dead | sand: clean play sand"
+  }
+ ],
+ "left_out": {
+  "blindfolds": "some children dislike them; a bag or a thin cloth does the job",
+  "a screen task": "glass always feels like glass",
+  "touching art in a museum": "many works must not be touched; ask first",
+  "pressing patterns into dough": "close to clay and to printing",
+  "liking or disliking a texture": "the child's own, never marked"
+ }
+}

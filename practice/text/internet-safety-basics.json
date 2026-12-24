@@ -1,0 +1,194 @@
+{
+ "title": "Staying safe on the internet",
+ "intro": "The learner is practicing to stop when a message hurries, frightens or promises too much, to go to a site their own way, and to tell somebody at once after a mistake.",
+ "errors": {
+  "reads-the-first-name": {
+   "means": "We read from the left, so a known name anywhere can seem enough.",
+   "next": "Find the first single slash, then read the two words before it."
+  },
+  "unknown-looks-false": {
+   "means": "The extra word in front can look strange.",
+   "next": "Ask, \"What stands right before the slash?\""
+  },
+  "feels-the-hurry": {
+   "means": "Hurry and fear work on everybody.",
+   "next": "Count to ten and ask, \"Who gains if you do it now?\""
+  },
+  "trusts-the-lock": {
+   "means": "A lock can look like safety.",
+   "next": "Say, \"A cheat can have it too.\""
+  },
+  "uses-their-way": {
+   "means": "The link or number is right there.",
+   "next": "Ask, \"How would you get there without this message?\""
+  },
+  "keeps-it-secret": {
+   "means": "The learner may feel ashamed or fear trouble.",
+   "next": "Say, \"Telling helps, today or later. You are not in trouble.\""
+  },
+  "sees-traps-everywhere": {
+   "means": "Caution is good.",
+   "next": "Ask, \"Does it hurry you, want something secret, promise a gift, or want to meet you?\""
+  },
+  "another-guess": {
+   "means": "This may be a guess.",
+   "next": "Read it again together and ask, \"Which words matter?\""
+  }
+ },
+ "tasks": {
+  "who-owns-this-address": {
+   "title": "Who owns this address?",
+   "about": "This checks whether the learner can read who owns a web address."
+  },
+  "trap-or-ordinary": {
+   "title": "Trap or ordinary?",
+   "about": "This checks whether the learner can see the signs of a trap."
+  },
+  "what-is-the-safe-step": {
+   "title": "What is the safe step?",
+   "about": "This checks whether the learner can choose a safe next step."
+  },
+  "stop-and-check-played": {
+   "title": "Stop and check",
+   "materials": "Nothing is needed.",
+   "setup": "You play {role}. Press a little, stay friendly, and stop when the learner wants.",
+   "say": "Say, \"Stop me when something is strange. What would you do?\" A good way: {way}. Ask, \"What did I try: hurry, fear, a gift or a secret?\" Then change parts: the learner invents a caller.",
+   "watch": [
+    {
+     "see": "Ends the talk without a long excuse.",
+     "means": "The learner may know that no reason is owed.",
+     "next": "Ask, \"Whom would you tell?\""
+    },
+    {
+     "see": "Argues with the caller.",
+     "means": "Polite people often do.",
+     "next": "Say, \"You may just hang up.\""
+    },
+    {
+     "see": "Gives a made-up code or name to be polite.",
+     "means": "The learner is still in the talk.",
+     "next": "Say, \"You owe a stranger no answer.\""
+    },
+    {
+     "see": "Finds a trap in every call.",
+     "means": "That is caution without a measure.",
+     "next": "Play the call from the library and ask, \"What is different?\""
+    },
+    {
+     "see": "Gets frightened.",
+     "means": "It can feel real.",
+     "next": "Stop, say that it is a game, and let the learner play the caller."
+    }
+   ],
+   "safety": "Use made-up examples only: no real names, addresses, passwords or accounts. If a real message worries the learner, do not answer it and do not erase it. Show it to a grown-up or somebody trusted. If something like this has really happened, listen, thank them for telling, give no blame and get help."
+  },
+  "where-are-the-updates": {
+   "title": "Where are the updates?",
+   "materials": "You need {dev}, with its owner.",
+   "setup": "Open the settings together. The way: {way}.",
+   "say": "The learner finds the page. Say, \"Read it aloud. Is it up to date? Are automatic updates on?\" The owner decides whether to install. Save open work first, and charge the battery or plug it in. Ask, \"Why get it here and not from a pop-up on a web page?\"",
+   "watch": [
+    {
+     "see": "Says: updates close holes.",
+     "means": "The learner may know the reason.",
+     "next": "Ask, \"What about programs and the browser?\""
+    },
+    {
+     "see": "Fears that everything will look different.",
+     "means": "That happens now and then.",
+     "next": "Say, \"Most updates only mend.\" Read what it says."
+    },
+    {
+     "see": "Always presses: later.",
+     "means": "Many people do.",
+     "next": "Choose a time of day with the owner."
+    },
+    {
+     "see": "Has a device that gets no more updates.",
+     "means": "Old ones stop at some point.",
+     "next": "The owner thinks about replacing it, or about no longer using it for money and email."
+    }
+   ],
+   "safety": "A child uses only a machine and an account that a grown-up has allowed. A grown-up decides about settings."
+  },
+  "if-it-went-wrong": {
+   "title": "If it went wrong",
+   "materials": "Paper and a pencil.",
+   "setup": "Use a made-up person. Say, \"Kim has {case}.\"",
+   "say": "Ask, \"Whom does Kim tell? And if that person does not help? What comes first? What can wait?\" One good plan: {plan}. Then write a small card for the home: whom do we ask first, whom next, and where is the real number of the bank?",
+   "watch": [
+    {
+     "see": "Puts telling somebody first.",
+     "means": "That is the most useful habit of all.",
+     "next": "Ask, \"What makes telling hard?\""
+    },
+    {
+     "see": "Says: Kim was stupid.",
+     "means": "Many people think so and stay silent.",
+     "next": "Say, \"These tricks are made by people who do it all day. It happens to clever people.\""
+    },
+    {
+     "see": "Wants to write back to the cheat.",
+     "means": "Anger is natural.",
+     "next": "Say, \"No answer. It only tells them that somebody is there.\""
+    },
+    {
+     "see": "Says: throw the computer away.",
+     "means": "That is fear.",
+     "next": "Ask, \"What is the smallest step that helps?\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use made-up examples only: no real names, addresses, passwords or accounts. If a real message worries the learner, do not answer it and do not erase it. Show it to a grown-up or somebody trusted. If it has really happened to the learner, stop the game, stay calm, give no blame, and do the plan together now.",
+   "values": {
+    "tell a grown-up you trust now; do not answer any more; keep the chat, do not erase it; the grown-up blocks and reports the person; do not meet anybody; if the first grown-up does not help, tell another; 911 if there is danger now": "tell a grown-up you trust now. Do not answer any more. Keep the chat, do not erase it. The grown-up blocks and reports the person. Do not meet anybody. If the first grown-up does not help, tell another. Call 911 if there is danger now",
+    "tell a grown-up you trust now; if the first one does not help, tell another; it is not the fault of Kim; send nothing more, pay nothing; keep the messages; nobody copies the picture or sends it on; the grown-up blocks and reports: in the US report.cybertip.org or 1-800-843-5678, day and night; free help to take pictures down: takeitdown.ncmec.org; if Kim speaks of dying or of hurting themselves, nobody leaves Kim alone, and somebody calls or texts 988, day or night; 911 if there is danger now": "tell a grown-up you trust now. If the first one does not help, tell another. It is not Kim's fault. Send nothing more and pay nothing. Keep the messages. Nobody copies the picture or sends it on. The grown-up blocks and reports: in the US at report.cybertip.org or 1-800-843-5678, day and night. Free help to take pictures down is at takeitdown.ncmec.org. If Kim speaks of dying or of hurting themselves, nobody leaves Kim alone, and somebody calls or texts 988, day or night. Call 911 if there is danger now"
+   }
+  }
+ },
+ "lines": {
+  "end": "Does this address belong to example.com? Tap one. Then tap the check mark.",
+  "end.yes": "Right before the first single slash stands example.com. Words in front of it are parts of the same site.",
+  "end.no": "Right before the first single slash stands another name. The word example is only used to look familiar.",
+  "trap": "Does this message have a sign of a trap? Tap one. Then tap the check mark.",
+  "trap.trap": "It hurries you, frightens you, promises a gift, or wants something secret.",
+  "trap.fine": "It wants nothing secret, does not press you and does not ask you to come anywhere. If you do not know the writer, or if you wonder, do not answer. Ask a grown-up.",
+  "step.popup": "What do you do? Tap one. Then tap the check mark.",
+  "step.popup.why": "A real warning never gives you a number to call. If the page does not close, turn the device off and tell a grown-up.",
+  "step.update": "Where do you get the update? Tap one. Then tap the check mark.",
+  "step.update.why": "A real update comes from the settings or the store of the device.",
+  "step.lock": "What does https tell you? Tap one. Then tap the check mark.",
+  "step.lock.why": "False sites can have https as well.",
+  "step.bank": "What is the safe way to check? Tap one. Then tap the check mark.",
+  "step.bank.why": "Go your own way: the number on the card or an address you know.",
+  "step.voice": "What do you do? Tap one. Then tap the check mark.",
+  "step.voice.why": "A program can copy a voice, and a number can be faked. Call back on the number you know, and tell a grown-up.",
+  "step.game": "What do you do? Tap one. Then tap the check mark.",
+  "step.game.why": "People you know only from a game do not need to know where you live.",
+  "step.square": "What is a square code in an email from a stranger? Tap one. Then tap the check mark.",
+  "step.square.why": "The code hides a link that can lead to a false page. Do not scan it. Tell a grown-up.",
+  "step.oops": "What comes first now? Tap one. Then tap the check mark.",
+  "step.oops.why": "The sooner somebody helps, the less can happen. Then change the password on the real site.",
+  "step.stick": "What do you do with it? Tap one. Then tap the check mark.",
+  "step.stick.why": "It can carry harmful programs. A grown-up can hand it in.",
+  "end.digit": "Look closely. A 1 stands where the letter l belongs, so it is another name.",
+  "end.behind": "Here example.com stands behind the slash. There it is only the name of a page on another site.",
+  "trap.secret": "It wants you to keep a secret from people who look after you. Tell a grown-up at once.",
+  "trap.code": "It wants a password, a code or a card number. Those are only for you.",
+  "trap.fear": "It frightens you or hurries you, so that you do not stop to think. Do not answer. Tell a grown-up.",
+  "trap.gift": "It promises a gift and then wants money.",
+  "trap.boss": "It wants gift cards and silence. Nobody honest asks to be paid like that.",
+  "step.threat": "What does Kim do? Tap one. Then tap the check mark.",
+  "step.threat.why": "Paying rarely stops it. Kim sends nothing more and keeps the messages as proof. It is not Kim's fault. If the first grown-up does not help, Kim tells another. If it feels as if there is no way out, there is one: call or text 988, day or night.",
+  "step.ugly": "What do you do? Tap one. Then tap the check mark.",
+  "step.ugly.why": "It is not your fault that you saw it, and you are not in trouble. Talking helps. If the first grown-up does not help, tell another.",
+  "step.picture": "What do you do? Tap one. Then tap the check mark.",
+  "step.picture.why": "Nobody may ask you for that, not even somebody you know. It is not your fault. Keep the message. If the first grown-up does not help, tell another.",
+  "step.meet": "What do you do? Tap one. Then tap the check mark.",
+  "step.meet.why": "Online, anybody can pretend to be somebody else. Keep the messages. If the first grown-up does not help, tell another."
+ }
+}

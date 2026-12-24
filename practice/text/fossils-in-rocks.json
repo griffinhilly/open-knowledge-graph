@@ -1,0 +1,154 @@
+{
+ "title": "Fossils in rocks",
+ "intro": "Your child is learning how quick cover by mud or sand, many layers and a very long time can make a fossil. A fossil can be a part or shape of a living thing, or a sign of what it did.",
+ "errors": {
+  "takes-a-trace-for-a-body": {
+   "means": "Both are called fossils, and both are stone.",
+   "next": "Ask, \"Did this ever belong to the animal's body, or did the animal leave it?\""
+  },
+  "takes-a-body-for-a-trace": {
+   "means": "A print of a leaf and a print of a foot may sound alike to your child.",
+   "next": "Ask, \"Does it show what it looked like, or what it did?\""
+  },
+  "everything-becomes-a-fossil": {
+   "means": "Museums are full of fossils, so it may seem that dead things usually become one.",
+   "next": "Ask, \"How many leaves fell last fall? Where are they now?\""
+  },
+  "bone-stays-bone": {
+   "means": "The shape is the same as before, so your child may think nothing changed in the ground.",
+   "next": "Have your child lift a stone and a dry stick of the same size. Ask, \"Which one does a dinosaur bone feel like?\""
+  },
+  "any-rock-will-do": {
+   "means": "Rocks may look alike at first.",
+   "next": "Ask, \"How was this rock made? Would a leaf survive that?\""
+  }
+ },
+ "tasks": {
+  "body-or-trace": {
+   "title": "Body or trace?",
+   "about": "This checks whether your child can tell body fossils from trace fossils."
+  },
+  "will-it-last": {
+   "title": "Will it last?",
+   "about": "This checks whether your child can say why some things become fossils and most do not."
+  },
+  "mold-and-cast": {
+   "title": "Mold and cast",
+   "materials": "Playdough in two colors, {thing}, a few drops of cooking oil and a paper towel.",
+   "setup": "Press the thing into a flat piece of one color and lift it out. Wipe a thin film of oil over the hollow. Press the other color into it, then peel the two apart.",
+   "say": "Ask, \"Which piece is the hollow?\" That is a mold. Ask, \"Which one looks like the thing itself?\" That is a cast. Ask, \"Is any of the real thing left in the cast?\" No, only its shape. Ask, \"What is lost?\" Here it is {lost}. Then ask, \"In the ground, what plays the part of the second color?\" Minerals from water do, very slowly.",
+   "watch": [
+    {
+     "see": "Says the cast has the shape but not the stuff.",
+     "means": "Your child has the main idea of many fossils.",
+     "next": "Ask, \"What would you put on the label in a museum?\""
+    },
+    {
+     "see": "Calls both of them the same.",
+     "means": "The two words are new.",
+     "next": "Say, \"A mold is like a baking tin, and a cast is like the cake.\""
+    },
+    {
+     "see": "The two colors stick together.",
+     "means": "There is too little oil, or the dough is too soft.",
+     "next": "Oil it again, and leave the mold in the open for an hour first."
+    }
+   ],
+   "safety": "Use playdough from a shop, or a recipe that cooks the dough, never dough made with raw flour. It is not for eating. Many contain wheat: check for allergy. Keep it from pets (salt). Small things: choking risk for a child under 3 or one who mouths things. Count them and put them away after. Cooking oil and nut shells: check for allergy. Leaves: only plants you know are safe, nothing in the mouth, wash hands after."
+  },
+  "sponge-to-stone": {
+   "title": "Sponge to stone",
+   "materials": "Two pieces of the same size of {soft}, two cups of lukewarm water, about 5 tablespoons of table salt and two plates.",
+   "setup": "Stir the salt into one cup until no more of it goes away. Leave the other cup plain. Soak one piece in each. Lay each on its own plate with two spoonfuls of its water, in a warm, airy place for two or three days, until dry.",
+   "say": "Ask, \"What will be different when both are dry?\" Usual result: the salty one is stiffer and heavier, with white crystals, and the plain one has no crystals and bends easily. Ask, \"Where did the salt come from, and where did the water go? How is this like a bone in wet ground?\" Water carries minerals into its tiny holes, and they stay. Ask, \"What is different?\" A bone takes thousands of years or more, and other minerals do it.",
+   "watch": [
+    {
+     "see": "Says that something from the water stayed inside.",
+     "means": "Your child can use it to explain why fossil bones are heavy.",
+     "next": "Ask, \"How could we test which one is heavier?\""
+    },
+    {
+     "see": "Says it is only dry.",
+     "means": "That is partly right: both are dry.",
+     "next": "Ask, \"Then why is the other one soft?\""
+    },
+    {
+     "see": "Nothing gets stiff.",
+     "means": "There is too little salt, or it is not dry yet.",
+     "next": "Wait another day. Next time use more salt."
+    },
+    {
+     "see": "Both are stiff.",
+     "means": "The sponge is the kind that dries hard by itself.",
+     "next": "Look for white crystals and feel the weight. Next time use soft foam."
+    }
+   ],
+   "safety": "Salt water is not for drinking: keep it from small children and pets. Use lukewarm water, not hot. Keep salty fingers out of eyes. Keep the plates out of reach until the end."
+  },
+  "mend-the-fossil-idea": {
+   "title": "Mend the fossil idea",
+   "materials": "Nothing but this card.",
+   "setup": "Read the sentence as if a friend had said it.",
+   "say": "Say, \"A friend says: {idea}\" Ask, \"What is right about it, and what is not?\" Answer: {ans}. Then ask, {more}.",
+   "values": {
+    "mostly not: minerals have filled it or taken its place, so it is now stone; in some fossils a part of the old material is left": "mostly not. Minerals have filled it or taken its place, so it is now stone. In some fossils a part of the old material is left",
+    "no: it would rot or be dug up; it needs quick deep cover, minerals and a very long time": "no. It would rot or be dug up. It needs quick deep cover, minerals and a very long time",
+    "no: most fossils are sea animals with shells; there are also plants, insects, fish and footprints": "no. Most fossils are sea animals with shells. There are also plants, insects, fish and footprints",
+    "no: nearly all are in sedimentary rock, which was once mud or sand": "no. Nearly all are in sedimentary rock, which was once mud or sand",
+    "how could you tell a fossil bone from a fresh one? (weight, and the rock around it)": "\"How could you tell a fossil bone from a fresh one?\" (By its weight, and the rock around it)",
+    "which place on Earth would give it a better chance? (the muddy bottom of a lake or a sea)": "\"Which place on Earth would give it a better chance?\" (The muddy bottom of a lake or a sea)",
+    "why are sea shells so common? (hard, and mud falls on them all the time)": "\"Why are sea shells so common?\" (They are hard, and mud falls on them all the time)",
+    "why not in granite? (it was melted, far too hot)": "\"Why not in granite?\" (It was melted, far too hot)"
+   },
+   "watch": [
+    {
+     "see": "Gives a reason, not only no.",
+     "means": "Your child understands how fossils form.",
+     "next": "Ask your child to make up a wrong sentence for you."
+    },
+    {
+     "see": "Says it is right.",
+     "means": "The sentence sounds sensible.",
+     "next": "Go through the story: dies, is covered, layers, minerals, laid bare. Ask, \"Where does the friend's idea break?\""
+    },
+    {
+     "see": "Knows an exception.",
+     "means": "Some real bone, skin or hair has been found, above all from the Ice Age.",
+     "next": "Say, \"Well spotted. That is why we say mostly.\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "body-or-trace": "Each of these was found in old rock. What kind of fossil is it? Tap one. Then tap the check mark.",
+  "body-or-trace.body": "It is a body fossil: it shows what the living thing looked like.",
+  "body-or-trace.trace": "It is a trace fossil: the animal left it while it was alive.",
+  "body-or-trace.r4": "A leaf print shows the shape of the plant itself, so it is a body fossil.",
+  "body-or-trace.r5": "The whole insect is there, held in hardened tree resin.",
+  "body-or-trace.r8": "Feathers are a part of the body, also when only their print is left.",
+  "body-or-trace.r9": "The tiny bones are a young animal, so this is a body fossil.",
+  "body-or-trace.r11": "The shell is gone, but its shape is left in the rock. This mold shows the body.",
+  "body-or-trace.r14": "Droppings are not a part of the body. They show what the animal ate.",
+  "body-or-trace.r15": "The bone is a body fossil. The marks show that another animal bit it.",
+  "body-or-trace.r19": "The shell is a body fossil. The hole shows what the snail did.",
+  "body-or-trace.r20": "The nest is no part of the body. The animal built it.",
+  "fossil-why.leaf": "Which one has a better chance to become a fossil? Tap one. Then tap the check mark.",
+  "fossil-why.leaf.why": "Mud covers it and keeps air and hungry animals away. On the path it rots or is eaten.",
+  "fossil-why.lava": "Where would you look for a fossil fish? Tap one. Then tap the check mark.",
+  "fossil-why.lava.why": "Mud settles gently over a fish. Granite and lava rock were once melted and far too hot.",
+  "fossil-why.heavy": "Why? Tap one. Then tap the check mark.",
+  "fossil-why.heavy.why": "Water in the ground brings minerals, and these turn it to stone bit by bit.",
+  "fossil-why.few": "Why so few? Tap one. Then tap the check mark.",
+  "fossil-why.few.why": "Quick cover is rare. Without it nearly everything is eaten or rots.",
+  "fossil-why.mountain": "How did it get there? Tap one. Then tap the check mark.",
+  "fossil-why.mountain.why": "The shell was buried in the sea floor. Much later the rock was pushed up into a mountain.",
+  "fossil-why.shell-gone": "Is the hollow a fossil? Tap one. Then tap the check mark.",
+  "fossil-why.shell-gone.why": "A hollow like this is called a mold. If minerals fill it later, that is a cast.",
+  "fossil-why.marble": "Why do you hardly ever see shells in marble? Tap one. Then tap the check mark.",
+  "fossil-why.marble.why": "New crystals grew in the rock, and the old shapes were lost.",
+  "fossil-why.jelly": "Which is more likely to leave a fossil? Tap one. Then tap the check mark.",
+  "fossil-why.jelly.why": "Hard parts last longer. Soft bodies rot within days.",
+  "fossil-why.found": "What happened? Tap one. Then tap the check mark.",
+  "fossil-why.found.why": "Weather wears rock away until something inside shows."
+ }
+}

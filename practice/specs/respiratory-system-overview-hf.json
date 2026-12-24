@@ -1,0 +1,409 @@
+{
+ "topic": "respiratory-system-overview-hf",
+ "understand": {
+  "way": "nose or mouth, throat, windpipe, two bronchi, thinner and thinner branches, tiny air sacs (alveoli)",
+  "swap": "in the air sacs oxygen goes into the blood and carbon dioxide comes out; the rest of the air goes in and out unchanged",
+  "many": "hundreds of millions of tiny sacs give much more inner surface than two big bags would",
+  "power": "lungs do not pull air in themselves: the diaphragm and rib muscles make the chest bigger; then the springy lungs get smaller again",
+  "rate": "the brain sets the speed by itself, faster when muscles work; numbers differ from person to person and with age",
+  "clean": "nose hairs, mucus and coughs keep dust and germs out",
+  "model": "every model shows a part and is wrong in another part"
+ },
+ "can": {
+  "way": {
+   "claim": "produce",
+   "does": "puts the way of the air in order"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "gives the reason for how a part is built"
+  },
+  "surface": {
+   "claim": "explain",
+   "does": "shows with cubes why many small ones have more surface"
+  },
+  "rate": {
+   "claim": "produce",
+   "does": "counts breaths fairly before and after moving"
+  },
+  "model": {
+   "claim": "transfer",
+   "does": "says what a model shows and where it is wrong"
+  }
+ },
+ "errors": {
+  "thinks-lungs-are-empty-bags": {
+   "looks": "talks of lungs as two empty bags or balloons",
+   "suggests": "a balloon is the usual picture",
+   "next": "ask: what would you see if you could look into a sponge?"
+  },
+  "thinks-lungs-pull-themselves": {
+   "looks": "lets the lungs do the work",
+   "suggests": "it feels like that",
+   "next": "hand on the belly: what moves when you breathe in?"
+  },
+  "swaps-all-the-air": {
+   "looks": "says oxygen in, only waste gas out",
+   "suggests": "has learned it as a short rule",
+   "next": "say: of a hundred parts only four or five change"
+  },
+  "picks-an-odd-reason": {
+   "looks": "gives a reason that does not fit the body",
+   "suggests": "may not link the part and its job yet",
+   "next": "ask: what would go wrong without this part?"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps in exactly the opposite order",
+   "suggests": "may be starting from the end, or may have read the question the other way round",
+   "next": "ask: where does the question begin?"
+  },
+  "swaps-two-steps": {
+   "looks": "has the steps in a mixed order",
+   "suggests": "may know the steps and not yet what leads to what; with three steps this can also be a guess",
+   "next": "draw the way on paper and follow it with a finger"
+  }
+ },
+ "tasks": [
+  {
+   "id": "way-of-the-air",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "airin",
+      "steps": [
+       "the nose",
+       "the throat",
+       "the windpipe, a stiff tube",
+       "two large branches, one for each lung",
+       "thousands of thinner and thinner branches",
+       "tiny sacs with thin walls"
+      ]
+     },
+     {
+      "id": "airout",
+      "steps": [
+       "a leg muscle that has made it",
+       "the blood",
+       "a tiny air sac",
+       "the branches of a lung",
+       "the windpipe",
+       "the nose"
+      ]
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "built-for-its-job",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "lung",
+    "items": [
+     {
+      "id": "sacs",
+      "show": "A lung is not one big bag. It has millions of tiny sacs.",
+      "a": "More surface for oxygen to pass",
+      "no": {
+       "The sacs are easier to fill one by one": "thinks-lungs-are-empty-bags",
+       "Then the lungs weigh nothing": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "rings",
+      "show": "The windpipe has stiff rings, like the hose of a vacuum cleaner.",
+      "a": "So that it stays open",
+      "no": {
+       "So that food can climb down it to the stomach": "picks-an-odd-reason",
+       "To push the air in": "thinks-lungs-pull-themselves"
+      }
+     },
+     {
+      "id": "work",
+      "show": "You breathe in while reading this.",
+      "a": "A muscle under the lungs moves down",
+      "no": {
+       "The lungs, which have strong muscles of their own": "thinks-lungs-pull-themselves",
+       "The air, which pushes the chest open by itself": "thinks-lungs-pull-themselves"
+      }
+     },
+     {
+      "id": "out",
+      "show": "You sit quietly and breathe out.",
+      "a": "The springy lungs get smaller again",
+      "no": {
+       "The air is used up and falls out": "swaps-all-the-air",
+       "The heart presses it out": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "left",
+      "show": "Your body takes some oxygen from each breath.",
+      "a": "It still has oxygen in it",
+      "no": {
+       "It is carbon dioxide and nothing else": "swaps-all-the-air",
+       "It has no gas in it any more": "swaps-all-the-air"
+      }
+     },
+     {
+      "id": "run",
+      "show": "After a race you breathe fast for a while.",
+      "a": "The body still has catching up to do",
+      "no": {
+       "The lungs are full of old air": "thinks-lungs-are-empty-bags",
+       "The windpipe has become longer": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "nose",
+      "show": "Air that comes in through the nose is better prepared than air through the mouth.",
+      "a": "Warms it and catches dust",
+      "no": {
+       "Takes its oxygen out": "picks-an-odd-reason",
+       "Swaps it for waste gas": "swaps-all-the-air"
+      }
+     },
+     {
+      "id": "sleep",
+      "show": "You sleep and think of nothing.",
+      "a": "The brain, without your knowing",
+      "no": {
+       "Nobody, we do not breathe much at night": "picks-an-odd-reason",
+       "The lungs decide on their own": "thinks-lungs-pull-themselves"
+      }
+     },
+     {
+      "id": "cough",
+      "show": "A crumb gets into the windpipe. You cough hard.",
+      "a": "To blow the crumb out",
+      "no": {
+       "To push it down into the lungs": "picks-an-odd-reason",
+       "To pull more food in after it": "picks-an-odd-reason"
+      }
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "one-big-or-many-small",
+   "can": "surface",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "8 equal cubes, such as dice or wooden blocks",
+      "build": "2 long, 2 wide, 2 high",
+      "answer": "24 squares as one block, 48 when apart: two times as many"
+     },
+     {
+      "need": "27 equal cubes, such as dice, wooden or plug-in blocks",
+      "build": "3 long, 3 wide, 3 high",
+      "answer": "54 squares as one block, 162 when apart: three times as many"
+     },
+     {
+      "need": "12 equal cubes, such as dice or wooden blocks",
+      "build": "3 long, 2 wide, 2 high",
+      "answer": "32 squares as one block, 72 when apart: more than two times as many"
+     }
+    ]
+   },
+   "materials": "{need} | paper and pencil",
+   "setup": "build one block out of them: {build} | this is one big air sac",
+   "ask": "ask: how many small squares can you touch on the outside, the bottom too? count them | now pull the cubes apart: how many squares can air touch now? work it out: each cube has 6 | answer: {answer} | ask: the same stuff, just in small pieces: what does that have to do with lungs? | answer: oxygen gets into the blood through the walls of the air sacs; many small sacs have much more wall in the same space",
+   "watch": [
+    {
+     "see": "explains it with the wall that air can touch",
+     "means": "may see why lungs are not two bags",
+     "next": "ask: where else is a lot of surface useful? answers: a towel with loops, the roots of a plant"
+    },
+    {
+     "see": "counts only what is in sight",
+     "means": "forgets the back and the bottom",
+     "next": "turn the block round and tick off each side"
+    },
+    {
+     "see": "says there is more stuff now",
+     "means": "mixes amount and surface",
+     "next": "ask: did we add a cube?"
+    },
+    {
+     "see": "says the big one is bigger, so it takes in more",
+     "means": "goes by size",
+     "next": "ask: where can the oxygen get through, in the middle or at the wall?"
+    }
+   ],
+   "safety": "small cubes and dice: choking risk for a child under 3 or one who mouths things; count them back into the box"
+  },
+  {
+   "id": "breaths-before-and-after",
+   "can": "rate",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "move": [
+      "march on the spot",
+      "step from side to side",
+      "make big arm circles, sitting on a chair"
+     ]
+    }
+   },
+   "materials": "a clock that shows seconds, paper, pencil",
+   "setup": "one of you moves, the other one counts; the move: {move} | the one who counts watches the shoulders or the belly from the side and does not say when the counting starts, since we breathe differently when we think of it | one breath = in and out",
+   "ask": "first guess: more breaths after moving, or fewer? about how many? | count for 30 seconds at rest and double it | then the move at an easy pace for one minute | count again at once, and again after two minutes | ask: what has changed? why? what stops you from breathing fast for ever? | answer: working muscles need more oxygen and make more carbon dioxide; the brain notices and speeds breathing up; after a rest it slows down again",
+   "watch": [
+    {
+     "see": "links the numbers with what the muscles need",
+     "means": "may understand what breathing faster is for",
+     "next": "ask: how could we make it a fairer test?"
+    },
+    {
+     "see": "numbers hardly differ",
+     "means": "an easy move may be too easy, or the count came late",
+     "next": "count straight after stopping"
+    },
+    {
+     "see": "wants to know what is normal",
+     "means": "may worry about the number",
+     "next": "say: it differs a lot with age and from person to person, and children breathe faster than grown-ups; this is a counting job, not a health check"
+    },
+    {
+     "see": "breathes on purpose while being counted",
+     "means": "knows about it now",
+     "next": "count while the other one looks at a picture book"
+    },
+    {
+     "see": "wheezes or struggles for air, or lips look blue or gray with no crying fit just before",
+     "means": "an illness, not a feeling",
+     "next": "call 911 or your emergency number now if any of these: struggles for each breath | very tight wheeze | can barely speak or cry | blue or gray lips or face | hard to wake, passed out or stopped breathing | may have choked on something | began suddenly after a sting, a medicine or a food | go to the emergency room now if the wheeze is loud, the ribs pull in with each breath, or it gets worse | any other wheeze: call child's doctor now | use the medicine plan if child has one"
+    }
+   ],
+   "safety": "clear floor, no socks on a slippery floor | easy pace, your child can still talk in sentences; a sitting version counts just as much | stop if dizzy, unwell, very short of breath or anything hurts | a doctor has set limits: follow that plan | chest pain while moving, or heart racing at rest: stop, call the doctor now | passes out while moving, or struggles for each breath: 911 | no holding of the breath, no contest"
+  },
+  {
+   "id": "good-model-bad-model",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "paper, pencil",
+      "model": "two balloons on a forked straw",
+      "good": "air comes down one way and goes into both; they get bigger and smaller",
+      "bad": "lungs are not empty inside, and nobody blows them up from above: the chest gets bigger and air flows in"
+     },
+     {
+      "need": "a clean dry kitchen sponge",
+      "model": "a sponge",
+      "good": "it is full of tiny spaces, and it is springy",
+      "bad": "its holes do not lead into blood, and there are no branching tubes"
+     },
+     {
+      "need": "paper, pencil",
+      "model": "a tree standing on its head",
+      "good": "one trunk, then two big branches, then thinner and thinner ones",
+      "bad": "a tree is not hollow, and it does not move with each breath"
+     },
+     {
+      "need": "paper, pencil; a bunch of grapes if you have one; for a child under 4 cut each grape lengthwise into quarters before anyone eats",
+      "model": "a bunch of grapes",
+      "good": "many small round things at the ends of little stems, like air sacs",
+      "bad": "air sacs are hollow, far smaller, and wrapped in tiny blood vessels"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "say: people use things to show how lungs work. today: {model}",
+   "ask": "ask: what does it show well? what is wrong with it? | then: what would you change or add, so that it is a bit less wrong? | answer: good: {good} | wrong: {bad}",
+   "watch": [
+    {
+     "see": "finds something good and something wrong",
+     "means": "may use a model with open eyes",
+     "next": "ask: which two models together would tell the most?"
+    },
+    {
+     "see": "says it is right, as it is in a book",
+     "means": "trusts pictures",
+     "next": "ask: is there a sponge or a tree inside you?"
+    },
+    {
+     "see": "says it is useless",
+     "means": "sees only the mistakes",
+     "next": "ask: what did you understand better because of it?"
+    },
+    {
+     "see": "asks what a real lung looks like",
+     "means": "a good question",
+     "next": "look together at a picture on the page of a health service"
+    }
+   ],
+   "safety": "talk and draw only | no balloon is needed; balloons are a choking danger for children under 8"
+  }
+ ],
+ "left_out": {
+  "names of the parts, how one breath begins": "my-lungs-breathe",
+  "which gas is which, fog on a mirror": "lungs-and-breathing",
+  "how long someone can hold the breath": "never a task"
+ },
+ "sources": [
+  "https://kidshealth.org/SeattleCH/en/kids/lungs.html",
+  "https://my.clevelandclinic.org/health/body/8960-lungs",
+  "https://health.clevelandclinic.org/pediatric-vital-signs/",
+  "https://insight.jci.org/references/scholar/751/B14 (summary only: about 480 million air sacs in both lungs, 274 to 790 million)",
+  "https://www.seattlechildrens.org/conditions/a-z/asthma-attack/"
+ ],
+ "lines": {
+  "airin": "air on its way in. tap the places in order, from the outside to the deepest place",
+  "airin.why": "nose, throat, windpipe, two big branches, thin branches, air sacs, blood",
+  "airout": "carbon dioxide on its way out. tap the places in order, beginning in a leg muscle",
+  "airout.why": "muscle, blood, air sacs, branches, windpipe, nose or mouth",
+  "lung.sacs": "What is that good for?",
+  "lung.sacs.why": "many small sacs have far more wall than two big bags; through that wall oxygen gets into the blood",
+  "lung.rings": "Why?",
+  "lung.rings.why": "a soft tube could fall flat when air is drawn in | food goes down another tube behind it",
+  "lung.work": "What makes the room for the air?",
+  "lung.work.why": "the diaphragm moves down, muscles between the ribs lift them, the chest gets bigger, and air flows in",
+  "lung.out": "What makes the air leave?",
+  "lung.out.why": "the muscles let go, and the stretched lungs shrink back like a rubber band",
+  "lung.left": "What about the air you breathe out?",
+  "lung.left.why": "in: about 21 parts oxygen in a hundred; out: about 16 or 17; most of the air is nitrogen, which goes in and out",
+  "lung.run": "Why not stop at once?",
+  "lung.run.why": "muscles have used a lot of oxygen and made much carbon dioxide; fast breathing goes on until that is put right",
+  "lung.nose": "What does the nose do to it?",
+  "lung.nose.why": "hairs and mucus catch dust and germs, and the air gets warm and damp",
+  "lung.sleep": "Who sees to it that you breathe?",
+  "lung.sleep.why": "a part of the brain sends the signal day and night",
+  "lung.cough": "What is the cough for?",
+  "lung.cough.why": "a cough is a strong push of air | somebody who cannot cough, talk or breathe is choking: shout for a grown-up and call the emergency number at once"
+ }
+}

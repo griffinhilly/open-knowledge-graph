@@ -1,0 +1,588 @@
+{
+ "topic": "transparent-translucent-opaque",
+ "understand": {
+  "three": "transparent: you see clearly through it; translucent: light comes through, but no clear picture; opaque: no light comes through",
+  "color": "transparent does not mean without color: green glass is transparent",
+  "goes": "light that is stopped bounces off or is taken in and turns into a little warmth",
+  "shadow": "an opaque thing throws a dark shadow, a translucent one a pale one, a clear one hardly any",
+  "degree": "there are steps in between: more layers let less light through",
+  "job": "we choose the material for the job"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "sorts things by what light does"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses the three words to explain shadows and choose materials"
+  },
+  "measure": {
+   "claim": "produce",
+   "does": "measures how clear a sheet is"
+  },
+  "layers": {
+   "claim": "explain",
+   "does": "finds that stopping light goes in steps"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "chooses a material for a job and gives the reason"
+  }
+ },
+ "errors": {
+  "clear-means-colorless": {
+   "looks": "says colored things are not transparent",
+   "suggests": "clear glass is the usual example",
+   "next": "look through a colored bottle: can you read through it?"
+  },
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "some-light-means-transparent": {
+   "looks": "calls it transparent because light comes through",
+   "suggests": "both let light through",
+   "next": "hold print a hand width behind it: can you read it?"
+  },
+  "no-picture-means-opaque": {
+   "looks": "calls it opaque because one cannot see through",
+   "suggests": "thinks of seeing, not of light",
+   "next": "hold it in front of a lamp: does it glow?"
+  },
+  "thin-lets-light-through": {
+   "looks": "says thin things let light through",
+   "suggests": "thin paper does",
+   "next": "hold up one sheet of kitchen foil"
+  },
+  "shiny-is-see-through": {
+   "looks": "takes a mirror for something you see through",
+   "suggests": "there is a room in it",
+   "next": "ask: do you see what is behind it, or what is in front?"
+  },
+  "wrong-group": {
+   "looks": "puts it in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "ask: what made you choose that one?"
+  },
+  "light-is-gone": {
+   "looks": "says stopped light is gone or goes round",
+   "suggests": "it cannot be seen any more",
+   "next": "ask: how can you see the thing, if no light comes from it?"
+  },
+  "dark-glass-is-enough": {
+   "looks": "trusts sunglasses to look at the sun",
+   "suggests": "they do make it darker",
+   "next": "say: never, not for a moment and not with sunglasses: it can burn the eye for good"
+  }
+ },
+ "lines": {
+  "light-in": "you hold it up in front of a lamp. what is it?",
+  "light-in.t": "light goes nearly straight through, so you see clearly what is behind it",
+  "light-in.l": "light comes through, but it is scattered, so there is no clear picture",
+  "light-in.o": "no light comes through; it bounces off or is taken in",
+  "light-in.r4": "you see clearly through it, only everything is green",
+  "light-in.r5": "it lets less light through, and the picture stays sharp",
+  "light-in.r6": "it is yellow, and you can still read through it",
+  "light-in.r12": "it glows when the lamp is on, and you cannot see the bulb clearly",
+  "light-in.r14": "on a table it looks closed; in front of a lamp it glows",
+  "light-in.r17": "it is very thin, and still no light gets through metal foil",
+  "light-in.r18": "you see what is in front of it, not what is behind",
+  "light-use.bath": "what kind of glass?",
+  "light-use.bath.why": "light comes in, scattered, with no clear picture",
+  "light-use.sleep": "what kind of curtain?",
+  "light-use.sleep.why": "only a cloth that lets no light through makes the room dark",
+  "light-use.red": "what is the sheet?",
+  "light-use.red.why": "what counts is the clear picture, not the color",
+  "light-use.tissue": "what do you tell him?",
+  "light-use.tissue.why": "light alone is not enough; you must be able to see clearly through it",
+  "light-use.book": "where does the light go?",
+  "light-use.book.why": "the light that bounces off is what lets you see the book; the rest warms it a tiny bit",
+  "light-use.stack": "what happens?",
+  "light-use.stack.why": "there are steps between letting light through and stopping it",
+  "light-use.shade": "which one has the palest shadow?",
+  "light-use.shade.why": "nearly all the light goes through clear glass, so little is missing behind it",
+  "light-use.blur": "why?",
+  "light-use.blur.why": "the farther the print is behind it, the more its light gets mixed up",
+  "light-use.sunglasses": "may you look at the Sun?",
+  "light-use.sunglasses.why": "too much still gets through; the Sun can burn an eye for good, and it does not hurt while it happens",
+  "light-use.door": "what can you tell through the pane?",
+  "light-use.door.why": "you see light and a blurred shape",
+  "light-use.hand": "what does this show?",
+  "light-use.hand.why": "the light is scattered inside, and red gets through best",
+  "light-use.foil": "what does this show?",
+  "light-use.foil.why": "a metal stops light even in a very thin sheet",
+  "light-in.r8": "it is clear glass; hold it close to print and you read sharp, big letters"
+ },
+ "tasks": [
+  {
+   "id": "clear-cloudy-or-closed",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "light-in",
+    "groups": {
+     "t": "transparent",
+     "l": "translucent",
+     "o": "opaque"
+    },
+    "items": [
+     {
+      "t": "A clean window pane",
+      "g": "t"
+     },
+     {
+      "t": "One layer of clear plastic wrap",
+      "g": "t"
+     },
+     {
+      "t": "A glass of clean water",
+      "g": "t"
+     },
+     {
+      "t": "A green glass bottle",
+      "g": "t",
+      "e": {
+       "l": "clear-means-colorless",
+       "o": "clear-means-colorless"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A lens of dark sunglasses",
+      "g": "t",
+      "e": {
+       "l": "clear-means-colorless",
+       "o": "clear-means-colorless"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Clear apple juice in a glass",
+      "g": "t",
+      "e": {
+       "l": "clear-means-colorless",
+       "o": "clear-means-colorless"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A clear plastic ruler",
+      "g": "t"
+     },
+     {
+      "t": "The lens of a magnifying glass",
+      "g": "t",
+      "e": {
+       "l": "other-guess"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A sheet of wax paper",
+      "g": "l",
+      "e": {
+       "t": "some-light-means-transparent",
+       "o": "no-picture-means-opaque"
+      }
+     },
+     {
+      "t": "A frosted shower door",
+      "g": "l",
+      "e": {
+       "t": "some-light-means-transparent",
+       "o": "no-picture-means-opaque"
+      }
+     },
+     {
+      "t": "One layer of white tissue paper",
+      "g": "l",
+      "e": {
+       "t": "some-light-means-transparent",
+       "o": "no-picture-means-opaque"
+      }
+     },
+     {
+      "t": "A white paper lampshade",
+      "g": "l",
+      "e": {
+       "t": "some-light-means-transparent",
+       "o": "no-picture-means-opaque"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A cloudy white plastic milk jug",
+      "g": "l",
+      "e": {
+       "t": "some-light-means-transparent",
+       "o": "no-picture-means-opaque"
+      }
+     },
+     {
+      "t": "One sheet of white printer paper",
+      "g": "l",
+      "e": {
+       "o": "no-picture-means-opaque"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A thin white bedsheet",
+      "g": "l",
+      "e": {
+       "o": "no-picture-means-opaque"
+      }
+     },
+     {
+      "t": "A frosted light bulb",
+      "g": "l",
+      "e": {
+       "t": "some-light-means-transparent"
+      }
+     },
+     {
+      "t": "A sheet of aluminum foil",
+      "g": "o",
+      "e": {
+       "l": "thin-lets-light-through",
+       "t": "thin-lets-light-through"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A mirror",
+      "g": "o",
+      "e": {
+       "t": "shiny-is-see-through"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A thick book",
+      "g": "o"
+     },
+     {
+      "t": "A wooden door",
+      "g": "o"
+     },
+     {
+      "t": "A metal pot",
+      "g": "o"
+     },
+     {
+      "t": "A brick",
+      "g": "o"
+     },
+     {
+      "t": "A thick cardboard box",
+      "g": "o"
+     },
+     {
+      "t": "A flat stone",
+      "g": "o"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "light-at-work",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "light-use",
+    "items": [
+     {
+      "id": "bath",
+      "show": "A bathroom window should let light in, and nobody should see in clearly.",
+      "a": "Translucent",
+      "no": {
+       "Transparent": "some-light-means-transparent",
+       "Opaque": "no-picture-means-opaque"
+      }
+     },
+     {
+      "id": "sleep",
+      "show": "A nurse works at night and sleeps by day. The room should be dark.",
+      "a": "Opaque",
+      "no": {
+       "Translucent": "some-light-means-transparent",
+       "Transparent": "other-guess"
+      }
+     },
+     {
+      "id": "red",
+      "show": "You look through a red plastic sheet. Everything is red, and every edge is sharp.",
+      "a": "Transparent",
+      "no": {
+       "Translucent": "clear-means-colorless",
+       "Opaque": "clear-means-colorless"
+      }
+     },
+     {
+      "id": "tissue",
+      "show": "Light comes through white tissue paper. Ben says: so it is transparent.",
+      "a": "No, as the picture is not clear.",
+      "no": {
+       "Yes, all that lets light in is transparent.": "some-light-means-transparent",
+       "No, it is opaque.": "no-picture-means-opaque"
+      }
+     },
+     {
+      "id": "book",
+      "show": "A lamp shines on a closed book. No light comes out behind it.",
+      "a": "Some bounces off, some is taken in.",
+      "no": {
+       "It goes round the book to the back.": "light-is-gone",
+       "It is simply gone.": "light-is-gone"
+      }
+     },
+     {
+      "id": "stack",
+      "show": "You lay 1, then 5, then 20 sheets of tissue paper over a flashlight.",
+      "a": "Each sheet takes away some light.",
+      "no": {
+       "It stays just as bright.": "other-guess",
+       "The light goes out at the second sheet.": "other-guess"
+      }
+     },
+     {
+      "id": "shade",
+      "show": "A clear window pane, a sheet of wax paper and a book stand in front of a lamp.",
+      "a": "The window pane",
+      "no": {
+       "The wax paper": "some-light-means-transparent",
+       "The book": "other-guess"
+      }
+     },
+     {
+      "id": "blur",
+      "show": "Wax paper lies flat on a newspaper, and you can read through it. You lift it by a hand width, and the print is a blur.",
+      "a": "It scatters the light that comes through.",
+      "no": {
+       "It stops all light when it is lifted.": "no-picture-means-opaque",
+       "The print fades.": "other-guess"
+      }
+     },
+     {
+      "id": "sunglasses",
+      "show": "You wear very dark sunglasses.",
+      "a": "No, never",
+      "no": {
+       "Yes, for a short moment": "dark-glass-is-enough",
+       "Yes": "dark-glass-is-enough"
+      }
+     },
+     {
+      "id": "door",
+      "show": "The front door has a frosted pane. Somebody rings.",
+      "a": "That somebody is there",
+      "no": {
+       "The color of their eyes": "some-light-means-transparent",
+       "Nothing at all": "no-picture-means-opaque"
+      }
+     },
+     {
+      "id": "hand",
+      "show": "In a dark room you hold your fingers over a small flashlight. They glow red.",
+      "a": "A little light gets through your fingers.",
+      "no": {
+       "Your fingers make red light.": "other-guess",
+       "Fingers are transparent.": "some-light-means-transparent"
+      }
+     },
+     {
+      "id": "foil",
+      "show": "Foil is thinner than paper. Paper glows in front of a lamp, and foil stays dark.",
+      "a": "The stuff matters, not only how thin it is.",
+      "no": {
+       "Foil is thicker than it looks.": "thin-lets-light-through",
+       "Dark things are always opaque.": "other-guess"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "how-far-can-you-read",
+   "can": "measure",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sheet": "wax paper or baking paper",
+      "r": "fine when it lies on the print, a blur after a few finger widths: translucent"
+     },
+     {
+      "sheet": "clear plastic wrap, one layer, held tight by you",
+      "r": "clear at every distance: transparent"
+     },
+     {
+      "sheet": "a thin white cloth or napkin",
+      "r": "big letters may show when it lies flat; nothing after a finger width: translucent"
+     },
+     {
+      "sheet": "kitchen foil",
+      "r": "nothing at all: opaque"
+     }
+    ]
+   },
+   "materials": "{sheet} | a page with large print | a ruler | a lamp",
+   "setup": "lay the page flat in good light",
+   "ask": "child lays the sheet on the print and reads | then lifts it slowly toward the eyes | ask before: at what height will the words be gone? | measure it in inches or centimeters, write it down | usual result: {r} | hold the sheet in front of the lamp too: does it glow? | ask: which word fits, transparent, translucent or opaque? what made you decide?",
+   "watch": [
+    {
+     "see": "uses both tests, reading and glowing",
+     "means": "keeps light and picture apart",
+     "next": "ask for a thing at home that lies between two of the words"
+    },
+    {
+     "see": "says: you can see through it, so transparent",
+     "means": "near the print most thin sheets are readable",
+     "next": "lift it higher and read again"
+    },
+    {
+     "see": "says opaque for the cloth",
+     "means": "thinks of seeing, not of light",
+     "next": "hold it in front of the lamp"
+    },
+    {
+     "see": "wants a word in between",
+     "means": "right: there are steps, and no sharp line",
+     "next": "say: put the sheets in a row, from clearest to most closed"
+    }
+   ],
+   "safety": "you hold plastic wrap: never over a face; put it away after | foil edges can cut | no cloth or paper close to a hot lamp; do not look straight into the lamp"
+  },
+  {
+   "id": "count-the-layers",
+   "can": "layers",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sheet": "white tissue paper"
+     },
+     {
+      "sheet": "white printer paper"
+     },
+     {
+      "sheet": "plain paper napkins"
+     }
+    ]
+   },
+   "materials": "a small flashlight | about 20 sheets: {sheet} | paper and pencil",
+   "setup": "dim room | flashlight stands on the table and points at the ceiling; the sheets are laid on top, not held near the face",
+   "ask": "lay on one sheet and look at the glow from the side | ask: how many layers until no glow is left? write the bet | add one at a time and count | ask: was there one sheet that turned it from translucent to opaque? | answer: no, each sheet stops a part; the change is slow | ask: what happens to the light that does not get out at the top?",
+   "watch": [
+    {
+     "see": "says each layer takes a part of what is left",
+     "means": "has seen the pattern",
+     "next": "ask: is the first sheet or the tenth one easier to notice?"
+    },
+    {
+     "see": "wants to name the exact sheet",
+     "means": "likes a clear border",
+     "next": "do it again in a darker room: is it the same number?"
+    },
+    {
+     "see": "runs out of sheets",
+     "means": "bright lamp, thin sheets",
+     "next": "fold each one in half"
+    },
+    {
+     "see": "says the light is used up",
+     "means": "it has gone somewhere",
+     "next": "ask: does the paper get a little brighter all round? it also gets a tiny bit warmer"
+    }
+   ],
+   "safety": "small LED flashlight, never paper on a hot lamp or bulb | no light into eyes | clear the floor in the dim room"
+  },
+  {
+   "id": "hire-a-material",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "a shade for a lamp that is too bright to look at",
+      "good": "translucent: it glows softly and hides the bulb"
+     },
+     {
+      "job": "a jar in which you want to see how many cookies are left",
+      "good": "transparent: you see without opening it"
+     },
+     {
+      "job": "a wrapping for a surprise",
+      "good": "opaque: nothing shows, not even in front of a lamp"
+     },
+     {
+      "job": "a screen for shadow puppets",
+      "good": "translucent: the light and the shadows come through, the hands behind it stay hidden"
+     }
+    ]
+   },
+   "materials": "paper and pencil | a few sheets to try: clear plastic, white paper, cardboard, foil",
+   "setup": "the job: {job}",
+   "ask": "ask: what must the light do in this job, and what must it not do? | child chooses from the sheets, tries it with a flashlight, and says why | ask: which one would be the worst choice? why? | one good answer: {good} | another material with a good reason is just as good",
+   "watch": [
+    {
+     "see": "starts from what the light must do",
+     "means": "thinks from the job to the material",
+     "next": "ask: who would want just the opposite?"
+    },
+    {
+     "see": "chooses by color or beauty",
+     "means": "that counts at home, too",
+     "next": "ask: and will it do the job in front of a lamp?"
+    },
+    {
+     "see": "says one word without a reason",
+     "means": "may be a guess",
+     "next": "ask: what would go wrong with clear plastic?"
+    },
+    {
+     "see": "mixes two materials",
+     "means": "engineers do that",
+     "next": "ask: what does each one do?"
+    }
+   ],
+   "safety": "plastic sheet never over a face | no paper on a real lamp: it can burn; use a small LED flashlight for the trial | no light into eyes"
+  }
+ ],
+ "left_out": {
+  "why the same stuff can be clear or cloudy": "transparency-and-opacity"
+ },
+ "sources": [
+  "https://www.thenational.academy/teachers/lessons/opaque-transparent-and-translucent",
+  "https://explorify.wellcome.ac.uk/blog/light-tackle-the-tricky-bits (summary only)",
+  "https://my.clevelandclinic.org/health/diseases/solar-retinopathy (opened)",
+  "https://www.nei.nih.gov/about/news-and-events/news/how-watch-eclipse-safely"
+ ]
+}

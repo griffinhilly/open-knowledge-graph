@@ -1,0 +1,443 @@
+{
+ "topic": "chapter-books",
+ "understand": {
+  "what": "a chapter book is a longer story in parts; you read it over days and keep it in your head between",
+  "rest": "the end of a chapter is a good place to stop; you may also stop in the middle",
+  "pull": "some chapters end before the answer, so that you want to go on; others end quietly",
+  "back": "coming back, look for: who, where, what they want; looking back is normal",
+  "pictures": "chapter books may have pictures; picture books can be harder to read than some chapter books",
+  "ways": "reading alone, taking turns, being read to and listening to a recording all let you live in a long story",
+  "choice": "a book fits when you want to know what happens and can follow it; short or long says nothing about you"
+ },
+ "can": {
+  "hook": {
+   "claim": "recognize",
+   "does": "finds the open question at the end of a chapter and the use of an earlier one"
+  },
+  "title": {
+   "claim": "recognize",
+   "does": "matches what happens with a chapter title"
+  },
+  "keep": {
+   "claim": "explain",
+   "does": "says where the story stands before going on"
+  },
+  "cut": {
+   "claim": "produce",
+   "does": "cuts a tale into chapters with titles and ends that pull"
+  },
+  "fit": {
+   "claim": "transfer",
+   "does": "tries a book and says why it fits now or not"
+  }
+ },
+ "errors": {
+  "already-answered": {
+   "looks": "picks a question that the chapter has answered",
+   "suggests": "may be asking about the words and not about what is missing",
+   "next": "ask: do we know that already?"
+  },
+  "does-not-matter": {
+   "looks": "picks a question that changes nothing",
+   "suggests": "may take any question for the open one",
+   "next": "ask: would you read on to find that out?"
+  },
+  "must-read-on": {
+   "looks": "thinks one has to go on reading",
+   "suggests": "may feel that stopping is wrong",
+   "next": "say: a book waits for you"
+  },
+  "forgot-the-last-chapter": {
+   "looks": "does not use what was told before",
+   "suggests": "long stories are hard to hold",
+   "next": "read the first line again: what was in there?"
+  },
+  "gives-up": {
+   "looks": "leaves the book or rushes on",
+   "suggests": "may think that forgetting is a failure",
+   "next": "say: everybody forgets; let us look back"
+  },
+  "misses-the-pull": {
+   "looks": "does not see why the author stops there",
+   "suggests": "may be new to such endings",
+   "next": "ask: what do you want to know now?"
+  },
+  "not-in-the-text": {
+   "looks": "picks something the text does not say",
+   "suggests": "may be filling a gap with own ideas",
+   "next": "ask: which words say so?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a close neighbor of the right answer",
+   "suggests": "may be settling on the first one that seems to fit",
+   "next": "read all three, then try each one before choosing"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer the clue does not fit",
+   "suggests": "may be new, or a guess",
+   "next": "read the clue again and say in own words what it tells"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-still-open",
+   "can": "hook",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "hook",
+    "items": [
+     {
+      "id": "step",
+      "show": "Lina blew out the lamp and lay down. Everybody else was out for the night. Then the third step creaked, the one that creaks only under a foot.",
+      "a": "Who is on the stairs?",
+      "no": {
+       "Is the lamp out?": "already-answered",
+       "What color is the lamp?": "does-not-matter"
+      }
+     },
+     {
+      "id": "ship",
+      "show": "The ship had come home at last. The whole town cheered. Only Mrs. Orr counted the sailors again. There had been nine. Ten men walked down the plank.",
+      "a": "Who is the tenth man?",
+      "no": {
+       "Has the ship come home?": "already-answered",
+       "Is the plank new?": "does-not-matter"
+      }
+     },
+     {
+      "id": "box",
+      "show": "Grandpa gave Joe the box. “Open it when the snow melts,” he said. That night Joe heard drops fall from the roof, one after another.",
+      "a": "What is in the box?",
+      "no": {
+       "Who gave Joe the box?": "already-answered",
+       "How high is the roof?": "does-not-matter"
+      }
+     },
+     {
+      "id": "race",
+      "show": "Nour was first at the turn. Behind her she heard a cry. Ella lay on the ground and held her foot. The finish line was twenty steps away.",
+      "a": "Will Nour stop or run on?",
+      "no": {
+       "Who fell down?": "already-answered",
+       "What does Ella’s shirt look like?": "does-not-matter"
+      }
+     },
+     {
+      "id": "sleep",
+      "show": "They shut the gate, counted the sheep and hung up their hats. All forty were in. The dog put his nose on his paws, and the farm slept.",
+      "a": "yes, all is quiet for now",
+      "no": {
+       "no, a sheep is still missing": "not-in-the-text",
+       "no, one must never stop reading there": "must-read-on"
+      }
+     },
+     {
+      "id": "letter",
+      "show": "Sam tore the letter open. He read it once, and then again. He put on his coat. “I have to go,” he said, “before she gets here.”",
+      "a": "Who is coming?",
+      "no": {
+       "Did Sam read the letter?": "already-answered",
+       "Is it cold?": "does-not-matter"
+      }
+     },
+     {
+      "id": "back",
+      "show": "Three days ago you read: Pim hid the ring in the clock. Today’s chapter begins: “The clock is gone!” cried Pim.",
+      "a": "the ring was in it",
+      "no": {
+       "he needs to know the time": "forgot-the-last-chapter",
+       "he hates clocks": "not-in-the-text"
+      }
+     },
+     {
+      "id": "lost",
+      "show": "You open your book after a week. A woman called Dot is angry, and you do not remember who Dot is.",
+      "a": "looking back for her name",
+      "no": {
+       "starting a new book": "gives-up",
+       "reading on much faster than before": "gives-up"
+      }
+     },
+     {
+      "id": "pull",
+      "show": "It is late. The chapter ended with a knock at the door, and now you want to know who it is.",
+      "a": "to make you want to go on",
+      "no": {
+       "because the book was over": "not-in-the-text",
+       "because the author did not know it either": "misses-the-pull"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-chapter",
+   "can": "title",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "title",
+    "pairs": [
+     {
+      "q": "Mina bites into her birthday slice and hits metal.",
+      "a": "The Key in the Cake",
+      "w": "cake"
+     },
+     {
+      "q": "She goes from door to door on her street, and not one opens.",
+      "a": "Forty Locks",
+      "w": "locks"
+     },
+     {
+      "q": "An old man says that the lighthouse has been shut for years.",
+      "a": "Nobody Goes There Now",
+      "w": "nobody"
+     },
+     {
+      "q": "Rain comes in so hard that she must wait under a boat.",
+      "a": "Stuck on the Beach",
+      "w": "beach"
+     },
+     {
+      "q": "She meets a boy who is after the same thing.",
+      "a": "Somebody Else Is Looking",
+      "w": "two"
+     },
+     {
+      "q": "They quarrel, and he runs off with what she found.",
+      "a": "A Friend No More",
+      "w": "friend"
+     },
+     {
+      "q": "She goes up, alone, and counts to two hundred.",
+      "a": "So Many Steps",
+      "w": "steps"
+     },
+     {
+      "q": "At the top the boy is sitting on the floor. He is sorry.",
+      "a": "I Was Wrong",
+      "w": "sorry"
+     },
+     {
+      "q": "They turn a wheel, and light falls over the sea.",
+      "a": "It Still Works",
+      "w": "works"
+     },
+     {
+      "q": "Below, a ship blows its horn three times.",
+      "a": "An Answer from the Water",
+      "w": "answer"
+     },
+     {
+      "q": "The mayor lets them look after the tower.",
+      "a": "The New Keepers",
+      "w": "keepers"
+     },
+     {
+      "q": "Before she was born, her grandmother wrote down every ship.",
+      "a": "The Old Notebook",
+      "w": "notebook"
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-evenings",
+   "can": "keep",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "A tailor found a button of gold in an old coat. A name was cut into it, so small that he needed his strongest glasses. When he read it, he went pale. It was his own.",
+      "two": "He asked in the market who had sold the coat. “A woman with a gray cat,” they said. He walked to the last house on the hill. The cat was there. The door stood open, and a table was set for two.",
+      "three": "“You are late,” said the woman, “by fifty years.” She was his sister. They had been parted when they were small. Their mother had sewn a gold button into each of their coats. She showed him hers. Then they ate."
+     },
+     {
+      "one": "Every night somebody ate the moon cakes in the palace kitchen. The cook put flour on the floor to catch the thief. In the morning there were footprints. They came out of the wall.",
+      "two": "The cook knocked on the wall. It sounded hollow. Behind a loose board was a stair, going down. A small voice down there was singing the cook’s own song.",
+      "three": "It was the old king’s youngest son. He was tired of eating alone at a table with forty chairs. From then on the kitchen table had one more chair, and the board stayed open."
+     },
+     {
+      "one": "Juno’s kite pulled so hard that she had to run. It pulled her over the field, to a well with a lid. There it stopped in the air, as if it were pointing.",
+      "two": "Juno ran for her uncle. He lifted the lid and shone a light down. No water was in it. At the bottom sat a dog, and the dog looked up.",
+      "three": "Her uncle called the fire service, and they brought the dog up. On his collar was a number. An old woman answered the phone and could not speak at first. The kite came down by itself."
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "no book needed: you tell one part each evening, or at three meals | part 1: {one} | part 2: {two} | part 3: {three} | with a book: the same, one chapter at a time, read by child, by you, or by turns",
+   "ask": "before part 2 and part 3 ask: where were we? who is in it, what do they want, what was open? | child tells it in two or three sentences | then: what do you think comes now? | then go on",
+   "watch": [
+    {
+     "see": "tells who, what they want and what was open",
+     "means": "may be able to carry a story from day to day",
+     "next": "try four days between two parts"
+    },
+    {
+     "see": "tells every little thing",
+     "means": "remembers well",
+     "next": "ask: what do we need for tonight?"
+    },
+    {
+     "see": "does not remember",
+     "means": "that happens to everybody",
+     "next": "say the last sentence of the part before, and wait"
+    },
+    {
+     "see": "wants the next part now",
+     "means": "the pull works",
+     "next": "your choice; if you wait, let child guess what comes"
+    }
+   ],
+   "safety": "wells, holes and lids: in real life no child goes near or climbs in: get a grown-up"
+  },
+  {
+   "id": "make-the-chapters",
+   "can": "cut",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "from": [
+      "an old tale you both know well",
+      "a film you both know",
+      "a trip or a day that you had together",
+      "a story that you make up now"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "choose {from}",
+   "ask": "child cuts it into four chapters and gives each a title that makes one curious and does not tell too much | then child decides where each chapter stops: after the answer, or just before it | read out the titles; you guess what happens | ask: which end would keep you awake?",
+   "watch": [
+    {
+     "see": "stops one chapter just before an answer",
+     "means": "may see how writers pull you on",
+     "next": "child writes the last line of that chapter"
+    },
+    {
+     "see": "the title tells the whole chapter",
+     "means": "has the main thing",
+     "next": "ask: how could you say it so that I still wonder?"
+    },
+    {
+     "see": "cuts it into equal lengths",
+     "means": "a start; chapters go by what happens",
+     "next": "ask: where does something new begin?"
+    },
+    {
+     "see": "finds it too long to write",
+     "means": "telling is enough",
+     "next": "child tells, you write the titles"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "does-it-fit-me",
+   "can": "fit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "what": [
+      "three long stories of different kinds",
+      "a chapter book, a comic and a picture book",
+      "one book of facts and two stories",
+      "two first parts of a series"
+     ]
+    }
+   },
+   "materials": "books from a shelf or a library, a comic, a recording or an online book; if there are none, three stories that you start to tell",
+   "setup": "put out {what} | nobody says which one is for which age",
+   "ask": "child tries the first pages, or the first minutes, of each | after each ask: do you want to know what happens? can you follow it? | then child chooses a way: alone, by turns, you read, or a recording with the book in hand | say: you can change your mind after a few chapters | you do not count pages and do not compare with brothers, sisters or friends",
+   "watch": [
+    {
+     "see": "chooses and gives a reason",
+     "means": "may be learning what suits them",
+     "next": "write the reason down; it helps to find the next one"
+    },
+    {
+     "see": "chooses one with many hard words, and loves it",
+     "means": "wanting to know is strong",
+     "next": "share it: you read a page, child reads a line or a page"
+    },
+    {
+     "see": "chooses a short one with pictures",
+     "means": "a good choice",
+     "next": "say: enjoy it; no word about age"
+    },
+    {
+     "see": "says that all books are boring",
+     "means": "may not have met the right one, or reading may be hard work",
+     "next": "try facts, comics, jokes or a recording; if print stays hard, ask the teacher what help there is"
+    }
+   ],
+   "safety": "online: you find the recording or the book"
+  }
+ ],
+ "left_out": {
+  "how many pages by what age": "no norms",
+  "finding a book that is just right by counting hard words": "a rough rule at best; it can shame a slow reader",
+  "what stays the same in a series": "series-books-and-recurring-characters covers it"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Chapter_book",
+  "https://www.readingrockets.org/topics/childrens-books/articles/hooking-struggling-readers-using-books-they-can-and-want-read",
+  "https://irrc.education.uiowa.edu/node/936"
+ ],
+ "lines": {
+  "title": "this happens in one chapter of a book. which chapter title fits?",
+  "hook.step": "the chapter ends here. which question does it leave open?",
+  "hook.step.why": "a foot is on the step, and all the others are out; that is what we want to know now",
+  "hook.ship": "the chapter ends here. which question does it leave open?",
+  "hook.ship.why": "nine left and ten came back; the number does not fit",
+  "hook.box": "the chapter ends here. which question does it leave open?",
+  "hook.box.why": "nobody has told us what is in the box, and the snow is melting, so the time to open it has come",
+  "hook.race": "the chapter ends here. which question does it leave open?",
+  "hook.race.why": "she could win or help; she has to choose, and the chapter stops before she does",
+  "hook.sleep": "is this a good place to stop for the night?",
+  "hook.sleep.why": "all forty are in; not every chapter ends with a pull, and you may stop wherever you like",
+  "hook.letter": "the chapter ends here. which question does it leave open?",
+  "hook.letter.why": "he says before she gets here, and does not say who she is",
+  "hook.back": "why does Pim cry out?",
+  "hook.back.why": "you need the earlier chapter for this; looking back is a good idea when you have forgotten",
+  "hook.lost": "what helps you most now?",
+  "hook.lost.why": "find the place where Dot comes in, or read the end of the last chapter again; everybody forgets things in a long book",
+  "hook.pull": "why did the author stop just there?",
+  "hook.pull.why": "stopping before the answer pulls you into the next chapter; this is called a cliffhanger",
+  "title.why": "a title often names the heart of the chapter, without telling it all",
+  "title.cake": "the metal thing in her slice is a key",
+  "title.locks": "one lock after another, and not one opens: that is how there come to be forty",
+  "title.nobody": "shut for years: nobody goes there",
+  "title.beach": "she has to wait out the rain and cannot get away",
+  "title.two": "now there are two who look for it",
+  "title.friend": "he was becoming a friend, and now he is gone with it",
+  "title.steps": "she climbs and counts to two hundred",
+  "title.sorry": "he is sorry for what he did",
+  "title.works": "nobody had used it for years, and now it shines",
+  "title.answer": "the horn comes from a ship, as if it answered the light",
+  "title.keepers": "they are the ones who look after it from now on",
+  "title.notebook": "the ships were written down long ago"
+ }
+}

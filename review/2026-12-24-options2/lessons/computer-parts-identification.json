@@ -1,0 +1,11 @@
+{
+ "id": "computer-parts-identification",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"The text was only in memory (RAM), which empties without power; the programs are on the drive\"",
+   "new": "    - \"The text was only in memory (RAM); the programs are on the drive\"",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

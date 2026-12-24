@@ -1,0 +1,11 @@
+{
+ "id": "plants-are-alive-too",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Because they are green\", \"Because they grow, need water, and can make new plants\", \"Because they are found outside\", \"Because people plant them\"]",
+   "new": "  options: [\"Because they are green\", \"Because they grow, need water, and can make new plants\", \"Because they are found outside in the sun and rain\", \"Because people plant them\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

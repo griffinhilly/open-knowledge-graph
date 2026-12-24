@@ -1,0 +1,11 @@
+{
+ "id": "instrument-exploration-by-family",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Because it is very loud\", \"Because you blow into it\", \"Because hammers inside it strike the strings\", \"Because it is made of wood\"]",
+   "new": "  options: [\"Because it is very loud\", \"Because you blow into it\", \"Because hammers hit strings\", \"Because it is made of wood\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

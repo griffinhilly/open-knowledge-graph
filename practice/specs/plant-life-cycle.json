@@ -1,0 +1,548 @@
+{
+ "topic": "plant-life-cycle",
+ "understand": {
+  "steps": "flowering plants: seed, sprout, young plant, flower, pollination, fruit with seeds, seeds travel",
+  "circle": "the circle belongs to the kind; each plant has a start and an end",
+  "time": "annuals go from seed to seed in one season and die; biennials need parts of two years; perennials bloom for years",
+  "other": "ferns and mosses use spores; potatoes and strawberries also make new plants from pieces or runners",
+  "seed": "a dry seed is alive and waits",
+  "many": "most seeds never grow up; one for each old plant keeps the number up"
+ },
+ "can": {
+  "order": {
+   "claim": "produce",
+   "does": "puts whole lives in order"
+  },
+  "long": {
+   "claim": "recognize",
+   "does": "tells who dies after seeding and who goes on"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "reasons about breaks in the circle"
+  },
+  "math": {
+   "claim": "explain",
+   "does": "works out why plants make many seeds"
+  },
+  "find": {
+   "claim": "transfer",
+   "does": "finds real examples for each stage"
+  }
+ },
+ "errors": {
+  "does-not-know-the-steps": {
+   "looks": "mixes up steps or what they need",
+   "suggests": "may not have the whole story yet",
+   "next": "tell it once together with a real plant or drawings"
+  },
+  "forgets-pollination": {
+   "looks": "leaves out pollen",
+   "suggests": "bees are often not in the picture",
+   "next": "ask: what does a bee bring?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the question the other way round, or started from the end",
+   "next": "ask: which one is at the very start?"
+  },
+  "swaps-two-steps": {
+   "looks": "has one or two steps out of place",
+   "suggests": "may know the start and the end but not the middle",
+   "next": "ask: could this step happen if that one had not happened yet?"
+  },
+  "thinks-all-plants-die-each-year": {
+   "looks": "thinks trees and bushes die after seeding",
+   "suggests": "may think of the garden bed",
+   "next": "ask: how old is the biggest tree you know?"
+  },
+  "thinks-all-plants-start-as-seeds": {
+   "looks": "looks for a seed everywhere",
+   "suggests": "the usual school example has one",
+   "next": "say: a potato piece with a bud is enough; a fern uses spores"
+  },
+  "thinks-it-is-a-line": {
+   "looks": "sees only the end",
+   "suggests": "true for one plant",
+   "next": "ask: what do its seeds do next year?"
+  },
+  "thinks-one-plant-starts-again": {
+   "looks": "thinks the same plant turns into a seed again",
+   "suggests": "the drawn circle can suggest it",
+   "next": "ask: which seed did it come from? which seeds does it leave?"
+  },
+  "thinks-plants-live-forever": {
+   "looks": "thinks a bean plant blooms year after year",
+   "suggests": "may think of trees",
+   "next": "ask: what does a cornfield look like in winter?"
+  },
+  "thinks-seeds-are-dead": {
+   "looks": "says a dry seed is dead",
+   "suggests": "it does not move or grow",
+   "next": "ask: what would a pebble do in wet soil?"
+  }
+ },
+ "lines": {
+  "how-long": "what does this plant do after it has bloomed and made seeds?",
+  "how-long.once": "it is an annual: from seed to seed in one season, and then the plant dies; its seeds go on",
+  "how-long.again": "it is a perennial: it lives for years and can bloom again and again",
+  "bean-year": "the life of a bean plant. start with the seed",
+  "bean-year.why": "root before shoot, leaves before flowers, flowers before pods",
+  "apple-years": "the life of an apple tree. start with the seed",
+  "apple-years.why": "a tree needs years before it blooms; it can then bloom for many more",
+  "carrot-years": "the life of a carrot plant that nobody pulls up. start with the seed",
+  "carrot-years.why": "a carrot needs parts of two years: it stores food first and blooms later",
+  "dandelion-weeks": "from a dandelion flower to a new flower. start with the yellow flower",
+  "dandelion-weeks.why": "the flower makes the seeds, the wind spreads them, and each can begin again",
+  "plant-cycle.who-goes-round": "who goes round in the circle?",
+  "plant-cycle.who-goes-round.why": "each plant has a start and an end; through its seeds the kind goes on",
+  "plant-cycle.no-visitor": "where does the circle break?",
+  "plant-cycle.no-visitor.why": "without pollen from another apple tree hardly any apple forms",
+  "plant-cycle.potato": "did they grow from seeds?",
+  "plant-cycle.potato.why": "a potato is a swollen stem with buds; the new plants are copies of the old one",
+  "plant-cycle.fern": "how do new ferns begin?",
+  "plant-cycle.fern.why": "ferns and mosses have a circle of their own, with spores",
+  "plant-cycle.waiting-seed": "what was it in the jar?",
+  "plant-cycle.waiting-seed.why": "seeds use hardly any energy while they wait; many die after some years",
+  "plant-cycle.mown": "what is missing in the lawn next year?",
+  "plant-cycle.mown.why": "no ripe seeds, so no new ones from here; the old plants live on from their roots, and wind may bring seeds",
+  "plant-cycle.old-oak": "is its life over after the first acorns?",
+  "plant-cycle.old-oak.why": "annual plants die after seeding; trees and many others go on",
+  "plant-cycle.fruit-first": "what is wrong?",
+  "plant-cycle.fruit-first.why": "the fruit grows out of the flower",
+  "plant-cycle.sun-seed": "how can that be without light?",
+  "plant-cycle.sun-seed.why": "the store in the seed is enough for the start; the green plant needs light later"
+ },
+ "tasks": [
+  {
+   "id": "plant-story",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "bean-year",
+      "steps": [
+       "A dry bean swells in damp soil.",
+       "A root pushes down.",
+       "A shoot breaks through the soil.",
+       "Many leaves open.",
+       "White flowers bloom.",
+       "Pods hang from the stem.",
+       "Dry pods drop new beans."
+      ]
+     },
+     {
+      "id": "apple-years",
+      "steps": [
+       "A seed rests in cold soil all winter.",
+       "A tiny shoot comes up in spring.",
+       "For years only wood and leaves grow.",
+       "The first blossoms open.",
+       "Bees bring pollen.",
+       "Apples ripen with seeds inside."
+      ]
+     },
+     {
+      "id": "carrot-years",
+      "steps": [
+       "A tiny seed sprouts.",
+       "Feathery leaves make sugar all summer.",
+       "A thick orange root fills up.",
+       "The plant rests through the winter.",
+       "A tall stalk with white flowers shoots up.",
+       "New seeds ripen, and the plant dies."
+      ]
+     },
+     {
+      "id": "dandelion-weeks",
+      "steps": [
+       "The yellow flower is open.",
+       "It closes, and seeds ripen inside.",
+       "A white ball of parachutes opens.",
+       "The wind carries a seed off.",
+       "The seed sprouts in a crack.",
+       "A new flower opens there."
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "once-or-again",
+   "can": "long",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "how-long",
+    "groups": {
+     "once": "dies after its seeds",
+     "again": "blooms again other years"
+    },
+    "items": [
+     {
+      "t": "a bean plant",
+      "g": "once",
+      "e": {
+       "again": "thinks-plants-live-forever"
+      }
+     },
+     {
+      "t": "a corn plant",
+      "g": "once",
+      "e": {
+       "again": "thinks-plants-live-forever"
+      }
+     },
+     {
+      "t": "a pumpkin plant",
+      "g": "once",
+      "e": {
+       "again": "thinks-plants-live-forever"
+      }
+     },
+     {
+      "t": "wheat",
+      "g": "once",
+      "e": {
+       "again": "thinks-plants-live-forever"
+      }
+     },
+     {
+      "t": "a pea plant",
+      "g": "once",
+      "e": {
+       "again": "thinks-plants-live-forever"
+      }
+     },
+     {
+      "t": "a zinnia",
+      "g": "once",
+      "e": {
+       "again": "thinks-plants-live-forever"
+      }
+     },
+     {
+      "t": "a radish that was left to bloom",
+      "g": "once",
+      "e": {
+       "again": "thinks-plants-live-forever"
+      }
+     },
+     {
+      "t": "a watermelon plant",
+      "g": "once",
+      "e": {
+       "again": "thinks-plants-live-forever"
+      }
+     },
+     {
+      "t": "a cucumber plant",
+      "g": "once",
+      "e": {
+       "again": "thinks-plants-live-forever"
+      }
+     },
+     {
+      "t": "a marigold in a garden bed",
+      "g": "once",
+      "e": {
+       "again": "thinks-plants-live-forever"
+      }
+     },
+     {
+      "t": "an apple tree",
+      "g": "again",
+      "e": {
+       "once": "thinks-all-plants-die-each-year"
+      }
+     },
+     {
+      "t": "an oak",
+      "g": "again",
+      "e": {
+       "once": "thinks-all-plants-die-each-year"
+      }
+     },
+     {
+      "t": "a rose bush",
+      "g": "again",
+      "e": {
+       "once": "thinks-all-plants-die-each-year"
+      }
+     },
+     {
+      "t": "a blueberry bush",
+      "g": "again",
+      "e": {
+       "once": "thinks-all-plants-die-each-year"
+      }
+     },
+     {
+      "t": "a strawberry plant",
+      "g": "again",
+      "e": {
+       "once": "thinks-all-plants-die-each-year"
+      }
+     },
+     {
+      "t": "a dandelion in a lawn",
+      "g": "again",
+      "e": {
+       "once": "thinks-all-plants-die-each-year"
+      }
+     },
+     {
+      "t": "a peony plant",
+      "g": "again",
+      "e": {
+       "once": "thinks-all-plants-die-each-year"
+      }
+     },
+     {
+      "t": "a daffodil",
+      "g": "again",
+      "e": {
+       "once": "thinks-all-plants-die-each-year"
+      }
+     },
+     {
+      "t": "an asparagus plant",
+      "g": "again",
+      "e": {
+       "once": "thinks-all-plants-die-each-year"
+      }
+     },
+     {
+      "t": "a rhubarb plant",
+      "g": "again",
+      "e": {
+       "once": "thinks-all-plants-die-each-year"
+      }
+     }
+    ]
+   },
+   "items": 12
+  },
+  {
+   "id": "round-the-circle",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "plant-cycle",
+    "items": [
+     {
+      "id": "who-goes-round",
+      "a": "The kind of plant",
+      "no": {
+       "That one plant, which comes back": "thinks-one-plant-starts-again",
+       "Nobody at all": "thinks-it-is-a-line"
+      },
+      "show": "A bean plant dies in the fall. Its beans sprout in spring."
+     },
+     {
+      "id": "no-visitor",
+      "a": "Between flower and fruit",
+      "no": {
+       "Between seed and shoot": "does-not-know-the-steps",
+       "Nowhere, apples come by themselves": "forgets-pollination"
+      },
+      "show": "Apple blossoms open in a week of cold rain. No bee flies."
+     },
+     {
+      "id": "potato",
+      "a": "No, from pieces of a plant",
+      "no": {
+       "Yes, a potato is a big seed.": "thinks-all-plants-start-as-seeds",
+       "Yes, there are seeds in the eyes.": "thinks-all-plants-start-as-seeds"
+      },
+      "show": "A farmer puts pieces of potato in the soil. New potato plants grow."
+     },
+     {
+      "id": "fern",
+      "a": "From spores",
+      "no": {
+       "From tiny seeds that nobody sees": "thinks-all-plants-start-as-seeds",
+       "From leaves": "thinks-all-plants-start-as-seeds"
+      },
+      "show": "A fern has never had a flower or a seed."
+     },
+     {
+      "id": "waiting-seed",
+      "a": "Alive, and waiting",
+      "no": {
+       "Dead, and then it woke up": "thinks-seeds-are-dead",
+       "Not yet a real seed": "thinks-seeds-are-dead"
+      },
+      "show": "A seed lies in a dry jar for three years. Then it is sown and sprouts."
+     },
+     {
+      "id": "mown",
+      "a": "Their seedlings",
+      "no": {
+       "All dandelions, old and new": "thinks-all-plants-die-each-year",
+       "Nothing is missing": "does-not-know-the-steps"
+      },
+      "show": "Dandelions are mown each time the yellow flowers show."
+     },
+     {
+      "id": "old-oak",
+      "a": "No, trees bloom many times.",
+      "no": {
+       "Yes, plants die after their seeds.": "thinks-all-plants-die-each-year",
+       "Yes, and it starts again as an acorn.": "thinks-one-plant-starts-again"
+      },
+      "show": "An oak drops acorns every year. It is two hundred years old."
+     },
+     {
+      "id": "fruit-first",
+      "a": "The flower comes before the fruit.",
+      "no": {
+       "The sprout must come before the seed.": "does-not-know-the-steps",
+       "Nothing at all": "does-not-know-the-steps"
+      },
+      "show": "A child draws: seed, sprout, fruit, flower."
+     },
+     {
+      "id": "sun-seed",
+      "a": "The seed has food inside.",
+      "no": {
+       "They found some light after all.": "does-not-know-the-steps",
+       "Beans never need light.": "does-not-know-the-steps"
+      },
+      "show": "Beans lie in a dark cupboard on wet paper. They sprout."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "why-is-the-world-not-full",
+   "can": "math",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a sunflower with 1,000 seeds",
+      "two": "1,000 plants next year, then 1,000 times 1,000 = 1,000,000 seeds"
+     },
+     {
+      "who": "a bean plant with 40 beans",
+      "two": "40 plants next year, then 40 times 40 = 1,600 beans"
+     },
+     {
+      "who": "a dandelion with 150 seeds on one head",
+      "two": "150 plants, then 150 times 150 = 22,500 seeds"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a calculator",
+   "setup": "the number stands for one good plant; real plants differ a lot | {who}",
+   "ask": "ask: if every single seed grew up and did the same, how many would there be after two rounds? guess first | work it out: {two} | ask: why is the world not covered with them? find at least four reasons | possible: eaten; fell on stone or in the shade; too dry; mown; froze; too old | then ask: how many of its seeds must grow up, so that there are as many of these plants as before? | answer: one for each plant that dies | ask: so why make so many?",
+   "watch": [
+    {
+     "see": "says that most are lost, and one is enough",
+     "means": "may see how the circle keeps going",
+     "next": "ask: what if two of them grew up each time?"
+    },
+    {
+     "see": "says the plant makes many to be safe",
+     "means": "as if it planned",
+     "next": "say: those that made very few left fewer young"
+    },
+    {
+     "see": "gets lost in the zeros",
+     "means": "big numbers",
+     "next": "use a calculator; the point is: it gets huge"
+    },
+    {
+     "see": "thinks lost seeds are a waste",
+     "means": "a fair feeling",
+     "next": "ask: who lives on them?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "find-all-the-stages",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "where": "in the kitchen",
+      "like": "dry beans or lentils: seed; bean sprouts: sprout; potted basil or lettuce: young plant; broccoli or cauliflower: flower buds; tomato or pea pod: fruit with seeds"
+     },
+     {
+      "where": "on a lawn or along a path",
+      "like": "dandelions: flat leaves; bud; yellow flower; closed flower; white ball; a tiny new plant in a crack"
+     },
+     {
+      "where": "under and around one tree that you know",
+      "like": "buds, or scars of old leaves; flowers or tassels in spring; nuts, cones or winged seeds; a seedling with two or three leaves; a rotting trunk"
+     }
+    ]
+   },
+   "materials": "paper and pencil | a phone for photos, if you like",
+   "setup": "draw a circle with these places: seed, sprout, young plant, flower, fruit with seeds",
+   "ask": "look {where} for one example for each place in the circle | likely: {like} | ask: which stage could we not find? why not: wrong season, too small, eaten? | when should we look again? | then ask: which arrow in the circle needs help from an animal or the wind? | from flower to fruit, and from fruit to a new place",
+   "watch": [
+    {
+     "see": "fills the circle and names what each arrow needs",
+     "means": "may know the whole cycle",
+     "next": "ask: how would the circle look for a potato? | it can go round without seeds"
+    },
+    {
+     "see": "puts the flower after the fruit",
+     "means": "common, as we see fruits in the store without flowers",
+     "next": "look for the dry flower rest on an apple, opposite the stalk"
+    },
+    {
+     "see": "finds only one stage",
+     "means": "the season decides",
+     "next": "draw the others from memory and check them in spring or summer"
+    },
+    {
+     "see": "asks what happens to old plants",
+     "means": "a good question",
+     "next": "say: fungi and bacteria break them down, and the soil gets minerals back"
+    }
+   ],
+   "safety": "only plants you know are safe; no climbing plants on trunks (poison ivy, bare ones too); no berries, no mushrooms, nothing in the mouth | not beside busy roads | raw beans and raw bean sprouts are not for eating | small seeds: choking risk for a child under 3 or one who mouths things | wash hands after"
+  }
+ ],
+ "left_out": {
+  "from flower to fruit in detail": "covered by flowers-and-pollination",
+  "how seeds travel": "covered by fruits-and-seed-dispersal",
+  "tests of what a seed needs": "covered by seeds-and-germination"
+ },
+ "sources": [
+  "https://extension.oregonstate.edu/gardening/techniques/know-life-cycles-plants-annuals-biennials-perennials",
+  "https://beyondpenguins.ehe.osu.edu/?p=2290",
+  "https://extension.missouri.edu/publications/mg5",
+  "https://www.umass.edu/agriculture-food-environment/home-lawn-garden/fact-sheets/annuals-for-sun",
+  "https://extension.unh.edu/blog/are-there-any-vegetable-plants-come-back-year-after-year"
+ ]
+}

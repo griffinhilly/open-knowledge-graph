@@ -1,0 +1,17 @@
+{
+ "id": "finding-a-safe-space",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"A place where you are punished\", \"A place where you can go to calm down and feel peaceful\", \"A place you are not allowed to go\", \"A place that is dangerous\"]",
+   "new": "  options: [\"A place where you are punished\", \"A place to go to calm down\", \"A place you are not allowed to go\", \"A place that is dangerous\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"Only when you are very upset\", \"Anytime you want to feel calm or peaceful\", \"Only when a grown-up tells you to\", \"You cannot really use it\"]",
+   "new": "  options: [\"Only when you are very upset\", \"Anytime you want to feel calm or peaceful\", \"Only when a grown-up tells you that you may\", \"You cannot really use it\"]",
+   "why": "Question 3: the right option was clearly the longest."
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "title": "Repeating patterns of two and three",
+ "intro": "Your child is learning that some patterns repeat two things and some repeat three. Rows made of different things can go the same way, and a long row can be told in a few words.",
+ "errors": {},
+ "tasks": {
+  "before-it-starts-again": {
+   "title": "Before it starts again",
+   "materials": "Nothing but the two of you.",
+   "setup": "Sit facing each other. Do not stop between rounds.",
+   "say": "Do this evenly: {row}. Then ask, \"How many different things do I do before it starts again? Show me with fingers, or do them once.\" The answer is {n}: {unit}.",
+   "watch": [
+    {
+     "see": "Shows {n}, or does the part once.",
+     "means": "Your child may hear the part that repeats.",
+     "next": "Let your child make one up with two or three things."
+    },
+    {
+     "see": "Says {all}, or counts every one.",
+     "means": "It is a true count of all of them, which answers another question.",
+     "next": "Do one round only and stop. Say, \"That is one time.\" Then, \"Now listen to it go around.\""
+    },
+    {
+     "see": "Says two each time, or three each time.",
+     "means": "This may be a guess, since it is always one or the other.",
+     "next": "Do a row of the other kind straight after and ask which one was longer before it began again."
+    },
+    {
+     "see": "Joins in and keeps it going.",
+     "means": "Your child has the beat.",
+     "next": "Stop together and ask what comes around each time."
+    }
+   ],
+   "safety": "Sit or stand on a floor that does not slip, and stamp softly."
+  },
+  "two-of-a-kind-rows": {
+   "title": "Which rows match",
+   "materials": "{need}.",
+   "setup": "Sit side by side. Build three rows, one under the other, left to right. Top: {r1}. Middle: {r2}. Bottom: {r3}.",
+   "say": "Read each row aloud together. \"Two of these rows go the same way. Which two?\" Then, \"How are they the same?\" The answer is {ans}, because in both {why}.",
+   "watch": [
+    {
+     "see": "Picks {ans}, and tells how they go.",
+     "means": "Your child may see the pattern apart from the things.",
+     "next": "Let your child make one more row of that kind from other things."
+    },
+    {
+     "see": "Picks {lure}.",
+     "means": "Those rows share some of the same things. It is sensible, another kind of same.",
+     "next": "Act out each row: clap for its first thing, stamp for its second, and pat your knees for a third if it has one. Ask which two go alike."
+    },
+    {
+     "see": "Picks right and cannot say why.",
+     "means": "With three rows this may be a guess, or seeing before telling.",
+     "next": "Push each row into its groups and ask how many are in a group."
+    },
+    {
+     "see": "Says none are the same.",
+     "means": "It is true that the things are different.",
+     "next": "Say, \"Do not look at what they are made of. Look at how they go.\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use big blocks, socks or spoons. Wash hands after using things from outdoors."
+  },
+  "tell-it-short": {
+   "title": "Tell it short",
+   "materials": "{need}.",
+   "setup": "Sit back to back. In front of your child is a finished row: {row}. In front of you are the same things in a pile.",
+   "say": "\"Tell me your row, so that I can make the same one. Use as few words as you can.\" Build just what is said, no more. Then turn around and compare the two rows. One short way: {short}.",
+   "watch": [
+    {
+     "see": "Says the part that repeats and how many times.",
+     "means": "Your child may see the row as one part, made again and again.",
+     "next": "Swap, so your child builds from what you say."
+    },
+    {
+     "see": "Says the part and not how many times.",
+     "means": "Your child has the part that repeats.",
+     "next": "Ask, \"When do I stop?\""
+    },
+    {
+     "see": "Names every thing, one by one.",
+     "means": "It works. It is the long way.",
+     "next": "Say, \"That is right. Is there a part you said again and again?\""
+    },
+    {
+     "see": "Names only the kinds, such as spoons and cups.",
+     "means": "Your child may take the order for granted.",
+     "next": "Put all of one kind first, compare, and ask, \"What did I need to know?\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use big blocks, socks or spoons."
+  }
+ }
+}

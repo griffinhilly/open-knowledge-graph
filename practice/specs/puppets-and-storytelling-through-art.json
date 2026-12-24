@@ -1,0 +1,293 @@
+{
+ "topic": "puppets-and-storytelling-through-art",
+ "understand": {
+  "any": "nearly anything can be a puppet once it moves and has something to say",
+  "who": "a puppet has a wish and a voice of its own",
+  "show": "the puppet that moves is the one that seems to speak",
+  "light": "a shadow is a puppet too; it grows when the hand comes nearer to the lamp"
+ },
+ "can": {
+  "voice": {
+   "claim": "produce",
+   "does": "gives a puppet a voice and something to say"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes a puppet from simple stuff and says who it is"
+  },
+  "speaker": {
+   "claim": "produce",
+   "does": "shows with movement which puppet is speaking"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "puts right a story that a puppet gets wrong"
+  },
+  "shadow": {
+   "claim": "explain",
+   "does": "finds out how to make a shadow puppet bigger or smaller"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "it-woke-up",
+   "can": "voice",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "puppet": [
+      "a clean sock over your hand",
+      "a wooden spoon",
+      "your bare hand, with the thumb as the lower jaw"
+     ],
+     "habit": [
+      "only whispers",
+      "is surprised by everything",
+      "talks very, very slowly"
+     ]
+    }
+   },
+   "materials": "{puppet}",
+   "setup": "keep it asleep in your lap at first | sit low, side by side",
+   "ask": "make it wake up and look around | it {habit} | it asks child: who are you? | wait | then hold it out: do you want to be it now? | you talk to the puppet, not to child",
+   "watch": [
+    {
+     "see": "takes it and makes it talk",
+     "means": "has given it a voice",
+     "next": "ask the puppet: what do you want to do today?"
+    },
+    {
+     "see": "talks to the puppet but will not hold it",
+     "means": "being the other one in the talk is joining in",
+     "next": "keep it going; let the puppet ask for help"
+    },
+    {
+     "see": "moves it without a sound",
+     "means": "a puppet can act without words",
+     "next": "answer what it does: oh, you are hiding"
+    },
+    {
+     "see": "says it is only a sock, a spoon or a hand",
+     "means": "true",
+     "next": "say: yes; and this one is hungry; then wait"
+    },
+    {
+     "see": "makes it bite or hit",
+     "means": "trying out being fierce",
+     "next": "let your puppet say: ouch, stop; what else can you do?"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "puppet: no loose eyes, buttons or beads, choking risk under 3 or if child mouths things | spoon: not near eyes, no running with it | stop if child is scared"
+  },
+  {
+   "id": "who-could-this-be",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "stuff": [
+      "a paper bag that fits over a hand",
+      "a piece of cardboard taped to a wooden spoon",
+      "an old, clean sock",
+      "a strip of paper taped into a ring that slips easily on and off a finger"
+     ],
+     "question": [
+      "what do you like to eat?",
+      "what are you looking for?",
+      "what are you good at?"
+     ]
+    }
+   },
+   "materials": "{stuff} | crayons or washable markers | scraps of paper and washable glue",
+   "setup": "lay it out with nothing begun",
+   "ask": "say: someone is in here. who could it be? | child draws or adds whatever they like | then ask the puppet, not child: what is your name? {question}",
+   "watch": [
+    {
+     "see": "tells who it is, then makes it",
+     "means": "the idea came first",
+     "next": "ask the puppet what it needs for that"
+    },
+    {
+     "see": "makes it, then finds out who it is",
+     "means": "the making gave the idea",
+     "next": "ask: what does it sound like?"
+    },
+    {
+     "see": "keeps adding and never plays with it",
+     "means": "the making is the play",
+     "next": "leave it out for another day"
+    },
+    {
+     "see": "asks you to draw the face",
+     "means": "may be unsure how to begin",
+     "next": "say: it does not need a face yet; what does it have?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | small pieces: choking risk under 3 or if child mouths things | paper bag: on a hand, never over a head; no plastic bags | stick: blunt, not near eyes, no running with it | you do any cutting with sharp scissors | glue: washable, child-safe, not for eating"
+  },
+  {
+   "id": "who-is-talking",
+   "can": "speaker",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "topic": [
+      "who ate the last cookie",
+      "a strange noise under the bed",
+      "what to put in a soup",
+      "where to go today"
+     ]
+    }
+   },
+   "materials": "2 simple puppets: socks, spoons or your two hands",
+   "setup": "hold up both, facing child | hide your mouth behind something, or turn your head away",
+   "ask": "let them talk to each other about {topic}, both in your own usual voice | move only the one that speaks | stop, and ask: who said that? how do you know? | answer: the one that moved | then child holds both and makes them talk",
+   "watch": [
+    {
+     "see": "says the one that moved, or moves only the speaker",
+     "means": "may have found out how a puppet seems to talk",
+     "next": "try with both moving: now who is talking?"
+    },
+    {
+     "see": "points to you",
+     "means": "true",
+     "next": "ask: and in the story, which of these two?"
+    },
+    {
+     "see": "shakes both puppets all the time",
+     "means": "holding one still is hard",
+     "next": "let child work one and you the other"
+    },
+    {
+     "see": "makes them bump and fight",
+     "means": "it is easier than talking",
+     "next": "give them a job to do together"
+    }
+   ],
+   "safety": "spoons: not near eyes | small pieces: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "puppet-gets-it-wrong",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "slip": [
+      "leaves out the most important person",
+      "tells the end before the middle",
+      "puts in something silly that never happened"
+     ]
+    }
+   },
+   "materials": "any puppet, or a sock on your hand",
+   "setup": "choose a story child knows very well, or something you did together today",
+   "ask": "the puppet says: I know that story, I will tell it | it tells it in short steps and {slip} | go on as if nothing happened, then stop and wait | if child says nothing, the puppet asks: was that right? | the puppet thanks child and tells that part again the way child says",
+   "watch": [
+    {
+     "see": "stops the puppet and puts it right",
+     "means": "may be holding the story in mind",
+     "next": "the puppet asks: and what happens next?"
+    },
+    {
+     "see": "laughs, or looks at you",
+     "means": "may have noticed without the words for it",
+     "next": "the puppet asks: what is so funny?"
+    },
+    {
+     "see": "does not mind",
+     "means": "may not have noticed, or may like the new way",
+     "next": "make a bigger mistake, or choose a story they know better"
+    },
+    {
+     "see": "makes up a new way for it to go",
+     "means": "telling is more fun than mending",
+     "next": "let child's story win; the puppet joins in"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "bigger-on-the-wall",
+   "can": "shadow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "puppet": [
+      "a bare hand",
+      "a wooden spoon",
+      "a shape cut from cardboard by you, held at one edge"
+     ]
+    },
+    "rows": [
+     {
+      "size": "bigger",
+      "answer": "move it nearer to the light; the edges get softer too"
+     },
+     {
+      "size": "smaller",
+      "answer": "move it nearer to the wall"
+     }
+    ]
+   },
+   "materials": "a flashlight, or one small lamp, on a table | a plain wall",
+   "setup": "room nearly dark | light shines at the wall from about two big steps away | child sits beside the beam, out of the light, and holds the puppet into it: {puppet}",
+   "ask": "say: hello, shadow. who are you? | play a little | then ask: how can we make it {size}? | child tries | answer: {answer}",
+   "watch": [
+    {
+     "see": "moves the hand toward or away from the light and sees it change",
+     "means": "may be finding out what the light does",
+     "next": "ask: can a small one meet a big one?"
+    },
+    {
+     "see": "moves the wrong way first, then turns back",
+     "means": "is testing it",
+     "next": "ask: what did you find out?"
+    },
+    {
+     "see": "reaches up or spreads the fingers",
+     "means": "may think the puppet itself must be bigger",
+     "next": "move your own hand slowly toward the light"
+    },
+    {
+     "see": "does not like the dark",
+     "means": "leave more light on",
+     "next": "open the door a little; a pale shadow is enough"
+    }
+   ],
+   "safety": "lamp: LED if you can, bulb can be hot, do not touch, cord out of the way, set where it cannot be knocked over | do not look into the light | clear the floor before it gets dark | flashlight: battery cover screwed shut; button battery swallowed: emergency room at once, do not wait for signs; National Battery Ingestion Hotline 1-800-498-8666"
+  }
+ ],
+ "left_out": {
+  "any score for the puppet or the show": "there is no right way",
+  "puppets to make a shy child speak": "some children talk more to a puppet, some do not; never use it to get a child to tell something",
+  "a stage": "a sofa back does; a table on its side can fall",
+  "puppets on strings": "string can go round a neck",
+  "whole stories in order": "covered by sequencing and by beginning, middle and end"
+ }
+}

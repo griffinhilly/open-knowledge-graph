@@ -1,0 +1,158 @@
+{
+ "title": "Colors in a ring",
+ "intro": "A mixed color sits between the two colors it was made from, and the colors go around in a ring where neighbors look more alike than colors across from each other. Paints differ, so everyone's ring looks a little different.",
+ "errors": {},
+ "tasks": {
+  "three-dabs-in-a-ring": {
+   "title": "Mix and place",
+   "materials": "You need washable paint in red, yellow and blue, a white paper plate, a second plate for mixing, and {tool}.",
+   "setup": "Put three dabs near the edge of the white plate, far apart, like three people around a table: red, yellow and blue.",
+   "say": "\"Mix some {a} and some {b} on the other plate. What did you get? Where does it live in our ring, and why there?\" For you: it goes between {a} and {b}, because it was made from those two. The usual color is {mix}. On other days, do the other pairs until the ring is full.",
+   "watch": [
+    {
+     "see": "Puts it between the two it came from.",
+     "means": "Your child may see that a mix belongs with both.",
+     "next": "Before the next pair, ask, \"Where will the new one go?\""
+    },
+    {
+     "see": "Puts it anywhere there is room.",
+     "means": "The empty places all look alike.",
+     "next": "Ask, \"Which two did we use?\" Put a finger on each, then look between them."
+    },
+    {
+     "see": "Puts it on top of one of them.",
+     "means": "Your child may see it as a kind of that color.",
+     "next": "Ask, \"Which other color is in it too?\""
+    },
+    {
+     "see": "Keeps mixing and it turns brown.",
+     "means": "More mixing is fun.",
+     "next": "Keep the brown on the mixing plate and take fresh dabs."
+    }
+   ],
+   "safety": "Use washable, child-safe paint, not for eating. Wash hands after and wipe up spills. A cotton swab does not go in ears, nose or mouth. With a finger, use fingerpaint, or washable paint whose label allows it on hands. Keep it off sore skin and away from eyes, and wash it off straight after."
+  },
+  "who-is-missing": {
+   "title": "Which color is missing",
+   "materials": "You need {with}: red, orange, yellow, green, blue and purple. You also need one brown piece.",
+   "setup": "Before your child comes, lay the colors in a ring in that order, but leave a gap where {gone} would be. Keep the {gone} piece hidden with the brown one.",
+   "say": "\"One color is missing here. What could it be? What makes you think so?\" Then show the two hidden pieces and ask, \"Which one fits the gap?\" For you: {gone}, because it sits between {n}.",
+   "watch": [
+    {
+     "see": "Says it, or picks it, because of the two beside it.",
+     "means": "Your child may be using the rule of the ring.",
+     "next": "Take out a different one, or two at once."
+    },
+    {
+     "see": "Picks it and gives no reason.",
+     "means": "With two to choose from, half of all guesses are right.",
+     "next": "Ask, \"Which two would you mix to get it?\""
+    },
+    {
+     "see": "Names a favorite, or a color that is there already.",
+     "means": "Your child may be naming colors and not looking at the neighbors.",
+     "next": "Put a finger on each neighbor and ask, \"What do these two make together?\""
+    },
+    {
+     "see": "Mixes up red and green, or blue and purple, again and again.",
+     "means": "Your child may see these colors differently. That is not a mistake.",
+     "next": "Use the color names yourself, and ask about an eye check at the next visit."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. So are small pieces. Use blunt scissors, sitting down, and do the hard cutting yourself."
+  },
+  "bend-the-row": {
+   "title": "Bend the row",
+   "materials": "You need {things}, one each of red, orange, yellow, green, blue and purple.",
+   "setup": "Lay red and yellow a little apart, with the rest in a heap.",
+   "say": "Ask, \"Which one goes between these two?\" Then say, \"Go on past yellow. Each time, take the color most like the last one.\" The usual row is red, orange, yellow, green, blue, purple. Then ask, \"Look at the two ends. Do they have anything to do with each other?\" For you: yes, purple is part red. Ask, \"How could we lay it so they sit side by side?\" For you: bend it around into a ring.",
+   "watch": [
+    {
+     "see": "Sees that purple and red go together, and bends the row.",
+     "means": "Your child may see why the wheel is round.",
+     "next": "Ask, \"Where does a ring begin?\""
+    },
+    {
+     "see": "Makes a good row and sees no link between the ends.",
+     "means": "Red and purple can look far apart.",
+     "next": "Lay the two ends side by side, with a green one next to them, and ask, \"Which two are more alike?\""
+    },
+    {
+     "see": "Makes another order, with a reason.",
+     "means": "Colors can be sorted in other ways, such as light to dark.",
+     "next": "Hear the reason, then try this way too."
+    },
+    {
+     "see": "Puts them anywhere.",
+     "means": "Six is a lot, or some of these colors look alike to your child, which is not a mistake.",
+     "next": "Use three: red, orange and yellow. If your child mixes up red and green, or blue and purple, again and again, say the color names yourself and ask about an eye check at the next visit."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. So are small pieces.",
+   "values": {
+    "socks, lids or blocks, one of each color": "socks, lids or blocks"
+   }
+  },
+  "a-new-one-comes": {
+   "title": "A new color comes",
+   "materials": "You need a ring of six colors, either painted or made of colored paper pieces. You also need a scrap with a new color on it: {new}.",
+   "setup": "Make the new color while your child looks away: {how}. Check it against the ring. It should not look just like either neighbor.",
+   "say": "\"Here is somebody new. Where should it live in the ring?\" Your child holds it beside different colors. For you: it goes between {n}. Then ask, \"Which of the two is it more like?\"",
+   "watch": [
+    {
+     "see": "Holds it here and there before choosing.",
+     "means": "Your child is comparing with their eyes.",
+     "next": "Make one that is closer to the other neighbor and ask, \"Does it move?\""
+    },
+    {
+     "see": "Puts it on one of the two.",
+     "means": "That is close.",
+     "next": "Hold them edge to edge and ask, \"Is it just the same?\""
+    },
+    {
+     "see": "Puts it far off.",
+     "means": "Your child may go by the name, or like it there.",
+     "next": "Hold it beside a far color and a near one and ask, \"Which is it more like?\""
+    },
+    {
+     "see": "Wants to give it a name.",
+     "means": "Names help people see small differences.",
+     "next": "Write the name on it."
+    }
+   ],
+   "safety": "Use washable, child-safe paint, not for eating. Wash hands after and wipe up spills. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "which-one-jumps-out": {
+   "title": "Which one jumps out",
+   "materials": "You need two sheets, one {far} and one {near}, either colored paper or paper you color in, and two scraps of {bit} that are the same size.",
+   "setup": "Put one scrap in the middle of each sheet, side by side in good light.",
+   "say": "Look {step}. Ask, \"Which little scrap jumps out at you more?\" Any answer is fine. For you: most people say the one on {far}, which sits across the ring. The {near} one is a neighbor of {bit}. Then ask, \"If you made a sign, which one would you take?\"",
+   "watch": [
+    {
+     "see": "Says the one on {far}.",
+     "means": "Your child sees the big difference.",
+     "next": "Look around the room or street for signs with two very different colors."
+    },
+    {
+     "see": "Says the one on {near}.",
+     "means": "Eyes, papers and light differ, so it can be true.",
+     "next": "Step back and look once more, without correcting."
+    },
+    {
+     "see": "Says both.",
+     "means": "Up close, both are easy to see.",
+     "next": "Try from farther away, or with smaller scraps."
+    },
+    {
+     "see": "Says which one looks nicer.",
+     "means": "That is another good question.",
+     "next": "Ask, \"And which one would you see first?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. So are small pieces. Clear the floor before stepping back.",
+   "values": {
+    "from close, then with eyes nearly shut": "from close, then with your eyes nearly shut"
+   }
+  }
+ }
+}

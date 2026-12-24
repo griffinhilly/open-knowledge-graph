@@ -1,0 +1,545 @@
+{
+ "topic": "curiosity-and-questions",
+ "understand": {
+  "what": "curiosity = wanting to know; it comes and goes, and it is different for each person",
+  "ways": "different questions need different ways: try it or look; look it up or ask an expert; ask the person",
+  "small": "a big question gets easier when you cut out a part that you can look at",
+  "ask": "asking shows that you want to know, not that you are slow",
+  "all": "you can be curious about people, songs, words and stories, not only science",
+  "limits": "other people may keep things private; and some things are not safe to try"
+ },
+ "can": {
+  "way": {
+   "claim": "recognize",
+   "does": "chooses a way to find out that fits the question"
+  },
+  "small": {
+   "claim": "recognize",
+   "does": "finds the question that somebody could start on today"
+  },
+  "many": {
+   "claim": "produce",
+   "does": "asks many questions about one plain thing"
+  },
+  "follow": {
+   "claim": "transfer",
+   "does": "follows one question to an answer and says how sure it is"
+  },
+  "person": {
+   "claim": "produce",
+   "does": "asks a person questions that grow out of the answers"
+  }
+ },
+ "errors": {
+  "looks-up-what-can-be-tried": {
+   "looks": "wants to look up what can be tried at home",
+   "suggests": "books seem more sure than own eyes",
+   "next": "ask: could we just try it?"
+  },
+  "tries-what-is-out-of-reach": {
+   "looks": "wants to try what is far away, long ago or dangerous",
+   "suggests": "trying is fun",
+   "next": "ask: can we get there, today, safely?"
+  },
+  "guesses-about-a-person": {
+   "looks": "wants to find out about a person without asking",
+   "suggests": "it feels as if one knew",
+   "next": "ask: who knows this best?"
+  },
+  "too-big-to-start": {
+   "looks": "picks a question that is too big for a day",
+   "suggests": "big questions sound better",
+   "next": "ask: which bit of it could I look at?"
+  },
+  "asks-for-a-liking": {
+   "looks": "picks a question about liking or good and bad",
+   "suggests": "such questions are easy to say",
+   "next": "ask: how would you find out who is right?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-could-you-find-out",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "find",
+    "groups": {
+     "t": "try it, or look",
+     "b": "a book, or an expert",
+     "p": "ask that person"
+    },
+    "items": [
+     {
+      "t": "Does this cork float?",
+      "g": "t",
+      "e": {
+       "b": "looks-up-what-can-be-tried"
+      }
+     },
+     {
+      "t": "Which of these two socks dries first?",
+      "g": "t",
+      "e": {
+       "b": "looks-up-what-can-be-tried"
+      }
+     },
+     {
+      "t": "How many steps is it to the front door?",
+      "g": "t",
+      "e": {
+       "b": "looks-up-what-can-be-tried"
+      }
+     },
+     {
+      "t": "Which lid fits this jar?",
+      "g": "t",
+      "e": {
+       "b": "looks-up-what-can-be-tried"
+      }
+     },
+     {
+      "t": "Does this magnet pick up a spoon?",
+      "g": "t",
+      "e": {
+       "b": "looks-up-what-can-be-tried"
+      }
+     },
+     {
+      "t": "How long is my shadow right now?",
+      "g": "t",
+      "e": {
+       "b": "looks-up-what-can-be-tried"
+      }
+     },
+     {
+      "t": "Does this paper plane fly farther with a wider wing?",
+      "g": "t",
+      "e": {
+       "b": "looks-up-what-can-be-tried"
+      }
+     },
+     {
+      "t": "How many seeds are in this apple?",
+      "g": "t",
+      "e": {
+       "b": "looks-up-what-can-be-tried"
+      }
+     },
+     {
+      "t": "How far away is the Moon?",
+      "g": "b",
+      "e": {
+       "t": "tries-what-is-out-of-reach"
+      }
+     },
+     {
+      "t": "What did people eat a thousand years ago?",
+      "g": "b",
+      "e": {
+       "t": "tries-what-is-out-of-reach"
+      }
+     },
+     {
+      "t": "How hot is it inside the Sun?",
+      "g": "b",
+      "e": {
+       "t": "tries-what-is-out-of-reach"
+      }
+     },
+     {
+      "t": "How old can a tortoise get?",
+      "g": "b",
+      "e": {
+       "t": "tries-what-is-out-of-reach"
+      }
+     },
+     {
+      "t": "When was paper first made?",
+      "g": "b",
+      "e": {
+       "t": "tries-what-is-out-of-reach"
+      }
+     },
+     {
+      "t": "Which mushrooms are poisonous?",
+      "g": "b",
+      "e": {
+       "t": "tries-what-is-out-of-reach"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "How deep is the deepest sea?",
+      "g": "b",
+      "e": {
+       "t": "tries-what-is-out-of-reach"
+      }
+     },
+     {
+      "t": "How does lightning start?",
+      "g": "b",
+      "e": {
+       "t": "tries-what-is-out-of-reach"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Which song does my friend like best?",
+      "g": "p",
+      "e": {
+       "b": "guesses-about-a-person",
+       "t": "guesses-about-a-person"
+      }
+     },
+     {
+      "t": "Why was Leo so quiet today?",
+      "g": "p",
+      "e": {
+       "b": "guesses-about-a-person",
+       "t": "guesses-about-a-person"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "What does our neighbor miss about her old street?",
+      "g": "p",
+      "e": {
+       "b": "guesses-about-a-person",
+       "t": "guesses-about-a-person"
+      }
+     },
+     {
+      "t": "How does Dad want his birthday to be?",
+      "g": "p",
+      "e": {
+       "b": "guesses-about-a-person",
+       "t": "guesses-about-a-person"
+      }
+     },
+     {
+      "t": "Did Mia like the movie?",
+      "g": "p",
+      "e": {
+       "b": "guesses-about-a-person",
+       "t": "guesses-about-a-person"
+      }
+     },
+     {
+      "t": "What is Grandma proud of?",
+      "g": "p",
+      "e": {
+       "b": "guesses-about-a-person",
+       "t": "guesses-about-a-person"
+      }
+     },
+     {
+      "t": "Would Sam like some help?",
+      "g": "p",
+      "e": {
+       "b": "guesses-about-a-person",
+       "t": "guesses-about-a-person"
+      }
+     },
+     {
+      "t": "What did Noor dream last night?",
+      "g": "p",
+      "e": {
+       "b": "guesses-about-a-person",
+       "t": "guesses-about-a-person"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-question-to-start-with",
+   "can": "small",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "start",
+    "items": [
+     {
+      "id": "ants",
+      "show": "Ants walk in a line across the path.",
+      "a": "Where does it lead?",
+      "no": {
+       "How do all the ants on Earth live?": "too-big-to-start",
+       "Are ants nicer than beetles?": "asks-for-a-liking"
+      }
+     },
+     {
+      "id": "bread",
+      "show": "There is a loaf of bread on the table.",
+      "a": "How many slices does this loaf give?",
+      "no": {
+       "What has bread meant to people in history?": "too-big-to-start",
+       "Is bread better than rice?": "asks-for-a-liking"
+      }
+     },
+     {
+      "id": "moon",
+      "show": "You see the Moon in the afternoon.",
+      "a": "Will it be there tomorrow at this time?",
+      "no": {
+       "How did all the moons begin?": "too-big-to-start",
+       "Is the Moon prettier than the Sun?": "asks-for-a-liking"
+      }
+     },
+     {
+      "id": "names",
+      "show": "Your street has a strange name.",
+      "a": "Does the library know about it?",
+      "no": {
+       "Where do all the names in the world come from?": "too-big-to-start",
+       "Is it a nice name?": "asks-for-a-liking"
+      }
+     },
+     {
+      "id": "birds",
+      "show": "Two kinds of birds sit in the tree.",
+      "a": "Which kind comes more often?",
+      "no": {
+       "What does every bird eat?": "too-big-to-start",
+       "Which of the two is the better bird?": "asks-for-a-liking"
+      }
+     },
+     {
+      "id": "song",
+      "show": "A song will not leave your head.",
+      "a": "Which line do I hear again?",
+      "no": {
+       "What makes all music in the world work?": "too-big-to-start",
+       "Is it the best song there is?": "asks-for-a-liking"
+      }
+     },
+     {
+      "id": "stairs",
+      "show": "You are out of breath after the stairs.",
+      "a": "How soon is my breath calm?",
+      "no": {
+       "How does the whole body work?": "too-big-to-start",
+       "Is climbing stairs good or boring?": "asks-for-a-liking"
+      }
+     },
+     {
+      "id": "ice",
+      "show": "The puddle has ice on top.",
+      "a": "How soon does a piece melt indoors?",
+      "no": {
+       "How cold does it get in each country on Earth?": "too-big-to-start",
+       "Is winter nicer than summer?": "asks-for-a-liking"
+      }
+     },
+     {
+      "id": "word",
+      "show": "Grandpa uses a word that you do not know.",
+      "a": "What did he mean by it just now?",
+      "no": {
+       "How many words are there in all languages?": "too-big-to-start",
+       "Are old words better?": "asks-for-a-liking"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "question-storm",
+   "can": "many",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "an onion",
+      "safe": "you do any cutting; wash hands and keep them from the eyes"
+     },
+     {
+      "thing": "a zipper on a jacket",
+      "safe": "keep skin and hair away from the teeth of the zipper"
+     },
+     {
+      "thing": "a key",
+      "safe": "a key is not for the mouth or for sockets"
+     },
+     {
+      "thing": "a candle that is not lit",
+      "safe": "no matches or lighter on the table; not for chewing"
+     }
+    ]
+   },
+   "materials": "{thing} | paper and pencil | a clock",
+   "setup": "put it on the table | rule: only questions, no answers, for five minutes; an adult writes them all down, also silly ones",
+   "ask": "take turns | when it gets quiet, wait: often the best ones come late | then child marks one that could be tried, one to look up, one that nobody may be able to answer | choose one to follow",
+   "watch": [
+    {
+     "see": "has many, of different kinds",
+     "means": "moves round the thing in the mind",
+     "next": "ask: which one surprised you?"
+    },
+    {
+     "see": "asks only: what color, what is it for",
+     "means": "the first ones are always like that",
+     "next": "start one for them: what if, how come, who first"
+    },
+    {
+     "see": "starts to answer",
+     "means": "hard to hold back",
+     "next": "write the answer aside and go on asking"
+    },
+    {
+     "see": "says: that is boring",
+     "means": "the plain thing may be a poor start",
+     "next": "let child pick the thing"
+    }
+   ],
+   "safety": "{safe}"
+  },
+  {
+   "id": "follow-one-question",
+   "can": "follow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "about": [
+      "an animal or a plant near your home",
+      "how something in your kitchen is made",
+      "where a word or a name comes from",
+      "something people do in another place"
+     ]
+    }
+   },
+   "materials": "paper and pencil | books, a library, or a search together with an adult",
+   "setup": "child chooses a question about {about} | write down first what you think the answer is",
+   "ask": "find out in two ways, for example by looking and by reading, or by asking two people | write what each one said | ask: do they agree? who could know this best? | then: how sure are you now: a little, fairly, very? | what is your next question?",
+   "watch": [
+    {
+     "see": "changes the first answer",
+     "means": "learns from what turns up",
+     "next": "say: that is what finding out looks like"
+    },
+    {
+     "see": "takes the first page found",
+     "means": "one source is quick",
+     "next": "ask: who wrote it, and how do they know?"
+    },
+    {
+     "see": "finds nothing",
+     "means": "the question may be too big or not known yet",
+     "next": "cut out a smaller part"
+    },
+    {
+     "see": "loses interest",
+     "means": "allowed",
+     "next": "keep it on a list; take it up another day"
+    }
+   ],
+   "safety": "an adult searches along; no messages to people you do not know | nothing is tried that is hot, sharp, electric or poisonous"
+  },
+  {
+   "id": "ask-the-expert-at-home",
+   "can": "person",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "topic": [
+      "something they can do well",
+      "a thing they repaired or made",
+      "a game they played at your age",
+      "a plant or an animal they look after"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "find a person you know who can tell about this: {topic}",
+   "ask": "child asks a first question and listens to the end | the next question must come out of the answer, not from a list | go on for at least three | then child tells you: what was new? what would you ask next time? | the other person may skip any question",
+   "watch": [
+    {
+     "see": "picks up a word from the answer",
+     "means": "really listens",
+     "next": "ask: what did you want to know behind that?"
+    },
+    {
+     "see": "goes through own list",
+     "means": "safe ground",
+     "next": "say: leave the list; ask about the last thing you heard"
+    },
+    {
+     "see": "interrupts",
+     "means": "eager",
+     "next": "let the other finish; hold a finger up as a reminder of your question"
+    },
+    {
+     "see": "is shy",
+     "means": "it takes some courage",
+     "next": "practice with you first, or ask by phone"
+    }
+   ],
+   "safety": "only people you both know, with an adult nearby"
+  }
+ ],
+ "left_out": {
+  "how curious are you": "no score; it changes with the day and the subject",
+  "reasons and why chains": "asking-why has them",
+  "search engines and accounts": "an adult searches along"
+ },
+ "sources": [
+  "https://scientificamerican.com/article/curiosity-prepares-the-brain-for-better-learning/",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4252494 (summary only)",
+  "https://www.eurekalert.org/news-releases/545228"
+ ],
+ "lines": {
+  "find": "what is the best first way to find out?",
+  "find.t": "you have the thing at home or outside, and it is safe to try",
+  "find.b": "it is too far away, too long ago or too dangerous to try, and somebody has studied it",
+  "find.p": "it is about what somebody likes, thinks or feels, and that person knows best",
+  "find.r1": "never try this one: ask somebody who has studied mushrooms",
+  "find.r2": "nobody goes near lightning to try; scientists have measured it",
+  "find.r3": "only Leo knows; ask kindly, and he may say that he does not want to tell",
+  "start.ants": "which question could you start on today?",
+  "start.ants.why": "you can follow the line with your eyes",
+  "start.bread": "which question could you start on today?",
+  "start.bread.why": "cut and count, with a grown-up at the knife",
+  "start.moon": "which question could you start on today?",
+  "start.moon.why": "look again tomorrow, and write down the time",
+  "start.names": "which question could you start on today?",
+  "start.names.why": "one person or one book can bring you a big step further",
+  "start.birds": "which question could you start on today?",
+  "start.birds.why": "watch at the same time each day and make marks",
+  "start.song": "which question could you start on today?",
+  "start.song.why": "you can sing it and find the line",
+  "start.stairs": "which question could you start on today?",
+  "start.stairs.why": "sit down and watch a clock; walk, do not race",
+  "start.ice": "which question could you start on today?",
+  "start.ice.why": "take a small piece in a cup, look every five minutes; stay off ice on ponds",
+  "start.word": "which question could you start on today?",
+  "start.word.why": "ask him; he is right there"
+ }
+}

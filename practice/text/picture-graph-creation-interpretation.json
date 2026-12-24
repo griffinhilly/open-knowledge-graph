@@ -1,0 +1,121 @@
+{
+ "title": "Picture graphs",
+ "intro": "Your child is learning to read and make picture graphs. The key tells what one picture is worth, so your child looks at the key first and then counts.",
+ "errors": {
+  "says-the-bigger-number": {
+   "means": "Your child may hear \"how many more\" as \"how many\".",
+   "next": "Pair up the two rows. Count only the pictures with no partner."
+  },
+  "says-the-smaller-number": {
+   "means": "Your child may be counting the pairs and not the ones left over.",
+   "next": "Take the pairs away. Count what is left."
+  },
+  "one-off-count": {
+   "means": "Your child may lose a picture while counting.",
+   "next": "Have your child touch each leftover picture once."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be passing over the key, counting by twos out of habit, or slipping in counting.",
+   "next": "Read the key aloud. Then touch each picture and count by what it is worth."
+  }
+ },
+ "tasks": {
+  "how-many-more-in-the-row": {
+   "title": "How many more?",
+   "about": "This checks whether your child can tell how many more one row has than another, up to 10."
+  },
+  "what-is-the-row-worth": {
+   "title": "What is the row worth?",
+   "about": "This checks whether your child can read a row when one picture is worth 1 or 2."
+  },
+  "one-count-two-graphs": {
+   "title": "One count, two graphs",
+   "materials": "Two sheets of paper and a pencil.",
+   "setup": "Write down what was counted: {d}. On sheet one write the key \"1 dot is 1\". On sheet two write \"1 dot is 2\".",
+   "say": "Ask, \"Can you draw both graphs? Each row needs its name, and all rows start on one line.\" Then ask, \"What is different? What is the same?\" Answer: on sheet two the rows have {h} dots. There are half as many dots and the same numbers. Then ask, \"What if somebody lost the key of sheet two?\"",
+   "watch": [
+    {
+     "see": "Halves each number for sheet two and says that the count has not changed.",
+     "means": "Your child may see what a key does.",
+     "next": "Ask, \"Which sheet would you choose for 40 birds? Why?\""
+    },
+    {
+     "see": "Draws the same number of dots on both sheets.",
+     "means": "Your child may be writing the key without using it.",
+     "next": "Ring one dot on sheet two. Ask, \"How many things is this one? How many do two dots show?\""
+    },
+    {
+     "see": "Draws twice as many dots on sheet two.",
+     "means": "Your child may be turning the key around.",
+     "next": "Ask, \"If one dot already stands for two, do you need more dots or fewer?\""
+    },
+    {
+     "see": "Says that without the key people would think there are fewer things.",
+     "means": "That is right. They would see only half of it.",
+     "next": "Ask, \"Could they still tell which row has the most?\" They could."
+    }
+   ]
+  },
+  "did-they-read-it-right": {
+   "title": "Did they read it right?",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw this graph with a dot for each picture, all rows starting on one line: {g}. Write the key beside it: {k}.",
+   "say": "Say, \"Somebody looked at the graph and said that {s}.\" Ask, \"Is that right? How can you tell?\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Checks the key, then agrees or not, with a reason.",
+     "means": "Your child may use the key without being told.",
+     "next": "Swap. Your child says something about the graph, right or wrong, and you judge it."
+    },
+    {
+     "see": "Answers without a look at the key.",
+     "means": "Your child may be taking every picture for one thing.",
+     "next": "Ask, \"What does this line, the key, tell us?\""
+    },
+    {
+     "see": "Says that it must be wrong, because you ask.",
+     "means": "Your child may be guessing from the question.",
+     "next": "Say, \"Sometimes it is right. Show me on the graph.\""
+    },
+    {
+     "see": "Finds the right number in another way, such as counting two for each dot.",
+     "means": "That is right.",
+     "next": "Ask, \"Does your way work for a longer row too?\""
+    }
+   ]
+  },
+  "a-graph-for-somebody-else": {
+   "title": "A graph for somebody else",
+   "materials": "Paper and a pencil.",
+   "setup": "Choose together what to count: {w}. Make a row for each kind before the counting starts.",
+   "say": "Say, \"Count, then draw a picture graph with row names, a title and a key.\" Then somebody who did not see the counting reads it. Ask them, \"What was counted? How many of each?\" Ask your child, \"Was anything missing on your graph?\"",
+   "watch": [
+    {
+     "see": "The reader can tell everything without asking.",
+     "means": "The graph may have all it needs.",
+     "next": "Ask for one more question that the graph can answer."
+    },
+    {
+     "see": "The reader asks what a picture means, or what was counted.",
+     "means": "A key or a title is missing.",
+     "next": "Let your child put in what the reader asked for."
+    },
+    {
+     "see": "One row has many pictures and the paper is too short.",
+     "means": "This is a good moment for a key of 2.",
+     "next": "Ask, \"How could you show this with fewer pictures?\""
+    },
+    {
+     "see": "A kind does not fit any row.",
+     "means": "That happens in real counting.",
+     "next": "Add a row called \"other\"."
+    }
+   ],
+   "safety": "Sharp knives stay out of the count. At a window, keep it closed and allow no climbing on the sill. Outdoors, stay well away from the road, with a grown-up beside your child."
+  }
+ },
+ "lines": {
+  "row-worth": "What does the row show? Look at the key first. Tap one. Then tap the check mark.",
+  "row-worth.why": "The key tells what one picture is worth. Count that much for every picture in the row."
+ }
+}

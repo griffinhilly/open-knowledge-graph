@@ -1,0 +1,156 @@
+{
+ "title": "Windows and the taskbar",
+ "intro": "Learning to hide, resize and close windows, to tell hidden from ended, and to find a window that has gone from sight.",
+ "errors": {
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Do two together, and say the reason aloud each time."
+  },
+  "hidden-taken-for-ended": {
+   "means": "Out of sight may seem to mean out of work.",
+   "next": "Play music, hide the window and listen."
+  },
+  "ended-taken-for-hidden": {
+   "means": "The learner may expect a closed program to wait.",
+   "next": "Look at the row together. Ask: \"Is there still a mark at the icon?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Two choices that are close may be mixed up.",
+   "next": "Ask: \"Hide, change the size, move or end?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "This one may be new.",
+   "next": "Try it on an empty window."
+  }
+ },
+ "lines": {
+  "runs": "Is the program still running? Tap one. Then tap the check mark.",
+  "runs.yes": "You hid it, covered it or left it. It goes on working.",
+  "runs.no": "It was ended. It does nothing until you start it again.",
+  "want": "On Windows, what do you use for this? Tap one. Then tap the check mark.",
+  "want.hide": "The minimize button, at top right, hides the window. The program goes on.",
+  "want.fill": "The maximize button, at top right, makes a window fill the screen.",
+  "want.close": "The close button, at top right, is for a window you are done with.",
+  "want.edge": "Pulling an edge changes the size of a window.",
+  "want.bar": "Pulling the bar at the top moves a window.",
+  "want.switch": "Alt+Tab switches from one window to another.",
+  "want.half": "The Windows key with an arrow puts a window on one half.",
+  "want.desktop": "The Windows key with D shows the desktop.",
+  "want.taskbar": "The taskbar holds the icons of open programs.",
+  "runs.mac": "The dot under the icon says it is running, even with no window.",
+  "runs.screen": "The monitor only shows the picture. The computer and its programs go on."
+ },
+ "words": {
+  "Make a window just a little wider": "Make it just a little wider",
+  "Put a window on the left half with keys": "Put it on one half of the screen, with keys"
+ },
+ "tasks": {
+  "still-running": {
+   "title": "Still running",
+   "about": "This checks whether the learner can tell a hidden program from an ended one."
+  },
+  "what-do-you-use": {
+   "title": "What do you use",
+   "about": "This checks whether the learner can choose the button, edge or keys for a job on Windows."
+  },
+  "windows-of-paper": {
+   "title": "Paper windows",
+   "materials": "Three sheets of paper of different sizes, a strip of paper and a pencil.",
+   "setup": "Make sheets for a letter, music and a map. Draw an icon for each on the strip, with a dot: it is running. The table is the desktop.",
+   "say": "The learner is the computer. Say: \"Now {do}.\" Ask: \"{ask1}\" The answer: {answer}. After each step ask: \"Which dots stay?\" Then ask: \"How is a real screen different from this table?\"",
+   "watch": [
+    {
+     "see": "Keeps the dot when a window is hidden, and takes it off when it is ended.",
+     "means": "May tell the two apart.",
+     "next": "Play a Mac: the window is closed and the dot stays."
+    },
+    {
+     "see": "Takes the dot off for a hidden window.",
+     "means": "Out of sight feels like off.",
+     "next": "Ask: \"Does the song play on?\""
+    },
+    {
+     "see": "Says their phone is not like this.",
+     "means": "That is right. A phone mostly shows one at a time, and may put the others to rest.",
+     "next": "Compare it with a pile of cards."
+    },
+    {
+     "see": "Puts all the sheets side by side.",
+     "means": "A good way too, with a big table.",
+     "next": "Ask: \"And on a small screen?\""
+    }
+   ],
+   "values": {
+    "has the music stopped?": "Has the music stopped?",
+    "can you still hear it?": "Can you still hear it?",
+    "is the letter lost?": "Is the letter lost?",
+    "on which sheet does it appear?": "On which sheet does it appear?",
+    "no; it is only covered": "no, it is only covered",
+    "yes; it is hidden, not ended": "yes, it is hidden and has not ended",
+    "not what was saved; the program asks before it throws changes away": "what was saved is not lost. The program asks before it throws changes away"
+   }
+  },
+  "where-is-my-window": {
+   "title": "Find the window",
+   "materials": "You need {dev}, and a page with practice text, saved.",
+   "setup": "The learner looks away. You do this: {hide}.",
+   "say": "Say: \"Your letter is gone!\" The learner looks for it and says where they look. Do not help for one minute. Ask: \"Was it closed, hidden or covered? How did you know?\" A way: {find}. Then the learner hides it for you, another way.",
+   "watch": [
+    {
+     "see": "Looks at the row of icons first.",
+     "means": "May know that open programs can be seen there.",
+     "next": "Ask: \"What if there are three windows of the same program?\""
+    },
+    {
+     "see": "Starts the program again.",
+     "means": "Then there may be two.",
+     "next": "Look at the icon together. Ask: \"Did it bring back the old one or a new one?\""
+    },
+    {
+     "see": "Thinks the text is lost.",
+     "means": "It feels like that.",
+     "next": "Say: \"We saved it. First look, then worry.\""
+    },
+    {
+     "see": "Closes windows until it appears.",
+     "means": "It works, and it ends other things.",
+     "next": "Ask: \"Could you move them aside?\""
+    }
+   ],
+   "safety": "Save everything first.",
+   "values": {
+    "click it at the right end of the Dock; Command and Tab alone may not bring it back": "click it at the right end of the Dock. Command and Tab alone may not bring it back",
+    "swipe up from the bottom and stop half-way, or press the button for open apps, or press a round home button twice quickly; then tap the card": "swipe up from the bottom and stop half-way, or press the button for open apps, or press a round home button twice quickly, then tap the card"
+   }
+  },
+  "two-side-by-side": {
+   "title": "Side by side",
+   "materials": "A computer with a browser and a writing program.",
+   "setup": "On Windows, the Windows key and Left or Right arrow puts a window on a half. On a Mac or Chromebook, pull edges and top bar.",
+   "say": "Choose this job: {job}. First both windows side by side. Then one large window, switching with Alt and Tab, on a Mac Command and Tab. Ask: \"Which was better for this job? Why?\" One view: {way}.",
+   "watch": [
+    {
+     "see": "Chooses by the job.",
+     "means": "May see that no way is always best.",
+     "next": "Ask: \"And on a very small screen?\""
+    },
+    {
+     "see": "Types into the wrong window.",
+     "means": "The other one was in front.",
+     "next": "Click once on the window you want before typing."
+    },
+    {
+     "see": "Command and Tab does not reach the second window of the same program.",
+     "means": "On a Mac it goes from program to program.",
+     "next": "Command and the key above Tab goes between windows of one program. On some keyboards it is another key."
+    },
+    {
+     "see": "Everything is too small.",
+     "means": "Two halves need a wide screen.",
+     "next": "Make the text bigger, or go back to one window."
+    }
+   ],
+   "safety": "A grown-up chooses the pages for a child. Use made-up or own words, with no passwords open on the screen."
+  }
+ }
+}

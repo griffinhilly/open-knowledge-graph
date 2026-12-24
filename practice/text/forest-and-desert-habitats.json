@@ -1,0 +1,139 @@
+{
+ "title": "Forests and deserts",
+ "intro": "Your child is learning what makes a forest and what makes a desert, and how water, heat and light explain the life in each. Both places are full of life.",
+ "errors": {
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or may have tapped too fast.",
+   "next": "Read the clue again. Look the word up in the lesson together."
+  },
+  "mixes-the-two": {
+   "means": "Your child may be going too fast and putting a mark of one place in the other.",
+   "next": "Ask, \"How much water and how much shade is there?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two names that belong together.",
+   "next": "Say both names and what is different about them. Then play again."
+  },
+  "thinks-all-forests-are-alike": {
+   "means": "Your child may know one forest and think forests share weather or animals.",
+   "next": "Ask, \"Do monkeys live in a snowy pine forest?\""
+  },
+  "thinks-animals-change-on-purpose": {
+   "means": "Your child may think an animal changes because it needs to. This is the most common idea.",
+   "next": "Ask, \"By when? How?\""
+  },
+  "thinks-animals-choose-like-people": {
+   "means": "Your child may be thinking of stories and giving human reasons.",
+   "next": "Ask, \"What does it need to stay alive?\""
+  },
+  "thinks-deserts-are-always-hot": {
+   "means": "Your child may think it cannot snow in a desert, since pictures show hot sand.",
+   "next": "Say, \"The Gobi has freezing winters.\""
+  },
+  "thinks-deserts-are-empty": {
+   "means": "Your child may think little lives there, since by day one sees few animals.",
+   "next": "Ask, \"Where would you be at noon?\""
+  },
+  "thinks-deserts-are-sand": {
+   "means": "Your child may think a desert is sand, since films show dunes.",
+   "next": "Say, \"Much more of it is stones and gravel.\""
+  }
+ },
+ "lines": {
+  "fits-where": "Where is this true? Tap one. Then tap the check mark.",
+  "fits-where.forest": "Trees stand close together in a forest. That means shade, damp air and a floor full of leaves.",
+  "fits-where.desert": "A desert has very little water. Plants stand far apart, and the ground dries out fast.",
+  "fits-where.both": "It is true in both. Forests and deserts are alike in more ways than one thinks.",
+  "desert-forest-trick": "Who lives like this? Tap one. Then tap the check mark.",
+  "desert-forest-trick.flip": "How does it live? Tap one. Then tap the check mark.",
+  "desert-forest-trick.why": "Each one has inherited a way that fits its place.",
+  "dry-why.antarctica": "Can it be called a desert? Tap one. Then tap the check mark.",
+  "dry-why.antarctica.why": "Little rain and snow make a desert, not heat and not sand. The ice has piled up over a very long time.",
+  "dry-why.night-life": "Why do many small animals come out at night? Tap one. Then tap the check mark.",
+  "dry-why.night-life.why": "Heat makes a body lose water, and water is hard to find there.",
+  "dry-why.frog-moved": "What is its first problem? Tap one. Then tap the check mark.",
+  "dry-why.frog-moved.why": "Frogs of damp woods lose water through their thin skin. A frog cannot change that by needing to.",
+  "dry-why.leafless": "What is that good for? Tap one. Then tap the check mark.",
+  "dry-why.leafless.why": "Water leaves a plant mostly through its leaves. The green stem can still make some food.",
+  "dry-why.one-storm": "What do shallow, wide roots do there? Tap one. Then tap the check mark.",
+  "dry-why.one-storm.why": "Many cactuses have wide roots just under the ground. Other desert plants go deep.",
+  "dry-why.two-forests": "What makes both a forest? Tap one. Then tap the check mark.",
+  "dry-why.two-forests.why": "There are rainforests, leafy forests and needle forests. Each has its own plants and animals.",
+  "dry-why.cut-trees": "What changes for the ferns below? Tap one. Then tap the check mark.",
+  "dry-why.cut-trees.why": "The trees made the shade and kept the air damp. Many ferns of the shade die without them.",
+  "dry-why.footprints": "What do they tell you? Tap one. Then tap the check mark.",
+  "dry-why.footprints.why": "Many animals wait in cool burrows for the evening. Look, but never reach into a hole.",
+  "fits-where.cools": "Desert air is dry, with few clouds and few plants. So little holds the warmth at night."
+ },
+ "tasks": {
+  "forest-desert-or-both": {
+   "title": "Forest, desert or both",
+   "about": "This checks whether your child can tell what is true of which place, or of both."
+  },
+  "who-lives-like-this": {
+   "title": "Who lives like this",
+   "about": "This checks whether your child can link living things with their way of life."
+  },
+  "dry-or-shady": {
+   "title": "Dry or shady",
+   "about": "This checks whether your child can explain life there by water, heat and light."
+  },
+  "three-paper-leaves": {
+   "title": "Three paper leaves",
+   "materials": "Three paper towels of the same size, water, wax paper or baking paper, and two paper clips.",
+   "setup": "Wet all three in the same way and let them stop dripping. Leaf one lies flat. Leaf two is rolled up tight. Leaf three is rolled up tight in wax paper, ends folded and clipped.",
+   "say": "\"Which leaf will be dry first? Which last? Make a bet.\" Put them {where}. Then {long}. Usual result: flat first, rolled later, rolled in wax paper last. Ask, \"Which one is like a wide leaf of the forest floor? Which one is like a cactus?\" A cactus is thick, has a waxy skin and no wide leaves. Then ask, \"So why does a forest plant have wide leaves at all?\" Light is short there, water is not.",
+   "watch": [
+    {
+     "see": "Links the shape with water, and says what it costs.",
+     "means": "Your child may see that each shape fits one place.",
+     "next": "Ask, \"What would a plant need that gets much rain in spring and none in summer?\""
+    },
+    {
+     "see": "Says the cactus wants to save water.",
+     "means": "This sounds as if it could plan.",
+     "next": "Ask, \"Which cactuses left more young in dry years?\""
+    },
+    {
+     "see": "All three are still wet.",
+     "means": "The weather may be damp or the towels thick.",
+     "next": "Wait longer, or use thin tissue."
+    },
+    {
+     "see": "The rolled one dries first.",
+     "means": "Perhaps it was wrung out more.",
+     "next": "Start again. Weigh them in your hand first; they should feel the same."
+    }
+   ],
+   "safety": "At a window: keep it closed, no climbing on the sill. Paper clips: choking risk for a child under 3 or one who mouths things. Keep paper away from heaters and stoves."
+  },
+  "a-day-in-the-dry": {
+   "title": "A day in the desert",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw a line for 24 hours: midnight, sunrise, noon, sunset, midnight. Above it, draw how hot it is: coolest just before sunrise, hottest in the afternoon.",
+   "say": "\"Plan one day for {who}.\" For each part of the day ask, \"Where is it? What does it do? Why then?\" Possible: {a}. Then say, \"Something changes: {one}.\" Ask, \"What is hard now? What can it do, and what can it not do?\"",
+   "watch": [
+    {
+     "see": "Gives water or heat as the reason.",
+     "means": "Your child may understand desert life.",
+     "next": "Ask, \"What would change if it lived in a cold desert?\""
+    },
+    {
+     "see": "Gives it a swimming pool or a fan.",
+     "means": "This is a joke, or thinking of people.",
+     "next": "Laugh, then say, \"Only with its own body and what lies around.\""
+    },
+    {
+     "see": "Says it changes its body.",
+     "means": "This is common.",
+     "next": "Ask, \"By tomorrow morning?\""
+    },
+    {
+     "see": "Does not know the animal.",
+     "means": "This is normal.",
+     "next": "Look it up in a book or a film, then plan."
+    }
+   ]
+  }
+ }
+}

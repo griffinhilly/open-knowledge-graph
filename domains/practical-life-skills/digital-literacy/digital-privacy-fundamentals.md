@@ -26,61 +26,75 @@ status: validated
 # Digital Privacy Fundamentals
 
 ## Core Idea
-Digital privacy is the ability to control what personal information you share, with whom, and how it is used. Websites, apps, and devices collect data through cookies, device fingerprinting, location services, and usage logs — often by default. Adjusting privacy settings, reviewing app permissions, using private browsing for sensitive sessions, and reading privacy policies are all practical tools for limiting unwanted data collection.
+Privacy means that you help to choose who knows what about you. Apps and sites collect facts: where you are, what you look at, what you type. An app needs some of them for its job, and only asks for others. A grown-up decides with you. It is easier to give less away than to get it back.
 
 ## How It's Best Learned
-Audit the permissions granted to the five most-used apps on your phone. Disable any location, microphone, or contact permissions that are not necessary for the app's core function.
+1. Invent somebody called Kim. Write facts about Kim on slips of paper: first name, birthday, street, school, favorite animal.
+2. Draw three rings: yes, ask a grown-up, no. Put the slips in for a doctor, for a game and for a new classmate.
+3. For each one, ask: what do they need it for?
+4. Read a made-up form for a coloring game. Cross out what it does not need.
+5. With the owner of a phone or tablet, open the list of apps that may use the microphone. Which ones need it? The owner changes the settings, not you. No device? Write five made-up apps and what they want.
+
+Use no real street, birthday or number in the game. If somebody asks you for a private picture, or wants you to hide something from your family, send nothing and keep the message. Tell a grown-up you trust at once. It is not your fault, also if you sent something. If that grown-up does not listen, tell another. If you are stuck, ask: what would stop working if I said no?
 
 ## Common Misconceptions
-- 'I have nothing to hide' misses the point — privacy is about control and autonomy, not secrecy.
-- Incognito/private mode hides your history from the browser but does not hide your activity from your ISP, employer, or the websites you visit.
-- Deleting an account does not necessarily delete all stored data about you.
+- You think only bad people want privacy. You close the door when you change your clothes, and that is not bad. But a secret that hurts or frightens you is different: tell a grown-up, and another one if the first does not listen.
+- You think a private window makes you invisible. It forgets on this device. The site, the network, a school or an internet company can still see the visit.
+- You think an app asks, so it must need it. Many ask for more than their job needs, so check what the job is.
+- You think erased is gone. Others may have a copy, and a company may keep some things for a time.
+- You think you took the photo, so you decide alone. The face belongs to somebody, so ask first.
 
 ## Questions
 
 ```yaml
-- question: "You use incognito/private browsing mode to research a sensitive medical condition. Which statement about this session is true?"
+- question: "You read about owls in a private window on the family computer and close it. What is true?"
   type: multiple-choice
   options:
-    - "Your Internet Service Provider cannot see the websites you visited"
-    - "The websites you visited cannot log your requests because you used incognito mode"
-    - "Your local browsing history won't be saved on this device, but websites and your ISP can still see your activity"
-    - "No cookies are stored at all, making you completely untraceable"
+    - "Nobody at all can know about it"
+    - "Files you downloaded are erased too"
+    - "The site knows of a visit; this computer keeps no list"
+    - "The next person at this computer sees the page with the owls"
   answer: 2
-  explanation: "Incognito/private mode prevents your browser from saving a local history and clears session cookies when you close it — useful for keeping activity private on a shared device. But it does not hide your traffic from your Internet Service Provider, your employer's network, or the websites you visit. They still receive every request you make. Private mode addresses local privacy, not network-level privacy."
+  explanation: "The private window forgets the list of pages on this device. The site had to send you the page, and the network can see the visit too. Downloaded files stay."
 
-- question: "A flashlight app asks for permission to access your contacts. According to digital privacy best practices, what should you do?"
+- question: "A flashlight app wants to read all the contacts on the phone of your aunt. What is the best plan?"
   type: multiple-choice
   options:
-    - "Grant the permission — apps routinely need broad access to work reliably"
-    - "Deny the permission — a flashlight does not need contacts; granting it would allow unnecessary data collection"
-    - "Grant it once, then delete the app to prevent ongoing collection"
-    - "Accept it, since your contacts are protected by the app's privacy policy regardless"
-  answer: 1
-  explanation: "Data minimization means not granting permissions that aren't required for a feature's core function. A flashlight needs camera/flash access — nothing else. Requesting contact access is a red flag for unnecessary collection. Once you grant a permission, the data can be collected and potentially shared with third parties. Denying unnecessary permissions is the most direct way to prevent collection you didn't intend."
+    - "Say no, and use the built-in light"
+    - "Say yes, or the lamp stays dark"
+    - "Say yes, then erase the contacts"
+    - "Say yes, since all the other apps ask for that as well"
+  answer: 0
+  explanation: "A lamp does not need the names of friends. Nearly every phone has a light built in. The owner of the phone decides."
 
-- question: "Deleting your account with an online service does not necessarily delete all the personal data that service has collected about you."
-  type: true-false
-  answer: true
-  explanation: "True. Many services retain data for legally required periods, have already sold or shared it with third parties, or store it in backups that deletion requests don't reach. Privacy policies often explicitly state what happens to data after account deletion. This is why data minimization — limiting what you share in the first place — is more durable than relying on deletion. You cannot control data someone else already holds."
-
-- question: "Using incognito/private browsing mode hides your online activity from your Internet Service Provider."
+- question: "Mom closes an old account of a shop. It is certain that the shop has now erased everything about her."
   type: true-false
   answer: false
-  explanation: "False. This is the most common misconception about private browsing. Your ISP sees every connection your device makes to the internet regardless of browser mode. Private mode only affects what your local browser stores — history, cookies, form data. Your ISP, your employer's network, and the websites you visit all still log your activity. For ISP-level privacy, tools like a VPN or Tor are required — and even those have limitations."
+  explanation: "A company may keep some things for a time, or may have passed them on; its rules say so. Mom can ask. It is easier to give away less from the start."
 
-- question: "Explain why 'I have nothing to hide' is an incomplete argument for ignoring digital privacy, and what a better framing would be."
+- question: "A photo from a phone can carry the place where it was taken, although you cannot see that in the picture."
+  type: true-false
+  answer: true
+  explanation: "A grown-up can switch that off, or leave the place out when sharing."
+
+- question: "Somebody says: I have nothing to hide, so everybody may know everything about me. What could you answer?"
   type: short-answer
-  answer: "Privacy is not about secrecy — it is about control and autonomy. You choose different boundaries for what you share with your doctor, employer, friends, and strangers. Invisible data collection erases those boundaries: information shared in one context (a health app) can move to another (an employer via a data broker) without your knowledge. The better frame is: who controls your personal information, and in which contexts can it be used?"
-  explanation: "The 'nothing to hide' argument assumes privacy is only relevant to people doing something wrong. But everyone practices privacy: you don't share medical records with strangers or salary details with acquaintances. The problem with uncontrolled data collection is context collapse — information appropriate in one setting is inappropriate in another. Once data is collected, you lose the ability to control those contexts. This is why limiting collection upfront (data minimization) is the most effective privacy practice."
+  answer: "Privacy is not about bad things: I choose who reads my diary or knows my address. A doctor needs other facts than a game."
+  explanation: "Any answer about choosing is right. Different families choose differently."
 ```
 
 ## Explainer
 
-From your prerequisites — internet safety and password security — you've learned to defend against specific attacks: phishing attempts trying to steal credentials, weak passwords that can be guessed, scam sites trying to impersonate legitimate ones. **Digital privacy** addresses a different threat: not attackers trying to break in, but systems that are working exactly as designed, collecting information about you as part of their normal operation. Understanding this shift in perspective is the foundation of digital privacy literacy.
+You tell your doctor that your ear hurts. You do not tell the baker. That is **privacy**: choosing who knows what.
 
-Every time you interact with a website, app, or digital service, data is generated and collected. **Cookies** are small text files stored in your browser that track your sessions and behavior across a site — and sometimes across many sites when they're shared between services (**third-party tracking cookies**). **Device fingerprinting** is more subtle: websites can query your browser for a combination of settings (screen resolution, installed fonts, browser version, time zone, system language) that together are often unique enough to identify you without cookies, even in private browsing mode. **Location services** on your phone report your GPS coordinates to apps that request them. **Usage logs** record what you search for, what you click, how long you linger on each screen, and what you buy. None of this requires any malicious action — it is routine collection by services whose business model depends on understanding user behavior.
+Online, programs collect facts too: the page you look at, how long, the place, what you type. Small files called **cookies** help a site to know a browser again. That is useful, for example for staying signed in. Cookies can also be used to choose advertisements. You look at red boots, and red boots follow you.
 
-The practical implication is that privacy management is ongoing, not a one-time setup. There is no single action that makes you "private." Instead, it is a series of adjustments across different surfaces: reviewing app permissions, clearing cookies, adjusting account privacy settings, using private browsing for sensitive searches, using a search engine that doesn't log queries, and critically reading before you accept terms. **Incognito/private mode** is a limited but frequently misunderstood tool: it prevents your browser from saving your local history and clears session cookies when you close it — useful for keeping your own browsing history private on a shared device. It does not hide your traffic from your Internet Service Provider, your employer's network, or the websites you visit. They still see every request you make; they just don't see it labeled with your name from a cookie.
+Apps ask: may I use the microphone, the camera, your place, your contacts? Ask back: does it need this for its job? A map needs the place, a calculator does not. A sound recorder needs the microphone, a puzzle does not need your contacts. The owner of the device can say no, and can change it later.
 
-The "nothing to hide" argument misframes privacy as secrecy. A better frame is **autonomy and control**: you decide what you share with your doctor, your employer, your friends, and strangers, and those decisions carry different boundaries for different contexts. The problem with invisible data collection is that those boundaries dissolve — information you share in one context (a health app) can move to another (an employer via a data broker) without your knowledge or consent. This is why data **minimization** — not sharing information you don't need to share, not granting permissions you haven't thought through, not creating accounts for services you barely use — is the most durable privacy practice. You cannot control data that someone else already has; you can only limit what gets collected in the first place.
+Forms ask too. A coloring game does not need your school. In the US a site made for children must ask a parent before it collects facts about a child under 13. Other countries have rules of their own (checked December 2026).
+
+A **private window** forgets on this device. The site and the network can still know. Files you downloaded stay.
+
+A photo can hold a place, and it can show somebody else. Ask that person and a grown-up first. What others have you cannot surely get back, so give little from the start.
+
+If you clicked, typed, paid or sent something, tell a grown-up you trust at once. It is not your fault and you are not in trouble. If the first one does not help, tell another.

@@ -27,10 +27,24 @@ status: validated
 Your skin covers your whole body and protects what is inside. It is also your sense organ for touch — it lets you feel hot, cold, soft, rough, and many other things.
 
 ## How It's Best Learned
-Have children feel different textures (sandpaper, cotton, ice, warm water) and describe what they notice. Use magnifying glasses to look at skin up close. Compare how sensitive different body parts are (fingertips vs. elbows).
+Ask before you touch, and take no for an answer. Use hands, arms, knees and feet only. Leave out sore skin, and stop at once when either of you says stop.
+
+1. Your child closes their eyes. Touch an arm or hand lightly once, and your child points to the place. Then swap.
+2. Press with a finger, then stroke with a cloth. Ask, "What was different?"
+3. Put one drop of water on the hand and one on a paper towel. Skin keeps water out, and paper soaks it up. Use water no warmer than the hand. Wipe up spills.
+4. Hide a short thread under thin paper. Feel for it with an elbow, then with a fingertip. Which tells more? Thread is a choking risk for a child under 3 or one who mouths things, so put it away after.
+5. A toy says skin is only a shirt. What can skin do that a shirt cannot? It feels, it grows, small scrapes mend.
+
+Look closely at lines and tiny hairs. Use a magnifying glass only indoors, out of sunlight, since it can turn sunlight into a burning spot.
+
+If your child has no words, offer two: pressing or stroking, cold or warm. No hot water, and no ice left on skin. If your child dislikes being touched, let them touch you or a toy.
 
 ## Common Misconceptions
-Children often think skin is just a covering, like clothing, and do not realize it is alive and growing. Some children do not know that skin is the body's largest organ.
+- Your child says skin is like clothes. It does cover us. Ask what a shirt cannot do: feel, grow and mend.
+- Your child thinks a scrape will stay for ever, or that their insides will fall out. Show a place that healed. Most small scrapes mend. Wash and cover this one.
+- Your child thinks only hands can feel. With their eyes closed, touch an arm or a knee lightly.
+- Your child thinks skin color is paint, dirt or something you catch. Say people are born with many skin colors, all of them ordinary. It does not wash off and nobody catches it.
+- Your child thinks a thing that looks cool is safe to touch. Say a pan, or a slide in the sun, can be hot with nothing to show for it. Ask a grown-up first. For a real burn, use cool running water at once, with no ice, and get medical advice.
 
 ## Questions
 
@@ -38,8 +52,8 @@ Children often think skin is just a covering, like clothing, and do not realize 
 - question: "Why is skin important for your body?"
   type: multiple-choice
   options:
-    - "It only makes you look nice"
-    - "It protects what is inside your body and lets you feel things"
+    - "It is only there to make you look nice"
+    - "It protects your insides and lets you feel"
     - "It helps you breathe"
     - "It holds your food inside"
   answer: 1
@@ -48,7 +62,7 @@ Children often think skin is just a covering, like clothing, and do not realize 
 - question: "Your fingertips can feel more detail than your elbows."
   type: true-false
   answer: true
-  explanation: "Your fingertips have many more touch sensors packed close together than your elbows do. That is why you use your fingers to feel things — they are much better at noticing small differences in texture, shape, and temperature."
+  explanation: "Fingertips have many more touch sensors close together than elbows, so they can feel smaller things. Try it with a thread under thin paper. That is one reason we use fingers to find out how things feel."
 
 - question: "Name two things your skin can help you feel."
   type: short-answer
@@ -58,8 +72,8 @@ Children often think skin is just a covering, like clothing, and do not realize 
 
 ## Explainer
 
-Your skin is everywhere on your body — it wraps around you from the top of your head to the tips of your toes. It is actually the biggest organ you have. Skin is like a stretchy, waterproof suit that keeps the insides of your body safe from dirt, germs, and bumps.
+Skin covers the outside of your body from head to toes. It is one of the biggest parts of the body. It stretches when you move, and it helps keep water and germs out. It is not like clothes: it is alive, it grows with you, and small scrapes usually mend. Skin comes in many colors.
 
 But skin does much more than just protect you. It is packed with tiny sensors that let you feel things. Some sensors notice temperature — they tell you when something is hot or cold. Other sensors notice pressure — they tell you when something is pressing against you or when someone gives you a hug. Still other sensors notice pain, which is your body's warning system that something might be hurting you.
 
-Some parts of your body have more sensors than others. Your fingertips are loaded with sensors — that is why you use your fingers to explore how things feel. Try touching a soft blanket with your fingertip and then with your elbow. Your fingertip notices much more detail. Your lips and the bottoms of your feet also have lots of sensors. This is why a tiny pebble in your shoe feels so uncomfortable — your foot is very good at noticing things.
+Some parts of your body feel small things better than others. Your fingertips and lips have many touch sensors close together, and your back and arms have fewer. That is one reason we use fingers to find out how things feel. Try it: feel for a short thread under thin paper with an elbow, then with a fingertip. The fingertip usually finds it more easily.

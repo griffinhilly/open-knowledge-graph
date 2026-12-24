@@ -1,0 +1,155 @@
+{
+ "title": "Dance and movement",
+ "intro": "Your child is learning that a body can show what something is like, not only what it looks like. A sound can give an idea, standing still can be part of a dance, moves in a row can tell a story, and a dance can be done again.",
+ "errors": {},
+ "tasks": {
+  "move-the-way-it-is": {
+   "title": "Move the way it is",
+   "materials": "You need nothing but space.",
+   "setup": "Clear the floor of rugs that slide. Today, {how}.",
+   "say": "\"How would {thing} dance?\" Wait. Join in with your own way, not your child's way. Then: \"What else could dance?\"",
+   "watch": [
+    {
+     "see": "Finds a move and changes it.",
+     "means": "The idea is turning into movement.",
+     "next": "Say what you see, such as, \"That was slow, then sudden.\""
+    },
+    {
+     "see": "Copies you.",
+     "means": "A common way to start.",
+     "next": "Stop, and ask, \"What does yours do next?\""
+    },
+    {
+     "see": "Watches, or says no.",
+     "means": "Watching can be joining in.",
+     "next": "Go on for a little by yourself, then let it be."
+    },
+    {
+     "see": "Runs and shouts.",
+     "means": "The body wanted something big.",
+     "next": "Clear more room, or go outdoors. Then ask how it would dance when tired."
+    }
+   ],
+   "safety": "Clear the floor, and stay away from stairs, hard corners and hot things. Use bare feet or shoes, with no socks on smooth floors. Stop spinning before anyone is dizzy. Keep your eyes open, and stop when your child wants.",
+   "values": {
+    "a leaf the wind will not leave alone": "a leaf that the wind keeps tossing"
+   }
+  },
+  "what-does-this-sound-want": {
+   "title": "What the sound wants",
+   "materials": "Today's sound is {sound}.",
+   "setup": "Clear the floor of rugs that slide. Keep it quiet enough to talk over.",
+   "say": "\"Listen first. What does your body want to do with this?\" Wait. Later, let the sound stop, or change to another one. If you cannot stop it, hum something different. \"And now?\"",
+   "watch": [
+    {
+     "see": "Changes the move when the sound changes.",
+     "means": "Your child may be listening while moving.",
+     "next": "Let your child make the sound while you move."
+    },
+    {
+     "see": "Keeps the same move for everything.",
+     "means": "It may be a favorite. Music does not have to be followed.",
+     "next": "Enjoy it. Try two sounds that are very different."
+    },
+    {
+     "see": "Stands still and listens.",
+     "means": "Still is one of the choices.",
+     "next": "Ask nothing, and sway a little beside your child."
+    },
+    {
+     "see": "Covers ears or goes away.",
+     "means": "It may be too loud or too much.",
+     "next": "Make it quieter, move away from it, or stop."
+    }
+   ],
+   "safety": "Clear the floor, and stay away from stairs, hard corners and hot things. Use bare feet or shoes, with no socks on smooth floors. Keep the sound low, with nothing loud near ears. With rain or traffic, listen from indoors with the window shut. Keep your eyes open, and stop when your child wants."
+  },
+  "be-my-mirror": {
+   "title": "Be my mirror",
+   "materials": "You need nothing but space.",
+   "setup": "Be a little more than an arm's length apart, {place}.",
+   "say": "\"I am your mirror. Move slowly. I will copy you.\" After a while: \"Now you are the mirror.\" Last, you both move. \"Nobody says who leads.\"",
+   "watch": [
+    {
+     "see": "Moves slowly and watches whether you keep up.",
+     "means": "Your child may be thinking about the partner.",
+     "next": "Ask, \"Can you trick the mirror with a tiny move?\""
+    },
+    {
+     "see": "Moves too fast to follow.",
+     "means": "It is exciting to lead.",
+     "next": "Say, \"This mirror is old and slow.\""
+    },
+    {
+     "see": "Uses the other arm from the one that faces yours.",
+     "means": "In a mirror it is the arm straight across. Both ways are fine here.",
+     "next": "No need to correct. Hold up one hand and let your child touch it with the one across."
+    },
+    {
+     "see": "Makes up new moves instead of following.",
+     "means": "Your child would rather lead.",
+     "next": "Follow your child, and try the swap another day."
+    }
+   ],
+   "safety": "Clear the floor, and stay away from stairs, hard corners and hot things. Keep faces far enough apart not to bump. Use bare feet or shoes, with no socks on smooth floors. Use no rugs that slide. Keep your eyes open, and stop when your child wants."
+  },
+  "a-story-with-no-words": {
+   "title": "A story without words",
+   "materials": "You need nothing but space.",
+   "setup": "Clear the floor. You watch first, then you swap.",
+   "say": "\"Can your body tell how {story}? Use no words.\" Wait. Then say what you saw, not how good it was. Swap: you dance one, and your child tells what they saw.",
+   "watch": [
+    {
+     "see": "Shows a beginning, a change and an end.",
+     "means": "The moves tell a story in order.",
+     "next": "Ask, \"What happens after that?\""
+    },
+    {
+     "see": "Shows only the most exciting part.",
+     "means": "That part may be the story.",
+     "next": "Ask, \"How did it get there?\""
+    },
+    {
+     "see": "Tells it in words as well.",
+     "means": "Words help to plan.",
+     "next": "Say, \"Now once more. I will hear it with my eyes.\""
+    },
+    {
+     "see": "Changes the story.",
+     "means": "Now it belongs to your child.",
+     "next": "Ask for the new one again."
+    }
+   ],
+   "safety": "Clear the floor, and stay away from stairs, hard corners and hot things. Use bare feet or shoes, with no socks on smooth floors. Keep your eyes open, and stop when your child wants."
+  },
+  "a-dance-to-keep": {
+   "title": "A dance to keep",
+   "materials": "You need nothing but space.",
+   "setup": "Clear the floor. Today you dance {where}.",
+   "say": "\"Let us make up a dance with {n} moves. You choose the first one.\" Your child chooses, or you take turns. Do the moves in a row, then again. \"Is it the same dance?\" Your child gives it a name.",
+   "watch": [
+    {
+     "see": "Does the moves again in the same order.",
+     "means": "Your child may be holding the dance in mind.",
+     "next": "Ask, \"How should it end?\""
+    },
+    {
+     "see": "Does the moves in a new order.",
+     "means": "A new dance from the same moves.",
+     "next": "Ask, \"Which one shall we keep?\""
+    },
+    {
+     "see": "Makes a new move every time.",
+     "means": "Inventing is more fun than keeping.",
+     "next": "Name each move aloud as it comes, then try the last two again."
+    },
+    {
+     "see": "Forgets one.",
+     "means": "Remembering takes practice.",
+     "next": "Do it together, and say the names while you move."
+    }
+   ],
+   "safety": "Clear the floor, and stay away from stairs, hard corners and hot things. Use bare feet or shoes, with no socks on smooth floors. Use no rugs that slide. Keep your eyes open, and stop when your child wants."
+  }
+ }
+}

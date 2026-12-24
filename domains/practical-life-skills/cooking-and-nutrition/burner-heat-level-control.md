@@ -23,59 +23,88 @@ status: validated
 # Controlling Burner Heat Levels
 
 ## Core Idea
-Electric and gas stovetops have multiple heat settings: high (maximum heat), medium-high, medium, medium-low, and low (minimum heat). Different cooking tasks require different heat levels—high heat for boiling water or searing meat, low heat for simmering or melting chocolate. Learning to adjust heat quickly prevents burning and helps you control cooking speed and outcomes.
+Electric and gas stovetops have multiple heat settings: high (maximum heat), medium-high, medium, medium-low, and low (minimum heat). Different cooking tasks require different heat levels—high heat for bringing water to a boil, low heat for a simmer or for melting chocolate. Oil on high heat can smoke and catch fire within minutes, so nobody walks away from it. Learning to adjust heat quickly prevents burning and helps you control cooking speed and outcomes.
 
 ## How It's Best Learned
-Put a pot of water on each heat level and time how long it takes to boil. Observe the difference between a rolling boil (vigorous bubbles) at high heat versus a simmer (gentle bubbles) at low heat. Practice adjusting heat quickly while cooking various dishes.
+You learn this on paper. A grown-up turns the knob, stirs and handles anything hot.
 
+1. Draw a stove from above, with four burners and four knobs. Point to the knob for each burner. Mark off, low, medium and high.
+2. Write a cook's notes on slips: no bubbles, small bubbles on the bottom, a simmer (a few bubbles keep breaking at the top), a rolling boil (large bubbles that stirring does not stop). Mix them and put them in order.
+3. Give orders to somebody who plays a cook at a box. The cook says, "Black outside and raw inside." You say, "Less heat." The cook says, "Pale and wet." You say, "More heat, and less food in the pan." The cook says, "The oil is smoking." You say, "Burner off, and leave the pan there."
+4. Say why a burner and a pan are still hot after the knob is at off.
+
+**A small fire in a pan.** A grown-up turns the burner off if it can be reached safely, slides a lid or baking sheet on from the side and leaves it on until the pan is cold. The grown-up never uses water and never carries the pan. A child gets out and shouts.
+
+**Smoke, or a fire that is bigger or not out at once.** Everybody gets out at once, takes nothing and shuts doors behind them. Feel a shut door with the back of your hand. If it is hot or has smoke behind it, it stays shut: use another way out. If there is no other way out, stay behind the shut door, call 911 and signal at the window. Crawl low under smoke only if that is the only way out. Go to the meeting place, call 911 from outside and never go back in.
+
+**A smell of rotten eggs or a hiss of gas.** Everyone goes out at once. Touch no switch, light no flame, use no phone inside. Call 911 or the gas company from well away outside. Go back only when they say so.
+
+**A burn.** Get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in.
+
+Outside the US, use your own emergency number.
 ## Common Misconceptions
-- Higher heat always means faster cooking (though heat matters, food size and depth affect speed; high heat can burn the outside before the inside cooks). - Once you set the heat, you shouldn't adjust it (experienced cooks constantly adjust heat during cooking). - All burners heat at the same rate (back burners, different stove models, and uneven heating require testing).
+- You may think high heat is always faster. The outside burns while the middle is raw.
+- You may think harder boiling is hotter. Water in an open pot stays at its boiling point, about 212°F (100°C) near the sea, and more heat only makes more steam.
+- You may set the knob once and leave it. Cooks turn it many times.
+- You may think medium is the same on every stove. Go by bubbles, sound and color.
+- You may think a burner is cool when it does not glow. It can burn for a long time.
+- You may think smoking oil only smells. It is close to catching fire, so the cook turns the burner off.
 
 ## Questions
 
 ```yaml
-- question: "You're making a cream sauce and set the burner to high to finish it faster. What most likely happens?"
+- question: "A cook turns the burner to high to finish a cream sauce faster. What can easily happen?"
   type: multiple-choice
   options:
-    - "The sauce cooks perfectly — high heat always produces better results faster."
-    - "The sauce takes longer because extra heat interferes with cooking chemistry."
-    - "The sauce burns, curdles, or separates — cream and fat break at high temperatures."
-    - "Nothing changes — a sauce's temperature is controlled by its ingredients, not the burner."
-  answer: 2
-  explanation: "Cream sauces require low, controlled heat because fat and dairy proteins break down when overheated, causing scorching, curdling, or separation. 'Higher heat always cooks faster' is a common misconception — for delicate foods, the mismatch between the food's heat tolerance and the energy input causes failure, not speed."
-
-- question: "Why does a cold, wet piece of chicken placed in a lukewarm pan come out pale and steamed rather than browned?"
-  type: multiple-choice
-  options:
-    - "Because chicken needs cold pans to develop its best texture."
-    - "Because surface moisture keeps the chicken's temperature below 212°F until it evaporates — browning cannot start until then, and a lukewarm pan cannot drive that moisture off fast enough."
-    - "Because low heat always produces better texture in poultry."
-    - "Because the Maillard reaction happens at any temperature above freezing."
+    - "It gets smoother than before"
+    - "It burns or turns lumpy"
+    - "It takes much longer than on low"
+    - "It cools down in the middle"
   answer: 1
-  explanation: "The Maillard reaction — which creates the brown crust and rich flavor — only occurs above about 280°F. Water keeps a food's surface below 212°F until it fully evaporates. A high-heat pan drives off surface moisture rapidly, then the temperature climbs and browning begins. A lukewarm pan evaporates moisture slowly, so the chicken steams in its own liquid and never gets hot enough to brown."
+  explanation: "High heat scorches the milk at the bottom and can make its proteins clump. Low heat and stirring keep it smooth."
 
-- question: "An experienced cook adjusts the burner heat multiple times while making a single dish."
+- question: "Cold, wet chicken goes into a barely warm pan and comes out pale. Why?"
+  type: multiple-choice
+  options:
+    - "Chicken never turns brown"
+    - "It stayed too wet to brown"
+    - "The pan was far too hot that day"
+    - "It needed no fat at all"
+  answer: 1
+  explanation: "While the surface is wet it stays near the boiling point of water, 212°F (100°C). Browning gets going well above that, from about 280°F (140°C). A grown-up dries the chicken with a paper towel, throws the towel away, washes their hands and heats the pan first. Pale or brown, chicken is done only at 165°F (74°C) inside."
+
+- question: "Good cooks turn the knob many times while they make one dish."
   type: true-false
   answer: true
-  explanation: "Active heat management is what separates skilled from novice cooking. A pasta dish starts on high to boil water, drops to medium to maintain the boil without boiling over, and may go lower when adding sauce. A steak starts high for searing, then lowers to finish cooking through without burning. Setting the heat once and walking away is a beginner mistake."
+  explanation: "Pasta water starts on high, then goes lower so that it does not boil over. The food tells you when: look, listen and smell. If nobody watches the pan, food can burn."
 
-- question: "Using higher heat always makes food cook faster."
+- question: "Higher heat always gets a meal on the table sooner without harm."
   type: true-false
   answer: false
-  explanation: "This is the most common heat-management misconception. While high heat transfers energy faster, many foods (cream sauces, chocolate, eggs, fish) burn, curdle, or break before they finish cooking at high temperatures. The actual time to a successfully finished dish depends on matching the right heat level to the food's tolerance — not maximizing heat."
+  explanation: "High heat brings water to a boil sooner, but it does not make boiling water hotter. It burns the outside of thick or delicate food before the middle is ready, and burned food must be made again."
 
-- question: "Why is it important to adjust heat throughout cooking rather than setting the burner once at the start?"
+- question: "Why do cooks change the heat while they cook, and not set it once?"
   type: short-answer
-  answer: "Different stages of the same recipe need different amounts of heat. For example, you need high heat to bring water to a boil quickly, but then reduce to medium to maintain the boil without overflowing. You sear meat on high to trigger browning, then lower the heat to cook the interior through without burning the surface. The goal is to match the rate of energy transfer to what the food can handle at each stage. Active adjustment gives you control over both speed and outcome."
-  explanation: "This reflects the key shift from passive heat use (set and hope) to active management (adjust throughout). Understanding that each cooking stage has an optimal heat level turns stovetop cooking from guesswork into a series of deliberate decisions."
+  answer: "Each part of the cooking needs its own heat. High heat brings water to a boil, and less heat keeps it from boiling over. Browning needs strong heat, and then lower heat cooks the middle before the outside burns."
+  explanation: "The cook turns the knob a little, waits and looks again. The pan needs time to answer."
 ```
 
 ## Explainer
 
-Think of a stovetop burner like a volume knob. The heat settings — high, medium-high, medium, medium-low, low — control how much energy per second is transferred into your pan. High heat floods the pan with energy quickly; low heat feeds it slowly. What matters for cooking is matching that energy rate to what your food needs. The wrong match is the root cause of most stovetop cooking failures: too high and the outside burns before the inside cooks; too low and nothing caramelizes or sears, leaving food pale and steamed-tasting.
+The knob is like a faucet for heat. High lets a lot into the pan at once. Low lets in a little.
 
-Each heat level has a visual signature in water. **High heat** produces a **rolling boil** — vigorous, churning bubbles that cannot be stirred away. **Medium heat** produces a lively but steadier boil. **Low heat** produces a **simmer** — small, lazy bubbles that just break the surface occasionally. Learning to recognize these states by eye is one of the most transferable skills in cooking, because recipes written for any stove or any country describe the desired state (boil, simmer, gentle simmer) and you match your dial to it.
+You can read the signs and say what the cook should do. A grown-up turns the knob, stirs and handles hot water.
 
-Searing and browning need high heat because the **Maillard reaction** — the chemical process that creates the brown crust and rich flavor on meat, bread, and vegetables — only occurs above about 280°F (140°C). Water in food keeps its surface below 212°F until it evaporates. High heat drives that surface moisture off quickly, then the temperature rises and browning begins. If you put cold, wet chicken into a lukewarm pan, the moisture steams the meat before browning can happen. Conversely, melting chocolate or making a delicate sauce requires low heat because sugar and fat burn or break at high temperatures and you want gentle, controllable warmth.
+With too much heat, food turns black outside while the middle is still raw. With too little heat, food stays pale and wet.
 
-The key habit experienced cooks develop is **active heat management**: adjusting the dial throughout cooking rather than setting it once and walking away. You start pasta water on high to bring it to a boil quickly, then reduce to medium to maintain the boil without boiling over. You sear a steak on high, then lower heat to finish cooking through without burning the exterior. Every recipe is a series of deliberate temperature transitions, and mastering the dial is what makes those transitions intentional rather than accidental.
+Water shows the heat better than the knob. In a simmer, a few small bubbles keep breaking at the top. In a rolling boil, large bubbles keep coming even when someone stirs. To go from a boil to a simmer, a grown-up turns the knob down.
+
+Water in an open pot does not get hotter when the knob goes higher. It only makes more steam, so pasta cooks no faster. Steam burns, so a grown-up tilts the lid away. If pasta water foams up, the grown-up turns the heat down. A lid would trap the steam and make it boil over faster.
+
+Wet food cannot get hotter than boiling water, so it cannot brown yet. More heat boils the water off, and then the food browns. That is why mushrooms sitting in water need more heat, and dry food browns sooner.
+
+Chocolate and milk burn easily. They need low heat and stirring all the time.
+
+A cook turns the knob many times. The cook makes a small change, waits and looks again.
+
+Oil needs a grown-up's eyes the whole time. If oil smokes, the grown-up turns the burner off, leaves the pan where it is and never uses water. If the doorbell or phone rings while something fries, the burner goes off first.

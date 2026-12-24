@@ -1,0 +1,470 @@
+{
+ "topic": "light-and-shadow",
+ "understand": {
+  "two": "there are two shadows: one on the thing itself (form shadow) and one that it throws on other things (cast shadow)",
+  "parts": "highlight, light side, middle tone, form shadow with its darkest band (core shadow), reflected light, cast shadow, contact shadow",
+  "dark": "on the thing itself the core shadow is the darkest band; the narrow place where thing and table touch is often darker still",
+  "place": "the cast shadow tells where the lamp is and whether a thing stands or floats",
+  "names": "books differ a little in the names"
+ },
+ "can": {
+  "names": {
+   "claim": "recognize",
+   "does": "knows the parts by name"
+  },
+  "predict": {
+   "claim": "explain",
+   "does": "foresees what moves when the lamp or the table changes"
+  },
+  "map": {
+   "claim": "produce",
+   "does": "finds and marks the parts on a real thing"
+  },
+  "float": {
+   "claim": "transfer",
+   "does": "uses the cast shadow to make a drawn thing stand or float"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes a word that is close to the right one",
+   "suggests": "may not yet see what sets the two apart",
+   "next": "ask: what is the same about the two, and what is different?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes a word far from the right one",
+   "suggests": "may not know the word yet, or may be guessing",
+   "next": "show the thing itself and say its name"
+  },
+  "toward-the-lamp": {
+   "looks": "puts the shadow on the side of the lamp",
+   "suggests": "may not think of the thing as standing in the way",
+   "next": "lay a pencil from the lamp to the thing: where does it go on?"
+  },
+  "forgets-the-bounce": {
+   "looks": "leaves out the light that comes back",
+   "suggests": "may think that light comes only straight from the lamp",
+   "next": "hold white paper near the dark side"
+  },
+  "glues-the-shadow-on": {
+   "looks": "keeps the shadow at the foot of the thing",
+   "suggests": "may think a shadow always touches its thing",
+   "next": "lift a ball off the table under a lamp"
+  },
+  "turns-the-length-round": {
+   "looks": "mixes up long and short shadows",
+   "suggests": "may not have tried high and low light",
+   "next": "move a lamp up and down over a cup"
+  }
+ },
+ "lines": {
+  "part": "a ball lies on a table, one lamp shines on it. which part is meant?",
+  "part.light": "this is the lamp itself, or a place on the ball that its light reaches directly",
+  "part.on": "this lies on the ball itself, on the side turned away from the lamp",
+  "part.off": "this lies on the table, where the ball is in the way of the light",
+  "part.back": "this light comes back from the table or from something near by",
+  "move.left": "where does the ball throw its shadow?",
+  "move.left.why": "the ball is in the way of the light, so the dark place is on the far side",
+  "move.high": "what happens to the shadow on the table?",
+  "move.high.why": "light from high up is blocked only close to the cup",
+  "move.low": "what happens to the shadow on the table?",
+  "move.low.why": "low light is blocked far across the table, as in the evening outside",
+  "move.lift": "what does the shadow on the table do?",
+  "move.lift.why": "ball and shadow no longer touch; so the eye sees that the ball is in the air",
+  "move.black": "what happens on the dark side of the ball?",
+  "move.black.why": "black paper sends back hardly any light, so less gets into the shadow",
+  "move.white": "what happens there?",
+  "move.white.why": "the paper sends lamp light back into the shadow",
+  "move.wrong": "what does not fit?",
+  "move.wrong.why": "the bright spot says: lamp on the left; then the shadow has to fall to the right",
+  "move.float": "what does the ball seem to do?",
+  "move.float.why": "when ball and shadow do not touch, the ball seems to be in the air",
+  "move.turn": "what happens to the dark side of the cup?",
+  "move.turn.why": "the dark side is always the one turned away from the lamp"
+ },
+ "tasks": [
+  {
+   "id": "name-that-part",
+   "can": "names",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "params": {
+    "ask": "part",
+    "pairs": [
+     {
+      "q": "The small, brightest spot on a shiny ball",
+      "a": "Highlight",
+      "near": [
+       "Light side",
+       "Reflected light"
+      ],
+      "w": "light"
+     },
+     {
+      "q": "A tiny mirror picture of the lamp on the ball",
+      "a": "Highlight",
+      "near": [
+       "Reflected light",
+       "Light side"
+      ],
+      "w": "light"
+     },
+     {
+      "q": "The whole half of the ball that the lamp shines on",
+      "a": "Light side",
+      "near": [
+       "Highlight",
+       "Form shadow"
+      ],
+      "w": "light"
+     },
+     {
+      "q": "The whole half of the ball that is turned away from the lamp",
+      "a": "Form shadow",
+      "near": [
+       "Cast shadow",
+       "Light side"
+      ],
+      "w": "on"
+     },
+     {
+      "q": "The darkest band on the ball itself",
+      "a": "Core shadow",
+      "near": [
+       "Contact shadow",
+       "Cast shadow"
+      ],
+      "w": "on"
+     },
+     {
+      "q": "The dark shape that the ball throws on the table",
+      "a": "Cast shadow",
+      "near": [
+       "Form shadow",
+       "Core shadow"
+      ],
+      "w": "off"
+     },
+     {
+      "q": "It slides over the table when the lamp moves",
+      "a": "Cast shadow",
+      "near": [
+       "Form shadow",
+       "Contact shadow"
+      ],
+      "w": "off"
+     },
+     {
+      "q": "The thin, very dark line where ball and table touch",
+      "a": "Contact shadow",
+      "near": [
+       "Core shadow",
+       "Cast shadow"
+      ],
+      "w": "off"
+     },
+     {
+      "q": "It vanishes as soon as the ball is lifted a little",
+      "a": "Contact shadow",
+      "near": [
+       "Cast shadow",
+       "Form shadow"
+      ],
+      "w": "off"
+     },
+     {
+      "q": "A faint glow low on the dark side of the ball, from the white table",
+      "a": "Reflected light",
+      "near": [
+       "Highlight",
+       "Light side"
+      ],
+      "w": "back"
+     },
+     {
+      "q": "It turns reddish when the table is covered with red paper",
+      "a": "Reflected light",
+      "near": [
+       "Highlight",
+       "Core shadow"
+      ],
+      "w": "back"
+     },
+     {
+      "q": "The lamp itself, in the words of artists",
+      "a": "Light source",
+      "near": [
+       "Highlight",
+       "Reflected light"
+      ],
+      "w": "light"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "move-the-lamp",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "move",
+    "items": [
+     {
+      "id": "left",
+      "show": "The lamp stands on the left of the ball.",
+      "a": "To the right",
+      "no": {
+       "To the left": "toward-the-lamp",
+       "All around it": "toward-the-lamp"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The lamp stood low at the side. Now you hold it high over the cup.",
+      "a": "It gets shorter.",
+      "no": {
+       "It gets longer.": "turns-the-length-round",
+       "It moves to the side where the lamp is.": "toward-the-lamp"
+      }
+     },
+     {
+      "id": "low",
+      "show": "The lamp shines from high above a cup. Now you hold it low at the side.",
+      "a": "It gets longer.",
+      "no": {
+       "It vanishes.": "turns-the-length-round",
+       "It gets shorter.": "turns-the-length-round"
+      }
+     },
+     {
+      "id": "lift",
+      "show": "A ball lies under a lamp. You lift it straight up by a hand's width.",
+      "a": "It comes apart from the ball.",
+      "no": {
+       "It stays stuck to the ball.": "glues-the-shadow-on",
+       "It climbs up with the ball.": "glues-the-shadow-on"
+      }
+     },
+     {
+      "id": "black",
+      "show": "A white ball lies on white paper. You swap the white paper for black.",
+      "a": "It gets darker.",
+      "no": {
+       "It gets lighter.": "forgets-the-bounce",
+       "Nothing: only the lamp counts.": "forgets-the-bounce"
+      }
+     },
+     {
+      "id": "white",
+      "show": "You hold white paper close to the dark side of a ball.",
+      "a": "It gets lighter.",
+      "no": {
+       "It gets darker.": "forgets-the-bounce",
+       "Nothing: the lamp has not moved at all.": "forgets-the-bounce"
+      }
+     },
+     {
+      "id": "wrong",
+      "show": "A drawing shows a ball with its bright spot at the upper left. Its shadow lies on the table to the left.",
+      "a": "The shadow is on the lamp's side.",
+      "no": {
+       "The bright spot should be black.": "forgets-the-bounce",
+       "Nothing.": "toward-the-lamp"
+      }
+     },
+     {
+      "id": "float",
+      "show": "In a drawing there is a gap of white table between a ball and its shadow. The lamp is above.",
+      "a": "Float",
+      "no": {
+       "Lie on the table": "glues-the-shadow-on",
+       "Roll toward the lamp": "toward-the-lamp"
+      }
+     },
+     {
+      "id": "turn",
+      "show": "The lamp goes from the left side of a cup to the right side.",
+      "a": "It is on the left now.",
+      "no": {
+       "It is on the right now.": "toward-the-lamp",
+       "It stays where it was.": "glues-the-shadow-on"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-map-of-the-shadows",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a plain white ball, such as a table tennis ball",
+      "find": "there is no hard line between the light side and the dark side"
+     },
+     {
+      "thing": "a matchbox-sized box covered in white paper",
+      "find": "each side has nearly one gray, with a hard line at the edge"
+     },
+     {
+      "thing": "an apple or a shiny ball",
+      "find": "a small bright spot with a sharp edge"
+     },
+     {
+      "thing": "a sheet of white paper, crumpled into a ball",
+      "find": "many small light sides and dark sides"
+     }
+    ]
+   },
+   "materials": "{thing} | one lamp at the side | white paper under it | a pencil | paper",
+   "setup": "dim the room; the lamp is higher than the thing",
+   "ask": "ask your child to find and point, not touching: the light side, the dark side, the shadow on the table, the darkest line where it touches the table, and a glow low on the dark side | bet: which one is the darkest of all? | then draw a map: outline, and a line around each part; write numbers and names in it, no shading | for you: {find}; darkest is most often the line where thing and table touch | then move the lamp to the other side: which lines on the map must be drawn anew?",
+   "watch": [
+    {
+     "see": "sees that the dark side is not all one dark",
+     "means": "sees light come back from the paper",
+     "next": "ask: what would black paper do?"
+    },
+    {
+     "see": "calls both shadows by one name",
+     "means": "most people do",
+     "next": "ask: which one could you wipe off the table by moving the thing?"
+    },
+    {
+     "see": "cannot find the glow",
+     "means": "the table is dark or the room too light",
+     "next": "push white paper right up to the thing"
+    },
+    {
+     "see": "wants to shade at once",
+     "means": "likes drawing",
+     "next": "map first; then use it to shade"
+    }
+   ],
+   "safety": "a flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles | clear the floor in a dim room | pencils and pens: point down when walking about"
+  },
+  {
+   "id": "stand-jump-fly",
+   "can": "float",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a ball",
+      "lamp": "right above"
+     },
+     {
+      "thing": "a frog",
+      "lamp": "right above"
+     },
+     {
+      "thing": "a box",
+      "lamp": "above and a bit to the left, so that the shadow lies a bit to the right"
+     }
+    ]
+   },
+   "materials": "paper | a pencil | a small ball and a lamp for trying",
+   "setup": "fold the paper in three; your child draws the same thing, {thing}, three times at the same height",
+   "ask": "say: the lamp is {lamp} | draw only shadows, change nothing else: in the first box it stands on the ground, in the second it hops just above it, in the third it flies high | try it first with the ball under the lamp: where does the shadow go when the ball goes up? | show the three to somebody: which one flies? | ask: what tells them, if the thing is the same three times? | for you: standing: shadow touches; hopping: a small gap; flying: a big gap",
+   "watch": [
+    {
+     "see": "only the gap tells the story",
+     "means": "uses the cast shadow as a clue",
+     "next": "ask: what if the ground goes downhill?"
+    },
+    {
+     "see": "draws the shadow stuck to the thing each time",
+     "means": "may think a shadow always touches",
+     "next": "lift the real ball and look at the table"
+    },
+    {
+     "see": "moves the thing instead",
+     "means": "another good clue",
+     "next": "now with the thing in place and only the shadow moved"
+    },
+    {
+     "see": "the flying shadow is softer and paler",
+     "means": "has looked well: with a big lamp it is",
+     "next": "ask: when is a shadow sharp?"
+    }
+   ],
+   "safety": "a flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles | pencils and pens: point down when walking about"
+  },
+  {
+   "id": "something-is-wrong-here",
+   "can": "predict",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mistake": "the bright spot on the upper left, the shadow on the ground also to the left",
+      "mend": "move the shadow to the right, or the bright spot to the right"
+     },
+     {
+      "mistake": "two trees side by side and the Sun at the left edge of the sheet: one shadow falls to the right, the other to the left",
+      "mend": "both shadows fall to the right, away from the Sun"
+     },
+     {
+      "mistake": "a box with one bright side and one dark side, and the shadow on the ground on the bright side",
+      "mend": "the shadow belongs on the dark side"
+     }
+    ]
+   },
+   "materials": "paper | a pencil | an eraser",
+   "setup": "you draw quickly, rough is fine: {mistake}",
+   "ask": "ask: something does not fit. what? | your child shows where the lamp or the Sun must be for each part | then mends it | for you: {mend}; there is more than one way | test with a cup and a lamp if you do not agree | then your child draws one with a mistake for you",
+   "watch": [
+    {
+     "see": "asks first where the light comes from",
+     "means": "has the right first question",
+     "next": "ask: how many lamps could make your first drawing right?"
+    },
+    {
+     "see": "says that there are two lamps",
+     "means": "clever, and possible",
+     "next": "ask: then how many shadows would each thing have?"
+    },
+    {
+     "see": "mends something else",
+     "means": "the slip is small",
+     "next": "ask: point with a pencil from the lamp through the thing: where does it land?"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | a flashlight or a cool LED lamp, never into eyes; cord where nobody trips; no candles | never look at the sun"
+  }
+ ],
+ "left_out": {
+  "shading a ball from light to dark": "shape-and-form and pencil-shading",
+  "where light comes from and how shadows grow": "light-sources-and-shadows",
+  "bounced light with colored paper": "pencil-shading has the card"
+ },
+ "sources": [
+  "https://www.proko.com/course-lesson/elements-of-light-and-shadow",
+  "https://courses.byui.edu/art110_new/art110/week06/Light_shadow.html"
+ ]
+}

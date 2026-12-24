@@ -1,0 +1,120 @@
+{
+ "title": "Choosing paper",
+ "intro": "Your child is learning that paper has bumps, weight and lasting power, and that these change what a tool can do on it.",
+ "errors": {
+  "blames-the-hand": {
+   "means": "Your child may not be thinking of the paper.",
+   "next": "Make the same mark on another paper."
+  },
+  "goes-by-the-look": {
+   "means": "Your child may not know what else counts.",
+   "next": "Feel, bend and hold the papers against the light."
+  },
+  "mixes-up-weight-and-tooth": {
+   "means": "Heavy and rough are both felt with the fingers.",
+   "next": "Find a thin rough paper and a thick smooth one."
+  },
+  "does-not-know-it-yet": {
+   "means": "It may be a guess.",
+   "next": "Try it on two scraps."
+  }
+ },
+ "tasks": {
+  "what-did-the-paper-do": {
+   "title": "What did the paper do?",
+   "about": "This checks whether your child can say what the paper did to a mark and which paper would help."
+  },
+  "one-tool-three-papers": {
+   "title": "One tool, three papers",
+   "materials": "You need {tool}, three papers from home (a glossy flyer, printer paper, {rough}) and a magnifying glass if you have one.",
+   "setup": "Cut a strip of each. Feel them with closed eyes and lay them from smooth to rough.",
+   "say": "Say, \"Make one patch on each with {tool}, always with the same pressure. Where will it look best, and where worst?\" Your child bets, then tries. Look very closely. Good to know: {tip}. Ask, \"What does the paper do to the mark? Which one would you choose for a tiny drawing, which for a stormy sky?\" Any choice with a reason counts.",
+   "watch": [
+    {
+     "see": "Says something like \"the bumps catch the color\".",
+     "means": "Your child has found the tooth, the tiny bumps of the paper.",
+     "next": "Ask, \"How could you make smooth paper rougher?\" Try crumpling it and smoothing it out."
+    },
+    {
+     "see": "Presses harder on the smooth one.",
+     "means": "Your child is trying to help.",
+     "next": "Say, \"Same hand on all three, or we test the hand.\""
+    },
+    {
+     "see": "Likes the fuzzy one.",
+     "means": "That is taste, and no mistake.",
+     "next": "Ask, \"What picture wants fuzzy lines?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Use the magnifying glass only indoors, out of the sun, and put it away after. Use blunt scissors, sitting down."
+  },
+  "hills-and-valleys": {
+   "title": "Hills and valleys",
+   "materials": "You need a thin paper and a thick one, both as big as a hand, clean water, a wide brush, masking tape and a tray or board.",
+   "setup": "Lay both side by side on the tray.",
+   "say": "Say, \"Paint the same three wet strokes on each. Which one will make hills?\" Your child bets, paints with water and looks from the side at table height. Wait until dry and ask, \"Do the hills stay?\" Say, \"Now find a way to stop it.\" One way is this: {cure}. Test it on a fresh thin piece. Ask, \"Which helped more, thicker paper or your cure?\"",
+   "watch": [
+    {
+     "see": "Names thickness and water.",
+     "means": "Your child sees both causes.",
+     "next": "Ask, \"What will happen with a very wet, thick one?\""
+    },
+    {
+     "see": "Finds that the thick one waves too.",
+     "means": "With enough water it does.",
+     "next": "Say, \"So thick helps, but is no promise.\""
+    },
+    {
+     "see": "Tears the thin one.",
+     "means": "Wet paper is weak.",
+     "next": "Wait until it is dry before lifting it."
+    }
+   ],
+   "safety": "Wipe wet floors. A grown-up lifts heavy books."
+  },
+  "half-in-the-sun": {
+   "title": "Half in the sun",
+   "materials": "You need {a}, thick cardboard, paper clips, tape and a sunny closed window.",
+   "setup": "Cover half with the cardboard and clip it. A second piece lies in a dark drawer.",
+   "say": "Say, \"It stays there for two weeks. What will you see when we take the cardboard off?\" Your child writes the bet and the date on the back. After two weeks compare the open half, the covered half and the one from the drawer. Good to know: {tip}. Ask, \"Why did we need the covered half? Where would you keep a drawing that has to last?\"",
+   "watch": [
+    {
+     "see": "Says that the covered half shows what it was before.",
+     "means": "Your child knows what a fair test needs.",
+     "next": "Ask, \"Was it the light or the warmth? How could you find out?\""
+    },
+    {
+     "see": "Finds that nothing has changed.",
+     "means": "There was little sun, or it is a lasting paper.",
+     "next": "Leave it two more weeks."
+    },
+    {
+     "see": "Wants to lift the cardboard every day.",
+     "means": "Your child is curious.",
+     "next": "Say, \"You may peek once, for a minute.\""
+    }
+   ],
+   "safety": "Keep the window closed. No climbing on the sill; a grown-up tapes. Paper clips are small pieces and a choking risk for a child under 3 or one who mouths things. Never look at the sun."
+  }
+ },
+ "lines": {
+  "paper.slide": "What is missing? Tap one. Then tap the check mark.",
+  "paper.slide.why": "Powder needs a surface with tooth, which means tiny bumps and hollows. Glossy paper has almost none.",
+  "paper.wave": "Which paper would stay flatter? Tap one. Then tap the check mark.",
+  "paper.wave.why": "Wet paper swells unevenly. Thick paper moves less and tape helps, though even thick paper can wave a little.",
+  "paper.nib": "What would help? Tap one. Then tap the check mark.",
+  "paper.nib.why": "A thin pen tip glides over a smooth surface and gets caught on bumps.",
+  "paper.blot": "Why? Tap one. Then tap the check mark.",
+  "paper.blot.why": "Soft paper sucks up ink. Drawing paper is treated so that the ink stays where you put it.",
+  "paper.yellow": "Which one has turned more yellow? Tap one. Then tap the check mark.",
+  "paper.yellow.why": "Newspaper is made from wood with little cleaning. What is left in it turns yellow in air and light.",
+  "paper.daily": "Which paper makes sense? Tap one. Then tap the check mark.",
+  "paper.daily.why": "Practice does not have to last. Good paper is for what you want to keep.",
+  "paper.rub": "Which paper would have lasted longer? Tap one. Then tap the check mark.",
+  "paper.rub.why": "Each rubbing takes fibers away. Thick, firm paper has more to give.",
+  "paper.grain": "What do the dots show? Tap one. Then tap the check mark.",
+  "paper.grain.why": "The crayon touches only the high places. That pattern is the tooth of the paper.",
+  "paper.number": "What does the bigger number tell you? Tap one. Then tap the check mark.",
+  "paper.number.why": "Gsm means grams per square meter. It tells weight, not roughness or color."
+ }
+}

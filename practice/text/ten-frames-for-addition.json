@@ -1,0 +1,61 @@
+{
+ "title": "Adding with ten frames",
+ "intro": "Your child is learning that a full row is five and a full frame is ten, so a number can be seen without counting each one. A full ten and some more is easy to name, such as ten and three, thirteen.",
+ "errors": {
+  "one-off": {"means": "Your child may have miscounted a row, or lost one when going past ten.", "next": "Lay it out in a frame, where a full row is five, and count on from there."},
+  "counts-the-empty-ones": {"means": "Your child may have heard \"how many are missing\".", "next": "Put a finger on a dot and ask, \"How many of these?\""},
+  "other-way-round": {"means": "Your child may have taken away.", "next": "Lay out both groups and say, \"All of these together.\""},
+  "repeats-a-number": {"means": "Your child may stop after one group.", "next": "Fill one frame, then ask, \"And who is still outside?\""}
+ },
+ "tasks": {
+  "quick-look": {"title": "Quick look",
+   "materials": "A sheet of paper with two rows of five big boxes, each about 2 inches wide, so that five fit on the long side. {n} counters too big to swallow, such as paper circles drawn round a cardboard toilet-paper tube, and a cloth.",
+   "setup": "Before your child looks, fill the top row and go on in the bottom row until there are {n}. Put the cloth over them.",
+   "say": "\"Look fast.\" Lift the cloth for about two seconds and cover again. Ask, \"How many did you see? How did you see it?\" Then lift and check. The answer is {n}: a full row of five and {k} more. The number of empty boxes is {f}.",
+   "watch": [
+    {"see": "Says {n}, seeing five and some more.", "means": "Your child may be using the full row.", "next": "Ask, \"How many boxes were empty?\""},
+    {"see": "Says {n}, going by the empty boxes.", "means": "Your child may be using the full frame of ten.", "next": "Ask, \"How many are in the bottom row?\""},
+    {"see": "Says {k} or {f}.", "means": "Your child may be telling the bottom row, or the empty boxes.", "next": "Ask, \"And the whole frame?\" Then look once more."},
+    {"see": "Starts to count and runs out of time.", "means": "Counting is a right way that needs longer.", "next": "Leave it open, count, then say together, \"A row is five.\""},
+    {"see": "Is one off.", "means": "A short look is hard.", "next": "Look again, a little longer."}
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use things too big to swallow. Put no cloth over a face. You cut the circles and put the scissors away after. Keep paper circles out of mouths."},
+  "tidy-the-frame": {"title": "Tidy the frame",
+   "materials": "A sheet of paper with two rows of five big boxes, each about 2 inches wide, so that five fit on the long side. You also need {n} counters too big to swallow, such as paper circles drawn round a cardboard toilet-paper tube.",
+   "setup": "Lay the counters in the frame with gaps between them: {start}.",
+   "say": "\"Can you see at once how many there are?\" Then say, \"Move them so we could tell without counting. You choose how.\" Ask, \"How many now? Did the number change?\" There are still {n}. One good way is a full top row, with the others below it from the left.",
+   "watch": [
+    {"see": "Fills one row first.", "means": "Your child may be using five as something to see at once.", "next": "Ask, \"What would nine look like? Tell me before you lay it.\""},
+    {"see": "Makes another neat pattern, such as pairs, or sees the number before moving any, such as three and three.", "means": "That is right, and a good way too.", "next": "Test it: you look for two seconds and say the number."},
+    {"see": "Counts them all again afterward.", "means": "Your child is still finding out that the number stays.", "next": "Ask first, \"Did any come or go?\""},
+    {"see": "Thinks there are more or fewer now.", "means": "Your child may be going by how much space they take.", "next": "Move them back to where they lay, then tidy again. Say, \"The same ones. None came and none left.\""},
+    {"see": "Makes a picture out of them.", "means": "The counters invite it.", "next": "Admire it, then ask, \"Can the frame tell us how many are in your picture?\""}
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use things too big to swallow. You cut the circles and put the scissors away after. Keep paper circles out of mouths."},
+  "how-many-move-over": {"title": "How many move over",
+   "materials": "Two sheets of paper, each with two rows of five big boxes, plus {a} dark and {b} light counters too big to swallow, such as paper circles drawn round a cardboard toilet-paper tube. Make the boxes about 2 inches wide, so that five fit on the long side.",
+   "setup": "Put the dark counters in the first frame and the light ones in the second.",
+   "say": "\"{a} and {b} more.\" Ask for a bet: \"How many light ones have to move over to fill the first frame?\" Your child moves them. Ask, \"What is in each frame now? How many altogether?\" The number that moves over is {m}, and the number that stays is {l}. That makes ten and {l}, {t}.",
+   "watch": [
+    {"see": "Looks at the empty boxes and tells you {m} before moving any.", "means": "Your child may see what is missing to ten.", "next": "Ask, \"Could you do it with the frames out of sight?\""},
+    {"see": "Moves them one at a time until the frame is full.", "means": "It is a good way to find out.", "next": "At the end ask, \"How many moved? How many stayed?\""},
+    {"see": "Tries to move all {b} and looks for room.", "means": "Your child may want to put them all together.", "next": "Say, \"Only ten fit here. The others wait in the second frame.\""},
+    {"see": "Counts all of them from one and says {t}.", "means": "It is right, and a sure way.", "next": "Ask, \"Could the full frame save you some counting?\""},
+    {"see": "Says {b} for the ones that stay.", "means": "Your child may still be thinking of the number at the start.", "next": "Count the light counters that are still in the second frame."}
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use things too big to swallow. You cut the circles and put the scissors away after. Keep paper circles out of mouths."},
+  "toy-counts-some-twice": {"title": "Toy counts twice",
+   "materials": "A soft toy, two sheets of paper, each with two rows of five big boxes, plus {a} dark and {b} light counters too big to swallow, such as paper circles drawn round a cardboard toilet-paper tube. Make the boxes about 2 inches wide, so that five fit on the long side.",
+   "setup": "Put the dark counters in the first frame and the light ones in the second. Have the toy move light ones over until the first frame is full. The number it moves is {m}, and the number left in the second frame is {l}.",
+   "say": "Toy says, \"Here is ten. And {b} came to it. So it is {says}.\" Ask, \"What do you tell Toy? How can you show it?\" The answer is {t}. Of the {b}, the number already in the ten is {m}, so only {l} more are outside it.",
+   "watch": [
+    {"see": "Shows the light counters inside the full frame.", "means": "Your child may see that they are counted already.", "next": "Ask, \"How many would it be if one more came?\""},
+    {"see": "Counts everything and says {t}.", "means": "It is a sure way to test Toy.", "next": "Ask, \"Which ones did Toy count two times?\""},
+    {"see": "Agrees with Toy.", "means": "Ten and {b} sounds right.", "next": "Put them back as at the start, {a} and {b}. Count, move them again and ask, \"Did any come?\""},
+    {"see": "Says that Toy should not have moved any.", "means": "Leaving them works too.", "next": "Count that way, then the other, and ask if it is the same number."}
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use things too big to swallow. You cut the circles and put the scissors away after. Keep paper circles out of mouths."},
+  "how-many-in-the-frame": {"title": "In the frame", "about": "This checks whether your child can tell how many are in a frame."},
+  "over-the-ten": {"title": "Over the ten", "about": "This checks whether your child can add sums that go past ten."}
+ }
+}

@@ -29,15 +29,28 @@ status: validated
 # Sunny and Cloudy Days
 
 ## Core Idea
-On sunny days, the sky is clear and you can see the sun shining. On cloudy days, clouds cover the sky and block some or all of the sunlight. Some days are partly cloudy, with patches of blue sky between clouds. Clouds are not solid -- they are made of tiny water droplets floating in the air.
+On a sunny day there is little or no cloud, the light is bright and shadows are clear and dark. On a cloudy day clouds cover most or all of the sky and let less sunlight through. A partly cloudy day has patches of blue between clouds. Clouds are not solid. They are tiny drops of water or tiny bits of ice floating in the air. Look at the sky and the shadows, and never at the sun.
 
 ## How It's Best Learned
-Have children look at the sky each day and classify it as sunny, partly cloudy, or cloudy. Use cotton balls on blue paper to model different amounts of cloud cover. Compare how the playground feels on sunny versus cloudy days to connect cloud cover with temperature.
+Safety comes first. Never look at the sun, even with sunglasses or through cloud. Stand with the sun behind you or behind a building, and look at one big piece of sky.
+
+1. Ask how much of that sky is cloud. Put blue paper in a tray or box lid, or use it indoors by a window. Lay torn white paper or tissue on it to match: sunny, partly cloudy or cloudy.
+2. Ask the ground. Hold a hand or toy above it. A dark, clear shadow means the sun is shining here. A pale one or none means cloud or shade.
+3. Indoors, in a dim room, use a flashlight as a pretend sun and a thin cloth as the cloud. Is the light still on behind it?
+4. Before going out, guess from the window whether it is warm or cold, then step out and check. Sunny can be cold and cloudy can be warm.
+5. Breathe on a cool, dry mirror or spoon and touch it. Those are tiny drops of water. Clouds are tiny drops too, or bits of ice.
+
+If your child says the sun has gone, ask whether it is as dark as night, and where the light comes from. If three words are too many, use two: more blue or more white.
+
+Do not shine the flashlight in eyes. Keep paper scraps from a child who mouths things. Keep windows closed or guarded, with no climbing.
 
 ## Common Misconceptions
-- Clouds are made of cotton or smoke. They are actually made of tiny water droplets or ice crystals.
-- Cloudy days are always cold. Cloudy days can be warm or cold depending on other factors.
-- The sun goes away on cloudy days. The sun is always there -- clouds just block our view of it.
+The cotton, smoke and any-cloud-means-rain ideas come from a published list of kindergarten ideas. The others are likely ones.
+
+- A child says clouds are cotton or smoke, or that you could sit on one. They look solid from far away. Breathe on a cool mirror together, or remember walking in fog.
+- A child says the sun has gone away on a cloudy day. Say it is above the clouds, and some of its light still comes through, so it is not dark.
+- A child says sunny means warm and cloudy means cold. Guess at the window, then step out and feel, and count the surprises.
+- A child says any cloud means rain. Count cloudy days with and without rain for a week.
 
 ## Questions
 
@@ -46,7 +59,7 @@ Have children look at the sky each day and classify it as sunny, partly cloudy, 
   type: multiple-choice
   options:
     - "The shade makes cold air"
-    - "The sun's light carries warmth, and shade blocks that light from reaching you"
+    - "Shade blocks the sunlight that brings warmth to you"
     - "The ground is colder in the shade because it is a different color"
     - "Wind only blows in the shade"
   answer: 1
@@ -65,10 +78,10 @@ Have children look at the sky each day and classify it as sunny, partly cloudy, 
 
 ## Explainer
 
-Look up at the sky. If you see the bright sun and mostly blue sky, it is a **sunny day**. The sun sends light and warmth down to Earth, and on sunny days you can feel that warmth on your skin. If you step into the shade of a tree, you feel cooler -- not because the shade makes cold air, but because the tree blocks the sunlight from reaching you.
+Look at a part of the sky away from the sun. Never look at the sun, even with sunglasses or through cloud. If the sky is mostly blue and there are clear, dark shadows on the ground, it is a **sunny day**. The sun sends light and warmth, and on many sunny days you can feel it on your skin. In the shade of a tree you feel cooler, because the tree blocks the sunlight. The shade does not make cold air.
 
-Now look up on a different day. If the sky is white or gray and you cannot see the sun, it is a **cloudy day**. Clouds are covering the sky like a big blanket. But here is something important: the sun did not go away. It is still there, right where it always is. The clouds are just blocking your view, like holding a sheet of paper between your eyes and a lamp. That is why cloudy days are still bright enough to see -- sunlight still gets through, just not as strongly.
+On another day the sky may be white or gray, with pale shadows or none. That is a **cloudy day**. Clouds cover the sky like a big blanket. The sun did not go away. It is still shining above the clouds. Think of a thin cloth held between a flashlight and a toy: less light reaches the toy, and the flashlight is still on. Cloudy days are still light because some sunlight gets through.
 
 Clouds might look solid, like big fluffy cotton balls, but they are not solid at all. They are made of **tiny water droplets** -- so tiny that millions of them float together in the air. If you have ever walked through fog, you have walked through a cloud. Fog is just a cloud that forms close to the ground instead of high in the sky.
 
-Many days are **partly cloudy**, with some clouds drifting across a blue sky. You can watch the clouds move and see the sun appear and disappear as clouds pass in front of it. Paying attention to how much of the sky is covered by clouds is one of the first things weather watchers do every day.
+Many days are **partly cloudy**, with clouds drifting across a blue sky. Watch the ground. As clouds pass in front of the sun, the ground gets darker and brighter, and shadows go and come. Do not look up at the sun, even when a cloud is near it or over it. Noticing how much of the sky is cloud is something weather watchers do.

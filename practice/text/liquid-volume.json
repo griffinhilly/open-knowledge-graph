@@ -1,0 +1,135 @@
+{
+ "title": "Liquid volume: liters and milliliters",
+ "intro": "Your child is learning how much room a liquid takes up, and to measure it in liters and milliliters. The shape of the container does not change the amount.",
+ "errors": {
+  "mixes-ml-and-l": {
+   "means": "Your child may not have a picture of the two units yet.",
+   "next": "A spoon holds a few milliliters, a big bottle a liter or two. Ask, \"Which is this more like?\""
+  },
+  "forgets-how-many-make-a-liter": {
+   "means": "Your child may not remember that 1,000 milliliters make a liter, or may have added wrong.",
+   "next": "Write \"1,000 milliliters = 1 liter\" on a card, then add the parts."
+  },
+  "counts-each-mark-as-one": {
+   "means": "Your child may not have looked at what a mark is worth.",
+   "next": "Find two numbers next to each other. Ask how far apart they are and how many spaces lie between."
+  },
+  "counts-each-mark-as-ten": {
+   "means": "Your child may know jugs whose marks go by tens.",
+   "next": "Count from one number to the next with that step. Ask, \"Do you arrive at it?\""
+  },
+  "reads-the-nearest-number": {
+   "means": "Your child may be overlooking the small marks.",
+   "next": "Ask, \"Is the water right at the number, or above it?\""
+  },
+  "one-mark-off": {
+   "means": "Your child may have lost count, or counted the starting line.",
+   "next": "Put a finger on the number below and hop up."
+  }
+ },
+ "tasks": {
+  "milliliters-or-liters": {
+   "title": "Milliliters or liters?",
+   "about": "This checks whether your child can choose milliliters or liters for an everyday amount."
+  },
+  "less-or-more-than-a-liter": {
+   "title": "Compare with a liter",
+   "about": "This checks whether your child can compare amounts with 1 liter, also when they come in parts."
+  },
+  "read-the-jug": {
+   "title": "Read the jug",
+   "about": "This checks whether your child can read a jug whose small marks have no numbers."
+  },
+  "make-your-own-scale": {
+   "title": "Make your own scale",
+   "materials": "You need {b}. Also a measuring cup marked 250 milliliters, or a 1-cup measure, which holds about 240. Tape on the outside, a pen, water and a tray.",
+   "setup": "Put the empty bottle on the tray. Your child pours in one cup and draws a line on the tape at the water level.",
+   "say": "Before each cup ask, \"Where will the next line be? Put a finger there.\" Pour and draw it, four cups in all, if they fit. Ask, \"Are the lines the same distance apart? Why? Where is half a liter? How would you use it to share a liter of water fairly?\" Usual result: {r}. Two cups are about half a liter, four about one liter.",
+   "watch": [
+    {
+     "see": "Puts the finger well and says why.",
+     "means": "Your child may see how width and height work together.",
+     "next": "Ask, \"How would the lines look in a bowl?\""
+    },
+    {
+     "see": "Expects equal steps where the bottle gets narrow.",
+     "means": "That is normal.",
+     "next": "Look at the bottle from the side and ask, \"Is there as much room here as down there?\""
+    },
+    {
+     "see": "Reads the level from above.",
+     "means": "The line then looks too high.",
+     "next": "Bring the eyes down until the water looks like one line."
+    },
+    {
+     "see": "Gets the first line off.",
+     "means": "Many bottles have a bumpy bottom.",
+     "next": "Ask, \"What does the bottom do?\" The next lines will tell."
+    }
+   ],
+   "safety": "Stay beside your child. Use plastic, not glass. Use lukewarm or cool water, never hot. Wipe wet floors. Empty everything at once after. Use a clean bottle that never held a cleaning product."
+  },
+  "a-small-drip-all-day": {
+   "title": "A small drip all day",
+   "materials": "A tap over a sink, a plastic cup, a measuring cup or spoons with milliliters, a clock and paper.",
+   "setup": "Set the cold tap so that it drips {d}. Put the cup under it for ten minutes.",
+   "say": "First ask, \"How much will be in the cup? A spoonful, half a cup, a full cup?\" Measure it in milliliters. Ask, \"If nobody turned it off, how much in one hour? In a day?\" An hour is 6 times your number, and a day is 24 times that. Ask, \"How many liters is that? Is that much?\"",
+   "watch": [
+    {
+     "see": "Goes from ten minutes to an hour with 6 times.",
+     "means": "Your child may be using a small measure for a large one.",
+     "next": "Ask, \"How sure are we? What if the drip gets faster?\""
+    },
+    {
+     "see": "Multiplies by 60.",
+     "means": "Your child is counting minutes, not stretches of ten minutes.",
+     "next": "Ask, \"How many times does ten minutes fit into an hour?\""
+    },
+    {
+     "see": "Stops at milliliters.",
+     "means": "A large number of them is hard to picture.",
+     "next": "Ask, \"How many liter bottles would that fill?\""
+    },
+    {
+     "see": "Has too little to measure.",
+     "means": "It is a slow drip.",
+     "next": "Wait another ten minutes, and count that in."
+    }
+   ],
+   "safety": "Stay beside your child. Use plastic, not glass. Use lukewarm or cool water, never hot. Wipe wet floors. Empty everything at once after. Use the cold tap only. Water the plants with the water instead of pouring it away. Turn the tap off at the end."
+  },
+  "same-room-not-same-weight": {
+   "title": "Same room, same weight?",
+   "materials": "Two plastic cups or tubs of the same kind. You also need {a}, and {b}.",
+   "setup": "Fill one with {a} and one with {b}, both level with the top.",
+   "say": "Ask, \"Which one is fuller? Which one is heavier? Guess, then lift.\" Then ask, \"A friend says the heavy one holds more. What do you tell this friend?\" Answer: both take up the same room. The one with {a} is heavier. Liters tell the room, and grams and pounds tell the weight.",
+   "watch": [
+    {
+     "see": "Says same room, different weight.",
+     "means": "Your child keeps the two apart.",
+     "next": "Ask, \"Could a small cup of something weigh more than a big cup of something else?\""
+    },
+    {
+     "see": "Says the heavy one is fuller.",
+     "means": "Your child may be using one word for both.",
+     "next": "Put the two tops side by side and ask, \"Which is higher?\""
+    },
+    {
+     "see": "Says neither is full, because there is air between the pieces.",
+     "means": "That is a very good thought.",
+     "next": "Agree that the tub is full to the top, and part of what fills it is air."
+    }
+   ],
+   "safety": "Cereal, rice, popcorn and cotton are a choking risk for a child under 3 or one who mouths things. Popcorn is not for children under 4. Check food allergies. Put nothing in the cups but what this card names, and no cleaning products. Wipe wet floors."
+  }
+ },
+ "lines": {
+  "unit": "Which unit is missing after the number? Tap one. Then tap the check mark.",
+  "unit.ml": "In liters this would be far too much for it.",
+  "unit.l": "In milliliters this would be one cup at most. That is far too little for it.",
+  "liter": "Compare with 1 liter. What is right? Tap one. Then tap the check mark.",
+  "liter.less": "All together it is under 1,000 milliliters.",
+  "liter.one": "All together it is 1,000 milliliters, and that is 1 liter.",
+  "liter.more": "All together it is over 1,000 milliliters."
+ }
+}

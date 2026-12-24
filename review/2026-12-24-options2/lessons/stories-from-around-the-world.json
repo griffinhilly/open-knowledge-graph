@@ -1,0 +1,17 @@
+{
+ "id": "stories-from-around-the-world",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Only from one country\", \"From people all around the world and from many different cultures\", \"Only from cities\", \"Stories are made by machines\"]",
+   "new": "  options: [\"Only from one country\", \"From people all around the world\", \"Only from cities\", \"Stories are made by machines\"]",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"How everyone in that country lives\", \"Something about one family in one story\", \"Nothing at all\", \"That all countries are the same\"]",
+   "new": "  options: [\"How everyone in that country lives\", \"Something about one family in one story\", \"Nothing at all\", \"That all countries are just the same\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

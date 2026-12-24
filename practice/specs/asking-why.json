@@ -1,0 +1,425 @@
+{
+ "topic": "asking-why",
+ "understand": {
+  "reason": "a good answer to why gives a reason: it tells something you did not have in the question",
+  "circle": "saying the same thing in other words is no reason; a true fact that has nothing to do with it is no reason either",
+  "two": "some whys ask what made it happen, others ask what it is for; one thing can have both answers",
+  "chain": "you can ask why of an answer too; at some point nobody knows, or it comes down to what people care about",
+  "check": "some answers can be tested or looked up; for others people give reasons and may still differ",
+  "kind": "why can sound like blame: say that you are curious, and ask one at a time"
+ },
+ "can": {
+  "good": {
+   "claim": "recognize",
+   "does": "tells a reason from a repeat and from an unrelated fact"
+  },
+  "back": {
+   "claim": "recognize",
+   "does": "goes back from what happened to what made it happen"
+  },
+  "chain": {
+   "claim": "produce",
+   "does": "asks why several times and finds where it ends"
+  },
+  "two": {
+   "claim": "explain",
+   "does": "gives two kinds of answer to one why"
+  },
+  "test": {
+   "claim": "transfer",
+   "does": "turns a guess about a reason into a small test"
+  }
+ },
+ "errors": {
+  "says-it-again": {
+   "looks": "takes a repeat for a reason",
+   "suggests": "the words fit so well that it sounds like an answer",
+   "next": "ask: what do I know now that I did not know before?"
+  },
+  "true-but-no-reason": {
+   "looks": "takes a true fact for a reason",
+   "suggests": "being true and being the reason are mixed",
+   "next": "ask: would it still happen if that were not so?"
+  },
+  "starts-at-the-end": {
+   "looks": "gives the order back to front",
+   "suggests": "may have mixed up which end to start from",
+   "next": "read the question again: which one comes first?"
+  },
+  "swaps-two-steps": {
+   "looks": "has two of the three in the wrong order",
+   "suggests": "may not have compared each pair",
+   "next": "take two at a time and ask: which of these comes first?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "is-that-a-reason",
+   "can": "good",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "why",
+    "items": [
+     {
+      "id": "coat",
+      "a": "It keeps the warmth of the body in.",
+      "no": {
+       "It is what you wear in winter.": "says-it-again",
+       "It has two pockets and a zipper.": "true-but-no-reason"
+      }
+     },
+     {
+      "id": "ice",
+      "a": "Ice is lighter than water that takes up the same space.",
+      "no": {
+       "It always stays on top when you put it in water.": "says-it-again",
+       "It is cold.": "true-but-no-reason"
+      }
+     },
+     {
+      "id": "puddle",
+      "a": "Water goes into the air.",
+      "no": {
+       "There is less and less of it.": "says-it-again",
+       "It is made of rain.": "true-but-no-reason"
+      }
+     },
+     {
+      "id": "plant",
+      "a": "It has had no water.",
+      "no": {
+       "They do not stand up any more.": "says-it-again",
+       "It stands in a blue pot.": "true-but-no-reason"
+      }
+     },
+     {
+      "id": "library",
+      "a": "So that many people can share books.",
+      "no": {
+       "Because towns need a library building.": "says-it-again",
+       "Because the books stand on shelves.": "true-but-no-reason"
+      }
+     },
+     {
+      "id": "soup",
+      "a": "Its warmth moves into the air.",
+      "no": {
+       "After a while it is not hot any more.": "says-it-again",
+       "It has carrots in it.": "true-but-no-reason"
+      }
+     },
+     {
+      "id": "bell",
+      "a": "The metal shakes and shakes the air.",
+      "no": {
+       "It makes a ringing noise when struck.": "says-it-again",
+       "Bells often hang high up in a tower.": "true-but-no-reason"
+      }
+     },
+     {
+      "id": "sky",
+      "a": "Air spreads blue light more than red.",
+      "no": {
+       "Blue is the color it has by day.": "says-it-again",
+       "The sky is very high above us.": "true-but-no-reason"
+      }
+     },
+     {
+      "id": "light",
+      "a": "So that others can cross safely.",
+      "no": {
+       "Red is where you have to stop.": "says-it-again",
+       "The lights hang on a pole.": "true-but-no-reason"
+      }
+     },
+     {
+      "id": "salt",
+      "a": "The water boils sooner that way.",
+      "no": {
+       "He likes the pot to be covered.": "says-it-again",
+       "The lid is round and made of glass.": "true-but-no-reason"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "back-to-the-first-why",
+   "can": "back",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 9,
+   "params": {
+    "lines": [
+     {
+      "id": "flashlight",
+      "steps": [
+       "Ana looks for the flashlight.",
+       "The room is dark.",
+       "The lamp went out.",
+       "A branch tore the wire.",
+       "The storm broke a tree."
+      ]
+     },
+     {
+      "id": "late",
+      "steps": [
+       "Ben eats lunch alone.",
+       "He came when all had finished.",
+       "He missed the bus.",
+       "He had to look for his shoe.",
+       "The puppy carried it off."
+      ]
+     },
+     {
+      "id": "bread",
+      "steps": [
+       "Birds are eating crusts in the yard.",
+       "Mom threw out a burned loaf.",
+       "Nobody took it from the oven in time.",
+       "Nobody heard the kitchen timer.",
+       "The radio was very loud."
+      ]
+     },
+     {
+      "id": "boots",
+      "steps": [
+       "There is a puddle in the hall.",
+       "Water ran out of a boot.",
+       "Leo stepped into the brook.",
+       "He wanted to get his ball.",
+       "The wind blew it into the water."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-chain",
+   "can": "chain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "fact": "the trash can has a lid",
+      "maybe": "to keep the smell in; because old food smells; because tiny living things break it down; because it is food for them too"
+     },
+     {
+      "fact": "we wait in line at the store",
+      "maybe": "so that it is fair; because all of us are in a hurry; because nobody likes being passed over; because everyone counts the same"
+     },
+     {
+      "fact": "the pan has a plastic handle",
+      "maybe": "so that you do not burn your hand; because plastic warms up slowly; because of what it is made of, and there you need a book"
+     },
+     {
+      "fact": "the shop closes in the evening",
+      "maybe": "because people go home; because they need sleep and their families; because nobody can work all the time"
+     }
+    ]
+   },
+   "materials": "paper, if you like to draw the chain",
+   "setup": "start with: {fact}",
+   "ask": "child asks why; you give a real answer | child asks why of your answer, and so on, up to five times | then swap: you ask | say so when you do not know | one way it can go: {maybe} | at the end ask: where did we stop? because nobody knew, or because it was about what we care for?",
+   "watch": [
+    {
+     "see": "asks about the last answer each time",
+     "means": "follows the chain",
+     "next": "ask: could the first answer have been another one?"
+    },
+    {
+     "see": "asks why like a drum, with no interest",
+     "means": "has become a game",
+     "next": "ask: which answer do you doubt?"
+    },
+    {
+     "see": "an answer only repeats",
+     "means": "happens to grown-ups too",
+     "next": "say: that was no reason; let me think again"
+    },
+    {
+     "see": "you do not know",
+     "means": "true for everybody at some point",
+     "next": "say so; choose how you could find out"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-becauses",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "why": "Why is the kettle boiling?",
+      "made": "the heat makes the water boil",
+      "goal": "somebody wants tea"
+     },
+     {
+      "why": "Why did the alarm clock ring?",
+      "made": "its hands or numbers reached the time that was set",
+      "goal": "to wake somebody"
+     },
+     {
+      "why": "Why is the porch light on?",
+      "made": "somebody pressed the switch",
+      "goal": "so that visitors can see the step"
+     },
+     {
+      "why": "Why is there a hole in this button?",
+      "made": "a machine made it",
+      "goal": "so that thread can go through"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "ask: {why}",
+   "ask": "child finds an answer | then say: good; now find another one that is just as true | one kind tells what made it happen: {made} | the other tells what it is for: {goal} | ask: who might want to hear the first kind? who the second?",
+   "watch": [
+    {
+     "see": "finds both",
+     "means": "hears two questions in one why",
+     "next": "ask for a third"
+    },
+    {
+     "see": "says that only one can be right",
+     "means": "many whys at school have one answer",
+     "next": "ask: is the other one false?"
+    },
+    {
+     "see": "mixes the two into one sentence",
+     "means": "sees that they belong together",
+     "next": "ask: which part is about the past, which about what comes next?"
+    }
+   ],
+   "safety": "talk only; nobody touches a stove or a kettle for it"
+  },
+  {
+   "id": "guess-then-test",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mat": "a paper towel, a piece of baking paper, a spoon of water on a plate",
+      "see": "the paper towel soaks up a spill, baking paper does not",
+      "way": "let a drop fall on each and watch it from the side",
+      "out": "the towel has tiny gaps that draw the water in; baking paper has a coating that keeps it out",
+      "safe": "wipe up spilled water"
+     },
+     {
+      "mat": "a ball that bounces, a hard floor, a folded blanket",
+      "see": "a ball bounces high on the hard floor and hardly at all on a blanket",
+      "way": "let it fall from the same height on both, do not throw it; then try a thinner cloth",
+      "out": "the soft blanket takes up the push; a thin cloth takes less",
+      "safe": "nothing that can break nearby"
+     },
+     {
+      "mat": "a toy car or a ball, a book as a ramp, a smooth table or floor, a towel",
+      "see": "the toy rolls far on a smooth floor and stops soon on a towel",
+      "way": "let it roll from the same height onto both",
+      "out": "the rough cloth slows the wheels",
+      "safe": "keep the floor clear, so that nobody slips on the toy"
+     },
+     {
+      "mat": "two cups of the same kind, cool water, an ice cube for each, a small plate",
+      "see": "some people cover a cup so that the ice lasts longer",
+      "way": "the same water and the same size of ice in both, a plate on one; look every five minutes",
+      "out": "often only a small difference; the room, the cup and the water all warm the ice",
+      "safe": "ice cubes are a choking danger: not for a child under 3 or one who mouths things; wipe up water"
+     }
+    ]
+   },
+   "materials": "{mat}",
+   "setup": "look at this together: {see}",
+   "ask": "ask: why might that be? find two guesses | choose one | ask: if that is the reason, what should happen when we change only that? | try it: {way} | ask: does the guess still stand? what else could it be? | what often comes out: {out}",
+   "watch": [
+    {
+     "see": "changes one thing only",
+     "means": "makes a fair test",
+     "next": "ask: how could we be even more sure?"
+    },
+    {
+     "see": "changes several things at once",
+     "means": "wants to see something happen",
+     "next": "ask: which of them did it?"
+    },
+    {
+     "see": "keeps the guess although it did not work out",
+     "means": "it is hard to give up an idea",
+     "next": "say: that happens to scientists too; what would change your mind?"
+    },
+    {
+     "see": "it comes out another way than here",
+     "means": "real things do that",
+     "next": "that is a finding; look for what was different"
+    }
+   ],
+   "safety": "{safe}"
+  }
+ ],
+ "left_out": {
+  "why did you do that, about own behavior": "feels like blame; not for practice",
+  "a last answer to big questions, such as why we are here": "families answer in different ways; listen, and say what you think and that others think otherwise",
+  "wondering in general": "curiosity-and-questions has it"
+ },
+ "sources": [
+  "https://www.eurekalert.org/news-releases/545228",
+  "https://link.springer.com/article/10.3758/s13423-016-1195-2 (summary only)",
+  "https://spaceplace.nasa.gov/blue-sky/en/"
+ ],
+ "lines": {
+  "why.coat": "Why do people wear a coat in winter? Which answer gives a reason?",
+  "why.coat.why": "the coat slows the warmth that leaves the body",
+  "why.ice": "Why does ice float on water? Which answer gives a reason?",
+  "why.ice.why": "water takes up more room when it freezes",
+  "why.puddle": "Why does a puddle get smaller on a warm day? Which answer gives a reason?",
+  "why.puddle.why": "warm water turns into vapor, which you cannot see",
+  "why.plant": "Why do the leaves of this plant hang down? Which answer gives a reason?",
+  "why.plant.why": "without water the leaves lose their stiffness",
+  "why.library": "Why do towns have libraries? Which answer gives a reason?",
+  "why.library.why": "the answer says what a library is good for",
+  "why.soup": "Why does hot soup cool down on the table? Which answer gives a reason?",
+  "why.soup.why": "warmth goes from the hot thing to the cooler things around it",
+  "why.bell": "Why does a bell sound when you hit it? Which answer gives a reason?",
+  "why.bell.why": "the shaking reaches our ears",
+  "why.sky": "Why is the sky blue by day? Which answer gives a reason?",
+  "why.sky.why": "sunlight holds all colors; the air sends blue in all directions much more than red or yellow",
+  "why.light": "Why do cars stop at a red light? Which answer gives a reason?",
+  "why.light.why": "the rule is there to keep people from crashing",
+  "why.salt": "Why does Dad put a lid on the pot? Which answer gives a reason?",
+  "why.salt.why": "less warmth gets away",
+  "flashlight": "Ana needs a flashlight. Why, and why, and why? Begin with what happened last, and go back.",
+  "flashlight.why": "each line gives the reason for the one before it",
+  "late": "Ben eats lunch alone. Why, and why, and why? Begin with what happened last, and go back.",
+  "late.why": "each line gives the reason for the one before it",
+  "bread": "The birds have a feast. Why, and why, and why? Begin with what happened last, and go back.",
+  "bread.why": "each line gives the reason for the one before it",
+  "boots": "The floor is wet. Why, and why, and why? Begin with what happened last, and go back.",
+  "boots.why": "each line gives the reason for the one before it"
+ }
+}

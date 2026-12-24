@@ -1,0 +1,436 @@
+{
+ "topic": "using-a-keyboard",
+ "understand": {
+  "tap": "a short tap types one sign; a key held down repeats",
+  "cursor": "signs appear at the blinking line, not at the arrow of the mouse",
+  "upper": "Shift held down gives capitals and the upper sign on a key; Caps Lock gives capitals only",
+  "fix": "Backspace takes away what is before the blinking line",
+  "differ": "keyboards differ by country and by device"
+ },
+ "can": {
+  "shift": {
+   "claim": "recognize",
+   "does": "says whether a sign needs Shift"
+  },
+  "slip": {
+   "claim": "transfer",
+   "does": "works out from the screen what the fingers did"
+  },
+  "line": {
+   "claim": "produce",
+   "does": "types a line of own words and mends it"
+  },
+  "glass": {
+   "claim": "transfer",
+   "does": "finds the same signs on a keyboard on glass"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "mixes-shift-and-caps": {
+   "looks": "mixes up Shift and Caps Lock",
+   "suggests": "both make capitals",
+   "next": "type 1 with each and compare"
+  },
+  "other-slip": {
+   "looks": "chooses another slip",
+   "suggests": "may not have tried it",
+   "next": "make that slip on purpose and look at the screen"
+  },
+  "upper-sign-without-shift": {
+   "looks": "says no Shift for an upper sign",
+   "suggests": "may not know the key well yet",
+   "next": "look at the key: is the sign above or below?"
+  },
+  "shift-for-a-lower-sign": {
+   "looks": "says Shift for a lower sign",
+   "suggests": "may think every sign needs it",
+   "next": "press the key alone and look"
+  }
+ },
+ "lines": {
+  "shift": "on a US keyboard with Caps Lock off, do you need Shift for this sign?",
+  "shift.yes": "it is the upper sign on its key, or a capital letter, so hold Shift",
+  "shift.no": "it is the lower sign on its key, or a small letter: press the key alone",
+  "slip.caps": "what happened at the keys?",
+  "slip.caps.why": "on Windows, with Caps Lock on, Shift gives small letters, so big and small are turned round; on a Mac all would be capitals",
+  "slip.long": "what happened at the keys?",
+  "slip.long.why": "let go of Shift as soon as the first letter is there",
+  "slip.noshift": "what happened at the keys?",
+  "slip.noshift.why": "the percent sign is the upper sign on the key for 5",
+  "slip.repeat": "what happened at the keys?",
+  "slip.repeat.why": "on Windows a key that stays down types again and again; a short tap is enough",
+  "slip.space": "what happened at the keys?",
+  "slip.space.why": "the space bar makes the empty place between two words",
+  "slip.next": "what happened at the keys?",
+  "slip.next.why": "W lies beside E",
+  "slip.order": "what happened at the keys?",
+  "slip.order.why": "all the letters are right; one came too early",
+  "slip.room": "what happened at the keys?",
+  "slip.room.why": "Shift was down for the second 1, and Shift with 1 gives the exclamation point on a US keyboard",
+  "slip.capsnum": "what happened at the keys?",
+  "slip.capsnum.why": "Caps Lock leaves the number keys alone; only Shift turns 5 into the percent sign"
+ },
+ "tasks": [
+  {
+   "id": "with-or-without-shift",
+   "can": "shift",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "shift",
+    "groups": {
+     "yes": "with Shift",
+     "no": "without Shift"
+    },
+    "items": [
+     {
+      "t": "a question mark  ?",
+      "g": "yes",
+      "e": {
+       "no": "upper-sign-without-shift"
+      }
+     },
+     {
+      "t": "an exclamation point  !",
+      "g": "yes",
+      "e": {
+       "no": "upper-sign-without-shift"
+      }
+     },
+     {
+      "t": "a colon  :",
+      "g": "yes",
+      "e": {
+       "no": "upper-sign-without-shift"
+      }
+     },
+     {
+      "t": "a plus sign  +",
+      "g": "yes",
+      "e": {
+       "no": "upper-sign-without-shift"
+      }
+     },
+     {
+      "t": "an at sign  @",
+      "g": "yes",
+      "e": {
+       "no": "upper-sign-without-shift"
+      }
+     },
+     {
+      "t": "a percent sign  %",
+      "g": "yes",
+      "e": {
+       "no": "upper-sign-without-shift"
+      }
+     },
+     {
+      "t": "quotation marks  \"",
+      "g": "yes",
+      "e": {
+       "no": "upper-sign-without-shift"
+      }
+     },
+     {
+      "t": "a capital  R",
+      "g": "yes",
+      "e": {
+       "no": "upper-sign-without-shift"
+      }
+     },
+     {
+      "t": "a period  .",
+      "g": "no",
+      "e": {
+       "yes": "shift-for-a-lower-sign"
+      }
+     },
+     {
+      "t": "a comma  ,",
+      "g": "no",
+      "e": {
+       "yes": "shift-for-a-lower-sign"
+      }
+     },
+     {
+      "t": "a semicolon  ;",
+      "g": "no",
+      "e": {
+       "yes": "shift-for-a-lower-sign"
+      }
+     },
+     {
+      "t": "an equals sign  =",
+      "g": "no",
+      "e": {
+       "yes": "shift-for-a-lower-sign"
+      }
+     },
+     {
+      "t": "a hyphen  -",
+      "g": "no",
+      "e": {
+       "yes": "shift-for-a-lower-sign"
+      }
+     },
+     {
+      "t": "the number  7",
+      "g": "no",
+      "e": {
+       "yes": "shift-for-a-lower-sign"
+      }
+     },
+     {
+      "t": "an apostrophe  '",
+      "g": "no",
+      "e": {
+       "yes": "shift-for-a-lower-sign"
+      }
+     },
+     {
+      "t": "a slash  /",
+      "g": "no",
+      "e": {
+       "yes": "shift-for-a-lower-sign"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-slip",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "slip",
+    "items": [
+     {
+      "id": "caps",
+      "show": "On Windows. Wanted: Hello Maria   On the screen: hELLO mARIA",
+      "a": "Caps Lock was on",
+      "no": {
+       "Shift was held too long": "mixes-shift-and-caps",
+       "a key was held down too long": "other-slip"
+      }
+     },
+     {
+      "id": "long",
+      "show": "Wanted: Hello   On the screen: HEllo",
+      "a": "Shift was held too long",
+      "no": {
+       "Caps Lock was on": "mixes-shift-and-caps",
+       "two keys came in the wrong order": "other-slip"
+      }
+     },
+     {
+      "id": "noshift",
+      "show": "Wanted: 50%   On the screen: 505",
+      "a": "Shift was not held",
+      "no": {
+       "a key was held down too long": "other-slip",
+       "the finger hit the key next door": "other-slip"
+      }
+     },
+     {
+      "id": "repeat",
+      "show": "On Windows. Wanted: hello   On the screen: hellllllo",
+      "a": "a key was held down too long",
+      "no": {
+       "Enter was pressed by mistake": "other-slip",
+       "Caps Lock was on": "mixes-shift-and-caps"
+      }
+     },
+     {
+      "id": "space",
+      "show": "Wanted: see you soon   On the screen: seeyou soon",
+      "a": "the space bar was missed",
+      "no": {
+       "Enter was pressed by mistake": "other-slip",
+       "two keys came in the wrong order": "other-slip"
+      }
+     },
+     {
+      "id": "next",
+      "show": "Wanted: the   On the screen: thw",
+      "a": "the finger hit the key next door",
+      "no": {
+       "two keys came in the wrong order": "other-slip",
+       "Shift was not held": "mixes-shift-and-caps"
+      }
+     },
+     {
+      "id": "order",
+      "show": "Wanted: the   On the screen: teh",
+      "a": "two keys came in the wrong order",
+      "no": {
+       "the finger hit the key next door": "other-slip",
+       "the space bar was missed": "other-slip"
+      }
+     },
+     {
+      "id": "room",
+      "show": "Wanted: Room 11   On the screen: Room 1!",
+      "a": "Shift was pressed by mistake",
+      "no": {
+       "Caps Lock was on": "mixes-shift-and-caps",
+       "the finger hit the key next door": "other-slip"
+      }
+     },
+     {
+      "id": "capsnum",
+      "show": "Wanted: ROOM 5   On the screen: ROOM %",
+      "a": "Shift was held too long",
+      "no": {
+       "Caps Lock was on": "mixes-shift-and-caps",
+       "the space bar was missed": "other-slip"
+      }
+     }
+    ],
+    "silent": true
+   }
+  },
+  {
+   "id": "type-it-and-mend-it",
+   "can": "line",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "Is the shop open at 9:30?",
+      "has": "three upper signs: I, the colon and the question mark"
+     },
+     {
+      "line": "Dear Mr. Ito, thank you!",
+      "has": "four upper signs: D, M, I and the exclamation point"
+     },
+     {
+      "line": "Two apples + 3 pears = 5",
+      "has": "two upper signs: T and the plus sign"
+     },
+     {
+      "line": "I live at 14 Hill Street.",
+      "has": "three upper signs: I, H and S"
+     }
+    ]
+   },
+   "materials": "a computer with a keyboard | an empty practice page",
+   "setup": "write the line on paper: {line} | click on the page so that the line blinks there",
+   "ask": "learner copies it, one short tap for each sign, as slowly as needed | then look: is it the same? | mend it: click behind the slip, Backspace, type it again | on a US keyboard: {has} | then learner types one own sentence | ask: which key did you look for the longest?",
+   "watch": [
+    {
+     "see": "mends only the slip and leaves the rest",
+     "means": "may steer the blinking line well",
+     "next": "use the arrow keys to get to the slip"
+    },
+    {
+     "see": "erases everything back to the slip",
+     "means": "works, but costs a lot",
+     "next": "click right behind the slip, then Backspace once"
+    },
+    {
+     "see": "uses Caps Lock for every capital",
+     "means": "works for letters",
+     "next": "show Shift: one hand holds, the other taps"
+    },
+    {
+     "see": "presses Enter at the end of every line",
+     "means": "a typewriter needed that",
+     "next": "say: the line breaks by itself; Enter is for a new paragraph"
+    },
+    {
+     "see": "letters appear in the wrong place, or not at all",
+     "means": "the line blinks somewhere else",
+     "next": "click where the text should go"
+    },
+    {
+     "see": "cannot hold two keys at once",
+     "means": "can be hard for one hand",
+     "next": "turn on Sticky Keys in the accessibility settings: then one key after the other works"
+    }
+   ],
+   "safety": "made-up text, no real address, no password | loose hand, straight wrist, elbow close to the body | stop and rest if a hand, wrist or arm hurts"
+  },
+  {
+   "id": "the-same-on-glass",
+   "can": "glass",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "find": "a capital letter, a question mark, a new line",
+      "tip": "the arrow pointing up gives capitals; the key 123 or ?123 shows numbers and signs"
+     },
+     {
+      "find": "a number, an at sign, a period",
+      "tip": "the key 123 or ?123 shows them; ABC brings the letters back"
+     },
+     {
+      "find": "an empty place between words, a letter with an accent, the key that takes a letter away",
+      "tip": "hold a letter down for a moment: its accents appear; the key with an x takes away"
+     }
+    ]
+   },
+   "materials": "a phone or a tablet | a page for notes",
+   "setup": "tap on the page: the keyboard appears",
+   "ask": "learner looks for: {find} | ask first: where would you look? | help if stuck: {tip} | then ask: which signs were on top on the real keyboard? where are they hidden here? why does the glass keyboard hide them?",
+   "watch": [
+    {
+     "see": "looks behind another key without help",
+     "means": "may know that one key can hold many signs",
+     "next": "find a sign that neither of you has used"
+    },
+    {
+     "see": "the phone changes the word by itself",
+     "means": "it guesses words",
+     "next": "look before you go on; the guess can be turned off"
+    },
+    {
+     "see": "misses the small keys",
+     "means": "fingers are wider than keys",
+     "next": "turn the phone on its side, or make the text larger in the settings"
+    },
+    {
+     "see": "taps twice on the arrow and gets only capitals",
+     "means": "that is the Caps Lock of the glass keyboard",
+     "next": "tap the arrow once more"
+    }
+   ],
+   "safety": "write in notes, not in a message | a child uses only a machine and an account that a grown-up has allowed"
+  }
+ ],
+ "left_out": {
+  "Tab, Escape and the arrow keys": "keyboard-special-keys-and-functions",
+  "which finger": "touch-typing-fundamentals",
+  "keys for copy and undo": "keyboard-typing-and-shortcuts"
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+  "https://support.microsoft.com/en-gb/windows/using-your-keyboard-18b2efc1-9e32-ba5a-0896-676f9f3b994f (summary only for Caps Lock and Backspace)",
+  "https://osha.gov/etools/computer-workstations/components/keyboards"
+ ]
+}

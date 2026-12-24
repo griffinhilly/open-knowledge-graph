@@ -49,7 +49,7 @@ If you are stuck and not sure whether something is real, do nothing in the messa
 ```yaml
 - question: "You visit a website that shows a padlock icon and starts with 'https://'. A friend tells you the site must be safe because it is encrypted. Which response is most accurate?"
   type: multiple-choice
-  options: ["Your friend is correct — HTTPS guarantees the site is legitimate", "HTTPS means your connection is encrypted, but the site itself could still be malicious", "HTTPS is only important for banking sites, not general browsing", "The padlock icon means the site has been verified by the government"]
+  options: ["Your friend is correct — HTTPS guarantees the site is legitimate", "It is encrypted, but the site itself could still be malicious", "HTTPS is only important for banking sites, not general browsing", "The padlock icon means the site has been verified by the government"]
   answer: 1
   explanation: "HTTPS encrypts the traffic between your browser and the server, preventing eavesdropping. But anyone can get an HTTPS certificate for a fake site. A false page at a made-up address such as https://examp1e.test can be encrypted and still be a fraud. https tells you your connection is private, not that the destination is trustworthy."
 

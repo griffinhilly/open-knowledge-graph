@@ -20,54 +20,67 @@ status: validated
 
 ## Core Idea
 
-Infectious diseases spread from person to person (or from animals/environment to people) through specific routes of transmission. The main routes are: airborne/droplet transmission (coughing, sneezing -- colds, flu, COVID), direct contact (touching an infected person -- skin infections, some viruses), indirect contact (touching contaminated surfaces -- stomach bugs, some respiratory viruses), bodily fluid transmission (blood, saliva -- hepatitis, HIV), and vector-borne transmission (insect bites -- malaria, Lyme disease). Understanding how diseases spread is the key to preventing them, because each transmission route has specific, practical countermeasures: handwashing prevents contact spread, covering coughs prevents airborne spread, and insect repellent prevents vector-borne spread.
+Some illnesses come from germs. A germ needs a path out of one body and into the next. It can travel through the air in drops from a cough (flu), by skin (ringworm), from hands and things to mouth, nose or eyes (stomach bugs), in food and water, in blood (hepatitis B), or by the bite of an insect or a tick (Lyme disease). Many germs use more than one path. Each path has its own block, so soap does not help against a tick. Many illnesses do not spread at all, such as asthma, allergies and diabetes. Being ill is nobody's fault.
 
 ## How It's Best Learned
 
-Use the GloGerm experiment: apply fluorescent lotion to one student's hands, have them shake hands with others, then use a UV light to show how far the "germs" spread through a classroom in minutes. This dramatically demonstrates contact transmission. Discuss each transmission route with a specific disease example students recognize. Have students create prevention posters matching each transmission route to its countermeasure. Use a chain-of-infection model: pathogen → reservoir → exit → transmission → entry → new host.
+Do not try this with real germs, used tissues or blood. A grown-up puts on insect repellent, as the label says. Being ill is nobody's fault.
+
+When you are ill, tell a grown-up. Call 911 for trouble breathing or speaking, blue or gray lips or face, a seizure, confusion, somebody who is hard to wake or does not respond, a stiff neck with a bad headache and fever, or a red or purple rash that spreads fast. Go to the emergency room now if the ribs pull in with each breath. Call the doctor right away for chest pain, no urine for 8 hours, a fever above 104°F (40°C) that medicine does not bring down, any fever in a baby under 12 weeks, or getting better and then worse again. If no doctor can help right away, go to the emergency room.
+
+1. Sort illnesses: can it pass from person to person, or not? A cold can. Asthma, an allergy or a broken arm cannot.
+2. Pick one that can, and lay its path with five slips: the germ, who has it, how it gets out, how it travels, how it gets in.
+3. Lay a pencil where you could stop it, then find a second place.
+4. Do the same with an illness from another path, such as Lyme disease. Does washing hands help here? No, you look for ticks.
+5. Last, answer somebody who says, "Do not sit with her, she has asthma."
+
+If you are stuck, ask: where is the germ now, and how would it get to me?
 
 ## Common Misconceptions
 
-- Thinking you can catch a cold from being cold or wet -- colds are caused by viruses, not temperature, though cold weather may indirectly increase transmission by driving people indoors together.
-- Believing that wearing a coat prevents illness -- coats keep you warm but don't prevent viral transmission.
-- Thinking all diseases are spread the same way -- different diseases use different transmission routes, which is why different prevention strategies are needed.
+- You may think you catch a cold from being cold or wet. Without a virus there is no cold. Whether cold air makes it easier for a virus is still being studied, and being indoors together helps it to spread.
+- You may think every illness can be caught. Colds, flu, measles, chickenpox, whooping cough, strep throat, cold sores and ringworm can. Asthma, allergies, hay fever, diabetes, epilepsy and cancer cannot.
+- You may think washing hands stops everything. It does little against a mosquito or a tick.
+- You may think somebody who feels fine cannot pass on a germ. Flu can be passed on about a day before one feels ill.
+- You may think people who are ill are dirty or careless. Anyone can catch a germ.
+- You may think hand sanitizer is as good as soap. Against stomach bugs, soap and water work much better.
 
 ## Questions
 
 ```yaml
-- question: "During flu season, which action is MOST effective at preventing the spread of influenza?"
+- question: "Flu travels mostly in drops from coughs, sneezes and talking. Which helps most to keep it from others when you have it?"
   type: multiple-choice
   options:
-    - "Wearing warm clothing when going outside"
-    - "Washing hands frequently, covering coughs, and getting vaccinated"
-    - "Eating more vitamin C"
-    - "Avoiding all contact with animals"
+    - "Wearing a warm coat all day long"
+    - "Staying home until you are better"
+    - "Eating an orange every morning"
+    - "Keeping away from cats and dogs"
   answer: 1
-  explanation: "Influenza spreads primarily through respiratory droplets (coughing, sneezing) and contact with contaminated surfaces. Hand washing removes viruses from hands before they can enter your body through your eyes, nose, or mouth. Covering coughs prevents droplets from reaching other people. Vaccination trains your immune system to fight the specific flu strains. Warm clothing has no effect on viral transmission, and flu is a human-to-human disease, not an animal-borne one."
+  explanation: "If you are not there, the drops cannot reach the others. Better means feeling better for a full day, and no fever for a full day without fever medicine. After that take extra care for five days, such as covering coughs. Covering coughs, fresh air, washing hands and a flu vaccine each year help too. A coat keeps you warm but does not stop a virus. Animals can have flu too, but in flu season people mostly catch it from people."
 
-- question: "You can catch a cold by going outside with wet hair in cold weather."
+- question: "You can catch a cold from wet hair and cold weather alone."
   type: true-false
   answer: false
-  explanation: "Colds are caused by viruses (most commonly rhinoviruses), not by cold temperatures or wet hair. You catch a cold by being exposed to the virus, usually through respiratory droplets or contaminated surfaces. Cold weather does correlate with more colds, but not because cold itself causes illness -- rather, people spend more time indoors in close proximity during winter, increasing the chance of person-to-person viral transmission."
+  explanation: "A cold is caused by a virus, often a rhinovirus, so with no virus there is no cold. In winter people are indoors together more, so viruses spread more easily. Some studies in the laboratory suggest that a cold nose fights a virus less well, but that is not settled. Dress warmly to be comfortable."
 
-- question: "A classmate has a stomach bug. What specific steps would you take to avoid catching it, and why would those steps work?"
+- question: "A classmate has a stomach bug. What can you do so that you do not catch it, and why does that work?"
   type: short-answer
-  answer: "Wash hands thoroughly with soap and water, especially after using the bathroom and before eating. Avoid sharing food, drinks, or utensils with the sick person. Disinfect surfaces they may have touched (door handles, faucets). These steps work because stomach bugs typically spread through the fecal-oral route -- the virus is shed in stool and vomit, transferred to hands and surfaces, and enters a new host through the mouth."
-  explanation: "This question connects transmission route knowledge to practical prevention. Stomach bugs (often caused by norovirus) spread through indirect contact -- the virus can survive on surfaces for days and requires only a tiny amount to cause infection. Handwashing is the single most effective countermeasure because it removes the virus from hands before it can reach the mouth. Alcohol-based hand sanitizers are less effective against norovirus than soap and water."
+  answer: "Wash hands with soap and water, above all after the toilet and before eating. Do not share food, drinks or spoons. Keep away from vomit and tell a grown-up, who cleans it up with gloves and the right cleaner."
+  explanation: "This germ gets from vomit or stool to hands and things and then into the mouth, and a tiny amount is enough. Soap and water take it off, and hand sanitizer works much less well. The ill person stays home until two days after it has stopped. A child does not mix or use strong cleaners."
 ```
 
 ## Explainer
 
-You've learned what germs are -- bacteria and viruses that can cause disease. But knowing what germs are is only half the picture. To protect yourself, you need to understand **how** they get from one person to another. This is called **transmission**, and different diseases spread in different ways.
+**Germs** are tiny living things and viruses that can make people ill. To stop one, find its path.
 
-**Airborne and droplet transmission** is how respiratory illnesses like colds, flu, and COVID-19 spread. When an infected person coughs, sneezes, talks, or even breathes, they release tiny droplets containing the virus. Larger droplets fall to the ground within a few feet, while smaller aerosol particles can float in the air longer. Anyone who inhales these particles can become infected. **Prevention**: cover your coughs and sneezes (elbow, not hands), wear masks during outbreaks, maintain distance from sick people, and ensure good ventilation indoors.
+**Coughs, sneezes, talking and breathing** carry colds, flu and COVID-19. Very small drops float for some time in closed rooms. Stay home when ill, cough into your elbow or a tissue, open windows, and wear a mask when it is needed. A vaccine shows your body a weakened germ, a piece of one, or a plan of a piece, so it can fight the real one faster later. Some people still get ill, often less badly.
 
-**Direct contact transmission** requires physically touching an infected person. Skin infections like ringworm, impetigo, and warts spread this way. Some viruses (like cold sores) spread through direct skin-to-skin contact with an infected area. **Prevention**: avoid touching infected areas, don't share personal items like towels and razors, and wash hands after any contact with someone who is sick.
+**Skin** can pass on ringworm (a fungus, not a worm), warts and cold sores. Do not touch the sore place, and use your own towel. A doctor can help. You can still play with somebody who has it covered.
 
-**Indirect contact (fomite) transmission** happens when germs land on a surface (a doorknob, phone, faucet, or shared keyboard), survive there, and are picked up by the next person who touches that surface. Many respiratory viruses and stomach bugs spread this way. The virus travels from the surface to your hands, and from your hands to your face (people touch their faces an average of 16-23 times per hour). **Prevention**: wash your hands frequently, especially before eating, and disinfect commonly touched surfaces.
+**Hands and things** often carry stomach bugs. Wash with soap and water, above all before eating and after the toilet. Hand sanitizer works much less well here.
 
-**Bodily fluid transmission** involves germs that spread through blood, saliva, or other body fluids. Diseases like hepatitis B, HIV, and some forms of meningitis spread this way. **Prevention**: don't share needles, follow proper first aid procedures for bleeding (using gloves or barriers), and don't share items that might have blood on them (toothbrushes, razors).
+**Blood** can carry germs such as hepatitis B and HIV. Do not touch somebody else's blood. The person presses a clean cloth on the cut, and a grown-up helps with gloves. Never pick up a needle; tell a grown-up. Use your own toothbrush. HIV is not passed on by saliva, touching, hugging or sharing a table or food.
 
-**Vector-borne transmission** uses an intermediary organism -- usually an insect -- to carry the pathogen from one host to another. Mosquitoes transmit malaria and Zika virus. Ticks transmit Lyme disease. The insect bites an infected animal or person, picks up the pathogen, then delivers it to the next person it bites. **Prevention**: use insect repellent, wear protective clothing in tick-heavy areas, eliminate standing water where mosquitoes breed.
+**Bites:** mosquitoes can carry malaria, and some ticks carry Lyme disease. These two do not pass by touching or coughing. Wear long sleeves and pants, sleep under a net where there is malaria, and look for ticks after a walk. A grown-up puts repellent on, as the label says, not on hands, eyes or mouth. A grown-up takes a tick off soon with tweezers. If a rash spreads, or a fever or aches come in the month after, call the doctor and tell about the tick.
 
-The key insight is that each transmission route has **specific countermeasures**. Handwashing blocks contact and fomite transmission. Covering coughs blocks airborne spread. Insect repellent blocks vector-borne disease. There's no single magic bullet that prevents all disease, but understanding the route tells you exactly what to do.
+No block stops everything, so people use several. You cannot catch epilepsy, cancer or a broken arm either, so play and sit together. Keep a food away from a friend who is allergic to it, and wash your hands with soap after eating it.

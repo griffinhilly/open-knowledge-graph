@@ -1,0 +1,373 @@
+{
+ "topic": "number-writing-1-10",
+ "understand": {
+  "job": "a written number keeps an amount for later, or tells it to somebody else",
+  "read": "it has done its job when somebody can read it; it need not be neat",
+  "parts": "some numbers need one line, some need two",
+  "near": "one small change can turn one number into another: 1 and 7, 3 and 8, 0 and 6, 4 and 9"
+ },
+ "can": {
+  "note": {
+   "claim": "transfer",
+   "does": "hears an amount, writes it down, uses the note later"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds a number from ropes, then writes it"
+  },
+  "fill": {
+   "claim": "produce",
+   "does": "writes the numbers that are missing from a row"
+  },
+  "clear": {
+   "claim": "explain",
+   "does": "changes a number that could be read in two ways"
+  },
+  "own": {
+   "claim": "transfer",
+   "does": "writes numbers that tell about something"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "the-waiter",
+   "can": "note",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "order": "3 spoons, 1 cup and 5 socks",
+      "pics": "a spoon, a cup and a sock",
+      "nums": "3, 1, 5"
+     },
+     {
+      "order": "2 socks, 4 spoons and 6 blocks",
+      "pics": "a sock, a spoon and a block",
+      "nums": "2, 4, 6"
+     },
+     {
+      "order": "7 blocks, 2 cups and 3 socks",
+      "pics": "a block, a cup and a sock",
+      "nums": "7, 2, 3"
+     },
+     {
+      "order": "8 blocks, 4 socks and 1 spoon",
+      "pics": "a block, a sock and a spoon",
+      "nums": "8, 4, 1"
+     },
+     {
+      "order": "9 blocks, 5 spoons and 2 socks",
+      "pics": "a block, a spoon and a sock",
+      "nums": "9, 5, 2"
+     }
+    ]
+   },
+   "materials": "what is in the order, and a few more of each: {order} | cups made of plastic | paper, crayon | a tray or box",
+   "setup": "on the paper draw {pics}, one below the other, with room for a number beside each | the things lie in another corner",
+   "ask": "child is the waiter | say the order slowly, one kind at a time, and wait while child writes the number: {order} | child puts the crayon down, takes the note along and brings the order | then: read me my order | on the note: {nums}",
+   "watch": [
+    {
+     "see": "writes the numbers, brings what the note says",
+     "means": "may use a written number to remember",
+     "next": "swap: child orders, you write and bring"
+    },
+    {
+     "see": "writes one back to front, brings the right amount",
+     "means": "knows the number | which way it faces comes later",
+     "next": "read it with thanks, go on"
+    },
+    {
+     "see": "makes strokes or dots",
+     "means": "a true way to write how many",
+     "next": "say: that works; put the number beside it"
+    },
+    {
+     "see": "never looks at the note",
+     "means": "may have a good memory",
+     "next": "say: now Toy brings the order, and Toy was not here: what does the note say?"
+    },
+    {
+     "see": "asks what a number looks like",
+     "means": "knows that it has a certain look",
+     "next": "write it on a scrap, let child copy it"
+    }
+   ],
+   "safety": "things too big to swallow: small objects are a choking risk under 3 or if child mouths things | crayon bits and marker caps: choking risk under 3 or if child mouths things | walk with empty crayon hand"
+  },
+  {
+   "id": "how-many-ropes",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "1",
+      "how": "one straight rope"
+     },
+     {
+      "n": "2",
+      "how": "one rope: a curve over the top, a slant down to the left, a flat foot to the right"
+     },
+     {
+      "n": "3",
+      "how": "one rope: two bumps on the right, open on the left"
+     },
+     {
+      "n": "4",
+      "how": "two ropes: one bent like a capital L, and a long straight one down through it"
+     },
+     {
+      "n": "5",
+      "how": "two ropes: one goes down a little, then round in a big belly to the right and back to the left at the bottom; the other is the flat roof, going right"
+     },
+     {
+      "n": "6",
+      "how": "one rope: a long curve down on the left that closes into a loop at the bottom"
+     },
+     {
+      "n": "7",
+      "how": "one rope: flat to the right, one sharp bend, a slant down to the left"
+     },
+     {
+      "n": "8",
+      "how": "one long rope that crosses itself in the middle, or two rings"
+     },
+     {
+      "n": "9",
+      "how": "one rope: a loop at the top, then down from its right side"
+     },
+     {
+      "n": "10",
+      "how": "two ropes: a straight one, and a ring on its right"
+     }
+    ]
+   },
+   "materials": "playdough from a shop, or from a recipe that cooks the dough | a card with a big {n}, a line under it to show which way up | paper, crayon",
+   "setup": "card in front of child, the right way up",
+   "ask": "ask for a guess: how many ropes will {n} need? | child rolls ropes, builds {n} beside the card | child runs a finger along it, starting near the top | then turn the card over: write {n} with the crayon | one way to build it: {how}",
+   "watch": [
+    {
+     "see": "builds it, then writes it without the card",
+     "means": "may hold the shape in mind",
+     "next": "ask: which other number needs the same number of ropes?"
+    },
+    {
+     "see": "uses more pieces than needed",
+     "means": "sees the parts, puts them together",
+     "next": "ask: could it be done with fewer?"
+    },
+    {
+     "see": "it faces the other way",
+     "means": "common while learning",
+     "next": "lay a finger on the card and on the rope at the same time, start near the top"
+    },
+    {
+     "see": "builds it well, the crayon one is shaky",
+     "means": "small moves are harder for the hand",
+     "next": "bigger paper, thick crayon"
+    },
+    {
+     "see": "makes snakes or cakes",
+     "means": "rolling is good work for the hands",
+     "next": "join in; look for a number hidden among the snakes"
+    }
+   ],
+   "safety": "dough: never made with raw flour, it can carry germs; not for eating; many kinds contain wheat, check for allergy; keep from pets | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "numbers-fell-off",
+   "can": "fill",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "given": "1, 2, 3, 5, 8 and 10",
+      "miss": "4, 6, 7 and 9",
+      "tip": "6 has its loop at the bottom, 9 has it at the top"
+     },
+     {
+      "given": "1, 4, 6, 7, 9 and 10",
+      "miss": "2, 3, 5 and 8",
+      "tip": "2 has a flat foot, 5 has a flat roof"
+     },
+     {
+      "given": "2, 3, 5, 6, 8 and 9",
+      "miss": "1, 4, 7 and 10",
+      "tip": "10 needs two signs: first 1, then 0 on its right"
+     },
+     {
+      "given": "1, 2, 4, 5, 7 and 10",
+      "miss": "3, 6, 8 and 9",
+      "tip": "3 is open on the left, 8 is closed all round"
+     }
+    ]
+   },
+   "materials": "long paper with ten boxes in a row, each as big as a hand | crayon | two spoons as playing pieces",
+   "setup": "write in their right boxes, counting from the left: {given} | leave the other boxes empty",
+   "ask": "say: some numbers fell off our game. Which ones? | child writes them in | then play: both spoons start in front of box 1; one shows one, two or three fingers, the other moves that many boxes and reads the number there; take turns; past 10 is home | missing: {miss} | good to know: {tip}",
+   "watch": [
+    {
+     "see": "knows which are missing, writes them so that they can be read",
+     "means": "may bring up the look of a number from memory",
+     "next": "next game: child makes the whole row"
+    },
+    {
+     "see": "knows the name, not how it looks",
+     "means": "knowing a number and writing it are two skills",
+     "next": "write it on a scrap, look, turn it over, child writes"
+    },
+    {
+     "see": "says the row from one to find each",
+     "means": "a good way",
+     "next": "ask: could you start at the box just before?"
+    },
+    {
+     "see": "writes one back to front",
+     "means": "it can still be read",
+     "next": "go on with the game"
+    },
+    {
+     "see": "wants to play, not write",
+     "means": "the game is good too",
+     "next": "share: child writes one, you write the rest"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "hard-to-read",
+   "can": "clear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "draw": "a 4 with its top closed to a rounded loop",
+      "two": "4 or 9",
+      "fix": "for 4, leave the top open or make sharp corners; for 9, make the loop round"
+     },
+     {
+      "draw": "a stick with a long slanting line at the top left, no foot",
+      "two": "1 or 7",
+      "fix": "for 1, make one plain stick; for 7, make the top line flat"
+     },
+     {
+      "draw": "a 3 whose ends on the left nearly close up",
+      "two": "3 or 8",
+      "fix": "for 3, leave the left side wide open; for 8, close both loops"
+     },
+     {
+      "draw": "a tall round loop with a tiny tail sticking up at the top",
+      "two": "0 or 6",
+      "fix": "for 6, make the tail long and the loop low; for 0, leave the tail off"
+     }
+    ]
+   },
+   "materials": "paper | dark crayon | a soft toy",
+   "setup": "draw this, as big as a hand, the right way up for child: {draw} | a line under it",
+   "ask": "say: Toy was in a hurry. What number could this be? could it be another one as well? | then: how would you write it, so that nobody gets it wrong? | child chooses one of the two and writes it clearly | answer: {two}; {fix}",
+   "watch": [
+    {
+     "see": "sees both, writes a clear one",
+     "means": "may know which part makes the number",
+     "next": "child draws a puzzling one for you"
+    },
+    {
+     "see": "sees only one of them",
+     "means": "a fair way to read it",
+     "next": "say: I read the other one; point to the part that made you think so"
+    },
+    {
+     "see": "makes it neater, still hard to tell",
+     "means": "may not see which part matters",
+     "next": "write both numbers clearly, side by side: where do they differ?"
+    },
+    {
+     "see": "says it is not a number at all",
+     "means": "sees that it does not fit",
+     "next": "ask: what would you change to make it one?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "a-page-of-numbers",
+   "can": "own",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "your child",
+      "qs": "how old, how many people at home, how many toes on one foot"
+     },
+     {
+      "who": "a soft toy",
+      "qs": "how many legs, how many eyes, how old it is (your child decides)"
+     },
+     {
+      "who": "one room at home",
+      "qs": "how many doors, how many windows, how many chairs"
+     }
+    ]
+   },
+   "materials": "paper | crayon",
+   "setup": "draw {who} together in the middle of the page",
+   "ask": "ask what numbers could go on a page about {who} | ideas: {qs} | child writes each number beside a small drawing | show the page to somebody, who reads it aloud | none is an answer too: 0",
+   "watch": [
+    {
+     "see": "writes numbers and enjoys it",
+     "means": "numbers can tell about real things",
+     "next": "start another page on another day"
+    },
+    {
+     "see": "draws, and asks you to write",
+     "means": "the ideas are the child's own",
+     "next": "write small; child may go over one"
+    },
+    {
+     "see": "makes up other questions",
+     "means": "just right",
+     "next": "use those instead"
+    },
+    {
+     "see": "a number is over ten",
+     "means": "uses the same signs, two side by side",
+     "next": "say it aloud, write it together"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  }
+ ],
+ "left_out": {
+  "the path of each number, writing in the air, from memory": "numeral-formation-0-10",
+  "telling somebody the path, giant and tiny, best of three, keeping score": "numeral-writing-0-10; these three pages could be one",
+  "any screen task": "a finger on glass is not a crayon, and nothing here can judge a drawn number",
+  "a mark for which way a number faces": "back to front is common while learning",
+  "11 and up": "number-writing-1-20"
+ }
+}

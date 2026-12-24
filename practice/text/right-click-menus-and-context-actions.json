@@ -1,0 +1,150 @@
+{
+ "title": "Right-click menus",
+ "intro": "Learning that the list under the right button belongs to the thing pointed at, and that opening it changes nothing.",
+ "errors": {
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Do two together, and say the reason aloud each time."
+  },
+  "clicks-beside-it": {
+   "means": "The learner may think the list is the same everywhere.",
+   "next": "Ask: \"Whose list do you need?\""
+  },
+  "clicks-where-it-should-go": {
+   "means": "The learner may be thinking ahead to where it should end up.",
+   "next": "Ask: \"What do you have in your hand now?\""
+  },
+  "clicks-where-it-came-from": {
+   "means": "The learner may be going back in thought.",
+   "next": "Ask: \"Where is it now, or where should it go?\""
+  },
+  "thinks-a-change-is-harmless": {
+   "means": "The learner may know that the list is safe, and take that for every line.",
+   "next": "Ask: \"Would the file or the text be different afterwards?\""
+  },
+  "thinks-looking-changes-it": {
+   "means": "The learner may be careful, or unsure of the word.",
+   "next": "Try it on a practice file and look together: \"Is anything different?\""
+  }
+ },
+ "lines": {
+  "after": "You choose this line in the list. Do your files or your text change? Tap one. Then tap the check mark.",
+  "after.look": "Your files and your text stay just as they are.",
+  "after.change": "Something is added, moved, renamed or taken away.",
+  "spot.photo": "What do you right-click? Tap one. Then tap the check mark.",
+  "spot.photo.why": "The list belongs to the thing under the arrow.",
+  "spot.folder": "What do you right-click? Tap one. Then tap the check mark.",
+  "spot.folder.why": "A new thing needs an empty place.",
+  "spot.name": "What do you right-click? Tap one. Then tap the check mark.",
+  "spot.name.why": "The name belongs to the file, so the file offers Rename.",
+  "spot.link": "What do you right-click? Tap one. Then tap the check mark.",
+  "spot.link.why": "Only the link offers to open in a new tab.",
+  "spot.word": "What do you right-click to see other spellings? Tap one. Then tap the check mark.",
+  "spot.word.why": "The spelling belongs to that one word.",
+  "spot.paste": "What do you right-click? Tap one. Then tap the check mark.",
+  "spot.paste.why": "Pasting happens where you point.",
+  "spot.bin": "What do you right-click to get it back? Tap one. Then tap the check mark.",
+  "spot.bin.why": "The bin is a folder. The file offers Restore or Put Back.",
+  "spot.tabs": "What do you right-click? Tap one. Then tap the check mark.",
+  "spot.tabs.why": "That tab offers to close the other tabs.",
+  "spot.program": "What do you right-click? Tap one. Then tap the check mark.",
+  "spot.program.why": "The icon stands for the program. Its list can quit or close."
+ },
+ "tasks": {
+  "what-do-you-point-at": {
+   "title": "What to point at",
+   "about": "This checks whether the learner can choose the thing to point at for a job."
+  },
+  "look-or-change": {
+   "title": "Look or change",
+   "about": "This checks whether the learner can tell lines that change nothing from lines that change something."
+  },
+  "four-places-four-lists": {
+   "title": "Compare the lists",
+   "materials": "A computer, tablet or phone with a browser, and paper and pencil.",
+   "setup": "Open with the right button, two fingers, Control-click on a Mac, or a long press. Choose nothing, and close with Escape or a tap beside it.",
+   "say": "First place: {spot}. Second place: {other}. Before each ask: \"Which three lines do you expect?\" Open it, compare and close. Ask: \"Which lines were in both? Which in only one? Why does that one belong only there?\"",
+   "watch": [
+    {
+     "see": "Explains a line by the thing it belongs to.",
+     "means": "May understand why the list changes.",
+     "next": "Ask: \"What would a list for a song offer?\""
+    },
+    {
+     "see": "Reads every line and gets lost.",
+     "means": "Lists are long, and Windows hides more behind Show more options.",
+     "next": "Look for one line only, Copy for example."
+    },
+    {
+     "see": "Chooses a line by mistake.",
+     "means": "This happens easily.",
+     "next": "Look at what it did, then use Undo or close it."
+    },
+    {
+     "see": "No list appears.",
+     "means": "Some places and some web pages have none, or their own.",
+     "next": "It is a fair finding. Try the next place."
+    }
+   ],
+   "safety": "Choose nothing in the list. On a web page do not download or install anything."
+  },
+  "only-with-the-list": {
+   "title": "Only the list",
+   "materials": "A computer, and one practice file on the desktop.",
+   "setup": "On a Chromebook, work in the Files app. No keys, except for typing a name. The menus at the top are not allowed.",
+   "say": "The learner does this with the list alone: {job}. Before each step ask: \"What do you point at, and which line will you look for?\" At the end check: {end}. Ask: \"Where else could you have found the same line?\"",
+   "watch": [
+    {
+     "see": "Points at the right thing before looking for the line.",
+     "means": "May have the idea: thing first, then action.",
+     "next": "Do the same with a photo."
+    },
+    {
+     "see": "Looks for Paste on the file, not beside it.",
+     "means": "Pasting needs a place.",
+     "next": "Ask: \"Where should the copy lie?\""
+    },
+    {
+     "see": "Cannot find the word, because Windows shows Copy and Rename as small pictures.",
+     "means": "New versions do that.",
+     "next": "Hold the arrow over each picture until its name appears."
+    },
+    {
+     "see": "Uses the wrong button out of habit.",
+     "means": "The finger goes its own way.",
+     "next": "No harm done. Say which button aloud."
+    }
+   ],
+   "safety": "Use only the practice file and folder. Do not empty the bin, since other things may be in it."
+  },
+  "will-it-delete-my-photos": {
+   "title": "Is it safe",
+   "materials": "Nothing is needed, or a practice file to show it on.",
+   "setup": "Say: \"Somebody tells you: '{says}.'\"",
+   "say": "Ask: \"What is right in it? What is not? What would you say, and what would you show them?\" The main point: {answer}.",
+   "watch": [
+    {
+     "see": "Separates opening the list from choosing a line.",
+     "means": "May have the most important idea.",
+     "next": "Ask: \"Which lines would you try last?\""
+    },
+    {
+     "see": "Says only that it is safe.",
+     "means": "That is half of it.",
+     "next": "Ask: \"Also Delete?\""
+    },
+    {
+     "see": "Says it is better never to touch it.",
+     "means": "The care is understandable.",
+     "next": "Open a list together on the practice file and close it with Escape."
+    }
+   ],
+   "safety": "Show it on a practice file only.",
+   "values": {
+    "opening the list deletes nothing; only the line Delete does, and then the photo mostly lies in the bin first": "opening the list deletes nothing. Only the line Delete does, and then the photo mostly lies in the bin first",
+    "press Escape or click beside it; pulling the plug is the greater risk": "press Escape or click beside it. Pulling the plug is the greater risk",
+    "the list is safe, the lines are not all the same: Delete, Rename and Cut do change things": "the list is safe, but the lines are not all the same. Delete, Rename and Cut do change things"
+   }
+  }
+ }
+}

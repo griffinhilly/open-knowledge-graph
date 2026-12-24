@@ -20,60 +20,80 @@ status: validated
 # Preventing Cross-Contamination
 
 ## Core Idea
-Cross-contamination happens when harmful bacteria from raw foods (especially meat) touch ready-to-eat foods or surfaces. Raw chicken bacteria can transfer to vegetables or cutting boards, causing food poisoning. Preventing this means using separate cutting boards for meat and vegetables, washing hands and surfaces after handling raw meat, and keeping raw meat away from other foods in storage.
+
+Raw meat, chicken, fish and egg can carry germs, and heat kills them. Cross-contamination means germs move from raw food to food that nobody will cook, such as salad or bread. They travel on hands, boards, knives, plates, cloths and in drips. To stop them, a cook uses one board for raw meat and another for the rest, washes with soap and hot water, and keeps raw meat lowest in the refrigerator. Handling raw meat and raw egg is a grown-up job. You follow the path, say stop and wash your hands.
 
 ## How It's Best Learned
-Practice separating raw chicken and vegetables while preparing a meal. Use food coloring or dye to visualize how bacteria might spread from raw chicken to other foods if you're not careful. Learn by watching how professional kitchens organize their prep stations.
+Who does what: a grown-up handles raw meat, fish and egg. You follow the path of the germs, tell somebody when they move on, and wash your hands. Everything on this list is done with paper and a sponge.
+
+1. Make a pretend kitchen from sheets of paper on a table: faucet, salt, oil, stove, towel. Play cook with a clean new sponge as the meat. Somebody puts a note on everything the cook touches.
+2. Play it again with salt, oil and pan set out first. Now there are fewer notes.
+3. Write the shopping on slips and lay them on a drawn refrigerator. Raw meat goes lowest, in a dish.
+4. Listen to a cooking story and clap when germs move on.
+
+In real cooking, food that nobody cooks is cut first, then raw meat. After that the grown-up washes board, knife, counter and hands with hot water and soap, the hands for 20 seconds. Raw meat is not rinsed, because that splashes germs about. Cooked food goes on a clean plate.
+
+Stuck? Ask two things: what did it touch? Will this be cooked before we eat it?
 
 ## Common Misconceptions
-- As long as meat is cooked thoroughly, cross-contamination doesn't matter (bacteria from raw meat can survive on surfaces and contaminate vegetables eaten raw). - Wooden cutting boards are safer than plastic (neither is inherently safer; what matters is cleaning and disinfection). - Washing your hands once after handling raw meat is enough (you should wash hands and surfaces multiple times if you handle other foods between them).
+- When the meat is cooked, everything is safe. (The board, the knife and the salad were never cooked.)
+- A wooden board needs no washing. (Wood and plastic both carry germs. Plastic is easier to clean after raw meat.)
+- One wash at the end is enough. (Wash each time you go from raw food to something else.)
+- It looks clean, so it is clean. (You cannot see germs.)
+- Rinsing chicken makes it safe. (It splashes germs about. Heat makes it safe: 165°F, 74°C, in the thickest part.)
 
 ## Questions
 
 ```yaml
-- question: "You cut raw chicken on a cutting board, then cook the chicken to the recommended safe internal temperature. You then cut salad tomatoes on the same unwashed board. Is the salad safe to eat?"
+- question: "Raw chicken was cut on a board and then cooked well. Tomatoes were cut on the same board, and nobody had washed it. Which food can make people ill?"
   type: multiple-choice
   options:
-    - "Yes — cooking the chicken to a safe temperature killed all the bacteria, including any on the board"
-    - "No — cooking the chicken does nothing to remove bacteria already transferred to the cutting board surface, which then contaminated the tomatoes"
-    - "Yes — vegetables cannot harbor bacteria from raw poultry"
-    - "No — but only if you cut the tomatoes immediately after the chicken and not after a waiting period"
-  answer: 1
-  explanation: "This is the central misconception about cross-contamination. Cooking the chicken kills bacteria inside the chicken — but bacteria already transferred to the cutting board surface remain there. The board was never cooked. When tomatoes are then cut on the contaminated board, those bacteria transfer to the tomatoes, which will be eaten raw. The pathway to illness was established when the chicken touched the board; cooking the chicken afterward cannot reverse that."
+    - "The tomatoes"
+    - "The chicken"
+    - "Both of them"
+    - "Neither of them"
+  answer: 0
+  explanation: "Cooking killed the germs in the chicken. The board never got hot, so its germs went to the tomatoes, and nobody cooks those."
 
-- question: "After handling raw ground beef, you touch the pepper grinder to season your vegetables — without washing your hands first. What is the cross-contamination risk?"
+- question: "A cook touches raw beef, then the pepper mill, then washes hands. What still needs washing?"
   type: multiple-choice
   options:
-    - "None — the pepper grinder doesn't touch the vegetables directly, only the pepper does"
-    - "Bacteria from the raw beef on your hands can transfer to the pepper grinder; when the grinder is next used, those bacteria can contaminate whatever food it contacts"
-    - "Low — the salt in the pepper would kill most bacteria"
-    - "None — indirect transfer through objects like grinder lids is not how cross-contamination works"
-  answer: 1
-  explanation: "Cross-contamination doesn't require direct contact between raw meat and ready-to-eat food. The pathway is often indirect: raw meat → hands → pepper grinder → food. Any surface or object that contacts raw meat (or hands that touched it) becomes a potential vector. This is why the prevention protocol focuses on 'anything that touched the raw meat' — not just the meat itself, but all downstream surfaces, tools, and utensils."
+    - "The pepper mill"
+    - "The pan"
+    - "The hands, once more"
+    - "Nothing"
+  answer: 0
+  explanation: "The mill was touched while the hands were dirty. The next person would pick the germs up."
 
-- question: "Bacteria from raw chicken can cause illness even if the chicken itself is cooked to a safe temperature, if cross-contamination to other foods already occurred."
+- question: "Salad can make people ill although the chicken beside it was cooked well."
   type: true-false
   answer: true
-  explanation: "Cooking kills bacteria in the food being cooked — but only in that food. Ready-to-eat foods that were already contaminated by cross-contamination never get cooked, so the bacteria on them survive to the plate. The safety of the chicken tells you nothing about the safety of the salad that sat next to it or was cut on the same surface. Cross-contamination must be prevented before it happens; it cannot be undone by cooking."
+  explanation: "If raw juice got on the salad, the germs stay there. Nobody cooks salad."
 
-- question: "Using a wooden cutting board for raw meat is safer than using a plastic board because wood naturally has antibacterial properties that kill pathogens."
+- question: "A wooden board is safe for raw meat and then for bread, because wood kills germs."
   type: true-false
   answer: false
-  explanation: "Neither wooden nor plastic cutting boards are inherently safer — both can harbor bacteria if not cleaned and sanitized properly. While some research suggests wood may have mild antibacterial properties, this effect is not reliable enough to prevent cross-contamination. The important factor is thorough cleaning and sanitation after contact with raw meat, not the material of the board. Using separate, designated boards (one for meat, one for produce) is the practical standard regardless of material."
+  explanation: "Any board can carry germs. Plastic is easier to clean after raw meat. Best is one board for raw meat and one for the rest, both washed with hot water and soap, and thrown out when they have deep grooves."
 
-- question: "Why does cooking the meat thoroughly NOT protect you from cross-contamination that already occurred on a cutting board or other surface?"
+- question: "Why does raw chicken stand on the lowest shelf of the refrigerator?"
   type: short-answer
-  answer: "Cooking kills bacteria only in the food that reaches the safe temperature. Once bacteria from raw meat transfer to a cutting board, knife, or hands, those surfaces were never cooked — their contamination remains. If ready-to-eat foods like salad greens or cooked leftovers then contact those surfaces, the bacteria transfer to foods that will never be cooked again. The contamination event is a one-way, irreversible transfer; cooking the original meat afterward has no effect on what already spread."
-  explanation: "Understanding this prevents the dangerous 'but I cooked it' reasoning. The critical variable is whether each specific food reaches a safe temperature — not whether the dish as a whole was cooked. Ready-to-eat foods by definition skip that step, making them completely dependent on prevention rather than heat treatment. This is why physical separation in space and time is the only reliable strategy."
+  answer: "Its juice can drip and carry germs. On the lowest shelf, in a dish, it cannot drip on food that nobody cooks."
+  explanation: "Cold slows germs down, but it does not kill them."
 ```
 
 ## Explainer
 
-From your study of kitchen safety and hygiene, you know that harmful bacteria exist in food environments and that handwashing and clean surfaces are essential defenses. **Cross-contamination** is the specific mechanism by which bacteria travel from a contaminated source — almost always raw meat, poultry, or seafood — to a food that won't be cooked further. The danger is that cooking kills bacteria, but only if the food itself reaches a safe temperature. Ready-to-eat foods like salads, fruit, or cooked leftovers never get that second chance. If bacteria transfer to them, those bacteria survive to the plate.
+Raw meat, chicken, fish and egg can carry germs that make people ill. Heat kills those germs, so cooked chicken is a different thing from raw chicken.
 
-The transfer pathway is often invisible and indirect. Raw chicken on a cutting board leaves behind bacteria you cannot see. If you then cut tomatoes on that same surface without washing it, the tomatoes pick up that contamination. Your hands work the same way: handle raw meat, touch the spice jar lid, and now bacteria are on the spice jar. This indirect transfer — not just obvious splashing — is why the protocol is about anything that touched the raw meat, not just the meat itself. The board, the knife, the bowl that held it, and your hands are all potential vectors.
+The trouble starts when germs move to food that nobody heats, such as salad, bread, fruit or a cake. Nobody can see them move.
 
-The key physical principle behind prevention is **separation in space and time**. Use color-coded cutting boards (or just designate one board for raw meat and never use it for anything else). Store raw meat on the lowest shelf in the refrigerator so drips cannot fall onto ready-to-eat foods below. When prepping a meal, finish all your vegetable cutting before handling raw meat — or fully clean and sanitize between. After handling raw meat, wash hands with soap for at least 20 seconds, paying attention to fingernails and between fingers, before touching anything else.
+Follow one path. A cook has raw beef on their fingers. The fingers turn the pepper mill. Later your fingers turn the same mill. Then you pick up your apple, and the germs have reached your food.
 
-One common error is believing that thorough cooking of the finished dish makes prior contamination irrelevant. If raw chicken juice drips onto your ready-to-eat salad greens, cooking the chicken perfectly afterwards does nothing to protect the salad. The pathway to illness was already established. Safe kitchen practice treats cross-contamination as a one-way, irreversible event: once the pathogen transfers, the only protection is that the food itself gets cooked — which is why raw-to-ready-to-eat transfer must simply be prevented.
+There are other ways too. Juice can drip in the refrigerator. Germs can ride on a knife or a sponge, on a plate that is used twice, or in the sauce the meat lay in. Cooking the chicken well does nothing for the salad.
+
+Four things stop the germs. First, keep apart: raw meat gets its own bag, its own board and the lowest shelf, in a dish. Second, mind the order: salad first and raw meat last. Third, wash: hands for 20 seconds, and board, knife and counter with hot water and soap. Fourth, take a fresh plate and clean tongs for cooked food.
+
+Raw meat is not rinsed, because the water splashes germs all over the sink.
+
+A grown-up handles raw meat and checks the heat in the middle. Chicken needs 165°F (74°C), and ground beef needs 160°F (71°C). Your job is a good one. You know the path, and you can say stop.
 

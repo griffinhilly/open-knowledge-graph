@@ -1,0 +1,17 @@
+{
+ "id": "why-water-is-important",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Most of Earth's water is salty ocean water that people cannot drink -- only a tiny fraction is usable freshwater\"",
+   "new": "    - \"Most of it is salty, and only a tiny part is fresh water we can use\"",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"All water is the same and can be used for anything\"",
+   "new": "    - \"All water is the same, so any of it can be used for anything\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

@@ -1,0 +1,321 @@
+{
+ "topic": "making-music-and-art-together",
+ "understand": {
+  "hand": "a hand can follow a sound: start, stop, long, short, fast, slow",
+  "read": "marks can stand for sounds, so a picture can be played",
+  "choice": "the same music gives different pictures | no color or shape is the right one",
+  "order": "a song with a story can be drawn in parts"
+ },
+ "can": {
+  "follow": {
+   "claim": "produce",
+   "does": "keeps a line going for as long as a sound lasts"
+  },
+  "lead": {
+   "claim": "explain",
+   "does": "finds out that the crayon follows the sound, and uses it"
+  },
+  "play": {
+   "claim": "transfer",
+   "does": "plays a row of marks as sounds, in order"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws with two kinds of music and tells what the hand did"
+  },
+  "parts": {
+   "claim": "produce",
+   "does": "puts pictures of a song's parts in the order they are sung"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "the-crayon-obeys-you",
+   "can": "lead",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sound": "tapping on a bowl",
+      "need": "an upturned plastic bowl"
+     },
+     {
+      "sound": "clapping",
+      "need": "only hands"
+     },
+     {
+      "sound": "shaking a box",
+      "need": "a small box, taped shut, with a spoon inside"
+     }
+    ]
+   },
+   "materials": "paper | a crayon for the adult, then one for child | for the sound: {need}",
+   "setup": "child makes the sound, adult holds the crayon on the paper",
+   "ask": "say nothing about the rule | say: you make the sound, watch what my crayon does | adult moves the crayon only while child plays, stops when child stops, goes fast when it is fast | after a while ask: what makes my crayon go? | answer: your sound does | then swap",
+   "watch": [
+    {
+     "see": "stops or speeds up on purpose to test you",
+     "means": "may have found the link between sound and mark",
+     "next": "ask: can you make it draw something slow?"
+    },
+    {
+     "see": "plays on without looking at the paper",
+     "means": "the playing is the fun",
+     "next": "stop and start big: put the crayon down with a bump when it is quiet"
+    },
+    {
+     "see": "tells you what to draw",
+     "means": "thinks the words are in charge",
+     "next": "say: my crayon only listens to {sound}"
+    },
+    {
+     "see": "draws on after the sound stops, once you swap",
+     "means": "stopping a moving hand is hard",
+     "next": "make the stop clearer: say freeze, or sway together first"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | box taped shut | not loud, not close to an ear"
+  },
+  {
+   "id": "line-as-long-as-the-sound",
+   "can": "follow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "voice": [
+      "hum",
+      "sing aaah on one note",
+      "buzz like a bee"
+     ]
+    },
+    "rows": [
+     {
+      "a": "a long one",
+      "b": "a very short one"
+     }
+    ],
+    "swap": [
+     "a",
+     "b"
+    ]
+   },
+   "materials": "a long sheet of paper | a crayon",
+   "setup": "adult sits beside child and turns face away, so child has to listen",
+   "ask": "say: put your crayon down when my sound starts, go slowly, and lift it when it stops | {voice}: first {a} | then, lower down on the paper, {b} | ask: which line goes with the long sound? | usual result: the longer line; if child drew the short one very fast it can come out long, and then child may say so and be right | then child makes the sounds and you draw",
+   "watch": [
+    {
+     "see": "stops when the sound stops",
+     "means": "may be hearing how long it lasts",
+     "next": "add a third sound, middle long, or two short ones with a gap"
+    },
+    {
+     "see": "fills the paper each time",
+     "means": "the end of a sound is easy to miss",
+     "next": "do it in the air with a finger first"
+    },
+    {
+     "see": "the lines do not fit the sounds, but child knows which is which",
+     "means": "the ear may be ahead of the hand",
+     "next": "trust the ear; try bigger paper and a slower hand"
+    },
+    {
+     "see": "stops when you breathe or move, before the end",
+     "means": "may be watching you",
+     "next": "sit behind child"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "play-my-marks",
+   "can": "play",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "first": [
+      "you draw and your child plays",
+      "your child draws and you play"
+     ]
+    },
+    "rows": [
+     {
+      "one": "a dot",
+      "s1": "one tap",
+      "two": "a long line",
+      "s2": "a long hum",
+      "back": "a row that is the same from both ends sounds the same",
+      "on": "your voice, and an upturned plastic bowl or your knees"
+     },
+     {
+      "one": "a big dot",
+      "s1": "a loud tap",
+      "two": "a small dot",
+      "s2": "a quiet tap",
+      "back": "a row that is the same from both ends sounds the same",
+      "on": "an upturned plastic bowl or your knees"
+     },
+     {
+      "one": "a line going up",
+      "s1": "a voice that slides up",
+      "two": "a line going down",
+      "s2": "a voice that slides down",
+      "back": "from the other end, a line that goes up goes down; up and then down sounds the same, but two ups sound like two downs",
+      "on": "only your voice"
+     }
+    ]
+   },
+   "materials": "paper and a crayon | {on}",
+   "setup": "agree what the marks mean: {one} is {s1}, {two} is {s2} | then {first} a row of four or five marks, with space between them",
+   "ask": "say: this is music on paper. let us play it from this end to that end | the one who plays goes along with a finger | then play it from the other end: does it sound the same? | answer: {back} | then swap jobs",
+   "watch": [
+    {
+     "see": "goes mark by mark and makes the sound for each",
+     "means": "may read marks as sounds",
+     "next": "add a new mark: child decides what it sounds like"
+    },
+    {
+     "see": "plays something of their own, not the marks",
+     "means": "likes to play free",
+     "next": "ask: can you draw what you just played?"
+    },
+    {
+     "see": "jumps about in the row",
+     "means": "a row has no start for everyone",
+     "next": "put a star where it begins; slide a finger along together"
+    },
+    {
+     "see": "mixes up the two sounds",
+     "means": "two rules at once is a lot",
+     "next": "use only one kind of mark, with gaps, then bring in the second"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | not loud, not close to an ear"
+  },
+  {
+   "id": "two-tunes-one-paper",
+   "can": "draw",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "pair": [
+      "a slow song you hum, then a fast one",
+      "a fast song you hum, then a slow one",
+      "quiet music, then livelier music, from a radio or phone"
+     ],
+     "with": [
+      "crayons",
+      "washable markers",
+      "washable paint and a brush"
+     ]
+    }
+   },
+   "materials": "paper folded down the middle and opened again | {with}",
+   "setup": "child sits; paper taped to the table",
+   "ask": "listen first with hands still | say: let your hand go with the music on this side | then: now the other side, with the next kind | the two kinds: {pair} | stop between them | ask: what did your hand do here? and here? | there is no color or shape it should be",
+   "watch": [
+    {
+     "see": "the two sides look different and child tells why",
+     "means": "is linking the sound and the hand",
+     "next": "ask: what was the music like when you made this part?"
+    },
+    {
+     "see": "the two sides look the same",
+     "means": "fine; the picture may matter more than the music",
+     "next": "ask: did it feel the same to you?"
+    },
+    {
+     "see": "draws a house or a person",
+     "means": "the own idea is stronger",
+     "next": "fine: ask what music that person would like"
+    },
+    {
+     "see": "stops drawing to listen or dance",
+     "means": "the music has the whole body",
+     "next": "dance now, draw after; crayon stays on the table"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | washable, child-safe materials, not for eating | crayon, brush or marker stays on the table while dancing | clear the floor before dancing | music low"
+  },
+  {
+   "id": "song-in-three-pictures",
+   "can": "parts",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "mix": [
+      "shuffle them",
+      "lay them in the wrong order"
+     ]
+    },
+    "rows": [
+     {
+      "song": "Itsy Bitsy Spider",
+      "p": "a spider on a spout; rain; the sun"
+     },
+     {
+      "song": "Humpty Dumpty",
+      "p": "an egg on a wall; the egg fallen down; the king's horses or men"
+     },
+     {
+      "song": "Jack and Jill",
+      "p": "two children going up a hill; Jack falling; Jill tumbling after"
+     }
+    ]
+   },
+   "materials": "three small pieces of paper | crayons | the rhyme {song}, sung or spoken",
+   "setup": "sing or say it together twice first",
+   "ask": "say: this song has a story. let us draw three parts of it: {p} | quick drawings, by either of you; a few lines will do | then {mix} | ask: can you put them in order, so we can sing along? | sing or say it slowly while child points | answer: {p}",
+   "watch": [
+    {
+     "see": "puts them in order and points as you sing",
+     "means": "may hold the song as a story in parts",
+     "next": "take one away: which part is gone?"
+    },
+    {
+     "see": "starts right, then swaps two",
+     "means": "three in a row is a lot",
+     "next": "sing it up to there and stop: what comes now?"
+    },
+    {
+     "see": "cannot tell which picture is which",
+     "means": "the drawings may be hard to read, which says nothing about the song",
+     "next": "name each picture together first"
+    },
+    {
+     "see": "sings the song and leaves the pictures",
+     "means": "knows the song by heart",
+     "next": "sing on, and you point"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  }
+ ],
+ "left_out": {
+  "which color is a sad song": "no right answer; what music brings to mind is covered by musical-moods",
+  "stamping prints on the beat": "paint, print and beat at once is too much; the beat is covered by moving-to-music",
+  "drawing while dancing": "a crayon in a moving hand can poke an eye",
+  "instruments to make": "covered by the instrument topics"
+ }
+}

@@ -1,0 +1,185 @@
+{
+ "title": "The five senses",
+ "intro": "Your child is learning that each sense brings its own kind of news, that senses can check each other, and that much of the taste of food is smell. There are more than five senses, and some people do not have every one and find out in other ways.",
+ "errors": {},
+ "tasks": {
+  "eyes-can-be-wrong": {
+   "title": "Can eyes be wrong?",
+   "materials": "You need {things}.",
+   "setup": "First, {prep}. If your child does not see well, let the hands go first and leave out the question about looking.",
+   "say": "Ask, \"Just by looking: {q}\" Then ask, \"How could we check with another sense?\" Let your child try. For you, what comes out: {ans}. Ask, \"What did your {part} tell you that your eyes could not?\"",
+   "watch": [
+    {
+     "see": "Thinks of a way and tries it.",
+     "means": "Your child may know that one sense can check another.",
+     "next": "Ask, \"Where else could eyes be wrong?\""
+    },
+    {
+     "see": "Looks harder or longer.",
+     "means": "Looking is what most of us do first.",
+     "next": "Say, \"Eyes have told us all they can. Who else could help?\""
+    },
+    {
+     "see": "Knew it before checking.",
+     "means": "Your child may have met this before.",
+     "next": "Ask, \"How did you know?\" Then let your child set up a trick for you."
+    },
+    {
+     "see": "Holds on to what the eyes said.",
+     "means": "Eyes are very convincing.",
+     "next": "Do it once more, slowly, with eyes closed."
+    }
+   ],
+   "safety": "Use plastic, not glass. Stay beside your child with water, wipe up spills and empty the cup after. Use nothing heavy enough to hurt a foot.",
+   "values": {
+    "is it still straight?": "Is it still straight?",
+    "which one is full?": "Which one is full?",
+    "which one is heavier?": "Which one is heavier?"
+   }
+  },
+  "taste-with-the-nose-shut": {
+   "title": "Taste, nose shut",
+   "materials": "A spoonful each of two soft foods your child already eats: {two}.",
+   "setup": "Sit at the table. Your child pinches their own nose shut and breathes through the mouth; you never hold it. Try the nose pinch first with nothing in the mouth.",
+   "say": "\"Close your eyes, nose shut. Here is a small spoonful. Swallow it first.\" When the mouth is empty, ask, \"Which one was it?\" Then say, \"Let go of your nose and breathe. What is it now?\" The taste stays in the mouth, so the change can still be noticed; if not, give one more small spoonful with the nose open. Usually it is hard to tell with the nose shut and easier when it opens, though sweet or sour can still be tasted. Ask, \"What does your nose do when you eat?\" Much of what we call taste is smell. Then swap, and your child gives you a spoonful.",
+   "watch": [
+    {
+     "see": "Is not sure, then knows when the nose opens.",
+     "means": "Your child has felt that smell is part of it.",
+     "next": "Ask, \"What is food like when you have a cold?\""
+    },
+    {
+     "see": "Knows it at once with the nose shut.",
+     "means": "One food may be sweeter or smoother, or the nose was not quite shut.",
+     "next": "Say, \"Something told you. Was it sweet, sour, thick?\""
+    },
+    {
+     "see": "Does not like the nose shut, or cannot do it.",
+     "means": "It feels odd.",
+     "next": "Stop. Pinch your own nose and let your child give you the spoonful."
+    },
+    {
+     "see": "Does not want to taste.",
+     "means": "That is your child's choice.",
+     "next": "Let your child only smell the two, with eyes closed."
+    }
+   ],
+   "safety": "Use soft, smooth food only, one small spoonful, sitting up, with nothing to chew while the nose is shut. Your child swallows before talking or laughing and may let go of the nose at any time. Stop if your child coughs. Skip this with a cold or a blocked nose. It is not for a child who has trouble with swallowing or breathing. It is also not for one who does not yet eat smooth food easily or cannot yet breathe through the mouth when asked: let them smell the two foods instead. Check for allergies. Your child tastes only what you give, never an unknown thing."
+  },
+  "tell-me-so-i-can-find-it": {
+   "title": "Tell me, I'll find it",
+   "materials": "You need {four}, and a bag or a box with a hole for a hand.",
+   "setup": "Show all four things and name them. While you look away, your child picks one with a hand in the bag. Then your child tells and you find.",
+   "say": "\"Don't say its name or what it's for. Tell me what your {sense} can tell you.\" Guess from the words alone. If two would fit, say, \"It could be this or this. Tell me more.\" Then swap.",
+   "watch": [
+    {
+     "see": "Gives words that fit only one.",
+     "means": "Your child is thinking of what the listener needs.",
+     "next": "Use things that are more alike."
+    },
+    {
+     "see": "Says \"It is nice\" or \"I like it\", or a word that fits two of the things.",
+     "means": "It is a start.",
+     "next": "If two fit, say which two it could be. Ask for one more thing the hand notices."
+    },
+    {
+     "see": "Says the name.",
+     "means": "A name is hard to keep back.",
+     "next": "Laugh, and take another one."
+    },
+    {
+     "see": "Shows with hands or makes the noise.",
+     "means": "That tells too.",
+     "next": "Find it, and give the word, such as smooth or crinkly."
+    },
+    {
+     "see": "Pulls it out to look.",
+     "means": "Your child wants to be sure.",
+     "next": "That is fine. Hide it again and have your child tell."
+    }
+   ],
+   "safety": "Put nothing small, sharp or breakable in the bag. Use a paper or cloth bag, never a plastic one, and never over the head."
+  },
+  "news-from-inside": {
+   "title": "News from inside",
+   "materials": "Nothing to gather.",
+   "setup": "Clear the floor. Then {ready}.",
+   "say": "\"{do}\" Then ask, \"{q} Was it eyes, ears, nose, tongue or skin?\" Wait, and take any idea. For you: {ans}. Say, \"People often count five senses. The body has more.\"",
+   "watch": [
+    {
+     "see": "Says one of the five.",
+     "means": "It can be part of the answer, and it is the list your child knows.",
+     "next": "{five}"
+    },
+    {
+     "see": "Says \"I just know\" or \"My body.\"",
+     "means": "That is close.",
+     "next": "Say, \"Yes, something inside you tells your brain.\""
+    },
+    {
+     "see": "Finds another one, such as needing the toilet or being tired.",
+     "means": "Your child has the idea.",
+     "next": "Start a list together."
+    },
+    {
+     "see": "Wobbles, misses the nose, or is not thirsty at all.",
+     "means": "All of this is fine; nobody is testing it.",
+     "next": "Laugh, and go back to asking what told your child."
+    }
+   ],
+   "safety": "Stand close beside your child, near a wall. Keep the floor clear, with no socks on a smooth floor. Your child may open their eyes at any time. Never hold back food or drinks.",
+   "values": {
+    "ears is a good answer: a part deep inside them notices tipping; eyes and feet help too | ask: what else tells you?": "Say that ears is a good answer, since a part deep inside them notices tipping, and eyes and feet help too. Ask, \"What else tells you?\"",
+    "say: your eyes were shut. what does your arm tell you?": "Say, \"Your eyes were shut. What does your arm tell you?\"",
+    "a dry mouth is a good clue | ask: what does your belly tell you?": "Say that a dry mouth is a good clue. Ask, \"What does your belly tell you?\"",
+    "child stands near a wall": "have your child stand near a wall",
+    "sit or stand with room for the arms": "sit or stand with room for the arms",
+    "stand on one foot, first with eyes open, then with eyes closed": "Stand on one foot with eyes open. Now close your eyes.",
+    "close your eyes, stretch out one arm, then slowly touch your own nose": "Close your eyes. Stretch out one arm. Slowly touch your nose.",
+    "sit still and find out if you are thirsty or hungry": "Sit still. Are you thirsty or hungry?",
+    "what tells you that you are tipping?": "What tells you that you are tipping?",
+    "how do you know where your hand is when you cannot see it?": "You can't see your hand. How do you know where it is?",
+    "how do you know?": "How do you know?"
+   }
+  },
+  "another-way-to-know": {
+   "title": "Another way to know",
+   "materials": "Nothing is needed. Have a toy if your child likes to act it out.",
+   "setup": "Say this in an everyday voice: \"{who}\" If your child or someone at home lives like this, ask them first: they know best.",
+   "say": "\"{q}\" Then ask, \"Is there another way?\" For you, some ways people use: {ways}. Say, \"Not everyone does it the same way.\"",
+   "watch": [
+    {
+     "see": "Finds a way with another sense.",
+     "means": "Your child may see that there are many ways to find out.",
+     "next": "Try it out together for a minute: {try}."
+    },
+    {
+     "see": "Says somebody has to help.",
+     "means": "Help is one way, and people do much on their own.",
+     "next": "Ask, \"And when nobody is there?\""
+    },
+    {
+     "see": "Says they cannot know.",
+     "means": "Your child may never have met this.",
+     "next": "Tell one way, then ask for one more."
+    },
+    {
+     "see": "Is sad for the person.",
+     "means": "That is kind, and there is more to it.",
+     "next": "Say, \"It is one part of life. They know many ways and like many things.\""
+    }
+   ],
+   "safety": "No blindfold. If your child wants to try, they close their eyes while sitting down. Never taste food to find out if it is still good. Use cold water only.",
+   "values": {
+    "let a phone buzz in child's hand, or switch a lamp on and off as the doorbell": "let a phone buzz in your child's hand, or switch a lamp on and off as the doorbell",
+    "you pour cold water into a plastic cup; child listens, eyes closed, and says stop": "you pour cold water into a plastic cup, and your child listens with eyes closed and says stop",
+    "close your eyes, sitting, and tell two shirts apart by feel": "close your eyes, sitting down, and tell two shirts apart by feel",
+    "read the date, look for lumps, ask someone else to smell it; not by tasting: it can make you sick": "read the date, look for lumps, or ask someone else to smell it, and never by tasting, which can make you sick",
+    "how can Ana tell which of two shirts is the one she wants?": "How can Ana tell which shirt is the one she wants?",
+    "how can Sam know that somebody is at the door?": "How can Sam know that somebody is at the door?",
+    "how can Lee find out if the milk is still good?": "How can Lee find out if the milk is still good?",
+    "how can Mina know that the cup is nearly full?": "How can Mina know that the cup is nearly full?"
+   }
+  }
+ }
+}

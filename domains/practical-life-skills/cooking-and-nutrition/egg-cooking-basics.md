@@ -20,53 +20,87 @@ status: validated
 # Simple Egg Cooking Methods and Techniques
 
 ## Core Idea
-Eggs can be cooked many ways: boiled in water (soft, medium, hard boiled based on time), fried in butter or oil (sunny-side up, over-easy, over-medium, over-hard), or scrambled (stirred constantly while cooking). Each method produces different textures. Boiled eggs are reliable and forgiving; fried eggs require attention to heat control. Scrambled eggs need constant stirring to remain creamy.
+
+Eggs can be boiled, scrambled, fried or baked. Heat turns the liquid egg firm, and low or medium-low heat does it evenly. For you, an egg is ready when white and yolk are firm all through. Food-safety experts advise this because raw egg can carry germs. A grown-up cracks, beats and cooks. You know the signs, ask whether it is firm and wash your hands if you touched an egg.
+
+## How It's Best Learned
+
+Who does what: a grown-up handles raw eggs and works at the stove. You name the steps and the signs, and you keep away from raw egg and from the stove. If you have an egg allergy, do not touch or taste egg.
+
+1. Play cook with a pretend egg and an empty cup. Tell each step: tap it on the flat counter, thumbs in the dent, open it low, look for shell, wash hands.
+2. Put this in order for hard-cooked eggs. A grown-up lays the eggs in one layer in a pot, covers them with cold water by 1 inch, heats it to a full boil, turns the burner off and puts the lid on. Medium eggs then take 9 minutes, large 12, extra large 15. Last they go into cold water. Higher in the mountains it takes longer.
+3. Listen to what is on a plate, such as brown edges and a wet top. What did the heat do?
+4. Find out which of two bottles has water in it, without opening them. A raw egg gives itself away in the same way.
+
+What a grown-up does after eggs: wash hands, cup and counter with soap, the hands for 20 seconds. Egg dishes with other things in them need 160°F (71°C) in the middle. Cooked eggs go back into the refrigerator within 2 hours. They are eaten within a week, peeled ones within 2 days.
+
+Fire in a pan or in the oven: Get out and shout for a grown-up. Do not fight the fire, and put no water on it. If no grown-up comes at once, or the fire does not go out, everyone leaves the home and calls 911 from outside.
+
+Burn: Get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in.
+
+Stuck, and not sure whether your egg is done? Do not eat it yet. Show it to a grown-up. If anything runs, it has to be cooked longer.
+
+## Common Misconceptions
+
+- A brown edge means the egg is done. (The middle can still be liquid.)
+- High heat is quicker and just as good. (The outside gets hard before the inside is firm.)
+- A clean shell has no germs. (You cannot see them. Wash your hands.)
+- A boiled egg keeps on the table because of its shell. (It belongs in the refrigerator within 2 hours.)
+- A gray-green ring means the egg is bad. (It only shows that it cooked for a long time.)
 
 ## Questions
 
 ```yaml
-- question: "You want sunny-side-up eggs with a fully set white and a liquid yolk. You turn the burner to high to cook them quickly. What will most likely happen?"
+- question: "A grown-up wants to fry an egg so that it is firm but not burned. Which heat is right?"
   type: multiple-choice
   options:
-    - "Perfect results — high heat ensures the white sets before the yolk overcooks"
-    - "The edges of the white will become rubbery and may brown or burn while the center takes longer to set, and the yolk may overcook"
-    - "The yolk cooks first because it is on top and faces the heat directly"
-    - "Nothing changes — eggs cook identically at any heat above medium"
+    - "High, to be quick"
+    - "Medium-low"
+    - "High, then a splash of water"
+    - "No heat, only a lid"
   answer: 1
-  explanation: "Egg proteins denature at specific temperatures, and too much heat causes the outer edges to hit those temperatures far faster than the center. High heat creates rubbery, lacy-edged whites and risks overcooking the yolk before the center white has set. The correct approach is medium-low heat with a gentle sizzle — slow enough for the white to set evenly without the edges overcooking. A lid can be used to trap steam and set the top of the white without flipping."
+  explanation: "On high heat the edges get hard and brown while the top is still wet. Medium-low heat and a lid cook it evenly."
 
-- question: "For the creamiest scrambled eggs with small soft curds, which technique produces the best result?"
+- question: "How does a cook get soft, creamy scrambled eggs that are safe to eat?"
   type: multiple-choice
   options:
-    - "High heat with a single stir — fast cooking keeps the eggs from drying out"
-    - "Medium heat, stirring only when the bottom layer sets, to build large fluffy curds"
-    - "Low heat with continuous stirring in slow folds, pulling off the heat while still slightly underdone"
-    - "High heat covered with a lid so steam finishes the eggs gently"
-  answer: 2
-  explanation: "Low heat and continuous stirring are the two keys to creamy scrambled eggs. Low heat prevents any part from overcooking into rubbery curds; constant movement ensures even, gradual protein setting throughout rather than a single cooked layer. Pulling the pan off the heat while eggs are still slightly underdone is critical — residual heat (carryover cooking) finishes them to the perfect texture. High heat (options A and D) causes fast, uneven setting and large dry curds."
+    - "High heat, and no stirring until the bottom is brown"
+    - "Take them off while they still run"
+    - "Bake them for an hour"
+    - "Low heat, stir, stop when nothing is liquid"
+  answer: 3
+  explanation: "Low heat and stirring make small soft lumps. They are ready when no liquid egg is left."
 
-- question: "Transferring a hard-boiled egg to an ice bath immediately after cooking helps prevent overcooking because carryover heat continues cooking the egg even after it leaves the hot water."
+- question: "A boiled egg goes on cooking for a while after it leaves the hot water."
   type: true-false
   answer: true
-  explanation: "The shell retains significant heat after the egg is removed from boiling water, and that heat continues to drive protein coagulation for another minute or two. Without an ice bath, a perfectly timed 12-minute egg can become overcooked — producing the grey-green ring around the yolk that forms when sulfur compounds in the white react with iron in the yolk at high temperatures. The ice bath stops carryover cooking almost instantly."
+  explanation: "It is still hot inside. Cold water stops that. An egg that cooked very long can get a gray-green ring, which is harmless."
 
-- question: "When boiling eggs, turning the flame higher will cook the egg faster than a lower flame at the same elapsed time."
+- question: "A bigger flame under a pot that already boils cooks the egg faster."
   type: true-false
   answer: false
-  explanation: "Water at sea level cannot exceed 100°C (212°F) regardless of the flame — once it is boiling, adding more heat only increases the vigor of the boil, not the water temperature. Because temperature drives protein denaturation, a vigorous boil and a gentle boil produce the same result in the same amount of time. This is what makes boiling so forgiving: timing controls doneness, not flame intensity. (Altitude matters because lower air pressure lowers water's boiling point, slightly reducing heat.)"
+  explanation: "Boiling water stays at the same heat. Only the time counts. High in the mountains water boils at a lower heat, so eggs take longer there."
 
-- question: "Explain why heat level matters so differently for frying eggs versus boiling eggs. What does the boiling water actually control that a direct flame on a pan does not?"
+- question: "Somebody made pancake batter with raw egg. Why should you not lick the spoon?"
   type: short-answer
-  answer: "Boiling water caps the temperature at 100°C regardless of flame height — the water acts as a temperature buffer. A direct pan for frying has no such cap: the pan surface can exceed 200°C or more, and the egg's protein denatures unevenly depending on how much heat hits different parts. For frying, heat level directly controls the rate and evenness of protein coagulation, making heat management essential. For boiling, timing is the only variable that matters because temperature is fixed."
-  explanation: "This is the key physical insight: water's constant boiling point is a natural temperature regulator. Frying removes that regulator — you must set heat carefully to prevent the direct contact between pan and egg from going too far. This is also why boiling is taught first: the technique is more forgiving, and a timer is the only skill required once the water is boiling."
+  answer: "Raw egg and raw flour can carry germs that make people ill. You cannot see or smell them. Cooking kills them."
+  explanation: "The hands, the spoon and the bowl are washed with soap."
 ```
 
 ## Explainer
 
-From your work with burner heat level control, you know how to set and adjust heat precisely. Eggs are the ideal food for practicing heat control because they are unforgiving of extremes — too hot and you get rubbery whites and chalky yolks, too low and nothing sets properly. The underlying reason is that egg proteins **denature** (unfold and solidify) at specific temperatures: egg whites begin setting around 63°C (145°F) and firm up fully around 80°C (176°F), while yolks thicken around 65-70°C. This is why you can have a soft-boiled egg with a liquid yolk and set white — precise timing keeps the yolk below full coagulation while the white firms up.
+A raw egg is liquid. Heat makes it firm, and it never turns liquid again. The white gets firm a little sooner than the yolk.
 
-**Boiling** is the most forgiving method because water mediates the heat — you cannot exceed 100°C at sea level no matter how high you turn the flame. Timing is everything: 6 minutes for a runny soft-boiled yolk, 9-10 minutes for a jammy medium yolk, 12-13 minutes for a fully cooked hard-boiled egg. After cooking, transfer immediately to an ice bath to stop carryover cooking, which continues even after you remove the egg from the water. This simple step makes the difference between a perfect hard-boiled egg and a grey-ringed overcooked one.
+An egg is ready when both are firm. Raw egg can carry germs that make people ill, and heat kills them. Some grown-ups eat soft yolks. For you, wait until the yolk is firm.
 
-**Frying** requires setting the burner to medium-low and letting a small knob of butter or film of oil heat until it shimmers but does not smoke. The egg should sizzle gently when it hits the pan — a loud aggressive sizzle means the heat is too high. **Sunny-side up** means cooking with the yolk facing up, never flipped, until the white is set and the yolk is still liquid. **Over-easy** adds a brief flip just long enough to give the yolk a thin cooked film while keeping it runny inside. Over-medium and over-hard extend that flip time until the yolk is partially or fully set. Using a lid to trap steam can set the top of a sunny-side egg without flipping, keeping the yolk intact.
+An egg boiled in its shell is easy to get right, because the water keeps the heat even and only the time counts. One good way: a grown-up brings the pot to a boil, turns the burner off and puts on the lid. A medium egg then needs 9 minutes, a large one 12 and an extra large one 15. After that the eggs go into cold water, or they cook on.
 
-**Scrambled eggs** reward patience and low heat. Beat the eggs in a bowl first — this incorporates air and distributes yolk and white evenly. Pour into a lightly buttered pan over low heat and stir continuously with a spatula, moving the eggs in slow folds. The goal is to cook them gradually into soft, small curds before any part can overheat and become rubbery. Pull the pan off the heat when the eggs are still *slightly* underdone — residual heat finishes the cooking off the burner. A splash of cold butter or cream added at the last moment stops the cooking instantly and adds richness. Fast, high-heat scrambles produce large dry curds; slow, low-heat scrambles produce small, creamy ones.
+For scrambled eggs, a grown-up beats the eggs first and then stirs them in the pan on low heat. They are done when nothing runs.
+
+A fried egg likes medium-low heat and a lid. High heat burns the edge while the top is still wet.
+
+A pan with hot fat and a pot of hot water are for a grown-up. So is raw egg. Your part is to know the steps and the signs, and to ask: is it firm all through?
+
+To crack an egg, a cook taps it on the flat counter and opens it low over a cup. Then the cook looks for bits of shell.
+
+After eggs, the cook washes hands, bowl, fork and counter with soap. Cooked eggs belong in the refrigerator within 2 hours.

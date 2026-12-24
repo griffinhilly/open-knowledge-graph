@@ -1,0 +1,23 @@
+{
+ "id": "2d-shape-properties-1st",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"6, because in a polygon the number of corners always equals the number of sides\"",
+   "new": "    - \"6, because a polygon has as many corners as sides\"",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"7, because corners are one more than sides\"",
+   "new": "    - \"7, because there is always one corner more than sides\"",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"A circle has more sides than any polygon\"",
+   "new": "    - \"A circle has more straight sides than any polygon\"",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

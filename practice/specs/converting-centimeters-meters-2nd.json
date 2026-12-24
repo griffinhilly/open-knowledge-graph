@@ -1,0 +1,601 @@
+{
+ "topic": "converting-centimeters-meters-2nd",
+ "understand": {
+  "hundred": "a meter is just as long as 100 centimeters in a row",
+  "small": "the smaller the unit, the more of them you need; the length stays the same",
+  "rest": "a length can be told with both: 1 meter 5 centimeters is 105 centimeters",
+  "compare": "to compare two lengths, tell both in the same unit"
+ },
+ "can": {
+  "change": {
+   "claim": "produce",
+   "does": "changes meters to centimeters and back"
+  },
+  "both": {
+   "claim": "produce",
+   "does": "joins meters and centimeters to one number"
+  },
+  "longer": {
+   "claim": "transfer",
+   "does": "tells which of two lengths is longer when the units differ"
+  },
+  "build": {
+   "claim": "explain",
+   "does": "builds a meter and says why it takes 100"
+  },
+  "write": {
+   "claim": "transfer",
+   "does": "measures and writes a length both ways"
+  }
+ },
+ "errors": {
+  "keeps-the-number": {
+   "looks": "gives the same number with the new unit",
+   "suggests": "may think that only the word changes",
+   "next": "draw one large unit filled with small ones"
+  },
+  "goes-the-wrong-way": {
+   "looks": "changes the number the wrong way",
+   "suggests": "may not picture which unit is larger",
+   "next": "ask: which unit is smaller? of the smaller one it takes more"
+  },
+  "one-place-off": {
+   "looks": "a zero too many or too few",
+   "suggests": "may think that a meter is 10 or 1,000 centimeters",
+   "next": "count by tens along a meter: 10, 20, 30, up to 100"
+  },
+  "adds-or-takes-instead": {
+   "looks": "adds or takes away the number that links the units",
+   "suggests": "may know the number, not what to do with it",
+   "next": "draw one large unit filled with small ones, then a second one"
+  },
+  "leaves-the-rest-out": {
+   "looks": "gives only the full meters",
+   "suggests": "may stop after the first part",
+   "next": "point to the bit that sticks out: how long is it?"
+  },
+  "writes-them-side-by-side": {
+   "looks": "writes 15 for 1 meter 5 centimeters",
+   "suggests": "may push the two numbers together",
+   "next": "write the hundreds for the meters first, then add the rest"
+  },
+  "takes-ten-for-a-meter": {
+   "looks": "takes 10 centimeters for a meter",
+   "suggests": "may mix up two links between units",
+   "next": "lay ten strips of 10 centimeters in a row: that is a meter"
+  },
+  "writes-the-ones-as-tens": {
+   "looks": "writes 150 for 1 meter 5 centimeters",
+   "suggests": "may put a zero at the end to get three digits",
+   "next": "show both on the tape, such as 5 and 50 centimeters: which one is it?"
+  },
+  "takes-a-thousand": {
+   "looks": "takes 1,000 centimeters for a meter",
+   "suggests": "may mix up two links between units",
+   "next": "count along a meter tape: where does it end?"
+  },
+  "one-meter-too-many": {
+   "looks": "has one meter too many",
+   "suggests": "may lose count of the hundreds",
+   "next": "write 100, 200, 300 and a 1, 2, 3 below"
+  },
+  "goes-by-the-larger-unit": {
+   "looks": "takes the one in meters",
+   "suggests": "may think that meters are always for longer things",
+   "next": "ask: how many centimeters is that?"
+  },
+  "close-is-not-the-same": {
+   "looks": "calls them the same when they differ",
+   "suggests": "may see that they are close",
+   "next": "tell both in centimeters, then compare again"
+  },
+  "goes-by-the-larger-number": {
+   "looks": "takes the one with the larger number",
+   "suggests": "may not look at the unit",
+   "next": "ask: how many centimeters is the one in meters?"
+  }
+ },
+ "lines": {
+  "far": "Which is longer?",
+  "far.first": "1 meter is 100 centimeters; in centimeters the first one is the larger number",
+  "far.second": "1 meter is 100 centimeters; in centimeters the second one is the larger number",
+  "far.same": "1 meter is 100 centimeters, so both are the same length",
+  "both.m125": "How many centimeters are that?",
+  "both.m125.why": "1 meter is 100 centimeters; 100 and 25 make 125",
+  "both.m205": "How many centimeters are that?",
+  "both.m205.why": "2 meters are 200 centimeters; 200 and 5 make 205",
+  "both.m105": "How many centimeters are that?",
+  "both.m105.why": "1 meter is 100 centimeters; 100 and 5 make 105",
+  "both.m340": "How many centimeters are that?",
+  "both.m340.why": "3 meters are 300 centimeters; 300 and 40 make 340",
+  "both.m250": "How many centimeters are that?",
+  "both.m250.why": "2 meters are 200 centimeters; 200 and 50 make 250",
+  "both.m408": "How many centimeters are that?",
+  "both.m408.why": "4 meters are 400 centimeters; 400 and 8 make 408",
+  "both.m180": "How many centimeters are that?",
+  "both.m180.why": "1 meter is 100 centimeters; 100 and 80 make 180",
+  "both.m307": "How many centimeters are that?",
+  "both.m307.why": "3 meters are 300 centimeters; 300 and 7 make 307",
+  "both.m215": "How many centimeters are that?",
+  "both.m215.why": "2 meters are 200 centimeters; 200 and 15 make 215",
+  "both.m530": "How many centimeters are that?",
+  "both.m530.why": "5 meters are 500 centimeters; 500 and 30 make 530",
+  "both.m109": "How many centimeters are that?",
+  "both.m109.why": "1 meter is 100 centimeters; 100 and 9 make 109",
+  "both.m460": "How many centimeters are that?",
+  "both.m460.why": "4 meters are 400 centimeters; 400 and 60 make 460"
+ },
+ "tasks": [
+  {
+   "id": "meters-and-centimeters",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "changeUnits",
+   "params": {
+    "pairs": [
+     {
+      "big": "meters",
+      "small": "centimeters",
+      "k": 100
+     }
+    ],
+    "max": 9
+   },
+   "items": 8
+  },
+  {
+   "id": "a-meter-and-a-bit",
+   "can": "both",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "both",
+    "items": [
+     {
+      "id": "m125",
+      "show": "1 meter 25 centimeters",
+      "a": "125",
+      "no": {
+       "225": "one-meter-too-many",
+       "1025": "takes-a-thousand"
+      }
+     },
+     {
+      "id": "m205",
+      "show": "2 meters 5 centimeters",
+      "a": "205",
+      "no": {
+       "25": "writes-them-side-by-side",
+       "250": "writes-the-ones-as-tens"
+      }
+     },
+     {
+      "id": "m105",
+      "show": "1 meter 5 centimeters",
+      "a": "105",
+      "no": {
+       "15": "writes-them-side-by-side",
+       "100": "leaves-the-rest-out"
+      }
+     },
+     {
+      "id": "m340",
+      "show": "3 meters 40 centimeters",
+      "a": "340",
+      "no": {
+       "440": "one-meter-too-many",
+       "3040": "takes-a-thousand"
+      }
+     },
+     {
+      "id": "m250",
+      "show": "2 meters 50 centimeters",
+      "a": "250",
+      "no": {
+       "70": "takes-ten-for-a-meter",
+       "2050": "takes-a-thousand"
+      }
+     },
+     {
+      "id": "m408",
+      "show": "4 meters 8 centimeters",
+      "a": "408",
+      "no": {
+       "48": "writes-them-side-by-side",
+       "400": "leaves-the-rest-out"
+      }
+     },
+     {
+      "id": "m180",
+      "show": "1 meter 80 centimeters",
+      "a": "180",
+      "no": {
+       "280": "one-meter-too-many",
+       "1080": "takes-a-thousand"
+      }
+     },
+     {
+      "id": "m307",
+      "show": "3 meters 7 centimeters",
+      "a": "307",
+      "no": {
+       "37": "writes-them-side-by-side",
+       "370": "writes-the-ones-as-tens"
+      }
+     },
+     {
+      "id": "m215",
+      "show": "2 meters 15 centimeters",
+      "a": "215",
+      "no": {
+       "35": "takes-ten-for-a-meter",
+       "200": "leaves-the-rest-out"
+      }
+     },
+     {
+      "id": "m530",
+      "show": "5 meters 30 centimeters",
+      "a": "530",
+      "no": {
+       "630": "one-meter-too-many",
+       "5030": "takes-a-thousand"
+      }
+     },
+     {
+      "id": "m109",
+      "show": "1 meter 9 centimeters",
+      "a": "109",
+      "no": {
+       "19": "writes-them-side-by-side",
+       "190": "writes-the-ones-as-tens"
+      }
+     },
+     {
+      "id": "m460",
+      "show": "4 meters 60 centimeters",
+      "a": "460",
+      "no": {
+       "100": "takes-ten-for-a-meter",
+       "400": "leaves-the-rest-out"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-is-longer",
+   "can": "longer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "far",
+    "groups": {
+     "first": "the first",
+     "second": "the second",
+     "same": "the same length"
+    },
+    "items": [
+     {
+      "t": "First: 150 centimeters. Second: 2 meters.",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-larger-number",
+       "same": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 1 meter. Second: 90 centimeters.",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-larger-number",
+       "same": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 320 centimeters. Second: 3 meters.",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-larger-unit",
+       "same": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 4 meters. Second: 400 centimeters.",
+      "g": "same",
+      "e": {
+       "second": "goes-by-the-larger-number",
+       "first": "goes-by-the-larger-unit"
+      }
+     },
+     {
+      "t": "First: 200 centimeters. Second: 2 meters.",
+      "g": "same",
+      "e": {
+       "first": "goes-by-the-larger-number",
+       "second": "goes-by-the-larger-unit"
+      }
+     },
+     {
+      "t": "First: 3 meters. Second: 250 centimeters.",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-larger-number",
+       "same": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 510 centimeters. Second: 5 meters.",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-larger-unit",
+       "same": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 1 meter. Second: 99 centimeters.",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-larger-number",
+       "same": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 600 centimeters. Second: 6 meters.",
+      "g": "same",
+      "e": {
+       "first": "goes-by-the-larger-number",
+       "second": "goes-by-the-larger-unit"
+      }
+     },
+     {
+      "t": "First: 1 meter. Second: 110 centimeters.",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-larger-unit",
+       "same": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 30 centimeters. Second: 3 meters.",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-larger-number",
+       "same": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 7 meters. Second: 700 centimeters.",
+      "g": "same",
+      "e": {
+       "second": "goes-by-the-larger-number",
+       "first": "goes-by-the-larger-unit"
+      }
+     },
+     {
+      "t": "First: 205 centimeters. Second: 2 meters.",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-larger-unit",
+       "same": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 5 meters. Second: 480 centimeters.",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-larger-number",
+       "same": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 100 centimeters. Second: 1 meter.",
+      "g": "same",
+      "e": {
+       "first": "goes-by-the-larger-number",
+       "second": "goes-by-the-larger-unit"
+      }
+     },
+     {
+      "t": "First: 4 meters. Second: 420 centimeters.",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-larger-unit",
+       "same": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 190 centimeters. Second: 2 meters.",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-larger-number",
+       "same": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 3 meters. Second: 300 centimeters.",
+      "g": "same",
+      "e": {
+       "second": "goes-by-the-larger-number",
+       "first": "goes-by-the-larger-unit"
+      }
+     },
+     {
+      "t": "First: 305 centimeters. Second: 3 meters.",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-larger-unit",
+       "same": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 6 meters. Second: 60 centimeters.",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-larger-number",
+       "same": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 500 centimeters. Second: 5 meters.",
+      "g": "same",
+      "e": {
+       "first": "goes-by-the-larger-number",
+       "second": "goes-by-the-larger-unit"
+      }
+     },
+     {
+      "t": "First: 8 meters. Second: 830 centimeters.",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-larger-unit",
+       "same": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 75 centimeters. Second: 1 meter.",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-larger-number",
+       "same": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 9 meters. Second: 900 centimeters.",
+      "g": "same",
+      "e": {
+       "second": "goes-by-the-larger-number",
+       "first": "goes-by-the-larger-unit"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "build-a-meter",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": 10,
+      "k": 10,
+      "k2": 20
+     },
+     {
+      "s": 20,
+      "k": 5,
+      "k2": 10
+     },
+     {
+      "s": 25,
+      "k": 4,
+      "k2": 8
+     }
+    ]
+   },
+   "materials": "a ruler with centimeters | paper | pencil | blunt scissors | tape | a tape measure to check, if you have one",
+   "setup": "you need strips of paper, each {s} centimeters long; child measures and cuts them, sitting down",
+   "ask": "ask before you start: how many of these strips make a meter? | child tapes them end to end, with no gap and nothing lying over, counting on by {s} | ask: how many strips would 2 meters need? how do you know without cutting? | then hold the meter against a door, a table, a bed: more or less than a meter? | answer: {k} strips for 1 meter, {k2} for 2",
+   "watch": [
+    {
+     "see": "counts on by {s} up to 100",
+     "means": "may see the meter as 100 small ones",
+     "next": "ask: how many centimeters are left when one strip is missing?"
+    },
+    {
+     "see": "the paper meter is a bit too short or too long",
+     "means": "strips lie over each other, or there are gaps",
+     "next": "check with a tape measure and find the place"
+    },
+    {
+     "see": "thinks that 10 centimeters are a meter",
+     "means": "may mix up the numbers",
+     "next": "show 10 centimeters on the ruler and hold it beside the door"
+    },
+    {
+     "see": "doubles the number of strips for 2 meters",
+     "means": "uses what is known",
+     "next": "ask: and for 5 meters?"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down | small pieces: choking risk for a child under 3 or one who mouths things; count them out and back in"
+  },
+  {
+   "id": "one-length-two-ways",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "the long side of a table",
+      "o": "a bed, by its length"
+     },
+     {
+      "t": "the width of a door",
+      "o": "the width of a window, from inside, with a grown-up"
+     },
+     {
+      "t": "a strip of floor from one wall to the bed or the sofa",
+      "o": "a rug or a mat"
+     }
+    ]
+   },
+   "materials": "a tape measure with centimeters, or the paper meter from strips and a ruler for the rest | paper and pencil",
+   "setup": "measure: {t}",
+   "ask": "child writes the length in centimeters | ask: how many full meters are in it? how many centimeters are left? write it that way too | then cover the first number: can you find it again from the second? | then: {o} | ask: which way of writing is handier for a friend who has to picture it?",
+   "watch": [
+    {
+     "see": "splits the number at 100",
+     "means": "may see a full meter in the number",
+     "next": "ask: how would you write 207 centimeters?"
+    },
+    {
+     "see": "writes 1 meter 5 for 150 centimeters",
+     "means": "may split the digits, not the length",
+     "next": "show 5 centimeters and 50 centimeters on the tape"
+    },
+    {
+     "see": "there is no full meter in it",
+     "means": "right for a narrow door or window: 0 meters and all the centimeters",
+     "next": "ask: how much is missing to a meter?"
+    },
+    {
+     "see": "ends between two marks",
+     "means": "no error: take the closer one",
+     "next": "say: about"
+    }
+   ],
+   "safety": "tape measure: metal edges can cut; let it go back slowly | at a window: keep it shut, stay on the floor, do not climb"
+  }
+ ],
+ "left_out": {
+  "choosing a unit for a thing": "measuring-in-feet-and-meters",
+  "half centimeters and decimals such as 1.25 m": "later grades"
+ },
+ "sources": [
+  "https://www.nist.gov/pml/owm/si-units-length (from the spec of the twin, not opened again)",
+  "https://familymath.stanford.edu/for-educators/measurement-all-about",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4130829/ (summary only)"
+ ]
+}

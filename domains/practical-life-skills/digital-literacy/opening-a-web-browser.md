@@ -21,53 +21,61 @@ status: validated
 # Opening and Using a Web Browser
 
 ## Core Idea
-A web browser is software that lets you look at websites on the internet. Popular browsers include Chrome, Firefox, Safari, and Edge. When you open a browser, you see a home page, and from there you can go to any website you want.
+A web browser is a program that fetches pages from the internet and shows them. You open it like any other program, by its sign. First you see the page it starts with, and the bar at the top takes you further. Chrome, Firefox, Safari and Edge are names of browsers, and all do the same job. Use a browser with a grown-up near.
 
 ## Questions
 
 ```yaml
-- question: "You want to visit a website and you already know its address. What is the fastest way to get there?"
+- question: "You are at a library. The browser there looks different from yours. You know the address of the page you want. What do you do?"
   type: multiple-choice
   options:
-    - "Press the reload button to refresh whatever is currently on screen"
-    - "Type the address into the address bar and press Enter"
-    - "Use the back and forward buttons to navigate to it"
-    - "Click 'New Tab' and wait for the browser to suggest it"
-  answer: 1
-  explanation: "The address bar is where you type a web address (URL) to navigate directly to a site. The reload button refreshes the current page, back/forward buttons move through your history, and a new tab starts blank — none of those bring you to a specific new site. When you know the address, typing it into the address bar is the direct route."
-
-- question: "Your friend says: 'My Wi-Fi is connected, so I should be able to see websites.' What is missing from this reasoning?"
-  type: multiple-choice
-  options:
-    - "Nothing — a Wi-Fi connection is all you need to view any website"
-    - "A faster internet connection — Wi-Fi alone is too slow"
-    - "A web browser — internet access provides the signal, but a browser is the software that actually displays websites"
-    - "A home page — without one, no website will load"
+    - "Look for the browser you have at home, since each has its own sites"
+    - "Press Reload until your page comes"
+    - "Type the address into the bar at the top"
+    - "Wait for the first page to change"
   answer: 2
-  explanation: "An internet connection is like the cable signal coming into your home — it delivers the data. But you need a browser to translate that data into the text, images, and interactive elements you see. Without a browser, you have a connection but no way to display website content. Most devices come with a browser pre-installed, so people often don't notice this distinction."
+  explanation: "Websites do not belong to one browser. The bar at the top does the same job in all of them."
 
-- question: "If a web page looks broken or does not load correctly, pressing the reload button will ask the website to send the page again."
-  type: true-false
-  answer: true
-  explanation: "Yes — the reload button (the circular arrow icon) re-requests the current page from the website's server, which often fixes display problems caused by a partial or interrupted load. It is the standard first troubleshooting step for a broken or stuck page."
+- question: "The Wi-Fi works. Your friend wants to see a website. What else is needed?"
+  type: multiple-choice
+  options:
+    - "A browser, the program that shows the page"
+    - "Nothing; the Wi-Fi shows the pages by itself"
+    - "A second Wi-Fi, since one is too slow for pages"
+    - "A bookmark"
+  answer: 0
+  explanation: "The connection only carries. The browser turns what arrives into a page. Most devices come with a browser."
 
-- question: "Pressing the reload button in a browser navigates you to a new website."
+- question: "You close the browser. The website you were reading is now erased."
   type: true-false
   answer: false
-  explanation: "The reload button refreshes the page you are already on — it does not navigate anywhere new. To go to a new website, you would type an address in the address bar or click a link. Confusing reload with navigation is a common beginner mistake; reload only re-loads the current page."
+  explanation: "The website lies on a computer elsewhere; you only stopped looking. Open the browser again and go back to it."
 
-- question: "Name the four main controls of a web browser and explain what each one does."
+- question: "The first page that appears when you open a browser can be changed in the settings."
+  type: true-false
+  answer: true
+  explanation: "It is only the page this browser starts with. The owner of the device chooses it."
+
+- question: "You open a browser on a device you have never used. Which parts do you look for, and what do they do?"
   type: short-answer
-  answer: "The address bar shows your current location and lets you type a new address to navigate to any site. The back and forward buttons move through pages you have already visited. The reload button refreshes the current page. Tabs let you have multiple websites open at the same time within one window."
-  explanation: "These four controls cover nearly all everyday browser tasks: going somewhere new (address bar), retracing your steps (back/forward), fixing a broken page (reload), and multitasking (tabs). Knowing these four means you can operate any major browser, since Chrome, Firefox, Safari, and Edge all implement them in the same locations and with the same behavior."
+  answer: "The bar for addresses, Back, Reload and the open tabs."
+  explanation: "On a phone some of them stand at the bottom or in a menu. The picture can differ, but the jobs are the same."
 ```
 
 ## Explainer
 
-Think of a **web browser** the way you think of a television remote and screen combined — your internet connection (which you already know how to set up) is like the cable signal coming into your home, and the browser is the device you use to actually watch and interact with what's being sent. Without a browser, you would have an internet connection but no way to see any of the content on it. The browser translates the underlying data into the text, images, and buttons you actually see on screen.
+When you read about owls on a computer, three things work together. The **connection** carries. The **browser** shows. The **website** is what you see. Somebody made the website, and it lies on a computer elsewhere.
 
-When you first open a browser by clicking its icon, it loads a **home page** — a default starting point, often a search engine like Google or a news feed. From that home page, you have two basic ways to navigate: you can type an address directly into the **address bar** at the top of the window (the long rectangular box), or you can use a search engine to find what you're looking for and then click on one of the results. Both routes get you to websites, but typing an address is faster when you already know exactly where you want to go.
+Think of looking through a window at a street. Close the window, and the street is still there.
 
-The most important parts of the browser window to recognize are: the **address bar** (shows where you are and where you can go), the **back and forward buttons** (the arrows near the top left, which move you through pages you've already visited), the **reload button** (the circular arrow, which refreshes the current page), and **tabs** (the rectangular labels along the top that let you have multiple websites open at the same time without opening multiple windows). Learning these four controls gives you full command of the browser for everyday use.
+To open the browser on a computer, click or double-click its sign. On a phone, tap it once. Cannot find the sign? Look in the list of all programs.
 
-Two practical things to know about browsers: first, if a page isn't loading or looks broken, pressing the reload button usually fixes it — it simply asks the website to send the page again. Second, all major browsers work essentially the same way; if you know how to use Chrome, you can use Firefox or Edge with almost no learning curve, because the address bar, tabs, and navigation buttons are in the same places and work identically.
+The first page is only the page the browser starts with, often with a search box. The search box is not the internet.
+
+Look for these parts: the bar for addresses, Back, Reload and tabs. On a phone some stand at the bottom or in a menu.
+
+Type an address into the bar and press Enter. A small turning sign means that the page is on its way. If it says that you are not connected, the browser is fine. Look at the Wi-Fi. Other programs use the internet too, such as a video call or a game.
+
+A page asks to send you messages? Press Block, or ask a grown-up. A grown-up is near and has chosen the settings. If something frightens you, close it and tell a grown-up, and another one if nobody listens. You are not to blame.
+
+No device at home? Cut a window in a sheet of paper and pull paper websites through it. Libraries have computers too.

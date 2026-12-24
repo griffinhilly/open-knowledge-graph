@@ -32,60 +32,76 @@ status: validated
 # Acrylic Painting Fundamentals
 
 ## Core Idea
-Acrylic paint is a water-soluble, fast-drying, opaque medium that bridges the properties of watercolor and oil paint. Because it is opaque, lights can be painted over darks — a fundamental difference from watercolor. Acrylic's fast drying time (minutes rather than days) allows for rapid layering but requires quick work when blending. Thinned with water, it behaves like watercolor; thickened with gel mediums, it can build heavy impasto texture. Acrylic is the most versatile entry-level painting medium and demands understanding color temperature, value relationships, and paint consistency.
+Acrylic paint mixes with water while it is wet. It dries fast, a thin layer in minutes, into a bendy film of plastic. Water does not loosen that film again. Thick paint hides what is below, so a pale color can go over dry dark paint. In watercolor that hardly works. Some colors, many yellows among them, let more show through and need two or three coats. With much water the paint gets thin and see-through, a bit like watercolor. Fast drying helps when you put layers on top of each other. It is a nuisance when you want two colors to blend. Things that make paint thicker or slower are for grown-up painters.
 
 ## How It's Best Learned
-Begin by painting a simple three-object still life in a limited palette of 3–4 colors plus white and black. Work from a tonal underpainting (grisaille) first, then glaze color over it. This builds understanding of value structure independent from color.
+1. Paint a patch. Touch its edge each minute and note when it is dry.
+2. Paint a dark bar and let it dry. Cover it with a pale color and count the coats.
+3. Put two wet colors side by side and blend at once. Do it again after fifteen minutes and compare.
+4. Paint a thick stroke and a watery stroke. Feel both when dry.
+5. Paint one simple thing, such as a cup, with three colors and white. Do the big dark and light areas first and small things last.
+
+Rinse your brushes before the paint dries on them. If you are stuck because everything turns muddy, let it dry, then paint over it.
+
+Use paint made for children. A grown-up checks the label: the AP seal, the words "conforms to ASTM D4236" and no warning. Paint is not for eating. Cover cuts first. The CL seal means a warning label: it is never for children up to sixth grade. Keep the brush out of your mouth, and never shape its tip with your lips. Put paint water in a wide, marked jar that is no drinking cup. Food and drinks stay off the table. Pour the water away right after. Wash your hands after. Wear an old shirt, since dried acrylic does not wash out, and keep the window open. Gels and slow-drying additives are for grown-up painters. You need only paint and water.
 
 ## Common Misconceptions
-- Acrylics dry significantly darker than they appear when wet, especially with darker colors. Test each color's dry value before committing to a final passage.
-- Blending acrylics on the canvas requires working fast or using a retarder medium. Treating them like slow-drying oils leads to frustration.
+- Paint looks the same wet and dry. Many acrylics dry a bit darker, dark colors most. Paint a test patch and let it dry.
+- Dry acrylic can be washed off like school paint. It cannot. Rinse brushes and shirts while the paint is wet.
+- Every color hides what is below in one coat. Some need two or three.
+- You can blend it later. A thin layer dries in minutes. Blend at once, or wait until it is dry.
 
 ## Questions
 
 ```yaml
-- question: "A painter mixes a rich, dark brown shadow value and applies it to the canvas. After it dries, the shadow looks even darker than intended, throwing off the value structure. What adjustment should they make next time?"
+- question: "A painter mixes a dark brown that looks right while wet. Dry, it is too dark. What helps next time?"
   type: multiple-choice
   options:
-    - "Mix the shadow slightly lighter and more saturated than the target value, anticipating that acrylics dry darker"
-    - "Apply the paint more thickly so it retains more moisture and dries truer to the wet color"
-    - "Use less pigment in the mix so there is less color to shift"
-    - "Let each layer dry for an hour before judging its value"
+    - "Mix it a little lighter and test a dry patch"
+    - "Put the paint on more thickly so that it stays wet"
+    - "Stir in less color and more water"
+    - "Paint faster, before the color changes"
   answer: 0
-  explanation: "Acrylics dry darker and less saturated than they appear when wet — dark values shift the most. The practical solution is to intentionally mix slightly lighter and more saturated than your target, so when it dries, it lands at the intended value. Keeping a test strip of dry paint swatches beside your palette builds intuition for how much each color will shift."
+  explanation: "In many acrylics the binder is milky while wet and clear when dry, so the paint gets darker. The amount depends on the paint. Keep dry test patches beside the plate."
 
-- question: "Which property most fundamentally distinguishes working with acrylics from working with traditional watercolor?"
+- question: "What can thick acrylic paint do that watercolor can hardly do?"
   type: multiple-choice
   options:
-    - "Acrylics can be thinned with water, while watercolors cannot"
-    - "Acrylics are opaque, so light values can be painted over dark ones — the opposite of watercolor's transparent layering"
-    - "Acrylics dry slower than watercolor, giving more time to blend and adjust"
-    - "Acrylics produce more saturated, vibrant colors than watercolor pigments"
+    - "It can be mixed with clean water"
+    - "It can hide dark paint under pale"
+    - "It can stay wet for a whole week"
+    - "It can be painted on white paper"
   answer: 1
-  explanation: "Opacity is the defining practical difference. With watercolor, you must plan from light to dark because each layer is transparent and reactivates the layer below. With acrylics, you can paint dark first, wait minutes for it to dry, then paint lighter values directly over it. This reverses the workflow and forgives mistakes in a way watercolor does not. Option C is the reverse of the truth — acrylics dry much faster than watercolor, which is both their advantage and challenge."
+  explanation: "Thick acrylic hides what is below, so pale can go over dry dark paint. Watercolor is see-through, so a pale layer over a dark one hardly shows. Both can be mixed with water and painted on paper. Thin layers of both dry within minutes. Water loosens dry watercolor again, but not dry acrylic."
 
-- question: "Unlike watercolor, dried acrylic layers can be covered with lighter paint without the dark color showing through."
+- question: "Once a dark acrylic layer is dry, a pale color can be painted over it, though it may need more than one coat."
   type: true-false
   answer: true
-  explanation: "This is the practical meaning of opacity. Acrylic paint contains enough pigment that a lighter color painted over a dry dark layer covers it rather than blending transparently with it. This makes acrylics more forgiving than watercolor — mistakes can be painted over — and allows the painter to work from dark to light if desired, building up lights over a darker underpainting."
+  explanation: "Thick acrylic holds enough color to hide what is below. Some colors hide less than others. In watercolor a pale layer over a dark one hardly shows."
 
-- question: "Adding large amounts of water to acrylic paint improves workability and strengthens the dried paint film."
+- question: "A lot of water makes acrylic paint stronger when it is dry."
   type: true-false
   answer: false
-  explanation: "Diluting acrylics beyond roughly 30% water breaks down the acrylic binder that holds the pigment to the surface. The result is a chalky, fragile dried film that may crack or flake rather than adhering securely. To thin acrylics while maintaining binder integrity, use a flow medium or acrylic medium instead of plain water."
+  explanation: "Much water makes the layer thinner, paler and duller. With some colors a little can then be rubbed off. A paint maker tested thin paint on boards, and none of it fell off. So watery paint is a choice, not a mistake."
 
-- question: "Why do painters working with acrylics need to mix their colors slightly lighter and more saturated than the intended final value? What property of the medium makes this necessary?"
+- question: "Why do painters let a test patch of acrylic dry before they judge the color?"
   type: short-answer
-  answer: "Acrylics shift darker and less saturated as the water in the paint evaporates during drying. The wet paint looks lighter and more vibrant than the dried result, especially with dark colors. To compensate, painters intentionally overshoot — mixing lighter and brighter than the target — so the dried paint lands at the intended value."
-  explanation: "This value shift is one of the most practically important properties of acrylics to internalize. It cannot be avoided, only anticipated. Painters who ignore it spend time adding extra layers to correct values that were right when wet but wrong when dry. With experience, you develop an intuitive sense of how much each specific pigment shifts, and mixing becomes predictive rather than reactive."
+  answer: "Many acrylics look a bit paler while wet, because the binder is milky. As the water leaves, it turns clear and the color gets darker."
+  explanation: "Judge dry paint beside dry paint. Dark colors change most. Some makers have changed the binder so that hardly anything changes."
 ```
 
 ## Explainer
 
-With your color mixing foundations in place — understanding how to create secondary and tertiary colors, how warm and cool temperatures interact, and how value relates to hue — you are ready to apply that knowledge to an actual painting medium. **Acrylic paint** is a polymer emulsion: pigment suspended in an acrylic binder that dries through water evaporation. Once dry, the binder becomes a flexible, water-resistant plastic film. This chemistry gives acrylics their defining characteristic: they dry fast, typically within minutes, and once dry they cannot be reactivated with water. Everything about working with acrylics follows from this single property.
+Paint is made of two things. Tiny colored grains, called pigment, give the color. A glue, called the binder, holds them. In acrylic the binder is tiny drops of plastic floating in water. When the water leaves, the drops join up, and that makes the film. Watercolor has a gum that melts in water again, so a wet brush wakes it up.
 
-Fast drying is both acrylic's greatest advantage and its primary challenge. The advantage is **layering speed** — you can paint a dark underpainting, wait five minutes, and paint light values directly over it without the colors muddying together. This is the opposite of watercolor, where every layer reactivates the one below it. With acrylics, you can work opaquely, covering mistakes and building from dark to light or light to dark as you choose. The challenge is blending: because the paint skins over so quickly, you have a narrow window to create smooth gradations on the canvas surface. The practical solutions are to work with a spray bottle to keep the palette moist, use a retarder medium mixed into the paint to extend working time, or adopt a technique of small overlapping strokes rather than attempting the long, wet-into-wet blends that oil painters use.
+A thin layer takes about 10 to 20 minutes to dry. A thick one can take an hour or more. It depends on the paint, the paper and the air. Use the wait: work on one part of the picture while another part, which does not touch it, dries.
 
-The versatility of acrylic comes from how dramatically its behavior changes with the addition of **mediums**. Thinned heavily with water (or a flow medium), acrylics behave almost like watercolors — transparent, fluid, pooling in the texture of the paper. Mixed with a matte or gloss medium, they maintain body while becoming more translucent, excellent for glazing. Mixed with a heavy gel medium, they become thick and sculptural, holding knife marks and brush texture in a way that rivals oil paint's impasto. This range means you can use a single medium across wildly different techniques within one painting. The key is understanding that water alone should not exceed about 30% of the mixture — beyond that, the binder becomes too diluted to hold the pigment to the surface, and the dried paint will be chalky and fragile.
+Try a night picture. Paint the sky dark blue first and let it dry. Then add pale stars and a yellow window on top. One coat may let the dark show, so let it dry and add another. You can cover a mistake the same way.
 
-One critical property to internalize early is the **value shift on drying**. Wet acrylic paint appears slightly lighter and more saturated than its dry state. Dark values shift the most — a rich dark brown can dry noticeably darker and less vibrant. This means you must learn to anticipate the shift and mix slightly lighter and more saturated than your target, or accept that you will need to adjust with additional layers once the paint dries. Keeping a test strip of dried paint swatches beside your palette is a practical habit that saves hours of frustration. With practice, you develop an intuitive sense for how much each color will shift, and the medium stops fighting you and starts feeling like a natural extension of the color theory you already know.
+A soft change of color is the hard part, such as a sky from blue to pink. Have both colors ready before you begin. Work in small pieces and blend while both are wet. If it dried too soon, mix two steps in between. Lay them side by side with small strokes that overlap. A spray bottle that has only ever held clean water keeps the paint on your plate wet.
+
+Thick paint keeps the marks of your brush. Much water makes paint pale and dull, and thin paper wavy.
+
+Some paint dries darker, because the binder is milky while wet and clear when dry. Keep a strip of dry test patches with the name of each mix.
+
+You need only paint and water. Leave gels and slow-drying additives to grown-up painters.

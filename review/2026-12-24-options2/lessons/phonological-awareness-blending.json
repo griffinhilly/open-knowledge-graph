@@ -1,0 +1,11 @@
+{
+ "id": "phonological-awareness-blending",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"After finding a sound for each letter, the child has to join the sounds to get the word\"",
+   "new": "    - \"The child must join the letter sounds to get the word\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

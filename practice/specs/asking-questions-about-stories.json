@@ -1,0 +1,255 @@
+{
+ "topic": "asking-questions-about-stories",
+ "understand": {
+  "wonder": "a listener can ask about anything in a story: who, what, where, why, a word, a picture",
+  "any-time": "a question can come during the story or after it",
+  "find-out": "some answers are in the story | some come later | some the story never tells, so we make up our own",
+  "quiet-too": "a quiet listener may be thinking hard; asking is one way to join in"
+ },
+ "can": {
+  "ask": {
+   "claim": "produce",
+   "does": "asks own question to find out something the story has not told"
+  },
+  "word": {
+   "claim": "produce",
+   "does": "stops the story to ask about a word that is new"
+  },
+  "source": {
+   "claim": "explain",
+   "does": "tells what the story said from what we have to guess"
+  },
+  "what-if": {
+   "claim": "transfer",
+   "does": "plays with a story by changing one thing in it"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "puppet-secret",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "start": "Mo came home with one wet shoe.",
+      "secret": "a frog was sitting in a puddle, and Mo gave it a ride home in the shoe"
+     },
+     {
+      "start": "Pip has a box, and the box is humming.",
+      "secret": "a bee band is practicing inside for a party"
+     },
+     {
+      "start": "Lulu took a pillow to the bus stop.",
+      "secret": "the bus was tired, and Lulu wanted it to have a rest"
+     },
+     {
+      "start": "Mo will not take off his hat.",
+      "secret": "a tiny bird is asleep under it"
+     }
+    ]
+   },
+   "materials": "a sock or soft toy as a puppet",
+   "setup": "puppet knows a secret and tells only the start: {start}",
+   "ask": "puppet says the start, then: ask me anything | wait about ten seconds | puppet answers only what is asked, in a few words | the secret: {secret} | make up any other answers | stuck: adult asks one question first, then waits again",
+   "watch": [
+    {
+     "see": "asks what, who, where or why",
+     "means": "may be asking in order to find out",
+     "next": "puppet answers and adds one new puzzle"
+    },
+    {
+     "see": "guesses instead of asking",
+     "means": "a guess is a way of wondering too",
+     "next": "puppet says: good idea, not that; what could you ask me?"
+    },
+    {
+     "see": "asks one question, then stops",
+     "means": "may have found out enough",
+     "next": "puppet says: there is more; wait"
+    },
+    {
+     "see": "looks but says nothing",
+     "means": "may be shy, or may not know that asking is the game",
+     "next": "adult asks the puppet two questions; try again another day"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "stop-the-story",
+   "can": "word",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "word": "ladle",
+      "story": "Grandpa could not find his hat. He looked in the kitchen drawer. He put a ladle on his head and went out in the rain.",
+      "meaning": "a big deep spoon for serving soup"
+     },
+     {
+      "word": "burrow",
+      "story": "A rabbit lost her blue button. She looked under every leaf. It was in her burrow all along.",
+      "meaning": "a hole or tunnel in the ground where an animal lives"
+     },
+     {
+      "word": "nibble",
+      "story": "Two mice found a loaf of bread. They took one nibble each and ran home. In the morning the baker looked at the loaf and did not see that any was gone.",
+      "meaning": "a very small bite"
+     },
+     {
+      "word": "drowsy",
+      "story": "The night train was drowsy. It went slower and slower. It stopped in a field and slept until morning.",
+      "meaning": "nearly asleep"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "sit close | say before starting: put your hand up to stop me when you hear a word you do not know | for the adult only, never said before the story: the new word is {word}",
+   "ask": "tell the story at a normal pace: {story} | pause a moment at the end | do not stress the new word | when asked, say what it means: {meaning} | if child does not stop you, ask at the end: what do you think {word} means?",
+   "watch": [
+    {
+     "see": "stops you or asks about the word",
+     "means": "may be noticing when something is not clear",
+     "next": "explain it, use it again later today"
+    },
+    {
+     "see": "does not stop, then says they do not know it",
+     "means": "noticing is not yet the same as stopping you",
+     "next": "tell it again; adult stops at the word and asks: what is that?"
+    },
+    {
+     "see": "does not stop, and explains the word well",
+     "means": "already knows it, so there was nothing to ask",
+     "next": "use another story, or a new word from a book"
+    },
+    {
+     "see": "does not stop, and gives a guess that fits",
+     "means": "may be working it out from the story",
+     "next": "say that is a good clue; tell the meaning"
+    },
+    {
+     "see": "stops you at lots of words",
+     "means": "may like the stopping game",
+     "next": "enjoy it; answer in a few words and go on"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "did-it-say",
+   "can": "source",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "Tam planted a bean in a boot. She watered it every day. One morning the bean plant was taller than her dog.",
+      "told": "What did Tam plant the bean in?",
+      "untold": "What is the name of the dog?",
+      "answer": "a boot"
+     },
+     {
+      "story": "A crab found a red mitten on the beach. He wore it on one claw. All the other crabs wanted one too.",
+      "told": "Where did the crab wear the mitten?",
+      "untold": "Who lost the mitten?",
+      "answer": "on one claw"
+     },
+     {
+      "story": "Joe built a boat out of a bathtub. It floated down the river. Seven ducks climbed in for a ride.",
+      "told": "What did Joe use to make the boat?",
+      "untold": "Where did the ducks want to go?",
+      "answer": "a bathtub"
+     }
+    ]
+   },
+   "materials": "none | your voice",
+   "setup": "tell the story slowly, once: {story}",
+   "ask": "ask: {told} | then ask: {untold} | after each answer ask: did the story tell us, or is that our own idea? | the story tells the first: {answer} | the story does not tell the second, so any idea is fine",
+   "watch": [
+    {
+     "see": "gives the first from the story, and says the second is own idea or not told",
+     "means": "may be keeping the story and own ideas apart",
+     "next": "child asks you one of each kind"
+    },
+    {
+     "see": "makes up an answer to the second and says the story told it",
+     "means": "ideas and story can blend together",
+     "next": "tell the story again, listen for it together"
+    },
+    {
+     "see": "says \"I don't know\" to the second",
+     "means": "a good answer: the story does not say",
+     "next": "ask: what would you like it to be?"
+    },
+    {
+     "see": "misses the first one",
+     "means": "the story may have gone by too fast",
+     "next": "tell it again with two toys"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-if",
+   "can": "what-if",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "change": [
+      "the story happened in our home",
+      "everyone in the story was as small as a mouse",
+      "it rained all the way through the story",
+      "someone in the story could not stop laughing"
+     ]
+    }
+   },
+   "materials": "a book or told story child knows well",
+   "setup": "talk after the story, or on a walk",
+   "ask": "adult asks: what if {change}? | make up what happens together | then: your turn, ask me a what-if",
+   "watch": [
+    {
+     "see": "asks a what-if of own",
+     "means": "may be enjoying changing a story",
+     "next": "answer it, then ask what happens after that"
+    },
+    {
+     "see": "tells what would happen, asks nothing",
+     "means": "joining in through ideas",
+     "next": "say: that makes me wonder; ask one more"
+    },
+    {
+     "see": "says \"that is not how it goes\"",
+     "means": "may know the story well and like it that way",
+     "next": "agree; tell it the real way"
+    }
+   ],
+   "safety": "on a walk: hold hands near streets, stop away from traffic to talk or play"
+  }
+ ],
+ "left_out": {
+  "any screen task": "the skill is asking a person; a screen cannot judge a question",
+  "guessing the next page": "being-read-to covers it",
+  "answering quiz questions about a book": "the child asks here; the adult answers",
+  "counting how many questions a child asks": "more is not better; quiet listening counts"
+ }
+}

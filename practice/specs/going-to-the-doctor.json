@@ -1,0 +1,478 @@
+{
+ "topic": "going-to-the-doctor",
+ "understand": {
+  "well": "a checkup is for days when you feel fine: it shows how you grow and can find small things early",
+  "part": "child is part of it: tells what hurts, asks, may ask for a pause",
+  "tools": "each tool answers one question; most do not hurt",
+  "vaccine": "a vaccine trains the body before the germ comes; a sore arm or a short fever can follow and passes; serious reactions are very rare",
+  "shot": "a shot can sting; being afraid is fine, and there are ways to make it easier",
+  "body": "the doctor explains; a trusted grown-up is there; nobody asks child to keep a secret"
+ },
+ "can": {
+  "tool": {
+   "claim": "recognize",
+   "does": "links a tool with what it shows"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "decides what to do or say in a visit"
+  },
+  "tell": {
+   "claim": "produce",
+   "does": "describes a trouble so that a doctor can use it"
+  },
+  "play": {
+   "claim": "produce",
+   "does": "explains each step to a toy patient"
+  },
+  "ask": {
+   "claim": "produce",
+   "does": "prepares own questions"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "answers a wrong idea about doctors and vaccines"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two neighbors, or may be guessing",
+   "next": "say the two side by side and ask what differs"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this word yet, or may be guessing",
+   "next": "look the word up together and use it in a sentence today"
+  },
+  "only-when-ill": {
+   "looks": "thinks healthy people need no visit",
+   "suggests": "most visits they remember were for being ill",
+   "next": "ask: how would we know that both eyes see well?"
+  },
+  "hides-it": {
+   "looks": "keeps pain, fear or a question to oneself",
+   "suggests": "may be shy, or want to be brave",
+   "next": "say: the doctor cannot feel what you feel; telling is your part of the work"
+  },
+  "vaccine-mix-up": {
+   "looks": "takes a vaccine for the illness, or for a cure",
+   "suggests": "the word germ is in both stories",
+   "next": "say: it is practice for the body, before the real thing"
+  },
+  "takes-medicine-alone": {
+   "looks": "takes medicine without a grown-up",
+   "suggests": "sweet medicine can look like candy",
+   "next": "say: also medicine that helped before; only a grown-up gives it"
+  }
+ },
+ "lines": {
+  "tool": "which tool is this?",
+  "tool.why": "each tool shows or measures one thing that eyes alone cannot tell as well",
+  "visit.fine": "what is it good for?",
+  "visit.fine.why": "some things cannot be felt, such as an eye that sees less well than the other",
+  "visit.word": "what can you do?",
+  "visit.word.why": "doctors are used to questions | it is your body, so you may know what is going on",
+  "visit.hurt": "what do you do?",
+  "visit.hurt.why": "where it hurts is just what the doctor wants to find out",
+  "visit.scared": "what is a good thing to do?",
+  "visit.scared.why": "many people feel that way | you can look away, hold a hand, or breathe out slowly",
+  "visit.before": "why not wait until they are ill?",
+  "visit.before.why": "a vaccine gets the body ready before the germ comes",
+  "visit.arm": "what does that most often mean?",
+  "visit.arm.why": "a sore arm or a short fever is common and goes away | tell a grown-up, above all if it gets worse | swollen face or hard breathing after a shot: emergency number",
+  "visit.sweet": "what is right?",
+  "visit.sweet.why": "too much medicine can harm, however good it tastes | someone took extra: tell a grown-up at once",
+  "visit.forgot": "what can you do?",
+  "visit.forgot.why": "a doctor's office can be called with a question"
+ },
+ "tasks": [
+  {
+   "id": "tools-of-the-doctor",
+   "can": "tool",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "matchUp",
+   "params": {
+    "ask": "tool",
+    "pairs": [
+     {
+      "q": "it lets the doctor hear your heart and lungs",
+      "a": "stethoscope",
+      "near": [
+       "blood pressure cuff"
+      ]
+     },
+     {
+      "q": "a small light with a tip, for looking into an ear",
+      "a": "otoscope",
+      "near": [
+       "flashlight"
+      ]
+     },
+     {
+      "q": "rows of letters or shapes that get smaller and smaller",
+      "a": "eye chart",
+      "near": [
+       "growth chart"
+      ]
+     },
+     {
+      "q": "it squeezes your arm for a moment, then lets go",
+      "a": "blood pressure cuff",
+      "near": [
+       "stethoscope"
+      ]
+     },
+     {
+      "q": "it tells how warm your body is",
+      "a": "thermometer"
+     },
+     {
+      "q": "it taps below the knee, and the leg may kick",
+      "a": "reflex hammer"
+     },
+     {
+      "q": "lines on which your height is marked year after year",
+      "a": "growth chart",
+      "near": [
+       "eye chart"
+      ]
+     },
+     {
+      "q": "it takes a picture of the bones inside",
+      "a": "X-ray machine"
+     },
+     {
+      "q": "it shines on your throat while you say ah",
+      "a": "flashlight",
+      "near": [
+       "otoscope"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "at-the-doctor",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "visit",
+    "items": [
+     {
+      "id": "fine",
+      "show": "Nora feels fine. She has a checkup today.",
+      "a": "It can find small troubles early",
+      "no": {
+       "For nothing, doctors are only for ill people": "only-when-ill",
+       "It is only a rule": "only-when-ill"
+      }
+     },
+     {
+      "id": "word",
+      "show": "The doctor uses a word you do not know.",
+      "a": "Ask what it means",
+      "no": {
+       "Nod politely": "hides-it",
+       "Look it up next week": "hides-it"
+      }
+     },
+     {
+      "id": "hurt",
+      "show": "The doctor presses on your belly and one place hurts.",
+      "a": "Say so at once",
+      "no": {
+       "Keep still": "hides-it",
+       "Tell your friends about it later": "hides-it"
+      }
+     },
+     {
+      "id": "scared",
+      "show": "You are afraid of the shot.",
+      "a": "Say it, and ask for help",
+      "no": {
+       "Say nothing, brave people are not afraid": "hides-it",
+       "Run outside": "hides-it"
+      }
+     },
+     {
+      "id": "before",
+      "show": "A vaccine is given to people who are well.",
+      "a": "The body needs time to learn",
+      "no": {
+       "It needs a happy mood": "vaccine-mix-up",
+       "Ill people already got it from the germ": "vaccine-mix-up"
+      }
+     },
+     {
+      "id": "arm",
+      "show": "The day after a vaccine, your arm is a little sore.",
+      "a": "The body is at work, it passes",
+      "no": {
+       "The vaccine has given you the illness": "vaccine-mix-up",
+       "The arm has caught a cold from the needle": "vaccine-mix-up"
+      }
+     },
+     {
+      "id": "sweet",
+      "show": "Your medicine tastes like strawberries. You feel better and want one more spoon.",
+      "a": "Only a grown-up gives it",
+      "no": {
+       "One more, since it makes you feel better": "takes-medicine-alone",
+       "One more, because it is made of fruit": "takes-medicine-alone"
+      }
+     },
+     {
+      "id": "forgot",
+      "show": "You wanted to ask something and forgot it until you got home.",
+      "a": "Tell a grown-up, they can call",
+      "no": {
+       "Forget about it, now it is too late": "hides-it",
+       "Wait for the checkup next year to ask it": "hides-it"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "tell-it-like-a-reporter",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "trouble": "its ear has hurt since last night, more when it lies down"
+     },
+     {
+      "trouble": "its belly aches before school, not on the weekend"
+     },
+     {
+      "trouble": "it bumped its foot yesterday and cannot stand on it"
+     },
+     {
+      "trouble": "its eyes get tired and the board looks blurred"
+     }
+    ]
+   },
+   "materials": "a toy patient | paper and pencil",
+   "setup": "the toy whispers its trouble to child: {trouble} | child tells the doctor; you are the doctor, and you know nothing",
+   "ask": "say: hello, what brings you here? | let child tell | then ask only for what is missing: where? since when? how strong? what makes it better or worse? what else is different? | ask at the end: which of your answers helped me most?",
+   "watch": [
+    {
+     "see": "says where, since when and what makes it worse",
+     "means": "may be able to do it for themselves",
+     "next": "swap: you tell, child asks"
+    },
+    {
+     "see": "says: it hurts",
+     "means": "that is how most people begin",
+     "next": "say: show me with one finger; is it there all day?"
+    },
+    {
+     "see": "says what illness it is",
+     "means": "has heard the names",
+     "next": "say: finding the name is the doctor's job; you tell what you notice"
+    },
+    {
+     "see": "tells about a real pain of their own",
+     "means": "the game made room for it",
+     "next": "leave the game, listen, and take it seriously: a grown-up decides whether to call the doctor"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "made-up troubles; no pressing on real bellies, no looking for illness in anybody | the game ends with: the doctor will take care of it"
+  },
+  {
+   "id": "you-are-the-doctor",
+   "can": "play",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tool": "a paper cup with the bottom cut out, for listening",
+      "worry": "what is that cold thing?"
+     },
+     {
+      "tool": "a strip of paper with letters from big to small",
+      "worry": "what if I read it wrong?"
+     },
+     {
+      "tool": "a cloth strip to lay round the toy's arm",
+      "worry": "will it squeeze me?"
+     },
+     {
+      "tool": "a crayon as a pretend shot, tip covered with a finger",
+      "worry": "I am scared of shots"
+     }
+    ]
+   },
+   "materials": "a toy patient | {tool}",
+   "setup": "child is the doctor, the toy is the patient, you speak for the toy | the toy says: {worry}",
+   "ask": "say: tell your patient what you will do before you do it, and why | the patient may ask, and may say stop | after: what did you do so that your patient felt safe?",
+   "watch": [
+    {
+     "see": "explains first, then does it",
+     "means": "may know what a good doctor does",
+     "next": "the toy asks something hard: will it hurt?"
+    },
+    {
+     "see": "says: it will not hurt, and it might",
+     "means": "wants to comfort",
+     "next": "say: a true answer helps more: it may sting for a moment, and I will be quick"
+    },
+    {
+     "see": "goes on when the toy says stop",
+     "means": "is busy with the game",
+     "next": "let the toy say it again; ask: what does a good doctor do now?"
+    },
+    {
+     "see": "is rough with the toy, or plays a bad visit",
+     "means": "may be playing something that was frightening",
+     "next": "stay calm, let the toy get comfort; ask nothing for details; if it goes on, talk with their doctor"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no undressing in this game, clothes stay on | say to child: a doctor says what comes next and why; a grown-up you trust stays in the room; you may ask, say stop, or ask for a pause | no real needles, no real medicine, nothing in ears, noses or mouths | cord or string not round a neck"
+  },
+  {
+   "id": "my-three-questions",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "visit": [
+      "the next checkup",
+      "a visit to the dentist",
+      "a visit because something hurts",
+      "an eye test"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "for {visit} | child tells, writes or draws; you may write for them",
+   "ask": "say: what would you like to know? what should the doctor know about you? what would make it easier for you? | choose the most important one and put it first | take the paper along; child asks if they want to",
+   "watch": [
+    {
+     "see": "has a question about their own body",
+     "means": "takes part",
+     "next": "write it as they say it"
+    },
+    {
+     "see": "says: I do not want to go",
+     "means": "says what is so",
+     "next": "ask: which bit is the worst? plan for that bit: who comes along, what to hold, where to look"
+    },
+    {
+     "see": "asks: will I get a shot?",
+     "means": "the big question",
+     "next": "find out and tell the truth, also if the answer is yes"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "child decides who sees the paper | what hurts now or is getting worse is not kept for the next checkup: call the doctor"
+  },
+  {
+   "id": "what-people-say",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "A vaccine gives you the illness",
+      "answer": "the germs in it are killed, weakened, or only a part or a plan of one, so they do not make healthy people seriously ill; doctors check who should not have the kind with weakened germs"
+     },
+     {
+      "claim": "I feel fine, so a checkup is a waste of time",
+      "answer": "some things grow slowly and are not felt; it is also the time to ask questions"
+     },
+     {
+      "claim": "If I cry at the doctor, I am a baby",
+      "answer": "grown-ups cry too; the doctor has seen it many times, and it is no reason to be ashamed"
+     },
+     {
+      "claim": "The doctor knows everything, so I need not say anything",
+      "answer": "the doctor knows a lot about bodies, but only you know how yours feels"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: someone tells you: \"{claim}\"",
+   "ask": "ask: what would you answer? | answer: {answer} | ask: whom could we ask to be sure?",
+   "watch": [
+    {
+     "see": "gives a reason in own words",
+     "means": "may understand it",
+     "next": "ask: how would you tell a younger child who is afraid?"
+    },
+    {
+     "see": "agrees",
+     "means": "has perhaps heard it at home or from friends",
+     "next": "no blame; ask: where could we look it up together?"
+    },
+    {
+     "see": "knows someone who was ill after a vaccine",
+     "means": "can happen: a short fever, or a cold caught at the same time",
+     "next": "say: doctors want to know about that too"
+    },
+    {
+     "see": "gets anxious",
+     "means": "shots are a big topic",
+     "next": "stop; go on another day"
+    }
+   ],
+   "safety": "questions about somebody's own vaccines and medicines go to their doctor"
+  }
+ ],
+ "left_out": {
+  "which vaccines and when": "differs by country and changes; ask the doctor",
+  "a game about touch": "rules for touch are for a talk with a trusted grown-up, never a quiz",
+  "finding out an illness": "only doctors do that"
+ },
+ "sources": [
+  "https://www.healthychildren.org/English/family-life/health-management/Pages/Well-Child-Care-A-Check-Up-for-Success.aspx",
+  "https://www.nemours.org/kidshealth/parents/articles/checkup-6yrs.html",
+  "https://www.cdc.gov/vaccines-children/about/index.html",
+  "https://www.nhs.uk/vaccinations/why-vaccination-is-important-and-the-safest-way-to-protect-yourself/",
+  "https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Sexual-Abuse.aspx (from practice/research, not opened again)"
+ ]
+}

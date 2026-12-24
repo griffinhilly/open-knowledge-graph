@@ -1,0 +1,132 @@
+{
+ "title": "Nouns",
+ "intro": "Your child is learning that a noun names somebody or something, from a person or place to a feeling or an idea. What the word does in the sentence decides it.",
+ "errors": {
+  "only-things-you-can-touch": {
+   "means": "Your child may think a noun must be something you can touch or see.",
+   "next": "Ask, \"Can I say, we talked about courage? Then it names something.\""
+  },
+  "fixed-label": {
+   "means": "Your child may remember one job for the word and not look at the sentence.",
+   "next": "Put \"a jump\" and \"we jump\" side by side and ask what the word is doing."
+  },
+  "taps-another-word": {
+   "means": "Your child may be guessing, or may take a word such as we or she for a noun. Those stand in for a noun.",
+   "next": "Say the test for each word in turn."
+  },
+  "describing-word-as-noun": {
+   "means": "Your child may go by the meaning. Bravery is a noun, but brave is not.",
+   "next": "Try \"We talked about brave,\" then \"We talked about bravery.\""
+  },
+  "seasons-and-kinds": {
+   "means": "Your child may think important words get a capital. Months and days do, but seasons do not.",
+   "next": "Ask if it is the special name of one, or a word for any of them."
+  },
+  "own-name-left-small": {
+   "means": "Your child may know the names of people only.",
+   "next": "Make a list of special names together: people, places, days and months."
+  }
+ },
+ "tasks": {
+  "find-the-noun": {
+   "title": "Find the noun",
+   "about": "Your child finds the noun in a sentence."
+  },
+  "needs-a-capital": {
+   "title": "Needs a capital",
+   "about": "Your child tells a special name from a general word."
+  },
+  "which-one-fits": {
+   "title": "Which one fits",
+   "materials": "Paper and a pencil.",
+   "setup": "Write \"We talked about ...\" with two words beside it: {w1} and {w2}.",
+   "say": "Ask, \"Which one fits at the end?\" For you it is {w2}. Say, \"That is a test for nouns.\" Have your child test three words found in a book. Then ask, \"Does my or the fit in front of it too?\" Two tests are better than one.",
+   "watch": [
+    {
+     "see": "Uses the sentence to decide.",
+     "means": "Your child may be able to test a word without knowing the rule.",
+     "next": "Find a noun for something nobody can see."
+    },
+    {
+     "see": "Says both sound fine.",
+     "means": "The sentence may be new in this language, and the ear is still learning.",
+     "next": "Say more, such as \"We talked about the weather, about school.\" Then try again."
+    },
+    {
+     "see": "Chooses by the meaning.",
+     "means": "Both words are about the same thing, so the meaning does not settle it.",
+     "next": "Read both sentences aloud, slowly."
+    },
+    {
+     "see": "Puts in a word such as swimming, and it fits.",
+     "means": "That is right, since swimming can name something too.",
+     "next": "Say so. Words with -ing often do both jobs."
+    }
+   ]
+  },
+  "you-cannot-touch-it": {
+   "title": "You cannot touch it",
+   "materials": "You need no materials.",
+   "setup": "Pick the word {w}.",
+   "say": "Say, \"Somebody told me a noun is a thing you can touch. Nobody can touch {w}, so it is not a noun.\" Ask, \"Are they right? How can you show it?\" For you it is a noun, because it names something, as in: {ex} Your child can put the, my or this in front, or use it after \"We talked about.\" Then ask for two more nouns nobody can touch.",
+   "watch": [
+    {
+     "see": "Gives a reason, such as that it names something or that a test works.",
+     "means": "Your child may have moved past the touch rule.",
+     "next": "Ask, \"Is every word with the in front of it a noun? Try the old man.\""
+    },
+    {
+     "see": "Says it is a noun and cannot say why.",
+     "means": "Your child may remember it.",
+     "next": "Put it in a sentence together and ask what the sentence is about."
+    },
+    {
+     "see": "Agrees with the mistake.",
+     "means": "The touch rule is taught a lot, and it works for many nouns.",
+     "next": "Ask, \"What do we call it, then? It has a name.\""
+    },
+    {
+     "see": "Says you can touch some of them, such as a birthday cake or a game box.",
+     "means": "Your child is thinking hard. The cake is not the birthday, and the box is not the playing.",
+     "next": "Ask, \"Is the word a noun only when there is a box or a cake?\""
+    }
+   ]
+  },
+  "talk-without-nouns": {
+   "title": "Talk without nouns",
+   "materials": "You need what it takes to act it out, indoors only, with no real road.",
+   "setup": "Your child will explain {job} without a single noun. Words such as it, this and there are allowed.",
+   "say": "Say, \"Tell me {job} without any nouns.\" Do exactly what you understand, and nothing more. When your child says a noun, ring a pretend bell. After a minute allow nouns again. Ask, \"Which nouns did you miss most? Why?\"",
+   "watch": [
+    {
+     "see": "Gets stuck and laughs, then names the missing nouns.",
+     "means": "Your child may notice what nouns do in a sentence.",
+     "next": "Swap places. You explain and your child rings."
+    },
+    {
+     "see": "Uses thing or stuff.",
+     "means": "Those are nouns too, very general ones.",
+     "next": "Ring kindly and suggest it or this."
+    },
+    {
+     "see": "Uses nouns without noticing.",
+     "means": "It is hard to hear your own words.",
+     "next": "Talk yourself and let your child catch your nouns."
+    },
+    {
+     "see": "Points and says it, this or there.",
+     "means": "That is allowed, and clever.",
+     "next": "Ask, \"Would this work on the phone?\""
+    }
+   ],
+   "safety": "Act indoors on a clear floor. Practice crossing a road only as pretend."
+  }
+ },
+ "lines": {
+  "noun": "One word in this sentence is a noun. Tap one. Then tap the check mark.",
+  "noun.why": "A noun names a person, animal, place, thing, event, feeling or idea. A run or jump can be an event. Then it is a noun.",
+  "capital": "This word is written small. Does it need a capital, even in the middle of a sentence? Tap one. Then tap the check mark.",
+  "capital.own": "It is the special name of one person or place, or of a day or month.",
+  "capital.gen": "It is a word for any one of its kind. Seasons stay small too."
+ }
+}

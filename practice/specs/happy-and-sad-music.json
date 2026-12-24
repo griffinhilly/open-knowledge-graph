@@ -1,0 +1,344 @@
+{
+ "topic": "happy-and-sad-music",
+ "understand": {
+  "clues": "many people hear quick, bouncy music as happy, and slow, quiet, low music as sad",
+  "exceptions": "these are clues, not rules: slow can be sleepy or loving, quick can be scary, loud can be cross",
+  "words": "words and tune are two things; they can tell different stories",
+  "sad": "music that sounds sad is not bad; some people love it",
+  "own": "what child hears or feels has no wrong answer | speed seems the easiest clue for young children; studies disagree on whether threes and fours hear happy and sad in music"
+ },
+ "can": {
+  "clue": {
+   "claim": "recognize",
+   "does": "hears two ways of humming a tune and chooses who might hum so"
+  },
+  "rule": {
+   "claim": "explain",
+   "does": "finds that a rule such as slow is always sad does not hold"
+  },
+  "words": {
+   "claim": "explain",
+   "does": "tells what the words say and what the tune sounds like, as two things"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "hums for a glad or a sad story, own way"
+  },
+  "sad": {
+   "claim": "produce",
+   "does": "listens to a sad-sounding song with someone, and says again, another or enough"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "who-hums-this",
+   "can": "clue",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "tune": [
+      "only the tune of a song your child knows",
+      "\"la la la\" on two or three notes"
+     ],
+     "a": [
+      "quick and bouncy"
+     ],
+     "b": [
+      "slow and quiet"
+     ]
+    },
+    "swap": [
+     "a",
+     "b"
+    ],
+    "rows": [
+     {
+      "glad": "has just found its lost ball",
+      "down": "has just lost its ball"
+     },
+     {
+      "glad": "is on the way to see a friend",
+      "down": "has just waved goodbye to a friend"
+     },
+     {
+      "glad": "can go out to play",
+      "down": "has to stay in bed with a cold"
+     }
+    ]
+   },
+   "materials": "two toys, Mo and Lulu",
+   "setup": "Mo {glad} | Lulu {down} | act out both, short",
+   "ask": "say: someone is humming; who might it be? | hum or sing {tune}, on la, with no words, {a} | child touches or moves a toy | hum the same tune {b} | child again | mix them, about four hums | then child hums for one toy and you choose | many people give the quick one to Mo and the slow one to Lulu; another choice is not a mistake",
+   "watch": [
+    {
+     "see": "quick for Mo, slow for Lulu",
+     "means": "hears it as many people do",
+     "next": "ask: what did my hum do, that made you pick Lulu?"
+    },
+    {
+     "see": "the other way round",
+     "means": "may hear it so, or have a story for it",
+     "next": "ask: what is Lulu doing while humming that?"
+    },
+    {
+     "see": "the same toy each time",
+     "means": "may like that toy, or not be listening for speed yet",
+     "next": "walk both toys with the hum: how fast do the feet go?"
+    },
+    {
+     "see": "watches your face",
+     "means": "a face tells a lot",
+     "next": "hum with your back turned"
+    },
+    {
+     "see": "makes the toys dance",
+     "means": "answers the music with a move",
+     "next": "hum on; let the toys go"
+    }
+   ],
+   "safety": "a game, no score"
+  },
+  {
+   "id": "mo-has-a-rule",
+   "can": "rule",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rule": "slow songs are all sad",
+      "song": "a slow, cozy good-night song",
+      "other": "sleepy, loving or safe"
+     },
+     {
+      "rule": "quick songs are all happy",
+      "song": "a quick, low, growly tune, as if something were chasing you",
+      "other": "scary or exciting"
+     },
+     {
+      "rule": "quiet songs are all sad",
+      "song": "a quiet, bouncy tune, as if you had a funny secret",
+      "other": "sneaky or silly"
+     },
+     {
+      "rule": "loud songs are all happy",
+      "song": "a loud, slow, stamping tune, like a cross giant",
+      "other": "cross or strong"
+     }
+    ]
+   },
+   "materials": "a toy as Mo | your voice",
+   "setup": "Mo says: I have a rule: {rule} | then sing or hum: {song}",
+   "ask": "ask: what does this one sound like to you? | then: what shall we tell Mo about the rule? | many people would say: {other} | so the rule fits some songs, not all | then child makes a song that breaks the rule",
+   "watch": [
+    {
+     "see": "says it sounds like something else than the rule",
+     "means": "hears that one clue does not settle it",
+     "next": "ask: what else could we sing to show Mo?"
+    },
+    {
+     "see": "agrees with Mo",
+     "means": "may hear this song so, and that is true for child",
+     "next": "say: for you this one fits; then try another song"
+    },
+    {
+     "see": "makes own song that breaks the rule",
+     "means": "uses the idea",
+     "next": "Mo says: oh! I need a new rule"
+    },
+    {
+     "see": "says: I do not know",
+     "means": "the word may be missing",
+     "next": "show it with a toy: how would it walk to this?"
+    }
+   ],
+   "safety": "loud, not shouted; not near ears"
+  },
+  {
+   "id": "words-and-tune",
+   "can": "words",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "words": "\"My ice cream fell, my ice cream fell\"",
+      "news": "something sad happened",
+      "way": "quick and bouncy",
+      "tune": "jolly"
+     },
+     {
+      "words": "\"I cannot find my teddy bear\"",
+      "news": "something is lost",
+      "way": "quick and bouncy",
+      "tune": "jolly"
+     },
+     {
+      "words": "\"Hooray, hooray, we go to play\"",
+      "news": "something nice is coming",
+      "way": "slow, low and quiet",
+      "tune": "sad or sleepy"
+     },
+     {
+      "words": "\"My friend is coming here today\"",
+      "news": "something nice is coming",
+      "way": "slow, low and quiet",
+      "tune": "sad or sleepy"
+     }
+    ]
+   },
+   "materials": "your voice",
+   "setup": "make up a tiny tune | practise once: sing {words}, {way} | plain face",
+   "ask": "sing it twice | ask: what do the words tell us? | answer: {news} | then hum it with no words | ask: what does the tune sound like to you? | to many people: {tune} | then: do they go together? how would you sing it?",
+   "watch": [
+    {
+     "see": "says the words and the tune do not match, or laughs",
+     "means": "hears two things at once",
+     "next": "child sings it so that they match, or makes an even odder one"
+    },
+    {
+     "see": "tells only what the words say",
+     "means": "words are easy to follow | common",
+     "next": "hum it alone again, then hum it the other way"
+    },
+    {
+     "see": "says they go together",
+     "means": "may hear it so",
+     "next": "ask: what in the tune goes with it? then sing it another way and compare"
+    },
+    {
+     "see": "sings it another way",
+     "means": "shows the answer in place of telling it",
+     "next": "say what you heard: you made it slower"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "hum-me-a-secret",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "you found a puddle to jump in",
+      "two": "your kite blew away"
+     },
+     {
+      "one": "someone you love is coming to visit",
+      "two": "it is time to go home and you want to stay"
+     },
+     {
+      "one": "you got a letter with a picture in it",
+      "two": "your drawing got wet"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "tell child both little stories: {one}; or {two} | child keeps the choice secret",
+   "ask": "say: hum one of them for me, no words | listen with eyes closed | say what you heard and what came to mind, such as: it was slow, and I thought of the sad one | child tells which it was | then you hum and child listens | not guessing it is no failure of the hum",
+   "watch": [
+    {
+     "see": "hums quicker, slower, louder or softer for one of them",
+     "means": "uses the music to tell",
+     "next": "say what you heard, not how good it was"
+    },
+    {
+     "see": "hums both alike",
+     "means": "a feeling can be clear to child and hard to hear",
+     "next": "let a toy walk to the hum, or hum along"
+    },
+    {
+     "see": "shows it with the face or tells the secret",
+     "means": "the face and words help out | usual",
+     "next": "laugh; try one with your back turned"
+    },
+    {
+     "see": "wants to hum a third story",
+     "means": "has ideas",
+     "next": "listen to that one"
+    }
+   ],
+   "safety": "no score, no guessing right"
+  },
+  {
+   "id": "a-sad-one-too",
+   "can": "sad",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "song": [
+      "My Bonnie Lies Over the Ocean",
+      "Oh Where, Oh Where Has My Little Dog Gone",
+      "a slow, low tune you make up, with no words"
+     ],
+     "when": [
+      "on the couch together",
+      "on a slow walk",
+      "at a quiet moment in the evening"
+     ]
+    }
+   },
+   "materials": "your voice",
+   "setup": "{when} | sing: {song} | not when child has just lost or is missing someone, unless child asks for it",
+   "ask": "after: say what it is like for you, such as: it sounds a bit sad, and I like it | ask: again, another one, or enough? | do what child says | no cheering up needed",
+   "watch": [
+    {
+     "see": "wants it again",
+     "means": "can enjoy a song that sounds sad",
+     "next": "sing it again; no need to ask why"
+    },
+    {
+     "see": "says it is not sad",
+     "means": "hears it another way",
+     "next": "say: tell me how it is for you, if you like"
+    },
+    {
+     "see": "gets sad or quiet",
+     "means": "songs can touch something",
+     "next": "stop, stay close; ask: a hug, or shall I just sit here?"
+    },
+    {
+     "see": "says enough, or walks off",
+     "means": "has had enough",
+     "next": "stop at once"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no score | stop when child wants"
+  }
+ ],
+ "left_out": {
+  "sing a known song slower or louder and tell what changed": "musical-moods has it",
+  "match music to a happy or sad face": "one face does not mean one feeling",
+  "major and minor": "learned later, and not a rule",
+  "choosing music for own feelings": "music-and-feelings has it",
+  "screen task": "what music sounds like to a child has no key"
+ }
+}

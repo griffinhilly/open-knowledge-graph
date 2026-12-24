@@ -29,55 +29,68 @@ status: draft
 # Sharing Feelings with Trusted Adults
 
 ## Core Idea
-Telling a trusted adult about your feelings — even when it is hard — helps you feel less alone and helps them understand what you need. You can share by talking, drawing a picture, or even just pointing to a feelings chart. The important thing is that you do not keep big feelings all to yourself.
+You can tell a grown-up how you feel with words, with a drawing, by pointing or by coming close. It can help you feel less alone, and it helps the grown-up see what you need. You choose whom to tell and when, and an ordinary feeling may stay private. You need no perfect words. If one grown-up does not help, tell another, more than one if you need to, until someone helps.
 
 ## How It's Best Learned
-Create regular check-in times where children share one feeling from their day. Use a feelings mailbox where children can draw or write about their feelings privately for the teacher. Practice different ways to share — words, pictures, gestures — so every child has a way to communicate.
+1. Make small moments side by side, with no staring, such as walking, drawing or folding laundry. Put your phone away. On a walk, hold hands near cars.
+2. Say one small true feeling of your own. Then ask once, "Is there anything from your day you want me to know?" Nothing is a fine answer. Keep your own words to small things, since your child is not there to carry your worries.
+3. When your child tells, stop, look and listen. Say, "Thank you for telling me." Do not laugh, ask a string of questions or give quick advice.
+4. Show other ways to tell: pointing, a toy that speaks, or a drawing in a letter box. Say you will not show drawings round, and that if somebody may be getting hurt, you will get help. Do not guess aloud what a drawing means. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.
+5. Play that a toy tells one grown-up who does not help, and goes on to another until someone helps. Use no frightening story, let no toy stand for a real person, and always end with help. Say, "You can tell me, and you can tell other grown-ups too."
+
+Say, "You may always tell a grown-up. You do not have to work out first if it is big enough." Do not call it tattling. Your child chooses whom to tell. Do not hand your child a list of safe people, and do not say that a known or related grown-up must be safe.
+
+If your child says nothing, do not press. Say, "I am here if something comes." Try drawing, or try another day. If your child is upset very often, or for very long, talk to your child's doctor.
+
+If your child says something that worries you: Stay calm and listen. Do not press for details. Say, "Thank you for telling me." If someone may have hurt your child, or your child may be unsafe, say, "I believe you. It is not your fault." Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. For their number or advice, call Childhelp at 1-800-422-4453, day or night, or text GO to it. Childhelp gives advice but takes no reports. You do not need proof.
 
 ## Common Misconceptions
-- Thinking that sharing feelings is tattling; sharing how you feel is different from telling on someone.
-- Believing that your feelings will burden or upset the adult; trusted adults want to know how you feel so they can help.
-- Assuming you have to explain everything perfectly; just saying 'I feel bad' is a good enough start.
+- Your child thinks telling is tattling. Say, "You may always tell a grown-up, also about what someone else did. The grown-up works out what to do."
+- Your child thinks telling will make you sad or cross. Say, "It is my job to listen. I can manage it."
+- Your child thinks the right words are needed. Say, "'I feel bad' or 'something happened' is enough."
+- Your child thinks one try is all. Say, "If a grown-up does not help, tell another, until someone does."
+- Your child thinks trouble will follow. Say, "You are not in trouble for telling me."
+- A grown-up may think a child who says nothing has nothing to say. Stay near and leave the door open.
 
 ## Questions
 
 ```yaml
-- question: "What is sharing your feelings with a trusted adult?"
+- question: "What does it mean to share a feeling with a grown-up?"
   type: multiple-choice
-  options: ["Tattling on someone", "Telling an adult how you feel inside", "Getting someone in trouble", "Keeping everything private"]
+  options: ["Solving everything alone", "Letting a grown-up know how you feel inside", "Guessing how the grown-up feels inside", "Pretending to be happy"]
   answer: 1
-  explanation: "Sharing your feelings means telling a trusted adult like a mom, dad, or teacher how you feel. It is different from tattling because it is about YOU, not about getting someone in trouble."
+  explanation: "You let someone know how it is inside, with words or in another way. You may also tell what happened and who was there."
 
-- question: "Trusted adults do not want to hear about your feelings because it will upset them."
+- question: "You should keep a feeling to yourself so that a grown-up does not get upset."
   type: true-false
   answer: false
-  explanation: "This is not true. Trusted adults WANT to know how you feel because it helps them understand you and help you feel better. Your feelings matter to them."
+  explanation: "Listening is the job of grown-ups, and you do not have to look after their feelings. If one does not listen or help, tell another."
 
 - question: "What are ways you can share your feelings?"
   type: multiple-choice
-  options: ["Only by talking with words", "By talking, drawing pictures, pointing to a feelings chart, or even just showing with your body", "You should never share feelings", "Only with friends, never adults"]
+  options: ["Only by talking out loud with words", "By talking, drawing, pointing or showing", "You should never share feelings", "Only with friends, never adults"]
   answer: 1
-  explanation: "There are many ways to share! You can use words, draw pictures, point to a feelings chart, or show how you feel with your body. Every way counts."
+  explanation: "There are many ways to share! You can use words, draw pictures, point, or show how you feel with your body. Every way counts."
 
 - question: "You have to explain your feelings perfectly or do not share them at all."
   type: true-false
   answer: false
-  explanation: "This is not true. Even just saying 'I feel bad' or 'I feel sad' is a wonderful start. You do not need perfect words. Trusted adults will help you if you need more help."
+  explanation: "'I feel bad' or 'something happened' is a fine start. No perfect words are needed. If one grown-up does not understand or help, try again or tell another."
 
-- question: "Who is a trusted adult you could share feelings with?"
+- question: "Who is a grown-up you would like to tell when you feel bad? Who else?"
   type: short-answer
-  answer: "My mom, my dad, my teacher, my grandma, or another adult who loves me"
-  explanation: "A good answer names someone safe who loves you and wants to help. You can share your feelings with any trusted grown-up in your life."
+  answer: "Anyone your child names, or nobody today"
+  explanation: "Every answer is accepted. Do not correct it, add names or ask why someone is missing. Tell your child: you can tell more than one grown-up, until someone helps."
 ```
 
 ## Explainer
 
-**Sharing your feelings with a trusted adult helps you feel less alone.** When you tell someone you love — like your mom, dad, teacher, or grandparent — about how you feel, something special happens inside you. The feeling becomes a little smaller, and you know someone cares about you.
+**You can tell a grown-up how you feel.** You choose who it is, and it can be more than one. It may help you feel less alone. The feeling may get smaller, or it may stay. Now someone knows, and can keep you company or help.
 
-Here is something important: **sharing your feelings is different from tattling.** When you tattle, you are telling on someone else to get them in trouble. When you share your feelings, you are telling about YOU and what is inside your heart. "I feel sad," "I feel angry," "I feel scared" — these are sharing. And sharing is always okay and always good.
+You may tell how you feel: "I feel sad," "I feel angry," "I feel scared." **You may also tell what happened and what someone did.** You do not have to work out if it is big enough. That is the grown-up's job. If someone hurts you, scares you, or says never to tell, tell a grown-up. Do this also when the person who did it is someone you know, like or live with. It is not your fault.
 
-Another important truth is this: **trusted adults WANT to know how you feel.** Sometimes you might think "They do not want to hear this" or "I will upset them." But that is not true. The people who love you want to understand you. Your feelings do not burden them — they care about them. When you tell them how you feel, you give them the chance to help you and love you better.
+Maybe you think, "They are busy," or "I will upset them." **You may tell all the same.** Listening is a grown-up's job, and you do not have to look after the grown-up's feelings. Sometimes a grown-up does not listen well. That is not your fault. Tell another, and go on until someone helps.
 
-You do not have to say things perfectly when you share your feelings. You can say things simply, like "I feel bad" or "I feel sad" or "Something happened and I feel yucky." Trusted adults will listen and help you find more words if you need them. Your feelings matter even if you cannot say them perfectly. **Any way you can share is good enough.**
+You need no perfect words. "I feel bad," "I feel yucky," or "Something happened" is enough to begin. A grown-up can help you find more words, or just sit with you. **Any way you can tell it is good enough.**
 
-There are many ways to share your feelings — you can talk with words, you can draw a picture of how you feel, you can point to a feelings face chart, or you can even just let your body show what is inside. **Find the way that works for you.** The important thing is that you do not keep big feelings all to yourself. Let your trusted adults know. You deserve that help and love.
+There are many ways: talk, draw, point, let a toy say it, or come and sit close. **Find the way that suits you.** It can change from day to day. You may keep an ordinary feeling to yourself and tell it later. When a feeling is heavy, or someone has hurt or scared you, telling a grown-up is a good idea. If the first one does not help, tell another.

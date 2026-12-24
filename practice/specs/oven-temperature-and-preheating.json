@@ -1,0 +1,462 @@
+{
+ "topic": "oven-temperature-and-preheating",
+ "understand": {
+  "target": "the dial sets a goal; the oven needs time to get there",
+  "real": "the heat inside can differ from the dial, and from corner to corner",
+  "when": "some bakes need a hot start, such as pizza, biscuits and crusty bread; some cakes and cookies can start cold with a changed time; the recipe was tested one way",
+  "scale": "F and C are two scales for the same heat; check which one your oven shows",
+  "who": "a child reads and gives orders; a grown-up works the oven"
+ },
+ "can": {
+  "scale": {
+   "claim": "recognize",
+   "does": "matches the two scales for oven heat"
+  },
+  "scene": {
+   "claim": "transfer",
+   "does": "picks what to do about an oven"
+  },
+  "ready": {
+   "claim": "produce",
+   "does": "makes a cardboard oven ready and says why"
+  },
+  "real": {
+   "claim": "produce",
+   "does": "reads a cook's notes and works out how far the oven is off its dial"
+  },
+  "map": {
+   "claim": "explain",
+   "does": "reads a toast map, finds the hot places and plans for them"
+  },
+  "start": {
+   "claim": "explain",
+   "does": "compares a cold and a hot start from a cook's notes"
+  }
+ },
+ "errors": {
+  "trusts-the-dial": {
+   "looks": "goes by the dial or the light",
+   "suggests": "they look as if they knew",
+   "next": "say: a cook puts a thermometer in and compares"
+  },
+  "hotter-is-faster": {
+   "looks": "wants more heat or more time",
+   "suggests": "may think that solves everything",
+   "next": "ask: what happens to the edge while the middle bakes?"
+  },
+  "looks-elsewhere": {
+   "looks": "picks a cause that has little to do with it",
+   "suggests": "may be guessing",
+   "next": "ask: what does the food feel in there?"
+  },
+  "forgets-the-heat": {
+   "looks": "does something dangerous with a hot oven",
+   "suggests": "may not see the danger yet",
+   "next": "say: a grown-up moves racks while it is cold; the oven is only for food"
+  },
+  "mixes-up-the-fan": {
+   "looks": "goes the wrong way with the fan setting",
+   "suggests": "a fan cools people, so it makes sense",
+   "next": "blow on wet and on dry skin and talk about moving air"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two neighbors, or may be guessing",
+   "next": "say the two side by side and ask what differs"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer far from the right one",
+   "suggests": "may not know this yet, or may be guessing",
+   "next": "work the first one out together, then try again"
+  }
+ },
+ "lines": {
+  "oven.light": "what does the cook do?",
+  "oven.light.why": "the light can go off before the whole oven is hot; the thermometer shows what is there",
+  "oven.brown": "what is likely?",
+  "oven.brown.why": "if it happens each time, the oven is probably hotter than the dial says",
+  "oven.back": "what helps?",
+  "oven.back.why": "many ovens are hotter in some places, and turning gives each cookie its share",
+  "oven.empty": "what comes before the oven goes on?",
+  "oven.empty.why": "people store pans and plastic in ovens, and these can melt or burn",
+  "oven.rack": "when does a grown-up move it?",
+  "oven.rack.why": "a hot rack is heavy to handle and burns",
+  "oven.peek": "what happens?",
+  "oven.peek.why": "each time the air inside cools down and the oven has to heat up again; the cook uses the window and the light",
+  "oven.fan": "what does the cook set?",
+  "oven.fan.why": "moving air brings heat to the food faster, so many cooks go about 25°F (15°C) lower | some ovens do this by themselves: read the manual",
+  "oven.cold": "what about the oven?",
+  "oven.cold.why": "a gas oven can fill the room with carbon monoxide, a poison you cannot smell, and an open oven can burn people",
+  "same-heat": "which is about the same heat?",
+  "same-heat.why": "up to about 375°F, half of the Fahrenheit number is close to the Celsius number: half of 350 is 175 | exactly: take away 32, then multiply by 5 and divide by 9",
+  "same-heat.high": "from 400°F up, take half and add 5 to 10: half of 450 is 225, and 450°F is about 230°C | exactly: take away 32, then multiply by 5 and divide by 9"
+ },
+ "tasks": [
+  {
+   "id": "f-and-c",
+   "can": "scale",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "matchUp",
+   "params": {
+    "ask": "same-heat",
+    "pairs": [
+     {
+      "q": "250°F",
+      "a": "120°C"
+     },
+     {
+      "q": "300°F",
+      "a": "150°C"
+     },
+     {
+      "q": "325°F",
+      "a": "165°C"
+     },
+     {
+      "q": "350°F",
+      "a": "175°C"
+     },
+     {
+      "q": "375°F",
+      "a": "190°C"
+     },
+     {
+      "q": "400°F",
+      "a": "205°C",
+      "w": "high"
+     },
+     {
+      "q": "425°F",
+      "a": "220°C",
+      "w": "high"
+     },
+     {
+      "q": "450°F",
+      "a": "230°C",
+      "w": "high"
+     },
+     {
+      "q": "475°F",
+      "a": "245°C",
+      "w": "high"
+     },
+     {
+      "q": "500°F",
+      "a": "260°C",
+      "w": "high"
+     }
+    ]
+   }
+  },
+  {
+   "id": "oven-sense",
+   "can": "scene",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "oven",
+    "items": [
+     {
+      "id": "light",
+      "show": "The oven light went off after 6 minutes. The thermometer inside says 300°F. The recipe says 350°F.",
+      "a": "Wait and look again",
+      "no": {
+       "Put the cake in": "trusts-the-dial",
+       "Set the dial to 500°F to speed it up": "hotter-is-faster"
+      }
+     },
+     {
+      "id": "brown",
+      "show": "Every kind of cookie gets dark too early, on every tray.",
+      "a": "The oven is hotter than its dial",
+      "no": {
+       "The kitchen clock is slow": "looks-elsewhere",
+       "The cookies were cold": "looks-elsewhere"
+      }
+     },
+     {
+      "id": "back",
+      "show": "The cookies at the back are dark. Those in front are pale.",
+      "a": "A grown-up turns the tray halfway",
+      "no": {
+       "Bake them all longer": "hotter-is-faster",
+       "Set the oven a little higher": "hotter-is-faster"
+      }
+     },
+     {
+      "id": "empty",
+      "show": "A grown-up wants to bake at 400°F.",
+      "a": "The grown-up looks inside it",
+      "no": {
+       "Open a window": "looks-elsewhere",
+       "Set the timer for the cookies": "looks-elsewhere"
+      }
+     },
+     {
+      "id": "rack",
+      "show": "The rack must be lower.",
+      "a": "While the oven is cold",
+      "no": {
+       "When it is hot, with two mitts": "forgets-the-heat",
+       "Halfway through, when the tray is turned": "forgets-the-heat"
+      }
+     },
+     {
+      "id": "peek",
+      "show": "A cook opens the door every two minutes to look at the cake.",
+      "a": "Heat gets out",
+      "no": {
+       "The cake bakes faster in fresh air": "looks-elsewhere",
+       "Nothing at all changes inside": "looks-elsewhere"
+      }
+     },
+     {
+      "id": "fan",
+      "show": "A recipe for a normal oven says 400°F. The cook uses the fan setting.",
+      "a": "About 375°F",
+      "no": {
+       "About 450°F": "mixes-up-the-fan",
+       "Exactly 400°F, and twice the time": "mixes-up-the-fan"
+      }
+     },
+     {
+      "id": "cold",
+      "show": "The heating is broken. It is cold in the house.",
+      "a": "Never use it to heat a room",
+      "no": {
+       "Open it and set it low": "forgets-the-heat",
+       "Turn it on, but keep the door closed": "forgets-the-heat"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "before-you-turn-it-on",
+   "can": "ready",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "hidden": "a frying pan",
+      "why": "its handle can melt or be burning hot later"
+     },
+     {
+      "hidden": "a plastic box",
+      "why": "plastic melts and can burn"
+     },
+     {
+      "hidden": "a rack on the wrong level",
+      "why": "moving a hot rack burns, and the middle level suits most bakes"
+     },
+     {
+      "hidden": "the word nothing",
+      "why": "an empty oven is also an answer, and looking is still worth it"
+     }
+    ]
+   },
+   "materials": "A cardboard box, a strip of cardboard for the rack, a pencil and a few slips of paper.",
+   "setup": "The box plays the oven. Draw a dial on it, with numbers and F or C. Before the cook comes in, put this inside, written or drawn on paper: {hidden}.",
+   "ask": "Say, \"We play baking cookies at 350°F (175°C). Make the oven ready.\" Look for these: looks inside, sets the rack, clears a place for the hot tray, and only then draws the mark on the dial. Then talk about what was in there: {hidden}. Why it matters: {why}. Ask, \"Which scale does this dial show, F or C?\"",
+   "watch": [
+    {
+     "see": "Looks inside before the dial.",
+     "means": "Your child may be making a habit of it.",
+     "next": "Ask, \"What would have happened if you had not?\""
+    },
+    {
+     "see": "Goes straight to the dial.",
+     "means": "Most of us do.",
+     "next": "Say, \"Look first, then set.\" Begin again."
+    },
+    {
+     "see": "Has a place ready for the hot tray.",
+     "means": "Your child is thinking ahead.",
+     "next": "Ask, \"What may not lie there?\""
+    }
+   ],
+   "safety": "Use a box and paper only. A grown-up works the real oven."
+  },
+  {
+   "id": "how-hot-is-it-really",
+   "can": "real",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "set": "350°F (175°C)",
+      "notes": "at the beep 300°F, 10 minutes later 340°F, 20 minutes later 350°F",
+      "gap": "the beep came too early, and in the end the dial is right"
+     },
+     {
+      "set": "300°F (150°C)",
+      "notes": "at the beep 280°F, 10 minutes later 320°F, 20 minutes later 325°F",
+      "gap": "it is 25°F too hot, so the cook sets the dial 25°F lower"
+     },
+     {
+      "set": "400°F (205°C)",
+      "notes": "at the beep 330°F, 10 minutes later 365°F, 20 minutes later 375°F",
+      "gap": "it is 25°F too cool, so the cook sets the dial 25°F higher"
+     }
+    ]
+   },
+   "materials": "Paper and a pencil.",
+   "setup": "A grown-up in a story set an oven to {set} and wrote down what the thermometer inside showed. Copy the notes: {notes}.",
+   "ask": "Ask, \"Was the oven ready when it beeped? How do you know? How far is the last number from {set}?\" The answer: {gap}. Then ask, \"What should the cook set next time?\"",
+   "watch": [
+    {
+     "see": "Compares the beep with the later numbers.",
+     "means": "Your child may see that a beep can come too early.",
+     "next": "Ask, \"How long would you tell the cook to wait?\""
+    },
+    {
+     "see": "Uses only the first number.",
+     "means": "It looks finished.",
+     "next": "Say, \"One reading can catch it on the way up.\""
+    },
+    {
+     "see": "Turns the correction round.",
+     "means": "That is easy to mix up.",
+     "next": "Ask, \"Is the oven too hot or too cool? So must the dial go down or up?\""
+    }
+   ],
+   "safety": "This is paper only. A grown-up works the real oven."
+  },
+  {
+   "id": "a-toast-map",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "map": "the back row dark, the middle row golden, the front row pale",
+      "find": "at the back",
+      "use": "the cook turns the tray halfway through"
+     },
+     {
+      "map": "the left side dark, the middle golden, the right side pale",
+      "find": "on the left",
+      "use": "the cook turns the tray halfway through"
+     },
+     {
+      "map": "all golden, only the slice in the back right corner black",
+      "find": "in the back right corner",
+      "use": "the cook leaves that corner free"
+     }
+    ]
+   },
+   "materials": "Paper and brown, yellow and black crayons.",
+   "setup": "A grown-up in a story laid bread over a whole tray and baked it to find the hot places. Draw the tray with nine slices, three rows of three, and color them like this: {map}.",
+   "ask": "Ask, \"Where is this oven hottest? How do you know?\" The answer: {find}. Then ask, \"What would you tell the cook to do with a tray of cookies?\" One good answer: {use}.",
+   "watch": [
+    {
+     "see": "Uses the map for a real plan.",
+     "means": "Your child may see the reason for turning a tray.",
+     "next": "Ask, \"What could the cook put in the hot corner on purpose?\""
+    },
+    {
+     "see": "Wants to bake everything longer.",
+     "means": "Your child is looking only at the pale slices.",
+     "next": "Ask, \"What happens to the dark ones meanwhile?\""
+    },
+    {
+     "see": "Says the bread was different.",
+     "means": "That is a fair doubt.",
+     "next": "Ask, \"How could the cook test that?\""
+    }
+   ],
+   "safety": "This is drawing only. Crayon bits are a choking risk for a child under 3 or one who mouths things."
+  },
+  {
+   "id": "cold-start-hot-start",
+   "can": "start",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "bake": "cookies",
+      "cold": "17 minutes, wide and flat, taste good",
+      "hot": "11 minutes, thicker, taste good",
+      "more": "6 more minutes"
+     },
+     {
+      "bake": "biscuits",
+      "cold": "23 minutes, low and dry",
+      "hot": "15 minutes, tall and soft",
+      "more": "8 more minutes"
+     },
+     {
+      "bake": "muffins",
+      "cold": "28 minutes, tall",
+      "hot": "21 minutes, a little lower",
+      "more": "7 more minutes"
+     }
+    ]
+   },
+   "materials": "Paper and a pencil.",
+   "setup": "A grown-up in a story baked {bake} twice from one bowl of dough. Write the made-up notes in two columns. Cold oven: {cold}. Hot oven: {hot}.",
+   "ask": "Ask, \"What is different? Why?\" Then ask, \"What would you tell a cook who forgot to heat the oven first? How many more minutes did it need?\" The answer: {more}. Last ask, \"The second tray waited on a warm counter. Was the test fair?\" It was not, since two things were different.",
+   "watch": [
+    {
+     "see": "Says it depends on what the cook bakes.",
+     "means": "That is what bakers find too.",
+     "next": "Ask, \"Which bakes need a hot start, do you think?\""
+    },
+    {
+     "see": "Is surprised that the cold start worked.",
+     "means": "Many books say it cannot.",
+     "next": "Say, \"A recipe gives a time for a hot oven. With a cold one the cook must watch and not count.\""
+    },
+    {
+     "see": "Finds the unfair part alone.",
+     "means": "Your child may be looking for what else changed.",
+     "next": "Ask, \"How could the cook make it fair?\""
+    }
+   ],
+   "safety": "This is paper only. A grown-up works the real oven. Nobody tastes raw dough."
+  }
+ ],
+ "left_out": {
+  "baking chemistry": "the baking pages have it",
+  "cleaning the oven": "strong cleaners are for a grown-up alone"
+ },
+ "sources": [
+  "https://www.kingarthurbaking.com/blog/2023/04/05/you-dont-always-have-to-preheat-your-oven",
+  "https://www.americastestkitchen.com/equipment-reviews/1638-oven-thermometers (summary only: ovens off by up to 50°F)",
+  "https://www.americastestkitchen.com/how_tos/10431-why-you-should-fully-preheat-before-baking (summary only)",
+  "https://longmontcolorado.gov/news/what-to-do-if-you-have-a-cooking-fire/",
+  "https://www.cdc.gov/natural-disasters/psa-toolkit/dont-heat-your-home-with-a-gas-oven.html",
+  "https://www.cdc.gov/food-safety/foods/no-raw-dough.html",
+  "https://www.nhs.uk/conditions/burns-and-scalds/treatment/",
+  "https://hgic.clemson.edu/factsheet/kids-in-the-kitchen/",
+  "from memory: 25°F lower with a fan"
+ ]
+}

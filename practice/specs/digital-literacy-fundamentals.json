@@ -1,0 +1,614 @@
+{
+ "topic": "digital-literacy-fundamentals",
+ "understand": {
+  "more": "tapping fast is one skill; asking who made this and why is another",
+  "four": "find, understand, make, share: each has its own questions",
+  "order": "a program chooses what you see first; it is not a list of what is true",
+  "share": "what is shared can be copied and cannot be fully taken back",
+  "update": "tricks and tools change, so learning goes on"
+ },
+ "can": {
+  "ask": {
+   "claim": "transfer",
+   "does": "picks the question that a scene calls for"
+  },
+  "tells": {
+   "claim": "recognize",
+   "does": "sees which details tell strangers who or where you are"
+  },
+  "screen": {
+   "claim": "explain",
+   "does": "finds out who made a thing on the screen and why"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "shows that a program chooses what comes first"
+  },
+  "share": {
+   "claim": "transfer",
+   "does": "thinks a share through before it is sent"
+  },
+  "teach": {
+   "claim": "produce",
+   "does": "teaches somebody one safe habit"
+  }
+ },
+ "errors": {
+  "goes-by-looks": {
+   "looks": "trusts it because it looks good, new or official",
+   "suggests": "good looks are cheap to make",
+   "next": "ask: who made it, and how do you know?"
+  },
+  "goes-by-numbers": {
+   "looks": "trusts it because many liked or shared it",
+   "suggests": "many people can be wrong together",
+   "next": "ask: how many of them checked it?"
+  },
+  "thinks-it-can-be-undone": {
+   "looks": "thinks that erasing takes it back everywhere",
+   "suggests": "it vanishes from the own screen",
+   "next": "ask: who may have saved it already?"
+  },
+  "leaves-it-to-the-app": {
+   "looks": "goes along with what the program wants",
+   "suggests": "a button that is ready is quickly pressed",
+   "next": "ask: what does it need this for?"
+  },
+  "says-more-than-it-seems": {
+   "looks": "thinks this gives nothing away",
+   "suggests": "one small detail looks harmless",
+   "next": "ask: could somebody find you with this, alone or with one more detail?"
+  },
+  "hides-a-harmless-thing": {
+   "looks": "thinks this gives you away",
+   "suggests": "caution is good, and this one is safe",
+   "next": "ask: how many people could say the same?"
+  },
+  "another-guess": {
+   "looks": "picks something that does not fit",
+   "suggests": "may be a guess",
+   "next": "read it again together: which words matter?"
+  }
+ },
+ "lines": {
+  "scene.ad": "what is this?",
+  "scene.ad.why": "a paid post must say so; look for a small word such as Sponsored or Ad",
+  "scene.robot": "what should you do before you believe it?",
+  "scene.robot.why": "programs can now make pictures that look real",
+  "scene.million": "what does the number prove?",
+  "scene.million.why": "pressing a button is not checking; some of the presses may come from programs",
+  "scene.friend": "what comes first?",
+  "scene.friend.why": "the picture shows your friend, so your friend has a say",
+  "scene.torch": "what do you ask yourself?",
+  "scene.torch.why": "a flashlight needs no names and no place; say no, or take another one",
+  "scene.old": "what is the matter with it?",
+  "scene.old.why": "a true page can be out of date; look for the day it was written",
+  "scene.feed": "why did that happen?",
+  "scene.feed.why": "the program shows more of what keeps you watching",
+  "scene.gone": "can you be sure that nobody has it?",
+  "scene.gone.why": "others may have saved or passed it on; that is why you think before you send",
+  "scene.homework": "what is still your job?",
+  "scene.homework.why": "such programs can state false things in a sure voice",
+  "scene.copy": "what is missing?",
+  "scene.copy.why": "others should be able to look it up, and the maker deserves the credit",
+  "tells": "could a stranger use this to find you or to get into your things?",
+  "tells.yes": "it tells who you are, where you are, or how to get in",
+  "tells.no": "very many people could say the same, so it points to nobody",
+  "tells.way": "with it somebody could get into your things and pretend to be you",
+  "tells.empty": "it tells everybody that your home stands empty"
+ },
+ "tasks": [
+  {
+   "id": "which-question-first",
+   "can": "ask",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "scene",
+    "items": [
+     {
+      "id": "ad",
+      "show": "A post shows happy people with a new drink. In small gray letters it says: Sponsored.",
+      "a": "an advertisement, paid for",
+      "no": {
+       "news": "goes-by-looks",
+       "a tip from a friend who likes the drink": "goes-by-looks"
+      }
+     },
+     {
+      "id": "robot",
+      "show": "A photo shows a shark swimming in a city street. It looks perfectly sharp.",
+      "a": "look for it in another place",
+      "no": {
+       "nothing, a sharp photo cannot be false": "goes-by-looks",
+       "count how many people like it": "goes-by-numbers"
+      }
+     },
+     {
+      "id": "million",
+      "show": "A post says: eating chalk makes you clever. Two million people like it.",
+      "a": "that the button was pressed often",
+      "no": {
+       "that it must be true, more or less": "goes-by-numbers",
+       "that somebody has tested it with great care": "goes-by-numbers"
+      }
+     },
+     {
+      "id": "friend",
+      "show": "You took a funny photo of your friend asleep. You want to share it with the class.",
+      "a": "ask your friend",
+      "no": {
+       "share it now, erase it later if needed": "thinks-it-can-be-undone",
+       "add a joke and some hearts": "leaves-it-to-the-app"
+      }
+     },
+     {
+      "id": "torch",
+      "show": "A flashlight program wants to see your contacts and your location.",
+      "a": "why does it need that?",
+      "no": {
+       "which button is the quickest one to press?": "leaves-it-to-the-app",
+       "is the light of this one really bright?": "another-guess"
+      }
+     },
+     {
+      "id": "old",
+      "show": "You look for the opening hours of a pool. The page looks fine. At the bottom it says: 2016.",
+      "a": "it may be out of date",
+      "no": {
+       "nothing, it looks tidy and official": "goes-by-looks",
+       "it is a trick": "another-guess"
+      }
+     },
+     {
+      "id": "feed",
+      "show": "You watch one video about trains. The next day most videos are about trains.",
+      "a": "the program chose them from what you watched",
+      "no": {
+       "trains are the most important news in the world now": "goes-by-numbers",
+       "it is only chance": "another-guess"
+      }
+     },
+     {
+      "id": "gone",
+      "show": "You sent a photo to a group. An hour later you erased it from the chat.",
+      "a": "no, somebody may have saved it",
+      "no": {
+       "yes, erased is erased, for everybody in the group": "thinks-it-can-be-undone",
+       "yes, an hour is short": "thinks-it-can-be-undone"
+      }
+     },
+     {
+      "id": "homework",
+      "show": "A chat program writes three lines on whales for you. It sounds very sure.",
+      "a": "to check the facts elsewhere",
+      "no": {
+       "nothing": "goes-by-looks",
+       "to make the letters bigger and add a photo": "goes-by-looks"
+      }
+     },
+     {
+      "id": "copy",
+      "show": "You put a drawing from a website into your report. It fits very well.",
+      "a": "who made it",
+      "no": {
+       "a frame around it": "another-guess",
+       "nothing, what is on the web belongs to everybody": "leaves-it-to-the-app"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-it-give-you-away",
+   "can": "tells",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "tells",
+    "groups": {
+     "yes": "yes, keep it private",
+     "no": "no, thousands could say it"
+    },
+    "items": [
+     {
+      "t": "My name is Kim Ash Example",
+      "g": "yes",
+      "e": {
+       "no": "says-more-than-it-seems"
+      }
+     },
+     {
+      "t": "The street and number of your home",
+      "g": "yes",
+      "e": {
+       "no": "says-more-than-it-seems"
+      }
+     },
+     {
+      "t": "A photo in your team shirt with its name",
+      "g": "yes",
+      "e": {
+       "no": "says-more-than-it-seems"
+      }
+     },
+     {
+      "t": "I go to Hill Street School",
+      "g": "yes",
+      "e": {
+       "no": "says-more-than-it-seems"
+      }
+     },
+     {
+      "t": "A photo of your front door",
+      "g": "yes",
+      "e": {
+       "no": "says-more-than-it-seems"
+      }
+     },
+     {
+      "t": "You can call me at 555-0142",
+      "g": "yes",
+      "e": {
+       "no": "says-more-than-it-seems"
+      }
+     },
+     {
+      "t": "I was born on May 3, 2017",
+      "g": "yes",
+      "e": {
+       "no": "says-more-than-it-seems"
+      }
+     },
+     {
+      "t": "A password",
+      "g": "yes",
+      "e": {
+       "no": "says-more-than-it-seems"
+      },
+      "w": "way"
+     },
+     {
+      "t": "I am at the pool on Elm Street now",
+      "g": "yes",
+      "e": {
+       "no": "says-more-than-it-seems"
+      }
+     },
+     {
+      "t": "We are away for two weeks, from today",
+      "g": "yes",
+      "e": {
+       "no": "says-more-than-it-seems"
+      },
+      "w": "empty"
+     },
+     {
+      "t": "I like dogs",
+      "g": "no",
+      "e": {
+       "yes": "hides-a-harmless-thing"
+      }
+     },
+     {
+      "t": "Your favorite color",
+      "g": "no",
+      "e": {
+       "yes": "hides-a-harmless-thing"
+      }
+     },
+     {
+      "t": "I think math is fun",
+      "g": "no",
+      "e": {
+       "yes": "hides-a-harmless-thing"
+      }
+     },
+     {
+      "t": "What you had for lunch",
+      "g": "no",
+      "e": {
+       "yes": "hides-a-harmless-thing"
+      }
+     },
+     {
+      "t": "I can whistle",
+      "g": "no",
+      "e": {
+       "yes": "hides-a-harmless-thing"
+      }
+     },
+     {
+      "t": "A drawing of a whale",
+      "g": "no",
+      "e": {
+       "yes": "hides-a-harmless-thing"
+      }
+     },
+     {
+      "t": "The title of a book you like",
+      "g": "no",
+      "e": {
+       "yes": "hides-a-harmless-thing"
+      }
+     },
+     {
+      "t": "I would rather draw than sing",
+      "g": "no",
+      "e": {
+       "yes": "hides-a-harmless-thing"
+      }
+     },
+     {
+      "t": "I do not like onions",
+      "g": "no",
+      "e": {
+       "yes": "hides-a-harmless-thing"
+      }
+     },
+     {
+      "t": "A joke about a frog",
+      "g": "no",
+      "e": {
+       "yes": "hides-a-harmless-thing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-made-this-and-why",
+   "can": "screen",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a video that you both liked"
+     },
+     {
+      "thing": "a page that explains an animal"
+     },
+     {
+      "thing": "a page that sells something"
+     },
+     {
+      "thing": "a free game"
+     },
+     {
+      "thing": "the weather page"
+     }
+    ]
+   },
+   "materials": "a screen that you look at together | paper for four short answers",
+   "setup": "choose: {thing} | look at it for one minute without talking",
+   "ask": "four questions, one line each: who made it? how do you know? what do they want you to do or to believe? what is left out? | ask: where on the screen did you find the answer? | if it cannot be found, write: not to be found",
+   "watch": [
+    {
+     "see": "finds the name of the maker at the very bottom or under About",
+     "means": "may know where to look",
+     "next": "ask: and who pays for it?"
+    },
+    {
+     "see": "says: the internet made it",
+     "means": "many people think of it as one voice",
+     "next": "ask: who typed it?"
+    },
+    {
+     "see": "says: they are all lying",
+     "means": "doubt is good, all doubt is no help",
+     "next": "ask: which part could you check in two minutes?"
+    },
+    {
+     "see": "says: it is free, so nobody wants anything",
+     "means": "free things are often paid by advertisements",
+     "next": "count the advertisements together"
+    },
+    {
+     "see": "cannot find a maker",
+     "means": "a true finding, not a miss",
+     "next": "ask: does that change how far you trust it?"
+    }
+   ],
+   "safety": "a child uses only a machine and an account that a grown-up has allowed; a grown-up decides about settings | a child looks beside a grown-up, with no sign-up and no comments"
+  },
+  {
+   "id": "two-screens-two-lists",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "search for the word football on both"
+     },
+     {
+      "what": "search for a word with two meanings, such as bat or crane, on both"
+     },
+     {
+      "what": "open the same video site or news site on both and look only at the front page"
+     },
+     {
+      "what": "search for: places to eat near me, on both"
+     }
+    ]
+   },
+   "materials": "two devices that belong to two people, both of them present",
+   "setup": "{what} | lay the screens side by side; do not open anything",
+   "ask": "ask first: will the lists be the same? | compare the first three things on each | ask: why could they differ? who decided what stands on top? | possible reasons: the place, earlier searches, settings, advertisements, the time | ask: what might you never get to see?",
+   "watch": [
+    {
+     "see": "says that a program chose the order",
+     "means": "may see behind the screen",
+     "next": "ask: what does the program want you to do?"
+    },
+    {
+     "see": "the lists are the same",
+     "means": "it happens; nothing went wrong",
+     "next": "say: then ask what would have to be different; try another word"
+    },
+    {
+     "see": "says: the first is the best",
+     "means": "a common habit",
+     "next": "look: does it say Sponsored?"
+    },
+    {
+     "see": "thinks that a person sits there and chooses",
+     "means": "people wrote the rules, the program sorts",
+     "next": "ask: could a person do that for millions in one second?"
+    }
+   ],
+   "safety": "a child uses only a machine and an account that a grown-up has allowed; a grown-up decides about settings | a child does this beside a grown-up; front pages can show things that are not for children: stop and close it"
+  },
+  {
+   "id": "before-it-is-sent",
+   "can": "share",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "a photo of the whole team, taken at the game; two of them make faces",
+      "view": "ask the two, or choose another photo; look at names on shirts too"
+     },
+     {
+      "case": "a message: share this with ten people or you will have bad luck",
+      "view": "do not send it on; it only wants to spread"
+     },
+     {
+      "case": "a warning about a dangerous animal in town, sent by a friend of a friend",
+      "view": "look first for the news on the page of the town or the police; if it is not there, do not pass it on"
+     },
+     {
+      "case": "a joke about somebody in class, only for a small group",
+      "view": "do not send it; groups are not closed boxes, and the person may read it"
+     },
+     {
+      "case": "a drawing of your own, for a family member",
+      "view": "fine; it is yours; leave out your full name and school"
+     },
+     {
+      "case": "a picture that was sent to you; it shows somebody from school in the changing room",
+      "view": "do not send it on, do not copy it; tell a grown-up you trust right away; if the first one does not help, tell another; whoever tells is not in trouble, and the person in the picture needs help, not laughter"
+     }
+    ]
+   },
+   "materials": "paper slips instead of a phone",
+   "setup": "read the case aloud: {case} | nothing is really sent",
+   "ask": "learner says: send it, change it, ask somebody, or leave it? | ask: who is in it? is it true? would I be glad if everybody saw it? could I take it back? | one view: {view}",
+   "watch": [
+    {
+     "see": "thinks of the person in the picture",
+     "means": "may see sharing from the other side",
+     "next": "ask: how would you ask that person?"
+    },
+    {
+     "see": "says: only my friends will see it",
+     "means": "each friend has friends",
+     "next": "draw it: you, three friends, and three friends of each"
+    },
+    {
+     "see": "would send it and erase it later",
+     "means": "erasing does not reach copies",
+     "next": "ask: who might have saved it by then?"
+    },
+    {
+     "see": "has another answer with a good reason",
+     "means": "there is more than one good way",
+     "next": "ask: what would make you change your mind?"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "made-up examples only: no real names, addresses, passwords or accounts | if a real message worries the learner: do not answer it and do not erase it; show it to a grown-up or somebody trusted | do not ask for real stories of being laughed at; if one comes, listen and get help from somebody trusted"
+  },
+  {
+   "id": "teach-one-habit",
+   "can": "teach",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "habit": "look for the small word Sponsored or Ad before you tap"
+     },
+     {
+      "habit": "look for the day a page was written"
+     },
+     {
+      "habit": "look for the same news in a second place"
+     },
+     {
+      "habit": "ask why a program wants your location"
+     }
+    ]
+   },
+   "materials": "a person who will be the pupil, or a toy | a screen, or a drawing of one",
+   "setup": "learner has two minutes to get ready | the habit: {habit}",
+   "ask": "learner teaches: what to do, where to look, why it matters | pupil acts like a beginner and asks: why? | then the pupil does it alone while learner keeps hands off",
+   "watch": [
+    {
+     "see": "shows it, says why, and lets the pupil do it",
+     "means": "may own the habit",
+     "next": "ask: when would it fail?"
+    },
+    {
+     "see": "says only: because it is dangerous",
+     "means": "knows the rule, not yet the reason",
+     "next": "ask: what could happen, step by step?"
+    },
+    {
+     "see": "does it for the pupil",
+     "means": "quick helpers often do",
+     "next": "say: hands behind your back"
+    },
+    {
+     "see": "the pupil finds a case where the habit does not help",
+     "means": "a good moment",
+     "next": "ask: which other habit would help there?"
+    }
+   ],
+   "safety": "a child uses only a machine and an account that a grown-up has allowed; a grown-up decides about settings"
+  }
+ ],
+ "left_out": {
+  "judging a source step by step": "evaluating-online-information",
+  "tricks and scams": "internet-safety-basics and phishing-and-scams",
+  "settings for privacy": "digital-privacy-fundamentals"
+ },
+ "sources": [
+  "https://www.google.com/intl/en_us/search/howsearchworks/how-search-works/ranking-results/",
+  "https://support.google.com/websearch/answer/134479",
+  "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams",
+  "https://www.ncsc.gov.uk/collection/phishing-scams/spot-scams",
+  "https://blog.google/products/search/ai-overViews-update-may-2024 (summary only)",
+  "https://takeitdown.ncmec.org/"
+ ]
+}

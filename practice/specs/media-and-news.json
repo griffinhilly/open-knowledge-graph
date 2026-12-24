@@ -1,0 +1,591 @@
+{
+ "topic": "media-and-news",
+ "understand": {
+  "check": "some sentences can be checked, whether they turn out true or not; others say what somebody thinks or likes",
+  "who": "ask who says it, how they know, and what they want: to tell, to sell or to win you over",
+  "copies": "ten copies of one story are one story; look for a second one who saw it or looked into it",
+  "loud": "exciting, funny and frightening things get passed on; many shares do not make it true",
+  "mistakes": "good reporters make mistakes too and correct them; trusting nothing is no better than trusting everything",
+  "fear": "news mostly shows what is unusual and sudden, though some of it tells of harm that happens often, so that people change it; much bad news in one evening does not mean that it is near; one may switch it off, and talk to a grown-up"
+ },
+ "can": {
+  "check": {
+   "claim": "recognize",
+   "does": "tells what can be checked from what somebody thinks"
+  },
+  "think": {
+   "claim": "recognize",
+   "does": "judges a report by who says it, how they know and when"
+  },
+  "two": {
+   "claim": "explain",
+   "does": "sees how two true reports can differ"
+  },
+  "trace": {
+   "claim": "transfer",
+   "does": "checks a well-known claim in two places"
+  },
+  "calm": {
+   "claim": "transfer",
+   "does": "knows what to do when news frightens"
+  }
+ },
+ "errors": {
+  "sounds-sure-so-fact": {
+   "looks": "takes a strong opinion for something one can check",
+   "suggests": "it is said without I think",
+   "next": "ask: how would you measure it?"
+  },
+  "not-true-so-opinion": {
+   "looks": "takes a sentence that may be wrong for an opinion",
+   "suggests": "thinks checkable means true",
+   "next": "ask: could somebody go and look?"
+  },
+  "many-say-so": {
+   "looks": "goes by how many share it",
+   "suggests": "it sounds like many witnesses",
+   "next": "ask: where did they get it from?"
+  },
+  "looks-real": {
+   "looks": "goes by the look: photo, logo, grown-up voice",
+   "suggests": "looks used to be a good sign",
+   "next": "ask: who made this, and when?"
+  },
+  "trusts-nothing": {
+   "looks": "thinks that all news is false",
+   "suggests": "has heard of false news",
+   "next": "ask: how did this reporter find out?"
+  },
+  "rare-means-near": {
+   "looks": "thinks that what is in the news happens often and near",
+   "suggests": "one sees it again and again",
+   "next": "ask: how far is it? how many days without it?"
+  },
+  "ad-is-news": {
+   "looks": "takes an ad for a report",
+   "suggests": "ads can look like news",
+   "next": "look for the words ad, sponsored, buy"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the little story does not say",
+   "suggests": "may have read fast, or may be guessing",
+   "next": "read the story again together and put a finger on the words that show it"
+  },
+  "was-not-there": {
+   "looks": "picks somebody who did not see it",
+   "suggests": "each of the three has something to tell",
+   "next": "ask: who stood there and saw it? who only heard or smelled something?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "can-one-check-it",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "chk",
+    "groups": {
+     "c": "can be checked",
+     "t": "what somebody thinks"
+    },
+    "items": [
+     {
+      "t": "The library has 40,000 books.",
+      "g": "c",
+      "w": "r1"
+     },
+     {
+      "t": "The new pool is 25 meters long.",
+      "g": "c",
+      "w": "r2"
+     },
+     {
+      "t": "It snowed on the first of May.",
+      "g": "c",
+      "e": {
+       "t": "not-true-so-opinion"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The mayor was born in Peru.",
+      "g": "c",
+      "e": {
+       "t": "not-true-so-opinion"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The bus was late on Monday.",
+      "g": "c",
+      "e": {
+       "t": "not-true-so-opinion"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Nobody came to the concert.",
+      "g": "c",
+      "e": {
+       "t": "not-true-so-opinion"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The shop on the corner closed in June.",
+      "g": "c",
+      "e": {
+       "t": "not-true-so-opinion"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Elephants are heavier than trucks.",
+      "g": "c",
+      "e": {
+       "t": "not-true-so-opinion"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The team lost by three goals.",
+      "g": "c",
+      "e": {
+       "t": "not-true-so-opinion"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "There are whales in the harbor.",
+      "g": "c",
+      "e": {
+       "t": "not-true-so-opinion"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The moon is made of cheese.",
+      "g": "c",
+      "e": {
+       "t": "not-true-so-opinion"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Winter is the best time of the year.",
+      "g": "t",
+      "e": {
+       "c": "sounds-sure-so-fact"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The new pool is much too small.",
+      "g": "t",
+      "e": {
+       "c": "sounds-sure-so-fact"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Everybody should learn to swim.",
+      "g": "t",
+      "e": {
+       "c": "sounds-sure-so-fact"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The concert was boring.",
+      "g": "t",
+      "e": {
+       "c": "sounds-sure-so-fact"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Cats make better pets than dogs.",
+      "g": "t",
+      "e": {
+       "c": "sounds-sure-so-fact"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "That was the ugliest hat in town.",
+      "g": "t",
+      "e": {
+       "c": "sounds-sure-so-fact"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The mayor smiles too much.",
+      "g": "t",
+      "e": {
+       "c": "sounds-sure-so-fact"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Soccer is more fun than chess.",
+      "g": "t",
+      "e": {
+       "c": "sounds-sure-so-fact"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The old bridge looks sad.",
+      "g": "t",
+      "e": {
+       "c": "sounds-sure-so-fact"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "It is a pity that the shop closed.",
+      "g": "t",
+      "e": {
+       "c": "sounds-sure-so-fact"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Elephants are the finest animals on earth.",
+      "g": "t",
+      "e": {
+       "c": "sounds-sure-so-fact"
+      },
+      "w": "r22"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-do-they-know",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "news",
+    "items": [
+     {
+      "id": "ten",
+      "show": "Ten web pages say that a bear was seen in the park. All ten copied it from one post. The post was a joke.",
+      "a": "one",
+      "no": {
+       "ten": "many-say-so",
+       "eleven": "many-say-so"
+      }
+     },
+     {
+      "id": "photo",
+      "show": "A post shows a flooded street and says: “Our town this morning!” The same photo was in a newspaper in 2009.",
+      "a": "It shows something from years ago.",
+      "no": {
+       "Nothing, for one can see the water.": "looks-real",
+       "Newspapers print false pictures.": "trusts-nothing"
+      }
+     },
+     {
+      "id": "ad",
+      "show": "“Doctors are amazed! This juice makes you smart. Buy three, pay for two.”",
+      "a": "an ad that sounds like news",
+      "no": {
+       "a report about a discovery": "ad-is-news",
+       "a letter from a doctor": "looks-real"
+      }
+     },
+     {
+      "id": "fix",
+      "show": "A newspaper writes: “Yesterday we said that 50 people came. It was 500. We are sorry.”",
+      "a": "They check and correct their mistakes.",
+      "no": {
+       "One cannot believe a word they print.": "trusts-nothing",
+       "500 people must have complained about it.": "not-in-the-story"
+      }
+     },
+     {
+      "id": "who",
+      "show": "Three people tell about a fire. Ann heard of it on the bus. Bo smelled smoke in the next town. Cy stood across the street and saw it.",
+      "a": "Cy",
+      "no": {
+       "Ann": "was-not-there",
+       "Bo": "was-not-there"
+      }
+     },
+     {
+      "id": "storm",
+      "show": "A headline: “Monster storm eats coast!” The text: two trees fell, and nobody was hurt.",
+      "a": "Read on to see what really happened.",
+      "no": {
+       "Tell everybody that the coast is gone.": "not-in-the-story",
+       "Stop reading news for ever.": "trusts-nothing"
+      }
+     },
+     {
+      "id": "share",
+      "show": "A video says that school is closed tomorrow. 5,000 people have shared it.",
+      "a": "Call the principal’s office.",
+      "no": {
+       "Count how many share it by tonight.": "many-say-so",
+       "Trust it, for the voice sounds serious.": "looks-real"
+      }
+     },
+     {
+      "id": "ai",
+      "show": "A picture shows a cat as big as a house. It looks quite real.",
+      "a": "A computer can make such a picture.",
+      "no": {
+       "It looks real, so it is real.": "looks-real",
+       "Pictures on a screen are lies.": "trusts-nothing"
+      }
+     },
+     {
+      "id": "far",
+      "show": "On TV Ida sees a plane crash three times in one evening. Now she thinks that planes crash all the time.",
+      "a": "It was the same accident each time.",
+      "no": {
+       "She is right, for she saw three.": "rare-means-near",
+       "The pictures were surely made up.": "trusts-nothing"
+      }
+     },
+     {
+      "id": "two",
+      "show": "The paper from Hill says: “Hill plays well!” The paper from Dale says: “Dale wins 2 to 1.” Both write about one game.",
+      "a": "Yes, each picked what it liked best.",
+      "no": {
+       "No, one of the two papers must be lying.": "trusts-nothing",
+       "Yes, but only if there were two games.": "not-in-the-story"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-reporters-one-event",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "somebody makes a sandwich and tells what they are doing",
+      "safe": "you use the knife; check for allergies"
+     },
+     {
+      "event": "you look out of the window together and watch the street",
+      "safe": "window closed or guarded; no climbing on the sill"
+     },
+     {
+      "event": "you build a tower of ten blocks or cans, until it falls",
+      "safe": "nothing heavy, nothing made of glass; toes out of the way"
+     }
+    ]
+   },
+   "materials": "paper and pencils for two",
+   "setup": "something small will happen, five minutes long: {event} | both of you watch it and do not talk",
+   "ask": "then each of you writes or tells a report of four sentences, without looking at the other’s | compare: what is in both? what is only in one? | mark each sentence: can be checked, or what I think | ask: did one of us tell a lie? why do they differ? | now write one report together: who, what, where, when; and a headline that is true | then write one that is true and unfair, and see how it feels",
+   "watch": [
+    {
+     "see": "finds that both are true and different",
+     "means": "has seen how news is made",
+     "next": "ask: who else could we have asked?"
+    },
+    {
+     "see": "says yours is wrong",
+     "means": "feels like a contest",
+     "next": "ask: which sentence? how could we check it?"
+    },
+    {
+     "see": "mixes thinking and seeing",
+     "means": "everybody does",
+     "next": "underline words like silly, great, too"
+    },
+    {
+     "see": "makes something up for fun",
+     "means": "stories are fun",
+     "next": "say: good story, and for a report we take it out"
+    }
+   ],
+   "safety": "{safe}"
+  },
+  {
+   "id": "is-that-really-so",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "one can see the Great Wall of China from the Moon",
+      "answer": "false; the space agency NASA says that it cannot be seen from the Moon, and even from much nearer it is hardly ever seen without a strong lens"
+     },
+     {
+      "claim": "lightning never strikes the same place twice",
+      "answer": "false; the weather service of the United States says that it often does; the Empire State Building is hit about 23 times a year"
+     },
+     {
+      "claim": "a goldfish forgets everything after three seconds",
+      "answer": "false; tests show that goldfish remember things for months"
+     }
+    ]
+   },
+   "materials": "a library book or a computer that you use together | paper and pencil",
+   "setup": "many people say: {claim}",
+   "ask": "child bets: true, partly true or false? writes it down | who says so, and how could they know? | look together in two places that know about it: a museum, a university, a space or weather office, a book by people who study it | write: what do they say? do they agree? did one copy from the other? | the answer for you: {answer} | ask: why do so many people believe it? what would you tell a friend, and how, without making them feel silly?",
+   "watch": [
+    {
+     "see": "looks who wrote the page",
+     "means": "a very good habit",
+     "next": "ask: what else have they written?"
+    },
+    {
+     "see": "takes the first line on the screen",
+     "means": "the usual way",
+     "next": "say: that is one place; who made it? find a second"
+    },
+    {
+     "see": "says so all of it is a lie",
+     "means": "swings to the other side",
+     "next": "say: this one is wrong; the next may be right; we check"
+    },
+    {
+     "see": "is sorry that it is not true",
+     "means": "a nice story is gone",
+     "next": "ask: is the true one good, too?"
+    }
+   ],
+   "safety": "you sit beside child; no names, no accounts, no comments; close what frightens"
+  },
+  {
+   "id": "when-news-is-frightening",
+   "can": "calm",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "start": [
+      "sometimes there is something on the news that scares me, too; what do you do then?",
+      "what do others at school say is going on in the world?",
+      "what would you like to be told, and what not?"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "not right after a frightening report, but on a calm day | begin like this: {start}",
+   "ask": "let child talk first: what have you heard? what do you think about it? | put right what is wrong, in one or two plain sentences, without pictures | say: many people are working on it; tell one thing that keeps us safe here; promise only what you know | then make a plan together: 1 switch it off or go out of the room | 2 tell a grown-up, day or night | 3 do something with your hands or your body | child draws the three steps and hangs them up",
+   "watch": [
+    {
+     "see": "asks the same thing again and again",
+     "means": "is still looking for safety",
+     "next": "answer calmly in the same words"
+    },
+    {
+     "see": "says: I do not care",
+     "means": "can mean anything",
+     "next": "leave it; say: you can always come to me"
+    },
+    {
+     "see": "sleeps badly, has stomachaches or clings for more than a few days",
+     "means": "it may be too much for child",
+     "next": "talk to the child’s doctor or somebody at school"
+    },
+    {
+     "see": "it has happened to your family or people you love",
+     "means": "then it is not far away",
+     "next": "do not say it is far; say what you do to keep child safe, and get help for both of you"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no pictures or videos of it | news off when small children are in the room"
+  }
+ ],
+ "left_out": {
+  "which news your family trusts, and politics": "private; people differ",
+  "real frightening events": "no examples from the news of the day",
+  "making posts online": "no accounts"
+ },
+ "sources": [
+  "https://www.healthychildren.org/English/family-life/Media/Pages/Talking-To-Children-About-Tragedies-and-Other-News-Events.aspx",
+  "https://www.nasa.gov/image-article/great-wall/",
+  "https://www.weather.gov/safety/lightning-myths",
+  "https://en.wikipedia.org/wiki/Goldfish",
+  "https://aerocorner.com/blog/how-many-flights-a-day-in-the-world/ (figures of OAG and ICAO)"
+ ],
+ "lines": {
+  "chk": "can somebody check this, or is it what somebody thinks?",
+  "chk.r1": "one can count them or look at the list",
+  "chk.r2": "one can measure it",
+  "chk.r3": "weather records show it",
+  "chk.r4": "a paper shows it, whether yes or no",
+  "chk.r5": "somebody can look up the times",
+  "chk.r6": "one can ask the people who sold tickets",
+  "chk.r7": "one can look or ask",
+  "chk.r8": "one can weigh both; it is not true of most trucks, and still it can be checked",
+  "chk.r9": "the result is written down",
+  "chk.r10": "somebody can go and look; it may be wrong",
+  "chk.r11": "it is false, and that has been checked: people brought back moon rock",
+  "chk.r12": "others like summer best; no tool can measure it",
+  "chk.r13": "too small for whom? the length can be measured, too small cannot",
+  "chk.r14": "should says what somebody wants",
+  "chk.r15": "others may have loved it",
+  "chk.r16": "it depends on what one likes",
+  "chk.r17": "ugly is a matter of taste",
+  "chk.r18": "too much is a judgment",
+  "chk.r19": "fun differs from person to person",
+  "chk.r20": "a bridge has no feelings; the writer says how it seems",
+  "chk.r21": "that it closed can be checked; that it is a pity is a feeling",
+  "chk.r22": "finest is what somebody thinks",
+  "news.ten": "how many sources are there?",
+  "news.ten.why": "copies do not know more than the first one",
+  "news.photo": "what is wrong?",
+  "news.photo.why": "a real photo can come with a false story; ask when and where it was taken",
+  "news.ad": "what is it?",
+  "news.ad.why": "it wants to sell; no names, no proof, a price",
+  "news.fix": "what does this show?",
+  "news.fix.why": "mistakes happen; it is a good sign when they are put right in the open",
+  "news.who": "who can say best how it began?",
+  "news.who.why": "Cy was there; one would still ask the firefighters",
+  "news.storm": "what should one do?",
+  "news.storm.why": "headlines want to catch the eye",
+  "news.share": "what is the best check?",
+  "news.share.why": "the school knows; sharers only pass it on",
+  "news.ai": "what is a good thought?",
+  "news.ai.why": "looks are no proof any more; ask who made it and who else saw the cat",
+  "news.far": "what helps her?",
+  "news.far.why": "news mostly shows what is unusual; about 100,000 airline flights take off every day, nearly all land safely, and nobody reports it",
+  "news.two": "can both be true?",
+  "news.two.why": "the result can be checked: 2 to 1; “plays well” is what somebody thinks"
+ }
+}

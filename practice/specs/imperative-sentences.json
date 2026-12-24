@@ -1,0 +1,577 @@
+{
+ "topic": "imperative-sentences",
+ "understand": {
+  "what": "an imperative tells the listener to do something, or not to: a request, an order, advice, an instruction, a wish",
+  "verb": "it uses the plain form of the verb: be, have, go; not am, has, went",
+  "you": "the one who should do it is mostly not named, since it is the listener; at times it is: somebody open the door, you sit here",
+  "first": "the verb need not come first: please sit; after lunch, feed the goats; never touch it",
+  "other": "the same wish can be a question or a statement: could you shut it? you must shut it",
+  "polite": "an imperative is not rude in itself: have some tea; it depends on the place, the voice and the people"
+ },
+ "can": {
+  "spot": {
+   "claim": "recognize",
+   "does": "tells an imperative from other sentences that want something"
+  },
+  "verb": {
+   "claim": "recognize",
+   "does": "finds the verb the listener should carry out"
+  },
+  "exact": {
+   "claim": "produce",
+   "does": "gives instructions that work"
+  },
+  "fit": {
+   "claim": "transfer",
+   "does": "chooses a form that fits the moment"
+  },
+  "whole": {
+   "claim": "explain",
+   "does": "shows why sit down is a whole sentence"
+  }
+ },
+ "errors": {
+  "takes-the-wish-for-the-form": {
+   "looks": "calls could you shut it an imperative",
+   "suggests": "sees what the speaker wants; the form is a question",
+   "next": "ask: what shape does the sentence have?"
+  },
+  "first-word-only": {
+   "looks": "passes over a sentence that begins with please, never or somebody",
+   "suggests": "may look for a verb in the first place",
+   "next": "take the first word away and read it again"
+  },
+  "ing-word-as-order": {
+   "looks": "calls stirring rice is easy an imperative",
+   "suggests": "may see a verb with -ing in front",
+   "next": "ask: does it tell somebody to do it?"
+  },
+  "needs-a-you": {
+   "looks": "says that sit down has nobody in it",
+   "suggests": "may look for a name or a pronoun",
+   "next": "ask: who should do it?"
+  },
+  "takes-the-first-word": {
+   "looks": "taps the first word of the sentence",
+   "suggests": "works often, not here",
+   "next": "ask: what should the listener do?"
+  },
+  "takes-the-other-verb": {
+   "looks": "taps the verb of when it rings or if you are cold",
+   "suggests": "has found a verb, but not the one the listener should carry out",
+   "next": "ask: what should the listener do?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be guessing, or may go by the word alone",
+   "next": "read the whole sentence aloud and ask what the word does there"
+  },
+  "taps-another-word": {
+   "looks": "taps some other word",
+   "suggests": "may be guessing, or may not know the test yet",
+   "next": "say the test for each word in turn"
+  }
+ },
+ "tasks": [
+  {
+   "id": "imperative-or-not",
+   "can": "spot",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "imp",
+    "groups": {
+     "i": "yes, an imperative",
+     "n": "no, another kind of sentence"
+    },
+    "items": [
+     {
+      "t": "Close the window, please.",
+      "g": "i",
+      "e": {
+       "n": "needs-a-you"
+      }
+     },
+     {
+      "t": "Don't be late.",
+      "g": "i",
+      "e": {
+       "n": "needs-a-you"
+      }
+     },
+     {
+      "t": "Be careful with that jar.",
+      "g": "i",
+      "e": {
+       "n": "needs-a-you"
+      }
+     },
+     {
+      "t": "Have another pancake.",
+      "g": "i",
+      "e": {
+       "n": "needs-a-you"
+      }
+     },
+     {
+      "t": "Turn left at the bank.",
+      "g": "i",
+      "e": {
+       "n": "needs-a-you"
+      }
+     },
+     {
+      "t": "Somebody open the door!",
+      "g": "i",
+      "e": {
+       "n": "first-word-only"
+      },
+      "w": "some"
+     },
+     {
+      "t": "Please come in and sit down.",
+      "g": "i",
+      "e": {
+       "n": "first-word-only"
+      }
+     },
+     {
+      "t": "Enjoy your trip!",
+      "g": "i",
+      "e": {
+       "n": "needs-a-you"
+      }
+     },
+     {
+      "t": "Never swim alone.",
+      "g": "i",
+      "e": {
+       "n": "first-word-only"
+      }
+     },
+     {
+      "t": "After lunch, feed the goats.",
+      "g": "i",
+      "e": {
+       "n": "first-word-only"
+      }
+     },
+     {
+      "t": "Help yourself to some tea.",
+      "g": "i",
+      "e": {
+       "n": "needs-a-you"
+      }
+     },
+     {
+      "t": "Stir the rice for two minutes.",
+      "g": "i",
+      "e": {
+       "n": "needs-a-you"
+      }
+     },
+     {
+      "t": "You closed the window.",
+      "g": "n",
+      "w": "say"
+     },
+     {
+      "t": "Could you close the window, please?",
+      "g": "n",
+      "e": {
+       "i": "takes-the-wish-for-the-form"
+      },
+      "w": "ask"
+     },
+     {
+      "t": "I want you to come here.",
+      "g": "n",
+      "e": {
+       "i": "takes-the-wish-for-the-form"
+      },
+      "w": "want"
+     },
+     {
+      "t": "You must wash your hands.",
+      "g": "n",
+      "e": {
+       "i": "takes-the-wish-for-the-form"
+      },
+      "w": "want"
+     },
+     {
+      "t": "Stirring the rice is easy.",
+      "g": "n",
+      "e": {
+       "i": "ing-word-as-order"
+      },
+      "w": "ing"
+     },
+     {
+      "t": "We went left at the bank.",
+      "g": "n",
+      "w": "say"
+     },
+     {
+      "t": "What a strange hat!",
+      "g": "n",
+      "w": "cry"
+     },
+     {
+      "t": "Helping your friend is kind.",
+      "g": "n",
+      "e": {
+       "i": "ing-word-as-order"
+      },
+      "w": "ing"
+     },
+     {
+      "t": "Will you sit down, please?",
+      "g": "n",
+      "e": {
+       "i": "takes-the-wish-for-the-form"
+      },
+      "w": "ask"
+     },
+     {
+      "t": "Opening that jar took an hour.",
+      "g": "n",
+      "e": {
+       "i": "ing-word-as-order"
+      },
+      "w": "ing"
+     },
+     {
+      "t": "It would be nice to have some tea.",
+      "g": "n",
+      "e": {
+       "i": "takes-the-wish-for-the-form"
+      },
+      "w": "want"
+     },
+     {
+      "t": "The door is open!",
+      "g": "n",
+      "e": {
+       "i": "takes-the-wish-for-the-form"
+      },
+      "w": "say"
+     },
+     {
+      "t": "My cousins stir the rice.",
+      "g": "n",
+      "w": "say"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-should-you-do",
+   "can": "verb",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "tapWord",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "do",
+    "items": [
+     {
+      "s": "Please wash the cups.",
+      "a": "wash",
+      "no": {
+       "Please": "takes-the-first-word"
+      }
+     },
+     {
+      "s": "After lunch, feed the goats.",
+      "a": "feed",
+      "no": {
+       "After": "takes-the-first-word"
+      }
+     },
+     {
+      "s": "When it rings, open the door.",
+      "a": "open",
+      "no": {
+       "When": "takes-the-first-word",
+       "rings": "takes-the-other-verb"
+      }
+     },
+     {
+      "s": "Quietly close that gate.",
+      "a": "close",
+      "no": {
+       "Quietly": "takes-the-first-word"
+      }
+     },
+     {
+      "s": "Never touch a hot pan.",
+      "a": "touch",
+      "no": {
+       "Never": "takes-the-first-word"
+      }
+     },
+     {
+      "s": "First peel two carrots.",
+      "a": "peel",
+      "no": {
+       "First": "takes-the-first-word"
+      }
+     },
+     {
+      "s": "If you are cold, wear my coat.",
+      "a": "wear",
+      "no": {
+       "If": "takes-the-first-word",
+       "are": "takes-the-other-verb"
+      }
+     },
+     {
+      "s": "Water the beans at noon.",
+      "a": "Water",
+      "no": {}
+     },
+     {
+      "s": "Always look both ways.",
+      "a": "look",
+      "no": {
+       "Always": "takes-the-first-word"
+      }
+     },
+     {
+      "s": "Next, mix in some salt.",
+      "a": "mix",
+      "no": {
+       "Next": "takes-the-first-word"
+      }
+     },
+     {
+      "s": "Before bed, brush your teeth.",
+      "a": "brush",
+      "no": {
+       "Before": "takes-the-first-word"
+      }
+     },
+     {
+      "s": "Be kind to her.",
+      "a": "Be",
+      "no": {
+       "kind": "taps-another-word"
+      }
+     },
+     {
+      "s": "If Omar calls, tell me.",
+      "a": "tell",
+      "no": {
+       "If": "takes-the-first-word",
+       "calls": "takes-the-other-verb"
+      }
+     },
+     {
+      "s": "Have some more soup.",
+      "a": "Have",
+      "no": {}
+     }
+    ]
+   }
+  },
+  {
+   "id": "i-do-just-what-you-say",
+   "can": "exact",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "fold a sheet of paper in four",
+      "mat": "paper and pencil"
+     },
+     {
+      "job": "draw a house with two windows",
+      "mat": "paper and pencils"
+     },
+     {
+      "job": "put on a coat",
+      "mat": "a coat, paper, pencil"
+     },
+     {
+      "job": "lay a table for two",
+      "mat": "two plates that do not break, two spoons, two cups, paper, pencil"
+     }
+    ]
+   },
+   "materials": "{mat}",
+   "setup": "say: I am a robot. tell me how to {job}. I do exactly what you say, and no more",
+   "ask": "child gives one instruction at a time; you follow it word for word, also when it goes wrong | when it works, child writes the instructions as a list | last: a second person tries the list, and nobody helps",
+   "watch": [
+    {
+     "see": "mends an instruction when it fails",
+     "means": "may see what the listener needs to know",
+     "next": "ask: which instruction was the hardest to get right?"
+    },
+    {
+     "see": "shows with the hands",
+     "means": "hands help; the page has no hands",
+     "next": "close your eyes and ask for words"
+    },
+    {
+     "see": "says you must or can you",
+     "means": "they work as well and have another form",
+     "next": "ask: how would a recipe say it?"
+    },
+    {
+     "see": "gets cross with the robot",
+     "means": "a sign that much seemed clear without words",
+     "next": "trade places: child is the robot"
+    }
+   ],
+   "safety": "the robot stops at once if anybody could get hurt"
+  },
+  {
+   "id": "which-form-for-this-moment",
+   "can": "fit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "scene": "a small child runs toward a busy street",
+      "ex": "Stop! Can you stop? You should stop"
+     },
+     {
+      "scene": "you want the salt, and you are a guest",
+      "ex": "Pass me the salt, please. Could you pass me the salt? The salt is over there by you"
+     },
+     {
+      "scene": "a friend is cold, and you have a blanket",
+      "ex": "Take my blanket! Would you like my blanket? You can have my blanket"
+     },
+     {
+      "scene": "you write a recipe for soup",
+      "ex": "Cut the carrots. Could you cut the carrots? The carrots must be cut"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: {scene}",
+   "ask": "child says it as an imperative, then as a question, then as a statement | for example: {ex} | ask: which one fits this moment, and why? | say each in a kind voice and in a cross one: what changes?",
+   "watch": [
+    {
+     "see": "chooses by who, where and how fast it must go",
+     "means": "may see that form and moment belong together",
+     "next": "ask for a moment where the other form is better"
+    },
+    {
+     "see": "says an imperative is always rude",
+     "means": "may have been told so; think of have some cake",
+     "next": "ask: is get well soon rude?"
+    },
+    {
+     "see": "says please makes everything polite",
+     "means": "it helps; the voice can undo it",
+     "next": "say please very crossly and ask"
+    },
+    {
+     "see": "chooses another form than you would",
+     "means": "families and countries differ in this",
+     "next": "ask for the reason and take it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "is-anybody-missing",
+   "can": "whole",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "Sit down.",
+      "ans": "it is whole: the listener should do it, so everyone knows who"
+     },
+     {
+      "line": "Went to bed early.",
+      "ans": "right: went tells what somebody did, and we do not know who; school writing names the person"
+     },
+     {
+      "line": "Be quiet, please.",
+      "ans": "it is whole: the listener should do it; be is the plain form"
+     },
+     {
+      "line": "Is very hungry.",
+      "ans": "right: we do not know who is hungry; school writing names the person or the animal"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {line} | say: somebody told me: there is no subject here, so it is not a whole sentence",
+   "ask": "ask: are they right? | answer: {ans} | ask: how can you tell the two kinds apart?",
+   "watch": [
+    {
+     "see": "says who should do it, or that we cannot know",
+     "means": "may see that an imperative carries its subject inside",
+     "next": "child finds one of each on a box or in a book"
+    },
+    {
+     "see": "puts you in front of all of them",
+     "means": "you went to bed is English too; so that alone is no proof",
+     "next": "ask: does it tell the listener to do it? look at the form: go or went"
+    },
+    {
+     "see": "says it is fine in a story or a message",
+     "means": "true: writers and friends leave the subject out at times",
+     "next": "ask: what would school writing add?"
+    },
+    {
+     "see": "goes by the length",
+     "means": "a whole sentence can have one word: Stop!",
+     "next": "show it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "let's go": "speaker and listener do it together; books name it in different ways",
+  "no running": "a sign without a verb of its own kind; in no game",
+  "the exclamation mark": "exclamatory-sentences covers it"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Imperative_mood",
+  "https://en.wikipedia.org/wiki/Subject_(grammar)"
+ ],
+ "lines": {
+  "imp": "has this sentence the form of an imperative?",
+  "imp.i": "it uses the plain form of a verb and is said straight to the one who should do it, or not do it",
+  "imp.n": "it does not use the plain verb to tell the listener what to do",
+  "imp.some": "it uses the plain form open: the speaker says it straight to the people in the room; somebody opens the door, with -s, would tell what happens",
+  "imp.say": "it tells what is or was so; its verb has a subject in front of it",
+  "imp.ask": "it has the shape of a question; the wish behind it is the same as in an imperative",
+  "imp.want": "it tells somebody what the speaker wants or thinks is right; it has the shape of a statement",
+  "imp.ing": "the part with the -ing word is the subject, and the rest tells something about it",
+  "imp.cry": "it is a cry about a hat; it tells nobody to do a thing",
+  "do": "tap the verb that tells the listener what to do",
+  "do.why": "put you should before each verb; the one that still says what is wanted is the verb you look for; it has the plain form"
+ }
+}

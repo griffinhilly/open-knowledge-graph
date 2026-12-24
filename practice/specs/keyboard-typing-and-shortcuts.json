@@ -1,0 +1,378 @@
+{
+ "topic": "keyboard-typing-and-shortcuts",
+ "understand": {
+  "few": "six pairs carry most of the daily work: copy, cut, paste, undo, save, mark all",
+  "hold": "hold Ctrl (Command on a Mac), tap the letter, let go",
+  "marked": "mark first, then act; typing replaces what is marked",
+  "undo": "undo makes trying safe, and so does a practice file",
+  "save": "save keeps the page as it is now"
+ },
+ "can": {
+  "want": {
+   "claim": "recognize",
+   "does": "chooses the keys for a job"
+  },
+  "page": {
+   "claim": "transfer",
+   "does": "follows the steps in the head and says what is on the page"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "repairs a text with keys"
+  },
+  "rescue": {
+   "claim": "explain",
+   "does": "says how to get lost text back and why it works"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close in place or job",
+   "suggests": "may mix up two neighbors",
+   "next": "ask: which English word does the letter stand for?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this one yet",
+   "next": "open a menu: the keys are written beside many lines"
+  },
+  "copy-taken-for-cut": {
+   "looks": "mixes up copy and cut",
+   "suggests": "both go before paste",
+   "next": "ask: is the first one still there?"
+  },
+  "copy-shows-nothing-yet": {
+   "looks": "thinks copy itself changes the page, or forgets the paste",
+   "suggests": "copying gives no sign",
+   "next": "copy a word and wait: what do you see?"
+  },
+  "typing-over-is-new": {
+   "looks": "thinks the marked words stay",
+   "suggests": "may not know that typing replaces them",
+   "next": "try it with one marked word, then undo"
+  },
+  "undo-is-new": {
+   "looks": "does not count on undo",
+   "suggests": "may not trust it yet",
+   "next": "erase a word on purpose and bring it back"
+  },
+  "save-taken-for-ongoing": {
+   "looks": "thinks saving goes on by itself, or saves nothing",
+   "suggests": "some programs do save all the time",
+   "next": "look for the word Saved in the program"
+  },
+  "loses-track": {
+   "looks": "picks a page that no step leads to",
+   "suggests": "many steps to keep in mind",
+   "next": "play the steps with two paper slips"
+  }
+ },
+ "lines": {
+  "want": "which keys do this? on a Mac, read Command in place of Ctrl.",
+  "want.why": "C copy, S save, P print, F find, A all go with the word; X cuts, V pastes, Z undoes",
+  "page.copy": "what is on the page now?",
+  "page.copy.why": "copy leaves the word in its place, paste puts one more where you click",
+  "page.cut": "what is on the page now?",
+  "page.cut.why": "cut takes the word away, paste sets it down at the new place",
+  "page.nopaste": "what is on the page now?",
+  "page.nopaste.why": "copying shows nothing on the page; only pasting does",
+  "page.over": "what is on the page now?",
+  "page.over.why": "what is marked is replaced by what you type",
+  "page.all": "what is on the page now?",
+  "page.all.why": "Ctrl+A marks all of it, and typing replaces what is marked",
+  "page.undo": "what is on the page now?",
+  "page.undo.why": "Ctrl+Z takes the last step back, also when that step was a mistake",
+  "page.saved": "what is there when you open the file again?",
+  "page.saved.why": "saving keeps the page as it is at that moment; what comes later needs saving again",
+  "page.cutundo": "what is on the page now?",
+  "page.cutundo.why": "undo brings the cut word back to its place"
+ },
+ "tasks": [
+  {
+   "id": "which-keys",
+   "can": "want",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "matchUp",
+   "params": {
+    "ask": "want",
+    "pairs": [
+     {
+      "q": "Put a second one somewhere else: first step",
+      "a": "Ctrl+C",
+      "near": [
+       "Ctrl+X",
+       "Ctrl+V"
+      ]
+     },
+     {
+      "q": "Take marked words away and carry them along",
+      "a": "Ctrl+X",
+      "near": [
+       "Ctrl+C",
+       "Ctrl+Z"
+      ]
+     },
+     {
+      "q": "Set down what you carry",
+      "a": "Ctrl+V",
+      "near": [
+       "Ctrl+C",
+       "Ctrl+P"
+      ]
+     },
+     {
+      "q": "Take back the last step",
+      "a": "Ctrl+Z",
+      "near": [
+       "Ctrl+X",
+       "Ctrl+S"
+      ]
+     },
+     {
+      "q": "Mark everything on the page",
+      "a": "Ctrl+A",
+      "near": [
+       "Ctrl+S",
+       "Ctrl+F"
+      ]
+     },
+     {
+      "q": "Keep this letter for tomorrow",
+      "a": "Ctrl+S",
+      "near": [
+       "Ctrl+A",
+       "Ctrl+P"
+      ]
+     },
+     {
+      "q": "Look for one word in a long text",
+      "a": "Ctrl+F",
+      "near": [
+       "Ctrl+A",
+       "Ctrl+P"
+      ]
+     },
+     {
+      "q": "Get it on paper",
+      "a": "Ctrl+P",
+      "near": [
+       "Ctrl+S",
+       "Ctrl+V"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-on-the-page",
+   "can": "page",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "page",
+    "items": [
+     {
+      "id": "copy",
+      "show": "On the page: red blue. You mark red, press Ctrl+C, click at the end, type a space and press Ctrl+V.",
+      "a": "red blue red",
+      "no": {
+       "blue red red": "loses-track",
+       "red blue": "copy-shows-nothing-yet"
+      }
+     },
+     {
+      "id": "cut",
+      "show": "On the page: red blue. You mark red, press Ctrl+X, click at the end, type a space and press Ctrl+V.",
+      "a": "blue red",
+      "no": {
+       "red blue red": "copy-taken-for-cut",
+       "red blue": "loses-track"
+      }
+     },
+     {
+      "id": "nopaste",
+      "show": "On the page: red blue. You mark red and press Ctrl+C. You do nothing more.",
+      "a": "red blue",
+      "no": {
+       "red red blue": "copy-shows-nothing-yet",
+       "blue": "copy-taken-for-cut"
+      }
+     },
+     {
+      "id": "over",
+      "show": "On the page: red blue. You mark blue and type green.",
+      "a": "red green",
+      "no": {
+       "red blue green": "typing-over-is-new",
+       "red greenblue": "typing-over-is-new"
+      }
+     },
+     {
+      "id": "all",
+      "show": "On the page: red blue. You press Ctrl+A and then the letter x.",
+      "a": "x",
+      "no": {
+       "red blue x": "typing-over-is-new",
+       "x red blue": "typing-over-is-new"
+      }
+     },
+     {
+      "id": "undo",
+      "show": "On the page: red blue. You mark all, press Backspace, and then press Ctrl+Z.",
+      "a": "red blue",
+      "no": {
+       "nothing at all": "undo-is-new",
+       "only the word blue": "loses-track"
+      }
+     },
+     {
+      "id": "saved",
+      "show": "You write red and press Ctrl+S. You add blue. You close the file and choose not to save.",
+      "a": "red",
+      "no": {
+       "red blue": "save-taken-for-ongoing",
+       "nothing at all": "save-taken-for-ongoing"
+      }
+     },
+     {
+      "id": "cutundo",
+      "show": "On the page: red blue. You mark red, press Ctrl+X, and then press Ctrl+Z.",
+      "a": "red blue",
+      "no": {
+       "blue": "undo-is-new",
+       "blue red": "loses-track"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-the-list",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "bad": "eggs, milk, bread, bread, tea, milk",
+      "good": "eggs, milk, bread, tea, with the word TEST in front"
+     },
+     {
+      "bad": "Friday, Monday, Wednesday, Tuesday, Thursday",
+      "good": "Monday to Friday in order"
+     },
+     {
+      "bad": "one three two four six five",
+      "good": "one two three four five six"
+     }
+    ]
+   },
+   "materials": "a computer or a tablet with a keyboard | an empty practice page",
+   "setup": "type this line first: {bad} | on Windows and a Chromebook the key is Ctrl, on a Mac or an iPad with a keyboard it is Command",
+   "ask": "goal: {good} | learner may type only new words; the rest is moved with cut and paste, or taken out | before each step ask: what is marked? what will happen? | save it at the end and say where | ask: which pair of keys did you use most?",
+   "watch": [
+    {
+     "see": "marks, checks, then acts",
+     "means": "may see the three parts: mark, act, place",
+     "next": "mend a longer text"
+    },
+    {
+     "see": "types it all again",
+     "means": "quicker for a short line, true",
+     "next": "ask: and with a page of forty lines?"
+    },
+    {
+     "see": "a letter c or v appears",
+     "means": "Ctrl was let go too early",
+     "next": "hold Ctrl first, keep it down, tap the letter"
+    },
+    {
+     "see": "the text is suddenly gone",
+     "means": "it was marked and then typed over",
+     "next": "undo at once; this is the best moment to learn it"
+    },
+    {
+     "see": "spaces and commas are left over",
+     "means": "normal",
+     "next": "mend them at the end"
+    }
+   ],
+   "safety": "use a file made for practice, with made-up text: no real names, addresses or passwords | loose hand, straight wrist, elbow close to the body | stop and rest if a hand, wrist or arm hurts"
+  },
+  {
+   "id": "gone-and-back",
+   "can": "rescue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "do": "mark everything and press the letter k",
+      "back": "undo until the text is back; the k had replaced it"
+     },
+     {
+      "do": "cut the middle line, copy another word, then paste",
+      "back": "the pasted word is the second one; undo until the middle line is back"
+     },
+     {
+      "do": "take out the first line with Backspace, then type three new words",
+      "back": "undo takes back the words first, then the first line returns"
+     }
+    ]
+   },
+   "materials": "a computer | a practice page with three short lines",
+   "setup": "save the practice page | say: we lose it on purpose",
+   "ask": "learner does this: {do} | ask: what happened to the text, and why? | ask: how do we get it back? | answer: {back} | undo: Ctrl and Z, on a Mac Command and Z | ask: what if you had closed the program first?",
+   "watch": [
+    {
+     "see": "uses undo and says why the text went",
+     "means": "may stay calm when it happens for real",
+     "next": "ask learner to invent a loss for you to repair"
+    },
+    {
+     "see": "types it again",
+     "means": "a way too, if it is short",
+     "next": "say: there is a key that remembers it for you"
+    },
+    {
+     "see": "presses undo too often",
+     "means": "easy to do",
+     "next": "redo: Ctrl and Y on Windows, Shift, Command and Z on a Mac, Ctrl, Shift and Z on a Chromebook"
+    },
+    {
+     "see": "is frightened though it is practice",
+     "means": "it has happened before, perhaps",
+     "next": "say: this is why undo exists"
+    }
+   ],
+   "safety": "use a file made for practice, with made-up text: no real names, addresses or passwords"
+  }
+ ],
+ "left_out": {
+  "choosing which shortcuts to learn, other machines": "keyboard-shortcuts-and-productivity",
+  "what the clipboard holds, files": "copy-paste-and-drag-drop-operations",
+  "fingers": "touch-typing-fundamentals"
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+  "https://support.apple.com/en-us/102650",
+  "https://support.google.com/chromebook/answer/183101",
+  "https://support.microsoft.com/article/95ef89dd-7142-4b50-afb2-f762f663ceb2 (summary only)"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "being-kind-when-someone-is-upset",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Tell them to stop crying\", \"Ask 'Are you all right?' and wait for the answer\", \"Laugh at them\", \"Hug them tightly without asking\"]",
+   "new": "  options: [\"Tell them to stop crying\", \"Ask if they are all right, and wait\", \"Laugh at them\", \"Hug them tightly without asking\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "title": "Learning new words",
+ "intro": "Your child is learning that a word stands for a kind of thing, a doing or a way of being, and not only for the one you saw. A word grows when your child meets it in many places.",
+ "errors": {
+  "near-kind": {
+   "means": "Your child may have a wide idea of the group word. This is usual while a word is growing.",
+   "next": "Name three things that belong and one near one that does not, and say why."
+  },
+  "goes-with": {
+   "means": "Your child may be thinking of what belongs together in life more than what kind of thing it is.",
+   "next": "Sort real things into two heaps while you say the group word."
+  },
+  "unrelated": {
+   "means": "Your child may be guessing, or the word may be new, or your child may not know it in English.",
+   "next": "Use the group word at meals or when getting dressed, then play again another day."
+  }
+ },
+ "tasks": {
+  "which-one-can-you": {
+   "title": "Which one can you?",
+   "materials": "A cup, a big spoon, a dish towel and a plate, all empty and clean.",
+   "setup": "Name each one with your child, then put them in a loose heap, not a row. Do not say what they are for.",
+   "say": "Ask, \"Which one can you {word}?\" Keep your eyes on your child. The answer is {answer}. If your child picks another and can show how, that is right too. Then put the things away and ask, \"{other}\" Some examples are {more}.",
+   "watch": [
+    {
+     "see": "Picks one that works and gives another example.",
+     "means": "Your child may know the word beyond this one thing.",
+     "next": "Use the word yourself two more times today."
+    },
+    {
+     "see": "Picks one that works but gives no other example.",
+     "means": "Your child knows it here. The wider meaning may come.",
+     "next": "Give one example yourself, then let your child give one."
+    },
+    {
+     "see": "Picks something else and shows a way it could work.",
+     "means": "Your child is using the word, and that counts.",
+     "next": "Ask, \"And which is easiest?\""
+    },
+    {
+     "see": "Picks something that does not fit, or picks a favorite.",
+     "means": "The word may be new, or your child may not know it in English.",
+     "next": "Do it together while saying the word."
+    },
+    {
+     "see": "Starts to play kitchen.",
+     "means": "Play is a good place for words.",
+     "next": "Play too, and say what you both do."
+    }
+   ],
+   "safety": "Keep away from the stove and hot water.",
+   "values": {
+    "what else can you pour?": "What else can you pour?",
+    "what else can you stir?": "What else can you stir?",
+    "what else can you wipe?": "What else can you wipe?",
+    "what else can you dry?": "What else can you dry?"
+   }
+  },
+  "walk-this-way": {
+   "title": "Walk this way",
+   "materials": "A cushion to mark where to turn.",
+   "setup": "Put the cushion well short of any wall or furniture. Use a hallway, a clear bit of floor or a place outdoors. Stand still yourself and do not show the moves.",
+   "say": "\"Go to the cushion. {a}!\" Then, \"Come back. {b}!\" For you to know: \"{a}\" means you go {ma}. \"{b}\" means you go {mb}. Then change places, so your child does one and you say which.",
+   "watch": [
+    {
+     "see": "Moves in a different way for each word, and it fits.",
+     "means": "Your child may know both words.",
+     "next": "Ask, \"What else walks like that?\""
+    },
+    {
+     "see": "Moves the same way for both.",
+     "means": "One or both words may be new.",
+     "next": "Now show it and say it together."
+    },
+    {
+     "see": "Looks at you or at another child first.",
+     "means": "Your child may be checking, or copying.",
+     "next": "Let your child go first next time."
+    },
+    {
+     "see": "Does a move that nearly fits.",
+     "means": "Words like these are close to each other.",
+     "next": "Say what you see, then show \"{a}\" and \"{b}\", one after the other."
+    },
+    {
+     "see": "Runs about.",
+     "means": "Moving may be the fun part.",
+     "next": "Call out the words while your child moves."
+    }
+   ],
+   "safety": "Clear the floor, with no socks on a slippery floor. Outdoors, stay away from the road. Do not move toward a wall, glass or stairs."
+  },
+  "group-words": {
+   "title": "Which one belongs",
+   "about": "This checks whether your child can pick the picture that belongs to a group word, such as fruit or clothes."
+  },
+  "word-hunt": {
+   "title": "Word hunt",
+   "materials": "Things around you.",
+   "setup": "Say the word and what it means: \"{word}\" means {means}. Show one: {show}. Say the word again.",
+   "say": "\"Can you find something else that is {word}?\" Go with your child. Then ask, \"How is it {word}?\" Things your child might find are {finds}. Use the word again at supper, and in two days ask, \"What did we find that was {word}?\"",
+   "watch": [
+    {
+     "see": "Finds a new one and says how it fits.",
+     "means": "Your child may be carrying the word to new things.",
+     "next": "Find one that is not {word} at all."
+    },
+    {
+     "see": "Brings the same thing you showed.",
+     "means": "Your child holds the word to the first example.",
+     "next": "Say, \"Yes. And what else is like that?\""
+    },
+    {
+     "see": "Brings or points to something that does not fit.",
+     "means": "Your child has a guess at the meaning.",
+     "next": "Say, \"This one is not {word},\" and why. Then look at the first one again."
+    },
+    {
+     "see": "Finds one but uses another word for it.",
+     "means": "The idea may be there before the word.",
+     "next": "Say both words: \"Yes, and it is {word}.\""
+    },
+    {
+     "see": "Goes looking and forgets the word.",
+     "means": "The hunt may be more fun.",
+     "next": "Say the word again as a reminder."
+    }
+   ],
+   "safety": "Your child does not lift, climb or lean on things to test them. No broken glass or sharp edges. Wash hands after touching outdoor things. Bread used for showing is thrown away and not eaten. At a window, keep it closed or guarded, with no climbing. Near a road, hold hands.",
+   "values": {
+    "not steady, moves from side to side": "not steady, so it moves from side to side",
+    "thin from side to side, hard to squeeze through": "thin from side to side and hard to squeeze through"
+   }
+  },
+  "tell-toy-the-difference": {
+   "title": "Tell Toy the difference",
+   "materials": "A soft toy, and {a} and {b} to look at. A picture of each works too, or you can only talk.",
+   "setup": "Let the toy mix things up: it points at {a} and calls it {b}.",
+   "say": "As the toy, ask, \"Why is that not {b}?\" Your child explains to the toy. Any true difference is right, whether it is about look, use, size or parts. One answer: {diff}.",
+   "watch": [
+    {
+     "see": "Gives a true difference.",
+     "means": "Your child may know what makes each one what it is.",
+     "next": "Have the toy ask for one more."
+    },
+    {
+     "see": "Says \"because it is {a}.\"",
+     "means": "Your child knows the name. The why is harder.",
+     "next": "Have the toy ask, \"What is it like?\""
+    },
+    {
+     "see": "Says they are the same.",
+     "means": "Some things can be called either, and families differ.",
+     "next": "Look at both together and find one difference."
+    },
+    {
+     "see": "Shows with hands instead of words.",
+     "means": "That is a good way to explain.",
+     "next": "Put words to it, such as, \"Yes, it is wide.\""
+    },
+    {
+     "see": "Tells about their own cup, hat or walk.",
+     "means": "Your child starts from their own life.",
+     "next": "Ask, \"And what makes that {a}?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "fruit": "Which one is a fruit? Tap it.",
+  "fruit.why": "Apples, bananas and strawberries are fruit.",
+  "clothes": "Which one do we wear? Tap it.",
+  "clothes.why": "Socks, hats, mittens and scarves are clothes. We wear them.",
+  "insect": "Which one is an insect? Tap it.",
+  "insect.why": "A bee is an insect. It has six legs.",
+  "furniture": "Which one is furniture? Tap it.",
+  "furniture.why": "Chairs and beds are furniture. We sit or sleep on them.",
+  "weather": "Which one is weather? Tap it.",
+  "weather.why": "Rain, snow, wind and lightning are weather. Weather is what the air and sky are doing."
+ }
+}

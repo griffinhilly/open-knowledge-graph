@@ -22,59 +22,80 @@ status: validated
 # If-Then Statements
 
 ## Core Idea
-An if-then statement connects two ideas: a condition (the "if" part) and a result (the "then" part). "If it rains, then the ground gets wet." The condition does not have to be true right now — the statement claims that whenever the condition IS true, the result follows. If-then statements are the backbone of logical reasoning: rules, scientific laws, and mathematical theorems are all expressed as if-then relationships. Understanding them means understanding how conditions and consequences connect.
+An if-then sentence has two parts: the if part and the then part. Take a rule from a board game: if you land on a ladder, then you climb up. It promises that every time the if part is true, the then part is true as well. It does not say that anybody lands on a ladder today. The rule still holds. And if you do not land on one, the rule says nothing. You may climb up for another reason, or not at all. Many rules of games, schools and math sound like this.
 
 ## How It's Best Learned
-Start with familiar cause-and-effect relationships: "If you touch the stove, then you get burned." "If it snows, then school might close." Have students identify the condition and the result in each statement. Practice rephrasing statements into if-then form: "Wearing a coat keeps you warm" becomes "If you wear a coat, then you stay warm." Include examples where the condition is false and discuss what that means for the statement.
+1. Begin with a rule that somebody has set: in this town, if it is Monday, then the museum is closed.
+2. Find the if part and the then part.
+3. Ask four questions. It is Monday: is it closed? Yes. It is open: is it Monday? No. It is closed: is it Monday? We cannot tell. It is Friday: is it open? We cannot tell.
+4. The last two are the hard ones. The museum may be closed for a holiday, and the rule says nothing about Friday.
+5. Turn a true sentence around. "If it is a dog, then it is an animal" becomes "if it is an animal, then it is a dog". That is false: think of a cat.
+6. Sometimes the turned one is true as well: if today is Monday, then tomorrow is Tuesday. Check each time.
+7. Try to break a rule: if a thing has wheels, then it has a motor. A wagon breaks it, and one is enough.
+8. Play: if I clap, then you touch your head. Touching your head with no clap does not break the rule.
+9. Listen to promises. People often mean "only if", so ask what happens otherwise.
+
+Stuck? Put a finger on the if part and ask: is this true here? If not, the rule is silent.
 
 ## Common Misconceptions
-- Thinking the "if" part must be true for the statement to matter — an if-then statement is about a relationship, not a current fact.
-- Reversing the direction: "If it rains, then the ground is wet" does NOT mean "If the ground is wet, then it rained" (someone could have used a hose).
-- Confusing if-then with "if and only if" — "if it rains, the ground gets wet" does not mean rain is the ONLY way the ground gets wet.
-- Thinking an if-then statement is false whenever the "if" part is false — in logic, an if-then statement is actually considered true whenever the condition is not met.
+- You think that if the museum is closed, it must be Monday. Ask if there can be another reason.
+- You think no if means no then: it is Friday, so it is open. Read the rule again. It speaks only about Mondays.
+- You think a turned-around sentence is always false. Look for something that breaks it. If there is nothing, it is true too.
+- You think many examples that fit prove a rule. Look for one that breaks it.
+- You think a rule is broken when the if part does not happen. Ask when it would be broken: the if part true, and the then part false.
+- You think whoever hears "only if" has made a mistake. Many promises are meant like that, so ask the person.
 
 ## Questions
 
 ```yaml
-- question: "In the statement 'If you eat your vegetables, then you can have dessert,' what is the condition and what is the result?"
+- question: "In this sentence the then part comes first: 'The museum is closed if it is Monday.' Which is the if part?"
   type: multiple-choice
   options:
-    - "Condition: you can have dessert. Result: you eat your vegetables."
-    - "Condition: you eat your vegetables. Result: you can have dessert."
-    - "Both parts are conditions"
-    - "Both parts are results"
+    - "The museum is closed"
+    - "It is Monday"
+    - "Both parts"
+    - "There is none"
   answer: 1
-  explanation: "The condition (the 'if' part) is 'you eat your vegetables.' The result (the 'then' part) is 'you can have dessert.' The condition comes first and must be met for the result to follow. The order matters — reversing them would create a different statement with a different meaning."
+  explanation: "The if part is the one that 'if' belongs to, wherever it stands. The rule is the same: if it is Monday, then the museum is closed."
 
-- question: "'If it rains, then the ground gets wet' means the same thing as 'If the ground is wet, then it rained.'"
+- question: "Rule: if a box is red, then there is a key in it. This box is blue. The rule tells us that there is no key in it."
   type: true-false
   answer: false
-  explanation: "These are different statements. The original says rain causes wet ground. The reversed version says wet ground means it rained — but the ground could be wet for other reasons (sprinklers, a spilled bucket). Reversing an if-then statement creates a new statement that may or may not be true. This is one of the most important distinctions in logic: the original statement and its reverse (called the 'converse') are independent claims."
+  explanation: "We cannot tell. The rule speaks about red boxes only. A blue box may hold a key or not."
 
-- question: "Which of the following is an if-then statement?"
+- question: "Rule: if a box is red, then there is a key in it. What would break the rule?"
   type: multiple-choice
   options:
-    - "'Dogs are animals' — a simple fact"
-    - "'Is it cold outside?' — a question"
-    - "'If a shape has three sides, then it is a triangle' — a conditional claim"
-    - "'Please close the window' — a request"
-  answer: 2
-  explanation: "'If a shape has three sides, then it is a triangle' has the if-then structure: a condition (three sides) linked to a result (it is a triangle). The other options are a fact, a question, and a request — none have the conditional structure. Any sentence that links a condition to a consequence using 'if...then' is an if-then statement."
+    - "A blue box with a key"
+    - "A blue box with no key"
+    - "A red box with a key"
+    - "A red box with no key"
+  answer: 3
+  explanation: "Only a red box with no key has the if part and lacks the then part. The rule says nothing about blue boxes."
 
-- question: "Why is it wrong to reverse an if-then statement and assume the reverse is also true? Give an example."
+- question: "'If it is a robin, then it is a bird' is true. Turn it around. Is the new sentence true? How can you show it?"
   type: short-answer
-  answer: "Reversing an if-then statement changes its meaning, and the reverse may be false even when the original is true. Example: 'If an animal is a dog, then it has four legs' is true. But the reverse, 'If an animal has four legs, then it is a dog,' is false — cats, horses, and many other animals also have four legs. The original says being a dog guarantees four legs. The reverse says four legs guarantee being a dog, which is a much stronger (and incorrect) claim."
-  explanation: "This error — assuming the reverse of a true statement is also true — is called 'affirming the consequent' and is one of the most common logical fallacies. Teaching students to notice this at the if-then level builds resistance to this error in more complex reasoning."
+  answer: "If it is a bird, then it is a robin. That is false: an owl is a bird and not a robin."
+  explanation: "One bird that is not a robin is enough. A turned-around sentence is a new one and has to be checked by itself."
 ```
 
 ## Explainer
 
-You have learned that a statement is a sentence that is either true or false. Now you are going to learn about a special kind of statement that connects two ideas: the **if-then statement**.
+Some sentences tie two parts together: if a box is red, then there is a key in it. The **if part** is "the box is red". The **then part** is "there is a key in it". The sentence does not say that there is a red box. It says that every time there is one, it has a key in it.
 
-An if-then statement has two parts. The **condition** (the "if" part) describes a situation. The **result** (the "then" part) describes what follows. "If you study hard, then you will do well on the test." The condition is studying hard. The result is doing well. The statement claims that when the condition is met, the result follows.
+Ask four questions, one after the other.
 
-Notice that an if-then statement does not say the condition is true right now. It says: **whenever** the condition is true, the result will be true. "If it snows, then school closes" does not mean it is snowing right now. It means that in any situation where it snows, school closes. The if-then statement describes a rule — a connection between condition and result — not a current fact.
+- You see a red box. Is there a key? Yes.
+- You see a box with no key. Is it red? No, or the rule would be broken.
+- You see a box with a key. Is it red? We cannot tell. Other boxes may hold keys too.
+- You see a blue box. Is there a key? We cannot tell. The rule is silent about blue ones.
 
-Here is the most important thing to understand about if-then statements: **they do not work in reverse**. "If it rains, then the ground gets wet" is true. But "If the ground is wet, then it rained" is NOT necessarily true — maybe someone turned on a sprinkler. The original statement says rain leads to wet ground. The reverse says wet ground proves rain. These are different claims. Getting comfortable with this one-directional nature is a major step in logical thinking.
+"We cannot tell" is a real answer, and often the hardest one to give.
 
-If-then statements are everywhere. Every rule at school is an if-then: "If you run in the hallway, then you get a warning." Every scientific law is an if-then: "If you heat water to 100 degrees Celsius, then it boils." Every math fact can be stated as an if-then: "If a number ends in 0 or 5, then it is divisible by 5." Learning to spot, construct, and reason about if-then statements gives you a tool for understanding rules, causes, and consequences in every area of life.
+Now turn it around: if there is a key in it, then the box is red. That is a new sentence. It may be true or false. "If it is a dog, then it is an animal" is true. Turned around it is false, because of a cat. "If today is Monday, then tomorrow is Tuesday" is true both ways.
+
+What breaks our rule? One red box with no key. Nothing else does.
+
+In daily life people often mean more than they say. "If you help me, then I will read to you." Many people mean "only if". But the words leave the other case open. So ask: will you read anyway?
+
+Try it: write a rule about your home and let somebody try to break it.

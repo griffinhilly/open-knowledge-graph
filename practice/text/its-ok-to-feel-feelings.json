@@ -1,0 +1,191 @@
+{
+ "title": "It is ok to have feelings",
+ "intro": "Every feeling is ok to have, also one that feels bad or that others do not have. What a person does can hurt someone and may need to stop, and the feeling is still allowed. Nobody has to tell, and nobody has to hide.",
+ "errors": {},
+ "tasks": {
+  "what-else-could-mo-say": {
+   "title": "What else could Mo say",
+   "materials": "Two toys, Pip and Mo.",
+   "setup": "Act out: {event}. Mo says, \"{told}.\"",
+   "say": "Ask, \"How might that be for Pip, to hear that?\" Then ask, \"What could Mo say or do instead? Show me.\" It could be \"That was hard,\" \"Do you want a hug?\" or \"I will sit with you.\"",
+   "watch": [
+    {
+     "see": "Gives Mo something kind to say or do.",
+     "means": "Your child knows company can help more than telling off.",
+     "next": "Ask Pip, \"Is that better?\""
+    },
+    {
+     "see": "Says what Mo said is right.",
+     "means": "Your child may have heard it often. It is often meant kindly.",
+     "next": "Let Pip answer, \"But I do feel it.\""
+    },
+    {
+     "see": "Fixes the problem.",
+     "means": "That is often a help too.",
+     "next": "Say, \"Good. And what could Mo say while you fix it?\""
+    },
+    {
+     "see": "Makes Pip feel better at once.",
+     "means": "Your child would like it so.",
+     "next": "Let Pip still feel it a little, and have company."
+    }
+   ],
+   "values": {
+    "don't cry, it is only a cup": "Don't cry, it is only a cup",
+    "you are too big to be scared": "You are too big to be scared",
+    "don't be such a bad loser": "Don't be such a bad loser",
+    "you should be happy": "You should be happy"
+   }
+  },
+  "am-i-bad": {
+   "title": "Am I bad",
+   "materials": "A toy as Lulu.",
+   "setup": "Have Lulu whisper, \"{secret}.\" Then Lulu asks, \"Am I bad for feeling that?\"",
+   "say": "Ask, \"What would you tell Lulu?\" The answer is no. A feeling does not make you bad, and you can tell someone. Then ask, \"Who could Lulu tell? What might help?\"",
+   "watch": [
+    {
+     "see": "Tells Lulu it is ok.",
+     "means": "Your child knows that a feeling is allowed.",
+     "next": "Ask, \"What could Lulu do that is kind to Lulu and to others?\""
+    },
+    {
+     "see": "Says, \"Yes, bad.\"",
+     "means": "Your child may think some feelings are wrong, or may mean the thing Lulu might do.",
+     "next": "Say, \"Lulu has hurt nobody. Lulu only feels it.\""
+    },
+    {
+     "see": "Tells Lulu to feel something else.",
+     "means": "Feelings do not change on order.",
+     "next": "Let Lulu try, then say, \"I tried, and it is still there.\""
+    },
+    {
+     "see": "Says, \"Me too.\"",
+     "means": "This touches something of your child's own.",
+     "next": "Listen and say, \"I am glad you told me.\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Leave out the story about the new baby if it is sore at home right now. Stop when your child wants."
+  },
+  "which-one-has-to-stop": {
+   "title": "Which has to stop",
+   "materials": "A toy as Pip, and three cups or blocks in a row.",
+   "setup": "Tell these three things in mixed order, and touch a cup for each: Pip feels {feel}; Pip {safe}; Pip {hurts}.",
+   "say": "Ask, \"Which one hurts somebody or breaks something? Take that cup away.\" The answer: Pip {hurts}. Then say, \"The feeling cup stays. Pip may feel {feel}.\" Put the places in a new order each time.",
+   "watch": [
+    {
+     "see": "Takes the hurting one.",
+     "means": "Your child can tell a feeling from an act.",
+     "next": "Ask, \"What could Pip do in its place?\""
+    },
+    {
+     "see": "Takes the feeling.",
+     "means": "Your child may think the feeling is the trouble.",
+     "next": "Ask, \"Does feeling {feel} hurt anybody?\" Act out both."
+    },
+    {
+     "see": "Takes the safe one.",
+     "means": "Your child may not like it, or lost the place.",
+     "next": "Act out all three again, slowly."
+    },
+    {
+     "see": "Takes all three.",
+     "means": "Taking is fun, or all sound bad.",
+     "next": "Put them back and ask who got hurt, and by what."
+    }
+   ],
+   "safety": "Pretend only. Use plastic cups.",
+   "values": {
+    "says: I am angry!": "says, \"I am angry\"",
+    "says: I want one too": "says, \"I want one too\""
+   }
+  },
+  "lulu-says-i-am-fine": {
+   "title": "Lulu says \"I'm fine\"",
+   "materials": "Two toys, Lulu and Mo.",
+   "setup": "Act out: {event}. Mo asks, \"Are you ok?\" Lulu smiles and says, \"I am fine.\"",
+   "say": "Ask, \"What might be going on inside Lulu?\" Lulu could feel {maybe}. Lulu may also really be fine. Then ask, \"What could Mo do that is kind?\" Mo could say, \"You can tell me later,\" stay near, or ask if Lulu wants to play.",
+   "watch": [
+    {
+     "see": "Says Lulu may feel something and not show it.",
+     "means": "Your child knows that a face does not tell all.",
+     "next": "Ask, \"Why might Lulu not say it?\""
+    },
+    {
+     "see": "Says Lulu is fine.",
+     "means": "That may be true. Lulu said so.",
+     "next": "Say, \"Could be. What if there is something else too?\""
+    },
+    {
+     "see": "Wants Mo to make Lulu tell.",
+     "means": "Your child wants to help.",
+     "next": "Say, \"Lulu can choose. How can Mo let Lulu know that Mo will listen?\""
+    },
+    {
+     "see": "Says this happens to them too.",
+     "means": "Your child wants to tell you.",
+     "next": "Listen. There is no need to ask for more."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Stop when your child wants.",
+   "values": {
+    "sore, or shy because all look": "sore, or shy because everyone is looking",
+    "sad, worried or missing someone": "sad or worried, or be missing someone"
+   }
+  },
+  "room-for-yours": {
+   "title": "Room for the feeling",
+   "materials": "Yourself.",
+   "setup": "Use a small real moment: {moment}. Get down low.",
+   "say": "Say what happened and stay: \"{say}.\" Then be quiet for a bit. Do not say \"You are fine\" or \"Stop crying,\" and do not cheer your child up at once. If somebody could get hurt, stop the act kindly: \"I will not let you hit. You can be cross.\"",
+   "watch": [
+    {
+     "see": "Cries more, then leans on you.",
+     "means": "Your child may feel safe to let it show.",
+     "next": "Stay. There is no hurry."
+    },
+    {
+     "see": "Says it is something else.",
+     "means": "Your child knows best.",
+     "next": "Say, \"Oh, it is that. Thank you for telling me.\""
+    },
+    {
+     "see": "Wants to be left alone.",
+     "means": "Your child needs space.",
+     "next": "Say, \"I am over here.\""
+    },
+    {
+     "see": "Goes back to play quickly.",
+     "means": "It was small, or it passed.",
+     "next": "Let it be."
+    },
+    {
+     "see": "Is upset most days, or often says, \"I am bad.\"",
+     "means": "It is worth a word with someone who knows children's health.",
+     "next": "Talk to your child's doctor."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "There is no score. Never tell your child what your child feels. Say what you see.",
+   "values": {
+    "it broke, and you wanted it whole": "It broke, and you wanted it whole",
+    "it is over, and you wanted more": "It is over, and you wanted more",
+    "you were waiting for your friend, and now it is off": "You were waiting for your friend, and now it is off",
+    "that was a bump; I am here": "That was a bump. I am here"
+   }
+  }
+ }
+}

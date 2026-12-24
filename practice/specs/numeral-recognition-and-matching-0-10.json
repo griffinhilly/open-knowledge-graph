@@ -1,0 +1,535 @@
+{
+ "topic": "numeral-recognition-and-matching-0-10",
+ "understand": {
+  "name": "each written number from 0 to 10 has a name",
+  "amount": "it stands for an amount: 4 means four of something",
+  "look": "size, color and printing style may change, the number does not",
+  "up": "which way up matters for some, such as 6 and 9"
+ },
+ "can": {
+  "find": {
+   "claim": "recognize",
+   "does": "finds a named number among others, one of them a look-alike, and names another"
+  },
+  "act": {
+   "claim": "produce",
+   "does": "reads a number silently shown and does that many"
+  },
+  "label": {
+   "claim": "recognize",
+   "does": "puts the right number by each group"
+  },
+  "world": {
+   "claim": "transfer",
+   "does": "finds the same number in different printing at home"
+  },
+  "turn": {
+   "claim": "explain",
+   "does": "tells what happens to a number turned upside down"
+  },
+  "pick": {
+   "claim": "recognize",
+   "does": "counts dots, then picks the written number"
+  }
+ },
+ "errors": {
+  "missed-one": {
+   "looks": "picks the number one too small",
+   "suggests": "may have missed a dot, or not know this written number yet",
+   "next": "ask how many aloud first, then find that number"
+  },
+  "counted-one-twice": {
+   "looks": "picks the number one too big",
+   "suggests": "may have counted a dot twice, or not know this written number yet",
+   "next": "ask how many aloud first, then find that number"
+  },
+  "far-off": {
+   "looks": "picks a number two or more away",
+   "suggests": "may be guessing, or not know these written numbers yet",
+   "next": "use two number cards only, say each name"
+  },
+  "number-not-known": {
+   "looks": "picks a number of quite another shape",
+   "suggests": "may not know this number name yet, or may be guessing",
+   "next": "three numbers only, very different shapes; name each while touching it"
+  },
+  "look-alike": {
+   "looks": "picks a number of nearly the same shape, such as 9 for 6",
+   "suggests": "knows the general shape, may miss which way up it is or one small part",
+   "next": "work on one of the two alone for some days; trace it with a finger while saying its name"
+  }
+ },
+ "tasks": [
+  {
+   "id": "find-and-name",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "6",
+      "like": "9",
+      "x": "3",
+      "y": "4"
+     },
+     {
+      "n": "9",
+      "like": "6",
+      "x": "2",
+      "y": "8"
+     },
+     {
+      "n": "2",
+      "like": "5",
+      "x": "7",
+      "y": "10"
+     },
+     {
+      "n": "5",
+      "like": "2",
+      "x": "4",
+      "y": "0"
+     },
+     {
+      "n": "1",
+      "like": "7",
+      "x": "8",
+      "y": "3"
+     },
+     {
+      "n": "7",
+      "like": "1",
+      "x": "0",
+      "y": "5"
+     },
+     {
+      "n": "3",
+      "like": "8",
+      "x": "6",
+      "y": "1"
+     },
+     {
+      "n": "0",
+      "like": "6",
+      "x": "9",
+      "y": "2"
+     },
+     {
+      "n": "10",
+      "like": "1",
+      "x": "5",
+      "y": "8"
+     },
+     {
+      "n": "4",
+      "like": "9",
+      "x": "1",
+      "y": "7"
+     }
+    ]
+   },
+   "materials": "four number cards, big and dark, a line under each number to show which way up: {n}, {like}, {x}, {y}",
+   "setup": "cards in front of child, right way up for the child, mixed, not in counting order",
+   "ask": "ask: find {n} | mix again | then hold up {x} and ask: what is this one called? | adult keeps eyes on child, not on the card",
+   "watch": [
+    {
+     "see": "finds {n} and names {x}",
+     "means": "may know both",
+     "next": "ask for {like}, then a new set of cards"
+    },
+    {
+     "see": "finds {n}, cannot name {x}",
+     "means": "finding often comes before naming",
+     "next": "say its name together, ask again later among two cards"
+    },
+    {
+     "see": "points to {like}",
+     "means": "may be mixing two that look alike, or guessing",
+     "next": "lay {n} and {like} side by side: what is different? trace each with a finger"
+    },
+    {
+     "see": "counts up in a whisper to find it",
+     "means": "may know the numbers by their place in the count",
+     "next": "good way; start from other numbers another day"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "silent-orders",
+   "can": "act",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "act": [
+      "claps",
+      "jumps on the spot",
+      "taps on the floor"
+     ]
+    },
+    "rows": [
+     {
+      "n": "0",
+      "right": "zero: none at all, stand still"
+     },
+     {
+      "n": "2",
+      "right": "two"
+     },
+     {
+      "n": "3",
+      "right": "three"
+     },
+     {
+      "n": "4",
+      "right": "four"
+     },
+     {
+      "n": "5",
+      "right": "five"
+     },
+     {
+      "n": "6",
+      "right": "six"
+     },
+     {
+      "n": "7",
+      "right": "seven"
+     },
+     {
+      "n": "8",
+      "right": "eight"
+     },
+     {
+      "n": "9",
+      "right": "nine"
+     },
+     {
+      "n": "10",
+      "right": "ten"
+     }
+    ]
+   },
+   "materials": "number cards 0 to 10, a line under each to show which way up",
+   "setup": "facing each other, clear floor | adult is a robot boss who cannot speak",
+   "ask": "adult holds up {n}, says nothing | child does {act}, that many | then: what did the card say? | answer: {right}",
+   "watch": [
+    {
+     "see": "does it right and names the number",
+     "means": "may link the look, the name and the amount",
+     "next": "child holds up a card for adult"
+    },
+    {
+     "see": "names it, does another amount",
+     "means": "name known | amount may not be linked yet, or the count slipped",
+     "next": "say the number together, then do it together: count as you go, or stand still for zero"
+    },
+    {
+     "see": "looks unsure, or asks",
+     "means": "may not know this one yet",
+     "next": "say its name, let child do that many"
+    },
+    {
+     "see": "does it over and over",
+     "means": "the moving is the fun part",
+     "next": "boss says stop with a flat hand, shows the card again"
+    }
+   ],
+   "safety": "clear floor, non-slip feet"
+  },
+  {
+   "id": "which-label",
+   "can": "label",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "things": [
+      "blocks",
+      "socks",
+      "spoons"
+     ]
+    },
+    "rows": [
+     {
+      "a": "1",
+      "b": "3",
+      "c": "5",
+      "spare": "2",
+      "total": "9"
+     },
+     {
+      "a": "2",
+      "b": "4",
+      "c": "6",
+      "spare": "3",
+      "total": "12"
+     },
+     {
+      "a": "3",
+      "b": "5",
+      "c": "7",
+      "spare": "4",
+      "total": "15"
+     },
+     {
+      "a": "2",
+      "b": "6",
+      "c": "8",
+      "spare": "5",
+      "total": "16"
+     },
+     {
+      "a": "4",
+      "b": "7",
+      "c": "9",
+      "spare": "6",
+      "total": "20"
+     }
+    ]
+   },
+   "materials": "three plates or tubs | {total} {things} | four number cards, a line under each: {a}, {b}, {c}, {spare}",
+   "setup": "put {a}, {b} and {c} {things} on the plates, in any order | cards mixed beside them | one card is extra",
+   "ask": "ask child to put the right card by each plate | then: how do you know? | then: what would we need for the card that is left? | answer: {spare} {things}",
+   "watch": [
+    {
+     "see": "counts, then takes the card",
+     "means": "may link amount and written number",
+     "next": "take one off the plate with {b}: which card now? | answer: {spare}"
+    },
+    {
+     "see": "counts right, takes a wrong card",
+     "means": "the count is fine | this written number may be new",
+     "next": "say the number, find it on a row 0 to 10 together"
+    },
+    {
+     "see": "puts cards down without counting",
+     "means": "may think any card will do",
+     "next": "do one plate together: count, say, find"
+    },
+    {
+     "see": "two cards swapped",
+     "means": "may be a slip, or two numbers mixed up",
+     "next": "count those two again, holding up each card"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use big blocks, socks or spoons"
+  },
+  {
+   "id": "number-hunt",
+   "can": "world",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "n": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ],
+     "place": [
+      "a calendar page",
+      "the page corners of a book",
+      "the number pad of a phone"
+     ]
+    }
+   },
+   "materials": "{place} | number card {n}",
+   "setup": "look at the card together, then put it face down",
+   "ask": "ask child to find a {n} on {place} | then: what is different from the one on our card? what is the same?",
+   "watch": [
+    {
+     "see": "finds it, says what is different, or that nothing is",
+     "means": "may know the number in more than one look | the two may really look the same",
+     "next": "look for the fanciest one"
+    },
+    {
+     "see": "finds one inside a longer number, such as 1{n}",
+     "means": "right: that is a {n} too | the two together make another number",
+     "next": "say the name of the longer number"
+    },
+    {
+     "see": "takes a look-alike",
+     "means": "may be going by part of the shape",
+     "next": "put the card beside it, trace both"
+    },
+    {
+     "see": "says that one is wrong, ours looks different",
+     "means": "careful looking | some numbers are printed in more than one way",
+     "next": "say: people make it both ways; look for more"
+    }
+   ],
+   "safety": "phone: adult holds it, look and point, do not press | flight mode may not stop an emergency call"
+  },
+  {
+   "id": "upside-down",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "6",
+      "turned": "it looks like a 9",
+      "still": "true, if your child means the same card; may not see that it now reads as another number",
+      "stillnext": "put a real 9 beside it"
+     },
+     {
+      "n": "9",
+      "turned": "it looks like a 6",
+      "still": "true, if your child means the same card; may not see that it now reads as another number",
+      "stillnext": "put a real 6 beside it"
+     },
+     {
+      "n": "8",
+      "turned": "it still looks like an 8",
+      "still": "right: both parts are round",
+      "stillnext": "try a 6 next"
+     },
+     {
+      "n": "0",
+      "turned": "it still looks like a 0",
+      "still": "right: it is the same all round",
+      "stillnext": "try a 9 next"
+     },
+     {
+      "n": "4",
+      "turned": "an upside-down 4, not another number",
+      "still": "right: it is only the wrong way up",
+      "stillnext": "try a 6 next"
+     },
+     {
+      "n": "7",
+      "turned": "an upside-down 7, not another number",
+      "still": "right: it is only the wrong way up",
+      "stillnext": "try a 9 next"
+     }
+    ]
+   },
+   "materials": "number card with {n} in thick print, no line under it",
+   "setup": "card right way up for child | child says its name",
+   "ask": "ask: what will it look like when I turn it upside down? guess | turn it halfway round | ask: what now? | then: which number cards need a mark to show which way up? what mark? | 6 and 9 need it most, 0 and 8 do not | answer: {turned}",
+   "watch": [
+    {
+     "see": "guesses it right, or sees it after the turn, and says why",
+     "means": "may look closely at which part is on top",
+     "next": "child tests other cards, sorts them"
+    },
+    {
+     "see": "says it is still {n}",
+     "means": "{still}",
+     "next": "{stillnext}"
+    },
+    {
+     "see": "cannot guess, is surprised by the turn",
+     "means": "turning in the mind is hard",
+     "next": "draw it on see-through paper, turn it slowly"
+    },
+    {
+     "see": "has an idea for a mark: a line, a dot, a color at the bottom",
+     "means": "knows why the mark helps",
+     "next": "mark the cards together"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "dots-to-number",
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "howMany",
+   "params": {
+    "min": 1,
+    "max": 5,
+    "layouts": [
+     "line",
+     "scatter"
+    ],
+    "answerAs": "numeral"
+   },
+   "items": 6
+  },
+  {
+   "id": "more-dots-to-number",
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "howMany",
+   "params": {
+    "min": 6,
+    "max": 9,
+    "layouts": [
+     "line",
+     "rows"
+    ],
+    "answerAs": "numeral"
+   },
+   "items": 6
+  },
+  {
+   "id": "hear-and-tap",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "numeralPick",
+   "params": {
+    "min": 0,
+    "max": 10,
+    "foils": "far"
+   },
+   "items": 6
+  },
+  {
+   "id": "hear-and-tap-look-alikes",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "numeralPick",
+   "params": {
+    "min": 0,
+    "max": 9,
+    "foils": "close"
+   },
+   "items": 6
+  }
+ ],
+ "left_out": {
+  "zero as an amount": "number-zero-concept and understanding-zero",
+  "writing numbers": "numeral-formation-0-10",
+  "a number written back to front": "common, does not show that the number is not known",
+  "11 and up": "later"
+ }
+}

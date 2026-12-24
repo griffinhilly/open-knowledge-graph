@@ -1,0 +1,144 @@
+{
+ "title": "Hand tools",
+ "intro": "Your child is learning which part of a tool does the job, which tool fits and how to tell that a tool is not fit to use. The practice uses cardboard, playdough and empty hands. A grown-up does the work with real tools.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may be mixing up two names.",
+   "next": "Look at both things side by side."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Look at a picture together and ask what it does."
+  },
+  "stays-in-danger": {
+   "means": "Your child may not see yet who could get hurt.",
+   "next": "Ask, \"Who could get hurt here, and what moves them away from the danger?\""
+  },
+  "more-is-better": {
+   "means": "Your child may think more always works better.",
+   "next": "Ask, \"What does the extra do to the thing itself?\""
+  },
+  "does-too-much": {
+   "means": "Your child may want to help, or may not see the danger.",
+   "next": "Ask, \"What is the worst thing that could happen here, and who is trained or big enough for it?\""
+  }
+ },
+ "tasks": {
+  "part-of-a-tool": {
+   "title": "Which part is it?",
+   "about": "This checks whether your child can name the part that does the job."
+  },
+  "fit-and-safe": {
+   "title": "Fit and safe",
+   "about": "This checks whether your child can see whether a tool is fit and used safely."
+  },
+  "does-it-fit": {
+   "title": "Does it fit?",
+   "materials": "A thick round piece of playdough from a shop as the head of a screw, strips of stiff cardboard as the tips of screwdrivers, and scissors for you.",
+   "setup": "Press this into the playdough with a strip of cardboard: {slot}. Cut two tips out of cardboard: {tips}.",
+   "say": "\"This is a giant screw. Which tip is the right screwdriver? Bet first.\" Your child puts each tip into the slot, wiggles it and turns it slowly. \"What happens to the slot?\" How you can tell: {see}. Ask, \"What would a tip of the wrong size do to a real metal screw?\" (It slips and chews the slot, and then nobody can turn the screw.) \"What does a grown-up do when it slips?\" (Stop and change the size, not push harder.)",
+   "watch": [
+    {
+     "see": "Tries the fit before turning.",
+     "means": "Your child may check first by habit.",
+     "next": "Ask, \"How would you test a wrench on a nut?\""
+    },
+    {
+     "see": "Presses harder when it slips.",
+     "means": "That feels like the way to win.",
+     "next": "Look at the slot together: is it chewed?"
+    },
+    {
+     "see": "The dough is too soft and tears at once.",
+     "means": "It has to be firm.",
+     "next": "Leave the dough open to the air for an hour."
+    }
+   ],
+   "safety": "Playdough is not for eating, and many kinds contain wheat, so check for allergy."
+  },
+  "tool-without-words": {
+   "title": "Tool without words",
+   "materials": "Nothing. Your child uses empty hands.",
+   "setup": "Whisper a tool to your child: {tool}.",
+   "say": "Your child shows the work with empty hands, with no words and no sounds. The others guess the tool and say which movement gave it away. A good one has: {move}. Ask, \"How would you show it so that nobody thinks of {other}?\" Then swap: you mime one and make one mistake, and your child finds it.",
+   "watch": [
+    {
+     "see": "Shows the small step, such as the lock or the thumb wheel.",
+     "means": "Your child may know how it works and not only the name.",
+     "next": "Ask, \"What does that part do?\""
+    },
+    {
+     "see": "Swings everything like a hammer.",
+     "means": "The hammer is the best known.",
+     "next": "Look at pictures of the tools together."
+    },
+    {
+     "see": "Is shy.",
+     "means": "That is fair.",
+     "next": "You mime and your child guesses."
+    }
+   ],
+   "safety": "Empty hands: no real tools are swung. Room to move, nobody close by.",
+   "values": {
+    "a corkscrew": "a corkscrew",
+    "a ruler": "a ruler",
+    "pliers": "pliers",
+    "mallet": "a mallet",
+    "a swing from the elbow, and the other hand lets go of the nail": "a swing from the elbow, while the other hand lets go of the nail"
+   }
+  },
+  "measure-twice": {
+   "title": "Measure twice",
+   "materials": "A soft tape of cloth or paper, or a plastic or wooden ruler, and paper and pencil.",
+   "setup": "Find this: {what}. Say a guess first and write it down.",
+   "say": "Your child measures and reads aloud. Then a second person measures without hearing the first number. Ask, \"Is it the same? If not, measure again.\" The trap: {trap}. Ask, \"Why do builders say measure twice, cut once?\"",
+   "watch": [
+    {
+     "see": "Gets the same number as the other person, or a quarter inch apart.",
+     "means": "Your child may measure well.",
+     "next": "Ask, \"Would this chair fit under that table? How do you know?\""
+    },
+    {
+     "see": "Reads from the wrong end.",
+     "means": "The two ends look alike.",
+     "next": "Ask, \"Which number is next to the end where you started?\""
+    },
+    {
+     "see": "Takes centimeters for inches.",
+     "means": "Many rulers have both.",
+     "next": "Find the word or the smaller spaces."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "part": "Which part is it? Tap one. Then tap the check mark.",
+  "part.why": "Each part is shaped for its own job.",
+  "part.claw": "The claw slides under the head of a nail and lifts it like a lever.",
+  "part.face": "The face is the flat part of the hammer that meets the nail.",
+  "part.tip": "The tip fills the slot or the cross and turns the screw.",
+  "part.jaws": "The jaws close when you squeeze the handles, and hold things tight.",
+  "part.wheel": "The small wheel moves one side of the wrench until it fits the nut.",
+  "part.hook": "The hook holds on to the edge, so that you can pull the tape alone.",
+  "part.lock": "The lock keeps the tape out, so that you can let go and read.",
+  "part.bubble": "Air is lighter than the liquid and goes to the higher side.",
+  "tool-safe.head": "What do you do? Tap one. Then tap the check mark.",
+  "tool-safe.head.why": "The head can fly off.",
+  "tool-safe.small": "What does the grown-up need? Tap one. Then tap the check mark.",
+  "tool-safe.small.why": "A tip that is too small slips and chews the screw.",
+  "tool-safe.hand": "What is the safe way? Tap one. Then tap the check mark.",
+  "tool-safe.hand.why": "Then nobody takes hold of the sharp end.",
+  "tool-safe.nail": "What do you do? Tap one. Then tap the check mark.",
+  "tool-safe.nail.why": "A hammer can miss, and chips can fly. The grown-up lets go of the nail when it stands alone.",
+  "tool-safe.wall": "Who puts the nail in? Tap one. Then tap the check mark.",
+  "tool-safe.wall.why": "Wires and pipes can run behind a wall. Tape holds a drawing just as well.",
+  "tool-safe.heavy": "Which one is right? Tap one. Then tap the check mark.",
+  "tool-safe.heavy.why": "A heavy hammer bends a thin nail and is hard to aim.",
+  "tool-safe.eyes": "Who needs safety glasses? Tap one. Then tap the check mark.",
+  "tool-safe.eyes.why": "A chip of metal does not ask who holds the hammer. You stay out until the work is over.",
+  "tool-safe.done": "Where do the tools go? Tap one. Then tap the check mark.",
+  "tool-safe.done.why": "Somebody could step on them, and small children put nails in the mouth.",
+  "tool-safe.plumb": "What is the word for that? Tap one. Then tap the check mark.",
+  "tool-safe.plumb.why": "Level is flat like still water. Plumb is straight up and down, like a string with a weight."
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "title": "Feeling anxious",
+ "intro": "Anxious means worried and uneasy about something that might happen. A worried thought can sound certain and still be a guess, and some worries are about something real that a grown-up needs to act on.",
+ "errors": {
+  "takes-a-thought-for-a-fact": {
+   "means": "A thought that says \"will\" may sound like news to the child.",
+   "next": "Ask, \"Has that day come yet?\""
+  },
+  "takes-a-fact-for-a-thought": {
+   "means": "The child may think that worry signs in the body are not real.",
+   "next": "Say, \"The stomach ache is real. Let us find out what it is about.\""
+  },
+  "thinks-once-means-again": {
+   "means": "The child may expect it to happen again.",
+   "next": "Say, \"It was so then. Next time is not here yet. If it keeps happening, tell me and we change something.\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "is-was-might": {
+   "title": "Has, is or might",
+   "about": "Checks whether the child can tell what happened or is happening from what only might happen."
+  },
+  "take-the-worry-apart": {
+   "title": "Take the worry apart",
+   "materials": "Paper with three boxes: me, someone else, wait and see",
+   "setup": "Say: {who} is worried and thinks, \"{worry}\"",
+   "say": "Ask, \"What can {who} do? What can someone else do? What can nobody know or change?\" The child puts ideas in the boxes. For me: {me}. For someone else: {other}. Wait and see: {wait}. Then ask, \"Which one thing first?\"",
+   "watch": [
+    {
+     "see": "Puts something in each box.",
+     "means": "The child sees a worry in parts.",
+     "next": "Ask, \"What could {who} do while waiting?\""
+    },
+    {
+     "see": "Puts all of it on {who}.",
+     "means": "The child may feel that everything is their own job.",
+     "next": "Ask, \"What is a grown-up there for?\""
+    },
+    {
+     "see": "Says \"Just do not think about it.\"",
+     "means": "That is hard to do for anyone.",
+     "next": "Ask, \"What could {who} do in its place?\""
+    },
+    {
+     "see": "Says it will all go well.",
+     "means": "That is kind, and nobody can promise it.",
+     "next": "Say, \"Maybe. And if not, what then?\""
+    },
+    {
+     "see": "Puts an idea in another box than ours.",
+     "means": "The boxes can overlap.",
+     "next": "Ask for the reason. A good reason is enough."
+    }
+   ],
+   "values": {
+    "show her round, tell the teacher she is new": "show her around, tell the teacher she is new"
+   }
+  },
+  "steps-for-pip": {
+   "title": "Small steps",
+   "materials": "Six slips of paper and a pencil",
+   "setup": "Say: {who} would like to {goal}, and is scared of it. Nobody will make {who} do it.",
+   "say": "Ask for steps from very easy to the whole thing, one on each slip, written or drawn, then laid in order. If stuck, offer this first one: {first}. Ask, \"Which step would {who} start with? Who goes along? What if a step is too big?\" For the last: make it smaller, or stay at the step before.",
+   "watch": [
+    {
+     "see": "Makes small steps and keeps a way back.",
+     "means": "The child sees that a fear can be met bit by bit.",
+     "next": "Ask, \"How would {who} know it is time for the next one?\""
+    },
+    {
+     "see": "Jumps from the first step to the last.",
+     "means": "The middle may be hard to picture.",
+     "next": "Ask, \"What comes just before that?\""
+    },
+    {
+     "see": "Says {who} should just do it.",
+     "means": "That works for some people, not for all.",
+     "next": "Ask, \"What if it is too much?\""
+    },
+    {
+     "see": "Says {who} need not do it at all.",
+     "means": "That may be right.",
+     "next": "Ask, \"Does {who} want to? If yes, what would make it easier?\""
+    },
+    {
+     "see": "Starts to talk about a fear of their own.",
+     "means": "The story came close.",
+     "next": "Listen. Ask if the child wants steps too, and let the child decide on each one."
+    }
+   ],
+   "safety": "This is a story. In real life, take no step without the child's yes. Never plan steps toward a person or place that has hurt the child. A child who has been hurt needs to tell a grown-up they trust."
+  },
+  "a-place-for-worries": {
+   "title": "A place for worries",
+   "materials": "{thing}, slips of paper and a pencil",
+   "setup": "Choose a calm time {when}, not right before sleep. First put in a small worry of your own, one that is fit for the child to hear.",
+   "say": "\"A worry can go in here, written, drawn or only whispered. Do you want to put one in? Shall I read it, or is it yours alone?\" Once a week, if the child wants, take them out together. Ask which are over, which need a plan and which can go in the bin.",
+   "watch": [
+    {
+     "see": "Puts one in and wants to talk.",
+     "means": "The child wants company with it.",
+     "next": "Listen first. Then ask, \"Do you want ideas, or just to tell me?\""
+    },
+    {
+     "see": "Puts one in and keeps it private.",
+     "means": "The child may only need a place for it.",
+     "next": "Say, \"You can always show me. If it is about someone hurting you, please do.\""
+    },
+    {
+     "see": "Puts in none.",
+     "means": "There may be no worry, or not now.",
+     "next": "That is fine. Leave it standing there."
+    },
+    {
+     "see": "Has the same worry week after week, or worries keep the child from sleep, food, school or play.",
+     "means": "This is more than a passing worry.",
+     "next": "Talk to the child's doctor, and to the teacher if it is about school."
+    },
+    {
+     "see": "Has a sore stomach or headache again and again.",
+     "means": "Worry can do that, and so can illness.",
+     "next": "Talk to the child's doctor."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "Says they want to die, or want to hurt themselves.",
+     "means": "Some young children do say this. It does not always mean what an adult would mean. Always take it seriously, also when it seems a joke.",
+     "next": "If your child has hurt themselves or is in danger now, call 911 or go to the emergency room now. If your child may have swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if your child is hard to wake, has a seizure or struggles to breathe. Then stay calm and keep your child with you. Do not leave your child alone. Say, \"I am glad you told me. I will help you.\" Ask once, calmly, in plain words: \"What do you mean? What made you feel like that?\" Do not say, \"You do not mean that.\" In the US, call or text 988, day or night, for advice as a parent or carer. Call your child's doctor today. With your child beside you, or with another grown-up's help, put out of reach all medicines, cleaning products, sharp things, cords, ropes and belts. Guns: keep them out of the home if possible. If not, keep them unloaded and locked, with the bullets locked apart."
+    }
+   ],
+   "safety": "Do not read in secret, unless you fear that the child is in danger. Nobody is made to share, least of all in a group.",
+   "values": {
+    "a box with a lid": "A box with a lid",
+    "an envelope": "An envelope",
+    "a notebook": "A notebook"
+   }
+  },
+  "what-would-help-to-hear": {
+   "title": "What would help to hear?",
+   "materials": "Nothing",
+   "setup": "Say: {who} is worried about {what}. A friend says, \"{says}\"",
+   "say": "Ask, \"How might that sound to {who}?\" Then, \"What could the friend say or ask instead?\" One way: \"{better}\" Ask, \"Why might that be easier to hear?\"",
+   "watch": [
+    {
+     "see": "Finds words that take the worry seriously.",
+     "means": "The child hears it from the other side.",
+     "next": "Ask, \"What would you like to hear?\""
+    },
+    {
+     "see": "Likes the friend's words.",
+     "means": "People differ. It may work for the child.",
+     "next": "Say, \"Good to know. {who} might like another kind.\""
+    },
+    {
+     "see": "Wants to fix it.",
+     "means": "That can help too.",
+     "next": "Ask, \"How would you find out if {who} wants that?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "when": "Has this happened, is it happening now, or might it happen? Tap one. Then tap the check mark.",
+  "when.past": "It is over. It does not tell for sure what comes next.",
+  "when.now": "It is going on right at this moment.",
+  "when.may": "Nobody knows yet. It may happen or not.",
+  "when.sure": "It sounds sure, but that day has not come yet. It is a worried guess."
+ }
+}

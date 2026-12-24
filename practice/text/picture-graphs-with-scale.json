@@ -1,0 +1,140 @@
+{
+ "title": "Picture graphs with a scale",
+ "intro": "Your child is learning to use a key, so that one picture stands for several things. With large numbers, one picture for each thing takes too much room.",
+ "errors": {
+  "counts-the-pictures": {
+   "means": "Your child may not be looking at what one star is worth.",
+   "next": "Point to the key and ask, \"How many does one star stand for?\""
+  },
+  "one-picture-off": {
+   "means": "Your child may have lost count.",
+   "next": "Count the stars again, with a finger on each."
+  },
+  "reads-the-wrong-row": {
+   "means": "Your child may be slipping a row up or down on the way across.",
+   "next": "Put a finger under the row and go across."
+  },
+  "leaves-a-row-out": {
+   "means": "Your child may be skipping a row.",
+   "next": "Tick each row when it is added."
+  },
+  "forgets-the-half-picture": {
+   "means": "Your child may only be looking at whether the key fits in.",
+   "next": "Take away what the whole pictures show. Ask, \"What is left? Is it half of the key?\""
+  },
+  "says-it-cannot-be-drawn": {
+   "means": "Your child may have slipped while counting up by the key.",
+   "next": "Count up by the key and write each number."
+  },
+  "overlooks-an-odd-rest": {
+   "means": "Your child may stop when it is nearly right.",
+   "next": "Ask, \"How many are left over? Is that just half of the key?\""
+  }
+ },
+ "tasks": {
+  "add-up-the-graph": {
+   "title": "Add up the graph",
+   "about": "This checks whether your child can read rows with a key and add them."
+  },
+  "does-it-come-out": {
+   "title": "Does it come out?",
+   "about": "This checks whether your child can tell if a number comes out in whole pictures, with a half, or not at all."
+  },
+  "draw-it-twice": {
+   "title": "Draw it twice",
+   "materials": "You need two sheets of paper and a pencil.",
+   "setup": "Write this table of votes: {d}.",
+   "say": "Your child draws the first graph with one small circle for each vote, then a second one where one circle is {k} votes. Ask, \"What is different? What is the same? Which took longer? Which can you read more quickly?\" Then ask, \"If a friend sees only the second graph, what must be written on it?\" Answer: {a}. The votes are the same.",
+   "watch": [
+    {
+     "see": "Says the votes stay, only the pictures are fewer.",
+     "means": "Your child may see what a key does.",
+     "next": "Ask, \"What would the longest row be with a key twice as large?\""
+    },
+    {
+     "see": "Makes the second graph by taking pictures away here and there.",
+     "means": "Your child may think fewer pictures mean fewer votes.",
+     "next": "Ring the circles of the first graph in groups of {k}. Each ring is one new circle."
+    },
+    {
+     "see": "Forgets the key on the second graph.",
+     "means": "The one who draws knows it.",
+     "next": "Ask, \"How would a friend know that a circle is not one vote?\""
+    },
+    {
+     "see": "Likes the first one better, because you can count it.",
+     "means": "That is fair for small numbers.",
+     "next": "Ask, \"And with 200 votes?\""
+    }
+   ]
+  },
+  "the-number-that-does-not-fit": {
+   "title": "A number that won't fit",
+   "materials": "You need paper and a pencil.",
+   "setup": "Write the key: one picture is {k} people.",
+   "say": "Say, \"This row must show {n} people.\" Ask, \"How many pictures do you draw? What is left over? What could we do with it?\" Let your child find more than one way. Ask, \"Which way would you choose if people must know the exact number? And if they only want a quick look?\" Answer: {q}. You can use another key, such as {b}, or write the number at the end of the row.",
+   "watch": [
+    {
+     "see": "Finds two ways and says when each is good.",
+     "means": "Your child weighs up exact against quick.",
+     "next": "Ask, \"How would you tell the reader that it is rounded?\""
+    },
+    {
+     "see": "Draws a half picture, though the rest is not half of the key.",
+     "means": "This is close, but it tells another number.",
+     "next": "Ask, \"What does your row say now, as a number?\""
+    },
+    {
+     "see": "Cuts the picture into small parts, such as fifths.",
+     "means": "The idea is right, but it is hard to draw and to read.",
+     "next": "Ask, \"Could you tell this part from that one from across the table?\""
+    },
+    {
+     "see": "Leaves the rest out without a word.",
+     "means": "Then the graph says something that is not so.",
+     "next": "Ask, \"What would you write below it, so that it stays true?\""
+    }
+   ],
+   "values": {
+    "a key of 1, or round to 15 and write: about": "a key of 1, or you can round to 15 and write the word about",
+    "a key of 2, or round to 35 or 30 and write: about": "a key of 2, or you can round to 35 or 30 and write the word about",
+    "a key of 1, or round to 24 or 22 and write: about": "a key of 1, or you can round to 24 or 22 and write the word about"
+   }
+  },
+  "a-week-in-pictures": {
+   "title": "A week in pictures",
+   "materials": "You need paper on a wall or door, a pencil and a clock.",
+   "setup": "For five days, at the same time each day, count {w}. Write the number for each day. Days with nothing count too, as 0.",
+   "say": "After five days ask, \"What is the largest number? Which key gives no more than ten pictures in a row?\" Your child draws the graph, with a key, the names of the days and a title. Ask, \"What does it show? What might be the reason for the high and the low days? What would you see if you did it again next week?\"",
+   "watch": [
+    {
+     "see": "Chooses the key after looking at all the numbers.",
+     "means": "Your child plans from the data.",
+     "next": "Ask, \"Which day was hard to draw? Why?\""
+    },
+    {
+     "see": "The numbers are so small that no key is needed.",
+     "means": "Then one picture for one thing is best.",
+     "next": "Ask, \"When would you need a key?\""
+    },
+    {
+     "see": "A day is missing.",
+     "means": "It happens, and a gap is not a 0.",
+     "next": "Ask, \"How can the graph show that nobody counted?\""
+    },
+    {
+     "see": "Is sure about the reason for a high day.",
+     "means": "It may be so, but the graph does not say why.",
+     "next": "Ask, \"How could you find out?\""
+    }
+   ],
+   "safety": "For birds, look from inside, and touch and feed none. Keep the window closed or your child away from an open one. Screens do not stop a fall."
+  }
+ },
+ "lines": {
+  "fits": "Can you draw this number? Tap one. Then tap the check mark.",
+  "fits.clean": "Count up by the key. You land exactly on the number.",
+  "fits.half": "Count up by the key. What is left over is just half of the key.",
+  "fits.no": "Count up by the key. Something is left over, and it is not half of the key."
+ }
+}

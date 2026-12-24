@@ -1,0 +1,170 @@
+{
+ "title": "First fractions",
+ "intro": "Your child is learning that one half is one of 2 equal parts and one quarter (also called one fourth) is one of 4, and how to write them. More equal parts of the same whole means smaller parts, and half of a big thing is more than half of a small one.",
+ "errors": {
+  "compares-the-two-parts": {
+   "means": "Your child may be setting colored parts against white parts.",
+   "next": "Count all the parts first and write that number at the bottom."
+  },
+  "counts-the-white-parts": {
+   "means": "Your child may not see which parts are meant.",
+   "next": "Touch the colored parts and count them."
+  },
+  "upside-down": {
+   "means": "Your child may know both numbers but not their places.",
+   "next": "Say, \"Bottom, all the equal parts. Top, the colored ones.\""
+  },
+  "bigger-bottom-is-bigger": {
+   "means": "Your child may be going by the bottom numbers alone.",
+   "next": "Draw two bars of the same size, cut one into each number of parts and compare one part of each."
+  },
+  "mixes-more-and-less": {
+   "means": "Your child may have missed the word more or less.",
+   "next": "Read the question again together."
+  },
+  "counts-the-parts-only": {
+   "means": "Your child may count the parts without looking at their size.",
+   "next": "Ask, \"Would you be happy with any of these pieces?\""
+  },
+  "counts-the-cuts": {
+   "means": "Your child may be counting the lines instead of the parts.",
+   "next": "Point to each part and count."
+  },
+  "miscounts-the-parts": {
+   "means": "Your child may have lost count, or looked only for equal parts.",
+   "next": "Count the parts aloud, with a finger on each."
+  }
+ },
+ "tasks": {
+  "how-much-is-colored": {
+   "title": "How much is colored",
+   "about": "This checks whether your child can write what part of a shape is colored."
+  },
+  "which-is-more": {
+   "title": "Which is more",
+   "about": "This checks whether your child can tell which of two fractions of the same whole is more or less."
+  },
+  "how-many-little-cups": {
+   "title": "Fill with little cups",
+   "materials": "Measuring cups, {small} and {big}, a bowl of water and a tray or a sink. Use plastic or metal cups, not glass.",
+   "setup": "Set the empty cups side by side on the tray. Read the marks aloud: {small}, {big}.",
+   "say": "\"How many of the small one will fill the big one? Guess first and tell me why.\" Fill, level each time and count. The answer: {n}. Then ask, \"What does the mark on the small cup tell you?\"",
+   "watch": [
+    {
+     "see": "Guesses {n} and tells why.",
+     "means": "Your child may already join the name to the number of parts.",
+     "next": "Ask, \"How many would fill two of the big ones?\""
+    },
+    {
+     "see": "Guesses wrong and counts right.",
+     "means": "Trying is the way to find out.",
+     "next": "Ask, \"What would you say now, if we did it again?\""
+    },
+    {
+     "see": "Counts one too many or too few.",
+     "means": "Small spills and half-full cups do that.",
+     "next": "Pour once more, each cup just full."
+    },
+    {
+     "see": "Thinks the cup with the larger number in its mark holds more.",
+     "means": "Your child may be going by the number.",
+     "next": "Stand the cups side by side and ask, \"Which one is smaller?\""
+    }
+   ],
+   "safety": "Water: stay beside your child, empty the bowl straight after and wipe the floor.",
+   "values": {
+    "the 1/4 cup": "the 1/4 cup",
+    "the 1/2 cup": "the 1/2 cup",
+    "the 1 cup": "the 1 cup",
+    "the 1/3 cup": "the 1/3 cup"
+   }
+  },
+  "is-it-the-same-amount": {
+   "title": "Is it as much",
+   "materials": "Scissors and two toys. Also {two}.",
+   "setup": "{do}. Give one part to each toy.",
+   "say": "\"One toy got {a}, and the other got {b}. Did both get the same amount of paper? How can we find out?\" Lay one part on the other, cutting and moving bits if need be. The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Looks at the whole sheets as well as the parts.",
+     "means": "Your child may see that a fraction belongs to its whole.",
+     "next": "Ask, \"When is half of mine as much as half of yours?\""
+    },
+    {
+     "see": "Goes by the words alone.",
+     "means": "Your child may think the word tells the amount.",
+     "next": "Lay the parts on each other."
+    },
+    {
+     "see": "Goes by the look alone.",
+     "means": "The look can fool anyone.",
+     "next": "Cover one part with the other, bit by bit."
+    },
+    {
+     "see": "Says it is unfair.",
+     "means": "{fair}",
+     "next": "{fairn}"
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down.",
+   "values": {
+    "a sheet of printer paper and a sheet half that size": "a sheet of printer paper and a sheet half that size",
+    "two paper squares of the same size": "two paper squares of the same size",
+    "two paper strips of the same size": "two paper strips of the same size",
+    "fold and cut each in half": "Fold and cut each sheet in half",
+    "cut one into two rectangles, the other corner to corner": "Cut one into two rectangles and the other corner to corner",
+    "cut one into halves, the other into quarters": "Cut one into halves and the other into quarters",
+    "half of a square, a rectangle": "half of a square, which is a rectangle",
+    "half of the other square, a triangle": "half of the other square, which is a triangle",
+    "no: both are halves, but of different wholes; the half of the big sheet is more": "no. Both are halves, but of different wholes, and the half of the big sheet is more",
+    "yes: to show it, stand the triangle on one of its two equal sides, cut it straight across, halfway up, and turn the small tip round beside the rest: together they cover the rectangle": "yes. To show it, stand the triangle on one of its two equal sides. Cut it straight across, halfway up, and turn the small tip around beside the rest. Together they cover the rectangle",
+    "yes: two quarters laid end to end are as long as one half": "yes. Two quarters laid end to end are as long as one half",
+    "no: the quarter is smaller; it takes two to make a half": "no. The quarter is smaller, and it takes two to make a half",
+    "a fair remark: the amounts differ": "That is a fair remark, since the amounts differ.",
+    "may go by the look or by the number of parts: the amounts are the same": "Your child may be going by the look or the number of parts. The amounts are the same.",
+    "ask: what would make it fair?": "Ask, \"What would make it fair?\"",
+    "lay the parts on each other once more: does anything stick out?": "Lay the parts on each other once more and ask, \"Does anything stick out?\""
+   }
+  },
+  "right-or-not-show-me": {
+   "title": "Right or not",
+   "materials": "Two paper strips of the same size, scissors and a pencil.",
+   "setup": "You or a toy will say it. Give no hint with your face.",
+   "say": "The toy says, \"{says}.\" Ask, \"Is that right? Show it with the strips.\" Only if your child says it is not, ask, \"How would you say it so that it is right?\" The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Shows it by folding or cutting, then tells.",
+     "means": "Your child may have a reason as well as a rule.",
+     "next": "Ask your child to make up a sentence for you to judge."
+    },
+    {
+     "see": "Says right or wrong and gives no reason.",
+     "means": "It could be a guess, since there are only two answers.",
+     "next": "Ask, \"How would you show that to somebody who does not believe you?\""
+    },
+    {
+     "see": "Uses other words, such as fourth for quarter, or bits for parts.",
+     "means": "That is just as right.",
+     "next": "Go on."
+    },
+    {
+     "see": "Is taken in by the numbers.",
+     "means": "This is common at the start.",
+     "next": "Fold one strip in 2 and one in 4, then lay one part on the other."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down.",
+   "values": {
+    "not right: cutting into 4 makes smaller parts than cutting into 2": "not right, because cutting into 4 makes smaller parts than cutting into 2",
+    "not right: halves are the same size": "not right, because halves are the same size",
+    "right: more equal parts, smaller parts": "right, because more equal parts means smaller parts",
+    "right: laid end to end they are as long as one half": "right, because laid end to end they are as long as one half",
+    "not right: the four parts fit back on the same strip": "not right, because the four parts fit back on the same strip"
+   }
+  },
+  "cut-it-fairly": {
+   "title": "Cut it fairly",
+   "about": "This checks whether your child can find the shape cut into the right number of equal parts."
+  }
+ }
+}

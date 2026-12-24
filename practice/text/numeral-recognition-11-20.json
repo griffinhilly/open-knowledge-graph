@@ -1,0 +1,190 @@
+{
+ "title": "Reading numbers 11 to 20",
+ "intro": "Your child is learning that two digits side by side make one number. In 11 to 19 the 1 on the left stands for one ten, and in 20 the 2 stands for two tens. Many names say the small part first though it is written second, and 14 and 41 are different numbers.",
+ "errors": {
+  "swaps-the-digits": {
+   "means": "Your child may be writing it in the order it is heard, such as four first for fourteen.",
+   "next": "Build a ten and the extra ones, and say that the ten goes first."
+  },
+  "hears-only-the-ones": {
+   "means": "Your child may be hearing the small number, such as four, and missing the teen.",
+   "next": "Say both names one after the other, such as four, fourteen, and show both amounts."
+  },
+  "another-teen": {
+   "means": "Your child may know it is a teen and not yet which one.",
+   "next": "Use two cards only and look at the digit on the right."
+  },
+  "next-door-number": {
+   "means": "Your child may not know this one yet, or may be going by where it comes in the count.",
+   "next": "Lay the cards out in order, then mix them and find one at a time."
+  },
+  "number-not-known": {
+   "means": "Your child may not know this number name yet, or may be guessing.",
+   "next": "Use two teen numbers only, one card each, and say each name while your child touches it."
+  }
+ },
+ "tasks": {
+  "fill-ten-first": {
+   "title": "Fill ten first",
+   "materials": "A card with {n}, {n} {things} and about five spare, and large paper, or sheets taped together, with two big frames drawn on it, each two rows of five boxes.",
+   "setup": "Put the card face up in front of your child. Do not say the number.",
+   "say": "\"Build this number. Put one thing in each box, and fill one frame first.\" Then, \"What is this number called? Where is the ten?\" The answer is {name}: {parts}.",
+   "watch": [
+    {
+     "see": "Builds it, names it and shows the full frame as the ten.",
+     "means": "Your child may link the two digits to the amount.",
+     "next": "Ask what would change for one more."
+    },
+    {
+     "see": "Puts out {ones}, one group for each digit.",
+     "means": "Your child may be reading two small numbers side by side. This is common.",
+     "next": "Say the name, count out that many, then look at the card again."
+    },
+    {
+     "see": "Builds it right by counting from one and does not see the ten.",
+     "means": "The amount is there. The ten is a new idea.",
+     "next": "Cover the full frame with a towel and ask how many are under it."
+    },
+    {
+     "see": "Knows the number and loses the count.",
+     "means": "There are many things to keep track of.",
+     "next": "Fill the first frame together and let your child do the rest."
+    },
+    {
+     "see": "Does not know the number.",
+     "means": "It may be new.",
+     "next": "Say its name, build it together and look at the card last."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use big blocks or socks, and draw the boxes to fit."
+  },
+  "sounds-like-looks-like": {
+   "title": "Which one did I say?",
+   "materials": "Four number cards, big and dark, with a line under each number to show which way up: {n}, {swap}, {ty} and {t}.",
+   "setup": "Mix the cards and put them the right way up for your child. Keep your eyes on your child and off the cards.",
+   "say": "Say clearly, \"Find {name}.\" Mix again and ask once more. Then hold up {n} and ask, \"How did you know it was not {swap}?\"",
+   "watch": [
+    {
+     "see": "Finds {n} both times.",
+     "means": "Your child may know how it is written.",
+     "next": "Ask for {t} next."
+    },
+    {
+     "see": "Picks {swap}.",
+     "means": "Your child may be going by the digits and not their order.",
+     "next": "Build {n} as a ten and some more. The ten is written first."
+    },
+    {
+     "see": "Picks {ty}.",
+     "means": "The two names can sound alike.",
+     "next": "Say both names slowly, with a clear end. Try another day."
+    },
+    {
+     "see": "Picks {t}.",
+     "means": "Your child may know the kind of number and not this one yet.",
+     "next": "Compare only the digits on the right."
+    },
+    {
+     "see": "Counts up under their breath to find it.",
+     "means": "Your child may know it by its place in the count.",
+     "next": "It is a good way. Mix in cards that are not in order."
+    }
+   ]
+  },
+  "under-the-digit": {
+   "title": "Hide the zero",
+   "materials": "A strip of paper with 10 written on it, and a small piece of paper with {o} on it, just big enough to cover the 0. Have up to 19 big blocks near, if you want them.",
+   "setup": "Show the strip and say \"ten\". Put the {o} beside it and say, \"Ten and {o}.\"",
+   "say": "Slide the {o} on top of the 0. \"What number is it now?\" Then, \"What is hiding under the {o}? So what does the 1 mean?\" Lift it and look. The answer is {name}. The 0 of ten is hiding, and the 1 still means one ten.",
+   "watch": [
+    {
+     "see": "Names it and says that the ten is still in there.",
+     "means": "Your child may see the 1 as a ten.",
+     "next": "Let your child make one for you to read."
+    },
+    {
+     "see": "Names it and says the 1 is just one.",
+     "means": "Your child reads it well. What the 1 stands for takes longer.",
+     "next": "Lay ten blocks and {o} more under the strip."
+    },
+    {
+     "see": "Reads two numbers: one, {o}.",
+     "means": "Your child may see two numbers side by side.",
+     "next": "Slide it off and on: \"Ten and {o}, together {name}.\""
+    },
+    {
+     "see": "Likes sliding it on and off.",
+     "means": "Your child is finding out.",
+     "next": "Say the name each time it lands."
+    }
+   ],
+   "safety": "The small piece of paper is not for a child who mouths things. Blocks can be a choking risk for a child under 3 or one who mouths things, so use big ones."
+  },
+  "toy-wrote-what-it-heard": {
+   "title": "Toy wrote what it heard",
+   "materials": "Paper, a dark crayon and a sock or soft toy to be Toy.",
+   "setup": "Toy is learning to write numbers. Write {wrote} for Toy, and leave space beside it.",
+   "say": "Toy says, \"That is {name}!\" Ask, \"Is there something to mend?\" Your child says or shows how it should be, and you may do the writing. Then ask, \"Why did Toy write it like that?\" The answer is {right}. {why}.",
+   "watch": [
+    {
+     "see": "Mends it and tells why Toy got muddled.",
+     "means": "Your child may know that a number is not always written the way it sounds.",
+     "next": "Let your child make a muddle for you to mend."
+    },
+    {
+     "see": "Mends it and cannot say why.",
+     "means": "Your child knows the look.",
+     "next": "Say the name slowly together and ask which part you hear first."
+    },
+    {
+     "see": "Says Toy is right.",
+     "means": "The ear says so too. This is common.",
+     "next": "Build the number with a full ten and write it beside Toy's."
+    },
+    {
+     "see": "Says it is wrong and writes another wrong one.",
+     "means": "Your child knows that something is off.",
+     "next": "Find the number on a calendar and compare."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "numbers-with-a-job": {
+   "title": "Numbers at work",
+   "materials": "{place}.",
+   "setup": "Look at it together first and talk about what the numbers are for.",
+   "say": "\"Can you find {n}?\" Then, \"How did you find it?\" Then your child finds a number for you to read.",
+   "watch": [
+    {
+     "see": "Goes nearly straight to it.",
+     "means": "Your child may know its look, or about where it belongs.",
+     "next": "Ask for one that is not near it."
+    },
+    {
+     "see": "Counts along from one.",
+     "means": "Your child is using the order, which is a good way.",
+     "next": "Start your child at 10 and say, \"Go on from here.\""
+    },
+    {
+     "see": "Finds a number with the same digits the other way around, or with only one of them.",
+     "means": "Your child may be looking at one digit at a time.",
+     "next": "Write {n} on paper and hold it beside."
+    },
+    {
+     "see": "Finds something more interesting.",
+     "means": "Looking at numbers in the world is the point.",
+     "next": "Ask, \"What does that number tell us?\""
+    }
+   ],
+   "safety": "If you use a tape measure, use a cloth or paper one, not metal. Never put it around a neck, and put it away after."
+  },
+  "hear-a-teen": {
+   "title": "Hear a teen number",
+   "about": "Your child hears a number from 12 to 19 and taps the way it is written."
+  },
+  "hear-it-near-neighbors": {
+   "title": "Tell neighbor numbers apart",
+   "about": "The choices are numbers next to each other, from 11 to 20, and your child taps the one they hear."
+  }
+ }
+}

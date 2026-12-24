@@ -1,0 +1,11 @@
+{
+ "id": "counting-to-five",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"He said more number words than there were apples — he didn't match one number word to each apple\"",
+   "new": "    - \"He said more number words than there were apples\"",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

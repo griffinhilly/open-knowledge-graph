@@ -1,0 +1,418 @@
+{
+ "topic": "watercolor-techniques",
+ "understand": {
+  "through": "watercolor is see-through; the white of the paper is the lightest light, so white places are saved, not painted later",
+  "edges": "on wet paper color spreads and edges get soft; on dry paper it stays where the brush went",
+  "layers": "a new layer over a dry one makes it darker and shifts its color",
+  "lift": "dry watercolor can often be lifted a little with a damp brush; how much depends on paint and paper; it seldom gets back to white"
+ },
+ "can": {
+  "edge": {
+   "claim": "recognize",
+   "does": "chooses wet or dry paper for an effect"
+  },
+  "wash": {
+   "claim": "produce",
+   "does": "lays an even wash and one that fades"
+  },
+  "white": {
+   "claim": "explain",
+   "does": "compares three ways to get a light place"
+  },
+  "glaze": {
+   "claim": "transfer",
+   "does": "predicts what a see-through layer does to another"
+  },
+  "wait": {
+   "claim": "explain",
+   "does": "shows what a wet drop does at different stages of drying"
+  }
+ },
+ "errors": {
+  "expects-sharp-on-wet": {
+   "looks": "takes dry paper for a soft effect",
+   "suggests": "may not have seen how color runs on wet paper",
+   "next": "put one dot on wet and one on dry paper"
+  },
+  "expects-soft-on-dry": {
+   "looks": "takes wet paper for a sharp effect",
+   "suggests": "may think that watercolor always runs",
+   "next": "draw one thin line on wet and one on dry paper"
+  }
+ },
+ "lines": {
+  "wet-or-dry": "which paper gives this effect most easily?",
+  "wet-or-dry.wet": "water in the paper lets the color spread, so edges get soft",
+  "wet-or-dry.dry": "on dry paper the color stays where the brush went, so edges stay sharp"
+ },
+ "tasks": [
+  {
+   "id": "wet-paper-or-dry",
+   "can": "edge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "wet-or-dry",
+    "groups": {
+     "wet": "Paint on wet paper",
+     "dry": "Paint on dry paper"
+    },
+    "items": [
+     {
+      "t": "Fog that fades into the hills",
+      "g": "wet",
+      "e": {
+       "dry": "expects-sharp-on-wet"
+      }
+     },
+     {
+      "t": "Two colors that run into each other",
+      "g": "wet",
+      "e": {
+       "dry": "expects-sharp-on-wet"
+      }
+     },
+     {
+      "t": "A cloud with no clear border",
+      "g": "wet",
+      "e": {
+       "dry": "expects-sharp-on-wet"
+      }
+     },
+     {
+      "t": "A blurred evening sky",
+      "g": "wet",
+      "e": {
+       "dry": "expects-sharp-on-wet"
+      }
+     },
+     {
+      "t": "Color that spreads outward by itself",
+      "g": "wet",
+      "e": {
+       "dry": "expects-sharp-on-wet"
+      }
+     },
+     {
+      "t": "A far forest that looks out of focus",
+      "g": "wet",
+      "e": {
+       "dry": "expects-sharp-on-wet"
+      }
+     },
+     {
+      "t": "The hazy glow around a street lamp",
+      "g": "wet",
+      "e": {
+       "dry": "expects-sharp-on-wet"
+      }
+     },
+     {
+      "t": "Smoke that melts into the air",
+      "g": "wet",
+      "e": {
+       "dry": "expects-sharp-on-wet"
+      }
+     },
+     {
+      "t": "A blush of pink that fades to nothing",
+      "g": "wet",
+      "e": {
+       "dry": "expects-sharp-on-wet"
+      }
+     },
+     {
+      "t": "A reflection that blurs in the pond",
+      "g": "wet",
+      "e": {
+       "dry": "expects-sharp-on-wet"
+      }
+     },
+     {
+      "t": "The thin wires between two poles",
+      "g": "dry",
+      "e": {
+       "wet": "expects-soft-on-dry"
+      }
+     },
+     {
+      "t": "Bricks with a clear border around each",
+      "g": "dry",
+      "e": {
+       "wet": "expects-soft-on-dry"
+      }
+     },
+     {
+      "t": "Whiskers on a cat",
+      "g": "dry",
+      "e": {
+       "wet": "expects-soft-on-dry"
+      }
+     },
+     {
+      "t": "The hands of a clock",
+      "g": "dry",
+      "e": {
+       "wet": "expects-soft-on-dry"
+      }
+     },
+     {
+      "t": "Your name in small letters",
+      "g": "dry",
+      "e": {
+       "wet": "expects-soft-on-dry"
+      }
+     },
+     {
+      "t": "A white fence with sharp gaps",
+      "g": "dry",
+      "e": {
+       "wet": "expects-soft-on-dry"
+      }
+     },
+     {
+      "t": "Bare twigs against the sky",
+      "g": "dry",
+      "e": {
+       "wet": "expects-soft-on-dry"
+      }
+     },
+     {
+      "t": "A checkered tablecloth with straight lines",
+      "g": "dry",
+      "e": {
+       "wet": "expects-soft-on-dry"
+      }
+     },
+     {
+      "t": "The thin ropes on a ship’s mast",
+      "g": "dry",
+      "e": {
+       "wet": "expects-soft-on-dry"
+      }
+     },
+     {
+      "t": "A row of windows with crisp corners",
+      "g": "dry",
+      "e": {
+       "wet": "expects-soft-on-dry"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "a-wash-downhill",
+   "can": "wash",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "kind": "the same all the way down",
+      "how": "take new color of the same strength for each stroke"
+     },
+     {
+      "kind": "dark at the top, nearly white at the bottom",
+      "how": "add a little more water to the brush for each stroke"
+     },
+     {
+      "kind": "one color at the top that turns into another at the bottom",
+      "how": "from the middle on, take more and more of the second color"
+     }
+    ]
+   },
+   "materials": "watercolor from a pan or tube | thick paper, taped to a board | a wide, soft brush | clean water, a cloth",
+   "setup": "put a book under the top edge so that the board slopes a little; mix plenty of color first",
+   "ask": "say: we want a rectangle that is {kind} | one stroke across the top; a small bead of paint hangs at its lower edge | the next stroke just touches the bead and pulls it down | {how} | at the end take up the last bead with a dry brush. then hands off until it is dry | ask: where did it get stripes? what was different there?",
+   "watch": [
+    {
+     "see": "mostly even, and your child left it alone",
+     "means": "has the bead and the patience",
+     "next": "try another one of the three kinds"
+    },
+    {
+     "see": "stripes",
+     "means": "the bead dried or the brush was too dry",
+     "next": "more color on the brush, a little faster"
+    },
+    {
+     "see": "goes back into it to mend it",
+     "means": "the commonest trouble",
+     "next": "say: next sheet; look at this one when it is dry"
+    },
+    {
+     "see": "it runs off the paper",
+     "means": "too steep or too wet",
+     "next": "a thinner book, less water"
+    }
+   ],
+   "safety": "paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands after | wipe wet floors"
+  },
+  {
+   "id": "three-ways-to-a-light-place",
+   "can": "white",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pic": "a moon in a night sky"
+     },
+     {
+      "pic": "a white sail on a dark sea"
+     },
+     {
+      "pic": "snow on a roof in the evening"
+     }
+    ]
+   },
+   "materials": "watercolor, one dark color, and white from the box if there is one | thick paper | a brush, clean water, a paper towel",
+   "setup": "three small sheets, each for {pic}",
+   "ask": "one: paint around the light place and leave the paper | two: paint it all dark, let it dry, then paint white or a pale color on top | three: paint it all dark, let it dry, wet the place with clean water, count to ten, press a paper towel on it, twice | ask first: which one will be the lightest? | compare when dry | ask: which one looks like light, which one like mist, which one like chalk? when would you use each? | for you: usually the bare paper is the lightest; how much comes off depends on paint and paper",
+   "watch": [
+    {
+     "see": "says that the light is the paper",
+     "means": "has the main idea of watercolor",
+     "next": "ask: so what do you decide before you start?"
+    },
+    {
+     "see": "the wiped place gets nearly white",
+     "means": "some paints lift well",
+     "next": "say: good to know for this paint; try another color"
+    },
+    {
+     "see": "white from the box covers well",
+     "means": "it is a thicker, chalky paint",
+     "next": "ask: does it look the same as bare paper?"
+    },
+    {
+     "see": "forgets to leave the place free",
+     "means": "happens to everybody",
+     "next": "mark it lightly with a pencil first"
+    }
+   ],
+   "safety": "paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands after | pencils and pens: point down when walking about"
+  },
+  {
+   "id": "stripe-over-stripe",
+   "can": "glaze",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "yellow",
+      "b": "blue",
+      "see": "green"
+     },
+     {
+      "a": "yellow",
+      "b": "red",
+      "see": "orange"
+     },
+     {
+      "a": "red",
+      "b": "blue",
+      "see": "violet, sometimes rather brown"
+     }
+    ]
+   },
+   "materials": "watercolor: {a}, {b} | thick paper | a soft brush, clean water | a cloth",
+   "setup": "your child paints three wide stripes of {a} and lets them dry fully",
+   "ask": "say: now one thin stripe of {b} across all three. what will you see where they cross? | bet, then one soft stroke, no rubbing | usual result: {see} | then on a fresh sheet do the same while {a} is still wet | ask: what is different at the edges? | ask: what if {b} goes first and {a} on top? guess, then try | last: could the crossing ever be lighter than both stripes?",
+   "watch": [
+    {
+     "see": "says no: each layer takes away some light",
+     "means": "has the reason",
+     "next": "ask: so where does the lightest place come from?"
+    },
+    {
+     "see": "the lower stripe smears",
+     "means": "not dry, or rubbed",
+     "next": "wait longer; one stroke only"
+    },
+    {
+     "see": "finds a difference when the order changes",
+     "means": "can happen; some paints cover a little",
+     "next": "note it beside the stripes"
+    }
+   ],
+   "safety": "paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands after"
+  },
+  {
+   "id": "the-drop-that-came-too-late",
+   "can": "wait",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "look": "a flower"
+     },
+     {
+      "look": "a cloud"
+     },
+     {
+      "look": "moss on a stone"
+     }
+    ]
+   },
+   "materials": "watercolor, one strong color | thick paper | a brush, clean water | a clock",
+   "setup": "four squares as big as a playing card, all painted with the same wet color at the same time",
+   "ask": "one drop of clean water into square one at once, into square two when the shine is just going, into square three when it feels dry; none into square four | your child guesses first what each will do | look when all are dry | usual result: at once it spreads softly; when the shine is going it pushes the color out into a rough-edged bloom; on dry paint it leaves a faint ring or little | ask: which one could be {look}? which one would you rather not have in a smooth sky? how do you prevent it?",
+   "watch": [
+    {
+     "see": "names the moment that makes the bloom",
+     "means": "links time and effect",
+     "next": "ask: how can you see that moment? the shine"
+    },
+    {
+     "see": "all look alike",
+     "means": "the paper dried very fast or stayed very wet",
+     "next": "thicker paper; look for the shine from the side"
+    },
+    {
+     "see": "likes the bloom best",
+     "means": "many painters use it",
+     "next": "say: make three on purpose"
+    }
+   ],
+   "safety": "paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands after"
+  }
+ ],
+ "left_out": {
+  "planning a picture in small": "compositional-sketching",
+  "which paper waves": "paper-selection-for-drawing",
+  "scraping white out with a knife": "only for a grown-up"
+ },
+ "sources": [
+  "https://www.watercoloraffair.com/the-truth-about-watercolors/",
+  "https://altenew.com/blogs/the-creative-corner/watercolor-vs-acrylic-a-quick-guide",
+  "https://getty.edu/art/exhibitions/prismatic/watercolor_techniques.html",
+  "https://www.winsornewton.com/blogs/guides/how-to-lift-watercolour",
+  "https://goldenartistcolors.com/justpaint/paper-warping-when-painting-with-acrylics/",
+  "https://www.cpsc.gov/s3fs-public/5015.pdf",
+  "https://acmiart.org/classroom-art-materials-safety"
+ ]
+}

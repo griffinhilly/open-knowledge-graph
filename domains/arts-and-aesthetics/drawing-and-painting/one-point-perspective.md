@@ -25,44 +25,61 @@ status: validated
 # One-Point Perspective
 
 ## Core Idea
-One-point perspective is a system for representing three-dimensional space on a flat surface by converging all receding parallel lines to a single vanishing point on the horizon line. Objects in a scene appear smaller and closer together as they recede toward the vanishing point. This system accurately renders rooms, hallways, roads, and boxes viewed head-on. Understanding where the viewer's eye level falls determines where the horizon line sits, which changes the entire mood and spatial logic of a composition.
+One-point perspective is a way to show depth on flat paper. It fits when you look straight at a wall, down a hallway or down a street. All edges that run straight away from you lead to one point, the vanishing point. That point sits on the horizon line, and this line is as high as your eyes. Upright edges stay upright, and edges from left to right stay level. Things look smaller and closer together the farther away they are.
 
 ## How It's Best Learned
-Draw a horizon line and single vanishing point, then construct a simple box in space by running lines to and from that point. Then draw an interior room or a street with buildings, using the vanishing point to align all edges. Observe real environments and identify the horizon line in them.
+1. Take a printed photo of a hallway or a street. Lay a ruler along the edges that run away from you and draw on. Where do they meet?
+2. Draw a level line through that spot. It is as high as the camera was.
+3. On new paper, draw a level line and a dot on it. Draw a square below the line, to the left or right of the dot. Draw light lines from its corners to the dot. An upright and a level line close the box.
+4. Do the same with a square above the line. Now you see its underside.
+5. Draw a hallway: a small rectangle for the end wall, the dot inside it, and lines from the dot through its four corners out to the edges of the paper. Then add doors.
+6. Stand and sit in a real hallway. What is as high as your eyes?
+
+Not sure which way an edge goes? Walk along it in your head. Away from you goes to the point, up stays upright, sideways stays level. If it looks bent, check the backs of the boxes. They are upright and level like the fronts.
+
+Look at streets from the sidewalk or in photos, with a grown-up. Never stand on a road or on railroad tracks for a picture.
 
 ## Common Misconceptions
-- The vanishing point is not always in the center of the page — it can be far off to one side, creating a dramatic angle.
-- Vertical lines remain perfectly vertical in one-point perspective; only horizontal receding edges converge.
+- Every line goes to the point. Only the edges that run away from you do. Upright stays upright, and sideways stays level.
+- The real edge is level, so I draw it level. Hold a pencil along it in a photo.
+- The point is always in the middle. It can sit anywhere on the line. When it is at the right side, you see more of the left wall.
+- The horizon line is always in the middle of the paper. It is as high as your eyes, and where it lands on the paper depends on what you want to show.
+- Far things only get smaller. The gaps between them shrink too.
+- One point is enough for everything. For a house corner that points at you, you need two.
 
 ## Questions
 
 ```yaml
-- question: "In a one-point perspective drawing of a hallway, what happens to the lines representing the top and bottom edges of the walls as they recede into the distance?"
+- question: "You draw a hallway. Which of these edges stays level?"
   type: multiple-choice
-  options: ["They remain parallel to the horizon line", "They converge toward the single vanishing point", "They curve slightly inward", "They remain vertical"]
-  answer: 1
-  explanation: "In one-point perspective, all horizontal receding edges (those moving away from the viewer) converge to the single vanishing point on the horizon line. This convergence is what creates the illusion of depth. The lines representing where walls meet ceiling and floor recede toward that point."
+  options: ["The top of a door in the left wall", "The place where the right wall meets the floor", "The top of the door in the end wall", "The long edge of a rug that leads down the hall"]
+  answer: 2
+  explanation: "The end wall faces you, so its level edges stay level. The other three run away from you and lead to the vanishing point."
 
-- question: "In one-point perspective, the vanishing point must always be placed at the center of the composition."
+- question: "In a hallway drawing the vanishing point sits close to the right edge. You see more of the left wall than of the right one."
   type: true-false
-  answer: false
-  explanation: "The vanishing point can be placed anywhere on the horizon line — off-center, near an edge, or even outside the picture plane entirely. Centering the vanishing point produces a symmetrical, head-on view; moving it to one side creates a more dramatic, oblique sense of space."
+  answer: true
+  explanation: "The left wall fills the long way from the edge of the paper to the point. It looks as if you stood near the right wall."
 
-- question: "What does the position of the horizon line tell you about a one-point perspective drawing?"
+- question: "In a drawing the horizon line runs through the top of a kitchen table. How high were the eyes of the person who drew it?"
   type: short-answer
-  answer: "The horizon line represents the viewer's eye level. A low horizon line means the viewer is near the ground (a worm's-eye view), a high horizon line means the viewer is elevated (a bird's-eye view), and a midpoint horizon line represents a standing viewer. The horizon line's position fundamentally changes the mood and spatial logic of the scene."
-  explanation: "Because the horizon line corresponds to eye level, all compositional decisions — where objects sit relative to the viewer, how much of a surface's top or bottom is visible — flow from its placement. Moving the horizon line is one of the most powerful compositional controls in perspective drawing."
+  answer: "As high as the table top. Perhaps the person sat on the floor or was a small child."
+  explanation: "Whatever the horizon line touches is as high as the eyes. Things above it you see from below, things under it from above."
 ```
 
 ## Explainer
 
-One-point perspective is a systematic solution to a problem artists have grappled with for centuries: how do you represent three-dimensional depth on a flat surface? The insight is that when we look at a scene straight on — down a hallway, along a road, into a room — all the parallel lines receding away from us appear to converge toward a single point. That point is the vanishing point, and it sits on the horizon line, which corresponds to your eye level.
+Look down a long hallway. The floor seems to rise, the ceiling seems to sink and the walls seem to come together. If the hallway were long enough, they would all meet in one spot. Artists use this, and call it **one-point perspective**.
 
-To construct a one-point perspective drawing, start with a horizontal line across the page — this is your horizon line. Place a dot on it — this is your vanishing point. Every edge that travels away from the viewer (the top and bottom of walls, the sides of a road, the edges of tiles on a floor) gets drawn as a line connecting back to that vanishing point. Edges that are parallel to the picture plane — like the vertical lines of a door frame, or the horizontal top edge of a wall facing you — stay perfectly vertical or horizontal. This is a crucial distinction: in one-point perspective, only the receding edges converge. Vertical lines never tilt.
+Start with the **horizon line**: a level line, as high as your eyes. Put a dot on it, straight ahead of you. That dot is the **vanishing point**.
 
-Objects closer to the viewer appear larger; objects farther away appear smaller, because their receding lines are converging. This is not an artistic convention but an accurate model of how our eyes and lenses work. The horizon line placement encodes the viewer's position: a low horizon line (near the bottom of the page) gives a dramatic upward-looking view; a high one gives an overhead view. Changing the horizon line changes the entire feeling of a composition — intimate, grand, threatening, or serene.
+Now there are three kinds of edges. An edge that runs away from you goes to the point. An upright edge stays upright. An edge from left to right stays level. Think of a door. In the end wall it is a plain rectangle. In a side wall its sides are upright, and its top and bottom lead to the point.
 
-A common mistake is to think the vanishing point must sit dead-center. It can sit anywhere on the horizon line, even outside the picture frame, producing compositions that feel angled and dynamic rather than perfectly frontal. Experiment with this once you're comfortable with the basic construction: notice how shifting the vanishing point toward the edge of the page changes what the viewer seems to be looking at.
+With a box below the line, you see its top. Above the line, you see its underside. On the line, you see neither.
 
-Once you're confident with one-point perspective, you'll notice its limits: it only works for scenes viewed head-on. The moment you rotate your view — looking at the corner of a building rather than its face — you need two vanishing points. But one-point perspective is the essential foundation, and the spatial reasoning it builds transfers directly to more complex systems.
+Your eyes decide. Sit down and the line comes down. An ant has a very low one, and somebody in a tower a very high one. On flat ground, everybody as tall as you has their eyes on your line, near or far. Things of the same size get smaller far away, and the gaps shrink too.
+
+The point need not be in the middle of the paper. A house whose corner points at you needs two points. Artists also bend these rules on purpose.
+
+Try it with a ruler on a photo.
 

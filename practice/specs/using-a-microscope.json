@@ -1,0 +1,505 @@
+{
+ "topic": "using-a-microscope",
+ "understand": {
+  "what": "a compound microscope has two sets of lenses; the light goes through a thin object",
+  "total": "times bigger = eyepiece number times lens number: 10 and 40 make 400",
+  "low": "start with the weakest lens: you see a wide area, so you can find the thing",
+  "knobs": "big knob only with the weakest lens; with stronger lenses only the small knob, or the lens may hit the slide",
+  "flip": "in most compound microscopes the picture is upside down and left-right turned; move the slide right and the picture goes left",
+  "light": "a stronger lens shows a smaller, darker area: more light is needed",
+  "thin": "only thin things let the light through"
+ },
+ "can": {
+  "total": {
+   "claim": "produce",
+   "does": "works out how many times bigger the picture is"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts the steps in an order that protects lens and slide"
+  },
+  "trouble": {
+   "claim": "explain",
+   "does": "finds the cause when the picture is dark, lost or odd"
+  },
+  "hole": {
+   "claim": "explain",
+   "does": "finds out with a paper hole why one starts with the wide view"
+  },
+  "flip": {
+   "claim": "explain",
+   "does": "finds out that a lens can turn a picture round"
+  },
+  "look": {
+   "claim": "transfer",
+   "does": "draws the same thing without and with a lens and says what is new"
+  }
+ },
+ "errors": {
+  "blames-the-thing": {
+   "looks": "says that the thing is broken or gone",
+   "suggests": "may not think of the tool",
+   "next": "ask: what did you change just before?"
+  },
+  "does-not-expect-the-flip": {
+   "looks": "moves the slide the wrong way",
+   "suggests": "natural: the picture runs against the hand",
+   "next": "do it slowly: slide right, picture left"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name that does not fit the clue",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "read the clue again | look the word up in the lesson together"
+  },
+  "forgets-the-light": {
+   "looks": "does not think of the light",
+   "suggests": "may think that the microscope makes things brighter",
+   "next": "ask: what happens if you hold your hand before the lamp?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two names that belong together",
+   "next": "say both names and what is different about them | then play again"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the question the other way round, or started from the end",
+   "next": "ask: which one is at the very start?"
+  },
+  "swaps-two-steps": {
+   "looks": "has one or two steps out of place",
+   "suggests": "may know the start and the end but not the middle",
+   "next": "ask: could this step happen if that one had not happened yet?"
+  },
+  "takes-a-bubble-for-a-cell": {
+   "looks": "takes a bubble or dust for something alive",
+   "suggests": "perfect circles with a thick black edge catch the eye",
+   "next": "ask: does it look the same in a drop of plain water?"
+  },
+  "thinks-stronger-is-better": {
+   "looks": "goes to the strongest lens at once",
+   "suggests": "may think that more is always better",
+   "next": "ask: would you look for your house from space with a drinking straw?"
+  },
+  "uses-the-big-knob-too-late": {
+   "looks": "turns the big knob with a strong lens",
+   "suggests": "may not know how close the lens is to the glass",
+   "next": "look from the side: how much space is left?"
+  }
+ },
+ "lines": {
+  "times-bigger": "how many times bigger does this make things look?",
+  "times-bigger.why": "the two lenses work one after the other, so you multiply: 10 and 4 make 40",
+  "focus-steps": "you want to see an onion skin very close. the slide is clipped in place. put these in order",
+  "focus-steps.why": "first find it with the wide view, put it in the middle, then go closer; with a strong lens only the small knob is safe",
+  "scope-why.dark": "what helps?",
+  "scope-why.dark.why": "a strong lens gathers light from a tiny spot; open the light or turn it up",
+  "scope-why.lost": "what do you do?",
+  "scope-why.lost.why": "the strong lens shows only the middle of what you saw before",
+  "scope-why.wrong-way": "which way do you push the slide?",
+  "scope-why.wrong-way.why": "the lenses turn the picture round: push the slide to the right, and the picture goes to the left",
+  "scope-why.circles": "what are they, most likely?",
+  "scope-why.circles.why": "air under the glass makes sharp black rings; lower the cover glass slowly from one side",
+  "scope-why.crunch": "what is right?",
+  "scope-why.crunch.why": "the big knob moves far; the lens can crack the slide and get scratched",
+  "scope-why.thick": "what is the trouble?",
+  "scope-why.thick.why": "light must pass through the thing; it has to be as thin as a hair, and a grown-up does the cutting",
+  "scope-why.letter": "what happened?",
+  "scope-why.letter.why": "in most compound microscopes the picture is turned round; the letter on the slide is fine",
+  "scope-why.less-to-see": "where are the other eight?",
+  "scope-why.less-to-see.why": "stronger means closer: you see a smaller part of the slide",
+  "scope-why.which-first": "which lens first?",
+  "scope-why.which-first.why": "the weakest lens shows the widest area, so the thing is easy to find"
+ },
+ "tasks": [
+  {
+   "id": "how-many-times-bigger",
+   "can": "total",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "times-bigger",
+    "pairs": [
+     {
+      "q": "Eyepiece 10, lens 4",
+      "a": "40 times",
+      "near": [
+       "20 times",
+       "400 times"
+      ]
+     },
+     {
+      "q": "Eyepiece 10, lens 10",
+      "a": "100 times",
+      "near": [
+       "20 times",
+       "1000 times"
+      ]
+     },
+     {
+      "q": "Eyepiece 10, lens 40",
+      "a": "400 times",
+      "near": [
+       "50 times",
+       "40 times"
+      ]
+     },
+     {
+      "q": "Eyepiece 5, lens 4",
+      "a": "20 times",
+      "near": [
+       "40 times",
+       "50 times"
+      ]
+     },
+     {
+      "q": "Eyepiece 5, lens 10",
+      "a": "50 times",
+      "near": [
+       "150 times",
+       "20 times"
+      ]
+     },
+     {
+      "q": "Eyepiece 15, lens 4",
+      "a": "60 times",
+      "near": [
+       "150 times",
+       "600 times"
+      ]
+     },
+     {
+      "q": "Eyepiece 15, lens 10",
+      "a": "150 times",
+      "near": [
+       "60 times",
+       "100 times"
+      ]
+     },
+     {
+      "q": "Eyepiece 15, lens 40",
+      "a": "600 times",
+      "near": [
+       "60 times",
+       "150 times"
+      ]
+     },
+     {
+      "q": "Eyepiece 20, lens 4",
+      "a": "80 times",
+      "near": [
+       "40 times",
+       "800 times"
+      ]
+     },
+     {
+      "q": "Eyepiece 20, lens 40",
+      "a": "800 times",
+      "near": [
+       "80 times",
+       "60 times"
+      ]
+     },
+     {
+      "q": "Eyepiece 10, lens 100",
+      "a": "1000 times",
+      "near": [
+       "100 times",
+       "400 times"
+      ]
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "safe-way-to-a-close-look",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "focus-steps",
+      "steps": [
+       "The weakest lens is clicked into place.",
+       "The big knob is turned until the picture is sharp.",
+       "The slide is moved until the thing is in the middle.",
+       "A stronger lens is clicked into place.",
+       "A tiny turn of the small knob clears the blur.",
+       "The tiny parts are drawn on paper."
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-went-wrong",
+   "can": "trouble",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "scope-why",
+    "items": [
+     {
+      "id": "dark",
+      "a": "Giving more light",
+      "no": {
+       "Waiting until the lens gets used to it": "forgets-the-light",
+       "A new slide": "blames-the-thing"
+      },
+      "show": "You click in the strong lens. The picture is in the right place, but very dark."
+     },
+     {
+      "id": "lost",
+      "a": "Go back and put it in the middle",
+      "no": {
+       "Turn the big knob until the hair comes back": "uses-the-big-knob-too-late",
+       "Take the next stronger lens": "thinks-stronger-is-better"
+      },
+      "show": "With the weak lens you saw a hair. With the strong lens you see nothing at all."
+     },
+     {
+      "id": "wrong-way",
+      "a": "To the right",
+      "no": {
+       "To the left, toward the middle": "does-not-expect-the-flip",
+       "Not at all": "blames-the-thing"
+      },
+      "show": "You see a tiny animal at the right edge of the picture. You want it in the middle."
+     },
+     {
+      "id": "circles",
+      "a": "Air bubbles",
+      "no": {
+       "Large round cells that are asleep": "takes-a-bubble-for-a-cell",
+       "Eggs": "takes-a-bubble-for-a-cell"
+      },
+      "show": "You see three perfect circles, each with a thick black edge and nothing inside."
+     },
+     {
+      "id": "crunch",
+      "a": "Stop, and use the small knob",
+      "no": {
+       "Turn it, but quickly": "uses-the-big-knob-too-late",
+       "Turn it until it feels tight, then stop": "uses-the-big-knob-too-late"
+      },
+      "show": "A strong lens is in place, very near the glass. A child wants to turn the big knob."
+     },
+     {
+      "id": "thick",
+      "a": "It is too thick for the light.",
+      "no": {
+       "The lens is too weak for a carrot.": "thinks-stronger-is-better",
+       "Carrots are black inside.": "blames-the-thing"
+      },
+      "show": "A child puts a whole slice of carrot under the microscope and sees only black."
+     },
+     {
+      "id": "letter",
+      "a": "The lenses turned the picture.",
+      "no": {
+       "The slide lies the wrong way round": "blames-the-thing",
+       "The paper slipped": "blames-the-thing"
+      },
+      "show": "You put a printed letter e on the slide. In the picture it stands on its head."
+     },
+     {
+      "id": "less-to-see",
+      "a": "Outside the picture now",
+      "no": {
+       "They were only dust on the weaker lens.": "blames-the-thing",
+       "They melted": "forgets-the-light"
+      },
+      "show": "With the weak lens you saw ten cells. With the strong lens you see two, and they are huge."
+     },
+     {
+      "id": "which-first",
+      "a": "The weakest one",
+      "no": {
+       "The strongest one, to see most": "thinks-stronger-is-better",
+       "Any of them": "thinks-stronger-is-better"
+      },
+      "show": "A new slide. You do not know where on it the thing is."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "the-paper-hole",
+   "can": "hole",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "page": "a page of a newspaper",
+      "find": "a word that you choose together"
+     },
+     {
+      "page": "a map",
+      "find": "a town or a lake that you choose together"
+     },
+     {
+      "page": "a page with a crowded picture",
+      "find": "one small animal or person in it"
+     }
+    ]
+   },
+   "materials": "two sheets of thick paper | {page} | scissors for you",
+   "setup": "cut a hole as big as a cup in one sheet, and a hole as big as a fingernail in the other | your child looks away while you lay the small hole somewhere on {page}",
+   "ask": "say: look only through the hole, and move the sheet until you find {find} | count the seconds together | then the same with the big hole, for another thing | ask: which was faster? why? | usual result: the big hole | then ask: a strong lens is like which hole? so which lens do you use first? | answer: the small hole is like a strong lens: close, but you see little; start with the weak one",
+   "watch": [
+    {
+     "see": "links the big hole with the weak lens",
+     "means": "may see why one starts low",
+     "next": "ask: when is the small hole better? | when you know the place and want to look at nothing else"
+    },
+    {
+     "see": "finds it faster with the small hole",
+     "means": "luck, or the place was known",
+     "next": "try again with a new page"
+    },
+    {
+     "see": "says the holes make nothing bigger",
+     "means": "right: that is the limit of this model",
+     "next": "say: it shows only how much one can see at once"
+    }
+   ],
+   "safety": "an adult uses the scissors | paper scraps away from a child under 3 or one who mouths things"
+  },
+  {
+   "id": "the-arrow-that-turns",
+   "can": "flip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "draw": "a thick arrow that points right",
+      "turn": "it points left",
+      "more": "push the paper slowly to the right. which way does the arrow in the glass go? (to the left)"
+     },
+     {
+      "draw": "the letter b, as big as a thumb",
+      "turn": "it looks like a d",
+      "more": "which letters look the same when they are turned from left to right? (A, H, I, M, O, T and some others)"
+     },
+     {
+      "draw": "a small fish that swims to the left",
+      "turn": "it swims to the right",
+      "more": "how must you move the paper so that the fish swims off at the right side of the glass? (to the left)"
+     }
+    ]
+   },
+   "materials": "a round, clear plastic cup or bottle with smooth sides, full of water | paper and a thick pen",
+   "setup": "draw {draw} | stand the cup on a table and hold the drawing upright behind it, touching it | then move the paper slowly back, about a hand's length | you try it first to find the best distance",
+   "ask": "ask: what will you see through the water when I move it back? | look with your eyes level with the cup | usual result: close to the cup it looks wider; farther back {turn} | ask: {more} | say: the round water works as a lens; lenses in a microscope turn the picture too, from left to right and also from top to bottom",
+   "watch": [
+    {
+     "see": "sees that picture and paper move against each other",
+     "means": "ready for moving a slide",
+     "next": "ask: you want the tiny animal in the middle, and it is too far right. where do you push the slide? | to the right"
+    },
+    {
+     "see": "nothing turns",
+     "means": "too close to the cup, or the cup is not round",
+     "next": "move the paper farther back"
+    },
+    {
+     "see": "says the water moves the arrow",
+     "means": "may think the drawing itself has changed",
+     "next": "look over the cup and through it, by turns"
+    },
+    {
+     "see": "asks why",
+     "means": "light bends when it goes into and out of the round water, and the rays cross",
+     "next": "draw two lines that cross behind the cup"
+    }
+   ],
+   "safety": "plastic, not glass | keep the cup of water out of the sun: it can work like a burning glass | never look at the sun or a bright lamp through it | wipe up spills; stay near water with a small child about, and empty the cup after"
+  },
+  {
+   "id": "draw-it-twice",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a few grains of salt and of sugar on dark paper",
+      "see": "salt grains are often little cubes; sugar grains have more slanted sides"
+     },
+     {
+      "thing": "a colored picture in a newspaper or on a cereal box",
+      "see": "most printed pictures are made of tiny dots of a few colors"
+     },
+     {
+      "thing": "a piece of cloth, or the edge of a cotton ball",
+      "see": "threads go over and under each other; each thread is made of many thin hairs"
+     }
+    ]
+   },
+   "materials": "{thing} | a microscope with its weakest lens, or a magnifying glass, or a phone camera zoomed in | paper and pencil",
+   "setup": "sit indoors in good light | first draw a circle as big as a cup and draw in it what you see with your bare eyes",
+   "ask": "then draw a second circle and look through the lens | say: draw what you see, not what you know | ask: what is new? what did you not expect? | often seen: {see} | then ask: how much bigger does it look, and how could you find out? | one way: lay a ruler beside it and look at both",
+   "watch": [
+    {
+     "see": "draws something that cannot be seen without the lens",
+     "means": "looks closely, and trusts the eye",
+     "next": "ask: what would you like to see next, and is it thin enough for light to pass?"
+    },
+    {
+     "see": "draws the same picture twice",
+     "means": "may draw from memory",
+     "next": "cover the first drawing and ask for one corner only"
+    },
+    {
+     "see": "cannot get it sharp",
+     "means": "magnifying glass: the distance is wrong; phone: too close",
+     "next": "hold the lens near the eye and bring the thing closer, slowly; move the phone back a bit, then zoom"
+    },
+    {
+     "see": "sees own eyelashes or a dark circle",
+     "means": "happens to everybody at a microscope",
+     "next": "move the eye back a little, keep both eyes open"
+    }
+   ],
+   "safety": "magnifying glass: out of the sun, also when put away, since it can start a fire; never look at the sun, with or without it | a microscope with a mirror: never catch sunlight with it, use a lamp | glass slides are sharp when they break: an adult handles them | carry a microscope with one hand on the arm and one under the base | grains away from a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "names of all the parts as a quiz": "the use matters more; the lesson names them",
+  "staining": "iodine and methylene blue are for a grown-up with gloves",
+  "pond water": "in the lesson, with washing hands",
+  "electron microscopes": "a later topic"
+ },
+ "sources": [
+  "https://bio.libretexts.org/Courses/Lemoore_College/Human_Anatomy_Laboratory_Manual_(Hartline)/02%3A_Introduction_to_Microscopes/2.05%3A_Use_of_Compound_Light_Microscopes_for_Anatomy_Laboratories",
+  "https://www.nsta.org/lesson-plan/cells-and-size",
+  "https://www.sciencebuddies.org/stem-activities/water-drop-lens (summary only)"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "telling-time-to-hour-1st",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"3:00 — the long hand at 12 means exactly the hour, and the short hand names which hour\"",
+   "new": "    - \"3:00 — the long hand at 12 means exactly on the hour\"",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"The hour hand takes one full trip of the minute hand around the clock to move from one number to the next\"",
+   "new": "    - \"It reaches the 5 just as the long hand finishes a full trip\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

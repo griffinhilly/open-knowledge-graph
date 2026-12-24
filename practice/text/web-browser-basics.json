@@ -1,0 +1,145 @@
+{
+ "title": "Using a web browser",
+ "intro": "The browser is the program, and websites are what it shows. The learner is practicing the address bar, Back and Forward, Reload and bookmarks.",
+ "errors": {
+  "any-word-is-an-address": {
+   "means": "It often looks so, since the site is first in the list.",
+   "next": "Ask, \"Is there a name, a dot and an ending, without spaces?\""
+  },
+  "address-taken-for-search": {
+   "means": "Both go into the same bar.",
+   "next": "Type example.com and look."
+  },
+  "back-is-the-start": {
+   "means": "Back can feel like a way home.",
+   "next": "Count together: one press, one page."
+  },
+  "forward-is-new": {
+   "means": "The word sounds like something new.",
+   "next": "Say, \"It only undoes Back.\""
+  },
+  "trail-stays": {
+   "means": "One does not see that the old way was cut off.",
+   "next": "Draw the way with a finger and show that a new path begins here."
+  },
+  "another-guess": {
+   "means": "This may be a guess.",
+   "next": "Read it again together and ask, \"Which words matter?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "The two may be easy to confuse.",
+   "next": "Put the two side by side and ask, \"What does one do that the other does not?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "The word may be new.",
+   "next": "Show it once on a real screen."
+  }
+ },
+ "tasks": {
+  "straight-there-or-search": {
+   "title": "Straight there or search?",
+   "about": "This checks whether the learner can tell what the address bar will do."
+  },
+  "where-are-you-now": {
+   "title": "Where are you now?",
+   "about": "This checks whether the learner can follow the way of Back and Forward."
+  },
+  "which-part-does-it": {
+   "title": "Which part does it?",
+   "about": "This checks whether the learner knows what each part of the browser does."
+  },
+  "mark-it-and-come-back": {
+   "title": "Mark it and come back",
+   "materials": "You need {dev}, and a page that both of you like.",
+   "setup": "Ask first, \"What will be stored, the page or its address?\"",
+   "say": "The learner stores it: {way}. Then the learner gives it a short name that says what it is, closes the browser completely, opens it again and finds the page: {find}. Tomorrow, do it again without help. Ask, \"Who else can see this mark?\"",
+   "watch": [
+    {
+     "see": "Changes the name to something clear.",
+     "means": "The learner may be thinking of finding it later.",
+     "next": "Ask, \"What would you call ten such pages?\""
+    },
+    {
+     "see": "Says: nobody else can see it.",
+     "means": "That is not quite so.",
+     "next": "Say, \"Websites do not. But whoever uses this computer can, and with an account it is on your other devices too.\""
+    },
+    {
+     "see": "Thinks the page itself is stored.",
+     "means": "That is a common idea.",
+     "next": "Turn the Wi-Fi off, open it and ask, \"What happens?\""
+    },
+    {
+     "see": "Cannot find it again.",
+     "means": "The menus differ.",
+     "next": "Search in the menu for the word bookmark or favorite."
+    }
+   ],
+   "safety": "A child uses only a machine and an account that a grown-up has allowed. A grown-up decides about settings."
+  },
+  "the-page-that-sulks": {
+   "title": "The page that sulks",
+   "materials": "Nothing is needed, or a browser to try things out.",
+   "setup": "You play somebody on the phone who needs help. The trouble: {case}. You do exactly what the learner says.",
+   "say": "The learner asks what you see, then gives one step at a time. One way: {view}. Ask, \"Which button did you think of first, and why?\" Then change parts.",
+   "watch": [
+    {
+     "see": "Asks what the page says before giving advice.",
+     "means": "The learner may work with signs, not with habit.",
+     "next": "Ask, \"Which words were the most useful?\""
+    },
+    {
+     "see": "Says Reload to everything.",
+     "means": "That is often right, not always.",
+     "next": "Ask, \"What could be lost by it?\""
+    },
+    {
+     "see": "Says: click there.",
+     "means": "You cannot see where.",
+     "next": "Say, \"Where? I only see a bar and some signs.\""
+    },
+    {
+     "see": "Says: call the number on the page.",
+     "means": "That is a trap that works on many.",
+     "next": "Say, \"A page never knows that your computer is sick.\""
+    }
+   ],
+   "safety": "Use made-up examples only: no real names, addresses, passwords or accounts. If a real message worries the learner, do not answer it and do not erase it. Show it to a grown-up or somebody trusted.",
+   "values": {
+    "it asks after Reload: send the form again?": "after Reload it asks whether to send the form again"
+   }
+  }
+ },
+ "lines": {
+  "bar": "You type this into the address bar and press Enter. What happens? Tap one. Then tap the check mark.",
+  "bar.go": "It is a whole address: a name, a dot, an ending, and no space.",
+  "bar.search": "It is not a whole address, so the browser hands it to a search engine.",
+  "trail.one": "Which page do you see? Tap one. Then tap the check mark.",
+  "trail.one.why": "One press goes one page back.",
+  "trail.two": "Which page do you see? Tap one. Then tap the check mark.",
+  "trail.two.why": "Forward undoes one Back.",
+  "trail.cut": "You want to see Barn owl again. Does Forward help? Tap one. Then tap the check mark.",
+  "trail.cut.why": "A new click starts a new way. The old way forward is gone.",
+  "trail.gray": "Why can Forward not be pressed? Tap one. Then tap the check mark.",
+  "trail.gray.why": "There is nothing ahead until you have gone back.",
+  "trail.tab": "Why is Back gray here? Tap one. Then tap the check mark.",
+  "trail.tab.why": "Each tab has a way of its own.",
+  "trail.load": "Which page do you see? Tap one. Then tap the check mark.",
+  "trail.load.why": "Reload fetches the same page once more.",
+  "trail.form": "What may happen? Tap one. Then tap the check mark.",
+  "trail.form.why": "What you typed may not be stored yet. Copy long texts first.",
+  "trail.closed": "How do you get back to the page quickly? Tap one. Then tap the check mark.",
+  "trail.closed.why": "The browser keeps a list of the pages you visited.",
+  "job": "Which part of the browser is it for? Tap one. Then tap the check mark.",
+  "job.why": "Each part has one main job. Names and signs differ a little from browser to browser.",
+  "job.back": "Back goes one page back on your way.",
+  "job.fwd": "Forward undoes one Back.",
+  "job.load": "Reload fetches the page you are on again.",
+  "job.bar": "The bar at the top takes both, an address or words.",
+  "job.mark": "A bookmark keeps the address of a page.",
+  "job.hist": "The history lists the pages you visited.",
+  "job.tab": "Each tab holds a page of its own.",
+  "job.down": "A download brings a file to your computer.",
+  "job.zoom": "Zoom makes letters and pictures on the page larger or smaller."
+ }
+}

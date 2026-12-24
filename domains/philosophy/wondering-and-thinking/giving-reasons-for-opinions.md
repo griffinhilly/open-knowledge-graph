@@ -23,61 +23,80 @@ status: draft
 # Giving Reasons for Your Opinions
 
 ## Core Idea
-Everyone has opinions, but what makes an opinion strong is the reasons behind it. When you say "I think this because..." you are doing something important: you are showing your thinking, not just your conclusion. Giving reasons helps other people understand you, helps you check whether your own ideas make sense, and opens the door to real conversations instead of just arguments.
+An opinion is what you think about something. A reason answers the question: why do you think so? Say you think we should eat outside today, because it is warm and dry. A good reason is true, and it has to do with your opinion. Saying your opinion again in other words is no reason. Reasons help other people to understand you. They also help you to see whether your idea holds up. Somebody who thinks otherwise can have good reasons too, so listen. For pure taste, such as a favorite color, 'I like it' is enough.
 
 ## How It's Best Learned
-Practice with low-stakes debates: "What is the best pet?" or "What is the best season?" Each student must give at least two reasons for their opinion. Classmates can ask follow-up questions. Emphasize that changing your mind after hearing good reasons is a sign of strength, not weakness.
+1. Say what you think and add "because": a cat would suit our small flat because it needs no walks outside.
+2. Test the reason. Does it tell something new? "Cats and small flats go well together" only says it again.
+3. Does it bear on the question? "My aunt's cat is called Pepper" is true and does not help.
+4. Find a second reason that is really another one.
+5. Now the hard part. What would a smart person on the other side say? Find their best reason, not a silly one.
+6. Answer it, or say: that is a good point.
+7. Finish the sentence "I would change my mind if...". Then find out, if you can.
+8. Choose questions about things and plans: park or store, shoes off or on, which game.
+
+Leave out how people look and what families believe, since nobody has to defend those. For a pure matter of taste, such as a favorite color, "I like it" is enough. You need no reason to say no when somebody wants to touch, hug or tickle you. No is enough.
+
+Stuck? Think of one time when it was so, and tell what happened.
 
 ## Common Misconceptions
-- That opinions do not need reasons -- "because I said so" or "because I like it" is not a strong reason for most opinions.
-- That having reasons makes your opinion automatically right -- good reasons make an opinion stronger, but someone else might have good reasons too.
-- That if someone disagrees with you, they are attacking you personally -- they may just see different reasons.
+- You say the same thing in other words and call it a reason. Ask: does it tell me anything new?
+- You think whatever is true is a reason. Ask: does it make the idea better or worse?
+- You say "everybody says so" or "I am older". Ask: what do they know about it?
+- You have reasons, so you think you are right. Look for the best reason on the other side.
+- You think whoever disagrees is against you. Ask for their reason.
+- You think everything needs a reason. A favorite color does not, and a no to being touched does not either.
+- You think to change your mind is to lose. Say which reason moved you. Without a good reason you may keep your view.
 
 ## Questions
 
 ```yaml
-- question: "What makes an opinion stronger?"
+- question: "Somebody says: 'The bus stop needs a bench.' Which is a reason for it?"
   type: multiple-choice
   options:
-    - "Saying it louder than everyone else"
-    - "Having clear reasons that explain why you think what you think"
-    - "Making sure nobody disagrees with you"
-    - "Keeping your opinion a secret"
-  answer: 1
-  explanation: "An opinion is stronger when it is supported by clear reasons. Reasons show your thinking and allow others to understand and engage with your ideas."
+    - "There ought to be a bench at the stop."
+    - "Everybody at the stop says so."
+    - "Some people cannot stand for long."
+    - "The bus is blue and has two doors."
+  answer: 2
+  explanation: "It tells who would be helped. Of the others, one only says it again, one tells how many say so but not why, and one is about the bus."
 
-- question: "'Because I said so' is a strong reason for an opinion."
+- question: "'This is a good book for a trip, because it is very good to take along.' That gives a reason."
   type: true-false
   answer: false
-  explanation: "'Because I said so' does not explain anything -- it just restates that you hold the opinion. Strong reasons explain why you believe what you believe, with evidence or logic."
+  explanation: "It only says the same again. A reason would tell something new: its stories are short enough to read between stops."
 
-- question: "Which response gives the best reason for an opinion?"
+- question: "The idea: the library should open on Sundays. Which sentence speaks against it?"
   type: multiple-choice
   options:
-    - "'Dogs are the best pets because I said so.'"
-    - "'Dogs are the best pets because they are loyal, can be trained, and provide companionship.'"
-    - "'Dogs are the best pets because everyone thinks so.'"
-    - "'Dogs are the best pets because cats are bad.'"
-  answer: 1
-  explanation: "This response gives three specific, positive reasons that explain the opinion. The other options rely on authority, popularity, or just putting down the alternative."
+    - "Somebody would have to work on their free day."
+    - "Many people have no other day they can come."
+    - "The library was built from red bricks."
+    - "The bus runs past it on Sundays too."
+  answer: 0
+  explanation: "It tells of a cost. The sentences about people with no other day and about the bus speak for the idea, and the bricks speak for neither side."
 
-- question: "Changing your mind after hearing a good reason is a sign of being a strong thinker."
+- question: "You should change your mind whenever somebody disagrees with you."
   type: true-false
-  answer: true
-  explanation: "Being willing to change your mind when you hear a better reason shows that you care about what is actually true, not just about being right. This is a strength, not a weakness."
+  answer: false
+  explanation: "Look at the reason: is it true, and does it bear on the question? If it is better than yours, change your mind. If not, you may keep your view."
 
-- question: "Pick an opinion you have and give two reasons that support it. Then give one reason someone might disagree."
+- question: "Is it better to live near a park or near a store? Choose one, give two reasons, and then the best reason for the other one."
   type: short-answer
-  answer: "A good answer states a clear opinion, provides two specific supporting reasons, and then honestly presents a reason someone might see it differently. For example: 'I think recess should be longer because exercise helps kids focus and it gives our brains a break. Someone might disagree because they think we need more time for learning in the classroom.'"
-  explanation: "A strong answer demonstrates the ability to support an opinion with reasons AND to consider a different perspective, showing well-rounded thinking."
+  answer: "For example: near a park, because it costs nothing to play there and because it is quiet. For the store: no long way with heavy bags."
+  explanation: "Either choice is fine. The reasons should tell something new and bear on the question, and the reason for the other side should be a strong one."
 ```
 
 ## Explainer
 
-Imagine two kids in a disagreement. One says, "Chocolate ice cream is better!" The other says, "No, vanilla is better!" They go back and forth, getting louder each time. Sound familiar? Now imagine instead that one says, "I prefer chocolate because the flavor is richer and it goes well with more toppings." The other says, "I prefer vanilla because it is lighter and lets the toppings stand out more." That is a much more interesting conversation -- and it happened because both kids gave **reasons** for their opinions.
+A reason answers the question 'Why do you think so?' Say you think the bus stop needs a bench. Why? Because some people cannot stand for long. That is a reason.
 
-**Reasons** are the "because" part of what you think. When you say "I think X because Y," you are doing something powerful: you are opening up your thinking so other people can see inside it. They can understand where you are coming from, even if they disagree. And here is something even more important: when you try to put your reasons into words, sometimes you discover that your reasons are not as strong as you thought. That is not a bad thing -- that is how you get better at thinking.
+Some things only look like reasons. 'There ought to be a bench' just says your idea again. 'The bus is blue' is true, but it has nothing to do with a bench. 'Everybody says so' tells you how many people think it. It does not tell you why.
 
-There is a big difference between an opinion and a well-supported opinion. Everyone has the right to their opinion, but **not all opinions are equally strong**. An opinion backed by clear, specific reasons is stronger than one backed by "just because." This does not mean the person with more reasons is always right -- but it does mean they have done more thinking, and their ideas deserve more consideration.
+You can test a reason with three questions. Is it true? Does it tell something new? Does it make the idea better or worse? One good reason is worth more than five that say the same thing.
 
-Here is one more important thing: giving reasons opens the door to **real conversations**. When someone knows your reasons, they can share their own. Maybe their reasons are ones you had not thought of. Maybe hearing their reasons changes your mind -- and that is actually a sign of strength, not weakness. The best thinkers in the world are always updating their views based on the best reasons they can find.
+The other side can have good reasons too. A bench costs money, and it takes room on a narrow sidewalk. Do not pick the silliest thing somebody could say. Find their best reason and answer it. Sometimes you will say: that is a good point. A better reason may change your mind, and that is no defeat. If you hear no better reason, you may keep your view.
+
+Some things need no reason. You may like a favorite color or ice cream just because you do. How somebody looks and what a family believes are not up for debate. A no to being touched counts with no 'because'.
+
+Try it: say one thing you would change on your street. Give two reasons for it. Then give the best reason against it.

@@ -1,0 +1,635 @@
+{
+ "topic": "observing-and-describing-matter",
+ "understand": {
+  "notice": "an observation is what the senses or a tool tell us: color, shape, size, feel, sound, smell, weight",
+  "guess": "a guess goes past what was noticed; it may be right, but it needs a check",
+  "like": "pretty, boring or best tells about the speaker, not about the thing",
+  "pick": "a good description lets someone else pick out that one thing",
+  "measure": "a number with a unit says more than big or small",
+  "safe": "never taste or sniff something unknown to find out what it is"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells something noticed from a guess and from a like or dislike"
+  },
+  "words": {
+   "claim": "recognize",
+   "does": "finds the words that fit only one of several things"
+  },
+  "picks": {
+   "claim": "produce",
+   "does": "describes a thing so that someone else can pick it out"
+  },
+  "box": {
+   "claim": "explain",
+   "does": "keeps what was noticed apart from the guess about a hidden thing"
+  },
+  "note": {
+   "claim": "transfer",
+   "does": "writes a lost-item note that would really find the thing"
+  }
+ },
+ "errors": {
+  "guess-or-noticed": {
+   "looks": "mixes up a guess and something noticed",
+   "suggests": "the guess may feel so sure that it seems to be seen",
+   "next": "ask: which sense told you that? if none did, it is a guess"
+  },
+  "mixes-noticing-and-liking": {
+   "looks": "mixes up a like or dislike with something noticed",
+   "suggests": "words such as lovely or boring can sound like facts",
+   "next": "ask: would everybody who looks have to agree?"
+  },
+  "guess-or-liking": {
+   "looks": "mixes up a guess and a like or dislike",
+   "suggests": "both come from the speaker",
+   "next": "ask: could we check it? a guess can be right or wrong; a like cannot"
+  },
+  "says-what-it-likes": {
+   "looks": "chooses words about liking",
+   "suggests": "may see a description as praise",
+   "next": "ask: could a stranger use this word to find it?"
+  },
+  "fits-more-than-one": {
+   "looks": "chooses words that fit two of the things",
+   "suggests": "the words are true, so they seem good enough",
+   "next": "point to each thing in turn: do the words fit this one too?"
+  },
+  "sense-does-not-fit": {
+   "looks": "chooses a clue that this sense cannot give",
+   "suggests": "may not have thought about which sense is in use",
+   "next": "close your eyes and hold a thing: what can you still find out?"
+  },
+  "no-measure": {
+   "looks": "chooses big or long in place of a number",
+   "suggests": "the words may feel exact to the speaker",
+   "next": "ask: how long is long? look for a number and a unit"
+  },
+  "tastes-unknown": {
+   "looks": "would taste or smell something unknown",
+   "suggests": "tasting is how we learn about food",
+   "next": "say: never taste or sniff something unknown; look, and ask a grown-up"
+  }
+ },
+ "lines": {
+  "kind-of-sentence": "someone looks at a thing and says this. what kind of sentence is it?",
+  "kind-of-sentence.seen": "this can be seen, felt, heard, smelled or measured on the thing itself",
+  "kind-of-sentence.guess": "nobody noticed this on the thing itself; it is an idea about it, and it needs a check",
+  "kind-of-sentence.like": "this tells how the speaker feels about the thing; somebody else may feel another way",
+  "find-words.red-cup": "which words fit the red cup and nothing else here?",
+  "find-words.red-cup.why": "red fits the hat too, plastic fits the blue cup too; only both together fit one thing",
+  "find-words.wood-spoon": "which words fit the wooden spoon and nothing else here?",
+  "find-words.wood-spoon.why": "two spoons are long, and only one is made of wood",
+  "find-words.glass-ball": "which words help a hand find the glass ball?",
+  "find-words.glass-ball.why": "a hand feels hard and round, and cannot see a blue line; the wool ball is round too, but soft",
+  "find-words.metal-key": "which words help a hand find the metal key?",
+  "find-words.metal-key.why": "both have the shape of a key, and a hand cannot see a shine; metal is heavier than plastic of the same size",
+  "find-words.leaf-phone": "which words tell him best how long the leaf is?",
+  "find-words.leaf-phone.why": "he cannot see either leaf; a number with a unit means the same to both of them",
+  "find-words.two-drinks": "how can you find the warm one without drinking?",
+  "find-words.two-drinks.why": "touch tells warm from cold; warm and cold water have the same color and no smell",
+  "find-words.sam-stone": "which word does not tell what Sam noticed on the stone?",
+  "find-words.sam-stone.why": "speckled can be seen and rough can be felt; nice tells how Sam feels about it",
+  "find-words.ana-box": "which part is a guess?",
+  "find-words.ana-box.why": "she felt that it is light and heard it rattle; she has not looked inside",
+  "find-words.white-powder": "what is a safe way to find out more?",
+  "find-words.white-powder.why": "white powder can be a poison; never taste or sniff something unknown; look, and ask a grown-up",
+  "find-words.three-hats": "which words fit the first hat and nothing else here?",
+  "find-words.three-hats.why": "two hats are blue and two have a hole; only one has both",
+  "find-words.plant": "which words tell best how tall it is?",
+  "find-words.plant.why": "a number with a unit means the same to both of them",
+  "find-words.bell-box": "what is the best way to find the bell, lids shut?",
+  "find-words.bell-box.why": "a bell rings and a sock does not; from outside the boxes look the same",
+  "find-words.mud": "which part is a guess?",
+  "find-words.mud.why": "she saw and measured the marks; she did not see who made them",
+  "find-words.bag": "which sentence tells how Omar feels about it?",
+  "find-words.bag.why": "torn can be seen and heavy can be felt; ugly is what Omar thinks of it",
+  "find-words.green": "what can you write down for sure, only by looking?",
+  "find-words.green.why": "color can be seen; taste cannot, and clear things can be poison"
+ },
+ "tasks": [
+  {
+   "id": "noticed-guessed-or-liked",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "kind-of-sentence",
+    "groups": {
+     "seen": "something noticed",
+     "guess": "a guess",
+     "like": "a like or dislike"
+    },
+    "items": [
+     {
+      "t": "The stone has three dark spots.",
+      "g": "seen",
+      "e": {
+       "guess": "guess-or-noticed",
+       "like": "mixes-noticing-and-liking"
+      }
+     },
+     {
+      "t": "This key is as long as my thumb.",
+      "g": "seen",
+      "e": {
+       "guess": "guess-or-noticed",
+       "like": "mixes-noticing-and-liking"
+      }
+     },
+     {
+      "t": "The cup feels cold.",
+      "g": "seen",
+      "e": {
+       "guess": "guess-or-noticed",
+       "like": "mixes-noticing-and-liking"
+      }
+     },
+     {
+      "t": "This cloth is rough.",
+      "g": "seen",
+      "e": {
+       "guess": "guess-or-noticed",
+       "like": "mixes-noticing-and-liking"
+      }
+     },
+     {
+      "t": "The lid rings when I tap it.",
+      "g": "seen",
+      "e": {
+       "guess": "guess-or-noticed",
+       "like": "mixes-noticing-and-liking"
+      }
+     },
+     {
+      "t": "There is a crack in the cup.",
+      "g": "seen",
+      "e": {
+       "guess": "guess-or-noticed",
+       "like": "mixes-noticing-and-liking"
+      }
+     },
+     {
+      "t": "This shell is white inside.",
+      "g": "seen",
+      "e": {
+       "guess": "guess-or-noticed",
+       "like": "mixes-noticing-and-liking"
+      }
+     },
+     {
+      "t": "The stone came from a river.",
+      "g": "guess",
+      "e": {
+       "seen": "guess-or-noticed",
+       "like": "guess-or-liking"
+      }
+     },
+     {
+      "t": "This key opens a shed.",
+      "g": "guess",
+      "e": {
+       "seen": "guess-or-noticed",
+       "like": "guess-or-liking"
+      }
+     },
+     {
+      "t": "The cup fell off a table once.",
+      "g": "guess",
+      "e": {
+       "seen": "guess-or-noticed",
+       "like": "guess-or-liking"
+      }
+     },
+     {
+      "t": "This cloth was cut from a shirt.",
+      "g": "guess",
+      "e": {
+       "seen": "guess-or-noticed",
+       "like": "guess-or-liking"
+      }
+     },
+     {
+      "t": "The lid belongs to a blue pot.",
+      "g": "guess",
+      "e": {
+       "seen": "guess-or-noticed",
+       "like": "guess-or-liking"
+      }
+     },
+     {
+      "t": "There was soup in the cup last week.",
+      "g": "guess",
+      "e": {
+       "seen": "guess-or-noticed",
+       "like": "guess-or-liking"
+      }
+     },
+     {
+      "t": "This shell is a hundred years old.",
+      "g": "guess",
+      "e": {
+       "seen": "guess-or-noticed",
+       "like": "guess-or-liking"
+      }
+     },
+     {
+      "t": "The stone is pretty.",
+      "g": "like",
+      "e": {
+       "seen": "mixes-noticing-and-liking",
+       "guess": "guess-or-liking"
+      }
+     },
+     {
+      "t": "This key looks silly.",
+      "g": "like",
+      "e": {
+       "seen": "mixes-noticing-and-liking",
+       "guess": "guess-or-liking"
+      }
+     },
+     {
+      "t": "The cup is the best of all.",
+      "g": "like",
+      "e": {
+       "seen": "mixes-noticing-and-liking",
+       "guess": "guess-or-liking"
+      }
+     },
+     {
+      "t": "This cloth is boring.",
+      "g": "like",
+      "e": {
+       "seen": "mixes-noticing-and-liking",
+       "guess": "guess-or-liking"
+      }
+     },
+     {
+      "t": "The lid makes a horrible noise.",
+      "g": "like",
+      "e": {
+       "seen": "mixes-noticing-and-liking",
+       "guess": "guess-or-liking"
+      }
+     },
+     {
+      "t": "There is no nicer cup than this.",
+      "g": "like",
+      "e": {
+       "seen": "mixes-noticing-and-liking",
+       "guess": "guess-or-liking"
+      }
+     },
+     {
+      "t": "This shell is not worth keeping.",
+      "g": "like",
+      "e": {
+       "seen": "mixes-noticing-and-liking",
+       "guess": "guess-or-liking"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "words-that-find-it",
+   "can": "words",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "find-words",
+    "items": [
+     {
+      "id": "red-cup",
+      "show": "On the table: a red wool hat, a red plastic cup, a blue plastic cup.",
+      "a": "Red and plastic.",
+      "no": {
+       "Red, and the nicest thing here.": "says-what-it-likes",
+       "Something red.": "fits-more-than-one"
+      }
+     },
+     {
+      "id": "wood-spoon",
+      "show": "On the table: a long metal spoon, a short metal spoon, a long wooden spoon.",
+      "a": "Made of wood.",
+      "no": {
+       "A long spoon for a pot.": "fits-more-than-one",
+       "Long and lovely to look at.": "says-what-it-likes"
+      }
+     },
+     {
+      "id": "glass-ball",
+      "show": "In a bag that you cannot look into: a glass ball, a wooden cube, a ball of wool.",
+      "a": "Hard and round.",
+      "no": {
+       "Clear, with a blue line.": "sense-does-not-fit",
+       "A round thing.": "fits-more-than-one"
+      }
+     },
+     {
+      "id": "metal-key",
+      "show": "In a bag that you cannot look into: a metal key and a plastic key of the same shape and size.",
+      "a": "The heavier one.",
+      "no": {
+       "The shiny gray one.": "sense-does-not-fit",
+       "The one shaped like a key.": "fits-more-than-one"
+      }
+     },
+     {
+      "id": "leaf-phone",
+      "show": "Mia tells her uncle about a leaf on the phone.",
+      "a": "Nine centimeters.",
+      "no": {
+       "Really very long for a leaf.": "no-measure",
+       "Longer than the other leaf.": "no-measure"
+      }
+     },
+     {
+      "id": "two-drinks",
+      "show": "Two glasses of water stand side by side. One is cold and one is warm.",
+      "a": "Touch both glasses.",
+      "no": {
+       "Look at the color of the water.": "sense-does-not-fit",
+       "Smell the water in each glass.": "sense-does-not-fit"
+      }
+     },
+     {
+      "id": "sam-stone",
+      "show": "Sam writes: The stone is speckled, rough and nice.",
+      "a": "nice",
+      "no": {
+       "speckled": "mixes-noticing-and-liking",
+       "rough": "mixes-noticing-and-liking"
+      }
+     },
+     {
+      "id": "ana-box",
+      "show": "Ana writes: The box is light. It rattles when I tip it. A coin is inside.",
+      "a": "A coin is inside.",
+      "no": {
+       "It rattles when I tip it.": "guess-or-noticed",
+       "The box is light.": "guess-or-noticed"
+      }
+     },
+     {
+      "id": "white-powder",
+      "show": "An old glass jar has no label. There is white powder in it.",
+      "a": "Look at it, lid closed.",
+      "no": {
+       "Taste a very tiny bit of it.": "tastes-unknown",
+       "Put your nose in the jar.": "tastes-unknown"
+      }
+     },
+     {
+      "id": "three-hats",
+      "show": "Three hats hang in a row: a blue one with a hole, a blue one with no hole, a green one with a hole.",
+      "a": "Blue, with a hole in it.",
+      "no": {
+       "Blue.": "fits-more-than-one",
+       "It has a hole, and I like it best.": "says-what-it-likes"
+      }
+     },
+     {
+      "id": "plant",
+      "show": "Lee tells a friend on the phone about a plant.",
+      "a": "Thirty centimeters, up to the top leaf.",
+      "no": {
+       "Small.": "no-measure",
+       "Quite a bit taller than it was in the spring.": "no-measure"
+      }
+     },
+     {
+      "id": "bell-box",
+      "show": "Two closed boxes look the same and weigh the same. One holds a bell, the other a rolled-up sock.",
+      "a": "Shake both boxes and listen.",
+      "no": {
+       "Smell both.": "sense-does-not-fit",
+       "Look at both boxes from every side.": "sense-does-not-fit"
+      }
+     },
+     {
+      "id": "mud",
+      "show": "Nia writes: There are marks in the mud. They are as long as my thumb. A dog was here.",
+      "a": "A dog was here.",
+      "no": {
+       "There are marks.": "guess-or-noticed",
+       "They are as long as my thumb.": "guess-or-noticed"
+      }
+     },
+     {
+      "id": "bag",
+      "show": "Omar writes: The bag is torn. The bag is heavy. The bag is ugly.",
+      "a": "The bag is ugly.",
+      "no": {
+       "The bag is torn.": "mixes-noticing-and-liking",
+       "The bag is heavy.": "mixes-noticing-and-liking"
+      }
+     },
+     {
+      "id": "green",
+      "show": "A cup of clear green liquid stands on a bench. There is no label.",
+      "a": "It is green and clear.",
+      "no": {
+       "It is sour.": "guess-or-noticed",
+       "It is safe to drink, since it is clear.": "tastes-unknown"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "pick-the-one-i-mean",
+   "can": "picks",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "three spoons that are not quite alike"
+     },
+     {
+      "things": "three socks from different pairs"
+     },
+     {
+      "things": "three pencils or pens, some used more than others"
+     },
+     {
+      "things": "three mugs or cups"
+     }
+    ]
+   },
+   "materials": "{things} | a ruler or a strip of paper",
+   "setup": "lay them in a row where you both can see | child chooses one in secret; nobody points",
+   "ask": "say: tell me about yours, so that I can pick it out. do not say where it lies | take the words exactly as said: if they fit two things, hold up both and say: these both fit; tell me more | when you have the right one ask: which word helped me most? which did not help? | then you describe one, and slip in one word that helps nobody, such as nice; child says which word it was",
+   "watch": [
+    {
+     "see": "gives what only this one has: a scratch, a length, a material",
+     "means": "may choose words by what the other person needs",
+     "next": "next: child describes it with one word only: which word would do?"
+    },
+    {
+     "see": "says nice, normal or funny",
+     "means": "tells what they think of it",
+     "next": "ask: could someone who has never seen it use that word?"
+    },
+    {
+     "see": "gives many true words that fit all of them",
+     "means": "describes well, but does not compare yet",
+     "next": "put two side by side: what is different?"
+    },
+    {
+     "see": "holds a finger or the ruler to it and gives a size",
+     "means": "measuring is a strong clue",
+     "next": "ask: would a friend on the phone know how long that is?"
+    },
+    {
+     "see": "says: mine",
+     "means": "knows which one, and forgets that you do not",
+     "next": "say: I do not know whose is whose; what can I look for?"
+    }
+   ],
+   "safety": "clean, whole things with no sharp edge | pen caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "what-can-the-box-tell",
+   "can": "box",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a pencil",
+      "clue": "it rolls or slides, and clicks when it hits a wall of the box"
+     },
+     {
+      "thing": "a rolled-up sock",
+      "clue": "a soft bump or no sound, and the box feels light"
+     },
+     {
+      "thing": "a metal spoon",
+      "clue": "it slides with a scrape and a hard clack, and one side of the box gets heavier"
+     },
+     {
+      "thing": "an orange or a ball",
+      "clue": "it rolls, stops with a bump and rolls back"
+     }
+    ]
+   },
+   "materials": "a box with a lid, such as a shoebox | {thing}, put in without your child seeing",
+   "setup": "close the lid | child may lift, tip and listen, and not open or smash it",
+   "ask": "ask: tell me three things you notice. no guess yet | write them down | then ask: what do you think it is? what else could it be that would do just the same? | what they may notice: {clue} | child opens the box | ask: which of your three were right, whatever was in it?",
+   "watch": [
+    {
+     "see": "names a sound or a movement, and only later a thing",
+     "means": "keeps noticing and guessing apart",
+     "next": "ask: what could you put in to fool me?"
+    },
+    {
+     "see": "says at once what it is",
+     "means": "the guess comes before the noticing; most people do that",
+     "next": "say: that may be right. what did you hear or feel that told you?"
+    },
+    {
+     "see": "guesses wrong",
+     "means": "no miss at all: a guess can fit everything noticed and still be wrong",
+     "next": "go back to the list: do the notes still hold?"
+    },
+    {
+     "see": "says nothing can be known without looking",
+     "means": "sees looking as the only way",
+     "next": "tip the box slowly: does it slide or roll?"
+    },
+    {
+     "see": "finds a second thing that would act the same",
+     "means": "strong: knows that one clue can have two reasons",
+     "next": "ask: what test would tell the two apart?"
+    }
+   ],
+   "safety": "nothing sharp, breakable, alive or small enough to choke on"
+  },
+  {
+   "id": "a-note-for-a-lost-thing",
+   "can": "note",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a water bottle"
+     },
+     {
+      "thing": "an umbrella"
+     },
+     {
+      "thing": "a glove"
+     },
+     {
+      "thing": "a lunch box"
+     }
+    ]
+   },
+   "materials": "paper and pencil | {thing} from your home, or one you both know well",
+   "setup": "the story: this thing was left on a bus; the bus office has a whole shelf of them",
+   "ask": "say: write or tell a note, so that they can find ours and not somebody else's | then you read it as the clerk and ask only about what is missing | ask: which word could we take out? what would you measure? | many notes are right: color, size, material, and one mark that others do not have",
+   "watch": [
+    {
+     "see": "gives a mark that others would not have, such as a scratch or a sticker",
+     "means": "thinks about the whole shelf, not only about this thing",
+     "next": "ask: what if two people lost the same kind?"
+    },
+    {
+     "see": "writes: my favorite",
+     "means": "true, and no help to a clerk",
+     "next": "ask: how would the clerk see that?"
+    },
+    {
+     "see": "gives only the color",
+     "means": "one clue; it may fit many",
+     "next": "ask: how many on the shelf could be that color?"
+    },
+    {
+     "see": "gives name, address or phone number on the note",
+     "means": "wants it back; that is fair",
+     "next": "say: that part a grown-up adds; what tells how it looks?"
+    },
+    {
+     "see": "tells it and does not write",
+     "means": "fine: the words count, not the spelling",
+     "next": "write it down as told, and read it back"
+    }
+   ],
+   "safety": "an exercise: no real name, address or phone number on the note"
+  }
+ ],
+ "left_out": {
+  "mystery bag by touch alone": "covered by texture-and-touch-in-art; here the box lets the ear and the weight work",
+  "naming the senses": "covered by five-senses"
+ },
+ "sources": [
+  "https://edu.rsc.org/resources/tricky-tracks-observation-and-inference-in-science-11-14-years/4017168.article",
+  "https://www.nsta.org/resources/perspectives-learning-observe-and-infer",
+  "https://www.ssoar.info/ssoar/bitstream/document/20727/1/ssoar-ijse-2009-18-johnston-what_does_the_skill_of.pdf (summary only)"
+ ]
+}

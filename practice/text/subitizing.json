@@ -1,0 +1,196 @@
+{
+ "title": "Seeing how many at a glance",
+ "intro": "Your child is learning to catch a small number at a glance, by ear or by touch, and to see that moving things does not change how many there are. Above about three, small groups and the layout help, and counting is a good way for a big jumble.",
+ "errors": {
+  "missed-one": {
+   "means": "Your child may have made a close guess from a short look. If it happened only with four dots, that is common at this age and says little by itself.",
+   "next": "Try the same number with real things under a cloth, with a slightly longer look."
+  },
+  "counted-one-twice": {
+   "means": "Your child may have made a close guess from a short look. If it happened only with four dots, that is common at this age and says little by itself.",
+   "next": "Try the same number with real things under a cloth, with a slightly longer look."
+  },
+  "far-off": {
+   "means": "Your child may have missed the look, or may be guessing.",
+   "next": "Use one or two things only, and say \"look\" before you show them."
+  }
+ },
+ "tasks": {
+  "did-one-go": {
+   "title": "Did one go?",
+   "materials": "4 {things} and a cloth.",
+   "setup": "Hide some {things} under the cloth. Start with this many: {one}. Keep the spares behind you.",
+   "say": "\"Look fast.\" Lift the cloth for about two seconds and cover again. Under the cloth, where your child cannot see, {act}. Lift for two seconds again, then cover. Ask, \"What has changed? How many are there now?\" The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Tells the number now, and what happened.",
+     "means": "Your child may hold both numbers from a glance.",
+     "next": "Your child changes something for you."
+    },
+    {
+     "see": "Tells that they moved, not how many.",
+     "means": "The places caught your child's eye.",
+     "next": "Ask, \"How many did you see first? And now?\""
+    },
+    {
+     "see": "Tells how many now, not what changed.",
+     "means": "The glance is there, and the first number slipped away.",
+     "next": "Put up fingers for the first look and leave them up."
+    },
+    {
+     "see": "Goes by the room they take: spread out is more, close together is fewer.",
+     "means": "The look is strong.",
+     "next": "Uncover them, push them together and spread them out. Ask, \"Does the number change?\""
+    },
+    {
+     "see": "Lips or a finger move.",
+     "means": "Your child may be counting from memory, which is a good way and another skill.",
+     "next": "Use fewer things, or a shorter look."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks, socks or spoons. The cloth stays on the table or floor: nothing over a face, never around a neck."
+  },
+  "caught-by-ear": {
+   "title": "Caught by ear",
+   "materials": "Nothing needed.",
+   "setup": "Your child sits down and looks away or closes their eyes. Before taps on the back, ask your child first, and stop when your child wants.",
+   "say": "Make {on}: {how}. Quick means about three in a second. Ask, \"How many was that? Show me with fingers.\" Then swap, and your child does some for you. The answer is {n}.",
+   "watch": [
+    {
+     "see": "Shows {n} at once.",
+     "means": "Your child may catch a small number by ear or by touch.",
+     "next": "Ask, \"Did you hear one bunch, or two?\""
+    },
+    {
+     "see": "Makes the same rhythm back, without a number.",
+     "means": "Your child has kept the sound. The number is one more step.",
+     "next": "Say, \"Do it again. Put up a finger each time.\""
+    },
+    {
+     "see": "Counts along in a whisper.",
+     "means": "It is a good way.",
+     "next": "Go a little quicker, with fewer."
+    },
+    {
+     "see": "Is one off.",
+     "means": "Quick sounds run together.",
+     "next": "Go slower and start again with two."
+    },
+    {
+     "see": "Laughs or pulls away at taps on the back.",
+     "means": "It tickles.",
+     "next": "Use the table."
+    }
+   ],
+   "safety": "Do not clap or tap close to an ear."
+  },
+  "draw-what-you-saw": {
+   "title": "Draw what you saw",
+   "materials": "Paper, a crayon for each of you, and a second sheet to cover with, folded double so that the dots do not show through.",
+   "setup": "Before your child looks, draw big dots, all the same size: {how}. Cover them.",
+   "say": "\"Look fast, then draw what you saw.\" Uncover for about two seconds and cover again. Your child draws. Ask, \"How many did you see?\" Then, \"Which ones go together? Draw a ring around them.\" Uncover and compare. The answer is {n}. It is often seen as {see}, and other groups are just as right.",
+   "watch": [
+    {
+     "see": "Draws {n} dots and tells which groups they saw.",
+     "means": "Your child may see a number as small groups.",
+     "next": "Ask, \"Could someone else see it another way?\""
+    },
+    {
+     "see": "Draws the right shape with another number of dots.",
+     "means": "Your child has kept the picture, not the number.",
+     "next": "Ask, \"How many did you want to draw?\" Then give a second look."
+    },
+    {
+     "see": "Draws {n} dots in other places.",
+     "means": "The number is right, and that is what counts here.",
+     "next": "Say, \"Yes, {n}. Now look again at where they are.\""
+    },
+    {
+     "see": "Draws the right picture and counts the drawing to say how many.",
+     "means": "Your child remembers the picture, and the counting comes after.",
+     "next": "Before the drawing, ask, \"How many?\""
+    },
+    {
+     "see": "Turns it into a face or a flower.",
+     "means": "Drawing took over.",
+     "next": "Enjoy it, and use another sheet for the next look."
+    }
+   ],
+   "values": {
+    "four and one, or a picture that child knows": "four and one, or a picture your child knows"
+   },
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "five-and-some-more": {
+   "title": "Five and some more",
+   "materials": "Your hands. If a child or grown-up does not have five fingers on each hand, draw a row of 5 dots and a row of {k} instead.",
+   "setup": "Sit facing each other. Show one whole hand and ask, \"How many fingers, with the thumb? Count once to check.\" It is five. Then put your hands behind your back.",
+   "say": "\"Look fast.\" Show one whole hand and {k} on the other for about two seconds, then hide them again. Ask, \"What did you see?\" Then, \"How many altogether? How do you know without seeing?\" The answer is five and {k}, which is {n}.",
+   "watch": [
+    {
+     "see": "Says five and {k}, then {n}.",
+     "means": "Your child may use five as a group.",
+     "next": "Your child flashes fingers for you."
+    },
+    {
+     "see": "Says five and {k}, but not the total.",
+     "means": "Your child sees the parts. Joining them is the next step.",
+     "next": "Keep the whole hand up, say, \"Five,\" and count on from there."
+    },
+    {
+     "see": "Counts all the fingers from one, from memory.",
+     "means": "Your child gets there another way.",
+     "next": "Ask, \"Do we have to count this hand again?\""
+    },
+    {
+     "see": "Says how many on one hand only.",
+     "means": "Your child may have looked at one side.",
+     "next": "Say, \"Two hands are coming.\" Give a longer look."
+    },
+    {
+     "see": "Holds up the same fingers and says nothing.",
+     "means": "Your child has seen it, and the words may come later.",
+     "next": "Say, \"Five...\" and wait."
+    }
+   ]
+  },
+  "easy-to-see-hard-to-see": {
+   "title": "Easy or hard to see",
+   "materials": "{n} {things} and a cloth.",
+   "setup": "Your child has all {n}. Look away while your child lays them out.",
+   "say": "\"Lay them so I see how many. One quick look.\" Your child lays the cloth over them. You lift it for two seconds. Say truly how it went, such as, \"I saw all {n} at once,\" \"I saw two groups\" or \"I could not see them all in time.\" Then, \"Now make it hard for me.\" Ask, \"What made it easy? What made it hard?\" Small groups, rows or known pictures are often easy, and a jumble is often hard. The number is always {n}.",
+   "watch": [
+    {
+     "see": "Makes groups or rows for easy and a jumble for hard, and tells why.",
+     "means": "Your child may know that the layout helps the eye.",
+     "next": "Ask, \"Is there a third way that is easy?\""
+    },
+    {
+     "see": "Hides some or stacks them for hard.",
+     "means": "It is a clever way, but then nobody can see them all.",
+     "next": "Say, \"All of them have to show. How can it still be hard?\""
+    },
+    {
+     "see": "Lays both ways much alike.",
+     "means": "Your child may not think of what another person sees.",
+     "next": "Swap: you lay one easy and one hard, and your child looks."
+    },
+    {
+     "see": "Thinks the hard one has more.",
+     "means": "The look is strong.",
+     "next": "Ask, \"Did we add any?\" Lay them back."
+    },
+    {
+     "see": "Takes some away to make it easy.",
+     "means": "Fewer is easier, which is true.",
+     "next": "Say, \"All {n} have to stay. How else?\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks, socks or spoons. The cloth stays on the table or floor: nothing over a face, never around a neck."
+  },
+  "flash-scattered": {
+   "title": "Quick dots",
+   "about": "Your child sees one to four scattered dots for a short moment and says how many."
+  }
+ }
+}

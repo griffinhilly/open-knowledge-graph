@@ -1,0 +1,177 @@
+{
+ "title": "Echo games",
+ "intro": "An echo means listening to a short pattern first and then giving it back. Your child keeps three things in mind: how many sounds, which sounds, and where the slow and quick ones are.",
+ "errors": {},
+ "tasks": {
+  "echo-in-the-hills": {
+   "title": "Echo in the hills",
+   "materials": "Nothing is needed.",
+   "setup": "Face each other. Say, \"We are in the hills. I call, and the hills call back. You are the hills.\"",
+   "say": "Call {call}. Stop, open a hand toward your child and wait about five seconds. Listen for {listen}. Do the same one three times, then a new one. Then swap, so your child calls and you are the hills. Exact notes do not matter.",
+   "watch": [
+    {
+     "see": "Gives it back after you have stopped.",
+     "means": "Your child may be listening first, then answering.",
+     "next": "Try {more}."
+    },
+    {
+     "see": "Makes the sound together with you.",
+     "means": "Joining in often comes before echoing.",
+     "next": "Whisper, \"The hills listen first.\" Lower your hand when it is their turn."
+    },
+    {
+     "see": "Answers with another sound or with words.",
+     "means": "Your child may have heard a talk rather than an echo.",
+     "next": "Say, \"That was an answer. Can the hills say just what I said?\""
+    },
+    {
+     "see": "Gives it back much louder.",
+     "means": "Calling out is fun.",
+     "next": "Say, \"Now the hills are asleep.\" Do it in a whisper."
+    },
+    {
+     "see": "Says nothing.",
+     "means": "Your child may be shy, or need time.",
+     "next": "Let a toy be the hills. Speak for it once, then wait again."
+    }
+   ],
+   "safety": "No shouting, and no calling close to an ear."
+  },
+  "clap-the-fruit": {
+   "title": "Clap the fruit",
+   "materials": "Paper and a crayon. Draw three pears and three apples, each on its own piece.",
+   "setup": "Practice first: say \"pear\" with one slow clap and \"ap-ple\" with two quick claps. Keep the drawings beside you.",
+   "say": "First, say and clap \"{fruit}.\" Your child gives it back with words and claps. Second, clap it with no words: {claps}. Your child claps it back. Third, ask, \"Which fruit did I clap?\" Your child lays the drawings in a row, from left to right: {fruit}. Then your child claps a row for you to guess.",
+   "watch": [
+    {
+     "see": "Slow and quick claps come back in the same order.",
+     "means": "Your child may be keeping the rhythm as well as the number.",
+     "next": "Try \"{harder}.\""
+    },
+    {
+     "see": "Gets the number right, but every clap is the same.",
+     "means": "Your child may have heard how many, and not yet slow and quick.",
+     "next": "Say the words again and stretch the word \"pear.\""
+    },
+    {
+     "see": "Goes on clapping.",
+     "means": "The end may not be clear.",
+     "next": "Close your fists at the end and say, \"Stop.\""
+    },
+    {
+     "see": "Has the words right and loses the claps.",
+     "means": "Two jobs at once are hard.",
+     "next": "Clap while your child says it. Then try only \"{easier}.\""
+    },
+    {
+     "see": "Lays the drawings in another order.",
+     "means": "Your child may read the row from the other end, or have lost one.",
+     "next": "Clap once more and touch a drawing for each word."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Clap softly, and not near ears."
+  },
+  "which-toy-was-the-echo": {
+   "title": "Which toy echoed?",
+   "materials": "Two toys, Pip and Lulu, and a cardboard box or a table to tap on.",
+   "setup": "You play for both toys, with a toy's paw or your own finger. Use the same loudness for both.",
+   "say": "\"One toy gives me an echo. The other makes a slip.\" Play {mine}. Pip plays {a}. Lulu plays {b}. Ask, \"Who gave me the echo? Put your hand on that one.\" Then say, \"Show the other one how it goes.\" The slip: {diff}. Play three rounds, and change which toy slips.",
+   "watch": [
+    {
+     "see": "Picks the echo and plays it for the other toy.",
+     "means": "Your child may hear the difference and know how to mend it.",
+     "next": "Your child plays the toys, and you say who was the echo."
+    },
+    {
+     "see": "Picks the echo, but cannot play it.",
+     "means": "The ear may be ahead of the hand.",
+     "next": "Do it together, slowly, and say the sounds aloud."
+    },
+    {
+     "see": "Picks the same toy each round.",
+     "means": "Your child may like that toy best.",
+     "next": "Use two cushions in place of the toys."
+    },
+    {
+     "see": "Picks the one that played last.",
+     "means": "The last sound stays in the ear.",
+     "next": "Play yours again between the two."
+    },
+    {
+     "see": "Points to the slip and laughs.",
+     "means": "Your child may have heard it, and slips are fun.",
+     "next": "Ask, \"What was funny about it?\""
+    }
+   ],
+   "safety": "Tap softly, and not near ears."
+  },
+  "i-am-your-echo": {
+   "title": "I am your echo",
+   "materials": "For the box version, a cardboard box. Otherwise nothing is needed.",
+   "setup": "Your child is the leader. Today you both use {with}.",
+   "say": "\"You make a short one, and I am your echo.\" Give two good echoes. The third time, slip on purpose: {slip}. Keep a normal face and wait. Only if nothing happens, ask, \"Was that yours? Show me how it goes.\" Then echo it well.",
+   "watch": [
+    {
+     "see": "Stops you, laughs or does it again for you.",
+     "means": "Your child may be comparing your echo with their own pattern.",
+     "next": "Make a smaller slip next time."
+    },
+    {
+     "see": "Does not mind the slip.",
+     "means": "Your child may not have noticed, or lets it pass.",
+     "next": "Make the slip bigger and funnier."
+    },
+    {
+     "see": "Says a slow echo is an echo too.",
+     "means": "That is a good point. The speed may change a little.",
+     "next": "Say, \"True. And this one?\" Leave one sound out."
+    },
+    {
+     "see": "Plays something very long.",
+     "means": "Your child enjoys leading.",
+     "next": "Say, \"My ears hold only a few.\" Echo the last bit."
+    },
+    {
+     "see": "Plays another one each time and cannot say how it went.",
+     "means": "Making new ones is easier than doing the same one twice.",
+     "next": "Ask for a tiny one of two sounds."
+    }
+   ],
+   "safety": "Nothing loud near an ear."
+  },
+  "bring-it-to-someone": {
+   "title": "Carry the message",
+   "materials": "Someone to get the message: {who}.",
+   "setup": "A pat means both hands on your own knees. The one who gets the message is {who}.",
+   "say": "\"This is a message with no words.\" Play {pattern}. Your child gives it back to you once. Then say, \"Walk over and play it there.\" Listen from where you are. Then your child brings back a new one for you.",
+   "watch": [
+    {
+     "see": "Plays the same sounds there.",
+     "means": "Your child may have kept it in mind on the way.",
+     "next": "Go a longer way, or add one sound."
+    },
+    {
+     "see": "Taps or whispers it while walking.",
+     "means": "Your child has found a way to keep it.",
+     "next": "Say, \"You took it along with you. I do that too.\""
+    },
+    {
+     "see": "Arrives and plays something else.",
+     "means": "It got lost on the way.",
+     "next": "Say, \"Messages get lost.\" Then try this: {help}."
+    },
+    {
+     "see": "Comes back to hear it again.",
+     "means": "That is a sensible thing to do.",
+     "next": "Play it again, as often as your child likes."
+    },
+    {
+     "see": "Stays there to play.",
+     "means": "The trip was the fun.",
+     "next": "Go along and echo what your child plays."
+    }
+   ],
+   "safety": "Clear the floor. Walk, with no running, and stay away from stairs."
+  }
+ }
+}

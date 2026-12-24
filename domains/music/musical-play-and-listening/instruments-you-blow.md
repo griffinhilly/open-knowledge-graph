@@ -22,30 +22,38 @@ status: draft
 # Instruments You Blow
 
 ## Core Idea
-Some instruments make sound when you blow air into or across them. Recorders, flutes, whistles, and harmonicas all work this way. The air inside the instrument vibrates to create sound. Blowing harder or softer, faster or slower, changes the pitch and volume.
+Some instruments make sound when you blow into or across them: recorders, flutes, whistles, harmonicas and trumpets. Your breath makes something shake, such as the air inside a flute, a thin reed in a harmonica or your own lips on a trumpet. Blowing harder or softer changes the sound, and blowing very hard can make a recorder squeak.
 
 ## How It's Best Learned
-Let children blow across the top of an empty bottle to hear a tone. Try kazoos or simple whistles and notice how changing your breath changes the sound. Listen to recordings of wind instruments and talk about how the player uses their breath to make music.
+You need no instruments. Hold up a strip of paper and let your child blow to move it for one long breath, then with one quick puff. Next, make wind with your mouths, a long soft wind and a short strong gust. Then buzz your lips, as a trumpet player does.
+
+For a kazoo, tape wax paper over one end of a cardboard tube and make a small hole in the side near the paper. Blowing alone makes little or no sound, but a hum or "doo" makes the paper buzz.
+
+Later, blow across the tops of two matching bottles with different amounts of water. The fuller one sounds higher. Your child points, then may try their own bottle. Getting a note takes many tries, but choosing by ear needs none.
+
+With a recorder or harmonica, start gently. If your child only puffs hard, say to blow as if cooling soup. If they blow into the bottle, tilt it so the breath crosses the top. Rest after three or four breaths and stop if dizzy. Give everyone their own mouthpiece, tube or bottle. No walking with it at the mouth. Only adults handle glass. Keep whistles away from ears.
 
 ## Common Misconceptions
-- Thinking you just blow as hard as you can; gentle, controlled breath makes better sound.
-- Believing the instrument does all the work; the player controls the sound with their breath and lips.
-- Assuming all blow instruments sound the same; a flute sounds very different from a trumpet or harmonica.
+- Your child blows as hard as they can. A gentle steady breath often sounds better, so say to cool the soup.
+- Your child blows into a kazoo and nothing happens. It needs the voice, so hum or say "doo."
+- Your child sucks in, or puffs their cheeks with no air. Let them feel their breath on the back of a hand.
+- Your child thinks the fuller bottle must sound lower because it is heavy. When you blow, it is the air above the water that sounds, and less air gives a higher note.
+- Your child gives up after two tries. Many people need lots of tries. You play and let your child choose.
 
 ## Questions
 
 ```yaml
 - question: "What are blow instruments?"
   type: multiple-choice
-  options: ["Instruments you hit", "Instruments you make sound by blowing air into them", "Instruments you shake", "Instruments you strum"]
+  options: ["Instruments you hit", "Instruments you blow into", "Instruments you shake", "Instruments you strum"]
   answer: 1
   explanation: "Blow instruments make sound when you blow air into them. Recorders, flutes, trumpets, and whistles are all blow instruments!"
 
-- question: "What happens when you blow air into a recorder?"
+- question: "What happens when you blow gently into a recorder?"
   type: multiple-choice
-  options: ["Nothing happens", "The air makes the instrument vibrate and create sound", "It makes a loud noise like thunder", "It breaks the instrument"]
+  options: ["Nothing happens", "The air inside shakes and we hear it", "It makes a loud noise like thunder", "It breaks the instrument"]
   answer: 1
-  explanation: "When you blow gently into a recorder, the air makes it vibrate and creates a beautiful sound. The sound depends on how hard you blow and which holes you cover."
+  explanation: "Your breath makes the air inside the recorder shake very fast, and we hear a note. How you blow and which holes you cover change the note."
 
 - question: "All blow instruments sound exactly the same."
   type: true-false
@@ -55,7 +63,7 @@ Let children blow across the top of an empty bottle to hear a tone. Try kazoos o
 - question: "You have to blow as hard as possible to play a blow instrument correctly."
   type: true-false
   answer: false
-  explanation: "No! You can blow gently or blow harder to change how loud the sound is. Gentle blowing makes softer sounds. Hard blowing makes louder sounds."
+  explanation: "A gentle, steady breath often works better. Blowing harder can make the sound louder, and on a recorder it can also squeak or go higher."
 
 - question: "Make a blow sound with your mouth or find a blow instrument. Show me two different ways to blow it."
   type: short-answer
@@ -66,13 +74,13 @@ Let children blow across the top of an empty bottle to hear a tone. Try kazoos o
 
 ## Explainer
 
-**Blow instruments** are tools that make sound when you blow air into them. Flutes, recorders, whistles, trumpets, and harmonicas are all blow instruments. When you blow air into them, the air makes the instrument vibrate, and the vibration creates sound!
+**Blow instruments** make sound when you blow into or across them: flutes, recorders, whistles, trumpets and harmonicas. In a flute, recorder or whistle, the air inside shakes. In a harmonica, thin metal strips called reeds shake. On a trumpet, the player buzzes their lips.
 
-When you **blow into a recorder or flute**, your breath travels through the instrument and makes something inside vibrate. This vibration creates sound that comes out of the instrument. The sound has a special character that belongs to that instrument—flutes sound flute-y, recorders sound recorder-y. Each blow instrument has its own voice!
+When you **blow into a recorder or across a flute**, the air inside begins to shake very fast, and we hear that shaking as a note. A flute and a recorder sound different from each other, and both sound different from a trumpet.
 
-**You control the sound by how you blow.** If you blow gently, the sound is soft and quiet. If you blow harder, the sound gets louder and stronger. If you blow in the middle, the sound is medium. You are the one controlling how loud or soft the sound is! This is like controlling the volume with your breath.
+**You steer the sound with your breath.** A gentle breath is often quieter and a stronger breath is often louder. A stronger breath can also change the note, and a very hard one can squeak. A steady breath gives a steady sound.
 
-**Many blow instruments let you change the pitch by covering holes.** A recorder has holes along its body. When you cover different holes with your fingers, the air travels a different path, and the pitch changes! High pitches happen when certain holes are open. Low pitches happen when other holes are open. This is how you play different notes on the same instrument.
+**Many blow instruments, such as a recorder, have holes.** Cover more holes and the note usually gets lower. Open them and it usually gets higher. A trumpet has valves to press instead of holes. This is how one instrument can play many notes.
 
-**Blow instruments teach you breath control.** You learn to breathe in a way that makes a steady sound. You learn how much air to use and how fast to push it out. You learn to control your lips and mouth to shape the sound. These skills help you play the instrument better and also help you sing! Try humming through your closed teeth—that is a little bit like blowing into an instrument. Now try blowing through a tissue paper tube. What sounds can you make?
+**Blowing an instrument takes a steady breath**, and lips or mouth in the right shape. Try it with no instrument: a long soft "shhh", then a short strong one. Buzz your lips into a cardboard tube, with a tube for each person. That is a little like a trumpet. Blow into the tube without buzzing and you hear little more than air. Rest after a few breaths.
 

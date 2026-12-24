@@ -1,0 +1,572 @@
+{
+ "topic": "counting-money-simple",
+ "understand": {
+  "step": "the step of the count changes when the kind of coin changes",
+  "sort": "sorting first helps you see when to change the step",
+  "order": "starting with the large coins is easier; every order gives the same total",
+  "cents": "you count cents, not coins"
+ },
+ "can": {
+  "total": {
+   "claim": "produce",
+   "does": "adds coins that lie mixed up"
+  },
+  "next": {
+   "claim": "produce",
+   "does": "goes on counting with the right step"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds what went wrong in a count"
+  },
+  "most": {
+   "claim": "transfer",
+   "does": "finds the most and the least that some coins can make"
+  },
+  "boss": {
+   "claim": "explain",
+   "does": "gives orders by which somebody else can count"
+  }
+ },
+ "errors": {
+  "counts-the-coins": {
+   "looks": "gives the number of coins",
+   "suggests": "may count things, not cents",
+   "next": "write the cents under each coin, then add"
+  },
+  "one-off": {
+   "looks": "one too few or one too many",
+   "suggests": "may have lost count, or typed the wrong number",
+   "next": "count again, a finger on each step"
+  },
+  "swaps-dime-and-nickel": {
+   "looks": "takes 5 for a dime or 10 for a nickel",
+   "suggests": "may go by size: the nickel is larger",
+   "next": "lay two nickels beside one dime: a fair trade"
+  },
+  "takes-another-coin": {
+   "looks": "adds the cents of another coin",
+   "suggests": "may be unsure of this value yet",
+   "next": "say it with the coin in the hand: name and cents"
+  },
+  "keeps-the-old-step": {
+   "looks": "goes on with the step from before",
+   "suggests": "may not have looked at the new coin",
+   "next": "touch the next coin and say its cents before you count on"
+  },
+  "counts-the-coin-as-one": {
+   "looks": "goes up by 1 for a new coin",
+   "suggests": "may count coins, not cents",
+   "next": "ask: how many cents does this one add?"
+  },
+  "sees-a-slip-that-is-not-there": {
+   "looks": "finds a slip in a right count",
+   "suggests": "may expect one every time",
+   "next": "count it yourself first, then compare"
+  },
+  "takes-the-order-for-a-slip": {
+   "looks": "thinks that one order is the only right one",
+   "suggests": "may take a good habit for a rule",
+   "next": "count it in both orders: what is the total?"
+  },
+  "looks-at-the-wrong-coin": {
+   "looks": "names a slip that did not happen",
+   "suggests": "may see that something is off, not where",
+   "next": "write each number under its coin"
+  },
+  "does-not-find-the-slip": {
+   "looks": "says that a wrong count is right",
+   "suggests": "may have checked only the start",
+   "next": "touch one coin for each number"
+  }
+ },
+ "lines": {
+  "next.n0": "Which number comes next?",
+  "next.n0.why": "a dime is 10 cents; 50 and 10 make 60",
+  "next.n1": "Which number comes next?",
+  "next.n1.why": "a nickel is 5 cents; 45 and 5 make 50",
+  "next.n2": "Which number comes next?",
+  "next.n2.why": "a penny is 1 cent; 30 and 1 make 31",
+  "next.n3": "Which number comes next?",
+  "next.n3.why": "a nickel is 5 cents; 75 and 5 make 80",
+  "next.n4": "Which number comes next?",
+  "next.n4.why": "a nickel is 5 cents; 25 and 5 make 30",
+  "next.n5": "Which number comes next?",
+  "next.n5.why": "a dime is 10 cents; 15 and 10 make 25",
+  "next.n6": "Which number comes next?",
+  "next.n6.why": "a dime is 10 cents; 3 and 10 make 13",
+  "next.n7": "Which number comes next?",
+  "next.n7.why": "a penny is 1 cent; 35 and 1 make 36",
+  "next.n8": "Which number comes next?",
+  "next.n8.why": "a quarter is 25 cents; 20 and 25 make 45",
+  "next.n9": "Which number comes next?",
+  "next.n9.why": "a quarter is 25 cents; 10 and 25 make 35",
+  "next.n10": "Which number comes next?",
+  "next.n10.why": "a dime is 10 cents; 35 and 10 make 45",
+  "next.n11": "Which number comes next?",
+  "next.n11.why": "a nickel is 5 cents; 40 and 5 make 45",
+  "next.n12": "Which number comes next?",
+  "next.n12.why": "a penny is 1 cent; 55 and 1 make 56",
+  "next.n13": "Which number comes next?",
+  "next.n13.why": "a nickel is 5 cents; 2 and 5 make 7",
+  "next.n14": "Which number comes next?",
+  "next.n14.why": "a dime is 10 cents; 15 and 10 make 25",
+  "next.n15": "Which number comes next?",
+  "next.n15.why": "a penny is 1 cent; 70 and 1 make 71",
+  "slip.a": "Is it right? If not, what went wrong?",
+  "slip.a.why": "25, 50, 60, then 5 more: 65",
+  "slip.b": "Is it right? If not, what went wrong?",
+  "slip.b.why": "25, 35, 45, 55, then 1 more: 56",
+  "slip.c": "Is it right? If not, what went wrong?",
+  "slip.c.why": "two tens, two fives and two ones: 32",
+  "slip.d": "Is it right? If not, what went wrong?",
+  "slip.d.why": "25, 30, 35, then 1 and 1 more: 37",
+  "slip.e": "Is it right? If not, what went wrong?",
+  "slip.e.why": "10, 20, 30, then 5 more: 35",
+  "slip.f": "Is it right? If not, what went wrong?",
+  "slip.f.why": "the order may change, the total does not: 38",
+  "slip.g": "Is it right? If not, what went wrong?",
+  "slip.g.why": "25, 50, 60, 70",
+  "slip.h": "Is it right? If not, what went wrong?",
+  "slip.h.why": "10, 15, 20, 25, then 1 more: 26",
+  "slip.i": "Is it right? If not, what went wrong?",
+  "slip.i.why": "10, 20, 30, 40, then 1 and 1 more: 42",
+  "slip.j": "Is it right? If not, what went wrong?",
+  "slip.j.why": "four fives after 25: 45",
+  "slip.k": "Is it right? If not, what went wrong?",
+  "slip.k.why": "75, then 5 more is 80, then 1 more: 81",
+  "slip.l": "Is it right? If not, what went wrong?",
+  "slip.l.why": "10, then five steps of 5: 35"
+ },
+ "tasks": [
+  {
+   "id": "coins-all-mixed-up",
+   "can": "total",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "coinSum",
+   "params": {
+    "coins": {
+     "quarter": [
+      0,
+      2
+     ],
+     "dime": [
+      1,
+      3
+     ],
+     "nickel": [
+      1,
+      3
+     ],
+     "penny": [
+      0,
+      3
+     ]
+    },
+    "mixed": true,
+    "max": 99
+   },
+   "items": 8
+  },
+  {
+   "id": "change-the-step",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "next",
+    "items": [
+     {
+      "id": "n0",
+      "show": "Somebody counts: 25, 50. The next coin is a dime.",
+      "a": "60",
+      "no": {
+       "55": "swaps-dime-and-nickel",
+       "75": "keeps-the-old-step"
+      }
+     },
+     {
+      "id": "n1",
+      "show": "Somebody counts: 25, 35, 45. The next coin is a nickel.",
+      "a": "50",
+      "no": {
+       "46": "counts-the-coin-as-one",
+       "55": "keeps-the-old-step"
+      }
+     },
+     {
+      "id": "n2",
+      "show": "Somebody counts: 10, 20, 30. The next coin is a penny.",
+      "a": "31",
+      "no": {
+       "35": "takes-another-coin",
+       "40": "keeps-the-old-step"
+      }
+     },
+     {
+      "id": "n3",
+      "show": "Somebody counts: 25, 50, 75. The next coin is a nickel.",
+      "a": "80",
+      "no": {
+       "85": "swaps-dime-and-nickel",
+       "100": "keeps-the-old-step"
+      }
+     },
+     {
+      "id": "n4",
+      "show": "Somebody counts: 10, 20, 25. The next coin is a nickel.",
+      "a": "30",
+      "no": {
+       "26": "counts-the-coin-as-one",
+       "35": "swaps-dime-and-nickel"
+      }
+     },
+     {
+      "id": "n5",
+      "show": "Somebody counts: 5, 10, 15. The next coin is a dime.",
+      "a": "25",
+      "no": {
+       "16": "counts-the-coin-as-one",
+       "20": "keeps-the-old-step"
+      }
+     },
+     {
+      "id": "n6",
+      "show": "Somebody counts: 1, 2, 3. The next coin is a dime.",
+      "a": "13",
+      "no": {
+       "4": "keeps-the-old-step",
+       "28": "takes-another-coin"
+      }
+     },
+     {
+      "id": "n7",
+      "show": "Somebody counts: 25, 30, 35. The next coin is a penny.",
+      "a": "36",
+      "no": {
+       "40": "keeps-the-old-step",
+       "60": "takes-another-coin"
+      }
+     },
+     {
+      "id": "n8",
+      "show": "Somebody counts: 10, 20. The next coin is a quarter.",
+      "a": "45",
+      "no": {
+       "21": "counts-the-coin-as-one",
+       "30": "keeps-the-old-step"
+      }
+     },
+     {
+      "id": "n9",
+      "show": "Somebody counts: 5, 10. The next coin is a quarter.",
+      "a": "35",
+      "no": {
+       "11": "counts-the-coin-as-one",
+       "15": "keeps-the-old-step"
+      }
+     },
+     {
+      "id": "n10",
+      "show": "Somebody counts: 25, 35. The next coin is a dime.",
+      "a": "45",
+      "no": {
+       "40": "swaps-dime-and-nickel",
+       "60": "takes-another-coin"
+      }
+     },
+     {
+      "id": "n11",
+      "show": "Somebody counts: 10, 20, 30, 40. The next coin is a nickel.",
+      "a": "45",
+      "no": {
+       "50": "keeps-the-old-step",
+       "65": "takes-another-coin"
+      }
+     },
+     {
+      "id": "n12",
+      "show": "Somebody counts: 25, 50, 55. The next coin is a penny.",
+      "a": "56",
+      "no": {
+       "60": "keeps-the-old-step",
+       "80": "takes-another-coin"
+      }
+     },
+     {
+      "id": "n13",
+      "show": "Somebody counts: 1, 2. The next coin is a nickel.",
+      "a": "7",
+      "no": {
+       "3": "keeps-the-old-step",
+       "12": "swaps-dime-and-nickel"
+      }
+     },
+     {
+      "id": "n14",
+      "show": "Somebody counts: 10, 15. The next coin is a dime.",
+      "a": "25",
+      "no": {
+       "16": "counts-the-coin-as-one",
+       "20": "keeps-the-old-step"
+      }
+     },
+     {
+      "id": "n15",
+      "show": "Somebody counts: 25, 50, 60, 70. The next coin is a penny.",
+      "a": "71",
+      "no": {
+       "75": "takes-another-coin",
+       "80": "keeps-the-old-step"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-went-wrong",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "slip",
+    "items": [
+     {
+      "id": "a",
+      "show": "2 quarters, 1 dime, 1 nickel. Somebody counts: 25, 50, 60, 70.",
+      "a": "the nickel was counted as 10",
+      "no": {
+       "the dime was counted as 5": "looks-at-the-wrong-coin",
+       "a quarter was left out": "looks-at-the-wrong-coin"
+      }
+     },
+     {
+      "id": "b",
+      "show": "1 quarter, 3 dimes, 1 penny. Somebody counts: 25, 35, 45, 46.",
+      "a": "a dime was left out",
+      "no": {
+       "a dime was counted as 5": "looks-at-the-wrong-coin",
+       "nothing, it is right": "does-not-find-the-slip"
+      }
+     },
+     {
+      "id": "c",
+      "show": "2 dimes, 2 nickels, 2 pennies. Somebody counts: 10, 20, 25, 30, 31, 32.",
+      "a": "nothing, it is right",
+      "no": {
+       "the nickels were counted as 10": "sees-a-slip-that-is-not-there",
+       "a penny was left out": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "id": "d",
+      "show": "1 quarter, 2 nickels, 2 pennies. Somebody counts: 25, 30, 35, 40, 45.",
+      "a": "the pennies were counted as 5",
+      "no": {
+       "the nickels were counted as 10": "looks-at-the-wrong-coin",
+       "a nickel was left out": "looks-at-the-wrong-coin"
+      }
+     },
+     {
+      "id": "e",
+      "show": "3 dimes, 1 nickel. Somebody counts: 5, 10, 15, 25.",
+      "a": "dimes were counted as 5, the nickel as 10",
+      "no": {
+       "one dime was left out": "looks-at-the-wrong-coin",
+       "one must begin with the dimes": "takes-the-order-for-a-slip"
+      }
+     },
+     {
+      "id": "f",
+      "show": "1 quarter, 1 dime, 3 pennies. Somebody counts: 1, 2, 3, 13, 38.",
+      "a": "nothing, it is right",
+      "no": {
+       "one must begin with the quarter": "takes-the-order-for-a-slip",
+       "the dime was counted as 5": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "id": "g",
+      "show": "2 quarters, 2 dimes. Somebody counts: 25, 50, 75, 85.",
+      "a": "a dime was counted as 25",
+      "no": {
+       "a quarter was left out": "looks-at-the-wrong-coin",
+       "nothing, it is right": "does-not-find-the-slip"
+      }
+     },
+     {
+      "id": "h",
+      "show": "1 dime, 3 nickels, 1 penny. Somebody counts: 10, 15, 20, 21.",
+      "a": "a nickel was left out",
+      "no": {
+       "the penny was left out": "looks-at-the-wrong-coin",
+       "a nickel was counted as 10": "looks-at-the-wrong-coin"
+      }
+     },
+     {
+      "id": "i",
+      "show": "4 dimes, 2 pennies. Somebody counts: 1, 2, 3, 4, 5, 6.",
+      "a": "every coin was counted as 1",
+      "no": {
+       "the pennies must come first": "takes-the-order-for-a-slip",
+       "two dimes were left out": "looks-at-the-wrong-coin"
+      }
+     },
+     {
+      "id": "j",
+      "show": "1 quarter, 4 nickels. Somebody counts: 25, 30, 35, 40, 45.",
+      "a": "nothing, it is right",
+      "no": {
+       "a nickel was left out": "sees-a-slip-that-is-not-there",
+       "the nickels were counted as 10": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "id": "k",
+      "show": "3 quarters, 1 nickel, 1 penny. Somebody counts: 25, 50, 75, 76, 77.",
+      "a": "the nickel was counted as 1",
+      "no": {
+       "a quarter was left out": "looks-at-the-wrong-coin",
+       "the penny was counted as 5": "looks-at-the-wrong-coin"
+      }
+     },
+     {
+      "id": "l",
+      "show": "5 nickels, 1 dime. Somebody counts: 10, 15, 20, 25, 30, 35, 40.",
+      "a": "one nickel was counted twice",
+      "no": {
+       "the dime was counted as 5": "looks-at-the-wrong-coin",
+       "one must begin with the nickels": "takes-the-order-for-a-slip"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "most-and-least",
+   "can": "most",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 5,
+      "m": "66 cents: 2 quarters, 1 dime, 1 nickel, 1 penny",
+      "l": "42 cents: 1 quarter, 1 dime, 1 nickel, 2 pennies"
+     },
+     {
+      "n": 6,
+      "m": "91 cents: 3 quarters, 1 dime, 1 nickel, 1 penny",
+      "l": "43 cents: 1 quarter, 1 dime, 1 nickel, 3 pennies"
+     },
+     {
+      "n": 7,
+      "m": "116 cents, that is $1.16: 4 quarters, 1 dime, 1 nickel, 1 penny",
+      "l": "44 cents: 1 quarter, 1 dime, 1 nickel, 4 pennies"
+     }
+    ]
+   },
+   "materials": "paper rounds with 25¢, 10¢, 5¢ and 1¢ written on them, at least four of each, or coins | paper and pencil",
+   "setup": "the rule: take exactly {n} coins; each of the four kinds must be there",
+   "ask": "ask: what is the most that it can be worth? | then: what is the least? | ask: how do you know that it cannot be more? | then: find another heap of {n} coins between the two and count it aloud | answer: most: {m} | least: {l}",
+   "watch": [
+    {
+     "see": "takes one of each first, then thinks about the rest",
+     "means": "sees which coins are fixed",
+     "next": "ask: what would one more coin change?"
+    },
+    {
+     "see": "forgets one of the four kinds",
+     "means": "may think only of the largest coin",
+     "next": "read the rule again"
+    },
+    {
+     "see": "tries many heaps and keeps the best",
+     "means": "a good way to begin",
+     "next": "ask: which coin could you swap to get more?"
+    },
+    {
+     "see": "thinks that both must be the same, since the number of coins is the same",
+     "means": "may count coins, not cents",
+     "next": "write the cents under each coin"
+    }
+   ],
+   "safety": "coins: choking risk for a child under 3 or one who mouths things; count them out and back in, wash hands after | a swallowed coin, or maybe swallowed: call a doctor at once, also when child seems fine | it could have been a button battery: emergency room at once | trouble breathing, or cannot cough or talk: call 911 at once"
+  },
+  {
+   "id": "i-do-what-you-say",
+   "can": "boss",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "2 dimes, 1 quarter, 3 pennies, 1 nickel",
+      "a": "53 cents"
+     },
+     {
+      "h": "3 nickels, 1 quarter, 1 dime, 2 pennies",
+      "a": "52 cents"
+     },
+     {
+      "h": "1 nickel, 2 quarters, 4 pennies, 2 dimes",
+      "a": "79 cents"
+     }
+    ]
+   },
+   "materials": "coins, or paper rounds with 25¢, 10¢, 5¢ and 1¢ written on them",
+   "setup": "put down a mixed heap: {h} | you play a machine that knows no coins",
+   "ask": "say: tell me how to count this; I do just what you say and no more | do it to the letter: if you only hear count them, say 1, 2, 3 | child gives better orders until the total is right | ask: which order did the machine need most? | answer: {a}",
+   "watch": [
+    {
+     "see": "tells you to sort first, or to begin with the large ones",
+     "means": "may know what makes it easier",
+     "next": "ask: what if I start with the pennies: is the total wrong then?"
+    },
+    {
+     "see": "forgets to say what each coin is worth",
+     "means": "may take it as known",
+     "next": "hold up a dime and ask: how much do I add?"
+    },
+    {
+     "see": "takes over and counts alone",
+     "means": "may be quicker with the hands than with words",
+     "next": "keep the coins: now you say it, I move them"
+    },
+    {
+     "see": "laughs at the silly count and mends it",
+     "means": "sees that coins are not all 1",
+     "next": "do another silly count: every coin is 10"
+    }
+   ],
+   "safety": "coins: choking risk for a child under 3 or one who mouths things; count them out and back in, wash hands after | a swallowed coin, or maybe swallowed: call a doctor at once, also when child seems fine | it could have been a button battery: emergency room at once | trouble breathing, or cannot cough or talk: call 911 at once"
+  }
+ ],
+ "left_out": {
+  "coins that make a dollar, bills": "counting-coins-and-bills, money-coins-paper-bills-2nd",
+  "trading coins": "understanding-money-value"
+ },
+ "sources": [
+  "https://www.understood.org/en/articles/counting-money-why-some-kids-struggle-with-it",
+  "https://home.treasury.gov/news/featured-stories/penny-production-cessation-faqs"
+ ]
+}

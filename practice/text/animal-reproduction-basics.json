@@ -1,0 +1,141 @@
+{
+ "title": "How animals have young",
+ "intro": "Your child is learning that most animals begin when a sperm cell joins an egg cell, so the young one is a mix of two parents. Some animals can have young alone, and those young are copies, or very nearly.",
+ "errors": {
+  "forgets-the-second-parent": {
+   "means": "Your child may be counting only the animal that lays the eggs or gives birth.",
+   "next": "Ask, \"Where did the sperm cell come from?\""
+  },
+  "thinks-all-is-like-mammals": {
+   "means": "Your child may take cats and dogs as the picture of all animals.",
+   "next": "Ask, \"Where does a fish leave its eggs?\""
+  },
+  "thinks-animals-plan-their-young": {
+   "means": "Your child may be giving animals human plans.",
+   "next": "Ask, \"Does a cod count its eggs?\""
+  },
+  "thinks-copies-differ": {
+   "means": "Your child may not yet link a copy with having the same instructions.",
+   "next": "Ask, \"Where did its instructions come from?\""
+  },
+  "thinks-meeting-outside-is-no-meeting": {
+   "means": "Your child may think that parents must touch.",
+   "next": "Ask, \"What did the male let out into the water?\""
+  },
+  "thinks-one-parent-always-works": {
+   "means": "Your child may think that what a hydra does, all animals can do.",
+   "next": "Say, \"Only some kinds can. A hen needs a rooster for chicks.\""
+  },
+  "thinks-one-way-is-best": {
+   "means": "Your child may be looking for a winner.",
+   "next": "Ask, \"And if the place changes? And if it stays the same?\""
+  },
+  "thinks-the-carrier-gives-all": {
+   "means": "Your child may mix up carrying the young and passing on instructions.",
+   "next": "Ask, \"Who made the egg cell? Who made the sperm?\""
+  },
+  "thinks-there-are-always-two": {
+   "means": "Your child may think that every animal has a father.",
+   "next": "Ask, \"Was there any other animal in this story?\""
+  }
+ },
+ "lines": {
+  "young-from": "How many parents passed on their instructions to the young one? Tap one. Then tap the check mark.",
+  "young-from.two": "An egg cell and a sperm cell joined. So the young one has a mix of the instructions of both parents.",
+  "young-from.one": "Only one parent passed on its instructions. So the young one is a copy of it, or very nearly.",
+  "young-from.water": "The two cells met outside the bodies, in the water. There were still two parents.",
+  "young-from.noegg": "An egg does not always need sperm. In a few kinds of animals, a female's eggs grow into young without a father.",
+  "repro-why.same-aphids": "Who is in danger? Tap one. Then tap the check mark.",
+  "repro-why.same-aphids.why": "Copies share the same strong and weak points. In a mixed group, some may be spared.",
+  "repro-why.cod": "Why does the cod lay so many? Tap one. Then tap the check mark.",
+  "repro-why.cod.why": "Nobody guards the eggs and young of a cod, and most are eaten. An elephant guards its one calf. Both ways keep a kind going.",
+  "repro-why.trout": "Where do egg and sperm meet? Tap one. Then tap the check mark.",
+  "repro-why.trout.why": "Most fish and most frogs do it outside the body. That works only where it is wet.",
+  "repro-why.puppies": "Why are they different? Tap one. Then tap the check mark.",
+  "repro-why.puppies.why": "Each puppy gets a different half of the instructions of each parent.",
+  "repro-why.hydra": "How do the instructions of the two compare? Tap one. Then tap the check mark.",
+  "repro-why.hydra.why": "The bud grew from cells of its only parent. Now and then a tiny change happens.",
+  "repro-why.hens-only": "What will come out of the eggs? Tap one. Then tap the check mark.",
+  "repro-why.hens-only.why": "A hen lays with or without a rooster. Without sperm, no chick grows.",
+  "repro-why.seahorse": "Who are the parents? Tap one. Then tap the check mark.",
+  "repro-why.seahorse.why": "The female made the egg cells and the male made the sperm. Who carries the eggs is another matter.",
+  "repro-why.changing-lake": "In which lake is it likelier that some can cope? Tap one. Then tap the check mark.",
+  "repro-why.changing-lake.why": "When all are different, there is a better chance that a few happen to fit the new conditions.",
+  "repro-why.alone": "What is good about needing no partner? Tap one. Then tap the check mark.",
+  "repro-why.alone.why": "Copying is fast, and one animal is enough. It works well as long as the place stays good.",
+  "repro-why.guppy": "How many parents did each young fish have? Tap one. Then tap the check mark.",
+  "repro-why.guppy.why": "Egg outside or live birth is one question. One parent or two is another."
+ },
+ "tasks": {
+  "one-parent-or-two": {
+   "title": "One parent or two",
+   "about": "This checks whether your child can tell whether a young animal had one parent or two."
+  },
+  "why-two-why-one": {
+   "title": "Why it happens",
+   "about": "This checks whether your child can reason about mixes, copies, eggs and numbers of young."
+  },
+  "copies-and-mixes": {
+   "title": "Copies and mixes",
+   "materials": "Sixteen slips of paper, a pencil and one die.",
+   "setup": "Make eight copies: roll once and write that number on all eight. Make eight mixed ones: roll for each slip and write its own number. The number stands for {num}.",
+   "say": "\"These are two groups of small animals. Now comes trouble: {what}. The die says which number is hit.\" Ask first, \"Which group will do better?\" Roll six times, taking away every slip with that number each time. Usual result: the mixed group loses some in about half of the rolls, and seldom all of them; the copies lose nobody, and then perhaps all eight at once. Ask, \"Which group would you bet on for a long time? Why?\" Answer: the mixed one, since it is unlikely that all are hit by one trouble. Copies can be lucky for a while. Then ask, \"When might copies do well?\"",
+   "watch": [
+    {
+     "see": "Says that copies are safe or lost all together.",
+     "means": "Your child may see why a mix can help a group.",
+     "next": "Ask, \"Which animals do you know that are copies of one parent?\" Hydras, and aphids in summer."
+    },
+    {
+     "see": "The copies are still all there after six rolls.",
+     "means": "This happens in about one game out of three.",
+     "next": "Play on, or play again. Ask, \"Were they strong, or lucky?\""
+    },
+    {
+     "see": "A slip number is not in the mixed group at all.",
+     "means": "This is normal: eight rolls rarely give all six numbers.",
+     "next": "Say, \"Then this trouble did not hurt that group.\""
+    },
+    {
+     "see": "Says the mixed ones fought back.",
+     "means": "Your child may think that they did something.",
+     "next": "Ask, \"Did they change their number, or did they have it before the trouble came?\""
+    }
+   ],
+   "safety": "Slips and die: choking risk for a child under 3 or one who mouths things."
+  },
+  "the-keepers-puzzle": {
+   "title": "The keeper's puzzle",
+   "materials": "Nothing, or paper for notes.",
+   "setup": "Say, \"A zoo keeper calls you. This has really happened in zoos or schools.\"",
+   "say": "\"{case}. How can that be? Find two explanations.\" Possible: {a}. Or: {b}. Then ask, \"How could the keeper find out which one is right?\" One good way: {test}.",
+   "watch": [
+    {
+     "see": "Finds two explanations and a test.",
+     "means": "Your child can use the two ways of having young in a new case.",
+     "next": "Ask, \"What would you tell the keeper to write down from now on?\""
+    },
+    {
+     "see": "Says it is impossible.",
+     "means": "Your child may think that there must always be a father beside the mother.",
+     "next": "Say, \"Yet it happened. What do we not know about this animal's past?\""
+    },
+    {
+     "see": "Says somebody put it there.",
+     "means": "This is a fair idea that a good keeper checks first.",
+     "next": "Say, \"Suppose nobody opened it. What else could it be?\""
+    },
+    {
+     "see": "Asks whether people can do that.",
+     "means": "This is a natural question.",
+     "next": "Say, \"No, people always begin from an egg cell and a sperm cell.\" Then stay with the animals."
+    }
+   ],
+   "values": {
+    "a female shark has lived alone in a tank for three years. one morning there is a baby shark": "A female shark has lived alone in a tank for three years. One morning there is a baby shark",
+    "a box holds only female stick insects. they lay eggs, and young ones hatch": "A box holds only female stick insects. They lay eggs, and young ones hatch",
+    "one single snail lives in a jar. after some weeks there are tiny snails": "One single snail lives in a jar. After some weeks there are tiny snails"
+   }
+  }
+ }
+}

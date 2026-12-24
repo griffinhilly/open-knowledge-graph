@@ -1,0 +1,204 @@
+{
+ "title": "Describing flat shapes",
+ "intro": "Your child is learning to talk about shapes by their parts: a side is a straight part of the edge, and a corner is where two sides meet. A good description fits the shape you mean and shuts out the others, though different shapes can share some parts.",
+ "errors": {
+  "ignores-the-clue": {
+   "means": "Your child may be choosing shapes they like or know, or may have lost the clue.",
+   "next": "Take one shape at a time. Say the clue again, touch each side or corner and ask, \"Does it fit?\""
+  },
+  "usual-look-only": {
+   "means": "Your child may expect a shape to look the way it does in most books.",
+   "next": "Put a plain shape and an odd one that fits side by side. Ask, \"Does the clue fit both?\""
+  },
+  "missed-a-plain-one": {
+   "means": "Your child may have stopped after finding one or two.",
+   "next": "Say, \"Every one that fits.\" Look along each row again."
+  }
+ },
+ "tasks": {
+  "walk-the-shape": {
+   "title": "Walk around the shape",
+   "materials": "You need {line}.",
+   "setup": "Make {shape} on the floor or ground, big enough for a step or two along each side.",
+   "say": "\"Walk all the way around. Say side while you walk along. Say corner when you turn.\" Then, \"How many sides? How many corners?\" The answer: {n} sides, {n} corners.",
+   "watch": [
+    {
+     "see": "Uses the right word in the right place and gets both counts.",
+     "means": "Your child may tell the two words apart.",
+     "next": "Stand on a corner and ask, \"How many sides meet here?\""
+    },
+    {
+     "see": "Mixes the two words.",
+     "means": "The words may be new.",
+     "next": "Walk together with a hand toward the side, then stop and turn at each corner."
+    },
+    {
+     "see": "Counts one too many.",
+     "means": "Your child may have counted the start twice.",
+     "next": "Put a sock where the walk starts."
+    },
+    {
+     "see": "Runs, or jumps across.",
+     "means": "The moving is the fun part.",
+     "next": "Allow one free run, then do one slow walk with words."
+    }
+   ],
+   "safety": "Clear the floor and check that feet will not slip. Tape and chalk pieces are a choking risk for a child under 3 or one who mouths things. Lift the tape afterwards. Never put a scarf around a neck, and put scarves away after. Outside, stay away from cars and driveways. Sun can make pavement hot enough to burn, so test it with the back of your hand.",
+   "values": {
+    "paper tape on the floor": "paper tape to stick on the floor",
+    "chalk on the ground outside": "chalk for drawing on the ground outside",
+    "scarves or towels rolled into straight lines": "scarves or towels to roll into straight lines"
+   }
+  },
+  "all-that-fit": {
+   "title": "Every shape that fits",
+   "materials": "Seven paper shapes in one color: a circle, an oval, a tall thin triangle, a low wide triangle, a square, a long rectangle and a shape with five straight sides.",
+   "setup": "Spread all seven out, turned all ways.",
+   "say": "\"Find every shape that fits. {clue}.\" Wait until your child says they are done. Then, \"How do you know?\" The answer is {ans}.",
+   "watch": [
+    {
+     "see": "Finds them all and checks by sides or corners.",
+     "means": "Your child may be using the clue more than the look.",
+     "next": "Let your child give a clue while you find the shapes."
+    },
+    {
+     "see": "Finds some, then stops.",
+     "means": "Your child may think only one can be right, or may go for the usual look.",
+     "next": "Ask, \"Could any other shape fit too?\""
+    },
+    {
+     "see": "Takes one that does not fit.",
+     "means": "Your child may be going by the general look.",
+     "next": "Test it against the clue and touch each side or corner."
+    },
+    {
+     "see": "Takes them all.",
+     "means": "Your child may not have caught the clue.",
+     "next": "Hold up one shape at a time and ask, \"Does it fit?\""
+    }
+   ],
+   "safety": "You do the cutting, and keep the scissors out of reach."
+  },
+  "alike-and-not-alike": {
+   "title": "Same and different",
+   "materials": "You need {a} and {b}, both cut from paper of the same color.",
+   "setup": "Put the two side by side in front of your child.",
+   "say": "\"Tell me something that is the same about these two.\" Then, \"Tell me something that is different.\" Many answers are right. Here is one of each. Same: {same}. Different: {diff}.",
+   "watch": [
+    {
+     "see": "Gives one of each, about sides or corners.",
+     "means": "Your child may be looking at parts of both shapes.",
+     "next": "Ask for one more of each."
+    },
+    {
+     "see": "Gives only differences.",
+     "means": "Differences are easier to see.",
+     "next": "{help}"
+    },
+    {
+     "see": "Says one is bigger, or looks like a roof or a door.",
+     "means": "It is true, or a good likeness, though not yet about the parts.",
+     "next": "Say yes, then ask about the sides."
+    },
+    {
+     "see": "Only names them.",
+     "means": "Your child may think the name tells it all.",
+     "next": "Ask, \"How would you know, if you had no name for it?\""
+    }
+   ],
+   "safety": "You do the cutting, and keep the scissors out of reach.",
+   "values": {
+    "curved all round, no corners": "both are curved all around with no corners",
+    "both are closed: the line has no gap": "both are closed, so the line has no gap",
+    "straight sides, and corners": "both have straight sides and corners",
+    "4 sides and 4 corners": "both have 4 sides and 4 corners",
+    "3 sides and 3 corners": "both have 3 sides and 3 corners",
+    "count the corners on both; what do you find?": "Ask, \"Count the corners on both. What do you find?\"",
+    "feel all round both; any corners?": "Ask, \"Feel all around both. Are there any corners?\"",
+    "run a finger along the sides of both; straight or curved?": "Ask, \"Run a finger along the sides of both. Straight or curved?\"",
+    "run a finger all round both; does the line come back to where it started?": "Ask, \"Run a finger all around both. Does the line come back to where it started?\""
+   }
+  },
+  "ask-the-toy": {
+   "title": "Which is the toy's shape",
+   "materials": "You need {x} and {y}, cut from paper of the same color and about the same size, and a soft toy.",
+   "setup": "Put both shapes in front of your child. Keep the secret: the toy is thinking of {x}.",
+   "say": "Speak for the toy: \"I am thinking of one of these. {vague}.\" Ask your child, \"Does that tell you which? What could you ask the toy?\" The rule is no pointing and no names of shapes. The toy answers truly. A question that works: \"{good}\"",
+   "watch": [
+    {
+     "see": "Asks about sides, corners, or being longer one way.",
+     "means": "Your child may know which fact tells them apart.",
+     "next": "Take the shapes away and let the toy give two clues only."
+    },
+    {
+     "see": "Picks one straight away.",
+     "means": "Your child may not see that the clue fits both.",
+     "next": "Test the clue on the other shape too."
+    },
+    {
+     "see": "Asks, \"Is it this one?\" or \"Does it look like an egg or a door?\"",
+     "means": "It finds out by pointing or by a likeness, and not yet by the parts.",
+     "next": "Answer truly, then ask, \"What about its sides or its corners?\""
+    },
+    {
+     "see": "Asks about color or size.",
+     "means": "It is a real question that does not settle it here, because both are cut alike.",
+     "next": "Have the toy say they are alike in that, and ask for another question."
+    }
+   ],
+   "safety": "You do the cutting, and keep the scissors out of reach.",
+   "values": {
+    "how many corners does it have?": "How many corners does it have?",
+    "does it have corners?": "Does it have corners?",
+    "is it longer one way?": "Is it longer one way?",
+    "It is curved all round": "It is curved all around",
+    "are all the sides the same length?": "Are all the sides the same length?"
+   }
+  },
+  "shape-on-the-phone": {
+   "title": "Shape on the phone",
+   "materials": "You need {thing}, and something to use as a pretend phone.",
+   "setup": "Together, look at {thing}. Then turn away with the pretend phone and be a friend who cannot see it.",
+   "say": "\"Tell me about the shape of its outline, so I can draw it.\" Draw only what your child says, then compare. Parts to listen for: {parts}.",
+   "watch": [
+    {
+     "see": "Tells sides and corners, or says there are none.",
+     "means": "Your child may be using the words for real things.",
+     "next": "Ask which part was hardest to tell."
+    },
+    {
+     "see": "Says what it is for, or its name.",
+     "means": "Your child is telling about the thing and not yet its shape.",
+     "next": "Say, \"I have never seen one. Are there corners?\""
+    },
+    {
+     "see": "Notices a part that is not like a paper shape.",
+     "means": "It is careful looking. Real things often have rounded corners or bumps.",
+     "next": "Ask for words for that part. Any clear words will do."
+    },
+    {
+     "see": "Points.",
+     "means": "Your child may forget that you cannot see.",
+     "next": "Say, \"I am on the phone. Use words.\""
+    }
+   ],
+   "safety": "Choose things with no sharp edges, and a plate that does not break.",
+   "values": {
+    "curved all round, no corners": "curved all around, no corners",
+    "a phone or tablet, switched off": "a phone or tablet that is switched off",
+    "usually a flat bottom and curved parts at the top; look at yours": "usually a flat bottom and curved parts at the top, so look at yours",
+    "a round plate, seen from above": "a round plate (seen from above)",
+    "a long envelope, flap closed": "a long envelope with the flap closed",
+    "a paper pizza slice, cut from a circle": "a paper pizza slice cut from a circle"
+   }
+  },
+  "tap-all-that-fit": {
+   "title": "Tap all that fit",
+   "about": "Your child hears a clue about corners or straight sides and taps every shape that fits it."
+  },
+  "all-sides-the-same": {
+   "title": "All sides the same",
+   "about": "This checks whether your child can find every shape whose straight sides are all the same length."
+  }
+ }
+}

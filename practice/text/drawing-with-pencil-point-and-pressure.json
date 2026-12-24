@@ -1,0 +1,113 @@
+{
+ "title": "Pencil point and pressure",
+ "intro": "Your child is learning how pressing harder and tilting the pencil change a line, even partway along one stroke.",
+ "errors": {},
+ "tasks": {
+  "whisper-loud-whisper": {
+   "title": "Whisper, loud, whisper",
+   "materials": "You need a soft pencil, such as 2B, or any pencil, and large paper or printer paper, with some newspaper under it.",
+   "setup": "First your child draws {path} in the air with the whole arm.",
+   "say": "Say, \"Draw it in one stroke, without lifting. Begin so lightly that you can hardly see it, press more until it is loudest {loud}, then fade out.\" Do it three times, slowly. Then turn the paper over and feel the back with a finger. Ask, \"Where did you press? What did your fingers do? What did your arm do?\"",
+   "watch": [
+    {
+     "see": "Makes a line that swells and fades.",
+     "means": "Your child controls the pressure on the way.",
+     "next": "Ask, \"Can you do it the other way round, thin where it was thick?\""
+    },
+    {
+     "see": "Makes a line that is the same all along.",
+     "means": "Your child may be holding very tight.",
+     "next": "Hold the pencil farther from the tip and try again."
+    },
+    {
+     "see": "Jumps from pale to dark.",
+     "means": "The pressure comes in one step.",
+     "next": "Count slowly to five on the way up."
+    },
+    {
+     "see": "Snaps the point.",
+     "means": "A soft lead breaks easily.",
+     "next": "Sharpen it, a bit less long. That happens to everybody."
+    }
+   ],
+   "safety": "Pencils and pens point down when walking about. Use a closed sharpener, with no loose blade."
+  },
+  "tip-or-side": {
+   "title": "Tip or side?",
+   "materials": "You need one pencil with a long, sharp point, paper and a clock.",
+   "setup": "Draw two boxes as big as a playing card.",
+   "say": "Ask, \"Tip or side: which would you take for {small}, and which for {big}?\" Your child bets, then tries both ways in both boxes. Time the big one. Compare how wide one stroke is and how dark. Ask, \"Which one took longer? When would you use the wrong one on purpose?\"",
+   "watch": [
+    {
+     "see": "Tilts for the big one and stands the pencil up for the small one.",
+     "means": "Your child matches the tool to the job.",
+     "next": "Ask, \"What happens if the point is blunt?\""
+    },
+    {
+     "see": "Hardly makes a mark with the tilted pencil.",
+     "means": "The wood may be touching the paper.",
+     "next": "Lay it lower, or sharpen it so that more lead shows."
+    },
+    {
+     "see": "Fills the big one with the tip.",
+     "means": "It works, and takes long. Hatching, lines side by side, is a way too.",
+     "next": "Ask, \"What looks different?\""
+    }
+   ],
+   "safety": "Pencils and pens point down when walking about. Use a closed sharpener, with no loose blade."
+  },
+  "number-code": {
+   "title": "The number code",
+   "materials": "You need two pencils of the same kind, two sheets and something to hide behind.",
+   "setup": "Agree that 1 is hardly there and 5 is as dark as it goes without tearing.",
+   "say": "Hidden from view, draw one long line in five parts with this pressure: {code}. Your child looks and writes down the five numbers. Compare. Then your child draws a secret code and you read it. Ask, \"Which two numbers are easy to mix up? How could you draw them so that nobody mixes them up?\" Being one off is no mistake. The ups and downs are what count.",
+   "watch": [
+    {
+     "see": "Reads the ups and downs.",
+     "means": "Your child sees pressure in a line.",
+     "next": "Say, \"Now seven parts.\""
+    },
+    {
+     "see": "Gives all numbers one too high or too low.",
+     "means": "Your child has another scale, and it fits.",
+     "next": "Say, \"You read the change rightly.\""
+    },
+    {
+     "see": "Draws the 5 so hard that the paper tears.",
+     "means": "Your child has a strong hand.",
+     "next": "Say, \"5 is the darkest that the paper likes.\""
+    }
+   ],
+   "safety": "Pencils and pens point down when walking about."
+  },
+  "the-heavy-side": {
+   "title": "The heavy side",
+   "materials": "You need {thing}, one lamp, a soft pencil and paper.",
+   "setup": "Stand the lamp {lamp}. Dim the room a little.",
+   "say": "Say, \"Draw only the outline of {thing}, no shading. Let the line be thin where the light falls, and thick where it is dark.\" Show it to somebody who has not seen the lamp and ask, \"Where does the light come from?\" The thick part belongs {heavy}. Ask your child, \"Did one line say it? What else could a thick line say?\" Painters use it in many ways: weight, nearness, loudness.",
+   "watch": [
+    {
+     "see": "Gets the other person to point to the right side.",
+     "means": "The line carries the light.",
+     "next": "Move the lamp and draw it again."
+    },
+    {
+     "see": "Draws the line thick where the lamp is.",
+     "means": "Your child is thinking of strong light as a strong line.",
+     "next": "Cover the lamp for a moment and ask, \"Which side changes?\""
+    },
+    {
+     "see": "Shades the inside as well.",
+     "means": "It is a habit, and it helps the reader.",
+     "next": "Say, \"Now once with nothing but the line.\""
+    },
+    {
+     "see": "Leaves the other person with no idea.",
+     "means": "A line alone does not always tell.",
+     "next": "Make the thin part thinner and the thick part thicker."
+    }
+   ],
+   "safety": "Use a flashlight or a cool LED lamp, never into eyes. Keep the cord where nobody trips. No candles. Pencils and pens point down when walking about."
+  }
+ }
+}

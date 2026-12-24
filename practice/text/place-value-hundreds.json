@@ -1,0 +1,114 @@
+{
+ "title": "Hundreds, tens and ones",
+ "intro": "Your child is learning that ten tens make one hundred. A number with three digits tells hundreds, tens and ones from the left.",
+ "errors": {
+  "writes-what-it-hears": {
+   "means": "Your child may write each part in full as it is heard.",
+   "next": "Write 300, then lay the 7 on the last 0."
+  },
+  "turns-two-digits-round": {
+   "means": "It may be a slip, or your child may write the ones first.",
+   "next": "Read aloud what is written and ask, \"Is it what you heard?\""
+  },
+  "drops-the-empty-place": {
+   "means": "Your child may not see that an empty place needs a 0.",
+   "next": "Draw three boxes: hundreds, tens, ones. Ask, \"What goes in the empty one?\""
+  },
+  "mixes-teen-and-ten": {
+   "means": "Your child may hear -teen and -ty alike.",
+   "next": "Say both slowly."
+  },
+  "writes-the-parts-in-a-row": {
+   "means": "Your child may write each part in full, one after the other.",
+   "next": "Lay the 40 on the last two zeros of 300."
+  },
+  "keeps-the-order-it-sees": {
+   "means": "Your child may not be looking at how large each part is.",
+   "next": "Ask, \"Which part is the largest?\" It goes first."
+  },
+  "counts-on-by-one": {
+   "means": "Your child may not be looking at how far it is from one number to the next.",
+   "next": "Ask, \"How much is added each time?\""
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may have read the row from the right.",
+   "next": "Read it aloud from the left."
+  },
+  "gives-the-step": {
+   "means": "Your child may have answered \"How much is added?\"",
+   "next": "Say, \"Good, that is the step. Now use it.\""
+  }
+ },
+ "tasks": {
+  "write-the-number-you-hear": {
+   "title": "Write what you hear",
+   "about": "This checks whether your child can write a three-digit number that is said aloud."
+  },
+  "put-the-parts-together": {
+   "title": "Put the parts together",
+   "about": "This checks whether your child can join hundreds, tens and ones into one number."
+  },
+  "by-tens-past-the-hundred": {
+   "title": "Tens past a hundred",
+   "about": "This checks whether your child can go on and back by tens across a hundred."
+  },
+  "ten-tens-are-a-hundred": {
+   "title": "Ten tens, a hundred",
+   "materials": "Squared paper, blunt scissors and a pencil.",
+   "setup": "Cut strips of ten squares together, {s} of them.",
+   "say": "Ask, \"How many squares are on all these strips? Guess.\" Your child counts by tens and lays ten strips side by side: that is a big square of a hundred. Ask, \"How many hundreds do you get? How many strips are left?\" Write the number. Ask, \"How many strips would 300 need?\" Answer: {n} is {m}. 300 needs 30 strips.",
+   "watch": [
+    {
+     "see": "Counts 90, 100, 110 with no stop.",
+     "means": "Your child goes past the hundred safely.",
+     "next": "Ask, \"Counting by tens, what comes after 190?\""
+    },
+    {
+     "see": "Says 90, 100, 200.",
+     "means": "Your child may jump to hundreds after 100.",
+     "next": "Lay one more strip beside the big square and ask, \"How many squares were added?\""
+    },
+    {
+     "see": "Counts the squares one by one.",
+     "means": "That is sure, but slow.",
+     "next": "Ask, \"How many are on one strip? Do you have to count each one?\""
+    },
+    {
+     "see": "Writes a 0 for the ones.",
+     "means": "Your child may see that no single squares are left.",
+     "next": "Ask, \"What would change with one single square more?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Small pieces are a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  },
+  "three-cards-one-is-zero": {
+   "title": "Three cards with zero",
+   "materials": "Three small cards with the digits {d}, one on each, a line under each to show which way up, and paper and a pencil.",
+   "setup": "Lay the cards face up, mixed.",
+   "say": "Say, \"Make numbers with three digits, using all three cards.\" Your child writes each one and says it aloud. Ask, \"Do you have them all? How do you know? Which is the largest, and which the smallest? What happens when the 0 stands in front?\" Answer: {a}. The largest is {b}, the smallest {s}. With the 0 in front only two digits count.",
+   "watch": [
+    {
+     "see": "Goes by the first digit: all with this one, then all with that one.",
+     "means": "Your child has a plan for finding them all.",
+     "next": "Ask, \"How many would there be with no 0 among the cards?\""
+    },
+    {
+     "see": "Says that 0 can be left out.",
+     "means": "Your child may think that zero does nothing.",
+     "next": "Take the 0 away from {s} and ask, \"What do you read now?\""
+    },
+    {
+     "see": "Reads the number digit by digit.",
+     "means": "Your child may not say hundreds yet.",
+     "next": "Say, \"Read it with the word hundred.\""
+    },
+    {
+     "see": "Finds two or three of them.",
+     "means": "Your child may be moving cards at random.",
+     "next": "Ask, \"Which card can stand first?\""
+    }
+   ],
+   "safety": "Paper cards are small pieces, a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  }
+ }
+}

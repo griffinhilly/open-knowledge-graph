@@ -20,15 +20,23 @@ status: validated
 # How Seasons Affect Plants
 
 ## Core Idea
-Plants change with the seasons. In spring, seeds sprout, buds open, and plants begin to grow. In summer, plants grow their biggest and many produce flowers and fruit. In autumn, many trees lose their leaves (which often change color first), and plants begin to slow down. In winter, many plants go dormant -- they are still alive but stop growing until spring returns. These changes happen because plants respond to temperature and the amount of sunlight.
+Plants change with the seasons. In spring, seeds sprout, buds open, and plants begin to grow. In summer, plants grow their biggest and many produce flowers and fruit. In autumn, many trees lose their leaves (which often change color first), and plants begin to slow down. In places with four seasons, many plants are dormant in winter -- they are alive but not growing until spring. In warm places with a wet and a dry season, many trees drop their leaves in the dry months. Plants answer to the length of the day, to warmth and to water.
 
 ## How It's Best Learned
-Observe the same tree or plant throughout the school year and photograph or draw it each month. Plant seeds in spring and track their growth through the seasons. Collect fallen leaves in autumn and discuss why trees drop them. Compare deciduous trees (which lose leaves) to evergreen trees (which keep theirs).
+Choose a tree or bush you can reach from the ground and know is safe to touch. Each month, draw it or take a photo from the same spot. Look closely at a twig for buds, new leaves, old leaves, flowers and fruit, and write the date. Guess what comes next.
+
+Compare one that drops its leaves with one that stays green. Why do leaves cost water? Stand two mint stems in water, one without leaves. The leafy one uses more.
+
+Ask or read about the same month far away. Autumn is September to November in the north and March to May in the south. In many warm places trees drop their leaves in the dry season. Some wet, warm places are green all year.
+
+Touch only plants you know are safe. Leave climbing plants on trunks alone, because of poison ivy, even when they are bare. Eat no berries or mushrooms, put nothing in your mouth and wash your hands after. An adult does any cutting. Keep twigs away from your eyes and do not climb. Use plastic cups, not glass, and do not drink the water or eat the herbs after.
+
+Stuck? Look for buds on one twig, and return in two weeks.
 
 ## Common Misconceptions
 - Trees that lose their leaves in autumn are dead. They are dormant -- alive but resting. The roots and trunk are still living.
-- All plants lose their leaves in winter. Evergreen trees keep their leaves (needles) year-round.
-- Leaves change color because they are dying. Leaves change color because the green pigment (chlorophyll) breaks down, revealing other colors that were there all along.
+- All plants lose their leaves in winter. Evergreen plants have green leaves all year. Some have needles, like pine and spruce, and others have broad leaves, like holly, olive and many trees of warm places. They drop old leaves too, a few at a time. The larch has needles and does drop them all.
+- Leaves turn because the tree is dying. The tree lives, and it takes useful stuff back out of its leaves before it lets them go. The green breaks down, and yellow and orange show, which were there all the time. Many reds are newly made in autumn.
 
 ## Questions
 
@@ -37,9 +45,9 @@ Observe the same tree or plant throughout the school year and photograph or draw
   type: multiple-choice
   options:
     - "The leaves are too heavy for the tree to hold"
-    - "Dropping leaves helps the tree save water and energy during the cold winter when there is less sunlight for growth"
+    - "Without leaves the tree saves water in winter"
     - "The wind blows the leaves off"
-    - "The tree does not need leaves anymore because it is finished growing forever"
+    - "The tree has died and will not grow again"
   answer: 1
   explanation: "Trees use their leaves to capture sunlight and make food. In winter, there is less sunlight and it is harder for leaves to do their job. Keeping leaves would also waste water. By dropping its leaves, the tree goes into a resting state (dormancy) to survive the cold, dark winter. When spring brings warmth and longer days, the tree grows new leaves and starts again."
 
@@ -50,18 +58,18 @@ Observe the same tree or plant throughout the school year and photograph or draw
 
 - question: "How can you tell that a tree is still alive in winter even though it has no leaves?"
   type: short-answer
-  answer: "You can look for buds on the branches -- small bumps where new leaves will grow in spring. You can also scratch a small part of a twig and see green living tissue underneath the bark. The trunk and roots are alive even though the tree looks bare."
-  explanation: "Dormancy can look like death to an untrained eye. Learning to spot signs of life in a dormant tree -- buds, green tissue under bark -- builds observational skills and reinforces that dormancy is a temporary resting state."
+  answer: "You can look for buds on the branches -- small bumps where new leaves will grow in spring. A thin living twig bends a little, while a dead one is dry and snaps. An adult gardener may scratch a twig to see green under the bark, but looking for buds is enough. The trunk and roots are alive even though the tree looks bare."
+  explanation: "Dormancy can look like death to an untrained eye. Learning to spot signs of life in a resting tree, such as buds and twigs that bend, builds observational skills and reinforces that dormancy is a temporary resting state."
 ```
 
 ## Explainer
 
-Plants do not experience seasons the way people do -- they cannot put on a coat when it gets cold or turn on a light when days get short. Instead, they **change** with the seasons. These changes are some of the most visible signs of the seasons passing.
+Plants do not experience seasons the way people do -- they cannot put on a coat when it gets cold or turn on a light when days get short. Instead, they **change** with the seasons. These changes are among the clearest signs of the seasons. What follows is the year in places with four seasons. In the southern half of the world spring begins in September and autumn in March. In many warm places the year has a wet and a dry season: many trees there drop their leaves in the dry months and are green again around the time of the rains.
 
-In **spring**, plants wake up. Seeds that have been sitting in the soil through winter begin to sprout. Trees grow new buds that unfurl into fresh green leaves. Flowers push up from the ground. Everything starts growing because spring brings warmer temperatures and longer days with more sunlight -- the two things plants need most.
+In **spring**, plants wake up. Seeds that have been sitting in the soil through winter begin to sprout. Trees grow new buds that unfurl into fresh green leaves. Flowers push up from the ground. Many plants start growing, because spring brings warmth and longer days; they need water as well.
 
 In **summer**, plants are at their most active. With long hours of strong sunlight and warm temperatures, they grow fast, produce flowers, and many develop fruit or seeds. A garden in summer is bursting with green growth. This is the season when plants do most of their work -- capturing sunlight, building stems and leaves, and making the seeds that will become next year's plants.
 
-In **autumn**, something changes. Days get shorter and temperatures start dropping. Many trees respond by pulling valuable nutrients out of their leaves and storing them in their trunks and roots. As the green pigment (chlorophyll) in the leaves breaks down, other colors that were hidden underneath -- yellow, orange, red -- are revealed. That is why autumn leaves are so colorful. Eventually, the leaves dry out and fall off. The tree is not dying; it is preparing for winter.
+In **autumn**, something changes. Days get shorter and temperatures start dropping. Many trees, such as apple, cherry and birch, respond by pulling valuable nutrients out of their leaves and storing them in their trunks and roots. The green (chlorophyll) in the leaves breaks down, and yellow and orange, hidden until then, show. Many red colors are newly made in autumn, and scientists are still finding out why. That is why autumn leaves are so colorful. Eventually, the leaves dry out and fall off. The tree is not dying; it is preparing for winter.
 
-In **winter**, many plants enter a resting state called **dormancy**. They are still alive, but they stop growing. Without leaves, a tree uses very little energy and very little water -- just enough to survive until spring. Look closely at a winter tree and you will see small **buds** on the branches. Those buds contain next year's leaves, packed up tight, waiting for the warmth and sunlight of spring to trigger them to open.
+In **winter**, many plants enter a resting state called **dormancy**. They are still alive, but they stop growing. Without leaves, a tree uses very little energy and very little water -- just enough to survive until spring. Look closely at a winter tree and you will see small **buds** on the branches. Those buds contain next year's leaves, packed up tight, waiting for warmer, longer days. Not every plant lives through winter: a sunflower or a pumpkin plant dies and leaves its seeds, and a tulip or a daffodil waits underground as a bulb.

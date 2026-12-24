@@ -1,0 +1,118 @@
+{
+ "title": "Humidity and precipitation",
+ "intro": "Your child is learning that there is water in the air as a gas nobody can see, and that drops form when air cools enough. What lands depends on how warm the air is on the way down.",
+ "errors": {
+  "damp-means-rain": {
+   "means": "Before rain it often feels damp, so your child may think damp air means rain now.",
+   "next": "Ask, \"What else must happen before drops can fall?\""
+  },
+  "vapor-can-be-seen": {
+   "means": "We say that a kettle steams, so your child may think the mist is the gas.",
+   "next": "Say that what you see is drops, and the gas itself is clear."
+  },
+  "warm-and-cold-swapped": {
+   "means": "Cold and wet go together in many minds.",
+   "next": "Ask, \"Which cup gets wet outside, the cold one or the warm one?\""
+  },
+  "drying-needs-heat": {
+   "means": "The sun dries things fast, so your child may look only at warmth.",
+   "next": "Ask, \"Could a cold, dry wind dry a shirt too?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "The two names may be easy to mix up.",
+   "next": "Ask your child to say in one sentence each how the two differ."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this word yet.",
+   "next": "Look the word up in the lesson, then have your child make a clue for it."
+  }
+ },
+ "tasks": {
+  "what-is-it-called": {
+   "title": "What is it called?",
+   "about": "This checks whether your child knows the names for water that comes out of the air."
+  },
+  "damp-or-dry": {
+   "title": "Damp or dry?",
+   "about": "This checks whether your child can explain damp and dry air in everyday cases."
+  },
+  "wet-thermometer": {
+   "title": "Wet thermometer",
+   "materials": "A thermometer without mercury that has a bulb or a probe tip, such as a garden or kitchen one, and that shows room warmth, as many for meat start too high (not a digital room display, since water ruins it, and not a fever thermometer, since it shows only body warmth), a small piece of cotton cloth, water that has stood in the room for an hour, a piece of cardboard as a fan, paper and a pencil.",
+   "setup": "Read the dry thermometer. Then wrap the tip in the wet cloth and fan it gently with a piece of cardboard for three to five minutes, until the number stays the same. Read again: the difference is the gap.",
+   "say": "Ask, \"Will the wet one show more, less or the same?\" Usual result: less, since drying takes warmth away. Ask, \"When would the gap be small?\" Do it {spot}. Usual result: {r}. Ask, \"So what does a big gap tell us?\" In dry air, water dries fast into it. Ask, \"Why do you feel cold when you step out of the pool?\"",
+   "watch": [
+    {
+     "see": "Says big gap, dry air.",
+     "means": "Your child can read the test.",
+     "next": "Ask, \"What gap would you expect in fog?\" Hardly any."
+    },
+    {
+     "see": "Says the water was cold.",
+     "means": "That is a fair idea.",
+     "next": "Use water as warm as the room, and wait. The wet one still drops."
+    },
+    {
+     "see": "No gap at all.",
+     "means": "The air is very damp, or it was read too soon.",
+     "next": "Wait longer, or fan it."
+    }
+   ],
+   "safety": "Use a thermometer without mercury. A broken glass one is a job for a grown-up. Shower room: hot water and wet floor. You turn the taps and wipe the floor. Electric things stay away from water."
+  },
+  "when-does-it-fog": {
+   "title": "When does it fog?",
+   "materials": "A shiny metal cup or an empty, clean metal can with a smooth rim, room-warm water, small pieces of ice, a spoon and a thermometer without mercury.",
+   "setup": "Fill the cup half with water. Wipe the outside dry. Add ice piece by piece and stir. Your child draws a finger across the outside now and then.",
+   "say": "Ask, \"Will it fog? At how many degrees?\" Stop when the finger leaves a track, and read the thermometer. Write down room, time and number. Do it {day}. Usual result: {r}. Say, \"That number is called the dew point.\" Ask, \"What does a high dew point tell about the air?\" It has a lot of water in it. If no fog comes, the air is very dry. That is a result as well.",
+   "watch": [
+    {
+     "see": "Links the number to how damp the air is.",
+     "means": "Your child uses a measurement as evidence.",
+     "next": "Ask, \"What happens outside on a night that gets colder than this number?\" Dew or fog."
+    },
+    {
+     "see": "Says the cup leaks.",
+     "means": "Many people think so.",
+     "next": "Ask, \"Why was it dry before the ice went in?\""
+    },
+    {
+     "see": "Adds all the ice at once.",
+     "means": "Then you miss the moment.",
+     "next": "Start again with one small piece at a time."
+    }
+   ],
+   "safety": "Can: you check the rim for sharp edges. Ice: choking risk for a child under 3 or one who mouths things. Take it with a dry cloth or a spoon, not with wet hands. Breathe away from the cup, or it fogs from that. Wipe up water."
+  }
+ },
+ "lines": {
+  "water-names": "What is it called? Tap one. Then tap the check mark.",
+  "water-names.snow": "It stays below freezing all the way: snow.",
+  "water-names.rain": "It is warm enough all the way down: rain.",
+  "water-names.sleet": "Snow melts a little in a warm layer and freezes again in deep cold air near the ground. That is sleet.",
+  "water-names.freezing-rain": "The cold layer near the ground is so thin that the drops freeze only when they land.",
+  "water-names.hail": "Strong winds in the storm cloud hold the ice up, water freezes onto it, and it grows.",
+  "water-names.dew": "The grass cools the air beside it, and drops form right there. Nothing has fallen.",
+  "water-names.frost": "The glass is below freezing, and the gas turns to ice on it. Nothing has fallen.",
+  "water-names.fog": "Air near the ground has cooled so far that tiny drops float in it.",
+  "water-names.flip": "What is this? Tap one. Then tap the check mark.",
+  "humid-why.sticky": "Why? Tap one. Then tap the check mark.",
+  "humid-why.sticky.why": "Sweat cools you when it turns to gas. Damp air slows that.",
+  "humid-why.laundry": "On which day may it dry faster? Tap one. Then tap the check mark.",
+  "humid-why.laundry.why": "In fog the air already has about all the water it can have.",
+  "humid-why.kettle": "Where is the water a gas? Tap one. Then tap the check mark.",
+  "humid-why.kettle.why": "The gas cannot be seen. The mist is tiny drops. Look from far away, because steam burns.",
+  "humid-why.mountain": "Why does it rain on the first side? Tap one. Then tap the check mark.",
+  "humid-why.mountain.why": "Cool air can keep less water as a gas, so clouds and rain form.",
+  "humid-why.hundred": "What do you expect in the next few minutes? Tap one. Then tap the check mark.",
+  "humid-why.hundred.why": "The air must rise and cool, and drops must grow, before rain falls.",
+  "humid-why.winter": "What is true of the warm air inside? Tap one. Then tap the check mark.",
+  "humid-why.winter.why": "The same bit of water is in it, but warm air could have much more, so it dries your lips.",
+  "humid-why.glasses": "What happened? Tap one. Then tap the check mark.",
+  "humid-why.glasses.why": "The cold glass cools the air beside it, and drops form.",
+  "humid-why.dewnight": "Why is it wet? Tap one. Then tap the check mark.",
+  "humid-why.dewnight.why": "Dew does not fall. It forms where it is.",
+  "humid-why.layers": "What lands? Tap one. Then tap the check mark.",
+  "humid-why.layers.why": "It melts a little and freezes again before it lands."
+ }
+}

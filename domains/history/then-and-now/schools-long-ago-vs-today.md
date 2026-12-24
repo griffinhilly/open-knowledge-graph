@@ -21,55 +21,80 @@ status: draft
 # Schools Long Ago vs Today
 
 ## Core Idea
-Schools have changed a lot over time. Long ago, many children went to one-room schoolhouses where students of all ages learned together with a single teacher. They wrote on slate boards instead of paper, and there were no computers, projectors, or school buses. By comparing schools of the past with schools today, we can see how education has changed and what has stayed the same — like the basic goal of helping children learn.
+In the 1800s many children in the United States learned in one room with one teacher. They wrote on slates, which can be wiped and used again. Who could go was not the same for all. Laws, officials and schools kept out many Black children and children with disabilities, or sent them to separate schools. They took many Native children from their families. Families and pupils fought for change. Millions of children in the world have no school today.
 
 ## How It's Best Learned
-Show photos and illustrations of one-room schoolhouses and compare them with the students' own school. Let children try writing on small chalkboards or slate boards. Read first-person accounts or historical fiction about children going to school long ago. Create a Venn diagram comparing old schools and modern schools. Discuss: what would be the hardest part of going to school 150 years ago?
+1. Write a lesson on something you can wipe: a small board, or a sheet in a clear plastic sleeve with a dry-erase marker.
+2. Wipe it. Now nothing is left to look at. What do you have to do with your head?
+3. Be the teacher for two pupils of 5 and 12 at the same time. What does one do while you teach the other?
+4. Look at an old class photo. Who is in it? Who is missing, and why?
+5. Make three lists: only then, only now, both.
+6. Choose one thing about school you would keep and one you would change. Say why.
+
+Stuck? Think of one day from waking up to going home.
+
+Keep chalk dust away from your face. Wipe it with a damp cloth and do not blow it. Marker caps are a choking risk for a child under 3 or one who mouths things. If something at school hurts or frightens you, tell a grown-up you trust.
 
 ## Common Misconceptions
-- Children may think schools have always looked like their current school (schools looked very different in the past).
-- Some children believe children long ago did not go to school at all (many did, but the experience was very different; some also worked instead of attending school).
-- Children may assume one-room schoolhouses were bad (they worked well for their time and many students received a solid education in them).
+- You may think all children could go to school. (In several states it was against the law to teach enslaved people to read.)
+- You may think those who could not go did not want to learn. (Many learned in secret, though they could be punished.)
+- You may think one-room schools are all gone. (About 400 were still open in the United States in 2005.)
+- You may think a slate is a small chalkboard. (It is a flat stone, and one wrote on it with a slate pencil.)
+- You may think Native children went to boarding schools because they wanted to. (The United States and churches took them from their families, by force or by law, and punished them for speaking their own language.)
+- You may think everybody goes to school today. (Millions of children cannot, because of war, work, money or rules.)
 
 ## Questions
 
 ```yaml
 - question: "What was a 'one-room schoolhouse'?"
   type: multiple-choice
-  options: ["A school with only one student", "A school where all grade levels learned together in a single room with one teacher", "A school that only taught one subject", "A school that was open for only one hour"]
+  options: ["A school with only one pupil in it", "One room and one teacher for all ages", "One room where only one subject was taught", "A school open for only one hour each day"]
   answer: 1
-  explanation: "A one-room schoolhouse was a single room where students of all ages — from very young children to teenagers — learned together with one teacher. This was very common in the 1800s, especially in small towns and rural areas."
+  explanation: "Young children and teenagers sat in the same room. In the country there were many such schools in the 1800s."
 
-- question: "Children in one-room schoolhouses used laptops and tablets for their schoolwork."
-  type: true-false
-  answer: false
-  explanation: "Laptops and tablets did not exist when one-room schoolhouses were common. Students wrote on individual slate boards (small chalkboards) with chalk, or later on paper with pencils and pens that they dipped in ink."
-
-- question: "Name two differences between schools long ago and schools today."
-  type: short-answer
-  answer: "Long ago, all students of different ages were in one room together, and they wrote on slate boards. Today, students are separated by grade and use computers and notebooks."
-  explanation: "A good answer names at least two specific differences, such as one room vs many classrooms, slate boards vs computers, walking to school vs riding a bus, no electricity vs electric lights, or fewer subjects vs many subjects."
-
-- question: "What is something about school that has stayed the same over time?"
+- question: "Why did pupils write on slates?"
   type: multiple-choice
-  options: ["Students have always used computers", "Schools have always had cafeterias", "Teachers have always helped students learn new things", "Students have always worn uniforms"]
-  answer: 2
-  explanation: "While the tools, buildings, and rules of school have changed, the basic idea has stayed the same: a teacher helps students learn new things. That core purpose of school is the same whether it is 1826 or 2026."
+  options: ["A slate could be wiped and used again.", "A slate weighed much less than paper did.", "A slate kept each lesson for years."]
+  answer: 0
+  explanation: "Paper cost a family much. A slate lasted for years, but each lesson was gone when it was wiped."
 
-- question: "Long ago, all children everywhere went to school just like they do today."
+- question: "Name one thing that is different in school today and one thing that is the same."
+  type: short-answer
+  answer: "Today there are ramps and laptops. Friends still play tag at recess."
+  explanation: "Good answers name real things, such as a stove, a slate, one bucket for all, and things that stayed, such as reading aloud."
+
+- question: "What was there in schools of 1880 and is there today?"
+  type: multiple-choice
+  options: ["a photocopied worksheet for each pupil", "an older pupil who helps a younger one", "a loudspeaker that calls a class to the office"]
+  answer: 1
+  explanation: "Copies and loudspeakers came much later. Helping each other is old."
+
+- question: "Long ago all children could go to school if they wanted to."
   type: true-false
   answer: false
-  explanation: "Long ago, not all children went to school. Some children worked on farms or in factories. In many places, girls were not allowed to attend school. Over time, laws were passed requiring all children to go to school, which is why school is available to everyone today."
+  explanation: "Laws in several states forbade teaching enslaved children to read. The United States and churches took Native children from their homes. Many schools turned away children with disabilities. People fought to change it, and it is not finished in every country."
 ```
 
 ## Explainer
 
-Imagine walking into a small wooden building with one room, one teacher, and students of every age — from 5-year-olds to 15-year-olds — all learning together. That was a **one-room schoolhouse**, and for many children in the 1800s and early 1900s, that was what school looked like.
+It is your turn to light the stove before class.
 
-In a one-room schoolhouse, the teacher had to teach all subjects to all ages at the same time. While older students worked on reading and math, younger students might practice their letters. Students sat on wooden benches and wrote on **slate boards** — small, flat pieces of dark stone that they could write on with chalk and then wipe clean. There were no textbooks for every student, no whiteboards, and definitely no computers.
+In a school like this, one room held pupils aged 5 to 15, with one teacher. There was a wood stove, one bucket with a dipper for all to drink, an oil lamp, a steel pen and an ink bottle, and an outhouse in the yard.
 
-Getting to school was different too. There were no **school buses**. Children walked to school, sometimes for miles, through rain, snow, and mud. The school day often started early and ended when the light faded, since many schoolhouses did not have electric lights. In winter, students helped keep the room warm by bringing firewood.
+You wrote on a slate in a wooden frame. Paper cost much. A slate was wiped and used again for years.
 
-But here is what is interesting: even though the details were so different, the **purpose of school** was the same. Teachers wanted their students to learn to read, write, and do math. They wanted students to become good citizens and thoughtful people. Students made friends, played at recess, and sometimes got in trouble — just like today.
+Older pupils helped younger ones. Many went only from November to March and worked in the fields in summer.
 
-Over time, schools changed a lot. New buildings were constructed with separate classrooms for each grade. Electricity brought lights and eventually computers. School buses started carrying students to school. New subjects were added. Laws were passed saying that **all children** must have the chance to go to school. The tools changed, but the goal — helping young people learn and grow — has stayed the same for generations.
+Today schools have videos on a whiteboard, photocopies, loudspeakers, motor buses, ramps and elevators, laptops and smoke alarms.
+
+Some things are in both: tag at recess, reading aloud, spelling contests, maps, whispering and lunch from home.
+
+Not everybody could go. Frederick Douglass, enslaved as a boy, was not allowed to learn to read. He learned all the same, and later wrote books.
+
+For more than 100 years the United States and churches took many Native children to schools far from home. The children were punished for speaking their own language. The aim was to make them give up being Native. The schools did not keep the children safe. Some children died there and never came home. This was a great wrong, and it was never the fault of the children or their families. Many families still feel it, and they remember these children. Native nations live today. There are schools on the Navajo Nation that teach in Navajo.
+
+Black children were sent to separate schools. Families, among them Linda Brown's, went to court. In 1954 the Supreme Court said that this was against the law. In many places white officials and parents fought against it for years. Black children who went to the new schools needed much courage.
+
+Until 1975 more than a million children with disabilities had no place in public school in the United States.
+
+Today war, work or money still keep millions of children out.

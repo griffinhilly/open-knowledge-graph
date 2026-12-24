@@ -1,0 +1,440 @@
+{
+ "topic": "measuring-speed",
+ "understand": {
+  "two": "measure a distance and a time, then divide the distance by the time",
+  "thumb": "a thumb on a timer is late by about a fifth of a second; that matters much in a short run and little in a long one",
+  "again": "repeat and take the average; look for the reason when one result is far off",
+  "bias": "repeating does not mend a mistake that is made the same way each time",
+  "avg": "on a ramp or a real trip the result is the average speed, not the speed at each moment",
+  "unit": "compare speeds only in the same units"
+ },
+ "can": {
+  "one": {
+   "claim": "produce",
+   "does": "finds the distance for one hour"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds what is wrong with a measurement, and mends it"
+  },
+  "long": {
+   "claim": "explain",
+   "does": "sees that a longer run gives a steadier result"
+  },
+  "thumb": {
+   "claim": "explain",
+   "does": "measures own reaction time"
+  },
+  "slow": {
+   "claim": "transfer",
+   "does": "finds a way to measure a very slow or odd speed"
+  }
+ },
+ "errors": {
+  "repeats-a-number": {
+   "looks": "types one of the numbers from the question",
+   "suggests": "may not have worked anything out yet",
+   "next": "ask: is that for one, or for all of them?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "multiplies where sharing was needed",
+   "suggests": "both numbers are there, and times is well practiced",
+   "next": "ask: should one hour have more miles than all of them together?"
+  },
+  "adds-or-takes-instead": {
+   "looks": "takes one number from the other",
+   "suggests": "may see two numbers and no story",
+   "next": "draw a box for each hour and share the miles out"
+  },
+  "one-off": {
+   "looks": "is one too many or one too few",
+   "suggests": "a small slip in the times table",
+   "next": "check: your answer times the second number"
+  },
+  "divides-the-wrong-way": {
+   "looks": "divides the time by the distance, or multiplies",
+   "suggests": "the order is easy to mix up",
+   "next": "say the unit aloud: meters for each second"
+  },
+  "trusts-one-number": {
+   "looks": "takes a single result as the truth",
+   "suggests": "the display shows many digits",
+   "next": "measure the same roll three times"
+  },
+  "more-digits-more-true": {
+   "looks": "thinks a finer timer mends a late thumb",
+   "suggests": "digits look exact",
+   "next": "ask: who presses the button?"
+  },
+  "average-mends-all": {
+   "looks": "thinks repeating cures every mistake",
+   "suggests": "it does help against chance",
+   "next": "ask: is the mistake the same each time?"
+  },
+  "average-is-each-moment": {
+   "looks": "takes the average for the speed at every moment",
+   "suggests": "one number is given for the whole run",
+   "next": "ask: was it as fast at the top as at the bottom?"
+  },
+  "forgets-the-start-mark": {
+   "looks": "reads only the end of the tape",
+   "suggests": "a tape usually starts at 0",
+   "next": "ask: where did it start?"
+  },
+  "compares-bare-numbers": {
+   "looks": "compares numbers with different units",
+   "suggests": "the numbers stand out",
+   "next": "write both for one minute and in one unit"
+  },
+  "one-must-be-wrong": {
+   "looks": "thinks a small difference is somebody's fault",
+   "suggests": "school sums have one answer",
+   "next": "time one roll together with two timers"
+  }
+ },
+ "lines": {
+  "meas.short": "what helps most?",
+  "meas.short.why": "your thumb is late by about a fifth of a second: much in half a second, little in five",
+  "meas.odd": "what do you do?",
+  "meas.odd.why": "a result far away from the others usually has a reason: a late button, or a bump",
+  "meas.avg": "what is a good value for its speed?",
+  "meas.avg.why": "the average time is 10 seconds, and 20 ÷ 10 = 2",
+  "meas.late": "what about her speed?",
+  "meas.late.why": "her times are all too short; the same mistake every time does not go away in an average",
+  "meas.ramp": "what does this number tell you?",
+  "meas.ramp.why": "at the top it was slower, at the bottom faster",
+  "meas.units": "which one is faster?",
+  "meas.units.why": "in the same unit: 30 centimeters against 100",
+  "meas.six": "what is its speed?",
+  "meas.six.why": "3 ÷ 6: in one second it gets less than a meter",
+  "meas.tape": "what is its speed?",
+  "meas.tape.why": "from 3 to 9 are 6 feet, and 6 ÷ 3 = 2",
+  "meas.friends": "what do you think?",
+  "meas.friends.why": "nobody presses at exactly the right moment",
+  "meas.half": "how far is that in one minute?",
+  "meas.half.why": "a minute is twice as long, so the way is twice as long at the same speed",
+  "meas.fair": "what makes the test fair?",
+  "meas.fair.why": "then only the car can be the reason for a difference",
+  "meas.eye": "what is missing?",
+  "meas.eye.why": "eyes can tell which of two is faster; a number needs measuring"
+ },
+ "tasks": [
+  {
+   "id": "how-far-in-one-hour",
+   "can": "one",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "perOne",
+   "params": {
+    "kind": "speed",
+    "per": [
+     8,
+     25
+    ],
+    "many": [
+     3,
+     9
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "mend-the-measurement",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "meas",
+    "items": [
+     {
+      "id": "short",
+      "show": "You time a toy car over 1 foot. It takes about half a second, and your results jump about.",
+      "a": "Let it roll a longer way.",
+      "no": {
+       "Use a timer that shows more digits.": "more-digits-more-true",
+       "Time it once, but watch more closely.": "trusts-one-number"
+      }
+     },
+     {
+      "id": "odd",
+      "show": "You time the same roll three times: 4.1 seconds, 4.3 seconds, 9.0 seconds.",
+      "a": "Look into the 9.0, and time again.",
+      "no": {
+       "Take the average of all three results.": "average-mends-all",
+       "Take 9.0, since it is the last one.": "trusts-one-number"
+      }
+     },
+     {
+      "id": "avg",
+      "show": "A cat walks across a yard 20 feet wide. Three timings: 9, 10 and 11 seconds.",
+      "a": "2 feet per second",
+      "no": {
+       "Half a foot per second": "divides-the-wrong-way",
+       "200 feet per second": "divides-the-wrong-way"
+      }
+     },
+     {
+      "id": "late",
+      "show": "Lea always starts the timer half a second late, and stops it right on time. She repeats it ten times.",
+      "a": "It comes out too fast.",
+      "no": {
+       "It is right, since she did it ten times.": "average-mends-all",
+       "It comes out too slow.": "divides-the-wrong-way"
+      }
+     },
+     {
+      "id": "ramp",
+      "show": "A car starts from rest and rolls down a ramp of 4 meters in 2 seconds. So: 2 meters per second.",
+      "a": "Its average speed on the ramp",
+      "no": {
+       "Its speed at every moment": "average-is-each-moment",
+       "Its speed at the very top": "average-is-each-moment"
+      }
+     },
+     {
+      "id": "units",
+      "show": "Beetle A goes 30 centimeters in a minute. Beetle B goes 1 meter in a minute.",
+      "a": "B, since a meter is 100 centimeters.",
+      "no": {
+       "A, since 30 is more than 1.": "compares-bare-numbers",
+       "You cannot compare the two.": "compares-bare-numbers"
+      }
+     },
+     {
+      "id": "six",
+      "show": "A toy car goes 3 meters in 6 seconds.",
+      "a": "Half a meter per second",
+      "no": {
+       "2 meters per second": "divides-the-wrong-way",
+       "18 meters per second": "divides-the-wrong-way"
+      }
+     },
+     {
+      "id": "tape",
+      "show": "A ball rolls beside a tape measure. It starts at the 3 foot mark and passes the 9 foot mark 3 seconds later.",
+      "a": "2 feet per second",
+      "no": {
+       "3 feet per second": "forgets-the-start-mark",
+       "18 feet per second": "divides-the-wrong-way"
+      }
+     },
+     {
+      "id": "friends",
+      "show": "Two friends time the same roll. One gets 5.2 seconds, the other 5.4.",
+      "a": "That is normal for two thumbs.",
+      "no": {
+       "One of them made a bad mistake.": "one-must-be-wrong",
+       "The ball had two speeds.": "one-must-be-wrong"
+      }
+     },
+     {
+      "id": "half",
+      "show": "A walker goes 40 meters in half a minute.",
+      "a": "80 meters",
+      "no": {
+       "40 meters": "compares-bare-numbers",
+       "20 meters": "divides-the-wrong-way"
+      }
+     },
+     {
+      "id": "fair",
+      "show": "You want to know which of two toy cars rolls faster.",
+      "a": "Same ramp, same start, same length",
+      "no": {
+       "A longer way for the car that looks faster": "compares-bare-numbers",
+       "Only one try for each car": "trusts-one-number"
+      }
+     },
+     {
+      "id": "eye",
+      "show": "Tom says: I can see that this car goes 3 feet per second.",
+      "a": "A measured way and a measured time",
+      "no": {
+       "Nothing, if he has good eyes": "trusts-one-number",
+       "A timer that shows many more digits": "more-digits-more-true"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "short-run-long-run",
+   "can": "long",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "far": "two hand widths",
+      "ask2": "would the times lie closer together, compared with the whole time, if the marks were farther apart?",
+      "why": "try it with the second mark one big step away: the thumb is as late as before, but the run is longer"
+     },
+     {
+      "far": "one big step",
+      "ask2": "what would happen to your speed if you measured the way wrongly by a hand?",
+      "why": "work it out with a wrong distance: the speed is off by the same share"
+     },
+     {
+      "far": "two big steps",
+      "ask2": "is the ball as fast at the second mark as at the first?",
+      "why": "time the first half and the second half by themselves; on a hard floor the difference may be too small for a thumb, on a carpet you see it: the ball slows, so your number is an average"
+     }
+    ]
+   },
+   "materials": "a ball or toy car | a board or stiff book as a low ramp | a timer | a measuring tape | tape for marks | paper; a calculator is fine",
+   "setup": "ramp at one end of a bare floor | first mark at the foot of the ramp, second mark {far} farther on",
+   "ask": "let it go from the same place each time; start the timer at the first mark, stop it at the second | five goes: write each time down | ask: how far apart are your slowest and your fastest time? what is a good value? | divide the distance by it; say both units | ask before: {ask2} | {why}",
+   "watch": [
+    {
+     "see": "says a late thumb matters less in a long run",
+     "means": "sees where the error comes from",
+     "next": "ask: what would you do to time one blink?"
+    },
+    {
+     "see": "picks the time they like best",
+     "means": "wants a good result",
+     "next": "ask: which number would somebody else get?"
+    },
+    {
+     "see": "starts the timer when letting go at the top",
+     "means": "then the ramp is in the time and not in the distance",
+     "next": "ask: where does our distance begin?"
+    },
+    {
+     "see": "it stops before the second mark",
+     "means": "too slow for that length",
+     "next": "raise the ramp a little for all goes and begin again"
+    }
+   ],
+   "safety": "pick the ball up after, so nobody slips | small balls: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "catch-the-ruler",
+   "can": "thumb",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "hand": "the writing hand",
+      "second": "the other hand"
+     },
+     {
+      "hand": "the writing hand",
+      "second": "a sound as the signal: you say now when you let go"
+     },
+     {
+      "hand": "the other hand",
+      "second": "eyes closed and a tap on the shoulder as the signal"
+     }
+    ]
+   },
+   "materials": "a light wooden yardstick or meter stick, or a strip of stiff cardboard 20 inches (50 centimeters) long with the inches marked | paper",
+   "setup": "you hold the ruler at the top end, hanging down, the 0 at the bottom | child holds {hand} open round the 0, not touching",
+   "ask": "say: I let go without a word; catch it | read the number at the top of the thumb; five goes; take the middle number | look it up: 2 inches (5 centimeters) is 0.10 second; 4 inches (10 centimeters) 0.14; 6 inches (15 centimeters) 0.18; 8 inches (20 centimeters) 0.20; 12 inches (30 centimeters) 0.25; 16 inches (40 centimeters) 0.29; 20 inches (50 centimeters) 0.32 | ask: so how late is your thumb on a timer? | ask before: will it be quicker with {second}? try | ask: a car passes two marks in half a second. can you time that well?",
+   "watch": [
+    {
+     "see": "links it to timing with a thumb",
+     "means": "knows where the jumps in the results come from",
+     "next": "ask: a run of 10 seconds: does a fifth of a second still matter?"
+    },
+    {
+     "see": "catches it at 2 inches or less",
+     "means": "may have guessed the moment",
+     "next": "wait a different time before each drop"
+    },
+    {
+     "see": "the ruler falls through",
+     "means": "happens to most people now and then",
+     "next": "count it as a miss and go on"
+    },
+    {
+     "see": "is unhappy with the number",
+     "means": "sounds like a grade",
+     "next": "say: nobody is much quicker; swap, and let me try"
+    }
+   ],
+   "safety": "a light ruler with no sharp edge, over a table or a clear floor; feet out of the way"
+  },
+  {
+   "id": "the-speed-of-slow-things",
+   "can": "slow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "an ant or a beetle on a path, away from cars",
+      "plan": "lay a string along its way for 10 seconds without touching it, then measure the string"
+     },
+     {
+      "thing": "a drop of water running down the outside of a cold glass or a tilted plastic lid",
+      "plan": "mark two places beside it with tape and time the drop from one to the other"
+     },
+     {
+      "thing": "the tip of the minute hand on a clock with hands, taken off the wall by you",
+      "plan": "measure along the edge from one number to the next with a string: the tip needs 5 minutes for that"
+     },
+     {
+      "thing": "the shadow of a stick or a post on a sunny day",
+      "plan": "mark the end of the shadow, wait 20 minutes, mark it again and measure between the marks"
+     }
+    ]
+   },
+   "materials": "a ruler or string | a timer | paper",
+   "setup": "find {thing}",
+   "ask": "ask: how could we find its speed? what do we measure, and how? | child makes the plan first | a plan that works: {plan} | do it twice | say the result with both units | ask: how far would it get in an hour if it kept on like that? | ask: what was the hardest part to measure?",
+   "watch": [
+    {
+     "see": "has a plan for both the way and the time",
+     "means": "can measure what nobody showed",
+     "next": "ask: what makes your two results differ?"
+    },
+    {
+     "see": "has a time and no way, or the other way round",
+     "means": "half of a speed",
+     "next": "ask: how fast is 5 seconds?"
+    },
+    {
+     "see": "gives a number without units",
+     "means": "happens to grown-ups too",
+     "next": "ask: 3 what, in what time?"
+    },
+    {
+     "see": "the thing turns, stops or is gone",
+     "means": "real things do that",
+     "next": "ask: do we count the stops? | for the average speed: yes"
+    }
+   ],
+   "safety": "look at small animals, never touch or block them; wash hands after being outside | no climbing for the clock or on a windowsill | shadows: look at the ground, never at the sun"
+  }
+ ],
+ "left_out": {
+  "which of two is faster": "what-is-speed does it",
+  "own walking speed": "what-is-speed does it"
+ },
+ "sources": [
+  "https://www.physics.umd.edu/perg/SCL/Part%20I/Lab%200.pdf",
+  "https://serc.carleton.edu/37148.1618 (summary only)",
+  "https://ruralneuropractice.com/?p=4720",
+  "https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2025.1707477/full"
+ ]
+}

@@ -1,0 +1,391 @@
+{
+ "topic": "telling-time-minute-3rd",
+ "understand": {
+  "hour": "the hour is the number the short hand has passed, even when it is almost at the next one",
+  "minutes": "from one number to the next are five minutes; the small marks between count one each",
+  "together": "the two hands must agree: late in the hour the short hand is near the next number"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads a dial to the minute"
+  },
+  "words": {
+   "claim": "produce",
+   "does": "puts the two hands together when they are described"
+  },
+  "draw": {
+   "claim": "transfer",
+   "does": "draws times just before and just after the full hour"
+  },
+  "wait": {
+   "claim": "transfer",
+   "does": "follows a real dial minute by minute"
+  }
+ },
+ "errors": {
+  "takes-the-next-hour": {
+   "looks": "takes the number that the short hand has not reached yet",
+   "suggests": "may go to the nearest number",
+   "next": "ask: which hour has begun? has the next one?"
+  },
+  "drops-the-small-marks": {
+   "looks": "stops at the full five",
+   "suggests": "may leave out the small marks",
+   "next": "ask: is the long hand right on a number?"
+  },
+  "reads-the-number-as-minutes": {
+   "looks": "takes 2 marks past the 10 for 12 minutes",
+   "suggests": "may add the number and the marks",
+   "next": "count by fives around the dial up to the last number it passed, then go on by ones"
+  },
+  "swaps-the-hands": {
+   "looks": "reads the short hand as minutes and the long one as hours",
+   "suggests": "may not know yet which hand is which",
+   "next": "cover the long hand: which hour are we in?"
+  },
+  "mixes-full-and-half": {
+   "looks": "mixes up o’clock and half past",
+   "suggests": "may not look at the long hand",
+   "next": "ask: is the long hand at the top or at the bottom?"
+  },
+  "counts-one-five-too-many": {
+   "looks": "five minutes too late",
+   "suggests": "may start counting by fives at the 12",
+   "next": "the 1 is five minutes; the 12 is the start"
+  }
+ },
+ "lines": {
+  "hands": "what time is it?",
+  "hands.h4m52": "what time is it?",
+  "hands.h4m52.why": "the short hand has passed the 4, not yet the 5, so the hour is 4; the long hand: 10 × 5 = 50, and 2 more is 52",
+  "hands.h7m58": "what time is it?",
+  "hands.h7m58.why": "the short hand has passed the 7, not yet the 8, so the hour is 7; the long hand: 11 × 5 = 55, and 3 more is 58",
+  "hands.h2m09": "what time is it?",
+  "hands.h2m09.why": "the short hand has passed the 2, not yet the 3, so the hour is 2; the long hand: 1 × 5 = 5, and 4 more is 9",
+  "hands.h9m41": "what time is it?",
+  "hands.h9m41.why": "the short hand has passed the 9, not yet the 10, so the hour is 9; the long hand: 8 × 5 = 40, and 1 more is 41",
+  "hands.h11m48": "what time is it?",
+  "hands.h11m48.why": "the short hand has passed the 11, not yet the 12, so the hour is 11; the long hand: 9 × 5 = 45, and 3 more is 48",
+  "hands.h5m32": "what time is it?",
+  "hands.h5m32.why": "the short hand has passed the 5, not yet the 6, so the hour is 5; the long hand: 6 × 5 = 30, and 2 more is 32",
+  "hands.h1m54": "what time is it?",
+  "hands.h1m54.why": "the short hand has passed the 1, not yet the 2, so the hour is 1; the long hand: 10 × 5 = 50, and 4 more is 54",
+  "hands.h8m13": "what time is it?",
+  "hands.h8m13.why": "the short hand has passed the 8, not yet the 9, so the hour is 8; the long hand: 2 × 5 = 10, and 3 more is 13",
+  "hands.h12m37": "what time is it?",
+  "hands.h12m37.why": "the short hand has passed the 12, not yet the 1, so the hour is 12; the long hand: 7 × 5 = 35, and 2 more is 37",
+  "hands.h3m56": "what time is it?",
+  "hands.h3m56.why": "the short hand has passed the 3, not yet the 4, so the hour is 3; the long hand: 11 × 5 = 55, and 1 more is 56",
+  "hands.h6m19": "what time is it?",
+  "hands.h6m19.why": "the short hand has passed the 6, not yet the 7, so the hour is 6; the long hand: 3 × 5 = 15, and 4 more is 19",
+  "hands.h10m38": "what time is it?",
+  "hands.h10m38.why": "the short hand has passed the 10, not yet the 11, so the hour is 10; the long hand: 7 × 5 = 35, and 3 more is 38",
+  "hands.h2m47": "what time is it?",
+  "hands.h2m47.why": "the short hand has passed the 2, not yet the 3, so the hour is 2; the long hand: 9 × 5 = 45, and 2 more is 47",
+  "hands.h5m21": "what time is it?",
+  "hands.h5m21.why": "the short hand has passed the 5, not yet the 6, so the hour is 5; the long hand: 4 × 5 = 20, and 1 more is 21",
+  "hands.h12m53": "what time is it?",
+  "hands.h12m53.why": "the short hand has passed the 12, not yet the 1, so the hour is 12; the long hand: 10 × 5 = 50, and 3 more is 53",
+  "hands.h8m29": "what time is it?",
+  "hands.h8m29.why": "the short hand has passed the 8, not yet the 9, so the hour is 8; the long hand: 5 × 5 = 25, and 4 more is 29"
+ },
+ "tasks": [
+  {
+   "id": "every-single-minute",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "readClock",
+   "params": {
+    "step": 1
+   },
+   "items": 8
+  },
+  {
+   "id": "hands-in-words",
+   "can": "words",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "hands",
+    "items": [
+     {
+      "id": "h4m52",
+      "show": "The short hand is between the 4 and the 5. The long hand is 2 small marks past the 10.",
+      "a": "4:52",
+      "no": {
+       "4:12": "reads-the-number-as-minutes",
+       "4:50": "drops-the-small-marks"
+      }
+     },
+     {
+      "id": "h7m58",
+      "show": "The short hand is between the 7 and the 8. The long hand is 3 small marks past the 11.",
+      "a": "7:58",
+      "no": {
+       "7:14": "reads-the-number-as-minutes",
+       "8:58": "takes-the-next-hour"
+      }
+     },
+     {
+      "id": "h2m09",
+      "show": "The short hand is between the 2 and the 3. The long hand is 4 small marks past the 1.",
+      "a": "2:09",
+      "no": {
+       "3:09": "takes-the-next-hour",
+       "2:14": "counts-one-five-too-many"
+      }
+     },
+     {
+      "id": "h9m41",
+      "show": "The short hand is between the 9 and the 10. The long hand is 1 small mark past the 8.",
+      "a": "9:41",
+      "no": {
+       "9:09": "reads-the-number-as-minutes",
+       "9:40": "drops-the-small-marks"
+      }
+     },
+     {
+      "id": "h11m48",
+      "show": "The short hand is between the 11 and the 12. The long hand is 3 small marks past the 9.",
+      "a": "11:48",
+      "no": {
+       "11:12": "reads-the-number-as-minutes",
+       "11:53": "counts-one-five-too-many"
+      }
+     },
+     {
+      "id": "h5m32",
+      "show": "The short hand is between the 5 and the 6. The long hand is 2 small marks past the 6.",
+      "a": "5:32",
+      "no": {
+       "6:32": "takes-the-next-hour",
+       "5:37": "counts-one-five-too-many"
+      }
+     },
+     {
+      "id": "h1m54",
+      "show": "The short hand is between the 1 and the 2. The long hand is 4 small marks past the 10.",
+      "a": "1:54",
+      "no": {
+       "1:14": "reads-the-number-as-minutes",
+       "1:50": "drops-the-small-marks"
+      }
+     },
+     {
+      "id": "h8m13",
+      "show": "The short hand is between the 8 and the 9. The long hand is 3 small marks past the 2.",
+      "a": "8:13",
+      "no": {
+       "8:05": "reads-the-number-as-minutes",
+       "9:13": "takes-the-next-hour"
+      }
+     },
+     {
+      "id": "h12m37",
+      "show": "The short hand is between the 12 and the 1. The long hand is 2 small marks past the 7.",
+      "a": "12:37",
+      "no": {
+       "1:37": "takes-the-next-hour",
+       "12:42": "counts-one-five-too-many"
+      }
+     },
+     {
+      "id": "h3m56",
+      "show": "The short hand is between the 3 and the 4. The long hand is 1 small mark past the 11.",
+      "a": "3:56",
+      "no": {
+       "3:12": "reads-the-number-as-minutes",
+       "3:55": "drops-the-small-marks"
+      }
+     },
+     {
+      "id": "h6m19",
+      "show": "The short hand is between the 6 and the 7. The long hand is 4 small marks past the 3.",
+      "a": "6:19",
+      "no": {
+       "6:07": "reads-the-number-as-minutes",
+       "7:19": "takes-the-next-hour"
+      }
+     },
+     {
+      "id": "h10m38",
+      "show": "The short hand is between the 10 and the 11. The long hand is 3 small marks past the 7.",
+      "a": "10:38",
+      "no": {
+       "11:38": "takes-the-next-hour",
+       "10:43": "counts-one-five-too-many"
+      }
+     },
+     {
+      "id": "h2m47",
+      "show": "The short hand is between the 2 and the 3. The long hand is 2 small marks past the 9.",
+      "a": "2:47",
+      "no": {
+       "2:11": "reads-the-number-as-minutes",
+       "2:45": "drops-the-small-marks"
+      }
+     },
+     {
+      "id": "h5m21",
+      "show": "The short hand is between the 5 and the 6. The long hand is 1 small mark past the 4.",
+      "a": "5:21",
+      "no": {
+       "5:05": "reads-the-number-as-minutes",
+       "6:21": "takes-the-next-hour"
+      }
+     },
+     {
+      "id": "h12m53",
+      "show": "The short hand is between the 12 and the 1. The long hand is 3 small marks past the 10.",
+      "a": "12:53",
+      "no": {
+       "1:53": "takes-the-next-hour",
+       "12:58": "counts-one-five-too-many"
+      }
+     },
+     {
+      "id": "h8m29",
+      "show": "The short hand is between the 8 and the 9. The long hand is 4 small marks past the 5.",
+      "a": "8:29",
+      "no": {
+       "8:09": "reads-the-number-as-minutes",
+       "8:25": "drops-the-small-marks"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "just-before-just-after",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "7:58",
+      "b": "8:02",
+      "p": "at 7:58 a hair before the 8, at 8:02 a hair past it",
+      "l": "3 marks past the 11, then 2 marks past the 12",
+      "n": 8,
+      "m": "4 minutes: 2 to the hour and 2 after"
+     },
+     {
+      "a": "2:57",
+      "b": "3:04",
+      "p": "at 2:57 a hair before the 3, at 3:04 a hair past it",
+      "l": "2 marks past the 11, then 4 marks past the 12",
+      "n": 3,
+      "m": "7 minutes: 3 to the hour and 4 after"
+     },
+     {
+      "a": "11:56",
+      "b": "12:03",
+      "p": "at 11:56 a hair before the 12, at 12:03 a hair past it",
+      "l": "1 mark past the 11, then 3 marks past the 12",
+      "n": 12,
+      "m": "7 minutes: 4 to the hour and 3 after"
+     }
+    ]
+   },
+   "materials": "paper | a round lid to trace | pencil | ruler",
+   "setup": "draw two dials with numbers and small marks, or let your child do it",
+   "ask": "say: draw {a} on the first one and {b} on the second | ask: which hand moved a lot? which hardly moved? | cover the long hands: can you still tell which is which? | then: how many minutes lie between them? | answer: long hand {l}; short hand {p} | between them lie {m}",
+   "watch": [
+    {
+     "see": "draws the short hand a whole number earlier for {a}",
+     "means": "may set it right on the hour that is over",
+     "next": "ask: is that hour just starting or nearly done?"
+    },
+    {
+     "see": "draws the short hand right on the {n} both times",
+     "means": "nearly right; the difference is tiny",
+     "next": "ask: on which side of the {n} is it, if you look very closely?"
+    },
+    {
+     "see": "mixes up the two hands",
+     "means": "may need to say what each one does",
+     "next": "ask: which hand goes around once in an hour?"
+    },
+    {
+     "see": "counts the minutes from {a} to {b} over the full hour",
+     "means": "may see the hour as a meeting point",
+     "next": "ask: how many to the hour, and how many after it?"
+    }
+   ],
+   "safety": "points of pencils away from faces"
+  },
+  {
+   "id": "catch-the-minute",
+   "can": "wait",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "before breakfast",
+      "q": "where will the long hand be when we have finished eating?"
+     },
+     {
+      "w": "before you go out",
+      "q": "where will the long hand be when our shoes and coats are on?"
+     },
+     {
+      "w": "at bedtime",
+      "q": "where will the long hand be when your teeth are brushed?"
+     }
+    ]
+   },
+   "materials": "a wall clock or watch with hands that goes right | without one: a drawn dial with two paper hands, set by a phone",
+   "setup": "look at the clock together {w}",
+   "ask": "ask: what time is it, to the minute? | then: what will it be in one minute? watch until the long hand gets there | ask: {q} show the place, then say the time | look again when it is done | answer: read it off the clock together; on many clocks the hand creeps and is seldom right on a mark, so one minute off is fine",
+   "watch": [
+    {
+     "see": "says a time that is five minutes or an hour off",
+     "means": "may lose one of the two steps",
+     "next": "ask: which number did the long hand pass last? how many marks since?"
+    },
+    {
+     "see": "is a minute off",
+     "means": "normal while the hand moves",
+     "next": "look straight at the clock, not from the side"
+    },
+    {
+     "see": "the guess for later is far off",
+     "means": "guessing how long something takes is another skill",
+     "next": "write guess and time down; try again tomorrow"
+    },
+    {
+     "see": "reads the time from a phone",
+     "means": "right, but it does not show the hands",
+     "next": "ask: where must the hands be then?"
+    }
+   ],
+   "safety": "nobody climbs to reach a clock; a grown-up takes it down | a clock battery stays in the clock; a small round one that is swallowed, or maybe swallowed: emergency room at once, do not wait for signs, National Battery Ingestion Hotline 1-800-498-8666 | small paper hands: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "crossing the full hour": "telling-time-three-digit-precision-3rd",
+  "minutes to the hour": "time-to-the-minute"
+ },
+ "sources": [
+  "https://jnc.psychopen.eu/article/view/94",
+  "https://cpalms.org/PreviewStandard/Preview/15330 (summary only)"
+ ]
+}

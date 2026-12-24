@@ -1,0 +1,777 @@
+{
+ "topic": "consonant-blends-reading",
+ "understand": {
+  "what": "a blend is two or three consonants side by side, and each one keeps its own sound: st in stop, mp in jump",
+  "team": "sh, ch, th, ck are teams: two letters, one sound",
+  "read": "no new trick: say each sound in order, left to right, without stopping between them",
+  "both": "blends come at the start and at the end of words",
+  "slip": "the sound easiest to lose is the inside one: the t in stop, the r in frog, the n in hand"
+ },
+ "can": {
+  "word": {
+   "claim": "recognize",
+   "does": "finds the printed word that fits, among words that differ by a letter or two"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "tells a blend from two letters that make one sound"
+  },
+  "count": {
+   "claim": "recognize",
+   "does": "reads a word and counts its sounds, not its letters"
+  },
+  "read": {
+   "claim": "produce",
+   "does": "reads words that differ by one consonant"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds the sound a writer left out and says where it goes"
+  },
+  "hunt": {
+   "claim": "transfer",
+   "does": "finds and sorts such words in real print"
+  }
+ },
+ "errors": {
+  "loses-a-sound": {
+   "looks": "picks fog for frog, or had for hand",
+   "suggests": "may lose one of two consonants that stand side by side",
+   "next": "cover the word, uncover one letter at a time and say each sound"
+  },
+  "one-letter-off": {
+   "looks": "picks a word that looks nearly the same, such as clip for clap",
+   "suggests": "may look at a part of the word only",
+   "next": "put a finger under each letter, from the first to the last"
+  },
+  "letters-are-sounds": {
+   "looks": "says two sounds where two letters work as a team, as in ship or knot",
+   "suggests": "may be giving every letter a sound of its own",
+   "next": "say ship slowly and put down one finger for each sound: three fingers, four letters"
+  },
+  "joins-two-sounds": {
+   "looks": "says one sound where two consonants are both heard, as in frog",
+   "suggests": "may hear the blend as one lump",
+   "next": "say frog slowly, then say it without the r: fog. the r was a sound of its own"
+  },
+  "counts-letters": {
+   "looks": "gives the number of letters, such as five for brush",
+   "suggests": "may be counting what is seen, not what is heard",
+   "next": "close your eyes, hear the word, put down one finger for each sound"
+  },
+  "misses-a-sound": {
+   "looks": "gives a number that is too small, such as four for plant",
+   "suggests": "may lose the inside sound of a blend",
+   "next": "stretch the word; say plant, then pant, and ask what went missing"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-word-is-it",
+   "can": "word",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "find-word",
+    "silent": true,
+    "items": [
+     {
+      "id": "hand",
+      "a": "hand",
+      "no": {
+       "had": "loses-a-sound",
+       "sand": "one-letter-off"
+      }
+     },
+     {
+      "id": "frog",
+      "a": "frog",
+      "no": {
+       "fog": "loses-a-sound",
+       "from": "one-letter-off"
+      }
+     },
+     {
+      "id": "clap",
+      "a": "clap",
+      "no": {
+       "cap": "loses-a-sound",
+       "clip": "one-letter-off"
+      }
+     },
+     {
+      "id": "nest",
+      "a": "nest",
+      "no": {
+       "net": "loses-a-sound",
+       "next": "one-letter-off"
+      }
+     },
+     {
+      "id": "tent",
+      "a": "tent",
+      "no": {
+       "ten": "loses-a-sound",
+       "test": "one-letter-off"
+      }
+     },
+     {
+      "id": "sled",
+      "a": "sled",
+      "no": {
+       "led": "loses-a-sound",
+       "slid": "one-letter-off"
+      }
+     },
+     {
+      "id": "lamp",
+      "a": "lamp",
+      "no": {
+       "lap": "loses-a-sound",
+       "lump": "one-letter-off"
+      }
+     },
+     {
+      "id": "plant",
+      "a": "plant",
+      "no": {
+       "pant": "loses-a-sound",
+       "plan": "loses-a-sound",
+       "planet": "one-letter-off"
+      }
+     },
+     {
+      "id": "crab",
+      "a": "crab",
+      "no": {
+       "cab": "loses-a-sound",
+       "crib": "one-letter-off"
+      }
+     },
+     {
+      "id": "milk",
+      "a": "milk",
+      "no": {
+       "mill": "loses-a-sound",
+       "silk": "one-letter-off"
+      }
+     },
+     {
+      "id": "trap",
+      "a": "trap",
+      "no": {
+       "tap": "loses-a-sound",
+       "trip": "one-letter-off"
+      }
+     },
+     {
+      "id": "flag",
+      "a": "flag",
+      "no": {
+       "lag": "loses-a-sound",
+       "flap": "one-letter-off"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "blend-or-team",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "start-sounds",
+    "groups": {
+     "two": "two sounds",
+     "one": "one sound"
+    },
+    "items": [
+     {
+      "t": "stop",
+      "g": "two",
+      "e": {
+       "one": "joins-two-sounds"
+      }
+     },
+     {
+      "t": "frog",
+      "g": "two",
+      "e": {
+       "one": "joins-two-sounds"
+      }
+     },
+     {
+      "t": "sled",
+      "g": "two",
+      "e": {
+       "one": "joins-two-sounds"
+      }
+     },
+     {
+      "t": "clap",
+      "g": "two",
+      "e": {
+       "one": "joins-two-sounds"
+      }
+     },
+     {
+      "t": "grin",
+      "g": "two",
+      "e": {
+       "one": "joins-two-sounds"
+      }
+     },
+     {
+      "t": "snap",
+      "g": "two",
+      "e": {
+       "one": "joins-two-sounds"
+      }
+     },
+     {
+      "t": "plug",
+      "g": "two",
+      "e": {
+       "one": "joins-two-sounds"
+      }
+     },
+     {
+      "t": "swim",
+      "g": "two",
+      "e": {
+       "one": "joins-two-sounds"
+      }
+     },
+     {
+      "t": "twig",
+      "g": "two",
+      "e": {
+       "one": "joins-two-sounds"
+      }
+     },
+     {
+      "t": "ship",
+      "g": "one",
+      "e": {
+       "two": "letters-are-sounds"
+      }
+     },
+     {
+      "t": "chop",
+      "g": "one",
+      "e": {
+       "two": "letters-are-sounds"
+      }
+     },
+     {
+      "t": "thin",
+      "g": "one",
+      "e": {
+       "two": "letters-are-sounds"
+      }
+     },
+     {
+      "t": "shed",
+      "g": "one",
+      "e": {
+       "two": "letters-are-sounds"
+      }
+     },
+     {
+      "t": "chin",
+      "g": "one",
+      "e": {
+       "two": "letters-are-sounds"
+      }
+     },
+     {
+      "t": "phone",
+      "g": "one",
+      "e": {
+       "two": "letters-are-sounds"
+      }
+     },
+     {
+      "t": "knot",
+      "g": "one",
+      "e": {
+       "two": "letters-are-sounds"
+      }
+     },
+     {
+      "t": "sheep",
+      "g": "one",
+      "e": {
+       "two": "letters-are-sounds"
+      }
+     },
+     {
+      "t": "thumb",
+      "g": "one",
+      "e": {
+       "two": "letters-are-sounds"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "count-the-sounds",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "how-many",
+    "groups": {
+     "s3": "3 sounds",
+     "s4": "4 sounds",
+     "s5": "5 sounds"
+    },
+    "items": [
+     {
+      "t": "ship",
+      "g": "s3",
+      "e": {
+       "s4": "counts-letters"
+      }
+     },
+     {
+      "t": "duck",
+      "g": "s3",
+      "e": {
+       "s4": "counts-letters"
+      }
+     },
+     {
+      "t": "moss",
+      "g": "s3",
+      "e": {
+       "s4": "counts-letters"
+      }
+     },
+     {
+      "t": "that",
+      "g": "s3",
+      "e": {
+       "s4": "counts-letters"
+      }
+     },
+     {
+      "t": "chick",
+      "g": "s3",
+      "e": {
+       "s5": "counts-letters"
+      },
+      "w": "two"
+     },
+     {
+      "t": "shock",
+      "g": "s3",
+      "e": {
+       "s5": "counts-letters"
+      },
+      "w": "two"
+     },
+     {
+      "t": "thick",
+      "g": "s3",
+      "e": {
+       "s5": "counts-letters"
+      },
+      "w": "two"
+     },
+     {
+      "t": "chess",
+      "g": "s3",
+      "e": {
+       "s5": "counts-letters"
+      },
+      "w": "two"
+     },
+     {
+      "t": "stop",
+      "g": "s4",
+      "e": {
+       "s3": "misses-a-sound"
+      }
+     },
+     {
+      "t": "frog",
+      "g": "s4",
+      "e": {
+       "s3": "misses-a-sound"
+      }
+     },
+     {
+      "t": "milk",
+      "g": "s4",
+      "e": {
+       "s3": "misses-a-sound"
+      }
+     },
+     {
+      "t": "clap",
+      "g": "s4",
+      "e": {
+       "s3": "misses-a-sound"
+      }
+     },
+     {
+      "t": "nest",
+      "g": "s4",
+      "e": {
+       "s3": "misses-a-sound"
+      }
+     },
+     {
+      "t": "black",
+      "g": "s4",
+      "e": {
+       "s3": "misses-a-sound",
+       "s5": "counts-letters"
+      }
+     },
+     {
+      "t": "brush",
+      "g": "s4",
+      "e": {
+       "s3": "misses-a-sound",
+       "s5": "counts-letters"
+      }
+     },
+     {
+      "t": "stick",
+      "g": "s4",
+      "e": {
+       "s3": "misses-a-sound",
+       "s5": "counts-letters"
+      }
+     },
+     {
+      "t": "plant",
+      "g": "s5",
+      "e": {
+       "s4": "misses-a-sound",
+       "s3": "misses-a-sound"
+      }
+     },
+     {
+      "t": "stamp",
+      "g": "s5",
+      "e": {
+       "s4": "misses-a-sound",
+       "s3": "misses-a-sound"
+      }
+     },
+     {
+      "t": "crisp",
+      "g": "s5",
+      "e": {
+       "s4": "misses-a-sound",
+       "s3": "misses-a-sound"
+      }
+     },
+     {
+      "t": "blend",
+      "g": "s5",
+      "e": {
+       "s4": "misses-a-sound",
+       "s3": "misses-a-sound"
+      }
+     },
+     {
+      "t": "split",
+      "g": "s5",
+      "e": {
+       "s4": "misses-a-sound",
+       "s3": "misses-a-sound"
+      }
+     },
+     {
+      "t": "spend",
+      "g": "s5",
+      "e": {
+       "s4": "misses-a-sound",
+       "s3": "misses-a-sound"
+      }
+     },
+     {
+      "t": "frost",
+      "g": "s5",
+      "e": {
+       "s4": "misses-a-sound",
+       "s3": "misses-a-sound"
+      }
+     },
+     {
+      "t": "blast",
+      "g": "s5",
+      "e": {
+       "s4": "misses-a-sound",
+       "s3": "misses-a-sound"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-more-letter",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w1": "lap",
+      "w2": "clap",
+      "w3": "clamp",
+      "near": "cap or camp"
+     },
+     {
+      "w1": "rip",
+      "w2": "trip",
+      "w3": "strip",
+      "near": "tip or sip"
+     },
+     {
+      "w1": "end",
+      "w2": "bend",
+      "w3": "blend",
+      "near": "bed or led"
+     },
+     {
+      "w1": "pan",
+      "w2": "plan",
+      "w3": "plant",
+      "near": "pant or pat"
+     },
+     {
+      "w1": "it",
+      "w2": "slit",
+      "w3": "split",
+      "near": "sit or spit"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {w1}, {w2} and {w3} under each other in small letters | say none of them aloud | no picture",
+   "ask": "child reads the first word, then the next, then the last | ask at each step: which letters are new, and what did they add to the sound? | answer: {w1}, {w2}, {w3} | then point to them in mixed order | last: child says one of them in a sentence | check it yourself: put a finger under each letter in turn; did your voice say something for each one?",
+   "watch": [
+    {
+     "see": "reads all three, also in mixed order",
+     "means": "may be using every letter",
+     "next": "child makes a new chain of three words for you to read"
+    },
+    {
+     "see": "drops one sound, says something like {near}",
+     "means": "the inside sound of a blend is easy to lose",
+     "next": "cover the word, uncover one letter at a time, keep the voice going"
+    },
+    {
+     "see": "adds a small uh, such as buh or tuh, between the letters",
+     "means": "may have learned the letter sounds with an uh on the end",
+     "next": "say the sound short and go straight on to the next letter"
+    },
+    {
+     "see": "says a word that starts the same and does not fit the letters",
+     "means": "may be guessing from the first letter",
+     "next": "say: good start. now slide a finger to the very last letter"
+    },
+    {
+     "see": "sounds it out slowly, then says it right",
+     "means": "this is reading; speed comes with practice",
+     "next": "read the same three again tomorrow"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-lost-sound",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "The bus came to a sop.",
+      "bad": "sop",
+      "fix": "stop",
+      "gone": "t, after the s"
+     },
+     {
+      "line": "A green fog sat on the log.",
+      "bad": "fog",
+      "fix": "frog",
+      "gone": "r, after the f"
+     },
+     {
+      "line": "I put a samp on the letter.",
+      "bad": "samp",
+      "fix": "stamp",
+      "gone": "t, after the s"
+     },
+     {
+      "line": "My had has five fingers.",
+      "bad": "had",
+      "fix": "hand",
+      "gone": "n, before the d"
+     },
+     {
+      "line": "How high can you jup?",
+      "bad": "jup",
+      "fix": "jump",
+      "gone": "m, before the p"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "copy this line exactly, with its mistake: {line} | say: somebody who is learning to write wrote this",
+   "ask": "ask: what does it really say? | then: what did the writer mean? | then: which sound got lost, and where does its letter go? | answer: {bad} should be {fix}; the lost letter is {gone} | last: what could the writer do to catch this next time? | one good answer: say the word slowly and touch one letter for each sound",
+   "watch": [
+    {
+     "see": "reads {bad} as written, then mends it",
+     "means": "may be reading what is there, not what should be there",
+     "next": "child writes a line with one lost sound for you to mend"
+    },
+    {
+     "see": "reads {fix} at once and sees no mistake",
+     "means": "the sentence helped; good readers do this too",
+     "next": "cover all but {bad}: what do these letters say?"
+    },
+    {
+     "see": "knows a letter is missing, puts it in the wrong place",
+     "means": "may hear the sound and not yet its place in the row",
+     "next": "say {fix} slowly together, one finger for each sound"
+    },
+    {
+     "see": "says only: that is spelled wrong",
+     "means": "sees it, and has not yet said why",
+     "next": "ask: what would you tell the writer to listen for?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "blend-hunt",
+   "can": "hunt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "a page of a book you both like",
+      "the packets and boxes in the kitchen",
+      "the rules of a game",
+      "a leaflet or an old newspaper"
+     ]
+    }
+   },
+   "materials": "{place} | paper and pencil",
+   "setup": "make three columns: each letter is heard | a team with one sound | some of both",
+   "ask": "child finds ten words with two or more consonants side by side, says each word slowly and writes it in a column | examples: first column: milk, sport; second: fish, back; third: brush, three | skip any word you cannot agree on | ask: how can you check? | one way: one finger for each sound, then compare with the letters",
+   "watch": [
+    {
+     "see": "says the word slowly before choosing a column",
+     "means": "may be sorting by sound",
+     "next": "look for a word with three consonants in a row"
+    },
+    {
+     "see": "sorts by how the letters look",
+     "means": "may not be listening yet",
+     "next": "you say the word, child looks away and counts sounds"
+    },
+    {
+     "see": "puts ll, ss or tt in the team column",
+     "means": "right: two letters, one sound",
+     "next": "ask: what does the double letter sound like alone?"
+    },
+    {
+     "see": "puts a word with a silent letter, such as knee or lamb, in the team column",
+     "means": "a fair answer: the two letters give one sound there",
+     "next": "say so, and start a list of words with silent letters"
+    },
+    {
+     "see": "is unsure about ng or nk, as in sing and pink",
+     "means": "people do count these in different ways; ng is one sound, and nk is that sound and a k",
+     "next": "leave them out, or say sing and sink and compare"
+    }
+   ],
+   "safety": "packets only, from a shelf your child can reach; nothing with cleaning products in it"
+  }
+ ],
+ "left_out": {
+  "reading aloud on the screen": "the page cannot listen; the games test reading in the head, the cards reading aloud",
+  "long lists of blends to learn by heart": "the federal guide advises teaching each sound, then joining them",
+  "one-vowel words of three letters": "decoding-cvc-words covers them",
+  "words with tr or dr in the two games about counting sounds": "many people say them close to chr and jr, so counting sounds there is not a fair test; reading trap and trip apart is fair, so trap stays in the word game"
+ },
+ "sources": [
+  "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/wwc_foundationalreading_070516.pdf",
+  "https://fivefromfive.com.au/?p=827"
+ ],
+ "lines": {
+  "find-word.hand": "which word names the part of your arm with five fingers?",
+  "find-word.hand.why": "hand: h, a, n, d; both n and d are heard",
+  "find-word.frog": "which word names a small animal that jumps and lives near ponds?",
+  "find-word.frog.why": "frog: f, r, o, g; the r comes straight after the f",
+  "find-word.clap": "which word means to hit your hands together?",
+  "find-word.clap.why": "clap: c, l, a, p; without the l it is another word",
+  "find-word.nest": "which word names the place where a bird lays its eggs?",
+  "find-word.nest.why": "nest: n, e, s, t; both s and t are heard at the end",
+  "find-word.tent": "which word names the thing you sleep in when you go camping?",
+  "find-word.tent.why": "tent: t, e, n, t; it ends in two consonants, n and t",
+  "find-word.sled": "which word names a thing for riding down a snowy hill?",
+  "find-word.sled.why": "sled: s, l, e, d; the vowel is e",
+  "find-word.lamp": "which word names a thing that gives light?",
+  "find-word.lamp.why": "lamp: l, a, m, p; both m and p are heard",
+  "find-word.plant": "which word names a living thing with roots and leaves?",
+  "find-word.plant.why": "plant: p, l, a, n, t; five letters, five sounds",
+  "find-word.crab": "which word names a sea animal with claws that walks sideways?",
+  "find-word.crab.why": "crab: c, r, a, b; the r comes straight after the c",
+  "find-word.milk": "which word names a white drink that comes from cows?",
+  "find-word.milk.why": "milk: m, i, l, k; it ends in two consonants, l and k",
+  "find-word.trap": "which word names a thing for catching mice?",
+  "find-word.trap.why": "trap: t, r, a, p; the vowel is a",
+  "find-word.flag": "which word names a piece of cloth that flies from a pole?",
+  "find-word.flag.why": "flag: f, l, a, g; look at the last letter too",
+  "start-sounds": "read the word to yourself. its first two letters are consonants. do they make two sounds, or one sound together?",
+  "start-sounds.two": "both letters are heard, one after the other: a blend",
+  "start-sounds.one": "the two letters work as a team and give one sound",
+  "how-many": "read the word to yourself, then say it slowly. how many sounds has it? count sounds, not letters",
+  "how-many.s3": "three sounds; two letters in this word work as a team and give one sound",
+  "how-many.s4": "four sounds; say it slowly, one finger for each sound, and count a team such as sh or ck once",
+  "how-many.s5": "five sounds; every letter in this word is heard",
+  "how-many.two": "three sounds; this word has two teams of letters, one at the start and one at the end, and each team gives one sound"
+ }
+}

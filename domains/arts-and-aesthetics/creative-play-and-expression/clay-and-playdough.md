@@ -27,19 +27,29 @@ status: draft
 Clay and playdough are soft, squishy materials you can shape with your hands. You can roll, squish, pinch, poke, and mold them into anything you imagine. Making things with clay and playdough is a kind of art called sculpting, and it is a great way to use your hands and your imagination.
 
 ## How It's Best Learned
-Provide playdough or soft clay with simple tools (rolling pins, cookie cutters, plastic knives, forks for texture). Let children freely explore the material first before giving specific tasks. Make homemade playdough together. Show basic techniques like rolling balls, making snakes, and pinching.
+1. Give hands only and a lump as big as your fist, with nothing to copy. Say, "I wonder what one finger can do to this." Wait, then say what you see, such as a hole or a dent.
+2. Try one move at a time: rolling round and round between flat hands makes a ball, and back and forth on the table makes a snake. Pressing flat makes a pancake. A thumb pushed in, then pinching round, makes a bowl.
+3. Join two pieces by pressing hard and smoothing the dough over the crack. With clay, scratch and wet both sides first. Lift it to see if it holds.
+4. Later, make something that stands up alone. When it leans, ask, "What could you change?"
+
+Your child decides whether to keep it or squash it. If they only squeeze, that is enough. If they dislike the feel, offer a spoon. If stuck, do the move slowly with your own lump beside them, and leave their piece alone.
+
+Playdough is not for eating. Use shop-bought playdough, or homemade from a recipe that cooks the dough. Never use dough made with raw flour, because it can carry germs and hands go to mouths. Homemade dough is also very salty. Keep it from pets, because it can make them very ill. Many doughs contain wheat. Small bits are a choking risk for a child under 3 or one who mouths things. Wash hands after.
 
 ## Common Misconceptions
-- Playdough creations have to look like real things; abstract shapes and free exploration are valuable.
-- Clay and playdough are the same thing; clay can be dried and kept, while playdough is usually reused.
-- Squishing and destroying a creation is bad; remolding is part of the process and teaches that art can be temporary.
+- Your child rests one piece on another and expects it to stay. Touching is not joined, so show pressing and smoothing over the crack.
+- Your child pats a lump that was meant to be a ball, and it stays a lump. Do the move together, round and round between flat hands.
+- Your child builds a tall thing on a small bottom and it falls. Look at which end is thicker and ask what could change.
+- Your child is upset when something is squashed. Ask before anyone squashes it, then keep it or take a photo.
+- Your child thinks playdough and clay are the same. Both can dry out. Playdough is mostly kept soft and used again, and some clay is dried or baked hard to keep. Use clay that is ready-mixed, damp and sold for children. An adult does any baking. Wipe dried clay with a wet cloth and do not sweep.
+- What your child makes does not have to look like anything.
 
 ## Questions
 
 ```yaml
 - question: "What can you do with playdough?"
   type: multiple-choice
-  options: ["Only look at it", "Roll it, squish it, pinch it, and shape it", "Only cut it with scissors", "Only paint on it"]
+  options: ["Only look at it", "Roll, squish and shape it", "Only cut it with scissors", "Only paint on it"]
   answer: 1
   explanation: "Playdough is for shaping with your hands! You can roll, squish, pinch, poke, flatten, and mold it into all kinds of things."
 
@@ -71,6 +81,6 @@ Provide playdough or soft clay with simple tools (rolling pins, cookie cutters, 
 
 **There are so many ways to shape playdough and clay.** You can roll it between your hands to make a ball. You can roll it on the table to make a long snake. You can flatten it with your palm or a rolling pin. You can pinch off little pieces. You can poke holes with your finger or a stick. You can press things into it to make patterns and textures.
 
-**Playdough and clay feel wonderful in your hands.** They are soft and squishy and warm up as you work with them. Some people find it very calming to knead and squish playdough. Your hands are getting stronger every time you squeeze and shape the material. This helps with other things too, like holding a pencil and buttoning your coat.
+**Playdough and clay are soft and warm up in your hands.** Some people find squeezing dough calming. Some do not like the feel, and they can use a spoon or another tool. Squeezing, rolling and pinching give your hands and fingers practice.
 
 **One of the best things about playdough is that you can always start over.** If you make something and you do not like it, just squish it back into a ball and try again. There is no pressure to get it right the first time. Every time you squish and remake, you are learning and getting better. Some of the best ideas come from happy accidents when your creation turns into something you did not expect!

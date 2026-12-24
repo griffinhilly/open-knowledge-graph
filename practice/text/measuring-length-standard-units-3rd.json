@@ -1,0 +1,145 @@
+{
+ "title": "Measuring length",
+ "intro": "Your child is learning that length is the distance between the two ends, and how to measure it to the nearest inch from any mark on a ruler.",
+ "errors": {
+  "reads-only-the-end": {
+   "means": "Your child may forget where the strip starts.",
+   "next": "Ask, \"Where does it start? How many inches lie before that?\""
+  },
+  "counts-the-marks": {
+   "means": "Your child may be counting the marks and not the spaces between them.",
+   "next": "Hop from mark to mark and count the hops."
+  },
+  "one-off": {
+   "means": "Your child may lose count on the way.",
+   "next": "Count the spaces again, a finger on each."
+  },
+  "one-inch-off": {
+   "means": "Your child may lose count of the inches, or count marks and not the spaces between.",
+   "next": "Hop from mark to mark and count the hops."
+  },
+  "takes-the-farther-mark": {
+   "means": "Your child may always go up, always go down, or not compare.",
+   "next": "Draw the end between the two marks and ask, \"Which mark is nearer?\""
+  },
+  "mixes-up-the-units": {
+   "means": "Your child may be going by the number alone.",
+   "next": "Show an inch, then a foot, with your hands. Ask, \"Is the thing longer than that many?\""
+  }
+ },
+ "tasks": {
+  "start-anywhere": {
+   "title": "Start at any mark",
+   "about": "This checks whether your child measures from any mark."
+  },
+  "between-two-marks": {
+   "title": "Between two marks",
+   "about": "This checks whether your child gives the length to the nearest inch when the end lies between marks."
+  },
+  "inches-feet-or-miles": {
+   "title": "Inches, feet or miles?",
+   "about": "This checks whether your child tells inches, feet and miles by the size of the thing."
+  },
+  "all-of-these-are-six": {
+   "title": "Two strips, one number",
+   "materials": "Paper strips, a wooden or plastic ruler marked in that unit, blunt scissors and a pencil.",
+   "setup": "Say, \"We measure to the nearest {u}.\"",
+   "say": "Ask, \"Can you cut two strips that both count as {n}, but are not equally long?\" Your child cuts and measures. Then ask, \"What is the shortest one that still counts as {n}? The longest?\" Lay them side by side and ask, \"How much longer is one than the other?\" Answer: from {s} to {l}, so they can differ by {d}. What lies just halfway is a matter of agreement, and many people go up.",
+   "watch": [
+    {
+     "see": "Says that all must be equally long.",
+     "means": "Your child may think that a measured number is exact.",
+     "next": "Ask, \"Where does this strip really end?\""
+    },
+    {
+     "see": "Cuts strips on both sides of the mark.",
+     "means": "Your child may see what nearest means.",
+     "next": "Ask, \"How far may you go before it counts as the next number?\""
+    },
+    {
+     "see": "Goes past the halfway point.",
+     "means": "Your child may look only at the last number passed.",
+     "next": "Mark the halfway point between the two marks."
+    },
+    {
+     "see": "Starts at the end of the ruler, not at the 0.",
+     "means": "On many rulers the 0 lies a little further in.",
+     "next": "Ask, \"Where does this ruler begin to count?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down."
+  },
+  "three-people-three-numbers": {
+   "title": "Three people, three numbers",
+   "materials": "A wooden or plastic ruler or a paper tape, plus paper and a pencil.",
+   "setup": "Choose {t}. Two or three people measure it, one after the other. Nobody tells the number yet.",
+   "say": "Each one writes the length to the nearest inch. Then show the papers together. Ask, \"Are the numbers the same? Why might they differ? Who is right?\" Then agree on how to measure, and all do it again. Ask, \"Are they closer now?\" A likely reason: {w}. Small differences are normal.",
+   "watch": [
+    {
+     "see": "Says that somebody must be wrong.",
+     "means": "Your child may think that one exact number can always be found.",
+     "next": "Measure twice yourself and ask, \"Do you get the same?\""
+    },
+    {
+     "see": "Finds a reason in how it was measured.",
+     "means": "Your child may see that a rule for measuring helps.",
+     "next": "Ask, \"What should we all do in the same way?\""
+    },
+    {
+     "see": "Finds that all numbers are the same.",
+     "means": "That happens, since the nearest inch hides small differences.",
+     "next": "Do it once more in centimeters."
+    },
+    {
+     "see": "Leaves gaps or overlaps when moving the ruler.",
+     "means": "A gap makes the number too small, an overlap too large.",
+     "next": "Mark the end of the ruler with paper tape before moving it."
+    }
+   ],
+   "safety": "Use only a wooden or plastic ruler or a paper tape, no metal tape measure. Both feet stay on the floor, no climbing."
+  }
+ },
+ "lines": {
+  "near": "The strip lies on a ruler with inches. How long is it, to the nearest inch? Tap one. Then tap the check mark.",
+  "near.s0m6": "How long is it, to the nearest inch? Tap one. Then tap the check mark.",
+  "near.s0m6.why": "The nearest mark is 6. It starts at 0, so 6 inches. The real length is a little more than that.",
+  "near.s0m9": "How long is it, to the nearest inch? Tap one. Then tap the check mark.",
+  "near.s0m9.why": "The nearest mark is 9. It starts at 0, so 9 inches. The real length is a little less than that.",
+  "near.s2m8": "How long is it, to the nearest inch? Tap one. Then tap the check mark.",
+  "near.s2m8.why": "The nearest mark is 8. From 2 to 8 it is 8 − 2 = 6 inches. The real length is a little more than that.",
+  "near.s1m6": "How long is it, to the nearest inch? Tap one. Then tap the check mark.",
+  "near.s1m6.why": "The nearest mark is 6. From 1 to 6 it is 6 − 1 = 5 inches. The real length is a little less than that.",
+  "near.s3m10": "How long is it, to the nearest inch? Tap one. Then tap the check mark.",
+  "near.s3m10.why": "The nearest mark is 10. From 3 to 10 it is 10 − 3 = 7 inches. The real length is a little more than that.",
+  "near.s1m9": "How long is it, to the nearest inch? Tap one. Then tap the check mark.",
+  "near.s1m9.why": "The nearest mark is 9. From 1 to 9 it is 9 − 1 = 8 inches. The real length is a little more than that.",
+  "near.s4m9": "How long is it, to the nearest inch? Tap one. Then tap the check mark.",
+  "near.s4m9.why": "The nearest mark is 9. From 4 to 9 it is 9 − 4 = 5 inches. The real length is a little less than that.",
+  "near.s0m4": "How long is it, to the nearest inch? Tap one. Then tap the check mark.",
+  "near.s0m4.why": "The nearest mark is 4. It starts at 0, so 4 inches. The real length is a little more than that.",
+  "near.s2m11": "How long is it, to the nearest inch? Tap one. Then tap the check mark.",
+  "near.s2m11.why": "The nearest mark is 11. From 2 to 11 it is 11 − 2 = 9 inches. The real length is a little less than that.",
+  "near.s5m9": "How long is it, to the nearest inch? Tap one. Then tap the check mark.",
+  "near.s5m9.why": "The nearest mark is 9. From 5 to 9 it is 9 − 5 = 4 inches. The real length is a little more than that.",
+  "near.s3m7": "How long is it, to the nearest inch? Tap one. Then tap the check mark.",
+  "near.s3m7.why": "The nearest mark is 7. From 3 to 7 it is 7 − 3 = 4 inches. The real length is a little less than that.",
+  "near.s0m11": "How long is it, to the nearest inch? Tap one. Then tap the check mark.",
+  "near.s0m11.why": "The nearest mark is 11. It starts at 0, so 11 inches. The real length is a little less than that.",
+  "near.s1m4": "How long is it, to the nearest inch? Tap one. Then tap the check mark.",
+  "near.s1m4.why": "The nearest mark is 4. From 1 to 4 it is 4 − 1 = 3 inches. The real length is a little more than that.",
+  "near.s6m10": "How long is it, to the nearest inch? Tap one. Then tap the check mark.",
+  "near.s6m10.why": "The nearest mark is 10. From 6 to 10 it is 10 − 6 = 4 inches. The real length is a little less than that.",
+  "near.s2m6": "How long is it, to the nearest inch? Tap one. Then tap the check mark.",
+  "near.s2m6.why": "The nearest mark is 6. From 2 to 6 it is 6 − 2 = 4 inches. The real length is a little more than that.",
+  "near.s4m11": "How long is it, to the nearest inch? Tap one. Then tap the check mark.",
+  "near.s4m11.why": "The nearest mark is 11. From 4 to 11 it is 11 − 4 = 7 inches. The real length is a little more than that.",
+  "near.s0m7": "How long is it, to the nearest inch? Tap one. Then tap the check mark.",
+  "near.s0m7.why": "The nearest mark is 7. It starts at 0, so 7 inches. The real length is a little more than that.",
+  "near.s5m12": "How long is it, to the nearest inch? Tap one. Then tap the check mark.",
+  "near.s5m12.why": "The nearest mark is 12. From 5 to 12 it is 12 − 5 = 7 inches. The real length is a little less than that.",
+  "unit": "The number fits, but the unit is missing. Which one is it? Tap one. Then tap the check mark.",
+  "unit.in": "It is short enough to lie on a table. An inch is about as wide as a grown-up's thumb.",
+  "unit.ft": "It is as large as things in a room, on a street or in a zoo. A foot is as long as a school ruler of 12 inches.",
+  "unit.mi": "It is a long way to go. A mile is about 20 minutes of walking."
+ }
+}

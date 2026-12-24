@@ -1,0 +1,11 @@
+{
+ "id": "asking-why",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"It helps us find the reasons behind things instead of just accepting them\"",
+   "new": "    - \"It helps us find the reasons behind things\"",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

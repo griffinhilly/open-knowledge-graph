@@ -1,0 +1,611 @@
+{
+ "topic": "what-is-engineering",
+ "understand": {
+  "what": "engineers design things, or ways of doing things, that solve a problem",
+  "start": "it starts with a problem and the people who have it, not with building",
+  "things": "shoes, cups, bridges and bandages are designed, not only things with a plug",
+  "limits": "there are always limits: money, time, materials, safety; so a design is a trade",
+  "test": "a first try that fails shows what to change",
+  "science": "a scientist wants to find out, an engineer wants something that works; many people do both",
+  "repair": "repairing and running machines is skilled work too, often by mechanics and technicians"
+ },
+ "can": {
+  "goal": {
+   "claim": "recognize",
+   "does": "tells designing from finding out and from repairing"
+  },
+  "made": {
+   "claim": "recognize",
+   "does": "tells what people designed from what nature made"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "says which problem a small detail solves"
+  },
+  "ask": {
+   "claim": "transfer",
+   "does": "asks the user before building"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "designs, tests, changes one thing and tests again"
+  }
+ },
+ "errors": {
+  "mixes-science-and-design": {
+   "looks": "mixes up finding out and designing",
+   "suggests": "the two work hand in hand",
+   "next": "ask: at the end, is there an answer or a thing that does a job?"
+  },
+  "wrong-group": {
+   "looks": "puts it in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "ask: what made you choose that one?"
+  },
+  "repair-is-the-same": {
+   "looks": "takes repairing or running a machine for designing",
+   "suggests": "the most common picture: in one study 78 in 100 children said engineers repair cars",
+   "next": "ask: is there a new idea in it, or is the old one working again?"
+  },
+  "only-with-a-plug": {
+   "looks": "does not count simple things as designed",
+   "suggests": "many think of machines and electricity; few children in one study picked a cup or a shoe",
+   "next": "ask: who decided how thick the handle should be?"
+  },
+  "nature-made-it": {
+   "looks": "counts something from nature as designed by people",
+   "suggests": "it is useful, or neatly made",
+   "next": "ask: did a person plan its shape?"
+  }
+ },
+ "lines": {
+  "goal": "what is this person doing?",
+  "goal.find": "the goal is an answer: to know how the world works; that is science",
+  "goal.make": "the goal is a new thing or a better way that solves a problem; that is engineering",
+  "goal.fix": "the thing exists already; the goal is to keep it working",
+  "designed": "did people design it?",
+  "designed.y": "somebody had a problem and planned this to solve it",
+  "designed.n": "it grows, or an animal or the weather makes it",
+  "designed.lightning": "it is electric, and nobody planned it: it comes from storm clouds",
+  "designed.web": "clever work, made by an animal and not planned by people",
+  "designed.nest": "a bird builds it; no person planned it",
+  "designed.comb": "bees build it; no person planned its shape",
+  "designed.cave": "the waves wore it out of the rock; nobody planned it"
+ },
+ "tasks": [
+  {
+   "id": "what-is-the-job",
+   "can": "goal",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "goal",
+    "groups": {
+     "find": "finding out how something works",
+     "make": "designing something new",
+     "fix": "repairing or running what is there"
+    },
+    "items": [
+     {
+      "t": "Tests what bats do to find their way",
+      "g": "find",
+      "e": {
+       "make": "mixes-science-and-design",
+       "fix": "wrong-group"
+      }
+     },
+     {
+      "t": "Measures how fast ice melts in salt water",
+      "g": "find",
+      "e": {
+       "make": "mixes-science-and-design",
+       "fix": "wrong-group"
+      }
+     },
+     {
+      "t": "Studies why some bridges sway in the wind",
+      "g": "find",
+      "e": {
+       "make": "mixes-science-and-design",
+       "fix": "repair-is-the-same"
+      }
+     },
+     {
+      "t": "Asks which soil holds the most water",
+      "g": "find",
+      "e": {
+       "make": "mixes-science-and-design",
+       "fix": "wrong-group"
+      }
+     },
+     {
+      "t": "Draws ant paths to learn how ants find food",
+      "g": "find",
+      "e": {
+       "make": "mixes-science-and-design",
+       "fix": "wrong-group"
+      }
+     },
+     {
+      "t": "Plans a bridge that will not sway",
+      "g": "make",
+      "e": {
+       "find": "mixes-science-and-design",
+       "fix": "repair-is-the-same"
+      }
+     },
+     {
+      "t": "Invents a cup that is hard to tip over",
+      "g": "make",
+      "e": {
+       "find": "mixes-science-and-design",
+       "fix": "repair-is-the-same"
+      }
+     },
+     {
+      "t": "Tries out shapes for a quieter fan",
+      "g": "make",
+      "e": {
+       "find": "mixes-science-and-design",
+       "fix": "repair-is-the-same"
+      }
+     },
+     {
+      "t": "Draws a playground swing for wheelchairs",
+      "g": "make",
+      "e": {
+       "find": "mixes-science-and-design",
+       "fix": "repair-is-the-same"
+      }
+     },
+     {
+      "t": "Measures doorways for a new kind of wheelchair",
+      "g": "make",
+      "e": {
+       "find": "mixes-science-and-design",
+       "fix": "repair-is-the-same"
+      }
+     },
+     {
+      "t": "Changes the worn brakes on a car",
+      "g": "fix",
+      "e": {
+       "find": "wrong-group",
+       "make": "repair-is-the-same"
+      }
+     },
+     {
+      "t": "Drives a train from town to town",
+      "g": "fix",
+      "e": {
+       "find": "wrong-group",
+       "make": "repair-is-the-same"
+      }
+     },
+     {
+      "t": "Puts a new chain on an old bike",
+      "g": "fix",
+      "e": {
+       "find": "wrong-group",
+       "make": "repair-is-the-same"
+      }
+     },
+     {
+      "t": "Runs the crane at a building site",
+      "g": "fix",
+      "e": {
+       "find": "wrong-group",
+       "make": "repair-is-the-same"
+      }
+     },
+     {
+      "t": "Oils a door that squeaks",
+      "g": "fix",
+      "e": {
+       "find": "wrong-group",
+       "make": "repair-is-the-same"
+      }
+     },
+     {
+      "t": "Plans a test: do seeds sprout in the dark?",
+      "g": "find",
+      "e": {
+       "make": "mixes-science-and-design"
+      }
+     },
+     {
+      "t": "Measures how fast sound travels in water",
+      "g": "find",
+      "e": {
+       "make": "mixes-science-and-design"
+      }
+     },
+     {
+      "t": "Shapes a spoon for people with stiff fingers",
+      "g": "make",
+      "e": {
+       "find": "mixes-science-and-design",
+       "fix": "repair-is-the-same"
+      }
+     },
+     {
+      "t": "Thinks up a lid that toddlers cannot open",
+      "g": "make",
+      "e": {
+       "find": "mixes-science-and-design",
+       "fix": "repair-is-the-same"
+      }
+     },
+     {
+      "t": "Replaces a broken window pane",
+      "g": "fix",
+      "e": {
+       "make": "repair-is-the-same"
+      }
+     },
+     {
+      "t": "Tests old brakes and tightens what is loose",
+      "g": "fix",
+      "e": {
+       "make": "repair-is-the-same"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "did-people-design-it",
+   "can": "made",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "designed",
+    "groups": {
+     "y": "yes, people designed it",
+     "n": "no, it comes from nature"
+    },
+    "items": [
+     {
+      "t": "A drinking cup",
+      "g": "y",
+      "e": {
+       "n": "only-with-a-plug"
+      }
+     },
+     {
+      "t": "A bandage",
+      "g": "y",
+      "e": {
+       "n": "only-with-a-plug"
+      }
+     },
+     {
+      "t": "A shoelace",
+      "g": "y",
+      "e": {
+       "n": "only-with-a-plug"
+      }
+     },
+     {
+      "t": "A paper bag",
+      "g": "y",
+      "e": {
+       "n": "only-with-a-plug"
+      }
+     },
+     {
+      "t": "A bridge of stone",
+      "g": "y",
+      "e": {
+       "n": "only-with-a-plug"
+      }
+     },
+     {
+      "t": "A pencil",
+      "g": "y",
+      "e": {
+       "n": "only-with-a-plug"
+      }
+     },
+     {
+      "t": "A phone",
+      "g": "y",
+      "e": {
+       "n": "only-with-a-plug"
+      }
+     },
+     {
+      "t": "A flash of lightning",
+      "g": "n",
+      "e": {
+       "y": "nature-made-it"
+      },
+      "w": "lightning"
+     },
+     {
+      "t": "A spider's web",
+      "g": "n",
+      "e": {
+       "y": "nature-made-it"
+      },
+      "w": "web"
+     },
+     {
+      "t": "A bird's nest",
+      "g": "n",
+      "e": {
+       "y": "nature-made-it"
+      },
+      "w": "nest"
+     },
+     {
+      "t": "A snail's shell",
+      "g": "n",
+      "e": {
+       "y": "nature-made-it"
+      }
+     },
+     {
+      "t": "A wild oak tree",
+      "g": "n",
+      "e": {
+       "y": "nature-made-it"
+      }
+     },
+     {
+      "t": "A wild river in a canyon",
+      "g": "n",
+      "e": {
+       "y": "nature-made-it"
+      }
+     },
+     {
+      "t": "A dandelion in the grass",
+      "g": "n",
+      "e": {
+       "y": "nature-made-it"
+      }
+     },
+     {
+      "t": "A wooden spoon",
+      "g": "y",
+      "e": {
+       "n": "only-with-a-plug"
+      }
+     },
+     {
+      "t": "A zipper",
+      "g": "y",
+      "e": {
+       "n": "only-with-a-plug"
+      }
+     },
+     {
+      "t": "A brick",
+      "g": "y",
+      "e": {
+       "n": "only-with-a-plug"
+      }
+     },
+     {
+      "t": "A honeycomb full of honey",
+      "g": "n",
+      "e": {
+       "y": "nature-made-it"
+      },
+      "w": "comb"
+     },
+     {
+      "t": "Ice flowers on a cold window",
+      "g": "n",
+      "e": {
+       "y": "nature-made-it"
+      }
+     },
+     {
+      "t": "A cave in a cliff by the sea",
+      "g": "n",
+      "e": {
+       "y": "nature-made-it"
+      },
+      "w": "cave"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "why-is-it-like-that",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "part": "the handle on a mug",
+      "why": "the cup gets hot, and a hand can hold it without burning"
+     },
+     {
+      "part": "the ridges around the cap of a bottle",
+      "why": "wet or smooth fingers slip less when they turn it"
+     },
+     {
+      "part": "the little pull on a zipper",
+      "why": "fingers can hardly hold the small slider itself"
+     },
+     {
+      "part": "the wheels on a suitcase",
+      "why": "it is heavy to carry; rolling is easier"
+     },
+     {
+      "part": "the wide foot of a floor lamp or a highchair",
+      "why": "it does not tip over easily"
+     }
+    ]
+   },
+   "materials": "the thing itself, or a picture of one: {part}",
+   "setup": "look at it and use it for a moment, empty and cold",
+   "ask": "ask: look at {part}. which problem does it solve? | what would happen without it? | one answer: {why} | ask: who has trouble with it as it is? | someone with one free hand, with gloves on, someone who cannot see | ask: what would you change for that person? draw it",
+   "watch": [
+    {
+     "see": "names a person and their trouble",
+     "means": "begins with the problem, as engineers do",
+     "next": "ask: what would your change make worse? weight, price, washing?"
+    },
+    {
+     "see": "says it is there to look nice",
+     "means": "that can be a reason, too",
+     "next": "ask: and if it were gone, who would notice first?"
+    },
+    {
+     "see": "says it was always like that",
+     "means": "does not see that somebody decided it",
+     "next": "find an older or a different one and compare"
+    },
+    {
+     "see": "names a reason that is not in this card",
+     "means": "may be just as right",
+     "next": "ask: how could we test it?"
+    }
+   ],
+   "safety": "nothing hot in the mug | bottle cap: choking risk for a child under 3 or one who mouths things | no rocking of the lamp or the highchair | zipper not near skin or hair | suitcase not on stairs"
+  },
+  {
+   "id": "ask-the-customer",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "wish": "a box for my keys",
+      "secret": "it must hang beside the door, and you must be able to use it with one hand while you carry bags"
+     },
+     {
+      "wish": "a lamp for reading",
+      "secret": "somebody else sleeps in the same room, so only your book may be lit"
+     },
+     {
+      "wish": "a bag",
+      "secret": "it is for library books on a rainy day, and you want your hands free"
+     },
+     {
+      "wish": "a place for the cat",
+      "secret": "the cat is old and cannot jump, and the cover must go into the wash"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "you play the customer | keep this to yourself: {secret} | tell it only when a question asks about it",
+   "ask": "say: please design {wish} for me | then wait | if drawing starts at once, let it, then say what does not fit | child may ask anything, best before drawing | at the end child shows the plan, and you say what works for you and what does not | ask: which question helped the most? | then change places: child has a secret",
+   "watch": [
+    {
+     "see": "asks who, where, when or what for before drawing",
+     "means": "looks for the problem first",
+     "next": "ask: what else might a customer forget to say?"
+    },
+    {
+     "see": "draws at once",
+     "means": "ideas come fast; most people start that way",
+     "next": "say one thing in the plan that does not fit your secret, without telling why | ask: what would you ask me now?"
+    },
+    {
+     "see": "asks only about color",
+     "means": "a start",
+     "next": "say: ask me how I will use it"
+    },
+    {
+     "see": "is annoyed that you did not tell",
+     "means": "it is a trick of the game",
+     "next": "say: customers often do not know what they left out; shall I be the designer?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "fail-change-test",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "hold a book one hand above the table",
+      "stuff": "three sheets of paper and tape",
+      "test": "lay the book on top and count to ten",
+      "tip": "paper is stiff when it is rolled into tubes or folded into a zigzag"
+     },
+     {
+      "job": "keep a postcard standing up, so that it can be read from across the table",
+      "stuff": "one strip of thin cardboard and scissors",
+      "test": "blow at it softly once",
+      "tip": "a slot in a folded strip, a wide foot"
+     },
+     {
+      "job": "carry an apple across the room without a hand on the apple",
+      "stuff": "two sheets of paper and tape",
+      "test": "walk ten steps with it",
+      "tip": "a fold at the edge and a handle taped in two places"
+     }
+    ]
+   },
+   "materials": "{stuff}, and no more than that | the thing it is for",
+   "setup": "the job: {job} | say what counts as done before anybody builds: {test}",
+   "ask": "say: plan first; draw two ideas and choose one | build and test | ask: what exactly went wrong or was weak? | change only one thing, then test again | if stuck: {tip} | ask: what did the first try teach you?",
+   "watch": [
+    {
+     "see": "looks at where it failed and changes that place",
+     "means": "uses a failure as a clue",
+     "next": "ask: what would you do with twice the paper? and with half?"
+    },
+    {
+     "see": "starts all over after one failure",
+     "means": "thinks failure means a bad idea",
+     "next": "ask: which part was still good?"
+    },
+    {
+     "see": "changes many things at once",
+     "means": "cannot tell what helped",
+     "next": "say: one change, one test"
+    },
+    {
+     "see": "it works the first time",
+     "means": "good plan, or an easy job",
+     "next": "make it harder: a second light book, a longer way, less paper"
+    },
+    {
+     "see": "uses more stuff than was allowed",
+     "means": "the limit is the hard part",
+     "next": "say: engineers always have limits; what can you save?"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | a soft or light book, over the table, not over feet | tape bits off the floor"
+  }
+ ],
+ "left_out": {
+  "the steps of design as a fixed list": "real design goes back and forth; no order game",
+  "kinds of engineers": "later"
+ },
+ "sources": [
+  "https://peer.asee.org/14836.pdf"
+ ]
+}

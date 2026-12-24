@@ -1,0 +1,163 @@
+{
+ "title": "Growth spurts",
+ "intro": "Your child is learning that a growth spurt is a time of quick growing, that bones get longer near their ends, and that when the quick growing begins differs a lot from person to person.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two neighbors, or may be guessing.",
+   "next": "Say the two side by side and ask what differs."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this word yet, or may be guessing.",
+   "next": "Look the word up together and use it in a sentence today."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have begun from the end, or read the question the other way round.",
+   "next": "Ask, \"What has to be there before anything else can happen?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the steps and not yet what leads to what. With three steps it can also be a guess.",
+   "next": "Tell it as a story: this happens, and because of that the next thing happens."
+  },
+  "early-means-forever": {
+   "means": "Your child may see the class of today as the end of the story.",
+   "next": "Say, \"The start differs by years. Nobody can read the end from it.\""
+  },
+  "can-be-pushed": {
+   "means": "Your child may have seen ads that say pills or food make people taller.",
+   "next": "Ask, \"Who earns money with that?\""
+  },
+  "growing-must-hurt": {
+   "means": "Your child may go by the name \"growing pains.\"",
+   "next": "Say, \"Evening aches in both legs are common. One sore, swollen joint is for the doctor.\""
+  },
+  "thinks-it-never-stops": {
+   "means": "Your child may not know about the plates.",
+   "next": "Show the end of the paper bone, all hard."
+  },
+  "counts-the-lines": {
+   "means": "Your child may not have looked at the scale.",
+   "next": "Ask, \"How much is one line worth here?\""
+  },
+  "adds-instead": {
+   "means": "Your child may have missed the words how many more.",
+   "next": "Count up from the smaller bar."
+  },
+  "reads-one-bar": {
+   "means": "Your child may have stopped halfway.",
+   "next": "Ask, \"Which two years do we compare?\""
+  },
+  "one-line-off": {
+   "means": "Your child may have slipped a line.",
+   "next": "Follow the line across with a ruler."
+  },
+  "leaves-a-bar-out": {
+   "means": "Your child may have lost count.",
+   "next": "Tick off each bar."
+  },
+  "reads-the-wrong-bar": {
+   "means": "Your child may lose track of which bar is asked for.",
+   "next": "Put a finger on the name first, then go from there to the end of the bar."
+  }
+ },
+ "lines": {
+  "plate": "How do bones grow longer, and why does it stop? Start with the hormones. Tap them in order. Then tap the check mark.",
+  "plate.why": "Hormones give the signal. The soft plates near the bone ends make new tissue. It hardens, and one day the plates harden too.",
+  "growth-word": "Which word is this? Tap one. Then tap the check mark.",
+  "growth-word.why": "Each word names one thing: a body part, a messenger or plan inside the body, a time of growing, or a doctor's tool.",
+  "year-bars.read": "A made-up child grows some centimeters in each year of life. How many at {a}? Type the answer.",
+  "year-bars.more": "A made-up child grows some centimeters in each year of life. How many more at {a} than at {b}? Type the answer.",
+  "year-bars.all": "A made-up child grows some centimeters in each year of life. How many in all four years together? Type the answer.",
+  "spurt.late": "What is true? Tap one. Then tap the check mark.",
+  "spurt.late.why": "The start differs by years from person to person. If he wonders about it, a doctor can take a look.",
+  "spurt.girls": "Why? Tap one. Then tap the check mark.",
+  "spurt.girls.why": "On average, the quick time begins about two years earlier in girls.",
+  "spurt.ache": "What do doctors say about such aches? Tap one. Then tap the check mark.",
+  "spurt.ache.why": "They are called growing pains, but quick growing does not make them worse. Rubbing or warmth often helps. If they stay, ask a doctor.",
+  "spurt.knee": "What is right? Tap one. Then tap the check mark.",
+  "spurt.knee.why": "A swollen joint or a limp is not a growing pain. It can have a cause that needs care, so a doctor looks at it.",
+  "spurt.uncle": "Will his bones get longer? Tap one. Then tap the check mark.",
+  "spurt.uncle.why": "The soft plates that make bones longer have turned to bone. Stretching is still good for him.",
+  "spurt.ad": "What do you do? Tap one. Then tap the check mark.",
+  "spurt.ad.why": "No pill from a shop makes a healthy person taller. Pills from an ad can do harm.",
+  "spurt.feet": "Can that be? Tap one. Then tap the check mark.",
+  "spurt.feet.why": "Hands and feet often grow first, arms and legs a little later.",
+  "spurt.fast": "What may that be? Tap one. Then tap the check mark.",
+  "spurt.fast.why": "Growing about twice as fast as before is what a spurt in puberty looks like."
+ },
+ "tasks": {
+  "from-signal-to-stop": {
+   "title": "From signal to stop",
+   "about": "Your child puts the steps of bone growth in order."
+  },
+  "words-of-growing": {
+   "title": "Words of growing",
+   "about": "Your child matches the words of growing to what they mean."
+  },
+  "what-is-true-here": {
+   "title": "What is true here",
+   "about": "Your child answers a worry with what is known."
+  },
+  "year-by-year": {
+   "title": "Year by year",
+   "about": "Your child reads a made-up child's growing off a graph."
+  },
+  "paper-bone": {
+   "title": "Paper bone",
+   "materials": "Two strips of stiff paper about as long as a hand, scissors, tape and a pencil.",
+   "setup": "Draw two dots in the middle of the first strip, two fingers apart, and shade a narrow band near {place}. That strip is a young leg bone, and the shaded band is its soft plate.",
+   "say": "Say, \"This bone gets longer. Cut it at the band and tape in a new piece.\" Repeat, always at the band. Ask, \"How far apart are the dots now? So where was length added? What happens when the band becomes hard?\" The dots stay two fingers apart, since the middle did not stretch. Length was added at the band. When the band is hard, the bone gets no longer.",
+   "watch": [
+    {
+     "see": "Says the middle did not stretch.",
+     "means": "Your child may see how a bone gets longer.",
+     "next": "Ask, \"How is a rubber band different?\""
+    },
+    {
+     "see": "Thinks the whole bone stretches.",
+     "means": "Most people do.",
+     "next": "Pull a strip gently. Ask, \"Does paper stretch?\" Measure the dots again."
+    },
+    {
+     "see": "Asks what a doctor sees.",
+     "means": "It is a good question.",
+     "next": "Say, \"On an X-ray the soft band looks like a gap. In grown-ups it is gone.\""
+    },
+    {
+     "see": "Asks whether it hurts.",
+     "means": "It is a fair worry.",
+     "next": "Say, \"This growing is not something you feel.\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Cut paper only, and press or pull nobody's own bones."
+  },
+  "a-quick-year": {
+   "title": "A quick year",
+   "materials": "Paper and a pencil.",
+   "setup": "Here is a made-up person: {who}. They ask your child for advice.",
+   "say": "Ask, \"What is going on with them? What would you say? What would help this week?\" A possible answer: {answer}.",
+   "watch": [
+    {
+     "see": "Explains and has something practical.",
+     "means": "Your child may be able to use it when it comes.",
+     "next": "Ask, \"What would you have wanted to hear?\""
+    },
+    {
+     "see": "Says, that will be over soon.",
+     "means": "It may be so, but nobody knows when.",
+     "next": "Say, \"We cannot promise when. What helps today?\""
+    },
+    {
+     "see": "Begins to speak about themselves.",
+     "means": "It is close to home.",
+     "next": "Listen and do not compare. A worry about growing goes to the doctor."
+    },
+    {
+     "see": "Laughs at them.",
+     "means": "It can be a way of being shy.",
+     "next": "Say, \"This happens to nearly everyone. What would be a kind thing to say?\""
+    }
+   ],
+   "safety": "Use made-up people only. Do not discuss anybody's own height or body unless they bring it up."
+  }
+ }
+}

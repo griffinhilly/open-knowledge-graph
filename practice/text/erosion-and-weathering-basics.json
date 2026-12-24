@@ -1,0 +1,160 @@
+{
+ "title": "Weathering and erosion",
+ "intro": "Your child is learning that weathering breaks rock down where it is, erosion carries the bits away, and deposition is where they are dropped.",
+ "errors": {
+  "does-not-see-what-plants-do": {
+   "means": "Your child may not think of roots.",
+   "next": "Together, pull up a weed that you know is safe. Ask, \"What hangs on its roots?\""
+  },
+  "mixes-breaking-and-carrying": {
+   "means": "This is the most common mix-up, since the two words are often used as one.",
+   "next": "Ask, \"Is the bit still in its place, or on a journey?\""
+  },
+  "mixes-breaking-and-dropping": {
+   "means": "Your child may not know what is being asked.",
+   "next": "Act it out with a cookie: break, carry, put down."
+  },
+  "mixes-carrying-and-dropping": {
+   "means": "Both words have to do with moving bits, so your child may mix them up.",
+   "next": "Ask, \"Is the bit on its way, or has it come to rest?\""
+  },
+  "thinks-it-happens-at-once": {
+   "means": "Your child may feel that our own time is the whole time.",
+   "next": "Ask, \"How much does a river take off in one day? And in a million years?\""
+  },
+  "thinks-rivers-only-flow-through": {
+   "means": "A river may look far too weak to your child to make a valley.",
+   "next": "Stay away from streams and rivers after rain. Look at brown rain water running down a path. Ask, \"What is it carrying?\""
+  },
+  "thinks-rock-never-changes": {
+   "means": "Your child may think so because nobody sees it happen.",
+   "next": "Look for a worn stone step or an old wall."
+  }
+ },
+ "tasks": {
+  "break-carry-drop": {
+   "title": "Break, carry, drop",
+   "about": "This checks whether your child can tell breaking, carrying and dropping apart."
+  },
+  "read-the-land": {
+   "title": "Read the land",
+   "about": "This checks whether your child can read signs in a landscape and give the reason."
+  },
+  "shake-the-corners-off": {
+   "title": "Shake the corners off",
+   "materials": "You need {stuff}, a plastic box with a tight lid, and dark paper.",
+   "setup": "Put one piece aside, to compare. The rest go into the box, with the lid on tight.",
+   "say": "\"What will change after 50 shakes? And after 200? Draw your guess.\" Shake 50, open and look. Shake 150 more and look. Usual result: {res}. \"Which part went first? Why?\" (Corners stick out and get hit most.) \"What was breaking here, and what would be carrying?\" (Breaking: the knocking. Carrying: only if you pour the dust away.) \"Where in nature do stones get knocked like that?\" (In rivers, in waves, under ice.)",
+   "watch": [
+    {
+     "see": "Says corners go first because they stick out.",
+     "means": "Your child may see why river stones are round.",
+     "next": "Ask, \"What would the pieces look like after a whole day?\""
+    },
+    {
+     "see": "Says the pieces melted.",
+     "means": "Sugar makes one think of water.",
+     "next": "Ask, \"Was there any water in the box?\""
+    },
+    {
+     "see": "Sees no change.",
+     "means": "The shake was too soft.",
+     "next": "Do more shakes, or use fewer pieces, so that they fly farther."
+    },
+    {
+     "see": "Wants to eat the sugar or toast.",
+     "means": "Your child may do so with a clean box, if you allow it.",
+     "next": "Keep one of each to compare first."
+    }
+   ],
+   "safety": "Open the box away from the face, because of dust. Hold the lid tight. Small pieces are a choking risk for a child under 3 or one who mouths things. Do not shake it above a baby or a pet."
+  },
+  "ice-needs-more-room": {
+   "title": "Ice needs more room",
+   "materials": "A soft, clear plastic cup, water, a pen that writes on plastic or tape, and a freezer.",
+   "setup": "Fill the cup half full. Mark the water line exactly, at eye level, on a flat table. You stand it level in the freezer, with no lid. Wait until the next day.",
+   "say": "Ask before, \"Where will the line be when it is ice: higher, lower or the same? Mark your bet.\" The next day look. Usually the ice stands higher than the mark. \"Did somebody add water? So what happened?\" (The same water takes up more room as ice.) \"What if this water sat in a crack in a rock?\" Think of {link}. Then: {more}",
+   "watch": [
+    {
+     "see": "Links it to rock that splits.",
+     "means": "Your child can use the test for a new place.",
+     "next": "Ask, \"Where would this break more rocks: where it is always frozen, or where it freezes and thaws all the time?\" (The second.)"
+    },
+    {
+     "see": "Says there is more water now.",
+     "means": "This is natural, since it looks like more.",
+     "next": "Let it thaw and look at the line again."
+    },
+    {
+     "see": "The line did not change.",
+     "means": "It is not frozen through, or the cup stood crooked.",
+     "next": "Wait longer and stand it level."
+    },
+    {
+     "see": "Says ice is stronger than rock.",
+     "means": "It sounds right.",
+     "next": "Say, \"It does not have to be stronger all at once. It pushes a little, again and again.\""
+    }
+   ],
+   "safety": "Never use glass, and never a full or closed bottle: ice can burst them. Do not touch or lick things straight from the freezer. Ice pieces are a choking risk for a child under 3 or one who mouths things. Wipe up water.",
+   "values": {
+    "let the ice thaw, and look again. where is the water line now? (back at the mark, or a little below)": "Let the ice thaw, and look again. Where is the water line now? (Back at the mark, or a little below.)",
+    "freeze a second cup only half as full. does the ice rise half as much? (about that)": "Freeze a second cup only half as full. Does the ice rise half as much? (About that.)",
+    "stand a small plastic lid on the water before you freeze it. what happens to it? (it is lifted a little)": "Stand a small plastic lid on the water before you freeze it. What happens to it? (It is lifted a little.)"
+   }
+  },
+  "save-the-slope": {
+   "title": "Save the slope",
+   "materials": "Two trays or baking dishes, damp soil or sand, {cover}, a plastic bottle with small holes in the lid, made by you, and two plastic cups or bowls.",
+   "setup": "Work outdoors or on an old towel. Make the same slope in both trays: soil pressed down, one end propped on a book in a bag. Leave one bare, and protect the other with {cover}. Put a bowl under each low end.",
+   "say": "\"This is rain on two hills. Which hill will lose more soil? What will the water in the bowls look like?\" Pour the same amount from the same height on each. Usually the bare one loses more, and its water is darker. \"What did the cover do?\" (It softened the drops and slowed the water.) \"Now protect the bare hill your way. Use what you find, and test it with the same rain.\"",
+   "watch": [
+    {
+     "see": "Keeps rain and slope the same, and changes only the cover.",
+     "means": "Your child tests fairly.",
+     "next": "Ask, \"What if it rains three times as long?\""
+    },
+    {
+     "see": "Makes the bare hill flat or builds a wall.",
+     "means": "That works too.",
+     "next": "Ask, \"Where does the water go now? Who has it instead?\""
+    },
+    {
+     "see": "Both lose the same.",
+     "means": "There may be too much water at once, or a thin cover.",
+     "next": "Use less water, a thicker cover or a gentler slope."
+    },
+    {
+     "see": "Says the water made the soil.",
+     "means": "Your child sees brown water coming out.",
+     "next": "Let the bowl stand for an hour. Ask, \"What is at the bottom?\""
+    }
+   ],
+   "safety": "Use no soil from beside old painted walls or busy roads (lead), or places cats and dogs use, and wash hands after. You make the holes. Use plastic, not glass. Stay near water with a small child about, and empty all bowls at once after. Wipe wet floors. Take turf and leaves only from plants you know are safe. Keep soil out of the drain."
+  }
+ },
+ "lines": {
+  "rock-moves": "What is happening here? Tap one. Then tap the check mark.",
+  "rock-moves.break": "This is weathering. The rock cracks, crumbles or dissolves, and the bits have not traveled yet.",
+  "rock-moves.carry": "This is erosion. Water, wind, ice or the pull downhill takes the bits along.",
+  "rock-moves.drop": "This is deposition. What carried the bits slows down or melts, and they stay there.",
+  "erosion-why.canyon": "How did the canyon come about? Tap one. Then tap the check mark.",
+  "erosion-why.canyon.why": "Matching layers show the rock was once joined. The river carried the middle away over millions of years.",
+  "erosion-why.steps": "What made them so? Tap one. Then tap the check mark.",
+  "erosion-why.steps.why": "Each step rubs off very little. Many little bits add up.",
+  "erosion-why.two-hills": "Which one loses more soil? Tap one. Then tap the check mark.",
+  "erosion-why.two-hills.why": "Leaves soften the rain and roots hold the soil.",
+  "erosion-why.brown-river": "What makes it brown? Tap one. Then tap the check mark.",
+  "erosion-why.brown-river.why": "The rain washed soil into it. The river carries it on.",
+  "erosion-why.delta": "Where does the new land come from? Tap one. Then tap the check mark.",
+  "erosion-why.delta.why": "Slow water cannot carry as much, so it drops its load.",
+  "erosion-why.potholes": "What helped to break it? Tap one. Then tap the check mark.",
+  "erosion-why.potholes.why": "Water takes more room when it freezes, and pushes the crack wider each time.",
+  "erosion-why.mountains": "What is a good reason? Tap one. Then tap the check mark.",
+  "erosion-why.mountains.why": "Rain, ice and rivers have had more time to work on the older ones.",
+  "erosion-why.beach-pebble": "What happened to the pebble? Tap one. Then tap the check mark.",
+  "erosion-why.beach-pebble.why": "Corners stick out, so they break off first.",
+  "erosion-why.good-or-bad": "What could you answer? Tap one. Then tap the check mark.",
+  "erosion-why.good-or-bad.why": "What is lost in one place is dropped in another. Losing soil from fields is the harmful side."
+ }
+}

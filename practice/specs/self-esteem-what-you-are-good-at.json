@@ -1,0 +1,459 @@
+{
+ "topic": "self-esteem-what-you-are-good-at",
+ "understand": {
+  "what": "self-esteem = how you think and feel about yourself on the whole; it goes up and down, and it can grow",
+  "worth": "you do not have to earn being worth something; you are worth as much on a day when nothing works",
+  "grows": "it can grow when somebody likes you as you are, when you get better at something, and when you help somebody",
+  "one": "one thing that went well or badly tells about that thing, not about the whole person",
+  "strength": "a strength shows in what somebody does: stays calm, asks questions, notices who is missing",
+  "praise": "huge praise can make some children careful not to fail; saying what you saw helps more",
+  "mean": "mean voices from others are not the truth about you; if somebody keeps putting you down, tell a grown-up"
+ },
+ "can": {
+  "whole": {
+   "claim": "recognize",
+   "does": "tells a sentence about one thing from a judgment on the whole person"
+  },
+  "deed": {
+   "claim": "explain",
+   "does": "reads a strength from what somebody did"
+  },
+  "turn": {
+   "claim": "produce",
+   "does": "turns a harsh sentence into one that is true and helps"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "sees that different jobs need different strengths"
+  },
+  "mine": {
+   "claim": "produce",
+   "does": "may collect what it likes about itself"
+  }
+ },
+ "errors": {
+  "takes-one-thing-for-all": {
+   "looks": "hears a judgment on the whole person in a sentence about one thing",
+   "suggests": "one mistake can feel like everything",
+   "next": "ask: which day, which thing is meant?"
+  },
+  "overlooks-the-big-judgment": {
+   "looks": "hears one thing where a whole person is judged",
+   "suggests": "such sentences are heard so often that they sound normal",
+   "next": "listen for: I am, always, never, nobody"
+  },
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and say what makes it belong there"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-thing-or-the-whole-person",
+   "can": "whole",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "whole",
+    "groups": {
+     "one": "about one thing",
+     "all": "about the whole person"
+    },
+    "items": [
+     {
+      "t": "I lost this game.",
+      "g": "one",
+      "e": {
+       "all": "takes-one-thing-for-all"
+      }
+     },
+     {
+      "t": "I spelled three words wrong.",
+      "g": "one",
+      "e": {
+       "all": "takes-one-thing-for-all"
+      }
+     },
+     {
+      "t": "I cannot swim yet.",
+      "g": "one",
+      "e": {
+       "all": "takes-one-thing-for-all"
+      }
+     },
+     {
+      "t": "I forgot my line in the play.",
+      "g": "one",
+      "e": {
+       "all": "takes-one-thing-for-all"
+      }
+     },
+     {
+      "t": "I am quick at puzzles.",
+      "g": "one"
+     },
+     {
+      "t": "I came in last today.",
+      "g": "one",
+      "e": {
+       "all": "takes-one-thing-for-all"
+      }
+     },
+     {
+      "t": "I made Kim laugh.",
+      "g": "one"
+     },
+     {
+      "t": "I burned the toast.",
+      "g": "one",
+      "e": {
+       "all": "takes-one-thing-for-all"
+      }
+     },
+     {
+      "t": "My handwriting is hard to read.",
+      "g": "one",
+      "e": {
+       "all": "takes-one-thing-for-all"
+      }
+     },
+     {
+      "t": "I can whistle with two fingers.",
+      "g": "one"
+     },
+     {
+      "t": "I am a loser.",
+      "g": "all",
+      "e": {
+       "one": "overlooks-the-big-judgment"
+      }
+     },
+     {
+      "t": "I am no good.",
+      "g": "all",
+      "e": {
+       "one": "overlooks-the-big-judgment"
+      }
+     },
+     {
+      "t": "I ruin everything.",
+      "g": "all",
+      "e": {
+       "one": "overlooks-the-big-judgment"
+      }
+     },
+     {
+      "t": "I am the best person here.",
+      "g": "all",
+      "e": {
+       "one": "overlooks-the-big-judgment"
+      },
+      "w": "up"
+     },
+     {
+      "t": "I never do anything right.",
+      "g": "all",
+      "e": {
+       "one": "overlooks-the-big-judgment"
+      }
+     },
+     {
+      "t": "I am just stupid.",
+      "g": "all",
+      "e": {
+       "one": "overlooks-the-big-judgment"
+      }
+     },
+     {
+      "t": "I am worth more than Tom.",
+      "g": "all",
+      "e": {
+       "one": "overlooks-the-big-judgment"
+      },
+      "w": "up"
+     },
+     {
+      "t": "I will never be good at anything.",
+      "g": "all",
+      "e": {
+       "one": "overlooks-the-big-judgment"
+      }
+     },
+     {
+      "t": "I am a bad person.",
+      "g": "all",
+      "e": {
+       "one": "overlooks-the-big-judgment"
+      }
+     },
+     {
+      "t": "I am better than all of them.",
+      "g": "all",
+      "e": {
+       "one": "overlooks-the-big-judgment"
+      },
+      "w": "up"
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "what-did-you-see",
+   "can": "deed",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Omar",
+      "story": "In the game nobody had seen that little Ben had no card. Omar passed him one.",
+      "see": "he noticed who was missing something; he did something about it without a fuss"
+     },
+     {
+      "who": "Ida",
+      "story": "Ida asked in class: I do not get it, can you say it in another way?",
+      "see": "she asked, though others were listening; it helped more people than her"
+     },
+     {
+      "who": "Tom",
+      "story": "Tom's kite tore. He sat down, looked at the tear and tried tape. The kite still did not fly.",
+      "see": "he stayed with it, looked closely, had an idea"
+     },
+     {
+      "who": "Eva",
+      "story": "Two were quarreling. Eva said: let us eat first and talk later.",
+      "see": "she stayed calm and found a next step"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: {story}",
+   "ask": "ask: what did {who} do well here? do not say: {who} is nice; say what you saw | some things to see: {see} | ask: what is that good for, for {who} and for others? | ask: does it also count if it did not work out in the end?",
+   "watch": [
+    {
+     "see": "names a deed and what it is good for",
+     "means": "may see strengths where there is no medal",
+     "next": "look for one in a person you both know, and tell them"
+    },
+    {
+     "see": "says: nice, or clever",
+     "means": "has a word for the whole person",
+     "next": "ask: what did {who} do, so that you think so?"
+    },
+    {
+     "see": "says: nothing special",
+     "means": "looks for something big",
+     "next": "say: what would have happened without {who}?"
+    },
+    {
+     "see": "compares with itself: I could not do that",
+     "means": "measures itself",
+     "next": "say: we are only looking at {who} now; no ranking"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "say-it-truer",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Kim",
+      "harsh": "I am too stupid for math",
+      "fact": "Kim got four of ten right",
+      "true": "fractions are hard for me right now; I will ask somebody to show me the first step"
+     },
+     {
+      "who": "Raj",
+      "harsh": "nobody likes me",
+      "fact": "Raj was not asked to a party",
+      "true": "I was not asked, and that hurts; Omar does like to play with me"
+     },
+     {
+      "who": "Zoe",
+      "harsh": "I ruin everything",
+      "fact": "Zoe knocked over the paint on the poster",
+      "true": "I knocked over the paint; I am sorry, and I will help to paint it again"
+     },
+     {
+      "who": "Leo",
+      "harsh": "I am just a mean person",
+      "fact": "Leo shouted at his sister",
+      "true": "I shouted, and that was not all right; I will say sorry; I can also be kind to her"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "somebody in a story says: \"{harsh}\" | what had happened: {fact}",
+   "ask": "ask: what is true in it? what is not? | make a sentence that is true and helps to go on; not a sweet one that nobody believes | one way: {true} | ask: how would you say it to a friend? | ask: what if the first sentence still feels true? answer: that can be; feelings take longer than sentences",
+   "watch": [
+    {
+     "see": "finds a sentence that is true and kind",
+     "means": "may talk to itself like that one day",
+     "next": "ask: who could say this sentence to {who}, so that it helps?"
+    },
+    {
+     "see": "says: no, you are the best!",
+     "means": "wants to comfort",
+     "next": "ask: would {who} believe that?"
+    },
+    {
+     "see": "says: but it is so",
+     "means": "may know the sentence",
+     "next": "ask calmly: do you say that to yourself too? listen; no arguing"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "says they want to die, or want to hurt themselves",
+     "means": "some young children do say this; it does not always mean what an adult would mean | always taken seriously, also when it seems a joke",
+     "next": "911 or the emergency room now if child has hurt themselves or is in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if child is hard to wake, has a seizure or struggles to breathe | then: stay calm and keep child with you; do not leave child alone | say: I am glad you told me; I will help you | ask once, calmly, in plain words: what do you mean? what made you feel like that? | do not say: you do not mean that | call or text 988 in the US, day or night, for advice as a parent or carer, and call child's doctor today | with child beside you, or with another grown-up's help, put out of reach: all medicines, cleaning products, sharp things, cords, ropes and belts | guns: out of the home if possible; if not, unloaded, locked, bullets locked apart"
+    }
+   ],
+   "safety": "a story; do not ask: do you think that about yourself? again and again"
+  },
+  {
+   "id": "who-is-good-for-this",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "find a lost cat",
+      "ideas": "Ana sees tracks; Mia asks the neighbors, with a grown-up along; Ben waits by the food bowl; Finn draws a poster people stop to look at"
+     },
+     {
+      "job": "put on a circus show for the street",
+      "ideas": "Finn thinks up numbers; Ben practices; Mia invites people; Ana sees when a knot is loose"
+     },
+     {
+      "job": "look after a small garden for a whole year",
+      "ideas": "Ben waits and waters; Ana finds the first bugs; Mia asks how the neighbors do it; Finn builds a scarecrow"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "four made-up people: Ana notices tiny things; Ben can wait and does not give up; Mia makes new friends easily; Finn thinks up funny things | the job: {job}",
+   "ask": "ask: who could help with what? what is each strength good for here? | some ideas: {ideas} | ask: which strength could get in the way here, and when? | ask: is one of the four worth more than the others? answer: no; another job, another list",
+   "watch": [
+    {
+     "see": "finds a use for each of the four",
+     "means": "may see that strengths depend on the job",
+     "next": "make up a job in which Finn is the most important one"
+    },
+    {
+     "see": "says one of them is useless",
+     "means": "goes by the usual list of strengths",
+     "next": "ask: what if it takes three hours, and all lose heart?"
+    },
+    {
+     "see": "asks: and what could I do?",
+     "means": "begins to look at itself",
+     "next": "say what you have seen your child do; one thing, true, no more"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "my-own-page",
+   "can": "mine",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "start": "on a quiet afternoon",
+      "what": "things I know or can do now that were new to me this year"
+     },
+     {
+      "start": "after a good day",
+      "what": "things that I like doing, whether I am good at them or not"
+     },
+     {
+      "start": "before going to bed",
+      "what": "something kind I did, for somebody else or for myself"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "only if your child likes; you make a page too | {start}",
+   "ask": "write or draw: {what} | nobody corrects it, and nobody has to show it | if your child asks you: say one thing you have really seen, with day and place | not: you are the best | put it away; go on with it another time",
+   "watch": [
+    {
+     "see": "fills the page",
+     "means": "can look at itself in a friendly way",
+     "next": "ask nothing, or: would you like to keep it somewhere?"
+    },
+    {
+     "see": "sits before an empty page",
+     "means": "finds it hard, or does not like it",
+     "next": "say one thing you have seen; or leave it for today"
+    },
+    {
+     "see": "writes bad things only",
+     "means": "may have a hard time",
+     "next": "do not argue; say: I see you in another way; tell what you have seen; if it goes on for two weeks, or your child eats, sleeps or plays much less: call your child's doctor"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "says they want to die, or want to hurt themselves",
+     "means": "some young children do say this; it does not always mean what an adult would mean | always taken seriously, also when it seems a joke",
+     "next": "911 or the emergency room now if child has hurt themselves or is in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if child is hard to wake, has a seizure or struggles to breathe | then: stay calm and keep child with you; do not leave child alone | say: I am glad you told me; I will help you | ask once, calmly, in plain words: what do you mean? what made you feel like that? | do not say: you do not mean that | call or text 988 in the US, day or night, for advice as a parent or carer, and call child's doctor today | with child beside you, or with another grown-up's help, put out of reach: all medicines, cleaning products, sharp things, cords, ropes and belts | guns: out of the home if possible; if not, unloaded, locked, bullets locked apart"
+    }
+   ],
+   "safety": "no list of what your child is bad at; nothing about looks or weight"
+  }
+ ],
+ "left_out": {
+  "praise in three ways, then and now": "feeling-proud has the cards",
+  "how high is the child's self-esteem?": "no test, no number",
+  "looks and bodies": "not listed as strengths"
+ },
+ "sources": [
+  "https://news.osu.edu/when-being-called-incredibly-good-is-bad-for-children/",
+  "https://kidshealth.org/SeattleCH/en/kids/self-esteem.html"
+ ],
+ "lines": {
+  "whole": "said by somebody in a story: is it about one thing, or about the whole person?",
+  "whole.one": "it names one thing, on one day or up to now; it can be checked, and it can change",
+  "whole.all": "it judges a whole person; no single day and no single thing can tell that | if you often think such things about yourself, tell a grown-up you trust",
+  "whole.up": "it sounds good, but it also judges whole people; nobody is worth more or less than somebody else"
+ }
+}

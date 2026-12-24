@@ -1,0 +1,17 @@
+{
+ "id": "real-vs-make-believe",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"A girl loses her mitten in the snow\", \"A mitten walks home by itself\", \"A snowflake sings a song\", \"A girl walks through a wall\"]",
+   "new": "  options: [\"A girl loses her mitten in the snow\", \"A mitten walks home all by itself\", \"A snowflake sings a song\", \"A girl walks through a wall\"]",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"No, stories are either all real or all make-believe\", \"Yes, a story might have ordinary people in it, and then something impossible happens\", \"Make-believe cannot mix with real\", \"Only grown-up stories mix them\"]",
+   "new": "  options: [\"No, stories are either all real or all make-believe\", \"Yes, such as a real town where magic happens\", \"Make-believe cannot mix with real\", \"Only grown-up stories mix them\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

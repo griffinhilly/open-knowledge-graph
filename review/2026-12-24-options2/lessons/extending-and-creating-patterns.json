@@ -1,0 +1,11 @@
+{
+ "id": "extending-and-creating-patterns",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Red — because the pattern restarts with red after every two blues\"",
+   "new": "    - \"Red — because the pattern starts over\"",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

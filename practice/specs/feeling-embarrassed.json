@@ -1,0 +1,417 @@
+{
+ "topic": "feeling-embarrassed",
+ "understand": {
+  "what": "embarrassed = hot, wanting to hide, because others saw something you wish they had not",
+  "fits": "it can come from a mistake, from praise, or from being looked at",
+  "notice": "people often notice less than we think; shown with grown-ups; in a study, children from about four and grown-ups alike felt more embarrassed with others watching",
+  "fades": "it usually gets smaller with time; a memory of it can come back",
+  "laugh": "laughing about it helps some people; nobody has to",
+  "tease": "if others go on laughing or bring it up again and again, that is teasing or bullying, and a grown-up should help"
+ },
+ "can": {
+  "facts": {
+   "claim": "recognize",
+   "does": "tells what happened from what the person fears others think"
+  },
+  "kind": {
+   "claim": "transfer",
+   "does": "finds a kind thing to do when somebody is embarrassed"
+  },
+  "line": {
+   "claim": "explain",
+   "does": "tells laughing together from laughing at"
+  },
+  "test": {
+   "claim": "transfer",
+   "does": "bets how many people notice something odd, then finds out"
+  },
+  "tell": {
+   "claim": "produce",
+   "does": "hears a story from you, tells one if child likes"
+  }
+ },
+ "errors": {
+  "takes-the-thought-for-the-fact": {
+   "looks": "gives what the person fears as what happened",
+   "suggests": "when embarrassed, a fear can feel like news",
+   "next": "ask: who in the story said or did that?"
+  },
+  "rubs-it-out": {
+   "looks": "says it did not happen or nobody saw",
+   "suggests": "may want to make it better",
+   "next": "say: it did happen; how big was it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-really-happened",
+   "can": "facts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "about": "story",
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "saw",
+    "items": [
+     {
+      "id": "tray",
+      "show": "Kim drops her tray. Two children look up, then go on eating. Kim thinks: the whole room is staring at me.",
+      "a": "Two children looked up for a moment.",
+      "no": {
+       "The room stared at Kim for a long time.": "takes-the-thought-for-the-fact",
+       "Nobody at all noticed the tray.": "rubs-it-out"
+      }
+     },
+     {
+      "id": "mama",
+      "show": "Ben calls his teacher Mom. One boy giggles. The teacher smiles and goes on. Ben thinks: they will talk about this forever.",
+      "a": "One boy giggled, and the lesson went on.",
+      "no": {
+       "The class went on talking about it for weeks.": "takes-the-thought-for-the-fact",
+       "Nobody in the class heard what he said.": "rubs-it-out"
+      }
+     },
+     {
+      "id": "shirt",
+      "show": "Mia wears her sweater inside out all day. At four o'clock her friend says: oh, look! Mia thinks: everybody saw it and said nothing.",
+      "a": "A friend saw it at four o'clock.",
+      "no": {
+       "Everybody saw it, and they all kept quiet.": "takes-the-thought-for-the-fact",
+       "It was never inside out at all.": "rubs-it-out"
+      }
+     },
+     {
+      "id": "song",
+      "show": "Leo sings a wrong note. His aunt claps at the end. Leo thinks: I ruined the concert.",
+      "a": "He sang one wrong note, and his aunt clapped.",
+      "no": {
+       "He ruined the concert for the people who came.": "takes-the-thought-for-the-fact",
+       "He sang every note just right.": "rubs-it-out"
+      }
+     },
+     {
+      "id": "name",
+      "show": "Ana says a word wrong while reading aloud. A girl tells her how to say it. Ana thinks: now they all think I am stupid.",
+      "a": "A girl told her how to say it.",
+      "no": {
+       "They all think that Ana is stupid.": "takes-the-thought-for-the-fact",
+       "Ana read every word the right way.": "rubs-it-out"
+      }
+     },
+     {
+      "id": "trip",
+      "show": "Omar trips on the stairs. Four children laugh. One asks if he is hurt. Omar thinks: nobody here likes me.",
+      "a": "Four laughed, and one asked if he was hurt.",
+      "no": {
+       "The children on the stairs do not like Omar.": "takes-the-thought-for-the-fact",
+       "Not one of the children on the stairs laughed.": "rubs-it-out"
+      }
+     },
+     {
+      "id": "wave",
+      "show": "Eva waves at a stranger she takes for her uncle. The man waves back and walks on. Eva thinks: he will tell everyone.",
+      "a": "The man waved back and walked on.",
+      "no": {
+       "The man told everyone what she did.": "takes-the-thought-for-the-fact",
+       "The man really was her uncle.": "rubs-it-out"
+      }
+     },
+     {
+      "id": "goal",
+      "show": "Sam kicks the ball into his own goal. His team groans. The coach says: next one! Sam thinks: they will never let me play again.",
+      "a": "The team groaned, and the coach went on.",
+      "no": {
+       "The coach told him that he cannot play again.": "takes-the-thought-for-the-fact",
+       "The team was pleased with the goal.": "rubs-it-out"
+      }
+     },
+     {
+      "id": "rip",
+      "show": "Ida's pants rip in gym. All ten children look. The coach gives her a jacket. Ida thinks: I can never come back.",
+      "a": "All ten children looked. She got a jacket.",
+      "no": {
+       "She can never come back to the gym again.": "takes-the-thought-for-the-fact",
+       "Only one child looked, and then turned away.": "rubs-it-out"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "odd-sock-bet",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "two different socks",
+      "day": "see several people"
+     },
+     {
+      "thing": "a sticker on your sleeve",
+      "day": "go to the store"
+     },
+     {
+      "thing": "a sweater worn inside out",
+      "day": "have visitors"
+     }
+    ]
+   },
+   "materials": "{thing} | paper and pencil",
+   "setup": "you are the one who wears it, not child, on a day when you {day}",
+   "ask": "child bets: how many people will say something? how many will notice and say nothing? | write it down | at the end of the day, count who said something, and ask one or two people: did you see anything odd about me? | compare with the bet | ask: what does that tell us? what does it not tell us?",
+   "watch": [
+    {
+     "see": "fewer noticed than the bet",
+     "means": "often so",
+     "next": "ask: what were they looking at in its place?"
+    },
+    {
+     "see": "more noticed than the bet",
+     "means": "happens too",
+     "next": "ask: and what did they do then? was it bad?"
+    },
+    {
+     "see": "wants to wear one too",
+     "means": "it is fun",
+     "next": "fine, if it is child's own idea and allowed there"
+    },
+    {
+     "see": "finds it embarrassing that you do it",
+     "means": "a real feeling",
+     "next": "do it where child is not there, and tell the result later"
+    }
+   ],
+   "safety": "child is never made to look odd in public"
+  },
+  {
+   "id": "what-a-friend-can-do",
+   "can": "kind",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "Finn slips and sits down in a puddle",
+      "who": "Finn",
+      "small": "ask if he is hurt, lend a jacket",
+      "big": "call others to come and look"
+     },
+     {
+      "event": "Nora is praised in front of everybody for a long time",
+      "who": "Nora",
+      "small": "talk of something else",
+      "big": "say: look how shy she is!"
+     },
+     {
+      "event": "Raj reads out the wrong page",
+      "who": "Raj",
+      "small": "show him the page",
+      "big": "groan aloud"
+     },
+     {
+      "event": "Zoe has food on her cheek",
+      "who": "Zoe",
+      "small": "tell her softly",
+      "big": "laugh and point"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: {event} | {who} wants to hide",
+   "ask": "ask: what could a friend do that makes it smaller? and what would make it bigger? | could be, smaller: {small}; bigger: {big} | then: how can the friend find out what {who} would like?",
+   "watch": [
+    {
+     "see": "chooses something quiet and quick",
+     "means": "sees that less fuss can be kinder",
+     "next": "ask: and later, when you two are alone?"
+    },
+    {
+     "see": "chooses to do nothing",
+     "means": "can be kind too, if nobody needs help",
+     "next": "ask: when would doing nothing be wrong?"
+    },
+    {
+     "see": "chooses a joke",
+     "means": "depends on the friend",
+     "next": "ask: how would you know if {who} finds it funny?"
+    },
+    {
+     "see": "says: tell the others to stop",
+     "means": "brave",
+     "next": "ask: what words would you use? who could back you up?"
+    },
+    {
+     "see": "says that people laugh at them again and again",
+     "means": "may be bullied",
+     "next": "listen, do not press for details | say: it is not your fault; I will help | talk to the teacher or principal; threats or violence: call the police"
+    }
+   ],
+   "safety": "after a fall, first: are you hurt? after a hard knock to the head, a grown-up at once"
+  },
+  {
+   "id": "with-you-or-at-you",
+   "can": "line",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "Ivo drops the cake. He laughs first and says: floor cake! The others laugh too, and help him clean up.",
+      "who": "Ivo",
+      "answer": "with; he started it, and they help"
+     },
+     {
+      "story": "Rosa asks them to stop calling her Splash. They have done it every day since she fell in the pond.",
+      "who": "Rosa",
+      "answer": "at; she asked them to stop, and it goes on"
+     },
+     {
+      "story": "Max mixes up two words. He and Jo giggle until they cannot speak, then Jo mixes up two words on purpose.",
+      "who": "Max",
+      "answer": "with; both of them laugh, and both do it"
+     },
+     {
+      "story": "Ed reads slowly. Two children copy his voice. Ed looks down and stops reading.",
+      "who": "Ed",
+      "answer": "at; he stopped, and he is not laughing"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "tell it: {story}",
+   "ask": "ask: are they laughing with {who} or at {who}? what in the story tells you? | our answer: {answer} | then: what could {who} do? what could someone who is watching do? | say: when it hurts, tell a grown-up you trust; that is not telling tales",
+   "watch": [
+    {
+     "see": "uses what {who} said or did as the clue",
+     "means": "looks at the one it happens to",
+     "next": "ask: could it change halfway?"
+    },
+    {
+     "see": "says it is only fun",
+     "means": "may be going by the ones who laugh",
+     "next": "ask: what did {who} say or do?"
+    },
+    {
+     "see": "says {who} should laugh along",
+     "means": "may help some people",
+     "next": "say: nobody has to laugh at something that hurts"
+    },
+    {
+     "see": "tells of something like it that happened",
+     "means": "may want help with it",
+     "next": "listen; say: it is not your fault; I will help"
+    },
+    {
+     "see": "comes home with torn things, bruises, or does not want to go to school",
+     "means": "may be bullied; there can be other causes",
+     "next": "ask calmly; talk to the teacher or principal; for threats or violence, call the police; for lasting fear or sadness, child's doctor"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "my-red-face-story",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "when": [
+      "on a walk or a drive",
+      "while you cook or wash up together",
+      "at bedtime, with the light low"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "{when} | you go first",
+   "ask": "tell a small true one of your own: what happened, what you thought people thought, what they really did | then: that is mine; you may have one too, or not | no rating, no moral at the end",
+   "watch": [
+    {
+     "see": "tells one",
+     "means": "trusts you with it",
+     "next": "thank child; laugh only if child laughs"
+    },
+    {
+     "see": "says nothing",
+     "means": "telling it can bring the feeling back",
+     "next": "fine; talk of something else"
+    },
+    {
+     "see": "asks for more of yours",
+     "means": "likes to hear that it happens to grown-ups",
+     "next": "tell another"
+    },
+    {
+     "see": "avoids school, friends or speaking because of the fear of being embarrassed",
+     "means": "more than a passing feeling",
+     "next": "talk to the teacher and to child's doctor"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "do not tell child's story to others without child's yes"
+  }
+ ],
+ "left_out": {
+  "rating how embarrassed child would be": "a child's own feelings are never scored",
+  "practice in laughing at yourself": "helps some, and can teach hiding hurt"
+ },
+ "sources": [
+  "https://aice.uva.nl/content/news/2025/06_25/chrispaper.html",
+  "https://pubmed.ncbi.nlm.nih.gov/10707330/ (summary only)",
+  "https://kidshealth.org/CHOC/en/parents/bullies.html"
+ ],
+ "lines": {
+  "saw.tray": "what do we know happened?",
+  "saw.mama": "what do we know happened?",
+  "saw.shirt": "what do we know happened?",
+  "saw.song": "what do we know happened?",
+  "saw.name": "what do we know happened?",
+  "saw.trip": "what do we know happened?",
+  "saw.wave": "what do we know happened?",
+  "saw.goal": "what do we know happened?",
+  "saw.tray.why": "two looked up; the whole room is what Kim thinks",
+  "saw.mama.why": "one giggle is in the story; the talk forever is what Ben fears",
+  "saw.shirt.why": "only the friend at four o'clock is in the story; the rest is Mia's guess",
+  "saw.song.why": "one wrong note and a clap are in the story; ruined is what Leo thinks",
+  "saw.name.why": "the girl helped with the word; what the others think is not told",
+  "saw.trip.why": "four laughed and one asked; whether they like Omar is not told",
+  "saw.wave.why": "he waved and walked on; what he says later is Eva's guess",
+  "saw.goal.why": "the groan and the coach's words are in the story; never again is what Sam fears",
+  "saw.rip": "what do we know happened?",
+  "saw.rip.why": "all ten did look; that she can never come back is what Ida fears"
+ }
+}

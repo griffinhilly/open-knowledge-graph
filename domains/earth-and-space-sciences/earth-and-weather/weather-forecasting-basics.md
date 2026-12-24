@@ -24,46 +24,61 @@ status: validated
 # Weather Forecasting Basics
 
 ## Core Idea
-Weather forecasting is predicting what the weather will be in the future. Forecasters use measurements (temperature, wind, cloud observations) and patterns (weather usually moves from west to east in many places) to make predictions. Short-term forecasts (tomorrow) are more accurate than long-term ones (next week). Modern forecasts use satellites that photograph clouds from space, radar that detects rain, and computers that calculate how weather systems will move.
+A forecast says what weather is likely. Forecasters measure what the air does now: warmth, wind, clouds and pressure. They also know what mostly follows. Satellites see clouds from space, radar shows where rain falls, and computers work out what comes next. A forecast for tomorrow is right more often than one for next week. In much of North America and Europe weather mostly comes from the west. Near the equator it often comes from the east. A forecast is no promise. It gives a chance.
 
 ## How It's Best Learned
-Have students make their own weather predictions based on their recorded data and current observations. After making predictions, check the next day to see how close they were. Show satellite images and simple radar maps. Compare student predictions to the official forecast to discuss what tools professionals use that students do not have.
+1. With your back to the sun, look at the sky and feel the wind. Say what will come in the next hours. Write it down, then check.
+2. Read the forecast for your town with a grown-up. Put the chance of rain into your own words: on ten days like this, how many are wet?
+3. Draw slips from a bag, 7 with rain and 3 dry, to see what 70 percent is like.
+4. Keep score for two weeks: tomorrow's forecast against the one for five days ahead.
+
+Stuck on percent? Draw ten boxes for ten days and color the wet ones.
+
+**Safety.** A grown-up opens the page; give a town, not your address. Never look at the sun, also not through cloud or sunglasses. Thunder or lightning: go in at once, into a building or a closed car with a metal roof, and wait until 30 minutes after the last thunder; never under a tree; indoors stay away from windows, doors, taps, bath and plugged-in things.
+
+If an official warning comes for your place, do what it says; a game with forecasts never replaces it.
 
 ## Common Misconceptions
-- Weather forecasts are always right. Forecasts are educated predictions based on patterns and data; the atmosphere is complex and surprises happen.
-- Forecasters just guess. Modern forecasting uses sophisticated measurements, satellite data, and computer models -- it is science, not guessing.
-- You need expensive equipment to predict weather. Simple observations (cloud types, wind direction, temperature trends) can give useful short-term predictions.
+- Forecasts are always right. (No. They say what is likely, and the air can surprise us.)
+- Forecasters just guess. (No. They measure and calculate with satellites, radar and computers.)
+- You need costly machines. (No. Clouds and wind tell a careful watcher much about the next few hours.)
 
 ## Questions
 
 ```yaml
-- question: "Why are weather forecasts for tomorrow usually more accurate than forecasts for next week?"
+- question: "Why is a forecast for tomorrow more often right than one for next week?"
   type: multiple-choice
   options:
-    - "Forecasters work harder on tomorrow's forecast"
-    - "The weather next week has not been decided yet by nature"
-    - "Weather conditions right now strongly influence tomorrow, but many small changes can add up over a week and push the weather in unexpected directions"
-    - "Satellites can only see one day ahead"
-  answer: 2
-  explanation: "Today's weather conditions -- current temperature, wind, clouds, and pressure -- strongly determine what will happen tomorrow. But over several days, small differences in the atmosphere can grow into large changes. The further into the future you try to predict, the more these small uncertainties add up, making the forecast less reliable."
+    - "Forecasters try much harder for tomorrow"
+    - "Small changes in the air grow from day to day"
+    - "Satellites see only one day ahead"
+    - "Weather changes only on weekends"
+  answer: 1
+  explanation: "What the air does now largely decides tomorrow. Over a week, small changes that nobody measured can grow into big ones. NOAA says about 90 of 100 five-day forecasts are right, about 80 of 100 seven-day ones, and about half of the ten-day ones."
 
 - question: "Weather forecasters just guess what the weather will be."
   type: true-false
   answer: false
-  explanation: "Modern weather forecasting is based on science. Forecasters use thermometers, barometers, weather balloons, radar, and satellites to collect data. Powerful computers process millions of measurements to simulate how the atmosphere will behave. It is not perfect, but it is far more accurate than guessing."
+  explanation: "Modern weather forecasting is based on science. Forecasters use thermometers, barometers, weather balloons, radar, and satellites to collect data. Computers take millions of measurements and work out what the air will do next. It is not perfect, but it is far more accurate than guessing."
 
 - question: "If you see dark clouds building up in the west and the wind is blowing from the west, what might you predict about the weather in the next few hours?"
   type: short-answer
-  answer: "You might predict that rain or a storm is coming your way soon. In many places, weather systems move from west to east, so dark clouds in the west being pushed by a westerly wind are likely heading toward you. This is a simple observation-based forecast."
-  explanation: "This kind of prediction uses the same basic logic that weather forecasters use: observe current conditions, apply known patterns (weather often moves west to east), and predict what will happen next. Even without satellites or computers, careful observation can give useful forecasts."
+  answer: "Rain or a storm may come soon. The wind carries the clouds from the west toward you."
+  explanation: "Forecasters do the same: they look at what is there now and say what is likely. Never wait outside to see: thunder means go in."
 ```
 
 ## Explainer
 
-You have been watching the weather and recording measurements. Now comes the question: **what will the weather be tomorrow?** That question is what weather forecasting is all about. A forecast is a prediction about future weather based on what we know right now and what patterns we have seen before.
+A **forecast** uses what the air does now and what mostly followed before.
 
-The simplest way to forecast weather is to look at the sky and use patterns you already know. Dark clouds usually mean rain is coming. If the wind is blowing from a direction where you can see storms, those storms are probably heading your way. If temperatures have been rising every day for a week, tomorrow is likely to be warm too. People have been making these kinds of simple forecasts for thousands of years.
+You can try it with your own eyes. Stand with your back to the sun and look at the sky. Dark clouds that come with the wind often bring rain soon. Some signs are only chance. Washing the car brings no rain. We just remember those days.
 
-Modern weather forecasters do the same thing -- but with far better tools. **Satellites** orbit Earth and take photographs of clouds from space, showing where storms are forming and which direction they are moving. **Radar** sends out beams of energy that bounce off raindrops, showing exactly where rain is falling and how heavy it is. **Weather balloons** carry instruments high into the atmosphere to measure temperature, humidity, and wind at different altitudes. All of this data is fed into powerful **computers** that simulate how the atmosphere will behave over the coming hours and days.
+Forecasters have more helpers. **Satellites** see clouds from space. **Radar** shows where rain falls and how hard. **Weather balloons** carry instruments high up. **Computers** work out what the air will do next.
 
-Even with all this technology, forecasts are not perfect. Tomorrow's forecast is usually quite accurate because today's conditions strongly determine what happens next. But a forecast for a week from now is much less reliable, because small differences in the atmosphere can grow over time into big changes that are hard to predict. That is why the weather report says things like "60% chance of rain" -- it is telling you the probability, not a guarantee. Understanding that forecasts are educated predictions, not certainties, is an important part of understanding how science works.
+How often are they right? About 90 of 100 forecasts for five days ahead are right. For seven days it is about 80, and for ten days about half. That is because small changes in the air grow from day to day.
+
+What does "60 percent chance of rain" mean? On ten days like this one, about six bring rain to your place. It does not say how long it will rain, how hard or over how much of the town.
+
+What about a dry day after "80 percent"? That does not make the forecast bad. Two such days in ten stay dry.
+
+What you do depends also on what could go wrong. A wet walk does no harm. A thunderstorm on a lake can kill. At the first thunder or dark tower of cloud, get out of the water and into a building or a closed car with a metal roof.

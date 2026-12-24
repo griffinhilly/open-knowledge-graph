@@ -1,0 +1,11 @@
+{
+ "id": "tall-tales",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Paul Bunyan ate breakfast before work.\"",
+   "new": "    - \"Paul Bunyan ate eggs for breakfast before he went to work.\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

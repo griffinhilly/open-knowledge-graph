@@ -28,32 +28,42 @@ status: validated
 Subtracting two-digit numbers without regrouping means subtracting ones from ones and tens from tens separately, maintaining place value. Example: 35 - 12 = (30 - 10) + (5 - 2) = 20 + 3 = 23.
 
 ## How It's Best Learned
-Build only the top number with base-ten blocks, since the bottom number is the amount taken away. For 57 − 23, lay out 5 rods and 7 units, take away 3 units and 2 rods, and read 34. Check by adding back (34 + 23 = 57), and include problems like 68 − 5 so learners practice lining up ones under ones.
+1. No blocks to buy: cut strips of ten squares and single squares from squared paper, or bundle toothpicks in tens, with some loose ones. Your child lays out only the first number, 57. The 23 is what goes away.
+2. Your child takes away 2 strips and 3 squares, and 34 are left.
+3. Write it, ones under ones. In 68 − 5 the 5 comes off the 8.
+4. Try an answer that ends in 0: 46 − 6 = 40.
+5. Look first: are there enough ones? 57 − 23 yes, 32 − 15 no. The second kind needs a ten opened, and that comes next.
+6. Hide a part: 78 − ? = 53.
+7. Check each with plus: 34 + 23 = 57.
+8. If your child is stuck, say each number in full: 50 and 7. Take 20, then 3.
+
+Use blunt scissors, sitting down. A grown-up counts toothpicks out and in, and they are not for running about. Small pieces are a choking risk for a child under 3 or one who mouths things. Count them out and back in.
 
 ## Common Misconceptions
-- In each column, take the smaller digit from the larger one. (That habit gives right answers here because the top digit is never the smaller one. In 32 − 15 it gives 23, while the true answer is 17.)
-- In 68 − 5, take the 5 from the 6. (The 5 is 5 ones, so it comes off the 8: 68 − 5 = 63.)
-- When the ones subtract to zero, as in 46 − 6, the zero can be left off and the answer is 4. (The zero holds the ones place. 46 − 6 is 40, which is 4 tens and no ones.)
+- Both numbers are laid out, and it looks like adding. Only the first number is there.
+- Your child takes the smaller digit from the larger in each place. It works here and fails later: 32 − 15 is 17, not 23. So ask first, "Are there enough ones?"
+- Your child gets 68 − 5 = 18. The 5 is single ones, so it comes off the 8: 63.
+- Your child gets 46 − 6 = 4. 4 tens are left, and the 0 holds the place: 40.
 
 ## Questions
 
 ```yaml
-- question: "What is 57 - 23?"
+- question: "68 − 5 = ?"
   type: multiple-choice
   options:
-    - "34 — subtract ones from ones (7 - 3 = 4) and tens from tens (5 - 2 = 3)"
-    - "30 — subtract only the tens and ignore the ones"
-    - "36 — add the difference of each digit column"
-    - "24 — subtract all the digits and combine them"
-  answer: 0
-  explanation: "Two-digit subtraction without regrouping works by treating each place value column independently: 7 ones - 3 ones = 4 ones, and 5 tens - 2 tens = 3 tens. Result: 3 tens and 4 ones = 34. The key is that the columns do not interact — ones subtraction stays in the ones place, tens subtraction stays in the tens place."
+    - "18"
+    - "63"
+    - "73"
+    - "13"
+  answer: 1
+  explanation: "The 5 is 5 ones: 8 − 5 = 3, and the 6 tens stay. 18 took the 5 from the tens. 73 added. 13 took it from both places."
 
 - question: "A student is about to subtract 48 - 25. Before calculating, how can she check whether the problem requires regrouping?"
   type: multiple-choice
   options:
     - "Check whether the answer will be larger than 20"
     - "Check whether the tens digit of 48 is larger than the tens digit of 25"
-    - "Check whether the ones digit of 48 (8) is greater than or equal to the ones digit of 25 (5)"
+    - "Check whether 8 ones are enough to take 5 away"
     - "Regrouping is only needed when the numbers are more than 50 apart"
   answer: 2
   explanation: "Regrouping is required when the ones digit on top is smaller than the ones digit on the bottom — because you cannot subtract a larger number from a smaller one without borrowing. In 48 - 25, the ones digit 8 ≥ 5, so no regrouping is needed. In 32 - 15, the ones digit 2 < 5, so regrouping would be required. Checking the ones column first is the reliable way to classify a problem before starting."

@@ -1,0 +1,17 @@
+{
+ "id": "understanding-zero",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Zero is a number that tells how many are in an empty set. It has its own symbol and a place just before 1, and you can add it, take it away and compare it like other numbers\"",
+   "new": "    - \"Zero is a number: it tells how many are in an empty set, and you can add and compare it\"",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"Zero — you have counted all the way to nothing, and nothing has a number: 0\"",
+   "new": "    - \"Zero — none are left, and 0 is the number for none\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

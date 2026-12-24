@@ -29,12 +29,22 @@ status: validated
 Capacity is how much a container holds. Students compare containers by filling and pouring (which holds more?, which is about the same?). This is a pre-formal introduction; standard units come later.
 
 ## How It's Best Learned
-Set up a water or rice table with a tall, thin glass and a short, wide bowl. Before pouring, the learner predicts which holds more. Then they fill one and pour it into the other to check. Next, they count how many small scoops fill each container. A wrong guess about the tall glass shows that the eye can be fooled and the pour test can be trusted.
+You need water, plastic cups, tubs and bowls of different shapes, and a tray, a sink or a place outdoors. Try your pairs out alone first. Choose some in which the tall one holds more and some in which the wide one does.
+
+1. Take two containers. Your child guesses which holds more, then fills one to the top and pours it into the other. It runs over, there is room left, or it is just full.
+2. Count how many small cups fill each one. Use the same cup each time, filled the same way.
+3. Put three containers in order, from holds least to holds most.
+
+Stay beside your child the whole time. Empty every bowl, cup and bucket at once after. Use plastic, not glass. The water should be cool or lukewarm, never hot. Wipe wet floors, because they get slippery. No rice, beans or other small things for a child under 3 or one who mouths things: they are a choking risk.
+
+If your child goes only by height, use two containers that are very different and pour again. Or fill two boxes with rolled socks and count.
 
 ## Common Misconceptions
-- The taller container always holds more. (A tall, thin container can hold less than a short, wide one. Width matters as well as height.)
-- A heavier container holds more. (Weight tells how heavy something is. Capacity tells how much fits inside, and a heavy glass jar can hold less than a light plastic jug.)
-- Pouring water into a taller, thinner glass makes more water. (The amount stays the same when you pour it. It only looks like more because the water rises higher in a thin glass.)
+- Picks the taller one. This is very common. Let your child guess, then pour, and let the test decide.
+- Says the heavier container holds more. Fill both and see. A heavy mug can hold less than a light plastic tub.
+- Says there is more water after it was poured into a tall, narrow cup. Most young children think so. Pour it back, say what you see, and leave it there. It comes with time.
+- Thinks room left over means that the second one holds less. Ask, "Could more go in?"
+- Counts big scoops for one and small scoops for the other. Use the same scoop for both, full each time.
 
 ## Questions
 
@@ -44,7 +54,7 @@ Set up a water or rice table with a tall, thin glass and a short, wide bowl. Bef
   options:
     - "Measure the height of each container with a ruler"
     - "Weigh each container on a scale"
-    - "Fill one container with water and pour it into the other to see if it fits, spills, or leaves empty space"
+    - "Fill one with water, pour it into the other, and see"
     - "Count the number of colors on each container"
   answer: 2
   explanation: "Capacity is about how much fits inside a container — and that cannot be reliably judged from height or width alone. A tall, thin container may actually hold less than a short, wide one. The fill-and-pour method directly tests capacity: if the water fits exactly, capacities are equal; if it spills, the first held more; if there's space left, the second holds more."
@@ -71,7 +81,7 @@ Set up a water or rice table with a tall, thin glass and a short, wide bowl. Bef
 
 - question: "In your own words, explain what capacity means and how you would find out which of two differently-shaped containers holds more."
   type: short-answer
-  answer: "Capacity is how much a container can hold — the amount of space inside it. To compare two containers, fill one with water (or use a scoop to count how many scoopfuls fill it) and then pour that into the other container. If the water overflows, the first container held more. If there is space left over, the second container holds more. If it fits exactly, they hold the same amount."
+  answer: "Capacity is how much a container can hold — the amount of space inside it. There are two ways to compare two containers. You can fill one with water and pour it into the other. If the water overflows, the first container held more. If there is space left over, the second container holds more. If it fits exactly, they hold the same amount. Or you can count how many full scoops of the same scoop fill each one. More scoops means it holds more."
   explanation: "The key idea is that capacity is an interior property that can't be judged by shape or height alone. The fill-and-pour method works because it directly measures and compares the interior volumes using an equal amount of liquid as the reference."
 ```
 
@@ -81,6 +91,6 @@ You already know how to compare things — you can look at two piles of blocks a
 
 Think about two cups. One is tall and thin. One is short and wide. Which one holds more juice? It is hard to tell just by looking! The way to find out is to fill one cup with water, then pour it into the other cup. If the water fills the second cup exactly, they hold the same amount. If water spills over the top, the first cup holds more. If there is empty space left, the second cup holds more. This is how we measure capacity — by filling and pouring.
 
-You can also use a scoop or small cup to count how many scoops fill a bigger container. If it takes 5 scoops to fill the red bowl but only 3 scoops to fill the blue bowl, the red bowl has a bigger capacity. You are already good at counting, so this kind of measuring uses a skill you already have.
+You can also use a scoop or small cup to count how many scoops fill a bigger container. Use the same scoop for both bowls and fill it to the top each time. If it then takes 5 scoops to fill the red bowl and only 3 to fill the blue bowl, the red bowl holds more: it has a bigger capacity. You are already good at counting, so this kind of measuring uses a skill you already have.
 
 Capacity is about the *inside* of a container — the space it can hold. Later you will learn special units for measuring capacity, like cups, liters, and gallons. But right now, the most important ideas are: some containers hold more, some hold less, and you can find out by filling and pouring. Those ideas will stay true even when you learn the fancy units later.

@@ -1,0 +1,174 @@
+{
+ "title": "Understanding simple sentences",
+ "intro": "Your child is learning that a sentence tells who does something, what they do, and often to whom or what. In English the order of the words matters: \"dog chases cat\" means something different from \"cat chases dog\".",
+ "errors": {},
+ "tasks": {
+  "toy-theater": {
+   "title": "Toy theater",
+   "materials": "Two soft toys to be the {one} and the {two}. A sock or spoon with a drawn face will do.",
+   "setup": "Name the toys together and lay them side by side in front of your child. Keep your hands still and do not point.",
+   "say": "Say once, \"The {one} {does} the {two}.\" Your child makes it happen. If it is hard to see, ask which one did it. Put the toys back in the same places. Play some other sentences, then say, \"The {two} {does} the {one}.\" For you to know: the one named first does it.",
+   "watch": [
+    {
+     "see": "The right toy does it, both ways round.",
+     "means": "Your child may be using the order of the words.",
+     "next": "Try a new action, or two new toys."
+    },
+    {
+     "see": "The same toy does it both times.",
+     "means": "Your child may have a favorite doer, or go by which toy is near.",
+     "next": "Swap the toys' places and say who again: \"The {one}. It is the {one} who does it.\""
+    },
+    {
+     "see": "Both toys do it to each other.",
+     "means": "Your child knows the action, but may not have the \"who\" yet.",
+     "next": "Act it once yourself while saying the sentence slowly."
+    },
+    {
+     "see": "Does it to the {two} with their own hand.",
+     "means": "Your child knows the action and who it happens to. They may see themselves as the doer, which is common with toys.",
+     "next": "Hand your child the {one} and say, \"Make the {one} do it.\""
+    },
+    {
+     "see": "Does something else with the toys.",
+     "means": "Your child may have a better story.",
+     "next": "Watch, and put what you see into a sentence. Try yours later."
+    }
+   ]
+  },
+  "eyes-shut-show": {
+   "title": "Show with eyes shut",
+   "materials": "Two toys that your child can name.",
+   "setup": "Your child makes the toys do something, {place}. You shut your eyes.",
+   "say": "\"Tell me what happened.\" Open your eyes, do exactly what your child said and no more, and ask, \"Like that?\" If you need more, ask, \"Who did it?\"",
+   "watch": [
+    {
+     "see": "Says who, what and to whom.",
+     "means": "Your child may be able to put a whole event into a sentence.",
+     "next": "Swap: you hide your toys' action and tell it, and your child acts it out."
+    },
+    {
+     "see": "Says one word, such as \"push\".",
+     "means": "Your child tells the main thing.",
+     "next": "Push with the wrong toy, look puzzled and wait for more."
+    },
+    {
+     "see": "Says \"he did it\", without a name.",
+     "means": "Your child may forget that you did not see.",
+     "next": "Ask, \"Who is he? My eyes were shut.\""
+    },
+    {
+     "see": "Shows you instead.",
+     "means": "Your child knows what happened, and the words may come later.",
+     "next": "Say it as a sentence for your child, then go on."
+    },
+    {
+     "see": "Uses their own grammar, such as \"pushed over him\".",
+     "means": "The message is what counts.",
+     "next": "Do what was said, and say it back the usual way."
+    }
+   ]
+  },
+  "sentence-detective": {
+   "title": "Sentence detective",
+   "materials": "Nothing. It works on a walk, while waiting in a line or at bath time.",
+   "setup": "Tell your child you will say something that happened, and your child is the detective.",
+   "say": "Say once, \"{line}\" Then ask one at a time: \"{q1}\" \"{q2}\" \"{q3}\" For you to know, the answers are: {answers}.",
+   "watch": [
+    {
+     "see": "Answers all three from the sentence.",
+     "means": "Your child may be keeping hold of the whole sentence.",
+     "next": "Let your child make up a sentence while you answer."
+    },
+    {
+     "see": "Gives a usual answer instead of what you said.",
+     "means": "Your child may be answering from everyday life.",
+     "next": "Say the sentence again and ask only that question."
+    },
+    {
+     "see": "Answers a \"where\" question with a name, or a \"who\" question with a place.",
+     "means": "The question words may be mixed up.",
+     "next": "Ask with a hint, such as \"Where? Which place?\""
+    },
+    {
+     "see": "Says the whole sentence back.",
+     "means": "Your child remembers it. This does not yet show that it is understood.",
+     "next": "Ask, \"So who was it?\""
+    },
+    {
+     "see": "Says nothing or walks off.",
+     "means": "Your child may be tired, or the game may be too long.",
+     "next": "Stop there. Another day, do one turn yourself first."
+    }
+   ],
+   "safety": "At bath time, stay within reach the whole time. On a walk, stop away from traffic."
+  },
+  "silly-news": {
+   "title": "Silly news",
+   "materials": "You need {things}.",
+   "setup": "Tell your child that some of your news today is silly, and to act it out just as you say it.",
+   "say": "Say once, with a straight face, \"{line}\" Your child acts it out. If it is hard to see who does it, ask which one did it. Then ask, \"What would be usual?\" For you to know: it is {who} that does it.",
+   "watch": [
+    {
+     "see": "Makes {who} do it, maybe laughing.",
+     "means": "Your child may be trusting the words over what usually happens.",
+     "next": "Let your child make up silly news for you to act."
+    },
+    {
+     "see": "Acts it out the usual way round.",
+     "means": "Your child may be using what makes sense in life, which works well most days.",
+     "next": "Say, \"That is the usual way. My news was sillier. Listen again.\""
+    },
+    {
+     "see": "Tells you that cannot happen.",
+     "means": "Your child understood it well enough to object.",
+     "next": "Say, \"Quite right. Show me what it would look like.\""
+    },
+    {
+     "see": "Only laughs.",
+     "means": "Your child may have got the joke, but you cannot tell yet.",
+     "next": "Ask, \"What did {who} do?\""
+    }
+   ],
+   "values": {
+    "a ball | a soft toy bear": "a ball and a soft toy bear",
+    "a small pillow | a soft toy bear": "a small pillow and a soft toy bear",
+    "a hairbrush | a soft toy bear": "a hairbrush and a soft toy bear",
+    "a toy car, or a shoe that plays a car | a soft toy bear": "a soft toy bear, and a toy car or a shoe that plays a car"
+   }
+  },
+  "turned-round": {
+   "title": "Turned-round sentences",
+   "materials": "Two soft toys to be the {one} and the {two}. A sock or spoon with a drawn face will do.",
+   "setup": "Play toy theater first. Then tell your child, \"These ones are tricky. Lots of people think so.\"",
+   "say": "Say once, \"The {one} was {done} by the {two}.\" Your child makes it happen. For you to know: the {two} does it, though the {one} comes first.",
+   "watch": [
+    {
+     "see": "The {two} does it.",
+     "means": "Your child may be noticing the words \"was\" and \"by\". One turn can be luck.",
+     "next": "Mix in plain sentences and see whether your child tells them apart."
+    },
+    {
+     "see": "The {one} does it.",
+     "means": "Your child takes the first one named as the doer. That works for most sentences, so this is very common.",
+     "next": "Act it out together and say, \"The {two} did it. It happened to the {one}.\" Then leave it for some weeks."
+    },
+    {
+     "see": "Does it to the {one} with their own hand.",
+     "means": "Your child may know who it happened to, but does not show who did it.",
+     "next": "Ask, \"Which toy did it?\" Let that toy do it."
+    },
+    {
+     "see": "Stops to think, or asks you to repeat.",
+     "means": "Your child may have noticed something different.",
+     "next": "Say it again slowly and lean on the words \"by the {two}\"."
+    },
+    {
+     "see": "Both toys join in.",
+     "means": "Your child may not be sure who does it.",
+     "next": "Ask, \"Who got {done}?\""
+    }
+   ]
+  }
+ }
+}

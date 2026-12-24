@@ -1,0 +1,548 @@
+{
+ "topic": "making-connections",
+ "understand": {
+  "what": "a connection links what you read to something you know: your own life, another story, or the wider world",
+  "use": "it is worth most when it helps you understand the people or what happens; then go back to the story",
+  "surface": "I have red boots too is true and friendly, and it explains little",
+  "trap": "your own life can mislead: what is sad for you may be a joy for them; the text decides",
+  "differ": "two readers have two different links, and both can help",
+  "private": "you choose what to tell; you can keep a thought to yourself or take one from a book",
+  "none": "when nothing comes, say so; facts you look up can be a link too"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells links to own life, to another story and to the world apart"
+  },
+  "helps": {
+   "claim": "recognize",
+   "does": "picks the link that explains the scene"
+  },
+  "so": {
+   "claim": "produce",
+   "does": "makes a link and says what it explains"
+  },
+  "pair": {
+   "claim": "explain",
+   "does": "compares two readers’ links to the same lines"
+  },
+  "unlike": {
+   "claim": "transfer",
+   "does": "notices when own life does not fit, and lets the text decide"
+  }
+ },
+ "errors": {
+  "mixes-the-kinds": {
+   "looks": "mixes up the three kinds",
+   "suggests": "may not have asked where the thought goes",
+   "next": "ask: did the reader live it, meet it in a story, or learn it about the world?"
+  },
+  "goes-by-my-and-i": {
+   "looks": "takes every my or I for own life",
+   "suggests": "may go by one small word",
+   "next": "ask: is it about the reader’s life, or about a story or a fact?"
+  },
+  "surface-only": {
+   "looks": "picks a link that shares only a word or a thing",
+   "suggests": "may be happy to have found something the same",
+   "next": "ask: does it tell you how they feel, or why they do it?"
+  },
+  "drifts-away": {
+   "looks": "picks a thought that leaves the story",
+   "suggests": "thoughts wander, that is normal",
+   "next": "ask: and how does that help with this scene?"
+  },
+  "own-life-over-the-text": {
+   "looks": "puts own feeling in place of theirs",
+   "suggests": "may expect others to feel the same",
+   "next": "read it again: what do they do?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-the-thought-go",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "s": "the reader’s own life",
+     "t": "another story",
+     "w": "the wider world"
+    },
+    "items": [
+     {
+      "t": "I was lost in a shop once, too.",
+      "g": "s",
+      "e": {
+       "t": "mixes-the-kinds",
+       "w": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The wolf in the old tale also put on a disguise.",
+      "g": "t",
+      "e": {
+       "s": "mixes-the-kinds",
+       "w": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "In many places, rivers come over their banks in spring.",
+      "g": "w",
+      "e": {
+       "s": "mixes-the-kinds",
+       "t": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "My aunt works in a bakery like this one.",
+      "g": "s",
+      "e": {
+       "t": "mixes-the-kinds",
+       "w": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "I read about another boy who hid a letter.",
+      "g": "t",
+      "e": {
+       "s": "goes-by-my-and-i",
+       "w": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "I learned that many bats find their way by echoes.",
+      "g": "w",
+      "e": {
+       "s": "goes-by-my-and-i",
+       "t": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "Our cellar was under water last spring, too.",
+      "g": "s",
+      "e": {
+       "t": "mixes-the-kinds",
+       "w": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "This captain is like the one in a film I saw.",
+      "g": "t",
+      "e": {
+       "s": "goes-by-my-and-i",
+       "w": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "Many towns have a market once a week.",
+      "g": "w",
+      "e": {
+       "s": "mixes-the-kinds",
+       "t": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "My dog also hides when there is thunder.",
+      "g": "s",
+      "e": {
+       "t": "mixes-the-kinds",
+       "w": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "My favorite comic has a clumsy hero as well.",
+      "g": "t",
+      "e": {
+       "s": "goes-by-my-and-i",
+       "w": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "Long ago, sailors steered their ships by the stars.",
+      "g": "w",
+      "e": {
+       "s": "mixes-the-kinds",
+       "t": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "Grandpa hums while he cooks, just like this man.",
+      "g": "s",
+      "e": {
+       "t": "mixes-the-kinds",
+       "w": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "Grandma’s tale about the fox ends the same way.",
+      "g": "t",
+      "e": {
+       "s": "mixes-the-kinds",
+       "w": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The news told of a ship that was stuck in ice, too.",
+      "g": "w",
+      "e": {
+       "s": "mixes-the-kinds",
+       "t": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "That smell is our kitchen on Sundays.",
+      "g": "s",
+      "e": {
+       "t": "mixes-the-kinds",
+       "w": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "Her other book starts in the rain, too.",
+      "g": "t",
+      "e": {
+       "s": "mixes-the-kinds",
+       "w": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "My teacher says that some deserts are cold.",
+      "g": "w",
+      "e": {
+       "s": "goes-by-my-and-i",
+       "t": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "My friend and I also made up after a fight.",
+      "g": "s",
+      "e": {
+       "t": "mixes-the-kinds",
+       "w": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "In a poem we read, the sea is angry like this.",
+      "g": "t",
+      "e": {
+       "s": "goes-by-my-and-i",
+       "w": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "Workers today also stop work to ask for fair pay.",
+      "g": "w",
+      "e": {
+       "s": "mixes-the-kinds",
+       "t": "mixes-the-kinds"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-it-help",
+   "can": "helps",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "helps",
+    "items": [
+     {
+      "id": "stage",
+      "show": "Ama stood behind the curtain. Her hands were cold. She read her first line again, though she had known it for weeks.",
+      "a": "My hands go cold before a race, too.",
+      "no": {
+       "We have a long red curtain in our room.": "surface-only",
+       "I know a girl who is called Ama.": "surface-only"
+      }
+     },
+     {
+      "id": "dog",
+      "show": "The dog lay at the door until Ben came home. He had not touched his food.",
+      "a": "Our cat waits like that when she misses us.",
+      "no": {
+       "Some dogs are brown, and some are black or white.": "drifts-away",
+       "Our front door is green, with a bell.": "surface-only"
+      }
+     },
+     {
+      "id": "bird",
+      "show": "Deep in the mine, the little bird stopped singing and sank down. “Out!” shouted the miner. “Everybody out!”",
+      "a": "Birds were once used to warn of bad air.",
+      "no": {
+       "My aunt has a little bird in her kitchen.": "surface-only",
+       "Many birds like to sing early in the morning.": "drifts-away"
+      }
+     },
+     {
+      "id": "bread",
+      "show": "The youngest son gave his last bread to an old woman by the road. His two brothers laughed.",
+      "a": "In old tales, such a gift often comes back.",
+      "no": {
+       "Bread tastes best while it is still a bit warm.": "drifts-away",
+       "I have two brothers, and one is tall.": "surface-only"
+      }
+     },
+     {
+      "id": "bench",
+      "show": "Kofi sat at the end of the bench and opened his lunch very slowly. Nobody in the new school had said his name yet.",
+      "a": "I did all things slowly when I knew nobody.",
+      "no": {
+       "Our school has a wooden bench, too.": "surface-only",
+       "In our school we always eat our lunch at noon.": "surface-only"
+      }
+     },
+     {
+      "id": "rain",
+      "show": "The first drops fell. The whole village ran out and danced in the rain. The last rain had been a year ago.",
+      "a": "After a dry year, rain means food will grow.",
+      "no": {
+       "Rain spoils my day, so they must be very sad.": "own-life-over-the-text",
+       "I have a raincoat with little ducks on it.": "surface-only"
+      }
+     },
+     {
+      "id": "ship",
+      "show": "The ship sat on the sand. The captain had the heavy guns thrown into the sea. Slowly the ship began to rise.",
+      "a": "My toy boat floats higher with less in it.",
+      "no": {
+       "I once threw a big stone into a very deep lake.": "surface-only",
+       "All the sea water I know tastes of salt.": "drifts-away"
+      }
+     },
+     {
+      "id": "letter",
+      "show": "Grandpa read the old letter. He folded it, and for a long time he looked out of the window.",
+      "a": "My aunt looks like that when she remembers.",
+      "no": {
+       "We have a window that faces a bus stop, too.": "surface-only",
+       "I got a letter from the library last week.": "surface-only"
+      }
+     },
+     {
+      "id": "plate",
+      "show": "Lila put the pieces of the plate under the sofa. At supper she did not look at her mother.",
+      "a": "I hid a mistake once and could not look up.",
+      "no": {
+       "Most plates are made of clay in a very hot oven.": "drifts-away",
+       "We like to sit on our big blue sofa.": "surface-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "reminds-me-so",
+   "can": "so",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "The new baker opened at six. At nine all his bread was still there. He rubbed the window clean for the third time.",
+      "one": "before a party I also look at the clock and the door, so I think he hopes that somebody will come"
+     },
+     {
+      "text": "Tuva had practiced the trick for days. Now the coin was gone, and even she did not know where it was.",
+      "one": "in films the magician acts as if it were planned, so I think she will keep smiling"
+     },
+     {
+      "text": "The geese flew over the house in a long line. Old Per took down his skis and looked them over.",
+      "one": "many geese fly south before winter, so I think he is getting ready for snow"
+     },
+     {
+      "text": "Every player had shaken hands. Only Dan was still sitting on the grass and pulling at one blade after another.",
+      "one": "I do that when I do not want to talk yet, so I think he is not ready to go"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "read or tell: {text} | you go first with a light one of your own",
+   "ask": "say: this reminds me of ..., so I think ... | child does one too: from a book, a film, from what they know, or from own life if they like | the second half matters: so I think that she ... | one that helps: {one} | then go back to the text: do the words still fit?",
+   "watch": [
+    {
+     "see": "ends with so I think, and it fits the text",
+     "means": "may be using a link to understand",
+     "next": "try it on the next page of any book"
+    },
+    {
+     "see": "finds something the same and stops there",
+     "means": "the usual first step",
+     "next": "ask: so what do you think about the person in the story?"
+    },
+    {
+     "see": "tells a long story of own",
+     "means": "likes to share; enjoy it",
+     "next": "then ask: and what does it tell us about the text?"
+    },
+    {
+     "see": "nothing comes, or child passes",
+     "means": "fine; not every line links to something",
+     "next": "you do another, or ask: what would you like to know about it?"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "child may always pass, or use a book, a film or something they know; do not ask for more than child offers; keep to light things"
+  },
+  {
+   "id": "two-readers-one-page",
+   "can": "pair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "from": [
+      "the first page of a story",
+      "the words of a song",
+      "a page about an animal or a place",
+      "a short tale that one of you tells"
+     ]
+    }
+   },
+   "materials": "paper and two pencils",
+   "setup": "choose a short piece: {from} | read it together",
+   "ask": "each writes or draws one thing it makes you think of, without showing | nobody has to write something private | show both | ask: which kind is it, own life, another story, the world? | what does yours explain? what does mine explain? | ask: could we know from the text who is nearer? | end by reading the piece once more",
+   "watch": [
+    {
+     "see": "sees that both links help in different ways",
+     "means": "may be learning that readers bring different things",
+     "next": "ask a third person for theirs"
+    },
+    {
+     "see": "says that yours is wrong",
+     "means": "may look for one right answer",
+     "next": "ask: which words of the text go against it?"
+    },
+    {
+     "see": "copies yours",
+     "means": "may be unsure",
+     "next": "next time child shows first"
+    },
+    {
+     "see": "both have the same",
+     "means": "also a nice find",
+     "next": "look for a second one of another kind"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "child may always pass, or use a book, a film or something they know; do not ask for more than child offers; keep to light things"
+  },
+  {
+   "id": "not-like-at-home",
+   "can": "unlike",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "The snow was gone. The children stood at the river and were sad. Now there was no road to their friends any more.",
+      "they": "they are sad that the snow and ice have gone",
+      "know": "in some cold places people travel over frozen rivers in winter"
+     },
+     {
+      "text": "Grandmother laughed when the lights went out in the whole house. “At last,” she said, and fetched the candles.",
+      "they": "she is glad, though many would be cross",
+      "know": "what the dark evenings were like when she was young, perhaps with stories"
+     },
+     {
+      "text": "Iko won the race. He looked at the ground and said that the others had run well, and he hoped nobody would clap.",
+      "they": "he does not want to stand out, though he won",
+      "know": "how he and the people around him think about showing that one is proud"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "read or tell: {text}",
+   "ask": "ask: what would you think or feel there? | then: what do they feel? which words show it? | here: {they} | ask: why might it be different for them? | what we would need to know: {know} | say: a link can also be: this is not like my life, so I have to look closely",
+   "watch": [
+    {
+     "see": "lets the words of the text decide",
+     "means": "may be able to use own life without getting stuck in it",
+     "next": "ask: when did somebody think the wrong thing about you because of their own life? a light one, or pass"
+    },
+    {
+     "see": "says how it is at home and gives that to them",
+     "means": "a natural first step",
+     "next": "read the line again that shows it"
+    },
+    {
+     "see": "finds them strange",
+     "means": "what is new often is",
+     "next": "ask: what in our home might seem strange to them?"
+    },
+    {
+     "see": "knows something about such a place",
+     "means": "a gift for the talk",
+     "next": "let child explain it to you"
+    }
+   ],
+   "safety": "child may always pass, or use a book, a film or something they know; do not ask for more than child offers; keep to light things | real ice on a river or a lake can break: nobody steps on it unless a grown-up who knows it says so"
+  }
+ ],
+ "left_out": {
+  "retelling a sad event of own": "never asked for",
+  "how many links a page needs": "more is not better",
+  "links between two whole stories": "comparing-two-stories covers it"
+ },
+ "sources": [
+  "https://newsela.com/blog/read/text-connections",
+  "https://www.education.ne.gov/wp-content/uploads/2019/03/Improving-Reading-Comprehension-in-Kindergarten-through-3rd-Grade-Recommendation-2.pdf",
+  "https://en.wikipedia.org/wiki/Sentinel_species",
+  "https://en.wikipedia.org/wiki/Bat"
+ ],
+ "lines": {
+  "kind": "while reading, somebody thinks this. what is the story linked to?",
+  "kind.s": "the thought goes to something the reader has lived, or to people the reader knows",
+  "kind.t": "the thought goes to another story: a book, a tale, a film, a comic or a poem",
+  "kind.w": "the thought goes to something true about the world outside",
+  "helps.stage": "which thought helps you most to understand this?",
+  "helps.stage.why": "cold hands before a race: so Ama is most likely nervous; the curtain and the name tell us nothing about her",
+  "helps.dog": "which thought helps you most to understand this?",
+  "helps.dog.why": "the waiting cat helps us see that the dog misses Ben",
+  "helps.bird": "which thought helps you most to understand this?",
+  "helps.bird.why": "miners once took small birds along, because bad air harmed the birds first; so now we know why he shouts",
+  "helps.bread": "which thought helps you most to understand this?",
+  "helps.bread.why": "other tales make us expect that the old woman will help him later",
+  "helps.bench": "which thought helps you most to understand this?",
+  "helps.bench.why": "the slow hands show how alone he feels; that is what this thought is about",
+  "helps.rain": "which thought helps you most to understand this?",
+  "helps.rain.why": "they dance, so they are glad; what we feel about rain is not what they feel",
+  "helps.ship": "which thought helps you most to understand this?",
+  "helps.ship.why": "less weight, and it floats higher: that is why he gives up the guns",
+  "helps.letter": "which thought helps you most to understand this?",
+  "helps.letter.why": "it helps us guess that he is thinking of the past",
+  "helps.plate": "which thought helps you most to understand this?",
+  "helps.plate.why": "it explains why she looks away: she is hiding something"
+ }
+}

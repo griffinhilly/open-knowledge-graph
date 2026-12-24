@@ -1,0 +1,599 @@
+{
+ "topic": "saving-and-spending-basics",
+ "understand": {
+  "what": "saving = keeping money for later; spending = using it now; both are fine, the question is what you want it to do",
+  "steps": "small steps add up when you keep on: weeks × amount + what you had",
+  "change": "a goal may change, and saved money may be spent on something that comes up; that is what it is for",
+  "traps": "sales, “only today” and big packs want you to hurry; work out what one piece costs, and sleep on it",
+  "safe": "a jar can be lost; in an insured bank in the United States the government pays the money back if the bank fails, up to at least $250,000 for one person",
+  "fair": "how much people can save differs, and is mostly not a matter of being smart; some need all they have for food and rent; nobody owes others an answer about money",
+  "trick": "nobody on the internet or in a game gets money, a card number or a gift card from you without your grown-up"
+ },
+ "can": {
+  "weeks": {
+   "claim": "recognize",
+   "does": "works out how long to save, or how much"
+  },
+  "think": {
+   "claim": "recognize",
+   "does": "judges sales, surprises and changed goals"
+  },
+  "month": {
+   "claim": "transfer",
+   "does": "plans four weeks with play money and a surprise"
+  },
+  "wait": {
+   "claim": "transfer",
+   "does": "puts time between wish and purchase"
+  },
+  "price": {
+   "claim": "explain",
+   "does": "compares prices of one thing in different sizes"
+  }
+ },
+ "errors": {
+  "forgets-the-start": {
+   "looks": "forgets the money that was there at the beginning",
+   "suggests": "the question names it only once",
+   "next": "draw the jar as it is today"
+  },
+  "gives-the-money": {
+   "looks": "gives an amount instead of the weeks, or another number from the text",
+   "suggests": "may have stopped halfway",
+   "next": "read the question again: weeks or dollars?"
+  },
+  "one-off": {
+   "looks": "is one too many or too few",
+   "suggests": "easily happens in counting on",
+   "next": "make a table: week 1, week 2 ..."
+  },
+  "sale-means-save": {
+   "looks": "thinks that buying at a sale is saving",
+   "suggests": "the shops say so",
+   "next": "ask: how much is in the jar afterward?"
+  },
+  "saving-for-ever": {
+   "looks": "thinks that saved money may not be spent",
+   "suggests": "saving sounds like never",
+   "next": "ask: what is it for?"
+  },
+  "poor-means-foolish": {
+   "looks": "thinks that people without savings are careless",
+   "suggests": "one hears it so",
+   "next": "ask: what has to be paid first?"
+  },
+  "quick-is-best": {
+   "looks": "takes the quick way",
+   "suggests": "waiting is hard",
+   "next": "ask: what will you think of it in a week?"
+  },
+  "guesses-the-price": {
+   "looks": "goes by the size of the pack, or does not work out the price",
+   "suggests": "big packs are often cheaper",
+   "next": "work it out together: what do four single ones cost?"
+  },
+  "bank-keeps-it": {
+   "looks": "thinks that money in a bank is gone",
+   "suggests": "one cannot see it any more",
+   "next": "say: it is still yours; you can take it out again"
+  },
+  "forgets-the-extra": {
+   "looks": "forgets what Al pays back on top, or his own 2 dollars",
+   "suggests": "two amounts have to be added",
+   "next": "write down all that leaves Al’s hands"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-long-how-much",
+   "can": "weeks",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "ask": "jar",
+    "items": [
+     {
+      "id": "w0",
+      "show": "Ana has $6 and saves $3 each week. A kite costs $18.",
+      "a": "4 weeks",
+      "no": {
+       "6 weeks": "forgets-the-start",
+       "3 weeks": "one-off"
+      }
+     },
+     {
+      "id": "w1",
+      "show": "Ben has $4 and saves $2 each week. A book costs $20.",
+      "a": "8 weeks",
+      "no": {
+       "10 weeks": "forgets-the-start",
+       "9 weeks": "one-off"
+      }
+     },
+     {
+      "id": "w2",
+      "show": "Cal has $10 and saves $5 each week. A ball costs $35.",
+      "a": "5 weeks",
+      "no": {
+       "7 weeks": "forgets-the-start",
+       "25 weeks": "gives-the-money"
+      }
+     },
+     {
+      "id": "w3",
+      "show": "Dee has $8 and saves $4 each week. A sled costs $40.",
+      "a": "8 weeks",
+      "no": {
+       "10 weeks": "forgets-the-start",
+       "7 weeks": "one-off"
+      }
+     },
+     {
+      "id": "w4",
+      "show": "Eli has $5 and saves $5 each week. A puzzle costs $30.",
+      "a": "5 weeks",
+      "no": {
+       "6 weeks": "forgets-the-start",
+       "25 weeks": "gives-the-money"
+      }
+     },
+     {
+      "id": "w5",
+      "show": "Fay has $9 and saves $3 each week. A lamp costs $27.",
+      "a": "6 weeks",
+      "no": {
+       "9 weeks": "forgets-the-start",
+       "18 weeks": "gives-the-money"
+      }
+     },
+     {
+      "id": "w6",
+      "show": "Gus has $12 and saves $6 each week. A drum costs $48.",
+      "a": "6 weeks",
+      "no": {
+       "8 weeks": "forgets-the-start",
+       "5 weeks": "one-off"
+      }
+     },
+     {
+      "id": "w7",
+      "show": "Hal has $2 and saves $2 each week. A yo-yo costs $16.",
+      "a": "7 weeks",
+      "no": {
+       "8 weeks": "forgets-the-start",
+       "14 weeks": "gives-the-money"
+      }
+     },
+     {
+      "id": "w8",
+      "show": "Ivy has $15 and saves $5 each week. A tent costs $60.",
+      "a": "9 weeks",
+      "no": {
+       "12 weeks": "forgets-the-start",
+       "45 weeks": "gives-the-money"
+      }
+     },
+     {
+      "id": "w9",
+      "show": "Jon has $7 and saves $3 each week. A game costs $28.",
+      "a": "7 weeks",
+      "no": {
+       "10 weeks": "forgets-the-start",
+       "8 weeks": "one-off"
+      }
+     },
+     {
+      "id": "d0",
+      "show": "Kai has $5 and saves $4 each week for 6 weeks.",
+      "a": "$29",
+      "no": {
+       "$24": "forgets-the-start",
+       "$25": "one-off"
+      }
+     },
+     {
+      "id": "d1",
+      "show": "Lou has $10 and saves $2 each week for 8 weeks.",
+      "a": "$26",
+      "no": {
+       "$16": "forgets-the-start",
+       "$24": "one-off"
+      }
+     },
+     {
+      "id": "d2",
+      "show": "Mia has $3 and saves $3 each week for 9 weeks. Then Mia spends $6.",
+      "a": "$24",
+      "no": {
+       "$30": "gives-the-money",
+       "$21": "forgets-the-start"
+      }
+     },
+     {
+      "id": "d3",
+      "show": "Ned has $20 and saves $5 each week for 4 weeks. Then Ned spends $10.",
+      "a": "$30",
+      "no": {
+       "$25": "one-off",
+       "$10": "forgets-the-start"
+      }
+     },
+     {
+      "id": "d4",
+      "show": "Ona has $8 and saves $3 each week for 5 weeks.",
+      "a": "$23",
+      "no": {
+       "$15": "forgets-the-start",
+       "$20": "one-off"
+      }
+     },
+     {
+      "id": "d5",
+      "show": "Pia has $6 and saves $5 each week for 6 weeks. Then Pia spends $8.",
+      "a": "$28",
+      "no": {
+       "$36": "gives-the-money",
+       "$22": "forgets-the-start"
+      }
+     },
+     {
+      "id": "d6",
+      "show": "Quin has $12 and saves $4 each week for 5 weeks. Then Quin spends $7.",
+      "a": "$25",
+      "no": {
+       "$21": "one-off",
+       "$13": "forgets-the-start"
+      }
+     },
+     {
+      "id": "d7",
+      "show": "Rae has $0 and saves $6 each week for 7 weeks. Then Rae spends $12.",
+      "a": "$30",
+      "no": {
+       "$42": "gives-the-money",
+       "$24": "one-off"
+      }
+     },
+     {
+      "id": "d8",
+      "show": "Sol has $9 and saves $2 each week for 10 weeks. Then Sol spends $5.",
+      "a": "$24",
+      "no": {
+       "$29": "gives-the-money",
+       "$15": "forgets-the-start"
+      }
+     },
+     {
+      "id": "d9",
+      "show": "Tia has $15 and saves $3 each week for 6 weeks.",
+      "a": "$33",
+      "no": {
+       "$18": "forgets-the-start",
+       "$30": "one-off"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-would-you-tell-them",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "mon",
+    "items": [
+     {
+      "id": "sale",
+      "show": "A game costs $30. Today it is $20. Jay did not want it. He buys it and says: “I saved $10!”",
+      "a": "Jay has spent 20 dollars.",
+      "no": {
+       "Jay has 10 dollars more than before.": "sale-means-save",
+       "Jay has saved 30 dollars.": "sale-means-save"
+      }
+     },
+     {
+      "id": "goal",
+      "show": "Mei saved four months for skates. Now she would rather have a guitar.",
+      "a": "Change the goal and keep the money.",
+      "no": {
+       "Buy the skates, for a goal is a goal.": "saving-for-ever",
+       "Start again from nothing.": "saving-for-ever"
+      }
+     },
+     {
+      "id": "tire",
+      "show": "Omar has $25 for a trip. The tire of his bike bursts. A new one costs $12.",
+      "a": "No, that is what savings are good for.",
+      "no": {
+       "Yes, saved money may not be touched.": "saving-for-ever",
+       "Yes, for he will never reach the goal.": "saving-for-ever"
+      }
+     },
+     {
+      "id": "rent",
+      "show": "Ms. Hall works hard. After rent, food and the bus nothing is left.",
+      "a": "Her pay is too low to save from it.",
+      "no": {
+       "She must be careless with money.": "poor-means-foolish",
+       "She does not know how to save.": "poor-means-foolish"
+      }
+     },
+     {
+      "id": "hurry",
+      "show": "“Only 9 minutes left!” blinks the game. “Buy 500 stars!”",
+      "a": "so that one buys without thinking",
+      "no": {
+       "because the stars will spoil": "quick-is-best",
+       "so that one saves time": "quick-is-best"
+      }
+     },
+     {
+      "id": "pack",
+      "show": "One bar of soap costs $1. A pack of four costs $5.",
+      "a": "four single bars",
+      "no": {
+       "the pack, for big packs always are": "guesses-the-price",
+       "both cost the same": "guesses-the-price"
+      }
+     },
+     {
+      "id": "bank",
+      "show": "Lee has $60 in a shoebox. His brother has $60 in an insured bank.",
+      "a": "It cannot get lost at home.",
+      "no": {
+       "It can never be spent again.": "bank-keeps-it",
+       "The bank gives it to others for good.": "bank-keeps-it"
+      }
+     },
+     {
+      "id": "spend",
+      "show": "Tess gets $5 and buys a ticket for a merry-go-round with her cousin. She laughs all evening.",
+      "a": "Spending can be a good choice.",
+      "no": {
+       "It was wasted, for nothing is left.": "saving-for-ever",
+       "She should have bought a thing.": "saving-for-ever"
+      }
+     },
+     {
+      "id": "lend",
+      "show": "Al wants a $12 toy now. He has $2. “I will lend you 10,” says Zoe, “and you give me 13 back.”",
+      "a": "15 dollars",
+      "no": {
+       "12 dollars": "forgets-the-extra",
+       "13 dollars": "forgets-the-extra"
+      }
+     },
+     {
+      "id": "code",
+      "show": "A player in a game writes: “Send me the numbers on a gift card, and you get a sword.”",
+      "a": "Send nothing and tell a grown-up.",
+      "no": {
+       "Send it, for swords are rare.": "quick-is-best",
+       "Send only half of the numbers.": "quick-is-best"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-weeks-of-play-money",
+   "can": "month",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "goal": [
+      "a kite",
+      "a used scooter",
+      "a trip to the zoo",
+      "a present for a friend"
+     ],
+     "surprise": [
+      "a shoe is lost: pay four beans",
+      "a neighbor gives five beans for help with the leaves",
+      "a friend is ill: a card costs two beans",
+      "the small thing costs five beans this week"
+     ]
+    }
+   },
+   "materials": "forty dry beans or paper slips | two cups: now, later | paper",
+   "setup": "a made-up child gets eight beans a week for four weeks | the goal: {goal}, price: twenty beans | each week there is something small to buy for three beans: a treat, a ride, a card",
+   "ask": "each week child decides: what goes into now, what into later? | you write down the numbers | in week three draw the surprise: {surprise} | at the end: was it enough for the goal? | ask: what would you do differently? what was worth it? | was the surprise bad luck or a mistake? | then play it once more with six beans a week: what is no longer possible? is that the child’s fault?",
+   "watch": [
+    {
+     "see": "buys a small thing now and then and reaches the goal",
+     "means": "has found a balance",
+     "next": "ask: how did you know it would be enough?"
+    },
+    {
+     "see": "spends all in week one",
+     "means": "it is there, so it goes",
+     "next": "say nothing; the end of the game tells it"
+    },
+    {
+     "see": "saves all and enjoys nothing",
+     "means": "that is one way, too",
+     "next": "ask: are you glad about it?"
+    },
+    {
+     "see": "changes the goal on the way",
+     "means": "allowed",
+     "next": "ask: is it a new wish or a stronger one?"
+    }
+   ],
+   "safety": "beans: choking risk for a child under 3 or one who mouths things; take paper slips then; put them away after | made-up money: nobody talks about what your family has"
+  },
+  {
+   "id": "the-waiting-list",
+   "can": "wait",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "long": [
+      "one week",
+      "two weeks"
+     ]
+    }
+   },
+   "materials": "a sheet of paper on the wall, pencil",
+   "setup": "for {long} no wish is bought at once; it goes on the list | grown-ups join in with wishes of their own",
+   "ask": "write: the wish, the date, how much I want it from 1 to 10 | cross nothing out | after the time is up look at the list: give each wish a number again | ask: which went down? which went up? why? | where did the wish come from: a friend, an ad, a shop window? | the best one stays: is there a way to it that costs less: borrow, swap, make, buy it used?",
+   "watch": [
+    {
+     "see": "a wish has dropped from 9 to 2",
+     "means": "happens a lot",
+     "next": "ask: what would you have if we had bought it?"
+    },
+    {
+     "see": "a wish has stayed",
+     "means": "then it is a strong one",
+     "next": "ask: how could one get there step by step?"
+    },
+    {
+     "see": "is sad that much cannot be had",
+     "means": "it is so for most people",
+     "next": "say: it is all right to be sad about it; wishing is allowed"
+    },
+    {
+     "see": "writes something that no money can buy",
+     "means": "an important wish",
+     "next": "talk about it, or leave it standing with care"
+    }
+   ],
+   "safety": "the list promises nothing: say so at the start | no talk about what others can pay for"
+  },
+  {
+   "id": "what-does-one-cost",
+   "can": "price",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "juice or milk",
+      "toilet paper",
+      "rice or oats",
+      "pencils or paper"
+     ]
+    }
+   },
+   "materials": "paper and pencil | a store flyer, a store page you open, or a shelf in a store when you are there together",
+   "setup": "look for the same thing in two or three sizes: {thing}",
+   "ask": "child guesses which one is the best buy, and says why | then work out what one piece, or ten, or 100 grams cost; a calculator is fine | compare with the guess | ask: when is the small one better all the same? (you do not need so much, it spoils, it is too heavy, there is not enough money today) | which words or colors on the package want us to choose the big one? | how could you check it with another product?",
+   "watch": [
+    {
+     "see": "works out the price of one",
+     "means": "has the right tool",
+     "next": "ask: and if half of it spoils?"
+    },
+    {
+     "see": "takes the biggest each time",
+     "means": "it is often so",
+     "next": "find one where it is not so"
+    },
+    {
+     "see": "takes the one with the red sign",
+     "means": "signs work",
+     "next": "ask: what was the price before? does it say so?"
+    },
+    {
+     "see": "says that some have to buy the small one, as they have no more money with them",
+     "means": "sees something true",
+     "next": "say: yes; so it can cost more to have less"
+    }
+   ],
+   "safety": "in a store child stays beside you | buy nothing for this"
+  }
+ ],
+ "left_out": {
+  "your family’s own money": "private, on no card",
+  "interest and shares": "later",
+  "earning money by chores": "families see it differently",
+  "coins and change": "counting-coins-and-bills has them"
+ },
+ "sources": [
+  "https://www.consumerfinance.gov/consumer-tools/money-as-you-grow/school-age-children-preteens/",
+  "https://www.fdic.gov/resources/deposit-insurance/faq"
+ ],
+ "lines": {
+  "jar.w0": "how many weeks until there is enough?",
+  "jar.w0.why": "18 − 6 = 12, and 12 ÷ 3 = 4",
+  "jar.w1": "how many weeks until there is enough?",
+  "jar.w1.why": "20 − 4 = 16, and 16 ÷ 2 = 8",
+  "jar.w2": "how many weeks until there is enough?",
+  "jar.w2.why": "35 − 10 = 25, and 25 ÷ 5 = 5",
+  "jar.w3": "how many weeks until there is enough?",
+  "jar.w3.why": "40 − 8 = 32, and 32 ÷ 4 = 8",
+  "jar.w4": "how many weeks until there is enough?",
+  "jar.w4.why": "30 − 5 = 25, and 25 ÷ 5 = 5",
+  "jar.w5": "how many weeks until there is enough?",
+  "jar.w5.why": "27 − 9 = 18, and 18 ÷ 3 = 6",
+  "jar.w6": "how many weeks until there is enough?",
+  "jar.w6.why": "48 − 12 = 36, and 36 ÷ 6 = 6",
+  "jar.w7": "how many weeks until there is enough?",
+  "jar.w7.why": "16 − 2 = 14, and 14 ÷ 2 = 7",
+  "jar.w8": "how many weeks until there is enough?",
+  "jar.w8.why": "60 − 15 = 45, and 45 ÷ 5 = 9",
+  "jar.w9": "how many weeks until there is enough?",
+  "jar.w9.why": "28 − 7 = 21, and 21 ÷ 3 = 7",
+  "jar.d0": "how much is there now?",
+  "jar.d0.why": "6 × 4 = 24, and 24 + 5 = 29",
+  "jar.d1": "how much is there now?",
+  "jar.d1.why": "8 × 2 = 16, and 16 + 10 = 26",
+  "jar.d2": "how much is there now?",
+  "jar.d2.why": "9 × 3 = 27, 27 + 3 = 30, and 30 − 6 = 24",
+  "jar.d3": "how much is there now?",
+  "jar.d3.why": "4 × 5 = 20, 20 + 20 = 40, and 40 − 10 = 30",
+  "jar.d4": "how much is there now?",
+  "jar.d4.why": "5 × 3 = 15, and 15 + 8 = 23",
+  "jar.d5": "how much is there now?",
+  "jar.d5.why": "6 × 5 = 30, 30 + 6 = 36, and 36 − 8 = 28",
+  "jar.d6": "how much is there now?",
+  "jar.d6.why": "5 × 4 = 20, 20 + 12 = 32, and 32 − 7 = 25",
+  "jar.d7": "how much is there now?",
+  "jar.d7.why": "7 × 6 = 42, 42 + 0 = 42, and 42 − 12 = 30",
+  "jar.d8": "how much is there now?",
+  "jar.d8.why": "10 × 2 = 20, 20 + 9 = 29, and 29 − 5 = 24",
+  "jar.d9": "how much is there now?",
+  "jar.d9.why": "6 × 3 = 18, and 18 + 15 = 33",
+  "mon.sale": "what is right?",
+  "mon.sale.why": "a sale saves money only on something one would have bought anyway",
+  "mon.goal": "what may she do?",
+  "mon.goal.why": "the money is still there; it is good that she waited",
+  "mon.tire": "is it wrong to use the money?",
+  "mon.tire.why": "he has $13 left and can go on from there",
+  "mon.rent": "what is right?",
+  "mon.rent.why": "low pay and high rent leave nothing over; that is not a mistake of hers",
+  "mon.hurry": "why is the clock there?",
+  "mon.hurry.why": "hurry sells; the offer will come again; and one never pays without a grown-up",
+  "mon.pack": "which is cheaper for four bars?",
+  "mon.pack.why": "four single bars cost $4; a big pack is often cheaper, but not always",
+  "mon.bank": "what is one good point of the bank?",
+  "mon.bank.why": "one can take it out again; banks lend money on, but you get yours back",
+  "mon.spend": "what do you say?",
+  "mon.spend.why": "money is for using; what matters is whether she is glad of it afterward",
+  "mon.lend": "how much does the toy cost Al then?",
+  "mon.lend.why": "2 dollars of his own and 13 to Zoe make 15; not waiting costs him 3",
+  "mon.code": "what is right?",
+  "mon.code.why": "it is a trick; whoever has the numbers has the money; if it has happened, tell anyway: it is not your fault"
+ }
+}

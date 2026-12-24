@@ -1,0 +1,518 @@
+{
+ "topic": "plumbing-basics",
+ "understand": {
+  "sides": "clean water comes in under pressure | used water runs out by gravity",
+  "stop": "nearest valve, or the main valve",
+  "stiff": "never force an old valve",
+  "power": "look for outlets and wet floor first",
+  "drain": "plunger or strip, no drain cleaner"
+ },
+ "can": {
+  "sides": {
+   "claim": "recognize",
+   "does": "tells supply from drain"
+  },
+  "first": {
+   "claim": "explain",
+   "does": "chooses the first step and the reason"
+  },
+  "valves": {
+   "claim": "produce",
+   "does": "finds the valves on a drawing and says what each one stops"
+  },
+  "test": {
+   "claim": "transfer",
+   "does": "reads the notes of a small test and says what they mean"
+  },
+  "drill": {
+   "claim": "produce",
+   "does": "says who does what when a pipe bursts, on a drawing"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud and ask what it does or what could go wrong"
+  },
+  "waits-too-long": {
+   "looks": "waits, or finishes something else first",
+   "suggests": "may not know how fast this gets worse",
+   "next": "ask: what is happening during each minute you wait?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or more water",
+   "suggests": "may think more always works better",
+   "next": "ask: what could the extra force, water or cleaner do here?"
+  },
+  "blames-one-cause": {
+   "looks": "settles on one cause at once",
+   "suggests": "may not know that systems affect each other",
+   "next": "ask: what else could make the same sign?"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "look at the label or the page for this very case"
+  },
+  "mixes-up-near-ones": {
+   "looks": "chooses a thing that is close to the right one",
+   "suggests": "may mix up two names",
+   "next": "look at pictures of both, side by side"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look at a picture together and ask what it does"
+  }
+ },
+ "lines": {
+  "pipe": "which side of the plumbing is this?",
+  "pipe.supply": "clean water stands here under pressure | it sprays when it breaks, so a grown-up closes a valve",
+  "pipe.drain": "used water or sewer air is here, with no pressure behind it | it runs down by its own weight or goes up the vent",
+  "first.sink": "what comes first?",
+  "first.sink.why": "closing the valve stops the water; everything else can wait | a child shouts for a grown-up and leaves the wet room",
+  "first.stuck": "what now?",
+  "first.stuck.why": "a forced old valve can snap | a grown-up closes the main valve, if the way there is dry",
+  "first.live": "what do you do?",
+  "first.live.why": "water that touches an outlet can carry electricity | everyone stays out, and a grown-up calls the power company",
+  "first.chem": "what is the danger?",
+  "first.chem.why": "the plunger throws the drain cleaner up into eyes and face | it burns skin",
+  "first.smell": "what is the likely cause?",
+  "first.smell.why": "the bend holds water that blocks the smell; unused, it dries out | a smell of rotten eggs can be gas: everyone goes out at once",
+  "first.toilet": "what comes first?",
+  "first.toilet.why": "the valve behind it stops new water | then there is time to clear the clog",
+  "first.hot": "what should change?",
+  "first.hot.why": "at 140 degrees a bad burn takes about 6 seconds | a grown-up sets the water heater to 120 by its manual, or asks the landlord",
+  "first.drip": "what is it most likely?",
+  "first.drip.why": "the flapper is the rubber lid in the tank | worn out, it lets water through all day"
+ },
+ "tasks": [
+  {
+   "id": "pressure-or-gravity",
+   "can": "sides",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "pipe",
+    "groups": {
+     "supply": "clean water, under pressure",
+     "drain": "used water, no pressure"
+    },
+    "items": [
+     {
+      "t": "thin bendy hose that goes up to the faucet",
+      "g": "supply",
+      "e": {
+       "drain": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "small valve under the sink",
+      "g": "supply",
+      "e": {
+       "drain": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "small valve behind the toilet",
+      "g": "supply",
+      "e": {
+       "drain": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "pipe to the garden faucet",
+      "g": "supply",
+      "e": {
+       "drain": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "hose with a red mark behind the washing machine",
+      "g": "supply",
+      "e": {
+       "drain": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "pipe that leaves the top of the water heater",
+      "g": "supply",
+      "e": {
+       "drain": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "pipe that runs through the water meter",
+      "g": "supply",
+      "e": {
+       "drain": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "thin tube to the ice maker",
+      "g": "supply",
+      "e": {
+       "drain": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "pipe that feeds the shower head",
+      "g": "supply",
+      "e": {
+       "drain": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "large valve where the water enters the house",
+      "g": "supply",
+      "e": {
+       "drain": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "U-shaped bend under the sink",
+      "g": "drain",
+      "e": {
+       "supply": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "wide pipe below the toilet",
+      "g": "drain",
+      "e": {
+       "supply": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "pipe that sticks up through the roof",
+      "g": "drain",
+      "e": {
+       "supply": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "wide pipe that leaves the bottom of the kitchen sink",
+      "g": "drain",
+      "e": {
+       "supply": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "overflow hole near the rim of the sink",
+      "g": "drain",
+      "e": {
+       "supply": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "grate in the basement floor",
+      "g": "drain",
+      "e": {
+       "supply": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "pipe that has to slope down",
+      "g": "drain",
+      "e": {
+       "supply": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "pipe where hair and soap get stuck",
+      "g": "drain",
+      "e": {
+       "supply": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "hole in the bottom of the bathtub",
+      "g": "drain",
+      "e": {
+       "supply": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "pipe where a clog makes water back up",
+      "g": "drain",
+      "e": {
+       "supply": "mixes-up-near-ones"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-first",
+   "can": "first",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "first",
+    "items": [
+     {
+      "id": "sink",
+      "show": "Water sprays from the thin hose under the sink. The floor is dry.",
+      "a": "A grown-up closes the small valve below it",
+      "no": {
+       "Fetch towels from the other room": "waits-too-long",
+       "Phone a plumber and wait": "waits-too-long"
+      }
+     },
+     {
+      "id": "stuck",
+      "show": "The small valve under the sink will not turn.",
+      "a": "A grown-up closes the main water valve",
+      "no": {
+       "Force it with a long wrench": "more-is-better",
+       "Wait for the water to run out": "waits-too-long"
+      }
+     },
+     {
+      "id": "live",
+      "show": "A pipe burst. Water stands on the floor and has reached an outlet.",
+      "a": "Stay out and get a grown-up",
+      "no": {
+       "Wade in and pull the plugs": "stays-in-danger",
+       "Wade in quickly to the main water valve": "stays-in-danger"
+      }
+     },
+     {
+      "id": "chem",
+      "show": "Someone poured in drain cleaner. It did not work. Now they fetch a plunger.",
+      "a": "Splashes that burn skin and eyes",
+      "no": {
+       "The plunger will lose its red color": "does-not-know-it-yet",
+       "The sink becomes too clean": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "smell",
+      "show": "A guest bath has not been used for two months. It smells of sewer.",
+      "a": "The water in the trap dried up",
+      "no": {
+       "A pipe must have burst": "blames-one-cause",
+       "The clean water in the pipes has gone bad": "mixes-up-near-ones"
+      }
+     },
+     {
+      "id": "toilet",
+      "show": "The toilet is clogged. The water rises to the rim.",
+      "a": "A grown-up closes the valve behind it",
+      "no": {
+       "Flush again to push it down": "more-is-better",
+       "Pour in drain cleaner": "more-is-better"
+      }
+     },
+     {
+      "id": "hot",
+      "show": "Water from the hot tap measures 140 degrees Fahrenheit. Small children live here.",
+      "a": "A grown-up turns the heater down to 120",
+      "no": {
+       "Nothing, hot water kills germs": "old-rule",
+       "Only tell the children to be careful": "waits-too-long"
+      }
+     },
+     {
+      "id": "drip",
+      "show": "Color put in the toilet tank shows up in the bowl. Nobody flushed.",
+      "a": "A worn flapper in the tank",
+      "no": {
+       "A clog in the wide pipe below": "mixes-up-near-ones",
+       "A leak in the main valve": "mixes-up-near-ones"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "valve-walk",
+   "can": "valves",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "under a sink",
+      "look": "two small valves, hot and cold",
+      "stops": "the faucet of this sink only"
+     },
+     {
+      "place": "behind a toilet",
+      "look": "one small valve near the floor or on the wall",
+      "stops": "the water to this toilet only"
+     },
+     {
+      "place": "behind the washing machine",
+      "look": "two valves, often with levers",
+      "stops": "the water to the machine only"
+     },
+     {
+      "place": "where the water comes into the home",
+      "look": "the main water valve, a wheel or a lever",
+      "stops": "all the water in the home"
+     }
+    ]
+   },
+   "materials": "Paper, a blue and a red pencil.",
+   "setup": "Draw a home from the side: a pipe that comes in, a water heater, a sink, a toilet and a washing machine. Join them with lines for the pipes. Today's place: {place}.",
+   "ask": "Ask, \"Where would the valve be? What does it stop, and what still runs?\" Draw it: {look}. The answer: it stops {stops}. Then ask, \"It is stiff and rusty. What does the grown-up do?\" Not force it, close the main water valve and call a plumber. Ask, \"What do you do when you see a leak?\" Shout for a grown-up and leave the wet room.",
+   "watch": [
+    {
+     "see": "Traces the pipe with a finger to find what stops.",
+     "means": "Your child may see how water gets there.",
+     "next": "Ask, \"Which valve stops everything at once?\""
+    },
+    {
+     "see": "Thinks every valve stops all the water.",
+     "means": "Valves look alike.",
+     "next": "Color the part of the pipe that is dry when this one is closed."
+    },
+    {
+     "see": "Wants to try a real one.",
+     "means": "That is natural.",
+     "next": "Say, \"An old valve can break. A grown-up does that.\""
+    }
+   ],
+   "safety": "This is paper only. A grown-up works real valves."
+  },
+  {
+   "id": "a-quick-test",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "test": "Is the toilet leaking inside?",
+      "notes": "food coloring in the tank at 4:00, nobody flushed, color in the bowl at 4:10",
+      "means": "the rubber flapper is worn, and a grown-up changes it"
+     },
+     {
+      "test": "Is water leaking anywhere?",
+      "notes": "all faucets off, water meter 512 at noon, water meter 519 at two",
+      "means": "water runs somewhere, and a grown-up looks at the toilets first"
+     },
+     {
+      "test": "Is the hot water too hot?",
+      "notes": "the thermometer showed 138 degrees Fahrenheit at the kitchen sink",
+      "means": "it burns in seconds, and a grown-up sets the water heater to 120 or asks the landlord"
+     },
+     {
+      "test": "Does this drain run freely?",
+      "notes": "the full bathroom sink took four minutes to empty, the kitchen sink took one",
+      "means": "hair or soap is in the way, and a grown-up uses a plastic strip or a plunger"
+     }
+    ]
+   },
+   "materials": "Paper and a pencil.",
+   "setup": "A grown-up in a story asked: {test} Copy the notes: {notes}.",
+   "ask": "Ask, \"What do the notes tell you? What should the grown-up do now?\" The answer: {means}. Then ask, \"Is this about the clean side or the used side? How do you know?\"",
+   "watch": [
+    {
+     "see": "Uses the notes to give a reason.",
+     "means": "Your child may be able to read a test.",
+     "next": "Ask, \"What would the notes say if all were well?\""
+    },
+    {
+     "see": "Guesses the cause without the notes.",
+     "means": "Your child may know this fault from home.",
+     "next": "Ask, \"Which words in the notes show it?\""
+    },
+    {
+     "see": "Wants the grown-up to pour in drain cleaner.",
+     "means": "It looks quick.",
+     "next": "Say, \"It burns skin and eyes, and whoever opens the drain next is in danger.\""
+    }
+   ],
+   "safety": "This is paper only. A grown-up does real tests on water, toilets and drains."
+  },
+  {
+   "id": "burst-pipe-drill",
+   "can": "drill",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "spot": "under the bathroom sink, and the floor is still dry",
+      "way": "closes the small valve under the sink, or the main water valve if it will not turn"
+     },
+     {
+      "spot": "behind the washing machine, and water has reached an outlet",
+      "way": "stays out and calls the power company"
+     },
+     {
+      "spot": "above the ceiling of the living room",
+      "way": "closes the main water valve and keeps everyone out from under the wet ceiling"
+     },
+     {
+      "spot": "in the basement, and water stands on the floor",
+      "way": "does not step in, and calls the power company and the water company"
+     }
+    ]
+   },
+   "materials": "Paper, a pencil, a clock and two small toys.",
+   "setup": "Draw the rooms of a home from above, with the main water valve and the outlets. One toy is a child, one is a grown-up. A pipe bursts {spot}.",
+   "ask": "Start the clock. Say, \"Move the toys. Who does what, and in which order?\" The child shouts for a grown-up and leaves the wet room. The grown-up: {way}. Then the grown-up calls a plumber. Ask, \"What did nobody touch? What stood in the way?\" Try again and be faster.",
+   "watch": [
+    {
+     "see": "The child toy shouts and leaves first.",
+     "means": "Your child may know their own part.",
+     "next": "Ask, \"What if no grown-up is at home?\" Stay out and call one."
+    },
+    {
+     "see": "The child toy runs to the valve.",
+     "means": "Your child wants to help.",
+     "next": "Say, \"Your job is to shout and leave. The valve is for the grown-up.\""
+    },
+    {
+     "see": "Forgets about outlets.",
+     "means": "Nearly everyone does.",
+     "next": "Before each step ask, \"Is the floor dry?\""
+    }
+   ],
+   "safety": "This is a game on paper. If water is at an outlet, a cord or the breaker panel, nobody steps in. Shout, leave the room and fetch a grown-up. The power company cuts the power."
+  }
+ ],
+ "left_out": {
+  "opening the trap": "in the lesson, for a grown-up",
+  "replacing parts": "own topics"
+ },
+ "sources": [
+  "https://www.epa.gov/watersense/fix-leak-week",
+  "https://www.rotorooter.com/plumbing-videos/flooding/fixing-stuck-water-shut-off-valves/",
+  "https://www.cpsc.gov/s3fs-public/5098-Tap-Water-Scalds.pdf",
+  "https://www.cdc.gov/legionella/wmp/vacation-rental.html",
+  "https://medlineplus.gov/ency/article/002780.htm",
+  "https://extension.illinois.edu/energy/flooding (summary only)",
+  "https://kemi.se/en/chemicals-in-our-everyday-lives/advice-on-chemicals-in-your-home/cleaners/drain-cleaner (summary only)",
+  "https://www.poison.org/articles/caution-with-caustics"
+ ]
+}

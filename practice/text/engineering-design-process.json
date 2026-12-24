@@ -1,0 +1,165 @@
+{
+ "title": "The engineering design process",
+ "intro": "Your child is learning how designers ask, imagine, plan, create and improve, and go back and forth between these. A failed test shows what to change.",
+ "errors": {
+  "mixes-two-steps": {
+   "means": "The steps lie close together, and real people jump between them.",
+   "next": "Ask, \"Do they want to find out, think up, decide or check?\""
+  },
+  "plans-or-ideas": {
+   "means": "Your child may think that an idea is already a plan.",
+   "next": "Ask, \"Are there still many, or is one chosen?\""
+  },
+  "starts-over": {
+   "means": "Your child may think that a failure spoils all of it.",
+   "next": "Ask, \"Which part did its job?\""
+  },
+  "skips-asking": {
+   "means": "Your child may think that the problem is plain.",
+   "next": "Ask, \"Who will use it, and what do they say?\""
+  },
+  "first-idea-wins": {
+   "means": "Staying with the first idea is very common, with grown-ups too.",
+   "next": "Ask, \"What are two quite different ways?\""
+  },
+  "many-changes": {
+   "means": "Your child may not see that each change counts.",
+   "next": "Ask, \"Which of them helped? How do you know?\""
+  },
+  "unfair-test": {
+   "means": "Your child may be looking only at the result.",
+   "next": "Ask, \"What was different in the two tests?\""
+  },
+  "does-not-test": {
+   "means": "Your child may be glad that it stands.",
+   "next": "Ask, \"What must it do on its worst day?\""
+  }
+ },
+ "tasks": {
+  "what-are-they-doing": {
+   "title": "What are they doing?",
+   "about": "This checks whether your child can tell what a designer is doing now."
+  },
+  "what-would-you-do-next": {
+   "title": "What comes next?",
+   "about": "This checks whether your child can say what to do next, and why."
+  },
+  "three-rounds": {
+   "title": "Three rounds",
+   "materials": "Paper or foil for {job}. Also a pencil and a sheet with three columns: round, what we changed, result.",
+   "setup": "The job: {job}. Settle the test first: {test}.",
+   "say": "Your child draws two ideas and picks one. Build, test and write the score: {score}. Ask, \"What went wrong or was weak?\" Make one change only, then test in the same way. Do a third round. If your child is stuck, offer this: {hint}. Ask, \"Which round taught you the most? Where in the loop did you go back to?\"",
+   "watch": [
+    {
+     "see": "Changes the weak place and tests in the same way.",
+     "means": "Your child may be using the test as a clue.",
+     "next": "Ask, \"What would you try in round four?\""
+    },
+    {
+     "see": "The second round is worse.",
+     "means": "This happens all the time, and it is news too.",
+     "next": "Ask, \"What do we know now that we did not know before?\""
+    },
+    {
+     "see": "Starts all over.",
+     "means": "Your child may think that one failure spoils all.",
+     "next": "Ask, \"Which part did its job?\""
+    },
+    {
+     "see": "Wants to stop after one good round.",
+     "means": "Your child is glad that it works.",
+     "next": "Say, \"One more, just to see if it can do better.\" Or stop here, which is fine."
+    }
+   ],
+   "safety": "Bowl of water: stay beside it, empty it at once after, wipe wet floors. Foil edges: fold them in. Glider: never toward a face, soft nose. Feet on the floor, no climbing to drop things. Crayon bits and clips: choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "how many times out of three the new one lands last": "how many times out of three the new one lands last",
+    "float it in a bowl of water and add one crayon at a time, until water comes in or it tips; no crayons left: go on with teaspoons": "float it in a bowl of water and add one crayon at a time, until water comes in or it tips. No crayons left? Go on with teaspoons",
+    "stand on the floor, hold it up high beside a plain strip of the same paper and let both go together, three times; then race each new seed against the one before": "stand on the floor, hold it up high beside a plain strip of the same paper and let both go together, three times. Then race each new seed against the one before"
+   }
+  },
+  "ten-ideas-first": {
+   "title": "Ten ideas first",
+   "materials": "Ten small pieces of paper and a pencil.",
+   "setup": "The trouble: {trouble}.",
+   "say": "Put one idea on each piece, in a few words or a tiny sketch, and take turns. Nobody says good or bad until there are ten. Silly ones count, and one must be quite impossible. Now read what is needed: {need}. Put aside what does not fit. Choose one and say why. Ask, \"May two be joined? At which number did the best one come?\"",
+   "watch": [
+    {
+     "see": "Comes up with ideas that really differ.",
+     "means": "Your child may be looking at the trouble from many sides.",
+     "next": "Ask, \"Which two are most unlike?\""
+    },
+    {
+     "see": "Gives ten small changes of one idea.",
+     "means": "Your child may be stuck on the first.",
+     "next": "Say, \"Now one without any thing to build. Now one with a string.\""
+    },
+    {
+     "see": "Judges at once.",
+     "means": "Most of us have this habit.",
+     "next": "Say, \"Later. First ten.\""
+    },
+    {
+     "see": "Runs dry at five.",
+     "means": "That is normal, and good ones often come after the gap.",
+     "next": "Offer a silly one yourself."
+    }
+   ],
+   "safety": "Ideas on paper only; building it comes later, with a grown-up for anything sharp or hot. Pencils and pens: point down when walking about."
+  },
+  "the-story-of-a-failure": {
+   "title": "The story of a failure",
+   "materials": "None needed. A drawing helps.",
+   "setup": "You play {person}.",
+   "say": "Your child tells you about something that did not work at first, their own or a made-up one. It needs who needed it, what went wrong, what they found out and what they changed. In your role, ask, \"And why did you not do it right at once?\" At the end ask, \"Could the story go round once more?\"",
+   "watch": [
+    {
+     "see": "The failure tells what to change.",
+     "means": "Your child may have the idea of the loop.",
+     "next": "Ask, \"What if nobody had tested it?\""
+    },
+    {
+     "see": "In the story it works at once by magic.",
+     "means": "Your child knows how stories end.",
+     "next": "Ask, \"What did they see that gave them the idea?\""
+    },
+    {
+     "see": "Says somebody was stupid.",
+     "means": "Your child may be mixing up the thing and the person.",
+     "next": "Say, \"The tower fell. The builder found something out.\""
+    },
+    {
+     "see": "Does not want to tell of an own failure.",
+     "means": "It may sting.",
+     "next": "Make one up about a penguin."
+    }
+   ],
+   "safety": "No pressing for a story that hurts; made up is just as good."
+  }
+ },
+ "lines": {
+  "step": "What are these people doing right now? Tap one. Then tap the check mark.",
+  "step.ask": "They find out who needs it, what it must do and which limits there are.",
+  "step.idea": "They collect ideas. Nothing is chosen yet.",
+  "step.plan": "One idea is chosen, and they settle how to make it.",
+  "step.test": "Something is built already. They try it out or mend a weak place.",
+  "next.handle": "What is a good next step? Tap one. Then tap the check mark.",
+  "next.handle.why": "The bag did its job. The test showed one weak place. Mend that place and test again.",
+  "next.three": "What do they know now? Tap one. Then tap the check mark.",
+  "next.three.why": "Three things changed at once. One change and one test at a time would tell.",
+  "next.dog": "Which step was left out? Tap one. Then tap the check mark.",
+  "next.dog.why": "The bed may be built very well. It solves the problem of another dog.",
+  "next.cut": "What might she miss? Tap one. Then tap the check mark.",
+  "next.cut.why": "The first idea can be good. With three ideas she can compare.",
+  "next.boat": "What now? Tap one. Then tap the check mark.",
+  "next.boat.why": "Floating empty is not the job. Test the job itself.",
+  "next.aunt": "Where do they go back to? Tap one. Then tap the check mark.",
+  "next.aunt.why": "It does what the plan said, but the plan missed something. Maybe she needs wheels, or two small baskets.",
+  "next.card": "What is the cardboard chair for? Tap one. Then tap the check mark.",
+  "next.card.why": "A first model is called a prototype. Cardboard is quick to change, wood is not.",
+  "next.drop": "Whose box is better? Tap one. Then tap the check mark.",
+  "next.drop.why": "The stairs are higher than the table. Same height, same egg, then compare.",
+  "next.tower": "What helps most now? Tap one. Then tap the check mark.",
+  "next.tower.why": "The place that gave way first is the clue. Mend that place, then test again."
+ }
+}

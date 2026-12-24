@@ -1,0 +1,440 @@
+{
+ "topic": "tally-chart-data-collection-1st",
+ "understand": {
+  "live": "one mark for each answer, at once",
+  "five": "four marks and one across make 5",
+  "total": "all rows together must give the number of answers; the number of rows is something else",
+  "check": "a total that fits is a good sign, no proof: one missed and one marked twice also fits"
+ },
+ "can": {
+  "read": {
+   "claim": "recognize",
+   "does": "reads up to 29 marks"
+  },
+  "use": {
+   "claim": "produce",
+   "does": "answers questions about totals and differences from a chart"
+  },
+  "collect": {
+   "claim": "produce",
+   "does": "plans rows, marks while things happen, checks the total"
+  },
+  "doubt": {
+   "claim": "explain",
+   "does": "says what may have gone wrong when the total does not fit"
+  }
+ },
+ "errors": {
+  "bundle-as-one": {
+   "looks": "counts each bundle as one",
+   "suggests": "may see a bundle as one mark",
+   "next": "count the lines of one bundle, then say five for each"
+  },
+  "skips-the-crossing-line": {
+   "looks": "counts four for each bundle",
+   "suggests": "may leave out the line across",
+   "next": "draw a bundle slowly and count each line, the one across as well"
+  },
+  "crossing-line-is-extra": {
+   "looks": "counts six for each bundle",
+   "suggests": "may count the line across twice",
+   "next": "touch each line of one bundle once"
+  },
+  "counts-the-rows": {
+   "looks": "gives the number of rows, or 1 for an empty row",
+   "suggests": "may mix up kinds with people",
+   "next": "ask: how many people are in this row? and in this one?"
+  },
+  "gives-one-row": {
+   "looks": "gives one row when more is asked",
+   "suggests": "may stop at the first number found",
+   "next": "read the question again: which rows does it need?"
+  },
+  "adds-instead": {
+   "looks": "adds the two rows when asked how many more",
+   "suggests": "may hear more as a sign to add",
+   "next": "draw both rows, pair them, count what is left over"
+  },
+  "takes-away-instead": {
+   "looks": "takes away when asked for all",
+   "suggests": "may mix up the two questions",
+   "next": "sweep a hand over both rows: all of these"
+  },
+  "counts-a-bundle-as-one": {
+   "looks": "counts pieces: a bundle and a single mark as 1 each",
+   "suggests": "may not see the five in a bundle",
+   "next": "write 5 above each bundle"
+  },
+  "leaves-marks-loose": {
+   "looks": "draws the fifth mark beside the four",
+   "suggests": "may know the count and not the custom",
+   "next": "count 14 loose marks, then 14 bundled ones: which is quicker?"
+  },
+  "mixes-up-too-many-and-too-few": {
+   "looks": "says one too many for one too few, or the other way round",
+   "suggests": "may see that it does not fit, not which way",
+   "next": "act it out with three toys and two marks"
+  },
+  "lets-it-go": {
+   "looks": "says that near enough will do",
+   "suggests": "may take the total for a rough guess",
+   "next": "ask: whose answer is not on the chart?"
+  },
+  "reads-more-into-it": {
+   "looks": "tells a story that the chart does not show",
+   "suggests": "may fill the gap with a guess",
+   "next": "ask: which mark says that?"
+  },
+  "reads-one-row": {
+   "looks": "gives the number in the longer row",
+   "suggests": "may stop after reading one row",
+   "next": "read the other row too, then compare"
+  },
+  "leaves-a-row-out": {
+   "looks": "adds all rows but one",
+   "suggests": "may skip a row",
+   "next": "tick each row when it is added"
+  },
+  "one-off": {
+   "looks": "is off by one",
+   "suggests": "may have lost count",
+   "next": "count again, a finger on each"
+  },
+  "compares-without-counting": {
+   "looks": "says that two different rows are the same",
+   "suggests": "may be a guess, or may go by a quick look",
+   "next": "count each row by fives, write both numbers down, then compare"
+  },
+  "starts-a-new-row": {
+   "looks": "puts a mark for an old answer into a new row",
+   "suggests": "may think that every person needs a row",
+   "next": "point to the row for red: who belongs here?"
+  },
+  "reads-the-wrong-row": {
+   "looks": "gives the number of another row",
+   "suggests": "may lose the row on the way",
+   "next": "lay a ruler under the row that is asked for"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-many-marks",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "tallyRead",
+   "params": {
+    "bundles": [
+     2,
+     5
+    ],
+    "ones": [
+     0,
+     4
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "read-the-chart",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "tallyChart",
+   "params": {
+    "labels": [
+     "cats",
+     "dogs",
+     "birds",
+     "fish",
+     "frogs",
+     "bees",
+     "hens"
+    ],
+    "rows": 3,
+    "max": 14,
+    "asks": [
+     "read",
+     "more",
+     "all"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "ask-the-chart",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "tally-talk",
+    "items": [
+     {
+      "id": "soup-all",
+      "show": "Soup: 1 bundle and 2 single marks. Rice: 1 bundle. Beans: 3 single marks.",
+      "a": "15",
+      "no": {
+       "3": "counts-the-rows",
+       "7": "gives-one-row"
+      }
+     },
+     {
+      "id": "soup-more",
+      "show": "Soup: 1 bundle and 2 single marks. Beans: 3 single marks.",
+      "a": "4",
+      "no": {
+       "10": "adds-instead",
+       "7": "gives-one-row"
+      }
+     },
+     {
+      "id": "cats",
+      "show": "Cats: 2 bundles and 1 single mark.",
+      "a": "11",
+      "no": {
+       "3": "counts-a-bundle-as-one",
+       "13": "crossing-line-is-extra"
+      }
+     },
+     {
+      "id": "next-mark",
+      "show": "Red: 1 bundle and 4 single marks. One more person says red.",
+      "a": "a line across the four",
+      "no": {
+       "a fifth line standing beside them": "leaves-marks-loose",
+       "a mark in a new row": "starts-a-new-row"
+      }
+     },
+     {
+      "id": "asked-20",
+      "show": "20 people were asked. The marks add up to 19.",
+      "a": "one answer has no mark",
+      "no": {
+       "one answer has two marks": "mixes-up-too-many-and-too-few",
+       "nothing, it is close enough": "lets-it-go"
+      }
+     },
+     {
+      "id": "asked-12",
+      "show": "12 people were asked. The marks add up to 13.",
+      "a": "one answer was marked twice",
+      "no": {
+       "one person was left out": "mixes-up-too-many-and-too-few",
+       "nothing, it is close enough": "lets-it-go"
+      }
+     },
+     {
+      "id": "kites",
+      "show": "Kites: 4 bundles. Balls: 3 bundles and 3 single marks.",
+      "a": "kites",
+      "no": {
+       "balls": "counts-a-bundle-as-one",
+       "both have the same": "compares-without-counting"
+      }
+     },
+     {
+      "id": "plums",
+      "show": "Apples: 1 bundle. Pears: 2 single marks. Plums: no marks.",
+      "a": "nobody chose plums",
+      "no": {
+       "plums were forgotten": "reads-more-into-it",
+       "one person chose plums": "counts-the-rows"
+      }
+     },
+     {
+      "id": "dice",
+      "show": "A die was rolled. One: 6. Two: 4. Three: 5. Four: 5. Five: 3. Six: 7.",
+      "a": "30",
+      "no": {
+       "6": "counts-the-rows",
+       "7": "gives-one-row"
+      }
+     },
+     {
+      "id": "blue-green",
+      "show": "Blue: 2 bundles and 3 single marks. Green: 1 bundle and 3 single marks.",
+      "a": "21",
+      "no": {
+       "5": "takes-away-instead",
+       "24": "crossing-line-is-extra"
+      }
+     },
+     {
+      "id": "birds",
+      "show": "Robins: 1 bundle and 1 single mark. Crows: 2 bundles.",
+      "a": "4",
+      "no": {
+       "16": "adds-instead",
+       "10": "gives-one-row"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "mark-it-as-it-comes",
+   "can": "collect",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "a die",
+      "s": "rows: low (1 or 2), middle (3 or 4), high (5 or 6)",
+      "n": "roll 30 times",
+      "c": "the three rows must add up to 30"
+     },
+     {
+      "m": "a book with large print",
+      "s": "rows: a, e, o, other letters",
+      "n": "go through the first 40 letters of a page, one by one, and mark each",
+      "c": "the four rows must add up to 40"
+     },
+     {
+      "m": "a paper cup",
+      "s": "rows: on its side, right way up, upside down",
+      "n": "drop the cup 25 times from the same height",
+      "c": "the three rows must add up to 25"
+     },
+     {
+      "m": "a bag with ten socks or cards in two or three colors",
+      "s": "one row for each color",
+      "n": "draw one without looking, mark it, put it back; 20 times",
+      "c": "the rows must add up to 20"
+     }
+    ]
+   },
+   "materials": "paper | pencil | {m}",
+   "setup": "{s} | your child writes the rows before the counting starts",
+   "ask": "ask first: which row will get the most? | {n} | your child makes each mark at once, not at the end | then: how many in each row? how many altogether? does that fit? | {c}",
+   "watch": [
+    {
+     "see": "marks each one at once, every fifth mark across",
+     "means": "may be able to count while things go on",
+     "next": "ask: what can you tell from the chart that you did not know before?"
+    },
+    {
+     "see": "waits, then marks several from memory",
+     "means": "easy to lose one",
+     "next": "slow down: one thing, one mark"
+    },
+    {
+     "see": "the rows do not add up to the right number",
+     "means": "one was missed or marked twice",
+     "next": "count again with a second person marking too, and compare"
+    },
+    {
+     "see": "the guess was wrong",
+     "means": "a guess is allowed to be wrong; the count decides",
+     "next": "ask: would it come out the same next time? try it"
+    }
+   ],
+   "safety": "a die is a choking risk for a child under 3 or one who mouths things | a paper bag or cloth bag, no plastic bag"
+  },
+  {
+   "id": "the-total-tells-on-you",
+   "can": "doubt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "tea 8, milk 7, water 4",
+      "n": 20,
+      "a": "the marks make 19: one answer may have no mark, or one person was not asked"
+     },
+     {
+      "c": "bus 9, walk 6, bicycle 3",
+      "n": 17,
+      "a": "the marks make 18: one answer may have been marked twice"
+     },
+     {
+      "c": "cat 6, dog 7, fish 2",
+      "n": 15,
+      "a": "the marks make 15: it can be right; it can still hide one missed answer and one marked twice"
+     },
+     {
+      "c": "red 11, blue 5, green 4",
+      "n": 22,
+      "a": "the marks make 20: two answers are missing, perhaps because they fitted no row"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "draw this chart, in bundles: {c} | write above it: {n} people were asked, each gave one answer",
+   "ask": "ask: can this chart be right? what may have happened? | {a}",
+   "watch": [
+    {
+     "see": "adds the rows and compares with the number of people",
+     "means": "may know why the total matters",
+     "next": "ask: and if the total fits, can the chart still be wrong? yes: one person missed and one marked twice"
+    },
+    {
+     "see": "says that three people were asked, one for each row",
+     "means": "may mix up the kinds and the people",
+     "next": "point to one row: how many people said this?"
+    },
+    {
+     "see": "says that a fitting total proves the chart",
+     "means": "a good sign, no proof",
+     "next": "act it out with three toys: skip one, mark another one twice"
+    },
+    {
+     "see": "adds wrongly",
+     "means": "the sum may be the hard part, not the idea",
+     "next": "count the bundles by fives first, then the single marks"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how to make a bundle, wide and close marks": "tally-charts",
+  "answers that fit no row, asking everyone once": "collecting-data-tally-marks",
+  "a table of totals": "collecting-and-organizing-data-3rd"
+ },
+ "sources": [
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/measurement-and-data/tally-chart",
+  "https://prek-math-te.stanford.edu/measurement-data/what-children-know-and-need-know-about-data"
+ ],
+ "lines": {
+  "tally-talk.soup-all": "How many people answered?",
+  "tally-talk.soup-all.why": "soup 7, rice 5, beans 3; together 15; the number of rows is not the number of people",
+  "tally-talk.soup-more": "How many more people chose soup than beans?",
+  "tally-talk.soup-more.why": "soup 7, beans 3; 7 take away 3 is 4",
+  "tally-talk.cats": "How many cats is that?",
+  "tally-talk.cats.why": "5 and 5 and 1 is 11; the line across is one of the five",
+  "tally-talk.next-mark": "What does the new mark look like?",
+  "tally-talk.next-mark.why": "the fifth mark goes across the four and makes a new bundle",
+  "tally-talk.asked-20": "What may have happened?",
+  "tally-talk.asked-20.why": "every person gives one mark; 19 marks for 20 people means that one is missing",
+  "tally-talk.asked-12": "What may have happened?",
+  "tally-talk.asked-12.why": "one mark too many for 12 people",
+  "tally-talk.kites": "Which has more?",
+  "tally-talk.kites.why": "kites 20, balls 18; counting bundles and single marks as pieces does not tell",
+  "tally-talk.plums": "What does the row for plums say?",
+  "tally-talk.plums.why": "a row with no marks counts zero",
+  "tally-talk.dice": "How many rolls were there?",
+  "tally-talk.dice.why": "6 + 4 + 5 + 5 + 3 + 7 = 30",
+  "tally-talk.blue-green": "How many altogether?",
+  "tally-talk.blue-green.why": "blue 13, green 8; 13 + 8 = 21",
+  "tally-talk.birds": "How many more crows than robins?",
+  "tally-talk.birds.why": "crows 10, robins 6; 10 take away 6 is 4"
+ }
+}

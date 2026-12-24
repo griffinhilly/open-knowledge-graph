@@ -1,0 +1,607 @@
+{
+ "topic": "mass-and-weight",
+ "understand": {
+  "mass": "mass is how much stuff a thing is made of; it changes only when stuff is added or taken away",
+  "weight": "weight is how hard gravity pulls on it; it depends on where you are",
+  "moon": "the Moon pulls about one sixth as hard as the Earth, but it does pull",
+  "tools": "a balance compares two masses and would work on the Moon; a scale with a spring feels the pull and would show less there",
+  "push": "mass also shows when nothing has weight: more mass is harder to get moving and to stop",
+  "size": "big does not mean much mass",
+  "station": "in a space station gravity is still about nine tenths as strong; things float because they fall around the Earth together with the station"
+ },
+ "can": {
+  "change": {
+   "claim": "explain",
+   "does": "says whether mass, only weight or neither changes"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "keeps mass and weight apart in new places"
+  },
+  "feel": {
+   "claim": "transfer",
+   "does": "makes one sixth and tells mass from weight with it"
+  },
+  "scale": {
+   "claim": "explain",
+   "does": "builds a scale that feels the pull and says what it would show elsewhere"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "mends a mistake about mass, weight or gravity"
+  }
+ },
+ "errors": {
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "mass-changes-with-place": {
+   "looks": "says the mass is less on the Moon",
+   "suggests": "weight and mass are one word at home",
+   "next": "ask: did any of the stuff stay behind on Earth?"
+  },
+  "weight-stays-everywhere": {
+   "looks": "says the weight stays the same on the Moon",
+   "suggests": "keeps the weight fixed instead of the mass",
+   "next": "ask: what pulls on it there, and how hard?"
+  },
+  "shape-changes-mass": {
+   "looks": "says bending, turning or flattening changes the mass",
+   "suggests": "it looks like more or less",
+   "next": "weigh it before and after"
+  },
+  "wrong-group": {
+   "looks": "puts it in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "ask: what made you choose that one?"
+  },
+  "wrong-way-six": {
+   "looks": "multiplies by six, or leaves the number",
+   "suggests": "knows that six matters, but not how",
+   "next": "ask: is it easier or harder to lift there?"
+  },
+  "no-gravity-on-moon": {
+   "looks": "says nothing pulls on the Moon",
+   "suggests": "floating astronauts are in all the films",
+   "next": "ask: why does an astronaut who jumps on the Moon come down again?"
+  },
+  "big-means-more-mass": {
+   "looks": "goes by the size",
+   "suggests": "often works",
+   "next": "lift a pillow and a full can"
+  },
+  "floating-means-no-mass": {
+   "looks": "says floating things have no mass",
+   "suggests": "no weight is felt",
+   "next": "ask: would a floating truck be easy to push?"
+  },
+  "no-gravity-high-up": {
+   "looks": "says there is no gravity high above the Earth",
+   "suggests": "things float there, so gravity may seem to have ended",
+   "next": "ask: what keeps the Moon going round the Earth?"
+  }
+ },
+ "lines": {
+  "mw": "what changes?",
+  "mw.m": "stuff was added or taken away",
+  "mw.w": "the same stuff is pulled harder or less hard in the other place",
+  "mw.n": "all the stuff is still there, and the pull is the same",
+  "mw.r5": "the water has left it and gone into the air",
+  "mw.r6": "air is stuff too; it adds a few grams",
+  "mw.r7": "the wax has turned into gases that went into the air",
+  "mw.r10": "Mars pulls less than half as hard as the Earth",
+  "mw.r19": "nothing gets out of the closed jar",
+  "moon.rock": "what is its mass there?",
+  "moon.rock.why": "the rock is still made of the same stuff",
+  "moon.sixty": "what does it weigh there?",
+  "moon.sixty.why": "60 ÷ 6 = 10; it has the same mass and is much easier to lift",
+  "moon.spring": "what does the scale show there?",
+  "moon.spring.why": "the scale feels how hard the bag presses down, and there it presses less",
+  "moon.balance": "what does the balance do there?",
+  "moon.balance.why": "both sides are pulled less, by the same share; so a balance compares mass",
+  "moon.ball": "which one has more mass?",
+  "moon.ball.why": "the ball is nearly all air; mass goes by how much stuff there is, not by size",
+  "moon.float": "what is true?",
+  "moon.float.why": "nothing has been taken off the wrench",
+  "moon.push": "what do you notice?",
+  "moon.push.why": "more mass is harder to start and harder to stop, also when nothing weighs anything",
+  "moon.jump": "why does the astronaut come down?",
+  "moon.jump.why": "the Moon has gravity, and it has no air",
+  "moon.station": "why do things float in it?",
+  "moon.station.why": "station and things fall together all the time and never get to the ground",
+  "moon.clay": "what does the scale show?",
+  "moon.clay.why": "only the shape is new",
+  "moon.feather": "which has more mass?",
+  "moon.feather.why": "the feathers need a much bigger bag; the mass is the same"
+ },
+ "tasks": [
+  {
+   "id": "what-has-changed",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "mw",
+    "groups": {
+     "m": "the mass, and so the weight",
+     "w": "only the weight",
+     "n": "neither one"
+    },
+    "items": [
+     {
+      "t": "Half an apple is eaten.",
+      "g": "m"
+     },
+     {
+      "t": "A bucket is filled with water.",
+      "g": "m"
+     },
+     {
+      "t": "A puppy grows into a big dog.",
+      "g": "m"
+     },
+     {
+      "t": "A pencil is sharpened to a stub.",
+      "g": "m"
+     },
+     {
+      "t": "A wet towel hangs up and dries.",
+      "g": "m",
+      "e": {
+       "n": "other-guess"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "You put air into a flat ball.",
+      "g": "m",
+      "e": {
+       "n": "other-guess"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A candle burns down to a stump.",
+      "g": "m",
+      "e": {
+       "n": "other-guess"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A rock is brought from the Moon to Earth.",
+      "g": "w",
+      "e": {
+       "m": "mass-changes-with-place",
+       "n": "weight-stays-everywhere"
+      }
+     },
+     {
+      "t": "A hammer is taken to the Moon.",
+      "g": "w",
+      "e": {
+       "m": "mass-changes-with-place",
+       "n": "weight-stays-everywhere"
+      }
+     },
+     {
+      "t": "A robot car lands on Mars.",
+      "g": "w",
+      "e": {
+       "m": "mass-changes-with-place",
+       "n": "weight-stays-everywhere"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A closed bag of rice goes to Mars.",
+      "g": "w",
+      "e": {
+       "m": "mass-changes-with-place",
+       "n": "weight-stays-everywhere"
+      }
+     },
+     {
+      "t": "A golf ball flies from Earth to the Moon.",
+      "g": "w",
+      "e": {
+       "m": "mass-changes-with-place",
+       "n": "weight-stays-everywhere"
+      }
+     },
+     {
+      "t": "A flag is brought from Earth to the Moon.",
+      "g": "w",
+      "e": {
+       "m": "mass-changes-with-place",
+       "n": "weight-stays-everywhere"
+      }
+     },
+     {
+      "t": "A camera comes back from the Moon.",
+      "g": "w",
+      "e": {
+       "m": "mass-changes-with-place",
+       "n": "weight-stays-everywhere"
+      }
+     },
+     {
+      "t": "A spoon is bent.",
+      "g": "n",
+      "e": {
+       "m": "shape-changes-mass",
+       "w": "shape-changes-mass"
+      }
+     },
+     {
+      "t": "A ball of clay is pressed flat.",
+      "g": "n",
+      "e": {
+       "m": "shape-changes-mass",
+       "w": "shape-changes-mass"
+      }
+     },
+     {
+      "t": "A suitcase is stood on its end.",
+      "g": "n",
+      "e": {
+       "w": "shape-changes-mass"
+      }
+     },
+     {
+      "t": "A letter is folded twice.",
+      "g": "n",
+      "e": {
+       "m": "shape-changes-mass"
+      }
+     },
+     {
+      "t": "Ice melts in a closed jar.",
+      "g": "n",
+      "e": {
+       "m": "shape-changes-mass",
+       "w": "shape-changes-mass"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A book is carried to the next room.",
+      "g": "n",
+      "e": {
+       "w": "other-guess"
+      }
+     },
+     {
+      "t": "A tower of blocks is laid out flat.",
+      "g": "n",
+      "e": {
+       "m": "shape-changes-mass",
+       "w": "shape-changes-mass"
+      }
+     },
+     {
+      "t": "On the Moon, a bag is filled with dust.",
+      "g": "m",
+      "e": {
+       "w": "other-guess",
+       "n": "other-guess"
+      }
+     },
+     {
+      "t": "On Mars, a robot car loses a wheel.",
+      "g": "m",
+      "e": {
+       "w": "other-guess",
+       "n": "other-guess"
+      }
+     },
+     {
+      "t": "On the Moon, a flag is folded up.",
+      "g": "n",
+      "e": {
+       "m": "shape-changes-mass",
+       "w": "other-guess"
+      }
+     },
+     {
+      "t": "On Mars, a robot arm turns a stone over.",
+      "g": "n",
+      "e": {
+       "m": "shape-changes-mass",
+       "w": "other-guess"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "on-the-moon",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "moon",
+    "items": [
+     {
+      "id": "rock",
+      "show": "A rock has a mass of 6 kilograms on Earth. It is taken to the Moon.",
+      "a": "6 kilograms",
+      "no": {
+       "1 kilogram": "mass-changes-with-place",
+       "36 kilograms": "wrong-way-six"
+      }
+     },
+     {
+      "id": "sixty",
+      "show": "A toolbox weighs 60 pounds on Earth. The Moon pulls about one sixth as hard.",
+      "a": "About 10 pounds",
+      "no": {
+       "Still 60 pounds": "weight-stays-everywhere",
+       "About 360 pounds": "wrong-way-six"
+      }
+     },
+     {
+      "id": "spring",
+      "show": "You take a kitchen scale and a bag of flour to the Moon.",
+      "a": "Less than on Earth",
+      "no": {
+       "The same as on Earth": "weight-stays-everywhere",
+       "Nothing at all": "no-gravity-on-moon"
+      }
+     },
+     {
+      "id": "balance",
+      "show": "A stone and some metal weights are level on a balance on Earth. All of it is taken to the Moon.",
+      "a": "It stays level.",
+      "no": {
+       "The side with the stone sinks.": "mass-changes-with-place",
+       "It stops working, as the Moon has no pull.": "no-gravity-on-moon"
+      }
+     },
+     {
+      "id": "ball",
+      "show": "A beach ball is much bigger than a brick.",
+      "a": "The brick",
+      "no": {
+       "The beach ball": "big-means-more-mass",
+       "Neither one": "other-guess"
+      }
+     },
+     {
+      "id": "float",
+      "show": "A wrench floats in a space station.",
+      "a": "Its mass is the same as on Earth.",
+      "no": {
+       "It has no mass.": "floating-means-no-mass",
+       "It has a sixth of the mass that it had on Earth.": "mass-changes-with-place"
+      }
+     },
+     {
+      "id": "push",
+      "show": "In a space station a big full box and an empty one float side by side. You push each with one finger.",
+      "a": "The full one is harder to get moving.",
+      "no": {
+       "Both fly off just as easily.": "floating-means-no-mass",
+       "Neither one can be moved.": "other-guess"
+      }
+     },
+     {
+      "id": "jump",
+      "show": "A film shows an astronaut on the Moon who jumps up and comes slowly down.",
+      "a": "The Moon pulls, only less hard.",
+      "no": {
+       "The air presses from above.": "no-gravity-on-moon",
+       "The boots are so heavy that they need no pull.": "no-gravity-on-moon"
+      }
+     },
+     {
+      "id": "station",
+      "show": "A space station flies about 250 miles up. Gravity there is nearly as strong as on the ground.",
+      "a": "They fall round the Earth with it.",
+      "no": {
+       "There is no gravity so high up.": "no-gravity-high-up",
+       "They have lost their mass.": "floating-means-no-mass"
+      }
+     },
+     {
+      "id": "clay",
+      "show": "A lump of clay weighs 200 grams on a scale. You roll it into a long snake, and no bit is lost.",
+      "a": "200 grams",
+      "no": {
+       "More, as it is longer": "shape-changes-mass",
+       "Less, as it is thinner": "shape-changes-mass"
+      }
+     },
+     {
+      "id": "feather",
+      "show": "A kilogram of feathers and a kilogram of nails lie on two scales.",
+      "a": "Neither, as each is a kilogram.",
+      "no": {
+       "The nails, as they are made of metal.": "big-means-more-mass",
+       "The feathers.": "big-means-more-mass"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "a-bag-for-the-moon",
+   "can": "feel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "six cans of the same kind",
+      "one": "one can"
+     },
+     {
+      "thing": "six paperback books that are about alike",
+      "one": "one book"
+     },
+     {
+      "thing": "six potatoes that are about as big as each other",
+      "one": "one potato"
+     }
+    ]
+   },
+   "materials": "{thing} | two equal strong cloth bags",
+   "setup": "you put all six into one bag, and {one} into the other",
+   "ask": "child lifts the full bag a little, with both hands, then the other | say: the full bag is here on Earth. if we took it to the Moon, it would feel like the light one | ask: what is still in the full bag up there? what has changed? | ask: would there be less in the bag on the Moon? would a full bag that swings against your leg up there still bump it? | answer: the mass is the same, so there is just as much in it, and it bumps just as hard; only the pull down is a sixth",
+   "watch": [
+    {
+     "see": "says everything is still in it, it only pulls less",
+     "means": "keeps mass and weight apart",
+     "next": "ask: how could you find its mass up there?  a balance with weights"
+    },
+    {
+     "see": "says there is less in it on the Moon",
+     "means": "the lighter feeling is taken for less stuff",
+     "next": "ask: who took some out?"
+    },
+    {
+     "see": "says it would float away",
+     "means": "films of the space station",
+     "next": "say: astronauts walked on the Moon, and stones lie on the ground there"
+    },
+    {
+     "see": "asks how it is on other planets",
+     "means": "a good next step",
+     "next": "say: on Mars it would feel like a bit more than two of the six; on Jupiter like about fourteen"
+    }
+   ],
+   "safety": "you load and carry the full bag; child lifts it only a hand high, with bent knees; feet away from under it | weigh and lift things, not people"
+  },
+  {
+   "id": "stretch-scale",
+   "can": "scale",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "load": "one, then two, then three small apples"
+     },
+     {
+      "load": "five, then ten, then fifteen spoons of dry rice in a small paper cup"
+     }
+    ]
+   },
+   "materials": "a strong rubber band | a small paper cup or light cloth bag hung from it with tape and string | a strip of paper taped to the door behind it | a pencil | {load}",
+   "setup": "you tie it all up, on the handle of a door that stays shut, so that the bag hangs free in front of the paper strip, low above a cushion | if the band hardly stretches, take a thinner one | mark where the bottom of the empty bag hangs",
+   "ask": "put in {load}; mark the height each time | ask before: where will the next mark be? | then an unknown thing: which mark does it come to? | ask: what pulls the band long? | ask: on the Moon, would the marks still be right? | answer: no, the same things are pulled only a sixth as hard, so the band stretches less | ask: what kind of tool would still be right there? | a balance: both sides change together",
+   "watch": [
+    {
+     "see": "says the Earth pulls and the band pulls back",
+     "means": "sees weight as a pull",
+     "next": "ask: what would it show in a floating space station?  nothing, the bag would not hang"
+    },
+    {
+     "see": "expects equal steps",
+     "means": "nearly so; a rubber band is not very exact",
+     "next": "compare the steps with a ruler"
+    },
+    {
+     "see": "says the scale is broken on the Moon",
+     "means": "it works, but the numbers were made for Earth",
+     "next": "ask: what new numbers would you write on it?"
+    },
+    {
+     "see": "says the band measures mass",
+     "means": "on Earth it can stand for mass, since the pull is the same everywhere we use it",
+     "next": "ask: and where the pull is different?"
+    }
+   ],
+   "safety": "faces and eyes away from the stretched band; you hang it up, take it down and use a new band without cracks | string never around a neck; put it away after | rice: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "letter-from-the-moon",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "Dear all, I weigh a sixth of what I did, so most of me must have stayed at home!",
+      "good": "all of me is here; the Moon only pulls less hard",
+      "ask": "what could the writer count or measure to check?"
+     },
+     {
+      "claim": "Dear all, there is no gravity on the Moon, so I hung my hat in the air.",
+      "good": "the Moon pulls, about a sixth as hard as the Earth; the hat falls slowly",
+      "ask": "why did the footprints stay on the ground?"
+     },
+     {
+      "claim": "Dear all, this big rock weighs so little here that I can stop it with one finger when it rolls at me.",
+      "good": "its mass is the same, so it is as hard to stop as on Earth",
+      "ask": "would you stand in front of it?"
+     },
+     {
+      "claim": "Dear all, my balance says 2 kilograms here, just as on Earth. It must be broken.",
+      "good": "it is right: a balance compares masses, and the mass is the same",
+      "ask": "what would a scale with a spring have shown?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read it out as a letter from a made-up astronaut: {claim}",
+   "ask": "ask: what is right in this letter, and what is not? | child writes or tells an answer to the astronaut | one good answer: {good} | {ask} | then child writes a letter with a mistake for you",
+   "watch": [
+    {
+     "see": "uses the words mass and weight in the right places",
+     "means": "the words carry the idea",
+     "next": "ask: which word would you use at the grocery store? either one is fine there"
+    },
+    {
+     "see": "mends it without the two words",
+     "means": "the idea counts first",
+     "next": "say the word once: that is mass"
+    },
+    {
+     "see": "says all of it is right",
+     "means": "it sounds right",
+     "next": "act it out with a real thing: what would be different?"
+    },
+    {
+     "see": "finds something else that is wrong",
+     "means": "a second true catch",
+     "next": "praise the catch, and look for the other"
+    }
+   ],
+   "safety": "a pretend letter: no real address"
+  }
+ ],
+ "left_out": {
+  "newtons": "later",
+  "why a station falls round the Earth": "what-is-gravity"
+ },
+ "sources": [
+  "https://www.sciencelearn.org.nz/resources/294-alternative-conceptions-about-gravity",
+  "https://science.nasa.gov/moon/facts/",
+  "https://spark.iop.org/sites/default/files/media/documents/BEST-Diagnostic-On%20the%20Moon.%20pptx_3.doc (summary only)",
+  "https://nssdc.gsfc.nasa.gov/planetary/factsheet/planet_table_ratio.html",
+  "https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/"
+ ]
+}

@@ -20,49 +20,68 @@ status: validated
 # Recording Observations Like a Scientist
 
 ## Core Idea
-Scientists do not just look at things — they write down what they observe in an organized way. Recording observations in data tables, labeled drawings, and written descriptions lets you track changes over time, compare results, and share your findings with others. A good data table has clear column headers, units of measurement, and consistent formatting. Writing things down also helps you notice patterns you might miss if you only rely on memory.
+Scientists write down what they see, hear and measure. They do it at once and in good order. They can use a table, a drawing with labels or clear words. A table has a heading over each column, with its unit, and one row for each look. Good notes help you see a pattern or find a slip. They also let somebody else do the same test. Notes tell what really happened, and not what you had hoped would happen.
 
 ## How It's Best Learned
-Give students a multi-day observation task, like tracking the temperature of water cooling down every 2 minutes. Have them create a data table with columns for time and temperature, record their readings, and then look for patterns. Compare a messy, unorganized set of notes with a neat data table to show why organization matters.
+1. Choose something that changes: an ice cube on a plate, a bean plant, the shadow of a stick.
+2. Make the table before you start: time, what you measure with its unit, and what you see.
+3. Write at once after each look. Put down the real time, also when you are late.
+4. Did you forget a look? Leave it empty and say why.
+5. At the end, cover the table and tell what happened from memory. Then check.
+6. Draw one leaf out of five, with four labels and one size. Can somebody find your leaf from the drawing?
+
+If you are stuck, ask: could a stranger do the same thing again from your notes?
+
+Use no hot water. A cup of lukewarm water or an ice cube is good enough. Ice cubes are a choking risk for a child under 3 or one who mouths things. Take ice from the freezer with a dry cloth or a spoon, and do not hold it for long. If it sticks to your skin, do not pull. Pour lukewarm water over it. Never look at the sun when you watch a shadow. Look, listen and measure, and do not taste or sniff unknown things. Use only leaves from a plant that a grown-up knows, and wash your hands after.
 
 ## Common Misconceptions
-- Thinking you can remember observations well enough without writing them down.
-- Not including units (writing "25" instead of "25 degrees Celsius" or "25 mL").
-- Recording only final results and not the process or intermediate observations.
-- Believing that only numbers count as data (descriptions, drawings, and color observations are valuable data too).
+- I will remember it. (After an hour nobody knows what was when. Write after each look.)
+- A number is enough. (25 what? Grams, minutes, centimeters? When you count, say what: 5 petals.)
+- "A bit" and "a while" are fine. (Two people think of different amounts.)
+- A number that does not fit should be changed or rubbed out. (Keep it, mark it and measure again.)
+- Only numbers are data. (Drawings and words count too.)
+- "The bird is sad" is an observation. (It is a guess. "It sits still, feathers puffed up" is what you see.)
 
 ## Questions
 
 ```yaml
-- question: "A student records the mass of an object as '42.' What is missing from this observation?"
+- question: "A note says: 'The stone has a mass of 42.' What must be added so that others can use the number?"
   type: multiple-choice
   options:
-    - "Nothing — 42 is a clear number"
-    - "The unit of measurement — it should say '42 grams' or '42 kg' so others know what 42 means"
-    - "The student's name and date"
-    - "A drawing of the object"
+    - "The word 'about'"
+    - "The unit, such as grams"
+    - "The color of the stone"
+    - "A second number"
   answer: 1
-  explanation: "Without units, the number 42 is meaningless. Is it 42 grams? 42 kilograms? 42 ounces? Units tell the reader what was measured and how much. Scientific observations must always include the unit of measurement to be useful."
+  explanation: "42 grams and 42 kilograms are very different stones, so a measured number needs its unit. When you count, say what you counted."
 
 - question: "Scientists mainly need to record their final results, not their observations along the way."
   type: true-false
   answer: false
-  explanation: "False. Recording observations along the way is just as important as recording final results. Intermediate observations can reveal patterns, help you catch mistakes, and let others replicate your experiment. A scientist who only writes down the end result loses all the valuable information about what happened during the process."
+  explanation: "False. Notes made on the way show a pattern, help you find a slip and let others do the test again. Whoever writes only the last number no longer knows what happened before it."
 
 - question: "Why is a data table more useful than a paragraph for recording measurements taken over time?"
   type: short-answer
   answer: "A data table organizes numbers in rows and columns with clear labels, making it easy to compare values, spot patterns, and find specific measurements quickly. A paragraph buries the numbers in sentences, making them harder to find and compare."
-  explanation: "Tables are designed for organized comparison. When you have repeated measurements (like temperature every 2 minutes), a table lets you scan down a column and instantly see whether values are rising, falling, or staying the same. This visual clarity is why scientists use tables for quantitative data."
+  explanation: "Tables are designed for organized comparison. When you have repeated measurements (like temperature every 2 minutes), a table lets you scan down a column and instantly see whether values are rising, falling, or staying the same. That is why scientists put numbers into tables."
 ```
 
 ## Explainer
 
-Imagine you are tracking how fast ice melts in a warm room. You check the ice every five minutes and think, "It looks a little smaller now... I think the water is about halfway up the cup... it seems warmer than before." An hour later, you try to remember exactly what you saw at each check. Good luck — your memory has already blurred the details together. This is exactly why scientists **record their observations** instead of trying to remember them.
+Memory changes, and notes do not. So write straight after each look.
 
-The most important tool for recording observations is the **data table**. A data table has columns with clear headers that tell you what was measured, and rows for each observation. If you are tracking ice melting, your table might have three columns: "Time (minutes)," "Temperature (degrees C)," and "Description of Ice." Each row is one check-in. The table keeps everything organized so you can look back and see exactly what happened at any moment.
+Here is what a **table** can tell about a cup of water that cools.
 
-Good data recording follows a few simple rules. First, **always include units**. "25" by itself is meaningless — 25 grams? 25 milliliters? 25 degrees? Write "25 g" or "25 mL" so anyone reading your data knows exactly what you measured. Second, **be consistent**. If you are recording temperature in Celsius, do not suddenly switch to Fahrenheit halfway through. Third, **record what you actually observe**, not what you expected. If the result surprises you, write it down honestly — unexpected results often lead to the most interesting discoveries.
+The minutes are 0, 5, 10 and 15. The degrees Celsius are 40, 34, 30 and 27. Read it: the water cooled 6 degrees in the first 5 minutes, then 4, then 3. It cools more slowly as time goes on.
 
-Data does not have to be numbers. **Labeled drawings** are a powerful form of recorded observation. Drawing what you see under a magnifying glass, with labels pointing to interesting features, captures details that words alone might miss. **Written descriptions** of color, texture, smell, and sound are also valid data. A complete record might include a table of measurements, a labeled drawing, and a few sentences describing what you noticed.
+If you look at three plants on five days, you need 3 times 5, so 15 measurements.
 
-The reason scientists are so careful about recording observations is that science depends on **sharing and checking**. When a scientist publishes a discovery, other scientists try to repeat the experiment. If the original observations are sloppy, incomplete, or unorganized, nobody can follow them. But a clear data table with units, labels, and consistent formatting lets anyone in the world understand what was observed and try it themselves. Recording observations well is not busywork — it is how science moves forward.
+A measured number needs its unit. A count needs the name of what you counted. Keep one unit to the end. A 70 in degrees Fahrenheit under a row of Celsius looks far too hot, and it is not.
+
+Say it exactly: "after 10 minutes", not "after a while".
+
+Be honest. A plant that measures 4, 6, 8, 5, 12 has an odd 5. Keep it, mark it and measure again. If you missed a look, do not make up a number for it. If you make a slip, cross it out with one line and write the right number, so that all can see it.
+
+Write what you see, not what you guess. Drawings with labels and words are data, too.
+
+Write what you did, step by step. Then others can do it again and compare.

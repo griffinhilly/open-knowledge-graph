@@ -1,0 +1,516 @@
+{
+ "topic": "what-is-an-ecosystem",
+ "understand": {
+  "what": "all living and nonliving parts of a place, and what they do to each other",
+  "links": "links run in every direction: living on living, nonliving on living, living on nonliving",
+  "ripple": "one change can run on through many links; not everybody is hit",
+  "small": "a log, a pond or a sea; borders are not sharp",
+  "habitat": "habitat is where one kind lives; ecosystem is the whole with its links",
+  "rot": "fungi and bacteria break down the dead and give minerals back",
+  "change": "ecosystems change all the time"
+ },
+ "can": {
+  "links": {
+   "claim": "recognize",
+   "does": "tells what kind of link it is"
+  },
+  "ripple": {
+   "claim": "explain",
+   "does": "follows a change through the system"
+  },
+  "web": {
+   "claim": "produce",
+   "does": "draws the links and takes one part away"
+  },
+  "outside": {
+   "claim": "transfer",
+   "does": "finds links at a real spot"
+  }
+ },
+ "errors": {
+  "forgets-the-decomposers": {
+   "looks": "thinks fungi and bacteria do not matter",
+   "suggests": "may not think of what cannot be seen",
+   "next": "ask: where do last year's leaves go?"
+  },
+  "leaves-out-the-nonliving": {
+   "looks": "overlooks light, water, cold or soil",
+   "suggests": "may think of animals and plants only",
+   "next": "ask: what would happen here without any water?"
+  },
+  "mixes-habitat-and-ecosystem": {
+   "looks": "uses habitat for the whole",
+   "suggests": "the words are close",
+   "next": "say: a frog's address, and the whole street with all that goes on in it"
+  },
+  "thinks-animals-get-along": {
+   "looks": "says animals live there because they are friends",
+   "suggests": "may think of stories",
+   "next": "ask: what does each one eat?"
+  },
+  "thinks-borders-are-sharp": {
+   "looks": "looks for an exact border",
+   "suggests": "may think of a map",
+   "next": "ask: where does the shade of a tree stop?"
+  },
+  "thinks-ecosystems-are-large": {
+   "looks": "says small places do not count",
+   "suggests": "may think of rainforests",
+   "next": "ask: do living and nonliving parts act on each other here?"
+  },
+  "thinks-ecosystems-stay-the-same": {
+   "looks": "thinks they stay or always return",
+   "suggests": "may think of a balance that holds by itself",
+   "next": "ask: what stood here a hundred years ago?"
+  },
+  "thinks-links-stop-after-one-step": {
+   "looks": "stops after the first link",
+   "suggests": "may think in pairs",
+   "next": "ask: and who depends on that one?"
+  },
+  "thinks-only-food-links-matter": {
+   "looks": "looks for eating only",
+   "suggests": "may know food chains and nothing else yet",
+   "next": "ask: what else does a tree do for a bird?"
+  },
+  "turns-the-link-round": {
+   "looks": "turns the link round",
+   "suggests": "may know that the two belong together, not who acts",
+   "next": "ask: who does something here, and who has it done to them?"
+  },
+  "takes-a-living-thing-for-nonliving": {
+   "looks": "treats one of two living things as not alive",
+   "suggests": "may not count plants or small animals as living, or may have mixed up the group names",
+   "next": "name both aloud and ask of each: is it alive?"
+  }
+ },
+ "lines": {
+  "what-acts": "who or what acts on whom or on what?",
+  "what-acts.ll": "one living thing does something to another living thing",
+  "what-acts.nl": "something that is not alive, such as cold, water, light, wind or salt, changes the life of a living thing",
+  "what-acts.ln": "a living thing changes something that is not alive, such as soil, water, stone or air",
+  "eco-why.warm-pond": "who is in trouble first?",
+  "eco-why.warm-pond.why": "fish breathe the oxygen in the water; later the heron may lack fish",
+  "eco-why.no-rotters": "what do you see after some years?",
+  "eco-why.no-rotters.why": "they break down dead things and give minerals back to the soil; without them plants would run short too",
+  "eco-why.fish-in": "what may happen next?",
+  "eco-why.fish-in.why": "fish eat tadpoles; fewer frogs eat fewer insects; the change runs on",
+  "eco-why.shade": "where does the change begin?",
+  "eco-why.shade.why": "they live on light; whoever eats them or uses their oxygen comes next",
+  "eco-why.sealed-jar": "how can that be?",
+  "eco-why.sealed-jar.why": "water dries up from the moss and runs down the glass again; tiny living things break down dead bits",
+  "eco-why.edge": "where does one ecosystem end?",
+  "eco-why.edge.why": "ecosystems blend into each other; people choose where to draw a border",
+  "eco-why.frog-words": "what is the word for all of it together?",
+  "eco-why.frog-words.why": "habitat: the place where one kind finds what it needs; ecosystem: all living and nonliving parts of a place and what they do to each other",
+  "eco-why.log-size": "can it be an ecosystem?",
+  "eco-why.log-size.why": "size does not matter; what counts is that living and nonliving parts act on each other",
+  "eco-why.flood": "what is true?",
+  "eco-why.flood.why": "fire, floods, new kinds and people change them all the time; some come back, some become something else"
+ },
+ "tasks": [
+  {
+   "id": "which-kind-of-link",
+   "can": "links",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "what-acts",
+    "groups": {
+     "ll": "living acts on living",
+     "nl": "nonliving acts on living",
+     "ln": "living acts on nonliving"
+    },
+    "items": [
+     {
+      "t": "A frog eats a fly.",
+      "g": "ll",
+      "e": {
+       "nl": "takes-a-living-thing-for-nonliving",
+       "ln": "takes-a-living-thing-for-nonliving"
+      }
+     },
+     {
+      "t": "A bee brings pollen to a flower.",
+      "g": "ll",
+      "e": {
+       "nl": "takes-a-living-thing-for-nonliving",
+       "ln": "takes-a-living-thing-for-nonliving"
+      }
+     },
+     {
+      "t": "Ivy climbs up an oak.",
+      "g": "ll",
+      "e": {
+       "nl": "takes-a-living-thing-for-nonliving",
+       "ln": "takes-a-living-thing-for-nonliving"
+      }
+     },
+     {
+      "t": "A caterpillar chews a leaf.",
+      "g": "ll",
+      "e": {
+       "nl": "takes-a-living-thing-for-nonliving",
+       "ln": "takes-a-living-thing-for-nonliving"
+      }
+     },
+     {
+      "t": "Crows chase a hawk away.",
+      "g": "ll",
+      "e": {
+       "nl": "takes-a-living-thing-for-nonliving",
+       "ln": "takes-a-living-thing-for-nonliving"
+      }
+     },
+     {
+      "t": "A tick drinks a deer's blood.",
+      "g": "ll",
+      "e": {
+       "nl": "takes-a-living-thing-for-nonliving",
+       "ln": "takes-a-living-thing-for-nonliving"
+      }
+     },
+     {
+      "t": "A cuckoo lays its egg in a warbler's nest.",
+      "g": "ll",
+      "e": {
+       "nl": "takes-a-living-thing-for-nonliving",
+       "ln": "takes-a-living-thing-for-nonliving"
+      }
+     },
+     {
+      "t": "Frost kills the tomato plants.",
+      "g": "nl",
+      "e": {
+       "ll": "leaves-out-the-nonliving",
+       "ln": "turns-the-link-round"
+      }
+     },
+     {
+      "t": "Heavy rain drives the worms up.",
+      "g": "nl",
+      "e": {
+       "ll": "leaves-out-the-nonliving",
+       "ln": "turns-the-link-round"
+      }
+     },
+     {
+      "t": "The wind carries dandelion seeds away.",
+      "g": "nl",
+      "e": {
+       "ll": "leaves-out-the-nonliving",
+       "ln": "turns-the-link-round"
+      }
+     },
+     {
+      "t": "Cold water makes the fish slow.",
+      "g": "nl",
+      "e": {
+       "ll": "leaves-out-the-nonliving",
+       "ln": "turns-the-link-round"
+      }
+     },
+     {
+      "t": "Road salt harms the grass.",
+      "g": "nl",
+      "e": {
+       "ll": "leaves-out-the-nonliving",
+       "ln": "turns-the-link-round"
+      }
+     },
+     {
+      "t": "Sunlight dries out the moss.",
+      "g": "nl",
+      "e": {
+       "ll": "leaves-out-the-nonliving",
+       "ln": "turns-the-link-round"
+      }
+     },
+     {
+      "t": "A flood sweeps away the ants.",
+      "g": "nl",
+      "e": {
+       "ll": "leaves-out-the-nonliving",
+       "ln": "turns-the-link-round"
+      }
+     },
+     {
+      "t": "Beavers turn a stream into a pond.",
+      "g": "ln",
+      "e": {
+       "ll": "leaves-out-the-nonliving",
+       "nl": "turns-the-link-round"
+      }
+     },
+     {
+      "t": "Worms loosen the soil.",
+      "g": "ln",
+      "e": {
+       "ll": "leaves-out-the-nonliving",
+       "nl": "turns-the-link-round"
+      }
+     },
+     {
+      "t": "A tree cools the ground with its shade.",
+      "g": "ln",
+      "e": {
+       "ll": "leaves-out-the-nonliving",
+       "nl": "turns-the-link-round"
+      }
+     },
+     {
+      "t": "Roots split a rock.",
+      "g": "ln",
+      "e": {
+       "ll": "leaves-out-the-nonliving",
+       "nl": "turns-the-link-round"
+      }
+     },
+     {
+      "t": "Corals build a reef of stone.",
+      "g": "ln",
+      "e": {
+       "ll": "leaves-out-the-nonliving",
+       "nl": "turns-the-link-round"
+      }
+     },
+     {
+      "t": "Water plants add oxygen to the water.",
+      "g": "ln",
+      "e": {
+       "ll": "leaves-out-the-nonliving",
+       "nl": "turns-the-link-round"
+      }
+     },
+     {
+      "t": "Many hooves press the mud hard.",
+      "g": "ln",
+      "e": {
+       "ll": "leaves-out-the-nonliving",
+       "nl": "turns-the-link-round"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "one-thing-changes",
+   "can": "ripple",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "eco-why",
+    "items": [
+     {
+      "id": "warm-pond",
+      "a": "The fish",
+      "no": {
+       "Nobody, since warmth is good": "leaves-out-the-nonliving",
+       "The heron": "thinks-only-food-links-matter"
+      },
+      "show": "A pond gets much warmer in a hot summer. Warm water holds less oxygen."
+     },
+     {
+      "id": "no-rotters",
+      "a": "Dead leaves pile up.",
+      "no": {
+       "The wood is cleaner.": "forgets-the-decomposers",
+       "Nothing new, for they are too small to matter.": "forgets-the-decomposers"
+      },
+      "show": "All fungi and bacteria vanish from a wood."
+     },
+     {
+      "id": "fish-in",
+      "a": "Fewer frogs, and more insects",
+      "no": {
+       "Only the fish notice any change.": "thinks-links-stop-after-one-step",
+       "The frogs make friends with the fish.": "thinks-animals-get-along"
+      },
+      "show": "Somebody puts hungry sunfish into a pond that had none. Tadpoles live there."
+     },
+     {
+      "id": "shade",
+      "a": "With the algae and water plants",
+      "no": {
+       "With the top hunter": "thinks-only-food-links-matter",
+       "Nowhere, for light is not part of a pond": "leaves-out-the-nonliving"
+      },
+      "show": "A high wall now shades a pond all day."
+     },
+     {
+      "id": "sealed-jar",
+      "a": "Light gets in, and water goes round.",
+      "no": {
+       "Moss needs nothing to live.": "leaves-out-the-nonliving",
+       "The glass gives it food, a little every day.": "leaves-out-the-nonliving"
+      },
+      "show": "Moss and soil stand in a closed glass in the light. After two years the moss is green."
+     },
+     {
+      "id": "edge",
+      "a": "There is no sharp line.",
+      "no": {
+       "At the first tree, exactly": "thinks-borders-are-sharp",
+       "At the fence, since people put it there": "thinks-borders-are-sharp"
+      },
+      "show": "A meadow turns slowly into a wood. There are bushes between them."
+     },
+     {
+      "id": "frog-words",
+      "a": "Ecosystem",
+      "no": {
+       "Habitat": "mixes-habitat-and-ecosystem",
+       "Food chain": "thinks-only-food-links-matter"
+      },
+      "show": "A pond is where a frog lives. Fish, plants, mud, water and light are there too, and they act on each other."
+     },
+     {
+      "id": "log-size",
+      "a": "Yes, a small one",
+      "no": {
+       "No, it must be as large as a lake.": "thinks-ecosystems-are-large",
+       "No, the log is dead.": "leaves-out-the-nonliving"
+      },
+      "show": "A log rots in the wood. Beetles, fungi, damp and warmth work on it."
+     },
+     {
+      "id": "flood",
+      "a": "Ecosystems can change.",
+      "no": {
+       "The meadow is now broken for good.": "thinks-ecosystems-stay-the-same",
+       "It will always turn back to just what it was.": "thinks-ecosystems-stay-the-same"
+      },
+      "show": "A river floods a meadow and leaves mud. Next year other plants grow there."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "pull-one-out",
+   "can": "web",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "a pond",
+      "cards": "sunlight, water, mud, algae, water fleas, tadpoles, small fish, a heron, bacteria",
+      "out": "the algae",
+      "then": "water fleas and tadpoles lose food, fish lose water fleas, the heron loses fish; less oxygen in the water by day"
+     },
+     {
+      "place": "a wood",
+      "cards": "sunlight, rain, soil, an oak, caterpillars, small birds, a hawk, fungi, earthworms",
+      "out": "the fungi",
+      "then": "dead leaves pile up, the soil gets fewer minerals, in time the oak grows badly, and all that live on it notice"
+     },
+     {
+      "place": "a garden bed",
+      "cards": "sunlight, rain, soil, bean plants, aphids, ladybugs, bees, a sparrow, bacteria",
+      "out": "the bees",
+      "then": "some plants make fewer seeds, birds find less to eat in the fall; but beans can often make seeds without bees, so not all of them notice"
+     }
+    ]
+   },
+   "materials": "nine slips of paper | pencil | a large sheet or the floor",
+   "setup": "write or draw one on each slip, for {place}: {cards} | lay them in a ring on the sheet",
+   "ask": "say: draw an arrow from one to another whenever one does something to the other, and say what: feeds, warms, waters, hides, loosens | aim for twelve arrows, also from and to the things that are not alive | then take one away: {out} | ask: who notices first? who notices later? who does not notice? | likely: {then} | ask: could anything take its place?",
+   "watch": [
+    {
+     "see": "follows the change over two steps or more",
+     "means": "may think in a web, not in a chain",
+     "next": "ask: and is there a way back to the first one?"
+    },
+    {
+     "see": "draws only who eats whom",
+     "means": "the food links come first to mind",
+     "next": "ask: what does the sunlight do? what does the water do?"
+    },
+    {
+     "see": "says everything dies",
+     "means": "too strong: some cope, some take the empty place",
+     "next": "ask: who could eat something else?"
+    },
+    {
+     "see": "leaves out bacteria and fungi",
+     "means": "people do not see them",
+     "next": "ask: what happens to dead leaves?"
+    }
+   ],
+   "safety": "slips and pencils away from a child under 3 or one who mouths things"
+  },
+  {
+   "id": "five-links-here",
+   "can": "outside",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "spot": "a crack in the pavement with plants in it",
+      "eg": "the crack holds water for the plant; the root widens the crack; ants carry off seeds; feet press it down; the stone stores warmth"
+     },
+     {
+      "spot": "one tree and the ground under it",
+      "eg": "shade cools the ground; leaves fall and feed fungi and worms; birds nest; wind breaks twigs; roots hold the soil"
+     },
+     {
+      "spot": "a flower pot that stands on a table or on the ground",
+      "eg": "sun warms the soil; water runs through; a fly lays eggs; the roots fill the pot; mold grows on dead leaves"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "sit or stand quietly for ten minutes at {spot}",
+   "ask": "say: write down everything that is there, also light, wind, water and stone | then find five links: who or what does something to whom or to what? | examples: {eg} | ask: which link would you miss if you only looked for animals? | then ask: what would change here if it did not rain for two months? how could you check?",
+   "watch": [
+    {
+     "see": "finds links in both directions between living and nonliving",
+     "means": "may know what an ecosystem is",
+     "next": "ask: where does this ecosystem stop?"
+    },
+    {
+     "see": "makes a list without links",
+     "means": "knows the parts, not yet the system",
+     "next": "take two from the list: do they have anything to do with each other?"
+    },
+    {
+     "see": "sees nothing alive",
+     "means": "cold, dry or early",
+     "next": "look for signs: a hole, a web, a seed"
+    },
+    {
+     "see": "wants to dig or collect",
+     "means": "curious",
+     "next": "look only; leave all in its place"
+    }
+   ],
+   "safety": "wild animals: look, never touch, chase, feed or pick up; a bat above all, alive or dead: a bat bite may not show and can give rabies, so call a doctor or health department after any contact | an animal bite: wash at once with soap and running water for 15 minutes, then call a doctor straight away | droppings, nests and feathers: do not touch | only plants you know are safe; no climbing plants on trunks (poison ivy, bare ones too); no berries, no mushrooms, nothing in the mouth | stand away from cars | wash hands after"
+  }
+ ],
+ "left_out": {
+  "whether something is alive": "covered by living-vs-nonliving",
+  "roles of makers, eaters and decomposers": "covered by food-chains",
+  "words biotic and abiotic": "in the lesson"
+ },
+ "sources": [
+  "https://beyondpenguins.ehe.osu.edu/?p=2417",
+  "https://www.cpp.edu/respect/resources/documents_5th/gr5.fw_common_student_ideas.pdf"
+ ]
+}

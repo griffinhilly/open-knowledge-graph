@@ -1,0 +1,161 @@
+{
+ "title": "Stories from around the world",
+ "intro": "Your child is learning that people in many places tell stories, including where you live. Tales with the same shape are told in different places, with changes. An old tale does not show how everyone in a country lives now.",
+ "errors": {},
+ "tasks": {
+  "old-tale": {
+   "title": "An old tale",
+   "materials": "Toys, or things from the kitchen, to be the characters.",
+   "setup": "Say that this is {from}. Then tell it: {story}",
+   "say": "\"Show me what happened.\" If your child needs help, ask, \"{ask}\" For you: {answer}.",
+   "watch": [
+    {
+     "see": "Shows or tells it with the turn in it.",
+     "means": "Your child may have followed a tale that was all new.",
+     "next": "Ask, \"Who would you like to tell it to?\""
+    },
+    {
+     "see": "Tells the start and stops.",
+     "means": "The turn may have gone by quickly.",
+     "next": "Tell the last part again, slowly."
+    },
+    {
+     "see": "Makes up their own ending.",
+     "means": "Tales change as people tell them.",
+     "next": "Enjoy it, then ask, \"How did the old one end?\""
+    },
+    {
+     "see": "Asks about the place.",
+     "means": "Your child is curious about where it is from.",
+     "next": "Look at a map or a globe. Say so if you do not know."
+    }
+   ],
+   "safety": "Use toys and things too big to fit in a mouth.",
+   "values": {
+    "Grandfather grew a turnip so big that he could not pull it up. Grandmother pulled him, then came the girl, the dog and the cat. It still would not move. Then a little mouse helped, and up it came.": "Grandfather grew a turnip, a great big one. He pulled and pulled, but he could not get it up. Grandmother came and pulled Grandfather. Then the girl came to help, and the dog, and the cat. Still the turnip would not move. Then a little mouse helped too, and up it came!",
+    "Anansi put all the clever ideas in the world into one pot. He tied it to his front and tried to climb a tree, but the pot got in the way. His son called, \"Put it on your back!\" Anansi was so cross that he threw the pot down, and the ideas went out to everyone.": "Anansi gathered all the clever ideas in the world and put them in one pot. He tied the pot to his front and started up a tree. Bump! The pot got in his way. His son called, \"Put it on your back!\" Anansi was so cross that he threw the pot down. Out went the ideas, to everyone.",
+    "Two rats wanted the strongest husband in the world for their daughter. They asked the sun, but a cloud could cover him. The wind could blow the cloud away, and a wall could stop the wind. But rats could make holes in the wall, so she married a rat.": "Two rats wanted the strongest husband in the world for their daughter. They asked the sun. But a cloud could cover the sun. The wind could blow the cloud away. And a wall could stop the wind. But rats could make holes in the wall! So their daughter married a rat.",
+    "Nasreddin borrowed a big pot and gave it back with a little one inside. \"Your pot had a baby,\" he said, and the neighbor was pleased. Next time he kept the big pot. \"It died,\" he said. \"If a pot can have a baby, a pot can die.\"": "Nasreddin borrowed a big pot from a neighbor. He gave it back with a little pot inside. \"Your pot had a baby,\" he said. The neighbor was pleased. The next time, Nasreddin kept the big pot. \"It died,\" he said. \"If a pot can have a baby, a pot can die.\""
+   }
+  },
+  "runaway-food": {
+   "title": "Runaway food",
+   "materials": "Two cups or toys, one for each tale.",
+   "setup": "Put down one cup and tell the first tale, from {place_a}: {tale_a} Put down the other cup and tell the second, from {place_b}: {tale_b}",
+   "say": "Ask, \"What is the same in both?\" Then ask, \"What is different?\" Your child can touch the cup they mean. Both tales have food that runs away. One difference is this: {different}.",
+   "watch": [
+    {
+     "see": "Tells one thing that is the same and one that is not.",
+     "means": "Your child may be holding two stories side by side.",
+     "next": "Ask, \"Which ending would you give it?\""
+    },
+    {
+     "see": "Tells only what is different.",
+     "means": "Differences may stand out more.",
+     "next": "Ask, \"What did the food do in both?\""
+    },
+    {
+     "see": "Retells one of them.",
+     "means": "One tale at a time may be enough.",
+     "next": "Tell the other one tomorrow, then ask."
+    },
+    {
+     "see": "Is upset that the food was eaten.",
+     "means": "Your child has feelings for the character.",
+     "next": "Say it is a made-up tale and let your child give it another ending."
+    }
+   ],
+   "values": {
+    "A mother made a pancake for her seven hungry children. It jumped out of the pan and rolled away from everyone. A pig gave it a ride over a brook on his snout, and ate it.": "A mother made a pancake for her seven hungry children. Out of the pan it jumped! It rolled away from everyone. Then a pig gave it a ride over a brook on his snout, and he ate it up.",
+    "Three old women made a big fat pancake. It ran into the woods, past a hare, a wolf and a goat. Then it met three hungry children, and it jumped into their basket so they could eat.": "Three old women made a big fat pancake. Off it ran into the woods. It went past a hare, past a wolf and past a goat. Then it met three hungry children. It jumped into their basket so they could eat.",
+    "An old woman and an old man baked a gingerbread boy. He jumped out of the oven and ran away from everyone. A fox caught him and ate him, bit by bit.": "An old woman and an old man baked a gingerbread boy. Out of the oven he jumped! He ran away from everyone. But a fox caught him and ate him, bit by bit.",
+    "A mouse, a rat and a little red hen made a cake, and the hen did all the work. The cake ran away from them. A fox gave it a ride over a river, and ate it.": "A mouse, a rat and a little red hen made a cake, but the hen did all the work. Then the cake ran away from them! A fox gave it a ride over a river, and he ate it."
+   }
+  },
+  "on-our-street": {
+   "title": "It happens here",
+   "materials": "Nothing needed. Paper to draw on if you like.",
+   "setup": "Remind your child of the tale where {tale}.",
+   "say": "\"This time it happens where we live.\" Ask, \"{change}\" Make it up together. The part to keep is this: {keep}.",
+   "watch": [
+    {
+     "see": "Changes the things and keeps what happens.",
+     "means": "Your child may see the shape under a story.",
+     "next": "Ask, \"What if a friend told it at their home?\""
+    },
+    {
+     "see": "Tells it just as before.",
+     "means": "The old way is a good base.",
+     "next": "Change one thing yourself and let your child change the next."
+    },
+    {
+     "see": "Makes a whole new story.",
+     "means": "Your child has left the old tale behind.",
+     "next": "Enjoy it, then ask what is left of the old one."
+    },
+    {
+     "see": "Draws it.",
+     "means": "Drawing is telling too.",
+     "next": "Ask about the drawing."
+    }
+   ]
+  },
+  "known-and-new": {
+   "title": "Known and new",
+   "materials": "A picture book set in another place, or by someone from there. Try a library.",
+   "setup": "Look at the cover together. Say where the book is from, if it tells you.",
+   "say": "Read it. Then look for {look}. Ask, \"What do you know already? What is new to you?\" Nothing in it is strange. It is only new to us.",
+   "watch": [
+    {
+     "see": "Finds one of each.",
+     "means": "Your child is noticing both the known and the new.",
+     "next": "Look it up, or ask someone who knows."
+    },
+    {
+     "see": "Says something is funny or wrong.",
+     "means": "New things can seem odd at first.",
+     "next": "Say, \"It is new to us. Other people may find our things new.\""
+    },
+    {
+     "see": "Finds only what they know.",
+     "means": "Known things are a good way into a story.",
+     "next": "Show one thing that is new to you."
+    },
+    {
+     "see": "Says \"Everyone there does that.\"",
+     "means": "One book can seem like the whole place.",
+     "next": "Say, \"This book shows one family or one tale. People there live in many ways.\""
+    }
+   ]
+  },
+  "story-from-someone": {
+   "title": "Ask for a story",
+   "materials": "Nothing needed.",
+   "setup": "Choose someone you know well: {who}.",
+   "say": "Help your child ask, \"{question}\" Listen together. Later, tell the story to each other.",
+   "watch": [
+    {
+     "see": "Asks and listens.",
+     "means": "Your child is collecting a story.",
+     "next": "Ask who should hear it next."
+    },
+    {
+     "see": "Is too shy to ask.",
+     "means": "New people, or people seen rarely, can feel big.",
+     "next": "Ask for your child while they listen."
+    },
+    {
+     "see": "Tells a story of their own back.",
+     "means": "Stories make more stories.",
+     "next": "Listen to that one too."
+    },
+    {
+     "see": "The person has no story to tell.",
+     "means": "Not everyone has one ready.",
+     "next": "Ask about a game, a song or a food from when they were small."
+    }
+   ],
+   "safety": "Stay with your child. Ask only people your family knows and trusts."
+  }
+ }
+}

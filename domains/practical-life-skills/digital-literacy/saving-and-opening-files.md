@@ -22,61 +22,78 @@ status: validated
 # Saving and Opening Computer Files
 
 ## Core Idea
-When you make something on a computer—like a document or drawing—you need to save it to keep the work permanently. Saving puts your file in a folder where you can find it later. You can then open the file again to keep working on it or look at it.
+Saving writes your work into a file, with a name and in a folder. Then you can close the program and open the file again later. Some programs save by themselves. Many do not, so look for the word saved.
 
 ## How It's Best Learned
-Have children create something in a program, then save it using Ctrl+S or File > Save. Give it a name and choose a folder. Then close the program and open the file again.
+1. A grown-up says which computer you may use. Make a small drawing or write two sentences.
+2. Save it. Read the name of the folder aloud, and type a name that says what it is.
+3. Close the program. Go to the folder, find the file and open it.
+4. Now make a second version. First make a copy under a new name, then change the copy.
+5. Open both. The first one is as it was.
+6. Let somebody save something exactly as you say it. What did you forget to say?
+
+In many programs Ctrl and S saves, and on a Mac Command and S. No computer? Copy two sentences onto a second sheet and change only that one. If you are stuck, use the search box for files, or sort the folder by day.
 
 ## Common Misconceptions
-- Thinking closing a program automatically saves your work.
-- Not knowing where the file was saved, so they can't find it later.
-- Thinking saving means the file is somewhere in the cloud rather than on the computer.
+- You think closing saves by itself. Some programs do that, many ask and some lose the work, so look for the word saved.
+- You think saved is saved, so you will find it. Read the name of the folder before you press.
+- You think Save makes a new file each time. It writes over the same one, so make a copy if you want both.
+- You think a program that saves by itself cannot go wrong. It saves your mistakes too, so use Undo or an older version.
+- You think saved files are always on this computer. They can be online, so look at what the window says.
 
 ## Questions
 
 ```yaml
-- question: "You spend 30 minutes writing a letter on your computer, then close the program. When you open the program again, the letter is gone. What most likely caused this?"
+- question: "This program does not save by itself. You write a letter, close the program and say no to saving. Where is the letter?"
   type: multiple-choice
   options:
-    - "The computer deleted the file to save storage space"
-    - "The file was saved in the wrong folder"
-    - "The letter was never saved before the program closed"
-    - "The program has a bug that loses files randomly"
+    - "In the folder Documents"
+    - "In the trash bin"
+    - "Nowhere; it was never saved"
+    - "In the program, which waits for you"
   answer: 2
-  explanation: "When you work on a computer, your work lives in temporary memory (RAM) — it disappears the moment the program closes unless you explicitly saved it to permanent storage. Closing a program does NOT automatically save your work. The letter existed only in temporary memory and was never written to a file on the drive."
+  explanation: "Before saving, the letter was only in the memory of the computer. Some programs help and keep a copy, but do not count on it."
 
-- question: "A student finishes a drawing, clicks File > Save, names it 'mypicture.png', and chooses the Desktop folder. Then the power goes out. When the power comes back, what happens to the drawing?"
+- question: "You draw a picture, save it on the desktop, and then the power fails. What happens to the picture?"
   type: multiple-choice
   options:
-    - "The drawing is lost because the power outage erased it"
-    - "The drawing is still on the Desktop because it was saved to permanent storage"
-    - "The drawing must be recreated because RAM stores files"
-    - "The drawing was backed up automatically to the cloud"
+    - "It is gone, since the power failed"
+    - "It is still on the desktop, as saved"
+    - "It must be drawn again from the start"
+    - "It has moved by itself to the internet"
   answer: 1
-  explanation: "Once a file is saved, it is written to permanent storage (the computer's hard drive or SSD). Permanent storage keeps files even when power is cut — that is the whole point of saving. RAM (temporary memory) clears when power is lost, but the drawing was already moved from RAM to the drive at the moment of saving."
+  explanation: "Saving put the picture into a file. The file stays when the power is off."
 
-- question: "Closing a program automatically saves your work."
+- question: "Every program saves your work when you close it."
   type: true-false
   answer: false
-  explanation: "This is the most common and costly misconception about file saving. Programs store your current work in temporary memory (RAM), which is erased when the program closes. Saving is a separate, deliberate action that writes your work to permanent storage. Many programs will prompt 'Do you want to save?' when you close without saving — which is precisely because closing does not save automatically."
+  explanation: "Some save all the time, many ask, some do not. Look for the word saved, or save before you close."
 
-- question: "Using File > Save As creates a separate copy of the file with a new name or location, leaving the original file unchanged."
+- question: "In a program that does not save by itself, Save as makes a second file, and the first stays as it was saved last."
   type: true-false
   answer: true
-  explanation: "Save As writes a copy of the current file to a new name or folder, leaving the original file unchanged. This is useful when you want to keep two versions of a document — for example, 'essay-draft.docx' and 'essay-final.docx'. Regular Save updates the existing file in place; Save As creates a new, independent copy."
+  explanation: "In a program that saves by itself, make the copy before you change anything."
 
 - question: "Why does it matter where you save a file, not just that you saved it?"
   type: short-answer
-  answer: "Knowing where a file was saved is necessary to find and open it again. If you save a file but don't know which folder it went into, the file still exists but is effectively lost until you search for it. Choosing a meaningful folder name and consistent location makes it possible to retrieve files reliably."
-  explanation: "Saving preserves work permanently, but if you don't know the location, you can't find it again. A common experience for new computer users is saving a file successfully but then being unable to open it because they didn't pay attention to which folder was selected. The two steps — saving and remembering where — are both necessary."
+  answer: "So that you can find it and open it again. The file is still there, but you must know its folder and its name."
+  explanation: "Read the name of the folder before you save. If you have forgotten it, search for the name or sort by day."
 ```
 
 ## Explainer
 
-When you draw a picture or write words on a computer, that work lives temporarily in the computer's memory — like holding something in your hands. The moment you turn off the program or the computer, that memory disappears, just like dropping what you were holding. **Saving** is the act of writing your work permanently onto the computer's storage, like putting it into a drawer where it will stay even after you walk away.
+While you draw, the drawing is in the **memory** of the computer. Memory is like a hand: it holds things only for now. **Saving** puts your drawing into a drawer: a file in a folder.
 
-You already know what a file is — a container that holds your work — and what a folder is — a place to organize files. Saving connects these two ideas: when you save, you give your work a name (that becomes the file name) and choose which folder it goes into. The program writes your work into that folder as a file. From that moment on, the file exists independently. You can close the program, restart the computer, or walk away for a week, and the file will still be there when you come back.
+The first time, the program asks for two things: a name and a place. Read the place aloud. After that, Save writes over the same file, and the old text is gone.
 
-Opening a file is the reverse process: you tell the computer which file you want, and the program reads the file's contents from storage back into memory so you can see and change them again. The two most common ways to open a file are through **File > Open** in a program's menu (which lets you browse for any file) or by double-clicking the file icon in a folder (which opens the right program automatically).
+Do you want to keep the old one? Make a copy first: Save as, Save a copy, Make a copy or Duplicate. The word differs. Then there are two files, and only the one you change is changed.
 
-The most important habit to build is saving frequently while you work. Many programs let you save with the keyboard shortcut **Ctrl+S** (or Command+S on a Mac) — pressing it takes less than a second. If you save every few minutes, the worst that can happen in a crash or power outage is losing a few minutes of work. If you forget to save, you can lose everything. As you get comfortable, you'll also learn **Save As**, which saves a copy of the file under a new name or in a different folder — useful when you want to keep two versions of the same document.
+To open a file, go to the folder and double-click it, or use Open in the program.
+
+In many programs Ctrl and S saves. On a Mac it is Command and S. So press it while you work. If the power fails, you keep what was saved last. What came after that is gone.
+
+Some programs save by themselves, above all when the file is online. They save your mistakes too, so use Undo or an older version.
+
+The computer may ask: save the changes? Yes keeps them. No goes back to the last saved text. Cancel lets you look first.
+
+Give names that help. A name such as owl-funny-end says more than last2. Not found? Search for the name, or sort by day.

@@ -22,7 +22,16 @@ status: validated
 Students measure lengths using rulers (inches, centimeters) and meter sticks, reading measurements to the nearest inch or centimeter. Hands-on practice with real objects develops accuracy and understanding of unit size.
 
 ## How It's Best Learned
-Give the learner a ruler whose zero mark is set in from the end, plus paper strips cut to lengths that fall between marks. They line one end of each strip up with zero, read the other end, and decide which whole inch or centimeter it is closer to. Then they measure a strip that starts at the 2-inch mark instead of zero, to check that they count the units between the ends.
+1. Get a wooden or plastic ruler, paper strips, a pencil and blunt scissors. Use the scissors sitting down.
+2. Find the 0 on your ruler. On many rulers it is not at the very end.
+3. Lay a strip with one end at 0. Read the other end and choose the nearer inch mark.
+4. Lay the same strip so that it begins at 2. Take the start away from the end. The length is the same.
+5. Cut two strips that both count as 6 inches but are not equally long.
+6. Measure a table. Mark the end of the ruler with paper tape before you move it, so there are no gaps or overlaps. A paper tape works too. Keep both feet on the floor and do not climb.
+7. Let somebody else measure it. Compare, and talk about why the numbers may differ.
+8. Measure once in inches and once in centimeters. Which number is larger?
+
+If you get stuck, hop with a finger from mark to mark. Count the hops, not the marks.
 
 ## Common Misconceptions
 - You line the object up with the end of the ruler. (Line it up with the zero mark, which on many rulers sits a little way in from the end.)
@@ -36,7 +45,7 @@ Give the learner a ruler whose zero mark is set in from the end, plus paper stri
   type: multiple-choice
   options:
     - "A number larger than 17, because inches produce bigger measurements"
-    - "A number smaller than 17, because inches are a bigger unit so fewer are needed"
+    - "A smaller number, because an inch is longer"
     - "The same number, because the pencil hasn't changed size"
     - "A number smaller than 17, because centimeters are the larger unit"
   answer: 1
@@ -70,10 +79,12 @@ Give the learner a ruler whose zero mark is set in from the end, plus paper stri
 
 ## Explainer
 
-You already have experience measuring lengths with a ruler from 2nd grade. In 3rd grade, the focus shifts from *can you use a ruler* to *can you use it precisely and choose the right unit*. That means reading measurements carefully, understanding why unit choice matters, and building mental benchmarks for common units.
+Length is how far it is from one end of a thing to the other. To measure it, put one end at the 0 of your ruler. The 0 may not be at the very end of the ruler. Then read the other end.
 
-The key skill with a ruler is **alignment**: the starting edge of the object must line up with the zero mark on the ruler, not the physical end of the ruler (which may have extra space before the zero). Once aligned, you read the mark at the other end of the object. If the end falls between two marks, you report the nearest mark — that's what "to the nearest inch" or "to the nearest centimeter" means. A measurement is always an approximation unless you're measuring something made to match a unit exactly.
+A thing does not have to begin at 0. Then you count the inches between its ends. From 2 to 8 is 8 − 2 = 6 inches.
 
-**Unit choice** is the other major skill. Inches and centimeters are good for small objects: a pencil, your hand, a book. Feet and meters are better for room-sized distances. Measuring a hallway in inches works technically, but you'd get a number like 1,440 inches — which is much harder to reason about than 120 feet. Good unit choice keeps the numbers manageable and the measurement meaningful. As a rough benchmark: a centimeter is about the width of your fingernail; an inch is about the width of two fingers; a foot is about the length of a standard ruler; a meter is about the width of a doorway.
+Often the end lies between two marks. Then take the nearer one. This is what to the nearest inch means. So a strip called 6 inches may be a little shorter or longer, up to half an inch. If the end is just halfway, people agree on what to do, and many go up. Two people may get different numbers. One may move the ruler and leave a gap. Another may hold it at a slant.
 
-A key idea that's easy to miss: **the size of the unit and the number of units go in opposite directions**. If you measure something in centimeters instead of inches, you get a bigger number — because centimeters are smaller, so it takes more of them. 30 centimeters is the same length as about 12 inches. Recognizing this relationship will matter a lot when you later work with unit conversions.
+An inch is about as wide as a grown-up’s thumb. It is good for a pencil. A new pencil is about 7 and a half inches long. A foot is 12 inches, like a school ruler. A room door is about 7 feet high. A mile is about 20 minutes of walking, so use miles for the way to the next town.
+
+A centimeter is about as wide as a child’s fingertip. A meter is 100 centimeters, a little more than a yard. With a smaller unit you get a larger number: 12 inches are about 30 centimeters. Choose the unit that gives an easy number. Say a hallway is 120 feet long, not 1,440 inches.

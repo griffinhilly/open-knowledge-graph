@@ -32,14 +32,30 @@ status: validated
 # Decoding CVC Words
 
 ## Core Idea
-CVC words (consonant-vowel-consonant) are the first truly decodable words a child encounters. Words like "cat," "sit," "dog," "run," and "bed" follow a simple, regular pattern: each sound corresponds to a single letter, and the vowel is short. These words are the ideal starting point for decoding because they are predictable and require only the most basic letter-sound correspondences. A child who can blend /c/ /a/ /t/ into "cat" has cracked the code and discovered that reading is generative — they can decode any CVC word without memorization.
+CVC means consonant, vowel, consonant: three letters, each with its usual sound and a short vowel, as in map, sit, bed, hot and run. These are good first words to read because they have few letters and one sound each. To decode is to work out a word from its letters: say the sounds in order, run them together and hear the word. A child who can do this can try words never seen before. Some three-letter words do not fit, such as was, her, cow and put. Tell your child those.
 
 ## How It's Best Learned
-Present one or two CVC words at a time, ensuring children know the letter-sound correspondences for all three letters. Use Elkonin boxes to segment the word into sounds, then blend the sounds into the word. Write the word and have the child point to each letter while saying its sound, then blend. Use decodable readers that contain mostly CVC words (with some pre-taught sight words) so children can apply their decoding skills to real reading. Practice with many different CVC words to build the automaticity needed for fluency.
+Start when your child can join spoken sounds in a game and knows the sounds of a few letters, including one or two vowels.
+
+1. Lay out three paper slips. Begin with words that start with a sound you can hold, such as map, sit, mud or red. Words like top and bed come later.
+2. Slide a finger and run the sounds together with no stop, mmmaaap, then hear map. The middle sounds are a in apple, e in bed, i in sit, o in hot and u in up.
+3. Show no picture beside the word. Ask afterwards what it means.
+4. Change one letter: map to mop, sit to sat, bus to bug.
+5. Read a word card and do it: hop, nap, sit. Clear the floor, away from stairs.
+6. Read made-up names for toys, such as zat and mub, which cannot be guessed.
+
+If your child says three sounds and no word, join the first two, hold them and add the last, or go back to joining by ear for some days.
+
+Pan, pen and pin sound different from place to place in America, so go by how you speak. A few words a day is enough, with no clock. Make slips too big to swallow. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.
 
 ## Common Misconceptions
-- Assuming that CVC words are "easy" and that all children can decode them once they know letters — CVC decoding requires the ability to blend and to use letter-sound correspondences, and both skills must be taught explicitly.
-- Thinking that decoding CVC words is the end goal — it's actually the beginning. Once children can decode CVC words, they can be introduced to consonant blends, digraphs, and other patterns.
+- Your child says three right sounds and no word. Your child knows the letters, and joining is a skill of its own that needs teaching too. Join two sounds, then add the third.
+- Your child reads map as mat or man, using only the start and middle. Put a finger under the last letter.
+- Your child reads map as mop. The vowel slipped, so name the sound: a in apple.
+- Your child reads map as tap or ap, losing the start while joining. Hold the first sound longer.
+- Your child looks at the picture or your face and says a word. Cover the picture. The letters tell the word, and the picture helps with the story.
+- Your child mixes b and d. Work on one of them alone for some days.
+- Your child reads was to rhyme with gas. It is good use of the sounds; this word is odd, so tell it.
 
 ## Questions
 
@@ -54,40 +70,40 @@ Present one or two CVC words at a time, ensuring children know the letter-sound 
   answer: 1
   explanation: "'bat' is a CVC word: b (consonant) + a (vowel) + t (consonant), and each letter makes a simple, regular sound. 'Shop' contains 'sh' (a digraph, which is two letters making one sound), so it's not a simple CVC pattern. 'String' has a consonant blend at the beginning and six letters total. 'Make' has a silent 'e,' which changes the vowel sound. CVC words are the simplest pattern, with one letter per sound."
 
-- question: "A child who can correctly decode CVC words demonstrates that she understands the alphabetic principle and can apply letter-sound correspondences to read unfamiliar words."
+- question: "A child who works out short words she has never seen before is using letters and their sounds, not only memory."
   type: true-false
   answer: true
-  explanation: "Decoding CVC words requires understanding that written letters represent sounds and that sounds can be blended into words. A child who looks at 'cat' and says '/c/ /a/ /t/' and blends it to 'cat' has applied the alphabetic principle successfully and shown that she can decode. This is a crucial milestone: she can read without memorization. She can attempt any CVC word, even if she's never seen it before."
+  explanation: "A word such as cat may be known by heart. A new word, or a made-up one such as zat, can be read only by saying the sounds and joining them, so new and made-up words show more. Some three-letter words, such as was, still have to be told."
 
-- question: "CVC decoding practice should only use words with the short vowel sounds (a, e, i, o, u) because long vowel words are too difficult."
+- question: "In a simple three-letter word such as cat, sit or run, the middle letter usually has its short sound."
   type: true-false
   answer: true
-  explanation: "CVC words by definition have short vowels. When a vowel is followed by a consonant at the end of a simple syllable, the vowel typically sounds short: 'cat' (short a), 'sit' (short i), 'run' (short u). Long vowel words typically require vowel digraphs ('tea,' 'boat') or a silent 'e' ('made,' 'bike'), patterns that come later. CVC words provide the crucial early practice with short vowels, which are more regular and predictable."
+  explanation: "In cat, bed, sit, hot and run the vowel is short. Long vowels are mostly written another way, with two letters as in boat or a silent e as in bike, and they come later. A few short words do not follow this, such as was and put."
 
 - question: "Why are decodable readers (books using mostly CVC and other regular words) important for children who are learning to decode CVC words?"
   type: multiple-choice
   options:
     - "To avoid boring the child with the same patterns"
-    - "To let children apply their decoding skills to authentic reading and build fluency with the patterns they've learned"
+    - "So children can practice decoding in real reading"
     - "Because decodable readers teach sight words"
     - "To test whether the child has learned the letters of the alphabet"
   answer: 1
   explanation: "Decodable readers let children apply their newfound decoding skills to real reading. When a child can decode 'cat' in isolation but hasn't yet read it in a story, the skill is fragile. Decodable readers give children the practice reading these words in context. The repetition of CVC patterns across different words in a story builds automaticity. Children discover that decoding 'cat,' 'bat,' 'sat,' and 'rat' all use the same strategy, and they become faster and more fluent."
 
-- question: "Explain why a child must know phonological awareness skills (especially blending) BEFORE they can successfully decode CVC words using letter-sound correspondence."
+- question: "How does practice in joining spoken sounds help a child who is learning to read words such as cat?"
   type: short-answer
-  answer: "Decoding CVC words requires blending the sounds of letters together. If a child can identify the sounds (/c/, /a/, /t/) but cannot blend them into a word, decoding fails. Phonological awareness, especially blending, teaches the mental operation that decoding requires. Children who have practiced blending sounds orally are ready to blend sounds that come from letters."
-  explanation: "This is the pedagogical sequence: first, oral blending in phonological awareness (no letters yet). Then, letter-sound correspondence (learning what sounds letters make). Then, decoding (applying both skills together). Skipping phonological awareness and jumping straight to letter-sound correspondence often leaves children stuck — they know the letters but can't blend the sounds into words. Blending practice is the foundation that makes decoding possible."
+  answer: "To read cat, a child says a sound for each letter and then joins the sounds into a word. A child who has joined sounds in spoken games knows what joining is. A child who knows the letters and cannot join gets three sounds and no word."
+  explanation: "Begin with games by ear. As soon as a child knows a few letters, use them in the same games. The National Reading Panel found that practice with sounds helped more when letters were used too. The two grow together."
 ```
 
 ## Explainer
 
-You've now learned three crucial foundations: **phonological awareness** (the ability to hear and manipulate sounds in words), **letter-sound correspondence** (the ability to map written letters to spoken sounds), and **blending** (the ability to combine sounds into words). **CVC decoding** brings all three together. A CVC word is a consonant-vowel-consonant sequence like "cat," "sit," "run," or "bed" — the simplest possible phonetically regular word. When you look at "cat" and say "/c/ /a/ /t/" and blend those sounds into "cat," you've decoded the word using the alphabetic principle. You didn't memorize it; you used the code.
+**CVC decoding** brings together three things: **phonological awareness** (hearing the sounds in words), **letter-sound correspondence** (knowing which letters stand for which sounds) and **blending** (joining sounds into a word). CVC means consonant, vowel, consonant, as in cat, sit, run and bed. For sat, hold the first sound, slide into the a of apple, end with the sound at the end of hat, and hear sat. You may know some of these words by heart. Reading a new one shows that you use the code.
 
-Why are CVC words the ideal starting point for decoding? Because they follow a consistent, predictable pattern. Each letter represents a single sound (no digraphs like "sh" or "ch"), and the vowel is short — the most common vowel sound in English. A child who has learned the letters and their sounds — at minimum, the consonants b, c, d, f, g, h, k, m, n, p, r, s, t, and the short vowels a, e, i, o, u — can theoretically decode any CVC word. "Bat," "pig," "rug," "net" — all decodable using the same strategy. This is the power and the beauty of CVC decoding: it's the moment when a child discovers that reading is not magic, not a list to memorize, but a **system** that works.
+In these words each letter has one sound, there are no pairs such as sh or ch, and the vowel is short. With just a few consonants and one or two short vowels you can already read several words. With m, s, t, p and a you can read mat, sat, map and tap. Each new letter adds more. Reading is a **system** to use, more than a list to learn by heart. Some short words do not fit, such as was, her and cow. Learn those with the odd part pointed out.
 
-The process of decoding a CVC word is straightforward: **sound out and blend**. The child looks at the word, says each sound aloud (or internally), and pushes the sounds together to form the word. "/c/ /a/ /t/" → "cat." Some children do this quickly; others need to practice. The critical practice is with many different CVC words. A child who learns to decode "cat" should then practice with "bat," "mat," "sat," "rat" — different word, same pattern. Over time and with repetition, the blending becomes automatic. The child can look at "dog" and say it without laboriously going through "/d/ /o/ /g/." The automatic blending that comes with repetition is called **fluency** — the ability to decode words quickly and effortlessly.
+To read a word, **sound out and blend**. Look from left to right, say the first sound and hold it, slide into the next, end with the last, and hear the word: mmmaaap, map. Joining is the hard part for many children. Practice with many words, such as map, mop, mat and sat. With practice, words come faster by themselves, and hurrying brings guessing. **Fluency** is reading with ease, so that you can think about the meaning.
 
-**Decodable readers** (or decodable books) are essential to this phase of learning. These are books that use mostly CVC and other regular words, with a few pre-taught sight words. A child might read a book like "The Cat Sat" where nearly every word is a CVC word the child can decode. The repetition of the same patterns across different words builds fluency. The child reads the same book multiple times, and each reading gets faster and easier. Real stories and illustrations make the practice meaningful and engaging. This is radically different from drill-and-kill isolated word practice — decodable readers put the skill to use in authentic reading.
+**Decodable readers** are small books made mostly of words a child can work out, plus a few common words taught beforehand. They let a child use the letters in a real story, and reading one again makes it easier. Use them beside word games and beside books you read aloud, which bring richer words and stories. Talk about what happened in the story.
 
-A crucial insight: **a child who can successfully decode CVC words can decode ANY CVC word**. The strategy works for unfamiliar words. If a child has never seen "tug" in print before, but knows the letter-sound correspondences and can blend, she can decode it. This is the generative power of the alphabetic principle. She doesn't need to memorize a list of CVC words — once she understands the pattern, any CVC word is decodable. This is why CVC decoding is such a momentous milestone in reading development. It's the point where reading becomes productive rather than memorization-based, and where a child can read with independence for the first time.
+When you can join letter sounds, you can try a word you have never seen in print, such as tug. It gives a good try, and sense helps to check it: does the word fit the sentence? There is no need to learn each such word by heart. Odd ones, such as was, are told to you. It is a big step. Longer words, letter teams such as sh, and lots of talk and stories come with it and after it.

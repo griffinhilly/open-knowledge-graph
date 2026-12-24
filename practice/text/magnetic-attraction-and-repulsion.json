@@ -1,0 +1,176 @@
+{
+ "title": "Magnets: pull and push",
+ "intro": "Your child is learning that a magnet's pull and push grow quickly as the gap gets smaller and fade as it grows. Both things pull on each other equally hard.",
+ "errors": {
+  "distance-does-not-count": {
+   "means": "Your child may be missing that the gap makes the force weaker or stronger, since the magnet itself stays the same.",
+   "next": "Let your child feel it: bring them near and take them away."
+  },
+  "thinks-things-block-it": {
+   "means": "Your child may think paper, wood, glass or water stops the force, because a wall stops most pushes.",
+   "next": "Put a sheet of paper between and test."
+  },
+  "steel-is-like-paper": {
+   "means": "Your child may be missing that iron and steel in the gap take up much of the pull, having learned that it goes through everything.",
+   "next": "Try a steel lid between, then a plastic one."
+  },
+  "push-gets-weaker-near": {
+   "means": "Your child may think like poles push less when closer, or begin to pull, since near means pull in many minds.",
+   "next": "Press them together slowly and ask, \"What does your hand say?\""
+  },
+  "big-pulls-more": {
+   "means": "Your child may think only the magnet pulls, or the stronger one pulls harder, since it is the clip we see move.",
+   "next": "Hold the clip still and let the magnet hang free."
+  },
+  "pull-and-push-two-things": {
+   "means": "Your child may take pull and push for two different forces, as they feel so different.",
+   "next": "Turn one magnet round and ask, \"What else did you change?\""
+  },
+  "iron-can-be-pushed": {
+   "means": "Your child may think plain iron can be pushed away. Magnets can, and they look alike.",
+   "next": "Try both ends of the magnet on a paper clip."
+  },
+  "needs-air": {
+   "means": "Your child may think the force needs air, as many things we know travel in air.",
+   "next": "Ask, \"Does it work under water?\""
+  },
+  "more-magnet-does-not-count": {
+   "means": "Your child may be missing that a stronger or a longer magnet pulls harder, looking only at the gap, or thinking all magnets are alike.",
+   "next": "Lift clips with one magnet, then with two stacked. Ask, \"How many each time?\""
+  }
+ },
+ "lines": {
+  "mag": "Two magnets, or a magnet and a steel clip, have a small gap between them. What happens to the force? Tap one. Then tap the check mark.",
+  "mag.s": "The gap is smaller now, or there is more magnet.",
+  "mag.w": "The gap is bigger now, or iron takes up some of the pull.",
+  "mag.e": "The gap is as wide as before, and there is no iron in it.",
+  "mag.stack": "Two magnets that hold each other work together like one longer magnet.",
+  "mag.plate": "Steel is pulled itself and takes up much of the force, so less gets through.",
+  "mag.both": "North faces south as before, or like faces like as before. Only the names have changed places.",
+  "mg.equal": "Which one is pulled harder? Tap one. Then tap the check mark.",
+  "mg.equal.why": "Every pull goes both ways, equally hard. The small one only moves more easily.",
+  "mg.clip": "What does the magnet do? Tap one. Then tap the check mark.",
+  "mg.clip.why": "The clip pulls the magnet just as hard as the magnet pulls the clip.",
+  "mg.half": "What does your hand feel? Tap one. Then tap the check mark.",
+  "mg.half.why": "The force grows quickly when the gap shrinks.",
+  "mg.free": "What will the free magnet most likely do? Tap one. Then tap the check mark.",
+  "mg.free.why": "It is pushed away at one end, so it turns until its south pole faces the north pole.",
+  "mg.ring": "What holds the upper ring up? Tap one. Then tap the check mark.",
+  "mg.ring.why": "The push up balances the weight of the upper ring. The pencil keeps it from flipping.",
+  "mg.moon": "Would two magnets work there? Tap one. Then tap the check mark.",
+  "mg.moon.why": "The force needs nothing in the gap.",
+  "mg.lid": "Why does the steel lid stop the lifting? Tap one. Then tap the check mark.",
+  "mg.lid.why": "The pull goes into the steel. Aluminum of that thickness would let it through.",
+  "mg.nail": "What is true? Tap one. Then tap the check mark.",
+  "mg.nail.why": "Both poles pull plain iron. Only another magnet can be pushed away.",
+  "mg.far": "What happens? Tap one. Then tap the check mark.",
+  "mg.far.why": "The pull fades so quickly that nothing you can feel is left.",
+  "mg.one-force": "What do you feel now? Tap one. Then tap the check mark.",
+  "mg.one-force.why": "It is the same force, now the other way. What counts is which poles face each other.",
+  "mg.chain": "What will the second clip most likely do? Tap one. Then tap the check mark.",
+  "mg.chain.why": "Near the magnet the first clip acts as a magnet. Away from it, that is nearly all gone.",
+  "mg.train": "What must the magnets balance? Tap one. Then tap the check mark.",
+  "mg.train.why": "The train weighs as much as ever, and the magnets hold it up.",
+  "mag.air": "The force needs no air, and the gap is as wide as before."
+ },
+ "tasks": {
+  "stronger-weaker-the-same": {
+   "title": "Stronger, weaker or same?",
+   "about": "This checks whether your child can say if the force grows, shrinks or stays."
+  },
+  "gaps-and-equal-pulls": {
+   "title": "Gaps and equal pulls",
+   "about": "This checks whether your child can explain what gaps and sheets do, and that two things pull equally."
+  },
+  "the-jumping-clip": {
+   "title": "The jumping clip",
+   "values": {
+    "one magnet at the far end": "Start with one magnet at the far end.",
+    "the magnet with one end or face toward the clip": "Point one end or face of the magnet toward the clip.",
+    "clip on the bare table first": "Start with the clip on the bare table.",
+    "from how far will it jump with two magnets stacked?": "From how far will it jump with two magnets stacked?",
+    "what if another side of the magnet faces the clip?": "What if another side of the magnet faces the clip?",
+    "and if the clip lies on the rough stuff?": "And if the clip lies on the rough stuff?"
+   },
+   "materials": "A magnet in one piece, too big to swallow, not a thin bendy one from the refrigerator. One steel paper clip, a wooden or plastic ruler, not a steel one, paper and a pencil. Extra for this round: {extra}.",
+   "setup": "Lay the ruler flat on a table that is not steel, with the clip at the 0 mark. {start}",
+   "say": "Say, \"Slide the magnet slowly along the ruler toward the clip. Stop when the clip jumps.\" Write down the distance, five goes. Ask before, \"{q}\" Then try it. Usual result: {r}. Ask, \"What does the jump tell you?\" Answer: there the pull has grown stronger than the friction that holds the clip.",
+   "watch": [
+    {
+     "see": "Says the pull was there before, only too weak to move the clip.",
+     "means": "Your child sees a force that fades and does not just end.",
+     "next": "Ask, \"How could we notice a weaker pull?\" Hang the clip on a thread."
+    },
+    {
+     "see": "Says the magnet has a fixed edge where it begins.",
+     "means": "It looks like that, because the jump is sudden.",
+     "next": "Put the clip on smoother paper and ask, \"Does it jump from farther away?\""
+    },
+    {
+     "see": "Gets distances that differ a little.",
+     "means": "That is normal: speed, angle and friction change.",
+     "next": "Use the middle one."
+    },
+    {
+     "see": "The clip follows the magnet about.",
+     "means": "It has become a weak magnet itself, or the table is smooth.",
+     "next": "Use a fresh clip."
+    }
+   ],
+   "safety": "Small magnets are dangerous when swallowed: two or more can pull together through the gut and tear it. Use only magnets too big to swallow, in one piece, with nothing that can come loose. Never use magnet balls or a magnet out of a broken toy. Count them before and after, then put them out of reach. Swallowed, or maybe swallowed, even one: go to the emergency room at once and do not wait for signs. Say there that it may be a magnet. Give nothing to eat or drink, and do not make your child vomit. Poison Help 1-800-222-1222. Call 911 if your child has trouble breathing. Keep magnets away from a pacemaker or other medical device, and from bank cards. Keep the magnet off phones, screens and watches. Steel paper clips are a choking risk for a child under 3 or one who mouths things. Two magnets snap together fast, so keep fingers from between them."
+  },
+  "what-gets-in-the-way": {
+   "title": "What gets in the way?",
+   "materials": "A magnet in one piece, too big to swallow, not a thin bendy one from the refrigerator. A steel paper clip on a thread taped to the table, and a stack of cards or a box to rest the magnet on. Also {things}.",
+   "setup": "Tape the magnet to the edge of a box so that it sticks out a little, with the clip floating below or beside it on its tight thread. It does not touch: leave a gap about as wide as a pencil is thick. If the clip will not stay up, make the gap smaller or stack two magnets.",
+   "say": "Say, \"The clip hangs in the air. What holds it?\" Ask before, \"Which of these will make it fall when it goes into the gap, without touching: {things}?\" Try each. Usual result: {r}. Ask, \"So what matters more, what is in the gap, or how wide it is? How could we test the width?\"",
+   "watch": [
+    {
+     "see": "Keeps the gap the same for each thing.",
+     "means": "That makes it a fair test.",
+     "next": "Ask, \"Why does that matter?\""
+    },
+    {
+     "see": "Says thick things block it.",
+     "means": "It is often the wider gap that does it.",
+     "next": "Make the gap that wide with nothing in it and ask, \"What happens?\""
+    },
+    {
+     "see": "Says all metals block it.",
+     "means": "One of two did.",
+     "next": "Ask, \"What is each one made of?\" Test it with the magnet."
+    },
+    {
+     "see": "The clip drops when bumped.",
+     "means": "The thing touched it.",
+     "next": "Make the gap a bit wider and go in slowly."
+    }
+   ],
+   "safety": "Small magnets are dangerous when swallowed: two or more can pull together through the gut and tear it. Use only magnets too big to swallow, in one piece, with nothing that can come loose. Never use magnet balls or a magnet out of a broken toy. Count them before and after, then put them out of reach. Swallowed, or maybe swallowed, even one: go to the emergency room at once and do not wait for signs. Say there that it may be a magnet. Give nothing to eat or drink, and do not make your child vomit. Poison Help 1-800-222-1222. Call 911 if your child has trouble breathing. Keep magnets away from a pacemaker or other medical device, and from bank cards. Keep the magnet off phones, screens and watches. Steel paper clips are a choking risk for a child under 3 or one who mouths things. Never put thread around a neck, and cut it off and put it away after. Use no glass and no sharp metal edges. Hold steel things firmly, as the magnet pulls them, and keep fingers from between."
+  },
+  "a-job-for-a-magnet": {
+   "title": "A job for a magnet",
+   "materials": "A magnet in one piece, too big to swallow, not a thin bendy one from the refrigerator, or two of them. Steel paper clips, cardboard, paper, tape and a plastic cup of water.",
+   "setup": "The job: {job}.",
+   "say": "Say, \"Here is the rule: {rule}.\" Your child plans first, then builds. One way: {idea}. Ask, \"Is it a pull or a push that does it? What would happen with a wider gap?\"",
+   "watch": [
+    {
+     "see": "Plans the gap: near enough to pull, not so near that it sticks.",
+     "means": "Your child uses what distance does.",
+     "next": "Ask, \"How thick could the cardboard be?\""
+    },
+    {
+     "see": "Tries plastic or aluminum things.",
+     "means": "Your child thinks a magnet moves everything.",
+     "next": "Ask, \"What could you fix to it so that it is pulled?\" A steel clip will do."
+    },
+    {
+     "see": "Moves the magnet too fast.",
+     "means": "The pull is too weak to drag it along.",
+     "next": "Go slower, or use a thinner sheet."
+    }
+   ],
+   "safety": "Small magnets are dangerous when swallowed: two or more can pull together through the gut and tear it. Use only magnets too big to swallow, in one piece, with nothing that can come loose. Never use magnet balls or a magnet out of a broken toy. Count them before and after, then put them out of reach. Swallowed, or maybe swallowed, even one: go to the emergency room at once and do not wait for signs. Say there that it may be a magnet. Give nothing to eat or drink, and do not make your child vomit. Poison Help 1-800-222-1222. Call 911 if your child has trouble breathing. Keep magnets away from a pacemaker or other medical device, and from bank cards. Keep the magnet off phones, screens and watches. Steel paper clips are a choking risk for a child under 3 or one who mouths things. Use a plastic cup, not glass, and wipe up spilled water. Two magnets snap together fast, so keep fingers from between them."
+  }
+ }
+}

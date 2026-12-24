@@ -31,28 +31,40 @@ status: validated
 # Snowy Days
 
 ## Core Idea
-Snow falls when the air is cold enough for water in clouds to freeze into ice crystals instead of forming liquid raindrops. Snowflakes are tiny ice crystals that stick together as they fall. Snow covers the ground in a white layer, makes the world quieter, and eventually melts back into water when the temperature warms up.
+Snow forms in clouds where it is freezing cold, as water in the air turns into tiny ice crystals. Crystals stick together and fall as flakes. If the air is cold most of the way down, snow reaches us. If it is warm lower down, the snow melts and falls as rain. Fresh, fluffy snow makes things quieter, because it soaks up sound. When it warms up, snow melts back into water. Some places never have snow.
 
 ## How It's Best Learned
-If possible, let children catch snowflakes on dark paper or mittens and look at their shapes. Compare snow to rain -- both come from clouds, but temperature decides which one you get. Bring snow inside in a cup and watch it melt to reinforce that snow is frozen water.
+No snow is needed. Crushed ice, photos of real snow crystals and pretend play work too.
+
+1. Tell a toy that has never seen snow how it looks, feels and sounds. Use a photo or freezer frost.
+2. Put loose snow or crushed ice in a clear plastic cup, mark it and guess the water height. Loose snow gives far less.
+3. Look at flakes on a chilled cloth, or photos. Ask, "What is the same about many?"
+4. Put one of two ice cubes or snowballs in a thick sock. The wrapped one usually lasts longer.
+
+If your child says snow is gone, show the water and freeze it. It becomes ice, not flakes.
+
+Wear mittens. When hands hurt, go red or numb, use warm, not hot, water, without rubbing. If skin is white, hard and numb, call your child's doctor now. Change wet clothes at once. Avoid roads and icy or snowy roofs. Use clean snow, never from roadsides, plowed heaps or where animals go; do not eat it. Ice is a choking risk for a child under 3 or one who mouths things. Hold it only a moment in bare hands. Wipe up melt water and pour it away.
 
 ## Common Misconceptions
-- Snow is different from rain. Snow and rain are both water from clouds -- the only difference is temperature.
-- It has to be exactly 0 degrees to snow. It can snow at temperatures slightly above freezing if the air higher up is cold enough.
-- Every snowflake looks like a perfect star. Snowflakes come in many shapes; the classic six-pointed star is just one type.
+- Your child says snow is cotton or sugar. It does look like it, so let them hold a bit in a warm hand for a moment.
+- Your child says snow makes the cold. Cold air comes first, then snow, though snow on the ground does help to keep the air cold.
+- Your child says a sock will make the snowball warm. This is very common. On us it keeps our warmth in, and on snow it keeps warm air out, so try it.
+- Your child thinks real snowflakes are all stars. Look at photos. There are plates and needles, and many are broken or in clumps.
+- Your child thinks it always snows in winter, or that everyone has snow. Tell about places with a warm or rainy winter.
+- For adults: snow can fall when the air near the ground is a little above freezing, if it is colder higher up.
 
 ## Questions
 
 ```yaml
-- question: "What is the main difference between rain and snow?"
+- question: "The air is cold high up, but warm lower down. Bits of ice start to fall from a cloud. What reaches the ground?"
   type: multiple-choice
   options:
-    - "Rain comes from clouds, but snow comes from the ground"
-    - "Rain is water and snow is not water"
-    - "Rain falls when the air is warm enough for liquid water; snow falls when the air is cold enough for water to freeze into ice crystals"
-    - "Rain is heavier than snow, which is why rain falls faster"
+    - "Snow, because it started out as ice up there"
+    - "Nothing at all"
+    - "Rain, because the ice melts on the way down"
+    - "Sand"
   answer: 2
-  explanation: "Both rain and snow come from water in clouds. The difference is temperature. When the air between the cloud and the ground is warm, the water falls as liquid rain. When the air is cold enough, the water freezes into ice crystals and falls as snow. Snow IS water -- just in its frozen form."
+  explanation: "Bits of ice melt in warm air and fall as rain. If the air is cold most of the way down, they reach the ground as snow. Both are water."
 
 - question: "Snow is made of tiny ice crystals that form from water in clouds."
   type: true-false
@@ -67,10 +79,10 @@ If possible, let children catch snowflakes on dark paper or mittens and look at 
 
 ## Explainer
 
-You already know that rain falls from clouds when water droplets get big and heavy enough to drop. Snow works the same way, but with one big difference: **temperature**. When the air is cold enough -- usually at or below freezing (0 degrees Celsius, or 32 degrees Fahrenheit) -- the water in clouds does not form liquid droplets. Instead, it freezes into tiny **ice crystals**. These crystals stick together as they fall through the cold air, and by the time they reach the ground, they have become snowflakes.
+Rain and snow both come from clouds, and **temperature** makes the difference. In a very cold cloud, water in the air turns straight into tiny **ice crystals**. They grow, stick together and fall as snowflakes. If the air is freezing cold, or only just above, on the way down, they land as snow. If they fall through a thick layer of warm air, they melt and land as rain. Water freezes at 32 degrees Fahrenheit, which is 0 degrees Celsius.
 
-Snowflakes come in many shapes and sizes. Some look like tiny six-pointed stars with beautiful patterns. Others look more like simple needles or flat plates. No matter what shape they are, all snowflakes are made of the same thing: frozen water. If you catch a snowflake on your mitten and look closely, you can see its shape. If you hold it too long, your body heat will melt it right back into a tiny drop of water.
+Snowflakes come in many shapes: stars with six arms, flat plates and needles, and many are broken or stuck together. All are made of ice. To see one, use a dark mitten that has been out in the cold, look fast, and do not breathe on it. In a warm hand it turns into a drop of water. No snow where you live? Look at photos of real snow crystals.
 
-When snow piles up on the ground, it creates a white blanket that covers everything. Snow is white because the ice crystals reflect light in all directions. A snowy landscape is also **quieter** than usual -- the fluffy snow absorbs sound instead of bouncing it back. That is why the world feels peaceful and hushed after a fresh snowfall.
+Snow is white because its many tiny crystals scatter light in all directions. Fresh, fluffy snow soaks up sound, so it can be very quiet outside. When it has melted and frozen hard, that stops. Snow does not fall everywhere, and in many places nobody has ever seen it at home.
 
-Snow does not last forever. When the air warms up, the snow **melts** and turns back into liquid water. This water soaks into the ground, flows into streams, and fills rivers and lakes. In places that get lots of snow during the winter, the spring snowmelt provides water that plants and animals need for the rest of the year. So snow is not just frozen rain -- it is a natural way of storing water until warmer weather arrives.
+Snow does not last forever. When the air warms up, the snow **melts** and turns back into liquid water. This water soaks into the ground, flows into streams, and fills rivers and lakes. In places that get lots of snow during the winter, the spring snowmelt provides water that plants and animals need for the rest of the year. Snow is not frozen rain. Frozen raindrops are another thing, called sleet or ice pellets. Snow on the ground stores water until it melts.

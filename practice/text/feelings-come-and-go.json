@@ -1,0 +1,166 @@
+{
+ "title": "Feelings come and go",
+ "intro": "Feelings change. Some pass in minutes, some stay long, and some go and come back. Your child is learning that one day can hold many feelings, and that nobody has to hurry one away.",
+ "errors": {},
+ "tasks": {
+  "pip-goes-through-the-day": {
+   "title": "Pip's day",
+   "materials": "A toy as Pip, and three cushions or sheets of paper on the floor.",
+   "setup": "Make three spots for morning, midday and evening. Walk Pip from one to the next.",
+   "say": "At each spot, tell what happens and ask, \"How might Pip feel now?\" Morning: {morning}. Midday: {midday}. Evening: {evening}. At the end ask, \"How many feelings did Pip have today? Is that ok?\" It is, and the same feeling twice is ok too.",
+   "watch": [
+    {
+     "see": "Gives Pip different feelings along the way.",
+     "means": "Your child sees that feelings change in a day.",
+     "next": "Ask, \"What might tomorrow's first feeling be?\""
+    },
+    {
+     "see": "Gives one feeling for the whole day.",
+     "means": "One part may have filled the story.",
+     "next": "Go back to one spot and tell only that part."
+    },
+    {
+     "see": "Gives a feeling you did not expect.",
+     "means": "Your child may have a reason.",
+     "next": "Ask, \"What makes Pip feel that?\""
+    },
+    {
+     "see": "Moves Pip and plays.",
+     "means": "Acting it may be the answer.",
+     "next": "Tell the day while your child plays it."
+    }
+   ]
+  },
+  "it-came-back": {
+   "title": "It came back",
+   "materials": "A toy as Mo.",
+   "setup": "Tell it in three parts. First: {first}. Then Mo plays and laughs. Then {again}, and the feeling is back.",
+   "say": "Ask, \"What is going on for Mo?\" Speak for Mo: \"I thought it was gone. Is something wrong with me?\" Ask, \"What would you tell Mo?\" Nothing is wrong, and a feeling can go and come back. Then ask, \"What might Mo like now?\"",
+   "watch": [
+    {
+     "see": "Says it can come back, or comforts Mo.",
+     "means": "Your child knows a feeling can return.",
+     "next": "Ask, \"Who could Mo tell?\""
+    },
+    {
+     "see": "Says Mo was only pretending to be happy.",
+     "means": "Your child may think only one feeling is the real one.",
+     "next": "Say, \"Mo really laughed, and Mo really feels this now.\""
+    },
+    {
+     "see": "Says Mo should forget it.",
+     "means": "Your child may have heard that said.",
+     "next": "Say, \"Mo tried, and it came back. We can keep Mo company while it is here.\""
+    },
+    {
+     "see": "Tells about their own missing or fear.",
+     "means": "It touches something.",
+     "next": "Listen, and leave Mo."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Choose another story if your child has just lost someone, or something like this. Stop when your child wants."
+  },
+  "short-or-long": {
+   "title": "Short or long",
+   "materials": "Two toys, Pip and Lulu, and two strings or strips of paper, one short and one long.",
+   "setup": "Say, \"Pip {small}. Lulu {big}.\"",
+   "say": "Ask, \"Whose feeling might stay for a short time? Whose for a long time?\" Have your child give each a strip, and ask why. A likely answer is {likely}. Other answers with a reason are fine. Then say, \"Nobody knows just how long.\"",
+   "watch": [
+    {
+     "see": "Gives strips and a reason.",
+     "means": "Your child is thinking about what lies behind a feeling.",
+     "next": "Ask, \"What could keep Lulu company in the long one?\""
+    },
+    {
+     "see": "Gives both the same.",
+     "means": "That may be fair.",
+     "next": "Ask, \"What makes you think so?\""
+    },
+    {
+     "see": "Gives the long one to Pip with a reason.",
+     "means": "Small things can feel very big.",
+     "next": "Accept it. For Pip, it is big."
+    },
+    {
+     "see": "Plays with the strips.",
+     "means": "Long and short are hard words to use about time.",
+     "next": "Tell about the next day: Pip has forgotten it, and Lulu is still thinking of it."
+    }
+   ],
+   "safety": "Use string or strips under 6 inches. Keep them from going round the neck, and put them away after."
+  },
+  "my-day-in-a-line": {
+   "title": "My day in a line",
+   "materials": "Paper and crayons.",
+   "setup": "Sit down {when}, and draw your own line beside your child's.",
+   "say": "\"Let us draw how today went, in one long line. It can {line}.\" There is no right way. Ask only, \"Do you want to tell me about it?\"",
+   "watch": [
+    {
+     "see": "Draws and tells a bit.",
+     "means": "Your child is looking back over the day.",
+     "next": "Say your child's words back."
+    },
+    {
+     "see": "Draws without telling.",
+     "means": "The line is enough.",
+     "next": "Say what you see, such as, \"Here it jumps.\""
+    },
+    {
+     "see": "Draws something else.",
+     "means": "That is fine.",
+     "next": "Ask nothing, and enjoy it."
+    },
+    {
+     "see": "Does not want to.",
+     "means": "Not today.",
+     "next": "Draw yours and leave the paper out."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use washable crayons, and keep them away from the mouth. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Do not explain to your child what the line means. Keep no chart of it."
+  },
+  "mine-changed-too": {
+   "title": "Mine changed too",
+   "materials": "Nothing but you.",
+   "setup": "Sit close together {time}.",
+   "say": "Tell a small true change from today, such as, \"{mine}.\" Then ask, \"Did yours change today?\" Any answer or none is fine. Do not cheer your child up, or say, \"See, it always passes.\"",
+   "watch": [
+    {
+     "see": "Tells a change of their own.",
+     "means": "Your child wants to share it.",
+     "next": "Listen and say it back."
+    },
+    {
+     "see": "Says their own feeling is still there.",
+     "means": "It may well be.",
+     "next": "Say, \"It is still here. I will keep you company.\""
+    },
+    {
+     "see": "Says nothing.",
+     "means": "Listening is enough.",
+     "next": "Tell one again another day."
+    },
+    {
+     "see": "Seems sad, worried or angry most days, or the feeling does not lift.",
+     "means": "It is worth a word with someone who knows children's health.",
+     "next": "Talk to your child's doctor."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "This is a talk, not a test. There is no score. Stop when your child wants."
+  }
+ }
+}

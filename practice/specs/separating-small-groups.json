@@ -1,0 +1,437 @@
+{
+ "topic": "separating-small-groups",
+ "understand": {
+  "parts": "taking some away leaves two parts: those that went and those that stay",
+  "left": "how many are left asks about those that stay",
+  "back": "nothing is lost: put back what went, and the first number is there again",
+  "story": "the same small story fits many things"
+ },
+ "can": {
+  "left": {
+   "claim": "recognize",
+   "does": "takes some away and tells how many stay"
+  },
+  "hidden": {
+   "claim": "produce",
+   "does": "shows how many are left when they cannot be seen"
+  },
+  "question": {
+   "claim": "explain",
+   "does": "answers the question asked: stayed, went, or at the start"
+  },
+  "gone": {
+   "claim": "explain",
+   "does": "works out how many went from what is left"
+  },
+  "story": {
+   "claim": "transfer",
+   "does": "makes up a taking-away story for the grown-up to act out"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "some-get-off",
+   "can": "left",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "scene": [
+      "the bus",
+      "the boat",
+      "the big bed"
+     ]
+    },
+    "rows": [
+     {
+      "n": 3,
+      "k": 1,
+      "r": 2
+     },
+     {
+      "n": 4,
+      "k": 1,
+      "r": 3
+     },
+     {
+      "n": 5,
+      "k": 1,
+      "r": 4
+     },
+     {
+      "n": 5,
+      "k": 2,
+      "r": 3
+     },
+     {
+      "n": 5,
+      "k": 3,
+      "r": 2
+     },
+     {
+      "n": 4,
+      "k": 3,
+      "r": 1
+     }
+    ]
+   },
+   "materials": "{n} soft toys or socks | a box or towel as {scene}",
+   "setup": "{n} of them on {scene} | child counts them",
+   "ask": "say: time to get off! this many get off: {k} | child moves {k} off, to the other side | ask: how many are still on {scene}? | answer: {r}",
+   "watch": [
+    {
+     "see": "looks at {scene}, says {r}",
+     "means": "may know which part the question is about",
+     "next": "ask before anyone moves: how many will stay?"
+    },
+    {
+     "see": "says {k}",
+     "means": "may be counting those that went",
+     "next": "point to {scene}: who is still here?"
+    },
+    {
+     "see": "counts all of them, says {n}",
+     "means": "may join both parts again",
+     "next": "move those that went behind you, ask again"
+    },
+    {
+     "see": "another number comes out",
+     "means": "may have slipped while moving or counting",
+     "next": "one at a time: wave goodbye to each"
+    }
+   ],
+   "safety": "toys and socks too big to swallow"
+  },
+  {
+   "id": "under-the-towel",
+   "can": "hidden",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 3,
+      "k": 1,
+      "r": 2
+     },
+     {
+      "n": 4,
+      "k": 1,
+      "r": 3
+     },
+     {
+      "n": 5,
+      "k": 1,
+      "r": 4
+     },
+     {
+      "n": 5,
+      "k": 2,
+      "r": 3
+     },
+     {
+      "n": 4,
+      "k": 3,
+      "r": 1
+     },
+     {
+      "n": 5,
+      "k": 3,
+      "r": 2
+     }
+    ]
+   },
+   "materials": "{n} large blocks for you | 6 large blocks for your child | a big thick towel",
+   "setup": "your {n} blocks in a row | child says how many | adult covers them all with the towel, bunched up in a loose heap, so that no bumps show how many there are",
+   "ask": "while child watches, adult slides out {k} from under the towel and leaves {k} beside it | ask: put out as many as are still under the towel | then: how do you know? | lift and compare | answer: {r}",
+   "watch": [
+    {
+     "see": "puts out {r}",
+     "means": "may keep the hidden ones in mind | or may count bumps in the towel: heap it up more",
+     "next": "slide one more out: how many now?"
+    },
+    {
+     "see": "puts out {k}",
+     "means": "may show the ones that can be seen",
+     "next": "say: those are out here; how many are still sleeping under there?"
+    },
+    {
+     "see": "puts out {n}",
+     "means": "may show how many there were at the start",
+     "next": "lift, look, cover again; then slide one out"
+    },
+    {
+     "see": "wants to look first",
+     "means": "seeing is surer",
+     "next": "let child look once, then try with one fewer"
+    }
+   ],
+   "safety": "large blocks only, too big to swallow"
+  },
+  {
+   "id": "which-part-do-i-ask-about",
+   "can": "question",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "things": [
+      "large blocks",
+      "socks"
+     ]
+    },
+    "rows": [
+     {
+      "n": 5,
+      "k": 2,
+      "q": "how many are still in the bowl?",
+      "ans": "3",
+      "part": "the bowl"
+     },
+     {
+      "n": 5,
+      "k": 2,
+      "q": "how many did you take out?",
+      "ans": "2",
+      "part": "the ones outside"
+     },
+     {
+      "n": 5,
+      "k": 2,
+      "q": "how many were in the bowl at the start?",
+      "ans": "5",
+      "part": "the bowl and the ones outside together"
+     },
+     {
+      "n": 4,
+      "k": 1,
+      "q": "how many are still in the bowl?",
+      "ans": "3",
+      "part": "the bowl"
+     },
+     {
+      "n": 4,
+      "k": 1,
+      "q": "how many did you take out?",
+      "ans": "1",
+      "part": "the ones outside"
+     },
+     {
+      "n": 4,
+      "k": 1,
+      "q": "how many were in the bowl at the start?",
+      "ans": "4",
+      "part": "the bowl and the ones outside together"
+     },
+     {
+      "n": 5,
+      "k": 1,
+      "q": "how many are still in the bowl?",
+      "ans": "4",
+      "part": "the bowl"
+     },
+     {
+      "n": 5,
+      "k": 1,
+      "q": "how many did you take out?",
+      "ans": "1",
+      "part": "the ones outside"
+     },
+     {
+      "n": 5,
+      "k": 1,
+      "q": "how many were in the bowl at the start?",
+      "ans": "5",
+      "part": "the bowl and the ones outside together"
+     },
+     {
+      "n": 5,
+      "k": 3,
+      "q": "how many are still in the bowl?",
+      "ans": "2",
+      "part": "the bowl"
+     },
+     {
+      "n": 5,
+      "k": 3,
+      "q": "how many did you take out?",
+      "ans": "3",
+      "part": "the ones outside"
+     },
+     {
+      "n": 5,
+      "k": 3,
+      "q": "how many were in the bowl at the start?",
+      "ans": "5",
+      "part": "the bowl and the ones outside together"
+     }
+    ]
+   },
+   "materials": "{n} {things} | a bowl",
+   "setup": "{n} {things} in the bowl, counted together | child takes out {k}; what came out goes beside the bowl",
+   "ask": "ask only this: {q} | wait | ask: how do you know? | answer: {ans}; look at {part}",
+   "watch": [
+    {
+     "see": "says {ans}, points to the right part",
+     "means": "may listen for which part is asked about",
+     "next": "ask one of the other questions: still in, taken out, or at the start"
+    },
+    {
+     "see": "tells about another part",
+     "means": "may answer the question they expected",
+     "next": "say the question again, slowly, with a hand on {part}"
+    },
+    {
+     "see": "moves the things to find out",
+     "means": "a good way to work",
+     "next": "ask: could you tell without moving them?"
+    },
+    {
+     "see": "says all three numbers",
+     "means": "knows the story, not yet which number was asked for",
+     "next": "ask: which of those is for my question?"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "how-many-went-off",
+   "can": "gone",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "where": [
+      "behind your back",
+      "under a cushion",
+      "into a box with a lid"
+     ]
+    },
+    "rows": [
+     {
+      "n": 4,
+      "k": 1,
+      "r": 3
+     },
+     {
+      "n": 4,
+      "k": 3,
+      "r": 1
+     },
+     {
+      "n": 5,
+      "k": 2,
+      "r": 3
+     },
+     {
+      "n": 5,
+      "k": 3,
+      "r": 2
+     },
+     {
+      "n": 3,
+      "k": 1,
+      "r": 2
+     },
+     {
+      "n": 5,
+      "k": 1,
+      "r": 4
+     }
+    ]
+   },
+   "materials": "{n} rolled-up pairs of socks",
+   "setup": "{n} in a row | child counts them, then looks away",
+   "ask": "adult hides {k} {where} | say: look! how many went off to hide? | for the adult to know: {r} are left in the row | then bring them back and check | answer: {k}",
+   "watch": [
+    {
+     "see": "says {k}",
+     "means": "may work from what is left to what is gone",
+     "next": "swap: child hides some, adult works it out"
+    },
+    {
+     "see": "says {r}",
+     "means": "may be counting what can be seen",
+     "next": "say: yes, {r} are here; and there were {n}"
+    },
+    {
+     "see": "says {n}",
+     "means": "may remember the start",
+     "next": "hold up {n} fingers, touch one for each still here: how many fingers are left over?"
+    },
+    {
+     "see": "goes to look",
+     "means": "finding is the fun part",
+     "next": "say: a guess first, then go and look"
+    }
+   ],
+   "safety": "socks: nothing over a face"
+  },
+  {
+   "id": "your-story-i-act",
+   "can": "story",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "actors": [
+      "five socks as sleepy cats",
+      "five large blocks as cars in a garage",
+      "five of your fingers as birds on a branch"
+     ]
+    }
+   },
+   "materials": "{actors}",
+   "setup": "{actors}: all five there | adult moves them only as told",
+   "ask": "say: tell me a story in which some go away. I do just what you say | adult stops when the story stops | ask: how many are left at the end? | any story in which some go is right; the answer is what is left of five",
+   "watch": [
+    {
+     "see": "tells how many went, knows how many are left",
+     "means": "may see the same story behind different things",
+     "next": "ask for another story with the same end"
+    },
+    {
+     "see": "tells that some went, not how many",
+     "means": "a story does not need a number | taking away does",
+     "next": "adult holds still: how many shall go?"
+    },
+    {
+     "see": "more come, instead of going",
+     "means": "a story of adding | just as good",
+     "next": "act it; then: now some have to leave"
+    },
+    {
+     "see": "the story goes on and on",
+     "means": "the telling is the fun part",
+     "next": "listen to the end, then count who is still there"
+    }
+   ],
+   "safety": "socks and blocks too big to swallow"
+  }
+ ],
+ "left_out": {
+  "none left at all": "understanding-zero",
+  "minus sign and number sentences": "subtraction-within-10",
+  "comparing: how many more": "picture-graph-simple",
+  "food to take away": "whole grapes and nuts can choke; blocks and socks do the same job",
+  "starting with 4 and taking 2, on the cards": "went and stayed are the same number, so a mix-up would not show",
+  "any screen task": "no game for this yet"
+ }
+}

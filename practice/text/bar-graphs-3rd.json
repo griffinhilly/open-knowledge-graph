@@ -1,0 +1,133 @@
+{
+ "title": "Bar graphs with a scale",
+ "intro": "Your child is learning to read and draw bar graphs where one line stands for more than 1. When only some lines have a number, the child shares out the distance between two numbers to find what one line is worth.",
+ "errors": {
+  "counts-the-lines": {
+   "means": "Your child may be taking each line for 1.",
+   "next": "Say what the first line above 0 is worth, then count up by that."
+  },
+  "reads-the-wrong-bar": {
+   "means": "Your child may be slipping to the next bar.",
+   "next": "Put a finger on the name and go straight up."
+  },
+  "one-line-off": {
+   "means": "Your child may be slipping while going across from the top of the bar.",
+   "next": "Lay a ruler from the top of the bar to the numbers."
+  },
+  "adds-instead": {
+   "means": "Your child may be taking the numbers and adding them.",
+   "next": "Ask, \"What happens here?\" Act it out or draw it."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may have the idea, with a slip on the way.",
+   "next": "Work it out again and say each step."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be a guess.",
+   "next": "Do one together first."
+  },
+  "reads-one-bar": {
+   "means": "Your child may stop after the first number.",
+   "next": "Ask, \"And the other one?\""
+  }
+ },
+ "tasks": {
+  "steps-of-four-twenty-hundred": {
+   "title": "Read the bars",
+   "about": "This checks whether your child can read and compare bars when each line is worth 4, 20 or 100."
+  },
+  "what-is-one-line-worth": {
+   "title": "One step is worth",
+   "about": "This checks whether your child can find what one line is worth when not all lines have a number."
+  },
+  "two-graphs-one-truth": {
+   "title": "Two graphs, same numbers",
+   "materials": "You need squared paper and a pencil.",
+   "setup": "Before your child looks, draw two bar graphs of the same numbers: {n}. In the first, one square is worth {s}. In the second, one square is worth {b}. Write the steps at the side, starting at 0.",
+   "say": "Say, \"These come from two newspapers. Do they tell the same story or not? How can you find out?\" Your child writes the number for each bar. Ask, \"Why do they look so different? Which one would you print if you had little room?\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Reads the numbers on both sides before judging.",
+     "means": "Your child may know that the step makes the look.",
+     "next": "Ask, \"How high would the bars be with a step twice as large as the largest one here?\""
+    },
+    {
+     "see": "Says the higher bars mean more people or votes.",
+     "means": "Your child is trusting the look. Fifth graders in one study did this too.",
+     "next": "Put a finger on the top of one bar in each graph and ask, \"Which number is beside it?\""
+    },
+    {
+     "see": "Counts squares and gets two different numbers.",
+     "means": "Your child is leaving out what a square is worth.",
+     "next": "Ask, \"What is one square worth here? And there?\""
+    },
+    {
+     "see": "Says that one of the two is wrong.",
+     "means": "Your child may think there is only one right way to draw it.",
+     "next": "Check the three numbers one by one."
+    }
+   ]
+  },
+  "three-people-read-one-bar": {
+   "title": "Three people, one bar",
+   "materials": "You need paper and a pencil.",
+   "setup": "Draw one bar with a side where each line is worth {s}. The bar ends at {f}.",
+   "say": "Say, \"Three people read this bar. {x} Who is right?\" Then ask, \"What did each of the other two do?\" And, \"What is the one thing to look at before you read any bar?\" Answer: {a}. Look at the side first and ask what one line is worth.",
+   "watch": [
+    {
+     "see": "Finds the right one and explains the two others.",
+     "means": "Your child knows the usual slips from the inside.",
+     "next": "Ask your child to draw a bar and make up three answers for you."
+    },
+    {
+     "see": "Finds the right one, but not how the others came about.",
+     "means": "Your child reads well. Explaining is harder.",
+     "next": "Ask, \"Which numbers did they use? What did they do with them?\""
+    },
+    {
+     "see": "Agrees with the one who counted lines.",
+     "means": "Your child may not be looking at the side.",
+     "next": "Read the side together from the bottom, line by line."
+    },
+    {
+     "see": "Agrees with the other wrong answer.",
+     "means": "Your child has seen the numbers at the side, but not how far up the bar goes, or what a step is worth.",
+     "next": "Count up by the step, one line at a time. If the bar ends halfway, ask, \"How much is half a step?\""
+    }
+   ]
+  },
+  "large-numbers-of-your-own": {
+   "title": "Graph your own numbers",
+   "materials": "You need paper, squared if you have it, a pencil and a ruler.",
+   "setup": "Collect four numbers: {w}. To get them: {h}.",
+   "say": "Your child writes them in a table. Ask, \"How many squares high may the tallest bar be? So what must one square be worth?\" Your child chooses a step such as 5, 10, 20, 50 or 100, writes it at the side from 0 and draws the bars. Ask, \"What can people see at once? What can they no longer see?\" Then another person reads two of the bars. Do they get your child's numbers?",
+   "watch": [
+    {
+     "see": "Divides the largest number by the squares, then takes a round step a bit larger.",
+     "means": "Your child plans the side well.",
+     "next": "Ask, \"Why not take exactly what came out?\""
+    },
+    {
+     "see": "Takes a step that makes the bars tiny.",
+     "means": "The graph fits, but shows little.",
+     "next": "Ask, \"How much of the paper is empty? Could the step be smaller?\""
+    },
+    {
+     "see": "The reader gets other numbers.",
+     "means": "This may be rounding, or a slip at the side.",
+     "next": "Find out together whether the step is even and was read right."
+    },
+    {
+     "see": "Small numbers nearly vanish beside a large one.",
+     "means": "This happens with real numbers.",
+     "next": "Ask, \"Does the graph still tell the truth? What would help?\""
+    }
+   ],
+   "safety": "If you go outside, a grown-up comes along. Stay on the sidewalk."
+  }
+ },
+ "lines": {
+  "worth": "How much is one step worth? Tap one. Then tap the check mark.",
+  "worth.why": "Share the last number out over the steps. The steps must add up to it."
+ }
+}

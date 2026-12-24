@@ -1,0 +1,126 @@
+{
+ "title": "Instruments you blow",
+ "intro": "Some instruments sound when you blow, such as recorders, flutes, whistles, harmonicas and trumpets. Breath makes something shake, and your child is learning to steer the sound with it. A kazoo is different: you hum or say doo into it.",
+ "errors": {},
+ "tasks": {
+  "paper-in-the-wind": {
+   "title": "Move the paper",
+   "materials": "You need {paper}.",
+   "setup": "{place}. Your child breathes in through the nose first.",
+   "say": "\"Use your breath. Can you {aim}?\" Let your child watch the paper and try again. Then your child tells you which kind of breath to do.",
+   "watch": [
+    {
+     "see": "The paper moves the way you asked.",
+     "means": "Your child may be steering the breath.",
+     "next": "Ask for two in a row: a tiny breath, then a puff."
+    },
+    {
+     "see": "Gives one hard puff, whatever you asked for.",
+     "means": "Strong is often what blowing means at first.",
+     "next": "Blow very gently, as if to cool soup."
+    },
+    {
+     "see": "Breathes in, or puffs cheeks and no air comes.",
+     "means": "Blowing out on purpose may be new.",
+     "next": "Feel your breath on the back of a hand first."
+    },
+    {
+     "see": "Blows again and again.",
+     "means": "It is fun, and too much can make anyone dizzy.",
+     "next": "Take turns, so there is a rest."
+    }
+   ],
+   "safety": "Stop for a rest after three or four breaths, and stop if your child feels dizzy. Have nothing small on the table that could be breathed in.",
+   "values": {
+    "make it move for as long as one breath lasts": "make it move for one whole breath"
+   }
+  },
+  "mouth-wind": {
+   "title": "Make the wind",
+   "materials": "Your mouths.",
+   "setup": "Sit or stand together, with faces not too close.",
+   "say": "Make wind {how}. Do {a}, then {b}. Your child makes both. Then your child makes one and you guess which. Last, say, \"Buzz your lips like a horse.\" A trumpet player buzzes their lips into the trumpet.",
+   "watch": [
+    {
+     "see": "Makes two winds that sound clearly different.",
+     "means": "Your child may be using the breath to change the sound.",
+     "next": "Start as a breeze, grow to a storm and fade away."
+    },
+    {
+     "see": "Both come out the same.",
+     "means": "Your child may need to feel the difference.",
+     "next": "Put a hand in front of the mouth and feel a soft one, then a strong one."
+    },
+    {
+     "see": "Uses the voice and shouts for a storm.",
+     "means": "Voice is one way to be loud.",
+     "next": "Use only air, like blowing on a window."
+    },
+    {
+     "see": "Lips will not buzz.",
+     "means": "Many children need time for this.",
+     "next": "Say \"brrr\" and laugh together."
+    }
+   ],
+   "safety": "Take short turns with rests, and stop if your child feels dizzy. Do not blow into anyone's ears or face."
+  },
+  "paper-kazoo": {
+   "title": "Make a paper kazoo",
+   "materials": "A cardboard tube for each player, a piece of wax paper or baking paper, and tape.",
+   "setup": "Cover one end of the tube with the paper, pull it smooth and tape it down. Make a small hole in the side of the tube near the paper. Try it yourself. A hum or \"doo\" makes the paper buzz, and breath alone makes little or no buzz.",
+   "say": "\"First only blow into the open end. What happens?\" Then say, \"Now put your voice in.\" The sound to try is {sound}. Let your child feel the paper with a finger while it buzzes. Ask your child to show a friend or a toy how to make it work.",
+   "watch": [
+    {
+     "see": "Uses voice, and shows someone else to use voice.",
+     "means": "Your child may see that the hum does the work here.",
+     "next": "Try a high doo and a low doo."
+    },
+    {
+     "see": "Only blows, harder and harder.",
+     "means": "Blowing is a sensible first idea.",
+     "next": "Hum with lips closed, then hum into the tube."
+    },
+    {
+     "see": "Says doo, and the paper does not buzz.",
+     "means": "The paper may be loose or wet. Your child is not doing it wrong.",
+     "next": "Smooth the paper, or use a new piece."
+    },
+    {
+     "see": "Feels the paper and laughs, or pulls the finger away.",
+     "means": "Your child has noticed the shaking.",
+     "next": "Feel your own throats while you hum."
+    }
+   ],
+   "safety": "You make the hole. Give one tube each and do not share. Sit still, with no walking or running with a tube at the mouth. Keep tape and paper bits away from a child who mouths things."
+  },
+  "bottle-notes": {
+   "title": "Bottle notes",
+   "materials": "Two matching small bottles that only you blow, one more clean plastic bottle for each child, and water.",
+   "setup": "Fill them so you have {pair}. Practice before your child comes: blow across the top of each with your bottom lip at the rim, as if blowing over the edge. When you blow, the bottle with more water sounds higher. Tapping gives the opposite, so do not tap them in this game.",
+   "say": "Play both bottles, twice. Ask, \"Which one is {ask}?\" Your child can {give}. Then your child may try blowing across their own bottle. Getting a note is hard, and choosing by ear does not need it.",
+   "watch": [
+    {
+     "see": "Points to the right bottle, and again after they change places.",
+     "means": "Your child may be comparing by ear.",
+     "next": "Pour some water out and ask, \"What happens to the sound?\""
+    },
+    {
+     "see": "Says the fuller one is lower.",
+     "means": "Your child may be thinking of full and heavy, or may have the words the other way around.",
+     "next": "Sing each note together, with a hand high or low."
+    },
+    {
+     "see": "Blows into the bottle and gets no note.",
+     "means": "The breath has to go across the top.",
+     "next": "Hold the bottle and tilt it a little."
+    },
+    {
+     "see": "Gives up blowing.",
+     "means": "Many people need lots of tries.",
+     "next": "Let your child choose how much water goes in, and you play."
+    }
+   ],
+   "safety": "Give each person their own bottle, with no sharing. Plastic is for your child, and glass stays in adult hands only. Put caps out of reach. Rest after three or four breaths, and stop if anyone is dizzy. Wipe up spills and empty the bottles afterward."
+  }
+ }
+}

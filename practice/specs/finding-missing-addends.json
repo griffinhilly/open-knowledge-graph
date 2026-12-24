@@ -1,0 +1,415 @@
+{
+ "topic": "finding-missing-addends",
+ "understand": {
+  "need": "the total is known and one part is known; the other part is what is still needed",
+  "fit": "a number is right if it makes both sides the same, wherever the empty place is",
+  "ways": "counting up from the part you know, taking it off the total, and trying numbers out are all right ways",
+  "equals": "the equals sign says that both sides are the same number, not: write the answer here"
+ },
+ "can": {
+  "fetch": {
+   "claim": "transfer",
+   "does": "works out how many more are needed before fetching"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "tests a number and tells whether it is too many, too few or right"
+  },
+  "place": {
+   "claim": "produce",
+   "does": "finds a hidden number in any place of a sum"
+  },
+  "start": {
+   "claim": "explain",
+   "does": "works back to a number that was added to"
+  },
+  "written": {
+   "claim": "recognize",
+   "does": "picks the missing number in a written sum"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "picks one more or one less than the missing number",
+   "suggests": "may have counted the number it starts from, or lost one",
+   "next": "say the first number with a nod, then a finger for each number after it"
+  },
+  "adds-what-it-sees": {
+   "looks": "picks the two written numbers added together",
+   "suggests": "may add whatever numbers there are",
+   "next": "ask: which number is the total? can a part be bigger than that?"
+  },
+  "repeats-a-number": {
+   "looks": "picks a number that is already in the sum",
+   "suggests": "picked the number at the start: may not know yet what the question mark stands for | picked the total: may be saying where the count ended",
+   "next": "put it in: do the two parts make the total?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "only-one-trip",
+   "can": "fetch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "things": [
+      "spoons",
+      "socks",
+      "large blocks"
+     ]
+    },
+    "rows": [
+     {
+      "t": 8,
+      "a": 5,
+      "b": 3
+     },
+     {
+      "t": 9,
+      "a": 6,
+      "b": 3
+     },
+     {
+      "t": 7,
+      "a": 3,
+      "b": 4
+     },
+     {
+      "t": 10,
+      "a": 6,
+      "b": 4
+     },
+     {
+      "t": 11,
+      "a": 8,
+      "b": 3
+     },
+     {
+      "t": 12,
+      "a": 7,
+      "b": 5
+     }
+    ]
+   },
+   "materials": "{t} {things} and a few more of them | a basket or bag to carry them in | {a} lie here, the others wait in a place across the room",
+   "setup": "child counts the {a} | say: we need {t} {things} altogether",
+   "ask": "say: you may go just once. Bring as many as we still need, no more and no fewer | ask before child goes: how many will you bring? | child fetches them | then count: is it {t}? | answer: {b}",
+   "watch": [
+    {
+     "see": "works it out first, brings {b}",
+     "means": "may see the total as what is here and what is missing",
+     "next": "ask: what if we needed one more than {t}?"
+    },
+    {
+     "see": "counts up on fingers from {a} to {t}",
+     "means": "a good way",
+     "next": "ask: how did your fingers tell you when to stop?"
+    },
+    {
+     "see": "brings {t}",
+     "means": "may have kept the total in mind, not what is here already",
+     "next": "lay them out: how many do we have now? how many are too many?"
+    },
+    {
+     "see": "brings an armful",
+     "means": "may trust to luck",
+     "next": "count out what we need, put the others back, then: so how many was it?"
+    },
+    {
+     "see": "forgets the number on the way",
+     "means": "a number is hard to carry",
+     "next": "carry it on fingers"
+    }
+   ],
+   "safety": "small objects are a choking risk under 3 or if child mouths things | use things too big to swallow | clear way to walk, no running with spoons"
+  },
+  {
+   "id": "try-toys-number",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 8,
+      "t": 13,
+      "says": 13,
+      "sum": 21,
+      "verdict": "too many",
+      "b": 5
+     },
+     {
+      "a": 6,
+      "t": 10,
+      "says": 3,
+      "sum": 9,
+      "verdict": "too few",
+      "b": 4
+     },
+     {
+      "a": 7,
+      "t": 11,
+      "says": 4,
+      "sum": 11,
+      "verdict": "just right",
+      "b": 4
+     },
+     {
+      "a": 5,
+      "t": 12,
+      "says": 12,
+      "sum": 17,
+      "verdict": "too many",
+      "b": 7
+     },
+     {
+      "a": 9,
+      "t": 12,
+      "says": 3,
+      "sum": 12,
+      "verdict": "just right",
+      "b": 3
+     },
+     {
+      "a": 6,
+      "t": 14,
+      "says": 6,
+      "sum": 12,
+      "verdict": "too few",
+      "b": 8
+     }
+    ]
+   },
+   "materials": "a soft toy | paper, crayon",
+   "setup": "draw {a} dots in a row | write beside them: {a} + ? = {t} | read it: {a}, and how many more, make {t}?",
+   "ask": "Toy says: {says} | ask: let us try Toy's number. Is it too many, too few or just right? how can we find out? | child draws dots on to the row, one at a time; stops at the number Toy said, or when it is clear | answer: {verdict}; {a} and {says} are {sum}; it should be {b}",
+   "watch": [
+    {
+     "see": "tells before drawing whether it can be right",
+     "means": "may weigh the parts against the total",
+     "next": "ask: how did you know without drawing?"
+    },
+    {
+     "see": "draws and counts, then tells",
+     "means": "testing is a right way",
+     "next": "ask: how can you be sure now?"
+    },
+    {
+     "see": "always says that Toy is wrong",
+     "means": "Toy is often wrong in games",
+     "next": "say: Toy is right some of the time; test it"
+    },
+    {
+     "see": "says that Toy is right without testing, cannot say why",
+     "means": "may trust Toy",
+     "next": "ask: how many dots will there be with Toy's number? draw them"
+    },
+    {
+     "see": "counts only the new dots",
+     "means": "may leave out the {a} that were there already",
+     "next": "ring the {a}: these count too; now all of them"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "number-under-the-cup",
+   "can": "place",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "eq": "5 + [cup] = 8",
+      "n": 3,
+      "x": 5,
+      "t": 8,
+      "lure": 13
+     },
+     {
+      "eq": "[cup] + 4 = 9",
+      "n": 5,
+      "x": 4,
+      "t": 9,
+      "lure": 13
+     },
+     {
+      "eq": "9 = 6 + [cup]",
+      "n": 3,
+      "x": 6,
+      "t": 9,
+      "lure": 15
+     },
+     {
+      "eq": "7 + [cup] = 12",
+      "n": 5,
+      "x": 7,
+      "t": 12,
+      "lure": 19
+     },
+     {
+      "eq": "11 = [cup] + 3",
+      "n": 8,
+      "x": 3,
+      "t": 11,
+      "lure": 14
+     },
+     {
+      "eq": "[cup] + 2 = 10",
+      "n": 8,
+      "x": 2,
+      "t": 10,
+      "lure": 12
+     }
+    ]
+   },
+   "materials": "paper, crayon | a small slip of paper | a paper cup",
+   "setup": "write big, with a gap where the cup goes: {eq} | while child looks away: write {n} on the slip, lay it in the gap, cup over it | read it aloud, and say: something, for the cup",
+   "ask": "ask: which number is under the cup? how did you find out? | child tells, then lifts the cup | read it all together: is it the same number on both sides? | answer: {n} | then child hides a number for you",
+   "watch": [
+    {
+     "see": "says {n}, tells how",
+     "means": "may see which part is missing, wherever the cup stands",
+     "next": "ask: could we put the cup over another number? how would you find that one?"
+    },
+    {
+     "see": "counts up, takes away, or tries numbers",
+     "means": "all three are right ways",
+     "next": "ask: do you know another way?"
+    },
+    {
+     "see": "says {lure}",
+     "means": "may add the two numbers that can be seen",
+     "next": "say: {t} is all of it; can one part be more than that?"
+    },
+    {
+     "see": "says {x} or {t}",
+     "means": "may read out a number that is there",
+     "next": "ask: this one we see; which one is hiding?"
+    },
+    {
+     "see": "says that it is written the wrong way",
+     "means": "the total may come first, and the empty place may come first too",
+     "next": "read it as: this is the same as that; act it out with fingers"
+    }
+   ],
+   "safety": "slip of paper: not in the mouth | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "my-secret-number",
+   "can": "start",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": 6,
+      "p": 3,
+      "t": 9,
+      "u": 12
+     },
+     {
+      "s": 7,
+      "p": 4,
+      "t": 11,
+      "u": 15
+     },
+     {
+      "s": 8,
+      "p": 2,
+      "t": 10,
+      "u": 12
+     },
+     {
+      "s": 5,
+      "p": 3,
+      "t": 8,
+      "u": 11
+     },
+     {
+      "s": 9,
+      "p": 3,
+      "t": 12,
+      "u": 15
+     },
+     {
+      "s": 7,
+      "p": 5,
+      "t": 12,
+      "u": 17
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "anywhere, by voice only | child may use fingers",
+   "ask": "say: I have a secret number. I add {p} to it. Now I have {t} | ask: what was my secret number? how did you find out? | answer: {s}; one way: take {p} off {t}; another: what goes with {p} to make {t}? | then child has a secret number for you; tell aloud how you find it",
+   "watch": [
+    {
+     "see": "says {s}, tells how",
+     "means": "may go back from the end to the start",
+     "next": "ask: what if I had taken {p} away instead and still had {t}?"
+    },
+    {
+     "see": "tries a number, adds {p}, tries again",
+     "means": "a good way",
+     "next": "ask: was that one too big or too small?"
+    },
+    {
+     "see": "says {u}",
+     "means": "may add because the story says: add",
+     "next": "test it: {u}, and {p} more, is that {t}?"
+    },
+    {
+     "see": "tells you the secret number at once when it is child's turn",
+     "means": "secrets are hard to keep",
+     "next": "whisper it to a toy first"
+    },
+    {
+     "see": "loses the numbers",
+     "means": "three things to hold in mind",
+     "next": "say it again, show {p} on fingers"
+    }
+   ],
+   "safety": "when walking: hold hands near streets"
+  },
+  {
+   "id": "and-how-many-more",
+   "can": "written",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sumPick",
+   "params": {
+    "kinds": [
+     "missing"
+    ],
+    "min": 8,
+    "max": 15
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "partners of ten and of twenty": "number-bonds-to-10 and number-bonds-to-20",
+  "which number in a story is everybody": "part-part-whole-model-1st, everybody-or-a-part",
+  "giving back what was taken": "separating-sets-pre-subtraction, bring-them-back",
+  "a true scale for both sides": "needs a balance and equal weights, which few homes have"
+ }
+}

@@ -1,0 +1,281 @@
+{
+ "topic": "body-painting-and-face-painting",
+ "understand": {
+  "skin": "only paint made for faces or bodies stays on skin; a grown-up reads the label",
+  "yes-no": "your skin, your choice: a person may say no, or stop, at any time",
+  "few": "a few marks can be enough to suggest an animal or a character",
+  "moves": "a picture on a body moves when the body moves"
+ },
+ "can": {
+  "where": {
+   "claim": "recognize",
+   "does": "says which things may go on a face, and to ask a grown-up first"
+  },
+  "paint": {
+   "claim": "produce",
+   "does": "paints on own skin, with water or skin paint"
+  },
+  "ask": {
+   "claim": "produce",
+   "does": "asks before painting someone, and goes by the answer"
+  },
+  "few": {
+   "claim": "produce",
+   "does": "chooses a few marks to suggest a character"
+  },
+  "moves": {
+   "claim": "explain",
+   "does": "finds out how moving changes a picture on skin"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "water-picture",
+   "can": "paint",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "the back of your hand",
+      "your arm, from the wrist to the elbow",
+      "your knee"
+     ]
+    }
+   },
+   "materials": "a clean, soft brush never used for art paint | a cup with a little plain water",
+   "setup": "sleeve rolled up | dry towel near",
+   "ask": "say: you can paint with just water. what goes on {place}? | child paints on own skin | then: look at it shine. watch what happens to it",
+   "watch": [
+    {
+     "see": "paints slowly and watches the wet line",
+     "means": "looking and feeling at once",
+     "next": "ask: what does the brush feel like there?"
+    },
+    {
+     "see": "says it has gone",
+     "means": "the water dried",
+     "next": "ask: where shall the next one go?"
+    },
+    {
+     "see": "says it tickles, or stops",
+     "means": "skin feels a brush strongly",
+     "next": "try a fingertip dipped in water, or stop"
+    },
+    {
+     "see": "wants to paint you",
+     "means": "a good moment for asking first",
+     "next": "say: ask me where"
+    }
+   ],
+   "safety": "water: only a little in the cup, stay close, empty it after | brush: sit down to use it, not in the mouth, not near eyes | cuts, rash or sore skin: leave that place out"
+  },
+  {
+   "id": "ask-me-first",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "answer": [
+      "yes, on my hand, but not on my arm",
+      "no, thank you, not today",
+      "yes, just one line, then stop"
+     ]
+    }
+   },
+   "materials": "a clean, soft brush never used for art paint | a cup with a little plain water",
+   "setup": "your arm bare to the elbow | then swap, and you ask child",
+   "ask": "say: you can paint on me with water, if you ask me first | when child asks, answer: {answer} | then swap: you ask, child answers, and you do just what the answer says | a no needs no reason",
+   "watch": [
+    {
+     "see": "asks, hears the answer and goes by it",
+     "means": "asking and listening went together",
+     "next": "ask back, and let child say yes or no"
+    },
+    {
+     "see": "starts painting without asking",
+     "means": "the brush was too tempting",
+     "next": "move your arm back kindly: ask me first"
+    },
+    {
+     "see": "goes on after your no, or past your limit",
+     "means": "stopping is hard in the middle of fun",
+     "next": "say: I said no more; put the brush down together"
+    },
+    {
+     "see": "says no when you ask",
+     "means": "a clear answer",
+     "next": "say: okay; and do not ask again today"
+    }
+   ],
+   "safety": "hands, arms and knees only | water: only a little in the cup, stay close, empty it after | brush: sit down to use it, not in the mouth, not near eyes | cuts, rash or sore skin: leave that place out | never paint a child who has said no, even in play"
+  },
+  {
+   "id": "where-may-this-go",
+   "can": "where",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a washable marker",
+      "answer": "paper; the ink is not made for faces, even if it washes off"
+     },
+     {
+      "thing": "a pot of washable finger paint",
+      "answer": "paper; hands may touch it while painting, then wash; not on a face"
+     },
+     {
+      "thing": "a stick or pot whose label says face paint",
+      "answer": "a face or paper, but only after a grown-up has read the label and tried a dab on an arm; not on the face of a child under 3"
+     }
+    ]
+   },
+   "materials": "{thing}, closed",
+   "setup": "hold it up | the lid stays on",
+   "ask": "ask: where may this go: on paper, or on a face? how could we find out? | answer: {answer} | read the label aloud: what does it say it is for? | always: ask a grown-up before anything goes on a face",
+   "watch": [
+    {
+     "see": "says to ask, or to look at the label",
+     "means": "may know that you cannot tell by looking",
+     "next": "ask: what would you do if a friend held it out to you?"
+    },
+    {
+     "see": "picks the right place but gives no reason",
+     "means": "may be a lucky guess, there are only two",
+     "next": "read the label together, then try another thing"
+    },
+    {
+     "see": "says it can go on a face because it washes off",
+     "means": "washing off paper or clothes is not the same as made for skin",
+     "next": "point to the label: does it say face?"
+    },
+    {
+     "see": "says paint may go on hands",
+     "means": "true for finger paint while painting; it is washed off after",
+     "next": "ask: and on a face?"
+    }
+   ],
+   "safety": "child does not open it | no art paint, marker or craft glitter on a face"
+  },
+  {
+   "id": "three-marks",
+   "can": "few",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "a cat",
+      "a bee",
+      "a robot",
+      "a tree in the wind"
+     ]
+    }
+   },
+   "materials": "paper with a big empty face shape drawn on it | crayons",
+   "setup": "a mirror helps, but is not needed",
+   "ask": "say: this face wants to be {who}. you get three marks. what will you draw? | wait | then: act it with your own face or body. how does {who} move?",
+   "watch": [
+    {
+     "see": "chooses marks and tells what they are",
+     "means": "may be thinking about what stands out",
+     "next": "ask: which one mark would you keep?"
+    },
+    {
+     "see": "uses many more than three",
+     "means": "the drawing has taken over",
+     "next": "fine; ask: which marks matter most?"
+    },
+    {
+     "see": "cannot think of a mark",
+     "means": "may need the thing in mind first",
+     "next": "act it together, then ask: how could you tell it was {who}?"
+    },
+    {
+     "see": "wants it on their own face at once",
+     "means": "drawing on paper is not the same thing",
+     "next": "plan it on paper today; paint on another day with proper face paint"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "picture-that-moves",
+   "can": "moves",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "design": "a little flower in the palm of the hand",
+      "move": "close your hand slowly and open it",
+      "happens": "the flower hides, then comes out again"
+     },
+     {
+      "design": "a thin snake along the inside of the arm, across the elbow",
+      "move": "bend and stretch your arm",
+      "happens": "the middle folds up and hides, then the snake is long again"
+     },
+     {
+      "design": "a small dot on the back of each finger",
+      "move": "wiggle your fingers one at a time",
+      "happens": "the dots dance; the hand does the moving"
+     }
+    ]
+   },
+   "materials": "face or body paint whose label says it is for skin | a soft, clean brush | a wet cloth, mild soap",
+   "setup": "a few days before: put a dab on child's arm and look at it for a couple of days; any redness, itch or swelling means do not use it | first ask child whether and where | you paint {design}, small and quick, or child paints it | let it dry fully before moving",
+   "ask": "ask: what will happen to it if you {move}? | try it | ask: what did it do? | answer: {happens}",
+   "watch": [
+    {
+     "see": "guesses, moves and tells what changed",
+     "means": "may see that skin folds and stretches",
+     "next": "ask: where could we put one that does not move much?"
+    },
+    {
+     "see": "moves at once without guessing",
+     "means": "trying is a good way to find out",
+     "next": "ask: can you make it do that again, slowly?"
+    },
+    {
+     "see": "pulls the hand away or wants it off",
+     "means": "had enough; that is an answer",
+     "next": "stop, and wash it off gently together"
+    },
+    {
+     "see": "asks for one on the face",
+     "means": "a cheek needs the same test and the same yes, and a child of 3 or older",
+     "next": "3 or older: small, on a cheek, away from eyes and mouth | under 3: a hand or arm instead"
+    }
+   ],
+   "safety": "skin paint only: read the label, follow its age, check the date, throw it away if it smells bad | no markers, no art paint, no craft glitter | never near eyes, mouth or on sore skin | own clean brush for each person | any itch, sting or redness: wash off at once | wash off before bed | under 3: no paint on the face | child who sucks fingers or mouths things: paint the arm, not the hand"
+  }
+ ],
+ "left_out": {
+  "any score for the design": "there is no correct one",
+  "sitting still": "quick and small is better than still",
+  "copying designs that belong to a ceremony or a people": "some have special meaning; make up your own",
+  "a screen task": "the skin and the choice are the point",
+  "homemade skin paint": "also needs a skin test, and recipes differ"
+ }
+}

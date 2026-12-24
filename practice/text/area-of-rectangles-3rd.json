@@ -1,0 +1,121 @@
+{
+ "title": "Area of rectangles",
+ "intro": "Your child is learning that length × width counts squares: so many in a row, and so many rows. Area is told in squares, such as square inches or square centimeters.",
+ "errors": {
+  "goes-around-instead": {
+   "means": "Your child may be mixing up area and perimeter, the way around.",
+   "next": "Draw the rows of squares in the rectangle, then count them."
+  },
+  "adds-two-sides": {
+   "means": "Your child may be adding the two numbers in sight, so 5 by 3 gives 8.",
+   "next": "Ask, \"Do we want the squares inside or the way around?\" Then do only that."
+  },
+  "one-row-off": {
+   "means": "Your child may be slipping in the times table.",
+   "next": "Start from a fact your child knows and add one row."
+  },
+  "fills-it-instead": {
+   "means": "Your child may be multiplying without reading the question.",
+   "next": "Run a finger along the edge, once around. That is what we want."
+  },
+  "counts-corners-once": {
+   "means": "Your child may be slipping while adding the four sides.",
+   "next": "Write all four sides, then add."
+  }
+ },
+ "tasks": {
+  "two-sides-one-area": {
+   "title": "Two sides, one area",
+   "about": "This checks whether your child can find the area from two sides, with no squares drawn."
+  },
+  "area-or-the-way-around": {
+   "title": "Inside or around",
+   "about": "This checks whether your child can do what is asked: the area or the way around."
+  },
+  "measure-something-real": {
+   "title": "Measure something real",
+   "materials": "A ruler or tape measure, {th}, paper and a pencil.",
+   "setup": "Choose what to measure: {th}. A help for guessing: {s}.",
+   "say": "First ask, \"How many such squares would cover it?\" Write the guess down. Then ask, \"Which two sides do you have to measure?\" Measure them to the nearest whole {o} and work it out. Ask, \"What does the number count? How close was your guess?\" Answer: long side × short side, in square {u}.",
+   "watch": [
+    {
+     "see": "Measures two sides that meet at a corner, multiplies and says square {u}.",
+     "means": "Your child may know what the number counts.",
+     "next": "Ask, \"How could you check it a second way?\""
+    },
+    {
+     "see": "Measures all four sides and adds.",
+     "means": "Your child found the way around.",
+     "next": "Ask, \"Would that many squares cover it?\""
+    },
+    {
+     "see": "Says only {u}.",
+     "means": "The number is fine. That unit is the one for lengths.",
+     "next": "Draw a line one {o} long, and beside it a square with sides of one {o}."
+    },
+    {
+     "see": "Finds a side that does not come out in whole {u}.",
+     "means": "That is normal.",
+     "next": "Say \"about\" and take the nearest one."
+    }
+   ],
+   "safety": "A metal tape measure can snap back, so the grown-up lets it in slowly. No climbing on furniture."
+  },
+  "which-one-is-larger": {
+   "title": "Which garden is larger?",
+   "materials": "Squared paper and a pencil.",
+   "setup": "Draw two rectangles on squared paper: the first {a} squares, the second {b} squares.",
+   "say": "\"These are two gardens.\" Before any counting, ask, \"Which one has more room to plant?\" Then find out. Ask, \"Which one needs the longer fence? What do you notice?\" Answer: the areas are {x} and {y} squares, so the {big} has more room. The ways around are {p} and {q}, so the {f} needs the longer fence.",
+   "watch": [
+    {
+     "see": "Works out both and says that you cannot tell the room from the length or the fence.",
+     "means": "Your child may be keeping area and the way around apart.",
+     "next": "Say, \"Draw one with the same way around as the longer fence, and even more room.\""
+    },
+    {
+     "see": "Goes by the longest side.",
+     "means": "Your child may be judging by length. In one version that comes out right by luck.",
+     "next": "Count the squares in both together."
+    },
+    {
+     "see": "Works out the fence and takes it for the room.",
+     "means": "Your child may be mixing up the two.",
+     "next": "Color the inside of one and trace the edge of the other."
+    },
+    {
+     "see": "Sees it at a glance and is right.",
+     "means": "It may be luck.",
+     "next": "Ask, \"How can you be sure?\""
+    }
+   ]
+  },
+  "twice-as-long": {
+   "title": "Twice as long",
+   "materials": "Squared paper and a pencil.",
+   "setup": "Draw a rectangle {a} by {b} squares, with area {A}. Leave room beside and below it.",
+   "say": "Ask, \"What happens to the area if one side is twice as long?\" Your child guesses, draws and checks. Then ask, \"What if both sides are twice as long?\" Ask for a guess first. Ask, \"Why is that more than twice as much?\" Answer: one side doubled gives {B}. Both sides doubled give {C}, four times {A}: the first rectangle fits in four times.",
+   "watch": [
+    {
+     "see": "Sees the first rectangle four times in the big one.",
+     "means": "Your child may see what doubling both sides does.",
+     "next": "Ask, \"And if both sides were three times as long?\""
+    },
+    {
+     "see": "Says that both sides doubled gives {B}.",
+     "means": "That is the usual first guess.",
+     "next": "Draw the first rectangle into the big one and ask, \"How often does it fit?\""
+    },
+    {
+     "see": "Works it out with × only.",
+     "means": "That is right.",
+     "next": "Ask, \"Where can you see that in the drawing?\""
+    },
+    {
+     "see": "Adds 2 to each side.",
+     "means": "Your child may hear twice as plus 2.",
+     "next": "Lay the side down two times, end to end."
+    }
+   ]
+  }
+ }
+}

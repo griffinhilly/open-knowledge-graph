@@ -1,0 +1,11 @@
+{
+ "id": "simple-ab-patterns",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"No — a true AB pattern uses exactly two alternating items; this uses three different shapes\"",
+   "new": "    - \"No — an AB pattern has only two items; this has three\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

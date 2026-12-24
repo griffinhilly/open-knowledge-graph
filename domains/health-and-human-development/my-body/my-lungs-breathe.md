@@ -20,13 +20,27 @@ status: validated
 # My Lungs Breathe
 
 ## Core Idea
-Your lungs are two spongy organs in your chest that bring air into your body. When you breathe in, your lungs fill with air and take in oxygen. When you breathe out, they push out a waste gas called carbon dioxide.
+Your lungs are two spongy organs in your chest that bring air into your body. When you breathe in, your lungs fill with air and take in oxygen. The air you breathe out holds less oxygen and more of a waste gas, carbon dioxide.
 
 ## How It's Best Learned
-Have children take deep breaths and feel their chest and belly expand and contract. Blow up a balloon to show how lungs inflate. Count breaths per minute at rest and after exercise. Place a hand on the chest and a hand on the belly to feel both move during breathing.
+Do not use balloons as pretend lungs: they can choke a child under 8.
+
+First, have your child put their hands on their lower ribs and take one ordinary breath. The chest gets wider.
+
+Next, take a clean, dry squeeze bottle that held food or drink. Squeeze it flat, hold a thin strip of tissue at the hole and let go. The bottle gets bigger, air goes in and the tissue is pulled toward the hole. Nobody blows into the bottle or sucks on it. Never use a bottle from a cleaning product or squirt it at a face. Tissue and cap are not for a child under 3 or one who mouths things.
+
+Then put a paper strip round the lower ribs, over a thin shirt, snug but not tight and never round the neck. Your child holds the ends, not taped or tied, so they slide freely. Mark where the ends meet, breathing out and breathing in, and look only at the gap.
+
+Last, your child counts their own breaths for 30 seconds, then you count while they read.
+
+Take a few breaths at a time and stop if dizzy. Never hold the breath as a contest or for as long as you can, above all not in or near water: a person can pass out without warning.
 
 ## Common Misconceptions
-Children sometimes think they breathe in "good air" and breathe out "bad air," which is partially right but oversimplified — they breathe out mostly the same air, just with more carbon dioxide and less oxygen. Some children think they only have one lung. Others think holding their breath is dangerous, when holding it briefly is harmless.
+- Your child says we breathe in good air and out bad air. Explain that most of it is the same air, with somewhat less oxygen and more carbon dioxide.
+- Your child says there is one lung. There are two, and the left is a little smaller to leave room for the heart.
+- Your child says air pushes the chest out. Show that a muscle under the lungs makes the chest bigger first, and then air flows in.
+- Your child says the air goes into the belly. Say that the belly moves because that muscle pushes down.
+- Your child asks about holding the breath. We do it for a moment when we talk or swallow. Never do it as a contest or for as long as you can, above all not in or near water, where a person can pass out without warning.
 
 ## Questions
 
@@ -41,10 +55,10 @@ Children sometimes think they breathe in "good air" and breathe out "bad air," w
   answer: 1
   explanation: "When you breathe in, your lungs pull oxygen out of the air. Oxygen is a gas that your body needs to turn food into energy. Without oxygen, your cells cannot do their jobs. That is why breathing is so important — it is how your body gets this essential gas."
 
-- question: "You have three lungs."
+- question: "Air pushes your chest open when you breathe in."
   type: true-false
   answer: false
-  explanation: "You have two lungs — one on the left side of your chest and one on the right. The left lung is slightly smaller than the right one to make room for your heart. Together, they work to bring oxygen in and push carbon dioxide out every time you breathe."
+  explanation: "A muscle under your lungs pulls down and your chest gets bigger first. Then air flows in."
 
 - question: "What happens to the air you breathe out? How is it different from the air you breathe in?"
   type: short-answer
@@ -54,8 +68,8 @@ Children sometimes think they breathe in "good air" and breathe out "bad air," w
 
 ## Explainer
 
-Take a deep breath right now. Feel your chest rise? That is your lungs filling up with air. You have two lungs inside your chest, one on each side, protected by your rib cage. They are spongy and stretchy, kind of like balloons. When you breathe in, they expand and fill with air. When you breathe out, they shrink back down and push air out.
+Take a deep breath right now. Feel your chest rise? Muscles are making it bigger, and then air flows in. You have two lungs inside your chest, one on each side, protected by your rib cage. They are spongy and stretchy, like a sponge with very many tiny air sacs. A big flat muscle under your lungs, the diaphragm, pulls down, your chest gets bigger, and air flows in. The air comes in through your nose, which warms it, and goes down a tube called the windpipe. At the top of the windpipe is your voice box, where two folds buzz when you talk. The food pipe is another tube, behind the windpipe, and it goes to your stomach. When the muscle relaxes, your chest gets smaller and air flows out.
 
-But your lungs do not just hold air — they work like a filter. The air you breathe in contains a gas called oxygen, which your body needs to survive. Inside your lungs, oxygen passes from the air into your blood. Your heart then pumps that oxygen-rich blood to every cell in your body. At the same time, your cells send back a waste gas called carbon dioxide, which they do not need anymore. The blood carries carbon dioxide back to your lungs, and you breathe it out. In with oxygen, out with carbon dioxide — this exchange happens with every single breath.
+But your lungs do not only hold air. They are a place for a swap between air and blood. The air you breathe in contains a gas called oxygen, which your body needs to survive. Inside your lungs, oxygen passes from the air into your blood. Your heart then pumps that oxygen-rich blood to every cell in your body. At the same time, your cells send back a waste gas called carbon dioxide, which they do not need anymore. The blood carries carbon dioxide back to your lungs, and you breathe it out. In with oxygen, out with carbon dioxide — this exchange happens with every single breath.
 
-You breathe about 15 to 20 times per minute without even thinking about it. When you exercise, that number goes up because your muscles need more oxygen. When you sleep, it slows down because your body is resting. Breathing is one of those things your body does automatically — you do not have to remind yourself to do it. But you can control it too: you can take a slow, deep breath on purpose, hold it for a moment, and let it out slowly. This is why deep breathing is so good at calming you down — you are taking control of something your body usually handles on its own, and it tells your whole body to relax.
+Children often breathe a little faster than grown-ups, who breathe about 12 to 20 times a minute at rest, without thinking about it. The number changes all day long. When you exercise, that number goes up because your muscles need more oxygen. When you sleep, it slows down because your body is resting. Breathing is one of those things your body does automatically — you do not have to remind yourself to do it. But you can control it too: you can take a slow breath on purpose and let it out slowly. Many people find that slow breathing helps them feel calmer, though not everyone and not every time. You cannot switch breathing off, because your brain takes over again. Never hold your breath as a contest or for as long as you can, above all not in or near water, and never breathe fast before going under: people pass out there and drown.

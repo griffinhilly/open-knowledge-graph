@@ -21,13 +21,23 @@ status: validated
 # Finding Area by Counting Unit Squares
 
 ## Core Idea
-Area is the space a shape covers, measured in unit squares. A 3-by-4 rectangle covers 12 unit squares, so its area is 12 square units. Counting or multiplying rows by columns gives area.
+Area is the space a shape covers, measured in unit squares. A 3-by-4 rectangle covers 12 unit squares, so its area is 12 square units. Counting the squares gives the area of any shape made of them. For a rectangle, rows times columns gives the same number faster.
 
 ## How It's Best Learned
-Use grid paper and count squares directly. See how multiplication relates to area.
+1. Cut paper squares of one size, using blunt scissors while sitting down, or use squared paper. Paper squares are a choking risk for a child under 3 or one who mouths things.
+2. Cover an index card or an envelope with the squares. Leave no gaps, and put none on top of another. Count them. That is the area, in squares. With 1-inch squares, a 3 by 5 inch index card comes out even, at 15. On other things a strip may be left over, so say about how many squares.
+3. On squared paper, draw a rectangle 4 squares long and 3 tall. Count one row: 4. Count the rows: 3. Add 4 and 4 and 4 to get 12 squares.
+4. Draw another rectangle. Say its area before you count, then count to check.
+5. Use 12 squares to build other rectangles. The area stays 12, but the way around changes.
+
+If you are stuck, color one row at a time and write the total so far at its end: 4, 8, 12. If you counted only the squares at the edge, color every square inside while you count.
 
 ## Common Misconceptions
-Confusing area with perimeter; counting only the border; misunderstanding unit squares.
+- You count the way around when asked for the area. Ask yourself: do I cover it or walk around it?
+- You count only the squares along the edge. Color all the squares inside, row by row.
+- You add the two sides, so 4 and 3 make 7. Draw the rows: 3 rows of 4 make 12.
+- You leave gaps or let squares overlap. Cover every spot once.
+- You write 12 units. Say 12 square units, because you counted squares.
 
 ## Questions
 
@@ -38,7 +48,7 @@ Confusing area with perimeter; counting only the border; misunderstanding unit s
     - "14 square units — add all four sides (4+3+4+3)"
     - "7 square units — add length plus width"
     - "12 square units — count all unit squares inside the rectangle"
-    - "12 units — count the squares but use length units"
+    - "12 units — count the squares, but measure them as a length"
   answer: 2
   explanation: "Area is found by counting all unit squares inside the shape: 3 rows of 4 = 12. Option A (14) computes the perimeter, not the area. Option B (7) confuses area with half the perimeter. Option D gets the count right but uses the wrong unit — area must always be expressed in *square* units because you are covering a two-dimensional surface."
 
@@ -46,7 +56,7 @@ Confusing area with perimeter; counting only the border; misunderstanding unit s
   type: multiple-choice
   options:
     - "Yes — if the perimeters are equal, the areas must be equal"
-    - "No — a 1×5 rectangle has perimeter 12 and area 5; a 2×4 rectangle also has perimeter 12 but area 8"
+    - "No — 1×5 and 2×4 both have perimeter 12, but areas 5 and 8"
     - "Yes — perimeter and area are always proportional"
     - "No — but only for very large rectangles"
   answer: 1

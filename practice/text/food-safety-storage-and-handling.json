@@ -1,0 +1,169 @@
+{
+ "title": "Keeping food fresh and safe",
+ "intro": "Your learner is finding out where food goes, how long it keeps, and why the clock tells more than the nose.",
+ "errors": {
+  "trusts-heat-or-nose": {
+   "means": "Your learner may trust the smell, or think that boiling makes all well again.",
+   "next": "Ask, \"How many hours was it warm?\" The clock decides, not the nose."
+  },
+  "trusts-the-cold": {
+   "means": "Your learner may think cold stops everything.",
+   "next": "Say, \"Cold slows germs. It does not stop them.\" Cooked leftovers keep 3 to 4 days."
+  },
+  "afraid-of-all-food": {
+   "means": "Your learner may be careful with everything, or may be guessing.",
+   "next": "Ask, \"Does it need the cold? Was it in the cold? For how long?\""
+  }
+ },
+ "tasks": {
+  "keep-it-or-bin-it": {
+   "title": "Keep it or throw it out",
+   "about": "This checks whether your learner can tell which food is still safe to eat or put away."
+  },
+  "a-place-for-each": {
+   "title": "A place for each",
+   "materials": "Paper, a pencil and four slips of paper.",
+   "setup": "Draw a refrigerator: three shelves, a door and a small counter beside it. Write a food on a slip: {food}. No real food is needed.",
+   "say": "Say, \"You are the boss of this refrigerator. Where does it go? What could go wrong in another place?\" One good answer: {place}. Then make slips for a salad and a cake, and ask, \"Where are they safe? Why?\"",
+   "watch": [
+    {
+     "see": "Gives a reason with drips, cold or time.",
+     "means": "Your child may be thinking about how germs travel.",
+     "next": "Ask, \"Which food in here is eaten raw? Is it safe where it is?\""
+    },
+    {
+     "see": "Goes by free space.",
+     "means": "That is how most of us do it.",
+     "next": "Ask, \"What if it leaks?\""
+    },
+    {
+     "see": "Picks another place, with a good reason.",
+     "means": "Refrigerators differ.",
+     "next": "Say, \"Right. What counts is no drips on other food, and cold enough.\""
+    }
+   ],
+   "safety": "This is paper only. A grown-up handles raw meat and raw eggs."
+  },
+  "cool-it-fast": {
+   "title": "Cool it fast",
+   "materials": "A tall plastic cup, a wide flat plastic dish, lukewarm water, a measuring cup and a clock.",
+   "setup": "This is a model: lukewarm water plays {food}. Pour one cup of it into the tall cup and one cup into the flat dish. Put both into the refrigerator for 20 minutes.",
+   "say": "Ask first, \"Which cools sooner, deep or flat? Why?\" After 20 minutes dip a clean finger into each. Then ask, \"What would you tell a grown-up who has {food} left over?\" One good answer: {how}. It goes into the cold within {limit}.",
+   "watch": [
+    {
+     "see": "Says the flat one has more cold air round it.",
+     "means": "Your learner may see that heat leaves from the outside.",
+     "next": "Ask, \"What if there were only one deep pot?\" A grown-up divides it into small boxes."
+    },
+    {
+     "see": "Wants food to be quite cold before it goes in.",
+     "means": "That is an old rule from other times.",
+     "next": "Say, \"Small, flat amounts can go in while still warm.\""
+    },
+    {
+     "see": "Feels no difference.",
+     "means": "The water was hardly warm, or the time was short.",
+     "next": "Wait 10 more minutes and feel again."
+    }
+   ],
+   "safety": "Use lukewarm water only, never hot, and plastic, not glass. Empty both at once after and wipe up spills. A grown-up pours and carries real hot food."
+  },
+  "write-the-last-day": {
+   "title": "Write the last day",
+   "materials": "Tape or paper, a pen, a box of {food} in the refrigerator, and a calendar.",
+   "setup": "The food was cooked today and went into the cold in time.",
+   "say": "Say, \"It keeps {keep}.\" Ask the learner to write a label with what it is, today, and the last day to eat it. Ask, \"How did you work out the day?\" Then ask, \"What if we cannot eat it by then?\" One answer is to {other}.",
+   "watch": [
+    {
+     "see": "Counts on from today without counting today twice.",
+     "means": "Your learner may use the calendar well.",
+     "next": "Ask, \"What if it was cooked yesterday?\""
+    },
+    {
+     "see": "Counts today as day one.",
+     "means": "That is a common way. It ends a day earlier, which is safe.",
+     "next": "Say, \"Both ways are safe as long as we do not go past it.\""
+    },
+    {
+     "see": "Says we will smell it.",
+     "means": "Most people do.",
+     "next": "Say, \"The germs that make us ill often have no smell. The label is better.\""
+    },
+    {
+     "see": "Wants to write a later day.",
+     "means": "Your learner does not want to waste food.",
+     "next": "Ask, \"Who could eat some of it tomorrow?\""
+    }
+   ],
+   "safety": "Throw out old food without tasting it. Heat leftovers to 165°F (74°C), steaming all through. A grown-up uses the stove or microwave.",
+   "values": {
+    "1 day by UK advice; the US rule for leftovers is 3 to 4 days": "1 day by UK advice (the US rule for leftovers is 3 to 4 days)",
+    "share them, or boil fewer next time; they do not freeze well": "share them, or boil fewer next time, since they do not freeze well"
+   }
+  },
+  "how-cold-is-it": {
+   "title": "How cold is it?",
+   "materials": "A refrigerator thermometer, or a kitchen thermometer that reads low numbers, a plastic cup of water and a clock.",
+   "setup": "Put the cup of water with the thermometer in it {spot} and close the door. Leave it for several hours, or overnight.",
+   "say": "Ask first, \"Will it be colder or warmer than the other places?\" Read it together. It should be 40°F (4°C) or lower. If it is too warm, a grown-up turns the dial to colder, and you measure again tomorrow. Ask, \"What should not stand in the warmest place?\" Milk and eggs are answers.",
+   "watch": [
+    {
+     "see": "Compares two places and moves the food that needs the cold.",
+     "means": "Your learner may be using the number for something.",
+     "next": "Ask, \"When do we check again?\""
+    },
+    {
+     "see": "Reads the wrong side, F or C.",
+     "means": "The tool has two scales.",
+     "next": "Ask, \"Which one says about 40, and which about 4?\""
+    },
+    {
+     "see": "Says it feels cold, so it is fine.",
+     "means": "Fingers feel cold at 50°F (10°C) too.",
+     "next": "Ask, \"Can your hand tell 39 from 45?\""
+    },
+    {
+     "see": "The number jumps after the door was open.",
+     "means": "Warm air came in.",
+     "next": "Say, \"Good eye.\" Close it, and read again in an hour."
+    }
+   ],
+   "safety": "Use a thermometer without glass or mercury. Wipe up spilled water."
+  },
+  "what-would-you-say": {
+   "title": "What would you say?",
+   "materials": "Nothing is needed.",
+   "setup": "Say, \"Your uncle says: {claim}.\"",
+   "say": "Ask, \"What is right in it, and what is not? What would you answer, politely?\" One answer: {answer}. Then ask, \"How could you check?\" The page of a food agency is a good place, not a video.",
+   "watch": [
+    {
+     "see": "Explains with time and warmth.",
+     "means": "Your learner may have understood what germs need.",
+     "next": "Ask, \"What would you do with that food now?\""
+    },
+    {
+     "see": "Says uncle always did it and is fine.",
+     "means": "Luck is not a test.",
+     "next": "Ask, \"How many times would you want to be lucky?\""
+    },
+    {
+     "see": "Becomes afraid of every meal.",
+     "means": "Your learner has taken it very seriously.",
+     "next": "Say, \"A few habits do it: cold in time, clean hands, cooked through.\""
+    }
+   ],
+   "safety": "This is talk only. Nobody tastes old food. If somebody is ill after eating and has blood, a high fever, or cannot keep water down, call a doctor."
+  }
+ },
+ "lines": {
+  "keep-or-bin": "What now? Tap one. Then tap the check mark.",
+  "keep-or-bin.keep": "It was kept as it should be, and not for too long.",
+  "keep-or-bin.bin": "It was out, or kept, too long. Heat does not take away every poison that germs leave behind.",
+  "keep-or-bin.dry": "Apples, bananas, oranges and dry food do not need the cold.",
+  "keep-or-bin.can": "A sound, closed can keeps for a long time in the cupboard.",
+  "keep-or-bin.can2": "A closed jar keeps in the cupboard until it is opened.",
+  "keep-or-bin.bulge": "Bulging ends can mean that dangerous germs grew inside. Do not open or taste it. A grown-up throws it out.",
+  "keep-or-bin.old": "Cold only slows germs down. Cooked leftovers keep for 3 to 4 days.",
+  "keep-or-bin.mold": "Mold reaches deeper into soft food than you can see."
+ }
+}

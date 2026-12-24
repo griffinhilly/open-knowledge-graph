@@ -1,0 +1,156 @@
+{
+ "title": "Feeling jealous",
+ "intro": "Jealous is used for two things: wanting what another has, and fearing to lose somebody's love or time to another. The feeling is common and does not make you bad, though what you do with it can hurt.",
+ "errors": {
+  "mixes-the-two": {
+   "means": "Both are called jealous in daily life, and the child may not tell them apart yet.",
+   "next": "Ask, \"Is it about a thing, or about a person?\""
+  },
+  "sees-a-wish-that-is-not-there": {
+   "means": "The child may think of what their own feeling would be.",
+   "next": "Ask, \"Which words tell how this one feels?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "want-it-or-fear-it": {
+   "title": "Want it or fear it?",
+   "about": "Checks whether the child can tell wanting, fearing a loss and being glad apart."
+  },
+  "what-is-under-it": {
+   "title": "What is under it?",
+   "materials": "Nothing",
+   "setup": "Say: {story}",
+   "say": "Ask, \"What does {who} say or do? What might {who} wish for under that?\" It could be: {wish}. Then ask, \"What could {who} ask for in plain words?\" One way: \"{say}\" Ask, \"Can everything be had? What if not?\"",
+   "watch": [
+    {
+     "see": "Finds a wish that fits the story.",
+     "means": "The child looks behind the grumbling.",
+     "next": "Ask, \"Who could help with that wish?\""
+    },
+    {
+     "see": "Says {who} is mean.",
+     "means": "The child sees the act.",
+     "next": "Say, \"The act was not kind. What was it about?\""
+    },
+    {
+     "see": "Says {who} just wants the same thing.",
+     "means": "That may be all there is to it.",
+     "next": "Ask, \"If {who} got one, would it be over?\""
+    },
+    {
+     "see": "Tells about their own brother, sister or friend.",
+     "means": "The story is close to home.",
+     "next": "Listen. You need not settle who is right."
+    }
+   ]
+  },
+  "no-chain": {
+   "title": "No chain on a friend",
+   "materials": "Nothing",
+   "setup": "Say: {who} is jealous because {story}. {who} thinks of three things to do: {a}; {b}; or {c}.",
+   "say": "Ask about each one, \"What happens then, for {who} and for the friend?\" Then ask, \"Which one leaves the friend free?\" Our answer: {free}. Find a fourth way together. Say, \"You may ask for time. You may not forbid a friend to have other friends.\"",
+   "watch": [
+    {
+     "see": "Sees which one leaves the friend free, and why.",
+     "means": "The child thinks of both people.",
+     "next": "Ask, \"And if the friend says no?\""
+    },
+    {
+     "see": "Chooses one that forbids something.",
+     "means": "The fear is speaking.",
+     "next": "Ask, \"How would it be if someone said that to you?\""
+    },
+    {
+     "see": "Says to hide it and say nothing.",
+     "means": "It is safe for now.",
+     "next": "Ask, \"How does {who} feel tomorrow?\""
+    },
+    {
+     "see": "Says a friend forbids them to see others.",
+     "means": "This is a warning sign if it goes on.",
+     "next": "Say, \"A friend may not do that, and it is not your fault. I will help.\" If it goes on or the child is afraid, talk to the teacher and plan time with others."
+    }
+   ],
+   "values": {
+    "ring the bell each time they play, to keep watch": "ring the doorbell each time they play, to keep watch",
+    "asking to play all three": "asking to play, all three together"
+   }
+  },
+  "glad-for-you-and": {
+   "title": "Glad and jealous",
+   "materials": "Two hands",
+   "setup": "Say: {story}",
+   "say": "\"Show it with your hands. One hand is glad and one is jealous. Move each hand up or down for how much {who} might have of each.\" Ask why. Any height with a reason is fine. Then ask, \"What could {who} say to {other} that is true?\" One way: \"{say}\"",
+   "watch": [
+    {
+     "see": "Puts both hands up.",
+     "means": "The child sees two feelings at once.",
+     "next": "Ask, \"Which one will be smaller next week?\""
+    },
+    {
+     "see": "Uses one hand only.",
+     "means": "That may be how it is for {who}.",
+     "next": "Ask, \"Could there be a tiny bit of the other?\""
+    },
+    {
+     "see": "Says {who} must be glad.",
+     "means": "The child may think jealousy is forbidden.",
+     "next": "Say, \"Nobody chooses the first feeling.\""
+    },
+    {
+     "see": "Does not want to use hands.",
+     "means": "Words will do.",
+     "next": "Ask, \"More glad, more jealous, or half and half?\""
+    }
+   ]
+  },
+  "time-for-us": {
+   "title": "Time for us two",
+   "materials": "A calendar or a sheet of paper",
+   "setup": "Choose a calm moment. It is useful when there is a new baby, a new friend or a busy time.",
+   "say": "Say, \"Sometimes I miss doing things with you.\" Choose one thing to do, only you two: {what}. Write down when, and keep to it. If it falls through, say so and set a new day. The child may ask for such a time whenever they want to.",
+   "watch": [
+    {
+     "see": "Chooses something else.",
+     "means": "That is better still.",
+     "next": "Write that down."
+    },
+    {
+     "see": "Does not believe it will happen.",
+     "means": "It may have fallen through before.",
+     "next": "Make it small and soon, such as ten minutes today."
+    },
+    {
+     "see": "Says somebody is loved more.",
+     "means": "This is a heavy thought.",
+     "next": "Do not argue. Say, \"Tell me when you feel that. I want to know.\""
+    },
+    {
+     "see": "Hurts the baby, a brother or a sister.",
+     "means": "The feeling is allowed, and the hurting is not.",
+     "next": "Keep them safe first. Give the child more time with you. Talk to the child's doctor if it goes on."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Make only a promise you can keep. Time together is not a prize for being good. Also: {safe}.",
+   "values": {
+    "a walk round the block": "a walk around the block",
+    "near streets your child walks on the inside": "near streets the child walks on the side away from traffic"
+   }
+  }
+ },
+ "lines": {
+  "kind": "What does this one say? Tap one. Then tap the check mark.",
+  "kind.want": "It is about something another person has or can do. Some call it envy, many call it jealousy.",
+  "kind.lose": "It is about a person, and the fear of losing their love or time.",
+  "kind.glad": "The words show joy about something good for someone else."
+ }
+}

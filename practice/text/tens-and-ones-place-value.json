@@ -1,0 +1,171 @@
+{
+ "title": "Tens and ones",
+ "intro": "Your child is learning that 24 is 2 tens and 4 ones (and also 24 ones), and that ten ones can be swapped for one ten without changing the total. Where a digit sits decides what it is worth: the 2 in 24 is twenty, and the 2 in 42 is two.",
+ "errors": {
+  "each-ten-as-one": {
+   "means": "Your child may not see a rod as ten yet.",
+   "next": "Count the squares in one rod together."
+  },
+  "counts-ones-by-ten": {
+   "means": "Your child may carry on the tens count without switching to ones.",
+   "next": "Point at the change and say, \"Tens stop here. Now ones.\""
+  },
+  "swaps-the-digits": {
+   "means": "Your child may mix up which digit shows the tens.",
+   "next": "Say it in words first, \"two tens, four ones,\" then write it."
+  }
+ },
+ "tasks": {
+  "bundle-up": {
+   "title": "Bundle by tens",
+   "materials": "{n} {things}, and cups or bowls to hold tens.",
+   "setup": "Put {n} {things} in a loose pile. Do not say how many.",
+   "say": "\"Make as many groups of ten as you can.\" Ask, \"How many tens?\" and \"How many left over?\" Then, \"So how many altogether?\" The answer: tens {t}, ones {o}, total {n}.",
+   "watch": [
+    {
+     "see": "Makes the groups and says {n} without counting again.",
+     "means": "Your child may read the total from the tens and ones.",
+     "next": "Add ten more and ask for the new total."
+    },
+    {
+     "see": "Groups well, then counts every one to get {n}.",
+     "means": "Your child may not trust the groups yet, and the method is sound.",
+     "next": "Count together by tens, then ones, and compare."
+    },
+    {
+     "see": "Makes groups that are not all ten.",
+     "means": "The count may get lost while grouping.",
+     "next": "Line each group up beside a row of ten to check."
+    },
+    {
+     "see": "Adds the number of groups to the leftovers.",
+     "means": "Your child may count each ten as one.",
+     "next": "Open one group and ask how many are in it."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "what-does-it-stand-for": {
+   "title": "What the digit means",
+   "materials": "{n} {things}, and paper and pencil.",
+   "setup": "Have your child count the {things}. Write {n}.",
+   "say": "Ring the {o} on the right in {n}. Ask, \"Which of the {things} does this part stand for? Show me.\" Then ring the {t} on the left and ask the same. The answer: {o} of them, then the other {tv}. This is hard at first.",
+   "watch": [
+    {
+     "see": "Shows {o}, then all the other {tv}.",
+     "means": "Your child may know that the left digit counts tens, or may be giving it what was left over.",
+     "next": "Ask, \"How many is that? Why does the {t} mean so many?\""
+    },
+    {
+     "see": "Shows only {t} for the left digit.",
+     "means": "Your child may take the digit at face value, which is very common.",
+     "next": "Ask about the ones nobody chose, then group them in tens."
+    },
+    {
+     "see": "Makes groups of ten to show the left digit.",
+     "means": "Your child may see tens as units, which is strong.",
+     "next": "Ask how many single things are in those groups."
+    },
+    {
+     "see": "Shrugs or points anywhere.",
+     "means": "The question itself may be new.",
+     "next": "Group the {things} into tens first, then ask again."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or paper strips."
+  },
+  "same-digits": {
+   "title": "Same digits, swapped",
+   "materials": "Paper and pencil.",
+   "setup": "Agree that a long line is ten and a dot is one. Show how by drawing 34 as three lines and four dots.",
+   "say": "\"Draw {a} with lines and dots.\" Then, \"Now draw {b}.\" Ask, \"Same digits. What is different? Which is more?\"",
+   "watch": [
+    {
+     "see": "Draws both and points to the lines to explain.",
+     "means": "Your child may know that place decides what a digit is worth.",
+     "next": "Ask for the biggest number using a 3 and a 5."
+    },
+    {
+     "see": "Draws the same picture twice.",
+     "means": "Your child may see two digits and not their places.",
+     "next": "Say each number in tens and ones, then draw again."
+    },
+    {
+     "see": "Swaps lines and dots.",
+     "means": "Your child may have the two places the wrong way around.",
+     "next": "Write a small line over the tens digit and a dot over the ones digit."
+    },
+    {
+     "see": "Draws every one as a dot.",
+     "means": "The amount is right, and your child is not using tens yet.",
+     "next": "Ring ten dots and swap the ring for one line."
+    }
+   ]
+  },
+  "too-many-ones": {
+   "title": "Trade the dots",
+   "materials": "Paper and pencil.",
+   "setup": "Agree that a long line is ten and a dot is one. Draw dots on the left and lines on the right. Dots: {o}. Lines: {t}.",
+   "say": "\"What number is this?\" After the answer, ask, \"Could we swap some dots for a line?\" The answer: {n}, the same as tens {nt}, ones {no}.",
+   "watch": [
+    {
+     "see": "Says {n}, or rings ten dots to make a new ten.",
+     "means": "Your child may know ten ones and one ten are the same amount.",
+     "next": "Let your child draw a tricky one for you."
+    },
+    {
+     "see": "Writes the two counts side by side, in either order: {t}{o} or {o}{t}.",
+     "means": "Your child may write what they see without swapping ten ones.",
+     "next": "Count on from the tens aloud, one dot at a time."
+    },
+    {
+     "see": "Counts by ones all the way to {n}.",
+     "means": "That is sound, though your child is not using the ten yet.",
+     "next": "Ask your child to start from the lines."
+    },
+    {
+     "see": "Thinks the number changes after the swap.",
+     "means": "Your child may not see that a swap keeps the amount.",
+     "next": "Count before and after the swap."
+    }
+   ]
+  },
+  "giant-and-tiny-steps": {
+   "title": "Giant and tiny steps",
+   "materials": "Open space, indoors or out.",
+   "setup": "Agree that a giant step is ten and a tiny step is one. For you to know, not to read out: for {n}, the giant steps are {t} and the tiny steps are {o}.",
+   "say": "Play it this way: {who}. Then take the same steps with the tiny ones first. Ask, \"Did the number change? How do you know?\" The answer: still {n}.",
+   "watch": [
+    {
+     "see": "Has steps and number that match, in either order.",
+     "means": "Your child may know each kind of step has its own worth.",
+     "next": "Ask for ten more: which step do we add?"
+    },
+    {
+     "see": "Counts every step as one.",
+     "means": "Your child may not hold that a giant step is ten.",
+     "next": "Say \"ten\" aloud on each giant step."
+    },
+    {
+     "see": "Mixes up giant and tiny.",
+     "means": "Tens and ones may be swapped, or the rule forgotten.",
+     "next": "Take one giant step only, then add tiny ones."
+    },
+    {
+     "see": "Thinks tiny steps first gives a new number.",
+     "means": "Your child may go by order instead of worth.",
+     "next": "Walk it both ways and say the totals aloud."
+    }
+   ],
+   "safety": "Clear the floor space and make sure feet will not slip.",
+   "values": {
+    "adult walks in silence, child tells the number": "you walk in silence and your child tells the number",
+    "adult names the number, child walks it": "you name the number and your child walks it"
+   }
+  },
+  "rods-and-ones": {
+   "title": "Rods and ones",
+   "about": "This checks whether your child can tell the number shown by tens rods and single blocks, in either order."
+  }
+ }
+}

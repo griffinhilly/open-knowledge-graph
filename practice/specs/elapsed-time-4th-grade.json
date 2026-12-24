@@ -1,0 +1,318 @@
+{
+ "topic": "elapsed-time-4th-grade",
+ "understand": {
+  "sixty": "60 minutes make an hour, so clock times cannot be added or taken away like plain numbers",
+  "stop": "stopping at the full hour splits a hard step into easy ones",
+  "three": "start, end and how long: any two give the third",
+  "back": "to find a start, go back from the end",
+  "noon": "after 11:59 in the morning comes 12:00 noon, PM; after 11:59 at night comes midnight, AM, and a new day"
+ },
+ "can": {
+  "minutes": {
+   "claim": "produce",
+   "does": "finds how many minutes lie between two times"
+  },
+  "hours": {
+   "claim": "produce",
+   "does": "finds long stretches of more than an hour, in minutes"
+  },
+  "stories": {
+   "claim": "produce",
+   "does": "finds the end from the start, or the start from the end"
+  },
+  "fault": {
+   "claim": "explain",
+   "does": "finds the wrong step in somebody's work, or sees that there is none"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "plans backward from a fixed time"
+  },
+  "real": {
+   "claim": "produce",
+   "does": "writes start and end of something real and works out how long it took"
+  }
+ },
+ "errors": {
+  "counts-an-hour-as-100": {
+   "looks": "works as if an hour had 100 minutes, so 45 and 35 make 80 minutes past",
+   "suggests": "may treat a time like a plain number",
+   "next": "ask: what does the clock show after 2:59? go to the full hour first"
+  },
+  "looks-at-minutes-only": {
+   "looks": "compares only the minutes",
+   "suggests": "may leave out the hour",
+   "next": "draw a line: start, the full hour, end"
+  },
+  "reads-the-end-time": {
+   "looks": "gives the minutes of the end time",
+   "suggests": "may start counting at the full hour",
+   "next": "ask: what happened before the full hour?"
+  },
+  "one-step-off": {
+   "looks": "one step too many or too few",
+   "suggests": "may count the starting mark, or lose one",
+   "next": "write each jump and its minutes on a line"
+  },
+  "wrong-hour": {
+   "looks": "the minutes fit, the hour does not",
+   "suggests": "may not notice whether the full hour was passed",
+   "next": "ask: did we go past the 12 or not?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "goes on from the end instead of back to the start",
+   "suggests": "may add because two numbers are there",
+   "next": "ask: was the start before or after this time?"
+  },
+  "takes-the-smaller-from-the-larger": {
+   "looks": "takes the smaller number of minutes from the larger one, whichever way round",
+   "suggests": "may work with two plain numbers, not with a stretch of time",
+   "next": "go back to the full hour first, then the rest"
+  },
+  "one-hour-off": {
+   "looks": "is a full hour too long or too short",
+   "suggests": "may lose count of the full hours",
+   "next": "jump from hour to hour with a finger: 60, 120, and then the minutes"
+  }
+ },
+ "lines": {},
+ "tasks": [
+  {
+   "id": "within-two-hours",
+   "can": "minutes",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "timeBetween",
+   "params": {
+    "step": 5,
+    "long": [
+     15,
+     55
+    ],
+    "over": 0.6
+   },
+   "items": 8
+  },
+  {
+   "id": "longer-than-an-hour",
+   "can": "hours",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "timeBetween",
+   "params": {
+    "step": 5,
+    "long": [
+     65,
+     170
+    ],
+    "over": 1
+   },
+   "items": 8
+  },
+  {
+   "id": "when-does-it-start-or-end",
+   "can": "stories",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "timeWhen",
+   "params": {
+    "ask": "any",
+    "step": 5,
+    "long": [
+     10,
+     55
+    ],
+    "over": 0.7
+   },
+   "items": 9
+  },
+  {
+   "id": "find-the-step-that-went-wrong",
+   "can": "fault",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "from 10:45 in the morning to 1:20 in the afternoon",
+      "w": "15 minutes to 11:00, 3 hours to 1:00, 20 minutes to 1:20: 3 hours 35 minutes",
+      "e": "from 11:00 to 1:00 is 2 hours; it is 2 hours 35 minutes"
+     },
+     {
+      "q": "from 7:35 to 9:10 the same morning",
+      "w": "910 take away 735 is 175: 1 hour 75 minutes",
+      "e": "it was worked as if an hour had 100 minutes; it is 1 hour 35 minutes"
+     },
+     {
+      "q": "from 4:50 to 6:15 the same afternoon",
+      "w": "4 to 6 is 2 hours, 50 to 15 is 35 minutes: 2 hours 35 minutes",
+      "e": "the second hour is not full, and the minutes were taken the wrong way round; it is 1 hour 25 minutes"
+     },
+     {
+      "q": "from 8:25 to 10:05 the same morning",
+      "w": "35 minutes to 9:00, 1 hour to 10:00, 5 minutes to 10:05: 1 hour 40 minutes",
+      "e": "nothing is wrong"
+     }
+    ]
+   },
+   "materials": "paper and pencil | a clock with hands, if you like",
+   "setup": "write down the question and the work of a made-up student, Kim: {q} | Kim wrote: {w}",
+   "ask": "ask: is Kim right? check it in your own way first | then: if not, which step went wrong, and what would you tell Kim? | answer: {e}",
+   "watch": [
+    {
+     "see": "finds the step and says why it cannot be",
+     "means": "may understand how the hour is built",
+     "next": "ask: how could Kim check the next one alone?"
+    },
+    {
+     "see": "gets another answer but does not find the step",
+     "means": "can do it; explaining is harder",
+     "next": "go through Kim's steps one by one with a clock"
+    },
+    {
+     "see": "says Kim is right when that is not so",
+     "means": "may have checked the adding only",
+     "next": "draw a line with start and end and make the jumps"
+    },
+    {
+     "see": "looks for a mistake where there is none",
+     "means": "one of the four is right",
+     "next": "ask: does your own way give the same?"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  },
+  {
+   "id": "backward-from-the-bell",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "end": "be at school at 8:15 AM",
+      "s": "getting dressed 10 minutes, breakfast 15, the way there 20",
+      "a": "45 minutes: start at 7:30 AM"
+     },
+     {
+      "end": "be at a party at 1:00 PM",
+      "s": "wrapping the gift 15 minutes, changing clothes 20, the way there 35",
+      "a": "1 hour 10 minutes: start at 11:50 AM, because it is before noon"
+     },
+     {
+      "end": "be on the train at 9:05 AM",
+      "s": "breakfast 20 minutes, packing 15, the way to the station 25",
+      "a": "1 hour: start at 8:05 AM"
+     },
+     {
+      "end": "eat supper at 6:30 PM",
+      "s": "washing and cutting 25 minutes, baking 50, setting out the plates 5",
+      "a": "1 hour 20 minutes: start at 5:10 PM"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: we want to {end} | it takes: {s} | one thing after the other",
+   "ask": "ask: when must we start? write the plan with a time for each step | then: how can you check it? | then make one for something real tomorrow, with your own times, and see whether it held | answer: {a}; check by going forward from the start",
+   "watch": [
+    {
+     "see": "goes back step by step, or adds first and goes back once",
+     "means": "both ways are right",
+     "next": "ask: we are ten minutes late already; what now?"
+    },
+    {
+     "see": "writes PM for a start before noon, or AM after it",
+     "means": "may not change it at noon",
+     "next": "ask: is that before or after 12:00 noon?"
+    },
+    {
+     "see": "adds the time to the end",
+     "means": "goes forward",
+     "next": "ask: would we be there on time if we started then?"
+    },
+    {
+     "see": "gets lost at the full hour",
+     "means": "the hard spot",
+     "next": "go back to the full hour first, then the rest"
+    },
+    {
+     "see": "leaves some extra time",
+     "means": "good sense, not an error",
+     "next": "ask: how much did you add, and for what?"
+    }
+   ],
+   "safety": "a plan on paper | the oven and knives are for a grown-up"
+  },
+  {
+   "id": "how-long-did-it-really-take",
+   "can": "real",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "eating supper, from sitting down to getting up"
+     },
+     {
+      "x": "a walk or a trip to the shop"
+     },
+     {
+      "x": "reading, drawing or building, as long as it is fun"
+     }
+    ]
+   },
+   "materials": "any clock | paper",
+   "setup": "before it begins, child writes a guess: how many minutes? | child notes the start of {x} on paper and later the end, no timer",
+   "ask": "afterward ask: how long was it? show how you found out | compare with the guess | ask: did it feel longer or shorter than that? | do it on three days | answer: your own times; check by jumping from start to end",
+   "watch": [
+    {
+     "see": "jumps to the full hour and on",
+     "means": "has a way that holds",
+     "next": "ask: what if you had forgotten to write down the start, but know how long it takes?"
+    },
+    {
+     "see": "forgets to look at the clock at the end",
+     "means": "happens to all",
+     "next": "ask: what else tells us about when it was?"
+    },
+    {
+     "see": "feels it was much longer or shorter than the clock says",
+     "means": "time does feel that way",
+     "next": "ask: when does time run fast for you?"
+    },
+    {
+     "see": "minutes come out above 60",
+     "means": "may be right in another form: 75 minutes is 1 hour 15",
+     "next": "ask: how would you say it in hours and minutes?"
+    }
+   ],
+   "safety": "for the walk: a grown-up comes along"
+  }
+ ],
+ "left_out": {
+  "whole and half hours": "elapsed-time",
+  "typed answers in hours and minutes": "no game yet"
+ },
+ "sources": [
+  "https://www.cambridgemaths.org/Images/espresso_32_developing_concepts_of_time.pdf",
+  "https://doe.virginia.gov/home/showpublisheddocument/30386/638046494014930000 (summary only)"
+ ]
+}

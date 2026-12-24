@@ -1,0 +1,186 @@
+{
+ "title": "Feeling embarrassed",
+ "intro": "Embarrassed is the hot, wanting-to-hide feeling when others saw something you wish they had not. People often notice less than we think (shown with grown-ups), and the feeling usually gets smaller with time.",
+ "errors": {
+  "takes-the-thought-for-the-fact": {
+   "means": "When embarrassed, a fear may feel like news.",
+   "next": "Ask, \"Who in the story said or did that?\""
+  },
+  "rubs-it-out": {
+   "means": "The child may want to make it better.",
+   "next": "Say, \"It did happen. How big was it?\""
+  }
+ },
+ "tasks": {
+  "what-really-happened": {
+   "title": "What really happened",
+   "about": "Checks whether the child can tell what happened from what the person fears."
+  },
+  "odd-sock-bet": {
+   "title": "The odd sock bet",
+   "materials": "{thing}, paper and a pencil",
+   "setup": "You wear it, not the child, on a day when you {day}.",
+   "say": "Ask the child to bet: \"How many people will say something? How many will notice and say nothing?\" Write it down. At the end of the day, count who said something, and ask one or two people, \"Did you see anything odd about me?\" Compare with the bet. Ask, \"What does that tell us? What does it not tell us?\"",
+   "watch": [
+    {
+     "see": "Fewer noticed than the bet.",
+     "means": "This is often so.",
+     "next": "Ask, \"What were they looking at in its place?\""
+    },
+    {
+     "see": "More noticed than the bet.",
+     "means": "That happens too.",
+     "next": "Ask, \"And what did they do then? Was it bad?\""
+    },
+    {
+     "see": "Wants to wear one too.",
+     "means": "It is fun.",
+     "next": "That is fine, if it is the child's own idea and allowed there."
+    },
+    {
+     "see": "Finds it embarrassing that you do it.",
+     "means": "That is a real feeling.",
+     "next": "Do it where the child is not there, and tell the result later."
+    }
+   ],
+   "safety": "Never make the child look odd in public.",
+   "values": {
+    "two different socks": "Two different socks",
+    "a sticker on your sleeve": "A sticker on your sleeve",
+    "a sweater worn inside out": "A sweater worn inside out"
+   }
+  },
+  "what-a-friend-can-do": {
+   "title": "What a friend can do",
+   "materials": "Nothing",
+   "setup": "Say: {event}. {who} wants to hide.",
+   "say": "Ask, \"What could a friend do that makes it smaller? And what would make it bigger?\" Smaller could be: {small}. Bigger could be: {big}. Then ask, \"How can the friend find out what {who} would like?\"",
+   "watch": [
+    {
+     "see": "Chooses something quiet and quick.",
+     "means": "The child sees that less fuss can be kinder.",
+     "next": "Ask, \"And later, when you two are alone?\""
+    },
+    {
+     "see": "Chooses to do nothing.",
+     "means": "That can be kind too, if nobody needs help.",
+     "next": "Ask, \"When would doing nothing be wrong?\""
+    },
+    {
+     "see": "Chooses a joke.",
+     "means": "It depends on the friend.",
+     "next": "Ask, \"How would you know if {who} finds it funny?\""
+    },
+    {
+     "see": "Says to tell the others to stop.",
+     "means": "That is brave.",
+     "next": "Ask, \"What words would you use? Who could back you up?\""
+    },
+    {
+     "see": "Says that people laugh at them again and again.",
+     "means": "The child may be bullied.",
+     "next": "Listen, and do not press for details. Say, \"It is not your fault. I will help.\" Talk to the teacher or principal. For threats or violence, call the police."
+    }
+   ],
+   "safety": "After a fall, ask first, \"Are you hurt?\" After a hard knock to the head, tell a grown-up at once."
+  },
+  "with-you-or-at-you": {
+   "title": "With you or at you?",
+   "materials": "Nothing",
+   "setup": "Tell this story: {story}",
+   "say": "Ask, \"Are they laughing with {who} or at {who}? What in the story tells you?\" Our answer: {answer}. Then ask, \"What could {who} do? What could someone who is watching do?\" Say, \"When it hurts, tell a grown-up you trust. That is not telling tales.\"",
+   "watch": [
+    {
+     "see": "Uses what {who} said or did as the clue.",
+     "means": "The child looks at the one it happens to.",
+     "next": "Ask, \"Could it change halfway?\""
+    },
+    {
+     "see": "Says it is only fun.",
+     "means": "The child may be going by the ones who laugh.",
+     "next": "Ask, \"What did {who} say or do?\""
+    },
+    {
+     "see": "Says {who} should laugh along.",
+     "means": "That may help some people.",
+     "next": "Say, \"Nobody has to laugh at something that hurts.\""
+    },
+    {
+     "see": "Tells of something like it that happened.",
+     "means": "The child may want help with it.",
+     "next": "Listen. Say, \"It is not your fault. I will help.\""
+    },
+    {
+     "see": "Comes home with torn things or bruises, or does not want to go to school.",
+     "means": "The child may be bullied. There can be other causes.",
+     "next": "Ask calmly. Talk to the teacher or principal. For threats or violence, call the police. For lasting fear or sadness, see the child's doctor."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "values": {
+    "with; he started it, and they help": "with him, because he started it and they help",
+    "at; she asked them to stop, and it goes on": "at her, because she asked them to stop and it goes on",
+    "with; both of them laugh, and both do it": "with him, because both of them laugh and both do it",
+    "at; he stopped, and he is not laughing": "at him, because he stopped reading and he is not laughing"
+   }
+  },
+  "my-red-face-story": {
+   "title": "My embarrassing story",
+   "materials": "Nothing",
+   "setup": "Pick a time {when}. You go first.",
+   "say": "Tell a small true story of your own: what happened, what you thought people thought, and what they really did. Then say, \"That is mine. You may have one too, or not.\" Give no rating and no moral at the end.",
+   "watch": [
+    {
+     "see": "Tells one.",
+     "means": "The child trusts you with it.",
+     "next": "Thank the child. Laugh only if the child laughs."
+    },
+    {
+     "see": "Says nothing.",
+     "means": "Telling it can bring the feeling back.",
+     "next": "That is fine. Talk about something else."
+    },
+    {
+     "see": "Asks for more of yours.",
+     "means": "The child likes to hear that it happens to grown-ups.",
+     "next": "Tell another."
+    },
+    {
+     "see": "Avoids school, friends or speaking for fear of being embarrassed.",
+     "means": "This is more than a passing feeling.",
+     "next": "Talk to the teacher and to the child's doctor."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Do not tell the child's story to others without the child's yes."
+  }
+ },
+ "lines": {
+  "saw.tray": "What do we know happened? Tap one. Then tap the check mark.",
+  "saw.mama": "What do we know happened? Tap one. Then tap the check mark.",
+  "saw.shirt": "What do we know happened? Tap one. Then tap the check mark.",
+  "saw.song": "What do we know happened? Tap one. Then tap the check mark.",
+  "saw.name": "What do we know happened? Tap one. Then tap the check mark.",
+  "saw.trip": "What do we know happened? Tap one. Then tap the check mark.",
+  "saw.wave": "What do we know happened? Tap one. Then tap the check mark.",
+  "saw.goal": "What do we know happened? Tap one. Then tap the check mark.",
+  "saw.tray.why": "Two children looked up. That the whole room stared is what Kim thinks.",
+  "saw.mama.why": "One giggle is in the story. Talking about it forever is what Ben fears.",
+  "saw.shirt.why": "Only the friend at four o'clock is in the story. The rest is Mia's guess.",
+  "saw.song.why": "One wrong note and a clap are in the story. Ruined is what Leo thinks.",
+  "saw.name.why": "The girl helped with the word. The story does not tell what the others think.",
+  "saw.trip.why": "Four laughed and one asked. The story does not tell whether they like Omar.",
+  "saw.wave.why": "He waved back and walked on. What he says later is Eva's guess.",
+  "saw.goal.why": "The groan and the coach's words are in the story. Never again is what Sam fears.",
+  "saw.rip": "What do we know happened? Tap one. Then tap the check mark.",
+  "saw.rip.why": "All ten did look. That she can never come back is what Ida fears."
+ }
+}

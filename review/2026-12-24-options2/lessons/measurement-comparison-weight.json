@@ -1,0 +1,17 @@
+{
+ "id": "measurement-comparison-weight",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"The rock is heavier even though it is smaller, because weight and size are different attributes\"",
+   "new": "    - \"The rock is heavier, because weight and size are different things\"",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"Hold one object in each hand and feel which pulls down more, then confirm with a balance scale\"",
+   "new": "    - \"Hold one in each hand to feel, then check on a balance scale\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

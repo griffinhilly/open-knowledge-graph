@@ -1,0 +1,492 @@
+{
+ "topic": "properties-of-rocks",
+ "understand": {
+  "four": "hardness, texture, color and luster can be seen, felt or tested",
+  "test": "hardness is tested by scratching: what leaves a real groove is harder",
+  "many": "no single property names a rock; several together do",
+  "size": "rocks can also be heavy or light for their size, and let water in or not"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "says which property a remark is about"
+  },
+  "clues": {
+   "claim": "explain",
+   "does": "draws a careful conclusion from tests"
+  },
+  "riddle": {
+   "claim": "produce",
+   "does": "describes a stone so exactly that someone else can find it"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "tests hardness and water and says what the results mean"
+  }
+ },
+ "errors": {
+  "goes-by-color": {
+   "looks": "lets color decide",
+   "suggests": "color is what you see first",
+   "next": "ask: do you know two things of the same color that are quite different?"
+  },
+  "mixes-hard-and-rough": {
+   "looks": "mixes up how hard it is with how it feels",
+   "suggests": "rough things feel tough",
+   "next": "ask: could a smooth stone be hard? think of a glass marble"
+  },
+  "mixes-shine-and-color": {
+   "looks": "mixes up shine and color",
+   "suggests": "both are seen with the eyes",
+   "next": "ask: a black shoe can be dull or polished: what changed?"
+  },
+  "one-clue-is-enough": {
+   "looks": "names the rock from one clue",
+   "suggests": "one clue is quick",
+   "next": "ask: which other rock would fit that clue too?"
+  },
+  "mixes-shine-and-feel": {
+   "looks": "mixes up how it shines and how it feels",
+   "suggests": "smooth things often shine",
+   "next": "close your eyes and touch it: which of the two can you still tell?"
+  }
+ },
+ "lines": {
+  "which-property": "which property is this about?",
+  "which-property.hard": "hardness: how easily it can be scratched",
+  "which-property.tex": "texture: how the surface feels, and the grains you can see in it",
+  "which-property.col": "color: which colors you see",
+  "which-property.lus": "luster: how it shines, or does not",
+  "which-property.r4": "chalk is so soft that nearly every stone scratches it",
+  "which-property.r10": "the size of the grains or crystals belongs to texture",
+  "which-property.r15": "water changes how its color looks; look at stones dry when you compare them",
+  "which-property.r20": "how it shines is luster; a shine like a candle is called waxy",
+  "rock-clues.gray": "are they the same kind?",
+  "rock-clues.gray.why": "color can be shared by many rocks; a second test tells them apart",
+  "rock-clues.line": "which is softer?",
+  "rock-clues.line.why": "a mark that wipes off is powder from the softer thing; a real scratch is a groove that stays",
+  "rock-clues.polish": "what changed when it was polished?",
+  "rock-clues.polish.why": "coarse-grained means big grains, not a rough feel",
+  "rock-clues.light": "what is it, most likely?",
+  "rock-clues.light.why": "pumice is lava that set hard while it was full of gas bubbles",
+  "rock-clues.gold": "what do you know now?",
+  "rock-clues.gold.why": "shine is one property; it says nothing about price or hardness",
+  "rock-clues.drop": "what is different about B?",
+  "rock-clues.drop.why": "sandstone, for example, lets water in between its grains",
+  "rock-clues.floor": "which property matters most?",
+  "rock-clues.floor.why": "soft stone gets hollows where many feet step",
+  "rock-clues.fizz": "which rock fits?",
+  "rock-clues.fizz.why": "limestone is made of a mineral that acid eats away, and a gas comes out",
+  "rock-clues.one": "what would you ask for first?",
+  "rock-clues.one.why": "coal, basalt and obsidian can all be black"
+ },
+ "tasks": [
+  {
+   "id": "which-property",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "which-property",
+    "groups": {
+     "hard": "hardness",
+     "tex": "texture",
+     "col": "color",
+     "lus": "luster"
+    },
+    "items": [
+     {
+      "t": "My fingernail leaves a groove in it.",
+      "g": "hard",
+      "e": {
+       "tex": "mixes-hard-and-rough",
+       "col": "goes-by-color",
+       "lus": "mixes-shine-and-feel"
+      }
+     },
+     {
+      "t": "A coin cannot scratch it.",
+      "g": "hard",
+      "e": {
+       "tex": "mixes-hard-and-rough",
+       "col": "goes-by-color",
+       "lus": "mixes-shine-and-color"
+      }
+     },
+     {
+      "t": "It scratches glass.",
+      "g": "hard",
+      "e": {
+       "tex": "mixes-hard-and-rough",
+       "col": "goes-by-color",
+       "lus": "mixes-shine-and-feel"
+      }
+     },
+     {
+      "t": "Nearly every other stone can scratch chalk.",
+      "g": "hard",
+      "e": {
+       "tex": "mixes-hard-and-rough",
+       "col": "goes-by-color",
+       "lus": "mixes-shine-and-color"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Quartz leaves a mark on a steel ruler.",
+      "g": "hard",
+      "e": {
+       "tex": "mixes-hard-and-rough",
+       "col": "goes-by-color",
+       "lus": "mixes-shine-and-color"
+      }
+     },
+     {
+      "t": "It feels like sandpaper.",
+      "g": "tex",
+      "e": {
+       "hard": "mixes-hard-and-rough",
+       "col": "goes-by-color",
+       "lus": "mixes-shine-and-feel"
+      }
+     },
+     {
+      "t": "Its grains are as big as sugar.",
+      "g": "tex",
+      "e": {
+       "hard": "mixes-hard-and-rough",
+       "col": "goes-by-color",
+       "lus": "mixes-shine-and-feel"
+      }
+     },
+     {
+      "t": "A river has worn it smooth.",
+      "g": "tex",
+      "e": {
+       "hard": "mixes-hard-and-rough",
+       "col": "goes-by-color",
+       "lus": "mixes-shine-and-feel"
+      }
+     },
+     {
+      "t": "It is full of little holes and bumps.",
+      "g": "tex",
+      "e": {
+       "hard": "mixes-hard-and-rough",
+       "col": "goes-by-color",
+       "lus": "mixes-shine-and-feel"
+      }
+     },
+     {
+      "t": "I can see crystals as big as peas.",
+      "g": "tex",
+      "e": {
+       "hard": "mixes-hard-and-rough",
+       "col": "goes-by-color",
+       "lus": "mixes-shine-and-color"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "It has pink and gray spots.",
+      "g": "col",
+      "e": {
+       "hard": "goes-by-color",
+       "tex": "goes-by-color",
+       "lus": "mixes-shine-and-color"
+      }
+     },
+     {
+      "t": "It is green all over.",
+      "g": "col",
+      "e": {
+       "hard": "goes-by-color",
+       "tex": "goes-by-color",
+       "lus": "mixes-shine-and-color"
+      }
+     },
+     {
+      "t": "It has brown rust stains on one side.",
+      "g": "col",
+      "e": {
+       "hard": "goes-by-color",
+       "tex": "goes-by-color",
+       "lus": "mixes-shine-and-color"
+      }
+     },
+     {
+      "t": "It is black from top to bottom.",
+      "g": "col",
+      "e": {
+       "hard": "goes-by-color",
+       "tex": "goes-by-color",
+       "lus": "mixes-shine-and-color"
+      }
+     },
+     {
+      "t": "When wet, it looks a darker red.",
+      "g": "col",
+      "e": {
+       "hard": "goes-by-color",
+       "tex": "goes-by-color",
+       "lus": "mixes-shine-and-color"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "It gleams like metal.",
+      "g": "lus",
+      "e": {
+       "hard": "goes-by-color",
+       "tex": "mixes-shine-and-feel",
+       "col": "mixes-shine-and-color"
+      }
+     },
+     {
+      "t": "It looks dull, even in bright light.",
+      "g": "lus",
+      "e": {
+       "hard": "goes-by-color",
+       "tex": "mixes-shine-and-feel",
+       "col": "mixes-shine-and-color"
+      }
+     },
+     {
+      "t": "Light bounces off it as off window glass.",
+      "g": "lus",
+      "e": {
+       "hard": "goes-by-color",
+       "tex": "mixes-shine-and-feel",
+       "col": "mixes-shine-and-color"
+      }
+     },
+     {
+      "t": "It glitters when you turn it.",
+      "g": "lus",
+      "e": {
+       "hard": "goes-by-color",
+       "tex": "mixes-shine-and-feel",
+       "col": "mixes-shine-and-color"
+      }
+     },
+     {
+      "t": "It has a soft shine, like a candle.",
+      "g": "lus",
+      "e": {
+       "hard": "goes-by-color",
+       "tex": "mixes-shine-and-feel",
+       "col": "mixes-shine-and-color"
+      },
+      "w": "r20"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-does-the-test-say",
+   "can": "clues",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "rock-clues",
+    "items": [
+     {
+      "id": "gray",
+      "show": "Two rocks are the same gray. One can be scratched with a fingernail, the other cannot.",
+      "a": "Very likely not; hardness differs.",
+      "no": {
+       "Yes, the color is the same.": "goes-by-color",
+       "Very likely; all rocks are equally hard.": "mixes-hard-and-rough"
+      }
+     },
+     {
+      "id": "line",
+      "show": "You rub a coin on a dark stone. A shiny line stays. You wipe it, and the line is gone.",
+      "a": "The coin, as it left metal behind",
+      "no": {
+       "The stone, as it now has a line": "one-clue-is-enough",
+       "Neither, as nothing at all happened": "one-clue-is-enough"
+      }
+     },
+     {
+      "id": "polish",
+      "show": "A shop sells a polished granite plate. It is as smooth as glass. You can still see big crystals.",
+      "a": "How it feels, not what it is made of",
+      "no": {
+       "It turned into another kind of rock.": "one-clue-is-enough",
+       "Its crystals grew smaller and softer.": "mixes-hard-and-rough"
+      }
+     },
+     {
+      "id": "light",
+      "show": "A big gray rock is full of holes. It is so light that it floats.",
+      "a": "Pumice, a frothy lava rock",
+      "no": {
+       "A lump of iron ore": "goes-by-color",
+       "Granite that has dried out": "one-clue-is-enough"
+      }
+     },
+     {
+      "id": "gold",
+      "show": "A stone sparkles like gold.",
+      "a": "Only how it shines",
+      "no": {
+       "That it is worth a lot of money": "one-clue-is-enough",
+       "How hard it is to scratch": "one-clue-is-enough"
+      }
+     },
+     {
+      "id": "drop",
+      "show": "A drop of water sits on stone A like a bead. On stone B it is gone in seconds.",
+      "a": "It has tiny gaps between its grains.",
+      "no": {
+       "It is much warmer than stone A.": "one-clue-is-enough",
+       "It is darker, so it drinks more.": "goes-by-color"
+      }
+     },
+     {
+      "id": "floor",
+      "show": "People choose a stone for stairs that thousands will walk on.",
+      "a": "That it is hard to wear down",
+      "no": {
+       "That its color is not too dark": "goes-by-color",
+       "That it has a strong shine": "mixes-shine-and-color"
+      }
+     },
+     {
+      "id": "fizz",
+      "show": "A grown-up drops vinegar on a gray rock. Tiny bubbles come.",
+      "a": "Limestone",
+      "no": {
+       "Granite": "one-clue-is-enough",
+       "Sandstone made only of quartz": "one-clue-is-enough"
+      }
+     },
+     {
+      "id": "one",
+      "show": "Your friend looks at a photo of a black rock and says: that is basalt.",
+      "a": "More clues, such as grains and hardness",
+      "no": {
+       "Nothing, as only basalt is ever black": "goes-by-color",
+       "A bigger photo of the same black color": "one-clue-is-enough"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "guess-my-rock",
+   "can": "riddle",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rule": "color words are not allowed",
+      "why": "texture, size of grains, shape and shine have to do the work"
+     },
+     {
+      "rule": "only touch words: eyes shut while describing",
+      "why": "rough, smooth, grainy, holes, edges, heavy for its size"
+     },
+     {
+      "rule": "only three words in all",
+      "why": "the best three are the ones that fit no other stone here"
+     }
+    ]
+   },
+   "materials": "six clean stones that look a bit alike, each bigger than an egg",
+   "setup": "lay them in a row | one of you picks a stone in secret and describes it; the other finds it",
+   "ask": "today's rule: {rule} | take turns | after each round ask: which word helped most? which word fitted several stones? | tip: {why}",
+   "watch": [
+    {
+     "see": "uses words that fit only that stone",
+     "means": "describes like a scientist",
+     "next": "play with six stones that are even more alike"
+    },
+    {
+     "see": "says big or nice",
+     "means": "big compared to what? nice to whom?",
+     "next": "ask: which word would still help if I could not see you?"
+    },
+    {
+     "see": "you pick the wrong stone",
+     "means": "that can be your fault too",
+     "next": "look at both stones together: which word would have told them apart?"
+    }
+   ],
+   "safety": "stones: hold them low over a table or the floor, feet out of the way; nobody throws | small things: choking risk for a child under 3 or one who mouths things; count them and put them away after | stones only from places where taking them is allowed, away from roads, cliffs and water; wash hands after"
+  },
+  {
+   "id": "scratch-and-drop",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "first": "hardness: rub a corner of your fingernail on it, then the edge of a coin",
+      "result": "a groove that stays after wiping: the stone is softer than what you used; a line that wipes off is powder",
+      "ask2": "which of your stones would make the best steps for a door?"
+     },
+     {
+      "first": "water: put one drop of water on each dry stone and watch for two minutes",
+      "result": "a drop that sinks in shows gaps between the grains; a bead that stays shows a tight stone",
+      "ask2": "which of your stones would crack more easily in a cold winter, with ice inside it?"
+     },
+     {
+      "first": "weight: hold a stone in one hand and one of about the same size in the other, and feel which pulls down more",
+      "result": "a stone with much iron in it is heavy for its size; one full of holes is light",
+      "ask2": "why can a small stone weigh more than a big one?"
+     }
+    ]
+   },
+   "materials": "four or five different clean, dry stones, each bigger than an egg | a coin | water and a spoon | paper for a table of results",
+   "setup": "number the stones on scraps of paper | on the paper make a row for each stone",
+   "ask": "test one property on all the stones: {first} | ask before each: what do you expect? | write the result | what it means: {result} | then ask: {ask2} | ask: which two stones would you mix up if you had only color?",
+   "watch": [
+    {
+     "see": "wipes the line before deciding",
+     "means": "tests with care",
+     "next": "ask: what other test would tell these two apart?"
+    },
+    {
+     "see": "says all of them are hard",
+     "means": "many stones are harder than a coin",
+     "next": "say: hard is a fair word for most of them; then add a piece of chalk, and compare"
+    },
+    {
+     "see": "results differ from side to side",
+     "means": "a stone can hold several minerals, and weather softens its outside",
+     "next": "write down both, and test a fresh spot"
+    }
+   ],
+   "safety": "a swallowed coin, or maybe swallowed: call a doctor at once, also when child seems fine; if it could have been a button battery: emergency room at once; trouble breathing: 911 | scratch away from fingers and face, only on old stones that are yours | no nails, knives or glass; no hammer: chips fly into eyes | small things: choking risk for a child under 3 or one who mouths things; count them and put them away after | wash hands after"
+  }
+ ],
+ "left_out": {
+  "how rocks are made": "covered by types-of-rocks",
+  "streak, cleavage and the numbers of the hardness scale": "covered by mineral-properties-and-testing",
+  "nail and glass plate for scratching": "sharp; a fingernail and a coin are enough"
+ },
+ "sources": [
+  "https://www.nps.gov/articles/mohs-hardness-scale.htm",
+  "https://serc.carleton.edu/NAGTWorkshops/intro/misconception_list.html"
+ ]
+}

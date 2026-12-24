@@ -1,0 +1,11 @@
+{
+ "id": "number-writing-1-10",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"So the resulting digits are consistently formed, easy to recognize, and less likely to be confused with other numerals\"",
+   "new": "    - \"So each number is easy to read and not mixed up with others\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

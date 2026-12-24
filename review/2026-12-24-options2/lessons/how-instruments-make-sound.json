@@ -1,0 +1,17 @@
+{
+ "id": "how-instruments-make-sound",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"A battery\", \"Something that shakes back and forth very fast\", \"Magic\", \"Paint\"]",
+   "new": "  options: [\"A battery inside it\", \"Something that shakes\", \"Magic\", \"Paint\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"It has magic inside\", \"When you hit the drum head, it vibrates and creates sound\", \"It only makes sound if you sing\", \"Drums cannot actually make sound\"]",
+   "new": "  options: [\"It has magic inside\", \"The drum head shakes when you hit it\", \"It only makes sound if you sing\", \"Drums cannot actually make sound\"]",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

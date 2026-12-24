@@ -1,0 +1,585 @@
+{
+ "topic": "skeletal-system-bones-and-joints",
+ "understand": {
+  "jobs": "bones hold up, guard soft parts, let muscles move us, store calcium; red marrow in some of them makes blood cells",
+  "alive": "bone is living: blood runs through it, it feels pain, it mends, and it is broken down and built anew all the time; in grown-ups the whole skeleton is renewed in about ten years",
+  "number": "206 in most grown-ups; a baby has about 270 to 300 pieces, and some grow together",
+  "joints": "joint = where bones meet. hinge: mostly one way and back (elbow, knee); ball and socket: every way (hip, shoulder); pivot: turning (top of the neck); fixed: no movement (skull of a grown-up)",
+  "between": "cartilage: smooth cushion; joint fluid: slippery; ligament: ties bone to bone",
+  "trade": "a joint that moves every way is less steady; one that does not move guards best",
+  "all": "bodies differ: some joints move more, some less; some people have a brace, a wheelchair or a new joint"
+ },
+ "can": {
+  "joint": {
+   "claim": "recognize",
+   "does": "tells three kinds of joint by how they move"
+  },
+  "bone": {
+   "claim": "recognize",
+   "does": "links a bone and its job or place"
+  },
+  "alive": {
+   "claim": "explain",
+   "does": "gives reasons that show bone is living"
+  },
+  "hunt": {
+   "claim": "transfer",
+   "does": "finds joints in things and says why they were built so"
+  },
+  "without": {
+   "claim": "explain",
+   "does": "finds out what one joint does by leaving it still"
+  }
+ },
+ "errors": {
+  "mixes-hinge-and-ball": {
+   "looks": "mixes a joint that goes one way with one that goes every way",
+   "suggests": "may look at how far it moves, not in which directions",
+   "next": "ask: can the end draw a circle in the air while the other part stays still?"
+  },
+  "thinks-every-joint-moves": {
+   "looks": "says a fixed joint moves",
+   "suggests": "may have learned: joints are for moving",
+   "next": "say: a joint is where parts meet; some must not move"
+  },
+  "thinks-bone-is-dead": {
+   "looks": "treats bone as dead, dry stuff",
+   "suggests": "has seen skeletons and dog bones",
+   "next": "ask: could a dead stick mend itself?"
+  },
+  "picks-an-odd-reason": {
+   "looks": "gives a reason that does not fit the body",
+   "suggests": "may not link bone, joint and job yet",
+   "next": "ask: what would go wrong without it?"
+  },
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and say what makes it belong there"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close in place or job",
+   "suggests": "may mix up two neighbors",
+   "next": "say in one sentence what each of the two does"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this one yet",
+   "next": "find it in a picture or a book and say its job aloud"
+  }
+ },
+ "tasks": [
+  {
+   "id": "hinge-ball-or-fixed",
+   "can": "joint",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "joint",
+    "groups": {
+     "hinge": "like a hinge, one way and back",
+     "ball": "like a ball in a cup, every way",
+     "fixed": "fixed, it does not move"
+    },
+    "items": [
+     {
+      "t": "the knee",
+      "g": "hinge",
+      "e": {
+       "ball": "mixes-hinge-and-ball",
+       "fixed": "wrong-group"
+      }
+     },
+     {
+      "t": "the elbow, when you bend your arm",
+      "g": "hinge",
+      "e": {
+       "ball": "mixes-hinge-and-ball",
+       "fixed": "wrong-group"
+      }
+     },
+     {
+      "t": "the middle joint of a finger",
+      "g": "hinge",
+      "e": {
+       "ball": "mixes-hinge-and-ball",
+       "fixed": "wrong-group"
+      }
+     },
+     {
+      "t": "a laptop lid",
+      "g": "hinge"
+     },
+     {
+      "t": "a garden gate",
+      "g": "hinge"
+     },
+     {
+      "t": "the arms of a pair of glasses",
+      "g": "hinge"
+     },
+     {
+      "t": "a lid on a treasure chest",
+      "g": "hinge"
+     },
+     {
+      "t": "the hip",
+      "g": "ball",
+      "e": {
+       "hinge": "mixes-hinge-and-ball",
+       "fixed": "wrong-group"
+      }
+     },
+     {
+      "t": "the shoulder",
+      "g": "ball",
+      "e": {
+       "hinge": "mixes-hinge-and-ball",
+       "fixed": "wrong-group"
+      }
+     },
+     {
+      "t": "swinging your straight arm round in a circle",
+      "g": "ball",
+      "e": {
+       "hinge": "mixes-hinge-and-ball",
+       "fixed": "wrong-group"
+      }
+     },
+     {
+      "t": "drawing a circle in the air with your foot, leg straight",
+      "g": "ball",
+      "e": {
+       "hinge": "mixes-hinge-and-ball",
+       "fixed": "wrong-group"
+      }
+     },
+     {
+      "t": "a joystick that tips to every side",
+      "g": "ball"
+     },
+     {
+      "t": "a shower head on a round knob, turning every way",
+      "g": "ball"
+     },
+     {
+      "t": "the round top of the thigh bone in its cup",
+      "g": "ball"
+     },
+     {
+      "t": "the bony plates of a grown-up's skull",
+      "g": "fixed",
+      "e": {
+       "hinge": "thinks-every-joint-moves",
+       "ball": "thinks-every-joint-moves"
+      }
+     },
+     {
+      "t": "two bricks in a wall",
+      "g": "fixed"
+     },
+     {
+      "t": "a handle that is one with its cup",
+      "g": "fixed"
+     },
+     {
+      "t": "boards glued edge to edge",
+      "g": "fixed"
+     },
+     {
+      "t": "two iron pipes welded together",
+      "g": "fixed"
+     },
+     {
+      "t": "the bones around a grown-up's brain, where they meet",
+      "g": "fixed",
+      "e": {
+       "hinge": "thinks-every-joint-moves",
+       "ball": "thinks-every-joint-moves"
+      }
+     },
+     {
+      "t": "tiles stuck to a bathroom wall",
+      "g": "fixed"
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "which-bone-does-it",
+   "can": "bone",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "matchUp",
+   "params": {
+    "ask": "whichb",
+    "pairs": [
+     {
+      "q": "Guard the brain",
+      "a": "skull",
+      "near": [
+       "ribs",
+       "backbone"
+      ]
+     },
+     {
+      "q": "Guard the heart and the lungs, like a cage",
+      "a": "ribs",
+      "near": [
+       "skull",
+       "shoulder blade"
+      ]
+     },
+     {
+      "q": "Guard the cord of nerves down the back",
+      "a": "backbone",
+      "near": [
+       "ribs",
+       "skull"
+      ]
+     },
+     {
+      "q": "The longest bone, from hip to knee",
+      "a": "thigh bone",
+      "near": [
+       "shin bone",
+       "upper arm bone"
+      ]
+     },
+     {
+      "q": "The bone you feel at the front of the lower leg",
+      "a": "shin bone",
+      "near": [
+       "thigh bone",
+       "kneecap"
+      ]
+     },
+     {
+      "q": "The small shield in front of the knee",
+      "a": "kneecap",
+      "near": [
+       "shin bone",
+       "shoulder blade"
+      ]
+     },
+     {
+      "q": "From the shoulder down to the elbow",
+      "a": "upper arm bone",
+      "near": [
+       "collarbone",
+       "thigh bone"
+      ]
+     },
+     {
+      "q": "The thin bar between neck and shoulder, at the front",
+      "a": "collarbone",
+      "near": [
+       "shoulder blade",
+       "ribs"
+      ]
+     },
+     {
+      "q": "The flat bone at the back of the shoulder",
+      "a": "shoulder blade",
+      "near": [
+       "collarbone",
+       "kneecap"
+      ]
+     },
+     {
+      "q": "The bowl that carries your belly when you sit",
+      "a": "hip bones",
+      "near": [
+       "backbone",
+       "ribs"
+      ]
+     },
+     {
+      "q": "The smallest ones, which pass sound on",
+      "a": "ear bones",
+      "near": [
+       "skull",
+       "collarbone"
+      ]
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "is-it-alive",
+   "can": "alive",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "alive",
+    "items": [
+     {
+      "id": "mend",
+      "show": "Omar broke an arm. After some weeks in a cast it is whole again.",
+      "a": "The bone, by growing new bone",
+      "no": {
+       "The cast, by gluing it": "thinks-bone-is-dead",
+       "The skin over the gap": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "baby",
+      "show": "A baby has about 300 bones, a grown-up about 206.",
+      "a": "Some have grown together",
+      "no": {
+       "They fell out": "picks-an-odd-reason",
+       "They were used up": "thinks-bone-is-dead"
+      }
+     },
+     {
+      "id": "blood",
+      "show": "Deep in some bones there is soft red marrow.",
+      "a": "It makes new blood cells",
+      "no": {
+       "It keeps the bone from smelling": "picks-an-odd-reason",
+       "It is just filling": "thinks-bone-is-dead"
+      }
+     },
+     {
+      "id": "move",
+      "show": "Astronauts float for months and hardly load their bones.",
+      "a": "They get weaker",
+      "no": {
+       "Nothing, bones stay as they are": "thinks-bone-is-dead",
+       "They turn into cartilage again": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "calcium",
+      "show": "Your muscles and nerves need calcium every minute.",
+      "a": "In the bones",
+      "no": {
+       "In the fingernails": "picks-an-odd-reason",
+       "Nowhere, bones never give anything away": "thinks-bone-is-dead"
+      }
+     },
+     {
+      "id": "slip",
+      "show": "The ends of two bones meet in the knee and move all day.",
+      "a": "Smooth cartilage and slippery fluid",
+      "no": {
+       "Air that is blown in between them with each step": "picks-an-odd-reason",
+       "Nothing, they are too hard to wear": "thinks-bone-is-dead"
+      }
+     },
+     {
+      "id": "skull",
+      "show": "The bones of a grown-up's skull do not move against each other.",
+      "a": "It guards the brain best",
+      "no": {
+       "It makes the head lighter to carry": "picks-an-odd-reason",
+       "Hair can grow on it": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "trade",
+      "show": "A shoulder moves every way. It slips out of its place more easily than an elbow.",
+      "a": "Free to move means less held in",
+      "no": {
+       "Shoulder bone is softer": "picks-an-odd-reason",
+       "Elbows are not real joints": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "old",
+      "show": "A museum has a dry, white skeleton. Lena says: that is how mine looks.",
+      "a": "Hers is alive and growing",
+      "no": {
+       "Hers is soft, as if it were rubber": "picks-an-odd-reason",
+       "Nothing, bones are always dry": "thinks-bone-is-dead"
+      }
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "joints-around-the-house",
+   "can": "hunt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "the kitchen",
+      "look": "doors, jars, lids, a cup",
+      "answer": "cupboard door: hinge, like the elbow; a cup and its handle: fixed, like the skull"
+     },
+     {
+      "place": "the bathroom",
+      "look": "the door, the faucet, the tiles, a shower head",
+      "answer": "door: hinge; faucet handle that turns: pivot, like the neck; tiles: fixed; some shower heads: ball, like the hip"
+     },
+     {
+      "place": "a box of toys",
+      "look": "figures, cars, building bricks",
+      "answer": "arms of many figures: turning or ball; the lid of the box: hinge; bricks pressed together: fixed for a while"
+     },
+     {
+      "place": "a playground, where you go together",
+      "look": "gates, bikes, benches, a seesaw",
+      "answer": "gate and seesaw: hinge; handlebars of a bike: pivot; bench: fixed with screws"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "look for something in {place} that has a place where two parts meet: {look} | draw it and mark that place",
+   "ask": "ask: how can it move: one way and back, every way, turning round, or not at all? | which joint in your body is like it? | why did somebody build it so? what would go wrong if it could move in another way? | examples: {answer}",
+   "watch": [
+    {
+     "see": "names the match and the reason",
+     "means": "may see that shape decides movement",
+     "next": "ask: what joint would you give a robot's neck? why?"
+    },
+    {
+     "see": "finds only hinges",
+     "means": "they are everywhere",
+     "next": "look for something that must point in all directions, or for something that turns, such as a doorknob"
+    },
+    {
+     "see": "calls something that slides a hinge",
+     "means": "there are more ways than ours",
+     "next": "say: well seen; a drawer slides, and few places in the body do that; bones in the wrist slide a little"
+    },
+    {
+     "see": "says a wall has no joints",
+     "means": "thinks a joint has to move",
+     "next": "ask: where do the bricks meet?"
+    }
+   ],
+   "safety": "stay beside your child in the kitchen and near a street; nothing hot, no knives or scissors to try | fingers away from closing doors and lids"
+  },
+  {
+   "id": "one-joint-on-strike",
+   "can": "without",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "a shirt or jacket with buttons",
+      "joint": "the thumb of the hand you write with",
+      "task": "close three buttons",
+      "answer": "pinching goes, since the thumb can no longer meet the fingers"
+     },
+     {
+      "need": "an empty plastic cup",
+      "joint": "one elbow, held straight",
+      "task": "bring the cup to your mouth with that arm",
+      "answer": "the hand cannot get to the face; the elbow makes the arm short"
+     },
+     {
+      "need": "a pencil and paper",
+      "joint": "all finger joints of the hand you write with, held straight",
+      "task": "write your name",
+      "answer": "the fingers cannot curl round the pencil; wrist and arm take over"
+     },
+     {
+      "need": "nothing",
+      "joint": "the neck",
+      "task": "look at what is behind you",
+      "answer": "shoulders, back and hips have to turn; the joint at the top of the neck usually turns the head"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "the joint on strike: {joint} | your child keeps it still by own will; nothing is tied, taped or held by somebody",
+   "ask": "say: now {task}, without using that joint | ask: what is hard now? which other joints help out? | answer: {answer} | then do it as usual and watch the joint | ask: how might somebody with a cast or a stiff joint do this? some answers: another way, a tool, a bit of help, more time",
+   "watch": [
+    {
+     "see": "says which movement is missing",
+     "means": "may see what this kind of joint is for",
+     "next": "choose another joint and guess first"
+    },
+    {
+     "see": "uses the joint without noticing",
+     "means": "bodies do that by themselves",
+     "next": "say: do it again very slowly; when does it want to move?"
+    },
+    {
+     "see": "finds a clever way round",
+     "means": "just what people do who live with a stiff joint",
+     "next": "say: write that trick down for somebody with a cast"
+    },
+    {
+     "see": "laughs about people who move differently",
+     "means": "may be unsure",
+     "next": "say: many people live with a stiff or a missing joint, and are good at it"
+    },
+    {
+     "see": "something hurts",
+     "means": "too much effort",
+     "next": "stop and rest; pain that stays, or a place that swells or cannot be used: call your child's doctor the same day; bent, numb or tingling: emergency room now"
+    }
+   ],
+   "safety": "gentle, sitting or standing still; not on stairs, not with hot, sharp or glass things | no knees or hips on strike, that is how people fall | stop if anything hurts"
+  }
+ ],
+ "left_out": {
+  "snakes, worms and shells; paper legs; the hand": "my-bones-hold-me-up",
+  "bone, muscle or joint?": "bones-and-muscles",
+  "breaking a chicken bone": "sharp splinters and raw meat germs; left out",
+  "what to do with a broken bone": "first-aid-basics"
+ },
+ "sources": [
+  "https://www.nemours.org/kidshealth/parents/articles/bones-muscles-joints.html",
+  "https://www.orthoinfo.org/staying-healthy/bone-health-basics/",
+  "https://www.niams.nih.gov/health-topics/educational-resources/health-lesson-learning-about-bones (summary only: about 300 bones at birth, 206 in adults)",
+  "https://kidshealth.org/SeattleCH/en/kids/bones.html",
+  "https://medlineplus.gov/ency/article/000001.htm"
+ ],
+ "lines": {
+  "joint": "how does this joint work, in a body or in a thing?",
+  "joint.hinge": "it bends and straightens in about one line, like a door",
+  "joint.ball": "it can tip to all sides, so the end can draw a circle",
+  "joint.fixed": "the parts meet, and they hold tight; that guards or carries best",
+  "whichb": "which bone or bones?",
+  "whichb.why": "find the place on your own body and say what is under it that needs holding or guarding",
+  "alive.mend": "What has mended it?",
+  "alive.mend.why": "living bone grows across the gap; the cast only keeps it still",
+  "alive.baby": "Where have the others gone?",
+  "alive.baby.why": "many bones begin as several pieces, such as in the skull, and later become one",
+  "alive.blood": "What does it do?",
+  "alive.blood.why": "red cells, white cells and platelets are made there day and night",
+  "alive.move": "What happens to the bones?",
+  "alive.move.why": "bone answers to use: with pushes and jumps it is built up, without them it gets weaker",
+  "alive.calcium": "Where does the body keep a store of it?",
+  "alive.calcium.why": "bones store calcium and give some to the blood when it is needed; food fills the store again",
+  "alive.slip": "What keeps them from grinding?",
+  "alive.slip.why": "cartilage covers the ends like a smooth cushion, and the fluid makes it slide",
+  "alive.skull": "Why is that good?",
+  "alive.skull.why": "a case with no moving parts is a strong one | a hard knock can still hurt the brain, so wear a helmet",
+  "alive.trade": "How do the two go together?",
+  "alive.trade.why": "the cup of the shoulder is shallow, so the arm can go everywhere and is held less tightly",
+  "alive.old": "What is different in Lena?",
+  "alive.old.why": "living bone is damp, has blood vessels and nerves, and is built anew all the time"
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "title": "Instruments you shake",
+ "intro": "Some instruments sound when you shake them, such as maracas, shakers and bells on a band. Loose pieces knock against each other or the walls. Your child is learning that what is inside, how much, the container and the way of shaking all change the sound.",
+ "errors": {},
+ "tasks": {
+  "which-will-rattle": {
+   "title": "Which will rattle?",
+   "materials": "Get {things}. For the last step, have two big spoons and an empty box with a lid. A lunch box and its spoons will do.",
+   "setup": "Try each thing yourself first, where your child cannot hear, to be sure an empty box or its catch does not rattle. Put the things in a row. Then {look}. Nobody shakes yet. For you to know ahead: {answer}.",
+   "say": "\"Which of these will rattle when we shake it? Put a hand on it.\" Then your child shakes each one. After that, say, \"Now {after}.\"",
+   "watch": [
+    {
+     "see": "Picks the rattlers before shaking, then shows the loose pieces.",
+     "means": "Your child may link the sound to loose pieces moving.",
+     "next": "Close eyes and ask, \"Is the box full or nearly empty?\""
+    },
+    {
+     "see": "Touches all of them.",
+     "means": "Your child may want to try rather than guess.",
+     "next": "Shake one, then guess the next."
+    },
+    {
+     "see": "Guesses by size or favorite.",
+     "means": "Your child may not think of what is inside yet.",
+     "next": "Open the box, look, close it and shake it."
+    },
+    {
+     "see": "Shakes hard and does not look.",
+     "means": "The shaking is the fun.",
+     "next": "Tilt one slowly and listen to the pieces slide."
+    }
+   ],
+   "safety": "Shut lids firmly or tape them. For a child who mouths things, put only big things inside, with no pasta or crayons. Keys must be clean and stay out of the mouth. Shake away from faces and ears."
+  },
+  "shake-it-my-way": {
+   "title": "Shake it my way",
+   "materials": "Get {shaker}. Have a second one too if you can.",
+   "setup": "Your child holds the shaker {hold}. Show one way of shaking and say it aloud.",
+   "say": "The way to shake today: {way}. Play it, then your child plays it. Next, turn your back and play it so your child copies from the sound. Last, your child invents a way and you copy.",
+   "watch": [
+    {
+     "see": "The sound is close to yours, even when your child cannot see.",
+     "means": "Your child may be steering the shaking by ear.",
+     "next": "Put two ways together, slow then quick."
+    },
+    {
+     "see": "Shakes the same way every time.",
+     "means": "Your child may have one way so far.",
+     "next": "Hold the shaker together and do one slow swing."
+    },
+    {
+     "see": "Pieces go on rattling after the stop.",
+     "means": "Stopping the hand is not enough. The shaker needs to be held still.",
+     "next": "Hug it to your tummy to stop it."
+    },
+    {
+     "see": "Shakes fast and laughs.",
+     "means": "Fast and loud is a fine start.",
+     "next": "Follow your child, then get slower and slower."
+    }
+   ],
+   "safety": "Tape the lid shut and check the tape each time. Throw away a cracked box. For a child who mouths things, use the spoons and leave out pasta and keys. Leave room to swing, away from ears."
+  },
+  "find-the-twin": {
+   "title": "Find the twins",
+   "materials": "Three boxes or tubs that look the same and cannot be seen through, tape, and fillings. Put {same} in two of them and {other} in one.",
+   "setup": "Fill and tape them where your child cannot see. Mark the twins underneath. Shake each one the same way.",
+   "say": "Shake each one while your child listens, with eyes closed if your child likes. Say, \"Two of these are twins. They sound the same. Which two?\" Your child shakes them to check. Look at the marks together, mix them and play again.",
+   "watch": [
+    {
+     "see": "Finds the twins, and again after mixing.",
+     "means": "Your child may be comparing the sounds.",
+     "next": "Make it harder with the same filling, a little and a lot."
+    },
+    {
+     "see": "Picks two that stand side by side.",
+     "means": "Your child may be choosing by place.",
+     "next": "Shake only two and ask, \"Same sound or different?\""
+    },
+    {
+     "see": "Says all are the same.",
+     "means": "The word same can mean that the boxes look alike.",
+     "next": "Close eyes and hear two very different ones."
+    },
+    {
+     "see": "Wants to open them.",
+     "means": "Wondering what is inside is a good question.",
+     "next": "Guess first, then open one yourself."
+    }
+   ],
+   "safety": "Dry rice and pasta are choking risks and can go into noses and ears, so you fill the boxes, tape them and put them away. For a child under 3 or one who mouths things, use only blocks, socks and paper balls too big to swallow. Pick up spills at once."
+  },
+  "change-the-shaker": {
+   "title": "Change the shaker",
+   "materials": "Get {box}, tape, and big things to put inside, such as blocks, spoons, paper balls or a sock.",
+   "setup": "Start with three blocks or big spoons already in a box. Shake it and listen.",
+   "say": "\"How could we make it sound {want}? Let us change {part}.\" Your child chooses the change and says or shows what may happen. Shake and listen. Then make one more change, your child's idea.",
+   "watch": [
+    {
+     "see": "Chooses a change, listens and changes again.",
+     "means": "Your child may be linking what is inside to the sound.",
+     "next": "Make one change at a time and ask, \"Which one did it?\""
+    },
+    {
+     "see": "Stuffs the box full and it goes nearly silent.",
+     "means": "Your child has found out that pieces need room to move.",
+     "next": "Take some out and listen again."
+    },
+    {
+     "see": "Fills and empties but does not shake.",
+     "means": "Filling is a game of its own.",
+     "next": "Shake it for your child now and then."
+    },
+    {
+     "see": "Shakes harder to change the sound.",
+     "means": "How you shake counts too.",
+     "next": "Keep the same shake and try a new filling."
+    }
+   ],
+   "safety": "When your child does the filling, use only things too big to swallow. You close the lid. Do not shake it next to ears."
+  }
+ }
+}

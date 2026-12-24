@@ -1,0 +1,461 @@
+{
+ "topic": "kitchen-safety-and-hygiene",
+ "understand": {
+  "path": "germs travel by hands, boards, cloths and splashes; break the path and the food stays clean",
+  "raw": "raw meat, raw egg and raw flour can carry germs; heat kills them",
+  "hands": "20 seconds with soap, before cooking and after each raw thing",
+  "fire": "fire needs air: lid on or door closed, heat off, never water on oil",
+  "out": "a child never fights a fire: out, shout, help; a grown-up only a small one in a pan"
+ },
+ "can": {
+  "why": {
+   "claim": "transfer",
+   "does": "picks the right step and knows the reason"
+  },
+  "order": {
+   "claim": "recognize",
+   "does": "puts the steps in a safe order"
+  },
+  "trace": {
+   "claim": "explain",
+   "does": "follows the way germs take from hands to things"
+  },
+  "drill": {
+   "claim": "produce",
+   "does": "plays the steps for a pan fire at a table"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "plans a meal so that raw things never meet ready ones"
+  },
+  "answer": {
+   "claim": "explain",
+   "does": "answers a wrong saying"
+  }
+ },
+ "errors": {
+  "feeds-the-fire": {
+   "looks": "gives the fire air or water, or moves it",
+   "suggests": "may do what works for a campfire",
+   "next": "Do the pretend pan drill together."
+  },
+  "child-fights-fire": {
+   "looks": "wants to put the fire out alone",
+   "suggests": "is brave and wants to help",
+   "next": "say: your job is to get out and get help; that is the brave thing"
+  },
+  "spreads-the-germs": {
+   "looks": "picks a step that moves germs along",
+   "suggests": "may go by what looks clean",
+   "next": "ask: what did that hand or board touch before?"
+  },
+  "gloves-are-magic": {
+   "looks": "trusts gloves",
+   "suggests": "has seen cooks wear them",
+   "next": "ask: when did the glove last meet soap?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in the opposite order",
+   "suggests": "may have tapped from the last to the first, or may be guessing",
+   "next": "ask: what must be there before anything else can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "has two of the three steps the wrong way round",
+   "suggests": "may know the steps but not what each one needs, or may be guessing",
+   "next": "Do it once with toy things and say each step aloud."
+  }
+ },
+ "lines": {
+  "kitchen-rule.panfire": "what does the grown-up do?",
+  "kitchen-rule.panfire.why": "without air the fire goes out; water makes burning oil shoot up, and moving the pan spills it",
+  "kitchen-rule.childfire": "what do you do?",
+  "kitchen-rule.childfire.why": "fires are for grown-ups and firefighters; flour can catch fire",
+  "kitchen-rule.ovenfire": "what does the grown-up do?",
+  "kitchen-rule.ovenfire.why": "with the door closed the fire runs out of air",
+  "kitchen-rule.rinse": "what about rinsing it?",
+  "kitchen-rule.rinse.why": "water splashes the germs about the sink; the heat of cooking is what kills them",
+  "kitchen-rule.board": "what now?",
+  "kitchen-rule.board.why": "germs from the meat would go into the salad, which nobody cooks",
+  "kitchen-rule.gloves": "what is wrong?",
+  "kitchen-rule.gloves.why": "a glove picks up germs like a hand; gloves off, hands washed, then the bread",
+  "kitchen-rule.spoon": "what next?",
+  "kitchen-rule.spoon.why": "germs from the mouth would get into the pot",
+  "kitchen-rule.sick": "what do you do?",
+  "kitchen-rule.sick.why": "stomach germs pass easily from hands to food; wait until two days after it has stopped",
+  "kitchen-rule.phone": "what first?",
+  "kitchen-rule.phone.why": "what you touch now, others touch later",
+  "one-board": "a grown-up makes a salad and raw chicken; there is one cutting board, and it is washed only once, at the end | what is a safe order?",
+  "one-board.why": "food that nobody cooks comes first, raw meat last, and then everything is washed",
+  "handwash": "what is the order for washing hands?",
+  "handwash.why": "soap needs wet hands and 20 seconds of rubbing, and then the water takes the germs away"
+ },
+ "tasks": [
+  {
+   "id": "what-now-in-the-kitchen",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "kitchen-rule",
+    "items": [
+     {
+      "id": "panfire",
+      "show": "A small fire burns in a frying pan.",
+      "a": "Burner off, lid on, leave it",
+      "no": {
+       "Carry it to the sink": "feeds-the-fire",
+       "Pour water on it until it stops": "feeds-the-fire"
+      }
+     },
+     {
+      "id": "childfire",
+      "show": "A pan is on fire. You are the child in the kitchen.",
+      "a": "Get out, shout, get help",
+      "no": {
+       "Put a lid on it": "child-fights-fire",
+       "Throw flour on it to smother it": "feeds-the-fire"
+      }
+     },
+     {
+      "id": "ovenfire",
+      "show": "Food burns inside the oven.",
+      "a": "Heat off, and the door stays closed",
+      "no": {
+       "Open the door for the smoke": "feeds-the-fire",
+       "Pull the tray out and blow": "feeds-the-fire"
+      }
+     },
+     {
+      "id": "rinse",
+      "show": "A grown-up takes raw chicken out of its pack.",
+      "a": "Do not rinse it",
+      "no": {
+       "Rinse it well under the cold tap": "spreads-the-germs",
+       "Rinse it with a little soap": "spreads-the-germs"
+      }
+     },
+     {
+      "id": "board",
+      "show": "A grown-up cut raw meat. Next come tomatoes for the salad. There is only one board.",
+      "a": "Wash it with hot water and soap first",
+      "no": {
+       "Turn it over": "spreads-the-germs",
+       "Wipe it with a paper towel": "spreads-the-germs"
+      }
+     },
+     {
+      "id": "gloves",
+      "show": "A cook wears gloves. They shape raw burgers, then reach for the bread.",
+      "a": "The gloves now carry germs",
+      "no": {
+       "Nothing at all": "gloves-are-magic",
+       "The bread will taste of rubber": "gloves-are-magic"
+      }
+     },
+     {
+      "id": "spoon",
+      "show": "A cook tastes the soup with the big spoon.",
+      "a": "Take a clean spoon",
+      "no": {
+       "Stir on with the same spoon": "spreads-the-germs",
+       "Shake the spoon and stir on": "spreads-the-germs"
+      }
+     },
+     {
+      "id": "sick",
+      "show": "You were sick to your stomach this morning. Your family wants to bake.",
+      "a": "Let others make the food",
+      "no": {
+       "Only touch the dough": "spreads-the-germs",
+       "Bake with a cloth over your mouth": "spreads-the-germs"
+      }
+     },
+     {
+      "id": "phone",
+      "show": "A cook has raw egg on the fingers. The phone rings.",
+      "a": "Wash the hands with soap",
+      "no": {
+       "Use two clean fingers": "spreads-the-germs",
+       "Wipe the fingers on the apron": "spreads-the-germs"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "safe-order",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 6,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "one-board",
+      "steps": [
+       "Wash your hands",
+       "Cut the lettuce",
+       "Put the salad bowl aside",
+       "Cut the raw chicken",
+       "Wash board, knife, counter and hands with hot soapy water"
+      ]
+     },
+     {
+      "id": "handwash",
+      "steps": [
+       "Wet your hands",
+       "Take soap",
+       "Rub all over for 20 seconds",
+       "Rinse off the soap",
+       "Dry your hands on a clean towel"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "cocoa-hands",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "take a spoon from the drawer and fill a glass of water"
+     },
+     {
+      "job": "open the refrigerator and take out the butter"
+     },
+     {
+      "job": "pick up the phone, with its screen off, and put it down again"
+     },
+     {
+      "job": "pull off a paper towel and open the trash can"
+     }
+    ]
+   },
+   "materials": "one spoon of cocoa powder on a plate | a damp cloth, soap",
+   "setup": "the cocoa is our raw chicken juice | the cook presses both hands into it, shakes them off over the plate, and then does this job: {job}",
+   "ask": "ask before: how many brown spots will there be? | after: look for them. which one surprised you? | ask: at what point should the hands have been washed? | then wash the hands, 20 seconds, and do the job again: any spots now? | wipe everything clean together",
+   "watch": [
+    {
+     "see": "says: wash before the first touch of anything clean",
+     "means": "may have the rule behind the rules",
+     "next": "ask: what else could you set ready before you touch the chicken?"
+    },
+    {
+     "see": "wipes the hands on trousers or apron",
+     "means": "quick and common",
+     "next": "ask: where is the chicken juice now?"
+    },
+    {
+     "see": "uses one clean hand for the job",
+     "means": "a clever cook's trick",
+     "next": "say: works well; and what about the faucet?"
+    },
+    {
+     "see": "is worried that everything is full of germs",
+     "means": "the picture is strong",
+     "next": "say: soap and heat deal with them; we only need the right moment"
+    }
+   ],
+   "safety": "cocoa, not flour: raw flour can carry germs | cocoa stains: old clothes | check allergies: milk in some cocoa drinks, so use plain cocoa | wipe the floor"
+  },
+  {
+   "id": "cold-pan-drill",
+   "can": "drill",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "a small fire in the frying pan",
+      "grown": "burner off if it can be reached safely, lid on from the side, lid stays on until the pan is cold, the pan is never carried",
+      "part": "step back, shout, get out",
+      "why": "Why no water?",
+      "because": "it sinks under the oil, turns to steam and throws burning oil about"
+     },
+     {
+      "event": "hot oil smokes, with no flames yet",
+      "grown": "burner off, the pan stays where it is and cools",
+      "part": "step back and tell the grown-up at once",
+      "why": "Why no water into hot oil?",
+      "because": "it turns to steam at once and throws hot oil about"
+     },
+     {
+      "event": "flames inside the oven",
+      "grown": "oven off, door stays closed; if it is not out at once, everybody gets out and the grown-up calls 911 from outside",
+      "part": "shout, get out",
+      "why": "Why does nobody open the oven door?",
+      "because": "fresh air feeds the fire"
+     },
+     {
+      "event": "the fire is bigger than the pan, or the lid did not stop it",
+      "grown": "everybody out, doors shut behind them, 911 from outside",
+      "part": "get out, take nothing, go to the meeting place, never go back in",
+      "why": "Why not go back for a toy or a pet?",
+      "because": "smoke can knock you out fast, so tell the firefighters"
+     }
+    ]
+   },
+   "materials": "A table as the stove, a paper circle as the pan and a piece of cardboard as the lid.",
+   "setup": "Say, \"Let's pretend. This happens: {event}.\"",
+   "ask": "Each one shows their own part, slowly, then once more without talking. The grown-up's part: {grown}. The child's part: {part}. Then ask, \"{why}\" Answer: {because}.",
+   "watch": [
+    {
+     "see": "Steps back at once and shouts.",
+     "means": "Your child may know their part.",
+     "next": "Ask, \"Where is our meeting place outside?\""
+    },
+    {
+     "see": "Wants to do the lid part.",
+     "means": "Your child wants to help.",
+     "next": "Say, \"You can fetch help faster than anyone. That is your part.\""
+    },
+    {
+     "see": "Would run for the fire extinguisher.",
+     "means": "That is not wrong for other fires.",
+     "next": "Say, \"A strong jet can spray burning oil about. Only a trained grown-up uses one. Everybody else gets out.\""
+    }
+   ],
+   "safety": "A game at a table: no stove, no pan, no fire. If a child is frightened, stop and talk about the smoke alarm and the way out. Smoke or fire: Everybody gets out at once, takes nothing and shuts doors behind them. Feel a shut door with the back of your hand. If it is hot or has smoke behind it, it stays shut: use another way out. If there is no other way out, stay behind the shut door, call 911 and signal at the window. Crawl low under smoke only if that is the only way out. Go to the meeting place, call 911 from outside and never go back in. Outside the US, use your own emergency number."
+  },
+  {
+   "id": "one-board-one-meal",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "meal": "tacos with raw ground beef, tomatoes and lettuce",
+      "raw": "the beef"
+     },
+     {
+      "meal": "fried rice with raw chicken, cucumber on the side",
+      "raw": "the chicken"
+     },
+     {
+      "meal": "pancakes with fresh strawberries",
+      "raw": "the egg and the flour"
+     },
+     {
+      "meal": "baked fish with a green salad",
+      "raw": "the fish"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or slips with one step on each",
+   "setup": "one board, one knife, one cook | the meal: {meal}",
+   "ask": "say: write or draw the steps in an order that keeps the raw thing away from what nobody cooks | the raw thing here: {raw} | where do hands get washed? where the board and bowls? | possible order: hands, the fresh food, put it aside; then the raw food; then wash board, knife, counter, hands; then cook",
+   "watch": [
+    {
+     "see": "puts the fresh food first",
+     "means": "may see which way germs would go",
+     "next": "ask: and if the raw food has to go first? (wash in between)"
+    },
+    {
+     "see": "washes after every step",
+     "means": "safe, a little slow",
+     "next": "ask: which two washes matter most?"
+    },
+    {
+     "see": "forgets the hands or the cloth",
+     "means": "they are easy to forget",
+     "next": "ask: what touched everything in this kitchen?"
+    },
+    {
+     "see": "sees no raw danger in egg or flour",
+     "means": "many people do not know",
+     "next": "say: both can carry germs until they are cooked"
+    }
+   ],
+   "safety": "planning only | when you cook it: raw meat is for a grown-up; do not rinse it; poultry to 165°F (74°C), ground meat 160°F (71°C), fish 145°F (63°C)"
+  },
+  {
+   "id": "answer-it-kindly",
+   "can": "answer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "My grandmother always washed the chicken",
+      "answer": "water splashes the germs about the sink and counter; heat kills them: 165°F (74°C) in the thickest part"
+     },
+     {
+      "claim": "It smells fine, so I can eat it",
+      "answer": "many germs that make people ill have no smell; what counts is how long it was warm"
+     },
+     {
+      "claim": "I only touched the raw meat for a second",
+      "answer": "a second is enough; soap, 20 seconds"
+     },
+     {
+      "claim": "Hot water alone cleans hands",
+      "answer": "soap lifts off grease and germs; the water may be warm or cold"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: somebody in the kitchen says: \"{claim}\"",
+   "ask": "ask: what would you answer, without making them feel silly? | answer: {answer} | what could you show them?",
+   "watch": [
+    {
+     "see": "explains how the germs would travel",
+     "means": "may use the reason, not only the rule",
+     "next": "ask: what would you do in their kitchen?"
+    },
+    {
+     "see": "only says: that is wrong",
+     "means": "knows the rule",
+     "next": "ask: what would you tell them to do, and why?"
+    },
+    {
+     "see": "agrees, because an old person said it",
+     "means": "respect is a good thing",
+     "next": "say: people did their best with what was known; we know more now"
+    }
+   ],
+   "safety": "talk only"
+  }
+ ],
+ "left_out": {
+  "burns, cuts and slips": "the page on kitchen hazards has them",
+  "numbers of ill people": "they frighten and do not teach a habit"
+ },
+ "sources": [
+  "https://www.cdc.gov/food-safety/prevention/index.html",
+  "https://www.cdc.gov/food-safety/foods/chicken.html",
+  "https://www.cdc.gov/food-safety/foods/no-raw-dough.html",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://longmontcolorado.gov/news/what-to-do-if-you-have-a-cooking-fire/",
+  "https://cambridgema.gov/en/cfd/News/2023/05/cookingfiresafety",
+  "https://in.gov/dhs/get-prepared/fire-safety/cooking-safety",
+  "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/",
+  "from memory: two days without vomiting or diarrhea before preparing food (CDC norovirus advice)"
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "title": "Screens that everyone can use",
+ "intro": "People use the same page in different ways: by eye, by ear, by touch, by keyboard or by voice. The learner is practicing which helps open a page to them, and how to make a page that works for more people.",
+ "errors": {
+  "says-only-what-it-is": {
+   "means": "The learner may think that any words will do.",
+   "next": "Ask, \"What do you know now that you did not know before?\""
+  },
+  "says-too-much": {
+   "means": "More words can feel kinder to the learner.",
+   "next": "Ask, \"Which part does the reader need here?\""
+  },
+  "adds-a-guess": {
+   "means": "It is tempting to tell a story.",
+   "next": "Ask, \"Can you see that, or do you think it?\""
+  },
+  "link-says-nothing": {
+   "means": "Beside the text around them, these words may seem clear.",
+   "next": "Cover everything but the link and ask, \"Where does it lead?\""
+  },
+  "good-link-refused": {
+   "means": "The learner may expect a whole sentence.",
+   "next": "Ask, \"Do you know what opens?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "The two may be easy to confuse.",
+   "next": "Put the two side by side and ask, \"What does one do that the other does not?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "The word may be new.",
+   "next": "Show it once on a real screen."
+  }
+ },
+ "tasks": {
+  "which-feature-helps": {
+   "title": "Which feature helps?",
+   "about": "This checks whether the learner can match a barrier with a feature that removes it."
+  },
+  "which-words-for-the-picture": {
+   "title": "Words for the picture",
+   "about": "This checks whether the learner can choose alt text that fits what the picture is for."
+  },
+  "does-the-link-stand-alone": {
+   "title": "Does the link stand alone?",
+   "about": "This checks whether the learner can tell link words that make sense alone."
+  },
+  "a-page-by-ear": {
+   "title": "A page by ear",
+   "materials": "You need {dev}, with its owner, and a page you both know, such as a weather page.",
+   "setup": "Practice first how to turn it off: {off}. {tool} changes how the device answers. Turn it on: {on}. Moving: {move}.",
+   "say": "The learner looks away from the screen and finds one thing by ear, for example tomorrow's weather. Help is allowed. After five minutes turn it off. Ask, \"What was easy to find? Where did you get stuck? Was that the tool, or the way the page was made?\"",
+   "watch": [
+    {
+     "see": "Finds it by jumping from link to link.",
+     "means": "The learner may have met the way many people really move through a page.",
+     "next": "Ask, \"What did the page do well?\""
+    },
+    {
+     "see": "Gets stuck and is annoyed.",
+     "means": "A first try is always slow. Practiced users are fast.",
+     "next": "Say, \"This is a new tool for you. Five minutes do not show what it is like to be blind.\""
+    },
+    {
+     "see": "Says: poor people, how hard.",
+     "means": "Pity is easy to feel here.",
+     "next": "Ask, \"Which mistake of the page would you mend?\""
+    },
+    {
+     "see": "Knows this tool already and uses it every day.",
+     "means": "The learner is the expert.",
+     "next": "Change parts and let the learner teach you."
+    },
+    {
+     "see": "Hears the word image, or a long file name.",
+     "means": "The picture has no alt text.",
+     "next": "Write one together for it."
+    }
+   ],
+   "safety": "A child uses only a machine and an account that a grown-up has allowed. A grown-up decides about settings. Set a quiet volume before headphones go on. Know the way to turn it off before you start.",
+   "values": {
+    "tell the voice assistant: turn on VoiceOver, or go to Settings, Accessibility, VoiceOver": "ask the voice assistant to turn on VoiceOver, or go to Settings, Accessibility, VoiceOver",
+    "tell the voice assistant: turn off VoiceOver": "ask the voice assistant to turn off VoiceOver",
+    "tell the voice assistant to turn it off; or both volume buttons for some seconds, if that shortcut is set up; or Settings, Accessibility, TalkBack: tap an entry once, then double tap it": "ask the voice assistant to turn it off, or hold both volume buttons for some seconds if that shortcut is set up. You can also go to Settings, Accessibility, TalkBack, where you tap an entry once and then double tap it",
+    "Command and F5, or with a fingerprint key: hold Command and press that key three times quickly": "press Command and F5. With a fingerprint key, hold Command and press that key three times quickly"
+   }
+  },
+  "draw-what-i-say": {
+   "title": "Draw what I say",
+   "materials": "You need {pic}, plus paper and a pencil for the listener.",
+   "setup": "Sit so that the listener cannot see the picture. Here {use}.",
+   "say": "Say, \"Tell me what the picture shows in two sentences.\" The listener says back what is clear, and draws it if there is time. Compare with the picture. Then ask, \"Can you make it one sentence? What must stay?\"",
+   "watch": [
+    {
+     "see": "Starts with what the listener wants to know.",
+     "means": "The learner may be thinking of the reader.",
+     "next": "Ask, \"What did you leave out, and why?\""
+    },
+    {
+     "see": "Lists every color and thing.",
+     "means": "That is careful, but the point gets lost.",
+     "next": "Ask, \"Which three words would you keep?\""
+    },
+    {
+     "see": "Says how it feels, not what is there.",
+     "means": "That is fine for a story picture and too little for a map.",
+     "next": "Ask, \"What can you see that makes you feel so?\""
+    },
+    {
+     "see": "Has a listener who does not know colors by sight, or does not see.",
+     "means": "Then the listener is the best judge.",
+     "next": "Ask the listener what was useful."
+    },
+    {
+     "see": "Points at the picture.",
+     "means": "That is natural.",
+     "next": "Say, \"I am on the phone.\""
+    }
+   ],
+   "safety": "Use no photos of real people from the web. Use your own pictures or a book."
+  },
+  "mend-this-notice": {
+   "title": "Mend the notice",
+   "materials": "Paper and pens, or a practice page on a computer.",
+   "setup": "Draw a notice, or a screen with a video, for a made-up party, with this fault: {bad}.",
+   "say": "Ask, \"Who cannot use this notice?\" The learner mends it. One way: {good}. It helps {who}. Ask, \"Did mending it make it worse for anybody?\"",
+   "watch": [
+    {
+     "see": "Names a person in a situation, not only an illness.",
+     "means": "The learner may see that the page makes the barrier.",
+     "next": "Ask, \"Who else?\""
+    },
+    {
+     "see": "Says: there is nobody like that here.",
+     "means": "You often cannot see it.",
+     "next": "Say, \"More than one in four grown-ups in the US has a disability. Many do not show.\""
+    },
+    {
+     "see": "Mends it in another way.",
+     "means": "There are many good ways.",
+     "next": "Test it: read it from far away, or listen to it."
+    },
+    {
+     "see": "Makes the letters bigger and does nothing more.",
+     "means": "That helps some people, not all.",
+     "next": "Ask, \"What about somebody who listens?\""
+    }
+   ],
+   "safety": "Keep marker caps away from a child under 3 or one who puts things in the mouth."
+  }
+ },
+ "lines": {
+  "tool": "Which feature helps most here? Tap one. Then tap the check mark.",
+  "tool.why": "Each feature opens one way in. Many people use several, and everybody may use them.",
+  "alt.map": "The picture stands beside the words: how to find us. Which alt text helps most? Tap one. Then tap the check mark.",
+  "alt.map.why": "The reader wants to get there, so the way is what counts.",
+  "alt.cat": "A page asks: is this your lost cat? Which alt text helps most? Tap one. Then tap the check mark.",
+  "alt.cat.why": "To know the cat again you need its marks.",
+  "alt.plant": "A page shows how to water a plant. Which alt text helps most? Tap one. Then tap the check mark.",
+  "alt.plant.why": "The step is what the reader needs.",
+  "alt.button": "The picture is a button that starts a search. Which alt text helps most? Tap one. Then tap the check mark.",
+  "alt.button.why": "For a button, say what it does, not how it looks.",
+  "alt.sign": "The picture is a photo of a sign. Nothing else tells the hours. Which alt text helps most? Tap one. Then tap the check mark.",
+  "alt.sign.why": "Words that stand only in the picture must be in the alt text.",
+  "alt.chart": "A page is about how a class comes to school. Which alt text helps most? Tap one. Then tap the check mark.",
+  "alt.chart.why": "The message of the chart is what counts. The numbers can stand in the text.",
+  "alt.line": "A wavy line only decorates the page. What is best? Tap one. Then tap the check mark.",
+  "alt.line.why": "A picture that tells nothing gets empty alt text. Then nobody has to listen to it.",
+  "alt.bridge": "A news page tells of a storm. Which alt text helps most? Tap one. Then tap the check mark.",
+  "alt.bridge.why": "Say what the news is about and what can be seen.",
+  "alt.stairs": "A page tells how to get into a museum. Which alt text helps most? Tap one. Then tap the check mark.",
+  "alt.stairs.why": "Somebody with a wheelchair or a stroller needs to know the way in.",
+  "link": "You hear only this link. Do you know what it opens? Tap one. Then tap the check mark.",
+  "link.yes": "The words name the thing that opens.",
+  "link.no": "Heard alone, these words could open anything.",
+  "tool.cap": "Captions show the spoken words while the picture runs.",
+  "tool.reader": "A screen reader says aloud what is on the screen.",
+  "tool.mag": "A magnifier makes one part of the screen big.",
+  "tool.voice": "With voice typing you speak and the words are written.",
+  "tool.keys": "With keyboard control, Tab goes from link to link and Enter opens.",
+  "tool.contrast": "Strong contrast sets dark against pale.",
+  "tool.motion": "Less motion stops things from sliding and flashing.",
+  "tool.alt": "Alt text holds the words for a picture.",
+  "tool.script": "A transcript is all the spoken words to read.",
+  "tool.heads": "A screen reader jumps from one real heading to the next."
+ }
+}

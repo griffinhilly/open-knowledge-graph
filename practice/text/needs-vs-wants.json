@@ -1,0 +1,167 @@
+{
+ "title": "Needs and wants",
+ "intro": "Your child is learning that a need is something people must have to stay alive and well. A want is something nice that we can live well without, and the line between them is not sharp.",
+ "errors": {
+  "strong-wish-is-need": {
+   "means": "In everyday talk we say \"I need it\" for both.",
+   "next": "Ask, \"What happens to the body without it?\""
+  },
+  "dislike-is-want": {
+   "means": "Your child may be going by joy or by price.",
+   "next": "Ask, \"Can a person stay well without it?\""
+  },
+  "names-what-was-chosen": {
+   "means": "Your child may not yet see the thing left behind as part of the choice.",
+   "next": "Ask, \"What could they have had instead?\""
+  },
+  "choice-costs-nothing": {
+   "means": "Your child may be thinking only of money.",
+   "next": "Ask, \"What else could they have done with that hour or money?\""
+  },
+  "forgets-a-part": {
+   "means": "Your child may have stopped one step early.",
+   "next": "Write each amount down and add them one by one."
+  },
+  "wants-are-bad": {
+   "means": "Your child may have learned that needs are good and wants are bad.",
+   "next": "Ask, \"Is there anything wrong with the game?\""
+  },
+  "same-for-everybody": {
+   "means": "Your child may take the lists in books as the whole truth.",
+   "next": "Ask, \"How does each of them get there?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "must-have-or-nice": {
+   "title": "Must have or nice",
+   "about": "Your child tells clear needs from clear wants."
+  },
+  "what-does-it-cost": {
+   "title": "What does it cost",
+   "about": "Your child works out what a choice costs and what is left."
+  },
+  "it-depends-on": {
+   "title": "It depends",
+   "materials": "Nothing needed.",
+   "setup": "The thing is {thing}. Take turns arguing it. You can each take one side.",
+   "say": "One says, \"It is {a}.\" The other says, \"It is {b}.\" Ask, \"What is right in each? What does it depend on?\" For example, it depends on {on}. Your child makes up a person for whom it is a need and one for whom it is a want. There is no single right answer. The reasons count.",
+   "watch": [
+    {
+     "see": "Says what it depends on.",
+     "means": "Your child may see that the line is not sharp.",
+     "next": "Let your child choose the next thing to argue about."
+    },
+    {
+     "see": "Stays with one side and has a reason.",
+     "means": "That is fair.",
+     "next": "Ask, \"What would the other one say to that?\""
+    },
+    {
+     "see": "Says a need is only food, water, clothes and a home.",
+     "means": "That is the list in many books.",
+     "next": "Ask, \"And medicine? And somebody who looks after a baby?\""
+    },
+    {
+     "see": "Tells that something is missing at home.",
+     "means": "It may be a worry.",
+     "next": "Listen and do not turn it into a lesson. A school or doctor can say where a family gets help."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child may need a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ]
+  },
+  "room-for-six": {
+   "title": "Room for six",
+   "materials": "Ten slips of paper and a pencil.",
+   "setup": "The trip is only in your minds: {trip}. What is there: {there}. Write each of these on a slip: {things}.",
+   "say": "\"We have room for six. Choose, and say why for each.\" Then say, \"Surprise: {worst}. Would you change one?\" Last, \"Now there is room for four. What goes, and what does leaving it cost?\" Ask, \"Is one thing here only for joy and still worth its place?\"",
+   "watch": [
+    {
+     "see": "Starts with what keeps people safe and well, and gives reasons.",
+     "means": "Your child may be able to put things in order of importance.",
+     "next": "Your child plans a trip for you, with a surprise."
+    },
+    {
+     "see": "Takes a game or a book among the six.",
+     "means": "A week is long, and joy counts too.",
+     "next": "Ask, \"What did it push out? Is that all right?\""
+    },
+    {
+     "see": "Takes the things they like and forgets water or food.",
+     "means": "Your child may be thinking of a holiday.",
+     "next": "Go through one day there, from waking up to night."
+    },
+    {
+     "see": "Uses one thing for two jobs.",
+     "means": "That is clever. It saves room.",
+     "next": "Look for one more like that."
+    }
+   ],
+   "safety": "This is a game of pretend. Matches and stoves are for grown-ups.",
+   "values": {
+    "a stove, wood and beds; no shop": "a stove, wood and beds, but no shop",
+    "a hut with beds; no water to drink": "a hut with beds, but no water to drink",
+    "your own beds and clothes; the tap works": "your own beds and clothes, and the tap works"
+   }
+  },
+  "three-ways-to-meet-it": {
+   "title": "Three ways",
+   "materials": "Paper and a pencil.",
+   "setup": "The need is {need}.",
+   "say": "\"Find three ways: one that costs little or nothing, one in the middle and one very fancy.\" Ask, \"Do all three do the job? What more does the fancy one give? Is that worth it, and to whom?\" Then your child draws an ad that makes the fancy one look like a must-have. Ask, \"Which words does the ad use?\"",
+   "watch": [
+    {
+     "see": "Sees what all three do and what the fancy one adds.",
+     "means": "Your child may be able to look behind a price.",
+     "next": "Look at a real ad together with the same question."
+    },
+    {
+     "see": "Says the one that costs most is the best.",
+     "means": "Ads say so all day.",
+     "next": "Ask, \"How would you test that?\""
+    },
+    {
+     "see": "Says the cheap one is always right.",
+     "means": "Sometimes a better one lasts longer.",
+     "next": "Ask, \"How long will each one last?\""
+    },
+    {
+     "see": "Finds a way that uses what is already there.",
+     "means": "That is very good.",
+     "next": "Try it out together, if it is safe."
+    }
+   ],
+   "safety": "For light, use no candles. Try out lamps only."
+  }
+ },
+ "lines": {
+  "need": "Must people have this, or is it nice to have? Tap one. Then tap the check mark.",
+  "need.n": "Without it people get ill or are in danger, whatever it costs.",
+  "need.w": "It can be a great joy, but people stay well without it.",
+  "cost.ball": "What does Ben give up? Tap one. Then tap the check mark.",
+  "cost.ball.why": "With $10 he cannot have both. Choosing the ball means no book.",
+  "cost.three": "Can she pay for all three? Tap one. Then tap the check mark.",
+  "cost.three.why": "4 and 3 and 6 make 13, and she has 12.",
+  "cost.left": "How much is left to choose with? Tap one. Then tap the check mark.",
+  "cost.left.why": "4 and 3 make 7. 12 take away 7 leaves 5.",
+  "cost.pool": "What does he give up? Tap one. Then tap the check mark.",
+  "cost.pool.why": "Time runs out too. He cannot spend the same morning twice.",
+  "cost.vote": "What does the class give up? Tap one. Then tap the check mark.",
+  "cost.vote.why": "The hour is enough for only one of them.",
+  "cost.kite": "How much does she have for the kite now? Tap one. Then tap the check mark.",
+  "cost.kite.why": "Three weeks make $6. Take away $4, and $2 are left.",
+  "cost.coat": "What is a good reason for that? Tap one. Then tap the check mark.",
+  "cost.coat.why": "The coat guards him from the cold. The game can wait.",
+  "cost.car": "Who would find it harder to do without a car? Tap one. Then tap the check mark.",
+  "cost.car.why": "The Bells can take the bus. The Hills cannot easily reach a doctor.",
+  "cost.tree": "What do they give up? Tap one. Then tap the check mark.",
+  "cost.tree.why": "Room runs out too. The pear tree stands where the willow could be."
+ }
+}

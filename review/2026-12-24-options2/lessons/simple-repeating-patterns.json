@@ -1,0 +1,11 @@
+{
+ "id": "simple-repeating-patterns",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Square — because the core unit is circle-square-triangle and square is next in the cycle\"",
+   "new": "    - \"Square — because circle, square, triangle keeps going round\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

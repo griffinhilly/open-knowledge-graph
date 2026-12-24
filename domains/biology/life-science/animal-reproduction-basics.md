@@ -23,42 +23,55 @@ status: validated
 # Animal Reproduction Basics
 
 ## Core Idea
-Animals reproduce to create offspring and continue their species. There are two main types of reproduction: sexual reproduction (requiring two parents — a sperm cell from the male and an egg cell from the female combine to form a new organism with a mix of both parents' genes) and asexual reproduction (requiring only one parent — the offspring is genetically identical to the parent). Most familiar animals reproduce sexually, which creates genetic diversity that helps populations adapt. Some simpler animals (like starfish and hydra) can reproduce asexually. The type of reproduction affects how much variation exists in a population.
+Animals reproduce: they have young. So their kind goes on, though no animal plans it. With two parents (sexual reproduction), a sperm cell from the male joins an egg cell from the female, and the young one has a mix of both parents' instructions (genes). With one parent (asexual reproduction), the young one is a copy, or very nearly, such as a bud of a hydra. Most animals we know have two parents. Hydras, some flatworms, aphids in summer, some lizards and a few kinds of starfish can have young alone. A mix makes the young differ, so when conditions change, it is likelier that some of them cope.
 
 ## How It's Best Learned
-Compare sexual and asexual reproduction using a chart: number of parents, genetic makeup of offspring, advantages, and disadvantages. Use examples students know: dogs (sexual — puppies look different from each other) vs. budding in hydra (asexual — new hydra is identical to parent). Discuss why genetic diversity matters — a disease that kills one individual might not kill others if they are genetically different. Connect to heredity: sexual reproduction shuffles genes from two parents, creating unique offspring each time.
+1. Begin with two stories. Two dogs have six puppies, all different. A hydra, a tiny water animal, grows a bud that breaks off, and the bud is a copy.
+2. For each animal, ask how many parents passed on their instructions. One or two?
+3. Sort. Two parents: dogs, hens, frogs, trout, whales, seahorses. One parent: hydra, a flatworm that splits, aphids in summer, a few kinds of lizards that are all female, some stick insects, a few sea stars such as Linckia.
+4. Take care: laying eggs or giving birth is another question. A hen lays eggs without a rooster, but no chick comes out of them.
+5. Then ask where egg and sperm meet: inside the body (birds, mammals, insects) or outside in the water (most fish, most frogs).
+6. Last, play it with numbers on slips. Make eight copies with one number and eight mixed ones. A die says which number falls ill. Which group lasts longer? Slips and die: choking risk for a child under 3 or one who mouths things.
+
+If you are stuck, go back to the puppies and ask why no two are alike.
 
 ## Common Misconceptions
 - Thinking all animals reproduce the same way — reproductive strategies vary enormously, from egg-laying to live birth to budding.
 - Believing sexual reproduction always requires mating — some animals fertilize externally (fish release eggs and sperm into the water).
-- Assuming asexual reproduction is inferior — it is actually very efficient when conditions are stable; the offspring are perfectly adapted to the current environment.
+- Thinking that having young alone is worse. It is fast and needs no partner. Copies do well where the parent does well, as long as the place stays the same.
 
 ## Questions
 
 ```yaml
-- question: "What is the main advantage of sexual reproduction over asexual reproduction?"
+- question: "What is the main good side of having young with two parents?"
   type: multiple-choice
-  options: ["It is faster", "It requires fewer resources", "It produces genetically diverse offspring, increasing the population's ability to survive changing conditions", "It always produces more offspring"]
+  options: ["It is always faster", "It needs less food", "The young differ", "It gives more young"]
   answer: 2
-  explanation: "Sexual reproduction combines genes from two parents, creating offspring with unique genetic combinations. This diversity means that if the environment changes or a disease strikes, some individuals may have traits that help them survive — the population does not rely on one set of genes. Asexual reproduction is faster and simpler, but all offspring are genetically identical, making the entire population vulnerable to the same threats."
+  explanation: "Each young one gets its own mix of instructions, called genes, from both parents. If a sickness comes or the place changes, it is likelier that some can cope. One parent alone is faster and needs no partner, but the young are copies or nearly so, and share the same weak points."
 
-- question: "In asexual reproduction, the offspring are genetically different from the parent."
+- question: "In asexual reproduction, the young get a mix of genes from two parents."
   type: true-false
   answer: false
-  explanation: "In asexual reproduction, there is only one parent, and the offspring are genetically identical to that parent (they are clones). All the DNA comes from a single individual, so there is no mixing of genetic material. Genetic diversity only arises through rare mutations. In sexual reproduction, by contrast, each offspring is genetically unique because it receives a mix of DNA from two parents."
+  explanation: "In asexual reproduction there is only one parent, so nothing from a second parent is mixed in. A copy of one parent is the same or very nearly the same: small changes (mutations) happen now and then. With two parents, nearly every young one has its own mix; only identical twins share one."
 
-- question: "Explain why a population that reproduces only asexually might be at greater risk from a new disease than a sexually reproducing population."
+- question: "One group of animals are all copies of one mother. Another group is a mix. A new sickness comes. Which group is in more danger, and why?"
   type: short-answer
-  answer: "In an asexually reproducing population, all individuals are genetically identical. If a new disease can infect one individual, it can likely infect all of them because they all share the same genetic vulnerabilities. In a sexually reproducing population, individuals are genetically diverse — some may have natural resistance to the disease and survive, allowing the population to continue."
-  explanation: "This is one of the main evolutionary arguments for sexual reproduction. Despite being slower and more energy-intensive than asexual reproduction, the genetic diversity it produces provides a population-level 'insurance policy' against threats like disease, parasites, and environmental change."
+  answer: "The copies. They share nearly the same instructions, called genes, so what harms one can harm most of them. In the mixed group some may be able to resist the sickness."
+  explanation: "Having two parents takes more time and a partner. But the young differ, and that helps the group when something new comes. Copies do well as long as little changes."
 ```
 
 ## Explainer
 
-Every species must reproduce to avoid extinction, and animals have evolved two fundamentally different strategies to create the next generation. Understanding these strategies explains why some populations are full of unique individuals while others are nearly identical.
+A kind of animal goes on only if some of its members have young. There are two ways: with two parents or with one.
 
-Sexual reproduction involves two parents. The female produces an egg cell, and the male produces a sperm cell. When a sperm fertilizes an egg, the resulting cell — called a zygote — contains a mix of DNA from both parents. This means every offspring is genetically unique (except for identical twins, which develop from a single fertilized egg that splits). The mix of genes creates variation — siblings share parents but look and behave differently because each received a different combination of genes. This variation is enormously important: it gives the population a range of traits, increasing the chances that some individuals will survive if conditions change.
+With two parents, the female makes egg cells and the male makes sperm cells. One sperm cell joins one egg cell. This is called fertilization. The new cell holds instructions, called DNA, from both parents, half from each. It grows into the young one. Each puppy of a litter gets another half from each parent. So the puppies are kin and still differ.
 
-Asexual reproduction requires only one parent. The parent organism produces offspring that are genetically identical to itself — clones. This might seem limiting, but it has advantages: it is fast, it requires no mate, and every individual can reproduce. Some animals that use asexual reproduction include hydra (which grows a bud that pinches off as a new individual), starfish (which can regrow a complete new organism from a severed arm, in some species), and certain species of lizards and insects. When conditions are stable and the parent is well-adapted, producing identical copies is an efficient strategy.
+With one parent, the young one is a copy, or very nearly, since a tiny change, called a mutation, happens now and then. A hydra grows a bud that breaks off. Some flatworms split, and each half grows whole again. Sea anemones and coral polyps can divide. In summer, aphids have daughters without males. Some stick insects, and a few kinds of lizards that are all female, lay eggs that hatch without a father.
 
-Fertilization — the union of sperm and egg — can happen in different ways. In internal fertilization (most mammals, birds, and reptiles), sperm is transferred directly into the female's body, where it meets the egg. In external fertilization (most fish and amphibians), both eggs and sperm are released into the water, and fertilization occurs outside the body. External fertilization requires water and typically involves producing huge numbers of eggs to compensate for the many that will not be fertilized. A single female frog may lay thousands of eggs, while a single elephant produces one calf at a time — the strategies differ, but both keep the species going. The key difference between sexual and asexual reproduction is genetic diversity: sexual reproduction creates unique individuals that collectively give the population resilience; asexual reproduction creates identical individuals that thrive in stable, predictable conditions.
+Both ways have a good side. Copying is fast, needs no partner and works well while the place stays the same. With a mix, when a sickness or a hot summer comes, it is likelier that some can cope.
+
+Where do egg and sperm meet? In birds, mammals and insects, they meet inside the female. In most fish and most frogs, they meet outside, in the water. That works only where it is wet. A male seahorse carries eggs in a pouch, but a female made them. So there are two parents.
+
+A frog may lay thousands of eggs, and most eggs and tadpoles are eaten. An elephant has one calf at a time and guards it for years. Both ways keep the kind going.
+
+Try this: a female trout lays her eggs in a stream, but no male is near. Will young trout hatch? No, because no sperm cells have joined the egg cells.

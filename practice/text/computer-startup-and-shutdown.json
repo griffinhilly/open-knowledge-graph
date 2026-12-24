@@ -1,0 +1,159 @@
+{
+ "title": "Sleep, restart and shut down",
+ "intro": "Learning why a computer is shut down the proper way, and how sleep, restart and shut down differ.",
+ "errors": {
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Do two together, and say the reason aloud each time."
+  },
+  "sleep-taken-for-off": {
+   "means": "The dark screen looks the same, so sleep and off may be mixed up.",
+   "next": "Ask: \"Does it need a while to start, or is it back at once?\""
+  },
+  "off-taken-for-sleep": {
+   "means": "The learner may be used to sleep only, and expect open work to wait.",
+   "next": "Ask: \"Is there any power for the memory?\""
+  },
+  "sleep-taken-for-saving": {
+   "means": "Sleep may look like saving, since the work comes back.",
+   "next": "Ask: \"What if the battery ran out?\""
+  },
+  "thinks-it-saves-for-you": {
+   "means": "The learner may trust the computer to save. Some programs do, many do not.",
+   "next": "Look together for the name of the file, or for the word Saved."
+  },
+  "restart-taken-for-off": {
+   "means": "Restart and shut down may be mixed up, since both go dark at first.",
+   "next": "Ask: \"Who turns it on again?\""
+  },
+  "restart-taken-for-wiping": {
+   "means": "The learner may mix up restart and reset.",
+   "next": "Say: \"Reset is another thing, and it asks you first.\""
+  },
+  "cuts-the-power-too-soon": {
+   "means": "The learner may have seen the power button work before.",
+   "next": "Ask: \"Is there a smaller step?\""
+  },
+  "another-guess": {
+   "means": "It may be a guess.",
+   "next": "Read the scene again together. Ask: \"What still works?\""
+  },
+  "starts-at-the-end": {
+   "means": "The learner may have tapped the last step first.",
+   "next": "Ask: \"What does your finger do first?\""
+  },
+  "swaps-two-steps": {
+   "means": "The hidden steps may be new.",
+   "next": "Watch a real start together and name what you see."
+  }
+ },
+ "lines": {
+  "which": "Is this sleep, restart or shut down? Tap one. Then tap the check mark.",
+  "which.sleep": "In sleep, open programs wait in memory. Memory needs a little power.",
+  "which.restart": "A restart goes off and comes on again by itself, with a fresh system.",
+  "which.off": "After shut down, the computer stays off until somebody turns it on.",
+  "inside-on": "What happens when a computer is turned on? Tap them in order. Then tap the check mark.",
+  "inside-on.why": "The system is on the drive. It must load before you sign in.",
+  "inside-off": "What happens when a computer is shut down the proper way? Tap them in order. Then tap the check mark.",
+  "inside-off.why": "Programs and files come first. Power goes last, so nothing is cut off half-way.",
+  "then.lid": "What do you find when you open it? Tap one. Then tap the check mark.",
+  "then.lid.why": "Sleep keeps the open page in memory. It does not save it.",
+  "then.street": "What may happen to the page? Tap one. Then tap the check mark.",
+  "then.street.why": "Memory needs power. So save before you walk away.",
+  "then.dont": "What happens to the changes? Tap one. Then tap the check mark.",
+  "then.dont.why": "A proper shutdown gives you the chance to save. The choice is yours.",
+  "then.update": "What is best now? Tap one. Then tap the check mark.",
+  "then.update.why": "An update changes the system. Cut off half-way, it may not start again.",
+  "then.one": "What do you try first? Tap one. Then tap the check mark.",
+  "then.one.why": "The smallest step that may help comes first.",
+  "then.all": "What is left to do? Tap one. Then tap the check mark.",
+  "then.all.why": "This is the last way out. Unsaved work is probably lost.",
+  "then.nightly": "What is worth trying? Tap one. Then tap the check mark.",
+  "then.nightly.why": "Many Windows computers keep part of the system at shut down. Restart loads it fresh.",
+  "then.saved": "Where is the letter? Tap one. Then tap the check mark.",
+  "then.saved.why": "A restart empties memory, not the drive.",
+  "which.lid": "On most laptops, closing the lid means sleep, unless the setting was changed.",
+  "which.month": "For a long break nothing needs to wait. Sleep slowly drains the battery.",
+  "which.move": "Switched off, nothing is running, and it cannot wake up on the way."
+ },
+ "tasks": {
+  "sleep-restart-or-off": {
+   "title": "Sleep, restart or off",
+   "about": "This checks whether the learner can tell the three apart by what they do."
+  },
+  "what-happens-inside": {
+   "title": "What happens inside",
+   "about": "This checks whether the learner can put the hidden steps of starting and shutting down in order."
+  },
+  "what-will-you-find": {
+   "title": "What will you find",
+   "about": "This checks whether the learner can tell what happens to work, and choose the smallest step."
+  },
+  "two-line-test": {
+   "title": "The two-line test",
+   "materials": "A computer, and a new practice file in a program that asks before it closes: Word with the file on this computer and AutoSave off, or LibreOffice Writer. Do not use Notepad on Windows 11, TextEdit on a Mac or Google Docs: they keep changes by themselves. With no such program, do only the sleep round.",
+   "setup": "In the practice file, type line one: saved. Save the file with a name. Type line two: not saved. Do not save again. Sleep and Restart are in the same menu as Shut down. A Chromebook sleeps when you close the lid.",
+   "say": "Ask first: \"Which lines will be there afterwards?\" Then say: \"Now {act}.\" Look and compare. The answer: {answer}. Ask: \"What does that tell you about the moment before you leave the computer?\"",
+   "watch": [
+    {
+     "see": "Predicts it, and gives memory or the drive as the reason.",
+     "means": "May understand what saving does.",
+     "next": "Ask: \"What would a power cut do?\""
+    },
+    {
+     "see": "Both lines are there when only one was expected.",
+     "means": "The program or the system may have kept a copy by itself.",
+     "next": "Look together for the words Saved or AutoSave. It is good to know this about the program."
+    },
+    {
+     "see": "Expects everything to be lost.",
+     "means": "May think a restart wipes the computer.",
+     "next": "Open an old file and show that it is still there."
+    },
+    {
+     "see": "Is afraid to choose not to save.",
+     "means": "A sensible habit.",
+     "next": "Say: \"This file is made to be lost. That is why we use it.\""
+    }
+   ],
+   "safety": "Use a file made for practice, with made-up text: no real names, addresses or passwords. Save all other work first. Never test this by pulling the plug or holding the power button: that can damage files.",
+   "values": {
+    "both lines are there; sleep kept them in memory, but line two is still not saved": "both lines are there. Sleep kept them in memory, but line two is still not saved",
+    "only line one is there; line two was never on the drive": "only line one is there. Line two was never on the drive",
+    "only line one is there; the restart emptied the memory": "only line one is there. The restart emptied the memory"
+   }
+  },
+  "what-would-you-tell-them": {
+   "title": "Give some advice",
+   "materials": "Nothing is needed.",
+   "setup": "Say: \"Somebody asks you: '{who}. What should I do with the computer?'\"",
+   "say": "Ask: \"Sleep, restart or shut down? Why?\" One good answer: {answer}. Ask: \"What must they do first in every case?\" The answer: save their work. Ask: \"How would you explain the three words to someone who has never used a computer?\"",
+   "watch": [
+    {
+     "see": "Gives a reason with memory, power or a fresh start.",
+     "means": "May use the idea in a new case.",
+     "next": "Ask: \"What would happen with each of the other two?\""
+    },
+    {
+     "see": "Says to always shut down.",
+     "means": "Safe, if a little slow.",
+     "next": "Ask: \"What do you lose by doing it at lunch?\""
+    },
+    {
+     "see": "Says to just close the lid.",
+     "means": "On most laptops that is sleep.",
+     "next": "Ask: \"Is that enough for a month?\""
+    },
+    {
+     "see": "Gives another answer with a good reason.",
+     "means": "Habits differ, and the reason counts.",
+     "next": "Accept it."
+    }
+   ],
+   "values": {
+    "since this morning my computer has been slow and strange": "Since this morning my computer has been slow and strange",
+    "my laptop goes into a bag for a long flight": "My laptop goes into a bag for a long flight"
+   }
+  }
+ }
+}

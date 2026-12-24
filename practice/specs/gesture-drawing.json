@@ -1,0 +1,236 @@
+{
+ "topic": "gesture-drawing",
+ "understand": {
+  "what": "a gesture drawing says what a body is doing: which way it leans, bends, pushes or rests",
+  "line": "begin with one line through the whole pose; it is not an edge you can see",
+  "time": "the clock is there to make you choose; what matters most comes first",
+  "not": "it may be messy; it has another job than an outline or a careful study"
+ },
+ "can": {
+  "feel": {
+   "claim": "explain",
+   "does": "finds the lean and the weight of a pose with the own body"
+  },
+  "fast": {
+   "claim": "produce",
+   "does": "draws several quick poses from life, the big line first"
+  },
+  "read": {
+   "claim": "recognize",
+   "does": "knows a pose again from one line"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "says what a quick and a slow drawing each show"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "be-it-then-draw-it",
+   "can": "feel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pose": "pulling a very heavy sack",
+      "line": "a slant backward, weight on the heels"
+     },
+     {
+      "pose": "reaching for something high, feet on the floor",
+      "line": "one long stretch from the feet to the fingers"
+     },
+     {
+      "pose": "sitting on a step, very tired",
+      "line": "a bend like a C, weight on the seat"
+     }
+    ]
+   },
+   "materials": "a free floor | large paper, a thick pencil or crayon | a clock",
+   "setup": "your child takes the pose first: {pose}",
+   "ask": "ask in the pose: where is your weight? which way does your back go? draw that in the air with one arm | then you take the pose, and your child has thirty seconds: first one line through all of you, then the rest | swap: you draw your child | for you: {line} | ask: can you see in the drawing where it is heavy?",
+   "watch": [
+    {
+     "see": "the first line goes through the whole body",
+     "means": "starts with what the body does",
+     "next": "ask: now the same with only three lines"
+    },
+    {
+     "see": "starts with a face or a finger",
+     "means": "starts with what is interesting",
+     "next": "say: this time no face; the back first"
+    },
+    {
+     "see": "says the drawing is bad",
+     "means": "judges it like a portrait",
+     "next": "ask: could I take the pose from it? try it"
+    },
+    {
+     "see": "does not want to pose or be drawn",
+     "means": "fine",
+     "next": "use a toy with movable arms"
+    }
+   ],
+   "safety": "clear the floor; no chairs or sills to climb; stop when a pose hurts or wobbles | only pretend to pull | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "people-and-pets-who-do-not-wait",
+   "can": "fast",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "someone folding laundry"
+     },
+     {
+      "who": "someone brushing their teeth or combing their hair"
+     },
+     {
+      "who": "a pet at home, or birds seen from a closed window"
+     },
+     {
+      "who": "someone at home playing or practicing music"
+     }
+    ]
+   },
+   "materials": "a sheet with six spaces | a soft pencil or a crayon | a clock",
+   "setup": "ask first: may I draw you? | sit where nobody trips over you",
+   "ask": "say: draw {who}, six times. thirty seconds each. when it moves, start the next one, do not wait | first the big line, then where it is heavy, then arms and legs or wings if there is time | ask: which of the six moves the most? what did you put down first in that one?",
+   "watch": [
+    {
+     "see": "goes on to the next drawing at once",
+     "means": "accepts that it moves",
+     "next": "say: twenty seconds now"
+    },
+    {
+     "see": "waits until the pose comes back",
+     "means": "wants to finish",
+     "next": "say: it will not; keep the half one, start another"
+    },
+    {
+     "see": "all six look alike",
+     "means": "may draw from the head",
+     "next": "say: only the back this time"
+    },
+    {
+     "see": "makes only a few lines",
+     "means": "may be just what is needed",
+     "next": "ask: what does this line say?"
+    }
+   ],
+   "safety": "ask people first; no strangers | watch pets from a distance; keep your face away from a pet that is eating or sleeping; look at birds, do not feed or touch | window closed or guarded | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "one-line-guess",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "set": "throwing a ball, picking up a coin, standing at attention"
+     },
+     {
+      "set": "leaning on a wall, bowing, jumping up"
+     },
+     {
+      "set": "pushing a cart, stretching after sleep, sitting on the floor"
+     }
+    ]
+   },
+   "materials": "paper, a thick crayon",
+   "setup": "write or say the three poses: {set}",
+   "ask": "your child secretly chooses one and draws it with a single line | you guess which one, by taking the pose that the line shows | then swap: you draw, your child acts it out | ask: which one is hardest to tell? what could one more line add? add only that one | for you: more than one line can be right",
+   "watch": [
+    {
+     "see": "the line bends or leans like the body",
+     "means": "has found the main direction",
+     "next": "choose three poses that are more alike"
+    },
+    {
+     "see": "draws a thin figure with a head",
+     "means": "more than one line, but it reads",
+     "next": "say: which one of these lines says the most? keep that one"
+    },
+    {
+     "see": "you guess wrong",
+     "means": "the pose may look alike from the side",
+     "next": "ask your child to stand like the line, then look again"
+    }
+   ],
+   "safety": "clear the floor; act slowly, throw nothing | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "thirty-seconds-or-three-minutes",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a toy animal set up as if it runs"
+     },
+     {
+      "thing": "a coat hanging from a hook"
+     },
+     {
+      "thing": "a person at home who reads"
+     }
+    ]
+   },
+   "materials": "{thing} | two sheets, a pencil | a clock",
+   "setup": "if it is a person, ask first",
+   "ask": "sheet one: thirty seconds. sheet two: three minutes, with care, along the edges | lay them side by side | ask: what does the quick one show better? what does the slow one show better? | then: which one would you use to tell somebody how it hangs, moves or sits? which one to tell what it looks like? | ask: a friend says that quick drawings are only bad drawings. what do you say?",
+   "watch": [
+    {
+     "see": "says that each one has its own job",
+     "means": "the main idea",
+     "next": "ask: which one would you make first for a big picture?"
+    },
+    {
+     "see": "likes the slow one better",
+     "means": "taste",
+     "next": "ask: is there a line in the quick one that you want to keep?"
+    },
+    {
+     "see": "the quick one is a hurried outline",
+     "means": "did the same, only faster",
+     "next": "say: begin with one line from end to end, then the heavy places"
+    },
+    {
+     "see": "both look the same",
+     "means": "the thing is very still",
+     "next": "take something that leans or hangs"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "websites with timed photos of people": "several show unclothed models; people and toys at home are enough",
+  "body proportions": "no measuring or comparing of bodies",
+  "slow drawing of edges": "contour-drawing"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/classroom_resources/tips_tools/downloads/aa_gesture_sketch.pdf",
+  "https://line-of-action.com/en (summary only: poses come clothed and nude)"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "telling-time-to-the-hour",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"3:00 — the minute hand is at 12 meaning zero minutes, and the hour hand is at 3\"",
+   "new": "    - \"3:00 — zero minutes, and the hour hand is at 3\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

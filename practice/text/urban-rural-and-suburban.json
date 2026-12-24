@@ -1,0 +1,179 @@
+{
+ "title": "City, country and suburb",
+ "intro": "Your child is learning to tell urban, rural and suburban places apart, using several signs. There are no sharp lines between them, and no kind is better.",
+ "errors": {
+  "one-sign-is-enough": {
+   "means": "Your child may go by one sign, such as a tree or a house, because one word jumps to the eye.",
+   "next": "Ask, \"How many people live close by? How far is the next house?\""
+  },
+  "country-means-farmer": {
+   "means": "Your child may think all people in the country are farmers, as books show farms.",
+   "next": "Ask, \"Who runs the school, the store, the clinic?\""
+  },
+  "country-means-past": {
+   "means": "Your child may think the country is behind the times, since old pictures show it so.",
+   "next": "Ask, \"What does this person use every day?\""
+  },
+  "one-is-better": {
+   "means": "Your child may think one kind is better, or that all think so, because their own place feels right.",
+   "next": "Ask, \"For whom, and for what?\""
+  },
+  "free-choice": {
+   "means": "Your child may think everybody lives where they want to, having often heard it said.",
+   "next": "Ask, \"What if there is no work, or the rent is too high?\""
+  },
+  "sharp-line": {
+   "means": "Your child may think each place is clearly one of the three, since there are three names.",
+   "next": "Draw a line together from very empty to very full and put the place on it."
+  },
+  "wrong-group": {
+   "means": "Your child picked another group, with no clear pattern. The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "not-in-the-story": {
+   "means": "Your child picked something that the little story does not say. They may have read fast, or may be guessing.",
+   "next": "Read the story again together and put a finger on the words that show it."
+  }
+ },
+ "tasks": {
+  "which-kind-of-place": {
+   "title": "Which kind of place?",
+   "about": "This checks whether your child can tell from a description which kind of place it is."
+  },
+  "is-that-so": {
+   "title": "Is that so?",
+   "about": "This checks whether your child can see through common wrong ideas about city, country and suburb."
+  },
+  "one-need-three-places": {
+   "title": "One need, three places",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw three columns: city, suburb, country. The need: {need}.",
+   "say": "For each column ask, \"Where do you go? How do you get there, without a car and with one? How long does it take? Whom do you meet?\" Say, \"Mark where it is easiest and where it is hardest.\" Ask, \"What could the hard place do about it?\" It could be a library bus, a doctor by video or sharing rides. Then say, \"Find a need for which the order is the other way round.\"",
+   "watch": [
+    {
+     "see": "Finds something that is easier in the country.",
+     "means": "Your child looks at all sides.",
+     "next": "Ask, \"And what is easy in a suburb?\""
+    },
+    {
+     "see": "Gives everybody a car.",
+     "means": "Cars are normal to many.",
+     "next": "Ask, \"How does somebody of 80 or 12 get there?\""
+    },
+    {
+     "see": "Says one of them is the best.",
+     "means": "It is most like what they know.",
+     "next": "Ask, \"For whom would it be the worst?\""
+    },
+    {
+     "see": "Knows such a place well.",
+     "means": "That is good.",
+     "next": "Let your child tell what is different from books."
+    }
+   ],
+   "safety": "Nobody has to say where they live."
+  },
+  "close-or-far-apart": {
+   "title": "Close or far apart",
+   "materials": "Two sheets of paper of the same size, 24 dry beans, coins or paper dots, and a ruler or a strip of paper.",
+   "setup": "Each sheet is a piece of land and each dot is a home, twelve homes per sheet. On sheet one your child puts them close together in the middle, and on sheet two spread out over the whole sheet.",
+   "say": "Say, \"Place {thing} once on each sheet, where it is best for all.\" Your child measures how far it is from the farthest home on both sheets. Ask, \"Where can everybody walk? Where does one need a bus or a car?\" Then ask, \"How long would the pipes and wires have to be?\" Lay a line from home to home. Ask, \"Which sheet has room for a field, a wood, a soccer game? What is good and what is hard about each?\" Last, make a sheet that is in between.",
+   "watch": [
+    {
+     "see": "Sees that each sheet is good for something.",
+     "means": "Your child is weighing it up.",
+     "next": "Ask, \"How could one have a bit of both?\""
+    },
+    {
+     "see": "Puts it in a corner.",
+     "means": "Your child has not thought of the others.",
+     "next": "Ask, \"Who has the longest way?\""
+    },
+    {
+     "see": "Says that spread out is always nicer.",
+     "means": "Your child sees the room.",
+     "next": "Ask, \"And if you are ill, or have no car?\""
+    },
+    {
+     "see": "Builds a town with a center on sheet two.",
+     "means": "That is clever.",
+     "next": "Ask, \"Is it still rural?\""
+    }
+   ],
+   "safety": "Beans and coins are a choking risk for a child under 3 or one who mouths things. Take paper dots then, and put them away after."
+  },
+  "put-it-on-the-line": {
+   "title": "Put it on the line",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw a line, with very few people on the left and very many on the right. The place: {place}.",
+   "say": "Collect signs together. Ask, \"How far is the next house? How many floors? What do people work at? Buses or trains? What is between the homes? What does one hear at night?\" Your child puts the place on the line and gives three reasons. Then you say one sign that speaks against it. Ask, \"Would a stop farther along the line change much? What was here 50 years ago: farther left or right? How could you check it?\"",
+   "watch": [
+    {
+     "see": "Uses several signs.",
+     "means": "That is just what is needed.",
+     "next": "Ask, \"Which one weighs the most?\""
+    },
+    {
+     "see": "Wants one of the three names.",
+     "means": "Names are handy.",
+     "next": "Say, \"Put it between two names. Most places are a mix.\""
+    },
+    {
+     "see": "Says what is missing there.",
+     "means": "Your child sees a problem.",
+     "next": "Ask, \"Who could change it?\""
+    },
+    {
+     "see": "Argues that you are wrong.",
+     "means": "That is good, if there is a reason.",
+     "next": "Ask for the reason."
+    }
+   ],
+   "safety": "Speak of the place, not of your address."
+  }
+ },
+ "lines": {
+  "urs": "Which kind of place is this? Tap one. Then tap the check mark.",
+  "urs.r1": "So many people live there that trains run underground.",
+  "urs.r2": "So many buses need a great many riders.",
+  "urs.r3": "Very many people live very close together.",
+  "urs.r4": "The garden is in the middle of a city.",
+  "urs.r5": "There are enough customers even at night.",
+  "urs.r6": "The trees are a park in a city.",
+  "urs.r7": "So much in one street needs many people nearby.",
+  "urs.r8": "Few people live here, and there is much space.",
+  "urs.r9": "The homes lie far apart.",
+  "urs.r10": "No city light is near.",
+  "urs.r11": "Few people share one hospital over a wide area.",
+  "urs.r12": "The homes are far apart. Not all people there are farmers.",
+  "urs.r13": "There are too few customers for three stores.",
+  "urs.r14": "Few people live on much land.",
+  "urs.r15": "The homes are at the edge of a city and tied to it.",
+  "urs.r16": "People live here and work in the city nearby.",
+  "urs.r17": "Towns around a city are its suburbs.",
+  "urs.r18": "It was built for people with cars, close to a city.",
+  "urs.r19": "It lies right at the edge of the city.",
+  "urs.r20": "Suburbs have apartments, too.",
+  "urs.r21": "It is tied to the city and lies at its edge.",
+  "plc.farm": "What is right? Tap one. Then tap the check mark.",
+  "plc.farm.why": "In the United States about 6 in 100 rural jobs are on farms. Others are in schools, clinics, stores, factories and offices.",
+  "plc.net": "What is right? Tap one. Then tap the check mark.",
+  "plc.net.why": "Computers and horses go together well.",
+  "plc.best": "Who is right? Tap one. Then tap the check mark.",
+  "plc.best.why": "It depends on what somebody needs and likes.",
+  "plc.pick": "What does this show? Tap one. Then tap the check mark.",
+  "plc.pick.why": "Work, money and family decide as well.",
+  "plc.land": "What may be a reason? Tap one. Then tap the check mark.",
+  "plc.land.why": "More Navajo people live in other places than on the Navajo Nation. Both are ways to be Navajo.",
+  "plc.count": "What does this show? Tap one. Then tap the check mark.",
+  "plc.count.why": "There is no line in nature between the two.",
+  "plc.edge": "What is it? Tap one. Then tap the check mark.",
+  "plc.edge.why": "You look at several signs. Many places do not fit one name.",
+  "plc.empty": "What is right? Tap one. Then tap the check mark.",
+  "plc.empty.why": "About one person in five in the United States lives in a rural place.",
+  "plc.sub": "What is right? Tap one. Then tap the check mark.",
+  "plc.sub.why": "What counts is that it lies at the edge of a city and is tied to it.",
+  "plc.doc": "What does this show? Tap one. Then tap the check mark.",
+  "plc.doc.why": "Far places often lack doctors. That can be changed."
+ }
+}

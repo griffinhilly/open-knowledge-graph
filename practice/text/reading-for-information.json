@@ -1,0 +1,167 @@
+{
+ "title": "Reading to find things out",
+ "intro": "Your child is learning to start with a question, find the right spot in a text, and say what it says and what it does not say.",
+ "errors": {
+  "reads-it-all-for-one-fact": {
+   "means": "Your child is careful and slow, and may not know the shortcuts.",
+   "next": "Ask, \"Is the answer a number, a name or a place? Where would it stand?\""
+  },
+  "hunts-where-care-is-needed": {
+   "means": "Your child may want to be done quickly.",
+   "next": "Ask, \"What happens if you miss one step?\""
+  },
+  "reads-the-wrong-line": {
+   "means": "Your child may stop at the first line that looks right.",
+   "next": "Ask, \"Is this line about your day, person or step?\""
+  },
+  "wrong-heading": {
+   "means": "Your child may look for the very same word.",
+   "next": "Ask, \"What does your question belong to?\""
+  },
+  "own-idea-over-the-text": {
+   "means": "What we know is strong, and your child may answer from what is usual.",
+   "next": "Ask, \"What does it say here?\""
+  },
+  "grabs-a-number": {
+   "means": "A question for a number may make your child look for any number.",
+   "next": "Ask, \"A number of what?\""
+  },
+  "small-fact-for-main": {
+   "means": "Your child may pick what is easy to picture.",
+   "next": "Ask, \"What do all the sentences lead to?\""
+  },
+  "overlooks-the-date": {
+   "means": "Dates are easy to read past.",
+   "next": "Ask, \"Until when does it count?\""
+  },
+  "does-not-match-the-text": {
+   "means": "Your child may have read quickly.",
+   "next": "Your child puts a finger on the words that show it."
+  },
+  "not-in-the-text": {
+   "means": "Your child may be filling a gap with their own ideas.",
+   "next": "Ask, \"Which words say so?\""
+  }
+ },
+ "tasks": {
+  "hunt-or-read": {
+   "title": "Hunt or read?",
+   "about": "This checks whether your child can choose between hunting for a fact and reading with care."
+  },
+  "what-does-it-say": {
+   "title": "What does it say?",
+   "about": "This checks whether your child can get the answer from the text, or see that it is not there."
+  },
+  "one-real-question": {
+   "title": "One real question",
+   "materials": "You need {what}. Also paper and pencil.",
+   "setup": "Your child thinks of one question that this could answer, one they really want to know. Write it down, and beside it: what I think now.",
+   "say": "Ask, \"Where would the answer stand?\" Your child looks at headings, pictures, big letters and numbers first, and only then reads that part. Write the answer and where it stands. Ask, \"Was it what you thought? What does it not tell you? Where could you look for that?\"",
+   "watch": [
+    {
+     "see": "Goes to the right spot and checks it.",
+     "means": "Your child may be reading with a question in mind.",
+     "next": "Your child asks you a question that you have to find in it."
+    },
+    {
+     "see": "Reads from the top to the bottom.",
+     "means": "That works too, and takes longer.",
+     "next": "Ask, \"Which big word is near to your question?\""
+    },
+    {
+     "see": "Finds that it is not there.",
+     "means": "That is a real finding.",
+     "next": "Say so in the notes, and choose the next place to look."
+    },
+    {
+     "see": "Reads slowly.",
+     "means": "The hunt is still your child's.",
+     "next": "Your child points to the part, and you read it aloud."
+    }
+   ],
+   "safety": "Online, you search and sit beside your child. Type in no names or addresses."
+  },
+  "close-it-and-say-it": {
+   "title": "Close it and say it",
+   "materials": "None. Paper if your child reads it from there.",
+   "setup": "Read this aloud, or write it down for your child to read: {text}",
+   "say": "Turn the paper over. \"Tell what it said, in your own words, as if to somebody who missed it.\" Then look again. Ask, \"Is anything wrong? Is something important missing? Which part surprised you? Which part did you know before, and is it in the text or only in your head?\" The main points: {main}.",
+   "watch": [
+    {
+     "see": "Says the main points in their own words and checks.",
+     "means": "Your child may have understood, not only read.",
+     "next": "Your child asks two questions that the text does not answer."
+    },
+    {
+     "see": "Says it word for word.",
+     "means": "That is a good memory. It may not be clear yet.",
+     "next": "Ask, \"How would you tell that to somebody of five?\""
+    },
+    {
+     "see": "Adds things that are not there.",
+     "means": "They may come from what your child knows.",
+     "next": "Ask, \"Did it say so, or did you know that?\""
+    },
+    {
+     "see": "Remembers one funny thing.",
+     "means": "That is a start.",
+     "next": "Read it once more with one question: how does it work?"
+    }
+   ]
+  },
+  "follow-my-sheet": {
+   "title": "Follow my sheet",
+   "materials": "Paper and pencil, and {things}.",
+   "setup": "Your child writes or tells directions for somebody who has never done it: {task}.",
+   "say": "\"Give it a title, a list of what you need, and steps with numbers.\" Then you do just what is written, no more, and stop where it is not clear. Your child watches, and mends the sheet. Try again. Ask, \"What did you know that the reader could not know? Where else have you seen steps with numbers?\"",
+   "watch": [
+    {
+     "see": "Mends the step that failed.",
+     "means": "Your child may be thinking of the reader.",
+     "next": "Give the sheet to somebody else."
+    },
+    {
+     "see": "Says: but you know that!",
+     "means": "That is just what this shows.",
+     "next": "Say, \"I do. Somebody from the moon would not.\""
+    },
+    {
+     "see": "Puts it all in one long sentence.",
+     "means": "It is all in there. Now cut it up.",
+     "next": "Ask, \"What do I do with my hands right now?\""
+    },
+    {
+     "see": "Finds writing hard.",
+     "means": "The steps are the point.",
+     "next": "Your child says them and you write, or your child draws them."
+    }
+   ],
+   "safety": "Use only tasks without heat, blades, electricity or cleaners."
+  }
+ },
+ "lines": {
+  "how": "You have this question. How do you read to answer it? Tap one. Then tap the check mark.",
+  "how.f": "The answer is one small fact, such as a number, a name or a place. Find the right spot with headings or the index, and check that line.",
+  "how.c": "The answer is made of several parts that belong together. If you jump, you miss one.",
+  "page.pool": "It is Sunday, ten in the morning. Is the pool open? Tap one. Then tap the check mark.",
+  "page.pool.why": "The first line is for every day, but Sunday has a line of its own.",
+  "page.owls": "Do owls ever raise their young in a barn? Which part do you open? Tap one. Then tap the check mark.",
+  "page.owls.why": "Raising young goes with nests. The heading does not use your word, so think of what belongs together.",
+  "page.cards": "Who begins? Tap one. Then tap the check mark.",
+  "page.cards.why": "Here the oldest begins. In many games it is the youngest, but these rules say something else.",
+  "page.boat": "How much does the tour cost? Tap one. Then tap the check mark.",
+  "page.boat.why": "10 is a time and 90 are minutes. There is no price here, so you have to ask or look in another place.",
+  "page.penguin": "Which idea does this text correct? Tap one. Then tap the check mark.",
+  "page.penguin.why": "These penguins live on coasts and nest in burrows. The text can change what we thought.",
+  "page.bees": "What is this part mostly about? Tap one. Then tap the check mark.",
+  "page.bees.why": "Every sentence leads to the plants and their fruit. The color is a small fact.",
+  "page.bus": "What is the best thing to do? Tap one. Then tap the check mark.",
+  "page.bus.why": "The sign was right until June 30. Now the times may be different.",
+  "page.lock": "What is a lock here? Tap one. Then tap the check mark.",
+  "page.lock.why": "You know another kind of lock, but the text says what it means here.",
+  "page.stool": "What did Ola skip? Tap one. Then tap the check mark.",
+  "page.stool.why": "Step 2 is missing. In directions each step has a reason.",
+  "page.photo": "When did the bridge fall? Tap one. Then tap the check mark.",
+  "page.photo.why": "The photo is from 1910, and it fell two years after that. The words under a picture can hold the answer."
+ }
+}

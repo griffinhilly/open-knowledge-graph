@@ -1,0 +1,603 @@
+{
+ "topic": "rules-and-why-we-have-them",
+ "understand": {
+  "why": "good rules keep people safe, make things fair or help many people do something together; many do two of these",
+  "all": "grown-ups have rules as well, and a rule that only others must keep is not much of a rule",
+  "bend": "sometimes a more important reason comes first: an ambulance may pass a red light",
+  "bad": "a rule can be unfair: in 1960 the main library in Greenville, South Carolina, was only for white people; eight Black students sat down there to read, were arrested, a lawyer went to court for them, the city first closed the library, and two months after the arrest it opened to all",
+  "change": "rules are made by people and can be changed: say why, propose a better one, collect voices",
+  "no": "no rule and no grown-up can make you keep a secret about being hurt or touched, or do something dangerous: say no, go away, tell"
+ },
+ "can": {
+  "why": {
+   "claim": "recognize",
+   "does": "names the main reason for a rule"
+  },
+  "think": {
+   "claim": "recognize",
+   "does": "judges exceptions, unfair rules and who must keep them"
+  },
+  "gap": {
+   "claim": "explain",
+   "does": "finds out by playing what a rule is for"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes a rule that works for everybody it touches"
+  },
+  "change": {
+   "claim": "transfer",
+   "does": "proposes a change to a rule, with reasons"
+  }
+ },
+ "errors": {
+  "other-reason": {
+   "looks": "picks another good reason",
+   "suggests": "many rules have two reasons",
+   "next": "ask: what would go wrong first without it?"
+  },
+  "rule-is-rule": {
+   "looks": "thinks that a rule holds in each case, whatever happens",
+   "suggests": "has learned that rules are to be kept",
+   "next": "ask: what is this rule for? does that still fit here?"
+  },
+  "grown-ups-need-none": {
+   "looks": "thinks that rules are only for children",
+   "suggests": "children hear rules all day",
+   "next": "ask: what may a driver not do?"
+  },
+  "no-rule-is-best": {
+   "looks": "thinks that without rules it would be nicer",
+   "suggests": "a rule feels like a fence",
+   "next": "ask: and if the strongest one wants your turn?"
+  },
+  "unfair-is-fine": {
+   "looks": "accepts a rule that shuts people out",
+   "suggests": "it was the rule",
+   "next": "ask: who may not come in, and why?"
+  },
+  "just-break-it": {
+   "looks": "thinks that one simply breaks a rule one does not like",
+   "suggests": "quick way",
+   "next": "ask: what else could one do first?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the little story does not say",
+   "suggests": "may have read fast, or may be guessing",
+   "next": "read the story again together and put a finger on the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-it-for",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "for",
+    "groups": {
+     "s": "so that nobody gets hurt",
+     "f": "so that all get the same chance",
+     "w": "so that many can do things together"
+    },
+    "items": [
+     {
+      "t": "Wear a seat belt in the car.",
+      "g": "s",
+      "e": {
+       "f": "other-reason",
+       "w": "other-reason"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "No diving in the shallow end of the pool.",
+      "g": "s",
+      "e": {
+       "f": "other-reason",
+       "w": "other-reason"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Wash hands before you cook for others.",
+      "g": "s",
+      "e": {
+       "f": "other-reason",
+       "w": "other-reason"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Stop at a red light.",
+      "g": "s",
+      "e": {
+       "f": "other-reason",
+       "w": "other-reason"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Keep three feet away from the hot stove.",
+      "g": "s",
+      "e": {
+       "f": "other-reason",
+       "w": "other-reason"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Carry scissors with the points down.",
+      "g": "s",
+      "e": {
+       "f": "other-reason",
+       "w": "other-reason"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Life jackets on in the boat.",
+      "g": "s",
+      "e": {
+       "f": "other-reason",
+       "w": "other-reason"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Each player gets three turns.",
+      "g": "f",
+      "e": {
+       "s": "other-reason",
+       "w": "other-reason"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "One cookie for each until all have had one.",
+      "g": "f",
+      "e": {
+       "s": "other-reason",
+       "w": "other-reason"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The one who cuts the cake chooses last.",
+      "g": "f",
+      "e": {
+       "s": "other-reason",
+       "w": "other-reason"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Both teams have the same number of players.",
+      "g": "f",
+      "e": {
+       "s": "other-reason",
+       "w": "other-reason"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Draw lots for who may feed the rabbit.",
+      "g": "f",
+      "e": {
+       "s": "other-reason",
+       "w": "other-reason"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "No peeking at the cards of others.",
+      "g": "f",
+      "e": {
+       "s": "other-reason",
+       "w": "other-reason"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "All runners start behind the same line.",
+      "g": "f",
+      "e": {
+       "s": "other-reason",
+       "w": "other-reason"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Put books back in the order of the alphabet.",
+      "g": "w",
+      "e": {
+       "s": "other-reason",
+       "f": "other-reason"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Whisper in the library.",
+      "g": "w",
+      "e": {
+       "s": "other-reason",
+       "f": "other-reason"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Say your name before you speak on the radio.",
+      "g": "w",
+      "e": {
+       "s": "other-reason",
+       "f": "other-reason"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Choir: sing only when the leader gives the sign.",
+      "g": "w",
+      "e": {
+       "s": "other-reason",
+       "f": "other-reason"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Write the date at the top of each page.",
+      "g": "w",
+      "e": {
+       "s": "other-reason",
+       "f": "other-reason"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Trash bins go out on Tuesday evening.",
+      "g": "w",
+      "e": {
+       "s": "other-reason",
+       "f": "other-reason"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Phones on silent in the movie theater.",
+      "g": "w",
+      "e": {
+       "s": "other-reason",
+       "f": "other-reason"
+      },
+      "w": "r21"
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-the-rule-fit",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "rul",
+    "items": [
+     {
+      "id": "amb",
+      "show": "Rule: stop at a red light. An ambulance with a siren drives slowly through.",
+      "a": "Here a life is more important.",
+      "no": {
+       "The driver is doing wrong, for red is red.": "rule-is-rule",
+       "Then nobody has to stop at red.": "no-rule-is-best"
+      }
+     },
+     {
+      "id": "hush",
+      "show": "Rule: no talking in the reading room. Smoke comes from the wall. Ivy shouts: “Out, everybody!”",
+      "a": "Ivy did well, for there was danger.",
+      "no": {
+       "Ivy should have whispered it.": "rule-is-rule",
+       "Ivy should have waited for the break.": "rule-is-rule"
+      }
+     },
+     {
+      "id": "lib",
+      "show": "In 1960 the main library in Greenville, South Carolina, was only for white people. Eight Black students sat down and read. They were arrested. A lawyer went to court for them. The city first closed the library for all. Two months after the arrest it opened to everybody.",
+      "a": "the rule that shut people out",
+      "no": {
+       "the students, for a rule is a rule": "unfair-is-fine",
+       "reading in a library": "unfair-is-fine"
+      }
+     },
+     {
+      "id": "boss",
+      "show": "A sign in a kitchen: “All staff wash their hands.” The boss does not do it.",
+      "a": "It holds for the boss, too.",
+      "no": {
+       "The boss makes the rules and needs none.": "grown-ups-need-none",
+       "Then nobody has to.": "just-break-it"
+      }
+     },
+     {
+      "id": "tall",
+      "show": "Rule on the playground: only children over four feet may use the swings. Kim is nine and smaller than that.",
+      "a": "Ask what the rule is for.",
+      "no": {
+       "Use them in secret.": "just-break-it",
+       "Never ask, for rules cannot change.": "rule-is-rule"
+      }
+     },
+     {
+      "id": "free",
+      "show": "“No rules today!” says Max. They play ball. Soon the biggest boy has the ball all the time.",
+      "a": "a rule about sharing the ball",
+      "no": {
+       "a bigger boy who takes it from him": "no-rule-is-best",
+       "nothing, for free is free": "no-rule-is-best"
+      }
+     },
+     {
+      "id": "asked",
+      "show": "Grown-ups made a rule for the skate park. No skater was asked. The rule does not work.",
+      "a": "They did not know what skaters need.",
+      "no": {
+       "Skaters never keep any rule.": "not-in-the-story",
+       "Rules for skaters are always wrong.": "no-rule-is-best"
+      }
+     },
+     {
+      "id": "secret",
+      "show": "A coach says: “Our rule is that you tell nobody at home what we do here.”",
+      "a": "Tell a grown-up you trust, today.",
+      "no": {
+       "Keep the rule, for he is the coach.": "rule-is-rule",
+       "Wait until you are older.": "rule-is-rule"
+      }
+     },
+     {
+      "id": "shoes",
+      "show": "At Yuki’s home people take off their shoes at the door. At Dan’s home they keep them on.",
+      "a": "Homes may have different rules.",
+      "no": {
+       "One of the two homes has it wrong.": "rule-is-rule",
+       "Guests need not mind such rules.": "just-break-it"
+      }
+     },
+     {
+      "id": "drive",
+      "show": "“You are lucky,” says Lea to her aunt. “You have no rules.” The aunt has just parked, paid at the meter and put on her badge for work.",
+      "a": "She has kept three rules already.",
+      "no": {
+       "Right, grown-ups do as they like.": "grown-ups-need-none",
+       "She only did it for fun.": "grown-ups-need-none"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-game-with-a-hole",
+   "can": "gap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "game": "tic-tac-toe",
+      "gone": "one takes turns: today each may draw as many as they like",
+      "tip": "it is over at once; taking turns makes it a game"
+     },
+     {
+      "game": "guess the number from 1 to 20",
+      "gone": "one has to tell the truth about higher and lower",
+      "tip": "nobody can find it any more; it needs trust"
+     },
+     {
+      "game": "a card game that you both know",
+      "gone": "nobody may look at the other’s cards",
+      "tip": "with open cards it may still be a game, but another one"
+     },
+     {
+      "game": "drawing a picture together",
+      "gone": "one does not draw over the other’s part",
+      "tip": "some like it so; then agree on it first"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or what the game needs",
+   "setup": "a game you both know: {game} | this time one rule is missing: {gone}",
+   "ask": "play it two or three times without that rule, and use the hole as well as you can | then ask: what happened? who had more fun? was it fair? | what was this rule for? | now child may put another rule in its place, and you play again | ask: is it better, worse or only different? | {tip}",
+   "watch": [
+    {
+     "see": "says what the rule is for",
+     "means": "has understood it by doing",
+     "next": "ask: which rule of the game could one leave out without harm?"
+    },
+    {
+     "see": "uses the hole and laughs",
+     "means": "that is the idea",
+     "next": "ask: and if I had done it to you?"
+    },
+    {
+     "see": "is upset that it is unfair",
+     "means": "the rule is dear to child now",
+     "next": "say: that is what it is for; play once more with all rules"
+    },
+    {
+     "see": "invents a new rule",
+     "means": "rules are made by people",
+     "next": "write it down as if for a box of the game"
+    }
+   ],
+   "safety": "cards and pencils only, sitting down"
+  },
+  {
+   "id": "write-a-rule-that-works",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "problem": [
+      "ten children and two swings",
+      "a kitchen at camp, always full of dirty plates",
+      "a hallway in which people bump into each other",
+      "one computer in the library and a long line"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "a problem in a made-up place: {problem}",
+   "ask": "child writes one rule, short, saying what to do rather than what not to do | then test it with three people: a very small child, somebody in a hurry, somebody who cannot see or walk well | ask for each: can they keep it? is it fair to them? | is there a case in which one should not follow it? | write it again | last: who should have been asked before?",
+   "watch": [
+    {
+     "see": "changes the rule after the test",
+     "means": "works like a law maker",
+     "next": "ask: how would people get to know of it?"
+    },
+    {
+     "see": "writes: be nice",
+     "means": "means well",
+     "next": "ask: how can one see whether somebody keeps it?"
+    },
+    {
+     "see": "thinks of a punishment first",
+     "means": "has heard it so",
+     "next": "ask: what would make it easy to keep?"
+    },
+    {
+     "see": "makes ten rules",
+     "means": "wants to be sure",
+     "next": "ask: which one does the most?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "change-a-rule",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "kind": [
+      "a rule at home about time",
+      "a rule at home about tidying up",
+      "a rule of a game you play"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "you choose first which rules may be talked about; rules for safety stay | then child chooses one: {kind}",
+   "ask": "child says: this is the rule; this is what it is for; this is what does not work about it; this is my proposal | you say honestly what you fear | find something that you try for one week | write down: from when, until when, and how you will see whether it works | after the week talk again: keep, change or go back? | a no is allowed; then say why",
+   "watch": [
+    {
+     "see": "gives the reason for the old rule as well",
+     "means": "can see your side",
+     "next": "say so; it is the best start for a talk"
+    },
+    {
+     "see": "only says: it is dumb",
+     "means": "is cross",
+     "next": "ask: what happens because of it that bothers you?"
+    },
+    {
+     "see": "proposes something that costs others something",
+     "means": "sees only own side",
+     "next": "ask: who has more work then?"
+    },
+    {
+     "see": "the trial goes wrong",
+     "means": "that is what a trial is for",
+     "next": "no blame; ask: what have we learned?"
+    },
+    {
+     "see": "does not dare to ask for anything",
+     "means": "may expect trouble",
+     "next": "begin with one of your own rules and let child find what does not work"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "rules about safety, medicine, streets, fire and the internet are not up for change"
+  }
+ ],
+ "left_out": {
+  "punishments": "not the point here",
+  "rules of a faith": "a family’s own",
+  "whether the rules at your home are right": "you decide; the card leaves room",
+  "laws and courts in full": "laws-and-government-basics has them"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Greenville_Eight"
+ ],
+ "lines": {
+  "for": "what is the main reason for this rule?",
+  "for.r1": "in a crash it holds you",
+  "for.r2": "the head could hit the bottom",
+  "for.r3": "germs can make people ill",
+  "for.r4": "cars from the side would hit you",
+  "for.r5": "burns happen fast",
+  "for.r6": "if you trip, nobody is cut",
+  "for.r7": "it keeps your head above water",
+  "for.r8": "nobody gets more than the others",
+  "for.r9": "the slow ones get one as well",
+  "for.r10": "so the pieces come out equal",
+  "for.r11": "more players would be an advantage",
+  "for.r12": "luck does not prefer anybody",
+  "for.r13": "one who peeks knows more",
+  "for.r14": "nobody gets a head start",
+  "for.r15": "the next person has to find them",
+  "for.r16": "others want to read",
+  "for.r17": "the others cannot see who it is",
+  "for.r18": "else the voices do not come together",
+  "for.r19": "then everybody can find the right page",
+  "for.r20": "the truck comes on Wednesday and takes all at once",
+  "for.r21": "all want to hear the film",
+  "rul.amb": "what is right?",
+  "rul.amb.why": "the law allows it, and the driver still has to look; everybody else stops",
+  "rul.hush": "what is right?",
+  "rul.hush.why": "the rule is for quiet reading, not for danger",
+  "rul.lib": "what was wrong?",
+  "rul.lib.why": "a rule that keeps people out for the color of their skin is unjust; the students were brave and paid a price for it",
+  "rul.boss": "what is right?",
+  "rul.boss.why": "germs do not ask who is the boss",
+  "rul.tall": "what would be a good step?",
+  "rul.tall.why": "if it is for safety there may be a lower swing; if there is no reason the rule can be changed",
+  "rul.free": "what do they need?",
+  "rul.free.why": "without rules the strongest one often decides",
+  "rul.asked": "why may that be?",
+  "rul.asked.why": "those whom a rule touches know things that others do not",
+  "rul.secret": "what should one do?",
+  "rul.secret.why": "no rule may make you keep such a secret; it is not your fault; if the secret is about somebody at home, tell a teacher, a school nurse or another grown-up you trust; if one does not help, tell the next; in the United States you can also call 1-800-422-4453, day or night",
+  "rul.shoes": "what is right?",
+  "rul.shoes.why": "as a guest one looks and asks",
+  "rul.drive": "what is right?",
+  "rul.drive.why": "where to park, paying and the badge are all rules"
+ }
+}

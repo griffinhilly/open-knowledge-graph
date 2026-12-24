@@ -1,0 +1,172 @@
+{
+ "title": "Typing without looking",
+ "intro": "Learning to type without looking at the keys, with each letter always typed by the same finger.",
+ "errors": {
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Do two together, and say the reason aloud each time."
+  },
+  "next-door-finger": {
+   "means": "Fingers reach up and down in slanting columns, so the finger beside may be chosen.",
+   "next": "Put the hands on the bumps and reach slowly."
+  },
+  "speed-first": {
+   "means": "Quick may feel like good.",
+   "next": "Count the time with the mending included."
+  },
+  "other-way-round": {
+   "means": "The learner may need a look at the keyboard to tell left from right.",
+   "next": "Find H and J together. Ask: \"Which lies to the right?\""
+  },
+  "another-cause": {
+   "means": "It may be a guess.",
+   "next": "Make the same mistake on purpose and compare."
+  },
+  "more-at-once": {
+   "means": "One long day may feel like a lot of work done.",
+   "next": "Try both ways for a week each."
+  },
+  "reads-instead-of-doing": {
+   "means": "Knowing and doing may feel alike.",
+   "next": "Cover the keys and let the learner type their own name."
+  },
+  "pushes-on": {
+   "means": "The learner may take pain for exercise.",
+   "next": "Say: \"Here, pain is a stop sign.\""
+  },
+  "ten-or-nothing": {
+   "means": "Many courses say only ten fingers count.",
+   "next": "Ask: \"Is it right, quick enough, and free of pain?\""
+  },
+  "keeps-the-eyes-down": {
+   "means": "The learner may not trust their fingers yet.",
+   "next": "Cover the hands for one line."
+  }
+ },
+ "lines": {
+  "finger": "Which finger types this in the ten-finger way, on a US keyboard? Tap one. Then tap the check mark.",
+  "finger.index": "Pointing fingers take six keys each, two middle columns included.",
+  "finger.middle": "The middle fingers take the columns of D and K.",
+  "finger.ring": "The ring fingers take the columns of S and L.",
+  "finger.little": "Little fingers take the outer columns: Q, A, Z and P.",
+  "coach.faster": "What would you tell him? Tap one. Then tap the check mark.",
+  "coach.faster.why": "Mending takes longer than typing slowly. Speed can grow later.",
+  "coach.shifted": "What happened? Tap one. Then tap the check mark.",
+  "coach.shifted.why": "Every letter is the right-hand neighbor. Feel for the bumps again.",
+  "coach.sunday": "What would work better? Tap one. Then tap the check mark.",
+  "coach.sunday.why": "For postal workers, one hour a day taught more per hour.",
+  "coach.ache": "What should he do first? Tap one. Then tap the check mark.",
+  "coach.ache.why": "Pain means stop. If it comes back, ask a doctor or nurse.",
+  "coach.six": "Must she begin again with ten? Tap one. Then tap the check mark.",
+  "coach.six.why": "Many self-taught typists were as quick in one study. Steady fingers mattered more.",
+  "coach.glass": "Why? Tap one. Then tap the check mark.",
+  "coach.glass.why": "Without bumps and edges, fingers lose their place, so eyes must help.",
+  "coach.poster": "What does she need? Tap one. Then tap the check mark.",
+  "coach.poster.why": "The head knows it, the fingers not yet. They learn by doing.",
+  "coach.peek": "What could he try? Tap one. Then tap the check mark.",
+  "coach.peek.why": "He needs to find out that his fingers already know the way."
+ },
+ "tasks": {
+  "which-finger": {
+   "title": "Which finger",
+   "about": "This checks whether the learner can link a letter to its finger in the ten-finger way."
+  },
+  "be-the-coach": {
+   "title": "Be the coach",
+   "about": "This checks whether the learner can give fitting advice to someone learning to type."
+  },
+  "find-the-bumps": {
+   "title": "Find the bumps",
+   "materials": "A keyboard with bumps on F and J, a light cloth or paper, and a practice page.",
+   "setup": "Sit straight, elbows close, wrists straight and not resting on a hard edge.",
+   "say": "Say: \"Eyes closed, hands in your lap. Find F and J by the bumps.\" Do this five times. Then cover the hands. The learner watches the screen and slowly types: {type}. Help: {help}. After each word, go back to the bumps. Ask: \"How did you notice a mistake without looking down?\"",
+   "watch": [
+    {
+     "see": "Finds the bumps and starts again after a mistake.",
+     "means": "May trust the fingers.",
+     "next": "Cover the hands for a whole sentence."
+    },
+    {
+     "see": "Looks under the cloth.",
+     "means": "The eyes want to help.",
+     "next": "Go slower, one word at a time."
+    },
+    {
+     "see": "All letters are wrong by one key.",
+     "means": "The hands lie one key to the side.",
+     "next": "Lift them, feel for the bumps and begin again."
+    },
+    {
+     "see": "A finger does not reach, or a hand is small, stiff or missing.",
+     "means": "Hands differ.",
+     "next": "Find a finger that does reach, and always use the same one. There are one-hand ways too."
+    }
+   ],
+   "safety": "Keep a loose hand, a straight wrist and the elbow close to the body. Stop and rest if a hand, wrist or arm hurts. No contest.",
+   "values": {
+    "all of these lie on the middle row; G is one step to the inside": "all of these lie on the middle row, and G is one step to the inside",
+    "T, E, I and R lie one row up, H one step to the inside; then back to the bumps": "T, E, I and R lie one row up, and H one step to the inside. Then go back to the bumps",
+    "down one row for M, C, B, V and N; then back to the bumps": "go down one row for M, C, B, V and N, then back to the bumps"
+   }
+  },
+  "five-minutes-a-day": {
+   "title": "Five minutes a day",
+   "materials": "A keyboard, a practice page or a free typing course with no account, and a clock.",
+   "setup": "Set the clock to five minutes. Letters for today: {week}.",
+   "say": "The learner types these again and again with small breaks, watching the screen. The goal: {goal}. Count how many words, and how many are right, and write both down. Do the same tomorrow. After a week compare with the first day. Ask: \"What got better first, the number of words or the right ones?\"",
+   "watch": [
+    {
+     "see": "Goes slower to be right.",
+     "means": "May understand the order: right, then quick.",
+     "next": "Raise the speed a little, not the time."
+    },
+    {
+     "see": "Races.",
+     "means": "The clock invites it.",
+     "next": "Cover the clock and count only the right words."
+    },
+    {
+     "see": "Is slower than with the old way.",
+     "means": "This happens to nearly everyone in the first weeks.",
+     "next": "Keep the old way for real work until the new one is good enough."
+    },
+    {
+     "see": "Loses interest.",
+     "means": "Drills are dull.",
+     "next": "Type the words of a song or a recipe."
+    }
+   ],
+   "safety": "Keep a loose hand, a straight wrist and the elbow close to the body. Stop and rest if a hand, wrist or arm hurts. Put no real address, name or password in the practice text."
+  },
+  "ten-fingers-or-my-way": {
+   "title": "Ten fingers or mine",
+   "materials": "A computer with a keyboard and a short printed text.",
+   "setup": "Say: \"Somebody says: '{claim}.'\"",
+   "say": "The learner copies three lines in their own way, and you silently count how often the eyes go down. Ask: \"What did you see on screen while you looked at the keys? Is the claim right? What speaks for and against it?\" One view: {view}. Ask: \"What would be worth it for you?\"",
+   "watch": [
+    {
+     "see": "Weighs what it costs and what it brings.",
+     "means": "May judge by their own need.",
+     "next": "Ask: \"For whom would you advise something else?\""
+    },
+    {
+     "see": "Believes that the number of fingers decides it.",
+     "means": "Many courses say so.",
+     "next": "Watch a quick person in the family together. Ask: \"How many fingers?\""
+    },
+    {
+     "see": "Says speaking to the computer is quicker.",
+     "means": "That is true for many.",
+     "next": "Ask: \"And in a library, or for a password?\""
+    }
+   ],
+   "safety": "Watch only a person who agrees to it.",
+   "values": {
+    "you can only type fast with ten fingers": "You can only type fast with ten fingers",
+    "it does not matter at all how you type": "It does not matter at all how you type",
+    "not quite: a fixed finger for each letter and calm hands went with speed, and looking at the screen shows mistakes at once": "not quite. A fixed finger for each letter and calm hands went with speed, and looking at the screen shows mistakes at once",
+    "hands learn at any age, some more slowly; the question is whether you type enough to want it": "hands learn at any age, some more slowly. The question is whether you type enough to want it"
+   }
+  }
+ }
+}

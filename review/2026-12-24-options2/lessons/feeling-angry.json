@@ -1,0 +1,11 @@
+{
+ "id": "feeling-angry",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Hit someone\", \"Breathe slowly and say what is wrong\", \"Throw something hard\", \"Call someone names\"]",
+   "new": "  options: [\"Hit someone\", \"Breathe slowly and talk\", \"Throw something hard\", \"Call someone names\"]",
+   "why": "Question 3: the right option was clearly the longest."
+  }
+ ]
+}

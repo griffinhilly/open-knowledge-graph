@@ -24,7 +24,13 @@ status: validated
 A rectangle is a shape with four sides and four square corners, where opposite sides are equal in length. Squares are special rectangles. Children learn to spot rectangles in many everyday objects like doors, windows, and books.
 
 ## How It's Best Learned
-Give children an index card to test corners: a square corner fits the card's corner exactly. Have them test paper shapes that include tall, wide, tilted and square rectangles, plus slanted four-sided shapes that fail the corner test. Then fold a paper rectangle in half each way to show that opposite sides land on top of each other.
+Pick an ordinary rectangle, such as a book cover, and name it. Run a finger around it and count four straight sides and four corners. Then stand it tall, lay it wide and tilt it. It is still a rectangle.
+
+Now try the corner test. Hold the corner of an index card or a sheet of paper against each corner. A square corner fits exactly. Test all four, not just one.
+
+Next, cut near-misses from paper: a slanted four-sided shape and a rectangle with one end cut on a slant. The adult does the cutting. Then fold a paper rectangle in half each way to show that opposite sides land on top of each other. Last, test a square. It passes, so it is a special rectangle.
+
+If the child is stuck, use two shapes only, one rectangle and one circle. If lining up the card is too hard, hold it yourself and have the child say fits or does not fit.
 
 ## Common Misconceptions
 - A rectangle has to be wider than it is tall. (A tall rectangle like a door, or a tilted one, is still a rectangle.)
@@ -47,12 +53,12 @@ Give children an index card to test corners: a square corner fits the card's cor
 - question: "Which of these is the best rule for identifying a rectangle?"
   type: multiple-choice
   options:
-    - "It must have two long sides and two short sides"
-    - "It must have four sides, four square corners, and opposite sides equal in length"
+    - "It must have two long sides and two short sides only"
+    - "It must have 4 sides, 4 square corners, equal opposite sides"
     - "It must look like a door or a window"
     - "It must have four equal sides"
   answer: 1
-  explanation: "The correct rule is: 4 sides, 4 square corners, and opposite sides equal. Option A is wrong because it excludes squares. Option C describes common rectangles but is not a definition. Option D describes squares only."
+  explanation: "The correct rule is: 4 sides, 4 square corners, and opposite sides equal. Option A is wrong because it excludes squares. Option C describes common rectangles but is not a definition. Option D, four equal sides, fits squares and also slanted diamonds, which are not rectangles. It also leaves out rectangles with two long and two short sides."
 
 - question: "Every rectangle is also a square."
   type: true-false
@@ -72,10 +78,10 @@ Give children an index card to test corners: a square corner fits the card's cor
 
 ## Explainer
 
-A **rectangle** is a shape with exactly four sides and four corners. The corners are all square — they look like the corner of a piece of paper. The sides come in two pairs: the two long sides are the same length as each other, and the two short sides are the same length as each other. That is what "opposite sides are equal" means.
+A **rectangle** is a shape with exactly four sides and four corners. The corners are all square — they look like the corner of a piece of paper. Sides across from each other are the same length. Often two are long and two are short, and in a square all four match. That is what "opposite sides are equal" means.
 
-Look around the room. A door is a rectangle — two tall sides that are the same, and two shorter sides across the top and bottom that are the same. A window is a rectangle. A book, a table top, a piece of paper, a cereal box front — all rectangles. Rectangles are everywhere because the four-square-corner shape is very sturdy and easy to build with.
+Look around the room. A door is a rectangle — two tall sides that are the same, and two shorter sides across the top and bottom that are the same. A window is a rectangle. A book, a table top, a piece of paper, a cereal box front — all rectangles. Rectangles are common because they stack well and fit side by side without gaps.
 
 Here is something surprising: a **square** is actually a special kind of rectangle. It has four sides and four square corners, just like a rectangle — but all four sides are the same length. Every square follows all the rules for being a rectangle, so squares fit inside the "rectangle family." Not every rectangle is a square, but every square is a rectangle.
 
-To check if a shape is a rectangle, count the sides (there must be exactly 4), check the corners (they must all be square), and check that the two long sides match each other and the two short sides match each other. If all of that is true, you have found a rectangle.
+To check if a shape is a rectangle, count the sides (there must be exactly 4), check the corners (they must all be square), and check that sides across from each other are the same length. If all of that is true, you have found a rectangle.

@@ -1,0 +1,11 @@
+{
+ "id": "texture-and-touch-in-art",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"How something smells\", \"How something feels when you touch it\", \"How something tastes\", \"How something sounds\"]",
+   "new": "  options: [\"How something smells when you sniff it\", \"How something feels when you touch it\", \"How something tastes when you eat it\", \"How something sounds\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

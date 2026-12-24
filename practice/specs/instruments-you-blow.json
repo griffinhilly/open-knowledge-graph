@@ -1,0 +1,255 @@
+{
+ "topic": "instruments-you-blow",
+ "understand": {
+  "how": "some instruments sound when you blow: recorders, flutes, whistles, harmonicas, trumpets",
+  "why": "breath makes something shake: the air inside, a thin reed, or the player lips",
+  "breath": "the breath steers the sound | a steady, gentle breath often works better than a hard puff",
+  "kazoo": "a kazoo is different: you hum or say doo, blowing alone makes little or no sound"
+ },
+ "can": {
+  "breath": {
+   "claim": "produce",
+   "does": "blows softly and steadily, or in one quick puff, on purpose"
+  },
+  "voice": {
+   "claim": "produce",
+   "does": "makes two different windy sounds with breath and lips"
+  },
+  "buzz": {
+   "claim": "produce",
+   "does": "finds out by trying that a paper kazoo needs a hum, not only a breath"
+  },
+  "across": {
+   "claim": "recognize",
+   "does": "tells which of two blown bottles sounds higher"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "paper-in-the-wind",
+   "can": "breath",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "aim": [
+      "make it move for as long as one breath lasts",
+      "move it with one quick puff",
+      "make it move only a tiny bit"
+     ]
+    },
+    "rows": [
+     {
+      "paper": "a strip of paper",
+      "place": "hold it by the top edge, about a hand's length from your child's mouth"
+     },
+     {
+      "paper": "a sheet of kitchen paper",
+      "place": "hold it by the top edge, about a hand's length from your child's mouth"
+     },
+     {
+      "paper": "a paper boat or a small folded paper",
+      "place": "put it on a smooth table about a hand's length from your child's mouth, with your child's mouth level with it and clear space ahead"
+     }
+    ],
+    "avoid": [
+     {
+      "paper": "a paper boat or a small folded paper",
+      "aim": "make it move for as long as one breath lasts"
+     }
+    ]
+   },
+   "materials": "{paper}",
+   "setup": "{place} | breathe in through the nose first",
+   "ask": "say: use your breath: {aim} | child watches the paper and tries again | then child tells adult which kind of breath to do",
+   "watch": [
+    {
+     "see": "paper moves the way that was asked",
+     "means": "may be steering the breath",
+     "next": "ask for two in a row: a tiny breath, then a puff"
+    },
+    {
+     "see": "one hard puff, whatever was asked",
+     "means": "strong is often what blowing means at first",
+     "next": "blow as if to cool soup, very gently"
+    },
+    {
+     "see": "breathes in, or puffs cheeks and no air comes",
+     "means": "blowing out on purpose may be new",
+     "next": "feel your breath on the back of a hand first"
+    },
+    {
+     "see": "blows again and again",
+     "means": "it is fun, and too much can make anyone dizzy",
+     "next": "take turns, so there is a rest"
+    }
+   ],
+   "safety": "three or four breaths, then a rest | stop if child feels dizzy | nothing small on the table that could be breathed in"
+  },
+  {
+   "id": "mouth-wind",
+   "can": "voice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "a": [
+      "a long, soft wind",
+      "a tiny breeze"
+     ],
+     "b": [
+      "a short, strong gust",
+      "a big storm"
+     ],
+     "how": [
+      "with a \"shhh\" sound",
+      "with a \"whoo\" sound",
+      "with a \"fff\" sound"
+     ]
+    },
+    "swap": [
+     "a",
+     "b"
+    ]
+   },
+   "materials": "mouths",
+   "setup": "sit or stand together, faces not too close",
+   "ask": "make wind {how} | adult: {a}, then {b} | child makes both | then child makes one and adult guesses which | last: buzz the lips together like a horse; a trumpet player buzzes lips into the trumpet",
+   "watch": [
+    {
+     "see": "two winds that sound clearly different",
+     "means": "may be using the breath to change the sound",
+     "next": "start as a breeze, grow to a storm, fade away"
+    },
+    {
+     "see": "both come out the same",
+     "means": "may need to feel the difference",
+     "next": "hand in front of the mouth: feel soft, feel strong"
+    },
+    {
+     "see": "uses the voice and shouts for a storm",
+     "means": "voice is one way to be loud",
+     "next": "only air, no voice: like blowing on a window"
+    },
+    {
+     "see": "lips will not buzz",
+     "means": "many children need time for this",
+     "next": "laugh together, use \"brrr\""
+    }
+   ],
+   "safety": "short turns with rests | stop if child feels dizzy | not into anyone ears or face"
+  },
+  {
+   "id": "paper-kazoo",
+   "can": "buzz",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sound": [
+      "\"doo doo doo\"",
+      "a song they know, sung as \"doo\"",
+      "a long \"oooo\""
+     ]
+    }
+   },
+   "materials": "a cardboard tube for each player | a piece of wax paper or baking paper | tape",
+   "setup": "adult: cover one end of the tube with the paper, pull it smooth and tape it down | make a small hole in the side of the tube near the paper | try it: a hum or \"doo\" makes the paper buzz, breath alone makes little or no buzz",
+   "ask": "say: first only blow into the open end. what happens? | then say: now put your voice in: {sound} | feel the paper with a finger while it buzzes | ask child to show a friend or a toy how to make it work",
+   "watch": [
+    {
+     "see": "uses voice, and shows someone else to use voice",
+     "means": "may see that the hum does the work here",
+     "next": "a high doo and a low doo"
+    },
+    {
+     "see": "only blows, harder and harder",
+     "means": "blowing is a sensible first idea",
+     "next": "hum with lips closed, then hum into the tube"
+    },
+    {
+     "see": "says doo, and the paper does not buzz",
+     "means": "the paper may be loose or wet, not child doing it wrong",
+     "next": "smooth the paper, or a new piece"
+    },
+    {
+     "see": "feels the paper and laughs or pulls the finger away",
+     "means": "has noticed the shaking",
+     "next": "feel your own throat while you hum"
+    }
+   ],
+   "safety": "adult makes the hole | one tube each, not shared | sit still, no walking or running with a tube at the mouth | tape and paper bits away from a child who mouths things"
+  },
+  {
+   "id": "bottle-notes",
+   "can": "across",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "ask": [
+      "higher",
+      "lower"
+     ],
+     "give": [
+      "point to the bottle",
+      "sing the sound back and then point"
+     ]
+    },
+    "rows": [
+     {
+      "pair": "one empty and one half full of water"
+     },
+     {
+      "pair": "one with a little water and one about two thirds full"
+     }
+    ]
+   },
+   "materials": "two matching small bottles that only adult blows | one more clean plastic bottle for each child | water",
+   "setup": "the two bottles: {pair} | adult blows across the top of each, bottom lip at the rim, like blowing over the edge | practise before child comes | answer: when you blow, the bottle with more water sounds higher | tapping the bottles gives the opposite, so do not tap them in this game",
+   "ask": "adult plays both bottles, twice | ask: which one is {ask}? {give} | then child may try to blow across own bottle | getting a note is hard, and choosing by ear does not need it",
+   "watch": [
+    {
+     "see": "points to the right bottle, and again after they change places",
+     "means": "may be comparing by ear",
+     "next": "pour some water out: what happens to the sound?"
+    },
+    {
+     "see": "says the fuller one is lower",
+     "means": "may be thinking of full and heavy, or have the words the other way round",
+     "next": "sing each note together, hand high or low"
+    },
+    {
+     "see": "blows into the bottle, no note",
+     "means": "the breath has to go across, not in",
+     "next": "adult holds the bottle and tilts it a little"
+    },
+    {
+     "see": "gives up blowing",
+     "means": "many people need lots of tries",
+     "next": "let child choose how much water goes in and adult plays"
+    }
+   ],
+   "safety": "a bottle each, no sharing | plastic for child, glass only in adult hands | cap put out of reach | three or four breaths, then a rest | stop if dizzy | wipe spills | empty the bottles after"
+  }
+ ],
+ "left_out": {
+  "playing a recorder or whistle": "most homes have none, and a shrill whistle is loud near ears",
+  "fingers on holes": "belongs with later music topics",
+  "naming instruments from pictures": "tests seen before, not how they sound",
+  "screen task": "needs good recordings of real instruments, which the page does not have yet"
+ }
+}

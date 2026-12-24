@@ -1,0 +1,131 @@
+{
+ "title": "Telling time: o'clock and half past",
+ "intro": "Your child is learning to read the clock at the full hour and the half hour. The short hand tells the hour, and it creeps on all the time.",
+ "errors": {
+  "takes-the-next-hour": {
+   "means": "Your child may be reading the number the short hand is going to.",
+   "next": "Ask, \"Which number has it already passed?\""
+  },
+  "mixes-full-and-half": {
+   "means": "Your child may be mixing up the long hand on 12 and on 6.",
+   "next": "Start at 12 and move the long hand half of the way round."
+  },
+  "reads-the-number-as-minutes": {
+   "means": "Your child may be reading the big number, not the minutes.",
+   "next": "Count by fives from the 12 to the 6."
+  },
+  "swaps-the-hands": {
+   "means": "Your child may not be looking at which hand is long.",
+   "next": "Say, \"Short is the hour.\" Cover the long one first."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may read the number ahead, or miss the half.",
+   "next": "Set the hands and look at which number is passed."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be guessing, or may have tapped too fast.",
+   "next": "Read the clue again and set it on a clock."
+  }
+ },
+ "tasks": {
+  "type-the-time": {
+   "title": "Type the time",
+   "about": "This checks whether your child can read o'clock and half past and type the time."
+  },
+  "words-hands-digits": {
+   "title": "Words, hands, digits",
+   "about": "This checks whether your child can link words, hands and digits, and go half an hour on or back."
+  },
+  "can-a-clock-do-that": {
+   "title": "Can a clock do that?",
+   "materials": "A paper clock with two loose hands, or draw it. Make the short hand clearly shorter.",
+   "setup": "Set the hands like this: {d}.",
+   "say": "Ask, \"Could a real clock look like this? How do you know?\" If not, say, \"Mend it with one move. What time is it then?\" Answer: {a}. To mend it: {f}.",
+   "watch": [
+    {
+     "see": "Says the two hands do not fit together, and why.",
+     "means": "Your child may know that the hands move as one.",
+     "next": "Say, \"Make me one that cannot be. I will mend it.\""
+    },
+    {
+     "see": "Says yes when it cannot be.",
+     "means": "Your child may be looking at one hand at a time.",
+     "next": "Look at a real clock at the next half hour."
+    },
+    {
+     "see": "Says no when it can be.",
+     "means": "Your child may expect a trick. Two of the five versions are right.",
+     "next": "Ask, \"What time would it be?\""
+    },
+    {
+     "see": "Mends the other hand than the one named here.",
+     "means": "There is more than one good way.",
+     "next": "Ask, \"What time is it now? Does it fit?\""
+    }
+   ],
+   "safety": "Paper fasteners are a choking risk for a child under 3 or one who mouths things. They have sharp ends, so you make the holes."
+  },
+  "one-trip-around": {
+   "title": "One trip around",
+   "materials": "A paper clock with two hands, or an old clock or watch that can be set with a knob, if you have one.",
+   "setup": "Set the clock to {h} o'clock. With a paper clock you must move both hands. With a real one the knob moves both.",
+   "say": "Ask, \"When the long hand goes round once, where will the short hand end? Where is it halfway round?\" Your child points first, then moves the hands slowly, saying the time at the start, halfway and end. Ask, \"Why is the short hand not on a number at half past?\" Answer: {h} o'clock, half past {h} with the short hand halfway to {k}, then {k} o'clock.",
+   "watch": [
+    {
+     "see": "Moves the short hand little by little.",
+     "means": "Your child may see it as slow, not as jumping.",
+     "next": "Ask, \"Where is it when the long hand has just left the 12?\""
+    },
+    {
+     "see": "Leaves the short hand still, then makes it jump.",
+     "means": "Many clocks for children are used that way.",
+     "next": "Watch a real clock at three moments in one hour."
+    },
+    {
+     "see": "Says the hour changes at half past.",
+     "means": "That is close, since the short hand is on its way.",
+     "next": "Ask, \"Is it {k} o'clock yet? What must the long hand do?\""
+    },
+    {
+     "see": "At 12, says half past 1.",
+     "means": "The numbers go from 12 to 1, so the usual feeling is no help.",
+     "next": "Ask, \"Which number did it leave?\""
+    }
+   ],
+   "safety": "For a watch or clock with a small round battery, keep the battery cover closed. A swallowed button battery means the emergency room at once."
+  },
+  "twice-a-day": {
+   "title": "Twice a day",
+   "materials": "Paper folded in half, and a pencil.",
+   "setup": "Your child writes {t} on both halves and draws a clock with hands on each.",
+   "say": "Ask, \"This time comes twice a day. What could you be doing at each? Draw it.\" Then ask, \"Do the two clocks look different? How can a phone or a sign tell them apart?\" Answer: the hands look the same. AM is {m}, and PM is {e}. Some clocks count to 24 instead.",
+   "watch": [
+    {
+     "see": "Draws the same hands and two different things.",
+     "means": "Your child may see that one clock face serves both.",
+     "next": "Ask, \"A shop sign says open 9 to 9. What is missing?\""
+    },
+    {
+     "see": "Draws two different clocks.",
+     "means": "Your child may think night has its own clock time.",
+     "next": "Look at one clock in the morning and again in the evening."
+    },
+    {
+     "see": "Mixes up AM and PM.",
+     "means": "This is normal, above all at 12.",
+     "next": "Say, \"AM ends at noon. 12:30 in the daytime is PM.\""
+    },
+    {
+     "see": "Says half an hour in the way of another language.",
+     "means": "In some languages \"half four\" means 3:30, and in Britain it means 4:30. It is not an error.",
+     "next": "Ask, \"How would you say it so that everyone understands?\" Say \"four thirty.\""
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  }
+ },
+ "lines": {
+  "fit": "Which time fits? Tap one. Then tap the check mark.",
+  "fit.why": "Long hand on 12 is a full hour, and on 6 it is half past, when you take the hour the short hand has passed. In half an hour, the long hand goes half a trip."
+ }
+}

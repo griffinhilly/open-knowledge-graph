@@ -1,0 +1,554 @@
+{
+ "topic": "circuit-breakers-and-fuses",
+ "understand": {
+  "limit": "each line in a home can carry only so many amps; the breaker or fuse switches off when it is too much",
+  "wires": "it guards the wires from getting hot, not people",
+  "add": "what counts is the sum of the amps, not the number of plugs",
+  "sign": "a breaker that trips is telling you something: use less, or find the fault",
+  "who": "a child never touches the panel, a breaker or a fuse; a grown-up resets once; an electrician does the rest"
+ },
+ "can": {
+  "add": {
+   "claim": "transfer",
+   "does": "adds amps and says whether the line holds"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "knows what a trip means and what to do"
+  },
+  "act": {
+   "claim": "explain",
+   "does": "plays the breaker and says why it clicked"
+  },
+  "dark": {
+   "claim": "produce",
+   "does": "does the right thing when a room goes dark"
+  },
+  "answer": {
+   "claim": "explain",
+   "does": "answers someone who wants a bigger breaker"
+  }
+ },
+ "errors": {
+  "adds-wrong": {
+   "looks": "puts a small total in the group that is too much",
+   "suggests": "may have added wrongly, or may be guessing",
+   "next": "write the numbers down and add them again"
+  },
+  "counts-things-not-amps": {
+   "looks": "goes by how many things are plugged in",
+   "suggests": "may count the plugs and not add the amps",
+   "next": "say: add the numbers; one heater can take more than ten lamps"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look at a picture together and ask what it does"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that is not theirs",
+   "suggests": "may want to help, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained or big enough for it?"
+  },
+  "silences-the-warning": {
+   "looks": "takes the warning away and leaves the cause",
+   "suggests": "may see the warning as the problem",
+   "next": "ask: what was it trying to tell us?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more heat or more of a thing",
+   "suggests": "may think more always works better",
+   "next": "ask: what does the extra do to the thing itself?"
+  },
+  "skips-a-step": {
+   "looks": "goes on before something is ready or checked",
+   "suggests": "may be in a hurry to see the result",
+   "next": "ask: what should be checked before the next step?"
+  },
+  "waits-too-long": {
+   "looks": "waits, or finishes something else first",
+   "suggests": "may not know how fast this gets worse",
+   "next": "ask: what is happening during each minute you wait?"
+  },
+  "trusts-the-breaker": {
+   "looks": "expects the breaker to protect a person",
+   "suggests": "may think it trips before anyone is hurt",
+   "next": "say: a breaker guards the wires, not people"
+  }
+ },
+ "lines": {
+  "amps": "one line in a home can carry 15 amps | all of this runs at the same time | what happens?",
+  "amps.holds": "add the amps: the sum is below 15",
+  "amps.trips": "add the amps: the sum is more than 15, and the wires would get too hot",
+  "trip.what": "what has most likely happened?",
+  "trip.what.why": "two big things on one line add up to more than it can carry; the breaker switched it off",
+  "trip.you": "what do you do?",
+  "trip.you.why": "the panel is not for you; what was running is the best clue you can give",
+  "trip.again": "what next?",
+  "trip.again.why": "it is reporting a fault; switching it on again and again can start a fire",
+  "trip.bigger": "what is wrong with that?",
+  "trip.bigger.why": "the wires in the wall stay the same; the bigger breaker would let too much through them",
+  "trip.fuse": "which one does an electrician put in?",
+  "trip.fuse.why": "the number belongs to the wires; foil or a bigger fuse lets them overheat",
+  "trip.middle": "how does a grown-up reset it?",
+  "trip.middle.why": "the grown-up first unplugs what was running, then moves it all the way off, then on; dry hands, dry floor, only once",
+  "trip.smell": "what does everybody do?",
+  "trip.smell.why": "something may be burning where nobody can see it",
+  "trip.person": "what is true?",
+  "trip.person.why": "far less electricity than a breaker lets through can stop a heart",
+  "trip.button": "what is it for?",
+  "trip.button.why": "it notices a tiny leak, such as one through a person, that a breaker does not; water and plugs still stay apart",
+  "trip.shock": "what do you do?",
+  "trip.shock.why": "electricity can go through them into you | A grown-up cuts the power"
+ },
+ "tasks": [
+  {
+   "id": "does-the-line-hold",
+   "can": "add",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "amps",
+    "groups": {
+     "holds": "the line holds",
+     "trips": "the breaker switches off"
+    },
+    "items": [
+     {
+      "t": "three lamps, 1 amp each",
+      "g": "holds",
+      "e": {
+       "trips": "adds-wrong"
+      }
+     },
+     {
+      "t": "ten small lamps, half an amp each",
+      "g": "holds",
+      "e": {
+       "trips": "adds-wrong"
+      }
+     },
+     {
+      "t": "TV 1, game box 2, lamp 1",
+      "g": "holds",
+      "e": {
+       "trips": "adds-wrong"
+      }
+     },
+     {
+      "t": "vacuum cleaner 10, lamp 1",
+      "g": "holds",
+      "e": {
+       "trips": "adds-wrong"
+      }
+     },
+     {
+      "t": "phone 1, laptop 1, lamp 1, radio 1, fan 1",
+      "g": "holds",
+      "e": {
+       "trips": "adds-wrong"
+      }
+     },
+     {
+      "t": "toaster 8",
+      "g": "holds",
+      "e": {
+       "trips": "adds-wrong"
+      }
+     },
+     {
+      "t": "coffee maker 8, radio 1",
+      "g": "holds",
+      "e": {
+       "trips": "adds-wrong"
+      }
+     },
+     {
+      "t": "fan 1, laptop 1, TV 2, lamp 1",
+      "g": "holds",
+      "e": {
+       "trips": "adds-wrong"
+      }
+     },
+     {
+      "t": "one heater 12",
+      "g": "holds",
+      "e": {
+       "trips": "adds-wrong"
+      }
+     },
+     {
+      "t": "refrigerator 6, lamp 1",
+      "g": "holds",
+      "e": {
+       "trips": "adds-wrong"
+      }
+     },
+     {
+      "t": "heater 12, hair dryer 12",
+      "g": "trips",
+      "e": {
+       "holds": "counts-things-not-amps"
+      }
+     },
+     {
+      "t": "toaster 8, microwave 9",
+      "g": "trips",
+      "e": {
+       "holds": "counts-things-not-amps"
+      }
+     },
+     {
+      "t": "vacuum cleaner 10, heater 12",
+      "g": "trips",
+      "e": {
+       "holds": "counts-things-not-amps"
+      }
+     },
+     {
+      "t": "two heaters, 12 amps each",
+      "g": "trips",
+      "e": {
+       "holds": "counts-things-not-amps"
+      }
+     },
+     {
+      "t": "iron 10, coffee maker 8, lamp 1",
+      "g": "trips",
+      "e": {
+       "holds": "counts-things-not-amps"
+      }
+     },
+     {
+      "t": "hair dryer 12, curling iron 1, heater 12",
+      "g": "trips",
+      "e": {
+       "holds": "counts-things-not-amps"
+      }
+     },
+     {
+      "t": "microwave 9, hair dryer 12",
+      "g": "trips",
+      "e": {
+       "holds": "counts-things-not-amps"
+      }
+     },
+     {
+      "t": "toaster 8, coffee maker 8, microwave 9",
+      "g": "trips",
+      "e": {
+       "holds": "counts-things-not-amps"
+      }
+     },
+     {
+      "t": "iron 10, vacuum cleaner 10",
+      "g": "trips",
+      "e": {
+       "holds": "counts-things-not-amps"
+      }
+     },
+     {
+      "t": "heater 12, toaster 8",
+      "g": "trips",
+      "e": {
+       "holds": "counts-things-not-amps"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-it-tripped",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "askAbout",
+   "params": {
+    "ask": "trip",
+    "items": [
+     {
+      "id": "what",
+      "show": "A heater and a hair dryer run at the same time. Half of the upstairs goes dark.",
+      "a": "The line had too much to carry",
+      "no": {
+       "The bulbs all broke at once": "does-not-know-it-yet",
+       "The electricity in the street is used up": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "you",
+      "show": "Your room goes dark. The hall still has light.",
+      "a": "Tell a grown-up what was running",
+      "no": {
+       "Go to the panel and flip the switch back": "does-too-much",
+       "Plug everything in somewhere else and go on": "silences-the-warning"
+      }
+     },
+     {
+      "id": "again",
+      "show": "A grown-up unplugs things and resets the breaker once. It trips again at once.",
+      "a": "Leave it off and call an electrician",
+      "no": {
+       "Try five more times": "silences-the-warning",
+       "Tape the switch in the ON place": "stays-in-danger"
+      }
+     },
+     {
+      "id": "bigger",
+      "show": "A 15 amp breaker trips often. Somebody wants to put in one for 20 amps.",
+      "a": "The wires could get hot and burn",
+      "no": {
+       "The lamps would be too bright": "does-not-know-it-yet",
+       "Nothing, bigger is stronger": "more-is-better"
+      }
+     },
+     {
+      "id": "fuse",
+      "show": "An old home has fuses. One has blown. Its number was 15.",
+      "a": "A new one marked 15",
+      "no": {
+       "One marked 30, so that it lasts": "silences-the-warning",
+       "The old one, wrapped in foil": "stays-in-danger"
+      }
+     },
+     {
+      "id": "middle",
+      "show": "A tripped breaker often stands between ON and OFF.",
+      "a": "First fully to OFF, then to ON",
+      "no": {
+       "Straight to ON": "skips-a-step",
+       "Pull it out and push it in": "does-too-much"
+      }
+     },
+     {
+      "id": "smell",
+      "show": "It smells of something burning near the panel, and the smell stays.",
+      "a": "Get out, then call 911 from outside",
+      "no": {
+       "Open the panel and look inside": "stays-in-danger",
+       "Open a window and wait for a while": "waits-too-long"
+      }
+     },
+     {
+      "id": "person",
+      "show": "Somebody says: an outlet cannot hurt me, the breaker would trip.",
+      "a": "It guards the wires, not people",
+      "no": {
+       "They are right, that is its job": "trusts-the-breaker",
+       "They are right, if they wear shoes": "trusts-the-breaker"
+      }
+     },
+     {
+      "id": "button",
+      "show": "An outlet near the sink has two small buttons, TEST and RESET.",
+      "a": "To cut the power when it leaks",
+      "no": {
+       "To make the electricity stronger near water": "does-not-know-it-yet",
+       "To save power at night": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "shock",
+      "show": "Somebody holds a lamp with a broken cord, shakes and cannot let go.",
+      "a": "Stay back, shout for a grown-up, call 911",
+      "no": {
+       "Pull them away from the lamp by the arm": "stays-in-danger",
+       "Take the lamp out of their hand": "stays-in-danger"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "be-the-breaker",
+   "can": "act",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "room": "a kitchen line that carries 20 amps",
+      "things": "refrigerator 6, toaster 8, lamp 1, coffee maker 8",
+      "click": "after the coffee maker: 23",
+      "fix": "toast first, coffee after"
+     },
+     {
+      "room": "a bedroom line that carries 15 amps",
+      "things": "lamp 1, laptop 1, TV 2, heater 12",
+      "click": "after the heater: 16",
+      "fix": "a warm sweater or blanket instead of the heater; a heater goes straight into a wall outlet, never into a power strip or extension cord"
+     },
+     {
+      "room": "a bathroom line that carries 20 amps",
+      "things": "night light 1, fan 1, hair dryer 12, a second hair dryer 12",
+      "click": "after the second hair dryer: 26",
+      "fix": "one at a time"
+     },
+     {
+      "room": "a living-room line that carries 15 amps",
+      "things": "lamp 1, TV 2, game box 2, vacuum cleaner 10, fan 1",
+      "click": "after the fan: 16",
+      "fix": "switch the TV and the game box off while you clean"
+     }
+    ]
+   },
+   "materials": "30 small paper slips, each one standing for one amp, and a sheet of paper as the line | nothing is plugged in",
+   "setup": "your child is the breaker for {room} | the grown-up is the family and switches things on one after another: {things}",
+   "ask": "for each thing the grown-up lays that many slips on the paper and says its name | your child adds and calls click as soon as it is too much | answer: {click} | ask: what could the family do now? one way: {fix} | ask: why does a real breaker click? (so that the wires in the wall do not get hot) | then your child makes up a line for you",
+   "watch": [
+    {
+     "see": "calls click at the right thing and says the sum",
+     "means": "may see that the sum counts",
+     "next": "ask: is there an order in which it would not click? (no: together it is still too much)"
+    },
+    {
+     "see": "clicks at the biggest thing, whatever the sum",
+     "means": "may think big things are the problem by themselves",
+     "next": "ask: would it hold if this ran alone?"
+    },
+    {
+     "see": "clicks when there are many things",
+     "means": "counts things, not amps",
+     "next": "lay ten lamps with one slip each beside one heater with twelve"
+    }
+   ],
+   "safety": "paper only | nobody goes to the panel or an outlet | real things differ: the label gives the number"
+  },
+  {
+   "id": "when-the-room-goes-dark",
+   "can": "dark",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "scene": "A hair dryer is running, and the bathroom goes dark",
+      "you": "touch nothing electric, come out and tell a grown-up what was running",
+      "grown": "unplugs it with dry hands and resets the breaker once"
+     },
+     {
+      "scene": "All the homes in the street are dark",
+      "you": "tell a grown-up, stay with the others and use a flashlight, not a candle",
+      "grown": "calls the power company, because the panel is not the trouble"
+     },
+     {
+      "scene": "The light goes out, and the wall smells of burning",
+      "you": "get out at once and tell everybody on the way",
+      "grown": "gets everybody out and calls 911 from outside"
+     },
+     {
+      "scene": "Your room goes dark, and the basement floor is under water",
+      "you": "stay out of the basement and tell a grown-up",
+      "grown": "lets nobody step in and calls the power company to cut the power"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "sit at the table in a lit room and tell a story: {scene}",
+   "ask": "ask, \"What do you do first? | whom do you tell, and what do you say?\" | then ask, \"What does the grown-up do?\" | answers | your child: {you} | the grown-up: {grown} | ask, \"What do you never touch?\" (The panel, a breaker, a fuse, a plug or a cord.) Your child draws the story in two pictures",
+   "watch": [
+    {
+     "see": "tells a grown-up and says what was running",
+     "means": "your child may give the clue that helps most",
+     "next": "ask, \"Which rooms are still light? | that is a clue too.\""
+    },
+    {
+     "see": "wants to flip the breaker",
+     "means": "your child may have seen it done",
+     "next": "say, \"It is a grown-up job | behind it are parts that can kill.\""
+    },
+    {
+     "see": "is afraid of the dark",
+     "means": "many people are",
+     "next": "agree on a place for a flashlight"
+    }
+   ],
+   "safety": "talk only | sparks or a burning smell: If there is smoke or fire, if sparks or sizzling go on, or if a burning smell stays or has no clear source, everyone gets out and calls 911 from outside | water at an outlet, a cord or the breaker panel: Nobody steps in | shout, leave the room and fetch a grown-up | the power company cuts the power"
+  },
+  {
+   "id": "answer-the-bigger-one",
+   "can": "answer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "This breaker is a nuisance. I will put in a bigger one",
+      "answer": "the wires stay the same and could overheat in the wall; find out why it trips"
+     },
+     {
+      "claim": "Foil round the old fuse, and the light is back",
+      "answer": "foil never melts in time; the wires get hot instead; a grown-up lets an electrician sort it out"
+     },
+     {
+      "claim": "Only two things are plugged in. That cannot be too much",
+      "answer": "two heaters can take 24 amps; add the amps, not the plugs"
+     },
+     {
+      "claim": "The breaker did not trip, so nothing is wrong",
+      "answer": "a hot plug, a brown outlet or a burning smell is a danger although the breaker stays on"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "somebody in the family says: \"{claim}\"",
+   "ask": "ask: what would you tell them? | answer: {answer} | ask: which picture would help them see it? one idea: too many cars on a narrow bridge",
+   "watch": [
+    {
+     "see": "says what happens to the wires",
+     "means": "may understand whom the breaker protects",
+     "next": "ask: and who protects people? (outlets with TEST and RESET help; staying away helps most)"
+    },
+    {
+     "see": "says only: not allowed",
+     "means": "knows the rule",
+     "next": "ask: what would get hot?"
+    },
+    {
+     "see": "thinks tripping is the fault",
+     "means": "it feels like that",
+     "next": "say: it is the alarm, not the fire"
+    }
+   ],
+   "safety": "talk only | sparks or a burning smell: If there is smoke or fire, if sparks or sizzling go on, or if a burning smell stays or has no clear source, everyone gets out and calls 911 from outside"
+  }
+ ],
+ "left_out": {
+  "a child at the panel": "never",
+  "a map made by switching breakers off": "a grown-up may do it; a child does not wait in a dark room for it",
+  "wire sizes": "for electricians"
+ },
+ "sources": [
+  "https://www.cpsc.gov/s3fs-public/513.pdf",
+  "https://ehs.washington.edu/system/files/resources/resetting-circuit-breakers.pdf (summary only)",
+  "https://lafd.org/electrical-safety (from practice/SAFETY-FACTS.md, not opened again)",
+  "https://courses.ems.psu.edu/egee102/node/2387 (opened: usual watts; divided by 120)",
+  "https://www.cpsc.gov/s3fs-public/pdfs/blk_media_098.pdf (opened: keep electric heaters away from water; never an extension cord or power strip)",
+  "https://www.sce.com/node/210507 (opened: how a breaker is reset)",
+  "from memory: a small overload can take minutes to trip; safety outlets react to about 5 thousandths of an amp; TV, game box and curling iron amps are round numbers for the game"
+ ]
+}

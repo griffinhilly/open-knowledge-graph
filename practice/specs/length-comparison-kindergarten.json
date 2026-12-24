@@ -1,0 +1,362 @@
+{
+ "topic": "length-comparison-kindergarten",
+ "understand": {
+  "fair": "to compare, look at both ends | easiest with one end of each level",
+  "compare": "longer and shorter need two things to compare | one thing can be both",
+  "path": "a bent way can be longer than a straight one between the same places",
+  "use": "lengths can be used to find out before trying"
+ },
+ "can": {
+  "pick": {
+   "claim": "recognize",
+   "does": "picks the longer or shorter bar when the ends may not be level"
+  },
+  "body": {
+   "claim": "explain",
+   "does": "compares two heights when one has an unfair start"
+  },
+  "job": {
+   "claim": "transfer",
+   "does": "finds out whether something is long enough for a job"
+  },
+  "both": {
+   "claim": "explain",
+   "does": "says what one thing is longer than and shorter than"
+  },
+  "path": {
+   "claim": "transfer",
+   "does": "compares a bent way with a straight one"
+  },
+  "units": {
+   "claim": "explain",
+   "does": "sees that gaps or overlaps spoil a measure made with spoons"
+  }
+ },
+ "errors": {
+  "mixed-up-lengths": {
+   "looks": "picks the wrong bar",
+   "suggests": "may be guessing, or not looking at both ends",
+   "next": "lay two straws with one end level, look at the other end"
+  },
+  "picks-longer-always": {
+   "looks": "picks the longer one when asked for the shorter",
+   "suggests": "may hear shorter as longer | common in younger children",
+   "next": "use both words in one turn: this one is longer, this one is shorter"
+  },
+  "looks-at-one-end": {
+   "looks": "picks the bar that reaches further on one side, though it is shorter",
+   "suggests": "may look at one end only",
+   "next": "slide them until one end of each is level, look again"
+  }
+ },
+ "tasks": [
+  {
+   "id": "unfair-start",
+   "can": "body",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "trick": "the shorter one stands on the thick book, so its head is higher",
+      "ans": "the one on the floor",
+      "help": "look at the feet: do they start at the same place?"
+     },
+     {
+      "trick": "the taller one lies down, the shorter one stands",
+      "ans": "the one lying down",
+      "help": "ask: is one lying and one standing? what if both lay down?"
+     },
+     {
+      "trick": "the taller one sits, the shorter one stands, so its head is higher",
+      "ans": "the one sitting down; stand it up to see",
+      "help": "ask: is one sitting and one standing? what if both stood?"
+     }
+    ]
+   },
+   "materials": "two soft toys, one clearly taller | a thick book",
+   "setup": "toys side by side, both facing child | {trick}",
+   "ask": "ask: which toy has the longer body, from top to feet? how can we find out for sure? | child may move them | answer: {ans}",
+   "watch": [
+    {
+     "see": "puts both flat on the floor or both lying straight, side by side, feet level",
+     "means": "may know what makes it fair",
+     "next": "try two other toys: what has to be the same?"
+    },
+    {
+     "see": "picks the one whose head is higher now",
+     "means": "may look at one end only | common",
+     "next": "{help}"
+    },
+    {
+     "see": "picks right, does not move them",
+     "means": "may see past the trick",
+     "next": "ask: how would you show someone who does not believe you?"
+    },
+    {
+     "see": "picks by favorite or by size all over",
+     "means": "longer may mean bigger or better here",
+     "next": "run a finger from top to feet on each"
+    }
+   ],
+   "safety": "thick book flat on the floor, child does not stand on it"
+  },
+  {
+   "id": "will-it-reach",
+   "can": "job",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a wooden spoon",
+      "b": "a shoebox, lid off",
+      "job": "the spoon has to lie flat along the bottom of the box"
+     },
+     {
+      "a": "a big towel",
+      "b": "a clear floor to lie on",
+      "job": "the towel has to be as long as you, from head to feet, when you lie down"
+     },
+     {
+      "a": "a strip of paper",
+      "b": "a book",
+      "job": "the strip has to go all the way along the longest edge of the book"
+     },
+     {
+      "a": "one of your shoes",
+      "b": "a sheet of paper and a crayon",
+      "job": "the paper has to show all of the shoe when we draw round it"
+     }
+    ]
+   },
+   "materials": "{a} | {b}",
+   "setup": "nothing lined up yet",
+   "ask": "say: {job} | ask: is it long enough? guess first | then: how can we find out? | child tries it | the adult checks too: it depends on your things",
+   "watch": [
+    {
+     "see": "puts one end level, looks at the other end",
+     "means": "can compare without being told how",
+     "next": "find something that is only just long enough"
+    },
+    {
+     "see": "lays it in the middle, checks both ends",
+     "means": "a good way too | both ends count",
+     "next": "ask how much is left over at each end"
+    },
+    {
+     "see": "decides by looking",
+     "means": "may not see a need to check",
+     "next": "ask: how could you show me?"
+    },
+    {
+     "see": "ends not level, says it reaches",
+     "means": "may look at one end only",
+     "next": "ask: where does it start? is that where it should start?"
+    }
+   ],
+   "safety": "things with no sharp ends | spoon away from faces | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "longer-and-shorter-at-once",
+   "can": "both",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a crayon",
+      "m": "a new pencil",
+      "l": "a wooden spoon"
+     },
+     {
+      "s": "a small sock",
+      "m": "a big sock",
+      "l": "a towel"
+     },
+     {
+      "s": "your child's shoe",
+      "m": "your own shoe",
+      "l": "a big towel"
+     }
+    ]
+   },
+   "materials": "{s} | {m} | {l}",
+   "setup": "side by side, one end of each level | for the adult to know: {s} is the shortest, {l} is the longest; check this with your own things",
+   "ask": "ask: what is {m} longer than? | then: what is {m} shorter than? | then: how can it be both?",
+   "watch": [
+    {
+     "see": "answers both, says it depends what it is next to",
+     "means": "may know the words need two things",
+     "next": "add something else: where does it go?"
+    },
+    {
+     "see": "answers one, stuck on the other",
+     "means": "may think a thing is either long or short",
+     "next": "hide {l}, ask; then hide {s}, ask"
+    },
+    {
+     "see": "swaps the two",
+     "means": "words may be mixed up",
+     "next": "point and say: this one is longer than this one"
+    },
+    {
+     "see": "says it is the middle one",
+     "means": "true | a good way to see it",
+     "next": "ask what is on each side of it"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | pencil: point away from faces"
+  },
+  {
+   "id": "two-roads",
+   "can": "path",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "units": "teaspoons",
+      "s": "4",
+      "b": "6",
+      "total": "10"
+     },
+     {
+      "units": "blocks",
+      "s": "5",
+      "b": "7",
+      "total": "12"
+     },
+     {
+      "units": "crayons",
+      "s": "4",
+      "b": "7",
+      "total": "11"
+     }
+    ]
+   },
+   "materials": "{total} {units}, all the same length | a small toy to walk",
+   "setup": "straight road: {s} {units} end to end | below it a bent road: {b} {units} end to end, in a zigzag, starting and ending level with the straight one",
+   "ask": "ask: the toy walks each road from start to end. On which road does it walk farther? how can you tell? | then child walks the toy, counts the {units} on each | answer: the bent road, {b} against {s}",
+   "watch": [
+    {
+     "see": "says the bent one, because of the turns or by counting",
+     "means": "may follow the whole path, not only the ends",
+     "next": "make a third road, the longest that fits in the same space"
+    },
+    {
+     "see": "says they are the same: they start and end together",
+     "means": "may look only at the ends | common",
+     "next": "walk both with a finger at the same speed"
+    },
+    {
+     "see": "says the straight one",
+     "means": "may hear longer as straighter, or stretched out",
+     "next": "pull the bent road out straight, compare"
+    },
+    {
+     "see": "counts well, cannot say what it means",
+     "means": "the count is there | the link is new",
+     "next": "ask: which road has more to walk on?"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "mend-the-measure",
+   "can": "units",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "units": [
+      "teaspoons",
+      "crayons"
+     ],
+     "long": [
+      "a rolled towel",
+      "a line of tape as long as a big step"
+     ]
+    },
+    "rows": [
+     {
+      "slip": "leaves gaps between them",
+      "effect": "with the gaps closed, it takes more of them"
+     },
+     {
+      "slip": "some lie partly on top of the next",
+      "effect": "laid out flat, it takes fewer of them"
+     }
+    ]
+   },
+   "materials": "{units}, all the same length: 8 teaspoons or 12 crayons are enough | {long}",
+   "setup": "adult lays {units} along {long}, from end to end of it, but {slip} | spares close by",
+   "ask": "say: I say it is this many {units} long | ask: is that a fair way? what would you change? | child mends it, then counts | {effect}",
+   "watch": [
+    {
+     "see": "makes them touch, end to end, in one line",
+     "means": "may know that no part may be left out or covered twice",
+     "next": "ask: will it take more or fewer with something shorter than these?"
+    },
+    {
+     "see": "sees nothing wrong",
+     "means": "may look at the number, not at what is covered",
+     "next": "run a finger along: what is measured here, and here?"
+    },
+    {
+     "see": "mends one place only",
+     "means": "a start",
+     "next": "go along together, check each join"
+    },
+    {
+     "see": "counts without looking at the line",
+     "means": "counting may be the easy part",
+     "next": "ask: did we cover all of it, once?"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "longer-shorter-uneven",
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "longer",
+   "params": {
+    "ratio": [
+     0.65,
+     0.75
+    ],
+    "aligned": 0.25
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "longer against bigger, making one longer, hunting at home": "comparing-lengths-longer-shorter",
+  "same length, three in order, carrying a length with string": "measurement-comparison-length",
+  "rulers": "later topic",
+  "child against child": "compare toys, not children: height is a tender subject for some"
+ }
+}

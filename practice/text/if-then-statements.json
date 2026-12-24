@@ -1,0 +1,210 @@
+{
+ "title": "If-then sentences",
+ "intro": "Your child is learning that an if-then sentence says that every time the if part is true, the then part is true as well. When the if part is not true, the rule says nothing.",
+ "errors": {
+  "reads-it-backward": {
+   "means": "Your child may be turning the rule around.",
+   "next": "Ask, \"Could there be another reason for it?\""
+  },
+  "reads-if-as-only-if": {
+   "means": "Your child may read \"if\" as \"only if\", as in many promises.",
+   "next": "Ask, \"What does the rule say when the if part does not fit?\" It says nothing."
+  },
+  "does-not-follow-the-rule": {
+   "means": "Your child may have lost the rule on the way.",
+   "next": "Read the rule again, point to the if part and ask, \"Does it fit here?\""
+  },
+  "says-cannot-tell-too-soon": {
+   "means": "Your child may be careful in the wrong place.",
+   "next": "Ask, \"Does the rule speak about this one?\""
+  },
+  "thinks-it-turns-around": {
+   "means": "Your child may think that both ways say the same.",
+   "next": "Look for one thing that has the then part and not the if part."
+  },
+  "thinks-it-never-turns-around": {
+   "means": "Your child may have learned that turning is always wrong.",
+   "next": "Look for one thing that breaks it. If there is none, it is true."
+  }
+ },
+ "tasks": {
+  "what-follows": {
+   "title": "What follows?",
+   "about": "This checks whether your child can tell what follows from a rule and what does not."
+  },
+  "turn-it-around": {
+   "title": "Turn it around",
+   "about": "This checks whether your child can tell whether the turned-around sentence is true as well."
+  },
+  "break-the-rule": {
+   "title": "Break the rule",
+   "materials": "You need paper and a pencil.",
+   "setup": "Write this rule: \"{s}\"",
+   "say": "Ask, \"What kind of thing would break it? What must it have, and what must it lack?\" Then look for one, around you or in your head. Answer: {a}.",
+   "watch": [
+    {
+     "see": "Looks for a thing with the if part and without the then part.",
+     "means": "Your child may see what can break a rule.",
+     "next": "Let your child make a rule, and you try to break it."
+    },
+    {
+     "see": "Names something where the if part is missing.",
+     "means": "That cannot break it, since the rule does not speak about it.",
+     "next": "Point to the if part and ask, \"Does your thing have this?\""
+    },
+    {
+     "see": "Finds examples that fit and says, \"True.\"",
+     "means": "Fitting ones do not prove a rule. One that breaks it settles it.",
+     "next": "Ask, \"Where would one hide that does not fit?\""
+    },
+    {
+     "see": "Cannot break it.",
+     "means": "It may be true.",
+     "next": "Ask, \"Can you say why there can be none?\""
+    }
+   ],
+   "values": {
+    "false: a wagon, a skateboard or a plain bicycle breaks it": "it is false, since a wagon, a skateboard or a plain bicycle breaks it",
+    "false: 4, 10 or 38 breaks it": "it is false, since 4, 10 or 38 breaks it",
+    "false: a calendar, a notebook or a newspaper breaks it, if you do not call it a book": "it is false, since a calendar, a notebook or a newspaper breaks it, if you do not call it a book",
+    "true: 4, 8, 12, 16 and so on; each is made of twos, so nothing breaks it": "it is true: 4, 8, 12, 16 and so on are each made of twos, so nothing breaks it",
+    "false: a spoon or the table breaks it": "it is false, since a spoon or the table breaks it"
+   }
+  },
+  "which-slips-must-we-turn": {
+   "title": "Who broke the rule?",
+   "materials": "You need four slips of paper and a pencil that does not show through.",
+   "setup": "Out of sight, write on the fronts: \"book\", \"no book\", \"signed\", \"not signed\". On the backs, in the same order, write \"{b1}\", \"{b2}\", \"{b3}\", \"{b4}\". Lay them down with the fronts up.",
+   "say": "Say, \"Each slip is one visitor to a library. One side tells whether the visitor took a book. The other side tells whether the visitor signed the list. Rule: if a visitor takes a book, then the visitor signs.\" Ask, \"What would a visitor look like who breaks the rule?\" That one took a book and did not sign. Then ask, \"Which slips must you turn to find out whether all four kept to the rule? Turn no more than you need.\" If it is hard, take one slip at a time and ask, \"Could this one be hiding a visitor who broke the rule?\" The two to turn are \"book\" and \"not signed\". What you find: {a}. This is hard for grown-ups too, so finding only one of the two is a good start.",
+   "watch": [
+    {
+     "see": "Turns \"book\" and \"not signed\".",
+     "means": "Your child may see that only a visitor with a book and no name breaks the rule.",
+     "next": "Ask, \"Why not signed?\" Whatever is on its back, the rule is kept. Then try it with no story. The fronts are star, moon, circle, square. Each slip has a star or a moon on one side, and a circle or a square on the other. The rule: \"If there is a star on one side, then there is a circle on the other.\" Answer: turn star and square."
+    },
+    {
+     "see": "Turns \"book\" and \"signed\".",
+     "means": "This is a common choice, also of grown-ups. It looks for what fits.",
+     "next": "Ask, \"What if signed has no book on its back? May somebody sign and take nothing?\" The rule does not forbid it."
+    },
+    {
+     "see": "Turns only \"book\".",
+     "means": "That is half of it. A visitor with a book can also hide behind \"not signed\".",
+     "next": "Point to \"not signed\" and ask, \"What could be on the back that would break the rule?\""
+    },
+    {
+     "see": "Turns all four.",
+     "means": "Your child finds out for sure, with more work than needed.",
+     "next": "Ask, \"Which one could not have changed your mind, whatever was on it?\""
+    }
+   ],
+   "safety": "Keep the slips of paper away from a child under 3 or one who mouths things.",
+   "values": {
+    "one visitor broke the rule: behind \"not signed\" there is a book": "one visitor broke the rule, because behind \"not signed\" it says \"book\"",
+    "one visitor broke the rule: behind \"book\" it says not signed": "one visitor broke the rule, because behind \"book\" it says \"not signed\""
+   }
+  },
+  "if-i-clap": {
+   "title": "If I clap",
+   "materials": "You need nothing.",
+   "setup": "Say the rule: \"If {i}, then {t}.\"",
+   "say": "Play it a few times. Then swap: your child does the if part, and you follow. Once, on purpose, {x}. Ask, \"Did I break the rule?\" No: the rule tells what to do when it happens. It does not forbid it at other times. Then ask, \"What would break it?\"",
+   "watch": [
+    {
+     "see": "Says, \"Not broken, the rule only talks about the other case.\"",
+     "means": "Your child may see that \"if\" is not \"only if\".",
+     "next": "Ask, \"How would we have to say the rule so that I had broken it?\" With \"only if\"."
+    },
+    {
+     "see": "Says that you broke it.",
+     "means": "Your child hears \"if\" as \"only if\", as most people do now and then.",
+     "next": "Say the rule slowly and ask, \"Does it say anything about when there is no signal?\""
+    },
+    {
+     "see": "Does the then part all the time to be safe.",
+     "means": "Your child never breaks the rule, and is very clever.",
+     "next": "Ask, \"How could we change the rule to stop that?\""
+    },
+    {
+     "see": "Forgets the rule in the fun.",
+     "means": "The game is fast.",
+     "next": "Slow down, or write the rule on paper."
+    }
+   ],
+   "safety": "Clear the floor."
+  },
+  "what-did-the-promise-say": {
+   "title": "What did it promise?",
+   "materials": "You need nothing.",
+   "setup": "Say this as if a friend in a made-up story said it: \"{s}\"",
+   "say": "Ask, \"When would this promise be broken?\" It is broken only if the first part comes true and the second does not. Then say that {n}. Ask, \"What does the sentence tell us now? What do people usually mean? What could you ask?\" About this case it says nothing. Many people mean only if here, so ask, \"{q}\" Then say it again so that it is clear.",
+   "watch": [
+    {
+     "see": "Says that the sentence leaves it open.",
+     "means": "Your child may be telling what is said from what is guessed.",
+     "next": "Find a rule at home with \"if\" and ask, \"Does it mean only if?\""
+    },
+    {
+     "see": "Says that it means no.",
+     "means": "That is often what people mean, so it is a fair guess.",
+     "next": "Ask, \"Did the words say so, or did you add it?\""
+    },
+    {
+     "see": "Says that the promise is broken if the if part does not happen.",
+     "means": "Your child may be mixing up open and broken.",
+     "next": "Ask, \"What exactly was promised, and for when?\""
+    },
+    {
+     "see": "Tells about a promise that was not kept.",
+     "means": "Your child may be sad or angry about it.",
+     "next": "Listen. You need not solve it as a puzzle."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "follows.box1": "Is there a key in it? Tap one. Then tap the check mark.",
+  "follows.box1.why": "The box is red, so the rule speaks about it.",
+  "follows.box2": "Is it red? Tap one. Then tap the check mark.",
+  "follows.box2.why": "The rule does not say that only red boxes hold keys.",
+  "follows.box3": "Is there a key in it? Tap one. Then tap the check mark.",
+  "follows.box3.why": "The rule speaks about red boxes only. A blue one may hold a key or not.",
+  "follows.box4": "Is it red? Tap one. Then tap the check mark.",
+  "follows.box4.why": "If it were red, there would be a key in it.",
+  "follows.mus1": "Is the museum closed? Tap one. Then tap the check mark.",
+  "follows.mus1.why": "It is Monday, so the rule speaks about today.",
+  "follows.mus2": "Is it Monday? Tap one. Then tap the check mark.",
+  "follows.mus2.why": "It may be closed on other days too, such as a holiday.",
+  "follows.mus3": "Is the museum open? Tap one. Then tap the check mark.",
+  "follows.mus3.why": "The rule tells only about Mondays. Look at the sign.",
+  "follows.mus4": "Is it Monday? Tap one. Then tap the check mark.",
+  "follows.mus4.why": "On a Monday it would be closed.",
+  "follows.star1": "Does she draw a card? Tap one. Then tap the check mark.",
+  "follows.star1.why": "She landed on a star, so the rule speaks about her.",
+  "follows.star2": "Did he land on a star? Tap one. Then tap the check mark.",
+  "follows.star2.why": "There may be other rules that let a player draw a card.",
+  "follows.jar1": "Are there beans in it? Tap one. Then tap the check mark.",
+  "follows.jar1.why": "The lid is blue, so the rule speaks about this jar.",
+  "follows.jar2": "Is its lid blue? Tap one. Then tap the check mark.",
+  "follows.jar2.why": "With a blue lid it would hold beans.",
+  "follows.jar3": "Are there beans in it? Tap one. Then tap the check mark.",
+  "follows.jar3.why": "The rule says nothing about green lids. Look inside.",
+  "follows.star3": "Did she land on a star? Tap one. Then tap the check mark.",
+  "follows.star3.why": "On a star she would draw one.",
+  "turned": "This sentence is true. Turn it around: put the then part first. Is the new sentence true too? Tap one. Then tap the check mark.",
+  "turned.yes": "Nothing breaks it. Whatever has the one part has the other too.",
+  "turned.no": "Something has the then part and not the if part.",
+  "turned.cat": "A cat is an animal and not a dog.",
+  "turned.rect": "A long rectangle has four sides and is not a square.",
+  "turned.seven": "7 is odd and does not end in 5.",
+  "turned.owl": "An owl is a bird and not a robin.",
+  "turned.fifty": "50 is more than 10 and not more than 100.",
+  "turned.twenty": "20 is more than 9 and is not 12.",
+  "turned.lyon": "Lyon is in France too.",
+  "turned.sun": "Sun has three letters and is not the word cat.",
+  "turned.april": "April has 30 days too.",
+  "turned.six": "6 is even and is not 8.",
+  "turned.tree": "A tree is a plant and not a carrot.",
+  "turned.tri": "A flat shape with three sides, all of them straight, is always a triangle."
+ }
+}

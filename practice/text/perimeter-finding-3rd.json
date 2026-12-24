@@ -1,0 +1,156 @@
+{
+ "title": "Perimeter: the way around",
+ "intro": "Your child is learning that perimeter is how long the edge of a shape is, once all the way around. Every side counts.",
+ "errors": {
+  "fills-it-instead": {
+   "means": "Your child may be mixing up perimeter and area.",
+   "next": "Have your child run a finger along the edge, once around. That is what we count."
+  },
+  "adds-two-sides": {
+   "means": "Your child may be stopping halfway around.",
+   "next": "Have your child put a finger on a corner and go on until back there."
+  },
+  "counts-corners-once": {
+   "means": "Your child may count squares along the edge, and each corner square only once, though two of its sides lie on the edge.",
+   "next": "Trace the line itself, side by side, and count its steps."
+  },
+  "counts-squares-outside": {
+   "means": "Your child may be counting a ring of squares outside, corners too.",
+   "next": "Trace the line itself and count its steps."
+  },
+  "takes-one-side-only": {
+   "means": "Your child may forget that the side across is just as long.",
+   "next": "Draw the rectangle and write the number on both long or both short sides."
+  },
+  "forgets-to-halve": {
+   "means": "Your child may forget that two sides are missing.",
+   "next": "Ask, \"How many sides share what is left?\""
+  },
+  "stops-at-half-the-way": {
+   "means": "Your child may have taken the first step of two.",
+   "next": "Half the way around is one long side and one short side. Take the known one away."
+  },
+  "repeats-a-number": {
+   "means": "Your child may take all four sides to be alike, or may have tapped too fast.",
+   "next": "Ask, \"Does the picture say that this side is as long as that one?\""
+  },
+  "takes-inside-for-edge": {
+   "means": "Your child may be thinking of the whole thing, not of its edge.",
+   "next": "Act it out and ask, \"Where would your hands go?\""
+  },
+  "takes-edge-for-inside": {
+   "means": "Your child may be thinking of the outline first.",
+   "next": "Act it out and ask, \"Which part gets covered?\""
+  }
+ },
+ "tasks": {
+  "add-every-side": {
+   "title": "Add every side",
+   "about": "This checks whether your child can find the way around a rectangle."
+  },
+  "around-on-squares": {
+   "title": "Around on squares",
+   "about": "This checks whether your child can find the way around on squared paper without being caught by the corners."
+  },
+  "the-missing-side": {
+   "title": "The missing side",
+   "about": "This checks whether your child can find a side when the way around and one side are known."
+  },
+  "edge-or-inside": {
+   "title": "Edge or inside?",
+   "about": "This checks whether your child can tell if a job needs the way around or the space inside."
+  },
+  "every-side-then-string": {
+   "title": "Every side, then string",
+   "materials": "A large sheet of paper, a ruler with centimeters or inches, the same for all sides, string and tape.",
+   "setup": "With the ruler, draw {d}. Make each side at least as long as a finger.",
+   "say": "Ask, \"How long is the way around? Measure, and say how you make sure you have every side.\" Then check with string. Lay it on the line all the way around, tape it at the corners, cut or pinch it, and measure it. The shape has {n} sides. Good to know: {m}. The two numbers should be close. String is less exact.",
+   "watch": [
+    {
+     "see": "Marks a start or ticks off each side.",
+     "means": "Your child has a way to miss none.",
+     "next": "Ask, \"Would the total change if you started at another corner?\""
+    },
+    {
+     "see": "Has fewer than {n} numbers.",
+     "means": "Your child may have missed a short side.",
+     "next": "Walk around with a finger and touch the number for each side."
+    },
+    {
+     "see": "Finds that string and sum differ by a little.",
+     "means": "That is normal. String stretches and cuts the corners.",
+     "next": "Ask, \"Which one do you trust more, and why?\""
+    },
+    {
+     "see": "Wants to multiply two sides.",
+     "means": "Your child may be thinking of area.",
+     "next": "Ask, \"Which of these is the edge? Show me with a finger.\""
+    }
+   ],
+   "safety": "Never put string around a neck, and put it away after. Use blunt scissors, sitting down."
+  },
+  "one-fence-many-gardens": {
+   "title": "One fence, many gardens",
+   "materials": "Squared paper and a pencil.",
+   "setup": "Say, \"You have {p} pieces of fence, each as long as one side of a square. Use all of them for a garden with four square corners.\"",
+   "say": "Your child draws a garden on the lines, then others with the same fence. Ask, \"Do they all have the same room inside? Which has the most? Which the least? How do you know you have found them all?\" Answer: {r}. Squares inside, in the same order: {a}.",
+   "watch": [
+    {
+     "see": "Finds that the closer to a square, the more room.",
+     "means": "Your child sees how the two are linked.",
+     "next": "Ask, \"What if you wanted as little room as possible?\""
+    },
+    {
+     "see": "Expects the same room each time, because the fence is the same.",
+     "means": "This is very common.",
+     "next": "Count the squares in the thinnest and in the fattest one."
+    },
+    {
+     "see": "Makes a garden with a side as long as half the fence or more.",
+     "means": "The two long sides alone use it up.",
+     "next": "Count the fence pieces and ask, \"How many are left for the short sides?\""
+    },
+    {
+     "see": "Counts fence pieces by the squares along the edge.",
+     "means": "Corner squares need two pieces.",
+     "next": "Draw each fence piece as a thick line."
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  },
+  "take-a-bite": {
+   "title": "Take a bite",
+   "materials": "A paper rectangle 12 centimeters by 8 centimeters, a ruler, scissors and a pencil.",
+   "setup": "Your child measures the way around, which is 40 centimeters. Then draw where the bite goes, in centimeters: {bite}. Cut nothing yet.",
+   "say": "Ask, \"When this is gone, will the way around be shorter, the same or longer? Guess first.\" Then cut and measure every side. Ask, \"Why? And what about the space inside?\" Answer: {ans}. The space inside always gets smaller.",
+   "watch": [
+    {
+     "see": "Guesses shorter, because paper is gone.",
+     "means": "This is the first guess of nearly everyone. It is right only for the strip.",
+     "next": "Lay the cut-off piece back and ask, \"Which edges went, and which came?\""
+    },
+    {
+     "see": "Explains which edges went and which came.",
+     "means": "Your child may keep edge and space apart.",
+     "next": "Ask, \"Can you cut so that the way around gets very long?\""
+    },
+    {
+     "see": "Measures but leaves out the new sides.",
+     "means": "They are easy to miss.",
+     "next": "Go around with a finger, starting at a marked corner."
+    },
+    {
+     "see": "Is a few millimeters off.",
+     "means": "Cutting and measuring are never exact.",
+     "next": "Round to whole centimeters."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Small paper squares are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "job": "What must you know for this job? Tap one. Then tap the check mark.",
+  "job.edge": "It runs along the edge, once around.",
+  "job.inside": "It covers the whole surface, not only the edge."
+ }
+}

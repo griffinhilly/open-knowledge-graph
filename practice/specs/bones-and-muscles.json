@@ -1,0 +1,436 @@
+{
+ "topic": "bones-and-muscles",
+ "understand": {
+  "pull": "a muscle can pull and let go; it cannot push a bone",
+  "pair": "muscles work in pairs: one bends the joint, its partner straightens it",
+  "push": "we can still push a door: muscles pull on arm bones so that the elbow straightens",
+  "everywhere": "over 600 muscles, all over the body | not every muscle moves a bone: the heart, the stomach, the tongue, many small ones in the face",
+  "who": "bone: hard and living | joint: where bones meet | muscle: tightens and gets shorter"
+ },
+ "can": {
+  "parts": {
+   "claim": "recognize",
+   "does": "tells bone, muscle and joint apart, also for surprising parts"
+  },
+  "which": {
+   "claim": "recognize",
+   "does": "links a movement to the muscle that pulls"
+  },
+  "pair": {
+   "claim": "explain",
+   "does": "feels which of two muscles gets hard and says that the partner does the opposite move"
+  },
+  "model": {
+   "claim": "produce",
+   "does": "builds an arm with two strings and shows that a string only pulls"
+  },
+  "push": {
+   "claim": "transfer",
+   "does": "explains a push by muscles that only pull"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "ask: is it hard, does it tighten, or is it a place that bends?"
+  },
+  "heart-or-tongue-not-a-muscle": {
+   "looks": "does not put the heart or the tongue with the muscles",
+   "suggests": "may think muscles are only in arms and legs",
+   "next": "ask: what squeezes the blood along? what moves your tongue?"
+  },
+  "joint-called-bone": {
+   "looks": "calls an elbow, a knuckle or another joint a bone",
+   "suggests": "may hear the name as one hard lump",
+   "next": "bend it: which two bones meet there?"
+  },
+  "hard-part-not-called-bone": {
+   "looks": "does not put a bone, such as the kneecap, with the bones",
+   "suggests": "may go by the bend that is close to it",
+   "next": "feel it: does the kneecap itself fold?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close in place or job",
+   "suggests": "may mix up two neighbors",
+   "next": "do the move slowly against your own hand, and feel which side gets hard"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this one yet",
+   "next": "do the move and feel for the muscle that gets hard"
+  }
+ },
+ "lines": {
+  "bmj": "is this a bone, a muscle or a joint?",
+  "bmj.bone": "it is a bone: hard, living, and it cannot tighten or fold",
+  "bmj.muscle": "it is a muscle: it can tighten and let go",
+  "bmj.joint": "it is a joint: a place where bones meet and can move",
+  "which-muscle": "which muscle pulls to do this?",
+  "which-muscle.why": "a muscle can only get shorter and pull | feel which part gets hard while you do the move"
+ },
+ "tasks": [
+  {
+   "id": "bone-muscle-joint",
+   "can": "parts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "bmj",
+    "groups": {
+     "bone": "bone",
+     "muscle": "muscle",
+     "joint": "joint"
+    },
+    "items": [
+     {
+      "t": "the skull",
+      "g": "bone"
+     },
+     {
+      "t": "a rib",
+      "g": "bone"
+     },
+     {
+      "t": "the kneecap",
+      "g": "bone",
+      "e": {
+       "joint": "hard-part-not-called-bone"
+      }
+     },
+     {
+      "t": "the shin bone",
+      "g": "bone"
+     },
+     {
+      "t": "the collarbone",
+      "g": "bone"
+     },
+     {
+      "t": "the heart",
+      "g": "muscle",
+      "e": {
+       "bone": "heart-or-tongue-not-a-muscle",
+       "joint": "heart-or-tongue-not-a-muscle"
+      }
+     },
+     {
+      "t": "the tongue",
+      "g": "muscle",
+      "e": {
+       "bone": "heart-or-tongue-not-a-muscle",
+       "joint": "heart-or-tongue-not-a-muscle"
+      }
+     },
+     {
+      "t": "the calf, at the back of the lower leg",
+      "g": "muscle"
+     },
+     {
+      "t": "the biceps, at the front of the upper arm",
+      "g": "muscle"
+     },
+     {
+      "t": "the diaphragm, a sheet under the lungs",
+      "g": "muscle"
+     },
+     {
+      "t": "the elbow",
+      "g": "joint",
+      "e": {
+       "bone": "joint-called-bone"
+      }
+     },
+     {
+      "t": "a knuckle",
+      "g": "joint",
+      "e": {
+       "bone": "joint-called-bone"
+      }
+     },
+     {
+      "t": "the shoulder",
+      "g": "joint",
+      "e": {
+       "bone": "joint-called-bone"
+      }
+     },
+     {
+      "t": "the ankle",
+      "g": "joint",
+      "e": {
+       "bone": "joint-called-bone"
+      }
+     },
+     {
+      "t": "the wrist",
+      "g": "joint",
+      "e": {
+       "bone": "joint-called-bone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-muscle-pulls",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 9,
+   "gen": "matchUp",
+   "params": {
+    "ask": "which-muscle",
+    "pairs": [
+     {
+      "q": "Bend the elbow to lift a cup",
+      "a": "front of the upper arm",
+      "near": [
+       "back of the upper arm"
+      ]
+     },
+     {
+      "q": "Straighten the elbow to push a door",
+      "a": "back of the upper arm",
+      "near": [
+       "front of the upper arm"
+      ]
+     },
+     {
+      "q": "Straighten the knee to kick a ball",
+      "a": "front of the thigh",
+      "near": [
+       "back of the thigh"
+      ]
+     },
+     {
+      "q": "Bend the knee, heel up behind you",
+      "a": "back of the thigh",
+      "near": [
+       "front of the thigh",
+       "front of the lower leg"
+      ]
+     },
+     {
+      "q": "Rise up onto your toes",
+      "a": "calf",
+      "near": [
+       "front of the lower leg"
+      ]
+     },
+     {
+      "q": "Lift your toes while your heel stays down",
+      "a": "front of the lower leg",
+      "near": [
+       "calf"
+      ]
+     },
+     {
+      "q": "Close your teeth to bite an apple",
+      "a": "side of the jaw"
+     },
+     {
+      "q": "Curl up from lying on your back",
+      "a": "front of the belly"
+     },
+     {
+      "q": "Lift your arm out to the side",
+      "a": "top of the shoulder"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-side-gets-hard",
+   "can": "pair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "a heavy table",
+      "move": "press the palm up against the underside of the table",
+      "one": "the front of the upper arm",
+      "other": "the back of the upper arm",
+      "back": "straighten the elbow"
+     },
+     {
+      "need": "a heavy table",
+      "move": "press the hand down on the table top",
+      "one": "the back of the upper arm",
+      "other": "the front of the upper arm",
+      "back": "bend the elbow"
+     },
+     {
+      "need": "a steady chair",
+      "move": "sit and hold one lower leg out straight",
+      "one": "the front of the thigh",
+      "other": "the back of the thigh",
+      "back": "bend the knee"
+     },
+     {
+      "need": "a steady chair to hold on to",
+      "move": "rise onto your toes",
+      "one": "the calf",
+      "other": "the front of the lower leg",
+      "back": "lift the toes with the heel down"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "sit or stand comfortably | child does it on their own body, one hand free to feel",
+   "ask": "ask first: when you {move}, which gets harder, {one} or {other}? | hold it gently for about five seconds, feel both, then rest | answer: {one}; it is tightening and pulling | ask: what is the other muscle for? | answer: the opposite move: it helps you {back}",
+   "watch": [
+    {
+     "see": "feels it, and says the other one does the move back",
+     "means": "may understand that muscles come in pairs",
+     "next": "ask: could one muscle do both jobs?"
+    },
+    {
+     "see": "feels both get hard",
+     "means": "often both tighten a little to hold the joint steady",
+     "next": "do it more gently, compare which is harder"
+    },
+    {
+     "see": "cannot feel a difference",
+     "means": "thick clothes, or a very light try",
+     "next": "feel through a thin sleeve or trouser leg; do it a little more firmly, or feel yours if you both like"
+    },
+    {
+     "see": "holds breath and strains",
+     "means": "takes it for a test of strength",
+     "next": "say: this is not a contest; a small effort is enough"
+    }
+   ],
+   "safety": "gentle effort, about five seconds, keep breathing | nothing that hurts | table must be steady and heavy | no comparing whose muscle is bigger"
+  },
+  {
+   "id": "two-string-arm",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "do": "pull the string on the inside of the bend",
+      "after": "how can you get the arm straight again without touching it?",
+      "answer": "it bends more; pull the outside string to straighten it"
+     },
+     {
+      "do": "push the string on the inside of the bend",
+      "after": "what does that tell you about muscles?",
+      "answer": "the string only goes slack; a muscle cannot push either"
+     },
+     {
+      "do": "pull both strings together, equally hard",
+      "after": "when would your own arm need that?",
+      "answer": "it holds fairly still; you do it when you keep an arm steady"
+     }
+    ]
+   },
+   "materials": "two strips of stiff card, about 8 inches (20 cm) | one paper fastener, or a short bit of string through both holes | two pieces of string, about 16 inches (40 cm) | tape",
+   "setup": "adult makes the holes | join the strips at one end: the elbow | lay it flat, a little bent | tape a string to each edge of the lower strip, close to the elbow, one on the inside of the bend, one on the outside | run both strings along the upper strip toward the shoulder",
+   "ask": "hold the upper strip still | ask before: what will happen if you {do}? | try it | then: {after} | answer: {answer} | which part of the model is bone, joint, muscle? strips, fastener, strings",
+   "watch": [
+    {
+     "see": "says a string can only pull, so two are needed",
+     "means": "may have the main idea",
+     "next": "ask: where are those two muscles on you?"
+    },
+    {
+     "see": "the arm does not move when pulled",
+     "means": "string taped too far from the edge, or strip stuck",
+     "next": "tape it to the edge, close to the joint; loosen the fastener"
+    },
+    {
+     "see": "pushes the arm with a finger",
+     "means": "wants it to work",
+     "next": "ask: can the strings do that alone?"
+    },
+    {
+     "see": "asks how a real muscle gets shorter",
+     "means": "sees where the model stops",
+     "next": "say: a muscle shortens itself; our string only moves because a hand pulls it"
+    }
+   ],
+   "safety": "adult makes the holes | paper fastener: sharp ends, choking risk for a child under 3 or one who mouths things | string never around a neck, put away after"
+  },
+  {
+   "id": "so-how-do-we-push",
+   "can": "push",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "push": "push a door shut",
+      "answer": "the elbow straightens; the muscle at the back of the upper arm pulls the forearm straight"
+     },
+     {
+      "push": "push on the floor with my feet and stand up",
+      "answer": "the knees straighten; the front of the thighs pulls them straight"
+     },
+     {
+      "push": "push a chair along with my foot",
+      "answer": "the knee straightens; the front of the thigh pulls on the lower leg"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: a friend has a good argument: \"Muscles can only pull? But I can {push}. So muscles push!\" | child does the move slowly",
+   "ask": "ask: what would you answer? which joint gets straighter? where is the muscle that pulls it straight? | answer: {answer} | then: find another push and explain it in the same way",
+   "watch": [
+    {
+     "see": "says a joint is pulled straight, and that makes the push",
+     "means": "may use the idea in a new place",
+     "next": "ask child to invent a harder one: how does a tongue poke out? you may look it up together"
+    },
+    {
+     "see": "says that muscle pushes",
+     "means": "the friend's argument is a strong one",
+     "next": "go back to one joint: does it bend or straighten? feel which side gets hard"
+    },
+    {
+     "see": "says you push with your weight",
+     "means": "partly true, leaning helps",
+     "next": "ask: and what gets the joint straight?"
+    },
+    {
+     "see": "names a wrong muscle, right idea",
+     "means": "the idea counts most",
+     "next": "feel for the hard side together"
+    }
+   ],
+   "safety": "push gently, against something that cannot fall"
+  }
+ ],
+ "left_out": {
+  "number of muscles as a quiz": "a number to recite, and counts differ",
+  "names in Latin": "only biceps, since people say it",
+  "one long list of bones": "my-bones-hold-me-up",
+  "kinds of joints": "how-my-body-moves"
+ },
+ "sources": [
+  "https://www.nemours.org/kidshealth/parents/articles/bones-muscles-joints.html",
+  "https://www.thenational.academy/teachers/programmes/science-secondary-ks3/units/human-skeleton-and-muscles/lessons/movement (search summary: many learners think muscles push)",
+  "https://www.stem.org.uk Best Evidence Science Teaching notes on the skeleton (search summary; page refused the fetch)"
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "title": "Lines of symmetry",
+ "intro": "Your child is learning that a line of symmetry is a fold that lands every part on its partner, the same distance from the line. Two equal halves are not enough, and a shape may have no such line, one, several or, for a circle, no end of them. Looking the same after a turn is another thing.",
+ "errors": {
+  "folds-corner-to-corner": {
+   "means": "Your child may think that two equal parts are enough.",
+   "next": "Fold a sheet of paper that way and ask, \"What sticks out?\""
+  },
+  "cuts-beside-the-middle": {
+   "means": "Your child may be looking at the direction of the line only.",
+   "next": "Measure from the line to both edges."
+  },
+  "any-line-through-the-middle": {
+   "means": "Your child may think that any line through the middle will do.",
+   "next": "Cut the shape out and fold it there."
+  }
+ },
+ "tasks": {
+  "where-would-you-fold": {
+   "title": "Where to fold",
+   "about": "This checks whether your child can find the line of symmetry of a shape, turned ones too."
+  },
+  "fold-a-rectangle": {
+   "title": "Fold a rectangle",
+   "about": "This checks whether your child can pick the fold of a rectangle that matches and leave the corner-to-corner lines."
+  },
+  "bet-on-the-fold": {
+   "title": "Bet on the fold",
+   "materials": "{shape}, a pencil and a ruler.",
+   "setup": "Draw a line on it, {line}.",
+   "say": "\"If we fold along this line, will the edges meet everywhere? Bet first, and show me what will stick out.\" Fold and look. The answer: {ans}. Then ask, \"Can you find all the other folds that match?\"",
+   "watch": [
+    {
+     "see": "Says beforehand what will happen, and why.",
+     "means": "Your child may be folding it in the mind.",
+     "next": "Ask, \"How many folds in all will match?\""
+    },
+    {
+     "see": "Says only that both parts are equal.",
+     "means": "Equal parts are not enough: they must also land on each other.",
+     "next": "Lay the folded shape down and look at the edges."
+    },
+    {
+     "see": "Stops after this one line.",
+     "means": "There may be other folds that match, or none.",
+     "next": "Turn the shape a little and try every way."
+    },
+    {
+     "see": "Folds a little off the line.",
+     "means": "Folding along a drawn line is hard.",
+     "next": "Crease it along a ruler and look at the big picture."
+    },
+    {
+     "see": "Says it matches because the shape looks the same upside down.",
+     "means": "Your child may be mixing up turning and folding. Looking the same after a turn is another thing.",
+     "next": "Fold it and see where each corner lands."
+    }
+   ],
+   "values": {
+    "a sheet of printer paper": "A sheet of printer paper",
+    "a paper square": "A paper square",
+    "a paper parallelogram that leans, two long and two short sides": "A leaning paper parallelogram with two long and two short sides",
+    "a paper triangle with two equal sides and a shorter third one": "A paper triangle with two equal sides and a shorter third side",
+    "from corner to opposite corner": "from corner to opposite corner",
+    "through the middles of the two long sides": "through the middles of the two long sides",
+    "from the corner between the equal sides to the middle of the third side": "from the corner between the equal sides to the middle of the third side",
+    "no: two corners stick out; only the two folds through the middles of the sides match": "no. Two corners stick out, and only the two folds through the middles of the sides match",
+    "yes; there are four folds in all: two like this, two through the middles of the sides": "yes. There are four folds in all, two like this and two through the middles of the sides",
+    "no: the slanting ends stick out; no fold matches at all": "no. The slanting ends stick out, and no fold matches at all",
+    "yes; it is the only one": "yes, and it is the only one"
+   }
+  },
+  "draw-the-other-half": {
+   "title": "Draw the other half",
+   "materials": "Squared paper, two colors, a ruler and a small safe mirror if you have one.",
+   "setup": "Draw a line of symmetry, {line}. On one side, draw half a figure along the lines of the squares, with 4 or 5 straight strokes, not too even. Start and end on the line.",
+   "say": "\"This is half. Draw the other half, so that the line is a line of symmetry. How do you know where each corner goes?\" Check by folding on the line and holding it to the light, or stand the mirror on the line. Then your child draws a half for you.",
+   "watch": [
+    {
+     "see": "Counts squares from the line for each corner.",
+     "means": "Your child may be using equal distances.",
+     "next": "Ask for a half that does not touch the line."
+    },
+    {
+     "see": "{slip}",
+     "means": "{slipm}",
+     "next": "{slipn}"
+    },
+    {
+     "see": "Puts one corner a square off.",
+     "means": "It is a slip of counting.",
+     "next": "Count that corner again from the line."
+    },
+    {
+     "see": "Draws by eye and is nearly right.",
+     "means": "Your child has a good eye and can now try for exactness.",
+     "next": "Check two corners by counting."
+    }
+   ],
+   "safety": "Use a plastic mirror, or glass with a covered edge, and put it away after. Never catch the sun in it.",
+   "values": {
+    "up and down": "going up and down",
+    "straight across": "going straight across",
+    "slanting, through the corners of the squares": "slanting through the corners of the squares",
+    "copies the half facing the same way": "Copies the half facing the same way.",
+    "copies the half the same way up": "Copies the half the same way up.",
+    "draws it as if the line went up and down": "Draws it as if the line went up and down.",
+    "may slide it across and not flip it": "Your child may be sliding it across without flipping it.",
+    "may slide it down and not flip it": "Your child may be sliding it down without flipping it.",
+    "a slanting line is much harder": "A slanting line is much harder.",
+    "fold on the line: do they land on each other?": "Fold on the line and ask, \"Do they land on each other?\"",
+    "think of a lake: which way up is the picture in the water?": "Ask, \"Think of a lake. Which way up is the picture in the water?\"",
+    "turn the paper until the line stands upright, then count along the diagonals of the squares": "Turn the paper until the line stands upright, then count along the diagonals of the squares."
+   }
+  },
+  "words-that-stay-the-same": {
+   "title": "Words in a mirror",
+   "materials": "Thin white paper, a dark pencil and a window by day, or a lamp.",
+   "setup": "Your child writes {word} in plain capitals, with the upper and lower half of each letter alike where they can be.",
+   "say": "\"We will turn the paper over, top edge to the bottom, and look through from the back. Will it still say {word}? Which letters will change?\" Bet, then hold it to the light. The answer: {ans}. Then find another word that stays the same.",
+   "watch": [
+    {
+     "see": "Looks for a line across the middle of each letter.",
+     "means": "Your child may see the line of symmetry in each letter.",
+     "next": "Ask, \"Which capitals can never be used? Why?\""
+    },
+    {
+     "see": "Tests letter by letter with the paper.",
+     "means": "That works well, only slower.",
+     "next": "Ask, \"What do the letters that stay have in common?\""
+    },
+    {
+     "see": "Thinks of the line going up and down.",
+     "means": "A, M or T have that one. Here the line goes across.",
+     "next": "Turn the paper over slowly and watch one letter."
+    },
+    {
+     "see": "Sees a letter change that should stay.",
+     "means": "It is the handwriting: the two halves of the letter were not alike.",
+     "next": "Write that letter again with equal halves."
+    }
+   ],
+   "safety": "Use the window from inside, closed, with no climbing. A lamp must not be hot, and keep its light out of eyes. Do not look at the sun.",
+   "values": {
+    "yes: B, O and K each have a line of symmetry straight across": "yes. B, O and K each have a line of symmetry straight across",
+    "yes: all four letters have a line straight across": "yes. All four letters have a line straight across",
+    "no: B and O stay; A and T stand on their heads": "no. B and O stay, but A and T stand on their heads",
+    "yes: C, H, O, I and E all have a line straight across": "yes. C, H, O, I and E all have a line straight across",
+    "no: D, C and K stay; U turns upside down": "no. D, C and K stay, but U turns upside down"
+   }
+  }
+ }
+}

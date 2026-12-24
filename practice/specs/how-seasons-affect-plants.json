@@ -1,0 +1,406 @@
+{
+ "topic": "how-seasons-affect-plants",
+ "understand": {
+  "signal": "plants answer to day length, warmth and water",
+  "ways": "some keep their leaves | some drop them and rest | some die and leave seeds, or live on as a bulb underground",
+  "why": "leaves lose water; in frozen or dry ground a tree cannot get enough back, and in dim winter light leaves earn little",
+  "color": "green fades and yellow and orange show, which were there before; many reds are newly made in autumn",
+  "place": "in the south autumn is March to May; in warm places with a dry season many trees drop their leaves in the dry months; in some warm, wet places trees are green all year",
+  "alive": "a bare tree in winter is usually resting, with buds ready"
+ },
+ "can": {
+  "way": {
+   "claim": "recognize",
+   "does": "tells how a plant gets through a cold winter"
+  },
+  "order": {
+   "claim": "recognize",
+   "does": "puts the year of a plant in order"
+  },
+  "buds": {
+   "claim": "produce",
+   "does": "finds signs that a resting or a green tree is alive and ready to grow"
+  },
+  "water": {
+   "claim": "explain",
+   "does": "finds that leaves use up water and links it to leaf fall"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "tells what is wrong in another idea about leaves and seasons"
+  }
+ },
+ "errors": {
+  "thinks-only-needles-stay": {
+   "looks": "says that a tree with broad leaves must drop them",
+   "suggests": "may think evergreen means needles",
+   "next": "look at a holly or an olive: thick, waxy leaves"
+  },
+  "thinks-all-needles-stay": {
+   "looks": "says that the larch keeps its needles",
+   "suggests": "most trees with needles do; the larch is an exception",
+   "next": "look up a picture of larches in late autumn"
+  },
+  "forgets-seeds-and-bulbs": {
+   "looks": "does not think of seeds or bulbs",
+   "suggests": "nothing can be seen above the ground, so it is easy to forget",
+   "next": "ask: where does next year's flower come from?"
+  },
+  "wrong-way": {
+   "looks": "picks another way through winter",
+   "suggests": "may not know this plant yet",
+   "next": "look up a picture of it in winter"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the three steps in backward order",
+   "suggests": "may have started from the end, or read the task the other way",
+   "next": "ask: which of these comes before the others? put a finger on it"
+  },
+  "swaps-two-steps": {
+   "looks": "two of the three steps have changed places",
+   "suggests": "may not be sure of this part yet, or tapped too fast",
+   "next": "tell the whole line in your own words, then place these three"
+  }
+ },
+ "lines": {
+  "winter-plant": "how does this plant get through the winter?",
+  "winter-plant.keeps": "evergreen: tough or waxy leaves lose little water, and it always has green ones",
+  "winter-plant.drops": "it lets its leaves fall and rests; the buds for next year are ready on the twigs",
+  "winter-plant.under": "the green part dies away; a seed or a bulb waits for warmer days",
+  "apple-year": "one year of an apple tree in a place with cold winters, from early spring. put these in order",
+  "apple-year.why": "buds open into blossoms, and blossoms turn into apples; after the apples are ripe, the leaves fall and the tree rests",
+  "sunflower-life": "the life of a sunflower, from the seed. put these in order",
+  "sunflower-life.why": "a sunflower lives for one summer; only its new seeds get through the winter"
+ },
+ "tasks": [
+  {
+   "id": "how-does-it-get-through-winter",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "winter-plant",
+    "groups": {
+     "keeps": "keeps its green leaves",
+     "drops": "drops its leaves and rests",
+     "under": "waits as a seed or a bulb"
+    },
+    "items": [
+     {
+      "t": "a pine tree",
+      "g": "keeps",
+      "e": {
+       "drops": "wrong-way",
+       "under": "wrong-way"
+      }
+     },
+     {
+      "t": "a holly bush with shiny, prickly leaves",
+      "g": "keeps",
+      "e": {
+       "drops": "thinks-only-needles-stay",
+       "under": "wrong-way"
+      }
+     },
+     {
+      "t": "a spruce tree",
+      "g": "keeps",
+      "e": {
+       "drops": "wrong-way",
+       "under": "wrong-way"
+      }
+     },
+     {
+      "t": "an olive tree",
+      "g": "keeps",
+      "e": {
+       "drops": "thinks-only-needles-stay",
+       "under": "wrong-way"
+      }
+     },
+     {
+      "t": "an apple tree",
+      "g": "drops",
+      "e": {
+       "keeps": "wrong-way",
+       "under": "wrong-way"
+      }
+     },
+     {
+      "t": "a birch tree",
+      "g": "drops",
+      "e": {
+       "keeps": "wrong-way",
+       "under": "wrong-way"
+      }
+     },
+     {
+      "t": "a larch, a tree with soft needles",
+      "g": "drops",
+      "e": {
+       "keeps": "thinks-all-needles-stay",
+       "under": "wrong-way"
+      }
+     },
+     {
+      "t": "a cherry tree",
+      "g": "drops",
+      "e": {
+       "keeps": "wrong-way",
+       "under": "wrong-way"
+      }
+     },
+     {
+      "t": "a tulip",
+      "g": "under",
+      "e": {
+       "keeps": "wrong-way",
+       "drops": "forgets-seeds-and-bulbs"
+      }
+     },
+     {
+      "t": "a daffodil",
+      "g": "under",
+      "e": {
+       "keeps": "wrong-way",
+       "drops": "forgets-seeds-and-bulbs"
+      }
+     },
+     {
+      "t": "a sunflower",
+      "g": "under",
+      "e": {
+       "keeps": "wrong-way",
+       "drops": "forgets-seeds-and-bulbs"
+      }
+     },
+     {
+      "t": "a pumpkin plant",
+      "g": "under",
+      "e": {
+       "keeps": "wrong-way",
+       "drops": "forgets-seeds-and-bulbs"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "a-year-in-order",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "apple-year",
+      "steps": [
+       "Buds swell on the twigs.",
+       "White and pink blossoms open.",
+       "Tiny green apples show.",
+       "Big ripe apples hang on the tree.",
+       "The leaves turn yellow and fall."
+      ]
+     },
+     {
+      "id": "sunflower-life",
+      "steps": [
+       "A seed lies in the soil.",
+       "A root pushes out.",
+       "Two small green leaves come up.",
+       "A tall stem grows.",
+       "A big yellow flower opens.",
+       "New seeds are ripe."
+      ]
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "is-this-tree-alive",
+   "can": "buds",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tree": "a tree that is bare now",
+      "look": "small bumps along the twigs and at the tips",
+      "answer": "the bumps are buds, with next season's leaves or flowers folded up inside"
+     },
+     {
+      "tree": "a tree that is green now",
+      "look": "the tips of the twigs, and the ground under the tree",
+      "answer": "soft, light green leaves at the tips are new; old leaves on the ground show that green trees change their leaves too, a few at a time"
+     }
+    ]
+   },
+   "materials": "a tree or bush you can reach from the ground | a magnifying glass if you have one",
+   "setup": "choose a plant you know is safe to touch | go to {tree}",
+   "ask": "ask: is it alive? how can you tell without hurting it? | look closely together: {look} | answer: {answer} | then ask: what is it waiting for? | draw one twig with the date, and come back in a month",
+   "watch": [
+    {
+     "see": "finds a sign and says what it means",
+     "means": "may know that resting is not dying",
+     "next": "ask: where will the next leaf come out? put a loose thread there and check later"
+    },
+    {
+     "see": "says it is dead, because nothing is green or nothing moves",
+     "means": "a very common idea about bare trees",
+     "next": "look for buds; bend the thinnest tip a little: a living twig gives, a dead one is brittle and may snap"
+    },
+    {
+     "see": "finds nothing",
+     "means": "buds can be tiny, or the twig really is dead",
+     "next": "try another branch or another tree"
+    },
+    {
+     "see": "wants to scratch or break a twig",
+     "means": "curious how it looks inside",
+     "next": "use a twig that already lies on the ground"
+    }
+   ],
+   "safety": "only plants you know are safe; no climbing plants on trunks (poison ivy, bare ones too); no berries, no mushrooms, nothing in the mouth | twigs away from eyes | magnifying glass: in the shade only, never toward the sun | no climbing | wash hands after | thread: a short piece, off the tree again at the end"
+  },
+  {
+   "id": "leaves-drink",
+   "can": "water",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "plant": "mint",
+      "place": "stand both in a bright spot, not in hot sun"
+     },
+     {
+      "plant": "basil",
+      "place": "stand both in a bright, warm spot, not in hot sun"
+     },
+     {
+      "plant": "parsley",
+      "place": "stand both in a bright spot, not in hot sun"
+     }
+    ]
+   },
+   "materials": "two fresh stems of {plant}, about as long as your hand | two small clear plastic cups, the same | water, tape, kitchen foil",
+   "setup": "an adult cuts the stems | pull all leaves off one stem, keep them on the other | same height of water in both, foil over the top with the stem through it, mark the water line with tape | {place}",
+   "ask": "ask before: which cup will lose more water in three days? why? | look each day | usual result: the cup with the leafy stem loses more | ask: where did it go? | answer: up the stem and out through the leaves into the air | then ask: the ground is frozen hard, or bone dry. what good does it do a tree to drop its leaves? | answer: it loses much less water",
+   "watch": [
+    {
+     "see": "links the leaves to losing water, and that to leaf fall",
+     "means": "may have the reason, not only the fact",
+     "next": "ask: how does a pine manage with its needles on? | thin, waxy needles lose little water"
+    },
+    {
+     "see": "says the leafy one is thirstier",
+     "means": "a good way to say it",
+     "next": "ask: and where does the water go after that?"
+    },
+    {
+     "see": "sees no difference",
+     "means": "too few leaves, a cool spot, or a gap in the foil",
+     "next": "more leaves, a brighter place, two more days"
+    },
+    {
+     "see": "says trees drop leaves because they are cold",
+     "means": "cold is part of the signal",
+     "next": "ask: does the leaf keep a tree warm?"
+    }
+   ],
+   "safety": "an adult uses the scissors or the knife | kitchen herbs only, no unknown plants | plastic, not glass | sill: window closed or guarded, no climbing, blind cords out of reach | do not drink the water or eat the herbs after | foil: no small bits near a child under 3 or one who mouths things"
+  },
+  {
+   "id": "mend-the-leaf-idea",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "idea": "The tree has no leaves, so it is dead.",
+      "answer": "usually not: it is resting, and has buds ready for new leaves",
+      "hint": "let us look for buds on it"
+     },
+     {
+      "idea": "All trees lose their leaves in autumn.",
+      "answer": "no: pine, holly, olive and many trees of warm places stay green; the larch loses its needles",
+      "hint": "let us find a tree that stays green, outside or in a book"
+     },
+     {
+      "idea": "Leaves fall only where it is cold.",
+      "answer": "no: in many warm places trees drop their leaves in the dry season, which saves water",
+      "hint": "let us look up a dry forest in India or in Costa Rica in the dry months"
+     },
+     {
+      "idea": "In autumn, someone paints the green over with new yellow.",
+      "answer": "the yellow was there all summer, hidden by the green; when the green breaks down, it shows; many reds are newly made in autumn",
+      "hint": "let us look at a leaf that is half green and half yellow"
+     },
+     {
+      "idea": "It is October, so it is autumn everywhere.",
+      "answer": "no: in the southern half of the world October is spring, and trees there are getting new leaves",
+      "hint": "let us ask what October looks like in New Zealand"
+     }
+    ]
+   },
+   "materials": "a few fallen leaves to look at, if there are some",
+   "setup": "read the idea aloud as if a friend had said it",
+   "ask": "say: a friend says: {idea} | ask: is that right? what would you tell your friend? | answer: {answer}",
+   "watch": [
+    {
+     "see": "mends it with a reason",
+     "means": "may understand, not only remember",
+     "next": "ask: how could your friend check it?"
+    },
+    {
+     "see": "says it is wrong, without a reason",
+     "means": "a start",
+     "next": "ask: what would you point to?"
+    },
+    {
+     "see": "agrees with the friend",
+     "means": "it may be true where you live, or look that way",
+     "next": "say: {hint}"
+    },
+    {
+     "see": "tells what the trees near you do",
+     "means": "real evidence",
+     "next": "ask: would it be the same on the other side of the world?"
+    }
+   ],
+   "safety": "leaves: only from plants you know are safe, nothing in the mouth, wash hands after"
+  }
+ ],
+ "left_out": {
+  "sprouting seeds": "covered by seeds-and-germination",
+  "what plants need": "covered by what-plants-need-to-grow",
+  "taking the colors out of a leaf with alcohol": "flammable; not needed",
+  "names of the pigments": "in the lesson"
+ },
+ "sources": [
+  "https://harvardforest.fas.harvard.edu/leaf-process",
+  "https://borchert.ku.edu/veg.html",
+  "https://hort.extension.wisc.edu/articles/european-larch-larix-decidua/"
+ ]
+}

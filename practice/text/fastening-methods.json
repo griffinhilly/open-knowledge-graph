@@ -1,0 +1,180 @@
+{
+ "title": "Glue, tape, screws and nails",
+ "intro": "Your child is learning that the best join depends on the materials, the pull, the wet, the time and whether it must come apart again.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up nail and screw, or tape and glue.",
+   "next": "Look at both, side by side."
+  },
+  "does-not-know-it-yet": {
+   "means": "The word may be new, or the tap may be a guess.",
+   "next": "Find the real thing in the house."
+  },
+  "more-is-stronger": {
+   "means": "Your child may think that more always holds better.",
+   "next": "Ask, \"What holds here, the lump or the place where both touch?\""
+  },
+  "forgets-to-undo": {
+   "means": "Your child may think that strongest is best.",
+   "next": "Ask, \"What happens when the battery is empty?\""
+  },
+  "forgets-the-place": {
+   "means": "Your child may have looked at the name only.",
+   "next": "Ask, \"What will pull at it? Will it get wet?\""
+  },
+  "in-a-hurry": {
+   "means": "Glue that feels dry outside can be wet inside.",
+   "next": "Read the label for the time."
+  },
+  "takes-a-grown-ups-tool": {
+   "means": "The thing may look small and harmless to your child.",
+   "next": "Say, \"Super glue, hot glue guns and knives go to a grown-up.\""
+  }
+ },
+ "tasks": {
+  "which-fastener": {
+   "title": "Which fastener?",
+   "about": "This checks whether your child can name a fastener from what it does."
+  },
+  "which-join-and-why": {
+   "title": "Which join, and why?",
+   "about": "This checks whether your child can pick a join for a job and see why the others fail."
+  },
+  "pull-it-apart": {
+   "title": "Pull it apart",
+   "materials": "Eight strips of thin cardboard, such as from a cereal box, two fingers wide and a hand long. Baking paper, white school glue or masking tape, a heavy book as a press, and a pencil.",
+   "setup": "Make two joins of each kind. A is {a}. B is {b}. {prep}.",
+   "say": "Ask, \"Which one holds longer, and where will it break?\" Pull each one slowly, both hands low. Pull it straight, then bend, twist and peel it from one edge. The usual result: {usual}. Look at the torn place and ask, \"Is it cardboard or glue? Why did we make two of each?\"",
+   "watch": [
+    {
+     "see": "Looks where it tore.",
+     "means": "Your child may be reading the break as a clue.",
+     "next": "Say, \"If the cardboard tore, the join won.\" Ask, \"What would you need for a stronger thing?\""
+    },
+    {
+     "see": "Looks only at who won.",
+     "means": "That is a start.",
+     "next": "Ask, \"Did it lose when you pulled, or when you bent it?\""
+    },
+    {
+     "see": "One join of a kind holds and its twin does not.",
+     "means": "Joins differ, and pressing and dirt matter.",
+     "next": "Ask, \"What would you need before you are sure?\" More tries."
+    },
+    {
+     "see": "The glue is still wet.",
+     "means": "It went on too thick, or it was tested too soon.",
+     "next": "Wait another day. That is a result too."
+    }
+   ],
+   "safety": "White school glue or glue stick only, washable, not for eating; no super glue and no hot glue gun here: those are for a grown-up only. Thin cardboard only, no wood sticks: they splinter and fly. Scissors with round tips: sitting down, blades closed in the palm when carried, a grown-up in the room. Book: a grown-up lifts a heavy one, over the table and not over feet. Wash hands after.",
+   "values": {
+    "pulled straight, both may hold; bent and peeled, the blob often lets go first, because it holds in one spot only": "pulled straight, both may hold. Bent and peeled, the blob often lets go first, because it holds in one spot only",
+    "pulled straight, both may hold; bent and peeled, the narrow one often opens sooner, because less of it is glued": "pulled straight, both may hold. Bent and peeled, the narrow one often opens sooner, because less of it is glued",
+    "overlap the ends by two fingers, dull side to dull side; press between baking paper under the book until the next day": "Overlap the ends by two fingers, dull side to dull side. Press them between baking paper under the book until the next day",
+    "lay dull side on dull side; press between baking paper under the book until the next day": "Lay dull side on dull side. Press them between baking paper under the book until the next day",
+    "set the ends edge to edge, strips of tape of the same length": "Set the ends edge to edge, with strips of tape of the same length"
+   }
+  },
+  "joins-around-the-house": {
+   "title": "Joins around the house",
+   "materials": "You need {thing}, paper and a pencil.",
+   "setup": "Set out {thing}. Say, \"Somebody chose each join on purpose. Let's find out why.\"",
+   "say": "Your child finds at least three places where parts are joined, and names or draws each. For you: {look}. For each ask, \"Must it ever come apart? How often? Will it get wet? What pulls at it?\" For you: {undo}. Then ask, \"Swap two of the joins in your head. What goes wrong first?\"",
+   "watch": [
+    {
+     "see": "Gives a reason such as it must open, it gets wet, it bends.",
+     "means": "Your child may be matching join and job.",
+     "next": "Ask, \"Which join here would you do in another way?\""
+    },
+    {
+     "see": "Says it is glued because it is strong.",
+     "means": "That is half of it.",
+     "next": "Ask, \"Then why not glue the front of the jacket shut?\""
+    },
+    {
+     "see": "Finds a join with no name for it.",
+     "means": "Your child has good eyes.",
+     "next": "Draw it, give it a name and look it up later."
+    },
+    {
+     "see": "Wants to open one.",
+     "means": "Your child wants to know.",
+     "next": "Say, \"We only look today. What do you think is inside?\""
+    }
+   ],
+   "safety": "You turn heavy things; feet and fingers away. Nothing is opened, unscrewed or cut, above all nothing with a plug or a battery. Pencils and pens: point down when walking about.",
+   "values": {
+    "glue in the joints, screws or bolts under the seat": "glue in the joints, screws or bolts under the seat",
+    "the seat may come off for new cloth; glued legs stay for good, bolted ones can come off": "the seat may come off for new cloth; glued legs stay for good, bolted ones can come off"
+   }
+  },
+  "no-glue-no-tape": {
+   "title": "No glue, no tape",
+   "materials": "Thin cardboard, such as a cereal box laid flat, or stiff paper. A ruler and a pencil.",
+   "setup": "Make {make}. The rule is no glue, no tape, no staples.",
+   "say": "Your child draws first and marks the slots. Then cut, push together and test: shake it gently and blow at it. If stuck, offer this: {hint}. Ask, \"How wide must a slot be?\" It must be as wide as the cardboard is thick. Ask, \"When is this better than glue? When is it worse?\"",
+   "watch": [
+    {
+     "see": "Makes the slot wider or narrower after a test.",
+     "means": "Your child may be using the fit.",
+     "next": "Ask, \"How could you know the width before you cut?\""
+    },
+    {
+     "see": "Makes the slot far too wide.",
+     "means": "This is the commonest trouble.",
+     "next": "Start with one cut and widen it bit by bit."
+    },
+    {
+     "see": "Cuts straight through.",
+     "means": "It happens.",
+     "next": "Mark the end of the cut with a thick dot."
+    },
+    {
+     "see": "Wants tape after all.",
+     "means": "Tape is quicker.",
+     "next": "Say, \"First without.\" Then compare the two."
+    }
+   ],
+   "safety": "Scissors with round tips: sitting down, blades closed in the palm when carried, a grown-up in the room. Thick cardboard and slits in the middle of a sheet: a grown-up cuts them. Paper edges can cut skin. Small pieces: choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "fast": "Which fastener is it? Tap one. Then tap the check mark.",
+  "fast.why": "Each one holds in its own way.",
+  "fast.p0": "A nail has no ridges. The wood squeezes it, and the rubbing holds it.",
+  "fast.p1": "Blows drive a nail. A screw is turned.",
+  "fast.p2": "The spiral ridges are called threads.",
+  "fast.p3": "Turn it back and it comes out, often fit to use again.",
+  "fast.p4": "The nut on the end squeezes the bars together.",
+  "fast.p5": "One wrench keeps the bolt still, the other turns the nut.",
+  "fast.p6": "The water has to leave before it holds.",
+  "fast.p7": "It sits between the sheets.",
+  "fast.p8": "Made to come off again.",
+  "fast.p9": "It lies on top and grips both sides.",
+  "fast.p10": "The bent wire springs back and pinches.",
+  "fast.p11": "Nothing goes through the paper.",
+  "fast.p12": "The folded ends keep it from slipping out.",
+  "fast.p13": "One hole for each leg of the wire.",
+  "fast.p14": "Many small stitches share the pull, and the cloth stays soft.",
+  "fast.p15": "Stitches bend with the cloth.",
+  "join.blob": "What works better next time? Tap one. Then tap the check mark.",
+  "join.blob.why": "A thin layer lets the two pieces touch nearly everywhere and dries sooner. A thick one slides and takes long.",
+  "join.turns": "What stops the swinging? Tap one. Then tap the check mark.",
+  "join.turns.why": "Around one point a thing can turn. Two points hold it still.",
+  "join.toy": "How should the lid be held? Tap one. Then tap the check mark.",
+  "join.toy.why": "Screws come out and go in again. Glue and nails would have to be broken open.",
+  "join.rain": "What holds its walls best? Tap one. Then tap the check mark.",
+  "join.rain.why": "School glue gets soft in water and masking tape peels off. The screws hold even if the glue lets go.",
+  "join.ceiling": "Which holds it better? Tap one. Then tap the check mark.",
+  "join.ceiling.why": "The pull goes straight out of the wood. The ridges of the screw bite in. A smooth nail can slide out.",
+  "join.strips": "How do you glue them? Tap one. Then tap the check mark.",
+  "join.strips.why": "Where they overlap, the glue has a wide place to hold. An edge of paper is too thin.",
+  "join.tryout": "What holds them for now? Tap one. Then tap the check mark.",
+  "join.tryout.why": "You will move them a few times. Tape peels off. Glue comes when the place is settled.",
+  "join.label": "What do you do? Tap one. Then tap the check mark.",
+  "join.label.why": "Inside it is still wet. Glue that is moved early does not hold well.",
+  "join.tiny": "What do you do? Tap one. Then tap the check mark.",
+  "join.tiny.why": "Super glue sticks skin to skin in a moment, and it can glue an eye shut. Only a grown-up uses it."
+ }
+}

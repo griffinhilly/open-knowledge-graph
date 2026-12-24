@@ -1,0 +1,617 @@
+{
+ "topic": "mass-grams-kilograms",
+ "understand": {
+  "what": "mass tells how much stuff is in a thing; in everyday talk people say weight",
+  "size": "a US nickel is 5 grams, a medium apple about 180 grams, a liter of water about 1 kilogram",
+  "thousand": "1 kilogram is 1,000 grams, not 100",
+  "keep": "bending, breaking or flattening changes the shape, not the mass, if every bit stays",
+  "add": "bring everything to one unit, then add"
+ },
+ "can": {
+  "unit": {
+   "claim": "recognize",
+   "does": "chooses grams or kilograms for a real thing"
+  },
+  "kilo": {
+   "claim": "produce",
+   "does": "compares amounts with 1 kilogram, also when they come in parts"
+  },
+  "change": {
+   "claim": "produce",
+   "does": "changes kilograms into grams and back"
+  },
+  "balance": {
+   "claim": "produce",
+   "does": "finds the mass of a thing with a home-made balance and nickels"
+  },
+  "pack": {
+   "claim": "transfer",
+   "does": "puts packages together to reach a given mass by reading labels"
+  },
+  "keep": {
+   "claim": "explain",
+   "does": "predicts that a change of shape leaves the mass the same, and says why"
+  }
+ },
+ "errors": {
+  "goes-the-wrong-way": {
+   "looks": "multiplies where sharing out is needed, or the other way round",
+   "suggests": "may not picture which unit is larger",
+   "next": "ask: which unit is smaller? of the smaller one it takes more"
+  },
+  "keeps-the-number": {
+   "looks": "gives the same number with the new unit",
+   "suggests": "may think that only the word changes",
+   "next": "lift a nickel, 5 grams, and a liter of water, 1 kilogram; ask: can 3 grams be the same as 3 kilograms?"
+  },
+  "adds-or-takes-instead": {
+   "looks": "adds or takes away the number that links the units",
+   "suggests": "may know the number, not what to do with it",
+   "next": "draw a box for each kilogram and write 1,000 grams in each; count up"
+  },
+  "one-place-off": {
+   "looks": "one zero too many or too few",
+   "suggests": "may think of 100, or slip with the zeros",
+   "next": "write one large unit and its 1,000 small ones, then count up by thousands"
+  },
+  "mixes-grams-and-kilograms": {
+   "looks": "takes grams for kilograms or the other way round",
+   "suggests": "may not have a picture of the two units yet",
+   "next": "a nickel is 5 grams, a liter of water a kilogram: which is this more like?"
+  },
+  "thinks-a-kilogram-is-100-grams": {
+   "looks": "takes another number of grams for a kilogram",
+   "suggests": "may not know yet that it takes 1,000 grams, or may think of 100, as with centimeters in a meter",
+   "next": "20 nickels are 100 grams: it takes ten such piles, 200 nickels, to make a kilogram"
+  },
+  "adds-the-parts-wrong": {
+   "looks": "puts an amount made of parts on the wrong side of 1 kilogram",
+   "suggests": "may have added wrong, or looked at one part only",
+   "next": "write the parts in grams below each other and add"
+  }
+ },
+ "lines": {
+  "unit": "which unit is missing after the number?",
+  "unit.g": "in kilograms it would be far too heavy for that",
+  "unit.kg": "in grams it would be far too light for that",
+  "kilo": "compare with 1 kilogram; what is right?",
+  "kilo.less": "all together it is under 1,000 grams",
+  "kilo.one": "all together it is 1,000 grams, and that is 1 kilogram",
+  "kilo.more": "all together it is over 1,000 grams"
+ },
+ "tasks": [
+  {
+   "id": "grams-or-kilograms",
+   "can": "unit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "unit",
+    "groups": {
+     "g": "grams",
+     "kg": "kilograms"
+    },
+    "items": [
+     {
+      "t": "A medium apple: about 180",
+      "g": "g",
+      "e": {
+       "kg": "mixes-grams-and-kilograms"
+      }
+     },
+     {
+      "t": "A cell phone: about 200",
+      "g": "g",
+      "e": {
+       "kg": "mixes-grams-and-kilograms"
+      }
+     },
+     {
+      "t": "A golf ball: about 46",
+      "g": "g",
+      "e": {
+       "kg": "mixes-grams-and-kilograms"
+      }
+     },
+     {
+      "t": "A nickel: 5",
+      "g": "g",
+      "e": {
+       "kg": "mixes-grams-and-kilograms"
+      }
+     },
+     {
+      "t": "A baseball bat: about 850",
+      "g": "g",
+      "e": {
+       "kg": "mixes-grams-and-kilograms"
+      }
+     },
+     {
+      "t": "A small paper clip: about 1",
+      "g": "g",
+      "e": {
+       "kg": "mixes-grams-and-kilograms"
+      }
+     },
+     {
+      "t": "A slice of bread: about 30",
+      "g": "g",
+      "e": {
+       "kg": "mixes-grams-and-kilograms"
+      }
+     },
+     {
+      "t": "A large egg: about 57",
+      "g": "g",
+      "e": {
+       "kg": "mixes-grams-and-kilograms"
+      }
+     },
+     {
+      "t": "A stick of butter: about 113",
+      "g": "g",
+      "e": {
+       "kg": "mixes-grams-and-kilograms"
+      }
+     },
+     {
+      "t": "A cup of sugar: about 200",
+      "g": "g",
+      "e": {
+       "kg": "mixes-grams-and-kilograms"
+      }
+     },
+     {
+      "t": "A heavy bowling ball: about 7",
+      "g": "kg",
+      "e": {
+       "g": "mixes-grams-and-kilograms"
+      }
+     },
+     {
+      "t": "A car tire: about 10",
+      "g": "kg",
+      "e": {
+       "g": "mixes-grams-and-kilograms"
+      }
+     },
+     {
+      "t": "A gallon of milk: almost 4",
+      "g": "kg",
+      "e": {
+       "g": "mixes-grams-and-kilograms"
+      }
+     },
+     {
+      "t": "A house cat: about 5",
+      "g": "kg",
+      "e": {
+       "g": "mixes-grams-and-kilograms"
+      }
+     },
+     {
+      "t": "A bicycle: about 15",
+      "g": "kg",
+      "e": {
+       "g": "mixes-grams-and-kilograms"
+      }
+     },
+     {
+      "t": "A small car: about 1,300",
+      "g": "kg",
+      "e": {
+       "g": "mixes-grams-and-kilograms"
+      }
+     },
+     {
+      "t": "A Great Dane, a very large dog: about 70",
+      "g": "kg",
+      "e": {
+       "g": "mixes-grams-and-kilograms"
+      }
+     },
+     {
+      "t": "A one-liter bottle of water: about 1",
+      "g": "kg",
+      "e": {
+       "g": "mixes-grams-and-kilograms"
+      }
+     },
+     {
+      "t": "The water in a full bathtub: about 150",
+      "g": "kg",
+      "e": {
+       "g": "mixes-grams-and-kilograms"
+      }
+     },
+     {
+      "t": "A full bucket with 10 liters of water: over 10",
+      "g": "kg",
+      "e": {
+       "g": "mixes-grams-and-kilograms"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "less-or-more-than-a-kilogram",
+   "can": "kilo",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "kilo",
+    "groups": {
+     "less": "less than 1 kilogram",
+     "one": "exactly 1 kilogram",
+     "more": "more than 1 kilogram"
+    },
+    "items": [
+     {
+      "t": "100 grams",
+      "g": "less",
+      "e": {
+       "one": "thinks-a-kilogram-is-100-grams",
+       "more": "thinks-a-kilogram-is-100-grams"
+      }
+     },
+     {
+      "t": "200 grams",
+      "g": "less",
+      "e": {
+       "one": "thinks-a-kilogram-is-100-grams",
+       "more": "thinks-a-kilogram-is-100-grams"
+      }
+     },
+     {
+      "t": "999 grams",
+      "g": "less",
+      "e": {
+       "one": "thinks-a-kilogram-is-100-grams",
+       "more": "thinks-a-kilogram-is-100-grams"
+      }
+     },
+     {
+      "t": "500 grams and 400 grams",
+      "g": "less",
+      "e": {
+       "one": "adds-the-parts-wrong",
+       "more": "adds-the-parts-wrong"
+      }
+     },
+     {
+      "t": "3 bags of 300 grams",
+      "g": "less",
+      "e": {
+       "one": "adds-the-parts-wrong",
+       "more": "adds-the-parts-wrong"
+      }
+     },
+     {
+      "t": "1,000 grams",
+      "g": "one",
+      "e": {
+       "less": "thinks-a-kilogram-is-100-grams",
+       "more": "thinks-a-kilogram-is-100-grams"
+      }
+     },
+     {
+      "t": "700 grams and 300 grams",
+      "g": "one",
+      "e": {
+       "less": "adds-the-parts-wrong",
+       "more": "adds-the-parts-wrong"
+      }
+     },
+     {
+      "t": "4 bags of 250 grams",
+      "g": "one",
+      "e": {
+       "less": "adds-the-parts-wrong",
+       "more": "adds-the-parts-wrong"
+      }
+     },
+     {
+      "t": "2 bags of 500 grams",
+      "g": "one",
+      "e": {
+       "less": "adds-the-parts-wrong",
+       "more": "adds-the-parts-wrong"
+      }
+     },
+     {
+      "t": "5 bags of 200 grams",
+      "g": "one",
+      "e": {
+       "less": "adds-the-parts-wrong",
+       "more": "adds-the-parts-wrong"
+      }
+     },
+     {
+      "t": "450 grams and 450 grams",
+      "g": "less",
+      "e": {
+       "one": "adds-the-parts-wrong",
+       "more": "adds-the-parts-wrong"
+      }
+     },
+     {
+      "t": "9 bars of 100 grams",
+      "g": "less",
+      "e": {
+       "one": "adds-the-parts-wrong",
+       "more": "adds-the-parts-wrong"
+      }
+     },
+     {
+      "t": "10 bars of 100 grams",
+      "g": "one",
+      "e": {
+       "less": "adds-the-parts-wrong",
+       "more": "adds-the-parts-wrong"
+      }
+     },
+     {
+      "t": "half a kilogram and 500 grams",
+      "g": "one",
+      "e": {
+       "less": "adds-the-parts-wrong",
+       "more": "adds-the-parts-wrong"
+      }
+     },
+     {
+      "t": "6 bags of 200 grams",
+      "g": "more",
+      "e": {
+       "less": "adds-the-parts-wrong",
+       "one": "adds-the-parts-wrong"
+      }
+     },
+     {
+      "t": "1 kilogram and 1 gram",
+      "g": "more",
+      "e": {
+       "less": "adds-the-parts-wrong",
+       "one": "adds-the-parts-wrong"
+      }
+     },
+     {
+      "t": "1,050 grams",
+      "g": "more",
+      "e": {
+       "less": "thinks-a-kilogram-is-100-grams",
+       "one": "thinks-a-kilogram-is-100-grams"
+      }
+     },
+     {
+      "t": "3 bags of 500 grams",
+      "g": "more",
+      "e": {
+       "less": "adds-the-parts-wrong",
+       "one": "adds-the-parts-wrong"
+      }
+     },
+     {
+      "t": "900 grams and 200 grams",
+      "g": "more",
+      "e": {
+       "less": "adds-the-parts-wrong",
+       "one": "adds-the-parts-wrong"
+      }
+     },
+     {
+      "t": "1 kilogram and 10 grams",
+      "g": "more",
+      "e": {
+       "less": "adds-the-parts-wrong",
+       "one": "adds-the-parts-wrong"
+      }
+     },
+     {
+      "t": "half a kilogram and 600 grams",
+      "g": "more",
+      "e": {
+       "less": "adds-the-parts-wrong",
+       "one": "adds-the-parts-wrong"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "kilograms-into-grams",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "changeUnits",
+   "params": {
+    "pairs": [
+     {
+      "big": "kilograms",
+      "small": "grams",
+      "k": 1000
+     }
+    ],
+    "max": 9
+   },
+   "items": 8
+  },
+  {
+   "id": "weigh-it-in-nickels",
+   "can": "balance",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a deck of playing cards"
+     },
+     {
+      "x": "a stick of butter, or a bar of soap in its wrapper"
+     },
+     {
+      "x": "a small apple"
+     }
+    ]
+   },
+   "materials": "a clothes hanger with a small bag hung from each end, both bags alike | 40 nickels | {x} | a kitchen scale to check, if you have one | outside the US: any coins whose mass you can look up",
+   "setup": "hang the hanger where it can swing | the empty bags must hang level; if not, tape a scrap of paper to the lighter side",
+   "ask": "say: a nickel is 5 grams | child holds it in one hand and a handful of nickels in the other, and guesses how many will balance it | {x} in one bag, nickels in the other, a few at a time, until it hangs about level | ask: how many grams is that? | answer: 5 times the number of nickels; count by fives; a home-made balance is only roughly right",
+   "watch": [
+    {
+     "see": "counts by fives, or groups of 20 nickels as 100",
+     "means": "may link counting and grams",
+     "next": "ask: how many nickels for a kilogram? 200"
+    },
+    {
+     "see": "gives the number of nickels as grams",
+     "means": "the unit got lost",
+     "next": "ask: how much is one nickel? and two?"
+    },
+    {
+     "see": "the hanger tips to one side at once",
+     "means": "too many or too few at a time",
+     "next": "add or take away one or two and wait until it is still"
+    },
+    {
+     "see": "differs from the kitchen scale",
+     "means": "friction in the hook, bags not alike",
+     "next": "ask: which one would you trust for a letter? for a recipe?"
+    }
+   ],
+   "safety": "coins: choking risk for a child under 3 or one who mouths things | wash coins and hands | count them out and back in | a swallowed coin, or maybe swallowed: call a doctor at once, also when child seems fine | it could have been a button battery: emergency room at once | trouble breathing, or cannot cough or talk: call 911 at once | thin plastic bags away from faces, put away after | hanger hook away from eyes"
+  },
+  {
+   "id": "pack-exactly",
+   "can": "pack",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "goal": "1 kilogram",
+      "g": "1,000 grams"
+     },
+     {
+      "goal": "half a kilogram",
+      "g": "500 grams"
+     },
+     {
+      "goal": "2 kilograms",
+      "g": "2,000 grams"
+     }
+    ]
+   },
+   "materials": "eight or more closed food packages with grams printed on the front | paper | a kitchen scale, if you have one",
+   "setup": "packages on the table | show where the grams stand, often behind the ounces or pounds",
+   "ask": "say: pack food that comes as close as you can to {goal} | child reads labels, adds, tries again | ask: how many grams are you off? can you get closer by changing one package? | then weigh one full package: why is the scale's number a little higher than the label? | answer: {goal} is {g}; the label tells the food only, without the box or can",
+   "watch": [
+    {
+     "see": "adds in grams and swaps one package to get closer",
+     "means": "may add and compare at the same time",
+     "next": "ask: can you do it with three packages? with five?"
+    },
+    {
+     "see": "takes 100 grams for a kilogram",
+     "means": "common",
+     "next": "say: 1 kilogram is 1,000 grams; lift a liter of water, or find a package marked 1 kg"
+    },
+    {
+     "see": "adds ounces and grams together",
+     "means": "the label shows two units",
+     "next": "put a finger on the letter g"
+    },
+    {
+     "see": "the sum is long",
+     "means": "normal",
+     "next": "round each to the nearest ten or hundred"
+    }
+   ],
+   "safety": "food only, no cleaning products or medicines | you lift glass and heavy cans; cans can fall on toes | weigh things, not people or pets"
+  },
+  {
+   "id": "break-it-bend-it",
+   "can": "keep",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a sheet of aluminum foil",
+      "do": "crumple it into a tight ball"
+     },
+     {
+      "x": "a ball of playdough",
+      "do": "press it flat like a pancake"
+     },
+     {
+      "x": "a cracker on a plate",
+      "do": "break it into crumbs and leave every crumb on the plate"
+     },
+     {
+      "x": "a tower of six blocks",
+      "do": "take it down and lay all six side by side"
+     }
+    ]
+   },
+   "materials": "a kitchen scale that shows grams | {x}",
+   "setup": "child weighs {x} and writes the number",
+   "ask": "say: now we {do} | ask before: will the number go up, go down or stay? why? | do it, weigh again | answer: it stays, or is off by a gram because small scales round; nothing was added or taken away",
+   "watch": [
+    {
+     "see": "says it stays, because it is all still there",
+     "means": "may see that shape and mass are two things",
+     "next": "ask: what would make the number go down?"
+    },
+    {
+     "see": "says small and tight is heavier, or flat is lighter",
+     "means": "very common; it looks like more or less",
+     "next": "ask: where should the extra grams come from?"
+    },
+    {
+     "see": "number changes by a gram or two",
+     "means": "rounding, or a crumb lost",
+     "next": "weigh it three times: does it always agree with itself?"
+    },
+    {
+     "see": "very light things show 0",
+     "means": "the scale cannot feel so little",
+     "next": "use more of it: several sheets, several crackers"
+    }
+   ],
+   "safety": "kitchen scale on a flat, dry table | weigh things, not people or pets | small things: choking risk for a child under 3 or one who mouths things | playdough from a shop or cooked, never with raw flour; many contain wheat: check for allergy | check food allergies"
+  }
+ ],
+ "left_out": {
+  "ounces and pounds": "measuring-weight-3rd",
+  "mass and weight in physics": "later science; here only named"
+ },
+ "sources": [
+  "https://www.nist.gov/pml/owm/metric-si/everyday-estimation",
+  "https://www.nist.gov/pml/owm/si-units-mass",
+  "https://ncetm.org.uk/classroom-resources/cp-year-2-unit-14-sense-of-measure-capacity-volume-mass/"
+ ]
+}

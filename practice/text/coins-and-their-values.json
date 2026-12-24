@@ -1,0 +1,148 @@
+{
+ "title": "Coins and what they are worth",
+ "intro": "Your child is learning what a penny, nickel, dime and quarter are worth. What counts is the value of the coins, not how many there are or how big they are.",
+ "errors": {
+  "mixes-nickel-and-dime": {
+   "means": "Your child may be going by size, since the nickel is larger.",
+   "next": "Lay two nickels beside one dime and show that it is a fair trade."
+  },
+  "names-another-coin": {
+   "means": "Your child may not know this value yet.",
+   "next": "With the coin in the hand, say its name and its cents."
+  },
+  "counts-coins-not-cents": {
+   "means": "Your child may be counting the coins.",
+   "next": "Write the cents under each coin, then add."
+  },
+  "adds-wrong": {
+   "means": "Your child may have added wrong, or be unsure of a value.",
+   "next": "Start with the coin that is worth the most and count on."
+  },
+  "counts-the-coins": {
+   "means": "Your child may be counting the coins, not the cents.",
+   "next": "Touch each coin and say its cents instead of \"one, two, three.\""
+  },
+  "swaps-dime-and-nickel": {
+   "means": "Your child may be mixing up the dime and the nickel.",
+   "next": "Read the number on each coin on the screen, then find the same coin at home."
+  },
+  "one-off": {
+   "means": "Your child may have miscounted by one, or typed the wrong number.",
+   "next": "Count again from the largest coin. Count any pennies last, one by one."
+  }
+ },
+ "tasks": {
+  "which-coin-is-it": {
+   "title": "Which coin is it?",
+   "about": "This checks whether your child knows which coin a clue is about."
+  },
+  "less-or-more-than-a-quarter": {
+   "title": "Compare with a quarter",
+   "about": "This checks whether your child can compare a handful of coins with a quarter."
+  },
+  "add-up-a-handful": {
+   "title": "Add up a handful",
+   "about": "This checks whether your child can add up a small mixed handful of coins."
+  },
+  "by-size-by-value": {
+   "title": "By size, by value",
+   "materials": "One real penny, nickel, dime and quarter.",
+   "setup": "Mix the coins on the table.",
+   "say": "Say, \"Put them in a row {one}.\" Look at the row together, and draw round the coins to keep it. Then say, \"Now {two}.\" Ask, \"Which coins had to move? Is a bigger coin always worth more? How do you know what a coin is worth?\" Answer: by size it is dime, penny, nickel, quarter. By value it is penny, nickel, dime, quarter. Only the dime changes its place.",
+   "watch": [
+    {
+     "see": "Says size does not tell the value, and shows the dime.",
+     "means": "Your child has the main point.",
+     "next": "Ask, \"Then how did people settle it?\" They agreed on it."
+    },
+    {
+     "see": "Puts the dime below the nickel by value.",
+     "means": "This is the most common slip.",
+     "next": "Trade. Ask, \"Would you give me a dime for one nickel? What is a fair trade?\""
+    },
+    {
+     "see": "Mixes up the penny and the dime by size.",
+     "means": "The two are close in size.",
+     "next": "Lay one on top of the other and ask, \"Which one sticks out?\""
+    },
+    {
+     "see": "Reads the words on the coin.",
+     "means": "That is a good way.",
+     "next": "Find them all: one cent, five cents, one dime, quarter dollar."
+    }
+   ],
+   "safety": "Coins are a choking risk for a child under 3 or one who mouths things. Wash coins and hands. Count them out and back in. If a coin is swallowed, or may have been, call a doctor at once, even if your child seems fine. If it could have been a button battery, go to the emergency room at once. If there is trouble breathing, or your child cannot cough or talk, call 911 at once."
+  },
+  "how-many-ways": {
+   "title": "How many ways?",
+   "materials": "Two dimes, four nickels and twenty pennies, or paper coins with their value written on them. Paper.",
+   "setup": "Say, \"A thing in our pretend shop costs {a}.\"",
+   "say": "Ask, \"How can you pay exactly that? Find another way, and another.\" Have your child write or draw each one. Ask, \"How do you know you have them all? Which one uses the fewest coins?\" Answer: there are {n} ways: {w}. The fewest coins: {f}.",
+   "watch": [
+    {
+     "see": "Trades one coin at a time to get the next way.",
+     "means": "Your child has a plan that misses none.",
+     "next": "Ask, \"How many ways would there be with no pennies?\""
+    },
+    {
+     "see": "Finds some ways by chance.",
+     "means": "That is a good start.",
+     "next": "Ask, \"Can you swap one coin for smaller ones?\""
+    },
+    {
+     "see": "Counts the same coins in another order as a new way.",
+     "means": "Only the order differs.",
+     "next": "Lay both side by side and ask, \"Are they the same coins?\""
+    },
+    {
+     "see": "Makes sums that do not come out.",
+     "means": "Your child may be unsure of a value.",
+     "next": "Write the cents under each coin."
+    }
+   ],
+   "safety": "Coins are a choking risk for a child under 3 or one who mouths things. Wash coins and hands. Count them out and back in. If a coin is swallowed, or may have been, call a doctor at once, even if your child seems fine. If it could have been a button battery, go to the emergency room at once. If there is trouble breathing, or your child cannot cough or talk, call 911 at once."
+  },
+  "a-guide-for-a-visitor": {
+   "title": "A guide for a visitor",
+   "materials": "One penny, nickel, dime and quarter. Paper and pencil.",
+   "setup": "Say, \"A visitor comes to the US who {v}.\" Look at the coins closely together, both sides and the edge.",
+   "say": "Ask, \"What would you tell or draw so the visitor can pay with these coins?\" Your child makes a small guide or says it aloud. Then you play the visitor, use the guide and pay 16 cents. Good to know: many US coins show the value in words only, with no number. What helps this visitor: {h}.",
+   "watch": [
+    {
+     "see": "Chooses signs that help this visitor.",
+     "means": "Your child is thinking of what the other person needs.",
+     "next": "Ask, \"What would you write for a dollar bill?\""
+    },
+    {
+     "see": "Describes only the pictures.",
+     "means": "Pictures change. Quarters have many backs.",
+     "next": "Ask, \"Would it still help with a quarter from another year?\""
+    },
+    {
+     "see": "Leaves out the values.",
+     "means": "The names alone do not buy anything.",
+     "next": "As the visitor, ask, \"How many of these make one of those?\""
+    },
+    {
+     "see": "Says the small one is the cheap one.",
+     "means": "Your child may be going by size.",
+     "next": "As the visitor, offer a nickel for a dime and ask, \"Is that fair?\""
+    }
+   ],
+   "safety": "Coins are a choking risk for a child under 3 or one who mouths things. Wash coins and hands. Count them out and back in. If a coin is swallowed, or may have been, call a doctor at once, even if your child seems fine. If it could have been a button battery, go to the emergency room at once. If there is trouble breathing, or your child cannot cough or talk, call 911 at once. The visitor is made up. Never close eyes near a road or in a crowded shop."
+  }
+ },
+ "lines": {
+  "who": "These are US coins: penny, nickel, dime and quarter. Which one is it? Tap one. Then tap the check mark.",
+  "who.penny": "A penny is worth 1 cent.",
+  "who.nickel": "A nickel is worth 5 cents.",
+  "who.dime": "A dime is worth 10 cents, though it is the smallest of the four.",
+  "who.quarter": "A quarter is worth 25 cents. Four quarters make a dollar.",
+  "vs": "These are US coins. Compare them with one quarter. What is right? Tap one. Then tap the check mark.",
+  "vs.less": "Added up, these coins are under 25 cents.",
+  "vs.one": "Added up, these coins are 25 cents.",
+  "vs.more": "Added up, these coins are over 25 cents.",
+  "who.copper": "A penny is coated with copper. The other three look silver.",
+  "who.largest": "A quarter is the largest of the four. A dime is the smallest."
+ }
+}

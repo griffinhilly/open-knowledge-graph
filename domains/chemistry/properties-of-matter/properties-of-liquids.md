@@ -17,29 +17,39 @@ status: validated
 # Properties of Liquids
 
 ## Core Idea
-Liquids flow, take the shape of whatever container holds them, and keep a definite volume. You can describe liquids by properties like color, thickness, and how fast they pour. Honey pours slowly while water pours quickly — both are liquids, but they behave differently because of a property called viscosity. Understanding how liquids behave helps explain everything from why you can pour juice into a glass to why puddles form on flat ground.
+A **liquid** can flow. It takes the shape of whatever it is in, and the amount stays the same. Water, milk, oil and honey are all liquids, but they do not all behave alike. Some run fast and some run slowly. How thick and slow a liquid is, is called its **viscosity**. Honey has a high viscosity, and water has a low one. Because liquids flow, you can pour them from one thing into another, and a liquid that rests on a flat place lies flat.
 
 ## How It's Best Learned
-Pour water, honey, cooking oil, and milk into identical clear containers so students can compare color, thickness, and flow speed. Race different liquids down a tilted cookie sheet to observe viscosity firsthand. Demonstrate that pouring a liquid into different shaped containers does not change how much liquid there is.
+1. Draw a bottle half full of water, standing up and then lying on its side. Then tip the real one, lid tight, and compare. The top stays level.
+2. Pour water from a tall cup into a wide one and back. There is as much as before.
+3. Race a teaspoon each of water, oil and honey down a tray. Use the same tray, slant, amount and start.
+4. Race syrup from the shelf against syrup from the refrigerator.
+5. Put drops of water on a dry coin and count until it runs over. Do it again with a drop of dish soap in the water.
+6. Lay a paper clip very gently on water. Then touch the water with soap.
+
+If you are stuck, ask what stayed the same: the shape, or how much there is?
+
+A grown-up stays beside you at the water. Use plastic, not glass. Empty every tub, bowl and cup right after, since a small child can drown even in a little water. Wipe the wet floor, and wipe up oil and soap at once. Never taste or sniff things in science, also when you think you know what it is. Use only things from the kitchen shelf, no cleaners except a drop of dish soap, and no hot liquid. No honey for a baby under one. Paper clips and coins are a choking risk for a child under 3 or one who mouths things. A coin swallowed, or maybe swallowed: a grown-up calls a doctor at once, even if you seem fine. If it could have been a button battery: emergency room at once. Trouble breathing, cannot cough or talk: 911 at once.
 
 ## Common Misconceptions
-- Thinking liquids always look like water (clear, thin, and colorless).
-- Believing thick liquids like honey or ketchup might be solids because they move slowly.
-- Assuming liquids have no definite volume because they change shape.
-- Thinking that stirring or shaking a liquid changes the amount you have.
+- Honey is a solid. (It flows and takes the shape of its jar. It only needs time.)
+- Thick liquids are heavy. (Oil runs more slowly than water and floats on it.)
+- Water in a tipped bottle tips too. (Its top stays level, like the table.)
+- In a wide glass there is less, since it stands lower. (Pour it back and see.)
+- Stirring makes more. (Only the shape of the top changes.)
 
 ## Questions
 
 ```yaml
-- question: "You pour 200 mL of orange juice from a tall, thin glass into a short, wide bowl. How much orange juice is now in the bowl?"
+- question: "All the juice is poured from a tall, thin glass into a short, wide bowl. It stands much lower there. How much juice is there now?"
   type: multiple-choice
   options:
-    - "Less than 200 mL — some stayed behind in the glass"
-    - "200 mL — the shape changed but the amount did not"
-    - "More than 200 mL — the juice spread out, so there is more"
-    - "You cannot tell without measuring again"
+    - "Less, because it stands lower"
+    - "As much as before"
+    - "More, because it is wider"
+    - "Nobody can know"
   answer: 1
-  explanation: "Liquids keep a definite volume. Changing the container changes the shape of the liquid, not the amount. If you poured all 200 mL out, you still have 200 mL. The juice looks different because the bowl is wider, but the volume is the same."
+  explanation: "Only the shape is new. No juice was added, and none was left out."
 
 - question: "Honey is a solid because it moves very slowly."
   type: true-false
@@ -48,18 +58,26 @@ Pour water, honey, cooking oil, and milk into identical clear containers so stud
 
 - question: "What does the word viscosity describe about a liquid?"
   type: short-answer
-  answer: "Viscosity describes how thick a liquid is, or how slowly or quickly it flows. High viscosity means the liquid is thick and flows slowly (like honey). Low viscosity means it is thin and flows quickly (like water)."
-  explanation: "Viscosity is a measure of a liquid's resistance to flowing. All liquids flow, but some flow much faster than others. Comparing flow speeds is a hands-on way to observe differences in viscosity."
+  answer: "How thick a liquid is and how slowly it flows. Honey has a high viscosity, and water has a low one."
+  explanation: "All liquids flow, some much faster than others. You can compare them in a race down a tray. Warm syrup flows faster than cold syrup."
 ```
 
 ## Explainer
 
-You have already learned that liquids are one of the three states of matter. Now it is time to look more closely at what makes liquids special and how they differ from one another. The two big facts about liquids are: they **flow** to take the shape of their container, and they keep a **definite volume** — meaning the amount of liquid stays the same even when the shape changes.
+Pour a liquid, share it out, lay the jar on its side or stir it: only the shape is new.
 
-Pour a glass of water into a bowl. The water was tall and thin in the glass; now it is short and wide in the bowl. Did the amount of water change? No. This is one of the most important things about liquids: changing the container changes the shape, never the amount. If you started with one cup of water, you still have one cup of water, no matter what you pour it into.
+There is less only when some leaves. It can drip or be drunk. It can also go into the air, as a puddle does in the sun, or soup that boils with no lid.
 
-Not all liquids behave the same way, though. Try pouring water and then try pouring honey. The water rushes out, but the honey creeps along slowly. This difference is called **viscosity**. A liquid with high viscosity, like honey or maple syrup, is thick and flows slowly. A liquid with low viscosity, like water or rubbing alcohol, is thin and flows fast. Both are still liquids — viscosity just describes how quickly they move.
+The top of a liquid is level, however the bottle leans.
 
-Liquids also have other properties you can observe. **Color** is easy — milk is white, apple juice is golden, water is clear. **Transparency** matters too: you can see through water but not through chocolate milk. And liquids have **surface tension**, which is why water can form small beads on a countertop or hold a carefully placed paper clip on its surface. These are all properties scientists use to describe and compare different liquids.
+Warmth changes the viscosity. Warm syrup flows faster than cold syrup. You can help stiff syrup by standing the closed bottle in warm water.
 
-Next time you are in the kitchen, watch how different liquids pour. Ketchup barely moves. Cooking oil glides smoothly. Vinegar splashes out fast. Each liquid has its own personality, and that personality comes from its properties.
+Thick does not mean heavy. Oil floats on water.
+
+To race liquids fairly, change only one thing: the liquid.
+
+A liquid can hardly be squeezed. A bottle full to the brim, with its lid on, hardly gives way.
+
+Water holds together at its surface. The word for this is **surface tension**. It lets a glass be a bit more than full. A paper clip laid gently on top stays there, though steel is heavier than the same amount of water. A drop of soap weakens the hold, and the clip sinks.
+
+Liquids also differ in color and in how clear they are.

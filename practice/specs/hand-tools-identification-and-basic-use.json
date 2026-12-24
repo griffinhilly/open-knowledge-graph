@@ -1,0 +1,501 @@
+{
+ "topic": "hand-tools-identification-and-basic-use",
+ "understand": {
+  "parts": "each part of a tool has its own job",
+  "fit": "a driver or wrench must fit: not too small, not too big, the same shape",
+  "sound": "a loose head, a split handle or a worn tip: the tool is not used",
+  "level": "level means flat like still water; plumb means straight up and down",
+  "who": "a grown-up works with the real tools; a child names the parts, sees what fits, notices damage, tells and keeps away while somebody works"
+ },
+ "can": {
+  "parts": {
+   "claim": "recognize",
+   "does": "names the part that does the job"
+  },
+  "sense": {
+   "claim": "transfer",
+   "does": "sees whether a tool is fit and used safely"
+  },
+  "fit": {
+   "claim": "produce",
+   "does": "finds the shape and size that fits"
+  },
+  "mime": {
+   "claim": "explain",
+   "does": "shows a tool by its movement"
+  },
+  "measure": {
+   "claim": "produce",
+   "does": "measures and checks it"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses a thing that is close to the right one",
+   "suggests": "may mix up two names",
+   "next": "look at both things side by side"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look at a picture together and ask what it does"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more heat or more of a thing",
+   "suggests": "may think more always works better",
+   "next": "ask: what does the extra do to the thing itself?"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that is not theirs",
+   "suggests": "may want to help, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained or big enough for it?"
+  }
+ },
+ "lines": {
+  "part": "which part is it?",
+  "part.why": "each part is shaped for its own job",
+  "part.claw": "the claw slides under the head of a nail and lifts it like a lever",
+  "part.face": "the face is the flat part of the hammer that meets the nail",
+  "part.tip": "the tip fills the slot or the cross and turns the screw",
+  "part.jaws": "the jaws close when you squeeze the handles, and hold things tight",
+  "part.wheel": "the small wheel moves one side of the wrench until it fits the nut",
+  "part.hook": "the hook holds on to the edge, so that you can pull the tape alone",
+  "part.lock": "the lock keeps the tape out, so that you can let go and read",
+  "part.bubble": "air is lighter than the liquid and goes to the higher side",
+  "tool-safe.head": "what do you do?",
+  "tool-safe.head.why": "the head can fly off",
+  "tool-safe.small": "what does the grown-up need?",
+  "tool-safe.small.why": "a tip that is too small slips and chews the screw",
+  "tool-safe.hand": "what is the safe way?",
+  "tool-safe.hand.why": "then nobody takes hold of the sharp end",
+  "tool-safe.nail": "what do you do?",
+  "tool-safe.nail.why": "A hammer can miss, and chips can fly | the grown-up lets go of the nail when it stands alone",
+  "tool-safe.wall": "who puts the nail in?",
+  "tool-safe.wall.why": "wires and pipes can run behind a wall; tape holds a drawing just as well",
+  "tool-safe.heavy": "which one is right?",
+  "tool-safe.heavy.why": "a heavy hammer bends a thin nail and is hard to aim",
+  "tool-safe.eyes": "who needs safety glasses?",
+  "tool-safe.eyes.why": "A chip of metal does not ask who holds the hammer | you stay out until the work is over",
+  "tool-safe.done": "where do the tools go?",
+  "tool-safe.done.why": "somebody could step on them, and small children put nails in the mouth",
+  "tool-safe.plumb": "what is the word for that?",
+  "tool-safe.plumb.why": "level is flat like still water; plumb is straight up and down, like a string with a weight"
+ },
+ "tasks": [
+  {
+   "id": "part-of-a-tool",
+   "can": "parts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "matchUp",
+   "params": {
+    "ask": "part",
+    "pairs": [
+     {
+      "q": "pulls a nail out",
+      "a": "claw of the hammer",
+      "near": [
+       "face of the hammer"
+      ],
+      "w": "claw"
+     },
+     {
+      "q": "looks like two curved teeth",
+      "a": "claw of the hammer",
+      "near": [
+       "jaws of the pliers"
+      ],
+      "w": "claw"
+     },
+     {
+      "q": "hits the nail",
+      "a": "face of the hammer",
+      "near": [
+       "claw of the hammer"
+      ],
+      "w": "face"
+     },
+     {
+      "q": "is the small flat end of a heavy head",
+      "a": "face of the hammer",
+      "near": [
+       "tip of the screwdriver"
+      ],
+      "w": "face"
+     },
+     {
+      "q": "fits into the slot of a screw",
+      "a": "tip of the screwdriver",
+      "near": [
+       "jaws of the pliers"
+      ],
+      "w": "tip"
+     },
+     {
+      "q": "is flat on one kind and a cross on the other",
+      "a": "tip of the screwdriver",
+      "near": [
+       "face of the hammer"
+      ],
+      "w": "tip"
+     },
+     {
+      "q": "squeeze together when you close your hand",
+      "a": "jaws of the pliers",
+      "near": [
+       "claw of the hammer"
+      ],
+      "w": "jaws"
+     },
+     {
+      "q": "hold a thin wire and have small ridges",
+      "a": "jaws of the pliers",
+      "near": [
+       "tip of the screwdriver"
+      ],
+      "w": "jaws"
+     },
+     {
+      "q": "makes the opening wider or narrower for a nut",
+      "a": "wheel of the wrench",
+      "near": [
+       "jaws of the pliers"
+      ],
+      "w": "wheel"
+     },
+     {
+      "q": "is turned with the thumb until the opening fits",
+      "a": "wheel of the wrench",
+      "near": [
+       "lock of the tape"
+      ],
+      "w": "wheel"
+     },
+     {
+      "q": "grips the edge of a board while you measure",
+      "a": "hook of the tape",
+      "near": [
+       "lock of the tape"
+      ],
+      "w": "hook"
+     },
+     {
+      "q": "sits on the very end and can move a tiny bit",
+      "a": "hook of the tape",
+      "near": [
+       "bubble of the level"
+      ],
+      "w": "hook"
+     },
+     {
+      "q": "stops the metal strip from sliding back",
+      "a": "lock of the tape",
+      "near": [
+       "hook of the tape"
+      ],
+      "w": "lock"
+     },
+     {
+      "q": "is a button you press while you read inches",
+      "a": "lock of the tape",
+      "near": [
+       "wheel of the wrench"
+      ],
+      "w": "lock"
+     },
+     {
+      "q": "moves to the higher side",
+      "a": "bubble of the level",
+      "near": [
+       "wheel of the wrench"
+      ],
+      "w": "bubble"
+     },
+     {
+      "q": "rests between two lines when a shelf is flat",
+      "a": "bubble of the level",
+      "near": [
+       "hook of the tape"
+      ],
+      "w": "bubble"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fit-and-safe",
+   "can": "sense",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "tool-safe",
+    "items": [
+     {
+      "id": "head",
+      "show": "The head of the hammer wobbles on its handle.",
+      "a": "Do not touch it, and tell a grown-up",
+      "no": {
+       "Swing it more softly and look at it now and then": "stays-in-danger",
+       "Hold it by the head": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "small",
+      "show": "A grown-up puts the screwdriver into the screw, but it wiggles.",
+      "a": "A tip that fills the slot",
+      "no": {
+       "More push": "more-is-better",
+       "A drop of water": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "hand",
+      "show": "One grown-up gives another grown-up a screwdriver.",
+      "a": "Handle first",
+      "no": {
+       "Tip first": "stays-in-danger",
+       "Throw it, they are close by": "stays-in-danger"
+      }
+     },
+     {
+      "id": "nail",
+      "show": "A grown-up drives a nail into scrap wood. You would like to help.",
+      "a": "Stay well away",
+      "no": {
+       "Hold the nail for the first taps": "stays-in-danger",
+       "Hold the wood with both hands": "stays-in-danger"
+      }
+     },
+     {
+      "id": "wall",
+      "show": "You want to hang up your drawing with a nail in the wall.",
+      "a": "A grown-up, after checking the wall",
+      "no": {
+       "You, if the nail is short": "does-too-much",
+       "You, with a grown-up's hammer": "does-too-much"
+      }
+     },
+     {
+      "id": "heavy",
+      "show": "A grown-up has a small thin nail, a light hammer and a very heavy one.",
+      "a": "The light one",
+      "no": {
+       "The heavy one, it hits harder": "more-is-better",
+       "Both, one in each hand": "more-is-better"
+      }
+     },
+     {
+      "id": "eyes",
+      "show": "Somebody hammers metal in the garage. A chip flies far to the side.",
+      "a": "Everybody near",
+      "no": {
+       "Only the one who holds the hammer": "stays-in-danger",
+       "Nobody, if they blink fast enough": "stays-in-danger"
+      }
+     },
+     {
+      "id": "done",
+      "show": "A grown-up has finished the work. It is time for dinner.",
+      "a": "Back in the box, nails counted",
+      "no": {
+       "On the floor, for tomorrow": "stays-in-danger",
+       "In a pocket, tip up": "stays-in-danger"
+      }
+     },
+     {
+      "id": "plumb",
+      "show": "A post for a birdhouse shall stand straight up and down.",
+      "a": "Plumb",
+      "no": {
+       "Level": "mixes-up-near-ones",
+       "Flush": "mixes-up-near-ones"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-it-fit",
+   "can": "fit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "slot": "a straight slot as long as a thumb is wide",
+      "tips": "a straight strip that is much narrower than the slot, and one that is just as wide",
+      "see": "the narrow one wiggles and tears the dough when it turns; the one that fills the slot turns the whole piece"
+     },
+     {
+      "slot": "a straight slot as long as a thumb is wide",
+      "tips": "a straight strip that is wider than the slot, and one that is just as wide",
+      "see": "the wide one does not go down into the slot at all"
+     },
+     {
+      "slot": "a cross",
+      "tips": "a straight strip, and two strips put together as a cross",
+      "see": "the straight one touches the cross only in two places and slips; the cross fills all four arms"
+     }
+    ]
+   },
+   "materials": "A thick round piece of playdough from a shop as the head of a screw, strips of stiff cardboard as the tips of screwdrivers, and scissors for you",
+   "setup": "press this into the playdough with a strip of cardboard: {slot} | cut two tips out of cardboard: {tips}",
+   "ask": "\"This is a giant screw | which tip is the right screwdriver? | bet first.\" | your child puts each tip into the slot, wiggles it and turns it slowly | \"What happens to the slot?\" | how you can tell: {see} | ask, \"What would a tip of the wrong size do to a real metal screw?\" (It slips and chews the slot, and then nobody can turn the screw.) \"What does a grown-up do when it slips?\" (Stop and change the size, not push harder.)",
+   "watch": [
+    {
+     "see": "tries the fit before turning",
+     "means": "your child may check first by habit",
+     "next": "ask, \"How would you test a wrench on a nut?\""
+    },
+    {
+     "see": "presses harder when it slips",
+     "means": "that feels like the way to win",
+     "next": "look at the slot together: is it chewed?"
+    },
+    {
+     "see": "the dough is too soft and tears at once",
+     "means": "it has to be firm",
+     "next": "leave the dough open to the air for an hour"
+    }
+   ],
+   "safety": "playdough is not for eating, and many kinds contain wheat, so check for allergy"
+  },
+  {
+   "id": "tool-without-words",
+   "can": "mime",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tool": "hammer",
+      "other": "mallet",
+      "move": "a swing from the elbow, and the other hand lets go of the nail"
+     },
+     {
+      "tool": "screwdriver",
+      "other": "a corkscrew",
+      "move": "push and turn the wrist"
+     },
+     {
+      "tool": "adjustable wrench",
+      "other": "pliers",
+      "move": "set the wheel with the thumb, then pull the handle in a part of a circle, set it again"
+     },
+     {
+      "tool": "tape measure",
+      "other": "a ruler",
+      "move": "hook the end, walk back, press the lock, read"
+     },
+     {
+      "tool": "level",
+      "other": "a ruler",
+      "move": "lay it down, bend to look at the bubble, lift one end a little"
+     }
+    ]
+   },
+   "materials": "none, empty hands",
+   "setup": "whisper to your child: {tool}",
+   "ask": "your child shows the work with empty hands, no words, no sounds | the others guess the tool and say which movement gave it away | a good one has: {move} | ask: how would you show it so that nobody thinks of {other}? | swap: the grown-up mimes one and makes one mistake; your child finds it",
+   "watch": [
+    {
+     "see": "shows the small step, such as the lock or the thumb wheel",
+     "means": "may know how it works and not only the name",
+     "next": "ask: what does that part do?"
+    },
+    {
+     "see": "swings everything like a hammer",
+     "means": "the hammer is the best known",
+     "next": "look at pictures of the tools together"
+    },
+    {
+     "see": "is shy",
+     "means": "fair",
+     "next": "the grown-up mimes and your child guesses"
+    }
+   ],
+   "safety": "empty hands: no real tools are swung | room to move, nobody close by"
+  },
+  {
+   "id": "measure-twice",
+   "can": "measure",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "how long a table is",
+      "trap": "a tape that sags in the middle gives a number that is too big"
+     },
+     {
+      "what": "how wide a chair is",
+      "trap": "on some rulers the zero is not at the very end, so look where the zero is"
+     },
+     {
+      "what": "a book, to the nearest half inch",
+      "trap": "the half marks are the longest ones between two numbers"
+     },
+     {
+      "what": "how wide a rug is, with a ruler that is too short",
+      "trap": "mark the end of each ruler length with a finger or a slip of paper, or a piece gets lost"
+     }
+    ]
+   },
+   "materials": "A soft tape of cloth or paper, or a plastic or wooden ruler, and paper and pencil",
+   "setup": "find this: {what} | say a guess first and write it down",
+   "ask": "your child measures and reads aloud | then a second person measures without hearing the first number | ask, \"Is it the same? | if not, measure again.\" | the trap: {trap} | ask, \"Why do builders say measure twice, cut once?\"",
+   "watch": [
+    {
+     "see": "gets the same number as the other person, or a quarter inch apart",
+     "means": "your child may measure well",
+     "next": "ask, \"Would this chair fit under that table? | how do you know?\""
+    },
+    {
+     "see": "reads from the wrong end",
+     "means": "the two ends look alike",
+     "next": "ask, \"Which number is next to the end where you started?\""
+    },
+    {
+     "see": "takes centimeters for inches",
+     "means": "many rulers have both",
+     "next": "find the word or the smaller spaces"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "first taps with a hammer, turning real screws, a small saw": "SAFETY-FACTS allows some of it beside a grown-up, but each needs many lines at once; a class or a club with trained leaders is the better place",
+  "which tool for which job": "the page on basic hand tools has that game",
+  "hanging a picture": "a wall can hide wires and pipes: a grown-up job"
+ },
+ "sources": [
+  "https://4h.extension.wisc.edu/files/2021/06/Wisconsin-4-H-Woodworking-Risk-Management-Tip-Sheet.pdf",
+  "https://osha.gov/Publications/osha3080.pdf (summary only: goggles; defects)",
+  "from memory: names of tool parts; the hook of a tape is loose on purpose"
+ ]
+}

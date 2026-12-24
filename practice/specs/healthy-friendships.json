@@ -1,0 +1,546 @@
+{
+ "topic": "healthy-friendships",
+ "understand": {
+  "good": "in a good friendship both can be themselves, say no, have other friends, disagree and make up",
+  "argue": "friends argue; what counts is how: no insults, no threats, listening, putting right",
+  "pattern": "look at what happens again and again, not at one bad day",
+  "bad": "warning signs: put-downs that do not stop, threats to end the friendship, being made to do things that feel wrong, being kept from others, presents as the price",
+  "feeling": "feeling jealous is normal; keeping a friend from others because of it is not all right",
+  "bully": "bullying = hurting on purpose, again and again, by someone with more power; it is not a quarrel, and the child who is hurt cannot be asked to work it out alone",
+  "tell": "some things a friend tells you must go to a grown-up: that somebody hurts them, or that they want to hurt themselves",
+  "leave": "you may end a friendship; you need not hate anyone for it",
+  "number": "there is no right number of friends"
+ },
+ "can": {
+  "pattern": {
+   "claim": "recognize",
+   "does": "tells differing, a slip put right, and a pattern that hurts apart"
+  },
+  "sorry": {
+   "claim": "recognize",
+   "does": "finds the apology that names the act and puts it right"
+  },
+  "argue": {
+   "claim": "produce",
+   "does": "argues over something small without hurting"
+  },
+  "out": {
+   "claim": "transfer",
+   "does": "finds words and a way out when a friend presses"
+  },
+  "help": {
+   "claim": "explain",
+   "does": "decides what is for the friends and what is for a grown-up"
+  },
+  "after": {
+   "claim": "produce",
+   "does": "thinks about how time with a friend leaves child, if child wants to"
+  }
+ },
+ "errors": {
+  "takes-arguing-for-harm": {
+   "looks": "calls an argument about taste harmful",
+   "suggests": "may think friends must agree",
+   "next": "ask: is anyone being hurt or threatened?"
+  },
+  "takes-other-friends-for-harm": {
+   "looks": "calls having other friends harmful",
+   "suggests": "may fear being replaced",
+   "next": "ask: may you have more than one friend?"
+  },
+  "takes-a-no-for-harm": {
+   "looks": "calls a plain no harmful",
+   "suggests": "a no can sting",
+   "next": "ask: may you say no to a friend?"
+  },
+  "takes-one-time-for-always": {
+   "looks": "calls something that was put right a pattern",
+   "suggests": "may have been hurt before",
+   "next": "ask: what happened afterward?"
+  },
+  "plays-down-harm": {
+   "looks": "calls a pattern that hurts a slip or a difference",
+   "suggests": "may be used to it, or may want to be fair",
+   "next": "ask: how often? what happened when the friend was asked to stop?"
+  },
+  "sorry-that-blames": {
+   "looks": "picks a sorry that puts it on the other",
+   "suggests": "it may sound like a sorry or like an explanation",
+   "next": "ask: who did something wrong, by this sentence?"
+  },
+  "sorry-with-nothing-in-it": {
+   "looks": "picks a warm or quick sorry that names nothing",
+   "suggests": "may go by how sorry it sounds",
+   "next": "ask: sorry for what? and what now?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "once-or-again-and-again",
+   "can": "pattern",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "about": "story",
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "what",
+    "groups": {
+     "diff": "two people who differ",
+     "slip": "a slip, put right",
+     "again": "hurts again and again"
+    },
+    "items": [
+     {
+      "t": "She likes chess. I like soccer.",
+      "g": "diff"
+     },
+     {
+      "t": "He wants to talk. I want to be quiet today.",
+      "g": "diff"
+     },
+     {
+      "t": "We like different music, and we argue about which is better.",
+      "g": "diff",
+      "e": {
+       "again": "takes-arguing-for-harm"
+      }
+     },
+     {
+      "t": "She has other friends, too.",
+      "g": "diff",
+      "e": {
+       "again": "takes-other-friends-for-harm"
+      },
+      "w": "others"
+     },
+     {
+      "t": "He says no when I ask to borrow his bike.",
+      "g": "diff",
+      "e": {
+       "again": "takes-a-no-for-harm"
+      }
+     },
+     {
+      "t": "She forgot our plan. She said sorry and came the next day.",
+      "g": "slip"
+     },
+     {
+      "t": "He shouted at me once. Later he said that it was wrong.",
+      "g": "slip",
+      "e": {
+       "again": "takes-one-time-for-always"
+      }
+     },
+     {
+      "t": "She broke my ruler by accident and brought a new one.",
+      "g": "slip"
+     },
+     {
+      "t": "He laughed when I fell, saw my face and stopped.",
+      "g": "slip",
+      "e": {
+       "again": "takes-one-time-for-always"
+      }
+     },
+     {
+      "t": "She told a joke about me. I said stop, and she did.",
+      "g": "slip",
+      "e": {
+       "again": "takes-one-time-for-always"
+      }
+     },
+     {
+      "t": "Every day he calls me stupid, though I ask him to stop.",
+      "g": "again"
+     },
+     {
+      "t": "She is my friend only on days when I give her something, week after week.",
+      "g": "again"
+     },
+     {
+      "t": "Whenever I play with others, he does not talk to me for days.",
+      "g": "again",
+      "e": {
+       "diff": "plays-down-harm"
+      }
+     },
+     {
+      "t": "He says: do it, or you are out. He says that all the time.",
+      "g": "again",
+      "e": {
+       "diff": "plays-down-harm"
+      }
+     },
+     {
+      "t": "She tells my private things to others. I asked her to stop twice.",
+      "g": "again",
+      "e": {
+       "slip": "plays-down-harm"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-sorry-that-mends",
+   "can": "sorry",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "about": "story",
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "sorry",
+    "items": [
+     {
+      "id": "hair",
+      "show": "Leo laughed at Kim's new haircut in front of everyone.",
+      "a": "I am sorry I laughed at your hair. I will stop.",
+      "no": {
+       "I am sorry that you got so upset about it.": "sorry-that-blames",
+       "Sorry, sorry, sorry! Can we please go and play now?": "sorry-with-nothing-in-it"
+      }
+     },
+     {
+      "id": "late",
+      "show": "Ana let Ben wait an hour in the cold.",
+      "a": "I let you wait. Next time I will call you.",
+      "no": {
+       "You could have gone home, you know, and not waited.": "sorry-that-blames",
+       "I said sorry already, so everything is all fine.": "sorry-with-nothing-in-it"
+      }
+     },
+     {
+      "id": "book",
+      "show": "Omar lost the book that Mia lent him.",
+      "a": "I am sorry I lost it. I will get you another.",
+      "no": {
+       "I am sorry, but you really should not have lent it.": "sorry-that-blames",
+       "Oops. Sorry about that, these things happen.": "sorry-with-nothing-in-it"
+      }
+     },
+     {
+      "id": "game",
+      "show": "Eva shouted at Raj for losing the ball.",
+      "a": "I shouted at you. That was wrong; I will stop.",
+      "no": {
+       "You play so badly, that is why I had to shout at you.": "sorry-that-blames",
+       "Okay, okay, sorry. Are you happy now?": "sorry-with-nothing-in-it"
+      }
+     },
+     {
+      "id": "out",
+      "show": "Sam told Finn that there was no room, and there was.",
+      "a": "Sorry, I lied. There is room, come and sit here.",
+      "no": {
+       "Sorry if you thought that I was being mean to you.": "sorry-that-blames",
+       "I am really very, very sorry, believe me!": "sorry-with-nothing-in-it"
+      }
+     },
+     {
+      "id": "photo",
+      "show": "Zoe sent a photo of Nora around without asking.",
+      "a": "I sent it around. I will ask all to delete it.",
+      "no": {
+       "I am sorry, but it was a really funny photo of you.": "sorry-that-blames",
+       "You are my best friend, so it is all right, is it not?": "sorry-with-nothing-in-it"
+      }
+     },
+     {
+      "id": "copy",
+      "show": "Ivo copied Jo's story and handed it in as his own.",
+      "a": "I took your story. I will tell the teacher.",
+      "no": {
+       "Yours was lying there open, so anybody could take it.": "sorry-that-blames",
+       "Sorry, I feel really terrible about all of this.": "sorry-with-nothing-in-it"
+      }
+     },
+     {
+      "id": "turn",
+      "show": "Kim took three turns and left Ana none.",
+      "a": "Sorry, I took your turns. You have the next three.",
+      "no": {
+       "Sorry, but you did not say anything at all either, did you?": "sorry-that-blames",
+       "Fine, sorry then. Let us talk of something else.": "sorry-with-nothing-in-it"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-small-good-argument",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "q": [
+      "Is a cat or a dog the better pet?",
+      "Should lunch come before or after the break?",
+      "Would you rather have snow or sun on a day off?",
+      "Should people eat dessert first?"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "agree on the rules first: no insults, let the other finish, you may ask for a break | the question: {q} | each takes a side; it is fine to take the one you do not believe",
+   "ask": "talk for two minutes | halfway stop: each says what the other one thinks, until the other says: yes, that is it | go on | end: say one thing in the other side that is not silly | ask: what made it easy to go on listening?",
+   "watch": [
+    {
+     "see": "can say what the other thinks",
+     "means": "keeps hold of both sides",
+     "next": "take a question that matters a little more"
+    },
+    {
+     "see": "gets loud",
+     "means": "cares about it",
+     "next": "say: break? then on; loud is not the same as insulting"
+    },
+    {
+     "see": "gives in at once",
+     "means": "may want peace",
+     "next": "say: I like it when you disagree with me; try once more"
+    },
+    {
+     "see": "insults you, half in fun",
+     "means": "wants to win",
+     "next": "say: that is over the line; say the same thing about the idea, not about me"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "or-you-are-out",
+   "can": "out",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "press": "Take a chocolate bar from the store, or you are not in our group.",
+      "say": "No. I do not steal.",
+      "exit": "go to the person at the till, or home"
+     },
+     {
+      "press": "If you play with Mia, I am not your friend any more.",
+      "say": "I play with both of you.",
+      "exit": "go and play, and tell someone at home about it"
+     },
+     {
+      "press": "Tell me your password. Friends have no secrets.",
+      "say": "I do not give it to anyone.",
+      "exit": "say: someone at home checks"
+     },
+     {
+      "press": "Climb over the fence to the train tracks. Or are you a baby?",
+      "say": "No, trains kill people. I am going.",
+      "exit": "go at once, and tell a grown-up, so that nobody gets hurt"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you are the friend who presses, in a mild way: {press}",
+   "ask": "child finds what to say and how to get away | one way: {say} | a way out: {exit} | then: what would a good friend say to that no? | then ask: what if it happens every week? | answer: tell a grown-up, also after one time if it scares you",
+   "watch": [
+    {
+     "see": "says no and has a way out",
+     "means": "need not win the argument",
+     "next": "ask: whom would you tell?"
+    },
+    {
+     "see": "gives reasons again and again",
+     "means": "thinks the friend needs convincing",
+     "next": "say: you need no reason; no is enough"
+    },
+    {
+     "see": "gives in, to stay friends",
+     "means": "being left out is a strong fear",
+     "next": "say: many people would; you can still tell me, and I will not be angry | ask: what would make a no easier?"
+    },
+    {
+     "see": "says it has happened",
+     "means": "needs you now",
+     "next": "listen; no blame; say: it is not your fault, I will help | ask: what do you wish I would do? | threats or danger: act today"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "agree at home on a word child can say or text at any time, and you come and fetch child, with no telling-off"
+  },
+  {
+   "id": "ours-or-a-grown-ups",
+   "can": "help",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "Ben and Leo quarrel over the rules of a game. Both are cross.",
+      "answer": "their own; a break and a new rule may do"
+     },
+     {
+      "story": "Three children wait for Raj every day and throw his bag in the mud.",
+      "answer": "a grown-up, today; it goes on, and it is three against one"
+     },
+     {
+      "story": "Eva tells her friend: someone at home hits me. Do not tell anybody!",
+      "answer": "a grown-up you trust, at once, such as a teacher or your own parent; do not ask the people in her home about it; this is too big to keep"
+     },
+     {
+      "story": "Kim does not want to sit beside Ana today.",
+      "answer": "their own, for one day; if others leave Ana out too, or it goes on, a grown-up"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: {story}",
+   "ask": "ask: can they settle it on their own, or is a grown-up needed? what makes you say so? | our answer: {answer} | then: what are the first words to say? | say: getting help for someone is not telling tales",
+   "watch": [
+    {
+     "see": "looks at whether it goes on, at power and at danger",
+     "means": "knows when it is too big for children",
+     "next": "ask: whom would you tell at school?"
+    },
+    {
+     "see": "wants to keep a promise of silence",
+     "means": "keeps faith with a friend",
+     "next": "say: a promise like that may be broken; you do it for the friend"
+    },
+    {
+     "see": "says fight back",
+     "means": "wants justice",
+     "next": "say: that can get worse; stay with others, walk away, tell"
+    },
+    {
+     "see": "says that is how it is at own school",
+     "means": "may see or suffer bullying",
+     "next": "ask calmly; write down what happened; talk to the teacher or principal; for threats or violence, call the police"
+    },
+    {
+     "see": "has unexplained bruises, torn things, sore stomach before school, or will not go",
+     "means": "may be bullied; there can be other causes",
+     "next": "say: it is not your fault, I will help; talk to school and to child's doctor"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "says they want to die, or want to hurt themselves",
+     "means": "some young children do say this; it does not always mean what an adult would mean | always taken seriously, also when it seems a joke",
+     "next": "911 or the emergency room now if child has hurt themselves or is in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if child is hard to wake, has a seizure or struggles to breathe | then: stay calm and keep child with you; do not leave child alone | say: I am glad you told me; I will help you | ask once, calmly, in plain words: what do you mean? what made you feel like that? | do not say: you do not mean that | call or text 988 in the US, day or night, for advice as a parent or carer, and call child's doctor today | with child beside you, or with another grown-up's help, put out of reach: all medicines, cleaning products, sharp things, cords, ropes and belts | guns: out of the home if possible; if not, unloaded, locked, bullets locked apart"
+    }
+   ],
+   "safety": "child is never told to settle bullying face to face"
+  },
+  {
+   "id": "before-and-after",
+   "can": "after",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "when": [
+      "on a walk",
+      "at the weekend",
+      "while you tidy up together"
+     ]
+    }
+   },
+   "materials": "none, or a private notebook",
+   "setup": "a calm moment {when} | not straight after a quarrel | begin with one of your own friends, in one or two sentences",
+   "ask": "say: with some people I feel lighter afterward, with some heavier; it can change | ask, if child wants: how is it for you after you have been with your friends? | no name needed | no: I never liked that one | ask: is there anything you would like to be different?",
+   "watch": [
+    {
+     "see": "tells of a friend who is good for child",
+     "means": "knows what is good",
+     "next": "ask: what do they do?"
+    },
+    {
+     "see": "often feels small or afraid after being with someone",
+     "means": "may be a pattern that hurts",
+     "next": "afraid of them: step in now | otherwise ask: what would you like to do? offer help; slow it down, plan other company, talk to the school if it is there"
+    },
+    {
+     "see": "defends the friend",
+     "means": "is fond of them, or fears to lose them",
+     "next": "do not run the friend down; say: you can always come to me"
+    },
+    {
+     "see": "says: I have no friends",
+     "means": "may be so, may be today",
+     "next": "listen; feeling-lonely and making-friends have small steps"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no list of good and bad friends | child need not tell"
+  }
+ ],
+ "left_out": {
+  "is your friend a good friend?": "nobody can score that from outside",
+  "signs in dating": "belongs to older ages"
+ },
+ "sources": [
+  "https://kidshealth.org/CHOC/en/parents/bullies.html",
+  "https://www.healthychildren.org/English/family-life/power-of-play/Pages/what-parents-can-do-to-support-friendships.aspx"
+ ],
+ "lines": {
+  "what": "what does this tell?",
+  "what.diff": "nobody does harm; two people want or like different things, and may say no",
+  "what.slip": "something went wrong once, and it was put right or stopped",
+  "what.again": "it goes on and on, or comes as a threat; that hurts, and it is time to tell a grown-up",
+  "sorry.hair": "which one says what was done and what happens now?",
+  "sorry.hair.why": "it names the laughing and says what will change",
+  "sorry.late": "which one says what was done and what happens now?",
+  "sorry.late.why": "it names the waiting and says what will change",
+  "sorry.book": "which one says what was done and what happens now?",
+  "sorry.book.why": "it names the loss and puts it right",
+  "sorry.game": "which one says what was done and what happens now?",
+  "sorry.game.why": "it names the shouting and says what will change",
+  "sorry.out": "which one says what was done and what happens now?",
+  "sorry.out.why": "it names the lie and makes room",
+  "sorry.photo": "which one says what was done and what happens now?",
+  "sorry.photo.why": "it names what was done and starts to undo it",
+  "sorry.copy": "which one says what was done and what happens now?",
+  "sorry.copy.why": "it names what was taken and puts it right",
+  "sorry.turn": "which one says what was done and what happens now?",
+  "sorry.turn.why": "it names the turns and gives them back",
+  "what.others": "having other friends takes nothing away by itself and hurts nobody; you may have others too"
+ }
+}

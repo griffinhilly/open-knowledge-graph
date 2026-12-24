@@ -22,46 +22,59 @@ status: validated
 # Seasons Around the World
 
 ## Core Idea
-Not everyone on Earth experiences seasons the same way. When it is summer in the Northern Hemisphere (United States, Europe, Japan), it is winter in the Southern Hemisphere (Australia, Brazil, South Africa) -- and vice versa. Near the equator (the tropics), there are no cold winters at all; instead, some places have a wet season and a dry season. Near the poles, seasons are extreme -- months of constant daylight in summer and months of darkness in winter.
+Not every place has the same seasons. The Earth has two halves, north and south. When the north has summer, the south has winter, and the other way round. The United States, Europe and Japan are in the north. Argentina, South Africa and the south of Australia are in the south. Near the equator it is warm all year, except on high mountains. Many places there have a wet and a dry season. Near the poles there are weeks or months of light in summer and of dark in winter.
 
 ## How It's Best Learned
-Use a globe and lamp to show how the tilt affects both hemispheres simultaneously. Show photographs of December holiday celebrations in Australia (summer beaches vs. Northern Hemisphere snow). Compare monthly temperature graphs from cities in different hemispheres and near the equator. Find pen-pal classes in the opposite hemisphere to compare weather.
+1. Find your home on a globe. Is it north or south of the equator? Is it nearer to the equator or to a pole?
+2. Lean the globe toward a lamp and turn it slowly. Which places stay longer in the light? Then lean it away.
+3. Choose a far place and a month. Work out the season, then check it in an atlas or on a weather page with a grown-up.
+4. Write a letter as if you lived there. Tell about clothes, light, food and school.
+
+Stuck? Ask two things. Which half of the world is it in? How far from the equator?
+
+**Safety.** The lamp gets hot and bright: do not touch or stare; nothing that burns near it; cord out of the way. Clear floor in a dim room. No real addresses and no messages to strangers.
 
 ## Common Misconceptions
-- The whole world has the same seasons at the same time. The hemispheres have opposite seasons.
-- Everywhere on Earth has four distinct seasons. Tropical areas and polar regions experience seasons very differently from mid-latitude regions.
-- It is always hot at the equator because it is closest to the sun. The equator gets consistent direct sunlight year-round due to Earth's geometry, not because of being physically closer to the sun.
+- The whole world has the same season. (When the north has summer, the south has winter.)
+- Every place has four seasons. (Near the equator many places have a wet and a dry one. Near the poles there are weeks of light and weeks of dark.)
+- The equator is hot because it is closer to the sun. (No. The sun stands high in the sky there all year, so its light is strong. The distance is nearly the same.)
 
 ## Questions
 
 ```yaml
-- question: "When it is July and summer in the United States, what season is it in Australia?"
+- question: "It is July. In the United States it is summer. What season is it in the south of Australia?"
   type: multiple-choice
   options:
-    - "Summer -- all countries have the same seasons at the same time"
-    - "Spring -- Australia is one season behind"
-    - "Winter -- the Southern Hemisphere has opposite seasons from the Northern Hemisphere"
-    - "There are no seasons in Australia"
+    - "Summer, as in every country"
+    - "Spring, one season behind"
+    - "Winter, the opposite season"
+    - "None, Australia has no seasons"
   answer: 2
-  explanation: "The Northern and Southern Hemispheres have opposite seasons because of Earth's tilt. In July, the Northern Hemisphere tilts toward the sun (summer), while the Southern Hemisphere tilts away (winter). So while Americans enjoy summer in July, Australians are bundled up in winter. In January, it reverses -- winter in the US, summer in Australia."
+  explanation: "In July the northern half leans toward the sun and the southern half leans away. In January it is the other way round. The hot north of Australia has a wet and a dry season instead."
 
 - question: "Every place on Earth experiences the same four seasons with cold winters and warm summers."
   type: true-false
   answer: false
-  explanation: "Seasons vary greatly depending on where you are. Near the equator (tropical regions), it stays warm year-round and instead of summer and winter, there may be a wet season and a dry season. Near the poles, seasons are extreme -- the Arctic has months of continuous sunlight in summer and months of darkness in winter. The familiar four-season pattern with moderate differences is typical of mid-latitude regions."
+  explanation: "Near the equator it stays warm all year, and many places have a wet and a dry season. Close to the poles the sun stays up for weeks in summer and stays down for weeks in winter. Warm summers and cold winters belong to the lands in between."
 
 - question: "Why do the Northern Hemisphere and the Southern Hemisphere have opposite seasons?"
   type: short-answer
-  answer: "Because of Earth's tilt. When the Northern Hemisphere tilts toward the sun and gets more direct sunlight (summer), the Southern Hemisphere is tilted away from the sun and gets less direct sunlight (winter). Six months later, the positions reverse. Since both hemispheres cannot tilt toward the sun at the same time, their seasons are always opposite."
-  explanation: "This question ties back to the cause of seasons. Understanding opposite hemispheric seasons is strong evidence that seasons are caused by tilt, not by distance from the sun -- if distance were the cause, both hemispheres would have the same season simultaneously."
+  answer: "The Earth leans. When the north leans toward the sun it has summer, and the south leans away and has winter. Half a year later it is the other way round."
+  explanation: "If distance from the sun made the seasons, the whole Earth would have summer at the same time."
 ```
 
 ## Explainer
 
-You know that seasons are caused by Earth's tilt. Now here is a consequence of that tilt that might surprise you: **the Northern Hemisphere and Southern Hemisphere have opposite seasons**. When it is summer in the United States and Europe, it is winter in Australia and South Africa. When Canadians are shoveling snow in January, Brazilians are going to the beach.
+In January there is snow in Canada, while people go to the beach in Cape Town and the south of Australia. Cherries from Chile are ripe then too. Why?
 
-This happens because of how the tilt works. When the Northern Hemisphere tilts toward the sun (getting more direct sunlight and longer days), the Southern Hemisphere is simultaneously tilting **away** from the sun (getting less direct sunlight and shorter days). Six months later, Earth has moved to the opposite side of its orbit, and the situation reverses. The tilt cannot favor both hemispheres at the same time -- when one gets more sun, the other gets less.
+The Earth leans, and that makes the seasons. When the north leans toward the sun, it gets stronger light and longer days. The south gets less. Half a year later it is the other way round.
 
-Not every place on Earth experiences the classic four seasons. Near the **equator** -- in places like Ecuador, Kenya, and Indonesia -- the sun is always nearly overhead, so temperatures stay warm all year. These tropical regions do not have cold winters. Instead, many have a **wet season** and a **dry season**, determined by shifting wind and rain patterns. The difference between seasons at the equator is about rainfall, not temperature.
+Near the **equator**, as in Ecuador, Kenya and Indonesia, the midday sun is high in every month. So it is warm all year, though not because it is closer to the sun. Day and night are each about 12 hours. Many places have a **wet season** and a **dry season**.
 
-At the other extreme, near the **poles**, seasons are dramatic. In the Arctic and Antarctic, summer means the sun barely sets -- some places get 24 hours of daylight for weeks or months. In winter, the opposite happens: the sun barely rises, and there are months of near-total darkness. These polar extremes are the most vivid demonstration of what Earth's tilt does. The places farthest from the equator experience the biggest seasonal swings, while the equator stays relatively constant year-round.
+High mountains are still cold. Cayambe is a volcano of 5,790 meters on the equator in Ecuador. It has ice all year.
+
+Near the **poles**, the sun does not set for weeks or months in summer. In winter it stays down. At the edge of the Arctic this lasts one day. In Tromsø, in the north of Norway, it lasts about seven weeks, from 27 November to 15 January. At noon there may be a blue half-light there. At the pole the sun stays down for about half a year.
+
+The farther you are from the equator, the more the length of the day changes through the year.
+
+People plan by their own seasons. The seasons help them choose when to plant, when to have holidays and what clothes to wear.

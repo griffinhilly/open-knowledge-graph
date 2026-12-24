@@ -26,52 +26,68 @@ status: validated
 # Listening Comprehension Skills
 
 ## Core Idea
-Listening comprehension is the ability to understand spoken language. Unlike reading comprehension, which allows rereading and pausing, listening comprehension requires attending to and processing language in real-time. Young listeners develop skills including focusing attention on the speaker, identifying main ideas, remembering details, and following multi-step directions. Listening comprehension is foundational to early literacy and to learning across all subjects.
+Listening comprehension is making sense of what somebody says. Spoken words are gone as soon as they are said, so a listener holds on to them and puts them together. Good listeners also notice when something is missing or unclear, and ask. It includes keeping in mind what was said, finding what it is mostly about, acting on it and passing it on. It grows with talk and stories, and it helps later when a child reads.
 
 ## How It's Best Learned
-Provide extended read-alouds where children listen to quality texts. Ask questions during and after reading to check understanding and encourage thinking. Model active listening — making eye contact, facing the speaker, nodding. Use visual supports (pictures, props) to scaffold comprehension. Start with short texts and gradually increase length. Have children retell what they heard. Practice following directions of increasing complexity (one-step, two-step, three-step). Create classroom routines that emphasize listening.
+Read aloud and talk every day. Stop once or twice, not after every line.
+
+1. Tell a tiny story twice. The second time, change one thing, and your child shouts stop.
+2. Ask for something with a part missing: "Put the spoon in the cup," with two cups there. Wait. If your child asks which one, just answer; praise is not needed. Use nothing sharp, hot or breakable.
+3. Send a message to somebody in the next room. Your child's own words are fine if the meaning gets there. Keep it indoors and walking, on a clear floor, with no stairs or doors to the street.
+4. Sit side by side with a wall of books between you, so that in front and behind mean the same for both. Have the same few things on each side. One tells, one builds, then compare and swap. Use empty plastic cups and set the wall so it cannot fall.
+5. Later, tell a short story. A toy missed it: "What was it about, in one breath?"
+
+Give one step before two, and two before three. Pictures and things help. Take them away for a game when you want to know what the words alone did.
+
+Your child need not look at you or sit still. Some children listen better while moving or looking away.
+
+If your child is stuck, make it shorter and slower, say it again, or act it out together. If you often wonder whether your child hears you, ask about a hearing check.
 
 ## Common Misconceptions
-- Thinking that listening is passive — active listening requires effort, attention, and engagement.
-- Assuming children automatically develop listening skills — explicit instruction in listening is necessary for many children.
+- Your child takes the nearest cup when you did not say which. That is sensible. Ask, "What could you have asked me?"
+- Your child looks puzzled and waits. They have noticed. Give the words: "You can ask me, which one?"
+- Your child tells every small thing when asked what the story was about. They remember well. Ask for the one most important bit.
+- Your child brings only the last part of a message. It was a lot to hold in mind, so make it shorter.
+- Your child looks out of the window. They may be listening. Ask about what was said before deciding.
+- For you: sitting still and looking at you are manners, not proof. A quiet child may have missed it all, and a fidgety one may have it all.
 
 ## Questions
 
 ```yaml
-- question: "A teacher reads a story aloud. A child makes eye contact with the teacher, doesn't talk, and answers questions about the story afterward. What listening skill is she demonstrating?"
+- question: "A teacher reads a story aloud. Which of these best shows that a child understood it?"
   type: multiple-choice
   options:
-    - "Reading — because she understood the story"
-    - "Active listening — focusing attention, not interrupting, and processing meaning"
-    - "Memory — because she remembered details"
-    - "Speaking — because she answered questions"
-  answer: 1
-  explanation: "The child is demonstrating active listening: maintaining attention (eye contact, not talking), and understanding (answering questions). Active listening is a specific skill different from memory, reading, or speaking. It's the ability to focus on and process what a speaker is saying."
-
-- question: "Why is listening comprehension particularly challenging compared to reading comprehension?"
-  type: multiple-choice
-  options:
-    - "Spoken words are harder to understand than written words"
-    - "Listeners can reread or go back to an earlier part if they miss something, making listening easier"
-    - "Listeners cannot go back or reread — they must process language in real-time without pausing"
-    - "Speaking is always clearer than reading"
+    - "She sat very still"
+    - "She looked at the teacher the whole time the story was read"
+    - "She told a friend, in her own words, what happened and why"
+    - "She said that she liked the cover"
   answer: 2
-  explanation: "The transient nature of speech is the challenge. A reader can reread a sentence if confused. A listener hears words once and they're gone. This requires sustained attention and efficient processing. Real-time comprehension is harder than comprehension with the ability to review."
+  explanation: "Telling it in your own words shows that you made sense of it. Sitting still and looking at the speaker can be polite, but a child can do both and miss the story. Some children listen well while they move or look away."
 
-- question: "A teacher gives a three-step direction: 'First, put your crayons in the box. Then, push your chair under the table. Finally, line up at the door.' A child who successfully completes all three steps in order has demonstrated:"
+- question: "What can make listening tricky in a way that reading a page is not?"
+  type: multiple-choice
+  options:
+    - "Spoken words are always harder words than the words printed in a book"
+    - "Spoken words are gone once they are said, unless you ask to hear them again"
+    - "Nobody can listen to a long story"
+    - "Listening needs no thinking"
+  answer: 1
+  explanation: "On a page you can look back. When you listen you have to hold on to the words, or ask. For young children, understanding a story read aloud is still easier than reading it themselves."
+
+- question: "A teacher gives a three-step direction: 'First, put your crayons in the box. Then, push your chair under the table. Finally, line up at the door.' Nobody else has moved yet, and it is not the usual routine. A child who successfully completes all three steps in order has demonstrated:"
   type: multiple-choice
   options:
     - "Reading comprehension — because directions are written"
-    - "Listening comprehension and following directions — understanding the spoken instructions and executing the sequence"
+    - "Listening comprehension — understanding the spoken steps and doing them in order"
     - "Just memory — remembering instructions is different from listening"
     - "Speaking skills — because the child followed what was said"
   answer: 1
-  explanation: "Following multi-step directions requires listening comprehension (understanding the instructions) and working memory (remembering and executing the sequence). This is a practical demonstration of listening comprehension skills."
+  explanation: "Following multi-step directions requires listening comprehension (understanding the instructions) and working memory (remembering and executing the sequence). A child can also get there by copying others or out of habit, so watch for that."
 
 - question: "Using visual supports (pictures, props, objects) during read-alouds helps children's listening comprehension only if they are struggling — typically developing children don't need visual supports."
   type: true-false
   answer: false
-  explanation: "Visual supports help all learners. Pictures support comprehension for typical learners and are essential for struggling learners. Visuals anchor meaning, provide context, and scaffold understanding. Using visuals during read-alouds is a universal support that benefits everyone."
+  explanation: "Pictures and things can help many children follow a story, not only those who find it hard. They give a hint about new words and about who is who. Now and then tell a story without them, so that the words do the work."
 
 - question: "Explain why listening comprehension in early elementary is foundational to later reading comprehension, even though they use different modalities (listening vs. reading)."
   type: short-answer
@@ -81,13 +97,13 @@ Provide extended read-alouds where children listen to quality texts. Ask questio
 
 ## Explainer
 
-Before children read, they listen — to parents, teachers, peers, and the world around them. **Listening comprehension** is the ability to understand what you hear. It's foundational to all learning. In school, much instruction is delivered orally — teachers explain concepts, read aloud, give directions. A child who struggles with listening comprehension falls behind in all subjects, not just language arts.
+Before children read, they listen: at home, with friends, in class. **Listening comprehension** is understanding what you hear. Much at school is told aloud, so it helps in every subject. It can be practiced in small games and talk every day.
 
-Why is listening comprehension challenging? Because **spoken language is transient** — it disappears as soon as it's spoken. Unlike a reader who can reread a confusing sentence, a listener must process words as they flow in real-time. If your mind wanders for a moment, you miss those words permanently. This real-time requirement demands sustained attention and efficient processing.
+Listening can be tricky because **spoken language is transient**: it is gone as soon as it is spoken. A reader can look back, but a listener has to hold on to the words. If your mind wanders, you can lose the thread. A listener can also do something a reader cannot: ask the speaker. "Say it again, please" and "Which one do you mean?" are good listening.
 
 Listening comprehension includes several skills:
 
-**Focusing attention**: Making eye contact with the speaker, minimizing distractions, and directing mental attention to the message.
+**Focusing attention**: Turning your mind to what is said, and leaving other things for a moment. A quieter room and one speaker at a time help. Looking at the speaker helps some people; others listen better while looking away or moving.
 
 **Following directions**: Understanding what you're asked to do and executing it. This starts with one-step directions ("Get your shoes") and progresses to multi-step directions ("Get your shoes, put them on, and line up").
 
@@ -97,7 +113,7 @@ Listening comprehension includes several skills:
 
 **Making inferences and predictions**: Going beyond literal words to interpret meaning, much like in reading comprehension.
 
-How is listening comprehension taught? Through **read-alouds** — the teacher reads quality texts aloud while children listen. The teacher pauses to ask questions ("What do you think will happen next?"), makes predictions aloud, and connects to children's experience. Visual supports — pictures, props, illustrations — scaffold comprehension, especially for struggling learners. The teacher models active listening, showing how a good listener behaves. Over time, with many read-alouds and explicit strategy instruction, children's listening comprehension deepens.
+Listening comprehension grows through talk and **read-alouds**. An adult reads, stops now and then, asks "What do you think will happen?" and ties it to things the child knows. Pictures and things can help. Games help too: catch the change, carry a message, build what I tell you. Adults can show how to ask: "Wait, I did not get that. Which one?" It grows bit by bit.
 
 A crucial insight: listening comprehension is **not passive**. It requires active engagement — thinking about what you hear, asking questions mentally, making connections, predicting. A child sitting silently during a read-aloud might be listening, but true listening comprehension requires mental activity. Teaching children to listen actively — not just sit quietly, but think actively about meaning — is essential.
 

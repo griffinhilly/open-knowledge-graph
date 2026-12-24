@@ -31,22 +31,31 @@ status: draft
 # Characters We Love
 
 ## Core Idea
-Stories have characters -- the people, animals, or creatures the story is about. Some characters become our favorites because we care about what happens to them. We might like a character because they are brave, funny, kind, or because they feel like someone we know. Characters are who make us want to keep listening.
+Stories have characters, who the story is about. A character can be a person, an animal, a toy, a made-up creature or even a cloud that talks. Some characters become our favorites because we care about what happens to them. We might like a character because they are brave, funny, kind, or because they feel like someone we know. Characters are who make us want to keep listening.
 
 ## How It's Best Learned
-After hearing a story, talk about your favorite character and why you like them. Draw a picture of a character you love. Compare your favorite characters across different books and think about what makes them special to you.
+As characters come into the story, name them: "This is Bear. This is Mouse." After the book, ask who was in the story, then who did that. Point to pictures or use toys.
+
+Next, ask what Mouse wanted and find the page that shows it. Talk about a time a character got something wrong and what they did after. Then be the character together: walk, talk and eat like Bear.
+
+Share who you like and one thing they do. Your child may tell you theirs, or not. Any favorite is fine, a naughty one too, and so is having none. Later, ask what a character from one book would do in another book, or at your home.
+
+If your child only names the picture, ask what that one did, or go back to a page and act it out. If they cannot say why they like someone, do not press. Notice what they ask to hear again.
 
 ## Common Misconceptions
-- Thinking characters have to be human; many beloved characters are animals, toys, or made-up creatures.
-- Believing you should only like characters who are perfectly good; interesting characters sometimes make mistakes just like real people.
-- Assuming everyone will have the same favorite character; different people connect with different characters and that is perfectly fine.
+- Your child mixes up who did what. Use a toy for each character and tell that part again.
+- Your child goes by what usually happens, such as saying the lion must have won. Say, "Often, yes. What happened in this story?"
+- Your child says a character who made a mistake is bad. Ask what the character did next.
+- Your child thinks only people are characters. Ask who the story is about and who does things. An animal, a toy or a cloud can be a character.
+- Your child thinks everyone must like the same one. Tell them yours and let theirs differ.
+- Your child tells what a character looks like and not what they did. Ask what they did on this page.
 
 ## Questions
 
 ```yaml
 - question: "What are characters in a story?"
   type: multiple-choice
-  options: ["The pictures in the book", "The people, animals, or creatures the story is about", "The words on the page", "The cover of the book"]
+  options: ["The pictures in the book", "The ones the story is about", "The words on the page", "The cover of the book"]
   answer: 1
   explanation: "Characters are the people, animals, or creatures who are in the story doing things and having adventures."
 
@@ -58,13 +67,13 @@ After hearing a story, talk about your favorite character and why you like them.
 - question: "Who is your favorite character from any story? Tell why you like them."
   type: short-answer
   answer: "Example: I like [character name] because they are funny, or brave, or kind, or silly."
-  explanation: "A good answer names a character and gives a reason that shows you understand why you connected with them."
+  explanation: "Any character is a fine answer, and no reason is needed. If you want to say more, tell one thing the character does."
 
-- question: "What might make you really like a character in a story?"
+- question: "Mouse is scared of the dark, but she goes into the dark shed to find her friend. What does this show about Mouse?"
   type: multiple-choice
-  options: ["The character is perfect and never makes mistakes", "The character is brave, funny, kind, or reminds you of someone", "The character has a fancy name", "Only if the character is the main one"]
+  options: ["She is never scared", "She is brave for her friend", "She does not like her friend", "She likes the dark"]
   answer: 1
-  explanation: "We love characters because of their personality, how they act, what they say, and how they make us feel -- not because they are perfect."
+  explanation: "Mouse is scared and goes in anyway to find her friend. We get to know characters by what they do."
 
 - question: "Everyone always likes the same favorite character in a story."
   type: true-false
@@ -80,4 +89,4 @@ Some characters become our **favorites** because we care about what happens to t
 
 Here is something cool: characters do not have to be perfect. In fact, the most **interesting** characters sometimes make mistakes, feel scared, or have to learn and grow. They are like real people! A character might be stubborn at first but learn to be kind, or they might feel sad but find happiness. When characters have these feelings and make these choices, it makes them feel **real** and special to us.
 
-And different people love different characters! Maybe your best friend loves a character you do not care as much about, and you love one they do not. That is completely normal and **wonderful**. Stories have enough love to go around for every character. The characters you love most tell something about who you are and what matters to you.
+And different people love different characters! Maybe your best friend loves a character you do not care as much about, and you love one they do not. That is completely normal and **wonderful**. Stories have enough love to go around for every character. You can love a character for a big reason, a small reason or a reason you cannot explain.

@@ -1,0 +1,540 @@
+{
+ "topic": "reading-for-information",
+ "understand": {
+  "question": "start with a question; it tells you what to look for and when you are done",
+  "way": "for one fact you hunt; to understand something or to do it, you read the whole part with care",
+  "find": "headings, the contents, the index and the words under pictures lead you to the spot",
+  "says": "keep apart: what the text says, what you thought before, and what it does not say",
+  "own": "look away and say it in your own words; if you cannot, read that part again",
+  "date": "look for who wrote it and when; times, prices and rules get old",
+  "anywhere": "a bus sign, the rules of a game, a recipe or a letter from school is reading for information, too"
+ },
+ "can": {
+  "how": {
+   "claim": "recognize",
+   "does": "chooses between hunting for a fact and reading with care"
+  },
+  "page": {
+   "claim": "recognize",
+   "does": "gets the answer from the text, or sees that it is not there"
+  },
+  "hunt": {
+   "claim": "transfer",
+   "does": "answers an own question from something real"
+  },
+  "away": {
+   "claim": "explain",
+   "does": "says a part in own words with the text closed, and checks"
+  },
+  "sheet": {
+   "claim": "produce",
+   "does": "writes directions that somebody else can follow"
+  }
+ },
+ "errors": {
+  "reads-it-all-for-one-fact": {
+   "looks": "would read everything for one small fact",
+   "suggests": "careful, and slow; may not know the shortcuts",
+   "next": "ask: is the answer a number, a name or a place? where would it stand?"
+  },
+  "hunts-where-care-is-needed": {
+   "looks": "would hunt where parts belong together",
+   "suggests": "may want to be done quickly",
+   "next": "ask: what happens if you miss one step?"
+  },
+  "reads-the-wrong-line": {
+   "looks": "takes the answer from another line",
+   "suggests": "may stop at the first line that looks right",
+   "next": "ask: is this line about your day, person or step?"
+  },
+  "wrong-heading": {
+   "looks": "opens a part that does not fit",
+   "suggests": "may look for the very same word",
+   "next": "ask: what does your question belong to?"
+  },
+  "own-idea-over-the-text": {
+   "looks": "answers from what is usual, not from the text",
+   "suggests": "what we know is strong",
+   "next": "ask: what does it say here?"
+  },
+  "grabs-a-number": {
+   "looks": "takes a number from the text that means something else",
+   "suggests": "a question for a number makes one look for any number",
+   "next": "ask: a number of what?"
+  },
+  "small-fact-for-main": {
+   "looks": "takes a small fact for the main point",
+   "suggests": "may pick what is easy to picture",
+   "next": "ask: what do all the sentences lead to?"
+  },
+  "overlooks-the-date": {
+   "looks": "does not use the date",
+   "suggests": "dates are easy to read past",
+   "next": "ask: until when does it count?"
+  },
+  "does-not-match-the-text": {
+   "looks": "picks something the text does not correct or say",
+   "suggests": "may have read quickly",
+   "next": "put a finger on the words that show it"
+  },
+  "not-in-the-text": {
+   "looks": "picks something the text does not say",
+   "suggests": "may be filling a gap with own ideas",
+   "next": "ask: which words say so?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "hunt-or-read",
+   "can": "how",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "how",
+    "groups": {
+     "f": "hunt for one fact",
+     "c": "read the whole part with care"
+    },
+    "items": [
+     {
+      "t": "What time does the pool open on Sunday?",
+      "g": "f",
+      "e": {
+       "c": "reads-it-all-for-one-fact"
+      }
+     },
+     {
+      "t": "How do I put this shelf together?",
+      "g": "c",
+      "e": {
+       "f": "hunts-where-care-is-needed"
+      }
+     },
+     {
+      "t": "On which page is the photo of the owl?",
+      "g": "f",
+      "e": {
+       "c": "reads-it-all-for-one-fact"
+      }
+     },
+     {
+      "t": "Why did the old bridge fall?",
+      "g": "c",
+      "e": {
+       "f": "hunts-where-care-is-needed"
+      }
+     },
+     {
+      "t": "How much is a bus ticket?",
+      "g": "f",
+      "e": {
+       "c": "reads-it-all-for-one-fact"
+      }
+     },
+     {
+      "t": "What are the rules of this new game?",
+      "g": "c",
+      "e": {
+       "f": "hunts-where-care-is-needed"
+      }
+     },
+     {
+      "t": "Who won the boat race last year?",
+      "g": "f",
+      "e": {
+       "c": "reads-it-all-for-one-fact"
+      }
+     },
+     {
+      "t": "How does a bee find its way home?",
+      "g": "c",
+      "e": {
+       "f": "hunts-where-care-is-needed"
+      }
+     },
+     {
+      "t": "In which year was the bridge built?",
+      "g": "f",
+      "e": {
+       "c": "reads-it-all-for-one-fact"
+      }
+     },
+     {
+      "t": "Which of these two bikes suits me better?",
+      "g": "c",
+      "e": {
+       "f": "hunts-where-care-is-needed"
+      }
+     },
+     {
+      "t": "How tall is this kind of tree?",
+      "g": "f",
+      "e": {
+       "c": "reads-it-all-for-one-fact"
+      }
+     },
+     {
+      "t": "How do I look after a rabbit?",
+      "g": "c",
+      "e": {
+       "f": "hunts-where-care-is-needed"
+      }
+     },
+     {
+      "t": "On which shelf are the maps?",
+      "g": "f",
+      "e": {
+       "c": "reads-it-all-for-one-fact"
+      }
+     },
+     {
+      "t": "Who is for the new road, who is against it, and why?",
+      "g": "c",
+      "e": {
+       "f": "hunts-where-care-is-needed"
+      }
+     },
+     {
+      "t": "What is the capital of Peru?",
+      "g": "f",
+      "e": {
+       "c": "reads-it-all-for-one-fact"
+      }
+     },
+     {
+      "t": "What must I do before, during and after the trip?",
+      "g": "c",
+      "e": {
+       "f": "hunts-where-care-is-needed"
+      }
+     },
+     {
+      "t": "When does the last train leave?",
+      "g": "f",
+      "e": {
+       "c": "reads-it-all-for-one-fact"
+      }
+     },
+     {
+      "t": "What went wrong in this test, step by step?",
+      "g": "c",
+      "e": {
+       "f": "hunts-where-care-is-needed"
+      }
+     },
+     {
+      "t": "How many legs does a crab have?",
+      "g": "f",
+      "e": {
+       "c": "reads-it-all-for-one-fact"
+      }
+     },
+     {
+      "t": "When must I water this plant, and when not?",
+      "g": "c",
+      "e": {
+       "f": "hunts-where-care-is-needed"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-it-say",
+   "can": "page",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "page",
+    "items": [
+     {
+      "id": "pool",
+      "show": "POOL. Open every day from 9 to 6. On Sunday open from 11 to 4. Closed during thunder.",
+      "a": "no, it opens at 11",
+      "no": {
+       "yes, it has been open since 9": "reads-the-wrong-line",
+       "no, it stays closed on Sunday": "not-in-the-text"
+      }
+     },
+     {
+      "id": "owls",
+      "show": "A book on owls has these headings: What Owls Eat. Where Owls Nest. How Owls Hear. Owls in Old Tales.",
+      "a": "Where Owls Nest",
+      "no": {
+       "What Owls Eat": "wrong-heading",
+       "Owls in Old Tales": "wrong-heading"
+      }
+     },
+     {
+      "id": "cards",
+      "show": "Each player gets five cards. The oldest player begins. Whoever draws a star misses a turn. Lea is 7, Tom is 9 and Kim is 8.",
+      "a": "Tom",
+      "no": {
+       "Lea": "own-idea-over-the-text",
+       "Kim": "reads-the-wrong-line"
+      }
+     },
+     {
+      "id": "boat",
+      "show": "HARBOR TOUR. Boats leave at 10 and at 2. The trip takes 90 minutes. Dogs are welcome.",
+      "a": "it does not say",
+      "no": {
+       "90 dollars": "grabs-a-number",
+       "10 dollars for each person": "grabs-a-number"
+      }
+     },
+     {
+      "id": "penguin",
+      "show": "The little penguin is about 13 inches tall. It lives on the coasts of Australia and New Zealand and nests in burrows on the shore.",
+      "a": "all penguins live on ice",
+      "no": {
+       "penguins are birds": "does-not-match-the-text",
+       "some penguins are very small": "does-not-match-the-text"
+      }
+     },
+     {
+      "id": "bees",
+      "show": "A bee flies from flower to flower. Yellow dust sticks to her and rubs off on the next one. Without this, many plants would make no fruit.",
+      "a": "how bees help plants",
+      "no": {
+       "which color dust has": "small-fact-for-main",
+       "how bees make honey": "not-in-the-text"
+      }
+     },
+     {
+      "id": "bus",
+      "show": "BUS 4. Leaves at 8:10 and at 9:10. Valid until June 30. Today is July 5.",
+      "a": "look for a newer timetable",
+      "no": {
+       "be at the stop at 8:10 as always": "overlooks-the-date",
+       "take bus 5 in its place": "not-in-the-text"
+      }
+     },
+     {
+      "id": "lock",
+      "show": "The canal has a lock. It is a chamber with a gate at each end. Water runs in, and the ship inside is lifted.",
+      "a": "a chamber that lifts ships",
+      "no": {
+       "a thing that a key opens": "own-idea-over-the-text",
+       "a ship with a gate at each end": "does-not-match-the-text"
+      }
+     },
+     {
+      "id": "stool",
+      "show": "1 Glue the legs in. 2 Wait an hour. 3 Turn the stool over. Ola glued the legs and turned it over at once. A leg fell off.",
+      "a": "waiting an hour",
+      "no": {
+       "gluing in the legs": "reads-the-wrong-line",
+       "turning it over": "reads-the-wrong-line"
+      }
+     },
+     {
+      "id": "photo",
+      "show": "Under a photo stands: The old bridge in 1910, two years before it fell.",
+      "a": "in 1912",
+      "no": {
+       "in 1910": "grabs-a-number",
+       "two years ago": "grabs-a-number"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-real-question",
+   "can": "hunt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "what": [
+      "a leaflet, a letter or a sign with times on it",
+      "the rules of a game",
+      "a food package and a recipe",
+      "a book of facts, or one page about an animal or a machine that you find together"
+     ]
+    }
+   },
+   "materials": "{what}, paper and pencil",
+   "setup": "child thinks of one question that this could answer, one that child really wants to know | write it down, and beside it: what I think now",
+   "ask": "ask: where would the answer stand? | child looks at headings, pictures, big letters and numbers first, and only then reads that part | write the answer and where it stands | ask: was it what you thought? | what does it not tell you? where could you look for that?",
+   "watch": [
+    {
+     "see": "goes to the right spot and checks it",
+     "means": "may be reading with a question in mind",
+     "next": "child asks you a question that you have to find in it"
+    },
+    {
+     "see": "reads from the top to the bottom",
+     "means": "works too, and takes longer",
+     "next": "ask: which big word is near to your question?"
+    },
+    {
+     "see": "it is not there",
+     "means": "a real finding",
+     "next": "say so in the notes, and choose the next place to look"
+    },
+    {
+     "see": "reading is slow",
+     "means": "the hunt is still the child’s",
+     "next": "child points to the part, you read it aloud"
+    }
+   ],
+   "safety": "online: you search and sit beside your child; no names or addresses typed in"
+  },
+  {
+   "id": "close-it-and-say-it",
+   "can": "away",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "A ship cannot sail up a hill, but a lock can lift it. A lock is a chamber with a gate at each end. The ship goes in at the low end, and the gate shuts behind it. Water runs in from above and lifts the ship. Then the upper gate opens.",
+      "main": "a chamber with two gates; water runs in and lifts the ship"
+     },
+     {
+      "text": "The smallest penguin is about 13 inches tall. It is called the little penguin, or the fairy penguin. It lives on coasts in Australia and New Zealand. By day it looks for food in the sea. At dusk it comes back to its burrow on the shore.",
+      "main": "very small; coasts of Australia and New Zealand; at sea by day, in a burrow on the shore from dusk"
+     },
+     {
+      "text": "Bees carry more than they mean to. In a flower, yellow dust called pollen sticks to their hair. In the next flower some of it rubs off. That is how many plants can make seeds and fruit.",
+      "main": "pollen sticks to bees and rubs off in the next flower; many plants need that for seeds and fruit"
+     }
+    ]
+   },
+   "materials": "none; paper if you read it from there",
+   "setup": "read aloud, or write it down for child to read: {text}",
+   "ask": "turn the paper over | child tells what it said, in own words, as if to somebody who missed it | then look again: is anything wrong? is something important missing? | ask: which part surprised you? | which part did you know before, and is it in the text or only in your head? | the main points: {main}",
+   "watch": [
+    {
+     "see": "says the main points in own words and checks",
+     "means": "may have understood, not only read",
+     "next": "child asks two questions that the text does not answer"
+    },
+    {
+     "see": "says it word for word",
+     "means": "a good memory; it may not be clear yet",
+     "next": "ask: how would you tell that to somebody of five?"
+    },
+    {
+     "see": "adds things that are not there",
+     "means": "may come from what child knows",
+     "next": "ask: did it say so, or did you know that?"
+    },
+    {
+     "see": "remembers one funny thing",
+     "means": "a start",
+     "next": "read it once more with one question: how does it work?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "follow-my-sheet",
+   "can": "sheet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "a sheet of paper for folding",
+      "task": "how to fold a paper hat or a paper boat"
+     },
+     {
+      "things": "a shoe with laces",
+      "task": "how to tie a bow"
+     },
+     {
+      "things": "a jacket on a hook",
+      "task": "how to put on a jacket, down to the zipper"
+     },
+     {
+      "things": "a deck of cards",
+      "task": "how to play a card game that your child knows well"
+     }
+    ]
+   },
+   "materials": "paper and pencil, and {things}",
+   "setup": "child writes or tells directions for somebody who has never done it: {task}",
+   "ask": "child gives it a title, a list of what you need, and steps with numbers | then you do just what is written, no more, and stop where it is not clear | child watches, and mends the sheet | try again | ask: what did you know that the reader could not know? | ask: where else have you seen steps with numbers?",
+   "watch": [
+    {
+     "see": "mends the step that failed",
+     "means": "may be thinking of the reader",
+     "next": "give the sheet to somebody else"
+    },
+    {
+     "see": "says: but you know that!",
+     "means": "just what this shows",
+     "next": "say: I do; somebody from the moon would not"
+    },
+    {
+     "see": "one long sentence",
+     "means": "all in there; now cut it up",
+     "next": "ask: what do I do with my hands right now?"
+    },
+    {
+     "see": "writing is hard",
+     "means": "the steps are the point",
+     "next": "child says them, you write; or child draws them"
+    }
+   ],
+   "safety": "only tasks without heat, blades, electricity or cleaners"
+  }
+ ],
+ "left_out": {
+  "names of the parts of a page": "text-features covers them",
+  "is a true book always right": "fiction-vs-nonfiction covers it",
+  "fast reading": "speed is not the aim"
+ },
+ "sources": [
+  "https://scholarworks.boisestate.edu/literacy_facpubs/57",
+  "https://www.edutopia.org/article/teaching-nonfiction-text-elementary/",
+  "https://en.wikipedia.org/wiki/Little_penguin"
+ ],
+ "lines": {
+  "how": "you have this question. how do you read to answer it?",
+  "how.f": "the answer is one small fact, such as a number, a name or a place; find the right spot with headings or the index, and check that line",
+  "how.c": "the answer is made of several parts that belong together; if you jump, you miss one",
+  "page.pool": "it is Sunday, ten in the morning. is the pool open?",
+  "page.pool.why": "the first line is for every day, but Sunday has a line of its own",
+  "page.owls": "do owls ever raise their young in a barn? which part do you open?",
+  "page.owls.why": "raising young goes with nests; the heading does not use your word, so think of what belongs together",
+  "page.cards": "who begins?",
+  "page.cards.why": "here the oldest begins; in many games it is the youngest, but these rules say something else",
+  "page.boat": "how much does the tour cost?",
+  "page.boat.why": "10 is a time and 90 are minutes; there is no price here, so you have to ask or look in another place",
+  "page.penguin": "which idea does this text correct?",
+  "page.penguin.why": "these penguins live on coasts and nest in burrows; the text can change what we thought",
+  "page.bees": "what is this part mostly about?",
+  "page.bees.why": "every sentence leads to the plants and their fruit; the color is a small fact",
+  "page.bus": "what is the best thing to do?",
+  "page.bus.why": "it was right until June 30; now the times may be different",
+  "page.lock": "what is a lock here?",
+  "page.lock.why": "you know another kind of lock, but the text says what it means here",
+  "page.stool": "what did Ola skip?",
+  "page.stool.why": "step 2 is missing; in directions each step has a reason",
+  "page.photo": "when did the bridge fall?",
+  "page.photo.why": "the photo is from 1910, and it fell two years after that; the words under a picture can hold the answer"
+ }
+}

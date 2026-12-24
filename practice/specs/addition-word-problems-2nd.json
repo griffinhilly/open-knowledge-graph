@@ -1,0 +1,585 @@
+{
+ "topic": "addition-word-problems-2nd",
+ "understand": {
+  "story": "the story decides, not one word: more can mean plus or minus",
+  "kinds": "adding fits when parts are put together, when more comes, when we look for the larger amount, and when we look for what was there before",
+  "needless": "not every number in a story is needed",
+  "check": "the answer goes back into the story"
+ },
+ "can": {
+  "choose": {
+   "claim": "recognize",
+   "does": "chooses the sum that fits a story with two-digit numbers"
+  },
+  "solve": {
+   "claim": "produce",
+   "does": "finds the number asked for"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains why the same words can ask for plus or minus"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes a story of a given kind"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "solves a real question and checks it"
+  }
+ },
+ "errors": {
+  "follows-the-word": {
+   "looks": "does the sum that one word seems to ask for",
+   "suggests": "may go by a word such as more or left and not by the story",
+   "next": "draw the story as bars: which part is not known?"
+  },
+  "other-way-round": {
+   "looks": "does the other sum",
+   "suggests": "may not have followed what happens in the story",
+   "next": "tell the story in your own words: do we look for all, a part, or a difference?"
+  },
+  "one-off": {
+   "looks": "one too many or one too few",
+   "suggests": "may have the right sum and a slip in counting",
+   "next": "count it again with drawn dots"
+  },
+  "repeats-a-number": {
+   "looks": "gives a number from the story",
+   "suggests": "may not have caught the question",
+   "next": "read only the question again"
+  },
+  "small-first": {
+   "looks": "takes the larger number from the smaller",
+   "suggests": "may mix up the order of a minus, or guess",
+   "next": "act the story out with small numbers; ask: does anything go away? what do we start from?"
+  },
+  "uses-every-number": {
+   "looks": "puts in a number that the question does not need",
+   "suggests": "may think every number must be used",
+   "next": "ask of each number: does the question need it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-sum-fits",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "fits",
+    "items": [
+     {
+      "id": "cards",
+      "show": "Jake has 34 cards. He has 11 more cards than Sam. How many cards does Sam have?",
+      "a": "34 − 11",
+      "no": {
+       "34 + 11": "follows-the-word",
+       "11 − 34": "small-first"
+      }
+     },
+     {
+      "id": "pens",
+      "show": "Sam has 23 pens. Jake has 11 more pens than Sam. How many pens does Jake have?",
+      "a": "23 + 11",
+      "no": {
+       "23 − 11": "other-way-round",
+       "11 − 23": "small-first"
+      }
+     },
+     {
+      "id": "birds",
+      "show": "15 birds fly away. 27 birds are left in the tree. How many birds were in the tree at first?",
+      "a": "27 + 15",
+      "no": {
+       "27 − 15": "follows-the-word",
+       "15 − 27": "small-first"
+      }
+     },
+     {
+      "id": "bus",
+      "show": "There are 42 people on a bus. 18 of them get off. How many people are left on the bus?",
+      "a": "42 − 18",
+      "no": {
+       "42 + 18": "other-way-round",
+       "18 − 42": "small-first"
+      }
+     },
+     {
+      "id": "books",
+      "show": "Rosa has read 26 pages. She wants to read 60 pages altogether. How many more pages will she read?",
+      "a": "60 − 26",
+      "no": {
+       "60 + 26": "follows-the-word",
+       "26 − 60": "small-first"
+      }
+     },
+     {
+      "id": "shells",
+      "show": "Omar has 28 shells. He has 14 fewer shells than Lina. How many shells does Lina have?",
+      "a": "28 + 14",
+      "no": {
+       "28 − 14": "follows-the-word",
+       "14 − 28": "small-first"
+      }
+     },
+     {
+      "id": "apples",
+      "show": "A box has 36 red apples and 25 green apples. It costs 12 dollars. How many apples are in the box?",
+      "a": "36 + 25",
+      "no": {
+       "36 − 25": "other-way-round",
+       "36 + 25 + 12": "uses-every-number"
+      }
+     },
+     {
+      "id": "rope",
+      "show": "A rope is 52 feet long. Another rope is 37 feet long. How many feet longer is the first rope?",
+      "a": "52 − 37",
+      "no": {
+       "52 + 37": "follows-the-word",
+       "37 − 52": "small-first"
+      }
+     },
+     {
+      "id": "stickers",
+      "show": "Mia had 19 stickers. She got more from a friend. Now she has 45. How many did she get?",
+      "a": "45 − 19",
+      "no": {
+       "45 + 19": "follows-the-word",
+       "19 − 45": "small-first"
+      }
+     },
+     {
+      "id": "marbles",
+      "show": "Ben gives 16 marbles to Ana. Now Ben has 38 marbles left. How many did Ben have before?",
+      "a": "38 + 16",
+      "no": {
+       "38 − 16": "follows-the-word",
+       "16 − 38": "small-first"
+      }
+     },
+     {
+      "id": "class",
+      "show": "24 children are in one room and 22 in the next. 9 children wear a hat. How many children are there?",
+      "a": "24 + 22",
+      "no": {
+       "24 − 22": "other-way-round",
+       "24 + 22 + 9": "uses-every-number"
+      }
+     },
+     {
+      "id": "farm",
+      "show": "There are 48 animals on a farm. 29 are sheep and the rest are goats. How many goats are there?",
+      "a": "48 − 29",
+      "no": {
+       "48 + 29": "other-way-round",
+       "29 − 48": "small-first"
+      }
+     },
+     {
+      "id": "steps",
+      "show": "Leo walks 35 steps to the gate and then 46 steps to the shop. How many steps does he walk?",
+      "a": "35 + 46",
+      "no": {
+       "46 − 35": "other-way-round",
+       "35 − 46": "small-first"
+      }
+     },
+     {
+      "id": "seats",
+      "show": "A hall has 80 seats. 53 people sit down, one on each seat. How many seats stay empty?",
+      "a": "80 − 53",
+      "no": {
+       "80 + 53": "other-way-round",
+       "53 − 80": "small-first"
+      }
+     },
+     {
+      "id": "coins",
+      "show": "Ana has 31 coins. That is 17 fewer than Sam has. How many coins does Sam have?",
+      "a": "31 + 17",
+      "no": {
+       "31 − 17": "follows-the-word",
+       "17 − 31": "small-first"
+      }
+     },
+     {
+      "id": "height",
+      "show": "A bush is 41 inches tall. It is 13 inches taller than a flower. How tall is the flower?",
+      "a": "41 − 13",
+      "no": {
+       "41 + 13": "follows-the-word",
+       "13 − 41": "small-first"
+      }
+     },
+     {
+      "id": "fewer",
+      "show": "Lina has 45 shells. Omar has 12 fewer shells than Lina. How many shells does Omar have?",
+      "a": "45 − 12",
+      "no": {
+       "45 + 12": "other-way-round",
+       "12 − 45": "small-first"
+      }
+     },
+     {
+      "id": "wall",
+      "show": "A fence is 35 inches tall. A wall is 14 inches taller than the fence. How tall is the wall?",
+      "a": "35 + 14",
+      "no": {
+       "35 − 14": "other-way-round",
+       "14 − 35": "small-first"
+      }
+     },
+     {
+      "id": "stamps",
+      "show": "Leo has 52 stamps. He gives 17 of them away. How many stamps does he have left?",
+      "a": "52 − 17",
+      "no": {
+       "52 + 17": "other-way-round",
+       "17 − 52": "small-first"
+      }
+     },
+     {
+      "id": "cars",
+      "show": "28 cars are parked. 16 more cars drive in and park. How many cars are parked now?",
+      "a": "28 + 16",
+      "no": {
+       "28 − 16": "other-way-round",
+       "16 − 28": "small-first"
+      }
+     },
+     {
+      "id": "ribbon",
+      "show": "A ribbon is 64 inches long. A string is 25 inches shorter than the ribbon. How long is the string?",
+      "a": "64 − 25",
+      "no": {
+       "64 + 25": "other-way-round",
+       "25 − 64": "small-first"
+      }
+     },
+     {
+      "id": "beads",
+      "show": "Mia has 37 beads. She finds 24 more beads. How many beads does she have now?",
+      "a": "37 + 24",
+      "no": {
+       "37 − 24": "other-way-round",
+       "24 − 37": "small-first"
+      }
+     },
+     {
+      "id": "paper",
+      "show": "A pack has 70 sheets of paper. 43 sheets are used. How many sheets are left?",
+      "a": "70 − 43",
+      "no": {
+       "70 + 43": "other-way-round",
+       "43 − 70": "small-first"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "hear-it-work-it-out",
+   "can": "solve",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "storySum",
+   "params": {
+    "max": 80,
+    "only": [
+     "both-whole",
+     "compare-bigger",
+     "gave-start",
+     "compare-bigger-turned",
+     "away-middle",
+     "compare-fewer",
+     "compare-smaller",
+     "one-each",
+     "join-middle",
+     "join-start",
+     "both-part",
+     "compare-more",
+     "compare-smaller-turned"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "two-stories-with-more",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "A": "Sam",
+      "B": "Jake",
+      "a": 23,
+      "b": 34,
+      "d": 11,
+      "th": "cards",
+      "big": 45
+     },
+     {
+      "A": "Lina",
+      "B": "Omar",
+      "a": 35,
+      "b": 49,
+      "d": 14,
+      "th": "shells",
+      "big": 63
+     },
+     {
+      "A": "Rosa",
+      "B": "Ben",
+      "a": 42,
+      "b": 58,
+      "d": 16,
+      "th": "stamps",
+      "big": 74
+     },
+     {
+      "A": "Ana",
+      "B": "Leo",
+      "a": 27,
+      "b": 52,
+      "d": 25,
+      "th": "beads",
+      "big": 77
+     },
+     {
+      "A": "Mia",
+      "B": "Sam",
+      "a": 56,
+      "b": 74,
+      "d": 18,
+      "th": "stickers",
+      "big": 92
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write or read out two stories | one: {A} has {a} {th}. {B} has {d} more than {A}. How many does {B} have? | two: {B} has {b} {th}. {B} has {d} more than {A}. How many does {A} have?",
+   "ask": "ask: what is the same in the two stories? what is not? | child draws two bars for each story, one for each person, and puts a question mark on the part that is not known | ask: which sum fits each one? why not the same? | answer: one: {a} + {d} = {b} | two: {b} − {d} = {a} | {B} has the longer bar both times",
+   "watch": [
+    {
+     "see": "draws the longer bar for {B} both times, then chooses",
+     "means": "may go by the story and not by the word more",
+     "next": "ask: can you say story two with the word fewer?"
+    },
+    {
+     "see": "adds in story two and says {big}",
+     "means": "may take more as a sign to add",
+     "next": "ask: who has more, {A} or {B}? can {A} have {big}?"
+    },
+    {
+     "see": "draws two bars of the same length",
+     "means": "may not have caught who has more",
+     "next": "read only the sentence with more: whose bar is longer?"
+    },
+    {
+     "see": "solves both without drawing",
+     "means": "right | no need to draw",
+     "next": "ask: how would you show it to someone who added both times?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "same-sum-another-kind-of-story",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "two amounts are there from the start and are put together",
+      "ex": "27 red beads and 36 blue beads. How many beads?"
+     },
+     {
+      "k": "something is there and more comes",
+      "ex": "36 people are in the hall. 27 more come in. How many are there now?"
+     },
+     {
+      "k": "one has more than the other, and we look for the larger amount",
+      "ex": "Ana has 36 stamps. Ben has 27 more than Ana. How many does Ben have?"
+     },
+     {
+      "k": "something went away, and we look for what was there before",
+      "ex": "27 pages are torn out. 36 are left. How many were there?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write 36 + 27",
+   "ask": "say: write or tell a story that this sum answers. In this story {k} | end with a question | then ask: what is the answer? does it fit your story? | then try one with a number in it that nobody needs | answer: 63 | an example: {ex}",
+   "watch": [
+    {
+     "see": "a story of the kind you asked for, with a question",
+     "means": "may know this kind of story",
+     "next": "take turns: you tell one, your child says which kind it is"
+    },
+    {
+     "see": "a good story of another kind",
+     "means": "right for the sum | the kinds are easy to mix up",
+     "next": "ask: what happens in your story? then try the other kind"
+    },
+    {
+     "see": "a story that needs 36 − 27",
+     "means": "may have thought of the difference",
+     "next": "draw it: does the answer come out larger or smaller than 36?"
+    },
+    {
+     "see": "a story that gives the answer away",
+     "means": "easy to do",
+     "next": "ask: which number should I find out?"
+    },
+    {
+     "see": "gets 53",
+     "means": "may leave out the ten that 6 and 7 make",
+     "next": "add 6 and 7 first: how many?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-real-question-with-two-digits",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "a book with page numbers",
+      "q": "you are on one page and read on for as many pages as you choose, between 15 and 40: which page then?",
+      "h": "go back to the page where you began and count on page by page: do you land on the page you said?",
+      "dm": "the numbers here are exact, so there is a slip in one of the two",
+      "dn": "work out both again, tens first"
+     },
+     {
+      "k": "a clock or a timer, and something to do",
+      "q": "you do one thing for as many minutes as you choose, between 15 and 40, and then another: how many minutes altogether?",
+      "h": "add the parts another way: tens first, or ones first",
+      "dm": "the numbers here are exact, so there is a slip in one of the two",
+      "dn": "work out both again, tens first"
+     },
+     {
+      "k": "a tape measure or ruler, and two light things between 10 and 40 inches long, such as trays, boxes or cushions",
+      "q": "you measure two things and lay them end to end: how long are they together?",
+      "h": "lay them end to end and measure both in one go: is it close?",
+      "dm": "steps and measuring are never quite the same twice",
+      "dn": "ask: is it close enough? why is it not the same?"
+     },
+     {
+      "k": "a hallway or a path to walk along",
+      "q": "you count your steps to one place and then on to another: how many is that?",
+      "h": "walk it again and count right through: is it close?",
+      "dm": "steps and measuring are never quite the same twice",
+      "dn": "ask: is it close enough? why is it not the same?"
+     }
+    ]
+   },
+   "materials": "{k} | paper and pencil",
+   "setup": "choose together what to do, so that both numbers have two digits",
+   "ask": "tell: {q} | ask: what do we know? what do we want to find out? which sum fits? | child works it out | check: {h}",
+   "watch": [
+    {
+     "see": "says what is asked, chooses the sum, checks it",
+     "means": "may use the steps on a real question",
+     "next": "ask: what question about the same numbers would need minus?"
+    },
+    {
+     "see": "works it out and stops",
+     "means": "may take the number as the end",
+     "next": "ask: can that be? how could we find out?"
+    },
+    {
+     "see": "the check gives a different number",
+     "means": "{dm}",
+     "next": "{dn}"
+    },
+    {
+     "see": "adds the digits without looking at tens and ones",
+     "means": "may need help with the adding, not with the story",
+     "next": "write one number under the other, ones under ones"
+    }
+   ],
+   "safety": "walking: a clear floor or path, away from traffic | things to measure: light ones, on the floor or a table; no furniture is moved"
+  }
+ ],
+ "left_out": {
+  "small numbers": "addition-subtraction-word-problems",
+  "equal groups and sharing": "later topic",
+  "two steps": "later topic"
+ },
+ "sources": [
+  "https://irrc.education.uiowa.edu/node/2496"
+ ],
+ "lines": {
+  "fits.cards": "Which sum fits the story?",
+  "fits.cards.why": "Jake has more, so Sam has fewer; take the 11 off",
+  "fits.pens": "Which sum fits the story?",
+  "fits.pens.why": "Jake has as many as Sam and 11 on top",
+  "fits.birds": "Which sum fits the story?",
+  "fits.birds.why": "the birds that left and the birds that stayed make all of them",
+  "fits.bus": "Which sum fits the story?",
+  "fits.bus.why": "42 is everybody; 18 go, the rest stay",
+  "fits.books": "Which sum fits the story?",
+  "fits.books.why": "60 is all the pages; 26 are done, the rest is still to come",
+  "fits.shells": "Which sum fits the story?",
+  "fits.shells.why": "Lina has more than Omar: as many as Omar and 14 on top",
+  "fits.apples": "Which sum fits the story?",
+  "fits.apples.why": "red and green together are all the apples; the price does not count apples",
+  "fits.rope": "Which sum fits the story?",
+  "fits.rope.why": "how much longer is the difference between the two ropes",
+  "fits.stickers": "Which sum fits the story?",
+  "fits.stickers.why": "45 is all she has now; 19 were there before, the rest is new",
+  "fits.marbles": "Which sum fits the story?",
+  "fits.marbles.why": "the marbles given away and the marbles left make all of them",
+  "fits.class": "Which sum fits the story?",
+  "fits.class.why": "both rooms together; the hats do not change how many children there are",
+  "fits.farm": "Which sum fits the story?",
+  "fits.farm.why": "48 is all the animals; take off the sheep, the goats are left",
+  "fits.steps": "Which sum fits the story?",
+  "fits.steps.why": "both parts of the walk together",
+  "fits.seats": "Which sum fits the story?",
+  "fits.seats.why": "80 is all the seats; 53 are taken, the rest is empty",
+  "fits.coins": "Which sum fits the story?",
+  "fits.coins.why": "Sam has more than Ana: as many as Ana and 17 on top",
+  "fits.height": "Which sum fits the story?",
+  "fits.height.why": "the bush is taller, so the flower is shorter; take 13 off",
+  "fits.fewer": "Which sum fits the story?",
+  "fits.fewer.why": "Omar has fewer than Lina; take 12 off 45",
+  "fits.wall": "Which sum fits the story?",
+  "fits.wall.why": "the wall is as tall as the fence and 14 inches on top",
+  "fits.stamps": "Which sum fits the story?",
+  "fits.stamps.why": "52 is all the stamps; 17 go, the rest stay",
+  "fits.cars": "Which sum fits the story?",
+  "fits.cars.why": "the cars that were there and the cars that came are all parked",
+  "fits.ribbon": "Which sum fits the story?",
+  "fits.ribbon.why": "the string is shorter than the ribbon; take 25 off 64",
+  "fits.beads": "Which sum fits the story?",
+  "fits.beads.why": "the beads she had and the beads she found are all hers",
+  "fits.paper": "Which sum fits the story?",
+  "fits.paper.why": "70 is the whole pack; 43 are used, the rest is left"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "healthy-friendships",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Friends who respect each other, help each other and can argue without being cruel\"",
+   "new": "    - \"Friends who respect and help each other and argue without cruelty\"",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

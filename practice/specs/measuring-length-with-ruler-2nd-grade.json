@@ -1,0 +1,396 @@
+{
+ "topic": "measuring-length-with-ruler-2nd-grade",
+ "understand": {
+  "units": "an inch is longer than a centimeter: 1 inch is about 2 and a half centimeters; both are right, countries differ",
+  "number": "the same thing has a bigger number in centimeters",
+  "span": "end mark minus start mark gives the length, wherever it starts",
+  "between": "most things end between two marks: say the nearer whole number, or that it is about halfway",
+  "again": "longer than the ruler: mark the end, move the 0 there, add the pieces"
+ },
+ "can": {
+  "unit": {
+   "claim": "recognize",
+   "does": "tells from a size which unit was used"
+  },
+  "span": {
+   "claim": "produce",
+   "does": "finds a length that starts anywhere on the ruler"
+  },
+  "both": {
+   "claim": "explain",
+   "does": "predicts how the number changes with the other unit"
+  },
+  "between": {
+   "claim": "produce",
+   "does": "reports a length that ends between two marks"
+  },
+  "long": {
+   "claim": "transfer",
+   "does": "measures something longer than the ruler"
+  }
+ },
+ "errors": {
+  "reads-only-the-end": {
+   "looks": "types the number where the bar ends, though it does not start at 0",
+   "suggests": "may read one end only",
+   "next": "ask: where does it start? count the steps from there"
+  },
+  "counts-the-marks": {
+   "looks": "one too many",
+   "suggests": "may count the marks, with the first mark as one",
+   "next": "slide a finger from mark to mark: one step, two steps"
+  },
+  "one-off": {
+   "looks": "one too few",
+   "suggests": "may have lost a step, or typed the wrong key",
+   "next": "count again, one hop for each space"
+  },
+  "mixes-the-two-units": {
+   "looks": "takes the other unit",
+   "suggests": "may not have a picture of the two units yet, or tapped too fast",
+   "next": "an inch is about as wide as a quarter; a centimeter is less than half of that"
+  }
+ },
+ "lines": {
+  "unit": "which unit is missing after the number?",
+  "unit.in": "in centimeters the number would be about two and a half times as big",
+  "unit.cm": "in inches the number would be less than half as big"
+ },
+ "tasks": [
+  {
+   "id": "inches-or-centimeters",
+   "can": "unit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "unit",
+    "groups": {
+     "in": "inches",
+     "cm": "centimeters"
+    },
+    "items": [
+     {
+      "t": "A new pencil: about 7 and a half",
+      "g": "in",
+      "e": {
+       "cm": "mixes-the-two-units"
+      }
+     },
+     {
+      "t": "A new pencil: about 19",
+      "g": "cm",
+      "e": {
+       "in": "mixes-the-two-units"
+      }
+     },
+     {
+      "t": "Letter paper, long side: 11",
+      "g": "in",
+      "e": {
+       "cm": "mixes-the-two-units"
+      }
+     },
+     {
+      "t": "Letter paper, long side: about 28",
+      "g": "cm",
+      "e": {
+       "in": "mixes-the-two-units"
+      }
+     },
+     {
+      "t": "A dollar bill, long side: about 6",
+      "g": "in",
+      "e": {
+       "cm": "mixes-the-two-units"
+      }
+     },
+     {
+      "t": "A dollar bill, long side: about 16",
+      "g": "cm",
+      "e": {
+       "in": "mixes-the-two-units"
+      }
+     },
+     {
+      "t": "A quarter, straight across: about 1",
+      "g": "in",
+      "e": {
+       "cm": "mixes-the-two-units"
+      }
+     },
+     {
+      "t": "A quarter, straight across: about 2 and a half",
+      "g": "cm",
+      "e": {
+       "in": "mixes-the-two-units"
+      }
+     },
+     {
+      "t": "A door, from floor to top: about 80",
+      "g": "in",
+      "e": {
+       "cm": "mixes-the-two-units"
+      }
+     },
+     {
+      "t": "A door, from floor to top: about 200",
+      "g": "cm",
+      "e": {
+       "in": "mixes-the-two-units"
+      }
+     },
+     {
+      "t": "An AA battery: about 2",
+      "g": "in",
+      "e": {
+       "cm": "mixes-the-two-units"
+      }
+     },
+     {
+      "t": "An AA battery: about 5",
+      "g": "cm",
+      "e": {
+       "in": "mixes-the-two-units"
+      }
+     },
+     {
+      "t": "A credit card, long side: about 3 and a third",
+      "g": "in",
+      "e": {
+       "cm": "mixes-the-two-units"
+      }
+     },
+     {
+      "t": "A credit card, long side: about 8 and a half",
+      "g": "cm",
+      "e": {
+       "in": "mixes-the-two-units"
+      }
+     },
+     {
+      "t": "A soda can, from bottom to top: almost 5",
+      "g": "in",
+      "e": {
+       "cm": "mixes-the-two-units"
+      }
+     },
+     {
+      "t": "A soda can, from bottom to top: about 12",
+      "g": "cm",
+      "e": {
+       "in": "mixes-the-two-units"
+      }
+     },
+     {
+      "t": "A basketball hoop, from the floor: 120",
+      "g": "in",
+      "e": {
+       "cm": "mixes-the-two-units"
+      }
+     },
+     {
+      "t": "A basketball hoop, from the floor: about 305",
+      "g": "cm",
+      "e": {
+       "in": "mixes-the-two-units"
+      }
+     },
+     {
+      "t": "A long school ruler: 12",
+      "g": "in",
+      "e": {
+       "cm": "mixes-the-two-units"
+      }
+     },
+     {
+      "t": "A long school ruler: about 30",
+      "g": "cm",
+      "e": {
+       "in": "mixes-the-two-units"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "start-anywhere",
+   "can": "span",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "ruler",
+   "params": {
+    "long": [
+     2,
+     8
+    ],
+    "start": [
+     0,
+     6
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-thing-two-numbers",
+   "can": "both",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a fork"
+     },
+     {
+      "thing": "a phone or a remote control, by its longer side"
+     },
+     {
+      "thing": "a shoe"
+     }
+    ]
+   },
+   "materials": "a ruler with inches on one side and centimeters on the other | {thing}",
+   "setup": "child measures {thing} in inches to the nearest whole number and writes it down with the unit",
+   "ask": "ask: now in centimeters: will the number be bigger, smaller or the same? about what will it be? | then measure and write it down | ask: did the thing itself change? why two numbers? | answer: the centimeter number is about two and a half times as big; a centimeter is a shorter step, so more of them fit",
+   "watch": [
+    {
+     "see": "says bigger, because centimeters are shorter",
+     "means": "may see how the unit makes the number",
+     "next": "say: somebody writes only: it is 20 long; what do you want to ask?"
+    },
+    {
+     "see": "says smaller, because centimeters are smaller",
+     "means": "small unit, small number: very common",
+     "next": "draw one inch and lay centimeters into it"
+    },
+    {
+     "see": "reads both numbers from the same side of the ruler",
+     "means": "many rulers have the two scales close together",
+     "next": "find the words or letters: in, cm; put a finger on that edge"
+    },
+    {
+     "see": "gives a number without a unit",
+     "means": "the number alone does not say how long",
+     "next": "ask: 7 what?"
+    }
+   ],
+   "safety": "a shoe with a clean sole | wash hands after"
+  },
+  {
+   "id": "it-ends-between",
+   "can": "between",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "a crayon, a key and a spoon"
+     },
+     {
+      "things": "a toothbrush, a block and an envelope"
+     },
+     {
+      "things": "a leaf, a glue stick and a sock laid flat"
+     }
+    ]
+   },
+   "materials": "{things} | a ruler; say whether you both use inches or centimeters | two pieces of paper",
+   "setup": "each of you measures all three alone and writes the numbers so that the other cannot see",
+   "ask": "ask: how do you write it when it ends between two marks? | then compare the two papers | ask: where do we differ? who is right, or could both be? | measure those again together | answer: the nearer whole number, or about halfway; a small difference is normal, a whole unit or more calls for another look",
+   "watch": [
+    {
+     "see": "says: nearer to 5 than to 6, or 5 and a half",
+     "means": "may read between marks sensibly",
+     "next": "ask: how could a ruler be made to show it better? smaller steps"
+    },
+    {
+     "see": "always takes the lower number",
+     "means": "drops the rest",
+     "next": "ask: which mark is it closer to?"
+    },
+    {
+     "see": "gets one more than you, each time",
+     "means": "may start at 1 or at the edge",
+     "next": "ask: show me where you put the 0"
+    },
+    {
+     "see": "thinks one of you must be wrong",
+     "means": "measuring is never perfect",
+     "next": "measure the same thing three times: do you always agree with yourself?"
+    }
+   ],
+   "safety": "nothing sharp among the things | small things: choking risk for a child under 3 or one who mouths things | leaf only from a plant you know is safe, wash hands"
+  },
+  {
+   "id": "longer-than-the-ruler",
+   "can": "long",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "the long edge of a table"
+     },
+     {
+      "what": "a bed, along one side"
+     },
+     {
+      "what": "a door frame, from one side to the other"
+     }
+    ]
+   },
+   "materials": "one ruler | pencil and paper, small bits of tape | a tape measure to check, if you have one",
+   "setup": "only one ruler for {what}",
+   "ask": "ask: how can one short ruler measure {what}? | child does it and writes the numbers | ask: where did you put the 0 each time? what did you do with the last bit? | then check with the tape measure or do it again from the other end | answer: your own number; a difference of an inch or two over a long thing is normal",
+   "watch": [
+    {
+     "see": "marks the 12 or the 30, puts the 0 there, adds the pieces",
+     "means": "may see the ruler as one long unit that can be repeated",
+     "next": "ask: how many whole rulers was it, and how much more?"
+    },
+    {
+     "see": "puts the edge of the ruler, not the 0, at the mark",
+     "means": "leaves a small gap each time, so the number comes out too small",
+     "next": "ask: what lies between the edge and the 0? is it counted?"
+    },
+    {
+     "see": "counts rulers and forgets the last bit",
+     "means": "close",
+     "next": "ask: are we at the end?"
+    },
+    {
+     "see": "adds wrong, though the measuring was right",
+     "means": "that is a slip in adding, not in measuring",
+     "next": "write the pieces one below the other"
+    }
+   ],
+   "safety": "tape measure of metal: let it back slowly, fingers away from the slot | no climbing; choose things you can reach from the floor"
+  }
+ ],
+ "left_out": {
+  "numbering a blank ruler, broken ruler": "measuring-length-with-ruler",
+  "half and quarter inches": "line plots topics in third grade"
+ },
+ "sources": [
+  "https://files.eric.ed.gov/fulltext/EJ1093323.pdf",
+  "https://www.nist.gov/pml/owm/metric-si/everyday-estimation",
+  "https://coinnews.net/mints/coin-specifications-for-us-circulating-change"
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "title": "Fruits and how seeds travel",
+ "intro": "Your child is learning that a fruit grows from a flower and holds the seeds, and that seeds travel by wind, animals or water, or are shot out by the fruit.",
+ "errors": {
+  "mixes-pollen-and-seeds": {
+   "means": "Your child may mix up pollen and seeds, since both travel and both can stick.",
+   "next": "Say, \"Pollen comes first, in the flower. Seeds come later, in the fruit.\""
+  },
+  "thinks-all-plant-food-is-fruit": {
+   "means": "Your child may use the word fruit for all that grows, or may be guessing.",
+   "next": "Ask, \"Did it grow from a flower?\""
+  },
+  "thinks-eaten-seeds-are-dead": {
+   "means": "Your child may think eaten or buried seeds are lost, which sounds sensible.",
+   "next": "Ask, \"What is hard about a cherry pit?\""
+  },
+  "thinks-fruit-means-sweet": {
+   "means": "Your child may be using kitchen words, which go by taste.",
+   "next": "Ask, \"Are there seeds inside?\""
+  },
+  "thinks-near-is-best": {
+   "means": "Your child may think of families and believe seeds do best beside the parent.",
+   "next": "Ask, \"How much light is there under a big tree?\""
+  },
+  "thinks-plants-come-from-nothing": {
+   "means": "Your child may not yet ask where a plant came from.",
+   "next": "Ask, \"What must have arrived first?\""
+  },
+  "thinks-plants-plan": {
+   "means": "Your child may give the plant wishes or feelings, as stories do.",
+   "next": "Ask, \"Does it know that there is a wind?\""
+  },
+  "thinks-seed-holder-means-fruit": {
+   "means": "Your child may call a cone a fruit. It is a fair guess, for a cone holds seeds.",
+   "next": "Ask, \"Was there a flower?\""
+  },
+  "wrong-way-of-travel": {
+   "means": "Your child may not have looked for a wing, a hook, soft flesh or cork.",
+   "next": "Ask, \"What would hold it up in the air? What would hold on to fur?\""
+  }
+ },
+ "lines": {
+  "seed-ride": "How do its seeds travel? Tap one. Then tap the check mark.",
+  "seed-ride.wind": "It is light and has a wing, hairs or a parachute, so the wind carries it.",
+  "seed-ride.animal": "An animal eats it, buries it, or carries it off, for example in its fur.",
+  "seed-ride.water": "It holds air or cork, so it floats.",
+  "seed-ride.pop": "The fruit dries or swells, then bursts and throws the seeds out.",
+  "is-fruit": "In science, is this a fruit? Tap one. Then tap the check mark.",
+  "is-fruit.fruit": "It grew from a flower and holds the seeds.",
+  "is-fruit.other": "It is a root, a stem, a leaf or a flower bud, and there are no seeds in it.",
+  "seed-why.under-tree": "What is the trouble there? Tap one. Then tap the check mark.",
+  "seed-why.under-tree.why": "Seedlings need light, water and room, and the big tree takes most of it.",
+  "seed-why.bird-berry": "Where may a new bush grow? Tap one. Then tap the check mark.",
+  "seed-why.bird-berry.why": "The soft part feeds the bird. Many seeds pass through unharmed.",
+  "seed-why.green-berry": "What is the effect of that? Tap one. Then tap the check mark.",
+  "seed-why.green-berry.why": "No plant plans this. Bushes whose fruits were eaten too early left fewer young.",
+  "seed-why.strawberry": "What are the dots? Tap one. Then tap the check mark.",
+  "seed-why.strawberry.why": "The red part is the swollen end of the flower stalk. Scientists count the dots as the fruits.",
+  "seed-why.squirrel": "What may happen to the rest? Tap one. Then tap the check mark.",
+  "seed-why.squirrel.why": "A forgotten acorn is well planted. Most are eaten, and a few are enough.",
+  "seed-why.pine": "Is the cone a fruit? Tap one. Then tap the check mark.",
+  "seed-why.pine.why": "A fruit grows from a flower and closes round the seeds. A cone does not.",
+  "seed-why.sock": "What have you been doing? Tap one. Then tap the check mark.",
+  "seed-why.sock.why": "Burrs hold ripe seeds. Pollen comes earlier, when a flower blooms.",
+  "seed-why.island": "How did they get there? Tap one. Then tap the check mark.",
+  "seed-why.island.why": "Every plant there came from a seed, a spore or a living piece.",
+  "seed-why.seedless": "How do farmers get new plants? Tap one. Then tap the check mark.",
+  "seed-why.seedless.why": "Wild bananas are full of hard seeds. People keep the seedless kind going with shoots."
+ },
+ "tasks": {
+  "how-does-it-travel": {
+   "title": "How it travels",
+   "about": "This checks whether your child can tell by its look how a seed travels."
+  },
+  "fruit-or-not": {
+   "title": "Fruit or not",
+   "about": "This checks whether your child can tell a fruit from other plant parts."
+  },
+  "why-travel": {
+   "title": "Why seeds travel",
+   "about": "This checks whether your child can explain what traveling is good for."
+  },
+  "slow-the-fall": {
+   "title": "Slow the fall",
+   "materials": "Paper or thin tissue, paper clips that are all the same, thread, blunt scissors, tape and a tape measure.",
+   "setup": "Make this seed: {a}. Take one bare paper clip to compare. Both are let go from the same height, with your child standing on the floor, one arm stretched up.",
+   "say": "\"Which one lands first? Why should a slow fall help a seed?\" Drop both three times. Usual result: the bare clip falls straight down; the other one falls slower. It is like {like}. Then a grown-up fans it from the side with a piece of cardboard, and you measure how far each one gets. Ask, \"Change one thing so that it flies farther: size, weight or shape. What will you change?\" Test it three times again.",
+   "watch": [
+    {
+     "see": "Changes one thing only and tests it more than once.",
+     "means": "This is a fair test.",
+     "next": "Ask, \"What would happen to a very heavy seed?\" It falls near, but holds more food."
+    },
+    {
+     "see": "Says slow means more time for the wind.",
+     "means": "Your child has the main idea.",
+     "next": "Ask, \"What about a day without wind?\""
+    },
+    {
+     "see": "It falls like a stone.",
+     "means": "The seed is too heavy or crumpled.",
+     "next": "Use thinner paper, or a smaller clip."
+    },
+    {
+     "see": "Throws it.",
+     "means": "That is fun, but it is another test.",
+     "next": "Say, \"A tree cannot throw. Just let go.\""
+    }
+   ],
+   "safety": "Feet on the floor, no chairs or stairs. Paper clips: choking risk for a child under 3 or one who mouths things. Thread never round a neck; put it away after. Scissors: blunt, sitting down."
+  },
+  "open-the-kitchen-fruit": {
+   "title": "Open the fruit",
+   "materials": "You need {f}, washed, a knife for the grown-up, a board and paper.",
+   "setup": "A grown-up cuts each one in half.",
+   "say": "Ask before cutting, \"Which of these is a fruit in the eyes of a scientist? How will we see it?\" Cut, look, count the seeds or guess how many. Answer: {n}. Look for the dry rest of the flower at one end. Ask, \"Who or what could carry these seeds away in the wild? What makes you think so?\" Likely: {g}. Ask, \"So why do we call {v} a vegetable?\" Kitchen words go by taste and use; both are right in their place.",
+   "watch": [
+    {
+     "see": "Looks for seeds, not for sweetness.",
+     "means": "Your child may know what a fruit is.",
+     "next": "Ask, \"What about a zucchini? A stalk of celery?\""
+    },
+    {
+     "see": "Calls the carrot, the potato or the onion a fruit.",
+     "means": "This is common.",
+     "next": "Ask, \"Where was it in the plant?\""
+    },
+    {
+     "see": "Finds no seeds in a fruit.",
+     "means": "It may be bred without seeds, or picked young.",
+     "next": "Look for tiny pale specks."
+    },
+    {
+     "see": "Wants to plant the seeds.",
+     "means": "This is a good next test.",
+     "next": "Try tomato seeds in a pot. An apple seed needs a cold winter first."
+    }
+   ],
+   "safety": "Only a grown-up uses the knife. Leave out any food your child is allergic to. Do not eat the seeds of apples or the pits of peaches, cherries or plums; do not crack pits. No tasting of raw potato. Only fruit from the store or your own garden, never berries found outside. Seeds: choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

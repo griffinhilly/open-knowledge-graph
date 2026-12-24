@@ -28,12 +28,22 @@ status: validated
 Adding two-digit numbers without regrouping means adding ones to ones and tens to tens separately. For example, 23 + 14 = (20 + 10) + (3 + 4) = 30 + 7 = 37. This foundation precedes regrouping situations.
 
 ## How It's Best Learned
-Start with base-ten blocks: build 23 and 14, push the rods together and the units together, and count 3 rods and 7 units for 37. Then write the same problem stacked, ones under ones, and match each column to its pile of blocks. Include problems like 42 + 5, where the 5 has to go under the 2.
+1. No blocks to buy: cut strips of ten squares and single squares from squared paper, or bundle toothpicks in tens, with some loose ones. Lay out 23 and 14. Put tens to tens and ones to ones: 3 strips and 7 squares make 37.
+2. Your child writes it, ones under ones. Say "2 tens and 1 ten", not "2 and 1".
+3. Try a single digit: 42 + 5. Ask where the 5 goes. It goes to the ones: 47.
+4. Find the slips: 42 + 5 = 92 and 51 + 36 = 57.
+5. Hide a part: 42 + ? = 67. What was added?
+6. Make 68 in five ways, such as 45 + 23, with no new ten.
+7. You start with the tens and your child with the ones. Do you get the same? Then try 47 + 25 and ask what is new.
+8. If your child is stuck, say each number in full: 20 and 3, 10 and 4.
+
+Use blunt scissors, sitting down. A grown-up counts toothpicks out and in, and they are not for running about. Small pieces are a choking risk for a child under 3 or one who mouths things. Count them out and back in.
 
 ## Common Misconceptions
-- In 42 + 5, the 5 goes under the 4 because both numbers start on the left. (The 5 is 5 ones, so it lines up under the 2 in the ones place. The answer is 47, not 92.)
-- In 23 + 14, the tens add to 3, so the tens part is worth 3. (The 2 and 1 are 2 tens and 1 ten, so they make 3 tens, or 30.)
-- You have to add the ones before the tens or the answer will be wrong. (Without regrouping the columns do not affect each other, so either order gives the same answer. Starting with the ones is a good habit for when regrouping appears.)
+- Your child gets 42 + 5 = 92. The 5 is single ones, so say 42 and count on: 43, 44, 45, 46, 47.
+- Your child says the tens as "2 and 1 make 3". Ask, "3 what?" They are tens: 30.
+- One part is left out: 51 + 36 = 57. Ask, "Where are the 3 tens?"
+- Your child says you must start with the ones. Here any order works. With a new ten it is handy to begin with the ones.
 
 ## Questions
 
@@ -43,7 +53,7 @@ Start with base-ten blocks: build 23 and 14, push the rods together and the unit
   options:
     - "Nothing — adding all the digits always gives the right answer"
     - "The student should add the digits from right to left, not left to right"
-    - "The digits represent different place values: tens and ones must be added separately — 40 + 20 = 60 and 6 + 3 = 9, giving 69"
+    - "Tens and ones must be added apart: 60 and 9"
     - "The student needs to regroup before adding"
   answer: 2
   explanation: "The '4' in 46 represents 40, not 4. Adding raw digits without respecting place value destroys the meaning of the numbers. The correct method keeps the columns independent: add ones to ones (6 + 3 = 9) and tens to tens (40 + 20 = 60), then combine (69). Treating all digits the same — ignoring place value — is the fundamental error this lesson addresses."

@@ -1,0 +1,155 @@
+{
+ "title": "Levers",
+ "intro": "Your child is learning that a lever is a stiff bar that turns about a point, the fulcrum. What counts is the distance from it: some levers gain force, and others lose force and gain reach and speed.",
+ "errors": {
+  "always-gains-force": {
+   "means": "Your child may think every lever makes the hand's work lighter, since books often show only the ones that do.",
+   "next": "Ask, \"What moves farther, your hand or the other end?\""
+  },
+  "misses-the-gain": {
+   "means": "Your child may not see that the hand is farther from the turning point than the load. That point can be hard to find.",
+   "next": "Ask, \"Which point stays put while it moves?\""
+  },
+  "near-is-easier": {
+   "means": "Your child may think close to the fulcrum is easier, since close feels like more control.",
+   "next": "Push a door with a flat hand near its hinges, then at its other edge. Keep fingers out of the gap."
+  },
+  "weight-only": {
+   "means": "Your child may be looking at the weights and not at the distances, which is common up to the teens.",
+   "next": "Move one coin closer to the middle and watch."
+  },
+  "distance-only": {
+   "means": "Your child may be looking at the distances and not at the weights, as one thing at a time is easier.",
+   "next": "Ask, \"What if the far one is very light?\""
+  },
+  "middle-only": {
+   "means": "Your child may think the fulcrum must be in the middle, because seesaws look like that.",
+   "next": "Ask, \"Where does a wheelbarrow turn?\""
+  },
+  "force-from-nothing": {
+   "means": "Your child may think the lever makes extra force or work for free, as it feels like it.",
+   "next": "Ask, \"How far did your hand go, and how far did the load go?\""
+  },
+  "wrong-way-round": {
+   "means": "Your child may have turned the rule round, since two things change at once.",
+   "next": "Say, \"Farther out, less push.\""
+  }
+ },
+ "lines": {
+  "lev": "What do you gain with this lever? Tap one. Then tap the check mark.",
+  "lev.f": "Your hand is farther from the turning point than the load is, so a small push does a hard job.",
+  "lev.d": "The working end is farther from the turning point than your hand. It moves farther and faster, and your hand must push harder.",
+  "lev.arm": "The muscle pulls close to the elbow and the apple is far out. The muscle pulls hard, and the hand moves far and fast.",
+  "ful.close": "What changes for you? Tap one. Then tap the check mark.",
+  "ful.close.why": "Your end is now longer compared with the end under the rock.",
+  "ful.price": "What is the price? Tap one. Then tap the check mark.",
+  "ful.price.why": "Less force always comes with more distance.",
+  "ful.door": "Where is it easier? Tap one. Then tap the check mark.",
+  "ful.door.why": "The hinges are the turning point. Farther out, you push less.",
+  "ful.sixty": "How far from the middle must the 40 pound box go? Tap one. Then tap the check mark.",
+  "ful.sixty.why": "60 × 2 = 120, and 40 × 3 = 120.",
+  "ful.equal": "What happens? Tap one. Then tap the check mark.",
+  "ful.equal.why": "The bags weigh the same, and the one farther out turns the board more.",
+  "ful.far": "What happens? Tap one. Then tap the check mark.",
+  "ful.far.why": "10 × 5 = 50 and 50 × 1 = 50.",
+  "ful.barrow": "Where are the bricks easier to lift? Tap one. Then tap the check mark.",
+  "ful.barrow.why": "The wheel is the turning point. The closer the load is to it, the less you lift.",
+  "ful.branch": "Where should the branch be? Tap one. Then tap the check mark.",
+  "ful.branch.why": "Near the turning point the same squeeze gives far more force.",
+  "ful.tweezers": "How strong is the grip at the tips, compared with your squeeze? Tap one. Then tap the check mark.",
+  "ful.tweezers.why": "You squeeze closer to the closed end than the tips are. That is good for small, soft things.",
+  "ful.nut": "Where is the turning point? Tap one. Then tap the check mark.",
+  "ful.nut.why": "The nut lies between the turning point and your hand.",
+  "ful.double": "How much push do you need? Tap one. Then tap the check mark.",
+  "ful.double.why": "You are 4 times as far out, so you need a quarter of the force: 80 ÷ 4.",
+  "ful.work": "What do you say to Tom? Tap one. Then tap the check mark.",
+  "ful.work.why": "A small force over a long way is the same work as lifting the car a little, and more with rubbing."
+ },
+ "tasks": {
+  "force-or-reach": {
+   "title": "Force or reach?",
+   "about": "This checks whether your child can say what a lever gains."
+  },
+  "move-the-middle": {
+   "title": "Move the middle",
+   "about": "This checks whether your child can predict what happens when a distance changes."
+  },
+  "balance-the-coins": {
+   "title": "Balance the coins",
+   "materials": "A stiff ruler, a six-sided pencil taped to the table with a flat side up, equal heavy coins, such as quarters, and tape.",
+   "setup": "Lay the ruler across the pencil so that it balances. That line is the middle. This time: {task}. Put down the coins for the first side only.",
+   "say": "Use whole inches, or steps of 2 centimeters, as marks and count from the middle. The middle of each stack sits on its mark. Say, \"Make it balance. Where do the coins go?\" Ask before you let go, \"What will it do?\" Answer: {ans}. Ask, \"Do you see a rule? Can you guess the next one before you try?\" Then your child sets one for you.",
+   "watch": [
+    {
+     "see": "Uses both the number of coins and the distance.",
+     "means": "Your child has the rule of the lever.",
+     "next": "Ask, \"6 coins sit at 1 mark. Where could 2 coins go?\""
+    },
+    {
+     "see": "Puts equal numbers at equal places.",
+     "means": "That is a safe way, and it works.",
+     "next": "Ask, \"Can it balance with different numbers?\""
+    },
+    {
+     "see": "Moves the pencil under the ruler.",
+     "means": "Clever, though the ruler itself then weighs more on one side.",
+     "next": "Say, \"That works too. Now keep the pencil still.\""
+    },
+    {
+     "see": "It nearly balances and tips slowly.",
+     "means": "A pencil is a narrow place to balance on.",
+     "next": "Count near enough, and ask, \"Which side is a tiny bit too heavy?\""
+    }
+   ],
+   "safety": "Coins are a choking risk for a child under 3 or one who mouths things. Press or let go gently, since a ruler can throw things, and keep faces away from above it."
+  },
+  "one-finger-lift": {
+   "title": "One finger lift",
+   "materials": "A stiff, strong wooden ruler or flat stick, not a plastic one, a thick marker, a book or two and tape.",
+   "setup": "Lay the ruler over the marker, with one end a little way under the edge of the books. Put the marker {first}.",
+   "say": "Say, \"Lift the books with one finger. Press slowly, and hold on until they are down again.\" Ask before, \"What if the marker goes {second}? Easier or harder? Higher or not so high?\" Then try it. Answer: with the marker near the books it is easy, and they rise only a little. Far from the books it is hard, and they rise more. Ask, \"What did you get, and what did you give for it?\"",
+   "watch": [
+    {
+     "see": "Says easier but not so high.",
+     "means": "Your child sees both sides of the trade.",
+     "next": "Ask, \"Where would you put it for a very heavy box?\""
+    },
+    {
+     "see": "Says only that it is easier here.",
+     "means": "That is half of it.",
+     "next": "Stand a pencil upright beside the books and ask, \"How high do they get each time?\""
+    },
+    {
+     "see": "Presses hard and the ruler bends.",
+     "means": "It is not a stiff bar, or the marker is too far from the books.",
+     "next": "Use fewer books or a thicker stick."
+    }
+   ],
+   "safety": "Press slowly and never hit the end: a ruler can fly up or break. Keep faces away from above it, and fingers out from under the books."
+  },
+  "find-the-fulcrum": {
+   "title": "Find the fulcrum",
+   "materials": "You need {tool}. Also paper and a pencil.",
+   "setup": "Show how it is used, slowly, or let your child use it on something soft.",
+   "say": "Ask, \"Which point stays put?\" That is the fulcrum. Ask, \"Where does the hand push? Where does the work happen?\" Draw it with three marks. Ask, \"Which moves farther, the hand or the working end? So what does it gain?\" Answer: {ans}.",
+   "watch": [
+    {
+     "see": "Finds the point that stays put first.",
+     "means": "That is a good way to start with any lever.",
+     "next": "Ask, \"Could you hold it in another place? What would change?\""
+    },
+    {
+     "see": "Says the fulcrum is in the middle, because it always is.",
+     "means": "Your child goes by the seesaw.",
+     "next": "Move it slowly again and look for the spot that does not travel."
+    },
+    {
+     "see": "Says it gains force, though the working end moves farther.",
+     "means": "Your child thinks all levers do.",
+     "next": "Ask, \"Is it hard or easy for your hand?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down, and nothing sharp. Keep fingers out of the hinge."
+  }
+ }
+}

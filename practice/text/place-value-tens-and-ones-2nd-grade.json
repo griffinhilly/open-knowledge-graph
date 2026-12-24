@@ -1,0 +1,152 @@
+{
+ "title": "Tens and ones",
+ "intro": "Your child is learning that a digit is worth ten times as much in the tens place as in the ones place. One ten can be paid as ten ones, and the amount stays.",
+ "errors": {
+  "says-the-digit": {
+   "means": "Your child may read the digit alone, not its place.",
+   "next": "Build 34 from tens and ones and ask, \"Which part is the 3?\""
+  },
+  "one-place-off": {
+   "means": "Your child may count the places wrongly.",
+   "next": "Write a 0 for each digit to the right of the marked one."
+  },
+  "reads-on-to-the-end": {
+   "means": "Your child may not split off the one digit.",
+   "next": "Cover the digits after it and ask, \"How much is this part alone?\""
+  },
+  "writes-the-parts-in-a-row": {
+   "means": "Your child may write each part in full, one after the other.",
+   "next": "Lay the 6 on the 0 of 50."
+  },
+  "keeps-the-order-it-sees": {
+   "means": "Your child may write the digits as shown, without looking at how large each part is.",
+   "next": "Ask, \"Which part is the largest?\" That one goes first."
+  },
+  "writes-what-it-hears": {
+   "means": "Your child may write each part in full as it is heard.",
+   "next": "Write 30, then lay the 6 on its 0."
+  },
+  "drops-the-empty-place": {
+   "means": "Your child may not see that an empty place needs a 0.",
+   "next": "Build 3 tens and no ones. Ask, \"What goes in the ones place?\""
+  },
+  "turns-two-digits-round": {
+   "means": "It may be a slip, or your child may write the ones first.",
+   "next": "Read aloud what is written and ask, \"Is it what you heard?\""
+  },
+  "mixes-teen-and-ten": {
+   "means": "Your child may hear -ty and -teen alike.",
+   "next": "Say thirteen and thirty slowly. Ask, \"Which one is three tens?\""
+  }
+ },
+ "tasks": {
+  "what-is-it-worth": {
+   "title": "What is it worth?",
+   "about": "This checks whether your child can tell what a digit is worth."
+  },
+  "put-it-together": {
+   "title": "Put it together",
+   "about": "This checks whether your child can put tens and ones together, in any order."
+  },
+  "write-what-you-hear": {
+   "title": "Write what you hear",
+   "about": "This checks whether your child can write a spoken two-digit number."
+  },
+  "change-one-digit": {
+   "title": "Change one digit",
+   "materials": "Paper and a pencil, and a calculator to check, if you have one.",
+   "setup": "Write {a} on the paper.",
+   "say": "\"Turn {a} into {b} with one plus or one minus.\" Ask, \"What do you have to do? Why that much?\" Check it on paper or with a calculator. Answer: {ans}, since the {place} digit changes by {k}.",
+   "watch": [
+    {
+     "see": "Says to {ans} and tells which place has changed.",
+     "means": "Your child may know what the digit is worth.",
+     "next": "Let your child set the next one: two numbers with one digit different."
+    },
+    {
+     "see": "{slip}",
+     "means": "Your child may take the changed digit for the other place.",
+     "next": "Try it and ask, \"What do you get? Is it {b}?\""
+    },
+    {
+     "see": "Counts from {a} to {b}.",
+     "means": "It is right, and slow when the numbers are far apart.",
+     "next": "Ask, \"Which digit has changed, and which stays?\""
+    },
+    {
+     "see": "Works out both numbers in tens and ones.",
+     "means": "It is right, and your child sees all the parts.",
+     "next": "Ask, \"Which part is the same in both?\""
+    }
+   ],
+   "values": {
+    "says 5, not 50": "Says 5, not 50.",
+    "says 3, not 30": "Says 3, not 30.",
+    "says 40, not 4": "Says 40, not 4.",
+    "says 4, not 40": "Says 4, not 40.",
+    "says 70, not 7": "Says 70, not 7."
+   }
+  },
+  "the-wallet-is-short-of-tens": {
+   "title": "The wallet is short of tens",
+   "materials": "Play money, or paper slips marked $10 and $1.",
+   "setup": "In this game, something costs ${n}.",
+   "say": "Ask, \"How would you pay ${n} with as few bills as you can, using only $10 and $1 bills?\" Then ask, \"You have only {t}, and lots of ones. How many ones do you need?\" Answer: {T}. With {t}, {o} ones.",
+   "watch": [
+    {
+     "see": "Says {o} and tells that a missing ten is ten ones.",
+     "means": "Your child may see that the amount stays.",
+     "next": "Ask, \"And with no tens at all?\""
+    },
+    {
+     "see": "Says {d}.",
+     "means": "Your child may read the ones off the number, though some tens are missing.",
+     "next": "Lay out {t}. Ask, \"How much is that? How much is still to pay?\""
+    },
+    {
+     "see": "Counts on from the tens to {n}.",
+     "means": "That is a sure way.",
+     "next": "Ask, \"How many ones stand for one missing ten?\""
+    },
+    {
+     "see": "Swaps each missing ten for ten ones.",
+     "means": "That is just the idea.",
+     "next": "Ask, \"How many bills are there now?\""
+    }
+   ],
+   "safety": "Paper cards and squares are a choking risk for a child under 3 or one who mouths things. An adult does the cutting."
+  },
+  "place-it-before-you-see-the-next": {
+   "title": "Place it before you see the next",
+   "materials": "Nine small paper cards, 1 to 9, with a line under each number to show which way up. Paper and a pencil.",
+   "setup": "Each player draws two boxes side by side, for tens and ones. Put the cards face down.",
+   "say": "\"Turn over a card, write the number in one of your boxes, and put the card away. No changing.\" Then the other player goes. When all boxes are full, {goal} wins. After each card ask, \"Why there?\" Then ask, \"With your two digits, what was the best number?\" Good play: {tip}.",
+   "watch": [
+    {
+     "see": "Thinks about how large the digit is and where it helps.",
+     "means": "Your child may know that the tens place weighs more.",
+     "next": "Play with three boxes: hundreds, tens and ones."
+    },
+    {
+     "see": "Always puts the first card in the same box.",
+     "means": "Your child may not be looking at the digit yet.",
+     "next": "Ask, \"If this were a 9, where would you want it? And a 1?\""
+    },
+    {
+     "see": "Compares the finished numbers by the ones.",
+     "means": "Your child may take the digits one by one.",
+     "next": "Read both numbers aloud and build them with tens and ones."
+    },
+    {
+     "see": "Chooses well and still loses.",
+     "means": "Luck is part of it.",
+     "next": "Ask, \"Was it a good choice all the same?\""
+    }
+   ],
+   "safety": "Paper cards and squares are a choking risk for a child under 3 or one who mouths things. An adult does the cutting.",
+   "values": {
+    "a 4 or a 5 in the tens; with a 4 a large digit in the ones, with a 5 a small one": "a 4 or a 5 in the tens. With a 4, a large digit in the ones. With a 5, a small one"
+   }
+  }
+ }
+}

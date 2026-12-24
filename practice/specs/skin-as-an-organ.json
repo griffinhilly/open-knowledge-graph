@@ -1,0 +1,479 @@
+{
+ "topic": "skin-as-an-organ",
+ "understand": {
+  "organ": "an organ is a part of the body made of several kinds of tissue that work together; skin is one, although it is on the outside",
+  "layers": "thin outer layer, thicker middle layer, soft layer of fat below",
+  "jobs": "keeps water in and germs out, feels, helps to cool and to keep warm, mends itself",
+  "top": "the very top is made of dead cells that rub off; new ones come up from below",
+  "sun": "a tan is a sign that skin has been hurt by the sun's rays; every skin color can be hurt"
+ },
+ "can": {
+  "layer": {
+   "claim": "recognize",
+   "does": "says in which layer something lies"
+  },
+  "part": {
+   "claim": "recognize",
+   "does": "links a part of skin to its job"
+  },
+  "organ": {
+   "claim": "explain",
+   "does": "uses the meaning of organ to decide about a thing"
+  },
+  "cool": {
+   "claim": "explain",
+   "does": "tests how a damp skin cools"
+  },
+  "look": {
+   "claim": "produce",
+   "does": "compares two places on own skin and links the look with a job"
+  },
+  "sun": {
+   "claim": "transfer",
+   "does": "answers a wrong idea about sun and skin"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "think of three floors: thin roof, busy middle floor, soft cellar"
+  },
+  "outer-does-everything": {
+   "looks": "puts glands, fibers or the muscles of hairs in the outer layer",
+   "suggests": "may think of skin as the part one can see",
+   "next": "say: the busy parts lie below, in the middle layer; sweat only comes out at the top"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close in place or job",
+   "suggests": "may mix up two neighbors",
+   "next": "say the two jobs side by side and ask which one it is"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this one yet",
+   "next": "look at a drawing of skin cut through, and find it there"
+  }
+ },
+ "lines": {
+  "which-layer": "which layer of skin fits this?",
+  "which-layer.top": "this belongs to the outer layer, the thin part that you can see and touch",
+  "which-layer.mid": "this belongs to the middle layer, the thick and busy one",
+  "which-layer.deep": "this belongs to the deepest layer, the soft one made mostly of fat",
+  "skin-part": "which part of skin does this?",
+  "skin-part.why": "skin has many parts that work together | that is why it is called an organ"
+ },
+ "tasks": [
+  {
+   "id": "which-layer",
+   "can": "layer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "which-layer",
+    "groups": {
+     "top": "outer layer",
+     "mid": "middle layer",
+     "deep": "deepest layer"
+    },
+    "items": [
+     {
+      "t": "dead cells that rub off",
+      "g": "top"
+     },
+     {
+      "t": "the part you see in a mirror",
+      "g": "top"
+     },
+     {
+      "t": "the layer that is renewed about every month",
+      "g": "top"
+     },
+     {
+      "t": "cells that make the skin's color",
+      "g": "top"
+     },
+     {
+      "t": "the first wall that germs meet",
+      "g": "top"
+     },
+     {
+      "t": "oil glands",
+      "g": "mid",
+      "e": {
+       "top": "outer-does-everything"
+      }
+     },
+     {
+      "t": "stretchy fibers that make skin strong",
+      "g": "mid",
+      "e": {
+       "top": "outer-does-everything"
+      }
+     },
+     {
+      "t": "tiny muscles that pull hairs up",
+      "g": "mid",
+      "e": {
+       "top": "outer-does-everything"
+      }
+     },
+     {
+      "t": "the layer where tattoo ink stays",
+      "g": "mid",
+      "e": {
+       "top": "outer-does-everything"
+      }
+     },
+     {
+      "t": "the part of a cowhide that becomes leather",
+      "g": "mid",
+      "e": {
+       "top": "outer-does-everything"
+      }
+     },
+     {
+      "t": "a soft cushion made mostly of fat",
+      "g": "deep"
+     },
+     {
+      "t": "the layer farthest from the air",
+      "g": "deep"
+     },
+     {
+      "t": "the layer that lies on the muscles",
+      "g": "deep"
+     },
+     {
+      "t": "a store of energy as fat",
+      "g": "deep"
+     }
+    ]
+   }
+  },
+  {
+   "id": "part-of-skin",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "matchUp",
+   "params": {
+    "ask": "skin-part",
+    "pairs": [
+     {
+      "q": "It cools you as it dries off your skin",
+      "a": "sweat",
+      "near": [
+       "oil",
+       "melanin"
+      ]
+     },
+     {
+      "q": "It gives skin its color",
+      "a": "melanin",
+      "near": [
+       "oil",
+       "sweat"
+      ]
+     },
+     {
+      "q": "They tell the brain about touch and pain",
+      "a": "nerve endings",
+      "near": [
+       "tiny muscles",
+       "blood vessels"
+      ]
+     },
+     {
+      "q": "They pull hairs up when you have goosebumps",
+      "a": "tiny muscles",
+      "near": [
+       "nerve endings",
+       "stretchy fibers"
+      ]
+     },
+     {
+      "q": "It keeps skin and hair from drying out",
+      "a": "oil",
+      "near": [
+       "sweat",
+       "fat"
+      ]
+     },
+     {
+      "q": "It is soft padding and helps keep you warm",
+      "a": "fat",
+      "near": [
+       "oil",
+       "melanin"
+      ]
+     },
+     {
+      "q": "They flake off the top all day long",
+      "a": "dead cells",
+      "near": [
+       "stretchy fibers",
+       "nerve endings"
+      ]
+     },
+     {
+      "q": "They bring oxygen to the living skin",
+      "a": "blood vessels",
+      "near": [
+       "nerve endings",
+       "tiny muscles"
+      ]
+     },
+     {
+      "q": "They let skin spring back after a gentle pinch",
+      "a": "stretchy fibers",
+      "near": [
+       "tiny muscles",
+       "dead cells"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "organ-or-not",
+   "can": "organ",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "skin",
+      "answer": "yes: it has a covering, stretchy tissue, nerves and tiny muscles, and they guard, feel and cool"
+     },
+     {
+      "thing": "the stomach",
+      "answer": "yes: lining, muscle, nerves and glands work together to break food down"
+     },
+     {
+      "thing": "a raincoat",
+      "answer": "no: it keeps water out as skin does, but it is not a living part of a body"
+     },
+     {
+      "thing": "the heart",
+      "answer": "yes: muscle, valves and nerves work together to pump blood"
+     },
+     {
+      "thing": "a flake of dead skin on a dark sleeve",
+      "answer": "no: it was part of an organ, but it is only a bit of one kind of tissue and does no work any more"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "first say the rule together: an organ is a part of the body, made of several kinds of tissue, that work together on a job | then: is this an organ: {thing}?",
+   "ask": "ask: go through the rule bit by bit and decide | what is your reason? | answer: {answer} | does being inside the body matter? no, the rule does not say so",
+   "watch": [
+    {
+     "see": "uses each bit of the rule",
+     "means": "may understand the word, not only know a list",
+     "next": "ask child to find a hard case for you"
+    },
+    {
+     "see": "says organs are inside",
+     "means": "the ones we hear about mostly are",
+     "next": "read the rule again: does it say where?"
+    },
+    {
+     "see": "decides by size",
+     "means": "big things seem important",
+     "next": "ask: is a leg an organ? | no: it is a part with many organs and tissues in it, such as skin, muscles and bones"
+    },
+    {
+     "see": "asks what tissue is",
+     "means": "the word is new",
+     "next": "say: a kind of building stuff made of cells, such as muscle, fat or nerve"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "damp-hand-dry-hand",
+   "can": "cool",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "fan": "a sheet of card",
+      "air": "someone fans both hands with the card"
+     },
+     {
+      "fan": "an electric fan on low, which only you switch and move",
+      "air": "hold both hands an arm's length from the fan"
+     },
+     {
+      "fan": "nothing else",
+      "air": "blow softly over both, a few breaths; stop if dizzy"
+     }
+    ]
+   },
+   "materials": "a damp cloth, room-warm water | {fan}",
+   "setup": "make the back of one hand damp, keep the other dry | hold both side by side | {air}, the same for both",
+   "ask": "ask before: which will feel colder? | after: which one, and where did the water go? | when does your body do this by itself? | what if the air is so damp that sweat cannot dry? | answer: the damp one: water takes heat along when it dries off; sweat does this; on a sticky day it works less well",
+   "watch": [
+    {
+     "see": "says the water takes heat away as it dries",
+     "means": "may see how sweat cools",
+     "next": "ask: why do we feel cold when we come out of a pool?"
+    },
+    {
+     "see": "says the water was cold",
+     "means": "a fair doubt",
+     "next": "use water that has stood in the room, or is slightly warm, and try again"
+    },
+    {
+     "see": "feels no difference",
+     "means": "too little air, or the hand was too wet",
+     "next": "only damp, not dripping; more air"
+    },
+    {
+     "see": "says sweat is dirty or bad",
+     "means": "has heard that",
+     "next": "say: sweat is the body cooling itself; everyone does it"
+    }
+   ],
+   "safety": "room-warm water, no ice | adult runs an electric fan; fingers, hair and wet cloth away from it | wipe up drops"
+  },
+  {
+   "id": "two-places-on-me",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a fingertip",
+      "b": "the back of the hand",
+      "why": "ridges on the fingertip help with touch and grip, and no hairs grow there; the back is thin and folds when you make a fist"
+     },
+     {
+      "a": "the sole of the foot",
+      "b": "the inside of the arm",
+      "why": "the sole is thick, since it is walked on; the arm is thin and bends easily"
+     },
+     {
+      "a": "the front of the knee",
+      "b": "the palm",
+      "why": "the knee has loose folds, so that it can bend; the palm has lines where it folds, and no hairs"
+     }
+    ]
+   },
+   "materials": "paper and pencil | a magnifying glass if you have one | good light, indoors",
+   "setup": "look closely at your own skin in two places: {a} and {b} | draw a small square of each, big on the paper",
+   "ask": "ask: what is different: lines, hairs, thickness, feel? | why might it be good that they differ? | some answers: {why}",
+   "watch": [
+    {
+     "see": "links a difference with a job",
+     "means": "may see that skin is built for its place",
+     "next": "ask: what would go wrong if you swapped them?"
+    },
+    {
+     "see": "draws well, gives no reason",
+     "means": "looking comes first",
+     "next": "ask: what does this place do all day?"
+    },
+    {
+     "see": "finds a spot, scar or freckle",
+     "means": "skin tells a story",
+     "next": "say: marks are ordinary; if one is new, sore or changing, show a grown-up, who can ask a doctor"
+    },
+    {
+     "see": "wants to look at someone else",
+     "means": "curious",
+     "next": "keep to your own skin; that is enough to look at"
+    }
+   ],
+   "safety": "own skin only, and only hands, arms, feet or knees | magnifying glass out of the sun: it can burn skin and start a fire, and can hurt eyes; never look at the sun, with or without it | no remarks about anybody's skin"
+  },
+  {
+   "id": "sun-advice",
+   "can": "sun",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "I have a tan, so the sun cannot hurt me",
+      "answer": "a tan means the skin has already been hurt by the rays; it guards only a little",
+      "hint": "a tan is the skin's answer to being hurt"
+     },
+     {
+      "claim": "It is cloudy, so we need nothing",
+      "answer": "many of the rays come through clouds; still cover up",
+      "hint": "the rays come through clouds, also on a cool day"
+     },
+     {
+      "claim": "My skin is dark, so I never need to think about the sun",
+      "answer": "darker skin has more melanin, which guards more, but it can burn and be harmed too",
+      "hint": "every skin color can be hurt by the sun"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: someone says before a day outside: \"{claim}\"",
+   "ask": "ask: what would you answer? what would you take along? | answer: {answer} | pack for it: hat, light clothes that cover, sunscreen put on with an adult, a plan for shade",
+   "watch": [
+    {
+     "see": "gives a reason and a plan",
+     "means": "may be able to use it on a real day",
+     "next": "let child pack the bag"
+    },
+    {
+     "see": "agrees with the speaker",
+     "means": "many people say so",
+     "next": "say: {hint}"
+    },
+    {
+     "see": "says: only sunscreen",
+     "means": "one good help of several",
+     "next": "ask: what if it rubs off or you forget a place?"
+    },
+    {
+     "see": "says sun is bad",
+     "means": "partly",
+     "next": "say: being outdoors is good; we keep the strongest rays off"
+    }
+   ],
+   "safety": "never look at the sun | sunscreen: adult helps, not in eyes | babies under 6 months: shade and clothes"
+  }
+ ],
+ "left_out": {
+  "touch, water drop, scrapes that heal": "skin-and-touch has them",
+  "weight and area of skin": "numbers to recite, and only for grown-ups",
+  "blood vessels and hair roots by layer": "they reach into two layers",
+  "looking at other people's skin": "no comparing"
+ },
+ "sources": [
+  "https://my.clevelandclinic.org/health/body/10978-skin",
+  "https://www.healthychildren.org/English/safety-prevention/at-play/Pages/sun-safety.aspx",
+  "https://ecampusontario.pressbooks.pub/medicalterminology2studentworkbook/chapter/integumentary-system/ (search summary)"
+ ]
+}

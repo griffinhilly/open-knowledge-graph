@@ -1,0 +1,582 @@
+{
+ "topic": "connecting-to-the-internet",
+ "understand": {
+  "way": "a computer goes online by Wi-Fi, by cable or by mobile data",
+  "join": "pick the right name, type the password, wait for the word Connected",
+  "name": "anybody can give a network any name; ask the owner which one is theirs",
+  "off": "much of a computer works without the internet",
+  "near": "bars show how well you hear the router, not whether the internet works"
+ },
+ "can": {
+  "needs": {
+   "claim": "recognize",
+   "does": "says what needs the internet and what does not"
+  },
+  "signs": {
+   "claim": "transfer",
+   "does": "reads the signs of a connection and picks the next step"
+  },
+  "join": {
+   "claim": "recognize",
+   "does": "puts the steps of joining a network in order"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "joins a known network on an own device"
+  },
+  "bars": {
+   "claim": "explain",
+   "does": "finds where the signal is good and says why"
+  },
+  "which": {
+   "claim": "explain",
+   "does": "chooses a network in a public place with reasons"
+  }
+ },
+ "errors": {
+  "thinks-it-needs-the-net": {
+   "looks": "thinks this needs the internet",
+   "suggests": "may think that a computer and the internet are one thing",
+   "next": "try it with airplane mode on"
+  },
+  "thinks-it-works-alone": {
+   "looks": "thinks this works without the internet",
+   "suggests": "the way outside cannot be seen",
+   "next": "ask: where does it come from right now?"
+  },
+  "picks-by-the-name": {
+   "looks": "trusts a network because of its name or strong signal",
+   "suggests": "names look official",
+   "next": "say: anybody can type any name; ask the staff"
+  },
+  "blames-the-machine": {
+   "looks": "thinks that the device is broken",
+   "suggests": "a missing connection feels like a broken machine",
+   "next": "ask: does a page that is already saved still open?"
+  },
+  "bars-taken-for-internet": {
+   "looks": "takes full bars for a working internet",
+   "suggests": "the bars and the internet look like one thing",
+   "next": "say: the bars only reach as far as the router"
+  },
+  "does-too-much": {
+   "looks": "picks a big or costly step before a small one",
+   "suggests": "may not know the quick checks",
+   "next": "ask: what could you check in ten seconds?"
+  },
+  "another-guess": {
+   "looks": "picks something that does not fit",
+   "suggests": "may be a guess",
+   "next": "read it again together: which words matter?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in the opposite order",
+   "suggests": "may have tapped the last one first",
+   "next": "ask: what must be there before anything else can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "swaps two steps",
+   "suggests": "the order may be new",
+   "next": "do it once for real and say each step"
+  }
+ },
+ "lines": {
+  "needs": "the internet is off. does it still work?",
+  "needs.off": "everything for this is already on the machine",
+  "needs.on": "this must come from another computer, or go to one",
+  "sign.plane": "what do you do first?",
+  "sign.plane.why": "airplane mode switches the Wi-Fi radio off",
+  "sign.far": "what is worth trying first?",
+  "sign.far.why": "walls and distance weaken the signal",
+  "sign.full": "what does this mean?",
+  "sign.full.why": "the bars show the way to the router; the trouble is beyond it",
+  "sign.lock": "what does the lock mean?",
+  "sign.lock.why": "a lock means that you need the password from the owner",
+  "sign.wrong": "what is the likely reason?",
+  "sign.wrong.why": "big and small letters count; let the screen show what you type if nobody looks",
+  "sign.same": "which one do you join?",
+  "sign.same.why": "a name proves nothing; the owner knows which one is right",
+  "sign.cable": "what can you still do?",
+  "sign.cable.why": "cable and Wi-Fi are two ways to the same router",
+  "sign.mobile": "how is the phone online now?",
+  "sign.mobile.why": "mobile data comes from the phone network and may cost extra",
+  "sign.auto": "why?",
+  "sign.auto.why": "a device keeps the networks it has joined and goes back to them",
+  "join": "you join a new Wi-Fi network at home. put the steps in order.",
+  "join.why": "you choose a name before you can type its password; a page only opens when you are connected"
+ },
+ "tasks": [
+  {
+   "id": "with-or-without",
+   "can": "needs",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "needs",
+    "groups": {
+     "off": "yes, it still works",
+     "on": "no, it needs the internet"
+    },
+    "items": [
+     {
+      "t": "Use the calculator on the computer",
+      "g": "off",
+      "e": {
+       "on": "thinks-it-needs-the-net"
+      }
+     },
+     {
+      "t": "Take a photo with the tablet",
+      "g": "off",
+      "e": {
+       "on": "thinks-it-needs-the-net"
+      }
+     },
+     {
+      "t": "Look at photos stored on the phone",
+      "g": "off",
+      "e": {
+       "on": "thinks-it-needs-the-net"
+      }
+     },
+     {
+      "t": "Write in a letter stored on the laptop",
+      "g": "off",
+      "e": {
+       "on": "thinks-it-needs-the-net"
+      }
+     },
+     {
+      "t": "Listen to a song stored on the phone",
+      "g": "off",
+      "e": {
+       "on": "thinks-it-needs-the-net"
+      }
+     },
+     {
+      "t": "Set an alarm on the phone",
+      "g": "off",
+      "e": {
+       "on": "thinks-it-needs-the-net"
+      }
+     },
+     {
+      "t": "Copy a file to a USB drive",
+      "g": "off",
+      "e": {
+       "on": "thinks-it-needs-the-net"
+      }
+     },
+     {
+      "t": "Draw in a paint program on the laptop",
+      "g": "off",
+      "e": {
+       "on": "thinks-it-needs-the-net"
+      }
+     },
+     {
+      "t": "Rename a folder on the computer",
+      "g": "off",
+      "e": {
+       "on": "thinks-it-needs-the-net"
+      }
+     },
+     {
+      "t": "Read an e-book already on the tablet",
+      "g": "off",
+      "e": {
+       "on": "thinks-it-needs-the-net"
+      }
+     },
+     {
+      "t": "Send an email to a friend",
+      "g": "on",
+      "e": {
+       "off": "thinks-it-works-alone"
+      }
+     },
+     {
+      "t": "Open a website for the first time",
+      "g": "on",
+      "e": {
+       "off": "thinks-it-works-alone"
+      }
+     },
+     {
+      "t": "Have a video call with a cousin far away",
+      "g": "on",
+      "e": {
+       "off": "thinks-it-works-alone"
+      }
+     },
+     {
+      "t": "Search the web for owls",
+      "g": "on",
+      "e": {
+       "off": "thinks-it-works-alone"
+      }
+     },
+     {
+      "t": "Watch a live game on the tablet",
+      "g": "on",
+      "e": {
+       "off": "thinks-it-works-alone"
+      }
+     },
+     {
+      "t": "Look up the weather right now",
+      "g": "on",
+      "e": {
+       "off": "thinks-it-works-alone"
+      }
+     },
+     {
+      "t": "Download a new game",
+      "g": "on",
+      "e": {
+       "off": "thinks-it-works-alone"
+      }
+     },
+     {
+      "t": "Get an update for the laptop",
+      "g": "on",
+      "e": {
+       "off": "thinks-it-works-alone"
+      }
+     },
+     {
+      "t": "Play against somebody in another town",
+      "g": "on",
+      "e": {
+       "off": "thinks-it-works-alone"
+      }
+     },
+     {
+      "t": "Read the newest news on a website",
+      "g": "on",
+      "e": {
+       "off": "thinks-it-works-alone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-sign-say",
+   "can": "signs",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "sign",
+    "items": [
+     {
+      "id": "plane",
+      "show": "No page loads. A small airplane stands where the Wi-Fi sign should be.",
+      "a": "turn airplane mode off",
+      "no": {
+       "buy a laptop": "does-too-much",
+       "move closer to the router": "another-guess"
+      }
+     },
+     {
+      "id": "far",
+      "show": "In the kitchen beside the router a video runs well. In the attic it stops again and again.",
+      "a": "sit closer to the router",
+      "no": {
+       "call the internet provider at once": "does-too-much",
+       "bring the laptop to a repair shop": "blames-the-machine"
+      }
+     },
+     {
+      "id": "full",
+      "show": "The Wi-Fi sign is full. It says: Connected, no internet.",
+      "a": "the trouble is beyond the router",
+      "no": {
+       "the internet works, and all websites are broken": "bars-taken-for-internet",
+       "the laptop has no Wi-Fi in it": "blames-the-machine"
+      }
+     },
+     {
+      "id": "lock",
+      "show": "You look at the list of networks. One name has a small lock beside it.",
+      "a": "it asks for a password",
+      "no": {
+       "it is broken": "another-guess",
+       "it is always safe, whoever owns it": "picks-by-the-name"
+      }
+     },
+     {
+      "id": "wrong",
+      "show": "You type the Wi-Fi password. The screen says that it is not correct.",
+      "a": "a letter is wrong, big or small",
+      "no": {
+       "the internet is down in the whole town": "blames-the-machine",
+       "the network does not like your laptop": "another-guess"
+      }
+     },
+     {
+      "id": "same",
+      "show": "In a library you see Library, Library Free and Library Guest Fast.",
+      "a": "the one the staff names",
+      "no": {
+       "the one with the strongest signal": "picks-by-the-name",
+       "the one without a lock, it is free": "picks-by-the-name"
+      }
+     },
+     {
+      "id": "cable",
+      "show": "The Wi-Fi of an old laptop is broken. The router works, and you have a network cable.",
+      "a": "plug the cable in",
+      "no": {
+       "nothing at all": "bars-taken-for-internet",
+       "throw the old laptop away and buy another": "does-too-much"
+      }
+     },
+     {
+      "id": "mobile",
+      "show": "You leave the house. The Wi-Fi sign on the phone goes, and pages still load.",
+      "a": "by mobile data",
+      "no": {
+       "by the Wi-Fi at home, it reaches everywhere": "bars-taken-for-internet",
+       "the pages were all stored on the phone": "thinks-it-works-alone"
+      }
+     },
+     {
+      "id": "auto",
+      "show": "You come home. The phone is on the home Wi-Fi, and nobody typed a password.",
+      "a": "it remembers this network",
+      "no": {
+       "the password was taken away": "another-guess",
+       "every phone can join every network": "another-guess"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "join-the-network",
+   "can": "join",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 8,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "join",
+      "steps": [
+       "Turn Wi-Fi on",
+       "Look at the list of names",
+       "Choose the name of your network",
+       "Type the password",
+       "Wait until it says Connected",
+       "Open a website to test it"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "join-on-yours",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dev": "a Windows 11 computer",
+      "way": "click the signs at the right end of the taskbar, then the arrow beside the Wi-Fi sign, choose the name, Connect"
+     },
+     {
+      "dev": "a Mac",
+      "way": "click the Wi-Fi sign in the bar at the top, choose the name"
+     },
+     {
+      "dev": "an iPhone or an iPad",
+      "way": "Settings, then Wi-Fi, then tap the name; a check mark shows that it is joined"
+     },
+     {
+      "dev": "an Android phone",
+      "way": "Settings, then Network and internet, then Internet, then tap the name; words differ from maker to maker"
+     },
+     {
+      "dev": "a Chromebook",
+      "way": "click the time at the bottom right, Settings, Network, Wi-Fi, choose the name, Connect"
+     }
+    ]
+   },
+   "materials": "{dev} | the home network, and its owner",
+   "setup": "the owner of the network agrees and types the password, or shows where it is written | first learner turns Wi-Fi off and looks at what changes",
+   "ask": "learner turns Wi-Fi on again and shows the way to the list: {way} | ask: which name is ours? how do you know? what does the lock mean? | the device may join by itself, because it remembers | ask: how can you check that it really works? | one check: open a page you have not opened today",
+   "watch": [
+    {
+     "see": "opens a new page to test it",
+     "means": "may know that Connected is not the whole story",
+     "next": "ask: what would you try if the page did not load?"
+    },
+    {
+     "see": "says it works because the sign is full",
+     "means": "sign and internet feel the same",
+     "next": "say: that is the way to the router. test the rest"
+    },
+    {
+     "see": "wants to join the network of the neighbors",
+     "means": "the name is on the list, so it seems open",
+     "next": "say: that is theirs; we use our own"
+    },
+    {
+     "see": "looks for the sign in another place",
+     "means": "menus differ and change",
+     "next": "describe what you see and look for the curved lines"
+    }
+   ],
+   "safety": "a child uses only a machine and an account that a grown-up has allowed; a grown-up decides about settings | the password is typed by its owner and not said aloud"
+  },
+  {
+   "id": "hunt-for-the-bars",
+   "can": "bars",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "test": "one step from the router, then at the far end of the home",
+      "why": "distance weakens the signal"
+     },
+     {
+      "test": "in the open doorway, then in the same room with the door closed",
+      "why": "a closed door may change little; thick walls, metal and water weaken it more"
+     },
+     {
+      "test": "on the same floor as the router, then on another floor or behind two walls",
+      "why": "floors and walls take much of the signal"
+     },
+     {
+      "test": "at one spot, twice, five minutes apart",
+      "why": "it goes up and down by itself, so one look is not enough"
+     }
+    ]
+   },
+   "materials": "a phone, a tablet or a laptop on the home Wi-Fi | paper and a pencil",
+   "setup": "learner draws a small map of the home",
+   "ask": "learner bets first: will there be a difference, and which way? | then tests: {test} | at each spot count the curved lines or bars and open one page | write it on the map | afterwards: {why} | ask: where should somebody sit for a video call? where would the router do the most good?",
+   "watch": [
+    {
+     "see": "bets, tests and corrects the bet",
+     "means": "works like a scientist",
+     "next": "ask: what else could make the difference?"
+    },
+    {
+     "see": "all bars are full everywhere",
+     "means": "likely in a small home; the sign is coarse",
+     "next": "compare how fast the same page or video starts, or say: here it is good everywhere"
+    },
+    {
+     "see": "says: more bars, so the internet is better",
+     "means": "true only for the piece as far as the router",
+     "next": "ask: what if the provider has a fault?"
+    },
+    {
+     "see": "wants to move the router",
+     "means": "a good idea to think through",
+     "next": "draw the new place on the map; the owner decides"
+    }
+   ],
+   "safety": "eyes on the way, not on the screen; no walking on stairs while looking at it | leave the router and its cables alone"
+  },
+  {
+   "id": "three-names-in-the-cafe",
+   "can": "which",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "a library",
+      "need": "look up a bus time",
+      "view": "ask at the desk for the name; then it is usually fine"
+     },
+     {
+      "place": "a cafe",
+      "need": "pay a bill",
+      "view": "usually safe on a known site with https, since the data is encrypted; mobile data or waiting until home is fine too"
+     },
+     {
+      "place": "an airport",
+      "need": "write to a friend that the plane is late",
+      "view": "ask or read the posters for the name; mobile data does it as well"
+     },
+     {
+      "place": "a hotel",
+      "need": "get online in your room, but the first page wants you to install a program",
+      "view": "no; close it and ask at the desk. a page that asks for the room number or to accept rules is common"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "write three made-up network names for {place} on paper, two of them nearly alike | say: you want to do this: {need}",
+   "ask": "learner says which name, how to find out, and what to check first | one view: {view} | ask: what does https in the address tell you, and what not?",
+   "watch": [
+    {
+     "see": "says: ask somebody who works there",
+     "means": "may know that a name proves nothing",
+     "next": "ask: and if nobody is there?"
+    },
+    {
+     "see": "picks the strongest or the free one",
+     "means": "sounds sensible",
+     "next": "ask: who gave it its name?"
+    },
+    {
+     "see": "says: public Wi-Fi is always dangerous",
+     "means": "older advice; today most sites encrypt what you send",
+     "next": "say: usually safe now; a false website is the bigger danger, on any network"
+    },
+    {
+     "see": "says: https means that the site is honest",
+     "means": "a common mix-up",
+     "next": "say: it means that nobody on the way can read it; a cheat can have it too"
+    }
+   ],
+   "safety": "made-up examples only: no real names, addresses, passwords or accounts | if a real message worries the learner: do not answer it and do not erase it; show it to a grown-up or somebody trusted | a child asks a grown-up before joining any network"
+  }
+ ],
+ "left_out": {
+  "router and modem and provider": "internet-connectivity-basics",
+  "protecting the home network": "securing-home-wifi-password-and-encryption",
+  "which link is broken": "internet-connectivity-basics"
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/windows/fix-wi-fi-connection-issues-in-windows-9424a1f7-6a3b-65a6-4d78-7f07eee84d2c",
+  "https://support.apple.com/en-us/111786",
+  "https://support.google.com/android/answer/9075847",
+  "https://consumer.ftc.gov/articles/are-public-wi-fi-networks-safe-what-you-need-know",
+  "https://doaj.org/article/16e6ae9205ab49428e967be652b7054c (summary only)",
+  "https://docta.ucm.es/entities/publication/313dbb0d-bee3-4bc7-b24f-3792ce047bf3 (summary only)",
+  "https://support.google.com/chromebook/answer/1047420",
+  "https://support.apple.com/en-us/111107",
+  "https://support.microsoft.com/windows/1f881677-b569-0cd5-010d-e3cd3579d263"
+ ]
+}

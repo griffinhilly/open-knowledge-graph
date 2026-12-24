@@ -1,0 +1,518 @@
+{
+ "topic": "exercise-and-being-active",
+ "understand": {
+  "counts": "anything that makes the body work counts: play, chores, walking, dancing, wheeling | pieces of the day add up",
+  "much": "advice for ages 6 to 17: an hour or more a day, most of it making the heart beat faster; on about 3 days something that works the muscles hard, and something with jumps or pushes for the bones",
+  "does": "over weeks heart, muscles and bones get stronger; many people sleep and feel better",
+  "tired": "tired after moving is ordinary and passes; pain is a sign to stop",
+  "all": "every body can be active in its own way; it is not about looks or weight"
+ },
+ "can": {
+  "counts": {
+   "claim": "recognize",
+   "does": "tells moving from being near sport"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "gives the reason for what the body does"
+  },
+  "kinds": {
+   "claim": "produce",
+   "does": "finds moves for heart, muscles and bones"
+  },
+  "game": {
+   "claim": "produce",
+   "does": "makes a game for a place"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "answers a wrong idea about exercise"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and ask what it does or where it belongs"
+  },
+  "only-sport-counts": {
+   "looks": "says work or play is not being active",
+   "suggests": "may think it needs a team or a uniform",
+   "next": "ask: which muscles are working there?"
+  },
+  "near-sport-counts": {
+   "looks": "counts watching or hearing sport",
+   "suggests": "may go by the word in it",
+   "next": "ask: what is the body doing?"
+  },
+  "pain-is-good": {
+   "looks": "plays on with pain or after a knock on the head",
+   "suggests": "may have heard: no pain, no gain",
+   "next": "say: tired is fine, pain means stop and tell someone"
+  },
+  "picks-an-odd-reason": {
+   "looks": "gives a reason that does not fit the body",
+   "suggests": "may not link muscles, oxygen and heart yet",
+   "next": "move for one minute together and ask what the muscles need"
+  },
+  "thinks-tired-means-weaker": {
+   "looks": "says exercise makes people weak",
+   "suggests": "goes by how it feels right after",
+   "next": "ask: what could you not do last year that you can do now?"
+  },
+  "must-be-in-one-piece": {
+   "looks": "says short pieces do not count",
+   "suggests": "may think of one long training",
+   "next": "add up the pieces of a made-up day"
+  }
+ },
+ "lines": {
+  "active-or-not": "is the body being active, or resting?",
+  "active-or-not.act": "the muscles are working here, so it counts, with or without a team",
+  "active-or-not.rest": "the big muscles rest here; hearing, seeing or talking about sport does not move the body",
+  "move.heart": "why?",
+  "move.heart.why": "blood carries oxygen to the muscles | a faster heart brings more of it",
+  "move.weeks": "what has changed?",
+  "move.weeks.why": "heart and muscles answer to regular work by getting stronger",
+  "move.tired": "what is true?",
+  "move.tired.why": "the tired feeling passes with food and rest | regular moving builds the body up",
+  "move.chest": "what do you do?",
+  "move.chest.why": "chest pain while moving is a reason to stop | a grown-up calls a doctor now | someone passes out or struggles for breath: emergency number",
+  "move.head": "what is right?",
+  "move.head.why": "a hard knock to the head can do harm that nobody sees | no more play that day, and only again when a doctor says so | very sleepy, confused, or throwing up again and again: some of the signs for the emergency number",
+  "move.bits": "does that make an hour of moving?",
+  "move.bits.why": "the body has worked in each of them",
+  "move.bones": "which gives them the most push?",
+  "move.bones.why": "each landing sends a push through the bones",
+  "move.wheels": "is that exercise?",
+  "move.wheels.why": "his muscles turn the wheels and his heart beats faster"
+ },
+ "tasks": [
+  {
+   "id": "active-or-resting",
+   "can": "counts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "active-or-not",
+    "groups": {
+     "act": "being active",
+     "rest": "resting"
+    },
+    "items": [
+     {
+      "t": "raking leaves",
+      "g": "act",
+      "e": {
+       "rest": "only-sport-counts"
+      }
+     },
+     {
+      "t": "walking to school",
+      "g": "act",
+      "e": {
+       "rest": "only-sport-counts"
+      }
+     },
+     {
+      "t": "racing in a wheelchair",
+      "g": "act",
+      "e": {
+       "rest": "only-sport-counts"
+      }
+     },
+     {
+      "t": "dancing in the kitchen",
+      "g": "act",
+      "e": {
+       "rest": "only-sport-counts"
+      }
+     },
+     {
+      "t": "carrying bags up the stairs",
+      "g": "act",
+      "e": {
+       "rest": "only-sport-counts"
+      }
+     },
+     {
+      "t": "playing tag",
+      "g": "act",
+      "e": {
+       "rest": "only-sport-counts"
+      }
+     },
+     {
+      "t": "mopping the floor",
+      "g": "act",
+      "e": {
+       "rest": "only-sport-counts"
+      }
+     },
+     {
+      "t": "watching a soccer game on TV",
+      "g": "rest",
+      "e": {
+       "act": "near-sport-counts"
+      }
+     },
+     {
+      "t": "reading about famous runners",
+      "g": "rest",
+      "e": {
+       "act": "near-sport-counts"
+      }
+     },
+     {
+      "t": "playing a car race with your thumbs",
+      "g": "rest",
+      "e": {
+       "act": "near-sport-counts"
+      }
+     },
+     {
+      "t": "riding to the pool in a car",
+      "g": "rest",
+      "e": {
+       "act": "near-sport-counts"
+      }
+     },
+     {
+      "t": "lying down with dance music on",
+      "g": "rest",
+      "e": {
+       "act": "near-sport-counts"
+      }
+     },
+     {
+      "t": "sitting on the bench in a team shirt",
+      "g": "rest",
+      "e": {
+       "act": "near-sport-counts"
+      }
+     },
+     {
+      "t": "looking for running shoes online",
+      "g": "rest",
+      "e": {
+       "act": "near-sport-counts"
+      }
+     },
+     {
+      "t": "pushing a friend on a swing",
+      "g": "act",
+      "e": {
+       "rest": "only-sport-counts"
+      }
+     },
+     {
+      "t": "digging in the sand",
+      "g": "act",
+      "e": {
+       "rest": "only-sport-counts"
+      }
+     },
+     {
+      "t": "swimming in a lake with a grown-up",
+      "g": "act",
+      "e": {
+       "rest": "only-sport-counts"
+      }
+     },
+     {
+      "t": "listening to a match on the radio",
+      "g": "rest",
+      "e": {
+       "act": "near-sport-counts"
+      }
+     },
+     {
+      "t": "playing soccer with a game controller",
+      "g": "rest",
+      "e": {
+       "act": "near-sport-counts"
+      }
+     },
+     {
+      "t": "talking about the race at supper",
+      "g": "rest",
+      "e": {
+       "act": "near-sport-counts"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-going-on",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "move",
+    "items": [
+     {
+      "id": "heart",
+      "show": "Nia runs up a hill. Her heart beats faster.",
+      "a": "Her muscles need more oxygen",
+      "no": {
+       "Her heart is trying to cool the hill air": "picks-an-odd-reason",
+       "Her feet shake it": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "weeks",
+      "show": "Theo swims twice a week. After two months the stairs feel easier.",
+      "a": "His heart and muscles are stronger",
+      "no": {
+       "His tiredness is used up": "picks-an-odd-reason",
+       "His lungs have stopped working so hard for him": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "tired",
+      "show": "After a long game Ana is worn out. Her brother says sport makes people weak.",
+      "a": "Tired now, stronger over weeks",
+      "no": {
+       "He is right, she lost strength for good": "thinks-tired-means-weaker",
+       "He is right, muscles wear out like shoes": "thinks-tired-means-weaker"
+      }
+     },
+     {
+      "id": "chest",
+      "show": "During a race your chest hurts.",
+      "a": "Stop and tell a grown-up",
+      "no": {
+       "Run on, pain makes you stronger": "pain-is-good",
+       "Just slow down": "pain-is-good"
+      }
+     },
+     {
+      "id": "head",
+      "show": "Max bangs his head hard in a game. He wants to play on.",
+      "a": "He stops, a grown-up is told",
+      "no": {
+       "He plays on": "pain-is-good",
+       "He sits out for one minute, then plays on": "pain-is-good"
+      }
+     },
+     {
+      "id": "bits",
+      "show": "Ten minutes of walking, twenty of tag, thirty on a bike.",
+      "a": "Yes, the pieces add up",
+      "no": {
+       "No, it has to be one hour without a stop": "must-be-in-one-piece",
+       "No, only the bike": "only-sport-counts"
+      }
+     },
+     {
+      "id": "bones",
+      "show": "Bones get stronger when they feel pushes.",
+      "a": "Jumping rope",
+      "no": {
+       "Floating on your back in a pool": "picks-an-odd-reason",
+       "Stretching": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "wheels",
+      "show": "Ray uses a wheelchair and races his friends.",
+      "a": "Yes, his heart and arms work",
+      "no": {
+       "No, exercise is done with the legs": "only-sport-counts",
+       "No, because the wheels do all the work": "only-sport-counts"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-jobs",
+   "can": "kinds",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "moves for the heart",
+      "sign": "it beats faster and you breathe harder, but you can still talk"
+     },
+     {
+      "job": "moves for the muscles",
+      "sign": "some muscle gets warm and tired: pushing, pulling, climbing, holding yourself up"
+     },
+     {
+      "job": "moves for the bones",
+      "sign": "there is a push or a landing: small jumps, stamping, pushing hands against a wall"
+     }
+    ]
+   },
+   "materials": "a clear floor | paper and pencil",
+   "setup": "say: some moves make the heart beat faster, some make muscles work hard, some give the bones a push | today look for: {job}",
+   "ask": "ask: invent two moves, one standing and one sitting. show me slowly | how can you tell that it does this job? | answer: {sign} | ask: which move does two jobs at once?",
+   "watch": [
+    {
+     "see": "explains the choice by what the body feels",
+     "means": "may link a move with its job",
+     "next": "ask for one that a grandparent could do"
+    },
+    {
+     "see": "shows one move for everything",
+     "means": "likes that one",
+     "next": "ask: which part of you works hardest now?"
+    },
+    {
+     "see": "says it only counts with a coach or a gym",
+     "means": "has seen it so",
+     "next": "do it together, then ask: did your muscles know that there was no coach?"
+    },
+    {
+     "see": "wants to show how strong or fast they are",
+     "means": "enjoys it",
+     "next": "say: we only look for what the move does, nobody has to win"
+    },
+    {
+     "see": "wheezes or struggles for air, or lips look blue or gray with no crying fit just before",
+     "means": "an illness, not a feeling",
+     "next": "call 911 or your emergency number now if any of these: struggles for each breath | very tight wheeze | can barely speak or cry | blue or gray lips or face | hard to wake, passed out or stopped breathing | may have choked on something | began suddenly after a sting, a medicine or a food | go to the emergency room now if the wheeze is loud, the ribs pull in with each breath, or it gets worse | any other wheeze: call child's doctor now | use the medicine plan if child has one"
+    }
+   ],
+   "safety": "clear floor, no socks on a slippery floor | easy pace: child can still talk in sentences; a sitting version counts just as much | stop if dizzy, unwell, very short of breath or anything hurts | a child whose doctor limits activity follows that plan | passes out while moving: call 911 or your emergency number | chest pain while moving: stop, call child's doctor now"
+  },
+  {
+   "id": "a-game-for-here",
+   "can": "game",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "a small room with neighbors below",
+      "things": "two pairs of rolled socks"
+     },
+     {
+      "place": "a yard or a park, away from cars",
+      "things": "a soft ball or a scarf"
+     },
+     {
+      "place": "a hallway without stairs",
+      "things": "five paper plates, taped to the floor"
+     },
+     {
+      "place": "chairs in a circle",
+      "things": "a light scarf"
+     }
+    ]
+   },
+   "materials": "{things} | paper for the rules",
+   "setup": "place: {place} | the game must make everybody move and be fair to players of different ages and bodies",
+   "ask": "say: invent a game for this place. what are the rules? how does it begin and end? | play it for a few minutes | then say: change one rule to make it better. what will you change? | there is no wrong game",
+   "watch": [
+    {
+     "see": "changes a rule after trying it",
+     "means": "thinks like a designer",
+     "next": "ask: who might not be able to play yet? what would help?"
+    },
+    {
+     "see": "makes a game where one person is out early",
+     "means": "most games do that",
+     "next": "ask: what could the person who is out do, so that they keep moving?"
+    },
+    {
+     "see": "has no idea how to begin",
+     "means": "a blank page is hard",
+     "next": "begin with a game you both know, and change one thing"
+    },
+    {
+     "see": "wheezes or struggles for air, or lips look blue or gray with no crying fit just before",
+     "means": "an illness, not a feeling",
+     "next": "call 911 or your emergency number now if any of these: struggles for each breath | very tight wheeze | can barely speak or cry | blue or gray lips or face | hard to wake, passed out or stopped breathing | may have choked on something | began suddenly after a sting, a medicine or a food | go to the emergency room now if the wheeze is loud, the ribs pull in with each breath, or it gets worse | any other wheeze: call child's doctor now | use the medicine plan if child has one"
+    }
+   ],
+   "safety": "clear floor, no socks on a slippery floor | easy pace: child can still talk in sentences; a sitting version counts just as much | stop if dizzy, unwell, very short of breath or anything hurts | a child whose doctor limits activity follows that plan | passes out while moving: call 911 or your emergency number | chest pain while moving: stop, call child's doctor now | scarf never around a neck, put it away after | nothing breakable near, no running with things in the mouth, away from stairs and windows"
+  },
+  {
+   "id": "someone-says",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "I am not on a team, so I get no exercise",
+      "answer": "playing, walking, dancing and helping at home all work the body"
+     },
+     {
+      "claim": "If it does not hurt, it does no good",
+      "answer": "no: moving can be fun and still help; pain is a sign to stop"
+     },
+     {
+      "claim": "I was very active on Saturday, so that is enough for the week",
+      "answer": "good for Saturday; the body does best with some every day"
+     },
+     {
+      "claim": "Exercise is only for the muscles you can see",
+      "answer": "the heart is a muscle too, and bones, sleep and mood gain as well"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: someone tells you: \"{claim}\"",
+   "ask": "ask: what would you answer? give a reason | answer: {answer}",
+   "watch": [
+    {
+     "see": "answers with what happens in the body",
+     "means": "may understand why moving helps",
+     "next": "ask: what would make that person want to try?"
+    },
+    {
+     "see": "agrees",
+     "means": "may feel the same",
+     "next": "ask: which kind of moving do you like? does that count?"
+    },
+    {
+     "see": "says people should move to be thin",
+     "means": "picks it up from others",
+     "next": "say: people of every size move, for strong hearts, for sleep and for fun"
+    },
+    {
+     "see": "says they are bad at sport",
+     "means": "many children feel that",
+     "next": "say: walking, dancing and climbing need no score"
+    }
+   ],
+   "safety": "talk only | no remarks on anyone's body or fitness"
+  }
+ ],
+ "left_out": {
+  "counting pulse": "my-heart-beats",
+  "how joints and muscles work": "how-my-body-moves",
+  "tests of speed or strength": "no comparing bodies",
+  "weight": "not what this page is about"
+ },
+ "sources": [
+  "https://www.cdc.gov/physical-activity-basics/guidelines/children.html",
+  "https://kidshealth.org/SeattleCH/en/parents/fainting.html (from the safety list)",
+  "https://www.cdc.gov/heads-up/signs-symptoms/index.html (from the safety list)"
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "title": "Chapter books",
+ "intro": "Your child is learning to follow a longer story that comes in parts, and to keep it in their head between one part and the next.",
+ "errors": {
+  "already-answered": {
+   "means": "Your child may be asking about the words and not about what is missing.",
+   "next": "Ask, \"Do we know that already?\""
+  },
+  "does-not-matter": {
+   "means": "Your child may take any question for the open one.",
+   "next": "Ask, \"Would you read on to find that out?\""
+  },
+  "must-read-on": {
+   "means": "Your child may feel that stopping is wrong.",
+   "next": "Say, \"A book waits for you.\""
+  },
+  "forgot-the-last-chapter": {
+   "means": "Long stories are hard to hold.",
+   "next": "Read the first line again. Ask, \"What was in there?\""
+  },
+  "gives-up": {
+   "means": "Your child may think that forgetting is a failure.",
+   "next": "Say, \"Everybody forgets. Let us look back.\""
+  },
+  "misses-the-pull": {
+   "means": "Endings like this may be new to your child.",
+   "next": "Ask, \"What do you want to know now?\""
+  },
+  "not-in-the-text": {
+   "means": "Your child may be filling a gap with their own ideas.",
+   "next": "Ask, \"Which words say so?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be settling on the first answer that seems to fit.",
+   "next": "Read all three answers, then try each one before choosing."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to your child, or a guess.",
+   "next": "Read the clue again. Your child says in their own words what it tells."
+  }
+ },
+ "tasks": {
+  "what-is-still-open": {
+   "title": "What is still open?",
+   "about": "This checks whether your child can find the open question at the end of a chapter, and use an earlier chapter."
+  },
+  "find-the-chapter": {
+   "title": "Find the chapter title",
+   "about": "This checks whether your child can match what happens with a chapter title."
+  },
+  "three-evenings": {
+   "title": "A story in three parts",
+   "materials": "None.",
+   "setup": "No book is needed. Tell one part each evening, or at three meals. Part 1: {one} Part 2: {two} Part 3: {three} With a book, do the same one chapter at a time, read by your child, by you, or by turns.",
+   "say": "Before part 2 and part 3 ask, \"Where were we? Who is in it, what do they want, what was open?\" Your child tells it in two or three sentences. Ask, \"What do you think comes now?\" Then go on.",
+   "watch": [
+    {
+     "see": "Tells who, what they want and what was open.",
+     "means": "Your child may be able to carry a story from day to day.",
+     "next": "Try four days between two parts."
+    },
+    {
+     "see": "Tells every little thing.",
+     "means": "Your child remembers well.",
+     "next": "Ask, \"What do we need for tonight?\""
+    },
+    {
+     "see": "Does not remember.",
+     "means": "That happens to everybody.",
+     "next": "Say the last sentence of the part before, and wait."
+    },
+    {
+     "see": "Wants the next part now.",
+     "means": "The pull works.",
+     "next": "It is your choice. If you wait, your child can guess what comes."
+    }
+   ],
+   "safety": "Wells, holes and lids: in real life no child goes near or climbs in. Get a grown-up."
+  },
+  "make-the-chapters": {
+   "title": "Make the chapters",
+   "materials": "Paper and pencil.",
+   "setup": "Choose {from}.",
+   "say": "\"Cut it into four chapters. Give each a title that makes one curious and does not tell too much.\" Then your child decides where each chapter stops: after the answer, or just before it. Your child reads out the titles and you guess what happens. Ask, \"Which end would keep you awake?\"",
+   "watch": [
+    {
+     "see": "Stops one chapter just before an answer.",
+     "means": "Your child may see how writers pull you on.",
+     "next": "Your child writes the last line of that chapter."
+    },
+    {
+     "see": "Gives a title that tells the whole chapter.",
+     "means": "Your child has the main thing.",
+     "next": "Ask, \"How could you say it so that I still wonder?\""
+    },
+    {
+     "see": "Cuts it into equal lengths.",
+     "means": "That is a start. Chapters go by what happens.",
+     "next": "Ask, \"Where does something new begin?\""
+    },
+    {
+     "see": "Finds it too long to write.",
+     "means": "Telling is enough.",
+     "next": "Your child tells, and you write the titles."
+    }
+   ]
+  },
+  "does-it-fit-me": {
+   "title": "Does it fit me?",
+   "materials": "Books from a shelf or a library, a comic, a recording or an online book. If there are none, three stories that you start to tell.",
+   "setup": "Put out {what}. Nobody says which one is for which age.",
+   "say": "Your child tries the first pages, or the first minutes, of each. After each ask, \"Do you want to know what happens? Can you follow it?\" Your child chooses a way: alone, by turns, you read, or a recording with the book in hand. Say, \"You can change your mind after a few chapters.\" Do not count pages, and do not compare with brothers, sisters or friends.",
+   "watch": [
+    {
+     "see": "Chooses and gives a reason.",
+     "means": "Your child may be learning what suits them.",
+     "next": "Write the reason down. It helps to find the next one."
+    },
+    {
+     "see": "Chooses one with many hard words, and loves it.",
+     "means": "Wanting to know is strong.",
+     "next": "Share it. You read a page, and your child reads a line or a page."
+    },
+    {
+     "see": "Chooses a short one with pictures.",
+     "means": "That is a good choice.",
+     "next": "Say, \"Enjoy it.\" Say no word about age."
+    },
+    {
+     "see": "Says that all books are boring.",
+     "means": "Your child may not have met the right one, or reading may be hard work.",
+     "next": "Try facts, comics, jokes or a recording. If print stays hard, ask the teacher what help there is."
+    }
+   ],
+   "safety": "Online, you find the recording or the book."
+  }
+ },
+ "lines": {
+  "title": "This happens in one chapter of a book. Which chapter title fits? Tap one. Then tap the check mark.",
+  "hook.step": "The chapter ends here. Which question does it leave open? Tap one. Then tap the check mark.",
+  "hook.step.why": "A foot is on the step, and all the others are out. That is what we want to know now.",
+  "hook.ship": "The chapter ends here. Which question does it leave open? Tap one. Then tap the check mark.",
+  "hook.ship.why": "Nine left and ten came back. The number does not fit.",
+  "hook.box": "The chapter ends here. Which question does it leave open? Tap one. Then tap the check mark.",
+  "hook.box.why": "Nobody has told us what is in the box. The snow is melting, so the time to open it has come.",
+  "hook.race": "The chapter ends here. Which question does it leave open? Tap one. Then tap the check mark.",
+  "hook.race.why": "She could win or help. She has to choose, and the chapter stops before she does.",
+  "hook.sleep": "Is this a good place to stop for the night? Tap one. Then tap the check mark.",
+  "hook.sleep.why": "All forty are in. Not every chapter ends with a pull, and you may stop wherever you like.",
+  "hook.letter": "The chapter ends here. Which question does it leave open? Tap one. Then tap the check mark.",
+  "hook.letter.why": "He says before she gets here, and does not say who she is.",
+  "hook.back": "Why does Pim cry out? Tap one. Then tap the check mark.",
+  "hook.back.why": "You need the earlier chapter for this. Looking back is a good idea when you have forgotten.",
+  "hook.lost": "What helps you most now? Tap one. Then tap the check mark.",
+  "hook.lost.why": "Find the place where Dot comes in, or read the end of the last chapter again. Everybody forgets things in a long book.",
+  "hook.pull": "Why did the author stop just there? Tap one. Then tap the check mark.",
+  "hook.pull.why": "Stopping before the answer pulls you into the next chapter. This is called a cliffhanger.",
+  "title.why": "A title often names the heart of the chapter, without telling it all.",
+  "title.cake": "The metal thing in her slice is a key.",
+  "title.locks": "She meets one lock after another, and not one opens. The title counts them.",
+  "title.nobody": "It has been shut for years, so nobody goes there.",
+  "title.beach": "She has to wait out the rain and cannot get away.",
+  "title.two": "Now there are two who look for it.",
+  "title.friend": "He was becoming a friend, and now he is gone with it.",
+  "title.steps": "She climbs and counts to two hundred.",
+  "title.sorry": "He is sorry for what he did.",
+  "title.works": "Nobody had used it for years, and now it shines.",
+  "title.answer": "The horn comes from a ship, as if it answered the light.",
+  "title.keepers": "They are the ones who look after it from now on.",
+  "title.notebook": "The ships were written down long ago."
+ }
+}

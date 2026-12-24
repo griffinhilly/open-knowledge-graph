@@ -1,0 +1,163 @@
+{
+ "title": "Listening to music actively",
+ "intro": "Your child is learning to choose one thing in a piece of music and follow it. Two people can notice different things and both be right.",
+ "errors": {
+  "follows-the-name": {
+   "means": "Your child may go by an instrument that is named. A name is easier to catch than what is said about it.",
+   "next": "Ask, \"What about the drums? How loud, or how fast?\""
+  },
+  "mixes-loud-and-fast": {
+   "means": "Your child may take loud for fast or the other way round. The two often come together in music.",
+   "next": "Clap slow and loud, then fast and soft."
+  },
+  "misses-what-comes-back": {
+   "means": "Your child may not see that a part returns. The order of parts is the hardest to follow.",
+   "next": "Give each part a letter or a color."
+  },
+  "louder-is-better": {
+   "means": "Your child may turn the music up in order to hear more. Loud feels close.",
+   "next": "Play it softly and listen for one thing."
+  },
+  "bad-ears": {
+   "means": "Your child may blame their ears or themselves, and may think that good listeners hear all at once.",
+   "next": "Play it again and look for just that thing."
+  },
+  "only-some-music": {
+   "means": "Your child may think it works with one kind of music only, having met it in one kind of lesson.",
+   "next": "Try it with the next song on the radio."
+  },
+  "liking-is-not-hearing": {
+   "means": "Your child may answer with a liking. Most talk about music is about taste.",
+   "next": "Ask, \"Which sound makes you say so?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear to your child yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Read the clue again and ask your child to say what it tells."
+  }
+ },
+ "tasks": {
+  "what-was-noticed": {
+   "title": "What was noticed?",
+   "about": "This checks whether your child can tell which side of the music a remark is about."
+  },
+  "a-good-way-to-listen": {
+   "title": "A good way to listen",
+   "about": "This checks whether your child can choose a good way to find out something about a piece."
+  },
+  "map-of-a-song": {
+   "title": "Map of a song",
+   "materials": "Paper, colored pencils and {piece}.",
+   "setup": "Play it first yourself, so that you know where the parts begin.",
+   "say": "\"First we only listen.\" The second time, your child draws a new box for each new part, and a part that comes back gets the same color. The third time, your child puts one word or sign into each box, such as an instrument, or loud and soft. Ask, \"Where are we now?\" and let your child point while it plays. Then ask, \"What would happen if the last part were left out?\"",
+   "watch": [
+    {
+     "see": "Uses the same color for parts that return.",
+     "means": "Your child hears how the piece is built.",
+     "next": "Ask, \"Is it quite the same the second time?\""
+    },
+    {
+     "see": "Draws a new box for every line of the words.",
+     "means": "Your child is going by the words.",
+     "next": "Hum it with no words and listen for the tune that returns."
+    },
+    {
+     "see": "Has boxes that do not match the music.",
+     "means": "It goes by fast.",
+     "next": "Stop after each part."
+    },
+    {
+     "see": "Has a map that differs from yours.",
+     "means": "Both can be sound.",
+     "next": "Tell each other what made you draw a new box."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  },
+  "two-listeners": {
+   "title": "Two listeners",
+   "materials": "One piece of music, two or three minutes long, and paper and a pencil for both.",
+   "setup": "Say, \"I follow {me}. You follow {you}.\"",
+   "say": "Listen, with no talking. Then tell each other what you found, and the other may ask questions. Play it again and check what the other one said. Then change jobs.",
+   "watch": [
+    {
+     "see": "Tells more than you expected.",
+     "means": "Your child can follow one thing for a while.",
+     "next": "Ask, \"When did it change?\""
+    },
+    {
+     "see": "Jumps to another thing.",
+     "means": "Something else was stronger.",
+     "next": "That is fine. Ask what pulled your child away."
+    },
+    {
+     "see": "Says, \"Nothing happened.\"",
+     "means": "It may have stayed the same.",
+     "next": "That is a finding too. Ask, \"Was it so to the very end?\""
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  },
+  "listen-to-yourself": {
+   "title": "Listen to yourself",
+   "materials": "A phone that records, and a song or a piece your child can sing or play.",
+   "setup": "Record one short part.",
+   "say": "Before you play it back, choose one thing to listen for: {goal}. Listen. Your child says what was there, first something that worked. Choose one thing to change and record again. Ask, \"Can you hear the change?\" Delete both if your child wants.",
+   "watch": [
+    {
+     "see": "Hears a difference.",
+     "means": "Your child can use the ear to practice.",
+     "next": "Ask, \"What next?\""
+    },
+    {
+     "see": "Says, \"My voice sounds strange.\"",
+     "means": "Everybody finds that at first.",
+     "next": "Say, \"So do I, with mine. We listen for {goal} only.\""
+    },
+    {
+     "see": "Finds only faults.",
+     "means": "Your child may be hard on themselves.",
+     "next": "Ask for one good spot before anything else."
+    },
+    {
+     "see": "Does not want to hear it.",
+     "means": "That is allowed.",
+     "next": "Clap or tap something and record that."
+    }
+   ],
+   "safety": "The recording stays with you. Send it to nobody. Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  }
+ },
+ "lines": {
+  "note": "What is this listener noticing? Tap one. Then tap the check mark.",
+  "note.i": "It names who makes the sound.",
+  "note.l": "It tells how strong the sound is.",
+  "note.s": "It tells how quickly the beat goes.",
+  "note.f": "It tells how the parts of the piece follow each other.",
+  "note.r1": "It tells who plays now, not whether a part returns.",
+  "note.r2": "Drums and singer are named, but the remark is about how strong they sound.",
+  "note.r3": "It is about the speed. The drummer is only the one who does it.",
+  "note.r4": "The guitar is named, but the remark is that the opening comes back.",
+  "way.drums": "What helps most? Tap one. Then tap the check mark.",
+  "way.drums.why": "Follow one thing at a time. Louder is not clearer.",
+  "way.bass": "What does this show? Tap one. Then tap the check mark.",
+  "way.bass.why": "Once you know what to follow, you can find it.",
+  "way.two": "Who listened well? Tap one. Then tap the check mark.",
+  "way.two.why": "Nobody follows everything at once. Together they know more.",
+  "way.boring": "Which answer fits the question Kai's sister asks? Tap one. Then tap the check mark.",
+  "way.boring.why": "Kai's sister asks for something you can hear. Liking it or not is Kai's own matter.",
+  "way.hiphop": "What is true? Tap one. Then tap the check mark.",
+  "way.hiphop.why": "Every kind of music has something to follow.",
+  "way.ring": "What does the ringing tell? Tap one. Then tap the check mark.",
+  "way.ring.why": "Ringing is a warning sign. Loud sound can harm hearing for good. Turn it down, take breaks and tell a grown-up.",
+  "way.band": "Why does the drummer do that? Tap one. Then tap the check mark.",
+  "way.band.why": "People who play together listen all the time.",
+  "way.second": "What does this show? Tap one. Then tap the check mark.",
+  "way.second.why": "The recording is the same. Mei could go further, because Mei knew the first part.",
+  "way.question": "Which question can you answer by listening? Tap one. Then tap the check mark.",
+  "way.question.why": "The answer must be in the sound."
+ }
+}

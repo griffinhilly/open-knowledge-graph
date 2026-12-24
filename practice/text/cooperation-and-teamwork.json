@@ -1,0 +1,180 @@
+{
+ "title": "Teamwork",
+ "intro": "Your child is learning that cooperating means people work toward the same thing and each one's part counts. It helps when all know the goal, who does what, and what to do when somebody is stuck.",
+ "errors": {
+  "takes-over": {
+   "means": "Your child may want it to be good, or fast.",
+   "next": "Ask, \"What is left for the others to do?\""
+  },
+  "keeps-it-inside": {
+   "means": "Your child may not want to upset anybody.",
+   "next": "Ask, \"How could the others find out what you think?\""
+  },
+  "looks-for-someone-to-blame": {
+   "means": "Your child is let down, or was blamed before.",
+   "next": "Ask, \"What broke, and what would help now?\""
+  }
+ },
+ "tasks": {
+  "what-keeps-it-going": {
+   "title": "What keeps it going?",
+   "about": "This checks whether your child can find the next step that keeps a team going."
+  },
+  "one-hand-each": {
+   "title": "One hand each",
+   "materials": "You need {need}.",
+   "setup": "Each of you uses one hand only, and the other hand stays behind your back. If that is not possible or does not suit one of you, choose another rule together, such as: one holds, the other moves. The job: {job}.",
+   "say": "Before you begin, say, \"Let's plan it in two sentences.\" Do it. Stop halfway and ask, \"What does your partner need from you now?\" When it is done, or when you have had enough, ask, \"What helped? What got in the way?\" Do it once more with one change. Something that often helps: {tip}.",
+   "watch": [
+    {
+     "see": "Says what is needed: \"Hold it there,\" \"Wait,\" \"Now.\"",
+     "means": "Your child may see that a partner cannot read thoughts.",
+     "next": "Swap, so that the one who followed now gives the words."
+    },
+    {
+     "see": "Does it all with their own hand while you hold nothing.",
+     "means": "Your child is quick and likes to finish.",
+     "next": "Hold your hand out and ask, \"What shall I do?\""
+    },
+    {
+     "see": "Gets cross when it slips.",
+     "means": "Your child wants it to work.",
+     "next": "Say, \"It is meant to be awkward. Shall we go on or stop?\""
+    },
+    {
+     "see": "Finds a trick, such as using the table or an elbow.",
+     "means": "Your child solves the problem in their own way.",
+     "next": "Say, \"Good. How did you get the idea?\""
+    }
+   ],
+   "safety": "{safe} Use no clock, and have no other pair to beat.",
+   "values": {
+    "clear floor": "Clear the floor.",
+    "edges of paper can cut: go slowly": "Edges of paper can cut, so go slowly.",
+    "nothing over a face or head": "Put nothing over a face or head.",
+    "walk, do not run; not on stairs": "Walk, do not run, and not on stairs."
+   }
+  },
+  "who-does-what": {
+   "title": "Who does what?",
+   "materials": "Paper and a pencil.",
+   "setup": "A real job, or a make-believe one: {job}. The people: {people}.",
+   "say": "Ask, \"What has to be done?\" Make a list of small jobs. Then ask, \"Who does which?\" For each person ask, \"What can you do? What would you like? What do you not like?\" {twist} Say how you will notice that each part is done. Ask, \"Is that fair? Why, even if the parts are not the same size?\"",
+   "watch": [
+    {
+     "see": "Gives parts that fit the people.",
+     "means": "Your child may see that parts need not be alike.",
+     "next": "Ask, \"Who has the part nobody wanted? How can we make up for that?\""
+    },
+    {
+     "see": "Gives themselves the best parts.",
+     "means": "Your child knows what they like.",
+     "next": "Ask, \"What would {who} say to this list?\""
+    },
+    {
+     "see": "Gives everybody exactly the same.",
+     "means": "Your child takes equal for fair.",
+     "next": "Ask, \"What if one of them is four years old?\""
+    },
+    {
+     "see": "Forgets one person.",
+     "means": "That is easy to do with quiet ones.",
+     "next": "Ask, \"Who has nothing to do yet?\""
+    }
+   ],
+   "safety": "Jobs with the stove, oven, knives, ladders or cleaning products are for grown-ups. Write grown-ups' names by those jobs.",
+   "values": {
+    "then something changes: it looks like rain": "Then say, \"Something changes: it looks like rain.\"",
+    "then something changes: Leo has a cold and no voice": "Then say, \"Something changes: Leo has a cold and no voice.\"",
+    "then something changes: there is only half an hour left": "Then say, \"Something changes: there is only half an hour left.\""
+   }
+  },
+  "it-went-wrong-and-now": {
+   "title": "It went wrong. Now?",
+   "materials": "Nothing.",
+   "setup": "Say, \"{story}\"",
+   "say": "Ask, \"What went wrong? Say it without a name in the sentence.\" Then ask, \"What could the team change next time?\" One way: {way}. Then ask, \"Is there something one person should put right?\" {one} Act out the first two sentences of the talk. You are one of the team.",
+   "watch": [
+    {
+     "see": "Talks about what happened and what to change.",
+     "means": "Your child may keep person and problem apart.",
+     "next": "Ask, \"What could be said to the one who feels worst now?\""
+    },
+    {
+     "see": "Names the guilty one at once.",
+     "means": "Your child is used to that question.",
+     "next": "Say, \"Maybe that is part of it. What else had to happen for it to go wrong?\""
+    },
+    {
+     "see": "Says nobody did anything wrong.",
+     "means": "Your child wants peace.",
+     "next": "Ask, \"If we say that, what will be different next time?\""
+    },
+    {
+     "see": "Says, \"It is always my fault.\"",
+     "means": "Your child may have been blamed a lot.",
+     "next": "Say, \"One person is hardly ever the whole reason. Tell me more.\" Watch whether this goes on."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use made-up teams, not a real child's mistake.",
+   "values": {
+    "no: two hands were on it": "One answer: no, two hands were on it.",
+    "no: nobody had written the plan down": "One answer: no, nobody had written the plan down.",
+    "yes: Jo can say, I forgot, I am sorry, and offer to do something about it": "One answer: yes. Jo can say, \"I forgot, I am sorry,\" and offer to do something about it."
+   }
+  },
+  "alone-or-together": {
+   "title": "Alone or together?",
+   "materials": "Nothing.",
+   "setup": "Say, \"Here is a job: {job}.\"",
+   "say": "One of you speaks for doing it alone and the other for doing it together. Then swap. Ask, \"What is gained and what is lost each way?\" Some thoughts: {think}. Ask, \"Could part of it be alone and part of it together? Which part?\" There is no one right answer.",
+   "watch": [
+    {
+     "see": "Finds good points on both sides.",
+     "means": "Your child may choose by the job, not by habit.",
+     "next": "Ask, \"Which jobs at school would you put on each side?\""
+    },
+    {
+     "see": "Says together is always better.",
+     "means": "Your child has often heard it.",
+     "next": "Ask, \"What about thinking, when everybody talks?\""
+    },
+    {
+     "see": "Says alone is always better.",
+     "means": "Your child may have had to do all the work once, or finds groups tiring.",
+     "next": "Say, \"That happens.\" Ask, \"What would have to be different?\""
+    },
+    {
+     "see": "Says a mix.",
+     "means": "Your child sees a third way.",
+     "next": "Ask, \"In which order?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "team.robot": "What helps the team to go on? Tap one. Then tap the check mark.",
+  "team.robot.why": "Both ideas get a place, and nobody was tricked.",
+  "team.late": "What helps the team to go on? Tap one. Then tap the check mark.",
+  "team.late.why": "There may be a reason, such as not knowing how. Then the team can plan what is still possible.",
+  "team.bridge": "What helps the team to go on? Tap one. Then tap the check mark.",
+  "team.bridge.why": "The break shows what to change. The last hand on it need not be the cause.",
+  "team.loud": "What helps the team to go on? Tap one. Then tap the check mark.",
+  "team.loud.why": "Then each idea is heard once before you choose.",
+  "team.quiet": "What helps the team to go on? Tap one. Then tap the check mark.",
+  "team.quiet.why": "An idea that nobody heard cannot help. Asking opens the door.",
+  "team.stuck": "What helps the team to go on? Tap one. Then tap the check mark.",
+  "team.stuck.why": "The others can only help when they know.",
+  "team.done": "What helps the team to go on? Tap one. Then tap the check mark.",
+  "team.done.why": "Help is good when the other one wants it.",
+  "team.worry": "What helps the team to go on? Tap one. Then tap the check mark.",
+  "team.worry.why": "Said early, it can still change the plan.",
+  "team.praise": "What is fair to the team? Tap one. Then tap the check mark.",
+  "team.praise.why": "Each part gets its name, the small ones too."
+ }
+}

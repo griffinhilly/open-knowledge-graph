@@ -1,0 +1,108 @@
+{
+ "title": "Mouse, touchpad and touchscreen",
+ "intro": "Learning to point, choose, open, pull, scroll and ask for a list with a mouse, a touchpad or a touchscreen.",
+ "errors": {
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Do two together, and say the reason aloud each time."
+  },
+  "mixes-up-near-ones": {
+   "means": "Two movements that are close may be mixed up.",
+   "next": "Ask: \"How many fingers? Do they slide or tap?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "This one may be new.",
+   "next": "Try the movement on an empty page and say what you see."
+  },
+  "touchpad-taken-for-touchscreen": {
+   "means": "Both take a bare finger, so touchpad and touchscreen may be mixed up.",
+   "next": "Ask: \"Is there an arrow on the screen?\""
+  }
+ },
+ "lines": {
+  "gesture": "On a touchpad with tapping turned on, what does this do? Tap one. Then tap the check mark.",
+  "gesture.why": "Count the fingers. See whether they slide, tap or press.",
+  "where": "Is this a mouse, a touchpad or a touchscreen? Tap one. Then tap the check mark.",
+  "where.mouse": "A mouse slides on the desk. It has buttons and mostly a small wheel.",
+  "where.pad": "On a touchpad, your finger is in one place, the arrow another.",
+  "where.screen": "On a touchscreen you touch the thing itself. No arrow to steer."
+ },
+ "tasks": {
+  "fingers-on-the-pad": {
+   "title": "Fingers on the pad",
+   "about": "This checks whether the learner can link a movement on the touchpad to what it does."
+  },
+  "mouse-pad-or-screen": {
+   "title": "Mouse, pad or screen",
+   "about": "This checks whether the learner can tell the three apart by how they are used."
+  },
+  "same-job-two-ways": {
+   "title": "One job, two ways",
+   "materials": "Two of these: a mouse, a touchpad, a phone or tablet with a touchscreen.",
+   "setup": "Nothing is sent, bought or deleted. With one device only, show the other way with an empty hand.",
+   "say": "The learner does this: {job}. Then the same job on the other device. Ways: {note}. Ask: \"What stayed the same? What did your hand do differently? What would you tell a person who knows only the first one?\"",
+   "watch": [
+    {
+     "see": "Looks for the job first, then for the movement.",
+     "means": "May carry the idea over to a new device.",
+     "next": "Try a borrowed or an older device."
+    },
+    {
+     "see": "Touches a screen that does not feel touch.",
+     "means": "It comes from the phone, and it is natural.",
+     "next": "Say: \"This one needs the arrow.\""
+    },
+    {
+     "see": "Scrolling goes the other way than expected.",
+     "means": "Computers differ, and there is a setting for it.",
+     "next": "Say: \"Neither way is wrong. Choose what suits you.\""
+    },
+    {
+     "see": "Two fingers do nothing.",
+     "means": "Some touchpads need a press, or have it turned off.",
+     "next": "Press the lower right corner on Windows. On a Mac, hold Control and click."
+    }
+   ],
+   "safety": "A grown-up opens the pages. A child uses only a machine and an account that a grown-up has allowed.",
+   "values": {
+    "wheel; two fingers on a touchpad; one finger on a phone or a tablet": "the wheel, two fingers on a touchpad, or one finger on a phone or a tablet",
+    "right button; two-finger tap; long press. Close it with Escape or a tap beside it": "the right button, a two-finger tap or a long press. Close it with Escape or a tap beside it",
+    "plus and minus on the map; two fingers apart and together on a touchpad or a touchscreen": "plus and minus on the map, or two fingers apart and together on a touchpad or a touchscreen",
+    "two quick clicks or taps on a computer; one tap on a phone or a tablet": "two quick clicks or taps on a computer, or one tap on a phone or a tablet"
+   }
+  },
+  "make-it-suit-you": {
+   "title": "Make it suit you",
+   "materials": "A computer with a mouse or a touchpad, and paper and pencil.",
+   "setup": "Open the settings for the mouse or touchpad. Windows: Settings, Bluetooth & devices. Mac: System Settings, then Mouse, Trackpad or Accessibility. Chromebook: Settings, Device. Write down how it is set now. Change only this: {set}.",
+   "say": "Ask: \"Will it get easier or harder, and at what?\" Open and close the same folder ten times, before and after, and count the misses. Ask: \"Does it help you? Why?\" Good to know: {why}. Keep it, or set it back.",
+   "watch": [
+    {
+     "see": "Compares before and after and gives a reason.",
+     "means": "May see the setting as a choice.",
+     "next": "Ask: \"Would the same suit everybody in your family?\""
+    },
+    {
+     "see": "Changes five things at once.",
+     "means": "The learner is eager.",
+     "next": "Ask: \"Which one of them helped?\""
+    },
+    {
+     "see": "Thinks the setting it came with is the right one.",
+     "means": "May take it for a rule.",
+     "next": "Say: \"The maker had to choose something. You may choose too.\""
+    },
+    {
+     "see": "There is no difference in the count.",
+     "means": "A fair result, since ten tries are few.",
+     "next": "Let the feeling decide, and try again tomorrow."
+    }
+   ],
+   "safety": "Keep a loose hand, a straight wrist and the elbow close to the body. Stop and rest if a hand, wrist or arm hurts. If other people use this machine, ask them first, or set it back.",
+   "values": {
+    "slower helps with small targets; faster saves way on a large screen": "slower helps with small targets, and faster saves movement on a large screen",
+    "easier to find; it covers a little more": "it is easier to find and covers a little more"
+   }
+  }
+ }
+}

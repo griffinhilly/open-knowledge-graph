@@ -25,10 +25,20 @@ status: validated
 # Estimating Lengths
 
 ## Core Idea
-Estimating a length means making a reasonable guess before measuring. Good estimation uses benchmark references: a fingernail is about 1 centimeter wide; a dollar bill is about 6 inches long; a classroom door is about 2 meters tall. A useful estimate is close enough to be meaningful — within about 20–30% of the actual value. Estimating before measuring builds number sense and checks against unreasonable answers.
+To estimate a length is to say about how long a thing is, before you measure it. You do this with a length you already know. A fingernail is about 1 centimeter wide. A dollar bill is about 6 inches long. A room door is about 2 meters high. A good estimate is near enough for what you need. For a rug, a few inches off is fine. For a windowpane, it is not. An estimate also helps you notice a wrong number.
 
 ## How It's Best Learned
-Establish personal benchmarks (width of thumb ≈ 1 inch; arm span ≈ 1 meter) early and refer to them repeatedly. Play 'estimate then measure' with classroom objects. Discuss what makes an estimate good — not that it is exactly right, but that it is reasonable.
+1. Help your child find their own known lengths and check them with a ruler: something about 1 centimeter, something about 1 inch, and one big step.
+2. Hands and steps differ from person to person and change as your child grows. Measure again now and then, and do not compare bodies.
+3. Choose a thing and ask, "How many of your inches fit along it?" Say or write the estimate first.
+4. Measure at once, look at the difference, then take the next thing. Feedback after each one is what helps.
+5. Use things too. A dollar bill is about 6 inches long, and a room door about 7 feet or 2 meters high.
+6. For long things, use steps: the length of one step times the number of steps.
+7. Praise how your child found it, not only how near it was.
+
+Coins, keys and erasers are a choking risk for a child under 3 or one who mouths things. If a coin is swallowed, or may have been, call a doctor at once, even if your child seems fine. If it could have been a button battery, go to the emergency room at once. If there is trouble breathing, or your child cannot cough or talk, call 911 at once.
+
+If your child is stuck, lay the known length down once and ask how many more are needed.
 
 ## Common Misconceptions
 - Thinking estimation means guessing randomly — students need reference points.
@@ -38,48 +48,54 @@ Establish personal benchmarks (width of thumb ≈ 1 inch; arm span ≈ 1 meter) 
 ## Questions
 
 ```yaml
-- question: "A student needs to estimate the height of a classroom door. She has no ruler, but she knows her own height is about 5 feet. She observes that the door looks about one-and-a-half times taller than she is. What is the best estimate?"
+- question: "A student wants to estimate the length of a wall. She has no ruler, but she knows that her bed is about 6 feet long, and she thinks it would fit along the wall about 3 times. What is the best estimate?"
   type: multiple-choice
   options:
-    - "About 5 feet — just use her own height since that's the only measurement she knows"
+    - "About 6 feet, just use the bed since it is the only length she knows"
     - "She cannot estimate without a ruler"
-    - "About 7 to 8 feet — scaling from her body as a benchmark"
-    - "About 6 inches — that is a standard adult benchmark"
+    - "About 18 feet, 3 times the bed"
+    - "About 9 feet, 6 and 3 more"
   answer: 2
-  explanation: "This is exactly how good estimation works: identify a benchmark with a known length (her height ≈ 5 feet), compare the unknown object to it (the door is about 1.5× her height), and scale (1.5 × 5 = 7.5 feet). The student does not need a ruler because she used her benchmark to reason to a reasonable answer. Options A and D ignore the scaling step, and option B confuses estimation with exact measurement."
+  explanation: "Take a length you know, think how often it fits, and multiply: 3 times 6 feet is 18 feet. An answer of 6 feet forgets how often the bed fits, and 9 feet adds instead."
 
-- question: "What makes benchmark references the key tool for estimating lengths?"
+- question: "How does a length you know help you to estimate?"
   type: multiple-choice
   options:
-    - "They give you the exact measurement of any object without a ruler"
-    - "They provide known lengths you can mentally compare and scale to estimate unfamiliar objects"
-    - "They only work when the unknown object is the same size as the benchmark"
-    - "They replace the need to use any unit of measurement"
+    - "It gives you the exact length of any object without a ruler"
+    - "You think how many of that length would fit into the object"
+    - "It only works when the object is the same size as that length"
+    - "It means you never need any unit of measurement at all"
   answer: 1
-  explanation: "A benchmark is a known, familiar length you can visualize instantly — a fingernail ≈ 1 cm, a thumb ≈ 1 inch, a door ≈ 2 meters. Once you own a benchmark, you can estimate anything by asking 'how many of these fit in that?' and scaling. Benchmarks don't eliminate units — you still report in centimeters, inches, or meters — but they replace the need for a ruler when a precise measurement isn't required."
+  explanation: "A known length is one you can picture, such as a room door, about 2 meters high. You think how many of them fit along the thing. A wall as long as 2 doors laid end to end is about 4 meters. You still say the unit."
 
 - question: "A good estimate is one that matches the actual measurement exactly."
   type: true-false
   answer: false
-  explanation: "A good estimate is one that is reasonable and close enough to be useful — typically within about 20–30% of the actual value. Exactness is the goal of measuring, not estimating. The purpose of estimation is to make a quick, informed guess using benchmarks, to catch obviously wrong answers, and to develop number sense. Expecting an estimate to be exact confuses the two skills."
+  explanation: "A good estimate is near enough for its use. Hitting the exact number is for measuring with a ruler. An estimate of 12 inches for a book of 11 inches is a good one."
 
-- question: "Estimating a length before measuring it is useful even if your estimate turns out to be off, because the process builds number sense and helps catch unreasonable answers."
+- question: "It helps to estimate a length before you measure it, even if your estimate is a bit off."
   type: true-false
   answer: true
-  explanation: "The value of 'estimate then measure' is not just accuracy — it is the habit of thinking about magnitude before computing. When a student estimates a desk is about 2 feet wide, then measures 24 inches and sees they match, that connection builds intuition. More importantly, if they later solve a problem and get an answer of 200 feet for a desk, their trained intuition flags it as absurd. That error-catching ability is the deeper purpose of estimation."
+  explanation: "True. You find out what numbers make sense. A desk about 2 feet wide, measured as 24 inches, fits. If somebody then writes 200 feet for a desk, you notice at once."
 
 - question: "Why is a student who guesses randomly NOT truly estimating, even if their guess happens to be close to the right answer?"
   type: short-answer
-  answer: "A random guess has no reasoning behind it — if it is close, that is luck, not skill. A real estimate uses benchmark references and deliberate comparison: the student identifies a known length, mentally compares the object to it, and scales. The skill lies in the reasoning process, not in any single outcome. A student who reasons carefully but is slightly off is developing genuine estimation ability; a student who guesses randomly and happens to be close has learned nothing transferable to the next problem."
-  explanation: "This distinction matters because the goal of estimation instruction is building a mental number line — an intuitive feel for magnitudes. That intuition is built through repeated, reasoned comparison, not through lucky guesses. Evaluating an estimate should include asking 'what benchmark did you use?' not just 'how close were you?'"
+  answer: "A lucky guess does not help you with the next thing. To estimate, take a length you know, think how many of it fit, then say the number. A dollar bill is about 6 inches long. A book as long as two of them is about 12 inches."
+  explanation: "Ask yourself which length that you know you used. With practice, your estimates come nearer."
 ```
 
 ## Explainer
 
-You already know how to measure lengths with a ruler — that's your prerequisite skill. Estimating is different from measuring: instead of getting an exact number, you are making a confident, informed guess before you even pick up a ruler. The goal is not to be exactly right; the goal is to be close enough that your estimate is useful and to avoid obviously wrong answers.
+An estimate is different from a wild guess. You compare the thing with a length you know.
 
-The foundation of good estimation is **benchmark references** — objects or body parts with known lengths that you can visualize instantly. A fingernail is about 1 centimeter wide. An adult's thumb is about 1 inch. A standard classroom door is about 2 meters tall. Your arm span roughly equals your height. Once you own a few of these benchmarks, you can estimate almost anything by mentally comparing it to the references you know.
+Here are some lengths to know. A grown-up's thumb is about 1 inch wide. Yours may be narrower, so check it with a ruler. A room door is about 7 feet high. A bed is about 6 feet long. A new pencil is about 19 centimeters long. A city bus is about 12 meters, or about 40 feet, long.
 
-The process works like this: look at the object, find the best benchmark to compare it to, and then scale up or down. If a book is about as wide as three of your hands, and your hand is about 4 inches across, the book is about 12 inches wide. You're using your measurement skills but skipping the exact step. "Estimate then measure" is the best practice routine: commit to a guess first, then measure to check. When your guess is off, ask why. Did you compare to the wrong benchmark? Did you misjudge the scale?
+To estimate, look at the thing. Choose a length you know. Think how many times it fits. Then multiply.
 
-The deeper purpose of estimation is to catch errors and build a feel for magnitude. If a problem says a classroom is 30 meters long and your gut says that's way too long for a room, you've caught a likely error. Good estimators develop a mental number line for each unit — they just know that a meter is roughly a large step, that a centimeter is about a fingernail, that an inch is about a thumb width. These intuitions are built through repeated comparison, not through formulas.
+Say your hand is about 4 inches wide. It fits 3 times along a book. So the book is about 12 inches long.
+
+Now measure the book and compare. If you were far off, ask why. Did you count wrong? Or is your known length different from what you thought? Then try the next thing.
+
+Estimating also helps you catch mistakes. Say somebody writes that a bed is 30 meters long. Think of two city buses in a row, at 12 meters each. The bed would be longer than that. No bed is that long. Maybe 3 meters was meant, or a smaller unit. So check the number and the unit.
+
+The more things you estimate and then measure, the better you know your lengths. Start with something close to you, say your number aloud and then check it.

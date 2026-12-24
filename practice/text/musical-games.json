@@ -1,0 +1,180 @@
+{
+ "title": "Musical games",
+ "intro": "In a musical game, the music, the song or the beat tells you what to do. Your child practices listening for a cue, waiting for it and doing something together, with rules that can change if everyone agrees.",
+ "errors": {},
+ "tasks": {
+  "wait-for-the-word": {
+   "title": "Wait for the word",
+   "materials": "Your voice.",
+   "setup": "The song is {song}. Sing it once, slowly. The word to wait for is \"{word}\" and the move is this: {move}. Any other move will do in its place, such as one with the head, one hand or a toy. Agree on it first.",
+   "say": "\"When that word comes, {move}. Not before!\" Sing and play it two or three times the same way. Then make a long stop just before the word, and wait. Then sing another word in its place, such as \"{trick}\", and watch what your child does.",
+   "watch": [
+    {
+     "see": "Moves on the word and waits in the long stop.",
+     "means": "Your child may be listening for the word itself.",
+     "next": "Let your child sing while you wait for the word."
+    },
+    {
+     "see": "Moves just before the word.",
+     "means": "Your child knows the song and cannot wait. That is part of the fun.",
+     "next": "Say, \"Almost!\" Make the stop shorter, then longer."
+    },
+    {
+     "see": "Moves when you move.",
+     "means": "Your child may be following eyes instead of ears. That is also fine for a child who does not hear the song.",
+     "next": "Sit still yourself, or agree on a sign to see, such as a raised hand."
+    },
+    {
+     "see": "Moves at the other word, or laughs.",
+     "means": "The trick worked. Hearing that it is wrong is good listening.",
+     "next": "Ask, \"What did I sing?\""
+    },
+    {
+     "see": "Only sings or watches.",
+     "means": "Your child is taking part in their own way.",
+     "next": "Go on. A toy can do the move."
+    }
+   ],
+   "safety": "Sink down slowly, on a clear floor. Nobody pulls anybody by the hands. Arms come down softly, never around a neck. Keep away from stairs and hard corners. Play in bare feet or shoes, with no socks on smooth floors. Watch your child the whole time. If circling makes your child dizzy, stop and sit down."
+  },
+  "singing-shows-the-way": {
+   "title": "Singing shows the way",
+   "materials": "You need {thing} and your voices.",
+   "setup": "Your child stands still and looks away, with eyes shut or open. Hide it low down in the same room. If your child does not hear well, use your hands where your child can see them, opening them wide for near and close for far.",
+   "say": "\"I sing where it is: soft when you are far, louder when you are near.\" Choose what to sing: {song}. Change only how loud you sing while your child looks. Then swap, so your child hides it and sings while you look. Ask, \"How did you know which way to go?\"",
+   "watch": [
+    {
+     "see": "Turns around when the singing gets softer.",
+     "means": "Your child may be using the singing to find the way.",
+     "next": "Make the steps smaller, only a little louder."
+    },
+    {
+     "see": "Walks everywhere and finds it by looking.",
+     "means": "Looking works as well.",
+     "next": "Hide it in or under something, where eyes do not help."
+    },
+    {
+     "see": "Stands still.",
+     "means": "Your child may not know that the singing changes as they move.",
+     "next": "Go along and say, \"Hear that? It got louder.\""
+    },
+    {
+     "see": "Sings the same way all the time on their own turn.",
+     "means": "Singing and watching at once is hard.",
+     "next": "Ask, \"Am I near now? Show me with your voice.\""
+    },
+    {
+     "see": "Goes where you look.",
+     "means": "Your child is good at reading faces.",
+     "next": "Look at your child, not at the hiding place."
+    }
+   ],
+   "safety": "No shouting, and no singing close to an ear. Hide it low down, with no climbing, and away from the stove, the bathroom and cords. Choose a thing too big to swallow. Clear the floor, open eyes before moving, and walk without running. Keep a spoon out of the mouth. Watch your child the whole time."
+  },
+  "mend-this-game": {
+   "title": "Mend this game",
+   "materials": "Three or more toys. You also need {need}.",
+   "setup": "The toys play a game: {game}. Something is wrong: {trouble}.",
+   "say": "\"What is the trouble with this game?\" Then ask, \"How could we change one rule, so that it works?\" Play it with your child's rule and see. One way to offer: {fix}. Ask, \"Is it better? Does it need another change?\"",
+   "watch": [
+    {
+     "see": "Changes a rule, and it helps.",
+     "means": "Your child may see that a rule can be changed to fit the players.",
+     "next": "Ask, \"Who else could play it now?\""
+    },
+    {
+     "see": "Tells the toy to try harder, or to stop playing.",
+     "means": "Your child is looking for the fault in the player.",
+     "next": "Say, \"It is not Toy's fault. The game can change.\""
+    },
+    {
+     "see": "Changes everything at once.",
+     "means": "Your child is full of ideas.",
+     "next": "Say, \"One change first, then we see.\""
+    },
+    {
+     "see": "Tries a new rule that does not work.",
+     "means": "Trying it shows that.",
+     "next": "Say, \"Now we know. What else?\""
+    },
+    {
+     "see": "Says the game is fine.",
+     "means": "Your child may like it that way.",
+     "next": "Let the toy say how it is for the toy, then ask again."
+    }
+   ],
+   "safety": "Clear the floor, and no running. Keep music at low to middle volume. Keep cushions on the floor, off the furniture, and never over a face.",
+   "values": {
+    "two cushions | something to play music, or your voice": "two cushions, and something to play music or your voice"
+   }
+  },
+  "tell-me-the-rules": {
+   "title": "Teach me the game",
+   "materials": "Nothing, or what the game needs.",
+   "setup": "Choose together a singing or music game your child knows, such as {game}. The one who has to learn it is {who}.",
+   "say": "\"Somebody here has never played it. What does a new player have to know?\" Your child tells or shows the rules. The learner does only what was said, and no more. When something is missing, stop and ask, \"And now?\" Go on until the game works.",
+   "watch": [
+    {
+     "see": "Tells what to do and when to do it.",
+     "means": "Your child may have the rule clear in mind.",
+     "next": "Ask, \"What if somebody forgets?\""
+    },
+    {
+     "see": "Starts to play and says nothing.",
+     "means": "Your child knows it with their body.",
+     "next": "The learner copies, then asks, \"When do I start?\""
+    },
+    {
+     "see": "Tells what to do, but leaves out the signal.",
+     "means": "The signal is often the last thing said.",
+     "next": "Do the move at the wrong time and look puzzled."
+    },
+    {
+     "see": "Changes the rules along the way.",
+     "means": "Games grow like that.",
+     "next": "Ask, \"Is that a new rule? Then we all need to know it.\""
+    },
+    {
+     "see": "Is cross when the learner gets it wrong.",
+     "means": "It is clear to your child already.",
+     "next": "Say, \"Thank you, now I know more.\""
+    }
+   ],
+   "safety": "Clear the floor, away from stairs and hard corners, with no socks on smooth floors. Sink down slowly, and nobody pulls anybody by the hands. If circling makes your child dizzy, stop and sit down. For a call, choose only someone you know well, and stay beside your child."
+  },
+  "game-from-three-things": {
+   "title": "Make up a game",
+   "materials": "You need {thing}. For the sound, use {sound}.",
+   "setup": "Put the things in front of you both. Say, \"These want to be a game.\"",
+   "say": "\"Let us make a game with these.\" Ask, \"What do we do while there is music?\" Then, \"What is the signal?\" Then, \"And what happens then?\" Play it as your child says. Your child gives it a name. Play it again another day.",
+   "watch": [
+    {
+     "see": "Has an idea and plays it.",
+     "means": "Your child is making their own rules.",
+     "next": "Play along just as it is."
+    },
+    {
+     "see": "Plays with the things, with no game.",
+     "means": "Trying things out comes first.",
+     "next": "Join in. Later ask, \"Shall we do that every time the sound comes?\""
+    },
+    {
+     "see": "Makes a rule so that they always win.",
+     "means": "Your child likes to win.",
+     "next": "Play it once that way. Ask, \"And what would make me want to play again?\""
+    },
+    {
+     "see": "Uses a game they already know.",
+     "means": "It is a good start.",
+     "next": "Ask, \"What shall we make different?\""
+    },
+    {
+     "see": "Wants you to begin.",
+     "means": "Your child needs a first step.",
+     "next": "Offer one: \"While it sounds, it goes around. And then?\""
+    }
+   ],
+   "safety": "Throw nothing hard. Keep cloth away from necks and faces. Clear the floor, away from stairs and hard corners. Watch your child the whole time. No loud sound close to an ear. With a box, take off staples and loose tape first, keep the lid open when a child is in it, keep it away from stairs, and let nobody stand on it."
+  }
+ }
+}

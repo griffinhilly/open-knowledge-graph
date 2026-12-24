@@ -1,0 +1,144 @@
+{
+ "title": "Plants and the seasons",
+ "intro": "Your child is learning that plants answer to day length, warmth and water: some keep their leaves, some drop them and rest, and some wait as seeds or bulbs.",
+ "errors": {
+  "thinks-only-needles-stay": {
+   "means": "Your child may think evergreen means needles.",
+   "next": "Look at a holly or an olive, which have thick, waxy leaves."
+  },
+  "thinks-all-needles-stay": {
+   "means": "Most trees with needles keep them, but the larch is an exception.",
+   "next": "Look up a picture of larches in late autumn."
+  },
+  "forgets-seeds-and-bulbs": {
+   "means": "Nothing shows above the ground, so seeds and bulbs are easy to forget.",
+   "next": "Ask, \"Where does next year's flower come from?\""
+  },
+  "wrong-way": {
+   "means": "Your child may not know this plant yet.",
+   "next": "Look up a picture of it in winter."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have started from the end, or read the task the other way.",
+   "next": "Ask, \"Which of these comes before the others? Put a finger on it.\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may not be sure of this part yet, or may have tapped too fast.",
+   "next": "Tell the whole line in your own words, then have your child place these three."
+  }
+ },
+ "tasks": {
+  "how-does-it-get-through-winter": {
+   "title": "How it gets through",
+   "about": "This checks whether your child knows how a plant gets through a cold winter."
+  },
+  "a-year-in-order": {
+   "title": "A plant's year",
+   "about": "This checks whether your child can put the stages of a plant's year or life in order."
+  },
+  "is-this-tree-alive": {
+   "title": "Is this tree alive",
+   "materials": "A tree or bush you can reach from the ground, and a magnifying glass if you have one.",
+   "setup": "Choose a plant you know is safe to touch. Go to {tree}.",
+   "say": "Ask, \"Is it alive? How can you tell without hurting it?\" Look closely together at this: {look}. The answer: {answer}. Then ask, \"What is it waiting for?\" Draw one twig with the date, and come back in a month.",
+   "watch": [
+    {
+     "see": "Finds a sign and says what it means.",
+     "means": "Your child may know that resting is not dying.",
+     "next": "Ask, \"Where will the next leaf come out?\" Put a loose thread there and check later."
+    },
+    {
+     "see": "Says it is dead, because nothing is green or moving.",
+     "means": "This is a very common idea about bare trees.",
+     "next": "Look for buds. Bend the thinnest tip a little: a living twig gives, and a dead one is brittle and may snap."
+    },
+    {
+     "see": "Finds nothing.",
+     "means": "Buds can be tiny, or the twig really is dead.",
+     "next": "Try another branch or another tree."
+    },
+    {
+     "see": "Wants to scratch or break a twig.",
+     "means": "Your child is curious how it looks inside.",
+     "next": "Use a twig that already lies on the ground."
+    }
+   ],
+   "safety": "Use only plants you know are safe, and no climbing plants on trunks (poison ivy, bare ones too). No berries, no mushrooms, nothing in the mouth. Keep twigs away from eyes. Use a magnifying glass in the shade only, never toward the sun. No climbing. Wash hands after. Use a short thread and take it off the tree at the end."
+  },
+  "leaves-drink": {
+   "title": "Leaves drink",
+   "materials": "Two fresh stems of {plant}, each about as long as your hand, two matching small clear plastic cups, water, tape and kitchen foil.",
+   "setup": "An adult cuts the stems. Strip one stem of leaves. Put equal water in both cups, foil on top with the stem through it, and tape at the water line. Then {place}.",
+   "say": "Ask, \"Which cup will lose more water in three days? Why?\" Look each day. Usually the leafy one loses more. Ask, \"Where did it go?\" Up the stem and out through the leaves into the air. Then ask, \"The ground is frozen hard or bone dry. Why would a tree drop its leaves?\" It loses much less water.",
+   "watch": [
+    {
+     "see": "Links the leaves to losing water, and that to leaf fall.",
+     "means": "Your child may have the reason, and not only the fact.",
+     "next": "Ask, \"How does a pine manage with its needles on?\" Thin, waxy needles lose little water."
+    },
+    {
+     "see": "Says the leafy one is thirstier.",
+     "means": "That is a good way to say it.",
+     "next": "Ask, \"And where does the water go after that?\""
+    },
+    {
+     "see": "Sees no difference.",
+     "means": "There may be too few leaves, a cool spot or a gap in the foil.",
+     "next": "Use more leaves and a brighter place, and wait two more days."
+    },
+    {
+     "see": "Says trees drop leaves because they are cold.",
+     "means": "Cold is part of the signal.",
+     "next": "Ask, \"Does the leaf keep a tree warm?\""
+    }
+   ],
+   "safety": "An adult uses the scissors or knife. Use kitchen herbs only, no unknown plants, and plastic, not glass. At a sill, keep the window closed or guarded, allow no climbing and keep blind cords out of reach. Do not drink the water or eat the herbs after. Keep small bits of foil away from a child under 3 or one who mouths things."
+  },
+  "mend-the-leaf-idea": {
+   "title": "Mend a leaf idea",
+   "materials": "A few fallen leaves to look at, if there are some.",
+   "setup": "Read the idea aloud as if a friend had said it.",
+   "say": "\"A friend says: {idea} Is that right? What would you tell your friend?\" An answer: {answer}.",
+   "watch": [
+    {
+     "see": "Mends it with a reason.",
+     "means": "Your child may understand, and not only remember.",
+     "next": "Ask, \"How could your friend check it?\""
+    },
+    {
+     "see": "Says it is wrong, without a reason.",
+     "means": "That is a start.",
+     "next": "Ask, \"What would you point to?\""
+    },
+    {
+     "see": "Agrees with the friend.",
+     "means": "It may be true where you live, or look that way.",
+     "next": "Say, \"{hint}.\""
+    },
+    {
+     "see": "Tells what the trees near you do.",
+     "means": "That is real evidence.",
+     "next": "Ask, \"Would it be the same on the other side of the world?\""
+    }
+   ],
+   "safety": "Use leaves only from plants you know are safe. Keep them out of mouths and wash hands after.",
+   "values": {
+    "let us look for buds on it": "Let us look for buds on it",
+    "let us find a tree that stays green, outside or in a book": "Let us find a tree that stays green, outside or in a book",
+    "let us look up a dry forest in India or in Costa Rica in the dry months": "Let us look up a dry forest in India or in Costa Rica in the dry months",
+    "let us look at a leaf that is half green and half yellow": "Let us look at a leaf that is half green and half yellow",
+    "let us ask what October looks like in New Zealand": "Let us ask what October looks like in New Zealand"
+   }
+  }
+ },
+ "lines": {
+  "winter-plant": "How does this plant get through the winter? Tap one. Then tap the check mark.",
+  "winter-plant.keeps": "It is evergreen. Its tough or waxy leaves lose little water.",
+  "winter-plant.drops": "It drops its leaves and rests. Next year's buds are ready.",
+  "winter-plant.under": "The green part dies. A seed or bulb waits for warmer days.",
+  "apple-year": "Here is one year of an apple tree, from early spring. Winters are cold. Tap them in order. Then tap the check mark.",
+  "apple-year.why": "Buds open into blossoms, which turn into apples. Then the leaves fall and the tree rests.",
+  "sunflower-life": "Here is the life of a sunflower, from the seed. Tap them in order. Then tap the check mark.",
+  "sunflower-life.why": "A sunflower lives one summer. Only its new seeds last through winter."
+ }
+}

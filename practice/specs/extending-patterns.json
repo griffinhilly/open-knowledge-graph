@@ -1,0 +1,410 @@
+{
+ "topic": "extending-patterns",
+ "understand": {
+  "unit": "one group repeats again and again | find it first",
+  "place": "a row can stop partway through a group | finish that group first",
+  "both-ways": "the same rule tells what came before and what comes much later"
+ },
+ "can": {
+  "on": {
+   "claim": "produce",
+   "does": "goes on from a row that stops partway through a group"
+  },
+  "moves": {
+   "claim": "transfer",
+   "does": "keeps a pattern of moves going after the leader stops"
+  },
+  "far": {
+   "claim": "explain",
+   "does": "works out what lands several places ahead"
+  },
+  "before": {
+   "claim": "transfer",
+   "does": "works out what came before the start of the row"
+  },
+  "choose": {
+   "claim": "explain",
+   "does": "goes on from a very short start in two different ways"
+  },
+  "next": {
+   "claim": "recognize",
+   "does": "picks what comes next when one thing comes twice in the group"
+  }
+ },
+ "errors": {
+  "repeats-the-last": {
+   "looks": "picks the thing already at the end of the row",
+   "suggests": "may lose the place in the group, or expect one more of the same",
+   "next": "say the row aloud from the start, tap once for each"
+  },
+  "takes-turns": {
+   "looks": "picks the other thing, as if the two took turns",
+   "suggests": "may treat every pattern as one, other, one, other",
+   "next": "say the group with its double: same, same, other; pause; again"
+  }
+ },
+ "tasks": [
+  {
+   "id": "finish-the-group",
+   "can": "on",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "row": "spoon, spoon, cup, spoon, spoon, cup, spoon",
+      "next": "spoon, cup, spoon, spoon",
+      "unit": "spoon, spoon, cup",
+      "need": "9 spoons, 5 cups"
+     },
+     {
+      "row": "shoe, book, book, shoe, book, book, shoe",
+      "next": "book, book, shoe, book",
+      "unit": "shoe, book, book",
+      "need": "6 shoes, 9 books"
+     },
+     {
+      "row": "big sock, big sock, small sock, big sock, big sock, small sock, big sock, big sock",
+      "next": "small sock, big sock, big sock, small sock",
+      "unit": "big sock, big sock, small sock",
+      "need": "10 big socks, 6 small socks"
+     },
+     {
+      "row": "paper circle, paper square, paper square, paper circle, paper square, paper square, paper circle, paper square",
+      "next": "paper square, paper circle, paper square, paper square",
+      "unit": "paper circle, paper square, paper square",
+      "need": "6 paper circles, 10 paper squares"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "sit side by side | row, left to right: {row} | the rest mixed in a pile beside it",
+   "ask": "say the row aloud together from the start | ask child to put the next four, at the right-hand end | answer: {next} | the group that repeats: {unit}",
+   "watch": [
+    {
+     "see": "puts the four in order",
+     "means": "may hold the group in mind, and the place in it",
+     "next": "ask how child knew; make a new row that stops elsewhere"
+    },
+    {
+     "see": "makes the two kinds take turns",
+     "means": "may treat every pattern as a two-part one | common",
+     "next": "say the group three times with a pause after each"
+    },
+    {
+     "see": "starts a new whole group, though the last one is not finished",
+     "means": "may see the group but not where the row stopped",
+     "next": "leave a small gap after each full group; what does the last one still need?"
+    },
+    {
+     "see": "puts all of one kind",
+     "means": "may be sorting",
+     "next": "build one whole group together, then child makes the next"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | cups: ones that do not break"
+  },
+  {
+   "id": "keep-the-moves-going",
+   "can": "moves",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "moves": "clap, clap, stamp, clap, clap, stamp, clap",
+      "next": "clap, stamp",
+      "words": "clap-clap-stamp"
+     },
+     {
+      "moves": "jump, clap, clap, jump, clap, clap, jump",
+      "next": "clap, clap",
+      "words": "jump-clap-clap"
+     },
+     {
+      "moves": "pat knees, pat knees, hands up, pat knees, pat knees, hands up, pat knees",
+      "next": "pat knees, hands up",
+      "words": "pat-pat-up"
+     },
+     {
+      "moves": "hands on head, clap, clap, hands on head, clap, clap, hands on head, clap",
+      "next": "clap, hands on head",
+      "words": "head-clap-clap"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "stand facing each other, clear floor | adult does it slowly, saying each move, then stops partway",
+   "ask": "adult does: {moves} | stops, hands still | child goes on alone for as long as child likes | next: {next}",
+   "watch": [
+    {
+     "see": "goes on in the right place, several times round",
+     "means": "may hold the pattern without seeing it",
+     "next": "child makes one up, stops partway, adult goes on"
+    },
+    {
+     "see": "starts from the first move again",
+     "means": "may know the group, not the place",
+     "next": "adult does it again, says the last move louder; what comes after that?"
+    },
+    {
+     "see": "takes turns with the two moves",
+     "means": "may drop the double",
+     "next": "say it as words only: {words}"
+    },
+    {
+     "see": "waits for adult",
+     "means": "may be used to copying",
+     "next": "do one group together, then adult drops out"
+    }
+   ],
+   "safety": "clear floor, non-slip feet | stamp softly"
+  },
+  {
+   "id": "what-lands-here",
+   "can": "far",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "row": "spoon, spoon, cup, spoon, spoon, cup, spoon",
+      "spots": "5",
+      "ans": "a cup",
+      "need": "9 spoons, 5 cups that do not break"
+     },
+     {
+      "row": "shoe, book, book, shoe, book",
+      "spots": "5",
+      "ans": "a shoe",
+      "need": "5 shoes, 8 books"
+     },
+     {
+      "row": "leaf, stone, stick, leaf, stone, stick",
+      "spots": "2",
+      "ans": "a stone",
+      "need": "5 leaves, 5 big stones, 5 sticks"
+     },
+     {
+      "row": "fork, cup, sock, fork, cup, sock",
+      "spots": "5",
+      "ans": "a cup",
+      "need": "5 forks, 5 cups that do not break, 5 socks"
+     }
+    ]
+   },
+   "materials": "{need} | {spots} sheets of paper",
+   "setup": "sit side by side | row, left to right: {row} | then {spots} empty sheets in a line after it | the rest in a pile",
+   "ask": "point to the last sheet | ask: when we keep going, what will land here? how do you know? | then fill the sheets and see | answer: {ans}",
+   "watch": [
+    {
+     "see": "says {ans}, tells how it was worked out",
+     "means": "may use the group to look ahead",
+     "next": "one more sheet: what lands there?"
+    },
+    {
+     "see": "says or points through each sheet in turn, gets {ans}",
+     "means": "a good way",
+     "next": "ask: could you jump a whole group at once?"
+    },
+    {
+     "see": "says what comes straight after the row",
+     "means": "may be answering for the first sheet",
+     "next": "touch each empty sheet, then the last"
+    },
+    {
+     "see": "names one, cannot say why",
+     "means": "may be a guess, a favorite, or the thing at the end of the row",
+     "next": "fill the first sheet together, ask why that one"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | leaves: only ones you know are safe, not in the mouth, wash hands after | sticks and forks: away from faces"
+  },
+  {
+   "id": "what-was-before",
+   "can": "before",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "row": "spoon, spoon, cup, spoon, spoon, cup",
+      "one": "a cup",
+      "two": "a spoon",
+      "need": "7 spoons, 4 cups that do not break"
+     },
+     {
+      "row": "shoe, book, book, shoe, book, book",
+      "one": "a book",
+      "two": "another book",
+      "need": "4 shoes, 8 books"
+     },
+     {
+      "row": "leaf, stone, stick, leaf, stone, stick",
+      "one": "a stick",
+      "two": "a stone",
+      "need": "4 leaves, 4 big stones, 4 sticks"
+     },
+     {
+      "row": "fork, cup, fork, cup, fork, cup",
+      "one": "a cup",
+      "two": "a fork",
+      "need": "6 forks, 6 cups that do not break"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "sit side by side | row, left to right: {row} | spares in a pile",
+   "ask": "say: this row used to start sooner. It went the same way all along | point to the empty place at the left-hand end | ask: what was here? and before that? how do you know? | answer: {one}, and before that {two}",
+   "watch": [
+    {
+     "see": "puts {one}, then {two}",
+     "means": "may use the group in both directions",
+     "next": "make the row longer at both ends"
+    },
+    {
+     "see": "puts the same thing the row starts with",
+     "means": "may be going on forward, as at the other end | looking back is a new question",
+     "next": "find that thing inside the row: what comes just before it there?"
+    },
+    {
+     "see": "takes turns with two kinds, wherever that does not fit",
+     "means": "may expect every pattern to take turns",
+     "next": "say the whole row from the new first thing: does it still go the same way?"
+    },
+    {
+     "see": "puts the right one, cannot say why",
+     "means": "may see it before telling it",
+     "next": "find the same two side by side inside the row"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | leaves: only ones you know are safe, not in the mouth, wash hands after | sticks and forks: away from faces"
+  },
+  {
+   "id": "two-ways-on",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "spoon",
+      "b": "cup"
+     },
+     {
+      "a": "shoe",
+      "b": "book"
+     },
+     {
+      "a": "paper circle",
+      "b": "paper square"
+     },
+     {
+      "a": "big sock",
+      "b": "small sock"
+     }
+    ],
+    "swap": [
+     "a",
+     "b"
+    ]
+   },
+   "materials": "6 of each: {a}, {b}",
+   "setup": "put out only two things, in a row: {a}, {b} | the rest in a pile",
+   "ask": "say: this is the start of a pattern. Make it go on | child says the part that repeats | then put it back to the same two: now make it go on another way | many answers are right, such as: {a}, {b}, {a}, {b}; or {a}, {b}, {b}, {a}, {b}, {b}",
+   "watch": [
+    {
+     "see": "makes two different rows, each with a part that repeats",
+     "means": "may know that a short start leaves it open",
+     "next": "ask how many things you need to see before you can be sure"
+    },
+    {
+     "see": "makes the taking-turns row both times",
+     "means": "may know one kind of pattern best",
+     "next": "ask: what if one of them came twice each time?"
+    },
+    {
+     "see": "second row has no part that repeats",
+     "means": "a new row | not a pattern yet",
+     "next": "read it aloud; ask which bit comes again"
+    },
+    {
+     "see": "says there is only one way",
+     "means": "sensible: it is the usual one",
+     "next": "adult shows another, child finds the part that repeats"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | cups: ones that do not break"
+  },
+  {
+   "id": "next-with-a-double",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "nextOne",
+   "params": {
+    "units": [
+     [
+      "star",
+      "star",
+      "moon"
+     ],
+     [
+      "cup",
+      "spoon",
+      "spoon"
+     ],
+     [
+      "fish",
+      "fish",
+      "bird"
+     ],
+     [
+      "shoe",
+      "hat",
+      "hat"
+     ],
+     [
+      "bell",
+      "bell",
+      "drum"
+     ],
+     [
+      "leaf",
+      "apple",
+      "apple"
+     ]
+    ]
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "two things taking turns, splitting into groups": "ab-repeating-patterns and simple-ab-patterns",
+  "three different things": "abc-repeating-patterns",
+  "patterns made only of colors": "some children see colors differently",
+  "patterns that grow": "later topic"
+ }
+}

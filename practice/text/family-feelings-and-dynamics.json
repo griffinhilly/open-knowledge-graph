@@ -1,0 +1,195 @@
+{
+ "title": "Family feelings",
+ "intro": "Your child is learning that families come in many shapes and that feelings in a family can be mixed. Disagreements happen, but hitting, threats or being afraid day after day are not a quarrel, and they are never a child's fault or a child's job to stop.",
+ "errors": {
+  "gives-one-side-everything": {
+   "means": "Your child may take the side of the one they know best.",
+   "next": "Ask, \"What does the other one get?\""
+  }
+ },
+ "tasks": {
+  "a-plan-both-can-live-with": {
+   "title": "A plan for both",
+   "about": "This checks whether your child can find a plan that two people in a story can live with."
+  },
+  "a-made-up-family": {
+   "title": "A made-up family",
+   "materials": "Paper and a pencil.",
+   "setup": "Together make up a family, not your own: {start}.",
+   "say": "Draw the people and draw lines between them. On each line write one thing they do for each other. Ask, \"Who lives where? Who decides about bedtime? What do they do when two of them are cross?\" Then ask, \"{ask}\" Say, \"A family is not about how many or who. People are not all alike in it either.\"",
+   "watch": [
+    {
+     "see": "Gives everybody a place and a job.",
+     "means": "Your child may see that belonging has many forms.",
+     "next": "Ask, \"What would a new neighbor get wrong about them?\""
+    },
+    {
+     "see": "Says, \"That is not a real family.\"",
+     "means": "Your child knows other kinds.",
+     "next": "Say, \"Many people live like that.\" Ask, \"What do they do that a family does?\""
+    },
+    {
+     "see": "Draws their own family.",
+     "means": "Your child wants to, or it has slipped in.",
+     "next": "That is fine. Ask no more questions than your child wants to answer."
+    },
+    {
+     "see": "Makes everybody happy all the time, or everybody angry.",
+     "means": "Your child is trying out something.",
+     "next": "Ask, \"And how is it on a rainy Sunday?\" Do not guess what it means."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Ask no questions about who is missing in your child's own life.",
+   "values": {
+    "a grandmother, two cousins and a dog in a small flat": "a grandmother, two cousins and a dog in a small apartment",
+    "who helps whom with what?": "Who helps whom with what?",
+    "what does she need in both homes?": "What does she need in both homes?",
+    "what could the first evening be like? what might he like to be asked?": "What could the first evening be like? What might he like to be asked?",
+    "how can somebody belong who is far away?": "How can somebody belong who is far away?"
+   }
+  },
+  "two-feelings-one-person": {
+   "title": "Two feelings, one person",
+   "materials": "Two slips of paper and a pencil.",
+   "setup": "Say, \"{story}\"",
+   "say": "Each of you writes or draws one thing that {who} might feel. Make sure the two are not the same. Lay the slips side by side and ask, \"Can both be true at once?\" It could be {could}. Ask, \"What might {who} say, and to whom?\" Then ask, \"Does one of them have to win?\" No, they can both be there.",
+   "watch": [
+    {
+     "see": "Finds two that do not match and lets both stand.",
+     "means": "Your child may know that feelings can be mixed.",
+     "next": "Ask, \"Which one might be bigger tomorrow?\""
+    },
+    {
+     "see": "Says {who} must not feel that.",
+     "means": "Your child may have been told so.",
+     "next": "Say, \"Feelings are not wrong. It is what we do that can hurt.\""
+    },
+    {
+     "see": "Says {who} should be glad.",
+     "means": "Your child wants a good end.",
+     "next": "Say, \"Maybe a part of {who} is.\" Ask, \"What does the other part say?\""
+    },
+    {
+     "see": "Says it is like that for them too.",
+     "means": "Your child trusts you.",
+     "next": "Listen and thank them. Ask whether they would like anything to be different."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use stories only."
+  },
+  "say-it-small-and-clear": {
+   "title": "Say it small and clear",
+   "materials": "Nothing.",
+   "setup": "A small everyday trouble in a story: {trouble}. You are {other}, and your child is {who}.",
+   "say": "Your child says it in three short parts: what happened, how it is for me, what I would like. One way: \"{way}\" You answer as a tired but fair person. Then swap, and you say one to your child. Ask, \"What made it easier to listen?\"",
+   "watch": [
+    {
+     "see": "Says what happened and what would help.",
+     "means": "Your child may be able to begin a talk without a fight.",
+     "next": "Ask, \"What if {other} says no? What then?\""
+    },
+    {
+     "see": "Begins with \"You always\" or \"You never.\"",
+     "means": "That is how it often comes out.",
+     "next": "Ask, \"What happened today, just this once?\""
+    },
+    {
+     "see": "Says it very quietly or not at all.",
+     "means": "Your child may find it hard to ask for something.",
+     "next": "Offer another way, such as a note or a drawing."
+    },
+    {
+     "see": "Says, \"That does not work at home.\"",
+     "means": "It may be so, and it may be serious.",
+     "next": "Ask calmly, \"What happens when you say something?\" Listen for fear. If your child is afraid of somebody, turn to the card about what is too big for a child."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use small troubles only. Nobody has to talk it over with a person who hurts or scares them. That is for a grown-up who helps.",
+   "values": {
+    "you took my scooter this morning; I had to walk; please ask me first": "You took my scooter this morning. I had to walk. Please ask me first.",
+    "you told them about my haircut; I felt silly; please do not tell that one again": "You told them about my haircut. I felt silly. Please do not tell that one again.",
+    "you called me Bunny in front of my friends; I did not like it; please say Ida when they are here": "You called me Bunny in front of my friends. I did not like it. Please say Ida when they are here.",
+    "I was telling you something; I thought that you did not hear me; can you put it away until I am done?": "I was telling you something. I thought that you did not hear me. Can you put it away until I am done?"
+   }
+  },
+  "when-it-is-too-big-for-a-child": {
+   "title": "Too big for a child",
+   "materials": "Nothing.",
+   "setup": "Pick a calm moment with nobody listening who scares your child. You tell this. You do not quiz.",
+   "say": "Say in your own words, \"People at home quarrel. That is a bump. It is something else when somebody is hit, kicked, pushed or threatened, when things are thrown at people, when nobody looks after you, or when you are afraid day after day. It is also too big when somebody touches your private parts, asks you to touch theirs, or wants a touch kept secret. Somebody may help you wash, or a doctor may look, to keep you clean and healthy, and that is never a secret.\" Then tell the story: \"{story}\" {end} Say, \"That was not {who}'s fault, and it was not {who}'s job to stop it.\" Say, \"If anything like that ever happens to you, get away from it. Do not step in between. Tell me, or somebody else you trust. Call 911 if there is danger now. If nobody listens, tell the next one.\" Say, \"It can also be me who does something wrong. Then too you may tell somebody else.\" Your child need not answer.",
+   "watch": [
+    {
+     "see": "Listens and goes on with something else.",
+     "means": "That is enough.",
+     "next": "Come back to it some other day in one sentence."
+    },
+    {
+     "see": "Asks, \"And if they say I must not tell?\"",
+     "means": "That is an important question.",
+     "next": "Say, \"That is a secret you may always tell. If somebody is cross about it, you have still done the right thing. If one person does not help, tell the next one.\""
+    },
+    {
+     "see": "Asks who one could tell.",
+     "means": "Your child wants to be ready.",
+     "next": "Name two people outside your home first, such as a teacher, a neighbor, a school nurse or a grandparent who lives elsewhere. Then name somebody at home, if there is one. Say, \"In danger you may call 911 yourself.\""
+    },
+    {
+     "see": "Is afraid that the family will be broken up.",
+     "means": "That is a common fear.",
+     "next": "Say, \"The people who help try to make it safe. The grown-ups have to deal with that, not you.\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "Says they want to die, or want to hurt themselves.",
+     "means": "Some young children do say this. It does not always mean what an adult would mean. Always take it seriously, also when it seems a joke.",
+     "next": "If your child has hurt themselves or is in danger now, call 911 or go to the emergency room now. If your child may have swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if your child is hard to wake, has a seizure or struggles to breathe. Then stay calm and keep your child with you. Do not leave your child alone. Say, \"I am glad you told me. I will help you.\" Ask once, calmly, in plain words: \"What do you mean? What made you feel like that?\" Do not say, \"You do not mean that.\" In the US, call or text 988, day or night, for advice as a parent or carer. Call your child's doctor today. With your child beside you, or with another grown-up's help, put out of reach all medicines, cleaning products, sharp things, cords, ropes and belts. Guns: keep them out of the home if possible. If not, keep them unloaded and locked, with the bullets locked apart."
+    }
+   ],
+   "safety": "If you yourself are being hurt or threatened at home, do this talk only when it is safe. The National Domestic Violence Hotline is 1-800-799-7233, day or night, or text START to 88788. The person who hurts you may be able to see your calls and the pages you open, so use a phone they cannot see. Make no plan in which your child has to calm somebody down.",
+   "values": {
+    "The neighbor said: I am glad that you came, called for help and stayed with Kim": "The neighbor said, \"I am glad that you came,\" called for help and stayed with Kim.",
+    "The nurse said: I believe you, and got help the same day": "The nurse said, \"I believe you,\" and got help the same day.",
+    "He said: thank you for telling me, came at once and got help for all of them": "He said, \"Thank you for telling me,\" came at once and got help for all of them."
+   }
+  }
+ },
+ "lines": {
+  "plan.drums": "Which plan has something for both? Tap one. Then tap the check mark.",
+  "plan.drums.why": "He gets his sleep, and Mia gets her drums.",
+  "plan.door": "Which plan has something for both? Tap one. Then tap the check mark.",
+  "plan.door.why": "Anyone may shut the door to get dressed, and that needs no trade. After that Tom gets his time.",
+  "plan.call": "Which plan has something for both? Tap one. Then tap the check mark.",
+  "plan.call.why": "Each gets the way they like, in turn.",
+  "plan.alone": "Which plan has something for both? Tap one. Then tap the check mark.",
+  "plan.alone.why": "Wanting to be alone is not the same as not liking somebody.",
+  "plan.homes": "Which plan has something for both? Tap one. Then tap the check mark.",
+  "plan.homes.why": "The bear comes along, and nobody has to drive.",
+  "plan.six": "Which plan has something for both? Tap one. Then tap the check mark.",
+  "plan.six.why": "They are together, and Omar can eat when he is hungry.",
+  "plan.lamp": "Which plan has something for both? Tap one. Then tap the check mark.",
+  "plan.lamp.why": "It is dark enough for one and light enough for the other.",
+  "plan.tv": "Which plan has something for both? Tap one. Then tap the check mark.",
+  "plan.tv.why": "Grandpa hears it, and the room stays quiet.",
+  "plan.cook": "Which plan has something for both? Tap one. Then tap the check mark.",
+  "plan.cook.why": "A small job helps, and there is more time for it another day."
+ }
+}

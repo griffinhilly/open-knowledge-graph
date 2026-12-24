@@ -19,60 +19,89 @@ status: validated
 # Circuit Breakers, Fuses, and the Breaker Panel
 
 ## Core Idea
-The breaker panel is the hub of a home's electrical system — it distributes power from the utility feed to individual circuits protecting different rooms or appliances. A tripped breaker sits between ON and OFF and can be reset by switching it fully OFF then ON. Repeatedly tripping breakers signal an overloaded circuit or a fault and should not simply be reset without investigating the cause.
+Electricity comes into a home at the breaker panel and goes from there into several lines, called circuits. Each line has a breaker, and older homes may have fuses. When a line carries too much, the breaker switches it off, so that the wires do not get hot and burn. A breaker guards wires, not people. You never touch the panel, a breaker or a fuse. A grown-up resets a tripped breaker once. If it trips again, an electrician finds out why.
 
 ## How It's Best Learned
-Label every breaker in your panel by testing which outlets and lights go dark when each is switched off. Keep this map updated — it is essential knowledge during any electrical emergency.
+
+Who does what: you add amps on paper, notice what was running and tell a grown-up. You never touch the panel, a breaker or a fuse, also not to help. A grown-up first unplugs what was running. Then the grown-up opens the small door, stands to the side, uses one hand and resets once. This is done with dry hands on a dry floor, and never when the panel is wet. A licensed electrician does everything behind the metal cover.
+
+1. Play the breaker: a line holds 15 slips of paper. Heater 12, TV 2, lamp 1: does one more lamp fit?
+2. Turn watts into amps on paper. In a US home, divide the watts by 120. A heater of 1,440 watts takes 12 amps.
+3. Talk it through at the table: my room goes dark. What do I do, and what do I say?
+4. Explain to somebody why a bigger breaker is a bad idea.
+
+What a grown-up does with an electric heater: it goes straight into a wall outlet, never into a power strip or an extension cord. It stands 3 feet (1 meter) from beds, curtains and clothes, and away from water. You keep away from it.
+
+Sparks or a burning smell: If there is smoke or fire, if sparks or sizzling go on, or if a burning smell stays or has no clear source, everyone gets out and calls 911 from outside.
+
+Shock: Do not touch a person who is touching electricity. Stay back, shout for a grown-up and call 911.
+
+Water at an outlet, a cord or the breaker panel: Nobody steps in. Shout, leave the room and fetch a grown-up. The power company cuts the power.
+
+Stuck? Ask what was running when it went dark, and add the amps.
 
 ## Common Misconceptions
-- Replacing a 15A breaker with a 20A one 'solves' a tripping problem — in reality it allows the wiring to overheat and potentially start a fire.
-- A GFCI outlet and a standard breaker protect against the same risks — GFCIs protect people from shock; standard breakers protect wiring from overloads.
+- A breaker that trips is broken. (Most often it does its job: too much was running, or there is a fault.)
+- A bigger breaker or fuse solves it. (The wires stay the same and can burn.)
+- Few plugs mean little electricity. (One heater takes more than ten lamps. Add the amps.)
+- The breaker keeps me from getting a shock. (It guards wires. Keep away from bare wires, and keep water away from plugs.)
+- A tripped breaker may be reset as often as you like. (No. A grown-up does it, and only once. If it trips again, it stays off, and an electrician comes.)
 
 ## Questions
 
 ```yaml
-- question: "The 15-amp breaker for your bedroom keeps tripping. To fix it permanently, you install a 20-amp breaker in its place. What is the most likely result?"
+- question: "A 15 amp breaker trips again and again. Why should nobody put in a 20 amp breaker?"
   type: multiple-choice
   options:
-    - "The circuit is now safely rated for 20 amps"
-    - "The breaker trips less often, solving the problem"
-    - "The wiring can now overheat since it was only rated for 15 amps, creating a fire hazard"
-    - "The circuit runs at lower power to compensate"
+    - "It would cost more"
+    - "It would hum at night"
+    - "The wires could overheat"
+    - "The lamps would go dim and flicker"
   answer: 2
-  explanation: "The breaker's job is to protect the wire, not to serve your convenience. A 15-amp circuit uses 14-gauge wire rated to carry 15 amps safely. Replacing the breaker with a 20-amp one does not upgrade the wire — it just removes the warning system. The wire can now draw 20 amps, generating heat inside your walls that can ignite insulation or surrounding material. The repeated tripping was a symptom to investigate, not an inconvenience to override."
+  explanation: "The wires in the wall are made for 15 amps. The bigger breaker would let more through. Find out why it trips."
 
-- question: "A bathroom GFCI outlet trips and several nearby outlets stop working. Which best explains why GFCIs are required near water rather than just standard breakers?"
+- question: "Which part cuts the power fast when electricity leaks through a person?"
   type: multiple-choice
   options:
-    - "Bathrooms draw more electricity than other rooms, requiring a more sensitive breaker"
-    - "GFCIs protect against overloaded wiring in wet environments"
-    - "GFCIs detect tiny ground faults that can electrocute a person — standard breakers only trip on large overloads that protect wiring, not people"
-    - "Standard breakers do not function properly in humid conditions"
-  answer: 2
-  explanation: "A standard breaker trips at 15 or 20 amps — far more current than it takes to kill a person. In wet environments, current can find a path through you to ground at levels far below what trips a standard breaker. GFCIs detect imbalances as small as 5 milliamps and cut power within milliseconds, fast enough to prevent electrocution. They protect against a different risk than standard breakers: not overloaded wiring, but dangerous current through a human body."
+    - "A normal breaker"
+    - "An outlet with TEST and RESET buttons"
+    - "A fuse"
+    - "A power strip with a long cord and a switch"
+  answer: 1
+  explanation: "Breakers and fuses guard wires. This kind of outlet notices a tiny leak. It belongs near water, and plugged-in things still stay away from water."
 
-- question: "A tripped circuit breaker sits in a middle position between ON and OFF, and must be switched fully to OFF before it can be reset to ON."
+- question: "A grown-up resets a tripped breaker by moving it fully to OFF and then to ON."
   type: true-false
   answer: true
-  explanation: "Correct. The internal mechanism of a tripped breaker requires a full reset cycle — moving it to OFF first clears the trip condition, then it can be moved back to ON. Trying to push it directly from the middle position to ON usually fails because the mechanism has not been properly reset."
+  explanation: "It often stands in the middle. The grown-up first unplugs what was running, has dry hands and a dry floor, and does it once."
 
-- question: "Replacing a blown fuse with a higher-amperage fuse is acceptable as long as it prevents the fuse from blowing again."
+- question: "A blown fuse may be replaced by one with a higher number."
   type: true-false
   answer: false
-  explanation: "This is the fuse equivalent of upsizing a breaker — and equally dangerous. The fuse rating matches the wire it protects. A higher-amperage fuse allows more current through wire that was never rated for it, enabling the wire to overheat inside walls. The fuse blowing was a protection signal; replacing it with a higher-rated fuse removes the protection without fixing the underlying problem."
+  explanation: "The number belongs to the wires. A higher one lets them overheat. An electrician or a trained grown-up puts in the same number."
 
-- question: "Explain why it is dangerous to replace a 15-amp breaker with a 20-amp breaker to stop it from tripping."
+- question: "Your room goes dark while a heater and a hair dryer are running. What do you do, and what do you not do?"
   type: short-answer
-  answer: "The breaker's amperage rating matches the capacity of the wire it protects — 15-amp circuits use 14-gauge wire rated for 15 amps. Upsizing the breaker doesn't upgrade the wire; it removes the automatic shutoff. Now the wire can sustain 20 amps, generating heat inside walls that can ignite insulation and start a fire. The tripping was a warning that the circuit is overloaded or has a fault — the right response is to investigate the cause, not silence the warning."
-  explanation: "The breaker is the last line of defense for the wire. Its rating exists because wiring has a physical current limit. Removing that limit while leaving the wire unchanged is the same as disabling a smoke detector because it keeps beeping — the signal is valuable information about a real problem."
+  answer: "I tell a grown-up what was running. I do not touch the panel or a breaker."
+  explanation: "Two big things were too much for one line. The grown-up unplugs them and resets the breaker once."
 ```
 
 ## Explainer
 
-From your electrical safety foundations, you know that electricity is dangerous and that the wiring in your walls has physical limits. The breaker panel exists to enforce those limits automatically. Think of it as a traffic control system: utility power enters your home as a large feed, and the panel divides it into smaller, independently controlled **circuits**, each serving a specific area or appliance. Every circuit has a breaker sized to the wire that runs it — typically 15 amps for lighting circuits (using 14-gauge wire) or 20 amps for outlets and kitchen circuits (using 12-gauge wire).
+Electricity comes from the street into a metal box called the breaker panel. From there it goes into several lines. Each line feeds some rooms, or one big machine.
 
-The **circuit breaker** is both a switch and a safety device. It monitors current flow and trips — cuts power — if current exceeds its rating. This protects the wiring: too much current through wire generates heat, and sustained heat in the walls causes fires. When a breaker trips, it moves to a middle position between ON and OFF. To reset it, you must first switch it fully to OFF (this resets the internal mechanism), then back to ON. If it trips immediately again, the circuit is still overloaded or there is a fault — do not keep resetting it without investigating. Older homes may use **fuses** instead of breakers; a fuse contains a wire that physically melts when current exceeds its rating, permanently breaking the circuit. A blown fuse cannot be reset — it must be replaced with one of the *same* amperage.
+A wire can carry only so much. With too much it gets hot, and a hot wire in a wall can start a fire.
 
-The most important safety rule is: **never upsize a breaker to stop tripping**. The breaker's job is to protect the wire, not to serve your convenience. A 15-amp circuit trips because it is drawing more than 15 amps through 14-gauge wire. Installing a 20-amp breaker does not increase the wire's capacity — it just removes the warning system. The wire can now carry 20 amps continuously, generating heat it was never designed to handle, inside walls where no one can see it.
+So each line has a guard, the breaker. Many are marked 15 or 20. That number is how many amps it allows. Amps measure how much electricity is flowing. When too much is running, the breaker goes click and the line is off.
 
-A separate but complementary protection is the **GFCI** — **Ground Fault Circuit Interrupter**. Standard breakers protect wiring from overloads. GFCIs protect *people* from a different risk: ground faults, where current finds a path through a person to ground (the classic scenario is touching a live wire while standing on wet ground or holding a grounded object). GFCIs detect tiny imbalances in current flow (as small as 5 milliamps) and cut power within milliseconds — fast enough to prevent electrocution. They are required by code in kitchens, bathrooms, garages, and outdoor areas. The GFCI outlet with the TEST and RESET buttons is the most common form; tripping one outlet may also cut power to other outlets downstream on the same circuit.
+What counts is the sum. A heater may take 12 amps, while a small lamp takes less than 1.
+
+Older homes have fuses. A thin wire inside a fuse melts. An electrician or a trained grown-up replaces a used fuse with one that has the same number.
+
+When a breaker trips, a grown-up unplugs things and resets it once. If it trips again, it stays off and an electrician comes.
+
+Nobody should ever put in a bigger breaker or fuse. That is like taking the battery out of a smoke alarm.
+
+A breaker does not protect people. A small part of what it lets through can stop a heart. Outlets with TEST and RESET buttons react to tiny leaks.
+
+Your part is to keep away from the panel. Tell a grown-up what was running. If it smells of burning, get out, tell everybody on the way and call 911 from outside. If somebody is touching electricity and cannot let go, do not touch them. Stay back, shout for a grown-up and call 911.

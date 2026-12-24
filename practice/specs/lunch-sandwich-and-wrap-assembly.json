@@ -1,0 +1,459 @@
+{
+ "topic": "lunch-sandwich-and-wrap-assembly",
+ "understand": {
+  "parts": "a filling lunch has something that fills, something that holds it, something fresh; each can be swapped",
+  "wet": "wet things go in the middle, with a dry or fatty layer against the bread",
+  "cold": "meat, fish, egg, milk foods, cooked rice and beans and cut fruit stay cold until lunch",
+  "guest": "a good lunch fits the person who eats it"
+ },
+ "can": {
+  "cold": {
+   "claim": "recognize",
+   "does": "tells which foods need a cold pack"
+  },
+  "roll": {
+   "claim": "produce",
+   "does": "rolls a wrap that holds"
+  },
+  "dry": {
+   "claim": "explain",
+   "does": "finds out what keeps bread from going soggy"
+  },
+  "fit": {
+   "claim": "transfer",
+   "does": "builds a lunch for somebody with a limit"
+  },
+  "pack": {
+   "claim": "produce",
+   "does": "packs a bag and checks if it stayed cold"
+  }
+ },
+ "errors": {
+  "forgets-the-clock": {
+   "looks": "sends a food that spoils without cold",
+   "suggests": "may think only of now, not of four hours later",
+   "next": "ask: where is this food kept at home?"
+  },
+  "only-meat-spoils": {
+   "looks": "thinks cooked rice, beans or hummus keep",
+   "suggests": "may think only meat goes bad",
+   "next": "say: cooked and wet foods spoil too"
+  },
+  "goes-by-the-shell": {
+   "looks": "trusts the shell of a boiled egg",
+   "suggests": "a shell looks like a package",
+   "next": "say: boiling opens tiny holes; boiled eggs belong in the cold"
+  },
+  "goes-by-the-name": {
+   "looks": "wants to cool a closed can",
+   "suggests": "knows that tuna spoils",
+   "next": "ask: is it open?"
+  },
+  "cold-for-everything": {
+   "looks": "gives a cold pack to food that needs none",
+   "suggests": "plays it safe, or may be guessing",
+   "next": "ask: does it stand in the refrigerator at home?"
+  }
+ },
+ "lines": {
+  "cold-pack": "a lunch bag, four hours until lunch. does this need a cold pack?",
+  "cold-pack.cold": "germs grow fast in it when it is warm, so it stays below 40°F (4°C) until lunch",
+  "cold-pack.dry": "it is dry, whole or sealed, so it keeps for a morning",
+  "cold-pack.sealed": "sealed in its can it needs no cold; once open, it does"
+ },
+ "tasks": [
+  {
+   "id": "cold-or-not",
+   "can": "cold",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "cold-pack",
+    "groups": {
+     "cold": "needs a cold pack",
+     "dry": "fine without one"
+    },
+    "items": [
+     {
+      "t": "a ham sandwich",
+      "g": "cold",
+      "e": {
+       "dry": "forgets-the-clock"
+      }
+     },
+     {
+      "t": "a tuna salad wrap",
+      "g": "cold",
+      "e": {
+       "dry": "forgets-the-clock"
+      }
+     },
+     {
+      "t": "a cup of yogurt",
+      "g": "cold",
+      "e": {
+       "dry": "forgets-the-clock"
+      }
+     },
+     {
+      "t": "slices of cooked chicken",
+      "g": "cold",
+      "e": {
+       "dry": "forgets-the-clock"
+      }
+     },
+     {
+      "t": "boiled eggs in their shells",
+      "g": "cold",
+      "e": {
+       "dry": "goes-by-the-shell"
+      }
+     },
+     {
+      "t": "pieces of cut melon",
+      "g": "cold",
+      "e": {
+       "dry": "forgets-the-clock"
+      }
+     },
+     {
+      "t": "an egg salad sandwich",
+      "g": "cold",
+      "e": {
+       "dry": "forgets-the-clock"
+      }
+     },
+     {
+      "t": "milk in a bottle",
+      "g": "cold",
+      "e": {
+       "dry": "forgets-the-clock"
+      }
+     },
+     {
+      "t": "rice and beans from last night",
+      "g": "cold",
+      "e": {
+       "dry": "only-meat-spoils"
+      }
+     },
+     {
+      "t": "hummus in a small tub",
+      "g": "cold",
+      "e": {
+       "dry": "only-meat-spoils"
+      }
+     },
+     {
+      "t": "a whole apple",
+      "g": "dry",
+      "e": {
+       "cold": "cold-for-everything"
+      }
+     },
+     {
+      "t": "a banana",
+      "g": "dry",
+      "e": {
+       "cold": "cold-for-everything"
+      }
+     },
+     {
+      "t": "crackers",
+      "g": "dry",
+      "e": {
+       "cold": "cold-for-everything"
+      }
+     },
+     {
+      "t": "a peanut butter sandwich",
+      "g": "dry",
+      "e": {
+       "cold": "cold-for-everything"
+      }
+     },
+     {
+      "t": "dried apricots",
+      "g": "dry",
+      "e": {
+       "cold": "cold-for-everything"
+      }
+     },
+     {
+      "t": "a plain roll",
+      "g": "dry",
+      "e": {
+       "cold": "cold-for-everything"
+      }
+     },
+     {
+      "t": "a cereal bar",
+      "g": "dry",
+      "e": {
+       "cold": "cold-for-everything"
+      }
+     },
+     {
+      "t": "plain popcorn",
+      "g": "dry",
+      "e": {
+       "cold": "cold-for-everything"
+      }
+     },
+     {
+      "t": "a closed can of tuna",
+      "g": "dry",
+      "e": {
+       "cold": "goes-by-the-name"
+      },
+      "w": "sealed"
+     },
+     {
+      "t": "pretzels",
+      "g": "dry",
+      "e": {
+       "cold": "cold-for-everything"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "roll-it-so-it-holds",
+   "can": "roll",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "fill": "mashed beans, grated cheese, pepper strips",
+      "wet": "the beans",
+      "dry": "the cheese"
+     },
+     {
+      "fill": "tuna or chickpeas with yogurt, cucumber sticks, dry lettuce",
+      "wet": "the yogurt mix",
+      "dry": "the lettuce"
+     },
+     {
+      "fill": "sliced turkey, lettuce, tomato",
+      "wet": "the tomato",
+      "dry": "the lettuce"
+     },
+     {
+      "fill": "hummus, grated carrot, lettuce",
+      "wet": "the hummus",
+      "dry": "the lettuce"
+     }
+    ]
+   },
+   "materials": "a large soft tortilla | {fill}, about half a cup in all | a board",
+   "setup": "warm the tortilla for a few seconds, so that it does not crack (the grown-up, in a pan or microwave) | the cook lays out the fillings",
+   "ask": "say: a strip across the middle, not to the edge: leave two fingers free all round | {dry} underneath, {wet} on top | fold in both sides, then the edge near you over the filling, pull it snug, roll | wait a minute, seam down, then cut it across | look at the cut: is everything still inside? | what would you do differently?",
+   "watch": [
+    {
+     "see": "leaves the edge free and folds the sides first",
+     "means": "may see why it holds",
+     "next": "ask: how would you roll a very wet filling?"
+    },
+    {
+     "see": "it bursts",
+     "means": "too much inside; it happens to all of us",
+     "next": "take a third out and roll again; eat the rest with a fork"
+    },
+    {
+     "see": "it opens at the bottom",
+     "means": "the sides were not folded in",
+     "next": "try once with a paper napkin and no food"
+    },
+    {
+     "see": "spreads the filling to the edge",
+     "means": "so it is done with bread",
+     "next": "ask: where will it go when you roll?"
+    }
+   ],
+   "safety": "wash hands with soap for 20 seconds before and after | allergies: wheat, milk, fish, sesame in hummus | cut soft wraps with a table knife; sharp knives with a grown-up | eat it now, or into the refrigerator within 2 hours | no raw sprouts in it for children, older people, pregnant women or people who are ill easily"
+  },
+  {
+   "id": "the-soggy-test",
+   "can": "dry",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "layer": "a thin layer of butter or margarine",
+      "see": "fat keeps water out, the bread stays drier"
+     },
+     {
+      "layer": "a large lettuce leaf, patted dry",
+      "see": "the leaf holds much of the juice"
+     },
+     {
+      "layer": "a slice of cheese",
+      "see": "cheese holds much of the juice"
+     },
+     {
+      "layer": "mustard",
+      "see": "mustard is mostly water, so it helps little"
+     }
+    ]
+   },
+   "materials": "two slices of the same bread | two slices of tomato, the same size | {layer} | a clock",
+   "setup": "slice 1: tomato straight on the bread | slice 2: first {layer}, then the tomato | the grown-up slices the tomato, or an older child with a grown-up beside them",
+   "ask": "ask before: which bread will be wetter after 30 minutes? | after 30 minutes lift off the tomato, press the bread with a finger, look at the back | likely: {see} | how would you build a sandwich that has to wait until noon? (one more answer: pack the tomato by itself)",
+   "watch": [
+    {
+     "see": "uses the result to change the order in a sandwich",
+     "means": "may think ahead to lunch",
+     "next": "ask: which other fillings are as wet as tomato?"
+    },
+    {
+     "see": "both are wet, or both dry",
+     "means": "the tomato was very ripe, or the time too short",
+     "next": "wait 30 minutes more"
+    },
+    {
+     "see": "says it tastes the same",
+     "means": "taste is a fair point",
+     "next": "ask: would it after four hours?"
+    }
+   ],
+   "safety": "eat the bread or throw it away within 2 hours | allergies: milk, wheat, mustard | wash hands with soap for 20 seconds before and after"
+  },
+  {
+   "id": "lunch-for-somebody",
+   "can": "fit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "guest": "someone who eats no meat",
+      "idea": "bread, egg or beans, pepper strips"
+     },
+     {
+      "guest": "someone who must not have milk",
+      "idea": "tortilla, hummus, cucumber; read the label on the bread"
+     },
+     {
+      "guest": "someone who must not have wheat",
+      "idea": "corn tortilla whose label says gluten-free, chicken, tomato"
+     },
+     {
+      "guest": "someone with a missing front tooth",
+      "idea": "soft bread, mashed avocado, soft-cooked carrots"
+     },
+     {
+      "guest": "someone whose school has no refrigerator and no cold packs",
+      "idea": "peanut butter if the school allows it, or a closed can or pouch of tuna that a grown-up opens there, crackers, a whole apple"
+     }
+    ]
+   },
+   "materials": "what is in the kitchen now | paper and pencil",
+   "setup": "a made-up guest: {guest}",
+   "ask": "say: build a lunch from what is here: something that fills, something that holds it, something fresh | how do you know that it is right for this guest? | one idea: {idea} | which part did you swap, and for what?",
+   "watch": [
+    {
+     "see": "changes the part that does not fit and keeps the rest",
+     "means": "may think in parts, not in recipes",
+     "next": "ask: now the bread is gone too. what holds it?"
+    },
+    {
+     "see": "makes their own favorite",
+     "means": "natural",
+     "next": "ask: which part can the guest not eat?"
+    },
+    {
+     "see": "leaves out the fresh part",
+     "means": "a small kitchen, or no liking for it",
+     "next": "ask: what could crunch? fruit counts too"
+    },
+    {
+     "see": "checks a label",
+     "means": "careful cook",
+     "next": "ask: what word were you looking for?"
+    }
+   ],
+   "safety": "a made-up guest: for a real person with an allergy ask them or their grown-ups | no remarks on what anybody eats or leaves | a can has a sharp edge: a grown-up opens it"
+  },
+  {
+   "id": "still-cold-at-noon",
+   "can": "pack",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "cold": "one frozen gel pack on top"
+     },
+     {
+      "cold": "two frozen gel packs, one below and one above"
+     },
+     {
+      "cold": "a bottle of water, frozen overnight, not filled to the top"
+     }
+    ]
+   },
+   "materials": "a lunch bag, insulated if you have one | {cold} | a cup of cold water with a lid, and a kitchen thermometer | a clock",
+   "setup": "a test before a real school day | the cup of water plays the sandwich; it comes straight from the refrigerator | pack the bag with {cold}, close it, leave it where a school bag would stand",
+   "ask": "ask before: will the water still be cold after four hours? | measure it now, and after four hours | 40°F (4°C) or lower: that bag works | warmer: what could you change? (more cold packs, a better bag, less air inside, a bag in the shade) | try again",
+   "watch": [
+    {
+     "see": "changes one thing and tests again",
+     "means": "works like a scientist",
+     "next": "write the best way on the bag"
+    },
+    {
+     "see": "feels the outside of the bag",
+     "means": "quick, but it tells little",
+     "next": "ask: what does the thermometer say?"
+    },
+    {
+     "see": "it was too warm",
+     "means": "now you know before it counted",
+     "next": "two cold packs, or food that needs no cold"
+    },
+    {
+     "see": "forgot to look after four hours",
+     "means": "a normal day",
+     "next": "use a timer, or note when you did look"
+    }
+   ],
+   "safety": "only water in the test, no food | a lunch with meat, fish, egg, milk foods or cooked rice that was warm for more than 2 hours is thrown away, 1 hour above 90°F (32°C) | wash the bag after each use"
+  }
+ ],
+ "left_out": {
+  "how much to eat": "hunger and bodies differ",
+  "promises about energy or grades": "one sandwich does not decide an afternoon"
+ },
+ "sources": [
+  "https://food.unl.edu/article/packed-lunch-safety/",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
+  "https://www.cdc.gov/listeria/prevention/index.html",
+  "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html",
+  "https://www.usda.gov/about-usda/news/press-releases/2025/08/05/usda-reminds-families-pack-food-safety-back-school-lunches (refused the fetch, summary only: two cold sources)"
+ ]
+}

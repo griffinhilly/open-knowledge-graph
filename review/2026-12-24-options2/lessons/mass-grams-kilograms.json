@@ -1,0 +1,11 @@
+{
+ "id": "mass-grams-kilograms",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"They confused grams and kilograms — a bag of potatoes has a mass of about 2 kilograms\"",
+   "new": "    - \"They mixed up grams and kilograms — it is about 2 kilograms\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

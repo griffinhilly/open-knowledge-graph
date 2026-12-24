@@ -1,0 +1,133 @@
+{
+ "title": "Weighing in ounces and pounds",
+ "intro": "Your child is learning to weigh things and to work with units of weight. 16 ounces make 1 pound.",
+ "errors": {
+  "goes-the-wrong-way": {
+   "means": "Your child may not picture which unit is larger.",
+   "next": "Ask, \"Which unit is smaller?\" Of the smaller one it takes more."
+  },
+  "keeps-the-number": {
+   "means": "Your child may think that only the word changes.",
+   "next": "Draw 1 pound as 16 ounces, in four rows of 4."
+  },
+  "adds-or-takes-instead": {
+   "means": "Your child may know the number, but not what to do with it.",
+   "next": "Draw one large unit filled with small ones, then a second one."
+  },
+  "thinks-a-pound-is-10-ounces": {
+   "means": "Your child may think that units always go by tens.",
+   "next": "Draw a pound as four rows of 4 ounces."
+  },
+  "forgets-16-ounces": {
+   "means": "Your child may not remember 16 yet, or may have added wrong.",
+   "next": "Write \"16 ounces = 1 pound,\" then add the parts."
+  },
+  "goes-by-the-number": {
+   "means": "Your child may be looking at the number before the unit.",
+   "next": "Ask, \"Grams or ounces? How heavy is one of them?\""
+  }
+ },
+ "tasks": {
+  "ounces-and-pounds": {
+   "title": "Ounces and pounds",
+   "about": "This checks whether your child can change pounds into ounces and back."
+  },
+  "less-or-more-than-a-pound": {
+   "title": "Compare with a pound",
+   "about": "This checks whether your child can compare weights with 1 pound, also when they come in parts."
+  },
+  "the-bowl-weighs-too": {
+   "title": "The bowl weighs too",
+   "materials": "A kitchen scale in ounces or grams, the same unit all the way, a bowl, and {x}.",
+   "setup": "Start the scale at 0. Put the bowl with {x} on it. Your child reads the number and the unit.",
+   "say": "Ask, \"Is that how much the {x} weigh? How can we find out?\" Your child tries a way. Then ask, \"Is there another way?\" Answer: weigh the empty bowl and take it away. Or put the empty bowl on first and press the button that sets the scale back to 0, often called tare or zero.",
+   "watch": [
+    {
+     "see": "Weighs the bowl alone and takes it away.",
+     "means": "Your child may see that the scale adds everything up.",
+     "next": "Ask, \"What if the scale said 3 before we put anything on?\""
+    },
+    {
+     "see": "Knows the button.",
+     "means": "Your child knows the machine.",
+     "next": "Ask, \"What does the button do with the bowl's weight?\" Take the bowl off and look. The number goes below 0."
+    },
+    {
+     "see": "Says the number is the weight of the {x}.",
+     "means": "Your child is forgetting the bowl.",
+     "next": "Lift the empty bowl and ask, \"Is that nothing?\""
+    },
+    {
+     "see": "Reads no unit.",
+     "means": "The number alone does not tell.",
+     "next": "Ask, \"20 what?\" Find the letters g, oz or lb."
+    }
+   ],
+   "safety": "Keep the kitchen scale on a flat, dry table. Weigh things, not people or pets. Use a plastic or metal bowl. Small things are a choking risk for a child under 3 or one who mouths things, and dry pasta counts."
+  },
+  "standing-lying": {
+   "title": "Standing or lying",
+   "materials": "A kitchen scale and {x}.",
+   "setup": "Your child weighs {x} one way and writes down the number. The thing must not cover the scale so far that you cannot read it.",
+   "say": "Ask, \"We will weigh it {p}. Will the number change? Why?\" Then do it. Ask, \"A friend says standing on a small edge presses harder, so it weighs more. What do you say?\" Answer: the number stays, since the same thing rests on the scale. On a smaller spot it presses harder there, but all together it is just as heavy.",
+   "watch": [
+    {
+     "see": "Says the same thing is still on it.",
+     "means": "Your child may see that weight belongs to the thing.",
+     "next": "Ask, \"What if you hold it with one finger?\""
+    },
+    {
+     "see": "Says lying down is lighter, because it is spread out.",
+     "means": "This is common.",
+     "next": "Weigh again and let the scale answer."
+    },
+    {
+     "see": "Sees the number differ a little.",
+     "means": "A finger may have touched it, or it hung over and leaned on the table.",
+     "next": "Check that it rests on the scale only."
+    },
+    {
+     "see": "Asks about people and scales.",
+     "means": "That is a fair question.",
+     "next": "Say it is the same for all things, and go on with things."
+    }
+   ],
+   "safety": "Keep the kitchen scale on a flat, dry table. Weigh things, not people or pets. Use nothing heavy that can fall on toes. Wash hands after a shoe."
+  },
+  "closer-each-time": {
+   "title": "Closer each time",
+   "materials": "A kitchen scale set to {u}, a known weight ({k}), and things such as {t}.",
+   "setup": "Your child holds the known weight in one hand. Make three columns on paper: thing, guess, scale.",
+   "say": "For each thing say, \"Hold it in your other hand, compare, write a guess in {u}, then weigh it.\" After four things ask, \"Are your guesses getting closer? What helped? Did a thing fool you? Why?\"",
+   "watch": [
+    {
+     "see": "Uses the known weight, as in \"about half of that.\"",
+     "means": "Your child may have a feeling for the unit.",
+     "next": "Say, \"Guess without lifting, then lift, then change your guess.\""
+    },
+    {
+     "see": "Guesses far off at first.",
+     "means": "So does nearly everyone.",
+     "next": "Keep going. Look at the last guesses, not the first."
+    },
+    {
+     "see": "Changes the guess after weighing.",
+     "means": "Your child wants to be right.",
+     "next": "Say, \"A far guess is useful too. It shows what fooled us.\""
+    },
+    {
+     "see": "Takes big things to be heavy.",
+     "means": "Size fools the hand and the eye.",
+     "next": "Choose a big light thing and a small heavy one next."
+    }
+   ],
+   "safety": "Keep the kitchen scale on a flat, dry table. Weigh things, not people or pets. Use nothing sharp. You lift glass, and hot things stay away."
+  }
+ },
+ "lines": {
+  "pound": "Compare with 1 pound. What is right? Tap one. Then tap the check mark.",
+  "pound.less": "A pound is 16 ounces, or about 454 grams. This is under that.",
+  "pound.one": "This comes to 16 ounces, and 16 ounces are 1 pound.",
+  "pound.more": "A pound is 16 ounces, or about 454 grams. This is over that."
+ }
+}

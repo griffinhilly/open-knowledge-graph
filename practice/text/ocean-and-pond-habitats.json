@@ -1,0 +1,163 @@
+{
+ "title": "Oceans and ponds",
+ "intro": "Your child is learning how the ocean and a pond differ in salt, size and light, and what they share. In both, algae make food, animals eat and bacteria break down the dead.",
+ "errors": {
+  "forgets-the-light": {
+   "means": "Your child may not think of light, since we live in it.",
+   "next": "Ask, \"How does seaweed make its food?\""
+  },
+  "misses-what-they-share": {
+   "means": "Your child may be looking only for differences.",
+   "next": "Ask, \"Do both have algae? Who eats them?\""
+  },
+  "thinks-a-pond-is-a-small-ocean": {
+   "means": "Your child may think only the size differs.",
+   "next": "Ask, \"Is it salty? Is it deep? Are there tides?\""
+  },
+  "thinks-all-water-is-alike": {
+   "means": "Your child may overlook the salt, since the water looks the same.",
+   "next": "Ask, \"What does salt do to a slice of cucumber?\""
+  },
+  "thinks-any-water-is-a-home": {
+   "means": "Your child may think a water animal can live in any water.",
+   "next": "Ask, \"What does it eat, and how much salt can it stand?\""
+  },
+  "thinks-corals-are-plants": {
+   "means": "Your child may call corals plants, since they stand still and have branches.",
+   "next": "Ask, \"How do they get food?\""
+  }
+ },
+ "lines": {
+  "which-water": "Where is this true? Tap one. Then tap the check mark.",
+  "which-water.ocean": "The ocean is salty, very large and deep, and always moving.",
+  "which-water.pond": "A pond is small, shallow and still, with fresh water.",
+  "which-water.both": "This is so in salt water and in fresh water.",
+  "water-why.goldfish-sea": "What would sea water do to it? Tap one. Then tap the check mark.",
+  "water-why.goldfish-sea.why": "Salt outside pulls water out through its gills. Its body cannot stop that, and it dies.",
+  "water-why.salmon": "How can they do that? Tap one. Then tap the check mark.",
+  "water-why.salmon.why": "Their gills and kidneys change their work. Only some fish can do this.",
+  "water-why.let-go": "What is right? Tap one. Then tap the check mark.",
+  "water-why.let-go.why": "In a pond it can grow big, stir up the mud and eat what others need. A pet store or another owner can help.",
+  "water-why.deep-dark": "What do most animals there live on? Tap one. Then tap the check mark.",
+  "water-why.deep-dark.why": "Food made in the light at the top sinks down as scraps.",
+  "water-why.under-ice": "Why do they not freeze? Tap one. Then tap the check mark.",
+  "water-why.under-ice.why": "The ice lies on top and shields the water, and fish move little then. Never step on pond ice.",
+  "water-why.coral": "Who builds it? Tap one. Then tap the check mark.",
+  "water-why.coral.why": "Each coral polyp catches food and builds a cup of stone. Algae living in many of them add sugar.",
+  "water-why.thirsty-sea": "Why not? Tap one. Then tap the check mark.",
+  "water-why.thirsty-sea.why": "The body needs more water to get rid of the salt than it has drunk.",
+  "water-why.tadpole-leaves": "Where are most of the living ones? Tap one. Then tap the check mark.",
+  "water-why.tadpole-leaves.why": "Many pond animals leave the water when they are grown, such as frogs, toads, dragonflies and mosquitoes.",
+  "water-why.kelp-light": "What is missing down there? Tap one. Then tap the check mark.",
+  "water-why.kelp-light.why": "Seaweed makes its food from light, and light reaches only the upper part of the sea."
+ },
+ "tasks": {
+  "ocean-pond-or-both": {
+   "title": "Ocean, pond or both",
+   "about": "This checks whether your child can tell what is true of the ocean, a pond or both."
+  },
+  "salt-depth-and-ice": {
+   "title": "Salt, depth and ice",
+   "about": "This checks whether your child can reason with salt, light and ice."
+  },
+  "what-the-sea-leaves-behind": {
+   "title": "What the sea leaves",
+   "materials": "Two dark plastic plates, table salt, a cup, a teaspoon and water.",
+   "setup": "For the sea, stir one and a half teaspoons of salt into one cup of water until clear. For the pond, take one cup of tap water. Put two spoons of each on its own plate, mark them and let them stand {where}.",
+   "say": "\"Both look the same. How could we find out which is which without tasting?\" Wait {time}. Ask, \"What is left on each plate?\" Usual result: white crystals on the sea plate; nothing or a thin film on the pond plate. Ask, \"Where did the water go? Why did the salt not go with it?\" Then ask: {more} Ask, \"Who can live in which water, and why does it matter to them?\"",
+   "watch": [
+    {
+     "see": "Says the water went into the air and the salt stayed.",
+     "means": "Your child may see why the sea is salty.",
+     "next": "Ask, \"Would the last drops be more or less salty than the first?\""
+    },
+    {
+     "see": "Finds a little white on the pond plate too.",
+     "means": "That is right: tap and pond water hold a little of many salts.",
+     "next": "Say, \"Fresh does not mean none, only very little.\""
+    },
+    {
+     "see": "Wants to taste.",
+     "means": "This is natural.",
+     "next": "Say, \"We find out without the mouth, as scientists do.\""
+    },
+    {
+     "see": "The plates are still wet.",
+     "means": "The air may be cool or damp.",
+     "next": "Wait, or use fewer drops."
+    }
+   ],
+   "safety": "No tasting, and never drink salt water or pond water. Plastic, not glass. At a window: keep it closed, no climbing on the sill. Wash the plates and hands after.",
+   "values": {
+    "what would happen in a sea bay that is cut off from the ocean and dries out? (a crust of salt)": "What would happen in a sea bay that is cut off from the ocean and dries out? (A crust of salt.)",
+    "rivers bring a little salt to the sea every day, and water leaves the sea as vapor. what happens to the salt? (it stays)": "Rivers bring a little salt to the sea every day, and water leaves the sea as vapor. What happens to the salt? (It stays.)",
+    "rain comes from the sea. why is it not salty? (only the water goes up)": "Rain comes from the sea. Why is it not salty? (Only the water goes up.)"
+   }
+  },
+  "light-going-down": {
+   "title": "Light going down",
+   "materials": "A flashlight, {cloth}, paper and a pencil.",
+   "setup": "Make the room dim, not dark. Lay the lit flashlight on the table, pointing at a wall or a sheet of paper.",
+   "say": "\"Each layer is a stretch of sea water. How many layers until no light comes through? Guess.\" Add one after the other in front of the light and count. Ask, \"Where in the sea could seaweed grow? Where not?\" Then draw three zones, bright, dim and black, and put animals in. Possible: {who}. Ask, \"And in a pond?\" Most ponds are so shallow that light reaches much of the bottom, unless the water is murky. Ask, \"What do those in the black part live on?\"",
+   "watch": [
+    {
+     "see": "Links light with who can live there.",
+     "means": "Your child may see that depth matters as salt does.",
+     "next": "Ask, \"What would you eat in the black zone?\""
+    },
+    {
+     "see": "Says it is dark because it is night down there.",
+     "means": "Your child may think of time, not of water.",
+     "next": "Ask, \"What happens to light in each layer?\""
+    },
+    {
+     "see": "The light never gets dark.",
+     "means": "The lamp is strong.",
+     "next": "Use a weaker one or thicker layers."
+    },
+    {
+     "see": "Puts plants at the bottom.",
+     "means": "Pictures often show it.",
+     "next": "Ask, \"What do they need to make food?\""
+    }
+   ],
+   "safety": "Do not shine the flashlight into anybody's eyes. Nothing over a lamp that gets hot; use a small battery flashlight. Keep batteries shut in. Clear the floor in dim light."
+  },
+  "ten-quiet-minutes": {
+   "title": "Ten quiet minutes",
+   "materials": "Paper, a pencil and something to sit on.",
+   "setup": "Choose the place: {where}. Sit still for ten minutes.",
+   "say": "\"Write or draw everybody who comes, and where: above, on top, in the water, at the edge.\" Look for: {look}. Ask: {q} Then ask: {x} How can you check?\" Look them up.",
+   "watch": [
+    {
+     "see": "Sorts by place in the water.",
+     "means": "Your child may see that a pond has several places to live.",
+     "next": "Ask, \"Who moves from one to another?\""
+    },
+    {
+     "see": "Sees nobody.",
+     "means": "It may be noise, cold or midday.",
+     "next": "Sit longer, or come back in the evening with a grown-up."
+    },
+    {
+     "see": "Wants to catch or feed them.",
+     "means": "This is natural.",
+     "next": "Say, \"We are guests. Bread is no food for ducks.\""
+    },
+    {
+     "see": "Gets restless.",
+     "means": "Ten minutes are long.",
+     "next": "Look for one thing only: who moves next?"
+    }
+   ],
+   "safety": "At a pond, a stream or the sea: a grown-up stays beside your child the whole time, close enough to touch, and does nothing else. Look from firm, dry ground or a bridge with a railing; no wading, no wet stones, never onto ice. Water that looks like green paint, has foam or scum, smells bad or has dead fish: stay away, pets too. Rinse hands with clean water after. Wild animals: look, never touch, chase, feed or pick up; a bat above all, alive or dead: a bat bite may not show and can give rabies, so call a doctor or health department after any contact. An animal bite: wash at once with soap and running water for 15 minutes, then call a doctor straight away. Droppings, nests and feathers: do not touch. Only plants you know are safe; no climbing plants on trunks (poison ivy, bare ones too); no berries, no mushrooms, nothing in the mouth.",
+   "values": {
+    "who lives on the water, who in it, who only visits?": "Who lives on the water, who in it, who only visits?",
+    "where is it shallow, and how can you tell from up here?": "Where is it shallow, and how can you tell from up here?",
+    "how would this look if the water were still, or if there were waves?": "How would this look if the water were still, or if there were waves?",
+    "which three would be gone if this water were salty? and which would be gone if it dried up for a month?": "Which three would be gone if this water were salty? Which would be gone if it dried up for a month?",
+    "is this water salty or fresh? which three of them could not live in the other kind?": "Is this water salty or fresh? Which three of them could not live in the other kind?"
+   }
+  }
+ }
+}

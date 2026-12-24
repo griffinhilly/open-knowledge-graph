@@ -32,7 +32,19 @@ status: validated
 Children describe 2D shapes by counting and naming their sides (straight lines) and corners (points where sides meet). Understanding attributes helps classify and compare shapes.
 
 ## How It's Best Learned
-Have children build shapes from straws joined with balls of clay, counting the straws as sides and the clay balls as corners. Then play a feely-bag game: a child feels a hidden shape and describes it only by its sides and corners while others guess. Include a circle so children meet a shape with zero sides and zero corners.
+An adult cuts the shapes and keeps the scissors.
+
+1. Cut a big paper triangle and put a dot by one corner. Your child runs a finger around the edge back to the dot, then counts corners, then straight sides.
+2. Try a long rectangle, a square standing on one corner and a six-sided shape.
+3. Show a circle, which has no corners and no straight sides.
+4. Join 3, 4 or 5 straws with balls of play dough. Guess first how many balls you need. A closed shape needs as many balls as straws.
+5. Sort thin and wide, big and small shapes by number of corners, turned all ways.
+6. Ask how many corners a paper square has after you snip one off. It has five.
+7. Your child feels a cardboard shape in a cloth bag, never plastic, and tells only its sides and corners. Draw what fits.
+
+If your child counts a corner twice, put a dot by every corner while counting. If your child counts only the top corner, turn the shape so another is on top.
+
+Straws and dough are a choking risk under 3 or for a child who mouths things. Many play doughs contain wheat.
 
 ## Common Misconceptions
 - A corner is the pointy top of a shape. (Every place where two sides meet is a corner. A triangle has three, including the two at the bottom.)
@@ -46,26 +58,26 @@ Have children build shapes from straws joined with balls of clay, counting the s
   type: multiple-choice
   options:
     - "Yes — all four-sided shapes are squares."
-    - "No — rectangles also have 4 sides and 4 corners, but their sides do not all have to be equal."
+    - "No — a rectangle has 4 sides too, but they need not be equal."
     - "No — only triangles are truly defined by their sides."
     - "Yes — if a shape has 4 corners it must be a square."
   answer: 1
-  explanation: "Both squares and rectangles have 4 sides and 4 corners, so having '4 sides' alone doesn't make a shape a square. What makes a square special is that all 4 sides are equal in length. A rectangle can have 2 long sides and 2 short sides — still 4 sides and 4 corners, but not a square. Attributes help us see both what shapes share and how they differ."
+  explanation: "Both squares and rectangles have 4 sides and 4 corners, so having '4 sides' alone doesn't make a shape a square. What makes a square special is that all 4 sides are the same length and all 4 corners are square corners. A rectangle can have 2 long sides and 2 short sides — still 4 sides and 4 corners, but not a square. Attributes help us see both what shapes share and how they differ."
 
-- question: "How many sides and corners does a circle have?"
+- question: "Count only straight sides. How many straight sides and corners does a circle have?"
   type: multiple-choice
   options:
-    - "1 curved side, 0 corners"
-    - "0 sides and 0 corners — its boundary is a continuous curve, not straight lines"
-    - "1 side and 1 corner"
+    - "1 straight side and 1 corner"
+    - "0 straight sides and 0 corners, as its edge curves all round"
+    - "2 straight sides and 0 corners"
     - "Circles do not count as shapes because they have no straight sides"
   answer: 1
-  explanation: "A circle's boundary is one continuous curve — it has no straight sides at all, and therefore no corners (which are formed where straight sides meet). So a circle has 0 sides and 0 corners. This makes the circle unique among common shapes and is an important attribute to know when sorting shapes by their parts."
+  explanation: "The edge of a circle is one curve, so it has no straight sides, and no corners where straight sides meet. Some people say a circle has one curved side. That is fine if they mean the curved edge."
 
-- question: "A shape with 3 sides always has exactly 3 corners."
+- question: "A closed flat shape made of exactly 3 straight sides, and nothing else, has 3 corners."
   type: true-false
   answer: true
-  explanation: "In any closed flat shape, corners occur wherever two straight sides meet and change direction. A shape with 3 sides has exactly 3 direction changes, so exactly 3 corners. For all standard polygons, the number of sides equals the number of corners."
+  explanation: "The sides join end to end and come back to the start, so there is one corner for each side. The same goes for closed shapes with 4, 5 or 6 straight sides."
 
 - question: "Two shapes that look different cannot have the same number of sides and corners."
   type: true-false
@@ -82,8 +94,8 @@ Have children build shapes from straws joined with balls of clay, counting the s
 
 You already know how to recognize shapes by sight — a circle looks round, a square has four equal sides, a triangle has three points. Now we go one step further: instead of just recognizing shapes by what they look like overall, we describe them by their **attributes** — the specific parts they have. This is how mathematicians think about shapes.
 
-The two main attributes of flat (2D) shapes are **sides** and **corners**. A **side** is a straight line that forms part of the shape's boundary. A **corner** (also called a vertex) is the point where two sides meet and change direction. Counting these parts gives each shape a mathematical "fingerprint." A triangle has 3 sides and 3 corners. A square has 4 sides and 4 corners. A rectangle also has 4 sides and 4 corners (but its sides are not all the same length). A hexagon has 6 sides and 6 corners.
+The two main attributes of flat (2D) shapes are **sides** and **corners**. A **side** is a straight line that forms part of the shape's boundary. A **corner** (also called a vertex) is the point where two sides meet and change direction. Counting these parts gives each shape a mathematical "fingerprint." A triangle has 3 sides and 3 corners. A square has 4 sides and 4 corners. A rectangle also has 4 sides and 4 corners. Its sides can be two long and two short, or all the same, which makes it a square. A hexagon has 6 sides and 6 corners.
 
-A circle is special: it has no straight sides and no corners at all. Its boundary is one continuous curve. That is why we say a circle has 0 sides and 0 corners — and it is what makes a circle different from every other common shape. This is an important observation: shapes can be sorted by how many sides they have, and a circle forms its own group.
+A circle is special: it has no straight sides and no corners at all. Its boundary is one continuous curve. That is why we say a circle has 0 sides and 0 corners — an oval has none either. Shapes can be sorted by how many straight sides they have, and circles and ovals go together in the group with none.
 
-When you know the attributes of a shape, you can talk about it precisely and compare it to other shapes. A square and a rectangle both have 4 sides and 4 corners — so what makes them different? The length of their sides. A square has all four sides equal; a rectangle can have two long sides and two short sides. Attributes let you notice both what shapes share and how they differ, which is the foundation for classifying and sorting shapes as you continue to study geometry.
+When you know the attributes of a shape, you can talk about it precisely and compare it to other shapes. A square and a rectangle both have 4 sides and 4 corners — so what makes them different? The length of their sides. A square has all four sides the same length. A rectangle can also have two long and two short sides. Attributes let you notice both what shapes share and how they differ, which is the foundation for classifying and sorting shapes as you continue to study geometry.

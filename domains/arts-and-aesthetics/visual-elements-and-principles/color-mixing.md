@@ -31,44 +31,58 @@ status: validated
 # Advanced Color Mixing
 
 ## Core Idea
-Color mixing is the process of combining pigments (or light) to produce new colors. Subtractive mixing — used with paints and inks — means pigments absorb certain wavelengths of light, and mixing them produces darker results (mixing all colors approaches black). Additive mixing — used with light — means colors add brightness, and mixing all primaries produces white. Understanding which model applies to your medium prevents confusion when mixing behaves unexpectedly.
+This is the next step after mixing two paints. You can make the same color again if you remember what went in and how much. How much of each, compared with the other, decides the color. Twice as much of both gives about the same color, only more of it. A little of the color across the color ring makes a color duller, and many paints together usually give brown or gray. Paint and light do not mix alike: red, green and blue light together look white, while paints together look dark and dull. For adults, paint mixing is called subtractive and light mixing additive.
 
 ## How It's Best Learned
-Work with a limited palette (e.g., just red, yellow, blue, black, and white) to explore how many colors can be derived through mixing. Keep a mixing journal documenting proportions.
+Use real paint, not a screen, with a child who has mixed two paints before.
+
+1. Invent a color from two paints, counted in level spoonfuls. Mark each spoonful with a dot. Make it again from the notes and compare. Close is good.
+2. Mix two spoons of yellow and one of red. Then ask about four and two: "Same color or stronger?" Bet, then mix. It comes out about the same.
+3. Make a loud orange quieter: pour three small puddles of orange and leave one as it is. Add a tiny bit of blue to one and a tiny bit of black to another. Compare the three.
+4. Make a brown from red, yellow and very little blue. Change it step by step toward the color of a hand. Everyone has their own. Paint stays on paper, not on skin.
+5. Another day, tint one clear plastic cup of water yellow and another blue. Look through both at white paper in daylight; it looks green. Move them apart and the colors are back. Paint cannot do that.
+
+If all turns to mud, take a clean plate and two colors. Start with the paler one and add the darker a dab at a time.
+
+Use washable, child-safe paint, not for eating. Wash hands and wipe up spills. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Food coloring stains and is not for drinking here; you handle the bottles. Stay beside your child with water and empty the cups after. Never look at the sun.
 
 ## Common Misconceptions
-- More pigment always makes a color more intense — false; excessive mixing muddies colors.
-- Digital color mixing behaves like light (additive), not paint (subtractive), which surprises students switching between media.
+- Your child thinks twice as much paint makes a stronger color. Mix a small and a big lot with the same shares and compare.
+- Your child thinks one more spoon of each keeps the color. Try it from two yellow and one red. It turns a little redder.
+- Your child writes down which colors but not how much. Follow the notes exactly and see what comes.
+- Your child reaches for black to make anything darker. Try a little of the color across the ring too. Yellow with black often turns greenish.
+- For you: many different paints in one mix usually turn dull. Two or three are easier to steer.
+- For you: a drawing app may copy paint or may not. The screen itself makes colors with light, so real paint is the better teacher.
 
 ## Questions
 
 ```yaml
-- question: "A painter mixes red, yellow, and blue pigments together in equal amounts. What result best describes what they will get?"
+- question: "You mix red, yellow and blue paint all together. What do you usually get?"
   type: multiple-choice
-  options: ["White or near-white", "A bright, vibrant neutral", "A dark, muddy brown or near-black", "A pure gray"]
+  options: ["White", "A bright new pink", "A dull brown or gray", "A rainbow"]
   answer: 2
-  explanation: "Mixing pigments is subtractive mixing: each pigment absorbs (subtracts) certain wavelengths, and combining many pigments absorbs more and more light, producing progressively darker, muddier results. Mixing the three primary pigments together absorbs most visible wavelengths, yielding a dark brownish-gray, not white. White is the result of additive mixing of all light primaries."
+  explanation: "Each paint takes away some of the light, and three together take away a lot, so the mix looks dull and dark. Which brown or gray you get depends on the paints and on how much of each."
 
-- question: "When you blend colors in a digital painting application, the mixing behavior is the same as blending physical paints on a canvas."
+- question: "You make orange from two spoons of yellow paint and one spoon of red. Four spoons of yellow and two of red make a much stronger orange."
   type: true-false
   answer: false
-  explanation: "Digital screens emit light, so color on screen uses additive mixing (RGB model), where combining primaries moves toward white and brightness. Physical paints use subtractive mixing, where combining pigments absorbs more light and moves toward black. A digital brush tool that blends colors may simulate subtractive mixing as a special effect, but the underlying display is always additive."
+  explanation: "It comes out about the same orange, only more of it. Both were doubled, so there is still twice as much yellow as red. To make it redder, add more red without adding yellow."
 
-- question: "Why does mixing more and more different pigments together tend to produce a muddy, dull result rather than a vivid new color?"
+- question: "Why does paint often turn dull when you mix many colors together?"
   type: short-answer
-  answer: "Each pigment absorbs certain wavelengths of light. As you add more pigments, more wavelengths are absorbed and fewer are reflected back to the eye. The result is a color with less reflected light — darker and less saturated. Mixing many different pigments removes almost all spectral wavelengths, producing a dark, neutral color."
-  explanation: "This is the core logic of subtractive mixing. A pigment is visible because it reflects some wavelengths and absorbs others. Every additional pigment you add subtracts more wavelengths from the reflected light. Painters learn to limit their palette and mix only 2-3 pigments at a time to avoid mudding colors."
+  answer: "Each paint takes away some of the light. With many paints, less light comes back to your eyes, and no one color stands out, so it looks brown or gray."
+  explanation: "A child may just say it gets muddy because there are too many colors, and that is a good answer. Painters often keep to two or three paints in one mix. Adding white makes a mix paler."
 ```
 
 ## Explainer
 
-When you learned the color wheel, you saw how colors relate to each other — primaries, secondaries, and complementaries. Color mixing is where that knowledge becomes practical: it explains what actually happens when you combine pigments or lights, and why the results sometimes surprise you.
+The rest of this page is for adults; a child needs none of its words. The color wheel shows how colors relate: some are used to mix others, and some sit across from each other. Color mixing is where that knowledge becomes practical: it explains what actually happens when you combine paints or lights, and why the results sometimes surprise you.
 
-The key concept is that there are two entirely different mixing systems depending on your medium. **Subtractive mixing** applies to physical pigments — paints, inks, dyes. The word "subtractive" refers to what the pigments do to light: each pigment absorbs (subtracts) certain wavelengths and reflects others. When you mix two pigments, you are combining their absorption ranges, so more wavelengths get absorbed and fewer are reflected. The result is always darker than either starting color. Taken to the extreme, mixing all pigment primaries together absorbs nearly all light and produces a dark, muddy near-black.
+Paints are colored because they take away part of the light and send the rest back to your eyes. This is called **subtractive mixing**. When you mix two paints, each takes its part, so less light comes back, and the mix is often duller than a fresh paint. A mix with a pale paint can still be paler than the darker one, and white makes it paler. Many paints together usually give brown or gray, seldom a true black. Real paints differ, so try yours.
 
-**Additive mixing** applies to light itself — screens, stage lighting, projectors. Here, combining light sources adds wavelengths together. Red light plus green light makes yellow; add blue and you approach white. This is why your phone screen can display any color using only tiny red, green, and blue pixels. The result moves toward brightness, not darkness. These two systems use different sets of primaries: red, yellow, blue for subtractive (traditional painting); red, green, blue for additive (light and screens).
+Light works the other way. This is **additive mixing**. Red and green light on the same spot look yellow, and if you add blue light it looks white. A screen makes its many colors from tiny red, green and blue lights. Painters often start from red, yellow and blue. Printers use cyan, magenta and yellow with black.
 
-Understanding which system you're working in prevents a lot of confusion. A common trap for painters moving to digital is expecting digital colors to blend like paint — but a screen is an additive system, even if the software simulates subtractive blending. Conversely, mixing complementary pigments (opposite sides of the color wheel) tends to neutralize and darken the mixture because their combined absorptions cover a wide range of wavelengths — a useful technique for mixing grays and darks without using black.
+So do not expect a screen to teach what paint does; some apps copy paint, and some do not. To make a loud color quieter, painters add a tiny bit of the color across the color wheel, such as a little blue in orange or a little red in green. It turns duller, toward brown or gray. Black makes it darker too, and can change the color: yellow with black often looks greenish.
 
-In practice, painters work with subtractive mixing daily. The most important takeaways: limit the number of pigments in any single mix (two or three at most), understand that adding more pigment darkens and neutralizes rather than intensifying, and pay attention to the specific pigments in your paints — not all reds, yellows, or blues behave identically because each reflects a particular range of wavelengths.
+Take three things with you. Keep to two or three paints in one mix. The share of each is what matters: twice as much of both gives the same color, and more of one moves it toward that one. Paints differ, so two reds or two blues can give different results. Write down what you used if you want the color again.
 

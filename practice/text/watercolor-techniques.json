@@ -1,0 +1,131 @@
+{
+ "title": "Watercolor: wet and dry",
+ "intro": "Your child is learning that watercolor is see-through: the white of the paper is the lightest light, and wet or dry paper changes the edges.",
+ "errors": {
+  "expects-sharp-on-wet": {
+   "means": "Your child may not have seen how color runs on wet paper.",
+   "next": "Put one dot on wet paper and one on dry paper."
+  },
+  "expects-soft-on-dry": {
+   "means": "Your child may think that watercolor always runs.",
+   "next": "Draw one thin line on wet paper and one on dry paper."
+  }
+ },
+ "tasks": {
+  "wet-paper-or-dry": {
+   "title": "Wet paper or dry",
+   "about": "This checks whether your child can tell which paper gives a soft edge and which a sharp one."
+  },
+  "a-wash-downhill": {
+   "title": "A wash downhill",
+   "materials": "You need watercolor from a pan or tube, thick paper taped to a board, a wide, soft brush, clean water and a cloth.",
+   "setup": "Put a book under the top edge so that the board slopes a little. Mix plenty of color first.",
+   "say": "Say, \"We want a rectangle that is {kind}.\" A wash is a wide, watery layer of color. Make one stroke across the top, so that a small bead of paint hangs at its lower edge. The next stroke just touches the bead and pulls it down. For this wash, {how}. At the end take up the last bead with a dry brush. Then hands off until it is dry. Ask, \"Where did it get stripes? What was different there?\"",
+   "watch": [
+    {
+     "see": "Makes it mostly even and leaves it alone.",
+     "means": "Your child has the bead and the patience.",
+     "next": "Try another one of the three kinds."
+    },
+    {
+     "see": "Gets stripes.",
+     "means": "The bead dried or the brush was too dry.",
+     "next": "Put more color on the brush and go a little faster."
+    },
+    {
+     "see": "Goes back into it to mend it.",
+     "means": "This is the commonest trouble.",
+     "next": "Say, \"Next sheet. Look at this one when it is dry.\""
+    },
+    {
+     "see": "Lets it run off the paper.",
+     "means": "The board is too steep or too wet.",
+     "next": "Use a thinner book and less water."
+    }
+   ],
+   "safety": "Use paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label. It is not for eating. Cover cuts first. The brush never goes in the mouth, and nobody shapes its tip with the lips. Put paint water in a wide, marked jar that is no drinking cup. Food and drinks stay off the table. Pour the water away right after. Wash hands after. Wipe wet floors."
+  },
+  "three-ways-to-a-light-place": {
+   "title": "Three ways to a light place",
+   "materials": "You need watercolor in one dark color and white from the box if there is one, thick paper, a brush, clean water and a paper towel.",
+   "setup": "Take three small sheets, each for {pic}.",
+   "say": "On the first, your child paints around the light place and leaves the paper. On the second, they paint it all dark, let it dry, then paint white or a pale color on top. On the third, they paint it all dark, let it dry, wet the place with clean water, count to ten and press a paper towel on it, twice. Ask first, \"Which one will be the lightest?\" Compare when dry. Ask, \"Which one looks like light, which like mist, which like chalk? When would you use each?\" Usually the bare paper is the lightest. How much comes off depends on paint and paper.",
+   "watch": [
+    {
+     "see": "Says that the light is the paper.",
+     "means": "Your child has the main idea of watercolor.",
+     "next": "Ask, \"So what do you decide before you start?\""
+    },
+    {
+     "see": "Gets the wiped place nearly white.",
+     "means": "Some paints lift well.",
+     "next": "Say, \"Good to know for this paint. Try another color.\""
+    },
+    {
+     "see": "Finds that white from the box covers well.",
+     "means": "It is a thicker, chalky paint.",
+     "next": "Ask, \"Does it look the same as bare paper?\""
+    },
+    {
+     "see": "Forgets to leave the place free.",
+     "means": "That happens to everybody.",
+     "next": "Mark it lightly with a pencil first."
+    }
+   ],
+   "safety": "Use paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label. It is not for eating. Cover cuts first. The brush never goes in the mouth, and nobody shapes its tip with the lips. Put paint water in a wide, marked jar that is no drinking cup. Food and drinks stay off the table. Pour the water away right after. Wash hands after. Pencils and pens point down when walking about."
+  },
+  "stripe-over-stripe": {
+   "title": "Stripe over stripe",
+   "materials": "You need watercolor in {a} and {b}, thick paper, a soft brush, clean water and a cloth.",
+   "setup": "Your child paints three wide stripes of {a} and lets them dry fully.",
+   "say": "Say, \"Now one thin stripe of {b} across all three. What will you see where they cross?\" Your child bets, then makes one soft stroke, with no rubbing. Usual result: {see}. Then on a fresh sheet do the same while the {a} is still wet. Ask, \"What is different at the edges? What if {b} goes first and {a} on top?\" Guess, then try. Last, ask, \"Could the crossing ever be lighter than both stripes?\"",
+   "watch": [
+    {
+     "see": "Says no, because each layer takes away some light.",
+     "means": "Your child has the reason.",
+     "next": "Ask, \"So where does the lightest place come from?\""
+    },
+    {
+     "see": "Smears the lower stripe.",
+     "means": "It was not dry, or it was rubbed.",
+     "next": "Wait longer and make one stroke only."
+    },
+    {
+     "see": "Finds a difference when the order changes.",
+     "means": "It can happen, as some paints cover a little.",
+     "next": "Note it beside the stripes."
+    }
+   ],
+   "safety": "Use paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label. It is not for eating. Cover cuts first. The brush never goes in the mouth, and nobody shapes its tip with the lips. Put paint water in a wide, marked jar that is no drinking cup. Food and drinks stay off the table. Pour the water away right after. Wash hands after."
+  },
+  "the-drop-that-came-too-late": {
+   "title": "The drop that came too late",
+   "materials": "You need one strong color of watercolor, thick paper, a brush, clean water and a clock.",
+   "setup": "Your child paints four squares as big as a playing card with the same wet color, all at the same time.",
+   "say": "Put one drop of clean water into square one at once, into square two when the shine is just going, into square three when it feels dry, and none into square four. Your child guesses first what each will do. Look when all are dry. Usually the first drop spreads softly, the second pushes the color out into a rough-edged bloom, and the third leaves a faint ring or little. Ask, \"Which one could be {look}? Which one would you rather not have in a smooth sky? How do you prevent it?\"",
+   "watch": [
+    {
+     "see": "Names the moment that makes the bloom.",
+     "means": "Your child links time and effect.",
+     "next": "Ask, \"How can you see that moment?\" The shine shows it."
+    },
+    {
+     "see": "Gets four that look alike.",
+     "means": "The paper dried very fast or stayed very wet.",
+     "next": "Use thicker paper and look for the shine from the side."
+    },
+    {
+     "see": "Likes the bloom best.",
+     "means": "Many painters use it.",
+     "next": "Say, \"Make three on purpose.\""
+    }
+   ],
+   "safety": "Use paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label. It is not for eating. Cover cuts first. The brush never goes in the mouth, and nobody shapes its tip with the lips. Put paint water in a wide, marked jar that is no drinking cup. Food and drinks stay off the table. Pour the water away right after. Wash hands after."
+  }
+ },
+ "lines": {
+  "wet-or-dry": "Which paper gives this effect most easily? Tap one. Then tap the check mark.",
+  "wet-or-dry.wet": "Water in the paper lets the color spread, so edges get soft.",
+  "wet-or-dry.dry": "On dry paper the color stays where the brush went, so edges stay sharp."
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "id": "comparing-weights-heavier-lighter",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"The can side goes down, because the can is heavier even though it is smaller\"",
+   "new": "    - \"The can side goes down, because the can is heavier\"",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"Holding one in each hand, or placing them on a balance scale, to feel the actual difference in weight\"",
+   "new": "    - \"Holding one in each hand, or using a balance scale\"",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

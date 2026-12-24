@@ -1,0 +1,11 @@
+{
+ "id": "data-and-graphs-intro",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Because the graph lets you see which group is biggest at a glance, without re-counting\"",
+   "new": "    - \"It lets you see which group is biggest at a glance\"",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

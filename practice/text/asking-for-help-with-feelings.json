@@ -1,0 +1,244 @@
+{
+ "title": "Asking for help with feelings",
+ "intro": "Your child is learning that a feeling can be shared: a grown-up can come, listen, hold or help. It need not be big first, and your child need not know its name.",
+ "errors": {},
+ "tasks": {
+  "pip-calls-someone": {
+   "title": "Pip calls for help",
+   "materials": "A toy to be Pip, and a second toy to be the grown-up, a few steps away.",
+   "setup": "Act this out: {event}. The grown-up toy cannot see it from there.",
+   "say": "\"How can Pip get the grown-up to come? You be Pip.\" When Pip calls, says or shows it, the grown-up toy comes at once, stays and says, \"I am glad you told me.\" These are words that would work: {words}",
+   "watch": [
+    {
+     "see": "Calls, or says what Pip feels or needs.",
+     "means": "Your child is turning a feeling into asking.",
+     "next": "Ask, \"What should the grown-up do now?\""
+    },
+    {
+     "see": "Says only \"help\" or \"come\".",
+     "means": "That is enough to be heard. Pip needs no feeling word.",
+     "next": "Have the toy come and say, \"I am here. Do you want to tell me?\""
+    },
+    {
+     "see": "Has Pip cry, or walk over and lean on the grown-up.",
+     "means": "That is a true way of asking.",
+     "next": "Have the toy say, \"I see you need me.\""
+    },
+    {
+     "see": "Has Pip sort it out alone.",
+     "means": "Your child may like a strong Pip, or may not think of asking.",
+     "next": "Say, \"Pip can. What if it is still hard?\""
+    },
+    {
+     "see": "Has Pip hit or kick.",
+     "means": "Your child is playing out the feeling.",
+     "next": "Have the grown-up toy stop it kindly: \"I will not let you hit. I will stay with you.\""
+    }
+   ],
+   "safety": "Keep this to pretend play."
+  },
+  "our-help-sign": {
+   "title": "Our help sign",
+   "materials": "Nothing, or the toy you choose.",
+   "setup": "Pick a calm moment {when}.",
+   "say": "\"Sometimes a feeling comes and words don't.\" \"We could have a sign. It means: I need you.\" \"One idea is {sign}.\" Your child may choose this or another. Try it out: your child gives the sign, you stop, get down low and say, \"I am here.\" Then you give the sign, and your child answers in any way.",
+   "watch": [
+    {
+     "see": "Chooses a sign and tries it.",
+     "means": "Your child may like having a way without words.",
+     "next": "Answer it every time you can. If you cannot at once, touch back and say when."
+    },
+    {
+     "see": "Gives it all day for fun.",
+     "means": "Your child is finding out if it works.",
+     "next": "Answer it, short and friendly. In most games it gets less by itself."
+    },
+    {
+     "see": "Forgets it when upset.",
+     "means": "Being upset makes everything harder to remember.",
+     "next": "Do not wait for the sign. Go to your child."
+    },
+    {
+     "see": "Does not want one.",
+     "means": "That is allowed.",
+     "next": "Say, \"You can always just come.\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Your child never needs the sign to get help. Crying or calling is enough. Keep no score.",
+   "values": {
+    "a hand on your arm": "a hand on my arm",
+    "two squeezes of your hand": "two squeezes of my hand",
+    "a certain toy put in your lap": "a toy put in my lap",
+    "one funny word you both choose": "a funny word we both choose"
+   }
+  },
+  "not-that-kind-of-help": {
+   "title": "Not that kind of help",
+   "materials": "A toy to be Pip, and a second toy to be the grown-up.",
+   "setup": "Act this out: {event}. Pip asks for help. The grown-up toy {does}",
+   "say": "Have Pip say, \"Thank you, but that is not it.\" Then ask, \"What could Pip say now? What could the grown-up ask?\" Your child plays one toy or both. Then Pip tells: \"I want {wants}.\" Answer, \"Pip can say which help Pip wants.\" \"The grown-up can ask: a hug, company, or fixing?\"",
+   "watch": [
+    {
+     "see": "Has Pip say what Pip wants instead.",
+     "means": "Your child knows that help comes in kinds.",
+     "next": "Ask, \"What if Pip does not know which?\""
+    },
+    {
+     "see": "Has the grown-up ask Pip.",
+     "means": "Your child sees that a helper can find out.",
+     "next": "Have Pip answer, and play it on."
+    },
+    {
+     "see": "Has Pip put up with it.",
+     "means": "Your child may think help must be taken as it comes.",
+     "next": "Say, \"Pip may say: not that one, please.\""
+    },
+    {
+     "see": "Finds something else that fits Pip.",
+     "means": "That is a good idea of your child's own.",
+     "next": "Have the grown-up ask Pip, \"Is that it?\" Pip may say yes."
+    }
+   ],
+   "safety": "Keep this to pretend play.",
+   "values": {
+    "says: we can glue it, fetch the glue!": "says, \"We can glue it. Get the glue.\"",
+    "says: you will be fine!": "says, \"You will be fine.\"",
+    "hugs Pip tightly": "hugs Pip tightly.",
+    "tells a funny joke": "tells a funny joke.",
+    "a hug first, the glue later": "a hug first and the glue later",
+    "no hug; room to stamp, with the grown-up close by": "room to stamp with you close by, not a hug",
+    "to hear what will happen there, step by step": "to hear what will happen there, step by step"
+   }
+  },
+  "pip-does-not-dare": {
+   "title": "Pip does not dare",
+   "materials": "A toy to be Pip, a cushion, and a second toy to be the grown-up.",
+   "setup": "Sit Pip behind the cushion, feeling bad. Say what Pip thinks: {thought} So Pip says nothing.",
+   "say": "\"What would you tell Pip?\" Let your child tell Pip. One answer is this: {answer}. Then let Pip go to the grown-up, who listens.",
+   "watch": [
+    {
+     "see": "Tells Pip to go and say it.",
+     "means": "Your child sees asking as allowed.",
+     "next": "Ask, \"How could Pip start?\""
+    },
+    {
+     "see": "Agrees with Pip.",
+     "means": "Your child may have met this in life.",
+     "next": "Say, \"I hear you. You can always try with me.\" \"Also when I look busy.\""
+    },
+    {
+     "see": "Goes and comforts Pip.",
+     "means": "Your child is being a good friend to Pip.",
+     "next": "Say, \"That helps. Who is the grown-up for this?\""
+    },
+    {
+     "see": "Says, \"I do that too.\"",
+     "means": "Your child is telling you something about themselves.",
+     "next": "Listen, and say, \"I am glad you told me.\" Ask no more questions than your child wants."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Stop when your child wants to.",
+   "values": {
+    "it is only a little feeling": "\"It is only a little feeling.\"",
+    "they will be cross with me": "\"They will be cross with me.\"",
+    "they are busy": "\"They are busy.\"",
+    "big ones do it alone": "\"Big ones do it alone.\"",
+    "I do not know what it is": "\"I do not know what it is.\""
+   }
+  },
+  "i-ask-someone-too": {
+   "title": "I ask someone too",
+   "materials": "Nothing.",
+   "setup": "Use a small, true moment of your own, such as this one: \"{mine}.\"",
+   "say": "Where your child can notice, say it aloud to another grown-up, or to yourself: \"{mine}. {who}.\" Then do it, a grown-up helping a grown-up. Later, tell your child in one sentence how it was. Your child has no job in this.",
+   "watch": [
+    {
+     "see": "Asks about it.",
+     "means": "Your child is interested in how grown-ups do it.",
+     "next": "Give one true, short answer."
+    },
+    {
+     "see": "Wants to help, or hugs you.",
+     "means": "Your child cares.",
+     "next": "Say, \"Thank you, that is kind. Grown-ups will help.\""
+    },
+    {
+     "see": "Looks worried.",
+     "means": "Your child may think it is big, or their fault.",
+     "next": "Say, \"It is small. It is not about you.\" \"I have help.\""
+    },
+    {
+     "see": "Takes no notice.",
+     "means": "Your child has perhaps heard it all the same.",
+     "next": "Leave it."
+    }
+   ],
+   "safety": "Choose small things only. Your child is not your helper with grown-up worries."
+  },
+  "you-came-to-me": {
+   "title": "You came to me",
+   "materials": "Yourself.",
+   "setup": "Your child is upset and comes, calls or only cries. Stop anything that could hurt someone. Get down low. If your child has not come, go to your child.",
+   "say": "Say, \"I am glad you came.\" If you went to your child, say, \"I saw you, so I came.\" Then use few words. Offer one thing: {offer} Then wait. Do not say, \"Why didn't you say so before?\" or \"Use your words.\"",
+   "watch": [
+    {
+     "see": "Takes the offer.",
+     "means": "Your child is letting you help.",
+     "next": "Stay as long as you can. There is no hurry to cheer up."
+    },
+    {
+     "see": "Wants something else.",
+     "means": "Your child knows what would help more.",
+     "next": "Do that, if it is safe."
+    },
+    {
+     "see": "Pushes you away.",
+     "means": "Your child may need room, with you nearby.",
+     "next": "Say, \"I am over here. Come when you like.\""
+    },
+    {
+     "see": "Cannot say what it is.",
+     "means": "This is common, and the word may never come.",
+     "next": "Say, \"We don't need to know. I will stay.\""
+    },
+    {
+     "see": "Cries more now that you are here.",
+     "means": "Your child may have held it back until you came.",
+     "next": "Stay. It is no sign that you did it wrong."
+    },
+    {
+     "see": "Is upset very often, or for very long.",
+     "means": "It is worth a word with someone who knows children's health.",
+     "next": "Talk to your child's doctor."
+    },
+    {
+     "see": "Says they want to die, or want to hurt themselves.",
+     "means": "Some young children do say this. It does not always mean what an adult would mean. Always take it seriously, also when it seems a joke.",
+     "next": "If your child has hurt themselves or is in danger now, call 911 or go to the emergency room now. If your child may have swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if your child is hard to wake, has a seizure or struggles to breathe. Then stay calm and keep your child with you. Do not leave your child alone. Say, \"I am glad you told me. I will help you.\" Ask once, calmly, in plain words: \"What do you mean? What made you feel like that?\" Do not say, \"You do not mean that.\" In the US, call or text 988, day or night, for advice as a parent or carer. Call your child's doctor today. With your child beside you, or with another grown-up's help, put out of reach all medicines, cleaning products, sharp things, cords, ropes and belts. Guns: keep them out of the home if possible. If not, keep them unloaded and locked, with the bullets locked apart."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Keep no score. Never make a hug or help depend on asking nicely or on calming down.",
+   "values": {
+    "a hug": "\"Would a hug help?\"",
+    "sitting beside you": "\"Shall I sit beside you?\"",
+    "going somewhere quieter together": "\"Shall we go somewhere quieter together?\"",
+    "telling me about it, or not telling": "\"You can tell me, or not.\""
+   }
+  }
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "title": "Songs and singing",
+ "intro": "Your child is learning that you can learn a song by ear, one line at a time. A song is words, tune, rhythm, form and the way you sing it, and everybody may sing.",
+ "errors": {
+  "force-helps": {
+   "means": "Trying harder helps with many things, but a voice is different. Your child may not know that yet.",
+   "next": "Ask, \"How could it be made easier?\""
+  },
+  "more-of-the-same": {
+   "means": "Your child may not be looking for the one hard spot.",
+   "next": "Ask, \"Where exactly does it go wrong?\""
+  },
+  "words-are-the-song": {
+   "means": "The words are what one can see on paper, so your child may think of them only.",
+   "next": "Hum it and ask, \"Do you still know which song it is?\""
+  }
+ },
+ "tasks": {
+  "help-the-singer": {
+   "title": "Help the singer",
+   "about": "This checks whether your child can choose what helps a singer in trouble."
+  },
+  "a-song-nobody-knows": {
+   "title": "A song nobody knows",
+   "setup": "This is new to everybody, made up for this page: {words} Find a tune for it before you begin, for example: {tune}. Sing it to yourself until it stays the same.",
+   "say": "Sing it all once while your child only listens. Sing line 1 and your child sings it back. Then line 2, then 1 and 2 together. Go on so to the end. Then your child sings it alone, and you hum along if asked. The next day ask, \"How much is still there? What helped you to keep it: the rhyme, the tune, the picture?\"",
+   "watch": [
+    {
+     "see": "Sings a line back with a change.",
+     "means": "Songs change when they are passed on.",
+     "next": "Decide together which way you like."
+    },
+    {
+     "see": "Has the words and not the tune.",
+     "means": "Your child may be taking one thing at a time.",
+     "next": "Hum it together, with no words."
+    },
+    {
+     "see": "Waits long before singing.",
+     "means": "Your child may be hearing it inside first.",
+     "next": "Give time, and sing it again."
+    },
+    {
+     "see": "Sings on one or two notes.",
+     "means": "Finding notes is learned over years.",
+     "next": "Sing it lower, near the speaking voice, and never say, \"You cannot sing.\""
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  },
+  "three-starts": {
+   "title": "Three starts",
+   "setup": "Choose {song}.",
+   "say": "Sing the first line, starting on a low note, then on a note in the middle, then on a high one. Ask, \"Where was the hardest place each time? How did it feel in your throat?\" Your child picks the best start for their voice, you for yours. Is it the same one? Find a start that both can live with. Ask, \"Is it still the same song?\" Yes: the tune has moved, and its shape is the same.",
+   "watch": [
+    {
+     "see": "Picks a start that feels easy.",
+     "means": "Your child may be listening to their own body.",
+     "next": "Remember it by a word, like \"when I say hello.\""
+    },
+    {
+     "see": "Picks the highest to win.",
+     "means": "High is no prize.",
+     "next": "Ask, \"Could you sing three verses like that?\""
+    },
+    {
+     "see": "Starts on the same note each time.",
+     "means": "The known start is strong.",
+     "next": "Hum a new note, count to three and begin."
+    },
+    {
+     "see": "Needs another start than you do.",
+     "means": "That is usual for a grown-up and a child.",
+     "next": "Sing an octave apart, or take turns."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over. If the throat hurts or gets hoarse, stop and rest the voice. If it is still hoarse after some days, a grown-up asks a doctor."
+  },
+  "song-detective": {
+   "title": "Song detective",
+   "materials": "A song your child knows by heart. Paper and pencil.",
+   "setup": "Choose the song. Today’s question: {q}",
+   "say": "First your child bets, without singing. Then find out: {how}. Ask, \"What did you find out?\" Your child writes a line about it: \"In my song ...\" Then ask the same thing of a second song. What is alike?",
+   "watch": [
+    {
+     "see": "Finds it by singing, not by guessing.",
+     "means": "Your child is using the song as a source.",
+     "next": "Let your child ask the next question."
+    },
+    {
+     "see": "Picks the loudest note as the highest.",
+     "means": "Loud and high may be mixed.",
+     "next": "Sing that note softly and ask, \"Does it stay where it is?\""
+    },
+    {
+     "see": "Wants to look it up.",
+     "means": "That is fine too, and the ear is quicker.",
+     "next": "Sing first, look afterwards."
+    },
+    {
+     "see": "Has several answers.",
+     "means": "That can be right: the highest note may come twice.",
+     "next": "Mark each place."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  },
+  "a-song-from-somebody": {
+   "title": "A song from somebody",
+   "materials": "Paper and pencil. A grown-up arranges it.",
+   "setup": "Ask {who}, \"Will you teach me a song that somebody once taught you?\"",
+   "say": "Your child learns a line or more by ear. They ask, \"Who taught it to you? Where did you sing it? What does it tell?\" They write it on a list: song, from whom, when. They add the songs they know already: that is the repertoire (say REP-er-twar). Then they sing one of them to somebody who does not know it.",
+   "watch": [
+    {
+     "see": "Asks a question of their own.",
+     "means": "Your child is taking an interest in the person.",
+     "next": "Write the answer down too."
+    },
+    {
+     "see": "Learns a song with words you do not want to pass on.",
+     "means": "Some old songs mock people.",
+     "next": "Say so plainly, and why, and ask for another one."
+    },
+    {
+     "see": "Finds nobody who has a song.",
+     "means": "People may be shy, or have none.",
+     "next": "Hum a tune they remember, or teach them yours."
+    },
+    {
+     "see": "Has a short list.",
+     "means": "Every list begins short.",
+     "next": "One line of a song counts."
+    }
+   ],
+   "safety": "Only people the family knows, and a grown-up is there. Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  }
+ },
+ "lines": {
+  "help.high": "What helps most? Tap one. Then tap the check mark.",
+  "help.high.why": "A song can begin on any note. Choose one that makes the top easy.",
+  "help.spot": "What helps most? Tap one. Then tap the check mark.",
+  "help.spot.why": "The rest is fine. The time goes to the one place that needs it.",
+  "help.words": "What helps most? Tap one. Then tap the check mark.",
+  "help.words.why": "First the mouth learns the words, then the tune comes back.",
+  "help.sore": "What helps most? Tap one. Then tap the check mark.",
+  "help.sore.why": "A hoarse voice needs rest, and whispering strains it too. If it stays, a grown-up asks a doctor.",
+  "help.long": "What helps most? Tap one. Then tap the check mark.",
+  "help.long.why": "Small pieces stay in mind better, and each one leads to the next.",
+  "help.air": "What helps most? Tap one. Then tap the check mark.",
+  "help.air.why": "If he plans his breaths at the ends of lines, he has enough for each one.",
+  "help.start": "What helps most? Tap one. Then tap the check mark.",
+  "help.start.why": "A note that both have heard gives them the same start.",
+  "help.tune": "What helps most? Tap one. Then tap the check mark.",
+  "help.tune.why": "With no words the ear can follow the tune.",
+  "help.old": "What helps most? Tap one. Then tap the check mark.",
+  "help.old.why": "Songs stay when you come back to them."
+ }
+}

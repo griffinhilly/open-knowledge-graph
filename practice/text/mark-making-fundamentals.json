@@ -1,0 +1,157 @@
+{
+ "title": "Making marks",
+ "intro": "Your child is learning that pressing harder makes a darker or thicker mark, and that fast and slow lines look different. Fingers, elbow and shoulder make marks of different sizes, and you can choose a mark for what you want it to do.",
+ "errors": {},
+ "tasks": {
+  "whisper-line": {
+   "title": "Whisper line",
+   "materials": "You need a dark crayon with the wrapper off, or a soft pencil. You also need {sheet}.",
+   "setup": "Tape it down, with something firm underneath.",
+   "say": "\"This line {story}.\" Do one in the air together. \"Can you make one? How do you make it change?\" For you: press harder for darker, more lightly for paler.",
+   "watch": [
+    {
+     "see": "Presses more or less on the way and the line changes.",
+     "means": "Your child may be steering the pressure.",
+     "next": "Ask, \"Can it get loud and quiet three times?\""
+    },
+    {
+     "see": "Makes the whole line equally dark.",
+     "means": "Light pressing is hard for a small hand.",
+     "next": "Draw one yourself, holding it loosely and hardly touching the paper."
+    },
+    {
+     "see": "Makes it louder with the voice, not the hand.",
+     "means": "Your child has the idea in another way.",
+     "next": "Do both together, voice and hand."
+    },
+    {
+     "see": "Tears the paper or breaks the tip.",
+     "means": "Your child found out how hard is too hard.",
+     "next": "Use cardboard next, and take any broken bits away."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Sit down to use a pencil, and keep it away from eyes."
+  },
+  "one-more-just-like-it": {
+   "title": "One more like it",
+   "materials": "You need paper and {tool}.",
+   "setup": "Your child makes any mark first. It need not be a picture of anything.",
+   "say": "Talk about your child's mark: {notice}. \"Can you make another one just like it?\" Then: \"Now one as different as can be.\" \"What did your hand do this time?\"",
+   "watch": [
+    {
+     "see": "Makes one much like it, then one clearly different.",
+     "means": "Your child may be making marks on purpose.",
+     "next": "You make one, and your child makes its opposite."
+    },
+    {
+     "see": "Makes a new mark each time.",
+     "means": "Your child is inventing, or it was hard to repeat.",
+     "next": "Ask, \"Which two are most alike?\""
+    },
+    {
+     "see": "Makes them alike but cannot say how.",
+     "means": "Hands often know before words.",
+     "next": "Watch, and say it for your child: \"Round and round, slowly.\""
+    },
+    {
+     "see": "Is cross that it is not exactly the same.",
+     "means": "No two marks are exactly the same.",
+     "next": "Make two of your own and look for the difference."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Use washable, child-safe materials, which are not for eating. Sit down to use a pencil, and keep it away from eyes."
+  },
+  "small-arm-big-arm": {
+   "title": "Small arm, big arm",
+   "materials": "You need {sheet}, taped down, and a thick crayon in a strong color that shows on it.",
+   "setup": "Leave room for the whole arm to swing. Make the same mark every time: round and round.",
+   "say": "\"Go round and round. Move only your fingers.\" Then: \"Now move from your elbow.\" Then: \"Now your whole arm, from the shoulder.\" \"What happened to the circles?\" For you: they usually get bigger as more of the arm moves. Any wobbly loop is fine.",
+   "watch": [
+    {
+     "see": "Makes bigger loops and says so.",
+     "means": "Your child may link the arm to the mark.",
+     "next": "Ask, \"Which one is easiest to do slowly?\""
+    },
+    {
+     "see": "Moves the whole arm for all three.",
+     "means": "A small finger movement is hard.",
+     "next": "Rest the arm on the table, floor or wall for the first one."
+    },
+    {
+     "see": "Makes small loops with a big arm.",
+     "means": "That can be done too.",
+     "next": "Ask, \"How big can it go?\""
+    },
+    {
+     "see": "Goes off the paper.",
+     "means": "The arm is bigger than the sheet.",
+     "next": "Tape on more paper, or use a wet sponge on dry pavement."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. If you use a wall, cover it well, because crayon may go over the edge. Keep the space around the elbow clear. On pavement, stay away from cars and driveways, and check that it is cool to the back of your hand. Do not let your child bite bits off the sponge. Use only a little water, stay beside your child and empty it at once after."
+  },
+  "how-was-it-made": {
+   "title": "How was it made",
+   "materials": "You need a crayon with the wrapper off, and paper.",
+   "setup": "While your child looks away, make two lines about as long as your hand. Make one {one} and one {two}, and {order}. Hum while you draw, so that the sound does not tell.",
+   "say": "\"I made one {one}, and one {two}. Which is which?\" Let your child try both ways on the paper before choosing. \"How did you find out?\" For you, how to tell: {tell}.",
+   "watch": [
+    {
+     "see": "Tries both ways, then compares.",
+     "means": "Your child may be testing instead of guessing.",
+     "next": "Swap: your child makes two, and you find out."
+    },
+    {
+     "see": "Picks the right one at once.",
+     "means": "With two to choose from it can be luck.",
+     "next": "Ask for the clue, then try another pair."
+    },
+    {
+     "see": "Picks the other one.",
+     "means": "The clue may be hard to see.",
+     "next": "Make both again while your child watches."
+    },
+    {
+     "see": "Wants to make lines, not guess.",
+     "means": "Making is how you learn to see it.",
+     "next": "Make many of both kinds together."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "as fast as I could": "very fast",
+    "as slowly as I could": "very slowly",
+    "the slow one often has small wobbles; the fast one is often smoother and may run past the place where it was meant to stop": "the slow one often has small wobbles. The fast one is often smoother and may run past the place where it was meant to stop"
+   }
+  },
+  "marks-for-a-place": {
+   "title": "Marks for a place",
+   "materials": "You need paper. Draw with {tool}.",
+   "setup": "Draw no outlines first, only marks.",
+   "say": "\"What marks would make {place}?\" Wait. If your child is stuck, ask what it would be like to touch or to walk through. Your child decides when it is full enough.",
+   "watch": [
+    {
+     "see": "Tries different marks and keeps some.",
+     "means": "Your child is choosing marks for a purpose.",
+     "next": "Ask, \"Which mark did the most work?\""
+    },
+    {
+     "see": "Draws a thing that lives there.",
+     "means": "A place can start with who is in it.",
+     "next": "Ask, \"What is all around it?\""
+    },
+    {
+     "see": "Uses one mark over the whole sheet.",
+     "means": "One mark can make a place.",
+     "next": "Ask, \"Is it the same near and far away?\""
+    },
+    {
+     "see": "Stops after a few marks.",
+     "means": "That may be enough.",
+     "next": "Ask, \"Is it finished?\" Take the answer."
+    }
+   ],
+   "safety": "Caps and bits of chalk or crayon are a choking risk for a child under 3 or one who mouths things. Use washable, child-safe materials, which are not for eating."
+  }
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "title": "Instruments you hit",
+ "intro": "Some instruments sound when you hit or tap them, such as drums, xylophones, triangles and wood blocks. The sound changes with what the thing is made of, what you hit it with, where and how hard. A soft tap is playing too.",
+ "errors": {},
+ "tasks": {
+  "one-drum-two-sounds": {
+   "title": "One drum, two sounds",
+   "materials": "Use {drum}. You also need a wooden spoon.",
+   "setup": "Put your drum on a towel or a rug, with your child in front of it.",
+   "say": "Let your child play freely first. Then say, \"Play it {way}.\" Listen to both. Then say, \"Now find a sound we have not heard yet.\"",
+   "watch": [
+    {
+     "see": "Changes the place, the hand or the tool, and listens.",
+     "means": "Your child may see that the way of hitting changes the sound.",
+     "next": "Ask your child to show both sounds and give each a name."
+    },
+    {
+     "see": "Only hits harder.",
+     "means": "Loud may be the first change they think of.",
+     "next": "Make a new rule: find a different sound that is just as soft."
+    },
+    {
+     "see": "Keeps one steady beat.",
+     "means": "Your child has found a pattern worth keeping.",
+     "next": "Join in, then change where you hit."
+    },
+    {
+     "see": "Uses it as a hat or a house.",
+     "means": "A pot is many things.",
+     "next": "Play the drum beside your child for a moment."
+    }
+   ],
+   "safety": "Tap with ears well away from a pot. Leave room between children when a spoon is used. Stop if a tub cracks."
+  },
+  "tiny-tap-big-tap": {
+   "title": "Tiny tap, big tap",
+   "materials": "Use {drum}. You also need a toy.",
+   "setup": "Agree on two signs. Hands close together means a tiny tap. Hands wide apart means a strong tap. Try each sign once.",
+   "say": "The story: {who}. Your child plays {drum} to fit it. Then give the signs in mixed order, about six, for your child to play. Then your child gives the signs and you play.",
+   "watch": [
+    {
+     "see": "Tiny and strong taps fit the signs.",
+     "means": "Your child may be controlling the force.",
+     "next": "Put in a middle one."
+    },
+    {
+     "see": "Every tap is strong.",
+     "means": "Holding back is hard for many children.",
+     "next": "Use one finger only, then the hand again."
+    },
+    {
+     "see": "Tiny taps come, but many of them.",
+     "means": "The soft touch is there, and stopping may be the hard part.",
+     "next": "Give one tap for each sign."
+    },
+    {
+     "see": "Swings the arm big for a strong tap.",
+     "means": "Strong may mean a big swing for now.",
+     "next": "Keep the hand low and tap strongly from close by."
+    }
+   ],
+   "safety": "Strong means firm, and never as hard as you can. Keep ears well away from the drum. If a spoon or stick is used, keep it near hands and away from faces."
+  },
+  "what-did-i-tap": {
+   "title": "What did I tap?",
+   "materials": "Gather {three}. You need one wooden spoon.",
+   "setup": "Let your child tap all three first. Then you tap them out of sight: {hide}. Each thing stays in its place and the same way up all the time. Use the same spoon and the same soft tap each time.",
+   "say": "Tap one of the three, twice, then put the spoon down away from them all. Say, \"Find the one I tapped.\" Your child goes to it, or taps them until one matches. Do five or six turns in mixed order, then swap.",
+   "watch": [
+    {
+     "see": "Goes to the right one most times.",
+     "means": "Your child may know the thing by its sound.",
+     "next": "Tap two things and ask, \"Which came first?\""
+    },
+    {
+     "see": "Taps each one again to compare, then chooses.",
+     "means": "Comparing is a good way to use the ears.",
+     "next": "Wait and let your child finish."
+    },
+    {
+     "see": "Picks the metal one each time.",
+     "means": "The ringing one may be the most fun.",
+     "next": "Leave it out for a few turns."
+    },
+    {
+     "see": "Mixes up two.",
+     "means": "Those two may sound alike.",
+     "next": "Tap them one after the other, in sight."
+    }
+   ],
+   "safety": "Tap softly. Keep ears away from metal things."
+  },
+  "sound-shopping": {
+   "title": "Sound shopping",
+   "materials": "Use {tool} for tapping, and things around home that you say yes to.",
+   "setup": "Walk around together. The rule is to ask first, then tap softly.",
+   "say": "\"We are shopping for {want}. Tap with {tool}.\" Your child tries things and chooses one. If nothing fits, try {hint}. Any thing that makes that kind of sound is right. Then ask, \"Why this one?\" Your child may show you instead of telling. Take the best finds to one place and play them.",
+   "watch": [
+    {
+     "see": "Tries, listens, moves on and chooses.",
+     "means": "Your child may be matching a sound to an idea.",
+     "next": "Ask for the opposite kind."
+    },
+    {
+     "see": "Chooses the first thing.",
+     "means": "Your child may like that thing.",
+     "next": "Find one more, then play both."
+    },
+    {
+     "see": "Chooses by look or color.",
+     "means": "Looks lead for now.",
+     "next": "Close eyes and play the two finds."
+    },
+    {
+     "see": "Taps everything fast.",
+     "means": "Going around tapping is the fun.",
+     "next": "Carry two things to the rug and play those."
+    }
+   ],
+   "safety": "Keep off glass, windows, screens, mirrors, the stove and anything hot. No hitting people or pets. Soft taps only."
+  }
+ }
+}

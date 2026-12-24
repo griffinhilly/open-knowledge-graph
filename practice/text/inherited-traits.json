@@ -1,0 +1,186 @@
+{
+ "title": "Inherited traits",
+ "intro": "Your child is learning that some features are passed on from parents to young through instructions in the cells, called genes. Other things are learned, or happen later.",
+ "errors": {
+  "thinks-behavior-is-always-learned": {
+   "means": "Your child may think that all behavior is learned.",
+   "next": "Ask, \"Who taught it? Was a teacher there?\""
+  },
+  "thinks-changes-are-passed-on": {
+   "means": "Your child may think that changes in life are passed on, a very common idea at all ages.",
+   "next": "Ask, \"A dog gets a haircut. Do its puppies get one too?\""
+  },
+  "thinks-food-makes-the-difference": {
+   "means": "Your child may look for the cause only in what happened after birth.",
+   "next": "Ask, \"They were different on the first day already. What had they eaten by then?\""
+  },
+  "thinks-hidden-means-impossible": {
+   "means": "Your child may not know that parents carry things that do not show.",
+   "next": "Say, \"A parent can carry it and pass it on, unseen.\""
+  },
+  "thinks-looks-are-always-inherited": {
+   "means": "Your child may think everything we can see comes from the parents.",
+   "next": "Ask, \"Did it look like that when it was new?\""
+  },
+  "thinks-one-parent-gives-all": {
+   "means": "Your child may judge by what is seen.",
+   "next": "Say, \"The young one got as much from the other parent. It just does not show.\""
+  },
+  "thinks-place-decides-the-kind": {
+   "means": "Your child may think soil or foster parents turn it into another kind.",
+   "next": "Ask, \"What would come out of a duck egg under a hen?\""
+  },
+  "thinks-skill-is-inherited": {
+   "means": "Your child may mix up what one can learn with what one is born with.",
+   "next": "Ask, \"Could it do that before the training?\""
+  },
+  "thinks-traits-blend-like-paint": {
+   "means": "Your child may think of mixing paint. Some traits do look in between, and many do not.",
+   "next": "Ask, \"Two black cats can have a gray kitten in the litter. Would paint do that?\""
+  },
+  "wrong-group": {
+   "means": "Your child may not know this example.",
+   "next": "Ask, \"Was it there from the start, was it taught, or did something happen to it?\""
+  }
+ },
+ "tasks": {
+  "where-does-it-come-from": {
+   "title": "Where it comes from",
+   "about": "This checks whether your child can tell inherited from learned and from what happened later."
+  },
+  "what-will-the-young-get": {
+   "title": "What the young get",
+   "about": "This checks whether your child can reason about what young ones get from their parents and what they do not."
+  },
+  "coin-toss-creatures": {
+   "title": "Coin toss creatures",
+   "materials": "A coin, paper, and pencils or crayons.",
+   "setup": "Draw two parents, {kind} that nobody has ever seen. {p1}. {p2}. Heads means the young one shows a feature like the first parent, tails like the second.",
+   "say": "\"These two have young ones. Toss the coin once for each of these: {feat}.\" Draw the first young one. Then toss again and draw a second and a third. \"They have the same parents. Are they the same? Why not?\" Each got its own mix, and which one shows ({one}) was chance. \"With four tosses, how many different young ones can there be?\" (16) Say, \"Real plants and animals are less simple. Many instructions work on one feature, and some stay hidden.\"",
+   "watch": [
+    {
+     "see": "Says each one got another mix by chance.",
+     "means": "Your child may have the main idea.",
+     "next": "Ask, \"The young one shows nothing of the first parent's nose. Did it get nothing from that parent?\""
+    },
+    {
+     "see": "Two young ones come out the same.",
+     "means": "It can happen, one time in 16 for two in a row.",
+     "next": "Toss a few more. In real life there are thousands of tosses, so it hardly ever happens."
+    },
+    {
+     "see": "Wants to choose instead of tossing.",
+     "means": "It is nicer to draw what one likes.",
+     "next": "Say, \"Draw one that you choose later.\" Ask, \"Does a real parent choose?\""
+    },
+    {
+     "see": "Mixes the two looks, such as spotty stripes.",
+     "means": "Some real traits do come out in between.",
+     "next": "Say, \"Some do that too.\" Then play it with the coin."
+    },
+    {
+     "see": "Begins to talk about their own family.",
+     "means": "Families are made in many ways.",
+     "next": "Listen. Do not ask who looks like whom, and go back to the drawing."
+    }
+   ],
+   "safety": "The coin and crayon bits are a choking risk for a child under 3 or one who mouths things."
+  },
+  "ten-leaves-one-plant": {
+   "title": "Ten leaves, one plant",
+   "materials": "Ten leaves of one plant, on the plant or fallen from it, and paper and pencil.",
+   "setup": "Find {plant}. Look at ten leaves and pull off none, or lay ten fallen ones in a row.",
+   "say": "\"What is the same on all ten?\" Then, \"What is different? Find a hole, a tear, a brown edge, a small one, a pale one.\" The same: {same}. The differences are size, holes, color and damage. \"Which of these things would a seed of this plant pass on?\" (The shape, not the holes.) \"How could you test that?\" (Grow its seeds, or look at young plants of the same kind.)",
+   "watch": [
+    {
+     "see": "Sorts into \"from the plant's kind\" and \"happened to this leaf\".",
+     "means": "Your child may see the difference between inherited and not.",
+     "next": "Ask, \"And the size of a leaf?\" (Both: the kind sets how big it can get, and light and water do the rest.)"
+    },
+    {
+     "see": "Says all the leaves are the same.",
+     "means": "Your child may be looking from far away.",
+     "next": "Put two side by side and look for one difference."
+    },
+    {
+     "see": "Says every difference is inherited.",
+     "means": "Your child may think that all looks come from the parent.",
+     "next": "Ask, \"Who made this hole?\""
+    },
+    {
+     "see": "Asks why leaves of one plant differ at all.",
+     "means": "This is a good question.",
+     "next": "Say, \"They have the same instructions, but more or less light, water and hungry insects.\""
+    }
+   ],
+   "safety": "Use only plants you know are safe: no climbing plants on trunks (poison ivy, bare ones too), no berries, no mushrooms, nothing in the mouth. Do not do this beside busy roads. Wash hands after."
+  },
+  "put-the-idea-right": {
+   "title": "Put the idea right",
+   "materials": "Nothing.",
+   "setup": "Read the idea aloud as if a friend had said it.",
+   "say": "\"A friend says, {idea}.\" Ask, \"Is that right? What would you tell your friend?\" Answer: {ans}. Then ask, \"{ask}\"",
+   "watch": [
+    {
+     "see": "Corrects it and gives a reason.",
+     "means": "Your child may know what is passed on.",
+     "next": "Ask your child to make up a wrong idea for you to put right."
+    },
+    {
+     "see": "Agrees with the friend.",
+     "means": "The idea sounds natural. Many grown people held it for centuries.",
+     "next": "Ask, \"A dog has a short haircut. What about its puppies?\""
+    },
+    {
+     "see": "Says no, but cannot say why.",
+     "means": "This is a start.",
+     "next": "Ask, \"What do parents pass on: the look, or the instructions for it?\""
+    },
+    {
+     "see": "Starts to talk about their own looks or family.",
+     "means": "This is a natural link, sometimes a tender one.",
+     "next": "Listen, and do not ask for more. Families are made in many ways. Go back to the animals."
+    }
+   ],
+   "values": {
+    "what would have to change for blue lambs? (the instructions that the parents pass on)": "What would have to change for blue lambs? (The instructions that the parents pass on.)",
+    "what could it have got from him that you cannot see? (how its ears work, a color it may pass on itself)": "What could it have got from him that you cannot see? (How its ears work, or a color it may pass on itself.)",
+    "which part is learned here, and which is inherited? (following her is learned; the feet are inherited)": "Which part is learned here, and which is inherited? (Following her is learned, and the feet are inherited.)",
+    "why does a cut twig give the same apples? (it is a piece of the same tree, so it has the same instructions)": "Why does a cut twig give the same apples? (It is a piece of the same tree, so it has the same instructions.)",
+    "the farmer dyed his sheep blue, so the lambs will be born blue": "The farmer dyed his sheep blue, so the lambs will be born blue",
+    "this kitten looks just like its mother, so its father gave it nothing": "This kitten looks just like its mother, so its father gave it nothing",
+    "a duckling raised by a hen turns into a chicken": "A duckling raised by a hen turns into a chicken",
+    "this apple is sweet, so a tree from its seed will have the same sweet apples": "This apple is sweet, so a tree from its seed will have the same sweet apples"
+   }
+  }
+ },
+ "lines": {
+  "trait-from": "Where does this come from? Tap one. Then tap the check mark.",
+  "trait-from.inherited": "It is inherited. It was passed on from the parents, and nobody had to teach it.",
+  "trait-from.learned": "It is learned. The animal was trained, or copied and practiced. Its young must learn it again.",
+  "trait-from.happened": "It came later, from food or from something that happened. It is not passed on.",
+  "trait-from.flamingo": "Young flamingos are gray. The pink comes from their food.",
+  "trait-from.windtree": "The seed of a straight tree would be bent there too. The wind did it.",
+  "trait-from.darkbean": "With more light it turns green. The dark did it.",
+  "trait-from.sheep": "People cut the wool. It grows back, and the lambs get full wool.",
+  "trait-why.notch": "What will the kittens' ears look like? Tap one. Then tap the check mark.",
+  "trait-why.notch.why": "What happens to a body after birth is not passed on.",
+  "trait-why.trained": "What is true about her puppies? Tap one. Then tap the check mark.",
+  "trait-why.trained.why": "Skills are not passed on. Each puppy has to learn.",
+  "trait-why.looks-like-mother": "Who passed on something to the kitten? Tap one. Then tap the check mark.",
+  "trait-why.looks-like-mother.why": "Every kitten gets about half of its instructions from each parent. This is true when only one shows.",
+  "trait-why.white-pea": "Where did the white come from? Tap one. Then tap the check mark.",
+  "trait-why.white-pea.why": "Both parents carried the white and passed it on, unseen. A monk named Mendel found this with peas.",
+  "trait-why.litter": "Why? Tap one. Then tap the check mark.",
+  "trait-why.litter.why": "Each puppy gets a different half of each parent's instructions.",
+  "trait-why.duck-egg": "What will it grow up to be? Tap one. Then tap the check mark.",
+  "trait-why.duck-egg.why": "The kind comes from the parents, not from who looks after it.",
+  "trait-why.tall-pea": "Why is it small? Tap one. Then tap the check mark.",
+  "trait-why.tall-pea.why": "The plant inherited what it takes to grow tall. It also needs water, light and room.",
+  "trait-why.spider": "How does it know what to do? Tap one. Then tap the check mark.",
+  "trait-why.spider.why": "Some behavior is inherited. No spider goes to school.",
+  "trait-why.snapdragon": "Does it always go like mixing paint? Tap one. Then tap the check mark.",
+  "trait-why.snapdragon.why": "These snapdragons do come out in between. In peas, purple and white give purple. It depends on the trait.",
+  "trait-from.cancat": "Nobody trained it. The cat learned by itself that the can means food. Its young must learn it too."
+ }
+}

@@ -1,0 +1,406 @@
+{
+ "topic": "community-history",
+ "understand": {
+  "all": "every place has a history, and most of it is about ordinary people",
+  "clues": "names, dates on walls, odd doors, wide streets, old maps, photos and people who remember are clues; a clue allows a good guess, and a second clue makes it stronger",
+  "first": "Native people lived all over the Americas for thousands of years before any town of settlers was founded; soldiers, laws and broken promises forced many nations off their land; Native nations live all over the Americas today; so \"the first people here\" on a sign is often wrong",
+  "names": "street names and statues show whom the namers wanted to honor; others did the work and are not named; names can be changed",
+  "add": "somebody who moved here last week is part of the history from now on"
+ },
+ "can": {
+  "clue": {
+   "claim": "recognize",
+   "does": "says what a clue in a town allows us to guess, and what it does not"
+  },
+  "layers": {
+   "claim": "recognize",
+   "does": "puts what stood in one place in order of time"
+  },
+  "walk": {
+   "claim": "transfer",
+   "does": "finds clues near home"
+  },
+  "sign": {
+   "claim": "produce",
+   "does": "writes a sign that names more of the people"
+  },
+  "land": {
+   "claim": "transfer",
+   "does": "finds out whose land it was and where these people are today"
+  }
+ },
+ "errors": {
+  "clue-proves-too-much": {
+   "looks": "reads more into a clue than it shows",
+   "suggests": "a clue feels like proof",
+   "next": "ask: what else could explain it? what would we need to be sure?"
+  },
+  "always-like-this": {
+   "looks": "thinks that the place was always so",
+   "suggests": "sees only what is there today",
+   "next": "ask: what is the oldest thing you can see from here?"
+  },
+  "starts-with-settlers": {
+   "looks": "starts the history with the first settlers",
+   "suggests": "many signs do so too",
+   "next": "ask: who lived here before them, and where are these people today?"
+  },
+  "only-the-famous": {
+   "looks": "counts only famous people or places",
+   "suggests": "statues and films show those",
+   "next": "ask: who baked the bread in this street?"
+  },
+  "starts-at-the-end": {
+   "looks": "gives the order back to front",
+   "suggests": "may have mixed up which end to start from",
+   "next": "read the question again: what comes first?"
+  },
+  "swaps-two-steps": {
+   "looks": "has the three in a mixed order",
+   "suggests": "may not have compared each pair, or may be guessing",
+   "next": "take two at a time and ask: which of these comes first?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-clue-say",
+   "can": "clue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "clue",
+    "items": [
+     {
+      "id": "bank",
+      "show": "Over the door of a pizza shop the word BANK is cut into the stone.",
+      "a": "The building was once a bank.",
+      "no": {
+       "The pizza shop also lends money.": "always-like-this",
+       "The builder could not spell.": "clue-proves-too-much"
+      }
+     },
+     {
+      "id": "mill",
+      "show": "A street is called Mill Road. There is no mill.",
+      "a": "There may have been a mill here once.",
+      "no": {
+       "Somebody named Mill must live there now.": "always-like-this",
+       "It proves that a mill stood here in 1800.": "clue-proves-too-much"
+      }
+     },
+     {
+      "id": "river",
+      "show": "The name Mississippi comes from Ojibwe words for a great river.",
+      "a": "Ojibwe people knew and named this river.",
+      "no": {
+       "Nobody had named it before the settlers came.": "starts-with-settlers",
+       "It was first the name of a settler.": "starts-with-settlers"
+      }
+     },
+     {
+      "id": "plaque",
+      "show": "A sign says: “First people here: the Miller family, 1820.” In the ground nearby lie stone tools that are 3,000 years old.",
+      "a": "Other people were here long before.",
+      "no": {
+       "Stone tools cannot last so long.": "clue-proves-too-much",
+       "The Millers must have made the tools.": "starts-with-settlers"
+      }
+     },
+     {
+      "id": "date",
+      "show": "The number 1908 is cut in stone above a door. The sign beside it says: 12 Oak Street. The windows are new.",
+      "a": "The house was probably built in 1908.",
+      "no": {
+       "Everything in the house is from 1908.": "clue-proves-too-much",
+       "It is house number 1908.": "always-like-this"
+      }
+     },
+     {
+      "id": "names",
+      "show": "Six streets are named after men who owned the mill. About 400 women and men worked in it.",
+      "a": "whom the namers wanted to honor",
+      "no": {
+       "who did most of the work": "only-the-famous",
+       "that only six people lived here": "only-the-famous"
+      }
+     },
+     {
+      "id": "rail",
+      "show": "A restaurant stands beside a long, flat path for bicycles. It is called The Old Station.",
+      "a": "Trains once stopped here.",
+      "no": {
+       "Bicycles always had this path.": "always-like-this",
+       "A train will come at noon.": "always-like-this"
+      }
+     },
+     {
+      "id": "new",
+      "show": "Lina’s family moved to the town last month and opened a shop.",
+      "a": "yes, from now on",
+      "no": {
+       "no, only after 100 years": "only-the-famous",
+       "only if they get famous": "only-the-famous"
+      }
+     },
+     {
+      "id": "two",
+      "show": "Mr. Ott says that the flood was in 1951. Mrs. Lee says 1953. The newspaper about the flood is dated June 9, 1952.",
+      "a": "trust the newspaper for the year, and thank both",
+      "no": {
+       "say that there was no flood at all": "clue-proves-too-much",
+       "say that one of them is lying": "clue-proves-too-much"
+      }
+     },
+     {
+      "id": "plain",
+      "show": "Our town has no castle, and no king ever slept here.",
+      "a": "Yes, people have lived and worked here.",
+      "no": {
+       "No, not until a famous person comes.": "only-the-famous",
+       "Yes, but it would only fill one page.": "only-the-famous"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-corner-through-time",
+   "can": "layers",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 9,
+   "params": {
+    "lines": [
+     {
+      "id": "corner",
+      "steps": [
+       "longhouses of a Native town",
+       "a mill with a water wheel",
+       "a station for steam trains",
+       "a gas station for cars",
+       "a charging place for electric cars"
+      ]
+     },
+     {
+      "id": "shop",
+      "steps": [
+       "a stable for riding horses",
+       "a repair shop for the first cars",
+       "a store for the first TV sets",
+       "a store that rents out videos",
+       "a shop that fixes cell phones"
+      ]
+     },
+     {
+      "id": "call",
+      "steps": [
+       "a town crier with a bell",
+       "a printed town newspaper",
+       "a telephone in the drugstore",
+       "a town page on the internet"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "look-up-and-look-down",
+   "can": "walk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "way": "walk around one block together",
+      "safe": "your child walks with you, never alone; stop on the sidewalk to look and write; no entering empty buildings or private yards"
+     },
+     {
+      "way": "look out of a window or stand in front of your own door",
+      "safe": "window closed or guarded; no climbing on the sill"
+     },
+     {
+      "way": "look at two photos or maps of one place, old and new, from a library or a library web page",
+      "safe": "you open the page and stay beside your child"
+     }
+    ]
+   },
+   "materials": "paper and pencil | if you like, a camera",
+   "setup": "do it like this: {way}",
+   "ask": "child looks for five clues that something was different here once: a date on a wall, a bricked-up door, a shop sign in stone, a street name, an old rail, a very old tree, a wide gate | for each write two lines: what I see, what I guess | ask: what else could explain it? | choose the best guess: how could we check it? (library, old map, somebody who has lived here long) | check one this week",
+   "watch": [
+    {
+     "see": "keeps seeing and guessing apart",
+     "means": "thinks like a historian",
+     "next": "ask: which guess are you surest of?"
+    },
+    {
+     "see": "finds nothing",
+     "means": "new places have few old marks",
+     "next": "ask: what stood here before the houses? look for old maps or photos of the place"
+    },
+    {
+     "see": "makes up a wild story",
+     "means": "good fun",
+     "next": "write above it: made up; then find one clue that fits or does not"
+    },
+    {
+     "see": "asks who lived here first",
+     "means": "an important question",
+     "next": "go on with the task about whose land it is"
+    }
+   ],
+   "safety": "{safe}"
+  },
+  {
+   "id": "write-a-better-sign",
+   "can": "sign",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sign": "“Captain Reed built this bridge in 1850.”",
+      "gap": "sixty workers built it in two years; the captain paid for it"
+     },
+     {
+      "sign": "“Nobody lived in this valley before 1790.”",
+      "gap": "Native people had lived and farmed there for thousands of years; settlers and soldiers drove them out, and their descendants live today"
+     },
+     {
+      "sign": "“This fine house was the home of Judge Hall.”",
+      "gap": "eleven enslaved people cooked, washed, built and gardened there; only their first names are known"
+     },
+     {
+      "sign": "“The Bell Mill made our town rich.”",
+      "gap": "about 200 people worked there, among them children, twelve hours a day"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read out the sign: {sign} | what the sign leaves out: {gap}",
+   "ask": "first ask only: who is missing? let child think | then tell what is left out | child writes a new sign of three sentences at most | it says who, what and about when | ask: who may be glad about your sign? who may want to argue about it? | then find a real sign or street name near you and ask the same",
+   "watch": [
+    {
+     "see": "names people who did the work",
+     "means": "sees more than the owners",
+     "next": "ask: how could we find out one of their names?"
+    },
+    {
+     "see": "throws the old name out",
+     "means": "one way to do it",
+     "next": "ask: what is lost if we take it away? what if both stand there?"
+    },
+    {
+     "see": "says it is unfair",
+     "means": "it is",
+     "next": "say: yes; what can a sign do about it?"
+    },
+    {
+     "see": "writes that Native people are gone",
+     "means": "many old signs say so",
+     "next": "say: Native nations live today; write: whose descendants live today"
+    }
+   ],
+   "safety": "these are made-up signs | a real sign: look at it together, from the sidewalk"
+  },
+  {
+   "id": "whose-land-is-it",
+   "can": "land",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "ask": [
+      "which people lived where our town is now",
+      "what a river, a hill or our state is called in their language, or where its name comes from",
+      "where they live today, and one thing they are doing this year"
+     ]
+    }
+   },
+   "materials": "a library, or a computer that you use together | paper and pencil",
+   "setup": "say: people lived here long before the first settlers | today we want to know: {ask}",
+   "ask": "you search, child decides what to write down | good places: the web page of a Native nation itself, a tribal museum, a public library, native-land.ca as a start (the site says that its maps are not official borders, and to ask the nations themselves) | write three sentences: who, where, and what they do today | use the name the people use for themselves, if you find it | ask: what did you think before? what surprised you? | if you live outside the Americas: ask who lived in your place 1,000 years ago",
+   "watch": [
+    {
+     "see": "finds more than one people",
+     "means": "quite usual; land was shared, and people moved",
+     "next": "write down all of them"
+    },
+    {
+     "see": "uses only: they were, they lived",
+     "means": "the past is what most books show",
+     "next": "look for one thing that happened this year"
+    },
+    {
+     "see": "finds two sources that differ",
+     "means": "happens",
+     "next": "trust the nation’s own page more for its own story"
+    },
+    {
+     "see": "child belongs to this or another Native nation",
+     "means": "may know much, or not wish to be the expert",
+     "next": "ask nothing special; child may tell or not"
+    }
+   ],
+   "safety": "you use the internet together; no names or address typed in | some of this history is hard: soldiers and laws drove people from their land, and promises were broken; say so in one plain sentence, and tell what the people do today"
+  }
+ ],
+ "left_out": {
+  "own family story in this town": "private; family-history-and-stories has it",
+  "dates of your town": "we do not know them; the cards help to look them up",
+  "telling sources of then from sources made later": "primary-sources-photos-letters-artifacts covers it"
+ },
+ "sources": [
+  "https://www.mnhs.org/mnopedia/search/index/place/rondo-neighborhood-st-paul",
+  "https://en.wikipedia.org/wiki/Telephone_booth",
+  "https://en.wikipedia.org/wiki/Longhouses_of_the_Indigenous_peoples_of_North_America",
+  "https://www.historians.org/perspectives-article/preparing-history-teachers-to-develop-young-peoples-historical-thinking-may-2012/",
+  "https://native-land.ca/ (opened: not official or legal boundaries; ask the nations; a work in progress)"
+ ],
+ "lines": {
+  "clue.bank": "what is a good guess?",
+  "clue.bank.why": "a word cut in stone stays when the shop changes",
+  "clue.mill": "what is a good guess?",
+  "clue.mill.why": "the name is a hint without a date; an old map could tell more",
+  "clue.river": "what does the name tell us?",
+  "clue.river.why": "many names of rivers and states come from Native languages; Ojibwe people live in the United States and Canada today",
+  "clue.plaque": "what is wrong with the sign?",
+  "clue.plaque.why": "Native people made such tools 3,000 years ago; the Millers were only the first settlers",
+  "clue.date": "what may we say?",
+  "clue.date.why": "dates above doors mostly give the year of building; parts of a house are replaced later",
+  "clue.names": "what do the street names show?",
+  "clue.names.why": "names are chosen by somebody; the workers are part of the story too",
+  "clue.rail": "what is a good guess?",
+  "clue.rail.why": "old railroad lines are flat and often become paths",
+  "clue.new": "are they part of the town’s history?",
+  "clue.new.why": "history goes on every day, and newcomers have always been part of it",
+  "clue.two": "what do we do?",
+  "clue.two.why": "memories slip by a year or two; a paper from that week helps with the date",
+  "clue.plain": "does it have a history?",
+  "clue.plain.why": "every place has a history",
+  "corner": "one corner of a town in North America: put what stood there in order, from the oldest to the newest",
+  "corner.why": "the Native town was there long before settlers built mills; settlers pushed its people off the land, and Native nations live today; steam trains came in the 1830s and gas stations after 1900; public charging places for electric cars like these are from our time",
+  "shop": "one shop: put what it was in order, from the oldest to the newest",
+  "shop.why": "horses came before cars; TV sets were sold from about the 1930s, videos were rented from the late 1970s, cell phones came after that",
+  "call": "how news got around one town: put it in order, from the oldest to the newest",
+  "call.why": "town criers are older than newspapers; the telephone came in 1876, and web pages in the 1990s"
+ }
+}

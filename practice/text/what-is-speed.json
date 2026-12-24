@@ -1,0 +1,191 @@
+{
+ "title": "What is speed",
+ "intro": "Your child is learning that speed says how far something goes in a certain time. To compare two speeds, they need both how far and how long.",
+ "errors": {
+  "repeats-a-number": {
+   "means": "Your child may not have worked anything out yet.",
+   "next": "Ask, \"Is that for one, or for all of them?\""
+  },
+  "goes-the-wrong-way": {
+   "means": "Both numbers are there, and times is well practiced, so your child may have multiplied instead of sharing.",
+   "next": "Ask, \"Should one hour have more miles than the whole trip?\""
+  },
+  "adds-or-takes-instead": {
+   "means": "Your child may see two numbers and no story.",
+   "next": "Draw as many boxes as the second number and share the first number out among them."
+  },
+  "one-off": {
+   "means": "It may be a small slip in the times table.",
+   "next": "Check together: your child's answer times the second number."
+  },
+  "goes-by-one-number": {
+   "means": "Your child may look at how far it goes, and not at how long it takes.",
+   "next": "Work out how much for one, for both."
+  },
+  "mixes-up-the-two-numbers": {
+   "means": "The step from two numbers to one is new.",
+   "next": "Ask, \"How far in one hour, or in one second?\""
+  },
+  "calls-them-equal": {
+   "means": "Your child may not have worked out both.",
+   "next": "Write the answer for one under A and under B."
+  },
+  "ahead-means-faster": {
+   "means": "It is so in most races. At ages 6 to 8 many go by who is closer to the end.",
+   "next": "Ask, \"Did both start at the same place and time?\""
+  },
+  "needs-a-whole-hour": {
+   "means": "The word hour sounds as if it only counts after a whole hour.",
+   "next": "Ask, \"How far in half an hour?\""
+  },
+  "speed-never-changes": {
+   "means": "One number is given for the whole trip, so it may seem true at every moment.",
+   "next": "Ask, \"What did the car do at the red light?\""
+  },
+  "less-time-means-faster": {
+   "means": "Your child may look at time only.",
+   "next": "Ask, \"How far did each one go?\""
+  },
+  "needs-two-units": {
+   "means": "A number alone looks complete.",
+   "next": "Ask, \"2 what, in what time?\""
+  },
+  "farther-means-faster": {
+   "means": "Your child may look at distance only.",
+   "next": "Ask, \"How long did each one take?\""
+  }
+ },
+ "tasks": {
+  "miles-in-one-hour": {
+   "title": "Miles in one hour",
+   "about": "Your child finds the distance for one hour from a whole trip."
+  },
+  "which-one-is-faster": {
+   "title": "Which is faster",
+   "about": "Your child compares two speeds from distance and time."
+  },
+  "look-at-start-and-end": {
+   "title": "Start and end",
+   "about": "Your child judges a speed when starts, stops or times are not the same."
+  },
+  "two-toys-one-winner": {
+   "title": "Two toys, one winner",
+   "materials": "Two toy cars or small things, one red and one blue, or two you can tell apart, and a table or bare floor.",
+   "setup": "Practice alone first, moving each hand slowly at a steady speed. The race: {plan}.",
+   "say": "\"Watch the whole race. Which one was faster?\" Your child decides before any talk. Show it again if asked. \"How do you know?\" Lay a string along each way and compare the strings. The answer: {ans}. Then your child plans a race that will fool you.",
+   "watch": [
+    {
+     "see": "Talks about both the way and the time.",
+     "means": "Your child has what speed is made of.",
+     "next": "Ask, \"Could the slower one win? How?\""
+    },
+    {
+     "see": "Says the one in front at the end.",
+     "means": "Your child goes by the last look, which is common up to about eight.",
+     "next": "Show it again and ask, \"Where did each one start?\""
+    },
+    {
+     "see": "Says the one that went farther, when the times were not the same.",
+     "means": "Your child looks at distance only.",
+     "next": "Ask, \"Did they stop at the same moment?\""
+    },
+    {
+     "see": "Says both were the same because they came in together.",
+     "means": "Your child goes by the end.",
+     "next": "Compare the two strings."
+    }
+   ],
+   "safety": "Never put string around a neck, and put it away after. Small toys are a choking risk for a child under 3 or one who mouths things."
+  },
+  "your-own-slow-speed": {
+   "title": "Your slow speed",
+   "materials": "A measuring tape or a ruler and string, a timer, tape or a sock to mark start and end, and paper. A calculator is fine.",
+   "setup": "Find a clear strip of floor and mark the start.",
+   "say": "\"Go {way}, for exactly 10 seconds. I say go and stop.\" Mark the stop and measure from the start. \"How far did you go in one second? How do you find out?\" Divide the distance by 10 and say both units, such as centimeters per second. \"How far in one minute, if you kept it up? How can you check?\" Do it twice: \"Is it the same?\"",
+   "watch": [
+    {
+     "see": "Divides by 10 and says both units.",
+     "means": "Your child can make a speed out of two measurements.",
+     "next": "Ask, \"What if I had stopped you after 5 seconds?\""
+    },
+    {
+     "see": "Gives only the distance.",
+     "means": "That is half of a speed.",
+     "next": "Ask, \"In what time?\""
+    },
+    {
+     "see": "Gets another number the second time.",
+     "means": "That is normal, since nobody moves like a machine.",
+     "next": "Ask, \"Which number would you tell a friend?\" The average is a good choice."
+    },
+    {
+     "see": "Wants to race.",
+     "means": "That is fun, and it is not measured here.",
+     "next": "Race against your own number, not against another person."
+    }
+   ],
+   "safety": "Clear the floor, with no socks on a slippery floor. Keep an easy pace, with no running indoors. Stop if dizzy or if anything hurts. A toy that rolls or is pushed can take the walk instead."
+  },
+  "when-must-we-leave": {
+   "title": "When to leave",
+   "materials": "A map on paper or on your phone, with a scale, a timer and paper.",
+   "setup": "Plan a walk to {place}. Nobody needs to go today.",
+   "say": "\"When must we leave to be there at three o'clock? What do we need to know?\" Let your child find it: how far, and how fast we walk. Walk one minute at your usual pace on a safe path and see how far you got. Then work it out. \"What could make it slower? How much time will you add?\" If you go one day, compare the plan and the real time.",
+   "watch": [
+    {
+     "see": "Asks for both the distance and the speed.",
+     "means": "Your child sees what a plan like this needs.",
+     "next": "Ask, \"And on a bike?\""
+    },
+    {
+     "see": "Guesses a time.",
+     "means": "It may be a good guess.",
+     "next": "Ask, \"How would you show that to somebody who does not believe it?\""
+    },
+    {
+     "see": "Forgets waiting, hills or a tired friend.",
+     "means": "The plan is a clean number on paper.",
+     "next": "Ask, \"What happened the last time we walked?\""
+    },
+    {
+     "see": "Multiplies or divides the wrong way around.",
+     "means": "This is a lot of steps at once.",
+     "next": "Make a small table: 1 minute, 2 minutes, 5 minutes."
+    }
+   ],
+   "safety": "Measure away from traffic, with you beside your child. Do not share a real address online."
+  }
+ },
+ "lines": {
+  "speed.head-start": "Which one was faster? Tap one. Then tap the check mark.",
+  "speed.head-start.why": "In the same time Red had to go a longer way.",
+  "speed.early-start": "Who went faster? Tap one. Then tap the check mark.",
+  "speed.early-start.why": "Tom did the same way in 10 minutes less.",
+  "speed.short-trip": "How far does it get? Tap one. Then tap the check mark.",
+  "speed.short-trip.why": "60 miles is what it would do in a whole hour. Half the time gives half the way.",
+  "speed.average": "What do you know for sure? Tap one. Then tap the check mark.",
+  "speed.average.why": "It stood still at the lights, so at other times it must have been faster than 30 miles per hour.",
+  "speed.still-behind": "Which dog was faster? Tap one. Then tap the check mark.",
+  "speed.still-behind.why": "In the same 10 seconds Rex went the longer way.",
+  "speed.late-train": "Which one was faster? Tap one. Then tap the check mark.",
+  "speed.late-train.why": "A came in first but took two hours. B did the same way in one hour and a half.",
+  "speed.curve": "Which one was faster? Tap one. Then tap the check mark.",
+  "speed.curve.why": "The curve is longer, and both took the same time.",
+  "speed.quarter": "How far does it get? Tap one. Then tap the check mark.",
+  "speed.quarter.why": "40 miles in a whole hour. A quarter of the time gives a quarter of the way.",
+  "speed.two-hours": "How far does it get? Tap one. Then tap the check mark.",
+  "speed.two-hours.why": "12 miles in the first hour and 12 more in the second.",
+  "speed.bench": "What was the speed on the bench? Tap one. Then tap the check mark.",
+  "speed.bench.why": "On the bench the walker did not move. The average is for the whole trip.",
+  "speed.unit": "What is missing on the sign? Tap one. Then tap the check mark.",
+  "speed.unit.why": "2 inches in a minute and 2 miles in an hour are very different.",
+  "speed.measure": "What must you measure? Tap one. Then tap the check mark.",
+  "speed.measure.why": "Speed is distance divided by time, so you need both.",
+  "speed.mo-jo": "Who walked faster? Tap one. Then tap the check mark.",
+  "speed.mo-jo.why": "Nobody said how long each of them took.",
+  "speed.li-sue": "Who went faster? Tap one. Then tap the check mark.",
+  "speed.li-sue.why": "Both the way and the time are missing.",
+  "speed.late-swimmer": "Who swam faster? Tap one. Then tap the check mark.",
+  "speed.late-swimmer.why": "Ada did the same way in 5 seconds less."
+ }
+}

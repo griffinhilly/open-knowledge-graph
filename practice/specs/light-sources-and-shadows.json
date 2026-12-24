@@ -1,0 +1,624 @@
+{
+ "topic": "light-sources-and-shadows",
+ "understand": {
+  "source": "a light source makes its own light: Sun, stars, lamps, flames, screens that are on, fireflies",
+  "other": "the Moon, a mirror and shiny things only send on light that comes from somewhere else",
+  "see": "we see a thing when light from it reaches our eyes; eyes send out no light; with no light at all we see nothing",
+  "shadow": "a shadow is a place that gets less light because something is in the way; it is not a thing",
+  "size": "lamp closer to the thing: bigger shadow; thing closer to the wall: smaller, sharper shadow",
+  "side": "the shadow lies on the side away from the light"
+ },
+ "can": {
+  "source": {
+   "claim": "recognize",
+   "does": "tells what makes light from what only sends it on"
+  },
+  "predict": {
+   "claim": "explain",
+   "does": "says what a shadow will do, and why"
+  },
+  "change": {
+   "claim": "transfer",
+   "does": "makes a shadow bigger, smaller or a new shape"
+  },
+  "see": {
+   "claim": "explain",
+   "does": "finds out what we can see with no light"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "mends a wrong sentence about light"
+  }
+ },
+ "errors": {
+  "small-source-missed": {
+   "looks": "misses a source that is small, alive or far away",
+   "suggests": "may think of lamps only",
+   "next": "ask: can you see it in the dark, with no other light?"
+  },
+  "moon-is-a-lamp": {
+   "looks": "says the Moon makes its own light",
+   "suggests": "it is the brightest thing in the night sky; in one study's written test only 3 in 100 fourth graders picked the Moon as the one that is not a light source",
+   "next": "ask: which side of the Moon is bright? the side that faces the Sun"
+  },
+  "shiny-means-source": {
+   "looks": "says a shiny or bright thing makes light",
+   "suggests": "it does send light into our eyes",
+   "next": "ask: would it still shine in a room with no light at all?"
+  },
+  "size-turned-round": {
+   "looks": "turns the size change round",
+   "suggests": "mixes up moving the lamp and moving the thing",
+   "next": "try it with a hand and a phone light"
+  },
+  "shadow-is-a-picture": {
+   "looks": "gives the shadow colors, eyes or a face",
+   "suggests": "a shadow looks like a dark copy",
+   "next": "ask: does light come through where your eyes are?"
+  },
+  "shadow-always-there": {
+   "looks": "says there is a shadow without light, or misses that each lamp makes one",
+   "suggests": "may see the shadow as a thing that belongs to the body",
+   "next": "turn off the lamp: where is the shadow now?"
+  },
+  "toward-the-light": {
+   "looks": "puts the shadow on the side of the light",
+   "suggests": "shadow and light belong together in the mind",
+   "next": "stand a cup beside a lamp and look"
+  },
+  "eyes-get-used-to-it": {
+   "looks": "says we would see something without any light",
+   "suggests": "at home there is always a little light, and eyes do get used to that",
+   "next": "try the box with the hole"
+  },
+  "eyes-send-light": {
+   "looks": "says seeing goes out from the eye",
+   "suggests": "we say: look at it, as if something went out",
+   "next": "ask: where does the light start? follow it with a finger"
+  },
+  "forgets-light-goes-through": {
+   "looks": "does not use how much light a thing lets through",
+   "suggests": "may think of size or shape only",
+   "next": "hold up a clear cup and a wooden board: which one is darker behind?"
+  }
+ },
+ "lines": {
+  "own-light": "does it make its own light, or only send on light from somewhere else?",
+  "own-light.y": "light starts here; you could see it in the dark, with no other light",
+  "own-light.n": "it makes no light; it can only be seen when light from something else falls on it",
+  "own-light.moon": "the Moon is rock; it sends on light from the Sun",
+  "own-light.cat": "they send back the light of the headlights",
+  "own-light.venus": "a planet makes no light that we can see; it sends on light from the Sun",
+  "shadow.lamp-closer": "what does the shadow do?",
+  "shadow.lamp-closer.why": "from close up, the hand blocks a wider spread of light",
+  "shadow.hand-to-wall": "what does the shadow do?",
+  "shadow.hand-to-wall.why": "farther from the lamp, the hand blocks less of the spread of light; near the wall the shadow is nearly as big as the hand",
+  "shadow.red-ball": "what does its shadow look like?",
+  "shadow.red-ball.why": "a shadow is only a place with less light; it does not take the color of the thing",
+  "shadow.face": "what can you see in it?",
+  "shadow.face.why": "your whole body stops the light, so only the edge shows",
+  "shadow.two-lamps": "how many shadows does it have?",
+  "shadow.two-lamps.why": "each lamp makes a shadow on the side away from it",
+  "shadow.left-sun": "where is your shadow?",
+  "shadow.left-sun.why": "the shadow lies on the side away from the light",
+  "shadow.post": "where is the light?",
+  "shadow.post.why": "a shadow points away from the light, so light, post and you stand in one line",
+  "shadow.no-light": "what do you see of a white shirt?",
+  "shadow.no-light.why": "white cloth makes no light; with none in the room, none can reach your eyes",
+  "shadow.path": "which way does the light go?",
+  "shadow.path.why": "light starts at the lamp, bounces off the page and goes into your eye",
+  "shadow.glass": "which one has the darker shadow?",
+  "shadow.glass.why": "most light goes through clear glass; wood stops it",
+  "shadow.behind-wall": "why can you not see the lamp?",
+  "shadow.behind-wall.why": "light travels in straight lines, and the wall stops it",
+  "shadow.midday": "what is it like around midday?",
+  "shadow.midday.why": "the higher the Sun, the shorter the shadow",
+  "shadow.lamp-off": "where is the shadow now?",
+  "shadow.lamp-off.why": "a shadow is a darker place beside a lit one; with no light there is no difference",
+  "shadow.moonlight": "where did this light begin?",
+  "shadow.moonlight.why": "sunlight falls on the Moon, and the Moon sends some of it on to us",
+  "shadow.spoon": "where does the glint come from?",
+  "shadow.spoon.why": "the spoon makes no light; it sends on light from the lamp"
+ },
+ "tasks": [
+  {
+   "id": "does-it-make-light",
+   "can": "source",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "own-light",
+    "groups": {
+     "y": "makes its own light",
+     "n": "only sends light on"
+    },
+    "items": [
+     {
+      "t": "A candle flame",
+      "g": "y",
+      "e": {
+       "n": "small-source-missed"
+      }
+     },
+     {
+      "t": "The Sun",
+      "g": "y",
+      "e": {
+       "n": "small-source-missed"
+      }
+     },
+     {
+      "t": "A firefly glowing at night",
+      "g": "y",
+      "e": {
+       "n": "small-source-missed"
+      }
+     },
+     {
+      "t": "A flash of lightning",
+      "g": "y",
+      "e": {
+       "n": "small-source-missed"
+      }
+     },
+     {
+      "t": "A phone screen that is on",
+      "g": "y",
+      "e": {
+       "n": "small-source-missed"
+      }
+     },
+     {
+      "t": "A star at night",
+      "g": "y",
+      "e": {
+       "n": "small-source-missed"
+      }
+     },
+     {
+      "t": "A glowing ember in a campfire",
+      "g": "y",
+      "e": {
+       "n": "small-source-missed"
+      }
+     },
+     {
+      "t": "The Moon",
+      "g": "n",
+      "e": {
+       "y": "moon-is-a-lamp"
+      },
+      "w": "moon"
+     },
+     {
+      "t": "A mirror",
+      "g": "n",
+      "e": {
+       "y": "shiny-means-source"
+      }
+     },
+     {
+      "t": "A shiny new spoon",
+      "g": "n",
+      "e": {
+       "y": "shiny-means-source"
+      }
+     },
+     {
+      "t": "A sheet of white paper",
+      "g": "n",
+      "e": {
+       "y": "shiny-means-source"
+      }
+     },
+     {
+      "t": "A reflector on a bike",
+      "g": "n",
+      "e": {
+       "y": "shiny-means-source"
+      }
+     },
+     {
+      "t": "A cat's eyes in the headlights",
+      "g": "n",
+      "e": {
+       "y": "shiny-means-source"
+      },
+      "w": "cat"
+     },
+     {
+      "t": "The planet Venus in the evening sky",
+      "g": "n",
+      "e": {
+       "y": "shiny-means-source"
+      },
+      "w": "venus"
+     },
+     {
+      "t": "A TV that is on",
+      "g": "y",
+      "e": {
+       "n": "small-source-missed"
+      }
+     },
+     {
+      "t": "A lit match",
+      "g": "y",
+      "e": {
+       "n": "small-source-missed"
+      }
+     },
+     {
+      "t": "The lamp of a lighthouse at night",
+      "g": "y",
+      "e": {
+       "n": "small-source-missed"
+      }
+     },
+     {
+      "t": "Snow on a sunny day",
+      "g": "n",
+      "e": {
+       "y": "shiny-means-source"
+      }
+     },
+     {
+      "t": "A gold coin",
+      "g": "n",
+      "e": {
+       "y": "shiny-means-source"
+      }
+     },
+     {
+      "t": "A glittering glass bead",
+      "g": "n",
+      "e": {
+       "y": "shiny-means-source"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-will-the-shadow-do",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "shadow",
+    "items": [
+     {
+      "id": "lamp-closer",
+      "show": "A lamp throws the shadow of your hand on a wall. Hand and wall stay. The lamp moves closer to the hand.",
+      "a": "It gets bigger.",
+      "no": {
+       "It gets smaller.": "size-turned-round",
+       "It stays the same size.": "size-turned-round"
+      }
+     },
+     {
+      "id": "hand-to-wall",
+      "show": "A lamp throws the shadow of your hand on a wall. The lamp stays. Your hand moves closer to the wall.",
+      "a": "It gets smaller.",
+      "no": {
+       "It gets much bigger.": "size-turned-round",
+       "It stays the same size.": "size-turned-round"
+      }
+     },
+     {
+      "id": "red-ball",
+      "show": "A red ball lies on a white floor in the light of one lamp.",
+      "a": "Dark, with no color of its own.",
+      "no": {
+       "Dark red, like the ball but darker.": "shadow-is-a-picture",
+       "Red on top and black at the bottom.": "shadow-is-a-picture"
+      }
+     },
+     {
+      "id": "face",
+      "show": "You stand with your back to a lamp and look at your shadow on the wall.",
+      "a": "Only your outline.",
+      "no": {
+       "Your eyes and mouth, but darker.": "shadow-is-a-picture",
+       "The back of your shirt.": "shadow-is-a-picture"
+      }
+     },
+     {
+      "id": "two-lamps",
+      "show": "A cup stands on a table between two lamps, one on each side. Both are on.",
+      "a": "Two",
+      "no": {
+       "One": "shadow-always-there",
+       "None": "shadow-always-there"
+      }
+     },
+     {
+      "id": "left-sun",
+      "show": "You stand outside. The Sun is low on your left side.",
+      "a": "On your right.",
+      "no": {
+       "On your left.": "toward-the-light",
+       "All around your feet.": "toward-the-light"
+      }
+     },
+     {
+      "id": "post",
+      "show": "The shadow of a post points straight at you.",
+      "a": "Behind the post.",
+      "no": {
+       "Behind you.": "toward-the-light",
+       "Right above the post.": "toward-the-light"
+      }
+     },
+     {
+      "id": "no-light",
+      "show": "A room has no window and no lamp. No light gets in at all. You wait a long time.",
+      "a": "Nothing at all.",
+      "no": {
+       "The shirt, since it is white.": "eyes-get-used-to-it",
+       "A little, once your eyes are used to it.": "eyes-get-used-to-it"
+      }
+     },
+     {
+      "id": "path",
+      "show": "You read a book beside a lamp.",
+      "a": "Lamp, book, eye",
+      "no": {
+       "Eye, book, lamp": "eyes-send-light",
+       "Lamp, eye, book": "eyes-send-light"
+      }
+     },
+     {
+      "id": "glass",
+      "show": "One lamp shines on a clear window pane and on a wooden board.",
+      "a": "The board",
+      "no": {
+       "The window pane": "forgets-light-goes-through",
+       "Both the same": "forgets-light-goes-through"
+      }
+     },
+     {
+      "id": "behind-wall",
+      "show": "A lamp stands behind a wall. There is no gap and no mirror. You stand on the other side.",
+      "a": "Light does not bend round the wall.",
+      "no": {
+       "Lamps are too weak.": "forgets-light-goes-through",
+       "Your eyes cannot send their light through a wall.": "eyes-send-light"
+      }
+     },
+     {
+      "id": "midday",
+      "show": "On a sunny day your shadow is very long early in the morning.",
+      "a": "Shorter, as the Sun is higher.",
+      "no": {
+       "The same.": "size-turned-round",
+       "Longer, as the Sun is so much brighter.": "size-turned-round"
+      }
+     },
+     {
+      "id": "lamp-off",
+      "show": "A cup throws a shadow on the wall. You turn off the only light, and the room is black.",
+      "a": "There is none without light.",
+      "no": {
+       "In the cup.": "shadow-always-there",
+       "Still on the wall, only you cannot see it.": "shadow-always-there"
+      }
+     },
+     {
+      "id": "moonlight",
+      "show": "The Moon shines into the garden at night.",
+      "a": "At the Sun, far away.",
+      "no": {
+       "On the Moon.": "moon-is-a-lamp",
+       "In your eyes, as they got used to it.": "eyes-send-light"
+      }
+     },
+     {
+      "id": "spoon",
+      "show": "A shiny spoon glints beside a lamp.",
+      "a": "From the lamp, by way of the spoon.",
+      "no": {
+       "From your eyes.": "eyes-send-light",
+       "From inside the spoon, which makes light by itself.": "shiny-means-source"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "make-the-shadow-obey",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "your child's own hand",
+      "goal": "a hand shadow as big as a dinner plate, without a bigger hand",
+      "way": "bring the light closer to the hand, or hand and light farther from the wall"
+     },
+     {
+      "thing": "a toy animal",
+      "goal": "the smallest and sharpest shadow you can get of it",
+      "way": "hold the toy close to the wall and the light far away"
+     },
+     {
+      "thing": "a round can or cup",
+      "goal": "first a round shadow, then one with four straight-looking sides",
+      "way": "light the round end for a circle, then turn the side to the light"
+     },
+     {
+      "thing": "a hardcover book",
+      "goal": "first a wide shadow, then only a thin line",
+      "way": "turn the book so that its thin edge faces the light"
+     }
+    ]
+   },
+   "materials": "a flashlight or a phone light | {thing} | a bare wall in a dim room",
+   "setup": "light on a table or in a hand, pointing at the wall | child holds the thing between",
+   "ask": "say: here is your job: {goal} | ask before each try: what will you move, and what will happen? | move one thing at a time | one way: {way} | ask: what is your rule? tell it so that someone on the phone could do it",
+   "watch": [
+    {
+     "see": "says a rule with near or far in it",
+     "means": "may be able to predict, not only to try",
+     "next": "ask: what if the light and the thing both move back?"
+    },
+    {
+     "see": "moves everything at once",
+     "means": "busy, and it cannot show what did it",
+     "next": "say: this time only your hand may move"
+    },
+    {
+     "see": "the shadow is blurry",
+     "means": "the light is wide, or the thing is far from the wall",
+     "next": "use one small light, and go closer to the wall"
+    },
+    {
+     "see": "two shadows",
+     "means": "another lamp is on",
+     "next": "ask: which lamp makes which?"
+    },
+    {
+     "see": "finds another way that works",
+     "means": "as good as the one named here",
+     "next": "ask: are there still more ways?"
+    }
+   ],
+   "safety": "no light into eyes | clear the floor in the dim room | no small light with button batteries, unless its lid is screwed shut: a button battery swallowed, or maybe swallowed, is an emergency: go to the emergency room at once, do not wait for signs; National Battery Ingestion Hotline 1-800-498-8666"
+  },
+  {
+   "id": "look-into-the-dark-box",
+   "can": "see",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a white sock",
+      "why": "white is only good at sending light on"
+     },
+     {
+      "thing": "a ball of shiny foil",
+      "why": "foil is only good at sending light on"
+     }
+    ]
+   },
+   "materials": "a shoebox with a lid | {thing} | tape, scissors | a dark cloth or jacket",
+   "setup": "you cut a hole as small as a pea in one short side, and a flap as big as a stamp in the lid, near the far end | put it in at the far end, close the lid, tape gaps where light comes in, lay the cloth over the flap",
+   "ask": "say: something bright is in here | ask before: what will you see with the flap closed? and after a whole minute? | child cups both hands round the hole and the eye, so that no light slips in there, and looks, flap closed: usual result: only black | open the flap a little and look again: there it is | ask: what came in through the flap? how did it get from there to your eye? draw it with arrows | answer: light goes in at the flap, bounces off the thing and out through the hole; {why}, and makes none",
+   "watch": [
+    {
+     "see": "draws arrows from the flap to the thing to the eye",
+     "means": "has the path of light",
+     "next": "ask: where would the arrows start in this room?"
+    },
+    {
+     "see": "draws arrows from the eye",
+     "means": "a very common idea",
+     "next": "ask: the eye was there before the flap opened. what was missing?"
+    },
+    {
+     "see": "says: my eyes had to get used to it",
+     "means": "true in a dim room",
+     "next": "close the flap again and wait longer: does it come back?"
+    },
+    {
+     "see": "sees a little with the flap closed",
+     "means": "light is leaking in",
+     "next": "find the leak: that is a good find; the gap round the eye is the likeliest, so close it with the hands; tape the others; look again"
+    },
+    {
+     "see": "does not want to put an eye to it",
+     "means": "may not like the dark",
+     "next": "you look and tell, or cut the hole bigger and look from farther away"
+    }
+   ],
+   "safety": "you cut the holes; scissors away after | smooth the edge of the hole; eye near it, not pressed on it | no light shone in at the hole while someone looks; never look at the sun through it"
+  },
+  {
+   "id": "mend-the-light-sentence",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "I can see the cup because my eyes send out light to it.",
+      "good": "light from a lamp or the Sun bounces off the cup and into my eyes",
+      "show": "make the room as dark as you can: do your eyes light it up?"
+     },
+     {
+      "claim": "The Moon is a big lamp in the sky.",
+      "good": "the Moon sends on light from the Sun",
+      "show": "shine a light on a ball in a dim room: one side is bright, the ball makes no light"
+     },
+     {
+      "claim": "A shadow is a dark thing that sticks to my feet.",
+      "good": "a shadow is a place where my body keeps light away",
+      "show": "jump: does it still stick?"
+     },
+     {
+      "claim": "My shadow is always as big as I am.",
+      "good": "it changes with the light: long when the Sun is low, short when it is high",
+      "show": "look at your shadow in the late afternoon and near midday"
+     }
+    ]
+   },
+   "materials": "none, or what the test needs",
+   "setup": "read it out as if it came from a book: {claim}",
+   "ask": "ask: is that right? how would you mend it? | what could we do to test it? | one good answer: {good} | one test: {show}",
+   "watch": [
+    {
+     "see": "mends it and gives a test",
+     "means": "can check an idea and not only say it",
+     "next": "child writes a wrong sentence for you to mend"
+    },
+    {
+     "see": "says it is right",
+     "means": "it sounds right, and many grown people think so",
+     "next": "do the test, then read it again"
+    },
+    {
+     "see": "mends it in another true way",
+     "means": "just as good",
+     "next": "say so, and compare the two"
+    },
+    {
+     "see": "says shadows are black light",
+     "means": "a word for something that needs a name",
+     "next": "ask: what is missing in the shadow?"
+    }
+   ],
+   "safety": "never look at the sun | no light into eyes | clear the floor in a dim room"
+  }
+ ],
+ "left_out": {
+  "following a shadow through the day": "covered by the-sun",
+  "day and night": "covered by earths-rotation",
+  "colors of light": "later"
+ },
+ "sources": [
+  "https://www.eduhk.hk/apfslt/v9_issue1/sahin/sahin4.htm",
+  "https://blogs.deakin.edu.au/sci-enviro-ed/?p=109 (summary only)"
+ ]
+}

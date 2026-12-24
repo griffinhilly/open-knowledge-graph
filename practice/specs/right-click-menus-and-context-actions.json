@@ -1,0 +1,460 @@
+{
+ "topic": "right-click-menus-and-context-actions",
+ "understand": {
+  "what": "the list belongs to the thing under the arrow; another thing, another list",
+  "safe": "opening the list changes nothing; choosing a line can",
+  "out": "Escape or a click elsewhere closes it",
+  "ways": "right button; two fingers on a touchpad; Control and click on a Mac; long press on a touchscreen",
+  "also": "nearly everything in it can also be reached from another menu"
+ },
+ "can": {
+  "spot": {
+   "claim": "transfer",
+   "does": "chooses the thing to point at for a job"
+  },
+  "after": {
+   "claim": "recognize",
+   "does": "tells lines that only show or copy from lines that change something"
+  },
+  "collect": {
+   "claim": "explain",
+   "does": "predicts a list and says why it differs"
+  },
+  "only": {
+   "claim": "produce",
+   "does": "cares for a file with nothing but the list"
+  },
+  "fear": {
+   "claim": "explain",
+   "does": "answers a person who is afraid of it"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "clicks-beside-it": {
+   "looks": "points at a neighbor, not at the thing",
+   "suggests": "may think the list is the same everywhere",
+   "next": "ask: whose list do you need?"
+  },
+  "clicks-where-it-should-go": {
+   "looks": "points at the goal and not at the thing",
+   "suggests": "thinks ahead to where it should end up",
+   "next": "ask: what do you have in your hand now?"
+  },
+  "clicks-where-it-came-from": {
+   "looks": "points at the place it came from",
+   "suggests": "may be going back in thought",
+   "next": "ask: where is it now, or where should it go?"
+  },
+  "thinks-a-change-is-harmless": {
+   "looks": "says only showing for a line that changes something",
+   "suggests": "may know that the list is safe and take that for every line",
+   "next": "ask: would the file or the text be different afterwards?"
+  },
+  "thinks-looking-changes-it": {
+   "looks": "says change for a line that only shows or copies",
+   "suggests": "careful, or unsure of the word",
+   "next": "try it on a practice file and look: is anything different?"
+  }
+ },
+ "lines": {
+  "after": "you choose this line in the list. do your files or your text change?",
+  "after.look": "your files and your text stay just as they are",
+  "after.change": "something is added, moved, renamed or taken away",
+  "spot.photo": "what do you right-click?",
+  "spot.photo.why": "the list belongs to the thing under the arrow",
+  "spot.folder": "what do you right-click?",
+  "spot.folder.why": "a new thing needs an empty place",
+  "spot.name": "what do you right-click?",
+  "spot.name.why": "the name belongs to the file, so the file offers Rename",
+  "spot.link": "what do you right-click?",
+  "spot.link.why": "only the link offers to open in a new tab",
+  "spot.word": "what do you right-click to see other spellings?",
+  "spot.word.why": "the spelling belongs to that one word",
+  "spot.paste": "what do you right-click?",
+  "spot.paste.why": "pasting happens where you point",
+  "spot.bin": "what do you right-click to get it back?",
+  "spot.bin.why": "the bin is a folder; the file in it offers Restore or Put Back",
+  "spot.tabs": "what do you right-click?",
+  "spot.tabs.why": "that tab offers to close the other tabs",
+  "spot.program": "what do you right-click?",
+  "spot.program.why": "the icon stands for the program, so its list has a line to quit or close it"
+ },
+ "tasks": [
+  {
+   "id": "what-do-you-point-at",
+   "can": "spot",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "spot",
+    "items": [
+     {
+      "id": "photo",
+      "show": "A web page shows a photo. You want to keep it on your computer.",
+      "a": "the photo",
+      "no": {
+       "the tab with the name of the page": "clicks-beside-it",
+       "an empty place on your desktop": "clicks-where-it-should-go"
+      }
+     },
+     {
+      "id": "folder",
+      "show": "You want a new folder to put your letters in.",
+      "a": "an empty place on the desktop",
+      "no": {
+       "the bin": "clicks-beside-it",
+       "the bar at the top of an open window": "clicks-beside-it"
+      }
+     },
+     {
+      "id": "name",
+      "show": "A file on the desktop has the wrong name.",
+      "a": "the file",
+      "no": {
+       "the desktop beside it": "clicks-beside-it",
+       "the program it was made with": "clicks-beside-it"
+      }
+     },
+     {
+      "id": "link",
+      "show": "You want to open a link but keep this page too.",
+      "a": "the link",
+      "no": {
+       "the empty place beside the link": "clicks-beside-it",
+       "the page that is open": "clicks-beside-it"
+      }
+     },
+     {
+      "id": "word",
+      "show": "In your letter one word has a red wavy line.",
+      "a": "the word itself",
+      "no": {
+       "the title of the letter": "clicks-beside-it",
+       "the empty line under it": "clicks-beside-it"
+      }
+     },
+     {
+      "id": "paste",
+      "show": "You copied a sentence. It should go to the end of your letter.",
+      "a": "the end of the letter",
+      "no": {
+       "the sentence you copied before": "clicks-where-it-came-from",
+       "the icon of the letter on the desktop": "clicks-beside-it"
+      }
+     },
+     {
+      "id": "bin",
+      "show": "You threw a file away last week. The bin has not been emptied since.",
+      "a": "the file, inside the bin",
+      "no": {
+       "the icon of the bin on the desktop": "clicks-beside-it",
+       "an empty place in its old folder": "clicks-where-it-came-from"
+      }
+     },
+     {
+      "id": "tabs",
+      "show": "Nine tabs are open. You want to keep one and close the rest in one go.",
+      "a": "the tab you want to keep",
+      "no": {
+       "one of the tabs you want to close": "clicks-beside-it",
+       "the page below the tabs": "clicks-beside-it"
+      }
+     },
+     {
+      "id": "program",
+      "show": "On a Mac or on Windows, you want to end a program from the row of icons at the edge of the screen.",
+      "a": "its icon in that row",
+      "no": {
+       "an empty part of that row": "clicks-beside-it",
+       "the wallpaper": "clicks-beside-it"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "look-or-change",
+   "can": "after",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "after",
+    "groups": {
+     "look": "changes nothing",
+     "change": "changes something"
+    },
+    "items": [
+     {
+      "t": "Copy",
+      "g": "look",
+      "e": {
+       "change": "thinks-looking-changes-it"
+      }
+     },
+     {
+      "t": "Properties (Windows)",
+      "g": "look",
+      "e": {
+       "change": "thinks-looking-changes-it"
+      }
+     },
+     {
+      "t": "Get Info (Mac)",
+      "g": "look",
+      "e": {
+       "change": "thinks-looking-changes-it"
+      }
+     },
+     {
+      "t": "Open link in new tab",
+      "g": "look",
+      "e": {
+       "change": "thinks-looking-changes-it"
+      }
+     },
+     {
+      "t": "Copy link address",
+      "g": "look",
+      "e": {
+       "change": "thinks-looking-changes-it"
+      }
+     },
+     {
+      "t": "Look up this word",
+      "g": "look",
+      "e": {
+       "change": "thinks-looking-changes-it"
+      }
+     },
+     {
+      "t": "Delete",
+      "g": "change",
+      "e": {
+       "look": "thinks-a-change-is-harmless"
+      }
+     },
+     {
+      "t": "Rename",
+      "g": "change",
+      "e": {
+       "look": "thinks-a-change-is-harmless"
+      }
+     },
+     {
+      "t": "Paste, into your letter",
+      "g": "change",
+      "e": {
+       "look": "thinks-a-change-is-harmless"
+      }
+     },
+     {
+      "t": "Cut, with a sentence marked",
+      "g": "change",
+      "e": {
+       "look": "thinks-a-change-is-harmless"
+      }
+     },
+     {
+      "t": "Empty the bin",
+      "g": "change",
+      "e": {
+       "look": "thinks-a-change-is-harmless"
+      }
+     },
+     {
+      "t": "New folder",
+      "g": "change",
+      "e": {
+       "look": "thinks-a-change-is-harmless"
+      }
+     },
+     {
+      "t": "Move to Trash",
+      "g": "change",
+      "e": {
+       "look": "thinks-a-change-is-harmless"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-places-four-lists",
+   "can": "collect",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "spot": "a link on a web page",
+      "other": "a photo on a web page"
+     },
+     {
+      "spot": "a practice file on the desktop",
+      "other": "an empty place on the desktop"
+     },
+     {
+      "spot": "a word in a practice letter",
+      "other": "an empty line in the same letter"
+     },
+     {
+      "spot": "a tab at the top of the browser",
+      "other": "the page below it"
+     }
+    ]
+   },
+   "materials": "a computer, a tablet or a phone with a browser | paper and pencil",
+   "setup": "open the list with the right button, or two fingers on the touchpad, or Control and click on a Mac, or a long press on a touchscreen | choose nothing; close it with Escape or a tap beside it",
+   "ask": "first place: {spot} | second place: {other} | ask before each: which three lines do you expect? | open it, compare, close it | ask: which lines were in both? which in only one? why does that one belong only there?",
+   "watch": [
+    {
+     "see": "explains a line by the thing it belongs to",
+     "means": "may understand why the list changes",
+     "next": "ask: what would a list for a song offer?"
+    },
+    {
+     "see": "reads every line and gets lost",
+     "means": "lists are long; Windows hides more behind \"Show more options\"",
+     "next": "look for one line only, Copy for example"
+    },
+    {
+     "see": "chooses a line by mistake",
+     "means": "happens easily",
+     "next": "look at what it did, then use Undo or close it"
+    },
+    {
+     "see": "no list appears",
+     "means": "some places and some web pages have none, or their own",
+     "next": "a fair finding; try the next place"
+    }
+   ],
+   "safety": "choose nothing in the list | on a web page do not download or install anything"
+  },
+  {
+   "id": "only-with-the-list",
+   "can": "only",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "make a new folder, give it the name test, and give it another name",
+      "end": "the folder is there with its second name"
+     },
+     {
+      "job": "make a copy of the practice file and rename the copy",
+      "end": "two files with two names"
+     },
+     {
+      "job": "throw the practice file into the bin and bring it back",
+      "end": "the file is where it was"
+     }
+    ]
+   },
+   "materials": "a computer | one practice file on the desktop",
+   "setup": "on a Chromebook work in the Files app | keys are not allowed, except for typing a name | the menus at the top are not allowed",
+   "ask": "learner does this with the list alone: {job} | ask before each step: what do you point at, and which line will you look for? | at the end check: {end} | ask: where else could you have found the same line?",
+   "watch": [
+    {
+     "see": "points at the right thing before looking for the line",
+     "means": "may have the idea: thing first, then action",
+     "next": "do the same with a photo"
+    },
+    {
+     "see": "looks for Paste on the file, not beside it",
+     "means": "pasting needs a place",
+     "next": "ask: where should the copy lie?"
+    },
+    {
+     "see": "cannot find the word: Windows shows Copy and Rename as small pictures",
+     "means": "new versions do that",
+     "next": "hold the arrow over each picture until its name appears"
+    },
+    {
+     "see": "uses the wrong button out of habit",
+     "means": "the finger goes its own way",
+     "next": "no harm done; say which button aloud"
+    }
+   ],
+   "safety": "only the practice file and folder | do not empty the bin: other things may be in it"
+  },
+  {
+   "id": "will-it-delete-my-photos",
+   "can": "fear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "says": "I never touch the right button. It could delete my photos",
+      "answer": "opening the list deletes nothing; only the line Delete does, and then the photo mostly lies in the bin first"
+     },
+     {
+      "says": "I clicked with the right button and now there is a list. I pulled the plug",
+      "answer": "press Escape or click beside it; pulling the plug is the greater risk"
+     },
+     {
+      "says": "Everybody says it is safe, so I just try every line",
+      "answer": "the list is safe, the lines are not all the same: Delete, Rename and Cut do change things"
+     }
+    ]
+   },
+   "materials": "none, or a practice file to show it on",
+   "setup": "say: somebody tells you: \"{says}.\"",
+   "ask": "ask: what is right in it? what is not? | ask: what would you say, and what would you show them? | main point: {answer}",
+   "watch": [
+    {
+     "see": "separates opening the list from choosing a line",
+     "means": "may have the most important idea",
+     "next": "ask: which lines would you try last?"
+    },
+    {
+     "see": "says only: it is safe",
+     "means": "half of it",
+     "next": "ask: also Delete?"
+    },
+    {
+     "see": "says: better never touch it",
+     "means": "understandable care",
+     "next": "open a list together on the practice file and close it with Escape"
+    }
+   ],
+   "safety": "show it on a practice file only"
+  }
+ ],
+ "left_out": {
+  "keys for copy and paste": "copy-paste-and-drag-drop-operations",
+  "keys that open the list": "keyboard-special-keys-and-functions"
+ },
+ "sources": [
+  "https://support.apple.com/guide/mac-help/right-click-mh35853/mac",
+  "https://support.microsoft.com/en-us/windows/touch-gestures-for-windows-a9d28305-4818-a5df-4e2b-e5590f850741",
+  "https://support.google.com/chromebook/answer/1047367",
+  "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+ ]
+}

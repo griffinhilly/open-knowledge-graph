@@ -1,0 +1,767 @@
+{
+ "topic": "basic-computer-troubleshooting",
+ "understand": {
+  "one": "change one thing at a time, then look again",
+  "halves": "each test splits the question: is it here or there?",
+  "restart": "a restart clears many faults; save your work before it",
+  "report": "what I did, what I expected, what happened, the exact words on the screen",
+  "stop": "heat, smoke, a swollen battery, liquid, or a stranger who wants money or control: stop"
+ },
+ "can": {
+  "test": {
+   "claim": "transfer",
+   "does": "says what a test has shown about where the fault is"
+  },
+  "stop": {
+   "claim": "recognize",
+   "does": "knows when to stop and get help"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "tells a useful report from a vague one"
+  },
+  "find": {
+   "claim": "transfer",
+   "does": "finds a planted fault by testing one thing at a time"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes a report that a helper can use"
+  },
+  "weigh": {
+   "claim": "explain",
+   "does": "judges advice found on the web before using it"
+  }
+ },
+ "errors": {
+  "ignores-the-test": {
+   "looks": "picks a place that the test has just cleared",
+   "suggests": "may go by a hunch and not by what was seen",
+   "next": "ask: what worked in this story? then it cannot be broken"
+  },
+  "blames-everything": {
+   "looks": "thinks that the whole machine or the whole internet is broken",
+   "suggests": "one fault can feel like all of it",
+   "next": "ask: what still works?"
+  },
+  "changes-two-things": {
+   "looks": "names one cure although two things were changed",
+   "suggests": "may not see that two changes hide the answer",
+   "next": "ask: how could you find out which of the two it was?"
+  },
+  "cure-taken-for-cause": {
+   "looks": "thinks that the cause is gone because the trouble went away",
+   "suggests": "a restart can clear the signs and leave the cause",
+   "next": "ask: what if it comes back next week?"
+  },
+  "tries-what-is-dangerous": {
+   "looks": "would try it alone",
+   "suggests": "may not know that this one can hurt, or cost money",
+   "next": "say: heat, liquid, bare wire, strangers with a phone number: hands off"
+  },
+  "afraid-to-try": {
+   "looks": "would stop at a harmless thing",
+   "suggests": "may fear breaking something",
+   "next": "say: a setting can be put back; try it together"
+  },
+  "vague-taken-for-a-report": {
+   "looks": "thinks that a feeling helps the helper",
+   "suggests": "may believe that others can see the screen too",
+   "next": "ask: what could a person on the phone do with this?"
+  },
+  "misses-a-useful-fact": {
+   "looks": "passes over a sentence with a real clue",
+   "suggests": "short facts can look unimportant",
+   "next": "ask: which part does this clear or point to?"
+  },
+  "another-guess": {
+   "looks": "picks something that does not fit",
+   "suggests": "may be a guess",
+   "next": "read it again together: which words matter?"
+  }
+ },
+ "lines": {
+  "test.site": "where is the fault, most likely?",
+  "test.site.why": "the other sites work, so the computer and its connection work too",
+  "test.phone": "where is the fault, most likely?",
+  "test.phone.why": "the phone uses the same Wi-Fi and works, so the Wi-Fi is cleared",
+  "test.both": "where is the fault, most likely?",
+  "test.both.why": "two machines at once: look at what they share",
+  "test.mouse": "where is the fault, most likely?",
+  "test.mouse.why": "the second mouse works in the same place, so the place is cleared",
+  "test.game": "where is the fault, most likely?",
+  "test.game.why": "everything else runs, so look at the one thing that does not",
+  "test.sound": "where is the fault, most likely?",
+  "test.sound.why": "the headphones prove that the sound leaves the computer",
+  "test.charger": "where is the fault, most likely?",
+  "test.charger.why": "with the other charger it fills, so the laptop can still charge",
+  "test.two": "what made it print?",
+  "test.two.why": "two changes at once hide the answer; next time make one, then look",
+  "test.again": "what do you know now?",
+  "test.again.why": "a restart can clear the signs; if they return, look for the cause",
+  "test.letter": "what has this cleared?",
+  "test.letter.why": "a second drawing fails too, so it is not that one drawing",
+  "stop": "do you try it yourself, or do you stop and get help?",
+  "stop.try": "this is a setting, a switch or a loose end; you can put it back",
+  "stop.stop": "heat, liquid, bare wire and a swollen battery can hurt you; a stranger who wants money or control is not helping",
+  "tell": "can a helper on the phone use this sentence?",
+  "tell.yes": "it says what was seen, when, or what was tried, so it points somewhere",
+  "tell.no": "it tells how you feel or that something is wrong, but not what, where or when",
+  "stop.restart": "save your work and restart; that is quick and does no harm",
+  "stop.look": "searching for its name changes nothing",
+  "stop.paper": "putting in paper is part of using a printer",
+  "stop.power": "this can burn you, give a shock or start a fire; hands off, tell a grown-up; with smoke or hissing, get out first",
+  "stop.cheat": "somebody wants your money or your computer; do not call, pay or press, tell a grown-up"
+ },
+ "tasks": [
+  {
+   "id": "what-did-the-test-show",
+   "can": "test",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "test",
+    "items": [
+     {
+      "id": "site",
+      "show": "One website does not load. Three other sites open at once.",
+      "a": "in that one website",
+      "no": {
+       "in your internet connection": "blames-everything",
+       "in your computer": "ignores-the-test"
+      }
+     },
+     {
+      "id": "phone",
+      "show": "The laptop loads no page. The phone uses the same Wi-Fi and loads every page.",
+      "a": "in the laptop",
+      "no": {
+       "in the Wi-Fi of the house": "ignores-the-test",
+       "in the websites": "ignores-the-test"
+      }
+     },
+     {
+      "id": "both",
+      "show": "The laptop loads no page. The phone, on the same Wi-Fi, loads none either.",
+      "a": "in what both of them share",
+      "no": {
+       "in the laptop and nowhere else": "ignores-the-test",
+       "in the one page you wanted to see": "another-guess"
+      }
+     },
+     {
+      "id": "mouse",
+      "show": "Your mouse does nothing. Another mouse works at once in the same computer.",
+      "a": "in the first mouse itself",
+      "no": {
+       "in the computer, which needs repair": "ignores-the-test",
+       "in the desk": "another-guess"
+      }
+     },
+     {
+      "id": "game",
+      "show": "One game freezes every time. All your other programs run well.",
+      "a": "in the game",
+      "no": {
+       "in the whole computer": "blames-everything",
+       "in the power cable": "another-guess"
+      }
+     },
+     {
+      "id": "sound",
+      "show": "No sound comes from the loudspeakers. With headphones you hear everything.",
+      "a": "in the loudspeakers",
+      "no": {
+       "in the video that you are playing": "ignores-the-test",
+       "in the whole computer": "blames-everything"
+      }
+     },
+     {
+      "id": "charger",
+      "show": "Your laptop does not charge. With another charger of the same kind, in the same socket, it does.",
+      "a": "in your own charger",
+      "no": {
+       "in the battery of the laptop": "ignores-the-test",
+       "in the wall": "another-guess"
+      }
+     },
+     {
+      "id": "two",
+      "show": "The printer did nothing. You changed the cable and restarted it, both together. Now it prints.",
+      "a": "one of the two, you cannot tell",
+      "no": {
+       "the new cable, since cables often break": "changes-two-things",
+       "the restart, since that always helps": "changes-two-things"
+      }
+     },
+     {
+      "id": "again",
+      "show": "The computer was slow. You restarted it and it was fast. A week later it is slow again.",
+      "a": "the restart helped, the cause remains",
+      "no": {
+       "the cause was gone, and this is a new one": "cure-taken-for-cause",
+       "the computer is worn out and must be replaced": "blames-everything"
+      }
+     },
+     {
+      "id": "letter",
+      "show": "Your drawing does not print. You try a second drawing. It does not print either.",
+      "a": "the first drawing",
+      "no": {
+       "the printer": "ignores-the-test",
+       "the cable that leads to the printer": "ignores-the-test"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "try-it-or-stop",
+   "can": "stop",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "stop",
+    "groups": {
+     "try": "try it yourself",
+     "stop": "stop and get help"
+    },
+    "items": [
+     {
+      "t": "The laptop smells of burning",
+      "g": "stop",
+      "e": {
+       "try": "tries-what-is-dangerous"
+      },
+      "w": "power"
+     },
+     {
+      "t": "The back of the phone bulges",
+      "g": "stop",
+      "e": {
+       "try": "tries-what-is-dangerous"
+      },
+      "w": "power"
+     },
+     {
+      "t": "A pop-up says: call this number now",
+      "g": "stop",
+      "e": {
+       "try": "tries-what-is-dangerous"
+      },
+      "w": "cheat"
+     },
+     {
+      "t": "Juice ran into the keyboard",
+      "g": "stop",
+      "e": {
+       "try": "tries-what-is-dangerous"
+      },
+      "w": "power"
+     },
+     {
+      "t": "Bare wire shows at the charger cable",
+      "g": "stop",
+      "e": {
+       "try": "tries-what-is-dangerous"
+      },
+      "w": "power"
+     },
+     {
+      "t": "A caller wants to take over your computer",
+      "g": "stop",
+      "e": {
+       "try": "tries-what-is-dangerous"
+      },
+      "w": "cheat"
+     },
+     {
+      "t": "The plug gave a spark",
+      "g": "stop",
+      "e": {
+       "try": "tries-what-is-dangerous"
+      },
+      "w": "power"
+     },
+     {
+      "t": "The charger is too hot to touch",
+      "g": "stop",
+      "e": {
+       "try": "tries-what-is-dangerous"
+      },
+      "w": "power"
+     },
+     {
+      "t": "A window wants money to unlock your files",
+      "g": "stop",
+      "e": {
+       "try": "tries-what-is-dangerous"
+      },
+      "w": "cheat"
+     },
+     {
+      "t": "A web page offers to clean your computer",
+      "g": "stop",
+      "e": {
+       "try": "tries-what-is-dangerous"
+      },
+      "w": "cheat"
+     },
+     {
+      "t": "The sound is off",
+      "g": "try",
+      "e": {
+       "stop": "afraid-to-try"
+      }
+     },
+     {
+      "t": "The mouse has come unplugged",
+      "g": "try",
+      "e": {
+       "stop": "afraid-to-try"
+      }
+     },
+     {
+      "t": "The wireless mouse is switched off",
+      "g": "try",
+      "e": {
+       "stop": "afraid-to-try"
+      }
+     },
+     {
+      "t": "All your letters come out as capitals",
+      "g": "try",
+      "e": {
+       "stop": "afraid-to-try"
+      }
+     },
+     {
+      "t": "The screen is too dark to read",
+      "g": "try",
+      "e": {
+       "stop": "afraid-to-try"
+      }
+     },
+     {
+      "t": "The page is zoomed in far too much",
+      "g": "try",
+      "e": {
+       "stop": "afraid-to-try"
+      }
+     },
+     {
+      "t": "You cannot find a file",
+      "g": "try",
+      "e": {
+       "stop": "afraid-to-try"
+      },
+      "w": "look"
+     },
+     {
+      "t": "The printer is out of paper",
+      "g": "try",
+      "e": {
+       "stop": "afraid-to-try"
+      },
+      "w": "paper"
+     },
+     {
+      "t": "Airplane mode is on",
+      "g": "try",
+      "e": {
+       "stop": "afraid-to-try"
+      }
+     },
+     {
+      "t": "The computer has not been restarted for weeks",
+      "g": "try",
+      "e": {
+       "stop": "afraid-to-try"
+      },
+      "w": "restart"
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-it-help-the-helper",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "tell",
+    "groups": {
+     "yes": "yes, it is a clue",
+     "no": "no, it says too little"
+    },
+    "items": [
+     {
+      "t": "The message says: Printer is offline",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-useful-fact"
+      }
+     },
+     {
+      "t": "It began on Monday, after an update",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-useful-fact"
+      }
+     },
+     {
+      "t": "The sound stops when I close the lid",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-useful-fact"
+      }
+     },
+     {
+      "t": "It happens in one program only",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-useful-fact"
+      }
+     },
+     {
+      "t": "The light on the router is red",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-useful-fact"
+      }
+     },
+     {
+      "t": "I restarted it, and it came back",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-useful-fact"
+      }
+     },
+     {
+      "t": "The mouse works in another computer",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-useful-fact"
+      }
+     },
+     {
+      "t": "The letter E types nothing",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-useful-fact"
+      }
+     },
+     {
+      "t": "The page stays white for a minute",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-useful-fact"
+      }
+     },
+     {
+      "t": "It only happens on battery",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-useful-fact"
+      }
+     },
+     {
+      "t": "It is broken",
+      "g": "no",
+      "e": {
+       "yes": "vague-taken-for-a-report"
+      }
+     },
+     {
+      "t": "It never does what I want",
+      "g": "no",
+      "e": {
+       "yes": "vague-taken-for-a-report"
+      }
+     },
+     {
+      "t": "Something popped up",
+      "g": "no",
+      "e": {
+       "yes": "vague-taken-for-a-report"
+      }
+     },
+     {
+      "t": "It is acting up again",
+      "g": "no",
+      "e": {
+       "yes": "vague-taken-for-a-report"
+      }
+     },
+     {
+      "t": "I tried everything and nothing helped",
+      "g": "no",
+      "e": {
+       "yes": "vague-taken-for-a-report"
+      }
+     },
+     {
+      "t": "The internet does not like me",
+      "g": "no",
+      "e": {
+       "yes": "vague-taken-for-a-report"
+      }
+     },
+     {
+      "t": "There was some kind of message",
+      "g": "no",
+      "e": {
+       "yes": "vague-taken-for-a-report"
+      }
+     },
+     {
+      "t": "Everything is wrong with this laptop",
+      "g": "no",
+      "e": {
+       "yes": "vague-taken-for-a-report"
+      }
+     },
+     {
+      "t": "It is the same as always",
+      "g": "no",
+      "e": {
+       "yes": "vague-taken-for-a-report"
+      }
+     },
+     {
+      "t": "It just does strange things",
+      "g": "no",
+      "e": {
+       "yes": "vague-taken-for-a-report"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-planted-fault",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "fault": "mute the sound",
+      "need": "any computer",
+      "see": "a video plays without a sound",
+      "fix": "turn the sound on again"
+     },
+     {
+      "fault": "make the screen very dark, but so that you can still read it",
+      "need": "a laptop",
+      "see": "the picture can hardly be seen",
+      "fix": "make the screen brighter with its key or in the settings"
+     },
+     {
+      "fault": "turn airplane mode on and see that the Wi-Fi sign is gone; if it stays, turn Wi-Fi off too",
+      "need": "a laptop, a phone or a tablet",
+      "see": "no web page loads, and the Wi-Fi sign is gone",
+      "fix": "turn airplane mode off, Wi-Fi on, and wait for the Wi-Fi sign; do it straight after, since a phone cannot call for help in this mode"
+     },
+     {
+      "fault": "zoom a web page to 200 percent",
+      "need": "a computer with a browser",
+      "see": "one page is huge, everything else looks as usual",
+      "fix": "Windows or Chromebook: Ctrl and 0; Mac: Command and 0"
+     },
+     {
+      "fault": "switch the mouse off underneath",
+      "need": "a computer with a wireless mouse that has a switch",
+      "see": "the arrow stands still, the keyboard still works",
+      "fix": "switch the mouse on again"
+     }
+    ]
+   },
+   "materials": "{need}, your own or one whose owner agrees",
+   "setup": "save all work first | learner looks away | plant one fault: {fault} | the learner will notice this: {see}",
+   "ask": "learner says what was expected and what happens instead | before each try, learner says: if this helps, then it was... | one change, then look; put back what did not help | answer: {fix} | ask at the end: which try told you most, even if it did not help?",
+   "watch": [
+    {
+     "see": "says what a try will show before making it",
+     "means": "may be testing, not guessing",
+     "next": "next time plant a fault that you think up together"
+    },
+    {
+     "see": "changes three things at once",
+     "means": "natural when in a hurry",
+     "next": "ask: if it works now, which one was it? put two of them back"
+    },
+    {
+     "see": "restarts first",
+     "means": "a good first step in real life; this planted fault may or may not survive it",
+     "next": "say: fine, save first. if it is still there, what do you know now?"
+    },
+    {
+     "see": "finds it at once by looking at the signs on the screen",
+     "means": "a right way too",
+     "next": "ask: which sign gave it away?"
+    },
+    {
+     "see": "gives up",
+     "means": "may think that only experts can do this",
+     "next": "ask: what still works? cross that off"
+    }
+   ],
+   "safety": "learner opens no case, plug, battery or charger | a child uses only a machine and an account that a grown-up has allowed; a grown-up decides about settings | plant only a fault that you know how to undo"
+  },
+  {
+   "id": "a-note-for-the-helper",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "you wanted to print a letter. an orange light blinked on the printer. the screen said: Paper jam in tray 2",
+      "words": "Paper jam in tray 2"
+     },
+     {
+      "story": "you wanted to save a drawing. it worked yesterday. today the screen said: Disk is full",
+      "words": "Disk is full"
+     },
+     {
+      "story": "you wanted to watch a film on the tablet. the picture stood still after ten seconds, three times. there was no message",
+      "words": "there was none, and that is worth writing too"
+     },
+     {
+      "story": "you wanted to hear music with wireless headphones. they worked with the phone, but not with the laptop. the screen said: Not connected",
+      "words": "Not connected"
+     }
+    ]
+   },
+   "materials": "paper and a pencil | a third person or a toy as the helper",
+   "setup": "read this aloud, once or twice: {story}",
+   "ask": "learner writes a note for a helper who has seen nothing: what I did, what I expected, what happened, the exact words | the words on the screen: {words} | helper reads the note and says what happened, using only the note | ask: what did the helper have to guess?",
+   "watch": [
+    {
+     "see": "all four parts are there",
+     "means": "may know what a helper needs",
+     "next": "ask for one more line: what have you tried already?"
+    },
+    {
+     "see": "writes: it does not work",
+     "means": "says a feeling, not a fact",
+     "next": "ask: what would I have seen if I had stood beside you?"
+    },
+    {
+     "see": "changes the words of the message",
+     "means": "close words may lead to another fault",
+     "next": "say: copy it letter by letter, or take a picture of the screen"
+    },
+    {
+     "see": "writes a guess about the cause",
+     "means": "guesses are fine if marked as guesses",
+     "next": "ask: which line did you see, which one do you think?"
+    },
+    {
+     "see": "tells it aloud and does not want to write",
+     "means": "telling is just as good here",
+     "next": "you write down what is said, no more"
+    }
+   ],
+   "safety": "no names, passwords or account numbers in a note"
+  },
+  {
+   "id": "would-you-follow-this",
+   "can": "weigh",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "found": "a page in red letters: Call this number now, your computer has a virus",
+      "view": "no; a real warning gives no phone number to call. close the page, or close the browser"
+     },
+     {
+      "found": "the help page of the company that made the program: restart, then install the update from the program itself",
+      "view": "yes, a good start; it comes from the maker and can be checked"
+     },
+     {
+      "found": "a stranger in a forum: delete this folder, that always helps",
+      "view": "not yet; you do not know what is in the folder, and you may not get it back. look for a second source"
+     },
+     {
+      "found": "a site you never heard of: download the missing part here, free",
+      "view": "no; get missing parts only from the maker of the program or of the system"
+     },
+     {
+      "found": "the first result of a search, marked Sponsored: help line for your printer",
+      "view": "careful; anyone can pay to stand there. find the number in the booklet or on the site of the maker"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: you searched for the words of an error message. this is what you found: {found}",
+   "ask": "learner says: would I do it? what do I know about who says it? what could go wrong? can it be undone? | one view: {view} | then learner invents a piece of advice, good or bad, and you decide",
+   "watch": [
+    {
+     "see": "asks who says it",
+     "means": "may judge the source, not the promise",
+     "next": "ask: how would you find the real page of the maker?"
+    },
+    {
+     "see": "asks whether it can be undone",
+     "means": "a strong question",
+     "next": "ask: what would you save first?"
+    },
+    {
+     "see": "takes the advice because it sounds sure",
+     "means": "loud and sure are easy to believe",
+     "next": "ask: what does this person gain if you do it?"
+    },
+    {
+     "see": "trusts nothing at all",
+     "means": "safe, but then nothing gets repaired",
+     "next": "ask: whose advice would be worth trying?"
+    }
+   ],
+   "safety": "made-up examples only: no real phone numbers or sites | if a real message worries the learner: do not answer it and do not erase it; show it to a grown-up or somebody trusted | a caller or a pop-up that wants you to call, pay or let somebody in: hang up or close it"
+  }
+ ],
+ "left_out": {
+  "on, off, asleep": "turning-on-and-powering-off",
+  "why Restart and Shut down differ": "computer-startup-and-shutdown",
+  "which link of the internet is down": "internet-connectivity-basics"
+ },
+ "sources": [
+  "https://consumer.ftc.gov/articles/how-spot-avoid-report-tech-support-scams",
+  "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams",
+  "https://www.cisa.gov/secure-our-world/update-software",
+  "https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist",
+  "https://support.microsoft.com/en-us/windows/fix-wi-fi-connection-issues-in-windows-9424a1f7-6a3b-65a6-4d78-7f07eee84d2c",
+  "https://windowslatest.com/2026/09/18/microsoft-explains-why-restarting-windows-11-can-shut-it-down-more-completely-than-shutting-it-down",
+  "https://www.ifixit.com/Wiki/What_to_do_with_a_swollen_battery",
+  "https://www.reading.ac.uk/health-safety-services/fire-safety/lithium-battery-information/i-have-a-swollen-lithium-ion-battery-what-should-i-do",
+  "https://learn.microsoft.com/en-us/windows-hardware/test/weg/delivering-a-great-startup-and-shutdown-experience",
+  "https://support.apple.com/108785"
+ ]
+}

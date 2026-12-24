@@ -1,0 +1,17 @@
+{
+ "id": "alphabet-books",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"A number and a toy\", \"A letter and a picture\", \"Only a color\", \"Just words\"]",
+   "new": "  options: [\"A number and some toys\", \"A letter and a picture\", \"Only a color\", \"Just words\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"Yes, you must know them all\", \"No, alphabet books help you learn the letters\", \"Only if the book has pictures\", \"Only for big kids\"]",
+   "new": "  options: [\"Yes, you must know them all\", \"No, they help you learn the letters\", \"Only if the book has lots of pictures\", \"Only for big kids\"]",
+   "why": "Question 4: the right option was clearly the longest."
+  }
+ ]
+}

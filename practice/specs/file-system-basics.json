@@ -1,0 +1,540 @@
+{
+ "topic": "file-system-basics",
+ "understand": {
+  "tree": "folders stand inside folders, like boxes in boxes; every file has one place",
+  "path": "a path is the way from the outermost folder to the file",
+  "last": "the last name in the path is the file; the name just before it is the folder it lies in",
+  "bin": "erasing often only moves a file to a bin; emptying the bin takes it away",
+  "copy": "two copies in two places protect a file; one place never does"
+ },
+ "can": {
+  "path": {
+   "claim": "recognize",
+   "does": "reads a path: is the file inside this folder?"
+  },
+  "after": {
+   "claim": "transfer",
+   "does": "says where a file is after a change"
+  },
+  "hunt": {
+   "claim": "produce",
+   "does": "finds a file that has been put in an odd place"
+  },
+  "walk": {
+   "claim": "explain",
+   "does": "gives and follows directions through folders"
+  },
+  "back": {
+   "claim": "produce",
+   "does": "erases a practice file and brings it back"
+  }
+ },
+ "errors": {
+  "name-taken-for-place": {
+   "looks": "goes by a word in the name, not by the place in the path",
+   "suggests": "the word is there, so it seems right",
+   "next": "ask: which name stands last? that is the file itself"
+  },
+  "misses-the-deeper-one": {
+   "looks": "thinks that a file in an inner folder is not inside the outer one",
+   "suggests": "may look only one step deep",
+   "next": "open the box in the box: is it still in the big one?"
+  },
+  "move-taken-for-copy": {
+   "looks": "thinks that there are now two",
+   "suggests": "copy and move look alike",
+   "next": "ask: is it still in the old place?"
+  },
+  "erased-means-gone": {
+   "looks": "thinks that the file is gone for good",
+   "suggests": "it vanishes from sight",
+   "next": "look into the bin together"
+  },
+  "bin-keeps-everything": {
+   "looks": "thinks that the bin always has it",
+   "suggests": "the bin helps so often",
+   "next": "ask: was the bin emptied? was it a USB drive?"
+  },
+  "two-things-are-one": {
+   "looks": "thinks that a change in one copy changes the other",
+   "suggests": "the names are the same",
+   "next": "write a word into one and open the other"
+  },
+  "another-guess": {
+   "looks": "picks something that does not fit",
+   "suggests": "may be a guess",
+   "next": "read it again together: which words matter?"
+  }
+ },
+ "lines": {
+  "inside": "is this file somewhere inside the folder School?",
+  "inside.in": "School stands in the path before the file, so you go through it on the way; deeper folders count too",
+  "inside.out": "you do not go through a folder called School; a file name or a longer folder name with that word is something else",
+  "now.move": "where is the file now?",
+  "now.move.why": "moving takes it out of the old folder",
+  "now.copy": "you change the one in School. what about the one in Home?",
+  "now.copy.why": "two copies go their own ways",
+  "now.bin": "you erased a photo on the drive of your computer, and nothing else. where is it?",
+  "now.bin.why": "the first step only moves it to the bin",
+  "now.empty": "you erased a photo and then emptied the bin. where can you still find it?",
+  "now.empty.why": "after emptying, only another copy helps",
+  "now.folder": "you erase the folder Trip. what about the photos in it?",
+  "now.folder.why": "a folder goes with everything inside it",
+  "now.rename": "you rename the folder Trip to Lake. what about the photos in it?",
+  "now.rename.why": "the label changes, not the things inside; the path now has the new name",
+  "now.path": "what is the name of the folder that holds the file?",
+  "now.path.why": "the folder right before the file name holds it",
+  "now.save": "you do not know where a letter was saved. you know its name: bees. what is quick?",
+  "now.save.why": "the computer can look through all folders by name",
+  "now.usb": "you erase a file straight from a USB drive on a Windows computer. what do you count on?",
+  "now.usb.why": "on Windows, files from a USB drive mostly do not go to the bin"
+ },
+ "tasks": [
+  {
+   "id": "is-it-inside-school",
+   "can": "path",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "inside",
+    "groups": {
+     "in": "yes, it is inside",
+     "out": "no, it is not"
+    },
+    "items": [
+     {
+      "t": "Documents/School/essay.docx",
+      "g": "in",
+      "e": {
+       "out": "misses-the-deeper-one"
+      }
+     },
+     {
+      "t": "Documents/School/History/essay.docx",
+      "g": "in",
+      "e": {
+       "out": "misses-the-deeper-one"
+      }
+     },
+     {
+      "t": "Documents/School/Math/Tests/may.pdf",
+      "g": "in",
+      "e": {
+       "out": "misses-the-deeper-one"
+      }
+     },
+     {
+      "t": "Documents/School/party.jpg",
+      "g": "in",
+      "e": {
+       "out": "misses-the-deeper-one"
+      }
+     },
+     {
+      "t": "Documents/School/Music/drum.mp3",
+      "g": "in",
+      "e": {
+       "out": "misses-the-deeper-one"
+      }
+     },
+     {
+      "t": "Desktop/School/Old/map.png",
+      "g": "in",
+      "e": {
+       "out": "misses-the-deeper-one"
+      }
+     },
+     {
+      "t": "Documents/School/Home/cake.txt",
+      "g": "in",
+      "e": {
+       "out": "misses-the-deeper-one"
+      }
+     },
+     {
+      "t": "Pictures/Trips/School/dog.jpg",
+      "g": "in",
+      "e": {
+       "out": "misses-the-deeper-one"
+      }
+     },
+     {
+      "t": "Downloads/2025/School/list.txt",
+      "g": "in",
+      "e": {
+       "out": "misses-the-deeper-one"
+      }
+     },
+     {
+      "t": "Documents/School/Art/Clay/bowl.jpg",
+      "g": "in",
+      "e": {
+       "out": "misses-the-deeper-one"
+      }
+     },
+     {
+      "t": "Documents/school.txt",
+      "g": "out",
+      "e": {
+       "in": "name-taken-for-place"
+      }
+     },
+     {
+      "t": "Documents/Home/school.docx",
+      "g": "out",
+      "e": {
+       "in": "name-taken-for-place"
+      }
+     },
+     {
+      "t": "Pictures/school-trip.jpg",
+      "g": "out",
+      "e": {
+       "in": "name-taken-for-place"
+      }
+     },
+     {
+      "t": "Documents/Old School Songs/drum.mp3",
+      "g": "out",
+      "e": {
+       "in": "name-taken-for-place"
+      }
+     },
+     {
+      "t": "Downloads/school-map.pdf",
+      "g": "out",
+      "e": {
+       "in": "name-taken-for-place"
+      }
+     },
+     {
+      "t": "Documents/Home/Math/homework.docx",
+      "g": "out",
+      "e": {
+       "in": "name-taken-for-place"
+      }
+     },
+     {
+      "t": "Pictures/Schoolyard/tree.jpg",
+      "g": "out",
+      "e": {
+       "in": "name-taken-for-place"
+      }
+     },
+     {
+      "t": "Desktop/my-school.png",
+      "g": "out",
+      "e": {
+       "in": "name-taken-for-place"
+      }
+     },
+     {
+      "t": "Documents/History/essay.docx",
+      "g": "out",
+      "e": {
+       "in": "name-taken-for-place"
+      }
+     },
+     {
+      "t": "Music/school-choir.mp3",
+      "g": "out",
+      "e": {
+       "in": "name-taken-for-place"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-is-it-now",
+   "can": "after",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "now",
+    "items": [
+     {
+      "id": "move",
+      "show": "You move list.txt from the folder Home to the folder School.",
+      "a": "only in School",
+      "no": {
+       "in both folders": "move-taken-for-copy",
+       "in Home; School has a sign that leads to it": "move-taken-for-copy"
+      }
+     },
+     {
+      "id": "copy",
+      "show": "You copy list.txt from Home to School. Now there are two.",
+      "a": "it stays as it was",
+      "no": {
+       "it changes in the same way": "two-things-are-one",
+       "it is erased": "two-things-are-one"
+      }
+     },
+     {
+      "id": "bin",
+      "show": "On Windows this bin is called Recycle Bin, on a Mac Trash.",
+      "a": "in the bin, whole",
+      "no": {
+       "nowhere, it is gone for good": "erased-means-gone",
+       "still in its folder": "another-guess"
+      }
+     },
+     {
+      "id": "empty",
+      "show": "You had copied it to a USB drive last week.",
+      "a": "on the USB drive",
+      "no": {
+       "in the bin": "bin-keeps-everything",
+       "in the folder it came from, if you look": "another-guess"
+      }
+     },
+     {
+      "id": "folder",
+      "show": "Trip holds forty photos. You did not move them out first.",
+      "a": "they go along with it",
+      "no": {
+       "they stay": "another-guess",
+       "they move up to the folder above, all forty": "another-guess"
+      }
+     },
+     {
+      "id": "rename",
+      "show": "Trip holds forty photos.",
+      "a": "they are all in Lake",
+      "no": {
+       "they are lost, since their folder is gone": "erased-means-gone",
+       "each one is called Lake now": "name-taken-for-place"
+      }
+     },
+     {
+      "id": "path",
+      "show": "The path is: Documents/Garden/Plans/pond.pdf",
+      "a": "Plans",
+      "no": {
+       "Documents": "misses-the-deeper-one",
+       "pond.pdf": "name-taken-for-place"
+      }
+     },
+     {
+      "id": "save",
+      "show": "The computer has three hundred folders.",
+      "a": "search for bees",
+      "no": {
+       "open one folder after the other": "another-guess",
+       "write the letter again": "erased-means-gone"
+      }
+     },
+     {
+      "id": "usb",
+      "show": "You look into the Recycle Bin afterwards.",
+      "a": "that it may not be there",
+      "no": {
+       "that it is there": "bin-keeps-everything",
+       "that the USB drive keeps a hidden copy for you": "bin-keeps-everything"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-lost-file",
+   "can": "hunt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sys": "Windows",
+      "way": "click the search sign on the taskbar and type the name, or type it in the search box of a File Explorer window",
+      "where": "in a folder inside a folder in Documents"
+     },
+     {
+      "sys": "a Mac",
+      "way": "press Command and the space bar, or click the magnifying glass in the bar at the top if it is there, and type the name",
+      "where": "in Downloads"
+     },
+     {
+      "sys": "a Chromebook",
+      "way": "open Files and use the magnifying glass there",
+      "where": "in a new folder in Downloads"
+     },
+     {
+      "sys": "Windows or a Mac",
+      "way": "open the window for files and sort by date, newest on top",
+      "where": "in Pictures, although it is a text"
+     }
+    ]
+   },
+   "materials": "a computer with {sys} | a practice file called purple-turnip",
+   "setup": "while learner looks away, put the practice file {where}",
+   "ask": "first by thinking: learner looks in two folders and says why these | then with help from the computer: {way} | when it is found: read its path or the folders above it aloud | move it to where it should be | ask: how will you find it in a year?",
+   "watch": [
+    {
+     "see": "looks at the path, not only at the name",
+     "means": "may see the place as part of the file",
+     "next": "ask: which folder is just above it?"
+    },
+    {
+     "see": "opens it from the search and leaves it there",
+     "means": "found once, lost again",
+     "next": "ask: where is it now? show me the folder"
+    },
+    {
+     "see": "searches for a wrong spelling",
+     "means": "the search may be strict",
+     "next": "try only the first half of the name"
+    },
+    {
+     "see": "finds two",
+     "means": "there may be a copy",
+     "next": "look at the dates: which is the newer one?"
+    }
+   ],
+   "safety": "practice files only; do not move or erase files of the system or of others | a child uses only a machine and an account that a grown-up has allowed; a grown-up decides about settings"
+  },
+  {
+   "id": "walk-to-the-file",
+   "can": "walk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "route": "go into Animals, into Birds, take owl",
+      "path": "Animals/Birds/owl",
+      "trick": "there is also an owl in Animals/Toys"
+     },
+     {
+      "route": "go into Food, into Soups, take bean",
+      "path": "Food/Soups/bean",
+      "trick": "there is also a bean in Food/Garden"
+     },
+     {
+      "route": "go into Trips, into Lake, go back up, into Hill, take map",
+      "path": "Trips/Hill/map",
+      "trick": "there is also a map in Trips/Lake"
+     }
+    ]
+   },
+   "materials": "one big box or envelope and two small ones that fit inside | paper slips and a pencil",
+   "setup": "build with boxes: one big box for the first name, two small ones inside it | write the names on them | put the right slip in, and the trick slip: {trick}",
+   "ask": "read slowly: {route} | learner walks with a finger and takes one slip | learner writes the way as a path: {path} | then change parts: learner hides a slip and gives you only the path | do exactly what the path says, no more",
+   "watch": [
+    {
+     "see": "writes the names in the order from outside in",
+     "means": "may read a path as a way",
+     "next": "ask: which part is the thing itself?"
+    },
+    {
+     "see": "takes the other slip with the same name",
+     "means": "two files may have one name in two places",
+     "next": "ask: how does the path tell them apart?"
+    },
+    {
+     "see": "starts with the slip and goes outward",
+     "means": "some postal addresses go that way",
+     "next": "say: a path starts at the outside"
+    },
+    {
+     "see": "says: up means back to the bigger box",
+     "means": "has understood going up",
+     "next": "ask: how do you go up on your computer?"
+    }
+   ],
+   "safety": "paper slips and small boxes away from a child under 3 or one who puts things in the mouth"
+  },
+  {
+   "id": "gone-and-back",
+   "can": "back",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sys": "Windows",
+      "bin": "Recycle Bin on the desktop",
+      "back": "open it, right-click the file, Restore"
+     },
+     {
+      "sys": "a Mac",
+      "bin": "Trash in the Dock",
+      "back": "open it, choose the file, then File and Put Back"
+     },
+     {
+      "sys": "a Chromebook",
+      "bin": "Trash in Files, on the left",
+      "back": "open it, right-click the file, restore it"
+     }
+    ]
+   },
+   "materials": "a computer with {sys} | a practice file with one line in it, stored on the computer itself",
+   "setup": "the bin is here: {bin}",
+   "ask": "ask first: where will it be after you erase it? | learner erases the practice file | look in the folder, then in the bin | bring it back: {back} | ask: where did it go? is the line still in it? | ask: when would this not work?",
+   "watch": [
+    {
+     "see": "looks in the old folder after bringing it back",
+     "means": "knows that it returns to its place",
+     "next": "ask: and if the bin had been emptied?"
+    },
+    {
+     "see": "says: then the bin is a safe place to keep things",
+     "means": "a common habit",
+     "next": "say: some bins empty themselves, often after 30 days"
+    },
+    {
+     "see": "wants to empty the bin",
+     "means": "tidy, and final",
+     "next": "ask the owner; look at every name first"
+    },
+    {
+     "see": "finds other old files there",
+     "means": "likely",
+     "next": "leave them; they belong to the owner"
+    },
+    {
+     "see": "fears it",
+     "means": "good care",
+     "next": "say: this is a practice file; that is why we made it"
+    }
+   ],
+   "safety": "practice files only; nobody empties the bin of somebody else | a child uses only a machine and an account that a grown-up has allowed; a grown-up decides about settings"
+  }
+ ],
+ "left_out": {
+  "what a file is": "what-is-a-file",
+  "making folders": "what-is-a-folder",
+  "safety copies": "backup-and-data-protection"
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/windows/common-file-name-extensions-in-windows-da4a4430-8e76-89c5-59f7-1cdbbc75cb01",
+  "https://support.microsoft.com/en-us/windows/back-up-your-folders-with-onedrive-d61a7930-a6fb-4b95-b28a-6552e77c3057",
+  "https://support.apple.com/guide/mac-help/mchlp1093/mac",
+  "https://support.apple.com/guide/mac-help/mh26885/mac",
+  "https://support.google.com/chromebook/answer/1700055",
+  "https://learn.microsoft.com/en-us/answers/questions/5822948/how-to-recover-files-deleted-from-external-drive-d (opened; the answer there is made by a program, no page by Microsoft found)",
+  "https://works.bepress.com/asettle/41 (summary only)",
+  "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/find-your-files-and-apps-in-windows",
+  "https://support.apple.com/guide/mac-help/search-with-spotlight-mchlp1008/mac"
+ ]
+}

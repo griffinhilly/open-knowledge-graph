@@ -1,0 +1,17 @@
+{
+ "id": "sorting-by-attributes",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"The rule is actually size — all big ones are together and all small ones are together, regardless of color\"",
+   "new": "    - \"The rule is size: big ones in one group, small in the other\"",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"Objects can be sorted multiple ways; every clear attribute can be a valid sorting rule, and trying different rules builds understanding\"",
+   "new": "    - \"There are many ways: any clear feature can be a sorting rule\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

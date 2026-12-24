@@ -1,0 +1,317 @@
+{
+ "topic": "brushing-teeth",
+ "understand": {
+  "why": "germs in the mouth use sugar from food and make acid, which can make holes in teeth | brushing with fluoride toothpaste helps prevent this",
+  "when": "twice a day, about two minutes, one of them before bed",
+  "where": "outsides, insides and chewing tops of all teeth, at the back too",
+  "who": "child practices, a grown-up brushes too | children usually need help until about 8 (American Academy of Pediatrics)",
+  "paste": "a grown-up puts it on: a smear like a grain of rice under 3, a pea-sized amount from 3 to 6 | spit out, no rinsing with water after | tube kept out of reach",
+  "baby": "baby teeth matter: holes can hurt, and baby teeth keep space for the next ones"
+ },
+ "can": {
+  "do": {
+   "claim": "produce",
+   "does": "brushes some teeth, lets a grown-up do them all"
+  },
+  "sides": {
+   "claim": "transfer",
+   "does": "reaches every side of a tooth, not only the front"
+  },
+  "steps": {
+   "claim": "explain",
+   "does": "spots what went wrong in a toy's tooth brushing and puts it right"
+  },
+  "last": {
+   "claim": "produce",
+   "does": "stays with it while a song moves round the mouth"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "says why teeth are brushed"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "my-turn-your-turn",
+   "can": "do",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "start": [
+      "the back teeth on one side",
+      "the bottom teeth",
+      "the top teeth"
+     ],
+     "first": [
+      "your child brushes first, then you",
+      "you brush first, then your child"
+     ]
+    }
+   },
+   "materials": "child's own soft toothbrush with a small head | fluoride toothpaste, put on by adult: grain-of-rice smear under 3, pea-sized from 3 to 6",
+   "setup": "child sits or stands still, or lies with head in your lap | {first}",
+   "ask": "start with {start} | small gentle circles where teeth meet gums | you go over every tooth | sit up to spit, no rinse with water; if child cannot spit yet, tip the head down so the foam runs out | say which part is next",
+   "watch": [
+    {
+     "see": "moves the brush on the teeth",
+     "means": "practice of the hand | not yet a clean mouth",
+     "next": "your own turn is the one that cleans; go over every tooth"
+    },
+    {
+     "see": "chews or sucks the brush",
+     "means": "usual at the start",
+     "next": "guide the hand for three circles, and do your own turn"
+    },
+    {
+     "see": "scrubs hard",
+     "means": "may think harder is cleaner",
+     "next": "say: tickle the teeth; use fewer fingers on the handle"
+    },
+    {
+     "see": "will not open",
+     "means": "may be tired, sore or fed up",
+     "next": "let child brush your teeth in the air or a toy first; keep your turn short, still do it"
+    },
+    {
+     "see": "gums bleed often, a tooth hurts, or you see white, brown or dark spots",
+     "means": "a dentist can tell what it is",
+     "next": "call the dentist"
+    }
+   ],
+   "safety": "stay beside child the whole time | no walking, running, climbing or playing with a brush in the mouth | toothpaste out of reach; if child swallows a lot, call Poison Help 1-800-222-1222"
+  },
+  {
+   "id": "knuckle-teeth",
+   "can": "sides",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "spot": "on the backs of your fingers, low down near the hand",
+      "tooth": "outsides, down by the gums"
+     },
+     {
+      "spot": "on the palm side of your fingers",
+      "tooth": "insides, next to the tongue"
+     },
+     {
+      "spot": "on top, along the bent joints",
+      "tooth": "chewing tops"
+     },
+     {
+      "spot": "on the outer side of your little finger",
+      "tooth": "very last tooth at the back"
+     }
+    ]
+   },
+   "materials": "an old, clean toothbrush kept for play | a little washable paint | a cup of water to wet the brush | a cloth",
+   "setup": "hold one hand up, fingers together and bent at the middle joints, backs toward child: the fingers are teeth | dab a little paint {spot} | child looks away while you dab | try first that the wet brush takes the paint off",
+   "ask": "say: these teeth need a brush; get every side | when child says done, look together | the dab stands for the {tooth}",
+   "watch": [
+    {
+     "see": "looks on all sides and brushes the dab off",
+     "means": "may know that a tooth has more than one side",
+     "next": "ask: where is that place in your own mouth?"
+    },
+    {
+     "see": "brushes only the side that shows, and the dab is somewhere else",
+     "means": "the front is easiest to see",
+     "next": "turn your hand slowly; say: teeth have other sides too"
+    },
+    {
+     "see": "finds it only when shown",
+     "means": "learning where to look",
+     "next": "play again with the dab in the same place"
+    },
+    {
+     "see": "paints your whole arm",
+     "means": "fun",
+     "next": "laugh, wipe, stop here or start again"
+    }
+   ],
+   "safety": "this brush never goes in a mouth | paint away from eyes and mouth | wash hands after"
+  },
+  {
+   "id": "bear-gets-it-wrong",
+   "can": "steps",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "slip": "Bear brushes the front teeth and says: finished",
+      "fix": "all sides, the back teeth too"
+     },
+     {
+      "slip": "Bear skips about the room with the brush in its mouth",
+      "fix": "stand or sit still; a fall with a brush can hurt the mouth"
+     },
+     {
+      "slip": "Bear wants to squeeze a long stripe of toothpaste and eat it",
+      "fix": "a grown-up puts on a little; spit it out"
+     },
+     {
+      "slip": "Bear brushes, then eats a cookie in bed",
+      "fix": "eat first, brush last; or brush again after the cookie"
+     },
+     {
+      "slip": "Bear says: I did it this morning, so not tonight",
+      "fix": "morning and night"
+     }
+    ]
+   },
+   "materials": "a soft toy as Bear | a spoon or stick as Bear's pretend brush",
+   "setup": "act out: {slip}",
+   "ask": "ask: what would you tell Bear? | then Bear does it as child says | answer: {fix}",
+   "watch": [
+    {
+     "see": "tells or shows Bear a better way",
+     "means": "may know this step",
+     "next": "ask: why does it matter?"
+    },
+    {
+     "see": "laughs and copies Bear",
+     "means": "it is funny",
+     "next": "let Bear try again the right way; child joins in"
+    },
+    {
+     "see": "says it is wrong, not how to fix it",
+     "means": "noticed it",
+     "next": "ask: so what does Bear do instead?"
+    },
+    {
+     "see": "sees nothing wrong",
+     "means": "may not have met this rule",
+     "next": "tell it in one sentence; show it at the next real brushing"
+    }
+   ],
+   "safety": "pretend only: no real toothpaste; nothing goes in child's own mouth, no running with the spoon or stick"
+  },
+  {
+   "id": "song-round-the-mouth",
+   "can": "last",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "song": [
+      "a song your child picks, sung or hummed twice or more",
+      "music on a timer",
+      "your own counting in a funny voice"
+     ],
+     "stop": [
+      "bottom teeth, then top teeth",
+      "one side, then the other side",
+      "chewing tops, then outsides, then insides"
+     ]
+    }
+   },
+   "materials": "toothbrush, toothpaste put on by adult | {song}",
+   "setup": "set it to last about two minutes",
+   "ask": "brush while it goes on | call the change of place: {stop} | adult does or finishes the brushing",
+   "watch": [
+    {
+     "see": "goes on to the end",
+     "means": "the sound helps the time pass",
+     "next": "let child choose what to listen to next time"
+    },
+    {
+     "see": "stops early",
+     "means": "two minutes is long",
+     "next": "you do the rest; next time child does the first part only"
+    },
+    {
+     "see": "sings or counts along and forgets to brush",
+     "means": "the sound took over",
+     "next": "you make the sound, child brushes"
+    },
+    {
+     "see": "dances about",
+     "means": "needs to move",
+     "next": "dance first, then brush standing still"
+    }
+   ],
+   "safety": "stand or sit still while a brush is in the mouth | stay beside child"
+  },
+  {
+   "id": "they-fall-out-anyway",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "a grumpy toy",
+      "you, in a silly voice"
+     ]
+    },
+    "rows": [
+     {
+      "excuse": "these teeth fall out anyway",
+      "answer": "you need them now to eat and talk; a hole can hurt; they keep the place for the new ones"
+     },
+     {
+      "excuse": "I cannot see any dirt on them",
+      "answer": "germs are much too small to see"
+     },
+     {
+      "excuse": "I only ate a little",
+      "answer": "germs can use even a little food, and they build up again each day"
+     }
+    ]
+   },
+   "materials": "a toy, if a toy speaks",
+   "setup": "speaker: {who} | speaker says: why brush? {excuse}!",
+   "ask": "ask child: what do you say to that? | one answer: {answer}",
+   "watch": [
+    {
+     "see": "gives a reason, such as germs, holes or hurting",
+     "means": "links brushing to what it does",
+     "next": "ask: and what about the teeth at the back?"
+    },
+    {
+     "see": "says: because you say so",
+     "means": "knows it as a rule",
+     "next": "give one reason in one sentence"
+    },
+    {
+     "see": "says teeth will all fall out if not brushed",
+     "means": "may have been frightened by a picture or story",
+     "next": "say: brushing helps keep them well, and the dentist helps too"
+    },
+    {
+     "see": "agrees with the speaker",
+     "means": "a good argument",
+     "next": "say: here is what I think: {answer}"
+    }
+   ],
+   "safety": "no scary pictures of teeth | nobody is bad for having a cavity"
+  }
+ ],
+ "left_out": {
+  "pictures of bad teeth": "can frighten or shame; adds nothing the child can do",
+  "child brushing alone as proof": "a clean mouth needs an adult's turn",
+  "floss": "adult does it where two teeth touch; ask the dentist to show you",
+  "screen order-the-steps task": "shows knowing about it, not doing it"
+ }
+}

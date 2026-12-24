@@ -1,0 +1,316 @@
+{
+ "topic": "high-and-low-pitch",
+ "understand": {
+  "pitch": "pitch = how high or low a sound is, like a squeak or a deep hum",
+  "separate": "high does not mean loud | a high sound can be quiet, a low sound can be loud",
+  "words": "high and low are borrowed from space | nothing is really up or down in the ear, so the words need teaching",
+  "slide": "a voice can slide from low to high and back"
+ },
+ "can": {
+  "make": {
+   "claim": "produce",
+   "does": "moves own voice higher and lower on purpose"
+  },
+  "show": {
+   "claim": "recognize",
+   "does": "shows by ear whether a voice went high or low, with no body to copy"
+  },
+  "find": {
+   "claim": "recognize",
+   "does": "finds which of two tapped things sounds higher"
+  },
+  "split": {
+   "claim": "transfer",
+   "does": "keeps high and loud apart"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "tells which of two tones is higher or lower"
+  }
+ },
+ "errors": {
+  "picks-higher-always": {
+   "looks": "picks the higher sound even when asked for the lower",
+   "suggests": "may not know the word lower yet | does not show that your child cannot hear a difference",
+   "next": "say low while you both hum down low, in play"
+  },
+  "picks-lower-always": {
+   "looks": "picks the lower sound even when asked for the higher",
+   "suggests": "may not know the word higher yet | does not show that your child cannot hear a difference",
+   "next": "say high while you both squeak up high, in play"
+  },
+  "mixed-up": {
+   "looks": "picks the opposite of what was asked, again and again",
+   "suggests": "may hear the two sounds well and have the words higher and lower the wrong way round",
+   "next": "slide your voice up and down together and name each end"
+  },
+  "follows-the-loudness": {
+   "looks": "picks by loudness and not by pitch",
+   "suggests": "may be mixing up pitch and loudness",
+   "next": "hum one high note quietly, then loudly: still high"
+  }
+ },
+ "tasks": [
+  {
+   "id": "voice-slide",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "start": [
+      "start low and slide up",
+      "start high and slide down",
+      "go up and come back down"
+     ],
+     "draw": [
+      "with a finger in the air",
+      "with a crayon on paper",
+      "with a toy moved up and down a wall or chair"
+     ]
+    }
+   },
+   "materials": "your voices | whatever is used to show the slide {draw}",
+   "setup": "sit or stand together | take a breath first",
+   "ask": "adult slides voice on \"oo\": {start}, and shows it at the same time {draw} | child copies | then child leads the movement and adult voice follows it | then child does voice and movement together",
+   "watch": [
+    {
+     "see": "voice goes up and down with the movement",
+     "means": "may be steering own voice higher and lower",
+     "next": "smaller slides, or a zigzag"
+    },
+    {
+     "see": "voice gets louder, not higher",
+     "means": "loud and high may go together for now",
+     "next": "slide up in a whisper-quiet voice"
+    },
+    {
+     "see": "movement goes up, voice stays on one note",
+     "means": "may still be finding the high voice",
+     "next": "squeak like a tiny toy, then slide down from there"
+    },
+    {
+     "see": "moves, makes no sound",
+     "means": "may be listening, or shy with own voice",
+     "next": "adult sings, child stays the one who leads the movement"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "listen-and-show",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sound": [
+      "\"la\"",
+      "\"oo\"",
+      "a hum"
+     ]
+    },
+    "rows": [
+     {
+      "hi": "reach up tall",
+      "lo": "crouch down"
+     },
+     {
+      "hi": "put hands on your head",
+      "lo": "put hands on your knees"
+     },
+     {
+      "hi": "wave both hands",
+      "lo": "hug yourself"
+     }
+    ]
+   },
+   "materials": "your voice",
+   "setup": "practise face to face first: high = {hi}, low = {lo} | then adult stands behind child and keeps still, so ears do the work",
+   "ask": "adult sings {sound}, a big jump between high and low, both equally loud | mix the order, such as high, high, low, high, low | child does {hi} for high and {lo} for low | about six sounds, because one right answer can be luck | then swap: child sings, adult moves",
+   "watch": [
+    {
+     "see": "right with adult out of sight, most times",
+     "means": "may be hearing high and low",
+     "next": "make the jump between the notes smaller"
+    },
+    {
+     "see": "right face to face, unsure when adult is hidden",
+     "means": "may have been copying the body",
+     "next": "sing one sound, wait, then do the movement together"
+    },
+    {
+     "see": "does the same movement every time, or takes turns",
+     "means": "may be playing a pattern of own",
+     "next": "only two sounds, a very high one and a very low one"
+    },
+    {
+     "see": "wanders off or gets silly",
+     "means": "the listening part may be too long",
+     "next": "let child be the singer"
+    }
+   ],
+   "safety": "clear floor space | sing at talking loudness, not into an ear"
+  },
+  {
+   "id": "which-sings-higher",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "order": [
+      "the higher one",
+      "the lower one"
+     ]
+    },
+    "rows": [
+     {
+      "pair": "two matching glasses, one with a little water and one nearly full",
+      "answer": "when tapped, the glass with less water sounds higher",
+      "hold": "stand both on a folded cloth, and do not grip the sides"
+     },
+     {
+      "pair": "two matching mugs, one empty and one nearly full of cold water",
+      "answer": "when tapped, the empty mug sounds higher",
+      "hold": "stand both on a folded cloth, and do not grip the sides"
+     },
+     {
+      "pair": "a small pot lid and a big pot lid",
+      "answer": "the small lid usually sounds higher, but not always, so trust your own ears",
+      "hold": "hold up one lid at a time by its knob, so that it hangs free, also when your child taps"
+     }
+    ]
+   },
+   "materials": "{pair} | a teaspoon",
+   "setup": "adult tries both first, out of hearing of child, to be sure the difference is easy to hear | answer: {answer} | {hold} | tap both in the same way and equally softly",
+   "ask": "adult taps each one twice, slowly | child points to {order} | child taps both again to check | then mix them up and with eyes closed tap each one once: was {order} first or second?",
+   "watch": [
+    {
+     "see": "points to the right one, and again with eyes closed",
+     "means": "may be comparing by ear",
+     "next": "make the two more alike"
+    },
+    {
+     "see": "picks the big one or the full one as high",
+     "means": "may be judging by looks, or hear high as big or full",
+     "next": "eyes closed, and hum each sound together"
+    },
+    {
+     "see": "picks the one tapped harder",
+     "means": "loud and high may go together for now",
+     "next": "tap both very softly"
+    },
+    {
+     "see": "wants to tap, not to choose",
+     "means": "exploring the sound comes first",
+     "next": "let child tap for a while, name what you hear"
+    }
+   ],
+   "safety": "glass and mugs: adult holds and taps, or stay hand over hand | tap softly, away from ears | cold water only | wipe spills | pot lids cool"
+  },
+  {
+   "id": "quiet-high-loud-low",
+   "can": "split",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sound": [
+      "\"la\"",
+      "\"doo\"",
+      "\"moo\""
+     ],
+     "ask": [
+      "higher",
+      "lower"
+     ],
+     "a": [
+      "high and quiet"
+     ],
+     "b": [
+      "low and loud"
+     ]
+    },
+    "swap": [
+     "a",
+     "b"
+    ]
+   },
+   "materials": "voices",
+   "setup": "sit close, facing each other | loud means a strong singing voice, not a shout",
+   "ask": "adult sings {sound} {a}, waits, then {sound} {b} | ask child to copy only the {ask} one | the high one was the quiet one | then turn it round: high and loud, low and quiet, same question",
+   "watch": [
+    {
+     "see": "copies the right one both ways round",
+     "means": "may be keeping high and loud apart",
+     "next": "child makes the pair, adult chooses"
+    },
+    {
+     "see": "takes the loud one as the high one",
+     "means": "high and loud may go together for now",
+     "next": "one high note, quiet then loud: say high both times"
+    },
+    {
+     "see": "copies both",
+     "means": "the question may be too long, or copying is the fun",
+     "next": "one sound at a time: was that your high voice or your low voice?"
+    },
+    {
+     "see": "copies the loudness, not the pitch",
+     "means": "loudness is often easier to notice",
+     "next": "sing both at the same loudness, then try again"
+    }
+   ],
+   "safety": "no shouting near ears"
+  },
+  {
+   "id": "two-tones-far",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "soundPair",
+   "params": {
+    "by": "pitch",
+    "semitones": 12
+   },
+   "items": 8,
+   "note": "two sounds, one after the other, on a phone or tablet | loudness changes a little by chance and is not the clue | wrong answers may come from the words, the tapping or a tired moment | they do not show what your child can hear | play the card games first | keep the volume low, no earbuds | the two tones are far apart"
+  },
+  {
+   "id": "two-tones-closer",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "soundPair",
+   "params": {
+    "by": "pitch",
+    "semitones": 7
+   },
+   "items": 10,
+   "note": "two sounds, one after the other, on a phone or tablet | loudness changes a little by chance and is not the clue | wrong answers may come from the words, the tapping or a tired moment | they do not show what your child can hear | play the card games first | keep the volume low, no earbuds | the two tones are closer, so this is harder"
+  }
+ ],
+ "left_out": {
+  "mouse or bear picture": "shows a learned link between animal and sound, not hearing",
+  "very low tones on screen": "small phone speakers lose them",
+  "singing in tune": "not scored at this age",
+  "naming notes": "belongs with later music topics"
+ }
+}

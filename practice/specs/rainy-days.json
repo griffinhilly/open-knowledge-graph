@@ -1,0 +1,374 @@
+{
+ "topic": "rainy-days",
+ "understand": {
+  "what": "rain is water that falls from clouds in drops",
+  "grow": "tiny drops or bits of ice in a cloud join and grow until they are heavy enough to fall | most clouds bring no rain",
+  "kinds": "rain can be light or heavy, short or long",
+  "after": "rain soaks into soil, runs off hard ground, stands in puddles, and dries into the air",
+  "use": "plants, animals and people need the water rain brings",
+  "safe": "thunder means go indoors"
+ },
+ "can": {
+  "clues": {
+   "claim": "explain",
+   "does": "uses clues to tell that it rained earlier"
+  },
+  "kinds": {
+   "claim": "produce",
+   "does": "makes light, heavy and stopping rain, and hears the difference"
+  },
+  "catch": {
+   "claim": "transfer",
+   "does": "guesses which place gets more rain, then compares"
+  },
+  "cover": {
+   "claim": "explain",
+   "does": "finds out what keeps water off, and says how they know"
+  },
+  "puddle": {
+   "claim": "explain",
+   "does": "follows a puddle as it shrinks and thinks about where the water went"
+  },
+  "join": {
+   "claim": "explain",
+   "does": "shows small drops joining into one that runs down"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "did-it-rain",
+   "can": "clues",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "look": [
+      "the ground",
+      "leaves and grass",
+      "a bench, a step or a low wall"
+     ],
+     "when": [
+      "the first morning after rain in the night",
+      "soon after rain has stopped"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "{when}, go out together | do not say that it rained",
+   "ask": "ask: what happened out here while we were inside? how can you tell? | look at {look} | then: what else shows it? | possible clues: puddles, dark wet ground, drops, a fresh earthy smell",
+   "watch": [
+    {
+     "see": "finds one or more clues and says it rained",
+     "means": "may be working out what happened from what it left",
+     "next": "ask: was it a little rain or a lot? how can we tell?"
+    },
+    {
+     "see": "says somebody watered it",
+     "means": "a good idea, since that makes things wet too",
+     "next": "ask: would they have watered the roof and the street?"
+    },
+    {
+     "see": "says it is wet, no more",
+     "means": "has seen the clue",
+     "next": "ask: where could all this water have come from?"
+    },
+    {
+     "see": "goes straight to the puddles",
+     "means": "puddles are the best clue",
+     "next": "play first, then ask: how did this get here?"
+    }
+   ],
+   "safety": "thunder: stay indoors until 30 minutes after the last thunder, and do not use tap, bath or shower while it thunders | puddles: shallow and clean, adult within reach; never flood water, ditches or storm drains; none in streets or driveways | streets: hold hands | wet ground is slippery | wash hands after"
+  },
+  {
+   "id": "rain-on-the-table",
+   "can": "kinds",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "with": [
+      "fingertips on a table",
+      "hands on your knees",
+      "fingertips on an upturned plastic bowl"
+     ]
+    },
+    "rows": [
+     {
+      "story": "a light drizzle that turns into heavy rain, then stops",
+      "sound": "soft and few, then loud and many, then nothing"
+     },
+     {
+      "story": "a sudden heavy shower that fades away slowly",
+      "sound": "loud and many at once, then softer and fewer"
+     },
+     {
+      "story": "a few big drops, a gap, then steady rain",
+      "sound": "single loud taps, silence, then even tapping"
+     }
+    ]
+   },
+   "materials": "{with}",
+   "setup": "first listen to real rain if there is some | sit side by side",
+   "ask": "tell the weather slowly: {story} | child makes it with {with} | adult note: {sound} | then child tells or makes the rain and you follow",
+   "watch": [
+    {
+     "see": "changes how loud and how many",
+     "means": "may hear that rain comes in kinds",
+     "next": "ask: which kind would soak you fastest?"
+    },
+    {
+     "see": "gets louder but not quicker, or quicker but not louder",
+     "means": "two changes at once are hard",
+     "next": "do one: only a few drops, then many"
+    },
+    {
+     "see": "drums hard the whole time",
+     "means": "drumming is fun",
+     "next": "do the stop first: rain... and stop"
+    },
+    {
+     "see": "does not like the noise",
+     "means": "some children feel sound strongly",
+     "next": "make it with one finger, or in the air with no sound"
+    }
+   ],
+   "safety": "keep it gentle near ears"
+  },
+  {
+   "id": "two-cups-out",
+   "can": "catch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "long": [
+      "until the rain stops",
+      "for about an hour"
+     ]
+    },
+    "rows": [
+     {
+      "a": "out in the open",
+      "b": "under a bench or an outdoor table",
+      "usual": "the cup in the open gets more"
+     },
+     {
+      "a": "out in the open",
+      "b": "close under a thick, leafy bush",
+      "usual": "the cup in the open mostly gets more, though long rain drips through"
+     }
+    ]
+   },
+   "materials": "two clear plastic cups of the same shape | a few stones too big to swallow, to stop them tipping | the same number of stones in each",
+   "setup": "on a day with rain on the way and no thunder, stand one cup {a}, one {b} | leave them {long} | no rain today: adult pours from a watering can over both places",
+   "ask": "before ask: which cup will catch more? why? | after, stand them side by side: which has more? how can you tell? | usual result: {usual}",
+   "watch": [
+    {
+     "see": "guesses the open one, because rain falls from above",
+     "means": "may picture rain coming down from the sky",
+     "next": "ask: where could we put a cup to get none at all?"
+    },
+    {
+     "see": "guesses with no reason",
+     "means": "a guess is a start",
+     "next": "look up from each spot: what is over the cup?"
+    },
+    {
+     "see": "compares by looking at the water level",
+     "means": "a fair way, since the cups and stones match",
+     "next": "ask: how much more? show me with your fingers"
+    },
+    {
+     "see": "wants to drink it",
+     "means": "it looks clean",
+     "next": "say: rain can pick up germs and dirt; we give it to a plant"
+    }
+   ],
+   "safety": "thunder or lightning: stay indoors until 30 minutes after the last thunder | do not drink the water | empty both cups the same day; standing water is a drowning risk for small children | cups: not where people walk | bush: only one you know is safe; nothing from it in the mouth"
+  },
+  {
+   "id": "raincoat-test",
+   "can": "cover",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "toy": [
+      "two small toys that may get wet",
+      "two dry balls of tissue"
+     ]
+    },
+    "rows": [
+     {
+      "a": "a piece of kitchen foil",
+      "b": "a paper towel",
+      "good": "the foil"
+     },
+     {
+      "a": "a plastic lid from a tub",
+      "b": "a thin cotton cloth",
+      "good": "the lid"
+     },
+     {
+      "a": "a big smooth leaf, such as a cabbage leaf",
+      "b": "a paper napkin",
+      "good": "the leaf"
+     }
+    ],
+    "swap": [
+     "a",
+     "b"
+    ]
+   },
+   "materials": "{a} | {b} | {toy} | a tray | two small plastic tubs to turn upside down | a cup of water and a teaspoon",
+   "setup": "turn the tubs upside down on the tray and set one thing on each, above any water that runs off | cover one with {a}, the other with {b} | the covers lie flat and reach past the edges",
+   "ask": "ask: rain is coming. which one will stay dry? why? | child drips five teaspoons of rain on each cover, slowly | wait a minute, lift the covers and feel underneath | answer: {good} keeps water off better; the other lets it soak through",
+   "watch": [
+    {
+     "see": "guesses, tests, and says what happened",
+     "means": "is learning from the test",
+     "next": "ask: what else at home would make a good raincoat?"
+    },
+    {
+     "see": "chooses the thicker or prettier cover",
+     "means": "a sensible first idea",
+     "next": "test it, and let the feel decide"
+    },
+    {
+     "see": "pours it all at once",
+     "means": "pouring is fun",
+     "next": "dry the tray and start again with a spoon; water that runs in from the side spoils the test"
+    },
+    {
+     "see": "both are wet",
+     "means": "water may have run in at the edge",
+     "next": "use bigger covers and fewer spoonfuls"
+    }
+   ],
+   "safety": "adult tears the foil; edges can scratch | no plastic bags near faces | wipe up spills; empty the cup and tray after | small toys, tissue balls and foil bits: choking risk for a child under 3 or one who mouths things; toys too big to swallow, pick up every bit after"
+  },
+  {
+   "id": "ring-round-the-puddle",
+   "can": "puddle",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "back": [
+      "after an hour, and again later in the day",
+      "before lunch and after lunch"
+     ]
+    },
+    "rows": [
+     {
+      "ground": "a puddle on a path or playground after rain",
+      "mark": "chalk, or a ring of small sticks"
+     },
+     {
+      "ground": "a puddle you pour yourself on a dry path or balcony, about two cups of water",
+      "mark": "chalk, or a ring of string laid flat"
+     }
+    ]
+   },
+   "materials": "{mark}",
+   "setup": "away from cars and bikes | find or make {ground} | draw or lay a line round its edge | go back {back}",
+   "ask": "ask first: what will the puddle do? | when you come back ask: what is different? where do you think the water went? | adult note: some soaks into cracks and soil, some dries into the air; more rain makes it grow | a puddle in the shade or on a damp day changes slowly",
+   "watch": [
+    {
+     "see": "says it got smaller and the ring stayed",
+     "means": "is comparing two times",
+     "next": "draw a new ring; ask: where will the edge be next time?"
+    },
+    {
+     "see": "says the water has gone or disappeared",
+     "means": "how nearly every young child puts it | where it went cannot be seen",
+     "next": "say: some went into the ground and some into the air, in bits too small to see"
+    },
+    {
+     "see": "says the ground or the sun drank it",
+     "means": "a good picture of part of it",
+     "next": "ask: how could we test that? try one in the sun and one in the shade"
+    },
+    {
+     "see": "jumps in and splashes it away",
+     "means": "another way for a puddle to go",
+     "next": "ask: where is that water now? draw a new ring"
+    }
+   ],
+   "safety": "thunder: stay indoors until 30 minutes after the last thunder, and do not use tap, bath or shower while it thunders | puddle: shallow, adult within reach; never flood water, ditches or storm drains | no puddles in streets or driveways | string: pick it up after, never around the neck | bits of chalk: choking risk under 3 or if child mouths things | wash hands after | dry path in sun: test the ground with the back of your hand, it can burn | balcony: stay beside child, nothing to climb on near the rail"
+  },
+  {
+   "id": "drops-join-up",
+   "can": "join",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "tool": [
+      "a fingertip",
+      "a drinking straw used as a stick",
+      "the handle end of a spoon"
+     ],
+     "plate": [
+      "a plastic lid",
+      "a shiny plate",
+      "a piece of foil taped to a tray"
+     ]
+    }
+   },
+   "materials": "{plate} | a little water in a cup | {tool} | a towel",
+   "setup": "adult dips {tool} and dots many tiny drops on {plate}, lying flat",
+   "ask": "ask: can you push the little drops until they meet? what do they do? | then slowly tip {plate}: which ones run down first? why? | answer: drops join when they touch, and the big heavy ones run first | say: in a cloud, tiny drops join too until they are heavy enough to fall: rain",
+   "watch": [
+    {
+     "see": "says little ones made a big one, and it fell or ran",
+     "means": "may see why big drops come down",
+     "next": "ask: so why do some clouds bring no rain?"
+    },
+    {
+     "see": "pushes drops together for a long time",
+     "means": "is finding out how water behaves",
+     "next": "stay with that; tip the plate later"
+    },
+    {
+     "see": "says the cloud breaks open or has a tap",
+     "means": "a common picture",
+     "next": "say: no hole is needed; the drops get heavy and fall"
+    },
+    {
+     "see": "the drops spread flat and will not roll",
+     "means": "the surface is worn, or has soap on it",
+     "next": "rinse and dry it, or use foil"
+    }
+   ],
+   "safety": "straw: no poking near eyes, ears or nose | wipe up spills | plate: plastic, not glass or china"
+  }
+ ],
+ "left_out": {
+  "why it rains, as a right or wrong": "the cause is beyond a fair score at this age | shown as a model only",
+  "where the water goes, as a right or wrong": "drying into the air cannot be seen",
+  "which picture is rainy, on screen": "the page says the picture's name, which gives it away",
+  "choose umbrella or boots": "covered by what is weather",
+  "rainbows": "come only when sun and rain meet; never send a child to look toward the sun"
+ }
+}

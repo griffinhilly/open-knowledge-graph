@@ -1,0 +1,594 @@
+{
+ "topic": "one-point-perspective",
+ "understand": {
+  "when": "one point works when you look straight at a wall, down a hallway or down a street",
+  "point": "all edges that run straight away from you lead to one point on the horizon line",
+  "stay": "upright edges stay upright, and edges that run from left to right stay level",
+  "eye": "the horizon line is as high as your eyes: sit down and it comes down with you",
+  "boxes": "you see the top of a box that is below the line, and the bottom of one that is above it",
+  "gaps": "things of the same size get smaller far away, and the gaps between them shrink too"
+ },
+ "can": {
+  "edge": {
+   "claim": "recognize",
+   "does": "knows which way an edge goes in the drawing"
+  },
+  "eye": {
+   "claim": "explain",
+   "does": "tells from a drawing where the eyes were"
+  },
+  "find": {
+   "claim": "produce",
+   "does": "finds the point in a photo"
+  },
+  "box": {
+   "claim": "produce",
+   "does": "draws boxes below, above and beside the line"
+  },
+  "pose": {
+   "claim": "explain",
+   "does": "shows that the line goes with the eyes"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds and mends a wrong edge"
+  }
+ },
+ "errors": {
+  "sends-it-to-the-point": {
+   "looks": "lets an edge run to the point that should stay upright or level",
+   "suggests": "may think that every line goes there",
+   "next": "ask: walking along this edge, would you go away from you, up, or sideways?"
+  },
+  "keeps-it-flat": {
+   "looks": "lets an edge stay level or upright that runs away",
+   "suggests": "knows that the real edge is level",
+   "next": "hold a pencil along that edge in a photo"
+  },
+  "wrong-group": {
+   "looks": "mixes up upright and level",
+   "suggests": "may be a slip",
+   "next": "point along the edge with your arm"
+  },
+  "forgets-the-eye": {
+   "looks": "does not link the horizon with the height of the eyes",
+   "suggests": "may think of the horizon as a place far off only",
+   "next": "sit down and look: what is level with your eyes now?"
+  },
+  "sizes-only": {
+   "looks": "makes things smaller but forgets the rest",
+   "suggests": "one half of it is right",
+   "next": "look at a fence in a photo: what do the gaps do?"
+  },
+  "one-point-for-all": {
+   "looks": "uses the one point where it does not fit",
+   "suggests": "has a new tool and uses it everywhere",
+   "next": "ask: do you look at a wall or at a corner?"
+  }
+ },
+ "lines": {
+  "edge": "you look straight down a hallway. how do you draw this edge?",
+  "edge.p": "this edge runs straight away from you, so it leads to the point",
+  "edge.u": "this edge stands upright, and upright edges stay upright here",
+  "edge.l": "this edge runs from left to right in front of you, so it stays level",
+  "eye.box": "which side can you see besides the front?",
+  "eye.box.why": "below the line means below your eyes | so you look down on it",
+  "eye.lamp": "what do you see of it besides the front?",
+  "eye.lamp.why": "above the line means above your eyes | so you look up at it",
+  "eye.sit": "where is the horizon line now?",
+  "eye.sit.why": "it is always as high as your eyes | the point goes down with it",
+  "eye.posts": "how do you draw them?",
+  "eye.posts.why": "the gaps are lengths too, so they shrink like the posts",
+  "eye.ant": "where is the horizon line?",
+  "eye.ant.why": "the eyes of an ant are close to the floor | nearly everything stands above its line",
+  "eye.side": "which wall takes up more room on the paper?",
+  "eye.side.why": "the left wall has a long way from the edge of the paper to the point | you stand close to the right wall",
+  "eye.corner": "does one point do for both walls?",
+  "eye.corner.why": "the walls run in two directions | one point is for looking straight at a wall or down a street",
+  "eye.heads": "where are their eyes?",
+  "eye.heads.why": "their eyes are as high as yours, and that is where the line is | only their feet climb up the paper",
+  "eye.ladder": "where does the horizon line go on the paper, if you look down at the road?",
+  "eye.ladder.why": "the line is level with your eyes, and most things lie below it | so there is much ground and little sky"
+ },
+ "tasks": [
+  {
+   "id": "which-way-does-the-edge-go",
+   "can": "edge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "edge",
+    "groups": {
+     "p": "Runs to the vanishing point",
+     "u": "Goes straight up and down",
+     "l": "Goes level, left to right"
+    },
+    "items": [
+     {
+      "t": "Where the left wall meets the floor",
+      "g": "p",
+      "e": {
+       "u": "keeps-it-flat",
+       "l": "keeps-it-flat"
+      }
+     },
+     {
+      "t": "Where the right wall meets the ceiling",
+      "g": "p",
+      "e": {
+       "u": "keeps-it-flat",
+       "l": "keeps-it-flat"
+      }
+     },
+     {
+      "t": "The long edge of a narrow rug that leads down the hall",
+      "g": "p",
+      "e": {
+       "u": "keeps-it-flat",
+       "l": "keeps-it-flat"
+      }
+     },
+     {
+      "t": "The top of a door in the left wall",
+      "g": "p",
+      "e": {
+       "u": "keeps-it-flat",
+       "l": "keeps-it-flat"
+      }
+     },
+     {
+      "t": "A handrail along the right wall",
+      "g": "p",
+      "e": {
+       "u": "keeps-it-flat",
+       "l": "keeps-it-flat"
+      }
+     },
+     {
+      "t": "The bottom of a picture frame on the side wall",
+      "g": "p",
+      "e": {
+       "u": "keeps-it-flat",
+       "l": "keeps-it-flat"
+      }
+     },
+     {
+      "t": "The crack between two boards that lead to the far end",
+      "g": "p",
+      "e": {
+       "u": "keeps-it-flat",
+       "l": "keeps-it-flat"
+      }
+     },
+     {
+      "t": "The corner where the left wall meets the end wall",
+      "g": "u",
+      "e": {
+       "p": "sends-it-to-the-point",
+       "l": "wrong-group"
+      }
+     },
+     {
+      "t": "The side of a door in the left wall",
+      "g": "u",
+      "e": {
+       "p": "sends-it-to-the-point",
+       "l": "wrong-group"
+      }
+     },
+     {
+      "t": "The side of the door in the end wall",
+      "g": "u",
+      "e": {
+       "p": "sends-it-to-the-point",
+       "l": "wrong-group"
+      }
+     },
+     {
+      "t": "The side of a picture frame on the right wall",
+      "g": "u",
+      "e": {
+       "p": "sends-it-to-the-point",
+       "l": "wrong-group"
+      }
+     },
+     {
+      "t": "A cord with a lamp hanging from the ceiling",
+      "g": "u",
+      "e": {
+       "p": "sends-it-to-the-point",
+       "l": "wrong-group"
+      }
+     },
+     {
+      "t": "The front edge of a tall cupboard, from floor to top",
+      "g": "u",
+      "e": {
+       "p": "sends-it-to-the-point",
+       "l": "wrong-group"
+      }
+     },
+     {
+      "t": "The leg of a small table",
+      "g": "u",
+      "e": {
+       "p": "sends-it-to-the-point",
+       "l": "wrong-group"
+      }
+     },
+     {
+      "t": "Where the end wall meets the floor",
+      "g": "l",
+      "e": {
+       "p": "sends-it-to-the-point",
+       "u": "wrong-group"
+      }
+     },
+     {
+      "t": "Where the end wall meets the ceiling",
+      "g": "l",
+      "e": {
+       "p": "sends-it-to-the-point",
+       "u": "wrong-group"
+      }
+     },
+     {
+      "t": "The top of the door in the end wall",
+      "g": "l",
+      "e": {
+       "p": "sends-it-to-the-point",
+       "u": "wrong-group"
+      }
+     },
+     {
+      "t": "The near, short edge of a narrow rug",
+      "g": "l",
+      "e": {
+       "p": "sends-it-to-the-point",
+       "u": "wrong-group"
+      }
+     },
+     {
+      "t": "The sill of the window in the end wall",
+      "g": "l",
+      "e": {
+       "p": "sends-it-to-the-point",
+       "u": "wrong-group"
+      }
+     },
+     {
+      "t": "The front edge of a step that you will walk up",
+      "g": "l",
+      "e": {
+       "p": "sends-it-to-the-point",
+       "u": "wrong-group"
+      }
+     },
+     {
+      "t": "A curtain rod across the end wall",
+      "g": "l",
+      "e": {
+       "p": "sends-it-to-the-point",
+       "u": "wrong-group"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-are-the-eyes",
+   "can": "eye",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "eye",
+    "items": [
+     {
+      "id": "box",
+      "show": "In a drawing, a box lies below the horizon line.",
+      "a": "Its top",
+      "no": {
+       "Its bottom, because it lies so low down": "forgets-the-eye",
+       "Neither its top nor its bottom": "forgets-the-eye"
+      }
+     },
+     {
+      "id": "lamp",
+      "show": "A square lamp hangs from the ceiling, above the horizon line.",
+      "a": "Its underside",
+      "no": {
+       "Its top, as with every other box": "forgets-the-eye",
+       "Nothing": "forgets-the-eye"
+      }
+     },
+     {
+      "id": "sit",
+      "show": "You sit down on the floor of the hallway.",
+      "a": "Lower on the end wall",
+      "no": {
+       "Higher, because everything looks bigger from below": "forgets-the-eye",
+       "Where it was": "forgets-the-eye"
+      }
+     },
+     {
+      "id": "posts",
+      "show": "Fence posts of the same size lead away from you.",
+      "a": "Smaller and smaller, and closer together",
+      "no": {
+       "Smaller, with equal gaps": "sizes-only",
+       "All alike": "keeps-it-flat"
+      }
+     },
+     {
+      "id": "ant",
+      "show": "A drawing shows a room as an ant on the floor sees it.",
+      "a": "Very low, near the floor",
+      "no": {
+       "High up, close to the ceiling of the room": "forgets-the-eye",
+       "In the middle, as always": "forgets-the-eye"
+      }
+     },
+     {
+      "id": "side",
+      "show": "In a hallway drawing the point sits far over to the right.",
+      "a": "The left one",
+      "no": {
+       "The right one, because the point is on that side": "forgets-the-eye",
+       "Both the same": "one-point-for-all"
+      }
+     },
+     {
+      "id": "corner",
+      "show": "You stand at a street corner. The edge of a house points right at you. Its two walls run off left and right.",
+      "a": "No, each wall needs its own",
+      "no": {
+       "Yes, one is enough": "one-point-for-all",
+       "Yes, in the middle": "one-point-for-all"
+      }
+     },
+     {
+      "id": "heads",
+      "show": "On flat ground you draw grown-ups as tall as you, some near, some far. You stand.",
+      "a": "All on the horizon line",
+      "no": {
+       "Lower and lower on the paper, the farther away they are": "sizes-only",
+       "Higher and higher": "sizes-only"
+      }
+     },
+     {
+      "id": "ladder",
+      "show": "You draw a road from high up, out of a tower window.",
+      "a": "High up, or even off the paper",
+      "no": {
+       "At the bottom, by the road": "forgets-the-eye",
+       "Onto the road itself": "forgets-the-eye"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-do-the-edges-meet",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "picture": "a hallway or a long room",
+      "edges": "floor and wall, ceiling and wall, tops of doors"
+     },
+     {
+      "picture": "a street, photographed from the middle",
+      "edges": "curbs, rows of windows, roof edges"
+     },
+     {
+      "picture": "a store aisle",
+      "edges": "the edges of the shelves, high ones and low ones"
+     }
+    ]
+   },
+   "materials": "a printed photo of {picture}, taken straight ahead, or a page from a magazine | a ruler, a pen | a sheet of paper under it, bigger than the photo",
+   "setup": "tape the photo onto the bigger sheet | look for edges that lead away from you: {edges}",
+   "ask": "bet: put a dot where you think they will meet | lay the ruler along one edge and draw on, far across the photo; then the next one | where do most lines cross? how far off was the bet? | draw a level line through the crossing: that is as high as the camera | ask: what lies above it, what below? was the camera held high or low? | ask: which edges do not go to the point at all?",
+   "watch": [
+    {
+     "see": "lines from above fall, lines from below rise",
+     "means": "sees that both lead to one place",
+     "next": "ask: and an edge exactly as high as the camera?"
+    },
+    {
+     "see": "the lines miss each other a little",
+     "means": "thick pen, short edges, a wide lens that bends",
+     "next": "take the longest edges; a small patch is good enough"
+    },
+    {
+     "see": "two crossings far apart",
+     "means": "the photo was taken at an angle",
+     "next": "that is another kind; choose one taken straight ahead"
+    },
+    {
+     "see": "takes an upright edge too",
+     "means": "every line looks the same now",
+     "next": "ask: would you walk away along it?"
+    }
+   ],
+   "safety": "photos from print or from a grown-up’s camera; nobody stands in a street or on railroad tracks to take one | pencils and pens: point down when walking about"
+  },
+  {
+   "id": "three-boxes-one-point",
+   "can": "box",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "extra": "make the box below into a treasure chest, the one above into a hanging lamp"
+     },
+     {
+      "extra": "move the point close to the right edge of the paper and draw three boxes again: what changes?"
+     },
+     {
+      "extra": "make the box below long, like a bus, by going farther back along the same lines"
+     }
+    ]
+   },
+   "materials": "paper, a ruler, a sharp pencil, an eraser",
+   "setup": "your child draws a level line across the sheet and a dot on it | three small squares, all to one side of the dot, none over or under it: one below the line, one above it, one that the line runs through",
+   "ask": "from each corner, a light line to the dot, but none that runs through the square | choose how far back the box goes; draw the back edges between the light lines, upright and level like the front; the box on the line needs only an upright one | darken the box, rub out the rest | ask of each: do you see its top, its bottom, or neither? why? | then: {extra}",
+   "watch": [
+    {
+     "see": "the back edges stay level and upright",
+     "means": "knows what goes to the point and what does not",
+     "next": "ask: how would you put a door on the side of the box?"
+    },
+    {
+     "see": "the back edges slant",
+     "means": "draws them by feeling",
+     "next": "ask: which front edge is this one the twin of?"
+    },
+    {
+     "see": "draws lines through the front",
+     "means": "like a box of glass; also right",
+     "next": "dot the hidden ones"
+    },
+    {
+     "see": "the box on the line shows one side, but no top and no bottom",
+     "means": "just as it should",
+     "next": "ask: how high is it, compared with your eyes?"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | small eraser: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "sit-down-and-look-again",
+   "can": "pose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "a hallway with a closed door at the end",
+      "find": "something on the end wall just as high as your eyes: a light switch, a picture, a mark on the door"
+     },
+     {
+      "place": "a kitchen with a table and shelves",
+      "find": "a shelf of which you see neither the top nor the underside: that one is as high as your eyes"
+     }
+    ]
+   },
+   "materials": "paper with two frames | a pencil | bits of masking tape",
+   "setup": "clear the floor in {place}; your child stands at one end",
+   "ask": "say: look straight ahead, chin level. find {find} | you put a bit of tape there | then your child sits on the floor and looks straight ahead again: where does the tape go now? | draw both quickly: standing in frame one, sitting in frame two; first the level line at eye height, then the edges that lead away | ask: what do you see in one drawing and not in the other? table top, underside, tops of heads? | ask: how does a baby on the floor see this room? how does a bird?",
+   "watch": [
+    {
+     "see": "the line moves down when sitting",
+     "means": "links line and eyes",
+     "next": "ask: what would the line do if you grew all night?"
+    },
+    {
+     "see": "looks down instead of straight ahead",
+     "means": "the head tips",
+     "next": "a book held level at the nose helps"
+    },
+    {
+     "see": "draws both frames the same",
+     "means": "draws the room it knows",
+     "next": "ask: can you see the top of the table from here? look"
+    },
+    {
+     "see": "the table top turns into a thin strip",
+     "means": "really seen",
+     "next": "ask: when would it vanish?"
+    }
+   ],
+   "safety": "feet on the floor, no chair, no ladder: you put up the high tape | door closed, so that nobody bumps into your child on the floor | stove off | pencils and pens: point down when walking about"
+  },
+  {
+   "id": "the-street-with-a-mistake",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "wrong": "the tops of the windows on the left house are level and do not lead to the point",
+      "cure": "lay the ruler from the point along the top of the first window"
+     },
+     {
+      "wrong": "the street lamps get smaller, but all the gaps are the same",
+      "cure": "the gaps shrink too, faster at first"
+     },
+     {
+      "wrong": "one door in the side wall leans toward the point",
+      "cure": "its sides are upright; only its top leads to the point"
+     },
+     {
+      "wrong": "a man far away has his feet as low on the paper as a woman close by",
+      "cure": "both stand on the same flat road, so the feet of the far man are higher on the paper, closer to the line"
+     }
+    ]
+   },
+   "materials": "paper, a ruler, two colors of pencil",
+   "setup": "you draw a quick street with a level line, a point, a road and houses on both sides | put in one mistake on purpose: {wrong}",
+   "ask": "say: something is odd here. what? | your child points first, then tests with the ruler, then mends it in the other color | for you: {cure} | ask: how did you see it: with your eyes first or with the ruler? | then your child draws a street with one mistake for you | ask: could an artist do it wrong on purpose? why?",
+   "watch": [
+    {
+     "see": "names what the edge should do",
+     "means": "has the reason",
+     "next": "ask: which other edges must do the same?"
+    },
+    {
+     "see": "finds another mistake, one that you did not plan",
+     "means": "likely, in a quick drawing",
+     "next": "thank them and mend it too"
+    },
+    {
+     "see": "feels that it is odd but cannot say where",
+     "means": "the eye is ahead of the words",
+     "next": "cover half of the street, then the other half"
+    },
+    {
+     "see": "says it is no mistake, it is a funny house",
+     "means": "possible in art",
+     "next": "say: right; and if it should look real?"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "drawing a corner with two points": "linear-perspective-1-and-2-point",
+  "tracing a view on a window pane": "glass and height; a photo does the same job"
+ },
+ "sources": [
+  "https://human.libretexts.org/Bookshelves/Art/Studio_Arts/Drawing_Perspectives_II_(Kennedy)/04%3A_Linear_Perspective/4.05%3A_Drawing_Interior_Spaces_and_Simple_Structures",
+  "https://www.clevelandart.org/perspective",
+  "https://www.math.miami.edu/~ltsai/pdfs/FrantzCrannell-Perspective-Lesson3.pdf (summary only)",
+  "https://www.frontiersin.org/articles/10.3389/fpsyg.2022.968918/full"
+ ]
+}

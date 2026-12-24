@@ -28,40 +28,49 @@ status: draft
 # Beginning, Middle, and End
 
 ## Core Idea
-Every story has three parts: a beginning that introduces the characters and what is happening, a middle where something important or exciting takes place, and an end where things get resolved. Even the simplest stories follow this pattern. Knowing that stories have these parts helps you follow along and understand what is happening.
+Many stories have a beginning, a middle and an end. In the beginning we meet someone and find out what they want or what is wrong. In the middle something happens, or they try something. At the end we find out how it turned out. The parts are joined, so that one thing leads to the next. Not every story or picture book is built this way. Looking for these parts can help you follow a story and tell it to someone.
 
 ## How It's Best Learned
-After hearing a short story, hold up three fingers and name what happened at the beginning, in the middle, and at the end. Draw three pictures to show each part. Practice with very simple stories first, then try with longer ones.
+Start by acting. Tell a three-sentence story with a toy and two things from the house, then let your child do it with the same things. Choose stories where one thing makes the next thing happen.
+
+Next, ask in plain words: "What was wrong at the start? What happened then? How did it turn out?" The words beginning, middle and end can come later, once your child can show or tell the story.
+
+Then ask why the end happened. Draw the three parts, one picture each, or hold up a finger for each part. Later, try it with a picture book your child knows well, then a new one.
+
+If your child tells only the end, ask what happened first. If they talk about their own life, listen, then ask, "And in the story?" If they are stuck, go back to two parts, what was wrong and how it ended, using toys. Putting picture cards in order is hard for many three-year-olds, so leave cards for later.
 
 ## Common Misconceptions
-- Thinking the beginning is just the first page; the beginning is everything that sets up the story before the main problem or event.
-- Believing the end always means "happily ever after"; some stories have surprising or thoughtful endings.
-- Assuming the three parts are always the same length; in many stories the middle is the longest part.
+- Your child tells only the end or the most exciting bit. That part sticks best. Ask what was wrong at the start.
+- Your child tells it as "and then, and then." They have the order. Ask what made that happen.
+- Your child talks about each picture as if it were alone. Ask how we got from this one to the next.
+- Your child thinks the beginning is page one. The beginning can last several pages, so find together the place where things change.
+- Your child is puzzled or upset by an end that is not happy. Say that endings can be sad, funny or a surprise, and ask how they would end it.
+- Your child cannot find three parts in a book. They may be right, because some books are lists, songs or a walk through a day.
 
 ## Questions
 
 ```yaml
 - question: "What does the beginning of a story do?"
   type: multiple-choice
-  options: ["It tells you where the story ends", "It introduces the characters and sets up what is happening", "It shows the most exciting part", "It is just one sentence"]
+  options: ["It tells you how the story will end", "It shows who is in it and what is going on", "It shows the most exciting part of all", "It is just one sentence"]
   answer: 1
-  explanation: "The beginning tells you who is in the story and what is going on before anything important happens."
+  explanation: "The beginning tells who is in the story and what they want or what is wrong."
 
 - question: "The beginning of a story is always just the first page of the book."
   type: true-false
   answer: false
-  explanation: "The beginning can be more than one page. It is everything that sets up the story before the main problem or adventure starts."
+  explanation: "The beginning can last several pages. It is where we meet someone and find out what they want or what is wrong."
 
 - question: "Tell me about the beginning, middle, and end of a story you know. What happens in each part?"
   type: short-answer
-  answer: "Example: Beginning: A bunny wakes up. Middle: The bunny has an adventure. End: The bunny goes home."
-  explanation: "A good answer shows understanding that stories have three parts with different things happening in each."
+  answer: "Example: Beginning: A bunny cannot find her hat. Middle: She looks everywhere and sees a bird sitting in it. End: She lets the bird keep it and wears a leaf."
+  explanation: "A good answer tells how the story starts, what happens and how it turns out, in that order. The parts go together. Your own words are fine, and so is acting it out."
 
 - question: "In most stories, which part is usually the longest?"
   type: multiple-choice
   options: ["The beginning", "The middle", "The end", "They are all the same length"]
   answer: 1
-  explanation: "The middle is usually the longest and most exciting part where the main adventure or problem happens."
+  explanation: "The middle is often the longest part: things happen, or someone tries to get what they want or put the trouble right."
 
 - question: "All stories end with 'happily ever after' or a happy ending."
   type: true-false
@@ -71,10 +80,10 @@ After hearing a short story, hold up three fingers and name what happened at the
 
 ## Explainer
 
-Every story you hear has three **parts**: a beginning, a **middle**, and an **end**. Think of it like three chapters of what happens. The **beginning** is where you meet the characters and find out what is going on. Maybe it introduces a little girl, a talking cat, or a magical forest. The beginning sets up the story and makes you curious about what will happen next.
+Many stories have three **parts**: a beginning, a **middle** and an **end**. Some books are different. A counting book or a song may not have them. The **beginning** is where you meet the characters and find out what is going on. Maybe it introduces a little girl, a talking cat, or a magical forest. The beginning sets up the story and makes you curious about what will happen next.
 
-The **middle** is usually the longest and most exciting part. This is where something important or interesting happens. There might be an adventure, a problem to solve, or something surprising. The middle is where you really wonder, "What will happen next? How will the character get out of this?" The middle keeps you hooked on the story.
+The **middle** is usually the longest and most exciting part. This is where something important or interesting happens. In the middle there may be an adventure, a surprise, or someone trying to solve the problem from the beginning. The middle is where you really wonder, "What will happen next? How will the character get out of this?" The middle keeps you hooked on the story.
 
-The **end** is where things come to a finish. The problem gets solved, the adventure is over, or you find out what happened to the characters. Some stories end happily, some end with a surprise twist, and some have thoughtful or quiet endings. The end brings all the pieces together and finishes the story.
+The **end** is where things come to a finish. The problem gets solved, the adventure is over, or you find out what happened to the characters. Some stories end happily, some end with a surprise twist, and some have thoughtful or quiet endings. The end is where the story stops. Sometimes it leaves you with something to wonder about.
 
-Here is a helpful trick: after you hear a story, hold up three fingers and tell what happened in each part. **Beginning**: This introduces the main character. **Middle**: Something exciting happens. **End**: Here is how it turned out. Once you practice doing this with short, simple stories, you will get really good at spotting all three parts in longer stories too!
+Here is a way to try it: hold up three fingers after a short story. First finger, **beginning**: a duck wanted to see over a wall. Second finger, **middle**: she tried to jump, but the wall was too high, so a friend let her stand on his back. Third finger, **end**: she saw a whole garden on the other side. Now try with a story you know. You can use toys or draw it too.

@@ -18,42 +18,66 @@ status: validated
 # Using a Microscope
 
 ## Core Idea
-A microscope is a tool that magnifies objects too small to see with the naked eye, allowing scientists to observe cells, microorganisms, and tiny structures. A compound light microscope — the type used in most classrooms — uses two sets of lenses (the eyepiece and the objective) to magnify an image. Students need to learn how to focus, adjust magnification, prepare slides, and handle the instrument carefully. Mastering the microscope is essential for studying cells and microorganisms firsthand.
+A microscope is a tool that magnifies objects too small to see with the naked eye, allowing scientists to observe cells, microorganisms, and tiny structures. A compound light microscope — the type used in most classrooms — uses two sets of lenses (the eyepiece and the objective) to magnify an image. To use it you learn to focus, to change lenses, to make a slide and to handle it with care. Then you can see cells and tiny living things yourself.
 
 ## How It's Best Learned
-Hands-on practice is the only real way to learn microscopy. Start with familiar objects (newspaper print, thread, hair) so students can connect what they see magnified to what they already know at normal size. Then progress to prepared biological slides (onion skin, cheek cells, pond water). Teach focusing technique explicitly: always start at the lowest magnification and focus upward. Pair practice with labeled diagrams of microscope parts. Emphasize that what you see under the microscope is flipped and inverted — moving the slide right makes the image move left.
+1. No microscope? Start with a magnifying glass or a phone camera on cloth, salt or a printed picture. Draw what you see.
+2. With a microscope, put it on a steady table. Carry it with one hand on the arm and one under the base. Start with the weakest lens.
+3. Lay a printed letter e on the stage. Look from the side and bring lens and slide close, without touching. Then look in and turn so that they move apart until it is sharp.
+4. Move the slide right. The picture goes left, and the e is upside down.
+5. Put the thing in the middle, then turn to the next lens. From now on use only the small knob.
+6. Then try thin things: a hair, or onion skin in a drop of water. A grown-up cuts the onion, and you peel off the thin skin. Never take blood: look at a bought slide or a photo.
+
+With a microscope that has a mirror, never catch sunlight with it, and use a lamp. Never look at the sun through any lens. Glass slides and cover slips cut, so an adult handles them and any blade. Use stains only with an adult. Keep a magnifying glass out of the sun, also when put away, since it can start a fire. Keep grains away from a child under 3 or one who mouths things. Wash your hands after pond water.
+
+Stuck, with nothing to see? Is the lamp on? Is it the weakest lens? Is the thing in the middle? Start again from there.
 
 ## Common Misconceptions
-- Thinking higher magnification always gives a better view — higher magnification narrows the field of view and can make focusing harder.
-- Not realizing the image is inverted — students are confused when the object moves the "wrong" direction.
-- Believing the microscope makes things brighter — it magnifies, and adequate light must be supplied separately.
+- "Stronger is better." You see a smaller piece, darker, and it is harder to find.
+- "The picture moves the wrong way." The lenses turn it, so push the slide the way you do not expect.
+- "A stronger lens gives more light." It gives less, so open the light wider.
+- "There are black rings or hairs." These are often your own eyelashes. Move your eye back a little.
+- "A round thing with a thick dark edge is a cell." It is mostly an air bubble.
+- "Anything can go under it." Light must pass through, so the thing must be thin.
 
 ## Questions
 
 ```yaml
-- question: "When using a compound microscope, you should always begin focusing at which magnification?"
+- question: "Which lens do you start with?"
   type: multiple-choice
-  options: ["The highest available", "Medium (10x objective)", "The lowest available", "It does not matter"]
+  options: ["The strongest one", "The middle one", "The weakest one", "Any one will do"]
   answer: 2
-  explanation: "Always start at the lowest magnification. This gives the widest field of view, making it easiest to find and center your specimen. Once the image is focused at low power, you can switch to higher magnification for a closer look. Starting at high magnification makes it very hard to find anything because the field of view is tiny."
+  explanation: "It shows the largest piece, so you find and center the thing. It also leaves the most room above the slide, so that nothing breaks. Then change to a stronger lens."
 
-- question: "A compound microscope uses only one lens to magnify objects."
+- question: "A school microscope makes things look bigger with only one lens."
   type: true-false
   answer: false
-  explanation: "A compound microscope uses two sets of lenses — the eyepiece lens and the objective lens — working together. 'Compound' means the magnification of both lenses is multiplied. For example, a 10x eyepiece with a 40x objective gives 400x total magnification."
+  explanation: "It uses two sets of lenses, one after the other. One is near your eye, the eyepiece. The other is near the slide. A microscope of this kind is called a compound microscope."
 
-- question: "If a microscope's eyepiece is 10x and the objective lens is 40x, what is the total magnification?"
+- question: "The eyepiece makes things look 10 times bigger. The lens near the slide makes them look 40 times bigger. How many times bigger do they look in all?"
   type: short-answer
-  answer: "400x. You multiply the eyepiece magnification (10x) by the objective magnification (40x) to get the total: 10 × 40 = 400x."
-  explanation: "Total magnification is always the product of the two lens magnifications, not the sum. This is because each lens magnifies the image produced by the other, so the effects multiply."
+  answer: "400 times: 10 times 40."
+  explanation: "The first lens makes a bigger picture. The eyepiece makes that picture bigger again. So you multiply, you do not add. Adding would give 50."
 ```
 
 ## Explainer
 
-A microscope is one of the most important tools in biology. Cells are far too small to see with your eyes alone — most are between 10 and 100 micrometers across, which is thinner than a human hair. The compound light microscope solves this problem by using lenses to bend light and magnify the image of a tiny object so you can study its details.
+Most cells are too small to see with your eyes alone. A microscope bends light with lenses and makes things look bigger.
 
-The microscope has several key parts. The eyepiece (or ocular lens) is where you look — it typically magnifies 10 times (10x). Below it, the objective lenses are mounted on a rotating nosepiece. Most school microscopes have three objectives: low power (4x), medium power (10x), and high power (40x). To find the total magnification, multiply the eyepiece power by the objective power. With the 40x objective and a 10x eyepiece, you are seeing the specimen at 400 times its actual size. The stage is the flat platform where you place your slide, and the light source (a mirror or built-in lamp) shines light up through the specimen so you can see it.
+Follow the light. It starts at a lamp below, or at a mirror that sends lamp light up. It goes through a hole in a flat table called the stage. There the slide, a thin strip of glass, lies clipped. Next comes a lens near the slide. Most microscopes have about three to turn to. Last comes the eyepiece, where you look.
 
-Proper technique matters. Always start with the lowest-power objective and use the coarse focus knob to bring the image into view. Once focused at low power, switch to a higher objective and use only the fine focus knob — small, gentle turns. Starting at high power is a common mistake because the field of view is so narrow that finding your specimen is like searching for a needle in a haystack. Another surprise: the image under the microscope is flipped. If you move your slide to the right, the image moves left. This takes practice to get used to, but it becomes second nature.
+To find how much bigger, multiply. An eyepiece of 10 with a lens of 4 gives 40 times. With a lens of 10 it gives 100 times.
 
-Preparing a slide properly also affects what you see. Biological specimens are often thin and nearly transparent, so scientists use stains — colored dyes like iodine or methylene blue — to make cell structures visible. A cover slip placed over the specimen flattens it and reduces air bubbles that can distort the image. Good microscope skills open up an entire hidden world: the interior of a leaf, the shape of blood cells, the movement of single-celled organisms in pond water. Once you can use a microscope confidently, you can investigate living things at a level that was invisible to every human before the 1600s.
+A stronger lens shows a smaller part of the slide. Ten cells may become two huge ones. The picture gets darker, so give more light. A thing near the edge drops out of the picture. That is why you put it in the middle before you change the lens.
+
+The big knob moves far, so use it only with the weakest lens. With a strong lens, use the small knob. The big one could crack the slide or scratch the lens.
+
+In most school microscopes the picture is turned round. Left and right change places, and so do top and bottom.
+
+The thing must be very thin, or it looks black. Add a drop of water. Let a thin cover glass down slowly, one edge first. That pushes the air out, so fewer bubbles stay under the glass.
+
+Many cells are almost clear. A stain, such as iodine or methylene blue, makes their parts show.
+
+Never turn a mirror to the sun. It can harm your eye for good. Slides and cover glasses can break and cut, so a grown-up handles them. Use stains only with a grown-up, with gloves and eye protection. Keep stains out of your mouth and eyes. They color skin and clothes.
+
+Pond water or a thin leaf skin can show you a hidden world.

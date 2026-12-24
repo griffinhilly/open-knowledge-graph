@@ -1,0 +1,643 @@
+{
+ "topic": "electrical-energy-intro",
+ "understand": {
+  "what": "electrical energy is energy that an electric current carries from a source to a device",
+  "before": "it always comes from another form: chemical energy in a battery, moving water or wind, fuel, sunlight",
+  "after": "a device turns it into light, motion, sound or warmth; in the end nearly all of it is warmth",
+  "parts": "charges go round and come back; energy goes one way, from source to device",
+  "not_a_store": "a wall outlet is not a source: the energy is made ready in power plants at that very moment",
+  "off": "no whole loop, no energy: a device that is switched off gets none, or very little on standby",
+  "kill": "electricity from an outlet or a power line can kill; a small battery cannot give such a shock, but it can get hot"
+ },
+ "can": {
+  "into": {
+   "claim": "recognize",
+   "does": "says what a device is made to turn electrical energy into"
+  },
+  "chain": {
+   "claim": "explain",
+   "does": "follows energy from source to device and beyond"
+  },
+  "house": {
+   "claim": "explain",
+   "does": "finds wanted and unwanted forms at home"
+  },
+  "story": {
+   "claim": "explain",
+   "does": "puts an energy chain together from cards"
+  },
+  "out": {
+   "claim": "transfer",
+   "does": "plans an evening without power"
+  }
+ },
+ "errors": {
+  "mixes-the-forms": {
+   "looks": "names another form",
+   "suggests": "many devices give more than one",
+   "next": "ask: what did people buy it for?"
+  },
+  "made-from-nothing": {
+   "looks": "has the energy come from the outlet or the battery itself",
+   "suggests": "the source is out of sight",
+   "next": "ask: and where did that get it?"
+  },
+  "energy-is-gone": {
+   "looks": "says the energy is used up and gone",
+   "suggests": "people say it every day",
+   "next": "ask: is the lamp warm? where does the light end up?"
+  },
+  "current-is-energy": {
+   "looks": "takes current, charge and energy for one thing",
+   "suggests": "one word, electricity, is used for all",
+   "next": "ask: what comes back to the battery, and what does not?"
+  },
+  "only-the-wanted-form": {
+   "looks": "forgets the warmth nobody asked for",
+   "suggests": "we look at what the device is for",
+   "next": "ask: what does a computer have a fan for?"
+  },
+  "off-still-flows": {
+   "looks": "thinks a switched-off device goes on using as much",
+   "suggests": "the plug is still in",
+   "next": "ask: is the loop whole?"
+  },
+  "not-so-dangerous": {
+   "looks": "takes outlets, cords or lines for harmless",
+   "suggests": "nothing can be seen",
+   "next": "say: never test it; ask a grown-up"
+  }
+ },
+ "lines": {
+  "dev": "what is it mainly made to turn electrical energy into?",
+  "dev.w": "people use it because it gets hot or warm",
+  "dev.l": "people use it because it shines",
+  "dev.m": "a motor turns or moves something",
+  "dev.s": "people use it because you can hear it",
+  "dev.lamp": "it shines too, but people hang it up to keep the chicks warm",
+  "ee.battery": "where did the electrical energy come from?",
+  "ee.battery.why": "chemical energy is changed into electrical energy while the light is on",
+  "ee.outlet": "where was the energy before that?",
+  "ee.outlet.why": "power plants change other energy into electrical energy, and wires bring it",
+  "ee.order": "what is in between?",
+  "ee.order.why": "moving water turns the wheel, the wheel drives the generator, wires carry the energy",
+  "ee.fan": "what happens to the room?",
+  "ee.fan.why": "all the energy ends up as warmth; a fan cools people because moving air dries and cools the skin",
+  "ee.phone": "what does that show?",
+  "ee.phone.why": "most goes into the battery as chemical energy, and a share becomes warmth; if it gets hot, unplugging it is a job for a grown-up",
+  "ee.back": "what does not come back?",
+  "ee.back.why": "the charges go round; the energy goes one way",
+  "ee.off": "how much energy does the lamp turn into light?",
+  "ee.off.why": "a switch opens the loop; some other devices do take a little while they wait",
+  "ee.solar": "why?",
+  "ee.solar.why": "a panel stores nothing; for the night one needs a battery or another source",
+  "ee.line": "what do you do?",
+  "ee.line.why": "electricity in a power line can kill, also through a string or a stick; the grown-up calls the power company",
+  "ee.sock": "why is that so dangerous?",
+  "ee.sock.why": "metal and the body both carry current; call a grown-up at once; never touch a person who is touching electricity: stay back, shout for a grown-up and call 911",
+  "ee.bulbs": "which one needs less energy?",
+  "ee.bulbs.why": "the old one turns most of its energy into warmth nobody wants",
+  "ee.dead": "what happened to its energy?",
+  "ee.dead.why": "the chemicals in the battery changed; their energy became motion, sound or light, and warmth in the end"
+ },
+ "tasks": [
+  {
+   "id": "what-is-it-made-for",
+   "can": "into",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "dev",
+    "groups": {
+     "w": "warmth",
+     "l": "light",
+     "m": "motion",
+     "s": "sound"
+    },
+    "items": [
+     {
+      "t": "A toaster",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-forms",
+       "m": "mixes-the-forms",
+       "s": "mixes-the-forms"
+      }
+     },
+     {
+      "t": "An electric kettle",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-forms",
+       "m": "mixes-the-forms",
+       "s": "mixes-the-forms"
+      }
+     },
+     {
+      "t": "A clothes iron",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-forms",
+       "m": "mixes-the-forms",
+       "s": "mixes-the-forms"
+      }
+     },
+     {
+      "t": "An electric blanket",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-forms",
+       "m": "mixes-the-forms",
+       "s": "mixes-the-forms"
+      }
+     },
+     {
+      "t": "An electric stove",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-forms",
+       "m": "mixes-the-forms",
+       "s": "mixes-the-forms"
+      }
+     },
+     {
+      "t": "A red lamp hung over newly hatched chicks",
+      "g": "w",
+      "e": {
+       "l": "only-the-wanted-form",
+       "m": "mixes-the-forms",
+       "s": "mixes-the-forms"
+      },
+      "w": "lamp"
+     },
+     {
+      "t": "A flashlight",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-forms",
+       "m": "mixes-the-forms",
+       "s": "mixes-the-forms"
+      }
+     },
+     {
+      "t": "A street lamp",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-forms",
+       "m": "mixes-the-forms",
+       "s": "mixes-the-forms"
+      }
+     },
+     {
+      "t": "A neon sign",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-forms",
+       "m": "mixes-the-forms",
+       "s": "mixes-the-forms"
+      }
+     },
+     {
+      "t": "A lamp on a desk",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-forms",
+       "m": "mixes-the-forms",
+       "s": "mixes-the-forms"
+      }
+     },
+     {
+      "t": "A camera flash",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-forms",
+       "m": "mixes-the-forms",
+       "s": "mixes-the-forms"
+      }
+     },
+     {
+      "t": "The lamp inside a refrigerator",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-forms",
+       "m": "mixes-the-forms",
+       "s": "mixes-the-forms"
+      }
+     },
+     {
+      "t": "A fan",
+      "g": "m",
+      "e": {
+       "w": "mixes-the-forms",
+       "l": "mixes-the-forms",
+       "s": "mixes-the-forms"
+      }
+     },
+     {
+      "t": "An electric mixer",
+      "g": "m",
+      "e": {
+       "w": "mixes-the-forms",
+       "l": "mixes-the-forms",
+       "s": "mixes-the-forms"
+      }
+     },
+     {
+      "t": "An elevator",
+      "g": "m",
+      "e": {
+       "w": "mixes-the-forms",
+       "l": "mixes-the-forms",
+       "s": "mixes-the-forms"
+      }
+     },
+     {
+      "t": "An electric toothbrush",
+      "g": "m",
+      "e": {
+       "w": "mixes-the-forms",
+       "l": "mixes-the-forms",
+       "s": "mixes-the-forms"
+      }
+     },
+     {
+      "t": "An electric drill",
+      "g": "m",
+      "e": {
+       "w": "mixes-the-forms",
+       "l": "mixes-the-forms",
+       "s": "mixes-the-forms"
+      }
+     },
+     {
+      "t": "An electric train",
+      "g": "m",
+      "e": {
+       "w": "mixes-the-forms",
+       "l": "mixes-the-forms",
+       "s": "mixes-the-forms"
+      }
+     },
+     {
+      "t": "A doorbell",
+      "g": "s",
+      "e": {
+       "w": "mixes-the-forms",
+       "l": "mixes-the-forms",
+       "m": "mixes-the-forms"
+      }
+     },
+     {
+      "t": "A radio",
+      "g": "s",
+      "e": {
+       "w": "mixes-the-forms",
+       "l": "mixes-the-forms",
+       "m": "mixes-the-forms"
+      }
+     },
+     {
+      "t": "Headphones",
+      "g": "s",
+      "e": {
+       "w": "mixes-the-forms",
+       "l": "mixes-the-forms",
+       "m": "mixes-the-forms"
+      }
+     },
+     {
+      "t": "A smoke alarm that goes off",
+      "g": "s",
+      "e": {
+       "w": "mixes-the-forms",
+       "l": "mixes-the-forms",
+       "m": "mixes-the-forms"
+      }
+     },
+     {
+      "t": "A loudspeaker",
+      "g": "s",
+      "e": {
+       "w": "mixes-the-forms",
+       "l": "mixes-the-forms",
+       "m": "mixes-the-forms"
+      }
+     },
+     {
+      "t": "An electric buzzer",
+      "g": "s",
+      "e": {
+       "w": "mixes-the-forms",
+       "l": "mixes-the-forms",
+       "m": "mixes-the-forms"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "where-from-where-to",
+   "can": "chain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "ee",
+    "items": [
+     {
+      "id": "battery",
+      "show": "A flashlight runs on a battery.",
+      "a": "From chemicals inside the battery",
+      "no": {
+       "From nowhere, as a battery simply makes it": "made-from-nothing",
+       "From the switch": "made-from-nothing"
+      }
+     },
+     {
+      "id": "outlet",
+      "show": "You plug in a toaster. Its energy comes through the outlet.",
+      "a": "In fuel, wind, water or sunlight, for example",
+      "no": {
+       "It was always there in the wall, ready in the outlet.": "made-from-nothing",
+       "It was in the plug.": "made-from-nothing"
+      }
+     },
+     {
+      "id": "order",
+      "show": "Water rushes down out of a lake behind a dam. A lamp in a town lights up.",
+      "a": "A turning wheel, a generator and wires",
+      "no": {
+       "A big battery that never gets empty": "made-from-nothing",
+       "Water that flows through the wires": "current-is-energy"
+      }
+     },
+     {
+      "id": "fan",
+      "show": "A fan runs all day in a closed room with nobody in it.",
+      "a": "It gets a tiny bit warmer.",
+      "no": {
+       "It gets much colder, since fans make cold.": "only-the-wanted-form",
+       "Nothing: the energy is used up.": "energy-is-gone"
+      }
+     },
+     {
+      "id": "phone",
+      "show": "A phone gets warm while it is charging.",
+      "a": "Some of the energy turns into warmth.",
+      "no": {
+       "The phone makes extra energy.": "made-from-nothing",
+       "The warmth has nothing to do with the charging.": "only-the-wanted-form"
+      }
+     },
+     {
+      "id": "back",
+      "show": "Current flows from a battery through a lamp and back to the battery.",
+      "a": "The energy",
+      "no": {
+       "The charges": "current-is-energy",
+       "Nothing at all: everything comes back": "current-is-energy"
+      }
+     },
+     {
+      "id": "off",
+      "show": "A lamp is plugged in, and its switch is off.",
+      "a": "None, as the loop is open",
+      "no": {
+       "Just as much as when it is on": "off-still-flows",
+       "Half as much": "off-still-flows"
+      }
+     },
+     {
+      "id": "solar",
+      "show": "Solar panels run a pump by day. At night the pump stands still.",
+      "a": "No light comes in.",
+      "no": {
+       "The panels have to rest.": "made-from-nothing",
+       "The panels are full.": "made-from-nothing"
+      }
+     },
+     {
+      "id": "line",
+      "show": "A kite hangs in a power line.",
+      "a": "Stay far away and tell a grown-up.",
+      "no": {
+       "Get it down with a long dry stick.": "not-so-dangerous",
+       "Pull at its string from the ground.": "not-so-dangerous"
+      }
+     },
+     {
+      "id": "sock",
+      "show": "A toddler wants to put a fork into an outlet.",
+      "a": "Current can kill.",
+      "no": {
+       "The fork could get bent.": "not-so-dangerous",
+       "The lights would go out.": "not-so-dangerous"
+      }
+     },
+     {
+      "id": "bulbs",
+      "show": "An old kind of bulb gets too hot to touch. A new LED bulb is just as bright and stays much cooler.",
+      "a": "The LED bulb",
+      "no": {
+       "The old bulb": "only-the-wanted-form",
+       "Both need the same, as they are equally bright": "only-the-wanted-form"
+      }
+     },
+     {
+      "id": "dead",
+      "show": "The battery in a toy is empty.",
+      "a": "It went out, mostly as warmth.",
+      "no": {
+       "It is gone from the world.": "energy-is-gone",
+       "It is still in there, asleep.": "energy-is-gone"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "energy-walk",
+   "can": "house",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "room": "the kitchen",
+      "q": "which thing turns electrical energy into cold?",
+      "ans": "none: a refrigerator moves warmth from the inside to the outside, and its back or underside gets warm"
+     },
+     {
+      "room": "the room where you spend the evening",
+      "q": "which thing gives the most different forms?",
+      "ans": "often a TV or computer: light, sound, warmth, and motion if it has a fan"
+     },
+     {
+      "room": "the bathroom or laundry room",
+      "q": "where do you find motion and warmth in one thing?",
+      "ans": "a hair dryer, a washing machine, a clothes dryer"
+     },
+     {
+      "room": "the street outside, from the sidewalk",
+      "q": "what runs on electrical energy out here?",
+      "ans": "street lamps, signs, some cars and bikes; stay away from boxes, poles and wires"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "walk through {room} together, or remember it | look and listen only; nothing is touched, plugged in or switched by your child for this",
+   "ask": "say: find five things that run on electrical energy. for each: what is it for: light, warmth, motion, sound? what else comes out that nobody wanted? | ask: {q} | some answers: {ans} | ask: which one could you do without for a week?",
+   "watch": [
+    {
+     "see": "names the warmth from a screen or a motor",
+     "means": "looks past what the thing is for",
+     "next": "ask: where does that warmth go?"
+    },
+    {
+     "see": "names things with a battery too, such as a clock or a remote",
+     "means": "electrical energy without a cord",
+     "next": "ask: where does the battery get its energy?"
+    },
+    {
+     "see": "says a stove or water heater that runs on gas",
+     "means": "easy to mix up",
+     "next": "ask: where does its warmth come from? | from burning gas; it may have an electric clock or lighter"
+    },
+    {
+     "see": "says nothing else comes out",
+     "means": "the unwanted warmth is hard to see",
+     "next": "you hold your own hand near the back of a TV or a charger that has been on for an hour, and tell what you feel"
+    }
+   ],
+   "safety": "no hands on outlets, plugs, cords, bulbs or hot devices; no wet hands near anything electric: electricity from an outlet can kill | a cord that is broken or gets hot: child tells you and does not touch it"
+  },
+  {
+   "id": "the-long-way-to-the-lamp",
+   "can": "story",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "steps": "sun warms land and air; the air moves as wind; a windmill turns; a generator turns with it; wires carry the energy; a lamp shines; walls take up the light and get a bit warmer",
+      "ans": "light and warmth, motion, motion, motion, electrical, light, warmth"
+     },
+     {
+      "steps": "sun warms the sea and water goes up as vapor; rain falls on the mountains; water waits behind a dam; water rushes down and turns a wheel; a generator turns; wires carry the energy; a radio plays",
+      "ans": "light and warmth, motion, stored, motion, motion, electrical, sound and in the end warmth"
+     },
+     {
+      "steps": "plants of long ago caught sunlight; they became coal; the coal burns; steam pushes a wheel round; a generator turns; wires carry the energy; a fan blows",
+      "ans": "light, stored, warmth, motion, motion, electrical, motion and in the end warmth"
+     }
+    ]
+   },
+   "materials": "slips of paper | a pen",
+   "setup": "you write one step on each slip and shuffle them; this is the right order: {steps}",
+   "ask": "say: lay them in order, from where the energy starts to where it ends | read them aloud to me as a story | then name the form of energy at each step: light, motion, stored, electrical, warmth | answer: {ans} | ask: what could go before the first slip? what comes after the last?",
+   "watch": [
+    {
+     "see": "says it ends as warmth in the room",
+     "means": "follows it to the end",
+     "next": "ask: can we get it back? | hardly: it is spread too thin"
+    },
+    {
+     "see": "begins at the outlet",
+     "means": "the part of the way one can see",
+     "next": "ask: what is behind the wall, and behind the town?"
+    },
+    {
+     "see": "two slips changed round, with a reason",
+     "means": "talk it through",
+     "next": "ask: what must be there before this can happen?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "an-evening-without-power",
+   "can": "out",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "time": "dinner time",
+      "need": "a meal",
+      "ans": "bread, fruit, things from a can; energy from food needs no outlet"
+     },
+     {
+      "time": "bedtime in winter",
+      "need": "keeping warm",
+      "ans": "more clothes, blankets, everyone in one room; the warmth comes from your own body"
+     },
+     {
+      "time": "bedtime",
+      "need": "light to find the bathroom",
+      "ans": "a flashlight with fresh batteries, kept where all can find it; a light with a crank or a solar cell"
+     },
+     {
+      "time": "five in the afternoon",
+      "need": "something fun to do",
+      "ans": "board games, singing, stories, shadow play with a flashlight"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "pretend: the power goes out at {time} and stays off until morning",
+   "ask": "say: what stops working? what still works, and where does its energy come from? | make a plan for {need} without an outlet | some ideas: {ans} | ask: which energy did we use in place of electrical energy? | ask: what will you miss most? what would you not miss?",
+   "watch": [
+    {
+     "see": "names the source for each thing that still works",
+     "means": "sees that energy must come from somewhere",
+     "next": "ask: how long will that last?"
+    },
+    {
+     "see": "says the phone still works",
+     "means": "right, until its battery is empty",
+     "next": "ask: what is it storing? would you use it for games or keep it for calls?"
+    },
+    {
+     "see": "wants candles or a camp stove",
+     "means": "many families think of that",
+     "next": "say: fire is for grown-ups only; what gives light without fire?"
+    },
+    {
+     "see": "is afraid of the dark or of a power cut",
+     "means": "that can be so",
+     "next": "stop the pretending; look together at where the flashlight is"
+    }
+   ],
+   "safety": "thinking and planning only; nobody switches off the power | no candles or fire by a child; never a grill, camp stove or generator inside a home, a garage or on a porch; a generator outdoors, 20 feet or more from the house: they give off a gas that has no smell and can kill"
+  }
+ ],
+ "left_out": {
+  "building circuits": "simple-circuits does it",
+  "watts and the electric bill": "later",
+  "shares of energy sources": "they change every year and differ by country"
+ },
+ "sources": [
+  "https://www.eia.gov/kids/energy-sources/electricity/science-of-electricity.php",
+  "https://www.bchydro.com/safety-outages/electrical-safety/safety-at-home/safety-for-kids.html",
+  "https://www.cpp.edu/respect/resources/documents_4th/gr4.et_common_student_ideas.pdf"
+ ]
+}

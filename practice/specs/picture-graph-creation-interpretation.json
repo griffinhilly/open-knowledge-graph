@@ -1,0 +1,450 @@
+{
+ "topic": "picture-graph-creation-interpretation",
+ "understand": {
+  "key": "the key tells what one picture is worth: 1, or more",
+  "same": "the same count can be drawn with another key: fewer pictures, the same number",
+  "first": "look at the key first, then count",
+  "make": "a graph needs rows that start on one line, a name for each row, a title and a key"
+ },
+ "can": {
+  "more": {
+   "claim": "recognize",
+   "does": "tells how many more one row has than another, up to 10"
+  },
+  "worth": {
+   "claim": "recognize",
+   "does": "reads a row when one picture is worth 1 or 2"
+  },
+  "redraw": {
+   "claim": "produce",
+   "does": "draws one count twice, with a key of 1 and a key of 2"
+  },
+  "check": {
+   "claim": "explain",
+   "does": "says whether someone read a graph rightly, and why"
+  },
+  "own": {
+   "claim": "transfer",
+   "does": "counts something real and makes a graph that another person can read"
+  }
+ },
+ "errors": {
+  "says-the-bigger-number": {
+   "looks": "gives the number in the longer row",
+   "suggests": "may hear how many more as how many",
+   "next": "pair the two rows; count only the pictures with no partner"
+  },
+  "says-the-smaller-number": {
+   "looks": "gives the number in the shorter row",
+   "suggests": "may count the pairs, not the ones left over",
+   "next": "take the pairs away; count what is left"
+  },
+  "one-off-count": {
+   "looks": "one more or one less than the right number",
+   "suggests": "may lose a picture while counting",
+   "next": "touch each leftover picture once"
+  },
+  "mixes-up-near-ones": {
+   "looks": "counts the pictures only, adds 2 once, counts twos when the key says 1, or is one picture off",
+   "suggests": "may pass over the key, may count by twos out of habit, or may slip in counting",
+   "next": "read the key aloud, then touch each picture and count by what it is worth"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-many-more-in-the-row",
+   "can": "more",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "pictureGraph",
+   "params": {
+    "things": [
+     {
+      "thing": "apple",
+      "plural": "apples"
+     },
+     {
+      "thing": "star",
+      "plural": "stars"
+     },
+     {
+      "thing": "hat",
+      "plural": "hats"
+     },
+     {
+      "thing": "cup",
+      "plural": "cups"
+     },
+     {
+      "thing": "bear",
+      "plural": "bears"
+     },
+     {
+      "thing": "shoe",
+      "plural": "shoes"
+     }
+    ],
+    "max": 10
+   },
+   "items": 8
+  },
+  {
+   "id": "what-is-the-row-worth",
+   "can": "worth",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "row-worth",
+    "pairs": [
+     {
+      "q": "Key: 1 picture is 2 apples. The row has 2 pictures.",
+      "a": "4",
+      "near": [
+       "2",
+       "6"
+      ]
+     },
+     {
+      "q": "Key: 1 picture is 2 birds. The row has 3 pictures.",
+      "a": "6",
+      "near": [
+       "3",
+       "5"
+      ]
+     },
+     {
+      "q": "Key: 1 picture is 2 books. The row has 4 pictures.",
+      "a": "8",
+      "near": [
+       "4",
+       "10"
+      ]
+     },
+     {
+      "q": "Key: 1 picture is 2 votes. The row has 5 pictures.",
+      "a": "10",
+      "near": [
+       "5",
+       "12"
+      ]
+     },
+     {
+      "q": "Key: 1 picture is 2 apples. The row has 6 pictures.",
+      "a": "12",
+      "near": [
+       "6",
+       "8"
+      ]
+     },
+     {
+      "q": "Key: 1 picture is 2 birds. The row has 7 pictures.",
+      "a": "14",
+      "near": [
+       "7",
+       "12"
+      ]
+     },
+     {
+      "q": "Key: 1 picture is 2 books. The row has 8 pictures.",
+      "a": "16",
+      "near": [
+       "8",
+       "14"
+      ]
+     },
+     {
+      "q": "Key: 1 picture is 2 votes. The row has 9 pictures.",
+      "a": "18",
+      "near": [
+       "9",
+       "16"
+      ]
+     },
+     {
+      "q": "Key: 1 picture is 2 apples. The row has 10 pictures.",
+      "a": "20",
+      "near": [
+       "10",
+       "18"
+      ]
+     },
+     {
+      "q": "Key: 1 picture is 1 bird. The row has 2 pictures.",
+      "a": "2",
+      "near": [
+       "3",
+       "4"
+      ]
+     },
+     {
+      "q": "Key: 1 picture is 1 book. The row has 3 pictures.",
+      "a": "3",
+      "near": [
+       "4",
+       "6"
+      ]
+     },
+     {
+      "q": "Key: 1 picture is 1 vote. The row has 4 pictures.",
+      "a": "4",
+      "near": [
+       "3",
+       "8"
+      ]
+     },
+     {
+      "q": "Key: 1 picture is 1 apple. The row has 5 pictures.",
+      "a": "5",
+      "near": [
+       "4",
+       "10"
+      ]
+     },
+     {
+      "q": "Key: 1 picture is 1 bird. The row has 6 pictures.",
+      "a": "6",
+      "near": [
+       "7",
+       "12"
+      ]
+     },
+     {
+      "q": "Key: 1 picture is 1 book. The row has 7 pictures.",
+      "a": "7",
+      "near": [
+       "8",
+       "14"
+      ]
+     },
+     {
+      "q": "Key: 1 picture is 1 vote. The row has 8 pictures.",
+      "a": "8",
+      "near": [
+       "9",
+       "16"
+      ]
+     },
+     {
+      "q": "Key: 1 picture is 1 apple. The row has 9 pictures.",
+      "a": "9",
+      "near": [
+       "10",
+       "18"
+      ]
+     },
+     {
+      "q": "Key: 1 picture is 1 bird. The row has 10 pictures.",
+      "a": "10",
+      "near": [
+       "11",
+       "20"
+      ]
+     },
+     {
+      "q": "Key: 1 picture is 1 book. The row has 11 pictures.",
+      "a": "11",
+      "near": [
+       "10",
+       "12"
+      ]
+     },
+     {
+      "q": "Key: 1 picture is 1 vote. The row has 12 pictures.",
+      "a": "12",
+      "near": [
+       "11",
+       "14"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-count-two-graphs",
+   "can": "redraw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "8 robins, 4 crows, 6 pigeons",
+      "h": "4, 2 and 3"
+     },
+     {
+      "d": "10 forks, 6 knives, 2 ladles",
+      "h": "5, 3 and 1"
+     },
+     {
+      "d": "6 trucks, 12 cars, 4 buses",
+      "h": "3, 6 and 2"
+     },
+     {
+      "d": "4 pears, 10 plums, 8 grapes",
+      "h": "2, 5 and 4"
+     }
+    ]
+   },
+   "materials": "two sheets of paper | pencil",
+   "setup": "write down what was counted: {d} | sheet one gets the key: 1 dot is 1 | sheet two gets the key: 1 dot is 2",
+   "ask": "ask: can you draw both graphs? each row needs its name, and all rows start on one line | then: what is different? what is the same? | answer: on sheet two the rows have {h} dots | half as many dots, the same numbers | then: what if somebody lost the key of sheet two?",
+   "watch": [
+    {
+     "see": "halves each number for sheet two, says that the count has not changed",
+     "means": "may see what a key does",
+     "next": "ask: which sheet would you choose for 40 birds? why?"
+    },
+    {
+     "see": "draws the same number of dots on both sheets",
+     "means": "may write the key without using it",
+     "next": "ring one dot on sheet two: how many things is this one? how many do two dots show?"
+    },
+    {
+     "see": "draws twice as many dots on sheet two",
+     "means": "may turn the key around",
+     "next": "ask: if one dot already stands for two, do you need more dots or fewer?"
+    },
+    {
+     "see": "says that without the key people would think there are fewer things",
+     "means": "right: they would see only half of it",
+     "next": "ask: could they still tell which row has the most? yes, they could"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "did-they-read-it-right",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "sunny days 5 dots, rainy days 3 dots",
+      "k": "1 dot is 2 days",
+      "s": "there were 5 sunny days",
+      "a": "no: 5 dots, 2 days each, so 10 sunny days"
+     },
+     {
+      "g": "cats 6 dots, dogs 4 dots",
+      "k": "1 dot is 1 animal",
+      "s": "there are 2 more cats than dogs",
+      "a": "yes: every dot is one animal, and 6 is 2 more than 4"
+     },
+     {
+      "g": "red cars 7 dots, blue cars 4 dots",
+      "k": "1 dot is 2 cars",
+      "s": "there are 3 more red cars than blue ones",
+      "a": "no: 3 more dots, and each one is 2 cars, so 6 more"
+     },
+     {
+      "g": "apples 4 dots, pears 2 dots",
+      "k": "1 dot is 2 pieces of fruit",
+      "s": "there are 12 pieces of fruit altogether",
+      "a": "yes: 6 dots, 2 each, so 12"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "draw this graph with a dot for each picture, all rows starting on one line: {g} | write the key beside it: {k}",
+   "ask": "say: somebody looked at the graph and said: {s} | ask: is that right? how can you tell? | answer: {a}",
+   "watch": [
+    {
+     "see": "checks the key, then agrees or not, with a reason",
+     "means": "may use the key without being told",
+     "next": "swap: your child says something about the graph, right or wrong, and you judge it"
+    },
+    {
+     "see": "answers without a look at the key",
+     "means": "may take every picture for one thing",
+     "next": "ask: what does this line, the key, tell us?"
+    },
+    {
+     "see": "says that it must be wrong, because you ask",
+     "means": "may guess from the question",
+     "next": "say: sometimes it is right; show me on the graph"
+    },
+    {
+     "see": "finds the right number in another way, such as counting two for each dot",
+     "means": "right",
+     "next": "ask: does your way work for a longer row too?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-graph-for-somebody-else",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "w": [
+      "the spoons, forks and cups on a kitchen counter",
+      "the shoes by the door: laces, straps or neither",
+      "the books on one shelf: thick, thin or in between",
+      "what goes by in ten minutes: walkers, bicycles, cars"
+     ]
+    }
+   },
+   "materials": "paper | pencil",
+   "setup": "choose what to count together: {w} | make a row for each kind before the counting starts",
+   "ask": "your child counts, then draws a picture graph with row names, a title and a key | then somebody who did not see the counting reads it: what was counted? how many of each? | ask: was anything missing on your graph?",
+   "watch": [
+    {
+     "see": "the reader can tell everything without asking",
+     "means": "the graph may have all it needs",
+     "next": "ask for one more question that the graph can answer"
+    },
+    {
+     "see": "the reader asks what a picture means, or what was counted",
+     "means": "a key or a title is missing",
+     "next": "let your child put in what the reader asked for"
+    },
+    {
+     "see": "one row has many pictures and the paper is too short",
+     "means": "a good moment for a key of 2",
+     "next": "ask: how could you show this with fewer pictures?"
+    },
+    {
+     "see": "a kind does not fit any row",
+     "means": "that happens in real counting",
+     "next": "add a row called other"
+    }
+   ],
+   "safety": "sharp knives stay out of the count | at a window: it stays closed, no climbing on the sill | outdoors: well away from the road, a grown-up beside your child"
+  }
+ ],
+ "left_out": {
+  "what a title is for, rows or columns": "picture-graphs",
+  "uneven spacing": "picture-graph-simple",
+  "keys of 3, 5 and 10": "picture-graphs-read-create-2nd",
+  "half pictures": "scaled-picture-graphs"
+ },
+ "sources": [
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/measurement-and-data/pictograph",
+  "https://fpce.uc.pt/iase-web/documents/papers/icots3/BOOK1/A2-5.pdf",
+  "https://prek-math-te.stanford.edu/measurement-data/what-children-know-and-need-know-about-data",
+  "https://www.doe.virginia.gov/home/showpublisheddocument/75279/639027637504300000 (summary only)"
+ ],
+ "lines": {
+  "row-worth": "What does the row show? Look at the key first.",
+  "row-worth.why": "the key tells what one picture is worth; count that much for every picture in the row"
+ }
+}

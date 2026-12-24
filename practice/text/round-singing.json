@@ -1,0 +1,160 @@
+{
+ "title": "Singing rounds",
+ "intro": "Your child is learning about rounds: all sing the same tune, but they start one after another and overlap. Rounds are very old, and a soft voice and a steady beat help with them.",
+ "errors": {
+  "thinks-both-sing-the-same-line": {
+   "means": "Your child may think of singing together as singing the same.",
+   "next": "Use two buttons on a drawn song and move them line by line."
+  },
+  "one-line-off": {
+   "means": "Your child may be counting the starting line twice.",
+   "next": "Put the second button on line one when the first is on the line named."
+  },
+  "one-tune-means-unison": {
+   "means": "Your child is right about the tune, but the starts differ.",
+   "next": "Ask, \"Do they sing the same word at the same moment?\""
+  },
+  "later-means-echo": {
+   "means": "In both, the second voice comes later, so your child may mix them up.",
+   "next": "Ask, \"Does the first voice stop and wait?\""
+  },
+  "many-voices-means-round": {
+   "means": "Round may be the first name that comes to your child’s mind.",
+   "next": "Ask, \"Same tune? Same moment?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet, or it may be a guess.",
+   "next": "Ask two things: is it one tune, and do they sing at the same time?"
+  }
+ },
+ "tasks": {
+  "who-is-on-which-line": {
+   "title": "Who is on which line?",
+   "about": "This checks whether your child can work out which line each voice is on."
+  },
+  "round-or-something-else": {
+   "title": "Round or something else?",
+   "about": "This checks whether your child can tell a round from other ways of singing together."
+  },
+  "a-round-from-our-kitchen": {
+   "title": "A round from our kitchen",
+   "materials": "Paper and pencil.",
+   "setup": "This round was made up for this page, with four beats in each line. Write three lines: {a} / {b} / {c}",
+   "say": "Speak it together, evenly, one tap for each beat, until it goes by itself. Then as a round: your child begins, and when they begin line two, you begin line one. Each says it twice. Then with notes, if you like: line one on 1 1 3 3, line two on 3 3 5 5, line three on 5 3 1 1. The numbers are rungs of a ladder of notes, 1 is low. First sing it in unison, all together, then as a round. Ask, \"Which two lines did you hear at the same time?\" Swap who begins.",
+   "watch": [
+    {
+     "see": "Keeps their own line and hears yours.",
+     "means": "Both ears may be at work.",
+     "next": "Add a third voice, or a phone that plays one voice softly."
+    },
+    {
+     "see": "Slides into your line.",
+     "means": "That is usual, as a voice nearby pulls.",
+     "next": "Go back to speaking, softer and with a tap."
+    },
+    {
+     "see": "Covers their ears and gets loud.",
+     "means": "Your child may want to hold on to their own line.",
+     "next": "Stand a step apart and both sing softly."
+    },
+    {
+     "see": "Finds the notes too much.",
+     "means": "Speaking rounds are real rounds.",
+     "next": "Stay with speaking and make up new lines."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  },
+  "what-keeps-me-on-my-line": {
+   "title": "What keeps me on my line?",
+   "setup": "Choose {song}. Sing it in unison until it is easy.",
+   "say": "Sing it as a round four times, each time with another trick: look at each other, look away, tap the beat on your own knees, listen on purpose to the other voice. Your child gives each trick zero to three points for how well it helped. You do the same. Ask, \"Is it the same for both of us?\" Sing it once more with the best trick of each.",
+   "watch": [
+    {
+     "see": "Finds that tapping helps.",
+     "means": "The beat holds both of you together.",
+     "next": "One of you taps for both."
+    },
+    {
+     "see": "Finds that listening to the other makes it harder.",
+     "means": "At first it does for most people.",
+     "next": "Say, \"A bit of you listens, most of you sings.\""
+    },
+    {
+     "see": "Gives points that differ from yours.",
+     "means": "People differ.",
+     "next": "Each of you uses your own trick."
+    },
+    {
+     "see": "Gets lost each time.",
+     "means": "A round takes weeks for many people.",
+     "next": "Your child sings with the recording or another voice on the same line."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over.",
+   "values": {
+    "a round that child knows from school": "a round that your child knows from school"
+   }
+  },
+  "will-any-song-do": {
+   "title": "Will any song do?",
+   "setup": "Choose {song}.",
+   "say": "Ask first, \"Will it work as a round?\" Each of you says yes or no and why. One begins, the other comes in one line later with the same tune, both softly. Stop at the places that rub. Ask, \"Is it nice all the way, in some places, or not at all?\" Try coming in two lines later: better? Think together what the writer of a round has to take care of: each line must fit on top of the others.",
+   "watch": [
+    {
+     "see": "Finds places that rub.",
+     "means": "Your child may hear the two notes together.",
+     "next": "Hold just that moment and ask, \"Which two notes are they?\""
+    },
+    {
+     "see": "Says it all sounds fine.",
+     "means": "Taste differs, and some songs do fit in part.",
+     "next": "Compare with Three Blind Mice sung as a round."
+    },
+    {
+     "see": "Says only the words clash.",
+     "means": "That is also true: nobody can follow them.",
+     "next": "Try it on la."
+    },
+    {
+     "see": "Wants to write one.",
+     "means": "That is a fine idea.",
+     "next": "Use the kitchen round and change the words first."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over.",
+   "values": {
+    "a song child sings at school": "a song your child sings at school"
+   }
+  }
+ },
+ "lines": {
+  "kind": "How are they singing? Tap one. Then tap the check mark.",
+  "kind.r": "One tune, started one after another, so different lines sound at the same time.",
+  "kind.u": "One tune, and all are at the same place in it.",
+  "kind.e": "The second voice waits until the first has stopped.",
+  "kind.p": "Two different tunes sound at the same time. In a round there is only one.",
+  "line.k1": "Which line does the second voice begin? Tap one. Then tap the check mark.",
+  "line.k1.why": "It stays 1 line behind: 4 take away 1 is 3.",
+  "line.k2": "Which line does the second voice begin? Tap one. Then tap the check mark.",
+  "line.k2.why": "It stays 2 lines behind: 4 take away 2 is 2.",
+  "line.k3": "Which line does the second voice begin? Tap one. Then tap the check mark.",
+  "line.k3.why": "It stays 1 line behind: 5 take away 1 is 4.",
+  "line.k4": "Which line does the second voice begin? Tap one. Then tap the check mark.",
+  "line.k4.why": "It stays 2 lines behind: 5 take away 2 is 3.",
+  "line.k5": "Which line does the second voice begin? Tap one. Then tap the check mark.",
+  "line.k5.why": "It stays 2 lines behind: 6 take away 2 is 4.",
+  "line.k6": "Which line does the second voice begin? Tap one. Then tap the check mark.",
+  "line.k6.why": "It stays 3 lines behind: 5 take away 3 is 2.",
+  "line.k7": "Which line does the second voice begin? Tap one. Then tap the check mark.",
+  "line.k7.why": "It stays 1 line behind: 6 take away 1 is 5.",
+  "line.k8": "Which line does the second voice begin? Tap one. Then tap the check mark.",
+  "line.k8.why": "It stays 2 lines behind: 3 take away 2 is 1.",
+  "line.k9": "Which line does the second voice begin? Tap one. Then tap the check mark.",
+  "line.k9.why": "It stays 4 lines behind: 6 take away 4 is 2.",
+  "line.k10": "Which line does the second voice begin? Tap one. Then tap the check mark.",
+  "line.k10.why": "It stays 3 lines behind: 4 take away 3 is 1.",
+  "line.k11": "Which line does the second voice begin? Tap one. Then tap the check mark.",
+  "line.k11.why": "It stays 2 lines behind: 5 take away 2 is 3."
+ }
+}

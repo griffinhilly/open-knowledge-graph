@@ -1,0 +1,667 @@
+{
+ "topic": "regrouping-subtraction-trading-tens-for-ones",
+ "understand": {
+  "open": "when there are too few ones, open a ten: ten ones more, one ten fewer",
+  "same": "the number stays the same: 32 is 3 tens and 2 ones, and also 2 tens and 12 ones",
+  "first": "you take away from the first number; you cannot turn the digits round",
+  "check": "the answer and what you took away make the first number again"
+ },
+ "can": {
+  "other": {
+   "claim": "produce",
+   "does": "splits a number into fewer tens and more ones"
+  },
+  "take": {
+   "claim": "produce",
+   "does": "takes away when there are too few ones"
+  },
+  "look": {
+   "claim": "explain",
+   "does": "tells which slip was made"
+  },
+  "open": {
+   "claim": "explain",
+   "does": "opens a real ten and says what stays"
+  },
+  "digits": {
+   "claim": "transfer",
+   "does": "makes take-aways with and without opening a ten"
+  }
+ },
+ "errors": {
+  "opens-a-ten-too-many": {
+   "looks": "ten ones too many",
+   "suggests": "may open one more ten than needed",
+   "next": "count up from the tens to the number"
+  },
+  "keeps-the-ones-digit": {
+   "looks": "gives the ones digit, though a ten is missing",
+   "suggests": "may read the digit off the number",
+   "next": "build it with strips: where are the missing squares?"
+  },
+  "opens-a-ten-too-few": {
+   "looks": "ten ones too few",
+   "suggests": "may have lost a ten on the way",
+   "next": "add up what you have: is it the whole number?"
+  },
+  "repeats-the-number": {
+   "looks": "repeats the whole number",
+   "suggests": "may not see what is asked",
+   "next": "lay out the tens first: how much is still missing?"
+  },
+  "smaller-from-larger": {
+   "looks": "takes the smaller digit from the larger in each place, so 52 − 27 comes out as 35",
+   "suggests": "may not mind which number is taken away",
+   "next": "lay out the first number only; are there enough ones to take away?"
+  },
+  "forgets-the-broken-ten": {
+   "looks": "ten too many",
+   "suggests": "may have opened a ten and still counted it",
+   "next": "cross out the ten that you opened, then count the tens again"
+  },
+  "other-sum": {
+   "looks": "takes away instead of adding, or adds instead of taking away",
+   "suggests": "may have read past the sign",
+   "next": "point to the sign and say aloud what it asks"
+  },
+  "misses-the-slip": {
+   "looks": "says that a wrong answer is right",
+   "suggests": "may not have checked",
+   "next": "add the answer to what was taken away"
+  },
+  "takes-one-slip-for-the-other": {
+   "looks": "sees the slip, but names another",
+   "suggests": "may see that it is wrong, not why",
+   "next": "look at the ones first: how did they get there?"
+  },
+  "sees-a-slip-that-is-not-there": {
+   "looks": "finds a slip in a right answer",
+   "suggests": "may expect one every time",
+   "next": "add the answer to what was taken away"
+  }
+ },
+ "lines": {
+  "look": "Is it right?",
+  "look.ok": "one ten was opened for ten ones, and there is one ten fewer",
+  "look.flip": "the small ones digit was taken from the large one; but you take away from the first number",
+  "look.keep": "a ten was opened, and still counted: the answer is ten too large",
+  "other.n43": "How many ones?",
+  "other.n43.why": "3 tens are 30; from 30 to 43 is 13",
+  "other.n52": "How many ones?",
+  "other.n52.why": "4 tens are 40; from 40 to 52 is 12",
+  "other.n67": "How many ones?",
+  "other.n67.why": "6 tens are 60; from 60 to 67 is 7",
+  "other.n81": "How many ones?",
+  "other.n81.why": "7 tens are 70; from 70 to 81 is 11",
+  "other.n34": "How many ones?",
+  "other.n34.why": "2 tens are 20; from 20 to 34 is 14",
+  "other.n90": "How many ones?",
+  "other.n90.why": "8 tens are 80; from 80 to 90 is 10",
+  "other.n75": "How many ones?",
+  "other.n75.why": "7 tens are 70; from 70 to 75 is 5",
+  "other.n28": "How many ones?",
+  "other.n28.why": "1 ten is 10; from 10 to 28 is 18",
+  "other.n46": "How many ones?",
+  "other.n46.why": "2 tens are 20; from 20 to 46 is 26",
+  "other.n59": "How many ones?",
+  "other.n59.why": "4 tens are 40; from 40 to 59 is 19",
+  "other.n62": "How many ones?",
+  "other.n62.why": "6 tens are 60; from 60 to 62 is 2",
+  "other.n37": "How many ones?",
+  "other.n37.why": "1 ten is 10; from 10 to 37 is 27",
+  "other.n50": "How many ones?",
+  "other.n50.why": "4 tens are 40; from 40 to 50 is 10",
+  "other.n85": "How many ones?",
+  "other.n85.why": "6 tens are 60; from 60 to 85 is 25",
+  "other.n72": "How many ones?",
+  "other.n72.why": "5 tens are 50; from 50 to 72 is 22",
+  "other.n94": "How many ones?",
+  "other.n94.why": "7 tens are 70; from 70 to 94 is 24",
+  "other.n63": "How many ones?",
+  "other.n63.why": "3 tens are 30; from 30 to 63 is 33",
+  "other.n58": "How many ones?",
+  "other.n58.why": "3 tens are 30; from 30 to 58 is 28"
+ },
+ "tasks": [
+  {
+   "id": "fewer-tens-more-ones",
+   "can": "other",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "other",
+    "items": [
+     {
+      "id": "n43",
+      "show": "43 = 3 tens and ⬚ ones",
+      "a": "13",
+      "no": {
+       "3": "keeps-the-ones-digit",
+       "23": "opens-a-ten-too-many"
+      }
+     },
+     {
+      "id": "n52",
+      "show": "52 = 4 tens and ⬚ ones",
+      "a": "12",
+      "no": {
+       "2": "keeps-the-ones-digit",
+       "22": "opens-a-ten-too-many"
+      }
+     },
+     {
+      "id": "n67",
+      "show": "67 = 6 tens and ⬚ ones",
+      "a": "7",
+      "no": {
+       "17": "opens-a-ten-too-many",
+       "67": "repeats-the-number"
+      }
+     },
+     {
+      "id": "n81",
+      "show": "81 = 7 tens and ⬚ ones",
+      "a": "11",
+      "no": {
+       "1": "keeps-the-ones-digit",
+       "21": "opens-a-ten-too-many"
+      }
+     },
+     {
+      "id": "n34",
+      "show": "34 = 2 tens and ⬚ ones",
+      "a": "14",
+      "no": {
+       "4": "keeps-the-ones-digit",
+       "24": "opens-a-ten-too-many"
+      }
+     },
+     {
+      "id": "n90",
+      "show": "90 = 8 tens and ⬚ ones",
+      "a": "10",
+      "no": {
+       "20": "opens-a-ten-too-many",
+       "90": "repeats-the-number"
+      }
+     },
+     {
+      "id": "n75",
+      "show": "75 = 7 tens and ⬚ ones",
+      "a": "5",
+      "no": {
+       "15": "opens-a-ten-too-many",
+       "75": "repeats-the-number"
+      }
+     },
+     {
+      "id": "n28",
+      "show": "28 = 1 ten and ⬚ ones",
+      "a": "18",
+      "no": {
+       "8": "keeps-the-ones-digit",
+       "28": "repeats-the-number"
+      }
+     },
+     {
+      "id": "n46",
+      "show": "46 = 2 tens and ⬚ ones",
+      "a": "26",
+      "no": {
+       "6": "keeps-the-ones-digit",
+       "16": "opens-a-ten-too-few"
+      }
+     },
+     {
+      "id": "n59",
+      "show": "59 = 4 tens and ⬚ ones",
+      "a": "19",
+      "no": {
+       "9": "keeps-the-ones-digit",
+       "29": "opens-a-ten-too-many"
+      }
+     },
+     {
+      "id": "n62",
+      "show": "62 = 6 tens and ⬚ ones",
+      "a": "2",
+      "no": {
+       "12": "opens-a-ten-too-many",
+       "62": "repeats-the-number"
+      }
+     },
+     {
+      "id": "n37",
+      "show": "37 = 1 ten and ⬚ ones",
+      "a": "27",
+      "no": {
+       "7": "keeps-the-ones-digit",
+       "17": "opens-a-ten-too-few"
+      }
+     },
+     {
+      "id": "n50",
+      "show": "50 = 4 tens and ⬚ ones",
+      "a": "10",
+      "no": {
+       "20": "opens-a-ten-too-many",
+       "50": "repeats-the-number"
+      }
+     },
+     {
+      "id": "n85",
+      "show": "85 = 6 tens and ⬚ ones",
+      "a": "25",
+      "no": {
+       "5": "keeps-the-ones-digit",
+       "15": "opens-a-ten-too-few"
+      }
+     },
+     {
+      "id": "n72",
+      "show": "72 = 5 tens and ⬚ ones",
+      "a": "22",
+      "no": {
+       "2": "keeps-the-ones-digit",
+       "12": "opens-a-ten-too-few"
+      }
+     },
+     {
+      "id": "n94",
+      "show": "94 = 7 tens and ⬚ ones",
+      "a": "24",
+      "no": {
+       "4": "keeps-the-ones-digit",
+       "14": "opens-a-ten-too-few"
+      }
+     },
+     {
+      "id": "n63",
+      "show": "63 = 3 tens and ⬚ ones",
+      "a": "33",
+      "no": {
+       "3": "keeps-the-ones-digit",
+       "23": "opens-a-ten-too-few"
+      }
+     },
+     {
+      "id": "n58",
+      "show": "58 = 3 tens and ⬚ ones",
+      "a": "28",
+      "no": {
+       "8": "keeps-the-ones-digit",
+       "18": "opens-a-ten-too-few"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "take-away-and-open-a-ten",
+   "can": "take",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "-",
+    "a": [
+     31,
+     98
+    ],
+    "b": [
+     14,
+     69
+    ],
+    "trades": [
+     1,
+     1
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-slip-was-it",
+   "can": "look",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "look",
+    "groups": {
+     "ok": "it is right",
+     "flip": "the ones were turned round",
+     "keep": "the opened ten was still counted"
+    },
+    "items": [
+     {
+      "t": "42 − 18 = 24",
+      "g": "ok",
+      "e": {
+       "flip": "sees-a-slip-that-is-not-there",
+       "keep": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "53 − 27 = 34",
+      "g": "flip",
+      "e": {
+       "ok": "misses-the-slip",
+       "keep": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "61 − 34 = 37",
+      "g": "keep",
+      "e": {
+       "ok": "misses-the-slip",
+       "flip": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "70 − 26 = 44",
+      "g": "ok",
+      "e": {
+       "flip": "sees-a-slip-that-is-not-there",
+       "keep": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "84 − 57 = 33",
+      "g": "flip",
+      "e": {
+       "ok": "misses-the-slip",
+       "keep": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "35 − 19 = 26",
+      "g": "keep",
+      "e": {
+       "ok": "misses-the-slip",
+       "flip": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "92 − 48 = 44",
+      "g": "ok",
+      "e": {
+       "flip": "sees-a-slip-that-is-not-there",
+       "keep": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "56 − 38 = 22",
+      "g": "flip",
+      "e": {
+       "ok": "misses-the-slip",
+       "keep": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "73 − 45 = 38",
+      "g": "keep",
+      "e": {
+       "ok": "misses-the-slip",
+       "flip": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "81 − 63 = 18",
+      "g": "ok",
+      "e": {
+       "flip": "sees-a-slip-that-is-not-there",
+       "keep": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "64 − 26 = 42",
+      "g": "flip",
+      "e": {
+       "ok": "misses-the-slip",
+       "keep": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "90 − 34 = 66",
+      "g": "keep",
+      "e": {
+       "ok": "misses-the-slip",
+       "flip": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "43 − 25 = 18",
+      "g": "ok",
+      "e": {
+       "flip": "sees-a-slip-that-is-not-there",
+       "keep": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "72 − 38 = 46",
+      "g": "flip",
+      "e": {
+       "ok": "misses-the-slip",
+       "keep": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "55 − 17 = 48",
+      "g": "keep",
+      "e": {
+       "ok": "misses-the-slip",
+       "flip": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "31 − 14 = 17",
+      "g": "ok",
+      "e": {
+       "flip": "sees-a-slip-that-is-not-there",
+       "keep": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "94 − 66 = 32",
+      "g": "flip",
+      "e": {
+       "ok": "misses-the-slip",
+       "keep": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "60 − 23 = 47",
+      "g": "keep",
+      "e": {
+       "ok": "misses-the-slip",
+       "flip": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "83 − 46 = 37",
+      "g": "ok",
+      "e": {
+       "flip": "sees-a-slip-that-is-not-there",
+       "keep": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "75 − 29 = 54",
+      "g": "flip",
+      "e": {
+       "ok": "misses-the-slip",
+       "keep": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "52 − 36 = 26",
+      "g": "keep",
+      "e": {
+       "ok": "misses-the-slip",
+       "flip": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "41 − 12 = 29",
+      "g": "ok",
+      "e": {
+       "flip": "sees-a-slip-that-is-not-there",
+       "keep": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "96 − 58 = 42",
+      "g": "flip",
+      "e": {
+       "ok": "misses-the-slip",
+       "keep": "takes-one-slip-for-the-other"
+      }
+     },
+     {
+      "t": "63 − 24 = 49",
+      "g": "keep",
+      "e": {
+       "ok": "misses-the-slip",
+       "flip": "takes-one-slip-for-the-other"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "open-a-ten",
+   "can": "open",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 32,
+      "b": 17,
+      "t": "2 tens and 12 ones",
+      "r": 15
+     },
+     {
+      "a": 41,
+      "b": 16,
+      "t": "3 tens and 11 ones",
+      "r": 25
+     },
+     {
+      "a": 53,
+      "b": 28,
+      "t": "4 tens and 13 ones",
+      "r": 25
+     },
+     {
+      "a": 30,
+      "b": 12,
+      "t": "2 tens and 10 ones",
+      "r": 18
+     }
+    ]
+   },
+   "materials": "paper strips of ten squares and single squares | blunt scissors | paper and pencil",
+   "setup": "child lays out {a} in strips and squares; only this number, not the one that is taken away",
+   "ask": "say: give me {b} | ask: do you have enough single squares? what can you do? | child cuts one strip into ten squares | ask before going on: how much is on the table now? still {a}, or more? | then child gives you {b}; you put it out of sight | ask: how much is left? write it | answer: {a} is {t}; {r} are left",
+   "watch": [
+    {
+     "see": "cuts a strip and says that it is still {a}",
+     "means": "may see that only the packing has changed",
+     "next": "ask: how would you write that with numbers?"
+    },
+    {
+     "see": "thinks that there is more now, since there are more pieces",
+     "means": "may count pieces, not squares",
+     "next": "lay the ten squares on a strip"
+    },
+    {
+     "see": "gives you whole strips and wants change back",
+     "means": "clever, and it works",
+     "next": "ask: how much change do you need?"
+    },
+    {
+     "see": "takes the ones the other way round on paper",
+     "means": "the hands know it, the numbers do not yet",
+     "next": "write each step right after it is done"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down | small pieces: choking risk for a child under 3 or one who mouths things; count them out and back in"
+  },
+  {
+   "id": "with-and-without-opening",
+   "can": "digits",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "2, 5, 7 and 8",
+      "y": "82 − 57 = 25",
+      "n": "78 − 25 = 53"
+     },
+     {
+      "d": "1, 3, 4 and 9",
+      "y": "91 − 34 = 57",
+      "n": "49 − 13 = 36"
+     },
+     {
+      "d": "2, 3, 6 and 8",
+      "y": "62 − 38 = 24",
+      "n": "86 − 32 = 54"
+     }
+    ]
+   },
+   "materials": "four small paper cards with the digits {d}, one on each, a line under each to show which way up | paper and pencil",
+   "setup": "cards face up",
+   "ask": "say: use all four cards to make two numbers with two digits, and take the smaller from the larger | first: find one where you do not have to open a ten | then: find one where you must | ask: where do you have to look? | work out both and check with plus | answer: many ways, such as {n} with no ten opened and {y} with one",
+   "watch": [
+    {
+     "see": "looks only at the ones digits to decide",
+     "means": "may know when a ten has to be opened",
+     "next": "ask: which cards must stand in the ones places then?"
+    },
+    {
+     "see": "works out each one to see",
+     "means": "finds it too, more slowly",
+     "next": "ask: could you tell before you work it out?"
+    },
+    {
+     "see": "takes the smaller digit from the larger when it gets hard",
+     "means": "may turn the ones round",
+     "next": "check with plus: do you get the first number back?"
+    },
+    {
+     "see": "asks for the largest or the smallest answer",
+     "means": "a good new riddle",
+     "next": "do it together"
+    }
+   ],
+   "safety": "paper cards: small pieces: choking risk for a child under 3 or one who mouths things; count them out and back in"
+  }
+ ],
+ "left_out": {
+  "doing it in the head": "mental-math-two-digit-subtraction-2nd",
+  "hundreds": "three-digit-subtraction-with-regrouping"
+ },
+ "sources": [
+  "https://www.ncetm.org.uk/media/govdobx4/pska-add-q7.pdf"
+ ]
+}

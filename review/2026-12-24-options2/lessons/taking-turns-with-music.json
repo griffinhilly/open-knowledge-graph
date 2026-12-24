@@ -1,0 +1,17 @@
+{
+ "id": "taking-turns-with-music",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Playing music alone\", \"Taking turns making sounds or playing so everyone gets a chance to participate\", \"Singing in silence\", \"Not playing at all\"]",
+   "new": "  options: [\"Playing music all by yourself\", \"Each one plays or sings in turn\", \"Singing in silence\", \"Not playing at all\"]",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"It is not important\", \"It teaches you to listen, wait your turn, and work together\", \"It makes music boring\", \"Only some people need to take turns\"]",
+   "new": "  options: [\"It is not important\", \"It helps you listen, wait and work together\", \"It makes music boring\", \"Only some people need to take turns\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

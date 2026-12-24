@@ -1,0 +1,549 @@
+{
+ "topic": "clothing-then-and-now",
+ "understand": {
+  "stuff": "until about 1900 all cloth came from plants and animals; nylon and polyester are made from oil and are less than 100 years old",
+  "work": "before sewing machines (1840s and 1850s) every stitch was made by hand: a shirt took about 14 hours, on a machine about one; so people owned few clothes, mended them and passed them on",
+  "reason": "clothes fit the weather, the work, the rules and the money of their time",
+  "who": "what is in a museum is mostly what rich people wore; work clothes were worn until they fell apart; most cotton in the United States before 1865 was grown by enslaved Black people, who are seldom named on the sign",
+  "now": "clothes are still sewn by people, mostly in factories, with machines; saris, kimonos and the dress of Native nations belong to today, not only to the past"
+ },
+ "can": {
+  "stuff": {
+   "claim": "recognize",
+   "does": "tells whether a piece of clothing comes from a plant, an animal or oil"
+  },
+  "read": {
+   "claim": "recognize",
+   "does": "says what an old garment or picture shows and what it does not"
+  },
+  "look": {
+   "claim": "transfer",
+   "does": "finds out from real clothes what they are made of, how they close and what they are for"
+  },
+  "make": {
+   "claim": "explain",
+   "does": "makes a piece of cloth by hand and works out from it why people had few clothes"
+  },
+  "fit": {
+   "claim": "explain",
+   "does": "plans clothes for a person of another time and gives reasons"
+  }
+ },
+ "errors": {
+  "goes-by-the-feel": {
+   "looks": "goes by how it feels or by its name",
+   "suggests": "fleece feels like sheep, and silk feels like a fine plant thread",
+   "next": "read the label together: cotton, wool, polyester"
+  },
+  "one-picture-is-all": {
+   "looks": "takes one garment for what everybody wore",
+   "suggests": "it is the only one we see",
+   "next": "ask: who could pay for this? what did the others wear?"
+  },
+  "our-rules-then": {
+   "looks": "judges the past by the rules of today",
+   "suggests": "it looks odd to us",
+   "next": "ask: what may look odd about our clothes in 100 years?"
+  },
+  "only-long-ago": {
+   "looks": "thinks that this kind of clothing is gone",
+   "suggests": "may know it only from pictures",
+   "next": "ask: who wears this today, and when?"
+  },
+  "machines-do-it-all": {
+   "looks": "thinks that nobody sews any more",
+   "suggests": "the work is out of sight",
+   "next": "look at a seam: a person guided it through a machine"
+  },
+  "newer-than-it-is": {
+   "looks": "thinks that something old is new",
+   "suggests": "may take the clothes of today for new inventions",
+   "next": "say: the oldest pants found are about 3,000 years old"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-the-cloth-come-from",
+   "can": "stuff",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "stuff",
+    "groups": {
+     "p": "a plant",
+     "a": "an animal",
+     "o": "oil, in a factory"
+    },
+    "items": [
+     {
+      "t": "a linen shirt",
+      "g": "p",
+      "e": {
+       "a": "goes-by-the-feel",
+       "o": "goes-by-the-feel"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "a cotton T-shirt",
+      "g": "p",
+      "w": "r2"
+     },
+     {
+      "t": "a pair of cotton jeans",
+      "g": "p",
+      "w": "r3"
+     },
+     {
+      "t": "a straw sun hat",
+      "g": "p",
+      "w": "r4"
+     },
+     {
+      "t": "a belt of hemp rope",
+      "g": "p",
+      "e": {
+       "a": "goes-by-the-feel",
+       "o": "goes-by-the-feel"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "a cotton corduroy jacket",
+      "g": "p",
+      "e": {
+       "a": "goes-by-the-feel",
+       "o": "goes-by-the-feel"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "a pair of sandals woven from grass",
+      "g": "p",
+      "w": "r7"
+     },
+     {
+      "t": "a wool sweater",
+      "g": "a",
+      "w": "r8"
+     },
+     {
+      "t": "a pair of leather boots",
+      "g": "a",
+      "w": "r9"
+     },
+     {
+      "t": "a real silk scarf",
+      "g": "a",
+      "e": {
+       "p": "goes-by-the-feel",
+       "o": "goes-by-the-feel"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "a wool felt hat",
+      "g": "a",
+      "w": "r11"
+     },
+     {
+      "t": "a sheepskin coat",
+      "g": "a",
+      "w": "r12"
+     },
+     {
+      "t": "mittens knitted from alpaca hair",
+      "g": "a",
+      "w": "r13"
+     },
+     {
+      "t": "a cloak of goose feathers",
+      "g": "a",
+      "w": "r14"
+     },
+     {
+      "t": "nylon tights",
+      "g": "o",
+      "w": "r15"
+     },
+     {
+      "t": "a polyester soccer shirt",
+      "g": "o",
+      "w": "r16"
+     },
+     {
+      "t": "a polyester fleece jacket",
+      "g": "o",
+      "e": {
+       "p": "goes-by-the-feel",
+       "a": "goes-by-the-feel"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "a plastic raincoat",
+      "g": "o",
+      "w": "r18"
+     },
+     {
+      "t": "an acrylic winter hat",
+      "g": "o",
+      "e": {
+       "p": "goes-by-the-feel",
+       "a": "goes-by-the-feel"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "fake fur made of polyester",
+      "g": "o",
+      "e": {
+       "p": "goes-by-the-feel",
+       "a": "goes-by-the-feel"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "a nylon backpack",
+      "g": "o",
+      "w": "r21"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-it-tell",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "wear",
+    "items": [
+     {
+      "id": "jeans",
+      "show": "In 1873 two men got a patent for pants with metal rivets at the pocket corners. Miners and other workers bought them.",
+      "a": "so that the pockets did not tear",
+      "no": {
+       "so that the pants shone at parties": "our-rules-then",
+       "so that thieves could not open them": "our-rules-then"
+      }
+     },
+     {
+      "id": "boy",
+      "show": "A photo from 1880 shows two-year-old Henry. He has curls and wears a dress.",
+      "a": "Many little boys wore dresses then.",
+      "no": {
+       "His family could not pay for any pants.": "our-rules-then",
+       "Somebody must have written the wrong name.": "our-rules-then"
+      }
+     },
+     {
+      "id": "pants",
+      "show": "In a grave in western China lay wool pants. They are about 3,000 years old. The people there rode horses.",
+      "a": "Pants are far older than jeans.",
+      "no": {
+       "Pants were first made in 1873.": "newer-than-it-is",
+       "Everybody on Earth wore pants by then.": "one-picture-is-all"
+      }
+     },
+     {
+      "id": "gown",
+      "show": "A museum shows ten silk gowns from 1850. It has no work clothes from that year.",
+      "a": "Work clothes were worn until they fell apart.",
+      "no": {
+       "Nobody had to work in 1850.": "one-picture-is-all",
+       "Everybody wore silk in 1850.": "one-picture-is-all"
+      }
+     },
+     {
+      "id": "hours",
+      "show": "Sewn by hand, a good shirt took about 14 hours. With a sewing machine it took about one.",
+      "a": "A shirt could become much cheaper.",
+      "no": {
+       "From then on shirts needed no people at all.": "machines-do-it-all",
+       "All families had a machine that same year.": "one-picture-is-all"
+      }
+     },
+     {
+      "id": "today",
+      "show": "Mina works in a large clothing factory today. She sews 100 sleeves an hour.",
+      "a": "people, using fast machines",
+      "no": {
+       "robots, with nobody near": "machines-do-it-all",
+       "mostly families, each at home": "only-long-ago"
+      }
+     },
+     {
+      "id": "sign",
+      "show": "A cotton dress from 1850 hangs in a museum. The sign gives the name of the rich woman who wore it. The cotton came from a large farm in the South.",
+      "a": "the enslaved people who grew the cotton",
+      "no": {
+       "nobody, for one name is enough": "one-picture-is-all",
+       "the visitor who likes the dress best": "one-picture-is-all"
+      }
+     },
+     {
+      "id": "sari",
+      "show": "Asha wears jeans to school. On Saturday she wears a sari to her cousin’s wedding.",
+      "a": "People use old and new styles side by side.",
+      "no": {
+       "A sari is clothing from the past.": "only-long-ago",
+       "Asha has to choose one of the two.": "only-long-ago"
+      }
+     },
+     {
+      "id": "dance",
+      "show": "Ruby is Ojibwe. At a powwow this summer she dances in a jingle dress. On Monday she wears a hoodie to school.",
+      "a": "Native people live today and wear many things.",
+      "no": {
+       "Ruby has dressed up as somebody from long ago.": "only-long-ago",
+       "Ruby is Ojibwe only when she dances.": "only-long-ago"
+      }
+     },
+     {
+      "id": "patch",
+      "show": "An old jacket has six patches in different blues. A name is sewn into the collar, and a second one below it.",
+      "a": "It was mended and passed on.",
+      "no": {
+       "It was new when it was lost.": "one-picture-is-all",
+       "Two people wore it at once.": "one-picture-is-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-a-piece-of-clothing",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "a pair of pants",
+      "a jacket or a sweater",
+      "a sock",
+      "a hat or a cap"
+     ]
+    }
+   },
+   "materials": "the piece of clothing | a label, if it has one | paper and pencil",
+   "setup": "fetch it: {thing}; any one in the house will do | child is the detective",
+   "ask": "child finds out: 1 what is it made of? (label, or feel and guess) plant, animal or oil? | 2 how does it close: buttons, zipper, laces, elastic, or not at all? | 3 where are the seams? a person guided each one through a machine | 4 what is it good for: weather, work, sport, looking nice? | then ask: which part could nobody have had 200 years ago? | answer to look for: zippers like ours came in 1913, nylon in 1935, polyester about 1941; buttons, laces, cotton, wool and leather are much older | how could you check that?",
+   "watch": [
+    {
+     "see": "finds two materials in one thing",
+     "means": "very common",
+     "next": "ask: why may they have mixed them?"
+    },
+    {
+     "see": "says cotton for everything soft",
+     "means": "the most usual guess",
+     "next": "read the label together; many soft things are polyester"
+    },
+    {
+     "see": "there is no label, or it cannot be read",
+     "means": "happens",
+     "next": "guess by feel, and write: guess"
+    },
+    {
+     "see": "says the oldest parts are the simple ones",
+     "means": "good thinking",
+     "next": "ask: what did people use before the zipper?"
+    }
+   ],
+   "safety": "only clothes nobody is wearing | nothing around a neck | loose buttons: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "weave-a-small-piece",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mat": "two sheets of paper in two colors, blunt scissors, tape",
+      "how": "cut one sheet into strips about as wide as a finger; cut slits into the other one, not quite to the edge; weave the strips through",
+      "safe": "blunt scissors, sitting down"
+     },
+     {
+      "mat": "a piece of stiff cardboard as big as a hand, yarn, tape, blunt scissors",
+      "how": "cut small notches into two sides of the cardboard; wind yarn from notch to notch; weave a second piece of yarn through with your fingers",
+      "safe": "blunt scissors, sitting down; yarn never around a neck; put it away after"
+     },
+     {
+      "mat": "an old T-shirt nobody needs, scissors, a stiff piece of cardboard, tape",
+      "how": "you cut the shirt into strips; tape some side by side on the cardboard; your child weaves others through them",
+      "safe": "you do the cutting; strips never around a neck; put them away after"
+     }
+    ]
+   },
+   "materials": "{mat} | a clock",
+   "setup": "make a small mat, about as big as a hand: {how}",
+   "ask": "before you start, child guesses how many minutes it will take | weave: over one, under one; in the next row the other way round | stop the clock and measure the piece | ask: how many such pieces make the front of a shirt? lay your piece on one and count | how long would that take? | and the thread had to be spun first, and the shirt sewn | then ask: how many shirts would you own? what would you do with a hole?",
+   "watch": [
+    {
+     "see": "works out that a shirt would take many hours",
+     "means": "has the reason why people had few clothes",
+     "next": "ask: who in the house may have done it, and when?"
+    },
+    {
+     "see": "goes over and under in the same places each row",
+     "means": "the rows then slide apart",
+     "next": "say: look at the row before, and do the opposite"
+    },
+    {
+     "see": "gives up halfway",
+     "means": "it is slow work",
+     "next": "that is a finding: write down how far you got in ten minutes"
+    },
+    {
+     "see": "gets faster",
+     "means": "practice",
+     "next": "ask: how fast after a whole winter?"
+    }
+   ],
+   "safety": "{safe}"
+  },
+  {
+   "id": "dress-for-that-day",
+   "can": "fit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a woman who sells fish at a harbor in Scotland",
+      "when": "about 1750",
+      "day": "a wet, windy morning in March"
+     },
+     {
+      "who": "a rider who carries letters in England",
+      "when": "about 1700",
+      "day": "eight hours in the saddle, in summer"
+     },
+     {
+      "who": "a shepherd on a mountain in Spain",
+      "when": "about 1600",
+      "day": "a night outside in the fall"
+     },
+     {
+      "who": "a boy or a girl on a farm in Pennsylvania",
+      "when": "about 1780",
+      "day": "carrying hay in the heat"
+     }
+    ]
+   },
+   "materials": "paper and pencils",
+   "setup": "the person: {who} | the time: {when} | the day: {day}",
+   "ask": "child draws what this person may wear, and writes for each piece: made of what? why? | allowed: wool, linen, cotton, leather, fur, buttons, laces | not yet there: zippers, nylon, plastic, rubber boots | ask: what is the hardest thing to keep out: cold, wet or sharp things? | who may have made these clothes? | then ask: what do you wear for the same job today, and is it better? how could you check your drawing?",
+   "watch": [
+    {
+     "see": "gives a reason for each piece",
+     "means": "understands that clothes fit a life",
+     "next": "ask: and on a day off?"
+    },
+    {
+     "see": "draws rags",
+     "means": "may think that long ago means poor",
+     "next": "say: people took care with clothes; many were strong and well made"
+    },
+    {
+     "see": "uses a zipper or a rubber sole",
+     "means": "hard to think away",
+     "next": "ask: what did they use to close it?"
+    },
+    {
+     "see": "says: I would not wear that",
+     "means": "honest",
+     "next": "ask: what if everybody you know wore it?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "dates and names of fashions": "they mean little at this age",
+  "wearing costumes of other peoples": "their dress is not a costume",
+  "who has how many clothes": "private, and it shames",
+  "sewing a real garment": "too long for one card; weaving a small piece shows the same"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sewing_machine",
+  "https://en.wikipedia.org/wiki/Ready-made_garment",
+  "https://en.wikipedia.org/wiki/Synthetic_fiber",
+  "https://en.wikipedia.org/wiki/Trousers",
+  "https://en.wikipedia.org/wiki/Breeching_(boys)",
+  "https://en.wikipedia.org/wiki/Jeans",
+  "https://www.archives.gov/education/lessons/cotton-gin-patent",
+  "https://www.historians.org/perspectives-article/preparing-history-teachers-to-develop-young-peoples-historical-thinking-may-2012/"
+ ],
+ "lines": {
+  "stuff": "what is it made from?",
+  "stuff.r1": "linen is made from the stalks of the flax plant",
+  "stuff.r2": "cotton is the white fluff around the seeds of the cotton plant",
+  "stuff.r3": "denim is a strong cloth woven from cotton",
+  "stuff.r4": "straw is the dry stalk of a plant",
+  "stuff.r5": "hemp is a plant with long, strong threads in its stalk",
+  "stuff.r6": "corduroy can feel like fur, but here it is woven from cotton",
+  "stuff.r7": "grass is a plant",
+  "stuff.r8": "wool is the hair of sheep",
+  "stuff.r9": "leather is the skin of an animal, often a cow",
+  "stuff.r10": "silk is a thread that silkworms, which are caterpillars, spin for their cocoons",
+  "stuff.r11": "felt like this is pressed wool",
+  "stuff.r12": "it is the skin of a sheep with the wool still on it",
+  "stuff.r13": "an alpaca is an animal like a small llama",
+  "stuff.r14": "feathers come from birds",
+  "stuff.r15": "nylon was first made in 1935, from oil",
+  "stuff.r16": "polyester thread is made in factories from oil",
+  "stuff.r17": "it feels like a sheep, but polyester is made from oil",
+  "stuff.r18": "plastic is made from oil",
+  "stuff.r19": "acrylic looks and feels like wool, but it is made from oil",
+  "stuff.r20": "it looks like an animal, but the threads are made from oil",
+  "stuff.r21": "nylon is made from oil; it is light and strong",
+  "wear.jeans": "why were the rivets there?",
+  "wear.jeans.why": "heavy work pulls hard on pockets; the clothes fit the work",
+  "wear.boy": "what can we say?",
+  "wear.boy.why": "for more than 300 years little boys in Europe and America wore dresses; they are easy to put on and leave room to grow",
+  "wear.pants": "what does this show?",
+  "wear.pants.why": "pants are handy on a horse; other peoples of that time wore wraps and tunics",
+  "wear.gown": "why may that be?",
+  "wear.gown.why": "people keep what is costly; a plain work dress was patched, cut up and used as rags",
+  "wear.hours": "what follows from this?",
+  "wear.hours.why": "less work goes into each shirt; a person still guides the cloth",
+  "wear.today": "who makes our clothes now?",
+  "wear.today.why": "sewing is still done by millions of people; soft cloth is hard for a robot to handle",
+  "wear.sign": "who else belongs on this sign?",
+  "wear.sign.why": "on the large cotton farms of the South enslaved Black people, children too, planted and picked the cotton; they were not free, got no pay and had no choice",
+  "wear.sari": "what does this show?",
+  "wear.sari.why": "saris are thousands of years old in style and are worn by many millions of people today",
+  "wear.dance": "what is right?",
+  "wear.dance.why": "the dress belongs to a living tradition, and a hoodie is just as much hers",
+  "wear.patch": "what is a good guess?",
+  "wear.patch.why": "patches show repair, and two names point to two owners"
+ }
+}

@@ -1,0 +1,404 @@
+{
+ "topic": "sorting-by-attributes",
+ "understand": {
+  "rule": "a sort follows a rule: something every thing in the group shares",
+  "keep": "the rule stays the same to the last thing",
+  "many": "the same things can be sorted in more than one way",
+  "both": "with two rules at once, one thing can belong to both"
+ },
+ "can": {
+  "own": {
+   "claim": "produce",
+   "does": "sorts by a rule of own and tells it"
+  },
+  "again": {
+   "claim": "transfer",
+   "does": "sorts the same things again by another rule"
+  },
+  "check": {
+   "claim": "explain",
+   "does": "finds a thing that breaks the rule of its group"
+  },
+  "guess": {
+   "claim": "explain",
+   "does": "works out a rule from what is in and what is out"
+  },
+  "both": {
+   "claim": "transfer",
+   "does": "finds the place for a thing that fits two rules"
+  },
+  "clue": {
+   "claim": "recognize",
+   "does": "picks every shape that fits a spoken clue, whatever its size or turn"
+  }
+ },
+ "errors": {
+  "ignores-the-clue": {
+   "looks": "picks a shape that does not fit the clue",
+   "suggests": "may be picking what looks nice, or lost the clue",
+   "next": "say the clue again; touch each corner or side of one shape"
+  },
+  "usual-look-only": {
+   "looks": "leaves out a shape that fits, when it is turned, slanted or unusual",
+   "suggests": "may be looking for the usual picture of a shape, and leaves out turned, slanted or less common ones, such as an oval or a shape with five sides",
+   "next": "go around the shape with a finger and check it against the clue; then turn it: does the clue still fit?"
+  },
+  "missed-a-plain-one": {
+   "looks": "leaves out a plain shape that fits",
+   "suggests": "may have stopped looking too soon",
+   "next": "go through them one by one with a finger"
+  },
+  "follows-the-other-feature": {
+   "looks": "puts the new piece with the group that has more of its shape, when the groups go by color, or the other way round",
+   "suggests": "may be matching the first likeness seen, not what the whole group shares",
+   "next": "one group at a time: what is the same about all of these? then look at the new piece"
+  },
+  "rule-not-found": {
+   "looks": "puts the new piece in the wrong group, with nothing in that group to draw it there",
+   "suggests": "may not see yet what each group shares, or may be guessing",
+   "next": "sort real things together first and say the rule aloud"
+  }
+ },
+ "tasks": [
+  {
+   "id": "you-choose-the-rule",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "things": [
+      "about ten clean socks of different sizes and patterns",
+      "about ten spoons and lids, large and small, that do not break",
+      "about ten large toy animals, cars or blocks",
+      "about ten leaves you know are safe, of different shapes and sizes; wash hands after"
+     ]
+    }
+   },
+   "materials": "{things} | two or three bowls, boxes or spots on the floor",
+   "setup": "all in one pile | do not name a color, size or kind",
+   "ask": "say: put the ones together that go together | wait to the end | then: tell me about this group; how did you choose? | any rule that child keeps to is right",
+   "watch": [
+    {
+     "see": "keeps one rule, tells it",
+     "means": "may be sorting on purpose",
+     "next": "add one odd thing: where does it go?"
+    },
+    {
+     "see": "keeps one rule, cannot say it",
+     "means": "the rule is there | the words come later",
+     "next": "offer: I see all the big ones here; is that it?"
+    },
+    {
+     "see": "changes the rule partway",
+     "means": "may be matching each thing to the last one",
+     "next": "fewer things; say the rule each time one goes down"
+    },
+    {
+     "see": "puts pairs that go together, such as a spoon with a cup",
+     "means": "a sensible link: used together",
+     "next": "ask: what is the same about these two?"
+    },
+    {
+     "see": "makes a picture or a tower",
+     "means": "playing with the things",
+     "next": "enjoy it; ask again another day"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "now-another-way",
+   "can": "again",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "eight paper shapes: two big circles, two small circles, two big squares, two small squares",
+      "one": "size",
+      "a1": "big",
+      "a2": "small",
+      "two": "shape",
+      "start": "a big circle and a small circle on one sheet, a big square on the other"
+     },
+     {
+      "things": "eight socks: two big plain, two small plain, two big patterned, two small patterned",
+      "one": "size",
+      "a1": "big",
+      "a2": "small",
+      "two": "plain or patterned",
+      "start": "a big plain one and a small plain one on one sheet, a big patterned one on the other"
+     },
+     {
+      "things": "eight paper cards you draw: a circle or a square, with one dot or two dots in it, two cards of each kind",
+      "one": "shape",
+      "a1": "circles",
+      "a2": "squares",
+      "two": "number of dots",
+      "start": "a circle with one dot and a square with one dot on one sheet, a circle with two dots on the other"
+     }
+    ]
+   },
+   "materials": "{things} | two sheets of paper",
+   "setup": "all in one pile | adult begins: two sheets, one for {a1}, one for {a2} | sort them all together by {one}, then mix them up again",
+   "ask": "ask: can you sort them a new way, not by {one}? | wait | if stuck, put down three to start: {start} | then: what is the rule now? | one new way: by {two}",
+   "watch": [
+    {
+     "see": "finds a new rule, keeps to it",
+     "means": "may see that one thing can be sorted by more than one thing about it",
+     "next": "ask: is there a third way? (one more: by both at once, in four groups)"
+    },
+    {
+     "see": "goes back to {one}",
+     "means": "the first rule is sticky | very common at three and four",
+     "next": "adult starts the new groups, child goes on"
+    },
+    {
+     "see": "says it is already done",
+     "means": "may think there is one right way",
+     "next": "say: that way was right, and there are others"
+    },
+    {
+     "see": "starts the new way, slips back",
+     "means": "holding a new rule is hard",
+     "next": "say the new rule before each one"
+    }
+   ],
+   "safety": "paper pieces: not for a child who mouths things | adult does the cutting"
+  },
+  {
+   "id": "toy-made-a-slip",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "all": "a sock, a hat, a T-shirt, a spoon, a bowl, a plate, a cup",
+      "g1": "a sock, a hat, a T-shirt, a spoon",
+      "g2": "a bowl, a plate, a cup",
+      "ans": "the spoon; things to wear, things for eating and drinking"
+     },
+     {
+      "all": "a towel, a sock, a pillow, a wooden block, a can, a spoon, a hardcover book",
+      "g1": "a towel, a sock, a pillow, a wooden block",
+      "g2": "a can, a spoon, a hardcover book",
+      "ans": "the block; soft things, hard things"
+     },
+     {
+      "all": "a ball, an orange, a roll of tape, a cereal box, a shoebox, a hardcover book, a wooden block",
+      "g1": "a ball, an orange, a roll of tape, a cereal box",
+      "g2": "a shoebox, a hardcover book, a wooden block",
+      "ans": "the cereal box; things that roll, things that do not"
+     }
+    ]
+   },
+   "materials": "{all} | two sheets of paper | a sock or soft toy",
+   "setup": "one sheet for each group | Toy's groups: {g1} on one, {g2} on the other",
+   "ask": "Toy says: I sorted them by a rule, and I made one slip | ask: which one is in the wrong place? how do you know? | child moves it, tells Toy the rule | answer: {ans}",
+   "watch": [
+    {
+     "see": "finds it, tells the rule",
+     "means": "may be testing each thing against the rule",
+     "next": "child makes a slip for you to find"
+    },
+    {
+     "see": "finds it, says only: it does not go there",
+     "means": "sees it | the rule is harder to say",
+     "next": "ask: what are all the others in that group?"
+    },
+    {
+     "see": "moves something else, gives a reason",
+     "means": "may have found a rule of own | listen to it",
+     "next": "ask: does your rule fit all of them?"
+    },
+    {
+     "see": "sorts them all again",
+     "means": "may find that easier than hunting",
+     "next": "fine; ask what Toy had wrong"
+    }
+   ],
+   "safety": "nothing small enough to swallow or breakable"
+  },
+  {
+   "id": "what-is-my-rule",
+   "can": "guess",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "all": "a sock, a towel, a hat of soft cloth, a spoon, a block, a book, a soft toy",
+      "yes": "a sock, a towel, a hat of soft cloth",
+      "no": "a spoon, a block, a book",
+      "test": "a soft toy",
+      "rule": "soft"
+     },
+     {
+      "all": "an envelope, a paper bag, a sheet of newspaper, a spoon, a sock, a block, a paper napkin",
+      "yes": "an envelope, a paper bag, a sheet of newspaper",
+      "no": "a spoon, a sock, a block",
+      "test": "a paper napkin",
+      "rule": "made of paper"
+     },
+     {
+      "all": "a cup, a bowl, a cooking pot, a plate, a fork, a book, an empty jug",
+      "yes": "a cup, a bowl, a cooking pot",
+      "no": "a plate, a fork, a book",
+      "test": "an empty jug",
+      "rule": "can be filled with water"
+     }
+    ]
+   },
+   "materials": "{all} | two bowls or boxes: one is yes, one is no",
+   "setup": "adult keeps the rule secret | put in, saying only yes or no: yes: {yes}; no: {no}",
+   "ask": "hold up {test} | ask: yes or no? why? | put it where it goes | then: what is my rule? | the rule: {rule} | {test}: yes | another rule is right too, if it fits everything in both bowls",
+   "watch": [
+    {
+     "see": "puts it in yes, tells a rule that fits everything",
+     "means": "may be testing an idea against all of them",
+     "next": "your child has a secret rule for you"
+    },
+    {
+     "see": "puts it in yes, tells a rule that fits only some",
+     "means": "a good start",
+     "next": "hold up one that breaks it: does your rule fit this one?"
+    },
+    {
+     "see": "looks only at the yes bowl",
+     "means": "the no bowl is easy to forget",
+     "next": "ask: why are these not in?"
+    },
+    {
+     "see": "guesses yes, no reason",
+     "means": "may be luck: one try in two is right that way",
+     "next": "try two more things of your own choosing"
+    }
+   ],
+   "safety": "nothing small enough to swallow, sharp or breakable"
+  },
+  {
+   "id": "fits-both",
+   "can": "both",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "all": "a pair of sunglasses, a towel, a soft hat, a spoon",
+      "r1": "things to wear",
+      "r2": "soft things",
+      "o1": "the sunglasses",
+      "o2": "the towel",
+      "both": "the soft hat",
+      "none": "the spoon"
+     },
+     {
+      "all": "a ball, a fork, a plate, a sock",
+      "r1": "round things",
+      "r2": "things for the kitchen",
+      "o1": "the ball",
+      "o2": "the fork",
+      "both": "the plate",
+      "none": "the sock"
+     },
+     {
+      "all": "a hairbrush, a bowl, a cup with a handle, a sock",
+      "r1": "things with a handle",
+      "r2": "things you can fill with water",
+      "o1": "the hairbrush",
+      "o2": "the bowl",
+      "both": "the cup",
+      "none": "the sock"
+     }
+    ]
+   },
+   "materials": "{all} | two big rings on the floor, laid out with scarves; or drawn on paper, with a second sheet ready that has two overlapping rings",
+   "setup": "rings first side by side, not touching | one ring: {r1} | other ring: {r2} | put in {o1} and {o2}",
+   "ask": "hold up {both} | ask: where does this go? | let child try | if child says both: how can it be in both? | slide the scarf rings so that they overlap, or move the things to the sheet with overlapping rings: the middle is for both | then: where does {none} go? | answer: {both} in the middle, {none} outside",
+   "watch": [
+    {
+     "see": "wants it in both, or puts it across the two",
+     "means": "may see that one thing can fit two rules",
+     "next": "find another thing for the middle"
+    },
+    {
+     "see": "puts it in one ring, gives a good reason",
+     "means": "true for that ring",
+     "next": "ask: is it also one of these?"
+    },
+    {
+     "see": "puts {none} in a ring to be kind",
+     "means": "nothing likes being left out",
+     "next": "ask: does it fit the rule? then give it its own place outside"
+    },
+    {
+     "see": "moves the things about, forgets the rules",
+     "means": "two rules are a lot",
+     "next": "one ring only: in or out"
+    }
+   ],
+   "safety": "scarves flat on the floor, never round a neck, put away after | nothing small enough to swallow or breakable"
+  },
+  {
+   "id": "fits-the-clue",
+   "can": "clue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "shapeClue",
+   "params": {
+    "clues": [
+     "corners4",
+     "corners0",
+     "straight"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-group",
+   "can": "guess",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "ruleSort",
+   "params": {
+    "rules": [
+     "color",
+     "shape"
+    ]
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "sorting on screen by a rule of own": "no key can judge it",
+  "sorting by color only": "some children see colors differently; let it be one way among others",
+  "which one is the odd one out": "often has more than one good answer",
+  "counting the groups": "counting topics",
+  "solid shapes by flat and curved": "identifying-three-dimensional-shapes"
+ }
+}

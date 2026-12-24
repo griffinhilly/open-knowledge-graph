@@ -20,13 +20,25 @@ status: validated
 # Right-Click Menus and Context Actions
 
 ## Core Idea
-Right-clicking on objects in digital interfaces opens context menus with actions relevant to that specific item. These menus provide shortcuts to common tasks like copy, paste, delete, rename, and properties. Learning to use right-click menus is faster and more intuitive than navigating through menus at the top of applications.
+Right-clicking on objects in digital interfaces opens context menus with actions relevant to that specific item. These menus provide shortcuts to common tasks like copy, paste, delete, rename, and properties. It saves looking through the menus at the top. With no right button, tap a touchpad with two fingers, hold Control and click on a Mac, or keep a finger on the thing on a touchscreen.
 
 ## How It's Best Learned
-Practice right-clicking on different objects: files, folders, text, images, links. Notice how the menu changes based on what you clicked. Try the different options and observe what happens.
+To open the list, use the right button. On a touchpad tap, or press, with two fingers, on a Mac you can hold Control and click, and on a touchscreen use a long press.
+
+First only look. Open the list on a link, a photo on a web page, an empty place on the desktop and a word in a practice letter. Each time guess three lines, open the list and compare, then close it with Escape or a click elsewhere.
+
+Then make a practice file and a folder (on a Chromebook in the Files app) and work with the list alone: rename, copy, paste, throw into the bin and bring back. Point at the thing the job belongs to, so Rename at the file and Paste at the place where it should go.
+
+Before you choose, ask: does this line only show or copy something, or does it change something? Delete, Rename, Cut and Paste change something, so try them on the practice file only. On a web page do not download or install anything.
+
+If you cannot find a line on Windows, look for the small pictures at the top of the list and for Show more options.
 
 ## Common Misconceptions
-- Right-click does something destructive (it doesn't—it just shows options). - All right-click menus offer the same options (they vary by context). - You need to right-click to perform any action (most can also be done through menus).
+- "Opening the list does something bad." It only shows. Close it with Escape.
+- "The list is safe, so every line is safe." Delete and Rename change the file. Read first.
+- "The list is the same everywhere." It belongs to the thing under the pointer.
+- "You must right-click to do these things." Nearly all of them are in another menu too, and many have keys.
+- "A Mac or a tablet has no right-click." Use two fingers, Control and click, or a long press.
 
 ## Questions
 
@@ -44,12 +56,12 @@ Practice right-clicking on different objects: files, folders, text, images, link
 - question: "You accidentally right-click a file you didn't mean to interact with. What will happen?"
   type: multiple-choice
   options:
-    - "The file will be deleted immediately"
-    - "Nothing changes — a menu appears and you can dismiss it by pressing Escape"
-    - "The file opens in its default application"
-    - "The file is moved to a temporary folder until you confirm"
+    - "The file goes to the bin at once"
+    - "A list appears; Escape or a click elsewhere closes it"
+    - "The file opens in the program it belongs to"
+    - "The file waits in another folder until you confirm"
   answer: 1
-  explanation: "Right-clicking is always safe — it only displays a list of possible actions. Nothing happens until you click one of those options. If a menu appears by mistake, pressing Escape or clicking elsewhere dismisses it with no effect on the file."
+  explanation: "A right-click on a file opens a list and leaves the file as it is. Something happens only when you choose a line."
 
 - question: "Right-clicking on a file immediately starts deleting it."
   type: true-false
@@ -73,6 +85,8 @@ Most things on a computer screen can be interacted with in more than one way. Th
 
 The key insight is that the menu is *adaptive*. Right-click a photo file and you might see "Open with," "Edit," "Share," and "Print." Right-click a link on a webpage and you see "Open in new tab," "Copy link address," and "Save link as." Right-click an empty spot on the desktop and you get options like "New Folder" and "Display settings." The computer is offering you only the actions that make sense for the thing you clicked — which is much more useful than hunting through menus at the top of the screen.
 
-Common actions you will find across many context menus: **Copy** and **Paste** (for moving content), **Rename** (for files and folders), **Delete** (to send something to the trash), **Properties** (to see details about an item), and **Open with** (to choose which app handles a file). These same actions exist in the menus at the top of applications, but the right-click menu puts them one click away instead of three.
+Common actions you will find across many context menus: **Copy** and **Paste** (for moving content), **Rename** (for files and folders), **Delete** (to send something to the trash), **Properties** on Windows, **Get Info** on a Mac (to see details about a thing), and **Open with** (to choose which app handles a file). These same actions exist in the menus at the top of applications, but the right-click menu puts them one click away instead of three.
 
-The single most important thing to understand is that right-clicking is *safe* — it never changes anything by itself. The menu is just a list of options. Nothing happens until you click one of those options. If you accidentally right-click something and a menu appears, you can dismiss it by pressing Escape or clicking somewhere else. So right-clicking is always safe to explore. Try it on different objects to discover what options each one offers — this is one of the fastest ways to learn what your computer can do.
+Some lists hold useful lines that you may not expect. A word with a red wavy line offers other spellings. A tab in the browser offers to close all the other tabs. The icon of an open program, in the row at the edge of the screen, offers to quit it or close its window.
+
+**Opening the list does not change your file.** Press Escape or click elsewhere to close it. So you may open it on anything to see what is offered. The lines themselves are not all harmless: Delete, Rename, Cut and Paste change something. Delete mostly puts a file in the bin. To bring it back, open the bin and right-click the file: the line is Restore, or Put Back on a Mac. But a file deleted from a USB drive on Windows is mostly gone at once, and emptying the bin erases everything in it for good. Try those on a practice file first. If a line surprises you, use Undo at once.

@@ -1,0 +1,181 @@
+{
+ "title": "Area of odd shapes",
+ "intro": "Your child is learning that every flat shape has an area, also one with curves. They count whole squares and pair up bits, and for curved shapes an answer of about so many is fine.",
+ "errors": {
+  "counts-halves-as-wholes": {
+   "means": "Your child may be counting pieces, not how much they cover.",
+   "next": "Color two halves and ask, \"How many whole squares is that?\""
+  },
+  "leaves-the-halves-out": {
+   "means": "Your child may think that a half does not count.",
+   "next": "Ask, \"Is this bit inside the shape?\""
+  },
+  "slips-in-the-count": {
+   "means": "Your child may be slipping while adding.",
+   "next": "Write down each part, then add."
+  },
+  "adds-the-sides": {
+   "means": "Your child may be mixing up area and the way around.",
+   "next": "Draw one of the rectangles and count its squares."
+  },
+  "leaves-a-part-out": {
+   "means": "Your child may be stopping after the first step.",
+   "next": "Ask, \"Which part of the shape is not counted yet?\""
+  },
+  "forgets-the-cut": {
+   "means": "Your child may be forgetting the part that is gone.",
+   "next": "Draw it and cross out the corner."
+  },
+  "adds-the-cut": {
+   "means": "Your child may be adding because there are two parts.",
+   "next": "Ask, \"Is the shape larger or smaller after the cut?\""
+  }
+ },
+ "tasks": {
+  "wholes-and-halves": {
+   "title": "Wholes and halves",
+   "about": "This checks whether your child can add whole squares and half squares."
+  },
+  "put-on-and-cut-off": {
+   "title": "Put on, cut off",
+   "about": "This checks whether your child can find the area of joined rectangles or a shape with a corner cut off."
+  },
+  "least-and-most": {
+   "title": "Least and most",
+   "materials": "Squared paper with small squares, a pencil and two colors, and {th}.",
+   "setup": "Lay {th} flat on the paper and trace around it. Its outline is {x}. It should cover at least 10 squares; if not, take something larger. {s}.",
+   "say": "First ask, \"About how many squares does it cover?\" Write the guess down. Then count the squares wholly inside: that is the least. Add all the squares the line cuts through: that is the most. Ask, \"Where between the two do you think it is? How can you get closer?\" Answer: the least plus about half of the cut squares, or pair a large bit with a small one.",
+   "watch": [
+    {
+     "see": "Pairs bits to make whole squares and says about.",
+     "means": "Your child may see that an estimate can be a good answer.",
+     "next": "Ask, \"Would smaller squares bring you closer? Why?\""
+    },
+    {
+     "see": "Counts every cut square as a whole.",
+     "means": "That gives the most, which is more than the real area.",
+     "next": "Ask, \"How much of this square is inside?\""
+    },
+    {
+     "see": "Wants one exact number.",
+     "means": "That is normal. A curve does not give one here.",
+     "next": "Say, \"Tell me a number that is surely too small, and one that is surely too large.\""
+    },
+    {
+     "see": "Counts along the line, not inside.",
+     "means": "Your child may be looking for the way around.",
+     "next": "Color the inside, then count what is colored."
+    }
+   ],
+   "safety": "Keep pencil points away from faces. With a leaf: nothing in the mouth, no berries, and nothing from beside a busy road.",
+   "values": {
+    "a plastic cup or a mug that is empty and cool": "Use a plastic cup, or a mug that is empty and cool",
+    "hold it still with one hand": "Hold it still with one hand",
+    "only from a plant you know is safe; wash hands after": "Take a leaf only from a plant you know is safe, and wash hands after",
+    "nothing with a sharp edge": "Use nothing with a sharp edge"
+   }
+  },
+  "two-ways-for-an-l": {
+   "title": "Two ways for an L",
+   "materials": "Squared paper and a pencil.",
+   "setup": "Draw a shape like an L, {W} squares wide and {H} high, with a corner {mw} wide and {mh} high missing at the top right.",
+   "say": "\"Find its area without counting every square.\" Then say, \"Find it another way and compare.\" Ask, \"Which way did you like better? Why must both give the same?\" Answer: {t} squares. One way: {s}. Another way: {f}.",
+   "watch": [
+    {
+     "see": "Cuts it into two rectangles.",
+     "means": "Your child may be using what they know on a new shape.",
+     "next": "Ask, \"Can you cut it in another direction?\""
+    },
+    {
+     "see": "Fills it up to a full rectangle and takes the corner away.",
+     "means": "That is a clever way.",
+     "next": "Ask, \"When is that quicker than cutting?\""
+    },
+    {
+     "see": "Says {full}.",
+     "means": "Your child may be multiplying the longest sides.",
+     "next": "Ask, \"Is there anything in this corner?\""
+    },
+    {
+     "see": "Counts every square.",
+     "means": "That is right, and good for checking.",
+     "next": "Ask, \"How many are in this row? Which other rows are like it?\""
+    }
+   ]
+  },
+  "make-me-one": {
+   "title": "Make me one",
+   "materials": "Squared paper, a pencil and a ruler if wanted.",
+   "setup": "Show how a slanted line from corner to corner cuts a square in half.",
+   "say": "\"Draw a shape in one piece that covers {n} squares, with {h} half squares in it.\" Then say, \"Check it by counting.\" Ask, \"Could someone else draw a very different one?\" Answer: {w} whole squares and {h} halves; many shapes are right.",
+   "watch": [
+    {
+     "see": "Plans the whole squares first, then adds halves.",
+     "means": "Your child may know that {h} halves are worth less than {h} squares.",
+     "next": "Say, \"Now make the same area with no halves.\""
+    },
+    {
+     "see": "Draws {n} whole squares and {h} halves on top.",
+     "means": "Your child may be counting the halves as extra.",
+     "next": "Ask, \"How much is it now, with the halves?\""
+    },
+    {
+     "see": "Has a different number after checking.",
+     "means": "That is normal in designing.",
+     "next": "Ask, \"What could you add or take away?\""
+    },
+    {
+     "see": "Draws two shapes that touch only at a corner.",
+     "means": "This is worth talking about.",
+     "next": "Agree together that sides must touch, or allow it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "halves.w9h6": "How much is that altogether? Tap one. Then tap the check mark.",
+  "halves.w9h6.why": "Two halves make one whole square, so 6 halves make 3 whole squares. 9 + 3 = 12.",
+  "halves.w7h4": "How much is that altogether? Tap one. Then tap the check mark.",
+  "halves.w7h4.why": "Two halves make one whole square, so 4 halves make 2 whole squares. 7 + 2 = 9.",
+  "halves.w12h8": "How much is that altogether? Tap one. Then tap the check mark.",
+  "halves.w12h8.why": "Two halves make one whole square, so 8 halves make 4 whole squares. 12 + 4 = 16.",
+  "halves.w5h6": "How much is that altogether? Tap one. Then tap the check mark.",
+  "halves.w5h6.why": "Two halves make one whole square, so 6 halves make 3 whole squares. 5 + 3 = 8.",
+  "halves.w10h2": "How much is that altogether? Tap one. Then tap the check mark.",
+  "halves.w10h2.why": "Two halves make one whole square, so 2 halves make 1 whole square. 10 + 1 = 11.",
+  "halves.w8h8": "How much is that altogether? Tap one. Then tap the check mark.",
+  "halves.w8h8.why": "Two halves make one whole square, so 8 halves make 4 whole squares. 8 + 4 = 12.",
+  "halves.w6h4": "How much is that altogether? Tap one. Then tap the check mark.",
+  "halves.w6h4.why": "Two halves make one whole square, so 4 halves make 2 whole squares. 6 + 2 = 8.",
+  "halves.w11h6": "How much is that altogether? Tap one. Then tap the check mark.",
+  "halves.w11h6.why": "Two halves make one whole square, so 6 halves make 3 whole squares. 11 + 3 = 14.",
+  "halves.w14h4": "How much is that altogether? Tap one. Then tap the check mark.",
+  "halves.w14h4.why": "Two halves make one whole square, so 4 halves make 2 whole squares. 14 + 2 = 16.",
+  "halves.w4h10": "How much is that altogether? Tap one. Then tap the check mark.",
+  "halves.w4h10.why": "Two halves make one whole square, so 10 halves make 5 whole squares. 4 + 5 = 9.",
+  "halves.w15h6": "How much is that altogether? Tap one. Then tap the check mark.",
+  "halves.w15h6.why": "Two halves make one whole square, so 6 halves make 3 whole squares. 15 + 3 = 18.",
+  "halves.w3h8": "How much is that altogether? Tap one. Then tap the check mark.",
+  "halves.w3h8.why": "Two halves make one whole square, so 8 halves make 4 whole squares. 3 + 4 = 7.",
+  "parts.join-4325": "How large is the whole shape? Tap one. Then tap the check mark.",
+  "parts.join-4325.why": "Work out each rectangle: 4 × 3 = 12 and 2 × 5 = 10. Together that is 22 squares.",
+  "parts.join-6233": "How large is the whole shape? Tap one. Then tap the check mark.",
+  "parts.join-6233.why": "Work out each rectangle: 6 × 2 = 12 and 3 × 3 = 9. Together that is 21 squares.",
+  "parts.join-7243": "How large is the whole shape? Tap one. Then tap the check mark.",
+  "parts.join-7243.why": "Work out each rectangle: 7 × 2 = 14 and 4 × 3 = 12. Together that is 26 squares.",
+  "parts.join-3316": "How large is the whole shape? Tap one. Then tap the check mark.",
+  "parts.join-3316.why": "Work out each rectangle: 3 × 3 = 9 and 1 × 6 = 6. Together that is 15 squares.",
+  "parts.cut-8432": "How large is the shape now? Tap one. Then tap the check mark.",
+  "parts.cut-8432.why": "The rectangle had 8 × 4 = 32. The corner is 3 × 2 = 6. Take it away and 26 squares are left.",
+  "parts.cut-5513": "How large is the shape now? Tap one. Then tap the check mark.",
+  "parts.cut-5513.why": "The rectangle had 5 × 5 = 25. The corner is 1 × 3 = 3. Take it away and 22 squares are left.",
+  "parts.cut-7642": "How large is the shape now? Tap one. Then tap the check mark.",
+  "parts.cut-7642.why": "The rectangle had 7 × 6 = 42. The corner is 4 × 2 = 8. Take it away and 34 squares are left.",
+  "parts.cut-10321": "How large is the shape now? Tap one. Then tap the check mark.",
+  "parts.cut-10321.why": "The rectangle had 10 × 3 = 30. The corner is 2 × 1 = 2. Take it away and 28 squares are left.",
+  "parts.join-5423": "How large is the whole shape? Tap one. Then tap the check mark.",
+  "parts.join-5423.why": "Work out each rectangle: 5 × 4 = 20 and 2 × 3 = 6. Together that is 26 squares.",
+  "parts.cut-6523": "How large is the shape now? Tap one. Then tap the check mark.",
+  "parts.cut-6523.why": "The rectangle had 6 × 5 = 30. The corner is 2 × 3 = 6. Take it away and 24 squares are left."
+ }
+}

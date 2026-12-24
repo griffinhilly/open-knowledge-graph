@@ -1,0 +1,11 @@
+{
+ "id": "describing-2d-shapes",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Sofia is wrong — both shapes have 4 sides and 4 corners, which makes them related shapes with shared attributes\"",
+   "new": "    - \"Sofia is wrong — both have 4 sides and 4 corners, so they share attributes\"",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

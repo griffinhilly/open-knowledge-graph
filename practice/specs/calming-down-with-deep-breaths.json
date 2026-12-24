@@ -1,0 +1,334 @@
+{
+ "topic": "calming-down-with-deep-breaths",
+ "understand": {
+  "what": "slow, easy breathing, most of all a long breath out, can help a body slow down",
+  "stay": "the feeling may still be there, and that is ok",
+  "how-sure": "in a trial of 342 children, about 7 years old on average and calm at the time, a one-minute video of four slow breaths lowered heart rate a little | it was not tried with upset children or with children of 2 to 6 | an undergraduate thesis with fifty children of 4 and 5 tried a short session that mixed deep breathing with other mindfulness exercises, and did not find clear help with a frustrating task",
+  "choice": "an offer an adult makes and does too, never a demand or a test | other things calm as well: a cuddle, water, a quiet place, moving away"
+ },
+ "can": {
+  "play": {
+   "claim": "produce",
+   "does": "plays with long slow breaths in a calm moment"
+  },
+  "teach": {
+   "claim": "transfer",
+   "does": "shows a toy how to breathe slowly"
+  },
+  "choice": {
+   "claim": "explain",
+   "does": "knows breathing is one choice and that a feeling can stay a while"
+  },
+  "see": {
+   "claim": "recognize",
+   "does": "sees an adult use a slow breath"
+  },
+  "real": {
+   "claim": "produce",
+   "does": "is offered slow breathing with an adult in a hard moment; may take it or leave it"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "long-breath-games",
+   "can": "play",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "a light soft toy",
+      "game": "lie on your back with the toy on your tummy; give it a slow ride up and down"
+     },
+     {
+      "need": "an empty bowl",
+      "game": "this is pretend soup, too hot; cool it with a long soft breath and do not spill"
+     },
+     {
+      "need": "none",
+      "game": "let us be a snake with a long, long, quiet hiss"
+     },
+     {
+      "need": "none",
+      "game": "let us hum one low note, and stop as soon as we want to breathe in"
+     },
+     {
+      "need": "your hands",
+      "game": "slide a finger up your thumb and breathe in, slide down and breathe out; then the next finger; stop after three or four fingers"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "a calm moment, sitting or lying down | adult does it too",
+   "ask": "say: {game} | three or four breaths, then a rest | the way out is long and soft; the way in comes by itself | ask: again, or enough?",
+   "watch": [
+    {
+     "see": "breath gets longer or softer",
+     "means": "has found the slow way out",
+     "next": "let child lead one for you"
+    },
+    {
+     "see": "huffs hard and fast",
+     "means": "blowing hard is what blowing usually means",
+     "next": "say: so softly that nobody can hear it"
+    },
+    {
+     "see": "lifts shoulders and holds the breath",
+     "means": "big breath was heard, slow was not",
+     "next": "leave out the word deep; only do the way out"
+    },
+    {
+     "see": "giggles",
+     "means": "it is funny",
+     "next": "laugh too; that is a fine end"
+    }
+   ],
+   "safety": "three or four breaths, then a rest; stop if dizzy | never hold the breath | nothing small enough to breathe in near the mouth | child with asthma or another breathing illness: do what the doctor advised"
+  },
+  {
+   "id": "teach-pip-slow",
+   "can": "teach",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "slip": "very fast, huff, huff, huff",
+      "tip": "make the way out as long as a snake's hiss"
+     },
+     {
+      "slip": "loudly, like a big storm",
+      "tip": "blow so softly that a feather would hardly move"
+     },
+     {
+      "slip": "with shoulders right up to the ears",
+      "tip": "let the shoulders drop, like a coat sliding off"
+     }
+    ]
+   },
+   "materials": "a toy as Pip",
+   "setup": "Pip says: I can breathe slowly! | adult makes Pip breathe the wrong way: {slip}",
+   "ask": "ask: is that slow? show Pip how you do it | Pip copies child exactly | Pip does it a bit better each time | what helps Pip: {tip}",
+   "watch": [
+    {
+     "see": "shows a slower, softer breath",
+     "means": "can do it when calm and show it",
+     "next": "Pip asks: and when could I use that?"
+    },
+    {
+     "see": "shows Pip a fast one",
+     "means": "may be playing, or slow is not clear yet",
+     "next": "adult and Pip do a long quiet \"shh\" together"
+    },
+    {
+     "see": "tells Pip in words",
+     "means": "knows how to say it",
+     "next": "say: Pip did not get it; show Pip"
+    },
+    {
+     "see": "laughs at Pip and copies the wrong way",
+     "means": "the wrong way is fun",
+     "next": "let Pip do it wrong once more while child watches; then slow together"
+    }
+   ],
+   "safety": "wrong way: adult does it through Pip, once or twice only | child takes three or four breaths, then a rest; stop if dizzy"
+  },
+  {
+   "id": "pip-says-no-thanks",
+   "can": "choice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "Pip's drawing got wet and tore",
+      "says": "no, I want my drawing",
+      "feel": "sad"
+     },
+     {
+      "event": "Pip had to stop playing to go home",
+      "says": "no, leave me alone",
+      "feel": "cross"
+     },
+     {
+      "event": "a big dog barked behind a fence",
+      "says": "I cannot, my heart goes too fast",
+      "feel": "scared"
+     },
+     {
+      "event": "Pip's friend said: I do not want to play",
+      "says": "I did, and I still feel bad",
+      "feel": "sad"
+     }
+    ]
+   },
+   "materials": "a toy as Pip | a cushion | an empty cup",
+   "setup": "say: {event} | a friend says: take a breath, Pip | Pip says: {says}",
+   "ask": "ask: is that ok? what could we do for Pip now? | let child do it | could be: sit close, a cuddle if Pip wants one, water, a quiet place, fix what went wrong, wait and try a breath later | then say: Pip may still feel a bit {feel}, and that is ok",
+   "watch": [
+    {
+     "see": "offers something else, or company",
+     "means": "knows there are many ways",
+     "next": "ask Pip: did that help a bit?"
+    },
+    {
+     "see": "tells Pip to breathe anyway",
+     "means": "may have heard it said like that",
+     "next": "say: Pip can choose; what else is there?"
+    },
+    {
+     "see": "says Pip must stop crying or stop being {feel}",
+     "means": "may have heard this",
+     "next": "say: Pip can feel {feel} as long as it takes; we stay near"
+    },
+    {
+     "see": "wants to fix the problem",
+     "means": "often a good help",
+     "next": "fix it in play, and see how Pip is"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "my-own-breath",
+   "can": "see",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "moment": "waiting in a long line",
+      "words": "this is slow, and I am getting grumpy; I will breathe out slowly"
+     },
+     {
+      "moment": "before a phone call you do not look forward to",
+      "words": "I am a bit nervous; I will breathe out slowly first"
+     },
+     {
+      "moment": "after hurrying to get somewhere",
+      "words": "that was a rush; I will breathe out slowly"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "a small true moment: {moment}",
+   "ask": "adult says: {words} | take one or two slow breaths, long on the way out, so child can see | go on with the day | child need not do it",
+   "watch": [
+    {
+     "see": "breathes with you",
+     "means": "joins in",
+     "next": "enjoy it; no more needed"
+    },
+    {
+     "see": "asks why you do that",
+     "means": "wants to know",
+     "next": "say: it helps me slow down; sometimes a bit, sometimes a lot"
+    },
+    {
+     "see": "blows at you or giggles",
+     "means": "makes a game of it",
+     "next": "blow back softly"
+    },
+    {
+     "see": "takes no notice",
+     "means": "may have seen it all the same",
+     "next": "do it again another day"
+    }
+   ],
+   "safety": "driving: eyes open and on the road"
+  },
+  {
+   "id": "breathe-near-me",
+   "can": "real",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "way": [
+      "with your child on your lap, if your child wants that",
+      "sitting on the floor a little way off",
+      "with a soft \"shh\" or a hum on the way out"
+     ]
+    }
+   },
+   "materials": "yourself",
+   "setup": "child is upset | first make it safe | get down low | few words | your own breath first",
+   "ask": "adult breathes slowly and lets it be heard, {way} | say once, at most: you can breathe with me, or not | then wait | child's crying may go on | talk about what happened later",
+   "watch": [
+    {
+     "see": "breathing slows, or child leans in",
+     "means": "your calm company may help",
+     "next": "stay a while; no praise for being calm"
+    },
+    {
+     "see": "cries on",
+     "means": "needs more time | crying is fine",
+     "next": "stay near; no need to say it again"
+    },
+    {
+     "see": "shouts: I do not want to breathe",
+     "means": "heard it as an order",
+     "next": "say: ok, no breathing; I am here"
+    },
+    {
+     "see": "wants to be alone",
+     "means": "needs space",
+     "next": "move back, stay in sight or within hearing"
+    },
+    {
+     "see": "cries hard or gets a fright, then holds breath, turns blue or passes out",
+     "means": "not a calming matter",
+     "next": "lay child down, flat or on their side, away from hard and sharp things; do not hold child upright | take out food or objects you can see in the mouth; put nothing in | no shaking | call 911 or your emergency number if not breathing again after 1 minute, if jerking lasts more than 1 minute, or if anything makes you unsure | after: hug, no blame | first time it happens: call child's doctor now"
+    },
+    {
+     "see": "wheezes or struggles for air, or lips look blue or gray with no crying fit just before",
+     "means": "an illness, not a feeling",
+     "next": "call 911 or your emergency number now if any of these: struggles for each breath | very tight wheeze | can barely speak or cry | blue or gray lips or face | hard to wake, passed out or stopped breathing | may have choked on something | began suddenly after a sting, a medicine or a food | go to the emergency room now if the wheeze is loud, the ribs pull in with each breath, or it gets worse | any other wheeze: call child's doctor now | use the medicine plan if child has one"
+    },
+    {
+     "see": "is upset very often, or for very long",
+     "means": "worth a word with someone who knows children's health",
+     "next": "talk to child's doctor"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "an offer, no score | never make it a condition for a hug, a turn or going back to play"
+  }
+ ],
+ "left_out": {
+  "blow a tissue, hug a cushion": "feeling-angry has them",
+  "smell a flower, blow a candle": "in the lesson | real candles stay out of it",
+  "breathing after running": "body-signals-for-emotions has it",
+  "score or sticker for calming down": "rewards hiding a feeling",
+  "any screen task": "a tablet cannot know if a child is calmer"
+ }
+}

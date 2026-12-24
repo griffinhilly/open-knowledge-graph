@@ -1,0 +1,158 @@
+{
+ "title": "Left and right",
+ "intro": "Your child is learning the two sides of their own body, and that a left hand stays a left hand after turning round. Mixing them up is usual for years, so this is practice with no pass or fail.",
+ "errors": {},
+ "tasks": {
+  "band-hand": {
+   "title": "The band hand",
+   "materials": "A loose cloth band or a washable pen dot.",
+   "setup": "Put the band on your child's left wrist, always the same side. Say, \"This is your left. The other is your right.\" Sit beside your child, the same way round, and keep your own hands still.",
+   "say": "\"Use your {side} hand to {job}.\" Both hands are free at the start.",
+   "watch": [
+    {
+     "see": "Uses the {side} hand and looks for the band first.",
+     "means": "The band is doing its job: left has it, right does not.",
+     "next": "Keep the band for days, on the same side each time."
+    },
+    {
+     "see": "Uses the other hand.",
+     "means": "This is usual. It may just be the hand your child likes to use.",
+     "next": "Touch the {side} hand lightly and say, \"This one is {side}. That one is {other}.\""
+    },
+    {
+     "see": "Uses both.",
+     "means": "It is fun.",
+     "next": "Ask for one hand at a time."
+    },
+    {
+     "see": "Does it without looking at the band.",
+     "means": "Your child may be starting to feel the side. It may also be luck, since with two hands half of all guesses are right.",
+     "next": "Play again on other days, with left and right mixed."
+    }
+   ],
+   "safety": "Keep the band loose and take it off for sleep. Do not use it for a child who chews such things. Never tie string round a wrist."
+  },
+  "which-side-first": {
+   "title": "Which side first?",
+   "materials": "Clothes at dressing time.",
+   "setup": "Sit behind or beside your child. Use {thing}. This turn is for {way}.",
+   "say": "\"Which side goes first, left or right?\" Your child says it, then does it. Whatever your child does, name the side it was. With shoes, look at the shape together to see which foot each one fits.",
+   "watch": [
+    {
+     "see": "Says a side and uses it.",
+     "means": "The word and the side may be coming together.",
+     "next": "Say the other side for the second one."
+    },
+    {
+     "see": "Says one side and uses the other.",
+     "means": "This is usual.",
+     "next": "Say which side it was, with no fuss."
+    },
+    {
+     "see": "Says, \"This one.\"",
+     "means": "Your child knows which, but not the word yet.",
+     "next": "Give the word for that side."
+    },
+    {
+     "see": "Puts a shoe on the wrong foot.",
+     "means": "This is a second puzzle, apart from the words.",
+     "next": "Say, \"This shoe is for the other foot.\" Swap it."
+    },
+    {
+     "see": "Is in a hurry or cross.",
+     "means": "It is not the moment.",
+     "next": "Just dress. You say the sides."
+    }
+   ]
+  },
+  "turn-around": {
+   "title": "Turn around",
+   "materials": "The wrist band.",
+   "setup": "Stand side by side, facing the same way. Your child holds up the {side} hand and keeps it up. The band marks only the left hand, so the hand that is up may be the one without it.",
+   "say": "\"Keep it up. Turn with me to {look}.\" Then ask, \"Which hand is up now? How do you know?\" For you to know: it is still the {side}, because it goes round with the body.",
+   "watch": [
+    {
+     "see": "Says it is still the {side}, and shows how, such as by which hand has the band.",
+     "means": "Your child may see that sides belong to the body. The word alone may only repeat what you said.",
+     "next": "Ask, \"And if you lie down?\""
+    },
+    {
+     "see": "Says it is now the {other}.",
+     "means": "Your child may think the side belongs to the room.",
+     "next": "Look at the band. Ask, \"Did it jump to the other hand?\" Turn again slowly."
+    },
+    {
+     "see": "Changes hands while turning.",
+     "means": "It is a lot to do at once.",
+     "next": "Hold that hand and turn together."
+    },
+    {
+     "see": "Spins.",
+     "means": "It is fun.",
+     "next": "Spin, stop, then look for the band."
+    }
+   ],
+   "safety": "Clear the floor and turn slowly.",
+   "values": {
+    "the wall behind you both": "the wall behind us"
+   }
+  },
+  "child-is-the-guide": {
+   "title": "Your child is the guide",
+   "materials": "The wrist band.",
+   "setup": "Go {where}. You are going to {to}. Your child walks in front and you just behind, both facing the same way.",
+   "say": "\"You are the guide. Which way?\" At each corner your child says left, right or straight on. Do what is said, and stop before you bump into anything. Your child may point as well. If the word and the arm differ, follow the arm.",
+   "watch": [
+    {
+     "see": "Says a side and points the same way.",
+     "means": "The word and the side may fit.",
+     "next": "Ask for two turns ahead."
+    },
+    {
+     "see": "Says one side and points the other way.",
+     "means": "The arm often knows first.",
+     "next": "Go where the arm points and say the name of that side."
+    },
+    {
+     "see": "Only points.",
+     "means": "That is fine. The word comes later.",
+     "next": "You say the word each time."
+    },
+    {
+     "see": "Says, \"This way.\"",
+     "means": "Your child has the plan, but not the word.",
+     "next": "Ask, \"Is that the band side?\" If so, say, \"Then it is left.\""
+    }
+   ],
+   "safety": "Never on a street or in a parking lot. Keep the floor clear, and hold hands near cars."
+  },
+  "beside-me": {
+   "title": "Beside me",
+   "materials": "Something unbreakable: {thing}.",
+   "setup": "Your child sits on the floor, legs forward, with the band on and the thing in their lap. Sit behind or beside, the same way round, with your hands still.",
+   "say": "\"Put it on your {side} side.\" Then let your child tell you where to put it: on their left or their right.",
+   "watch": [
+    {
+     "see": "Puts it on the {side} side.",
+     "means": "Your child may use the side for places near the body.",
+     "next": "Ask, \"What is on your other side?\""
+    },
+    {
+     "see": "Puts it in front.",
+     "means": "Your child heard: near me.",
+     "next": "Touch the {side} knee and say, \"Next to this one.\""
+    },
+    {
+     "see": "Puts it on the {other} side.",
+     "means": "This is usual.",
+     "next": "Move it over and look at the band together."
+    },
+    {
+     "see": "Puts it on your side.",
+     "means": "Your child may be thinking of you.",
+     "next": "Say, \"That is by me. Now by you.\""
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "title": "Choosing and keeping fruit and vegetables",
+ "intro": "Your cook is learning that picked fruit and vegetables still change, how to choose them for the day they will be eaten, and where each one keeps.",
+ "errors": {
+  "forgets-the-cold": {
+   "means": "Your cook may think the fruit bowl suits all fruit.",
+   "next": "Ask, \"How does it look after two warm days?\""
+  },
+  "does-not-wait-for-ripe": {
+   "means": "Your cook may not know which fruits go on ripening.",
+   "next": "Press gently together and ask, \"Is it ready to eat today?\""
+  },
+  "cold-for-all": {
+   "means": "A refrigerator may seem best for everything.",
+   "next": "Put one tomato in the cold and one on the counter and taste both."
+  },
+  "cut-is-whole": {
+   "means": "Your cook may think the rind still protects a cut fruit.",
+   "next": "Ask, \"Where can germs get in now?\""
+  }
+ },
+ "tasks": {
+  "where-does-it-live": {
+   "title": "Where does it live?",
+   "about": "This checks whether your cook knows where fresh fruit and vegetables keep best."
+  },
+  "for-which-day": {
+   "title": "For which day?",
+   "materials": "A shop or market, or pictures of {fruit}, and money or a list.",
+   "setup": "You want to eat {fruit} {day}.",
+   "say": "Ask, \"Which ones do you take? How can you tell without squeezing them all?\" One answer: {pick}. Ask, \"What would you take if the day were another one? Where do they stay until then?\"",
+   "watch": [
+    {
+     "see": "Thinks of the day before the look.",
+     "means": "Your cook may plan backwards.",
+     "next": "Ask, \"And if you need some today and some on Sunday?\""
+    },
+    {
+     "see": "Takes the prettiest.",
+     "means": "Shops want us to.",
+     "next": "Ask, \"Is it pretty today, or pretty on the day we eat it?\""
+    },
+    {
+     "see": "Presses hard with a thumb.",
+     "means": "Your cook wants to be sure.",
+     "next": "Say, \"The whole hand, gently. Bruises spoil it for the next person.\""
+    },
+    {
+     "see": "Waits for grapes or strawberries to ripen.",
+     "means": "It works with bananas.",
+     "next": "Say, \"These stay as they were picked. They only get older.\""
+    }
+   ],
+   "safety": "Wash hands before eating anything. Nothing is eaten unwashed or unpaid in the shop. Keep fruit away from raw meat in the cart and in the bag.",
+   "values": {
+    "firm ones, not hard as stone; they ripen on the counter": "firm ones, not hard as stone, which ripen on the counter",
+    "rather green ones, kept out of the refrigerator": "rather green ones, kept out of the refrigerator",
+    "red to the top, dry, no mold: they do not ripen any more": "ones that are red to the top, dry and without mold, since they do not ripen any more"
+   }
+  },
+  "ripening-race": {
+   "title": "Ripening race",
+   "materials": "You need {fruit}, as alike as you can find, one ripe apple, two paper bags and a pencil.",
+   "setup": "Bag 1 gets one of the fruits alone. Bag 2 gets the other one with the ripe apple. Close both bags loosely and set them side by side on the counter, out of the sun.",
+   "say": "Ask, \"Which will be ripe first? Why?\" Once a day open, look, press gently with the whole hand and write one word. It takes about {days}. Ask, \"What comes out of the apple?\" It is a gas, ethylene, that makes some fruits ripen. Ask, \"Why two bags, and not one fruit in the bowl?\"",
+   "watch": [
+    {
+     "see": "Says why both need a bag.",
+     "means": "Your cook may understand a fair test.",
+     "next": "Ask, \"What would happen with two apples?\""
+    },
+    {
+     "see": "There is no difference.",
+     "means": "Some apples, such as Granny Smith and Fuji, give off little of the gas.",
+     "next": "Try a ripe banana instead."
+    },
+    {
+     "see": "One fruit was riper at the start.",
+     "means": "That is hard to avoid.",
+     "next": "Say, \"Write it down. Next time we use two pairs.\""
+    },
+    {
+     "see": "Forgets to look.",
+     "means": "Days are long.",
+     "next": "Tie it to a meal and look at breakfast."
+    }
+   ],
+   "safety": "Use paper bags, and no plastic bags near small children. Moldy fruit goes in the trash, with no sniffing at it. Wash before cutting. A grown-up cuts an avocado."
+  },
+  "ask-your-senses": {
+   "title": "Ask your senses",
+   "materials": "You need {thing} from your kitchen, or two of them if you have them.",
+   "setup": "Look, touch and smell. Nothing is tasted yet. This one: {thing}.",
+   "say": "Say, \"Tell me about it as if I were on the phone and could not see it. Use eyes, fingers and nose. Would you buy it? Eat it today? Cook it? Throw it away?\" Signs of a good one: {good}. Ask, \"What is only ugly, and what is spoiled?\"",
+   "watch": [
+    {
+     "see": "Tells an odd shape from a spoiled one.",
+     "means": "Your cook may see that ugly is not bad.",
+     "next": "Ask, \"What would you cook from a crooked one?\""
+    },
+    {
+     "see": "Goes by color only.",
+     "means": "Color is the loudest sign.",
+     "next": "Say, \"Close your eyes. What do your fingers say?\""
+    },
+    {
+     "see": "Would cut off a bad spot.",
+     "means": "That is fine for a small bruise on a firm vegetable.",
+     "next": "Say, \"Soft, slimy or moldy fruit goes away whole. Damaged spots are cut out with room to spare.\""
+    },
+    {
+     "see": "Finds a green or sprouted potato.",
+     "means": "Light and warmth did it.",
+     "next": "Say, \"Throw it away. The green part can hold a poison that cooking does not remove.\""
+    }
+   ],
+   "safety": "Nothing is tasted before it is washed. Keep your nose away from mold. Wash hands after. If someone feels ill after eating green or bitter potatoes, call Poison Help at 1-800-222-1222 in the US."
+  },
+  "wash-it-right": {
+   "title": "Wash it right",
+   "materials": "You need {thing}, running cold water, a clean towel, and a clean brush for hard rinds.",
+   "setup": "You want to eat this soon: {thing}.",
+   "say": "Ask, \"Does it need washing? How would you do it?\" One good way: {way}. Then ask, \"Why no soap?\" It can soak in, and it is not made for eating. Ask, \"Why not wash it all on shopping day?\" Wet things mold faster.",
+   "watch": [
+    {
+     "see": "Washes the outside of things that get peeled.",
+     "means": "Your cook may think of the way germs travel.",
+     "next": "Ask, \"What else touches the inside?\" The knife, the board and hands do."
+    },
+    {
+     "see": "Reaches for the dish soap.",
+     "means": "Your cook wants to do it well.",
+     "next": "Say, \"Water and rubbing do it.\""
+    },
+    {
+     "see": "Soaks it all in a full sink.",
+     "means": "It looks thorough.",
+     "next": "Say, \"Use running water. In a full sink the dirt goes from one to the other.\""
+    }
+   ],
+   "safety": "Wash hands with soap for 20 seconds before and after. Use a clean sink, not one where raw meat was. A grown-up cuts a melon. Raw sprouts, washed or not, are not for children, older people, pregnant women or people who are ill easily. For a child under 4, give soft or very small pieces. Wipe up wet floors.",
+   "values": {
+    "take off the outer leaves, rinse each leaf, shake or pat dry": "take off the outer leaves, rinse each leaf, then shake or pat it dry",
+    "scrub the rind with a clean brush before you cut: the knife would carry dirt inside": "scrub the rind with a clean brush before you cut, because the knife would carry dirt inside",
+    "rinse in a sieve under a soft stream, just before eating, leaves still on": "rinse in a sieve under a soft stream, just before eating, with the leaves still on",
+    "rub it under the tap, though you will peel it: hands carry dirt from peel to fruit": "rub it under the tap, though you will peel it, since hands carry dirt from peel to fruit",
+    "needs no washing; keep it cold and off dirty boards": "it needs no washing, so keep it cold and off dirty boards"
+   }
+  }
+ },
+ "lines": {
+  "where-to-keep": "You just bought it. Where does it keep its taste best? Tap one. Then tap the check mark.",
+  "where-to-keep.fridge": "It wilts, spoils or molds fast when it is warm.",
+  "where-to-keep.first": "It goes on ripening at room temperature. The cold then holds it for a few days.",
+  "where-to-keep.room": "The cold spoils its taste or its flesh.",
+  "where-to-keep.cut": "Once it is cut, germs can grow on it, so it goes into the cold within 2 hours."
+ }
+}

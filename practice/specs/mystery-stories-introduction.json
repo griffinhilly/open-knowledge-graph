@@ -1,0 +1,470 @@
+{
+ "topic": "mystery-stories-introduction",
+ "understand": {
+  "what": "a mystery has a question at its heart: who, what, where, how or why; the story leads to the answer",
+  "any": "it need not be a crime: a lost cat, a noise, a letter with no name will do",
+  "clue": "a clue is something you see or hear that tells about what happened; ask what it shows and what else could explain it",
+  "false": "a false trail points the wrong way; writers use it to surprise you",
+  "proof": "one clue is seldom proof; put several together and rule out what cannot be",
+  "open": "saying we cannot tell yet is good detective work",
+  "wrong": "guessing wrong is part of the fun; go back and look for the clue you passed by"
+ },
+ "can": {
+  "clue": {
+   "claim": "recognize",
+   "does": "says what a clue most likely shows"
+  },
+  "case": {
+   "claim": "recognize",
+   "does": "solves a small case, or says that it cannot be solved yet"
+  },
+  "room": {
+   "claim": "explain",
+   "does": "finds a change in a room and gives reasons, with other explanations"
+  },
+  "plant": {
+   "claim": "produce",
+   "does": "plans a mystery from the answer back, with fair clues and a false trail"
+  },
+  "book": {
+   "claim": "transfer",
+   "does": "keeps a clue list in a mystery and looks back at the end"
+  }
+ },
+ "errors": {
+  "skips-a-clue": {
+   "looks": "overlooks a clue that rules somebody or something out",
+   "suggests": "may have stopped at the first idea",
+   "next": "go through the clues one by one: who does this one rule out?"
+  },
+  "goes-by-a-feeling": {
+   "looks": "picks a person without a clue",
+   "suggests": "may go by who sounds suspicious",
+   "next": "ask: which words show it?"
+  },
+  "picks-what-fits": {
+   "looks": "picks a part that fits the clues",
+   "suggests": "may have looked for something true",
+   "next": "ask: which clue speaks against it?"
+  },
+  "follows-the-false-trail": {
+   "looks": "follows the trail that was laid to mislead",
+   "suggests": "that is what it is for; it catches grown-ups, too",
+   "next": "ask: which clue is still unexplained?"
+  },
+  "one-clue-is-proof": {
+   "looks": "is sure after one clue that fits several people",
+   "suggests": "wants an answer",
+   "next": "ask: who else does this clue fit?"
+  },
+  "not-in-the-text": {
+   "looks": "picks something the text does not say",
+   "suggests": "may be filling a gap with own ideas",
+   "next": "ask: which words say so?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a close neighbor of the right answer",
+   "suggests": "may be settling on the first one that seems to fit",
+   "next": "read all three, then try each one before choosing"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer the clue does not fit",
+   "suggests": "may be new, or a guess",
+   "next": "read the clue again and say in own words what it tells"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-clue",
+   "can": "clue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "clue",
+    "pairs": [
+     {
+      "q": "A wet umbrella stands in the hall, and drops lead to the stairs.",
+      "a": "someone has just come in from the rain",
+      "w": "rain",
+      "near": [
+       "someone has just taken a bath"
+      ]
+     },
+     {
+      "q": "The candle is out, but the wax is still soft and warm.",
+      "a": "it was burning a short time ago",
+      "w": "candle"
+     },
+     {
+      "q": "Dust lies thick on the floor. There is not one footprint in it.",
+      "a": "nobody has walked here for a long time",
+      "w": "dust"
+     },
+     {
+      "q": "A chair stands in front of the high shelf. The cookie jar is down on the floor.",
+      "a": "someone was too small to reach",
+      "w": "shelf"
+     },
+     {
+      "q": "Soup steams on the stove, and four bowls stand on the table.",
+      "a": "a meal is about to begin",
+      "w": "bowls"
+     },
+     {
+      "q": "The word “help” is written on the slip in the same blue ink as the shopping list.",
+      "a": "one pen wrote both",
+      "w": "ink"
+     },
+     {
+      "q": "On the floor stand two plates of fish. One of them is licked clean.",
+      "a": "an animal has eaten",
+      "w": "plates"
+     },
+     {
+      "q": "Pale squares show on the wall where the sun has faded the rest.",
+      "a": "pictures hung there for a long time",
+      "w": "wall"
+     },
+     {
+      "q": "The towel is damp, and the mirror is covered with steam.",
+      "a": "someone has just taken a bath",
+      "w": "bath",
+      "near": [
+       "someone has just come in from the rain"
+      ]
+     },
+     {
+      "q": "One set of footprints leads up to the wall in the snow. None leads back.",
+      "a": "someone climbed over",
+      "w": "snow"
+     },
+     {
+      "q": "The name on the mailbox has been scratched off, and boxes stand by the door.",
+      "a": "someone is moving out or in",
+      "w": "name"
+     },
+     {
+      "q": "The clock on the wall says three. Your watch says seven, and so does the church.",
+      "a": "the hour shown there is wrong",
+      "w": "clock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "small-cases",
+   "can": "case",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "case",
+    "items": [
+     {
+      "id": "cake",
+      "show": "Someone took the last cake. The thief left a small shoe print in the flour on the floor. Dad has big shoes. Lia is six. The cat has been outside all day.",
+      "a": "Lia",
+      "no": {
+       "Dad": "skips-a-clue",
+       "the cat": "skips-a-clue"
+      }
+     },
+     {
+      "id": "book",
+      "show": "The red book is gone. Ann says, “I never touched it.” Ben says, “I was at the lake.” Cho asks, “The one with the torn page 30?” Nobody had spoken of a torn page.",
+      "a": "Cho",
+      "no": {
+       "Ann": "goes-by-a-feeling",
+       "Ben": "goes-by-a-feeling"
+      }
+     },
+     {
+      "id": "bell",
+      "show": "The bell rang at noon, though nobody was in the tower. The rope hung outside, and its end was chewed. In the grass stood a goat.",
+      "a": "the goat",
+      "no": {
+       "a ghost": "not-in-the-text",
+       "the bell keeper": "skips-a-clue"
+      }
+     },
+     {
+      "id": "ladder",
+      "show": "Mr. Pike says that he painted the roof all morning. His ladder lies in the shed under a spider’s web. His hands are clean.",
+      "a": "that he was on the roof",
+      "no": {
+       "that he owns a ladder": "picks-what-fits",
+       "that it was in the morning": "picks-what-fits"
+      }
+     },
+     {
+      "id": "watch",
+      "show": "Gran’s watch was gone. A stranger had asked the way. The window was shut. In the evening Gran put on her other coat, and something ticked in the pocket.",
+      "a": "in Gran’s own coat",
+      "no": {
+       "with the stranger": "follows-the-false-trail",
+       "outside the window": "follows-the-false-trail"
+      }
+     },
+     {
+      "id": "noise",
+      "show": "Every night at ten there was a knock in the wall. On Sunday the heating was off, and nothing knocked. On Monday it was on again, and so was the knock.",
+      "a": "the heating pipes",
+      "no": {
+       "a man in the wall": "not-in-the-text",
+       "the neighbor’s dog": "not-in-the-text"
+      }
+     },
+     {
+      "id": "three",
+      "show": "The gold cup is in one of three boxes. The green box is empty. The blue box is too small for a cup. The red one is locked.",
+      "a": "in the red box",
+      "no": {
+       "in the green box": "skips-a-clue",
+       "in the blue box": "skips-a-clue"
+      }
+     },
+     {
+      "id": "muddy",
+      "show": "There was mud on the carpet. Tom’s boots were muddy, and so were Eve’s and Max’s. It had rained since breakfast.",
+      "a": "we cannot tell yet",
+      "no": {
+       "it must have been Tom": "one-clue-is-proof",
+       "it must have been Max": "one-clue-is-proof"
+      }
+     },
+     {
+      "id": "hen",
+      "show": "Six eggs lay in the nest in the evening, and five in the morning. The door was locked all night. The hole by the floor is as big as a fist.",
+      "a": "something small",
+      "no": {
+       "someone with a big bag": "skips-a-clue",
+       "nobody in the world": "skips-a-clue"
+      }
+     },
+     {
+      "id": "light",
+      "show": "A light moved in the empty house. Everybody spoke of ghosts. Kim noted the time: always when the last bus went by. She stood at the gate and watched its headlights cross the glass.",
+      "a": "the bus in the windows",
+      "no": {
+       "a ghost with a bright lamp": "follows-the-false-trail",
+       "somebody living there": "follows-the-false-trail"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "something-has-changed",
+   "can": "room",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "act": "read in another chair",
+      "traces": "a cushion pressed flat; a slip of paper in a book",
+      "false": "a cup on the table where nobody sat"
+     },
+     {
+      "act": "water one plant",
+      "traces": "dark, damp soil in one pot; a drop on the sill",
+      "false": "a towel over a chair"
+     },
+     {
+      "act": "put on a coat and take it off again",
+      "traces": "the coat on another hook; a glove on the floor",
+      "false": "the door left a little open"
+     },
+     {
+      "act": "write a note and hide it in a shoe",
+      "traces": "a pen without its cap; a sheet torn from the pad",
+      "false": "an open drawer"
+     }
+    ]
+   },
+   "materials": "one room, paper and pencil",
+   "setup": "child looks at the room for a minute and goes out | you do this: {act} | you leave two traces of it: {traces} | and one false trail: {false}",
+   "ask": "child comes in as the detective | makes a table: what I see, what it may show, what else could explain it | then says what happened, and which clue counts most | you say if it is so | then ask: which trail led you off? | swap: child changes something and you search",
+   "watch": [
+    {
+     "see": "gives a second explanation for a clue",
+     "means": "may be thinking like a careful detective",
+     "next": "next time leave only one trace"
+    },
+    {
+     "see": "guesses quickly",
+     "means": "guessing is allowed; now for the reasons",
+     "next": "ask: which clue made you think so? does another one fit it?"
+    },
+    {
+     "see": "finds nothing",
+     "means": "too well hidden",
+     "next": "say warm or cold, or point to one corner"
+    },
+    {
+     "see": "says that somebody in the family did it, for real",
+     "means": "the game has slipped into blame",
+     "next": "say: only the one who set it up did it, for the game"
+    }
+   ],
+   "safety": "pen caps and other small things: a choking risk for a child under 3 or one who mouths things; wipe up drops; nothing hidden near a stove, an outlet, medicine or cleaners"
+  },
+  {
+   "id": "start-with-the-answer",
+   "can": "plant",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "answer": "the wind took the letter up a tree",
+      "question": "Who took the letter from the bench?"
+     },
+     {
+      "answer": "the twins changed places for a day",
+      "question": "Why does Lou suddenly write with the other hand?"
+     },
+     {
+      "answer": "the parrot had learned the sound of the phone",
+      "question": "Why does the phone ring when nobody calls?"
+     },
+     {
+      "answer": "grandfather goes out early to feed the ducks",
+      "question": "Where does the bread go every morning?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write the secret answer at the bottom of the page: {answer} | the question at the top: {question}",
+   "ask": "child fills the middle: two or three clues that point to the answer, and one false trail that points to something else | each clue must be in the story before the end; nothing new at the last moment | child tells it and stops before the answer; you guess and say why | then ask: were the clues fair? too easy, too hard?",
+   "watch": [
+    {
+     "see": "you could have found it, and nearly did not",
+     "means": "may know how a fair mystery is built",
+     "next": "child adds a second person who could have done it"
+    },
+    {
+     "see": "the answer comes out of the blue",
+     "means": "the clues are still in the head",
+     "next": "ask: where could a listener have noticed that?"
+    },
+    {
+     "see": "the first clue tells all",
+     "means": "hiding is hard",
+     "next": "ask: how could you put it among other things, in a list perhaps?"
+    },
+    {
+     "see": "it turns scary",
+     "means": "some like that, some do not",
+     "next": "ask: how would it go with a funny answer?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "stop-before-the-end",
+   "can": "book",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "from": [
+      "a mystery in a book or a comic",
+      "a mystery that you read aloud or listen to",
+      "a film or a cartoon with a riddle in it",
+      "a story with a secret that one of you tells"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "choose {from} | stop at about the middle and once more just before the end",
+   "ask": "child keeps a list: what I noticed, what it may show | at each stop: who or what do you suspect? which clue speaks for it, and which against? how sure are you: a little, quite, very? | after the end go back: which clue did you pass by? was there a false trail? was the answer fair?",
+   "watch": [
+    {
+     "see": "changes the guess when a new clue comes",
+     "means": "may be letting the clues lead",
+     "next": "ask: which clue changed your mind?"
+    },
+    {
+     "see": "holds on to the first guess",
+     "means": "a guess is easy to love",
+     "next": "ask: what would have to happen for you to let go of it?"
+    },
+    {
+     "see": "did not solve it",
+     "means": "many readers do not; that is part of it",
+     "next": "look for the first clue together"
+    },
+    {
+     "see": "finds it too scary",
+     "means": "stop; there are friendly ones",
+     "next": "choose one about a lost thing or a riddle"
+    }
+   ],
+   "safety": "film or recording: you choose it with your child; in real life nobody follows people, searches their things or goes into empty houses; a real worry goes to a grown-up"
+  }
+ ],
+ "left_out": {
+  "guessing what happens next in any story": "making-predictions covers it",
+  "who is guilty from how a person looks": "never; it teaches prejudice"
+ },
+ "sources": [
+  "https://www.scholastic.com/parents/books-and-reading/raise-a-reader-blog/kid-friendly-guide-to-new-reading-genres.print.html",
+  "https://readwritethink.org/classroom-resources/lesson-plans/genre-study-collaborative-approach",
+  "https://en.wikipedia.org/wiki/Cam_Jansen"
+ ],
+ "lines": {
+  "clue": "you find this. what does it tell you most likely?",
+  "clue.why": "ask what must have happened just before, so that this is here now",
+  "clue.rain": "the umbrella is still wet, so it was used a short time ago",
+  "clue.candle": "wax gets hard as it cools; warm wax means that the flame has only just gone out",
+  "clue.dust": "a foot would leave a mark in thick dust",
+  "clue.bowls": "hot soup and clean bowls: people will soon sit down",
+  "clue.ink": "the same ink points to the same pen; it does not yet say whose hand held it",
+  "clue.plates": "plates on the floor, licked clean: that is how a cat or a dog eats",
+  "clue.wall": "behind the pictures the wall kept its color",
+  "clue.bath": "steam goes away soon, so the hot water ran a short time ago",
+  "clue.snow": "the person came to the wall and did not turn around",
+  "clue.name": "boxes and a missing name: a person is leaving or has just come",
+  "clue.clock": "two agree against one; so do not trust the hour on that wall",
+  "case.cake": "who most likely took the cake?",
+  "case.cake.why": "the print is small, so it was not Dad; the cat was outside; Lia is left",
+  "case.book": "who knows more than they say?",
+  "case.book.why": "only someone who has opened the book could know about page 30; it does not prove yet that Cho took it",
+  "case.bell": "who rang the bell?",
+  "case.bell.why": "nobody was in the tower, but the rope hung outside, chewed; the goat had pulled at it",
+  "case.ladder": "which part of his story does not fit?",
+  "case.ladder.why": "the web shows that nobody has moved the ladder, and his hands have no paint on them",
+  "case.watch": "where was the watch?",
+  "case.watch.why": "the ticking gives it away; the stranger was only there to lead you off the track",
+  "case.noise": "what most likely makes the noise?",
+  "case.noise.why": "no heating, no knock: the two go together; that is a good test",
+  "case.three": "where is the cup?",
+  "case.three.why": "two boxes cannot be the one, so it is the third, though we have not looked inside",
+  "case.muddy": "who brought in the mud?",
+  "case.muddy.why": "all three have muddy boots, so this clue does not choose between them; a good detective says so",
+  "case.hen": "who could have got in?",
+  "case.hen.why": "the door was locked, but a small animal fits through a hole like that",
+  "case.light": "what was the light?",
+  "case.light.why": "it came only with the bus, and she saw the headlights on the glass",
+  "clue.shelf": "a tall person would not need the chair; somebody climbed on it to get the jar"
+ }
+}

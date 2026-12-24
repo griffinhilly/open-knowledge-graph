@@ -1,0 +1,138 @@
+{
+ "title": "The Earth's four spheres",
+ "intro": "Your child is learning four parts of the Earth: rock and soil, water and ice, air, and living things. They overlap, and a change in one goes on into the others.",
+ "errors": {
+  "mixes-water-and-air": {
+   "means": "Clouds and rain are up in the air, so the two may blur together.",
+   "next": "Ask, \"What is it made of?\" rather than where it is."
+  },
+  "forgets-that-ice-is-water": {
+   "means": "The word hydro may make your child think only of the sea.",
+   "next": "Ask, \"What is left if it melts?\""
+  },
+  "mixes-living-and-not": {
+   "means": "Plants stand in the ground and are easily counted to it.",
+   "next": "Ask, \"Does it grow, feed or have young?\""
+  },
+  "leaves-us-out": {
+   "means": "We may think of nature as something outside us.",
+   "next": "Ask, \"Do we eat, breathe and grow?\""
+  },
+  "stops-after-one": {
+   "means": "One arrow is enough for most stories, so your child may stop there.",
+   "next": "Ask, \"And what does that change next?\""
+  },
+  "turns-the-arrow-round": {
+   "means": "Cause and effect are both in the same story.",
+   "next": "Ask, \"Which of the two was there before the other?\""
+  },
+  "names-are-new": {
+   "means": "The four Greek names are new.",
+   "next": "Say, \"Geo is earth, hydro is water, atmo is air, bio is life.\" Then ask what the thing is made of."
+  }
+ },
+ "tasks": {
+  "which-sphere": {
+   "title": "Which sphere?",
+   "about": "This checks whether your child can put parts of the Earth into the right sphere."
+  },
+  "who-changes-whom": {
+   "title": "Who changes whom?",
+   "about": "This checks whether your child can follow a change from one part of the Earth to another."
+  },
+  "four-in-a-handful": {
+   "title": "Four in a handful",
+   "materials": "You need {thing}. Also paper with four boxes: rock and soil, water, air, living things.",
+   "setup": "{how}.",
+   "say": "Ask, \"Can you find something for each box?\" Your child writes or draws it. Possible finds: {find}. Ask, \"Which was the hardest to find? Is there any that touches none of the others?\"",
+   "values": {
+    "crumble it, look with a magnifying glass; drop a pinch into a clear plastic cup of water and watch for bubbles": "Crumble it, look with a magnifying glass; drop a pinch into a clear plastic cup of water and watch for bubbles",
+    "look at leaves, soil and pot; press a paper towel on the soil": "Look at leaves, soil and pot; press a paper towel on the soil",
+    "look for a while without touching the water": "Look for a while without touching the water"
+   },
+   "watch": [
+    {
+     "see": "Says that the parts are mixed.",
+     "means": "Your child sees that these are not layers.",
+     "next": "Ask, \"What would happen if one box were empty?\""
+    },
+    {
+     "see": "Leaves the air box empty.",
+     "means": "Air is easy to forget.",
+     "next": "Ask, \"What is in the gaps between the crumbs?\""
+    },
+    {
+     "see": "Puts dead leaves nowhere.",
+     "means": "That raises a good question.",
+     "next": "Say that they come from living things and slowly turn into soil. Write them on the line."
+    }
+   ],
+   "safety": "No soil or sand from beside old painted walls or busy roads (lead), or places cats and dogs use. Wash hands after. Magnifying glass away from the sun, also when put away: it can start a fire. Never look at the sun through it. Animals: look, do not pick up. Put worms back. Rivers, lakes and the sea only with a grown-up within reach. Stay out of fast, deep or muddy water and off ice. Empty the cup at once after."
+  },
+  "pull-one-string": {
+   "title": "Pull one string",
+   "materials": "Four scraps of paper labeled rock and soil, water, air, and living things, a pencil and a large sheet.",
+   "setup": "Lay the four scraps in the corners of the sheet. Write in the middle: {event}.",
+   "say": "Ask, \"What does that change first?\" Your child draws an arrow and writes a word on it. Ask, \"And what does that change?\" Go on until all four have an arrow. Possible: {ideas}. Then ask, \"{back}\" Many answers are right if each arrow has a reason.",
+   "values": {
+    "who could plant or build something that helps?": "Who could plant or build something that helps?",
+    "what takes a year, what takes fifty?": "What takes a year, what takes fifty?",
+    "which harm turns into something good later?": "Which harm turns into something good later?",
+    "who gains, and who loses?": "Who gains, and who loses?"
+   },
+   "watch": [
+    {
+     "see": "Finds an arrow that comes back to where it began.",
+     "means": "Your child sees that parts work on each other in both directions.",
+     "next": "Say, \"That is called feedback.\""
+    },
+    {
+     "see": "Stops after one arrow.",
+     "means": "One step feels like the whole story.",
+     "next": "Put your finger on the last word. Ask what it does to its neighbor."
+    },
+    {
+     "see": "Is worried by the event.",
+     "means": "Big changes can frighten.",
+     "next": "Take the trees, and ask who helps when something goes wrong."
+    }
+   ],
+   "safety": "A talk with paper only. If the event is close to something your family went through, choose another."
+  }
+ },
+ "lines": {
+  "which-sphere": "Which part of the Earth does it belong to? Tap one. Then tap the check mark.",
+  "which-sphere.geo": "This is the geosphere: the solid Earth, from sand to the core.",
+  "which-sphere.hyd": "This is the hydrosphere: all water, also frozen or under the ground.",
+  "which-sphere.atm": "This is the atmosphere: the gases around the Earth.",
+  "which-sphere.bio": "This is the biosphere: everything that lives, from germs to whales.",
+  "which-sphere.r4": "It lies in water, but it is rock.",
+  "which-sphere.r6": "Ice is frozen water.",
+  "which-sphere.r7": "It is hidden between grains of rock, but it is water.",
+  "which-sphere.r10": "Snow is frozen water.",
+  "which-sphere.r12": "Wind is moving air.",
+  "which-sphere.r15": "The mountain is rock. The gas around it is air.",
+  "which-sphere.r17": "People eat, breathe and grow. We belong to the living things.",
+  "which-sphere.r18": "It stands in soil, but it grows.",
+  "which-sphere.r19": "They are tiny and alive.",
+  "which-sphere.r20": "It lives in the water, but it is a living thing.",
+  "sphere-chain.leaf": "Which part changes which? Tap one. Then tap the check mark.",
+  "sphere-chain.leaf.why": "Nearly all the oxygen that we breathe has come from living things.",
+  "sphere-chain.root": "Which part changes which? Tap one. Then tap the check mark.",
+  "sphere-chain.root.why": "The root is alive, and the rock belongs to the solid Earth.",
+  "sphere-chain.volcano": "What came between the two? Tap one. Then tap the check mark.",
+  "sphere-chain.volcano.why": "The change went from the solid Earth into the air, and from there to the weather.",
+  "sphere-chain.beaver": "What began it all? Tap one. Then tap the check mark.",
+  "sphere-chain.beaver.why": "One change leads to the next: animal, water, other living things.",
+  "sphere-chain.ice": "What happens to the rest of the ice? Tap one. Then tap the check mark.",
+  "sphere-chain.ice.why": "The change comes back and makes itself stronger. This is called feedback.",
+  "sphere-chain.forest": "What may happen to the stream below? Tap one. Then tap the check mark.",
+  "sphere-chain.forest.why": "Without roots and leaves the rain washes soil into the stream.",
+  "sphere-chain.drop": "Where is it then? Tap one. Then tap the check mark.",
+  "sphere-chain.drop.why": "Water moves through all the parts and is never used up.",
+  "sphere-chain.jar": "Why does it not dry out? Tap one. Then tap the check mark.",
+  "sphere-chain.jar.why": "Leaves give off water, and drops form on the wall and run back into the soil. Light still has to come from outside.",
+  "sphere-chain.city": "Why? Tap one. Then tap the check mark.",
+  "sphere-chain.city.why": "People changed the ground, and that changed the way of the water."
+ }
+}

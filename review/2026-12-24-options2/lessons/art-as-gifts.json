@@ -1,0 +1,17 @@
+{
+ "id": "art-as-gifts",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Because it costs a lot of money\", \"Because you spent time and care making it just for that person\", \"Because it comes from a store\", \"Because it is always perfect\"]",
+   "new": "  options: [\"Because it costs a great deal of money\", \"Because you made it with care just for them\", \"Because it comes from a store\", \"Because it is always perfect\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"A store-bought toy\", \"A handmade card with a drawing and a message\", \"A video game\", \"A new book from the store\"]",
+   "new": "  options: [\"A store-bought toy\", \"A card with your own drawing\", \"A video game\", \"A new book from the store\"]",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

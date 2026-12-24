@@ -1,0 +1,151 @@
+{
+ "title": "Depth on flat paper",
+ "intro": "Your child is learning three clues that make flat paper look deep: what covers what, how big things are drawn, and how high they stand on the page.",
+ "errors": {
+  "misses-the-overlap": {
+   "means": "Your child may see both things as whole.",
+   "next": "Ask, \"Which one can you see all of?\""
+  },
+  "misses-the-size": {
+   "means": "Your child may think that one is just a small one.",
+   "next": "Ask, \"Are they equally big in real life?\""
+  },
+  "misses-the-place": {
+   "means": "Your child may look at the whole thing and not at its foot.",
+   "next": "Put a finger under each foot and ask, \"Which finger is higher?\""
+  },
+  "bigger-is-nearer-always": {
+   "means": "Your child may use size for everything.",
+   "next": "Ask, \"Which one covers the other? How big are they really?\""
+  },
+  "higher-is-farther-always": {
+   "means": "Your child may have learned the ground rule as a rule for all.",
+   "next": "Look at a photo of a wide sky and ask, \"Which clouds are far off?\""
+  },
+  "takes-the-page-for-the-place": {
+   "means": "Your child may read the page like a wall.",
+   "next": "Hold the paper flat and walk a toy across it."
+  }
+ },
+ "tasks": {
+  "which-clue-is-it": {
+   "title": "Which clue is it?",
+   "about": "Your child names the clue that shows what is nearer."
+  },
+  "who-is-nearer": {
+   "title": "Who is nearer?",
+   "about": "Your child decides what is nearer, also when a case is tricky."
+  },
+  "one-clue-at-a-time": {
+   "title": "One clue at a time",
+   "materials": "You need a sheet with a strip of green or gray as the ground, and several cut-out copies of one simple tree or animal, some big, some middle and some small.",
+   "setup": "Today only one clue counts: {clue}.",
+   "say": "Say, \"Make a deep picture with this rule: {rule}.\" Then ask somebody, \"Who is nearest? Who is farthest?\" Ask your child, \"Did they see it as you planned?\" Then allow a second clue and ask another person. Ask, \"Which clue worked best alone? What happened with two together?\"",
+   "watch": [
+    {
+     "see": "Keeps to the one clue.",
+     "means": "Your child can take the clues apart.",
+     "next": "Ask, \"Which one will you use most in your next picture?\""
+    },
+    {
+     "see": "Makes a small one and calls it a young one.",
+     "means": "That is a good story with another meaning.",
+     "next": "Ask, \"How could one see that it is the same animal, far away?\""
+    },
+    {
+     "see": "The viewer says that one floats.",
+     "means": "The ground is missing or too narrow.",
+     "next": "Make the ground strip higher."
+    },
+    {
+     "see": "Uses all three at once.",
+     "means": "Good pictures do that.",
+     "next": "Take away one and ask, \"Is it still deep?\""
+    }
+   ],
+   "safety": "Scissors blunt, sitting down. Small pieces: choking risk for a child under 3 or one who mouths things."
+  },
+  "thumb-and-tree": {
+   "title": "Thumb and tree",
+   "materials": "You need your child's own thumb and a scrap of paper for notes.",
+   "setup": "Stand {where}. Choose {thing}.",
+   "say": "Say, \"Bet first. How many times smaller will the far one look? Hold your arm straight, shut one eye and put your thumb up. How much of the thumb covers the near one, and how much the far one? Did it really shrink?\" Then ask, \"Look at the lower ends. Which one is higher in your view? Does one thing hide part of another? Which of the three clues do you find here?\" Say, \"Draw the two quickly, as they look.\"",
+   "watch": [
+    {
+     "see": "Is surprised by how small the far one is.",
+     "means": "The eye knows the real size and hides it.",
+     "next": "Ask, \"Do you draw it as you know it or as you see it?\""
+    },
+    {
+     "see": "Measures with a bent arm.",
+     "means": "Then the thumb covers more or less.",
+     "next": "Do it again with the arm straight."
+    },
+    {
+     "see": "Says that both are the same size.",
+     "means": "That is right in real life.",
+     "next": "Ask, \"And on a photo of this place?\""
+    },
+    {
+     "see": "Cannot find overlap.",
+     "means": "They may need to stand a little to the side.",
+     "next": "Now one thing slips behind the other."
+    }
+   ],
+   "safety": "Stand where no cars come. Never look at the sun."
+  },
+  "a-picture-that-cannot-be": {
+   "title": "A picture that cannot be",
+   "materials": "You need paper and a pencil.",
+   "setup": "First your child draws a normal picture with near and far.",
+   "say": "Say, \"Now make a picture that lies: {lie}. Plan it with a quick sketch, then draw it.\" Show it to somebody and ask, \"What is strange here? Point to the place.\" Ask your child, \"Which two clues quarrel? How could you mend it with one change?\" For you: artists have drawn such puzzles for fun. It is not a mistake if it is the plan.",
+   "watch": [
+    {
+     "see": "Can name the two clues.",
+     "means": "Your child knows how they work.",
+     "next": "Ask, \"Could you hide the quarrel so well that people need a minute?\""
+    },
+    {
+     "see": "The picture is odd, but nobody finds where.",
+     "means": "Too much is going on.",
+     "next": "Take away all but the two things."
+    },
+    {
+     "see": "Mends it at once out of habit.",
+     "means": "Your child likes it to fit.",
+     "next": "That is fine. Lay the two versions side by side."
+    },
+    {
+     "see": "Draws something impossible in another way.",
+     "means": "That is also good.",
+     "next": "Ask, \"Is it about near and far, or about something else?\""
+    }
+   ],
+   "safety": "Pencils and pens: point down when walking about."
+  }
+ },
+ "lines": {
+  "clue": "Which clue tells you what is nearer? Tap one. Then tap the check mark.",
+  "clue.over": "One thing hides a part of the other. The one that hides is in front.",
+  "clue.size": "The things are equally big in real life, but not on the paper. The smaller one looks farther away.",
+  "clue.up": "Both stand on the ground and are drawn the same size. The one with its foot higher on the paper looks farther away.",
+  "near.small": "Which ball is in front? Tap one. Then tap the check mark.",
+  "near.small.why": "What covers is in front, whatever its size.",
+  "near.clouds": "Which cloud is farther away? Tap one. Then tap the check mark.",
+  "near.clouds.why": "High up on the page means over your head. In the sky the rule is turned round.",
+  "near.mouse": "Who seems nearer to you? Tap one. Then tap the check mark.",
+  "near.mouse.why": "A mouse has to be very close to look as big as an elephant.",
+  "near.sheep": "What does the higher sheep seem to do? Tap one. Then tap the check mark.",
+  "near.sheep.why": "On the ground, far things have their feet higher in your view.",
+  "near.kids": "What is the usual reason? Tap one. Then tap the check mark.",
+  "near.kids.why": "The friends are equally tall, and far things look smaller.",
+  "near.fence": "Which one is nearer, the fence or the horse? Tap one. Then tap the check mark.",
+  "near.fence.why": "The boards cover parts of the horse.",
+  "near.none": "Which circle is nearer? Tap one. Then tap the check mark.",
+  "near.none.why": "Neither covers the other, their size is the same and there is no ground. They simply lie there.",
+  "near.against": "What do the two clues say? Tap one. Then tap the check mark.",
+  "near.against.why": "Size says that the big tree is near, and place says that it is far. So the picture looks odd.",
+  "near.touch": "How deep is the road under your fingers? Tap one. Then tap the check mark.",
+  "near.touch.why": "The clues work on the eye, and the surface stays flat. In a museum we do not touch."
+ }
+}

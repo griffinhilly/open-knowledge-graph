@@ -1,0 +1,307 @@
+{
+ "topic": "arrays-2nd-grade",
+ "understand": {
+  "both": "an array is lines and columns at once: every row has the same number, every column has the same number",
+  "words": "row goes across, column goes up and down",
+  "use": "one row and the number of rows are enough to know the total",
+  "turn": "turned on its side, rows become columns; nothing is added, so the total stays"
+ },
+ "can": {
+  "total": {
+   "claim": "produce",
+   "does": "types the total of an array"
+  },
+  "name": {
+   "claim": "recognize",
+   "does": "links rows and columns to the sum, row by row"
+  },
+  "hidden": {
+   "claim": "transfer",
+   "does": "works out the total when most of the array is covered"
+  },
+  "turn": {
+   "claim": "explain",
+   "does": "predicts what a quarter turn changes and what it does not"
+  },
+  "find": {
+   "claim": "transfer",
+   "does": "finds arrays around the house and tells rows, columns, total"
+  }
+ },
+ "errors": {
+  "goes-around-instead": {
+   "looks": "counts the edge, not the squares inside",
+   "suggests": "may go round the outside",
+   "next": "color each square while counting"
+  },
+  "adds-two-sides": {
+   "looks": "adds rows and columns, so 3 rows of 4 is 7",
+   "suggests": "may add the two numbers in sight",
+   "next": "cover all rows but one: how many here? now show the next"
+  },
+  "one-row-off": {
+   "looks": "one row or one column too many or too few",
+   "suggests": "may lose track of the rows or columns",
+   "next": "check how many are in one row, then write the running total at the end of each row"
+  },
+  "mixes-up-near-ones": {
+   "looks": "adds up columns when the question is about rows, or has one row too many or too few",
+   "suggests": "may mix up the words row and column, or miscount the rows",
+   "next": "slide a finger across: row; then down: column"
+  }
+ },
+ "tasks": [
+  {
+   "id": "squares-in-all",
+   "can": "total",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "rect",
+   "params": {
+    "asks": [
+     "area"
+    ],
+    "as": [
+     "grid"
+    ],
+    "side": [
+     2,
+     5
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "row-by-row",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "rows",
+    "fresh": "groupSum",
+    "words": "{g} rows, {s} columns",
+    "max": 6
+   },
+   "items": 8
+  },
+  {
+   "id": "most-of-it-is-hidden",
+   "can": "hidden",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": 4,
+      "c": 5,
+      "t": 20,
+      "seen": 8,
+      "s": 9
+     },
+     {
+      "r": 3,
+      "c": 6,
+      "t": 18,
+      "seen": 8,
+      "s": 9
+     },
+     {
+      "r": 5,
+      "c": 5,
+      "t": 25,
+      "seen": 9,
+      "s": 10
+     },
+     {
+      "r": 4,
+      "c": 6,
+      "t": 24,
+      "seen": 9,
+      "s": 10
+     },
+     {
+      "r": 3,
+      "c": 7,
+      "t": 21,
+      "seen": 9,
+      "s": 10
+     }
+    ]
+   },
+   "materials": "squared paper, or a grid drawn by hand | a sheet of paper to cover it",
+   "setup": "draw a rectangle of squares, {r} rows and {c} columns | lay the sheet over it so that only the top row and the left column show",
+   "ask": "say: the squares go on in the same way under the sheet | ask: how many squares are there altogether, with the hidden ones? how do you know? | lift the sheet to check | answer: {r} rows of {c}, {t} squares",
+   "watch": [
+    {
+     "see": "uses the top row and the number of rows, says {t}",
+     "means": "may see the rows and columns together",
+     "next": "ask: how many are hidden?"
+    },
+    {
+     "see": "says {seen}",
+     "means": "may count only the squares in view",
+     "next": "point to the second row: how far does it go under the sheet?"
+    },
+    {
+     "see": "says {s}",
+     "means": "may have added the row and the column | the corner square is in both",
+     "next": "ask: how many squares are in the second row? and in the third?"
+    },
+    {
+     "see": "draws the missing lines on the sheet, then counts",
+     "means": "a good way",
+     "next": "ask: could you know it from one row?"
+    },
+    {
+     "see": "guesses how many are hidden",
+     "means": "may not see yet that the lines go on",
+     "next": "slide the sheet down by one row at a time"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-quarter-turn",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": 2,
+      "c": 5,
+      "t": 10
+     },
+     {
+      "r": 3,
+      "c": 4,
+      "t": 12
+     },
+     {
+      "r": 2,
+      "c": 6,
+      "t": 12
+     },
+     {
+      "r": 3,
+      "c": 5,
+      "t": 15
+     },
+     {
+      "r": 4,
+      "c": 5,
+      "t": 20
+     }
+    ]
+   },
+   "materials": "a sheet of paper | pencil",
+   "setup": "draw {r} rows with {c} dots in each, neatly under one another",
+   "ask": "ask: how many rows? how many columns? how many dots? | say: now I turn the sheet on its side; guess first: how many rows will there be? how many columns? how many dots? | turn it and look | then: someone says that you must count the dots again. What do you tell them? | answer: before: {r} rows, {c} columns; after: {c} rows, {r} columns; {t} dots both times",
+   "watch": [
+    {
+     "see": "says {t} without counting, since no dot came or went",
+     "means": "may see that turning changes only the look",
+     "next": "ask: so what do you know about {r} × {c} and {c} × {r}, or {r} rows of {c} and {c} rows of {r}?"
+    },
+    {
+     "see": "counts again to be sure",
+     "means": "still finding out",
+     "next": "turn it back and forth, ask before each turn"
+    },
+    {
+     "see": "mixes up rows and columns",
+     "means": "two new words, easy to swap",
+     "next": "slide a hand across for row, down for column, before and after the turn"
+    },
+    {
+     "see": "expects more dots when there are more rows",
+     "means": "may go by one of the two numbers",
+     "next": "ask: what happened to the number in each row?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "arrays-around-us",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "the kitchen",
+      "ex": "an egg carton, a muffin pan, floor tiles, a tray of ice cubes"
+     },
+     {
+      "place": "a room",
+      "ex": "window panes, drawers, the keys of a phone, squares on a calendar"
+     },
+     {
+      "place": "the street, from the sidewalk",
+      "ex": "windows of a house, panes of a door, paving slabs in straight lines"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "look around {place} together",
+   "ask": "say: find things that stand in straight rows and columns | for each: how many rows? how many columns? how many in all, without counting every one? | then: if one were missing, would it still be an array? | answer: with one missing it is not a full array; you could find the full total and take one away | things to find: {ex}",
+   "watch": [
+    {
+     "see": "tells rows and columns and works out the total",
+     "means": "may use the shape to count",
+     "next": "ask: how would it look turned on its side?"
+    },
+    {
+     "see": "counts every one",
+     "means": "right and slow",
+     "next": "cover all but one row with a hand, or draw it and cover the drawing"
+    },
+    {
+     "see": "picks things in rows that do not line up, such as bricks or a honeycomb",
+     "means": "good eye for rows | no straight columns there",
+     "next": "slide a finger down: does it meet one in every row?"
+    },
+    {
+     "see": "finds only one row",
+     "means": "one row is an array too, a thin one",
+     "next": "ask: is there one with more rows?"
+    },
+    {
+     "see": "finds nothing",
+     "means": "may look for the word, not the shape",
+     "next": "show one: panes, buttons or tiles"
+    }
+   ],
+   "safety": "no climbing on furniture | not near a hot stove | outside: an adult is there, stay off the road"
+  }
+ ],
+ "left_out": {
+  "covering a rectangle as area": "area-of-rectangles",
+  "groups that are not in rows": "equal-groups-2nd-grade",
+  "the way round the edge": "a topic about perimeter"
+ },
+ "sources": [
+  "https://opus.lib.uts.edu.au/bitstream/10453/7444/1/2006005229.pdf"
+ ],
+ "lines": {
+  "rows": "Add it up row by row. Which sum is it?",
+  "rows.why": "each number in the sum is one row; the number of columns tells how many are in a row"
+ }
+}

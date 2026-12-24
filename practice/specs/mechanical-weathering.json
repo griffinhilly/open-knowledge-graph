@@ -1,0 +1,528 @@
+{
+ "topic": "mechanical-weathering",
+ "understand": {
+  "same": "rock breaks into smaller pieces of the same rock",
+  "who": "ice in cracks, rubbing and knocking, growing roots and digging animals, heat and cold",
+  "repeat": "freezing and thawing again and again does more than steady cold",
+  "partner": "weathering breaks, erosion carries away; more broken pieces give water more to work on"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "finds out what broke the rock"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "predicts where rock breaks faster and what the pieces are"
+  },
+  "beans": {
+   "claim": "explain",
+   "does": "shows that something that grows slowly can lift and push"
+  },
+  "rub": {
+   "claim": "explain",
+   "does": "rubs off dust and checks whether it is still the same stuff"
+  },
+  "hunt": {
+   "claim": "transfer",
+   "does": "finds cracks outside and gives reasons for who made them"
+  }
+ },
+ "errors": {
+  "mixes-the-breakers": {
+   "looks": "names another breaker",
+   "suggests": "several can work on the same rock",
+   "next": "ask: what touches the rock here, and what does it do: push, rub or grow?"
+  },
+  "breaking-makes-new-stuff": {
+   "looks": "thinks the pieces are a new stuff",
+   "suggests": "powder looks quite different from a block",
+   "next": "rub two sugar cubes: is the powder still sweet, still sugar?"
+  },
+  "weathering-is-carrying": {
+   "looks": "mixes up weathering and erosion",
+   "suggests": "they often happen on the same day in the same place",
+   "next": "ask: is it breaking where it is, or is it on the move?"
+  },
+  "cold-alone-does-it": {
+   "looks": "thinks cold itself breaks rock",
+   "suggests": "frost and cold go together",
+   "next": "ask: what happens in a crack that is dry?"
+  },
+  "rock-never-breaks": {
+   "looks": "thinks only strong sudden force breaks rock",
+   "suggests": "rock is a sign of hardness",
+   "next": "ask: how did the mountain stream get so many small stones?"
+  }
+ },
+ "lines": {
+  "who-broke-it": "what did the breaking?",
+  "who-broke-it.ice": "ice: water got into cracks, froze, needed more room and pushed",
+  "who-broke-it.rub": "rubbing and knocking: hard bits hit or scrape and wear the rock down",
+  "who-broke-it.life": "living things: roots push as they grow thicker, animals dig and drill",
+  "who-broke-it.r2": "water under the road froze and thawed many times; cars then break the weak spots",
+  "who-broke-it.r4": "water needs about a tenth more room when it freezes",
+  "who-broke-it.r10": "the ice only carries; the stones in it do the scraping",
+  "who-broke-it.r11": "each shoe with a little grit under it rubs off a tiny bit",
+  "who-broke-it.r13": "the water spins stones in one place, and they drill",
+  "mech-why.freeze": "where does ice break more rock?",
+  "mech-why.freeze.why": "each thaw lets new water into the crack, and each frost pushes again",
+  "mech-why.dry": "what does the frost do to it?",
+  "mech-why.dry.why": "it is the freezing water that pushes, not the cold",
+  "mech-why.granite": "what is the gravel made of?",
+  "mech-why.granite.why": "breaking makes pieces smaller and changes nothing in what they are made of",
+  "mech-why.carry": "which part is erosion?",
+  "mech-why.carry.why": "weathering breaks the rock, erosion carries it off",
+  "mech-why.desert": "why?",
+  "mech-why.desert.why": "the outside warms and cools faster than the inside, and that strains the rock",
+  "mech-why.help": "why do the pieces wear away faster than the boulder?",
+  "mech-why.help.why": "breaking makes new outsides; so mechanical weathering helps chemical weathering",
+  "mech-why.pebble": "which has been in the river longer, most likely?",
+  "mech-why.pebble.why": "knocking takes the corners off bit by bit",
+  "mech-why.level": "how can small forces lower a mountain?",
+  "mech-why.level.why": "a crumb a day adds up; weathering breaks, and rivers carry the bits away",
+  "mech-why.fill": "why?",
+  "mech-why.fill.why": "no water in the crack, no ice, no push"
+ },
+ "tasks": [
+  {
+   "id": "who-broke-it",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "who-broke-it",
+    "groups": {
+     "ice": "ice",
+     "rub": "rubbing and knocking",
+     "life": "plants and animals"
+    },
+    "items": [
+     {
+      "t": "A wet crack in a boulder gets wider each winter.",
+      "g": "ice",
+      "e": {
+       "rub": "mixes-the-breakers",
+       "life": "mixes-the-breakers"
+      }
+     },
+     {
+      "t": "Holes open in a wet road at the end of winter.",
+      "g": "ice",
+      "e": {
+       "rub": "mixes-the-breakers",
+       "life": "mixes-the-breakers"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A clay pot full of rain cracks on a night of hard frost.",
+      "g": "ice",
+      "e": {
+       "rub": "mixes-the-breakers",
+       "life": "mixes-the-breakers"
+      }
+     },
+     {
+      "t": "A forgotten bottle of water bursts in the freezer.",
+      "g": "ice",
+      "e": {
+       "rub": "mixes-the-breakers",
+       "life": "mixes-the-breakers"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "After every frosty night, small sharp stones lie under the cliff.",
+      "g": "ice",
+      "e": {
+       "rub": "mixes-the-breakers",
+       "life": "mixes-the-breakers"
+      }
+     },
+     {
+      "t": "Flakes fall from a wet brick wall in January, when it is below zero.",
+      "g": "ice",
+      "e": {
+       "rub": "mixes-the-breakers",
+       "life": "mixes-the-breakers"
+      }
+     },
+     {
+      "t": "A high mountain top is split into blocks, where it thaws by day and freezes by night.",
+      "g": "ice",
+      "e": {
+       "rub": "mixes-the-breakers",
+       "life": "mixes-the-breakers"
+      }
+     },
+     {
+      "t": "Pebbles in a stream have lost their corners.",
+      "g": "rub",
+      "e": {
+       "ice": "mixes-the-breakers",
+       "life": "mixes-the-breakers"
+      }
+     },
+     {
+      "t": "Sand in the wind has polished a desert rock.",
+      "g": "rub",
+      "e": {
+       "ice": "mixes-the-breakers",
+       "life": "mixes-the-breakers"
+      }
+     },
+     {
+      "t": "A glacier drags stones over bare rock and leaves scratches.",
+      "g": "rub",
+      "e": {
+       "ice": "mixes-the-breakers",
+       "life": "mixes-the-breakers"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A stone stair is hollow after a thousand years of shoes.",
+      "g": "rub",
+      "e": {
+       "ice": "mixes-the-breakers",
+       "life": "mixes-the-breakers"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Waves roll stones up and down the beach all day.",
+      "g": "rub",
+      "e": {
+       "ice": "mixes-the-breakers",
+       "life": "mixes-the-breakers"
+      }
+     },
+     {
+      "t": "Stones grind round holes into a river bed.",
+      "g": "rub",
+      "e": {
+       "ice": "mixes-the-breakers",
+       "life": "mixes-the-breakers"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Sandpaper turns a corner of brick into dust.",
+      "g": "rub",
+      "e": {
+       "ice": "mixes-the-breakers",
+       "life": "mixes-the-breakers"
+      }
+     },
+     {
+      "t": "A birch grows out of a wall and pushes the stones apart.",
+      "g": "life",
+      "e": {
+       "ice": "mixes-the-breakers",
+       "rub": "mixes-the-breakers"
+      }
+     },
+     {
+      "t": "The sidewalk is lifted beside an old tree.",
+      "g": "life",
+      "e": {
+       "ice": "mixes-the-breakers",
+       "rub": "mixes-the-breakers"
+      }
+     },
+     {
+      "t": "A pine root in a crack has split a boulder in two.",
+      "g": "life",
+      "e": {
+       "ice": "mixes-the-breakers",
+       "rub": "mixes-the-breakers"
+      }
+     },
+     {
+      "t": "Weeds have opened a line through the parking lot.",
+      "g": "life",
+      "e": {
+       "ice": "mixes-the-breakers",
+       "rub": "mixes-the-breakers"
+      }
+     },
+     {
+      "t": "A clam has drilled itself a hole in soft sea rock.",
+      "g": "life",
+      "e": {
+       "ice": "mixes-the-breakers",
+       "rub": "mixes-the-breakers"
+      }
+     },
+     {
+      "t": "Fig roots spread the blocks of an old temple.",
+      "g": "life",
+      "e": {
+       "ice": "mixes-the-breakers",
+       "rub": "mixes-the-breakers"
+      }
+     },
+     {
+      "t": "Prairie dogs dig their tunnels through crumbly rock.",
+      "g": "life",
+      "e": {
+       "ice": "mixes-the-breakers",
+       "rub": "mixes-the-breakers"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "think-like-a-crack",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "mech-why",
+    "items": [
+     {
+      "id": "freeze",
+      "show": "Mountain A freezes at night and thaws by day. Mountain B stays far below zero all year. Both are damp.",
+      "a": "On A: water gets in again and again.",
+      "no": {
+       "On B: the colder it is, the more it breaks.": "cold-alone-does-it",
+       "On neither: ice is softer than rock.": "rock-never-breaks"
+      }
+     },
+     {
+      "id": "dry",
+      "show": "A cracked rock lies in a cold, bone-dry place.",
+      "a": "Little: no water, no ice to push",
+      "no": {
+       "It shatters on the first cold night.": "cold-alone-does-it",
+       "Cold turns it into another rock.": "breaking-makes-new-stuff"
+      }
+     },
+     {
+      "id": "granite",
+      "show": "Granite is made of quartz, feldspar and mica. A block of it breaks into gravel.",
+      "a": "Still quartz, feldspar and mica",
+      "no": {
+       "A new mineral called gravel": "breaking-makes-new-stuff",
+       "Only the hardest of the three": "breaking-makes-new-stuff"
+      }
+     },
+     {
+      "id": "carry",
+      "show": "Frost breaks a stone loose. The next day a stream rolls it away.",
+      "a": "That the stream rolls it away",
+      "no": {
+       "That the frost breaks it loose": "weathering-is-carrying",
+       "Both, as the words mean the same.": "weathering-is-carrying"
+      }
+     },
+     {
+      "id": "desert",
+      "show": "In a desert the rock is hot by day and cold at night. After many years its skin peels off.",
+      "a": "It grows and shrinks a little each day.",
+      "no": {
+       "The sun melts the outside of the rock.": "breaking-makes-new-stuff",
+       "Rock cannot peel; people did it.": "rock-never-breaks"
+      }
+     },
+     {
+      "id": "help",
+      "show": "Ice breaks a boulder into a thousand pieces. Rain, a weak acid, falls on them.",
+      "a": "Rain can touch far more rock at once.",
+      "no": {
+       "Small stones are made of softer stuff.": "breaking-makes-new-stuff",
+       "Rain falls harder on small stones.": "mixes-the-breakers"
+      }
+     },
+     {
+      "id": "pebble",
+      "show": "You find a round pebble and a sharp stone of the same rock in one river.",
+      "a": "The round one",
+      "no": {
+       "The sharp one": "mixes-the-breakers",
+       "Nobody can guess": "rock-never-breaks"
+      }
+     },
+     {
+      "id": "level",
+      "show": "The Appalachian mountains were once much higher.",
+      "a": "They work for millions of years.",
+      "no": {
+       "They cannot: only a quake can do it.": "rock-never-breaks",
+       "They melt the rock from below.": "breaking-makes-new-stuff"
+      }
+     },
+     {
+      "id": "fill",
+      "show": "A builder fills the cracks in a stone wall before winter.",
+      "a": "So that no water can get in and freeze",
+      "no": {
+       "So that the wall stays warm inside": "cold-alone-does-it",
+       "So that wind cannot carry it off": "weathering-is-carrying"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "beans-that-push",
+   "can": "beans",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "load": "a small plate with a stone the size of an egg on it",
+      "more": "how much could they lift? next time add a second stone"
+     },
+     {
+      "load": "a flat lid made of playdough, pressed on to close the cup",
+      "more": "where did the lid crack first? why there?"
+     }
+    ]
+   },
+   "materials": "a small plastic cup | dry beans to fill it to the brim | water | {load} | a bowl to stand it in",
+   "setup": "fill the cup with beans, pour in water until it reaches the rim, stand it in the bowl | cover it with {load}",
+   "ask": "ask before: what will be different tomorrow? | look in the evening and the next morning | usual result: the beans swell, rise above the rim and lift or crack the cover | ask: nobody pushed hard or fast. what did it? | ask: what in a rock could push like that? | a root that gets thicker, or water that freezes | ask: {more} | ask: what is different in a real rock? | far harder, so it takes years",
+   "watch": [
+    {
+     "see": "links the slow push to roots or ice",
+     "means": "has the idea behind splitting rock",
+     "next": "ask: which would you bet on, one big push or a thousand small ones?"
+    },
+    {
+     "see": "says the beans grew like plants",
+     "means": "they only soaked up water so far",
+     "next": "ask: did they get leaves? what went into them?"
+    },
+    {
+     "see": "nothing moved",
+     "means": "the cup was not full, or the load too heavy",
+     "next": "fill it to the very top and use a lighter load; very old beans swell less"
+    }
+   ],
+   "safety": "dry beans: choking risk for a child under 3 or one who mouths things; a bean in the nose or ear swells when damp: do not poke or rinse, get medical help at once | soaked raw beans are not for eating: throw them away after | plastic cup, not glass | playdough from a shop, or a recipe that cooks the dough; never dough made with raw flour; not for eating; many contain wheat: check for allergy; keep from pets (salt) | the stone low over the table, away from toes"
+  },
+  {
+   "id": "rub-and-look",
+   "can": "rub",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pair": "two rough stones, best two pieces of sandstone",
+      "test": "look at the dust through a magnifying glass: the same colors and grains as in the stone?",
+      "ans": "yes, the same grains, only loose"
+     },
+     {
+      "pair": "two sugar cubes",
+      "test": "stir the dust into a spoon of water: does it vanish as sugar does?",
+      "ans": "yes, it is still sugar"
+     },
+     {
+      "pair": "a piece of old brick with worn edges and a rough stone",
+      "test": "compare the color of the dust with each of the two",
+      "ans": "mostly the color of the softer one, for it loses more"
+     }
+    ]
+   },
+   "materials": "{pair} | a sheet of dark and a sheet of white paper",
+   "setup": "hold both low over the paper | rub them slowly together thirty times",
+   "ask": "ask before: what will lie on the paper? | rub | ask: is that a new stuff, or the same in small? how could we find out? | test: {test} | answer: {ans} | ask: which edges got rounder? | ask: where does nature rub stones like this, for years and years?",
+   "watch": [
+    {
+     "see": "says it is the same stuff, only smaller",
+     "means": "has the most important point",
+     "next": "ask: and rust on a nail: is that the same stuff too?"
+    },
+    {
+     "see": "says it turned into sand",
+     "means": "a good word for it",
+     "next": "ask: sand of what? where was it a minute ago?"
+    },
+    {
+     "see": "hardly any dust",
+     "means": "both are too hard or too smooth",
+     "next": "take rougher ones, or press a little more"
+    }
+   ],
+   "safety": "rub slowly, only thirty times, faces well back, no blowing: dust and crumbs can get into eyes, and stone dust is bad to breathe; take the dust up with a damp cloth after; no banging, no hammer | small things: choking risk for a child under 3 or one who mouths things; count them and put them away after | magnifying glass away from the sun, also when put away: it can start a fire; never look at the sun through it | stones only from where taking them is allowed; wash hands after"
+  },
+  {
+   "id": "crack-detective",
+   "can": "hunt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "a sidewalk and the walls along it",
+      "sus": "tree roots, frost, cars that drive over it, ground that sinks"
+     },
+     {
+      "place": "an old stone wall or steps",
+      "sus": "frost, plants, feet, salt from winter roads or the sea"
+     },
+     {
+      "place": "a stony place in a park",
+      "sus": "frost, roots, stones knocking in a stream, animals"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "walk along {place} together | choose three cracks or broken spots",
+   "ask": "ask at each: what broke this? what is your evidence? | suspects: {sus} | write it like a detective: suspect, clue, how sure | ask: is the bit that broke off still here? if not, who carried it away? (that part is erosion) | ask: what will this spot look like in ten years?",
+   "watch": [
+    {
+     "see": "names a clue, such as a root in the crack",
+     "means": "argues from evidence",
+     "next": "ask: could there be two suspects who helped each other?"
+    },
+    {
+     "see": "says it is just old",
+     "means": "old is not a cause",
+     "next": "ask: what happened to it in all those years?"
+    },
+    {
+     "see": "names a suspect that cannot have been there",
+     "means": "for example frost where it never freezes",
+     "next": "ask: does it ever get that cold here?"
+    }
+   ],
+   "safety": "streets: hold hands, stay off the road and driveways | stay well back from the foot and the edge of cliffs, quarries and road cuts: stones can fall at any time | no climbing on old walls; no fingers in holes: animals may live there | pull out nothing, break off nothing"
+  }
+ ],
+ "left_out": {
+  "cup of ice with a mark, shaking sugar cubes": "covered by erosion-and-weathering-basics",
+  "a sealed container in the freezer": "glass and full closed bottles burst",
+  "breaking stones with a hammer": "chips fly into eyes"
+ },
+ "sources": [
+  "https://education.nationalgeographic.org/resource/weathering",
+  "https://beyondpenguins.ehe.osu.edu/?p=1768",
+  "https://undsci.berkeley.edu/lessons/weathering_erosion.html"
+ ]
+}

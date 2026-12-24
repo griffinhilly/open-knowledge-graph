@@ -1,0 +1,114 @@
+{
+ "title": "Baking with an oven",
+ "intro": "Your child is learning how to tell when baked food is done and why a hot oven is a grown-up job. The tasks use words, drawings and a cardboard box as the oven.",
+ "errors": {
+  "trusts-the-clock-only": {
+   "means": "Your child may think the pack is always right.",
+   "next": "Say, \"The clock says when to test. The food says when it is done.\""
+  },
+  "more-is-better": {
+   "means": "Your child may think more always works better.",
+   "next": "Ask, \"What does the extra do to the thing itself?\""
+  },
+  "goes-by-the-look": {
+   "means": "Your child may think you can see heat, germs or danger.",
+   "next": "Ask, \"What can we not see here? How could we find out safely?\""
+  },
+  "misses-where-heat-goes": {
+   "means": "Your child may think heat and steam just vanish.",
+   "next": "Ask, \"Where is it now? What did it warm up?\""
+  },
+  "stays-in-danger": {
+   "means": "Your child may not see yet who could get hurt.",
+   "next": "Ask, \"Who could get hurt here, and what moves them away from the danger?\""
+  },
+  "does-too-much": {
+   "means": "Your child may want to help, or may not see the danger.",
+   "next": "Ask, \"What is the worst thing that could happen here, and who is trained or big enough for it?\""
+  },
+  "too-careful": {
+   "means": "Your child may not know yet how simple it is.",
+   "next": "Do it once together and see that nothing in it can hurt."
+  }
+ },
+ "tasks": {
+  "is-it-done": {
+   "title": "Is it done?",
+   "about": "This checks whether your child can read the signs and pick the next step."
+  },
+  "whose-oven-job": {
+   "title": "Whose oven job?",
+   "about": "This checks whether your child knows which oven jobs are for a child."
+  },
+  "three-looks": {
+   "title": "Three looks",
+   "materials": "Three slips of paper marked A, B and C, and a pencil.",
+   "setup": "Sit at the table. Say that a baker looked through the oven glass three times while {food} were baking, and wrote down each look. Read aloud, and let your child draw each look on its slip: {looks}.",
+   "say": "\"Put the three looks in order.\" Answer: {order}. \"At which look does the baker test? What is the sign that it is done?\" The sign: {sign}. Ask, \"The timer rings at the second look. What does the baker do?\" (Bake on, and test a few minutes later.)",
+   "watch": [
+    {
+     "see": "Names a sign and not only a time.",
+     "means": "Your child may read the food and not only the clock.",
+     "next": "Ask, \"What sign would you wait for in a pizza?\""
+    },
+    {
+     "see": "Would take it out when the timer rings.",
+     "means": "The timer sounds like an order.",
+     "next": "Say, \"It tells the baker when to test.\""
+    },
+    {
+     "see": "Would open the door to see better.",
+     "means": "That is natural.",
+     "next": "Say, \"Each time, heat falls out. And the door is a grown-up job.\""
+    }
+   ],
+   "safety": "Paper only. No oven is needed."
+  },
+  "cardboard-oven": {
+   "title": "The cardboard oven",
+   "materials": "A cardboard box with a flap as the oven, a piece of cardboard as {dish}, two mitts, and a table as the landing place.",
+   "setup": "Play this away from the real oven. You are the baker who takes out {dish}. Set up this snag first and say nothing about it: {catch}.",
+   "say": "\"You call the steps, and I do only what you call.\" The steps: mitts on, stand to the side, open the door all the way, let the steam out, pull the rack out, lift with two hands, walk, set down, shut the door, oven off. Your child stops you whenever something is missing. The snag: {catch}. One way out: {fix}. Ask, \"What do we say to the others?\" (Hot, coming through.) \"Where are you when I do this with the real oven?\" (Well away.)",
+   "watch": [
+    {
+     "see": "Looks at the landing place before the door opens.",
+     "means": "Your child may plan the whole way.",
+     "next": "Ask, \"What if the bell rings now?\""
+    },
+    {
+     "see": "Forgets the oven knob at the end.",
+     "means": "That is very common.",
+     "next": "Say, \"The job ends when the oven is off.\""
+    },
+    {
+     "see": "Wants to be the baker.",
+     "means": "It is only cardboard, so that is fair.",
+     "next": "Swap roles, and say, \"With the real oven, this is my part.\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "oven.stick": "What does the grown-up do now? Tap one. Then tap the check mark.",
+  "oven.stick.why": "Wet batter means the middle is not baked. Ovens differ, so times do too.",
+  "oven.chicken": "Is it ready? Tap one. Then tap the check mark.",
+  "oven.chicken.why": "Brown skin shows nothing about the inside. Chicken is safe at 165°F (74°C).",
+  "oven.mitt": "What does the grown-up use? Tap one. Then tap the check mark.",
+  "oven.mitt.why": "Heat goes through wet cloth fast and can burn the hand.",
+  "oven.peek": "What do you do? Tap one. Then tap the check mark.",
+  "oven.peek.why": "The door and the glass can burn. The door also stays shut to keep the heat in.",
+  "oven.ring": "What do you do? Tap one. Then tap the check mark.",
+  "oven.ring.why": "The hot tray is a grown-up job. One more minute hurts no cookie.",
+  "oven.glass": "Where may it stand? Tap one. Then tap the check mark.",
+  "oven.glass.why": "Hot glass can break when it meets something cold and wet.",
+  "oven.tray": "What do you do? Tap one. Then tap the check mark.",
+  "oven.tray.why": "Hot metal looks just like cold metal.",
+  "oven.foil": "Where do you stand? Tap one. Then tap the check mark.",
+  "oven.foil.why": "Steam rushes out and burns like boiling water.",
+  "oven.pale": "What is the best plan? Tap one. Then tap the check mark.",
+  "oven.pale.why": "Take a small step and look. Cookies burn fast at the end.",
+  "job": "Who does this on baking day? Tap one. Then tap the check mark.",
+  "job.you": "This is done far from the oven.",
+  "job.grown": "The oven, or something just out of it, is close to the hand. That burns in a moment."
+ }
+}

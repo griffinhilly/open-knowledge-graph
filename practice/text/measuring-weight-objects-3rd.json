@@ -1,0 +1,202 @@
+{
+ "title": "Measuring weight",
+ "intro": "Your child is learning to weigh things, to read a balance and a scale, and to compare weights in one unit. 1 kilogram is 1,000 grams and 1 pound is 16 ounces. Large is not the same as heavy.",
+ "errors": {
+  "overlooks-half-of-it": {
+   "means": "Your child may not know yet how many small units make the large one.",
+   "next": "Change both to the smaller unit first."
+  },
+  "skips-the-unit": {
+   "means": "Your child may be looking at the digits only.",
+   "next": "Ask, \"That many what?\""
+  },
+  "misses-the-slip2": {
+   "means": "This may be a guess.",
+   "next": "Ask, \"When is a balance level?\""
+  },
+  "goes-by-size": {
+   "means": "Your child may expect that large means heavy.",
+   "next": "Weigh a sponge and a stone of the same size."
+  },
+  "multiplies": {
+   "means": "Your child may see 3 and multiply.",
+   "next": "Ask, \"Can one egg weigh more than all three?\""
+  },
+  "keeps-all": {
+   "means": "Your child may stop before the last step.",
+   "next": "Ask, \"How much of it is one egg?\""
+  },
+  "takes-the-heavier-for-the-higher": {
+   "means": "Your child may think of high as more.",
+   "next": "Have your child hold a full bag in one hand and an empty one in the other. Ask, \"Which arm sinks?\""
+  },
+  "reads-one-weight-only": {
+   "means": "Your child may forget to put the weights together.",
+   "next": "Touch each weight and add as you go."
+  },
+  "counts-the-lines": {
+   "means": "Your child may be taking each line for 1.",
+   "next": "Ask, \"How far is it from 0 to the number? How many steps lie between?\""
+  },
+  "reads-the-nearest": {
+   "means": "Your child may be reading only what is printed.",
+   "next": "Ask, \"Is the hand on that number?\""
+  },
+  "mixes-the-two-sides": {
+   "means": "Your child may be adding up all the weights that are named.",
+   "next": "Ask, \"What lies on the left?\" Take the same weight off both sides and ask, \"Is it still level?\""
+  }
+ },
+ "tasks": {
+  "two-units-which-is-heavier": {
+   "title": "Which is heavier?",
+   "about": "This checks whether your child can compare weights given in two units."
+  },
+  "what-does-the-scale-say": {
+   "title": "Read the scale",
+   "about": "This checks whether your child can read what a balance or a dial shows."
+  },
+  "a-balance-from-a-hanger": {
+   "title": "A hanger balance",
+   "materials": "You need a clothes hanger with notches or hooks, two cloth or paper bags alike, with handles, a door handle or rod low enough to see, and {x}.",
+   "setup": "Hang one empty bag at each end. The hanger should be level. If it is not, put a bit of tape on the light side.",
+   "say": "Show the three things: {x}. Ask, \"Which is heaviest, which lightest?\" Your child holds them, one in each hand, and makes a bet. Then your child compares two at a time on the hanger and puts all three in order. Ask, \"How many weighings did you need? Could fewer do?\" Two can be enough, and three always are.",
+   "watch": [
+    {
+     "see": "Weighs two, then the third against one of them.",
+     "means": "Your child is planning the weighings.",
+     "next": "Ask, \"When did two weighings tell it all?\""
+    },
+    {
+     "see": "Says the high side is heavier.",
+     "means": "Your child may think high means more.",
+     "next": "Put a heavy thing on one side only and look."
+    },
+    {
+     "see": "One side is down before anything is in.",
+     "means": "The balance was not level at the start.",
+     "next": "Ask, \"Is that fair? What can we do?\""
+    },
+    {
+     "see": "Goes by the feel and does not want to weigh.",
+     "means": "Hands are good at large differences.",
+     "next": "Find two that feel alike, then weigh."
+    }
+   ],
+   "safety": "Do not use plastic bags. Keep the bags away from faces and put them away after. Use nothing heavy or breakable, and keep feet away from under it. Dry rice is a choking risk for a child under 3 or one who mouths things. Wipe up what is spilled."
+  },
+  "what-is-one-line-worth": {
+   "title": "What is one line worth?",
+   "materials": "You need paper and a pencil, and a scale with a dial or a printed line of numbers if you have one.",
+   "setup": "Draw a scale as a line or part of a circle, with 0 at the start and {t} g at the end. Put {n} even steps between, with no other numbers. Draw the pointer on the {k} line after 0.",
+   "say": "Ask, \"What does the scale show? How did you find what one step is worth?\" Your child writes the missing numbers beside the lines to check. Then your child draws a scale for you with other steps. If you have a real scale with lines, look at it and ask, \"What is one line worth there?\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Shares the end number out over the steps, then counts up.",
+     "means": "Your child reads a scale as a number line.",
+     "next": "Ask, \"What if the pointer stood halfway between two lines?\""
+    },
+    {
+     "see": "Says the number of the line, as grams.",
+     "means": "Your child may be taking each line for one gram.",
+     "next": "Count up together to the end and ask, \"Do you get there?\""
+    },
+    {
+     "see": "Counts the lines and also the 0.",
+     "means": "That makes one too many.",
+     "next": "Ask, \"How many jumps are there from 0 to the end?\""
+    },
+    {
+     "see": "Tries 10 for each step because it is so often 10.",
+     "means": "This is a guess from habit.",
+     "next": "Ask, \"How can we test it?\" Count up to the end."
+    }
+   ],
+   "safety": "Many kitchen scales run on a button battery. Keep the battery door closed. If a battery is swallowed, or may have been, go to the emergency room at once."
+  },
+  "large-but-light": {
+   "title": "Large but light",
+   "materials": "You need {b}, and {s}. Use a kitchen scale, or your two hands.",
+   "setup": "Both stand on the table. Nobody has lifted them yet.",
+   "say": "Ask, \"Which one is heavier? How sure are you?\" Your child lifts one in each hand, then weighs both, with the unit. Ask, \"What fooled you, or could fool somebody?\" Your child finds two more things, a large light one and a small heavy one. The scale gives the answer. Often the small one here is heavier.",
+   "watch": [
+    {
+     "see": "Says size does not tell the weight, and asks what it is made of.",
+     "means": "Your child is looking for a better reason.",
+     "next": "Ask, \"How could the large one be made heavier without getting larger?\""
+    },
+    {
+     "see": "Is sure the large one is heavier.",
+     "means": "That is true for many things of the same kind.",
+     "next": "Ask, \"Take two books, one large and one small. And there?\""
+    },
+    {
+     "see": "Says all small things are heavier.",
+     "means": "One case has become a rule.",
+     "next": "Find a small light thing, such as a feather or a bit of paper."
+    },
+    {
+     "see": "Reads a number without its unit.",
+     "means": "Your child may not have seen the letters.",
+     "next": "Look for g, kg, lb or oz on the scale."
+    }
+   ],
+   "safety": "Many kitchen scales run on a button battery. Keep the battery door closed. If a battery is swallowed, or may have been, go to the emergency room at once. Hold cans and jars with both hands, away from feet."
+  },
+  "too-light-for-the-scale": {
+   "title": "Too light for the scale",
+   "materials": "You need a kitchen scale that shows grams, and many of the same kind for this: {x}.",
+   "setup": "Put {x} on the scale and look. The number is 0, or jumps, or is not exact.",
+   "say": "Ask, \"How can we find the weight of {x}?\" Wait for ideas. Your child weighs many, writes the weight and how many, and works it out. A calculator is fine. Ask, \"Why is that better than weighing one? What if they are not all alike?\" One way: {h}. Answer: {a}.",
+   "watch": [
+    {
+     "see": "Weighs many and divides.",
+     "means": "Your child uses a number they can trust to find one they cannot see.",
+     "next": "Ask, \"What else is too light? A grain of rice, a page?\""
+    },
+    {
+     "see": "Says it weighs nothing.",
+     "means": "The scale says 0, but the thing has weight.",
+     "next": "Ask, \"If one weighs nothing, what would 20 weigh?\""
+    },
+    {
+     "see": "Divides the wrong way round.",
+     "means": "The plan is right.",
+     "next": "Ask, \"Should one be more or less than all of them?\""
+    },
+    {
+     "see": "Gets a slightly different number with 10 and with 20.",
+     "means": "The scale rounds.",
+     "next": "Ask, \"Which one would you trust more? Why?\""
+    }
+   ],
+   "safety": "Many kitchen scales run on a button battery. Keep the battery door closed. If a battery is swallowed, or may have been, go to the emergency room at once. Coins are a choking risk for a child under 3 or one who mouths things. Count them out and back in, and wash hands after. If a coin is swallowed, or may have been, call a doctor at once, even if your child seems fine. If it could have been a button battery, go to the emergency room at once. If there is trouble breathing, or your child cannot cough or talk, call 911 at once."
+  }
+ },
+ "lines": {
+  "heavier": "Which one is heavier? Tap one. Then tap the check mark.",
+  "pan.foam": "Which one is heavier? Tap one. Then tap the check mark.",
+  "pan.air": "Which one is heavier? Tap one. Then tap the check mark.",
+  "heavier.red": "First bring both to the same unit. Then the larger number is heavier.",
+  "heavier.blue": "First bring both to the same unit. Then the larger number is heavier.",
+  "heavier.same": "1 kilogram is 1,000 grams and 1 pound is 16 ounces. Both sides come to the same.",
+  "pan.lower": "How heavy is the apple? Tap one. Then tap the check mark.",
+  "pan.lower.why": "The heavier side goes down.",
+  "pan.upper": "How heavy is the spoon? Tap one. Then tap the check mark.",
+  "pan.upper.why": "The lighter side goes up.",
+  "pan.level": "How heavy is the pear? Tap one. Then tap the check mark.",
+  "pan.level.why": "Take 20 grams off both sides and it stays level. The pear weighs 150 less 20.",
+  "pan.level2.why": "Level means as heavy as all the weights together.",
+  "pan.level2": "How heavy is the book? Tap one. Then tap the check mark.",
+  "pan.foam.why": "The side that goes down is heavier, whatever the size.",
+  "pan.dial": "How much is it? Tap one. Then tap the check mark.",
+  "pan.dial2": "How much is it? Tap one. Then tap the check mark.",
+  "pan.dial.why": "Share 200 out over the four steps. Each step is 50.",
+  "pan.dial2.why": "1 kilogram is 1,000 grams. Shared out over five steps, each is 200.",
+  "pan.both": "What happens? Tap one. Then tap the check mark.",
+  "pan.both.why": "The left side is now heavier.",
+  "pan.air.why": "The balloon is thin rubber and air, only a few grams. Size does not tell the weight.",
+  "pan.three": "How heavy is one egg? Tap one. Then tap the check mark.",
+  "pan.three.why": "The three share the 180 grams."
+ }
+}

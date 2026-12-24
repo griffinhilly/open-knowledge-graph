@@ -1,0 +1,179 @@
+{
+ "title": "Brushing teeth",
+ "intro": "Germs in the mouth use sugar from food to make acid, which can make holes in teeth, and brushing with fluoride toothpaste helps prevent this. Brush twice a day for about two minutes, once before bed: your child practices and a grown-up brushes too, usually until about 8.",
+ "errors": {},
+ "tasks": {
+  "my-turn-your-turn": {
+   "title": "My turn, your turn",
+   "materials": "Your child's own soft toothbrush with a small head, and fluoride toothpaste that you put on: a smear like a grain of rice under 3, a pea-sized amount from 3 to 6.",
+   "setup": "Your child sits or stands still, or lies with their head in your lap. Today {first}.",
+   "say": "\"Let's start with {start}.\" Make small gentle circles where teeth meet gums, and go over every tooth. Say which part is next. Have your child sit up to spit, and do not rinse with water. If your child cannot spit yet, tip the head down so the foam runs out.",
+   "watch": [
+    {
+     "see": "Moves the brush on the teeth.",
+     "means": "It is practice for the hand. The mouth is not yet clean.",
+     "next": "Your own turn is the one that cleans. Go over every tooth."
+    },
+    {
+     "see": "Chews or sucks the brush.",
+     "means": "This is usual at the start.",
+     "next": "Guide your child's hand for three circles, then do your own turn."
+    },
+    {
+     "see": "Scrubs hard.",
+     "means": "Your child may think harder is cleaner.",
+     "next": "Say, \"Tickle your teeth.\" Have your child use fewer fingers on the handle."
+    },
+    {
+     "see": "Will not open.",
+     "means": "Your child may be tired, sore or fed up.",
+     "next": "Let your child brush your teeth in the air, or a toy, first. Keep your turn short, and still do it."
+    },
+    {
+     "see": "Gums bleed often, a tooth hurts, or you see white, brown or dark spots.",
+     "means": "A dentist can tell what it is.",
+     "next": "Call the dentist."
+    }
+   ],
+   "safety": "Stay beside your child the whole time. No walking, running, climbing or playing with a brush in the mouth. Keep toothpaste out of reach. If your child swallows a lot, call Poison Help at 1-800-222-1222."
+  },
+  "knuckle-teeth": {
+   "title": "Knuckle teeth",
+   "materials": "An old, clean toothbrush kept for play, a little washable paint, a cup of water to wet the brush and a cloth.",
+   "setup": "Try first that the wet brush takes the paint off. Hold one hand up, fingers together and bent at the middle joints, backs toward your child. The fingers are teeth. While your child looks away, dab a little paint {spot}.",
+   "say": "\"These teeth need a brush. Get every side.\" When your child says they are done, look together. The dab stands for the {tooth}.",
+   "watch": [
+    {
+     "see": "Looks on all sides and brushes the dab off.",
+     "means": "Your child may know that a tooth has more than one side.",
+     "next": "Ask, \"Where is that place in your mouth?\""
+    },
+    {
+     "see": "Brushes only the side that shows, and the dab is somewhere else.",
+     "means": "The front is easiest to see.",
+     "next": "Turn your hand slowly. Say, \"Teeth have other sides too.\""
+    },
+    {
+     "see": "Finds it only when shown.",
+     "means": "Your child is learning where to look.",
+     "next": "Play again with the dab in the same place."
+    },
+    {
+     "see": "Paints your whole arm.",
+     "means": "It is fun.",
+     "next": "Laugh, wipe, then stop here or start again."
+    }
+   ],
+   "safety": "This brush never goes in a mouth. Keep paint away from eyes and mouth. Wash hands after.",
+   "values": {
+    "outsides, down by the gums": "outsides of the teeth, down by the gums",
+    "insides, next to the tongue": "insides of the teeth, next to the tongue",
+    "chewing tops": "chewing tops of the teeth"
+   }
+  },
+  "bear-gets-it-wrong": {
+   "title": "Bear gets it wrong",
+   "materials": "A soft toy as Bear, and a spoon or stick as Bear's pretend brush.",
+   "setup": "Act this out: {slip}.",
+   "say": "\"What would you tell Bear?\" Then Bear does it the way your child says. For you to know, the answer is this: {fix}.",
+   "watch": [
+    {
+     "see": "Tells or shows Bear a better way.",
+     "means": "Your child may know this step.",
+     "next": "Ask, \"Why does it matter?\""
+    },
+    {
+     "see": "Laughs and copies Bear.",
+     "means": "It is funny.",
+     "next": "Let Bear try again the right way. Your child joins in."
+    },
+    {
+     "see": "Says it is wrong, but not how to fix it.",
+     "means": "Your child noticed it.",
+     "next": "Ask, \"So what does Bear do instead?\""
+    },
+    {
+     "see": "Sees nothing wrong.",
+     "means": "Your child may not have met this rule.",
+     "next": "Tell it in one sentence. Show it at the next real brushing."
+    }
+   ],
+   "safety": "Pretend only, with no real toothpaste. Nothing goes in your child's own mouth, and no running with the spoon or stick.",
+   "values": {
+    "Bear brushes the front teeth and says: finished": "Bear brushes the front teeth and says \"Finished\"",
+    "Bear says: I did it this morning, so not tonight": "Bear says \"I did it this morning, so not tonight\"",
+    "all sides, the back teeth too": "brush all sides, the back teeth too",
+    "stand or sit still; a fall with a brush can hurt the mouth": "stand or sit still, because a fall with a brush can hurt the mouth",
+    "a grown-up puts on a little; spit it out": "a grown-up puts on a little, and Bear spits it out",
+    "eat first, brush last; or brush again after the cookie": "eat first and brush last, or brush again after the cookie",
+    "morning and night": "brush morning and night"
+   }
+  },
+  "song-round-the-mouth": {
+   "title": "A song round the mouth",
+   "materials": "A toothbrush, toothpaste that you put on, and {song}.",
+   "setup": "Set it to last about two minutes.",
+   "say": "Brush while it goes on, and call out each change of place in this order: \"{stop}.\" You do or finish the brushing.",
+   "watch": [
+    {
+     "see": "Goes on to the end.",
+     "means": "The sound helps the time pass.",
+     "next": "Let your child choose what to listen to next time."
+    },
+    {
+     "see": "Stops early.",
+     "means": "Two minutes is long.",
+     "next": "You do the rest. Next time your child does the first part only."
+    },
+    {
+     "see": "Sings or counts along and forgets to brush.",
+     "means": "The sound took over.",
+     "next": "You make the sound and your child brushes."
+    },
+    {
+     "see": "Dances about.",
+     "means": "Your child needs to move.",
+     "next": "Dance first, then brush standing still."
+    }
+   ],
+   "safety": "Your child stands or sits still while a brush is in the mouth. Stay beside your child.",
+   "values": {
+    "bottom teeth, then top teeth": "Bottom teeth, then top teeth",
+    "one side, then the other side": "One side, then the other side",
+    "chewing tops, then outsides, then insides": "Chewing tops, then outsides, then insides"
+   }
+  },
+  "they-fall-out-anyway": {
+   "title": "Why brush?",
+   "materials": "A toy, if a toy speaks.",
+   "setup": "The speaker is {who}. The speaker says, \"Why brush? {excuse}!\"",
+   "say": "Ask your child, \"What do you say to that?\" For you to know, one answer is this: {answer}.",
+   "watch": [
+    {
+     "see": "Gives a reason, such as germs, holes or hurting.",
+     "means": "Your child links brushing to what it does.",
+     "next": "Ask, \"And what about the teeth at the back?\""
+    },
+    {
+     "see": "Says, \"Because you say so.\"",
+     "means": "Your child knows it as a rule.",
+     "next": "Give one reason in one sentence."
+    },
+    {
+     "see": "Says teeth will all fall out if not brushed.",
+     "means": "Your child may have been frightened by a picture or story.",
+     "next": "Say, \"Brushing helps keep them well, and the dentist helps too.\""
+    },
+    {
+     "see": "Agrees with the speaker.",
+     "means": "It was a good argument.",
+     "next": "Say, \"Here is what I think: {answer}.\""
+    }
+   ],
+   "safety": "No scary pictures of teeth. Nobody is bad for having a cavity.",
+   "values": {
+    "you need them now to eat and talk; a hole can hurt; they keep the place for the new ones": "you need them now to eat and talk, a hole can hurt, and they keep the place for the new ones"
+   }
+  }
+ }
+}

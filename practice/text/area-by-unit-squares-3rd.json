@@ -1,0 +1,127 @@
+{
+ "title": "Area: counting squares",
+ "intro": "Your child is learning that area tells how much flat surface a shape covers. We count it in squares of one size, with no gaps and no overlaps.",
+ "errors": {
+  "goes-around-instead": {
+   "means": "Your child may be mixing up area and perimeter.",
+   "next": "Have your child color every square inside while counting."
+  },
+  "adds-two-sides": {
+   "means": "Your child may be adding the two numbers in sight.",
+   "next": "Ask, \"Do we want the squares inside or the way around?\" Then do only that."
+  },
+  "one-row-off": {
+   "means": "Your child may lose track of the rows.",
+   "next": "Write the total so far at the end of each row."
+  },
+  "fills-it-instead": {
+   "means": "Your child may be mixing up perimeter and area.",
+   "next": "Have your child run a finger along the edge, once around. That is what we count."
+  },
+  "counts-corners-once": {
+   "means": "Your child may count squares along the edge, and each corner square only once, though two of its sides lie on the edge.",
+   "next": "Trace the line itself, side by side, and count its steps."
+  },
+  "counts-squares-outside": {
+   "means": "Your child may be counting a ring of squares outside, corners too.",
+   "next": "Trace the line itself and count its steps."
+  }
+ },
+ "tasks": {
+  "squares-inside": {
+   "title": "Squares inside",
+   "about": "This checks whether your child can find the area of a rectangle on squared paper."
+  },
+  "inside-or-around": {
+   "title": "Inside or around",
+   "about": "This checks whether your child does what the question asks: counts the squares inside or the steps around."
+  },
+  "why-not-circles": {
+   "title": "Why not circles?",
+   "materials": "You need {round}, about 24 of them, and an index card, 3 by 5 inches. Also paper squares about as wide as the circles, as many as cover the card: 24 if they are as wide as a penny, fewer if wider.",
+   "setup": "Have your child cover the card with circles, side by side, none on top of another, and count. Then take them off and cover it with squares, side by side.",
+   "say": "Ask, \"Which one tells better how much the card covers? What do you see between the circles?\" Then ask, \"Could we use triangles? What must a shape do to be good for this?\" Answer: squares leave no holes between them, and circles do. Other shapes that fit without holes work too, all of one size.",
+   "watch": [
+    {
+     "see": "Points to the holes between the circles.",
+     "means": "Your child may know that area means all of the surface.",
+     "next": "Ask, \"Does the hole count as card? Who counts it?\""
+    },
+    {
+     "see": "Lets circles overlap to close the holes.",
+     "means": "Your child sees the problem. Now some card is counted twice.",
+     "next": "Ask, \"How many times is this spot covered?\""
+    },
+    {
+     "see": "Finds the squares do not come out even at the edge.",
+     "means": "That is normal.",
+     "next": "Ask, \"How much of a square is left? What could we say: about how many?\""
+    },
+    {
+     "see": "Says the circles are better because there are fewer.",
+     "means": "Your child may be looking at the number only.",
+     "next": "Ask, \"Is the whole card covered?\""
+    }
+   ],
+   "safety": "Coins are a choking risk for a child under 3 or one who mouths things. Wash coins and hands. Count them out and back in. If a coin is swallowed, or may have been, call a doctor at once, even if your child seems fine. If it could have been a button battery, go to the emergency room at once. If there is trouble breathing, or your child cannot cough or talk, call 911 at once. The same goes for bottle caps, stickers and paper bits. Use blunt scissors, sitting down."
+  },
+  "same-squares-new-shape": {
+   "title": "Same squares, new shape",
+   "materials": "You need {n} paper squares of one size, squared paper and a pencil.",
+   "setup": "Have your child lay all {n} squares into a rectangle, whole sides touching, with no holes, and draw it on the squared paper.",
+   "say": "Ask, \"Now make a different rectangle with all {n}. Before you start: will the area change? Will the way around change?\" Your child builds, draws and counts both. Then say, \"Find them all.\" Ask, \"Which one would need the longest fence?\" Answer: the area is always {n} squares. The rectangles are {r}. The way around, in the same order: {p}.",
+   "watch": [
+    {
+     "see": "Says the area must stay because no square came or went.",
+     "means": "Your child may hold on to area while the shape changes.",
+     "next": "Ask, \"What if it is not a rectangle, but a snake with a bend?\""
+    },
+    {
+     "see": "Thinks the long one covers more.",
+     "means": "Your child may be judging by length.",
+     "next": "Count both again, or lay one set on the other."
+    },
+    {
+     "see": "Counts squares along the edge for the way around.",
+     "means": "The corner squares have two sides on the edge.",
+     "next": "Have your child trace the line with a finger, one step for each side."
+    },
+    {
+     "see": "Calls the same rectangle, turned round, a second one.",
+     "means": "That is fair. Turned round, one is the other.",
+     "next": "Agree together whether turned ones count."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Small paper squares are a choking risk for a child under 3 or one who mouths things."
+  },
+  "halves-and-steps": {
+   "title": "Halves and steps",
+   "materials": "Squared paper, a pencil and a color.",
+   "setup": "Draw this shape on the lines. It is {d}.",
+   "say": "Ask, \"How many squares does it cover? How did you count? Are there parts that are not whole, and what do you do with them?\" Then say, \"Draw one of your own with the same area and another shape.\" Answer: {a}. Good to know: {h}.",
+   "watch": [
+    {
+     "see": "Puts two halves together, or cuts the shape into easy parts.",
+     "means": "Your child may be using what stays the same.",
+     "next": "Ask, \"Is there a second way, to check?\""
+    },
+    {
+     "see": "Counts each half as one.",
+     "means": "The number comes out too big.",
+     "next": "Color one half and ask, \"Is this as much as a whole one?\""
+    },
+    {
+     "see": "Leaves the halves out.",
+     "means": "The number comes out too small.",
+     "next": "Ask, \"Is this bit inside the shape?\""
+    },
+    {
+     "see": "Multiplies the longest side by the height.",
+     "means": "That works for a rectangle, not for this shape.",
+     "next": "Ask, \"Does every row have the same number?\""
+    }
+   ],
+   "safety": "Keep the points of pencils away from faces."
+  }
+ }
+}

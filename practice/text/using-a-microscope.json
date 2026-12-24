@@ -1,0 +1,171 @@
+{
+ "title": "Using a microscope",
+ "intro": "Your child is learning how two sets of lenses make a thin thing look bigger, and why one starts with the weakest lens and takes care of lens and slide.",
+ "errors": {
+  "blames-the-thing": {
+   "means": "Your child may not think of the tool.",
+   "next": "Ask, \"What did you change just before?\""
+  },
+  "does-not-expect-the-flip": {
+   "means": "This is natural, since the picture may run against the hand.",
+   "next": "Do it slowly: slide right, picture left."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or may have tapped too fast.",
+   "next": "Read the clue again. Look the word up in the lesson together."
+  },
+  "forgets-the-light": {
+   "means": "Your child may think that the microscope makes things brighter.",
+   "next": "Ask, \"What happens if you hold your hand before the lamp?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two names that belong together.",
+   "next": "Say both names and what is different about them. Then play again."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way round, or started from the end.",
+   "next": "Ask, \"Which one is at the very start?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the start and the end but not the middle.",
+   "next": "Ask, \"Could this step happen if that one had not happened yet?\""
+  },
+  "takes-a-bubble-for-a-cell": {
+   "means": "Perfect circles with a thick black edge may catch your child's eye.",
+   "next": "Ask, \"Does it look the same in a drop of plain water?\""
+  },
+  "thinks-stronger-is-better": {
+   "means": "Your child may think that more is always better.",
+   "next": "Ask, \"Would you look for your house from space with a drinking straw?\""
+  },
+  "uses-the-big-knob-too-late": {
+   "means": "Your child may not know how close the lens is to the glass.",
+   "next": "Look from the side together. Ask, \"How much space is left?\""
+  }
+ },
+ "tasks": {
+  "how-many-times-bigger": {
+   "title": "How many times bigger",
+   "about": "This checks whether your child can work out how many times bigger the picture is."
+  },
+  "safe-way-to-a-close-look": {
+   "title": "A safe close look",
+   "about": "This checks whether your child can put the steps in an order that protects lens and slide."
+  },
+  "what-went-wrong": {
+   "title": "What went wrong",
+   "about": "This checks whether your child can find the cause when the picture is dark, lost or odd."
+  },
+  "the-paper-hole": {
+   "title": "The paper hole",
+   "materials": "Two sheets of thick paper, {page}, and scissors for you.",
+   "setup": "Cut a hole as big as a cup in one sheet, and one as big as a fingernail in the other. Your child looks away while you lay the small hole somewhere on {page}.",
+   "say": "\"Look only through the hole, and move the sheet until you find {find}.\" Count the seconds together. Then use the big hole for another thing. \"Which was faster? Why?\" (Usually the big hole.) \"A strong lens is like which hole? So which lens do you use first?\" The small hole is like a strong lens: close, but you see little. Start with the weak one.",
+   "watch": [
+    {
+     "see": "Links the big hole with the weak lens.",
+     "means": "Your child may see why one starts low.",
+     "next": "Ask, \"When is the small hole better?\" (When you know the place and want to look at nothing else.)"
+    },
+    {
+     "see": "Finds it faster with the small hole.",
+     "means": "It was luck, or the place was known.",
+     "next": "Try again with a new page."
+    },
+    {
+     "see": "Says the holes make nothing bigger.",
+     "means": "That is right, and it is the limit of this model.",
+     "next": "Say, \"It shows only how much one can see at once.\""
+    }
+   ],
+   "safety": "You use the scissors. Keep paper scraps away from a child under 3 or one who mouths things."
+  },
+  "the-arrow-that-turns": {
+   "title": "The arrow that turns",
+   "materials": "A round, clear plastic cup or bottle with smooth sides, full of water, and paper and a thick pen.",
+   "setup": "Draw {draw}. Stand the cup on a table and hold the drawing upright behind it, touching it. Then move the paper slowly back, about a hand's length. Try it first to find the best distance.",
+   "say": "\"What will you see through the water when I move it back?\" Look with your eyes level with the cup. Usually, close to the cup it looks wider, and farther back {turn}. \"{more}\" Say, \"The round water works as a lens. Lenses in a microscope turn the picture too, left to right and top to bottom.\"",
+   "watch": [
+    {
+     "see": "Sees that picture and paper move against each other.",
+     "means": "Your child is ready for moving a slide.",
+     "next": "Ask, \"The tiny animal is too far right and you want it in the middle. Where do you push the slide?\" (To the right.)"
+    },
+    {
+     "see": "Nothing turns.",
+     "means": "The paper is too close to the cup, or the cup is not round.",
+     "next": "Move the paper farther back."
+    },
+    {
+     "see": "Says the water moves the arrow.",
+     "means": "Your child may think the drawing itself has changed.",
+     "next": "Look over the cup and through it, by turns."
+    },
+    {
+     "see": "Asks why.",
+     "means": "Light bends when it goes into and out of the round water, and the rays cross.",
+     "next": "Draw two lines that cross behind the cup."
+    }
+   ],
+   "safety": "Use plastic, not glass. Keep the cup of water out of the sun, since it can work like a burning glass. Never look at the sun or a bright lamp through it. Wipe up spills, stay near water with a small child about, and empty the cup after.",
+   "values": {
+    "push the paper slowly to the right. which way does the arrow in the glass go? (to the left)": "Push the paper slowly to the right. Which way does the arrow in the glass go? (To the left.)",
+    "which letters look the same when they are turned from left to right? (A, H, I, M, O, T and some others)": "Which letters look the same when they are turned from left to right? (A, H, I, M, O, T and some others.)",
+    "how must you move the paper so that the fish swims off at the right side of the glass? (to the left)": "How must you move the paper so that the fish swims off at the right side of the glass? (To the left.)"
+   }
+  },
+  "draw-it-twice": {
+   "title": "Draw it twice",
+   "materials": "You need {thing}. Also a microscope with its weakest lens, or a magnifying glass, or a phone camera zoomed in, and paper and pencil.",
+   "setup": "Sit indoors in good light. First draw a circle as big as a cup, and draw in it what you see with your bare eyes.",
+   "say": "Draw a second circle and look through the lens. \"Draw what you see, not what you know.\" Ask, \"What is new? What did you not expect?\" Often seen: {see}. Then ask, \"How much bigger does it look, and how could you find out?\" (One way: lay a ruler beside it and look at both.)",
+   "watch": [
+    {
+     "see": "Draws something that cannot be seen without the lens.",
+     "means": "Your child looks closely and trusts their eyes.",
+     "next": "Ask, \"What would you like to see next, and is it thin enough for light to pass?\""
+    },
+    {
+     "see": "Draws the same picture twice.",
+     "means": "Your child may draw from memory.",
+     "next": "Cover the first drawing and ask for one corner only."
+    },
+    {
+     "see": "Cannot get it sharp.",
+     "means": "With a magnifying glass the distance is wrong, and a phone is too close.",
+     "next": "Hold the lens near the eye and bring the thing closer, slowly. Move the phone back a bit, then zoom."
+    },
+    {
+     "see": "Sees their own eyelashes or a dark circle.",
+     "means": "This happens to everybody at a microscope.",
+     "next": "Move the eye back a little and keep both eyes open."
+    }
+   ],
+   "safety": "Keep a magnifying glass out of the sun, also when put away, since it can start a fire. Never look at the sun, with or without it. With a microscope that has a mirror, never catch sunlight with it, and use a lamp. Glass slides are sharp when they break, so you handle them. Carry a microscope with one hand on the arm and one under the base. Keep grains away from a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "times-bigger": "How many times bigger does this make things look? Tap one. Then tap the check mark.",
+  "times-bigger.why": "The two lenses work one after the other, so you multiply. 10 and 4 make 40.",
+  "focus-steps": "You want to see an onion skin very close. The slide is clipped in place. Tap them in order. Then tap the check mark.",
+  "focus-steps.why": "First find it with the wide view, put it in the middle, then go closer. With a strong lens only the small knob is safe.",
+  "scope-why.dark": "What helps? Tap one. Then tap the check mark.",
+  "scope-why.dark.why": "A strong lens gathers light from a tiny spot. Open the light or turn it up.",
+  "scope-why.lost": "What do you do? Tap one. Then tap the check mark.",
+  "scope-why.lost.why": "The strong lens shows only the middle of what you saw before.",
+  "scope-why.wrong-way": "Which way do you push the slide? Tap one. Then tap the check mark.",
+  "scope-why.wrong-way.why": "The lenses turn the picture round. Push the slide to the right, and the picture goes left.",
+  "scope-why.circles": "What are they, most likely? Tap one. Then tap the check mark.",
+  "scope-why.circles.why": "Air under the glass makes sharp black rings. Lower the cover glass slowly from one side.",
+  "scope-why.crunch": "What is right? Tap one. Then tap the check mark.",
+  "scope-why.crunch.why": "The big knob moves far. The lens can crack the slide and get scratched.",
+  "scope-why.thick": "What is the trouble? Tap one. Then tap the check mark.",
+  "scope-why.thick.why": "Light must pass through the thing. Use a very thin piece, peeled, or cut by a grown-up.",
+  "scope-why.letter": "What happened? Tap one. Then tap the check mark.",
+  "scope-why.letter.why": "In most compound microscopes the picture is turned round. The letter on the slide is fine.",
+  "scope-why.less-to-see": "Where are the other eight? Tap one. Then tap the check mark.",
+  "scope-why.less-to-see.why": "Stronger means closer. You see a smaller part of the slide.",
+  "scope-why.which-first": "Which lens first? Tap one. Then tap the check mark.",
+  "scope-why.which-first.why": "The weakest lens shows the widest area, so the thing is easy to find."
+ }
+}

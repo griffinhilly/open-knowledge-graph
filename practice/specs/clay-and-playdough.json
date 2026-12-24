@@ -1,0 +1,299 @@
+{
+ "topic": "clay-and-playdough",
+ "understand": {
+  "change": "soft dough keeps the shape it is pushed into, until it is pushed again",
+  "moves": "different hand moves give different shapes: rolling round makes a ball, rolling back and forth makes a snake",
+  "again": "squashing it and starting over is part of the work",
+  "keep": "playdough is mostly used again | some clay dries or is baked hard and can be kept"
+ },
+ "can": {
+  "explore": {
+   "claim": "produce",
+   "does": "tries more than one hand move on the dough"
+  },
+  "form": {
+   "claim": "produce",
+   "does": "makes a ball, snake, pancake or bowl with a move that works"
+  },
+  "join": {
+   "claim": "produce",
+   "does": "joins two pieces so that they hold"
+  },
+  "stand": {
+   "claim": "transfer",
+   "does": "changes a plan so that a thing stands up by itself"
+  },
+  "remake": {
+   "claim": "transfer",
+   "does": "turns one thing into another, and says when it is finished"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "only-this-part",
+   "can": "explore",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "part": [
+      "one finger",
+      "a thumb",
+      "a flat hand",
+      "a fist"
+     ],
+     "start": [
+      "a ball",
+      "a flat pancake",
+      "a tall lump"
+     ]
+    },
+    "avoid": [
+     {
+      "part": "a flat hand",
+      "start": "a flat pancake"
+     }
+    ]
+   },
+   "materials": "playdough or soft clay, a piece as big as your fist | a table or tray",
+   "setup": "no tools today | start with {start}",
+   "ask": "say: I wonder what {part} can do to this | then wait and watch | child may bring in the rest of the hand at any time",
+   "watch": [
+    {
+     "see": "pokes, presses, drags or pinches",
+     "means": "finding out what the dough does",
+     "next": "say what you see, such as a hole, a dent or a flat place"
+    },
+    {
+     "see": "makes a thing with a name",
+     "means": "has an idea",
+     "next": "follow it; forget the game"
+    },
+    {
+     "see": "only squeezes, again and again",
+     "means": "the feel may be the best part",
+     "next": "leave it; there is nothing else to get to"
+    },
+    {
+     "see": "does not want to touch it",
+     "means": "some children dislike the feel",
+     "next": "offer a spoon to press with, or lay a thin cloth over the dough"
+    }
+   ],
+   "safety": "playdough: shop-bought, or homemade from a recipe that cooks the dough; no dough made with raw flour, because it can carry germs and hands go to mouths | not for eating: homemade dough is very salty | clay: ready-mixed, damp, sold for children; wipe up dried clay with a wet cloth, do not sweep, the dust is bad to breathe | keep it away from pets: the salt can make them very ill | many doughs contain wheat: check for allergy | small pieces: choking risk under 3 or if child mouths things | wash hands after"
+  },
+  {
+   "id": "how-do-we-get-there",
+   "can": "form",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "form": "a ball",
+      "move": "round and round between two flat hands",
+      "test": "it rolls when you push it"
+     },
+     {
+      "form": "a snake",
+      "move": "back and forth on the table under a flat hand",
+      "test": "it got longer and thinner"
+     },
+     {
+      "form": "a pancake",
+      "move": "press down hard with a flat hand, turn it over, press again",
+      "test": "it is wider and thinner than the lump was, and about the same thickness all over"
+     },
+     {
+      "form": "a little bowl",
+      "move": "push a thumb into a ball, then pinch round the edge",
+      "test": "it can hold a crumpled bit of paper"
+     }
+    ]
+   },
+   "materials": "playdough or soft clay | a table",
+   "setup": "before child comes, make {form} and put it where child can see it | give child a plain lump",
+   "ask": "ask: how could we get this lump to be {form} too? | wait, let child try | if stuck, do the move slowly with own lump: {move} | it worked if {test} | lopsided is fine, and so is another way of getting there",
+   "watch": [
+    {
+     "see": "finds a move that works",
+     "means": "may know what that move does",
+     "next": "ask for a tiny one, or a giant one"
+    },
+    {
+     "see": "tries, and it stays a lump",
+     "means": "the move may be new",
+     "next": "say the move while you both do it"
+    },
+    {
+     "see": "makes something else",
+     "means": "has another idea for today",
+     "next": "ask nothing; watch"
+    },
+    {
+     "see": "it falls apart",
+     "means": "the dough may be dry",
+     "next": "knead in a few drops of water together"
+    }
+   ],
+   "safety": "playdough: shop-bought, or homemade from a recipe that cooks the dough; no dough made with raw flour, because it can carry germs and hands go to mouths | not for eating: homemade dough is very salty | clay: ready-mixed, damp, sold for children; wipe up dried clay with a wet cloth, do not sweep, the dust is bad to breathe | keep it away from pets: the salt can make them very ill | many doughs contain wheat: check for allergy | small pieces: choking risk under 3 or if child mouths things | wash hands after"
+  },
+  {
+   "id": "will-it-hold",
+   "can": "join",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "a ball small enough to close your fist round",
+      "two": "a short fat snake for a handle",
+      "lift": "the handle"
+     },
+     {
+      "one": "a ball small enough to close your fist round",
+      "two": "a smaller ball for a head",
+      "lift": "the head"
+     },
+     {
+      "one": "a small pancake, about as wide as your palm and as thick as your finger",
+      "two": "a short fat snake to stand on the edge as a wall",
+      "lift": "the wall"
+     }
+    ]
+   },
+   "materials": "playdough or soft clay | a table",
+   "setup": "make together: {one} and {two}",
+   "ask": "ask: how can we join these so they stay together when we lift it? | child joins them | lift it slowly by {lift} | ask: what happened? what could make it stronger? | a way that works: press hard, then smooth the dough over the crack all the way round | if it tears somewhere else, the join held: use less dough | with clay, scratch and wet both sides first",
+   "watch": [
+    {
+     "see": "presses, then smooths over the crack",
+     "means": "has a way to join",
+     "next": "add one more part"
+    },
+    {
+     "see": "sets one on the other and lifts",
+     "means": "touching may look like joined",
+     "next": "say: it was only resting. press here"
+    },
+    {
+     "see": "it falls and child laughs or drops it again",
+     "means": "the falling is a good game",
+     "next": "drop it a few times, then ask how to stop it"
+    },
+    {
+     "see": "it falls and child is upset",
+     "means": "may have had a clear plan",
+     "next": "ask: shall we fix it together, or leave it?"
+    }
+   ],
+   "safety": "playdough: shop-bought, or homemade from a recipe that cooks the dough; no dough made with raw flour, because it can carry germs and hands go to mouths | not for eating: homemade dough is very salty | clay: ready-mixed, damp, sold for children; wipe up dried clay with a wet cloth, do not sweep, the dust is bad to breathe | keep it away from pets: the salt can make them very ill | many doughs contain wheat: check for allergy | small pieces: choking risk under 3 or if child mouths things | wash hands after"
+  },
+  {
+   "id": "stand-up-by-itself",
+   "can": "stand",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "ruler": [
+      "a plastic cup",
+      "a toilet paper tube",
+      "a crayon held upright"
+     ]
+    }
+   },
+   "materials": "playdough or soft clay | {ruler} to compare with",
+   "setup": "on a table or tray | a lump at least as big as your fist, pressed down so that it is lower than {ruler}",
+   "ask": "ask: can you make something that stands up on its own, as tall as {ruler}? | it can be anything | it counts if it stands while you count to five; soft dough sags after a while | when it leans or falls, ask: what could you change?",
+   "watch": [
+    {
+     "see": "makes the bottom wider or the top smaller",
+     "means": "changed the plan to suit the dough",
+     "next": "ask: could it hold something on top?"
+    },
+    {
+     "see": "builds the same way each time and it falls",
+     "means": "has one plan so far",
+     "next": "look at it together: which end is thicker?"
+    },
+    {
+     "see": "holds it up by hand",
+     "means": "knows it will fall",
+     "next": "say: your hand is helping. what could do that job?"
+    },
+    {
+     "see": "says lying down is how it wants to be",
+     "means": "a fair answer",
+     "next": "agree; it can lie down"
+    }
+   ],
+   "safety": "playdough: shop-bought, or homemade from a recipe that cooks the dough; no dough made with raw flour, because it can carry germs and hands go to mouths | not for eating: homemade dough is very salty | clay: ready-mixed, damp, sold for children; wipe up dried clay with a wet cloth, do not sweep, the dust is bad to breathe | keep it away from pets: the salt can make them very ill | many doughs contain wheat: check for allergy | small pieces: choking risk under 3 or if child mouths things | wash hands after"
+  },
+  {
+   "id": "one-lump-three-lives",
+   "can": "remake",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "way": [
+      "with your eyes open",
+      "with your eyes closed",
+      "using only one hand"
+     ]
+    }
+   },
+   "materials": "one lump of playdough or soft clay for each of you",
+   "setup": "each make anything at all: {way}",
+   "ask": "say: this lump can be something else now. what could it turn into? | change it without starting from a ball: push, pull, add | do it once more | then ask: keep it for today, or squash it?",
+   "watch": [
+    {
+     "see": "changes a bit at a time",
+     "means": "sees new things in the old shape",
+     "next": "say what stayed the same and what changed"
+    },
+    {
+     "see": "squashes it flat and starts over",
+     "means": "a good way too",
+     "next": "do the same with yours"
+    },
+    {
+     "see": "does not want to change it",
+     "means": "this one matters to child",
+     "next": "keep it; use another lump. a photo helps if the dough is needed"
+    },
+    {
+     "see": "tells what it is as it changes",
+     "means": "words and hands are working together",
+     "next": "listen"
+    }
+   ],
+   "safety": "playdough: shop-bought, or homemade from a recipe that cooks the dough; no dough made with raw flour, because it can carry germs and hands go to mouths | not for eating: homemade dough is very salty | clay: ready-mixed, damp, sold for children; wipe up dried clay with a wet cloth, do not sweep, the dust is bad to breathe | keep it away from pets: the salt can make them very ill | many doughs contain wheat: check for allergy | small pieces: choking risk under 3 or if child mouths things | wash hands after"
+  }
+ ],
+ "left_out": {
+  "any score for what is made": "there is no correct thing to make",
+  "cookie cutters": "the cutter does the shaping",
+  "copy a finished animal": "teaches copying one result",
+  "texture words and pressing patterns": "covered by texture and by printing"
+ }
+}

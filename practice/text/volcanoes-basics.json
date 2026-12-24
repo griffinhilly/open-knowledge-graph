@@ -1,0 +1,170 @@
+{
+ "title": "Volcanoes",
+ "intro": "Your child is learning that a volcano is a place where melted rock, ash and gas come out of the Earth, and that gas in the melted rock drives it.",
+ "errors": {
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or may have tapped too fast.",
+   "next": "Read the clue again. Look the word up in the lesson together."
+  },
+  "mixes-sticky-and-runny": {
+   "means": "Your child may think that thin stuff splashes more.",
+   "next": "Ask, \"Out of which can a bubble get more easily?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two names that belong together.",
+   "next": "Say both names and what is different about them. Then play again."
+  },
+  "thinks-all-volcanoes-are-steep-cones": {
+   "means": "Your child may have the picture in most books: a steep cone with a hole on top.",
+   "next": "Look at a photo of Mauna Loa in Hawaii. It is wide and flat."
+  },
+  "thinks-every-mountain-can-erupt": {
+   "means": "Both are high, so your child may take any mountain for a volcano.",
+   "next": "Say, \"Most mountains are pushed and folded up. No melted rock comes out.\""
+  },
+  "thinks-it-burns": {
+   "means": "The glow and the dark cloud look like fire to your child.",
+   "next": "Say, \"The glow is very hot rock. The cloud is rock dust.\""
+  },
+  "thinks-it-comes-from-the-core": {
+   "means": "Your child may have seen drawings where all is liquid below.",
+   "next": "Say, \"The rock below is mostly solid. It melts only in some places, not very deep.\""
+  },
+  "thinks-lava-is-the-only-danger": {
+   "means": "Lava is what films show, so your child may think only of lava.",
+   "next": "Ask, \"Which is faster, a person or lava? And a cloud of hot ash?\""
+  },
+  "thinks-quiet-means-over": {
+   "means": "Hundreds of years may feel like for ever to your child.",
+   "next": "Say, \"Some sleep for many hundreds of years, and then wake.\""
+  }
+ },
+ "tasks": {
+  "words-of-the-volcano": {
+   "title": "Words of the volcano",
+   "about": "This checks whether your child knows the words for what is in, on and around a volcano."
+  },
+  "how-does-a-volcano-work": {
+   "title": "How a volcano works",
+   "about": "This checks whether your child can give reasons about heat, gas, shape and place."
+  },
+  "runny-or-sticky": {
+   "title": "Runny or sticky",
+   "materials": "You need {thin}, {thick}, a plate or tray, two spoons, two plastic cups and one drinking straw for each cup.",
+   "setup": "Put some of each into its own cup for the bubble test. Keep the rest for the plate.",
+   "say": "\"If these were lava, which volcano would be wide and which steep?\" Drop five spoons of each on the plate, one on top of the other. Usually {shape}. Then blow very gently through a straw into each cup. \"Where does the air get out easily? Where does it push and then spit?\" (The thick one holds the air until it bursts.) \"So which volcano explodes?\"",
+   "watch": [
+    {
+     "see": "Links sticky with steep and with bursting.",
+     "means": "Your child may see how one cause gives two effects.",
+     "next": "Ask, \"What could make magma stickier?\" (Cooler, or another mix of minerals.)"
+    },
+    {
+     "see": "Says runny is more dangerous because it is faster.",
+     "means": "This is a fair thought.",
+     "next": "Say, \"Runny lava can cross a road, but it seldom explodes.\""
+    },
+    {
+     "see": "The thick one does not bubble at all.",
+     "means": "It is too thick, or the straw is blocked.",
+     "next": "Stir in a spoon of water."
+    },
+    {
+     "see": "Sucks at the straw.",
+     "means": "This is a habit.",
+     "next": "Put the straw away and pop the bubbles with a spoon. Stir air in instead."
+    }
+   ],
+   "safety": "Blow only, never suck. Use food only, and nobody shares a straw. Use no raw flour and no raw egg. Check for food allergy. Things spit, so wear old clothes and keep eyes away from the cup. Wipe the floor."
+  },
+  "where-is-the-gas": {
+   "title": "Where is the gas",
+   "materials": "A clear plastic bottle of plain fizzy water, never opened and not shaken, and a clear plastic glass.",
+   "setup": "{way}. Look closely at the closed bottle.",
+   "say": "\"There is gas in here. Can you see it? Where is it?\" You open it slowly while your child watches from a step away. Usually: {see}. \"Why did the bubbles come only now?\" (Under pressure the gas stays hidden in the water. When it is opened, the pressure drops and the gas comes out.) Say, \"Magma has gas hidden in it too.\" Ask, \"{more}\"",
+   "watch": [
+    {
+     "see": "Says the gas was there before, but squeezed in.",
+     "means": "Your child may understand what drives an eruption.",
+     "next": "Ask, \"What would happen if the opening were blocked?\" (The pressure would grow.)"
+    },
+    {
+     "see": "Says opening it lets air in, and that makes bubbles.",
+     "means": "Many people think so.",
+     "next": "Ask, \"Does a bottle of still water bubble when you open it?\""
+    },
+    {
+     "see": "Wants to shake it.",
+     "means": "For many this is the best part.",
+     "next": "Say, \"One gentle roll shows it too.\" Do it outdoors, cap pointing away from faces, opened very slowly by a grown-up."
+    },
+    {
+     "see": "Asks if there is a fire below.",
+     "means": "This is a common question.",
+     "next": "Say, \"No flame at all is needed. Heat, gas and pressure do it.\""
+    }
+   ],
+   "safety": "Never point the cap at a face. You open the bottle. Do not shake it, and do not heat or freeze it. Nothing is dropped into a closed bottle. Raisins are a choking risk for a child under 3 or one who mouths things. Wipe up spills.",
+   "values": {
+    "leave the bottle standing quite still for an hour before": "Leave the bottle standing quite still for an hour before",
+    "drop one raisin into the glass after you have poured": "Drop one raisin into the glass after you have poured",
+    "pour one glass now and one after the open bottle has stood for a day": "Pour one glass now and one after the open bottle has stood for a day",
+    "which magma is like the opened bottle? (magma on its way up, where less weight presses on it)": "Which magma is like the opened bottle? (Magma on its way up, where less weight presses on it.)",
+    "what would a lot of bubbles do to heavy melted rock? (lift it)": "What would a lot of bubbles do to heavy melted rock? (Lift it.)",
+    "which magma would flow out gently? (the one that has lost its gas on the way)": "Which magma would flow out gently? (The one that has lost its gas on the way.)"
+   }
+  },
+  "what-is-wrong-with-the-model": {
+   "title": "What the model gets wrong",
+   "materials": "Paper and pencils, and the model itself if you have one. Talking about it is enough.",
+   "setup": "Look at, or make, or draw together {model}.",
+   "say": "\"Every model gets something right and something wrong. What is right here?\" One answer: {right}. \"And what is wrong? Find at least two things.\" One answer: {wrong}. Then ask, \"How would you change it, to make it better? Draw it.\"",
+   "watch": [
+    {
+     "see": "Finds something right and something wrong.",
+     "means": "Your child can use a model without believing all of it.",
+     "next": "Ask, \"What does a globe get wrong?\" (Size, and it is not hollow.)"
+    },
+    {
+     "see": "Says it is all wrong.",
+     "means": "Your child is strict.",
+     "next": "Ask, \"What would somebody learn from it who knew nothing?\""
+    },
+    {
+     "see": "Says it is all right.",
+     "means": "A good model is convincing.",
+     "next": "Ask, \"How hot is it? How long does it last?\""
+    },
+    {
+     "see": "Wants to make the soda volcano.",
+     "means": "It is good fun.",
+     "next": "Make it, then come back to the two lists."
+    }
+   ],
+   "safety": "If you make it, do so outdoors or in the sink, in an open dish, never in a closed bottle or jar, which can burst. Vinegar stings: keep it out of the eyes, and rinse with a lot of water if it gets in. Do not eat it. Use no fire and no fireworks in a model."
+  }
+ },
+ "lines": {
+  "volcano-word": "Which word fits? Tap one. Then tap the check mark.",
+  "volcano-word.why": "Some of these are the same stuff in another place, or cooled in another way.",
+  "volcano-word.flip": "Which clue fits this word? Tap one. Then tap the check mark.",
+  "volcano-why.smoke": "What is the dust? Tap one. Then tap the check mark.",
+  "volcano-why.smoke.why": "Nothing is burning in there. The eruption breaks rock into dust.",
+  "volcano-why.sticky": "Which one is more likely to explode? Tap one. Then tap the check mark.",
+  "volcano-why.sticky.why": "In runny magma the bubbles get out easily. In sticky magma the pressure grows.",
+  "volcano-why.wide": "What shape will the mountain get? Tap one. Then tap the check mark.",
+  "volcano-why.wide.why": "Runny lava spreads far. It builds a shape like a shield lying on the ground.",
+  "volcano-why.depth": "Where was the rock melted? Tap one. Then tap the check mark.",
+  "volcano-why.depth.why": "Rock melts in certain places, often tens of miles down. The core is about 1,800 miles down.",
+  "volcano-why.mountain": "How did they get so high? Tap one. Then tap the check mark.",
+  "volcano-why.mountain.why": "Most mountains are not volcanoes. Here the crust was squeezed and piled up.",
+  "volcano-why.run": "Which is the greater danger to people? Tap one. Then tap the check mark.",
+  "volcano-why.run.why": "Lava burns what is in its way, but people can mostly walk away. Hot ash clouds can outrun a car.",
+  "volcano-why.sea": "Where does most of it come out? Tap one. Then tap the check mark.",
+  "volcano-why.sea.why": "About three quarters of it happens deep under water, where plates move apart.",
+  "volcano-why.sleeping": "Can it erupt again? Tap one. Then tap the check mark.",
+  "volcano-why.sleeping.why": "Many volcanoes rest for hundreds of years. Scientists watch them for small earthquakes, gas and swelling.",
+  "volcano-why.glow": "Why does it shine? Tap one. Then tap the check mark.",
+  "volcano-why.glow.why": "Very hot things give off light, like the wire in a toaster. No flame is needed."
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "title": "Looking at lines in pictures",
+ "intro": "Your child is learning to see what lines do in a real picture and to point to the proof. Lines can show an edge, make a place dark, show a surface or show movement.",
+ "errors": {
+  "misses-the-edge": {
+   "means": "Your child may look at the thing and not at the line.",
+   "next": "Ask, \"What would be gone without this line?\""
+  },
+  "misses-the-dark": {
+   "means": "Your child may be looking at single lines.",
+   "next": "Step back until the lines melt together."
+  },
+  "misses-the-surface": {
+   "means": "Your child may take the marks for an outline or a shade.",
+   "next": "Ask, \"How would it feel there?\""
+  },
+  "misses-the-movement": {
+   "means": "Your child may take the lines for real things.",
+   "next": "Ask, \"Would you see these lines if you stood there?\""
+  }
+ },
+ "tasks": {
+  "what-is-the-line-for": {
+   "title": "What is the line for?",
+   "about": "Your child says what job some lines do in a drawing."
+  },
+  "line-detective": {
+   "title": "Line detective",
+   "materials": "You need {pic}, opened by a grown-up or in a library book, and paper for notes.",
+   "setup": "Look for ten slow breaths without talking.",
+   "say": "Ask, \"Can you find {find}?\" Then say, \"Hunt for lines that show an edge, make a place dark, or show a surface. Say: I see these lines here, and they show this. Point.\" For you: {see}. Say, \"Cover one group of lines with a finger. What is missing now? How would you know this artist again by the lines alone?\"",
+   "watch": [
+    {
+     "see": "Says what the lines are like and what they do, and points.",
+     "means": "Your child gives proof from the picture.",
+     "next": "Ask, \"Which line has two jobs?\""
+    },
+    {
+     "see": "Tells the story of the picture.",
+     "means": "That is a good start.",
+     "next": "Ask, \"Which lines made you think so?\""
+    },
+    {
+     "see": "Says it is not good, or not real.",
+     "means": "Your child judges first.",
+     "next": "Ask, \"What is the longest line? How many can you count in one place?\""
+    },
+    {
+     "see": "The picture is tiny on the screen.",
+     "means": "The lines get lost.",
+     "next": "Enlarge one corner and look only there."
+    }
+   ],
+   "safety": "On a screen: a grown-up searches. A borrowed book: no food, clean dry hands.",
+   "values": {
+    "The Great Wave, also called Under the Wave off Kanagawa, by Katsushika Hokusai, a woodblock print from about 1831": "The Great Wave, or Under the Wave off Kanagawa, a woodblock print by Katsushika Hokusai from about 1831",
+    "The Rhinoceros by Albrecht Dürer, a woodcut from 1515": "The Rhinoceros, a woodcut by Albrecht Dürer from 1515",
+    "often a bolder line around the main figure": "there is often a bolder line around the main figure",
+    "curves and little marks for the skin; he had never seen the animal himself, only a description and a sketch, so some of it is invented": "curves and little marks show the skin. Dürer had only a description and a sketch and had never seen the animal, so some of it is invented"
+   }
+  },
+  "a-stamp-of-lines": {
+   "title": "A stamp of lines",
+   "materials": "You need the picture, paper with a frame as big as a big stamp, a pen or sharp pencil, and a scrap with a hole of the same size.",
+   "setup": "Lay the hole over a place in {from}, so that only a little piece shows. Do not draw in the book.",
+   "say": "Say, \"Do not draw what it is, only the lines you see. Which way do they go? How long, how close, where thick or thin?\" Say, \"Draw them in the frame, slowly. Lay the two side by side. What did you miss? Fill a second frame with more of the same lines, from your head. What was hard for the hand?\" The point is to look, not to make a perfect copy.",
+   "watch": [
+    {
+     "see": "Slows down and looks up often.",
+     "means": "Your child lets the eyes lead.",
+     "next": "Ask, \"Did the artist push or pull this line? How can you tell?\""
+    },
+    {
+     "see": "Draws the thing instead of the lines.",
+     "means": "Your child sees the meaning first.",
+     "next": "Make the hole smaller or turn the picture upside down."
+    },
+    {
+     "see": "Is cross because it is not the same.",
+     "means": "Your child may expect a photo.",
+     "next": "Say, \"Find one line that came out just right.\""
+    },
+    {
+     "see": "Says there are too many.",
+     "means": "Your child picked a rich place.",
+     "next": "Count only the lines that touch the left side."
+    }
+   ],
+   "safety": "Pencils and pens: point down when walking about. Library book: pens away from its pages, use a pencil."
+  },
+  "the-same-tree-in-another-hand": {
+   "title": "The same tree, another way",
+   "materials": "You need paper, a pen or marker, and a tree outside a window or a houseplant.",
+   "setup": "First your child draws the tree in their usual way.",
+   "say": "Say, \"Now draw the same tree by another rule: {rule}.\" Lay the two side by side and ask, \"What does the new one show that the old one does not? What got lost?\" Show both to somebody and ask what is different. Ask, \"Which kind of line would you take for a friend, for a stone, for rain?\" Any answer with a reason is good.",
+   "watch": [
+    {
+     "see": "Gives a reason for the choice.",
+     "means": "Your child sees what a kind of line can do.",
+     "next": "Ask, \"And if you mixed two?\""
+    },
+    {
+     "see": "Breaks the rule after a while.",
+     "means": "The old habit is strong.",
+     "next": "That is fine. Ask, \"Where did you need the other line?\""
+    },
+    {
+     "see": "Says that the new one is ugly.",
+     "means": "A new way feels odd.",
+     "next": "Ask, \"Which small part of it do you like?\""
+    },
+    {
+     "see": "Asks how it is done right.",
+     "means": "Your child looks for a model.",
+     "next": "Say, \"The rule is all there is. The rest is yours.\""
+    }
+   ],
+   "safety": "Pencils and pens: point down when walking about. Window closed or guarded, no climbing. Never look at the sun. Crayon bits and marker caps: choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "job": "What are these lines doing in the drawing? Tap one. Then tap the check mark.",
+  "job.edge": "They show where a thing ends.",
+  "job.dark": "Many lines close together, or crossed, make a place look darker.",
+  "job.skin": "Marks like these show what a surface is like, such as hair, wood, wool or scales.",
+  "job.go": "They show that something moves or shakes. You would not see them in real life."
+ }
+}

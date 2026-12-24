@@ -19,59 +19,80 @@ status: validated
 # Tea and Coffee Preparation
 
 ## Core Idea
-Brewing tea and coffee properly requires understanding water temperature, steeping or brewing time, and coffee-to-water ratios. Under- or over-extraction results in flat or bitter beverages. Quality water and proper technique dramatically improve flavor and transform basic beverages into daily pleasures.
+Water pulls taste out of tea leaves and ground coffee. How much depends on the amount, the time, the heat and the size of the bits. There is no one right cup, so change one thing at a time and find yours. Coffee, black tea and green tea have caffeine, and doctors for children advise none for children. Peppermint, rooibos and chamomile have none. Boiling water and fresh hot drinks burn, so a grown-up pours.
 
 ## How It's Best Learned
-Practice brewing different types of tea and coffee, experimenting with temperature and time, and taste the differences between properly and improperly brewed beverages.
+A grown-up boils and pours. A child counts the time, smells, compares colors, and tastes only tea without caffeine, lukewarm.
+
+1. Make two cups of peppermint tea with one change: 3 or 10 minutes, one bag or two, hot or cold water. Guess first, then compare. Use herb tea of a kind sold for drinking, not leaves from outside. If you are pregnant or on medicine, ask a doctor or pharmacist which herbs suit.
+2. An adult can do the same with coffee: about 1 rounded tablespoon (6 g) for 100 ml of water just off the boil, 4 minutes. Then change one thing. Press a plunger slowly, since hot coffee can shoot out. Never use pure caffeine powder: less than half a teaspoon can cause seizures.
+3. Write down your own recipe.
+4. Plan the way of the cup with an empty one. No child on the lap, cup away from the edge, no cord hanging down, no long tablecloth.
+
+A scald: move away from the heat, then cool it under running water for 20 minutes. No ice, butter, oil or cream. Take off rings and wet clothes, but leave what sticks. Cover it loosely with something clean and open no blisters. Ask a doctor or nurse about any burn on a child, and about any scald that blisters. If it is large, deep or on the face, call 911 or your emergency number. A child tells a grown-up at once.
+
+If it is too bitter, try shorter, cooler or coarser. If it is too thin, use more tea or coffee, or wait longer.
 
 ## Common Misconceptions
-Hotter water always makes better tea; steeping longer equals stronger and better flavor; all coffee brewers produce identical results.
+- You may think hotter is always better. Green tea made with boiling water often turns bitter.
+- You may think longer is only stronger. Black tea gets bitter too.
+- You may think green tea or iced tea has no caffeine. Both do, and decaf coffee has a little left.
+- You may think milk makes hot tea safe for a small child. It can still scald for many minutes.
+- You may think there is one right way. People like different cups.
 
 ## Questions
 
 ```yaml
-- question: "You brew a cup of green tea using water that just came off a full boil (212°F/100°C). It tastes sharp and unpleasantly bitter. What most likely explains this?"
+- question: "Green tea made with boiling water tastes harsh and bitter. What would you change first?"
   type: multiple-choice
   options:
-    - "The tea leaves were too old and stale"
-    - "The boiling water over-extracted bitter compounds that green tea's delicate chemistry releases at high temperatures"
-    - "You used too little tea relative to the water volume"
-    - "You didn't steep it long enough for the flavor to fully develop"
+    - "Leave the leaves in longer"
+    - "Use cooler water"
+    - "Use twice as many leaves"
+    - "Heat the cup beforehand"
   answer: 1
-  explanation: "Green tea is typically brewed at 160–175°F specifically because its delicate compounds extract — and its bitter tannins over-extract — at lower temperatures than black tea. Boiling water doesn't bring out more flavor; it brings out the wrong flavor. This is a case where the common intuition 'hotter is better' directly produces a worse result."
+  explanation: "Very hot water pulls more of the bitter stuff out. Many people use water of about 160 to 175°F (71 to 79°C): let boiled water stand for some minutes."
 
-- question: "Your morning coffee tastes sour and thin, lacking richness. Which adjustment most directly addresses an under-extraction problem?"
+- question: "A grown-up's coffee tastes thin and sour. What could they try next time?"
   type: multiple-choice
   options:
-    - "Use less coffee per cup of water"
-    - "Use cooler water to slow the extraction"
-    - "Increase the water temperature or extend contact time"
-    - "Switch to a coarser grind"
+    - "Use less coffee for the same cup"
+    - "Use cooler water than this time"
+    - "Let it stand in the water longer"
+    - "Use bigger bits of ground coffee"
   answer: 2
-  explanation: "Sourness and thinness indicate under-extraction — desirable aromatic compounds haven't fully dissolved into the water. The fix is to increase extraction: hotter water or longer contact time (or a finer grind, which increases surface area and speeds extraction). Using less coffee or cooler water would worsen the problem. A coarser grind would also under-extract further."
+  explanation: "Sour tastes come out of coffee early, and sweet and bitter ones later. More time, hotter water or smaller bits bring out more. Less coffee, cooler water or bigger bits make it thinner still."
 
-- question: "Black tea and green tea are both made from the same plant (Camellia sinensis), but they require different brewing water temperatures."
+- question: "Black tea and green tea come from the same plant, but they are often made with water of different heat."
   type: true-false
   answer: true
-  explanation: "True. Processing differences — green tea is minimally oxidized while black tea is fully oxidized — change the chemical composition of the leaf and therefore the extraction behavior. Green tea's delicate, volatile compounds are destroyed by high heat, and its bitterness is easily over-extracted; black tea's robust flavors require the higher temperature to fully dissolve. Same plant, very different optimal brewing temperatures."
+  explanation: "Black tea leaves are left to turn dark in the air before drying, and green tea leaves are not. Green tea has more of the stuff that tastes bitter in very hot water, so many people let the water cool a little. Black tea is made with water just off the boil."
 
-- question: "Steeping tea for twice the recommended time is a reliable way to get a stronger, more flavorful cup."
+- question: "Leaving black tea in the water twice as long only makes it stronger, never more bitter."
   type: true-false
   answer: false
-  explanation: "False. Desirable flavor compounds extract quickly in the first few minutes; the astringent tannins and polyphenols that cause bitterness extract more slowly and continue accumulating with extended steeping. Doubling the steep time doesn't double the flavor — it produces a bitter, tannic cup. The recommended steep time represents the optimal extraction window, after which the beverage degrades rather than improves."
+  explanation: "Taste and color come out early, and the bitter, dry-tasting stuff goes on coming out. Some people like it that way. For more taste without the bitterness, use more tea."
 
-- question: "Why does grind size affect extraction in coffee, and how does it relate to contact time?"
+- question: "Why does finely ground coffee need less time in the water than coarse coffee?"
   type: short-answer
-  answer: "Finer grinds have more surface area, so water contacts more of the coffee simultaneously and extracts faster. This means a fine grind needs shorter contact time or lower temperature to avoid over-extraction. A coarse grind has less surface area, extracts more slowly, and needs longer contact time. Grind size is effectively a way to control the extraction rate — which is why espresso (very fine, 25–30 seconds) and French press (coarse, 4 minutes) require completely different contact times to achieve balanced extraction."
-  explanation: "Surface area and contact time are inversely related in well-designed brewing: as surface area increases, you need to compensate by decreasing contact time. Understanding this relationship lets you diagnose and fix extraction problems by adjusting any of the three variables — temperature, time, or grind — rather than needing to memorize separate rules for each brewing method."
+  answer: "Small bits have more outside for the water to touch, so the taste comes out faster. Coarse bits give it up slowly and need more time."
+  explanation: "Fine coffee left in the water too long gets bitter. Then try a coarser grind or less time. You can see the same with sugar: fine sugar melts into water faster than a lump."
 ```
 
 ## Explainer
 
-Making tea and coffee is fundamentally an **extraction** problem: you are dissolving desirable compounds from a plant material into water, and the goal is to extract enough to create flavor and aroma without extracting the bitter, astringent compounds that come out later. The three variables that control extraction are **water temperature**, **contact time**, and **ratio** (how much plant material per volume of water). Every difference in method — French press vs. drip coffee, green tea vs. black tea — comes down to how these variables are tuned.
+A grown-up boils the water and pours it. You can count the time, smell, and taste only lukewarm tea without caffeine. Nobody holds a hot cup and a child at once. A hot drink can scald a small child for up to 15 minutes after pouring, even with milk in it.
 
-Water temperature matters because different compounds dissolve at different rates depending on heat. For coffee, water between 195–205°F (91–96°C) — just below boiling — extracts the right balance of acids, sugars, oils, and bitter compounds. Water that's too cool under-extracts, producing a sour, thin, flat cup because the desirable aromatic compounds haven't fully dissolved. Water that's too hot over-extracts, pulling out harsh tannins and bitter compounds that should stay behind. For tea, the temperature recommendation varies dramatically by type: **green tea** is typically brewed at 160–175°F because its delicate compounds are destroyed by boiling water and bitterness is easily over-extracted; **black tea** tolerates full-boiling water and needs it to fully extract its robust flavors; **herbal infusions** often benefit from boiling water since their woody or root-based compounds are harder to dissolve.
+Plain water heated too long in a microwave can burst out when moved, even if it does not bubble. A grown-up heats it and keeps to the times in the manual. If it was in too long, nobody moves the cup or puts anything in it until it has cooled.
 
-Contact time works in tandem with temperature. Leaving tea steeping for twice as long as recommended doesn't make it twice as flavorful — it makes it bitter and tannic. The desirable flavor compounds extract quickly in the first few minutes; the astringent polyphenols extract more slowly and continue accumulating with extended steeping. For coffee, under-extraction (too short) produces sourness; over-extraction (too long or too fine a grind) produces bitterness. The grind size is effectively a way to control contact time: finer grounds have more surface area and extract faster, so they need less contact time or lower temperature. This is why espresso (very fine grind, hot water under pressure) takes 25–30 seconds, while a French press (coarse grind, no pressure) takes 4 minutes.
+Some drinks have caffeine: coffee, black, green and white tea, matcha, cola and energy drinks, hot or iced. Decaf coffee has a little left, and cocoa has a little too. Peppermint, chamomile, rooibos, rose hip tea, ginger root or lemon in hot water, and milk have none. Doctors for children say children should have no caffeine.
 
-The **ratio** sets the ceiling for concentration: you cannot extract more dissolved solids than the plant material contains. A standard coffee ratio is roughly 1:15 to 1:17 by weight (1 gram of coffee per 15–17 grams of water). Tea ratios are less standardized but a useful starting point is 1 teaspoon of loose leaf per 8 oz of water. Once you understand these three variables, you can diagnose any brewing problem: if the result is sour, increase temperature or time; if it's bitter, reduce temperature or time; if it's weak, increase ratio or time. The goal in every case is the same — balanced extraction that captures the plant's best flavors while leaving behind what would make the beverage unpleasant.
+For most grown-ups, up to about 400 mg a day is not linked with harm. That is about two to three 12-ounce cups of coffee. A grown-up who is pregnant, has a heart problem or takes medicine asks a doctor.
+
+Water pulls taste out of leaves and ground coffee, a little at a time. In coffee, sour tastes come first, sweet ones next and bitter ones last. Too little time makes it thin and sour. Too much makes it bitter.
+
+More tea or coffee makes a cup stronger, not more bitter. Hotter water pulls faster. So do small bits, because water touches more of them. Try bigger bits if the cup is bitter.
+
+Many people find green tea harsh when it is made with boiling water. So a grown-up lets the water cool a little first. Black tea takes water that has just stopped boiling.
+
+Change one thing, taste if it is safe for you, and write it down. The best cup is the one you like.

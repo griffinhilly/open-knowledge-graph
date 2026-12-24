@@ -19,60 +19,97 @@ status: validated
 # Carpet Stain Removal and Care
 
 ## Core Idea
-Carpet stains result from spills, traffic, or settling dirt; quick action and proper technique improve removal success. Different stains require different treatments—some respond to water, others need solvent-based cleaners or enzyme treatments. Regular vacuuming and professional cleaning extend carpet life.
+Most spills on carpet come up best when you act soon: lift, press, then treat. What you use depends on the spill. A weak mix of dish soap and water serves for most food and drink, and an enzyme cleaner for blood and pet urine. Test every cleaner on a hidden corner. Use one product at a time, because some cleaners make poison gas together. Regular vacuuming takes out grit before it wears the fibers.
 
 ## How It's Best Learned
-Practice stain removal on test areas or hidden carpet; understand fiber type and stain type matching before tackling visible areas.
+First try it on an old towel. Make two spots of cold tea, press one, rub the other and compare.
+
+For a real spill:
+
+1. Lift off what is loose with a spoon.
+2. Press a dry white cloth on it from the edge in, turning to a dry part each time.
+3. Mix 1/4 teaspoon of clear dish soap in 1 cup of cool water, no stronger. Do not use laundry soap.
+4. Try the mix on a hidden corner and press a white cloth on it. If color comes off, stop.
+5. Dab it on, wait a few minutes and press it out. Rinse by dabbing with cold water, then press dry.
+
+Blood and pet urine are for a grown-up: put on gloves, use cold water, then an enzyme cleaner whose label names your carpet fiber. Check this above all for wool. Never put bleach on urine, because urine holds ammonia and the two make poison gas.
+
+Use one product at a time, with a window open. Children and pets stay off until it is dry.
+
+A child may do the towel trial, lift a food spill and press with a dry cloth. Broken glass, blood and urine are not for a child. A grown-up mixes and dabs the cleaners.
+
+If the mark stays after three rounds, stop and ask a professional cleaner. Some marks do not come out.
 
 ## Common Misconceptions
-- 'Rubbing removes stains faster' (rubbing pushes stains deeper and damages fibers; blotting is correct).
-- 'All stains are permanent if not removed immediately' (some stains, particularly protein-based, respond well to enzyme treatments even after drying).
+- You may think rubbing is faster. It spreads the spill, pushes it down and roughens the fibers, so press instead.
+- You may think an old stain is always there for good. Many old marks, blood and urine too, still respond to an enzyme cleaner, though some stay.
+- You may think more soap cleans better. Soap left behind catches new dirt, so use a weak mix and rinse.
+- You may think two cleaners work better than one. Bleach with ammonia, or with an acid such as vinegar, gives off poison gas.
 
 ## Questions
 
 ```yaml
-- question: "You spill red wine on a light carpet. Your instinct is to scrub it hard with a dry cloth to work the stain out quickly. What will actually happen?"
+- question: "Juice spills on a light carpet and someone scrubs it hard with a dry cloth. What happens?"
   type: multiple-choice
   options:
-    - "The stain will be removed more quickly because friction breaks up the molecules"
-    - "The stain will spread outward and get pushed deeper into the fiber pile"
-    - "Scrubbing is fine as long as you use cold water at the same time"
-    - "The carpet fiber will be undamaged but the stain will set permanently"
+    - "The spot comes out much faster"
+    - "The spot gets wider and deeper"
+    - "The carpet gets softer there"
+    - "The juice dries up right away"
   answer: 1
-  explanation: "Rubbing or scrubbing a stain does two things wrong simultaneously: it spreads the stain outward into a larger area, and it pushes the liquid deeper into the fiber pile where it is much harder to extract. Blotting — pressing straight down and lifting — wicks moisture up without spreading it. The correct technique is to blot from the outer edge inward, concentrating the stain rather than expanding it."
+  explanation: "Rubbing pushes the spill sideways and down and roughens the fibers. Press a dry white cloth on it instead, from the edge in."
 
 - question: "You find a dried blood stain on your carpet from a cut that was missed yesterday. Which treatment approach gives the best chance of removal?"
   type: multiple-choice
   options:
-    - "Hot water and dish soap, applied generously to dissolve the dried protein"
-    - "A solvent-based dry-cleaning cleaner, since blood is an oil-based stain"
-    - "Cold water followed by an enzyme cleaner designed for protein stains"
-    - "Any treatment is useless — dried blood stains are always permanent"
+    - "Hot water and plenty of dish soap"
+    - "A solvent for oily stains"
+    - "Cold water, then an enzyme cleaner"
+    - "Nothing, because dried blood always stays"
   answer: 2
-  explanation: "Blood is a protein-based stain, which means it requires cold water (never hot) and enzyme cleaners. Hot water 'cooks' protein into the fiber just as heat cooks an egg solid, making it far harder or impossible to remove. Enzyme cleaners contain biological enzymes that digest protein molecules, and they work effectively even on dried protein stains — so the claim that dried protein stains are always permanent is false."
+  explanation: "Blood holds protein. Heat can set it, so use cold water. An enzyme cleaner helps break protein down and can work on dried spots, though not every mark comes out. Wear gloves, and check that the label names your carpet fiber, above all for wool."
 
-- question: "Rubbing a fresh stain vigorously with a cloth is the fastest way to remove it before it sets."
+- question: "After cleaning a spot, it is best to leave some soap in the carpet."
   type: true-false
   answer: false
-  explanation: "Rubbing is counterproductive: it spreads the stain outward and drives it deeper into the fiber pile. Blotting (pressing down and lifting) is the correct technique. The goal is to wick the liquid up from the fibers, not push it in further. Speed matters — acting fast is good — but technique matters more."
+  explanation: "Soap left behind is sticky and catches new dirt, so the spot gets gray again. Dab with cold water and press dry, more than once if needed."
 
-- question: "Enzyme cleaners can successfully treat protein-based stains (like pet urine or blood) even after those stains have dried."
+- question: "Enzyme cleaners can sometimes remove blood or pet urine even after the stain has dried."
   type: true-false
   answer: true
-  explanation: "This counters the misconception that 'all stains are permanent if not removed immediately.' While fresh stains are easier to treat, enzyme cleaners work by chemically digesting protein molecules regardless of whether the stain has dried. The key is using the right chemistry: cold water to avoid heat-setting the protein, then an enzyme formula. Some protein stains respond well to treatment even long after the initial incident."
+  explanation: "Enzymes help break down protein in the stain. A fresh stain is easier. Use cold water first, test a hidden corner, and use a product whose label names your carpet fiber. Some marks still stay."
 
-- question: "Why should you never use hot water to treat a blood or egg stain on carpet?"
+- question: "Why use cold water and not hot on a spot of blood or egg?"
   type: short-answer
-  answer: "Heat denatures (cooks) proteins, causing them to bond more tightly with the carpet fibers — the same chemical reaction that turns a raw egg solid when cooked. Applying hot water to a blood or egg stain essentially cooks it into the carpet, making the bond much stronger and the stain potentially permanent. Cold water prevents this reaction and keeps the protein soluble enough for enzyme cleaners to break it down."
-  explanation: "The stain chemistry rule here comes directly from cooking science: proteins change structure permanently when heated. This is why the general 'use hot water to clean' intuition fails specifically for protein-based stains. Cold water plus enzyme treatment is the correct protocol — the enzymes do the chemical work of breaking apart protein molecules rather than relying on temperature."
+  answer: "Blood and egg hold protein. Heat can make protein set, as an egg turns firm in a pan, and then it holds on to the carpet. Cold water leaves it easier to lift."
+  explanation: "A grown-up cleans up blood, with gloves: cold water, then an enzyme cleaner whose label names the carpet fiber."
 ```
 
 ## Explainer
 
-Carpets are made of fibers — typically nylon, polyester, wool, or olefin — and stain removal is fundamentally a chemistry problem: you're trying to break the bond between a foreign substance and those fibers without damaging the fibers themselves. The key variables are stain type (water-soluble vs. oil-based vs. protein-based vs. tannin-based), fiber type (synthetic vs. natural), and timing. Understanding these variables explains why carpet care has so many seemingly contradictory rules.
+A carpet is made of thousands of short threads called **fibers**. They stand on a backing, with a soft **pad** below. A spill runs down between them.
 
-The single most important physical technique is **blotting rather than rubbing**. When you rub a fresh spill, you accomplish two bad things simultaneously: you spread the stain outward, increasing the affected area, and you push the substance deeper into the fiber pile, past the tips where it would be easiest to remove. Blotting — pressing absorbent cloth or paper straight down and lifting — wicks the liquid up without spreading it. Always work from the outside edge of the stain inward, which concentrates the stain rather than expanding it. This technique applies universally, regardless of what was spilled.
+That explains the rules. Rubbing pushes a spill down and sideways. A dry cloth pressed on it soaks it up. Starting at the edge keeps the spot small.
 
-**Stain chemistry** determines what treatment to apply after blotting. Water-soluble stains (juice, beer, mud when dry) respond to plain water or a mild dish soap solution — add a few drops of dish soap to cold water, apply to the stain, blot, and rinse. Oil-based stains (grease, cooking oil, lipstick) require a **solvent-based cleaner** or dry-cleaning solvent because water and oil don't mix; applying water first will set the stain and make it harder to remove. **Protein-based stains** (blood, pet urine, food with egg or dairy) require **enzyme cleaners**, which contain biological enzymes that literally digest protein molecules. Critically, hot water should never be used on protein stains — it cooks the protein into the fiber just as heat cooks an egg solid, making it effectively permanent. Cold water only for protein stains, then enzyme cleaner.
+**What was spilled?**
 
-Routine care extends carpet life significantly beyond reactive stain removal. Vacuuming at least once a week removes dry soil before foot traffic grinds it into fiber, causing the gradual grayish dulling that makes carpets look "old." High-traffic areas (hallways, in front of sofas) benefit from twice-weekly vacuuming. Professional hot-water extraction cleaning (often called "steam cleaning," though it uses hot water under pressure, not steam) every 12-18 months removes embedded soil that vacuuming cannot reach, and is required by many carpet warranties to remain valid. Acting on spills within the first few minutes, before they dry and bond to the fiber, remains the highest-leverage intervention: a stain that takes two minutes of blotting when fresh may take 30 minutes or remain permanent once fully set.
+- Juice or soft drinks: dab on a weak dish-soap mix, press and rinse.
+- Wet mud: let it dry, break the lumps with a spoon, vacuum, then treat the mark.
+- Greasy food: lift off what is loose with a spoon, then use the same weak mix. What stays is for a professional cleaner.
+- Blood, urine or egg: these hold **protein**, which heat can set. A grown-up uses cold water, then an **enzyme** cleaner, which helps to break protein down.
+
+**Why rinse?** Soap left in the carpet is sticky and catches new dirt, so the spot turns gray again.
+
+**Why so little water?** Too much soaks the pad, which can smell or grow mold. Press the spot dry and lay towels on it.
+
+**Why a hidden corner?** A cleaner may take out color, and in a corner nobody sees it.
+
+Wool comes from animals. Use only a cleaner whose label names wool.
+
+**Who does what?**
+
+- A child calls out at once, lifts a food spill, presses with a dry white cloth and vacuums.
+- A grown-up handles broken glass, blood and urine, and mixes and dabs cleaners.
+- A trained cleaner handles solvents and marks that stay after three rounds. In a rented home, ask the landlord first.
+
+Use one cleaner at a time. Never put bleach with ammonia, vinegar, urine or any other cleaner, because that makes poison gas. If it happens, everyone goes out to fresh air at once. Then call Poison Help 1-800-222-1222, or 911 if breathing is hard.

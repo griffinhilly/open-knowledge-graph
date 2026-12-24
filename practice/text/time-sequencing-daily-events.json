@@ -1,0 +1,180 @@
+{
+ "title": "First, next and last",
+ "intro": "Your child is learning that things happen in an order, and that \"before\" and \"after\" tell that order whichever thing is said first: coat before outside means outside after coat. Order can be known without clock times.",
+ "errors": {},
+ "tasks": {
+  "do-it-in-order": {
+   "title": "Before and after moves",
+   "materials": "Nothing to gather.",
+   "setup": "Stand facing each other. Keep still and give no clue with your hands.",
+   "say": "Say once, \"Listen: {say}.\" Your child does both. The right order is {order}. Next go, your child gives the order and you do it.",
+   "watch": [
+    {
+     "see": "Does them in the right order.",
+     "means": "{right}",
+     "next": "Say once, \"{again}.\" The right order is the same as before."
+    },
+    {
+     "see": "Does them the other way around.",
+     "means": "{turned}",
+     "next": "Say \"First this, then that,\" then say it with \"before.\""
+    },
+    {
+     "see": "Does only one.",
+     "means": "Two actions in one sentence may be a lot.",
+     "next": "Ask for one action, then add the second."
+    },
+    {
+     "see": "Does both at once.",
+     "means": "Your child may have heard the actions and missed the order word.",
+     "next": "Act it out together, saying \"first\" and \"then.\""
+    }
+   ],
+   "safety": "Clear the floor space and make sure feet will not slip.",
+   "values": {
+    "before you touch your nose, clap your hands": "Before you touch your nose, clap your hands",
+    "touch your nose before you clap your hands": "Touch your nose before you clap your hands",
+    "after you stamp your feet, pat your head": "After you stamp your feet, pat your head",
+    "pat your head after you stamp your feet": "Pat your head after you stamp your feet",
+    "before you turn around, wave": "Before you turn around, wave",
+    "wave after you turn around": "Wave after you turn around",
+    "touch your toes before you reach up high": "Touch your toes before you reach up high",
+    "reach up high after you touch your toes": "Reach up high after you touch your toes",
+    "touch your nose after you clap your hands": "Touch your nose after you clap your hands",
+    "before you clap your hands, touch your nose": "Before you clap your hands, touch your nose",
+    "before you pat your head, stamp your feet": "Before you pat your head, stamp your feet",
+    "turn around after you wave": "Turn around after you wave",
+    "before you wave, turn around": "Before you wave, turn around",
+    "before you reach up high, touch your toes": "Before you reach up high, touch your toes",
+    "may be using before and after, not only the order heard; could be luck": "Your child may be using before and after, not only the order heard. It could also be luck.",
+    "may be using before and after, or only doing things in the order heard": "Your child may be using before and after, or may only be doing things in the order heard.",
+    "may follow the order of the words, or mix up before and after": "Your child may follow the order of the words, or mix up before and after.",
+    "may mix up before and after, or have lost the order": "Your child may mix up before and after, or have lost the order."
+   }
+  },
+  "my-day-cards": {
+   "title": "Picture my day",
+   "materials": "{n} pieces of paper, and a pencil or crayons.",
+   "setup": "Think back to {when}. Draw a quick picture, you or your child, for each of {n} things that happened. Mix them up.",
+   "say": "\"Put them in the order they happened.\" Then, \"Tell me the story.\" The right order is how it really went for your family.",
+   "watch": [
+    {
+     "see": "Lays them in order and tells it.",
+     "means": "Your child may hold the whole order in mind.",
+     "next": "Take one away and ask what is missing and where it goes."
+    },
+    {
+     "see": "Has the first and last right and the middle mixed.",
+     "means": "Your child may be surer of the ends.",
+     "next": "Ask what came just after the first one."
+    },
+    {
+     "see": "Lays them in any order and tells a good story.",
+     "means": "Your child may be telling the pictures instead of the day.",
+     "next": "Start with two pictures and ask which came first."
+    },
+    {
+     "see": "Tells it in order without using the cards.",
+     "means": "Your child may know the order, and the cards may be the hard part.",
+     "next": "Let your child tell it while you lay the cards."
+    },
+    {
+     "see": "Would rather draw.",
+     "means": "The drawing may be the fun part.",
+     "next": "Ask about the order while your child draws."
+    }
+   ],
+   "safety": "Do not give pencils or crayons to a child who mouths things."
+  },
+  "muddled-job": {
+   "title": "The muddled job",
+   "materials": "Nothing needed. Pretend with empty hands.",
+   "setup": "Sit or stand together. Act muddled about {job}.",
+   "say": "\"This is how I do it: {mix}. What should I do first? Next? Last?\" Your child shows it in pretend. Then ask, \"Why does that one come first?\" The order is {order}.",
+   "watch": [
+    {
+     "see": "Gives the order and a reason.",
+     "means": "Your child may be using sense as well as habit.",
+     "next": "Let your child muddle a job for you to fix."
+    },
+    {
+     "see": "Gives the order with no reason.",
+     "means": "Your child may know it from doing it.",
+     "next": "Act it out in the wrong order and ask what went wrong."
+    },
+    {
+     "see": "Repeats the muddled order.",
+     "means": "Your child may be copying, or three steps may be a lot to hold.",
+     "next": "Use two steps only."
+    },
+    {
+     "see": "Gives another order, with a reason.",
+     "means": "Listen to it, because there may be a way it works.",
+     "next": "Try it in pretend together and see."
+    }
+   ]
+  },
+  "silly-toy": {
+   "title": "Silly toy story",
+   "materials": "A soft toy and the three things the toy needs.",
+   "setup": "While your child watches, act it out in silence: the toy {a}, then {b}, then {c}. Put the three things back in a mixed row.",
+   "say": "\"What did the toy do first? What did it do last?\" Then, \"What did it do just before that?\" Your child can show it with the toy. The answer: first, the toy {a}; last, it {c}; just before the last, it {b}.",
+   "watch": [
+    {
+     "see": "Tells or shows all three in order.",
+     "means": "Your child may be holding a new order in mind with no habit to help.",
+     "next": "Add a fourth thing."
+    },
+    {
+     "see": "Knows the last one only.",
+     "means": "The newest thing may be easiest to remember.",
+     "next": "Use two things only, then ask for the first."
+    },
+    {
+     "see": "Is right on first and last and stuck on \"before.\"",
+     "means": "The word before may be the hard part.",
+     "next": "Walk the toy back through it, saying, \"This one, and before it, this one.\""
+    },
+    {
+     "see": "Makes up a new order.",
+     "means": "Your child may be playing on with the toy.",
+     "next": "Enjoy it, then ask your child to do two things for you to remember."
+    }
+   ]
+  },
+  "just-before-now": {
+   "title": "Just before, just after",
+   "materials": "Nothing to gather.",
+   "setup": "Do this {moment}, during a quiet minute.",
+   "say": "\"What do we do just {a} this?\" Then, \"What do we do just {b} this?\" You know the real answers. Before means it came first, and after means it comes next.",
+   "watch": [
+    {
+     "see": "Tells one thing that came first and one that comes next.",
+     "means": "Your child may be using both words well.",
+     "next": "Ask for two things before."
+    },
+    {
+     "see": "Gives the same thing, or the same side, for both words.",
+     "means": "Your child may know one word better, and after is often harder.",
+     "next": "Say \"already did\" and \"still to do,\" then \"before\" and \"after.\""
+    },
+    {
+     "see": "Names something from long ago or far ahead.",
+     "means": "The order may be right while the word \"just\" is new.",
+     "next": "Ask what came right next to it."
+    },
+    {
+     "see": "Says what they want to do next.",
+     "means": "It is a real answer about after, if it could happen.",
+     "next": "Ask what will happen first, then what comes after that."
+    },
+    {
+     "see": "Shrugs.",
+     "means": "Your child may be tired or busy.",
+     "next": "Tell your own before and after and leave it there."
+    }
+   ],
+   "safety": "In or near water, stay within reach. On the way home, talk away from crossings."
+  }
+ }
+}

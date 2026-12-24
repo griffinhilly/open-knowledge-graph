@@ -1,0 +1,148 @@
+{
+ "title": "Rivers, lakes and oceans",
+ "intro": "Your child is learning that rivers run downhill, that a lake fills a low place and that there is one great salty ocean. Rain, streams, rivers, lakes, ground water and sea are one system.",
+ "errors": {
+  "reads-down-the-map": {
+   "means": "Down on a map may feel like downhill to your child.",
+   "next": "Lay the map on a table and turn it round. Ask, \"Does the river change its mind?\""
+  },
+  "thinks-water-stands-alone": {
+   "means": "Each has its own name and its own blue on the map, so they may seem separate.",
+   "next": "Have your child put a finger on a lake and follow the blue line out of it."
+  },
+  "salt-comes-from-nowhere": {
+   "means": "Salt cannot be seen in water.",
+   "next": "Let a drop of salt water dry on a dark plate. Ask, \"What stays behind?\" No tasting."
+  },
+  "bigger-is-the-difference": {
+   "means": "Lakes and seas are both big and blue.",
+   "next": "Ask, \"What else could be different? Is it moving one way? Is it salty? Is there land all round?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "The two names may be easy to mix up.",
+   "next": "Ask your child to say in one sentence each how the two differ."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this word yet.",
+   "next": "Look the word up in the lesson, then have your child make a clue for it."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have started from the end, or read the task the other way.",
+   "next": "Ask, \"Which of these comes before the others? Put a finger on it.\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may not be sure of this part yet, or may have tapped too fast.",
+   "next": "Tell the whole story in your own words, then have your child place these three again."
+  }
+ },
+ "tasks": {
+  "river-words": {
+   "title": "River words",
+   "about": "This checks whether your child knows the names for the parts of a river's way."
+  },
+  "follow-the-water": {
+   "title": "Follow the water",
+   "about": "This checks whether your child can follow water downhill from a spring to the sea."
+  },
+  "which-way-and-why": {
+   "title": "Which way, and why?",
+   "about": "This checks whether your child can reason about where water runs and why some is salty."
+  },
+  "paper-mountains": {
+   "title": "Paper mountains",
+   "materials": "A sheet of thick paper, a tray with a rim, a spray bottle with plain water and washable markers.",
+   "setup": "Crumple the paper hard, open it halfway and stand it in the tray like mountains. {add}.",
+   "say": "Ask, \"Where will the rivers run? Where will water collect? Mark three guesses with your finger.\" Spray like light rain, about twenty puffs. Usual result: {look}. Ask, \"Did any stream run uphill?\" Then ask, \"{q}\"",
+   "values": {
+    "draw all the high ridges with a washable marker first": "Draw all the high ridges with a washable marker first",
+    "press one deep dent into the middle first": "Press one deep dent into the middle first",
+    "draw one house on each side of the highest ridge first": "Draw one house on each side of the highest ridge first",
+    "where would you build a town so that it has water but no flood?": "Where would you build a town so that it has water but no flood?",
+    "where does the lake run over? how could you move that place?": "Where does the lake run over? how could you move that place?",
+    "if the left house spills paint, which house downhill has the trouble?": "If the left house spills paint, which house downhill has the trouble?"
+   },
+   "watch": [
+    {
+     "see": "Points to high and low when explaining.",
+     "means": "Your child uses the right idea: downhill.",
+     "next": "Turn the tray round. Ask, \"Do the rivers now run another way?\""
+    },
+    {
+     "see": "Goes by the direction toward you.",
+     "means": "This is a map habit.",
+     "next": "Ask, \"Which point is lowest? Feel it with a finger.\""
+    },
+    {
+     "see": "Paper goes flat and soggy.",
+     "means": "There was too much rain.",
+     "next": "Let it dry, or start again with thicker paper or foil under it, and fewer puffs."
+    }
+   ],
+   "safety": "Plain water only, not a bottle that held a cleaner. Marker caps: choking risk for a child under 3 or one who mouths things. Wipe up water. Washable markers can stain clothes."
+  },
+  "map-detective": {
+   "title": "Map detective",
+   "materials": "An atlas, a wall map or a map on a screen that you open together.",
+   "setup": "Look for {find}. Cover the arrows and heights, if the map shows any.",
+   "say": "Ask, \"Which way does it run? Show me with your finger. How do you know?\" Good clues: thin streams join into a thick one; it starts in mountains and ends at a lake or a sea; joining arms point downstream. Then ask, \"{check}\" Ask, \"Where does the rain from our street end up?\"",
+   "values": {
+    "does the ground there really go down that way? think of a hill you walk up": "Does the ground there really go down that way? think of a hill you walk up",
+    "how many smaller rivers join it?": "How many smaller rivers join it?",
+    "what must the land be like at its start?": "What must the land be like at its start?"
+   },
+   "watch": [
+    {
+     "see": "Uses joining streams, mountains or the sea as a clue.",
+     "means": "Your child reads the river, not the page.",
+     "next": "Ask for a river that would fool a friend."
+    },
+    {
+     "see": "Says down, toward the bottom of the page.",
+     "means": "This is the commonest mistake on this topic, also among grown-ups.",
+     "next": "Lay the map flat and turn it upside down."
+    },
+    {
+     "see": "Gets lost among the lines.",
+     "means": "Maps are crowded.",
+     "next": "Lay a strip of paper along one river and follow only that."
+    }
+   ],
+   "safety": "A map on a screen: a grown-up opens it. Do not type your address."
+  }
+ },
+ "lines": {
+  "river-words": "Which word fits? Tap one. Then tap the check mark.",
+  "river-words.source": "A river begins at its source: a spring, a lake, a bog or melting ice.",
+  "river-words.mouth": "A river ends at its mouth.",
+  "river-words.tributary": "A tributary brings its water to a bigger river.",
+  "river-words.bed": "The river runs over its bed.",
+  "river-words.bank": "A river has a bank on each side.",
+  "river-words.delta": "Where the river slows down it drops its mud and sand, and a delta grows.",
+  "river-words.waterfall": "Where the ground drops suddenly, so does the river.",
+  "river-words.reservoir": "A dam holds the river back, and a reservoir fills up behind it.",
+  "river-words.watershed": "Every drop that runs off a watershed ends in the same river.",
+  "river-words.flip": "What does this word mean? Tap one. Then tap the check mark.",
+  "spring-to-sea": "A raindrop soaks into a hill and ends in the ocean. Put these in order. Tap them in order. Then tap the check mark.",
+  "spring-to-sea.why": "It comes out at a spring and small streams join. The river widens on flat land, drops its mud and meets the salt water.",
+  "water-why.nile": "Does it run uphill? Tap one. Then tap the check mark.",
+  "water-why.nile.why": "Up on a map is not uphill. Every river runs to lower ground.",
+  "water-why.join": "Which way does the water run? Tap one. Then tap the check mark.",
+  "water-why.join.why": "Streams join on their way down, so the river gets bigger.",
+  "water-why.salty-lake": "What happens over a very long time? Tap one. Then tap the check mark.",
+  "water-why.salty-lake.why": "Rivers bring a little salt. The water dries up into the air, and the salt stays.",
+  "water-why.rain": "Why is rain not salty? Tap one. Then tap the check mark.",
+  "water-why.rain.why": "Only the water goes into the air as a gas.",
+  "water-why.dry": "Where does the water come from? Tap one. Then tap the check mark.",
+  "water-why.dry.why": "Rain that soaked in weeks ago seeps out slowly into the river.",
+  "water-why.one": "What do you cross at the border? Tap one. Then tap the check mark.",
+  "water-why.one.why": "There is one ocean. People have given names to its five parts.",
+  "water-why.still": "What does that show? Tap one. Then tap the check mark.",
+  "water-why.still.why": "Wind, warmth and streams keep the water of a lake moving.",
+  "water-why.paint": "Who may meet that paint later? Tap one. Then tap the check mark.",
+  "water-why.paint.why": "What goes into a stream travels on to the river and the sea. So nothing but rain belongs in a street drain.",
+  "water-why.big": "Why is it a lake and not a part of the ocean? Tap one. Then tap the check mark.",
+  "water-why.big.why": "A lake is water with land all round. It can be huge.",
+  "water-why.split": "Where do the two drops go? Tap one. Then tap the check mark.",
+  "water-why.split.why": "A ridge is the border between two watersheds."
+ }
+}

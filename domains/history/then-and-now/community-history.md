@@ -21,55 +21,78 @@ status: draft
 # Community History
 
 ## Core Idea
-Every community — your town, city, or neighborhood — has a history. Communities change over time as new buildings go up, old ones come down, roads are built, and people move in and out. By learning about your community's history, you can understand why your town looks the way it does, who lived there before you, and how the people and events of the past shaped the place you call home.
+Every place has a history, and most of it is about ordinary people. Native people lived all over the Americas for thousands of years before settlers founded towns. Many Native nations were forced off their land by soldiers, laws and broken promises. Native nations live all over the Americas today, some on their old land and some elsewhere. Names, dates on walls, old maps, photos and people who remember are clues. Whoever moves in today is part of the history from now on.
 
 ## How It's Best Learned
-Take a walking tour of the neighborhood and look for clues about the past (old buildings, historical markers, street names). Visit a local museum or historical society. Compare old photos of your town with how it looks today. Invite a long-time community member to speak to the class about how the area has changed. Have children create a "then and now" display about their community.
+1. Go around one block with a grown-up, or look out of a window, or open old and new photos of your town.
+2. Look up. Is there a date over a door, or a word cut into the stone? Is there a wall that has been closed up?
+3. Look at names. Which street is named after a mill, a station or a person? Who chose it?
+4. Write: I see ..., so perhaps ...
+5. Look for a second clue: an old map, a photo, a newspaper at the library or somebody who remembers.
+6. Find out with a grown-up which Native people lived here and where they live today. Read what they say on their own page.
+7. Write a better sign. Who else belongs on it?
+
+Stuck? Take one odd thing and ask: why is it like that?
+
+A grown-up walks with you. Stay on the sidewalk, and do not go into empty buildings or yards. Ask people you know, together with your grown-up.
 
 ## Common Misconceptions
-- Children may think their community has always looked the way it does now (every place has changed over time).
-- Some children believe history only happens in faraway or famous places (history happens right where you live too).
-- Children may not realize that the names of streets, parks, and buildings often honor people or events from the past.
+- You may think nothing ever happened here. (People have lived and worked here. That is history.)
+- You may think the first settlers were the first people here. (Native people were there thousands of years earlier.)
+- You may think Native people are gone. (They live today, some on their own land, many in towns and cities.)
+- You may think a street name shows who mattered most. (It shows whom the namers wanted to honor. Those who did the work are seldom named.)
+- You may think one clue is proof. (It allows a good guess. Look for a second one.)
+- You may think what somebody remembers must be exact. (A date can slip by a year or two. A newspaper of that time helps.)
 
 ## Questions
 
 ```yaml
-- question: "What is one way you can learn about the history of your community?"
+- question: "Mr. Ott says the flood was in 1951, Mrs. Lee says 1953. What helps best?"
   type: multiple-choice
-  options: ["By ignoring old buildings", "By looking at old photographs, visiting local museums, or talking to people who have lived there a long time", "By only reading about faraway places", "By watching science fiction movies"]
-  answer: 1
-  explanation: "You can learn about community history by looking at old photos, visiting museums and historical sites, reading local history books, and talking to older community members who remember how things used to be."
+  options: ["taking the year in the middle", "asking a third person who was a baby then", "a newspaper from the time of the flood"]
+  answer: 2
+  explanation: "It was printed while it happened. The two still know how it felt."
 
 - question: "Every community has a history, even small towns."
   type: true-false
   answer: true
-  explanation: "Every community, no matter how small, has a history. People have lived, worked, built, and made changes in every town and neighborhood over time. History is not just about big cities or famous places."
+  explanation: "People have lived and worked in every town, large or small. What they built and changed is its history."
 
-- question: "Why might a street in your town be named after a person?"
+- question: "A street is called Mill Road, but there is no mill. What may that tell you, and how could you check it?"
   type: short-answer
-  answer: "The street is probably named after someone important in the community's history, like a founder, leader, or someone who did something significant for the town."
-  explanation: "A good answer explains that street names, park names, and building names often honor people who played an important role in the community's past — such as founders, heroes, leaders, or donors."
+  answer: "There may have been a mill there once. I could look at an old map or ask at the library."
+  explanation: "A good answer makes a careful guess (perhaps) and names a second clue."
 
-- question: "Which of these is a clue that a building in your neighborhood is very old?"
+- question: "A sign says: “First people here: the Miller family, 1820.” In the ground lie stone tools 3,000 years old. What is right?"
   type: multiple-choice
-  options: ["It has a flat-screen TV inside", "It is made of materials and in a style that look different from newer buildings, and it may have a date carved into it", "It has a modern parking garage", "It was painted last week"]
-  answer: 1
-  explanation: "Old buildings often look different from new ones because of the materials and building styles used in the past. Many old buildings have dates carved into their cornerstones or use brick, stone, or other materials that were more common long ago."
+  options: ["Other people lived here long before.", "The Millers made the tools.", "Stone tools cannot tell us anything at all."]
+  answer: 0
+  explanation: "Native people made the tools, long before the Millers came. Many Native nations live in the Americas today."
 
 - question: "History only happens in big, famous cities — not in your neighborhood."
   type: true-false
   answer: false
-  explanation: "History happens everywhere, including your own neighborhood. People have lived, worked, and made important changes in every community. Local history is just as real and important as the history of famous places."
+  explanation: "Your own street has a history too. Somebody built it, named it and lived there."
 ```
 
 ## Explainer
 
-You might think of history as something that happens in big cities or faraway countries, but history is happening right where you live too. Your **community** — your town, city, or neighborhood — has its own story, and it stretches back long before you were born.
+A pizza shop has the word BANK over the door. Why? The building may once have been a bank.
 
-Think about your neighborhood. Who lived there before your family? What did the land look like before the buildings and roads were there? At some point, someone decided to build the first house, open the first store, or lay down the first road. Over time, more people came, more buildings went up, and the community grew and changed. That is your community's **history**.
+Stone holds clues: a word, or a date such as 1908 above a door. New windows do not make a house new.
 
-You can find clues about your community's past all around you. **Old buildings** with different styles of architecture tell you about how people built things long ago. **Street names** often honor important people or events from the community's past. **Historical markers** — those small signs or plaques you sometimes see on buildings or near landmarks — tell the story of what happened at that spot. Even the shape of the roads and the layout of the town hold clues about how the community developed.
+Names hold clues too. There may be a Mill Road without a mill. A restaurant called The Old Station may stand beside a long, flat path where trains ran.
 
-One of the best ways to learn about community history is to **talk to people who have been there a long time**. Grandparents, longtime neighbors, and local historians can tell you stories about what your neighborhood looked like 30, 50, or even 100 years ago. They remember stores that are no longer there, events that shaped the community, and what daily life was like.
+Some names come from Native languages. Mississippi comes from Ojibwe words for a great river. The people who gave the name still live, and speak the language.
 
-Learning about your community's history helps you **feel connected** to the place you live. When you know the stories behind the buildings, streets, and people around you, your neighborhood becomes more than just a place — it becomes a living story that you are part of.
+A sign may say "First people here: 1820." Stone tools in the ground can be 3,000 years old. So the sign is wrong.
+
+Six streets are named after mill owners, and none after the 400 people who worked there. Names show whom somebody wanted to honor. Names can be changed.
+
+One corner went through time like this: a Native town with longhouses, a mill with a water wheel, a station for steam trains, a gas station, a place to charge electric cars. The people of the Native town did not just go. Settlers pushed them off the land. Their nation lives today. One shop was a stable, a repair shop for the first cars, a store for the first TV sets, a store that rented out videos, and now it fixes phones.
+
+News came from a town crier with a bell, then a printed newspaper, a telephone in the drugstore and a page on the internet.
+
+Two people remember different years? Look at the newspaper of that time, and thank both.
+
+You belong to this history as well.

@@ -1,0 +1,196 @@
+{
+ "title": "Skin and touch",
+ "intro": "Skin covers the body, helps keep water and germs out, and tells the brain about touch, pressing, warm, cold and pain, with fingertips and lips noticing small things best. It is alive, comes in many colors with hair, lines, freckles and scars, and needs care in sun, heat and cold.",
+ "errors": {},
+ "tasks": {
+  "where-was-it": {
+   "title": "Where was it",
+   "materials": "Touch with {tool}.",
+   "setup": "Ask first, \"May I touch your hands, arms, knees and feet with {tool}?\" No is fine. Your child closes their eyes. Begin on {place}, then mix the places.",
+   "say": "Touch once, lightly, with {tool}. Say, \"Open your eyes and point to where it was.\" Your child may point on you or a doll if they do not want to be touched. Do about five turns, then swap so your child touches you.",
+   "watch": [
+    {
+     "see": "Points to the place or close by.",
+     "means": "Your child may be able to tell where a touch is. A finger's width off is usual.",
+     "next": "Make two touches and ask, \"Were they the same place?\""
+    },
+    {
+     "see": "Points to the arm or leg you touched, but not the spot.",
+     "means": "That is near enough for a start.",
+     "next": "Touch the hand, then the arm, and compare."
+    },
+    {
+     "see": "Giggles and pulls away.",
+     "means": "Light touch can tickle.",
+     "next": "Press a little more firmly, or swap."
+    },
+    {
+     "see": "Does not want to be touched.",
+     "means": "That is theirs to say.",
+     "next": "Stop, and let your child touch your hand while you guess."
+    }
+   ],
+   "safety": "Hands, arms, knees and feet only. Stop at once when either of you says stop. Leave out sore skin."
+  },
+  "what-kind-of-touch": {
+   "title": "What kind of touch",
+   "materials": "What you need for {a} and {b}.",
+   "setup": "Ask first, \"May I?\" No is fine. Your child looks away or shuts their eyes. On {where}, give first {a}, then {b}.",
+   "say": "After each ask, \"What was that like?\" Then ask, \"How were they different? Which part of you told you?\" Words that may fit: {words}. Any word is good. For you: the skin told them. Then swap.",
+   "watch": [
+    {
+     "see": "Tells a difference.",
+     "means": "Your child may know that skin gives more than one kind of news.",
+     "next": "Ask, \"What else can skin tell you? Warm? Wet?\""
+    },
+    {
+     "see": "Says only nice or not nice.",
+     "means": "Your child is telling how they liked it.",
+     "next": "Offer two words: \"Was it {pair}?\""
+    },
+    {
+     "see": "Names the thing, such as a spoon.",
+     "means": "Your child has worked it out from the feel.",
+     "next": "Ask, \"How did your skin know it was that?\""
+    },
+    {
+     "see": "Peeks.",
+     "means": "Eyes help.",
+     "next": "Do it behind a cushion, or let them look and tell."
+    }
+   ],
+   "safety": "Use cold water, never ice left on the skin, and nothing hot. Stop when your child says stop."
+  },
+  "fingertip-or-elbow": {
+   "title": "Fingertip or elbow",
+   "materials": "You need {hide} and {cover}.",
+   "setup": "Out of your child's sight, put {hide} under {cover}, on a table for an elbow or arm and on the floor for a knee. Try it yourself first.",
+   "say": "\"Something is under here. Find it with {other}. No looking under.\" Then say, \"Now use a fingertip.\" Ask, \"Which part told you more?\" For you: the fingertip usually finds it more easily, because it can feel smaller things.",
+   "watch": [
+    {
+     "see": "Says the fingertip tells more.",
+     "means": "Your child may notice that skin is not the same everywhere.",
+     "next": "Try the lips or a cheek on a clean cloth and ask how well they feel."
+    },
+    {
+     "see": "Finds it at once, before using a fingertip.",
+     "means": "It is too easy to feel.",
+     "next": "Use something thinner, or a thicker cover."
+    },
+    {
+     "see": "Lifts the cover to look.",
+     "means": "Looking is quicker.",
+     "next": "Laugh and hide it again: this one is for skin only."
+    },
+    {
+     "see": "Pushes hard.",
+     "means": "Your child is trying to feel more.",
+     "next": "Ask, \"Does a light touch work better?\""
+    }
+   ],
+   "safety": "You keep the thread and button and put them away, because they are a choking risk for a child under 3 or one who mouths things. Salt is not for eating. Keep it from eyes and sore skin, wipe it up and wash hands after.",
+   "values": {
+    "a short piece of sewing thread, curled up": "a curled-up piece of sewing thread",
+    "an elbow": "your elbow",
+    "the back of the arm": "the back of your arm",
+    "a knee, kneeling on the floor": "your knee, while you kneel on the floor"
+   }
+  },
+  "drop-on-skin": {
+   "title": "A drop on skin",
+   "materials": "A cup of water, a spoon, {other} and a towel.",
+   "setup": "Lay {other} flat. Your child holds out {on}, clean and dry, with no cream on.",
+   "say": "Put one drop on {on} and one on {other}. Ask, \"What does each drop do?\" Wipe both with a dry finger and ask, \"Where is the water now?\" Then ask, \"What would happen in the rain if your skin were like {other}?\" For you: the drop sits on the skin and wipes away, and it soaks into the other.",
+   "watch": [
+    {
+     "see": "Says it stays on top of the skin.",
+     "means": "Your child may see that skin keeps water out.",
+     "next": "Ask, \"What else does skin keep out?\""
+    },
+    {
+     "see": "Says the skin is wet too.",
+     "means": "That is true: it is wet on the outside.",
+     "next": "Wipe it off and ask, \"Is it wet inside?\""
+    },
+    {
+     "see": "Asks about wrinkled fingers in the bath.",
+     "means": "That is a sharp question.",
+     "next": "Say, \"Long soaking does change fingertips for a while. They go back.\""
+    },
+    {
+     "see": "Wants more and more drops.",
+     "means": "Your child is finding out how much stays.",
+     "next": "Ask, \"How many before it runs off?\""
+    }
+   ],
+   "safety": "Use water no warmer than the hand. Wipe up spills, and empty the cup after."
+  },
+  "skin-is-not-a-shirt": {
+   "title": "Skin is not a shirt",
+   "materials": "You need {who} and a shirt.",
+   "setup": "Sit with {who}.",
+   "say": "Speak for {who}: \"{claim}!\" Ask your child, \"What would you tell {who}?\" To look for help: {look}. One good answer: {answer}.",
+   "watch": [
+    {
+     "see": "Tells that skin feels, grows or mends.",
+     "means": "Your child may see skin as a living part.",
+     "next": "Ask, \"What do you think your skin is doing right now?\""
+    },
+    {
+     "see": "Says you cannot take it off.",
+     "means": "That is true, and a good difference.",
+     "next": "Ask, \"And what can skin do that a shirt cannot?\""
+    },
+    {
+     "see": "Agrees with {who}.",
+     "means": "Skin does cover us as clothes do.",
+     "next": "Do the looking part together, then ask again."
+    },
+    {
+     "see": "Shows a sore place or a scar.",
+     "means": "Your child is telling you a story.",
+     "next": "Listen, and say how it changed as it healed."
+    }
+   ],
+   "safety": "A gentle pinch only, and only on themselves. Talk of anybody's skin with respect: every color and mark is ordinary.",
+   "values": {
+    "pinch a sleeve gently, then the back of your own hand: which one do you feel?": "pinch a sleeve gently, then the back of your own hand, and notice which one you feel",
+    "a toy bear": "your toy bear",
+    "a sock puppet": "your sock puppet"
+   }
+  },
+  "help-bears-skin": {
+   "title": "Help with skin",
+   "materials": "You need {who}, and a cloth or a sock to help with.",
+   "setup": "Tell this story: {who} {what}.",
+   "say": "\"What could this do to the skin of {who}? What could we do? Show me.\" Good ways: {help}.",
+   "watch": [
+    {
+     "see": "Finds a way that protects or helps.",
+     "means": "Your child may know that skin needs care.",
+     "next": "Ask, \"Is there another way too?\""
+    },
+    {
+     "see": "Says put on a bandage.",
+     "means": "It is the best known help.",
+     "next": "Ask, \"Would that help with this? What comes first?\""
+    },
+    {
+     "see": "Says it does not matter, because it is a toy.",
+     "means": "That is true.",
+     "next": "Ask, \"And if it were you?\""
+    },
+    {
+     "see": "Is upset by the hurt.",
+     "means": "Your child remembers a hurt of their own.",
+     "next": "Say the toy is better now, and tell what helped you."
+    }
+   ],
+   "safety": "This is pretend only, with no real stove, sun or scrapes. Never put the cloth around the neck. For a real burn, use cool running water at once, with no ice, and get medical advice.",
+   "values": {
+    "a toy bear": "your toy bear",
+    "a doll": "the doll"
+   }
+  }
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "title": "Taking some away",
+ "intro": "Your child is learning that taking some away leaves two parts, those that went and those that stay, and that \"how many are left\" asks about those that stay. Put back what went and the first number is there again, and the same small story fits many things.",
+ "errors": {},
+ "tasks": {
+  "some-get-off": {
+   "title": "Time to get off",
+   "materials": "{n} soft toys or socks, and a box or towel to be {scene}.",
+   "setup": "Put {n} of them on {scene}. Your child counts them.",
+   "say": "\"Time to get off! This many get off: {k}.\" Your child moves {k} off, to the other side. Ask, \"How many are still on?\" The answer: {r}.",
+   "watch": [
+    {
+     "see": "Looks at {scene} and says {r}.",
+     "means": "Your child may know which part the question is about.",
+     "next": "Before anyone moves, ask, \"How many will stay?\""
+    },
+    {
+     "see": "Says {k}.",
+     "means": "Your child may be counting those that went.",
+     "next": "Point to {scene} and ask, \"Who is still here?\""
+    },
+    {
+     "see": "Counts all of them and says {n}.",
+     "means": "Your child may join both parts again.",
+     "next": "Move those that went behind you and ask again."
+    },
+    {
+     "see": "Gets another number.",
+     "means": "Your child may have slipped while moving or counting.",
+     "next": "Move one at a time and wave goodbye to each."
+    }
+   ],
+   "safety": "Use toys and socks too big to swallow."
+  },
+  "under-the-towel": {
+   "title": "Under the towel",
+   "materials": "{n} large blocks for you, 6 large blocks for your child and a big thick towel.",
+   "setup": "Put your {n} blocks in a row. Your child says how many. Cover them all with the towel, bunched up in a loose heap, so that no bumps show how many there are.",
+   "say": "While your child watches, slide {k} out from under the towel and leave {k} beside it. \"Put out as many as are still under.\" Then ask, \"How do you know?\" Lift the towel and compare. The answer: {r}.",
+   "watch": [
+    {
+     "see": "Puts out {r}.",
+     "means": "Your child may keep the hidden ones in mind, or may count bumps in the towel. If so, heap it up more.",
+     "next": "Slide one more out and ask, \"How many now?\""
+    },
+    {
+     "see": "Puts out {k}.",
+     "means": "Your child may show the ones that can be seen.",
+     "next": "Say, \"Those are out here. How many are still sleeping under there?\""
+    },
+    {
+     "see": "Puts out {n}.",
+     "means": "Your child may show how many there were at the start.",
+     "next": "Lift, look and cover again, then slide one out."
+    },
+    {
+     "see": "Wants to look first.",
+     "means": "Seeing is surer.",
+     "next": "Let your child look once, then try with one fewer."
+    }
+   ],
+   "safety": "Use large blocks only, too big to swallow."
+  },
+  "which-part-do-i-ask-about": {
+   "title": "Which part?",
+   "materials": "{n} {things} and a bowl.",
+   "setup": "Count {n} {things} into the bowl together. Your child takes out {k} and puts what came out beside the bowl.",
+   "say": "Ask only this: \"{q}\" Wait. Then ask, \"How do you know?\" The answer is {ans}. Look at {part}.",
+   "watch": [
+    {
+     "see": "Says {ans} and points to the right part.",
+     "means": "Your child may listen for which part is asked about.",
+     "next": "Ask one of the other questions: still in, taken out, or at the start."
+    },
+    {
+     "see": "Tells about another part.",
+     "means": "Your child may answer the question they expected.",
+     "next": "Say the question again slowly, with a hand on {part}."
+    },
+    {
+     "see": "Moves the things to find out.",
+     "means": "It is a good way to work.",
+     "next": "Ask, \"Could you tell without moving them?\""
+    },
+    {
+     "see": "Says all three numbers.",
+     "means": "Your child knows the story but not yet which number was asked for.",
+     "next": "Ask, \"Which of those is for my question?\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks.",
+   "values": {
+    "how many are still in the bowl?": "How many are still in the bowl?",
+    "how many did you take out?": "How many did you take out?",
+    "how many were in the bowl at the start?": "How many were in the bowl at first?"
+   }
+  },
+  "how-many-went-off": {
+   "title": "How many went off?",
+   "materials": "Rolled-up pairs of socks: {n}.",
+   "setup": "Put {n} in a row. Your child counts them, then looks away.",
+   "say": "Hide {k} of them {where}. \"Look! How many went off to hide?\" For you to know, the number left in the row is {r}. Then bring them back and check. The answer: {k}.",
+   "watch": [
+    {
+     "see": "Says {k}.",
+     "means": "Your child may work from what is left to what is gone.",
+     "next": "Swap: your child hides some and you work it out."
+    },
+    {
+     "see": "Says {r}.",
+     "means": "Your child may be counting what can be seen.",
+     "next": "Say, \"Yes, here we see {r}. And there were {n}.\""
+    },
+    {
+     "see": "Says {n}.",
+     "means": "Your child may remember the start.",
+     "next": "Hold up {n} fingers, touch one for each sock still here and ask, \"How many fingers are left over?\""
+    },
+    {
+     "see": "Goes to look.",
+     "means": "Finding is the fun part.",
+     "next": "Say, \"A guess first, then go and look.\""
+    }
+   ],
+   "safety": "Keep socks off faces."
+  },
+  "your-story-i-act": {
+   "title": "You tell, I act",
+   "materials": "You need {actors}.",
+   "setup": "Start with {actors}. All five are there. Move them only as your child tells you.",
+   "say": "\"Tell me a story where some go away. I do just what you say.\" Stop when the story stops. Ask, \"How many are left at the end?\" Any story in which some go is right. The answer is what is left of five.",
+   "watch": [
+    {
+     "see": "Tells how many went and knows how many are left.",
+     "means": "Your child may see the same story behind different things.",
+     "next": "Ask for another story with the same end."
+    },
+    {
+     "see": "Tells that some went but not how many.",
+     "means": "A story does not need a number, but taking away does.",
+     "next": "Hold still and ask, \"How many shall go?\""
+    },
+    {
+     "see": "Has more come instead of going.",
+     "means": "It is a story of adding, and just as good.",
+     "next": "Act it out, then say, \"Now some have to leave.\""
+    },
+    {
+     "see": "Lets the story go on and on.",
+     "means": "The telling is the fun part.",
+     "next": "Listen to the end, then count who is still there."
+    }
+   ],
+   "safety": "Use socks and blocks too big to swallow."
+  }
+ }
+}

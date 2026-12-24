@@ -1,0 +1,185 @@
+{
+ "title": "Energy of motion (kinetic energy)",
+ "intro": "Your child is learning that a moving thing has energy because it moves. The energy grows with mass and with speed, and speed counts more.",
+ "errors": {
+  "weight-only": {
+   "means": "Your child may be going by weight and forgetting speed, since heavy things look powerful.",
+   "next": "Ask, \"Is it moving at all?\""
+  },
+  "speed-only": {
+   "means": "Your child may be going by speed and forgetting mass.",
+   "next": "Ask, \"Which would you rather stop with your foot, a ball or a cart?\""
+  },
+  "still-things-have-it": {
+   "means": "Your child may be giving energy of motion to a thing at rest. Stored energy and motion are easily mixed up.",
+   "next": "Ask, \"Is it moving right now?\""
+  },
+  "slow-means-none": {
+   "means": "Your child may think slow things have none, because slow looks like nothing.",
+   "next": "Ask, \"Could the snail push a crumb?\""
+  },
+  "double-means-double": {
+   "means": "Your child may think twice as fast gives twice as much, as most things grow.",
+   "next": "Roll a car from a mark, then from a start four times as high. It goes about twice as fast. Ask, \"How far does the box go?\""
+  },
+  "energy-is-gone": {
+   "means": "Your child may think the energy is gone when the thing stops, as people often say.",
+   "next": "Listen to the bump, or rub your palms together and stop. Ask, \"Where did some of it go?\""
+  },
+  "heavier-rolls-faster": {
+   "means": "Your child may think the heavy one gets much faster on the same ramp, as if heavy things fall faster.",
+   "next": "Let both go side by side."
+  },
+  "direction-counts": {
+   "means": "Your child may think the direction changes the amount. Plus and minus on a line may be behind it.",
+   "next": "Ask, \"Does the box slide less if we roll from the other side?\""
+  }
+ },
+ "lines": {
+  "kin": "Which one has more energy of motion? A number means miles in one hour. Tap one. Then tap the check mark.",
+  "kin.f": "It is heavier, or faster, or the only one of the two that moves.",
+  "kin.s": "It is heavier, or faster, or the only one of the two that moves.",
+  "kin.much": "It is slower, but so many thousand times heavier that it still has more.",
+  "kin.rest": "The thing at rest may have stored energy, but only a moving thing has energy of motion.",
+  "ke.double": "How much energy of motion does the ball have now? Tap one. Then tap the check mark.",
+  "ke.double.why": "Twice as fast gives 2 × 2 times as much.",
+  "ke.mass": "How much more energy of motion does the heavy cart have? Tap one. Then tap the check mark.",
+  "ke.mass.why": "Twice as heavy gives twice as much. Only twice as fast gives 4 times as much.",
+  "ke.brake": "About how much road does the car need to stop from 60? Tap one. Then tap the check mark.",
+  "ke.brake.why": "Twice as fast means the brakes take away four times the energy: 4 × 45.",
+  "ke.triple": "How much energy of motion does the bike have now? Tap one. Then tap the check mark.",
+  "ke.triple.why": "3 × 3 = 9, so it has nine times as much.",
+  "ke.stop": "Where is most of the bike's energy of motion now? Tap one. Then tap the check mark.",
+  "ke.stop.why": "Rubbing turned it into warmth. Much of it is too little to feel.",
+  "ke.pass": "What happened to the energy? Tap one. Then tap the check mark.",
+  "ke.pass.why": "The click you hear and a tiny bit of warmth took the rest.",
+  "ke.ramp": "How do the two balls get to the bottom? Tap one. Then tap the check mark.",
+  "ke.ramp.why": "Gravity pulls the heavy one harder, and it is also harder to speed up.",
+  "ke.cup": "Which cup slides farther? Tap one. Then tap the check mark.",
+  "ke.cup.why": "At the same speed, more mass brings more energy.",
+  "ke.fly": "What is the same for the fly and the truck? Tap one. Then tap the check mark.",
+  "ke.fly.why": "The truck is many million times heavier and has that much more energy.",
+  "ke.left": "When did the ball have more energy of motion? Tap one. Then tap the check mark.",
+  "ke.left.why": "Only mass and speed count.",
+  "ke.snail": "Does the snail have energy of motion? Tap one. Then tap the check mark.",
+  "ke.snail.why": "Whatever moves has some.",
+  "ke.wind": "Why does the air move more slowly? Tap one. Then tap the check mark.",
+  "ke.wind.why": "What the windmill gained, the moving air lost.",
+  "kin.heavier": "Both go equally fast, and this one is heavier.",
+  "kin.faster": "It is the same thing, and this time it is faster.",
+  "kin.moves": "The other one stands still, so it has none, however heavy it is."
+ },
+ "tasks": {
+  "more-energy-of-motion": {
+   "title": "Which has more?",
+   "about": "This checks whether your child can say which of two things has more energy of motion."
+  },
+  "double-stop-pass-on": {
+   "title": "Double, stop, pass on",
+   "about": "This checks whether your child can explain what doubling, stopping and passing on do to energy of motion."
+  },
+  "light-car-heavy-car": {
+   "title": "Light car, heavy car",
+   "values": {
+    "empty car first": "Start with the empty car.",
+    "loaded car first": "Start with the loaded car.",
+    "what if we loaded it twice as much?": "What if we loaded it twice as much?",
+    "what would happen with a heavier box?": "What would happen with a heavier box?",
+    "where did the energy of the car go when the box had stopped?": "Where did the car's energy go when the box had stopped?"
+   },
+   "materials": "A toy car with room to load, or with a small box on it. Coins and tape, a board and books for a ramp, a small empty light box, such as one for tea bags, and a ruler.",
+   "setup": "Rest the ramp on two books. Put the box at the foot of the ramp, a closed side toward the car. {order}",
+   "say": "Say, \"Let go at the top. No push.\" Do three goes empty and three loaded, and write down how far the box slides. Ask before, \"Does the loaded car roll down faster? Does it push the box farther?\" Usual result: about equally fast, and the loaded one pushes the box farther. Ask, \"How can that be, if it is not faster?\" Then ask, \"{more}\"",
+   "watch": [
+    {
+     "see": "Says mass counts as well as speed.",
+     "means": "Your child has the second half of the idea.",
+     "next": "Ask, \"Could a light car ever do as much?\""
+    },
+    {
+     "see": "Says the loaded one was faster.",
+     "means": "That is what many people expect.",
+     "next": "Race two cars side by side, one of them loaded."
+    },
+    {
+     "see": "Says it is stronger, or has more force.",
+     "means": "These are everyday words for it.",
+     "next": "Ask, \"What does it have more of when it gets to the box?\""
+    },
+    {
+     "see": "The loaded car rubs or swerves.",
+     "means": "The load touches a wheel or sits to one side.",
+     "next": "Tape the load low, in the middle."
+    }
+   ],
+   "safety": "Coins and small cars are a choking risk for a child under 3 or one who mouths things. Make a stack that cannot topple, and pick up the car after."
+  },
+  "make-it-a-tie": {
+   "title": "Make it a tie",
+   "materials": "Two toy cars, or one car and a load of coins with tape. A board and a stack of thin books for a ramp, a small empty light box, such as one for tea bags, a ruler and paper.",
+   "setup": "The box stands at the foot of the ramp, a closed side toward the car. Let {fixed} push the box three times. Mark the usual place where the box stops.",
+   "say": "Say, \"Now make {other} push the box just as far. You may change only one thing: {tool}.\" Your child tries and writes each try down. Answer: {ans}. Ask, \"Which one was faster at the bottom? So what did each one have more of?\"",
+   "watch": [
+    {
+     "see": "Changes the start a little at a time and writes it down.",
+     "means": "Your child works like a tester.",
+     "next": "Ask, \"Is it a tie every time, or only once?\""
+    },
+    {
+     "see": "Gives the car a push by hand.",
+     "means": "That is quick, and it hides the reason.",
+     "next": "Say, \"Only gravity may help.\""
+    },
+    {
+     "see": "Says a tie is impossible, as one is heavier.",
+     "means": "Your child is going by mass only.",
+     "next": "Ask, \"What else can a car have more of?\""
+    },
+    {
+     "see": "Finds a tie and says why.",
+     "means": "Your child puts mass and speed together.",
+     "next": "Ask, \"How about a car with three loads?\""
+    }
+   ],
+   "safety": "Coins and small cars are a choking risk for a child under 3 or one who mouths things. Make a stack that cannot topple, and do no throwing."
+  },
+  "answer-this": {
+   "title": "Answer this claim",
+   "values": {
+    "a parked truck has the most energy of motion, since nothing here is heavier": "A parked truck has the most energy of motion, since nothing here is heavier.",
+    "speed and energy of motion are the same thing": "Speed and energy of motion are the same thing.",
+    "when my bike stops, its energy is gone": "When my bike stops, its energy is gone.",
+    "if I ride twice as fast, I need twice as much road to stop": "If I ride twice as fast, I need twice as much road to stop.",
+    "a slow truck can have more energy of motion than a fast baseball": "A slow truck can have more energy of motion than a fast baseball.",
+    "a heavy sled pulled slowly has more energy than a light sled": "A heavy sled pulled slowly has more energy than a light sled.",
+    "you cannot tell yet: how fast is the light one?": "you cannot tell yet, so ask how fast the light one is"
+   },
+   "materials": "Things for a test, if you want: a ball, a toy car and a small empty box.",
+   "setup": "You play a friend who says, \"{claim}\"",
+   "say": "Say the claim as if you meant it. Your child answers with a reason, an example or a test. Do not help for a while, and ask only, \"How do you know?\" A good answer: {ans}. Then your child makes a claim, true or false, and you find out which.",
+   "watch": [
+    {
+     "see": "Brings an example.",
+     "means": "This is strong: one good example beats a rule.",
+     "next": "Ask, \"Can you show it with the things here?\""
+    },
+    {
+     "see": "Says only, \"That is wrong.\"",
+     "means": "Your child knows it and cannot yet say why.",
+     "next": "Ask, \"What would we see if the claim were right?\""
+    },
+    {
+     "see": "Agrees with the claim.",
+     "means": "That can be right, since one of the claims is true, or you sounded sure.",
+     "next": "Ask, \"How do you know? Shall we test it?\""
+    },
+    {
+     "see": "Says, \"Yes, but.\"",
+     "means": "Many claims are half true.",
+     "next": "Ask, \"Which half?\""
+    }
+   ],
+   "safety": "Small things are a choking risk for a child under 3 or one who mouths things. Roll, do not throw."
+  }
+ }
+}

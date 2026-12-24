@@ -1,0 +1,484 @@
+{
+ "topic": "how-animals-move",
+ "understand": {
+  "ways": "animals walk, run, hop, climb, crawl, slither, swim, glide and fly",
+  "parts": "they push with some part of the body: legs, wings, fins, a tail, or the whole body",
+  "same": "different parts can do the same job: a bird, a bat and a bee all fly, each with another kind of wing",
+  "many": "many animals can move in more than one way: a duck walks, swims and flies",
+  "still": "some animals stay in one place most of their lives, such as barnacles",
+  "traps": "bat: flies, and is no bird | penguin: a bird that swims with its wings and cannot fly | whale: tail goes up and down, a fish tail side to side | snake: no legs, pushes with muscles and belly scales | frog: jumps and swims with its back legs"
+ },
+ "can": {
+  "tell": {
+   "claim": "explain",
+   "does": "gives rules so exact that somebody else can move like an animal"
+  },
+  "legless": {
+   "claim": "explain",
+   "does": "moves with no arms or legs, and says what pushed"
+  },
+  "push": {
+   "claim": "transfer",
+   "does": "tests which hand shape pushes water best, and links it to an animal"
+  },
+  "places": {
+   "claim": "explain",
+   "does": "shows all the places where one animal can move, and how"
+  },
+  "report": {
+   "claim": "transfer",
+   "does": "watches a real animal and tells somebody who was not there how it moved"
+  },
+  "pick": {
+   "claim": "recognize",
+   "does": "picks the animal that moves in a named way"
+  }
+ },
+ "errors": {
+  "half-the-clue": {
+   "looks": "picks an animal that does one or two of the three",
+   "suggests": "may have kept only part of the clue in mind",
+   "next": "play three places with a duck and a frog"
+  },
+  "small-so-no-legs": {
+   "looks": "picks a bee for the one with no legs",
+   "suggests": "may think that small crawling or flying animals have no legs",
+   "next": "look at a photo of a bee and count its legs"
+  },
+  "jumps-so-flies": {
+   "looks": "picks a frog for the flyer",
+   "suggests": "may count a big jump as flying",
+   "next": "jump and see: you come down; what keeps a bird up?"
+  },
+  "other-way": {
+   "looks": "picks an animal that moves in another way",
+   "suggests": "may be a guess",
+   "next": "act the two animals out together"
+  }
+ },
+ "tasks": [
+  {
+   "id": "boss-the-animal",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "animal": "a frog",
+      "good": "crouch low, hands on the floor between your feet, push off with both back legs, land on your hands",
+      "slip": "you hop on one foot"
+     },
+     {
+      "animal": "a snake",
+      "good": "lie on your belly, arms along your sides, bend your body left and right and push",
+      "slip": "you crawl on hands and knees"
+     },
+     {
+      "animal": "a penguin on land",
+      "good": "stand up straight, arms at your sides, tiny steps, rock from side to side",
+      "slip": "you take giant steps"
+     },
+     {
+      "animal": "a crab",
+      "good": "low on hands and feet, go sideways",
+      "slip": "you walk forward"
+     },
+     {
+      "animal": "a horse walking",
+      "good": "on hands and feet or hands and knees, one hand or foot at a time",
+      "slip": "you put both hands forward at once"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "clear the floor | you do only what you are told, and no more | if getting down on the floor is hard for you, move a soft toy instead",
+   "ask": "say: I want to move like {animal}, and I do not know how. tell me what to do with my arms, my legs, my belly | do exactly what child says, nothing extra | if child says only: go like {animal}, do this: {slip} | a good set of rules: {good} | then swap: you give the rules, child guesses the animal",
+   "watch": [
+    {
+     "see": "names body parts and what they do",
+     "means": "may be thinking about what does the pushing",
+     "next": "ask: what must I not do?"
+    },
+    {
+     "see": "shows it and does not tell",
+     "means": "knows it in the body",
+     "next": "copy it, and put it into words: so my knees are bent?"
+    },
+    {
+     "see": "laughs at your mistakes and says no, no",
+     "means": "sees what does not fit",
+     "next": "ask: what should I change?"
+    },
+    {
+     "see": "makes the sound of the animal",
+     "means": "a good clue",
+     "next": "say: I have the sound. now my legs?"
+    }
+   ],
+   "safety": "clear floor, away from stairs and hard edges | jumps small and from the floor only | move only as far as is comfortable"
+  },
+  {
+   "id": "no-arms-no-legs",
+   "can": "legless",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "floor": [
+      "the rug first, then the smooth floor",
+      "the smooth floor first, then the rug"
+     ]
+    },
+    "rows": [
+     {
+      "how": "like a snake: wriggle from side to side",
+      "real": "a snake bends its body, and its muscles and belly scales push against the ground",
+      "tip": "push with your sides and belly"
+     },
+     {
+      "how": "like an earthworm: pull yourself short, then stretch out long",
+      "real": "an earthworm gets short and fat, then long and thin; tiny bristles hold on to the soil",
+      "tip": "curl up on your side, then stretch"
+     }
+    ]
+   },
+   "materials": "a rug or a blanket spread flat, and a smooth floor | long sleeves and pants",
+   "setup": "{floor} | child lies down | short way to go: about one big step",
+   "ask": "say: get to the other side {how} | a tip: {tip} | then ask: what did you push with? | then the other floor | ask: which is easier? why? | usual result: on the smooth floor you slip more; cloth slides | real animal: {real}",
+   "watch": [
+    {
+     "see": "says what pushed: belly, sides, hips",
+     "means": "may see that moving needs something to push with and something to push on",
+     "next": "ask: how would a snake climb a tree? answer: it wraps round the trunk or pushes on the rough bark, and holds tight"
+    },
+    {
+     "see": "uses arms or legs",
+     "means": "it is what our bodies do",
+     "next": "hug yourself and try one more time"
+    },
+    {
+     "see": "hardly moves",
+     "means": "it is hard work for a body with long legs",
+     "next": "say: snakes have very many more bones in the back, and they bend more"
+    },
+    {
+     "see": "finds the smooth floor easier",
+     "means": "can happen, with bare skin or a slippery rug",
+     "next": "say: what did your floor do? each one is different"
+    },
+    {
+     "see": "rolls over and over",
+     "means": "another good way with no legs",
+     "next": "say: that works! some caterpillars can do that too"
+    }
+   ],
+   "safety": "clean, clear floor, no splinters, away from stairs | stop if skin rubs"
+  },
+  {
+   "id": "hands-like-feet",
+   "can": "push",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "best": "flat hand, fingers together, like a paddle",
+      "animal": "a duck: skin between its toes makes a paddle",
+      "other": "one finger",
+      "way": "pull it back through the water"
+     },
+     {
+      "best": "both flat hands pushed back together",
+      "animal": "a frog: it kicks back with two big webbed feet",
+      "other": "two fists",
+      "way": "push backward"
+     },
+     {
+      "best": "flat hand waved from side to side, thumb up",
+      "animal": "a fish: its tail swings from side to side",
+      "other": "one finger waved the same way",
+      "way": "thumb up, wave left and right"
+     },
+     {
+      "best": "flat hand waved up and down, palm down",
+      "animal": "a whale: its flat tail goes up and down",
+      "other": "one finger waved the same way",
+      "way": "palm down, wave up and down"
+     }
+    ]
+   },
+   "materials": "a bath, or a wide plastic tub with lukewarm water on a towel",
+   "setup": "sleeves up | hands under the water",
+   "ask": "ask: which will push more water: {best}, or {other}? | say the two in either order | try both, slowly: {way} | ask: what did you feel? what did the water do? | then: which animal has something like that? | usual result: the flat, wide hand pushes more | like {animal}",
+   "watch": [
+    {
+     "see": "feels the difference and names a wide foot, fin or tail",
+     "means": "may link the shape of a body part with its job",
+     "next": "ask: what would you wear on your feet to swim faster?"
+    },
+    {
+     "see": "says they are the same",
+     "means": "slow or small moves feel alike",
+     "next": "go a little faster, whole hand under water"
+    },
+    {
+     "see": "splashes",
+     "means": "water does that",
+     "next": "splash for a while, then one slow push"
+    },
+    {
+     "see": "names another swimmer",
+     "means": "fine if it has a wide part that pushes",
+     "next": "ask: which part does it use?"
+    }
+   ],
+   "safety": "stay beside child all the time, never leave a child in or near water | lukewarm, never hot | empty the tub at once after | wipe wet floors"
+  },
+  {
+   "id": "land-water-air",
+   "can": "places",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "animal": "a duck",
+      "all": "all three: walks on land, paddles on water, flies in the air",
+      "trap": "leaves one out",
+      "check": "what does it do in the park pond? and when it wants to leave?"
+     },
+     {
+      "animal": "a penguin",
+      "all": "two: waddles or slides on land, swims with its wings in water; it cannot fly",
+      "trap": "goes to the air because it is a bird",
+      "check": "what does it use its wings for?"
+     },
+     {
+      "animal": "a frog",
+      "all": "two: jumps on land, kicks with its back legs in water; a jump is not flying, though a few tree frogs can glide",
+      "trap": "stays in the water",
+      "check": "where have you seen one sit?"
+     },
+     {
+      "animal": "a bat",
+      "all": "air first; it can also crawl on the ground or a wall; it is no bird",
+      "trap": "says it only hangs",
+      "check": "how does it get its supper of insects?"
+     },
+     {
+      "animal": "a whale",
+      "all": "one: only water; its tail goes up and down",
+      "trap": "goes to the land as well",
+      "check": "what does it push with? would that work on sand?"
+     }
+    ]
+   },
+   "materials": "three big sheets of paper, one for land, one for water, one for air | tape",
+   "setup": "lay them apart on the floor, name them, tape them down",
+   "ask": "say: you are {animal}. go to every place where you can move, and show me how you do it there | when child stops, ask: is that all? | then: which part of your body did you use? | answer: {all}",
+   "watch": [
+    {
+     "see": "goes to every place this animal can go and to no other, and shows how",
+     "means": "may know that one animal can move in several ways",
+     "next": "child picks an animal, and you go"
+    },
+    {
+     "see": "does this: {trap}",
+     "means": "may be going by one thing about it",
+     "next": "ask: {check}"
+    },
+    {
+     "see": "goes to all three with every animal",
+     "means": "right for the duck | for the others child may like all three, or be guessing",
+     "next": "ask: show me what you do there. what do you use?"
+    },
+    {
+     "see": "does not know this animal",
+     "means": "a fact to learn, not to guess",
+     "next": "tell one thing and act it together"
+    },
+    {
+     "see": "makes up a flying whale",
+     "means": "a good story",
+     "next": "say: in the story, yes. and a real one?"
+    }
+   ],
+   "safety": "clear floor | papers taped flat at every edge, no towels: they slide | step or crouch on the papers; jumps small and beside them | no jumping from furniture | never touch a real bat, alive or dead; after any touch call a doctor straight away, also with no bite to see"
+  },
+  {
+   "id": "tell-who-was-not-there",
+   "can": "report",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "somebody at home",
+      "somebody on the phone",
+      "a toy that stayed at home"
+     ]
+    },
+    "rows": [
+     {
+      "what": "a bird on the ground or in a tree",
+      "look": "walks or hops? flaps all the time or glides?",
+      "tell": "pigeons walk, sparrows mostly hop"
+     },
+     {
+      "what": "an ant or another small crawler",
+      "look": "straight or in turns? up walls too? all legs at once?",
+      "tell": "ants use six legs, three at a time, and can walk up a wall"
+     },
+     {
+      "what": "a squirrel, a cat or a dog, from far off",
+      "look": "walks, runs, leaps, climbs? what does the tail do?",
+      "tell": "a squirrel's and a cat's tail help them balance; a dog's tail mostly shows how it feels"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "outdoors or at a closed window | find {what} | stand still, a few big steps away | for an ant: crouch beside it, hands on knees, touch nothing",
+   "ask": "say: we are spies. we watch for one minute and say nothing | look at: {look} | then child tells {who} how it moved, with words or by doing it | you move just the way child told it | ask: was it like that? | you may see: {tell}",
+   "watch": [
+    {
+     "see": "tells or shows how it moved, not only what it was",
+     "means": "may be watching the body, not just the animal",
+     "next": "ask: what did it do before it stopped?"
+    },
+    {
+     "see": "says only its name",
+     "means": "naming is the usual answer",
+     "next": "ask: and how did it go? show with your fingers"
+    },
+    {
+     "see": "tells something it did not do",
+     "means": "remembering is hard",
+     "next": "go and look again together"
+    },
+    {
+     "see": "runs after it",
+     "means": "wants to be close",
+     "next": "say: spies are still; if we run, it goes"
+    },
+    {
+     "see": "it stayed still all the time",
+     "means": "true, and worth telling",
+     "next": "say: that is news too: it did not move"
+    }
+   ],
+   "safety": "watch only: no chasing, touching or feeding; keep far off if it has young, eats or looks at you | pets: ask the owner first | closed window, no climbing on the sill | streets: hold hands | after grass or bushes: check for ticks, wash hands | bite or scratch: wash at once with soap and running water for 15 minutes, then call a doctor straight away | never touch a bat, alive or dead; after any touch call a doctor straight away, also with no bite to see"
+  },
+  {
+   "id": "who-moves-like-this",
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "pickOne",
+   "items": 8,
+   "params": {
+    "sets": [
+     {
+      "id": "no-legs",
+      "yes": [
+       "worm",
+       "snail"
+      ],
+      "no": {
+       "bee": "small-so-no-legs",
+       "frog": "other-way",
+       "duck": "other-way",
+       "cat": "other-way",
+       "camel": "other-way",
+       "dog": "other-way",
+       "cow": "other-way",
+       "bird": "other-way"
+      }
+     },
+     {
+      "id": "land-water-air",
+      "yes": [
+       "duck"
+      ],
+      "no": {
+       "frog": "half-the-clue",
+       "fish": "half-the-clue",
+       "bee": "half-the-clue",
+       "whale": "half-the-clue",
+       "cat": "other-way",
+       "dog": "other-way",
+       "cow": "other-way"
+      }
+     },
+     {
+      "id": "flies",
+      "yes": [
+       "bird",
+       "bee"
+      ],
+      "no": {
+       "frog": "jumps-so-flies",
+       "cow": "other-way",
+       "snail": "other-way",
+       "whale": "other-way",
+       "worm": "other-way",
+       "dog": "other-way",
+       "cat": "other-way",
+       "camel": "other-way"
+      }
+     },
+     {
+      "id": "jumps-back-legs",
+      "yes": [
+       "frog"
+      ],
+      "no": {
+       "snail": "other-way",
+       "fish": "other-way",
+       "worm": "other-way",
+       "whale": "other-way",
+       "bee": "other-way",
+       "duck": "other-way"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "moving as a sign of being alive": "covered by movement-does-not-mean-alive",
+  "sorting flyers from birds": "covered by animal-groups",
+  "which animal is fastest": "a list of facts, and speed is not the skill",
+  "tail up and down against side to side, on screen": "pictures stand still; it is on the water card"
+ },
+ "lines": {
+  "no-legs": "which one has no legs and creeps or wriggles along?",
+  "no-legs.why": "worms and snails have no legs; a bee has six",
+  "land-water-air": "which one can walk, swim and fly?",
+  "land-water-air.why": "a duck walks on land, swims on water and flies in the air",
+  "flies": "which one can fly?",
+  "flies.why": "bees and most birds have wings that keep them up; a frog jumps and comes down again",
+  "jumps-back-legs": "which one makes big jumps with its strong back legs?",
+  "jumps-back-legs.why": "a frog pushes off with its long back legs"
+ }
+}

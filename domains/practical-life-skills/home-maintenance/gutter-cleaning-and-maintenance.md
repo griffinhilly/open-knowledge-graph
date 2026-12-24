@@ -65,7 +65,7 @@ Stuck, because you do not know what a sign means? Follow one raindrop from the r
     - "Back into the clouds"
     - "Into the kitchen faucet"
     - "Over the edge, down beside the wall"
-    - "It stays on the roof all year"
+    - "It stays up on the roof all year long"
   answer: 2
   explanation: "The ground beside the wall gets soaked, and water can get into the basement."
 

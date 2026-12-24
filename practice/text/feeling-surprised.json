@@ -1,0 +1,161 @@
+{
+ "title": "Feeling surprised",
+ "intro": "Surprised is the quick feeling when something happens that was not expected. A surprise can be nice, not nice or a bit of both, and the same one can please one person and upset another. Nobody chooses to be surprised, but there are ways to help with what comes next. Surprise is about not expecting, while scared is about danger, and the two can come together.",
+ "errors": {},
+ "tasks": {
+  "not-what-pip-thought": {
+   "title": "Not what Pip thought",
+   "materials": "You need {place}, {thing} and a toy to be Pip.",
+   "setup": "With your child, put {thing} in {place} while Pip is away and cannot see. Then Pip comes back, looks inside and says, \"Oh!\"",
+   "say": "\"What did Pip think was in there?\" Then ask, \"How might Pip feel?\" For you to know: Pip likely expected {usual}, so Pip may be surprised.",
+   "watch": [
+    {
+     "see": "Says what Pip expected, or that Pip did not know.",
+     "means": "Your child sees why it is a surprise.",
+     "next": "Let your child hide the next thing for Pip."
+    },
+    {
+     "see": "Says Pip thought {thing} was there.",
+     "means": "This is very common at a young age. It is hard to set aside what you know.",
+     "next": "Do not correct it. Let your child be the one who finds something odd."
+    },
+    {
+     "see": "Says Pip is happy, or Pip is scared.",
+     "means": "That could be so, just after the surprise.",
+     "next": "Say, \"First surprised, oh! Then maybe that.\""
+    },
+    {
+     "see": "Laughs.",
+     "means": "Your child sees that it is odd.",
+     "next": "Ask, \"What is funny about it?\""
+    }
+   ]
+  },
+  "and-then": {
+   "title": "And then what",
+   "materials": "A toy to be Mo.",
+   "setup": "Act this out slowly, then fast: {event}. Mo jumps and says, \"Oh!\" Then hold Mo still for a moment.",
+   "say": "\"How might Mo feel right then?\" Then ask, \"And a little later?\" For you to know: first surprised, and later any of these: {after}.",
+   "watch": [
+    {
+     "see": "Gives one feeling for the start and one for later.",
+     "means": "Your child sees that surprise is quick and something follows.",
+     "next": "Ask, \"A nice surprise, not nice, or both?\""
+    },
+    {
+     "see": "Says only the later feeling.",
+     "means": "Your child may be jumping past the quick part, and that is fine.",
+     "next": "Play the \"Oh!\" moment again and give it the word: surprised."
+    },
+    {
+     "see": "Says all surprises are nice.",
+     "means": "The word is often used for presents.",
+     "next": "Act out one Mo did not like and say, \"That is a surprise too.\""
+    },
+    {
+     "see": "Says scared.",
+     "means": "It fits when there is a bang. Surprised and scared can come together.",
+     "next": "Ask, \"Was there danger, or was it just sudden?\""
+    }
+   ]
+  },
+  "same-surprise": {
+   "title": "A kinder surprise",
+   "materials": "Two soft toys, and a cloth or box for the story.",
+   "setup": "Act this out gently with the toys: {surprise}. Mo laughs and says, \"Again!\" Lulu cries.",
+   "say": "\"How might Mo feel? How might Lulu feel?\" Then ask, \"Can we make it nice for Lulu? Show me.\" For you to know, one way is: {softer}. No surprise at all is fine too.",
+   "watch": [
+    {
+     "see": "Makes it softer or slower, warns Lulu or asks Lulu.",
+     "means": "Your child sees that a surprise has to suit the person.",
+     "next": "Try it, and let Lulu say yes or no."
+    },
+    {
+     "see": "Says Lulu is a baby or is wrong.",
+     "means": "Your child may expect everyone to feel the same.",
+     "next": "Say, \"Same surprise, two feelings. Both are fine.\""
+    },
+    {
+     "see": "Does it again to Lulu, louder.",
+     "means": "It is fun to be the one who surprises.",
+     "next": "Have Lulu say, \"Stop, please,\" and then stop at once."
+    },
+    {
+     "see": "Comforts Lulu.",
+     "means": "Your child sees what is needed first.",
+     "next": "Then ask what to do next time."
+    }
+   ],
+   "values": {
+    "a soft voice, a peep round the door": "a soft voice and a peep around the door"
+   }
+  },
+  "surprise-maker": {
+   "title": "Surprise maker",
+   "materials": "Three plastic cups and a toy, or a cloth, or paper and a crayon.",
+   "setup": "Your child is the surprise maker, and you or another person gets surprised. The game: {plan}.",
+   "say": "Let your child do it, then say, \"Oh! I did not expect that.\" Then play it once more: {again}. Ask, \"How surprised was I this time? Why?\"",
+   "watch": [
+    {
+     "see": "Says you knew already.",
+     "means": "Your child notices that knowing takes the surprise away.",
+     "next": "Let your child change it to surprise you again."
+    },
+    {
+     "see": "Tells you what it is before you look.",
+     "means": "Your child wants to share it. Keeping quiet is hard.",
+     "next": "Be glad anyway and ask for another."
+    },
+    {
+     "see": "Does it the same way many times.",
+     "means": "Your child likes knowing what will come.",
+     "next": "Enjoy it. Repeating is play too."
+    },
+    {
+     "see": "Wants you to surprise them.",
+     "means": "Your child trusts you.",
+     "next": "Keep it small and soft, and ask if your child wants another."
+    }
+   ],
+   "safety": "Gentle surprises only, with no jump scares. Use a toy too big to swallow. Near the face use only cloth, never a plastic bag. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "hide a toy under one of three cups, someone lifts a cup": "hide a toy under one of three cups, then someone lifts a cup",
+    "draw something on folded paper, someone opens it": "draw something on folded paper for someone to open"
+   }
+  },
+  "oh-that-was-new": {
+   "title": "Oh, that was new",
+   "materials": "Nothing to gather.",
+   "setup": "Be together {time}.",
+   "say": "Tell about a surprise from today or long ago, and what feeling came next. Choose {kind}. Then ask, \"Did anything surprise you?\" Your child may say nothing.",
+   "watch": [
+    {
+     "see": "Tells about one.",
+     "means": "Your child likes to share it.",
+     "next": "Ask, \"What came after the oh?\""
+    },
+    {
+     "see": "Tells about something that was not unexpected.",
+     "means": "The word is still growing.",
+     "next": "Enjoy the story. Use the word again when something sudden happens."
+    },
+    {
+     "see": "Says no.",
+     "means": "That is fine.",
+     "next": "Notice the next real surprise together."
+    },
+    {
+     "see": "Is often very upset by sudden sounds or changes.",
+     "means": "Some children feel these strongly.",
+     "next": "Warn your child before loud things and changes. If it makes days hard, talk to your child's doctor."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Keep this as a relaxed talk with no testing and no score. Stop when your child wants to."
+  }
+ }
+}

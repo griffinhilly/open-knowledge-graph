@@ -1,0 +1,572 @@
+{
+ "topic": "circulatory-system-heart-blood-vessels",
+ "understand": {
+  "two": "the heart is two pumps side by side: the right side sends blood to the lungs, the left side sends it to the rest of the body",
+  "names": "artery = away from the heart; vein = back to the heart; capillary = the tiny vessels in between, where things pass in and out. direction decides, not color or oxygen",
+  "red": "blood is always red: brighter with much oxygen, darker with less; veins look blue or green because of the way light passes through skin",
+  "parts": "red cells carry oxygen, white cells help to fight germs, platelets help to stop bleeding, plasma is the watery part",
+  "numbers": "a grown-up's heart moves about 2,000 gallons a day; numbers of beats differ from person to person and from moment to moment",
+  "place": "heart: about in the middle of the chest, a little to the left"
+ },
+ "can": {
+  "vessel": {
+   "claim": "recognize",
+   "does": "tells arteries, veins and capillaries apart by job and direction"
+  },
+  "job": {
+   "claim": "recognize",
+   "does": "links parts of heart and blood to their jobs"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "gives the reason, or says what would happen"
+  },
+  "day": {
+   "claim": "produce",
+   "does": "works out a large number of beats from a short count"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds and mends a mistake in a statement or a drawing"
+  }
+ },
+ "errors": {
+  "goes-by-the-oxygen": {
+   "looks": "sorts vessels by oxygen or by bright and dark blood",
+   "suggests": "has learned arteries red, veins blue",
+   "next": "ask: is the blood on its way out of the heart, or back to it?"
+  },
+  "mixes-up-the-vessels": {
+   "looks": "gives the job of one kind to another",
+   "suggests": "the three names may be new",
+   "next": "say: artery, away; vein, back; capillary, thin as can be, in between"
+  },
+  "thinks-blood-is-blue": {
+   "looks": "says blood is blue somewhere in the body",
+   "suggests": "diagrams use blue, and veins look blue",
+   "next": "say: blue in a drawing is only a sign for: little oxygen"
+  },
+  "skips-a-stop": {
+   "looks": "lets blood skip the heart or the lungs, or be used up",
+   "suggests": "may think of one simple circle or of a one-way street",
+   "next": "draw an 8 with the heart in the middle and follow it with a finger"
+  },
+  "picks-an-odd-reason": {
+   "looks": "gives a reason that does not fit the body",
+   "suggests": "may not link the part and its job yet",
+   "next": "ask: what is this part for?"
+  },
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and say what makes it belong there"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close in place or job",
+   "suggests": "may mix up two neighbors",
+   "next": "say in one sentence what each of the two does"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this one yet",
+   "next": "find it in a picture or a book and say its job aloud"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-vessel",
+   "can": "vessel",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "vessel",
+    "groups": {
+     "art": "artery",
+     "vein": "vein",
+     "cap": "capillary"
+    },
+    "items": [
+     {
+      "t": "leads away from the heart",
+      "g": "art"
+     },
+     {
+      "t": "the aorta, where blood leaves the left side of the heart",
+      "g": "art"
+     },
+     {
+      "t": "has the thickest, springiest walls",
+      "g": "art"
+     },
+     {
+      "t": "runs from the heart to the lungs",
+      "g": "art",
+      "e": {
+       "vein": "goes-by-the-oxygen",
+       "cap": "goes-by-the-oxygen"
+      },
+      "w": "lungart"
+     },
+     {
+      "t": "the kind where you feel a pulse",
+      "g": "art"
+     },
+     {
+      "t": "where the push from the heart is strongest",
+      "g": "art"
+     },
+     {
+      "t": "starts at the heart and runs toward the leg",
+      "g": "art"
+     },
+     {
+      "t": "leads back to the heart",
+      "g": "vein"
+     },
+     {
+      "t": "runs from the lungs to the heart, with bright red blood",
+      "g": "vein",
+      "e": {
+       "art": "goes-by-the-oxygen",
+       "cap": "goes-by-the-oxygen"
+      },
+      "w": "lungvein"
+     },
+     {
+      "t": "has small one-way doors along the way in the legs",
+      "g": "vein"
+     },
+     {
+      "t": "shows as a bluish line under the skin of the wrist",
+      "g": "vein",
+      "e": {
+       "art": "mixes-up-the-vessels",
+       "cap": "mixes-up-the-vessels"
+      },
+      "w": "blue"
+     },
+     {
+      "t": "brings blood up from a foot to the heart",
+      "g": "vein"
+     },
+     {
+      "t": "opens into one of the heart's upper rooms",
+      "g": "vein"
+     },
+     {
+      "t": "brings dark red blood from the arm to the heart",
+      "g": "vein"
+     },
+     {
+      "t": "so thin that only a microscope shows it",
+      "g": "cap",
+      "e": {
+       "art": "mixes-up-the-vessels",
+       "vein": "mixes-up-the-vessels"
+      }
+     },
+     {
+      "t": "has a wall that is one cell thick",
+      "g": "cap",
+      "e": {
+       "art": "mixes-up-the-vessels",
+       "vein": "mixes-up-the-vessels"
+      }
+     },
+     {
+      "t": "lets oxygen out through its wall to a muscle",
+      "g": "cap",
+      "e": {
+       "art": "mixes-up-the-vessels",
+       "vein": "mixes-up-the-vessels"
+      }
+     },
+     {
+      "t": "lets red blood cells through nearly one by one",
+      "g": "cap",
+      "e": {
+       "art": "mixes-up-the-vessels",
+       "vein": "mixes-up-the-vessels"
+      }
+     },
+     {
+      "t": "wraps around the tiny air sacs in a lung",
+      "g": "cap",
+      "e": {
+       "art": "mixes-up-the-vessels",
+       "vein": "mixes-up-the-vessels"
+      }
+     },
+     {
+      "t": "joins the smallest arteries to the smallest veins",
+      "g": "cap",
+      "e": {
+       "art": "mixes-up-the-vessels",
+       "vein": "mixes-up-the-vessels"
+      }
+     },
+     {
+      "t": "picks up food through the wall of the gut",
+      "g": "cap",
+      "e": {
+       "art": "mixes-up-the-vessels",
+       "vein": "mixes-up-the-vessels"
+      }
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "whose-job",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "matchUp",
+   "params": {
+    "ask": "job",
+    "pairs": [
+     {
+      "q": "Pump blood to the lungs",
+      "a": "right side of the heart",
+      "near": [
+       "left side of the heart"
+      ]
+     },
+     {
+      "q": "Pump blood out to the whole body",
+      "a": "left side of the heart",
+      "near": [
+       "right side of the heart"
+      ]
+     },
+     {
+      "q": "Open one way only and shut behind the blood",
+      "a": "heart valves",
+      "near": [
+       "wall between the halves",
+       "upper rooms of the heart"
+      ]
+     },
+     {
+      "q": "Take in the blood that comes back to the heart",
+      "a": "upper rooms of the heart",
+      "near": [
+       "heart valves",
+       "wall between the halves"
+      ]
+     },
+     {
+      "q": "Keep the two halves of the heart apart",
+      "a": "wall between the halves",
+      "near": [
+       "heart valves",
+       "upper rooms of the heart"
+      ]
+     },
+     {
+      "q": "Carry oxygen",
+      "a": "red blood cells",
+      "near": [
+       "white blood cells",
+       "platelets"
+      ]
+     },
+     {
+      "q": "Help to fight germs",
+      "a": "white blood cells",
+      "near": [
+       "red blood cells",
+       "platelets"
+      ]
+     },
+     {
+      "q": "Help a cut to stop bleeding",
+      "a": "platelets",
+      "near": [
+       "white blood cells",
+       "red blood cells"
+      ]
+     },
+     {
+      "q": "Be the watery part in which the rest floats",
+      "a": "plasma",
+      "near": [
+       "platelets",
+       "red blood cells"
+      ]
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "why-or-what-if",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "heart",
+    "items": [
+     {
+      "id": "lungart",
+      "show": "The vessel from the heart to the lungs carries blood with little oxygen.",
+      "a": "Yes, it leads away from the heart",
+      "no": {
+       "No, arteries carry much oxygen": "goes-by-the-oxygen",
+       "No, dark blood means vein": "goes-by-the-oxygen"
+      }
+     },
+     {
+      "id": "blue",
+      "show": "On many people the lines on the wrist look blue.",
+      "a": "Dark red",
+      "no": {
+       "Blue, until it meets the air": "thinks-blood-is-blue",
+       "Dark blue": "thinks-blood-is-blue"
+      }
+     },
+     {
+      "id": "valve",
+      "show": "One of the small doors in a heart does not shut well.",
+      "a": "Some blood flows back",
+      "no": {
+       "The blood turns blue": "thinks-blood-is-blue",
+       "The halves swap": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "left",
+      "show": "The left side of the heart has a thicker wall than the right side.",
+      "a": "It pushes blood much farther",
+      "no": {
+       "Most people write with the right hand": "picks-an-odd-reason",
+       "It holds more blood": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "thin",
+      "show": "The smallest vessels have walls that are one cell thick.",
+      "a": "Oxygen can get out",
+      "no": {
+       "The blood can race through them": "picks-an-odd-reason",
+       "So that blood is used up there": "skips-a-stop"
+      }
+     },
+     {
+      "id": "toe",
+      "show": "Blood has brought oxygen to a toe.",
+      "a": "Back toward the heart",
+      "no": {
+       "Nowhere, it is gone": "skips-a-stop",
+       "Straight to the lungs, past the heart": "skips-a-stop"
+      }
+     },
+     {
+      "id": "back",
+      "show": "Dark red blood comes back into the right side of the heart.",
+      "a": "To the lungs",
+      "no": {
+       "Out to the body again": "skips-a-stop",
+       "Through the wall into the left side": "skips-a-stop"
+      }
+     },
+     {
+      "id": "place",
+      "show": "Somebody asks where the heart is.",
+      "a": "Near the middle, a bit to the left",
+      "no": {
+       "Far over on the left side": "picks-an-odd-reason",
+       "Just above the belly button": "picks-an-odd-reason"
+      }
+     },
+     {
+      "id": "pulse",
+      "show": "You feel a beat at your wrist.",
+      "a": "A push of blood from the heart",
+      "no": {
+       "A tiny second heart that sits in the wrist": "picks-an-odd-reason",
+       "A vein that is sucking blood up": "mixes-up-the-vessels"
+      }
+     }
+    ]
+   },
+   "about": "story"
+  },
+  {
+   "id": "how-many-beats",
+   "can": "day",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "span": "one hour",
+      "way": "times 2 for one minute, times 60 for one hour",
+      "example": "80 in a minute, 4,800 in an hour"
+     },
+     {
+      "span": "one day",
+      "way": "times 2 for one minute, times 60 for one hour, times 24 for one day",
+      "example": "80 in a minute, 4,800 in an hour, 115,200 in a day"
+     },
+     {
+      "span": "a school week, seven hours on each of five days",
+      "way": "times 2 for one minute, times 60 for one hour, times 35 hours",
+      "example": "80 in a minute, 4,800 in an hour, 168,000 in the week"
+     }
+    ]
+   },
+   "materials": "a clock that shows seconds | paper, pencil, maybe a calculator",
+   "setup": "sit quietly for some minutes | feel your own pulse on the inside of the wrist, below the thumb, with two fingers, lightly | count for 30 seconds",
+   "ask": "ask before: how many beats do you think there are in {span}? write down the guess | then work it out from the count: {way} | example with 40 beats in 30 seconds: {example} | ask: is that the true number? what is it that we do not know? | answer: only a good guess, since a heart goes faster when you play and slower when you sleep",
+   "watch": [
+    {
+     "see": "works it out and says why it is only an estimate",
+     "means": "may be able to go from a small count to a large one",
+     "next": "ask: would the real number be larger or smaller on a day with a lot of running?"
+    },
+    {
+     "see": "forgets a step, such as the 60 minutes",
+     "means": "long chains are hard",
+     "next": "write one line for each step: half a minute, one minute, one hour"
+    },
+    {
+     "see": "feels no pulse",
+     "means": "common",
+     "next": "press less, move a little; or count at somebody else's wrist, if they say yes"
+    },
+    {
+     "see": "compares the number with yours or a friend's",
+     "means": "likes numbers",
+     "next": "say: hearts differ, a child's often goes faster than a grown-up's; the number is not a mark"
+    },
+    {
+     "see": "worries about the number",
+     "means": "may be afraid that something is wrong",
+     "next": "say: this is a counting job, not a health check; if you wonder, we ask the doctor"
+    }
+   ],
+   "safety": "wrist only, leave the neck alone | heart races while your child sits still, or your child feels faint or has chest pain: call your child's doctor now | passes out or struggles for each breath: 911"
+  },
+  {
+   "id": "mend-the-drawing",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mistake": "an arrow that goes from the body straight to the lungs, past the heart",
+      "answer": "blood comes back to the heart first; the right side then pumps it to the lungs"
+     },
+     {
+      "mistake": "the word vein on the line from the heart to the lungs, because the blood there is dark",
+      "answer": "it leads away from the heart, so it is an artery"
+     },
+     {
+      "mistake": "a hole in the wall between the two halves, as the short way round",
+      "answer": "in most hearts this wall is closed, so blood gets from right to left only by way of the lungs; some people are born with a small hole there: many small ones close by themselves, and a heart doctor looks after the others"
+     },
+     {
+      "mistake": "a dead end in the toe, where all blood is used up",
+      "answer": "blood leaves the toe through tiny vessels into a vein and goes back to the heart"
+     }
+    ]
+   },
+   "materials": "paper and two different pencils",
+   "setup": "draw this quickly, as an eight with the heart in the middle, a small loop to the lungs above and a large loop to the body below | now draw or write the mistake into it: {mistake}",
+   "ask": "ask: something is wrong here. what is it? mend it | how do you know? | answer: {answer} | then: name each line that touches the heart: artery or vein? what decides that?",
+   "watch": [
+    {
+     "see": "finds it and gives the reason",
+     "means": "may have the whole picture in mind",
+     "next": "let your child hide a mistake for you"
+    },
+    {
+     "see": "goes by the colors",
+     "means": "diagrams teach that",
+     "next": "say: cover the colors; look only at the arrows"
+    },
+    {
+     "see": "mends something that was right",
+     "means": "may have it the other way round",
+     "next": "follow the way together with a finger, and say what happens at each stop"
+    },
+    {
+     "see": "asks which way round left and right are",
+     "means": "a good question",
+     "next": "say: on a drawing we look at somebody who faces us, so their left is on our right"
+    },
+    {
+     "see": "asks what happens when a heart is ill",
+     "means": "may think of somebody",
+     "next": "answer shortly and truthfully; say: doctors can help many hearts; do you want to talk about somebody?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the round trip in order, and what gets on and off": "heart-and-blood has the game and the walk",
+  "finding the pulse, before and after moving": "my-heart-beats",
+  "blood pressure, heart attack": "later topics"
+ },
+ "sources": [
+  "https://my.clevelandclinic.org/health/body/21775-circulatory-system",
+  "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+  "https://almanac.com/fact/how-long-does-it-take-blood-to (summary only: about 45 seconds; other pages say about a minute)",
+  "https://edisciplinas.usp.br/mod/resource/view.php?id=236289 (summary only: pupils' drawings of the blood's way)",
+  "https://www.nemours.org/kidshealth/parents/articles/vsd.html"
+ ],
+ "lines": {
+  "vessel": "which kind of blood vessel is it?",
+  "vessel.art": "it leads away from the heart, and that is what makes it an artery | blood is pushed hard there, so the walls are thick and springy",
+  "vessel.vein": "it leads back to the heart, and that is what makes it a vein | the push is weak there, so many veins have small one-way doors",
+  "vessel.cap": "it is one of the tiny vessels in between, so thin that oxygen, food and waste pass through the wall",
+  "vessel.lungart": "it leads away from the heart, so it is an artery, though the blood in it has little oxygen",
+  "vessel.lungvein": "it leads back to the heart, so it is a vein, though the blood in it has much oxygen",
+  "vessel.blue": "what you see there are veins; the blood in them is dark red and looks blue only through the skin",
+  "job": "whose job is it?",
+  "job.why": "each part of the heart and of the blood has a job of its own | say the job and the name together",
+  "heart.lungart": "Is it an artery?",
+  "heart.lungart.why": "away from the heart: artery; back to the heart: vein; the oxygen does not decide",
+  "heart.blue": "What color is the blood in them?",
+  "heart.blue.why": "blood is always red; light passing through skin makes the vein look blue or green",
+  "heart.valve": "What may happen?",
+  "heart.valve.why": "the doors, called valves, keep blood going one way; some people live well with a door that leaks a little; a heart doctor checks it and can help if needed",
+  "heart.left": "Why?",
+  "heart.left.why": "the left side sends blood all the way to head and toes, the right side only to the lungs next to it",
+  "heart.thin": "What is that good for?",
+  "heart.thin.why": "what muscles and brain need passes through the thin wall, and waste passes in; the blood itself goes on",
+  "heart.toe": "Where does this blood go next?",
+  "heart.toe.why": "blood goes round; it has to pass the heart before it gets to the lungs",
+  "heart.back": "Where does it go from there?",
+  "heart.back.why": "in the lungs it gets oxygen and drops off waste gas; then it comes back to the left side",
+  "heart.place": "What is right?",
+  "heart.place.why": "it sits between the two lungs; its tip points to the left, so the beat is often felt there",
+  "heart.pulse": "What is it?",
+  "heart.pulse.why": "each beat sends a push along the arteries, and at the wrist one lies close under the skin"
+ }
+}

@@ -1,0 +1,595 @@
+{
+ "topic": "inherited-traits",
+ "understand": {
+  "what": "inherited: passed on from parents to young, through instructions in the cells (genes)",
+  "both": "when there are two parents, the young get about half of their instructions from each; the mix differs for each young one",
+  "hidden": "a parent can pass on something that it does not show itself",
+  "notonly": "many features come from both: what was inherited, and food, light, soil, practice",
+  "notpassed": "a scar, a haircut, a trick or a sunburned leaf is not passed on",
+  "behavior": "some behavior is inherited too: a spider spins its web without lessons",
+  "care": "tongue rolling, earlobes and eye color are not simple one-gene traits"
+ },
+ "can": {
+  "source": {
+   "claim": "recognize",
+   "does": "tells inherited from learned and from what happened later"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "reasons about what young ones get from their parents, and what not"
+  },
+  "mix": {
+   "claim": "explain",
+   "does": "shows with a coin model why young of the same parents differ"
+  },
+  "leaves": {
+   "claim": "transfer",
+   "does": "finds in real leaves what is the same for the kind and what happened to each leaf"
+  },
+  "friend": {
+   "claim": "explain",
+   "does": "corrects a wrong idea about passing things on"
+  }
+ },
+ "errors": {
+  "thinks-behavior-is-always-learned": {
+   "looks": "says that something an animal is born able to do was taught",
+   "suggests": "may think that all behavior is learned",
+   "next": "ask: who taught it? was a teacher there?"
+  },
+  "thinks-changes-are-passed-on": {
+   "looks": "says that a scar, a cut or training goes on to the young",
+   "suggests": "a very common idea at all ages",
+   "next": "ask: a dog gets a haircut. do its puppies get one too?"
+  },
+  "thinks-food-makes-the-difference": {
+   "looks": "says that food made the young ones look different",
+   "suggests": "may look for the cause in what happened after birth only",
+   "next": "ask: they were different on the first day already. what had they eaten by then?"
+  },
+  "thinks-hidden-means-impossible": {
+   "looks": "says the young one must have got it from soil, food or a wish",
+   "suggests": "may not know that parents carry things that do not show",
+   "next": "say: a parent can carry it and pass it on, unseen"
+  },
+  "thinks-looks-are-always-inherited": {
+   "looks": "says that a look that came from food, soil or an accident was inherited",
+   "suggests": "may think everything we can see comes from the parents",
+   "next": "ask: did it look like that when it was new?"
+  },
+  "thinks-one-parent-gives-all": {
+   "looks": "counts only the parent that looks alike",
+   "suggests": "may judge by what is seen",
+   "next": "say: the young one got as much from the other parent; it just does not show"
+  },
+  "thinks-place-decides-the-kind": {
+   "looks": "says that the place decides what grows",
+   "suggests": "may think soil or foster parents turn it into another kind",
+   "next": "ask: what would come out of a duck egg under a hen?"
+  },
+  "thinks-skill-is-inherited": {
+   "looks": "says that a trained skill came from the parents",
+   "suggests": "may mix up what one can learn with what one is born with",
+   "next": "ask: could it do that before the training?"
+  },
+  "thinks-traits-blend-like-paint": {
+   "looks": "expects the exact middle of the two parents",
+   "suggests": "may think of mixing paint; some traits do look in between, many do not",
+   "next": "ask: two black cats can have a gray kitten in the litter. would paint do that?"
+  },
+  "wrong-group": {
+   "looks": "chooses another source",
+   "suggests": "may not know this example",
+   "next": "ask: was it there from the start, was it taught, or did something happen to it?"
+  }
+ },
+ "lines": {
+  "trait-from": "where does this come from?",
+  "trait-from.inherited": "inherited: it was passed on from the parents, and nobody had to teach it",
+  "trait-from.learned": "learned: the animal was trained, or it copied and practiced; its young must learn it again",
+  "trait-from.happened": "it came later, from what the plant or the animal ate, or from what happened to it; it is not passed on",
+  "trait-from.flamingo": "young flamingos are gray; the pink comes from their food",
+  "trait-from.windtree": "the seed of a straight tree would be bent there too; the wind did it",
+  "trait-from.darkbean": "with more light it turns green; the dark did it",
+  "trait-from.sheep": "people cut the wool; it grows back, and the lambs get full wool",
+  "trait-why.notch": "what will the kittens' ears look like?",
+  "trait-why.notch.why": "what happens to a body after birth is not passed on",
+  "trait-why.trained": "can the puppies fetch the newspaper?",
+  "trait-why.trained.why": "skills are not passed on; each puppy has to learn",
+  "trait-why.looks-like-mother": "who passed on something to the kitten?",
+  "trait-why.looks-like-mother.why": "every kitten gets about half of its instructions from each parent, also when only one of them shows",
+  "trait-why.white-pea": "where did the white come from?",
+  "trait-why.white-pea.why": "both parents carried the white and passed it on, though they did not show it; a monk named Mendel found this out with peas",
+  "trait-why.litter": "why?",
+  "trait-why.litter.why": "each puppy gets a different half of each parent's instructions",
+  "trait-why.duck-egg": "what will it grow up to be?",
+  "trait-why.duck-egg.why": "the kind comes from the parents, not from who looks after it",
+  "trait-why.tall-pea": "why is it small?",
+  "trait-why.tall-pea.why": "the plant inherited what it takes to grow tall, but it also needs water, light and room",
+  "trait-why.spider": "how does it know what to do?",
+  "trait-why.spider.why": "some behavior is inherited; no spider goes to school",
+  "trait-why.snapdragon": "does it always go like mixing paint?",
+  "trait-why.snapdragon.why": "these snapdragons do come out in between; in peas, purple and white give purple; it depends on the trait",
+  "trait-from.cancat": "the cat found out by itself: this sound means food; kittens must find it out again"
+ },
+ "tasks": [
+  {
+   "id": "where-does-it-come-from",
+   "can": "source",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "trait-from",
+    "groups": {
+     "inherited": "from its parents",
+     "learned": "it was taught or practiced",
+     "happened": "from food, soil or an accident"
+    },
+    "items": [
+     {
+      "t": "the stripes of a zebra",
+      "g": "inherited",
+      "e": {
+       "learned": "wrong-group",
+       "happened": "wrong-group"
+      }
+     },
+     {
+      "t": "the webbed feet of a duck",
+      "g": "inherited",
+      "e": {
+       "learned": "wrong-group",
+       "happened": "wrong-group"
+      }
+     },
+     {
+      "t": "the shape of an oak leaf",
+      "g": "inherited",
+      "e": {
+       "learned": "wrong-group",
+       "happened": "wrong-group"
+      }
+     },
+     {
+      "t": "a garden spider that spins a round web",
+      "g": "inherited",
+      "e": {
+       "learned": "thinks-behavior-is-always-learned",
+       "happened": "wrong-group"
+      }
+     },
+     {
+      "t": "a newborn foal that gets up and stands",
+      "g": "inherited",
+      "e": {
+       "learned": "thinks-behavior-is-always-learned",
+       "happened": "wrong-group"
+      }
+     },
+     {
+      "t": "the patches of a black and white cow",
+      "g": "inherited",
+      "e": {
+       "learned": "wrong-group",
+       "happened": "wrong-group"
+      }
+     },
+     {
+      "t": "a dog that sits when you say sit",
+      "g": "learned",
+      "e": {
+       "inherited": "thinks-skill-is-inherited",
+       "happened": "wrong-group"
+      }
+     },
+     {
+      "t": "a parrot that says hello",
+      "g": "learned",
+      "e": {
+       "inherited": "thinks-skill-is-inherited",
+       "happened": "wrong-group"
+      }
+     },
+     {
+      "t": "a guide dog that stops at the curb",
+      "g": "learned",
+      "e": {
+       "inherited": "thinks-skill-is-inherited",
+       "happened": "wrong-group"
+      }
+     },
+     {
+      "t": "a horse that lets people ride it",
+      "g": "learned",
+      "e": {
+       "inherited": "thinks-skill-is-inherited",
+       "happened": "wrong-group"
+      }
+     },
+     {
+      "t": "a cat that comes when a can is opened",
+      "g": "learned",
+      "e": {
+       "inherited": "thinks-skill-is-inherited",
+       "happened": "wrong-group"
+      },
+      "w": "cancat"
+     },
+     {
+      "t": "a sea lion that balances a ball",
+      "g": "learned",
+      "e": {
+       "inherited": "thinks-skill-is-inherited",
+       "happened": "wrong-group"
+      }
+     },
+     {
+      "t": "the pink color of a flamingo's feathers",
+      "g": "happened",
+      "e": {
+       "inherited": "thinks-looks-are-always-inherited",
+       "learned": "wrong-group"
+      },
+      "w": "flamingo"
+     },
+     {
+      "t": "a notch in a cat's ear from a fight",
+      "g": "happened",
+      "e": {
+       "inherited": "thinks-looks-are-always-inherited",
+       "learned": "wrong-group"
+      }
+     },
+     {
+      "t": "a hydrangea that turned blue in sour soil",
+      "g": "happened",
+      "e": {
+       "inherited": "thinks-looks-are-always-inherited",
+       "learned": "wrong-group"
+      }
+     },
+     {
+      "t": "a tree that the wind has bent",
+      "g": "happened",
+      "e": {
+       "inherited": "thinks-looks-are-always-inherited",
+       "learned": "wrong-group"
+      },
+      "w": "windtree"
+     },
+     {
+      "t": "a bean plant that is pale from standing in the dark",
+      "g": "happened",
+      "e": {
+       "inherited": "thinks-looks-are-always-inherited",
+       "learned": "wrong-group"
+      },
+      "w": "darkbean"
+     },
+     {
+      "t": "a sheep with short wool after shearing",
+      "g": "happened",
+      "e": {
+       "inherited": "thinks-looks-are-always-inherited",
+       "learned": "wrong-group"
+      },
+      "w": "sheep"
+     },
+     {
+      "t": "the spines of a hedgehog",
+      "g": "inherited",
+      "e": {
+       "learned": "wrong-group",
+       "happened": "wrong-group"
+      }
+     },
+     {
+      "t": "a dolphin that jumps through a hoop",
+      "g": "learned",
+      "e": {
+       "inherited": "thinks-skill-is-inherited",
+       "happened": "wrong-group"
+      }
+     },
+     {
+      "t": "a scratch on a turtle's shell",
+      "g": "happened",
+      "e": {
+       "inherited": "thinks-looks-are-always-inherited",
+       "learned": "wrong-group"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-will-the-young-get",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "trait-why",
+    "items": [
+     {
+      "id": "notch",
+      "a": "Whole, with both tips",
+      "no": {
+       "One tip missing, like hers": "thinks-changes-are-passed-on",
+       "Both tips missing": "thinks-changes-are-passed-on"
+      },
+      "show": "A cat lost the tip of one ear in a fight. Later she has kittens."
+     },
+     {
+      "id": "trained",
+      "a": "Somebody must teach them.",
+      "no": {
+       "They were born with it.": "thinks-changes-are-passed-on",
+       "Only the ones that look like her can.": "thinks-changes-are-passed-on"
+      },
+      "show": "A dog has learned to fetch the newspaper. Now she has puppies."
+     },
+     {
+      "id": "looks-like-mother",
+      "a": "Both parents did.",
+      "no": {
+       "Only its mother": "thinks-one-parent-gives-all",
+       "Only the parent that it looks like": "thinks-one-parent-gives-all"
+      },
+      "show": "A kitten has the same orange fur as its mother. Its father is black."
+     },
+     {
+      "id": "white-pea",
+      "a": "Hidden in both parents",
+      "no": {
+       "From poor soil": "thinks-hidden-means-impossible",
+       "The plant wanted to be different": "thinks-hidden-means-impossible"
+      },
+      "show": "Two pea plants have purple flowers. From their seeds grow three purple plants and a white one."
+     },
+     {
+      "id": "litter",
+      "a": "Each one got its own mix.",
+      "no": {
+       "They ate other food.": "thinks-food-makes-the-difference",
+       "Each took after just one of the parents.": "thinks-one-parent-gives-all"
+      },
+      "show": "Four puppies have the same mother and the same father. No two look alike."
+     },
+     {
+      "id": "duck-egg",
+      "a": "A duck that knows a hen",
+      "no": {
+       "A hen, since she warmed it": "thinks-place-decides-the-kind",
+       "Half duck, half hen": "thinks-place-decides-the-kind"
+      },
+      "show": "A hen sits on a duck egg. The young one hatches and follows her."
+     },
+     {
+      "id": "tall-pea",
+      "a": "It lacked water and room.",
+      "no": {
+       "It had short parents.": "thinks-looks-are-always-inherited",
+       "The soil turned it into another kind of pea.": "thinks-place-decides-the-kind"
+      },
+      "show": "A seed comes from tall pea plants. It grows in a tiny pot with little water, and stays small."
+     },
+     {
+      "id": "spider",
+      "a": "It was born able to do it.",
+      "no": {
+       "It has watched its mother.": "thinks-behavior-is-always-learned",
+       "It went over the plan with other young spiders.": "thinks-behavior-is-always-learned"
+      },
+      "show": "A young garden spider has never seen a web. One night it spins one."
+     },
+     {
+      "id": "snapdragon",
+      "a": "No, often one color shows.",
+      "no": {
+       "Yes, always": "thinks-traits-blend-like-paint",
+       "No, the mother's color always wins.": "thinks-one-parent-gives-all"
+      },
+      "show": "A red snapdragon and a white one make seeds together. All the young plants have pink flowers."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "coin-toss-creatures",
+   "can": "mix",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p1": "Pip: spots, round ears, long tail, blue nose",
+      "p2": "Mup: stripes, pointed ears, short tail, green nose",
+      "feat": "skin, ears, tail, nose",
+      "one": "spots or stripes",
+      "kind": "blobs"
+     },
+     {
+      "p1": "Fern One: red flowers, wavy leaves, tall, thorns",
+      "p2": "Fern Two: white flowers, smooth leaves, short, no thorns",
+      "feat": "flowers, leaves, size, thorns",
+      "one": "red or white flowers",
+      "kind": "made-up plants"
+     },
+     {
+      "p1": "Zed: six legs, big wings, yellow back, curled feelers",
+      "p2": "Zod: eight legs, tiny wings, black back, straight feelers",
+      "feat": "legs, wings, back, feelers",
+      "one": "six or eight legs",
+      "kind": "made-up bugs"
+     }
+    ]
+   },
+   "materials": "a coin | paper and pencils or crayons",
+   "setup": "draw the two parents, {kind} that nobody has ever seen: {p1} | {p2} | heads: the young one shows it like the first; tails: like the second",
+   "ask": "say: these two have young ones. toss the coin once for each of these: {feat} | draw the first young one | then toss again and draw a second and a third | ask: they have the same parents. are they the same? why not? | answer: each got its own mix; one shows {one}, and that was chance | then ask: with four tosses, how many different young ones can there be? | answer: 16 | say: real plants and animals are less simple: many instructions work on one feature, and some stay hidden",
+   "watch": [
+    {
+     "see": "says each one got another mix by chance",
+     "means": "may have the main idea",
+     "next": "ask: the young one shows nothing of the first parent's nose. did it get nothing from that parent?"
+    },
+    {
+     "see": "two young ones come out the same",
+     "means": "it can happen: one time in 16 for two in a row",
+     "next": "toss a few more | in real life there are thousands of tosses, so it hardly ever happens"
+    },
+    {
+     "see": "wants to choose instead of tossing",
+     "means": "nicer to draw what one likes",
+     "next": "say: draw one that you choose later; ask: does a real parent choose?"
+    },
+    {
+     "see": "mixes the two looks, such as spotty stripes",
+     "means": "some real traits do come out in between",
+     "next": "say: some do that too | then play it with the coin"
+    },
+    {
+     "see": "begins to talk about own family",
+     "means": "families are made in many ways",
+     "next": "listen | do not ask who looks like whom; go back to the drawing"
+    }
+   ],
+   "safety": "coin and crayon bits: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "ten-leaves-one-plant",
+   "can": "leaves",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "plant": "one clover plant, or clover growing close together",
+      "same": "three small leaves on one stalk, rounded, often with a pale mark; now and then one has four"
+     },
+     {
+      "plant": "a tree with low branches that you know, or its fallen leaves",
+      "same": "the same outline and the same pattern of veins"
+     },
+     {
+      "plant": "a houseplant with many leaves that you know is safe to touch",
+      "same": "the same shape, thickness and way of growing on the stem"
+     }
+    ]
+   },
+   "materials": "ten leaves of one plant, on the plant or fallen from it | paper and pencil",
+   "setup": "find {plant} | look at ten leaves and pull off none, or lay ten fallen ones in a row",
+   "ask": "ask: what is the same on all ten? | then: what is different? find a hole, a tear, a brown edge, a small one, a pale one | answer: the same: {same}; the differences are size, holes, color, damage | then ask: which of these things would a seed of this plant pass on? | answer: the shape, not the holes | then ask: how could you test that? | grow its seeds, or look at young plants of the same kind",
+   "watch": [
+    {
+     "see": "sorts into: from the plant's kind, and happened to this leaf",
+     "means": "may see the difference between inherited and not",
+     "next": "ask: and the size of a leaf? | both: the kind sets how big it can get; light and water do the rest"
+    },
+    {
+     "see": "says all the leaves are the same",
+     "means": "looking from far away",
+     "next": "put two side by side and look for one difference"
+    },
+    {
+     "see": "says every difference is inherited",
+     "means": "may think that all looks come from the parent",
+     "next": "ask: who made this hole?"
+    },
+    {
+     "see": "asks why leaves of one plant differ at all",
+     "means": "a good question",
+     "next": "say: they have the same instructions, but more or less light, water and hungry insects"
+    }
+   ],
+   "safety": "only plants you know are safe; no climbing plants on trunks (poison ivy, bare ones too); no berries, no mushrooms, nothing in the mouth | not beside busy roads | wash hands after"
+  },
+  {
+   "id": "put-the-idea-right",
+   "can": "friend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "idea": "the farmer dyed his sheep blue, so the lambs will be born blue",
+      "ans": "no: the dye is only on the wool; nothing in the sheep's instructions has changed",
+      "ask": "what would have to change for blue lambs? (the instructions that the parents pass on)"
+     },
+     {
+      "idea": "this kitten looks just like its mother, so its father gave it nothing",
+      "ans": "no: it got about as much from its father; much of what is passed on cannot be seen",
+      "ask": "what could it have got from him that you cannot see? (how its ears work, a color it may pass on itself)"
+     },
+     {
+      "idea": "a duckling raised by a hen turns into a chicken",
+      "ans": "no: it stays a duck, with webbed feet, and it will swim; it may still follow the hen",
+      "ask": "which part is learned here, and which is inherited? (following her is learned; the feet are inherited)"
+     },
+     {
+      "idea": "this apple is sweet, so a tree from its seed will have the same sweet apples",
+      "ans": "not sure at all: the seed also got instructions from another apple tree; growers cut a twig from the sweet tree and join it to another tree instead",
+      "ask": "why does a cut twig give the same apples? (it is a piece of the same tree, so it has the same instructions)"
+     }
+    ]
+   },
+   "materials": "nothing",
+   "setup": "read the idea aloud as if a friend had said it",
+   "ask": "say: a friend says: {idea} | ask: is that right? what would you tell your friend? | answer: {ans} | then ask: {ask}",
+   "watch": [
+    {
+     "see": "corrects it and gives a reason",
+     "means": "may know what is passed on",
+     "next": "ask your child to make up a wrong idea for you to put right"
+    },
+    {
+     "see": "agrees with the friend",
+     "means": "the idea sounds natural; many grown people held it for centuries",
+     "next": "ask: a dog has a short haircut. what about its puppies?"
+    },
+    {
+     "see": "says no, but cannot say why",
+     "means": "a start",
+     "next": "ask: what do parents pass on: the look, or the instructions for it?"
+    },
+    {
+     "see": "starts to talk about own looks or family",
+     "means": "a natural link, sometimes a tender one",
+     "next": "listen, and do not ask for more; families are made in many ways | go back to the animals"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "comparing with parents, brothers or sisters": "never: some children are adopted, have a donor, or do not know a parent",
+  "tongue rolling, earlobes, eye color, widow's peak as proof": "not simple traits; people who share all genes can differ",
+  "dominant and recessive": "a later topic",
+  "people's health, talent or behavior": "not for a game"
+ },
+ "sources": [
+  "https://learn.genetics.utah.edu/content/basics/observable/",
+  "https://www.nationalgeographic.com/animals/article/siamese-cats-genetic-mutation-colors",
+  "https://www.umass.edu/agriculture-food-environment/home-lawn-garden/fact-sheets/growing-tips-hydrangeas-color-fertilizing"
+ ]
+}

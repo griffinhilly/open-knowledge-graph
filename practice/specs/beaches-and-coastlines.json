@@ -1,0 +1,450 @@
+{
+ "topic": "beaches-and-coastlines",
+ "understand": {
+  "take_and_give": "waves wear some places away and build others up; the bits from one place feed a beach somewhere else",
+  "sand": "sand is broken rock, shell and coral; its color tells what it is made of",
+  "shapes": "cave, arch, stack: one story of waves cutting into hard rock",
+  "change": "a beach can shrink in a storm and grow back in calm weather; a coast never stays quite the same"
+ },
+ "can": {
+  "shapes": {
+   "claim": "recognize",
+   "does": "knows the names for the shapes of a coast"
+  },
+  "story": {
+   "claim": "recognize",
+   "does": "puts the story of a sea stack in order"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "finds the reason for what a beach looks like"
+  },
+  "tray": {
+   "claim": "explain",
+   "does": "predicts and explains how waves move sand"
+  },
+  "sand": {
+   "claim": "transfer",
+   "does": "uses the look of sand to say where it came from"
+  }
+ },
+ "errors": {
+  "thinks-the-coast-stands-still": {
+   "looks": "thinks a coast does not change",
+   "suggests": "change is too slow to see on one visit",
+   "next": "ask: what did last winter's storm do here? look for an old photo of the same beach"
+  },
+  "sees-only-the-taking": {
+   "looks": "thinks waves only take away",
+   "suggests": "crashing waves are easy to see, sand that settles is not",
+   "next": "ask: so where does all that sand go?"
+  },
+  "sand-has-one-source": {
+   "looks": "thinks all sand is alike or made by people",
+   "suggests": "many beaches we see are tan",
+   "next": "look at sand through a magnifying glass: how many kinds of bits are there?"
+  },
+  "names-the-wrong-cause": {
+   "looks": "picks something that has little to do with it",
+   "suggests": "may have guessed, or knows another true thing about the sea",
+   "next": "ask: what touches this rock or this sand day after day?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "the two are easily mixed up",
+   "next": "ask: what is the difference between these two? say it in one sentence each"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name that does not fit the clue",
+   "suggests": "may not know this word yet",
+   "next": "look the word up in the lesson, then make a clue for it yourself"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the three steps in backward order",
+   "suggests": "may have started from the end, or read the task the other way",
+   "next": "ask: which of these comes before the others? put a finger on it"
+  },
+  "swaps-two-steps": {
+   "looks": "two of the three steps have changed places",
+   "suggests": "may not be sure of this part yet, or tapped too fast",
+   "next": "tell the whole line in your own words, then place these three"
+  }
+ },
+ "lines": {
+  "coast-shapes": "which shape of the coast is this?",
+  "coast-shapes.sea-cave": "waves dig at a weak place in the rock until there is a hollow: a sea cave",
+  "coast-shapes.arch": "when a cave breaks through to the other side, an arch is left",
+  "coast-shapes.sea-stack": "when the roof of an arch falls, a sea stack is left standing",
+  "coast-shapes.beach": "a beach is loose sand, pebbles or shells that waves have dropped at the edge of the land",
+  "coast-shapes.sandbar": "a sandbar lies off the shore, often just under the water",
+  "coast-shapes.spit": "moving water carries sand along the shore and drops it where the land turns away: a spit grows",
+  "coast-shapes.headland": "hard rock wears away slowly, so it is left sticking out: a headland",
+  "coast-shapes.bay": "softer rock wears away faster, so the sea cuts a bay into the land",
+  "coast-shapes.cliff": "waves cut away the foot, the top breaks off, and a steep wall is left: a cliff",
+  "rock-to-pillar": "a headland of hard rock stands in the waves. put these in order",
+  "rock-to-pillar.why": "waves start at a weak place, hollow it out, break through, and the roof falls; a pillar is left, and it wears down too",
+  "coast-why.black": "what is the sand made of?",
+  "coast-why.black.why": "black sand is mostly dark volcanic rock, broken small",
+  "coast-why.fish": "what do the grains become?",
+  "coast-why.fish.why": "many white beaches in Hawaii are coral that parrotfish have ground up",
+  "coast-why.river": "why does it get thinner?",
+  "coast-why.river.why": "rivers bring much of the sand; waves go on carrying some away",
+  "coast-why.storm": "what happened?",
+  "coast-why.storm.why": "storm waves drag sand out; gentle waves can bring much of it back",
+  "coast-why.photo": "what moved?",
+  "coast-why.photo.why": "waves cut at the foot, the top falls, and the edge moves inland",
+  "coast-why.round": "why are the pebbles round?",
+  "coast-why.round.why": "corners stick out and get knocked off first",
+  "coast-why.hard": "what will it look like later?",
+  "coast-why.hard.why": "soft rock wears away faster, so the sea reaches in there",
+  "coast-why.take": "what is missing?",
+  "coast-why.take.why": "what waves take in one place, they often drop in another",
+  "coast-why.lake": "can that be a real beach?",
+  "coast-why.lake.why": "waves on a lake also drop sand and pebbles at the edge",
+  "coast-why.pink": "where did the color come from?",
+  "coast-why.pink.why": "some pink beaches get their color from the shells of tiny living things in the sea"
+ },
+ "tasks": [
+  {
+   "id": "name-that-shape",
+   "can": "shapes",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "params": {
+    "ask": "coast-shapes",
+    "pairs": [
+     {
+      "q": "a hollow that waves have worn deep into the rock",
+      "a": "sea cave",
+      "near": [
+       "arch",
+       "cliff"
+      ],
+      "w": "sea-cave"
+     },
+     {
+      "q": "a hole right through the rock, with a roof on top",
+      "a": "arch",
+      "near": [
+       "sea cave",
+       "sea stack"
+      ],
+      "w": "arch"
+     },
+     {
+      "q": "a pillar of rock that stands alone in the sea",
+      "a": "sea stack",
+      "near": [
+       "arch",
+       "headland"
+      ],
+      "w": "sea-stack"
+     },
+     {
+      "q": "a strip of sand or pebbles where land meets water",
+      "a": "beach",
+      "near": [
+       "sandbar",
+       "spit"
+      ],
+      "w": "beach"
+     },
+     {
+      "q": "a bank of sand out in the water, not joined to land",
+      "a": "sandbar",
+      "near": [
+       "spit",
+       "beach"
+      ],
+      "w": "sandbar"
+     },
+     {
+      "q": "a long finger of sand, joined to land at one end",
+      "a": "spit",
+      "near": [
+       "sandbar",
+       "headland"
+      ],
+      "w": "spit"
+     },
+     {
+      "q": "hard rock that sticks out into the sea",
+      "a": "headland",
+      "near": [
+       "bay",
+       "sea stack"
+      ],
+      "w": "headland"
+     },
+     {
+      "q": "a wide curve where the sea reaches into the land",
+      "a": "bay",
+      "near": [
+       "headland",
+       "sea cave"
+      ],
+      "w": "bay"
+     },
+     {
+      "q": "a high, steep wall of rock or soil by the sea",
+      "a": "cliff",
+      "near": [
+       "headland",
+       "beach"
+      ],
+      "w": "cliff"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "from-rock-to-pillar",
+   "can": "story",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "rock-to-pillar",
+      "steps": [
+       "Waves find a crack in the hard rock.",
+       "The sea hollows out a deep cave.",
+       "Water breaks through: now it is an arch.",
+       "The roof falls into the sea.",
+       "A pillar stands alone in the water.",
+       "Only a low stump is left."
+      ]
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "why-does-it-look-like-that",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "coast-why",
+    "items": [
+     {
+      "id": "black",
+      "show": "The sand on this beach is black. A volcano stands close by.",
+      "a": "Broken bits of dark lava rock",
+      "no": {
+       "Sand burned black by the hot sun": "names-the-wrong-cause",
+       "Ordinary sand with oil spilled on it": "sand-has-one-source"
+      }
+     },
+     {
+      "id": "fish",
+      "show": "Parrotfish bite dead coral off a reef and grind it up inside. White grains come out.",
+      "a": "Part of the white beach",
+      "no": {
+       "New coral that grows": "names-the-wrong-cause",
+       "Nothing, they melt away in sea water": "names-the-wrong-cause"
+      }
+     },
+     {
+      "id": "river",
+      "show": "A river runs from the mountains to the sea. A dam now stops its sand. The beach at the end gets thinner.",
+      "a": "No new sand comes to fill the gaps.",
+      "no": {
+       "The river drinks up the beach.": "names-the-wrong-cause",
+       "Beaches always shrink, with or without rivers.": "sees-only-the-taking"
+      }
+     },
+     {
+      "id": "storm",
+      "show": "After a winter storm the beach is narrow. In late summer it is wide again.",
+      "a": "Small waves pushed sand back.",
+      "no": {
+       "Trucks must have brought all the new sand.": "sand-has-one-source",
+       "Sand grew again, as grass does.": "names-the-wrong-cause"
+      }
+     },
+     {
+      "id": "photo",
+      "show": "In a photo from 1920 a house stands far from the cliff edge. Today the edge is beside it.",
+      "a": "The edge, as the sea cut the cliff back",
+      "no": {
+       "The house, as it slid slowly toward the sea": "thinks-the-coast-stands-still",
+       "Nothing: old photos always look different": "thinks-the-coast-stands-still"
+      }
+     },
+     {
+      "id": "round",
+      "show": "Pebbles on the beach are round. Pieces under the cliff have sharp corners.",
+      "a": "Waves roll them against one another.",
+      "no": {
+       "Round stones float in from other countries.": "names-the-wrong-cause",
+       "They were round inside the cliff already.": "thinks-the-coast-stands-still"
+      }
+     },
+     {
+      "id": "hard",
+      "show": "A coast has hard rock beside soft rock. Waves hit both, year after year.",
+      "a": "The hard rock sticks out; the soft part is a bay.",
+      "no": {
+       "The soft rock sticks out; the hard part is a bay.": "names-the-wrong-cause",
+       "A straight line, as both get the same waves.": "thinks-the-coast-stands-still"
+      }
+     },
+     {
+      "id": "take",
+      "show": "Someone says: waves only destroy the coast.",
+      "a": "They also drop sand and build beaches.",
+      "no": {
+       "They cannot really move anything heavy.": "thinks-the-coast-stands-still",
+       "They destroy it only in the summer.": "names-the-wrong-cause"
+      }
+     },
+     {
+      "id": "lake",
+      "show": "A big lake has a strip of sand at its edge. No sea is near.",
+      "a": "Yes, lakes have waves and sand too.",
+      "no": {
+       "No, only salt water can make sand.": "sand-has-one-source",
+       "Yes, but only if people built it.": "sand-has-one-source"
+      }
+     },
+     {
+      "id": "pink",
+      "show": "Under a lens, this pink sand is full of tiny pink shells.",
+      "a": "From tiny sea creatures",
+      "no": {
+       "From red evening light": "names-the-wrong-cause",
+       "From paint that washed ashore": "sand-has-one-source"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "waves-in-a-tray",
+   "can": "tray",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "change": "make small, slow waves for one minute, then big, fast ones for one minute",
+      "q": "which waves took more sand away?",
+      "r": "the big ones cut a small step into the slope and drag sand down under the water"
+     },
+     {
+      "change": "stand a row of stones in the water, a hand's width in front of one half of the sand, then make waves along the whole slope for two minutes",
+      "q": "which half kept its shape better?",
+      "r": "usually the half behind the stones: they take some of the push out of the waves"
+     },
+     {
+      "change": "press pebbles into one half of the slope, then make waves along the whole slope for two minutes",
+      "q": "which half lost more sand?",
+      "r": "usually the bare half; the pebbles hold some sand and stay behind when it goes"
+     }
+    ]
+   },
+   "materials": "a wide, flat plastic tub | clean play sand | water | a flat piece of plastic or wood to make waves | some stones | a towel",
+   "setup": "press wet sand into a slope at one end | pour in water gently until it reaches a third of the way up | do not make waves yet",
+   "ask": "ask before: what will the sand do? draw the slope from the side | {change} | usual result: {r} | ask: {q} | ask: where is the missing sand now? | most of it lies under the water, a bit further out | then ask: what would a gentle summer do here?",
+   "watch": [
+    {
+     "see": "says where the sand went, not only that it is gone",
+     "means": "may see that waves take and give",
+     "next": "ask: how could it get back up?"
+    },
+    {
+     "see": "says the sand is gone",
+     "means": "it is hard to see under cloudy water",
+     "next": "let it settle for ten minutes, then feel along the bottom"
+    },
+    {
+     "see": "the whole slope slides down at once",
+     "means": "the sand was too dry or too steep",
+     "next": "press it flatter and wetter, and start with tiny waves"
+    }
+   ],
+   "safety": "stay beside child at the water; empty every tub, bowl and cup at once after: a small child can drown even in a little water | wipe the wet floor | no soil or sand from beside old painted walls or busy roads (lead), or places cats and dogs use; wash hands after | small things: choking risk for a child under 3 or one who mouths things; count them and put them away after | no sand down the drain"
+  },
+  {
+   "id": "sand-detective",
+   "can": "sand",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "stuff": "a spoonful of sand from a beach, a river or a play box",
+      "first": "how many colors are there?",
+      "tell": "clear and tan grains are often quartz; black ones dark rock or minerals; white, flat or curved bits are often shell"
+     },
+     {
+      "stuff": "a spoonful of sand and a spoonful of garden soil, side by side",
+      "first": "which one has bits of plants in it?",
+      "tell": "soil has dark, soft bits that were once alive; washed sand is nearly all rock or shell"
+     },
+     {
+      "stuff": "sand and a small piece of sandpaper",
+      "first": "which grains have sharp corners?",
+      "tell": "grains on sandpaper are made sharp; grains that wind or waves have rolled about for long are rounder"
+     }
+    ]
+   },
+   "materials": "{stuff} | a sheet of white paper and a sheet of dark paper | a magnifying glass, indoors, away from the sun",
+   "setup": "spread it thinly, a little on each paper",
+   "ask": "ask: {first} | then ask: are the grains round or sharp? all the same size? | useful to know: {tell} | ask: what was it before it was sand? how far may it have traveled? | nobody can be sure; a good reason counts",
+   "watch": [
+    {
+     "see": "gives a reason from what can be seen",
+     "means": "uses the grains as evidence",
+     "next": "ask: what would sand look like beside a volcano?"
+    },
+    {
+     "see": "says sand was always sand",
+     "means": "a common idea",
+     "next": "rub two grains between your nails: ask what would happen after a thousand years of that"
+    },
+    {
+     "see": "sees only one color",
+     "means": "the grains are small",
+     "next": "push a few grains apart with a toothpick, on the dark paper"
+    }
+   ],
+   "safety": "magnifying glass away from the sun, also when put away: it can start a fire; never look at the sun through it | no soil or sand from beside old painted walls or busy roads (lead), or places cats and dogs use; wash hands after | small things: choking risk for a child under 3 or one who mouths things; count them and put them away after | keep sand out of eyes; no blowing"
+  }
+ ],
+ "left_out": {
+  "rock breaks, is carried, is dropped": "covered by erosion-and-weathering-basics",
+  "tides": "later topic",
+  "tsunamis": "later topic; they frighten and need their own page"
+ },
+ "sources": [
+  "https://oceanservice.noaa.gov/facts/sand.html",
+  "https://serc.carleton.edu/NAGTWorkshops/intro/misconception_list.html",
+  "https://oceantoday.noaa.gov/ripcurrentfeature/",
+  "https://hmcoastguard.uk/coast",
+  "https://hmcoastguard.uk/news/sand-safety-when-digging-down-risks-deep-trouble",
+  "https://www.weather.gov/ilm/ripcurrents",
+  "https://www.northyorks.gov.uk/leisure-tourism-and-culture/beaches/beach-and-cliff-safety",
+  "https://www.nps.gov/caha/planyourvisit/safety.htm (summary only)"
+ ]
+}

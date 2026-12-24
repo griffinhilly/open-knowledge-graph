@@ -1,0 +1,203 @@
+{
+ "title": "Sorting by a rule",
+ "intro": "Your child is learning that a group has a rule, something every thing in it shares, and that the rule stays the same to the last thing. The same things can be sorted in more than one way, and with two rules one thing can belong to both.",
+ "errors": {
+  "ignores-the-clue": {
+   "means": "Your child may be picking what looks nice, or may have lost the clue.",
+   "next": "Say the clue again, and touch each corner or side of one shape."
+  },
+  "usual-look-only": {
+   "means": "Your child may be looking for the usual picture of a shape, and leaving out a turned, slanted or less common one, such as an oval or a shape with five sides.",
+   "next": "Go around a paper shape with a finger and check it against the clue. Then turn it and ask, \"Does the clue still fit?\""
+  },
+  "missed-a-plain-one": {
+   "means": "Your child may have stopped looking too soon.",
+   "next": "Go through the shapes one by one with a finger."
+  },
+  "follows-the-other-feature": {
+   "means": "Your child may be matching the first likeness they see, such as shape when the groups go by color, and missing what the whole group shares.",
+   "next": "Take one group at a time and ask what is the same about all of them. Then look at the new piece."
+  },
+  "rule-not-found": {
+   "means": "Your child may not see yet what each group shares, or may be guessing.",
+   "next": "Sort real things together first and say the rule aloud."
+  }
+ },
+ "tasks": {
+  "you-choose-the-rule": {
+   "title": "You choose the rule",
+   "materials": "{things}, and two or three bowls, boxes or spots on the floor.",
+   "setup": "Put everything in one pile. Do not name a color, size or kind.",
+   "say": "\"Put the ones together that go together.\" Wait to the end. Then, \"Tell me about this group. How did you choose?\" Any rule your child keeps to is right.",
+   "watch": [
+    {
+     "see": "Keeps one rule and tells it.",
+     "means": "Your child may be sorting on purpose.",
+     "next": "Add one odd thing and ask where it goes."
+    },
+    {
+     "see": "Keeps one rule and cannot say it.",
+     "means": "The rule is there. The words come later.",
+     "next": "Offer one: \"I see all the big ones here. Is that it?\""
+    },
+    {
+     "see": "Changes the rule partway.",
+     "means": "Your child may be matching each thing to the last one.",
+     "next": "Use fewer things, and say the rule each time one goes down."
+    },
+    {
+     "see": "Puts together pairs that are used together, such as a spoon with a cup.",
+     "means": "It is a sensible link.",
+     "next": "Ask what is the same about these two."
+    },
+    {
+     "see": "Makes a picture or a tower.",
+     "means": "Your child is playing with the things.",
+     "next": "Enjoy it, and ask again another day."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "about ten leaves you know are safe, of different shapes and sizes; wash hands after": "about ten leaves of different shapes and sizes, only from plants you know are safe (no berries or mushrooms, nothing in the mouth, wash hands after)"
+   }
+  },
+  "now-another-way": {
+   "title": "Now sort another way",
+   "materials": "{things}, and two sheets of paper.",
+   "setup": "Put everything in one pile. Start with a sheet for {a1} and a sheet for {a2}. Sort it all together by {one}, then mix it up again.",
+   "say": "\"Can you sort them a new way, not by {one}?\" Wait. If your child is stuck, put down three to start: {start}. Then ask, \"What is the rule now?\" One new way is by {two}.",
+   "watch": [
+    {
+     "see": "Finds a new rule and keeps to it.",
+     "means": "Your child may see that things can be sorted by more than one thing about them.",
+     "next": "Ask, \"Is there a third way?\" One more is by both at once, in four groups."
+    },
+    {
+     "see": "Goes back to {one}.",
+     "means": "The first rule is sticky. This is very common at three and four.",
+     "next": "Start the new groups yourself and let your child go on."
+    },
+    {
+     "see": "Says it is already done.",
+     "means": "Your child may think there is one right way.",
+     "next": "Say, \"That way was right, and there are others.\""
+    },
+    {
+     "see": "Starts the new way and slips back.",
+     "means": "Holding a new rule is hard.",
+     "next": "Say the new rule before each one."
+    }
+   ],
+   "safety": "Paper pieces are not for a child who mouths things. You do the cutting.",
+   "values": {
+    "plain or patterned": "whether it is plain or patterned",
+    "number of dots": "the number of dots"
+   }
+  },
+  "toy-made-a-slip": {
+   "title": "Toy made a slip",
+   "materials": "{all}, two sheets of paper, and a sock or soft toy to be Toy.",
+   "setup": "Use one sheet for each group. Put Toy's groups down: {g1} on one, and {g2} on the other.",
+   "say": "Toy says, \"I sorted them by a rule, and I made one slip.\" Ask, \"Which one is in the wrong place? How do you know?\" Your child moves it and tells Toy the rule. The answer is {ans}.",
+   "watch": [
+    {
+     "see": "Finds it and tells the rule.",
+     "means": "Your child may be testing each thing against the rule.",
+     "next": "Let your child make a slip for you to find."
+    },
+    {
+     "see": "Finds it and says only that it does not go there.",
+     "means": "Your child sees it. The rule is harder to say.",
+     "next": "Ask what all the others in that group are."
+    },
+    {
+     "see": "Moves something else and gives a reason.",
+     "means": "Your child may have found a rule of their own. Listen to it.",
+     "next": "Ask, \"Does your rule fit all of them?\""
+    },
+    {
+     "see": "Sorts them all again.",
+     "means": "Your child may find that easier than hunting.",
+     "next": "That is fine. Ask what Toy had wrong."
+    }
+   ],
+   "safety": "Use nothing small enough to swallow, and nothing that breaks.",
+   "values": {
+    "the spoon; things to wear, things for eating and drinking": "the spoon. One group is things to wear, the other things for eating and drinking",
+    "the block; soft things, hard things": "the block. One group is soft things, the other hard things",
+    "the cereal box; things that roll, things that do not": "the cereal box. One group is things that roll, the other things that do not"
+   }
+  },
+  "what-is-my-rule": {
+   "title": "What is my rule?",
+   "materials": "{all}, and two bowls or boxes, one for yes and one for no.",
+   "setup": "Keep the rule secret. Put these in, saying only \"yes\" or \"no\". Yes: {yes}. No: {no}.",
+   "say": "Hold up {test}. \"Yes or no? Why?\" It goes in yes. Then, \"What is my rule?\" The rule is that {rule}. Another rule is right too, if it fits everything in both bowls.",
+   "watch": [
+    {
+     "see": "Puts it in yes and tells a rule that fits everything.",
+     "means": "Your child may be testing an idea against all of them.",
+     "next": "Let your child have a secret rule for you."
+    },
+    {
+     "see": "Puts it in yes and tells a rule that fits only some.",
+     "means": "It is a good start.",
+     "next": "Hold up one that breaks it and ask, \"Does your rule fit this one?\""
+    },
+    {
+     "see": "Looks only at the yes bowl.",
+     "means": "The no bowl is easy to forget.",
+     "next": "Ask why the things in the no bowl are not in yes."
+    },
+    {
+     "see": "Says yes and gives no reason.",
+     "means": "It may be luck: one try in two comes out right that way.",
+     "next": "Try two more things of your own choosing."
+    }
+   ],
+   "safety": "Use nothing small enough to swallow, sharp or breakable.",
+   "values": {
+    "soft": "the things are soft",
+    "made of paper": "the things are made of paper",
+    "can be filled with water": "the things can be filled with water"
+   }
+  },
+  "fits-both": {
+   "title": "Fits both rules",
+   "materials": "{all}, and two big rings on the floor, laid out with scarves. Or draw them on paper, with a second sheet ready that has two overlapping rings.",
+   "setup": "Put the rings side by side, not touching. One ring is for {r1}, the other for {r2}. Put in {o1} and {o2}.",
+   "say": "Hold up {both}. \"Where does this go?\" Let your child try. If they say both, ask, \"How can it be in both?\" Slide the scarf rings so they overlap, or move the things to the sheet with overlapping rings. The middle is for both. Then ask, \"Where does {none} go?\" The answer is {both} in the middle and {none} outside.",
+   "watch": [
+    {
+     "see": "Wants it in both, or puts it across the two.",
+     "means": "Your child may see that one thing can fit two rules.",
+     "next": "Find another thing for the middle."
+    },
+    {
+     "see": "Puts it in one ring and gives a good reason.",
+     "means": "That is true for that ring.",
+     "next": "Ask, \"Is it also one of these?\""
+    },
+    {
+     "see": "Puts {none} in a ring to be kind.",
+     "means": "Your child may not like leaving things out.",
+     "next": "Ask whether it fits the rule. Then give it its own place outside."
+    },
+    {
+     "see": "Moves the things about and forgets the rules.",
+     "means": "Two rules are a lot.",
+     "next": "Use one ring only: in or out."
+    }
+   ],
+   "safety": "Keep scarves flat on the floor, never around a neck, and put them away after. Use nothing small enough to swallow, and nothing that breaks."
+  },
+  "fits-the-clue": {
+   "title": "Fits the clue",
+   "about": "Your child hears a clue about corners or sides and taps every shape that fits, whatever its size or turn."
+  },
+  "which-group": {
+   "title": "Which group?",
+   "about": "Two groups are sorted by color or by shape, and your child works out the rule to say where a new piece belongs."
+  }
+ }
+}

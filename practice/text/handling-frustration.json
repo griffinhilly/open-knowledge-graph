@@ -1,0 +1,216 @@
+{
+ "title": "Handling frustration",
+ "intro": "Frustration comes when your child wants to do something and it will not work. The feeling is okay, and your child can learn to change one thing, take a break, ask for a bit of help or stop for today.",
+ "errors": {},
+ "tasks": {
+  "boss-the-stuck-toy": {
+   "title": "Boss the stuck toy",
+   "materials": "A sock on your hand as Toy. Also {need}.",
+   "setup": "Toy tries to {job}. Here is what goes wrong: {wrong}. Toy does just the same three times and groans, \"It will not work.\"",
+   "say": "Say, \"Toy is stuck, and it does not know what to do. You tell it.\" Toy does exactly what your child says, and no more. What works: {fix}.",
+   "watch": [
+    {
+     "see": "Tells or shows Toy another way.",
+     "means": "Your child may know that doing it differently can help.",
+     "next": "Have Toy say, \"I thought I was bad at it.\" Ask, \"What would you tell Toy?\""
+    },
+    {
+     "see": "Says, \"Try again.\"",
+     "means": "This is a common first idea.",
+     "next": "Toy tries the same way again, with the same result. Ask, \"What could Toy do another way?\""
+    },
+    {
+     "see": "Does it for Toy.",
+     "means": "It is quicker to do than to say.",
+     "next": "Say, \"Toy wants to do it itself. What should it move?\""
+    },
+    {
+     "see": "Laughs and wants Toy to get stuck again.",
+     "means": "Being stuck is funny when it is not you.",
+     "next": "Do it again. Then swap, and your child plays Toy."
+    }
+   ],
+   "safety": "Use plastic, not glass. Use things too big to swallow."
+  },
+  "change-one-thing": {
+   "title": "Change one thing",
+   "materials": "You need {need}.",
+   "setup": "Try it yourself first. The first way should not work well, and a change should make it work. Show your child the job: {job}, {how}.",
+   "say": "Ask your child to try it that way two times. Then ask, \"Hm, what could we change? Only one thing.\" Ask your child to bet: \"Will it work now?\" Try it. One change that works: {fix}. Other changes that work are just as right. Give an idea only when your child asks or has run out of ideas.",
+   "watch": [
+    {
+     "see": "Changes something and looks at what happens.",
+     "means": "Your child may use a miss to find the next idea.",
+     "next": "Ask, \"What did you change? What did that do?\""
+    },
+    {
+     "see": "Tries the same way again, harder.",
+     "means": "This is common, and it sometimes even works.",
+     "next": "Say, \"You tried it that way. What else could be different: the place, the thing, or how you hold it?\""
+    },
+    {
+     "see": "Hands it to you.",
+     "means": "Your child wants help, and that is one of the ways.",
+     "next": "Ask, \"Which bit shall I do?\" Do only that."
+    },
+    {
+     "see": "Gets cross, or walks off.",
+     "means": "It may be enough for now, or not a fun job.",
+     "next": "Say, \"That was a fiddly one. Leave it there.\" Your child may come back or not."
+    },
+    {
+     "see": "It works the first way.",
+     "means": "Your child got there at once.",
+     "next": "Make it a little harder: one more block, or a bit further away."
+    }
+   ],
+   "safety": "The couch or chair must not tip, and nobody crawls under it. Sit or stand clear when a tower falls. Use things too big to swallow."
+  },
+  "only-the-tricky-bit": {
+   "title": "Only the tricky bit",
+   "materials": "You need {need}.",
+   "setup": "Choose a real job your child wants to do and can nearly manage. Leave plenty of time.",
+   "say": "Let your child begin. When your child is stuck, count ten slow breaths before you speak, sooner if your child is upset. Ask, \"Which bit is the tricky one? Show me.\" Do only that bit, such as this: {bit}. Give it back and say, \"Now you.\" Your child makes the last move, such as this: {last}.",
+   "watch": [
+    {
+     "see": "Shows the bit and goes on alone after it.",
+     "means": "Your child may know where help is needed.",
+     "next": "Next time, wait and see if your child asks for just that bit."
+    },
+    {
+     "see": "Says, \"You do it.\"",
+     "means": "Your child may be tired, or may not see the separate bits.",
+     "next": "Do more this time, slowly, and leave your child the very last move."
+    },
+    {
+     "see": "Pushes your hand away.",
+     "means": "Your child wants to do it alone.",
+     "next": "Put your hands in your lap and say, \"I am here.\""
+    },
+    {
+     "see": "Is upset.",
+     "means": "The job is too hard for today.",
+     "next": "Do it together or finish it kindly, with no lesson. Try an easier job another day."
+    }
+   ],
+   "safety": "Keep no score and no clock. Skip this when you are in a hurry. Buttons, puzzle pieces and small things in a jar are a choking risk for a child under 3 or one who mouths things. Put something big in the jar."
+  },
+  "what-pip-thinks": {
+   "title": "What would you tell Pip",
+   "materials": "A toy to be Pip. Also {need}.",
+   "setup": "Act out what happens: {event}. Say that Pip thinks, \"{thought}.\"",
+   "say": "Ask, \"What would you tell Pip?\" Let your child tell Pip. One answer is this: {answer}. Then ask, \"What could Pip do now?\" Going on, changing something, asking, taking a break and stopping are all right.",
+   "watch": [
+    {
+     "see": "Tells Pip something kind or gives an idea.",
+     "means": "Your child may know that being stuck is not the end.",
+     "next": "Let Pip do it and say how it went."
+    },
+    {
+     "see": "Agrees with Pip.",
+     "means": "Your child may think the same about themselves.",
+     "next": "Say, \"Many people think that.\" Tell about a time you were stuck."
+    },
+    {
+     "see": "Says Pip has to try again.",
+     "means": "Your child may have heard that one must never stop.",
+     "next": "Ask, \"And if Pip is very tired?\""
+    },
+    {
+     "see": "Fixes it for Pip.",
+     "means": "Your child wants it to be all right.",
+     "next": "Say, \"Pip is glad. What can Pip do next time?\""
+    }
+   ],
+   "safety": "Use things too big to swallow. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "I am bad at this, and I always will be": "I am bad at this, and I always will be",
+    "if somebody helps me, it does not count": "If somebody helps me, it does not count"
+   }
+  },
+  "i-am-stuck-too": {
+   "title": "I am stuck too",
+   "materials": "Nothing, or the thing you are stuck with.",
+   "setup": "Use a small, true moment when something does not work for you, such as this: \"{mine}.\" Your child is near and does not have to watch.",
+   "say": "Say aloud, \"{mine}. That annoys me.\" Then say what you will do, \"{way},\" and do it. Say how it came out, also if it still does not work. Do not add, \"So you see, never give up.\"",
+   "watch": [
+    {
+     "see": "Comes to look or gives you a tip.",
+     "means": "Your child is taking an interest.",
+     "next": "Try the tip and say what it did."
+    },
+    {
+     "see": "Wants to fix it for you.",
+     "means": "Your child likes to help.",
+     "next": "Let your child, or give them a part of it."
+    },
+    {
+     "see": "Looks worried.",
+     "means": "Your crossness may seem big.",
+     "next": "Say, \"I am a bit annoyed with the thing, not with you.\""
+    },
+    {
+     "see": "Takes no notice.",
+     "means": "Your child may have heard it all the same.",
+     "next": "Go on with your day."
+    }
+   ],
+   "safety": "Use small troubles only. No throwing or banging. Do not make your child your helper with grown-up worries.",
+   "values": {
+    "this shelf will not go together": "This shelf will not go together"
+   }
+  },
+  "hint-help-break-or-stop": {
+   "title": "Hint, help, break, stop",
+   "materials": "Yourself.",
+   "setup": "Your child is stuck and getting cross. First check for hunger, tiredness or too much noise. If things fly, stop the throwing hand and move hard things away.",
+   "say": "Say, \"{see}.\" Wait. Then ask once, \"Do you want a hint, some help, a break, or to stop for today?\" With a very upset child, offer only two, or none, and stay near. Do what your child chose. Here is one way: {after}.",
+   "watch": [
+    {
+     "see": "Chooses one.",
+     "means": "Your child can tell what is needed today.",
+     "next": "Do just that and no more."
+    },
+    {
+     "see": "Shouts, \"Leave me alone.\"",
+     "means": "Your child wants room.",
+     "next": "Say, \"I am over here.\" Stay where your child can see you."
+    },
+    {
+     "see": "Throws or hits.",
+     "means": "It is too much just now.",
+     "next": "Say, \"I will not let you throw that.\" Put it aside, and talk later in one sentence."
+    },
+    {
+     "see": "Stops and never comes back to it.",
+     "means": "The job may have been too hard or not interesting.",
+     "next": "No reminder is needed. Offer an easier one some day."
+    },
+    {
+     "see": "Gets stuck and cross with nearly everything, or it stops your child from playing, eating or getting dressed most days.",
+     "means": "It is worth a word with someone who knows children's health.",
+     "next": "Talk to your child's doctor."
+    },
+    {
+     "see": "Is upset very often, or for very long.",
+     "means": "It is worth a word with someone who knows children's health.",
+     "next": "Talk to your child's doctor."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "No score, and no prize for going on. Never hold, shake or shut in a child for being cross. Do not laugh or film.",
+   "values": {
+    "that keeps falling down, and you want it to stay": "That keeps falling down, and you want it to stay",
+    "you worked on that for a long time": "You worked on that for a long time",
+    "that is a fiddly one": "That is a fiddly one",
+    "a break: put the job on a tray, so that nobody clears it away": "for a break, put the job on a tray so that nobody clears it away",
+    "a hint: one sentence, then hands in your lap": "for a hint, say one sentence and then put your hands in your lap",
+    "stopping: say, fine, that is enough for today": "for stopping, say, \"Fine, that is enough for today\""
+   }
+  }
+ }
+}

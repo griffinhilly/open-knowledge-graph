@@ -1,0 +1,520 @@
+{
+ "topic": "planets-in-our-solar-system",
+ "understand": {
+  "eight": "eight planets go around the sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune",
+  "kinds": "four small rocky ones near the sun; four giants farther out with no hard ground to stand on",
+  "far": "the gaps are huge, and grow with distance",
+  "pluto": "Pluto is a dwarf planet since 2006 | not lost, only sorted anew",
+  "sun": "the sun is a star, not a planet"
+ },
+ "can": {
+  "order": {
+   "claim": "recognize",
+   "does": "puts planets in order from the sun"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "sorts rocky planets, giants and things that are not one of the eight"
+  },
+  "facts": {
+   "claim": "recognize",
+   "does": "knows one sure thing about each planet"
+  },
+  "gaps": {
+   "claim": "produce",
+   "does": "builds the distances to scale and is surprised by them"
+  },
+  "size": {
+   "claim": "produce",
+   "does": "draws a planet to the right size beside Earth"
+  },
+  "visit": {
+   "claim": "transfer",
+   "does": "uses facts about a planet to say what a visitor would meet"
+  }
+ },
+ "errors": {
+  "starts-at-the-end": {
+   "looks": "puts the three steps in backward order",
+   "suggests": "may have started from the end, or read the task the other way",
+   "next": "ask: which of these comes before the others? put a finger on it"
+  },
+  "swaps-two-steps": {
+   "looks": "two of the three steps have changed places",
+   "suggests": "may not be sure of this part yet, or tapped too fast",
+   "next": "tell the whole line in your own words, then place these three"
+  },
+  "mixes-rocky-and-giant": {
+   "looks": "mixes up a rocky planet and a giant",
+   "suggests": "may not know this planet well, or may go by its place in the row",
+   "next": "ask: is it one of the first four from the sun, or one of the last four?"
+  },
+  "counts-it-as-a-planet": {
+   "looks": "puts the moon, the sun or a small world with the planets",
+   "suggests": "may think that everything round in space is a planet",
+   "next": "ask: does it go around the sun itself? is it one of the eight?"
+  },
+  "leaves-a-planet-out": {
+   "looks": "says that one of the eight is not a planet",
+   "suggests": "may not know the name, or thinks Earth is something else",
+   "next": "count the eight on your fingers together"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two names that belong together",
+   "next": "say both names and what is different about them | then play again"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name that does not fit the clue",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "read the clue again | look the word up in the lesson together"
+  }
+ },
+ "lines": {
+  "inner-seven": "which is closest to the sun? put these in order, the closest one before the others",
+  "inner-seven.why": "from the sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune",
+  "outer-seven": "which is closest to the sun? put these in order, the closest one before the others",
+  "outer-seven.why": "from the sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune",
+  "planet-kind": "which kind is it?",
+  "planet-kind.rocky": "a rocky planet: one of the four near the sun, with hard ground",
+  "planet-kind.giant": "a giant planet: one of the four far from the sun, much bigger than Earth, with no hard ground to stand on",
+  "planet-kind.none": "not one of the eight planets: it is a star, a moon, a dwarf planet or a comet",
+  "planet-facts": "which planet fits the clue?",
+  "planet-facts.why": "each planet has something that no other planet has",
+  "planet-kind.sun": "not a planet: the sun is a star",
+  "planet-kind.moon": "not a planet: the moon goes around Earth",
+  "planet-kind.pluto": "not one of the eight: Pluto is a dwarf planet",
+  "planet-kind.comet": "not a planet: a comet is a lump of ice and dust that goes around the sun"
+ },
+ "tasks": [
+  {
+   "id": "planets-in-order",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "inner-seven",
+      "steps": [
+       "Mercury",
+       "Venus",
+       "Earth",
+       "Mars",
+       "Jupiter",
+       "Saturn",
+       "Uranus"
+      ]
+     },
+     {
+      "id": "outer-seven",
+      "steps": [
+       "Venus",
+       "Earth",
+       "Mars",
+       "Jupiter",
+       "Saturn",
+       "Uranus",
+       "Neptune"
+      ]
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "rocky-giant-or-neither",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "planet-kind",
+    "groups": {
+     "rocky": "rocky planet",
+     "giant": "giant planet",
+     "none": "not one of the eight planets"
+    },
+    "items": [
+     {
+      "t": "Mercury",
+      "g": "rocky",
+      "e": {
+       "giant": "mixes-rocky-and-giant",
+       "none": "leaves-a-planet-out"
+      }
+     },
+     {
+      "t": "Venus",
+      "g": "rocky",
+      "e": {
+       "giant": "mixes-rocky-and-giant",
+       "none": "leaves-a-planet-out"
+      }
+     },
+     {
+      "t": "Earth",
+      "g": "rocky",
+      "e": {
+       "giant": "mixes-rocky-and-giant",
+       "none": "leaves-a-planet-out"
+      }
+     },
+     {
+      "t": "Mars",
+      "g": "rocky",
+      "e": {
+       "giant": "mixes-rocky-and-giant",
+       "none": "leaves-a-planet-out"
+      }
+     },
+     {
+      "t": "Jupiter",
+      "g": "giant",
+      "e": {
+       "rocky": "mixes-rocky-and-giant",
+       "none": "leaves-a-planet-out"
+      }
+     },
+     {
+      "t": "Saturn",
+      "g": "giant",
+      "e": {
+       "rocky": "mixes-rocky-and-giant",
+       "none": "leaves-a-planet-out"
+      }
+     },
+     {
+      "t": "Uranus",
+      "g": "giant",
+      "e": {
+       "rocky": "mixes-rocky-and-giant",
+       "none": "leaves-a-planet-out"
+      }
+     },
+     {
+      "t": "Neptune",
+      "g": "giant",
+      "e": {
+       "rocky": "mixes-rocky-and-giant",
+       "none": "leaves-a-planet-out"
+      }
+     },
+     {
+      "t": "the sun",
+      "g": "none",
+      "e": {
+       "rocky": "counts-it-as-a-planet",
+       "giant": "counts-it-as-a-planet"
+      },
+      "w": "sun"
+     },
+     {
+      "t": "the moon",
+      "g": "none",
+      "e": {
+       "rocky": "counts-it-as-a-planet",
+       "giant": "counts-it-as-a-planet"
+      },
+      "w": "moon"
+     },
+     {
+      "t": "Pluto",
+      "g": "none",
+      "e": {
+       "rocky": "counts-it-as-a-planet",
+       "giant": "counts-it-as-a-planet"
+      },
+      "w": "pluto"
+     },
+     {
+      "t": "a comet",
+      "g": "none",
+      "e": {
+       "rocky": "counts-it-as-a-planet",
+       "giant": "counts-it-as-a-planet"
+      },
+      "w": "comet"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "which-planet-is-it",
+   "can": "facts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "planet-facts",
+    "pairs": [
+     {
+      "q": "the smallest planet, and the closest to the sun",
+      "a": "Mercury",
+      "near": [
+       "Venus",
+       "Mars"
+      ]
+     },
+     {
+      "q": "the hottest planet, under a thick blanket of air",
+      "a": "Venus",
+      "near": [
+       "Mercury",
+       "Mars"
+      ]
+     },
+     {
+      "q": "the only planet where we know that things live",
+      "a": "Earth",
+      "near": [
+       "Mars",
+       "Venus"
+      ]
+     },
+     {
+      "q": "a small planet with rusty red ground",
+      "a": "Mars",
+      "near": [
+       "Mercury",
+       "Venus"
+      ]
+     },
+     {
+      "q": "the biggest planet of all",
+      "a": "Jupiter",
+      "near": [
+       "Saturn",
+       "Neptune"
+      ]
+     },
+     {
+      "q": "the giant with the widest, brightest rings",
+      "a": "Saturn",
+      "near": [
+       "Jupiter",
+       "Uranus"
+      ]
+     },
+     {
+      "q": "the giant that spins lying on its side",
+      "a": "Uranus",
+      "near": [
+       "Neptune",
+       "Saturn"
+      ]
+     },
+     {
+      "q": "the planet farthest from the sun",
+      "a": "Neptune",
+      "near": [
+       "Uranus",
+       "Saturn"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "pace-the-planets",
+   "can": "gaps",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "a strip of paper at least 30 centimeters long, and a ruler",
+      "unit": "1 centimeter",
+      "small": "even Jupiter would be too small to see without a microscope",
+      "safe": "put the strip on a table or the floor",
+      "marks": "a sharp pencil: a dot for each planet, with its first letters beside it (Me, V, E, Ma, J, S, U, N)"
+     },
+     {
+      "need": "a hallway, a yard or a quiet path, about 30 shoe lengths long",
+      "unit": "one shoe length, heel to toe",
+      "small": "even Jupiter would be about as small as a grain of fine sand",
+      "safe": "stay away from cars and bikes",
+      "marks": "eight scraps of paper with the names of the planets; outdoors a small stone on each"
+     }
+    ]
+   },
+   "materials": "{need} | {marks} | a marker for the sun",
+   "setup": "{safe} | mark the sun at one end | agree: from the sun to Earth is {unit}",
+   "ask": "ask: where does Jupiter go, then? and Neptune, the last one? put your guesses down before we measure | then mark them by this table, counted from the sun: Mercury less than half, Venus a bit less than 1, Earth 1, Mars 1 and a half, Jupiter 5, Saturn 9 and a half, Uranus 19, Neptune 30 | one step in the table is {unit} | ask: what surprises you? why do books not draw it like this?",
+   "watch": [
+    {
+     "see": "sees that the first four crowd together and the rest are far apart",
+     "means": "may have a true picture of the gaps",
+     "next": "ask: Neptune takes 165 years for one trip around the sun; Earth takes one. why so much longer?"
+    },
+    {
+     "see": "spaces them all the same",
+     "means": "that is how most pictures show them",
+     "next": "measure one more: from Saturn to Uranus alone is as far as from the sun to Saturn"
+    },
+    {
+     "see": "asks where Pluto goes",
+     "means": "a good question",
+     "next": "it is a dwarf planet, about 40 steps out on average"
+    },
+    {
+     "see": "asks how big the planets should be",
+     "means": "at this size {small}",
+     "next": "keep the names on paper; size has its own card"
+    }
+   ],
+   "safety": "outdoors: away from cars and bikes | indoors: nothing on the stairs"
+  },
+  {
+   "id": "draw-it-beside-earth",
+   "can": "size",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sheet": "a sheet of newspaper",
+      "planet": "Jupiter",
+      "answer": "about 22 centimeters, 11 Earths side by side",
+      "more": "if Jupiter were hollow, more than a thousand Earths would go in",
+      "across": "11"
+     },
+     {
+      "sheet": "a sheet of newspaper",
+      "planet": "Saturn, without its rings",
+      "answer": "about 19 centimeters, 9 Earths side by side and a bit more",
+      "more": "the main bright rings reach out to more than twice that width",
+      "across": "9 and a bit"
+     },
+     {
+      "sheet": "a sheet of plain paper",
+      "planet": "Neptune",
+      "answer": "about 8 centimeters, nearly 4 Earths side by side",
+      "more": "Uranus is almost the same size",
+      "across": "nearly 4"
+     },
+     {
+      "sheet": "a sheet of plain paper",
+      "planet": "Mars",
+      "answer": "about 1 centimeter, half as wide as Earth",
+      "more": "Mercury is smaller still",
+      "across": "not even one; about two of Mars fit side by side across Earth"
+     }
+    ]
+   },
+   "materials": "{sheet} | a pencil | a ruler | a coin or a cap about 2 centimeters wide",
+   "setup": "draw round the coin or cap: that is Earth, 2 centimeters wide",
+   "ask": "ask: how wide is {planet}, if Earth is this big? draw your guess | then measure: {answer} | ask: what did you expect? | {more}",
+   "watch": [
+    {
+     "see": "the guess is close",
+     "means": "has a feeling for the sizes",
+     "next": "ask: is a planet twice as wide also only twice as big inside? | answer: no, much more"
+    },
+    {
+     "see": "draws {planet} nearly the same size as Earth",
+     "means": "most pictures show them that way, to fit the page",
+     "next": "put a finger on each: how many Earths fit side by side across it? | {across}"
+    },
+    {
+     "see": "asks about the sun",
+     "means": "the best question of all",
+     "next": "the sun would be more than 2 meters wide, taller than a door"
+    },
+    {
+     "see": "a circle is hard to draw",
+     "means": "that is about hands, not planets",
+     "next": "mark only the width with a line"
+    }
+   ],
+   "safety": "small caps and coins: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "a-day-out-on-a-planet",
+   "can": "visit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "planet": "Venus",
+      "facts": "about 465 degrees Celsius (about 870 Fahrenheit), hotter than a kitchen oven; very thick air that presses hard; clouds of acid; hard ground"
+     },
+     {
+      "planet": "Mars",
+      "facts": "very cold most of the time; thin air that we cannot breathe; hard, rusty ground and dust storms; things weigh a bit more than a third of what they weigh on Earth"
+     },
+     {
+      "planet": "Jupiter",
+      "facts": "no ground to land on, only gas that gets thicker and hotter as you sink; huge storms; strong radiation"
+     },
+     {
+      "planet": "Neptune",
+      "facts": "no ground to land on; very cold clouds; the fastest winds of all the planets; sunlight about 900 times weaker than on Earth"
+     }
+    ]
+   },
+   "materials": "paper and pencil | the lesson, or a book or a web page of a space agency to look things up",
+   "setup": "choose the planet: {planet}",
+   "ask": "say: we want to land on {planet} and stay for a day | ask: what would happen to us? what would we need? what could no suit help with? | look up what you do not know | useful facts: {facts} | then child writes or tells a short travel warning",
+   "watch": [
+    {
+     "see": "uses facts about the place, each with what it would do to a visitor",
+     "means": "can use what they know in a new place",
+     "next": "ask: how do we know that, if nobody has been there?"
+    },
+    {
+     "see": "lists facts and stops",
+     "means": "a good start",
+     "next": "choose one and ask: so what would you feel?"
+    },
+    {
+     "see": "tells of aliens or an adventure",
+     "means": "fun, and a story is fine",
+     "next": "ask: which parts of your story do we know are true?"
+    },
+    {
+     "see": "says we could breathe there",
+     "means": "natural, since we have never needed to think about air",
+     "next": "ask: which planet has air that we can breathe? | answer: only Earth"
+    }
+   ],
+   "safety": "a parent helps with the search on the internet"
+  }
+ ],
+ "left_out": {
+  "moons of other planets": "their number changes as new ones are found",
+  "why Pluto was sorted anew": "in the lesson; the full rule is hard",
+  "mnemonic sentence for the order": "in the lesson",
+  "how gravity keeps planets on their way": "later topic"
+ },
+ "sources": [
+  "https://science.nasa.gov/solar-system/planets/",
+  "https://science.nasa.gov/venus/venus-facts/",
+  "https://science.nasa.gov/jupiter/jupiter-facts/",
+  "https://science.nasa.gov/uranus/facts/",
+  "https://science.nasa.gov/neptune/facts/",
+  "https://science.nasa.gov/mercury/facts/"
+ ]
+}

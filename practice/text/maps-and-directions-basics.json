@@ -1,0 +1,238 @@
+{
+ "title": "Maps and directions",
+ "intro": "A map is drawn as if seen from straight above, and it keeps only what is needed. Your child is learning that north, south, east and west stay where they are when you turn, while left and right turn with you.",
+ "errors": {
+  "side-view": {
+   "means": "We see things from the side all day.",
+   "next": "Stand up and look straight down on a cup."
+  },
+  "swaps-east-west": {
+   "means": "The two are easily mixed up.",
+   "next": "Facing north, east is at your right hand. On a north-up map, W and E stand as in the word WE."
+  },
+  "swaps-north-south": {
+   "means": "Your child may have turned the wrong way in their mind.",
+   "next": "Draw the cross with N, E, S, W."
+  },
+  "turns-the-other-way": {
+   "means": "Left and right are still slow.",
+   "next": "Stand up and do it with your body."
+  },
+  "thinks-north-moves": {
+   "means": "Left and right do turn with us.",
+   "next": "Put a sheet with N on the wall, and turn in front of it."
+  },
+  "looks-from-the-wrong-place": {
+   "means": "The question names two places.",
+   "next": "Put your finger on the place after the word 'from'."
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "does-not-use-the-text": {
+   "means": "Your child may be guessing.",
+   "next": "Draw the places on paper while your child listens."
+  },
+  "stops-after-one-turn": {
+   "means": "Your child may have lost the second turn, or turned the wrong way.",
+   "next": "Do both turns with your body, one after the other."
+  },
+  "one-way-up": {
+   "means": "Maps on the wall hang one way.",
+   "next": "Lay the map on the floor and turn it until it fits the room."
+  },
+  "sign-is-a-picture": {
+   "means": "Many signs look a little like the thing.",
+   "next": "Ask, \"What does the key say?\""
+  },
+  "map-is-always-right": {
+   "means": "Printed things look certain.",
+   "next": "Ask, \"When was it made?\""
+  }
+ },
+ "tasks": {
+  "from-above-or-from-the-side": {
+   "title": "Above or side?",
+   "about": "This checks whether your child can tell the view from above from the view from the side."
+  },
+  "turn-and-look": {
+   "title": "Turn and look",
+   "about": "This checks whether your child can work out where they face after turning."
+  },
+  "which-way-from-here": {
+   "title": "Which way from here?",
+   "about": "This checks whether your child can work out which way one place lies from another."
+  },
+  "hidden-by-a-map": {
+   "title": "Hidden by a map",
+   "materials": "Paper, a pencil and a small thing to hide, too big to swallow.",
+   "setup": "Draw a simple map of the room from above, with walls, door, window, table, bed or sofa. Hide the thing while your child waits in the next room, and mark the place with an X.",
+   "say": "In round 1, hand over the map so that it lies like the room, and your child finds the thing. In round 2, hide it again and hand over the map {how}. Before your child runs, ask, \"Where are we on this map? Where is the door?\" Then swap, so your child hides it and draws the X. Ask, \"What did you do with the map so that it fitted?\"",
+   "watch": [
+    {
+     "see": "Turns the map until it fits the room.",
+     "means": "That is just what good map readers do.",
+     "next": "Ask, \"Could you do it without turning it?\""
+    },
+    {
+     "see": "Runs to the wrong side.",
+     "means": "The map lies the other way round.",
+     "next": "Say, \"Put your finger on the door on the map. Now point to the real door.\""
+    },
+    {
+     "see": "Looks everywhere without the map.",
+     "means": "That is quicker for some.",
+     "next": "Hide it in a place one would never guess."
+    },
+    {
+     "see": "Puts the X beside the right thing, a little off.",
+     "means": "That is quite good.",
+     "next": "Ask, \"Nearer to the wall or to the door?\""
+    }
+   ],
+   "safety": "Hide it low down and in the open: nothing on shelves to climb, and nothing near a stove, a window or a cord. Clear the floor."
+  },
+  "a-map-that-works": {
+   "title": "A map that works",
+   "materials": "Paper, pencils, and a ruler if you like.",
+   "setup": "The place is {place}. The map is for somebody who has never been there.",
+   "say": "Your child stands up and looks down on things. Ask, \"What does a table look like to a fly on the ceiling?\" Your child first draws the walls or edges, then the large things, then the small ones, leaves out what nobody needs, and adds a key with at least three signs. Then you use the map: do exactly what it shows, and show where you go wrong. Your child mends the map. Ask, \"What did you leave out, and why?\"",
+   "watch": [
+    {
+     "see": "Draws the table with legs or the house with a door.",
+     "means": "Your child is mixing both views.",
+     "next": "Put a cup on the floor and look straight down on it."
+    },
+    {
+     "see": "Leaves out small things on purpose.",
+     "means": "Your child knows that a map is chosen.",
+     "next": "Ask, \"For whom would you put them in?\""
+    },
+    {
+     "see": "Draws sizes that do not fit.",
+     "means": "This is hard at first.",
+     "next": "Ask, \"Which is longer, the bed or the table? Can you count the steps?\""
+    },
+    {
+     "see": "Gives a sign a meaning in the key.",
+     "means": "Your child has understood signs.",
+     "next": "Swap the signs. Does it still work?"
+    }
+   ],
+   "safety": "A real map of your home is not for posting or for people you do not know."
+  },
+  "north-at-home": {
+   "title": "North at home",
+   "materials": "A compass or the compass on a phone, held by you, four slips marked N, E, S and W, and tape.",
+   "setup": "Find north with the compass, away from metal and loudspeakers. Your child sticks N on that wall, then thinks about where E, S and W go. Clockwise they are north, east, south, west.",
+   "say": "Stand in the middle, face north, and ask, \"What is at your right hand?\" Then do this: {turn}. After each turn ask, \"Where is north? Where is your right hand? Which of the two has moved?\" Then use it: \"Is the door north or south of the bed? Which way does the window look?\" Ask, \"How could you check it in the morning?\" The sun comes up roughly in the east, so look at which side is bright, never at the sun.",
+   "watch": [
+    {
+     "see": "Points to N without looking at the sheet.",
+     "means": "Your child has it in mind.",
+     "next": "Ask, \"Which way is the next town?\""
+    },
+    {
+     "see": "Says north is always in front.",
+     "means": "Your child is mixing it with forward.",
+     "next": "Turn and look at the slip together."
+    },
+    {
+     "see": "Says north is up.",
+     "means": "That comes from the map on the wall.",
+     "next": "Lay a map on the floor so that its N points to your N."
+    },
+    {
+     "see": "Mixes east and west.",
+     "means": "This is the most usual slip.",
+     "next": "With north at the top, W and E spell WE."
+    }
+   ],
+   "safety": "No spinning until dizzy, and clear the floor. Never look at the sun, not at sunrise either."
+  }
+ },
+ "lines": {
+  "view": "Where was this drawn from? Tap one. Then tap the check mark.",
+  "view.r1": "From above the top hides the legs.",
+  "view.r2": "One sees legs only from the side.",
+  "view.r3": "From above the leaves hide the trunk.",
+  "view.r4": "One sees the trunk from the side.",
+  "view.r5": "Doors are in the walls, and from above one sees the roof.",
+  "view.r6": "Walls, doors and windows are seen from the side.",
+  "view.r7": "A bird sees the roof.",
+  "view.r8": "Wheels touch the ground and are seen from the side.",
+  "view.r9": "One looks down into it.",
+  "view.r10": "The bottom is only seen as a line from the side.",
+  "view.r11": "The bar is the back, seen from its top edge.",
+  "view.r12": "The legs show that we stand beside it.",
+  "view.r13": "One sees the whole shape of the water.",
+  "view.r14": "From the side the water looks like a line.",
+  "view.r15": "The head hides the rest.",
+  "view.r16": "A face is seen from in front or from the side.",
+  "view.r17": "From above one sees the way over the water.",
+  "view.r18": "The arch is seen from the bank.",
+  "view.r19": "The pillow lies on top.",
+  "view.r20": "The feet of the bed are seen from the side.",
+  "turn.northright": "Where do you look now? Tap one. Then tap the check mark.",
+  "turn.northright.why": "Facing north, east is at your right hand and west at your left.",
+  "turn.northleft": "Where do you look now? Tap one. Then tap the check mark.",
+  "turn.northleft.why": "Facing north, east is at your right hand and west at your left.",
+  "turn.eastright": "Where do you look now? Tap one. Then tap the check mark.",
+  "turn.eastright.why": "Facing east, south is at your right hand and north at your left.",
+  "turn.eastleft": "Where do you look now? Tap one. Then tap the check mark.",
+  "turn.eastleft.why": "Facing east, south is at your right hand and north at your left.",
+  "turn.southright": "Where do you look now? Tap one. Then tap the check mark.",
+  "turn.southright.why": "Facing south, west is at your right hand and east at your left.",
+  "turn.southleft": "Where do you look now? Tap one. Then tap the check mark.",
+  "turn.southleft.why": "Facing south, west is at your right hand and east at your left.",
+  "turn.westright": "Where do you look now? Tap one. Then tap the check mark.",
+  "turn.westright.why": "Facing west, north is at your right hand and south at your left.",
+  "turn.westleft": "Where do you look now? Tap one. Then tap the check mark.",
+  "turn.westleft.why": "Facing west, north is at your right hand and south at your left.",
+  "turn.northaround": "Where do you look now? Tap one. Then tap the check mark.",
+  "turn.northaround.why": "South lies straight behind you when you face north.",
+  "turn.eastaround": "Where do you look now? Tap one. Then tap the check mark.",
+  "turn.eastaround.why": "West lies straight behind you when you face east.",
+  "turn.southaround": "Where do you look now? Tap one. Then tap the check mark.",
+  "turn.southaround.why": "North lies straight behind you when you face south.",
+  "turn.westaround": "Where do you look now? Tap one. Then tap the check mark.",
+  "turn.westaround.why": "East lies straight behind you when you face west.",
+  "turn.northback": "Where do you look now? Tap one. Then tap the check mark.",
+  "turn.northback.why": "The second turn undoes the first.",
+  "turn.eastback": "Where do you look now? Tap one. Then tap the check mark.",
+  "turn.eastback.why": "The second turn undoes the first.",
+  "turn.southback": "Where do you look now? Tap one. Then tap the check mark.",
+  "turn.southback.why": "The second turn undoes the first.",
+  "turn.westback": "Where do you look now? Tap one. Then tap the check mark.",
+  "turn.westback.why": "The second turn undoes the first.",
+  "turn.northns": "Where is north now? Tap one. Then tap the check mark.",
+  "turn.northns.why": "North does not turn with you; facing east it is at your left hand.",
+  "turn.southns": "Where is north now? Tap one. Then tap the check mark.",
+  "turn.southns.why": "North does not turn with you; facing east it is at your left hand.",
+  "way.schoollake": "You are at the school. Which way is the lake? Tap one. Then tap the check mark.",
+  "way.schoollake.why": "Going from the lake you go north to the park and on north to the school; so the way back is south.",
+  "way.millfarm": "You are at the farm. Which way is the mill? Tap one. Then tap the check mark.",
+  "way.millfarm.why": "Going from the farm you go south to the bridge and on south to the mill.",
+  "way.librarymuseum": "You are at the museum. Which way is the library? Tap one. Then tap the check mark.",
+  "way.librarymuseum.why": "Going from the museum you go east to the pool and on east to the library.",
+  "way.harborstation": "You are at the harbor. Which way is the station? Tap one. Then tap the check mark.",
+  "way.harborstation.why": "Going from the station you go west to the market and on west to the harbor; so the way back is east.",
+  "way.cabincave": "You are at the cave. Which way is the cabin? Tap one. Then tap the check mark.",
+  "way.cabincave.why": "Going from the cave you go north to the spring and on north to the cabin.",
+  "way.bakeryzoo": "You are at the zoo. Which way is the bakery? Tap one. Then tap the check mark.",
+  "way.bakeryzoo.why": "Going from the zoo you go west to the bank and on west to the bakery.",
+  "way.mapeast": "Which way is the church from the pond? Tap one. Then tap the check mark.",
+  "way.mapeast.why": "With north at the top, east is on the right.",
+  "way.mapwest": "Which way is the barn from the well? Tap one. Then tap the check mark.",
+  "way.mapwest.why": "With north at the top, west is on the left.",
+  "way.mapsouth": "Which way is the hill from the town? Tap one. Then tap the check mark.",
+  "way.mapsouth.why": "The arrow decides, not the edge of the paper; there are such maps.",
+  "way.flip": "What is right? Tap one. Then tap the check mark.",
+  "way.flip.why": "Then left on the map is left in the street; good map readers do this.",
+  "way.key": "Why does he find no red building? Tap one. Then tap the check mark.",
+  "way.key.why": "The key says what a sign means; each map chooses its own.",
+  "way.old": "What is most likely? Tap one. Then tap the check mark.",
+  "way.old.why": "A map shows a place as it was when it was made."
+ }
+}

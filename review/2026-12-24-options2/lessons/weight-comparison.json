@@ -1,0 +1,17 @@
+{
+ "id": "weight-comparison",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Look at which object has a darker color\"",
+   "new": "    - \"Look at which of the objects has a darker color\"",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"Hold one object in each hand and feel which one pulls down more on your arm\"",
+   "new": "    - \"Hold one in each hand and feel which pulls down more\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

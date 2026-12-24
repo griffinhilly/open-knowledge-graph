@@ -1,0 +1,137 @@
+{
+ "title": "Measuring length",
+ "intro": "Your child is learning which way a slip with the ruler pushes a number, which unit fits, and how to measure things that are bent or that no ruler can reach.",
+ "errors": {
+  "mixes-too-big-and-too-small": {
+   "means": "Your child may know that something is wrong, but not which way it goes.",
+   "next": "Ask, \"Did I count a bit where nothing lies, or leave a bit out?\""
+  },
+  "mixes-up-the-units": {
+   "means": "Your child may not picture how long one of these units is.",
+   "next": "Show one of that unit with your hands, or on a map. Then count that many."
+  },
+  "misses-the-slip": {
+   "means": "Your child may be looking only at the number.",
+   "next": "Act it out with a pencil and a ruler."
+  },
+  "sees-a-slip-that-is-not-there": {
+   "means": "Your child may expect a trick.",
+   "next": "Act it out and ask, \"Does the number change?\""
+  }
+ },
+ "tasks": {
+  "too-big-or-too-small": {
+   "title": "Too big or too small?",
+   "about": "This checks whether your child can say which way a slip pushes the number."
+  },
+  "centimeters-meters-kilometers": {
+   "title": "Which unit?",
+   "about": "This checks whether your child can find the unit that belongs to a number."
+  },
+  "round-the-bend": {
+   "title": "Round the bend",
+   "materials": "You need string that does not stretch, a ruler, and {x}.",
+   "setup": "Measure cold, empty things on the table.",
+   "say": "Ask, \"How can we find the length of this with a straight ruler: {x}?\" Wait for an idea before you show the string. Your child lays the string along it, marks where it ends, pulls it straight on the ruler and reads the number with the unit. Then measure {s}. Ask, \"How much longer is the bent way?\" Your own numbers answer it. The bent way is longer.",
+   "watch": [
+    {
+     "see": "Comes up with string, a strip of paper or rolling it along the ruler.",
+     "means": "All three work.",
+     "next": "Ask, \"Which one would you trust most? Why?\""
+    },
+    {
+     "see": "Measures many short straight bits and adds them.",
+     "means": "This works too, and comes out a little too small.",
+     "next": "Ask, \"What happens if the bits get shorter?\""
+    },
+    {
+     "see": "Bends the ruler or guesses.",
+     "means": "Your child may think that only rulers measure.",
+     "next": "Ask, \"What is as bendy as this and can be made straight again?\""
+    },
+    {
+     "see": "Pulls the string tight across the bend, or leaves it loose.",
+     "means": "The string must follow the line exactly.",
+     "next": "Hold it down with fingers every little way."
+    }
+   ],
+   "safety": "Never put string around a neck, and put it away after. Use no glass with chips. String is a choking and tangling risk for small children."
+  },
+  "will-it-stand-there": {
+   "title": "Will it fit there?",
+   "materials": "You need a tape measure, paper and a pencil.",
+   "setup": "Nothing is moved. Pick a real one in your home, {t}, and a place for it, {p}.",
+   "say": "Say, \"Could we put it there? Find out without moving it.\" Your child decides what has to be measured and writes each number with its unit. Your child draws a small plan with the numbers on it. Ask, \"Does it fit? How much room is left? What did we forget: a door that opens, an outlet, a heater?\" Your own numbers decide.",
+   "watch": [
+    {
+     "see": "Measures the thing and the place in the same unit and compares.",
+     "means": "Your child is using numbers in place of the things themselves.",
+     "next": "Ask, \"How much room is left on each side if it stands in the middle?\""
+    },
+    {
+     "see": "Measures only one of the two.",
+     "means": "Your child may think that one number is enough.",
+     "next": "Ask, \"What does it have to fit into?\""
+    },
+    {
+     "see": "Measures one in inches, one in centimeters.",
+     "means": "Two units cannot be compared by number.",
+     "next": "Ask, \"Which unit shall we keep to?\""
+    },
+    {
+     "see": "Wants to push the furniture and try.",
+     "means": "That is natural, but the plan is the point.",
+     "next": "Say, \"Imagine it is far too heavy. What do the numbers say?\""
+    }
+   ],
+   "safety": "Your child climbs on nothing and moves no furniture. Let the metal tape run back slowly, since its edge and end can cut or pinch. Only look at heaters and outlets."
+  },
+  "no-ruler-can-do-this": {
+   "title": "No ruler can do this",
+   "materials": "You need a ruler and tape measure, paper and a pencil, and whatever it takes to find this out: {q}",
+   "setup": "You ask, then you wait. Do not tell the way.",
+   "say": "Ask, \"{q}\" Say, \"The ruler alone cannot do it. What could we do?\" Your child plans, measures and works it out. A calculator is fine. Ask, \"How sure are you? How could we check?\" One way: {h}. Answer: {a}.",
+   "watch": [
+    {
+     "see": "Measures many and divides, or one and multiplies.",
+     "means": "Your child uses a number that can be measured to get one that cannot.",
+     "next": "Ask, \"What else could you find out in this way?\""
+    },
+    {
+     "see": "Tries it with the ruler and gives up.",
+     "means": "That is a good start: now it is clear why another way is needed.",
+     "next": "Ask, \"What if we took a lot of them, or only a small part?\""
+    },
+    {
+     "see": "Multiplies when it should divide, or the other way round.",
+     "means": "The plan is right and the last step slips.",
+     "next": "Ask, \"Should the answer be larger or smaller than what we measured?\""
+    },
+    {
+     "see": "Wants an exact answer.",
+     "means": "This can only be about right.",
+     "next": "Ask, \"What makes our number a bit too large or too small?\""
+    }
+   ],
+   "safety": "Outdoors, a grown-up comes along. Stay on the sidewalk.",
+   "values": {
+    "how thick is one sheet of paper?": "How thick is one sheet of paper?",
+    "how long is the way from your door to the nearest corner?": "How long is the way from your door to the nearest corner?",
+    "how long is all the paper on a full roll of toilet paper?": "How long is all the paper on a full roll of toilet paper?"
+   }
+  }
+ },
+ "lines": {
+  "slip": "You want to know how long it is, straight from end to end. What does this do to your number? Tap one. Then tap the check mark.",
+  "slip.big": "Something is counted where the thing is not, or on a longer way. The number gets too big.",
+  "slip.small": "A bit of the thing is not counted. The number gets too small.",
+  "slip.right": "The 0 is at one end, the way is straight and the number is read at the other end. This changes nothing.",
+  "unit": "Which unit belongs to this number? Tap one. Then tap the check mark.",
+  "unit.cm": "A centimeter is about as wide as a fingernail. Centimeters are for things you can hold or reach across.",
+  "unit.m": "A meter is about one very big step. Meters are for things you can walk along or across, such as rooms, buses, roads from side to side and sports fields.",
+  "unit.km": "A kilometer is a thousand meters. Kilometers are for roads and maps.",
+  "unit.hoop": "A hoop is about 3 meters high, and each meter is 100 centimeters. That makes about 305 centimeters.",
+  "unit.peak": "The top of Mount Everest is about 8,850 meters above the sea. That is almost 9 kilometers.",
+  "unit.deep": "11 meters is about as long as a bus. The deepest place in the ocean lies 11 kilometers down."
+ }
+}

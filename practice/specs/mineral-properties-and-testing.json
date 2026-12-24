@@ -1,0 +1,615 @@
+{
+ "topic": "mineral-properties-and-testing",
+ "understand": {
+  "what": "a mineral is one natural solid stuff with its parts in a regular order; rocks are made of minerals",
+  "tests": "hardness, streak, luster and the way it breaks tell more than color",
+  "scale": "on the Mohs scale the higher number scratches the lower one",
+  "together": "several tests together narrow it down"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "says which test a remark comes from"
+  },
+  "scale": {
+   "claim": "transfer",
+   "does": "uses the numbers of the hardness scale"
+  },
+  "name": {
+   "claim": "explain",
+   "does": "puts several clues together"
+  },
+  "kitchen": {
+   "claim": "explain",
+   "does": "tests things from the house like a geologist"
+  },
+  "detective": {
+   "claim": "transfer",
+   "does": "asks for tests in a clever order"
+  }
+ },
+ "errors": {
+  "trusts-the-color": {
+   "looks": "goes by the color of the outside",
+   "suggests": "it is seen first",
+   "next": "ask: which color would its powder have?"
+  },
+  "turns-the-scale-round": {
+   "looks": "takes the lower number for the harder one, or mixes up who gets the scratch",
+   "suggests": "first often means best",
+   "next": "ask: diamond is 10. can it be scratched by talc, which is 1?"
+  },
+  "hard-means-unbreakable": {
+   "looks": "thinks hard things cannot break",
+   "suggests": "hard and strong mean the same in daily talk",
+   "next": "ask: a glass marble is hard to scratch. what does a hammer do to it?"
+  },
+  "mixes-the-tests": {
+   "looks": "mixes up two tests",
+   "suggests": "there are many new words",
+   "next": "ask: what do you do in this test: scratch, rub on a plate, look at the shine, or look at a broken side?"
+  }
+ },
+ "lines": {
+  "mineral-test": "which test gave this result?",
+  "mineral-test.hard": "hardness: what scratches it, and what does it scratch?",
+  "mineral-test.str": "streak: the color of its powder on a rough white tile",
+  "mineral-test.lus": "luster: how light comes back from its surface",
+  "mineral-test.brk": "the broken side: flat and smooth is cleavage, uneven or curved is fracture",
+  "mineral-test.r6": "the line is its powder; fool's gold does this",
+  "mineral-test.r7": "the mineral hematite can look like silver, and its powder is red-brown",
+  "mineral-test.r17": "salt breaks along flat planes, so even its crumbs are little boxes",
+  "mohs.nail": "what can the fingernail scratch?",
+  "mohs.nail.why": "2.5 is more than 2 and less than 3",
+  "mohs.between": "what is its hardness?",
+  "mohs.between.why": "softer than the coin, harder than the nail",
+  "mohs.glass": "which one can scratch the glass?",
+  "mohs.glass.why": "only a number above 5.5 scratches glass",
+  "mohs.two": "which is harder?",
+  "mohs.two.why": "the one with the groove is the softer one",
+  "mohs.dust": "why does sand in a pocket spoil the screen?",
+  "mohs.dust.why": "7 is more than 6: the grains leave fine grooves",
+  "mohs.talc": "what can scratch it?",
+  "mohs.talc.why": "1 is the softest; everything above leaves a mark",
+  "mohs.hammer": "what may happen?",
+  "mohs.hammer.why": "hard means hard to scratch; a diamond is brittle and can split",
+  "mohs.same": "what do you know?",
+  "mohs.same.why": "equal hardness is only one thing that they share",
+  "mohs.unknown": "which of the two can it be?",
+  "mohs.unknown.why": "calcite is softer than glass and cannot scratch it",
+  "mineral-clues.gold": "what is it?",
+  "mineral-clues.gold.why": "real gold leaves a golden line and is so soft that it bends",
+  "mineral-clues.mica": "what is it?",
+  "mineral-clues.mica.why": "mica splits in one flat direction; quartz does not split flat, salt breaks into boxes",
+  "mineral-clues.halite": "what is it?",
+  "mineral-clues.halite.why": "quartz and diamond do not dissolve in water; no tasting is needed",
+  "mineral-clues.purple": "what are they, most likely?",
+  "mineral-clues.purple.why": "tiny traces of other stuff change the color of quartz",
+  "mineral-clues.talc": "what fits?",
+  "mineral-clues.talc.why": "talc is the softest mineral on the scale",
+  "mineral-clues.graphite": "where is it used?",
+  "mineral-clues.graphite.why": "the mineral graphite is mixed with clay to make pencil leads",
+  "mineral-clues.drill": "which mineral do you put on its tip?",
+  "mineral-clues.drill.why": "only something harder than the rock can cut it",
+  "mineral-clues.candy": "is it a mineral?",
+  "mineral-clues.candy.why": "a mineral forms in nature and does not come from living things; sugar comes from plants",
+  "mineral-clues.granite": "what are the grains?",
+  "mineral-clues.granite.why": "a rock is mostly a mix of minerals; here quartz, feldspar and mica"
+ },
+ "tasks": [
+  {
+   "id": "which-test",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "mineral-test",
+    "groups": {
+     "hard": "scratch test: hardness",
+     "str": "powder test: streak",
+     "lus": "looking at the shine: luster",
+     "brk": "looking at a broken side: cleavage or fracture"
+    },
+    "items": [
+     {
+      "t": "A copper coin leaves a groove in it.",
+      "g": "hard",
+      "e": {
+       "str": "mixes-the-tests",
+       "lus": "mixes-the-tests",
+       "brk": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "It scratches quartz.",
+      "g": "hard",
+      "e": {
+       "str": "mixes-the-tests",
+       "lus": "mixes-the-tests",
+       "brk": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "A fingernail can mark it.",
+      "g": "hard",
+      "e": {
+       "str": "mixes-the-tests",
+       "lus": "mixes-the-tests",
+       "brk": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "It is number 7 on the Mohs scale.",
+      "g": "hard",
+      "e": {
+       "str": "mixes-the-tests",
+       "lus": "mixes-the-tests",
+       "brk": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "Neither coin nor glass can hurt its surface.",
+      "g": "hard",
+      "e": {
+       "str": "mixes-the-tests",
+       "lus": "mixes-the-tests",
+       "brk": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "It is gold outside but leaves a black line.",
+      "g": "str",
+      "e": {
+       "hard": "trusts-the-color",
+       "lus": "trusts-the-color",
+       "brk": "trusts-the-color"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A silvery stone writes red-brown.",
+      "g": "str",
+      "e": {
+       "hard": "trusts-the-color",
+       "lus": "trusts-the-color",
+       "brk": "trusts-the-color"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Its powder is white, though it is purple.",
+      "g": "str",
+      "e": {
+       "hard": "trusts-the-color",
+       "lus": "trusts-the-color",
+       "brk": "trusts-the-color"
+      }
+     },
+     {
+      "t": "It draws a yellow line on the tile.",
+      "g": "str",
+      "e": {
+       "hard": "mixes-the-tests",
+       "lus": "mixes-the-tests",
+       "brk": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "Rubbed on rough white tile, it leaves no color.",
+      "g": "str",
+      "e": {
+       "hard": "mixes-the-tests",
+       "lus": "mixes-the-tests",
+       "brk": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "It gleams like a new coin.",
+      "g": "lus",
+      "e": {
+       "hard": "mixes-the-tests",
+       "str": "mixes-the-tests",
+       "brk": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "It looks like wet glass.",
+      "g": "lus",
+      "e": {
+       "hard": "mixes-the-tests",
+       "str": "mixes-the-tests",
+       "brk": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "It has a soft glow like a pearl.",
+      "g": "lus",
+      "e": {
+       "hard": "mixes-the-tests",
+       "str": "mixes-the-tests",
+       "brk": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "No light comes back from it: it is dull, like clay.",
+      "g": "lus",
+      "e": {
+       "hard": "mixes-the-tests",
+       "str": "mixes-the-tests",
+       "brk": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "Its surface looks like wax.",
+      "g": "lus",
+      "e": {
+       "hard": "mixes-the-tests",
+       "str": "mixes-the-tests",
+       "brk": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "It splits into thin, flat sheets.",
+      "g": "brk",
+      "e": {
+       "hard": "mixes-the-tests",
+       "str": "mixes-the-tests",
+       "lus": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "Each crumb is a tiny box with flat sides.",
+      "g": "brk",
+      "e": {
+       "hard": "mixes-the-tests",
+       "str": "mixes-the-tests",
+       "lus": "mixes-the-tests"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "It broke into curved, shell-like chips.",
+      "g": "brk",
+      "e": {
+       "hard": "hard-means-unbreakable",
+       "str": "mixes-the-tests",
+       "lus": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "Where it split, it is as flat as a table.",
+      "g": "brk",
+      "e": {
+       "hard": "mixes-the-tests",
+       "str": "mixes-the-tests",
+       "lus": "mixes-the-tests"
+      }
+     },
+     {
+      "t": "It broke into rough, uneven lumps.",
+      "g": "brk",
+      "e": {
+       "hard": "hard-means-unbreakable",
+       "str": "mixes-the-tests",
+       "lus": "mixes-the-tests"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "scratch-numbers",
+   "can": "scale",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "mohs",
+    "items": [
+     {
+      "id": "nail",
+      "show": "Fingernail 2.5. Gypsum 2. Calcite 3.",
+      "a": "Gypsum, and not calcite",
+      "no": {
+       "Calcite, but not gypsum": "turns-the-scale-round",
+       "Both gypsum and calcite": "turns-the-scale-round"
+      }
+     },
+     {
+      "id": "between",
+      "show": "A coin (3.5) scratches your stone. A fingernail (2.5) does not.",
+      "a": "Between 2.5 and 3.5",
+      "no": {
+       "More than 3.5": "turns-the-scale-round",
+       "Less than 2.5": "turns-the-scale-round"
+      }
+     },
+     {
+      "id": "glass",
+      "show": "Glass 5.5. Quartz 7. Fluorite 4.",
+      "a": "Quartz",
+      "no": {
+       "Fluorite": "turns-the-scale-round",
+       "Neither": "turns-the-scale-round"
+      }
+     },
+     {
+      "id": "two",
+      "show": "You rub stone A on stone B. A groove stays on A.",
+      "a": "Stone B",
+      "no": {
+       "Stone A": "turns-the-scale-round",
+       "Both the same": "turns-the-scale-round"
+      }
+     },
+     {
+      "id": "dust",
+      "show": "Sand is mostly quartz (7). A phone screen is glass, about 6.",
+      "a": "Quartz sand scratches the glass.",
+      "no": {
+       "Glass scratches the sand.": "turns-the-scale-round",
+       "Sand melts the glass.": "mixes-the-tests"
+      }
+     },
+     {
+      "id": "talc",
+      "show": "Talc is 1 on the scale.",
+      "a": "All the other minerals on the scale",
+      "no": {
+       "Nothing at all, as it is number one": "turns-the-scale-round",
+       "Diamond, and none of the others": "turns-the-scale-round"
+      }
+     },
+     {
+      "id": "hammer",
+      "show": "Diamond is 10. Somebody hits one with a hammer.",
+      "a": "It may well break into pieces.",
+      "no": {
+       "Nothing, as it is the hardest.": "hard-means-unbreakable",
+       "The hammer gets a neat scratch.": "hard-means-unbreakable"
+      }
+     },
+     {
+      "id": "same",
+      "show": "Two stones scratch each other a little.",
+      "a": "They are about equally hard, no more.",
+      "no": {
+       "One of them must be a diamond.": "turns-the-scale-round",
+       "They are the same in every way.": "trusts-the-color"
+      }
+     },
+     {
+      "id": "unknown",
+      "show": "A clear stone scratches glass (5.5). Quartz is 7, calcite is 3.",
+      "a": "Quartz",
+      "no": {
+       "Calcite": "turns-the-scale-round",
+       "Either of them": "trusts-the-color"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "name-the-mineral",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "mineral-clues",
+    "items": [
+     {
+      "id": "gold",
+      "show": "A golden lump leaves a black line on the tile. It cannot be bent.",
+      "a": "Pyrite, called fool's gold",
+      "no": {
+       "Real gold, as the color shows": "trusts-the-color",
+       "Copper, as it is shiny": "trusts-the-color"
+      }
+     },
+     {
+      "id": "mica",
+      "show": "It peels into thin sheets that you can bend and see through.",
+      "a": "Mica",
+      "no": {
+       "Quartz": "mixes-the-tests",
+       "Salt": "mixes-the-tests"
+      }
+     },
+     {
+      "id": "halite",
+      "show": "Clear little cubes. They vanish when stirred into water.",
+      "a": "Rock salt",
+      "no": {
+       "Quartz": "trusts-the-color",
+       "Diamond": "trusts-the-color"
+      }
+     },
+     {
+      "id": "purple",
+      "show": "Three stones: one purple, one pink, one clear. All are 7, shine like glass and break in curves.",
+      "a": "One mineral, quartz, in three colors",
+      "no": {
+       "Three minerals, one for each color": "trusts-the-color",
+       "Metals, each with a glassy shine": "mixes-the-tests"
+      }
+     },
+     {
+      "id": "talc",
+      "show": "It is white, feels like soap, and a fingernail marks it easily.",
+      "a": "Talc",
+      "no": {
+       "White quartz": "trusts-the-color",
+       "Diamond": "turns-the-scale-round"
+      }
+     },
+     {
+      "id": "graphite",
+      "show": "It is black, very soft, and leaves a gray line on paper.",
+      "a": "In pencils",
+      "no": {
+       "In windows": "mixes-the-tests",
+       "In drill tips": "turns-the-scale-round"
+      }
+     },
+     {
+      "id": "drill",
+      "show": "A drill must cut through hard rock.",
+      "a": "Diamond, 10 on the scale",
+      "no": {
+       "Talc, 1 on the scale": "turns-the-scale-round",
+       "Pyrite, for its gold shine": "trusts-the-color"
+      }
+     },
+     {
+      "id": "candy",
+      "show": "Rock candy is made of clear sugar crystals that people grew.",
+      "a": "No, people and plants made it.",
+      "no": {
+       "Yes, as it has crystals.": "mixes-the-tests",
+       "No, as minerals are never clear.": "trusts-the-color"
+      }
+     },
+     {
+      "id": "granite",
+      "show": "In a piece of granite you see gray, white and black grains.",
+      "a": "Different minerals",
+      "no": {
+       "Different rocks": "mixes-the-tests",
+       "Dirt in the cracks": "trusts-the-color"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "kitchen-minerals",
+   "can": "kitchen",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "table salt, sugar, dark paper, a magnifying glass, a spoon",
+      "do": "crystals: put a pinch of table salt and a pinch of sugar on dark paper and look through a magnifying glass",
+      "find": "salt: tiny boxes with flat sides, since it splits flat; sugar: other shapes, and it is no mineral",
+      "ask2": "crush one salt crystal with the back of a spoon: what shape are the crumbs?"
+     },
+     {
+      "need": "a soft pencil, a bit of red brick, white chalk, an unglazed tile or a mug with a rough ring below",
+      "do": "streak: rub a soft pencil, a bit of red brick and white chalk on the rough, unglazed back of a tile or the rough ring under a mug",
+      "find": "each leaves its powder: gray, red, white; the pencil holds the mineral graphite",
+      "ask2": "why is the powder a better clue than the outside? (dirt and wear change only the outside)"
+     },
+     {
+      "need": "a coin, a stick of chalk, an old candle stub, a pebble bigger than an egg",
+      "do": "hardness: try a fingernail, then the edge of a coin on a stick of chalk, an old candle stub and a pebble",
+      "find": "most chalk and wax take a mark from the nail; many pebbles take none from the coin",
+      "ask2": "where would a pebble that scratches the coin stand on the scale? (above 3.5)"
+     }
+    ]
+   },
+   "materials": "{need} | paper and pencil for a table",
+   "setup": "this time: {do}",
+   "ask": "ask before each: what do you expect? | write what you see, then what it may mean | usual result: {find} | ask: {ask2} | ask: is one test enough to name a mineral? why not?",
+   "watch": [
+    {
+     "see": "writes what was seen first, and only then a name",
+     "means": "works carefully",
+     "next": "ask: which test should come next, and why that one?"
+    },
+    {
+     "see": "names it by color at once",
+     "means": "the quickest clue",
+     "next": "ask for a thing of the same color that is something else"
+    },
+    {
+     "see": "sees no difference",
+     "means": "the crumbs are tiny, or the tile is glazed",
+     "next": "use better light, or a rougher place"
+    }
+   ],
+   "safety": "magnifying glass away from the sun, also when put away: it can start a fire; never look at the sun through it | a swallowed coin, or maybe swallowed: call a doctor at once, also when child seems fine; if it could have been a button battery: emergency room at once; trouble breathing: 911 | scratch away from fingers and face; no knives, nails, glass or hammer | test salt and sugar are not eaten after | small things: choking risk for a child under 3 or one who mouths things; count them and put them away after | a mug or tile with a sharp or broken edge: do not use it"
+  },
+  {
+   "id": "mineral-detective",
+   "can": "detective",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "secret": "pyrite",
+      "facts": "golden color; metallic shine; black streak; a coin does not scratch it; breaks unevenly"
+     },
+     {
+      "secret": "quartz",
+      "facts": "clear, white, pink or purple; shines like glass; white or no streak; scratches glass; breaks in curves"
+     },
+     {
+      "secret": "mica",
+      "facts": "silvery, brown or black; pearly shine; pale streak or none; a coin scratches it; peels into thin sheets"
+     },
+     {
+      "secret": "talc",
+      "facts": "white or pale green; soapy, pearly shine; white streak; a fingernail scratches it"
+     },
+     {
+      "secret": "calcite",
+      "facts": "mostly white or clear; shines like glass; white streak; a coin scratches it, a fingernail does not; breaks into slanted boxes"
+     }
+    ]
+   },
+   "materials": "paper with a list of five names: pyrite, quartz, mica, talc, calcite | what is known of each, from the lesson",
+   "setup": "keep this one secret: {secret} | your child may ask for the result of one test at a time",
+   "ask": "say: I have a mineral in my head. which test do you want? | answer only from this: {facts} | after each answer ask: which names can you cross out now? | count the tests until only one is left | then swap: your child hides one | ask: which first question crosses out the most?",
+   "watch": [
+    {
+     "see": "asks for hardness or streak first",
+     "means": "has seen which tests tell most",
+     "next": "ask: could you do it with two tests?"
+    },
+    {
+     "see": "asks for the color first",
+     "means": "often two or three names stay",
+     "next": "ask: how many names did that cross out?"
+    },
+    {
+     "see": "guesses a name at once",
+     "means": "more fun than asking",
+     "next": "make a rule: a wrong guess costs two tests"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "hardness, texture, color and luster of rocks": "covered by properties-of-rocks",
+  "glass plate, nail, breaking a mineral with a hammer": "cuts and flying chips",
+  "acid test": "covered by properties-of-rocks and chemical-weathering"
+ },
+ "sources": [
+  "https://www.nps.gov/articles/mohs-hardness-scale.htm",
+  "https://www.usgs.gov/faqs/what-difference-between-rock-and-mineral",
+  "https://uwaterloo.ca/earth-sciences-museum/educational-resources/articles/pyrite"
+ ]
+}

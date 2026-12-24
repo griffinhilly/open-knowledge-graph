@@ -1,0 +1,350 @@
+{
+ "topic": "carpet-stain-removal-and-care",
+ "understand": {
+  "blot": "press, do not rub | from the edge in",
+  "order": "lift, press, test, treat, rinse, dry",
+  "match": "soap mix for most food spills | enzyme cleaner for blood, urine | cold water for blood",
+  "little": "little soap, little water, rinse",
+  "safe": "one product at a time"
+ },
+ "can": {
+  "order": {
+   "claim": "recognize",
+   "does": "orders the steps after a spill"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "says why a step is done that way"
+  },
+  "blot": {
+   "claim": "produce",
+   "does": "presses a spill up instead of spreading it"
+  },
+  "treat": {
+   "claim": "transfer",
+   "does": "plans the treatment for a real spot"
+  }
+ },
+ "errors": {
+  "mixes-products": {
+   "looks": "puts two cleaning products together",
+   "suggests": "may think two are stronger than one",
+   "next": "say: one product at a time; some pairs make poison gas"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or more water",
+   "suggests": "may think more always works better",
+   "next": "ask: what does the extra rubbing, soap or water do to the carpet?"
+  },
+  "skips-a-step": {
+   "looks": "leaves out the step before",
+   "suggests": "may be in a hurry to see a result",
+   "next": "ask: what will this look like tomorrow if that step is missing?"
+  },
+  "blames-one-cause": {
+   "looks": "settles on one cause at once",
+   "suggests": "may not know that systems affect each other",
+   "next": "ask: what else could make the same sign?"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "look at the label or the page for this very case"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look at the real thing or a picture together and ask what it does"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in the opposite order",
+   "suggests": "may have started from the finished job",
+   "next": "ask: what is there before anyone has done anything?"
+  },
+  "swaps-two-steps": {
+   "looks": "two steps have changed places",
+   "suggests": "may not see why one needs the other",
+   "next": "ask: could you do this one if the other were not done yet?"
+  }
+ },
+ "lines": {
+  "juice": "a cup of juice tips over on the carpet; what is the order?",
+  "juice.why": "loose liquid out first, test before you treat, rinse out the soap, then dry",
+  "mud": "wet mud has been walked into the carpet; what is the order?",
+  "mud.why": "wet mud smears; dry mud crumbles and can be vacuumed | only the mark that is left needs soap, then rinse and dry",
+  "why.rub": "what does rubbing do?",
+  "why.rub.why": "rubbing moves the spill sideways and down and roughens the fibers | pressing lets the cloth soak it up",
+  "why.edge": "where do you start?",
+  "why.edge.why": "from the edge inward the spot stays small | from the middle out it grows",
+  "why.soap": "why does it get dirty again?",
+  "why.soap.why": "soap that stays in the carpet is sticky and holds new dirt | that is why you rinse",
+  "why.test": "why try a hidden corner?",
+  "why.test.why": "some cleaners take the color out or harm the fiber | in a corner nobody sees it",
+  "why.blood": "which water?",
+  "why.blood.why": "heat can set the protein in blood | cold water leaves it easier to lift",
+  "why.mix": "what should they do?",
+  "why.mix.why": "bleach with ammonia gives off poison gas, and the same goes for bleach with acids | one product at a time",
+  "why.wool": "what do you check first?",
+  "why.wool.why": "wool is an animal fiber, and some enzyme and ammonia cleaners are not meant for it | the label says so",
+  "why.wet": "what can go wrong?",
+  "why.wet.why": "water that soaks through stays in the pad below and can smell or grow mold | use little and press it dry"
+ },
+ "tasks": [
+  {
+   "id": "clean-up-order",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "juice",
+      "steps": [
+       "Pick up the cup",
+       "Press a dry white cloth on the spill",
+       "Try the soap mix on a hidden corner",
+       "Dab the soap mix on the mark",
+       "Rinse out the soap with cold water",
+       "Leave dry towels pressed on the damp spot"
+      ]
+     },
+     {
+      "id": "mud",
+      "steps": [
+       "Let the mud dry",
+       "Break the dry lumps with a spoon",
+       "Vacuum up the crumbs",
+       "Dab the soap mix on the mark",
+       "Rinse out the soap with cold water",
+       "Leave dry towels pressed on the damp spot"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-that-way",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "why",
+    "items": [
+     {
+      "id": "rub",
+      "show": "Coffee has just spilled. Someone scrubs it hard.",
+      "a": "Spreads it and pushes it deeper",
+      "no": {
+       "Dries it, so the stain cannot set": "more-is-better",
+       "Lifts it out faster than pressing would": "more-is-better"
+      }
+     },
+     {
+      "id": "edge",
+      "show": "There is a round spot of tea on the carpet.",
+      "a": "At the edge, moving in",
+      "no": {
+       "In the middle, moving out": "skips-a-step",
+       "Anywhere, if you rub quickly": "more-is-better"
+      }
+     },
+     {
+      "id": "soap",
+      "show": "A spot was cleaned with a lot of soap and not rinsed. A week later it is gray.",
+      "a": "Soap left behind catches dirt",
+      "no": {
+       "The carpet is worn out": "blames-one-cause",
+       "It needed even more soap than that": "more-is-better"
+      }
+     },
+     {
+      "id": "test",
+      "show": "You have a new spot cleaner.",
+      "a": "It may change the color",
+      "no": {
+       "It makes the cleaner stronger": "does-not-know-it-yet",
+       "The corner is usually the dirtiest place": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "blood",
+      "show": "There is a spot of blood on the carpet.",
+      "a": "Cold",
+      "no": {
+       "Hot, because heat cleans better": "old-rule",
+       "Boiling, to kill germs in it": "old-rule"
+      }
+     },
+     {
+      "id": "mix",
+      "show": "One cleaner with ammonia is on the spot already. Someone reaches for bleach.",
+      "a": "Leave the bleach out",
+      "no": {
+       "Add only a little bleach": "mixes-products",
+       "Add it and open a window": "mixes-products"
+      }
+     },
+     {
+      "id": "wool",
+      "show": "The rug is wool. You have an enzyme cleaner.",
+      "a": "Whether the label names wool",
+      "no": {
+       "Whether the bottle smells fresh": "does-not-know-it-yet",
+       "Whether hot water is ready to follow": "old-rule"
+      }
+     },
+     {
+      "id": "wet",
+      "show": "Someone pours a bucket of water on a small spot.",
+      "a": "The pad below stays wet",
+      "no": {
+       "Nothing, water is always safe": "more-is-better",
+       "The fibers get too clean": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "press-or-rub",
+   "can": "blot",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "spill": "cold black tea",
+      "spot": "a spoonful"
+     },
+     {
+      "spill": "red fruit juice",
+      "spot": "a spoonful"
+     },
+     {
+      "spill": "soy sauce mixed with water",
+      "spot": "half a spoonful"
+     },
+     {
+      "spill": "muddy water from clean potting soil",
+      "spot": "a spoonful"
+     }
+    ]
+   },
+   "materials": "{spill} | a light-colored old towel, folded double on a tray | two white cloths or paper towels | a pencil and a watch",
+   "setup": "this is a trial on an old towel, not on the carpet | make two equal spots, {spot} each, a hand's width apart | draw a pencil line round each one",
+   "ask": "guess: which spot will be bigger after one minute? | press one with a clean cloth, straight down and up, turning to a dry part each time | rub the other in circles | compare with the pencil lines and look at the layer below | ask: what will you do when it is the real carpet?",
+   "watch": [
+    {
+     "see": "the rubbed spot is bigger or fuzzier",
+     "means": "this is what usually happens",
+     "next": "say where the color went: sideways and down"
+    },
+    {
+     "see": "the two look much the same",
+     "means": "the spot may have dried in, or the towel is very thick",
+     "next": "try again with fresh spots and rub longer"
+    },
+    {
+     "see": "presses with the same wet part again and again",
+     "means": "may not see that a full cloth gives it back",
+     "next": "turn to a dry part and look at the color it picks up"
+    },
+    {
+     "see": "starts in the middle",
+     "means": "natural first move",
+     "next": "start the next one at the pencil line and move in"
+    }
+   ],
+   "safety": "old towel and old clothes: some of these stain | cold drinks only, nothing hot | keep drinks used for the trial away from cups people drink from | wash hands after"
+  },
+  {
+   "id": "the-real-spot",
+   "can": "treat",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "spot": "juice or a soft drink",
+      "first": "press with a dry white cloth, from the edge in, until the cloth stays nearly dry",
+      "then": "dab on the soap mix, wait a few minutes, press it out"
+     },
+     {
+      "spot": "greasy food",
+      "first": "lift off what is loose with a spoon; do not press it in",
+      "then": "dab on the soap mix with a cloth, press, repeat; a dry-cleaning solvent is a job for a professional cleaner"
+     },
+     {
+      "spot": "blood",
+      "first": "put on disposable gloves; press with a cloth dampened with cold water",
+      "then": "dab on the soap mix made with cold water; if a mark stays, use an enzyme cleaner whose label names your carpet fiber"
+     },
+     {
+      "spot": "pet urine",
+      "first": "put on gloves; press with dry towels until little comes up",
+      "then": "use an enzyme cleaner whose label names your carpet fiber, for as long as the label says"
+     }
+    ]
+   },
+   "materials": "white cloths | a spoon | a spray bottle or bowl with cold water | soap mix: 1/4 teaspoon of clear dish soap in 1 cup of cool water, no stronger | gloves",
+   "setup": "the spot: {spot} | find the carpet's label or ask what it is made of; wool needs a cleaner that names wool | try the cleaner on a hidden corner, press a white cloth on it: color on the cloth or a change in the carpet means stop",
+   "ask": "first: {first} | then: {then} | last: rinse by dabbing with cold water, press dry, lay towels on it with a flat weight | a child beside you may: hand over clean cloths and watch the cloth for color",
+   "watch": [
+    {
+     "see": "the cloth picks up color each time",
+     "means": "it is working",
+     "next": "keep going with the same cleaner; change only when nothing more comes up"
+    },
+    {
+     "see": "the hidden corner changes color",
+     "means": "this cleaner does not suit the carpet",
+     "next": "stop, rinse the corner, ask a carpet cleaner"
+    },
+    {
+     "see": "the mark is gone and comes back when dry",
+     "means": "soap or spill is still deep down",
+     "next": "rinse again with little water and press dry with a weight"
+    },
+    {
+     "see": "the mark stays after three rounds",
+     "means": "some marks do stay, also when done right",
+     "next": "stop before the carpet wears; ask a professional"
+    },
+    {
+     "see": "wants to try a second product at once",
+     "means": "natural when the first is slow",
+     "next": "rinse the first one out fully; never bleach with ammonia, vinegar or any other cleaner"
+    }
+   ],
+   "safety": "one product at a time, window open; never mix cleaners | no flammable solvent, and none near a flame or a heater | cleaners stay in their own bottle, locked up; if swallowed or in the eyes: Poison Help 1-800-222-1222 | children and pets off the spot until it is dry | wash hands after | no bleach on urine: it holds ammonia, together poison gas | a child does not help with blood or urine"
+  }
+ ],
+ "left_out": {
+  "carpet machines": "follow the maker",
+  "solvents": "flammable; for a professional"
+ },
+ "sources": [
+  "https://carpet-rug.org/?p=30891",
+  "https://www.cdc.gov/hygiene/about/cleaning-and-disinfecting-with-bleach.html",
+  "https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/chlorine.html",
+  "https://www.sherwin-williams.com/property-facility-managers/floorcovering/floorcovering-education/floorcovering-care/sw-art-pro-flcov-care-stain (summary only)",
+  "https://www.consumerreports.org/cleaning/stain-removal-guide/ (summary only)",
+  "https://doh.wa.gov/community-and-environment/contaminants/bleach-mixing-dangers"
+ ]
+}

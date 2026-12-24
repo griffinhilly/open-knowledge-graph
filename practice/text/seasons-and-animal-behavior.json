@@ -1,0 +1,144 @@
+{
+ "title": "Animals through the seasons",
+ "intro": "Your child is learning what animals do when food or water runs short, that hibernation is not sleep, and what tells an animal the season.",
+ "errors": {
+  "forgets-the-other-half": {
+   "means": "Your child may know one half of Earth only and think July is summer everywhere.",
+   "next": "Find Australia on a globe together."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way round, or started from the end.",
+   "next": "Ask, \"Which one is at the very start?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the start and the end but not the middle.",
+   "next": "Ask, \"Could this step happen if that one had not happened yet?\""
+  },
+  "thinks-animals-plan-like-people": {
+   "means": "Your child may give the animal a calendar, a memory of frost or a plan, as stories do.",
+   "next": "Ask, \"What could it notice today?\""
+  },
+  "thinks-birds-flee-the-cold": {
+   "means": "Your child may explain it by the cold only, since people leave the cold too.",
+   "next": "Ask, \"What does a swallow eat? Where is that food in January?\""
+  },
+  "thinks-hibernation-is-near-death": {
+   "means": "Your child may think heart and breath stop, since it looks like that.",
+   "next": "Say, \"They are slow, but they keep going all winter.\""
+  },
+  "thinks-hibernation-is-sleep": {
+   "means": "Your child may treat hibernation as a long sleep, as books often call it that.",
+   "next": "Ask, \"How cold does your body get at night?\""
+  },
+  "thinks-only-cold-is-hard": {
+   "means": "Your child may know cold winters and think warm places have no hard season.",
+   "next": "Ask, \"What happens to grass without rain?\""
+  },
+  "thinks-the-same-one-returns": {
+   "means": "Your child may think the same butterfly comes back, as birds do.",
+   "next": "Ask, \"How long does a butterfly live?\""
+  }
+ },
+ "lines": {
+  "sleep-or-more": "A ground squirrel is deep in hibernation. A dog sleeps on its rug. Who is this about? Tap one. Then tap the check mark.",
+  "sleep-or-more.hib": "In deep hibernation the body cools down to nearly the warmth of the burrow. Heart and breath get very slow.",
+  "sleep-or-more.sleep": "In ordinary sleep the body stays warm, and the animal wakes up quickly.",
+  "sleep-or-more.both": "Hibernating and sleeping animals are both alive and resting.",
+  "groundhog-year": "This is the year of a groundhog. Start when it wakes up. Tap them in order. Then tap the check mark.",
+  "groundhog-year.why": "It wakes in late winter, has young in spring, gets fat in late summer and hibernates from fall on.",
+  "swallow-year": "This is the year of a barn swallow in the north. Start in spring. Tap them in order. Then tap the check mark.",
+  "swallow-year.why": "It nests where the summer brings many insects, and leaves before they are gone.",
+  "squirrel-year": "This is about a gray squirrel and its acorns. Start on the oak. Tap them in order. Then tap the check mark.",
+  "squirrel-year.why": "It stores food in the fall and lives on it in winter. It does not hibernate.",
+  "season-why.cue": "What tells them the season? Tap one. Then tap the check mark.",
+  "season-why.cue.why": "Day length is the same every year on the same date. Weather and food decide the exact day.",
+  "season-why.feeder": "What does this show? Tap one. Then tap the check mark.",
+  "season-why.feeder.why": "Puffed-up feathers keep it warm as long as it finds enough to eat.",
+  "season-why.woken": "Why is that bad for them? Tap one. Then tap the check mark.",
+  "season-why.woken.why": "Warming up costs a great deal. If it happens too often, the fat does not last until spring. Nobody should enter such caves.",
+  "season-why.bear": "How is it different from a ground squirrel? Tap one. Then tap the check mark.",
+  "season-why.bear.why": "The squirrel cools down almost to freezing. A bear cools only by a few degrees and can wake up faster.",
+  "season-why.early-spring": "What may go wrong? Tap one. Then tap the check mark.",
+  "season-why.early-spring.why": "Birds that go by day length do not notice the early warmth. Scientists have seen this in some places.",
+  "season-why.south": "What do animals there do in July? Tap one. Then tap the check mark.",
+  "season-why.south.why": "Seasons are the other way round south of the equator.",
+  "season-why.dry-season": "What is the hard time there? Tap one. Then tap the check mark.",
+  "season-why.dry-season.why": "Food and water run short. Some animals walk to where it rains, and some rest in the mud.",
+  "season-why.fawn": "What is good about that time? Tap one. Then tap the check mark.",
+  "season-why.fawn.why": "Nobody plans it. Fawns born at that time lived more often and had young of their own.",
+  "season-why.monarch": "Who comes back to Canada the next summer? Tap one. Then tap the check mark.",
+  "season-why.monarch.why": "The butterfly starts back north in spring, lays eggs on the way and dies. Its children and grandchildren fly on to Canada. About the fourth generation flies to Mexico in the fall."
+ },
+ "tasks": {
+  "hibernating-or-sleeping": {
+   "title": "Hibernating or sleeping",
+   "about": "This checks whether your child can tell hibernation from sleep."
+  },
+  "one-animal-one-year": {
+   "title": "One animal's year",
+   "about": "This checks whether your child can put one animal's year in order."
+  },
+  "what-tells-them": {
+   "title": "What tells them",
+   "about": "This checks whether your child can find signals and reasons."
+  },
+  "will-the-fat-last": {
+   "title": "Will the fat last?",
+   "materials": "Paper and a pencil, and sixty strokes on paper or sixty paper clips.",
+   "setup": "A made-up animal goes into winter with sixty spoons of fat. Hibernating, it uses one spoon in three days. Each time it wakes up costs five spoons more. Awake and running about, it would use two spoons a day. The winter lasts {days} days.",
+   "say": "\"Will sixty spoons be enough? Guess first.\" Work it out. Fat for hibernating: {asleep}. Left over: {left}. So it can wake up {wake}. Awake all winter, it would need {awake} spoons. Ask, \"So what does hibernation save? What happens if people keep disturbing it? What must it do before winter?\" Then ask, \"What would you change to help it through a winter ten days longer?\"",
+   "watch": [
+    {
+     "see": "Compares the two ways of spending the winter.",
+     "means": "Your child may see that it is about energy, not about being tired.",
+     "next": "Ask, \"Why does a squirrel with a big store not need this?\""
+    },
+    {
+     "see": "Divides or multiplies the wrong way.",
+     "means": "Three days for one spoon is tricky.",
+     "next": "Draw three days and one spoon, again and again."
+    },
+    {
+     "see": "Says it could just eat something.",
+     "means": "That is right, if there were food.",
+     "next": "Ask, \"What does a groundhog eat? Where is that in January?\""
+    },
+    {
+     "see": "Says it sleeps because it is tired.",
+     "means": "This is the usual idea.",
+     "next": "Ask, \"How tired must one be to sleep for four months?\""
+    }
+   ],
+   "safety": "Paper clips: choking risk for a child under 3 or one who mouths things."
+  },
+  "a-season-notebook": {
+   "title": "A season notebook",
+   "materials": "A notebook, a pencil, and a window or a short walk.",
+   "setup": "Choose one place and one time of day. The best time of year is {when}. Write the date, the weather and the time of sunset each time.",
+   "say": "\"For ten minutes, once a week, for at least six weeks, write down {what}. What do you think will change?\" After six weeks ask, \"What changed? Did it go with the warmth, with the length of the day or with the food? How could you find out?\" One way: keep the notebook for a second year and compare. Ask, \"Who is here all year?\"",
+   "watch": [
+    {
+     "see": "Compares notes instead of guessing.",
+     "means": "Your child works as people do who study the seasons.",
+     "next": "Ask, \"Which surprise would you tell others about?\""
+    },
+    {
+     "see": "Writes only what is new or rare.",
+     "means": "These are more fun.",
+     "next": "Say, \"Zero is a result too. Write it down.\""
+    },
+    {
+     "see": "Stops after two weeks.",
+     "means": "Six weeks are long.",
+     "next": "Take two days a season, always the same ones."
+    },
+    {
+     "see": "Says they left because they were cold.",
+     "means": "This is the usual idea.",
+     "next": "Ask, \"What did they eat here? Is it still there?\""
+    }
+   ],
+   "safety": "Wild animals: look, never touch, chase, feed or pick up; a bat above all, alive or dead: a bat bite may not show and can give rabies, so call a doctor or health department after any contact. An animal bite: wash at once with soap and running water for 15 minutes, then call a doctor straight away. Droppings, nests and feathers: do not touch. Only plants you know are safe; no climbing plants on trunks (poison ivy, bare ones too); no berries, no mushrooms, nothing in the mouth. At a window: keep it closed, no climbing on the sill. Outdoors with a grown-up, away from cars and water."
+  }
+ }
+}

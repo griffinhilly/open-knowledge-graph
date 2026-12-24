@@ -1,0 +1,17 @@
+{
+ "id": "addition-subtraction-word-problems-1st",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"The student is correct: 15 + 9 = 24 books given away\"",
+   "new": "    - \"Nothing: the student is right that 15 + 9 = 24 books were given away\"",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"Subtract: 15 − 9 = 6 books given away, because 15 is all the books and 9 is a part\"",
+   "new": "    - \"Subtract: 15 − 9 = 6 books, because 15 is the whole and 9 is a part\"",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

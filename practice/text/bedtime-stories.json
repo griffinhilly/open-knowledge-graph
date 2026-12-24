@@ -1,0 +1,159 @@
+{
+ "title": "Bedtime stories",
+ "intro": "Your child is learning that a story can be part of the time before sleep, read from a book or told. A quiet voice and a slow pace can make it feel calmer, and a story can stop tonight and go on tomorrow. Families do this in different ways.",
+ "errors": {},
+ "tasks": {
+  "wide-awake-toy": {
+   "title": "The wide-awake toy",
+   "materials": "A soft toy, and a blanket or towel.",
+   "setup": "Let your child tuck the toy in. Then tell it this line much too fast and loudly: \"{line}\"",
+   "say": "\"Oh no, Toy is wide awake. How could we tell it for sleeping time?\" Your child can tell the line, or tell you how to. Slower, softer and lower are all good ways.",
+   "watch": [
+    {
+     "see": "Goes slower or softer.",
+     "means": "Your child may know how a voice can calm a story.",
+     "next": "Ask, \"What else could we make quiet?\""
+    },
+    {
+     "see": "Tells you to whisper.",
+     "means": "Your child knows a way and gives it to you as a rule.",
+     "next": "Whisper it. Let your child listen and decide if the toy is sleepy."
+    },
+    {
+     "see": "Makes it louder and sillier.",
+     "means": "Your child may like the joke more. That is fine, though it wakes everyone up.",
+     "next": "Play it again in the daytime."
+    },
+    {
+     "see": "Stops the story and just pats the toy.",
+     "means": "Patting is another good way to calm.",
+     "next": "Say the line very slowly while your child pats."
+    }
+   ],
+   "safety": "The toy bedding is for the toy. Keep soft toys and loose blankets out of the sleeping place of a baby under one."
+  },
+  "two-night-story": {
+   "title": "A two-night story",
+   "materials": "Nothing needed. A book with a paper bookmark works too.",
+   "setup": "On the first night, tell part one: {one}",
+   "say": "That night, say, \"The rest is for tomorrow.\" Next night, ask, \"What happened so far?\" Wait. Then tell part two: {two} The main thing from part one is this: {key}.",
+   "watch": [
+    {
+     "see": "Tells the main thing in their own words.",
+     "means": "Your child may be holding a story over a whole day.",
+     "next": "Ask what they think comes next, then tell part two."
+    },
+    {
+     "see": "Remembers one small bit.",
+     "means": "One bit is a way back in.",
+     "next": "Say that bit, then add the rest."
+    },
+    {
+     "see": "Remembers nothing, or is too tired.",
+     "means": "A day is long, and being sleepy is different from forgetting.",
+     "next": "Tell part one again, then part two."
+    },
+    {
+     "see": "Wants part two on the first night.",
+     "means": "The story has caught your child.",
+     "next": "Tell it. Keep the two-night way for another time."
+    },
+    {
+     "see": "Tells a different story.",
+     "means": "Your child may have made it up overnight.",
+     "next": "Enjoy it, then say, \"In mine there was...\""
+    }
+   ]
+  },
+  "eyes-shut-story": {
+   "title": "Pictures in your head",
+   "materials": "Just your voice.",
+   "setup": "Keep the lights low, with your child lying down or on your lap. Eyes can be shut if your child likes that.",
+   "say": "Tell this slowly, with no pictures to look at: \"{story}\" Then ask, \"What did you see in your head?\" Any picture is right. You can tell yours afterward.",
+   "watch": [
+    {
+     "see": "Tells you something they imagined.",
+     "means": "Your child may be making pictures from words.",
+     "next": "Ask about one thing, such as, \"What color was it?\""
+    },
+    {
+     "see": "Adds things the story did not say.",
+     "means": "Imagining does that.",
+     "next": "Say, \"I like that. Let's put it in tomorrow.\""
+    },
+    {
+     "see": "Says \"nothing.\"",
+     "means": "Some people do not see pictures in their head. Your child may also be sleepy.",
+     "next": "Tell what you pictured, or stop there."
+    },
+    {
+     "see": "Falls asleep.",
+     "means": "The day is done.",
+     "next": "Nothing more tonight."
+    }
+   ]
+  },
+  "story-helper": {
+   "title": "Your story job",
+   "materials": "You need {needs}.",
+   "setup": "Before the story, give your child this job: {job}.",
+   "say": "\"Tonight you do this part: {job}.\" Then {go}. Keep the same job for a few nights if your child likes it.",
+   "watch": [
+    {
+     "see": "Does the job in their own way.",
+     "means": "Your child is taking a part in story time.",
+     "next": "Say thank you and keep it their job."
+    },
+    {
+     "see": "Wants every job.",
+     "means": "Your child likes being in charge.",
+     "next": "Have one job each and swap tomorrow."
+    },
+    {
+     "see": "Does not want a job.",
+     "means": "Your child may just want to listen.",
+     "next": "Do it yourself and offer again another night."
+    },
+    {
+     "see": "Uses the job to make bedtime longer.",
+     "means": "This is a common thing to try.",
+     "next": "Say kindly, \"One time, then the light goes out.\""
+    }
+   ]
+  },
+  "toy-had-a-day": {
+   "title": "The hero's day",
+   "materials": "A soft toy, or nothing.",
+   "setup": "Keep the lights low. Tonight the hero is {hero}.",
+   "say": "Begin with \"Today, {hero}...\" and add one small thing that really happened today. Let your child add the next thing. End with \"And then {hero} went to bed.\"",
+   "watch": [
+    {
+     "see": "Adds something from the day.",
+     "means": "Your child may be turning the day into a story.",
+     "next": "Ask, \"And then?\""
+    },
+    {
+     "see": "Makes the hero do something silly.",
+     "means": "Your child is playing with the story.",
+     "next": "Follow along, and end it quietly."
+    },
+    {
+     "see": "Brings up something hard from the day.",
+     "means": "Your child may want to talk about it.",
+     "next": "Listen, and put the story down for now."
+    },
+    {
+     "see": "Only listens.",
+     "means": "Listening is fine at the end of a day.",
+     "next": "Tell three small things yourself and end it."
+    }
+   ],
+   "values": {
+    "a toy bear": "the toy bear",
+    "a small fox": "the small fox",
+    "a sleepy dragon": "the sleepy dragon",
+    "a very old turtle": "the very old turtle"
+   }
+  }
+ }
+}

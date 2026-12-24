@@ -1,0 +1,152 @@
+{
+ "title": "Shortcuts worth learning",
+ "intro": "Learning which key shortcuts are worth it: the ones for jobs you do often or that take long with the mouse.",
+ "errors": {
+  "swaps-ctrl-only": {
+   "means": "Swapping the first key is right for copy, paste, save and undo, but not for all.",
+   "next": "Say: \"A good first guess. Let's check it in the menu.\""
+  },
+  "keeps-the-old-keys": {
+   "means": "The fingers may remember the keys of the other machine.",
+   "next": "Put a note at the screen for the first days."
+  },
+  "takes-another-key": {
+   "means": "It may be a guess.",
+   "next": "Look in the menu, or on the help page of the maker."
+  },
+  "closes-too-much": {
+   "means": "The learner may not know that a Mac keeps a program open with no window.",
+   "next": "Look together for the dot under the icon."
+  },
+  "closes-too-little": {
+   "means": "The learner may be thinking of Windows, where the choice comes first.",
+   "next": "Look together: \"Is the file still in the old place?\""
+  }
+ },
+ "lines": {
+  "over.redo": "Which keys do it there? Tap one. Then tap the check mark.",
+  "over.redo.why": "Mac redo is mostly undo plus Shift. In a browser, Command+Y opens history. Word on a Mac also takes Command+Y.",
+  "over.word": "Which keys do it there? Tap one. Then tap the check mark.",
+  "over.word.why": "On a Mac, Command+Left arrow goes to the start of the line.",
+  "over.copy": "Which keys do it there? Tap one. Then tap the check mark.",
+  "over.copy.why": "For most daily jobs, Command takes the place of Ctrl.",
+  "over.switch": "Which keys do it there? Tap one. Then tap the check mark.",
+  "over.switch.why": "Command+Tab goes through the open programs.",
+  "over.close": "Which keys do it? Tap one. Then tap the check mark.",
+  "over.close.why": "Command+Q ends the whole program, with all its windows.",
+  "over.chrome": "Which keys do it there? Tap one. Then tap the check mark.",
+  "over.chrome.why": "Launcher or Search with an arrow works as Home and End. Ctrl moves one word.",
+  "over.chundo": "Which keys do it there? Tap one. Then tap the check mark.",
+  "over.chundo.why": "Windows and Chromebook share most of the pairs with Ctrl.",
+  "over.files": "Which keys then move it? Tap one. Then tap the check mark.",
+  "over.files.why": "Mac decides at the end: Command+V copies, Option+Command+V moves.",
+  "over.fdel": "How do you take away the next letter there? Tap one. Then tap the check mark.",
+  "over.fdel.why": "With Fn held down, the key Delete works forward."
+ },
+ "tasks": {
+  "on-another-machine": {
+   "title": "On another machine",
+   "about": "This checks whether the learner can find the keys for the same job on a Mac or a Chromebook."
+  },
+  "hand-against-hand": {
+   "title": "Mouse against keys",
+   "materials": "A computer, a practice page with some lines of text, and a clock showing seconds.",
+   "setup": "Choose this job: {job}. With the mouse only, use the menu. With keys only, use: {keys}.",
+   "say": "Ask first: \"Which is quicker, and by how much?\" Take the time for five tries with the mouse, five with keys, then five with keys again. Ask: \"What changed between the two rounds with keys? For whom, or when, would the mouse still be better?\"",
+   "watch": [
+    {
+     "see": "Sees that the second round with keys is quicker.",
+     "means": "May understand the slow start.",
+     "next": "Ask: \"What would ten days do?\""
+    },
+    {
+     "see": "The mouse wins.",
+     "means": "This can happen, above all in the first round.",
+     "next": "It is a true result. Ask whether this job comes often enough to go on."
+    },
+    {
+     "see": "Says keys are always better.",
+     "means": "That goes too far.",
+     "next": "Ask: \"And for drawing, or for a program you use once a year?\""
+    },
+    {
+     "see": "Turns it into a contest with others.",
+     "means": "It is fun, but it hides the point.",
+     "next": "Each person compares with their own first time."
+    }
+   ],
+   "safety": "Use a file made for practice, with made-up text: no real names, addresses or passwords. Keep a loose hand, a straight wrist and the elbow close to the body. Stop and rest if a hand, wrist or arm hurts.",
+   "values": {
+    "Ctrl and C, Ctrl and V; on a Mac with Command": "Ctrl and C, then Ctrl and V, with Command on a Mac",
+    "Ctrl and S; on a Mac Command and S": "Ctrl and S, on a Mac Command and S",
+    "Ctrl and F, then type it; on a Mac Command and F": "Ctrl and F, then type the word, with Command on a Mac",
+    "Alt and Tab; on a Mac Command and Tab, which goes from program to program": "Alt and Tab, on a Mac Command and Tab, which goes from program to program"
+   }
+  },
+  "which-three-are-worth-it": {
+   "title": "Which are worth it",
+   "materials": "Paper and pencil.",
+   "setup": "Read this aloud: {person}.",
+   "say": "Ask: \"Which shortcuts should this person learn first, and why?\" One answer: {best}, since {why}. The learner marks each copy, save, find, undo and switch done today. Tomorrow, choose one and put it on a card at the screen. After a week ask: \"Does your hand do it by itself?\" Then choose the next.",
+   "watch": [
+    {
+     "see": "Counts how often before choosing.",
+     "means": "May see what makes a shortcut worth it.",
+     "next": "Ask: \"And one that is rare but saves a lot of trouble?\""
+    },
+    {
+     "see": "Wants to learn a list of a hundred.",
+     "means": "The learner is eager.",
+     "next": "Ask: \"How many of them would you have used today?\""
+    },
+    {
+     "see": "Goes back to the mouse after two days.",
+     "means": "This is very common, also in people who know the keys.",
+     "next": "Choose one only, and use it every time for a week."
+    },
+    {
+     "see": "Says they do not need any.",
+     "means": "That can be true.",
+     "next": "Respect it, and ask again when some job gets tiresome."
+    }
+   ],
+   "safety": "The marks are for the learner alone. Nobody checks what was done on the computer.",
+   "values": {
+    "one saves way, the other saves the work": "one saves time and the other saves the work"
+   }
+  },
+  "ask-the-menu": {
+   "title": "Ask the menu",
+   "materials": "A computer, a program with a practice page open, and paper and pencil.",
+   "setup": "Open {where}. The keys are at the right end of many lines. If none are there, hold the arrow over a button until its name appears.",
+   "say": "Say: \"Find one pair of keys that is new to you.\" Ask: \"What do you think it does? Is it safe to try here?\" Good to know: {care}. Try it on the practice page. Write it down in your own words. Ask: \"How would you find keys in a new program?\"",
+   "watch": [
+    {
+     "see": "Guesses, tries it on the practice page and checks.",
+     "means": "May be able to learn any program this way.",
+     "next": "Try a program neither of you knows."
+    },
+    {
+     "see": "Presses pairs at random.",
+     "means": "It is quick, and sometimes it closes something.",
+     "next": "Say: \"Read first, then press.\""
+    },
+    {
+     "see": "A window or a tab closes.",
+     "means": "A neighbor key was hit.",
+     "next": "Open it again. In many browsers Ctrl, Shift and T brings back a tab, on a Mac Command, Shift and T."
+    },
+    {
+     "see": "Finds no keys in the menus.",
+     "means": "Phones, tablets and some programs show none.",
+     "next": "Look in the help, or hold Command on an iPad with a keyboard."
+    }
+   ],
+   "safety": "Use a file made for practice, with made-up text: no real names, addresses or passwords. Save other work first.",
+   "values": {
+    "most lines act on what is marked; Undo takes them back": "most lines act on what is marked, and Undo takes them back",
+    "Close and Quit are here too; save first": "Close and Quit are here too, so save first"
+   }
+  }
+ }
+}

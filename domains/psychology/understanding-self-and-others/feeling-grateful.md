@@ -20,57 +20,67 @@ status: draft
 # Feeling Grateful
 
 ## Core Idea
-Gratitude is the warm feeling of appreciation you get when you notice the good things in your life — a kind friend, a delicious meal, a beautiful day. Practicing gratitude does not mean ignoring problems. It means training yourself to notice what is going well alongside what is hard. People who practice gratitude regularly tend to feel happier and more connected to others.
+Gratitude is a warm, glad feeling about something good that came to you, such as a kind friend, a good meal or a fine day. It does not mean ignoring problems, and glad and sad can be there together. Some people like to look for one good thing in the day. You may, and you need not. Nobody can order someone to feel grateful.
 
 ## How It's Best Learned
-Start a daily or weekly gratitude practice — sharing three things you are grateful for. Write thank-you notes to people who have helped you. Discuss the difference between things you need and extras, and how noticing what you already have can shift your mood.
+Go first, now and then. Say one small thing that was good today, such as the sun on your chair. Your child may add one or not. On a bad day it is fine to say, "Today was hard." Never use this as an answer to "I am sad" or "That is unfair."
+
+Look behind an ordinary thing, such as bread. Ask, "Who had a hand in it?"
+
+For a thank-you note, name what the person did and what it was good for: "Thank you for holding the ladder. I felt safe." You may ask for good manners, but the feeling is your child's own.
+
+Say that a present is not a price: you can be thankful and still say no. Tell your child, "If someone gives you things and wants something that feels wrong, or says never tell, tell me."
+
+Keep no list to fill and give no prize. Studies found little or no gain in happiness for children, so do this only if you both like it.
+
+If your child is stuck, leave it out for a few weeks.
 
 ## Common Misconceptions
 - Thinking gratitude means you are not allowed to complain or feel upset; you can be grateful and still acknowledge when things are hard.
-- Believing gratitude is just about saying 'thank you'; true gratitude is a feeling of genuine appreciation, not just good manners.
-- Assuming gratitude comes naturally; like any skill, noticing good things takes practice, especially when life is difficult.
+- Believing gratitude is just about saying 'thank you'; being grateful is a feeling, and saying thank you is something you do. One can come without the other.
+- Some children think they must feel grateful for every present. The feeling cannot be ordered, and saying thank you can be plain politeness, which is fine. Say, 'You can thank Grandma for her work and still not like the sweater.'
 
 ## Questions
 
 ```yaml
 - question: "What is gratitude?"
   type: multiple-choice
-  options: ["Pretending to be happy when you are not", "A real feeling of appreciation for good things in your life", "Only something rich people feel", "Something you should feel all the time about everything"]
+  options: ["Pretending to be happy when you are not", "A glad feeling about something good that came to you", "Only something rich people feel", "Something you should feel all the time about everything"]
   answer: 1
-  explanation: "Gratitude is genuinely appreciating the good things in your life — your friends, your family, kind people, things you have, experiences you enjoy. It is a real feeling, not fake."
+  explanation: "You can be glad about a friend, a good meal, a kind word or a fine day. It may be a small feeling, and nobody has to feel it."
 
 - question: "You should only feel grateful for big, expensive things."
   type: true-false
   answer: false
-  explanation: "Gratitude is just as real for small things. A nice conversation with a friend, a favorite meal, sunshine on a nice day, or help from someone are all worth appreciating."
+  explanation: "You can be grateful for small things too. A nice conversation with a friend, a favorite meal, sunshine on a nice day, or help from someone are all worth appreciating."
 
-- question: "True or false: Feeling grateful makes hard things hurt less."
+- question: "True or false: You can feel grateful and sad at the same time."
   type: true-false
   answer: true
-  explanation: "When you notice things you are grateful for, even in hard times, it helps your brain not get stuck only on the bad. Gratitude does not make the hard thing go away, but it helps balance your perspective."
+  explanation: "Two feelings can be there at once. Say your friends help you pack for a move. You are glad of the help and sad to leave. Feeling grateful does not have to take the sad feeling away."
 
 - question: "What is a way to practice gratitude?"
   type: multiple-choice
-  options: ["Never admit that anything is hard", "Notice three things you appreciated that day, no matter how small", "Only say thank you when someone gives you a gift", "Assume good things should just happen without appreciation"]
+  options: ["Never admit that anything is hard", "Notice something small that was good, if you like", "Only say thank you when someone gives you a gift", "Assume good things should just happen without appreciation"]
   answer: 1
-  explanation: "Noticing small good things — a kind word, a good meal, time with a friend — trains your brain to see what is going well, not just what is wrong."
+  explanation: "One way is to notice a small good thing, such as a kind word or a good meal. You do it only if you like it."
 
 - question: "What are three things you feel grateful for and why?"
   type: short-answer
   answer: "My best friend because she makes me laugh. My dog because he is cute and cuddles with me. My teacher because she explains things clearly."
-  explanation: "A good answer shows awareness of multiple sources of gratitude across different areas (relationships, pets, people who help) and explains why each one matters."
+  explanation: "This is about your own feelings, so it is not marked. Any answer is fine, also a different feeling, a drawing or none. For the grown-up: if an answer worries you, stay calm, listen, thank the child and get help."
 ```
 
 ## Explainer
 
-**Gratitude** is a real feeling of appreciation for the good things in your life. It is not about pretending everything is perfect or ignoring things that are hard. It is about noticing the good alongside everything else — the people who care about you, the things you have, the experiences you enjoy, and the small kindnesses that happen every day.
+**Gratitude** is a glad feeling about something good that came to you. It is not about pretending everything is perfect or ignoring things that are hard. It is about noticing the good alongside everything else — the people who care about you, the things you have, the experiences you enjoy, and the small kindnesses that happen every day.
 
-When you feel **grateful**, something shifts inside you. Your mood lifts a little. You feel less alone. Your brain stops focusing so hard on what is wrong and starts noticing what is right. This is not about being fake or ignoring real problems. It is about balance.
+Feeling **grateful** can be warm and light. It can be small and short. It does not have to push other feelings away. You can be grateful and cross on the same day.
 
-**Gratitude works best when it is real**. Do not say thank you to something you do not actually appreciate, just because you think you should. Real gratitude is for the things that actually matter to you. Maybe you are grateful for your friend's sense of humor. Maybe you are grateful that your teacher is patient. Maybe you are grateful for your dog or your warm bed or the rain. These are all real and worthy of appreciation.
+Nobody can order this feeling, so **you do not have to make yourself feel it**. Saying thank you is something else: a polite word for what someone did for you. You can say thank you for the work even when you do not like the present. You may be grateful for a friend's jokes, a patient teacher, your dog, a warm bed or the rain. A present or a favor does not mean that you owe something back. You may still say no.
 
-One powerful practice is to **notice one thing a day that you felt grateful for**. Not in a fake way — just genuinely noticing. 'Today I was grateful that my mom made my favorite dinner.' 'Today I was grateful when my friend helped me with a hard problem.' These small moments of appreciation add up and change how you see your life.
+If you like, **notice one good thing now and then**, such as a favorite dinner or a friend who helped with a hard problem. Not every day needs one. On a hard day you may just say that it was hard.
 
-**Expressing gratitude** also strengthens your relationships. When you tell someone 'Thank you, that meant a lot' or 'I appreciate how you listened to me,' they feel valued, and the relationship gets stronger. And you feel good too, knowing you noticed something good they did.
+**Expressing gratitude** can be nice for the other person. When you tell someone 'Thank you, that meant a lot' or 'I appreciate how you listened to me,' it can please them to hear what it was good for.
 
-Over time, practicing gratitude does something amazing: it makes you happier and more resilient. When hard things happen, you can still notice what you are grateful for. This does not mean the hard thing is okay, but it means you do not get completely stuck in the sadness. You remember that good things exist too.
+Some people like to think of good things in the evening. Studies with children have not shown that it makes them much happier. When something hard happens, you do not have to look for the good in it. You can be sad, tell someone and get help.

@@ -1,0 +1,139 @@
+{
+ "title": "Telling flat shapes apart",
+ "intro": "Your child is learning to describe shapes by their sides, angles, parallel sides and fold lines (lines of symmetry). A square keeps every rule for a rectangle and one more.",
+ "errors": {
+  "mixes-two-names": {
+   "means": "Your child may be mixing up two rules.",
+   "next": "Say the rule: a rhombus has 4 equal sides; a rectangle has 4 right angles."
+  },
+  "goes-by-the-look": {
+   "means": "Your child may be going by the look.",
+   "next": "Compare its sides and hold a paper corner in it."
+  },
+  "folds-corner-to-corner": {
+   "means": "Your child may think that two equal halves are enough.",
+   "next": "Fold a sheet of paper that way and ask, \"Do the edges meet?\""
+  },
+  "any-line-through-the-middle": {
+   "means": "Your child may be looking for the middle only.",
+   "next": "Trace the shape, cut it out and fold it there."
+  },
+  "cuts-beside-the-middle": {
+   "means": "Your child may not be comparing the two sides.",
+   "next": "Compare how much of the shape lies on each side of the line."
+  },
+  "misses-that-it-is-enough": {
+   "means": "Your child may not be putting the two clues together.",
+   "next": "Try to draw another shape that fits all of it."
+  },
+  "stops-at-the-first-shape": {
+   "means": "Your child may be stopping at the first shape that comes to mind.",
+   "next": "Try to draw one that fits and is not a square."
+  }
+ },
+ "tasks": {
+  "find-the-shape-by-its-rule": {
+   "title": "Find the shape by rule",
+   "about": "This checks whether your child can find a drawn rhombus or rectangle, turned or special."
+  },
+  "where-would-it-fold": {
+   "title": "Where would it fold?",
+   "about": "This checks whether your child can find the line of symmetry, and not the diagonal of a rectangle."
+  },
+  "must-it-be-a-square": {
+   "title": "Must it be a square?",
+   "about": "This checks whether your child can tell whether a clue leaves only the square."
+  },
+  "lean-it-over": {
+   "title": "Lean it over",
+   "materials": "You need {sides}, of stiff cardboard, with a hole near each end. Also 4 paper fasteners, a sheet with a square corner, paper, a pencil and blunt scissors.",
+   "setup": "Join the strips at the ends so that they can turn. Push the shape into {start}.",
+   "say": "Ask, \"What can you tell me about its sides, its angles, its fold lines?\" Before pushing, ask, \"If we lean it over, what will stay the same and what will change?\" Lay it on paper and draw along the inside edges. Lean it gently and draw along the inside again. Cut out both drawings and fold them to check the fold lines. Answer: it becomes {now}. What stays: {stay}. What goes: {go}.",
+   "watch": [
+    {
+     "see": "Checks sides, angles and fold lines one after the other.",
+     "means": "Your child may be thinking in attributes.",
+     "next": "Ask, \"Can you make all four angles acute?\" (No: two are always obtuse once it leans.)"
+    },
+    {
+     "see": "Says it is a completely new shape and nothing stayed.",
+     "means": "Your child may be going by the look.",
+     "next": "Lay a finger on one side and ask, \"Is it longer now?\""
+    },
+    {
+     "see": "Thinks the angles stayed the same, since the strips did.",
+     "means": "Your child may be mixing up side and angle.",
+     "next": "Hold the paper corner in it before and after."
+    },
+    {
+     "see": "Gives it a homemade name, such as slanted box.",
+     "means": "Your child may see what changed but not know the word.",
+     "next": "Say, \"That fits. The name for it is {now}.\""
+    }
+   ],
+   "safety": "Paper fasteners are a choking risk for a child under 3 or one who mouths things. They have sharp ends: you make the holes and put the fasteners away after. Keep fingers out of the corners when it leans. Use blunt scissors, sitting down."
+  },
+  "as-few-clues-as-you-can": {
+   "title": "As few clues as you can",
+   "materials": "Paper and pencil for both of you.",
+   "setup": "Write on a slip and give it to your child: {shape}. Play as if you did not know what is on it.",
+   "say": "Say, \"Tell me about your shape, but not its name. Use as few clues as you can.\" Draw something that fits the words but is, if possible, not what your child had in mind. Ask, \"Is that your shape? If not, which clue is missing?\" Clues that will do: {clue}. Not enough: {slip}.",
+   "watch": [
+    {
+     "see": "Adds just the clue that shuts out your drawing.",
+     "means": "Your child may see what a clue does.",
+     "next": "Ask, \"Is there a clue you could leave out now?\""
+    },
+    {
+     "see": "Says what it looks like, such as a door or a roof.",
+     "means": "That is a natural start.",
+     "next": "Ask, \"How would you say it with sides and angles?\""
+    },
+    {
+     "see": "Gives many clues, all true.",
+     "means": "That is right, only more than needed.",
+     "next": "Cross out one at a time and ask, \"Does it still have to be that shape?\""
+    },
+    {
+     "see": "Gives a clue that is not true of the shape.",
+     "means": "Your child may be mixing up two shapes.",
+     "next": "Draw the shape and test the clue on it."
+    }
+   ]
+  },
+  "alike-and-not-alike": {
+   "title": "Alike and not alike",
+   "materials": "Paper, blunt scissors, and a sheet with a square corner.",
+   "setup": "Cut out {a} and {b}.",
+   "say": "Say, \"Find as many things as you can that are true of both. Then find what is true of only one.\" Test with folding and with the paper corner. Answer: both have {same}. Not true of both: {diff}.",
+   "watch": [
+    {
+     "see": "Tests before saying it.",
+     "means": "Your child may trust attributes more than the look.",
+     "next": "Ask, \"Which third shape would share all of the first list?\""
+    },
+    {
+     "see": "Names color, size or what it looks like.",
+     "means": "That is true, but it does not tell the kind of shape.",
+     "next": "Ask, \"Would that still be so if I drew it larger?\""
+    },
+    {
+     "see": "Finds something not on this list.",
+     "means": "That is good, if a test shows it.",
+     "next": "Test it together."
+    },
+    {
+     "see": "Stops after the number of sides.",
+     "means": "That is the easiest thing to see.",
+     "next": "Ask, \"What about the corners? And folding?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Small paper pieces are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "enough": "This is a clue to a closed shape with 4 straight sides. Must it be a square? Tap one. Then tap the check mark.",
+  "enough.yes": "The clues together give 4 equal sides and 4 right angles. Only a square has both.",
+  "enough.no": "Another shape fits the clue too, or a square does not fit it at all."
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "title": "One-point perspective",
+ "intro": "Your child is learning that edges running straight away lead to one point on a line as high as the eyes, while upright and sideways edges stay as they are.",
+ "errors": {
+  "sends-it-to-the-point": {
+   "means": "Your child may think that every line goes there.",
+   "next": "Ask, \"Walking along this edge, would you go away from you, up, or sideways?\""
+  },
+  "keeps-it-flat": {
+   "means": "Your child knows that the real edge is level.",
+   "next": "Hold a pencil along that edge in a photo."
+  },
+  "wrong-group": {
+   "means": "This may be a slip.",
+   "next": "Point along the edge with your arm."
+  },
+  "forgets-the-eye": {
+   "means": "Your child may think of the horizon only as a place far off.",
+   "next": "Sit down and ask, \"What is level with your eyes now?\""
+  },
+  "sizes-only": {
+   "means": "One half of it is right.",
+   "next": "Look at a fence in a photo and ask, \"What do the gaps do?\""
+  },
+  "one-point-for-all": {
+   "means": "Your child has a new tool and may use it everywhere.",
+   "next": "Ask, \"Do you look at a wall or at a corner?\""
+  }
+ },
+ "tasks": {
+  "which-way-does-the-edge-go": {
+   "title": "Which way?",
+   "about": "This checks whether your child knows which way an edge goes in the drawing."
+  },
+  "where-are-the-eyes": {
+   "title": "Where are the eyes?",
+   "about": "This checks whether your child can tell from a drawing where the eyes were."
+  },
+  "where-do-the-edges-meet": {
+   "title": "Where do edges meet?",
+   "materials": "A printed photo of {picture}, taken straight ahead, or a page from a magazine. A ruler, a pen and a bigger sheet of paper under it.",
+   "setup": "Tape the photo onto the bigger sheet. Look for edges that lead away from you: {edges}.",
+   "say": "\"Put a dot where you think they will meet.\" Lay the ruler along one edge and draw on, far across the photo, then the next one. Ask, \"Where do most lines cross? How far off was the bet?\" Draw a level line through the crossing, which is as high as the camera. Ask, \"What lies above it, what below? Was the camera held high or low? Which edges do not go to the point at all?\"",
+   "watch": [
+    {
+     "see": "Lines from above fall, lines from below rise.",
+     "means": "Your child may see that both lead to one place.",
+     "next": "Ask, \"And an edge exactly as high as the camera?\""
+    },
+    {
+     "see": "The lines miss each other a little.",
+     "means": "A thick pen, short edges or a wide lens that bends can do that.",
+     "next": "Take the longest edges. A small patch is good enough."
+    },
+    {
+     "see": "Two crossings lie far apart.",
+     "means": "The photo was taken at an angle.",
+     "next": "That is another kind. Choose one taken straight ahead."
+    },
+    {
+     "see": "Takes an upright edge too.",
+     "means": "Every line looks the same to your child now.",
+     "next": "Ask, \"Would you walk away along it?\""
+    }
+   ],
+   "safety": "Photos from print or from a grown-up’s camera; nobody stands in a street or on railroad tracks to take one. Pencils and pens: point down when walking about."
+  },
+  "three-boxes-one-point": {
+   "title": "Three boxes, one point",
+   "materials": "Paper, a ruler, a sharp pencil and an eraser.",
+   "setup": "Your child draws a level line across the sheet and a dot on it. Then three small squares, all to one side of the dot, none over or under it: one below the line, one above it, one that the line runs through.",
+   "say": "\"From each corner, draw a light line to the dot, but none that runs through the square.\" Your child chooses how far back the box goes. Draw its back edges between the light lines, upright and level like the front. The box on the line needs only an upright one. Darken the box and rub out the rest. Ask of each, \"Do you see its top, its bottom, or neither? Why?\" Then: {extra}",
+   "watch": [
+    {
+     "see": "The back edges stay level and upright.",
+     "means": "Your child may know what goes to the point and what does not.",
+     "next": "Ask, \"How would you put a door on the side of the box?\""
+    },
+    {
+     "see": "The back edges slant.",
+     "means": "Your child is drawing them by feeling.",
+     "next": "Ask, \"Which front edge is this one the twin of?\""
+    },
+    {
+     "see": "Draws lines through the front.",
+     "means": "That is like a box of glass, and also right.",
+     "next": "Dot the hidden ones."
+    },
+    {
+     "see": "The box on the line shows one side, but no top and no bottom.",
+     "means": "That is just as it should be.",
+     "next": "Ask, \"How high is it, compared with your eyes?\""
+    }
+   ],
+   "safety": "Pencils and pens: point down when walking about. Small eraser: choking risk for a child under 3 or one who mouths things."
+  },
+  "sit-down-and-look-again": {
+   "title": "Sit down, look again",
+   "materials": "Paper with two frames, a pencil and bits of masking tape.",
+   "setup": "Clear the floor in {place}. Your child stands at one end.",
+   "say": "\"Look straight ahead, chin level. Find {find}.\" You put a bit of tape there. Then your child sits on the floor, looks straight ahead and says where the tape goes now. Draw both quickly, standing and sitting: first the level line at eye height, then the edges that lead away. Ask, \"What do you see in one and not the other? How does a baby on the floor see this room? A bird?\"",
+   "watch": [
+    {
+     "see": "The line moves down when sitting.",
+     "means": "Your child may be linking line and eyes.",
+     "next": "Ask, \"What would the line do if you grew all night?\""
+    },
+    {
+     "see": "Looks down instead of straight ahead.",
+     "means": "The head tips.",
+     "next": "A book held level at the nose helps."
+    },
+    {
+     "see": "Draws both frames the same.",
+     "means": "Your child is drawing the room they know.",
+     "next": "Ask, \"Can you see the top of the table from here? Look.\""
+    },
+    {
+     "see": "The table top turns into a thin strip.",
+     "means": "Your child has really seen it.",
+     "next": "Ask, \"When would it vanish?\""
+    }
+   ],
+   "safety": "Feet on the floor, no chair, no ladder: you put up the high tape. Door closed, so that nobody bumps into your child on the floor. Stove off. Pencils and pens: point down when walking about.",
+   "values": {
+    "something on the end wall just as high as your eyes: a light switch, a picture, a mark on the door": "something on the end wall just as high as your eyes: a light switch, a picture, a mark on the door"
+   }
+  },
+  "the-street-with-a-mistake": {
+   "title": "Find the mistake",
+   "materials": "Paper, a ruler and two colors of pencil.",
+   "setup": "Draw a quick street with a level line, a point, a road and houses on both sides. Put in one mistake on purpose: {wrong}.",
+   "say": "\"Something is odd here. What?\" Your child points first, then tests with the ruler, then mends it in the other color. For you: {cure}. Ask, \"Did you see it with your eyes first or with the ruler?\" Then your child draws a street with one mistake for you. Ask, \"Could an artist do it wrong on purpose? Why?\"",
+   "watch": [
+    {
+     "see": "Names what the edge should do.",
+     "means": "Your child may have the reason.",
+     "next": "Ask, \"Which other edges must do the same?\""
+    },
+    {
+     "see": "Finds another mistake, one that you did not plan.",
+     "means": "That is likely in a quick drawing.",
+     "next": "Thank your child and mend it too."
+    },
+    {
+     "see": "Feels that it is odd but cannot say where.",
+     "means": "The eye is ahead of the words.",
+     "next": "Cover half of the street, then the other half."
+    },
+    {
+     "see": "Says it is no mistake, it is a funny house.",
+     "means": "That is possible in art.",
+     "next": "Say, \"Right. And if it should look real?\""
+    }
+   ],
+   "safety": "Pencils and pens: point down when walking about."
+  }
+ },
+ "lines": {
+  "edge": "You look straight down a hallway. How do you draw this edge? Tap one. Then tap the check mark.",
+  "edge.p": "This edge runs straight away from you, so it leads to the point.",
+  "edge.u": "This edge stands upright, and upright edges stay upright here.",
+  "edge.l": "This edge runs from left to right in front of you, so it stays level.",
+  "eye.box": "Which side can you see besides the front? Tap one. Then tap the check mark.",
+  "eye.box.why": "Below the line means below your eyes. So you look down on it.",
+  "eye.lamp": "What do you see of it besides the front? Tap one. Then tap the check mark.",
+  "eye.lamp.why": "Above the line means above your eyes. So you look up at it.",
+  "eye.sit": "Where is the horizon line now? Tap one. Then tap the check mark.",
+  "eye.sit.why": "It is always as high as your eyes. The point goes down with it.",
+  "eye.posts": "How do you draw them? Tap one. Then tap the check mark.",
+  "eye.posts.why": "The gaps are lengths too, so they shrink like the posts.",
+  "eye.ant": "Where is the horizon line? Tap one. Then tap the check mark.",
+  "eye.ant.why": "The eyes of an ant are close to the floor. Nearly everything stands above its line.",
+  "eye.side": "Which wall takes up more room on the paper? Tap one. Then tap the check mark.",
+  "eye.side.why": "The left wall has a long way from the edge of the paper to the point. You stand close to the right wall.",
+  "eye.corner": "Does one point do for both walls? Tap one. Then tap the check mark.",
+  "eye.corner.why": "The walls run in two directions. One point is for looking straight at a wall or down a street.",
+  "eye.heads": "Where are their eyes? Tap one. Then tap the check mark.",
+  "eye.heads.why": "Their eyes are as high as yours, and that is where the line is. Only their feet climb up the paper.",
+  "eye.ladder": "Where does the horizon line go on the paper, if you look down at the road? Tap one. Then tap the check mark.",
+  "eye.ladder.why": "The line is level with your eyes, and most things lie below it. So there is much ground and little sky."
+ }
+}

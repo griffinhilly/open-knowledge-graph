@@ -1,0 +1,122 @@
+{
+ "title": "Three things to change in a line",
+ "intro": "Your child is learning to change one thing in a line at a time: how thick it is, which way it goes, or whether it has gaps.",
+ "errors": {
+  "misses-the-width": {
+   "means": "Your child may be looking at the way the line goes.",
+   "next": "Ask, \"Which pen would you need now?\""
+  },
+  "misses-the-direction": {
+   "means": "Your child may look at the line itself, not at how it lies.",
+   "next": "Lay a level ruler beside it."
+  },
+  "misses-the-gaps": {
+   "means": "Your child may fill the gaps in without noticing.",
+   "next": "Say, \"Go along it with a finger. Do you have to jump?\""
+  }
+ },
+ "tasks": {
+  "what-has-changed-in-the-line": {
+   "title": "What changed?",
+   "about": "Your child says whether a line's weight, direction or gaps have changed."
+  },
+  "one-path-three-changes": {
+   "title": "One path, three changes",
+   "materials": "You need thin paper you can see through a little, a thin pen, a thick marker and a pencil.",
+   "setup": "Draw one path lightly: {path}.",
+   "say": "Say, \"Trace it three times and change only one thing each time. First the weight, thick all over or in one place. Then dashes or dots. Then turn the whole path so that it slants.\" Lay all four side by side and ask, \"What does each one seem to say?\" Then ask two other people, \"{ask3}\" Do they agree? Any answer is right. Ask what made them say so.",
+   "watch": [
+    {
+     "see": "Changes only one thing each time.",
+     "means": "Your child can hold the other two still.",
+     "next": "Say, \"Now two at once, thick and dashed. What happens?\""
+    },
+    {
+     "see": "The thick one is also wobbly.",
+     "means": "The hand does more than one thing.",
+     "next": "That is fine. Ask, \"Which change did people notice?\""
+    },
+    {
+     "see": "Says that dashes are a mistake.",
+     "means": "Your child is used to whole lines.",
+     "next": "Ask, \"Where have you seen a dashed line that means something?\""
+    },
+    {
+     "see": "Two people answer differently.",
+     "means": "People read lines in their own way.",
+     "next": "Ask each, \"What in the line made you say that?\""
+    }
+   ],
+   "safety": "Pencils and pens: point down when walking about. Crayon bits and marker caps: choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "which ridge looks closest?": "Which ridge looks closest?",
+    "which ball seems the heaviest?": "Which ball seems the heaviest?",
+    "which cat would you see first in the dark?": "Which cat would you see first in the dark?"
+   }
+  },
+  "how-far-can-the-gaps-go": {
+   "title": "How far can the gaps go?",
+   "materials": "You need {n} buttons or dry beans, a table and a hand-long strip of paper as a measure.",
+   "setup": "Lay them in {path}, nearly touching, starting from the left.",
+   "say": "Ask a person who has not seen it, \"What do you see?\" Say to your child, \"Pull them a finger wider apart, on the same path.\" After each step ask someone who looks fresh, \"Still a line, or single dots?\" Mark the gap where it falls apart. Then turn some beans or put a few extra ones near by and ask, \"Does it fall apart sooner? What helps the eye to go on: small gaps, equal gaps or a simple path?\"",
+   "watch": [
+    {
+     "see": "Says that equal gaps help.",
+     "means": "Your child has found a rule.",
+     "next": "Ask, \"Could you leave a big gap in just one place?\""
+    },
+    {
+     "see": "Sees the line even far apart.",
+     "means": "Your child knows the path already.",
+     "next": "Ask somebody who comes in fresh."
+    },
+    {
+     "see": "The zigzag falls apart first.",
+     "means": "This is common, as turns are hard to guess.",
+     "next": "Put one bean right on each turn."
+    },
+    {
+     "see": "Uses up the table.",
+     "means": "The line holds for long.",
+     "next": "Lay it on the floor where nobody walks."
+    }
+   ],
+   "safety": "Buttons and beans: choking risk for a child under 3 or one who mouths things; count them back in. No dry beans in noses or ears; dry kidney beans are not for eating."
+  },
+  "a-plan-made-of-lines": {
+   "title": "A plan made of lines",
+   "materials": "You need paper, scissors, a ruler and a pencil.",
+   "setup": "Choose together what to make: {make}.",
+   "say": "Say, \"Draw the plan flat, using only lines. One kind means cut, one means fold and one means only look. Write a small key in the corner that says what each line means.\" Follow it exactly, without asking, even if it goes wrong. Ask, \"Did you get what you wanted? Which line has to change?\" Then try again. For you: in many folding books a dashed line is a fold toward you. Others use other codes, and that is why the key matters.",
+   "watch": [
+    {
+     "see": "The key explains every line.",
+     "means": "Your child has made a code that others can read.",
+     "next": "Ask, \"Would it still work in one color?\""
+    },
+    {
+     "see": "Two kinds of line look alike.",
+     "means": "The difference is too small.",
+     "next": "Make one of them dotted or much thicker."
+    },
+    {
+     "see": "Explains by talking.",
+     "means": "The plan does not say it yet.",
+     "next": "Say, \"I am on the phone and see only the plan.\""
+    },
+    {
+     "see": "You cut where a fold was meant.",
+     "means": "The plan failed, not the child.",
+     "next": "Ask, \"How do real plans keep cut and fold apart?\""
+    }
+   ],
+   "safety": "Scissors blunt, sitting down. Pencils and pens: point down when walking about."
+  }
+ },
+ "lines": {
+  "prop": "A line has changed. What about it has changed most? Tap one. Then tap the check mark.",
+  "prop.w": "It is thicker or thinner now. It goes the same way and is as whole as before.",
+  "prop.d": "It goes another way now. It is as thick and as whole as before.",
+  "prop.c": "It has gaps now, or the gaps are gone. It goes the same way."
+ }
+}

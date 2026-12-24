@@ -1,0 +1,545 @@
+{
+ "topic": "properties-of-liquids",
+ "understand": {
+  "shape": "a liquid takes the shape of what holds it, and the amount stays the same",
+  "level": "at rest its top is level, however the jar is tipped",
+  "flow": "viscosity tells how slowly it flows: honey high, water low",
+  "warm": "warm honey flows faster, cold honey slower",
+  "notheavy": "thick does not mean heavy: cooking oil flows more slowly than water and yet floats on it",
+  "skin": "water holds together at its surface: drops are round, a paper clip can lie on it, soap weakens this",
+  "squeeze": "a liquid can hardly be squeezed"
+ },
+ "can": {
+  "change": {
+   "claim": "explain",
+   "does": "tells apart shape, amount and speed of flow"
+  },
+  "explain": {
+   "claim": "explain",
+   "does": "explains level, flow, amount and surface"
+  },
+  "level": {
+   "claim": "explain",
+   "does": "predicts the water line in a tipped bottle"
+  },
+  "race": {
+   "claim": "produce",
+   "does": "plans a fair race and orders liquids by how they flow"
+  },
+  "skin": {
+   "claim": "explain",
+   "does": "finds how water holds together and how soap changes it"
+  }
+ },
+ "errors": {
+  "shape-changes-amount": {
+   "looks": "says there is more or less after pouring",
+   "suggests": "it stands higher or lower",
+   "next": "pour it back into the first glass"
+  },
+  "other-guess": {
+   "looks": "picks an answer that does not fit the story",
+   "suggests": "may be a guess, or a word that is new",
+   "next": "ask: which words in the story helped you?"
+  },
+  "flow-never-changes": {
+   "looks": "says a liquid always flows equally fast",
+   "suggests": "it is the same stuff",
+   "next": "compare syrup from the refrigerator with syrup from the shelf"
+  },
+  "wrong-group": {
+   "looks": "puts it in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "ask: what made you choose that one?"
+  },
+  "level-goes-with-the-jar": {
+   "looks": "lets the top of the water tip with the jar",
+   "suggests": "one looks at the jar and not at the table",
+   "next": "tip a half-full bottle and hold a book level behind it"
+  },
+  "thick-means-heavy": {
+   "looks": "says the thicker one is heavier",
+   "suggests": "both are felt as heavy going",
+   "next": "pour oil and water into one jar: which one is on top?"
+  },
+  "thick-means-solid": {
+   "looks": "calls a slow liquid a solid",
+   "suggests": "it hardly seems to move",
+   "next": "tip the jar and wait"
+  },
+  "water-has-no-hold": {
+   "looks": "does not see that water holds together",
+   "suggests": "it runs away so easily",
+   "next": "put drops on a coin and look from the side"
+  }
+ },
+ "lines": {
+  "liquid-change": "what changes most?",
+  "liquid-change.s": "it has a new shape, and nothing was added or lost",
+  "liquid-change.a": "some liquid has come or gone",
+  "liquid-change.f": "it is warmer or colder now, and that changes how fast it flows",
+  "liquid-change.r7": "the top dips in the middle while it turns, and there is as much as before",
+  "liquid-change.r8": "water goes up into the air bit by bit",
+  "liquid-change.r12": "much of the water leaves as steam; the soup may get thicker too, because water is gone",
+  "liquid.tip": "how does the top of the water lie?",
+  "liquid.tip.why": "gravity pulls all of it down equally, so the top is level, however the bottle leans",
+  "liquid.oil": "what does this show?",
+  "liquid.oil.why": "how it flows and how heavy it is for its size are two different things",
+  "liquid.honey": "what is honey?",
+  "liquid.honey.why": "it flows and takes the shape of the jar; it only needs time",
+  "liquid.glass": "how much water is there now?",
+  "liquid.glass.why": "lower, and wider: pour it back and see",
+  "liquid.cold": "how can you help it?",
+  "liquid.cold.why": "warmer syrup flows faster",
+  "liquid.clip": "what holds it?",
+  "liquid.clip.why": "this is called surface tension; push the clip through, and it sinks",
+  "liquid.soap": "what happens?",
+  "liquid.soap.why": "soap weakens the hold of the surface",
+  "liquid.fair": "what is wrong?",
+  "liquid.fair.why": "change only the liquid: same tray, same slant, same amount, same start",
+  "liquid.drop": "why does it not run over at once?",
+  "liquid.drop.why": "the surface bulges until it is too much",
+  "liquid.squeeze": "what do you notice?",
+  "liquid.squeeze.why": "water can hardly be squeezed; with air inside it would give way",
+  "liquid.kinds": "what have they all in common?",
+  "liquid.kinds.why": "that is what makes them liquids"
+ },
+ "tasks": [
+  {
+   "id": "what-changed-in-the-liquid",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "liquid-change",
+    "groups": {
+     "s": "only its shape",
+     "a": "how much there is",
+     "f": "how fast it flows"
+    },
+    "items": [
+     {
+      "t": "Juice goes from a tall glass into a bowl.",
+      "g": "s",
+      "e": {
+       "a": "shape-changes-amount"
+      }
+     },
+     {
+      "t": "A half-full jar is laid on its side.",
+      "g": "s",
+      "e": {
+       "a": "shape-changes-amount"
+      }
+     },
+     {
+      "t": "Water runs from a jug into a flat tray.",
+      "g": "s",
+      "e": {
+       "a": "shape-changes-amount"
+      }
+     },
+     {
+      "t": "A cup of milk tips over on the table.",
+      "g": "s",
+      "e": {
+       "a": "shape-changes-amount"
+      }
+     },
+     {
+      "t": "All the soup is shared out into four bowls.",
+      "g": "s",
+      "e": {
+       "a": "shape-changes-amount"
+      }
+     },
+     {
+      "t": "Lemonade is poured from a can into a mug.",
+      "g": "s",
+      "e": {
+       "a": "shape-changes-amount"
+      }
+     },
+     {
+      "t": "You stir a glass of water.",
+      "g": "s",
+      "e": {
+       "a": "shape-changes-amount"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A puddle shrinks in the sunshine.",
+      "g": "a",
+      "e": {
+       "s": "other-guess"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Rain falls into a bucket.",
+      "g": "a"
+     },
+     {
+      "t": "You drink a sip of tea.",
+      "g": "a"
+     },
+     {
+      "t": "A cup has a crack and drips.",
+      "g": "a"
+     },
+     {
+      "t": "Soup boils for an hour with no lid.",
+      "g": "a",
+      "e": {
+       "f": "other-guess"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Half the oil is poured away.",
+      "g": "a"
+     },
+     {
+      "t": "You add a cup of water to the pot.",
+      "g": "a"
+     },
+     {
+      "t": "Syrup is put into the refrigerator.",
+      "g": "f",
+      "e": {
+       "a": "flow-never-changes",
+       "s": "flow-never-changes"
+      }
+     },
+     {
+      "t": "A closed jar of honey stands in warm water.",
+      "g": "f",
+      "e": {
+       "a": "flow-never-changes",
+       "s": "flow-never-changes"
+      }
+     },
+     {
+      "t": "Lava cools down.",
+      "g": "f",
+      "e": {
+       "s": "flow-never-changes"
+      }
+     },
+     {
+      "t": "Oil in a car gets hot as the engine runs.",
+      "g": "f",
+      "e": {
+       "a": "flow-never-changes"
+      }
+     },
+     {
+      "t": "Cooking oil stands outside on a freezing day.",
+      "g": "f",
+      "e": {
+       "a": "flow-never-changes"
+      }
+     },
+     {
+      "t": "Chocolate sauce cools on the table.",
+      "g": "f",
+      "e": {
+       "s": "flow-never-changes"
+      }
+     },
+     {
+      "t": "A closed bottle of shampoo lies in a cold car.",
+      "g": "f",
+      "e": {
+       "a": "flow-never-changes"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "liquid-riddles",
+   "can": "explain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "liquid",
+    "items": [
+     {
+      "id": "tip",
+      "show": "A bottle is half full of water. You hold it at a slant.",
+      "a": "Level, like the table",
+      "no": {
+       "At the same slant as the bottle": "level-goes-with-the-jar",
+       "Straight up and down": "other-guess"
+      }
+     },
+     {
+      "id": "oil",
+      "show": "Cooking oil runs more slowly than water, and it floats on water.",
+      "a": "A thick liquid can be light.",
+      "no": {
+       "Oil is heavier than water.": "thick-means-heavy",
+       "Oil is not a real liquid, as it is too slow.": "thick-means-solid"
+      }
+     },
+     {
+      "id": "honey",
+      "show": "A jar of honey lies on its side. After a while the honey has run to the side.",
+      "a": "A liquid that flows slowly",
+      "no": {
+       "A soft solid": "thick-means-solid",
+       "A liquid only when it is hot": "thick-means-solid"
+      }
+     },
+     {
+      "id": "glass",
+      "show": "Water goes from a narrow glass into a wide one and stands lower.",
+      "a": "As much as before",
+      "no": {
+       "Less than before": "shape-changes-amount",
+       "More than before": "shape-changes-amount"
+      }
+     },
+     {
+      "id": "cold",
+      "show": "Syrup from the refrigerator hardly comes out of the bottle.",
+      "a": "Stand the closed bottle in warm water.",
+      "no": {
+       "Stir in some air.": "other-guess",
+       "Nothing helps, as syrup always flows like that.": "flow-never-changes"
+      }
+     },
+     {
+      "id": "clip",
+      "show": "A paper clip is laid very gently on water, and it stays on top, though steel is heavier than the same amount of water.",
+      "a": "The water holds together at its surface.",
+      "no": {
+       "The clip is lighter when it is wet.": "other-guess",
+       "The clip is hollow.": "other-guess"
+      }
+     },
+     {
+      "id": "soap",
+      "show": "A paper clip lies on the water. You touch the water with a drop of dish soap.",
+      "a": "The clip sinks.",
+      "no": {
+       "The clip rises higher.": "other-guess",
+       "Nothing, as soap is only for dirt.": "water-has-no-hold"
+      }
+     },
+     {
+      "id": "fair",
+      "show": "Two friends race honey and water down a tray. One tips the tray more for the honey.",
+      "a": "The test is not fair.",
+      "no": {
+       "Honey is not a liquid.": "thick-means-solid",
+       "Water should be warmer.": "other-guess"
+      }
+     },
+     {
+      "id": "drop",
+      "show": "You fill a glass to the brim and add drop after drop. The water stands a bit above the rim.",
+      "a": "It holds together at the top.",
+      "no": {
+       "The glass grows a little.": "other-guess",
+       "The drops turn into air.": "other-guess"
+      }
+     },
+     {
+      "id": "squeeze",
+      "show": "A bottle is full to the brim with water, with no air inside and the lid on. You press on it.",
+      "a": "It hardly gives way.",
+      "no": {
+       "It gets half as big.": "other-guess",
+       "The water turns thick.": "other-guess"
+      }
+     },
+     {
+      "id": "kinds",
+      "show": "Milk, honey, vinegar and oil look and flow quite differently.",
+      "a": "They take the shape of their jar.",
+      "no": {
+       "They are all made mostly of water.": "other-guess",
+       "They all run as fast as water.": "other-guess"
+      }
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "draw-the-water-line",
+   "can": "level",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "how": "leaned over, halfway to lying down",
+      "r": "level with the table, and long from one side of the bottle to the other"
+     },
+     {
+      "how": "lying on its side",
+      "r": "level, along the whole length of the bottle"
+     },
+     {
+      "how": "upside down, lid tight",
+      "r": "level again, and at another height if the neck is narrow"
+     }
+    ]
+   },
+   "materials": "a clear plastic bottle, half full of water, lid tight | paper and pencil | a few drops of food coloring, if you have it",
+   "setup": "bottle upright; child draws it with its water line | now hide the bottle behind a book",
+   "ask": "say: I will hold it {how}. you draw the empty bottle that way first, and the table under it | ask: now draw where the water will be | then show the bottle and compare | usual result: the top of the water is {r} | ask: what stays the same, however I hold it? | ask: where at home do people use this? | answer: for example in a builder’s level",
+   "watch": [
+    {
+     "see": "draws the top level with the table",
+     "means": "sees gravity, and not only the bottle",
+     "next": "ask: and in a bottle that swings?"
+    },
+    {
+     "see": "draws the top at a slant with the bottle",
+     "means": "very common, also in grown-ups",
+     "next": "hold a ruler level behind the bottle, tip it slowly, and draw once more"
+    },
+    {
+     "see": "draws the water still at the bottom end",
+     "means": "the water is tied to its place in the bottle",
+     "next": "lay the bottle down slowly and watch it run"
+    },
+    {
+     "see": "draws it well and says the amount is the same",
+     "means": "two ideas at once",
+     "next": "ask: how could you prove it is as much?"
+    }
+   ],
+   "safety": "lid tight | stay beside child at the water; empty every tub, bowl and cup at once after | never leave the water standing alone: a small child can drown even in a little water | wipe the wet floor | food coloring stains; it is not for drinking from the bottle"
+  },
+  {
+   "id": "slow-race",
+   "can": "race",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "ls": "water, cooking oil and honey or syrup",
+      "r": "water first, then oil, then honey or syrup"
+     },
+     {
+      "ls": "syrup from the shelf and the same syrup from the refrigerator",
+      "r": "the one from the shelf is faster: colder means slower"
+     },
+     {
+      "ls": "ketchup, milk and dish soap",
+      "r": "milk first by far; ketchup may stay where it is until the tray is tapped"
+     }
+    ]
+   },
+   "materials": "a tray or a big plate | one book to lean it on | a teaspoon of each: {ls} | a timer | paper towels",
+   "setup": "draw or tape a start line and a finish line",
+   "ask": "ask before: in which order will they arrive? | child says what must be the same for a fair race | same slant, same amount, same start; one after the other, with a timer, or all together with a helper | usual result: {r} | ask: is the slowest one still a liquid? how do you know? | say: there is a word for thick and slow: high viscosity | ask: does slow mean heavy? how could we test it?",
+   "watch": [
+    {
+     "see": "names what must be the same",
+     "means": "can plan a test",
+     "next": "ask: does the size of the spoonful matter? try it"
+    },
+    {
+     "see": "says the slow one is a solid",
+     "means": "it seems to stand still",
+     "next": "leave it for five minutes and look again"
+    },
+    {
+     "see": "says the slow one is heavier",
+     "means": "thick and heavy are easily mixed",
+     "next": "let a little oil and water stand in one glass: the slower oil is on top"
+    },
+    {
+     "see": "wants to taste",
+     "means": "food invites that",
+     "next": "say: in a test nobody tastes; we eat at the table, from a clean spoon"
+    }
+   ],
+   "safety": "nobody tastes in a test, also not food | check food allergies | no honey for a child under 1 | only these liquids, none from the cleaning cupboard but the dish soap; soap away from eyes and mouth; nothing else is mixed with it | wipe up oil and soap at once: slippery"
+  },
+  {
+   "id": "drops-on-a-coin",
+   "can": "skin",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "water with a drop of dish soap stirred in",
+      "r": "plain water makes a tall dome; soapy water runs over much sooner"
+     },
+     {
+      "b": "cooking oil",
+      "r": "plain water makes a taller dome and the oil lies flatter; drops of oil can be smaller, so look at the dome and not only at the count"
+     }
+    ]
+   },
+   "materials": "a coin | a dropper or a straw as a dropper | plain water | {b} | paper towels",
+   "setup": "coin clean, dry and flat on a towel",
+   "ask": "ask before: how many drops of water fit on top before it runs over? write the bet | child adds drop after drop, close above, and counts | look from the side: what shape is it? | dry the coin, then the same with this: {b} | usual result: {r} | ask: what holds the water up there? | answer: water holds together strongly at its surface; soap weakens that",
+   "watch": [
+    {
+     "see": "sees the dome from the side",
+     "means": "looks for how it works and not only at the number",
+     "next": "ask: where else have you seen round drops?"
+    },
+    {
+     "see": "bets very low",
+     "means": "most people do",
+     "next": "ask: want to change your bet at ten?"
+    },
+    {
+     "see": "the counts jump about",
+     "means": "big and small drops, a shaken table",
+     "next": "do it three times and take the middle count"
+    },
+    {
+     "see": "says the coin has a rim",
+     "means": "it helps a little",
+     "next": "turn a flat plastic lid over and try drops there"
+    }
+   ],
+   "safety": "coins: choking risk for a child under 3 or one who mouths things; a coin swallowed, or maybe swallowed: call a doctor at once, also when child seems fine; if it could have been a button battery: emergency room at once; trouble breathing, cannot cough or talk: 911 at once | wash coin and hands after | soap away from eyes | a straw used as a dropper is held shut with a finger; nobody sucks on it"
+  }
+ ],
+ "left_out": {
+  "why liquids turn into gas": "later",
+  "density of liquids": "density-intro, floating-and-sinking"
+ },
+ "sources": [
+  "https://www.usgs.gov/special-topics/water-science-school/science/surface-tension-and-water",
+  "https://edu.rsc.org/resources/states-of-matter-beyond-appearances/4017762.article",
+  "https://www.physics.usyd.edu.au/super/physics_tut/activities/Properties_of_Matter/Hot_Honey.pdf (summary only)",
+  "https://wiki.anton-paar.com/en/flower-honey-blended (summary only)",
+  "https://agris.fao.org/search/en/records/65dfd06fb766d82b18033067",
+  "https://en.wikipedia.org/wiki/Drop_(liquid) (opened: weight of a hanging drop goes by surface tension)",
+  "https://www.teachengineering.org/activities/duk_drops_mary_act (opened: more water than oil can be piled on a penny)"
+ ]
+}

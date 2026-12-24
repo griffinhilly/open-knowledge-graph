@@ -1,0 +1,155 @@
+{
+ "title": "Flowers and pollination",
+ "intro": "Your child is learning that a flower is where a plant makes its seeds. Pollen has to reach the sticky top of the part where seeds form, in the same flower or another of the same kind.",
+ "errors": {
+  "expects-an-animal": {
+   "means": "Your child may think that every flower needs a bee.",
+   "next": "Ask, \"What would a bee come for? Is there color, smell, or something to drink?\""
+  },
+  "expects-the-wind": {
+   "means": "Your child may think that only bright flowers have visitors.",
+   "next": "Ask, \"Who is awake at night? Who likes that smell?\""
+  },
+  "mixes-pollen-and-seeds": {
+   "means": "Your child may mix up two kinds of traveling.",
+   "next": "Say, \"Pollen travels from flower to flower, before there is a seed. A seed travels away from the plant when it is ready.\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way round, or started from the end.",
+   "next": "Ask, \"Which one is at the very start?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the start and the end but not the middle.",
+   "next": "Ask, \"Could this step happen if that one had not happened yet?\""
+  },
+  "thinks-any-pollen-will-do": {
+   "means": "Your child may think that pollen is all the same.",
+   "next": "Ask, \"Could a tulip have daisy seeds?\""
+  },
+  "thinks-flowers-are-for-show": {
+   "means": "Your child may think of flowers in a vase.",
+   "next": "Ask, \"What is left on the plant when the petals are gone?\""
+  },
+  "thinks-fruit-comes-anyway": {
+   "means": "Your child may not link flower, pollen and fruit.",
+   "next": "Ask, \"What was the apple before it was an apple?\""
+  },
+  "thinks-it-must-travel-by-bee": {
+   "means": "Your child may have learned one way as the only way.",
+   "next": "Say, \"Many flowers do need another plant. Peas, for example, do not.\""
+  },
+  "thinks-visitors-want-to-help": {
+   "means": "This is the most usual idea, that insects do it on purpose.",
+   "next": "Ask, \"What does the bee get there?\""
+  }
+ },
+ "tasks": {
+  "from-flower-to-fruit": {
+   "title": "From flower to fruit",
+   "about": "This checks whether your child can put the way from flower to fruit in order."
+  },
+  "who-carries-the-pollen": {
+   "title": "Who carries the pollen",
+   "about": "This checks whether your child can tell from a flower who carries its pollen."
+  },
+  "what-happens-to-the-seeds": {
+   "title": "Pollen, visitors and seeds",
+   "about": "This checks whether your child can give reasons about pollen, visitors and seeds."
+  },
+  "open-a-flower": {
+   "title": "Open a flower",
+   "materials": "You need {flower}, from a shop or your own garden, white paper, and a magnifying glass if you have one.",
+   "setup": "Lay the flower on the white paper indoors, in good light. Open it gently, petal by petal, and keep all the parts.",
+   "say": "\"Where is the dust made? Where could dust stick? Point first, then touch with a fingertip.\" Answer: the dust is on {dusty}. The sticky place is {mid}. {note}. \"How could dust get from here to there, or to another flower?\" Then ask your child to draw it and mark the two places.",
+   "watch": [
+    {
+     "see": "Finds dust and sticky place, and links them.",
+     "means": "Your child may see what the parts are for.",
+     "next": "Ask, \"What would a bee touch first on its way to the sweet drink?\""
+    },
+    {
+     "see": "Finds no dust.",
+     "means": "The flower may be young or old, or bred without much pollen.",
+     "next": "Try a fresher flower, or rub a white tissue gently inside."
+    },
+    {
+     "see": "Says the dust is seeds.",
+     "means": "The two are often mixed up.",
+     "next": "Open the thick lower part together. The seeds would form in there."
+    },
+    {
+     "see": "Likes the petals best.",
+     "means": "Petals are made to be noticed.",
+     "next": "Ask, \"Who else is supposed to notice them?\""
+    }
+   ],
+   "safety": "Use only flowers you know are safe. No lilies if a cat lives with you (all of the plant, the pollen too, can kill a cat). No lily of the valley or foxglove (poisonous). Nothing in the mouth. With pollen allergy or asthma, look, and do not sniff or touch. Pollen stains clothes. Keep the magnifying glass away from the sun. Wash hands after.",
+   "values": {
+    "the green post is where the seeds would form": "The green post is where the seeds would form",
+    "look below the petals: a swelling there is where seeds form": "Look below the petals: a swelling there is where seeds form",
+    "each yellow strip is a whole small flower; you hold more than a hundred of them": "Each yellow strip is a whole small flower, so you hold more than a hundred of them"
+   }
+  },
+  "fuzzy-bee-smooth-bee": {
+   "title": "Fuzzy bee, smooth bee",
+   "materials": "Two plates, {dust}, a cotton ball (the fuzzy bee) and {other} (the smooth bee).",
+   "setup": "One plate is a flower with dust: a thin ring of {dust}, with an empty middle for the sweet drink. The other plate is an empty flower.",
+   "say": "\"The bee only wants the drink in the middle. It must cross the dust.\" Ask, \"Which bee will carry more dust, the cotton ball or {other}? Say your bet.\" Try both the same way: touch the dust once, then the empty flower. Usually the cotton ball picks up more, though it does not always let go of it all. \"Did the bee want to carry dust?\" Then {third}.",
+   "watch": [
+    {
+     "see": "Says fuzz carries more, and the bee did not mean to.",
+     "means": "Your child may have the main idea.",
+     "next": "Ask, \"What would a flower for hummingbirds have to do to dust the bird?\""
+    },
+    {
+     "see": "Rolls the bee in the dust on purpose.",
+     "means": "It is fun, but it hides the point.",
+     "next": "Say, \"Our bee only came for a drink.\""
+    },
+    {
+     "see": "The smooth one carries as much.",
+     "means": "It may have been damp or pressed harder.",
+     "next": "Dry it, and touch lightly both times."
+    },
+    {
+     "see": "Asks if this makes seeds.",
+     "means": "This is a good question about the model.",
+     "next": "Say, \"No, it only shows the ride. Seeds need living flowers of the same kind.\""
+    }
+   ],
+   "safety": "Do not blow the powder or breathe it in, and keep it away from eyes. With asthma, do not use it, or use tiny paper crumbs instead. Cotton balls, buttons and coins are a choking risk for a child under 3 or one who mouths things. Wipe up after and wash hands.",
+   "values": {
+    "press the cotton ball only once, then visit three empty plates in a row. what happens to the dust? (less on each one)": "press the cotton ball into the dust only once, then visit three empty plates in a row. Ask, \"What happens to the dust?\" (Less on each one)",
+    "visit a flower of another kind in between: a third plate. what is lost there? (dust that never reaches the right flower)": "visit a flower of another kind in between, a third plate. Ask, \"What is lost there?\" (Dust that never reaches the right flower)",
+    "make the bee's body bigger with a second cotton ball. what changes? (more dust is carried)": "make the bee's body bigger with a second cotton ball. Ask, \"What changes?\" (More dust is carried)"
+   }
+  }
+ },
+ "lines": {
+  "apple-story": "This goes from a bud to an apple. Put these in order. Tap them in order. Then tap the check mark.",
+  "apple-story.why": "Pollen must reach the flower before seeds can form. The part around the seeds then swells into the apple.",
+  "bee-trip": "Follow a bee. Put these in order. Tap them in order. Then tap the check mark.",
+  "bee-trip.why": "The pollen sticks by accident, rides along, and rubs off at the next flower.",
+  "carrier": "Who or what carries the pollen of this flower? Tap one. Then tap the check mark.",
+  "carrier.wind": "The wind needs no colors, scent or sweet drink. Such flowers are small and plain, with lots of light dust.",
+  "carrier.visitor": "Color, smell or food calls visitors. Bees, flies, moths, birds or bats carry the pollen.",
+  "pollen-why.bee-aim": "Why did the bee go there? Tap one. Then tap the check mark.",
+  "pollen-why.bee-aim.why": "Bees come for nectar and pollen to eat. The plant gets help without the bee knowing.",
+  "pollen-why.cold-spring": "What will you see in summer? Tap one. Then tap the check mark.",
+  "pollen-why.cold-spring.why": "Most cherry flowers need pollen from another tree, and bees carry it. No pollen, no cherry.",
+  "pollen-why.daisy-tulip": "What is true about this pollen? Tap one. Then tap the check mark.",
+  "pollen-why.daisy-tulip.why": "Pollen works in flowers of the same kind, or a very close one.",
+  "pollen-why.pea": "What is true of this pea flower? Tap one. Then tap the check mark.",
+  "pollen-why.pea.why": "Some flowers, such as peas, can use their own pollen. Many others need it from another plant.",
+  "pollen-why.burrs": "What is traveling here? Tap one. Then tap the check mark.",
+  "pollen-why.burrs.why": "Pollination comes before the seed. Carrying ripe seeds away is a later step.",
+  "pollen-why.petals-fall": "What may the bump become? Tap one. Then tap the check mark.",
+  "pollen-why.petals-fall.why": "The petals have done their work. The part with the young seeds grows into the fruit.",
+  "pollen-why.dust": "What is the dust for? Tap one. Then tap the check mark.",
+  "pollen-why.dust.why": "Pollen is needed so that seeds can form. It is not a seed itself.",
+  "pollen-why.grass": "Why does it need no bright petals? Tap one. Then tap the check mark.",
+  "pollen-why.grass.why": "Petals are signals for animals. Grass pollen flies on the wind.",
+  "pollen-why.vase": "What is their job on the plant? Tap one. Then tap the check mark.",
+  "pollen-why.vase.why": "Flowers bloomed long before there were people. Seeds are made in them."
+ }
+}

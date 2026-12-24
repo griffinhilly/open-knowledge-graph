@@ -1,0 +1,543 @@
+{
+ "topic": "what-my-body-needs-to-grow",
+ "understand": {
+  "four": "food, sleep, moving and water each do another job; care and visits to a doctor matter too",
+  "not-instead": "more of one does not make up for another",
+  "genes": "how tall a person gets comes mostly from the family; good food and sleep help the body follow its own plan, they do not make anyone taller than that",
+  "one-night": "one bad night or one poor meal does not stop growth; the usual days count",
+  "sleep": "much growth hormone is let out in deep sleep; advice for ages 6 to 12: 9 to 12 hours in 24"
+ },
+ "can": {
+  "job": {
+   "claim": "recognize",
+   "does": "links a job in the body with the need that does it"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "judges a belief about growing"
+  },
+  "day": {
+   "claim": "transfer",
+   "does": "mends a made-up day in which a need is missing"
+  },
+  "picture": {
+   "claim": "explain",
+   "does": "says where a comparison fits and where it fails"
+  },
+  "try": {
+   "claim": "produce",
+   "does": "plans a small fair try with own evenings"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts a thing in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud together and ask what it does or where it belongs"
+  },
+  "more-makes-taller": {
+   "looks": "thinks extra food, pills or stretching add height",
+   "suggests": "is told: eat up and you will grow",
+   "next": "say: the body has its own plan; it needs enough, and more than enough adds no height"
+  },
+  "one-replaces-another": {
+   "looks": "lets one need stand in for another",
+   "suggests": "may see them as one big healthy thing",
+   "next": "ask: which job is nobody doing now?"
+  },
+  "one-slip-ruins-it": {
+   "looks": "thinks one bad day stops growth",
+   "suggests": "may be worried",
+   "next": "say: the body works with what is usual, not with one day"
+  },
+  "size-is-blame": {
+   "looks": "thinks small means doing something wrong",
+   "suggests": "hears remarks about size",
+   "next": "say: healthy children come in many sizes"
+  }
+ },
+ "lines": {
+  "which-need": "which need does this belong to?",
+  "which-need.food": "this comes to the body with food",
+  "which-need.sleep": "this belongs to the long rest at night",
+  "which-need.move": "this is about moving: using muscles and bones makes them, and the heart, stronger",
+  "which-need.water": "this is about water: more than half of the body is water; it carries, it cools, and it goes out again",
+  "grow.double": "will it work?",
+  "grow.double.why": "the body needs enough food | how tall it gets comes mostly from the family",
+  "grow.short-night": "what is missing?",
+  "grow.short-night.why": "each need does its own job | no food can do the work of sleep",
+  "grow.one-night": "what do you tell her?",
+  "grow.one-night.why": "growing goes on for years | what is usual counts, not one night",
+  "grow.bar": "what does it do?",
+  "grow.bar.why": "hanging is good exercise | bones do not get longer by pulling",
+  "grow.gummies": "is he right?",
+  "grow.gummies.why": "some vitamins do harm in large amounts | pills and gummies come from a grown-up only | someone ate many: tell a grown-up at once",
+  "grow.small": "what follows from that?",
+  "grow.small.why": "healthy children come in many sizes | a doctor looks at how someone grows over time",
+  "grow.couch": "what do her bones miss?",
+  "grow.couch.why": "bones get stronger when they are used",
+  "grow.plant": "why is it like a child who eats well and never sleeps?",
+  "grow.plant.why": "light cannot do the job of water, and food cannot do the job of sleep"
+ },
+ "tasks": [
+  {
+   "id": "who-does-the-job",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "which-need",
+    "groups": {
+     "food": "food",
+     "sleep": "sleep",
+     "move": "moving",
+     "water": "water"
+    },
+    "items": [
+     {
+      "t": "the stuff that new muscle is made of",
+      "g": "food",
+      "e": {
+       "sleep": "one-replaces-another",
+       "move": "one-replaces-another",
+       "water": "one-replaces-another"
+      }
+     },
+     {
+      "t": "calcium that makes bones hard",
+      "g": "food",
+      "e": {
+       "sleep": "one-replaces-another",
+       "move": "one-replaces-another",
+       "water": "one-replaces-another"
+      }
+     },
+     {
+      "t": "fuel to run and think",
+      "g": "food",
+      "e": {
+       "sleep": "one-replaces-another",
+       "move": "one-replaces-another",
+       "water": "one-replaces-another"
+      }
+     },
+     {
+      "t": "iron, so that blood can carry oxygen",
+      "g": "food",
+      "e": {
+       "sleep": "one-replaces-another",
+       "move": "one-replaces-another",
+       "water": "one-replaces-another"
+      }
+     },
+     {
+      "t": "the body lets out much growth hormone in its deep part",
+      "g": "sleep",
+      "e": {
+       "food": "one-replaces-another",
+       "move": "one-replaces-another",
+       "water": "one-replaces-another"
+      }
+     },
+     {
+      "t": "the brain sorts what you learned today",
+      "g": "sleep",
+      "e": {
+       "food": "one-replaces-another",
+       "move": "one-replaces-another",
+       "water": "one-replaces-another"
+      }
+     },
+     {
+      "t": "9 to 12 hours in 24 are advised at ages 6 to 12",
+      "g": "sleep",
+      "e": {
+       "food": "one-replaces-another",
+       "move": "one-replaces-another",
+       "water": "one-replaces-another"
+      }
+     },
+     {
+      "t": "the time when dreams come",
+      "g": "sleep",
+      "e": {
+       "food": "one-replaces-another",
+       "move": "one-replaces-another",
+       "water": "one-replaces-another"
+      }
+     },
+     {
+      "t": "its pushes and pulls make bones stronger",
+      "g": "move",
+      "e": {
+       "food": "one-replaces-another",
+       "sleep": "one-replaces-another",
+       "water": "one-replaces-another"
+      }
+     },
+     {
+      "t": "makes the heart beat faster and get stronger",
+      "g": "move",
+      "e": {
+       "food": "one-replaces-another",
+       "sleep": "one-replaces-another",
+       "water": "one-replaces-another"
+      }
+     },
+     {
+      "t": "trains your balance",
+      "g": "move",
+      "e": {
+       "food": "one-replaces-another",
+       "sleep": "one-replaces-another",
+       "water": "one-replaces-another"
+      }
+     },
+     {
+      "t": "walking, climbing and dancing",
+      "g": "move",
+      "e": {
+       "food": "one-replaces-another",
+       "sleep": "one-replaces-another",
+       "water": "one-replaces-another"
+      }
+     },
+     {
+      "t": "leaves as sweat to cool you",
+      "g": "water",
+      "e": {
+       "food": "one-replaces-another",
+       "sleep": "one-replaces-another",
+       "move": "one-replaces-another"
+      }
+     },
+     {
+      "t": "carries waste out as pee",
+      "g": "water",
+      "e": {
+       "food": "one-replaces-another",
+       "sleep": "one-replaces-another",
+       "move": "one-replaces-another"
+      }
+     },
+     {
+      "t": "goes out with every breath",
+      "g": "water",
+      "e": {
+       "food": "one-replaces-another",
+       "sleep": "one-replaces-another",
+       "move": "one-replaces-another"
+      }
+     },
+     {
+      "t": "makes up more than half of the body",
+      "g": "water",
+      "e": {
+       "food": "one-replaces-another",
+       "sleep": "one-replaces-another",
+       "move": "one-replaces-another"
+      }
+     },
+     {
+      "t": "apples, beans and bread",
+      "g": "food",
+      "e": {
+       "sleep": "one-replaces-another",
+       "move": "one-replaces-another",
+       "water": "one-replaces-another"
+      }
+     },
+     {
+      "t": "a bright screen late in the evening can cut it short",
+      "g": "sleep",
+      "e": {
+       "food": "one-replaces-another",
+       "move": "one-replaces-another",
+       "water": "one-replaces-another"
+      }
+     },
+     {
+      "t": "an hour or more a day is advised at ages 6 to 17",
+      "g": "move",
+      "e": {
+       "food": "one-replaces-another",
+       "sleep": "one-replaces-another",
+       "water": "one-replaces-another"
+      }
+     },
+     {
+      "t": "carries things round the body",
+      "g": "water",
+      "e": {
+       "food": "one-replaces-another",
+       "sleep": "one-replaces-another",
+       "move": "one-replaces-another"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-that-how-it-works",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "grow",
+    "items": [
+     {
+      "id": "double",
+      "show": "Pip eats twice as much as before, to become taller.",
+      "a": "No, extra food adds no height",
+      "no": {
+       "Yes, each plate turns into some more height": "more-makes-taller",
+       "Yes, if it is healthy": "more-makes-taller"
+      }
+     },
+     {
+      "id": "short-night",
+      "show": "Jo eats well and plays outside, but often sleeps only five hours.",
+      "a": "Sleep",
+      "no": {
+       "Nothing, the good food makes up for it": "one-replaces-another",
+       "Milk": "one-replaces-another"
+      }
+     },
+     {
+      "id": "one-night",
+      "show": "A thunderstorm kept Lea awake last night. She is afraid she will stop growing.",
+      "a": "One night does not matter",
+      "no": {
+       "She will be a little shorter from now on": "one-slip-ruins-it",
+       "Eat more today": "one-replaces-another"
+      }
+     },
+     {
+      "id": "bar",
+      "show": "Ben hangs from a bar every day to get taller.",
+      "a": "It trains his hands and arms",
+      "no": {
+       "It pulls his bones longer bit by bit": "more-makes-taller",
+       "It wakes up his bones": "more-makes-taller"
+      }
+     },
+     {
+      "id": "gummies",
+      "show": "Vitamin gummies taste sweet. Tim thinks more of them means more growing.",
+      "a": "No, too many can harm him",
+      "no": {
+       "Yes, vitamins are what bones are made of": "more-makes-taller",
+       "Yes, they are food, so more is always better": "more-makes-taller"
+      }
+     },
+     {
+      "id": "small",
+      "show": "Sam eats, sleeps and plays well. He is the smallest in his class.",
+      "a": "He may be growing just fine",
+      "no": {
+       "He sleeps badly": "size-is-blame",
+       "He should copy what the tallest child eats": "size-is-blame"
+      }
+     },
+     {
+      "id": "couch",
+      "show": "Nora sleeps and eats well but sits nearly all day.",
+      "a": "Pushes and pulls",
+      "no": {
+       "A second breakfast with extra milk in it": "one-replaces-another",
+       "A longer sleep on the weekend": "one-replaces-another"
+      }
+     },
+     {
+      "id": "plant",
+      "show": "A plant has plenty of light but no water.",
+      "a": "One need cannot do another's job",
+      "no": {
+       "Plants and children grow in the same way": "one-replaces-another",
+       "Both grow well with more of the rest": "one-replaces-another"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-the-day",
+   "can": "day",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "day": "games on a screen in bed until midnight, up at six for school",
+      "fix": "the games go to the afternoon, the screen stays out of the bedroom"
+     },
+     {
+      "day": "no breakfast, no time for lunch, then one big supper",
+      "fix": "something small in the morning, lunch with a friend"
+     },
+     {
+      "day": "sitting at school, in the car, at the table, on the sofa",
+      "fix": "walk part of the way, a game outside or a dance before supper"
+     },
+     {
+      "day": "a hot day outside with only one drink, at supper",
+      "fix": "water along with every break"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw a line for the day of a made-up child, from getting up to the next morning | in it: {day}",
+   "ask": "ask: which job in the body is not being done well here? | change the day, but keep one thing this child loves | ask: why is it better now? | one answer: {fix} | one day like this does no harm; think of it as most days",
+   "watch": [
+    {
+     "see": "names the job that is missing, not only the rule",
+     "means": "may see what each need is for",
+     "next": "ask: what would this child notice after a week?"
+    },
+    {
+     "see": "takes away all the fun",
+     "means": "rules are easier that way",
+     "next": "say: keep the thing this child loves; where could it go?"
+    },
+    {
+     "see": "says: my day is like that",
+     "means": "may be so for many reasons",
+     "next": "say: lots of people have days like that; do not judge, ask what they would like to change"
+    },
+    {
+     "see": "there is not enough food, sleep or safety at home",
+     "means": "not child's fault, and not a task for child",
+     "next": "listen, thank them; school, doctor or local help lines can help families with food"
+    }
+   ],
+   "safety": "a made-up child, nobody's own day is marked"
+  },
+  {
+   "id": "where-the-picture-fails",
+   "can": "picture",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a house being built",
+      "fit": "food is like bricks and boards, sleep is when much of the building work goes on",
+      "fail": "nobody builds a body from outside, it grows by itself and is lived in all the time; and a house does not get stronger by being used"
+     },
+     {
+      "thing": "a plant in a pot",
+      "fit": "it needs several things at once, and none can stand in for another",
+      "fail": "a plant makes its own food from light, air and water; a person has to eat"
+     },
+     {
+      "thing": "a car",
+      "fit": "food is like fuel, water helps with cooling",
+      "fail": "a car never grows or mends itself, and it does not need sleep"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: people say a growing body is like {thing}",
+   "ask": "ask: what in it is like food? like sleep? like moving? | then: where does the picture fail? | some answers: {fit}; it fails because {fail}",
+   "watch": [
+    {
+     "see": "finds a place where it fails",
+     "means": "may understand growing itself, not only the picture",
+     "next": "ask: what would be a better picture? draw it"
+    },
+    {
+     "see": "says it is exactly like that",
+     "means": "pictures are strong",
+     "next": "ask: who adds the new bits in each of them?"
+    },
+    {
+     "see": "finds a fit nobody thought of",
+     "means": "a right answer in an odd form",
+     "next": "write it down, it counts"
+    },
+    {
+     "see": "is stuck",
+     "means": "too many parts at once",
+     "next": "take one need only: what is food here?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-better-evening",
+   "can": "try",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "change": [
+      "screens off one hour before bed, and out of the bedroom",
+      "the same three calm steps every night, in the same order",
+      "a dim light and a book for the last half hour",
+      "bedtime a quarter of an hour earlier"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "child picks one change for three evenings: {change} | the other things in the evening stay as they are",
+   "ask": "before, ask: what do you think will change? how will you notice it? | each morning child says in one word how the night was | after three nights: what did you find? can we be sure? | answer: any result is fine; three nights are few, and other things change too",
+   "watch": [
+    {
+     "see": "says something else could be the reason",
+     "means": "thinks like a scientist",
+     "next": "ask: how could we make the test fairer?"
+    },
+    {
+     "see": "finds no difference",
+     "means": "a real result",
+     "next": "say: good to know; keep it or try another change"
+    },
+    {
+     "see": "answers what you would like to hear",
+     "means": "wants to please",
+     "next": "say: I do not know the answer, I am curious"
+    },
+    {
+     "see": "sleeps badly night after night, snores loudly or is very tired by day",
+     "means": "may need more than a new evening",
+     "next": "talk with their doctor"
+    }
+   ],
+   "safety": "never less sleep as a test | no medicine or sleep gummies for this"
+  }
+ ],
+ "left_out": {
+  "measuring whether someone grew": "measuring-my-growth",
+  "tracking own food for a week": "no counting of what children eat",
+  "how much of which food": "healthy-foods-and-nutrition",
+  "short sleep makes children shorter": "not proven for healthy children"
+ },
+ "sources": [
+  "https://www.nemours.org/kidshealth/parents/articles/growth-6-12.html",
+  "https://www.nichd.nih.gov/health/topics/sleep/conditioninfo/what-happens",
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10847528/ (summary only: growth hormone and sleep)",
+  "https://www.cdc.gov/physical-activity-basics/guidelines/children.html",
+  "https://medlineplus.gov/vitamins.html",
+  "https://www.cdc.gov/healthy-weight-growth/water-healthy-drinks/index.html",
+  "https://www.nemours.org/kidshealth/parents/articles/growth-charts.html"
+ ]
+}

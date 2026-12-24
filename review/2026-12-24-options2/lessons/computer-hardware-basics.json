@@ -1,0 +1,11 @@
+{
+ "id": "computer-hardware-basics",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"The processor, since it must count the tabs\"",
+   "new": "    - \"The processor, since it has to count every tab that is open\"",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

@@ -25,60 +25,71 @@ status: draft
 # Waiting and Patience
 
 ## Core Idea
-Waiting means staying calm when you cannot have something right away. Patience is the skill of waiting without getting too upset. Waiting is hard for everyone, but it gets easier with practice and with calming strategies like deep breaths or thinking about something pleasant.
+Waiting means that something you want is not here yet. You can wait and still be cross, sad or wriggly. Patience means getting through the wait, not liking it. Waiting is hard for many people. Short waits and something to do make it easier, and it often gets easier with age and practice. Some things must not wait: if you are hurt, scared, need the toilet or see danger, call a grown-up at once.
 
 ## How It's Best Learned
-Play simple waiting games like 'freeze dance' or taking turns with a timer. Practice waiting in line or waiting for a turn with a toy, and praise children who wait patiently. Talk about times when waiting led to something good — like waiting for a cake to bake.
+1. Start very short, with something that is sure to come.
+2. Give an end your child can see or hear: "When this song is over," or "When I have put away these five things."
+3. Give something to do meanwhile: sing, look for red things, or help you.
+4. Keep your promise at once, also when your child was loud. In one study, children waited far less for a grown-up who had broken a promise.
+5. Swap places. Your child says when, and you wait. Hum, and say that it is hard for you too.
+6. Make waits a little longer only when the short ones go well.
+
+Do not make your child wait when hurt, scared, really hungry or needing the toilet. Teach your child, "Then call me, also when I am busy." Use no scores or charts for waiting. How long a child waits for a treat tells you little that is sure about later life.
+
+If your child cries or grabs, the wait was too long today. Make it half as long, stay near and say, "It is hard to wait."
 
 ## Common Misconceptions
-- Thinking patience means you enjoy waiting; patience means you handle waiting calmly, even if you do not like it.
-- Believing that some people are just naturally patient and others are not; patience is a skill everyone can practice and improve.
-- Assuming that if you have to wait, it means your needs do not matter; waiting usually just means it is not your turn yet.
+- Your child thinks being cross means failing. Say, "You may be cross and still wait."
+- Your child thinks it will never come. Show what is left, and keep your word.
+- Your child thinks waiting means "I do not matter." Say, "I heard you. First this, then you."
+- Your child thinks a grown-up on the phone must never be interrupted. Say, "When someone is hurt or in danger, call me at once."
+- Adults may think a child who cannot wait is naughty. The wait may be too long or too vague, or the child may be tired or hungry. Some find it harder than others.
 
 ## Questions
 
 ```yaml
 - question: "What does patience mean?"
   type: multiple-choice
-  options: ["You have to stay still forever", "You can handle waiting calmly, even if you do not like it", "You enjoy every minute of waiting", "Patience is the same as giving up"]
+  options: ["You have to stay still forever", "You get through the wait, even if you do not like it", "You enjoy every single minute that you have to wait", "You give up"]
   answer: 1
-  explanation: "Patience means waiting calmly, even if you do not like waiting. You can feel frustrated and still be patient. Patience is a skill you can learn."
+  explanation: "You can be cross or wriggly and still be patient. It means getting through the wait without hurting anyone."
 
-- question: "Some people are naturally patient and others are just born impatient."
+- question: "If waiting is hard for you now, it will always be just as hard."
   type: true-false
   answer: false
-  explanation: "This is not true. Patience is a skill that everyone can practice and improve. You can become better at patience the more you practice."
+  explanation: "Some people find waiting harder than others. It often gets easier as you grow and practice."
 
-- question: "What are ways to handle waiting calmly?"
+- question: "What could make a wait easier?"
   type: multiple-choice
-  options: ["Take deep breaths", "Think about something pleasant", "Count or use a game", "All of these help with waiting"]
+  options: ["Slow breaths", "Thinking about something nice", "Counting or a game", "Any of these may help"]
   answer: 3
-  explanation: "All of these are strategies that help! Different things work for different people. Find what helps you stay calm while waiting."
+  explanation: "Different things suit different people. Try one and see."
 
 - question: "If you have to wait, it means your needs do not matter."
   type: true-false
   answer: false
-  explanation: "This is not true. Waiting usually just means it is not your turn yet, or that something is being prepared for you. Your needs matter even while you wait."
+  explanation: "Often it is just not your turn yet, or something needs time. Your needs matter while you wait. If you are hurt, scared, need the toilet or see danger, do not wait: call a grown-up."
 
 - question: "What could you do while waiting for something?"
   type: short-answer
   answer: "Take deep breaths, think about something happy, count, look at a book, or sing a song"
-  explanation: "Good answers show things that help you stay calm while waiting. Any activity that keeps you peaceful counts."
+  explanation: "Anything safe that you can do right there counts, also a wriggle or asking how long it will take."
 ```
 
 ## Explainer
 
-**Waiting** means staying calm when you cannot have something right away. Maybe you have to wait for your turn on the slide. Maybe you have to wait for dinner to be ready. Maybe you have to wait for your friend to finish playing. Waiting can be hard because your brain and body want what they want right now. But **waiting is a skill you can learn and practice.**
+**Waiting** means that something you want is not here yet. Maybe you have to wait for your turn on the slide. Maybe you have to wait for dinner to be ready. Maybe you have to wait for your friend to finish playing. It can be hard, because you want it now. But **you can learn ways that make it easier.**
 
-**Patience** is the skill of waiting without getting too upset. But here is something important: **patience does not mean you enjoy waiting.** You can feel frustrated, excited, or impatient and still BE patient. Patience just means you handle the waiting calmly instead of hitting, yelling, or falling apart. **You can feel something and still make a good choice about what you do.**
+**Patience does not mean that you enjoy waiting.** You can be cross, excited or sad and still be patient. It means getting through the wait without hurting anyone. On some days it is too hard. Then a grown-up can help.
 
-Here is a wonderful truth: **patience is not something you are born with — it is a skill you can practice and improve.** Some people might seem naturally good at waiting, but they have practiced. The more you practice waiting calmly, the better you get at it. **Everyone can become more patient.**
+Some people find waiting easier than others, from when they are small. **It often gets easier as you grow and practice.** Nobody is bad for finding it hard.
 
 When you have to wait, here are things that help:
-- **Take deep breaths** — slow breathing keeps your body calm
+- **Take a few slow breaths**: it may help your body slow down
 - **Think about something pleasant** — imagine something you love
 - **Count or use a game** — keep your mind busy with something fun
 - **Use calming tools** — squeeze something, fidget, or move gently
-- **Remember why waiting matters** — soon you will get your turn
+- **Ask how long it will take, or what has to happen first**: a grown-up can show you what is left
 
-**It is important to know: if you have to wait, it does not mean your needs do not matter.** Waiting usually just means it is not your turn yet, or that something wonderful is being prepared for you. A cake gets better when you wait for it to bake. A friendship gets stronger when you take turns. **Waiting is worth it.**
+**Having to wait does not mean that you do not matter.** Often it is just not your turn yet, or something needs time, such as a cake in the oven. Some waits end in something nice, and some are only boring. Some things do not have to wait: if you are hurt, scared, need the toilet, or somebody is in danger, call a grown-up right away, also when they are busy.

@@ -1,0 +1,151 @@
+{
+ "title": "Boiling and simmering",
+ "intro": "Your child is learning what water does as it heats, and why more fire does not make boiling water hotter. All tasks are done at a table with words and paper. Work at the stove is for a grown-up.",
+ "errors": {
+  "more-heat-is-hotter": {
+   "means": "Your child may think the burner sets how hot the water is.",
+   "next": "Say, \"Water that boils turns to steam faster. It does not get hotter in an open pot.\""
+  },
+  "misses-where-heat-goes": {
+   "means": "Your child may think heat and steam just vanish.",
+   "next": "Ask, \"Where is it now? What did it warm up?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Look at a picture together and ask what it does."
+  },
+  "more-is-better": {
+   "means": "Your child may think more always works better.",
+   "next": "Ask, \"What does the extra do to the thing itself?\""
+  },
+  "trusts-the-clock-only": {
+   "means": "Your child may think the pack is always right.",
+   "next": "Say, \"The clock says when to test. The food says when it is done.\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have tapped from the last step to the first, or may be guessing.",
+   "next": "Ask, \"What must be there before anything else can happen?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the steps but not what each one needs, or may be guessing.",
+   "next": "Act the steps out once and say each one aloud."
+  }
+ },
+ "tasks": {
+  "what-does-the-water-do": {
+   "title": "What does the water do?",
+   "about": "This checks whether your child can say what more heat, a lid, height or salt changes."
+  },
+  "from-cold-to-done": {
+   "title": "From cold to done",
+   "about": "This checks whether your child can put the steps and signs in order."
+  },
+  "fair-or-not": {
+   "title": "Was the test fair?",
+   "materials": "Paper and pencil.",
+   "setup": "Sit at the table. Say that a cook wanted to find out what makes water boil sooner, and wrote made-up notes. Read them aloud, twice if needed: {notes}.",
+   "say": "\"What did the cook change? What stayed the same? Was the test fair?\" Answer: {flaw}. Then ask, \"How would you plan a fair test of two pots? What does the cook write down?\" Your child draws the two pots and marks the one thing that is different. Last question: \"Would a hotter burner make the boiling water hotter?\" (No, the water only gets to the boil sooner.)",
+   "watch": [
+    {
+     "see": "Says what must stay the same.",
+     "means": "Your child may understand a fair test.",
+     "next": "Ask, \"What else could the cook test this way?\""
+    },
+    {
+     "see": "Looks only at which pot was quicker.",
+     "means": "The winner is easier to see than the plan.",
+     "next": "Ask, \"Was anything else different?\""
+    },
+    {
+     "see": "Calls a fair test unfair.",
+     "means": "Your child may expect a trick.",
+     "next": "Go through the notes together and tick off what was the same."
+    },
+    {
+     "see": "Wants to try it on the stove.",
+     "means": "That is a good wish.",
+     "next": "Say, \"A grown-up may do that one day and bring you the minutes. We plan it here.\""
+    }
+   ],
+   "safety": "Paper only. No stove is needed."
+  },
+  "three-plates": {
+   "title": "Three plates on paper",
+   "materials": "Three slips of paper marked A, B and C, and a pencil.",
+   "setup": "Sit at the table. Say that a cook took some {food} out of the water at three times. Read aloud and let your child write or draw each sign on its slip: {plates}.",
+   "say": "\"Which plate came out first, and which came last? How can you tell?\" Your child lays the slips in order. Answer: {order}. Ask, \"Which would you serve? Why does the pack give only a time to test?\" (Pieces and pots differ. The food shows when it is done.)",
+   "watch": [
+    {
+     "see": "Puts the three in order and names a sign.",
+     "means": "Your child may be judging by the food and not by the clock.",
+     "next": "Ask, \"What would a cook check in rice? In an egg?\""
+    },
+    {
+     "see": "Would serve the hard or the very soft one.",
+     "means": "Taste is not an error.",
+     "next": "Say, \"Fine. Then you know when yours is ready.\""
+    },
+    {
+     "see": "Mixes up the middle one.",
+     "means": "The middle sign may be the hardest to picture.",
+     "next": "At a normal meal, look at the cooked food on the plate and find words for it."
+    }
+   ],
+   "safety": "Paper only. No stove is needed."
+  },
+  "answer-the-saying": {
+   "title": "Is that true?",
+   "materials": "Nothing to set out.",
+   "setup": "Somebody says: \"{claim}.\"",
+   "say": "Ask, \"Is that true? What would you tell them?\" Answer: {answer}. Then ask, \"Whom could we ask, or where could we look it up?\"",
+   "watch": [
+    {
+     "see": "Gives a reason with heat, steam or time.",
+     "means": "Your child may understand more than the rule.",
+     "next": "Ask for one more example."
+    },
+    {
+     "see": "Says only that it is wrong.",
+     "means": "Your child may know it, or may be guessing.",
+     "next": "Ask, \"What do you think the water does?\""
+    },
+    {
+     "see": "Believes the saying.",
+     "means": "Most people have said one of these.",
+     "next": "Tell the answer, then swap: your child says it and you answer."
+    }
+   ],
+   "safety": "Talk only, stove off.",
+   "values": {
+    "in an open pot boiling water stays at about 212°F (100°C) by the sea; it only turns to steam faster": "in an open pot, boiling water stays at about 212°F (100°C) by the sea, and more fire only turns it to steam faster",
+    "it boils at a lower heat there, so the food takes longer": "it boils at a lower heat up there, so the food takes longer",
+    "steam and mist come before boiling; look for big bubbles all over the top": "steam and mist come before boiling, so look for big bubbles all over the top",
+    "it can run over, boil dry or burn; a grown-up stays in the kitchen, and turns the burner off before leaving": "it can run over, boil dry or burn, so a grown-up stays in the kitchen and turns the burner off before leaving"
+   }
+  }
+ },
+ "lines": {
+  "boil.still": "What does it say now? Tap one. Then tap the check mark.",
+  "boil.still.why": "Boiling water in an open pot stays at one heat. The extra heat leaves with the steam.",
+  "boil.high": "Where do potatoes need longer? Tap one. Then tap the check mark.",
+  "boil.high.why": "The water is less hot up there, so the food cooks more slowly.",
+  "boil.lid": "Which boils first? Tap one. Then tap the check mark.",
+  "boil.lid.why": "The lid keeps heat and steam in.",
+  "boil.salt": "What does the salt really do? Tap one. Then tap the check mark.",
+  "boil.salt.why": "A spoon of salt changes the heat so little that you cannot notice it. The pasta drinks salty water and tastes better.",
+  "boil.much": "Which boils first? Tap one. Then tap the check mark.",
+  "boil.much.why": "Less water needs less heat to reach the boil.",
+  "boil.stop": "Why? Tap one. Then tap the check mark.",
+  "boil.stop.why": "Cold food cools the water. After a while it boils again.",
+  "boil.less": "Where is the missing water? Tap one. Then tap the check mark.",
+  "boil.less.why": "It left as steam. Some turns to drops on a cold window.",
+  "boil.fork": "What does the grown-up do now? Tap one. Then tap the check mark.",
+  "boil.fork.why": "Big pieces take longer. The fork tells you more than the clock.",
+  "boil.soup": "What happens? Tap one. Then tap the check mark.",
+  "boil.soup.why": "Big bubbles knock soft food about. They are hardly hotter than small ones.",
+  "pasta-day": "A grown-up cooks pasta. What is the order? Tap them in order. Then tap the check mark.",
+  "pasta-day.why": "Pasta goes into water that already boils. Somebody tests it before the water is poured off.",
+  "water-warms": "A pot of cold water stands on a hot burner. What does the cook see, in which order? Tap them in order. Then tap the check mark.",
+  "water-warms.why": "Water shows small signs before it boils: bubbles that cling, bubbles that rise, then bubbles that break all over."
+ }
+}

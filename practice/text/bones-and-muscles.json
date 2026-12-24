@@ -1,0 +1,152 @@
+{
+ "title": "Bones and muscles",
+ "intro": "Your child is learning that muscles can only pull, so they often work in pairs to bend and straighten a joint. Many muscles move bones, and some do other jobs.",
+ "errors": {
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Ask, \"Is it hard, does it tighten, or is it a place that bends?\""
+  },
+  "heart-or-tongue-not-a-muscle": {
+   "means": "Your child may think muscles are only in arms and legs.",
+   "next": "Ask, \"What squeezes the blood along? What moves your tongue?\""
+  },
+  "joint-called-bone": {
+   "means": "Your child may hear the name as one hard lump.",
+   "next": "Bend it together and ask, \"Which two bones meet there?\""
+  },
+  "hard-part-not-called-bone": {
+   "means": "Your child may go by the bend that is close to it.",
+   "next": "Feel it together. Ask, \"Does the kneecap itself fold?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two neighbors.",
+   "next": "Have your child do the move slowly against their other hand and feel which side gets hard."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet.",
+   "next": "Do the move and feel for the muscle that gets hard."
+  }
+ },
+ "tasks": {
+  "bone-muscle-joint": {
+   "title": "Bone, muscle or joint",
+   "about": "Your child sorts parts of the body into bones, muscles and joints."
+  },
+  "which-muscle-pulls": {
+   "title": "Which muscle pulls",
+   "about": "Your child links a movement to the muscle that pulls."
+  },
+  "which-side-gets-hard": {
+   "title": "Which side gets hard",
+   "materials": "You need {need}.",
+   "setup": "Your child sits or stands comfortably, with one hand free to feel their own body.",
+   "say": "\"When you {move}, which gets harder, {one} or {other}?\" Hold gently for about five seconds, feel both, then rest. It is {one}, which is tightening and pulling. \"What is the other muscle for?\" It does the opposite move and helps you {back}.",
+   "watch": [
+    {
+     "see": "Feels it, and says the other one does the move back.",
+     "means": "Your child may understand that muscles come in pairs.",
+     "next": "Ask, \"Could one muscle do both jobs?\""
+    },
+    {
+     "see": "Feels both get hard.",
+     "means": "Often both tighten a little to hold the joint steady.",
+     "next": "Do it more gently and compare which is harder."
+    },
+    {
+     "see": "Cannot feel a difference.",
+     "means": "Thick clothes, or a very light try.",
+     "next": "Feel through a thin sleeve or trouser leg and try a little more firmly, or let your child feel yours if you both like."
+    },
+    {
+     "see": "Holds their breath and strains.",
+     "means": "Your child takes it for a test of strength.",
+     "next": "Say, \"This is not a contest. A small effort is enough.\""
+    }
+   ],
+   "safety": "Use gentle effort for about five seconds and keep breathing. Do nothing that hurts. A table must be steady and heavy. Do not compare whose muscle is bigger."
+  },
+  "two-string-arm": {
+   "title": "Arm with two strings",
+   "materials": "Two strips of stiff card about 8 inches (20 cm) long, one paper fastener or a short string through both holes, two strings about 16 inches (40 cm) long, and tape.",
+   "setup": "You make the holes and join the strips at one end, the elbow. Lay it flat, a little bent. Tape one string to each edge of the lower strip near the elbow, inside and outside the bend. Run both along the upper strip.",
+   "say": "Hold the upper strip still. \"What will happen if you {do}?\" Try it. \"{after}\" One answer: {answer}. \"Which part is bone, joint and muscle?\" (Strips, fastener, strings.)",
+   "watch": [
+    {
+     "see": "Says a string can only pull, so two are needed.",
+     "means": "Your child may have the main idea.",
+     "next": "Ask, \"Where are those two muscles on you?\""
+    },
+    {
+     "see": "The arm does not move when pulled.",
+     "means": "The string is taped too far from the edge, or a strip is stuck.",
+     "next": "Tape it to the edge, close to the joint, and loosen the fastener."
+    },
+    {
+     "see": "Pushes the arm with a finger.",
+     "means": "Your child wants it to work.",
+     "next": "Ask, \"Can the strings do that alone?\""
+    },
+    {
+     "see": "Asks how a real muscle gets shorter.",
+     "means": "Your child sees where the model stops.",
+     "next": "Say, \"A muscle shortens itself. Our string only moves because a hand pulls it.\""
+    }
+   ],
+   "safety": "You make the holes. A paper fastener has sharp ends and is a choking risk for a child under 3 or one who mouths things. Never put string around a neck, and put it away after.",
+   "values": {
+    "how can you get the arm straight again without touching it?": "How can you get the arm straight again without touching it?",
+    "what does that tell you about muscles?": "What does that tell you about muscles?",
+    "when would your own arm need that?": "When would your own arm need that?",
+    "it bends more; pull the outside string to straighten it": "it bends more, and pulling the outside string straightens it",
+    "the string only goes slack; a muscle cannot push either": "the string only goes slack, and a muscle cannot push either",
+    "it holds fairly still; you do it when you keep an arm steady": "it holds fairly still, as your arm does when you keep it steady"
+   }
+  },
+  "so-how-do-we-push": {
+   "title": "So how do we push",
+   "materials": "Nothing needed.",
+   "setup": "Say, \"A friend says: Muscles can only pull? But I can {push}. So muscles push.\" Your child does the move slowly.",
+   "say": "\"What would you answer? Which joint gets straighter? Where is the muscle that pulls it straight?\" One answer: {answer}. Then, \"Find another push and explain it the same way.\"",
+   "watch": [
+    {
+     "see": "Says a joint is pulled straight, and that makes the push.",
+     "means": "Your child may be using the idea in a new place.",
+     "next": "Ask for a harder one, such as how a tongue pokes out. You may look it up together."
+    },
+    {
+     "see": "Says that muscle pushes.",
+     "means": "The friend's argument is a strong one.",
+     "next": "Go back to one joint. Ask, \"Does it bend or straighten?\" Feel which side gets hard."
+    },
+    {
+     "see": "Says you push with your weight.",
+     "means": "Partly true, since leaning helps.",
+     "next": "Ask, \"And what gets the joint straight?\""
+    },
+    {
+     "see": "Names a wrong muscle but has the right idea.",
+     "means": "The idea counts most.",
+     "next": "Feel for the hard side together."
+    }
+   ],
+   "safety": "Push gently, against something that cannot fall.",
+   "values": {
+    "the elbow straightens; the muscle at the back of the upper arm pulls the forearm straight": "the elbow straightens, pulled by the muscle at the back of the upper arm",
+    "the knees straighten; the front of the thighs pulls them straight": "the knees straighten as the front of the thighs pulls them straight",
+    "the knee straightens; the front of the thigh pulls on the lower leg": "the knee straightens as the front of the thigh pulls on the lower leg"
+   }
+  }
+ },
+ "lines": {
+  "bmj": "Is this a bone, a muscle or a joint? Tap one. Then tap the check mark.",
+  "bmj.bone": "It is a bone. A bone is hard and living. It cannot tighten or fold.",
+  "bmj.muscle": "It is a muscle. A muscle can tighten and let go.",
+  "bmj.joint": "It is a joint, a place where bones meet and can move.",
+  "which-muscle": "Which muscle pulls to do this? Tap one. Then tap the check mark.",
+  "which-muscle.why": "A muscle can only get shorter and pull. Feel which part gets hard."
+ },
+ "words": {
+  "the shin bone": "the ridge down the front of the lower leg",
+  "the collarbone": "the bar from chest to shoulder"
+ }
+}

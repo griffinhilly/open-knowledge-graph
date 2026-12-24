@@ -1,0 +1,150 @@
+{
+ "title": "Anthropology: the study of people",
+ "intro": "Your child is learning that anthropology studies human beings everywhere and at all times. Its four fields look at how people live now, what they left behind, their bodies and their language, and the four belong together.",
+ "errors": {
+  "old-things-only": {
+   "means": "Your child may think anthropology is only digging and old things. Diggers are what films show.",
+   "next": "Ask, \"Who could study a school lunch today?\""
+  },
+  "bodies-or-customs": {
+   "means": "Your child may be mixing what bodies are like with what people do. Both are about humans.",
+   "next": "Ask, \"Is it in the bones, or is it learned?\""
+  },
+  "words-are-customs": {
+   "means": "Your child may be putting questions on language with customs in general. Talking is a custom too.",
+   "next": "Ask, \"Is it about how people speak?\""
+  },
+  "living-past": {
+   "means": "Your child may be taking people who live today for people of the past. Old films and books said so.",
+   "next": "Ask, \"What year is it there?\""
+  },
+  "far-away-only": {
+   "means": "Your child may think only faraway peoples are studied. Faraway may look more interesting.",
+   "next": "Ask, \"What would a visitor write about our street?\""
+  },
+  "quick-look-is-enough": {
+   "means": "Your child may be satisfied with a quick look, or with one side. It saves time.",
+   "next": "Ask, \"Whom would you have to ask? How long would it take?\""
+  },
+  "forgets-to-ask": {
+   "means": "Your child may be forgetting that people have a say. Research can sound very important.",
+   "next": "Ask, \"How would you like it?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear to your child yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "which-field": {
+   "title": "Which field asks?",
+   "about": "This checks whether your child can tell which of the four fields asks a question."
+  },
+  "a-fair-study": {
+   "title": "A fair study",
+   "about": "This checks whether your child can judge what a study may say and what it owes to people."
+  },
+  "two-columns": {
+   "title": "I see, I think",
+   "materials": "Paper with two columns headed \"I see\" and \"I think\", and a clock.",
+   "setup": "Sit {where} for five minutes. Stay with your child.",
+   "say": "\"We both write or draw, without talking. On the left, only what anybody could see or hear. On the right, what you think it means. No names and no photos. Nothing about one person that they would not like to read.\" Then compare and ask, \"Did we see the same?\" Take one thing from the right side and ask, \"How could we find out whether it is so?\"",
+   "watch": [
+    {
+     "see": "Writes \"a man looks at his watch twice\" and, beside it, \"is he late?\"",
+     "means": "Your child keeps seeing and thinking apart.",
+     "next": "Ask, \"What else could it mean?\""
+    },
+    {
+     "see": "Writes \"they are bored\" on the left.",
+     "means": "A thought may look like something seen.",
+     "next": "Ask, \"What did you see that made you think so?\""
+    },
+    {
+     "see": "Saw quite other things than you.",
+     "means": "Each of you looks in your own way.",
+     "next": "Say, \"That is why several people watch.\""
+    },
+    {
+     "see": "Feels odd about watching.",
+     "means": "That is a good feeling to have.",
+     "next": "Talk about it. Ask, \"When is watching fine, and when should one ask?\""
+    }
+   ],
+   "safety": "Stay with your child. Leave people in private moments alone, and stop if somebody minds. Keep away from the road."
+  },
+  "left-behind": {
+   "title": "Things left behind",
+   "materials": "You need {what}. Also a tray or a sheet of paper, and a pencil.",
+   "setup": "Choose the things first. Take out what is sharp, dirty or private, and do not say who used them.",
+   "say": "\"We found this. We do not know who left it.\" Lay the things out. Ask, \"What was done here? How many people? In which order?\" For each guess your child says how sure it is: sure, likely or only maybe. Ask, \"What would we never find out from these things?\" Then tell what really happened, and compare.",
+   "watch": [
+    {
+     "see": "Gives a reason from a thing for each guess.",
+     "means": "Your child is working like an archaeologist.",
+     "next": "Take one thing away and ask, \"Does the story still hold?\""
+    },
+    {
+     "see": "Tells a whole tale.",
+     "means": "Your child is enjoying it.",
+     "next": "Ask, \"Which thing tells you that?\""
+    },
+    {
+     "see": "Is wrong about something.",
+     "means": "That is usual. Diggers are wrong too.",
+     "next": "Ask, \"Which find would have helped?\""
+    }
+   ],
+   "safety": "Use nothing sharp or moldy and nothing with leftovers of food. No pill packs, batteries or plastic bags. Small things are a choking risk for a child under 3 or one who mouths things. Wash hands."
+  },
+  "one-thing-four-questions": {
+   "title": "One thing, four questions",
+   "materials": "Paper in four parts: people now, things left behind, bodies, words.",
+   "setup": "Our thing is {thing}. Write it at the top.",
+   "say": "\"Find a question for each part.\" If your child is stuck, here is one: {hint} Ask, \"Which question could we answer today? Whom could we ask?\" Find out one answer. Then ask, \"What would we miss with only one of the four?\"",
+   "watch": [
+    {
+     "see": "Finds four different kinds.",
+     "means": "Your child sees more than one side.",
+     "next": "Let your child choose the next thing."
+    },
+    {
+     "see": "Asks only about today.",
+     "means": "What we see comes first.",
+     "next": "Ask, \"What would be left of it in 500 years?\""
+    },
+    {
+     "see": "Gets stuck at bodies.",
+     "means": "That is the hardest one for many things.",
+     "next": "Ask, \"What does it do to a body, or need from it?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "field": "Which kind of anthropologist asks this? Tap one. Then tap the check mark.",
+  "field.c": "You find out by living with people, watching and asking.",
+  "field.a": "You find out from things that people left, in the ground or in ruins.",
+  "field.b": "It is about bones, genes, health or how humans came to be.",
+  "field.l": "It is about words and ways of talking.",
+  "field.r1": "The thing is old, but the question is about the human body.",
+  "fair.time": "What is wrong with that? Tap one. Then tap the check mark.",
+  "fair.time.why": "Every people has had just as many years to change. People may hunt in the morning and use a phone in the evening.",
+  "fair.bank": "Is that anthropology? Tap one. Then tap the check mark.",
+  "fair.bank.why": "Anthropologists have studied banks, hospitals and online games.",
+  "fair.three": "What is the trouble? Tap one. Then tap the check mark.",
+  "fair.three.why": "Many anthropologists stay for months or years and learn the language. They still say: these people, at this time.",
+  "fair.ask": "What does Ida do first? Tap one. Then tap the check mark.",
+  "fair.ask.why": "People have a right to know and to say no. Anthropologists call it consent.",
+  "fair.rice": "Whose answer counts? Tap one. Then tap the check mark.",
+  "fair.rice.why": "A habit can have many sides. Looking at all of them together is called holism.",
+  "fair.dino": "What would you tell Ben? Tap one. Then tap the check mark.",
+  "fair.dino.why": "Dinosaurs are studied in paleontology. They died out many millions of years before there were humans.",
+  "fair.lunch": "What is it good for? Tap one. Then tap the check mark.",
+  "fair.lunch.why": "Seen with fresh eyes, your own habits turn out to be one way among many.",
+  "fair.map": "What is fair? Tap one. Then tap the check mark.",
+  "fair.map.why": "They know what the drum means. Much was once taken without asking, and many museums now work with such communities.",
+  "fair.one": "What would be better to write? Tap one. Then tap the check mark.",
+  "fair.one.why": "Say whom you asked. One person is one person."
+ }
+}

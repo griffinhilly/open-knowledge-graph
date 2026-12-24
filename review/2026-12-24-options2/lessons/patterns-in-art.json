@@ -1,0 +1,11 @@
+{
+ "id": "patterns-in-art",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Something you draw once\", \"Something that repeats over and over\", \"A very big painting\", \"A type of paintbrush\"]",
+   "new": "  options: [\"Something that you draw only one time\", \"Something that repeats over and over\", \"A very big painting\", \"A type of paintbrush\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

@@ -33,7 +33,13 @@ status: validated
 Skip counting by 2s (2, 4, 6, 8, 10...), 5s (5, 10, 15, 20...), and 10s (10, 20, 30...) reveals patterns and makes counting faster. These patterns are stepping stones to understanding multiplication and help with grouping and arrays.
 
 ## How It's Best Learned
-On a hundred chart, the learner shades the 2s count in one color, circles the 5s count, and marks the 10s count with an X. Then ask what they notice. The 2s make stripes, the 5s end in 5 or 0, and every X is also shaded and circled. Pair this with real groups, such as counting pairs of shoes by 2s.
+Line up 4 pairs of socks. The child touches each pair once and counts 2, 4, 6, 8. Ask how many socks there are, then how many pairs. Small objects are a choking risk under 3 or for a child who mouths things, so use large blocks or socks instead.
+
+Next, draw hands on paper, with 5 fingers each, and count 5, 10, 15. Add one more hand and ask for the new total without starting again. Then drop the objects. Say 5, 10, 15, stop, and ask what comes next and what is added each time. Try a different start too: 3, 8, 13, still adding 5.
+
+After that, draw a hundred chart, ten rows of ten from 1 to 100. Shade the 2s count, circle the 5s count and put an X on the 10s. Ask what the child notices. The 2s make stripes, the 5s end in 5 or 0, and every X is also shaded and circled.
+
+If the child is stuck on the next number, put out one more group and count on from the last total. If they slip back to ones (10, 11), slide over a whole group for each number said.
 
 ## Common Misconceptions
 - Skip counting is a chant to memorize, with no rule behind it. (Each number is the one before plus the same amount. If you forget the next number in the 5s count, add 5 to the last one.)
@@ -47,17 +53,17 @@ On a hundred chart, the learner shades the 2s count in one color, circles the 5s
   type: multiple-choice
   options:
     - "4, 8, 12 — skip-counting by 4s for the number of bags"
-    - "3, 6, 9, 12 — each number is the running total after adding one more group of 3"
+    - "3, 6, 9, 12 — add one more group of 3 each time"
     - "1, 2, 3, 4 — counting the bags one at a time"
     - "3 + 4 = 7 — adding the group size and number of groups"
   answer: 1
-  explanation: "Each bag adds 3 crayons, so the totals accumulate as 3, 6, 9, 12 — one step in the skip-count-by-3s sequence per bag. This shows that skip counting is repeated addition (3 + 3 + 3 + 3) in disguise: each step adds the same amount. Option A counts bags by 4s, which has nothing to do with crayon totals."
+  explanation: "Each bag adds 3 crayons, so the totals accumulate as 3, 6, 9, 12 — one step in the skip-count-by-3s sequence per bag. This shows that skip counting is repeated addition (3 + 3 + 3 + 3) in disguise: each step adds the same amount. Option A also ends at 12, because 3 groups of 4 is the same total as 4 groups of 3. But it does not match the bags: the first bag gives 3 crayons, not 4."
 
 - question: "When you skip-count by 5s (5, 10, 15, 20...), what mathematical operation are you actually performing at every step?"
   type: multiple-choice
   options:
     - "Multiplying the step number by itself (1×1, 2×2, 3×3...)"
-    - "Adding 5 each time — the same as 5+5+5+5... — which is repeated addition"
+    - "Adding 5 each time, like 5+5+5+5..., which is repeated addition"
     - "Memorizing a fixed list of numbers that happen to end in 0 or 5"
     - "Subtracting 5 from the previous total each time"
   answer: 1

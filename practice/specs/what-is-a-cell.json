@@ -1,0 +1,601 @@
+{
+ "topic": "what-is-a-cell",
+ "understand": {
+  "what": "a cell is the smallest thing that is alive by itself",
+  "all": "every living thing is one cell or many cells; plants, mushrooms and bacteria too",
+  "size": "atoms are far smaller than cells; most cells are too small for the bare eye",
+  "grow": "bodies grow mostly by making more cells; an elephant's cells are not much larger than a mouse's",
+  "fromcells": "new cells come from cells that divide",
+  "jobs": "in a large body cells have different shapes for different jobs",
+  "between": "there is also material between cells, such as the hard part of bone"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "tells what is made of cells"
+  },
+  "size": {
+   "claim": "produce",
+   "does": "orders things from atom to hand"
+  },
+  "job": {
+   "claim": "recognize",
+   "does": "links a kind of cell with its job"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "gives reasons about growing, healing and being alive"
+  },
+  "scale": {
+   "claim": "transfer",
+   "does": "draws tiny things to one scale"
+  },
+  "friend": {
+   "claim": "explain",
+   "does": "answers somebody with a wrong idea about cells"
+  }
+ },
+ "errors": {
+  "does-not-know-it-yet": {
+   "looks": "picks a name that does not fit the clue",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "read the clue again | look the word up in the lesson together"
+  },
+  "mixes-cells-and-atoms": {
+   "looks": "takes atoms or molecules for the same size as cells, or larger",
+   "suggests": "both are too small to see, so they feel the same",
+   "next": "say: one cell holds many billions of atoms"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two names that belong together",
+   "next": "say both names and what is different about them | then play again"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the question the other way round, or started from the end",
+   "next": "ask: which one is at the very start?"
+  },
+  "swaps-two-steps": {
+   "looks": "has one or two steps out of place",
+   "suggests": "may know the start and the end but not the middle",
+   "next": "ask: could this step happen if that one had not happened yet?"
+  },
+  "thinks-a-part-is-alive": {
+   "looks": "says the pieces of a cell live on their own, or that one cell cannot live",
+   "suggests": "may not see where being alive starts",
+   "next": "ask: who does the eating, the growing and the dividing?"
+  },
+  "thinks-cells-come-from-nothing": {
+   "looks": "does not say that new cells come from cells",
+   "suggests": "may think food turns straight into skin",
+   "next": "ask: what could a skin cell beside the cut do?"
+  },
+  "thinks-cells-get-bigger": {
+   "looks": "says that big animals have big cells",
+   "suggests": "a very natural idea",
+   "next": "ask: is a tall house built from giant bricks, or from more bricks?"
+  },
+  "thinks-cells-swim-in-a-bag": {
+   "looks": "thinks the body is a bag with cells inside",
+   "suggests": "may think of the body as holding cells, not as made of them",
+   "next": "ask: is a brick wall full of bricks, or made of bricks?"
+  },
+  "thinks-everything-has-cells": {
+   "looks": "says a lifeless thing has cells",
+   "suggests": "may mix up cells and atoms, or take any small part for a cell",
+   "next": "ask: can it grow and make more of itself?"
+  },
+  "thinks-only-animals-have-cells": {
+   "looks": "says a plant, mushroom or germ has no cells",
+   "suggests": "may link cells with animals or with people only",
+   "next": "ask: is it alive? | then: so what is it made of?"
+  }
+ },
+ "lines": {
+  "has-cells": "is this made of one or more cells?",
+  "has-cells.cells": "it is a living thing or a fresh part of one, and all living things are made of cells",
+  "has-cells.none": "it was never alive, so it has no cells; it is made of atoms and molecules, as all things are",
+  "tiny-to-large": "from the smallest to the largest. put these in order",
+  "tiny-to-large.why": "a water molecule is made of three atoms; even a bacterium holds billions of molecules; most cells of your body are larger than a bacterium and smaller than a grain of salt",
+  "cell-job": "which cell does this job?",
+  "cell-job.why": "cells in a large body have different shapes, each good for its job",
+  "cell-job.flip": "which job does this cell do?",
+  "cell-why.elephant": "how do their muscle cells compare?",
+  "cell-why.elephant.why": "large bodies are built from more cells",
+  "cell-why.puppy": "what happens to its cells?",
+  "cell-why.puppy.why": "growing is mostly making more cells; many of them also grow a little before they divide",
+  "cell-why.cut": "where did the new skin cells come from?",
+  "cell-why.cut.why": "new cells come only from cells; food gives them the building material",
+  "cell-why.yeast": "what can this one cell do?",
+  "cell-why.yeast.why": "it takes in food, grows and divides by itself",
+  "cell-why.pieces": "are the parts alive?",
+  "cell-why.pieces.why": "the parts work only together; that is why the cell is called the smallest living thing",
+  "cell-why.hooke": "what were the boxes?",
+  "cell-why.hooke.why": "cork is dead bark; the walls stay when the living part has gone",
+  "cell-why.leaf": "what will you see?",
+  "cell-why.leaf.why": "a leaf is not a bag of cells; it is built of them",
+  "cell-why.atoms": "what is right?",
+  "cell-why.atoms.why": "atoms and molecules are far smaller, but they are not alive",
+  "cell-why.shapes": "why are they so different?",
+  "cell-why.shapes.why": "long threads carry messages; small disks slip through narrow tubes"
+ },
+ "tasks": [
+  {
+   "id": "made-of-cells",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "has-cells",
+    "groups": {
+     "cells": "made of cells",
+     "none": "not made of cells"
+    },
+    "items": [
+     {
+      "t": "a mushroom",
+      "g": "cells",
+      "e": {
+       "none": "thinks-only-animals-have-cells"
+      }
+     },
+     {
+      "t": "moss on a wall",
+      "g": "cells",
+      "e": {
+       "none": "thinks-only-animals-have-cells"
+      }
+     },
+     {
+      "t": "a germ, such as a bacterium",
+      "g": "cells",
+      "e": {
+       "none": "thinks-only-animals-have-cells"
+      }
+     },
+     {
+      "t": "a fresh green leaf",
+      "g": "cells",
+      "e": {
+       "none": "thinks-only-animals-have-cells"
+      }
+     },
+     {
+      "t": "a strawberry",
+      "g": "cells",
+      "e": {
+       "none": "thinks-only-animals-have-cells"
+      }
+     },
+     {
+      "t": "an ant",
+      "g": "cells",
+      "e": {
+       "none": "thinks-only-animals-have-cells"
+      }
+     },
+     {
+      "t": "seaweed",
+      "g": "cells",
+      "e": {
+       "none": "thinks-only-animals-have-cells"
+      }
+     },
+     {
+      "t": "your tongue",
+      "g": "cells",
+      "e": {
+       "none": "thinks-only-animals-have-cells"
+      }
+     },
+     {
+      "t": "a grain of salt",
+      "g": "none",
+      "e": {
+       "cells": "thinks-everything-has-cells"
+      }
+     },
+     {
+      "t": "a drop of clean water",
+      "g": "none",
+      "e": {
+       "cells": "thinks-everything-has-cells"
+      }
+     },
+     {
+      "t": "a plastic flower",
+      "g": "none",
+      "e": {
+       "cells": "thinks-everything-has-cells"
+      }
+     },
+     {
+      "t": "a robot dog",
+      "g": "none",
+      "e": {
+       "cells": "thinks-everything-has-cells"
+      }
+     },
+     {
+      "t": "a snowflake",
+      "g": "none",
+      "e": {
+       "cells": "thinks-everything-has-cells"
+      }
+     },
+     {
+      "t": "a pebble",
+      "g": "none",
+      "e": {
+       "cells": "thinks-everything-has-cells"
+      }
+     },
+     {
+      "t": "a flame",
+      "g": "none",
+      "e": {
+       "cells": "thinks-everything-has-cells"
+      }
+     },
+     {
+      "t": "an iron nail",
+      "g": "none",
+      "e": {
+       "cells": "thinks-everything-has-cells"
+      }
+     },
+     {
+      "t": "mold on old bread",
+      "g": "cells",
+      "e": {
+       "none": "thinks-only-animals-have-cells"
+      }
+     },
+     {
+      "t": "a worm",
+      "g": "cells",
+      "e": {
+       "none": "thinks-only-animals-have-cells"
+      }
+     },
+     {
+      "t": "a glass marble",
+      "g": "none",
+      "e": {
+       "cells": "thinks-everything-has-cells"
+      }
+     },
+     {
+      "t": "a steel spoon",
+      "g": "none",
+      "e": {
+       "cells": "thinks-everything-has-cells"
+      }
+     }
+    ]
+   },
+   "items": 12
+  },
+  {
+   "id": "from-atom-to-hand",
+   "can": "size",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "tiny-to-large",
+      "steps": [
+       "an atom",
+       "a water molecule",
+       "a bacterium",
+       "a cell from inside your cheek",
+       "a grain of table salt",
+       "an ant",
+       "your hand"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-cell-does-it",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "cell-job",
+    "pairs": [
+     {
+      "q": "It carries oxygen round the body.",
+      "a": "red blood cell",
+      "near": [
+       "white blood cell"
+      ]
+     },
+     {
+      "q": "It hunts germs that got in.",
+      "a": "white blood cell",
+      "near": [
+       "red blood cell",
+       "skin cell"
+      ]
+     },
+     {
+      "q": "It gets shorter, and so it pulls.",
+      "a": "muscle cell",
+      "near": [
+       "nerve cell"
+      ]
+     },
+     {
+      "q": "It passes on messages, some over a long way.",
+      "a": "nerve cell",
+      "near": [
+       "muscle cell"
+      ]
+     },
+     {
+      "q": "It sits side by side with others and keeps germs out.",
+      "a": "skin cell",
+      "near": [
+       "white blood cell"
+      ]
+     },
+     {
+      "q": "It builds and mends the hard frame of the body.",
+      "a": "bone cell",
+      "near": [
+       "muscle cell"
+      ]
+     },
+     {
+      "q": "It drinks from the soil.",
+      "a": "root cell",
+      "near": [
+       "leaf cell"
+      ]
+     },
+     {
+      "q": "It makes sugar with the help of sunlight.",
+      "a": "leaf cell",
+      "near": [
+       "root cell"
+      ]
+     }
+    ],
+    "flip": true
+   },
+   "items": 8
+  },
+  {
+   "id": "cells-at-work",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "cell-why",
+    "items": [
+     {
+      "id": "elephant",
+      "a": "More of them, not much larger",
+      "no": {
+       "Each one is thousands of times larger": "thinks-cells-get-bigger",
+       "The same number, but heavier": "thinks-cells-get-bigger"
+      },
+      "show": "An elephant is thousands of times heavier than a mouse."
+     },
+     {
+      "id": "puppy",
+      "a": "They divide, so there are more.",
+      "no": {
+       "They swell until the dog is fully grown.": "thinks-cells-get-bigger",
+       "They stay as many as before.": "thinks-cells-get-bigger"
+      },
+      "show": "A puppy grows into a big dog."
+     },
+     {
+      "id": "cut",
+      "a": "Skin cells near it divided.",
+      "no": {
+       "The food you ate turned into skin.": "thinks-cells-come-from-nothing",
+       "The air made them.": "thinks-cells-come-from-nothing"
+      },
+      "show": "You had a small cut on your finger. A week later there is new skin."
+     },
+     {
+      "id": "yeast",
+      "a": "All that it needs to live",
+      "no": {
+       "Nothing, until many of them join together": "thinks-a-part-is-alive",
+       "Only grow": "thinks-a-part-is-alive"
+      },
+      "show": "Baker's yeast is a living thing made of one single cell."
+     },
+     {
+      "id": "pieces",
+      "a": "Only the whole cell was alive.",
+      "no": {
+       "Each part lives on as a small cell.": "thinks-a-part-is-alive",
+       "They stay alive, but not for long.": "thinks-a-part-is-alive"
+      },
+      "show": "A scientist breaks a cell into its tiny parts."
+     },
+     {
+      "id": "hooke",
+      "a": "The walls of dead cells",
+      "no": {
+       "The atoms that cork is made of": "mixes-cells-and-atoms",
+       "Holes made by insects": "thinks-only-animals-have-cells"
+      },
+      "show": "Long ago Robert Hooke looked at a slice of cork and saw rows of tiny empty boxes."
+     },
+     {
+      "id": "leaf",
+      "a": "Cells side by side, like bricks",
+      "no": {
+       "A green bag with cells swimming inside it": "thinks-cells-swim-in-a-bag",
+       "One large cell": "thinks-cells-swim-in-a-bag"
+      },
+      "show": "You look at a thin piece of a leaf through a microscope."
+     },
+     {
+      "id": "atoms",
+      "a": "It is the smallest living thing.",
+      "no": {
+       "Nothing at all is smaller than a cell.": "mixes-cells-and-atoms",
+       "Atoms are larger.": "mixes-cells-and-atoms"
+      },
+      "show": "A child says: a cell is the smallest thing there is."
+     },
+     {
+      "id": "shapes",
+      "a": "They do different jobs.",
+      "no": {
+       "One is ill and lost its shape.": "thinks-a-part-is-alive",
+       "One is still a baby.": "thinks-cells-get-bigger"
+      },
+      "show": "A nerve cell is long and thin. A red blood cell is a small flat disk."
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "blow-it-up",
+   "can": "scale",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "extra": "an ant, half a centimeter long",
+      "big": "about 1 meter 70: longer than most bathtubs"
+     },
+     {
+      "extra": "a hair, a tenth of a millimeter thick",
+      "big": "about 3 centimeters thick, like a broom handle"
+     },
+     {
+      "extra": "a grain of rice, about 6 millimeters long",
+      "big": "about 2 meters: as high as a door"
+     }
+    ]
+   },
+   "materials": "a sheet of paper | pencil and ruler | a coin about 2 centimeters wide",
+   "setup": "draw round the coin: this is a cell from the inside of a cheek, made more than 300 times bigger | all other things get bigger by the same amount",
+   "ask": "ask: how big must we draw a grain of salt now? show me with your hands first | answer: a square about 10 centimeters wide | then: a bacterium? | answer: a pencil dot, less than a millimeter | then: {extra}? | answer: {big} | ask: and an atom? | answer: still far too small to draw, thousands of times smaller than the dot | the numbers are rounded; cells and grains differ in size",
+   "watch": [
+    {
+     "see": "is surprised that the salt grain is so big",
+     "means": "begins to feel how small a cell is",
+     "next": "ask: how many cells would fit along the side of the salt grain? | about five"
+    },
+    {
+     "see": "thinks a cell is nearly as small as an atom",
+     "means": "both cannot be seen",
+     "next": "say: the dot is a bacterium, and it alone holds many billions of atoms"
+    },
+    {
+     "see": "wants to know the biggest cell",
+     "means": "a good question",
+     "next": "say: a yolk of a bird's egg is, at the start, one giant cell full of food"
+    },
+    {
+     "see": "the numbers are too much",
+     "means": "fine: the pictures count",
+     "next": "only draw coin, square and dot, and tell which is which"
+    }
+   ],
+   "safety": "coins: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "answer-the-cell-mix-up",
+   "can": "friend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "idea": "only animals have cells, because plants do not move",
+      "ans": "plants are made of cells too, and so are mushrooms and bacteria",
+      "ask": "how could you show it? (look at a thin onion skin under a microscope)"
+     },
+     {
+      "idea": "a baby has a few big cells, and they stretch",
+      "ans": "a baby has a huge number of tiny cells already; they divide and become more",
+      "ask": "what is it like: blowing up a balloon, or building with more bricks?"
+     },
+     {
+      "idea": "cells are tiny animals that live inside us",
+      "ans": "we are made of them; your cells are you (but it is true that many bacteria live in us too, and most of them do no harm)",
+      "ask": "what would be left of you without cells? (water, salts and the material between the cells, but nobody)"
+     },
+     {
+      "idea": "a rock is made of grains, so the grains are its cells",
+      "ans": "grains are not cells: they do not feed or divide",
+      "ask": "what would a grain have to do to count as a cell?"
+     }
+    ]
+   },
+   "materials": "nothing, or paper to draw on",
+   "setup": "read the idea aloud as if a friend had said it",
+   "ask": "say: a friend says: {idea} | ask: what is right about it, if anything? what would you tell your friend? | answer: {ans} | then ask: {ask}",
+   "watch": [
+    {
+     "see": "explains with an example or a drawing",
+     "means": "may have made the idea their own",
+     "next": "ask your child to make up a mix-up for you"
+    },
+    {
+     "see": "agrees with the friend",
+     "means": "the idea is common, also in much older students",
+     "next": "ask: is it alive? what does everything alive have?"
+    },
+    {
+     "see": "says it is wrong, without a reason",
+     "means": "remembers a sentence",
+     "next": "ask: how do people know that? | they looked, with microscopes, at thousands of living things"
+    },
+    {
+     "see": "is uneasy about bacteria or cells inside",
+     "means": "some children are",
+     "next": "say: they have been there all your life, and they are part of how a body works"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "parts of the cell": "covered by cell-parts-and-jobs",
+  "viruses": "experts differ on whether they are alive; not a game question",
+  "wood, paper and cotton in the sorting game": "walls of dead cells: good for talking, not for right or wrong"
+ },
+ "sources": [
+  "https://www.nsta.org/lesson-plan/cells-and-size",
+  "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=154172&section=5 (summary only)",
+  "https://www.nationalgeographic.com/science/article/how-many-cells-are-in-your-body (summary only)"
+ ]
+}

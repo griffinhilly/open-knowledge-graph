@@ -1,0 +1,153 @@
+{
+ "title": "Smooth reading",
+ "intro": "Your child is learning smooth reading: the right words, a pace that suits the text, and a voice that shows the meaning. Reading is no race, and nobody is timed against others.",
+ "errors": {
+  "nearest-name": {
+   "means": "Your child may be going by the name that stands next to the word.",
+   "next": "Read it aloud twice, stopping long at each line /."
+  },
+  "does-not-use-the-pauses": {
+   "means": "Your child may be reading the words without their groups.",
+   "next": "Read it aloud both ways and listen for the difference."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be looking at the words, not at the capitals.",
+   "next": "Say it aloud and lean on the word in capitals."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to your child, or it may be a guess.",
+   "next": "Act it out: who speaks, and to whom?"
+  }
+ },
+ "tasks": {
+  "lean-on-one-word": {
+   "title": "Lean on one word",
+   "about": "This checks whether your child can pick the strong word that answers a listener’s mistake."
+  },
+  "what-the-pause-does": {
+   "title": "What the pause does",
+   "about": "This checks whether your child can use the pauses to tell what a sentence means."
+  },
+  "read-so-i-can-draw": {
+   "title": "Read so I can draw",
+   "materials": "Paper and pencil for you. The text on another sheet.",
+   "setup": "Write this out and give it to your child, so that you do not see it while you draw: {text}",
+   "say": "Your child looks through it first, then reads it aloud to you. Draw just what you hear, and say nothing. Compare with the text. It may look like {look}. Ask, \"Where did I need more time? Which word did I need louder?\" Your child reads it once more with that in mind, and you draw again. Then swap: you read a new one that you make up.",
+   "watch": [
+    {
+     "see": "Waits until you have drawn each part.",
+     "means": "Your child may be reading for the listener.",
+     "next": "Ask, \"How did you know when to go on?\""
+    },
+    {
+     "see": "Rushes, and you cannot keep up.",
+     "means": "Your child may think that fast is good.",
+     "next": "Let your drawing show it, and ask, \"What would help me?\""
+    },
+    {
+     "see": "Reads slowly, one word at a time.",
+     "means": "For directions that can work well.",
+     "next": "Let your child say each line in their head first, then aloud."
+    },
+    {
+     "see": "Stammers or gets stuck.",
+     "means": "Nothing is wrong with the reading.",
+     "next": "Wait, look friendly and do not finish the word. Or read it in one voice together."
+    },
+    {
+     "see": "Reads it, and your drawing comes out odd.",
+     "means": "It may come from the drawing, not from the reading.",
+     "next": "Read the line again together."
+    }
+   ]
+  },
+  "one-line-many-ways": {
+   "title": "One line, many ways",
+   "setup": "Write the line: {line}",
+   "say": "Your child reads it in one of these ways, without saying which: {ways}. You guess. Take turns. Then each of you leans on another word. Ask, \"How does the meaning change? What did your voice do: pause, slower, higher, stronger?\" No clock and no score.",
+   "watch": [
+    {
+     "see": "You can tell the way at once.",
+     "means": "Your child may be reading the meaning, not only the words.",
+     "next": "Use it on a line of a real story."
+    },
+    {
+     "see": "Changes only the loudness.",
+     "means": "That is a start.",
+     "next": "Try the same feeling in a whisper."
+    },
+    {
+     "see": "You often guess wrong.",
+     "means": "A voice can fit two feelings.",
+     "next": "Say what you heard, and let your child tell what they meant."
+    },
+    {
+     "see": "Does not like acting.",
+     "means": "That is fine.",
+     "next": "Let your child be the one who guesses, or use a puppet."
+    }
+   ],
+   "safety": "No shouting close to an ear.",
+   "values": {
+    "glad | cross, because it was hidden | not sure that it is yours": "glad, cross because it was hidden, or not sure that it is yours",
+    "hoping to get it | sad | telling a secret": "hoping to get it, sad, or telling a secret",
+    "scared | pleased | puzzled, since it looks like a goat": "scared, pleased, or puzzled since it looks like a goat",
+    "tired | excited | as if you had said it five times already": "tired, excited, or as if you had said it five times already"
+   }
+  },
+  "what-would-you-say": {
+   "title": "What would you say?",
+   "setup": "Say, \"Somebody told me: {says}\"",
+   "say": "Ask, \"What would you answer?\" One view: {view}. Ask, \"What is good reading for you?\" Then you tell one thing you find hard about reading aloud.",
+   "watch": [
+    {
+     "see": "Gives a reason or an example.",
+     "means": "Your child may see what smooth reading is for.",
+     "next": "Ask, \"Who do you like to listen to? Why?\""
+    },
+    {
+     "see": "Agrees with the saying.",
+     "means": "Many people think so.",
+     "next": "Try it: read a story as fast as you can, and ask what it was like to listen."
+    },
+    {
+     "see": "Tells about their own trouble with reading.",
+     "means": "That is a sign of trust.",
+     "next": "Listen, thank them, and ask what would help. If reading aloud is often a worry, talk with the teacher."
+    },
+    {
+     "see": "Says nothing.",
+     "means": "Your child may need time.",
+     "next": "Give your own answer and ask, \"Is that so?\""
+    }
+   ],
+   "values": {
+    "speed alone shows little; can you tell what it was about? did the listener enjoy it?": "speed alone shows little; ask what it was about and whether the listener enjoyed it"
+   }
+  }
+ },
+ "lines": {
+  "strong": "Somebody got it wrong. Which answer puts them right? Tap one. Then tap the check mark.",
+  "strong.why": "Lean on the word that puts the mistake right. The capital letters show the strong word.",
+  "pauses.late1": "Who was late? Tap one. Then tap the check mark.",
+  "pauses.late1.why": "The pauses set \"said Omar\" apart. What is left is: the teacher was late.",
+  "pauses.late2": "Who was late? Tap one. Then tap the check mark.",
+  "pauses.late2.why": "The pause comes after \"said\". What the teacher said is: Omar was late.",
+  "pauses.paint1": "What does the speaker want? Tap one. Then tap the check mark.",
+  "pauses.paint1.why": "The pause shows that the speaker is talking to Grandpa.",
+  "pauses.paint2": "What does the speaker want? Tap one. Then tap the check mark.",
+  "pauses.paint2.why": "There is no pause. Grandpa is what they will paint, so he will be in the picture.",
+  "pauses.snow1": "What will the weather do? Tap one. Then tap the check mark.",
+  "pauses.snow1.why": "\"No\" answers a question. Then comes the news: more snow is coming.",
+  "pauses.snow2": "What will the weather do? Tap one. Then tap the check mark.",
+  "pauses.snow2.why": "The words \"no more snow\" belong together here.",
+  "pauses.ana": "Who is asleep? Tap one. Then tap the check mark.",
+  "pauses.ana.why": "The marks show the words that are spoken: Ana is asleep. Ben is the one who speaks.",
+  "pauses.ben": "Who is asleep? Tap one. Then tap the check mark.",
+  "pauses.ben.why": "The marks show the words that are spoken: Ben is asleep. Ana is the one who speaks.",
+  "pauses.stop1": "What should you do? Tap one. Then tap the check mark.",
+  "pauses.stop1.why": "The stop comes after \"go\": do not go. Then: wait here.",
+  "pauses.stop2": "What should you do? Tap one. Then tap the check mark.",
+  "pauses.stop2.why": "The stop comes after \"here\": do not wait here. Then: go."
+ }
+}

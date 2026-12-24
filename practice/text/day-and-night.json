@@ -1,0 +1,141 @@
+{
+ "title": "Day and night",
+ "intro": "Day is light because sunlight reaches us, even through cloud. Night is dark outdoors because sunlight does not. Day and night keep taking turns, the sun does not switch off, and the moon can sometimes be seen in the day.",
+ "errors": {},
+ "tasks": {
+  "how-can-you-tell": {
+   "title": "Day or night",
+   "materials": "Nothing to gather.",
+   "setup": "Go to {place} {when}. If it is dark out, turn the room light off first, or the glass mirrors the room. Look out together.",
+   "say": "\"Is it day, night or in between? How can you tell?\" In between is a real answer when the light is changing.",
+   "watch": [
+    {
+     "see": "Talks about light, dark, the sun or the sky.",
+     "means": "Your child is using what can be seen outside.",
+     "next": "Look again at another time and compare."
+    },
+    {
+     "see": "Talks about breakfast, pajamas or bed.",
+     "means": "These are clues from your family's routine. They help, but it can still be light at bedtime.",
+     "next": "Say, \"Now look at the sky. What does the sky tell you?\""
+    },
+    {
+     "see": "Says it is night because the moon is there.",
+     "means": "If it is dark, that is a fair clue from the sky. If it is light, your child may think the moon comes only at night.",
+     "next": "If it is dark, ask what else tells them. Then look for the moon in the daytime over the next few weeks."
+    },
+    {
+     "see": "Says it is not day because it is gray.",
+     "means": "At dawn or dusk, that is a good answer from the sky. In full daytime with cloud, your child may think day needs a sun you can see.",
+     "next": "At dawn or dusk, look again soon: is it lighter or darker? In daytime with cloud, say the sun is behind the clouds, and its light still gets through."
+    }
+   ],
+   "safety": "Never look straight at the sun, even with sunglasses. Keep windows closed or guarded, with no climbing. At a front door or balcony, stay beside your child."
+  },
+  "toys-whole-day": {
+   "title": "A toy's whole day",
+   "materials": "You need {toy}.",
+   "setup": "Act out a part of the day with {toy}, beginning with {start}.",
+   "say": "\"What does your toy do next?\" Keep asking until the toy is back where it began. Along the way, ask, \"Is it light or dark outside now?\"",
+   "watch": [
+    {
+     "see": "{full}.",
+     "means": "Your child may see that day and night go around and around.",
+     "next": "Start at another time of day."
+    },
+    {
+     "see": "{stop}.",
+     "means": "The day may end there for your child for now.",
+     "next": "Ask, \"And when the toy opens its eyes?\""
+    },
+    {
+     "see": "Gets the order mixed up.",
+     "means": "Your child may be playing freely, or a whole day may be a lot to hold.",
+     "next": "Use only three moments: wake, play and sleep."
+    },
+    {
+     "see": "Tells about their own day instead.",
+     "means": "Your child is using what they know best.",
+     "next": "Go with it, and ask what it looked like outside."
+    }
+   ],
+   "values": {
+    "plays on to bed, through the night, to waking up again": "Plays on to bed, through the night, to waking up again",
+    "plays on through the night to lunch the next day": "Plays on through the night to lunch the next day",
+    "plays through the night and the next day, back to bed": "Plays through the night and the next day, back to bed",
+    "plays through the night and the next day until it gets dark again": "Plays through the night and the next day until it gets dark again",
+    "stops at bedtime": "Stops at bedtime",
+    "stops with the toy asleep, no morning comes": "Stops with the toy asleep, and no morning comes"
+   }
+  },
+  "make-it-night": {
+   "title": "Make it night",
+   "materials": "You need {who}, {need}, and a flashlight. The flashlight is for making it day again, or if your child dislikes the dark.",
+   "setup": "Start with it light: {start}. Put {who} {place}.",
+   "say": "\"Can you make it night for your toy?\" Darker counts, and it need not be black. When your child is done, ask, \"What did you change?\" Then, \"Now make it day again.\"",
+   "watch": [
+    {
+     "see": "Takes the light away, then lets it in again.",
+     "means": "Your child links night with dark and day with light.",
+     "next": "Ask what makes it light outside."
+    },
+    {
+     "see": "Puts the toy to sleep and leaves the light the same.",
+     "means": "Night may mean sleeping time to your child.",
+     "next": "Say some people and animals are awake at night. Ask what else is different then."
+    },
+    {
+     "see": "Adds stars or a moon.",
+     "means": "Your child knows things that are seen at night.",
+     "next": "Ask, \"What about the light?\""
+    },
+    {
+     "see": "Does not like the dark.",
+     "means": "Some children find it scary.",
+     "next": "Stop, let the light in and let your child hold the flashlight."
+    }
+   ],
+   "safety": "Never cover a lamp with cloth, because of the fire risk. Do not shine the flashlight in eyes. Keep the blanket or box open on one side for air. Stop if your child is scared. Curtain and blind cords are a strangling risk: keep your child away from them, and you work any cord. No climbing to reach curtains.",
+   "values": {
+    "room light on or daytime, blanket folded beside the table so it is light underneath": "have the room light on or do this in daytime, with the blanket folded beside the table so it is light underneath",
+    "daytime, curtains wide open, room light off": "do this in daytime, with the curtains wide open and the room light off",
+    "room light on or daytime, box open at the top, blanket beside it": "have the room light on or do this in daytime, with the box open at the top and the blanket beside it",
+    "curtains that child can reach from the floor": "curtains your child can reach from the floor"
+   }
+  },
+  "where-is-the-sun": {
+   "title": "Where is the sun",
+   "materials": "You need {ball}, a small sticker or scrap of tape, and a flashlight.",
+   "setup": "Set up in {room}. Put the sticker or tape on {ball} to be a tiny person. The flashlight is the sun, held in your hand or resting on a table. Start with the light on and shining on the sticker.",
+   "say": "\"This light is the sun. It is day for the tiny person. Can you make it night for them?\" Then ask, \"Can you do it another way?\" Every way is interesting, and none is wrong.",
+   "watch": [
+    {
+     "see": "Moves the light far away.",
+     "means": "Your child may think the sun goes away at night. Many children do.",
+     "next": "Ask, \"Can you make night and leave the light there?\""
+    },
+    {
+     "see": "Covers the light or switches it off.",
+     "means": "Your child may think something hides the sun, or that it turns off.",
+     "next": "Say the real sun keeps shining, and try again with the light on."
+    },
+    {
+     "see": "Carries the light around to the other side.",
+     "means": "Your child may think the sun goes around us. It looks that way from the ground, and it does make night here.",
+     "next": "Ask, \"Can you make night and leave the light where it is?\""
+    },
+    {
+     "see": "Turns {ball}.",
+     "means": "Your child has found, by plan or by chance, what really happens: our side turns away from the sun.",
+     "next": "Turn it slowly and ask your child to say day or night for the tiny person."
+    },
+    {
+     "see": "Plays with the light.",
+     "means": "Exploring comes first.",
+     "next": "Make shadows together and try this another day."
+    }
+   ],
+   "safety": "The sticker and tape are a choking risk for a child under 3 or one who mouths things. Do not shine the flashlight in eyes. Use only a flashlight, never a hot lamp."
+  }
+ }
+}

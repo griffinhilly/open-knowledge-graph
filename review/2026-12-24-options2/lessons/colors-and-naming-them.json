@@ -1,0 +1,11 @@
+{
+ "id": "colors-and-naming-them",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Only 5\", \"Only 8\", \"Too many to count\", \"Just 2\"]",
+   "new": "  options: [\"Only about five\", \"Only 8\", \"Too many to count\", \"Just 2\"]",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

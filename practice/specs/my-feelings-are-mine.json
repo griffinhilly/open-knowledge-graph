@@ -1,0 +1,358 @@
+{
+ "topic": "my-feelings-are-mine",
+ "understand": {
+  "what": "what I feel is mine: I am the one who feels it, and nobody else can decide it for me",
+  "differ": "two people can feel different things about the same thing; neither has it wrong",
+  "know": "others can guess from outside; the best way to find out is to ask | sometimes I do not know myself",
+  "others": "other people's feelings are theirs: I can care, and I do not have to feel the same or put it right",
+  "do": "having a feeling does not mean that everything I do is ok; hurting still has to stop",
+  "adult": "it is the grown-up's job to listen; child should not have to win an argument to be believed"
+ },
+ "can": {
+  "differ": {
+   "claim": "explain",
+   "does": "says how one thing is for each of two toys"
+  },
+  "say": {
+   "claim": "produce",
+   "does": "gives a toy kind, clear words when it is told what it feels"
+  },
+  "mine": {
+   "claim": "recognize",
+   "does": "hears an adult own a feeling and leave child out of it"
+  },
+  "ask": {
+   "claim": "explain",
+   "does": "says that the one who feels it knows most, so ask"
+  },
+  "choose": {
+   "claim": "produce",
+   "does": "chooses to tell, draw or keep a feeling"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "one-thing-two-insides",
+   "can": "differ",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "the first snow of the winter",
+      "pip": "runs out and shouts hooray",
+      "lulu": "wants to go back in"
+     },
+     {
+      "thing": "a big, friendly dog whose owner says: yes, you may pet it",
+      "pip": "laughs and holds out a hand",
+      "lulu": "steps behind a grown-up"
+     },
+     {
+      "thing": "a loud band in the street",
+      "pip": "dances",
+      "lulu": "covers its ears"
+     },
+     {
+      "thing": "a new baby who has come to visit",
+      "pip": "wants to look and look",
+      "lulu": "turns away and hugs its bear"
+     }
+    ]
+   },
+   "materials": "two toys, Pip and Lulu",
+   "setup": "show or tell: {thing} | Pip {pip} | Lulu {lulu}",
+   "ask": "ask: what might it be like for Pip? and for Lulu? | then Lulu says: Pip, you must feel what I feel! | ask: must Pip? what would you tell them? | answer: no; it is the same thing, and each has a feeling of its own",
+   "watch": [
+    {
+     "see": "gives each toy its own feeling",
+     "means": "knows that two can feel different things about one thing",
+     "next": "ask: what could they do so that it is good for both?"
+    },
+    {
+     "see": "gives both the same feeling",
+     "means": "may be the one child would have",
+     "next": "act out again what each one does; ask: does it look the same for both?"
+    },
+    {
+     "see": "says one of them is wrong",
+     "means": "may look for one right answer",
+     "next": "let that toy say: but that is how it is for me"
+    },
+    {
+     "see": "says which one child is like",
+     "means": "thinks of own feeling",
+     "next": "say: so for you it is like that"
+    }
+   ],
+   "safety": "with a real dog: ask the owner first, let it sniff first, stay beside child"
+  },
+  {
+   "id": "that-is-not-how-it-is",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "Pip holds on tight at the top of the slide",
+      "said": "you are not scared!",
+      "words": "\"I am scared. Please hold my hand.\""
+     },
+     {
+      "event": "Pip is going to a party",
+      "said": "you must be so happy!",
+      "words": "\"I am a bit worried too.\""
+     },
+     {
+      "event": "Pip cannot find its bear",
+      "said": "that is nothing to cry about!",
+      "words": "\"It is for me. I miss my bear.\""
+     },
+     {
+      "event": "Pip is quiet after a long day",
+      "said": "you are angry with me!",
+      "words": "\"No. I am just tired.\""
+     }
+    ]
+   },
+   "materials": "a toy as Pip | a second toy as the grown-up",
+   "setup": "act out: {event} | the grown-up toy says, kindly: {said} | Pip feels something else",
+   "ask": "ask: the grown-up got it wrong; what could Pip say? you be Pip | one way: {words} | then the grown-up toy says: oh, I did not know; thank you for telling me",
+   "watch": [
+    {
+     "see": "says for Pip what it is really like",
+     "means": "can put own view next to another one's",
+     "next": "ask: what should the grown-up do now?"
+    },
+    {
+     "see": "says only: no!",
+     "means": "a clear start",
+     "next": "the grown-up asks: no? what is it like, then?"
+    },
+    {
+     "see": "has Pip agree with the grown-up",
+     "means": "grown-ups are often right about things | usual",
+     "next": "whisper as Pip: but inside it is not like that; what now?"
+    },
+    {
+     "see": "has Pip shout or push",
+     "means": "not being heard makes one cross",
+     "next": "say: Pip may be cross; what words could it use, with no pushing?"
+    },
+    {
+     "see": "says: you do that too",
+     "means": "may be true",
+     "next": "say: yes, sometimes; tell me when I get it wrong"
+    }
+   ],
+   "safety": "pretend | in real life do not make child argue for a feeling: listen the first time"
+  },
+  {
+   "id": "this-one-is-mine",
+   "can": "mine",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "about": "the bus left without us",
+      "do": "look when the next one comes"
+     },
+     {
+      "about": "I burned the toast",
+      "do": "make a new one"
+     },
+     {
+      "about": "I cannot find my list",
+      "do": "look in my coat"
+     },
+     {
+      "about": "it is raining on my laundry",
+      "do": "bring it in"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "a small true moment, such as: {about} | not about something child did",
+   "ask": "say aloud: {about}, and I am a bit cross | then: this feeling is mine; you did not make it, and you do not have to fix it | then: I will {do} | go on with the day",
+   "watch": [
+    {
+     "see": "goes on as before",
+     "means": "has heard that it is not about them",
+     "next": "leave it"
+    },
+    {
+     "see": "asks: are you cross with me?",
+     "means": "wants to be sure",
+     "next": "say: no; it is about this thing here"
+    },
+    {
+     "see": "tries to cheer you up",
+     "means": "is kind",
+     "next": "say: thank you; I may be cross for a bit, and that is all right"
+    },
+    {
+     "see": "is cross or sad too",
+     "means": "feelings can spread",
+     "next": "say: you may have one too; is it yours, or did mine jump over?"
+    },
+    {
+     "see": "says the same words another day: this one is mine",
+     "means": "has taken up the idea",
+     "next": "say: thank you for telling me; do you want company?"
+    }
+   ],
+   "safety": "small things only | if it is about something child did, name what happened, not: you make me sad"
+  },
+  {
+   "id": "ask-the-one-who-knows",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "looks": "Mo sits alone under the table",
+      "one": "Mo is sad",
+      "two": "Mo is cross with us",
+      "says": "I am fine; it is cozy here"
+     },
+     {
+      "looks": "Mo cries when its grown-up comes home",
+      "one": "Mo is hurt",
+      "two": "Mo wants the grown-up to go",
+      "says": "I am so glad; I waited so long"
+     },
+     {
+      "looks": "Mo does not clap after the puppet show",
+      "one": "Mo did not like it",
+      "two": "Mo is bored",
+      "says": "I loved it; I am still thinking about it"
+     },
+     {
+      "looks": "Mo laughs after falling over",
+      "one": "Mo thinks it is funny",
+      "two": "Mo is not hurt",
+      "says": "it does hurt; I laughed because everybody looked"
+     }
+    ]
+   },
+   "materials": "three toys: Mo, Pip and Lulu",
+   "setup": "act out: {looks} | Pip says: {one} | Lulu says: {two}",
+   "ask": "ask: how could they find out? | wait | then let someone ask Mo | Mo says: {says} | ask: who knew most about it? | answer: Mo; the others could only guess | if they ask, Mo may also say: I do not know, or: I do not want to tell",
+   "watch": [
+    {
+     "see": "has someone ask Mo",
+     "means": "knows that the one who feels it can tell",
+     "next": "ask: how do you ask so that it is easy to answer?"
+    },
+    {
+     "see": "chooses Pip's or Lulu's guess",
+     "means": "a guess can fit well",
+     "next": "say: could be; Mo is right here, what could we do to be sure?"
+    },
+    {
+     "see": "makes a new guess",
+     "means": "thinks of other reasons",
+     "next": "add it; then ask Mo"
+    },
+    {
+     "see": "still does not believe Mo",
+     "means": "faces and words can seem not to match",
+     "next": "say: it can look like one thing and be another"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "tell-draw-or-keep",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "when": [
+      "at bedtime",
+      "after coming home",
+      "on a quiet afternoon"
+     ],
+     "own": [
+      "I was a bit nervous this morning, and then it was all right",
+      "I missed someone today",
+      "I was so pleased when I saw you"
+     ]
+    }
+   },
+   "materials": "paper and crayons close by",
+   "setup": "{when} | use one that is true for you",
+   "ask": "say a small true one of your own, such as: {own} | then: do you have one you want to tell me, draw, or keep to yourself? | all three are fine | if keep: that is yours; you can tell me any time | say too: if anybody ever says you must never tell, you can always tell me",
+   "watch": [
+    {
+     "see": "tells",
+     "means": "wants to share it",
+     "next": "listen; say back what you heard; no fixing unless child asks"
+    },
+    {
+     "see": "draws",
+     "means": "a way with no words",
+     "next": "sit by; ask only: do you want to tell me about it?"
+    },
+    {
+     "see": "keeps it",
+     "means": "it is child's to keep",
+     "next": "say: all right; no asking again today"
+    },
+    {
+     "see": "says: I do not have one, or: I do not know",
+     "means": "may be so",
+     "next": "say: that happens too"
+    },
+    {
+     "see": "is upset very often, or for very long",
+     "means": "worth a word with someone who knows children's health",
+     "next": "talk to child's doctor"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no score | do not show the drawing round without child's yes, unless someone may be getting hurt and you need help | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  }
+ ],
+ "left_out": {
+  "kind words in place of: do not cry": "its-ok-to-feel-feelings has it",
+  "telling a feeling from an act that hurts": "its-ok-to-feel-feelings has it",
+  "adult guesses and child corrects, for real": "naming-your-feelings has it",
+  "a comeback line to teach child to say to adults": "adults should listen the first time",
+  "a feeling wrong or right": "never marked",
+  "any screen task": "a child's own feelings have no key"
+ }
+}

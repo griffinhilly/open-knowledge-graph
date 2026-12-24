@@ -1,0 +1,114 @@
+{
+ "title": "Home maintenance",
+ "intro": "Your child is learning to tell planned care, small faults and emergencies apart. A small fault can make the next one, and in an emergency people come first, then the call, then the house.",
+ "errors": {
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Read it aloud and ask what it does or what could go wrong."
+  },
+  "too-careful": {
+   "means": "Your child may think that every fault is urgent.",
+   "next": "Ask, \"Is anyone in danger? Does it get worse by the minute?\""
+  },
+  "waits-too-long": {
+   "means": "Your child may not know how fast this gets worse.",
+   "next": "Ask, \"What is happening during each minute you wait?\""
+  }
+ },
+ "tasks": {
+  "how-soon": {
+   "title": "How soon?",
+   "about": "This checks whether your child can tell planned care, small faults and emergencies apart."
+  },
+  "five-minute-round": {
+   "title": "The check report",
+   "materials": "Paper and a pencil.",
+   "setup": "A grown-up checked {thing} and wrote: {note}. Read it aloud.",
+   "say": "Ask, \"Is that fine, is it for this week, or must something happen today? What does the grown-up do?\" Answer: {answer}. Ask, \"What does this check keep from happening?\" Then your child writes the next check on the calendar.",
+   "watch": [
+    {
+     "see": "Says what could happen if nobody acts.",
+     "means": "Your child may see why somebody checks.",
+     "next": "Ask, \"Who would be awake to see the first sign of trouble?\""
+    },
+    {
+     "see": "Says it can wait, because it still works.",
+     "means": "This is common.",
+     "next": "Ask, \"What would the first sign of trouble be?\""
+    },
+    {
+     "see": "Wants to press the buttons at home.",
+     "means": "Your child wants to help.",
+     "next": "Say, \"A grown-up tests the alarms. You write the date.\""
+    }
+   ],
+   "safety": "Paper only. A grown-up does the checks on alarms, dryers, heaters and pipes."
+  },
+  "small-now-big-later": {
+   "title": "Small now, big later",
+   "materials": "Paper and a pencil.",
+   "setup": "You see this: {sign}. Draw it on the left side of the paper.",
+   "say": "Say, \"Draw three boxes with arrows. What happens next, and next, and next, if nobody does anything?\" One likely answer: {chain}. Ask, \"Which arrow is the cheapest to cut? What would you do this week, and who does it?\" Answer: {act}.",
+   "watch": [
+    {
+     "see": "Each box follows from the one before.",
+     "means": "Your child may see why early is cheaper.",
+     "next": "Look for one such first box in your own home."
+    },
+    {
+     "see": "Jumps to the worst at once.",
+     "means": "Your child knows the end, not the way.",
+     "next": "Ask, \"What has to get wet, or hot, before that?\""
+    },
+    {
+     "see": "Says it may never happen.",
+     "means": "That is true for some.",
+     "next": "Say, \"Right, not always.\" Compare the cost of the small repair with the large one."
+    },
+    {
+     "see": "Wants to do the roof or the gutter alone.",
+     "means": "Your child is keen to save money.",
+     "next": "Ask, \"What if the ladder slips?\" Let a trained person do it."
+    }
+   ],
+   "safety": "Talk and paper only. No ladder and no roof. A ceiling that bulges with water can come down, so keep people out from under it."
+  },
+  "first-move": {
+   "title": "First move",
+   "materials": "A paper with the emergency number, the gas company, the power company and a plumber. Tape.",
+   "setup": "This is pretend only. Say, \"Pretend {event}.\"",
+   "say": "Ask, \"What is the very first thing you do? What do you not touch?\" Answer: {move}. Why: {why}. Then walk to the door and to the meeting place together. A grown-up hangs the paper by the door and saves the numbers in every phone.",
+   "watch": [
+    {
+     "see": "People come first, then the call, then the house.",
+     "means": "Your child may have the order.",
+     "next": "Ask it at another time, without warning."
+    },
+    {
+     "see": "Looks for the cause first.",
+     "means": "This is natural for someone who likes to fix things.",
+     "next": "Say, \"With gas and carbon monoxide the search itself can kill.\""
+    },
+    {
+     "see": "Wants to run to the valve or the breaker.",
+     "means": "Your child wants to save the house.",
+     "next": "Say, \"A grown-up does that, and only if the way is dry. You get out and tell.\""
+    },
+    {
+     "see": "Would call from the kitchen.",
+     "means": "Your child may not know that a phone can make a spark.",
+     "next": "Walk to the place outside from which you would call."
+    }
+   ],
+   "safety": "This is pretend, with no real call and no real gas. A child's part is to get out, tell a grown-up, and call from outside if alone. Outside the US, use your own emergency number."
+  }
+ },
+ "lines": {
+  "when": "How soon? Tap one. Then tap the check mark.",
+  "when.plan": "Nothing is wrong now. The next check goes on the calendar so that it stays that way.",
+  "when.soon": "Something small has failed, and nobody is in danger. It gets bigger if you leave it.",
+  "when.now": "People are in danger, or damage grows by the minute.",
+  "when.out": "Get everyone out first, then call from outside.",
+  "when.water": "Shout for a grown-up. The grown-up closes the valve if the way is dry, and then calls a plumber. Nobody stands under a wet ceiling, because it can come down. Water near an outlet: everyone stays out."
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "title": "Planning a set of colors",
+ "intro": "Your child is learning to mix the main colors before painting, and that some paints are far stronger than others.",
+ "errors": {},
+ "tasks": {
+  "five-heaps-first": {
+   "title": "Five heaps first",
+   "materials": "You need {thing}, washable paint in red, yellow, blue, green and white, a white plate, paper, a brush, water, a cloth and daylight from one side.",
+   "setup": "Put the thing where light comes from one side.",
+   "say": "Say, \"Before you paint, mix five heaps in a row, from the darkest place to the lightest.\" Start in the middle with {mid}. One way to the dark is {dark}. One way to the light is {light}. Hold a dab beside the thing and change it. Then your child paints it, using only these five. Ask, \"Did you miss a color? Where? What was easier because the heaps were ready?\"",
+   "watch": [
+    {
+     "see": "Mixes five heaps that step from dark to light.",
+     "means": "Your child planned the row.",
+     "next": "Ask, \"Half-close your eyes. Are the steps even?\""
+    },
+    {
+     "see": "Makes all five look nearly alike.",
+     "means": "Your child may be shy of the ends.",
+     "next": "Do the darkest and the lightest first."
+    },
+    {
+     "see": "Adds black for the dark at once.",
+     "means": "That works too, and looks different.",
+     "next": "Mix both darks and choose."
+    },
+    {
+     "see": "Starts to paint before mixing.",
+     "means": "Your child wants to begin.",
+     "next": "Let it be. Mix the row for the next thing and compare."
+    }
+   ],
+   "safety": "Use paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label. It is not for eating. Cover cuts first. The brush never goes in the mouth, and nobody shapes its tip with the lips. Put paint water in a wide, marked jar that is no drinking cup. Food and drinks stay off the table. Pour the water away right after. Wash hands after. Do not eat anything that lay among the paints."
+  },
+  "a-dot-in-a-heap": {
+   "title": "A dot in a heap",
+   "materials": "You need washable paint in {a} and {b}, two white plates and two cotton swabs.",
+   "setup": "On plate one, put a spoonful of {b}. On plate two, put a spoonful of {a}.",
+   "say": "Say, \"We put one dot of the other color into each heap. Which heap will change more?\" Your child bets, stirs and looks. Then add dot by dot and count. Ask, \"How many until anybody would call it a new color?\" Usually a few dots of {a} change the {b}, and many dots of {b} hardly change the {a}. Ask, \"So which one do you put into which when you want a pale mix?\"",
+   "watch": [
+    {
+     "see": "Says that the strong one goes into the weak one, bit by bit.",
+     "means": "Your child has the rule and its reason.",
+     "next": "Ask, \"Which paint in your box is the strongest?\" Test two more."
+    },
+    {
+     "see": "Finds that both change about the same.",
+     "means": "Some school paints are made alike in strength.",
+     "next": "Try another pair and compare the counts."
+    },
+    {
+     "see": "Pours instead of dotting.",
+     "means": "Your child may be in a hurry.",
+     "next": "Use the clean end of the swab. One dip is one dot."
+    }
+   ],
+   "safety": "Use paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label. It is not for eating. Cover cuts first. Food and drinks stay off the table. A cotton swab does not go in ears, nose or mouth. Small pieces are a choking risk for a child under 3 or one who mouths things. Wash hands after."
+  },
+  "pack-the-paint-bag": {
+   "title": "Pack the paint bag",
+   "materials": "You need all your washable paints, paper, a plate, a brush, water and a cloth.",
+   "setup": "Say, \"We go away to paint {job}. Only four tubes fit in the bag.\"",
+   "say": "Your child chooses four and says why each one. Then they prove it by mixing these from the four: {need}. Ask, \"What can you not reach with them? Would another four be better?\" Change one tube, if your child wants, and try again. Then paint, only with the four. There are several good bags, and white is often useful.",
+   "watch": [
+    {
+     "see": "Chooses by what can be mixed.",
+     "means": "Your child is thinking ahead.",
+     "next": "Ask, \"Could it be done with three?\""
+    },
+    {
+     "see": "Chooses the four favorite colors.",
+     "means": "That is a fair start.",
+     "next": "Ask, \"Show me the brown.\""
+    },
+    {
+     "see": "Finds a color that cannot be mixed from them.",
+     "means": "That is an important finding.",
+     "next": "Say, \"Right, more paints can do more. A few are easier to know.\""
+    },
+    {
+     "see": "Mixes a different brown or green than you expected.",
+     "means": "There are many.",
+     "next": "Keep it if it suits the job."
+    }
+   ],
+   "safety": "Use paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label. It is not for eating. Cover cuts first. The brush never goes in the mouth, and nobody shapes its tip with the lips. Put paint water in a wide, marked jar that is no drinking cup. Food and drinks stay off the table. Pour the water away right after. Wash hands after.",
+   "values": {
+    "a fire at night, painted from imagination": "a fire at night from imagination"
+   }
+  },
+  "three-paints-or-all": {
+   "title": "Three paints or all",
+   "materials": "You need two sheets with the same simple drawing of {pic}, washable paint, a brush, water and a cloth.",
+   "setup": "On sheet one, use only red, yellow, blue and white, and mix everything. On sheet two, use any paint, straight from the pot, with nothing mixed.",
+   "say": "When both are dry, hang them side by side. Ask, \"What is different?\" Do not say which is better yet. Then ask somebody who has not seen your child paint, \"Which one was made from only three colors and white? How can you tell?\" Last, ask your child, \"Which one do you like more?\" Any answer is right.",
+   "watch": [
+    {
+     "see": "Says that mixed colors have something in common.",
+     "means": "Your child sees the family likeness.",
+     "next": "Ask, \"Point to two places that share a paint.\""
+    },
+    {
+     "see": "Says that the second one is louder.",
+     "means": "Pot colors are often brighter.",
+     "next": "Ask, \"For which picture would you want that?\""
+    },
+    {
+     "see": "Likes the second one more.",
+     "means": "That is a matter of taste, and no mistake.",
+     "next": "Ask, \"What does it do that the other one does not?\""
+    },
+    {
+     "see": "Hears the other person guess wrong.",
+     "means": "It does not always show.",
+     "next": "Ask what that person looked at."
+    }
+   ],
+   "safety": "Use paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label. It is not for eating. Cover cuts first. The brush never goes in the mouth, and nobody shapes its tip with the lips. Put paint water in a wide, marked jar that is no drinking cup. Food and drinks stay off the table. Pour the water away right after. Wash hands after. A grown-up tapes the sheets up high. No climbing."
+  }
+ }
+}

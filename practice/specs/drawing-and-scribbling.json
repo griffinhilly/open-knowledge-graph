@@ -1,0 +1,63 @@
+{
+ "topic": "drawing-and-scribbling",
+ "understand": {
+  "counts": "any mark a child makes is drawing | scribbles count",
+  "ways": "marks can be big, tiny, slow, fast, round, broken",
+  "tells": "a drawing can carry a story, or just be marks"
+ },
+ "can": {
+  "marks": {"claim": "produce", "does": "makes marks in different ways with hand and arm"},
+  "join": {"claim": "transfer", "does": "adds to a mark someone else began"},
+  "story": {"claim": "produce", "does": "draws and tells, in any order, if child wants to"}
+ },
+ "errors": {},
+ "tasks": [
+  {"id": "draw-the-way-it-moves", "can": "marks", "mode": "MAKE", "judge": "nobody", "medium": "adult", "level": 1, "gen": "adultCard",
+   "params": {"rows": [{"mover": "a snail", "way": "very slow"}, {"mover": "rain", "way": "quick little taps"}, {"mover": "a bouncing ball", "way": "up and down"}, {"mover": "a bee", "way": "round and round, then stop"}], "slots": {"surface": ["a big sheet of paper on the floor", "a flattened box", "paper taped to a table", "pavement"]}},
+   "materials": "{surface} | crayons, or chalk for pavement", "setup": "plenty of room for a whole arm",
+   "ask": "say: let your hand draw the way {mover} moves | adult can make the movement in the air first: {way} | then wait",
+   "watch": [
+    {"see": "changes speed or size of marks", "means": "hand is playing with the idea", "next": "child picks what moves next"},
+    {"see": "draws a picture of {mover}", "means": "another good way to take it", "next": "ask nothing; watch"},
+    {"see": "goes own way", "means": "the drawing belongs to the child", "next": "say what you see, such as long loops or tiny dots"},
+    {"see": "watches", "means": "watching is a start", "next": "adult draws beside, says nothing"}],
+   "safety": "washable tools | marker caps, chalk and crayon bits and marker caps: choking risk under 3 or if child mouths things | pavement: away from cars; hot sun can make it burn, adult tests with back of hand, use shade or a cool time"},
+  {"id": "what-could-this-be", "can": "join", "mode": "MAKE", "judge": "nobody", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"slots": {"start": ["one wavy line", "one big loop", "three dots", "a zigzag"], "turn": ["child adds, then adult adds something small, then child", "child adds all the rest", "both draw at the same time, adult only small marks"]}},
+   "materials": "paper | two crayons", "setup": "adult draws {start} on the paper",
+   "ask": "say: this one is not finished. what does it need? | how to play: {turn}",
+   "watch": [
+    {"see": "adds to the mark", "means": "takes up someone else's idea and changes it", "next": "child starts the next one"},
+    {"see": "says what it is now", "means": "sees something in the marks", "next": "ask: what else is there?"},
+    {"see": "covers it with scribble", "means": "a fine way to finish it", "next": "say what happened: you covered it all"},
+    {"see": "wants own sheet", "means": "wants to begin from nothing", "next": "give it, draw side by side"}],
+   "safety": "washable tools | marker caps, chalk and crayon bits and marker caps: choking risk under 3 or if child mouths things"},
+  {"id": "tell-if-you-like", "can": "story", "mode": "MAKE", "judge": "nobody", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"slots": {"notice": ["where the lines go round", "where child pressed hard", "a line that goes a long way", "the smallest mark"], "keep": ["on the wall", "in a folder with the date", "in a box of drawings"]}},
+   "materials": "a drawing the child has just made", "setup": "sit beside child | look for {notice}, or whatever is really there",
+   "ask": "say what you see, in plain words: {notice} | then: do you want to tell me about it? | wait | child may say no | ask child whether to keep it {keep}",
+   "watch": [
+    {"see": "tells a story, long or short", "means": "marks and words are working together", "next": "offer to write the child's words on the back"},
+    {"see": "the story changes each time", "means": "usual | the drawing can be many things", "next": "enjoy the new one"},
+    {"see": "says it is nothing, or just lines", "means": "marks do not have to be something", "next": "say you like looking at the lines"},
+    {"see": "says nothing", "means": "may be done, or still in it", "next": "leave it there"}],
+   "safety": ""},
+  {"id": "draw-while-telling", "can": "story", "mode": "MAKE", "judge": "nobody", "medium": "adult", "level": 3, "gen": "adultCard",
+   "params": {"slots": {"about": ["something that happened today", "a made-up animal", "a place to hide", "the best thing to eat"], "where": ["paper and crayons", "a stick in damp sand or soil", "a wet brush or sponge on dry pavement, and a cup of water"]}},
+   "materials": "for drawing: {where}", "setup": "adult draws own one too, with quick simple lines",
+   "ask": "say: I am going to draw about {about} and tell you while I draw | your turn, if you like | any marks will do",
+   "watch": [
+    {"see": "draws and talks at the same time", "means": "the telling and the marks help each other", "next": "ask: and then what?"},
+    {"see": "talks a lot, draws little", "means": "the story is ahead of the hand", "next": "listen; that is enough"},
+    {"see": "says I can't draw it", "means": "may be comparing with other pictures", "next": "show own wobbly lines; do not draw it for the child"},
+    {"see": "asks adult to draw it", "means": "wants to share the work", "next": "ask: which bit do you want to do?"}],
+   "safety": "washable tools | marker caps, chalk and crayon bits and marker caps: choking risk under 3 or if child mouths things | stick: stay in one place with it, keep from eyes | soil and sand: damp, not dusty, keep from mouth, wash hands after, avoid places used by cats or dogs, not beside old painted walls or busy roads (lead) | pavement: away from cars; hot sun can make it burn, adult tests with back of hand, use shade or a cool time | cup of water: stay close, empty it after"}
+ ],
+ "left_out": {
+  "any score, star or what is it": "there is no correct drawing",
+  "copy a circle or a cross": "tests hand control for writing, not drawing",
+  "how to hold a crayon": "grip changes with time; not the point here",
+  "different tools and their marks": "covered by art materials",
+  "draw how you feel": "belongs with the feelings topics"
+ }
+}

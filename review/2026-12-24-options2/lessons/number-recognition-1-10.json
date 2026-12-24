@@ -1,0 +1,11 @@
+{
+ "id": "number-recognition-1-10",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"The student is still developing control over the orientation of numerals\"",
+   "new": "    - \"The student is still learning which way round numbers go\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

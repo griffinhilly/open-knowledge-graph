@@ -1,0 +1,11 @@
+{
+ "id": "cutting-and-pasting-collage",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"A drawing made with a pencil\", \"A picture made by gluing pieces of paper and materials together\", \"A song you sing\", \"A kind of paint\"]",
+   "new": "  options: [\"A drawing made with only a pencil and paper\", \"A picture made by gluing pieces onto paper\", \"A song you sing\", \"A kind of paint\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

@@ -1,0 +1,360 @@
+{
+ "topic": "the-seven-visual-elements",
+ "understand": {
+  "seven": "line, shape, form, color, value, texture, space: what pictures are made of; other lists differ a little",
+  "pairs": "easy to mix up: shape is flat, form is solid; color is which hue, value is how light or dark",
+  "alone": "you can change one and keep the others, at least nearly",
+  "meaning": "no element has one fixed meaning; red says different things in different places"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "names the element that was changed"
+  },
+  "seven": {
+   "claim": "produce",
+   "does": "shows one thing by one element at a time"
+  },
+  "away": {
+   "claim": "explain",
+   "does": "foresees what is lost when one element goes"
+  },
+  "mean": {
+   "claim": "transfer",
+   "does": "finds out what one color says in different places"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes a word that is close to the right one",
+   "suggests": "may not yet see what sets the two apart",
+   "next": "ask: what is the same about the two, and what is different?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes a word far from the right one",
+   "suggests": "may not know the word yet, or may be guessing",
+   "next": "show the thing itself and say its name"
+  }
+ },
+ "lines": {
+  "el": "one thing has been changed. which element was it?",
+  "el.line": "the stroke itself is different; what it goes around is as before",
+  "el.shape": "the flat outline is another one now",
+  "el.form": "it has become solid, with depth; or solid became flat",
+  "el.color": "another hue; about as light or dark as before",
+  "el.value": "only lighter or darker; the hue is the same",
+  "el.texture": "only the surface is different",
+  "el.space": "the room around or between the things is different"
+ },
+ "tasks": [
+  {
+   "id": "which-element-was-changed",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "el",
+    "pairs": [
+     {
+      "q": "The thin outline of the boat is drawn thick now.",
+      "a": "Line",
+      "near": [
+       "Shape",
+       "Value"
+      ],
+      "w": "line"
+     },
+     {
+      "q": "The smooth pencil stroke has become a row of dashes.",
+      "a": "Line",
+      "near": [
+       "Texture",
+       "Shape"
+      ],
+      "w": "line"
+     },
+     {
+      "q": "The round paper window is square now.",
+      "a": "Shape",
+      "near": [
+       "Form",
+       "Space"
+      ],
+      "w": "shape"
+     },
+     {
+      "q": "The flat cloud has three bumps now and not two.",
+      "a": "Shape",
+      "near": [
+       "Form",
+       "Line"
+      ],
+      "w": "shape"
+     },
+     {
+      "q": "The paper circle has become a clay ball.",
+      "a": "Form",
+      "near": [
+       "Shape",
+       "Space"
+      ],
+      "w": "form"
+     },
+     {
+      "q": "The flat paper is folded up into a box.",
+      "a": "Form",
+      "near": [
+       "Shape",
+       "Texture"
+      ],
+      "w": "form"
+     },
+     {
+      "q": "The red coat is blue now, and just as dark.",
+      "a": "Color",
+      "near": [
+       "Value",
+       "Texture"
+      ],
+      "w": "color"
+     },
+     {
+      "q": "The green door is orange now, and just as light.",
+      "a": "Color",
+      "near": [
+       "Value",
+       "Shape"
+      ],
+      "w": "color"
+     },
+     {
+      "q": "The blue coat is a darker blue now.",
+      "a": "Value",
+      "near": [
+       "Color",
+       "Texture"
+      ],
+      "w": "value"
+     },
+     {
+      "q": "The gray sky is a paler gray now.",
+      "a": "Value",
+      "near": [
+       "Color",
+       "Space"
+      ],
+      "w": "value"
+     },
+     {
+      "q": "The smooth vase looks rough as bark now.",
+      "a": "Texture",
+      "near": [
+       "Value",
+       "Form"
+      ],
+      "w": "texture"
+     },
+     {
+      "q": "The bald teddy bear has fluffy fur again.",
+      "a": "Texture",
+      "near": [
+       "Form",
+       "Line"
+      ],
+      "w": "texture"
+     },
+     {
+      "q": "The boat has much more empty water around it now.",
+      "a": "Space",
+      "near": [
+       "Shape",
+       "Form"
+      ],
+      "w": "space"
+     },
+     {
+      "q": "The two houses have moved apart, with a gap between them.",
+      "a": "Space",
+      "near": [
+       "Line",
+       "Shape"
+      ],
+      "w": "space"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-thing-seven-times",
+   "can": "seven",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a lettuce leaf"
+     },
+     {
+      "thing": "a shoe"
+     },
+     {
+      "thing": "an apple or a pear"
+     }
+    ]
+   },
+   "materials": "{thing} | paper with seven boxes | pencil, crayons, scissors, scraps, modeling dough",
+   "setup": "write one word in each box: line, shape, form, color, value, texture, space",
+   "ask": "say: show {thing} seven times, each time by one element only | line: only its edges and veins or seams | shape: cut or filled in, flat, one color | form: a small solid one of dough, set on the box | color: only patches of its colors, no outline | value: only light and dark, in gray | texture: only a patch of its surface | space: only what is around it | you need not do all seven today | ask: which one is most like {thing}? which one was hard to keep clean?",
+   "watch": [
+    {
+     "see": "keeps shape and form apart",
+     "means": "knows flat from solid",
+     "next": "ask: what does the solid one have that the cut one lacks?"
+    },
+    {
+     "see": "color and value look alike",
+     "means": "a common mix-up",
+     "next": "take a black-and-white photo of both boxes"
+    },
+    {
+     "see": "the color box has an outline",
+     "means": "the hand is used to it",
+     "next": "cover it: do the patches alone still tell something?"
+    },
+    {
+     "see": "is tired after three",
+     "means": "seven are many",
+     "next": "hang up three; do the others another day"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | pencils and pens: point down when walking about | dough: child-safe with the AP seal, not for eating; store-bought or cooked dough, no raw flour dough | small pieces: choking risk for a child under 3 or one who mouths things | wash hands after"
+  },
+  {
+   "id": "take-one-away",
+   "can": "away",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "no": "color",
+      "how": "make a black-and-white photo of it, or look at a black-and-white copy",
+      "find": "light and dark, shapes and lines are still there"
+     },
+     {
+      "no": "line and detail",
+      "how": "look at it through a sheet of baking parchment, held a little in front of it",
+      "find": "big patches of color and dark are left"
+     },
+     {
+      "no": "the space around",
+      "how": "cover all around the main thing with white paper",
+      "find": "you no longer know where it is or how big"
+     }
+    ]
+   },
+   "materials": "a picture with many colors: a calendar page, a book cover | for this version: {how}",
+   "setup": "look at the whole picture first and say what it is about",
+   "ask": "bet: what will be missing without {no}? | then do it: {how} | ask: what can you still tell? what not? | usual finding: {find} | uncover it again: what do you notice now that you did not see before? | ask: which element could this picture do without? which one not?",
+   "watch": [
+    {
+     "see": "says what is lost and what stays",
+     "means": "sees the elements one by one",
+     "next": "ask: which one would you take away to make it a night picture?"
+    },
+    {
+     "see": "says that it is spoiled",
+     "means": "likes it whole",
+     "next": "ask: and what is still good about it?"
+    },
+    {
+     "see": "nothing much seems to change",
+     "means": "then this element does little here",
+     "next": "try another picture and compare"
+    },
+    {
+     "see": "calls light and dark a color",
+     "means": "a common mix-up",
+     "next": "say: gray has light and dark, and no hue"
+    }
+   ],
+   "safety": "small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "what-does-red-say",
+   "can": "mean",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "red",
+      "ex": "a stop sign, a sale sign, a ripe strawberry, a fire truck; in China red is the main color at New Year, and many brides wear it, as a sign of good luck"
+     },
+     {
+      "c": "white",
+      "ex": "snow, a paper with nothing on it, a doctor's coat; many brides in the United States wear it; in China and Korea it is an old color of mourning"
+     },
+     {
+      "c": "green",
+      "ex": "a traffic light, a lawn, an unripe tomato, the sign for the way out in many countries, such as Japan"
+     }
+    ]
+   },
+   "materials": "a sheet for a list | a pencil",
+   "setup": "for one day your child collects places where {c} is used",
+   "ask": "ask at each: what does {c} say here? how do we know? | in the evening read the list aloud | ask: is there one meaning that fits all? | some examples for you: {ex} | ask somebody who grew up in another place: what does {c} say there? | then make a small sign in which {c} says something new; test it on somebody",
+   "watch": [
+    {
+     "see": "says that it depends on the place",
+     "means": "has the main point",
+     "next": "ask: what else tells you the meaning: the shape, the words, the place?"
+    },
+    {
+     "see": "says that red means danger, always",
+     "means": "one strong example",
+     "next": "ask: and the strawberry?"
+    },
+    {
+     "see": "finds only one place",
+     "means": "needs time",
+     "next": "look into the kitchen and out of the window"
+    },
+    {
+     "see": "two people disagree",
+     "means": "both can be right",
+     "next": "ask each where they learned it"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "what each word means": "visual-fundamentals-elements-and-principles has the clue game",
+  "flat or solid in detail": "shape-and-form",
+  "a color and its one feeling": "there is none"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/formal_analysis.html",
+  "https://en.wikipedia.org/wiki/Chinese_New_Year",
+  "https://en.wikipedia.org/wiki/Wedding_dress",
+  "https://en.wikipedia.org/wiki/White",
+  "https://en.wikipedia.org/wiki/Exit_sign"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "rhythm-with-instruments",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Only expensive instruments\", \"Drums, shakers, xylophones, and other hitting or shaking instruments\", \"Only guitars\", \"You cannot practice rhythm with instruments\"]",
+   "new": "  options: [\"Only expensive instruments\", \"Drums, shakers and others you hit or shake\", \"Only guitars\", \"You cannot practice rhythm with instruments\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

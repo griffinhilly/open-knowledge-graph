@@ -24,7 +24,14 @@ status: validated
 On an analog clock, the hour hand points to the hour, and the minute hand points to 12 at the hour. At half past, the minute hand points to 6. Time is read as, for example, 'three thirty' and written as 3:30.
 
 ## How It's Best Learned
-Use a geared practice clock, where turning the minute hand also moves the hour hand, so learners watch the hour hand travel halfway from 3 to 4 while the minute hand goes from 12 to 6. Have them say each time two ways ("half past three," "three thirty") and write it as 3:30. Then sort mixed clock cards into o'clock and half-past times.
+1. Use a clock with hands that you can set. With a paper clock you must move both hands, since the short one creeps while the long one goes round. Paper fasteners are a choking risk for a child under 3 or one who mouths things. They have sharp ends, so you make the holes.
+2. Start at 3 o'clock: long hand on 12, short hand on 3. Move the long hand slowly to the 6 and the short one halfway to the 4.
+3. Say it two ways, "half past three" and "three thirty," and write 3:30.
+4. Do it again from other hours, also from 12. Halfway between 12 and 1 is 12:30.
+5. Draw clocks for o'clock and half past, mix them, and let your child sort and read them.
+6. Look at a real clock at half past, a few times a day.
+
+If your child is stuck on the hour, ask which number the short hand has passed. If stuck on which hand is which, cover the long one, read the short one, then uncover.
 
 ## Common Misconceptions
 - At half past, read the number the hour hand is heading toward, so halfway between 4 and 5 is 5:30. (Read the number the hour hand has already passed. Halfway between 4 and 5 is 4:30.)
@@ -40,7 +47,7 @@ Use a geared practice clock, where turning the minute hand also moves the hour h
   options:
     - "4:60"
     - "5:30 — because the hour hand is moving toward 5"
-    - "4:30 — because the hour that started was 4, and 30 minutes have passed"
+    - "4:30 — because it is 30 minutes after 4"
     - "Half past 5"
   answer: 2
   explanation: "When the minute hand is at 6, you are 30 minutes into the current hour — not yet at the next hour. The hour hand moving halfway between 4 and 5 confirms this: it started at 4 and is traveling toward 5, but has not arrived. The time is 4:30, or 'half past four.' Options B and D make the common error of reading the hour the hand is moving *toward* rather than the hour that already began. The hour number in the time is always the hour that started, not the one coming next."
@@ -50,7 +57,7 @@ Use a geared practice clock, where turning the minute hand also moves the hour h
   options:
     - "Because the clock is slightly out of alignment and needs to be corrected"
     - "Because the hour hand always moves to the midpoint between numbers to indicate 'half'"
-    - "Because 30 minutes is exactly half of 60 minutes, so the hour hand has traveled halfway through its full one-hour journey"
+    - "Because 30 minutes is half an hour, so it has gone halfway"
     - "Because the numbers on the clock face are spaced unevenly near the bottom"
   answer: 2
   explanation: "The hour hand makes one complete revolution every 12 hours, taking 60 minutes to move from one number to the next. At 30 minutes — exactly half of 60 — the hour hand has traveled exactly half the distance between two numbers. This is the definition of 'half past': half of an hour has elapsed. Understanding *why* the hour hand is between numbers (not just that it is) prevents the confusion of not knowing which of the two numbers to read."
@@ -68,13 +75,13 @@ Use a geared practice clock, where turning the minute hand also moves the hour h
 - question: "When the minute hand points to the 6, how do you figure out the hour number to write, and why might a student accidentally write the wrong hour?"
   type: short-answer
   answer: "Look at the hour hand: it will be halfway between two numbers. Read the earlier of those two numbers (the one the hand has already passed) — that is the hour that has been 'in progress' for the past 30 minutes. A student might write the wrong hour by reading the next number (the upcoming hour) instead of the one that already started. For example, with the hour hand between 7 and 8, the time is 7:30, not 8:30 — because the 7 o'clock hour started 30 minutes ago."
-  explanation: "The two-step check helps avoid this error: first, confirm the minute hand is at 6 (so you know it's a :30 time); then read the hour hand and choose the earlier of the two numbers it is between. The hour doesn't change until the minute hand returns all the way to 12."
+  explanation: "The two-step check helps avoid this error: first, confirm the minute hand is at 6 (so you know it's a :30 time); then read the hour hand and choose the number it has already passed; between 12 and 1 that is 12. The hour doesn't change until the minute hand returns all the way to 12."
 ```
 
 ## Explainer
 
 You already know that when the long (minute) hand points to 12, you read the short (hour) hand directly: if it points to 5, it is 5 o'clock. Now you are adding a second position to recognize: when the minute hand points straight down to the 6, exactly 30 minutes have passed since the hour began. We call this **half past** because 30 minutes is exactly half of the 60 minutes in an hour.
 
-Think of the clock face as a circle divided in two. The top half (from 12 down to 6 going clockwise) takes 30 minutes for the minute hand to travel. The bottom half (from 6 back up to 12) takes another 30 minutes. When the minute hand is at 6, you are exactly halfway through the hour. Look at the hour hand: it has moved halfway between two numbers. If it is halfway between 3 and 4, the time is **3:30** — three thirty, or half past three. If it is halfway between 8 and 9, the time is 8:30.
+Think of the clock face as a circle divided in two. The right half, from 12 down to 6, takes the minute hand 30 minutes. The left half, from 6 back up to 12, takes another 30 minutes. When the minute hand is at 6, you are exactly halfway through the hour. Look at the hour hand: it has moved halfway between two numbers. If it is halfway between 3 and 4, the time is **3:30** — three thirty, or half past three. If it is halfway between 8 and 9, the time is 8:30.
 
 Writing the time uses a colon: the number before the colon is the hour, and the two digits after the colon are the minutes. On the hour, you write :00 (as in 5:00); at the half hour, you write :30 (as in 5:30). When you read a clock, use a two-step check: first look at the minute hand to figure out whether you are at the hour (:00) or the half hour (:30), then read the hour hand to get the hour number. With practice, both positions become instant to recognize, and you will be ready to move on to times at 5-minute intervals.

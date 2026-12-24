@@ -1,0 +1,165 @@
+{
+ "title": "Counting by twos, smoothly",
+ "intro": "Your child is learning to count by 2s forward or back from any number, where each number is the total of pairs so far and one left over counts as one. The last digits come around again and again.",
+ "errors": {
+  "said-the-last-word": {
+   "means": "Your child may be repeating the number and not going on.",
+   "next": "Take turns: you say one number and your child says the next."
+  },
+  "went-back": {
+   "means": "Your child may be unsure which way the count goes.",
+   "next": "Say the last two numbers again, then wait for the next."
+  },
+  "skipped-one": {
+   "means": "Your child may leave out a number here.",
+   "next": "Say the three numbers around the gap together."
+  },
+  "far-off": {
+   "means": "Your child may be guessing.",
+   "next": "Use a shorter part of the count."
+  },
+  "back-to-ones": {
+   "means": "Your child may have gone back to counting by ones.",
+   "next": "Add a whole group at once and ask for the new total."
+  },
+  "started-again": {
+   "means": "Your child may know the count only from the start.",
+   "next": "Give three numbers before the stop."
+  }
+ },
+ "tasks": {
+  "two-at-a-time": {
+   "title": "Slide them in twos",
+   "materials": "{n} loose {things}.",
+   "setup": "Put the {things} in a pile, not in pairs. The number is {n}, for you to know and not to say.",
+   "say": "\"Find out how many. Slide two at a time and count by 2s.\" Then, \"Now count them one by one. Is it the same?\" The answer: {count}; {end}.",
+   "watch": [
+    {
+     "see": "Slides two for each number and gets {n}.",
+     "means": "Your child may be using the count as a tool.",
+     "next": "Use more things and guess first."
+    },
+    {
+     "see": "Says the next number for each single one.",
+     "means": "The count may still be a chant.",
+     "next": "Practice two fingers, two things, one number."
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "{oddn}"
+    },
+    {
+     "see": "Changes to ones partway.",
+     "means": "It is a safe way when unsure, often where a new ten starts.",
+     "next": "Say the last three numbers together and go on by 2s."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "gets a different total one by one": "Gets a different total counting one by one.",
+    "adds two for the last single one, says 18": "Adds two for the last single one and says 18.",
+    "adds two for the last single one, says 24": "Adds two for the last single one and says 24.",
+    "a slide of one or three, or a slip in either count": "There may have been a slide of one or three, or a slip in either count.",
+    "may keep the jump going without looking": "Your child may keep the jump going without looking.",
+    "lay them out in pairs, count again both ways": "Lay them out in pairs and count again both ways.",
+    "look at the last slide: how many are in it?": "Look at the last slide and ask, \"How many are in it?\""
+   }
+  },
+  "your-number-my-number": {
+   "title": "Your number, my number",
+   "materials": "Nothing to gather.",
+   "setup": "Play while walking, waiting or riding. One of you says a number and the other says the next.",
+   "say": "\"We count by 2s, going {way}, taking turns. I start: {start}.\" Your child says the next, you say the one after, and so on to {stop}. The whole count: {count}.",
+   "watch": [
+    {
+     "see": "Says each of their numbers without starting over.",
+     "means": "Your child may be able to pick up the count anywhere.",
+     "next": "Let your child start and choose the number and the direction."
+    },
+    {
+     "see": "Whispers the number between, then says the right one.",
+     "means": "Your child is working it out, which is fine.",
+     "next": "Keep to a short stretch and use the same one again tomorrow."
+    },
+    {
+     "see": "Goes wrong or slows down at {cross}.",
+     "means": "Moving into another ten is often the hard spot.",
+     "next": "Say only that part, forward and back."
+    },
+    {
+     "see": "Goes the other way, or moves by one and not by two.",
+     "means": "Your child may have lost the direction or the size of the jump.",
+     "next": "Say the last two numbers again and show two fingers."
+    }
+   ],
+   "safety": "When walking outside, stay away from traffic."
+  },
+  "walk-in-twos": {
+   "title": "Two by two to the park",
+   "materials": "Paper and pencil, or {n} blocks, to check.",
+   "setup": "Tell it as a story: {n} children walk to the park, two by two.",
+   "say": "\"How many pairs of children is that? How can you find out by counting by 2s?\" Your child may put up one finger for each pair. Then draw it or lay it out. The answer is {k} pairs, because this count takes {k} jumps: {count}.",
+   "watch": [
+    {
+     "see": "Counts by 2s, keeps track of the jumps and says {k}.",
+     "means": "Your child may hold the total and the pairs apart.",
+     "next": "Ask, \"Two more children come. How many pairs now?\""
+    },
+    {
+     "see": "Says {n}.",
+     "means": "Your child may be telling you the number of children and not of pairs.",
+     "next": "Ask how many children are in one pair, then in two pairs."
+    },
+    {
+     "see": "Counts by 2s and forgets how many jumps.",
+     "means": "Keeping track of two things at once is a lot.",
+     "next": "Put up a finger for each number your child says."
+    },
+    {
+     "see": "Draws them all and counts pairs.",
+     "means": "It is a sound way.",
+     "next": "Now say the 2s while pointing at each pair."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things."
+  },
+  "where-will-it-land": {
+   "title": "Which one will we say",
+   "materials": "Paper and pencil.",
+   "setup": "Write these three numbers and say them aloud: {nums}.",
+   "say": "\"We count by 2s, starting at {s}. Which of these three will we say? How can you tell without counting all the way?\" Then count and see. The answer is {ans}: {why}.",
+   "watch": [
+    {
+     "see": "Picks {ans} and talks about the last digit, or odd and even.",
+     "means": "Your child may be using the pattern as well as the count.",
+     "next": "Let your child write three numbers for you."
+    },
+    {
+     "see": "Counts all the way to find out.",
+     "means": "It is sound, though slower.",
+     "next": "Look at the numbers just said and ask what they end in."
+    },
+    {
+     "see": "Picks another one.",
+     "means": "Your child may be guessing, or going by the first digit.",
+     "next": "Write the first ten numbers of the count, one under another, and look at the ends."
+    },
+    {
+     "see": "Picks {ans} and cannot say why.",
+     "means": "Your child may feel the pattern before telling it.",
+     "next": "Ask why one of the others will not come."
+    }
+   ],
+   "safety": "A pencil is not for a child who mouths things."
+  },
+  "by-twos-past-twenty": {
+   "title": "Twos past twenty",
+   "about": "The puppet joins the count by 2s partway, and this checks whether your child can pick what comes next."
+  },
+  "by-twos-near-one-hundred": {
+   "title": "Twos near one hundred",
+   "about": "Can your child keep counting by 2s where the numbers go from the nineties past one hundred?"
+  }
+ }
+}

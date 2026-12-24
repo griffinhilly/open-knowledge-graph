@@ -25,23 +25,35 @@ status: validated
 # Simple Sentence Understanding
 
 ## Core Idea
-Simple sentence understanding is the ability to comprehend basic subject-verb-object sentences: "The dog chased the ball." Children learn that sentences express complete ideas with a doer (subject), an action (verb), and sometimes a receiver (object). This skill bridges oral language and early reading comprehension, as children who can parse sentence structure in speech will transfer that ability to understanding written sentences.
+Understanding a simple spoken sentence means knowing who does something, what they do, and sometimes to whom or what: "The dog chased the ball." Order matters, because "the dog chased the cat" is not "the cat chased the dog". This helps with following stories and, later, with understanding what one reads. Working out the printed words is another skill.
 
 ## How It's Best Learned
-Act out simple sentences with toys or puppets ("The bear hugs the rabbit" -- which one is hugging?). Ask who/what/where questions after reading simple sentences aloud. Play sentence-building games where children arrange picture cards in subject-verb-object order. Gradually increase sentence complexity by adding adjectives and prepositional phrases.
+1. Set out two toys and say: "The bear pushes the rabbit." Your child makes it happen. Later, say it the other way round.
+2. Choose sentences where either toy could do it. A sentence such as "The girl kicks the ball" can be guessed. Skip hugs and meetings, since both toys do the same.
+3. Keep your hands still without pointing, and leave the toys in the same places when you turn the sentence round.
+4. On a walk, say one odd sentence: "The cat hid a spoon under the bed." Ask who, what and where.
+5. Shut your eyes while your child makes the toys act, then let your child tell you. Do exactly what was said.
+6. Later, try silly sentences: "The ball kicks the bear."
+7. Much later, try: "The bear was tickled by the rabbit." Many children find this tricky.
+
+If the wrong toy does it, act it yourself while saying it slowly, then try again. If your child says nothing, showing with toys counts. If your child only repeats the sentence, ask who did the pushing.
 
 ## Common Misconceptions
-- That children who can repeat a sentence understand its structure -- repetition and comprehension are different skills.
-- That sentence understanding develops entirely on its own from conversation -- some children benefit from explicit practice with identifying who did what in a sentence.
+- Your child makes the favorite or nearest toy do it every time. Change their places and say again who it is.
+- Your child answers with what usually happens instead of what was said. Use a silly sentence and act it together.
+- Your child hears "The cat was chased by the dog" and takes the cat, named first, as the doer. This works for most sentences, so it is very common. Act both and come back to it in some weeks.
+- Your child answers a where question with a name. Ask: where, which place?
+- Your child repeats the sentence well. This does not show that it is understood, so ask your child to show who did it.
+- Your child gets it right once, which can be luck. Try the sentence both ways round.
 
 ## Questions
 
 ```yaml
-- question: "Read this sentence: 'The ball was kicked by the girl.' Who did the kicking?"
+- question: "Listen to this sentence: 'The cat was chased by the dog.' Who did the chasing?"
   type: multiple-choice
-  options: ["The ball", "The girl", "Both of them", "It does not say"]
+  options: ["The cat", "The dog", "Both of them", "It does not say"]
   answer: 1
-  explanation: "The girl did the kicking. Even though 'the ball' comes first in the sentence, the words 'was kicked by' tell us that the ball is the thing being kicked, and 'the girl' is the one doing the kicking. In sentences like 'X was [verbed] by Y,' Y is always the one doing the action. Understanding who did what in a sentence is the core of sentence comprehension."
+  explanation: "The cat comes first, but 'was chased by the dog' tells us that the dog did it. Such sentences are tricky, and young children often take the first one named as the doer. Plain sentences come first: the dog chased the cat."
 
 - question: "Which of the following best demonstrates that a child truly understands 'The cat chased the dog' — rather than just recognizing the words?"
   type: multiple-choice
@@ -77,4 +89,4 @@ The core template children learn first is **subject-verb-object (SVO)**: someone
 
 But the SVO strategy breaks down with non-canonical sentence structures. "The cat was chased by the dog" is a passive sentence — the cat is first but is the patient, not the agent. Young children who rely purely on word order often misinterpret passives as if they were active sentences, claiming the cat did the chasing. This is not a vocabulary problem (they know all the words) or a memory problem (the sentence is short) — it is a **structural comprehension** problem. Mastering passives, relative clauses ("the rabbit that the fox chased ran away"), and other departures from SVO order requires children to build a richer grammatical model that tracks syntactic roles rather than just linear position.
 
-What comprehension actually involves, beyond word order, is assigning **semantic roles**: understanding who is the **agent** (deliberate doer), who is the **patient** (thing affected), who is the **recipient** (beneficiary), where things are located, and so on. These roles are the real content of a sentence, and extracting them requires matching grammatical structure to real-world event schemas. A child who hears "The rabbit gave the fox the carrot" needs to identify three roles — giver, recipient, given object — from a three-noun sentence. Acting these sentences out with toys is so effective precisely because it forces the child to externalize the semantic roles, making comprehension visible and checkable. This active mapping between sentence structure and event structure is the foundation that transfers directly to reading comprehension once written language is introduced.
+Understanding a sentence means knowing who does it (the **agent**), who or what it happens to (the **patient**), sometimes who gets something (the **recipient**), and where. In "The rabbit gave the fox the carrot," there is a giver, a receiver and a thing given. The doer need not mean to do it, as in "the baby dropped the cup." Acting a sentence out with toys lets you see what the child understood, even if the child says little. The same understanding is useful later when reading, along with working out the printed words.

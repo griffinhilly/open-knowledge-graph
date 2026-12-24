@@ -24,11 +24,34 @@ status: validated
 Writing letters and words is the physical and cognitive act of producing written language -- forming letters by hand, copying words, and using invented spelling to write words independently. It is the productive counterpart to reading: while reading translates print to speech, writing translates speech to print. Early writing depends on letter-sound knowledge (hearing /k/ and writing "c") and fine motor control (holding a pencil, forming letter shapes).
 
 ## How It's Best Learned
-Begin with large motor movements (writing letters in the air, on whiteboards) before progressing to pencil and paper. Teach letter formation explicitly -- correct starting points and stroke order prevent bad habits. Encourage invented spelling ("I heard /k/ /a/ /t/, so I'll write c-a-t") as a bridge to conventional spelling. Provide meaningful writing tasks: labeling drawings, writing names, making lists, and writing simple captions.
+Do two short things a day: letters for about 10 minutes, and writing something real.
+
+For letters:
+
+1. Take one letter and say its sound.
+2. Show the path: where it starts and which way it goes. Keep to one path.
+3. Make it large in the air, then on paper, then a row of five.
+4. Your child picks the clearest.
+
+Teach b and d on different days, with time between them. The letter b starts with the tall line, and d with the round part.
+
+For words:
+
+1. Say the word slowly.
+2. Put up one finger for each sound.
+3. Write a letter or letters for each.
+4. Let your child try alone first.
+5. Then show how books spell it, compare, and say what was already right.
+
+Use writing for something real, such as a label, a list or a note.
+
+If your child is stuck on a sound, say the word together and feel your mouths move. A child who does not hear a sound well can go by your mouth, by hand signs and by how the word looks. If the hand is tired, stop, or write the rest for your child. The left hand is just as good. Some children write better by typing, and that is writing too.
 
 ## Common Misconceptions
-- That children should not write until they can spell correctly -- invented spelling is a healthy developmental stage that strengthens phonemic awareness and letter-sound knowledge.
-- That handwriting instruction is outdated in the digital age -- the motor act of forming letters reinforces letter recognition and supports reading development.
+- Your child may wait to write until the spelling is right. Let your child write by sound, then look at one or two words together.
+- You may think spelling by sound means never showing the book spelling. Show it after the try.
+- You may take a turned b or d as a sign that something is wrong. It is common in beginners. Practice one of them for some days.
+- Your child may think neat is the aim. Ask if somebody else can read it.
 
 ## Questions
 
@@ -36,22 +59,22 @@ Begin with large motor movements (writing letters in the air, on whiteboards) be
 - question: "You want to write the word 'bed' but you are not sure how to spell it. What should you do first?"
   type: multiple-choice
   options:
-    - "Copy a word that looks similar, like 'bad'"
-    - "Just guess randomly and move on"
-    - "Say the word slowly, listen to each sound, and write the letter for each sound you hear"
-    - "Skip the word entirely and draw a picture instead"
-  answer: 2
-  explanation: "When you are not sure how to spell a word, the best strategy is to say it slowly and listen for each sound. In 'bed,' you can hear three sounds: /b/, /e/, /d/. Then write the letter that makes each sound: b-e-d. This is called sounding out a word for writing, and it works because letters represent sounds. Even if the spelling is not perfect, listening to sounds and matching them to letters is how writing works."
+    - "Write the first letter and stop"
+    - "Say it slowly and write each sound"
+    - "Write any three letters"
+    - "Leave a gap and never come back"
+  answer: 1
+  explanation: "Bed has three sounds, b, e and d, so it gets three letters. For other words the book spelling may differ, and you can look it up afterward."
 
-- question: "How does learning to form letters by hand benefit a child's reading ability?"
+- question: "Why is it a good idea to write a letter the same way each time?"
   type: multiple-choice
   options:
-    - "It doesn't — handwriting is a separate motor skill with no connection to reading"
-    - "Forming letters by hand activates broader brain regions and reinforces the visual memory templates needed for fast letter recognition during reading"
-    - "It improves eye-tracking patterns, which makes it easier to scan lines of text"
-    - "It teaches children the correct directionality (left-to-right) for reading"
+    - "The paper lasts longer that way"
+    - "Your hand learns the way"
+    - "Each letter has only one right size"
+    - "You never need an eraser again"
   answer: 1
-  explanation: "Research on handwriting shows that the motor act of forming letters activates different and broader brain regions than typing or tracing. When children write 'b' by hand (starting at the top, drawing down, then adding the bump), they reinforce the exact visual features that distinguish 'b' from 'd' and 'p.' This builds the automatic visual templates the brain needs for rapid letter recognition during reading — which is why explicit handwriting instruction supports, rather than merely accompanies, reading development."
+  explanation: "When the hand knows the way, there is more room to think about what you want to say. It also helps you tell letters apart."
 
 - question: "Writing runs the letter-sound mapping in the opposite direction from reading — reading goes from print to sound, while writing goes from sound to print."
   type: true-false
@@ -61,20 +84,24 @@ Begin with large motor movements (writing letters in the air, on whiteboards) be
 - question: "Invented spelling is a sign that a child is behind in literacy; it should be corrected immediately to prevent confusion."
   type: true-false
   answer: false
-  explanation: "False. Invented spelling is a healthy and expected developmental stage. When a child writes 'KAT' for 'cat,' they are demonstrating active phonological analysis — listening to individual sounds and matching each to a letter. This process strengthens both phonemic awareness and letter-sound knowledge, which are foundational to reading. Far from being a problem, invented spelling shows the child is engaging deeply with the sound structure of language."
+  explanation: "False. KAT has a letter for every sound in cat, so your child listened well. Let the child try first, then show cat and compare. In one study with about 170 children, those who spelled more by sound in kindergarten read better a year later. That alone does not prove that one caused the other."
 
-- question: "Why do literacy researchers consider invented spelling valuable rather than a mistake to be corrected?"
+- question: "A child writes SPDR for spider. What did the child do well, and what would you show next?"
   type: short-answer
-  answer: "Invented spelling requires the child to actively analyze the sounds in a word and map each sound to a letter — the same phonological process at the heart of learning to read. This active analysis strengthens phonemic awareness and letter-sound knowledge. A child who invents a spelling is doing real linguistic work; a child who only copies correct spellings is not."
-  explanation: "The key insight is that the *process* of invented spelling is the learning, not just the product. Analyzing 'spider' into /s/-/p/-/d/-/r/ and writing SPDR shows the child understands that speech can be segmented into sounds and that letters represent those sounds. These are exactly the skills that transfer to reading. Correcting the spelling addresses the surface error but eliminates the cognitive exercise that builds deeper literacy."
+  answer: "The child heard four sounds, s, p, d and r, and wrote a letter for each. Next, say it slowly again to hear the long i, then show spider and compare."
+  explanation: "A good answer names something that is right first, and then one next step."
 ```
 
 ## Explainer
 
-Writing letters and words is the flip side of reading: while reading decodes print into speech, writing encodes speech into print. You already know from your work on **letter-sound correspondence** that each letter (or letter combination) maps to a sound. Writing asks you to run that mapping in reverse — to hear a sound and remember which letter shape represents it. This is harder in one important way: when reading, the print is there to give you clues; when writing, you must retrieve both the sound-to-letter mapping and the physical form of the letter from memory, then coordinate your hand to produce it.
+Reading goes from print to sound. Writing goes the other way. Your child hears a sound, remembers which letter stands for it and makes its shape.
 
-The physical act of letter formation is more cognitively important than it might seem. Research on handwriting shows that forming letters by hand activates different and broader brain regions than typing or tracing. When children write letters by hand, they are reinforcing the visual memory of letter shapes in a way that actually supports reading. This is why **explicit letter formation instruction** — learning the correct starting point and stroke order for each letter — matters: consistent formation builds the automatic visual templates that help the brain recognize letters rapidly during reading. A child who writes "b" correctly (starting at the top, drawing down, then adding the bump) is reinforcing exactly the features that distinguish "b" from "d" and "p."
+That is why writing is often harder than reading. In reading, the letters are there to look at. In writing, your child has to bring them to mind.
 
-**Invented spelling** is one of the most important concepts in early literacy development, and it often surprises adults who assume children should only write words they can spell correctly. When a child writes "SPDR" for "spider" or "KAT" for "cat," they are demonstrating active phonological analysis: they are listening to the sounds in the word, mapping each sound to the letter they know for it, and producing a written record. This process is extraordinarily valuable — it strengthens phonemic awareness (the ability to isolate individual sounds in speech), consolidates letter-sound knowledge, and gives the child agency as a writer before formal spelling is mastered. Correcting every invented spelling prematurely can actually slow literacy development by shifting the child's attention from sound analysis to rote memorization.
+Your child learns to make letters and to find **letter-sound** matches. When a letter is made the same way each time, the hand needs less thought. That leaves more room for what your child wants to say. Writing by hand, like reading and play, can help children tell letters apart. The letters b and d have the same parts. The side and the order differ, so the path of the hand helps to keep them apart.
 
-Writing also serves a communicative and meaning-making function from the earliest stages. Even before children can write conventional words, many understand that marks on paper carry meaning — this is the foundation of print awareness. As they move from scribbling to letter-like forms to actual letters, children are building the understanding that writing is a stable, reproducible code that preserves meaning across time and space. Meaningful writing tasks — labeling their own drawings, writing their name, making a list of favorite animals — connect the mechanics of letter formation to this communicative purpose. The goal is for children to understand writing as a tool for meaning, not just a copying exercise, because that motivation drives the practice that builds automatic, fluent letter production.
+**Spelling by sound**, also called **invented spelling**, means writing SPDR for spider or KAT for cat. It shows what your child hears and knows. It is not carelessness. Read the word aloud by its sounds. In SPDR, only the long i has no letter, since r stands for the er sound.
+
+English often spells one sound in more than one way, as in cat and kite. The book spelling has to be seen and learned. One or two words at a time are enough, because marking every word can take away the joy. In time, most words should be spelled as in books. A child who speaks another language at home may use its letters for a sound. That is knowledge too.
+
+Writing is for telling somebody something. Marks on paper keep a message for later or carry it far away.

@@ -1,0 +1,494 @@
+{
+ "topic": "exploring-shape-and-two-dimensional-form",
+ "understand": {
+  "closed": "a shape is a flat area with an edge all around it: an inside and an outside",
+  "edge": "the edge need not be a drawn line: a patch of color, a torn edge or a cut-out has one too",
+  "make": "shapes make new shapes: put together, cut apart, laid over each other",
+  "say": "some shapes remind people of things; that is partly learned and differs by place: many countries warn with triangles, the United States with a diamond"
+ },
+ "can": {
+  "closed": {
+   "claim": "recognize",
+   "does": "tells a shape from an open line"
+  },
+  "make": {
+   "claim": "explain",
+   "does": "foresees the shape that comes out"
+  },
+  "edge": {
+   "claim": "produce",
+   "does": "makes a shape without drawing an outline"
+  },
+  "build": {
+   "claim": "transfer",
+   "does": "builds a thing from a few flat shapes"
+  },
+  "say": {
+   "claim": "explain",
+   "does": "tells what a shape reminds people of, and that others may differ"
+  }
+ },
+ "errors": {
+  "colors-in-an-open-line": {
+   "looks": "calls an open line a shape",
+   "suggests": "may see the gap as closed",
+   "next": "ask: could an ant walk out without crossing a line?"
+  },
+  "needs-a-drawn-outline": {
+   "looks": "says a patch or a scrap is no shape",
+   "suggests": "may think that a shape needs a pencil line",
+   "next": "go around its edge with a finger"
+  },
+  "keeps-the-old-shape": {
+   "looks": "names the shape it was before",
+   "suggests": "may not picture the change",
+   "next": "do it with paper"
+  },
+  "miscounts-the-corners": {
+   "looks": "comes out one corner off",
+   "suggests": "may have lost count",
+   "next": "touch each corner of the paper and count aloud"
+  },
+  "misses-the-closed-line": {
+   "looks": "calls a closed line open",
+   "suggests": "may not have followed the line back to its start",
+   "next": "go along the line with a finger: do you come back to where you began?"
+  }
+ },
+ "lines": {
+  "closed": "has it closed in an area, so that you could color it in, or is it an open line?",
+  "closed.yes": "it goes all the way around; there is an inside that you could color in",
+  "closed.no": "there is a way out; the line has two ends, so nothing is closed in",
+  "out.squares": "which shape do they make together?",
+  "out.squares.why": "it is twice as long as it is high",
+  "out.diagonal": "what do you get?",
+  "out.diagonal.why": "each piece has three sides",
+  "out.corner": "how many corners has the big piece?",
+  "out.corner.why": "one corner goes, and the snip makes two new ones",
+  "out.fold": "what do you see?",
+  "out.fold.why": "the paper on the other side of the fold was cut in the same way",
+  "out.overlap": "what does the colored part look like?",
+  "out.overlap.why": "its edge is made of two curves that meet at two points",
+  "out.six": "which shape do they make together?",
+  "out.six.why": "each triangle gives one outer side: six sides",
+  "out.top": "how many sides has the piece below?",
+  "out.top.why": "two sides are shorter now, the bottom is the same, and the cut is a new side",
+  "out.hole": "which shape has the hole?",
+  "out.hole.why": "the piece and the hole have the same edge",
+  "out.halfcircle": "which shape do you see?",
+  "out.halfcircle.why": "the fold is a straight side, and half of the round edge is left"
+ },
+ "tasks": [
+  {
+   "id": "closed-or-open",
+   "can": "closed",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "closed",
+    "groups": {
+     "yes": "A closed shape",
+     "no": "An open line"
+    },
+    "items": [
+     {
+      "t": "A capital letter D",
+      "g": "yes",
+      "e": {
+       "no": "misses-the-closed-line"
+      }
+     },
+     {
+      "t": "A capital letter O",
+      "g": "yes",
+      "e": {
+       "no": "misses-the-closed-line"
+      }
+     },
+     {
+      "t": "A zero",
+      "g": "yes",
+      "e": {
+       "no": "misses-the-closed-line"
+      }
+     },
+     {
+      "t": "A spot of spilled milk",
+      "g": "yes",
+      "e": {
+       "no": "needs-a-drawn-outline"
+      }
+     },
+     {
+      "t": "A torn scrap of paper",
+      "g": "yes",
+      "e": {
+       "no": "needs-a-drawn-outline"
+      }
+     },
+     {
+      "t": "A rubber band lying on the table",
+      "g": "yes",
+      "e": {
+       "no": "misses-the-closed-line"
+      }
+     },
+     {
+      "t": "The shadow of a ball on the floor",
+      "g": "yes",
+      "e": {
+       "no": "needs-a-drawn-outline"
+      }
+     },
+     {
+      "t": "A red patch without any outline",
+      "g": "yes",
+      "e": {
+       "no": "needs-a-drawn-outline"
+      }
+     },
+     {
+      "t": "A leaf, cut out of paper",
+      "g": "yes",
+      "e": {
+       "no": "needs-a-drawn-outline"
+      }
+     },
+     {
+      "t": "A mitten traced all the way around",
+      "g": "yes",
+      "e": {
+       "no": "misses-the-closed-line"
+      }
+     },
+     {
+      "t": "A capital letter C",
+      "g": "no",
+      "e": {
+       "yes": "colors-in-an-open-line"
+      }
+     },
+     {
+      "t": "A capital letter S",
+      "g": "no",
+      "e": {
+       "yes": "colors-in-an-open-line"
+      }
+     },
+     {
+      "t": "A number 3",
+      "g": "no",
+      "e": {
+       "yes": "colors-in-an-open-line"
+      }
+     },
+     {
+      "t": "A string laid in a big curve",
+      "g": "no",
+      "e": {
+       "yes": "colors-in-an-open-line"
+      }
+     },
+     {
+      "t": "A spiral that winds inward",
+      "g": "no",
+      "e": {
+       "yes": "colors-in-an-open-line"
+      }
+     },
+     {
+      "t": "A capital letter M",
+      "g": "no",
+      "e": {
+       "yes": "colors-in-an-open-line"
+      }
+     },
+     {
+      "t": "A path drawn from the house to the lake",
+      "g": "no",
+      "e": {
+       "yes": "colors-in-an-open-line"
+      }
+     },
+     {
+      "t": "A zigzag from one edge to the other",
+      "g": "no",
+      "e": {
+       "yes": "colors-in-an-open-line"
+      }
+     },
+     {
+      "t": "A capital letter U",
+      "g": "no",
+      "e": {
+       "yes": "colors-in-an-open-line"
+      }
+     },
+     {
+      "t": "A mouth drawn as one curved stroke",
+      "g": "no",
+      "e": {
+       "yes": "colors-in-an-open-line"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-comes-out",
+   "can": "make",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "out",
+    "items": [
+     {
+      "id": "squares",
+      "show": "Two squares of one size lie side by side. One whole side touches.",
+      "a": "A rectangle",
+      "no": {
+       "A bigger square": "keeps-the-old-shape",
+       "A triangle": "keeps-the-old-shape"
+      }
+     },
+     {
+      "id": "diagonal",
+      "show": "A square is cut straight from one corner to the opposite corner.",
+      "a": "Two triangles",
+      "no": {
+       "Two smaller squares": "keeps-the-old-shape",
+       "Four triangles": "miscounts-the-corners"
+      }
+     },
+     {
+      "id": "corner",
+      "show": "You snip a small tip off one corner of a square. The cut is straight and touches no other corner.",
+      "a": "Five",
+      "no": {
+       "Three": "miscounts-the-corners",
+       "Four": "keeps-the-old-shape"
+      }
+     },
+     {
+      "id": "fold",
+      "show": "You fold a sheet and cut half a heart along the fold. You open it.",
+      "a": "A whole heart",
+      "no": {
+       "Two half hearts": "keeps-the-old-shape",
+       "A circle": "keeps-the-old-shape"
+      }
+     },
+     {
+      "id": "overlap",
+      "show": "Two circles of one size overlap a little. You color only the part that lies in both.",
+      "a": "A leaf with two points",
+      "no": {
+       "A small circle": "keeps-the-old-shape",
+       "A shape with three points": "miscounts-the-corners"
+      }
+     },
+     {
+      "id": "six",
+      "show": "Six triangles of one size, each with three equal sides, lie around one point, with no gap.",
+      "a": "A hexagon",
+      "no": {
+       "A big triangle": "keeps-the-old-shape",
+       "A shape with five sides": "miscounts-the-corners"
+      }
+     },
+     {
+      "id": "top",
+      "show": "You cut the top off a triangle, straight across.",
+      "a": "Four",
+      "no": {
+       "Three": "keeps-the-old-shape",
+       "Five": "miscounts-the-corners"
+      }
+     },
+     {
+      "id": "hole",
+      "show": "You cut a star out of the middle of a sheet.",
+      "a": "A star of the same size",
+      "no": {
+       "A circle": "keeps-the-old-shape",
+       "A square, like the sheet": "keeps-the-old-shape"
+      }
+     },
+     {
+      "id": "halfcircle",
+      "show": "You fold a paper circle once, edge on edge.",
+      "a": "A half circle",
+      "no": {
+       "A smaller circle": "keeps-the-old-shape",
+       "A triangle with three points": "miscounts-the-corners"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-shape-without-an-outline",
+   "can": "edge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "way": "only with dots or fingerprints inside, close together",
+      "mat": "washable paint or a soft pencil"
+     },
+     {
+      "way": "by coloring everything around it and leaving it white",
+      "mat": "crayons"
+     },
+     {
+      "way": "by tearing it from paper, without a pencil",
+      "mat": "colored paper"
+     }
+    ]
+   },
+   "materials": "white paper | {mat}",
+   "setup": "choose something simple: a fish, a pear, a cloud",
+   "ask": "say: make it so that everyone can see its shape, but do not draw a line around it | the way today: {way} | show it to somebody: what is it? | go around its edge with a finger | ask: who made the edge, if nobody drew it? | then find a shape without an outline in this room",
+   "watch": [
+    {
+     "see": "the edge is clear, and no line is drawn",
+     "means": "knows that an area makes a shape",
+     "next": "ask: where does the edge get lost? is that good or bad here?"
+    },
+    {
+     "see": "draws a line first after all",
+     "means": "feels safer with it",
+     "next": "fine; now one more with no pencil in reach"
+    },
+    {
+     "see": "the viewer cannot tell what it is",
+     "means": "the edge is too loose or the thing too hard",
+     "next": "add dots at the edge, or choose a simpler thing"
+    },
+    {
+     "see": "finds one in the room, such as a spot or a shadow",
+     "means": "has carried the idea over",
+     "next": "ask: where does that edge come from?"
+    }
+   ],
+   "safety": "washable, child-safe paint with the AP seal and no warning on the label, not for eating | brush never in the mouth | no food or drink on the table | wash hands after | fingerprints: fingerpaint, or washable paint whose label allows it on hands; never on sore skin or near eyes; wash it off straight after | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "only-six-pieces",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a teapot or a jug"
+     },
+     {
+      "thing": "a dog, a cat or a bird"
+     },
+     {
+      "thing": "a truck or a bicycle"
+     }
+    ]
+   },
+   "materials": "colored paper | scissors | a big sheet | glue, if you like",
+   "setup": "have {thing} in front of you, really or in a photo",
+   "ask": "say: nearly shut your eyes. which big flat shapes is it made of? | cut {thing} from six pieces at most, no pencil | lay it, move the pieces, then glue | show it to somebody: what is it? | take one piece away: still? which piece does it need most? | ask: where do two pieces make a new shape together?",
+   "watch": [
+    {
+     "see": "starts with the big shapes",
+     "means": "sees the whole first",
+     "next": "ask: with only four pieces?"
+    },
+    {
+     "see": "cuts out buttons and whiskers first",
+     "means": "starts with the details",
+     "next": "ask: what is the biggest shape? cut that"
+    },
+    {
+     "see": "the pieces look nothing like the thing alone",
+     "means": "just so: together they do",
+     "next": "ask somebody to guess what each piece is"
+    },
+    {
+     "see": "wants to draw it first",
+     "means": "is used to outlines",
+     "next": "cut the first piece for fun; it may be wrong"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | glue stick or white school glue with the AP seal, not for eating | small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "what-do-they-say",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pair": "a circle and a triangle with a point at the bottom"
+     },
+     {
+      "pair": "a square and a cloud shape"
+     },
+     {
+      "pair": "a star with many points and an egg shape"
+     }
+    ]
+   },
+   "materials": "paper | scissors",
+   "setup": "cut {pair}, about equally big, all from one color",
+   "ask": "your child shows them to three people, one at a time: which one would you call Bobo, which one Kiki? which one would you put on a sign for careful? | write down the answers | do not tell your own first | ask: did all say the same? why did they choose so? | for you: many people like curved shapes a bit better and give the pointed one the sharp-sounding name; but not all do, and road signs differ: many countries warn with triangles, the United States mostly with diamonds",
+   "watch": [
+    {
+     "see": "says that people did not all agree",
+     "means": "has a real finding",
+     "next": "ask: what would you ask next?"
+    },
+    {
+     "see": "says that the round one is always friendly",
+     "means": "a common thought, not a law",
+     "next": "ask: is there a round thing that is not friendly?"
+    },
+    {
+     "see": "all three agree",
+     "means": "that happens often",
+     "next": "try two shapes that are more alike"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | small pieces: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "geometric or organic": "shape-geometric-versus-organic",
+  "flat or solid": "shape-and-form",
+  "what a shape makes everybody feel": "not a fact"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/formal_analysis.html",
+  "https://en.wikipedia.org/wiki/Traffic_warning_sign",
+  "https://research-api.cbs.dk/ws/portalfiles/portal/93945556/erick_g_chuquichambi_et_al_how_universal_is_preference_for_visual_curvaturepublishersversion.pdf",
+  "https://en.wikipedia.org/wiki/Bouba/kiki_effect"
+ ]
+}

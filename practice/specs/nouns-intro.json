@@ -1,0 +1,543 @@
+{
+ "topic": "nouns-intro",
+ "understand": {
+  "what": "a noun names somebody or something: a person, a place, a thing, an animal, an event, a feeling or an idea",
+  "job": "look at what the word does in this sentence: we went for a run (noun), they run home (verb)",
+  "tests": "my, the or a often fits in front of it; many can be made plural; it fits in: we talked about ...",
+  "limits": "no single test catches every noun, so use two",
+  "proper": "the special name of one person or place, or the name of a day or month, begins with a capital: Maria, Kenya, Friday; the general word does not: girl, country, day; seasons do not either"
+ },
+ "can": {
+  "spot": {
+   "claim": "recognize",
+   "does": "finds the noun in a sentence"
+  },
+  "cap": {
+   "claim": "recognize",
+   "does": "tells a special name from a general word"
+  },
+  "test": {
+   "claim": "produce",
+   "does": "uses a test to find the noun of a pair"
+  },
+  "touch": {
+   "claim": "explain",
+   "does": "answers somebody who thinks a noun is only something you can touch"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "notices how much nouns carry by doing without them"
+  }
+ },
+ "errors": {
+  "only-things-you-can-touch": {
+   "looks": "taps another word where the noun is courage, honesty, silence or happiness",
+   "suggests": "may think a noun must be something you can touch or see",
+   "next": "ask: can I say, we talked about courage? then it names something"
+  },
+  "fixed-label": {
+   "looks": "taps jump in the frogs jump, or passes over it in that jump was high",
+   "suggests": "may remember one job for the word and not look at the sentence",
+   "next": "put two sentences side by side: a jump, we jump. what is the word doing?"
+  },
+  "taps-another-word": {
+   "looks": "taps some other word",
+   "suggests": "may be guessing, or may take a word such as we or she for a noun; those stand in for a noun",
+   "next": "say the test for each word in turn"
+  },
+  "describing-word-as-noun": {
+   "looks": "taps brave or tired as the noun",
+   "suggests": "may go by the meaning: bravery is a noun, brave is not",
+   "next": "try: we talked about brave. then: we talked about bravery"
+  },
+  "seasons-and-kinds": {
+   "looks": "gives a capital to winter, mountain or teacher",
+   "suggests": "may think important words get a capital; months and days do, seasons do not",
+   "next": "ask: is it the special name of one, or a word for any of them?"
+  },
+  "own-name-left-small": {
+   "looks": "leaves a day, month or place name small",
+   "suggests": "may know names of people only",
+   "next": "make a list of special names: people, places, days, months"
+  }
+ },
+ "tasks": [
+  {
+   "id": "find-the-noun",
+   "can": "spot",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "tapWord",
+   "items": 10,
+   "params": {
+    "ask": "noun",
+    "items": [
+     {
+      "s": "We went for a run.",
+      "a": "run",
+      "no": {
+       "went": "fixed-label",
+       "for": "fixed-label",
+       "a": "fixed-label"
+      }
+     },
+     {
+      "s": "That jump was very high.",
+      "a": "jump",
+      "no": {
+       "That": "fixed-label",
+       "was": "fixed-label",
+       "very": "fixed-label",
+       "high": "fixed-label"
+      }
+     },
+     {
+      "s": "The paint is still wet.",
+      "a": "paint",
+      "no": {
+       "The": "fixed-label",
+       "is": "fixed-label",
+       "still": "fixed-label",
+       "wet": "fixed-label"
+      }
+     },
+     {
+      "s": "That walk was too long.",
+      "a": "walk",
+      "no": {
+       "That": "fixed-label",
+       "was": "fixed-label",
+       "too": "fixed-label",
+       "long": "fixed-label"
+      }
+     },
+     {
+      "s": "I had a strange dream.",
+      "a": "dream",
+      "no": {
+       "had": "fixed-label",
+       "a": "fixed-label",
+       "strange": "fixed-label"
+      }
+     },
+     {
+      "s": "They run to the river.",
+      "a": "river",
+      "no": {
+       "run": "fixed-label"
+      }
+     },
+     {
+      "s": "The frogs jump very high.",
+      "a": "frogs",
+      "no": {
+       "jump": "fixed-label"
+      }
+     },
+     {
+      "s": "We paint the fence together.",
+      "a": "fence",
+      "no": {
+       "paint": "fixed-label"
+      }
+     },
+     {
+      "s": "We walk slowly through the forest.",
+      "a": "forest",
+      "no": {
+       "walk": "fixed-label"
+      }
+     },
+     {
+      "s": "Cats often dream quietly.",
+      "a": "Cats",
+      "no": {
+       "dream": "fixed-label"
+      }
+     },
+     {
+      "s": "Her courage surprised me.",
+      "a": "courage",
+      "no": {
+       "surprised": "only-things-you-can-touch"
+      }
+     },
+     {
+      "s": "Honesty is very important.",
+      "a": "Honesty",
+      "no": {
+       "is": "only-things-you-can-touch",
+       "very": "only-things-you-can-touch",
+       "important": "only-things-you-can-touch"
+      }
+     },
+     {
+      "s": "The silence was strange.",
+      "a": "silence",
+      "no": {
+       "The": "only-things-you-can-touch",
+       "was": "only-things-you-can-touch",
+       "strange": "only-things-you-can-touch"
+      }
+     },
+     {
+      "s": "We talked about happiness.",
+      "a": "happiness",
+      "no": {
+       "talked": "only-things-you-can-touch",
+       "about": "only-things-you-can-touch"
+      }
+     },
+     {
+      "s": "My cousin is very brave.",
+      "a": "cousin",
+      "no": {
+       "brave": "describing-word-as-noun"
+      }
+     },
+     {
+      "s": "The tired dog slept well.",
+      "a": "dog",
+      "no": {
+       "tired": "describing-word-as-noun"
+      }
+     },
+     {
+      "s": "She was angry with the teacher.",
+      "a": "teacher",
+      "no": {
+       "angry": "describing-word-as-noun"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "needs-a-capital",
+   "can": "cap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "capital",
+    "groups": {
+     "own": "needs a capital",
+     "gen": "stays small"
+    },
+    "items": [
+     {
+      "t": "paris",
+      "g": "own",
+      "e": {
+       "gen": "own-name-left-small"
+      }
+     },
+     {
+      "t": "monday",
+      "g": "own",
+      "e": {
+       "gen": "own-name-left-small"
+      }
+     },
+     {
+      "t": "kenya",
+      "g": "own",
+      "e": {
+       "gen": "own-name-left-small"
+      }
+     },
+     {
+      "t": "january",
+      "g": "own",
+      "e": {
+       "gen": "own-name-left-small"
+      }
+     },
+     {
+      "t": "maria",
+      "g": "own",
+      "e": {
+       "gen": "own-name-left-small"
+      }
+     },
+     {
+      "t": "mexico",
+      "g": "own",
+      "e": {
+       "gen": "own-name-left-small"
+      }
+     },
+     {
+      "t": "friday",
+      "g": "own",
+      "e": {
+       "gen": "own-name-left-small"
+      }
+     },
+     {
+      "t": "japan",
+      "g": "own",
+      "e": {
+       "gen": "own-name-left-small"
+      }
+     },
+     {
+      "t": "amir",
+      "g": "own",
+      "e": {
+       "gen": "own-name-left-small"
+      }
+     },
+     {
+      "t": "city",
+      "g": "gen",
+      "e": {
+       "own": "seasons-and-kinds"
+      }
+     },
+     {
+      "t": "week",
+      "g": "gen",
+      "e": {
+       "own": "seasons-and-kinds"
+      }
+     },
+     {
+      "t": "country",
+      "g": "gen",
+      "e": {
+       "own": "seasons-and-kinds"
+      }
+     },
+     {
+      "t": "winter",
+      "g": "gen",
+      "e": {
+       "own": "seasons-and-kinds"
+      }
+     },
+     {
+      "t": "teacher",
+      "g": "gen",
+      "e": {
+       "own": "seasons-and-kinds"
+      }
+     },
+     {
+      "t": "river",
+      "g": "gen",
+      "e": {
+       "own": "seasons-and-kinds"
+      }
+     },
+     {
+      "t": "girl",
+      "g": "gen",
+      "e": {
+       "own": "seasons-and-kinds"
+      }
+     },
+     {
+      "t": "mountain",
+      "g": "gen",
+      "e": {
+       "own": "seasons-and-kinds"
+      }
+     },
+     {
+      "t": "holiday",
+      "g": "gen",
+      "e": {
+       "own": "seasons-and-kinds"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-one-fits",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w1": "happy",
+      "w2": "happiness"
+     },
+     {
+      "w1": "friendly",
+      "w2": "friendship"
+     },
+     {
+      "w1": "angry",
+      "w2": "anger"
+     },
+     {
+      "w1": "brave",
+      "w2": "bravery"
+     },
+     {
+      "w1": "grow",
+      "w2": "growth"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: We talked about ... | write two words beside it: {w1} and {w2}",
+   "ask": "ask: which one fits at the end? | answer: {w2} | say: that is a test for nouns | child tests three words found in a book | then ask: does my or the fit in front of it too? | two tests are better than one",
+   "watch": [
+    {
+     "see": "uses the sentence to decide",
+     "means": "may be able to test a word without knowing the rule",
+     "next": "find a noun for something nobody can see"
+    },
+    {
+     "see": "says both sound fine",
+     "means": "the sentence may be new in this language; the ear is still learning",
+     "next": "say more: we talked about the weather, about school. then try again"
+    },
+    {
+     "see": "chooses by the meaning",
+     "means": "both words are about the same thing, so the meaning does not settle it",
+     "next": "read both sentences aloud, slowly"
+    },
+    {
+     "see": "puts in a word such as swimming, and it fits",
+     "means": "right: swimming can name something too",
+     "next": "say so; words with -ing often do both jobs"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "you-cannot-touch-it",
+   "can": "touch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "birthday",
+      "ex": "My birthday is in May."
+     },
+     {
+      "w": "idea",
+      "ex": "She had a good idea."
+     },
+     {
+      "w": "Monday",
+      "ex": "Monday was wet."
+     },
+     {
+      "w": "hunger",
+      "ex": "Hunger woke the bear."
+     },
+     {
+      "w": "game",
+      "ex": "The game was too long."
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: somebody told me: a noun is a thing you can touch. nobody can touch this, so it is not a noun: {w}",
+   "ask": "ask: are they right? what would you say to them? | answer: it is a noun; it names something | an example: {ex} | ask: how can you show it? | ways to show it: put the, my or this in front, or use it in: we talked about ... | then child finds two more nouns nobody can touch",
+   "watch": [
+    {
+     "see": "gives a reason: it names something, or a test works",
+     "means": "may have moved past the touch rule",
+     "next": "ask: is every word with the in front of it a noun? try: the old man"
+    },
+    {
+     "see": "says it is a noun and cannot say why",
+     "means": "may remember it",
+     "next": "put it in a sentence together: what is this sentence about?"
+    },
+    {
+     "see": "agrees with the mistake",
+     "means": "the touch rule is taught a lot, and it works for many nouns",
+     "next": "ask: what do we call it, then? it has a name"
+    },
+    {
+     "see": "says you can touch some of them, such as a birthday cake or a game box",
+     "means": "is thinking hard; the cake is not the birthday, and the box is not the playing",
+     "next": "ask: is the word a noun only when there is a box or a cake?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "talk-without-nouns",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "job": [
+      "how to brush teeth",
+      "how to put on a coat",
+      "how to pack a bag for a trip",
+      "how to cross a road safely"
+     ]
+    }
+   },
+   "materials": "what you need to act it out: indoors only, no real road",
+   "setup": "child explains {job} without a single noun | words such as it, this and there are allowed",
+   "ask": "you do exactly what you understand, and nothing more | when child says a noun, ring a pretend bell | after a minute allow nouns again | ask: which nouns did you miss most? why?",
+   "watch": [
+    {
+     "see": "gets stuck and laughs, then names the missing nouns",
+     "means": "may notice what nouns do in a sentence",
+     "next": "swap: you explain, child rings"
+    },
+    {
+     "see": "uses thing or stuff",
+     "means": "those are nouns too, very general ones",
+     "next": "ring kindly; try it or this"
+    },
+    {
+     "see": "uses nouns without noticing",
+     "means": "it is hard to hear your own words",
+     "next": "you talk, child catches yours"
+    },
+    {
+     "see": "points and says it, this, there",
+     "means": "that is allowed, and clever",
+     "next": "ask: would this work on the phone?"
+    }
+   ],
+   "safety": "act indoors on a clear floor; practice crossing only as pretend"
+  }
+ ],
+ "left_out": {
+  "names for more kinds of noun": "a later topic: nouns-classification-concrete-abstract",
+  "the capital letters of titles, such as Aunt or Doctor": "they change with use, so not in a game"
+ },
+ "sources": [
+  "https://readinguniverse.org/skill-explainer/language-structures/grammar-skill-explainer/explicitly-teach-nouns",
+  "https://en.wikipedia.org/wiki/Part_of_speech"
+ ],
+ "lines": {
+  "noun": "one word in this sentence is a noun. tap it",
+  "noun.why": "the noun names somebody or something: a person, an animal, a place, a thing, an event, a feeling or an idea; a run or a jump can be an event, and then it is a noun",
+  "capital": "this word is written small here. does it need a capital letter, even in the middle of a sentence?",
+  "capital.own": "it is the special name of one person or place, or the name of a day or a month",
+  "capital.gen": "it is a word for any one of its kind, not a special name; seasons stay small too"
+ }
+}

@@ -19,10 +19,20 @@ status: validated
 # Measuring Weight of Objects
 
 ## Core Idea
-Weight can be measured in ounces, pounds, grams, or kilograms. Using a balance scale or digital scale, students weigh objects and compare. Approximations are sufficient at this stage (e.g., a book weighs about 2 pounds).
+Weight tells you how heavy a thing is. You measure light things in grams or ounces. You measure heavier things in kilograms or pounds. A balance shows which of two things is heavier. A scale shows you a number. Always write that number with its unit, such as 2 pounds for a book. Without the unit, nobody knows how heavy the thing is, and you may not know either when you look later.
 
 ## How It's Best Learned
-Give the learner a pan balance and a set of gram weights. They balance small objects, such as a crayon or an eraser, by adding weights until the pans are level, and record the total. Then they weigh the same objects on a digital scale in grams to check, and switch the display to ounces to see the number change while the object stays the same.
+1. Ask a grown-up for a clothes hanger and two cloth or paper bags alike, with handles, not plastic. Hang one at each end. Keep bags from faces, and feet out from under.
+2. Put one thing in each bag. The heavier side goes down. Use nothing heavy or breakable.
+3. Order three things from light to heavy, two at a time.
+4. On a kitchen scale, read the unit: g, kg, oz or lb. Guess, then weigh.
+5. A grown-up keeps the button battery door closed. If somebody has swallowed a battery, or may have, tell a grown-up at once: emergency room, no waiting.
+6. If the scale has lines, find what one is worth. 0 to 200 g in four steps is 50 g each.
+7. Too light for the scale? Weigh 20 sheets of paper, then divide by 20.
+
+Small things, such as coins or dry rice, are a choking risk for a child under 3 or one who mouths things. If a coin is swallowed, or may have been, tell a grown-up at once: call a doctor, even if the person seems fine. If it could have been a button battery: emergency room at once. Trouble breathing, or cannot cough or talk: call 911 at once.
+
+If you are stuck, hold one thing in each hand. Which arm wants to go down?
 
 ## Common Misconceptions
 - On a balance scale, the higher side holds the heavier object. (The heavier side sinks lower. The pans are level when both sides weigh the same.)
@@ -37,43 +47,53 @@ Give the learner a pan balance and a set of gram weights. They balance small obj
   options:
     - "Dogs cannot be weighed on a scale"
     - "The number 30 is too small for any animal"
-    - "Grams are for very small objects — a large dog should be measured in kilograms (a large dog weighs roughly 30 kg, not 30 g)"
-    - "Nothing — grams and kilograms are interchangeable"
+    - "Grams are too small; it should be 30 kilograms"
+    - "Nothing is wrong, since grams and kilograms mean the same"
   answer: 2
-  explanation: "A gram is an extremely small unit — a paperclip weighs about 1 gram. A large dog weighing 30 grams would weigh about as much as 30 paper clips. The appropriate unit is kilograms: a large dog might weigh 25–40 kg. Choosing the wrong unit makes a measurement meaningless even if the number is accurate. This is why the first judgment before measuring is: which unit is appropriate for this object's size?"
+  explanation: "A paper clip weighs about 1 gram, so 30 grams is as light as 30 paper clips. A large dog can weigh about 30 kilograms. The number was right, but the unit was wrong."
 
 - question: "Which unit is most appropriate for measuring the weight of a single grape?"
   type: multiple-choice
   options:
     - "Kilograms — it's a food item"
     - "Pounds — to stay in the customary system"
-    - "Grams — a grape is a small object and grams measure small masses"
-    - "Ounces — only metric units work for tiny objects"
+    - "Grams, because a grape is very light"
+    - "Ounces — a grape weighs about 10 ounces"
   answer: 2
-  explanation: "A grape weighs approximately 5–10 grams — so grams is the appropriate metric unit. Kilograms are for much heavier objects (a large textbook ≈ 1 kg). Ounces are a customary unit (not metric), and while a grape could be measured in ounces (it's about 0.2–0.4 oz), grams is the more precise fit for an object this small. The skill here is matching the unit to the scale of the object."
+  explanation: "A grape weighs about 5 to 10 grams, as much as one or two nickels. A kilogram is as heavy as a thick book. 10 ounces is more than half a pound, far too much for a grape."
 
 - question: "A gram is a smaller unit than a kilogram — for example, a paperclip weighs about 1 gram, while a large textbook weighs about 1 kilogram."
   type: true-false
   answer: true
-  explanation: "There are 1,000 grams in a kilogram, so a kilogram is 1,000 times heavier than a gram. The reference examples in this topic (paperclip ≈ 1 g, textbook ≈ 1 kg) are the standard anchor objects for developing unit intuition. Building these reference points — a few representative objects for each unit — is what allows you to judge whether a measurement is reasonable."
+  explanation: "1 kilogram is 1,000 grams. So a thick book is as heavy as about 1,000 paper clips."
 
 - question: "You can always use any weight unit for any object, as long as you write the correct number — the unit itself doesn't matter."
   type: true-false
   answer: false
-  explanation: "The unit matters because it determines whether the number is meaningful. Saying a baby weighs '3,628 grams' is technically accurate but impractical and harder to interpret than '8 pounds.' More importantly, using the wrong unit produces absurd numbers that signal a mistake — recording a bicycle as '5 grams' immediately reveals an error. Choosing the right unit is part of the measurement skill, not just a stylistic choice."
+  explanation: "The number alone tells you nothing. 5 grams is a nickel, but 5 kilograms can be a cat. A bicycle of 15 kilograms, written as 15 grams, would be as light as three nickels."
 
 - question: "Why is estimating the weight of an object before measuring it a valuable practice, rather than just reading the scale directly?"
   type: short-answer
-  answer: "Estimating before measuring forces you to connect units to real physical experience — you must decide which unit fits and roughly how much the object weighs. This builds a mental reference library (intuition about what various weights feel like) that helps you judge whether a scale reading is reasonable or clearly wrong. Without estimation habits, a wrong scale reading (misread units, scale malfunction) goes undetected."
-  explanation: "The estimation habit develops calibration — an internal sense of magnitude. Once you know a pencil feels like about 10 grams, you will immediately notice if a scale reads '10 kilograms' for a pencil. This reasonableness-checking is essential for catching errors, and it becomes foundational when you work with unit conversions, where an unconverted number in the wrong unit can look plausible without careful attention."
+  answer: "You think first: is it more like a paper clip, about 1 gram, or a thick book, about 1 kilogram? Then you notice when the scale shows another unit, or did not start at 0. Each guess and check makes your next guess better."
+  explanation: "A small apple is about 100 grams. If somebody writes 100 kilograms for an apple, you see that the unit is wrong. That is more than most grown-ups weigh."
 ```
 
 ## Explainer
 
-You've already been introduced to the idea of measuring weight. Now the focus is on actually weighing things, reading the result in appropriate units, and developing a physical feel for how heavy different objects are. The goal isn't just to get a number — it's to connect numbers to real-world quantities you can hold in your hands.
+Here are the units. 1 kilogram is 1,000 grams. 1 pound is 16 ounces. A kilogram is a little more than 2 pounds.
 
-Weight is measured in different units depending on the size of the object. In the **customary system**: **ounces (oz)** for small objects (a slice of bread is about 1 oz) and **pounds (lb)** for heavier ones (a full backpack might weigh 10 lb). In the **metric system**: **grams (g)** for small objects (a paperclip is about 1 g) and **kilograms (kg)** for heavier ones (a large textbook is about 1 kg). These four units form two pairs — small/large for each system — and knowing which unit fits an object is the first judgment a measurer must make before even picking up the scale.
+It helps to know some weights. A paper clip is about 1 gram. A nickel is 5 grams. A small apple is about 100 grams. A slice of bread is about 1 ounce. A thick textbook is about 1 kilogram.
 
-Two tools measure weight. A **balance scale** compares two objects by seeing which side tips down — the heavier side sinks. Place known weights on one side and the object on the other; when the scale balances, you've found the object's weight. A **digital scale** gives a direct numerical readout. In both cases, reading the result correctly means checking which units the scale is displaying before you record anything.
+To compare two weights, use one unit. Half a kilogram is 500 grams. So it is more than 450 grams.
 
-The most valuable habit at this stage is **estimating before you measure**. Before placing an object on the scale, guess: is this closer to an ounce or a pound? A gram or a kilogram? Estimation forces you to connect units to your physical experience rather than treating them as interchangeable labels. Over time, you build a mental reference library — a pencil is about 10 g, a bag of sugar is about 2 kg, a shoe is about 10 oz — and each new measurement gets compared against that library. This intuition about magnitude becomes essential when you later work with unit conversions, because you'll need to judge whether a converted answer is reasonable or clearly off.
+On a balance, the heavier side goes down. When it is level, both sides weigh the same. If there are several weights on one side, add them.
+
+Sometimes a small weight lies beside the thing you are weighing. Then take the same weight off both sides. Say an apple and 10 grams balance 100 grams. The apple weighs 90 grams.
+
+On a digital scale, read the number and the unit.
+
+On a scale with lines, share out the end number over the steps. Say the scale goes from 0 to 800 grams in four steps. Each line is worth 200 grams.
+
+Size does not tell you the weight. A big block of foam is lighter than a small stone.
+
+Guess first, then weigh. Ask yourself: is this thing nearer to a paper clip or to a thick book? After you see the number, you will guess better next time.

@@ -1,0 +1,17 @@
+{
+ "id": "singing-along",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Singing by yourself in silence\", \"Joining in with a song that someone sings or plays\", \"Not singing at all\", \"Singing a completely different song\"]",
+   "new": "  options: [\"Singing by yourself in silence\", \"Joining in with a song that someone sings or plays\", \"Not singing at all\", \"Singing a completely different song from everyone\"]",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"It makes the song stop\", \"It helps you learn the song and have fun at the same time\", \"It makes the song quieter\", \"There is nothing good about it\"]",
+   "new": "  options: [\"It makes the song stop\", \"It helps you learn the song and have fun\", \"It makes the song quieter\", \"There is nothing good about it at all\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

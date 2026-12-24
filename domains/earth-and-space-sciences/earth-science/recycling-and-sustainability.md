@@ -25,51 +25,62 @@ status: validated
 # Recycling and Sustainability
 
 ## Core Idea
-Sustainability means using resources in ways that meet current needs without compromising the ability of future generations to meet theirs. The core strategies are reduce (use less), reuse (use again), and recycle (convert waste into new materials). Recycling conserves nonrenewable resources (recycling aluminum uses 95% less energy than mining new ore), reduces landfill waste, and decreases pollution. However, recycling alone is not sufficient — reducing consumption and reusing materials are even more effective. Sustainability connects earth science to everyday decisions about energy, materials, and the environment.
+**Sustainable** means: use things so that enough is left for the people after us. There are three Rs, best first. **Reduce**: use less. **Reuse**: use the same thing again. **Recycle**: turn old things into something new. Recycling saves metal, trees and energy. A can from old cans takes about 95 percent less energy. But recycling takes trucks and energy, and not everything can be recycled. So using less comes first.
 
 ## How It's Best Learned
-Conduct a classroom waste audit — sort one day's trash into recyclable, compostable, and landfill categories. Calculate the weight and volume of each. Visit a recycling facility if possible. Compare the energy needed to produce a product from raw materials versus recycled materials (aluminum is the most dramatic example). Discuss the lifecycle of a product — from resource extraction through manufacturing, use, and disposal — to understand why "reduce" is more powerful than "recycle."
+1. For one day put clean, dry, empty wrapping in a box. In the evening sort it: could we have done without it, can we use it again, can it only go in the bin?
+2. Look up with a grown-up what your town takes and make a sign for the bin. The rules differ from town to town.
+3. Choose one thing and find an idea for each R.
+4. Tell the life of a can: from the ground, to the shop, to you, and what then?
+
+Stuck on reuse or recycle? Ask: is it still the same thing?
+
+**Safety.** Do not dig in trash cans; clean wrapping only. Broken glass, cans with sharp edges, needles: do not touch them; a grown-up clears them away. Batteries: never in the trash or the recycling bin, never crushed or opened: some can catch fire; a grown-up tapes the ends and takes them to a battery drop-off. A swollen, hot or leaking one: do not touch it, call a grown-up. A button battery swallowed, or maybe swallowed: emergency room at once, do not wait for signs; National Battery Ingestion Hotline 1-800-498-8666. Plastic bags: danger of choking for small children; not over a head; put them away.
 
 ## Common Misconceptions
-- Recycling solves all waste problems. Recycling is important but has limitations — not all materials can be recycled efficiently, contamination reduces recyclability, and the process itself uses energy. Reducing consumption is more effective.
-- Plastic recycling is just as effective as metal or glass recycling. Most plastics can only be recycled once or twice before degrading (downcycling), while metals and glass can be recycled indefinitely without quality loss.
-- Individual actions do not matter because industry creates most pollution. While industrial emissions are large, individual choices (energy use, transportation, consumption patterns) collectively drive demand and represent a significant share of total impact. Both individual and systemic changes are needed.
+- Recycling solves everything. (It helps, but it takes energy, and not everything can be recycled. Using less comes first.)
+- Plastic recycles as well as metal or glass. (Metal and glass can be melted again and again. Most plastic gets worse each time and becomes something else.)
+- What one person does makes no difference. (Small things done by many add up, and towns, shops and factories must do their share too.)
 
 ## Questions
 
 ```yaml
-- question: "Why is 'reduce' considered more effective than 'recycle' for protecting the environment?"
+- question: "Why does \"reduce\" come before \"recycle\"?"
   type: multiple-choice
   options:
-    - "Because recycling is too expensive"
-    - "Because reducing means using less in the first place — no resource extraction, no manufacturing energy, no waste to manage. Recycling still uses energy and resources."
-    - "Because recycling does not actually work"
-    - "Because reducing is easier than recycling"
+    - "Recycling is only something big towns can do"
+    - "What is never made needs no stuff and no energy"
+    - "Recycled things are always of bad quality"
+    - "Reducing is the newest of the three"
   answer: 1
-  explanation: "The three R's are in order of effectiveness: reduce, reuse, recycle. Reducing consumption prevents the entire chain of environmental impacts — no mining, no manufacturing, no transportation, no waste. Reusing extends the life of products that already exist. Recycling is valuable but still requires energy for collection, processing, and remanufacturing. A product that is never made has zero environmental footprint."
+  explanation: "Recycling is good, but trucks, washing and melting take energy. If a thing is not needed in the first place, nothing has to be dug up, made, carried or thrown away. The order is reduce, reuse, recycle."
 
-- question: "Recycling one aluminum can saves enough energy to run a TV for about 3 hours. Why does recycling aluminum save so much energy?"
+- question: "Why does it save so much energy to make a can from old cans?"
   type: short-answer
-  answer: "Producing aluminum from raw ore (bauxite) requires enormous amounts of electricity for the smelting process — it is one of the most energy-intensive materials to produce. Recycling aluminum simply involves melting it down and reshaping it, which uses about 95% less energy than making it from ore. The aluminum itself is not degraded by recycling and can be recycled indefinitely."
-  explanation: "Aluminum is the poster child for recycling because the energy savings are so dramatic. Steel recycling saves about 60-75% of the energy. Glass recycling saves about 30%. Plastic recycling saves less energy and the material degrades with each cycle. Understanding these differences helps prioritize which materials to focus recycling efforts on."
+  answer: "To get aluminum out of rock takes a huge amount of electricity. Old cans only have to be cleaned, melted and rolled. That takes about 95 percent less energy."
+  explanation: "The metal stays as good as new and can be melted again and again. So an empty, rinsed can is one of the best things to recycle."
 
 - question: "All materials can be recycled an unlimited number of times without any loss in quality."
   type: true-false
   answer: false
-  explanation: "Metals (aluminum, steel) and glass can be recycled indefinitely without quality loss — the material properties are preserved through melting and reforming. However, most plastics degrade with each recycling cycle (the polymer chains shorten), so they can typically only be recycled once or twice before the material is too degraded for further use. Paper fibers also shorten with recycling, limiting it to about 5-7 cycles."
+  explanation: "Metal and glass can be melted again and again. Paper fibers get shorter each time, so paper lasts only some rounds. Plastic gets worse and often becomes something else, such as carpet."
 ```
 
 ## Explainer
-You have learned that Earth's resources are finite — fossil fuels will not last forever, minerals exist in fixed deposits, and even soil and water can be depleted. **Sustainability** is the idea that we should use these resources wisely enough that future generations inherit a planet that can still support them.
+Some things in the ground do not grow back, such as oil and metal ore. Forests, soil and water need time. **Sustainable** means using them so that enough is left for the people after us.
 
-The simplest framework for sustainable living is the **three R's**: **reduce, reuse, recycle** — and the order matters, because it ranks them from most to least effective.
+There are three Rs. Here they are, best first.
 
-**Reduce** means using less in the first place. A product never made requires no mining, no factory energy, no transportation fuel, and creates no waste. Turning off lights, driving less, buying less packaging, and choosing durable goods over disposable ones all reduce resource consumption at the source. This is by far the most powerful of the three R's because it eliminates environmental impact entirely rather than managing it after the fact.
+**Reduce** means use less. Turn off lights. Buy only what you need. A thing that was never made needs no stuff, no energy and no bin.
 
-**Reuse** means finding new uses for products instead of discarding them. A glass jar becomes storage. Old clothing becomes rags. Furniture is donated rather than landfilled. Reuse extends the useful life of materials that have already been extracted, manufactured, and transported — getting more value from each unit of resource consumed.
+**Reuse** means use the same thing again. Fill a bottle, mend, borrow, swap or hand down.
 
-**Recycle** means converting waste materials back into raw materials for new products. This is valuable — especially for materials where the energy savings are dramatic. Recycling **aluminum** uses about **95% less energy** than producing it from raw ore, because extracting aluminum from bauxite requires enormous amounts of electricity for smelting. Recycled aluminum is identical in quality to virgin aluminum and can be recycled endlessly. **Steel** recycling saves 60-75% of the energy. **Glass** can also be recycled indefinitely.
+**Recycle** means the old thing becomes new stuff. Cans are melted and paper is mashed. This helps, but trucks and factories need energy.
 
-**Plastic** recycling is more complicated and less effective. Most plastics can only be recycled once or twice because the polymer chains degrade with each cycle — a process called **downcycling**. A plastic bottle might be recycled into a lower-grade product like carpet fiber, but that fiber cannot be recycled again. This is a fundamental limitation of plastic recycling that many people do not realize. Of all the plastic ever produced in human history, only about 9% has been recycled. Most has ended up in landfills or the environment.
+A can made from old cans takes about 95 percent less energy than one made from rock. The metal is **aluminum**. Metal and glass can be melted again and again. Paper fibers get shorter each time. Plastic is harder. There are many kinds, and it often becomes something else, such as carpet. The number in the arrows only tells the kind of plastic. It does not promise that your town takes it.
 
-Sustainability is where earth science meets everyday life. Every choice about what to buy, how to get around, what to eat, and how to manage waste is connected to the planet's finite resources and the health of its atmosphere, water, and soil. Understanding the earth science behind these issues — where resources come from, how long they take to form, what happens when we extract and use them — turns abstract environmental concerns into concrete, actionable understanding.
+Each town has its own rules, so look them up. Put things in empty and rinsed, and loose, not in plastic bags. A grown-up rinses the cans, because their edges can be sharp.
+
+Never put batteries, or things with a battery inside, in the bin or the trash. They can start a fire when crushed. Give them to a grown-up, who tapes the ends and takes them to a drop-off. A swollen, hot or leaking one: do not touch it, call a grown-up. Do not touch broken glass. Call a grown-up.
+
+One family cannot fix it all. Towns, shops and factories must do their share. Still, small things done by many people add up.

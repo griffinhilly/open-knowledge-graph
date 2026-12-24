@@ -1,0 +1,598 @@
+{
+ "topic": "earths-layers",
+ "understand": {
+  "order": "from outside in: crust, mantle, liquid outer core, solid inner core",
+  "mantle": "the mantle is solid rock that creeps very slowly; it is not a sea of lava",
+  "thin": "the crust is very thin beside the rest",
+  "know": "nobody has been there; earthquake waves show what is inside"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "puts facts in the right layer"
+  },
+  "down": {
+   "claim": "recognize",
+   "does": "puts places in order from the ground to the center"
+  },
+  "know": {
+   "claim": "explain",
+   "does": "reasons about layers nobody has seen"
+  },
+  "strip": {
+   "claim": "produce",
+   "does": "draws the layers to scale"
+  },
+  "box": {
+   "claim": "explain",
+   "does": "finds out about something hidden without looking"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "puts a wrong idea about the inside of the Earth right"
+  }
+ },
+ "errors": {
+  "mantle-is-lava": {
+   "looks": "takes the mantle for liquid",
+   "suggests": "lava comes from below, so it seems that all is liquid there",
+   "next": "ask: could a layer of runny lava carry the land for a billion years?"
+  },
+  "mixes-the-two-cores": {
+   "looks": "swaps the outer and the inner core",
+   "suggests": "both are hot metal",
+   "next": "inner core: the most pressure, squeezed solid; outer core: liquid"
+  },
+  "crust-is-thick": {
+   "looks": "thinks the crust is much thicker, or that we have been far inside",
+   "suggests": "all we ever see is crust",
+   "next": "look at the paper strip: where does the deepest hole end?"
+  },
+  "hotter-means-liquid": {
+   "looks": "thinks the hottest layer must be liquid",
+   "suggests": "at home warm things melt",
+   "next": "ask: what else is strongest at the center besides the heat?"
+  },
+  "mixes-the-layers": {
+   "looks": "puts it in another layer",
+   "suggests": "four names are a lot",
+   "next": "say them from outside in, with a finger moving down"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the three steps in backward order",
+   "suggests": "may have started from the end, or read the task the other way",
+   "next": "ask: which of these comes before the others? put a finger on it"
+  },
+  "swaps-two-steps": {
+   "looks": "two of the three steps have changed places",
+   "suggests": "may not be sure of this part yet, or tapped too fast",
+   "next": "tell the whole line in your own words, then place these three"
+  }
+ },
+ "lines": {
+  "which-layer": "which layer of the Earth is this?",
+  "which-layer.crust": "the crust: the thin, cool, rocky outside on which we live",
+  "which-layer.mantle": "the mantle: the thickest layer, hot solid rock that creeps very slowly",
+  "which-layer.outer": "the outer core: liquid iron and nickel",
+  "which-layer.inner": "the inner core: a solid ball of metal at the center",
+  "which-layer.r4": "the hole is about 12 kilometers deep, and there the crust is about three times as thick",
+  "which-layer.r8": "it is solid and still moves, about as fast as fingernails grow",
+  "which-layer.r14": "the flow of liquid iron makes the Earth's magnetic field",
+  "which-layer.r19": "it is hot enough to melt, but the pressure keeps it solid",
+  "which-layer.r21": "the heat would melt it; the huge pressure does not let it",
+  "ground-to-center": "you travel straight down from the grass. put these in order",
+  "ground-to-center.why": "from the ground: cellar, mine and drill hole are all in the crust; below come mantle, liquid outer core and solid inner core",
+  "layers-why.waves": "what does that tell?",
+  "layers-why.waves.why": "the waves are stopped by the liquid outer core",
+  "layers-why.lava": "what does that show about the mantle?",
+  "layers-why.lava.why": "most of the mantle is solid; only small parts of it melt, mostly near the top",
+  "layers-why.hole": "how far did they get?",
+  "layers-why.hole.why": "12 of 6,371 is only about 2 steps out of 1,000",
+  "layers-why.hot": "how can the hotter one be solid?",
+  "layers-why.hot.why": "great pressure keeps the metal from melting",
+  "layers-why.pitch": "which layer behaves a bit like that?",
+  "layers-why.pitch.why": "the mantle is solid when you hit it, and it creeps when you wait millions of years",
+  "layers-why.ball": "what fits best?",
+  "layers-why.ball.why": "under land the crust is about 6 thousandths of the way to the center, less than a millimeter on the ball; under the sea it is thinner still",
+  "layers-why.mine": "what does it show?",
+  "layers-why.mine.why": "the mine is about 4 kilometers deep, still in the crust",
+  "layers-why.hollow": "what speaks against it?",
+  "layers-why.hollow.why": "weight and earthquake waves both show that it is packed full"
+ },
+ "tasks": [
+  {
+   "id": "which-layer",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "which-layer",
+    "groups": {
+     "crust": "crust",
+     "mantle": "mantle",
+     "outer": "outer core",
+     "inner": "inner core"
+    },
+    "items": [
+     {
+      "t": "We live on it.",
+      "g": "crust",
+      "e": {
+       "mantle": "mixes-the-layers",
+       "outer": "mixes-the-layers",
+       "inner": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "Mountains, sea floor and all our mines are in it.",
+      "g": "crust",
+      "e": {
+       "mantle": "crust-is-thick",
+       "outer": "mixes-the-layers",
+       "inner": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "the thinnest layer of all",
+      "g": "crust",
+      "e": {
+       "mantle": "crust-is-thick",
+       "outer": "mixes-the-layers",
+       "inner": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "The deepest hole ever drilled ends in it.",
+      "g": "crust",
+      "e": {
+       "mantle": "crust-is-thick",
+       "outer": "mixes-the-layers",
+       "inner": "mixes-the-layers"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Fossils and coal are found in it.",
+      "g": "crust",
+      "e": {
+       "mantle": "mixes-the-layers",
+       "outer": "mixes-the-layers",
+       "inner": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "only about 5 to 10 kilometers thick under the oceans",
+      "g": "crust",
+      "e": {
+       "mantle": "crust-is-thick",
+       "outer": "mixes-the-layers",
+       "inner": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "the thickest layer",
+      "g": "mantle",
+      "e": {
+       "crust": "mixes-the-layers",
+       "outer": "mixes-the-layers",
+       "inner": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "solid rock that creeps a few centimeters a year",
+      "g": "mantle",
+      "e": {
+       "outer": "mantle-is-lava",
+       "crust": "mixes-the-layers",
+       "inner": "mixes-the-layers"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Most of the Earth, more than four fifths, is this.",
+      "g": "mantle",
+      "e": {
+       "crust": "crust-is-thick",
+       "outer": "mixes-the-layers",
+       "inner": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "It lies right under the crust.",
+      "g": "mantle",
+      "e": {
+       "crust": "mixes-the-layers",
+       "outer": "mixes-the-layers",
+       "inner": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "hot rock, 2,900 kilometers of it",
+      "g": "mantle",
+      "e": {
+       "outer": "mantle-is-lava",
+       "crust": "crust-is-thick",
+       "inner": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "It lies between the crust and the liquid metal.",
+      "g": "mantle",
+      "e": {
+       "outer": "mantle-is-lava",
+       "crust": "mixes-the-layers",
+       "inner": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "the only layer that is liquid all through",
+      "g": "outer",
+      "e": {
+       "mantle": "mantle-is-lava",
+       "crust": "mixes-the-layers",
+       "inner": "mixes-the-two-cores"
+      }
+     },
+     {
+      "t": "Its moving metal makes compass needles point north.",
+      "g": "outer",
+      "e": {
+       "mantle": "mantle-is-lava",
+       "crust": "mixes-the-layers",
+       "inner": "mixes-the-two-cores"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "melted iron and nickel",
+      "g": "outer",
+      "e": {
+       "mantle": "mantle-is-lava",
+       "crust": "mixes-the-layers",
+       "inner": "mixes-the-two-cores"
+      }
+     },
+     {
+      "t": "It lies just below the mantle.",
+      "g": "outer",
+      "e": {
+       "crust": "mixes-the-layers",
+       "mantle": "mixes-the-layers",
+       "inner": "mixes-the-two-cores"
+      }
+     },
+     {
+      "t": "It flows round a solid ball of metal.",
+      "g": "outer",
+      "e": {
+       "crust": "mixes-the-layers",
+       "mantle": "mixes-the-layers",
+       "inner": "mixes-the-two-cores"
+      }
+     },
+     {
+      "t": "the center of the Earth",
+      "g": "inner",
+      "e": {
+       "crust": "mixes-the-layers",
+       "mantle": "mixes-the-layers",
+       "outer": "mixes-the-two-cores"
+      }
+     },
+     {
+      "t": "metal squeezed so hard that it stays solid",
+      "g": "inner",
+      "e": {
+       "outer": "hotter-means-liquid",
+       "mantle": "mixes-the-layers",
+       "crust": "mixes-the-layers"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "a ball about 2,400 kilometers wide",
+      "g": "inner",
+      "e": {
+       "crust": "mixes-the-layers",
+       "mantle": "mixes-the-layers",
+       "outer": "mixes-the-two-cores"
+      }
+     },
+     {
+      "t": "about as hot as the face of the sun, and solid",
+      "g": "inner",
+      "e": {
+       "outer": "hotter-means-liquid",
+       "mantle": "mixes-the-layers",
+       "crust": "mixes-the-layers"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Everything else is wrapped around it.",
+      "g": "inner",
+      "e": {
+       "crust": "mixes-the-layers",
+       "mantle": "mixes-the-layers",
+       "outer": "mixes-the-two-cores"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "on-the-way-down",
+   "can": "down",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "ground-to-center",
+      "steps": [
+       "the cellar of a house",
+       "the bottom of a deep gold mine",
+       "the end of the deepest drill hole",
+       "the middle of the mantle",
+       "the liquid outer core",
+       "the solid inner core"
+      ]
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "how-can-we-know",
+   "can": "know",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "layers-why",
+    "items": [
+     {
+      "id": "waves",
+      "show": "Some earthquake waves cannot pass through liquids. They never come out on the far side of the core.",
+      "a": "Part of the core is liquid.",
+      "no": {
+       "The mantle above it is runny lava.": "mantle-is-lava",
+       "Thick crust has stopped them.": "crust-is-thick"
+      }
+     },
+     {
+      "id": "lava",
+      "show": "Lava flows out of a volcano.",
+      "a": "Some rock melts, in small parts.",
+      "no": {
+       "All of the mantle is runny lava.": "mantle-is-lava",
+       "The core is leaking to the top.": "mixes-the-layers"
+      }
+     },
+     {
+      "id": "hole",
+      "show": "People drilled 12 kilometers down. To the center it is 6,371 kilometers.",
+      "a": "Not even through the crust",
+      "no": {
+       "About halfway to the core": "crust-is-thick",
+       "Into the liquid metal": "crust-is-thick"
+      }
+     },
+     {
+      "id": "hot",
+      "show": "The inner core is hotter than the outer core. It is solid, and the outer core is liquid.",
+      "a": "It is squeezed much harder.",
+      "no": {
+       "It is made of rock and not metal.": "mixes-the-two-cores",
+       "It has cooled down by now.": "hotter-means-liquid"
+      }
+     },
+     {
+      "id": "pitch",
+      "show": "Pitch looks like hard black stone. In a funnel it drips once in about ten years.",
+      "a": "The mantle",
+      "no": {
+       "The crust": "mixes-the-layers",
+       "The outer core": "mantle-is-lava"
+      }
+     },
+     {
+      "id": "ball",
+      "show": "A model Earth is as big as a basketball. How thick should its crust be?",
+      "a": "About as thin as cardboard",
+      "no": {
+       "About as thick as a thumb": "crust-is-thick",
+       "About a third of the ball": "crust-is-thick"
+      }
+     },
+     {
+      "id": "mine",
+      "show": "In a deep gold mine the rock is so hot that air must be cooled for the workers.",
+      "a": "It gets hotter as you go down.",
+      "no": {
+       "The mine has reached the core.": "crust-is-thick",
+       "Gold gives off heat by itself.": "mixes-the-layers"
+      }
+     },
+     {
+      "id": "hollow",
+      "show": "A book tells of people who live in a hollow Earth.",
+      "a": "Earth is too heavy, and waves pass through.",
+      "no": {
+       "The crust is too hard to dig through.": "crust-is-thick",
+       "It is full of runny lava instead.": "mantle-is-lava"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "strip-to-the-center",
+   "can": "strip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "scale": "1 centimeter for 100 kilometers",
+      "marks": "crust: the first 3 to 4 millimeters; end of the mantle: 29 centimeters; end of the outer core: 51 and a half centimeters; center: nearly 64 centimeters",
+      "tiny": "the deepest hole is about 1 millimeter"
+     },
+     {
+      "scale": "1 millimeter for 20 kilometers",
+      "marks": "crust: the first 2 millimeters; end of the mantle: 14 and a half centimeters; end of the outer core: nearly 26 centimeters; center: nearly 32 centimeters",
+      "tiny": "the deepest hole is a little more than half a millimeter: a thin pencil line"
+     }
+    ]
+   },
+   "materials": "a strip of paper 65 centimeters long, taped together if needed | ruler | pencil and colors",
+   "setup": "write ground at one end | use {scale}",
+   "ask": "ask before: how thick will the crust be? make a light mark for your bet, also for the end of the mantle and of the liquid core | then measure from the ground end: {marks} | color them | ask: what surprises you? | ask: how far down have people drilled? | {tiny} | ask: which layers can we only know from waves and rocks?",
+   "watch": [
+    {
+     "see": "sees that all we know by eye is a thin line",
+     "means": "has a feeling for the true size",
+     "next": "ask: what do most drawings in books get wrong?"
+    },
+    {
+     "see": "makes the crust thick so that it can be seen",
+     "means": "most books do it too",
+     "next": "draw a magnifying-glass bubble beside it for the details"
+    },
+    {
+     "see": "mixes up the marks",
+     "means": "all are measured from the ground, not from the last mark",
+     "next": "lay the ruler at the ground end each time"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-is-in-the-box",
+   "can": "box",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "way": "tilt it slowly and listen",
+      "like": "waves of earthquakes travel through the Earth, and people listen on the other side"
+     },
+     {
+      "way": "feel its weight and where it is heaviest",
+      "like": "the Earth is heavier than a ball of plain rock would be, so there must be something heavy inside"
+     },
+     {
+      "way": "shake it gently, then compare with an empty box of the same kind",
+      "like": "scientists compare waves through known rocks with waves through the Earth"
+     }
+    ]
+   },
+   "materials": "two small boxes of the same kind that close well | secret things from the house: a ball, a wooden spoon, a sock, a bunch of keys | tape",
+   "setup": "you put one or two things into one box, tape it shut and keep the secret",
+   "ask": "say: this is the Earth, and nobody can open it | {way} | ask: what can you say for sure? what is a guess? | write both lists | ask: which test would you do next? | then say: {like} | open the box, or leave it closed and say: with the real Earth we never can",
+   "watch": [
+    {
+     "see": "keeps sure and guess apart",
+     "means": "thinks like the people who study the Earth",
+     "next": "swap: your child hides something for you"
+    },
+    {
+     "see": "wants to peek",
+     "means": "of course",
+     "next": "say: we will open it at the end; first one more test"
+    },
+    {
+     "see": "names one thing and stops",
+     "means": "a quick guess feels like knowing",
+     "next": "ask: what else would sound just the same?"
+    }
+   ],
+   "safety": "nothing sharp, breakable or alive in the box; no batteries or magnets | small things: choking risk for a child under 3 or one who mouths things; count them and put them away after"
+  },
+  {
+   "id": "mend-the-inside-idea",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "idea": "under the ground there is a sea of lava, and we float on it",
+      "ans": "no: the mantle is solid rock; it only creeps, a few centimeters a year; small parts melt and feed volcanoes",
+      "ask2": "what else is solid and still flows if you wait? (a glacier)"
+     },
+     {
+      "idea": "if you dig long enough in the garden, you come out on the other side",
+      "ans": "no: people never even got through the crust; it gets too hot, and the rock presses too hard",
+      "ask2": "where would you come out if you could? find it on a globe (from most places in North America: in the Indian Ocean)"
+     },
+     {
+      "idea": "the hotter a layer is, the more liquid it is",
+      "ans": "not always: the inner core is the hottest and solid, since it is squeezed so hard",
+      "ask2": "which two things decide if metal melts? (heat and pressure)"
+     },
+     {
+      "idea": "the layers are flat, one on top of the other like a cake",
+      "ans": "no: they lie round each other, like the parts of a peach, all the way round the Earth",
+      "ask2": "which layer is under your feet, and which under the feet of someone in Australia? (the same ones)"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read the sentence as if a friend had said it",
+   "ask": "say: a friend says: {idea} | ask: what would you answer? draw it if you like | answer: {ans} | then ask: {ask2}",
+   "watch": [
+    {
+     "see": "gives a reason and not only the right name",
+     "means": "understands the layers",
+     "next": "ask your child to think of a wrong idea for you to mend"
+    },
+    {
+     "see": "agrees with the friend",
+     "means": "films and books show it that way",
+     "next": "ask: how do we know? tell the story of the earthquake waves"
+    },
+    {
+     "see": "draws flat layers",
+     "means": "the ground looks flat to us",
+     "next": "draw a circle first, then ask where the center is"
+    }
+   ],
+   "safety": "no digging of deep holes: no deeper than the knees of the smallest person, no tunnels, fill them in: sand and soil can fall in and bury a person"
+  }
+ ],
+ "left_out": {
+  "how quakes happen and what to do": "covered by earthquakes-basics",
+  "boiled egg cut in half": "fine as a picture, but the shell is far too thick and all of it is soft; the paper strip shows the true sizes"
+ },
+ "sources": [
+  "https://education.nationalgeographic.org/resource/mantle/",
+  "https://education.nationalgeographic.org/resource/core/",
+  "https://serc.carleton.edu/NAGTWorkshops/intro/misconception_list.html",
+  "https://www.usgs.gov/faqs/how-fast-do-tectonic-plates-move",
+  "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole"
+ ]
+}

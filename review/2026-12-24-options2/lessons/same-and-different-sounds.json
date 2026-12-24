@@ -1,0 +1,17 @@
+{
+ "id": "same-and-different-sounds",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Ignoring all sounds\", \"Noticing whether sounds are alike or not alike\", \"Listening only to loud sounds\", \"Listening only to quiet sounds\"]",
+   "new": "  options: [\"Ignoring all sounds\", \"Noticing whether sounds are alike or not alike\", \"Listening only to loud sounds\", \"Listening only to sounds that are very quiet\"]",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"They sound exactly alike\", \"One is often high and quick, the other is often lower and louder\", \"You cannot hear either\", \"They are one sound with two names\"]",
+   "new": "  options: [\"They sound exactly alike every time\", \"A chirp is often high, a bark often lower\", \"You cannot hear either\", \"They are one sound with two names\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

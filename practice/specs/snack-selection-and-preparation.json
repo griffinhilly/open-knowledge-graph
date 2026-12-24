@@ -1,0 +1,538 @@
+{
+ "topic": "snack-selection-and-preparation",
+ "understand": {
+  "two": "two kinds together, such as fruit with something that has protein, often hold longer than one",
+  "near": "what is washed, cut and in sight gets eaten",
+  "guest": "a snack has to fit who eats it: age, allergies, teeth",
+  "cold": "cut fruit, dips, cheese and yogurt live in the cold",
+  "words": "no food is good or bad; some are for most days, some for now and then"
+ },
+ "can": {
+  "guest": {
+   "claim": "recognize",
+   "does": "tells which snacks can choke a small child"
+  },
+  "change": {
+   "claim": "transfer",
+   "does": "changes a snack so that a small child can eat it"
+  },
+  "pair": {
+   "claim": "produce",
+   "does": "makes a snack from two kinds of food"
+  },
+  "ready": {
+   "claim": "explain",
+   "does": "tests if ready food gets eaten more"
+  },
+  "dip": {
+   "claim": "produce",
+   "does": "mixes a dip by tasting and changing"
+  },
+  "say": {
+   "claim": "explain",
+   "does": "answers a saying about snacks"
+  }
+ },
+ "errors": {
+  "misses-the-choking-risk": {
+   "looks": "gives a small child something that can block the throat",
+   "suggests": "may go by whether it is healthy",
+   "next": "ask: is it round, hard or sticky? how many teeth does a two-year-old have for it?"
+  },
+  "soft-means-safe": {
+   "looks": "trusts something because it is soft",
+   "suggests": "soft things can stick or swell",
+   "next": "press a bit of it between two fingers: does it fall apart or stay a lump?"
+  },
+  "careful-with-everything": {
+   "looks": "says no to food that is soft enough",
+   "suggests": "is careful, or may be guessing",
+   "next": "ask: could you crush it with your tongue?"
+  }
+ },
+ "lines": {
+  "small-guest": "a guest of two years sits at the table. what about this snack?",
+  "small-guest.no": "it is round, hard, sticky or tough, so it can block a small throat",
+  "small-guest.ok": "it is soft or runny and needs hardly any chewing",
+  "small-guest.sticky": "a thick lump sticks in the throat; a thin layer spread on soft bread is another thing",
+  "small-guest.sticky2": "they swell and stick, and a small throat can close around them",
+  "small-guest.lump": "a firm lump of cheese can block a small throat | grated finely it is fine",
+  "small-guest.chewy": "it is soft but sticky and hard to chew, so a lump can block a small throat",
+  "small-guest.shape": "cut lengthwise it is no longer round, so it does not fill a small throat",
+  "small-guest.thin": "spread thinly it does not make a lump"
+ },
+ "tasks": [
+  {
+   "id": "for-a-two-year-old",
+   "can": "guest",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "small-guest",
+    "groups": {
+     "no": "too risky like this",
+     "ok": "fine, sitting down, with a grown-up watching"
+    },
+    "items": [
+     {
+      "t": "whole grapes",
+      "g": "no",
+      "e": {
+       "ok": "misses-the-choking-risk"
+      }
+     },
+     {
+      "t": "popcorn",
+      "g": "no",
+      "e": {
+       "ok": "misses-the-choking-risk"
+      }
+     },
+     {
+      "t": "whole almonds",
+      "g": "no",
+      "e": {
+       "ok": "misses-the-choking-risk"
+      }
+     },
+     {
+      "t": "raw carrot sticks",
+      "g": "no",
+      "e": {
+       "ok": "misses-the-choking-risk"
+      }
+     },
+     {
+      "t": "hard candy",
+      "g": "no",
+      "e": {
+       "ok": "misses-the-choking-risk"
+      }
+     },
+     {
+      "t": "chunks of raw apple",
+      "g": "no",
+      "e": {
+       "ok": "misses-the-choking-risk"
+      }
+     },
+     {
+      "t": "peanut butter from a spoon",
+      "g": "no",
+      "e": {
+       "ok": "soft-means-safe"
+      },
+      "w": "sticky"
+     },
+     {
+      "t": "round slices of hot dog",
+      "g": "no",
+      "e": {
+       "ok": "misses-the-choking-risk"
+      }
+     },
+     {
+      "t": "marshmallows",
+      "g": "no",
+      "e": {
+       "ok": "soft-means-safe"
+      },
+      "w": "sticky2"
+     },
+     {
+      "t": "cubes of cheese",
+      "g": "no",
+      "e": {
+       "ok": "soft-means-safe"
+      },
+      "w": "lump"
+     },
+     {
+      "t": "plain yogurt",
+      "g": "ok",
+      "e": {
+       "no": "careful-with-everything"
+      }
+     },
+     {
+      "t": "mashed ripe banana",
+      "g": "ok",
+      "e": {
+       "no": "careful-with-everything"
+      }
+     },
+     {
+      "t": "applesauce",
+      "g": "ok",
+      "e": {
+       "no": "careful-with-everything"
+      }
+     },
+     {
+      "t": "finely grated cheese",
+      "g": "ok",
+      "e": {
+       "no": "careful-with-everything"
+      }
+     },
+     {
+      "t": "carrot, cooked until very soft, and mashed",
+      "g": "ok",
+      "e": {
+       "no": "careful-with-everything"
+      }
+     },
+     {
+      "t": "mashed avocado",
+      "g": "ok",
+      "e": {
+       "no": "careful-with-everything"
+      }
+     },
+     {
+      "t": "smooth oatmeal",
+      "g": "ok",
+      "e": {
+       "no": "careful-with-everything"
+      }
+     },
+     {
+      "t": "cottage cheese",
+      "g": "ok",
+      "e": {
+       "no": "careful-with-everything"
+      }
+     },
+     {
+      "t": "soft scrambled egg, cooked through",
+      "g": "ok",
+      "e": {
+       "no": "careful-with-everything"
+      }
+     },
+     {
+      "t": "mashed, cooked sweet potato",
+      "g": "ok",
+      "e": {
+       "no": "careful-with-everything"
+      }
+     },
+     {
+      "t": "raisins",
+      "g": "no",
+      "e": {
+       "ok": "misses-the-choking-risk"
+      }
+     },
+     {
+      "t": "whole cherry tomatoes",
+      "g": "no",
+      "e": {
+       "ok": "misses-the-choking-risk"
+      }
+     },
+     {
+      "t": "soft gummy candy",
+      "g": "no",
+      "e": {
+       "ok": "soft-means-safe"
+      },
+      "w": "chewy"
+     },
+     {
+      "t": "grapes, each cut lengthwise into quarters",
+      "g": "ok",
+      "e": {
+       "no": "careful-with-everything"
+      },
+      "w": "shape"
+     },
+     {
+      "t": "a thin layer of peanut butter on soft bread, no allergy",
+      "g": "ok",
+      "e": {
+       "no": "careful-with-everything"
+      },
+      "w": "thin"
+     },
+     {
+      "t": "ripe pear in tiny soft bits",
+      "g": "ok",
+      "e": {
+       "no": "careful-with-everything"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "make-it-fit-a-small-guest",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "food": "grapes",
+      "way": "each one cut lengthwise into quarters, or smaller"
+     },
+     {
+      "food": "an apple",
+      "way": "grated, or cooked until soft"
+     },
+     {
+      "food": "peanut butter",
+      "way": "a thin layer on soft bread, if there is no allergy"
+     },
+     {
+      "food": "raw carrots",
+      "way": "cooked until a fork crushes them, or finely grated"
+     },
+     {
+      "food": "popcorn",
+      "way": "not at all before 4 years; choose something else, such as soft fruit"
+     }
+    ]
+   },
+   "materials": "{food}, or a drawing | a board; a small knife or a grater for the grown-up",
+   "setup": "a made-up guest of two years is coming | on the table: {food}",
+   "ask": "ask: could this guest choke on it? why? | what can we do, so that it is safe? | answer: {way} | how should the guest sit? (upright at the table, a grown-up watching, no running or laughing with a full mouth) | now show it, or show what you would give instead",
+   "watch": [
+    {
+     "see": "changes the shape, not only the size",
+     "means": "may see that round and hard is the trouble",
+     "next": "ask: which other food has that shape? (cherry tomatoes)"
+    },
+    {
+     "see": "cuts grapes into round slices",
+     "means": "small, but still round",
+     "next": "say: lengthwise, then lengthwise again"
+    },
+    {
+     "see": "says: I ate that when I was two",
+     "means": "may be true",
+     "next": "say: most times it goes well; we plan for the other time"
+    },
+    {
+     "see": "would leave the food out",
+     "means": "a safe answer too",
+     "next": "say: good; what would you give?"
+    }
+   ],
+   "safety": "sharp knife and grater: grown-up; an older child only with a grown-up beside them | allergies: ask about nuts, milk, wheat before any food is out | somebody chokes and cannot cough, talk or breathe: call for help and 911 or your emergency number at once; back blows and belly thrusts by someone who has learned them"
+  },
+  {
+   "id": "two-together",
+   "can": "pair",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "have": "an apple, cheese, crackers"
+     },
+     {
+      "have": "plain yogurt, frozen berries, oats"
+     },
+     {
+      "have": "a can of chickpeas, bread, a cucumber"
+     },
+     {
+      "have": "a boiled egg, a tomato, a roll"
+     }
+    ]
+   },
+   "materials": "{have}, or what you have | a plate, a table knife",
+   "setup": "this is in the kitchen: {have}",
+   "ask": "say: make a small snack from two or three of these | think: one part that is fresh, one part that fills | taste: does it need crunch, or something soft? | an hour later, if you like: would you make it again?",
+   "watch": [
+    {
+     "see": "chooses for a reason, such as crunch with soft",
+     "means": "may cook with the senses",
+     "next": "ask: what would you swap if one was missing?"
+    },
+    {
+     "see": "takes only one thing",
+     "means": "one thing is a snack too",
+     "next": "ask: what would go well with it?"
+    },
+    {
+     "see": "says it must be healthy",
+     "means": "has heard that word a lot",
+     "next": "say: it must taste good to you and suit you; all foods can have a place"
+    }
+   ],
+   "safety": "wash hands with soap for 20 seconds before and after | rinse fruit and vegetables under running water, without soap | allergies: milk, wheat, egg, sesame | a sharp knife only with a grown-up beside | cut fruit, yogurt, cheese, egg: back into the cold within 2 hours | no remarks on how much anybody eats"
+  },
+  {
+   "id": "the-ready-box",
+   "can": "ready",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "food": "cucumbers and red peppers",
+      "cut": "sticks"
+     },
+     {
+      "food": "oranges",
+      "cut": "pieces without peel"
+     },
+     {
+      "food": "a small melon",
+      "cut": "pieces without rind"
+     }
+    ]
+   },
+   "materials": "a clear box with a lid | {food} | paper for a tally",
+   "setup": "day 1: {food}, whole and uncut, in the drawer or on the counter | day 2: the same food, washed and cut into {cut}, in a clear box at eye level in the refrigerator | the same amount on both days; tell the family it is for everybody, and no more",
+   "ask": "ask before: on which day will more be eaten? | in the evening count what is left | what made the difference: the work, or the seeing? how could you test only one of them? | what do you want to find ready next week?",
+   "watch": [
+    {
+     "see": "plans a test that changes only one thing",
+     "means": "may think like a researcher",
+     "next": "do it: cut, but behind the milk"
+    },
+    {
+     "see": "no difference",
+     "means": "two days are few, and hunger changes",
+     "next": "say: that is a result; try a week"
+    },
+    {
+     "see": "talks people into eating it",
+     "means": "wants to win",
+     "next": "say: then we test your talking, not the box"
+    }
+   ],
+   "safety": "cut fruit and vegetables stay in the refrigerator; use them within a few days | a grown-up cuts a melon; other sharp knife work with a grown-up beside | for a child under 4: hard vegetables cooked soft or finely grated, fruit in very small soft pieces | nobody is praised or blamed for eating"
+  },
+  {
+   "id": "taste-and-change",
+   "can": "dip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "base": "plain yogurt",
+      "extra": "a squeeze of lemon, salt, chopped herbs"
+     },
+     {
+      "base": "mashed chickpeas with a spoon of oil",
+      "extra": "lemon, salt, a little garlic"
+     },
+     {
+      "base": "mashed avocado",
+      "extra": "lemon, salt, tomato in tiny cubes"
+     }
+    ]
+   },
+   "materials": "half a cup of the base: {base} | {extra} | a bowl, a fork, clean teaspoons",
+   "setup": "the cook starts with {base} only and adds one thing at a time: {extra}",
+   "ask": "say: taste it plain. what is missing: sour, salty, fresh? | add a very little of one thing, stir, taste with a clean spoon | how can you tell that it is enough? | what could you do if there is too much salt? (more {base})",
+   "watch": [
+    {
+     "see": "adds a pinch and tastes again",
+     "means": "may cook by tasting",
+     "next": "ask: write the recipe down for me"
+    },
+    {
+     "see": "pours it all in",
+     "means": "impatient, or used to recipes",
+     "next": "start a second, small bowl and compare"
+    },
+    {
+     "see": "uses the same spoon again",
+     "means": "easy to forget",
+     "next": "say: a clean one each time; others will eat from it"
+    }
+   ],
+   "safety": "allergies: milk, sesame, garlic | open the can: its edge is sharp, a grown-up does it | into the cold within 2 hours, eat within a few days | wash hands with soap for 20 seconds before and after"
+  },
+  {
+   "id": "is-that-true-about-snacks",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "Snacks are always bad for you",
+      "answer": "no: many people, children above all, need something between meals"
+     },
+     {
+      "claim": "If you eat chips, you are starving an hour later",
+      "answer": "not always: people differ; food with protein or fiber often holds longer"
+     },
+     {
+      "claim": "Raisins are fruit, so a baby can have a handful",
+      "answer": "healthy and safe are two questions: whole raisins can block a small throat"
+     },
+     {
+      "claim": "If the front says natural, it has no nuts",
+      "answer": "only the list of ingredients tells; the front is there to sell"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: you hear: \"{claim}\"",
+   "ask": "ask: what is right in it, what is not? what would you answer? | answer: {answer} | how could you check it?",
+   "watch": [
+    {
+     "see": "answers with it depends, and says on what",
+     "means": "may think about the person and the food",
+     "next": "ask: for whom would it be true?"
+    },
+    {
+     "see": "names good foods and bad foods",
+     "means": "hears it often",
+     "next": "say: no food is bad; some we eat on most days, some now and then"
+    },
+    {
+     "see": "agrees, it sounds right",
+     "means": "a clever sentence",
+     "next": "ask: who says it, and do they sell something?"
+    }
+   ],
+   "safety": "talk only | nobody's eating or body is a topic | a child who worries a lot about eating or stops eating many foods: talk with their doctor"
+  }
+ ],
+ "left_out": {
+  "counting calories or portions": "not for this page",
+  "watching one's own hunger as a test": "nobody is told when they are hungry"
+ },
+ "sources": [
+  "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html",
+  "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx",
+  "https://www.nhs.uk/conditions/baby/weaning-and-feeding/foods-to-avoid-giving-babies-and-young-children/",
+  "https://nutritionsource.hsph.harvard.edu/snacking/",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5015032/ (summary only: protein, fiber and fullness)",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling"
+ ]
+}

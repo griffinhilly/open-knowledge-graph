@@ -1,0 +1,210 @@
+{
+ "title": "Animal groups",
+ "intro": "Your child is learning that scientists group animals by their bodies and how they are related, more than by where they live or how they move. Feathers, fur and milk, six legs, gills and fins, and dry scales are clues, and there are more groups than these.",
+ "errors": {
+  "water-so-fish": {
+   "means": "Your child may think that living in or on water makes a fish.",
+   "next": "Play Sort them again with a whale, a goldfish and a cow."
+  },
+  "flies-so-bird": {
+   "means": "Your child may think that everything that flies is a bird.",
+   "next": "Ask, \"Who has feathers?\" Look at photos of both."
+  },
+  "small-so-insect": {
+   "means": "Your child may think that every small crawling animal is an insect.",
+   "next": "Go outdoors and count legs together."
+  },
+  "half-the-clue": {
+   "means": "Your child may have kept one part of the clue in mind.",
+   "next": "Say the clue in two parts. Find who fits the first, then who also fits the second."
+  },
+  "other-animal": {
+   "means": "Your child may be guessing, or may not know this animal yet.",
+   "next": "Name the animals together and tell one thing about the body of each."
+  }
+ },
+ "tasks": {
+  "sort-them-again": {
+   "title": "Sort them again",
+   "materials": "Quick drawings or cut-out pictures of these: {animals}. Two bowls.",
+   "setup": "Name each picture together first. Say a word about any animal that is new.",
+   "say": "\"Put them in two bowls: {one}.\" Then tip them out and say, \"Now sort the same ones again: {two}.\" Ask, \"Who changed bowls? Who was together before and is not now?\" For you, the first way: {a1}. The second way: {a2}. Say, \"Both ways are good.\" For you: {note}.",
+   "watch": [
+    {
+     "see": "Sorts both ways and tells who moved.",
+     "means": "Your child may know that one animal can be in different groups.",
+     "next": "Let your child make up a third way, and find out what it is."
+    },
+    {
+     "see": "Keeps the first bowls for both.",
+     "means": "The first way is strong.",
+     "next": "Take one animal and ask, \"{ask}\""
+    },
+    {
+     "see": "Does not know this about an animal.",
+     "means": "It is a fact to learn, not to guess.",
+     "next": "Tell it, then let your child place the animal."
+    },
+    {
+     "see": "Sorts by color, size or which one is liked.",
+     "means": "That is a true way to sort, and it answers another question.",
+     "next": "Say, \"That works too. Now try it by what I said.\""
+    }
+   ],
+   "safety": "Make the paper pictures too big to swallow. Scissors are blunt and used sitting down, and you do the hard cutting.",
+   "values": {
+    "scientists use the second way: duck and penguin have feathers, so they are birds; the bat is a mammal and the butterfly is an insect": "scientists use the second way: duck and penguin have feathers, so they are birds; the bat is a mammal and the butterfly is an insect",
+    "can fly, cannot fly": "the ones that can fly, and the ones that can't",
+    "has feathers, has no feathers": "feathers, or no feathers",
+    "lives in water, lives on land": "lives in water, or lives on land",
+    "feeds its babies milk, does not": "feeds its babies milk, or does not",
+    "has legs, has no legs": "legs, or no legs",
+    "has scales, has no scales": "scales, or no scales",
+    "does a bat have feathers or fur?": "Does a bat have feathers or fur?",
+    "what does a baby whale drink?": "What does a baby whale drink?",
+    "what is the skin of a snake like?": "What is the skin of a snake like?"
+   }
+  },
+  "change-your-mind": {
+   "title": "Change your mind",
+   "materials": "Three pieces of paper on the floor: a quick drawing of {x}, a quick drawing of {y}, and a blank one for \"nobody here\".",
+   "setup": "Your child stands beside the papers. Say, \"I am thinking of an animal. Go to the one it belongs with. You may change your mind each time.\"",
+   "say": "\"{c1}\" Wait until your child has moved. \"{c2}\" Wait. \"{c3}\" Ask, \"What made you stay or move? Who is it?\" For you: it is {who}, and it belongs with {ans}.",
+   "watch": [
+    {
+     "see": "Moves, or stays, because of the third clue.",
+     "means": "Your child may be using the body to decide.",
+     "next": "Let your child give you three clues for another animal."
+    },
+    {
+     "see": "Stays with a first guess that the third clue does not fit.",
+     "means": "Your child may think that where it lives or how it moves decides.",
+     "next": "Say the third clue again and ask, \"Which of these has that too?\""
+    },
+    {
+     "see": "Knows the animal at once.",
+     "means": "Your child knows it well.",
+     "next": "Ask, \"So why does it belong there?\""
+    },
+    {
+     "see": "Names the animal and not the group.",
+     "means": "The name was the fun.",
+     "next": "Say, \"Yes! And who does it belong with?\""
+    },
+    {
+     "see": "Watches your face.",
+     "means": "Your child is looking for a hint.",
+     "next": "Look at the floor while your child chooses."
+    }
+   ],
+   "safety": "Tape the papers down flat, and no running on them.",
+   "values": {
+    "it flies at night": "It flies at night.",
+    "it catches moths in the air": "It catches moths in the air.",
+    "it has fur and feeds its babies milk": "It has fur and feeds its babies milk.",
+    "it is a very good swimmer": "It is a very good swimmer.",
+    "it cannot fly at all": "It cannot fly at all.",
+    "it has feathers and a beak": "It has feathers and a beak.",
+    "it lives in the sea": "It lives in the sea.",
+    "it has a tail and flippers": "It has a tail and flippers.",
+    "it breathes air and feeds its babies milk": "It breathes air and feeds its babies milk.",
+    "it is small and may live in your house": "It is small and may live in your house.",
+    "it catches flies": "It catches flies.",
+    "it has eight legs and makes a web": "It has eight legs and makes a web.",
+    "it has no legs": "It has no legs.",
+    "it lives in the soil": "It lives in the soil.",
+    "it is soft and damp, with no bones and no scales": "It is soft and damp, with no bones and no scales.",
+    "a whale; a dolphin, a seal or a sea cow fits too": "a whale (a dolphin, a seal or a sea cow fits too)",
+    "nobody here: an ant is an insect and has six legs": "nobody here, because an ant is an insect and has six legs",
+    "nobody here: a snake has bones and scales": "nobody here, because a snake has bones and scales"
+   }
+  },
+  "count-the-legs": {
+   "title": "Count the legs",
+   "materials": "Nothing is needed. A phone for a photo helps, because small animals do not stay still.",
+   "setup": "Go outdoors and walk slowly {where}. Crouch and look from an arm's length.",
+   "say": "\"Let's find somebody small.\" Ask, \"How many legs? So is it an insect?\" For you: an insect has six, as ants, flies and beetles do. A spider has eight, a grown pill bug has fourteen, and snails and worms have none. A centipede has many legs and is no insect. A caterpillar is a young insect, with six small true legs in front and stubby extra ones behind. Some butterflies seem to have four legs, because the front two are tucked up. If you find nobody, look on another day, or in a library book with photos.",
+   "watch": [
+    {
+     "see": "Counts and decides by the legs.",
+     "means": "Your child may be using the body to decide, more than the size.",
+     "next": "Ask, \"Who lives here that is small and is not an insect?\""
+    },
+    {
+     "see": "Calls every small one a bug.",
+     "means": "That is what most people say.",
+     "next": "Say, \"Bug is a fine everyday word. Scientists count legs.\""
+    },
+    {
+     "see": "Counts wrongly, or the animal runs off.",
+     "means": "Small moving legs are hard for everyone.",
+     "next": "Take a photo and count together."
+    },
+    {
+     "see": "Counts feelers as legs.",
+     "means": "They do look alike.",
+     "next": "Ask, \"Which ones does it walk on?\""
+    },
+    {
+     "see": "Is scared, or wants to squash it.",
+     "means": "Some children feel that.",
+     "next": "Step back and look from further away. Say, \"It lives here.\""
+    }
+   ],
+   "safety": "Look, and do not touch, chase, catch or feed. No reaching under stones, logs or into holes. If there is a bee or wasp, stand still and then step back slowly. Hold hands near streets. Wash hands after. Do not touch plants: poison ivy can grow on trunks, walls and beside paths. Keep off ant nests.",
+   "values": {
+    "round a tree or a bush": "around a tree or a bush"
+   }
+  },
+  "strangest-of-all": {
+   "title": "Strangest of all",
+   "materials": "Paper and crayons.",
+   "setup": "Sit side by side with one paper each. The art itself is never judged.",
+   "say": "\"Draw the strangest {group} anybody has ever seen. It can have any color, size or home, but it must still be one.\" When your child is done, ask, \"How do I know what it is?\" For you, what makes it one: {must}.",
+   "watch": [
+    {
+     "see": "Draws it odd in many ways and keeps what makes it one.",
+     "means": "Your child may know what matters and what does not.",
+     "next": "Ask, \"What could I change so that it is not one any more?\""
+    },
+    {
+     "see": "Leaves out what makes it one.",
+     "means": "The group may be new, or that part got lost in the fun.",
+     "next": "Ask, \"What would tell a scientist which group it is in?\" Add it together."
+    },
+    {
+     "see": "Draws a usual one.",
+     "means": "It is a safe start.",
+     "next": "Ask, \"Could it live somewhere surprising? Could it be tiny?\""
+    },
+    {
+     "see": "Has it, but it cannot be seen in the drawing.",
+     "means": "Telling counts too.",
+     "next": "Ask your child to tell you, or to point to where it would be."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Use washable, child-safe materials, not for eating.",
+   "values": {
+    "mammal, which is an animal with hair that feeds its babies milk": "mammal (an animal with hair that feeds its babies milk)"
+   }
+  },
+  "which-animal-fits": {
+   "title": "Which animal fits?",
+   "about": "Your child hears a clue about an animal's body and taps the animal that fits it."
+  }
+ },
+ "lines": {
+  "gills": "Which one breathes under water with gills? Tap it.",
+  "gills.why": "A fish has gills. A whale and a duck come up for air.",
+  "bird": "Which one is a bird? Tap it.",
+  "bird.why": "A duck has feathers, so it is a bird. Other animals can fly or swim too.",
+  "insect": "Which one is an insect? Tap it.",
+  "insect.why": "A bee has six legs, so it is an insect. Being small is not enough.",
+  "sea-milk": "Which one lives in the sea and feeds its babies milk? Tap it.",
+  "sea-milk.why": "A whale lives in the sea, breathes air and feeds its babies milk.",
+  "fur-milk": "Which one has fur or hair and feeds its babies milk? Tap it.",
+  "fur-milk.why": "Cows, dogs, cats and camels have hair and feed their babies milk.",
+  "soft-no-shell": "Which one is soft, with no legs and no shell? Tap it.",
+  "soft-no-shell.why": "A worm has a soft body, no legs and no shell. A snail has a shell."
+ }
+}

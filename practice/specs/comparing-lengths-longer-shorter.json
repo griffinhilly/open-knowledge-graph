@@ -1,0 +1,74 @@
+{
+ "topic": "comparing-lengths-longer-shorter",
+ "understand": {
+  "end-to-end": "length = how far from one end to the other",
+  "not-bigness": "longer is not the same as bigger, fatter or heavier",
+  "two-words": "longer and shorter are said of one thing compared with another",
+  "level-ends": "put one end of each level, then look at the other ends"
+ },
+ "can": {
+  "pick": {"claim":"recognize","does":"picks the longer or the shorter of two"},
+  "length-only": {"claim":"recognize","does":"goes by length when the other thing is bigger"},
+  "fair": {"claim":"explain","does":"notices uneven ends, says what to do"},
+  "make": {"claim":"produce","does":"makes one longer and one shorter than a model"},
+  "hunt": {"claim":"transfer","does":"finds things longer or shorter than a body part, and checks"}
+ },
+ "errors": {
+  "mixed-up-lengths": {"looks":"picks the wrong bar","suggests":"may be guessing, or not comparing end to end","next":"lay two straws with ends level, look at the other end"},
+  "picks-longer-always": {"looks":"picks the longer one when asked for the shorter","suggests":"may hear shorter as longer | common in younger children","next":"use both words in one turn: this one longer, this one shorter"},
+  "looks-at-one-end": {"looks":"picks the bar that reaches further on one side, though it is shorter","suggests":"may look at one end only","next":"slide the ends level, look again"}
+ },
+ "tasks": [
+  {"id":"pick-longer-shorter","can":"pick","mode":"CHECK","judge":"screen","medium":"screen","level":1,"gen":"longer","params":{"ratio":[0.5,0.65],"aligned":0.5},"items":8},
+  {"id":"long-or-big","can":"length-only","mode":"DO","judge":"adult","medium":"adult","level":1,"gen":"adultCard",
+   "params": {"slots":{"one":["longer"],"two":["shorter"]},"rows":[{"long":"a shoelace, pulled straight","big":"a mug"},{"long":"a drinking straw","big":"an orange"},{"long":"a wooden spoon","big":"a rolled-up pair of socks"}],"swap":["one","two"]},
+   "materials": "{long} | {big}", "setup": "both flat on the table, one end of each level | for the adult to know: {long} is longer; {big} is shorter, though fatter",
+   "ask": "ask: which one is {one}? | then: which one is {two}? | then: show me with your finger how long it is",
+   "watch": [
+    {"see":"right for both words, runs a finger from end to end","means":"may know the words and what length is","next":"two things closer in length"},
+    {"see":"calls {big} the longer one","means":"may be using longer to mean bigger","next":"run a finger along each, one end to the other"},
+    {"see":"picks {long} for both words","means":"shorter may be heard as longer, or not known | common","next":"say both words in one turn, pointing: longer, shorter"},
+    {"see":"runs a finger round or across","means":"may not know which way length goes","next":"stretch arms: from here to here"}],
+   "safety": "small objects | choking risk under 3 or if child mouths things | shoelace: strangling risk, put it away afterwards"},
+  {"id":"toys-mistake","can":"fair","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard",
+   "params": {"slots":{},"rows":[{"long":"a wooden spoon","short":"a pencil"},{"long":"a new pencil","short":"a crayon"},{"long":"a whole straw","short":"a straw with a piece cut off"}]},
+   "materials": "{long} | {short} | a soft toy", "setup": "side by side, {short} pushed forward so its tip reaches further | toy says: this one sticks out, so it is longer | toy points to {short}",
+   "ask": "ask: what would you tell the toy? | then: how could the toy find out for sure?",
+   "watch": [
+    {"see":"slides the ends level, or says they must start together","means":"may know what makes it fair","next":"toy lines them up, then turns one to point another way: what now?"},
+    {"see":"agrees with the toy","means":"may look at one end only","next":"look at the back ends too: did they start together?"},
+    {"see":"says {long} is longer but not how to check","means":"may see it, words come later","next":"ask child to move them so the toy can see it"},
+    {"see":"tells the toy it is silly, and stops","means":"may know something is wrong","next":"ask what the toy should do instead"}],
+   "safety": "small objects | choking risk under 3 or if child mouths things | pencil points away from faces"},
+  {"id":"longer-than-mine","can":"make","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard",
+   "params": {"slots":{"one":["longer"],"two":["shorter"]},"rows":[
+     {"stuff": "a playdough snake", "need": "playdough, enough for four snakes", "wide": "makes a fatter snake, no longer than the model", "widenext": "roll that same piece out: longer, with no more dough"},
+     {"stuff": "a train of blocks in a line", "need": "about 20 blocks", "wide": "makes a taller or wider train, no longer than the model", "widenext": "lay those same blocks in one line, look at the ends again"},
+     {"stuff": "a crayon line on paper", "need": "a big sheet of paper and a crayon", "wide": "makes a thicker line, no longer than the model", "widenext": "run a finger from end to end of both lines"}],"swap":["one","two"]},
+   "materials": "{need}", "setup": "adult makes {stuff}, about as long as a hand: this is the model | room on both sides of it",
+   "ask": "adult points to the model: make one {one} than mine | points to the model again: now make one {two} than mine | then: how can we check?",
+   "watch": [
+    {"see":"both come out right and child compares ends","means":"may have both words and length","next":"make one just the same length"},
+    {"see":"makes a longer one both times","means":"shorter may be heard as longer | common","next":"show a tiny one: shorter; make it together"},
+    {"see":"{wide}","means":"may be thinking of bigger, not longer","next":"{widenext}"},
+    {"see":"longer only because it starts further along","means":"start may not be noticed","next":"make the next one begin level with the first"}],
+   "safety": "small objects | choking risk under 3 or if child mouths things | playdough: not for eating, shop-bought or from a recipe that cooks the dough, never raw-flour dough (it can carry germs)"},
+  {"id":"longer-than-my-foot","can":"hunt","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard",
+   "params": {"slots":{"part":["hand","foot","arm"],"place":["in the kitchen","in the bedroom","outside among sticks and leaves"]},"rows":[
+     {"word": "longer", "odd": "brings something big that really is longer", "oddmeans": "a right answer; may be going by long, or by big", "oddnext": "ask which part is the long way, run a finger from end to end"},
+     {"word": "shorter", "odd": "brings something thin or light that is not shorter", "oddmeans": "may be mixing up length with size or weight", "oddnext": "hold it with one end level, look at the other ends"}]},
+   "materials": "none", "setup": "{place} | many answers are right",
+   "ask": "ask child to find something {word} than own {part} | then: show me how you know",
+   "watch": [
+    {"see":"holds it against the {part} with one end level","means":"can compare without being told how","next":"find something almost the same length"},
+    {"see":"holds it up, ends not level","means":"comparing, but the start is not noticed","next":"ask where the {part} starts; put the thing there"},
+    {"see":"picks by looking, does not check","means":"may be right by eye | fine for big differences","next":"find one that is hard to tell by eye"},
+    {"see":"{odd}","means":"{oddmeans}","next":"{oddnext}"}],
+   "safety": "small things | choking risk under 3 or if child mouths things | stay with child | keep to safe low things: no knives, glass or hot things | nothing found outside goes in the mouth | outside: wash hands afterwards, no sticks near faces"}
+ ],
+ "left_out": {
+  "same length, three in order, length after moving, comparing with a string": "covered in measurement-comparison-length",
+  "taller": "same idea standing up | asked for longer and shorter only, to keep the words clear",
+  "rulers": "later"
+ }
+}

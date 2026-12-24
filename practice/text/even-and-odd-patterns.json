@@ -1,0 +1,114 @@
+{
+ "title": "Even and odd numbers",
+ "intro": "Your child is learning that even and odd numbers take turns, and that the last digit alone tells which one a number is. 0 is even.",
+ "errors": {
+  "wrong-group": {
+   "means": "This may be a slip, or a guess between two.",
+   "next": "Say together, \"Even, none left. Odd, one left.\""
+  },
+  "first-digit-decides": {
+   "means": "Your child may not know which digit decides.",
+   "next": "Cover all but the last digit."
+  }
+ },
+ "tasks": {
+  "odd-or-even": {
+   "title": "Odd or even?",
+   "about": "This checks whether your child can tell odd from even up to 99."
+  },
+  "odd-or-even-with-long-numbers": {
+   "title": "Long numbers",
+   "about": "This checks whether your child can tell odd from even with long numbers."
+  },
+  "who-will-say-it": {
+   "title": "Who will say it?",
+   "materials": "Nothing. A toy or another person can be the third player.",
+   "setup": "Count in turns: you say 1, your child says 2, you say 3, and so on.",
+   "say": "Stop after 6. Ask, \"Who will say {n}? How do you know, without counting on?\" Count and see. Then add a third player after your child and start from 1 again. Ask, \"Does it still go by odd and even? Who will say {n} now?\" With two players {two} will say it, since {n} is {kind}. With three {three} will: {n} is {r}.",
+   "watch": [
+    {
+     "see": "Says it from odd and even, with two players.",
+     "means": "Your child may be using the taking turns of odd and even.",
+     "next": "Ask, \"Who will say 99? And 100?\""
+    },
+    {
+     "see": "Counts on to find out.",
+     "means": "That is right, and slow.",
+     "next": "Ask, \"Which numbers have you said so far? What is the same about them?\""
+    },
+    {
+     "see": "Uses odd and even with three players too.",
+     "means": "The rule was for two.",
+     "next": "Write down who says 1 to 9 and ask, \"Which numbers does the third player say?\""
+    },
+    {
+     "see": "Finds that the third player says 3, 6, 9.",
+     "means": "That is a pattern of threes.",
+     "next": "Ask, \"And the one who says 1?\""
+    }
+   ]
+  },
+  "which-side-of-the-street": {
+   "title": "Which side of the street?",
+   "materials": "Paper and pencil.",
+   "setup": "Draw a street with houses on both sides. Say that here odd numbers are on one side and even on the other, as on many streets. No numbers are left out. Write {a} on a house.",
+   "say": "Ask, \"What numbers have the two houses next to it, on the same side? On which side is number {b}? How do you know? Is there a house 0 that would fit in? On which side?\" Those houses are {pv} and {nx}. {b} is on {s}, since {a} is {ka} and {b} is {kb}. 0 is even.",
+   "watch": [
+    {
+     "see": "Goes by odd and even, not by counting houses.",
+     "means": "Your child may be using the rule in a new place.",
+     "next": "Next time you are out, check a real street. Some streets are numbered another way."
+    },
+    {
+     "see": "Says that {b} is far away, so you cannot tell.",
+     "means": "Your child may be thinking about distance.",
+     "next": "Ask, \"Which numbers can never be on this side?\""
+    },
+    {
+     "see": "Says that 0 is neither, because it is nothing.",
+     "means": "That is a very common idea. 0 fits the taking turns: 0, 1, 2 is even, odd, even.",
+     "next": "Count back by twos: 6, 4, 2, and then?"
+    },
+    {
+     "see": "Writes {a} and one more, or one less, for a house next to it.",
+     "means": "Your child may be counting by ones.",
+     "next": "Ask, \"Who lives across the street?\""
+    }
+   ],
+   "safety": "Look at real house numbers from the sidewalk, together."
+  },
+  "why-only-the-last-digit": {
+   "title": "Why the last digit?",
+   "materials": "Paper and pencil.",
+   "setup": "Draw {n} as {t} long lines, ten in each, and {l} dots.",
+   "say": "Say, \"Everybody here looks for a partner. How many pairs are in one line? Is anybody in a line left over?\" Cover the lines. Ask, \"What do you still have to look at? So is {n} even or odd? And what about 1 million and {l}?\" A line of ten is always 5 pairs. Only the {l} counts: {n} is {k}, {e}. So is 1 million and {l}.",
+   "watch": [
+    {
+     "see": "Says that tens always pair up, so only the ones matter.",
+     "means": "Your child may know why the short way works.",
+     "next": "Ask, \"Why does the same hold for hundreds?\""
+    },
+    {
+     "see": "Goes by the last digit, with no reason.",
+     "means": "Your child may know the rule only.",
+     "next": "Draw one line as ten dots and ring the pairs."
+    },
+    {
+     "see": "Goes by the first digit, or by most of the digits.",
+     "means": "Your child may think every digit has a say.",
+     "next": "Cover all but the dots."
+    },
+    {
+     "see": "Pairs up everything one by one.",
+     "means": "That is right, and slow.",
+     "next": "Ask, \"What did you find in each line?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "number": "Is this number odd or even? Tap one. Then tap the check mark.",
+  "number.even": "The last digit is 0, 2, 4, 6 or 8. Everything makes pairs.",
+  "number.odd": "The last digit is 1, 3, 5, 7 or 9. One is left over."
+ }
+}

@@ -31,12 +31,23 @@ status: draft
 Shapes are everywhere in art and in the world! Circles, squares, triangles, rectangles, and stars are shapes you can draw, cut out, and use to build pictures. When you learn about shapes, you can see them in everything around you.
 
 ## How It's Best Learned
-Draw shapes on large paper. Cut shapes out of colored paper and arrange them into pictures. Go on a shape hunt around the room or outside. Use shape stamps and stencils. Build with wooden blocks and name the shapes.
+1. Stick one paper circle, triangle, square or rectangle on a big sheet. Say, "What could it turn into?" Your child draws around it or adds to it.
+2. Look at a book page or cereal box together. Ask, "Can you find a triangle hiding in here? Trace it with your finger." Then ask what it is in the picture.
+3. Put out paper shapes in several sizes and look at a real chair or cup. Build it from the shapes, looking back at it while choosing.
+4. Guess what shape a plastic cup or a box will leave, then draw around it on paper.
+5. Later, cut a square from corner to corner. Ask what shapes the two pieces can make together.
+
+Turn shapes so triangles do not always point up. In a drawing, nearly the shape is good enough, and the picture is never judged.
+
+Naming a thing of that shape is a right find. Say, "Yes, the roof is a triangle," and trace it together. You can do the same with another part. Ask, "What shape is that part?" If they are stuck, cover most of the picture and look at one corner, or run a finger round the edge and say the shape name.
+
+You do the cutting. Crayon and paper bits are a choking risk for a child under 3 or one who mouths things.
 
 ## Common Misconceptions
-- Shapes must be drawn perfectly to count; a wobbly circle is still a circle.
-- Shapes are only found in math class; shapes are the building blocks of all art and design.
-- There are only a few shapes to learn; the world is full of many different shapes including hearts, ovals, diamonds, and more.
+- Your child says a triangle that points down, or is long and thin, is not a triangle. Turn it slowly and count the three straight sides together.
+- Your child sees the wheel but not the circle. Trace the edge, say it is a wheel, and its shape is a circle.
+- Your child is unhappy that a drawn circle is wobbly. Say people can still see what it is meant to be, and in a picture it can be a wheel or a sun.
+- Your child stops after one way of fitting two pieces. Turn one piece slowly and wait.
 
 ## Questions
 
@@ -49,14 +60,14 @@ Draw shapes on large paper. Cut shapes out of colored paper and arrange them int
 
 - question: "Where can you find shapes?"
   type: multiple-choice
-  options: ["Only in math books", "Only in art class", "Everywhere, in art and in the real world", "Only on paper"]
+  options: ["Only in math books that you read at school", "Only in art class", "Everywhere, in art and in the real world", "Only on paper"]
   answer: 2
-  explanation: "Shapes are everywhere! Windows are rectangles, wheels are circles, and rooftops can be triangles. You can find shapes all around you."
+  explanation: "Many windows are rectangles, the front of a wheel looks like a circle, and the end of some roofs looks like a triangle. You can find shapes all around you."
 
-- question: "A circle has to be perfectly round to count as a circle."
+- question: "The shapes in a drawing have to be perfect before it counts as art."
   type: true-false
   answer: false
-  explanation: "No! A wobbly circle or a squishy circle is still a circle. In art, shapes do not have to be perfect."
+  explanation: "A drawn circle can wobble and still be a wheel or a sun in your picture. Art does not need perfect shapes."
 
 - question: "You can use shapes to make a picture, like using a circle for a head and rectangles for legs."
   type: true-false
@@ -71,10 +82,10 @@ Draw shapes on large paper. Cut shapes out of colored paper and arrange them int
 
 ## Explainer
 
-**Shapes** are the outlines and forms you see everywhere. A **circle** is round like a ball or the sun. A **square** has four equal sides like a window or a cracker. A **triangle** has three sides like a slice of pizza or a party hat. These are some of the basic shapes you will use again and again in your art.
+**Shapes** are outlines and flat figures you can see and draw. A **circle** is round with no corners, like the rim of a cup. A **square** has four equal straight sides and four square corners, like one side of a cube-shaped block. A **triangle** has three straight sides, like a corner cut straight off a sheet of paper. A **rectangle** has four straight sides and four square corners, like many doors.
 
 **Artists use shapes to build their pictures.** When you draw a person, you might start with a circle for the head and rectangles for the body and legs. When you draw a house, you might use a square for the walls and a triangle for the roof. Shapes are like building blocks for drawing!
 
-**You can find shapes in the real world too.** Look around you right now. Can you find a circle? Maybe a clock or a plate. Can you find a rectangle? Maybe a door or a book. Once you start looking for shapes, you will see them everywhere. This is called having "shape eyes," and artists use their shape eyes all the time.
+**You can find shapes in the real world too.** Look around you right now. Can you find a circle? Maybe a clock or a plate. Can you find a rectangle? Maybe a door or a book. Once you start looking for shapes, you will see them everywhere. We like to call this using your "shape eyes."
 
 **Shapes in art do not have to be perfect.** Your circle might be a little wobbly. Your square might lean to one side. That is perfectly fine! In art, shapes have personality. A wiggly line and a bumpy circle make your art look like it was made by you, and that is what makes it special.

@@ -1,0 +1,142 @@
+{
+ "title": "Mixing colors and keeping them clean",
+ "intro": "Your child is learning that a mix of two paints usually lies between them, and how to keep colors from turning muddy.",
+ "errors": {
+  "more-is-brighter": {
+   "means": "Your child may be thinking of light or of glitter.",
+   "next": "Add one color at a time to a test heap and look."
+  },
+  "thinks-paint-can-be-unmixed": {
+   "means": "Your child may not see that the grains of color stay in there.",
+   "next": "Ask, \"Could you pick salt out of sugar?\""
+  },
+  "blames-the-paint": {
+   "means": "Your child may not have watched the brush.",
+   "next": "Wipe the brush on white paper before each dip."
+  },
+  "forgets-the-water": {
+   "means": "Your child may see water as clean by itself.",
+   "next": "Paint one stroke with the old water alone."
+  },
+  "starts-from-the-dark": {
+   "means": "Your child may not know how strong the dark is.",
+   "next": "Try both ways with one spoon of each."
+  },
+  "thinks-mixing-always-darkens": {
+   "means": "Your child may have heard a rule too broadly.",
+   "next": "Mix white into a dark color."
+  },
+  "does-not-know-it-yet": {
+   "means": "It may be a guess.",
+   "next": "Mix it on a plate and look."
+  }
+ },
+ "tasks": {
+  "who-made-the-mud": {
+   "title": "Who made the mud?",
+   "about": "This checks whether your child can tell what makes colors dull and what keeps them clean."
+  },
+  "five-steps-to-a-match": {
+   "title": "Five steps to a match",
+   "materials": "You need {goal}, washable paint in red, yellow, blue and white, a white plate, a brush, water, a cloth and scraps of white paper.",
+   "setup": "Lay the thing to match beside the plate, in daylight.",
+   "say": "Say, \"You have five steps. Before each one, say what is missing: lighter, darker, more toward yellow, red or blue, or duller.\" After each step, make a dab on a scrap, let it dry and hold it beside the goal. Keep the dabs in a row. Good to know: {tip}. At the end ask, \"Which step helped most? Which one led you away?\"",
+   "watch": [
+    {
+     "see": "Names what is missing before dipping.",
+     "means": "Your child is mixing with a plan.",
+     "next": "Try again with four steps."
+    },
+    {
+     "see": "Adds a big heap at once.",
+     "means": "Your child may not know how strong a color is.",
+     "next": "Say, \"As much as a grain of rice.\""
+    },
+    {
+     "see": "Gets a browner color with every step.",
+     "means": "Too many different hues came in.",
+     "next": "Start fresh from the dab that was nearest."
+    },
+    {
+     "see": "Stops early and is content.",
+     "means": "Near enough is fine.",
+     "next": "Ask, \"Hold it farther away. Can you still tell them apart?\""
+    }
+   ],
+   "safety": "Use paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label. It is not for eating. Cover cuts first. The brush never goes in the mouth, and nobody shapes its tip with the lips. Put paint water in a wide, marked jar that is no drinking cup. Food and drinks stay off the table. Pour the water away right after. If you match a leaf, take it only from a plant you know is safe, and none from climbing plants on trunks. Keep it out of the mouth. Wash hands after."
+  },
+  "the-last-yellow": {
+   "title": "The last clean yellow",
+   "materials": "You need washable paint in yellow, red, blue and white, two white plates, paper, a brush, water and a cloth.",
+   "setup": "On plate one, put four heaps close together in the middle. On plate two, your child decides where the heaps go so that they stay clean.",
+   "say": "Your child paints {pic} from plate one, then the same from plate two, about five minutes each. Say, \"Now the last stroke: a clean yellow from each plate, on one sheet.\" Compare the two yellows and the two plates. Ask, \"What made the difference? What would you tell somebody who starts tomorrow?\" One good way is to put colors on the edge with gaps, in the same order each time, with the middle free and yellow far from blue.",
+   "watch": [
+    {
+     "see": "Gets a cleaner second yellow and says why.",
+     "means": "Your child sees that order keeps color clean.",
+     "next": "Ask, \"What about the water?\" Hold both jars up."
+    },
+    {
+     "see": "Gets two clean yellows.",
+     "means": "Your child worked carefully on both.",
+     "next": "Ask, \"Which plate made that easier?\""
+    },
+    {
+     "see": "Gets two dirty yellows.",
+     "means": "It may be the brush or the water.",
+     "next": "Wipe the brush on a white cloth before the yellow and ask, \"Does it leave color?\""
+    }
+   ],
+   "safety": "Use paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label. It is not for eating. Cover cuts first. The brush never goes in the mouth, and nobody shapes its tip with the lips. Put paint water in a wide, marked jar that is no drinking cup. Food and drinks stay off the table. Pour the water away right after. Wash hands after."
+  },
+  "mud-has-a-job": {
+   "title": "Mud has a job",
+   "materials": "You need washable paint in at least four colors and white, a plate, paper, a brush and water.",
+   "setup": "Say, \"Mix a really muddy color on purpose. What will you put in?\"",
+   "say": "Ask, \"Can you get the first color back?\" Let your child try for one minute. The answer is no: the grains of color are mixed and stay mixed. Then split the mud into three heaps. Add white to one, a little blue to one and a little red to one. Say, \"Paint {use} with them.\" Last, add one stroke of a clean, bright color beside it and ask, \"How does the bright one look next to the mud?\"",
+   "watch": [
+    {
+     "see": "Says that the mud has different kinds.",
+     "means": "Your child sees color in dull tones.",
+     "next": "Ask, \"Which one is nearer to blue, which nearer to red?\""
+    },
+    {
+     "see": "Says the bright color looks brighter beside the mud.",
+     "means": "Many people see that.",
+     "next": "Ask, \"How could you use it in your next picture?\""
+    },
+    {
+     "see": "Keeps adding paint to rescue it.",
+     "means": "Your child is hoping that it can be undone.",
+     "next": "Set a small clean heap beside it and ask, \"Which one took less paint?\""
+    },
+    {
+     "see": "Will not make mud.",
+     "means": "Your child may have been told it is wrong.",
+     "next": "Make it yourself and let your child choose the job."
+    }
+   ],
+   "safety": "Use paint made for children, with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label. It is not for eating. Cover cuts first. The brush never goes in the mouth, and nobody shapes its tip with the lips. Put paint water in a wide, marked jar that is no drinking cup. Food and drinks stay off the table. Pour the water away right after. Wash hands after."
+  }
+ },
+ "lines": {
+  "mud.rinse": "What would have helped most? Tap one. Then tap the check mark.",
+  "mud.rinse.why": "A brush carries color along. Rinse it, wipe it on a cloth, then dip.",
+  "mud.opposite": "What happens to the green? Tap one. Then tap the check mark.",
+  "mud.opposite.why": "Red and green lie across the color wheel. One dulls the other, toward brown or gray.",
+  "mud.middle": "What is the trouble? Tap one. Then tap the check mark.",
+  "mud.middle.why": "Put colors along the edge with gaps, and keep the middle free.",
+  "mud.water": "What will the sun look like? Tap one. Then tap the check mark.",
+  "mud.water.why": "Dirty water is thin paint. Change it when you can no longer see the bottom.",
+  "mud.back": "What is quickest? Tap one. Then tap the check mark.",
+  "mud.back.why": "Mixed paint cannot be taken apart. A new small heap costs less paint than saving the old one.",
+  "mud.order": "Which way wastes less paint? Tap one. Then tap the check mark.",
+  "mud.order.why": "Dark colors are strong. A little dark changes much white, but a dark heap needs a mountain of white.",
+  "mud.five": "What will most likely come out? Tap one. Then tap the check mark.",
+  "mud.five.why": "Paints of many different hues, or color families, dull each other when they are together.",
+  "mud.lighter": "What happens? Tap one. Then tap the check mark.",
+  "mud.lighter.why": "White is lighter than the green and covers well. Mixed in, it makes the green lighter.",
+  "mud.need": "What should you add? Tap one. Then tap the check mark.",
+  "mud.need.why": "Ask what is missing and add only that, a little at a time."
+ }
+}

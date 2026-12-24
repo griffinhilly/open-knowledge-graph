@@ -22,10 +22,21 @@ status: validated
 On an analog clock, the hour hand shows the hour and the minute hand shows minutes. Count by 5s along the clock (5, 10, 15, ..., 55) for the minute hand, then add extra minutes by 1s.
 
 ## How It's Best Learned
-Practice with real clocks and clock manipulatives. Draw and label clock faces.
+1. Get a clock with hands, paper, a pencil and a round lid to trace. Nobody climbs to reach a wall clock; a grown-up takes it down. A clock battery stays in the clock. A small round one that is swallowed, or maybe swallowed: emergency room at once, do not wait for signs, National Battery Ingestion Hotline 1-800-498-8666.
+2. Find the short hand first. Which number has it passed? That is the hour.
+3. For the long hand, count by fives to the last number it passed, then the small marks one by one.
+4. Say the time. Look again when the long hand has moved one mark.
+5. Draw two dials, 7:58 and 8:02. The short hand hardly moves: just before the 8, then just past it.
+6. Guess where the long hand will be after breakfast. Look then.
+
+If you get stuck, cover the long hand and read only the hour. Then cover the short hand and read only the minutes.
 
 ## Common Misconceptions
-Confusing hour and minute hands; not counting minutes correctly; difficulty near the hour.
+- You may mix up the hands. The short one tells the hour.
+- You may take the next hour. At 4:52 the short hand is close to the 5 but has not passed it, so the hour is 4.
+- You may read the 10 as 10 minutes. Each number is worth five minutes, so it is 50.
+- You may stop at the number. Count the small marks after it too.
+- You may count the number itself as the first mark. At the 7 it is 35, and the first mark after it is 36.
 
 ## Questions
 
@@ -44,7 +55,7 @@ Confusing hour and minute hands; not counting minutes correctly; difficulty near
   type: multiple-choice
   options:
     - "4:50 — the hour hand is close to the 4"
-    - "3:50 — the hour hand is between the 3 and the 4, so the hour is 3"
+    - "3:50 — the hour hand has not passed the 4"
     - "3:10 — the minute hand is near the 10, which means 10 minutes"
     - "4:10 — the hour hand is almost on the 4"
   answer: 1
@@ -68,10 +79,16 @@ Confusing hour and minute hands; not counting minutes correctly; difficulty near
 
 ## Explainer
 
-You already know how to read an analog clock to the nearest 5 minutes. Telling time to the minute extends that skill one step further: instead of stopping at the nearest labeled tick mark, you count individual minutes between the marks. The **minute hand** still travels the same clock face, but now every single mark — all 60 of them — counts as exactly one minute.
+A clock has 60 small marks around it, one for each minute. The marks at the numbers count too. From one number to the next are five minutes.
 
-The trick is to use your skip-counting by fives as a scaffold. When the minute hand is between two numbers on the clock face, first count by fives to the number it just passed, then count individual minutes from there to where the hand actually points. If the minute hand is two ticks past the 4, count: 5, 10, 15, 20 (landing on the 4), then 21, 22. The time is __ :22. You're not starting over from scratch — you're finishing with single-minute precision where your five-minute reading left off.
+The long hand shows the minutes. Count by fives to the last number it passed, then count one by one. Say it is 2 marks past the 4. You say 5, 10, 15, 20, then 21, 22.
 
-The **hour hand** provides the first number in the time. Remember that it moves continuously throughout the hour, never sitting exactly on a number unless it's precisely o'clock. If the hour hand is anywhere between the 2 and the 3, the hour is 2, regardless of where the minute hand points. The two hands work together: the hour hand answers "which hour are we in?" and the minute hand answers "how many minutes into that hour?"
+The short hand shows the hour. It creeps from one number to the next in an hour. The hour is the number it has passed last. When it is between the 4 and the 5, the hour is 4.
 
-Common confusion arises near the top of the clock. When the minute hand is close to 12, the hour hand is near transition — it may look almost on the next number. If the minute hand is past the 6 (more than 30 minutes have passed), the hour hand has traveled over halfway toward the next number, so it can look deceptively close to it. Reading the hour hand carefully — asking "which two numbers is it *between*?" rather than "which number is it near?" — prevents misidentifying the hour when the hands are in awkward positions.
+Now put both together. The short hand is between the 4 and the 5. The long hand is 2 marks past the 10. That is 50 and 2 more, so the time is 4:52.
+
+The two hands must agree. At 4:52 the short hand is almost at the 5. At 4:08 it is just past the 4.
+
+Watch out just before the full hour. The short hand looks as if it is on the next number. But 7:58 is not 8:58. At 7:58 the short hand is a hair before the 8. At 8:02 it is a hair past it.
+
+Minutes under ten are written with a 0, as in 2:09. Look straight at the clock. From the side, the hand seems to be on another mark.

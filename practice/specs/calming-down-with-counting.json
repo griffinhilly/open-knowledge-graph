@@ -1,0 +1,326 @@
+{
+ "topic": "calming-down-with-counting",
+ "understand": {
+  "what": "counting slowly together gives a short pause before doing something",
+  "not-fix": "counting does not take away the feeling or the problem; the next step still matters",
+  "how-sure": "no trial was found of counting to calm upset children of 2 to 6 | in one study of 150 three-year-olds, not about anger, a short wait alone did not help them hold back; a reminder of what to do did",
+  "choice": "an offer, not an order | some children like it, some do not | any number is fine"
+ },
+ "can": {
+  "slow": {
+   "claim": "produce",
+   "does": "counts slowly with an adult in a calm moment, if child likes"
+  },
+  "next": {
+   "claim": "transfer",
+   "does": "helps a toy stop, count and then choose what to do"
+  },
+  "still": {
+   "claim": "explain",
+   "does": "knows a feeling can still be there after counting, and finds another thing to try"
+  },
+  "see": {
+   "claim": "recognize",
+   "does": "hears an adult pause and count"
+  },
+  "real": {
+   "claim": "produce",
+   "does": "is offered company and slow counting in a hard moment; may take it or leave it"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "count-the-slow-thing",
+   "can": "slow",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "when": [
+      "after breakfast",
+      "before a story",
+      "on the way to bed"
+     ],
+     "n": [
+      "three",
+      "five"
+     ],
+     "move": [
+      "press one finger after another on the table",
+      "take big slow steps across the room",
+      "open and close both hands",
+      "pat your knees very softly"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "a calm moment {when} | not while child is upset",
+   "ask": "say: let us count something slowly | together: {move} | count to {n}, one number for each | leave a breath of quiet after each number | then: do you want another one, or a different way?",
+   "watch": [
+    {
+     "see": "counts along slowly",
+     "means": "likes the slow beat",
+     "next": "let child choose what to count next"
+    },
+    {
+     "see": "rushes",
+     "means": "counting fast is more fun | common",
+     "next": "make each move bigger and slower, or count in a sleepy voice"
+    },
+    {
+     "see": "mixes up the numbers",
+     "means": "the slow part matters here, not the numbers",
+     "next": "go on; you say the numbers"
+    },
+    {
+     "see": "does not want to",
+     "means": "not for child, or not now",
+     "next": "leave it; try something else another day"
+    }
+   ],
+   "safety": "a game, no score | clear floor when walking"
+  },
+  {
+   "id": "count-with-pip",
+   "can": "next",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "Mo walks through Pip's block road",
+      "urge": "kick Mo",
+      "then": "say: I was building that; please help me fix it"
+     },
+     {
+      "event": "Mo takes the red crayon out of Pip's hand",
+      "urge": "hit Mo",
+      "then": "say: I was using that; can I have it back?"
+     },
+     {
+      "event": "Mo goes down the slide before Pip, out of turn",
+      "urge": "push Mo",
+      "then": "say: it was my turn; I go next"
+     },
+     {
+      "event": "Mo laughs when Pip falls over",
+      "urge": "throw a shoe at Mo",
+      "then": "tell Mo: do not laugh, I hurt myself; or go to a grown-up for a cuddle"
+     }
+    ]
+   },
+   "materials": "two toys, Pip and Mo",
+   "setup": "act out: {event} | Pip says: I want to {urge}!",
+   "ask": "say: wait, Pip, let us count with you, slowly | count to five together, holding Pip gently back from Mo | then ask: what does Pip want? what can Pip do now that hurts nobody? show me | one way: {then} | other safe ways are fine",
+   "watch": [
+    {
+     "see": "shows Pip a safe thing to do",
+     "means": "links the pause to a next step",
+     "next": "play it on: what does Mo do?"
+    },
+    {
+     "see": "counts and stops there",
+     "means": "counting has become the end of the story",
+     "next": "say: Pip is still here; what now?"
+    },
+    {
+     "see": "lets Pip {urge}",
+     "means": "trying it out in play is common",
+     "next": "keep it pretend; Mo says: ow, that hurt; count again and find another way"
+    },
+    {
+     "see": "says that Mo should make it right",
+     "means": "sees what is fair",
+     "next": "ask: what could Pip say to Mo?"
+    }
+   ],
+   "safety": "pretend only, nothing thrown"
+  },
+  {
+   "id": "still-cross",
+   "can": "still",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "Pip's ice cream fell on the ground",
+      "feel": "sad"
+     },
+     {
+      "event": "Pip has to leave the park before the last turn",
+      "feel": "cross"
+     },
+     {
+      "event": "Pip lost a race",
+      "feel": "upset"
+     },
+     {
+      "event": "a loud bang frightened Pip",
+      "feel": "scared"
+     }
+    ]
+   },
+   "materials": "a toy as Pip | a cushion | an empty cup",
+   "setup": "say: {event} | Pip counted slowly to five | Pip is still {feel}",
+   "ask": "Pip says: I counted, and it is not gone; did I do it wrong? | ask: what would you tell Pip? | answer: no, Pip did nothing wrong; counting is a little wait, and the feeling may stay | then: what else could Pip try? | could be: count again, a cuddle, a quiet place, a drink, tell a grown-up",
+   "watch": [
+    {
+     "see": "tells Pip it is ok, or offers something",
+     "means": "knows counting is one thing among many",
+     "next": "let Pip try it and say if it helped a bit"
+    },
+    {
+     "see": "tells Pip to count more",
+     "means": "fair | more time can help",
+     "next": "count again; then ask what else"
+    },
+    {
+     "see": "says Pip did it wrong",
+     "means": "may think it should always work",
+     "next": "say: sometimes it helps, sometimes it does not"
+    },
+    {
+     "see": "is not sure",
+     "means": "a hard question",
+     "next": "show two things, a cushion to cuddle and a cup to drink from; let child choose for Pip"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "i-need-five",
+   "can": "see",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mine": "the lid will not come off",
+      "next": "I will try again with a towel"
+     },
+     {
+      "mine": "I spilled my water",
+      "next": "I will get a cloth"
+     },
+     {
+      "mine": "I cannot find the keys",
+      "next": "I will look in my coat"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "use it when it is true and small, such as when {mine}",
+   "ask": "adult says aloud: {mine}, and I feel cross; I will count to five | count slowly so child hears | then say what you do next: {next} | child need not do anything",
+   "watch": [
+    {
+     "see": "counts with you",
+     "means": "joins in",
+     "next": "say thank you and go on"
+    },
+    {
+     "see": "asks if you are cross at child",
+     "means": "wants to know if all is well",
+     "next": "say what it is about, and that it is not child's fault"
+    },
+    {
+     "see": "tells you to count another time, when you are cross",
+     "means": "has seen how you use it",
+     "next": "take it in good part and count"
+    },
+    {
+     "see": "goes on playing",
+     "means": "has heard you | enough",
+     "next": "leave it"
+    }
+   ],
+   "safety": "small things only, nothing hot, sharp or broken: deal with those at once; never count at child as a warning, such as a count to three before a punishment, or counting stops being a comfort"
+  },
+  {
+   "id": "when-it-is-real",
+   "can": "real",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "offer": [
+      "count slowly and softly on your own fingers",
+      "count your own slow breaths, just loud enough to hear",
+      "count slow pats on your own knee"
+     ]
+    }
+   },
+   "materials": "yourself",
+   "setup": "child is upset | first make it safe and stop any hitting | get down low, stay near, few words",
+   "ask": "say what you see, such as: that was hard; I am here | if child seems open to it, {offer} | child need not join | after a while: a cuddle, or shall I sit here? | talk about what happened later",
+   "watch": [
+    {
+     "see": "gets a little quieter or leans on you",
+     "means": "your company may help, counting or not",
+     "next": "stay; wait before you talk"
+    },
+    {
+     "see": "cries or shouts louder",
+     "means": "counting may be too much now",
+     "next": "stop counting; stay close and quiet"
+    },
+    {
+     "see": "says stop, or pushes you away",
+     "means": "wants space",
+     "next": "step back, stay in sight: I am over here"
+    },
+    {
+     "see": "goes on for very long, very often, or gets hurt or hurts others",
+     "means": "worth a word with someone who knows children's health",
+     "next": "talk to child's doctor"
+    },
+    {
+     "see": "cries hard or gets a fright, then holds breath, turns blue or passes out",
+     "means": "not a calming matter",
+     "next": "lay child down, flat or on their side, away from hard and sharp things; do not hold child upright | take out food or objects you can see in the mouth; put nothing in | no shaking | call 911 or your emergency number if not breathing again after 1 minute, if jerking lasts more than 1 minute, or if anything makes you unsure | after: hug, no blame | first time it happens: call child's doctor now"
+    },
+    {
+     "see": "wheezes or struggles for air, or lips look blue or gray with no crying fit just before",
+     "means": "an illness, not a feeling",
+     "next": "call 911 or your emergency number now if any of these: struggles for each breath | very tight wheeze | can barely speak or cry | blue or gray lips or face | hard to wake, passed out or stopped breathing | may have choked on something | began suddenly after a sting, a medicine or a food | go to the emergency room now if the wheeze is loud, the ribs pull in with each breath, or it gets worse | any other wheeze: call child's doctor now | use the medicine plan if child has one"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no score, no order to calm down | crying is fine and need not stop | hold child only if child wants it or to stop someone getting hurt"
+  }
+ ],
+ "left_out": {
+  "count to ten or else": "an order or a threat is not calming",
+  "score for calming down": "rewards hiding a feeling",
+  "how high child can count": "counting topics do that",
+  "any screen task": "a tablet cannot know if a child is calmer"
+ }
+}

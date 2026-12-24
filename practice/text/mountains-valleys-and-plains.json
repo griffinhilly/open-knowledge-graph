@@ -1,0 +1,126 @@
+{
+ "title": "Mountains, valleys and plains",
+ "intro": "Land has different shapes. A mountain rises high above the land around it, with sloping sides and a top. A valley is low land between higher land and often has a river, and a plain is wide, mostly flat land.",
+ "errors": {},
+ "tasks": {
+  "toy-goes-walking": {
+   "title": "A walk over the land",
+   "materials": "You need a blanket, {hills} and {toy}.",
+   "setup": "Lay the blanket over {hills}, leaving a dip between them. Leave part of the blanket wide and flat. Touch each place once and say \"mountain,\" \"valley\" and \"plain.\"",
+   "say": "Have your child move {toy}. Ask one question at a time, in any order. \"Can you go to the mountain?\" \"Can you go to the valley?\" \"Can you go to the plain?\" Do not point, and do not say up, down, high, low or flat, because those words give it away.",
+   "watch": [
+    {
+     "see": "Goes to all three.",
+     "means": "Your child may know the three words in this game.",
+     "next": "Let your child give the orders while you do the moving."
+    },
+    {
+     "see": "Finds the mountain but mixes up valley and plain.",
+     "means": "Both are lower than the mountain, so this is an easy mix-up.",
+     "next": "Feel them together: a valley has high sides and a plain has none."
+    },
+    {
+     "see": "Goes up when asked for the valley.",
+     "means": "The word may be new.",
+     "next": "Say \"valley, low land between\" while you run a hand down into the dip."
+    },
+    {
+     "see": "Goes everywhere and follows no question.",
+     "means": "Your child is enjoying the land.",
+     "next": "Join in, and name each place as your child passes it."
+    }
+   ],
+   "safety": "Small toys are a choking risk for a child under 3 or one who mouths things. Keep the blanket off faces."
+  },
+  "build-the-land": {
+   "title": "Build the land",
+   "materials": "You need {stuff}.",
+   "setup": "Put out {stuff} on a tray or outdoors. Start with it {start}.",
+   "say": "\"Can you make {land}?\" If the word is new, say, \"It is land that is {is}.\" When it is built, ask, \"What makes it {land}?\"",
+   "watch": [
+    {
+     "see": "Makes a shape that fits and can show why.",
+     "means": "Your child may know what makes {land}.",
+     "next": "Next, ask for {more}."
+    },
+    {
+     "see": "Makes a shape that fits but cannot say why.",
+     "means": "Hands may know before words do.",
+     "next": "Touch it together and say that it is {is}."
+    },
+    {
+     "see": "Makes a different shape of land.",
+     "means": "Your child may know another land word better.",
+     "next": "Name what they made, then build {land} beside it."
+    },
+    {
+     "see": "Makes something else entirely.",
+     "means": "Stuff like this invites other ideas, and that is fine.",
+     "next": "Enjoy it, and ask about land another day."
+    }
+   ],
+   "safety": "Keep sand and soil away from eyes and mouth, and wash hands after. Use them damp, not dusty. Cover any cuts. Avoid places used by cats or dogs. Take none from beside old painted walls or busy roads, because of lead. Dough is not for eating. Use dough from a shop, or a recipe that cooks it. Raw-flour dough can carry germs, so it is not for play."
+  },
+  "where-will-it-go": {
+   "title": "Where will it stop",
+   "materials": "You need a blanket, two cushions and {thing}.",
+   "setup": "Lay the blanket over the two cushions with a dip between them. Make the hills steep and pull the blanket smooth. Try one roll before your child is watching. If it sticks, make the hills steeper. Then hold {thing} at {from}.",
+   "say": "\"If I let go, where will it stop? Put your finger there.\" Let go and look. Then ask, \"If rain fell on this land, where would the water go?\" For you: {thing} stops {lands}. Rain runs down to the low places too.",
+   "watch": [
+    {
+     "see": "Points to a low place, on either side, before you let go.",
+     "means": "Your child may expect things to end up low.",
+     "next": "Ask where a river might run."
+    },
+    {
+     "see": "Points to where it is now.",
+     "means": "Your child may be answering a different question.",
+     "next": "Let your child let go a few times, then ask again."
+    },
+    {
+     "see": "Changes their guess after watching.",
+     "means": "Your child is learning from what happened.",
+     "next": "Move the cushions and guess again."
+    },
+    {
+     "see": "Rolls it again and again without guessing.",
+     "means": "Testing comes before telling.",
+     "next": "Say where it really stopped, and that it is a low place."
+    }
+   ],
+   "safety": "Whatever you roll, make sure it is too big to fit in a mouth. Roll a hard orange and do not throw it.",
+   "values": {
+    "in the valley, or off the other side on the floor; both are low places": "in the valley, or off the other side on the floor, and both are low places"
+   }
+  },
+  "trace-the-land": {
+   "title": "Trace the land",
+   "materials": "Nothing to gather, unless you want a book or a photo.",
+   "setup": "Find some land to look at {where}. A small slope or a flat field is enough. If you can see only buildings, use a picture.",
+   "say": "\"Draw the edge of the land in the air with one finger.\" Then ask, \"Where is the highest bit? Where is the flattest bit?\"",
+   "watch": [
+    {
+     "see": "Moves a finger up, down and flat with the land.",
+     "means": "Your child may see the shape of the land.",
+     "next": "Ask for a word: mountain, hill, valley or plain."
+    },
+    {
+     "see": "Traces trees or houses.",
+     "means": "Your child sees what stands on the land.",
+     "next": "Ask, \"And the ground under them?\""
+    },
+    {
+     "see": "Says there are no mountains.",
+     "means": "Your child may well be right. Many places have none.",
+     "next": "Ask what shape the land here has."
+    },
+    {
+     "see": "Calls any slope a mountain.",
+     "means": "That is fair, since hill and mountain have no sharp line between them.",
+     "next": "Say \"hill\" for a small one and \"mountain\" for a very big one."
+    }
+   ],
+   "safety": "Hold hands near streets. Keep windows closed or guarded, with no climbing."
+  }
+ }
+}

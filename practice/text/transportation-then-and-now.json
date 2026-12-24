@@ -1,0 +1,165 @@
+{
+ "title": "Getting around then and now",
+ "intro": "Your child is learning that new ways to travel built on older ones, and that old ways stay in use. New ways helped many and harmed some, and not everybody may or can ride.",
+ "errors": {
+  "only-long-ago": {
+   "means": "Your child may think an old way is no longer used, because pictures of old carts look like the past.",
+   "next": "Ask, \"Who travels like this today, and why?\""
+  },
+  "newer-than-it-is": {
+   "means": "Your child may think an old invention is new, since it is in the news now.",
+   "next": "Ask, \"When was the first one?\""
+  },
+  "good-for-all": {
+   "means": "Your child may see only what was won, as speed is easy to see.",
+   "next": "Ask, \"Who paid for it, and who could not ride?\""
+  },
+  "by-itself": {
+   "means": "Your child may be leaving out the people who did the work or changed the rule, since they are not named.",
+   "next": "Ask, \"Who laid the tracks? Who asked for the ramp?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child gave the order back to front, and may have mixed up which end to start from.",
+   "next": "Read the question again together. Ask, \"What comes first?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child has three of them in a mixed order. They may not have compared each pair, or may be guessing.",
+   "next": "Take two at a time and ask, \"Which of these comes first?\""
+  },
+  "not-in-the-story": {
+   "means": "Your child picked something that the little story does not say. They may have read fast, or may be guessing.",
+   "next": "Read the story again together and put a finger on the words that show it."
+  }
+ },
+ "tasks": {
+  "one-kind-through-time": {
+   "title": "One kind through time",
+   "about": "This checks whether your child can put the forms of one kind of vehicle in order."
+  },
+  "what-did-it-change": {
+   "title": "What did it change?",
+   "about": "This checks whether your child can say what a new way to travel changed, and for whom."
+  },
+  "how-long-would-it-take": {
+   "title": "How long would it take?",
+   "materials": "Paper, a pencil, and a map or a map program that you use together.",
+   "setup": "Choose a place about {far} away and look up the distance on the road. How fast: {speeds}.",
+   "say": "First ask, \"How long will each way take?\" Then your child works out how many hours or minutes. For example, 12 miles on foot at 3 miles an hour is 4 hours. Write a table. Ask, \"What do you need on each trip: food, sleep, money, a road? Which way would you choose for a letter, for a piano, for a friend who is ill? Where in the world would people take the slowest way today, and why?\"",
+   "watch": [
+    {
+     "see": "Works out the times.",
+     "means": "Your child can use speed.",
+     "next": "Ask, \"And there and back?\""
+    },
+    {
+     "see": "Forgets that people have to rest.",
+     "means": "The numbers do not say it.",
+     "next": "Ask, \"Can you walk 20 hours without a stop?\""
+    },
+    {
+     "see": "Says nobody would walk that far.",
+     "means": "People did, and some do.",
+     "next": "Ask, \"Who, and why?\" Leave room for: because they had to."
+    },
+    {
+     "see": "Takes the fastest each time.",
+     "means": "Speed is one reason of many.",
+     "next": "Ask, \"What does it cost?\""
+    }
+   ],
+   "safety": "Do this on paper only. For a real walk, go together, on a safe way."
+  },
+  "slide-it-or-roll-it": {
+   "title": "Slide it or roll it",
+   "materials": "A shoebox or small carton with books in it, {under}, and a rubber band and a ruler, or your own hands as the measure.",
+   "setup": "Use a smooth floor or table. The box is the load.",
+   "say": "Say, \"Push the box slowly with one finger. How hard is it?\" Hook on the rubber band yourself. Your child pulls slowly and measures how long the band gets. Then put under the box: {under}. Push again. Ask, \"What has changed? What happens to the things under the box as it moves? What must somebody do all the time?\" They must carry the last one to the front. Ask, \"So what is clever about a wheel on an axle? When is a sled better than a wheel?\" Think of snow, mud and sand.",
+   "watch": [
+    {
+     "see": "Sees that rollers come out at the back.",
+     "means": "Your child has found why wheels need an axle.",
+     "next": "Ask, \"How would you hold them in place?\""
+    },
+    {
+     "see": "The box moves askew.",
+     "means": "The rollers lie crooked.",
+     "next": "Lay them side by side, all in one direction."
+    },
+    {
+     "see": "There is hardly any difference.",
+     "means": "The load may be too light, or the floor very smooth.",
+     "next": "Put in more books."
+    },
+    {
+     "see": "Thinks that the wheel is new.",
+     "means": "It is everywhere.",
+     "next": "Say, \"Carts with wheels are more than 5,000 years old.\""
+    }
+   ],
+   "safety": "You handle the rubber band, away from faces and eyes. The box is no heavier than your child can lift, with fingers and toes not under it. Pick up all rollers after, since somebody could slip."
+  },
+  "who-goes-by": {
+   "title": "Who goes by?",
+   "materials": "Paper, a pencil and a clock.",
+   "setup": "Stand with your child at {spot} for ten minutes.",
+   "say": "First ask, \"Which way of travel will win?\" Your child makes a tally: walking, wheelchair or stroller, bicycle, bus, car, truck, other. Afterward ask, \"Which ways are more than 200 years old? Which could not have been here in 1900? How many people were in most cars?\" Then ask, \"Who could not get along here easily: somebody with a wheelchair, a small child, somebody who cannot see? What would help? Whom could you tell about it?\"",
+   "watch": [
+    {
+     "see": "Counts people as well as vehicles.",
+     "means": "Your child sees more.",
+     "next": "Ask, \"How many people in all?\""
+    },
+    {
+     "see": "Finds a spot that is hard to pass.",
+     "means": "That is real research.",
+     "next": "Write a letter together to the town."
+    },
+    {
+     "see": "Says only cars count.",
+     "means": "Cars are what traffic means to many.",
+     "next": "Ask, \"How did you get to the corner?\""
+    },
+    {
+     "see": "Very few go by.",
+     "means": "It is a quiet place.",
+     "next": "Say, \"Write it down.\" Try another time of the day."
+    }
+   ],
+   "safety": "Safety: {safe}.",
+   "values": {
+    "window closed or guarded, no climbing on the sill; you are beside your child": "keep the window closed or guarded, with no climbing on the sill, and stay beside your child",
+    "you stay beside your child, well back from the edge of the road; write standing still": "you stay beside your child, well back from the edge of the road, and your child writes standing still"
+   }
+  }
+ },
+ "lines": {
+  "rail": "On rails: put them in order, from the oldest to the newest. Tap them in order. Then tap the check mark.",
+  "rail.why": "Passengers rode behind horses on rails in 1807. Steam trains followed in the 1820s, electric underground trains in 1890 and the high-speed line in Japan in 1964.",
+  "air": "In the air: put them in order, from the oldest to the newest. Tap them in order. Then tap the check mark.",
+  "air.why": "The balloon came in 1783, Lilienthal's gliders in 1891, the Wright brothers in 1903, the first jet for passengers in 1952 and a space station with people in the 1970s.",
+  "sea": "On the water: put them in order, from the oldest to the newest. Tap them in order. Then tap the check mark.",
+  "sea.why": "Log boats are many thousands of years old, and ships with sails came after them. Steamboats for passengers came in 1807 and container ships in the 1950s.",
+  "bike": "On two wheels: put them in order, from the oldest to the newest. Tap them in order. Then tap the check mark.",
+  "bike.why": "Bikes had no pedals in 1817, pedals in the 1860s and a chain like ours in 1885. Bikes with a battery became common only after 1990.",
+  "trip.elec": "What does this show? Tap one. Then tap the check mark.",
+  "trip.elec.why": "About one car in three was electric in 1900. Gasoline was cheap and took cars farther, so it won for a long time.",
+  "trip.tube": "What may have been a problem down there? Tap one. Then tap the check mark.",
+  "trip.tube.why": "Steam engines burn coal. Electric trains came later and made no smoke.",
+  "trip.ship": "How did they most likely cross the ocean? Tap one. Then tap the check mark.",
+  "trip.ship.why": "Ships are slow and cheap for heavy loads. Most goods between countries go by sea.",
+  "trip.rail": "What is missing from the photo? Tap one. Then tap the check mark.",
+  "trip.rail.why": "Chinese workers cut tunnels through rock and were paid less than white workers. Eight of them laid the last rail, and still the photos of the party leave them out.",
+  "trip.land": "What is a fair way to put it? Tap one. Then tap the check mark.",
+  "trip.land.why": "Soldiers and settlers forced many Native nations off their land. Hunters who came by train killed most of the buffalo. These nations live today.",
+  "trip.bus": "What ended the rule? Tap one. Then tap the check mark.",
+  "trip.bus.why": "The court said that the rule was against the law, and it ended in December 1956.",
+  "trip.ramp": "Whom does the ramp help? Tap one. Then tap the check mark.",
+  "trip.ramp.why": "People who use wheelchairs fought for ramps, and many others now use them.",
+  "trip.donkey": "What is right? Tap one. Then tap the check mark.",
+  "trip.donkey.why": "The way of travel fits the place, and it is today.",
+  "trip.town": "What did cars change? Tap one. Then tap the check mark.",
+  "trip.town.why": "A new way to travel changes the shape of towns.",
+  "trip.walk": "What follows? Tap one. Then tap the check mark.",
+  "trip.walk.why": "It depends on the trip."
+ }
+}

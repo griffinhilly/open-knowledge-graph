@@ -1,0 +1,182 @@
+{
+ "title": "Mass and weight",
+ "intro": "Your child is learning that mass is how much stuff a thing is made of, and weight is how hard gravity pulls on it. Mass changes only when stuff is added or taken away, and weight depends on where you are.",
+ "errors": {
+  "other-guess": {
+   "means": "This may be a guess, or a word may be new.",
+   "next": "Ask, \"Which words in the story helped you?\""
+  },
+  "mass-changes-with-place": {
+   "means": "At home, weight and mass are one word, so your child may mix them.",
+   "next": "Ask, \"Did any of the stuff stay behind on Earth?\""
+  },
+  "weight-stays-everywhere": {
+   "means": "Your child may be keeping the weight fixed instead of the mass.",
+   "next": "Ask, \"What pulls on it there, and how hard?\""
+  },
+  "shape-changes-mass": {
+   "means": "A new shape can look like more or less.",
+   "next": "Weigh it before and after."
+  },
+  "wrong-group": {
+   "means": "This may be a slip, a new word or a guess.",
+   "next": "Ask, \"What made you choose that one?\""
+  },
+  "wrong-way-six": {
+   "means": "Your child may know that six matters, but not yet how.",
+   "next": "Ask, \"Is it easier or harder to lift there?\""
+  },
+  "no-gravity-on-moon": {
+   "means": "Floating astronauts in films may make it seem that nothing pulls on the Moon.",
+   "next": "Ask, \"Why does an astronaut who jumps on the Moon come down again?\""
+  },
+  "big-means-more-mass": {
+   "means": "Your child may be going by size, which often works.",
+   "next": "Lift a pillow and a full can."
+  },
+  "floating-means-no-mass": {
+   "means": "No weight is felt, so a floating thing may seem to have no mass.",
+   "next": "Ask, \"Would a floating truck be easy to push?\""
+  },
+  "no-gravity-high-up": {
+   "means": "Things float in a space station, so gravity may seem to have ended there.",
+   "next": "Ask, \"What keeps the Moon going round the Earth?\" Gravity reaches that far."
+  }
+ },
+ "tasks": {
+  "what-has-changed": {
+   "title": "What has changed?",
+   "about": "This checks whether your child can say whether mass, only weight or neither changes."
+  },
+  "on-the-moon": {
+   "title": "On the Moon",
+   "about": "This checks whether your child can keep mass and weight apart in new places."
+  },
+  "a-bag-for-the-moon": {
+   "title": "A bag for the Moon",
+   "materials": "{thing}, and two equal strong cloth bags.",
+   "setup": "Put all six into one bag, and {one} into the other.",
+   "say": "Your child lifts the full bag a little, with both hands, then the other. \"The full bag is here on Earth. On the Moon it would feel like the light one.\" Ask, \"What is still in the full bag up there? What has changed? Would a full bag that swings against your leg still bump it?\" There is just as much in it, and it bumps just as hard. Only the pull down is a sixth.",
+   "watch": [
+    {
+     "see": "Says everything is still in it, it only pulls less.",
+     "means": "Your child keeps mass and weight apart.",
+     "next": "Ask, \"How could you find its mass up there?\" With a balance and weights."
+    },
+    {
+     "see": "Says there is less in it on the Moon.",
+     "means": "Your child may be taking the lighter feeling for less stuff.",
+     "next": "Ask, \"Who took some out?\""
+    },
+    {
+     "see": "Says it would float away.",
+     "means": "Your child may be thinking of films of the space station.",
+     "next": "Say, \"Astronauts walked on the Moon, and stones lie on the ground there.\""
+    },
+    {
+     "see": "Asks how it is on other planets.",
+     "means": "That is a good next step.",
+     "next": "Say, \"On Mars it would feel like a bit more than two of the six. On Jupiter, like about fourteen.\""
+    }
+   ],
+   "safety": "You load and carry the full bag. Your child lifts it only a hand high, with bent knees, with feet away from under it. Weigh and lift things, not people."
+  },
+  "stretch-scale": {
+   "title": "A stretch scale",
+   "materials": "A strong rubber band, a small paper cup or light cloth bag hung from it with tape and string, a strip of paper taped to the door behind it, a pencil, and {load}.",
+   "setup": "Tie it all up on the handle of a door that stays shut, so that the bag hangs free in front of the paper strip, low above a cushion. If the band hardly stretches, take a thinner one. Mark where the bottom of the empty bag hangs.",
+   "say": "Your child puts in {load} and marks the height each time. Before each, ask, \"Where will the next mark be?\" Then try an unknown thing. Ask, \"What pulls the band long? On the Moon, would the marks still be right?\" No: the pull is only a sixth, so the band stretches less. Ask, \"What tool would still be right there?\" A balance, since both sides change together.",
+   "watch": [
+    {
+     "see": "Says the Earth pulls and the band pulls back.",
+     "means": "Your child sees weight as a pull.",
+     "next": "Ask, \"What would it show in a floating space station?\" Nothing, since the bag would not hang."
+    },
+    {
+     "see": "Expects equal steps.",
+     "means": "They are nearly equal. A rubber band is not very exact.",
+     "next": "Compare the steps with a ruler."
+    },
+    {
+     "see": "Says the scale is broken on the Moon.",
+     "means": "It works, but the numbers were made for Earth.",
+     "next": "Ask, \"What new numbers would you write on it?\""
+    },
+    {
+     "see": "Says the band measures mass.",
+     "means": "On Earth it can stand for mass, since the pull is the same everywhere we use it.",
+     "next": "Ask, \"And where the pull is different?\""
+    }
+   ],
+   "safety": "Keep faces and eyes away from the stretched band. You hang it up, take it down and use a new band without cracks. String never around a neck. Put it away after. Rice: choking risk for a child under 3 or one who mouths things."
+  },
+  "letter-from-the-moon": {
+   "title": "A letter from the Moon",
+   "materials": "Paper and pencil.",
+   "setup": "Read it out as a letter from a made-up astronaut: \"{claim}\"",
+   "say": "Ask, \"What is right in this letter, and what is not?\" Your child writes or tells an answer to the astronaut. One good answer: {good}. Ask, \"{ask}\" Then your child writes a letter with a mistake for you.",
+   "watch": [
+    {
+     "see": "Uses the words mass and weight in the right places.",
+     "means": "The words carry the idea.",
+     "next": "Ask, \"Which word would you use at the grocery store?\" Either one is fine there."
+    },
+    {
+     "see": "Mends it without the two words.",
+     "means": "The idea counts first.",
+     "next": "Say the word once: \"That is mass.\""
+    },
+    {
+     "see": "Says all of it is right.",
+     "means": "It sounds right.",
+     "next": "Act it out with a real thing and ask, \"What would be different?\""
+    },
+    {
+     "see": "Finds something else that is wrong.",
+     "means": "That is a second true catch.",
+     "next": "Praise the catch, and look for the other."
+    }
+   ],
+   "safety": "This is a pretend letter, with no real address.",
+   "values": {
+    "what could the writer count or measure to check?": "What could the writer count or measure to check?",
+    "why did the footprints stay on the ground?": "Why did the footprints stay on the ground?",
+    "would you stand in front of it?": "Would you stand in front of it?",
+    "what would a scale with a spring have shown?": "What would a scale with a spring have shown?"
+   }
+  }
+ },
+ "lines": {
+  "mw": "What changes? Tap one. Then tap the check mark.",
+  "mw.m": "Stuff was added or taken away.",
+  "mw.w": "The same stuff is pulled harder or less hard in the other place.",
+  "mw.n": "All the stuff is still there, and the pull is the same.",
+  "mw.r5": "The water has left it and gone into the air.",
+  "mw.r6": "Air is stuff too. It adds a few grams.",
+  "mw.r7": "The wax has turned into gases that went into the air.",
+  "mw.r10": "Mars pulls less than half as hard as the Earth.",
+  "mw.r19": "Nothing gets out of the closed jar.",
+  "moon.rock": "What is its mass there? Tap one. Then tap the check mark.",
+  "moon.rock.why": "The rock is still made of the same stuff.",
+  "moon.sixty": "What does it weigh there? Tap one. Then tap the check mark.",
+  "moon.sixty.why": "60 ÷ 6 = 10. It has the same mass and is much easier to lift.",
+  "moon.spring": "What does the scale show there? Tap one. Then tap the check mark.",
+  "moon.spring.why": "The scale feels how hard the bag presses down, and there it presses less.",
+  "moon.balance": "What does the balance do there? Tap one. Then tap the check mark.",
+  "moon.balance.why": "Both sides are pulled less, by the same share. So a balance compares mass.",
+  "moon.ball": "Which one has more mass? Tap one. Then tap the check mark.",
+  "moon.ball.why": "The ball is nearly all air. Mass goes by how much stuff there is, not size.",
+  "moon.float": "What is true? Tap one. Then tap the check mark.",
+  "moon.float.why": "Nothing has been taken off the wrench.",
+  "moon.push": "What do you notice? Tap one. Then tap the check mark.",
+  "moon.push.why": "More mass is harder to start and to stop, also when nothing weighs anything.",
+  "moon.jump": "Why does the astronaut come down? Tap one. Then tap the check mark.",
+  "moon.jump.why": "The Moon has gravity, and it has no air.",
+  "moon.station": "Why do things float in it? Tap one. Then tap the check mark.",
+  "moon.station.why": "Station and things fall together all the time and never get to the ground.",
+  "moon.clay": "What does the scale show? Tap one. Then tap the check mark.",
+  "moon.clay.why": "Only the shape is new.",
+  "moon.feather": "Which has more mass? Tap one. Then tap the check mark.",
+  "moon.feather.why": "The feathers need a much bigger bag. The mass is the same."
+ }
+}

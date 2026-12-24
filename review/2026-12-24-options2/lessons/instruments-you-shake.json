@@ -1,0 +1,17 @@
+{
+ "id": "instruments-you-shake",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Instruments you blow into\", \"Instruments that make sound when you shake them\", \"Instruments you sit on\", \"Instruments that need electricity\"]",
+   "new": "  options: [\"Instruments you blow into\", \"Instruments you shake\", \"Instruments you sit on\", \"Instruments that need electricity\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"Because you blow into it\", \"Because little balls or seeds inside hit the sides as you shake it\", \"Because you hit it hard\", \"Because of magic\"]",
+   "new": "  options: [\"Because you blow into it\", \"Because bits inside hit it\", \"Because you hit it hard\", \"Because of magic\"]",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

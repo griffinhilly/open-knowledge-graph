@@ -1,0 +1,355 @@
+{
+ "topic": "counting-sequence-to-ten",
+ "understand": {
+  "second-half": "six, seven, eight, nine, ten follow five, always in this order",
+  "join-in": "the list can be picked up anywhere, also after a stop",
+  "between": "each number has one place, between two neighbors",
+  "words-not-things": "saying the list is one skill; counting how many things is another"
+ },
+ "can": {
+  "say": {
+   "claim": "produce",
+   "does": "says one to ten alone, for a real purpose"
+  },
+  "from-five": {
+   "claim": "produce",
+   "does": "goes on from five without starting again"
+  },
+  "gap": {
+   "claim": "explain",
+   "does": "says which number is missing and what its neighbors are"
+  },
+  "resume": {
+   "claim": "transfer",
+   "does": "goes on from where the count was broken off"
+  },
+  "hear": {
+   "claim": "recognize",
+   "does": "notices a slip in a count to ten"
+  },
+  "next": {
+   "claim": "recognize",
+   "does": "picks the number that comes next, up to ten"
+  }
+ },
+ "errors": {
+  "missed-skip": {
+   "looks": "lets a count with a missing word go by",
+   "suggests": "list may not be firm past five",
+   "next": "say six to ten slowly together, one finger for each"
+  },
+  "missed-repeat": {
+   "looks": "lets a word said twice go by",
+   "suggests": "may hear it as an echo",
+   "next": "one step for each word, together"
+  },
+  "missed-swap": {
+   "looks": "lets two swapped words go by",
+   "suggests": "order of these two may not be fixed",
+   "next": "practice only the part around the swap"
+  },
+  "tapped-elsewhere": {
+   "looks": "taps at a word that was right",
+   "suggests": "may be tapping late, or guessing",
+   "next": "adult plays the puppet, slower"
+  },
+  "stopped-a-right-count": {
+   "looks": "taps during a correct count",
+   "suggests": "may expect a mistake every time",
+   "next": "listen to a right count together first"
+  },
+  "skipped-one": {
+   "looks": "picks the number after the next one",
+   "suggests": "may leave out a word here",
+   "next": "say the three words around the gap"
+  },
+  "said-the-last-word": {
+   "looks": "picks the word just heard",
+   "suggests": "may be repeating, not going on",
+   "next": "take turns: adult one word, child the next"
+  },
+  "went-back": {
+   "looks": "picks an earlier number",
+   "suggests": "may be unsure which way the count goes",
+   "next": "climb one stair for each number"
+  },
+  "started-again": {
+   "looks": "picks one",
+   "suggests": "may know the list only from the start",
+   "next": "give a longer start: four, five, six, then stop"
+  },
+  "far-off": {
+   "looks": "picks a number far along",
+   "suggests": "may be guessing",
+   "next": "shorter part: five to eight only"
+  }
+ },
+ "tasks": [
+  {
+   "id": "ready-or-not",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "count": [
+      "slowly",
+      "in a loud voice",
+      "in a robot voice"
+     ],
+     "game": [
+      "hide-and-seek",
+      "hiding a toy for each other to find"
+     ]
+    }
+   },
+   "materials": "none | a toy, if hiding a toy",
+   "setup": "{game} in safe rooms | child is the one who counts, adult is the one who hides and stays near enough to hear",
+   "ask": "ask child to count to ten {count}, then come and look | adult listens, does not help",
+   "watch": [
+    {
+     "see": "says all ten in order",
+     "means": "list may be firm to ten | once is not proof",
+     "next": "count in another voice, or on to twelve"
+    },
+    {
+     "see": "misses or swaps a word after five",
+     "means": "that part may be shaky | same place twice says more",
+     "next": "practice only that part: six, seven, eight"
+    },
+    {
+     "see": "counts fast and skips to ten",
+     "means": "may want to get to the finding",
+     "next": "count together with a clap for each word"
+    },
+    {
+     "see": "stops, then starts again at one",
+     "means": "may need the whole run to find the next word",
+     "next": "say the next word, let child go on from there"
+    }
+   ],
+   "safety": "agree on rooms | no hiding in machines, chests, fridges or behind curtains with cords"
+  },
+  {
+   "id": "one-hand-is-five",
+   "can": "from-five",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "first": [
+      "left hand",
+      "right hand"
+     ],
+     "up": [
+      "put up a finger",
+      "tap a finger on the table"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "look at the {first} together, all five fingers up: this hand is five",
+   "ask": "adult holds the {first} of the child and says: five | ask: what comes next? {up} on the other hand for each new number, on to ten | child does not have to say five again; saying five for the whole first hand is fine | answer: six, seven, eight, nine, ten | a child whose hands do not have five fingers each: use two rows of five socks",
+   "watch": [
+    {
+     "see": "says six for the first new finger, goes on to ten",
+     "means": "may take five as done and count on",
+     "next": "start with seven fingers up"
+    },
+    {
+     "see": "counts the first hand again from one",
+     "means": "may need to be sure | common first way",
+     "next": "hide the first hand behind the back: that one is five"
+    },
+    {
+     "see": "says five for the first new finger",
+     "means": "may start at the number it has already",
+     "next": "squeeze the whole hand, say five; then the new finger, six"
+    },
+    {
+     "see": "runs out of words before ten",
+     "means": "second half may be new",
+     "next": "one new word at a time: five, six; five, six, seven"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-knock",
+   "can": "gap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "sound": [
+      "a knock on the table",
+      "a clap",
+      "a funny beep"
+     ]
+    },
+    "rows": [
+     {
+      "say": "four, five, (sound), seven",
+      "gone": "six",
+      "lo": "five",
+      "hi": "seven"
+     },
+     {
+      "say": "five, six, (sound), eight",
+      "gone": "seven",
+      "lo": "six",
+      "hi": "eight"
+     },
+     {
+      "say": "six, seven, (sound), nine",
+      "gone": "eight",
+      "lo": "seven",
+      "hi": "nine"
+     },
+     {
+      "say": "seven, eight, (sound), ten",
+      "gone": "nine",
+      "lo": "eight",
+      "hi": "ten"
+     },
+     {
+      "say": "seven, (sound), nine, ten",
+      "gone": "eight",
+      "lo": "seven",
+      "hi": "nine"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "explain: one number is hiding under {sound} | where it says (sound), make it and say no number",
+   "ask": "adult says: {say} | make {sound} in the gap | ask: which number is hiding? what comes just before it, and just after? | answer: {gone}, between {lo} and {hi}",
+   "watch": [
+    {
+     "see": "says {gone} at once",
+     "means": "may know its place without the whole run",
+     "next": "child hides a number for adult"
+    },
+    {
+     "see": "counts from one to find it",
+     "means": "works | may need the whole run",
+     "next": "start from the first word adult said"
+    },
+    {
+     "see": "says {hi} or {lo}",
+     "means": "may be repeating a word just heard",
+     "next": "say it more slowly, with {gone} in a whisper"
+    },
+    {
+     "see": "says another number",
+     "means": "that part may not be firm",
+     "next": "say {lo}, {gone}, {hi} together three times"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "freeze-and-go-on",
+   "can": "resume",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "stop": [
+      "four",
+      "five",
+      "six",
+      "seven",
+      "eight"
+     ],
+     "move": [
+      "marching",
+      "hopping on the spot",
+      "patting the knees"
+     ],
+     "question": [
+      "what is your name?",
+      "can you touch your nose?",
+      "what color is your shirt?"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "clear space",
+   "ask": "child counts aloud from one while {move} | adult calls freeze right after child says {stop} | ask: {question} | then: go on from where you stopped | right: goes on with the number after {stop}, to ten",
+   "watch": [
+    {
+     "see": "goes on with the next number",
+     "means": "may be able to keep a place in the list",
+     "next": "a longer stop, or two stops in one count"
+    },
+    {
+     "see": "says {stop} again, then goes on",
+     "means": "knows the place | takes a run at it",
+     "next": "fine; next time ask what comes after {stop}"
+    },
+    {
+     "see": "starts again from one",
+     "means": "list may be one chain, or the stop was too long",
+     "next": "shorter stop, no question"
+    },
+    {
+     "see": "goes on from another number",
+     "means": "lost the place",
+     "next": "adult says the last two numbers, child goes on"
+    }
+   ],
+   "safety": "clear floor space | non-slip feet"
+  },
+  {
+   "id": "puppet-to-ten",
+   "can": "hear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "catchSlip",
+   "params": {
+    "to": 10,
+    "errors": [
+     "skip",
+     "repeat",
+     "swap"
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "next-up-to-ten",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "nextNumber",
+   "params": {
+    "min": 4,
+    "max": 9,
+    "run": 2
+   },
+   "items": 6
+  }
+ ],
+ "left_out": {
+  "one to five, and a toy that counts wrong": "counting-sequence-to-five",
+  "how many things there are": "one-to-one-counting-correspondence and counting-objects-to-20",
+  "eleven to nineteen": "counting-sequence-to-twenty",
+  "counting songs as a test": "a song can be sung without knowing the order"
+ }
+}

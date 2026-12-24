@@ -1,0 +1,416 @@
+{
+ "topic": "feeling-proud-and-accomplished",
+ "understand": {
+  "what": "proud = a strong, warm feeling about something you did, got better at or stood up for; people are proud of family, friends and teams too",
+  "compare": "comparing with your own past and winning against others both make children proud; in a study with 583 children, looking at own past made them want to get better, comparing with others made them want to be above others",
+  "tell": "telling good news is not bragging; making somebody small is the trouble",
+  "small": "no need to be big, first or finished; also when it did not work out",
+  "no_must": "nobody has to feel proud; some people keep it quiet",
+  "help": "help from others does not take away from it"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells own progress, comparing and putting down apart"
+  },
+  "then": {
+   "claim": "explain",
+   "does": "names what has changed between old and new work"
+  },
+  "lost": {
+   "claim": "explain",
+   "does": "finds what a person could be proud of without a win, and what not"
+  },
+  "tell": {
+   "claim": "transfer",
+   "does": "tells good news to somebody whose day went badly"
+  },
+  "mine": {
+   "claim": "produce",
+   "does": "shows something of own, if child wants to"
+  }
+ },
+ "errors": {
+  "misses-the-comparing": {
+   "looks": "takes a sentence about winning for one about own work",
+   "suggests": "winning is own work too",
+   "next": "ask: would the sentence still be true with nobody else there?"
+  },
+  "takes-winning-for-meanness": {
+   "looks": "takes a plain result for an insult",
+   "suggests": "may have learned that one must not say it",
+   "next": "say: a result is not mean; what would make it mean?"
+  },
+  "misses-the-put-down": {
+   "looks": "takes an insult for a comparison",
+   "suggests": "may be used to such words",
+   "next": "ask: how would it be to hear that? | if someone talks to child like that: say it is not their fault, and step in"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "three-ways-to-say-it",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "about": "story",
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "say",
+    "groups": {
+     "own": "looks at own work",
+     "other": "measures against others",
+     "down": "puts somebody down"
+    },
+    "items": [
+     {
+      "t": "In May I swam one length. Now I swim four.",
+      "g": "own"
+     },
+     {
+      "t": "I practiced the hard part until it worked.",
+      "g": "own"
+     },
+     {
+      "t": "I was scared, and I read my poem all the same.",
+      "g": "own"
+     },
+     {
+      "t": "My first cake fell in. This one stands.",
+      "g": "own"
+     },
+     {
+      "t": "I found the mistake myself.",
+      "g": "own"
+     },
+     {
+      "t": "I was the fastest of all.",
+      "g": "other",
+      "e": {
+       "own": "misses-the-comparing"
+      }
+     },
+     {
+      "t": "I got more points than Leo.",
+      "g": "other",
+      "e": {
+       "down": "takes-winning-for-meanness"
+      }
+     },
+     {
+      "t": "I was the only one with no mistakes.",
+      "g": "other",
+      "e": {
+       "own": "misses-the-comparing"
+      }
+     },
+     {
+      "t": "I came second out of thirty.",
+      "g": "other",
+      "e": {
+       "own": "misses-the-comparing"
+      }
+     },
+     {
+      "t": "My tower was taller than theirs.",
+      "g": "other",
+      "e": {
+       "down": "takes-winning-for-meanness"
+      }
+     },
+     {
+      "t": "Leo is hopeless at swimming.",
+      "g": "down"
+     },
+     {
+      "t": "Even a baby could do better than you.",
+      "g": "down",
+      "e": {
+       "other": "misses-the-put-down"
+      }
+     },
+     {
+      "t": "You only won because the others are bad.",
+      "g": "down",
+      "e": {
+       "other": "misses-the-put-down"
+      }
+     },
+     {
+      "t": "That is a silly thing to be proud of.",
+      "g": "down"
+     },
+     {
+      "t": "Do not even try. You will never get it.",
+      "g": "down"
+     }
+    ]
+   }
+  },
+  {
+   "id": "then-and-now",
+   "can": "then",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "two": "an old drawing and a new one",
+      "see": "here the arms start at the shoulder"
+     },
+     {
+      "two": "a page of old handwriting and a new one",
+      "see": "these words have spaces between them"
+     },
+     {
+      "two": "an old story your child wrote and a new one",
+      "see": "this one tells why the dog ran off"
+     },
+     {
+      "two": "a video of a song or a trick from before and one from now",
+      "see": "you no longer stop in the middle"
+     }
+    ]
+   },
+   "materials": "{two}",
+   "setup": "lay them side by side, the older one first | if there is no old one, make one now, write the date on it and look again in a month",
+   "ask": "child looks first | ask: what do you do differently now? how did that come about? who or what helped? | say what you see, with no grade: {see} | ask: what would you like to try next, if anything?",
+   "watch": [
+    {
+     "see": "finds a change and tells how it came",
+     "means": "sees own progress",
+     "next": "write the date and one sentence on the back"
+    },
+    {
+     "see": "likes the old one better",
+     "means": "taste changes; the old one may be better in some way",
+     "next": "ask: what did it have?"
+    },
+    {
+     "see": "finds only faults",
+     "means": "may measure against others or against a picture in the head",
+     "next": "say one plain thing that you see"
+    },
+    {
+     "see": "is not interested",
+     "means": "not now",
+     "next": "put them away; no speech"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no comparing with brother, sister or friend | not about weight or looks"
+  },
+  {
+   "id": "no-medal",
+   "can": "lost",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Ben",
+      "story": "Ben came last in the run. It was the first time that he did not stop to walk.",
+      "could": "running all the way",
+      "empty": "you were the best anyway"
+     },
+     {
+      "who": "Kim",
+      "story": "Kim's team lost. In the middle of the game she told the referee that the ball had touched her hand.",
+      "could": "being honest when it cost something",
+      "empty": "your team really won"
+     },
+     {
+      "who": "Omar",
+      "story": "Omar forgot half of his speech. He took a breath and went on with the end.",
+      "could": "going on",
+      "empty": "nobody noticed a thing"
+     },
+     {
+      "who": "Ana",
+      "story": "Ana's bean plant died. She wrote down every day what she did.",
+      "could": "the notes; now she can find out why",
+      "empty": "it was only a plant"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: {story}",
+   "ask": "ask: is there something {who} could be proud of? what exactly? | could be: {could} | then: does {who} have to be? | answer: no; being let down is all right as well | ask: what would be an empty thing to say to {who}? | such as: {empty}",
+   "watch": [
+    {
+     "see": "names something {who} really did",
+     "means": "looks at the doing, not only at the result",
+     "next": "ask: how would you tell {who}?"
+    },
+    {
+     "see": "says no, because it did not work out",
+     "means": "for many people the result is what counts",
+     "next": "ask: what was the hard part for {who}?"
+    },
+    {
+     "see": "says it was not fair",
+     "means": "may have a point",
+     "next": "ask what makes it so"
+    },
+    {
+     "see": "says everyone is a winner",
+     "means": "kind, and {who} knows it is not so",
+     "next": "ask: what is true and still kind?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "good-news-bad-day",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Leo",
+      "news": "he passed his swimming test",
+      "other": "Sam",
+      "bad": "did not pass",
+      "could": "I passed. I am sorry you have to wait. Shall we practice?"
+     },
+     {
+      "who": "Mia",
+      "news": "she has the big part in the play",
+      "other": "Eva",
+      "bad": "wanted that part",
+      "could": "I got the part. I know you wanted it too."
+     },
+     {
+      "who": "Raj",
+      "news": "his team won",
+      "other": "Nora",
+      "bad": "broke her finger in the same game",
+      "could": "How is your finger? We won in the end."
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: {who} has good news: {news} | but {other} {bad}",
+   "ask": "you are {other}, child is {who} | ask: do you tell it? now or later? how? | child tries it on you | you say in one sentence how that was | could be: {could} | say: hiding it for good is not needed; a friend can be glad later",
+   "watch": [
+    {
+     "see": "tells it plainly and asks about the other",
+     "means": "can hold both",
+     "next": "ask: what would you wish for if it were the other way round?"
+    },
+    {
+     "see": "says nothing at all",
+     "means": "careful",
+     "next": "ask: and if {other} hears it from someone else?"
+    },
+    {
+     "see": "says how good it was, at length",
+     "means": "is full of it, which is normal",
+     "next": "say how it was for you; try a shorter one"
+    },
+    {
+     "see": "says it was nothing, only luck",
+     "means": "may think pride is not allowed",
+     "next": "say: you worked for it; you may say so"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "show-and-say-how",
+   "can": "mine",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "when": [
+      "after school",
+      "at the weekend",
+      "on the phone with someone who lives far away"
+     ],
+     "ask": [
+      "How did you find that out?",
+      "Where did you want to stop?",
+      "What would you do in another way next time?"
+     ]
+    }
+   },
+   "materials": "something child made or can do",
+   "setup": "{when} | only if child wants to show something",
+   "ask": "child shows it and says one thing that was hard | you ask one real question: {ask} | you say what you noticed | no: you are the best; no: so clever | you may show one of yours too",
+   "watch": [
+    {
+     "see": "tells at length",
+     "means": "enjoys it",
+     "next": "listen to the end"
+    },
+    {
+     "see": "says: it is not good",
+     "means": "may be modest, or may want to hear something",
+     "next": "ask: which part do you like most?"
+    },
+    {
+     "see": "does not want to show it",
+     "means": "it is private, or not finished",
+     "next": "fine; say: I would like to see it when you want me to"
+    },
+    {
+     "see": "never finds anything good about self, for weeks",
+     "means": "may be more than modesty",
+     "next": "talk to child's teacher and doctor"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no prize, no wall chart of achievements"
+  }
+ ],
+ "left_out": {
+  "is this real pride or false pride?": "winning may make a person proud too; the harm is in making others small",
+  "what are you proud of, as a duty": "some children do not like to say it"
+ },
+ "sources": [
+  "https://www.scientificamerican.com/article/the-problem-with-telling-children-theyre-better-than-others/"
+ ],
+ "lines": {
+  "say": "what does this sentence do?",
+  "say.own": "it tells what the speaker did, dared or got better at, with nobody else in it",
+  "say.other": "it tells how the speaker did beside others; true and allowed, if nobody is made small",
+  "say.down": "it says that somebody, or what they do, is worth little"
+ }
+}

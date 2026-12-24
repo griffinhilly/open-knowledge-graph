@@ -1,0 +1,148 @@
+{
+ "title": "Recycling and sustainability",
+ "intro": "Your child is learning to reduce first, then reuse, then recycle, so that enough is left for the people who come later. What may go in the bin differs from town to town.",
+ "errors": {
+  "mixes-reuse-and-recycle": {
+   "means": "Both keep a thing out of the trash, so the two are easy to mix.",
+   "next": "Ask, \"Is it still the same thing, or was it melted or mashed into new stuff?\""
+  },
+  "forgets-to-use-less": {
+   "means": "One cannot see a thing that was never bought.",
+   "next": "Ask, \"What would be in the bin if we had not bought it?\""
+  },
+  "bin-solves-all": {
+   "means": "The bin has a friendly sign, so it may seem that everything in it gets recycled and all is well.",
+   "next": "Ask, \"What happens to it next, and what does that cost?\""
+  },
+  "wishes-it-in": {
+   "means": "Putting a thing in the bin and hoping for the best is well meant.",
+   "next": "Ask, \"What do our town's rules say? What if a machine gets caught?\""
+  },
+  "mixes-less-and-again": {
+   "means": "All three save stuff, so they feel like one.",
+   "next": "Ask, \"Was less used from the start, or is something used that was there already?\""
+  },
+  "touches-sharp-things": {
+   "means": "Your child may want to help and not see the danger.",
+   "next": "Practice it with a plastic cup on the floor: \"Stop, step back, call a grown-up.\""
+  }
+ },
+ "tasks": {
+  "which-r": {
+   "title": "Which R?",
+   "about": "This checks whether your child can tell reducing, reusing and recycling apart."
+  },
+  "what-to-do-with-it": {
+   "title": "What to do with it?",
+   "about": "This checks whether your child can choose what to do with a thing and say why."
+  },
+  "one-day-of-wrapping": {
+   "title": "One day of wrapping",
+   "materials": "A clean box, the clean, dry, empty wrapping from one day, paper and a pencil.",
+   "setup": "For one day everyone puts clean, empty wrapping in the box and not in the trash. In the evening lay it on newspaper.",
+   "say": "Ask, \"How much will it be?\" Sort {rule}. Ask, \"{q}\" Choose together one thing to change, small enough to do. Do it for a week, then collect for a day again and compare. Say, \"Nobody has to be perfect, and some wrapping keeps food safe.\"",
+   "values": {
+    "by stuff: paper, metal, plastic, glass": "by stuff: paper, metal, plastic, glass",
+    "by R: could we have done without it, can it be used again, can it only go in the bin": "by R: could we have done without it, can it be used again, can it only go in the bin",
+    "by how long it was of use: minutes, days, years": "by how long it was of use: minutes, days, years",
+    "which pile is the biggest? where did it come from?": "Which pile is the biggest? Where did it come from?",
+    "which one thing could be missing next week?": "Which one thing could be missing next week?",
+    "which thing was made for only a few minutes of use?": "Which thing was made for only a few minutes of use?"
+   },
+   "watch": [
+    {
+     "see": "Finds something that was not needed at all.",
+     "means": "Your child sees the first R.",
+     "next": "Ask, \"How would we do it next time?\""
+    },
+    {
+     "see": "Thinks only of the bin.",
+     "means": "The bin is the best known R.",
+     "next": "Ask, \"What if this had never come into the house?\""
+    },
+    {
+     "see": "Is worried or feels guilty.",
+     "means": "Big problems can weigh on a child.",
+     "next": "Say, \"One family does its share, and towns and factories have theirs.\""
+    }
+   ],
+   "safety": "Only clean, dry things that you have looked through first. No digging in trash cans. Broken glass, cans with sharp edges, needles: your child does not touch them. A grown-up clears them away. Batteries: never in the trash or the recycling bin, never crushed or opened: some can catch fire. A grown-up tapes the ends and takes them to a battery drop-off. A swollen, hot or leaking one: nobody touches it, call a grown-up. A button battery swallowed, or maybe swallowed: emergency room at once, do not wait for signs. National Battery Ingestion Hotline 1-800-498-8666. Plastic bags: danger of choking for small children. Not over a head. Put them away."
+  },
+  "rules-of-our-town": {
+   "title": "The rules of our town",
+   "materials": "The website or leaflet of your town or trash company, paper and pens.",
+   "setup": "You find the page, and your child reads along.",
+   "say": "Ask, \"Which of these may go in our bin: {thing}?\" Write down your guesses, then look each up. Ask, \"Which rule surprised you? Why might they have it?\" Make a sign for the bin: yes, no, ask first. The rules differ from town to town, so a rule from a friend or a film may be wrong here. Ask, \"Where do batteries go in our town?\" Add it to the sign.",
+   "watch": [
+    {
+     "see": "Checks and does not guess.",
+     "means": "Your child has the habit that counts.",
+     "next": "Ask, \"Who else in the house needs to know?\""
+    },
+    {
+     "see": "Wants to put in everything.",
+     "means": "It is well meant.",
+     "next": "Ask, \"What happens at the sorting plant with a wrong thing?\""
+    },
+    {
+     "see": "No rule can be found.",
+     "means": "Some places have no recycling.",
+     "next": "Then make a sign for the first two Rs: use less, use again."
+    }
+   ],
+   "safety": "Broken glass, cans with sharp edges, needles: your child does not touch them. A grown-up clears them away. Batteries: never in the trash or the recycling bin, never crushed or opened: some can catch fire. A grown-up tapes the ends and takes them to a battery drop-off. A swollen, hot or leaking one: nobody touches it, call a grown-up. A button battery swallowed, or maybe swallowed: emergency room at once, do not wait for signs. National Battery Ingestion Hotline 1-800-498-8666."
+  },
+  "three-ways-out": {
+   "title": "Three ways out",
+   "materials": "Paper with three boxes, marked reduce, reuse and recycle, and a pencil.",
+   "setup": "Take this: {thing}.",
+   "say": "Say, \"Find at least one idea for each box.\" Possible ideas: reduce: {r1}. Reuse: {r2}. Recycle: {r3}. Many other answers are right. Ask, \"Which of your ideas saves the most, and why?\" Ask, \"Which one will we really do?\"",
+   "watch": [
+    {
+     "see": "Says that reduce or reuse saves the most.",
+     "means": "Your child knows why the order matters.",
+     "next": "Ask, \"When is recycling the best we can do?\""
+    },
+    {
+     "see": "Fills only the recycle box.",
+     "means": "It is the best known R.",
+     "next": "Ask, \"What if there were no bins at all?\""
+    },
+    {
+     "see": "Has ideas that cost a lot of money.",
+     "means": "New green things also must be made.",
+     "next": "Ask, \"Could something we already have do the job?\""
+    }
+   ],
+   "safety": "Balloon pieces: choking risk for every young child. Clear them away. An idea with heat, scissors or tools: you do that part."
+  }
+ },
+ "lines": {
+  "which-r": "Is this reducing, reusing or recycling? Tap one. Then tap the check mark.",
+  "which-r.red": "This is reduce: less is bought, used or thrown away in the first place.",
+  "which-r.reu": "This is reuse: the same thing is used again, by you or by someone else.",
+  "which-r.rec": "This is recycle: the old thing is taken apart, melted or mashed, and something new is made.",
+  "which-r.r2": "Ten tiny bags need more wrapping than one big one.",
+  "which-r.r13": "The cloth is still the same cloth, only with a new job.",
+  "which-r.r16": "The paper is mashed with water and pressed into a new shape.",
+  "which-r.r18": "Factories can melt it. At home, broken glass does not belong in the bin.",
+  "bin-why.battery": "Where does the battery go? Tap one. Then tap the check mark.",
+  "bin-why.battery.why": "Batteries can start a fire when a truck or machine crushes them.",
+  "bin-why.glass": "What do you do? Tap one. Then tap the check mark.",
+  "bin-why.glass.why": "It cuts, also the people who sort the bin. Most towns do not take broken glass.",
+  "bin-why.number": "What does it tell you? Tap one. Then tap the check mark.",
+  "bin-why.number.why": "Whether your town takes it stands in the town's rules.",
+  "bin-why.jar": "What is the trouble? Tap one. Then tap the check mark.",
+  "bin-why.jar.why": "Empty and rinse it first.",
+  "bin-why.bag": "What is wrong? Tap one. Then tap the check mark.",
+  "bin-why.bag.why": "Put things in loose. Some stores collect the bags.",
+  "bin-why.wish": "What is best? Tap one. Then tap the check mark.",
+  "bin-why.wish.why": "One wrong thing can spoil much of the good stuff.",
+  "bin-why.can": "Which takes far less energy? Tap one. Then tap the check mark.",
+  "bin-why.can.why": "Melting old aluminum takes about 95 percent less energy than making it new.",
+  "bin-why.bottle": "Who uses up less? Tap one. Then tap the check mark.",
+  "bin-why.bottle.why": "No new bottle has to be made, carried and collected for him.",
+  "bin-why.shirts": "What would save the most? Tap one. Then tap the check mark.",
+  "bin-why.shirts.why": "A thing that is not made needs no cotton, no water and no truck."
+ }
+}

@@ -1,0 +1,246 @@
+{
+ "title": "Joining sounds into words",
+ "intro": "Your child is learning that parts of a word, said one after the other, can be pushed together into a word. Big parts are easier to join than single sounds, and you can play with ears only.",
+ "errors": {},
+ "tasks": {
+  "touch-your-eye-brow": {
+   "title": "Touch your eye … brow",
+   "materials": "Nothing needed. Bare feet or hands make it easier to see.",
+   "setup": "Sit facing your child. Show the game once with a word that is not on this card: say \"el … bow\", then \"elbow\", and touch yours. Then keep your hands in your lap and your eyes on your child's face.",
+   "say": "\"Touch your {parts}.\" Leave about one second in the gap. Then ask, \"What is the whole word?\" For you to know: it is \"{word}\", {place}.",
+   "watch": [
+    {
+     "see": "Touches the right place and says \"{word}\".",
+     "means": "Your child may be joining the two parts.",
+     "next": "Try another word with a one-second gap, then a longer gap."
+    },
+    {
+     "see": "Touches {near}.",
+     "means": "Your child may have heard mostly {why}.",
+     "next": "Say it again with a shorter gap, then with no gap."
+    },
+    {
+     "see": "Says \"{word}\" but touches the wrong place.",
+     "means": "Your child joined it well. The body word may be new.",
+     "next": "Show the place and name it."
+    },
+    {
+     "see": "Touches the right place but does not say the word.",
+     "means": "Your child may have joined it, or gone by one part only, such as \"{onepart}\".",
+     "next": "Say the word together, then try another."
+    },
+    {
+     "see": "Says the two parts back with the gap.",
+     "means": "Your child may not know yet that the parts make one word.",
+     "next": "Push your palms together as you say it whole."
+    },
+    {
+     "see": "Says nothing or walks off.",
+     "means": "Your child may be tired, shy or not in the mood. It tells you little about the skill.",
+     "next": "Say the answer yourself in a cheerful voice, and play another day."
+    }
+   ],
+   "values": {
+    "eye ... brow": "eye … brow",
+    "toe ... nail": "toe … nail",
+    "finger ... nail": "finger … nail",
+    "fore ... head": "fore … head"
+   }
+  },
+  "robot-got-it-wrong": {
+   "title": "Robot got it wrong",
+   "materials": "A sock or soft toy to be the robot, or only a robot voice.",
+   "setup": "Say, \"Robot joins words. Robot makes mistakes. You fix them.\" If any of the big words may be new, say them in the normal way on another day first.",
+   "say": "You say the parts: \"{parts}.\" Then the robot says, \"{wrong}!\" Wait. If your child only says no or laughs, ask, \"What should robot say?\" For you to know: the answer is \"{right}\". Robot kept {kept} and changed the other one.",
+   "watch": [
+    {
+     "see": "Says \"{right}\".",
+     "means": "Your child may be listening to both parts.",
+     "next": "Ask, \"Which bit did robot get wrong?\""
+    },
+    {
+     "see": "Says robot is wrong but not what is right.",
+     "means": "Your child may hear that it does not match, or may be used to robot being wrong.",
+     "next": "Say the parts again, closer together."
+    },
+    {
+     "see": "Agrees with \"{wrong}\".",
+     "means": "Your child may have listened to only {kept}, or may trust the robot.",
+     "next": "Say the parts, then \"{wrong}\" again, slowly. Have robot say, \"Oops, is it {right}?\""
+    },
+    {
+     "see": "Gives another silly word.",
+     "means": "Your child may enjoy the mistakes more than the fixing.",
+     "next": "Let your child be the robot, and you fix it."
+    },
+    {
+     "see": "Says nothing or walks off.",
+     "means": "Your child may be tired, shy or not in the mood. It tells you little about the skill.",
+     "next": "Say the answer yourself in a cheerful voice, and play another day."
+    }
+   ],
+   "values": {
+    "tooth ... brush": "tooth … brush",
+    "rain ... coat": "rain … coat",
+    "pan ... cake": "pan … cake",
+    "snow ... ball": "snow … ball",
+    "butter ... fly": "butter … fly"
+   }
+  },
+  "snail-says": {
+   "title": "Snail says",
+   "materials": "Nothing needed.",
+   "setup": "Stand up where the floor is clear. Agree on a move for each of two words, \"{a}\" and \"{b}\". Small moves are fine, such as running on the spot, rolling your arms or pretending to nap. Then say, \"A snail talks very slowly. Do what the snail says.\"",
+   "say": "Say one of the two words in one long breath with no gaps. For \"{a}\", say {sa}. For \"{b}\", say {sb}. Stay still and give no clue, and wait until the word is finished. Do four turns in a mixed order, so that the two words do not simply take turns. Then ask, \"What did the snail say?\"",
+   "watch": [
+    {
+     "see": "Does the right move most times and says the word.",
+     "means": "Your child may hear the whole word inside the slow one.",
+     "next": "Use two new action words without agreeing on them first."
+    },
+    {
+     "see": "Starts moving before the word ends.",
+     "means": "{early}",
+     "next": "{earlynext}"
+    },
+    {
+     "see": "Mixes the two up.",
+     "means": "Your child may hear the start only, or may have forgotten the moves.",
+     "next": "Practice the two moves, then stretch the words less."
+    },
+    {
+     "see": "Does the same move every time.",
+     "means": "Your child may like that move, or may not know the game yet.",
+     "next": "Use two words that sound very different, such as \"sit\" and \"run\"."
+    },
+    {
+     "see": "Does a dance of their own.",
+     "means": "The slow voice may be the fun part.",
+     "next": "Join in, and let your child be the snail."
+    },
+    {
+     "see": "Says nothing or walks off.",
+     "means": "Your child may be tired, shy or not in the mood. It tells you little about the skill.",
+     "next": "Say the answer yourself in a cheerful voice, and play another day."
+    }
+   ],
+   "safety": "Keep the floor clear, away from stairs and sharp corners.",
+   "values": {
+    "sssiiit, like the word sit said slowly, with a short, quick end": "\"sssiiit\", like the word \"sit\" said slowly, with a short, quick end",
+    "sssiiing, like the word sing said slowly": "\"sssiiing\", like the word \"sing\" said slowly",
+    "rrruuunnn, like the word run said slowly": "\"rrruuunnn\", like the word \"run\" said slowly",
+    "rrrooolll, like the word roll said slowly": "\"rrrooolll\", like the word \"roll\" said slowly",
+    "wwwaaavvv, like the word wave said slowly": "\"wwwaaavvv\", like the word \"wave\" said slowly",
+    "wwwaaalk, like the word walk said slowly, with a short, quick end": "\"wwwaaalk\", like the word \"walk\" said slowly, with a short, quick end",
+    "nnnoood, like the word nod said slowly, with a short, quick end": "\"nnnoood\", like the word \"nod\" said slowly, with a short, quick end",
+    "nnnaaap, like the word nap said slowly, with a short, quick end": "\"nnnaaap\", like the word \"nap\" said slowly, with a short, quick end",
+    "the two words are the same until the end, so may be guessing": "The two words are the same until the end, so your child may be guessing.",
+    "say: wait for the end; make the end clear": "Say, \"Wait for the end,\" and make the end clear.",
+    "if the move is right, may have heard the middle, which already tells the two words apart; a move on the very first sound may be a guess": "If the move is right, your child may have heard the middle, which already tells the two words apart. A move on the very first sound may be a guess.",
+    "if right, let it count; if it was the very first sound, say: listen a little longer": "If it is right, let it count. If it was the very first sound, say, \"Listen a little longer.\""
+   }
+  },
+  "three-sound-riddle": {
+   "title": "Guess my word",
+   "materials": "Nothing needed. It is good for waiting in line or walking.",
+   "setup": "For you to know: say sounds, not letter names. Here, {key}. Do one together first: \"shhh … oo\" makes \"shoe\".",
+   "say": "\"Guess my word.\" Then say, \"{parts}.\" Leave less than a second between sounds, and say it twice. Wait about five seconds. The answer is \"{word}\". Do not say what kind of thing it is, or your child can guess from that.",
+   "watch": [
+    {
+     "see": "Says \"{word}\".",
+     "means": "Your child may be holding three sounds and joining them.",
+     "next": "Leave longer gaps, or change places."
+    },
+    {
+     "see": "Says a word that shares some of the sounds, such as \"{near}\".",
+     "means": "Your child joined part of it, or one sound slipped.",
+     "next": "Say, \"Close.\" Stretch the sounds with no gaps and lean on the part that was lost."
+    },
+    {
+     "see": "Says the three sounds back with no word.",
+     "means": "Your child holds the sounds and does not join them yet.",
+     "next": "Run the sounds together in one breath, faster each time."
+    },
+    {
+     "see": "Says any word that comes to mind.",
+     "means": "Your child may be guessing for fun.",
+     "next": "Use two parts for a while, then come back."
+    },
+    {
+     "see": "Gives a word that means something close.",
+     "means": "Your child may be guessing from meaning.",
+     "next": "Say, \"Listen to the sounds only.\""
+    },
+    {
+     "see": "Says nothing or walks off.",
+     "means": "Your child may be tired, shy or not in the mood. It tells you little about the skill.",
+     "next": "Say the answer yourself in a cheerful voice, and play another day."
+    }
+   ],
+   "values": {
+    "mmm ... oo ... nnn": "mmm … oo … nnn",
+    "fff ... ih ... shhh": "fff … ih … shhh",
+    "sss ... uh ... nnn": "sss … uh … nnn",
+    "nnn ... oh ... zzz": "nnn … oh … zzz",
+    "lll ... ee ... fff": "lll … ee … fff",
+    "rrr ... ay ... nnn": "rrr … ay … nnn",
+    "oo is the middle of spoon": "\"oo\" is the sound in the middle of \"spoon\"",
+    "ih is the start of in": "\"ih\" is the sound at the start of \"in\"",
+    "uh is the start of up": "\"uh\" is the sound at the start of \"up\"",
+    "oh is the middle of boat": "\"oh\" is the sound in the middle of \"boat\"",
+    "ee is the middle of feet": "\"ee\" is the sound in the middle of \"feet\"",
+    "ay is the middle of cake": "\"ay\" is the sound in the middle of \"cake\""
+   },
+   "safety": "Near a road, hold hands."
+  },
+  "slide-and-change": {
+   "title": "Slide and change",
+   "materials": "{n} socks or cushions, and a toy or your child's hand to slide.",
+   "setup": "Put them in a row going from your child's left to right. Touch one for each sound as you say it.",
+   "say": "Say, \"{one}.\" Your child slides along the row and says the word, \"{w1}\". If your child does not get it, say it for them and go on. Then touch the {where} one in the row and say, \"Now this one makes a new sound.\" Say, \"{two}.\" Your child slides again. The answer is \"{w2}\".",
+   "watch": [
+    {
+     "see": "Says \"{w2}\" without help.",
+     "means": "Your child may be joining the new sounds afresh.",
+     "next": "Change one more sound and make a silly word."
+    },
+    {
+     "see": "Says \"{w1}\" again.",
+     "means": "Your child may be holding on to the first word.",
+     "next": "Lean on the new sound and say it a little longer."
+    },
+    {
+     "see": "Makes up a word that is not real.",
+     "means": "A made-up word can still be good joining if it has your sounds.",
+     "next": "Listen for your sounds in it, and say what you hear."
+    },
+    {
+     "see": "Slides but does not talk.",
+     "means": "Your child may enjoy the sliding, or be waiting for you.",
+     "next": "Slide and say it together."
+    },
+    {
+     "see": "Names the socks or plays with them.",
+     "means": "The things may be more interesting than the sounds.",
+     "next": "Try it with no things, or on fingers."
+    },
+    {
+     "see": "Says nothing or walks off.",
+     "means": "Your child may be tired, shy or not in the mood. It tells you little about the skill.",
+     "next": "Say the answer yourself in a cheerful voice, and play another day."
+    }
+   ],
+   "safety": "Use things too big to fit in a mouth. Leave nothing on the floor where people walk.",
+   "values": {
+    "sss ... uh ... nnn": "sss … uh … nnn",
+    "rrr ... uh ... nnn": "rrr … uh … nnn",
+    "fff ... ih ... nnn": "fff … ih … nnn",
+    "fff ... ih ... shhh": "fff … ih … shhh",
+    "sss ... ee": "sss … ee",
+    "mmm ... ee": "mmm … ee",
+    "mmm ... oo ... nnn": "mmm … oo … nnn",
+    "mmm ... oo ... sss": "mmm … oo … sss"
+   }
+  }
+ }
+}

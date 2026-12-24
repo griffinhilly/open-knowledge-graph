@@ -1,0 +1,206 @@
+{
+ "title": "Washing hands",
+ "intro": "Germs are far too small to see, most do no harm, and hands can carry the ones that do to the mouth, nose and eyes. Washing means wet, soap, rubbing all over for about 20 seconds, rinsing and drying, at times such as before eating and after the toilet.",
+ "errors": {},
+ "tasks": {
+  "you-tell-me-how": {
+   "title": "You tell me how",
+   "materials": "A sink, soap, a clean towel and a steady stool if needed. For timing: {timer}.",
+   "setup": "Do this {when}. Set the water yourself, cool or a little warm, and test it on your own wrist.",
+   "say": "\"I forgot how. What do I do first? And now?\" Do it as your child says, while your child washes too. Time the rubbing with {timer}. The steps for you: wet, soap, rub everywhere, rinse, dry.",
+   "watch": [
+    {
+     "see": "Leads you through all the steps.",
+     "means": "Your child may know the routine.",
+     "next": "Ask, \"How do we get between the fingers?\""
+    },
+    {
+     "see": "Leaves out the soap.",
+     "means": "Water feels like enough.",
+     "next": "Hold up your hands and ask, \"What takes the dirt off?\" Put the soap where it is easy to see."
+    },
+    {
+     "see": "Is done in a few seconds.",
+     "means": "20 seconds is long.",
+     "next": "Sing it through, or you count while your child rubs."
+    },
+    {
+     "see": "Plays with the water.",
+     "means": "Water is lovely.",
+     "next": "Turn the tap off while you rub, and on again to rinse."
+    },
+    {
+     "see": "Needs help with taps, reach or rubbing.",
+     "means": "Help is part of it.",
+     "next": "Wash together, with your hands around theirs if they like."
+    }
+   ],
+   "safety": "You control the hot tap. Keep the water heater at 120 F (49 C) or lower. Stay beside a child on a stool. Wipe up wet floors."
+  },
+  "spots-to-find": {
+   "title": "Spots to find",
+   "materials": "A thin smear of washable paint, soap, a sink or bowl and an old towel.",
+   "setup": "Put a little paint {spot}, {who}. Let it dry for a minute. Do not point to the place.",
+   "say": "\"Get these hands really clean. {tell}.\" Say no more about where. When your child says it is done, look at all sides together. Is there paint left {spot}?",
+   "watch": [
+    {
+     "see": "Turns the hands and gets it all.",
+     "means": "Your child may know that hands have more than one side.",
+     "next": "Next time, put it in two places."
+    },
+    {
+     "see": "Leaves paint {spot}.",
+     "means": "It is an easy place to miss.",
+     "next": "Show this move: {miss}."
+    },
+    {
+     "see": "Washes only the palms.",
+     "means": "Palms are what we see and use.",
+     "next": "Ask, \"What is on the other side?\""
+    },
+    {
+     "see": "Loves the paint and does not want it off.",
+     "means": "That is fine.",
+     "next": "Make prints first, and wash after."
+    }
+   ],
+   "safety": "Use fingerpaint, or washable paint whose label allows it on hands. Wash it off straight after. Keep it away from eyes and mouth, and leave it out if skin is sore. Use cool or slightly warm water that you have tested. If you use a bowl, take a plastic one, stay beside your child and empty it at once after. Wipe wet floors."
+  },
+  "soap-or-no-soap": {
+   "title": "Soap or no soap",
+   "materials": "You need {on}, a few drops of cooking oil, dish or hand soap, two plastic bowls of slightly warm water and a paper towel.",
+   "setup": "Rub a thin film of oil on both and let your child feel it. One gets rubbed in plain water, the other in water with soap. Start with {first}. Give each the same time, a count to 20.",
+   "say": "Before, ask, \"Which will come clean? Why?\" After, rinse both the same way under the tap, let them drip, then feel them. Ask, \"Which is still slippery?\" Without the rinse, soap itself feels slippery. For you: plain water leaves more oil behind, and soap helps water lift it off. Then say, \"Soap helps lift oil and germs off hands in the same way.\"",
+   "watch": [
+    {
+     "see": "Says the soap got it off.",
+     "means": "Your child may see what soap does.",
+     "next": "Ask, \"So what do we need at the sink?\""
+    },
+    {
+     "see": "Says water got it off too.",
+     "means": "Some does come off with water alone.",
+     "next": "Feel both again, or wipe each with a paper towel and look at the marks."
+    },
+    {
+     "see": "Says the bubbles did it.",
+     "means": "Bubbles come with soap, and the soap does the work.",
+     "next": "Take away most of the bubbles and try again."
+    },
+    {
+     "see": "Is happy just washing.",
+     "means": "That is practice too.",
+     "next": "Wash both together, and ask once which feels slippery."
+    }
+   ],
+   "safety": "Oil on the floor is slippery, so wipe it up. Keep soap away from eyes. Stay beside your child, and empty both bowls at once after. Check for allergies to the oil.",
+   "values": {
+    "the plain water one first": "the plain water one",
+    "the soapy one first": "the soapy one"
+   }
+  },
+  "chalk-on-the-move": {
+   "title": "Chalk on the move",
+   "materials": "Sidewalk chalk in a bright color, and {things}.",
+   "setup": "Rub chalk thickly on {whose}. Then touch {things}. Then shake hands with each other.",
+   "say": "\"Where has the chalk gone? Find every place.\" Then ask, \"We can see chalk. We cannot see germs. What if this had been germs? What could we have done before touching things?\" For you: there are marks on {end} and on both hands, and washing first would have stopped most of it. Then wash and wipe up together.",
+   "watch": [
+    {
+     "see": "Finds the marks and says germs could travel like that.",
+     "means": "Your child may link touch with passing germs on.",
+     "next": "Ask, \"Which things do lots of people touch?\""
+    },
+    {
+     "see": "Finds the marks, and talks only about chalk.",
+     "means": "The chalk is what is there.",
+     "next": "Say, \"Germs ride on hands too, only we cannot see them.\""
+    },
+    {
+     "see": "Says there are no germs, because none can be seen.",
+     "means": "That is sensible, since eyes tell most things.",
+     "next": "Say, \"They are too small to see. Doctors use a microscope.\""
+    },
+    {
+     "see": "Worries about touching things.",
+     "means": "Your child may be frightened.",
+     "next": "Say, \"Most germs do no harm, and washing takes care of it.\" Stop there."
+    }
+   ],
+   "safety": "Keep chalk dust away from faces, and leave this out for a child with asthma. Keep it away from eyes. Bits of chalk are a choking risk for a child under 3 or one who mouths things. Wipe the things and wash hands after. You wipe a light switch yourself, with a dry cloth only."
+  },
+  "what-next-bear": {
+   "title": "What comes next",
+   "materials": "You need {who}, and a cloth as a pretend sink.",
+   "setup": "Act it out: {who} {what}.",
+   "say": "\"What should {who} do next? Why?\" Then {who} does as your child says. For you: {next}.",
+   "watch": [
+    {
+     "see": "Gives the answer with a reason.",
+     "means": "Your child may know what makes washing worth it.",
+     "next": "Ask, \"When else do we wash?\""
+    },
+    {
+     "see": "Gives the answer, with no reason.",
+     "means": "The rule may come before the reason.",
+     "next": "Ask, \"How come?\" Then give one short reason yourself."
+    },
+    {
+     "see": "{slip}.",
+     "means": "{about}.",
+     "next": "{then}"
+    },
+    {
+     "see": "Wants to act out the whole day.",
+     "means": "That is fine.",
+     "next": "Let {who} meet a time to wash and a time with no need to."
+    }
+   ],
+   "safety": "Use pretend food only.",
+   "values": {
+    "a toy bear": "your toy bear",
+    "a doll": "the doll",
+    "goes by what can be seen": "your child may be going by what can be seen",
+    "food comes first, or the dog looked clean": "food may come first, or the dog looked clean",
+    "has learned washing as a rule for everything; no harm done": "washing may have become a rule for everything, and no harm is done",
+    "say: germs are too small to see, so we wash every time": "Say, \"Germs are too small to see, so we wash every time.\"",
+    "ask: where have those hands been? where are they going now?": "Ask, \"Where have those hands been? Where are they going now?\"",
+    "ask: what is on the hands now? where will it go next?": "Ask, \"What is on the hands now? Where will it go next?\"",
+    "say: washing is for certain times; ask: which times do we know?": "Say, \"Washing is for certain times.\" Ask, \"Which times do we know?\""
+   }
+  },
+  "how-did-duck-get-sick": {
+   "title": "How germs travel",
+   "materials": "Two toys or none, and a block, a bowl or anything the story needs.",
+   "setup": "Act the story slowly, {show}. {way}. The next day Duck has the same sickness.",
+   "say": "\"How might the germs have got from Bear to Duck? Show me the way they went.\" Then ask, \"Where could somebody have stopped them?\" Possible places: {stops}.",
+   "watch": [
+    {
+     "see": "Follows the way from one to the other.",
+     "means": "Your child may see how germs can travel by hand.",
+     "next": "Ask, \"Is there a second place to stop them?\""
+    },
+    {
+     "see": "Says it was from what Duck ate or touched.",
+     "means": "That is right for part of the way: germs went from paw to thing to Duck.",
+     "next": "Ask, \"How did the germs get onto it?\""
+    },
+    {
+     "see": "Says Bear was bad.",
+     "means": "Germs are nobody's fault.",
+     "next": "Say, \"Bear did not know. What could Bear do next time?\""
+    },
+    {
+     "see": "Says Duck was out in the cold.",
+     "means": "This is a common idea about being sick.",
+     "next": "Say, \"Maybe. Watch the paws, and let us go through it again.\""
+    },
+    {
+     "see": "Says it just happened.",
+     "means": "The germs cannot be seen.",
+     "next": "Put a paper dot on Bear's paw as the germ and move it along."
+    }
+   ],
+   "safety": "Use pretend food only. A paper dot is a choking risk for a child under 3 or one who mouths things. No scary talk about sickness."
+  }
+ }
+}

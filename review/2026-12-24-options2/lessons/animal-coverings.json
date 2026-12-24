@@ -1,0 +1,11 @@
+{
+ "id": "animal-coverings",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"The fur makes it look pretty\", \"The thick fur keeps it warm in the freezing cold\", \"The fur helps it swim faster\", \"The fur helps it see in the dark\"]",
+   "new": "  options: [\"The fur makes it look pretty\", \"It keeps the bear warm in the cold\", \"The fur helps it swim faster\", \"The fur helps the bear see in the dark\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  }
+ ]
+}

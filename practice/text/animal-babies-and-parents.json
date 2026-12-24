@@ -1,0 +1,223 @@
+{
+ "title": "Animal babies and parents",
+ "intro": "Your child is learning that young animals are the same kind as their parents, even when they look different or someone else looks after them. Some parents care for their young in many ways, some leave them to manage alone, and people make families in many ways too.",
+ "errors": {
+  "goes-by-place": {
+   "means": "Your child may think that a small swimmer must grow into a big swimmer.",
+   "next": "Look in a book at photos of a tadpole growing legs."
+  },
+  "care-mixed-up": {
+   "means": "Your child may not know yet how this animal looks after its young.",
+   "next": "Say the two facts together and act them: a cow gives milk, and a duck sits on her eggs."
+  },
+  "other-animal": {
+   "means": "The name of the young one may be new, or it may be a guess.",
+   "next": "Say the pair together: calf and cow, duckling and duck."
+  }
+ },
+ "tasks": {
+  "what-will-it-grow-into": {
+   "title": "What will it become?",
+   "materials": "Nothing is needed. Small toys or quick drawings help.",
+   "setup": "Tell it like a story: \"{story}.\" Such things do happen.",
+   "say": "Ask, \"When the baby grows up, what animal will it be?\" Then, \"Show me how it moves or sounds.\" Then, \"Who looked after it?\" For you: it will be {grown}. It was that kind from the start. How you can tell when it is grown: {proof}. It was {who} that looked after it. Both things are true: the baby was born one kind, and somebody else took good care of it.",
+   "watch": [
+    {
+     "see": "Says or acts {grown}.",
+     "means": "Your child may know that the kind of animal stays the same whoever looks after it.",
+     "next": "Ask, \"What will its own babies be?\""
+    },
+    {
+     "see": "Says {wrong}.",
+     "means": "Your child may think that whoever takes care of it decides. Many children do.",
+     "next": "Ask, \"What was in the egg or baby from the start?\" Tell what it does when grown: {proof}."
+    },
+    {
+     "see": "Says a bit of both.",
+     "means": "It is a thoughtful idea. A young animal can learn some things from the one who raised it.",
+     "next": "Say, \"It can learn from them. Its body grows into {grown}.\""
+    },
+    {
+     "see": "Calls {who} its mother or parent.",
+     "means": "That is right in the way that matters every day.",
+     "next": "Say, \"Yes, that is who takes care of it. What animal will it be?\""
+    },
+    {
+     "see": "Talks about their own family: adopted, foster, a step-parent, or a parent who is not there.",
+     "means": "It is a real thought, bigger than the game.",
+     "next": "Leave the game and listen. Say, \"Families are made in many ways. The people who care for you are family. Someone who is not with you can be family too.\""
+    }
+   ],
+   "safety": "Tell the story only. Leave wild eggs, nests and young animals alone."
+  },
+  "who-is-this-parent": {
+   "title": "Who is this parent?",
+   "materials": "A pair of rolled socks. A cup and some toys if you like.",
+   "setup": "Clear the floor. Whisper to your child, \"You are {parent}.\" Then whisper what to do: {act}. A tip to pass on: {try}. No words while acting.",
+   "say": "Your child acts, and you or someone who did not hear guesses who it is. Then ask, \"What does the baby get from that?\" For you: it gets {gets}. Then you act another one and your child guesses.",
+   "watch": [
+    {
+     "see": "Shows the care and tells what the baby gets.",
+     "means": "Your child may link what the parent does with what the young one needs.",
+     "next": "Ask, \"What else could this parent do for its baby?\""
+    },
+    {
+     "see": "Shows how the animal moves, without the care.",
+     "means": "The moving is what we notice first.",
+     "next": "Ask, \"Where is your baby? What are you doing for it?\""
+    },
+    {
+     "see": "Gives it milk or a kiss, as people do.",
+     "means": "Your child is starting from what they know.",
+     "next": "{other}"
+    },
+    {
+     "see": "Asks where the mother or father is.",
+     "means": "It is a good question. With some animals one parent does it, with some both, and with some a whole group.",
+     "next": "Say, \"Every kind has its own way, and so do people.\""
+    },
+    {
+     "see": "Something drops or gets left behind, and your child laughs.",
+     "means": "The hard part is the fun part.",
+     "next": "{oops}"
+    }
+   ],
+   "safety": "Clear the floor and stay away from stairs. Small jumps only, and none from furniture.",
+   "values": {
+    "warmth: the egg stays off the ice": "warmth, because the egg stays off the ice",
+    "someone to follow, and warmth under her at night; ducklings find their own food": "someone to follow and warmth under her at night (ducklings find their own food)",
+    "say: this one is still an egg. what does an egg need?": "Say, \"This one is still an egg. What does an egg need?\"",
+    "say: we play that the egg is fine; try once more": "Say, \"We play that the egg is fine. Try once more.\"",
+    "say: yes, she gives milk too, inside the pouch. what else does the pouch do?": "Say, \"Yes, she gives milk too, inside the pouch. What else does the pouch do?\"",
+    "say: the baby is fine; back into the pouch, and hold on with one hand": "Say, \"The baby is fine. Back into the pouch. Hold on with one hand.\"",
+    "say: a robin brings food in its beak. show me that": "Say, \"A robin brings food in its beak. Show me that.\"",
+    "say: fly back and fetch another worm": "Say, \"Fly back and get another worm.\"",
+    "say: crocodiles give no milk. show me what she does with her mouth": "Say, \"Crocodiles give no milk. Show me what she does with her mouth.\"",
+    "say: the baby is fine; pick it up softly": "Say, \"The baby is fine. Pick it up softly.\"",
+    "say: ducks give no milk. show me how she looks after a line of ducklings": "Say, \"Ducks give no milk. Show me how she looks after her ducklings.\"",
+    "say: go back and fetch it": "Say, \"Go back and get it.\""
+   }
+  },
+  "brand-new": {
+   "title": "Brand new babies",
+   "materials": "Nothing is needed. A cushion or blanket can be a nest.",
+   "setup": "Clear the floor. Say, \"These two are brand new.\" Name them: {a}, and {b}.",
+   "say": "Say, \"Be the first baby. What can you do already?\" Then, \"Now be the other one. What can you do?\" Then ask, \"What does each one need somebody to do?\" For you, about {a}: {adoes}. It needs {aneeds}. About {b}: {bdoes}. It needs {bneeds}. Tell what your child does not know, then let them act it.",
+   "watch": [
+    {
+     "see": "Acts the two differently and says what each needs.",
+     "means": "Your child may see that some newborns are more ready than others.",
+     "next": "Ask, \"Which one is a new human baby more like?\" For you: more like {b}, since it needs a lot of care."
+    },
+    {
+     "see": "Has both walk and eat alone.",
+     "means": "Your child may think that all young can manage from the start, or may not know this animal.",
+     "next": "Tell one fact and act it again. For {b}: {bdoes}."
+    },
+    {
+     "see": "Has both lie down and cry.",
+     "means": "Your child may be thinking of a human baby.",
+     "next": "Tell the other fact. For {a}: {adoes}."
+    },
+    {
+     "see": "Likes being the baby and stays in the nest.",
+     "means": "Being looked after feels good.",
+     "next": "Be the parent for a while. Ask, \"What do you need now?\""
+    }
+   ],
+   "safety": "Clear the floor, and no jumping from furniture. Never put a cushion or blanket over a face.",
+   "values": {
+    "nobody; it manages alone": "nobody, because it manages alone"
+   }
+  },
+  "nobody-is-there": {
+   "title": "Nobody is there",
+   "materials": "You need {toy} to do the talking.",
+   "setup": "Sit close together and make {toy} speak.",
+   "say": "In the toy's voice say, \"Oh no, here is {baby}, and nobody is there! Who will feed it?\" Ask, \"What can you tell the toy?\" For you, it can manage: {how}. Then ask, \"Did the mother do anything before she left?\" For you: {before}. Say, \"That is how these animals live. Nothing went wrong.\"",
+   "watch": [
+    {
+     "see": "Says it can feed itself, or that it knows how.",
+     "means": "Your child may see that some young are ready from the start.",
+     "next": "Ask, \"Which animal babies could not do that?\""
+    },
+    {
+     "see": "Wants to take it home and feed it.",
+     "means": "It is a kind wish, and it is what people do.",
+     "next": "Say, \"A wild one does best where it is. What does it find there?\""
+    },
+    {
+     "see": "Says the mother is bad or does not love it.",
+     "means": "Your child is judging by how people live.",
+     "next": "Say, \"Turtles, butterflies and most frogs do it this way. People babies need years of care, and get it from people.\""
+    },
+    {
+     "see": "Is sad, or asks who would look after them.",
+     "means": "Your child may be thinking of their own family.",
+     "next": "Stop the game. Name the people who look after your child, truly and simply."
+    },
+    {
+     "see": "Does not know.",
+     "means": "It is something to learn, not to guess.",
+     "next": "Tell it, then let your child tell {toy}."
+    }
+   ],
+   "safety": "Skip this card if your child has lately lost a parent or been parted from one. If you find a young wild animal alone, such as a fawn, rabbit or bird, do not touch, feed or move it. A parent is often near. If it is hurt, a cat or dog has had it, or its parent lies dead near, call a wildlife rehabilitator and ask before you touch it. Never touch a bat, alive or dead; after any touch call a doctor straight away, bite or no bite. Wash a bite or scratch at once with soap and running water for 15 minutes, then call a doctor straight away.",
+   "values": {
+    "at first it holds on to the jelly or a plant and lives on food left from its egg; after some days it swims and nibbles tiny green bits; some kinds of frogs do stay and help": "at first it holds on to the jelly or a plant and lives on food left from its egg, and after some days it swims and nibbles tiny green bits (some kinds of frogs do stay and help)"
+   }
+  },
+  "same-and-not-the-same": {
+   "title": "Same and not the same",
+   "materials": "Photos showing {pair}, from a library book or found by you beforehand.",
+   "setup": "Lay the photos side by side and name both animals.",
+   "say": "Ask, \"What is the same on the baby and the grown one?\" Then, \"What will have to change as it grows?\" Then, \"What kind of animal will it be when grown? How could you know?\" Looking is not always enough, since nobody could tell it from a tadpole. We learn it by watching one grow. For you, what happens in between: {between}. Look and tell what you both see. Any true difference counts, such as size, color, spots, feathers, legs or tail.",
+   "watch": [
+    {
+     "see": "Finds something the same and something that changes.",
+     "means": "Your child may see that young ones are the same kind and need not look the same.",
+     "next": "Look for a baby that looks even less like its parent."
+    },
+    {
+     "see": "Says only that it is smaller.",
+     "means": "It is true, and it is the first thing to see.",
+     "next": "Say, \"Look at the legs and the color. Are they the same?\""
+    },
+    {
+     "see": "Says they cannot belong together.",
+     "means": "It is a fair idea when they look so different.",
+     "next": "Tell what happens in between: {between}. It is one animal all the way."
+    },
+    {
+     "see": "Says, \"I do not look like my mom or dad.\"",
+     "means": "That is true for many children.",
+     "next": "Say, \"Many people do not. People in a family can look alike or not.\""
+    }
+   ],
+   "safety": "Look at photos, not at nests or dens. Keep well away from a mother animal with young, also a dog or cat you know.",
+   "values": {
+    "it grows taller and heavier; its color may change": "it grows taller and heavier, and its color may change",
+    "the soft down falls out and real feathers grow; then it can fly": "the soft down falls out and real feathers grow, and then it can fly",
+    "it grows back legs, then front legs; the tail shrinks away; it starts to breathe air with lungs": "it grows back legs, then front legs, its tail shrinks away and it starts to breathe air with lungs"
+   }
+  },
+  "find-the-parent": {
+   "title": "Find the parent",
+   "about": "Your child picks the parent when a young animal is named, or the animal that gives a kind of care."
+  }
+ },
+ "lines": {
+  "tadpole": "A tadpole is growing up. Which animal will it be? Tap it.",
+  "tadpole.why": "A tadpole grows into a frog or a toad.",
+  "duckling": "Which animal has ducklings? Tap it.",
+  "duckling.why": "A duck has ducklings.",
+  "calf": "Which of these has a calf? Tap it.",
+  "calf.why": "A young cow is called a calf.",
+  "kitten": "Which of these has kittens? Tap it.",
+  "kitten.why": "A cat has kittens.",
+  "milk": "Which one feeds its babies milk from its body? Tap it.",
+  "milk.why": "Cows, dogs, cats, camels and whales feed their babies milk.",
+  "sits-on-eggs": "Which one sits on its eggs to keep them warm? Tap it.",
+  "sits-on-eggs.why": "A mother duck sits on her eggs and keeps them warm."
+ }
+}

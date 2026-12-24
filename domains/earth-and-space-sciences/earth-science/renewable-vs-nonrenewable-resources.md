@@ -22,45 +22,65 @@ status: validated
 # Renewable vs. Nonrenewable Resources
 
 ## Core Idea
-Earth's natural resources fall into two categories. Renewable resources can be replaced naturally within a human lifetime — sunlight, wind, water, trees, and soil (with care). Nonrenewable resources exist in fixed amounts and take millions of years to form — fossil fuels (coal, oil, natural gas), mineral ores, and certain groundwater reserves. Using nonrenewable resources faster than they can be replaced means they will eventually run out. Understanding this distinction is central to making decisions about energy, land use, and environmental policy.
+Earth's natural resources fall into two categories. Renewable resources are ones that nature brings more of as fast as we need them, or within years or decades: sunlight, wind, flowing water, trees and fish. Some of them, such as trees and fish, run out if we take too much. Nonrenewable resources get no new supply for a very long time: coal, oil, natural gas, uranium and metal ores. In between are soil and deep groundwater, which come back so slowly that they must be used with care. Using nonrenewable resources faster than they can be replaced means they will eventually run out. Understanding this distinction is central to making decisions about energy, land use, and environmental policy.
 
 ## How It's Best Learned
-Bring in examples of both categories: a piece of wood (renewable — trees can be replanted), a lump of coal (nonrenewable — took millions of years to form), a glass of water (renewable in most contexts — the water cycle replenishes it), and a piece of copper wire (nonrenewable ore). Challenge students to classify a list of 15-20 resources. The tricky cases (soil, groundwater, nuclear fuel) generate excellent discussion about what "renewable" really means and the timescales involved.
+1. Play the lake. Twenty beans are fish. Each year take some, then add 1 for every 4 left, never more than 20. Take 4 a year, then 5, then 8. What happens?
+2. Say it in one sentence: it lasts if we take no more than comes back.
+3. Sort 15 things into three groups: keeps coming, comes back slowly, no new supply.
+4. Trace five things at home back to the ground or to a plant: a spoon, a plastic bottle, a shirt, a pencil, paper.
+5. Ask what makes the electricity at your wall socket, and look it up for your area.
+6. Plan the power for an island. Name one good and one bad side of each source.
+
+Beans are a choking risk for a child under 3 or one who mouths things. A bean in the nose or ear swells when damp: do not poke or rinse, and get medical help at once. Use no wires and no sockets, and burn nothing.
+
+Stuck? Ask two questions: how fast does it come back, and how fast do we use it?
 
 ## Common Misconceptions
-- Renewable means unlimited. Renewable resources can be depleted if used faster than they regenerate — forests can be clear-cut faster than they regrow, and even water can be over-extracted.
+- Renewable means unlimited. Renewable resources can be depleted if used faster than they regenerate — forests can be clear-cut faster than they regrow, and even water can be pumped out faster than rain brings it back.
 - Nonrenewable resources will run out tomorrow. They are not in immediate danger of disappearing, but they are finite and diminishing. The concern is both depletion over decades/centuries and the environmental impact of extracting and burning them.
+- Natural gas is renewable since it is natural. It is a fossil fuel.
+- Electricity is a source. It is made from one, such as wind, water, coal or uranium.
+- Recycled means renewable. Metal can be used again, but the ore does not grow back. Burned fuel cannot be used again.
 - All natural resources are either clearly renewable or nonrenewable. Some resources (like soil and groundwater) fall in a gray area — they can regenerate but on timescales of decades to centuries, so they can be effectively nonrenewable if overused.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following is a nonrenewable resource?"
+- question: "Which of these does not come back for millions of years?"
   type: multiple-choice
   options:
-    - "Wind energy"
-    - "Solar energy"
+    - "Wind"
+    - "Sunlight"
     - "Natural gas"
-    - "Timber from managed forests"
+    - "Wood from a forest"
   answer: 2
-  explanation: "Natural gas is a fossil fuel that formed from ancient organic material over millions of years. Once extracted and burned, it cannot be replaced on any human timescale. Wind and solar energy are continuously supplied by nature. Timber from managed forests is renewable if trees are replanted and given time to grow."
+  explanation: "Natural gas was made deep in the ground over millions of years. Once it is burned, it is gone. Wind and sunlight keep coming. Trees grow back if we plant them and wait."
 
-- question: "Why are fossil fuels classified as nonrenewable even though they formed from natural processes?"
+- question: "Coal, oil and natural gas were made by nature. Why are they still called nonrenewable?"
   type: short-answer
-  answer: "Fossil fuels formed from the remains of ancient organisms buried and transformed over millions of years under specific heat and pressure conditions. While the process is natural, it takes far too long (millions of years) to produce new fossil fuels on any human timescale. We are using them thousands of times faster than nature creates them, making them effectively nonrenewable for our purposes."
-  explanation: "This is the key concept — 'renewable' and 'nonrenewable' are defined relative to human timescales. A resource is nonrenewable if we cannot replace it within a human lifetime or even within many generations. Fossil fuels are a one-time inheritance from Earth's geological past."
+  answer: "Nature needs millions of years to make them, and we use them much faster."
+  explanation: "A thing is renewable only if new supply comes about as fast as people need it. The word natural tells where something comes from, not how fast it comes back."
 
-- question: "Renewable resources can never be depleted or used up."
+- question: "Something renewable can never run out."
   type: true-false
   answer: false
-  explanation: "Renewable resources can be depleted if they are consumed faster than they regenerate. Overfishing can collapse fish populations. Clear-cutting forests faster than they can regrow leads to deforestation. Over-pumping groundwater faster than rainfall recharges it can drain aquifers. 'Renewable' means replaceable, not inexhaustible — sustainable management is still required."
+  explanation: "Fish, trees and water from the ground come back only if we do not take them too fast. Off Canada people caught so many cod that few were left. In 1992 the government had to stop the fishing. Sunlight and wind are different: using them today leaves just as much for tomorrow."
 ```
 
 ## Explainer
-Everything humans use — the energy to heat homes, the materials to build them, the food to sustain us — comes from Earth's **natural resources**. Understanding which resources can be replaced and which cannot is one of the most important practical applications of earth science.
+Everything you use comes from the Earth or the sun: food, clothes, spoons and light. Ask of each thing: does it come back, and how fast?
 
-**Renewable resources** are those that nature replenishes on human timescales. Sunlight arrives every day. Wind blows because the Sun unevenly heats Earth's surface. The water cycle continuously recirculates water through evaporation and precipitation. Trees can be replanted and regrown in decades. These resources will not run out as long as the Sun shines and Earth's systems keep functioning. However, "renewable" does not mean "unlimited" — a forest cut down faster than it can regrow is being depleted, and a river drained faster than rainfall replenishes it can dry up. Sustainability means using renewable resources at or below the rate at which they regenerate.
+Some things keep coming, however much we use. These are sunlight, daylight, the sun's warmth on a roof, wind, sea breezes, waves and tides. The sun warms land and water unevenly, and that moves the air. So a wind turbine does not use up tomorrow's wind.
 
-**Nonrenewable resources** exist in finite quantities that took millions of years to accumulate. **Fossil fuels** — coal, oil, and natural gas — are the most important examples. They formed from the remains of ancient plants and marine organisms that were buried, compressed, and heated over millions of years until their organic material transformed into energy-rich hydrocarbons. We are burning through these deposits thousands of times faster than nature created them. When they are gone, there will be no more for millions of years. **Metal ores** (iron, copper, aluminum, gold) are also nonrenewable — they formed through specific geological processes and exist in fixed deposits. While metals can be recycled (unlike fossil fuels, which are destroyed when burned), mining new ore is extracting a finite resource.
+Some things come back if we take them slowly: wood, bamboo, wild berries, fish, clams, and water from a well that rain fills. Say 100 trees grow up each year and people cut 150. The forest gets smaller. Say rain brings 10 pools of water and a farm pumps out 30. The water level sinks.
 
-Some resources occupy a gray area. **Soil** is technically renewable — weathering and biological processes create new soil — but the process takes hundreds to thousands of years per centimeter. Topsoil lost to erosion from poor farming practices is effectively nonrenewable on a human timescale. **Groundwater** in deep aquifers may have accumulated over thousands of years and can be pumped out far faster than rainfall recharges it. These cases show that the renewable/nonrenewable distinction is really about rates: if we use a resource faster than nature replaces it, it behaves as nonrenewable regardless of its technical category.
+Coal, oil and natural gas get no new supply for a very long time. They are called fossil fuels. Coal was made from plants of swamp forests, buried, pressed and heated over millions of years. Planting trees today brings no coal for our grandchildren.
+
+Gasoline is made from oil. Most plastic bottles are made from oil or natural gas. Burning turns fuel into gases and heat, so it cannot be used again.
+
+Iron, copper and gold come from ore, which is rock with metal in it. An old can may become a new can, so less has to be dug out. But the ore does not grow back. Uranium for nuclear power plants comes out of the ground too.
+
+Soil is in between. A layer as thick as a finger can take a hundred years or much more. Some deep water underground also comes back very slowly.
+
+Electricity is made from wind, sun, water, coal, gas or uranium, so ask what makes yours.

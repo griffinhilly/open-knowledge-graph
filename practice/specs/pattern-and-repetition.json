@@ -1,0 +1,438 @@
+{
+ "topic": "pattern-and-repetition",
+ "understand": {
+  "motif": "motif: the one piece that comes back",
+  "moves": "it can be slid (translation), turned (rotation), flipped (reflection) or made bigger and smaller (scaling)",
+  "same": "sliding, turning and flipping keep the size and shape; scaling changes the size",
+  "break": "one break in an even pattern is easy to see, because all the rest is alike"
+ },
+ "can": {
+  "see": {
+   "claim": "recognize",
+   "does": "tells a turned shape from a flipped one"
+  },
+  "name": {
+   "claim": "recognize",
+   "does": "names the move that makes one piece into the next"
+  },
+  "stamp": {
+   "claim": "produce",
+   "does": "makes different patterns from one piece by one rule each"
+  },
+  "unit": {
+   "claim": "explain",
+   "does": "finds the smallest piece that makes the whole pattern"
+  },
+  "brk": {
+   "claim": "explain",
+   "does": "tests what one break does"
+  }
+ },
+ "errors": {
+  "mixes-turn-and-flip": {
+   "looks": "mixes up turning and flipping",
+   "suggests": "both change which way a thing points",
+   "next": "cut a shape out of paper: turn it on the table; then turn it over like a pancake"
+  },
+  "does-not-see-the-slide": {
+   "looks": "misses that the next one points the same way, or calls another move a slide",
+   "suggests": "may look at the row and not at the single piece",
+   "next": "ask: does the second one point just the same way as the first?"
+  },
+  "takes-a-flipped-one": {
+   "looks": "asked for a turned one, picks a flipped one",
+   "suggests": "the two look much alike",
+   "next": "cut the shape out of paper and turn it on the table without lifting it"
+  },
+  "takes-a-turned-one": {
+   "looks": "asked for a flipped one, picks a turned one",
+   "suggests": "the two look much alike",
+   "next": "cut the shape out of paper and turn it over like a pancake"
+  },
+  "takes-another-figure": {
+   "looks": "takes a figure that differs by one square",
+   "suggests": "may look at the rough shape only",
+   "next": "count the squares in each arm and compare them with the top figure"
+  }
+ },
+ "lines": {
+  "which-move": "how do you get from one to the next?",
+  "which-move.sl": "it points the same way as before; it has only moved along",
+  "which-move.tu": "it goes round a middle point",
+  "which-move.fl": "the two are mirror pictures of each other"
+ },
+ "tasks": [
+  {
+   "id": "turned-or-flipped",
+   "can": "see",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "turnOrFlip",
+   "params": {
+    "ask": "any"
+   },
+   "items": 8
+  },
+  {
+   "id": "slide-turn-or-flip",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "which-move",
+    "groups": {
+     "sl": "Slide",
+     "tu": "Turn",
+     "fl": "Flip"
+    },
+    "items": [
+     {
+      "t": "One fence post to the next",
+      "g": "sl",
+      "e": {
+       "tu": "does-not-see-the-slide",
+       "fl": "does-not-see-the-slide"
+      }
+     },
+     {
+      "t": "One window to the next in a long row",
+      "g": "sl",
+      "e": {
+       "tu": "does-not-see-the-slide",
+       "fl": "does-not-see-the-slide"
+      }
+     },
+     {
+      "t": "One rung of a ladder to the next",
+      "g": "sl",
+      "e": {
+       "tu": "does-not-see-the-slide",
+       "fl": "does-not-see-the-slide"
+      }
+     },
+     {
+      "t": "One stamp print to the next, same way up",
+      "g": "sl",
+      "e": {
+       "tu": "does-not-see-the-slide",
+       "fl": "does-not-see-the-slide"
+      }
+     },
+     {
+      "t": "One railroad tie to the next",
+      "g": "sl",
+      "e": {
+       "tu": "does-not-see-the-slide",
+       "fl": "does-not-see-the-slide"
+      }
+     },
+     {
+      "t": "One locker to the next in a school hall",
+      "g": "sl",
+      "e": {
+       "tu": "does-not-see-the-slide",
+       "fl": "does-not-see-the-slide"
+      }
+     },
+     {
+      "t": "One stripe to the next on a crosswalk",
+      "g": "sl",
+      "e": {
+       "tu": "does-not-see-the-slide",
+       "fl": "does-not-see-the-slide"
+      }
+     },
+     {
+      "t": "One blade of a fan to the next",
+      "g": "tu",
+      "e": {
+       "sl": "does-not-see-the-slide",
+       "fl": "mixes-turn-and-flip"
+      }
+     },
+     {
+      "t": "One petal of a daisy to the next",
+      "g": "tu",
+      "e": {
+       "sl": "does-not-see-the-slide",
+       "fl": "mixes-turn-and-flip"
+      }
+     },
+     {
+      "t": "One sail of a windmill to the next",
+      "g": "tu",
+      "e": {
+       "sl": "does-not-see-the-slide",
+       "fl": "mixes-turn-and-flip"
+      }
+     },
+     {
+      "t": "One horse of a merry-go-round to the next",
+      "g": "tu",
+      "e": {
+       "sl": "does-not-see-the-slide",
+       "fl": "mixes-turn-and-flip"
+      }
+     },
+     {
+      "t": "One arm of a pinwheel to the next",
+      "g": "tu",
+      "e": {
+       "sl": "does-not-see-the-slide",
+       "fl": "mixes-turn-and-flip"
+      }
+     },
+     {
+      "t": "The big hand at 12, then at 3",
+      "g": "tu",
+      "e": {
+       "sl": "does-not-see-the-slide",
+       "fl": "mixes-turn-and-flip"
+      }
+     },
+     {
+      "t": "A key in a lock, before and after it opens",
+      "g": "tu",
+      "e": {
+       "sl": "does-not-see-the-slide",
+       "fl": "mixes-turn-and-flip"
+      }
+     },
+     {
+      "t": "Your left hand to your right hand",
+      "g": "fl",
+      "e": {
+       "sl": "does-not-see-the-slide",
+       "tu": "mixes-turn-and-flip"
+      }
+     },
+     {
+      "t": "One wing of a butterfly to the other",
+      "g": "fl",
+      "e": {
+       "sl": "does-not-see-the-slide",
+       "tu": "mixes-turn-and-flip"
+      }
+     },
+     {
+      "t": "A tree to its picture in a still lake",
+      "g": "fl",
+      "e": {
+       "sl": "does-not-see-the-slide",
+       "tu": "mixes-turn-and-flip"
+      }
+     },
+     {
+      "t": "A left shoe to its right shoe",
+      "g": "fl",
+      "e": {
+       "sl": "does-not-see-the-slide",
+       "tu": "mixes-turn-and-flip"
+      }
+     },
+     {
+      "t": "Wet paint on one half of a page, folded over",
+      "g": "fl",
+      "e": {
+       "sl": "does-not-see-the-slide",
+       "tu": "mixes-turn-and-flip"
+      }
+     },
+     {
+      "t": "You to your picture in the mirror",
+      "g": "fl",
+      "e": {
+       "sl": "does-not-see-the-slide",
+       "tu": "mixes-turn-and-flip"
+      }
+     },
+     {
+      "t": "Your left ear to your right ear",
+      "g": "fl",
+      "e": {
+       "sl": "does-not-see-the-slide",
+       "tu": "mixes-turn-and-flip"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-piece-one-rule",
+   "can": "stamp",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r1": "slide it along, always the same way up",
+      "r2": "slide it along, and give it a half turn each time"
+     },
+     {
+      "r1": "turn it a little each time around one fixed corner",
+      "r2": "slide it along, always the same way up"
+     },
+     {
+      "r1": "flip it over each time, like turning a page",
+      "r2": "turn it a little each time around one fixed corner"
+     },
+     {
+      "r1": "slide it along in rows, all lined up",
+      "r2": "the same rows, but push every second row half a step to the side"
+     }
+    ]
+   },
+   "materials": "stiff card, such as a cereal box | scissors | a pencil | two sheets of paper | crayons",
+   "setup": "your child cuts out one lopsided shape as big as a thumb, such as a flag, a boot or a leaf with a bent stalk | mark one side of it with a dot",
+   "ask": "say: trace it again and again by one rule | first sheet: {r1} | second sheet: {r2} | color both as you like | then somebody else looks: can they tell you the rule? | ask: same piece, so why do they look so different?",
+   "watch": [
+    {
+     "see": "keeps to the rule, and another person finds it",
+     "means": "the rule can be seen in the result",
+     "next": "ask for a third rule that you invent together"
+    },
+    {
+     "see": "the dot ends up face down, though the rule was not a flip",
+     "means": "it turned over by accident",
+     "next": "say: dot up means slide or turn; dot down means flipped"
+    },
+    {
+     "see": "all of them look the same whichever rule is used",
+     "means": "the shape is too even, such as a circle or a square",
+     "next": "snip off one corner"
+    },
+    {
+     "see": "leaves the rule halfway",
+     "means": "may have seen something nicer",
+     "next": "ask: is that your new rule? go on with it"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | small pieces: choking risk for a child under 3 or one who mouths things | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "find-the-smallest-piece",
+   "can": "unit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "wrapping paper or a gift bag"
+     },
+     {
+      "thing": "a piece of clothing or a curtain with a printed pattern"
+     },
+     {
+      "thing": "a tiled floor, a wall of bricks or a paved path"
+     },
+     {
+      "thing": "a picture of old tiles with stars and polygons, from a library book on Islamic art"
+     }
+    ]
+   },
+   "materials": "{thing} | two L-shaped strips of paper that make a window you can widen and narrow | paper and pencil",
+   "setup": "if it does not repeat, choose another one | things that hang: go to them, do not take them down",
+   "ask": "say: somebody made this from one piece, again and again | ask: what is the smallest piece you would need? put the window around it | draw or trace it | then: how was it moved: slid, turned, flipped? how far until it comes again, sideways and downward? | test: would copies of your piece, laid side by side, give the whole thing? | more than one piece can be right",
+   "watch": [
+    {
+     "see": "checks the piece by laying it on in thought, sideways and down",
+     "means": "has the idea of the unit",
+     "next": "ask: could half of it be enough if you may flip it?"
+    },
+    {
+     "see": "picks one flower and leaves out the space between",
+     "means": "sees the picture, not the gap",
+     "next": "ask: how far is it to the next one? the gap belongs to the piece"
+    },
+    {
+     "see": "frames a piece that is too big",
+     "means": "it does work, only not the smallest",
+     "next": "ask: is anything in your window there twice?"
+    },
+    {
+     "see": "no repeat can be found",
+     "means": "some prints repeat only after a long way, or not at all",
+     "next": "say so, and try a smaller print"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | paths and streets: a grown-up beside you, away from cars | keep from curtain cords; no climbing"
+  },
+  {
+   "id": "break-it-once",
+   "can": "brk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "brk": "one piece in another color"
+     },
+     {
+      "brk": "one piece turned upside down"
+     },
+     {
+      "brk": "one piece left out"
+     },
+     {
+      "brk": "one piece twice as big"
+     }
+    ]
+   },
+   "materials": "about twenty paper pieces, all alike, not round | seven odd pieces for the row that needs them (another color, or twice as big) | a sheet as a background",
+   "setup": "your child lays an even pattern: five in a row, four rows, equal gaps | somebody who will look at it later stays out of sight",
+   "ask": "ask first: where will people look? point | then change just one thing: {brk} | your child chooses where | call the viewer: what do you see first? | then break six more places | call another viewer | ask: what happened to the first break? | usual result: one break is noticed at once, seven are not | ask: which one would you hang on a wall? any answer",
+   "watch": [
+    {
+     "see": "says that the even part makes the odd one stand out",
+     "means": "sees both sides of the idea",
+     "next": "ask: what is the smallest break that people still notice?"
+    },
+    {
+     "see": "the viewer does not notice it",
+     "means": "the change is small, or the shape looks the same turned round",
+     "next": "choose a bigger change, or pieces with a clear top"
+    },
+    {
+     "see": "likes the even one better",
+     "means": "a good answer; many patterns are loved because they are even",
+     "next": "ask: where would you use it?"
+    },
+    {
+     "see": "breaks it all over at once",
+     "means": "fun, and a test of its own",
+     "next": "ask: is there still a rule to break?"
+    }
+   ],
+   "safety": "small pieces: choking risk for a child under 3 or one who mouths things | scissors blunt, sitting down"
+  }
+ ],
+ "left_out": {
+  "what counts as a pattern": "a word with wide and narrow meanings; not a test item",
+  "spots and stripes on animals": "they are not copies of one piece; in the lesson",
+  "patterns that carry meaning": "needs people who know them; in the lesson"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf",
+  "https://oise.utoronto.ca/site/sites/default/files/2025-02/ISLAMIC-ART-HANDOUT.pdf",
+  "https://emis.univie.ac.at/proceedings/PME28/RR/RR172_Callingham.pdf (summary only)",
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4892450/ (summary only)"
+ ]
+}

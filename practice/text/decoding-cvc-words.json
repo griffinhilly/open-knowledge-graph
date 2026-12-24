@@ -1,0 +1,212 @@
+{
+ "title": "Reading three-letter words",
+ "intro": "Your child is learning to read a short word from left to right by saying each letter's sound and running the sounds together into the word. It works for new and made-up words too, when each letter has its usual sound.",
+ "errors": {},
+ "tasks": {
+  "slide-and-say": {
+   "title": "Slide and say",
+   "materials": "Three paper slips with one small letter on each, to spell {word}. Use only letters whose sounds your child knows.",
+   "setup": "Lay the slips from your child's left to right with gaps. Show no picture, and do not say the word or what kind of thing it is.",
+   "say": "Say, \"Say the first sound and keep it going.\" Then, \"Slide your finger to the next.\" Push the slips together as you go. Ask, \"What word is it?\" For you, it is {word}. If your child is stuck, do it once together: {slow}. The middle sound is {mid}. Then ask, \"What does it mean? Tell me about it.\" The meaning may be new, or your child may know it in another language. Any language counts, and then you tell it. The reading was still right.",
+   "watch": [
+    {
+     "see": "Reads {word}, slowly or at once.",
+     "means": "Your child may be joining the sounds.",
+     "next": "Make a word with one other letter in it."
+    },
+    {
+     "see": "Says three right sounds and no word.",
+     "means": "Your child knows the letters. Joining is a skill of its own.",
+     "next": "Join the first two sounds, hold them, then add the last. On another day join words by ear only."
+    },
+    {
+     "see": "Says a word close to it, such as {near}.",
+     "means": "Your child used some of the letters, and one part slipped.",
+     "next": "Say, \"Nearly!\" Put a finger under the letter that slipped."
+    },
+    {
+     "see": "Says the names of the letters.",
+     "means": "Your child knows them, which is another thing to know about letters.",
+     "next": "Ask, \"What sound does this one have in a word?\""
+    },
+    {
+     "see": "Guesses a word that fits nothing.",
+     "means": "Your child may have learned to guess.",
+     "next": "Cover all but the first letter, then uncover one at a time."
+    },
+    {
+     "see": "Says nothing, or looks at your face.",
+     "means": "It may be new, or your child may be tired or hoping for a hint.",
+     "next": "Look at the paper yourself, wait about five seconds, then do it together."
+    }
+   ],
+   "safety": "Make the slips too big to swallow.",
+   "values": {
+    "a in apple": "like the a in apple",
+    "e in bed": "like the e in bed",
+    "i in sit": "like the i in sit",
+    "o in hot": "like the o in hot",
+    "u in up": "like the u in up"
+   }
+  },
+  "one-letter-makes-it-new": {
+   "title": "Change one letter",
+   "materials": "Five paper slips with these small letters: {slips}. Use only letters whose sounds your child knows.",
+   "setup": "Build {one} and read it together. Lay the other two slips beside it.",
+   "say": "Say, \"Now it says {one}.\" Then, \"Change one letter. Make it say {two}.\" Say {two} once more, a little slower. For you: {ans}. Then your child slides a finger under the word and reads it. Then your child makes a new word for you to read. Silly ones are fine.",
+   "watch": [
+    {
+     "see": "Changes the right letter and reads it.",
+     "means": "Your child may hear where the new sound is and know its letter.",
+     "next": "Try two changes, one after the other."
+    },
+    {
+     "see": "Changes the wrong place.",
+     "means": "Your child may know that something is new, but not where. Here it is {where}.",
+     "next": "Say both words slowly: {one}, {two}. Ask, \"Which part changed?\""
+    },
+    {
+     "see": "Picks the right place and the wrong letter.",
+     "means": "Your child hears the place. The letter is not fixed yet.",
+     "next": "Read what it says now, then try the other slip."
+    },
+    {
+     "see": "Starts again and builds the whole word.",
+     "means": "That works too, and it is more work.",
+     "next": "Ask, \"Which letters were already right?\""
+    },
+    {
+     "see": "Says nothing, or looks at your face.",
+     "means": "It may be new, or your child may be tired or hoping for a hint.",
+     "next": "Look at the paper yourself, wait about five seconds, then do it together."
+    }
+   ],
+   "safety": "Make the slips too big to swallow."
+  },
+  "read-it-do-it": {
+   "title": "Read it, do it",
+   "materials": "Four paper cards with one word on each in small plain letters: {words}. A cushion to use with them.",
+   "setup": "Turn the cards face down. Stand where you cannot see the card.",
+   "say": "Say, \"Take one. Read it quietly. Then do it.\" Your child puts the card down and does it. Say what you saw. Turn the card over together and ask, \"Does it match?\" Then you take a card and do it right or wrong, and your child checks. The words {pair} start the same, so the first letter is not enough.",
+   "watch": [
+    {
+     "see": "Does what the card says.",
+     "means": "Your child may have read it and understood it.",
+     "next": "Make new cards together with other action words."
+    },
+    {
+     "see": "Does another one that starts the same.",
+     "means": "Your child may be using the first letter and guessing the rest.",
+     "next": "Say, \"Right start! Slide to the last letter.\""
+    },
+    {
+     "see": "Reads it out loud first.",
+     "means": "That is fine. It is still reading.",
+     "next": "Go on."
+    },
+    {
+     "see": "Reads it right and does not know what to do.",
+     "means": "The word may be new.",
+     "next": "Show it, and use it in a sentence."
+    },
+    {
+     "see": "Does something of their own choice.",
+     "means": "Moving is more fun than reading.",
+     "next": "Do three free moves, then one card."
+    },
+    {
+     "see": "Says nothing, or looks at your face.",
+     "means": "It may be new, or your child may be tired or hoping for a hint.",
+     "next": "Look at the paper yourself, wait about five seconds, then do it together."
+    }
+   ],
+   "safety": "Make the cards too big to swallow. Clear the floor and stay away from stairs. Run on the spot. Hugs are only for a toy, a cushion or somebody who says yes."
+  },
+  "names-from-the-moon": {
+   "title": "Names from the moon",
+   "materials": "Two {who}. Two paper name tags with small letters: {n1} and {n2}. Use only letters whose sounds your child knows.",
+   "setup": "Put a tag on each. Say, \"They come from the moon. Nobody knows their names.\"",
+   "say": "Ask, \"What is this one called? Read to find out.\" Then ask about the other. For you: {key}. Then your child makes up a moon name with three letters, and you read it exactly as written.",
+   "watch": [
+    {
+     "see": "Reads both names.",
+     "means": "Your child may be using the letters, since these names cannot be remembered or guessed.",
+     "next": "Let your child make a harder name for you."
+    },
+    {
+     "see": "Turns it into a real word.",
+     "means": "Your child is looking for sense, which is good in a story.",
+     "next": "Say, \"It is a moon name. What do the letters say?\""
+    },
+    {
+     "see": "Reads the first letter and makes up the rest.",
+     "means": "Your child may lean on the start of a word.",
+     "next": "Slide on and ask, \"What does the last letter say?\""
+    },
+    {
+     "see": "Swaps two letters round, or takes b for d.",
+     "means": "The order or the shapes slipped.",
+     "next": "Put a finger under the first letter. Leave b and d out for some days."
+    },
+    {
+     "see": "Says these are not words.",
+     "means": "That is true.",
+     "next": "Say, \"Right, they are names. Do you want to rename them?\""
+    },
+    {
+     "see": "Says nothing, or looks at your face.",
+     "means": "It may be new, or your child may be tired or hoping for a hint.",
+     "next": "Look at the paper yourself, wait about five seconds, then do it together."
+    }
+   ],
+   "safety": "Make the tags too big to swallow. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "zat rhymes with cat; mub rhymes with tub": "zat rhymes with cat, and mub rhymes with tub",
+    "vop rhymes with top; fep rhymes with step": "vop rhymes with top, and fep rhymes with step",
+    "nup rhymes with cup; lig rhymes with big": "nup rhymes with cup, and lig rhymes with big",
+    "sab rhymes with cab; rop rhymes with top": "sab rhymes with cab, and rop rhymes with top"
+   }
+  },
+  "toy-wrote-the-label": {
+   "title": "Toy wrote the label",
+   "materials": "A {thing} you have at home, a paper label with {wrong} in small plain letters, and a pen.",
+   "setup": "Put the label on the {thing}. Let a soft toy be proud of it.",
+   "say": "In the toy's voice say, \"I wrote a label!\" Ask, \"Read it with your finger. What does it say?\" Wait. Then ask, \"What did Toy want to write? Which letter changes?\" For you: it says {wrong}, which is {mean}. To fix it, change {fix}. Your child tells you or writes the new letter.",
+   "watch": [
+    {
+     "see": "Reads {wrong} and finds the letter to change.",
+     "means": "Your child may be reading all the letters, not the thing.",
+     "next": "Your child writes a wrong label for you to catch."
+    },
+    {
+     "see": "Says {thing}.",
+     "means": "Your child may be reading the thing, not the letters. Most of us would.",
+     "next": "Cover the {thing}, slide a finger under the label and ask, \"What do the letters say?\""
+    },
+    {
+     "see": "Says it is wrong, but not where.",
+     "means": "Your child sees or hears that something is off.",
+     "next": "Say {wrong} and {thing} slowly. Ask, \"Where are they different?\""
+    },
+    {
+     "see": "Reads {wrong} and wants to keep it.",
+     "means": "It is a funny label.",
+     "next": "Keep it, and write the right one beside it."
+    },
+    {
+     "see": "Says nothing, or looks at your face.",
+     "means": "It may be new, or your child may be tired or hoping for a hint.",
+     "next": "Look at the paper yourself, wait about five seconds, then do it together."
+    }
+   ],
+   "safety": "Make the label big enough that it cannot be swallowed. Sit down to use the pen. If you use a cup, make it plastic, not glass. If you use a bag, make it cloth or paper, never plastic.",
+   "values": {
+    "the middle letter: a out, u in": "the middle letter, with a out and u in",
+    "the middle letter: o out, a in": "the middle letter, with o out and a in",
+    "the middle letter: a out, e in": "the middle letter, with a out and e in",
+    "the last letter: t out, g in": "the last letter, with t out and g in",
+    "the last letter: p out, d in": "the last letter, with p out and d in"
+   }
+  }
+ }
+}

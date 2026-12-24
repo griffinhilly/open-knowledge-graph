@@ -1,0 +1,234 @@
+{
+ "topic": "simple-repeating-patterns",
+ "understand": {
+  "how-many": "some patterns have two things in the part that repeats, some have three",
+  "same-kind": "two rows are the same kind when the same part of it repeats in the same way, whatever they are made of",
+  "short": "a long row can be told in a few words: the part that repeats, and how many times"
+ },
+ "can": {
+  "size": {
+   "claim": "recognize",
+   "does": "hears how many come before it starts again"
+  },
+  "kind": {
+   "claim": "explain",
+   "does": "finds two rows that go the same way though the things differ"
+  },
+  "short": {
+   "claim": "explain",
+   "does": "tells a row in a short way so that someone can build it"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "before-it-starts-again",
+   "can": "size",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "row": "clap, stamp, clap, stamp, clap, stamp",
+      "n": "two",
+      "unit": "clap, stamp",
+      "all": "six"
+     },
+     {
+      "row": "clap, stamp, pat knees, clap, stamp, pat knees, clap, stamp, pat knees",
+      "n": "three",
+      "unit": "clap, stamp, pat knees",
+      "all": "nine"
+     },
+     {
+      "row": "moo, quack, moo, quack, moo, quack",
+      "n": "two",
+      "unit": "moo, quack",
+      "all": "six"
+     },
+     {
+      "row": "moo, quack, meow, moo, quack, meow, moo, quack, meow",
+      "n": "three",
+      "unit": "moo, quack, meow",
+      "all": "nine"
+     },
+     {
+      "row": "hands up, touch nose, wiggle, hands up, touch nose, wiggle, hands up, touch nose, wiggle",
+      "n": "three",
+      "unit": "hands up, touch nose, wiggle",
+      "all": "nine"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "sit facing each other | no longer stop between rounds",
+   "ask": "adult does, evenly: {row} | ask: how many different things do I do before it starts again? show me with fingers, or do them once | answer: {n}: {unit}",
+   "watch": [
+    {
+     "see": "shows {n}, or does the part once",
+     "means": "may hear the part that repeats",
+     "next": "child makes one up with two or three things"
+    },
+    {
+     "see": "says {all}, or counts every one",
+     "means": "a true count of all of them | another question",
+     "next": "do one round only, stop: that is one time; now listen to it go round"
+    },
+    {
+     "see": "says two each time, or three each time",
+     "means": "may be a guess: it is always one or the other",
+     "next": "do a row of the other kind straight after: which one was longer before it began again?"
+    },
+    {
+     "see": "joins in and keeps it going",
+     "means": "has the beat",
+     "next": "stop together, ask what comes round each time"
+    }
+   ],
+   "safety": "sit or stand on a floor that does not slip | stamp softly"
+  },
+  {
+   "id": "two-of-a-kind-rows",
+   "can": "kind",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r1": "spoon, cup, spoon, cup, spoon, cup",
+      "r2": "sock, block, sock, block, sock, block",
+      "r3": "spoon, cup, sock, spoon, cup, sock",
+      "ans": "the top and the middle row",
+      "lure": "the top and the bottom row",
+      "why": "two things take turns",
+      "need": "5 spoons, 5 cups that do not break, 5 socks, 3 blocks"
+     },
+     {
+      "r1": "spoon, cup, block, spoon, cup, block",
+      "r2": "spoon, cup, spoon, cup, spoon, cup",
+      "r3": "leaf, big stone, stick, leaf, big stone, stick",
+      "ans": "the top and the bottom row",
+      "lure": "the top and the middle row",
+      "why": "three things go round",
+      "need": "5 spoons, 5 cups that do not break, 2 blocks, 2 leaves you know are safe, 2 big stones, 2 short sticks with no sharp ends"
+     },
+     {
+      "r1": "shoe, book, shoe, book, shoe, book",
+      "r2": "shoe, book, sock, shoe, book, sock",
+      "r3": "lid, spoon, lid, spoon, lid, spoon",
+      "ans": "the top and the bottom row",
+      "lure": "the top and the middle row",
+      "why": "two things take turns",
+      "need": "5 clean shoes, 5 books, 2 socks, 3 lids, 3 spoons"
+     },
+     {
+      "r1": "sock, shoe, book, sock, shoe, book",
+      "r2": "cup, spoon, block, cup, spoon, block",
+      "r3": "sock, shoe, sock, shoe, sock, shoe",
+      "ans": "the top and the middle row",
+      "lure": "the top and the bottom row",
+      "why": "three things go round",
+      "need": "5 socks, 5 clean shoes, 2 books, 2 cups that do not break, 2 spoons, 2 blocks"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "sit side by side | three rows, one under the other, left to right | top: {r1} | middle: {r2} | bottom: {r3}",
+   "ask": "read each row aloud together | ask: two of these rows go the same way. Which two? | then: how are they the same? | answer: {ans}, because in both {why}",
+   "watch": [
+    {
+     "see": "picks {ans}, tells how they go",
+     "means": "may see the pattern apart from the things",
+     "next": "child makes one more row of that kind from other things"
+    },
+    {
+     "see": "picks {lure}",
+     "means": "they share some of the same things | sensible, another kind of same",
+     "next": "act out each row: clap for its first thing, stamp for its second, pat knees for a third if it has one: which two go alike?"
+    },
+    {
+     "see": "picks right, cannot say why",
+     "means": "one of three, so may be a guess | or seeing before telling",
+     "next": "push each row into its groups; how many in a group?"
+    },
+    {
+     "see": "says none are the same",
+     "means": "true: the things are different",
+     "next": "say: not what they are made of; how they go"
+    }
+   ],
+   "safety": "small objects | choking risk for a child under 3 or one who mouths things | use big blocks, socks or spoons | things from outdoors: wash hands after"
+  },
+  {
+   "id": "tell-it-short",
+   "can": "short",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "row": "spoon, cup, spoon, cup, spoon, cup, spoon, cup",
+      "short": "spoon, cup, four times",
+      "need": "8 spoons, 8 cups that do not break"
+     },
+     {
+      "row": "sock, block, spoon, sock, block, spoon, sock, block, spoon",
+      "short": "sock, block, spoon, three times",
+      "need": "6 socks, 6 blocks, 6 spoons"
+     },
+     {
+      "row": "book, sock, book, sock, book, sock",
+      "short": "book, sock, three times",
+      "need": "6 books, 6 socks"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "back to back | in front of child, a finished row: {row} | in front of adult, the same things in a pile",
+   "ask": "say: tell me your row, so that I can make the same one. Use as few words as you can | adult builds just what is said, no more | then turn round and compare the two rows | one short way: {short}",
+   "watch": [
+    {
+     "see": "says the part that repeats and how many times",
+     "means": "may see the row as one part, made again and again",
+     "next": "swap: child builds from what adult says"
+    },
+    {
+     "see": "says the part, not how many times",
+     "means": "has the part that repeats",
+     "next": "ask: when do I stop?"
+    },
+    {
+     "see": "names every thing, one by one",
+     "means": "it works | the long way",
+     "next": "say: that is right; is there a part you said again and again?"
+    },
+    {
+     "see": "names the kinds only, such as spoons and cups",
+     "means": "may take the order for granted",
+     "next": "adult puts all of one kind first; compare: what did I need to know?"
+    }
+   ],
+   "safety": "small objects | choking risk for a child under 3 or one who mouths things | use big blocks, socks or spoons"
+  }
+ ],
+ "left_out": {
+  "what comes next with two things, splitting a row into its groups": "ab-repeating-patterns",
+  "making and mending a taking-turns row": "simple-ab-patterns",
+  "a hidden thing, adding a third, three-thing rows on the screen": "abc-repeating-patterns",
+  "going on, looking ahead and back": "extending-patterns",
+  "own patterns, building from a beat": "extending-and-creating-patterns",
+  "rows that differ only in color": "some children see colors differently"
+ }
+}

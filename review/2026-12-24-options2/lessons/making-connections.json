@@ -1,0 +1,11 @@
+{
+ "id": "making-connections",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"We have cold water at home\", \"I have read many lines today\", \"I get cold hands when I am nervous\", \"Hands have five fingers each\"]",
+   "new": "  options: [\"We have cold water at home\", \"I have read many lines of a book today\", \"I get cold hands when I am nervous\", \"Hands have five fingers each\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

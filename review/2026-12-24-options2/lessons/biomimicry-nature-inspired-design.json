@@ -1,0 +1,17 @@
+{
+ "id": "biomimicry-nature-inspired-design",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Glue\", \"A hook-and-loop fastener (Velcro)\", \"A zipper\", \"A magnet\"]",
+   "new": "  options: [\"Glue\", \"Velcro\", \"A zipper\", \"A magnet\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"It keeps the animal warm\", \"It carries the plant's seeds to new places\", \"It helps the plant drink water\", \"It scares animals away\"]",
+   "new": "  options: [\"It keeps the animal warm\", \"It carries seeds to new places\", \"It helps the plant drink water\", \"It scares animals away\"]",
+   "why": "Question 4: the right option was clearly the longest."
+  }
+ ]
+}

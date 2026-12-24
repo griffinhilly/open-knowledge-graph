@@ -28,12 +28,24 @@ status: validated
 A number line represents numbers in order on a line, showing their sequence and spacing. Number lines help visualize addition and subtraction as movements and support skip-counting.
 
 ## How It's Best Learned
-Tape a 0–20 number line on the floor with evenly spaced marks. The learner stands on 7 and takes 4 steps to the right, saying "one, two, three, four" with each step, and lands on 11. Then they walk 12 − 4 to the left. Once walking feels easy, move to a paper number line and draw the hops as arcs.
+You need tape or a long paper strip with marks for 0 to 20, every step the same size. Use a paper slip as the measure. With little room, use a strip on the table and hop with a finger, or a toy too big to swallow. Small objects, crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Keep tape flat with loose ends stuck down. Clear the floor, use bare feet or non-slip socks, and stay away from stairs.
+
+1. Walk along the line and say the numbers. Toward 20 they get greater, and toward 0 they get less.
+2. Stand on 7. Both feet still is zero hops. Take 4 hops toward 20, counting one, two, three, four. You land on 11.
+3. Ask for a bet before the hops.
+4. From 12, take 4 hops toward 0. You land on 8.
+5. Ask how far it is from 6 to 11: 5 hops. Count hops, not marks.
+6. Draw the hops as bows on a paper line.
+7. Last, use a strip with only 0 and 20. Ask where 10 lives, then fold the strip end to end and see.
+
+If your child is stuck, try one hop, then two. Or draw bows and count them.
 
 ## Common Misconceptions
-- When you hop, you count the number you start on as "one." (The first hop lands on the next number. Starting at 7 and counting 7 as "one" lands you on 10 for 7 + 4, which is one short.)
-- The marks can be spaced any way you like. (The marks must be evenly spaced, so each hop of one is the same length everywhere on the line.)
-- A number line starts at 1. (This number line starts at 0. The distance from 0 to 1 is one hop, just like every other hop.)
+- Counts the start as one: from 7, says "one" on 7 and lands on 10 for 7 + 4. Have your child stand still on 7: zero hops so far. The first hop lands on 8.
+- Counts marks to tell how far, and says 6 from 6 to 11. Draw each hop as a bow and count the bows: 5.
+- Draws the marks with uneven spaces. Use a paper slip as the measure for each step.
+- Leaves out 0 and begins with 1. This line begins at 0, and from 0 to 1 is one hop like any other.
+- Hops toward the wrong end. Walk the line once and listen: getting more, getting less.
 
 ## Questions
 
@@ -66,7 +78,7 @@ Tape a 0–20 number line on the floor with evenly spaced marks. The learner sta
 - question: "On a number line, you move to the left to add a number and to the right to subtract a number."
   type: true-false
   answer: false
-  explanation: "This is reversed. Addition means moving to the right (toward larger numbers), and subtraction means moving to the left (toward smaller numbers). A common confusion is that 'going back' sounds like subtracting, but 'back' on a number line means left, which is indeed subtraction — the issue is applying this correctly. Adding always increases the value, so you move in the direction of bigger numbers: right."
+  explanation: "This is reversed. Addition means moving to the right (toward larger numbers), and subtraction means moving to the left (toward smaller numbers). Going back means moving left, toward 0, and that fits taking away. Adding one or more takes you to a greater number, so you move right. Adding 0 means no hop at all."
 
 - question: "Why is a number line more useful than just knowing which number comes next when counting?"
   type: short-answer

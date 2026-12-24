@@ -1,0 +1,173 @@
+{
+ "title": "Naming your feelings",
+ "intro": "Naming a feeling means finding a word, sign, picture or sound for it, and the person who feels it decides on the word. A word lets others know and helps with asking, two feelings can come together, and nobody has to say what they feel.",
+ "errors": {},
+ "tasks": {
+  "more-than-bad": {
+   "title": "More than bad",
+   "materials": "A toy as Mo, or a picture book page.",
+   "setup": "Tell or act this out: {event}. Mo says, \"I feel ... I do not know the word.\"",
+   "say": "\"Which word could Mo use?\" Wait. If none comes, offer two words and let your child choose or find another. Words that could fit: {words}.",
+   "watch": [
+    {
+     "see": "Uses a closer word.",
+     "means": "Your child has it ready.",
+     "next": "Use the same word about yourself this week."
+    },
+    {
+     "see": "Says only good or bad.",
+     "means": "That is a fair word.",
+     "next": "Say, \"Yes.\" Then offer one of these words: {words}."
+    },
+    {
+     "see": "Picks the last word you said.",
+     "means": "Your child may be echoing.",
+     "next": "Another day, say the words in another order."
+    },
+    {
+     "see": "Says a word you did not expect.",
+     "means": "Your child may have a reason.",
+     "next": "Ask, \"What makes Mo feel that?\""
+    }
+   ]
+  },
+  "both-at-once": {
+   "title": "Both at once",
+   "materials": "A toy as Lulu, and two cups or two cushions.",
+   "setup": "Say, \"{event}.\" Each cup is one feeling Lulu might have.",
+   "say": "\"What goes in the first cup? Is there another feeling for the second?\" One cup may stay empty. For you to know, it could be {pair}.",
+   "watch": [
+    {
+     "see": "Gives two feelings, or one for each cup.",
+     "means": "Your child may see that feelings can mix.",
+     "next": "Ask, \"Which one is bigger just now?\""
+    },
+    {
+     "see": "Gives one.",
+     "means": "One is fine.",
+     "next": "Say, \"Lulu whispers that there is a little one too.\""
+    },
+    {
+     "see": "Says Lulu has to choose.",
+     "means": "Your child may think one feeling pushes out the other.",
+     "next": "Hold both cups up and say, \"Lulu has both.\""
+    },
+    {
+     "see": "Fills the cups with toys.",
+     "means": "The cups are nice.",
+     "next": "Let it be. Tell the story again without cups."
+    }
+   ],
+   "safety": "Use plastic cups."
+  },
+  "i-feel-and-i-want": {
+   "title": "I feel and I want",
+   "materials": "A sock on your hand as Pip.",
+   "setup": "Act this out: {event}. Pip only makes a noise: \"Mmmgh.\"",
+   "say": "\"I hear you, Pip. I do not know what you mean.\" Ask your child, \"What could Pip say?\" One way is, \"{feel}. {want}.\" Then do what Pip asks.",
+   "watch": [
+    {
+     "see": "Gives Pip a feeling and a wish.",
+     "means": "Your child joins the two.",
+     "next": "Ask, \"What if the answer is not now?\""
+    },
+    {
+     "see": "Gives only a wish.",
+     "means": "That already helps.",
+     "next": "Say the wish back, then guess at the feeling, such as \"{feel}.\""
+    },
+    {
+     "see": "Gives only a feeling.",
+     "means": "That is half of it.",
+     "next": "Have Pip say, \"Yes! And I want ...\" Your child ends it."
+    },
+    {
+     "see": "Goes on making the noise.",
+     "means": "Noises tell something too.",
+     "next": "Make it together, then say one sentence for Pip."
+    }
+   ],
+   "values": {
+    "please look with me": "Please look with me"
+   }
+  },
+  "no-word-needed": {
+   "title": "No word needed",
+   "materials": "Paper and crayons, if you are using a color.",
+   "setup": "Choose a calm moment {time}. You go first.",
+   "say": "\"If today were {way}, mine would be like this.\" Show yours. Then ask, \"Do you want to do one?\" Do not guess what it means.",
+   "watch": [
+    {
+     "see": "Shows one.",
+     "means": "Your child found a way to tell.",
+     "next": "Copy it with care and say, \"Like this?\""
+    },
+    {
+     "see": "Shows one and gives a word.",
+     "means": "Your child has both.",
+     "next": "Say the word back."
+    },
+    {
+     "see": "Does something silly.",
+     "means": "That is fine.",
+     "next": "Do it too."
+    },
+    {
+     "see": "Does not want to.",
+     "means": "That is fine. Nobody has to tell.",
+     "next": "Say, \"Okay.\" Do yours again another day."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Keep this as a relaxed talk with no testing and no score. Stop when your child wants to. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "is-my-guess-right": {
+   "title": "Is my guess right?",
+   "materials": "Nothing.",
+   "setup": "Use this when something like this really happens. Start with small feelings. If your child is hurt or very upset, comfort first and talk later.",
+   "say": "Say what you saw, then your guess, such as \"{saw}. {guess}.\" Then ask, \"Or is it something else?\" Wait. Your child's word wins.",
+   "watch": [
+    {
+     "see": "Says yes.",
+     "means": "The word may fit, or yes is easy to say.",
+     "next": "Use the word once more later that day."
+    },
+    {
+     "see": "Says no, or gives another word.",
+     "means": "Your child knows better than you.",
+     "next": "Say, \"Ah, thank you,\" and use your child's word."
+    },
+    {
+     "see": "Gets more upset.",
+     "means": "Talking is too much now.",
+     "next": "Stop talking and stay near."
+    },
+    {
+     "see": "Says nothing.",
+     "means": "Your child may not know, or may not want to say.",
+     "next": "Say, \"You do not have to tell me.\""
+    },
+    {
+     "see": "Strong feelings get in the way of play, sleep or eating on most days.",
+     "means": "It is worth a word with someone who knows children's health.",
+     "next": "Talk to your child's doctor."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Never tell your child what they feel. Keep no score.",
+   "values": {
+    "you went quiet when the game stopped": "You went quiet when the game stopped",
+    "you are jumping up and down": "You are jumping up and down",
+    "you pushed the plate away": "You pushed the plate away"
+   }
+  }
+ }
+}

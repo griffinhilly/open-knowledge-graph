@@ -1,0 +1,389 @@
+{
+ "topic": "counting-sequence-to-twenty",
+ "understand": {
+  "after-ten": "the list goes on after ten in a fixed order: eleven to twenty",
+  "names": "eleven and twelve have names of their own | thirteen to nineteen each hold a small number, then teen",
+  "ten-and": "each number from eleven to nineteen is ten and some more"
+ },
+ "can": {
+  "stretch": {
+   "claim": "produce",
+   "does": "carries on through eleven to twenty from a start partway"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "hears a made-up teen word and gives the real one"
+  },
+  "ten-and": {
+   "claim": "transfer",
+   "does": "names ten and some more as one number"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "keeps the count to twenty going while doing something"
+  },
+  "next": {
+   "claim": "recognize",
+   "does": "picks the number that comes next, ten to twenty"
+  }
+ },
+ "errors": {
+  "said-the-last-word": {
+   "looks": "picks the number just heard",
+   "suggests": "may be repeating, not going on",
+   "next": "take turns: adult says one number, child says the next"
+  },
+  "went-back": {
+   "looks": "picks the number before the last one",
+   "suggests": "may be unsure which way the count goes",
+   "next": "say the last two numbers again, then wait for the next"
+  },
+  "skipped-one": {
+   "looks": "picks the number after the next one",
+   "suggests": "may leave out a number here",
+   "next": "say the three numbers around the gap together"
+  },
+  "far-off": {
+   "looks": "picks a number much too far on",
+   "suggests": "may be guessing",
+   "next": "use a shorter part of the count"
+  },
+  "started-again": {
+   "looks": "picks one",
+   "suggests": "may know the list only from the start",
+   "next": "give a longer running start: eight, nine, ten"
+  }
+ },
+ "tasks": [
+  {
+   "id": "pick-up-the-count",
+   "can": "stretch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "doing": [
+      "walking along",
+      "tapping your knees",
+      "putting away the laundry"
+     ]
+    },
+    "rows": [
+     {
+      "start": "eight, nine, ten",
+      "stop": "sixteen",
+      "rest": "eleven, twelve, thirteen, fourteen, fifteen, sixteen",
+      "hard": "thirteen or fifteen",
+      "hardwhy": "these two do not sound like three and five",
+      "near": "twelve, thirteen, fourteen, fifteen",
+      "made": "threeteen"
+     },
+     {
+      "start": "ten, eleven",
+      "stop": "seventeen",
+      "rest": "twelve, thirteen, fourteen, fifteen, sixteen, seventeen",
+      "hard": "thirteen or fifteen",
+      "hardwhy": "these two do not sound like three and five",
+      "near": "twelve, thirteen, fourteen, fifteen",
+      "made": "threeteen"
+     },
+     {
+      "start": "twelve, thirteen",
+      "stop": "eighteen",
+      "rest": "fourteen, fifteen, sixteen, seventeen, eighteen",
+      "hard": "fifteen",
+      "hardwhy": "it does not sound like five",
+      "near": "fourteen, fifteen, sixteen",
+      "made": "fiveteen"
+     },
+     {
+      "start": "fifteen, sixteen",
+      "stop": "twenty",
+      "rest": "seventeen, eighteen, nineteen, twenty",
+      "hard": "twenty",
+      "hardwhy": "the teen words stop here and a new word comes",
+      "near": "eighteen, nineteen, twenty",
+      "made": "tenteen"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "{doing} together | adult starts the count, child goes on",
+   "ask": "adult says: {start} | stops and waits | child goes on to {stop} | answer: {rest}",
+   "watch": [
+    {
+     "see": "says all of {rest}",
+     "means": "this part of the list may be firm",
+     "next": "start one number later, or give only one number to start from"
+    },
+    {
+     "see": "stops or leaves one out near {hard}",
+     "means": "{hardwhy}",
+     "next": "say {near} together a few times, then try again"
+    },
+    {
+     "see": "makes up a word, such as {made}",
+     "means": "has heard how the words are built | not careless",
+     "next": "say the real word, let child go on from there"
+    },
+    {
+     "see": "goes back to one",
+     "means": "may know the list as one long chain",
+     "next": "let child do it, listen for where it breaks"
+    },
+    {
+     "see": "says nothing",
+     "means": "may not know it is their turn",
+     "next": "say the next number too, then point to child"
+    }
+   ],
+   "safety": "outside: away from traffic | clear floor"
+  },
+  {
+   "id": "toys-own-word",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "said": "twelve, threeteen, fourteen",
+      "wrong": "threeteen",
+      "right": "thirteen"
+     },
+     {
+      "said": "fourteen, fiveteen, sixteen",
+      "wrong": "fiveteen",
+      "right": "fifteen"
+     },
+     {
+      "said": "ten, oneteen, twelve",
+      "wrong": "oneteen",
+      "right": "eleven"
+     },
+     {
+      "said": "eleven, twoteen, thirteen",
+      "wrong": "twoteen",
+      "right": "twelve"
+     },
+     {
+      "said": "eighteen, nineteen, tenteen",
+      "wrong": "tenteen",
+      "right": "twenty"
+     }
+    ]
+   },
+   "materials": "a soft toy or sock puppet",
+   "setup": "toy is learning to count | it says one number its own way",
+   "ask": "toy says slowly: {said} | ask: which word did the toy make up? what do we say? | then say the right words together | answer: not {wrong}, but {right}",
+   "watch": [
+    {
+     "see": "says {right}",
+     "means": "may know the real word",
+     "next": "child plays the toy and makes up a word for adult to find"
+    },
+    {
+     "see": "hears {wrong}, cannot give the real word",
+     "means": "may hear that something is off before having the word",
+     "next": "say the number before it, then the real word, together"
+    },
+    {
+     "see": "says it sounds fine",
+     "means": "the made-up word makes sense | child may say it that way too",
+     "next": "say both, slowly; tell which one people use"
+    },
+    {
+     "see": "laughs and makes up more",
+     "means": "playing with how the words are built",
+     "next": "enjoy a few, then count the real words once"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "ten-and-some",
+   "can": "ten-and",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "one",
+      "n": "eleven",
+      "hear": "the name gives no clue: it has to be learned"
+     },
+     {
+      "k": "two",
+      "n": "twelve",
+      "hear": "the name gives little clue: it has to be learned"
+     },
+     {
+      "k": "three",
+      "n": "thirteen",
+      "hear": "the first part is three, said another way"
+     },
+     {
+      "k": "four",
+      "n": "fourteen",
+      "hear": "four can be heard in it"
+     },
+     {
+      "k": "five",
+      "n": "fifteen",
+      "hear": "the first part is five, said another way"
+     },
+     {
+      "k": "six",
+      "n": "sixteen",
+      "hear": "six can be heard in it"
+     },
+     {
+      "k": "seven",
+      "n": "seventeen",
+      "hear": "seven can be heard in it"
+     },
+     {
+      "k": "nine",
+      "n": "nineteen",
+      "hear": "nine can be heard in it"
+     }
+    ]
+   },
+   "materials": "hands | if hands do not have ten fingers: ten socks in a row, and more socks",
+   "setup": "sit side by side | adult holds up ten fingers and keeps them up",
+   "ask": "say: here are ten | ask child to put up {k} more beside them | ask: ten and {k}, what number is that? | answer: {n} | {hear}",
+   "watch": [
+    {
+     "see": "says {n} without counting the ten",
+     "means": "may see the number as ten and some",
+     "next": "ask: and with one more finger?"
+    },
+    {
+     "see": "counts every finger from one, gets {n}",
+     "means": "sound way to find out",
+     "next": "next time say ten, touch the hands, go on from there"
+    },
+    {
+     "see": "says ten and {k}, or a word like ten-{k}",
+     "means": "has the idea | the usual word is what is missing",
+     "next": "say: yes, and we call it {n}"
+    },
+    {
+     "see": "says another number",
+     "means": "words may not be firm here, or a finger was missed",
+     "next": "count on together from ten, one finger at a time"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "twenty-steps",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "start": "the bed",
+      "kind": "tiny heel-to-toe steps"
+     },
+     {
+      "start": "the kitchen door",
+      "kind": "tiny heel-to-toe steps"
+     },
+     {
+      "start": "a tree outside",
+      "kind": "giant steps"
+     },
+     {
+      "start": "a tree outside",
+      "kind": "ordinary steps"
+     }
+    ]
+   },
+   "materials": "a toy or shoe to mark the guess",
+   "setup": "start at {start} | choose a clear, straight way with room for the whole walk | if there is not room, go along a longer wall or a hallway",
+   "ask": "ask: where will you be after twenty {kind}? put the marker there | then child walks and counts aloud, one number for each step | adult walks beside, does not count",
+   "watch": [
+    {
+     "see": "one word for each step, all the way to twenty",
+     "means": "may hold the list while doing something else",
+     "next": "look at the marker: was the guess too near, too far or just right?"
+    },
+    {
+     "see": "words run ahead of the feet",
+     "means": "list may be fine | matching is a separate skill",
+     "next": "slow down: step, say, step, say"
+    },
+    {
+     "see": "count breaks between ten and twenty",
+     "means": "that part may not be firm when busy",
+     "next": "stand still, say that part together, walk on"
+    },
+    {
+     "see": "reaches twenty and keeps counting",
+     "means": "may know more of the list",
+     "next": "let it go on; note where it breaks"
+    },
+    {
+     "see": "far from the marker",
+     "means": "says nothing about counting | a guess is only a guess",
+     "next": "guess again from the same start"
+    }
+   ],
+   "safety": "clear floor, non-slip feet | outside: hold hands near traffic"
+  },
+  {
+   "id": "next-after-ten",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "nextNumber",
+   "params": {
+    "min": 10,
+    "max": 19,
+    "run": 3
+   },
+   "items": 6
+  },
+  {
+   "id": "next-with-no-run-up",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "nextNumber",
+   "params": {
+    "min": 11,
+    "max": 19,
+    "run": 1
+   },
+   "items": 6
+  }
+ ],
+ "left_out": {
+  "counting twenty objects": "counting-objects-to-20",
+  "one to ten": "counting-sequence-to-ten",
+  "puppet that slips on screen": "the count to twenty is long to sit through, and most slips would fall before eleven",
+  "reading 11 to 20": "reading numbers is a different skill",
+  "sounding out thirteen against thirty": "later topic"
+ }
+}

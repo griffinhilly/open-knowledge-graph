@@ -1,0 +1,533 @@
+{
+ "topic": "stars-and-constellations",
+ "understand": {
+  "sun": "stars are huge, hot balls of glowing gas | the sun is one of them, and by far the nearest",
+  "far": "stars look like dots because they are so far away",
+  "day": "they are there in the day too; the bright sky hides them",
+  "picture": "a constellation is a picture people see from Earth; its stars are mostly not near each other",
+  "place": "which star pictures you see depends on where you live and on the time of year",
+  "color": "blue stars are the hottest, red ones the coolest"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells stars from other lights in the sky and from star pictures"
+  },
+  "true": {
+   "claim": "recognize",
+   "does": "tells what is true about stars"
+  },
+  "far": {
+   "claim": "explain",
+   "does": "shows why a huge star looks like a dot"
+  },
+  "side": {
+   "claim": "explain",
+   "does": "finds that a star picture falls apart from another place"
+  },
+  "find": {
+   "claim": "produce",
+   "does": "finds one star picture in the real sky, or on a map for their place"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "makes a star picture and a story of their own"
+  }
+ },
+ "errors": {
+  "calls-it-a-star": {
+   "looks": "calls a planet, the moon, a satellite or a meteor a star",
+   "suggests": "may think that every light in the night sky is a star",
+   "next": "ask: does it move while we watch? does it make its own light, far beyond the planets?"
+  },
+  "not-the-sun-a-star": {
+   "looks": "does not count a real star, often the sun",
+   "suggests": "may think stars are small, or only come out at night",
+   "next": "say: the sun is a star seen from close by"
+  },
+  "mixes-star-and-picture": {
+   "looks": "mixes up one star and a picture made of stars",
+   "suggests": "the names sound alike",
+   "next": "ask: is that the name of one dot, or of many dots together?"
+  },
+  "other-wrong-idea": {
+   "looks": "calls a wrong statement true",
+   "suggests": "it may look that way from Earth",
+   "next": "read the reason, then find it in the lesson"
+  },
+  "doubts-a-true-one": {
+   "looks": "calls a true statement false",
+   "suggests": "may not have met this fact yet",
+   "next": "read the reason, then find it in the lesson"
+  },
+  "does-not-know-the-name": {
+   "looks": "puts a named star or star picture with the other things",
+   "suggests": "may not have met this name yet",
+   "next": "find it on a star map together | ask: is it one dot, or many dots together?"
+  }
+ },
+ "lines": {
+  "sky-lights": "what is it: a star, a picture made of stars, or something else?",
+  "sky-lights.star": "a star: a huge ball of hot gas that makes its own light",
+  "sky-lights.picture": "a star picture: people joined several stars in their minds and gave the picture a name",
+  "sky-lights.other": "not a star: it is much closer to us than the stars at night",
+  "star-true": "is this true about stars?",
+  "star-true.yes": "true: stars are huge balls of hot gas, and many are bigger than our sun",
+  "star-true.no": "not true: stars are huge balls of gas, all much farther away than the moon, and at very different distances",
+  "sky-lights.venus": "not a star: the evening star is the planet Venus, shining with light from the sun",
+  "sky-lights.meteor": "not a star: a bit of rock or dust burning up in the air above us",
+  "star-true.sun": "true: the sun is a star, the one nearest to us",
+  "star-true.day": "true: they go on shining, but the bright sky hides them",
+  "star-true.heat": "true: blue stars are the hottest, red ones the coolest",
+  "star-true.air": "true: the light wobbles on its way through moving air",
+  "star-true.place": "true: which stars you can see depends on where on Earth you live",
+  "star-true.dayno": "not true: stars shine all day; the bright sky hides them"
+ },
+ "tasks": [
+  {
+   "id": "star-picture-or-other",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "sky-lights",
+    "groups": {
+     "star": "a star",
+     "picture": "a star picture",
+     "other": "something else"
+    },
+    "items": [
+     {
+      "t": "the sun",
+      "g": "star",
+      "e": {
+       "picture": "mixes-star-and-picture",
+       "other": "not-the-sun-a-star"
+      }
+     },
+     {
+      "t": "Sirius, bright and bluish white",
+      "g": "star",
+      "e": {
+       "picture": "mixes-star-and-picture",
+       "other": "does-not-know-the-name"
+      }
+     },
+     {
+      "t": "the North Star",
+      "g": "star",
+      "e": {
+       "picture": "mixes-star-and-picture",
+       "other": "does-not-know-the-name"
+      }
+     },
+     {
+      "t": "Betelgeuse, huge and red",
+      "g": "star",
+      "e": {
+       "picture": "mixes-star-and-picture",
+       "other": "does-not-know-the-name"
+      }
+     },
+     {
+      "t": "Orion the hunter",
+      "g": "picture",
+      "e": {
+       "star": "mixes-star-and-picture",
+       "other": "does-not-know-the-name"
+      }
+     },
+     {
+      "t": "the Southern Cross",
+      "g": "picture",
+      "e": {
+       "star": "mixes-star-and-picture",
+       "other": "does-not-know-the-name"
+      }
+     },
+     {
+      "t": "the Big Dipper, also called the Plough",
+      "g": "picture",
+      "e": {
+       "star": "mixes-star-and-picture",
+       "other": "does-not-know-the-name"
+      }
+     },
+     {
+      "t": "Scorpius the scorpion",
+      "g": "picture",
+      "e": {
+       "star": "mixes-star-and-picture",
+       "other": "does-not-know-the-name"
+      }
+     },
+     {
+      "t": "the evening star",
+      "g": "other",
+      "e": {
+       "star": "calls-it-a-star",
+       "picture": "mixes-star-and-picture"
+      },
+      "w": "venus"
+     },
+     {
+      "t": "a shooting star",
+      "g": "other",
+      "e": {
+       "star": "calls-it-a-star",
+       "picture": "mixes-star-and-picture"
+      },
+      "w": "meteor"
+     },
+     {
+      "t": "the moon",
+      "g": "other",
+      "e": {
+       "star": "calls-it-a-star",
+       "picture": "mixes-star-and-picture"
+      }
+     },
+     {
+      "t": "a satellite crossing the sky",
+      "g": "other",
+      "e": {
+       "star": "calls-it-a-star",
+       "picture": "mixes-star-and-picture"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "true-about-stars",
+   "can": "true",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "star-true",
+    "groups": {
+     "yes": "true",
+     "no": "not true"
+    },
+    "items": [
+     {
+      "t": "The sun is a star.",
+      "g": "yes",
+      "e": {
+       "no": "not-the-sun-a-star"
+      },
+      "w": "sun"
+     },
+     {
+      "t": "Stars are still in the sky at midday.",
+      "g": "yes",
+      "e": {
+       "no": "doubts-a-true-one"
+      },
+      "w": "day"
+     },
+     {
+      "t": "Many stars are bigger than the sun.",
+      "g": "yes",
+      "e": {
+       "no": "doubts-a-true-one"
+      }
+     },
+     {
+      "t": "Blue stars are hotter than red stars.",
+      "g": "yes",
+      "e": {
+       "no": "doubts-a-true-one"
+      },
+      "w": "heat"
+     },
+     {
+      "t": "Some stars seen in Australia never rise in Canada.",
+      "g": "yes",
+      "e": {
+       "no": "doubts-a-true-one"
+      },
+      "w": "place"
+     },
+     {
+      "t": "Moving air makes stars seem to twinkle.",
+      "g": "yes",
+      "e": {
+       "no": "doubts-a-true-one"
+      },
+      "w": "air"
+     },
+     {
+      "t": "Stars are small.",
+      "g": "no",
+      "e": {
+       "yes": "other-wrong-idea"
+      }
+     },
+     {
+      "t": "Stars switch off in the morning.",
+      "g": "no",
+      "e": {
+       "yes": "other-wrong-idea"
+      },
+      "w": "dayno"
+     },
+     {
+      "t": "All stars are the same distance from us.",
+      "g": "no",
+      "e": {
+       "yes": "other-wrong-idea"
+      }
+     },
+     {
+      "t": "Stars in one picture always lie close together.",
+      "g": "no",
+      "e": {
+       "yes": "other-wrong-idea"
+      }
+     },
+     {
+      "t": "Most stars at night are nearer than the moon.",
+      "g": "no",
+      "e": {
+       "yes": "other-wrong-idea"
+      }
+     },
+     {
+      "t": "A star has five points.",
+      "g": "no",
+      "e": {
+       "yes": "other-wrong-idea"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "same-size-far-away",
+   "can": "far",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "mugs",
+      "safe": "walk with the mug, do not throw it"
+     },
+     {
+      "things": "balls",
+      "safe": "keep balls off stairs and paths where people walk"
+     },
+     {
+      "things": "shoes",
+      "safe": "shoes off the stairs, where someone could trip"
+     }
+    ]
+   },
+   "materials": "two {things} of the same size",
+   "setup": "{safe} | one stays near, on a table | the other goes as far away as you can put it: the end of a hall, across a yard | stand by the near one and close one eye",
+   "ask": "ask: which one can you hide behind your thumb? try both, with your arm stretched out | ask: is the far one smaller? how do you know? | then ask: the sun is a star. why does it look so big, and the other stars like dots? | answer: the sun is much nearer; the others are so far that even huge ones look like dots",
+   "watch": [
+    {
+     "see": "says it only looks small, and links that to the stars",
+     "means": "may understand size and distance together",
+     "next": "ask: could a star that looks dim be bigger than one that looks bright? | answer: yes, if it is much farther away"
+    },
+    {
+     "see": "says the far one is smaller",
+     "means": "that is what the eye tells us",
+     "next": "walk over, or fetch it and put the two side by side"
+    },
+    {
+     "see": "says stars are small suns",
+     "means": "half right: many are smaller than the sun, many are bigger, all are huge",
+     "next": "ask: how many Earths fit side by side across the sun? | about 109"
+    },
+    {
+     "see": "the thumb hides both",
+     "means": "the near one is too small or too far",
+     "next": "go closer to the near one"
+    }
+   ],
+   "safety": "nothing left lying where someone could trip | nothing breakable thrown | never try this with the sun"
+  },
+  {
+   "id": "the-picture-falls-apart",
+   "can": "side",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "shape": "three in a row with one on each side, like Orion's belt between a shoulder and a foot"
+     },
+     {
+      "shape": "a zigzag, like the W of Cassiopeia"
+     },
+     {
+      "shape": "a kite with one extra, like the five stars of the Southern Cross"
+     }
+    ]
+   },
+   "materials": "five small things that can stand, such as cups, blocks or bottle tops on blocks | a table",
+   "setup": "child crouches at one end of the table, one eye closed, eyes about two hands higher than the table top, so that things farther away look higher | you move the five things nearer and farther, as child directs, until from there they make {shape}, some near, some far | small steps",
+   "ask": "ask: does everyone see {shape}? go to the side of the table and look | ask: what happened? | answer: from the side it is a different picture; nothing moved but us | ask: what does that tell us about star pictures? | answer: their stars can be far apart, one behind another; the picture is there only from where we stand",
+   "watch": [
+    {
+     "see": "says the picture depends on where you look from",
+     "means": "has the main idea",
+     "next": "ask: would someone near another star see our Orion? | answer: no, the stars would stand in other places"
+    },
+    {
+     "see": "sets them all in one line at the same distance",
+     "means": "easier, but then it hardly changes from the side",
+     "next": "say: let us put two of them far back; how do we fix the picture?"
+    },
+    {
+     "see": "says the stars moved",
+     "means": "natural: the picture did change",
+     "next": "go back to the first place and look again"
+    },
+    {
+     "see": "finds it hard to see the picture",
+     "means": "low light, or both eyes open",
+     "next": "hold a phone camera where child's eye was"
+    }
+   ],
+   "safety": "bottle tops and small blocks: choking risk for a child under 3 or one who mouths things | nothing made of glass"
+  },
+  {
+   "id": "find-one-tonight",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "picture": "the Big Dipper, seven stars like a pan with a bent handle",
+      "where": "for places north of the equator; from most of the southern half it is low or never up",
+      "how": "look toward the north; from Canada and most of Europe it is up on every clear night, farther south it is best from March to June",
+      "turn": "it can stand on its handle or hang upside down, depending on the hour"
+     },
+     {
+      "picture": "the Southern Cross, four bright stars like a kite and one faint one",
+      "where": "for places south of the equator; north of it seen only from warm places in or near the tropics, low in the south",
+      "how": "look toward the south; from about 35 degrees south, such as New Zealand and the far south of Australia, it is up on every clear night, elsewhere best from April to June",
+      "turn": "two bright stars beside it, the Pointers, help to tell it from other crosses"
+     },
+     {
+      "picture": "Orion, three stars in a short straight row with bright stars around it",
+      "where": "for nearly everywhere on Earth",
+      "how": "best on evenings from December to March; in June it is hardly to be seen at all",
+      "turn": "in the south Orion stands on his head; near the equator he can lie on his side"
+     }
+    ]
+   },
+   "materials": "warm clothes | a star map for your own place and month, on paper or in an app; many are free",
+   "setup": "choose a clear night, away from bright lamps | wait ten minutes, so your eyes get used to the dark | {where}",
+   "ask": "ask: can you find {picture}? | {how} | then ask: which star in it is the brightest? are they all the same color? | {turn}",
+   "watch": [
+    {
+     "see": "finds it and can show you how",
+     "means": "can match a map to the sky",
+     "next": "ask: look again in two hours: where has it gone? why? | answer: Earth has turned"
+    },
+    {
+     "see": "sees other pictures in it",
+     "means": "just what people have always done",
+     "next": "ask for its name; other peoples gave these stars other names too"
+    },
+    {
+     "see": "cannot find it",
+     "means": "clouds, city light, trees, or the wrong month for your place",
+     "next": "look up which bright picture is up tonight where you are, and look for that one"
+    },
+    {
+     "see": "points to a bright light that does not twinkle",
+     "means": "may be a planet",
+     "next": "check on the map: planets are often brighter and steadier"
+    }
+   ],
+   "safety": "an adult goes along; stay away from roads, water and drops | begin only after the sun has set; never look at the sun, with or without a map or an app"
+  },
+  {
+   "id": "a-picture-of-your-own",
+   "can": "own",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dots": "a spoonful of dry rice or beans",
+      "make": "let them fall on the paper from low down, then put a dot where each one lies, take them off again"
+     },
+     {
+      "dots": "nothing else",
+      "make": "close your eyes and tap the pencil lightly on the paper about fifteen times, with someone holding the paper"
+     }
+    ]
+   },
+   "materials": "dark paper and something light to draw with, or white paper and a pencil | {dots}",
+   "setup": "{make}",
+   "ask": "ask: what do you see in the dots? join some of them | not every dot has to be used | then: what is it called, and how did it get into the sky? tell or write the story",
+   "watch": [
+    {
+     "see": "sees something and tells a story",
+     "means": "just how star pictures began",
+     "next": "turn the paper upside down, as if seen from the other half of the world: what is it now?"
+    },
+    {
+     "see": "sees nothing",
+     "means": "dots are only dots at first",
+     "next": "turn the paper, or choose just four dots"
+    },
+    {
+     "see": "copies one they know",
+     "means": "a fine way in",
+     "next": "ask: what would someone see who had never heard of it?"
+    },
+    {
+     "see": "wants yours",
+     "means": "it is nice to compare",
+     "next": "make one each from the same dots"
+    }
+   ],
+   "safety": "dry rice or beans: choking risk for a child under 3 or one who mouths things; not in ears or nose; sweep up after"
+  }
+ ],
+ "left_out": {
+  "how to find north or south by the stars": "differs between the halves of the world; later topic",
+  "how stars live and die": "later topic",
+  "horoscopes": "not science",
+  "why the sky changes through the year": "needs the trip around the sun; named in the lesson"
+ },
+ "sources": [
+  "https://spaceplace.nasa.gov/constellations/en/",
+  "https://openstax.org/books/astronomy-2e/pages/17-2-colors-of-stars",
+  "https://earthsky.org/favorite-star-pattern/the-southern-cross-signpost-of-southern-skies"
+ ]
+}

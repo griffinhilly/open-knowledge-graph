@@ -1,0 +1,430 @@
+{
+ "topic": "expanded-feelings-vocabulary",
+ "understand": {
+  "why": "a closer word can help you see what is going on, and helps others know what you need",
+  "mix": "two or more feelings can be there at once; often there is no single right word",
+  "time": "it can take a while to find a word, and no word is fine too",
+  "jealous": "many people say jealous both for wanting what another has and for fearing to lose someone; some keep envious for the first",
+  "other": "languages cut feelings up in different ways; a word from home counts"
+ },
+ "can": {
+  "word": {
+   "claim": "recognize",
+   "does": "matches a feeling word to its meaning"
+  },
+  "strong": {
+   "claim": "recognize",
+   "does": "puts feeling words in order from weak to strong"
+  },
+  "fit": {
+   "claim": "explain",
+   "does": "finds closer words for bad or good and says what makes them fit"
+  },
+  "use": {
+   "claim": "produce",
+   "does": "makes a small story in which a new word fits"
+  },
+  "home": {
+   "claim": "transfer",
+   "does": "collects words from other people and languages"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "picks a word close to the right one",
+   "suggests": "may know the mood and not yet the difference",
+   "next": "ask: what has to happen for each of the two words?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a word far from the clue",
+   "suggests": "the word may be new",
+   "next": "use the word in three small sentences today"
+  },
+  "starts-at-the-end": {
+   "looks": "goes from strong to weak",
+   "suggests": "may have started at the other end",
+   "next": "ask: which is the smallest feeling? start there"
+  },
+  "swaps-two-steps": {
+   "looks": "two words changed places",
+   "suggests": "the two may seem equally strong",
+   "next": "say both in one sentence: a bit uneasy, or terrified; which would make you run?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-word",
+   "can": "word",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "about": "story",
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "word",
+    "pairs": [
+     {
+      "q": "You hoped for something, and it did not happen.",
+      "a": "disappointed",
+      "near": [
+       "frustrated",
+       "homesick"
+      ]
+     },
+     {
+      "q": "You keep trying, and something keeps getting in the way.",
+      "a": "frustrated",
+      "near": [
+       "disappointed",
+       "overwhelmed"
+      ]
+     },
+     {
+      "q": "Something you feared turned out fine.",
+      "a": "relieved",
+      "near": [
+       "grateful",
+       "hopeful"
+      ]
+     },
+     {
+      "q": "Somebody helped you, and you are glad they did.",
+      "a": "grateful",
+      "near": [
+       "relieved",
+       "proud"
+      ]
+     },
+     {
+      "q": "You think you did something wrong and wish you had not.",
+      "a": "guilty",
+      "near": [
+       "embarrassed",
+       "disappointed"
+      ]
+     },
+     {
+      "q": "You slipped up while people were watching.",
+      "a": "embarrassed",
+      "near": [
+       "guilty",
+       "overwhelmed"
+      ]
+     },
+     {
+      "q": "You are away and long for your own bed and people.",
+      "a": "homesick",
+      "near": [
+       "disappointed",
+       "nostalgic"
+      ]
+     },
+     {
+      "q": "You remember a time long ago, fondly and a bit sadly.",
+      "a": "nostalgic",
+      "near": [
+       "homesick",
+       "grateful"
+      ]
+     },
+     {
+      "q": "Too much is coming at you all at once.",
+      "a": "overwhelmed",
+      "near": [
+       "frustrated",
+       "embarrassed"
+      ]
+     },
+     {
+      "q": "You think something good may still happen.",
+      "a": "hopeful",
+      "near": [
+       "relieved",
+       "content"
+      ]
+     },
+     {
+      "q": "All is well, and right now you want nothing more.",
+      "a": "content",
+      "near": [
+       "hopeful",
+       "relieved"
+      ]
+     },
+     {
+      "q": "You did something hard, and you are pleased with yourself.",
+      "a": "proud",
+      "near": [
+       "content",
+       "grateful"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "weak-to-strong",
+   "can": "strong",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "about": "story",
+   "gen": "stepOrder",
+   "items": 6,
+   "params": {
+    "lines": [
+     {
+      "id": "cross",
+      "steps": [
+       "not cross at all",
+       "a bit annoyed",
+       "angry",
+       "furious"
+      ]
+     },
+     {
+      "id": "afraid",
+      "steps": [
+       "not afraid at all",
+       "a bit uneasy",
+       "scared",
+       "terrified"
+      ]
+     },
+     {
+      "id": "down",
+      "steps": [
+       "not sad at all",
+       "a bit down",
+       "very sad",
+       "heartbroken"
+      ]
+     },
+     {
+      "id": "glad",
+      "steps": [
+       "not glad at all",
+       "a bit pleased",
+       "very happy",
+       "overjoyed"
+      ]
+     },
+     {
+      "id": "startled",
+      "steps": [
+       "not surprised at all",
+       "a little surprised",
+       "very surprised",
+       "thunderstruck"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "bad-how",
+   "can": "fit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "Ana practiced for weeks. On the day of the show she was sick and had to stay home.",
+      "who": "Ana",
+      "wide": "bad",
+      "words": "disappointed, left out, cross"
+     },
+     {
+      "story": "Omar has a new room of his own. The first night he hears his brothers laughing next door.",
+      "who": "Omar",
+      "wide": "funny",
+      "words": "lonely, proud, left out"
+     },
+     {
+      "story": "The dentist said there is nothing to fix. Kim skipped all the way home.",
+      "who": "Kim",
+      "wide": "good",
+      "words": "relieved, happy, light"
+     },
+     {
+      "story": "Ben broke his cousin's model by accident. No one has noticed yet.",
+      "who": "Ben",
+      "wide": "bad",
+      "words": "guilty, nervous, sorry"
+     },
+     {
+      "story": "Grandpa finds a photograph of the dog he had as a boy.",
+      "who": "Grandpa",
+      "wide": "strange",
+      "words": "nostalgic, fond, sad"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "tell it: {story} | {who} says: I feel {wide}",
+   "ask": "ask: {wide} how? which closer words could fit? find two | could be: {words} | then for each word: what in the story makes it fit? | then: what might {who} need, if it is the first word? and if it is the second?",
+   "watch": [
+    {
+     "see": "finds two words and a reason for each",
+     "means": "sees that one event can hold more than one feeling",
+     "next": "ask: how could {who} find out which it is?"
+    },
+    {
+     "see": "stays with {wide}",
+     "means": "a true word, and a wide one",
+     "next": "offer two words and ask which is closer"
+    },
+    {
+     "see": "finds a word that is not on the list",
+     "means": "may be better than ours",
+     "next": "ask what makes it fit; write it down"
+    },
+    {
+     "see": "makes up a word",
+     "means": "a fine start",
+     "next": "ask what it means; is there a known word near it?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "story-for-a-word",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "word": "relieved",
+      "means": "a worry is over"
+     },
+     {
+      "word": "overwhelmed",
+      "means": "too much at once"
+     },
+     {
+      "word": "curious",
+      "means": "wanting to find out"
+     },
+     {
+      "word": "disappointed",
+      "means": "hoped for something that did not come"
+     },
+     {
+      "word": "torn",
+      "means": "wanting two things that do not go together"
+     }
+    ]
+   },
+   "materials": "slips of paper with the words",
+   "setup": "the word is: {word} | meaning: {means}",
+   "ask": "child makes up a story of three sentences in which someone feels this, without saying the word | someone else guesses which word it was | all guesses that fit the story are right | then ask: what one thing would you change so that the word no longer fits?",
+   "watch": [
+    {
+     "see": "the story makes the word fit",
+     "means": "can use the word in a new place",
+     "next": "ask for the opposite word"
+    },
+    {
+     "see": "the guess is another word that also fits",
+     "means": "stories leave room",
+     "next": "ask: which sentence could you add to make it clear?"
+    },
+    {
+     "see": "uses the word itself",
+     "means": "slips in easily",
+     "next": "laugh, and try once more"
+    },
+    {
+     "see": "tells something true of own life",
+     "means": "the word met something real",
+     "next": "listen; it need not be a game now"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no one has to act a face | true stories only if child wants to"
+  },
+  {
+   "id": "collect-a-word",
+   "can": "home",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "an older relative or neighbor",
+      "someone who grew up with another language",
+      "someone younger than you"
+     ]
+    }
+   },
+   "materials": "a notebook or a sheet on the wall",
+   "setup": "ask {who}",
+   "ask": "ask them: is there a word for a feeling that you like, or that your family or language uses, and that we may not know? | then: when do you feel it? | child writes the word and one example | ask child: do we have one word for it, or do we need a whole sentence?",
+   "watch": [
+    {
+     "see": "brings back a word with an example",
+     "means": "can learn a word from its use",
+     "next": "use it at supper"
+    },
+    {
+     "see": "says it cannot be translated",
+     "means": "often true of feeling words",
+     "next": "ask: how many words do you need to explain it?"
+    },
+    {
+     "see": "brings back a common word",
+     "means": "counts too",
+     "next": "ask what that person means by it; people differ"
+    }
+   ],
+   "safety": "online only together with you, and only with people you know"
+  }
+ ],
+ "left_out": {
+  "acting feelings for others to read from the face": "one face does not mean one feeling",
+  "jealous against envious as a quiz item": "everyday use allows jealous for both",
+  "how do you feel today, with a score": "a child's own feelings are never marked"
+ },
+ "sources": [
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9382957/ (summary only)",
+  "https://pubmed.ncbi.nlm.nih.gov/36798644/ (summary only)",
+  "https://scholarworks.gvsu.edu/fsdg/682",
+  "https://www.frontiersin.org/articles/10.3389/fpsyg.2022.847412"
+ ],
+ "lines": {
+  "word": "which word fits this best?",
+  "word.why": "try each word in the sentence I feel ..., because ...; only one of them fits the clue well",
+  "cross": "how cross? put them in order, from weakest to strongest",
+  "cross.why": "annoyed is small, angry is bigger, furious is as big as it gets",
+  "afraid": "how afraid? put them in order, from weakest to strongest",
+  "afraid.why": "uneasy is small, scared is bigger, terrified is as big as it gets",
+  "down": "how sad? put them in order, from weakest to strongest",
+  "down.why": "a bit down is small, very sad is bigger, heartbroken is about as big as it gets",
+  "glad": "how glad? put them in order, from weakest to strongest",
+  "glad.why": "pleased is small, very happy is bigger, overjoyed is as big as it gets",
+  "startled": "how surprised? put them in order, from weakest to strongest",
+  "startled.why": "a little is small, very is bigger, thunderstruck means so surprised that you can hardly speak"
+ }
+}

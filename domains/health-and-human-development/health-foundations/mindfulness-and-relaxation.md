@@ -24,17 +24,27 @@ status: validated
 
 ## Core Idea
 
-Mindfulness is the practice of paying attention to the present moment without judgment -- noticing what you're thinking, feeling, and sensing right now, without trying to change it or decide if it's good or bad. Relaxation techniques are specific methods for calming the body's stress response: deep breathing, progressive muscle relaxation, visualization, and body scans. Together, mindfulness and relaxation counteract the fight-or-flight stress response by activating the body's "rest and digest" system (the parasympathetic nervous system). These are skills that improve with practice -- like learning an instrument or a sport, they become more effective the more you use them.
+Mindfulness means noticing what is here now, what you hear, feel and think, and coming back when you have drifted off. You do not need to decide if it is good or bad. Relaxing means letting the body settle, with slow breaths, loose muscles and a quiet place. Slow breathing can make the heart beat a bit slower for a while. Some people like it and some do not, and you may stop at any time. It can get easier with practice. It does not cure an illness or solve a problem.
 
 ## How It's Best Learned
 
-Practice in class: lead a 3-minute guided breathing exercise (breathe in for 4 counts, hold for 4, out for 6). Then try a body scan: systematically notice sensations from toes to head without trying to change anything. Ask students to describe what they noticed. Emphasize that a "wandering mind" during mindfulness is normal, not failure -- the skill is noticing the wandering and gently returning attention. Use the gym/workout analogy: just as lifting weights builds physical strength through repetition, mindfulness builds mental focus through repetition.
+Start with one minute of listening to near and far sounds, or feeling a cup in the hands. Eyes can be open or closed, sitting, standing or lying. When your child notices they are thinking of something else, they put out one finger and come back. Everybody drifts off, and there is no score.
+
+Try slow breaths: a few ordinary breaths, out a little longer than in, as if smelling a flower and blowing out a candle. Do not hold the breath or make a counting contest. Stop if dizzy or tingly.
+
+Then tighten one part a little, keep breathing and let go: hands, shoulders or feet. Squeeze softly, and never where something is hurt or after an operation. For a child who has seizures, pain or a muscle illness, ask their doctor first.
+
+Do it yourself too, at a calm time. It is an offer, never an order or a punishment. Some children feel uneasy or sad when they are still or close their eyes. Stop, move, talk and do something else. If it happens often, ask your child's doctor.
+
+A problem needs more than calm, such as food, sleep or a grown-up who stops the bullying. For worry or sadness that does not go away, see your child's doctor.
+
+If your child is stuck, walk, draw or listen to music together. That is as good.
 
 ## Common Misconceptions
 
 - Thinking mindfulness means clearing your mind of all thoughts -- it actually means noticing your thoughts without getting caught up in them. A clear mind is not the goal; awareness is.
-- Believing relaxation techniques should work immediately the first time -- like any skill, they improve with regular practice over weeks.
-- Thinking mindfulness is only for people who are stressed or anxious -- it benefits everyone by improving focus, emotional regulation, and self-awareness.
+- Some people think it must work at once, or that they do it wrong. It may help a little, or not today. Say that trying it a few times at calm moments makes it more familiar. If it feels bad, stop and choose something else.
+- Some people think it helps everyone, and some think it is only for people with worries. Anyone may try it. A large British trial with pupils of 11 to 13 found that mindfulness lessons did not help more than usual lessons. Offer it, and do not make it a must.
 
 ## Questions
 
@@ -43,37 +53,37 @@ Practice in class: lead a 3-minute guided breathing exercise (breathe in for 4 c
   type: multiple-choice
   options:
     - "Yes -- successful mindfulness means thinking about nothing"
-    - "No -- noticing that the mind has wandered and gently bringing attention back IS the practice of mindfulness"
+    - "No -- noticing that the mind has wandered and coming back is the practice"
     - "Yes -- they should try harder to force their mind to stay focused"
-    - "No -- mindfulness doesn't require any attention at all"
+    - "No -- mindfulness does not ask you to pay any attention at all"
   answer: 1
-  explanation: "A wandering mind is not a failure of mindfulness -- it's the training opportunity. Mindfulness is not about achieving a blank mind. It's about noticing what your mind is doing and gently redirecting attention back to the present moment. Each time you notice your mind has wandered and bring it back, you're doing a mental 'rep' that strengthens your attention. Minds wander -- that's what they do. The skill is in the noticing and returning."
+  explanation: "Every mind wanders. Noticing it and coming back is what you practice. There is no blank mind to reach."
 
-- question: "Deep breathing exercises can only help you feel calmer because of a placebo effect -- they don't actually change anything in your body."
+- question: "Slow breathing can change something in the body."
   type: true-false
-  answer: false
-  explanation: "Deep, slow breathing directly activates the parasympathetic nervous system (the 'rest and digest' branch), which counteracts the fight-or-flight stress response. Specifically, slow exhalation stimulates the vagus nerve, which lowers heart rate, reduces blood pressure, and decreases cortisol levels. These are measurable physiological changes, not placebo effects. Breathing is one of the few bodily functions that operates both automatically and under voluntary control, making it a direct bridge between conscious action and unconscious stress regulation."
+  answer: true
+  explanation: "In one study, children of about seven watched a one-minute video of four slow breaths, and their hearts beat more slowly. Children who watched another video showed no such change. You can count your own heartbeats before and after. That does not mean that it takes away every worry."
 
 - question: "How does deep breathing physically counteract the body's stress response?"
   type: short-answer
-  answer: "Deep, slow breathing activates the parasympathetic nervous system, which is the 'rest and digest' counterpart to the fight-or-flight response. Specifically, slow exhalation stimulates the vagus nerve, which signals the heart to slow down, lowers blood pressure, and reduces stress hormone levels. This directly reverses the physical symptoms of the stress response."
-  explanation: "This connects the nervous system topic to practical application. The autonomic nervous system has two branches: sympathetic (fight-or-flight, activated by stress) and parasympathetic (rest-and-digest, activated by relaxation). Deep breathing is one of the few voluntary actions that can shift the balance from sympathetic to parasympathetic activation, making it a powerful, portable, and free stress management tool."
+  answer: "When you breathe out slowly, a part of the nervous system that slows the heart gets more to say. So the heart may beat a bit more slowly for a while. The thing that worried you is still there, and for that you need a plan or help."
+  explanation: "The nervous system has a part that speeds the body up and a part that slows it down. Breathing goes by itself, and you can also change it on purpose, which is why people use it. A few ordinary slow breaths are enough. Never hold your breath in or near water, and never as a contest."
 ```
 
 ## Explainer
 
-You've learned about stress and the fight-or-flight response -- how your body ramps up when it perceives a challenge. Now you're going to learn specific techniques for shifting your body out of that stressed state and into a calmer one. These aren't vague "just relax" suggestions -- they work through specific biological mechanisms you already understand.
+When something is hard or frightening, the body gets ready, with a fast heart and tight muscles. Here are some ways that may help it settle again. You can try them at a calm time and keep the ones you like.
 
-**Deep breathing** is the most powerful and portable tool you have. Here's why it works: you learned that the nervous system has a sympathetic branch (fight-or-flight) and a parasympathetic branch (rest-and-digest). Most of the time, you can't directly control which branch is active -- you can't will your heart to slow down. But **breathing is different**. It's one of the few functions that operates both automatically and under your voluntary control. When you deliberately slow your breathing -- especially by making your exhale longer than your inhale -- you stimulate the **vagus nerve**, which activates the parasympathetic system. Heart rate slows. Blood pressure drops. Cortisol levels decrease. Muscles relax. You're using a voluntary action (controlled breathing) to trigger involuntary calming.
+**Slow breathing** is one way. Breathing goes by itself, and you can also slow it down. A slow breath out goes with a slower heartbeat. In one study, one minute of slow breaths lowered the heartbeat of children of about seven. They were not upset at the time, so we know less about hard moments. You can do it anywhere. If it does not help, try something else.
 
-A simple technique: **4-4-6 breathing**. Breathe in through your nose for 4 counts. Hold for 4 counts. Breathe out slowly through your mouth for 6 counts. Repeat 4-5 times. The extended exhale is the key -- it's what triggers the vagus nerve response.
+A simple way: breathe in through your nose as if **smelling a flower**, then breathe out slowly as if **blowing out a candle**. Do this three or four times, then breathe as usual. Do not hold your breath, do not make it a contest and never do it in or near water. If you feel dizzy or tingly, stop and breathe as usual.
 
-**Mindfulness** is a different but complementary skill. It's the practice of paying attention to the present moment -- what you're thinking, feeling, and sensing right now -- without judging it as good or bad. During a mindfulness exercise, you might notice: "My leg itches. I'm thinking about my homework. I hear traffic outside. I feel anxious about tomorrow." The point isn't to stop these thoughts or change them. It's to **observe** them and let them pass, like watching clouds drift across the sky.
+**Mindfulness** is a different but complementary skill. It's the practice of paying attention to the present moment -- what you're thinking, feeling, and sensing right now -- without judging it as good or bad. During a mindfulness exercise, you might notice: "My leg itches. I'm thinking about my homework. I hear traffic outside. I feel anxious about tomorrow." The point isn't to stop these thoughts or change them. It's to **observe** them. A thought may go or stay. If it is about something that hurts or frightens you, tell a grown-up you trust.
 
-Why does this help? Much of stress comes not from the stressor itself but from our **thoughts about** the stressor: replaying past events, catastrophizing about the future, telling ourselves we can't handle something. Mindfulness creates a small gap between the stressor and your reaction -- a moment of awareness where you can choose your response instead of being automatically hijacked by anxiety or frustration.
+Thoughts can make a hard thing feel bigger. Noticing a thought can help you see that **it is a thought**. Some troubles are real, such as being hurt, bullied, hungry or having too much to do. Those need to change, and a grown-up has to help. Noticing how you are can be the first step to telling someone.
 
-**Progressive muscle relaxation** is another technique: systematically tense and then release different muscle groups (hands, arms, shoulders, face, legs), noticing the contrast between tension and relaxation. This works because the stress response tenses your muscles; deliberately releasing that tension sends signals back to the brain that the danger has passed.
+**Tighten and let go** is another way. Tighten one part a little, such as your hands, count slowly to three, keep breathing, then let go. Then try your shoulders, legs and feet. You may notice a difference, or nothing, and both are fine. Do not do this where something hurts or was operated on. If you have seizures, pain or a muscle illness, ask your doctor first.
 
-**Body scans** involve lying quietly and slowly directing your attention to each part of your body in sequence, noticing sensations without trying to change them. **Visualization** involves imagining a peaceful, safe place in vivid detail -- the sights, sounds, smells, and feelings. Both engage the parasympathetic system by redirecting attention away from threat-monitoring.
+In a **body scan**, you go through your body in thought, from your feet to your head, and notice what you feel. Or you can picture a place you like. Keep your eyes open or closed, lying or sitting. Some people do not like being so still, or get sad or frightened. Then stop, move and tell someone.
 
-All of these techniques share one crucial feature: **they improve with practice**. The first time you try deep breathing during a stressful moment, it might barely help. After practicing daily for a few weeks, the same technique becomes dramatically more effective. Your brain is literally building stronger neural pathways for the calming response, just as practicing free throws builds stronger neural pathways for shooting accuracy.
+Practicing at calm times makes these things **more familiar**. Some days they help, and some days not. You do not have to be calm. If you feel worried, sad or tense most days, tell a grown-up you trust. A doctor can help.

@@ -1,0 +1,17 @@
+{
+ "id": "high-and-low-pitch",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"A sound that is very loud\", \"A squeaky sound, like a mouse or a small whistle\", \"A sound that comes from something big\", \"A sound that lasts a long time\"]",
+   "new": "  options: [\"A sound that is very loud\", \"A squeaky sound, like a mouse\", \"A sound that comes from something big\", \"A sound that lasts a long time\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"A sound that is quiet\", \"A deep sound, like a big drum or far-off thunder\", \"A sound that is short\", \"A sound that is sad\"]",
+   "new": "  options: [\"A sound that is quiet\", \"A deep sound, like thunder\", \"A sound that is short\", \"A sound that is sad\"]",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

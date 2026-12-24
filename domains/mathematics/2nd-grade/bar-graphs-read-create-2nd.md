@@ -26,40 +26,48 @@ status: validated
 Bar graphs use rectangular bars to represent quantities. The height or length of each bar shows the count for that category, enabling quick comparison across categories. Creating bar graphs involves organizing data and scaling appropriately.
 
 ## How It's Best Learned
-Have learners survey the class on a question with four choices, such as favorite fruit, and build the graph on grid paper with one square per vote. Then read it back with comparison questions: how many more chose apples than pears, and how many voted in all. Writing the title and labeling both axes before drawing any bar builds the habit of saying what the graph shows.
+1. Read a graph first, from a box, a paper or one you draw. Your child puts a finger on top of a bar and goes across to the number.
+2. Ask three kinds of questions: how many, how many altogether, and how many more.
+3. Help your child collect 20 things of four kinds, such as what the first 20 things in the kitchen are made of. Looking is enough. Nobody touches sharp or breakable things.
+4. Have your child check that the four numbers make 20.
+5. On squared paper, your child writes a title, puts names under the bars and numbers the side from 0. One square stands for one thing, and all bars are equally wide.
+6. Your child asks you two questions about the graph.
+7. Later, give clues in place of numbers, such as "birds: 3 fewer than dogs". Your child draws the graph that fits.
+8. If your child is stuck on how many more, lay a ruler or paper strip on top of the shorter bar. Count the squares above it.
 
 ## Common Misconceptions
-- "How many more chose apples?" is answered by reading the apple bar. (How many more is a difference, so subtract the shorter bar's count from the taller bar's count.)
-- You find a bar's value by counting grid squares. (When the scale counts by 2s or 5s, each grid line stands for more than 1, so read the number on the axis.)
-- The number scale can start wherever is convenient. (Bars should start at 0 so that a bar twice as tall stands for twice the count.)
+- Your child answers "how many more" with the height of the taller bar. Cover the part that both bars have, and count the rest.
+- The number at the side is off by one, or the title is missing. Ask what a stranger could read from the graph.
+- The side numbers do not start at 0, or they jump unevenly. Show your child that a bar twice as tall then no longer stands for twice as many.
+- Your child says the graph tells why. Point out that it tells how many, not why.
 
 ## Questions
 
 ```yaml
-- question: "You are making a bar graph of class votes on favorite colors. The most votes any color received was 18. Which scale would work best for the vertical axis?"
+- question: "You are making a bar graph of class votes on favorite colors. The most votes any color received was 18. Which numbers belong at the side?"
   type: multiple-choice
   options:
-    - "0, 2, 4, 6, 8, 10 — keeps numbers small and easy to read"
-    - "0, 5, 10, 15, 20 — starts at 0, goes by equal steps of 5, reaches past 18"
-    - "1, 2, 3, 4, 5 — simple single-digit numbers"
-    - "0, 10, 30, 50 — round numbers that are easy to remember"
+    - "0, 2, 4, 6, 8, 10"
+    - "0, 5, 10, 15, 20"
+    - "1, 5, 10, 20"
+    - "0, 10, 30, 50"
   answer: 1
-  explanation: "A good scale starts at 0, uses equal steps, and extends just past the largest value. A scale of 0, 5, 10, 15, 20 satisfies all three: it starts at 0, goes by equal increments of 5, and reaches 20 which is above the maximum of 18. Option A only goes to 10, which can't show a bar of 18. Option C only goes to 5. Option D uses unequal jumps (10, then 20, then 20 again), which distorts the visual comparison between bars — a major error that makes the graph misleading."
+  explanation: "The numbers 0, 5, 10, 15, 20 start at 0, go up by equal steps and reach past 18. Stopping at 10 is too early. 1, 5, 10, 20 does not start at 0 and jumps unevenly. 0, 10, 30, 50 jumps unevenly too."
 
 - question: "What is wrong with a bar graph whose scale goes 0, 5, 10, 15, 25?"
   type: multiple-choice
   options:
     - "The scale is wrong because it doesn't start at 1"
-    - "The last step jumps by 10 instead of 5, making the intervals unequal and distorting the graph"
+    - "The last step is 10, but the other steps are 5"
     - "The scale should only use even numbers to be accurate"
     - "Nothing — any increasing numbers work as a scale"
   answer: 1
   explanation: "The intervals on a scale must be equal. Going 0, 5, 10, 15 uses steps of 5, but then jumping to 25 uses a step of 10. Unequal steps distort the graph visually: a bar reaching 25 would look only slightly taller than a bar reaching 15, even though it's 10 units higher. The graph's power is that height visually represents quantity — unequal steps break that relationship and make the graph misleading."
 
-- question: "A bar graph would be a good choice for showing how a plant's height changes each day over two weeks."
+- question: "The bar for cats reaches 9, the bar for dogs reaches 6. So 9 more people chose cats than dogs."
   type: true-false
   answer: false
-  explanation: "Bar graphs are designed for categorical data — distinct, named groups that don't have a natural order or continuity (favorite colors, types of pets, preferred subjects). Plant height over time is continuous data with a meaningful sequential order — each day follows the previous one. This type of data is better represented with a line graph, which shows change over time and allows you to see trends and patterns. Using a bar graph for time-series data suggests the days are independent categories rather than points on a continuum."
+  explanation: "How many more is the gap between the two bars: 9 − 6 = 3. The 9 is how many chose cats."
 
 - question: "All bars in a bar graph should be drawn the same width."
   type: true-false
@@ -80,4 +88,4 @@ To **read** a bar graph, you start at the top of a bar and trace across to the n
 
 To **create** a bar graph, you work in the opposite direction. First, you need your data organized — a tally or a count for each category. Then you draw your axes: one axis lists the categories, the other shows a number scale. Choosing your scale matters: if your biggest count is 20, a scale that only goes to 10 won't fit, and a scale going by 100s will squish everything near the bottom. A good scale starts at 0 and goes up by equal steps (1s, 2s, 5s, 10s) just past your largest value. Then you draw each bar up to the right height, making all bars the same width.
 
-One important rule: bar graphs are for **categorical data** — things that sort into named groups (colors, pets, favorite subjects). They do not work for continuous measurements like temperature over time, which needs a different type of graph. When you see a bar graph, ask yourself: "What categories are being compared, and which one has the most?" That question is almost always what the graph is trying to answer.
+One important rule: bar graphs are for **categorical data** — things that sort into named groups (colors, pets, favorite subjects). For something that changes little by little, such as the temperature during a day, people often use a line graph. You will meet it later. When you see a bar graph, ask yourself: "What categories are being compared, and which one has the most?" That question is almost always what the graph is trying to answer.

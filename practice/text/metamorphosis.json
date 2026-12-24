@@ -1,0 +1,147 @@
+{
+ "title": "Metamorphosis",
+ "intro": "Your child is learning that in metamorphosis an animal's body is rebuilt while it grows up. Young and grown are one and the same animal.",
+ "errors": {
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or may have tapped too fast.",
+   "next": "Read the clue again. Look the word up in the lesson together."
+  },
+  "expects-a-cocoon-everywhere": {
+   "means": "Your child may take the butterfly for the pattern and put a pupa into every life.",
+   "next": "Ask, \"Does a tadpole ever stop swimming for weeks?\""
+  },
+  "expects-a-small-copy": {
+   "means": "Your child may take cats and dogs for the pattern.",
+   "next": "Ask, \"Have you ever seen a tiny fly with wings grow?\""
+  },
+  "misses-the-pupa": {
+   "means": "Your child may know the start and the end and forget the resting stage.",
+   "next": "Ask, \"When does it get its wings?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two names that belong together.",
+   "next": "Say both names and what is different about them. Then play again."
+  },
+  "thinks-a-new-animal-comes-out": {
+   "means": "Your child may think another animal takes its place, since they look so different.",
+   "next": "Ask, \"Who went into the case?\""
+  },
+  "thinks-all-animals-transform": {
+   "means": "Your child may use the word for any growing.",
+   "next": "Ask, \"Is it built in another way, or only bigger?\""
+  },
+  "thinks-animals-plan-the-change": {
+   "means": "Your child may give the animal a plan, or want to help it along, as with people.",
+   "next": "Ask, \"Could it decide to wait a year?\""
+  },
+  "thinks-the-case-is-a-house": {
+   "means": "Your child may think the case was found or built from outside, as cartoons show it.",
+   "next": "Say, \"It is its last skin.\""
+  },
+  "thinks-the-pupa-is-dead": {
+   "means": "Your child may think nothing happens in the pupa, since it lies still.",
+   "next": "Ask, \"Where do the wings come from?\""
+  },
+  "wants-to-help-it-out": {
+   "means": "Your child may mean it kindly and not know that the wings are still soft.",
+   "next": "Ask, \"What happens to wet paper when you pull it?\""
+  }
+ },
+ "lines": {
+  "young-of": "Which animal does this young one become? Tap one. Then tap the check mark.",
+  "young-of.flip": "What was this animal like when it was young? Tap one. Then tap the check mark.",
+  "young-of.why": "The young and the grown animal have quite different bodies. It is the same animal all the time.",
+  "how-it-grows": "How does it grow up? Tap one. Then tap the check mark.",
+  "how-it-grows.pupa": "First it is a larva. Then it rests as a pupa while its body is rebuilt. Then the grown insect comes out.",
+  "how-it-grows.change": "Its body changes a great deal, but there is no resting pupa.",
+  "how-it-grows.same": "It keeps the same kind of body and gets bigger.",
+  "how-it-grows.flounder": "Young flounders swim upright with one eye on each side. Then one eye moves over, and they lie flat on the sea floor.",
+  "meta-why.training": "What does this show? Tap one. Then tap the check mark.",
+  "meta-why.training.why": "Scientists found this in a real test. Some nerves last through the change.",
+  "meta-why.other-food": "What good can that do? Tap one. Then tap the check mark.",
+  "meta-why.other-food.why": "Young and grown live like two different animals. This may be one reason why it works so well.",
+  "meta-why.still-pupa": "What is going on? Tap one. Then tap the check mark.",
+  "meta-why.still-pupa.why": "Much of the old body is taken apart and used for wings, long legs and new eyes. Some parts stay.",
+  "meta-why.own-shell": "Where does the case come from? Tap one. Then tap the check mark.",
+  "meta-why.own-shell.why": "This is a chrysalis, the insect's own skin. Many moths also spin a cocoon of silk around it.",
+  "meta-why.help-out": "What is best? Tap one. Then tap the check mark.",
+  "meta-why.help-out.why": "Its wings are soft and wet. Pulling can harm them for good.",
+  "meta-why.mostly": "Is this kind of change rare? Tap one. Then tap the check mark.",
+  "meta-why.mostly.why": "Beetles, flies, bees, ants, moths and butterflies all do it. There are very many kinds of them.",
+  "meta-why.no-water": "What will happen to them? Tap one. Then tap the check mark.",
+  "meta-why.no-water.why": "With gills and without legs they cannot leave. In some kinds of toads the change is quick, but they cannot choose when.",
+  "meta-why.puppy": "Is this metamorphosis? Tap one. Then tap the check mark.",
+  "meta-why.puppy.why": "Four legs, fur and tail are there from the start. Metamorphosis builds another kind of body."
+ },
+ "tasks": {
+  "who-was-this-once": {
+   "title": "Who was this once",
+   "about": "This checks whether your child can link young and grown animals."
+  },
+  "three-ways-to-grow-up": {
+   "title": "Three ways to grow",
+   "about": "This checks whether your child can tell three ways of growing up apart."
+  },
+  "inside-the-change": {
+   "title": "Inside the change",
+   "about": "This checks whether your child can reason about what happens and why."
+  },
+  "two-lives-one-animal": {
+   "title": "Two lives, one animal",
+   "materials": "A sheet of paper folded down the middle, and a pencil.",
+   "setup": "The left side is for the young, the right side for the grown animal. The animal is {who}.",
+   "say": "For each side ask, \"Where does it live? How does it move? What does it eat? How does it breathe?\" Young: {young}. Grown: {old}. Ask, \"Which parts had to be built new? Which ones went away?\" Then, \"What is good about two such different lives? What is risky?\" Then say, \"Now {one}. Who is hit, the young, the grown or both? What does that mean for the kind next year?\"",
+   "watch": [
+    {
+     "see": "Says it needs two good places, not one.",
+     "means": "Your child may see the price of this way of living.",
+     "next": "Ask, \"How would you protect such an animal?\""
+    },
+    {
+     "see": "Says young and grown do not fight over food.",
+     "means": "This is a reason that scientists give too.",
+     "next": "Ask, \"Is that so for grasshoppers?\" No, young and grown eat the same."
+    },
+    {
+     "see": "Treats them as two animals.",
+     "means": "This is natural, since they look it.",
+     "next": "Ask, \"How many hearts have ever beaten here? One or two?\""
+    },
+    {
+     "see": "Knows only the picture book story.",
+     "means": "This is a fine start.",
+     "next": "Look up one side in a book or a film."
+    }
+   ]
+  },
+  "act-the-change": {
+   "title": "Act the change",
+   "materials": "Nothing, or a blanket.",
+   "setup": "Clear the floor.",
+   "say": "\"Act the life of {who} without words. I guess what is happening.\" The parts: {acts}. Then change places: \"I do it, and I make one mistake. Find it.\" Then ask, \"How is this one different? Show it.\" The other one is {other}. Ask, \"At which moment is this animal in most danger? Why?\"",
+   "watch": [
+    {
+     "see": "Shows a change of body, not only of size.",
+     "means": "Your child may have the idea.",
+     "next": "Ask, \"Was it you all the time, or did somebody take your place?\""
+    },
+    {
+     "see": "Skips the still part.",
+     "means": "Waiting is dull to act.",
+     "next": "Ask, \"What is being built now?\""
+    },
+    {
+     "see": "Does not like to act.",
+     "means": "That is fine.",
+     "next": "Draw it as a strip with five pictures."
+    },
+    {
+     "see": "Acts a cocoon for the frog.",
+     "means": "Your child may think all of them have one.",
+     "next": "Ask, \"What did the tadpole do while its legs grew?\" It went on swimming."
+    }
+   ],
+   "safety": "Clear the floor, no socks on a slippery floor, no jumping from furniture. Keep the blanket off the face."
+  }
+ }
+}

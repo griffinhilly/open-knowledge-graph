@@ -25,13 +25,25 @@ status: validated
 # Tall Tales
 
 ## Core Idea
-A tall tale is a funny folk story that uses wild exaggeration and tells it as if it were true. Its hero is larger than life, stronger, faster or bigger than any real person, and often does impossible jobs or explains how a natural feature was made. Many well-known tall tales come from the American frontier, such as the stories of Paul Bunyan, Pecos Bill and John Henry. Readers enjoy them by spotting the exaggerations and by sharing the joke with a teller who keeps a straight face.
+A tall tale is a funny folk story that uses wild exaggeration and tells it as if it were true. Its hero is larger than life, stronger, faster or bigger than any real person, and often does impossible jobs or explains how a natural feature was made. People tell tall tales in many countries, and have for a very long time. Well-known American ones are about Paul Bunyan the lumberjack and Pecos Bill the cowboy. John Henry, the railroad worker, is the hero of songs and stories. Readers enjoy them by spotting the exaggerations and by sharing the joke with a teller who keeps a straight face.
 
 ## How It's Best Learned
-Read a Paul Bunyan or Pecos Bill story aloud with a serious voice, then stop and ask, "Could that really happen?" Make a two-column chart of what is realistic and what is exaggerated. Then have students write one sentence about their own day as a tall tale, stretching a true detail into something impossible.
+1. Read or hear a tall tale told with a serious face.
+2. Make three lists: could happen often, could happen but hardly ever, and cannot happen.
+3. Find the true thing under each stretch, such as a strong worker, a cold winter or a real lake.
+4. Write one true, dull sentence about your day, such as "It was windy."
+5. Stretch it three times, a little more each time. Hats flew. The dog flew. The wind blew the holes out of the cheese.
+6. Add an exact number or a name, and tell it with a straight face.
+7. Watch your listener. At which stretch did they know?
+
+Afterward, say that it was a tall tale. Do not use one for something that could scare or harm anybody.
+
+Stuck? Finish the sentence "It was so ... that ..."
+
+Stuck because it only sounds big? Ask what would happen because of it.
 
 ## Common Misconceptions
-- Tall tales are lies meant to trick people. (The teller pretends the story is true, but the listener is supposed to know it is not. The fun comes from that shared joke.)
+- Tall tales are lies meant to trick people. (The teller acts as if it were true and often begins with something you could believe. Then it grows until the listener notices. The fun is in noticing. Ask yourself at which sentence you stopped believing it.)
 - Tall tales are only about made-up people. (Some heroes were real, such as the frontiersman Davy Crockett and the apple-tree planter John Chapman, known as Johnny Appleseed. Storytellers stretched their lives into legends.)
 - Exaggeration means a story is badly told. (In a tall tale, exaggeration is the main tool the storyteller uses on purpose to make listeners laugh and wonder.)
 
@@ -40,22 +52,22 @@ Read a Paul Bunyan or Pecos Bill story aloud with a serious voice, then stop and
 - question: "Which feature best tells you that a story is a tall tale?"
   type: multiple-choice
   options:
-    - "It teaches a lesson with talking animals and a moral at the end"
-    - "It tells about a larger-than-life hero using huge exaggerations, as if they were true"
-    - "It explains facts using charts and labels"
-    - "It takes place in a magical kingdom with a fairy godmother"
+    - "It has talking animals and a moral at the end"
+    - "It stretches the truth and keeps a serious face"
+    - "It explains facts with charts and labels"
+    - "It has a fairy godmother in a kingdom"
   answer: 1
-  explanation: "Tall tales stretch the truth on purpose and tell it with a straight face. Talking animals with a moral describe a fable, charts describe nonfiction, and a fairy godmother belongs to a fairy tale."
+  explanation: "A tall tale makes things impossibly big and tells them as if they were true. Talking animals with a moral are typical of fables, charts of nonfiction, and fairy godmothers of fairy tales."
 - question: "People who told tall tales expected listeners to believe every part was true."
   type: true-false
   answer: false
-  explanation: "Listeners were in on the joke. The teller acts serious, but everyone knows a man cannot really dig a river or ride a tornado. That is what makes it funny."
+  explanation: "The teller acts serious. Some listeners may have been fooled for a while, and that was part of the fun. Sooner or later it gets so big that you know: nobody can ride a tornado. That is what makes it funny."
 - question: "Which sentence is an example of tall-tale exaggeration?"
   type: multiple-choice
   options:
     - "Paul Bunyan was a tall lumberjack who worked hard."
     - "Paul Bunyan's giant footprints filled with rain and became lakes."
-    - "Paul Bunyan ate breakfast before work."
+    - "Paul Bunyan ate eggs for breakfast before he went to work."
     - "Paul Bunyan had a pet ox."
   answer: 1
   explanation: "Footprints big enough to make lakes are impossible, so that is the exaggeration. In many versions his ox, Babe, is giant and blue, but just having a pet ox is not exaggerated."
@@ -68,11 +80,11 @@ Read a Paul Bunyan or Pecos Bill story aloud with a serious voice, then stop and
 ## Explainer
 Imagine a friend telling you, with a perfectly serious face, that it was so hot yesterday the corn popped right on the stalks. You know that did not happen. You laugh anyway, because the joke is in how big the story got. That is how a tall tale works.
 
-A tall tale is a folk story, first passed along by people telling it out loud. Many of the most famous ones are set on the American frontier of the 1800s. A few heroes, such as Pecos Bill, were made up later by writers who presented them as old folk stories. Their heroes are often workers from logging camps, cattle drives and railroads. Each new teller could make the story a little bigger than the last one.
+A tall tale is a folk story, first passed along by people telling it out loud. People in many countries tell such tales. Many famous American ones are set in the 1800s, in logging camps, on ranches and along railroads. Pecos Bill was thought up by a writer, Edward O'Reilly, who presented him as an old cowboy story. Paul Bunyan was first told about by lumber workers, and later books and the ads of a lumber company made him famous. Their heroes are often workers from logging camps, cattle drives and railroads. Each new teller could make the story a little bigger than the last one.
 
-Tall tales have a few common features. The hero is larger than life. Paul Bunyan is a giant lumberjack whose blue ox, Babe, is so big that, in many versions, their footprints filled with water and became lakes. Pecos Bill is a cowboy said to have been raised by coyotes, and in one story he rides a tornado. John Henry is a railroad worker who races a steam-powered drill with his hammer, and he wins.
+Tall tales have a few common features. The hero is larger than life. Paul Bunyan is a giant lumberjack whose blue ox, Babe, is so big that, in many versions, their footprints filled with water and became lakes. Pecos Bill is a cowboy said to have been raised by coyotes, and in one story he rides a tornado. John Henry is different. He is the hero of songs about the men, many of them Black, who drilled railroad tunnels by hand. He races a steam drill with his hammer and wins, and then he dies, worn out. His story is more sad and proud than funny. There may have been a real John Henry, and historians do not agree who he was.
 
-The problems are huge, and the solutions are impossible. Heroes dig rivers, flatten mountains or rope storms. Many tales also explain how something in nature came to be, like a canyon or a lake.
+The problems are huge, and the solutions are impossible. That is not the same as magic. In a fairy tale a spell, a wish or a magic thing makes the impossible happen. In a tall tale something real is stretched far too big. Heroes dig rivers, flatten mountains or rope storms. Many tales also explain how something in nature came to be, like a canyon or a lake.
 
 The details are specific and told as if they were true. A teller might give exact numbers or say, "I saw it myself." That serious style makes the exaggeration even funnier.
 

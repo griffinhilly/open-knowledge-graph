@@ -1,0 +1,559 @@
+{
+ "topic": "social-media-literacy",
+ "understand": {
+  "feed": "a program chooses what you see next, mostly so that you keep looking",
+  "liked": "many hearts mean that many people felt something, not that it is true",
+  "frame": "a picture shows one moment that somebody chose",
+  "stays": "what is posted can be copied; erasing it does not reach the copies",
+  "ages": "age limits are real, differ by country and are changing; a grown-up checks, and the account is not a secret"
+ },
+ "can": {
+  "true": {
+   "claim": "recognize",
+   "does": "tells a check from a cheer"
+  },
+  "think": {
+   "claim": "transfer",
+   "does": "thinks before believing, answering or sharing"
+  },
+  "feed": {
+   "claim": "explain",
+   "does": "plays the program that chooses and sees what it does"
+  },
+  "frame": {
+   "claim": "produce",
+   "does": "shows how a picture leaves things out"
+  },
+  "safe": {
+   "claim": "explain",
+   "does": "knows what to do when somebody online goes too far"
+  }
+ },
+ "errors": {
+  "liked-means-true": {
+   "looks": "takes hearts, fame or feeling for a proof",
+   "suggests": "it is hard to doubt what so many like",
+   "next": "ask: how many of them were there and looked?"
+  },
+  "misses-a-real-check": {
+   "looks": "passes over a real check",
+   "suggests": "it sounds dull beside a million hearts",
+   "next": "ask: could this show that the post is wrong?"
+  },
+  "feed-is-the-world": {
+   "looks": "thinks that everybody sees the same, or that the top is the most important",
+   "suggests": "one sees only the own screen",
+   "next": "compare with the screen of somebody else"
+  },
+  "picture-is-the-day": {
+   "looks": "takes the picture for the whole day",
+   "suggests": "only the bright part is shown",
+   "next": "ask: what was one minute before?"
+  },
+  "erased-is-gone": {
+   "looks": "thinks that erasing takes it back",
+   "suggests": "it is gone from the own page",
+   "next": "ask: who saw it before that?"
+  },
+  "joins-in": {
+   "looks": "would answer in kind, or pass it on",
+   "suggests": "one wants to belong, or to hit back",
+   "next": "ask: who gets hurt, and who is glad?"
+  },
+  "keeps-it-secret": {
+   "looks": "would say nothing to anybody",
+   "suggests": "may fear trouble, or losing the device",
+   "next": "say: telling helps; you are not in trouble"
+  },
+  "another-guess": {
+   "looks": "picks something that does not fit",
+   "suggests": "may be a guess",
+   "next": "read it again: who wants what here?"
+  }
+ },
+ "lines": {
+  "true": "does this help to find out whether a post is true?",
+  "true.yes": "it looks at the thing itself, or at somebody who can know, apart from the post",
+  "true.no": "it tells how people feel about the post, or how it looks; a false post can have that too",
+  "think.top": "why?",
+  "think.top.why": "it goes by what each one looked at before",
+  "think.cross": "what does the program learn from that?",
+  "think.cross.why": "it counts how long you look; being cross counts as looking, too",
+  "think.beach": "what do you not see?",
+  "think.beach.why": "people mostly show the best moment; comparing your whole day with it is not fair to you",
+  "think.erased": "is it gone everywhere?",
+  "think.erased.why": "a copy takes a second; if it troubles Max, a grown-up can help to ask people to take it down",
+  "think.mean": "what helps the girl most?",
+  "think.mean.why": "a kind word to her helps as well; she has done nothing wrong",
+  "think.paid": "what do you know now?",
+  "think.paid.why": "it is an advertisement; the juice may be fine or not, the post cannot tell you",
+  "think.chain": "what do you do?",
+  "think.chain.why": "it uses fear in order to spread; if it troubles you, show it to a grown-up",
+  "think.stranger": "what do you do?",
+  "think.stranger.why": "somebody who wants to be alone with a child online is a reason to tell; keep the message; you have done nothing wrong; if that grown-up does not listen, tell another",
+  "think.stop": "why is stopping so hard?",
+  "think.stop.why": "without an end you must make one: a clock, a number, or somebody who calls you",
+  "think.age": "what does Kim do?",
+  "think.age.why": "if an account exists already, telling is still right, and Kim is not in trouble"
+ },
+ "tasks": [
+  {
+   "id": "a-check-or-a-cheer",
+   "can": "true",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "true",
+    "groups": {
+     "yes": "yes, that is a check",
+     "no": "no, not that"
+    },
+    "items": [
+     {
+      "t": "Two newspapers looked into it, each by itself",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-real-check"
+      }
+     },
+     {
+      "t": "The zoo named in the post says the same",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-real-check"
+      }
+     },
+     {
+      "t": "Another photo of that hour shows it too",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-real-check"
+      }
+     },
+     {
+      "t": "You measure it again and get the same",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-real-check"
+      }
+     },
+     {
+      "t": "Somebody who was there is asked about it",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-real-check"
+      }
+     },
+     {
+      "t": "The old map shows the river there as well",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-real-check"
+      }
+     },
+     {
+      "t": "The study it speaks of can be found and read",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-real-check"
+      }
+     },
+     {
+      "t": "The weather service has the same number",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-real-check"
+      }
+     },
+     {
+      "t": "The full film shows what came before",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-real-check"
+      }
+     },
+     {
+      "t": "The book on sharks gives the same length",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-real-check"
+      }
+     },
+     {
+      "t": "The day of the photo fits the day of the storm",
+      "g": "yes",
+      "e": {
+       "no": "misses-a-real-check"
+      }
+     },
+     {
+      "t": "Two million people gave it a heart",
+      "g": "no",
+      "e": {
+       "yes": "liked-means-true"
+      }
+     },
+     {
+      "t": "A famous singer passed it on",
+      "g": "no",
+      "e": {
+       "yes": "liked-means-true"
+      }
+     },
+     {
+      "t": "It stands at the very top of your screen",
+      "g": "no",
+      "e": {
+       "yes": "liked-means-true"
+      }
+     },
+     {
+      "t": "It made you cry",
+      "g": "no",
+      "e": {
+       "yes": "liked-means-true"
+      }
+     },
+     {
+      "t": "Your best friend sent it to you",
+      "g": "no",
+      "e": {
+       "yes": "liked-means-true"
+      }
+     },
+     {
+      "t": "It is written in very large letters",
+      "g": "no",
+      "e": {
+       "yes": "liked-means-true"
+      }
+     },
+     {
+      "t": "The writer has nine million followers",
+      "g": "no",
+      "e": {
+       "yes": "liked-means-true"
+      }
+     },
+     {
+      "t": "It says: this is no joke",
+      "g": "no",
+      "e": {
+       "yes": "liked-means-true"
+      }
+     },
+     {
+      "t": "The photo is sharp and beautiful",
+      "g": "no",
+      "e": {
+       "yes": "liked-means-true"
+      }
+     },
+     {
+      "t": "You have seen it five times today",
+      "g": "no",
+      "e": {
+       "yes": "liked-means-true"
+      }
+     },
+     {
+      "t": "All the comments say: wow, so true",
+      "g": "no",
+      "e": {
+       "yes": "liked-means-true"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "think-before-you-tap",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "think",
+    "items": [
+     {
+      "id": "top",
+      "show": "Two friends open the same app at the same time. The first post is a cat for one and a race for the other.",
+      "a": "a program chose",
+      "no": {
+       "one of the phones is broken": "feed-is-the-world",
+       "the race is more important": "feed-is-the-world"
+      }
+     },
+     {
+      "id": "cross",
+      "show": "A post makes you furious. You read all the comments, for twenty minutes.",
+      "a": "to show you more posts like it",
+      "no": {
+       "that you want calmer posts now": "feed-is-the-world",
+       "nothing, you did not press the heart": "feed-is-the-world"
+      }
+     },
+     {
+      "id": "beach",
+      "show": "Lena posts a photo: laughing at the beach. You think: she is always happy, and I am not.",
+      "a": "the rest of her day",
+      "no": {
+       "nothing; a photo shows it all": "picture-is-the-day",
+       "that she is laughing": "another-guess"
+      }
+     },
+     {
+      "id": "erased",
+      "show": "Max posted a silly video of himself. After one hour he erased it.",
+      "a": "not surely",
+      "no": {
+       "yes, erased is erased": "erased-is-gone",
+       "yes, an hour is too short to copy it": "erased-is-gone"
+      }
+     },
+     {
+      "id": "mean",
+      "show": "Under a drawing by a girl from your class people write mean things. A friend says: write something too!",
+      "a": "write nothing mean, and tell a grown-up",
+      "no": {
+       "write only one small mean word": "joins-in",
+       "write it, but without your name": "joins-in"
+      }
+     },
+     {
+      "id": "paid",
+      "show": "A star holds up a juice and says: I drink it every day! In small letters: paid partnership.",
+      "a": "the star got something for saying it",
+      "no": {
+       "the juice makes people famous": "liked-means-true",
+       "the star has had it tested": "liked-means-true"
+      }
+     },
+     {
+      "id": "chain",
+      "show": "A post says: share this in ten minutes, or something bad will happen to your family.",
+      "a": "share nothing; nothing will happen",
+      "no": {
+       "share it, to be on the safe side": "joins-in",
+       "send it to one person only": "joins-in"
+      }
+     },
+     {
+      "id": "stranger",
+      "show": "Somebody you do not know writes under your post: you are great! Let us chat where nobody sees us.",
+      "a": "do not answer, tell a grown-up now",
+      "no": {
+       "go there, but say little": "keeps-it-secret",
+       "keep quiet about it, it was a compliment": "keeps-it-secret"
+      }
+     },
+     {
+      "id": "stop",
+      "show": "One short video follows another, without an end. You meant to stop ten minutes ago.",
+      "a": "it has no end",
+      "no": {
+       "you are weaker than other people": "another-guess",
+       "you must watch each one to the end": "feed-is-the-world"
+      }
+     },
+     {
+      "id": "age",
+      "show": "Kim is ten. The rules of an app say: from thirteen. A friend offers to make an account for Kim in secret.",
+      "a": "say no, and talk with a grown-up",
+      "no": {
+       "say yes, but use another name": "keeps-it-secret",
+       "say yes, all the others have one as well": "joins-in"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "you-are-the-feed",
+   "can": "feed",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rule": "show more of what they looked at longest",
+      "view": "soon there is only one kind left; the other slips never come"
+     },
+     {
+      "rule": "show the newest first",
+      "view": "the mix is wider, and there is an end when all is seen"
+     },
+     {
+      "rule": "show what makes people cross or afraid",
+      "view": "one keeps reading and feels worse"
+     },
+     {
+      "rule": "show what the owner of the app is paid for, after every second slip",
+      "view": "the advertisements come again and again, dressed up like the others"
+     }
+    ]
+   },
+   "materials": "twenty slips of paper with made-up posts: animals, sport, jokes, bad news, advertisements, drawings, some of each; a clock",
+   "setup": "learner is the program and holds all the slips; you are the person who looks | the rule of the program: {rule} | learner gives you one slip at a time and watches how long you read",
+   "ask": "play for twelve slips; in secret, choose one kind that you like and read those longer | lay out what you were shown | ask: what do I think the world is like now? what did I never see? | what often happens: {view} | change parts and take another rule | ask: which rule would you choose for a program that is good for people?",
+   "watch": [
+    {
+     "see": "finds out quickly what you like",
+     "means": "that is just what the real ones do",
+     "next": "ask: how many slips did it take?"
+    },
+    {
+     "see": "is sorry for you and mixes in others",
+     "means": "has made a kinder rule",
+     "next": "write that rule down: what would it cost the owner?"
+    },
+    {
+     "see": "thinks that somebody sits there and chooses",
+     "means": "the real one is a program that counts",
+     "next": "say: it does not know you; it only counts seconds"
+    }
+   ],
+   "safety": "made-up slips; the bad news is mild, such as rain at a party"
+  },
+  {
+   "id": "what-the-frame-leaves-out",
+   "can": "frame",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "make": "an empty, tidy table in an untidy room"
+     },
+     {
+      "make": "a tower of cups that looks as tall as a house"
+     },
+     {
+      "make": "a lonely toy, although nine others lie beside it"
+     },
+     {
+      "make": "a forest, from one plant or a few leaves"
+     }
+    ]
+   },
+   "materials": "a frame cut from a sheet of paper, or two hands that form a frame; a camera only if a grown-up lends it",
+   "setup": "learner looks through the frame and moves nearer, farther, lower, until it shows: {make}",
+   "ask": "let another person look only through the frame and say what they see | then take the frame away | ask: was the picture a lie? what did it leave out? | ask: if this were a post, what would people write under it? | ask: what could stand beneath it, so that nobody is misled?",
+   "watch": [
+    {
+     "see": "builds the scene anew instead of moving the frame",
+     "means": "also a way that people use",
+     "next": "ask: which of the two would be harder to notice?"
+    },
+    {
+     "see": "says: then all photos lie",
+     "means": "goes one step too far",
+     "next": "ask: what is still true in it?"
+    },
+    {
+     "see": "thinks of a photo that made them envious",
+     "means": "has met this in life",
+     "next": "ask: what might have been beside the frame?"
+    }
+   ],
+   "safety": "no photo of a person; nothing is posted | things from the floor and the table only, no climbing for a better view"
+  },
+  {
+   "id": "when-somebody-goes-too-far",
+   "can": "safe",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "gets kind messages every night from somebody nobody in the family knows, who says: do not tell your parents",
+      "plan": "no more answers; the chat is kept; the grown-up looks at it, reports the person and then blocks them; in the US report.cybertip.org or 1-800-843-5678, day and night, and 911 if there is danger now"
+     },
+     {
+      "case": "is laughed at in a group, day after day",
+      "plan": "do not answer in kind; keep pictures of it, but never copy a private picture; the grown-up speaks with the school or the other families and reports it to the site; stay near Kim, and do something nice together"
+     },
+     {
+      "case": "was asked for a private picture",
+      "plan": "send nothing, and nothing more if one was sent; no more answers; keep account and messages; nobody copies the picture or sends it on; the grown-up reports the person to the site, then blocks them; report: in the US report.cybertip.org or 1-800-843-5678; free help to take pictures down without uploading them: takeitdown.ncmec.org; 911 if there is danger now"
+     },
+     {
+      "case": "is told: pay, or send more, or everybody will see your picture",
+      "plan": "pay nothing, send nothing more, no more answers; keep account and messages; do not leave Kim alone with it; the grown-up reports the person to the site, then blocks them; in the US report.cybertip.org or 1-800-843-5678, and 911 if there is danger now; free help to take pictures down without uploading them: takeitdown.ncmec.org"
+     },
+     {
+      "case": "has made an account in secret, though too young for it",
+      "plan": "thank Kim for telling; look together at who can write to Kim and what stands there; the grown-up closes it or sets it up as the rules allow"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "for the grown-up: read it alone first; choose a case that fits your child, the third and fourth are mostly for you | a made-up person: Kim {case} | in other countries: the police, or the child helpline there",
+   "ask": "say to learner: Kim is afraid to tell. what would you say to Kim? | who could help Kim, and who else if that person does not? | the plan for the grown-up: {plan} | end with: whatever happens online, you can come to me; it is not your fault, and I will not be angry that you told me",
+   "watch": [
+    {
+     "see": "asks whether Kim will lose the device",
+     "means": "the most common reason to stay silent",
+     "next": "say: telling is never punished here; keep to that"
+    },
+    {
+     "see": "knows a second person to tell",
+     "means": "has a second door",
+     "next": "ask: how would Kim begin?"
+    },
+    {
+     "see": "says: just block them",
+     "means": "a good part of the plan",
+     "next": "say: first keep the messages, then a grown-up reports them and blocks them"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "says they want to die, or want to hurt themselves",
+     "means": "some young children do say this; it does not always mean what an adult would mean | always taken seriously, also when it seems a joke",
+     "next": "911 or the emergency room now if child has hurt themselves or is in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if child is hard to wake, has a seizure or struggles to breathe | then: stay calm and keep child with you; do not leave child alone | say: I am glad you told me; I will help you | ask once, calmly, in plain words: what do you mean? what made you feel like that? | do not say: you do not mean that | call or text 988 in the US, day or night, for advice as a parent or carer, and call child's doctor today | with child beside you, or with another grown-up's help, put out of reach: all medicines, cleaning products, sharp things, cords, ropes and belts | guns: out of the home if possible; if not, unloaded, locked, bullets locked apart"
+    }
+   ],
+   "safety": "made-up cases; do not press for a story | it has really happened to learner: stop the game, stay calm, thank them for telling, no blame, do the plan now"
+  }
+ ],
+ "left_out": {
+  "before you post something": "digital-literacy-fundamentals",
+  "scams": "phishing-and-scams",
+  "checking a source": "evaluating-online-information",
+  "time in front of screens": "digital-wellness-and-screen-time-awareness"
+ },
+ "sources": [
+  "https://www.apa.org/topics/social-media-internet/health-advisory-adolescent-social-media-use",
+  "https://www.healthychildren.org/English/family-life/Media/Pages/Tips-for-Parents-Digital-Age.aspx",
+  "https://www.missingkids.org/theissues/sextortion",
+  "https://ncmec.org/netsmartz/onlineenticement",
+  "https://takeitdown.ncmec.org/",
+  "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions",
+  "https://www.gov.uk/government/publications/fact-sheet-new-rules-to-protect-children-online/fact-sheet-new-rules-to-protect-children-online",
+  "https://www.wafb.com/2026/12/08/uk-plans-an-under-16-social-media-ban-see-whats-exempt/",
+  "https://www.infrastructure.gov.au/sites/default/files/documents/social-media-minimum-age-september-2026-pdf.pdf (summary only)"
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "title": "Bones that hold you up",
+ "intro": "Your child is learning that bones are a hard, living frame inside the body, and that some of them guard soft parts. Some animals are held up in other ways.",
+ "errors": {
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Ask, \"If you pressed it gently, where would the hard part be?\""
+  },
+  "soft-looking-no-bones": {
+   "means": "Your child may think that something that bends has no bones.",
+   "next": "Look up a picture of a snake's skeleton. It has very many short bones, with a bend between each two."
+  },
+  "every-animal-has-bones": {
+   "means": "Your child may think every animal is built like us.",
+   "next": "Ask, \"Where is the hard part of a crab, inside or outside?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two neighbors.",
+   "next": "Touch both places on your own bodies and say what each one does."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet.",
+   "next": "Find that bone on your child's own body, then in a picture of a skeleton."
+  }
+ },
+ "tasks": {
+  "what-holds-it-up": {
+   "title": "What holds it up",
+   "about": "Your child sorts animals by what holds them up or gives them their shape."
+  },
+  "which-bone": {
+   "title": "Which bone is it",
+   "about": "Your child links a clue about place or job to the name of a bone."
+  },
+  "paper-leg": {
+   "title": "Make a paper leg",
+   "materials": "Three sheets of the same paper, tape and a light paperback.",
+   "setup": "Make one paper leg together: {shape}. Tape it and leave both ends open. Leave the second sheet flat. Save the third.",
+   "say": "\"Will the flat sheet stand on its edge? Will the tube? Will it hold the book?\" Test each. Usually the flat sheet falls, and the {short}, upright with the book centered, holds it. \"Make a better leg with the third sheet. What did you change?\" Then say, \"Your long leg bones are tubes too, hard outside and softer in the middle.\"",
+   "watch": [
+    {
+     "see": "Guesses, tests, then changes one thing.",
+     "means": "Your child may know how to find out which change helped.",
+     "next": "Ask, \"How can you be sure it was that change?\""
+    },
+    {
+     "see": "Says the paper got stronger.",
+     "means": "Close. The paper is the same, and the shape holds better.",
+     "next": "Unroll or unfold it. Ask, \"Is it a different paper?\""
+    },
+    {
+     "see": "The leg buckles or tips.",
+     "means": "It may be too wide or too narrow, not upright, or under a heavy book.",
+     "next": "Make it about as wide as a cup, stand it upright and try a lighter book."
+    },
+    {
+     "see": "Says bones are hollow and empty.",
+     "means": "Half right.",
+     "next": "Say, \"The middle is filled with soft marrow, and marrow makes blood cells.\""
+    }
+   ],
+   "safety": "Use a light book only, on a low table or the floor, with toes out of the way. You do not need scissors.",
+   "values": {
+    "roll one sheet into a tube, about as wide as a cup": "roll it into a tube about as wide as a cup",
+    "fold one sheet into a tube with three flat sides": "fold it into a tube with three flat sides",
+    "fold one sheet into a tube with four flat sides": "fold it into a tube with four flat sides"
+   }
+  },
+  "is-a-bone-a-stick": {
+   "title": "Is bone a stick",
+   "materials": "None. Paper and pencil if your child likes to draw the answer.",
+   "setup": "Say, \"A cousin saw a plastic skeleton and is sure of this: {claim}.\" Your child says or writes a short answer.",
+   "say": "\"What would you tell the cousin? What do you know that shows it? Which book, page or person could check it?\" One answer: {answer}.",
+   "watch": [
+    {
+     "see": "Gives a reason, such as growing, mending or feeling.",
+     "means": "Your child may see bone as a living part.",
+     "next": "Ask, \"Then why is a bone in a museum dry?\""
+    },
+    {
+     "see": "Says only that it is wrong.",
+     "means": "Your child has the answer, not yet the reason.",
+     "next": "Ask, \"What would a cousin need to hear to believe you?\""
+    },
+    {
+     "see": "Agrees with the cousin.",
+     "means": "The cousin's idea sounds sensible.",
+     "next": "Say one fact: {hint}. Then ask again."
+    },
+    {
+     "see": "Tells of a broken bone, their own or a friend's.",
+     "means": "Your child knows it from life.",
+     "next": "Listen. Ask only what your child wants to tell."
+    }
+   ]
+  },
+  "map-of-my-hand": {
+   "title": "Map of my hand",
+   "materials": "Paper and pencil. Later, a picture of the bones of a hand, from a book or a health site.",
+   "setup": "Your child draws around one hand. Then they feel {part} with the other hand, gently, to find where it is hard and where it bends.",
+   "say": "\"Draw the bones you think are in there. Mark each place that bends. Count your bones.\" Compare with the picture. \"What did you miss?\" The picture shows {answer}.",
+   "watch": [
+    {
+     "see": "Draws one bone between each two bends.",
+     "means": "Your child may see that bones do not bend, and the places between them do.",
+     "next": "Ask, \"So how many bends does that give?\""
+    },
+    {
+     "see": "Draws one long bone all the way.",
+     "means": "Your child may feel a finger as one thing.",
+     "next": "Bend the finger slowly. Ask, \"Where does it fold?\""
+    },
+    {
+     "see": "Counts one too few or too many.",
+     "means": "The end near the palm is hard to feel.",
+     "next": "Feel for it while making a loose fist."
+    },
+    {
+     "see": "Wants to draw the whole skeleton.",
+     "means": "Good.",
+     "next": "Feel one part at a time, draw it and look it up at the end."
+    }
+   ],
+   "safety": "Press gently, only on yourself, and not on a sore place. Hands differ, so use the fingers you have.",
+   "values": {
+    "four bones in a line: three in the finger and one long one in the hand; it bends at three places": "four bones in a line, three in the finger and one long one in the hand, with three places that bend"
+   }
+  }
+ },
+ "lines": {
+  "held-up": "What holds this animal up, or gives it its shape? Tap one. Then tap the check mark.",
+  "held-up.in": "It has a skeleton, a frame of bones, inside its body.",
+  "held-up.out": "Its hard part is on the outside. It has no bones inside.",
+  "held-up.none": "It is soft. It has no bones and no hard outer cover.",
+  "which-bone": "Which bone fits this clue? Tap one. Then tap the check mark.",
+  "which-bone.why": "Each bone has its own place and shape. Find it on yourself or in a picture."
+ },
+ "words": {
+  "A small bone at the front of the knee": "Sits at the front where your leg bends",
+  "The longest bone in the body": "The longest one in your whole body",
+  "The bone down the front of the lower leg": "Runs down the front of the lower leg",
+  "A flat bone at the back of the shoulder": "A flat, wide one high on your back",
+  "A flat bone down the middle of the chest": "A flat strip down the middle of your chest"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "recognizing-2d-shapes",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"Every square is a rectangle because it has 4 sides and 4 right angles — it is just a special rectangle where all sides are equal\"",
+   "new": "    - \"A square is a special rectangle: 4 right angles and all sides equal\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

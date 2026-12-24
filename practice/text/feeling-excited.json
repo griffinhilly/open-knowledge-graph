@@ -1,0 +1,158 @@
+{
+ "title": "Feeling excited",
+ "intro": "Excited is a big, lively feeling, often about something good that is coming. It has more energy than a calm sort of happy, and it can make waiting hard or mix with feeling nervous. Lots of energy is not being naughty, and a person can be excited and still careful.",
+ "errors": {},
+ "tasks": {
+  "before-and-after": {
+   "title": "Before and after",
+   "materials": "A toy to be Pip, and any small things for the story.",
+   "setup": "Act out two parts. First, Pip {before}. Later, Pip {now}.",
+   "say": "\"How might Pip feel in the first part? And later? What is different?\" For you to know, a likely answer is excited while it is still coming, then happy or calm later.",
+   "watch": [
+    {
+     "see": "Tells the parts apart: first cannot wait, then calm or happy.",
+     "means": "Your child may be linking excitement to what is coming.",
+     "next": "Ask, \"What else might Pip be excited about?\""
+    },
+    {
+     "see": "Says happy for both.",
+     "means": "That is true too. The word excited may be new.",
+     "next": "Say, \"Happy, and extra bouncy because it has not happened yet. That is excited.\""
+    },
+    {
+     "see": "Says Pip is nervous, or cross about waiting.",
+     "means": "That can be so. Feelings mix before a big thing.",
+     "next": "Ask what in the story shows it."
+    },
+    {
+     "see": "Bounces like Pip.",
+     "means": "Your child knows the feeling with their body.",
+     "next": "Bounce together and give it the word: excited."
+    }
+   ],
+   "values": {
+    "packs a bag and keeps asking: is it time for the beach yet?": "packs a bag and keeps asking if it is time for the beach yet"
+   },
+   "safety": "Play and bounce away from a real oven or stove."
+  },
+  "pip-cannot-wait": {
+   "title": "Pip cannot wait",
+   "materials": "A toy, or two of your fingers, to be Pip.",
+   "setup": "Tell your child Pip is {place}. Explain that {event}. Have Pip hop and say, \"I cannot wait.\"",
+   "say": "\"What could Pip do while waiting?\" Let your child show Pip.",
+   "watch": [
+    {
+     "see": "Gives Pip something to do, such as singing, drawing, looking for things or helping.",
+     "means": "Your child knows that filling the time helps.",
+     "next": "Have Pip do it, then ask for another idea."
+    },
+    {
+     "see": "Makes the thing happen at once.",
+     "means": "Your child wants it now, just like Pip.",
+     "next": "Say, \"Nearly. What does Pip do first?\""
+    },
+    {
+     "see": "Says Pip must just wait or sit still.",
+     "means": "Your child may have heard this said.",
+     "next": "Have Pip say, \"That is so hard. Can my hands do something?\""
+    },
+    {
+     "see": "Tells what they do themselves when waiting.",
+     "means": "Your child is using their own life, which is good.",
+     "next": "Let Pip try your child's way."
+    }
+   ]
+  },
+  "excited-and-careful": {
+   "title": "Excited and careful",
+   "materials": "Two or three toys.",
+   "setup": "Act out that Pip {event}, is so excited, and {act}. Stop there.",
+   "say": "\"Pip is not naughty. Pip is excited. How can Pip be excited and careful too? Show me.\"",
+   "watch": [
+    {
+     "see": "Changes what Pip does and keeps Pip excited.",
+     "means": "Your child sees that both can go together.",
+     "next": "Act out the new ending."
+    },
+    {
+     "see": "Makes Pip stop being excited.",
+     "means": "Your child may think the feeling is the trouble.",
+     "next": "Say, \"Pip can stay excited. What can Pip's feet or voice do?\""
+    },
+    {
+     "see": "Says Pip is naughty.",
+     "means": "Your child may be mixing up big energy with being bad.",
+     "next": "Say, \"Big feelings make bodies fast. Let's help Pip.\""
+    },
+    {
+     "see": "Lets Pip carry on.",
+     "means": "Your child may be enjoying the wild part.",
+     "next": "Ask what might happen next to Pip or the others."
+    }
+   ]
+  },
+  "big-bounce-small-bounce": {
+   "title": "Big and small energy",
+   "materials": "Clear space, outdoors if you can.",
+   "setup": "Stand with room all around you both.",
+   "say": "\"Now {move}, as big as you can.\" Then say, \"Now smaller and smaller, until you are {end}.\" Put a hand on your chest and ask, \"What do you notice?\" Do it all with your child.",
+   "watch": [
+    {
+     "see": "Goes from big to small.",
+     "means": "Your child is playing with their own energy.",
+     "next": "Let your child call out big or small while you follow."
+    },
+    {
+     "see": "Stays big.",
+     "means": "Your child is enjoying it.",
+     "next": "Go on, and make only your own moves small."
+    },
+    {
+     "see": "Notices their heart, breath or warmth, or notices nothing.",
+     "means": "All of these are fine. Moving makes the heart go fast, and feelings can too.",
+     "next": "Ask, \"Is it like this when something fun is coming?\""
+    },
+    {
+     "see": "Does not want to.",
+     "means": "That is fine.",
+     "next": "You do the bouncing and let your child give the orders."
+    }
+   ],
+   "safety": "Use a clear floor with no hard corners, never a bed or sofa. Stop if anyone feels dizzy."
+  },
+  "steps-until": {
+   "title": "Steps until the fun",
+   "materials": "Paper and a crayon.",
+   "setup": "Choose something real that will surely happen today: {event}. Draw one small picture for each step: {steps}.",
+   "say": "\"After these, it is time for {event}.\" Let your child cross off each step when it is done. Then do the real thing right away and keep your promise.",
+   "watch": [
+    {
+     "see": "Asks how many are left.",
+     "means": "Your child is using the pictures to see how near it is.",
+     "next": "Look together and ask, \"Which is next?\""
+    },
+    {
+     "see": "Cannot wait.",
+     "means": "Waiting is hard when you are excited. It is not a fault.",
+     "next": "Give your child a job in the next step. Use fewer steps next time."
+    },
+    {
+     "see": "Is not excited about {event}.",
+     "means": "People look forward to different things.",
+     "next": "Ask what your child would like to look forward to."
+    },
+    {
+     "see": "Seems worried about something that is coming.",
+     "means": "Excited and nervous can come together.",
+     "next": "Tell what will happen first, next and last, and stay close."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "There is no score for waiting. For a bath, you run the water, test it and stay within reach. For a snack, choose foods that are safe for your child, with nothing your child is allergic to, cut to avoid choking."
+  }
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "title": "Ecosystems",
+ "intro": "Your child is learning that an ecosystem is all the living and nonliving parts of a place, and what they do to each other. One change can run on through many links.",
+ "errors": {
+  "forgets-the-decomposers": {
+   "means": "Your child may not think of what cannot be seen, such as fungi and bacteria.",
+   "next": "Ask, \"Where do last year's leaves go?\""
+  },
+  "leaves-out-the-nonliving": {
+   "means": "Your child may think of animals and plants only.",
+   "next": "Ask, \"What would happen here without any water?\""
+  },
+  "mixes-habitat-and-ecosystem": {
+   "means": "Your child may use habitat for the whole, since the words are close.",
+   "next": "Say, \"A frog's address, and the whole street with all that goes on in it.\""
+  },
+  "thinks-animals-get-along": {
+   "means": "Your child may think animals live there because they are friends, as in stories.",
+   "next": "Ask, \"What does each one eat?\""
+  },
+  "thinks-borders-are-sharp": {
+   "means": "Your child may be thinking of a map and look for an exact border.",
+   "next": "Ask, \"Where does the shade of a tree stop?\""
+  },
+  "thinks-ecosystems-are-large": {
+   "means": "Your child may think of rainforests and say small places do not count.",
+   "next": "Ask, \"Do living and nonliving parts act on each other here?\""
+  },
+  "thinks-ecosystems-stay-the-same": {
+   "means": "Your child may think of a balance that holds by itself.",
+   "next": "Ask, \"What stood here a hundred years ago?\""
+  },
+  "thinks-links-stop-after-one-step": {
+   "means": "Your child may think in pairs and stop after the first link.",
+   "next": "Ask, \"And who depends on that one?\""
+  },
+  "thinks-only-food-links-matter": {
+   "means": "Your child may know food chains and nothing else yet.",
+   "next": "Ask, \"What else does a tree do for a bird?\""
+  },
+  "turns-the-link-round": {
+   "means": "Your child may know that the two belong together, but not who acts.",
+   "next": "Ask, \"Who does something here, and who has it done to them?\""
+  },
+  "takes-a-living-thing-for-nonliving": {
+   "means": "Your child may not count plants or small animals as living, or may have mixed up the group names.",
+   "next": "Name both aloud and ask of each, \"Is it alive?\""
+  }
+ },
+ "lines": {
+  "what-acts": "Who or what acts on whom or on what? Tap one. Then tap the check mark.",
+  "what-acts.ll": "One living thing does something to another living thing.",
+  "what-acts.nl": "Something that is not alive, such as cold, water, light, wind or salt, changes the life of a living thing.",
+  "what-acts.ln": "A living thing changes something that is not alive, such as soil, water, stone or air.",
+  "eco-why.warm-pond": "Who is in trouble first? Tap one. Then tap the check mark.",
+  "eco-why.warm-pond.why": "Fish breathe the oxygen in the water. Later the heron may lack fish.",
+  "eco-why.no-rotters": "What do you see after some years? Tap one. Then tap the check mark.",
+  "eco-why.no-rotters.why": "They break down dead things and give minerals back to the soil. Without them plants would run short too.",
+  "eco-why.fish-in": "What may happen next? Tap one. Then tap the check mark.",
+  "eco-why.fish-in.why": "Fish eat tadpoles. Fewer frogs eat fewer insects. The change runs on.",
+  "eco-why.shade": "Where does the change begin? Tap one. Then tap the check mark.",
+  "eco-why.shade.why": "They live on light. Whoever eats them or uses their oxygen comes next.",
+  "eco-why.sealed-jar": "How can that be? Tap one. Then tap the check mark.",
+  "eco-why.sealed-jar.why": "Water dries up from the moss and runs down the glass again. Tiny living things break down dead bits.",
+  "eco-why.edge": "Where does one ecosystem end? Tap one. Then tap the check mark.",
+  "eco-why.edge.why": "Ecosystems blend into each other. People choose where to draw a border.",
+  "eco-why.frog-words": "What is the word for all of it together? Tap one. Then tap the check mark.",
+  "eco-why.frog-words.why": "A habitat is the place where one kind finds what it needs. An ecosystem is all living and nonliving parts of a place and what they do to each other.",
+  "eco-why.log-size": "Can it be an ecosystem? Tap one. Then tap the check mark.",
+  "eco-why.log-size.why": "Size does not matter. What counts is that living and nonliving parts act on each other.",
+  "eco-why.flood": "What is true? Tap one. Then tap the check mark.",
+  "eco-why.flood.why": "Fire, floods, new kinds and people change ecosystems all the time. Some come back, and some become something else."
+ },
+ "tasks": {
+  "which-kind-of-link": {
+   "title": "Which kind of link",
+   "about": "This checks whether your child can tell what kind of link it is."
+  },
+  "one-thing-changes": {
+   "title": "One thing changes",
+   "about": "This checks whether your child can follow a change through the system."
+  },
+  "pull-one-out": {
+   "title": "Pull one out",
+   "materials": "Nine slips of paper, a pencil and a large sheet or the floor.",
+   "setup": "Write or draw one on each slip, for {place}: {cards}. Lay them in a ring on the sheet.",
+   "say": "\"Draw an arrow from one to another whenever one does something to the other, and say what: feeds, warms, waters, hides, loosens.\" Aim for twelve arrows, also from and to the things that are not alive. Then take one away: {out}. Ask, \"Who notices first? Who notices later? Who does not notice?\" Likely: {then}. Ask, \"Could anything take its place?\"",
+   "watch": [
+    {
+     "see": "Follows the change over two steps or more.",
+     "means": "Your child may think in a web, not in a chain.",
+     "next": "Ask, \"And is there a way back to the first one?\""
+    },
+    {
+     "see": "Draws only who eats whom.",
+     "means": "The food links come first to mind.",
+     "next": "Ask, \"What does the sunlight do? What does the water do?\""
+    },
+    {
+     "see": "Says everything dies.",
+     "means": "That is too strong: some cope, some take the empty place.",
+     "next": "Ask, \"Who could eat something else?\""
+    },
+    {
+     "see": "Leaves out bacteria and fungi.",
+     "means": "People do not see them.",
+     "next": "Ask, \"What happens to dead leaves?\""
+    }
+   ],
+   "safety": "Keep slips and pencils away from a child under 3 or one who mouths things."
+  },
+  "five-links-here": {
+   "title": "Five links here",
+   "materials": "Paper and a pencil.",
+   "setup": "Sit or stand quietly for ten minutes at {spot}.",
+   "say": "\"Write down everything that is there, also light, wind, water and stone.\" Then say, \"Find five links: who or what does something to whom or to what?\" Examples: {eg}. Ask, \"Which link would you miss if you only looked for animals?\" Then ask, \"What would change here if it did not rain for two months? How could you check?\"",
+   "watch": [
+    {
+     "see": "Finds links in both directions between living and nonliving.",
+     "means": "Your child may know what an ecosystem is.",
+     "next": "Ask, \"Where does this ecosystem stop?\""
+    },
+    {
+     "see": "Makes a list without links.",
+     "means": "Your child knows the parts, not yet the system.",
+     "next": "Take two from the list and ask, \"Do they have anything to do with each other?\""
+    },
+    {
+     "see": "Sees nothing alive.",
+     "means": "It may be cold, dry or early.",
+     "next": "Look for signs: a hole, a web, a seed."
+    },
+    {
+     "see": "Wants to dig or collect.",
+     "means": "Your child is curious.",
+     "next": "Look only, and leave all in its place."
+    }
+   ],
+   "safety": "Wild animals: look, never touch, chase, feed or pick up; a bat above all, alive or dead: a bat bite may not show and can give rabies, so call a doctor or health department after any contact. An animal bite: wash at once with soap and running water for 15 minutes, then call a doctor straight away. Droppings, nests and feathers: do not touch. Only plants you know are safe; no climbing plants on trunks (poison ivy, bare ones too); no berries, no mushrooms, nothing in the mouth. Stand away from cars. Wash hands after."
+  }
+ }
+}

@@ -1,0 +1,403 @@
+{
+ "topic": "line-weight-direction-and-continuity",
+ "understand": {
+  "three": "three things you can change in a line, one at a time: weight (thick or thin), direction (level, upright, slanting), continuity (whole, dashed, dotted or only suggested)",
+  "implied": "things in a row can be read as a line though nothing is drawn; if the gaps get too wide, the line falls apart",
+  "code": "plans use kinds of line as a code; in paper folding a dashed line is often a valley fold; other plans use other codes, so there is a key",
+  "feel": "what a line seems to say differs from person to person"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "says which of the three has changed"
+  },
+  "one": {
+   "claim": "produce",
+   "does": "changes one thing at a time"
+  },
+  "gap": {
+   "claim": "explain",
+   "does": "finds out how wide the gaps may be"
+  },
+  "code": {
+   "claim": "transfer",
+   "does": "makes and follows a line code"
+  }
+ },
+ "errors": {
+  "misses-the-width": {
+   "looks": "overlooks thick and thin",
+   "suggests": "may look at the way the line goes",
+   "next": "ask: which pen would you need now?"
+  },
+  "misses-the-direction": {
+   "looks": "overlooks that it goes another way",
+   "suggests": "may look at the line itself, not at how it lies",
+   "next": "lay a ruler level beside it"
+  },
+  "misses-the-gaps": {
+   "looks": "overlooks the gaps",
+   "suggests": "may fill the gaps in without noticing",
+   "next": "go along it with a finger: do you have to jump?"
+  }
+ },
+ "lines": {
+  "prop": "a line has changed. what about it has changed most?",
+  "prop.w": "it is thicker or thinner now; it goes the same way and is as whole as before",
+  "prop.d": "it goes another way now; it is as thick and as whole as before",
+  "prop.c": "it has gaps now, or the gaps are gone; it goes the same way"
+ },
+ "tasks": [
+  {
+   "id": "what-has-changed-in-the-line",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "prop",
+    "groups": {
+     "w": "Its weight: thick or thin",
+     "d": "Its direction",
+     "c": "Its gaps: whole or broken"
+    },
+    "items": [
+     {
+      "t": "A pencil line is drawn over with a fat marker.",
+      "g": "w",
+      "e": {
+       "d": "misses-the-width",
+       "c": "misses-the-width"
+      }
+     },
+     {
+      "t": "A narrow stripe on a shirt is replaced by a broad one.",
+      "g": "w",
+      "e": {
+       "d": "misses-the-width",
+       "c": "misses-the-width"
+      }
+     },
+     {
+      "t": "A brush is pressed down harder halfway along the line.",
+      "g": "w",
+      "e": {
+       "d": "misses-the-width",
+       "c": "misses-the-width"
+      }
+     },
+     {
+      "t": "A thick rope is swapped for a thread, pulled just as tight.",
+      "g": "w",
+      "e": {
+       "d": "misses-the-width",
+       "c": "misses-the-width"
+      }
+     },
+     {
+      "t": "A crayon gets blunt, and its lines spread out.",
+      "g": "w",
+      "e": {
+       "d": "misses-the-width",
+       "c": "misses-the-width"
+      }
+     },
+     {
+      "t": "A thin stream on the map swells to a broad river.",
+      "g": "w",
+      "e": {
+       "d": "misses-the-width",
+       "c": "misses-the-width"
+      }
+     },
+     {
+      "t": "The outline of the hero is twice as bold on the next page.",
+      "g": "w",
+      "e": {
+       "d": "misses-the-width",
+       "c": "misses-the-width"
+      }
+     },
+     {
+      "t": "A flagpole leans after the storm.",
+      "g": "d",
+      "e": {
+       "w": "misses-the-direction",
+       "c": "misses-the-direction"
+      }
+     },
+     {
+      "t": "A level shelf slips down at one end.",
+      "g": "d",
+      "e": {
+       "w": "misses-the-direction",
+       "c": "misses-the-direction"
+      }
+     },
+     {
+      "t": "A fallen tree is stood up again.",
+      "g": "d",
+      "e": {
+       "w": "misses-the-direction",
+       "c": "misses-the-direction"
+      }
+     },
+     {
+      "t": "A picture frame hangs crooked now.",
+      "g": "d",
+      "e": {
+       "w": "misses-the-direction",
+       "c": "misses-the-direction"
+      }
+     },
+     {
+      "t": "A flat road begins to climb a hill.",
+      "g": "d",
+      "e": {
+       "w": "misses-the-direction",
+       "c": "misses-the-direction"
+      }
+     },
+     {
+      "t": "A ladder on the ground is leaned against a wall.",
+      "g": "d",
+      "e": {
+       "w": "misses-the-direction",
+       "c": "misses-the-direction"
+      }
+     },
+     {
+      "t": "A kite string that was slanting now goes straight up.",
+      "g": "d",
+      "e": {
+       "w": "misses-the-direction",
+       "c": "misses-the-direction"
+      }
+     },
+     {
+      "t": "The solid stripe on the road turns into dashes.",
+      "g": "c",
+      "e": {
+       "w": "misses-the-gaps",
+       "d": "misses-the-gaps"
+      }
+     },
+     {
+      "t": "The pen runs dry and skips.",
+      "g": "c",
+      "e": {
+       "w": "misses-the-gaps",
+       "d": "misses-the-gaps"
+      }
+     },
+     {
+      "t": "A bead chain is pulled apart, so that spaces show.",
+      "g": "c",
+      "e": {
+       "w": "misses-the-gaps",
+       "d": "misses-the-gaps"
+      }
+     },
+     {
+      "t": "Someone joins the dots with a pencil.",
+      "g": "c",
+      "e": {
+       "w": "misses-the-gaps",
+       "d": "misses-the-gaps"
+      }
+     },
+     {
+      "t": "Footprints take over where the sled track ends.",
+      "g": "c",
+      "e": {
+       "w": "misses-the-gaps",
+       "d": "misses-the-gaps"
+      }
+     },
+     {
+      "t": "Snow covers a fence here and there.",
+      "g": "c",
+      "e": {
+       "w": "misses-the-gaps",
+       "d": "misses-the-gaps"
+      }
+     },
+     {
+      "t": "A row of dots grows together into one stroke.",
+      "g": "c",
+      "e": {
+       "w": "misses-the-gaps",
+       "d": "misses-the-gaps"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-path-three-changes",
+   "can": "one",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "path": "a mountain ridge with three peaks",
+      "ask3": "which ridge looks closest?"
+     },
+     {
+      "path": "the way of a ball that bounces three times",
+      "ask3": "which ball seems the heaviest?"
+     },
+     {
+      "path": "the outline of a cat that sits",
+      "ask3": "which cat would you see first in the dark?"
+     }
+    ]
+   },
+   "materials": "thin paper you can see through a little | a thin pen, a thick marker, a pencil",
+   "setup": "draw one path lightly: {path}",
+   "ask": "trace it three times; change only one thing each time: first the weight (all thick, or thick in one place), then the continuity (dashes or dots), then the direction (turn the whole path so that it slants) | lay all four side by side | ask your child: what does each one seem to say? | then ask two other people: {ask3} | do they agree? | any answer is right; the question is what made them say so",
+   "watch": [
+    {
+     "see": "changes only one thing each time",
+     "means": "can hold the other two still",
+     "next": "ask: now two at once: thick and dashed. what happens?"
+    },
+    {
+     "see": "the thick one is also wobbly",
+     "means": "the hand does more than one thing",
+     "next": "fine; ask: which change did people notice?"
+    },
+    {
+     "see": "says that dashes are a mistake",
+     "means": "is used to whole lines",
+     "next": "ask: where have you seen a dashed line that means something?"
+    },
+    {
+     "see": "two people answer differently",
+     "means": "people read lines in their own way",
+     "next": "ask each: what in the line made you say that?"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "how-far-can-the-gaps-go",
+   "can": "gap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "path": "a straight line",
+      "n": "eight"
+     },
+     {
+      "path": "a wide curve, like a smile",
+      "n": "eight"
+     },
+     {
+      "path": "a zigzag with two turns",
+      "n": "nine"
+     }
+    ]
+   },
+   "materials": "{n} buttons or dry beans | a table | a hand-long strip of paper as a measure",
+   "setup": "lay them in {path}, nearly touching, starting from the left",
+   "ask": "ask a person who has not seen it: what do you see? | then your child pulls them farther apart, a finger wide each time, keeping the same path | after each step ask a new look: still a line, or single dots? | mark the gap where it falls apart | then turn some of the beans or put a few extra ones near by: does it fall apart sooner? | ask: what helps the eye to go on: small gaps, equal gaps, a simple path?",
+   "watch": [
+    {
+     "see": "says that equal gaps help",
+     "means": "has found a rule of its own",
+     "next": "ask: could you leave a big gap in just one place?"
+    },
+    {
+     "see": "sees the line even far apart",
+     "means": "knows the path already",
+     "next": "ask somebody who comes in fresh"
+    },
+    {
+     "see": "the zigzag falls apart first",
+     "means": "common: turns are hard to guess",
+     "next": "put one bean right on each turn"
+    },
+    {
+     "see": "uses up the table",
+     "means": "good, it holds for long",
+     "next": "lay it on the floor where nobody walks"
+    }
+   ],
+   "safety": "buttons and beans: choking risk for a child under 3 or one who mouths things; count them back in | no dry beans in noses or ears; dry kidney beans are not for eating"
+  },
+  {
+   "id": "a-plan-made-of-lines",
+   "can": "code",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "make": "a card that opens like a door"
+     },
+     {
+      "make": "a name sign that stands on the table like a tent"
+     },
+     {
+      "make": "a paper pocket for a letter"
+     }
+    ]
+   },
+   "materials": "paper | scissors | a ruler | a pencil",
+   "setup": "choose together what to make: {make}",
+   "ask": "your child draws the plan flat on a sheet, using only lines: one kind for cut, one kind for fold, one kind for only look, do not cut | and writes a small key in the corner: what does each line mean? | you follow it exactly, without asking, even if it goes wrong | ask: did you get what you wanted? which line has to change? | second try | for you: in many folding books a dashed line is a fold toward you; others use other codes, and that is why the key matters",
+   "watch": [
+    {
+     "see": "the key explains every line",
+     "means": "has made a code that others can read",
+     "next": "ask: would it still work in one color?"
+    },
+    {
+     "see": "two kinds of line look alike",
+     "means": "the difference is too small",
+     "next": "make one of them dotted or much thicker"
+    },
+    {
+     "see": "explains by talking",
+     "means": "the plan does not say it yet",
+     "next": "say: I am on the phone and see only the plan"
+    },
+    {
+     "see": "the grown-up cut where a fold was meant",
+     "means": "the plan failed, not the child",
+     "next": "ask: how do real plans keep cut and fold apart?"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "level lines are calm, slanting ones are lively": "a common feeling, not a test item; movement topics say the same",
+  "where a line comes from": "line-observation-in-nature-and-art",
+  "drawn or made by the eye": "movement-guiding-the-viewer's-eye"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/formal_analysis.html",
+  "https://www.langorigami.com/article/origami-diagramming-conventions",
+  "https://escholarship.org/uc/item/3gp9g012 (summary only)"
+ ]
+}

@@ -1,0 +1,426 @@
+{
+ "topic": "movement-does-not-mean-alive",
+ "understand": {
+  "both": "living things and nonliving things can both move",
+  "cause": "a nonliving thing moves because of something: a push, a slope, wind, water, a spring, an engine",
+  "still": "a living thing can be still and be alive: asleep, resting, or a plant",
+  "signs": "better signs of life: grows, needs water and food, its kind can have young"
+ },
+ "can": {
+  "pick": {
+   "claim": "recognize",
+   "does": "among things that all move, picks the one the question describes: hungry, has young, made by people, on wheels, pushed by the wind"
+  },
+  "stop": {
+   "claim": "explain",
+   "does": "says why a nonliving thing went, and why it stopped"
+  },
+  "still": {
+   "claim": "explain",
+   "does": "says why a living thing that is not moving is still alive"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "answers a toy that says anything that moves is alive"
+  },
+  "act": {
+   "claim": "transfer",
+   "does": "shows what a real animal does that a moving toy or tool cannot"
+  }
+ },
+ "errors": {
+  "machine-seems-alive": {
+   "looks": "picks a vehicle or toy car",
+   "suggests": "may use moving as the sign of life, or may think of fuel as food",
+   "next": "roll a toy car | ask who made it go, and whether it was ever a baby car"
+  },
+  "wind-mover-seems-alive": {
+   "looks": "picks the kite or the cloud",
+   "suggests": "may think a thing in the sky goes by itself",
+   "next": "blow a scrap of paper | ask what is pushing it, then look at a flag or cloud"
+  },
+  "missed-the-question": {
+   "looks": "picks a picture that would be right for another question",
+   "suggests": "may be going by the pictures, or may not have caught the question",
+   "next": "play the question again; ask child to tell you what it asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "movers-only",
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "pickOne",
+   "params": {
+    "sets": [
+     {
+      "id": "all-move-hungry",
+      "yes": [
+       "dog",
+       "cat",
+       "bird",
+       "fish",
+       "snail",
+       "frog"
+      ],
+      "no": {
+       "toy car": "machine-seems-alive",
+       "bus": "machine-seems-alive",
+       "bicycle": "machine-seems-alive",
+       "kite": "wind-mover-seems-alive",
+       "cloud": "wind-mover-seems-alive"
+      }
+     },
+     {
+      "id": "all-move-babies",
+      "yes": [
+       "dog",
+       "cat",
+       "bird",
+       "fish",
+       "frog"
+      ],
+      "no": {
+       "toy car": "machine-seems-alive",
+       "bus": "machine-seems-alive",
+       "bicycle": "machine-seems-alive",
+       "kite": "wind-mover-seems-alive",
+       "cloud": "wind-mover-seems-alive"
+      }
+     },
+     {
+      "id": "all-move-made",
+      "yes": [
+       "toy car",
+       "bus",
+       "bicycle",
+       "kite"
+      ],
+      "no": {
+       "dog": "missed-the-question",
+       "bird": "missed-the-question",
+       "cloud": "missed-the-question"
+      }
+     },
+     {
+      "id": "all-move-wheels",
+      "yes": [
+       "toy car",
+       "bus",
+       "bicycle"
+      ],
+      "no": {
+       "cat": "missed-the-question",
+       "cloud": "missed-the-question"
+      }
+     },
+     {
+      "id": "all-move-ride",
+      "yes": [
+       "bus",
+       "bicycle"
+      ],
+      "no": {
+       "frog": "missed-the-question",
+       "snail": "missed-the-question",
+       "kite": "missed-the-question"
+      }
+     },
+     {
+      "id": "all-move-wind",
+      "yes": [
+       "kite",
+       "cloud"
+      ],
+      "no": {
+       "fish": "missed-the-question",
+       "bus": "missed-the-question"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "why-did-it-stop",
+   "can": "stop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a ball and a tray propped on a book",
+      "start": "let the ball roll down the tray",
+      "why": "it went because the tray sloped; it stopped because rubbing on the floor slowed it, or because it bumped into something"
+     },
+     {
+      "thing": "a wind-up toy",
+      "start": "wind it and let it go",
+      "why": "a hand wound the spring; it stopped when the spring had unwound"
+     },
+     {
+      "thing": "a bottle cap and a wide bowl of water",
+      "start": "float the cap and blow it",
+      "why": "breath pushed it; it glided on a little, then the water slowed it, or it met the side"
+     },
+     {
+      "thing": "a toy car",
+      "start": "give it one push",
+      "why": "a push made it go; rubbing on the floor slowed it down"
+     }
+    ]
+   },
+   "materials": "what is needed for: {thing}",
+   "setup": "{start} | watch until it stops",
+   "ask": "ask: what made it go? why did it stop? | then: if we go away and nobody touches it, will it go again? | answer: {why} | it does not start by itself | 'yes, if the wind or a bump moves it' is right too",
+   "watch": [
+    {
+     "see": "names what made it go",
+     "means": "may see that the movement came from outside, or from a spring somebody wound",
+     "next": "ask: what makes a bird go?"
+    },
+    {
+     "see": "says it got tired",
+     "means": "may be a joke, or may give things feelings",
+     "next": "ask: what would a tired cat do next? will this do that?"
+    },
+    {
+     "see": "says it wanted to",
+     "means": "may be playing, or may give things wishes",
+     "next": "leave it alone together and wait"
+    },
+    {
+     "see": "only wants to do it again",
+     "means": "trying again is how they find out",
+     "next": "let them, then ask what they changed"
+    }
+   ],
+   "safety": "small things: choking risk under 3 or if child mouths things | water: stay beside the bowl, empty it after"
+  },
+  {
+   "id": "not-moving-now",
+   "can": "still",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "way": [
+      "your child does it too",
+      "your child guesses what you are"
+     ]
+    },
+    "rows": [
+     {
+      "who": "a cat fast asleep",
+      "show": "curl up with your eyes shut",
+      "reasons": "it breathes, and it will wake up and eat",
+      "other": "a parked bus",
+      "look": "watch a resting pet or bird, or your own chest: what is still going on?"
+     },
+     {
+      "who": "a snail tucked inside its shell",
+      "show": "cup one hand over your other fist",
+      "reasons": "it will come out and eat, and it grows",
+      "other": "a stone",
+      "look": "find a resting snail or bug, wait and watch"
+     },
+     {
+      "who": "a tree on a day with no wind",
+      "show": "stand with your arms up like branches",
+      "reasons": "it grows, takes in water and makes new leaves",
+      "other": "a lamp post",
+      "look": "look on a tree for buds, new leaves or fallen seeds"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "adult shows {who}: {show}, quite still | {way}",
+   "ask": "say: think of a real one, not me pretending. it is not moving at all | ask: is a real one alive then, or not? what makes you think so? | answer: alive; {reasons}",
+   "watch": [
+    {
+     "see": "says yes, with a reason such as breathing, eating or growing",
+     "means": "may use what living things do, not only moving",
+     "next": "ask about {other}: it is still too. alive or not?"
+    },
+    {
+     "see": "says it is alive because it will wake up or move later",
+     "means": "a sound start for animals",
+     "next": "ask: and something alive that never walks, such as grass?"
+    },
+    {
+     "see": "says a real one is not alive",
+     "means": "may use moving as the sign of life",
+     "next": "{look}"
+    },
+    {
+     "see": "says no, you are only pretending",
+     "means": "right about you",
+     "next": "say: yes, I am playing. and a real one?"
+    },
+    {
+     "see": "talks about an animal or person who died",
+     "means": "a real and serious thought",
+     "next": "leave the game | listen, answer simply and truly"
+    }
+   ],
+   "safety": "watch real animals from a distance, do not wake or touch them"
+  },
+  {
+   "id": "toy-says-it-is-alive",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "toy": [
+      "a soft toy",
+      "a sock puppet",
+      "a spoon with a drawn face"
+     ]
+    },
+    "rows": [
+     {
+      "mover": "a cloud",
+      "cause": "wind moves it"
+     },
+     {
+      "mover": "a river",
+      "cause": "the water runs downhill"
+     },
+     {
+      "mover": "a flag",
+      "cause": "wind pushes it"
+     },
+     {
+      "mover": "a bus",
+      "cause": "an engine or motor moves it, and a driver steers it"
+     },
+     {
+      "mover": "a paper bag blowing along",
+      "cause": "wind blows it"
+     }
+    ]
+   },
+   "materials": "{toy}",
+   "setup": "look at {mover} outside or in a book, or just talk about it",
+   "ask": "adult speaks for {toy}: look, {mover} is moving, so it must be alive | ask child: what would you tell {toy}? | answer: it is not alive; {cause}",
+   "watch": [
+    {
+     "see": "says what makes it move",
+     "means": "may know that things can be moved from outside",
+     "next": "{toy} asks: then how can I tell if something is alive?"
+    },
+    {
+     "see": "says it does not eat, grow or have babies",
+     "means": "may have better signs than moving",
+     "next": "{toy} asks about a tree: it does not walk. is that alive?"
+    },
+    {
+     "see": "agrees with {toy}",
+     "means": "moving may be the sign of life for now, or child is being nice to {toy}",
+     "next": "ask: what does it eat? was it ever little, with a mother?"
+    },
+    {
+     "see": "says no, gives no reason",
+     "means": "the knowing often comes before the words",
+     "next": "offer two: it eats lunch, or something pushes it"
+    }
+   ],
+   "safety": "outdoors: hold hands near streets, stay back from water"
+  },
+  {
+   "id": "be-the-real-one",
+   "can": "act",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a toy dog on wheels",
+      "animal": "a real dog"
+     },
+     {
+      "thing": "a kite",
+      "animal": "a real bird"
+     },
+     {
+      "thing": "a bath boat",
+      "animal": "a real fish"
+     },
+     {
+      "thing": "a robot",
+      "animal": "a real person"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "clear a space",
+   "ask": "say: be {thing} | then: now be {animal} | ask: what can {animal} do that {thing} can never do? show me | possible answers: eat, sleep, breathe, grow, have young, get sick, heal, feel pain",
+   "watch": [
+    {
+     "see": "shows or says eating, growing, having young, healing, or feeling pain",
+     "means": "may know what sets a living thing apart",
+     "next": "child gives the adult a pair to act"
+    },
+    {
+     "see": "shows only two ways of moving",
+     "means": "moving is what they notice first",
+     "next": "ask: is {animal} hungry? is {thing}?"
+    },
+    {
+     "see": "names a sound or a move, such as bark, sing, fly or swim",
+     "means": "true of {animal} | some toys and machines do such things too, so it does not settle it",
+     "next": "ask: could a toy be made that does that? what could it still never do?"
+    },
+    {
+     "see": "gives {thing} feelings or food",
+     "means": "pretending is fine in play",
+     "next": "ask: and in real life?"
+    },
+    {
+     "see": "likes one part and stays with it",
+     "means": "the acting is the fun",
+     "next": "join in, ask one question at the end"
+    }
+   ],
+   "safety": "clear floor space | no climbing or jumping off furniture"
+  }
+ ],
+ "lines": {
+  "all-move-hungry": "all of these can move | which one gets hungry?",
+  "all-move-hungry.why": "an animal needs food | wind, or a machine or a person, moves the others, and they are never hungry",
+  "all-move-babies": "all of these can move | which kind can have babies?",
+  "all-move-babies.why": "animals can have young that grow up | things people made, and clouds, cannot",
+  "all-move-made": "All of these can move. Which one was made by people?",
+  "all-move-made.why": "People made cars, buses, bicycles and kites. Nobody built a cloud or an animal.",
+  "all-move-wheels": "All of these can move. Which one rolls on wheels?",
+  "all-move-wheels.why": "Cars, buses and bicycles roll on wheels. Something has to make the wheels turn.",
+  "all-move-ride": "All of these can move. Which one do people ride on the road?",
+  "all-move-ride.why": "People ride buses and bicycles. A driver or a rider makes them go.",
+  "all-move-wind": "All of these can move. Which one does the wind push in the sky?",
+  "all-move-wind.why": "The wind pushes kites and clouds. They do not go by themselves."
+ },
+ "left_out": {
+  "which one is alive, on screen": "many young children use alive only for animals and people, so it tests the word",
+  "sorting plants and stones": "covered by living and nonliving things",
+  "fire and the sun as right or wrong": "they puzzle adults too | talk only",
+  "fuel as food": "a bus needs fuel to go, but it does not grow with it | talk only"
+ }
+}

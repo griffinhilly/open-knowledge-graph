@@ -21,13 +21,27 @@ status: validated
 # Washing Hands and Hygiene
 
 ## Core Idea
-Washing your hands with soap and water is one of the best ways to keep yourself from getting sick. Germs are tiny living things you cannot see, and they can make you sick if they get inside your body. Good hygiene means keeping your body clean.
+Washing your hands with soap and water is one of the best ways to keep from getting sick and from passing sickness on. Germs are too small to see. Most do no harm, and some can make you sick if they get into your body. Hands pick germs up and carry them to the mouth, nose and eyes. Hygiene means keeping your body clean.
 
 ## How It's Best Learned
-Practice proper handwashing technique together: wet, lather with soap, scrub for 20 seconds (sing "Happy Birthday" twice), rinse, dry. Use glitter on hands to show how germs spread when you touch things. Discuss when to wash hands: before eating, after using the bathroom, after playing outside.
+Wash before eating, after the toilet, after sneezing or blowing the nose, and after animals or play outdoors.
+
+1. Wash together at a real moment. Pretend you forgot how and let your child tell you: wet, soap, rub all over about 20 seconds (hum Happy Birthday twice), rinse, dry.
+2. Put a little fingerpaint, or washable paint whose label allows it on hands, between the fingers or round the thumbs. Wash straight after, until it is gone. Keep paint away from eyes and mouth, and leave it out if skin is sore.
+3. Put chalk on your hand, touch a cup and shake hands. Where did it go? Germs travel like that, unseen. Keep chalk dust away from faces and eyes, and skip this for a child with asthma. Bits of chalk are a choking risk for a child under 3 or one who mouths things. Wipe the things and wash hands after.
+4. A toy petted a dog and wants a cracker. What next, and why? Use pretend food only.
+
+If your child stops after a few seconds, sing together, or count while they rub. If your child does not want to wash, wash beside them and let them choose the song.
+
+Cold or warm water both work. You control the hot tap. Keep the water heater at 120 F (49 C) or lower. Stay beside a child on a stool and wipe up wet floors. Use hand sanitizer only when there is no soap and water, with at least 60 percent alcohol. You put it on and watch. It is not for dirty or greasy hands.
 
 ## Common Misconceptions
-Children often think that if their hands look clean, they are clean. They do not realize germs are invisible. Some children think a quick rinse with water (no soap) is enough, or that hand sanitizer always works as well as soap and water.
+- Your child says hands that look clean are clean. Germs are too small to see. Rub chalk on a hand and see how it travels.
+- Your child rinses and runs. Water takes off some, and soap helps lift off more. Try soap and no soap on two oily plastic lids. Use plastic bowls, stay beside your child, empty them at once after and wipe up oil. Rinse both the same way in clean water before feeling them, because soap itself feels slippery.
+- You or your child may think sanitizer is as good as washing. It does not get rid of all germs, nor work well on dirty or greasy hands. Use it when there is no soap and water, with at least 60 percent alcohol. Put it on for your child and watch until it is dry. Keep it out of reach and out of eyes. If a child swallows it and collapses, has a seizure, has trouble breathing or cannot be woken, call 911. Otherwise call Poison Help, 1-800-222-1222, day or night (US).
+- Your child thinks only sick people have germs. In one study of ages 3 to 5, about half said so of well people. Say everybody has germs, and most do no harm.
+- Your child thinks a scraped knee or a toothache can be caught. Tell which things pass from person to person, such as a cold, and which do not.
+- Your child is afraid of germs or washes again and again. Say most are harmless, and washing at certain times is enough. If it goes on, ask a doctor.
 
 ## Questions
 
@@ -38,14 +52,14 @@ Children often think that if their hands look clean, they are clean. They do not
     - "Soap makes bubbles, which are fun"
     - "Soap helps lift germs off your skin so the water can wash them away"
     - "Water is too cold to kill germs"
-    - "Soap changes the color of germs so you can see them"
+    - "Soap changes the color of germs so that you can see them"
   answer: 1
-  explanation: "Water alone does not do a good job of removing germs because germs cling to the oils on your skin. Soap breaks up those oils and lifts the germs off your skin so that when you rinse with water, the germs wash away down the drain. That is why scrubbing with soap is so important."
+  explanation: "Soap helps lift oil, dirt and germs off the skin so that water can carry them away. People also rub more with soap. Water alone takes off some germs, and soap and water take off more. Cold and warm water work about equally well, and hot water can burn."
 
 - question: "If your hands look clean, they do not have any germs on them."
   type: true-false
   answer: false
-  explanation: "Germs are far too tiny to see with your eyes. Your hands can look perfectly clean and still be covered in germs. That is why you need to wash your hands even when they do not look dirty — especially before eating and after using the bathroom."
+  explanation: "Germs are far too small to see, so hands can look clean and still have germs on them. Most do no harm, but some can make you sick. That is why we wash before eating and after the toilet even when hands look clean."
 
 - question: "Name three times during the day when you should wash your hands."
   type: short-answer
@@ -55,8 +69,8 @@ Children often think that if their hands look clean, they are clean. They do not
 
 ## Explainer
 
-Germs are tiny living things so small you cannot see them — not even if you squint really hard. They live on surfaces you touch every day: doorknobs, toys, tables, phones, and even other people's hands. Most germs are harmless, but some can make you sick if they get inside your body through your mouth, nose, or eyes. The single best way to stop germs from getting in? Wash your hands.
+Germs are so small that you cannot see them, however hard you look. They are on doorknobs, toys, tables, phones and hands. Most do no harm, but some can make you sick if they get in through your mouth, nose or eyes. Washing your hands is one of the best ways to keep them out.
 
-Here is how to do it right: wet your hands with clean water, put soap on them, and rub your hands together for about 20 seconds. That is about as long as singing "Happy Birthday" twice. Make sure to scrub the fronts and backs of your hands, between your fingers, and under your fingernails — germs love to hide in those spots. Then rinse all the soap off with water and dry your hands with a clean towel. The soap is the hero here: it breaks up the sticky oils on your skin where germs hold on, so the water can carry them away.
+Wet your hands with clean, running water, cold or warm, never hot. Turn off the tap and put on soap. Rub for about 20 seconds, about as long as humming Happy Birthday twice. Rub the palms, the backs, between the fingers, round the thumbs and under the nails, because those places are easy to miss. Rinse the soap off under running water and dry with a clean towel. Soap helps lift oil and germs off your skin, so that water can carry them away.
 
 When should you wash your hands? Before eating or preparing food — you do not want germs going from your hands into your mouth. After using the bathroom — always. After blowing your nose, coughing, or sneezing — to keep from spreading germs to others. After playing outside or touching animals. It might seem like a lot, but once it becomes a habit, you do it without even thinking. Hand washing is one of the simplest and most powerful things you can do to stay healthy and keep the people around you healthy too.

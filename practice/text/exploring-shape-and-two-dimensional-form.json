@@ -1,0 +1,141 @@
+{
+ "title": "Flat shapes",
+ "intro": "Your child is learning that a shape is a flat area with an edge all around it, and that shapes can make new shapes.",
+ "errors": {
+  "colors-in-an-open-line": {
+   "means": "Your child may see the gap in the line as closed.",
+   "next": "Ask, \"Could an ant walk out without crossing a line?\""
+  },
+  "needs-a-drawn-outline": {
+   "means": "Your child may think that a shape needs a pencil line.",
+   "next": "Go around its edge with a finger."
+  },
+  "keeps-the-old-shape": {
+   "means": "Your child may not picture the change yet.",
+   "next": "Do it with real paper."
+  },
+  "miscounts-the-corners": {
+   "means": "Your child may have lost count.",
+   "next": "Touch each corner of the paper and count aloud."
+  },
+  "misses-the-closed-line": {
+   "means": "Your child may not have followed the line back to its start.",
+   "next": "Go along the line with a finger and ask, \"Do you come back to where you began?\""
+  }
+ },
+ "tasks": {
+  "closed-or-open": {
+   "title": "Closed or open?",
+   "about": "Your child tells a closed shape from an open line."
+  },
+  "what-comes-out": {
+   "title": "What comes out?",
+   "about": "Your child pictures the shape that cutting, folding or joining makes."
+  },
+  "a-shape-without-an-outline": {
+   "title": "No outline",
+   "materials": "You need white paper and {mat}.",
+   "setup": "Choose something simple, such as a fish, a pear or a cloud.",
+   "say": "Say, \"Make it so that everyone can see its shape, but draw no line around it. The way today is {way}.\" Show it to somebody and ask, \"What is it?\" Say, \"Go around its edge with a finger. Who made the edge, if nobody drew it?\" Then say, \"Find a shape without an outline in this room.\"",
+   "watch": [
+    {
+     "see": "The edge is clear, and no line is drawn.",
+     "means": "Your child knows that an area makes a shape.",
+     "next": "Ask, \"Where does the edge get lost? Is that good or bad here?\""
+    },
+    {
+     "see": "Draws a line first after all.",
+     "means": "Your child may feel safer with it.",
+     "next": "That is fine. Do one more with no pencil in reach."
+    },
+    {
+     "see": "The viewer cannot tell what it is.",
+     "means": "The edge is too loose or the thing too hard.",
+     "next": "Add dots at the edge, or choose a simpler thing."
+    },
+    {
+     "see": "Finds one in the room, such as a spot or a shadow.",
+     "means": "Your child has carried the idea over.",
+     "next": "Ask, \"Where does that edge come from?\""
+    }
+   ],
+   "safety": "Washable, child-safe paint with the AP seal and no warning on the label, not for eating. Brush never in the mouth. No food or drink on the table. Wash hands after. Fingerprints: fingerpaint, or washable paint whose label allows it on hands; never on sore skin or near eyes; wash it off straight after. Crayon bits and marker caps: choking risk for a child under 3 or one who mouths things."
+  },
+  "only-six-pieces": {
+   "title": "Only six pieces",
+   "materials": "You need colored paper, scissors, a big sheet and glue if you like.",
+   "setup": "Put {thing} in front of you, real or in a photo.",
+   "say": "Say, \"Nearly shut your eyes. Which big flat shapes is it made of? Cut it from six pieces at most, with no pencil. Lay them, move them, then glue.\" Show it to somebody and ask, \"What is it?\" Take one piece away and ask, \"Can you still tell? Which piece does it need most? Where do two pieces make a new shape together?\"",
+   "watch": [
+    {
+     "see": "Starts with the big shapes.",
+     "means": "Your child sees the whole first.",
+     "next": "Ask, \"Could you do it with only four pieces?\""
+    },
+    {
+     "see": "Cuts out buttons and whiskers first.",
+     "means": "Your child starts with the details.",
+     "next": "Ask, \"What is the biggest shape?\" Cut that."
+    },
+    {
+     "see": "The pieces alone look nothing like the thing.",
+     "means": "That is just so. Together they do.",
+     "next": "Ask somebody to guess what each piece is."
+    },
+    {
+     "see": "Wants to draw it first.",
+     "means": "Your child is used to outlines.",
+     "next": "Say, \"Cut the first piece for fun. It may be wrong.\""
+    }
+   ],
+   "safety": "Scissors blunt, sitting down. Glue stick or white school glue with the AP seal, not for eating. Small pieces: choking risk for a child under 3 or one who mouths things."
+  },
+  "what-do-they-say": {
+   "title": "What do shapes say?",
+   "materials": "You need paper and scissors.",
+   "setup": "Cut {pair}, about equally big and all of one color.",
+   "say": "Say, \"Show them to three people, one at a time. Ask which one they would call Bobo and which Kiki, and which one they would put on a sign for careful.\" Your child writes the answers down and does not tell their own first. Ask, \"Did all say the same? Why did they choose so?\" For you: many people like curved shapes a bit better and give the pointed one the sharp-sounding name, but not all do. Road signs differ too. Many countries warn with triangles, the United States mostly with diamonds.",
+   "watch": [
+    {
+     "see": "Says that people did not all agree.",
+     "means": "Your child has a real finding.",
+     "next": "Ask, \"What would you ask next?\""
+    },
+    {
+     "see": "Says that the round one is always friendly.",
+     "means": "That is a common thought, not a law.",
+     "next": "Ask, \"Is there a round thing that is not friendly?\""
+    },
+    {
+     "see": "All three agree.",
+     "means": "That happens often.",
+     "next": "Try two shapes that are more alike."
+    }
+   ],
+   "safety": "Scissors blunt, sitting down. Small pieces: choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "closed": "Is it closed, so that you could color inside it, or is it an open line? Tap one. Then tap the check mark.",
+  "closed.yes": "The edge goes all the way around. There is an inside that you could color in.",
+  "closed.no": "There is a way out. The line has two ends, so nothing is closed in.",
+  "out.squares": "Which shape do they make together? Tap one. Then tap the check mark.",
+  "out.squares.why": "It is twice as long as it is high.",
+  "out.diagonal": "What do you get? Tap one. Then tap the check mark.",
+  "out.diagonal.why": "Each piece has three sides.",
+  "out.corner": "How many corners has the big piece? Tap one. Then tap the check mark.",
+  "out.corner.why": "One corner goes, and the snip makes two new ones.",
+  "out.fold": "What do you see when you open it? Tap one. Then tap the check mark.",
+  "out.fold.why": "The paper on the other side of the fold was cut in the same way.",
+  "out.overlap": "What does the colored part look like? Tap one. Then tap the check mark.",
+  "out.overlap.why": "Its edge is made of two curves that meet at two points.",
+  "out.six": "Which shape do the six make together? Tap one. Then tap the check mark.",
+  "out.six.why": "Each triangle gives one outer side, so there are six sides.",
+  "out.top": "How many sides has the piece below? Tap one. Then tap the check mark.",
+  "out.top.why": "Two sides are shorter now, the bottom is the same, and the cut is a new side.",
+  "out.hole": "Which shape does the hole have? Tap one. Then tap the check mark.",
+  "out.hole.why": "The piece and the hole have the same edge.",
+  "out.halfcircle": "Which shape do you see? Tap one. Then tap the check mark.",
+  "out.halfcircle.why": "The fold is a straight side, and half of the round edge is left."
+ }
+}

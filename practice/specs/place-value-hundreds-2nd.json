@@ -1,0 +1,438 @@
+{
+ "topic": "place-value-hundreds-2nd",
+ "understand": {
+  "worth": "the same digit is worth ten times as much one place further left",
+  "inall": "the tens digit of 245 is 4, but there are 24 tens in 245: each hundred holds ten",
+  "other": "a number can be made in many ways: 2 hundreds 4 tens is the same as 24 tens",
+  "trade": "ten of one kind are one of the next"
+ },
+ "can": {
+  "worth": {
+   "claim": "recognize",
+   "does": "tells what a digit is worth"
+  },
+  "tens": {
+   "claim": "produce",
+   "does": "says how many full tens are in a number"
+  },
+  "other": {
+   "claim": "recognize",
+   "does": "joins hundreds, tens and ones when there are more than nine"
+  },
+  "wipe": {
+   "claim": "explain",
+   "does": "turns one digit into 0 with one minus"
+  },
+  "order": {
+   "claim": "transfer",
+   "does": "finds how many boxes of ten or a hundred are needed"
+  }
+ },
+ "errors": {
+  "says-the-digit": {
+   "looks": "says the digit, 3 for the 3 in 345, or 4 for the tens in 245",
+   "suggests": "may read the digit alone",
+   "next": "ask: how many tens are inside the hundreds?"
+  },
+  "one-place-off": {
+   "looks": "ten times too much or too little",
+   "suggests": "may count the places wrongly",
+   "next": "write a 0 for each digit to the right"
+  },
+  "reads-on-to-the-end": {
+   "looks": "reads the marked digit and all after it",
+   "suggests": "may not split off the one digit",
+   "next": "cover the digits after it: how much is this part alone?"
+  },
+  "repeats-a-number": {
+   "looks": "gives the whole number, or the ones that are left",
+   "suggests": "may not see what is asked",
+   "next": "say: we pack in tens; how many full packs?"
+  },
+  "writes-the-numbers-in-a-row": {
+   "looks": "writes 2143 for 2 hundreds, 14 tens, 3 ones",
+   "suggests": "may write what is there, one after the other",
+   "next": "ask: how much is each part alone, such as 14 tens? then add"
+  },
+  "one-hundred-too-many": {
+   "looks": "too many by about a hundred",
+   "suggests": "may trade and count the traded tens as well",
+   "next": "write each part as a number and add"
+  },
+  "loses-the-extra": {
+   "looks": "keeps only the 4 of 14 tens",
+   "suggests": "may put one digit in each place and drop the rest",
+   "next": "trade ten of a kind for one of the next larger kind: where does it go?"
+  },
+  "adds-the-digits": {
+   "looks": "adds the numbers as they stand",
+   "suggests": "may leave out hundreds, tens and ones",
+   "next": "write each part in full: 200, 140, 3"
+  }
+ },
+ "lines": {
+  "sum.h343": "Which number is it?",
+  "sum.h343.why": "2 hundreds is 200; 14 tens is 140; 3 ones is 3; altogether 343",
+  "sum.h225": "Which number is it?",
+  "sum.h225.why": "1 hundred is 100; 12 tens is 120; 5 ones is 5; altogether 225",
+  "sum.h316": "Which number is it?",
+  "sum.h316.why": "3 hundreds is 300; 16 ones is 16; altogether 316",
+  "sum.h510": "Which number is it?",
+  "sum.h510.why": "4 hundreds is 400; 11 tens is 110; altogether 510",
+  "sum.h306": "Which number is it?",
+  "sum.h306.why": "1 hundred is 100; 20 tens is 200; 6 ones is 6; altogether 306",
+  "sum.h245": "Which number is it?",
+  "sum.h245.why": "2 hundreds is 200; 3 tens is 30; 15 ones is 15; altogether 245",
+  "sum.h602": "Which number is it?",
+  "sum.h602.why": "5 hundreds is 500; 10 tens is 100; 2 ones is 2; altogether 602",
+  "sum.h357": "Which number is it?",
+  "sum.h357.why": "34 tens is 340; 17 ones is 17; altogether 357",
+  "sum.h734": "Which number is it?",
+  "sum.h734.why": "6 hundreds is 600; 13 tens is 130; 4 ones is 4; altogether 734",
+  "sum.h235": "Which number is it?",
+  "sum.h235.why": "2 hundreds is 200; 35 ones is 35; altogether 235",
+  "sum.h278": "Which number is it?",
+  "sum.h278.why": "1 hundred is 100; 17 tens is 170; 8 ones is 8; altogether 278",
+  "sum.h550": "Which number is it?",
+  "sum.h550.why": "3 hundreds is 300; 25 tens is 250; altogether 550",
+  "sum.h419": "Which number is it?",
+  "sum.h419.why": "40 tens is 400; 19 ones is 19; altogether 419",
+  "sum.h472": "Which number is it?",
+  "sum.h472.why": "4 hundreds is 400; 6 tens is 60; 12 ones is 12; altogether 472"
+ },
+ "tasks": [
+  {
+   "id": "what-is-this-digit-worth",
+   "can": "worth",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "digitWorth",
+   "params": {
+    "size": [
+     3,
+     3
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-many-tens-inside",
+   "can": "tens",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "howManyIn",
+   "params": {
+    "units": [
+     "ten"
+    ],
+    "max": 990
+   },
+   "items": 8
+  },
+  {
+   "id": "more-than-nine-of-a-kind",
+   "can": "other",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "sum",
+    "items": [
+     {
+      "id": "h343",
+      "show": "2 hundreds, 14 tens, 3 ones",
+      "a": "343",
+      "no": {
+       "443": "one-hundred-too-many",
+       "2143": "writes-the-numbers-in-a-row"
+      }
+     },
+     {
+      "id": "h225",
+      "show": "1 hundred, 12 tens, 5 ones",
+      "a": "225",
+      "no": {
+       "125": "loses-the-extra",
+       "1125": "writes-the-numbers-in-a-row"
+      }
+     },
+     {
+      "id": "h316",
+      "show": "3 hundreds, 16 ones",
+      "a": "316",
+      "no": {
+       "19": "adds-the-digits",
+       "306": "loses-the-extra"
+      }
+     },
+     {
+      "id": "h510",
+      "show": "4 hundreds, 11 tens",
+      "a": "510",
+      "no": {
+       "610": "one-hundred-too-many",
+       "4110": "writes-the-numbers-in-a-row"
+      }
+     },
+     {
+      "id": "h306",
+      "show": "1 hundred, 20 tens, 6 ones",
+      "a": "306",
+      "no": {
+       "106": "loses-the-extra",
+       "1206": "writes-the-numbers-in-a-row"
+      }
+     },
+     {
+      "id": "h245",
+      "show": "2 hundreds, 3 tens, 15 ones",
+      "a": "245",
+      "no": {
+       "20": "adds-the-digits",
+       "235": "loses-the-extra"
+      }
+     },
+     {
+      "id": "h602",
+      "show": "5 hundreds, 10 tens, 2 ones",
+      "a": "602",
+      "no": {
+       "702": "one-hundred-too-many",
+       "5102": "writes-the-numbers-in-a-row"
+      }
+     },
+     {
+      "id": "h357",
+      "show": "34 tens, 17 ones",
+      "a": "357",
+      "no": {
+       "347": "loses-the-extra",
+       "3417": "writes-the-numbers-in-a-row"
+      }
+     },
+     {
+      "id": "h734",
+      "show": "6 hundreds, 13 tens, 4 ones",
+      "a": "734",
+      "no": {
+       "23": "adds-the-digits",
+       "634": "loses-the-extra"
+      }
+     },
+     {
+      "id": "h235",
+      "show": "2 hundreds, 35 ones",
+      "a": "235",
+      "no": {
+       "335": "one-hundred-too-many",
+       "2035": "writes-the-numbers-in-a-row"
+      }
+     },
+     {
+      "id": "h278",
+      "show": "1 hundred, 17 tens, 8 ones",
+      "a": "278",
+      "no": {
+       "178": "loses-the-extra",
+       "1178": "writes-the-numbers-in-a-row"
+      }
+     },
+     {
+      "id": "h550",
+      "show": "3 hundreds, 25 tens",
+      "a": "550",
+      "no": {
+       "28": "adds-the-digits",
+       "350": "loses-the-extra"
+      }
+     },
+     {
+      "id": "h419",
+      "show": "40 tens, 19 ones",
+      "a": "419",
+      "no": {
+       "409": "loses-the-extra",
+       "519": "one-hundred-too-many"
+      }
+     },
+     {
+      "id": "h472",
+      "show": "4 hundreds, 6 tens, 12 ones",
+      "a": "472",
+      "no": {
+       "462": "loses-the-extra",
+       "4612": "writes-the-numbers-in-a-row"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "wipe-out-a-digit",
+   "can": "wipe",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 347,
+      "d": 4,
+      "a": 40,
+      "r": 307,
+      "c": "says take away 4",
+      "e": 343,
+      "z": "why a 0 stands there now",
+      "zm": "the empty place in the middle needs a 0",
+      "zn": "what would the number be without the 0?"
+     },
+     {
+      "n": 582,
+      "d": 5,
+      "a": 500,
+      "r": 82,
+      "c": "says take away 5",
+      "e": 577,
+      "z": "where the first digit went",
+      "zm": "a 0 in front is not written",
+      "zn": "how many hundreds are left?"
+     },
+     {
+      "n": 629,
+      "d": 2,
+      "a": 20,
+      "r": 609,
+      "c": "says take away 2",
+      "e": 627,
+      "z": "why a 0 stands there now",
+      "zm": "the empty place in the middle needs a 0",
+      "zn": "what would the number be without the 0?"
+     },
+     {
+      "n": 936,
+      "d": 9,
+      "a": 900,
+      "r": 36,
+      "c": "says take away 9",
+      "e": 927,
+      "z": "where the first digit went",
+      "zm": "a 0 in front is not written",
+      "zn": "how many hundreds are left?"
+     }
+    ]
+   },
+   "materials": "a calculator, or one on a phone | paper and pencil",
+   "setup": "child types {n}",
+   "ask": "say: make the {d} disappear with one single minus; the other digits must stay | ask before pressing: what will you take away? why? | try it | then ask: how do you bring it back? | answer: minus {a} gives {r}; plus {a} brings it back",
+   "watch": [
+    {
+     "see": "says {a} at once",
+     "means": "may know what the digit is worth there",
+     "next": "ask: and if the same digit stood one place further right?"
+    },
+    {
+     "see": "{c}",
+     "means": "may read the digit, not its worth",
+     "next": "try it: you get {e}; what went down?"
+    },
+    {
+     "see": "tries one number after another",
+     "means": "finding out is fine",
+     "next": "ask: what do your tries tell you?"
+    },
+    {
+     "see": "wonders {z}",
+     "means": "{zm}",
+     "next": "ask: {zn}"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "packs-of-ten-only",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 236,
+      "t": 23,
+      "r": 6,
+      "b": 24,
+      "h": "2 boxes of a hundred, 3 packs of ten and 6 single ones"
+     },
+     {
+      "n": 180,
+      "t": 18,
+      "r": 0,
+      "b": 18,
+      "h": "1 box of a hundred and 8 packs of ten"
+     },
+     {
+      "n": 304,
+      "t": 30,
+      "r": 4,
+      "b": 31,
+      "h": "3 boxes of a hundred and 4 single ones"
+     },
+     {
+      "n": 415,
+      "t": 41,
+      "r": 5,
+      "b": 42,
+      "h": "4 boxes of a hundred, 1 pack of ten and 5 single ones"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "tell: a school needs {n} pencils; the shop sells packs of ten",
+   "ask": "ask: how many full packs are in {n}? how many pencils are not in a full pack? | ask: how many packs must the school buy to have enough? | then: another shop has boxes of a hundred, packs of ten and single pencils; how could it send exactly {n}? is there another way? | answer: {t} full packs, {r} not in a full pack; buy {b} | one way: {h}",
+   "watch": [
+    {
+     "see": "reads the number of tens off the first two digits",
+     "means": "may see the tens inside the hundreds",
+     "next": "ask: how many tens are in one hundred alone?"
+    },
+    {
+     "see": "gives only the tens digit",
+     "means": "may forget the tens in the hundreds",
+     "next": "ask: are there no pencils in the hundreds?"
+    },
+    {
+     "see": "does not buy a pack for the last few",
+     "means": "may answer how many are full, not how many are needed",
+     "next": "ask: does every pencil come along?"
+    },
+    {
+     "see": "finds a way with more than nine packs of ten",
+     "means": "right too",
+     "next": "ask: which way needs the fewest boxes and packs?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "writing numbers you hear, the 0 in 307": "place-value-hundreds",
+  "thousands": "place-value-whole-numbers"
+ },
+ "sources": [
+  "https://www.oise.utoronto.ca/robertson/blog/using-clinical-interviews-uncover-students-place-value-misconceptions-2022-08-29",
+  "https://www.education.vic.gov.au/school/teachers/teachingresources/discipline/maths/assessment/Pages/renaming.aspx (summary only)"
+ ]
+}

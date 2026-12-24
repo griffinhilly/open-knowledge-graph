@@ -20,61 +20,85 @@ status: validated
 # Understanding Home Systems and How They Work Together
 
 ## Core Idea
-A home functions through interconnected systems: electrical (power distribution), plumbing (water supply and drainage), HVAC (heating and cooling), structural (foundation and framing), and exterior (roof, siding, windows). Each system has components, maintenance schedules, and failure points. Homeowners who understand how these systems interact can identify problems early, maintain their home effectively, and know when to call a professional.
+A home functions through interconnected systems: electrical (power distribution), plumbing (water supply and drainage), HVAC (heating and cooling), structural (foundation and framing), and exterior (roof, siding, windows). Each system has components, maintenance schedules, and failure points. People who understand how these systems interact can identify problems early, maintain their home effectively, and know when to call a professional.
 
 ## How It's Best Learned
-Walk through your own home and identify components of each system. Locate your electrical panel, main water shutoff, HVAC unit, and foundation walls. Refer to your home's blueprints or inspection report if available.
+Take one sign from a story, such as a cold room, a damp patch or a door that sticks. Write three possible causes, each from another system. Then read notes that a grown-up made, such as: the patch grows after each rain, and the water meter does not move. Which cause can you cross out?
+
+Then go the other way. Say that the electricity stops for a day, and ask what else stops. A gas furnace does too, since its blower needs power.
+
+Practice telling a repair person what, where, since when and when it gets worse, with no guess about the cause. Draw arrows from one system to the next.
+
+At home, touch nothing and tell a grown-up what you see. Walls, panel, gas and roof are for trained people.
+
+**Gas, a smell of rotten eggs or a hiss:** Everyone goes out at once. Touch no switch, light no flame, use no phone inside. Call 911 or the gas company from well away outside. Go back only when they say so.
+
+**Carbon monoxide alarm:** Everyone goes out to fresh air at once, also when nobody feels ill. Then call 911 from outside. Go back only when the responders say so.
+
+Stuck on one cause? Ask what you would see if you were wrong.
 
 ## Common Misconceptions
-- Thinking one system failure won't affect others (e.g., poor drainage affecting foundation).
-- Assuming maintenance is only needed when something breaks.
-- Not understanding that older systems may have different standards than new building codes.
+- You may think each fault stays in its own system. Rain that stands beside the house can harm the foundation, and a power cut stops a gas furnace.
+- You may think one sign has one cause. Damp on a basement wall can come from rain, a pipe or damp air.
+- You may think care is needed only when something breaks. A filter and an alarm need a look every month.
+- You may think old parts are all wrong because rules have changed. Many may stay as they are, but new work follows today's rules; an electrician or a plumber can say.
 
 ## Questions
 
 ```yaml
-- question: "Water stains appear on the lower portion of a basement wall. Which systems might plausibly be causing the problem?"
+- question: "Water stains appear low on a basement wall. What is the best first thought?"
   type: multiple-choice
   options:
-    - "Only the plumbing system, since water stains always come from pipes"
-    - "Only the exterior envelope, since rainwater is the only source of basement moisture"
-    - "Potentially the plumbing, exterior envelope, or drainage affecting the foundation — multiple systems can produce this symptom"
-    - "The electrical system, since faulty wiring can produce heat that causes condensation"
+    - "It must be a leaking pipe"
+    - "It must be rain"
+    - "It could be a pipe, rain or damp air"
+    - "It must be the wiring in the wall"
   answer: 2
-  explanation: "This is the key insight about home systems: they are interdependent, so a single symptom can originate from multiple systems. Basement water stains could indicate a plumbing supply leak, surface water intrusion through a failed exterior envelope, poor grading causing water to pool against the foundation, or condensation from HVAC. The common misconception (option A) is to assume each symptom belongs to exactly one system. A homeowner who understands interdependence investigates all plausible sources rather than jumping to one conclusion."
+  explanation: "One sign can have several causes. Watch when it grows: after rain, or all the time. A grown-up reads the water meter twice with no water used. If water is at an outlet, nobody steps in. Shout, leave the room and fetch a grown-up."
 
-- question: "Several interior doors and windows in a house have started sticking and won't close properly. This is most likely a symptom of:"
+- question: "Several doors begin to stick, in dry weather too, and new cracks run up from the corners of the frames. What could this mean?"
   type: multiple-choice
   options:
-    - "A plumbing leak inside the walls causing wood to swell"
-    - "A problem with the HVAC system altering humidity levels throughout the house"
-    - "Structural distress — the foundation or framing may be shifting, racking the door and window openings"
-    - "An overloaded electrical circuit causing heat buildup near the frames"
-  answer: 2
-  explanation: "Doors and windows that stick or won't close are a classic symptom of structural distress — the framing has racked out of square, which happens when the foundation settles unevenly or structural members deflect. While high humidity (HVAC/plumbing) can cause wood to swell temporarily, widespread, persistent sticking is a structural warning sign that should be taken seriously. This is one of the 'early recognition' symptoms the Explainer lists for the structural system."
+    - "The frame of the house may have moved"
+    - "The furnace filter is new"
+    - "The breaker panel is too small"
+    - "The doors need a coat of brighter paint"
+  answer: 0
+  explanation: "One door that sticks in damp months is usually swollen wood or a loose hinge. Several doors, dry weather and new cracks together can mean that the foundation or frame has moved. A grown-up marks the cracks with dates and asks a structural engineer or a foundation expert."
 
-- question: "Replacing the HVAC filter regularly can prevent equipment failure, not just improve air quality."
+- question: "A clean filter helps the heating as well as the air you breathe."
   type: true-false
   answer: true
-  explanation: "A clogged filter restricts airflow through the air handler. Reduced airflow causes the system to work harder, run longer, and in the case of air conditioning, can cause the evaporator coil to freeze. Over time, this mechanical strain can cause blower motor failure and compressor damage — both expensive repairs. Filter replacement is one of the most cost-effective maintenance tasks a homeowner can perform precisely because it prevents cascading failures in the HVAC system."
+  explanation: "A clogged filter lets little air through, so the system has to run harder and wastes energy. Look every month and change it at least every 3 months. A grown-up switches the system off and changes it. A child writes the date in the log."
 
 - question: "A homeowner only needs to inspect their home systems when something is visibly broken or clearly malfunctioning."
   type: true-false
   answer: false
-  explanation: "This is one of the most costly misconceptions in home ownership. Most major home system failures begin as small, slow problems — a cracked caulk joint, a slightly rusted pipe fitting, a hairline foundation crack — that are inexpensive to fix when caught early and expensive to fix once they develop fully. The Explainer explicitly notes that 'the early recognition is almost always the difference between a minor repair and a major one.' Proactive inspection and maintenance, not reactive repair, is the standard that protects a home's value."
+  explanation: "Many large repairs begin as something small: a cracked joint of caulk, a rusty fitting, a filter that is gray. A monthly look at alarms and filter, and a walk around the home each season, finds much of it early."
 
-- question: "Why do home systems need to be understood as interconnected rather than as independent components?"
+- question: "Why does it help to think about the whole home when one thing goes wrong?"
   type: short-answer
-  answer: "Because a failure in one system often produces symptoms in another. Poor exterior drainage can affect the foundation; a structural problem can rack door frames; a plumbing leak can damage the structural framing or cause mold that affects indoor air quality handled by HVAC. If a homeowner treats each system as isolated, they will misdiagnose problems and miss the root cause, leading to repeated repairs of the symptom rather than the source."
-  explanation: "The body analogy in the Explainer captures this well: just as a kidney problem affects blood pressure which affects the heart, home system failures propagate across boundaries. Understanding interdependence helps homeowners describe problems accurately to professionals, prioritize repairs correctly, and recognize that fixing a visible symptom without addressing the upstream cause will result in the problem recurring."
+  answer: "One system can cause trouble in another. A leaking pipe can rot a floor joist, and a power cut stops a gas furnace. If you mend only the place where the sign shows, the trouble comes back."
+  explanation: "Ask what else could cause this sign, and look for the first fault in the chain. Then you can also tell a repair person more."
 ```
 
 ## Explainer
 
-A house is not a single object — it is a collection of interacting systems, each engineered to perform a specific function, each with its own lifespan, maintenance requirements, and failure modes. The most useful mental model is to think of a house the way you think of a human body: the structural system is the skeleton, the plumbing is the circulatory system, the electrical is the nervous system, the HVAC is the respiratory system, and the exterior envelope is the skin. Each system can develop its own problems, but the systems are interdependent in ways that mean a failure in one often produces symptoms in another.
+Think of your home as four groups of parts, called **systems**. A part belongs where its job is.
 
-The **structural system** is the foundation and framing — the load-bearing elements that transfer the weight of the building to the ground. Foundation walls, footings, load-bearing interior walls, floor joists, and roof rafters are all structural. What matters for a homeowner is knowing which walls are load-bearing (and therefore cannot be removed without engineering review) and being able to recognize structural distress symptoms: cracks in foundation walls, floors that bounce or sag, doors and windows that stick or won't close, visible deflection in ceiling joists. The **exterior envelope** — roof, siding, windows, and exterior doors — is what keeps weather out. Its job is to shed water, resist air infiltration, and maintain a thermal boundary. Failures here are often slow and cumulative: a cracked caulk joint, a missing shingle, a failed window seal.
+- **Electricity** carries, switches or guards power: the breaker panel, wires in walls, wall switches, outlets, light sockets and the doorbell cable.
+- **Plumbing** brings water in, holds it or lets it out: pipes, faucets, the toilet tank, the bathtub drain and the valve that stops every faucet. It also has the **trap**, a bend under a sink that holds water, and the **vent pipe**, which lets air into the drains through the roof.
+- **Heating and cooling** warms, cools, cleans or moves air: the furnace, filter, ducts that carry air, the grille where air goes back, the outdoor box with a big fan and the **flue**, which carries furnace smoke out. The thermostat runs on electricity, but it belongs here because it tells them when to start.
+- **Structure and shell** hold the house up or keep weather out: the foundation, beams, joists under floors, studs in walls, roof shingles and siding.
 
-The **electrical system** distributes power from the utility connection through the **electrical panel** — a bank of circuit breakers — to outlets, switches, and fixtures throughout the house. Each circuit breaker protects a specific circuit from overload. Knowing where your panel is and how to reset a tripped breaker is basic operational knowledge. The **plumbing system** has two distinct halves: the supply side (pressurized clean water coming in, controlled by the **main shutoff valve**) and the drain-waste-vent side (gravity-fed wastewater leaving the house). These are physically separate systems, and knowing the difference matters when diagnosing a problem. A leak from a supply pipe is continuous and pressurized; a blocked drain affects only drainage from fixtures above the clog.
+An apartment has the same groups and shares them with neighbors.
 
-The **HVAC system** conditions the air: heating it in winter, cooling and dehumidifying it in summer, and circulating it through the house via ductwork. Most residential systems share a single air handler and duct network between heating and cooling. The homeowner's primary maintenance responsibility is filter replacement — a clogged filter restricts airflow, reduces efficiency, and can cause equipment failure. Understanding these five systems at even a basic level — knowing where the main components are, what they do, and what symptoms indicate a problem — is what enables effective home ownership. You don't need to be able to repair every system; you need to be able to recognize a problem early, describe it accurately to a professional, and assess whether it is urgent. That early recognition is almost always the difference between a minor repair and a major one.
+Systems lean on each other. With the heating off in a hard frost, a water pipe can freeze and burst. If the main drain is blocked, clean water still comes, so each use can add to a flood, starting at the lowest drain. Then everyone stops using water and stays out of what comes up, and a grown-up calls a plumber. A leaking pipe can rot a wooden floor joist. So with a new sign, ask which systems could cause it.
+
+**Who does what?**
+
+- A child looks, draws, writes the date and tells a grown-up.
+- A grown-up changes the filter. A grown-up resets a tripped breaker once, with dry hands on a dry floor. If it trips again, it stays off and an electrician is called.
+- A trained person works on wires, gas, the flue and the roof. No wall comes out until a structural engineer says whether it carries weight.
+
+With water at an outlet, a cord or the breaker panel, nobody steps in. Shout, leave the room and fetch a grown-up. The power company cuts the power.

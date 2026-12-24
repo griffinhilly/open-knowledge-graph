@@ -1,0 +1,17 @@
+{
+ "id": "shape-attributes-2d",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"No — rectangles also have 4 sides and 4 corners, but their sides do not all have to be equal.\"",
+   "new": "    - \"No — a rectangle has 4 sides too, but they need not be equal.\"",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "    - \"0 straight sides and 0 corners, because its edge curves all the way around\"",
+   "new": "    - \"0 straight sides and 0 corners, as its edge curves all round\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

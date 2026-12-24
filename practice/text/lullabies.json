@@ -1,0 +1,165 @@
+{
+ "title": "Lullabies",
+ "intro": "A lullaby is a song sung to help someone, often a baby, rest or fall asleep. Your child is learning that many are slow, quiet, smooth and repeating, though they are not all alike, and that any voice and any language will do.",
+ "errors": {},
+ "tasks": {
+  "rock-a-toy": {
+   "title": "Rock a toy",
+   "materials": "A soft toy, and a cushion if you like.",
+   "setup": "Sit down together, on the floor or a rug. Say, \"This toy has had a long day.\"",
+   "say": "With the toy, your child can {rock}. You begin: {song}. Say, \"Come in when you like, or only rock.\" Get slower and softer. Then your child sings and you do the rocking.",
+   "watch": [
+    {
+     "see": "Rocks and sings, or hums.",
+     "means": "Your child is putting the song and the slow move together.",
+     "next": "Stop singing. Does your child go on alone?"
+    },
+    {
+     "see": "Only rocks.",
+     "means": "Listening and rocking are a full part.",
+     "next": "Keep singing."
+    },
+    {
+     "see": "Says, \"I am not a baby.\"",
+     "means": "Your child may think lullabies are only for babies.",
+     "next": "Say, \"Anyone may like one. This one is for the toy,\" or \"for me.\""
+    },
+    {
+     "see": "Gets louder and wilder.",
+     "means": "Your child may not be in a quiet mood.",
+     "next": "Laugh, sing the wild song too, and try this another time."
+    },
+    {
+     "see": "Falls asleep.",
+     "means": "Your child was tired.",
+     "next": "Carry your child to their own bed. A baby under one goes onto the back in their own sleep place, with nothing soft in it."
+    }
+   ],
+   "safety": "The cushion is for the toy. A real baby sleeps in its own flat, firm sleep place, on the back, with nothing soft in it: no toy, pillow or loose blanket. Never fall asleep with a baby on a sofa or in an armchair. A real baby is never shaken or swung about.",
+   "values": {
+    "hold it in your arms and sway": "hold it in their arms and sway",
+    "lay it across your knees and rock them a little": "lay it across their knees and rock it a little"
+   }
+  },
+  "which-one-for-the-tired-toy": {
+   "title": "For the tired toy",
+   "materials": "A soft toy.",
+   "setup": "Choose one short tune and use it both times, hummed with no words. Loud means strong, not shouting.",
+   "say": "\"The toy is tired. I hum a tune in two ways.\" The first way is {a}. The second way is {b}. Ask, \"Which way shall I hum for the toy? Rock the toy to that one.\" Then ask, \"And what could the toy do to the other one? Show me.\" Most people would take {answer}. Then your child hums, any way they like, and you move the toy to it.",
+   "watch": [
+    {
+     "see": "Rocks to one and hops or marches to the other.",
+     "means": "Your child may hear what makes the two ways different.",
+     "next": "Ask, \"What did my voice do in the one for sleeping?\""
+    },
+    {
+     "see": "Takes the other one, with a reason.",
+     "means": "People like different things at bedtime.",
+     "next": "Say, \"That could be.\" Try it on the toy and see how you rock."
+    },
+    {
+     "see": "Takes the one that came last.",
+     "means": "Your child may remember it best.",
+     "next": "Hum both again in the other order."
+    },
+    {
+     "see": "Rocks the same way to both.",
+     "means": "Your child may like rocking, or not hear the difference yet.",
+     "next": "Make the difference much bigger."
+    },
+    {
+     "see": "Wants only the lively one.",
+     "means": "Your child is wide awake.",
+     "next": "Dance to it first. The tired toy can wait."
+    }
+   ],
+   "safety": "Loud is never near an ear. Clear the floor for hopping."
+  },
+  "oh-no-wide-awake": {
+   "title": "Oh no, wide awake",
+   "materials": "A soft toy.",
+   "setup": "Choose a slow song you both know, or hum a tune. Your child holds the toy. Sing it wrong on purpose: {flaw}.",
+   "say": "As the toy, say, \"I am wide awake!\" Then ask, \"What is wrong with my lullaby? Tell me how to sing it.\" Do exactly what your child says, and no more. Your child goes on giving orders until the toy can rest. One way to mend it is to sing it {fix}. Then your child sings it wrong, and you mend it.",
+   "watch": [
+    {
+     "see": "Names or shows what to change.",
+     "means": "Your child may know what makes a song restful.",
+     "next": "Put two slips in at once."
+    },
+    {
+     "see": "Says only, \"Sing it nicely.\"",
+     "means": "Your child hears that something is off, and not yet what.",
+     "next": "Sing one line each way and ask, \"Which part of my voice changed?\""
+    },
+    {
+     "see": "Changes something else, such as the words.",
+     "means": "Words can wake one up too.",
+     "next": "Do it, then ask, \"Is the toy asleep now, or is there more?\""
+    },
+    {
+     "see": "Loves the wrong one and wants it again.",
+     "means": "The joke is good.",
+     "next": "Do it once more, then let the toy get tired."
+    }
+   ],
+   "safety": "Loud is strong, not shouting, and never near an ear."
+  },
+  "put-the-bus-to-bed": {
+   "title": "Put a song to bed",
+   "materials": "A soft toy.",
+   "setup": "First sing \"{song}\" the usual, lively way. Another lively song your family knows is just as good; then find its liveliest part.",
+   "say": "\"Now it is night, and this song wants to go to bed too. How can we sing it?\" Try your child's way together. Then ask, \"And what about {lively}?\" One idea: {idea}. Rock the toy to the new song. Does it fit the rocking?",
+   "watch": [
+    {
+     "see": "Makes it slower, softer or smoother.",
+     "means": "Your child may know how to turn a song into a lullaby.",
+     "next": "Ask for another song your child would like to put to bed."
+    },
+    {
+     "see": "Makes it very soft, but as fast as before.",
+     "means": "Your child may think soft is all it takes.",
+     "next": "Rock the toy slowly and sing to the rocking."
+    },
+    {
+     "see": "Begins slowly and speeds up.",
+     "means": "The old way pulls.",
+     "next": "Let the rocking lead, and sing only one line."
+    },
+    {
+     "see": "Says that song is not for sleeping.",
+     "means": "Your child knows what it is for.",
+     "next": "Say, \"Right. That is what makes it funny. Shall we try one line?\""
+    }
+   ]
+  },
+  "good-night-pancake": {
+   "title": "Good night, anything",
+   "materials": "Nothing is needed.",
+   "setup": "Pick a quiet moment. The one who cannot sleep today is {thing}.",
+   "say": "Sing slowly, on any two notes, \"Good night, good night.\" Say, \"This song is for {thing}. What does it need to hear?\" Your child gives a word or a line and you sing it, or your child sings. Nonsense is fine, and it need not rhyme. Ask, \"What is the oddest thing we can put to bed?\" At the end, {end}.",
+   "watch": [
+    {
+     "see": "Gives a line, a word or a sound.",
+     "means": "Your child is making the song with you.",
+     "next": "Sing it straight away, just as it came."
+    },
+    {
+     "see": "Tells a long story.",
+     "means": "Your child has a lot for the song to say.",
+     "next": "Take one bit of it and sing it over and over."
+    },
+    {
+     "see": "Says, \"I do not know.\"",
+     "means": "An open question can be hard.",
+     "next": "Ask, \"Is it cold, hungry or not tired at all?\" Sing the answer."
+    },
+    {
+     "see": "Makes the words loud and wild.",
+     "means": "Your child enjoys the joke.",
+     "next": "Sing the wild words very softly."
+    }
+   ],
+   "safety": "Nothing real goes to bed: no food, no umbrella and no hard toy in a sleep place. Nothing soft goes in a baby's sleep place."
+  }
+ }
+}

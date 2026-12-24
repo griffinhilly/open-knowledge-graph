@@ -28,15 +28,29 @@ status: validated
 # Word Parts: Prefixes, Suffixes, and Roots
 
 ## Core Idea
-Many English words are built from smaller meaningful parts: a base or root, plus prefixes added to the front and suffixes added to the end. Knowing common parts lets a reader work out unfamiliar words, as in "un + help + ful" or "tele + graph." Prefixes usually change a word's meaning (happy, unhappy), while suffixes often change its word class or grammatical form (teach, teacher). Many roots in academic English come from Latin and Greek, so a small set of roots unlocks a large number of words.
+Many words are built from parts that mean something: un + kind, help + ful, re + build. The base carries the main meaning. A prefix stands before it and a suffix after it.
+
+Some parts are very old and come from Latin or Greek: tele means far, and graph means write or draw. The parts give a clue, and the line shows whether it fits.
 
 ## How It's Best Learned
-Start with a few high-frequency prefixes and suffixes (un-, re-, dis-, pre-, -ful, -less, -er, -able) and have students take real words apart and put them back together. Build "word families" on a chart around one root, such as port (carry): transport, import, export, portable. Always check the meaning a student builds from the parts against the sentence the word appears in. Point out when word parts mislead.
+1. Look for the base. What do you know in unbreakable? It is break.
+2. Add what stands around it: breakable is "can be broken", and unbreakable is "cannot be broken".
+3. Put your meaning into the line. Does it fit?
+
+Learn a few parts well: un-, re-, dis-, mis-, pre-, -ful, -less, -er and -able. Write them on slips and build words on play, use or read.
+
+Watch out. Some parts have two meanings: un- means not in unkind and undo in unlock. The -er is a person in builder and more in taller. Some words only look as if they have a part, such as uncle and missing.
+
+Make a family: telephone, telescope, television.
+
+Stuck? Leave the parts, read the lines around the word, then look it up.
 
 ## Common Misconceptions
-- Any word that starts with the same letters as a prefix has that prefix. (The "re" in "read" and the "un" in "uncle" are not prefixes; removing them does not leave a base word with a related meaning.)
-- Each prefix has exactly one meaning. (Un- can mean "not," as in unkind, or "reverse an action," as in unlock.)
-- Adding up the parts always gives the exact meaning. (Word parts give a clue; context confirms the meaning. "Understand" does not mean "stand under.")
+- You see a part where there is none. Uncle has no un-, and missing has no mis-.
+- You think a part has one meaning. Unkind is not kind, but to unlock is to undo the lock.
+- You add the parts and stop. Priceless does not mean worth nothing.
+- You think inflammable means it cannot burn. It means that it burns easily.
+- You think the parts must still explain an old word. In understand they do not.
 
 ## Questions
 
@@ -51,47 +65,41 @@ Start with a few high-frequency prefixes and suffixes (un-, re-, dis-, pre-, -fu
   answer: 1
   explanation: "The word breaks into re- (again) + use + -able (able to be). Put together, 'reusable' means able to be used again, as in a reusable water bottle."
 
-- question: "In which word is 'un' a prefix?"
+- question: "In which word is re- a part that means again?"
   type: multiple-choice
   options:
-    - "uncle"
-    - "under"
-    - "unfair"
-    - "unit"
+    - "ready"
+    - "reef"
+    - "refill"
+    - "reach"
   answer: 2
-  explanation: "In 'unfair,' removing un- leaves the real word 'fair,' and un- adds the meaning 'not.' In 'uncle,' 'under,' and 'unit,' the letters u-n are just part of the word; taking them off does not leave a base word with a related meaning."
+  explanation: "Fill is left, and to refill is to fill again. In the others no base is left that has to do with it."
 
-- question: "The Greek root 'graph' means 'write' or 'draw.' This root appears in the words 'autograph' and 'paragraph.'"
+- question: "In unlock, the part un- means not, just as in unkind."
   type: true-false
-  answer: true
-  explanation: "Graph comes from Greek and relates to writing or drawing. An autograph is a person's own written signature, and a paragraph is a written unit of text. Other family members include photograph and biography."
+  answer: false
+  explanation: "Unkind is not kind. But to unlock is to undo the lock. One part can do two jobs."
 
-- question: "A student reads 'The bridge was indestructible.' Explain how word parts can help the student figure out the meaning."
+- question: "Read: The can says inflammable. It must stay away from the stove. Lee thinks it cannot burn. What would you tell him?"
   type: short-answer
-  answer: "The word breaks into in- (not) + destruct (from the Latin root struct, build, with de- meaning undo) + -ible (able to be). So 'indestructible' means not able to be destroyed. The sentence about a bridge fits that meaning."
-  explanation: "Students do not need to know every part perfectly. Recognizing in- as 'not,' 'destruct' as related to 'destroy,' and -ible as 'able to be' is enough to build a meaning, which the sentence then confirms."
+  answer: "Inflammable means that it catches fire easily. The line about the stove gives it away. Here in- does not mean not."
+  explanation: "The parts are a clue, and the line is the check. With a label you do not know, leave it alone and ask a grown-up."
 ```
 
 ## Explainer
 
-When you meet a long, unfamiliar word, you do not have to treat it as one big puzzle. Many English words are made of parts, and each part carries meaning. Learning to spot those parts is one of the most useful vocabulary skills a reader can have.
+Look at unbreakable. It is long, but you know what is inside. There is **break**. Then **-able**, which means can be. Then **un-**, which means not. So it cannot be broken.
 
-There are three kinds of parts.
+There are three names to know. The **base** or **root** carries the main meaning. A **prefix** goes in front. A **suffix** goes behind.
 
-- A **base word** or **root** carries the main meaning. "Help" is a base word that can stand alone. "Port," meaning carry, is a root that usually needs other parts attached.
-- A **prefix** goes at the start of a word and changes its meaning. Common prefixes include un- (not), re- (again), dis- (not, opposite of), pre- (before), and mis- (wrongly).
-- A **suffix** goes at the end. Suffixes often change how a word works in a sentence. The suffix -er turns the verb "teach" into the noun "teacher." The suffix -ful turns the noun "hope" into the adjective "hopeful." Others include -less (without), -able (can be), and -ly (in a certain way).
+These prefixes are useful. Un- means not, or undo. Re- means again. Dis- means not or opposite. Mis- means wrongly. Pre- means before.
 
-Here is the strategy. Find the base or root first. Then look at what is added before and after it. Put the meanings together, and check that your meaning makes sense in the sentence. For "unbreakable," the base is "break," -able adds "can be," and un- adds "not." The word means "cannot be broken."
+These suffixes are useful too. The part -ful means full of, and -less means without. In handful, -ful tells how much: as much as a hand holds. The part -er can mean a person who does it, or more. The part -able means can be.
 
-Roots from Latin and Greek are especially useful in upper elementary grades. A few examples:
+Some roots are very old. Tele means far, as in telephone and telescope. Port means carry, as in transport and portable. Rupt means break, as in erupt and interrupt.
 
-- port (carry): transport, portable, export
-- dict (say): predict, dictionary, contradict
-- rupt (break): erupt, interrupt, rupture
-- tele (far) and phon (sound): telephone, microphone, phonics
-- bio (life): biology, biography
+Here is a plan. Find the base. Add the parts. Check with the line.
 
-Once a student knows "tele" and "graph," words such as "telegraph" and "telescope" become less mysterious.
+Watch for traps. Uncle has no un-. Priceless things are worth very much. Inflammable things burn easily. Some words are so old that the parts do not help, such as understand.
 
-Word parts are a clue, not a guarantee. Some words only look as if they contain a prefix. The "re" in "ready" is not a prefix, and the "dis" in "dish" is not either. Some words have drifted from the meaning of their parts over centuries. That is why the last step, checking the meaning against the sentence, always matters. Used together with context clues, word parts give readers a powerful way to grow their vocabulary on their own.
+People make new words from parts all the time. You could too.

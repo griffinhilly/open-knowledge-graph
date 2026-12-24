@@ -1,0 +1,322 @@
+{
+ "topic": "snowy-days",
+ "understand": {
+  "what": "snow is frozen water: tiny ice crystals from clouds, stuck together in flakes",
+  "melt": "warm snow melts to water; a cup of loose snow makes only a little, because there is much air in it",
+  "shape": "flakes have many shapes, often with six sides or arms",
+  "which": "cold air all the way down brings snow; when it is warmer near the ground it falls as rain",
+  "place": "some places never have snow, and that is just as normal"
+ },
+ "can": {
+  "tell": {
+   "claim": "explain",
+   "does": "tells someone who has never seen snow what it is like"
+  },
+  "melt": {
+   "claim": "explain",
+   "does": "guesses how much water is in the cup, then checks"
+  },
+  "look": {
+   "claim": "recognize",
+   "does": "finds what flakes have in common and how they differ"
+  },
+  "sky": {
+   "claim": "transfer",
+   "does": "shows rain or snow for the air in the story"
+  },
+  "keep": {
+   "claim": "transfer",
+   "does": "finds out what keeps snow or ice from melting"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "what-is-snow-like",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "friend": [
+      "a toy from a place where it is always hot",
+      "a toy that has been asleep all winter"
+     ]
+    },
+    "rows": [
+     {
+      "start": "looks",
+      "help": "a photo or a page in a book"
+     },
+     {
+      "start": "feels",
+      "help": "a little frost from the freezer, or an ice cube in a cloth"
+     },
+     {
+      "start": "sounds, when you walk in it or when all is still",
+      "help": "a little dry cereal to crush in a folded cloth, as some snow crunches a bit like that"
+     }
+    ]
+   },
+   "materials": "{friend} | {help}",
+   "setup": "child may have seen snow, or only pictures; both can play | look at it, feel it or crush it first",
+   "ask": "speak for the toy: what is snow? I have never seen any | ask child: tell me how it {start} | then the toy asks: where does it come from? where does it go? | facts for you: cold; white; soft or crunchy; melts on a warm hand; often quiet out when it is fresh; falls from clouds; it is frozen water | if child has never seen it: we can find out together",
+   "watch": [
+    {
+     "see": "tells or shows what it is like",
+     "means": "can put it into words or moves",
+     "next": "the toy asks: is it the same as ice? the answer: it is made of tiny bits of ice"
+    },
+    {
+     "see": "tells about playing in it",
+     "means": "that is what snow is for",
+     "next": "the toy asks: what did your hands feel?"
+    },
+    {
+     "see": "says it is like cotton or sugar",
+     "means": "looks like it",
+     "next": "ask: what would happen to cotton in a warm hand? and to snow?"
+    },
+    {
+     "see": "says I do not know, I never saw it",
+     "means": "true for many children",
+     "next": "look at the picture together and guess, then ask someone who has"
+    }
+   ],
+   "safety": "ice: choking risk under 3 or if child mouths things; only a moment in bare hands | wipe up melt water | cereal: check for allergies, sweep up the crumbs"
+  },
+  {
+   "id": "how-much-water",
+   "can": "melt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "mark": [
+      "a strip of tape",
+      "a rubber band that you put on",
+      "a pen line"
+     ]
+    },
+    "rows": [
+     {
+      "stuff": "loose snow, not pressed down",
+      "get": "fill the cup outdoors in a clean place",
+      "usual": "far below the mark: loose snow is mostly air"
+     },
+     {
+      "stuff": "ice, crushed small",
+      "get": "wrap ice cubes in a cloth, crush them yourself, and let your child fill the cup",
+      "usual": "below the mark: the air between the bits is gone"
+     }
+    ]
+   },
+   "materials": "a clear plastic cup | {stuff} | {mark}",
+   "setup": "before filling, while the cup is dry, mark a height near the top with {mark} | then {get}, up to the mark",
+   "ask": "ask: when it is all water, how high will it be? show me on the cup | leave it in the room and look now and then | usual result: {usual} | ask: where did the rest go? | then: how could we make it hard again? | answer: put it in the freezer: it turns to ice, but not to snowflakes",
+   "watch": [
+    {
+     "see": "points lower than the mark",
+     "means": "may think of the gaps and the air",
+     "next": "ask: what is between the bits?"
+    },
+    {
+     "see": "points to the mark",
+     "means": "a sensible guess: nothing was taken out",
+     "next": "look at the end: did anybody drink some?"
+    },
+    {
+     "see": "points higher than the mark",
+     "means": "water may seem to be more",
+     "next": "keep the guess with a second mark"
+    },
+    {
+     "see": "says it is gone or spoiled",
+     "means": "the white thing is gone, that is true",
+     "next": "ask: what is it made of now? pour it and feel it"
+    }
+   ],
+   "safety": "snow: from a clean place, never by a road, a plowed heap or where animals go; not for eating in this game | cold: mittens; when hands hurt, go red or feel numb, stop and warm them in warm, not hot, water, no rubbing; skin that is white, hard and numb: call child's doctor now | change wet clothes at once | ice: choking risk under 3 or if child mouths things; only a moment in bare hands | wipe up melt water | pour the water away after | rubber band: near no face or eye"
+  },
+  {
+   "id": "look-at-flakes",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "way": [
+      "tell me",
+      "draw one"
+     ]
+    },
+    "rows": [
+     {
+      "src": "falling snow, caught on a dark mitten or cloth",
+      "ready": "leave the cloth outdoors first until it is cold, or the flakes melt at once; look fast, and do not breathe on them",
+      "see": "many are broken or stuck together; on some you can see arms or flat sides"
+     },
+     {
+      "src": "photos of real snow crystals, from a library book or a science site",
+      "ready": "choose photos, not drawings",
+      "see": "most have six sides or six arms; some look like plates or needles"
+     }
+    ]
+   },
+   "materials": "{src} | a magnifying glass, if you have one | paper and a crayon, if drawing",
+   "setup": "{ready}",
+   "ask": "ask: what do you see? {way} | then: are any two just the same? | then: what is the same about many of them? | what you may find: {see} | snow with no star in it is real snow too",
+   "watch": [
+    {
+     "see": "finds arms, sides or points",
+     "means": "is looking closely",
+     "next": "count them together"
+    },
+    {
+     "see": "says they are all white dots",
+     "means": "big flakes are clumps, and small ones are hard to see",
+     "next": "try the magnifying glass, a colder day, or photos"
+    },
+    {
+     "see": "says that one is wrong, it is not a star",
+     "means": "knows the star from decorations",
+     "next": "say: snow comes in many shapes; find another one that is not a star"
+    },
+    {
+     "see": "wants to catch them and run",
+     "means": "so do most people",
+     "next": "run first, look after"
+    }
+   ],
+   "safety": "cold: mittens; when hands hurt, go red or feel numb, stop and warm them in warm, not hot, water, no rubbing; skin that is white, hard and numb: call child's doctor now | change wet clothes at once | stay away from roads and from under roofs with ice or heavy snow | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "what-falls-today",
+   "can": "sky",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "with": [
+      "your fingers",
+      "scraps of paper for snow and fingertips tapping for rain",
+      "your whole body"
+     ]
+    },
+    "rows": [
+     {
+      "air": "icy cold, from the cloud all the way down",
+      "fall": "snow",
+      "more": "it stays frozen all the way"
+     },
+     {
+      "air": "cold high up, but warm lower down",
+      "fall": "rain",
+      "more": "it can start as snow up high and melt on the way down"
+     },
+     {
+      "air": "warm nearly everywhere, and only a little cold at the very top",
+      "fall": "rain",
+      "more": "whatever is frozen up there melts long before it reaches us"
+     }
+    ]
+   },
+   "materials": "none, or scraps of paper | a table as the ground",
+   "setup": "adult holds a hand up high: this is the cloud",
+   "ask": "say: here is a cloud, full of water and tiny bits of ice. the air is {air} | ask: what comes down to us, rain or snow? show me with {with} | answer: {fall}; {more} | then: now you tell me about the air, and I show what falls",
+   "watch": [
+    {
+     "see": "shows what fits the air, and says why",
+     "means": "may link cold with snow",
+     "next": "ask: what if the ground is a bit warm and the air is still icy? the answer: snow can fall and then melt on the ground"
+    },
+    {
+     "see": "shows snow each time",
+     "means": "snow is the more exciting one",
+     "next": "say the part about the air near us again, slowly"
+    },
+    {
+     "see": "says the cloud decides",
+     "means": "partly true: both come from clouds",
+     "next": "ask: what happens to a bit of ice on the way through warm air?"
+    },
+    {
+     "see": "mixes both",
+     "means": "that happens too, near freezing",
+     "next": "say: some days it does just that"
+    }
+   ],
+   "safety": "small pieces: choking risk under 3 or if child mouths things | clear the floor"
+  },
+  {
+   "id": "keep-it-cold",
+   "can": "keep",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "wrap": [
+      "a thick wool sock",
+      "a folded towel"
+     ]
+    },
+    "rows": [
+     {
+      "stuff": "snowballs"
+     },
+     {
+      "stuff": "ice cubes"
+     }
+    ]
+   },
+   "materials": "2 {stuff} of the same size | {wrap} | 2 plastic bowls",
+   "setup": "one stays bare in its bowl, the other goes into {wrap}, wrapped all round, in the second bowl | same room, out of the sun",
+   "ask": "ask: which one will last longer? why? | look when the bare one is about half gone; that can take half an hour or more | ask: what happened? | usual result: the wrapped one lasts longer | answer: {wrap} is not warm by itself; it keeps the warm air of the room away. on you it keeps your own warmth in",
+   "watch": [
+    {
+     "see": "says the wrapped one lasts longer, because the warm air can not get in",
+     "means": "may see what a cover does",
+     "next": "ask: what else could keep it cold?"
+    },
+    {
+     "see": "says the cover will make it warm and melt it",
+     "means": "a very common idea: such things feel warm on us",
+     "next": "keep the guess and let the ice decide: which piece is bigger now? then say: a cover makes no warmth of its own"
+    },
+    {
+     "see": "says both the same",
+     "means": "same thing, same room",
+     "next": "look together and compare the sizes"
+    },
+    {
+     "see": "keeps unwrapping it to look",
+     "means": "waiting is hard",
+     "next": "agree when to look; each look lets warm air in"
+    }
+   ],
+   "safety": "snow: from a clean place, never by a road, a plowed heap or where animals go; not for eating in this game | cold: mittens; when hands hurt, go red or feel numb, stop and warm them in warm, not hot, water, no rubbing; skin that is white, hard and numb: call child's doctor now | change wet clothes at once | ice: choking risk under 3 or if child mouths things; only a moment in bare hands | wipe up melt water | empty the bowls at once after"
+  }
+ ],
+ "left_out": {
+  "dress for snow": "covered by what-is-weather",
+  "which cube melts first in sun or shade": "covered by temperature-and-weather",
+  "match snow to winter on a card": "fails children where winter has no snow",
+  "making snowmen or snow angels": "good fun, but only for some places; no skill to look for",
+  "why flakes have six sides": "later"
+ }
+}

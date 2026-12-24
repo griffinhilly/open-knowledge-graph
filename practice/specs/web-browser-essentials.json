@@ -1,0 +1,519 @@
+{
+ "topic": "web-browser-essentials",
+ "understand": {
+  "tabs": "each tab holds a page; open tabs use memory, and closed ones can mostly be brought back",
+  "keeps": "a browser remembers visits, bookmarks and sign-ins, so on a shared computer others can meet them",
+  "clear": "clearing the list empties it on this device only",
+  "bar": "the look of a page can be copied; the address in the bar tells whose page it is",
+  "own": "browsers do the same job, but bookmarks and choices do not wander by themselves from one to another"
+ },
+ "can": {
+  "kept": {
+   "claim": "recognize",
+   "does": "tells what a private window leaves behind"
+  },
+  "know": {
+   "claim": "transfer",
+   "does": "uses what the browser does in a new case"
+  },
+  "tabs": {
+   "claim": "produce",
+   "does": "tidies tabs with a reason"
+  },
+  "fast": {
+   "claim": "produce",
+   "does": "works tabs with the keyboard"
+  },
+  "say": {
+   "claim": "explain",
+   "does": "mends a wrong belief about browsers"
+  }
+ },
+ "errors": {
+  "private-wipes-all": {
+   "looks": "thinks that everything vanishes",
+   "suggests": "the word private promises a lot",
+   "next": "ask: where did you put the file?"
+  },
+  "private-keeps-all": {
+   "looks": "thinks that it works like any other window",
+   "suggests": "it looks nearly the same",
+   "next": "ask: what is different when you close it?"
+  },
+  "cleared-everywhere": {
+   "looks": "thinks that clearing here reaches the sites too",
+   "suggests": "it is gone from the own list",
+   "next": "ask: who else took part in the visit?"
+  },
+  "looks-prove-it": {
+   "looks": "trusts the look of the page",
+   "suggests": "the look is what one sees first",
+   "next": "cover the page and read only the bar"
+  },
+  "all-browsers-share": {
+   "looks": "thinks that one browser knows what the other knows",
+   "suggests": "they are on the same computer",
+   "next": "say: two notebooks on one desk"
+  },
+  "another-guess": {
+   "looks": "picks something that does not help",
+   "suggests": "may be a guess",
+   "next": "look for it in the menu together"
+  }
+ },
+ "lines": {
+  "kept": "the private window is closed. what is still on this computer?",
+  "kept.stay": "you took it out of the window yourself, so it stays until somebody erases it",
+  "kept.gone": "the browser forgets this when the last private window is closed; the site may still know of the visit",
+  "know.sound": "how do you find the tab?",
+  "know.sound.why": "most browsers mark the tab that makes a sound; you can mute just that one",
+  "know.lost": "what is the quickest way back?",
+  "know.lost.why": "the menu or the list of visited pages brings it back; words typed into a form may be lost",
+  "know.cleared": "who can still know of her visits?",
+  "know.cleared.why": "the list was on her laptop; the sites and the network have their own notes",
+  "know.two": "where are the ten bookmarks?",
+  "know.two.why": "each browser keeps its own; a grown-up can copy them over in the settings",
+  "know.copy": "whose page is it?",
+  "know.copy.why": "pictures and colors can be copied; type nothing there, close it and tell a grown-up",
+  "know.suggest": "how does it know?",
+  "know.suggest.why": "so a birthday surprise is safer in a private window; that is a good use for it",
+  "know.many": "what helps first?",
+  "know.many.why": "open pages use memory; a bookmark keeps the address of one you want to see again",
+  "know.extra": "what is wise?",
+  "know.extra.why": "an extra can see what you type; only a grown-up adds one, and only one that is needed",
+  "know.library": "what do you do at the end?",
+  "know.library.why": "the next person need not see what you read; if you signed in somewhere, sign out first",
+  "know.home": "can that be changed?",
+  "know.home.why": "the first page is only a choice; if it changed by itself, tell a grown-up"
+ },
+ "tasks": [
+  {
+   "id": "what-is-still-there",
+   "can": "kept",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "kept",
+    "groups": {
+     "stay": "this stays",
+     "gone": "this is gone"
+    },
+    "items": [
+     {
+      "t": "A map you downloaded",
+      "g": "stay",
+      "e": {
+       "gone": "private-wipes-all"
+      }
+     },
+     {
+      "t": "A bookmark you made there",
+      "g": "stay",
+      "e": {
+       "gone": "private-wipes-all"
+      }
+     },
+     {
+      "t": "A page that you printed",
+      "g": "stay",
+      "e": {
+       "gone": "private-wipes-all"
+      }
+     },
+     {
+      "t": "A photo you stored in Pictures",
+      "g": "stay",
+      "e": {
+       "gone": "private-wipes-all"
+      }
+     },
+     {
+      "t": "A recipe you copied into a letter",
+      "g": "stay",
+      "e": {
+       "gone": "private-wipes-all"
+      }
+     },
+     {
+      "t": "A song you saved to the desktop",
+      "g": "stay",
+      "e": {
+       "gone": "private-wipes-all"
+      }
+     },
+     {
+      "t": "A drawing you moved out of Downloads",
+      "g": "stay",
+      "e": {
+       "gone": "private-wipes-all"
+      }
+     },
+     {
+      "t": "A picture of the screen that you took",
+      "g": "stay",
+      "e": {
+       "gone": "private-wipes-all"
+      }
+     },
+     {
+      "t": "A form you filled in and saved as a file",
+      "g": "stay",
+      "e": {
+       "gone": "private-wipes-all"
+      }
+     },
+     {
+      "t": "A list you stored in your homework folder",
+      "g": "stay",
+      "e": {
+       "gone": "private-wipes-all"
+      }
+     },
+     {
+      "t": "The list of pages you visited",
+      "g": "gone",
+      "e": {
+       "stay": "private-keeps-all"
+      }
+     },
+     {
+      "t": "The words you searched for",
+      "g": "gone",
+      "e": {
+       "stay": "private-keeps-all"
+      }
+     },
+     {
+      "t": "Being signed in to the library site",
+      "g": "gone",
+      "e": {
+       "stay": "private-keeps-all"
+      }
+     },
+     {
+      "t": "What a shop put into your basket without an account",
+      "g": "gone",
+      "e": {
+       "stay": "private-keeps-all"
+      }
+     },
+     {
+      "t": "The tabs that were open",
+      "g": "gone",
+      "e": {
+       "stay": "private-keeps-all"
+      }
+     },
+     {
+      "t": "The small files that sites leave behind",
+      "g": "gone",
+      "e": {
+       "stay": "private-keeps-all"
+      }
+     },
+     {
+      "t": "What you typed into a form and did not send",
+      "g": "gone",
+      "e": {
+       "stay": "private-keeps-all"
+      }
+     },
+     {
+      "t": "The way back with the Back button",
+      "g": "gone",
+      "e": {
+       "stay": "private-keeps-all"
+      }
+     },
+     {
+      "t": "The language a site noted for you, without an account",
+      "g": "gone",
+      "e": {
+       "stay": "private-keeps-all"
+      }
+     },
+     {
+      "t": "The page you looked at last",
+      "g": "gone",
+      "e": {
+       "stay": "private-keeps-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-browser-do",
+   "can": "know",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "know",
+    "items": [
+     {
+      "id": "sound",
+      "show": "You have twelve tabs open. Music plays from somewhere.",
+      "a": "look for a small loudspeaker sign",
+      "no": {
+       "turn the computer off": "another-guess",
+       "open twelve more, one for each of them": "another-guess"
+      }
+     },
+     {
+      "id": "lost",
+      "show": "You closed the wrong tab. The browser is still open.",
+      "a": "open the last closed tab again",
+      "no": {
+       "search the web for tab": "another-guess",
+       "close all the others as well, to begin anew": "another-guess"
+      }
+     },
+     {
+      "id": "cleared",
+      "show": "Mom clears the list of visited pages on her laptop.",
+      "a": "the sites she went to",
+      "no": {
+       "nobody at all": "cleared-everywhere",
+       "only the next one to use this laptop": "cleared-everywhere"
+      }
+     },
+     {
+      "id": "two",
+      "show": "You stored ten bookmarks in one browser. Now you open the other browser on the same computer.",
+      "a": "only in the first browser",
+      "no": {
+       "in both, it is one computer": "all-browsers-share",
+       "on the websites": "another-guess"
+      }
+     },
+     {
+      "id": "copy",
+      "show": "A page looks just like the one of your library, with the same owl on top. The address in the bar is bigprize.example.",
+      "a": "somebody else’s",
+      "no": {
+       "the library’s, the owl shows it": "looks-prove-it",
+       "the owl’s": "another-guess"
+      }
+     },
+     {
+      "id": "suggest",
+      "show": "Dad types two letters into the bar. The browser offers the page of a gift shop that Mom visited yesterday.",
+      "a": "from a list it keeps",
+      "no": {
+       "the shop has sent a letter": "another-guess",
+       "it can guess what Dad is thinking": "another-guess"
+      }
+     },
+     {
+      "id": "many",
+      "show": "Forty tabs are open, and the old laptop crawls.",
+      "a": "closing some",
+      "no": {
+       "turning the screen brighter": "another-guess",
+       "opening them all once more in a second browser": "all-browsers-share"
+      }
+     },
+     {
+      "id": "extra",
+      "show": "A small extra for the browser promises funny cursors. It wants to read everything on all pages.",
+      "a": "ask a grown-up",
+      "no": {
+       "add it, an extra is not a program": "looks-prove-it",
+       "add it, then clear the list each day": "cleared-everywhere"
+      }
+     },
+     {
+      "id": "library",
+      "show": "You used the browser at the library and signed in to nothing. Others will use it after you.",
+      "a": "close all tabs and end your session",
+      "no": {
+       "nothing, the browser is yours": "private-wipes-all",
+       "take the mouse along": "another-guess"
+      }
+     },
+     {
+      "id": "home",
+      "show": "Each time you open the browser, the first page is one you do not like.",
+      "a": "yes, the owner chooses it in the settings",
+      "no": {
+       "no, the internet decides": "another-guess",
+       "no, it belongs to the computer": "another-guess"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "eleven-tabs",
+   "can": "tabs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "goal": "write about owls today",
+      "keep": "owl food, owl pictures; maybe owls at night"
+     },
+     {
+      "goal": "plan a picnic for Saturday",
+      "keep": "weather on Saturday, park map; maybe the bus times"
+     },
+     {
+      "goal": "go to bed; everything must be found again tomorrow",
+      "keep": "none; bookmarks for what is needed tomorrow"
+     }
+    ]
+   },
+   "materials": "eleven slips of paper",
+   "setup": "write one open page on each slip: owl food, owl pictures, owls at night, bus times, weather on Saturday, park map, a game, a shop for shoes, a song, the first page of a search, a page that says only loading | lay them in a long row: these are the open tabs | the goal: {goal}",
+   "ask": "learner makes three piles: stays open, gets a bookmark, is closed | say one sentence for each: why? | one way: {keep} | then you ask for one page that was closed: how do we find it again? | answer: the list of visited pages, or the same search once more | ask: how many open tabs can you still read at one glance?",
+   "watch": [
+    {
+     "see": "keeps all of them",
+     "means": "closing feels like losing",
+     "next": "ask: how would you find it again if you closed it?"
+    },
+    {
+     "see": "closes all of them",
+     "means": "quick, but the work has to start anew",
+     "next": "ask: which one took you longest to find?"
+    },
+    {
+     "see": "makes a bookmark for everything",
+     "means": "then the bookmarks are as full as the tabs",
+     "next": "ask: which of them will you open next week?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "tabs-without-the-mouse",
+   "can": "fast",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sys": "a Windows computer or a Chromebook, with its owner beside learner",
+      "keys": "Ctrl and T: new tab; Ctrl and Tab: next tab; Ctrl and W: close it; Ctrl, Shift and T: bring the last closed one back"
+     },
+     {
+      "sys": "a Mac, with its owner beside learner",
+      "keys": "Command and T: new tab; Ctrl and Tab: next tab; Command and W: close it; to bring one back: Command, Shift and T in most browsers"
+     },
+     {
+      "sys": "a phone or a tablet, with its owner beside learner",
+      "keys": "no keyboard: the number or the squares show all tabs; a plus sign opens one, a small cross closes one"
+     },
+     {
+      "sys": "paper, with no device",
+      "keys": "you call: new, next, close, bring back; learner does it with slips in a row"
+     }
+    ]
+   },
+   "materials": "{sys}",
+   "setup": "with a device: the owner has two harmless pages open, such as the weather and a map, and has saved other work | on paper: two slips, weather and map | the ways: {keys}",
+   "ask": "learner opens a new tab, goes from tab to tab, closes the new one, then closes the map and brings it back | first slowly with the list, then without | you call the order, mixed up | ask: which one will you use tomorrow? | write only that one on a slip beside the screen",
+   "watch": [
+    {
+     "see": "closes the whole window",
+     "means": "the last tab takes the window along in many browsers",
+     "next": "open the browser again, and bring the tab back"
+    },
+    {
+     "see": "looks at the keys each time",
+     "means": "normal at the start",
+     "next": "only one of them today"
+    },
+    {
+     "see": "cannot bring a tab back",
+     "means": "an empty tab has nothing to bring back; private windows forget",
+     "next": "try it with the page about the weather"
+    }
+   ],
+   "safety": "the owner chooses the pages; learner opens no other sites"
+  },
+  {
+   "id": "two-notebooks-on-one-desk",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "says": "I cleared the list, so nobody knows where I was.",
+      "view": "nobody sees it in this browser; the sites and the network still can know"
+     },
+     {
+      "says": "The page had the right colors, so I typed my name.",
+      "view": "colors can be copied; read the address in the bar first"
+     },
+     {
+      "says": "I made the bookmark at school. Why is it not here?",
+      "view": "bookmarks stay in the browser where you made them, unless somebody signed in has linked the two"
+     },
+     {
+      "says": "My browser is better than yours, yours cannot open this site.",
+      "view": "nearly all sites open in all of them; they differ in extras, speed and in how much they protect you"
+     },
+     {
+      "says": "I use a private window to look for a present for you.",
+      "view": "a good reason: on this computer the list will not give it away"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you play somebody who says: {says}",
+   "ask": "learner says what is right in it and what is not, with an example | one view: {view} | ask: how could we test it on our own computer, with the owner? | change parts",
+   "watch": [
+    {
+     "see": "says: private is only for bad things",
+     "means": "heard often",
+     "next": "ask: what about a present, or a shared computer?"
+    },
+    {
+     "see": "explains it with notebooks, windows or doors",
+     "means": "has a picture of it in mind",
+     "next": "ask: where does your picture stop being right?"
+    },
+    {
+     "see": "agrees with everything",
+     "means": "may not dare to say no",
+     "next": "say: I am playing somebody who is mistaken"
+    }
+   ],
+   "safety": "made-up examples, no real names, passwords or accounts | something you saw online frightens you or puzzles you: tell a grown-up; you are not in trouble for having seen it, with or without a private window"
+  }
+ ],
+ "left_out": {
+  "Back, Forward, Reload and bookmarks": "web-browser-basics",
+  "what a browser is": "opening-a-web-browser",
+  "reading an address": "internet-safety-basics",
+  "who may know what": "digital-privacy-fundamentals"
+ },
+ "sources": [
+  "https://support.google.com/chrome/answer/9845881",
+  "https://web.dev/articles/howbrowserswork",
+  "https://consumer.ftc.gov/articles/how-websites-and-apps-collect-and-use-your-information"
+ ]
+}

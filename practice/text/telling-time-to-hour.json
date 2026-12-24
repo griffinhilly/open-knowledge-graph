@@ -1,0 +1,147 @@
+{
+ "title": "Reading o'clock times",
+ "intro": "Your child is learning to check that the long hand is at 12 and then read the hour from the short hand. 4 o'clock on a round clock and 4:00 are the same time.",
+ "errors": {
+  "reads-the-long-hand": {
+   "means": "Your child may be reading the long hand.",
+   "next": "Take the long hand off and read the short hand alone."
+  },
+  "one-hour-off": {
+   "means": "Your child may have misread the number, or looked quickly.",
+   "next": "Run a finger along the short hand to its number."
+  },
+  "another-hour": {
+   "means": "Your child may be guessing, or may not know the clock numbers yet.",
+   "next": "Name the numbers 1 to 12 around the circle, then use one hand only."
+  }
+ },
+ "tasks": {
+  "one-hand-then-two": {
+   "title": "One hand, then two",
+   "materials": "A paper plate or paper circle with 1 to 12, and a clearly long hand and a clearly short hand cut from paper.",
+   "setup": "Put on the short hand only, pointing at {h}. Keep the long hand back.",
+   "say": "\"What hour does it point to?\" Then add the long hand at 12 and ask, \"Now what time is it?\" The answer both times is {h}, or {h} o'clock.",
+   "watch": [
+    {
+     "see": "Says {h} both times.",
+     "means": "Your child may be reading the short hand and leaving the long one alone.",
+     "next": "Try a new hour with both hands on from the start."
+    },
+    {
+     "see": "Says {h}, then changes to 12.",
+     "means": "The long hand may pull the eye.",
+     "next": "Say what each hand is for and put the long hand on again."
+    },
+    {
+     "see": "Reads a number next to {h}.",
+     "means": "It may be a slip in looking or in reading numbers.",
+     "next": "Make the short hand touch its number."
+    },
+    {
+     "see": "Does not know the number {h}.",
+     "means": "Reading numbers comes first.",
+     "next": "Practice 1 to 12 around the circle with no hands."
+    }
+   ]
+  },
+  "clock-hunt": {
+   "title": "Clock hunt",
+   "materials": "Clocks with hands, paper, a pencil and a strip of paper. If there are no clocks nearby, draw two, one big and one small, with different hands.",
+   "setup": "Look for a clock {place}.",
+   "say": "Ask your child to show you {job}, and to say how they know. Then try another clock that looks different. The answer: {answer}.",
+   "watch": [
+    {
+     "see": "Picks the right hand on both clocks.",
+     "means": "Your child may know the hands by length on more than one clock.",
+     "next": "Ask what the other hand does."
+    },
+    {
+     "see": "{other}",
+     "means": "{othermeans}",
+     "next": "{othernext}"
+    },
+    {
+     "see": "Goes by color or shape.",
+     "means": "Your child may have learned one clock only.",
+     "next": "On a drawn clock, lay a strip of paper along each hand and compare lengths."
+    },
+    {
+     "see": "Chooses a thin hand that ticks or sweeps.",
+     "means": "Your child found the seconds hand, which is a fair puzzle.",
+     "next": "Say it counts seconds and leave it for now."
+    }
+   ],
+   "safety": "Near streets or in stores, hold hands. Do not let your child climb to reach a clock.",
+   "values": {
+    "in a shop, station or library": "in a store, station or library",
+    "the long hand, and it must point to 12; it is also right to say that it is not on the hour now": "the long hand, and it must point to 12. It is also right to say that it is not on the hour now",
+    "picks the long hand": "Picks the long hand.",
+    "picks the short hand": "Picks the short hand.",
+    "may think bigger hand, bigger job": "Your child may think the bigger hand has the bigger job.",
+    "may know the short hand best, because it names the hour": "Your child may know the short hand best, because it names the hour.",
+    "say: short hand, hour; look at one more clock": "Say, \"Short hand, hour,\" then look at one more clock.",
+    "say: long hand at 12, exactly on the hour; look at one more clock": "Say, \"Long hand at 12, exactly on the hour,\" then look at one more clock."
+   }
+  },
+  "exact-or-between": {
+   "title": "Exactly or in between",
+   "materials": "Two clocks drawn on paper, 1 to 12, with no hands yet.",
+   "setup": "On the {side} clock, draw the short hand on {h} and the long hand on 12. On the other, draw the short hand halfway between {h} and {k} and the long hand on 6.",
+   "say": "\"Which clock shows exactly {h} o'clock?\" Then, \"How can you tell?\" The answer is the one on the {side}: its long hand is at 12 and its short hand is right on {h}.",
+   "watch": [
+    {
+     "see": "Picks the {side} one and points to the long hand.",
+     "means": "Your child may be checking both hands.",
+     "next": "Ask what the other clock could be telling you: past {h}, not yet {k}."
+    },
+    {
+     "see": "Picks the {side} one because the short hand is right on {h}.",
+     "means": "That is a good reason too.",
+     "next": "Ask where the long hand is when that happens."
+    },
+    {
+     "see": "Picks the other clock.",
+     "means": "Your child may look only for a hand near {h}.",
+     "next": "Say the routine: \"Long hand at 12? Then read the short hand.\""
+    },
+    {
+     "see": "Picks without a reason.",
+     "means": "There are only two clocks, so it may be a guess.",
+     "next": "Swap the papers around and ask again."
+    }
+   ]
+  },
+  "same-time-cards": {
+   "title": "Match the time",
+   "materials": "A paper plate or paper circle with 1 to 12, and a clearly long hand and a clearly short hand cut from paper. Three paper cards.",
+   "setup": "Set the paper clock to {h} o'clock. Mix up three cards that say {h}:00, 12:00 and {x}:00.",
+   "say": "\"Which card shows the same time?\" Then, \"How do you know?\" Next, find a phone or oven clock and see how it shows the time. The answer is {h}:00.",
+   "watch": [
+    {
+     "see": "Picks {h}:00 and links it to the short hand.",
+     "means": "Your child may see two ways to show one time.",
+     "next": "Swap jobs: your child picks a card, you set the clock, and your child checks it."
+    },
+    {
+     "see": "Picks 12:00.",
+     "means": "Your child may be matching the long hand.",
+     "next": "Cover the long hand and ask again."
+    },
+    {
+     "see": "Picks {x}:00.",
+     "means": "Your child may have misread the number.",
+     "next": "Trace the short hand to its number."
+    },
+    {
+     "see": "Is puzzled by the two zeros.",
+     "means": "This way of writing is new, and your child may read the round clock well.",
+     "next": "Say that two zeros mean o'clock, with no minutes past."
+    }
+   ]
+  },
+  "read-the-clock": {
+   "title": "Read the clock",
+   "about": "This checks whether your child can read an o'clock time from a clock with two hands."
+  }
+ }
+}

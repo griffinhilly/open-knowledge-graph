@@ -1,0 +1,160 @@
+{
+ "title": "Weather forecasts",
+ "intro": "Your child is learning that a forecast says what is likely, from measurements and known patterns. What you do about it depends on the chance and on how bad it would be to be wrong.",
+ "errors": {
+  "any-sign-will-do": {
+   "means": "Something may have come true once, and that sticks.",
+   "next": "Ask, \"How could that change the clouds?\""
+  },
+  "misses-a-real-clue": {
+   "means": "Your child may not know yet how this is linked to the weather.",
+   "next": "Ask, \"What does that tell about the air right now?\""
+  },
+  "percent-is-how-long": {
+   "means": "A percent of something is usually a share of it, so your child may read it as how long, how hard or how much land.",
+   "next": "Draw ten boxes for ten days like this and color the rainy ones."
+  },
+  "forecast-is-a-promise": {
+   "means": "It is said by experts, so your child may take it as certain.",
+   "next": "Ask, \"What does the word chance do in that sentence?\""
+  },
+  "wrong-once-wrong-always": {
+   "means": "Misses may be remembered and hits forgotten.",
+   "next": "Keep score for ten days."
+  },
+  "slips-in-the-sum": {
+   "means": "Your child may have guessed, or may have slipped in the sum.",
+   "next": "Ask, \"How far does the rain get in one hour? And in two?\""
+  }
+ },
+ "tasks": {
+  "clue-or-not": {
+   "title": "Clue or not?",
+   "about": "This checks whether your child can tell a useful weather clue from one that says nothing."
+  },
+  "what-does-the-forecast-mean": {
+   "title": "Read the forecast",
+   "about": "This checks whether your child can read a forecast for what it says and does not say."
+  },
+  "ten-slips": {
+   "title": "Ten slips",
+   "materials": "Ten equal slips of paper, a bag or a hat, paper and a pencil.",
+   "setup": "Write rain on {n} slips and dry on {m}. Mix them in the bag.",
+   "say": "Say, \"The forecast is {say}. Each slip is one day.\" Ask, \"If we draw ten times and put the slip back each time, how many rainy days will we get?\" Draw ten times and write each one down. Ask, \"Did it come out just as the forecast said? Was the forecast wrong?\" Then draw ten more and add them up. Usual result: near the number, seldom exactly it, and more draws come closer.",
+   "watch": [
+    {
+     "see": "Says one dry day does not make the forecast wrong.",
+     "means": "Your child has understood what a chance is.",
+     "next": "Ask, \"How many days would you need to test a real forecaster?\""
+    },
+    {
+     "see": "Expects exactly {n} rainy days.",
+     "means": "A percent looks like a promise.",
+     "next": "Draw another ten and compare the two rounds."
+    },
+    {
+     "see": "Says after some dry slips that rain is due.",
+     "means": "This is a very common idea, also about dice.",
+     "next": "Ask, \"Does the bag remember what we drew?\""
+    }
+   ]
+  },
+  "score-the-forecast": {
+   "title": "Score the forecast",
+   "materials": "A weather page or app that a grown-up opens, for your own town, and a table on paper with three columns: forecast for tomorrow, forecast for {far}, and what came.",
+   "setup": "Every day for two weeks, at the same time, write down both forecasts: dry or rain, and the highest temperature.",
+   "say": "Ask, \"Which of the two will be right more often? Why?\" On each day write what really came. At the end count the hits for each. Usual result: tomorrow's forecast wins, but two weeks are few, so the score can surprise you. Ask, \"How far off was the temperature, on average? If you were a farmer, for which plans would you use each one?\"",
+   "watch": [
+    {
+     "see": "Counts hits and misses for both.",
+     "means": "Your child tests fairly.",
+     "next": "Ask, \"Would the guess 'same as today' have done as well?\""
+    },
+    {
+     "see": "Says after one miss that forecasts are nonsense.",
+     "means": "Misses stand out.",
+     "next": "Read out the whole column, hits too."
+    },
+    {
+     "see": "Some days are missing.",
+     "means": "It happens.",
+     "next": "Leave the box empty. Do not fill it in later from memory."
+    }
+   ],
+   "safety": "A grown-up opens the page. Give a town, not your address. Looking at the sky: never look at the sun, also not through cloud or sunglasses."
+  },
+  "would-you-go": {
+   "title": "Would you go?",
+   "materials": "Nothing but this card.",
+   "setup": "Read the plan as if it were yours.",
+   "say": "Say, \"Here is the plan: {plan}.\" Ask, \"Do you go, change it, or drop it? Why?\" A fair answer: {good}. Other answers are fine with a good reason. Then ask, {twist}. Ask, \"Which matters more here, the chance or what could go wrong?\"",
+   "values": {
+    "what if you carry a paper model for school?": "\"What if you carry a paper model for school?\"",
+    "what if it were 30 percent for light rain and no thunder?": "\"What if it were 30 percent for light rain and no thunder?\"",
+    "when would you look again? (two days before, and on the day)": "\"When would you look again?\" (Two days before, and on the day)",
+    "what if the same chance were for a farmer's hay?": "\"What if the same chance were for a farmer's hay?\""
+   },
+   "watch": [
+    {
+     "see": "Weighs the chance and the harm.",
+     "means": "Your child decides as sailors and farmers do.",
+     "next": "Ask for a plan where even 10 percent is too much."
+    },
+    {
+     "see": "Looks only at the number.",
+     "means": "The number is easy to see.",
+     "next": "Ask, \"What is the worst that could happen?\""
+    },
+    {
+     "see": "Says it will be all right.",
+     "means": "Hope is not a forecast.",
+     "next": "Ask, \"And if it is not? What then?\""
+    }
+   ],
+   "safety": "A talk only. Thunder or lightning: go in at once, into a building or a closed car with a metal roof, and wait until 30 minutes after the last thunder. Never under a tree. Indoors stay away from windows, doors, taps, bath and plugged-in things."
+  }
+ },
+ "lines": {
+  "weather-clue": "Does this help to tell tomorrow's weather? Tap one. Then tap the check mark.",
+  "weather-clue.yes": "It is a real clue: it tells what the air is doing now or what it did before.",
+  "weather-clue.no": "It is no clue: it has no link to what the air will do.",
+  "weather-clue.r1": "The wind carries the clouds toward you.",
+  "weather-clue.r2": "Fast falling pressure often means that wind and rain are on the way.",
+  "weather-clue.r3": "Radar shows where rain falls now and which way it moves.",
+  "weather-clue.r4": "High streaks of ice cloud often come ahead of a change.",
+  "weather-clue.r5": "From space you can see clouds long before they arrive.",
+  "weather-clue.r6": "In Europe or North America, air from the north is mostly colder.",
+  "weather-clue.r7": "Upwind means where your wind comes from, so its weather is on the way to you.",
+  "weather-clue.r8": "Damp air is what clouds and rain are made from.",
+  "weather-clue.r9": "If nothing changes, tomorrow is often like today.",
+  "weather-clue.r10": "Computers work out what the measured air will do next.",
+  "weather-clue.r11": "Clouds do not know about cars. We only remember the times when rain came.",
+  "weather-clue.r12": "Plans do not move air.",
+  "weather-clue.r13": "A game cannot change the air.",
+  "weather-clue.r14": "One day a year ago says almost nothing about one day now.",
+  "weather-clue.r15": "The air does not follow our week.",
+  "weather-clue.r16": "A dream comes from what is in your head, not from the air.",
+  "weather-clue.r17": "Rain on such days is simply remembered longer.",
+  "weather-clue.r18": "A story says nothing about the real sky.",
+  "weather-clue.r19": "Socks and clouds have nothing to do with each other.",
+  "weather-clue.r20": "Always is not true of any day. Ask what the sky is doing now.",
+  "forecast-means.seventy": "What does that mean? Tap one. Then tap the check mark.",
+  "forecast-means.seventy.why": "It is the chance of rain at a place, not how long or how much.",
+  "forecast-means.dry": "Was the forecast bad? Tap one. Then tap the check mark.",
+  "forecast-means.dry.why": "To judge a forecast you need many days, not one.",
+  "forecast-means.days": "Which would you trust more? Tap one. Then tap the check mark.",
+  "forecast-means.days.why": "Small changes in the air grow from day to day. Ten days ahead, a forecast is right only about half the time.",
+  "forecast-means.update": "What should you use? Tap one. Then tap the check mark.",
+  "forecast-means.update.why": "Each day brings new measurements, and Saturday is closer.",
+  "forecast-means.hard": "On which day will more water fall? Tap one. Then tap the check mark.",
+  "forecast-means.hard.why": "A high chance can be a light drizzle. A low chance can be one heavy shower.",
+  "forecast-means.radar": "When may it reach you? Tap one. Then tap the check mark.",
+  "forecast-means.radar.why": "40 miles at 20 miles an hour take 2 hours. Rain can also fade or turn on the way.",
+  "forecast-means.sea": "How do forecasters see them? Tap one. Then tap the check mark.",
+  "forecast-means.sea.why": "Satellites look down on the whole Earth, also on the open sea.",
+  "forecast-means.zero": "Can that be a real forecast? Tap one. Then tap the check mark.",
+  "forecast-means.zero.why": "For the next few hours, careful eyes can do well.",
+  "forecast-means.trip": "What is wise? Tap one. Then tap the check mark.",
+  "forecast-means.trip.why": "2 in 10 is not rare, and lightning on open water can kill. How bad a miss would be counts too."
+ }
+}

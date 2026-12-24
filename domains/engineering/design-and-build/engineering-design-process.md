@@ -21,46 +21,63 @@ status: validated
 # The Engineering Design Process
 
 ## Core Idea
-The engineering design process is a step-by-step method engineers use to solve problems: Ask, Imagine, Plan, Create, and Improve. It is not a straight line — engineers loop back to earlier steps when something does not work. "Ask" means understanding the problem. "Imagine" means brainstorming many possible solutions. "Plan" means choosing the best idea and deciding how to build it. "Create" means building a prototype. "Improve" means testing, finding what does not work, and making it better. This cycle of designing, testing, and redesigning is what makes engineering powerful.
+The engineering design process is a way to solve a problem by making something. One common school version has five steps. Ask what is needed and what the limits are. Imagine many ideas. Plan by choosing one and settling how to make it. Create a first version, called a prototype. Improve it: test it, find the weak place, change it and test again. Other books use other names or more steps. The steps make a loop, so a test can send you back to any step.
 
 ## How It's Best Learned
-Give students a simple challenge (build a container that keeps an ice cube from melting, or a bridge that holds pennies) and walk through each step explicitly. Use a large poster of the cycle that students can physically point to as they work. After the first attempt, have students test, identify one weakness, and go back through the cycle to improve. The key learning moment is realizing that the first design is almost never the best — improvement is built into the process.
+1. Ask. Choose a small job, such as a foil boat that carries crayons. Write what it must do and what you may use.
+2. Imagine. Draw three quite different ideas. Do not judge them yet.
+3. Plan. Choose one, write sizes and materials, and settle how you will test it.
+4. Create. Build a quick first version. It need not be pretty.
+5. Improve. Test it, look for the place that gave way first, change only this one thing, and test again in the same way.
+
+Write each round in one line: what we changed, what happened. Do three rounds. The second may be worse, and that tells you something too.
+
+No ideas? Ask how an animal does it, or think of the worst idea and turn it round. It always fails? Make the job smaller: five crayons in place of twenty.
+
+With water in a bowl, a grown-up is with you. Empty it right after. Use round-tipped scissors sitting down. Anything sharp or hot is for a grown-up.
 
 ## Common Misconceptions
-- The design process is a straight line from start to finish. (It is a cycle — engineers often go back to earlier steps when they learn something new from testing.)
-- The first design should work perfectly. (Almost no first design works perfectly. The process expects multiple rounds of improvement.)
-- "Improve" means starting over. (Improving means making targeted changes based on what you learned from testing, not throwing everything away.)
-- Only the "Create" step matters. (Skipping the Ask and Imagine steps leads to solutions that do not actually solve the right problem.)
+- It is a straight line. After each test ask, Which step do I go back to? It may be the first.
+- A failed test means a bad idea, or that you are bad at it. Ask what the test showed. The thing failed, and you found something out.
+- The first idea is the one. Draw two more before you cut.
+- Improving means starting over. Keep what worked and change one thing.
+- Changing a lot at once makes it better faster. Then you do not know what helped.
+- If it stands, it is done. Test the real job, with the real load.
 
 ## Questions
 
 ```yaml
-- question: "What are the five steps of the engineering design process in order?"
+- question: "A team has built a bridge of paper. It bends in the middle. What does Improve mean here?"
   type: multiple-choice
-  options: ["Build, Test, Fix, Rebuild, Finish", "Ask, Imagine, Plan, Create, Improve", "Think, Draw, Cut, Glue, Present", "Research, Hypothesis, Experiment, Conclude, Report"]
+  options: ["Build a new bridge, with a new plan", "Change the middle and load it again", "Write down that the bridge did not work", "Load it more gently"]
   answer: 1
-  explanation: "The engineering design process follows Ask (understand the problem), Imagine (brainstorm solutions), Plan (choose and design), Create (build a prototype), and Improve (test and make better). The last option describes the scientific method, which is a different process."
+  explanation: "Keep what works, change the weak place, then test in the same way. If that does not help, go back and choose another idea."
 
-- question: "An engineer's first prototype should work perfectly if they planned well enough."
+- question: "If the first model fails its test, the time was wasted."
   type: true-false
   answer: false
-  explanation: "Even with excellent planning, first prototypes almost never work perfectly. That is expected and normal. The 'Improve' step exists because testing reveals problems that are impossible to predict just by thinking. The cycle of build-test-improve is what makes the final product good."
+  explanation: "The test showed where it is weak, so now they can change just that. A first model is made to find such things out."
 
-- question: "Why is the engineering design process drawn as a circle or loop instead of a straight line?"
-  type: short-answer
-  answer: "Because engineers go back to earlier steps when testing reveals problems. After improving, they may need to ask new questions, imagine new solutions, or plan again. The process repeats until the solution works well."
-  explanation: "The cyclical nature of the design process is its most important feature. A straight line implies you are done after one pass. In reality, each round of testing teaches you something new, which sends you back to rethink, redesign, or rebuild. Professional engineers may cycle through dozens of iterations."
+- question: "A test shows that the lunch box is perfect, but it is too wide for the backpack. Which step was done too quickly?"
+  type: multiple-choice
+  options: ["Create: the box was glued badly", "Imagine: there were too many ideas", "Ask: nobody measured the backpack", "Improve: the box was tested too often"]
+  answer: 2
+  explanation: "The box is well made for the wrong job. So they go back to Ask, measure, and change the plan. That is why the process is drawn as a loop."
 ```
 
 ## Explainer
-When engineers solve a problem, they do not just start building and hope for the best. They follow a process — a repeating cycle of steps that helps them move from a vague problem to a working solution. The five steps are **Ask, Imagine, Plan, Create, and Improve**.
+Say your friend needs a better lunch box. Where do you start? Leave the tape on the table for now.
 
-**Ask** is where everything starts. Before you can solve a problem, you need to understand it. What exactly is the problem? Who has this problem? What would a good solution look like? What rules or limits do you have to work within? If someone asks you to build a better lunchbox, you need to know: better how? Bigger? Lighter? Keeps food colder? The asking step prevents you from solving the wrong problem.
+First, ask. Better how? Should it keep food colder, weigh less or be smaller? Who carries it? Measure the backpack it has to fit in.
 
-**Imagine** is the brainstorming step. Come up with as many ideas as you can — wild ideas, simple ideas, silly ideas. Do not judge ideas yet; just collect them. Maybe the better lunchbox has a built-in ice pack. Maybe it is shaped like a tube so it fits in a backpack side pocket. Maybe it has separate compartments. The goal is quantity first, quality later.
+Next, imagine. Maybe the box is a tube. Maybe it has an ice pack inside, or it is a bag that folds. Silly ideas count too, and nobody judges yet.
 
-**Plan** is where you pick your best idea and work out the details. What materials will you need? What size should it be? What will you build first? A good plan saves time during building because you have already thought through the tricky parts. You might sketch your design, list your materials, and decide what order to work in.
+Now plan. Pick one idea and draw it with its sizes. List what you need. Decide how you will test it before you build anything.
 
-**Create** is building time. You make a **prototype** — a first version of your design. It does not have to be perfect or pretty. It just has to be real enough to test. Maybe your lunchbox prototype is made of cardboard and tape instead of the plastic you would use for a real one. That is fine — the point is to see if your idea works.
+Then create. Cardboard and tape will do. Your box need not be pretty. It only has to be real enough to test.
 
-**Improve** is the step that makes engineering powerful. You test your prototype: does it actually keep food cold? Does it fit in the backpack? What breaks or fails? Then you figure out what to change and go back through the cycle. Maybe the lid does not close tightly, so you redesign just that part. You are not starting over — you are making targeted fixes based on real evidence from testing. This cycle of create-test-improve might happen three times, ten times, or a hundred times before the solution is ready.
+Last, improve. Does it fit in the backpack? Does the lid stay shut? Say the lid pops open. Change only the lid, then run the same test again. If you changed three things at once, you would not know which one helped. If you changed the test, you could not compare the two rounds.
+
+A box may work perfectly and still be too wide for the backpack. Then you go back to asking.
+
+A failed test is news about the box. It is not a mark for you. Real designers go round the loop many times, and they jump between the steps, too.

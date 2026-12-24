@@ -1,0 +1,171 @@
+{
+ "title": "Knowing squares",
+ "intro": "Your child is learning that a square has four sides the same length and four square corners. Big or small, or standing on a point, it is still a square. One rule alone is not enough: four equal sides can lean into a slanted diamond, and four square corners can belong to a longer rectangle.",
+ "errors": {
+  "missed-a-plain-one": {
+   "means": "Your child may have stopped early, or may not know the name yet.",
+   "next": "Name two squares together, then look again."
+  },
+  "only-flat-ones": {
+   "means": "Your child may think turning a square makes it a different shape.",
+   "next": "Turn a paper square slowly and ask about it at each stop."
+  },
+  "ignores-side-lengths": {
+   "means": "Your child may be going by the four corners only.",
+   "next": "Fold the shape corner to corner and ask, \"Do the edges meet?\""
+  },
+  "ignores-corners": {
+   "means": "Your child may be going by equal sides only.",
+   "next": "Hold the corner of a sheet of paper against each corner."
+  },
+  "any-shape": {
+   "means": "Your child may not know the name yet, or may be picking everything.",
+   "next": "Offer two shapes only, one square and one circle."
+  }
+ },
+ "tasks": {
+  "find-easy": {
+   "title": "Find the squares",
+   "about": "This checks whether your child can pick out the squares, some turned, from among circles and triangles."
+  },
+  "find-near-misses": {
+   "title": "Spot the real squares",
+   "about": "Now longer rectangles and slanted diamonds are mixed in. Can your child still find every square, turned ones too?"
+  },
+  "choose-four-sides": {
+   "title": "Build a square",
+   "materials": "You need {stuff}: four of one length and two clearly shorter. You also need tape.",
+   "setup": "Mix all six pieces up on the table.",
+   "say": "\"Make a square. Use any pieces.\" Then ask, \"How did you choose?\" Then put one small piece of tape over each corner. Hold the bottom still and gently push the top sideways so it leans. If a corner comes loose, move the sides by hand and keep the ends touching. Ask, \"What changed? What stayed the same?\"",
+   "watch": [
+    {
+     "see": "Picks four the same and makes square corners.",
+     "means": "Your child may know both rules.",
+     "next": "Use the two short ones too and ask, \"What shape can you make now?\""
+    },
+    {
+     "see": "Uses long and short pieces.",
+     "means": "Your child may be thinking of any four-sided shape.",
+     "next": "Lay the sides next to each other and ask, \"Do they match?\""
+    },
+    {
+     "see": "After the push, says the sides are the same but the corners lean.",
+     "means": "Your child sees that equal sides are not enough.",
+     "next": "Push it back until a paper corner fits."
+    },
+    {
+     "see": "After the push, says it is still a square.",
+     "means": "Your child may be going by equal sides only.",
+     "next": "Hold a paper corner in one corner and ask, \"Does it fit?\""
+    }
+   ],
+   "safety": "Small pieces and tape bits are a choking risk for a child under 3, or one who mouths things. The pieces can also poke, so no running with sticks. Stay close."
+  },
+  "walk-around-it": {
+   "title": "Walk around the square",
+   "materials": "You need {made}.",
+   "setup": "Make a big square with {made}. Have your child stand {from}, looking in.",
+   "say": "\"What shape do you see?\" Your child walks around and stops {to}. Ask, \"What shape is it now?\" Then ask, \"Did it change, or did you move? How do you know?\"",
+   "watch": [
+    {
+     "see": "Gives the same name from both places and says only they moved.",
+     "means": "Your child may know that turning does not change a shape.",
+     "next": "Next, turn a small paper square on the table."
+    },
+    {
+     "see": "Calls it a diamond when looking from a corner.",
+     "means": "Position may count as part of the shape. Diamond is also a common everyday word.",
+     "next": "Walk back slowly, stopping often. Name it each time and count the sides."
+    },
+    {
+     "see": "Uses another name from both places.",
+     "means": "Your child may not know the name square yet.",
+     "next": "Say \"square\" while walking along each side together."
+    },
+    {
+     "see": "Jumps in and out and will not talk.",
+     "means": "Moving first is fine.",
+     "next": "Count the corners by jumping on each one."
+    }
+   ],
+   "safety": "Prevent slipping: tape lies flat, and cloths go on carpet only. Outside, stay away from traffic. Chalk is not for a child who puts it in the mouth. Draw away from traffic."
+  },
+  "two-tests": {
+   "title": "Two tests for a square",
+   "materials": "This shape cut from paper: {shape}. A sheet of printer paper to test corners.",
+   "setup": "Put the shape, {shape}, in front of your child. On another piece of paper, show both tests. Fold one corner to the opposite corner and ask if the edges meet. Hold the sheet's corner in each corner and ask if it fits. For you to know, not to read out: {fact}",
+   "say": "\"What do you think it is?\" Then let your child do both tests. Ask, \"What did you find out? Is one test enough?\" For you to know: one failed test is enough to say not a square. To say square, both must pass.",
+   "watch": [
+    {
+     "see": "{good}",
+     "means": "{good_means}",
+     "next": "Find a paper napkin or sticky note and test that."
+    },
+    {
+     "see": "{half}",
+     "means": "{half_means}",
+     "next": "{half_next}"
+    },
+    {
+     "see": "{look}",
+     "means": "The look may count for more than the tests.",
+     "next": "{look_next}"
+    },
+    {
+     "see": "The fold goes crooked.",
+     "means": "Folding is a hand skill, so this is no shape mistake.",
+     "next": "You fold, and your child says whether the edges meet."
+    }
+   ],
+   "safety": "You do the cutting, and keep scissors out of reach.",
+   "values": {
+    "does both tests, then says square": "Does both tests, then says square.",
+    "says it is not a square because the folded edges do not meet, even after one test": "Says it is not a square because the folded edges do not meet, even after one test.",
+    "says it is not a square because the corners do not fit, even after one test": "Says it is not a square because the corners do not fit, even after one test.",
+    "may be using both rules together": "Your child may be using both rules together.",
+    "right | one failed test settles it": "That is right. One failed test settles it.",
+    "says square after one test": "Says square after one test.",
+    "tests only the corners, and says square": "Tests only the corners, and says square.",
+    "does only the fold, and says square": "Does only the fold, and says square.",
+    "right name, but one test is not enough to be sure": "It is the right name, but one test is not enough to be sure.",
+    "may hold one rule at a time | two is a lot": "Your child may hold one rule at a time, because two is a lot.",
+    "do the other test, ask what it adds": "Do the other test and ask what it adds.",
+    "do the fold, ask what it adds": "Do the fold and ask what it adds.",
+    "do the corner test, ask what it adds": "Do the corner test and ask what it adds.",
+    "says it is a diamond, not a square, whatever the tests show": "Says it is a diamond, not a square, whatever the tests show.",
+    "says square because it looks like one, whatever the tests show": "Says square because it looks like one, whatever the tests show.",
+    "turn it slowly until one side is at the bottom; ask: did the shape change?": "Turn it slowly until one side is at the bottom and ask, \"Did the shape change?\"",
+    "adult cuts a true square; lay one on top of the other, see what sticks out": "Cut a true square yourself. Lay one on top of the other and see what sticks out."
+   }
+  },
+  "square-or-close": {
+   "title": "Square, or only close",
+   "materials": "You need {thing}, a pencil, a sheet of printer paper and a strip of paper longer than one side. For a long side, tape strips together.",
+   "setup": "Mark the length of one side of {thing} on the paper strip. Check for yourself too, because real things vary. For you to know: the strip only shows whether the sides match. A square also needs square corners. A thing with rounded corners is only close to a square.",
+   "say": "\"Do you think all the sides of {thing} are the same length? How can this strip help us find out?\" Let your child hold the strip along the next side. If the sides match, hold a corner of the sheet in each corner and ask, \"Does it fit?\"",
+   "watch": [
+    {
+     "see": "Moves the strip to the next side and compares it with the mark.",
+     "means": "Your child can test a real thing as well as look.",
+     "next": "Guess first with another thing, then test it."
+    },
+    {
+     "see": "Decides by looking only.",
+     "means": "Your child may not see a need to check yet.",
+     "next": "Say that it looks close, then try the strip on one side."
+    },
+    {
+     "see": "Holds the strip anywhere along the side.",
+     "means": "Lining up the end is the hard part.",
+     "next": "Show how to start right at the corner."
+    },
+    {
+     "see": "Finds one longer side and says it is not a square.",
+     "means": "Your child is using the side rule.",
+     "next": "Ask, \"What is it called, then?\""
+    }
+   ],
+   "safety": "If you use a window, keep it closed and choose a pane your child can reach from the floor."
+  }
+ }
+}

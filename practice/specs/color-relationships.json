@@ -1,0 +1,559 @@
+{
+ "topic": "color-relationships",
+ "understand": {
+  "places": "a scheme is a set of places on the wheel: neighbors (analogous), opposites (complementary), three evenly spaced (triadic), one and the two beside its opposite (split-complementary)",
+  "wheel": "this is the painter's wheel with twelve parts, with red, yellow and blue as a start; screens use another wheel with other opposites",
+  "taste": "a scheme is a tool, not a law; in one study people on average found similar hues more harmonious, and opposites made a color stand out; people differ",
+  "amount": "how much of each color matters as much as which colors"
+ },
+ "can": {
+  "across": {
+   "claim": "produce",
+   "does": "finds the color across the wheel"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells from three colors how they stand on the wheel"
+  },
+  "same": {
+   "claim": "transfer",
+   "does": "makes one picture in two schemes and says what changed"
+  },
+  "ask": {
+   "claim": "explain",
+   "does": "tests with real people which pairs go together"
+  },
+  "opposites": {
+   "claim": "transfer",
+   "does": "finds opposites in a work by Matisse and says what they do"
+  }
+ },
+ "errors": {
+  "takes-a-gap-for-a-neighbor": {
+   "looks": "takes three spread colors for neighbors, or the other way round",
+   "suggests": "may go by the look and not by the places on the wheel",
+   "next": "put a finger on each of the three: how many steps lie between them?"
+  },
+  "misses-the-pair-beside-the-opposite": {
+   "looks": "mixes up evenly spaced with one color and the two beside its opposite",
+   "suggests": "both make a triangle on the wheel",
+   "next": "count the steps: 4, 4 and 4, or 5, 2 and 5?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two names that belong together",
+   "next": "say both names and what is different about them | then play again"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name that does not fit the clue",
+   "suggests": "may not know this one yet, or tapped too fast",
+   "next": "read the clue again | look the word up in the lesson together"
+  }
+ },
+ "lines": {
+  "opposite": "which color stands across from it on the painter's wheel? (you may look at a twelve-part wheel)",
+  "opposite.why": "on a wheel with twelve parts, count six steps from it, either way round",
+  "three-on-wheel": "how do these three stand on the twelve-part wheel? (you may look at a wheel)",
+  "three-on-wheel.near": "they lie side by side: analogous",
+  "three-on-wheel.even": "four steps between each two: triadic",
+  "three-on-wheel.split": "one color, and the two on either side of its opposite: split-complementary"
+ },
+ "tasks": [
+  {
+   "id": "across-the-wheel",
+   "can": "across",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "params": {
+    "ask": "opposite",
+    "pairs": [
+     {
+      "q": "Red",
+      "a": "Green",
+      "near": [
+       "Blue-green",
+       "Yellow-green"
+      ]
+     },
+     {
+      "q": "Green",
+      "a": "Red",
+      "near": [
+       "Red-orange",
+       "Red-violet"
+      ]
+     },
+     {
+      "q": "Blue",
+      "a": "Orange",
+      "near": [
+       "Yellow-orange",
+       "Red-orange"
+      ]
+     },
+     {
+      "q": "Orange",
+      "a": "Blue",
+      "near": [
+       "Blue-violet",
+       "Blue-green"
+      ]
+     },
+     {
+      "q": "Yellow",
+      "a": "Violet",
+      "near": [
+       "Red-violet",
+       "Blue-violet"
+      ]
+     },
+     {
+      "q": "Violet",
+      "a": "Yellow",
+      "near": [
+       "Yellow-green",
+       "Yellow-orange"
+      ]
+     },
+     {
+      "q": "Red-orange",
+      "a": "Blue-green",
+      "near": [
+       "Blue",
+       "Green"
+      ]
+     },
+     {
+      "q": "Blue-green",
+      "a": "Red-orange",
+      "near": [
+       "Orange",
+       "Red"
+      ]
+     },
+     {
+      "q": "Yellow-orange",
+      "a": "Blue-violet",
+      "near": [
+       "Violet",
+       "Blue"
+      ]
+     },
+     {
+      "q": "Blue-violet",
+      "a": "Yellow-orange",
+      "near": [
+       "Yellow",
+       "Orange"
+      ]
+     },
+     {
+      "q": "Yellow-green",
+      "a": "Red-violet",
+      "near": [
+       "Red",
+       "Violet"
+      ]
+     },
+     {
+      "q": "Red-violet",
+      "a": "Yellow-green",
+      "near": [
+       "Green",
+       "Yellow"
+      ]
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "how-do-they-stand",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "three-on-wheel",
+    "groups": {
+     "near": "Neighbors",
+     "even": "Evenly spaced",
+     "split": "One, and two beside its opposite"
+    },
+    "items": [
+     {
+      "t": "Red, red-orange, orange",
+      "g": "near",
+      "e": {
+       "even": "takes-a-gap-for-a-neighbor",
+       "split": "takes-a-gap-for-a-neighbor"
+      }
+     },
+     {
+      "t": "Orange, yellow-orange, yellow",
+      "g": "near",
+      "e": {
+       "even": "takes-a-gap-for-a-neighbor",
+       "split": "takes-a-gap-for-a-neighbor"
+      }
+     },
+     {
+      "t": "Yellow, yellow-green, green",
+      "g": "near",
+      "e": {
+       "even": "takes-a-gap-for-a-neighbor",
+       "split": "takes-a-gap-for-a-neighbor"
+      }
+     },
+     {
+      "t": "Green, blue-green, blue",
+      "g": "near",
+      "e": {
+       "even": "takes-a-gap-for-a-neighbor",
+       "split": "takes-a-gap-for-a-neighbor"
+      }
+     },
+     {
+      "t": "Blue, blue-violet, violet",
+      "g": "near",
+      "e": {
+       "even": "takes-a-gap-for-a-neighbor",
+       "split": "takes-a-gap-for-a-neighbor"
+      }
+     },
+     {
+      "t": "Violet, red-violet, red",
+      "g": "near",
+      "e": {
+       "even": "takes-a-gap-for-a-neighbor",
+       "split": "takes-a-gap-for-a-neighbor"
+      }
+     },
+     {
+      "t": "Red-violet, red, red-orange",
+      "g": "near",
+      "e": {
+       "even": "takes-a-gap-for-a-neighbor",
+       "split": "takes-a-gap-for-a-neighbor"
+      }
+     },
+     {
+      "t": "Red, yellow, blue",
+      "g": "even",
+      "e": {
+       "near": "takes-a-gap-for-a-neighbor",
+       "split": "misses-the-pair-beside-the-opposite"
+      }
+     },
+     {
+      "t": "Red-orange, yellow-green, blue-violet",
+      "g": "even",
+      "e": {
+       "near": "takes-a-gap-for-a-neighbor",
+       "split": "misses-the-pair-beside-the-opposite"
+      }
+     },
+     {
+      "t": "Orange, green, violet",
+      "g": "even",
+      "e": {
+       "near": "takes-a-gap-for-a-neighbor",
+       "split": "misses-the-pair-beside-the-opposite"
+      }
+     },
+     {
+      "t": "Yellow-orange, blue-green, red-violet",
+      "g": "even",
+      "e": {
+       "near": "takes-a-gap-for-a-neighbor",
+       "split": "misses-the-pair-beside-the-opposite"
+      }
+     },
+     {
+      "t": "Blue, red, yellow",
+      "g": "even",
+      "e": {
+       "near": "takes-a-gap-for-a-neighbor",
+       "split": "misses-the-pair-beside-the-opposite"
+      }
+     },
+     {
+      "t": "Yellow-green, blue-violet, red-orange",
+      "g": "even",
+      "e": {
+       "near": "takes-a-gap-for-a-neighbor",
+       "split": "misses-the-pair-beside-the-opposite"
+      }
+     },
+     {
+      "t": "Violet, orange, green",
+      "g": "even",
+      "e": {
+       "near": "takes-a-gap-for-a-neighbor",
+       "split": "misses-the-pair-beside-the-opposite"
+      }
+     },
+     {
+      "t": "Red, yellow-green, blue-green",
+      "g": "split",
+      "e": {
+       "near": "takes-a-gap-for-a-neighbor",
+       "even": "misses-the-pair-beside-the-opposite"
+      }
+     },
+     {
+      "t": "Red-orange, green, blue",
+      "g": "split",
+      "e": {
+       "near": "takes-a-gap-for-a-neighbor",
+       "even": "misses-the-pair-beside-the-opposite"
+      }
+     },
+     {
+      "t": "Orange, blue-green, blue-violet",
+      "g": "split",
+      "e": {
+       "near": "takes-a-gap-for-a-neighbor",
+       "even": "misses-the-pair-beside-the-opposite"
+      }
+     },
+     {
+      "t": "Yellow, blue-violet, red-violet",
+      "g": "split",
+      "e": {
+       "near": "takes-a-gap-for-a-neighbor",
+       "even": "misses-the-pair-beside-the-opposite"
+      }
+     },
+     {
+      "t": "Green, red-violet, red-orange",
+      "g": "split",
+      "e": {
+       "near": "takes-a-gap-for-a-neighbor",
+       "even": "misses-the-pair-beside-the-opposite"
+      }
+     },
+     {
+      "t": "Blue, red-orange, yellow-orange",
+      "g": "split",
+      "e": {
+       "near": "takes-a-gap-for-a-neighbor",
+       "even": "misses-the-pair-beside-the-opposite"
+      }
+     },
+     {
+      "t": "Violet, yellow-orange, yellow-green",
+      "g": "split",
+      "e": {
+       "near": "takes-a-gap-for-a-neighbor",
+       "even": "misses-the-pair-beside-the-opposite"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-picture-two-schemes",
+   "can": "same",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "pic": [
+      "a boat on water",
+      "a house and a tree",
+      "a big fish",
+      "a bowl of fruit"
+     ]
+    },
+    "rows": [
+     {
+      "one": "three neighbors, such as yellow, yellow-green and green",
+      "two": "two opposites, such as blue and orange"
+     },
+     {
+      "one": "two opposites, such as red and green",
+      "two": "three evenly spaced colors: red, yellow and blue"
+     },
+     {
+      "one": "three evenly spaced colors: orange, green and violet",
+      "two": "three neighbors, such as blue, blue-violet and violet"
+     }
+    ]
+   },
+   "materials": "two sheets with the same simple drawing of {pic} | crayons, colored pencils or washable paint | a color wheel to look at | no crayon of that color: color one lightly over the other, such as yellow over green",
+   "setup": "draw it once with a dark line and trace it at a window, or draw it twice",
+   "ask": "color the first with {one} | color the second with {two} | white and lighter or darker kinds of these colors are allowed | lay them side by side, step back | ask: what is different now? where does your eye go in each? | then: which one would you use for what? | any answer is right",
+   "watch": [
+    {
+     "see": "says what each one does, not only which is nicer",
+     "means": "sees the scheme as a tool",
+     "next": "ask: swap one color in the first. what happens?"
+    },
+    {
+     "see": "gives each thing its usual color, such as blue water",
+     "means": "the real color is a habit, and a good one",
+     "next": "say: painters sometimes give things colors they never have. try it once, or keep it"
+    },
+    {
+     "see": "says one is ugly",
+     "means": "taste is allowed",
+     "next": "ask: what would you change first? more of one color, or a paler one?"
+    },
+    {
+     "see": "wants a color that is not in the scheme",
+     "means": "a scheme is a help, not a law",
+     "next": "add a little of it and see what it does"
+    },
+    {
+     "see": "says: I cannot draw",
+     "means": "the job is the color, not the drawing",
+     "next": "trace round a cup, a leaf or a hand, let the outlines overlap, and color the parts"
+    },
+    {
+     "see": "mixes up the same colors again and again, such as red and green",
+     "means": "some people see these colors differently; that is not a mistake",
+     "next": "name the colors aloud, go by lighter and darker | ask about an eye check at the next visit"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things | paint: washable and child-safe, not for eating | drawing at a window: closed or guarded, no climbing"
+  },
+  {
+   "id": "ask-three-people",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mid": "blue",
+      "n": "blue-green",
+      "o": "orange"
+     },
+     {
+      "mid": "yellow",
+      "n": "yellow-orange",
+      "o": "violet"
+     },
+     {
+      "mid": "red",
+      "n": "red-orange",
+      "o": "green"
+     }
+    ]
+   },
+   "materials": "paper squares, all one size: two {mid}, one {n}, one {o} (colored in is fine) | paper for notes",
+   "setup": "lay two pairs, edges touching: {mid} with {n}, and {mid} with {o} | your child guesses first what people will say",
+   "ask": "your child asks at least three people, one at a time: which two go together better? which pair would you see first from far away? | write down each answer | do not tell anyone your own choice first | ask: what did you find? would three other people say the same? | for you: in one study most liked pairs of similar colors better together, while a color stood out more on a very different one; your three may differ",
+   "watch": [
+    {
+     "see": "keeps the two questions apart",
+     "means": "going well together and standing out are not the same",
+     "next": "ask: which pair for a stop sign? which for a blanket?"
+    },
+    {
+     "see": "asks: is it not nicer with this one?",
+     "means": "the question pushes people to one side",
+     "next": "ask: how could you say it so that nobody knows what you think?"
+    },
+    {
+     "see": "says the answers are wrong because they differ",
+     "means": "may expect one right answer",
+     "next": "say: people differ. that is the finding | count how many said what"
+    },
+    {
+     "see": "all three say the same",
+     "means": "it happens; three is few",
+     "next": "ask two more"
+    },
+    {
+     "see": "mixes up the same colors again and again, such as red and green",
+     "means": "some people see these colors differently; that is not a mistake",
+     "next": "name the colors aloud, go by lighter and darker | ask about an eye check at the next visit"
+    }
+   ],
+   "safety": "small pieces: choking risk for a child under 3 or one who mouths things | ask people you know, with a grown-up near"
+  },
+  {
+   "id": "opposites-in-two-paintings",
+   "can": "opposites",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pic": "Impression, Sunrise, 1872",
+      "pair": "orange and blue",
+      "cover": "the small orange sun",
+      "part": "the orange sun is only a small spot in a lot of blue-gray"
+     },
+     {
+      "pic": "Poppy Field, 1873, also called Poppies",
+      "pair": "red and green",
+      "cover": "the red poppies in front",
+      "part": "the red is made of many separate dabs in the green"
+     }
+    ]
+   },
+   "materials": "a picture of {pic}, by Claude Monet: a grown-up opens it, or a library book | a small piece of white paper",
+   "setup": "look at it for a while first | it is painted with many short strokes",
+   "ask": "ask: can you find a place where {pair} touch, or nearly touch? | cover {cover} with the white paper, then take it away again: does the rest of the picture look any different? where does your eye go now? | ask: why might he have put them side by side? | for you: opposites side by side make each other look stronger; in this picture {part}",
+   "watch": [
+    {
+     "see": "finds a place and says what the neighbor does",
+     "means": "sees that a color depends on what is beside it",
+     "next": "ask: where would you put one more piece, and in which color?"
+    },
+    {
+     "see": "sees no difference when it is covered",
+     "means": "the effect can be small, more so on a phone",
+     "next": "try it on a bigger picture or with your own colored paper"
+    },
+    {
+     "see": "says it looks unfinished, or only like dabs",
+     "means": "many people said so when it was new",
+     "next": "look at it from across the room, then close up"
+    },
+    {
+     "see": "names only the things, such as a boat or a flower",
+     "means": "sees the story before the colors",
+     "next": "look with nearly shut eyes: which color is still there?"
+    },
+    {
+     "see": "mixes up the same colors again and again, such as red and green",
+     "means": "some people see these colors differently; that is not a mistake",
+     "next": "name the colors aloud, go by lighter and darker | ask about an eye check at the next visit"
+    }
+   ],
+   "safety": "small pieces: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "which scheme is best for a feeling": "no right answer; claims about mood are often stronger than the evidence",
+  "one color big, one small": "a good exercise, in the lesson",
+  "contrast of light and dark within a scheme": "value-and-tone"
+ },
+ "sources": [
+  "https://palmerlab.berkeley.edu/pdf/Schloss&Palmer(2011).pdf",
+  "https://www.tate.org.uk/art/art-terms/complementary-colours",
+  "https://en.wikipedia.org/wiki/Impression,_Sunrise",
+  "https://artsandculture.google.com/asset/poppy-field/xQGTinA-MPxcVg"
+ ]
+}

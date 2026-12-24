@@ -1,0 +1,389 @@
+{
+ "topic": "interior-painting",
+ "understand": {
+  "first": "age of the home before any sanding: before 1978 may mean lead",
+  "order": "fill, sand, dust, prime, edges, roll, second coat",
+  "thin": "two thin coats",
+  "air": "open windows, fan blowing out, two to three days",
+  "rags": "oily rags can catch fire by themselves"
+ },
+ "can": {
+  "order": {
+   "claim": "recognize",
+   "does": "orders the steps"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "sees the danger or the fault and its reason"
+  },
+  "check": {
+   "claim": "transfer",
+   "does": "decides by the age of the home"
+  },
+  "edge": {
+   "claim": "produce",
+   "does": "paints a clean edge on cardboard"
+  },
+  "amount": {
+   "claim": "produce",
+   "does": "works out the paint for a room"
+  }
+ },
+ "errors": {
+  "does-too-much": {
+   "looks": "takes on a job that needs a trained person",
+   "suggests": "may want to help or to save money, or may not know the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "waits-too-long": {
+   "looks": "waits, or finishes something else first",
+   "suggests": "may not know how fast this gets worse",
+   "next": "ask: what is happening during each minute you wait?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "skips-a-step": {
+   "looks": "leaves out the step before",
+   "suggests": "may be in a hurry to see a result",
+   "next": "ask: what will this look like tomorrow if that step is missing?"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "look at the label or the page for this very case"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "Look at a picture together and ask what it does."
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in the opposite order",
+   "suggests": "may have started from the finished job",
+   "next": "ask: what is there before anyone has done anything?"
+  },
+  "swaps-two-steps": {
+   "looks": "two steps have changed places",
+   "suggests": "may not see why one needs the other",
+   "next": "ask: could you do this one if the other were not done yet?"
+  }
+ },
+ "lines": {
+  "wall": "a grown-up paints a wall in a new house with nail holes | what is the order?",
+  "wall.why": "fill, then smooth, then dust off, then prime the patch, then color | the roller is washed when the painting is done",
+  "paint.old": "what does the grown-up do before sanding?",
+  "paint.old.why": "paint from before 1978 may hold lead, and sanding makes dust that harms children above all | a test tells | old wall filler may hold asbestos, which a lead test does not find",
+  "paint.bumpy": "what may be in it?",
+  "paint.bumpy.why": "some old ceiling coats hold asbestos | nobody can see it; a trained person takes a sample",
+  "paint.air": "what helps the painter?",
+  "paint.air.why": "fumes have to leave the house | a fan in the window that blows out takes them along",
+  "paint.thick": "why did it run?",
+  "paint.thick.why": "a thick coat is heavy and slides before it dries | two thin coats hold",
+  "paint.lap": "what caused it?",
+  "paint.lap.why": "fresh paint over paint that has begun to dry makes a double layer | keep the edge wet and work along",
+  "paint.rags": "what can happen?",
+  "paint.rags.why": "some oils heat up while they dry | in a heap the rags can burn with no spark | a grown-up spreads them flat outdoors on concrete, and once dry puts them under water in a metal can with a tight lid",
+  "paint.ladder": "what should happen?",
+  "paint.ladder.why": "leaning far out tips a ladder | the grown-up climbs down, moves it, climbs up",
+  "paint.sleep": "where does the baby sleep tonight?",
+  "paint.sleep.why": "vapors stay for two to three days with the windows open | babies and small children sleep elsewhere",
+  "paint.patch": "what was left out?",
+  "paint.patch.why": "bare filler drinks up paint | primer closes it first"
+ },
+ "tasks": [
+  {
+   "id": "from-hole-to-color",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "wall",
+      "steps": [
+       "Fill the nail holes",
+       "Sand the dry filler smooth",
+       "Wipe off the dust",
+       "Put primer on the patches",
+       "Paint the wall with color",
+       "Wash the color out of the roller"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "before-and-during",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "askAbout",
+   "params": {
+    "ask": "paint",
+    "items": [
+     {
+      "id": "old",
+      "show": "The house was built in 1960. The old paint is flaking.",
+      "a": "Have the paint tested for lead",
+      "no": {
+       "Sand it quickly with the door open": "does-too-much",
+       "Paint over the loose flakes": "skips-a-step"
+      }
+     },
+     {
+      "id": "bumpy",
+      "show": "A bumpy ceiling in an old house is to be scraped smooth.",
+      "a": "Asbestos, so leave it alone",
+      "no": {
+       "Only chalk, so scrape it dry": "does-too-much",
+       "Glue, so wet it and scrape it yourself": "does-too-much"
+      }
+     },
+     {
+      "id": "air",
+      "show": "A grown-up is painting. Their eyes water and their head aches.",
+      "a": "Go out, then air the room",
+      "no": {
+       "Work faster to get it done": "stays-in-danger",
+       "Close the door to keep the smell in": "stays-in-danger"
+      }
+     },
+     {
+      "id": "thick",
+      "show": "One very thick coat was rolled on. Drips run down.",
+      "a": "The coat was too heavy to hold",
+      "no": {
+       "The wall was too smooth and too clean": "does-not-know-it-yet",
+       "The roller was too small": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "lap",
+      "show": "Someone took a break in the middle of a wall. Now a stripe shows there.",
+      "a": "The edge had dried",
+      "no": {
+       "The color was wrong": "does-not-know-it-yet",
+       "The paint was stirred too well": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "rags",
+      "show": "Rags with an oil-based stain lie in a heap in the garage.",
+      "a": "They can catch fire alone",
+      "no": {
+       "They only smell for a day or two": "waits-too-long",
+       "They dry faster when piled up": "old-rule"
+      }
+     },
+     {
+      "id": "ladder",
+      "show": "The painter's hand is one arm's length past the ladder's side.",
+      "a": "Climb down and move the ladder",
+      "no": {
+       "Lean out a little further for a moment": "stays-in-danger",
+       "Stand on the very top step": "stays-in-danger"
+      }
+     },
+     {
+      "id": "sleep",
+      "show": "The nursery was painted this morning. The walls feel dry.",
+      "a": "In another room",
+      "no": {
+       "In the nursery, dry paint is safe": "old-rule",
+       "In the nursery with the window shut": "stays-in-danger"
+      }
+     },
+     {
+      "id": "patch",
+      "show": "The wall is painted. Dull spots show where holes were filled.",
+      "a": "Primer on the patches",
+      "no": {
+       "A third color": "does-not-know-it-yet",
+       "More filler on top of the new paint": "skips-a-step"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-old-is-this-paint",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "home": "a house built in 1955, paint whole and firm",
+      "plan": "no sanding and no scraping; it can often be painted over after washing; if anything has to be sanded, test for lead and for asbestos first"
+     },
+     {
+      "home": "an apartment from 1970, paint flaking at the window",
+      "plan": "stop; test for lead first, and for asbestos in old wall filler; keep children and pregnant women away from flakes and dust; in a rented home tell the landlord; EPA advises a lead-safe certified contractor"
+     },
+     {
+      "home": "a house built in 1995, a few nail holes",
+      "plan": "fill, sand lightly by hand with a dust mask on, wipe, prime, paint"
+     },
+     {
+      "home": "a home whose age nobody knows",
+      "plan": "treat it as if it had lead paint, and asbestos in the wall filler, until tests say otherwise"
+     }
+    ]
+   },
+   "materials": "none; or the papers of your home",
+   "setup": "the home: {home} | a grown-up would like to paint one room",
+   "ask": "ask: what does the grown-up do first? what must not happen yet? | answer: {plan} | then the same for your own home: which year? who could tell? the deed, the landlord, the city's records | what about a bumpy old ceiling, old floor tiles or old wall filler? answer: may hold asbestos, and a lead test does not find it; not sanded, scraped or drilled",
+   "watch": [
+    {
+     "see": "asks for the year first",
+     "means": "may have the habit that matters",
+     "next": "ask how to find the year for a friend's home"
+    },
+    {
+     "see": "trusts new paint on top",
+     "means": "easy to think",
+     "next": "say: sanding goes through to the old layers"
+    },
+    {
+     "see": "thinks a paper mask makes sanding safe",
+     "means": "common",
+     "next": "say: lead dust settles on floors and hands; children take it in; that is why it is tested first"
+    },
+    {
+     "see": "is worried about own home",
+     "means": "good reason to ask",
+     "next": "whole, firm paint is less of a risk than flaking paint; test it, and ask the doctor about a blood test for a child who lives with flaking old paint"
+    }
+   ],
+   "safety": "talk only | 1978 is the year for the US; elsewhere ask for the year in your country and be careful with any old paint | home built before 1978, or age not known: old paint may hold lead; do not scrape, sand or cut it until it has been tested; children and pregnant women stay out of the dust; EPA advises hiring a lead-safe certified contractor | National Lead Information Center 1-800-424-5323"
+  },
+  {
+   "id": "cut-in-on-cardboard",
+   "can": "edge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "edge": "a straight pencil line across the cardboard",
+      "goal": "paint up to the line, none over it"
+     },
+     {
+      "edge": "the inside corner of a large box",
+      "goal": "one side painted, the other side clean"
+     },
+     {
+      "edge": "painter's tape stuck along the cardboard, pressed down with a fingernail",
+      "goal": "a clean line once the tape is off; pull it slowly while the paint is still damp"
+     }
+    ]
+   },
+   "materials": "Cardboard laid on a table, washable paint made for children, a flat brush, a damp cloth and newspaper.",
+   "setup": "The edge for today: {edge}. Put newspaper under the cardboard and wear old clothes.",
+   "ask": "Say, \"Dip only the tip of the brush, and tap it on the jar. Set it a finger's width away from the edge, then lead it slowly up to the edge in one long stroke.\" The goal: {goal}. Look from close and from three steps back. Ask, \"What made the best part good?\"",
+   "watch": [
+    {
+     "see": "The line wavers.",
+     "means": "This is common at first.",
+     "next": "Say, \"Move your arm, not only your fingers.\""
+    },
+    {
+     "see": "Drips run down, or the line looks scratchy.",
+     "means": "There is too much paint on the brush, or too little.",
+     "next": "Tap longer, or load again and go slower."
+    },
+    {
+     "see": "Paint has run under the tape.",
+     "means": "The tape was not pressed down, or was pulled off too late.",
+     "next": "Press the edge with a fingernail, and pull while damp."
+    }
+   ],
+   "safety": "Only paint sold as washable for children, not for eating. Wash hands after. A grown-up paints real walls."
+  },
+  {
+   "id": "how-much-paint",
+   "can": "amount",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "room": "10 by 12 feet, 8 feet high, 1 door, 1 window",
+      "sum": "44 feet around, times 8 is 352; minus 40 for door and window is 312 square feet; two coats: 624",
+      "buy": "at 350 square feet to the gallon that is 1.8 gallons, so 2 gallons"
+     },
+     {
+      "room": "8 by 10 feet, 8 feet high, 1 door, 1 window",
+      "sum": "36 feet around, times 8 is 288; minus 40 for door and window is 248 square feet; two coats: 496",
+      "buy": "at 350 square feet to the gallon that is 1.4 gallons, so 2 gallons, or 1 gallon and 2 quarts"
+     },
+     {
+      "room": "12 by 15 feet, 8 feet high, 1 door, 2 windows",
+      "sum": "54 feet around, times 8 is 432; minus 60 for door and window is 372 square feet; two coats: 744",
+      "buy": "at 350 square feet to the gallon that is 2.1 gallons, so 3 gallons, or 2 gallons and 1 quart"
+     }
+    ]
+   },
+   "materials": "paper, pencil, calculator | tape measure",
+   "setup": "the room: {room} | paint covers about 350 to 400 square feet for each gallon; the can says how much",
+   "ask": "first guess: how many gallons for two coats? | then work it out: all around, times height, minus about 20 square feet for each door and window, times two coats | check: {sum} | buy: {buy} | then measure a real room and do the same | a child beside you may hold the end of the tape and work the sum",
+   "watch": [
+    {
+     "see": "comes to the same number",
+     "means": "may be able to plan a real room",
+     "next": "ask: and if one wall gets another color?"
+    },
+    {
+     "see": "forgets the second coat",
+     "means": "very common",
+     "next": "ask: how often does the roller pass each spot?"
+    },
+    {
+     "see": "multiplies length by width",
+     "means": "that is the floor",
+     "next": "ask: which part gets the paint? walk along the walls with your hand"
+    },
+    {
+     "see": "rounds up",
+     "means": "that is sensible",
+     "next": "leftover paint in a tightly shut can serves for touch-ups"
+    }
+   ],
+   "safety": "measure from the floor; for the height, a long tape held up from the floor, no chair"
+  }
+ ],
+ "left_out": {
+  "work on a ladder": "rules in the lesson, no practice card",
+  "removing old paint": "trained people"
+ },
+ "sources": [
+  "https://www.epa.gov/lead/lead-safe-renovations-diyers",
+  "https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos",
+  "https://www.cpsc.gov/s3fs-public/painting.pdf",
+  "https://nps.gov/articles/fire-prevention-52-spontaneous-combustion.htm",
+  "https://www.osha.gov/sites/default/files/publications/portable_ladder_qc.pdf",
+  "https://lowes.com/n/calculators/paint-calculator (summary only)"
+ ]
+}

@@ -1,0 +1,414 @@
+{
+ "topic": "bar-graphs-simple-data",
+ "understand": {
+  "height": "how far a bar reaches tells how many, counted from 0",
+  "parts": "a title, a name for each bar, numbers at even steps",
+  "fair": "same start line, same width, even steps: then the eye sees the truth",
+  "limits": "a graph tells only what was put on it"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads bars and tells how many more"
+  },
+  "think": {
+   "claim": "explain",
+   "does": "tells what a bar graph says and does not say"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "makes a bar graph of something real, so that another person can read it"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds what makes a graph mislead and mends it"
+  }
+ },
+ "errors": {
+  "adds-instead": {
+   "looks": "adds the two bars when asked how many more or how many fewer",
+   "suggests": "may hear more or fewer and add",
+   "next": "lay a ruler at the end of the shorter bar: count only what goes past it"
+  },
+  "reads-one-bar": {
+   "looks": "gives the taller bar when asked how many more",
+   "suggests": "may stop after the first number",
+   "next": "ask: and how many does the other one have?"
+  },
+  "one-line-off": {
+   "looks": "one line too high or too low",
+   "suggests": "may slip while going across from the top of the bar",
+   "next": "lay a ruler from the top of the bar to the numbers"
+  },
+  "adds-two-for-twice": {
+   "looks": "adds 2 for twice as high",
+   "suggests": "may take twice for two more",
+   "next": "fold a paper strip as long as the bar, lay it down two times"
+  },
+  "reads-the-other-bar": {
+   "looks": "gives the number or name of the wrong bar",
+   "suggests": "may lose track of which bar is asked for",
+   "next": "put a finger on the name first, then go to the end of the bar"
+  },
+  "empty-means-one": {
+   "looks": "draws a bar for zero",
+   "suggests": "may feel that every name needs a bar",
+   "next": "ask: how many squares would you color for nobody?"
+  },
+  "order-matters": {
+   "looks": "thinks that the order of the bars changes the numbers",
+   "suggests": "may read the picture as a whole",
+   "next": "swap two paper bars: how many squares has each?"
+  },
+  "mixes-name-and-number": {
+   "looks": "mixes up the name and the count",
+   "suggests": "may read the 7 as part of the name",
+   "next": "say one sentence: 7 answers were cats"
+  },
+  "reads-more-into-it": {
+   "looks": "answers something that the graph does not show",
+   "suggests": "may fill the gap with a guess",
+   "next": "ask: where on the graph do you see that?"
+  },
+  "reads-too-little": {
+   "looks": "says that nothing can be read",
+   "suggests": "may think that one missing part spoils all",
+   "next": "ask: which bar is taller? by how much?"
+  },
+  "goes-by-the-size": {
+   "looks": "takes the bigger patch for more",
+   "suggests": "may look at the whole bar, not where it ends",
+   "next": "cover all but the tops of the bars"
+  },
+  "counts-the-bars": {
+   "looks": "gives the number of bars",
+   "suggests": "may mix up kinds with people",
+   "next": "ask: how many people are in this one bar?"
+  },
+  "reads-the-wrong-bar": {
+   "looks": "gives the number of another bar",
+   "suggests": "may lose track of which bar is asked for",
+   "next": "put a finger on the name first, then go from there to the end of the bar"
+  },
+  "doubts-lying-bars": {
+   "looks": "says that lying bars cannot be read",
+   "suggests": "may know only standing bars",
+   "next": "turn the paper so that the bars stand up, then ask again"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-and-compare-bars",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "barGraph",
+   "params": {
+    "labels": [
+     "red",
+     "blue",
+     "green",
+     "yellow",
+     "black",
+     "white"
+    ],
+    "scale": [
+     1
+    ],
+    "tall": [
+     1,
+     10
+    ],
+    "asks": [
+     "read",
+     "more"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-the-bars-say",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "bar-talk",
+    "items": [
+     {
+      "id": "twice",
+      "show": "The numbers at the side start at 0. The fish bar ends at 4. The dog bar is twice as high.",
+      "a": "8",
+      "no": {
+       "6": "adds-two-for-twice",
+       "4": "reads-the-other-bar"
+      }
+     },
+     {
+      "id": "empty",
+      "show": "Apples 6, pears 4, plums 0.",
+      "a": "no bar at all",
+      "no": {
+       "a bar that ends at 1": "empty-means-one",
+       "a bar as high as the pears": "reads-the-other-bar"
+      }
+     },
+     {
+      "id": "swap",
+      "show": "Red 5, blue 8. Someone draws blue first and red second.",
+      "a": "only the order",
+      "no": {
+       "blue now has more votes than before": "order-matters",
+       "the graph is wrong now": "order-matters"
+      }
+     },
+     {
+      "id": "seven",
+      "show": "The bar for cats ends at 7.",
+      "a": "7 answers were cats",
+      "no": {
+       "cats came in seventh place": "mixes-name-and-number",
+       "there are 7 kinds of cats": "mixes-name-and-number"
+      }
+     },
+     {
+      "id": "who",
+      "show": "Title: Birds at the window. Robins 5, crows 3.",
+      "a": "the graph does not tell",
+      "no": {
+       "five people": "reads-more-into-it",
+       "the robins": "reads-more-into-it"
+      }
+     },
+     {
+      "id": "more",
+      "show": "Monday 3, Tuesday 9.",
+      "a": "6",
+      "no": {
+       "12": "adds-instead",
+       "9": "reads-the-other-bar"
+      }
+     },
+     {
+      "id": "lying",
+      "show": "The bars lie on their side. Soup reaches 7, rice reaches 5.",
+      "a": "soup",
+      "no": {
+       "rice": "reads-the-other-bar",
+       "you cannot tell from lying bars": "doubts-lying-bars"
+      }
+     },
+     {
+      "id": "wide",
+      "show": "The rice bar is twice as wide as the soup bar. Both end at 6.",
+      "a": "both have the same",
+      "no": {
+       "rice": "goes-by-the-size",
+       "soup": "reads-the-other-bar"
+      }
+     },
+     {
+      "id": "voters",
+      "show": "Tea 4, milk 7, water 2, juice 5. Each person voted once.",
+      "a": "18",
+      "no": {
+       "4": "counts-the-bars",
+       "7": "reads-the-other-bar"
+      }
+     },
+     {
+      "id": "no-names",
+      "show": "Two bars, 8 and 3. The names under them are missing.",
+      "a": "one has 5 more",
+      "no": {
+       "nothing at all": "reads-too-little",
+       "the first one is dogs": "reads-more-into-it"
+      }
+     },
+     {
+      "id": "catch-up",
+      "show": "Tea 8, milk 3.",
+      "a": "5",
+      "no": {
+       "11": "adds-instead",
+       "3": "reads-the-other-bar"
+      }
+     },
+     {
+      "id": "fewer",
+      "show": "Sunday 12, Monday 8.",
+      "a": "4",
+      "no": {
+       "20": "adds-instead",
+       "8": "reads-the-other-bar"
+      }
+     },
+     {
+      "id": "hats",
+      "show": "The bars lie on their side. Hats reaches 10, caps reaches 2.",
+      "a": "8",
+      "no": {
+       "12": "adds-instead",
+       "2": "reads-the-other-bar"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "bars-from-real-things",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "take one sentence of about twenty words from a book; how many words have up to 3 letters, 4 or 5 letters, more than 5?",
+      "q": "which length is the most common, and by how many?"
+     },
+     {
+      "w": "look at ten things in the kitchen; how many are mostly wood, metal, plastic, something else?",
+      "q": "which two together make the most?"
+     },
+     {
+      "w": "roll two dice 20 times and add them; how many totals are 2 to 5, 6 to 8, 9 to 12?",
+      "q": "by how much do the middle group and the last one differ?"
+     }
+    ]
+   },
+   "materials": "squared paper, or plain paper and a ruler | pencil",
+   "setup": "collect first: {w} | write the numbers down",
+   "ask": "say: make a bar graph that somebody can read without asking you anything | it needs: a title, a name under each bar, numbers at the side from 0 in even steps, bars of the same width | then somebody else reads it and answers: {q} | compare with your numbers",
+   "watch": [
+    {
+     "see": "the reader gets the right numbers from the graph alone",
+     "means": "the graph may have all it needs",
+     "next": "ask: which question could your graph not answer?"
+    },
+    {
+     "see": "the numbers stand in the spaces, not at the lines",
+     "means": "then it is hard to see where a bar ends",
+     "next": "write 0 at the start line and 1 at the next line up"
+    },
+    {
+     "see": "the bars start at 1, or one bar starts higher than the others",
+     "means": "may count the start line as one",
+     "next": "color one square for one thing, from the bottom line up"
+    },
+    {
+     "see": "one number is too large for the paper",
+     "means": "a real problem of every graph",
+     "next": "ask: could one line stand for 2?"
+    }
+   ],
+   "safety": "two dice: choking risk for a child under 3 or one who mouths things | in the kitchen: look and point, sharp and hot things stay where they are"
+  },
+  {
+   "id": "this-graph-plays-a-trick",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "cats and dogs",
+      "k": "numbers 0 to 9 at the side; the cat bar goes from 0 up to 6; the dog bar starts at 3 and goes up to 8, but the number 5 is written on it for its length",
+      "a": "5 dogs and 6 cats: the dog bar sticks up higher only because it does not start at 0"
+     },
+     {
+      "t": "tea and milk",
+      "k": "both bars end at 5, but the milk bar is three times as wide",
+      "a": "the same, 5 and 5: only the height counts, so bars are drawn equally wide"
+     },
+     {
+      "t": "bus and train",
+      "k": "the numbers at the side go 0, 1, 2, 3, 6, 9, all the same distance apart; bus ends at 3, train at 9",
+      "a": "3 and 9: train has three times as many but does not look it, because the steps are uneven"
+     },
+     {
+      "t": "sun and rain",
+      "k": "there are no numbers at the side at all; sun is twice as high as rain",
+      "a": "nobody can tell how many: if both start at 0, sun has twice as many days, but it could be 2 and 1 or 10 and 5"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler",
+   "setup": "draw a bar graph with two bars, named {t} | the trick: {k}",
+   "ask": "ask: which has more? how many of each? | then: what makes this graph hard to trust? how would you draw it? | answer: {a}",
+   "watch": [
+    {
+     "see": "reads the numbers, not only the look, and names the trick",
+     "means": "may know what makes a graph fair",
+     "next": "your child draws a graph with a trick for you"
+    },
+    {
+     "see": "is fooled by the look at first",
+     "means": "that is what the trick is for",
+     "next": "read the number at the end of each bar, then look again"
+    },
+    {
+     "see": "says only that it looks wrong",
+     "means": "the eye has noticed something",
+     "next": "ask: what is not the same for both bars, or for every step?"
+    },
+    {
+     "see": "finds another fault, such as a missing title",
+     "means": "right too",
+     "next": "mend that as well"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "lines that are worth 2 or more": "interpreting-data-bar-graphs",
+  "an axis that does not start at 0": "interpreting-data-bar-graphs",
+  "picture graphs": "picture-graphs-read-create-2nd"
+ },
+ "sources": [
+  "https://fpce.uc.pt/iase-web/documents/papers/icots3/BOOK1/A2-5.pdf",
+  "https://www.cambridgemaths.org/blogs/the-trouble-with-graphs/",
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/measurement-and-data/bar-graph"
+ ],
+ "lines": {
+  "bar-talk.twice": "How many dogs?",
+  "bar-talk.twice.why": "twice as high, counted from 0, is twice as many: 4 and 4",
+  "bar-talk.empty": "What stands above the name plums?",
+  "bar-talk.empty.why": "zero has no height, but the name stays, so the reader knows that plums were asked about",
+  "bar-talk.swap": "What changes?",
+  "bar-talk.swap.why": "the bars keep their heights; names may stand in any order",
+  "bar-talk.seven": "What does that say?",
+  "bar-talk.seven.why": "the name under the bar tells what; the number at the side tells how many",
+  "bar-talk.who": "Who saw the birds?",
+  "bar-talk.who.why": "the graph tells only what was put on it: kinds of birds and how many",
+  "bar-talk.more": "How many more on Tuesday?",
+  "bar-talk.more.why": "9 take away 3 is 6",
+  "bar-talk.lying": "Which has more?",
+  "bar-talk.lying.why": "bars may stand or lie; the longer one shows more",
+  "bar-talk.wide": "Which has more?",
+  "bar-talk.wide.why": "only how far the bar reaches counts: both end at 6; bars should be drawn equally wide, so that nobody is misled",
+  "bar-talk.voters": "How many people voted?",
+  "bar-talk.voters.why": "4 + 7 + 2 + 5 = 18; four bars are four drinks, not four people",
+  "bar-talk.no-names": "What can you still say?",
+  "bar-talk.no-names.why": "the heights can be read; what they stand for cannot",
+  "bar-talk.catch-up": "How many more votes does milk need to have as many as tea?",
+  "bar-talk.catch-up.why": "8 take away 3 is 5",
+  "bar-talk.fewer": "How many fewer on Monday than on Sunday?",
+  "bar-talk.fewer.why": "12 take away 8 is 4",
+  "bar-talk.hats": "How many more hats than caps?",
+  "bar-talk.hats.why": "10 take away 2 is 8"
+ }
+}

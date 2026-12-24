@@ -1,0 +1,369 @@
+{
+ "topic": "calming-down-strategies",
+ "understand": {
+  "what": "there are many ways to settle: company, moving, quiet, water, something soft to hold, slow breaths, counting, looking at something else, putting right what went wrong",
+  "differ": "what helps one person may not help another, or not today, or not in this place",
+  "first": "look first for a cause in the body: hurt, hungry, tired, too hot, too loud",
+  "no_promise": "it may help or not; the feeling may stay, and that is ok | crying need not stop",
+  "adult": "the adult offers and does it too; never an order, never a condition | young children need a grown-up for this",
+  "how_sure": "in one study children of 3 and 4 rated ideas for a toy in a story: turning to something else and putting things right were seen as helpful, and often letting anger out or going over it too | no study was found that shows one best way for upset children of 2 to 6"
+ },
+ "can": {
+  "tryout": {
+   "claim": "produce",
+   "does": "tries two ways when calm and says which to keep, if any"
+  },
+  "kit": {
+   "claim": "produce",
+   "does": "helps to choose and keep things for hard moments"
+  },
+  "differ": {
+   "claim": "explain",
+   "does": "accepts that two toys settle in two ways"
+  },
+  "fit": {
+   "claim": "transfer",
+   "does": "finds a way that fits the place"
+  },
+  "real": {
+   "claim": "produce",
+   "does": "is offered two ways in a hard moment, may take one or none"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "one-lively-one-still",
+   "can": "tryout",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "push against a wall with both hands",
+      "two": "lie flat on the floor and let everything go heavy",
+      "need": "a wall and a clear floor"
+     },
+     {
+      "one": "stamp round the room like a giant",
+      "two": "sip some cool water, very slowly",
+      "need": "a clear floor, and a plastic cup with a little water"
+     },
+     {
+      "one": "squeeze a cushion as hard as you can",
+      "two": "stroke a cushion slowly",
+      "need": "a cushion"
+     },
+     {
+      "one": "shake out your arms and legs",
+      "two": "look for three tiny things in one picture",
+      "need": "a picture book"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "a calm moment, as a game | you do it too",
+   "ask": "say: some people do lively things when they are upset, some do quiet things; let us try both | first: {one} | then: {two} | ask: would you like to keep one of these for a hard day? both, neither or one of your own are fine",
+   "watch": [
+    {
+     "see": "chooses one",
+     "means": "has something to try",
+     "next": "say: we will remember it; try it again tomorrow"
+    },
+    {
+     "see": "chooses neither",
+     "means": "these two are not it",
+     "next": "try another pair another day, or ask: what do you like to do?"
+    },
+    {
+     "see": "chooses a new one every time",
+     "means": "tastes change",
+     "next": "fine; offer two when it is needed"
+    },
+    {
+     "see": "gets wilder with the lively one",
+     "means": "is having fun",
+     "next": "let it end with a few slow steps together; no telling-off"
+    },
+    {
+     "see": "says: I am not upset",
+     "means": "right",
+     "next": "say: just trying them out"
+    }
+   ],
+   "safety": "clear floor | wipe up spilled water | cushion not over a face | no score"
+  },
+  {
+   "id": "box-for-hard-days",
+   "can": "kit",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "on a low shelf",
+      "beside the couch",
+      "in a cloth bag that can come along"
+     ],
+     "ask": [
+      "something soft to hold",
+      "something nice to look at",
+      "something that makes you think of someone you like"
+     ]
+    }
+   },
+   "materials": "a box or a cloth bag with no cord and no long strap | things from your home that child picks",
+   "setup": "a calm moment",
+   "ask": "say: let us collect a few things for when a feeling is big | ask: do we have {ask}? | child picks three or four, and may change them any time | decide together where it lives: {place} | adult adds: and me; I come with it",
+   "watch": [
+    {
+     "see": "picks things with care",
+     "means": "knows what is dear",
+     "next": "ask what each is for, if child wants to tell"
+    },
+    {
+     "see": "picks things for fun only, such as a funny hat",
+     "means": "turning to something else is a way too",
+     "next": "in it goes"
+    },
+    {
+     "see": "wants to play with it now",
+     "means": "it is new",
+     "next": "fine; it need not be saved"
+    },
+    {
+     "see": "never uses it",
+     "means": "it is one offer among many",
+     "next": "offer it once now and then, or let it go"
+    },
+    {
+     "see": "says: I do not want to go to the box",
+     "means": "may feel sent away",
+     "next": "say: you do not have to; I can bring it, or we stay here"
+    }
+   ],
+   "safety": "nothing small, sharp, glass, or with a cord or string | no plastic bag | no button-battery toys | check it now and then | never send child to it as a punishment"
+  },
+  {
+   "id": "that-works-for-me",
+   "can": "differ",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "it rains, and there is no trip to the lake",
+      "mo": "runs round and round",
+      "pip": "wants to curl up under a blanket, with its head out"
+     },
+     {
+      "event": "their tower fell down",
+      "mo": "starts to build it again at once",
+      "pip": "wants a hug before anything else"
+     },
+     {
+      "event": "a big truck honked at them",
+      "mo": "talks and talks about it",
+      "pip": "wants to be quiet and hold a hand"
+     },
+     {
+      "event": "somebody took the last pancake",
+      "mo": "goes to look at a book",
+      "pip": "wants to say loudly how unfair it is"
+     }
+    ]
+   },
+   "materials": "two toys, Mo and Pip | a cloth as blanket",
+   "setup": "say: {event} | both are upset | Mo {mo}, and feels a bit better | Mo tells Pip: do it like me! | Pip {pip}",
+   "ask": "ask: does Pip have to do it like Mo? what would you tell the two of them? | let the toys do it | answer: no; each may do it its own way, as long as nobody gets hurt | then: and if Mo's way does not work tomorrow?",
+   "watch": [
+    {
+     "see": "lets each toy have its own way",
+     "means": "accepts that people differ",
+     "next": "ask: what could they do together after?"
+    },
+    {
+     "see": "says Pip should do what Mo does",
+     "means": "it worked for Mo, so it seems the answer",
+     "next": "Pip tries it and says: that is not it for me"
+    },
+    {
+     "see": "says which one child would do",
+     "means": "thinks of own way",
+     "next": "say: that is a third way"
+    },
+    {
+     "see": "wants to put right what went wrong",
+     "means": "can be the best help of all",
+     "next": "do it in play; ask how they feel now"
+    }
+   ],
+   "safety": "cloth not over a face"
+  },
+  {
+   "id": "not-here-pip",
+   "can": "fit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "likes": "running",
+      "place": "on a full bus",
+      "could": "press its feet on the floor, squeeze a hand, look out for red cars"
+     },
+     {
+      "likes": "stamping and shouting",
+      "place": "in bed at night, with everybody asleep",
+      "could": "call its grown-up, squeeze a cushion, whisper it"
+     },
+     {
+      "likes": "lying under a blanket",
+      "place": "in a line at the store",
+      "could": "lean on its grown-up, hold a hand, step outside together"
+     },
+     {
+      "likes": "being held on a lap",
+      "place": "strapped in a car seat",
+      "could": "hold a soft toy, sing with the driver, ask to be held when the car has stopped"
+     }
+    ]
+   },
+   "materials": "a toy as Pip | a second toy as the grown-up",
+   "setup": "say: Pip is upset | what helps Pip most is {likes} | but now Pip is {place}",
+   "ask": "ask: that will not work here; what else could Pip try? show me | could be: {could} | then: what can the grown-up do?",
+   "watch": [
+    {
+     "see": "finds something that fits the place",
+     "means": "can look for another way",
+     "next": "ask: and when Pip is home again?"
+    },
+    {
+     "see": "has Pip do it all the same",
+     "means": "the favorite is the favorite",
+     "next": "ask: what happens then, here? act it out; then look for one more"
+    },
+    {
+     "see": "says the grown-up has to help",
+     "means": "true",
+     "next": "ask: how? play it"
+    },
+    {
+     "see": "says: Pip has to wait",
+     "means": "waiting is hard when upset",
+     "next": "say: what could make the waiting easier?"
+    }
+   ],
+   "safety": "in a real car: straps stay on, and the driver stops in a safe place to help"
+  },
+  {
+   "id": "this-or-that-or-me",
+   "can": "real",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "a drink of water",
+      "two": "a cushion to squeeze"
+     },
+     {
+      "one": "going to a quieter spot together",
+      "two": "staying here with me"
+     },
+     {
+      "one": "a walk to the door and back",
+      "two": "sitting on the floor side by side"
+     },
+     {
+      "one": "a hug",
+      "two": "me sitting near, no touching"
+     }
+    ]
+   },
+   "materials": "the two things you offer, close by",
+   "setup": "child is upset | first make it safe and stop any hitting | then check: hurt, hungry, tired, too hot, too loud? | get down low, few words",
+   "ask": "say what you see, such as: that was too much | offer two, showing them with your hands: {one}, or {two} | say it once and wait | nothing chosen is fine: stay near | talk about what happened later, when it is over",
+   "watch": [
+    {
+     "see": "takes one",
+     "means": "wants to try it",
+     "next": "do it together; no praise for being calm"
+    },
+    {
+     "see": "wants neither",
+     "means": "too much to choose now, or something else is needed",
+     "next": "put the things away; say: I am here"
+    },
+    {
+     "see": "gets louder",
+     "means": "even two words can be too many",
+     "next": "stop talking; stay close and quiet"
+    },
+    {
+     "see": "tries it, and is still upset",
+     "means": "it did not take the feeling away | usual",
+     "next": "say: still hard; I will stay"
+    },
+    {
+     "see": "hits, kicks or throws",
+     "means": "the feeling may stay, the hitting has to stop",
+     "next": "hold back the hand or move away the things: I will not let you hit; I am staying"
+    },
+    {
+     "see": "is upset very often, or for very long",
+     "means": "worth a word with someone who knows children's health",
+     "next": "talk to child's doctor"
+    },
+    {
+     "see": "cries hard or gets a fright, then holds breath, turns blue or passes out",
+     "means": "not a calming matter",
+     "next": "lay child down, flat or on their side, away from hard and sharp things; do not hold child upright | take out food or objects you can see in the mouth; put nothing in | no shaking | call 911 or your emergency number if not breathing again after 1 minute, if jerking lasts more than 1 minute, or if anything makes you unsure | after: hug, no blame | first time it happens: call child's doctor now"
+    },
+    {
+     "see": "wheezes or struggles for air, or lips look blue or gray with no crying fit just before",
+     "means": "an illness, not a feeling",
+     "next": "call 911 or your emergency number now if any of these: struggles for each breath | very tight wheeze | can barely speak or cry | blue or gray lips or face | hard to wake, passed out or stopped breathing | may have choked on something | began suddenly after a sting, a medicine or a food | go to the emergency room now if the wheeze is loud, the ribs pull in with each breath, or it gets worse | any other wheeze: call child's doctor now | use the medicine plan if child has one"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "no order to calm down, no score | crying is fine and need not stop | never make a hug, food, a drink or a turn depend on being calm | water: a few sips, not while crying hard"
+  }
+ ],
+ "left_out": {
+  "how to breathe slowly, how to count slowly": "calming-down-with-deep-breaths and calming-down-with-counting have them",
+  "safe things to do in place of hitting": "feeling-angry has them",
+  "what the body needs": "body-signals-for-emotions has it",
+  "a wall chart with one right order of steps": "nobody knows the order for this child",
+  "score or sticker for calming down": "rewards hiding a feeling",
+  "any screen task": "a tablet cannot know if a child is calmer"
+ }
+}

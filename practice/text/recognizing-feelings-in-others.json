@@ -1,0 +1,197 @@
+{
+ "title": "Noticing others' feelings",
+ "intro": "Face, voice, body, words and what just happened are clues to how someone feels, though none of them proves it. Your child is learning to notice, make a guess, and then ask or wait.",
+ "errors": {},
+ "tasks": {
+  "what-do-you-see": {
+   "title": "What do you see",
+   "materials": "You need: {need}.",
+   "setup": "Stand or sit where your child can see all of you. Say, \"This is a game. I am acting.\" Then, without a word, {does} for about five breaths.",
+   "say": "Ask, \"What do you see me do?\" Then ask, \"What might it be? And what else could it be?\" Then ask, \"How can you find out?\" When your child asks you, answer, \"{truth}.\" If your child does not ask, say, \"You could ask me.\"",
+   "watch": [
+    {
+     "see": "Says what you do, then makes a guess or two.",
+     "means": "Your child may keep seeing and guessing apart.",
+     "next": "Swap. Your child acts, and you guess wrong and ask."
+    },
+    {
+     "see": "Names a feeling at once, such as \"You are cross.\"",
+     "means": "This is common. Your child has jumped to the guess.",
+     "next": "Say, \"Maybe. What did you see that made you think so?\""
+    },
+    {
+     "see": "Asks you straight away.",
+     "means": "Your child knows the best way.",
+     "next": "Answer, then ask, \"What had you guessed?\""
+    },
+    {
+     "see": "Is still sure after your answer.",
+     "means": "Your child may be holding on to the first idea.",
+     "next": "Say, \"It did look like that from outside. Only I could know how it was inside.\""
+    },
+    {
+     "see": "Looks uneasy.",
+     "means": "Your child may not know that you are acting.",
+     "next": "Stop, smile and say, \"That was only a game.\""
+    }
+   ],
+   "safety": "Tell your child first that you are acting.",
+   "values": {
+    "folds your arms and pulls up your shoulders": "fold your arms and pull up your shoulders",
+    "frowns at a piece of paper": "frown at a piece of paper",
+    "holds a hand over your mouth and shakes a little": "hold a hand over your mouth and shake a little",
+    "looks at the floor, turning slowly": "look at the floor while turning slowly",
+    "walks up and down and looks at the door": "walk up and down and look at the door"
+   }
+  },
+  "ask-and-then": {
+   "title": "Ask, then listen",
+   "materials": "Two toys, Pip and Mo.",
+   "setup": "Act out what happens: {looks}. Pip has seen it. Your child is Pip and you are Mo.",
+   "say": "Ask, \"What could Pip say or do?\" Let your child try. Then answer as Mo, \"{says}.\" Ask, \"And now? What does Pip do?\" Something that fits: {fits}.",
+   "watch": [
+    {
+     "see": "Asks, and does what the answer says.",
+     "means": "Your child may see that asking comes before helping.",
+     "next": "Swap. Your child is Mo and makes up an answer."
+    },
+    {
+     "see": "Hugs Mo or brings something at once.",
+     "means": "Your child wants to help.",
+     "next": "Have Mo say, \"Oh, please ask me first.\" Try once more."
+    },
+    {
+     "see": "Tells Mo what Mo feels: \"You are sad.\"",
+     "means": "This is a guess said as if it were sure.",
+     "next": "Have Mo say, \"Am I? Ask me.\""
+    },
+    {
+     "see": "Goes on asking when Mo does not want to talk.",
+     "means": "Your child wants to know.",
+     "next": "Say, \"Mo said no for now. Pip can say, I am over there if you want me.\""
+    },
+    {
+     "see": "Does not know what to say.",
+     "means": "The words may be new, or your child may be shy.",
+     "next": "Offer \"Are you all right?\" Or use no words: Pip sits down a little way off and waves."
+    }
+   ],
+   "safety": "This is pretend only."
+  },
+  "pip-gets-it-wrong": {
+   "title": "Pip guesses wrong",
+   "materials": "Two toys, Pip and Lulu.",
+   "setup": "Tell or act out what happens: {scene}. Say that Pip thinks, \"{thought}.\"",
+   "say": "Ask, \"Does Pip know that for sure? What else could it be?\" Then ask, \"How could Pip find out?\" Then say what Lulu says: \"{truth}\" Ask, \"So what will Pip do next time?\"",
+   "watch": [
+    {
+     "see": "Finds another reason, or says Pip could ask.",
+     "means": "Your child may know that people show things in their own way.",
+     "next": "Ask, \"Is there something you do that others may get wrong?\""
+    },
+    {
+     "see": "Says Pip is right.",
+     "means": "Your child may go by what most people do.",
+     "next": "Tell again what Lulu said and ask, \"Who knows best?\""
+    },
+    {
+     "see": "Says Lulu should do it like the others.",
+     "means": "Your child may think there is one proper way.",
+     "next": "Say, \"Lulu's way is fine too. Both can play together.\""
+    },
+    {
+     "see": "Says, \"I do that too.\"",
+     "means": "Your child knows it from the inside.",
+     "next": "Listen, and ask what others should know about it."
+    }
+   ],
+   "safety": "Do not name real children who do this.",
+   "values": {
+    "I can listen better when I look away": "I can listen better when I look away.",
+    "I was so glad, and that is how I show it": "I was so glad, and that is how I show it.",
+    "I speak another language at home; I am looking for the words": "I speak another language at home. I am looking for the words.",
+    "I got a fright, and then I giggle; are you hurt?": "I got a fright, and then I giggle. Are you hurt?",
+    "I am shy at first; please wave, and give me some time": "I am shy at first. Please wave, and give me some time."
+   }
+  },
+  "ask-the-one-in-the-picture": {
+   "title": "Ask about the photo",
+   "materials": "A photo of {who}. You also need: {need}.",
+   "setup": "Choose a photo from a happy or ordinary day and look at it together.",
+   "say": "Ask, \"What do you see?\" Then help your child {look}. Ask, \"How might it have been just then? And what else?\" Next, {check} Compare what you guessed with the answer.",
+   "watch": [
+    {
+     "see": "Guesses, asks, and is surprised or pleased by the answer.",
+     "means": "Your child may see that a picture shows only a bit.",
+     "next": "Ask, \"What could the picture not tell us?\""
+    },
+    {
+     "see": "Says they are happy because they are smiling.",
+     "means": "People often smile for photos.",
+     "next": "Ask, \"Do people smile when somebody says, smile?\""
+    },
+    {
+     "see": "Tells what happened that day.",
+     "means": "Your child remembers it or was told. What happened is a good clue.",
+     "next": "Ask, \"And how was that for them?\""
+    },
+    {
+     "see": "Does not want to ask.",
+     "means": "{shy}",
+     "next": "{tell}"
+    }
+   ],
+   "safety": "Leave out photos of someone your child is missing badly just now. Do not send photos of children to people you do not know.",
+   "values": {
+    "look at the face, then at the hands": "to look at the face, then at the hands",
+    "look at what is going on around them": "to look at what is going on around them",
+    "look at how they stand or sit": "to look at how they stand or sit",
+    "ask the person: we have a picture of you; how was it for you?": "ask the person, \"We have a picture of you. How was it for you?\"",
+    "child asks you: how was it for you? you answer truly": "let your child ask you, \"How was it for you?\" and answer truly.",
+    "may be shy with the person or the phone": "Your child may be shy with the person or the phone.",
+    "may not feel like asking": "Your child may not feel like asking.",
+    "you ask, child listens": "You ask while your child listens.",
+    "tell in one sentence how it was for you": "Tell in one sentence how it was for you."
+   }
+  },
+  "how-is-it-for-me-now": {
+   "title": "Guess how I am",
+   "materials": "Nothing.",
+   "setup": "Pick an ordinary moment {when}. Choose a feeling of yours that is small and fit for your child to hear.",
+   "say": "Say, \"Guess how I am just now. You may ask me things.\" Your child may guess, ask or shrug. Tell the truth in one sentence, such as, \"{mine}.\" Say, \"Only I could know that for sure.\" Your child need not do anything about it. Then, if your child likes, ask, \"Shall I guess about you? You tell me if I am wrong.\"",
+   "watch": [
+    {
+     "see": "Guesses and asks.",
+     "means": "Your child is taking an interest.",
+     "next": "Answer truly, and say \"almost\" when the guess was near."
+    },
+    {
+     "see": "Tells you how they are.",
+     "means": "Their own feeling comes first.",
+     "next": "Listen to it. Yours can wait."
+    },
+    {
+     "see": "Wants to cheer you up.",
+     "means": "Your child cares.",
+     "next": "Say, \"Thank you. You do not have to change it.\""
+    },
+    {
+     "see": "Watches your face often and tries hard to keep you happy.",
+     "means": "Your child may be worried about you, or about trouble at home.",
+     "next": "Say, \"Grown-up feelings are my job.\" Do something nice together. If there is trouble at home, get help for yourself too."
+    },
+    {
+     "see": "Does not care for the game.",
+     "means": "That is fine.",
+     "next": "Leave it."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Leave out grown-up troubles. Keep no score. About your child's own feeling, ask and never tell."
+  }
+ }
+}

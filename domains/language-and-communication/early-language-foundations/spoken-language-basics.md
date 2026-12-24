@@ -25,14 +25,29 @@ status: validated
 # Spoken Language Basics
 
 ## Core Idea
-Spoken language is how young children first communicate ideas, needs, and feelings. It involves both producing speech (choosing words, forming sounds) and understanding others (listening, responding). Turn-taking in conversation -- waiting for someone to finish before you speak -- is the foundational social skill that makes all verbal communication possible.
+Spoken language means saying things and understanding what others say. Children communicate with sounds, looks and gestures before they have words, and words build on that. Talking goes two ways: one person tells, and the other listens and answers. Any language counts, and signs count too.
 
 ## How It's Best Learned
-Engage children in rich, back-and-forth conversations during everyday activities (mealtimes, play, walks). Model full sentences rather than single words. Ask open-ended questions ("What do you think will happen?") and give children time to respond. Narrate actions ("I'm pouring the juice into the cup") to connect spoken words with experiences.
+Use the language you speak best, with phone and TV off.
+
+1. Swap sounds, taps or faces. Stop, look with interest and wait about five seconds. Copy what your child does and add a little.
+2. Talk about what your child is looking at. Say it back a little longer: 'Dog.' 'Yes, a big wet dog.'
+3. While cooking or walking, ask one real question, such as 'What do you think will happen next?' Wait about ten seconds and answer what your child says.
+4. Ask for odd jobs with no pointing: 'Put the spoon under the book.' Then try two at once.
+5. Later, have a puppet tell some news and stop, so your child can ask or answer.
+6. Later still, your child describes a hidden thing in a bag to someone who cannot see it.
+
+If your child does not answer, tell your own answer and try another day. Shyness, tiredness or play are common reasons. If they say 'goed', answer with the usual word: 'Yes, you went there.' There is no need to correct.
+
+If your child often does not react to voices, or their talking worries you, ask the doctor about a hearing check.
 
 ## Common Misconceptions
-- That children learn to speak primarily by being spoken *to* rather than spoken *with* -- interactive conversation drives language development far more than passive listening.
-- That correcting a child's grammar directly ("Don't say 'goed,' say 'went'") is the best approach -- modeling the correct form naturally is more effective and less discouraging.
+- Your child answers with something quite different. They may have an idea of their own, or may not have followed. Listen first, then say your part again, shorter.
+- Your child says 'It is this' to someone who cannot see it. The listener says, 'I cannot see it. What do you do with it?'
+- Your child does only the last part of a two-part request. It may be a lot to hold in mind, so give one at a time.
+- Your child says 'goed' or 'foots'. They have worked out a rule. Answer using the usual word and go on talking.
+- You may be tempted to talk at your child or leave a screen on. Conversation helps more.
+- You may wonder whether to correct. Studies do not settle whether repeating the right form or correcting works better, but repeating it keeps the talk going.
 
 ## Questions
 
@@ -45,14 +60,14 @@ Engage children in rich, back-and-forth conversations during everyday activities
 
 - question: "Someone says to you: 'Please put the book on the table and then bring me the cup.' How many things are you being asked to do?"
   type: multiple-choice
-  options: ["One thing — put something somewhere", "Two things — put the book on the table, then bring the cup", "Three things — put, table, bring", "You cannot tell from this sentence"]
+  options: ["One thing — put the book and the cup on the table", "Two things — put the book on the table, then bring the cup", "Three things — put, table, bring", "You cannot tell from this sentence"]
   answer: 1
   explanation: "This sentence gives two instructions: first, put the book on the table, and second, bring the cup. Understanding spoken directions with multiple steps is an important part of spoken language. The word 'and then' is a clue that a second action is coming after the first one."
 
-- question: "A child learns language primarily by being spoken to rather than by being spoken with."
+- question: "Leaving the TV on teaches a young child to talk as well as talking with them does."
   type: true-false
   answer: false
-  explanation: "This is the core misconception in language development. Children do not acquire language through passive listening — they acquire it through contingent, responsive conversation where their own communicative attempts are noticed and answered. Television and recordings, even with rich vocabulary, cannot respond to a child, so they are far less effective than interactive dialogue."
+  explanation: "A TV cannot answer. When a person notices what a child says and replies, the child gets words that fit the moment. Children also pick up words from talk they overhear. But in one study of a Yucatec Maya village, speech directed to the child, not overheard speech, predicted later vocabulary."
 
 - question: "Turn-taking in conversation is a skill children begin practicing primarily once they have developed some spoken words."
   type: true-false
@@ -67,10 +82,10 @@ Engage children in rich, back-and-forth conversations during everyday activities
 
 ## Explainer
 
-Spoken language is where all communication begins. Long before children can read, write, or understand any grammar rule, they are already learning to talk — and learning to listen. Because this topic has no prerequisites, it starts at the very beginning: what spoken language actually is, how it develops, and why conversation is more powerful than instruction for building it.
+Long before children can read or write, they are learning to talk and to listen. Before words come sounds, looks and gestures. This lesson covers what spoken language is, how it grows, and why conversation matters.
 
 The most fundamental structure in spoken language is **turn-taking**: the back-and-forth rhythm of conversation in which one person speaks and another responds. This sounds simple, but it is actually a sophisticated social achievement. Infants begin practicing it before they have any words at all — in the gentle exchanges known as **protoconversation**, a baby and caregiver trade sounds, gazes, and expressions, each pausing for the other. By the time a child says their first word, they have already internalized the basic architecture of dialogue: one person speaks, then the other. All conversation — from a toddler asking for juice to a courtroom cross-examination — is built on this foundation.
 
-Learning to talk involves two parallel skills that develop together but at different speeds: **production** (choosing words, forming sounds, building sentences) and **comprehension** (listening, understanding, extracting meaning). Children typically understand far more than they can say. A toddler who can only produce fifty words may comprehend several hundred. This gap between *receptive* and *expressive* language is completely normal — comprehension always leads, because children need to hear and understand language before they can produce it themselves. The implication is that what children hear matters enormously, even when they cannot yet respond in full sentences.
+Learning to talk involves two parallel skills that develop together but at different speeds: **production** (choosing words, forming sounds, building sentences) and **comprehension** (listening, understanding, extracting meaning). Children typically understand far more than they can say. A toddler who can only produce fifty words may comprehend several hundred. This gap between *receptive* and *expressive* language is completely normal — understanding usually runs ahead of talking, though children sometimes copy or say a word before they fully understand it. The implication is that what children hear matters enormously, even when they cannot yet respond in full sentences.
 
-The most important insight for supporting language development is the difference between being spoken *to* and being spoken *with*. Children don't acquire language by passively absorbing speech — they acquire it through **contingent, responsive conversation**, where their own communicative attempts are noticed and answered. When a caregiver follows a baby's gaze and names what the baby is looking at, expands a telegraphic phrase ("Dog!" → "Yes, a big brown dog!"), or asks a genuine question and waits for an answer, they are providing exactly the input that grows language. Television and recordings, no matter how rich the vocabulary, cannot do this — they cannot respond. Rich back-and-forth conversation, in everyday moments of play and routine, is the irreplaceable engine of early spoken language development.
+Being spoken **with** helps more than being spoken **at**. You can name what a child is looking at, stretch their words ('Dog.' 'Yes, a big brown dog.'), or ask a real question and wait. A TV or recording cannot answer. Children also learn some words from talk around them. In some communities adults rarely speak to babies directly, yet the babies come to understand many words. Everyday moments such as meals, walks and play are enough.

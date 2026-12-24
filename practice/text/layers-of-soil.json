@@ -1,0 +1,146 @@
+{
+ "title": "Layers of soil",
+ "intro": "Your child is learning that soil often lies in layers over solid rock, that not every place has every layer, and that soil forms very slowly.",
+ "errors": {
+  "mixes-top-and-subsoil": {
+   "means": "Both are soil, one above the other, so your child may mix them up.",
+   "next": "Ask, \"Where do the dead leaves fall? So where is the humus?\" (Humus is rotted plants and animals.)"
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way round, or started from the end.",
+   "next": "Ask, \"Which one is at the very start?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the start and the end but not the middle.",
+   "next": "Ask, \"Could this step happen if that one had not happened yet?\""
+  },
+  "takes-rock-for-soil": {
+   "means": "Your child may think soil goes down for ever.",
+   "next": "Ask, \"Could a worm get in there?\""
+  },
+  "thinks-color-comes-from-dirt-or-water": {
+   "means": "Your child may not know about humus, the rotted plants in soil.",
+   "next": "Rub a rotten leaf between your fingers. Ask, \"What color is it?\""
+  },
+  "thinks-soil-is-all-the-same": {
+   "means": "We mostly see only the top, so your child may think it is one stuff all the way down.",
+   "next": "Look at a photo of a road cut together."
+  },
+  "thinks-soil-is-made-fast": {
+   "means": "Your child may think of a bag from the shop.",
+   "next": "Say, \"A finger's width can take hundreds of years.\""
+  },
+  "thinks-soil-stays-where-it-was-made": {
+   "means": "The soil does come from the rock below in some places only.",
+   "next": "Ask, \"What does a flood leave behind?\""
+  }
+ },
+ "tasks": {
+  "from-the-top-down": {
+   "title": "From the top down",
+   "about": "This checks whether your child can put the layers, and the making of soil, in order."
+  },
+  "which-layer-is-it": {
+   "title": "Which layer is it",
+   "about": "This checks whether your child can say which layer a sign belongs to."
+  },
+  "what-the-ground-tells": {
+   "title": "What the ground tells",
+   "about": "This checks whether your child can give reasons about color, life, loss and time."
+  },
+  "find-real-layers": {
+   "title": "Find real layers",
+   "materials": "You need {where}. Also paper, a pencil and colored pencils.",
+   "setup": "{how}. Draw a tall narrow box for the slice of ground.",
+   "say": "\"Where does the color change? Draw the lines there.\" \"Where are roots? Stones? Animals? Mark them.\" Usual: {exp}. Write the names beside it: topsoil, subsoil, broken rock, bedrock. Leave out what is not there. Then ask, \"Which layer would you miss most if it washed away? Why?\"",
+   "watch": [
+    {
+     "see": "Draws lines where color or stones change.",
+     "means": "Your child looks like a soil scientist.",
+     "next": "Ask, \"What do you think comes below the end of your drawing?\""
+    },
+    {
+     "see": "Draws all four layers although two can be seen.",
+     "means": "Your child draws the book, not the ground.",
+     "next": "Say, \"Draw only what you see, and put a question mark below.\""
+    },
+    {
+     "see": "Sees no layers.",
+     "means": "The ground was ploughed, dug or built on, so the layers were mixed.",
+     "next": "Ask, \"Who may have mixed this?\""
+    },
+    {
+     "see": "Says it is just dirt.",
+     "means": "This is the usual word.",
+     "next": "Ask, \"What is the darkest bit made of?\" Smell it from a little way off."
+    }
+   ],
+   "safety": "Never climb on, dig into or stand under a steep bank, and never get into a hole: it can fall in. Dig small hand holes only. Before any deeper digging, have the pipes and cables marked (in the US call 811). Use no soil from beside old painted walls or busy roads (lead), or places cats and dogs use, and wash hands after. Stay away from water and cars. Cover cuts on hands.",
+   "values": {
+    "look from a safe distance, or take a photo and zoom in": "Look from a safe distance, or take a photo and zoom in",
+    "you cut a small hole, one hand deep, with a trowel; look at one side of it together, then put everything back": "You cut a small hole, one hand deep, with a trowel; look at one side of it together, then put everything back",
+    "choose two from different places and compare them": "Choose two from different places and compare them"
+   }
+  },
+  "mend-the-ground": {
+   "title": "Mend the ground",
+   "materials": "Paper and brown, orange, black and gray crayons or pencils.",
+   "setup": "You draw a slice of ground with a mistake in it: {wrong}.",
+   "say": "\"A friend drew this. What would a worm say about it? What would a tree say?\" Let your child mend it, or draw it again. Answer: {fix}. \"How do you know what is on top?\" (Dead leaves fall on the top and rot there.) Then ask, \"{q}\"",
+   "watch": [
+    {
+     "see": "Mends it and says why the dark layer is on top.",
+     "means": "Your child may know how the layers come about.",
+     "next": "Ask, \"What would the slice look like in a desert?\" (Hardly any dark layer: few plants, so little to rot.)"
+    },
+    {
+     "see": "Mends the order without a reason.",
+     "means": "Your child remembers a picture.",
+     "next": "Ask, \"Where do the leaves land?\""
+    },
+    {
+     "see": "Draws roots only in the top.",
+     "means": "This is mostly right.",
+     "next": "Say, \"Most are there, but some trees go down several yards.\""
+    },
+    {
+     "see": "Draws a layer of lava or fire at the bottom.",
+     "means": "Your child thinks of the inside of the Earth.",
+     "next": "Say, \"That is much, much deeper, and it is mostly solid rock there too.\""
+    }
+   ],
+   "safety": "Crayon bits are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "could you ever see rock at the top? (yes, where the soil has washed off or never formed)": "Could you ever see rock at the top? (Yes, where the soil has washed off or never formed.)",
+    "where could orange lie on top all the same? (on a building site, or where rain took the dark layer)": "Where could orange lie on top all the same? (On a building site, or where rain took the dark layer.)",
+    "where is soil really the same for a good way down? (in a ploughed field or a flower pot, where people mixed it)": "Where is soil really the same for a good way down? (In a ploughed field or a flower pot, where people mixed it.)"
+   }
+  }
+ },
+ "lines": {
+  "layers-down": "You dig in a wood where nobody has dug before. From the top down, put these in order. Tap them in order. Then tap the check mark.",
+  "layers-down.why": "Life and dead leaves are at the top. The deeper you go, the more it is like rock.",
+  "soil-is-born": "This is how soil forms on bare rock. Tap them in order. Then tap the check mark.",
+  "soil-is-born.why": "Rock crumbles, and small plants hold on. Their dead parts mix with the crumbs, and larger plants can follow.",
+  "soil-layer": "Think of the ground in a wood or meadow. Which layer is this? Tap one. Then tap the check mark.",
+  "soil-layer.top": "The top layer is darkest and fullest of life. Dead plants and animals rot there.",
+  "soil-layer.sub": "It lies under the dark layer and has little humus. Water has carried clay and minerals into it.",
+  "soil-layer.rock": "This is solid rock under all the loose layers. It is not soil.",
+  "soil-why.building": "What happened on the site? Tap one. Then tap the check mark.",
+  "soil-why.building.why": "Builders push the dark layer aside. What you see is the subsoil.",
+  "soil-why.dark": "What makes it dark? Tap one. Then tap the check mark.",
+  "soil-why.dark.why": "This dark stuff is called humus. It feeds the plants.",
+  "soil-why.dig": "What comes in the end? Tap one. Then tap the check mark.",
+  "soil-why.dig.why": "The loose layers are a thin skin on the rock. In places a finger deep, elsewhere deeper than a tall building is high.",
+  "soil-why.slope": "When will it be back by itself? Tap one. Then tap the check mark.",
+  "soil-why.slope.why": "It builds up far more slowly than grass grows. Plants on the field would have held it.",
+  "soil-why.river": "Where did the soil come from? Tap one. Then tap the check mark.",
+  "soil-why.river.why": "Floods leave mud. Wind and ice also carry material from far away.",
+  "soil-why.hilltop": "Are any layers missing here? Tap one. Then tap the check mark.",
+  "soil-why.hilltop.why": "Many places lack one layer or more. On steep, bare or young ground there is little soil.",
+  "soil-why.worms": "Why? Tap one. Then tap the check mark.",
+  "soil-why.worms.why": "Worms live on dead plants, and those are at the top. Some dig deep, but come up to eat.",
+  "soil-why.jar": "What is missing? Tap one. Then tap the check mark.",
+  "soil-why.jar.why": "The jar shows how layers lie, not how they form. That needs rotting, seeping water and much time."
+ }
+}

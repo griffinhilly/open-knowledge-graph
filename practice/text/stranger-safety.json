@@ -1,0 +1,193 @@
+{
+ "title": "Check first: staying safe",
+ "intro": "Your child is learning to check first: go nowhere with anybody, get into no car and change no plan before asking the grown-up who looks after them. Most harm to children comes from people they know, so the rules hold for everybody.",
+ "errors": {},
+ "tasks": {
+  "check-first": {
+   "title": "Check first",
+   "materials": "Nothing, or two toys.",
+   "setup": "Say, \"We have one rule for everybody, people we like too: check first. Before you go anywhere with anybody, ask me. Ask before you get into a car. Ask before you change our plan. If I am not there, ask whoever is looking after you. Only in danger you need not ask first: in a fire, or when somebody hurts you. Get away to where people are, then tell. If the one who looks after you is the one who hurts or scares you, tell somebody outside home.\"",
+   "say": "\"Let's play it. In our game, {who} says to you: '{offer}'\" Your child answers in their own words, for example, \"I have to check first,\" and comes to you. Say, \"Thank you for checking.\" Then decide aloud: {then} Ask, \"And if the one who asks says there is no time?\" Answer: \"Then most of all.\" Ask, \"Is it the same if it is somebody we know well?\" Answer: \"Yes, the same.\"",
+   "watch": [
+    {
+     "see": "Says it and comes to you.",
+     "means": "Your child has the rule.",
+     "next": "Try it another day, in the middle of something else."
+    },
+    {
+     "see": "Says, \"But I know them!\"",
+     "means": "Most people think the rule is about strangers.",
+     "next": "Say, \"Yes, and they may be nice. I still need to know where you are.\""
+    },
+    {
+     "see": "Goes along in the game.",
+     "means": "Your child wants the nice thing, or is being polite.",
+     "next": "Say, \"It sounds good, does it not? That is why we have a rule. Try again.\""
+    },
+    {
+     "see": "Is worried about people.",
+     "means": "Your child may think that danger is everywhere.",
+     "next": "Say, \"Most people are kind. The rule is just so that I know where you are.\""
+    },
+    {
+     "see": "Tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that.",
+     "means": "Your child needs you to stay calm, believe and act.",
+     "next": "Do these in this order. 1. Stay calm and keep your voice low. 2. Listen and let your child use their own words. Do not press for details or fill in gaps. 3. Say, \"I believe you. It is not your fault. Thank you for telling me.\" 4. Do not promise to keep it secret. Say, \"I will do all I can to keep you safe.\" 5. Keep your child away from the person who may have done it. 6. Report it at once. Call 911 if there is danger now. If not, report it to local or state child-protection services or police. For their number or advice, call Childhelp at 1-800-422-4453, day or night, or text GO to it. Childhelp gives advice but takes no reports. You do not need proof. 7. Write down your child's own words as soon as you can, away from your child. 8. Ask your child's doctor or a children's advocacy center for care, and get support for yourself."
+    }
+   ],
+   "safety": "Use a calm voice, take a few minutes and tell no frightening stories. Stop when your child wants. You are teaching; nothing here is a test. Keep to the rule yourself: ask before you take other people's children anywhere.",
+   "values": {
+    "yes, and I will come along": "\"Yes, and I will come along.\"",
+    "no, I will fetch you myself, thank him for the offer": "\"No, I will fetch you myself. Thank him for the offer.\"",
+    "no, nobody was sent, and you did just right": "\"No, nobody was sent, and you did just right.\"",
+    "not before I have called the club": "\"Not before I have called the club.\""
+   }
+  },
+  "how-a-trick-works": {
+   "title": "How a trick works",
+   "materials": "Nothing is needed.",
+   "setup": "Your child need not guess. Say, \"Some people use tricks to get a child to go with them or keep quiet. They can be somebody we know, and they can be very friendly.\"",
+   "say": "Tell one trick, no more. \"Here is a trick: {trick}.\" Say why it works: \"It works because {why}.\" Say what is true: \"The truth is this: {true}.\" Say, \"You do not have to find out whether it is a trick. {do}.\" Then say, \"If it ever happens, tell me or another grown-up you trust. Tell also if you went along, and also if it is somebody from home. Then tell somebody outside home. You need no proof. It is never your fault.\" Ask, \"What would you say to that person?\" Ask, \"Do you have a question?\"",
+   "watch": [
+    {
+     "see": "Says the rule in their own words.",
+     "means": "Your child has taken it in.",
+     "next": "Say, \"Just so. Another day we take another trick.\""
+    },
+    {
+     "see": "Says, \"I would see that at once.\"",
+     "means": "Your child feels strong.",
+     "next": "Say, \"Grown-ups fall for tricks too. That is why we have a rule.\""
+    },
+    {
+     "see": "Asks, \"What do they want?\"",
+     "means": "Your child wants to understand.",
+     "next": "Say, \"A few people want to hurt children or do things that are not allowed. It is my job to keep you safe, and the rule helps.\""
+    },
+    {
+     "see": "Has heard such words before.",
+     "means": "Your child may only remember a harmless thing, or may have something to tell.",
+     "next": "Ask calmly, \"Who said it? And then?\" Do not press. If there is harm, keep to the steps on this card for that."
+    },
+    {
+     "see": "Has already sent a photo, or somebody threatens to show one.",
+     "means": "Your child may be frightened and think that it is too late.",
+     "next": "Say, \"It is not your fault, and you are not in trouble with me.\" Pay nothing and send nothing more. Block the person, but do not erase the messages or the account. Do not copy the picture or send it on. Call the National Center for Missing & Exploited Children at 1-800-843-5678, day or night, or report at report.cybertip.org. The site takeitdown.ncmec.org helps to get nude or partly nude pictures of someone under 18 off many sites. It is free, no name is needed and the picture stays on your device. Stay close to your child tonight. If your child speaks of dying or of hurting themselves, do not leave them alone, and call or text 988, day or night. Call 911 if there is danger now."
+    },
+    {
+     "see": "Tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that.",
+     "means": "Your child needs you to stay calm, believe and act.",
+     "next": "Do these in this order. 1. Stay calm and keep your voice low. 2. Listen and let your child use their own words. Do not press for details or fill in gaps. 3. Say, \"I believe you. It is not your fault. Thank you for telling me.\" 4. Do not promise to keep it secret. Say, \"I will do all I can to keep you safe.\" 5. Keep your child away from the person who may have done it. 6. Report it at once. Call 911 if there is danger now. If not, report it to local or state child-protection services or police. For their number or advice, call Childhelp at 1-800-422-4453, day or night, or text GO to it. Childhelp gives advice but takes no reports. You do not need proof. 7. Write down your child's own words as soon as you can, away from your child. 8. Ask your child's doctor or a children's advocacy center for care, and get support for yourself."
+    }
+   ],
+   "safety": "Use a calm voice, take a few minutes and tell no frightening stories. Stop when your child wants. You are teaching; nothing here is a test.",
+   "values": {
+    "check first with me, every time": "Check first with me, every time",
+    "tell me or another grown-up you trust, every time": "Tell me or another grown-up you trust, every time"
+   }
+  },
+  "lost-and-found": {
+   "title": "Lost and found",
+   "materials": "A store or library where people work.",
+   "setup": "Before you go in, look together and ask, \"What do the workers wear?\" Say, \"If you cannot see me, stop. Stay in the building. Call my real name.\"",
+   "say": "Ask, \"Who could help you?\" Look for them together: somebody who works here, with a name tag, a police officer or a parent with children. Say, \"Tell them: I am lost, my name is ... Please call my grown-up.\" Say, \"You stay where people are. Do not go out to the car. Do not go off with anybody to look for me.\" Now practice for real: your child asks a worker, \"{question}\" Stay a few steps away. Then ask, \"How was it?\"",
+   "watch": [
+    {
+     "see": "Asks and gets an answer.",
+     "means": "Your child can talk to somebody new.",
+     "next": "Another time, let your child choose whom to ask."
+    },
+    {
+     "see": "Does not dare.",
+     "means": "Many children do not.",
+     "next": "Go together. Your child says only the first word, or shows a card with your number."
+    },
+    {
+     "see": "Says, \"I may not talk to strangers.\"",
+     "means": "Your child has heard the old rule.",
+     "next": "Say, \"You may, when I am here or when you need help. You just do not go away with anybody.\""
+    },
+    {
+     "see": "Knows neither your name nor your number.",
+     "means": "Your child has not needed them yet.",
+     "next": "Sing the number to a tune, or put a card in a pocket where it cannot be seen from outside."
+    },
+    {
+     "see": "Tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that.",
+     "means": "Your child needs you to stay calm, believe and act.",
+     "next": "Do these in this order. 1. Stay calm and keep your voice low. 2. Listen and let your child use their own words. Do not press for details or fill in gaps. 3. Say, \"I believe you. It is not your fault. Thank you for telling me.\" 4. Do not promise to keep it secret. Say, \"I will do all I can to keep you safe.\" 5. Keep your child away from the person who may have done it. 6. Report it at once. Call 911 if there is danger now. If not, report it to local or state child-protection services or police. For their number or advice, call Childhelp at 1-800-422-4453, day or night, or text GO to it. Childhelp gives advice but takes no reports. You do not need proof. 7. Write down your child's own words as soon as you can, away from your child. 8. Ask your child's doctor or a children's advocacy center for care, and get support for yourself."
+    }
+   ],
+   "safety": "Stay in sight. A very young or shy child only watches. Do not pretend that your child is lost, and do not hide from your child as a lesson."
+  },
+  "loud-and-away": {
+   "title": "Loud and away",
+   "materials": "A place where noise is fine, such as a yard, a field or a room with the windows shut.",
+   "setup": "Say, \"Most of the time we are polite. If somebody tries to take you away or will not let you go, you need not be.\"",
+   "say": "Practice one at a time, both of you together: {move} Then run to the place you agreed on and tell, \"Somebody tried to take me.\" Answer, \"Well done for telling me. I believe you.\" Say, \"People who hear you should help. The words 'You are not my mom, you are not my dad' tell them what is going on.\" Then say, \"Some people cannot shout or move when they are frightened. That is the body, not a fault. You can always tell afterward.\"",
+   "watch": [
+    {
+     "see": "Is loud and runs to you.",
+     "means": "Your child has it in voice and feet.",
+     "next": "Say, \"That was loud. Now we whisper.\""
+    },
+    {
+     "see": "Laughs or hardly makes a sound.",
+     "means": "It is odd to shout at nobody.",
+     "next": "Shout together, or shout at a tree."
+    },
+    {
+     "see": "Is frightened by it.",
+     "means": "The thought behind it is frightening.",
+     "next": "Stop. Say, \"This hardly ever happens, and it is my job to look after you.\""
+    },
+    {
+     "see": "Says, \"I could not do that.\"",
+     "means": "Your child is being honest.",
+     "next": "Say, \"Then you do what you can, and tell me. I will always believe you.\""
+    },
+    {
+     "see": "Tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that.",
+     "means": "Your child needs you to stay calm, believe and act.",
+     "next": "Do these in this order. 1. Stay calm and keep your voice low. 2. Listen and let your child use their own words. Do not press for details or fill in gaps. 3. Say, \"I believe you. It is not your fault. Thank you for telling me.\" 4. Do not promise to keep it secret. Say, \"I will do all I can to keep you safe.\" 5. Keep your child away from the person who may have done it. 6. Report it at once. Call 911 if there is danger now. If not, report it to local or state child-protection services or police. For their number or advice, call Childhelp at 1-800-422-4453, day or night, or text GO to it. Childhelp gives advice but takes no reports. You do not need proof. 7. Write down your child's own words as soon as you can, away from your child. 8. Ask your child's doctor or a children's advocacy center for care, and get support for yourself."
+    }
+   ],
+   "safety": "Nobody plays the bad person, and nobody grabs your child. Warn people nearby. Do not shout close to an ear. Use clear ground.",
+   "values": {
+    "shout: No! Leave me alone!": "shout, \"No! Leave me alone!\"",
+    "shout: You are not my mom! You are not my dad!": "shout, \"You are not my mom! You are not my dad!\"",
+    "pull your arm away from nothing, step back, and shout: Stop it!": "pull your arm away from nothing, step back and shout, \"Stop it!\"",
+    "drop your bag and run, shouting: Help!": "drop your bag and run, shouting, \"Help!\""
+   }
+  },
+  "who-may-fetch-you": {
+   "title": "Who may fetch you",
+   "materials": "Paper, a pencil and your phone.",
+   "setup": "Sit down together and plan for {when}. Write down the grown-ups who may fetch your child. Keep the list short.",
+   "say": "Your child says who feels right, and you decide. Say, \"With these you may go if I told you so. With anybody else you check first.\" Ask, \"What do you do if somebody who is not on the list says I sent them?\" Answer: do not go; go back in to the teacher or the grown-up in charge, and they call me. Ask, \"And if somebody on the list comes and I did not tell you?\" Answer: check first, too. Your child repeats it in their own words. Give the list to the school or club.",
+   "watch": [
+    {
+     "see": "Knows what to do in both cases.",
+     "means": "The plan is clear.",
+     "next": "Ask again in a month."
+    },
+    {
+     "see": "Does not want somebody on the list.",
+     "means": "There may be a reason, or none that can be said.",
+     "next": "Take that person off for now. Say, \"You can tell me why, whenever you like.\" If your child is also afraid of that person or avoids them, take it seriously. Do not leave your child alone with that person, and talk to your child's doctor."
+    },
+    {
+     "see": "Asks for a secret password.",
+     "means": "It is a well-known idea.",
+     "next": "That is fine if you like. The rule stays: check first. Words get told or forgotten."
+    },
+    {
+     "see": "Tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that.",
+     "means": "Your child needs you to stay calm, believe and act.",
+     "next": "Do these in this order. 1. Stay calm and keep your voice low. 2. Listen and let your child use their own words. Do not press for details or fill in gaps. 3. Say, \"I believe you. It is not your fault. Thank you for telling me.\" 4. Do not promise to keep it secret. Say, \"I will do all I can to keep you safe.\" 5. Keep your child away from the person who may have done it. 6. Report it at once. Call 911 if there is danger now. If not, report it to local or state child-protection services or police. For their number or advice, call Childhelp at 1-800-422-4453, day or night, or text GO to it. Childhelp gives advice but takes no reports. You do not need proof. 7. Write down your child's own words as soon as you can, away from your child. 8. Ask your child's doctor or a children's advocacy center for care, and get support for yourself."
+    }
+   ],
+   "safety": "Use a calm voice, take a few minutes and tell no frightening stories. Stop when your child wants. You are teaching; nothing here is a test. If a court has decided who may fetch your child, tell the school in writing."
+  }
+ }
+}

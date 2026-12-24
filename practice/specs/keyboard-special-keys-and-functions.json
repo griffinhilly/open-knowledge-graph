@@ -1,0 +1,468 @@
+{
+ "topic": "keyboard-special-keys-and-functions",
+ "understand": {
+  "three": "some keys are held, some are switched on, some are tapped",
+  "move": "Tab goes to the next box, arrows go one step, Home and End go to the ends of a line",
+  "esc": "Escape mostly closes or stops the thing in front; it does not undo and does not save",
+  "differ": "Mac: Command and Option; Chromebook: a Launcher or Search key; small keyboards leave some keys out"
+ },
+ "can": {
+  "job": {
+   "claim": "recognize",
+   "does": "names the key for a job"
+  },
+  "way": {
+   "claim": "recognize",
+   "does": "tells held, switched and tapped keys apart"
+  },
+  "nomouse": {
+   "claim": "produce",
+   "does": "fills in a page with no mouse"
+  },
+  "esc": {
+   "claim": "explain",
+   "does": "predicts what Escape does and says what it does not do"
+  },
+  "other": {
+   "claim": "transfer",
+   "does": "finds the same job on another keyboard"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close in place or job",
+   "suggests": "may mix up two neighbors",
+   "next": "try both on a practice line and compare"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this one yet",
+   "next": "find the key on your keyboard and try it on a practice page"
+  },
+  "takes-a-held-key-for-a-tapped-one": {
+   "looks": "thinks Ctrl, Shift and the like work alone",
+   "suggests": "may not have used them with another key",
+   "next": "press it alone and look: mostly nothing happens"
+  },
+  "takes-a-switch-for-another-key": {
+   "looks": "does not see that a lock key stays on",
+   "suggests": "the word Lock is easy to miss",
+   "next": "look for a small light while it is on"
+  }
+ },
+ "lines": {
+  "job": "which key does this, on a Windows keyboard?",
+  "job.tab": "tab goes to the next box",
+  "job.back": "backspace erases before the blinking line",
+  "job.del": "delete erases after the blinking line",
+  "job.esc": "esc closes",
+  "job.home": "home is the start of the line",
+  "job.end": "end is the end of the line",
+  "job.pagedown": "page down moves down a whole screen",
+  "job.left": "arrows only move, they erase nothing",
+  "job.enter": "enter begins a paragraph",
+  "job.shift": "shift is held",
+  "job.caps": "caps lock stays on",
+  "way": "how is this key mostly used?",
+  "way.hold": "you hold it down while you press another key",
+  "way.stay": "you press it once and it stays on until you press it again",
+  "way.tap": "you tap it alone and it does its job at once"
+ },
+ "tasks": [
+  {
+   "id": "which-key-does-it",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "matchUp",
+   "params": {
+    "ask": "job",
+    "pairs": [
+     {
+      "q": "Go to the next box in a form",
+      "a": "Tab",
+      "near": [
+       "Enter",
+       "Left arrow"
+      ],
+      "w": "tab"
+     },
+     {
+      "q": "Take away the letter before the blinking line",
+      "a": "Backspace",
+      "near": [
+       "Delete",
+       "Left arrow"
+      ],
+      "w": "back"
+     },
+     {
+      "q": "Take away the letter after the blinking line",
+      "a": "Delete",
+      "near": [
+       "Backspace",
+       "End"
+      ],
+      "w": "del"
+     },
+     {
+      "q": "Close an open menu without choosing",
+      "a": "Esc",
+      "near": [
+       "Enter",
+       "Delete"
+      ],
+      "w": "esc"
+     },
+     {
+      "q": "Jump to the start of the line",
+      "a": "Home",
+      "near": [
+       "End",
+       "Left arrow"
+      ],
+      "w": "home"
+     },
+     {
+      "q": "Jump to the end of the line",
+      "a": "End",
+      "near": [
+       "Home",
+       "Page Down"
+      ],
+      "w": "end"
+     },
+     {
+      "q": "Move down a whole screen at once",
+      "a": "Page Down",
+      "near": [
+       "End",
+       "Tab"
+      ],
+      "w": "pagedown"
+     },
+     {
+      "q": "Go back one letter and erase nothing",
+      "a": "Left arrow",
+      "near": [
+       "Backspace",
+       "Home"
+      ],
+      "w": "left"
+     },
+     {
+      "q": "Begin a new paragraph",
+      "a": "Enter",
+      "near": [
+       "Tab",
+       "Page Down"
+      ],
+      "w": "enter"
+     },
+     {
+      "q": "Hold it to type one capital letter",
+      "a": "Shift",
+      "near": [
+       "Caps Lock",
+       "Tab"
+      ],
+      "w": "shift"
+     },
+     {
+      "q": "Make all letters capital until you press it again",
+      "a": "Caps Lock",
+      "near": [
+       "Shift",
+       "Home"
+      ],
+      "w": "caps"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hold-switch-or-tap",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "way",
+    "groups": {
+     "hold": "hold it with another key",
+     "stay": "press once, it stays on",
+     "tap": "tap it alone"
+    },
+    "items": [
+     {
+      "t": "Shift",
+      "g": "hold",
+      "e": {
+       "tap": "takes-a-held-key-for-a-tapped-one"
+      }
+     },
+     {
+      "t": "Ctrl",
+      "g": "hold",
+      "e": {
+       "tap": "takes-a-held-key-for-a-tapped-one"
+      }
+     },
+     {
+      "t": "Command, on a Mac",
+      "g": "hold",
+      "e": {
+       "tap": "takes-a-held-key-for-a-tapped-one"
+      }
+     },
+     {
+      "t": "Option, on a Mac",
+      "g": "hold",
+      "e": {
+       "tap": "takes-a-held-key-for-a-tapped-one"
+      }
+     },
+     {
+      "t": "Alt",
+      "g": "hold",
+      "e": {
+       "tap": "takes-a-held-key-for-a-tapped-one"
+      }
+     },
+     {
+      "t": "Caps Lock",
+      "g": "stay",
+      "e": {
+       "tap": "takes-a-switch-for-another-key",
+       "hold": "takes-a-switch-for-another-key"
+      }
+     },
+     {
+      "t": "Num Lock",
+      "g": "stay",
+      "e": {
+       "tap": "takes-a-switch-for-another-key",
+       "hold": "takes-a-switch-for-another-key"
+      }
+     },
+     {
+      "t": "Scroll Lock",
+      "g": "stay",
+      "e": {
+       "tap": "takes-a-switch-for-another-key",
+       "hold": "takes-a-switch-for-another-key"
+      }
+     },
+     {
+      "t": "Tab",
+      "g": "tap"
+     },
+     {
+      "t": "Esc",
+      "g": "tap"
+     },
+     {
+      "t": "Backspace",
+      "g": "tap"
+     },
+     {
+      "t": "Enter",
+      "g": "tap"
+     },
+     {
+      "t": "Delete",
+      "g": "tap"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hands-off-the-mouse",
+   "can": "nomouse",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "task": "fill a table of two columns and three rows with colors and animals",
+      "keys": "Tab to the next box, Shift and Tab back; after the last box, Tab may add a new row"
+     },
+     {
+      "task": "type three lines, then put a word at the start of each and a period at the end of each",
+      "keys": "Up and Down arrows; Home and End; on a Mac Command with Left or Right arrow; on a Chromebook Launcher with Left or Right arrow"
+     },
+     {
+      "task": "type a sentence of ten words and take out the third and the seventh",
+      "keys": "arrows; with Ctrl they jump a word on Windows and a Chromebook, with Option on a Mac; then Backspace"
+     }
+    ]
+   },
+   "materials": "a computer | an empty practice page in a writing program",
+   "setup": "put the mouse out of reach, or cover the touchpad with paper",
+   "ask": "learner does this with keys alone: {task} | ask before each step: which key would do it? | help if stuck: {keys} | at the end ask: which key saved you the most way? when would the mouse have been better?",
+   "watch": [
+    {
+     "see": "tries a key and looks at what it did",
+     "means": "learns the keys by testing",
+     "next": "ask for a second way to do the same"
+    },
+    {
+     "see": "presses an arrow many times",
+     "means": "works",
+     "next": "ask: is there a key that jumps?"
+    },
+    {
+     "see": "presses Tab in plain text and gets a gap",
+     "means": "Tab does that in text, and moves on in tables and forms",
+     "next": "a good finding; Backspace takes it out"
+    },
+    {
+     "see": "wants the mouse back",
+     "means": "some things are really quicker with it",
+     "next": "that is a true answer; finish this one thing"
+    }
+   ],
+   "safety": "loose hand, straight wrist, elbow close to the body | stop and rest if a hand, wrist or arm hurts | made-up text only"
+  },
+  {
+   "id": "what-does-esc-do",
+   "can": "esc",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "open": "open a menu at the top of a program",
+      "after": "the menu closes and nothing was chosen"
+     },
+     {
+      "open": "open the window for printing",
+      "after": "it closes and nothing is printed"
+     },
+     {
+      "open": "show a film from a web page on the full screen",
+      "after": "the film goes back to its place on the page"
+     },
+     {
+      "open": "begin to rename a practice file and type two letters",
+      "after": "the old name comes back"
+     }
+    ]
+   },
+   "materials": "a computer | a practice file",
+   "setup": "do this first: {open} | then stop, hands off",
+   "ask": "ask: what will Esc do now? | press Esc once and look | answer: {after} | then type three words on a practice page and press Esc | ask: are they gone? why not? | answer: Esc closes or stops something; it does not undo and does not save",
+   "watch": [
+    {
+     "see": "says it closes the thing in front",
+     "means": "may have the rule",
+     "next": "find a place where Esc does nothing, a plain page for example"
+    },
+    {
+     "see": "expects Esc to undo",
+     "means": "may mix up stop and go back",
+     "next": "use Undo: Ctrl and Z, on a Mac Command and Z"
+    },
+    {
+     "see": "something else happens",
+     "means": "programs differ a little",
+     "next": "write it down; that is a finding too"
+    },
+    {
+     "see": "presses Esc many times",
+     "means": "feels safe, and mostly is",
+     "next": "ask: what did the first press do?"
+    }
+   ],
+   "safety": "no real forms: Esc in the middle of a form or a call can lose what you typed"
+  },
+  {
+   "id": "another-keyboard",
+   "can": "other",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "take away the letter after the blinking line",
+      "win": "Delete",
+      "mac": "Fn and Delete",
+      "chrome": "Alt and Backspace"
+     },
+     {
+      "job": "jump to the start of a line",
+      "win": "Home",
+      "mac": "Command and Left arrow",
+      "chrome": "Launcher or Search, and Left arrow"
+     },
+     {
+      "job": "go back one word",
+      "win": "Ctrl and Left arrow",
+      "mac": "Option and Left arrow",
+      "chrome": "Ctrl and Left arrow"
+     }
+    ]
+   },
+   "materials": "two different keyboards, or one and a picture of another in a book or an online shop",
+   "setup": "job: {job}",
+   "ask": "ask: which key does it on your keyboard? try it | then: how would you do it on the other one? look at which keys it has and which it lacks | answers: Windows: {win} | Mac: {mac} | Chromebook: {chrome} | ask: if you sat down at a strange keyboard, how would you find out?",
+   "watch": [
+    {
+     "see": "looks for the job, not for the same name",
+     "means": "may carry the idea over",
+     "next": "ask: which keys are the same everywhere?"
+    },
+    {
+     "see": "says: Delete on a Mac is broken",
+     "means": "on a Mac the key called Delete takes away what is before the line",
+     "next": "say: it does the work of Backspace"
+    },
+    {
+     "see": "says it cannot be done there",
+     "means": "the key may be missing, the job rarely is",
+     "next": "look in the help of the maker, or try the arrow keys"
+    },
+    {
+     "see": "names a way not listed",
+     "means": "there is often more than one",
+     "next": "try it"
+    }
+   ],
+   "safety": "on a machine that belongs to somebody else: ask first, use a practice page"
+  }
+ ],
+ "left_out": {
+  "copy, paste, save, undo": "keyboard-typing-and-shortcuts",
+  "F keys": "they differ between machines",
+  "Shift for signs": "using-a-keyboard"
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+  "https://support.apple.com/en-us/102650",
+  "https://support.google.com/chromebook/answer/183101",
+  "https://support.google.com/chrome/answer/157179"
+ ]
+}

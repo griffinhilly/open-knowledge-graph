@@ -1,0 +1,78 @@
+{
+ "topic": "rectangle-identification",
+ "understand": {
+  "four-square-corners": "rectangle = four straight sides and four square corners, closed",
+  "opposite-sides": "sides across from each other are the same length",
+  "any-way": "tall, wide, tilted, thin: all rectangles",
+  "square-too": "a square passes every rule for a rectangle, so it is a special one"
+ },
+ "can": {
+  "find": {"claim":"recognize","does":"finds every rectangle, turned ones too, among other shapes"},
+  "test": {"claim":"explain","does":"checks corners with a square corner and uses the result"},
+  "finish": {"claim":"produce","does":"completes a rectangle from a part"},
+  "change": {"claim":"explain","does":"says what stays the same as a rectangle gets shorter, up to a square"},
+  "spot": {"claim":"transfer","does":"finds tall ones and wide ones in real places"}
+ },
+ "errors": {
+  "missed-a-plain-one": {"looks":"leaves out an ordinary rectangle","suggests":"may have stopped early, or name not known yet","next":"name two together, then look again"},
+  "only-flat-ones": {"looks":"leaves out a tilted or standing one","suggests":"may expect rectangles to lie flat and wide","next":"turn a book slowly, ask what shape at each stop"},
+  "ignores-corners": {"looks":"picks a slanted four-sided shape","suggests":"may go by four sides, or long and thin","next":"hold the corner of a sheet of paper against each corner"},
+  "any-shape": {"looks":"picks a clearly different shape","suggests":"name not known yet, or picking everything","next":"two shapes only: one rectangle, one circle"}
+ },
+ "tasks": [
+  {"id":"find-easy","can":"find","mode":"CHECK","judge":"screen","medium":"screen","level":1,"gen":"findShapes","params":{"targets":["rectangle"],"no":["circle","triangle"],"count":5,"turnRate":0.3},"items":6},
+  {"id":"find-near-misses","can":"find","mode":"CHECK","judge":"screen","medium":"screen","level":3,"gen":"findShapes","params":{"targets":["rectangle"],"no":["slanted","diamond","triangle"],"turnRate":0.6},"items":6},
+  {"id":"corner-tester","can":"test","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard",
+   "params": {"slots": {}, "rows": [
+     {"shape": "a slanted four-sided shape", "fact": "It is not a rectangle: no corner fits the tester.", "one": "tests one corner that does not fit, and says it is not a rectangle", "one_means": "right | one corner that does not fit settles it", "one_next": "ask: what would all four corners do on a rectangle?"},
+     {"shape": "a very long thin rectangle", "fact": "It is a rectangle: all four corners fit, however thin it is.", "one": "tests one corner that fits, and stops", "one_means": "may think one is enough | all four must fit", "one_next": "number the corners together, test each"},
+     {"shape": "a rectangle with one end cut on a slant", "fact": "It is not a rectangle: two corners fit and two do not.", "one": "stops after one corner", "one_means": "a corner that does not fit settles it: not a rectangle | a corner that fits does not settle it", "one_next": "if the corner did fit: number the corners together, test the rest"},
+     {"shape": "a rectangle glued on crooked", "fact": "It is a rectangle: tilting it does not change its corners.", "one": "tests one corner that fits, and stops", "one_means": "may think one is enough | all four must fit", "one_next": "number the corners together, test each"}]},
+   "materials": "an index card or a sheet of printer paper as a corner tester | paper cut-outs, each glued to its own sheet: an ordinary rectangle, {shape}", "setup": "show how a corner of the tester fits a corner of the ordinary rectangle exactly | for the adult to know, not to read out: {fact}",
+   "ask": "show {shape} | ask: what do you think, rectangle or something else? | then: test every corner. What did you find out?",
+   "watch": [
+    {"see": "tests all four corners and uses the answer, even if it changes the first guess", "means": "may know that the corners decide", "next": "test a book, a tile, a leaf"},
+    {"see": "{one}", "means": "{one_means}", "next": "{one_next}"},
+    {"see": "tests, then keeps an answer that does not fit the test", "means": "look may count for more than corners", "next": "put the ordinary rectangle beside it, compare corner by corner"},
+    {"see": "cannot line up the tester", "means": "a hand skill, not a shape mistake", "next": "adult holds the tester, child says fits or does not fit"}],
+   "safety": "adult does the cutting | keep scissors out of reach"},
+  {"id":"finish-it","can":"finish","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard",
+   "params": {"slots":{},"rows":[{"start":"one straight side","missing":"three sides"},{"start":"two sides that meet in a square corner","missing":"two sides"},{"start":"three sides, with one end open","missing":"one side"}]},
+   "materials": "paper | crayon | or strips of tape on the floor", "setup": "adult starts a rectangle with tape or crayon: {start} | {missing} still to go",
+   "ask": "say: this is going to be a rectangle. Can you finish it? | then: how did you know where to stop?",
+   "watch": [
+    {"see":"sides across from each other come out about the same, corners roughly square | wobbly is fine","means":"has a clear picture of the whole shape","next":"start one that is tilted"},
+    {"see":"closes it with a slant, or makes a triangle","means":"may be thinking only of closing it","next":"look at a book cover, count its corners, try again"},
+    {"see":"leaves it open","means":"closing may not be noticed yet","next":"trace it with a finger: where does the finger fall out?"},
+    {"see":"makes a square","means":"also right | a square is a special rectangle","next":"make another that is longer"}],
+   "safety": "tape: pick up afterwards | crayon bits and marker caps: choking risk under 3 or if child mouths things"},
+  {"id":"fold-it-shorter","can":"change","mode":"DO","judge":"adult","medium":"adult","level":3,"gen":"adultCard",
+   "params": {"slots": {}, "rows": [
+     {"fold": "folds the bottom edge a little way up behind, so that the sheet looks a little shorter", "fact": "It is still a rectangle, with two long and two short sides.", "says": "says it is a square", "says_means": "close, but one way is still longer", "says_next": "lay a strip of paper along a short side, mark it, then try it on a long side; say: a rectangle, not a square"},
+     {"fold": "folds the bottom edge straight up behind until what shows is as tall as it is wide, a square", "fact": "It is a square, and a square is a special rectangle: four sides, four square corners.", "says": "says it is a square, not a rectangle", "says_means": "a fair answer at first | everyday talk keeps the two names apart", "says_next": "count sides and check corners against the rule together; say it has both names"},
+     {"fold": "folds the sheet in half behind, bottom edge to top edge, then in half the same way again, so that a short wide strip shows", "fact": "It is still a rectangle: now the other two sides are the long ones.", "says": "says it is not a rectangle any more", "says_means": "short and wide may not look like a rectangle to this child", "says_next": "count sides and check corners against the rule together"}]},
+   "materials": "one sheet of paper", "setup": "sheet stands tall in front of child | say the rule first: four straight sides and four square corners make a rectangle | adult {fold} | for the adult to know: {fact}",
+   "ask": "ask: what changed? what stayed the same? | then: what does our rule say about this shape? | unfold, let child do the folding",
+   "watch": [
+    {"see": "says it got shorter but still has four corners or sides", "means": "may be using the rule", "next": "fold it again, and again: what does our rule say now? | for the adult to know: with straight folds it is always a rectangle"},
+    {"see": "{says}", "means": "{says_means}", "next": "{says_next}"},
+    {"see": "names only what changed", "means": "sees the change first | normal", "next": "touch each corner before and after folding"},
+    {"see": "wants only to fold", "means": "noticing can come later", "next": "fold together, name the shape at each stop"}],
+   "safety": ""},
+  {"id":"tall-one-wide-one","can":"spot","mode":"DO","judge":"adult","medium":"adult","level":1,"gen":"adultCard",
+   "params": {"slots":{"place":["in the kitchen","in the bedroom","from the window","in a picture book"]}},
+   "materials": "none", "setup": "{place}",
+   "ask": "ask child to find a rectangle taller than it is wide {place} | then one wider than it is tall | for each: show me its corners",
+   "watch": [
+    {"see":"finds both and touches or points to four corners","means":"direction may not matter to this child","next":"find a very thin one, or one that is tilted"},
+    {"see":"finds only wide ones","means":"may expect rectangles to lie down","next":"stand a book up, lay it down: did its corners change?"},
+    {"see":"picks something with rounded or slanted corners","means":"may be going by general look | many real things are only nearly rectangles","next":"compare with a corner of a sheet of paper"},
+    {"see":"unsure which is tall or wide","means":"the words may be the hard part, not the shape","next":"show with arms: up and down, side to side"}],
+   "safety": "window: closed or guarded, adult beside child | no climbing to reach | kitchen: look and point only, away from the stove, hot things and knives"}
+ ],
+ "left_out": {
+  "yes/no: is this one?": "young children may lean to one answer whatever the question",
+  "marking a square wrong in a rectangle search": "a square is a rectangle | squares kept out of the screen task, taught in fold-it-shorter",
+  "building from sticks": "square-identification and triangle-identification use it"
+ }
+}

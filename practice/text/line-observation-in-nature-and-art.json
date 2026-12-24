@@ -1,0 +1,127 @@
+{
+ "title": "Looking for lines",
+ "intro": "Your child is learning that many lines we see were never drawn: they are edges, where two things or two colors meet, or things that stand in a row. Drawing from looking means drawing what is there, not what one knows. An artist chooses which lines to keep, and lines of any width, direction, length or bend are right.",
+ "errors": {
+  "thinks-lines-are-only-drawn": {
+   "means": "Your child may think that every line is made by a hand.",
+   "next": "Look at a table edge, then at a row of posts or buttons. Ask, \"Did somebody draw this line, or do we only see one?\""
+  },
+  "joins-the-dots-unseen": {
+   "means": "The eye joins things in a row by itself, so your child may not notice the gaps.",
+   "next": "Ask, \"Could you put a hand between them?\""
+  },
+  "overlooks-the-mark": {
+   "means": "Your child may be thinking of the thing, not of the mark on it.",
+   "next": "Ask, \"Did somebody put this there with a tool?\""
+  },
+  "sees-a-row-in-an-edge": {
+   "means": "Your child may not have asked yet whether there are gaps, or may be guessing.",
+   "next": "Ask, \"Could you count the pieces? Is there a gap anywhere?\""
+  }
+ },
+ "tasks": {
+  "where-does-the-line-come-from": {
+   "title": "Where is the line from?",
+   "about": "This checks whether your child can tell a drawn mark, an edge and a row of things apart."
+  },
+  "snail-on-the-edge": {
+   "title": "Snail on the edge",
+   "materials": "The thing to draw ({thing}), paper taped down, a pencil and a clock.",
+   "setup": "Set it up like this: {hold}. Your child sits so that the thing is in view and the paper is off to the side.",
+   "say": "\"A tiny snail crawls along the edge. Your eye goes with it, and your pencil goes just as fast. Do not look at the paper.\" Draw for about one minute, then look. It will be funny, and that is right. Then draw it once more, looking at both. Ask, \"What did you see this time that you had never noticed?\" The first drawing is for looking, not for keeping.",
+   "watch": [
+    {
+     "see": "Goes slowly and finds a small bump, fold or notch.",
+     "means": "Your child's eye is on the thing.",
+     "next": "Ask, \"Show me the place on the thing.\""
+    },
+    {
+     "see": "Is done in five seconds.",
+     "means": "Your child may be drawing what is known, not what is there.",
+     "next": "Start again with one small part only, such as one finger or the heel."
+    },
+    {
+     "see": "Laughs or is upset because it looks wrong.",
+     "means": "Everybody's does, done this way.",
+     "next": "Do one of the same thing yourself, side by side."
+    },
+    {
+     "see": "Keeps looking at the paper.",
+     "means": "It is a hard habit.",
+     "next": "Hold a sheet of paper over the drawing hand."
+    }
+   ],
+   "safety": "Put the pencil down when walking about. After handling a leaf, wash hands.",
+   "values": {
+    "your child's own other hand": "your child's own other hand",
+    "a leaf that has fallen, from a plant you know is safe": "a fallen leaf from a plant you know is safe",
+    "lay the hand flat or curled on the table": "lay the hand flat or curled on the table",
+    "stand it so that the handle shows; a plastic one is fine": "stand it so that the handle shows (a plastic one is fine)"
+   }
+  },
+  "six-boxes-of-lines": {
+   "title": "Six boxes of lines",
+   "materials": "A sheet folded into six boxes, on something hard, and a pencil.",
+   "setup": "Go or look {where}.",
+   "say": "\"Fill each box with a line you see, only the line, not the whole thing. The six should be as different as can be, and {rule}.\" Then ask, \"Which two are the most different? What is different about them: width, bend, direction or length?\" Cover the names and ask, \"Can I find out where each one comes from?\" If something of that sort cannot be found today, choose your own rule.",
+   "watch": [
+    {
+     "see": "Draws six very different lines.",
+     "means": "Your child is looking at how a line runs.",
+     "next": "Ask, \"Which one would you use for something fast?\" Any answer will do."
+    },
+    {
+     "see": "Draws whole trees and houses.",
+     "means": "Your child sees the thing before its lines.",
+     "next": "Ask, \"Which one edge of it do you like best?\" Draw only that one."
+    },
+    {
+     "see": "Makes all six nearly alike.",
+     "means": "Your child may be looking at only one thing.",
+     "next": "Say, \"Now one that is as unlike this as can be.\""
+    },
+    {
+     "see": "Says there are no lines here.",
+     "means": "Your child may be looking for drawn ones.",
+     "next": "Run a finger in the air along a roof, a shadow or a branch."
+    }
+   ],
+   "safety": "On streets your child holds a grown-up's hand, stays on the sidewalk and stops before drawing. Keep a window closed or guarded, with no climbing. Do not touch plants you do not know. Never look at the sun."
+  },
+  "only-five-lines": {
+   "title": "Only five lines",
+   "materials": "Things in the room ({things}), paper and a pencil.",
+   "setup": "Your child secretly chooses one of these and looks at it for a minute.",
+   "say": "\"Draw it with only five lines, straight or bent. Which five does somebody need?\" You guess which one it is. Then ask, \"Which line gave it away? Which one could we have left out?\" Cover one line and look again. Then you draw one for your child to guess.",
+   "watch": [
+    {
+     "see": "Leaves out much, and it can still be told.",
+     "means": "Your child is choosing the lines that count.",
+     "next": "Try with three lines."
+    },
+    {
+     "see": "Makes one line go on and on without lifting the pencil.",
+     "means": "It is a clever way round the rule.",
+     "next": "Count a new line at each sharp corner."
+    },
+    {
+     "see": "Draws it so that you cannot guess it.",
+     "means": "The telling part may be missing.",
+     "next": "Ask, \"What does only this thing have, and no other here?\""
+    },
+    {
+     "see": "Starts with small details.",
+     "means": "They are easy to see.",
+     "next": "Look with nearly shut eyes and ask, \"What is left?\""
+    }
+   ],
+   "safety": "Scissors stay closed on the table, only to look at."
+  }
+ },
+ "lines": {
+  "line-kinds": "Where does this line come from? Tap one. Then tap the check mark.",
+  "line-kinds.mark": "Somebody drew, painted or scratched it. It is a mark on something.",
+  "line-kinds.edge": "Nobody drew it. You see it where two things, or light and dark, meet.",
+  "line-kinds.row": "These are single things with gaps. Your eye joins them into a line."
+ }
+}

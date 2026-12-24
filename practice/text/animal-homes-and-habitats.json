@@ -1,0 +1,241 @@
+{
+ "title": "Animal homes and habitats",
+ "intro": "Your child is learning that a habitat is the whole place where an animal finds food, water, shelter and room, and a home is a shelter inside it. Many animals have no home of their own and rest where it is safe.",
+ "errors": {
+  "any-water": {
+   "means": "Your child may put all water animals together.",
+   "next": "Ask, \"Who comes out on land? Who never does?\""
+  },
+  "near-the-ground": {
+   "means": "Your child may take a snail and a worm as nearly the same.",
+   "next": "Use a blanket as the ground. Ask, \"Who creeps on top with a shell? Who digs below with none?\""
+  },
+  "other-place": {
+   "means": "It may be a guess, or the animal may be new.",
+   "next": "Look at a book about that place and see who is in it."
+  }
+ },
+ "tasks": {
+  "nest-that-holds": {
+   "title": "A nest that holds",
+   "materials": "A pair of rolled socks as the egg, and a tray. To build with: {stuff}.",
+   "setup": "Sit on the floor with the tray. Say, \"Birds do this with a beak and feet.\"",
+   "say": "Say, \"Build a nest. Keep the egg from rolling out.\" Add, \"Work {hand}.\" When it is done, put the egg in and tip the tray a little. Ask, \"Did it hold? What will you change?\" Your child mends it and tests again. If your child is stuck, a tip: {tip}. What helps is a ring with a dip in the middle, sides higher than the egg's middle, and ends tucked in.",
+   "watch": [
+    {
+     "see": "Changes one thing after the test, and tests again.",
+     "means": "Your child is finding out what a nest has to do.",
+     "next": "Ask, \"What would keep the eggs warm in it?\""
+    },
+    {
+     "see": "Makes a flat pile.",
+     "means": "Your child may not have thought of rolling yet.",
+     "next": "Tip the tray. Ask, \"Where did the egg go? What could stop it?\""
+    },
+    {
+     "see": "The nest falls apart.",
+     "means": "This is hard, for young birds too.",
+     "next": "Help with the ring and let your child do the inside."
+    },
+    {
+     "see": "Makes a house with a door or a bed.",
+     "means": "Your child is thinking of people's homes.",
+     "next": "Say, \"That is a home too. How do the chicks get fed?\""
+    },
+    {
+     "see": "Is cross.",
+     "means": "Fingers get tired.",
+     "next": "Use both hands, or build it together."
+    }
+   ],
+   "safety": "Use only plants you know are safe, no climbing plants, and nothing in the mouth. Check for ticks after handling grass and twigs, and wash hands. Never use or touch a real nest. Strips of cloth or paper never go around a neck, and are put away after. You do any cutting with scissors. Use thin twigs, shorter than your child's hand, and keep them away from faces and eyes.",
+   "values": {
+    "with only thumb and one finger of each hand, like a beak": "with just a thumb and one finger on each hand, like a beak"
+   }
+  },
+  "wrong-address": {
+   "title": "Wrong address",
+   "materials": "A pillow or a sheet of paper to be {place}. A toy or a scrap of paper to be {animal}.",
+   "setup": "Put the toy or scrap down on the pillow or paper. Say, \"Somebody got the address wrong!\"",
+   "say": "Say, \"Here is {animal}. The address says {place}.\" Ask, \"What is it looking for that is not here?\" Then, \"Where should we bring it? What will it find there?\" Carry it there. For you: it misses {miss}. A good place is {home}.",
+   "watch": [
+    {
+     "see": "Names food, water, shelter or room that is missing.",
+     "means": "Your child may see a habitat as a place that gives what an animal needs.",
+     "next": "Ask, \"Who would like {place}?\" Possible answers are {likes}."
+    },
+    {
+     "see": "Says it misses its house, or its mommy.",
+     "means": "Your child is thinking of what they would miss.",
+     "next": "Say, \"Maybe. And what about its next meal?\""
+    },
+    {
+     "see": "Says it does not belong there, with no reason.",
+     "means": "Your child has the right feeling for it.",
+     "next": "Offer two: \"Is it the food, or a place to hide?\""
+    },
+    {
+     "see": "Wants to bring food and water to it.",
+     "means": "That would work for a pet.",
+     "next": "Say, \"Who brings it every day? Where can it find that alone?\""
+    },
+    {
+     "see": "Asks to do this with a real animal.",
+     "means": "Your child is taking the game seriously.",
+     "next": "Say, \"Wild animals stay where they are. We only play this.\""
+    }
+   ],
+   "safety": "Use toys or paper only. Wild animals stay where they are.",
+   "values": {
+    "water: its skin dries out; insects to eat; plants to hide in": "water (its skin dries out), insects to eat and plants to hide in",
+    "damp soil: it dries out; dead leaves to eat; a place to dig in": "damp soil (it dries out), dead leaves to eat and a place to dig in",
+    "tree trunks: it looks for insects under the bark and makes its nest hole in wood": "tree trunks, because it looks for insects under the bark and makes its nest hole in wood",
+    "trees to climb and hide in, nuts and seeds, a hole or a leaf nest to sleep in": "trees to climb and hide in, nuts and seeds, and a hole or a leaf nest to sleep in",
+    "room to swim and dive, enough food, deep salty water": "room to swim and dive, enough food and deep salty water"
+   }
+  },
+  "where-does-it-sleep": {
+   "title": "Where does it sleep?",
+   "materials": "Cushions, chairs and a blanket.",
+   "setup": "Make it evening play. You are the night, so turn the light low, or leave it on if your child likes that better.",
+   "say": "Say, \"Night is coming, and you are {animal}.\" Ask, \"Where will you sleep? Make it, or show me.\" Then, \"Who made this place?\" For you: {sleep}. Who made it: {made}. Then ask, \"Does it have a home, or just good spots?\" For you: {home}.",
+   "watch": [
+    {
+     "see": "Chooses a hidden or safe spot and says why.",
+     "means": "Your child may see that resting needs shelter, with or without a house.",
+     "next": "Ask, \"Will you sleep in this same place tomorrow?\""
+    },
+    {
+     "see": "Builds a house with a bed.",
+     "means": "Your child is using what they know best.",
+     "next": "Say, \"Cozy!\" Then tell what the real one does: {sleep}."
+    },
+    {
+     "see": "Puts every bird in a nest for the night.",
+     "means": "Most books show that.",
+     "next": "Say, \"The nest is for eggs and chicks. Then it is empty.\""
+    },
+    {
+     "see": "Is sad for the animal with no home.",
+     "means": "It is a kind thought.",
+     "next": "Say, \"{cozy}. It knows good spots.\""
+    },
+    {
+     "see": "Talks about a person who has no home, or about their own moves.",
+     "means": "It is a real and serious thought.",
+     "next": "Leave the game, listen, and answer simply."
+    }
+   ],
+   "safety": "Put the blanket over chairs, never over a face or tight around anyone. No climbing on furniture.",
+   "values": {
+    "on the ground, among bushes or tall grass; no house, and not always the same spot": "it sleeps on the ground among bushes or tall grass, with no house, and not always in the same spot",
+    "nobody; it lies down and the grass gets flat": "nobody (it lies down and the grass gets flat)",
+    "on a branch, hidden among leaves; the nest was only for the eggs and chicks": "it sleeps on a branch, hidden among leaves, because the nest was only for the eggs and chicks",
+    "nobody; the tree grew it": "nobody (the tree grew it)",
+    "in a hole in a tree, or in a round nest of leaves high up": "it sleeps in a hole in a tree, or in a round nest of leaves high up",
+    "the squirrel made the leaf nest; the hole was there, often made by a woodpecker or by rot": "the squirrel made the leaf nest, and the hole was there already, often made by a woodpecker or by rot",
+    "in a small dip in long grass or under a bush; other kinds of rabbits dig burrows": "it sleeps in a small dip in long grass or under a bush (other kinds of rabbits dig burrows)",
+    "the rabbit pressed or scratched the dip": "the rabbit, which pressed or scratched the dip",
+    "in still water, near the bottom or between plants; it does not shut its eyes": "it rests in still water, near the bottom or between plants, and does not shut its eyes",
+    "good spots, no home": "it has good spots and no home",
+    "good spots; a nest only while there are eggs or chicks": "it has good spots, and a nest only while there are eggs or chicks",
+    "a home, often more than one": "it has a home, often more than one",
+    "good spots; it has a few dips it comes back to": "it has good spots, with a few dips it comes back to",
+    "its fur is its blanket": "Its fur is its blanket",
+    "its feathers are its blanket": "Its feathers are its blanket",
+    "its fur and its leaves keep it warm": "Its fur and leaves keep it warm",
+    "the water holds it up, and the plants hide it": "The water holds it up. Plants hide it"
+   }
+  },
+  "who-could-live-here": {
+   "title": "Who could live here?",
+   "materials": "Nothing is needed. Paper to draw on if your child likes.",
+   "setup": "Go outdoors, or look down from a closed window. Find {spot}. Stop a few big steps away.",
+   "say": "Ask, \"Who could live here, or come here?\" Then, \"What would it eat or drink? Where would it hide?\" Ask your child to point from where you are. If you see no nest, animal, bees or wasps, step closer with hands behind your backs. Look for signs together, such as a web, a chewed leaf, droppings or a small hole. Stand still and watch for two minutes. For you, who might come: {who}. The place gives {gives}.",
+   "watch": [
+    {
+     "see": "Names an animal and something this place gives it.",
+     "means": "Your child may see a habitat in an everyday place.",
+     "next": "Ask, \"What would make it better for that animal?\""
+    },
+    {
+     "see": "Says nobody lives here.",
+     "means": "Most of them hide, or come at night.",
+     "next": "Look for one sign, such as a web or a chewed leaf."
+    },
+    {
+     "see": "Names a lion or a dinosaur.",
+     "means": "It is fun.",
+     "next": "Say, \"What would a lion eat here? Who is small enough?\""
+    },
+    {
+     "see": "Wants to reach in, poke or take something.",
+     "means": "Those are curious hands.",
+     "next": "Say, \"This is somebody's place. We look with our eyes.\""
+    },
+    {
+     "see": "Finds a nest with eggs or chicks.",
+     "means": "That is lucky, and the parents need quiet.",
+     "next": "Step back at once and go on. Look from far away another day."
+    }
+   ],
+   "safety": "Never put hands or sticks into holes, nests or webs, or under stones, because of bites and stings. Keep far off from a nest, den or animal, and move away if it watches you or calls. Do not touch or feed wild and stray animals. Wash a bite or scratch at once with soap and running water for 15 minutes, and call a doctor straight away. Stay beside your child near any water. Hold hands near streets. After grass or bushes, check for ticks. Wash hands. Droppings are for looking only: never touch or step in them, since they can carry germs and worm eggs. If bees or wasps go in and out of a hole, walk away calmly. Never touch a bat, alive or dead, and after any touch call a doctor straight away, also with no bite to see. Do not dig or play in the soil beside an old painted wall (lead).",
+   "values": {
+    "a puddle, pond or ditch, from the edge": "a puddle, pond or ditch that you can watch from the edge",
+    "insects and spiders in the cracks, a squirrel or bird in the hole": "insects and spiders in the cracks, and a squirrel or bird in the hole",
+    "birds that come to drink, water insects; frogs in a pond": "birds that come to drink, water insects, and frogs in a pond"
+   }
+  },
+  "home-for-a-zib": {
+   "title": "A home for a zib",
+   "materials": "Paper and crayons, or cushions, boxes and big blocks.",
+   "setup": "Say, \"A zib is an animal nobody has seen yet.\" Then tell about this one: it {zib}.",
+   "say": "Ask, \"Where should it live? What does its home need?\" Then say, \"Now {how}.\" When it is done, ask, \"How does it get food? Where is it safe?\" For you, things that fit: {must}. How it looks is up to your child. Then your child makes up an animal, and you plan the home.",
+   "watch": [
+    {
+     "see": "Makes the place fit what this zib needs.",
+     "means": "Your child may be planning from needs, more than from a picture in a book.",
+     "next": "Change one thing: \"Now it cannot see. What do you change?\""
+    },
+    {
+     "see": "Makes a lovely house that ignores one need.",
+     "means": "Your child got lost in the making, or forgot one.",
+     "next": "Say that the zib comes home. Remind your child that it {zib}. Ask, \"Does it work?\""
+    },
+    {
+     "see": "Adds a television or a slide.",
+     "means": "That is the fun of it.",
+     "next": "Say, \"Nice! And where is dinner?\""
+    },
+    {
+     "see": "Wants the zib to be something else.",
+     "means": "Your child is inventing.",
+     "next": "Take your child's zib. Ask what it eats and what it fears."
+    }
+   ],
+   "safety": "Use paper and blocks too big to swallow. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. No climbing on boxes or furniture.",
+   "values": {
+    "as small as a mouse, cannot swim, eats leaves from high up, and is afraid of foxes": "is as small as a mouse, cannot swim, eats leaves from high up and is afraid of foxes",
+    "as big as a cow, always hot, eats water plants": "is as big as a cow, is always hot and eats water plants",
+    "soft with no shell, dries out in the sun, eats old leaves": "is soft with no shell, dries out in the sun and eats old leaves",
+    "a parent with six babies that cannot walk, and it catches fish": "is a parent with six babies that cannot walk, and it catches fish"
+   }
+  },
+  "who-lives-there": {
+   "title": "Who lives there?",
+   "about": "Your child picks the animal that lives in the place or has the home you hear about."
+  }
+ },
+ "lines": {
+  "only-sea": "Which one lives in the sea and never comes on land? Tap it.",
+  "only-sea.why": "A whale stays in the sea. Ducks and frogs come out on land.",
+  "digs-in-soil": "Which one digs its way through the soil? Tap it.",
+  "digs-in-soil.why": "An earthworm lives in the soil. A snail creeps along on top.",
+  "carries-shelter": "Which one carries its shelter on its back? Tap it.",
+  "carries-shelter.why": "A snail's shell grows on its body, and it pulls itself inside.",
+  "dry-desert": "Which one can live in a hot, dry desert? Tap it.",
+  "dry-desert.why": "A camel can go a long time without water.",
+  "builds-nest": "Which one builds a nest for its eggs? Tap it.",
+  "builds-nest.why": "Many birds build a nest and lay their eggs in it."
+ }
+}

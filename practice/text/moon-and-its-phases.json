@@ -1,0 +1,142 @@
+{
+ "title": "The moon and its shapes",
+ "intro": "Your child is learning that the moon makes no light of its own, that the sun lights half of it, and that we see more or less of that half as the moon goes around Earth.",
+ "errors": {
+  "thinks-it-makes-light": {
+   "means": "Your child may go by how bright it looks.",
+   "next": "Shine a flashlight at a spoon in a dim room, then switch it off. Ask, \"Does the spoon still shine?\""
+  },
+  "thinks-it-only-reflects": {
+   "means": "Your child may be thinking of the moon, or may have tapped too fast.",
+   "next": "Ask, \"Would it still shine in a completely dark place?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two names that belong together.",
+   "next": "Say both names and what is different about them. Then play again."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know this one yet, or may have tapped too fast.",
+   "next": "Read the clue again, and look the word up in the lesson together."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have started from the end, or read the task the other way.",
+   "next": "Ask, \"Which of these comes before the others? Put a finger on it.\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may not be sure of this part yet, or may have tapped too fast.",
+   "next": "Tell the whole line in your own words, then have your child place these three."
+  }
+ },
+ "tasks": {
+  "own-light-or-not": {
+   "title": "Own light or not",
+   "about": "This checks whether your child can tell things that make light from things that only send light on."
+  },
+  "name-the-moon": {
+   "title": "Name the moon",
+   "about": "This checks whether your child links what the lit part does and looks like to its name."
+  },
+  "moon-in-order": {
+   "title": "Moon shapes in order",
+   "about": "This checks whether your child knows the order in which the moon's shapes come."
+  },
+  "two-moons-apart": {
+   "title": "Draw the real moon",
+   "materials": "Paper and pencil.",
+   "setup": "Look up this week's moon rise and set times. Pick a day when it is up {when}. If cloudy, wait.",
+   "say": "Draw a circle, shade the dark part, mark the lit side. Ask, \"How will it look {later}, same time? Bigger or smaller lit part? Same place?\" Draw a guess, then look. The answer: {answer}. At the same time of day it stands farther east.",
+   "watch": [
+    {
+     "see": "The drawing shows the shape and the lit side.",
+     "means": "Your child is looking closely at the real thing.",
+     "next": "Ask, \"Is it waxing (growing) or waning (shrinking)? How do you know?\""
+    },
+    {
+     "see": "Draws the crescent from picture books.",
+     "means": "Your child may be drawing the idea, not what is up there.",
+     "next": "Ask, \"Look again. Where exactly does the light stop?\""
+    },
+    {
+     "see": "Draws it lit on the other side from a book.",
+     "means": "Your child may be right. Books mostly show the view from the north. In the south it is the other way around, and near the equator it can lie on its back.",
+     "next": "Ask, \"Where on Earth was that book made?\""
+    },
+    {
+     "see": "Cannot find the moon.",
+     "means": "It may be hidden, not yet risen, or near new moon.",
+     "next": "Look up the rise time, or try again in three days."
+    }
+   ],
+   "safety": "An adult goes along in the dark, and stay away from roads. In the day, stand in the shade of a building and look at the sky away from the sun. Never look at the sun, least of all through binoculars or a camera."
+  },
+  "make-a-moon": {
+   "title": "Make a moon",
+   "materials": "A lamp with a weak bulb and no shade, at head height, and a small pale ball that is not shiny, such as a table tennis ball on a stick or a ball of white paper.",
+   "setup": "Darken the room. The lamp is the sun, your child's head is Earth and the ball is the moon. Your child stands two big steps from the lamp, ball at arm's length and a bit above the head.",
+   "say": "\"Your eyes are the people on Earth. Turn slowly and watch the light on the ball. Can you make {phase}? Where is the lamp now?\" The answer: {answer}. Then ask, \"How much of the whole ball does the lamp light?\" Always half.",
+   "watch": [
+    {
+     "see": "Finds it, and says where the lamp is.",
+     "means": "Your child may link the shape to where the moon stands.",
+     "next": "Ask, \"Which way did you turn? Make the next one.\""
+    },
+    {
+     "see": "The ball goes dark when the lamp is behind your child's back.",
+     "means": "The head is in the way, which makes a lunar eclipse.",
+     "next": "Hold the ball higher than the head. Say that the real moon mostly passes above or below Earth's shadow."
+    },
+    {
+     "see": "Says the ball is changing.",
+     "means": "The look changes, but the lit half does not.",
+     "next": "Say, \"Come and look from where I stand. How much is lit?\""
+    },
+    {
+     "see": "Cannot see the edge of the light.",
+     "means": "There is too much light in the room, or the ball is shiny.",
+     "next": "Draw the curtains and use a dull ball."
+    }
+   ],
+   "safety": "A bare bulb is hot and bright, so do not touch it or stare at it. Keep the cord out of the way. Clear the floor and turn slowly, one turn at a time."
+  },
+  "mend-the-moon-idea": {
+   "title": "Mend a moon idea",
+   "materials": "The ball and lamp from the moon model, if you like.",
+   "setup": "Read the idea aloud as if a friend had said it.",
+   "say": "\"A friend says: {idea} Is your friend right? What would you show them?\" An answer: {answer}. Then ask, \"How could your friend check it?\" One way is to {check}.",
+   "watch": [
+    {
+     "see": "Explains that we see more or less of the lit half.",
+     "means": "Your child has the main idea.",
+     "next": "Ask, \"What would people on the moon see when they look at Earth?\" Earth has phases too."
+    },
+    {
+     "see": "Says it is wrong, and gives no reason.",
+     "means": "Your child may only know the right words.",
+     "next": "Ask, \"What would we see if your friend were right?\""
+    },
+    {
+     "see": "Agrees with the friend.",
+     "means": "It is a common idea, and many grown-ups hold one like it.",
+     "next": "Do the check together before you explain."
+    },
+    {
+     "see": "Says the moon goes around Earth, and stops there.",
+     "means": "That is half of the reason.",
+     "next": "Ask, \"And where is the light coming from?\""
+    }
+   ],
+   "safety": "Never look at the sun. Keep the flashlight and lamp out of eyes."
+  }
+ },
+ "lines": {
+  "own-light": "Does it make its own light, or only send light on? Tap one. Then tap the check mark.",
+  "own-light.own": "It makes its own light. So it can shine in a dark place.",
+  "own-light.sent": "It makes no light we can see. Other light bounces off it.",
+  "moon-names": "Which name fits the clue? Tap one. Then tap the check mark.",
+  "moon-names.why": "Phase names tell how much of the lit half we see. An eclipse is Earth's shadow.",
+  "from-new": "Start with the new moon. What comes next, and next? Tap them in order. Then tap the check mark.",
+  "from-new.why": "From new moon the lit part grows until full moon. Then it shrinks.",
+  "from-full": "Start with the full moon. What comes next, and next? Tap them in order. Then tap the check mark.",
+  "from-full.why": "From full moon the lit part shrinks until new moon. Then it grows."
+ }
+}

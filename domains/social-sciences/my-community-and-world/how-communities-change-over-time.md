@@ -21,63 +21,75 @@ status: draft
 # How Communities Change Over Time
 
 ## Core Idea
-Communities are always changing. New buildings go up and old ones come down. New people move in and others move away. Technology changes how people live and work. Over many years, a community can look very different from how it started. By learning about how communities change, we can understand our own neighborhoods better and help shape their future.
+Communities change through nature, through new machines and through decisions of people, and often several work together. The same change helps some and harms others. People come and go: by choice, for work, for safety, or because they are forced. Soldiers and settlers forced Native nations off much of their land. These nations live today, and Native people live in many communities. Places grow, shrink and grow again. People can speak up. They do not always win, and it still counts.
 
 ## How It's Best Learned
-Show then-and-now photographs of the school's neighborhood or town. Interview a grandparent or long-time community member about how things have changed. Create a timeline of a community showing key changes. Visit a local historical society or museum. Have children draw what they think their community might look like in the future and explain their predictions.
+1. Choose a place you can see: a street, a park or an empty lot. Stand beside your grown-up, away from the road.
+2. Draw it now. Then draw it as it may have been 100 and 1,000 years ago. Then draw it in 20 years, as you would like it.
+3. Mark what stays, what is new and what is gone.
+4. Ask of each change: was it nature, a new machine or a decision?
+5. Play a town meeting. A road, new homes or a market is planned. Speak for a nurse, a gardener, a shop owner and a child. Then find a plan that helps those who lose most.
+6. Find out with a grown-up who decides about this place and how one can write to them.
+
+Stuck? Ask: who is glad about it, and who has to go?
+
+Why your own family moved is yours to tell or not.
 
 ## Common Misconceptions
-- Children may think their community has always looked the way it does now.
-- Some children believe change is always bad (or always good), rather than understanding it can be both.
-- Children may not realize that people's choices and decisions drive community change.
+- You may think changes in a town just happen. (Most were decided by somebody. Ask who.)
+- You may think what helps drivers helps all. (The highway through Rondo in St. Paul took homes and shops from a Black neighborhood.)
+- You may think a place that shrinks is finished. (People came back to some old mining towns.)
+- You may think those who lost at a meeting did it for nothing. (A closed pool can be opened again when people keep asking.)
+- You may think only the newcomers have to get used to things. (Everybody does. Newcomers bring something and need something, as newcomers always have.)
+- You may think Native people moved away because they wanted to. (Soldiers and settlers drove many out. Native nations live today.)
 
 ## Questions
 
 ```yaml
-- question: "Why do communities change over time?"
+- question: "A flood took the bridge. The town voted for a new one of steel. What changed the town?"
   type: multiple-choice
-  options:
-    - "Communities never change"
-    - "Because new people, new technology, and new needs cause things to change"
-    - "Only because of natural disasters"
-    - "Because the government forces everyone to move"
+  options: ["only nature", "nature and people", "only people and their vote"]
   answer: 1
-  explanation: "Communities change because of many factors: new people move in with new ideas, technology creates new ways of living and working, and the needs of the community shift over time. A small town might grow into a city as more people arrive. New roads, schools, and stores are built to serve the growing population."
+  explanation: "The water took the old bridge. People decided on the new one."
 
 - question: "A community can look very different from how it looked 100 years ago."
   type: true-false
   answer: true
-  explanation: "Communities change a lot over time. A place that was farmland 100 years ago might now be a busy suburb. Old buildings get torn down and new ones are built. Roads, schools, and stores appear. Technology changes too — a town that had dirt roads and horses might now have paved highways and electric cars."
+  explanation: "A place with fields 100 years ago may have many streets and homes now. Other places have fewer people than before."
 
-- question: "Name two ways your community might be different from how it was 50 years ago."
+- question: "A street gets new trees and cafés, and the rent goes up. Who may be glad, and who may not?"
   type: short-answer
-  answer: "There might be more buildings and houses now because the population has grown. The technology is very different — people now use smartphones and computers instead of typewriters and rotary phones. There might also be new stores, schools, or parks that did not exist before."
-  explanation: "A good answer identifies specific ways that buildings, technology, population, or services might have changed. The key insight is that communities are always evolving."
+  answer: "Visitors and café owners are glad. People who can no longer pay the rent are not."
+  explanation: "A good answer names somebody on each side."
 
-- question: "What is one way people can help shape how their community changes in the future?"
+- question: "Kofi cannot get his wheelchair into the town hall. What is a good first step?"
   type: multiple-choice
-  options:
-    - "People have no say in how their community changes"
-    - "By attending community meetings, voting, and sharing ideas with local leaders"
-    - "By ignoring what happens in the community"
-    - "By moving away whenever something changes"
-  answer: 1
-  explanation: "People can help shape their community's future by getting involved. They can attend community meetings, vote for leaders who share their vision, write letters to local officials, and participate in planning discussions. Communities change based on the choices their members make."
+  options: ["wait until a new hall is built some day", "stay away from the hall", "write a letter and ask others to sign"]
+  answer: 2
+  explanation: "It does not always work at once. Many ramps began with somebody who asked."
 
 - question: "Change in a community is always bad."
   type: true-false
   answer: false
-  explanation: "Change can be good, bad, or a mix of both. A new park is a positive change. Losing a favorite neighborhood store might feel sad. A new highway might make travel easier but also make the area noisier. The key is for communities to work together to guide change in positive directions."
+  explanation: "A change can be good for some and bad for others. A new highway makes trips shorter, but it can take homes and make noise. Ask who gains and who loses."
 ```
 
 ## Explainer
 
-If you could travel back in time to where your home is now, you might not recognize the place. A hundred years ago, your neighborhood might have been farmland, forest, or a very different-looking town. The buildings, roads, and stores you see today were not always there. **Communities are always changing**, and they have been changing for as long as people have lived together.
+Look at two bars in a chart. In 1940 the town has twice as many people as in 1900. Why?
 
-Some changes happen because of **people**. When new families move into an area, the population grows. More people means more houses, schools, and stores need to be built. When people start new businesses, the community's economy changes. When immigrants arrive from other countries, they bring new foods, languages, and traditions that enrich the community's culture.
+Nature changes towns: floods, a river that moves, ten dry years, earthquakes, hurricanes, the sea taking a beach, lightning and forest fire.
 
-Other changes happen because of **technology**. Think about how different life was before cars, telephones, and the internet. A hundred years ago, people traveled by horse and buggy on dirt roads. Today, they drive cars on paved highways. Communication that once took days by mail now happens instantly by text message. Technology has completely changed how communities look, how people work, and how fast things move.
+New machines change them too. With electric lamps the lamplighter is not needed. With cell phones the phone booths go. Tractors take over farm work, refrigerators close the ice house, washing machines close the laundry on the corner and movies at home empty the theater. Cheap cars and electric trains change towns as well.
 
-Some changes are **planned** — like when a city decides to build a new park, school, or transit system. Other changes happen gradually, without anyone planning them — like a quiet rural area slowly becoming a busy suburb as more and more people move there. And some changes come from **nature** — floods, earthquakes, or droughts can reshape a community quickly.
+People decide things: a vote for a library, a new name for a park, a crosswalk after 900 people signed, a street without cars, new homes, a garden on an empty lot, a tax for a school.
 
-Change is not automatically good or bad — it depends on the change and how it affects the people who live there. The important thing is that **communities have a say** in how they change. People can attend meetings, vote, and speak up about what they want for their neighborhood. The communities that thrive are the ones where people actively participate in shaping their future rather than just watching it happen.
+Often these work together. A flood takes the bridge, and people decide whether to build a new one.
+
+Rondo was a Black neighborhood in St. Paul, Minnesota. Between 1956 and 1968 a highway was built through the middle. City officials chose the route through Rondo. People protested and got the highway built below street level, not raised on posts. It still cut Rondo in two, and many families lost homes and shops. Since 1983 they have met for a festival.
+
+In the 1830s soldiers forced Potawatomi people from much of their land. In 1838 armed men made more than 850 Potawatomi people walk from Indiana to Kansas. More than 40 died on the way, mostly elders and children. There are several Potawatomi nations today, and people still travel the route to remember.
+
+A street gets pretty, the rent goes up, and some who lived there cannot pay any more. Newcomers may open a bakery and start a soccer team, and the school needs more teachers.
+
+You can speak up. One person who uses a wheelchair writes a letter, three classes sign it and a ramp is built. Sometimes it takes years, and sometimes one loses.

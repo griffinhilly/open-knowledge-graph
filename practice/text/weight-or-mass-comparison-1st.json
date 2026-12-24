@@ -1,0 +1,175 @@
+{
+ "title": "Heavier and lighter",
+ "intro": "Your child is learning that one thing can be heavier than one thing and lighter than another, and that equal things on a balance can tell how heavy it is. A new shape does not change the weight if nothing is added or taken away.",
+ "errors": {},
+ "tasks": {
+  "one-in-the-middle": {
+   "title": "One in the middle",
+   "materials": "You need {x} and things from around the room.",
+   "setup": "Put {x} on the floor. Show which shelves are allowed.",
+   "say": "\"Find one thing that is heavier than this, and one that is lighter. Hold them to check.\" Lay the three in a row. Ask, \"So is the one in the middle heavy or light?\" Many things are right, for example heavier: {h}; lighter: {l}. It is heavier than one and lighter than the other. Both words fit, and it depends on what it is beside.",
+   "watch": [
+    {
+     "see": "Says that it depends, or: heavier than this one, lighter than that one.",
+     "means": "Your child may use the words for two things together.",
+     "next": "Take the lightest one and ask, \"Can you find something lighter still?\""
+    },
+    {
+     "see": "Says only heavy, or only light.",
+     "means": "Your child may think of how it feels in the hand. That is how people often talk.",
+     "next": "Ask, \"Next to this one, what is it? And next to that one?\""
+    },
+    {
+     "see": "Brings something bigger as the heavier one.",
+     "means": "Your child may go by size. That is sometimes right.",
+     "next": "Have your child hold both, one in each hand."
+    },
+    {
+     "see": "Brings two heavier things, or two lighter ones.",
+     "means": "Your child may have held them one after the other, or mixed up the words.",
+     "next": "Have your child hold it together with {x}, one in each hand."
+    }
+   ],
+   "safety": "Use nothing heavier than your child lifts easily. Sit on the floor, because dropped things hurt toes. No glass, knives, cleaning products or medicines. No pulling things down from high up. Small things are a choking risk for a child under 3 or one who mouths things."
+  },
+  "same-dough-new-shape": {
+   "title": "Same dough, new shape",
+   "materials": "A clothes hanger with a notch or clip at each end, two matching small paper or cloth bags with handles, a hook or rail it can swing from, and enough playdough for two balls as big as a small orange.",
+   "setup": "First check that the hanger is level with both bags empty. Make two balls of playdough, each about as big as a small orange, one in each bag. Take off or add pinches until the hanger is about level. Tap the hanger lightly each time, because the hook can stick.",
+   "say": "Your child takes one ball out and makes {s} of it, using all of the dough. Ask, \"What will the hanger do when we put it back? Why?\" Put it in and let go gently. It stays about level, because no dough came and none went. If one side sinks a little, look for bits on hands or table, or move the bag back to its place.",
+   "watch": [
+    {
+     "see": "Says that it stays level because it is the same dough.",
+     "means": "Your child may know that shape does not matter.",
+     "next": "Ask, \"What could we do to make that side go up?\" Taking off a big lump shows. A small pinch may not."
+    },
+    {
+     "see": "{odd}",
+     "means": "Your child may go by the look. This is very common.",
+     "next": "Try it. Then roll it back into a ball and try once more."
+    },
+    {
+     "see": "Says it stays level, but gives no reason.",
+     "means": "Your child may know it, or be guessing.",
+     "next": "Ask, \"How would you tell a friend who thinks it is wrong?\""
+    },
+    {
+     "see": "Wants to go on making shapes.",
+     "means": "That is what dough is for.",
+     "next": "Hang up each new shape and guess first."
+    }
+   ],
+   "safety": "Use playdough from a shop, or from a recipe that cooks the dough. Never use dough made with raw flour: it can carry germs, and hands go to mouths. It is not for eating. Many playdoughs contain wheat, so check for allergy. Keep it from pets, because it is salty. Small balls are a choking risk for a child under 3 or one who mouths things. You hang the hanger up, low and away from faces. The hanger hook is an eye risk. No cords or strings around necks. Use cloth or paper bags only, never plastic. You hold the hanger level while your child puts things in or takes them out, then let go slowly. Keep faces back: with one bag empty it tips steeply and one end shoots up.",
+   "values": {
+    "says the pancake is lighter now because it is thin, or heavier because it is wide": "Says the pancake is lighter now because it is thin, or heavier because it is wide.",
+    "says the snake is heavier now because it is long, or lighter because it is thin": "Says the snake is heavier now because it is long, or lighter because it is thin.",
+    "says five are heavier than one": "Says five are heavier than one."
+   }
+  },
+  "how-many-spoons-does-it-weigh": {
+   "title": "How many does it weigh",
+   "materials": "A clothes hanger with a notch or clip at each end, two matching paper or cloth bags with handles, big enough for ten small balls of socks, a hook or rail it can swing from, {x}, and about eight {u}.",
+   "setup": "First check that the hanger is level with both bags empty. Try out that there are enough things to balance {x}. If not, take something lighter. Then put {x} in one bag and leave the other empty.",
+   "say": "\"How many will it take until the hanger is level?\" Your child puts them in one at a time and counts. Stop when it is level, or when the other side just goes down. Say together that it weighs about as much as that many. Your own count is the answer, and about is good enough.",
+   "watch": [
+    {
+     "see": "Adds one at a time, and stops when it is level or just past it.",
+     "means": "Your child may see that equal things can be used to tell a weight.",
+     "next": "Ask, \"Which would need more of them, {x} or your shoe?\" Try it."
+    },
+    {
+     "see": "Drops in a handful.",
+     "means": "The count gets lost.",
+     "next": "Take them out and begin again: one, look, one, look."
+    },
+    {
+     "see": "Goes on after that side has gone down.",
+     "means": "Your child may want to use them all up.",
+     "next": "Ask, \"Which side is heavier now? How do you make it level?\""
+    },
+    {
+     "see": "Is sure that it must be exactly level.",
+     "means": "The weight often lies between two numbers.",
+     "next": "Say, \"More than five, less than six,\" or whatever yours is."
+    }
+   ],
+   "safety": "Use nothing heavier than your child lifts easily. Sit on the floor, because dropped things hurt toes. You hang the hanger up, low and away from faces. The hanger hook is an eye risk. No cords or strings around necks. Use cloth or paper bags only, never plastic. You hold the hanger level while your child puts things in or takes them out, then let go slowly. Keep faces back: with one bag empty it tips steeply and one end shoots up."
+  },
+  "two-fair-bags": {
+   "title": "Two fair bags",
+   "materials": "Two matching strong cloth bags, and {set}.",
+   "setup": "Mix everything up on the floor. Both bags start empty.",
+   "say": "\"Two people carry this home, and nobody should have more to carry. Can you put everything into the two bags so that they feel about the same?\" Then ask, \"How did you check?\" Many ways are right, and the number of things may differ.",
+   "watch": [
+    {
+     "see": "Lifts both, moves things over, and lifts again.",
+     "means": "Your child may use the feel to make the two sides alike.",
+     "next": "Add one more thing from the room and ask, \"How do you share now?\""
+    },
+    {
+     "see": "Puts three things in each bag and does not lift.",
+     "means": "Your child may share by number and not by weight.",
+     "next": "Say, \"Carry both for a moment. Who has more?\""
+    },
+    {
+     "see": "Puts one of each pair in each bag first.",
+     "means": "It is a clever start.",
+     "next": "Ask, \"And the two things that are left?\" If one of them is much heavier, something else has to move over too."
+    },
+    {
+     "see": "Says it is fair, but one bag feels heavier to you.",
+     "means": "Small differences are hard to feel, for you too.",
+     "next": "Swap hands and try again. About the same is enough."
+    }
+   ],
+   "safety": "Use nothing heavier than your child lifts easily. Sit on the floor, because dropped things hurt toes. Check that any cans have no sharp edges. Use cloth bags only, never plastic. No bag goes over a head. Wash fruit and potatoes before anyone eats them."
+  },
+  "what-the-seesaw-tells": {
+   "title": "What the seesaw tells",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw two seesaws with parcels, all the same size. One parcel has a circle on it, one a square, one a star. In the first drawing show {p}. In the second show {q}. First show with a hanger or your arms that the heavier side goes down.",
+   "say": "\"What does each drawing tell? Can you put the three parcels in order, heaviest first? Is there something the drawings do not tell?\" {ans}",
+   "watch": [
+    {
+     "see": "Reads both drawings, and tells the right order or what is still open.",
+     "means": "Your child may join two results.",
+     "next": "Have your child draw two seesaws for you to work out."
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "{oddn}"
+    },
+    {
+     "see": "Says that the parcel up high is the heaviest.",
+     "means": "Your child may read high as more.",
+     "next": "Have your child hold a full bag in one hand and an empty one in the other. Ask, \"Which arm gets pulled down?\""
+    },
+    {
+     "see": "Asks how heavy they are in real life.",
+     "means": "The drawings give no numbers.",
+     "next": "Say, \"We only know what the seesaws show.\""
+    }
+   ],
+   "values": {
+    "circle low, square high": "the circle low and the square high",
+    "square low, star high": "the square low and the star high",
+    "star low, circle high": "the star low and the circle high",
+    "circle low, star high": "the circle low and the star high",
+    "square and star level": "the square and the star level",
+    "circle, then square, then star; nothing is left open": "The order is circle, then square, then star. Nothing is left open.",
+    "star, then circle, then square; nothing is left open": "The order is star, then circle, then square. Nothing is left open.",
+    "circle is the heaviest; square and star were never compared, so nobody can tell which of the two is heavier": "The circle is the heaviest. The square and the star were never compared, so nobody can tell which of the two is heavier.",
+    "circle is the heaviest; square and star weigh the same": "The circle is the heaviest. The square and the star weigh the same.",
+    "says that the first and the last cannot be compared, since they were never together": "Says that the first and the last cannot be compared, since they were never together.",
+    "puts square and star in an order": "Puts the square and the star in an order.",
+    "careful | may not yet use the one in the middle": "Your child is being careful, and may not yet use the one in the middle.",
+    "may fill in what is not known": "Your child may fill in what is not known.",
+    "may expect that one is always heavier": "Your child may expect that one is always heavier.",
+    "play it with three real things, one clearly heavier than the next": "Play it with three real things, one clearly heavier than the next.",
+    "ask: which drawing shows those two? what would we have to do to find out?": "Ask, \"Which drawing shows those two? What would we have to do to find out?\"",
+    "point to the level seesaw: what does it tell about those two?": "Point to the level seesaw and ask, \"What does it tell about those two?\""
+   }
+  }
+ }
+}

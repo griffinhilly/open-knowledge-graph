@@ -1,0 +1,156 @@
+{
+ "title": "How things change",
+ "intro": "Your child is learning that some changes are quick and some slow, and that something often stays the same. A change can be good for some people and bad for others.",
+ "errors": {
+  "big-means-slow": {
+   "means": "Your child may be taking a big change for a slow one, because big things feel as if they need time.",
+   "next": "Ask, \"How long did it take from start to end?\""
+  },
+  "small-means-quick": {
+   "means": "Your child may be taking a small change for a quick one, since one hardly sees it.",
+   "next": "Ask, \"Could you see it change if you waited one day?\""
+  },
+  "always-better": {
+   "means": "Your child may think every change is a step forward, as new things are sold as better.",
+   "next": "Ask, \"Who lost something?\""
+  },
+  "always-worse": {
+   "means": "Your child may think change only takes away, and may feel sad about something lost.",
+   "next": "Ask, \"Who gained something?\""
+  },
+  "straight-line": {
+   "means": "Your child may think a change goes on in one direction for ever, because the first part of the story goes that way.",
+   "next": "Draw it together as a line with ups and downs."
+  },
+  "by-itself": {
+   "means": "Your child may think change simply happens, since nobody is named in the story.",
+   "next": "Ask, \"Who did something?\""
+  },
+  "wrong-group": {
+   "means": "Your child picked another group, with no clear pattern. The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "not-in-the-story": {
+   "means": "Your child picked something that the little story does not say. They may have read fast, or may be guessing.",
+   "next": "Read the story again together and put a finger on the words that show it."
+  },
+  "all-at-once": {
+   "means": "Your child may think a change reached everybody at the same time, since an invention sounds like a switch.",
+   "next": "Ask, \"Who got it first? Who had to wait?\""
+  }
+ },
+ "tasks": {
+  "quick-or-slow": {
+   "title": "Quick or slow?",
+   "about": "This checks whether your child can tell quick changes from slow ones."
+  },
+  "what-does-this-change-show": {
+   "title": "What does it show?",
+   "about": "This checks whether your child can say what a change shows, for whom it is good and what stayed."
+  },
+  "what-stayed": {
+   "title": "What stayed?",
+   "materials": "Paper, a pencil, and {thing}, if you have one.",
+   "setup": "The thing: {thing}.",
+   "say": "Say, \"Make three columns: changed, stayed, and for whom better or worse.\" Ask, \"How did it look when you were small, and when a person of 80 was small?\" Tell what you know. Then ask, \"What is it for? What do people still do with it? Who is glad of the change, and who is not? What will stay in 50 years? How could you check one of your answers?\" An old photo, an old catalog or somebody older may help.",
+   "watch": [
+    {
+     "see": "Finds the job that stayed.",
+     "means": "Your child sees below the surface.",
+     "next": "Ask, \"Is there anything whose job has changed too?\""
+    },
+    {
+     "see": "Fills only the first column.",
+     "means": "Change jumps to the eye.",
+     "next": "Ask, \"What would a person from 100 years ago still know about it?\""
+    },
+    {
+     "see": "Says the new one is always better.",
+     "means": "That sounds right at first.",
+     "next": "Ask, \"Which lasts longer? Which can you mend?\""
+    },
+    {
+     "see": "You do not know how it was.",
+     "means": "That happens.",
+     "next": "Write \"we need to ask\", and ask somebody this week."
+    }
+   ],
+   "safety": "Look and talk only. Handle nothing hot, sharp or plugged in."
+  },
+  "take-one-change-back": {
+   "title": "Take one change back",
+   "materials": "Paper and a pencil.",
+   "setup": "Say, \"Tomorrow we wake up, and all over the world there is no {gone}. Nobody is hurt. It is simply not there.\"",
+   "say": "Say, \"Tell me the day from morning to night. What is different? Write three things that are harder and three that may be nicer.\" For each ask, \"And what follows from that?\" Go on two steps. Ask, \"Who misses it most? Who hardly notices? Would you bring it back? All of it, or with one rule?\" There is no right answer. The reasons count.",
+   "watch": [
+    {
+     "see": "Goes two or three steps.",
+     "means": "Your child can see one thing lead to the next.",
+     "next": "Ask, \"And in ten years?\""
+    },
+    {
+     "see": "Finds only bad things.",
+     "means": "Your child is used to it.",
+     "next": "Ask, \"What was there more of before?\""
+    },
+    {
+     "see": "Gets worried about sick people.",
+     "means": "Your child thinks of others.",
+     "next": "Say, \"Good that we have it. This is only a game in our minds.\" Then take a lighter thing."
+    },
+    {
+     "see": "Says people would find another way.",
+     "means": "They always have.",
+     "next": "Ask, \"Which one? Try to draw it.\""
+    }
+   ],
+   "safety": "This is a thinking game. Nothing in the house is switched off.",
+   "values": {
+    "car": "car"
+   }
+  }
+ },
+ "lines": {
+  "speed": "How long does this change take? Tap one. Then tap the check mark.",
+  "speed.r1": "The tree grew for 200 years and fell in a minute.",
+  "speed.r2": "Building it took long, but on the day it opens, the way is changed.",
+  "speed.r3": "The ground can jump within a minute.",
+  "speed.r4": "It is a big change for them, done in a day.",
+  "speed.r5": "Sweden did it on one Sunday morning in 1967, at five o'clock.",
+  "speed.r6": "It can happen in hours.",
+  "speed.r7": "It is done in one night.",
+  "speed.r8": "It takes one ladder and one afternoon.",
+  "speed.r9": "The last bit goes on one mild day.",
+  "speed.r10": "It takes a second.",
+  "speed.r11": "It takes many thousands of years.",
+  "speed.r12": "Each foot rubs off next to nothing.",
+  "speed.r13": "Trees need many years.",
+  "speed.r14": "People come year after year.",
+  "speed.r15": "It took more than 100 years, in many small steps.",
+  "speed.r16": "A word fades over many years.",
+  "speed.r17": "It rubs off a tiny bit at a time.",
+  "speed.r18": "It took more than 100 years, from New Zealand in 1893 on. In many countries some women, such as Native or Black women, had to wait longer.",
+  "speed.r19": "Rust eats iron bit by bit.",
+  "speed.r20": "Moss creeps on by less than an inch a year.",
+  "chg.car": "What is a fair way to put it? Tap one. Then tap the check mark.",
+  "chg.car.why": "Quick help and lost play streets are both in the story.",
+  "chg.creek": "What does this show? Tap one. Then tap the check mark.",
+  "chg.creek.why": "Neighbors spoke up and a law was made. Then the creek could recover.",
+  "chg.people": "What happened to the town? Tap one. Then tap the check mark.",
+  "chg.people.why": "900 is close to 800, but there were 5,000 in between.",
+  "chg.words": "What does this show? Tap one. Then tap the check mark.",
+  "chg.words.why": "It took many years of work by Wampanoag people.",
+  "chg.shop": "Who gained and who lost? Tap one. Then tap the check mark.",
+  "chg.shop.why": "The same change means different things to different people.",
+  "chg.tag": "What does this show? Tap one. Then tap the check mark.",
+  "chg.tag.why": "The game stayed while much around it changed.",
+  "chg.bus": "What changed the rule? Tap one. Then tap the check mark.",
+  "chg.bus.why": "About a year of walking and a court case ended it in December 1956.",
+  "chg.letter": "What stayed the same? Tap one. Then tap the check mark.",
+  "chg.letter.why": "The means changed and the wish stayed.",
+  "chg.radio": "What does this show? Tap one. Then tap the check mark.",
+  "chg.radio.why": "Towns mostly got power long before farms did.",
+  "chg.wolf": "What is a fair way to put it? Tap one. Then tap the check mark.",
+  "chg.wolf.why": "This is Yellowstone. Hikers and ranchers want different things."
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "title": "Feeling grateful",
+ "intro": "Grateful means glad about something good that came to you, often through somebody. It is a feeling and not a duty, and it can sit beside sadness or disappointment.",
+ "errors": {
+  "could-be-to-anyone": {
+   "means": "The child may take big words for the best thanks.",
+   "next": "Ask, \"Could you send this note to somebody else?\""
+  },
+  "thanks-turns-into-asking": {
+   "means": "The child may have read only the first word.",
+   "next": "Ask, \"What does the last sentence want?\""
+  },
+  "talks-about-something-else": {
+   "means": "The child may like the chatty one.",
+   "next": "Ask, \"Does it say what the person did?\""
+  }
+ },
+ "tasks": {
+  "the-note-that-tells": {
+   "title": "The note that tells",
+   "about": "Checks whether the child can pick a thank-you note that says what was done and what it did."
+  },
+  "who-had-a-hand-in-it": {
+   "title": "Who had a hand in it?",
+   "materials": "Paper, a pencil and {thing}",
+   "setup": "Put {thing} in the middle of the page.",
+   "say": "\"Who had a hand in getting this to us? Draw or write them around it, as many as you can.\" Then go one step further back: \"Who helped those people?\" It could be: {who}. Ask, \"Which of them surprised you? Whose work would we notice first if it stopped?\" Nobody has to feel anything about it.",
+   "watch": [
+    {
+     "see": "Finds three steps or more.",
+     "means": "The child sees the work behind a thing.",
+     "next": "Choose one and find out how that work is done."
+    },
+    {
+     "see": "Stops at the store.",
+     "means": "The rest is out of sight.",
+     "next": "Ask, \"And how did it get into the store?\""
+    },
+    {
+     "see": "Asks if they were paid.",
+     "means": "That is a good question.",
+     "next": "Say, \"Most of them, yes. Not always well.\""
+    },
+    {
+     "see": "Is not interested in this thing.",
+     "means": "Another thing may be better.",
+     "next": "Let the child choose the thing."
+    }
+   ]
+  },
+  "glad-and-not-glad": {
+   "title": "Glad and not glad",
+   "materials": "Two cups or two sheets of paper",
+   "setup": "Say: {story}",
+   "say": "Ask, \"What might {who} be glad about? What might {who} not be glad about?\" Use one cup for each. It could be: {pair}. Then ask, \"What could {who} say that is kind and not a lie?\" One way: \"{say}\"",
+   "watch": [
+    {
+     "see": "Finds both sides.",
+     "means": "The child sees that two feelings can share one moment.",
+     "next": "Ask, \"Does one of them have to go?\""
+    },
+    {
+     "see": "Says {who} should be grateful.",
+     "means": "The child may have heard it said.",
+     "next": "Say, \"{who} may be. The other feeling is there too.\""
+    },
+    {
+     "see": "Says {who} should tell the giver it is bad.",
+     "means": "That is honest.",
+     "next": "Ask, \"How would you say it so that it does not hurt?\""
+    },
+    {
+     "see": "Says one should lie.",
+     "means": "Many people do, to be kind.",
+     "next": "Ask, \"What could you say that is true?\""
+    }
+   ]
+  },
+  "do-i-owe-you": {
+   "title": "Do I owe you?",
+   "materials": "Nothing",
+   "setup": "Say: {story}. Then {giver} says, \"{says}\"",
+   "say": "Ask, \"Does {who} have to?\" The answer is no: a present is given, not sold. Then ask, \"What could {who} say?\" One way: \"{say}\" Ask, \"When is it a fair trade?\" The answer: when both said so before and it is all right for both, such as a sticker for a sticker. Touch, secrets, copying homework or giving up friends are never a trade, also if you said yes.",
+   "watch": [
+    {
+     "see": "Sees that nobody agreed to it before.",
+     "means": "The child tells a present from a trade.",
+     "next": "Ask, \"What could {giver} have said in a fair way?\""
+    },
+    {
+     "see": "Says {who} must, because of the present.",
+     "means": "The child may have learned that taking means owing.",
+     "next": "Say, \"You can be glad and still say no.\""
+    },
+    {
+     "see": "Says to give the present back.",
+     "means": "That is one way out.",
+     "next": "Say, \"{who} may keep it. It was a present.\""
+    },
+    {
+     "see": "Says that someone does this to them.",
+     "means": "The child needs help with it.",
+     "next": "Listen. Say, \"You do not owe them. I will help.\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Say this too: \"If somebody gives you things and wants something that feels wrong, or says do not tell, tell a grown-up you trust. It is not your fault.\""
+  },
+  "one-good-thing": {
+   "title": "One good thing",
+   "materials": "Nothing",
+   "setup": "Choose a moment {when}, when it suits you both. Do not do it every day, and not after a complaint.",
+   "say": "You go first, with something small and true: \"{mine}.\" Then ask, \"Was there something for you? There need not be.\" On a bad day the child may say, \"Today was hard,\" and that is all.",
+   "watch": [
+    {
+     "see": "Names something.",
+     "means": "The child has noticed it.",
+     "next": "Ask what was nice about it, and no more than that."
+    },
+    {
+     "see": "Says \"Nothing.\"",
+     "means": "Some days are like that.",
+     "next": "Say, \"OK. Do you want to tell me about the day?\""
+    },
+    {
+     "see": "Says the same thing each time.",
+     "means": "It is really good, or a quick way out.",
+     "next": "That is fine. Skip a few days."
+    },
+    {
+     "see": "Has no fun in anything for two weeks or longer.",
+     "means": "This is more than a bad day.",
+     "next": "Talk to the child's doctor."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Never use this as an answer to \"I am sad.\" Keep no score, fill no list and give no prize.",
+   "values": {
+    "the sun was on my chair for ten minutes": "The sun was on my chair for ten minutes",
+    "someone held the door when my hands were full": "Someone held the door when my hands were full",
+    "the soup was just right": "The soup was just right"
+   }
+  }
+ },
+ "lines": {
+  "note.ladder": "Which note tells what was done and what it did for the writer? Tap one. Then tap the check mark.",
+  "note.ladder.why": "It names the ladder and what it did for Ana.",
+  "note.bike": "Which note tells what was done and what it did for the writer? Tap one. Then tap the check mark.",
+  "note.bike.why": "It names the repair and what it did.",
+  "note.book": "Which note tells what was done and what it did for the writer? Tap one. Then tap the check mark.",
+  "note.book.why": "It names the mailing, and that the book was read.",
+  "note.wait": "Which note tells what was done and what it did for the writer? Tap one. Then tap the check mark.",
+  "note.wait.why": "It names the waiting and what it was good for.",
+  "note.soup": "Which note tells what was done and what it did for the writer? Tap one. Then tap the check mark.",
+  "note.soup.why": "It names the soup and what it did for Mia.",
+  "note.coach": "Which note tells what was done and what it did for the writer? Tap one. Then tap the check mark.",
+  "note.coach.why": "It names how the coach did it and what came of it.",
+  "note.song": "Which note tells what was done and what it did for the writer? Tap one. Then tap the check mark.",
+  "note.song.why": "It names the song and what Nora can do now.",
+  "note.lost": "Which note tells what was done and what it did for the writer? Tap one. Then tap the check mark.",
+  "note.lost.why": "It names the hat that was kept, and what that did for Raj."
+ }
+}

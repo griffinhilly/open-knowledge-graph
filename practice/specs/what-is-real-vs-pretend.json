@@ -1,0 +1,604 @@
+{
+ "topic": "what-is-real-vs-pretend",
+ "understand": {
+  "kinds": "real things are not all of one kind: some you can hold, some happen, some you feel",
+  "two": "real has two meanings: it is there; and: it is the genuine thing. A toy car is really there and is no genuine car",
+  "agree": "some real things work only because people agree, such as money, borders and the rules of a game",
+  "hard": "some cases stay open, such as numbers: thinkers still disagree, and good reasons count more than an answer",
+  "belief": "families believe different things; this is not a game for sorting what somebody believes",
+  "tell": "somebody who has been hurt or scared tells, and does not have to prove that it was real"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "sorts real things, real happenings and made-up things"
+  },
+  "sense": {
+   "claim": "explain",
+   "does": "says in what way something is real"
+  },
+  "what": {
+   "claim": "explain",
+   "does": "answers: a real what?"
+  },
+  "agree": {
+   "claim": "transfer",
+   "does": "makes something that counts because people agree"
+  },
+  "hard": {
+   "claim": "explain",
+   "does": "gives a reason for and one against in a hard case"
+  }
+ },
+ "errors": {
+  "only-things-are-real": {
+   "looks": "takes something real for made up because nobody can hold it",
+   "suggests": "may think that real means touch",
+   "next": "ask: what does it do? how could somebody notice it or measure it?"
+  },
+  "story-taken-for-real": {
+   "looks": "takes something from a story for real",
+   "suggests": "may know it so well that it feels real",
+   "next": "ask: where could we go to meet it?"
+  },
+  "thing-or-happening": {
+   "looks": "mixes up things and happenings",
+   "suggests": "the line is not easy",
+   "next": "ask: could you put it in a box and find it there tomorrow?"
+  },
+  "mixes-up-genuine-and-there": {
+   "looks": "takes not genuine for not there, or a copy for the genuine thing",
+   "suggests": "the word real is used for both",
+   "next": "ask: a real what?"
+  },
+  "nothing-about-it-is-real": {
+   "looks": "says that nothing about it is real",
+   "suggests": "may give up on the whole because a part is made up",
+   "next": "ask: which part could you photograph?"
+  },
+  "agreed-means-not-real": {
+   "looks": "says that what people have agreed on is not real, or works for everybody everywhere",
+   "suggests": "may think that made by people means made up",
+   "next": "ask: what happens in the store if you hand it over?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "hold-it-or-not",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "kinds",
+    "groups": {
+     "thing": "a real thing you could touch",
+     "other": "real, but not a thing to hold",
+     "story": "only made up"
+    },
+    "items": [
+     {
+      "t": "a stone on the path",
+      "g": "thing",
+      "e": {
+       "other": "thing-or-happening",
+       "story": "nothing-about-it-is-real"
+      }
+     },
+     {
+      "t": "the paper of a comic book",
+      "g": "thing",
+      "e": {
+       "other": "thing-or-happening",
+       "story": "nothing-about-it-is-real"
+      }
+     },
+     {
+      "t": "a costume with dragon wings",
+      "g": "thing",
+      "e": {
+       "other": "thing-or-happening",
+       "story": "nothing-about-it-is-real"
+      }
+     },
+     {
+      "t": "an ice cube",
+      "g": "thing",
+      "e": {
+       "other": "thing-or-happening",
+       "story": "nothing-about-it-is-real"
+      }
+     },
+     {
+      "t": "a toy robot",
+      "g": "thing",
+      "e": {
+       "other": "thing-or-happening",
+       "story": "nothing-about-it-is-real"
+      }
+     },
+     {
+      "t": "the nose of a clown",
+      "g": "thing",
+      "e": {
+       "other": "thing-or-happening",
+       "story": "nothing-about-it-is-real"
+      }
+     },
+     {
+      "t": "a grain of sand",
+      "g": "thing",
+      "e": {
+       "other": "thing-or-happening",
+       "story": "nothing-about-it-is-real"
+      }
+     },
+     {
+      "t": "a rock on the Moon",
+      "g": "thing",
+      "e": {
+       "other": "thing-or-happening",
+       "story": "nothing-about-it-is-real"
+      }
+     },
+     {
+      "t": "being tired",
+      "g": "other",
+      "e": {
+       "thing": "thing-or-happening",
+       "story": "only-things-are-real"
+      }
+     },
+     {
+      "t": "the pull that makes a cup fall",
+      "g": "other",
+      "e": {
+       "thing": "thing-or-happening",
+       "story": "only-things-are-real"
+      }
+     },
+     {
+      "t": "a loud clap",
+      "g": "other",
+      "e": {
+       "thing": "thing-or-happening",
+       "story": "only-things-are-real"
+      }
+     },
+     {
+      "t": "a birthday",
+      "g": "other",
+      "e": {
+       "thing": "thing-or-happening",
+       "story": "only-things-are-real"
+      }
+     },
+     {
+      "t": "the smell of toast",
+      "g": "other",
+      "e": {
+       "thing": "thing-or-happening",
+       "story": "only-things-are-real"
+      }
+     },
+     {
+      "t": "the shade under a tree",
+      "g": "other",
+      "e": {
+       "thing": "thing-or-happening",
+       "story": "only-things-are-real"
+      }
+     },
+     {
+      "t": "joy about a letter",
+      "g": "other",
+      "e": {
+       "thing": "thing-or-happening",
+       "story": "only-things-are-real"
+      }
+     },
+     {
+      "t": "a race that was run yesterday",
+      "g": "other",
+      "e": {
+       "thing": "thing-or-happening",
+       "story": "only-things-are-real"
+      }
+     },
+     {
+      "t": "a dragon that breathes fire",
+      "g": "story",
+      "e": {
+       "thing": "story-taken-for-real",
+       "other": "story-taken-for-real"
+      }
+     },
+     {
+      "t": "a teapot that sings opera",
+      "g": "story",
+      "e": {
+       "thing": "story-taken-for-real",
+       "other": "story-taken-for-real"
+      }
+     },
+     {
+      "t": "a carpet that flies by magic",
+      "g": "story",
+      "e": {
+       "thing": "story-taken-for-real",
+       "other": "story-taken-for-real"
+      }
+     },
+     {
+      "t": "a city built by talking frogs",
+      "g": "story",
+      "e": {
+       "thing": "story-taken-for-real",
+       "other": "story-taken-for-real"
+      }
+     },
+     {
+      "t": "a hat that makes you invisible",
+      "g": "story",
+      "e": {
+       "thing": "story-taken-for-real",
+       "other": "story-taken-for-real"
+      }
+     },
+     {
+      "t": "a horse with a horn that heals",
+      "g": "story",
+      "e": {
+       "thing": "story-taken-for-real",
+       "other": "story-taken-for-real"
+      }
+     },
+     {
+      "t": "a boy who lives inside a peanut",
+      "g": "story",
+      "e": {
+       "thing": "story-taken-for-real",
+       "other": "story-taken-for-real"
+      }
+     },
+     {
+      "t": "a stone that grants three wishes",
+      "g": "story",
+      "e": {
+       "thing": "story-taken-for-real",
+       "other": "story-taken-for-real"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "real-in-what-way",
+   "can": "sense",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "sense",
+    "items": [
+     {
+      "id": "car",
+      "show": "A toy car stands on the shelf.",
+      "a": "It is a real toy, but it is not a real car.",
+      "no": {
+       "It is not there at all.": "mixes-up-genuine-and-there",
+       "It is a real car, only very small.": "mixes-up-genuine-and-there"
+      }
+     },
+     {
+      "id": "rose",
+      "show": "A silk rose stands in a vase.",
+      "a": "One can touch it, but it never grew.",
+      "no": {
+       "It is only in our minds.": "mixes-up-genuine-and-there",
+       "It is a real rose that needs no water.": "mixes-up-genuine-and-there"
+      }
+     },
+     {
+      "id": "actor",
+      "show": "In a play a king cries. The actor is a baker named Paul.",
+      "a": "Paul and the sounds he makes",
+      "no": {
+       "the king, since we can see him": "story-taken-for-real",
+       "nothing at all": "nothing-about-it-is-real"
+      }
+     },
+     {
+      "id": "money",
+      "show": "A bill of paper buys a loaf of bread.",
+      "a": "People have agreed to take it.",
+      "no": {
+       "The paper itself is worth that much.": "agreed-means-not-real",
+       "It does not work, paper is only paper.": "agreed-means-not-real"
+      }
+     },
+     {
+      "id": "game",
+      "show": "Ana pays with play money in a real store.",
+      "a": "The store does not take it.",
+      "no": {
+       "It works, since both are paper.": "agreed-means-not-real",
+       "The play money vanishes.": "nothing-about-it-is-real"
+      }
+     },
+     {
+      "id": "rule",
+      "show": "In chess a bishop moves only on a slant. Somebody made that rule up.",
+      "a": "In a game of chess the rule counts for both players.",
+      "no": {
+       "Nobody needs to keep it.": "agreed-means-not-real",
+       "It would count with no people at all.": "agreed-means-not-real"
+      }
+     },
+     {
+      "id": "dream",
+      "show": "Ben dreams that he falls. He wakes up, and his heart is pounding.",
+      "a": "the pounding and the dreaming",
+      "no": {
+       "the fall": "story-taken-for-real",
+       "nothing at all": "nothing-about-it-is-real"
+      }
+     },
+     {
+      "id": "story",
+      "show": "Lea cares about the girl in her book. The girl never lived.",
+      "a": "Lea’s caring is real.",
+      "no": {
+       "The girl must be real.": "story-taken-for-real",
+       "Lea only pretends to care.": "nothing-about-it-is-real"
+      }
+     },
+     {
+      "id": "wind",
+      "show": "Nobody can see the wind. The flag is flapping.",
+      "a": "We know the wind by what it does.",
+      "no": {
+       "It is made up, since nobody sees it.": "only-things-are-real",
+       "Only the flag is real.": "only-things-are-real"
+      }
+     },
+     {
+      "id": "photo",
+      "show": "A photo of Grandpa lies on the table. Grandpa lives far away.",
+      "a": "a real photo",
+      "no": {
+       "the real Grandpa, only flat": "mixes-up-genuine-and-there",
+       "nothing real, only a picture": "nothing-about-it-is-real"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-real-what",
+   "can": "what",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "a toy animal",
+      "y": "a real toy, real plastic or cloth",
+      "n": "a real animal: it does not eat or grow"
+     },
+     {
+      "m": "a drawing of an apple",
+      "y": "a real drawing, real paper and pencil marks",
+      "n": "a real apple: you cannot eat it"
+     },
+     {
+      "m": "a mirror on the wall and your face in it",
+      "y": "a real mirror and real light that comes back to you",
+      "n": "a second face behind the wall"
+     },
+     {
+      "m": "a coin or a bill and a piece of play money",
+      "y": "both real pieces of metal or paper",
+      "n": "both money: only one buys something in a store"
+     }
+    ]
+   },
+   "materials": "{m}",
+   "setup": "look at it together",
+   "ask": "ask: is it real? | whatever the answer is, ask back: a real what? | how could you show it to somebody who does not believe you? | it is: {y} | it is not: {n} | then your child finds the next thing in the room to ask about",
+   "watch": [
+    {
+     "see": "says: it is a real this, but no real that",
+     "means": "may see that real needs a second word",
+     "next": "ask: is there something that is not a real anything?"
+    },
+    {
+     "see": "says only yes or only no",
+     "means": "may have one of the two meanings in mind",
+     "next": "ask: a real what?"
+    },
+    {
+     "see": "finds a test: touch it, use it, look behind it",
+     "means": "may see how one finds out",
+     "next": "ask: which test works for wind, or for a sound?"
+    },
+    {
+     "see": "makes jokes with it",
+     "means": "a good sign",
+     "next": "join in: then ask which joke was nearly true"
+    },
+    {
+     "see": "is afraid of something made up, such as a monster at night",
+     "means": "the fear is real, also when the monster is not",
+     "next": "do not laugh and do not argue | say: you are scared, and I am here | ask: what would help you now? | ask gently whether something happened that frightened them; if someone may have hurt or scared child: believe child, and get help"
+    }
+   ],
+   "safety": "coins and small toys: choking risk for a child under 3 or one who mouths things | a mirror stays on the wall"
+  },
+  {
+   "id": "make-something-count",
+   "can": "agree",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a paper ticket",
+      "d": "choosing the music once"
+     },
+     {
+      "t": "a button in a jar",
+      "d": "ten more minutes of reading aloud"
+     },
+     {
+      "t": "a line of tape on the floor",
+      "d": "the shore: nobody steps into the water in this game"
+     },
+     {
+      "t": "a new word that you invent",
+      "d": "something that has no name yet, such as the last bit of toothpaste"
+     }
+    ]
+   },
+   "materials": "{t}, or what you need to make it | paper for the rule",
+   "setup": "say: today we make something that counts only because we agree",
+   "ask": "agree what it stands for: {t} means {d}, or something of your own | write the rule down | use it until evening | then ask: did it work? would it work in the house next door? what would make it stop? | is it real, then? what do you both think?",
+   "watch": [
+    {
+     "see": "sees that it works as long as everybody keeps to it",
+     "means": "may see how money and rules can be real",
+     "next": "ask: what else works like that? a red light, a border, a name"
+    },
+    {
+     "see": "says that it is not real, since you made it up",
+     "means": "a serious view",
+     "next": "ask: and yet something happened because of it; what was that?"
+    },
+    {
+     "see": "tries to make more tickets",
+     "means": "a clever test of the rule",
+     "next": "ask: what would then happen to what a ticket is worth?"
+    },
+    {
+     "see": "forgets it",
+     "means": "then it did not count for long, and that is an answer too",
+     "next": "ask: what helps people to remember what they have agreed on?"
+    }
+   ],
+   "safety": "buttons: choking risk for a child under 3 or one who mouths things | tape flat on the floor, away from stairs, so that nobody trips"
+  },
+  {
+   "id": "hard-to-decide",
+   "can": "hard",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "the number 7",
+      "f": "7 apples are more than 6 apples, whoever counts them",
+      "g": "nobody has ever bumped into a 7; one meets only seven things"
+     },
+     {
+      "x": "a hole in a sock",
+      "f": "your toe goes through it, and you can measure it",
+      "g": "it is only a place where there is no sock"
+     },
+     {
+      "x": "yesterday",
+      "f": "it happened, and it left traces",
+      "g": "one cannot go there, and it is over"
+     },
+     {
+      "x": "the middle of a circle",
+      "f": "one can find it and put a pin there",
+      "g": "it has no size; nobody can cut it out"
+     },
+     {
+      "x": "a tune that nobody is singing right now",
+      "f": "everybody who knows it can start it at any time",
+      "g": "at this moment there is not one sound of it anywhere"
+     }
+    ]
+   },
+   "materials": "nothing",
+   "setup": "say: here is one that thinkers do not agree on: is it real? {x}",
+   "ask": "one of you finds a reason for real, the other one for not real | then swap sides | one for: {f} | one against: {g} | ask: which one do you find stronger today? what would you have to say real means? | there is no last word here",
+   "watch": [
+    {
+     "see": "says what real should mean, and then decides",
+     "means": "just what thinkers do",
+     "next": "try the same meaning on something else: does it still work?"
+    },
+    {
+     "see": "wants to know the right answer",
+     "means": "most questions have one; this one is still open",
+     "next": "say: people have asked this for a very long time; which reason is the best so far?"
+    },
+    {
+     "see": "brings up something that your family or others believe in",
+     "means": "may be a serious question",
+     "next": "listen; you may say what you believe, and that others believe otherwise; nobody has to settle it now; do not sort it into real and pretend as a game"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "thing and picture, plan, memory": "imagination-vs-reality",
+  "tales for small children": "real-vs-make-believe"
+ },
+ "sources": [
+  "https://cdn.vanderbilt.edu/vu-my/wp-content/uploads/sites/2066/2019/04/14134252/Lane-Shafto-Invisible-Entities-2017.pdf",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4414257 (summary only)"
+ ],
+ "lines": {
+  "kinds": "What is this?",
+  "kinds.thing": "it takes up room, and one could touch it, now or with the right tools",
+  "kinds.other": "it happens, or one can see, hear, smell, feel or measure it, and still one cannot put it in a box",
+  "kinds.story": "it lives in tales and pictures; nobody can go and meet it",
+  "sense.car": "What is true?",
+  "sense.car.why": "it is there, and it is a genuine toy; nobody can drive to work in it",
+  "sense.rose": "What is true?",
+  "sense.rose.why": "the silk is there; it is no genuine rose",
+  "sense.actor": "What is real here?",
+  "sense.actor.why": "Paul is there and one hears him; the king is a part he plays",
+  "sense.money": "Why does that work?",
+  "sense.money.why": "the paper is cheap; it counts because everybody there accepts it",
+  "sense.game": "What happens?",
+  "sense.game.why": "nobody has agreed that play money counts there",
+  "sense.rule": "What is true?",
+  "sense.rule.why": "made by people is not the same as made up in a tale: the players keep to it",
+  "sense.dream": "What is real here?",
+  "sense.dream.why": "he did dream, and his heart does pound; there was no fall",
+  "sense.story": "What is true?",
+  "sense.story.why": "a made-up person can bring up a real feeling",
+  "sense.wind": "What is true?",
+  "sense.wind.why": "many real things are known by what they do",
+  "sense.photo": "What is on the table?",
+  "sense.photo.why": "the photo is there; Grandpa is where he lives"
+ }
+}

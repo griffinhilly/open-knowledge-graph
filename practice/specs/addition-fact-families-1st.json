@@ -1,0 +1,337 @@
+{
+ "topic": "addition-fact-families-1st",
+ "understand": {
+  "belong": "three numbers make a family only when two of them put together make the third",
+  "four": "two different parts and their whole give two adding facts and two take-away facts",
+  "one": "any number missing from a fact can be found from the other two"
+ },
+ "can": {
+  "find": {
+   "claim": "recognize",
+   "does": "finds the three numbers that make a family among five"
+  },
+  "complete": {
+   "claim": "produce",
+   "does": "finds a third number for two given ones, and then another one"
+  },
+  "gap": {
+   "claim": "transfer",
+   "does": "finds the missing number in a spoken fact, wherever it is missing"
+  },
+  "sums": {
+   "claim": "recognize",
+   "does": "picks the number that fits a sum with a total from 11 to 20"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "answer one too many or one too few",
+   "suggests": "may have counted the first number itself, lost one, or counted one twice",
+   "next": "same sum with blocks: say the first number, then count on from the next one"
+  },
+  "repeats-a-number": {
+   "looks": "picks a number that is already in the sum",
+   "suggests": "may take a number that was heard for the answer, or not know yet what is asked",
+   "next": "lay out the blocks and ask: which ones are we looking for?"
+  },
+  "other-way-round": {
+   "looks": "adds in a take-away, or takes away in an adding sum",
+   "suggests": "may have missed the sign or the words",
+   "next": "say it as a tiny story: did some come, or did some go?"
+  },
+  "adds-what-it-sees": {
+   "looks": "adds both numbers when one part is missing",
+   "suggests": "may see a plus sign and add, without looking at where the gap is",
+   "next": "lay out the first number, then add blocks one by one until the total is there; how many came?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "three-that-go-together",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "set": "17, 9, 11, 14, 5",
+      "a": 5,
+      "b": 9,
+      "n": 14,
+      "sent": "5 + 9 = 14, 9 + 5 = 14, 14 − 5 = 9, 14 − 9 = 5"
+     },
+     {
+      "set": "9, 11, 10, 3, 12",
+      "a": 3,
+      "b": 9,
+      "n": 12,
+      "sent": "3 + 9 = 12, 9 + 3 = 12, 12 − 3 = 9, 12 − 9 = 3"
+     },
+     {
+      "set": "16, 7, 13, 9, 12",
+      "a": 7,
+      "b": 9,
+      "n": 16,
+      "sent": "7 + 9 = 16, 9 + 7 = 16, 16 − 7 = 9, 16 − 9 = 7"
+     },
+     {
+      "set": "11, 10, 3, 9, 8",
+      "a": 3,
+      "b": 8,
+      "n": 11,
+      "sent": "3 + 8 = 11, 8 + 3 = 11, 11 − 3 = 8, 11 − 8 = 3"
+     },
+     {
+      "set": "6, 7, 13, 11, 16",
+      "a": 6,
+      "b": 7,
+      "n": 13,
+      "sent": "6 + 7 = 13, 7 + 6 = 13, 13 − 6 = 7, 13 − 7 = 6"
+     },
+     {
+      "set": "12, 9, 5, 16, 17",
+      "a": 5,
+      "b": 12,
+      "n": 17,
+      "sent": "5 + 12 = 17, 12 + 5 = 17, 17 − 5 = 12, 17 − 12 = 5"
+     }
+    ]
+   },
+   "materials": "five paper slips | crayon | paper | large blocks if wanted",
+   "setup": "write one number on each slip: {set} | a line under 6 and under 9 shows which way up they go | lay them out, mixed",
+   "ask": "say: three of these are a family: two of them put together make the third | ask: which three? how can you be sure? | then: what adding and what taking away can you say with these three? | write down what child says | answer: {a}, {b} and {n}; {sent}",
+   "watch": [
+    {
+     "see": "finds {a}, {b} and {n} and proves it with a sum",
+     "means": "may know what makes three numbers a family",
+     "next": "child writes five new slips with one family for you"
+    },
+    {
+     "see": "tries out one pair after the other",
+     "means": "a good, orderly way",
+     "next": "ask: which pairs are not worth trying, because they get too big?"
+    },
+    {
+     "see": "picks three numbers that are close together, or that look nice",
+     "means": "may take family to mean: alike",
+     "next": "say: two of them have to make the third; try it with fingers or blocks"
+    },
+    {
+     "see": "finds them, but says only adding facts",
+     "means": "the take-away facts may not come to mind yet",
+     "next": "cover {a} with your hand: what is {n} take away {b}?"
+    },
+    {
+     "see": "says a fact starting with the smaller number, such as {a} take away {n}",
+     "means": "may have the order mixed up",
+     "next": "ask: you have {a}; can you give {n} away?"
+    }
+   ],
+   "safety": "large blocks, too big to swallow | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "who-is-the-third",
+   "can": "complete",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": 8,
+      "q": 3,
+      "s": 11,
+      "d": 5,
+      "s1": "8 + 3 = 11",
+      "s2": "3 + 5 = 8"
+     },
+     {
+      "p": 9,
+      "q": 4,
+      "s": 13,
+      "d": 5,
+      "s1": "9 + 4 = 13",
+      "s2": "4 + 5 = 9"
+     },
+     {
+      "p": 7,
+      "q": 2,
+      "s": 9,
+      "d": 5,
+      "s1": "7 + 2 = 9",
+      "s2": "2 + 5 = 7"
+     },
+     {
+      "p": 9,
+      "q": 5,
+      "s": 14,
+      "d": 4,
+      "s1": "9 + 5 = 14",
+      "s2": "5 + 4 = 9"
+     },
+     {
+      "p": 10,
+      "q": 3,
+      "s": 13,
+      "d": 7,
+      "s1": "10 + 3 = 13",
+      "s2": "3 + 7 = 10"
+     },
+     {
+      "p": 11,
+      "q": 4,
+      "s": 15,
+      "d": 7,
+      "s1": "11 + 4 = 15",
+      "s2": "4 + 7 = 11"
+     }
+    ]
+   },
+   "materials": "paper, crayon | large blocks if wanted",
+   "setup": "sit side by side | write {p} and {q} on paper with room for one more number",
+   "ask": "say: one number is missing, then these are a family | ask: which number could it be? say a sum to show it | then: there is another number that would fit too; can you find it? | answer: {s}, since {s1}; and {d}, since {s2}",
+   "watch": [
+    {
+     "see": "finds both {s} and {d}",
+     "means": "may see that {p} can be a part in one family and the whole in another",
+     "next": "ask: in which family is {p} the biggest?"
+    },
+    {
+     "see": "finds {s} and says there is no other",
+     "means": "adding comes to mind first",
+     "next": "ask: what if {p} is the biggest one in the family?"
+    },
+    {
+     "see": "finds {d} and says there is no other",
+     "means": "may take the bigger number for the whole",
+     "next": "ask: what if both of these are put together?"
+    },
+    {
+     "see": "offers {p} or {q} again",
+     "means": "may think of doubles, or have run out of ideas",
+     "next": "try it: do two of these three make the third?"
+    },
+    {
+     "see": "names some number and has no sum for it",
+     "means": "may be guessing",
+     "next": "lay {q} blocks and {p} blocks out: what could we ask about them?"
+    }
+   ],
+   "safety": "large blocks, too big to swallow | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "the-number-that-hums",
+   "can": "gap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "say": "8 and hmm make 13",
+      "t": 5,
+      "w": 21,
+      "help": "13 take away 8 is 5"
+     },
+     {
+      "say": "hmm and 6 make 15",
+      "t": 9,
+      "w": 21,
+      "help": "15 take away 6 is 9"
+     },
+     {
+      "say": "14 take away hmm is 9",
+      "t": 5,
+      "w": 23,
+      "help": "9 and 5 make 14"
+     },
+     {
+      "say": "hmm take away 4 is 9",
+      "t": 13,
+      "w": 5,
+      "help": "9 and 4 make 13"
+     },
+     {
+      "say": "7 and hmm make 11",
+      "t": 4,
+      "w": 18,
+      "help": "11 take away 7 is 4"
+     },
+     {
+      "say": "hmm take away 5 is 7",
+      "t": 12,
+      "w": 2,
+      "help": "7 and 5 make 12"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "on a walk, in a waiting room or in the bath | say: one number does not want to be heard; it hums",
+   "ask": "say slowly: {say} | say hmm for the missing number, and say it all twice | ask: which number is humming? how did you find it? | answer: {t}; a fact from the same family: {help} | then child hums a number for you",
+   "watch": [
+    {
+     "see": "says {t} and tells a fact from the same family",
+     "means": "may use one fact to find another",
+     "next": "ask: is there one more fact with these three numbers?"
+    },
+    {
+     "see": "says {t} after counting up, counting back or using fingers",
+     "means": "a right way",
+     "next": "say your own way too: {help}"
+    },
+    {
+     "see": "says {w}",
+     "means": "may have done the other sum: adding for taking away, or taking away for adding",
+     "next": "put {w} in place of the hum, say the whole fact aloud: can that be?"
+    },
+    {
+     "see": "says one of the numbers you said",
+     "means": "a lot to keep in mind by ear",
+     "next": "say it again and hold up fingers for one of the numbers"
+    },
+    {
+     "see": "hums a fact for you that does not work out",
+     "means": "making one up is harder than solving one",
+     "next": "solve it aloud, together"
+    }
+   ],
+   "safety": "bath: stay beside child"
+  },
+  {
+   "id": "sum-with-a-gap",
+   "can": "sums",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sumPick",
+   "params": {
+    "kinds": [
+     "add",
+     "take",
+     "missing"
+    ],
+    "max": 20,
+    "min": 11
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "what undoing means": "addition-subtraction-relationship",
+  "families of doubles": "fact-families",
+  "the triangle with a covered corner": "in the lesson",
+  "merge": "this page says the same as fact-families; the cards could move there",
+  "two numbers where one is double the other, on the third-number card": "the second answer would repeat a number and give a doubles family"
+ }
+}

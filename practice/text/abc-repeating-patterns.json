@@ -1,0 +1,136 @@
+{
+ "title": "Three-part patterns",
+ "intro": "Your child is learning that three different things can repeat in one fixed order, and that after the third comes the first again. The same pattern can also be made with moves or sounds.",
+ "errors": {
+  "repeats-the-last": {
+   "means": "Your child may be copying the thing seen last.",
+   "next": "Say the row aloud from the start and leave a pause for the next word."
+  },
+  "takes-turns": {
+   "means": "Your child may be treating it as two things that take turns.",
+   "next": "Say the three names as one group, with a pause after each group."
+  }
+ },
+ "tasks": {
+  "what-is-hidden": {
+   "title": "One goes missing",
+   "materials": "Three of each of these: {a}, {b}, {c}. Also a box, or a sheet of paper folded like a tent, big enough to hide one thing.",
+   "setup": "Sit on the same side as your child. Make a row of nine, a hand's width apart: {a}, {b}, {c}, three times over. Let your child look and then close both eyes. Hide the {place} thing, counting from the left. For you to know: the fourth and seventh are the {a}, the fifth and eighth are the {b}, and the sixth is the {c}.",
+   "say": "\"Open your eyes. What is hidden? How do you know?\" Then lift the cover and look together.",
+   "watch": [
+    {
+     "see": "Names it and says what comes before or after it.",
+     "means": "Your child may be using the part that repeats.",
+     "next": "Let your child hide one for you."
+    },
+    {
+     "see": "Says the whole row from the start to find it.",
+     "means": "That is a good way to find it.",
+     "next": "Start from the group of three just before the hidden one."
+    },
+    {
+     "see": "Names a thing right next to the hidden one.",
+     "means": "Your child may expect two things to take turns.",
+     "next": "Push the row into three groups and look at one whole group."
+    },
+    {
+     "see": "Remembers it from looking.",
+     "means": "That is a fair way, using memory without the pattern.",
+     "next": "Make a new row while your child looks away, then hide one."
+    }
+   ],
+   "safety": "These small things are a choking risk for a child under 3 or one who mouths things. Wash hands after handling things from outdoors."
+  },
+  "add-a-third": {
+   "title": "Add a third thing",
+   "materials": "Four of each of these: {a}, {b}, {c}.",
+   "setup": "Make a row of six with gaps between: {a}, {b}, {a}, {b}, {a}, {b}. Beside it, make a pile with the rest of the {c} kind, plus one {a} and one {b}.",
+   "say": "Say the row together. \"Now make it go {a}, {b}, {c}, all along.\" Then ask, \"What comes after that?\" The answer: one {c} after every {b}, then the {a} again.",
+   "watch": [
+    {
+     "see": "Puts a {c} after every {b}, then goes on with the {a}.",
+     "means": "Your child may be holding the group of three in mind.",
+     "next": "Start a new row and pick a different third thing."
+    },
+    {
+     "see": "Puts every {c} at the end.",
+     "means": "Your child may be adding on without changing each group.",
+     "next": "Slide out one {a} and {b}. Ask what is missing in this group."
+    },
+    {
+     "see": "Puts a {c} after every single thing.",
+     "means": "Your child made a different pattern from the one you asked for.",
+     "next": "Say that row aloud, then say \"{a}, {b}, {c}.\" Listen for the difference together."
+    },
+    {
+     "see": "Mends one group, then stops.",
+     "means": "Your child may need one group at a time.",
+     "next": "Point to the next {b}, say \"{a}, {b},\" and wait."
+    }
+   ],
+   "safety": "These small things are a choking risk for a child under 3 or one who mouths things. Wash hands after handling things from outdoors."
+  },
+  "one-group-is-different": {
+   "title": "The odd group",
+   "materials": "Three of each of these: {a}, {b}, {c}.",
+   "setup": "Make three small groups with spaces between them, each laid left to right as your child sees it. The {odd} group goes {a}, {c}, {b}. The other two go {a}, {b}, {c}.",
+   "say": "\"Which group is not like the others?\" Then, \"Can you make it match?\" Push the groups together and say the whole row. The answer is the {odd} group, where the {c} and the {b} need to change places.",
+   "watch": [
+    {
+     "see": "Finds the {odd} group and swaps two things.",
+     "means": "Your child may know that order is part of the pattern.",
+     "next": "Look away while your child mixes up a group for you."
+    },
+    {
+     "see": "Says they are all the same.",
+     "means": "They do hold the same things. Your child may not be looking at the order yet.",
+     "next": "Touch and say each group aloud, one after the other."
+    },
+    {
+     "see": "Finds it, then moves things around without making a match.",
+     "means": "Your child may see the difference before being able to mend it.",
+     "next": "Build a matching group right under a good one."
+    },
+    {
+     "see": "Changes the other two to match the {odd} one.",
+     "means": "That is a good answer too, because now all three go the same way.",
+     "next": "Say the new row aloud together."
+    }
+   ],
+   "safety": "These small things are a choking risk for a child under 3 or one who mouths things. Wash hands after handling things from outdoors."
+  },
+  "make-it-move": {
+   "title": "Turn it into moves",
+   "materials": "Two of each of these: {a}, {b}, {c}.",
+   "setup": "Make a row of six: {a}, {b}, {c}, {a}, {b}, {c}. Clear the floor around it.",
+   "say": "\"Pick {kind}, one for each kind of thing.\" Then, \"Do the row that way.\" When the row ends, \"Keep going.\" It is right when there are three different ones, always in the same order.",
+   "watch": [
+    {
+     "see": "Does all three in order and goes on past the end.",
+     "means": "Your child may see the pattern apart from the things.",
+     "next": "Take the row away and let your child choose three new ones."
+    },
+    {
+     "see": "Uses two and lets them take turns.",
+     "means": "Your child may be falling back on the easier pattern.",
+     "next": "Go slowly, touching each thing as you do its part."
+    },
+    {
+     "see": "Stops at the end of the row.",
+     "means": "Your child may think the pattern ends with the row.",
+     "next": "Ask, \"If there were one more, which would it be?\""
+    },
+    {
+     "see": "Forgets which one goes with which thing.",
+     "means": "Three may be a lot to hold.",
+     "next": "Choose easier ones, or start with the first two."
+    }
+   ],
+   "safety": "These small things are a choking risk for a child under 3 or one who mouths things. Wash hands after handling things from outdoors. Clear the floor and check that feet will not slip."
+  },
+  "what-comes-next": {
+   "title": "What comes next",
+   "about": "This checks whether your child can pick the next picture in a repeating three-part row, even when the row stops partway through a group."
+  }
+ }
+}

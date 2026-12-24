@@ -1,0 +1,431 @@
+{
+ "topic": "reading-body-language",
+ "understand": {
+  "what": "people also send news with posture, hands, face, distance and voice",
+  "clue": "each sign can come from many things: crossed arms from cold, thinking, comfort, anger or habit",
+  "proof": "no face and no posture proves a feeling or a lie; also grown-ups and experts guess wrong",
+  "ask": "two steps: say what you see, then ask, and believe the answer or let it be",
+  "differ": "people differ, and countries differ: looking in the eye, standing close, nodding | some people, many autistic people among them, show feelings in ways others misread, and read others in other ways; neither side does it wrong",
+  "private": "somebody may not want to say how they are"
+ },
+ "can": {
+  "sight": {
+   "claim": "recognize",
+   "does": "tells what can be seen or heard from what is guessed"
+  },
+  "many": {
+   "claim": "explain",
+   "does": "finds several causes for one posture"
+  },
+  "film": {
+   "claim": "transfer",
+   "does": "bets on a scene without sound, then checks"
+  },
+  "ask": {
+   "claim": "produce",
+   "does": "says what it sees and asks, without pushing"
+  },
+  "mine": {
+   "claim": "produce",
+   "does": "tells others what own signs mean, if child wants to"
+  }
+ },
+ "errors": {
+  "takes-a-guess-for-a-sight": {
+   "looks": "says a feeling or a thought can be seen",
+   "suggests": "guesses come so fast that they look like sights",
+   "next": "ask: what would a camera show?"
+  },
+  "does-not-trust-a-sight": {
+   "looks": "calls something plain to see a guess",
+   "suggests": "may be thinking of what it means",
+   "next": "ask: could you point to it or hear it on a recording?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "camera-or-guess",
+   "can": "sight",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "about": "story",
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "cam",
+    "groups": {
+     "see": "you can see or hear it",
+     "guess": "it is a guess"
+    },
+    "items": [
+     {
+      "t": "Her arms are folded.",
+      "g": "see",
+      "e": {
+       "guess": "does-not-trust-a-sight"
+      }
+     },
+     {
+      "t": "He is looking at the floor.",
+      "g": "see",
+      "e": {
+       "guess": "does-not-trust-a-sight"
+      }
+     },
+     {
+      "t": "She talks more quietly than before.",
+      "g": "see",
+      "e": {
+       "guess": "does-not-trust-a-sight"
+      }
+     },
+     {
+      "t": "He is tapping his foot.",
+      "g": "see",
+      "e": {
+       "guess": "does-not-trust-a-sight"
+      }
+     },
+     {
+      "t": "Her cheeks are wet.",
+      "g": "see",
+      "e": {
+       "guess": "does-not-trust-a-sight"
+      }
+     },
+     {
+      "t": "He has turned his back to us.",
+      "g": "see",
+      "e": {
+       "guess": "does-not-trust-a-sight"
+      }
+     },
+     {
+      "t": "She smiles with her mouth closed.",
+      "g": "see",
+      "e": {
+       "guess": "does-not-trust-a-sight"
+      }
+     },
+     {
+      "t": "His shoulders are pulled up.",
+      "g": "see",
+      "e": {
+       "guess": "does-not-trust-a-sight"
+      }
+     },
+     {
+      "t": "She is angry with us.",
+      "g": "guess",
+      "e": {
+       "see": "takes-a-guess-for-a-sight"
+      }
+     },
+     {
+      "t": "He does not like you.",
+      "g": "guess",
+      "e": {
+       "see": "takes-a-guess-for-a-sight"
+      }
+     },
+     {
+      "t": "She is not telling the truth.",
+      "g": "guess",
+      "e": {
+       "see": "takes-a-guess-for-a-sight"
+      }
+     },
+     {
+      "t": "He is bored.",
+      "g": "guess",
+      "e": {
+       "see": "takes-a-guess-for-a-sight"
+      }
+     },
+     {
+      "t": "She wants to go home.",
+      "g": "guess",
+      "e": {
+       "see": "takes-a-guess-for-a-sight"
+      }
+     },
+     {
+      "t": "He is hiding something.",
+      "g": "guess",
+      "e": {
+       "see": "takes-a-guess-for-a-sight"
+      }
+     },
+     {
+      "t": "She thinks the joke is bad.",
+      "g": "guess",
+      "e": {
+       "see": "takes-a-guess-for-a-sight"
+      }
+     },
+     {
+      "t": "He is proud of himself.",
+      "g": "guess",
+      "e": {
+       "see": "takes-a-guess-for-a-sight"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "five-reasons",
+   "can": "many",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "does": "sit with your arms folded",
+      "why": "cold, comfortable, cross, thinking, hiding a stain"
+     },
+     {
+      "does": "look at the floor",
+      "why": "lost something, tired, shy, thinking, watching an ant"
+     },
+     {
+      "does": "tap your foot",
+      "why": "a song in the head, waiting, cold feet, nervous, always does it"
+     },
+     {
+      "does": "rest your head in your hands",
+      "why": "tired, headache, thinking, sad, reading something small"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you do this and hold it for a few breaths: {does}",
+   "ask": "ask: what do you see? only what a camera would see | then find as many reasons as you can; try for five | could be: {why} | ask: what would you need to know to choose between them? | then swap: child takes a posture, you find reasons, child tells which was right or makes one up",
+   "watch": [
+    {
+     "see": "finds reasons in the body, in the place and in feelings",
+     "means": "sees that one sign can have many causes",
+     "next": "ask: which are we most likely to forget?"
+    },
+    {
+     "see": "finds only feelings",
+     "means": "feelings come to mind first",
+     "next": "ask: what if it is about the weather, or a shoe?"
+    },
+    {
+     "see": "is sure of one",
+     "means": "the first idea sticks",
+     "next": "say: it could be; now find one that is quite different"
+    },
+    {
+     "see": "sees nothing special",
+     "means": "fine; not everyone goes by such signs",
+     "next": "say what you see yourself, and go on together"
+    }
+   ],
+   "safety": "no guessing about a real person who is in the room"
+  },
+  {
+   "id": "sound-off",
+   "can": "film",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "how": [
+      "on",
+      "off once more, and this time look only at hands and feet, then with sound"
+     ]
+    }
+   },
+   "materials": "a film or show that child does not know yet, one that is fit for child",
+   "setup": "choose a scene of about a minute where two people talk | sound off",
+   "ask": "child bets, on paper: what are they talking about? how is it for each of them? how sure are you: a little, or quite? | then watch it again, sound {how} | compare | ask: what fooled us? what did the words tell that the bodies did not?",
+   "watch": [
+    {
+     "see": "the bet was far off",
+     "means": "usual; it shows how much words carry",
+     "next": "ask: what did you go by?"
+    },
+    {
+     "see": "the bet was close",
+     "means": "actors show more than people do",
+     "next": "say: these are actors; at school it is harder"
+    },
+    {
+     "see": "does not know, makes no bet",
+     "means": "fair",
+     "next": "ask only: who talks more? who comes closer?"
+    },
+    {
+     "see": "finds the acting odd",
+     "means": "sees that it is made for viewers",
+     "next": "ask: how would you do it for real?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "see-say-ask",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Ana",
+      "does": "walk past without saying hello",
+      "truth": "you are not wearing your glasses",
+      "such": "You walked past me. Is anything wrong?",
+      "says": "Oh! I did not see you. I have no glasses today."
+     },
+     {
+      "who": "Ben",
+      "does": "answer only yes and no",
+      "truth": "you have a sore throat",
+      "such": "You are talking very little today. How come?",
+      "says": "My throat hurts."
+     },
+     {
+      "who": "Leo",
+      "does": "say I am fine in a flat voice",
+      "truth": "something happened, and you do not want to tell",
+      "such": "You say fine, and you sound tired. Do you want company?",
+      "says": "I do not want to talk about it now."
+     },
+     {
+      "who": "Eva",
+      "does": "bounce on your toes and look at the door",
+      "truth": "you need the bathroom",
+      "such": "You keep looking at the door. Do you have to go?",
+      "says": "Yes, badly!"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you are {who}: {does} | what is really the matter, and you do not tell it at first: {truth}",
+   "ask": "child is a friend | ask child to say what can be seen, then ask one question | such as: {such} | you answer: {says} | child finds something fitting to do | say: asking once is kind; asking five times is not",
+   "watch": [
+    {
+     "see": "says what it sees and asks",
+     "means": "checks the guess",
+     "next": "ask: what did you think at first?"
+    },
+    {
+     "see": "tells you how you feel: you are angry",
+     "means": "sure of the guess",
+     "next": "say, as {who}: am I? ask me"
+    },
+    {
+     "see": "leaves you in peace",
+     "means": "can be right too",
+     "next": "say, as {who}: thanks; I come when I am ready"
+    },
+    {
+     "see": "asks again and again",
+     "means": "wants to help",
+     "next": "say, as {who}: I said not now; ask what that could mean"
+    },
+    {
+     "see": "does nothing",
+     "means": "may not have seen it, or not know what to do",
+     "next": "say: you can always ask: do you want company, or quiet?"
+    }
+   ],
+   "safety": "if you fear that someone is hurt or in danger, \"I do not want to talk about it\" is not the end: tell a grown-up you trust | say to child: if someone scares you, you need not ask; go away and tell me"
+  },
+  {
+   "id": "how-to-read-me",
+   "can": "mine",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "when": "a quiet evening",
+      "sign": "go silent"
+     },
+     {
+      "when": "on a train or in a waiting room",
+      "sign": "look away while you talk"
+     },
+     {
+      "when": "before a visit or a party",
+      "sign": "move about a lot"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "{when} | you write yours first, true and small",
+   "ask": "write or draw: when I {sign}, it often means ... ; it does not mean ... | you may show it to people who should know | child may write one, several or none | then read each other's and say: good to know",
+   "watch": [
+    {
+     "see": "writes one that surprises you",
+     "means": "you had read it in another way",
+     "next": "say: thank you; I had thought something else"
+    },
+    {
+     "see": "does not know",
+     "means": "hard to see from inside",
+     "next": "ask if you may say what you have seen; child decides if it is right"
+    },
+    {
+     "see": "writes: leave me alone when ...",
+     "means": "clear and useful",
+     "next": "do it"
+    },
+    {
+     "see": "has been told off for looking away or moving",
+     "means": "others took it for rudeness",
+     "next": "offer to tell the teacher what it means, if child wants"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "nobody has to change how they look, move or smile"
+  }
+ ],
+ "left_out": {
+  "what does this face mean?": "one face does not mean one feeling",
+  "how to spot a liar": "signs of the body do not show it reliably",
+  "charades with feelings": "teaches that feelings have fixed poses"
+ },
+ "sources": [
+  "https://bps.org.uk/psychologist/misconceptions-around-non-verbal-communication",
+  "https://affective-science.org/wp-content/uploads/2024/04/barrett-et-al-2019-emotional-expressions-reconsidered-challenges-to-inferring-emotion-from-human-facial-movements.pdf (opened for practice/research/language-story-feelings.md)"
+ ],
+ "lines": {
+  "cam": "could a camera or a recorder catch this, or is it a guess?",
+  "cam.see": "you could point to it, or hear it on a recording",
+  "cam.guess": "it is about what goes on inside a person; many things can look just like it, so you would have to ask"
+ }
+}

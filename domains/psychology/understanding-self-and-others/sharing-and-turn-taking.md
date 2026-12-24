@@ -20,10 +20,20 @@ status: draft
 # Sharing and Turn-Taking
 
 ## Core Idea
-Sharing means letting others use something you have, and turn-taking means waiting for your chance while someone else goes first. Both skills require patience and fairness. Sharing does not mean you have to give away everything — you can set boundaries about special items — but being willing to share shows you care about others' feelings too.
+Sharing can be taking turns, lending, giving away or dividing up. Taking turns means first one, then the other, and round again. Lending means it comes back to you. Giving away means it stays with the other one. Dividing up means each has a part at the same time. Some things you need not share, and no is an allowed answer. Sharing by your own choice can be kind and can be fun, and it is not the only way to be kind. Waiting is hard for everyone.
 
 ## How It's Best Learned
-Use timers or visual turn-taking systems so children can see that their turn is coming. Practice sharing during group activities with limited materials. Discuss the difference between sharing and giving away — you can share a toy during playtime and still have it be yours.
+Before a visit, your child chooses things that will not be shared. They go on a shelf out of sight. Brothers and sisters each have such a shelf.
+
+For the rest, make a plan with the children: who first, how long and how do we know? Use a timer that all can see, or ten swings each. Find something to do while waiting, such as counting, pushing the swing or holding the string.
+
+When two want one thing, stop any hitting and say what you see: "Two children, one kite." Ask, "What could work for both?" Wait for their ideas.
+
+Do not force a child to give something up, or say "Be nice and give it to them." Forced sharing can breed resentment. Say what was good about it: "Now you both flew it."
+
+Talk about fair: the same for each, or more for the one who needs it. Never share medicine, food with a child who may be allergic, cups and spoons when someone is ill, or a helmet that does not fit.
+
+If your child is stuck, put the thing away for a while and do something else together.
 
 ## Common Misconceptions
 - Thinking sharing means you have to share everything all the time; it is OK to have some things that are just yours.
@@ -37,7 +47,7 @@ Use timers or visual turn-taking systems so children can see that their turn is 
   type: multiple-choice
   options: ["Giving away everything you own forever", "Letting others use something you have", "Only sharing with your best friends", "Never wanting anything for yourself"]
   answer: 1
-  explanation: "Sharing means letting others use something you have. It does not mean giving things away forever or never having anything just for yourself."
+  explanation: "Sharing can be taking turns, lending, giving away or dividing up. You need not share everything."
 
 - question: "Sharing means you have to share everything all the time."
   type: true-false
@@ -51,26 +61,26 @@ Use timers or visual turn-taking systems so children can see that their turn is 
 
 - question: "You have a toy you like and your friend wants to play with it. What is a good way to handle sharing?"
   type: multiple-choice
-  options: ["Say no and never let anyone touch it", "Give it away so your friend can keep it forever", "Let them play with it for a while, then you get a turn", "Hide it so they cannot find it"]
+  options: ["Tell your friend that it is broken, though it works", "Give it away, though you want to keep it", "Let them play with it for a while, then you get a turn", "Shout at your friend for asking"]
   answer: 2
-  explanation: "Taking turns with something shows you care about your friend while still getting to use your toy. Sharing does not mean giving things away forever."
+  explanation: "With turns you both get to use it. It is also fine to say: this one is not for sharing, you can have that one. You need not share it at all."
 
 - question: "Describe a time you had to share or take turns. How did it feel?"
   type: short-answer
   answer: "My friend and I shared the toy for 10 minutes each. It was hard to wait, but we both got to play and had fun together."
-  explanation: "A good answer shows awareness of the difficulty of sharing but demonstrates understanding that sharing helps relationships. It shows patience in action."
+  explanation: "This is about your own feelings, so it is not marked. Any answer is fine, also a different feeling, a drawing or none. For the grown-up: if an answer worries you, stay calm, listen, thank the child and get help."
 ```
 
 ## Explainer
 
-**Sharing means letting others use something you have, and turn-taking means waiting for your chance while someone else goes first**. Both skills require patience and thinking about other people's feelings. When you share, you are saying 'Your fun and happiness matter too, not just mine.'
+**Sharing can be taking turns, lending, giving away or dividing up**. It takes some patience, and a thought for the other person. It is one way to be kind, and you may also say no.
 
-**Sharing is harder than it looks** because it requires self-control. You want to use the toy RIGHT NOW. Your friend also wants to use it RIGHT NOW. But when you share, you have to pause your own desires and think about fairness. This is hard work, and it is a skill that develops over time. Little kids struggle with sharing because their brains are still learning to think about other people's needs alongside their own.
+**Sharing is harder than it looks** because it requires self-control. You want to use the toy RIGHT NOW. Your friend also wants to use it RIGHT NOW. But when you share, you have to pause your own desires and think about fairness. This is hard work, and it is a skill that develops over time. Waiting is hard for many people, big ones too.
 
-**Sharing does not mean you have to share everything all the time**. Some toys might be extra special to you. A toy from your grandparent, or a favorite toy, or something brand new — you can have special items that are just yours. **You can set boundaries about what you will and will not share**. But when you do share, it shows you care about your friends' feelings and you trust them with something you like.
+Some things can be **only yours**: a gift from a grandparent, a favorite toy or something new. You can say, 'This one is not for sharing. You may have that one.' You can put such things away before friends come. If you lend something, say when you want it back.
 
-**Turn-taking means being fair**. It does not matter who asks the loudest or most often. If everyone gets a turn, it is fair. If only the loudest person gets a turn, it is not fair. **Fairness is treating everyone the same way, giving everyone a chance, and making sure nobody is left out**. When people feel like the turn-taking is fair, they are happier and more willing to share.
+**With turns, nobody has to shout**: you agree on an order and keep to it. Fair can mean the same for each. It can also mean more for the one who needs it, such as the window seat for a child who gets carsick, or keeping to what you agreed. Talk about it before you start.
 
-**The cool thing about sharing is that it usually comes back to you**. When you share your toy, your friend shares their toy. When you wait patiently for your turn, people wait patiently for theirs. When you think about other people's feelings, people think about yours. Sharing builds friendships because people know you care about them, not just yourself.
+Sometimes others share back, and sometimes not. **Nobody owes you something** because you shared, and you owe nothing because someone shared with you. If someone takes your things, or makes you give them something, that is not sharing. It is not your fault. Tell a grown-up you trust. You may stop lending to someone who breaks things or does not bring them back. Sharing can be fun because you do something together.
 
-**Sharing and turn-taking create community**. Instead of everyone sitting alone with their own stuff, people come together, play together, and take care of each other. That is how communities and friendships work — everyone shares, everyone takes turns, and everyone gets to have fun.
+When people take turns, **one swing or one kite can be fun for many**. It takes a plan that all agree to. Someone may also say, 'Not today,' and still be part of the group.

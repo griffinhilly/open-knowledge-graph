@@ -1,0 +1,301 @@
+{
+ "topic": "printing-and-stamping",
+ "understand": {
+  "touch": "only the part that touches the paper leaves a mark",
+  "amount": "how much paint and how you press change the print",
+  "again": "one tool can be used again and again to build a picture",
+  "fold": "folding wet paint makes a second mark on the other side"
+ },
+ "can": {
+  "guess": {
+   "claim": "explain",
+   "does": "says what mark a thing may leave, then tries it"
+  },
+  "amount": {
+   "claim": "explain",
+   "does": "finds out what changes a print"
+  },
+  "use": {
+   "claim": "produce",
+   "does": "makes something of their own out of repeated prints"
+  },
+  "fold": {
+   "claim": "explain",
+   "does": "says where the second mark comes when paper is folded"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "guess-the-print",
+   "can": "guess",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tool": "a cardboard tube",
+      "print": "a ring, empty in the middle"
+     },
+     {
+      "tool": "a sheet of paper crumpled into a ball",
+      "print": "broken lines and spots, not a round ball"
+     },
+     {
+      "tool": "the long edge of a strip of cardboard",
+      "print": "a thin line"
+     },
+     {
+      "tool": "half a raw potato, cut and patted dry by you",
+      "print": "a filled-in round or oval shape"
+     }
+    ]
+   },
+   "materials": "{tool} | a spoonful of washable paint spread thin on a flat plate | paper",
+   "setup": "child feels the end that will touch the paper",
+   "ask": "ask: what will it leave? draw it in the air | press it in the paint, press it on the paper, lift straight up | ask: what came out? is it what you thought? | answer: {print} | ask: which part touched?",
+   "watch": [
+    {
+     "see": "draws or names the whole thing",
+     "means": "may be thinking of the thing, not the part that touches",
+     "next": "feel the end again, then look at the print"
+    },
+    {
+     "see": "guesses close, then says which part touched",
+     "means": "may see why the print looks that way",
+     "next": "ask: can the same thing leave a different mark?"
+    },
+    {
+     "see": "will not guess",
+     "means": "not knowing is fair",
+     "next": "press first, then guess for the next tool"
+    },
+    {
+     "see": "slides it about",
+     "means": "that makes a brushed mark, also worth having",
+     "next": "do one press beside it and compare"
+    }
+   ],
+   "safety": "washable, child-safe paint, not for eating | keep hands away from eyes until washed | cuts or sore skin: wait until healed | wash hands after | stay close to any bowl of water, empty it after | small pieces: choking risk under 3 or if child mouths things | potato: you cut it, nobody eats it, throw it away after"
+  },
+  {
+   "id": "again-without-more-paint",
+   "can": "amount",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "change": "print again and again with no more paint",
+      "happens": "each print is paler, with more gaps"
+     },
+     {
+      "change": "use a big, thick lot of paint",
+      "happens": "the paint squeezes out and the shape is a blob"
+     },
+     {
+      "change": "twist it while it is pressed down",
+      "happens": "the edges smear in a curve"
+     }
+    ]
+   },
+   "materials": "a cardboard tube or a piece of clean sponge | a spoonful of washable paint spread thin on a flat plate | paper",
+   "setup": "make one print together first",
+   "ask": "ask: what will happen if you {change}? | child does it | ask: what is different? | what usually happens: {happens}",
+   "watch": [
+    {
+     "see": "tells what changed and why",
+     "means": "may link paint and pressing to the print",
+     "next": "ask: how would you make the palest one? the clearest?"
+    },
+    {
+     "see": "sees a change but cannot say why",
+     "means": "seeing it comes first",
+     "next": "do the two ways side by side"
+    },
+    {
+     "see": "does it some other way",
+     "means": "finding out in their own way",
+     "next": "watch; then do the asked way once yourself, beside theirs"
+    },
+    {
+     "see": "says a print has gone wrong",
+     "means": "may be hoping for one kind of print",
+     "next": "ask: what could this one be?"
+    }
+   ],
+   "safety": "washable, child-safe paint, not for eating | keep hands away from eyes until washed | cuts or sore skin: wait until healed | wash hands after | stay close to any bowl of water, empty it after | sponge: no biting off bits"
+  },
+  {
+   "id": "one-tool-picture",
+   "can": "use",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "tool": [
+      "a cardboard tube",
+      "a piece of clean sponge",
+      "one fingertip"
+     ],
+     "surface": [
+      "plain paper",
+      "a paper bag cut open",
+      "the inside of a flattened box"
+     ],
+     "invite": [
+      "what could you make with it?",
+      "what happens when two prints touch?",
+      "who might live on this sheet?"
+     ]
+    }
+   },
+   "materials": "only {tool} | a spoonful of washable paint spread thin on a flat plate | {surface}",
+   "setup": "no brushes, no crayons today",
+   "ask": "say: this is all we have. {invite} | wait | child may stop at one print or fill the sheet",
+   "watch": [
+    {
+     "see": "puts prints together to make something",
+     "means": "one mark can stand for many things",
+     "next": "ask: what else could that mark be?"
+    },
+    {
+     "see": "prints on top of prints until it is one color",
+     "means": "watching it fill up",
+     "next": "offer a new sheet when they want one"
+    },
+    {
+     "see": "makes rows or a pattern",
+     "means": "printing makes repeating easy",
+     "next": "read the row aloud with them"
+    },
+    {
+     "see": "wants a brush",
+     "means": "another way of making pictures",
+     "next": "say: first find out what this one can do; then bring the brush"
+    }
+   ],
+   "safety": "washable, child-safe paint, not for eating | fingertip: fingerpaint, or washable paint whose label allows it on hands; wash off straight after | keep hands away from eyes until washed | cuts or sore skin: wait until healed | wash hands after | stay close to any bowl of water, empty it after | small pieces: choking risk under 3 or if child mouths things | sponge: no biting off bits | box: no staples"
+  },
+  {
+   "id": "print-with-water",
+   "can": "use",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "tool": [
+      "a clean sponge",
+      "the sole of a clean old shoe",
+      "a bare fist"
+     ],
+     "surface": [
+      "a brown paper bag cut open",
+      "a flattened box",
+      "dry pavement in the shade"
+     ]
+    }
+   },
+   "materials": "{tool} | a shallow tray with a very wet cloth in it, as a stamp pad | {surface}",
+   "setup": "press the tool on the wet cloth, then on the dry surface",
+   "ask": "say: no paint today, only water. what can you print? | wait | then: look at the first one. what is happening to it? | it fades as it dries",
+   "watch": [
+    {
+     "see": "hurries to print before they fade",
+     "means": "has seen that they dry",
+     "next": "ask: which one will go first?"
+    },
+    {
+     "see": "prints on the same spot",
+     "means": "it is all wet now, so nothing shows",
+     "next": "ask: where is it still dry?"
+    },
+    {
+     "see": "goes looking for other things to print with",
+     "means": "anything that can get wet may do",
+     "next": "ask: what mark will that leave?"
+    },
+    {
+     "see": "is sorry that they fade",
+     "means": "would like to keep one",
+     "next": "make one in paint, or draw round it with a crayon"
+    }
+   ],
+   "safety": "water: only as much as the cloth holds, stay close, empty the tray after, wipe wet floors | pavement: away from cars, clear of glass, and cool to the back of your hand | sponge: no biting off bits | box: no staples"
+  },
+  {
+   "id": "fold-and-open",
+   "can": "fold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "blob": "one spot close to the fold",
+      "result": "two spots close together, one on each side of the fold; they may join if there is a lot of paint"
+     },
+     {
+      "blob": "one spot near the outer edge",
+      "result": "two spots far apart, one near each outer edge"
+     },
+     {
+      "blob": "a slanting line that starts at the fold",
+      "result": "two lines that meet at the fold, like the letter V or a roof"
+     }
+    ]
+   },
+   "materials": "paper folded in half and opened again | washable paint, a brush or a fingertip",
+   "setup": "put {blob} on one half only",
+   "ask": "ask: when we fold it, press and open it, where will the paint be? show me with your finger | fold, rub with a flat hand, open | ask: what happened? | answer: {result}",
+   "watch": [
+    {
+     "see": "points to the matching place on the other half",
+     "means": "may be thinking of the fold as a mirror",
+     "next": "ask: where would you put one so that the two come out touching?"
+    },
+    {
+     "see": "points to the same half only",
+     "means": "may not expect the paint to go across",
+     "next": "fold a dry sheet over a finger to show what touches what"
+    },
+    {
+     "see": "points across, but not to the matching place",
+     "means": "may know it goes across and be working out where",
+     "next": "open and close it slowly and watch the two halves meet"
+    },
+    {
+     "see": "sees a butterfly or a face",
+     "means": "many people do",
+     "next": "ask: what does it need? then add to it"
+    }
+   ],
+   "safety": "washable, child-safe paint, not for eating | fingertip: fingerpaint, or washable paint whose label allows it on hands; wash off straight after | keep hands away from eyes until washed | cuts or sore skin: wait until healed | wash hands after | stay close to any bowl of water, empty it after"
+  }
+ ],
+ "left_out": {
+  "any score for the picture": "there is no correct one",
+  "a print comes out flipped": "covered by finger-painting",
+  "rubbings": "covered by texture",
+  "carving a stamp": "needs a knife",
+  "bottle caps and corks": "choking risk, and a tube does as well",
+  "handprints": "a topic of its own"
+ }
+}

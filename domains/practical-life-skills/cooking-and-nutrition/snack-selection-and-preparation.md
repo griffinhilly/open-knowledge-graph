@@ -20,59 +20,80 @@ status: validated
 # Choosing and Preparing Healthy Snacks
 
 ## Core Idea
-Snacks bridge meals and provide sustained energy throughout the day. Nutritious snacks include whole fruits, vegetables, nuts, cheese, and yogurt rather than processed sweets.
+A snack fills the gap between meals. Many people stay full longer with two kinds together, such as fruit and something with protein: apple with cheese, bread with nut butter, yogurt with berries. A snack has to fit who eats it: allergies, age, teeth. Whole nuts, whole grapes, popcorn and raw carrot pieces can choke a child under 4. No food is good or bad; some are for most days, some for now and then.
 
 ## How It's Best Learned
-Preparing and eating different snacks, observing how they affect energy, focus, and hunger before meals.
+Wash your hands, rinse fruit under running water and ask about allergies.
+
+1. Make a snack from two kinds of food that are there: something fresh and something that fills.
+2. Mix a dip. Start with plain yogurt or mashed chickpeas, then add lemon, salt or herbs a little at a time, with a clean spoon for each taste.
+3. Change a snack for a two-year-old. Cut grapes lengthwise into quarters or smaller, let a grown-up cook carrots soft, and spread nut butter in a thin layer. Popcorn, whole nuts, marshmallows and hard, sticky or gummy candy are not given at all. Hot dogs, cheese, cherry tomatoes and raisins are given only in tiny, grated or soft form, or not at all.
+4. Try a ready box. One day leave vegetables whole. The next day put the same ones, washed and cut, at eye level in the refrigerator. Count what is left.
+
+Put cut fruit, dips, cheese and yogurt back into the cold within 2 hours. Use sharp knives with a grown-up beside you. Everyone eats sitting down. If somebody chokes and cannot cough, talk or breathe, call for help and 911 or your emergency number at once. Back blows and belly thrusts are for someone who has learned them.
+
+If you are stuck, take what you like and ask what would go well with it.
 
 ## Common Misconceptions
-All snacks are treats like candy; many fruits, vegetables, and nuts make equally satisfying and more nutritious snacks.
+- You may think healthy means safe for everyone. Nuts, grapes, raisins and raw carrots can choke a small child.
+- You may think a snack comes from a packet. Leftovers, bread, beans and fruit are snacks too.
+- You may think one thing is never enough. It often is, and you can add a second when you want to stay full longer.
+- You may think snacks are bad. Children and many grown-ups need something between meals.
+- You may think the front of a packet tells about allergies. Read the list on the back.
 
 ## Questions
 
 ```yaml
-- question: "After eating chips and soda at 3pm, you are hungry again at 4pm. What best explains this?"
+- question: "Two snacks have the same amount of energy: chips, and yogurt with berries. Which one keeps many people full longer?"
   type: multiple-choice
   options:
-    - "Chips and soda contain very few calories, so they cannot satisfy hunger"
-    - "Processed snacks are high in refined sugar and starch, which digest quickly and cause a blood-sugar spike then crash, leaving you hungry again soon"
-    - "You should have eaten more chips to feel full longer"
-    - "Hunger always returns within an hour regardless of what you eat"
+    - "The chips"
+    - "The yogurt with berries"
+    - "Both exactly the same, always"
+    - "Neither fills anyone"
   answer: 1
-  explanation: "Refined sugar and refined starch digest rapidly, causing a quick rise in blood sugar followed by an equally quick drop. That blood-sugar crash triggers hunger signals again within an hour. Snacks with fiber, protein, or healthy fat digest more slowly, keeping blood sugar stable and extending the time before you feel hungry again."
+  explanation: "Studies found that foods with protein and fiber often fill more, though not for everyone and not each time. Chips can still be a snack now and then."
 
-- question: "You want to eat more vegetables as snacks. Which approach is MOST likely to actually change your behavior?"
+- question: "You would like your family to eat more of the carrots you buy. What is a good first try?"
   type: multiple-choice
   options:
-    - "Decide to try harder and rely on discipline to choose vegetables"
-    - "Write a note to yourself reminding you that vegetables are healthy"
-    - "Wash and cut vegetables into pieces and store them at eye level in the refrigerator so they are easy to grab"
-    - "Buy vegetables every week but leave them whole in the crisper drawer"
-  answer: 2
-  explanation: "Environment design is more powerful than willpower. Cut, ready-to-eat vegetables at eye level require almost no effort to choose. Whole vegetables hidden in the crisper require washing, cutting, and prep at snack time — barriers that most people skip when hungry. The research-backed insight is that healthier choices happen most reliably when they are made effortless, not when extra willpower is summoned."
+    - "Remind everybody three times a day"
+    - "Put cut carrots in a clear box in front"
+    - "Buy more and leave them in the bag in the drawer"
+    - "Promise a sweet for each carrot"
+  answer: 1
+  explanation: "What is ready and in sight is easy to take. Test it by counting for two days each way. Nobody is pushed to eat. For a child under 4, cook the carrots soft."
 
-- question: "A snack of apple slices with peanut butter provides longer-lasting satiety than an apple alone, because peanut butter adds protein and healthy fat that slow digestion."
+- question: "Apple slices with peanut butter keep many people full longer than the apple alone."
   type: true-false
   answer: true
-  explanation: "Correct. An apple provides fiber and natural sugar but digests relatively quickly on its own. Adding peanut butter introduces protein and healthy fat, both of which slow digestion and trigger satiety hormones. Combining at least two nutrient types (fiber, protein, or healthy fat) significantly extends the time before hunger returns compared to a single-nutrient snack."
+  explanation: "Peanut butter adds protein, which can slow down how fast the stomach empties. It is not for someone with a peanut allergy, so ask first. For a child under 4, grate or cook the apple and spread the peanut butter thinly on soft bread."
 
 - question: "All snacking between meals is harmful to health because it adds extra calories."
   type: true-false
   answer: false
-  explanation: "The healthfulness of snacking depends on what you eat and why. A small, nutrient-dense snack (apple and peanut butter, carrots and hummus) eaten because you are genuinely hungry 2–3 hours after a meal can stabilize blood sugar and prevent overeating at the next meal. The problem is not snacking itself — it is choosing calorie-dense, nutrient-poor processed foods, or eating from habit or boredom rather than genuine hunger."
+  explanation: "Many people, children above all, need something between meals. What, when and how much differs from person to person."
 
-- question: "Why do fiber, protein, and healthy fat each contribute to feeling full longer after a snack? How does this differ from what happens with a sugary processed snack?"
+- question: "Why does an apple with cheese often keep you full longer than candy?"
   type: short-answer
-  answer: "Fiber physically slows digestion; protein triggers satiety hormones and takes longer to break down; healthy fat slows how quickly food leaves the stomach. Together they prevent sharp blood-sugar swings and extend fullness. A sugary processed snack is absorbed rapidly, causes a quick blood-sugar spike and then a crash, which signals hunger again soon after."
-  explanation: "The three nutrients work through different mechanisms but all converge on the same result: slower, more stable energy release. This is why pairing even one of them with a carbohydrate source (apple + peanut butter, carrots + hummus) dramatically outperforms a refined-carbohydrate snack for sustained energy."
+  answer: "The apple has fiber, and the cheese has protein. Both can slow digestion down. Candy is mostly sugar and has little of them."
+  explanation: "People are different, and no food here is forbidden. Other pairs work too: carrots with hummus, or bread with nut butter. Ask about allergies, and for a child under 4 cook carrots soft and grate the apple."
 ```
 
 ## Explainer
 
-From your study of fresh produce, you know how to identify ripe, high-quality fruits and vegetables. That skill connects directly to snack selection because the most satisfying and nutritious snacks are, by and large, minimally processed whole foods — and the quality of those foods depends on how you select them. Understanding why certain snacks work better than others means thinking about how food affects energy and hunger over time, not just in the moment of eating.
+Why do some snacks keep you full longer than others? One reason is fiber. It is a part of plants that your body cannot digest. One kind of fiber turns into a gel that slows digestion. Fruit, vegetables, beans and whole grains have fiber.
 
-The central concept is **satiety** — how long a food keeps you feeling full and energized after eating it. Highly processed snacks like candy, chips, or pastries tend to be high in refined sugar and refined starch, which digest quickly, cause a rapid rise and subsequent drop in blood sugar, and leave you feeling hungry again within an hour. Whole food snacks work differently through three mechanisms. **Fiber** (found in fruits, vegetables, and whole grains) physically slows digestion. **Protein** (in nuts, cheese, yogurt, hard-boiled eggs, and legumes) triggers satiety hormones and digests slowly. **Healthy fat** (in nuts, nut butter, and cheese) further slows gastric emptying. A snack that combines two or three of these — apple slices with peanut butter, carrots and hummus, a small handful of mixed nuts — tends to sustain energy for hours rather than minutes.
+Protein can also slow down how fast the stomach empties. Yogurt, cheese, egg, beans and nuts have protein.
 
-Preparation and accessibility matter as much as what you choose. Cut vegetables sitting ready in a container in the front of the refrigerator are dramatically more likely to be eaten than whole vegetables that require washing and chopping at snack time. Portioning nuts into small amounts in advance helps manage portions since nuts are calorie-dense. Placing washed fruit at eye level rather than hidden in a drawer makes it the first thing you reach for. These are **behavioral design** insights rather than nutritional ones: environment shapes habit, and the difference between choosing a healthy snack and an unhealthy one is often just which option is easiest to grab.
+So two kinds of food together often keep you full longer, such as apple with cheese, or bread with hummus. People are different. One food on its own is a snack too. Sweets and chips are for now and then. No food is bad or forbidden.
 
-A useful habit is matching snacks to your actual hunger level and timing. A small snack combining at least two nutrient types, eaten 2–3 hours after a meal, tends to prevent the sharp hunger that leads to overeating at the next meal. It also helps to notice whether you're genuinely hungry versus bored, tired, or stressed — snacking from habit or emotion provides calories without addressing the actual need. When you find yourself reaching for food between meals, asking "am I actually hungry, and what would genuinely satisfy me?" is the first step toward snack choices you'll feel good about an hour later.
+Food that is washed, cut and in sight is easy to take. Is more of it eaten than of whole food in a drawer? You can try it and count. A grown-up cuts a melon. An older child uses a sharp knife only with a grown-up beside them.
+
+If small children live in your home, a grown-up keeps whole nuts, popcorn and hard candy out of their reach. Whole nuts are not for a child under 4. Advice in the UK says under 5. Ground or thinly spread nuts are fine if there is no allergy.
+
+Egg, cheese, yogurt, dips and cut fruit go back into the cold within 2 hours. You can help by putting them away.
+
+Your body tells you when it is hungry, and a snack is a good answer. Eat it sitting down and drink water with it.
+
+If you feel worried about eating, talk with a grown-up you trust or a doctor. Do the same if somebody stops eating many foods.

@@ -1,0 +1,503 @@
+{
+ "topic": "food-safety-cross-contamination",
+ "understand": {
+  "path": "germs travel from raw meat by hands, tools, drips and cloths to food that nobody cooks",
+  "cook": "cooking one food does not clean the board, the plate or the salad",
+  "low": "raw meat stands lowest in the refrigerator, in a dish",
+  "wash": "soap and hot water after each raw thing; clean plate and clean tongs for cooked food",
+  "who": "raw meat and raw egg are a grown-up job; a child follows the path of the germs, says stop and washes hands"
+ },
+ "can": {
+  "follow": {
+   "claim": "transfer",
+   "does": "follows germs to the place where they matter"
+  },
+  "shelf": {
+   "claim": "recognize",
+   "does": "puts raw food below ready food"
+  },
+  "touch": {
+   "claim": "explain",
+   "does": "finds every place a hand has touched and leaves some out"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "puts a shopping bag away safely"
+  },
+  "stop": {
+   "claim": "explain",
+   "does": "hears the moment when germs move on"
+  }
+ },
+ "errors": {
+  "goes-by-the-look": {
+   "looks": "goes by how it looks from outside",
+   "suggests": "may think you can see heat, germs or danger",
+   "next": "ask: what can we not see here? how could we find out safely?"
+  },
+  "spreads-the-germs": {
+   "looks": "picks a step that moves germs along",
+   "suggests": "may go by what looks clean",
+   "next": "ask: what did that hand, plate or cloth touch before?"
+  },
+  "cooked-so-all-is-safe": {
+   "looks": "thinks cooking one food makes the rest of the meal safe",
+   "suggests": "may not follow the food that was never heated",
+   "next": "ask: which food on this table never got hot?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look at a picture together and ask what it does"
+  },
+  "forgets-the-pull": {
+   "looks": "forgets that water runs down, or where it ends up",
+   "suggests": "may stop at the place where the water leaves the pipe",
+   "next": "ask: and where does it go next?"
+  },
+  "wrong-group": {
+   "looks": "puts it in the wrong group, with no known pattern",
+   "suggests": "may be a slip, a new word or a guess",
+   "next": "read it aloud and ask what would really happen"
+  }
+ },
+ "lines": {
+  "path.mill": "where can germs be now?",
+  "path.mill.why": "the hands got clean, the mill did not; what was touched before the washing must be washed too",
+  "path.board": "which food can make people ill?",
+  "path.board.why": "the oven heated the chicken, not the board and not the tomatoes",
+  "path.plate": "where do they go?",
+  "path.plate.why": "raw juice is still on the first plate; a napkin only spreads it",
+  "path.sauce": "which sauce is safe?",
+  "path.sauce.why": "the sauce in the bowl holds raw juice; spice and lemon do not make it safe",
+  "path.sponge": "what is on the table now?",
+  "path.sponge.why": "the sponge carries what it wiped up; a grown-up uses a paper towel, puts it in the trash, then takes soap and hot water",
+  "path.cart": "what would have helped?",
+  "path.cart.why": "raw fish and meat travel in their own bag, away from food that nobody cooks",
+  "path.tongs": "what is better?",
+  "path.tongs.why": "raw juice sticks to the tongs and goes back on the cooked food",
+  "path.wood": "what keeps their food safe?",
+  "path.wood.why": "both can carry germs; a board with deep grooves is replaced",
+  "path.drip": "what can happen?",
+  "path.drip.why": "cold slows germs down and does not kill them; food that raw juice dripped on goes in the trash; raw meat stands lowest, in a dish",
+  "shelf": "where in the refrigerator?",
+  "shelf.low": "it will be cooked later, and its juice can carry germs | nothing stands below it to drip on",
+  "shelf.up": "it is eaten as it is | nothing raw may drip on it"
+ },
+ "tasks": [
+  {
+   "id": "follow-the-germs",
+   "can": "follow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "path",
+    "items": [
+     {
+      "id": "mill",
+      "show": "A cook with raw beef on the fingers turns the pepper mill, then washes hands. Later you turn the mill and eat an apple.",
+      "a": "On the mill, your hand and the apple",
+      "no": {
+       "Nowhere, since the cook washed": "goes-by-the-look",
+       "Only in the beef": "spreads-the-germs"
+      }
+     },
+     {
+      "id": "board",
+      "show": "Chicken was cut on a board and then cooked to 165°F. Tomatoes were cut on the same board, not washed.",
+      "a": "The tomatoes",
+      "no": {
+       "The chicken": "cooked-so-all-is-safe",
+       "Neither, the oven killed the germs": "cooked-so-all-is-safe"
+      }
+     },
+     {
+      "id": "plate",
+      "show": "Raw burgers lay on a plate. Now they are cooked and come off the grill.",
+      "a": "On a clean plate",
+      "no": {
+       "Back on the same plate, they are hot": "cooked-so-all-is-safe",
+       "On the same plate, wiped with a napkin": "spreads-the-germs"
+      }
+     },
+     {
+      "id": "sauce",
+      "show": "Raw chicken lay in a bowl of sauce all afternoon. A grown-up wants to put sauce on the table for dipping.",
+      "a": "Some set aside before the chicken went in",
+      "no": {
+       "The sauce in the bowl, it is spicy": "goes-by-the-look",
+       "The sauce in the bowl, with lemon added": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "sponge",
+      "show": "Raw egg runs over the counter. Somebody wipes it with the sponge and then wipes the table.",
+      "a": "Germs from the egg",
+      "no": {
+       "Nothing, it was wiped": "goes-by-the-look",
+       "Only soap, a sponge makes its own": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "cart",
+      "show": "In the shopping cart, juice from a pack of fish drips on the grapes.",
+      "a": "A bag of its own for the fish",
+      "no": {
+       "Grapes at the very bottom": "forgets-the-pull",
+       "Rinsing the fish in the shop": "spreads-the-germs"
+      }
+     },
+     {
+      "id": "tongs",
+      "show": "One pair of tongs puts raw sausages on the grill. Later it picks up the cooked ones.",
+      "a": "Clean tongs for the cooked ones",
+      "no": {
+       "Shake the tongs well in between": "spreads-the-germs",
+       "Hold them near the fire for a second": "cooked-so-all-is-safe"
+      }
+     },
+     {
+      "id": "wood",
+      "show": "One family has wooden boards. Another has plastic ones.",
+      "a": "Washing, and one board just for raw meat",
+      "no": {
+       "Wood, since it kills every germ by itself with no washing": "goes-by-the-look",
+       "Plastic, since no germ can stick to it": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "drip",
+      "show": "Raw chicken stands on the top shelf of the refrigerator. Below it is a bowl of salad.",
+      "a": "Juice drips into the salad",
+      "no": {
+       "Nothing, it is cold in there": "goes-by-the-look",
+       "The salad cools the chicken too much": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-shelf",
+   "can": "shelf",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 10,
+   "gen": "sortInto",
+   "params": {
+    "ask": "shelf",
+    "groups": {
+     "low": "lowest shelf, in a dish",
+     "up": "a shelf higher up"
+    },
+    "items": [
+     {
+      "t": "chicken legs from the meat counter",
+      "g": "low",
+      "e": {
+       "up": "spreads-the-germs"
+      }
+     },
+     {
+      "t": "ground beef in its tray",
+      "g": "low",
+      "e": {
+       "up": "spreads-the-germs"
+      }
+     },
+     {
+      "t": "fresh fish fillets",
+      "g": "low",
+      "e": {
+       "up": "spreads-the-germs"
+      }
+     },
+     {
+      "t": "burgers, shaped for tonight",
+      "g": "low",
+      "e": {
+       "up": "spreads-the-germs"
+      }
+     },
+     {
+      "t": "a frozen turkey, set there to thaw",
+      "g": "low",
+      "e": {
+       "up": "spreads-the-germs"
+      }
+     },
+     {
+      "t": "bacon, not cooked yet",
+      "g": "low",
+      "e": {
+       "up": "spreads-the-germs"
+      }
+     },
+     {
+      "t": "pork chops for tomorrow",
+      "g": "low",
+      "e": {
+       "up": "spreads-the-germs"
+      }
+     },
+     {
+      "t": "shrimp, still gray",
+      "g": "low",
+      "e": {
+       "up": "spreads-the-germs"
+      }
+     },
+     {
+      "t": "chicken in a spicy sauce, for the grill",
+      "g": "low",
+      "e": {
+       "up": "spreads-the-germs"
+      }
+     },
+     {
+      "t": "sausages that must be fried first",
+      "g": "low",
+      "e": {
+       "up": "spreads-the-germs"
+      }
+     },
+     {
+      "t": "carrot sticks, washed",
+      "g": "up",
+      "e": {
+       "low": "wrong-group"
+      }
+     },
+     {
+      "t": "leftover roast chicken",
+      "g": "up",
+      "e": {
+       "low": "wrong-group"
+      }
+     },
+     {
+      "t": "sliced ham for sandwiches",
+      "g": "up",
+      "e": {
+       "low": "wrong-group"
+      }
+     },
+     {
+      "t": "cooked shrimp with dip",
+      "g": "up",
+      "e": {
+       "low": "wrong-group"
+      }
+     },
+     {
+      "t": "a bowl of salad",
+      "g": "up",
+      "e": {
+       "low": "wrong-group"
+      }
+     },
+     {
+      "t": "washed grapes",
+      "g": "up",
+      "e": {
+       "low": "wrong-group"
+      }
+     },
+     {
+      "t": "cold pizza from yesterday",
+      "g": "up",
+      "e": {
+       "low": "wrong-group"
+      }
+     },
+     {
+      "t": "yogurt",
+      "g": "up",
+      "e": {
+       "low": "wrong-group"
+      }
+     },
+     {
+      "t": "chocolate pudding",
+      "g": "up",
+      "e": {
+       "low": "wrong-group"
+      }
+     },
+     {
+      "t": "boiled eggs",
+      "g": "up",
+      "e": {
+       "low": "wrong-group"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sticky-note-path",
+   "can": "touch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "meal": "chicken in a pan, with salt and oil",
+      "touch": "the faucet, the salt, the oil, the stove knob, the drawer"
+     },
+     {
+      "meal": "burgers in a bun",
+      "touch": "the refrigerator door, the pepper, the pan, the bag of buns, the phone"
+     },
+     {
+      "meal": "fish with lemon",
+      "touch": "the board, the spoon, the lemon, the oven door, the towel"
+     }
+    ]
+   },
+   "materials": "A clean new sponge as pretend raw meat, sticky notes or bits of paper, and sheets of paper with the name or a drawing of each thing in a kitchen: {touch}",
+   "setup": "lay the sheets on a table | this is the pretend kitchen | you play the cook who makes {meal} | pick up the sponge and go on as usual, touching the sheets | your child puts a note on every sheet the cook touches after that, until the cook pretends to wash hands at the faucet",
+   "ask": "\"Count the notes | which of these does somebody touch with clean hands later?\" | then change the plan: \"What could the cook set out before?\" | play it again and try to get down to two notes | ask, \"When does the cook wash hands?\" (Right after the raw meat, before anything else.)",
+   "watch": [
+    {
+     "see": "sets salt, oil and pan out first",
+     "means": "your child may see how to stop the path before it starts",
+     "next": "ask, \"What could the cook do with only one hand on the meat?\""
+    },
+    {
+     "see": "puts a note on the faucet",
+     "means": "sharp eyes: it is easy to miss",
+     "next": "ask, \"How can the cook turn it on, then?\" (With an elbow or a paper towel.)"
+    },
+    {
+     "see": "thinks the cook did it wrong",
+     "means": "everybody touches this much",
+     "next": "say, \"Nobody is careless | the path is just invisible.\""
+    }
+   ],
+   "safety": "A sponge and paper only, no real meat"
+  },
+  {
+   "id": "unpack-the-shopping",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "bag": "ground beef, lettuce, cheese, buns, strawberries",
+      "low": "the beef"
+     },
+     {
+      "bag": "fish fillets, yogurt, cucumbers, rice, grapes",
+      "low": "the fish"
+     },
+     {
+      "bag": "a whole chicken, milk, cooked ham, apples, eggs",
+      "low": "the chicken; the eggs stay in their carton"
+     },
+     {
+      "bag": "frozen shrimp, not cooked, for tomorrow, butter, a cake with cream, carrots, bread",
+      "low": "the shrimp, thawing in a bowl"
+     }
+    ]
+   },
+   "materials": "slips of paper, one word on each | a drawing of a refrigerator with three shelves",
+   "setup": "write these on slips: {bag}",
+   "ask": "your child lays each slip on a shelf or beside the refrigerator and says why | lowest, in a dish: {low} | ask, \"What is right above it? | what would happen if it leaked? | which things were in the same bag in the shop? | how would you pack them?\"",
+   "watch": [
+    {
+     "see": "puts the raw thing lowest and gives the reason",
+     "means": "may think about drips and not only the rule",
+     "next": "ask: and if the bottom has only a drawer with fruit? (raw meat goes in a dish with a rim, on the shelf above, tightly wrapped)"
+    },
+    {
+     "see": "sorts by size or by what fits",
+     "means": "that is how most people do it",
+     "next": "ask: which one could leak?"
+    },
+    {
+     "see": "says cooked chicken goes low too",
+     "means": "may go by the word chicken",
+     "next": "ask: will this one be heated again before we eat it?"
+    }
+   ],
+   "safety": "slips only | A grown-up puts real raw meat away"
+  },
+  {
+   "id": "stop-the-story",
+   "can": "stop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "Sam washes hands. Sam puts raw chicken in the pan. Sam takes the bread out of the bag. Sam washes hands. Sam makes a sandwich with the bread",
+      "stop": "at the bread: the hands had just held raw chicken"
+     },
+     {
+      "story": "Kim forms burgers and washes hands with soap. Kim grills them until 160°F. Kim puts them back on the plate where the raw ones lay. Kim serves them",
+      "stop": "at the plate: raw juice is still on it"
+     },
+     {
+      "story": "Lee cuts lettuce first. Then Lee cuts raw fish on the same board. Lee washes the board, the knife and both hands with soap. Lee cuts a lemon",
+      "stop": "nowhere: every step is safe, since the lettuce came first and all was washed"
+     },
+     {
+      "story": "Ana cracks eggs into a bowl, and some egg runs onto the counter. Ana wipes it up with a cloth. Ana dries the clean glasses with the same cloth. Ana washes hands",
+      "stop": "at the glasses: the cloth had wiped up raw egg"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "read slowly, one sentence at a time: {story} | your child claps when germs move to a place where nobody will cook them",
+   "ask": "after the clap ask: from where to where? what should come in between? | answer: {stop} | then your child tells you a story with one mistake, or with none",
+   "watch": [
+    {
+     "see": "claps at the right moment and names the path",
+     "means": "may follow the germs in the head",
+     "next": "ask for a story that is hard to catch"
+    },
+    {
+     "see": "claps at every raw thing",
+     "means": "may think raw meat itself is the mistake",
+     "next": "say: raw meat is fine; what does it touch next?"
+    },
+    {
+     "see": "waits for the end",
+     "means": "stories have a bigger mistake at the end, as a rule",
+     "next": "read it again and stop after each sentence"
+    }
+   ],
+   "safety": "talk only | names in the stories are made up"
+  }
+ ],
+ "left_out": {
+  "practice with raw chicken": "the page asks for it; raw meat stays with the grown-up",
+  "cocoa on the hands": "the page on kitchen safety and hygiene has it"
+ },
+ "sources": [
+  "https://www.cdc.gov/food-safety/prevention/index.html",
+  "https://extension.umaine.edu/publications/?p=33734",
+  "https://brunswick.ces.ncsu.edu/news/cutting-boards-that-make-the-cut (summary only: plastic is easier to sanitize after meat)",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling (from practice/SAFETY-FACTS.md, not opened again)"
+ ]
+}

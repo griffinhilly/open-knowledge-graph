@@ -1,0 +1,259 @@
+{
+ "topic": "art-from-nature",
+ "understand": {
+  "shape": "a leaf or stick already has a shape, and that shape can give the idea",
+  "choose": "some finds suit a job better than others: stiff, bendy, wide, soft",
+  "order": "finds can be set out by one thing that changes a little each time",
+  "short": "art made outdoors with nothing stuck down changes and goes; that is part of it"
+ },
+ "can": {
+  "see": {
+   "claim": "produce",
+   "does": "turns one find into something by turning it, drawing round it or adding to it"
+  },
+  "choose": {
+   "claim": "explain",
+   "does": "chooses a find for what it can do, and tries it out"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "sets finds in order by size, length or color"
+  },
+  "leave": {
+   "claim": "explain",
+   "does": "says what may happen to a picture left outdoors, then looks"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "what-is-it-already",
+   "can": "see",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "base": [
+      "a sheet of paper and a crayon, for drawing what is missing",
+      "a clear patch of ground and other loose finds, for adding on"
+     ]
+    },
+    "rows": [
+     {
+      "find": "a dry leaf that has curled up",
+      "idea1": "a boat",
+      "idea2": "a cave for an ant"
+     },
+     {
+      "find": "a short twig with a fork in it",
+      "idea1": "someone with two legs",
+      "idea2": "the horns of a deer"
+     },
+     {
+      "find": "a leaf with a long stalk",
+      "idea1": "a fish with a thin tail",
+      "idea2": "a kite on a string"
+     },
+     {
+      "find": "a loose piece of bark from the ground",
+      "idea1": "a sleepy crocodile",
+      "idea2": "a bumpy road"
+     }
+    ]
+   },
+   "materials": "{find} | {base}",
+   "setup": "lay the find in the middle | loose finds only, nothing picked",
+   "ask": "say: turn it round slowly. what could it be? | wait | if stuck, offer two ideas: {idea1}, or {idea2}? | then: what does it need?",
+   "watch": [
+    {
+     "see": "turns it and sees something in it",
+     "means": "the shape gave the idea",
+     "next": "ask: what else does it need?"
+    },
+    {
+     "see": "says it is just what it is",
+     "means": "true, and fair",
+     "next": "turn it upside down, say what you see, then wait"
+    },
+    {
+     "see": "sees something you cannot see",
+     "means": "it is their idea",
+     "next": "ask: show me which part is which"
+    },
+    {
+     "see": "would rather go and find more",
+     "means": "collecting can be the best part",
+     "next": "go along; look for one with an odd shape"
+    }
+   ],
+   "safety": "small pieces: choking risk under 3 or if child mouths things | only plants you know are safe, fallen and dead leaves too; poison ivy and its relatives can give a rash even when dead | look, do not taste: berries, mushrooms, seeds and many plants can make people ill | no berries or mushrooms; nothing in the mouth; no climbing plants from trunks (poison ivy, dead ones too) | wash hands after | outdoors: hold hands near streets, stay away from water | check the ground first for glass and dog mess | soil near old painted walls or busy roads can hold lead: choose another place | sticks: short ones, keep points away from eyes, no running with them | crayon bits and marker caps: choking risk under 3 or if child mouths things | after grass, leaf piles or woods: check child for ticks"
+  },
+  {
+   "id": "good-for-the-job",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "extra": "two shoes",
+      "start": "set the shoes a hand apart",
+      "wish": "the toy wants to get from one shoe to the other. it needs a bridge",
+      "test": "lay it across the gap and let go. does it stay up?",
+      "works": "a stick or a stiff piece of bark that is longer than the gap"
+     },
+     {
+      "extra": "nothing else",
+      "start": "lay the toy on bare ground",
+      "wish": "the toy is tired of the hard ground. it needs a soft bed",
+      "test": "press the bed with a flat hand. does it feel softer than the ground?",
+      "works": "a heap of dry grass or several leaves"
+     },
+     {
+      "extra": "a spoon and a little water",
+      "start": "sit the toy on dry ground",
+      "wish": "it is going to rain. the toy needs a roof",
+      "test": "drip one spoonful of water on top. is the toy still dry underneath?",
+      "works": "one wide leaf, or several that overlap; a few drops may get in"
+     }
+    ]
+   },
+   "materials": "a washable toy too big to fit in a mouth | {extra}",
+   "setup": "{start} | an outdoor place with loose leaves, sticks or dry grass on the ground",
+   "ask": "say: {wish} | ask: what could we use from the ground? | let child look and try | test it together: {test} | ask: why was that a good one? | things that often work: {works}",
+   "watch": [
+    {
+     "see": "tries a find, then changes it for a better one",
+     "means": "may be thinking about what it can do",
+     "next": "ask: what was wrong with the first one?"
+    },
+    {
+     "see": "chooses one that works but cannot say why",
+     "means": "may know it by hand before words",
+     "next": "hold it next to one that fails: which is stiffer, wider or softer?"
+    },
+    {
+     "see": "chooses the prettiest one",
+     "means": "may be choosing by looks | a fair way to choose for art",
+     "next": "say: let us try it, and see what happens"
+    },
+    {
+     "see": "brings one after another without trying them",
+     "means": "may be enjoying the collecting",
+     "next": "ask for just one, and test it at once"
+    }
+   ],
+   "safety": "small pieces: choking risk under 3 or if child mouths things | only plants you know are safe, fallen and dead leaves too; poison ivy and its relatives can give a rash even when dead | look, do not taste: berries, mushrooms, seeds and many plants can make people ill | no berries or mushrooms; nothing in the mouth; no climbing plants from trunks (poison ivy, dead ones too) | wash hands after | outdoors: hold hands near streets, stay away from water | check the ground first for glass and dog mess | soil near old painted walls or busy roads can hold lead: choose another place | sticks: short ones, keep points away from eyes, no running with them | wash the toy after | after grass, leaf piles or woods: check child for ticks"
+  },
+  {
+   "id": "a-little-more-each-time",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "finds": "6 loose leaves of clearly different sizes, one from the middle of the order kept back",
+      "order": "from the smallest to the biggest"
+     },
+     {
+      "finds": "6 sticks, each clearly longer than the last and none longer than your forearm, one from the middle of the order kept back",
+      "order": "from the shortest to the longest"
+     },
+     {
+      "finds": "6 loose leaves from pale to dark, one from the middle of the order kept back",
+      "order": "from the lightest to the darkest"
+     }
+    ]
+   },
+   "materials": "{finds}",
+   "setup": "mixed up in a heap | you help to collect them, loose ones only",
+   "ask": "ask: can you put them in a line that goes {order}? | then: where would this one go? hand over the one you kept back | answer: it fits where the ones on each side of it are close to it",
+   "watch": [
+    {
+     "see": "puts them in order and finds a place for the extra one",
+     "means": "may be comparing each one with its neighbors",
+     "next": "make the line curl round like a snail shell"
+    },
+    {
+     "see": "gets the two ends right and the middle mixed",
+     "means": "may be thinking in two groups",
+     "next": "hold two from the middle side by side: which goes first?"
+    },
+    {
+     "see": "starts from the other end",
+     "means": "just as right",
+     "next": "read the line both ways together"
+    },
+    {
+     "see": "makes a pattern or a picture instead",
+     "means": "a different idea, and fine as art",
+     "next": "enjoy it; try the order another day with only three"
+    }
+   ],
+   "safety": "small pieces: choking risk under 3 or if child mouths things | only plants you know are safe, fallen and dead leaves too; poison ivy and its relatives can give a rash even when dead | look, do not taste: berries, mushrooms, seeds and many plants can make people ill | no berries or mushrooms; nothing in the mouth; no climbing plants from trunks (poison ivy, dead ones too) | wash hands after | outdoors: hold hands near streets, stay away from water | check the ground first for glass and dog mess | soil near old painted walls or busy roads can hold lead: choose another place | sticks: short ones, keep points away from eyes, no running with them | after grass, leaf piles or woods: check child for ticks"
+  },
+  {
+   "id": "leave-it-and-look",
+   "can": "leave",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "under a bench",
+      "out in the open",
+      "in a corner out of the wind"
+     ]
+    }
+   },
+   "materials": "loose leaves, short sticks and dry grass from the ground",
+   "setup": "in a place where you may leave things and can come back, off paths and steps | {place}",
+   "ask": "child makes any picture or heap they like, nothing stuck down | ask: if we leave it here, what will it look like tomorrow? | come back and look | ask: what changed? what might have done that? | ideas for you: wind, rain, feet, animals | no change is a finding too",
+   "watch": [
+    {
+     "see": "guesses, then looks and tells what changed",
+     "means": "may be linking what they see with a cause",
+     "next": "ask: what will it look like after one more night?"
+    },
+    {
+     "see": "says it will stay just the same",
+     "means": "may not have seen things blow away yet",
+     "next": "blow on one leaf together, then ask again"
+    },
+    {
+     "see": "is upset that it has gone",
+     "means": "it mattered to them",
+     "next": "say so; look for the pieces, or make a new one"
+    },
+    {
+     "see": "wants to take it home",
+     "means": "fine; carry one or two pieces",
+     "next": "take a photo or draw it before you go"
+    }
+   ],
+   "safety": "only plants you know are safe, fallen and dead leaves too; poison ivy and its relatives can give a rash even when dead | look, do not taste: berries, mushrooms, seeds and many plants can make people ill | no berries or mushrooms; nothing in the mouth; no climbing plants from trunks (poison ivy, dead ones too) | wash hands after | outdoors: hold hands near streets, stay away from water | check the ground first for glass and dog mess | soil near old painted walls or busy roads can hold lead: choose another place | sticks: short ones, keep points away from eyes, no running with them | small pieces: choking risk under 3 or if child mouths things | after grass, leaf piles or woods: check child for ticks"
+  }
+ ],
+ "left_out": {
+  "any score for the picture": "there is no correct one",
+  "leaf prints": "covered by printing and by texture rubbings",
+  "looking closely at colors": "covered by colors in nature",
+  "stacking stones": "they can fall on fingers and toes, and moving stones disturbs small animals",
+  "picking flowers": "loose finds are enough"
+ }
+}

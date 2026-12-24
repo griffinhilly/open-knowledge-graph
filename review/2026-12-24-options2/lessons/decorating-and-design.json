@@ -1,0 +1,17 @@
+{
+ "id": "decorating-and-design",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"To throw it away\", \"To change how it looks by adding colors, patterns, or special touches\", \"To break it into pieces\", \"To hide it\"]",
+   "new": "  options: [\"To throw it away\", \"To change how it looks\", \"To break it into pieces\", \"To hide it\"]",
+   "why": "Question 1: the right option was clearly the longest."
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"Crumple it up\", \"Draw colorful designs and add stickers to it\", \"Leave it completely blank\", \"Tear it in half\"]",
+   "new": "  options: [\"Crumple it up\", \"Draw designs and add stickers\", \"Leave it completely blank\", \"Tear it in half\"]",
+   "why": "Question 2: the right option was clearly the longest."
+  }
+ ]
+}

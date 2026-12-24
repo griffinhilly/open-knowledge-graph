@@ -1,0 +1,151 @@
+{
+ "title": "Imagination and reality",
+ "intro": "Your child is learning that imagination is having something in mind that you do not see or hear now, and that reality is there whether anybody thinks of it or not. Plans, guesses and memories mix both, so they need checking.",
+ "errors": {
+  "unseen-is-unreal": {
+   "means": "Your child may take something that cannot be seen for imagined. Seeing can feel like the proof.",
+   "next": "Ask, \"How could we find out that it is there?\""
+  },
+  "thing-and-its-picture": {
+   "means": "Your child may be mixing the drawing, the actor or the book with what they show. Both have the same name.",
+   "next": "Ask, \"Could you touch it? What exactly?\""
+  },
+  "plan-is-real": {
+   "means": "Your child may take a plan for something that is there already. It may feel quite sure.",
+   "next": "Ask, \"Could it still turn out another way?\""
+  },
+  "feeling-is-unreal": {
+   "means": "Your child may think that a feeling about something made up is not real, because the story is made up.",
+   "next": "Ask, \"Did your heart beat faster?\""
+  },
+  "guess-is-fact": {
+   "means": "Your child may take a guess for a fact. The picture in the mind is so clear.",
+   "next": "Ask, \"Who saw it? How could one check?\""
+  },
+  "all-or-nothing": {
+   "means": "Your child may take the whole thing for true or for false. A mix is harder to hold.",
+   "next": "Ask, \"Which part is sure? Which is not?\""
+  }
+ },
+ "tasks": {
+  "there-or-in-mind": {
+   "title": "There, or in the mind?",
+   "about": "This checks whether your child can tell what is there from what is only in the mind."
+  },
+  "what-do-we-know": {
+   "title": "What do we know?",
+   "about": "This checks whether your child can find what was only guessed, planned or added."
+  },
+  "draw-it-then-look": {
+   "title": "Draw it, then look",
+   "materials": "Paper and pencils. Also {thing}, out of sight at first.",
+   "setup": "Say, \"Draw {thing} from memory, as exactly as you can. No looking.\"",
+   "say": "You both draw, each on your own paper. \"Put a star on what you are quite sure of.\" Then look at the real one. Ask, \"What did your mind add? What did it leave out? Was a starred part wrong?\" Draw it again while looking. Ask, \"How well do we know things that we see every day?\" Then say, \"This was about small things. If somebody hurts or scares you, tell me or another grown-up you trust. You need no proof and need not be sure.\"",
+   "watch": [
+    {
+     "see": "Finds their own mistakes with interest.",
+     "means": "Your child can check a picture in the mind.",
+     "next": "Ask, \"Where else could that happen, when two people tell of the same thing?\""
+    },
+    {
+     "see": "Was sure of something that was not so.",
+     "means": "That is usual, with grown-ups too.",
+     "next": "Say, \"Being sure and being right are two things.\""
+    },
+    {
+     "see": "Is unhappy with the drawing.",
+     "means": "Your child may think it is about drawing well.",
+     "next": "Say, \"Mine is wrong in more places. This is a game about memory.\""
+    },
+    {
+     "see": "Tells you, in words or play, that someone has hurt or scared them, touched private parts, or asked for a secret like that.",
+     "means": "Your child needs you to stay calm, believe and act.",
+     "next": "Do these in this order. 1. Stay calm and keep your voice low. 2. Listen and let your child use their own words. Do not press for details or fill in gaps. 3. Say, \"I believe you. It is not your fault. Thank you for telling me.\" 4. Do not promise to keep it secret. Say, \"I will do all I can to keep you safe.\" 5. Keep your child away from the person who may have done it. 6. Report it at once. Call 911 if there is danger now. If not, report it to local or state child-protection services or police. For their number or advice, call Childhelp at 1-800-422-4453, day or night, or text GO to it. Childhelp gives advice but takes no reports. You do not need proof. 7. Write down your child's own words as soon as you can, away from your child. 8. Ask your child's doctor or a children's advocacy center for care, and get support for yourself."
+    }
+   ],
+   "safety": "Coins and small things are a choking risk for a child under 3 or one who mouths things."
+  },
+  "walk-through-it-first": {
+   "title": "Walk through it first",
+   "materials": "Paper and a pencil.",
+   "setup": "Soon you will really do this: {what}.",
+   "say": "\"Close your eyes and walk through it in your mind, step by step, aloud.\" You write the steps. Make two marks: sure, and only pictured. Ask, \"What could go another way? What do we do then?\" Do it for real, the same day if you can. Afterward look at the list and ask, \"What came as pictured? What did not?\"",
+   "watch": [
+    {
+     "see": "Thinks of something that could go wrong and of a way out.",
+     "means": "Your child is using imagination to prepare.",
+     "next": "Say, \"That helped us.\""
+    },
+    {
+     "see": "Pictures only the nice parts.",
+     "means": "Your child is looking forward.",
+     "next": "Ask, \"And if something is missing or breaks?\""
+    },
+    {
+     "see": "Pictures only trouble.",
+     "means": "Your child may be worried.",
+     "next": "Ask for one good thing and one thing you can do. Do not go on if it gets worse."
+    },
+    {
+     "see": "Sees it come out quite differently.",
+     "means": "Plans do that.",
+     "next": "Ask, \"What could we not have known?\""
+    }
+   ],
+   "safety": "Before you start: {safe}."
+  },
+  "half-real-place": {
+   "title": "Half real, half made up",
+   "materials": "Paper and pencils.",
+   "setup": "Think up {thing}.",
+   "say": "\"It has two parts that are real and one that is made up. Draw it or tell it.\" The other one guesses which part is made up, and asks questions. Look up what neither of you is sure about. Swap. Nobody marks it.",
+   "watch": [
+    {
+     "see": "Makes the made-up part sound real, and a real one not.",
+     "means": "Your child is playing with the border.",
+     "next": "Say, \"You nearly had me. How could I have checked?\""
+    },
+    {
+     "see": "Makes up everything.",
+     "means": "Imagination is running ahead.",
+     "next": "That is fine. Then ask for two real things in it."
+    },
+    {
+     "see": "Believes in the made-up part after a while.",
+     "means": "That happens to people.",
+     "next": "Say, \"It is good to know where it came from.\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "mind": "Is this really there, or only in somebody's mind so far? Tap one. Then tap the check mark.",
+  "mind.r": "It is there, or it happened, whether anybody thinks of it or not.",
+  "mind.m": "Somebody pictures it. Nobody could go there and find it now.",
+  "mind.r1": "Nobody sees it with bare eyes, but a microscope shows it.",
+  "mind.r2": "You never see it from here, but spacecraft have taken photos of it.",
+  "mind.r3": "You may have been truly afraid. The bear was only in the dream.",
+  "mind.r4": "The plan may be good, but the party has not happened.",
+  "mind.r5": "Playing with an invisible friend is fine. The friend lives in the mind of the one who plays.",
+  "mind.r6": "Something scratches, and that is real. The mouse is a guess until somebody looks.",
+  "know.picnic": "What may have happened? Tap one. Then tap the check mark.",
+  "know.picnic.why": "Memories are true in many parts and still change. Nobody has to be lying.",
+  "know.wave": "What is only Max's idea? Tap one. Then tap the check mark.",
+  "know.wave.why": "Max saw that Lea did not wave. The reason is a guess, and Max can ask Lea.",
+  "know.film": "What is a fair guess? Tap one. Then tap the check mark.",
+  "know.film.why": "\"Based on\" means that a true story was the start. Films add and change things.",
+  "know.shark": "What do we know? Tap one. Then tap the check mark.",
+  "know.shark.why": "Pictures can be made up or changed. Look for who made it and whether others report it.",
+  "know.stage": "What is real right now? Tap one. Then tap the check mark.",
+  "know.stage.why": "The play has not happened yet. The feeling is there, and it counts.",
+  "know.bridge": "What did the trying show? Tap one. Then tap the check mark.",
+  "know.bridge.why": "Imagine, try, change: that is how inventors work.",
+  "know.noise": "What was real from the start? Tap one. Then tap the check mark.",
+  "know.noise.why": "Tim heard something. What it was, Tim added.",
+  "know.book": "What is true? Tap one. Then tap the check mark.",
+  "know.book.why": "Made-up stories can bring real feelings.",
+  "know.told": "Where may Zoe's picture come from? Tap one. Then tap the check mark.",
+  "know.told.why": "Hardly anybody remembers being one. The mind makes a picture out of what it hears. That is so with small things like a haircut. If somebody hurt you, tell. You need no proof."
+ }
+}

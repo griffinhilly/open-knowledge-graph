@@ -1,0 +1,191 @@
+{
+ "title": "Email basics",
+ "intro": "The learner is practicing who gets an email and who can see that, when to answer everybody, and how to write a subject line that says what the email is about.",
+ "errors": {
+  "bcc-is-seen": {
+   "means": "Cc and Bcc can look alike.",
+   "next": "Act it out with paper and ask, \"Whose sheet shows the name?\""
+  },
+  "bcc-sees-nothing": {
+   "means": "The learner may think that blind goes both ways.",
+   "next": "Say, \"Blind is what the others are.\""
+  },
+  "cc-is-hidden": {
+   "means": "Cc and Bcc can look alike.",
+   "next": "Ask, \"What does the B stand for?\" It stands for blind."
+  },
+  "gone-when-erased": {
+   "means": "It vanishes from the learner's own list, so it may seem gone.",
+   "next": "Ask, \"Who else has a copy?\""
+  },
+  "writes-to-everybody": {
+   "means": "Reply all stands close to Reply.",
+   "next": "Ask, \"Who needs to know this?\""
+  },
+  "leaves-people-out": {
+   "means": "The learner may be used to talking with one person.",
+   "next": "Ask, \"Who would come at the wrong time now?\""
+  },
+  "empty-subject": {
+   "means": "The writer knows what is inside, so it may seem enough.",
+   "next": "Ask, \"What would you expect to find in it?\""
+  },
+  "good-subject-refused": {
+   "means": "The learner may expect a whole sentence.",
+   "next": "Ask, \"Do you know what it is about?\""
+  },
+  "trusts-the-name": {
+   "means": "A name can look like a signature.",
+   "next": "Say, \"Any name can stand there.\" Ask the person another way."
+  },
+  "another-guess": {
+   "means": "This may be a guess.",
+   "next": "Read it again together and ask, \"Which words matter?\""
+  }
+ },
+ "tasks": {
+  "who-sees-what": {
+   "title": "Who sees what?",
+   "about": "This checks whether the learner can say who sees what in an email."
+  },
+  "reply-or-reply-all": {
+   "title": "Reply or Reply all",
+   "about": "This checks whether the learner can choose Reply or Reply all."
+  },
+  "does-the-subject-say-it": {
+   "title": "Does the subject say it?",
+   "about": "This checks whether the learner can tell a clear subject line from an empty one."
+  },
+  "email-on-paper": {
+   "title": "Email on paper",
+   "materials": "Three sheets of paper, a pencil, and two people or two toys called Ben and Cleo.",
+   "setup": "The learner is the mail program and gets this order: {plan}. The message is short, for example: the game is on Friday.",
+   "say": "Say, \"Write one sheet for each person. Put only the names that person may see on top.\" The learner hands them out. Ask Ben and Cleo in turn, \"Who else got it?\" Answer: {truth}. Then Ben says, \"Reply all!\" Ask, \"Who gets the answer?\" Answer: {all}.",
+   "watch": [
+    {
+     "see": "Writes different names on the two sheets for Bcc.",
+     "means": "The learner may see that the program makes different copies.",
+     "next": "Ask, \"Why would somebody want that? When would it be unfair?\""
+    },
+    {
+     "see": "Writes Bcc and the name on every sheet.",
+     "means": "That is natural, since it stands so in your own window.",
+     "next": "Say, \"Only the writer sees that line.\""
+    },
+    {
+     "see": "Leaves the sheet for the Bcc person without any name.",
+     "means": "The learner may think blind works both ways.",
+     "next": "Say, \"The others are blind, not Cleo.\""
+    },
+    {
+     "see": "Says: that is sneaky.",
+     "means": "It can be.",
+     "next": "Say, \"It is fair for hiding addresses, less so for secret listeners.\""
+    }
+   ],
+   "safety": "Use made-up examples only: no real names, addresses, passwords or accounts. If a real message worries the learner, do not answer it and do not erase it. Show it to a grown-up or somebody trusted.",
+   "values": {
+    "To: Ben. Cc: Cleo": "To: Ben. Cc: Cleo",
+    "To: Ben. Bcc: Cleo": "To: Ben. Bcc: Cleo",
+    "only you; Ben cannot know about Cleo": "only you, because Ben cannot know about Cleo",
+    "the sheet for Ben shows only Ben; the sheet for Cleo shows Ben too": "the sheet for Ben shows only Ben, and the sheet for Cleo shows Ben too",
+    "each sheet shows only the name of the sender; neither learns of the other": "each sheet shows only the name of the sender, and neither learns of the other",
+    "both sheets show both names, and both should answer": "both sheets show both names, and both should answer"
+   }
+  },
+  "one-email-that-works": {
+   "title": "One email that works",
+   "materials": "Paper, or a writing program. Do not use the mail program.",
+   "setup": "The task: {goal}. The names are made up. The address is one like library@example.com.",
+   "say": "Say, \"Write a subject, a greeting, what it is about, what to do and by when, and a name.\" Read it aloud. The reader plays the person who gets it and answers only what the email makes clear. Then change one thing. For real emails, put the address in last, so that nothing goes off half done.",
+   "watch": [
+    {
+     "see": "Gives the reader all that is needed to answer at once.",
+     "means": "The email may have all it needs.",
+     "next": "Ask, \"Which line could go?\""
+    },
+    {
+     "see": "Puts the wish at the very end or not at all.",
+     "means": "Politeness can hide it.",
+     "next": "Ask, \"What should I do now?\" Put that near the top."
+    },
+    {
+     "see": "Writes as in a chat, without a greeting.",
+     "means": "That is fine among friends.",
+     "next": "Ask, \"How would you write to somebody you do not know?\""
+    },
+    {
+     "see": "Writes everything in capitals or with many marks.",
+     "means": "The learner wants to be noticed.",
+     "next": "Say, \"It reads like shouting.\""
+    },
+    {
+     "see": "Writes one long line without a subject.",
+     "means": "The subject is new to the learner.",
+     "next": "Cover the email and ask, \"What is it about?\""
+    }
+   ],
+   "safety": "Nothing is really sent. A child sends email only together with a grown-up, to people the grown-up knows. Put no home address, school or password in it."
+  },
+  "sort-the-inbox": {
+   "title": "Sort the inbox",
+   "materials": "Twelve paper slips, a pencil, and boxes or plates.",
+   "setup": "Write made-up emails on the slips, with sender and subject: a bill, a bus change, two advertisements, a birthday, a note from the library, a question from a friend, a false prize, and four of your own. The way of sorting: {rule}.",
+   "say": "Say, \"Sort them and tell me why.\" Then ask, \"Can you find the note from the library? How long did it take?\" Ask, \"Which slip would you not open at all? Why?\"",
+   "watch": [
+    {
+     "see": "Asks what must be done, not only who wrote.",
+     "means": "The learner may be sorting by use.",
+     "next": "Ask, \"What happens to a slip after you have answered it?\""
+    },
+    {
+     "see": "Makes a box for every slip.",
+     "means": "Then nothing is easier to find.",
+     "next": "Try with half the boxes."
+    },
+    {
+     "see": "Opens the false prize.",
+     "means": "Curiosity is normal.",
+     "next": "Ask, \"Did you enter any game? Who gains if you click?\""
+    },
+    {
+     "see": "Sorts in another way that works.",
+     "means": "There is no single right way.",
+     "next": "Test it and see who finds a slip faster."
+    },
+    {
+     "see": "Has a rule that puts one slip in the wrong place.",
+     "means": "Rules do that.",
+     "next": "Ask, \"How would you notice it in real life?\""
+    }
+   ],
+   "safety": "Use made-up examples only: no real names, addresses, passwords or accounts. If a real message worries the learner, do not answer it and do not erase it. Show it to a grown-up or somebody trusted. Keep slips away from a child under 3 or one who puts things in the mouth."
+  }
+ },
+ "lines": {
+  "see.bcc": "Does Ben see that Cleo got it? Tap one. Then tap the check mark.",
+  "see.bcc.why": "Bcc is hidden from all others.",
+  "see.cc": "Does Ben see that Cleo got it? Tap one. Then tap the check mark.",
+  "see.cc.why": "Cc is open. Everybody sees the names in To and Cc.",
+  "see.back": "What does Cleo see? Tap one. Then tap the check mark.",
+  "see.back.why": "The Bcc person gets the whole email with the names in To and Cc.",
+  "see.two": "What does Cleo know about Dan? Tap one. Then tap the check mark.",
+  "see.two.why": "Each Bcc person is hidden from the other ones too.",
+  "see.reveal": "What happens? Tap one. Then tap the check mark.",
+  "see.reveal.why": "Reply all goes to the sender and the shown names. So Ben learns that Cleo had the email.",
+  "see.erase": "Does Ben still have it? Tap one. Then tap the check mark.",
+  "see.erase.why": "Erasing cleans your list, not the lists of others.",
+  "see.forward": "Who may read it in the end? Tap one. Then tap the check mark.",
+  "see.forward.why": "An email can be sent on. Write nothing that must never be seen.",
+  "see.file": "What do you do? Tap one. Then tap the check mark.",
+  "see.file.why": "A known name can be faked, or somebody has taken over your friend's account.",
+  "see.many": "Which field is best for the addresses? Tap one. Then tap the check mark.",
+  "see.many.why": "Bcc keeps private the addresses of people who do not know each other.",
+  "reply": "An email went to the whole team. Who gets your answer? Tap one. Then tap the check mark.",
+  "reply.one": "It is for the sender and you. Forty others would have to erase it.",
+  "reply.all": "The others would plan wrongly if they did not know.",
+  "subj": "You see only this subject line. Do you know what it is about? Tap one. Then tap the check mark.",
+  "subj.yes": "It names the thing, often with a day or what you should do.",
+  "subj.no": "It fits a thousand emails, so nobody can find it again."
+ }
+}

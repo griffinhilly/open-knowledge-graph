@@ -1,0 +1,547 @@
+{
+ "topic": "comets-asteroids-meteors",
+ "understand": {
+  "names": "asteroid: rock or metal going round the sun; comet: ice, dust and rock; meteor: a streak of light in our air; meteorite: a piece that landed",
+  "place": "the name of a space rock changes with where it is",
+  "tail": "a comet's tail is gas and dust; it points away from the sun, not backward",
+  "empty": "space rocks are far apart, and most that meet us are tiny"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells asteroid, comet, meteor and meteorite apart"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains tails, streaks and empty space"
+  },
+  "tail": {
+   "claim": "explain",
+   "does": "moves a comet round the sun and keeps the tail right"
+  },
+  "crater": {
+   "claim": "transfer",
+   "does": "tests what makes a crater bigger"
+  },
+  "night": {
+   "claim": "produce",
+   "does": "watches the night sky and writes down what is seen"
+  }
+ },
+ "errors": {
+  "mixes-rock-and-ice": {
+   "looks": "mixes up asteroid and comet",
+   "suggests": "both go round the sun and are small",
+   "next": "ask: does it have ice that turns to gas near the sun?"
+  },
+  "mixes-sky-and-ground": {
+   "looks": "mixes up meteor and meteorite",
+   "suggests": "the words differ by three letters",
+   "next": "a meteorite is on the ground, where you could pick it up"
+  },
+  "falling-star-is-a-star": {
+   "looks": "thinks it is a star, or as far away as one",
+   "suggests": "it is called a shooting star",
+   "next": "ask: how big is a star? could one fall on us?"
+  },
+  "tail-is-like-smoke": {
+   "looks": "thinks the tail streams behind, like smoke or a flame",
+   "suggests": "things that move fast on Earth leave a trail",
+   "next": "ask: is there wind in space? what does blow from the sun?"
+  },
+  "space-is-crowded": {
+   "looks": "thinks space rocks are close together and hit us often",
+   "suggests": "films show it so",
+   "next": "ask: how do spaceships get through without a scratch?"
+  },
+  "mixes-space-air-ground": {
+   "looks": "mixes up asteroid, meteor and meteorite",
+   "suggests": "the three names sound alike",
+   "next": "ask: where is it now: in space, in our air, or on the ground?"
+  }
+ },
+ "lines": {
+  "space-rocks": "which one is it?",
+  "space-rocks.ast": "an asteroid: a lump of rock or metal that goes round the sun; most are between Mars and Jupiter",
+  "space-rocks.com": "a comet: ice with dust and rock; near the sun some of the ice turns to gas and it grows a tail",
+  "space-rocks.met": "a meteor: the streak of light when a bit of space rock races through our air",
+  "space-rocks.mit": "a meteorite: a piece that came through the air and landed on the ground",
+  "space-rocks.r5": "Jupiter's pull kept the rocks near it from joining into a planet",
+  "space-rocks.r8": "a comet is far beyond our air and can be seen for many nights; a meteor is gone in seconds",
+  "space-rocks.r14": "in August Earth passes through dust that a comet has left; the grains glow as they hit our air",
+  "space-why.leave": "where does its tail point?",
+  "space-why.leave.why": "light and a stream of tiny bits from the sun push the tail away from it, whichever way the comet flies",
+  "space-why.star": "how many stars are missing?",
+  "space-why.star.why": "it was a crumb of rock in our own air, not a star",
+  "space-why.ship": "what do people on Earth expect?",
+  "space-why.ship.why": "the rocks are very far apart; many spacecraft have passed without a hit",
+  "space-why.names": "what is the piece in the field called?",
+  "space-why.names.why": "in the air the streak of light is a meteor; the piece on the ground is a meteorite",
+  "space-why.hot": "why does it glow?",
+  "space-why.hot.why": "the hot air makes the grain and the air round it glow",
+  "space-why.invisible": "what does it look like out there?",
+  "space-why.invisible.why": "only near the sun is it warm enough for its ice to turn to gas",
+  "space-why.shower": "what do we see then?",
+  "space-why.shower.why": "the comet has left dust on its path; the grains glow in our air and do no harm",
+  "space-why.museum": "why do scientists love it?",
+  "space-why.museum.why": "rocks on Earth have been melted and worn; many meteorites have hardly changed",
+  "space-why.size": "why does nobody notice?",
+  "space-why.size.why": "the big number is made of a huge number of tiny grains"
+ },
+ "tasks": [
+  {
+   "id": "what-is-it",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "space-rocks",
+    "groups": {
+     "ast": "asteroid",
+     "com": "comet",
+     "met": "meteor",
+     "mit": "meteorite"
+    },
+    "items": [
+     {
+      "t": "a mountain of rock between Mars and Jupiter",
+      "g": "ast",
+      "e": {
+       "com": "mixes-rock-and-ice",
+       "met": "mixes-space-air-ground",
+       "mit": "mixes-space-air-ground"
+      }
+     },
+     {
+      "t": "Vesta, a rock 330 miles wide that circles the sun",
+      "g": "ast",
+      "e": {
+       "com": "mixes-rock-and-ice",
+       "met": "mixes-space-air-ground",
+       "mit": "mixes-space-air-ground"
+      }
+     },
+     {
+      "t": "a lump of metal in space, never near our air",
+      "g": "ast",
+      "e": {
+       "com": "mixes-rock-and-ice",
+       "met": "mixes-space-air-ground",
+       "mit": "mixes-space-air-ground"
+      }
+     },
+     {
+      "t": "dry and rocky, with no tail, on its way round the sun",
+      "g": "ast",
+      "e": {
+       "com": "mixes-rock-and-ice",
+       "met": "mixes-space-air-ground",
+       "mit": "mixes-space-air-ground"
+      }
+     },
+     {
+      "t": "a piece left over that never became part of a planet, all rock",
+      "g": "ast",
+      "e": {
+       "com": "mixes-rock-and-ice",
+       "met": "mixes-space-air-ground",
+       "mit": "mixes-space-air-ground"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "a dirty snowball a few miles wide",
+      "g": "com",
+      "e": {
+       "ast": "mixes-rock-and-ice",
+       "met": "mixes-space-air-ground",
+       "mit": "mixes-rock-and-ice"
+      }
+     },
+     {
+      "t": "It grows a tail when it comes near the sun.",
+      "g": "com",
+      "e": {
+       "ast": "mixes-rock-and-ice",
+       "met": "tail-is-like-smoke",
+       "mit": "mixes-rock-and-ice"
+      }
+     },
+     {
+      "t": "a glowing ball with a tail, to be seen for many nights",
+      "g": "com",
+      "e": {
+       "ast": "mixes-rock-and-ice",
+       "met": "tail-is-like-smoke",
+       "mit": "mixes-space-air-ground"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "It comes from the icy dark beyond Neptune.",
+      "g": "com",
+      "e": {
+       "ast": "mixes-rock-and-ice",
+       "met": "mixes-space-air-ground",
+       "mit": "mixes-space-air-ground"
+      }
+     },
+     {
+      "t": "Its ice turns to gas and wraps it in a bright cloud.",
+      "g": "com",
+      "e": {
+       "ast": "mixes-rock-and-ice",
+       "met": "tail-is-like-smoke",
+       "mit": "mixes-rock-and-ice"
+      }
+     },
+     {
+      "t": "a streak of light that is gone in a second",
+      "g": "met",
+      "e": {
+       "com": "tail-is-like-smoke",
+       "ast": "mixes-space-air-ground",
+       "mit": "mixes-sky-and-ground"
+      }
+     },
+     {
+      "t": "what people call a shooting star",
+      "g": "met",
+      "e": {
+       "com": "tail-is-like-smoke",
+       "ast": "mixes-space-air-ground",
+       "mit": "mixes-sky-and-ground"
+      }
+     },
+     {
+      "t": "a grain of dust that glows 60 miles above us",
+      "g": "met",
+      "e": {
+       "com": "tail-is-like-smoke",
+       "ast": "mixes-space-air-ground",
+       "mit": "mixes-sky-and-ground"
+      }
+     },
+     {
+      "t": "In August you may see many of them in one night.",
+      "g": "met",
+      "e": {
+       "com": "tail-is-like-smoke",
+       "ast": "mixes-space-air-ground",
+       "mit": "mixes-sky-and-ground"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "very fast, very bright, high in our own air",
+      "g": "met",
+      "e": {
+       "com": "tail-is-like-smoke",
+       "ast": "mixes-space-air-ground",
+       "mit": "mixes-sky-and-ground"
+      }
+     },
+     {
+      "t": "a black stone from space, found on the ice of Antarctica",
+      "g": "mit",
+      "e": {
+       "met": "mixes-sky-and-ground",
+       "ast": "mixes-space-air-ground",
+       "com": "mixes-rock-and-ice"
+      }
+     },
+     {
+      "t": "It lies in a museum, and you may touch it.",
+      "g": "mit",
+      "e": {
+       "met": "mixes-sky-and-ground",
+       "ast": "mixes-space-air-ground",
+       "com": "mixes-rock-and-ice"
+      }
+     },
+     {
+      "t": "It fell through a roof and lay on the floor.",
+      "g": "mit",
+      "e": {
+       "met": "mixes-sky-and-ground",
+       "ast": "mixes-space-air-ground",
+       "com": "mixes-rock-and-ice"
+      }
+     },
+     {
+      "t": "It has a thin, dark crust that melted on the way down.",
+      "g": "mit",
+      "e": {
+       "met": "mixes-sky-and-ground",
+       "ast": "mixes-space-air-ground",
+       "com": "mixes-rock-and-ice"
+      }
+     },
+     {
+      "t": "a lump of iron from space, dug out of a field",
+      "g": "mit",
+      "e": {
+       "met": "mixes-sky-and-ground",
+       "ast": "mixes-space-air-ground",
+       "com": "mixes-rock-and-ice"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "space-rock-riddles",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "space-why",
+    "items": [
+     {
+      "id": "leave",
+      "show": "A comet has passed the sun and flies away from it.",
+      "a": "Away from the sun",
+      "no": {
+       "Behind it, like smoke from a train": "tail-is-like-smoke",
+       "Toward the sun, which pulls at it": "tail-is-like-smoke"
+      }
+     },
+     {
+      "id": "star",
+      "show": "You see a shooting star. You count the stars before and after.",
+      "a": "None",
+      "no": {
+       "One": "falling-star-is-a-star",
+       "A few small ones": "falling-star-is-a-star"
+      }
+     },
+     {
+      "id": "ship",
+      "show": "A spaceship flies through the asteroid belt on the way to Jupiter.",
+      "a": "It will very likely hit nothing.",
+      "no": {
+       "It must dodge rocks all the way.": "space-is-crowded",
+       "It must fly through in the dark.": "space-is-crowded"
+      }
+     },
+     {
+      "id": "names",
+      "show": "A rock flies through space. It lights up in our air. A piece lands in a field.",
+      "a": "A meteorite",
+      "no": {
+       "A meteor": "mixes-sky-and-ground",
+       "A comet": "mixes-rock-and-ice"
+      }
+     },
+     {
+      "id": "hot",
+      "show": "A grain of dust hits our air at 30 miles in one second.",
+      "a": "It squeezes the air, which gets hot.",
+      "no": {
+       "It is a tiny star that burns up.": "falling-star-is-a-star",
+       "It shines back the light of the full moon.": "falling-star-is-a-star"
+      }
+     },
+     {
+      "id": "invisible",
+      "show": "Most of its life a comet is far from the sun.",
+      "a": "A dark, frozen lump",
+      "no": {
+       "A burning ball with a long tail": "tail-is-like-smoke",
+       "A small star that twinkles": "falling-star-is-a-star"
+      }
+     },
+     {
+      "id": "shower",
+      "show": "Every August, Earth crosses the path of the same comet.",
+      "a": "Many meteors in one night",
+      "no": {
+       "The comet hits the Earth": "space-is-crowded",
+       "Stars that fall from the sky": "falling-star-is-a-star"
+      }
+     },
+     {
+      "id": "museum",
+      "show": "A stone from space is 4.5 billion years old.",
+      "a": "It is as old as the planets.",
+      "no": {
+       "It was once a part of a real star.": "falling-star-is-a-star",
+       "It shows what aliens are made of.": "falling-star-is-a-star"
+      }
+     },
+     {
+      "id": "size",
+      "show": "About 48 tons of stuff from space fall on Earth every day.",
+      "a": "Nearly all of it is dust.",
+      "no": {
+       "It all falls on one empty place.": "space-is-crowded",
+       "We are all asleep when it falls.": "space-is-crowded"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-tail-game",
+   "can": "tail",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "part": "toward the sun, then once round it, then away",
+      "q": "where was the tail when you flew away? (in front)"
+     },
+     {
+      "part": "only half round, then stop when I call",
+      "q": "which way does the tail point now, and how do you know?"
+     },
+     {
+      "part": "the whole way; far out hide the strips in your hand, near the sun let them out",
+      "q": "why does the tail grow near the sun? (more warmth, more ice turns to gas)"
+     }
+    ]
+   },
+   "materials": "a lamp without a shade or a flashlight standing upright, as the sun | a ball of foil or crumpled paper, as the comet | three short strips of paper or ribbon taped to it, no longer than a hand",
+   "setup": "put the sun in the middle of the room | walk slowly in a long, thin loop: far out, close to the sun, far out again",
+   "ask": "say: you are the comet, and the strips are your tail. the sun blows them away from itself. fly {part} | ask at each stop: is the tail right? | rule: it always points away from the sun | then ask: {q}",
+   "watch": [
+    {
+     "see": "turns the comet so that the tail points away from the lamp",
+     "means": "has the rule",
+     "next": "ask: what would a wrong drawing in a book look like?"
+    },
+    {
+     "see": "lets the tail trail behind",
+     "means": "it does so on a kite or a train",
+     "next": "stop on the way out: ask where the sun is, and which way it pushes"
+    },
+    {
+     "see": "gets dizzy or loses the place",
+     "means": "too many turns",
+     "next": "sit at a table and move the comet by hand"
+    }
+   ],
+   "safety": "clear floor, walk, no running, no spinning | lamp hot and bright: do not touch, do not stare into it, keep paper away; a flashlight is better | strips never round a neck; put them away after"
+  },
+  {
+   "id": "make-a-crater",
+   "can": "crater",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "test": "the same stone from knee height and from hip height",
+      "r": "the higher drop makes the wider crater",
+      "q": "space rocks come far faster than that: what follows?"
+     },
+     {
+      "test": "a small and a big stone from the same height",
+      "r": "the bigger one makes the wider crater",
+      "q": "why are there so many more small craters than big ones on the moon?"
+     },
+     {
+      "test": "the same stone into dry sand and into wet sand",
+      "r": "dry sand gives a round crater with a soft rim; wet sand a dent that keeps its shape",
+      "q": "why does the moon keep its craters for so long, and Earth does not? (no rain, no wind)"
+     }
+    ]
+   },
+   "materials": "a deep tray or tub with sand a hand deep | two smooth stones, one the size of a walnut and one the size of an egg | a ruler",
+   "setup": "outdoors or on an old sheet | smooth the sand | you both stand up straight, faces well back",
+   "ask": "ask before: which crater will be wider? | let the stone drop, do not throw | test: {test} | measure across, three times each | usual result: {r} | ask: {q} | say: big rocks hit the Earth very, very seldom, and people keep watch for them",
+   "watch": [
+    {
+     "see": "keeps all but one thing the same",
+     "means": "plans a fair test",
+     "next": "ask: what else could we test?"
+    },
+    {
+     "see": "asks if a rock could hit our house",
+     "means": "a fair worry",
+     "next": "say: it is very, very unlikely; scientists look for big ones years ahead"
+    },
+    {
+     "see": "measures the stone and not the crater",
+     "means": "the two are close in size here",
+     "next": "run a finger round the rim and measure from rim to rim"
+    }
+   ],
+   "safety": "drop, never throw; nobody's hands, feet or face near the tray | sand out of eyes; no blowing | no soil or sand from beside old painted walls or busy roads (lead), or places cats and dogs use; wash hands after | walnut-sized stones: choking risk for a child under 3 or one who mouths things | sweep up sand: it is slippery"
+  },
+  {
+   "id": "night-of-streaks",
+   "can": "night",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "when": "a clear night about August 12",
+      "what": "the Perseids, dust of a comet; in a dark place perhaps one every few minutes"
+     },
+     {
+      "when": "a clear night about December 13",
+      "what": "the Geminids; dress very warmly; in a dark place perhaps one every few minutes"
+     },
+     {
+      "when": "any clear night without a bright moon",
+      "what": "a few in an hour, if it is very dark"
+     }
+    ]
+   },
+   "materials": "a blanket or chairs | warm clothes | paper and pencil",
+   "setup": "choose {when} | you go along the whole time; find a dark, safe place away from roads and water | let your eyes get used to the dark for twenty minutes, no phone",
+   "ask": "ask before: how will you tell a meteor from a plane or a satellite? | a meteor is gone in a second or so; planes blink; satellites glide slowly | look for half an hour, make a mark for each streak | you may see: {what} | ask: what was that streak, really? | none at all is a result too: write it down with the time and the clouds",
+   "watch": [
+    {
+     "see": "says dust that glows in our air",
+     "means": "knows what a meteor is",
+     "next": "ask: how high up was it? (about 60 miles)"
+    },
+    {
+     "see": "makes a wish on a star",
+     "means": "a nice custom",
+     "next": "make the wish, and still ask what it was made of"
+    },
+    {
+     "see": "sees none and is sad",
+     "means": "city light, moon or clouds hide most",
+     "next": "try another night, or look for planets instead"
+    }
+   ],
+   "safety": "a grown-up stays beside child in the dark, away from roads, water and drops | warm clothes; go in when cold | thunder or lightning: go in at once, into a building or a closed car with a metal roof, and wait until 30 minutes after the last thunder; never under a tree; indoors stay away from windows, doors, taps, bath and plugged-in things"
+  }
+ ],
+ "left_out": {
+  "the end of the dinosaurs in detail": "named in the lesson; can frighten",
+  "hair dryer on a dirty snowball": "electricity beside melting ice"
+ },
+ "sources": [
+  "https://science.nasa.gov/solar-system/meteors-meteorites/facts/",
+  "https://science.nasa.gov/solar-system/comets/facts/",
+  "https://science.nasa.gov/solar-system/asteroids/facts/",
+  "https://www.nsf.gov/science-matters/moment-changed-earth"
+ ]
+}

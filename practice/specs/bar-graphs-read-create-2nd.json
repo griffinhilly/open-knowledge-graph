@@ -1,0 +1,630 @@
+{
+ "topic": "bar-graphs-read-create-2nd",
+ "understand": {
+  "maps": "a bar graph is a table turned into heights: each bar ends at its number",
+  "build": "to make one: a title, names below, numbers from 0 in even steps, bars of one width",
+  "more": "how many more is the gap between two bars; altogether is all bars added",
+  "limits": "it shows only what was counted, not why"
+ },
+ "can": {
+  "use": {
+   "claim": "produce",
+   "does": "answers how many more and how many altogether"
+  },
+  "check": {
+   "claim": "recognize",
+   "does": "finds a bar that does not fit the table"
+  },
+  "make": {
+   "claim": "explain",
+   "does": "knows what a graph needs, and what goes wrong without it"
+  },
+  "collect": {
+   "claim": "transfer",
+   "does": "counts something real and draws it"
+  },
+  "clues": {
+   "claim": "transfer",
+   "does": "draws bars from clues"
+  }
+ },
+ "errors": {
+  "leaves-a-bar-out": {
+   "looks": "adds all bars but one",
+   "suggests": "may lose track",
+   "next": "write each number down, then add"
+  },
+  "adds-instead": {
+   "looks": "adds the two bars when asked how many more",
+   "suggests": "may hear more and add",
+   "next": "lay a ruler at the end of the shorter bar: count only what goes past it"
+  },
+  "reads-one-bar": {
+   "looks": "gives the taller bar when asked how many more",
+   "suggests": "may stop after the first number",
+   "next": "ask: and how many does the other one have?"
+  },
+  "counts-the-lines": {
+   "looks": "counts the lines, though each is worth 2",
+   "suggests": "may not have looked at the numbers at the side",
+   "next": "ask: how much is one line worth?"
+  },
+  "misses-the-wrong-bar": {
+   "looks": "says that all fit when one does not",
+   "suggests": "may have checked only the first",
+   "next": "check all three, one after the other"
+  },
+  "mixes-too-tall-and-too-short": {
+   "looks": "sees the slip, but turns it round",
+   "suggests": "may mix up the table and the bars",
+   "next": "say: the table is right; does the bar go past it or stop before it?"
+  },
+  "sees-a-slip-that-is-not-there": {
+   "looks": "says that a bar is wrong when all fit",
+   "suggests": "may compare with the wrong name",
+   "next": "put a finger on the name in the table, then on the same name in the bars"
+  },
+  "drops-the-name": {
+   "looks": "leaves a kind with 0 out",
+   "suggests": "may think that 0 is not worth showing",
+   "next": "ask: how will the reader know that milk was a choice?"
+  },
+  "draws-a-bar-for-zero": {
+   "looks": "draws a small bar for 0",
+   "suggests": "may feel that every name needs a bar",
+   "next": "ask: how many squares would you color for nobody?"
+  },
+  "thinks-width-does-not-matter-here": {
+   "looks": "thinks that the place of a bar changes its number",
+   "suggests": "may read the picture as a whole",
+   "next": "move a paper bar: does it still end at the same line?"
+  },
+  "one-bar-for-each-person": {
+   "looks": "draws a bar for each answer, not for each kind",
+   "suggests": "may mix up people and kinds",
+   "next": "ask: what are the choices? each one gets one bar"
+  },
+  "changes-all-the-bars": {
+   "looks": "changes every bar for one more answer",
+   "suggests": "may not link one answer to one square",
+   "next": "color one square for the new person: in which bar?"
+  },
+  "mixes-names-and-numbers": {
+   "looks": "puts the numbers where the names belong",
+   "suggests": "may not have the two lines apart yet",
+   "next": "ask: what are the kinds? they stand below"
+  },
+  "adds-all-the-bars": {
+   "looks": "makes the side as high as all counts together",
+   "suggests": "may think of the total",
+   "next": "ask: how tall is the tallest single bar?"
+  },
+  "takes-one-number-for-all": {
+   "looks": "goes by one of the numbers only",
+   "suggests": "may stop at the first number",
+   "next": "read all numbers first"
+  },
+  "starts-the-side-anywhere": {
+   "looks": "lets the side start at another number than 0",
+   "suggests": "may not see that the height must match the number",
+   "next": "draw 4 and 8 on a side that starts at 3: does 8 look twice as tall?"
+  },
+  "thinks-width-does-not-matter": {
+   "looks": "does not mind that one bar is wider",
+   "suggests": "may look at the ends only, not at how others will see it",
+   "next": "step back: which looks like the most?"
+  },
+  "overlooks-the-steps": {
+   "looks": "does not see what is wrong with the numbers at the side",
+   "suggests": "may not read them one by one",
+   "next": "read them aloud and say how much is added each time"
+  },
+  "reads-what-is-not-there": {
+   "looks": "reads something that is not written",
+   "suggests": "may fill the gap with a guess",
+   "next": "ask: where on the graph do you see that?"
+  }
+ },
+ "lines": {
+  "fit": "Do the bars show what the table says?",
+  "fit.right": "every bar ends at the number in the table",
+  "fit.high": "one bar goes past its number in the table",
+  "fit.low": "one bar stops before its number in the table",
+  "make.zero": "What should change?",
+  "make.zero.why": "only from 0 is a bar twice as tall when there are twice as many",
+  "make.step": "What is wrong?",
+  "make.step.why": "each step up must add the same amount; from 2 to 4 is a step of 2",
+  "make.high": "How far must the numbers at the side go?",
+  "make.high.why": "the tallest bar needs 9, so 9 has to be on the side",
+  "make.bars": "How many bars do you draw?",
+  "make.bars.why": "one bar for each kind: tea, milk and juice",
+  "make.none": "What do you draw for milk?",
+  "make.none.why": "the name tells that milk was one of the choices; 0 has no height",
+  "make.wide": "Why is that a problem?",
+  "make.wide.why": "the eye sees a big patch; with equal width only the height tells how many",
+  "make.name": "What can a reader tell?",
+  "make.name.why": "without a title and names nobody knows what the bars stand for",
+  "make.next": "What goes on the bottom line?",
+  "make.next.why": "the kinds stand below the bars; the numbers go up the side",
+  "make.late": "What do you change?",
+  "make.late.why": "one more answer makes one bar one step taller",
+  "make.gap": "Do the numbers change?",
+  "make.gap.why": "the height tells how many; even gaps only make it easier to read"
+ },
+ "tasks": [
+  {
+   "id": "more-and-altogether",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "barGraph",
+   "params": {
+    "labels": [
+     "apples",
+     "pears",
+     "plums",
+     "grapes",
+     "melons",
+     "cherries"
+    ],
+    "scale": [
+     1,
+     2
+    ],
+    "tall": [
+     2,
+     8
+    ],
+    "asks": [
+     "more",
+     "all"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "does-it-fit-the-table",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "fit",
+    "groups": {
+     "right": "yes, all of them",
+     "high": "one bar is too tall",
+     "low": "one bar is too short"
+    },
+    "items": [
+     {
+      "t": "Table: Apples 6, pears 4, plums 7. Bars: Apples 6, pears 4, plums 7.",
+      "g": "right",
+      "e": {
+       "high": "sees-a-slip-that-is-not-there",
+       "low": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "Table: Cats 3, dogs 8, birds 5. Bars: Cats 5, dogs 8, birds 5.",
+      "g": "high",
+      "e": {
+       "right": "misses-the-wrong-bar",
+       "low": "mixes-too-tall-and-too-short"
+      }
+     },
+     {
+      "t": "Table: Red 9, blue 2, green 6. Bars: Red 8, blue 2, green 6.",
+      "g": "low",
+      "e": {
+       "right": "misses-the-wrong-bar",
+       "high": "mixes-too-tall-and-too-short"
+      }
+     },
+     {
+      "t": "Table: Cars 5, buses 7, bikes 1. Bars: Cars 5, buses 7, bikes 1.",
+      "g": "right",
+      "e": {
+       "high": "sees-a-slip-that-is-not-there",
+       "low": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "Table: Apples 4, pears 6, plums 8. Bars: Apples 4, pears 7, plums 8.",
+      "g": "high",
+      "e": {
+       "right": "misses-the-wrong-bar",
+       "low": "mixes-too-tall-and-too-short"
+      }
+     },
+     {
+      "t": "Table: Cats 10, dogs 3, birds 7. Bars: Cats 10, dogs 1, birds 7.",
+      "g": "low",
+      "e": {
+       "right": "misses-the-wrong-bar",
+       "high": "mixes-too-tall-and-too-short"
+      }
+     },
+     {
+      "t": "Table: Red 2, blue 5, green 9. Bars: Red 2, blue 5, green 9.",
+      "g": "right",
+      "e": {
+       "high": "sees-a-slip-that-is-not-there",
+       "low": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "Table: Cars 8, buses 6, bikes 3. Bars: Cars 8, buses 6, bikes 5.",
+      "g": "high",
+      "e": {
+       "right": "misses-the-wrong-bar",
+       "low": "mixes-too-tall-and-too-short"
+      }
+     },
+     {
+      "t": "Table: Apples 7, pears 1, plums 4. Bars: Apples 7, pears 1, plums 3.",
+      "g": "low",
+      "e": {
+       "right": "misses-the-wrong-bar",
+       "high": "mixes-too-tall-and-too-short"
+      }
+     },
+     {
+      "t": "Table: Cats 5, dogs 10, birds 6. Bars: Cats 5, dogs 10, birds 6.",
+      "g": "right",
+      "e": {
+       "high": "sees-a-slip-that-is-not-there",
+       "low": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "Table: Red 3, blue 9, green 4. Bars: Red 4, blue 9, green 4.",
+      "g": "high",
+      "e": {
+       "right": "misses-the-wrong-bar",
+       "low": "mixes-too-tall-and-too-short"
+      }
+     },
+     {
+      "t": "Table: Cars 6, buses 8, bikes 2. Bars: Cars 4, buses 8, bikes 2.",
+      "g": "low",
+      "e": {
+       "right": "misses-the-wrong-bar",
+       "high": "mixes-too-tall-and-too-short"
+      }
+     },
+     {
+      "t": "Table: Apples 9, pears 5, plums 7. Bars: Apples 9, pears 5, plums 7.",
+      "g": "right",
+      "e": {
+       "high": "sees-a-slip-that-is-not-there",
+       "low": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "Table: Cats 4, dogs 2, birds 10. Bars: Cats 4, dogs 4, birds 10.",
+      "g": "high",
+      "e": {
+       "right": "misses-the-wrong-bar",
+       "low": "mixes-too-tall-and-too-short"
+      }
+     },
+     {
+      "t": "Table: Red 1, blue 7, green 3. Bars: Red 1, blue 6, green 3.",
+      "g": "low",
+      "e": {
+       "right": "misses-the-wrong-bar",
+       "high": "mixes-too-tall-and-too-short"
+      }
+     },
+     {
+      "t": "Table: Cars 8, buses 4, bikes 9. Bars: Cars 8, buses 4, bikes 9.",
+      "g": "right",
+      "e": {
+       "high": "sees-a-slip-that-is-not-there",
+       "low": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "Table: Apples 2, pears 6, plums 5. Bars: Apples 2, pears 6, plums 6.",
+      "g": "high",
+      "e": {
+       "right": "misses-the-wrong-bar",
+       "low": "mixes-too-tall-and-too-short"
+      }
+     },
+     {
+      "t": "Table: Cats 7, dogs 3, birds 10. Bars: Cats 7, dogs 3, birds 8.",
+      "g": "low",
+      "e": {
+       "right": "misses-the-wrong-bar",
+       "high": "mixes-too-tall-and-too-short"
+      }
+     },
+     {
+      "t": "Table: Red 10, blue 8, green 4. Bars: Red 10, blue 8, green 4.",
+      "g": "right",
+      "e": {
+       "high": "sees-a-slip-that-is-not-there",
+       "low": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "Table: Cars 5, buses 9, bikes 2. Bars: Cars 7, buses 9, bikes 2.",
+      "g": "high",
+      "e": {
+       "right": "misses-the-wrong-bar",
+       "low": "mixes-too-tall-and-too-short"
+      }
+     },
+     {
+      "t": "Table: Apples 6, pears 1, plums 8. Bars: Apples 5, pears 1, plums 8.",
+      "g": "low",
+      "e": {
+       "right": "misses-the-wrong-bar",
+       "high": "mixes-too-tall-and-too-short"
+      }
+     },
+     {
+      "t": "Table: Cats 3, dogs 5, birds 7. Bars: Cats 3, dogs 5, birds 7.",
+      "g": "right",
+      "e": {
+       "high": "sees-a-slip-that-is-not-there",
+       "low": "sees-a-slip-that-is-not-there"
+      }
+     },
+     {
+      "t": "Table: Red 9, blue 7, green 4. Bars: Red 9, blue 8, green 4.",
+      "g": "high",
+      "e": {
+       "right": "misses-the-wrong-bar",
+       "low": "mixes-too-tall-and-too-short"
+      }
+     },
+     {
+      "t": "Table: Cars 4, buses 10, bikes 6. Bars: Cars 4, buses 8, bikes 6.",
+      "g": "low",
+      "e": {
+       "right": "misses-the-wrong-bar",
+       "high": "mixes-too-tall-and-too-short"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-the-graph-needs",
+   "can": "make",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "make",
+    "items": [
+     {
+      "id": "zero",
+      "show": "Somebody begins the numbers at the side with 3, 4, 5.",
+      "a": "begin with 0",
+      "no": {
+       "begin with 1": "starts-the-side-anywhere",
+       "nothing at all": "starts-the-side-anywhere"
+      }
+     },
+     {
+      "id": "step",
+      "show": "The numbers at the side are 0, 1, 2, 4, 5, all the same distance apart.",
+      "a": "3 is missing",
+      "no": {
+       "it must not have a 0": "starts-the-side-anywhere",
+       "it needs a 10": "overlooks-the-steps"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The counts are 6, 3 and 9.",
+      "a": "to 9 or more",
+      "no": {
+       "to 6 or more": "takes-one-number-for-all",
+       "to 18, all three added": "adds-all-the-bars"
+      }
+     },
+     {
+      "id": "bars",
+      "show": "Six people chose tea, four chose milk, five chose juice.",
+      "a": "3",
+      "no": {
+       "6": "takes-one-number-for-all",
+       "15": "one-bar-for-each-person"
+      }
+     },
+     {
+      "id": "none",
+      "show": "Tea 5, milk 0, juice 3.",
+      "a": "the name, but no bar",
+      "no": {
+       "a bar up to 1": "draws-a-bar-for-zero",
+       "neither a name nor a bar": "drops-the-name"
+      }
+     },
+     {
+      "id": "wide",
+      "show": "The bar for cats is drawn twice as wide as the others.",
+      "a": "cats look like more than they are",
+      "no": {
+       "cats look like fewer than they are": "thinks-width-does-not-matter",
+       "it is no problem at all": "thinks-width-does-not-matter"
+      }
+     },
+     {
+      "id": "name",
+      "show": "Three bars end at 4, 7 and 2. No words are written anywhere.",
+      "a": "the numbers, not what was counted",
+      "no": {
+       "which pet is liked most": "reads-what-is-not-there",
+       "nothing, not even a number": "overlooks-the-steps"
+      }
+     },
+     {
+      "id": "next",
+      "show": "You have counted: 5 forks, 8 spoons, 4 knives.",
+      "a": "forks, spoons, knives",
+      "no": {
+       "5, 8, 4": "mixes-names-and-numbers",
+       "0, 1, 2, 3, 4, 5, 6, 7, 8": "mixes-names-and-numbers"
+      }
+     },
+     {
+      "id": "late",
+      "show": "The graph is done. Then one more person says: dogs.",
+      "a": "the dog bar goes up by 1",
+      "no": {
+       "every bar goes up by 1": "changes-all-the-bars",
+       "a new bar is drawn": "one-bar-for-each-person"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "Two bars stand close together, the third stands far away.",
+      "a": "no, only the look",
+      "no": {
+       "yes, the third is worth more": "thinks-width-does-not-matter-here",
+       "yes, the third is worth less": "thinks-width-does-not-matter-here"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "twenty-of-something",
+   "can": "collect",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "the first 20 things you see in the kitchen: made of metal, plastic, glass, or something else",
+      "q": "things are made of metal"
+     },
+     {
+      "w": "the last letter of 20 words in a book: e, s, t, or another letter",
+      "q": "words end in e"
+     },
+     {
+      "w": "the first digit of 20 page numbers, where you open a book anywhere: 1, 2, 3, or another digit",
+      "q": "numbers begin with 1"
+     }
+    ]
+   },
+   "materials": "squared paper, or paper and a ruler | pencil | a book, when you count letters or page numbers",
+   "setup": "agree what to count: {w} | nobody touches sharp or breakable things; looking is enough",
+   "ask": "ask first: which bar will be the tallest? make a guess | child makes a mark for each one, writes the four numbers, checks that they make 20, draws the graph | then ask: how many {q}? how many more or fewer than you guessed? | ask: what can somebody read from your graph who was not here? what can the graph not tell?",
+   "watch": [
+    {
+     "see": "checks that the bars make 20 together",
+     "means": "may see that each thing belongs to just one bar",
+     "next": "ask: what would be wrong if they made 21?"
+    },
+    {
+     "see": "draws the bars before the numbers at the side",
+     "means": "may not have a plan for the height yet",
+     "next": "ask: how high does the tallest one have to go?"
+    },
+    {
+     "see": "one thing fits two bars",
+     "means": "a fair problem: the rule was not clear enough",
+     "next": "agree on a rule, write it down, go on"
+    },
+    {
+     "see": "says why something is so, not only how many",
+     "means": "the graph shows how many, not why",
+     "next": "ask: where does it say that?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "bars-from-clues",
+   "can": "clues",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "cats: 5; dogs: 2 more than cats; birds: 3 fewer than dogs",
+      "a": "cats 5, dogs 7, birds 4",
+      "t": 16,
+      "m": "a dog bar of 2 for \"2 more than cats\""
+     },
+     {
+      "c": "red: 8; blue: half as many as red; green: 3 more than blue",
+      "a": "red 8, blue 4, green 7",
+      "t": 19,
+      "m": "a green bar of 3 for \"3 more than blue\""
+     },
+     {
+      "c": "tea: 3; milk: twice as many as tea; juice: as many as tea and milk together",
+      "a": "tea 3, milk 6, juice 9",
+      "t": 18,
+      "m": "a milk bar of 2 for \"twice as many\""
+     },
+     {
+      "c": "bus: 6; car: 4 fewer than bus; walking: 5 more than car",
+      "a": "bus 6, car 2, walking 7",
+      "t": 15,
+      "m": "a walking bar of 5 for \"5 more than car\""
+     }
+    ]
+   },
+   "materials": "squared paper, or paper and a ruler | pencil",
+   "setup": "write the clues: {c}",
+   "ask": "say: here are clues, but no graph; draw the graph that fits them all | ask: which bar do you have to draw first? why? | then: how many altogether? | then child makes clues for you | answer: {a}; altogether {t}",
+   "watch": [
+    {
+     "see": "draws the bar with a plain number first",
+     "means": "may see which clue stands on its own",
+     "next": "ask: could you begin with another one?"
+    },
+    {
+     "see": "counts from the top of one bar to find the next",
+     "means": "uses the gap between the bars",
+     "next": "ask: how many squares is the gap?"
+    },
+    {
+     "see": "takes the number in the clue for the bar itself, such as {m}",
+     "means": "may read the number and skip the words",
+     "next": "read the clue again, a finger at the top of the first bar"
+    },
+    {
+     "see": "writes the numbers first, then draws",
+     "means": "works just as well",
+     "next": "ask: does your drawing show every clue?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "reading one bar": "bar-graphs-simple-data",
+  "steps of 5, 10 and more": "scaled-bar-graphs, bar-graphs-3rd",
+  "graphs that mislead": "bar-graphs-simple-data"
+ },
+ "sources": [
+  "https://ospi.k12.wa.us/sites/default/files/2023-08/data-statistics-progression-document-final.pdf",
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/measurement-and-data/bar-graph (from the spec of the twin, not opened again)"
+ ]
+}

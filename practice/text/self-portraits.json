@@ -1,0 +1,156 @@
+{
+ "title": "Self-portraits",
+ "intro": "Your child is learning that a self-portrait is a picture you make of yourself, in any way, and it need not look like you. Looking closely at one part shows things you had not noticed. You change, and so do your pictures of yourself.",
+ "errors": {},
+ "tasks": {
+  "look-at-one-part": {
+   "title": "Look at one part",
+   "materials": "You need a mirror, or the front camera of a phone. Add paper and crayons if you like.",
+   "setup": "Sit side by side, both looking in.",
+   "say": "\"Let us look only at our {part}. What do you see? What is it like?\" Say what you see in your own, too. Then: \"Do you want to draw just that?\"",
+   "watch": [
+    {
+     "see": "Tells or shows something about it.",
+     "means": "Your child may be looking closely.",
+     "next": "Ask, \"Is the other side the same?\""
+    },
+    {
+     "see": "Pulls faces.",
+     "means": "Faces are fun to move.",
+     "next": "Pull some too, then go back to looking."
+    },
+    {
+     "see": "Draws a whole face as usual.",
+     "means": "Your child may be drawing what they know, as many people do.",
+     "next": "That is fine. Ask, \"Where are your {part} in it?\""
+    },
+    {
+     "see": "Does not want to look.",
+     "means": "Some people do not like mirrors.",
+     "next": "Look at hands, or at your face."
+    }
+   ],
+   "safety": "Fix a glass mirror to a wall, or hold it yourself. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Say nothing about pretty, about big or small noses, or about weight."
+  },
+  "what-did-i-leave-out": {
+   "title": "What did I leave out",
+   "materials": "You need paper and a crayon.",
+   "setup": "Sit where your child can see your face well. Draw your own face, quick and simple, but leave out {part}.",
+   "say": "\"This is me. What did I leave out?\" Your child looks at you and at the drawing. For you: {part}. Anything else you left out counts too. \"Where does it go?\" Your child may draw it in. \"I could also leave it like that. It is still me.\"",
+   "watch": [
+    {
+     "see": "Looks back and forth and finds it.",
+     "means": "Your child may be comparing part by part.",
+     "next": "Leave out something smaller next time."
+    },
+    {
+     "see": "Finds something else you left out.",
+     "means": "Just as right.",
+     "next": "Say, \"True.\" Add that too."
+    },
+    {
+     "see": "Says it does not look like you.",
+     "means": "Also true.",
+     "next": "Ask, \"What would make it more like me?\" Then do what your child says."
+    },
+    {
+     "see": "Sees nothing missing.",
+     "means": "The drawing may be enough of a face for your child.",
+     "next": "Cover that part of yourself with a hand, then take it away."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "me-without-a-face": {
+   "title": "Me without a face",
+   "materials": "You need {stuff}.",
+   "setup": "Lay out a big sheet, or clear a place on the floor.",
+   "say": "\"This picture is about you. It needs no face. {start}\" Wait. Then: \"Do you want to tell me about it?\"",
+   "watch": [
+    {
+     "see": "Chooses things and tells why.",
+     "means": "It is a picture of what matters to your child.",
+     "next": "Ask, \"What would you put in the middle?\""
+    },
+    {
+     "see": "Draws a face anyway.",
+     "means": "Your child's picture, your child's choice.",
+     "next": "That is fine. Say what you see."
+    },
+    {
+     "see": "Asks what to put in.",
+     "means": "The choice is wide.",
+     "next": "Ask, \"What do your hands like to do?\""
+    },
+    {
+     "see": "Puts in someone else.",
+     "means": "Other people can be part of who we are.",
+     "next": "Ask, \"Where are you in it?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Small pieces are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "what belongs in it?": "What belongs in it?",
+    "what do you like to do?": "What do you like to do?",
+    "what would tell people it is you?": "What would tell people it is you?"
+   }
+  },
+  "close-to-my-hand": {
+   "title": "Close to my hand",
+   "materials": "You need {stuff}. You also need paper.",
+   "setup": "Lay your hands and your child's hands on the table, backs up. Use daylight if you can.",
+   "say": "\"Skin has lots of colors in it. Can we find one close to the back of your hand?\" Hold each one beside the hand. \"Is this one lighter, darker, or close?\" Do the same for yours. Any that you both think is close will do, and there may be no exact one. \"Every skin color is a good one to have.\"",
+   "watch": [
+    {
+     "see": "Holds things side by side and chooses.",
+     "means": "Your child may be comparing with care.",
+     "next": "Ask, \"Is your palm the same color as the back?\""
+    },
+    {
+     "see": "Chooses a favorite color instead.",
+     "means": "Liking and matching are different, and both are fine.",
+     "next": "Say, \"A blue you is allowed. Now which is closest?\""
+    },
+    {
+     "see": "Says skin color is the name of one crayon.",
+     "means": "Some people call one color that.",
+     "next": "Say, \"Skin comes in many colors. Look at our two hands.\""
+    },
+    {
+     "see": "Says they do not like their color, or wishes for another.",
+     "means": "This is a remark to take seriously.",
+     "next": "Stay calm and ask what made them think of it. Say that you like them as they are. Tell them people sometimes say unfair things about skin."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Use washable, child-safe paint, which is not for eating. Keep hands away from eyes until washed. If there are cuts or sore skin, wait until they have healed. Wash hands after. For washing up, use a plastic bowl with lukewarm water, never hot. Stay beside your child, empty it at once after and wipe wet floors. Hold things beside the hand, and do not rub them on skin. Put a mixed color on paper first."
+  },
+  "me-then-and-me-now": {
+   "title": "Me then, me now",
+   "materials": "You need two pictures your child made of themselves at different times: {pair}.",
+   "setup": "Put them side by side, on the floor or a table. Use only your child's own pictures, nobody else's.",
+   "say": "\"What is different?\" Then: \"What did you put in both times?\" Then: \"What would you put in today?\" Say nothing about which is better.",
+   "watch": [
+    {
+     "see": "Finds differences and tells about them.",
+     "means": "Your child may be looking at their own work with interest.",
+     "next": "Keep both, with dates. Make another when your child likes."
+    },
+    {
+     "see": "Says the old one is bad or babyish.",
+     "means": "Your child sees that something has changed.",
+     "next": "Say, \"That is how you did it then. Look at this line.\""
+    },
+    {
+     "see": "Does not remember making it.",
+     "means": "It was a long time ago for a small child.",
+     "next": "Tell a little about that day."
+    },
+    {
+     "see": "Wants to draw on the old one.",
+     "means": "It belongs to your child.",
+     "next": "Take a photo first, then let your child draw."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "title": "More, fewer, and the same",
+ "intro": "Your child is learning that more means a greater number of things, not bigger things or a longer row. Pairing things one to one shows which side has more, which has fewer, or whether they are the same.",
+ "errors": {
+  "goes-by-size": {
+   "means": "Your child may go by the size of the dots, or may have mixed up more and fewer.",
+   "next": "Make both groups with large blocks of one size, one block for each dot. Then pair them one to one."
+  },
+  "mixes-more-and-fewer": {
+   "means": "Your child may have mixed up more and fewer, miscounted, or gone by the size of the dots.",
+   "next": "Say, \"Fewer means not as many.\" Then ask again with two small piles."
+  }
+ },
+ "tasks": {
+  "more-fewer-the-same": {
+   "title": "Make more or fewer",
+   "materials": "For blocks, 14 large blocks and two plates. For jumps and fingers, nothing.",
+   "setup": "Face each other. Tell your child what you are using today: {way}.",
+   "say": "Show {n} {way}, slowly, while your child watches. Say, \"Now you make {word}.\" Then ask, \"How do you know that it is right?\" Right answers are {ok}.",
+   "watch": [
+    {
+     "see": "Makes a number that fits, and says how many.",
+     "means": "Your child may know the word and the number.",
+     "next": "Swap: your child goes first and says more, fewer or the same."
+    },
+    {
+     "see": "Your child {slip}.",
+     "means": "{hard}",
+     "next": "{help}"
+    },
+    {
+     "see": "Makes a number that fits, and cannot say why.",
+     "means": "The idea may be there before the words.",
+     "next": "Do it once more with blocks, then pair yours and your child's one to one."
+    },
+    {
+     "see": "Asked for more, makes as many as possible.",
+     "means": "Big numbers are fun.",
+     "next": "Say, \"This time, only just enough to be right.\""
+    }
+   ],
+   "safety": "Use blocks too big to swallow. For jumping, clear the floor and use non-slip feet.",
+   "values": {
+    "the word may be the hard part; fewer is learned later than more": "The word may be the hard part. Fewer is learned later than more.",
+    "just as many may be the hard part": "\"Just as many\" may be the hard part.",
+    "two plates, one block and five blocks: touch the one with more; now the one with fewer": "Use two plates, one block and five blocks. Say, \"Touch the one with more.\" Then, \"Now the one with fewer.\"",
+    "with blocks: pair yours and mine one to one; does each have a partner?": "With blocks, pair yours and your child's one to one and ask, \"Does each one have a partner?\""
+   }
+  },
+  "two-hands-full": {
+   "title": "Two hands full",
+   "materials": "A basket with about 20 {things}, and two spoons.",
+   "setup": "Each of you takes as many {things} as two hands can hold, without counting, and makes a pile. Play two rounds. In one of them, you take with one hand only and your child still takes with two, since big hands hold more.",
+   "say": "\"Which pile has {word}? Put your spoon beside it as a bet.\" Bet too, sometimes on the wrong pile. Then ask, \"How can we find out without counting?\" Make pairs, one from each pile. The pile with some left over has more, and the other has fewer. If none is left over they are the same, and nobody wins the bet.",
+   "watch": [
+    {
+     "see": "Pairs them, and reads the answer from what is left over.",
+     "means": "Your child may know what pairing shows.",
+     "next": "Ask, \"How many more are there?\""
+    },
+    {
+     "see": "Counts both piles.",
+     "means": "That is just as good.",
+     "next": "Say, \"Now try it by pairing. Does it agree?\""
+    },
+    {
+     "see": "Keeps to the bet, whatever the pairing shows.",
+     "means": "Wanting to win is strong, or the word may be unclear.",
+     "next": "Touch the ones without a partner and ask, \"Whose are these?\""
+    },
+    {
+     "see": "After pairing, points to the wrong pile for {word}.",
+     "means": "Your child may be mixing up more and fewer.",
+     "next": "Say, \"More has some left over. Fewer ran out first.\""
+    },
+    {
+     "see": "Takes two for one, or skips some.",
+     "means": "Pairing is a skill of its own.",
+     "next": "Lay the pairs side by side in two rows."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "under-two-cloths": {
+   "title": "Under two cloths",
+   "materials": "{a} spoons, {b} large blocks, two cloths, paper and a crayon.",
+   "setup": "Your child counts the spoons and covers them, then counts the blocks and covers them. You both say the two numbers once more.",
+   "say": "\"Under which cloth are there more? How can you tell without looking?\" Then ask, \"And which has fewer?\" Lift, pair them one to one and see. The answer is {more} is more and {few} is fewer.",
+   "watch": [
+    {
+     "see": "Tells from the two numbers.",
+     "means": "Your child may know that the number we reach later is more.",
+     "next": "Ask with no things at all: \"Which is more, 4 or 6?\""
+    },
+    {
+     "see": "Chooses the cloth with the bigger bump.",
+     "means": "Your child is going by the look.",
+     "next": "Say, \"Only the numbers can help. What were they?\""
+    },
+    {
+     "see": "Says the numbers, and is not sure which is more.",
+     "means": "The order of numbers may be there, and its meaning not yet.",
+     "next": "Count together from one and ask, \"Which one do we reach first?\""
+    },
+    {
+     "see": "Has forgotten a number.",
+     "means": "Two numbers are a lot to keep.",
+     "next": "Count again, draw a dot for each on a scrap and lay it beside that cloth."
+    },
+    {
+     "see": "Wants to lift the cloth.",
+     "means": "Seeing is surer.",
+     "next": "Ask for a guess first, then lift."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks, socks or spoons. Put nothing over a face with the cloths. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Paper is not for a child who mouths things."
+  },
+  "quick-claps-slow-claps": {
+   "title": "Quick and slow claps",
+   "materials": "Two bowls and 12 large blocks, kept back at first.",
+   "setup": "Sit facing each other. For quick claps, do about two in a second, still clear. For slow claps, leave a long breath between.",
+   "say": "Do {first}, wait, say \"And now,\" and do {second}. Ask, \"Which time were there {q} claps, or were they the same? How do you know?\" If your child is unsure, do it again. Your child puts a block in one bowl for each clap of the first round, and in the other bowl for the second. The answer is {ans}.",
+   "watch": [
+    {
+     "see": "Counts both, and compares the numbers.",
+     "means": "Your child may know that how long it takes does not matter.",
+     "next": "Swap: your child claps a tricky pair for you."
+    },
+    {
+     "see": "Goes by how long it went on.",
+     "means": "A long time can feel like many.",
+     "next": "Use the bowls, then pair the blocks."
+    },
+    {
+     "see": "Remembers only the last round.",
+     "means": "The first number has slipped away.",
+     "next": "Put up fingers for the first round and leave them up."
+    },
+    {
+     "see": "Claps along.",
+     "means": "The claps are the fun part.",
+     "next": "Clap it together once, then ask your child to listen."
+    }
+   ],
+   "safety": "Use blocks too big to swallow. Do not clap close to an ear."
+  },
+  "fool-the-toy": {
+   "title": "Fool the toy",
+   "materials": "{t} large blocks and a soft toy.",
+   "setup": "Put {a} blocks in a row for your child and {b} in a row for you. Your child counts both rows.",
+   "say": "\"Toy always thinks that the longer row has more.\" Ask, \"Can you lay your {a} so that Toy thinks you have more than I do? Nobody may add any or take any away.\" Then ask, \"How can you show Toy the truth?\" One way is to lay your child's far apart and yours close together, then pair them, with {d} of yours left over.",
+   "watch": [
+    {
+     "see": "Makes the trick, then shows the truth by pairing or counting.",
+     "means": "Your child may know that a longer row need not have more.",
+     "next": "Ask, \"Can you fool Toy another way?\""
+    },
+    {
+     "see": "Wants to add some.",
+     "means": "Your child is making it more instead of making it look like more.",
+     "next": "Say, \"Only moving. How far can they go?\""
+    },
+    {
+     "see": "Makes the trick, and now says that their own row has more.",
+     "means": "The look is strong. This is common.",
+     "next": "Pair them, or push both rows close together."
+    },
+    {
+     "see": "Builds a tower or a big ring.",
+     "means": "That can fool Toy as well.",
+     "next": "Ask, \"What does Toy think now? Who has more really?\""
+    }
+   ],
+   "safety": "Use blocks too big to swallow."
+  },
+  "big-dots-small-dots": {
+   "title": "Big and small dots",
+   "about": "Your child picks the group with more dots, or with fewer, sometimes when the size of the dots points the wrong way."
+  }
+ }
+}

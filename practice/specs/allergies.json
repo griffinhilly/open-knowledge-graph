@@ -1,0 +1,463 @@
+{
+ "topic": "allergies",
+ "understand": {
+  "alarm": "an allergy is a false alarm: the body's defenses fight something that harms most people not at all",
+  "not-weak": "it does not come from a weak body, and nobody can catch it",
+  "serious": "some reactions stay small, some become dangerous within minutes | nobody can tell from the last reaction how strong the next one will be",
+  "act": "leave the food alone, no tasting, no swapping | feels strange after eating or a sting: a grown-up at once | no grown-up near: call the emergency number",
+  "medicine": "epinephrine is the emergency medicine; a grown-up or a person trained for it gives it at once, then calls the emergency number | allergy pills do not replace it",
+  "eating": "swallowing the food is the main danger | wash hands and tables with soap or cleaner"
+ },
+ "can": {
+  "trigger": {
+   "claim": "recognize",
+   "does": "names common triggers from where they come from"
+  },
+  "safe": {
+   "claim": "transfer",
+   "does": "picks the safe thing to do around an allergy"
+  },
+  "explain": {
+   "claim": "explain",
+   "does": "answers a wrong idea about allergies"
+  },
+  "label": {
+   "claim": "produce",
+   "does": "finds a hidden ingredient on a package and decides"
+  },
+  "tell": {
+   "claim": "produce",
+   "does": "tells a grown-up what is happening in few clear words"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close to the right one",
+   "suggests": "may mix up two neighbors, or may be guessing",
+   "next": "say the two side by side and ask what differs"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name far from the clue",
+   "suggests": "may not know this word yet, or may be guessing",
+   "next": "look the word up together and use it in a sentence today"
+  },
+  "tries-a-little": {
+   "looks": "chooses a small taste as a test",
+   "suggests": "may think a little cannot do harm, or may be guessing",
+   "next": "say: with an allergy even a small amount can be enough; nobody tests it at home or at school"
+  },
+  "waits-and-sees": {
+   "looks": "waits, or sends the friend to rest",
+   "suggests": "may not know that a reaction can grow in minutes",
+   "next": "say: telling a grown-up is the first thing, not the last"
+  },
+  "judges-by-look": {
+   "looks": "trusts looks, smell or kindness",
+   "suggests": "may think a danger can be seen",
+   "next": "read a package together and find an ingredient nobody can see"
+  },
+  "thinks-it-spreads": {
+   "looks": "treats an allergy as something to catch",
+   "suggests": "may mix up allergies and colds, since both make people sneeze",
+   "next": "say: no germ is needed; it is that person's own body reacting"
+  },
+  "thinks-it-is-weakness": {
+   "looks": "says the body is too weak, or the trigger is a germ",
+   "suggests": "may think every illness is a lost fight against germs",
+   "next": "say: here the body fights hard, against the wrong thing"
+  },
+  "plays-with-medicine": {
+   "looks": "tries or leaves the medicine",
+   "suggests": "may not know what it is for",
+   "next": "say: it can save a life and has a needle in it; it goes to a grown-up at once"
+  }
+ },
+ "lines": {
+  "trigger": "some bodies react to this. what is it?",
+  "trigger.why": "with this allergy, the body fights it far harder than it needs to",
+  "what-now.swap": "what is the safe thing to do?",
+  "what-now.swap.why": "with a food allergy you eat only what your own grown-ups have checked | no swapping, no tasting",
+  "what-now.throat": "what comes first?",
+  "what-now.throat.why": "a tight throat after eating can become dangerous within minutes | a grown-up has to know now; if none is near, call the emergency number | nobody leaves him alone",
+  "what-now.alone": "what do you do?",
+  "what-now.alone.why": "a swelling face and hard breathing after a sting are an emergency | with no grown-up near, you make the call yourself | if she carries an injector or emergency nose spray for this, she uses it right away",
+  "what-now.catch": "can Sam catch her allergy?",
+  "what-now.catch.why": "an allergy is not a germ | it is Zoe's own body reacting to pollen",
+  "what-now.sip": "what is the safe answer?",
+  "what-now.sip.why": "nobody can tell from the last reaction how strong the next one will be",
+  "what-now.list": "what is the safe thing to do?",
+  "what-now.list.why": "nuts can be ground so fine that nobody sees them | no list means nobody knows",
+  "what-now.joke": "what do you do?",
+  "what-now.joke.why": "it could put Tom in real danger | that is never a joke",
+  "what-now.spring": "what is going on in Kim's body?",
+  "what-now.spring.why": "pollen is not a germ | her body treats it as a danger and fights it, and the fight makes the eyes itch",
+  "what-now.pen": "what do you do with it?",
+  "what-now.pen.why": "Ben may need it within minutes | it has a needle inside, so only bring it, never press or open it"
+ },
+ "tasks": [
+  {
+   "id": "what-sets-it-off",
+   "can": "trigger",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "matchUp",
+   "params": {
+    "ask": "trigger",
+    "pairs": [
+     {
+      "q": "a fine powder that trees and grasses send into the air",
+      "a": "pollen",
+      "near": [
+       "dust mites"
+      ]
+     },
+     {
+      "q": "tiny flakes from the skin of a cat or a dog",
+      "a": "animal dander",
+      "near": [
+       "dust mites"
+      ]
+     },
+     {
+      "q": "living things too small to see, found in beds and carpets",
+      "a": "dust mites",
+      "near": [
+       "animal dander",
+       "pollen"
+      ]
+     },
+     {
+      "q": "what a bee leaves in the skin when it stings",
+      "a": "venom"
+     },
+     {
+      "q": "it grows underground in a shell and is often made into a spread",
+      "a": "peanut",
+      "near": [
+       "tree nuts"
+      ]
+     },
+     {
+      "q": "walnuts, cashews and almonds",
+      "a": "tree nuts",
+      "near": [
+       "peanut"
+      ]
+     },
+     {
+      "q": "it is made into cheese and yogurt",
+      "a": "milk",
+      "near": [
+       "egg"
+      ]
+     },
+     {
+      "q": "it is laid by hens and baked into many cakes",
+      "a": "egg",
+      "near": [
+       "milk"
+      ]
+     },
+     {
+      "q": "a grain ground into flour for most bread",
+      "a": "wheat"
+     },
+     {
+      "q": "shrimp, crab and lobster",
+      "a": "shellfish"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-now",
+   "can": "safe",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "what-now",
+    "items": [
+     {
+      "id": "swap",
+      "show": "Mia wants to swap lunches with Ben. Ben has a food allergy.",
+      "a": "Eat her own lunch",
+      "no": {
+       "Let him try a tiny bite first": "tries-a-little",
+       "Swap anyway": "judges-by-look"
+      }
+     },
+     {
+      "id": "throat",
+      "show": "Leo eats a cookie at a party. He says his throat feels tight.",
+      "a": "Get a grown-up at once",
+      "no": {
+       "Give him water": "waits-and-sees",
+       "Let him lie down alone in a quiet room": "waits-and-sees"
+      }
+     },
+     {
+      "id": "alone",
+      "show": "A friend was stung by a bee. Her face swells and she breathes hard. No grown-up is near.",
+      "a": "Call the emergency number",
+      "no": {
+       "Look for the bee that stung her": "waits-and-sees",
+       "Let her rest a bit": "waits-and-sees"
+      }
+     },
+     {
+      "id": "catch",
+      "show": "Zoe sneezes every spring because of pollen. Sam does not want to sit next to her.",
+      "a": "No, it does not spread",
+      "no": {
+       "Yes, by sneezing": "thinks-it-spreads",
+       "Yes, but only if they share a cup": "thinks-it-spreads"
+      }
+     },
+     {
+      "id": "sip",
+      "show": "Milk has only given Ali a rash so far. A friend offers him a sip.",
+      "a": "No sip at all",
+      "no": {
+       "One sip": "tries-a-little",
+       "One sip, with water right after it": "tries-a-little"
+      }
+     },
+     {
+      "id": "list",
+      "show": "A bag of cookies has no list of ingredients. Nora has a nut allergy.",
+      "a": "Leave them and ask her grown-up",
+      "no": {
+       "Look closely for bits of nut in them": "judges-by-look",
+       "Try one small crumb": "tries-a-little"
+      }
+     },
+     {
+      "id": "joke",
+      "show": "A boy holds a peanut bar close to Tom, who has a peanut allergy. He says it is a joke.",
+      "a": "Say stop, and get a grown-up",
+      "no": {
+       "Laugh too, so that nobody gets upset": "waits-and-sees",
+       "Watch to see whether Tom reacts": "tries-a-little"
+      }
+     },
+     {
+      "id": "spring",
+      "show": "Every spring, pollen makes Kim's eyes itch. It does not bother her brother.",
+      "a": "It fights something harmless",
+      "no": {
+       "It is too weak to fight the pollen": "thinks-it-is-weakness",
+       "It is fighting the germs in the pollen": "thinks-it-is-weakness"
+      }
+     },
+     {
+      "id": "pen",
+      "show": "You find Ben's allergy injector on a bench.",
+      "a": "Bring it to a grown-up now",
+      "no": {
+       "Press it once to see if it still works": "plays-with-medicine",
+       "Leave it there, since it is not yours": "plays-with-medicine"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "false-alarm",
+   "can": "explain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "He has allergies because his body is weak",
+      "answer": "no: the body's defenses work hard, against the wrong thing"
+     },
+     {
+      "claim": "Keep away from her, or you will get her allergy",
+      "answer": "no: there is no germ, so nobody can catch it"
+     },
+     {
+      "claim": "She is only being picky about food",
+      "answer": "no: picky means she does not like it; an allergy can make her very ill, even from a small amount"
+     },
+     {
+      "claim": "I ate eggs as a baby, so I can never become allergic to them",
+      "answer": "not sure to be true: an allergy can begin at any age; some children also lose one, and only a doctor can find out"
+     }
+    ]
+   },
+   "materials": "none | paper and pencil if child likes to draw",
+   "setup": "tell this: a smoke alarm is meant for fire; one day it screams because of toast | then say: someone says: \"{claim}\"",
+   "ask": "ask: what would you answer? can you use the alarm and the toast to explain it? | answer: {answer} | then ask: where does the picture stop fitting? (one answer: a toast alarm only makes noise, an allergy can really hurt the person)",
+   "watch": [
+    {
+     "see": "explains that the body fights something harmless",
+     "means": "may have the main idea",
+     "next": "ask: why is it still dangerous, if the food is harmless?"
+    },
+    {
+     "see": "agrees with the speaker",
+     "means": "many people think so",
+     "next": "go back to the alarm: is it broken and weak, or too eager?"
+    },
+    {
+     "see": "says it is the food that is bad",
+     "means": "it is bad for that person",
+     "next": "ask: does it hurt you? so where is the difference, in the food or in the body?"
+    },
+    {
+     "see": "talks about their own allergy or a friend's",
+     "means": "knows it from life",
+     "next": "listen; ask what helps, and keep to the plan their doctor made"
+    }
+   ],
+   "safety": "talk only: no food, no tasting | if child has an allergy: their own plan from the doctor comes before this card"
+  },
+  {
+   "id": "read-the-package",
+   "can": "label",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "food": "milk",
+      "words": "milk, butter, cheese, cream, whey, casein"
+     },
+     {
+      "food": "wheat",
+      "words": "wheat, flour made from wheat, semolina, spelt"
+     },
+     {
+      "food": "egg",
+      "words": "egg, egg white, albumen, mayonnaise"
+     },
+     {
+      "food": "soy",
+      "words": "soy, soya, tofu, soy lecithin"
+     }
+    ]
+   },
+   "materials": "three closed packages from your kitchen that list their ingredients, such as crackers, soup, sauce or cookies | paper to write on",
+   "setup": "make up a guest who is allergic to {food} | the packages stay closed",
+   "ask": "say: our guest is coming at four. which of these could we offer, which not, and which would we ask about? show me the words that tell you | words to look for: {words} | answer: the list decides, not the picture on the front; \"may contain\" and no list both mean no | what else keeps the guest safe? one answer: ask the guest's grown-up, clean table, clean spoons, washed hands",
+   "watch": [
+    {
+     "see": "finds the word in the list and says no to that package",
+     "means": "may be able to use a label",
+     "next": "ask: would a new pack of the same thing need reading again? (yes, recipes change)"
+    },
+    {
+     "see": "goes by the picture or the name",
+     "means": "that is how most people shop",
+     "next": "cover the front with a hand and read only the list"
+    },
+    {
+     "see": "says a tiny amount will not matter",
+     "means": "sounds sensible, but is wrong here",
+     "next": "say: with an allergy even a little can be enough"
+    },
+    {
+     "see": "finds none of the words, and the package is truly free of them",
+     "means": "a right answer",
+     "next": "ask: is there a \"may contain\" line as well?"
+    }
+   ],
+   "safety": "closed packages, nothing is opened or tasted | leave out any food that somebody at home is allergic to | this is practice in reading: for a real guest, ask their grown-ups"
+  },
+  {
+   "id": "say-it-fast",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "has eaten a cookie",
+      "says": "My tongue is burning"
+     },
+     {
+      "what": "has eaten soup",
+      "says": "There is something stuck in my throat"
+     },
+     {
+      "what": "was stung by a wasp",
+      "says": "I feel dizzy and my skin itches all over"
+     },
+     {
+      "what": "has tasted a dip",
+      "says": "Something is wrong, I feel funny"
+     }
+    ]
+   },
+   "materials": "a toy or a picture of a made-up friend | no real food, no real medicine",
+   "setup": "you play a busy grown-up in the next room, talking to someone | the made-up friend {what} and says: \"{says}\"",
+   "ask": "say: get me, and make me understand quickly | listen for three things: who, what happened just before, what is wrong now | then ask: what if no grown-up is there? answer: call the emergency number and stay with the friend | then: who gives the medicine? answer: a grown-up or someone trained for it, at once, and then the emergency call",
+   "watch": [
+    {
+     "see": "interrupts you and says who, what happened, what is wrong",
+     "means": "may be able to do it when it counts",
+     "next": "act busier the next time"
+    },
+    {
+     "see": "waits politely until you have finished",
+     "means": "good manners, but not now",
+     "next": "say: this is a time to interrupt; practice a loud: help, now!"
+    },
+    {
+     "see": "wants to give water or medicine",
+     "means": "wants to help",
+     "next": "say: your job is to bring help, and to stay with your friend"
+    },
+    {
+     "see": "gets frightened",
+     "means": "a big topic",
+     "next": "say: most children with allergies are well every day, because people know what to do; stop here if child wants"
+    },
+    {
+     "see": "wheezes or struggles for air, or lips look blue or gray with no crying fit just before",
+     "means": "an illness, not a feeling",
+     "next": "call 911 or your emergency number now if any of these: struggles for each breath | very tight wheeze | can barely speak or cry | blue or gray lips or face | hard to wake, passed out or stopped breathing | may have choked on something | began suddenly after a sting, a medicine or a food | go to the emergency room now if the wheeze is loud, the ribs pull in with each breath, or it gets worse | any other wheeze: call child's doctor now | use the medicine plan if child has one"
+    }
+   ],
+   "safety": "pretend only: never eat, touch or sniff something to see what happens | no real call for practice; emergency number: 911 in the US, 112 across the EU, 999 in the UK; elsewhere look it up and write it down | real reaction: epinephrine at once if it is there, given as the person's plan says, then the emergency number; person lies down, or sits up if breathing is hard, and does not stand or walk; allergy pills do not replace it"
+  }
+ ],
+ "left_out": {
+  "telling an allergy from a cold by its signs": "would invite children to diagnose",
+  "using an injector": "taught by a doctor or nurse to those who need it",
+  "food intolerance": "the page does not have it; it needs its own place",
+  "antibodies, histamine": "in the page, too far for a game here"
+ },
+ "sources": [
+  "https://www.nhs.uk/conditions/allergies/",
+  "https://www.nhs.uk/conditions/anaphylaxis/",
+  "https://www.nemours.org/kidshealth/parents/articles/anaphylaxis.html",
+  "https://www.nemours.org/kidshealth/parents/articles/food-allergies.html",
+  "https://www.foodallergy.org/resources/how-child-might-describe-reaction",
+  "https://www.foodallergy.org/resources/recognizing-and-treating-reaction-symptoms",
+  "https://www.foodallergy.org/resources/facts-and-statistics",
+  "https://www.cdc.gov/school-health-conditions/food-allergies/index.html",
+  "https://www.aafp.org/pubs/afp/issues/2023/0800/food-allergies.html",
+  "https://www.niaid.nih.gov/sites/default/files/faguidelinespatient.pdf (summary only: the last reaction does not tell the next)"
+ ]
+}

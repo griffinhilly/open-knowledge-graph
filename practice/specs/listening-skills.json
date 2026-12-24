@@ -1,0 +1,423 @@
+{
+ "topic": "listening-skills",
+ "understand": {
+  "what": "listening = trying to get what somebody means, and checking that you got it",
+  "looks": "it can look many ways: looking at the speaker, looking away, drawing, moving; some people, many autistic people among them, find it harder with eye contact; it is not a rule",
+  "shown": "it shows in what comes back: your words, a question, a thing you do",
+  "reply": "most people start planning an answer while the other still talks; trouble comes when the answer takes over and you miss a part",
+  "ask": "asking again is good listening",
+  "choice": "you may say: I cannot listen now, later; listening does not mean agreeing or obeying",
+  "hearing": "a child who often mishears should have hearing checked"
+ },
+ "can": {
+  "back": {
+   "claim": "recognize",
+   "does": "finds the sentence that gives back what was said"
+  },
+  "way": {
+   "claim": "transfer",
+   "does": "tries out what helps own listening"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "clears up a mix-up by asking"
+  },
+  "want": {
+   "claim": "explain",
+   "does": "finds out what kind of listening is wanted"
+  },
+  "turn": {
+   "claim": "produce",
+   "does": "listens for a minute, gives it back, is told what was missing"
+  }
+ },
+ "errors": {
+  "adds-something": {
+   "looks": "picks a sentence with a guess in it",
+   "suggests": "may fill a gap with own idea",
+   "next": "ask: which words said that?"
+  },
+  "loses-a-part": {
+   "looks": "picks a sentence that drops a but or an if",
+   "suggests": "small words slip by",
+   "next": "say it again slowly; listen for but, if, only, not"
+  },
+  "turns-it-round": {
+   "looks": "picks a sentence that says the reverse",
+   "suggests": "may have caught the main word and not what was said about it",
+   "next": "ask: who did what?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "nothing-added-nothing-lost",
+   "can": "back",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "about": "story",
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "back",
+    "items": [
+     {
+      "id": "bike",
+      "show": "Omar: My bike is fixed, but I do not want to ride today.",
+      "a": "The bike works, and today you want to leave it.",
+      "no": {
+       "You are scared that you will fall off.": "adds-something",
+       "You cannot ride, because your bike is still broken.": "turns-it-round"
+      }
+     },
+     {
+      "id": "dog",
+      "show": "Ana: We may get a dog, if my aunt says yes.",
+      "a": "You may get one; it depends on your aunt.",
+      "no": {
+       "You are getting a dog soon, how wonderful for you!": "loses-a-part",
+       "Your aunt does not like dogs at all.": "adds-something"
+      }
+     },
+     {
+      "id": "soup",
+      "show": "Ben: I like the soup, only not when it is hot.",
+      "a": "You like it once it has cooled down.",
+      "no": {
+       "You do not like this kind of soup.": "loses-a-part",
+       "You burned your tongue on it last time.": "adds-something"
+      }
+     },
+     {
+      "id": "late",
+      "show": "Mia: I was late because I helped a man find his keys.",
+      "a": "You helped a man find keys, so you were late.",
+      "no": {
+       "You were late because you lost your keys.": "turns-it-round",
+       "You were late, and your teacher was very cross.": "adds-something"
+      }
+     },
+     {
+      "id": "team",
+      "show": "Leo: I am not leaving the team. I only need a week off.",
+      "a": "You need a week off, and you are staying.",
+      "no": {
+       "You want to stop playing for the team.": "loses-a-part",
+       "You are tired because the coach is too strict.": "adds-something"
+      }
+     },
+     {
+      "id": "room",
+      "show": "Kim: I want to share a room with my sister, not with the baby.",
+      "a": "With your sister yes, with the baby no.",
+      "no": {
+       "You would like to have a room alone.": "adds-something",
+       "You want to share a room with the baby, not her.": "turns-it-round"
+      }
+     },
+     {
+      "id": "book",
+      "show": "Raj: The start of the book was dull, but then I could not stop.",
+      "a": "It started slowly, and then it caught you.",
+      "no": {
+       "You found the book dull and stopped reading.": "loses-a-part",
+       "You think that I should read it too.": "adds-something"
+      }
+     },
+     {
+      "id": "trip",
+      "show": "Eva: I packed everything except my toothbrush.",
+      "a": "Only your toothbrush is still missing.",
+      "no": {
+       "You have packed your toothbrush and nothing else.": "turns-it-round",
+       "You always forget something when you pack.": "adds-something"
+      }
+     },
+     {
+      "id": "cat",
+      "show": "Sam: Our cat came back, but she will not eat.",
+      "a": "She is home again, and she is not eating.",
+      "no": {
+       "Your cat is still missing, how sad.": "turns-it-round",
+       "She must have eaten something at another house.": "adds-something"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-do-i-listen-best",
+   "can": "way",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "paper and pencil",
+      "one": "eyes on the reader",
+      "two": "drawing lines and circles"
+     },
+     {
+      "need": "something soft to squeeze",
+      "one": "sitting quite still",
+      "two": "squeezing something"
+     },
+     {
+      "need": "a clear floor",
+      "one": "sitting down",
+      "two": "walking slowly up and down"
+     },
+     {
+      "need": "a chair by a window",
+      "one": "facing the reader",
+      "two": "looking out"
+     }
+    ]
+   },
+   "materials": "{need} | a short news item, a recipe or a page of a book",
+   "setup": "read a piece of about one minute aloud, two times, a different piece each time | first time child listens like this: {one} | second time like this: {two}",
+   "ask": "after each: tell me the three things you remember best | then: which way was easier for you? what was going on in your head? | do it again another day, the other way first: one try can mislead | swap: you listen, child reads or tells | say: people differ in this; now I know what it looks like when you listen",
+   "watch": [
+    {
+     "see": "remembers more when looking away or moving",
+     "means": "listens without looking",
+     "next": "tell teachers and family, if child wants that; no: look at me when I talk"
+    },
+    {
+     "see": "remembers more when looking at you",
+     "means": "the face may help",
+     "next": "sit so that child can see you"
+    },
+    {
+     "see": "no difference",
+     "means": "both ways work, or the pieces were easy",
+     "next": "try it in a noisy place"
+    },
+    {
+     "see": "remembers little both times",
+     "means": "piece too long, tired, or not caught by ear",
+     "next": "make it shorter; if child often misses what is said, ask child's doctor about a hearing test"
+    }
+   ],
+   "safety": "eye contact is never asked for"
+  },
+  {
+   "id": "which-did-you-mean",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Finn",
+      "heard": "Put it by the bank.",
+      "two": "the building with money, or the side of the river",
+      "answer": "the river bank"
+     },
+     {
+      "who": "Nora",
+      "heard": "Come at half past.",
+      "two": "half past this hour or another one",
+      "answer": "half past four"
+     },
+     {
+      "who": "Ivo",
+      "heard": "Take the glasses off the table.",
+      "two": "the drinking glasses, or the glasses to see with",
+      "answer": "the ones to see with"
+     },
+     {
+      "who": "Zoe",
+      "heard": "Give this to Sam.",
+      "two": "Sam next door, or Sam in her class",
+      "answer": "Sam next door"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: {who} hears: {heard}",
+   "ask": "ask: what could {who} think it means? is there more than one thing? | could be: {two} | child is {who} and asks a question that clears it up | you answer: {answer} | ask: what might have happened without the question?",
+   "watch": [
+    {
+     "see": "finds two meanings and asks",
+     "means": "checks before acting",
+     "next": "make up another one like it together"
+    },
+    {
+     "see": "goes ahead with one meaning",
+     "means": "the other did not come to mind",
+     "next": "act it out and let it go wrong; then ask again"
+    },
+    {
+     "see": "asks only: what?",
+     "means": "a start",
+     "next": "ask: which part do you need?"
+    },
+    {
+     "see": "says asking is rude",
+     "means": "may have been told off for it",
+     "next": "say: I am glad when you ask; it saves work"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "ears-ideas-or-hands",
+   "can": "want",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Mia",
+      "says": "My best friend moved away on Sunday.",
+      "wants": "only somebody who listens"
+     },
+     {
+      "who": "Ben",
+      "says": "I have to carry nine chairs upstairs before six o'clock.",
+      "wants": "two more hands"
+     },
+     {
+      "who": "Kim",
+      "says": "I do not know what to give my dad for his birthday.",
+      "wants": "ideas"
+     },
+     {
+      "who": "Omar",
+      "says": "I argued with my brother all morning.",
+      "wants": "somebody who listens, and one idea after that"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you are {who}: {says} | in your head you want this, and you do not tell: {wants}",
+   "ask": "child has to find out what kind of help {who} wants | a question that works: do you want me to listen, to give ideas, or to help? | answer truly, stay in the story and let child do it | ask afterward: could you have known without asking?",
+   "watch": [
+    {
+     "see": "asks before giving advice",
+     "means": "lets the other choose",
+     "next": "ask: is there someone at school you could ask that?"
+    },
+    {
+     "see": "gives advice at once",
+     "means": "quick to help",
+     "next": "say, as {who}: hm, that is not what I need just now"
+    },
+    {
+     "see": "guesses right",
+     "means": "read the clues, or was lucky",
+     "next": "ask: which words gave it away?"
+    },
+    {
+     "see": "tells a story of own",
+     "means": "may be a way to say: I know that",
+     "next": "say, as {who}: I would like to finish mine first"
+    }
+   ],
+   "safety": "say too: if a real friend tells you that someone hurts them, listening is not enough; tell a grown-up you trust"
+  },
+  {
+   "id": "one-minute-each",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "about": [
+      "something that surprised you this week",
+      "how to do something you are good at",
+      "a place you would like to see"
+     ],
+     "who": [
+      "someone at home",
+      "a friend",
+      "someone on the phone"
+     ]
+    }
+   },
+   "materials": "a clock or timer",
+   "setup": "{who} takes part | sit side by side, walk, or lie on the floor, as you like",
+   "ask": "one tells for up to a minute: {about} | the other then says in one or two sentences what it was | the teller says: that is it, or: one thing was different | no comments on the topic until then | swap",
+   "watch": [
+    {
+     "see": "gives the main thing in own words",
+     "means": "was with you",
+     "next": "say: yes, that is it"
+    },
+    {
+     "see": "adds a guess",
+     "means": "minds fill gaps",
+     "next": "say friendly: I did not say that part"
+    },
+    {
+     "see": "starts with own story",
+     "means": "the topic woke it up",
+     "next": "say: I want to hear it, right after this"
+    },
+    {
+     "see": "has nothing to tell",
+     "means": "a blank minute is hard",
+     "next": "offer a question, or just swap"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "the teller chooses what to tell; no painful topic asked for"
+  }
+ ],
+ "left_out": {
+  "eye contact, nodding, sitting still as marks of good listening": "they show little about what was understood, and are hard for some children",
+  "telephone as a test": "the whispering game shows that words change on the way, not how well someone listens",
+  "following directions exactly": "listening-comprehension-skills has it"
+ },
+ "sources": [
+  "https://summit.sfu.ca/_flysystem/fedora/sfu_migrate/19017/journal.pone_.0188446.pdf (summary only; the page refused the fetch)",
+  "https://doaj.org/article/ca3080d9fd394c8d921c6a670037c694 (summary only)",
+  "https://www.mpi.nl/publications/item2227956/turn-taking-timing-and-planning-early-language-acquisition (summary only)",
+  "https://chatterlab.uchicago.edu/lab-publications/Bogels_et_al_2018_Planning_versus_comprehension_in_turn_taking_Neuropsychologia.pdf"
+ ],
+ "lines": {
+  "back.bike": "which one gives back what was said, with nothing added and nothing lost?",
+  "back.bike.why": "it keeps both parts: the bike is fixed, and not today",
+  "back.dog": "which one gives back what was said, with nothing added and nothing lost?",
+  "back.dog.why": "it keeps the if",
+  "back.soup": "which one gives back what was said, with nothing added and nothing lost?",
+  "back.soup.why": "it keeps both parts: likes it, but not hot",
+  "back.late": "which one gives back what was said, with nothing added and nothing lost?",
+  "back.late.why": "it keeps who helped whom, and why Mia was late",
+  "back.team": "which one gives back what was said, with nothing added and nothing lost?",
+  "back.team.why": "it keeps both parts: a week off, and staying",
+  "back.room": "which one gives back what was said, with nothing added and nothing lost?",
+  "back.room.why": "it keeps who is wanted and who is not",
+  "back.book": "which one gives back what was said, with nothing added and nothing lost?",
+  "back.book.why": "it keeps the start and the change",
+  "back.trip": "which one gives back what was said, with nothing added and nothing lost?",
+  "back.trip.why": "it keeps the one thing that is missing",
+  "back.cat": "which one gives back what was said, with nothing added and nothing lost?",
+  "back.cat.why": "it keeps the good news and the worry"
+ }
+}

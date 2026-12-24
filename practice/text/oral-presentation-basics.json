@@ -1,0 +1,160 @@
+{
+ "title": "Giving a short talk",
+ "intro": "Your child is learning to talk about one thing so that listeners can hear it, follow it and remember it.",
+ "errors": {
+  "detail-too-early": {
+   "means": "Your child may start with the first interesting thing they think of.",
+   "next": "Ask, \"Do the listeners know yet what it is about?\""
+  },
+  "mixes-start-and-end": {
+   "means": "The start and the end both speak about the talk as a whole.",
+   "next": "Ask, \"Does it look ahead or back?\""
+  },
+  "keeps-everything": {
+   "means": "Your child may think that everything true or nice belongs in.",
+   "next": "Ask, \"Does it help somebody understand why bread rises?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be settling on the first one that seems to fit.",
+   "next": "Read all three, then try each one before choosing."
+  },
+  "does-not-know-it-yet": {
+   "means": "The idea may be new, or it may be a guess.",
+   "next": "Read the clue again and say in your own words what it tells."
+  }
+ },
+ "tasks": {
+  "where-does-it-belong": {
+   "title": "Where does it belong",
+   "about": "Your child puts sentences into the start, middle or end of a talk, or leaves them out."
+  },
+  "what-would-help": {
+   "title": "What would help",
+   "about": "Your child matches a trouble in a talk with what would help."
+  },
+  "across-the-room": {
+   "title": "Across the room",
+   "materials": "A long room, a hallway or a quiet place outside.",
+   "setup": "Stand as far apart as the place allows. Your child has this line on paper: {line}",
+   "say": "\"Look at it, look up and say it to me once.\" You answer this from only what you heard: \"{q}\" Then try it three ways: very fast, with their back to you, and slowly with a short stop in the middle. Ask, \"Which way did I understand best? Why?\" The listener decides if it was loud enough.",
+   "watch": [
+    {
+     "see": "Looks up, speaks slowly, and you can answer.",
+     "means": "Your child may be thinking of the listener.",
+     "next": "Try it with some noise, such as a running tap."
+    },
+    {
+     "see": "Shouts.",
+     "means": "Loud can blur the words and hurts the throat.",
+     "next": "Say, \"Send it to me. Open your mouth wide and take a breath first.\""
+    },
+    {
+     "see": "Gets quiet at the end of the sentence.",
+     "means": "That is very common. The breath runs out.",
+     "next": "Make a short stop in the middle."
+    },
+    {
+     "see": "Has a soft voice, or does not like to be loud.",
+     "means": "People differ.",
+     "next": "Come closer, or use a microphone or a rolled paper. Being understood is the aim."
+    }
+   ],
+   "safety": "Stay away from the street. Do not speak loudly close to an ear.",
+   "values": {
+    "when can I get in, and where?": "When can I get in, and where?",
+    "what must I bring, and what not?": "What must I bring, and what not?",
+    "which bus goes to the lake?": "Which bus goes to the lake?",
+    "how much of each, and how long?": "How much of each, and how long?"
+   }
+  },
+  "one-minute-talk": {
+   "title": "One-minute talk",
+   "materials": "Three small cards, a pencil and a thing to show, if there is one.",
+   "setup": "The topic is {topic}. Card one says what it is about. Card two has two things to tell or show. Card three has the one thing to remember. Put only a few words on each.",
+   "say": "\"Practice alone or to a toy. Then tell it to me or a few people.\" Listeners do not help or interrupt. Afterward each says what they will remember. Ask, \"Is that what you wanted them to remember?\" Your child changes one thing and gives the talk once more.",
+   "watch": [
+    {
+     "see": "The listeners can say the main thing.",
+     "means": "The talk did its job.",
+     "next": "Give it to somebody who knows nothing about it."
+    },
+    {
+     "see": "The listeners remember a side thing.",
+     "means": "It was stronger than the main thing.",
+     "next": "Move the main thing to the start, and say it again at the end."
+    },
+    {
+     "see": "Reads from the cards.",
+     "means": "Your child may be holding on to them.",
+     "next": "Put fewer words on them. Learn the first sentence by heart."
+    },
+    {
+     "see": "Voice shakes, or your child does not want to.",
+     "means": "Being nervous is common and no fault.",
+     "next": "Use one listener, sitting side by side, or a sound recording for you two only."
+    },
+    {
+     "see": "Looks at the thing or the floor.",
+     "means": "That is fine if everybody can hear.",
+     "next": "Say, \"Talk toward us. You need not look into eyes.\""
+    },
+    {
+     "see": "Gets stuck on a word, or stammers.",
+     "means": "It says nothing about how good the talk is.",
+     "next": "Wait, and listen to what your child says. Do not finish the word, and do not say, \"Slow down.\""
+    }
+   ],
+   "safety": "Put no recording online, and delete it when your child wants. The thing to show is not sharp, hot or alive."
+  },
+  "coach-the-speaker": {
+   "title": "Coach the speaker",
+   "materials": "Nothing needed.",
+   "setup": "You give a half-minute talk about something in the room, and {slip}. Do only that one thing wrong.",
+   "say": "\"You are my coach. What worked? What one thing should I change, and why?\" Do exactly what your child says, and give the talk again. Ask, \"Better?\" One good tip: {tip}. Then your child gives a talk with a slip, and you find it.",
+   "watch": [
+    {
+     "see": "Names what was wrong for the listener.",
+     "means": "Your child may be able to use it for their own talks.",
+     "next": "Ask, \"Which of these happens to you?\""
+    },
+    {
+     "see": "Says only, \"It was bad.\"",
+     "means": "Your child has noticed something.",
+     "next": "Ask, \"At which moment did you stop following me?\""
+    },
+    {
+     "see": "Gives five tips at once.",
+     "means": "Your child sees a lot.",
+     "next": "Say, \"I can do one. Which matters most?\""
+    },
+    {
+     "see": "Starts with what was good.",
+     "means": "That is a coach people like to listen to.",
+     "next": "Do the same when your child speaks."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "place": "This talk is about why bread rises. Where does the sentence go? Tap one. Then tap the check mark.",
+  "place.o": "It tells listeners what is coming, or makes them want to know.",
+  "place.m": "It explains or shows something about rising bread.",
+  "place.e": "It closes the talk, with the main thing, thanks or questions.",
+  "place.x": "It does not help anybody understand why bread rises, even if true.",
+  "fix": "This happens in a talk. What would help? Tap one. Then tap the check mark.",
+  "fix.why": "Find what goes wrong for the listeners or speaker. Mend just that.",
+  "fix.loud": "They show that they cannot hear. A louder voice reaches them.",
+  "fix.slow": "It went twice as fast as planned. Short stops give people time to follow.",
+  "fix.topic": "Nobody has told them the topic. Say it in the first sentence.",
+  "fix.card": "With only a few words on a card, you tell it and do not read it.",
+  "fix.shell": "It is too small to see from a seat. Bring it closer, or show it large.",
+  "fix.know": "Nobody knows everything. An honest answer and a promise to look are enough.",
+  "fix.one": "Those are three topics. People can follow one.",
+  "fix.end": "The main thing once more, and thanks, tell people that this is the end.",
+  "fix.eg": "An example tells which animal and how it hides."
+ }
+}

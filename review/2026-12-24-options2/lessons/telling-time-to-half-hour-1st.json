@@ -1,0 +1,11 @@
+{
+ "id": "telling-time-to-half-hour-1st",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "    - \"They read the larger number (8) instead of the smaller number (7) as the current hour\"",
+   "new": "    - \"They read the next number, 8, not the hour already passed, 7\"",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

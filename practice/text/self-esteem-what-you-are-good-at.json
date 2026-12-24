@@ -1,0 +1,165 @@
+{
+ "title": "Self-esteem: what you are good at",
+ "intro": "Your child is learning that self-esteem is how you think and feel about yourself on the whole. It goes up and down and can grow, and nobody has to earn being worth something.",
+ "errors": {
+  "takes-one-thing-for-all": {
+   "means": "One mistake can feel like everything.",
+   "next": "Ask, \"Which day, which thing is meant?\""
+  },
+  "overlooks-the-big-judgment": {
+   "means": "Such sentences are heard so often that they sound normal.",
+   "next": "Listen together for \"I am,\" \"always,\" \"never\" and \"nobody.\""
+  },
+  "wrong-group": {
+   "means": "It may be a slip, a new word or a guess.",
+   "next": "Read it aloud together and say what makes it belong there."
+  }
+ },
+ "tasks": {
+  "one-thing-or-the-whole-person": {
+   "title": "One thing or the whole person?",
+   "about": "This checks whether your child can tell a sentence about one thing from a judgment on the whole person."
+  },
+  "what-did-you-see": {
+   "title": "What did you see?",
+   "materials": "Nothing.",
+   "setup": "Say, \"{story}\"",
+   "say": "Ask, \"What did {who} do well here?\" Do not say, \"{who} is nice.\" Say what you saw. Some things to see: {see}. Ask, \"What is that good for, for {who} and for others?\" Ask, \"Does it also count if it did not work out in the end?\"",
+   "watch": [
+    {
+     "see": "Names a deed and what it is good for.",
+     "means": "Your child may see strengths where there is no medal.",
+     "next": "Look for one in a person you both know, and tell that person."
+    },
+    {
+     "see": "Says \"nice\" or \"clever.\"",
+     "means": "Your child has a word for the whole person.",
+     "next": "Ask, \"What did {who} do, so that you think so?\""
+    },
+    {
+     "see": "Says it is nothing special.",
+     "means": "Your child is looking for something big.",
+     "next": "Say, \"What would have happened without {who}?\""
+    },
+    {
+     "see": "Compares, and says, \"I could not do that.\"",
+     "means": "Your child is measuring themselves.",
+     "next": "Say, \"We are only looking at {who} now.\" Make no ranking."
+    }
+   ],
+   "values": {
+    "In the game nobody had seen that little Ben had no card. Omar passed him one.": "In the game nobody had seen that little Ben had no card. Omar passed him one.",
+    "Ida asked in class: I do not get it, can you say it in another way?": "Ida asked in class, 'I do not get it. Can you say it in another way?'",
+    "Two were quarreling. Eva said: let us eat first and talk later.": "Two were quarreling. Eva said, 'Let us eat first and talk later.'"
+   }
+  },
+  "say-it-truer": {
+   "title": "Say it truer",
+   "materials": "Nothing.",
+   "setup": "Somebody in a story says, \"{harsh}.\" What had happened: {fact}.",
+   "say": "Ask, \"What is true in it? What is not?\" Then say, \"Make a sentence that is true and helps to go on, not a sweet one that nobody believes.\" One way: {true} Ask, \"How would you say it to a friend?\" Ask, \"What if the first sentence still feels true?\" That can be. Feelings take longer than sentences.",
+   "watch": [
+    {
+     "see": "Finds a sentence that is true and kind.",
+     "means": "Your child may talk to themselves like that one day.",
+     "next": "Ask, \"Who could say this sentence to {who}, so that it helps?\""
+    },
+    {
+     "see": "Says, \"No, you are the best!\"",
+     "means": "Your child wants to comfort.",
+     "next": "Ask, \"Would {who} believe that?\""
+    },
+    {
+     "see": "Says, \"But it is so.\"",
+     "means": "Your child may know the sentence.",
+     "next": "Ask calmly, \"Do you say that to yourself too?\" Listen, and do not argue."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "Says they want to die, or want to hurt themselves.",
+     "means": "Some young children do say this. It does not always mean what an adult would mean. Always take it seriously, also when it seems a joke.",
+     "next": "If your child has hurt themselves or is in danger now, call 911 or go to the emergency room now. If your child may have swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if your child is hard to wake, has a seizure or struggles to breathe. Then stay calm and keep your child with you. Do not leave your child alone. Say, \"I am glad you told me. I will help you.\" Ask once, calmly, in plain words: \"What do you mean? What made you feel like that?\" Do not say, \"You do not mean that.\" In the US, call or text 988, day or night, for advice as a parent or carer. Call your child's doctor today. With your child beside you, or with another grown-up's help, put out of reach all medicines, cleaning products, sharp things, cords, ropes and belts. Guns: keep them out of the home if possible. If not, keep them unloaded and locked, with the bullets locked apart."
+    }
+   ],
+   "safety": "Keep it to the story. Do not ask again and again, \"Do you think that about yourself?\"",
+   "values": {
+    "fractions are hard for me right now; I will ask somebody to show me the first step": "\"Fractions are hard for me right now. I will ask somebody to show me the first step.\"",
+    "I was not asked, and that hurts; Omar does like to play with me": "\"I was not asked, and that hurts. Omar does like to play with me.\"",
+    "I knocked over the paint; I am sorry, and I will help to paint it again": "\"I knocked over the paint. I am sorry, and I will help to paint it again.\"",
+    "I shouted, and that was not all right; I will say sorry; I can also be kind to her": "\"I shouted, and that was not all right. I will say sorry. I can also be kind to her.\"",
+    "nobody likes me": "Nobody likes me"
+   }
+  },
+  "who-is-good-for-this": {
+   "title": "Who is good for this?",
+   "materials": "Paper and a pencil.",
+   "setup": "Here are four made-up people. Ana notices tiny things. Ben can wait and does not give up. Mia makes new friends easily. Finn thinks up funny things. The job: {job}.",
+   "say": "Ask, \"Who could help with what? What is each strength good for here?\" Some ideas: {ideas}. Ask, \"Which strength could get in the way here, and when?\" Ask, \"Is one of the four worth more than the others?\" No. Another job, another list.",
+   "watch": [
+    {
+     "see": "Finds a use for each of the four.",
+     "means": "Your child may see that strengths depend on the job.",
+     "next": "Make up a job in which Finn is the most important one."
+    },
+    {
+     "see": "Says one of them is useless.",
+     "means": "Your child goes by the usual list of strengths.",
+     "next": "Ask, \"What if it takes three hours, and all lose heart?\""
+    },
+    {
+     "see": "Asks, \"And what could I do?\"",
+     "means": "Your child begins to look at themselves.",
+     "next": "Say what you have seen your child do: one thing that is true, and no more."
+    }
+   ]
+  },
+  "my-own-page": {
+   "title": "My own page",
+   "materials": "Paper and a pencil.",
+   "setup": "Do this only if your child likes, {start}. You make a page too.",
+   "say": "Say, \"Write or draw {what}.\" Nobody corrects it, and nobody has to show it. If your child asks you, say one thing you have really seen, with the day and the place. Do not say, \"You are the best.\" Put it away, and go on with it another time.",
+   "watch": [
+    {
+     "see": "Fills the page.",
+     "means": "Your child can look at themselves in a friendly way.",
+     "next": "Ask nothing, or ask, \"Would you like to keep it somewhere?\""
+    },
+    {
+     "see": "Sits before an empty page.",
+     "means": "Your child finds it hard, or does not like it.",
+     "next": "Say one thing you have seen, or leave it for today."
+    },
+    {
+     "see": "Writes bad things only.",
+     "means": "Your child may be having a hard time.",
+     "next": "Do not argue. Say, \"I see you in another way.\" Tell what you have seen. If it goes on for two weeks, or your child eats, sleeps or plays much less, call your child's doctor."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "Says they want to die, or want to hurt themselves.",
+     "means": "Some young children do say this. It does not always mean what an adult would mean. Always take it seriously, also when it seems a joke.",
+     "next": "If your child has hurt themselves or is in danger now, call 911 or go to the emergency room now. If your child may have swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if your child is hard to wake, has a seizure or struggles to breathe. Then stay calm and keep your child with you. Do not leave your child alone. Say, \"I am glad you told me. I will help you.\" Ask once, calmly, in plain words: \"What do you mean? What made you feel like that?\" Do not say, \"You do not mean that.\" In the US, call or text 988, day or night, for advice as a parent or carer. Call your child's doctor today. With your child beside you, or with another grown-up's help, put out of reach all medicines, cleaning products, sharp things, cords, ropes and belts. Guns: keep them out of the home if possible. If not, keep them unloaded and locked, with the bullets locked apart."
+    }
+   ],
+   "safety": "Make no list of what your child is bad at. Write nothing about looks or weight.",
+   "values": {
+    "things I know or can do now that were new to me this year": "things I know or can do now that were new to me this year",
+    "something kind I did, for somebody else or for myself": "something kind I did, for somebody else or for myself"
+   }
+  }
+ },
+ "lines": {
+  "whole": "Somebody in a story says this. Is it about one thing, or about the whole person? Tap one. Then tap the check mark.",
+  "whole.one": "It names one thing, on one day or up to now. It can be checked, and it can change.",
+  "whole.all": "It judges a whole person. No single day and no single thing can tell that. If you often think such things about yourself, tell a grown-up you trust.",
+  "whole.up": "It sounds good, but it also judges whole people. Nobody is worth more or less than somebody else."
+ }
+}

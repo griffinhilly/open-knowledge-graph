@@ -1,0 +1,152 @@
+{
+ "title": "Drawing with sounds",
+ "intro": "A hand can follow a sound as it starts and stops, goes long or short, fast or slow, and marks on paper can be played as sounds. A song with a story can be drawn in parts, and the same music gives different pictures, with no right color or shape.",
+ "errors": {},
+ "tasks": {
+  "the-crayon-obeys-you": {
+   "title": "My crayon listens",
+   "materials": "You need paper and two crayons, one for you and one for your child. For the sound, you need {need}.",
+   "setup": "Your child makes the sound, by {sound}. You hold the crayon on the paper.",
+   "say": "Say nothing about the rule. \"You make the sound. Watch what my crayon does.\" Move the crayon only while your child plays, stop when your child stops, and go fast when the sound is fast. After a while ask, \"What makes my crayon go?\" For you: the sound does. Then swap.",
+   "watch": [
+    {
+     "see": "Stops or speeds up on purpose to test you.",
+     "means": "Your child may have found the link between sound and mark.",
+     "next": "Ask, \"Can you make it draw something slow?\""
+    },
+    {
+     "see": "Plays on without looking at the paper.",
+     "means": "The playing is the fun.",
+     "next": "Make stopping and starting big: put the crayon down with a bump when it is quiet."
+    },
+    {
+     "see": "Tells you what to draw.",
+     "means": "Your child thinks the words are in charge.",
+     "next": "Say, \"My crayon only listens to {sound}.\""
+    },
+    {
+     "see": "After you swap, draws on when the sound stops.",
+     "means": "Stopping a moving hand is hard.",
+     "next": "Make the stop clearer: say \"freeze\", or sway together first."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Tape any box shut. Keep the sound soft, and not close to an ear."
+  },
+  "line-as-long-as-the-sound": {
+   "title": "A line as long as a sound",
+   "materials": "You need a long sheet of paper and a crayon.",
+   "setup": "Sit beside your child and turn your face away, so your child has to listen.",
+   "say": "\"Put your crayon down when my sound starts. Go slowly. Lift it when the sound stops.\" Now {voice}: first {a}. Then, lower down on the paper, do {b}. Ask, \"Which line goes with the long sound?\" For you: it is usually the longer line. A short sound drawn very fast can come out long, and your child may say so and be right. Then your child makes the sounds and you draw.",
+   "watch": [
+    {
+     "see": "Stops when the sound stops.",
+     "means": "Your child may be hearing how long it lasts.",
+     "next": "Add a third sound of middle length, or two short ones with a gap."
+    },
+    {
+     "see": "Fills the paper each time.",
+     "means": "The end of a sound is easy to miss.",
+     "next": "Draw it in the air with a finger first."
+    },
+    {
+     "see": "The lines do not fit the sounds, but your child knows which is which.",
+     "means": "The ear may be ahead of the hand.",
+     "next": "Trust the ear. Try bigger paper and a slower hand."
+    },
+    {
+     "see": "Stops when you breathe or move, before the end.",
+     "means": "Your child may be watching you.",
+     "next": "Sit behind your child."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "play-my-marks": {
+   "title": "Play my marks",
+   "materials": "You need paper and a crayon. For the sounds, use {on}.",
+   "setup": "Agree what the marks mean: {one} is {s1}, and {two} is {s2}. This time {first}. The one drawing makes a row of four or five marks, with space between them.",
+   "say": "\"This is music on paper. Let us play it from this end to that end.\" The one who plays goes along with a finger. Then play it from the other end and ask, \"Does it sound the same?\" For you: {back}. Then swap jobs.",
+   "watch": [
+    {
+     "see": "Goes mark by mark and makes the sound for each.",
+     "means": "Your child may read the marks as sounds.",
+     "next": "Add a new mark, and let your child decide what it sounds like."
+    },
+    {
+     "see": "Plays something of their own, not the marks.",
+     "means": "Your child likes to play free.",
+     "next": "Ask, \"Can you draw what you just played?\""
+    },
+    {
+     "see": "Jumps about in the row.",
+     "means": "A row does not have a clear start for everyone.",
+     "next": "Put a star where it begins, and slide a finger along together."
+    },
+    {
+     "see": "Mixes up the two sounds.",
+     "means": "Two rules at once is a lot.",
+     "next": "Use only one kind of mark, with gaps, then bring in the second."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Keep the sounds soft, and not close to an ear."
+  },
+  "two-tunes-one-paper": {
+   "title": "Two kinds of music",
+   "materials": "You need paper folded down the middle and opened again, and {with}.",
+   "setup": "Tape the paper to the table and let your child sit at it.",
+   "say": "First listen with hands still. Say, \"Let your hand go with the music on this side.\" Then, \"Now the other side, with the next kind of music.\" The two kinds are {pair}. Stop between them. Ask, \"What did your hand do here? And here?\" There is no color or shape it should be.",
+   "watch": [
+    {
+     "see": "The two sides look different and your child tells why.",
+     "means": "Your child is linking the sound and the hand.",
+     "next": "Ask, \"What was the music like when you made this part?\""
+    },
+    {
+     "see": "The two sides look the same.",
+     "means": "That is fine. The picture may matter more to your child than the music.",
+     "next": "Ask, \"Did it feel the same to you?\""
+    },
+    {
+     "see": "Draws a house or a person.",
+     "means": "Your child's own idea is stronger.",
+     "next": "That is fine. Ask, \"What music would that person like?\""
+    },
+    {
+     "see": "Stops drawing to listen or dance.",
+     "means": "The music has the whole body.",
+     "next": "Dance now and draw after. The crayon, brush or marker stays on the table."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Use washable, child-safe materials, not for eating. The crayon, brush or marker stays on the table while dancing. Clear the floor before you dance. Keep the music low."
+  },
+  "song-in-three-pictures": {
+   "title": "A song in three pictures",
+   "materials": "You need three small pieces of paper, crayons, and the rhyme {song}, sung or spoken.",
+   "setup": "Sing or say it together twice first.",
+   "say": "\"This song has a story. Let us draw three parts of it.\" The parts are {p}. Either of you can draw, and a few lines will do. Then {mix}. Ask, \"Can you put them in order, so we can sing along?\" Sing or say it slowly while your child points. For you, the order is {p}.",
+   "watch": [
+    {
+     "see": "Puts them in order and points as you sing.",
+     "means": "Your child may hold the song as a story in parts.",
+     "next": "Take one away and ask, \"Which part is gone?\""
+    },
+    {
+     "see": "Starts right, then swaps two.",
+     "means": "Three in a row is a lot.",
+     "next": "Sing it up to there, stop, and ask, \"What comes now?\""
+    },
+    {
+     "see": "Cannot tell which picture is which.",
+     "means": "The drawings may be hard to read, which says nothing about knowing the song.",
+     "next": "Name each picture together first."
+    },
+    {
+     "see": "Sings the song and leaves the pictures.",
+     "means": "Your child knows the song by heart.",
+     "next": "Sing on, and you point."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

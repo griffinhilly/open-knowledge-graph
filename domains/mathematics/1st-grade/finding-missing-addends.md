@@ -29,11 +29,23 @@ status: validated
 Missing addend problems ask: 'What number goes here to make a true equation?' For example, 5 + ? = 12. These problems help students see the inverse relationship between addition and subtraction and build flexibility with numbers.
 
 ## How It's Best Learned
-Use objects or drawings to represent the known parts and the whole, then determine what's missing. Connect explicitly to subtraction: '5 + ? = 12 means 12 - 5 = ?.'
+Use up to twelve spoons, socks or large blocks, paper, a crayon, a cup and a cloth. Small objects, crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Use things too big to swallow. Keep paper slips out of mouths, and do not run with spoons. Put no cloth over a face.
+
+1. You need 8 spoons and 5 are here. Your child fetches the rest and counts.
+2. Draw 5 dots and keep drawing until there are 8. The 3 new ones answer it.
+3. Write 5 + ? = 8 and read it aloud: "Five, and how many more, make eight?" Counting up from 5 to 8, taking 5 from 8 and trying a number are all right.
+4. Test the number. Are both sides the same?
+5. Move the empty place. ? + 4 = 9 is harder. In 9 = 6 + ?, the total comes first.
+6. For subtraction, put out 12 things, push 5 aside and cover them with a cloth or paper. The rest are 12 − 5, the missing part in 5 + ? = 12.
+
+If stuck, use smaller numbers. Lay out the total, push the known part aside and see what is left.
 
 ## Common Misconceptions
-- Students might think you always add the two visible numbers rather than finding what's needed.
-- Struggling to see the connection to subtraction.
+- Adds the two numbers in sight, so 5 + ? = 8 gives 13. Ask which number is all of them, and whether a part can be more than all.
+- Gives a number that is already there, saying 8 or 5. Put it in and test: 5 and 8 make 13, not 8.
+- Counts the first number as a step (5, 6, 7, 8) and says 4. Say 5 with a nod, then put up a finger for each of 6, 7, 8.
+- Thinks 8 = 5 + ? is written the wrong way round. Read the sign as "is the same as."
+- Counts up and does not subtract. This is not a mistake, because both find the missing part.
 
 ## Questions
 
@@ -42,11 +54,11 @@ Use objects or drawings to represent the known parts and the whole, then determi
   type: multiple-choice
   options:
     - "Nothing — 23 is correct"
-    - "The student added the two visible numbers instead of finding what is needed to reach the total"
+    - "They added 8 and 15 instead of finding the missing part"
     - "The student should have multiplied 8 × 15 instead"
     - "Missing addend problems cannot be solved when the total is 15"
   answer: 1
-  explanation: "In a missing addend problem, 15 is the total (the whole) and 8 is one part. The job is to find the other part — not to add the part to the whole. Adding 8 + 15 treats both numbers as parts, which is the most common misconception. The correct approach is to subtract: 15 − 8 = 7."
+  explanation: "In a missing addend problem, 15 is the total (the whole) and 8 is one part. The job is to find the other part — not to add the part to the whole. Adding 8 + 15 treats both numbers as parts. The missing part is 7. Find it by counting up from 8 to 15, or by subtracting: 15 − 8 = 7."
 
 - question: "Which subtraction equation correctly solves the missing addend problem '6 + ? = 14'?"
   type: multiple-choice
@@ -61,7 +73,7 @@ Use objects or drawings to represent the known parts and the whole, then determi
 - question: "Finding a missing addend usually requires adding the two numbers you can see."
   type: true-false
   answer: false
-  explanation: "This is the most common error. In '5 + ? = 12,' the 12 is the total and 5 is one part — you do not add them. Instead, you subtract: 12 − 5 = 7. Adding the two visible numbers confuses 'part + part = whole' with 'part + whole = ?', which is not a meaningful equation."
+  explanation: "In 5 + ? = 12, the 12 is the total and 5 is one part. Adding them gives 17, which is more than the total, so it cannot be a part. Count up from 5 to 12, or subtract 12 − 5, to get 7. Test it: 5 + 7 = 12."
 
 - question: "The equation '7 + ? = 13' and the subtraction equation '13 − 7 = ?' have the same answer."
   type: true-false
@@ -82,4 +94,4 @@ Here is the key insight: finding a missing addend is the same as subtracting. If
 
 One way to solve these problems is to count up from the number you know to the total. If you see 5 + ? = 12, start at 5 and count: 6, 7, 8, 9, 10, 11, 12 — that's 7 steps, so the missing addend is 7. Another way is to just use the subtraction fact directly: 12 − 5 = 7. Both strategies work, and it's good to know both.
 
-Missing addend problems appear in many real situations. If you need 12 crayons to fill a box and you already have 5, how many more do you need? That's a missing addend problem. If there are 12 chairs and 5 people are sitting, how many chairs are empty? Same structure. Learning to see this type of question — "how many more do I need to get to the total?" — is one of the most useful mathematical thinking moves you will use your whole life.
+Missing addend problems appear in many real situations. If you need 12 crayons to fill a box and you already have 5, how many more do you need? That's a missing addend problem. If there are 12 chairs and 5 people are sitting, how many chairs are empty? Same structure. Learning to see this type of question — "how many more do I need to get to the total?" — helps with many everyday questions, such as setting a table, filling a box or saving up for something.

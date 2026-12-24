@@ -1,0 +1,195 @@
+{
+ "title": "Counting to five",
+ "intro": "Your child is learning to say one, two, three, four, five in that order, and that the last number said tells how many there are. To get a number of things, they count them out and stop there.",
+ "errors": {
+  "gave-all": {
+   "means": "Your child may not know to stop at the number.",
+   "next": "Count together aloud, stop and take your hands off."
+  },
+  "small-number-loose": {
+   "means": "This small number may not be exact for your child yet.",
+   "next": "Show two of many different things and say two each time."
+  },
+  "off-by-one": {
+   "means": "Your child may have lost the count on the way.",
+   "next": "Count the finished group together."
+  },
+  "gave-a-handful": {
+   "means": "The number may not have an exact meaning for your child yet.",
+   "next": "Try a smaller number."
+  },
+  "missed-one": {
+   "means": "Your child may have missed one.",
+   "next": "Move or touch each thing while counting."
+  },
+  "counted-one-twice": {
+   "means": "Your child may have counted one twice.",
+   "next": "Put the things in a row and start at one end."
+  },
+  "far-off": {
+   "means": "Your child may be guessing, or the words are not matched to things yet.",
+   "next": "Count two or three things only."
+  }
+ },
+ "tasks": {
+  "do-it-and-stop": {
+   "title": "Do it and stop",
+   "materials": "Nothing to gather.",
+   "setup": "Stand facing each other on a clear floor. Show what {move} is by doing it once.",
+   "say": "\"Do {n} {moves}. Count out loud, then stop.\" Then ask, \"How many was that?\"",
+   "watch": [
+    {
+     "see": "Does {n}, stops and says {n}.",
+     "means": "Your child may know the number as an amount.",
+     "next": "Let your child give you a number."
+    },
+    {
+     "see": "Goes on past {n}.",
+     "means": "Your child may know the words and not yet when to stop, or may just enjoy moving.",
+     "next": "Whisper {n} together first, then say \"freeze\" at {n}."
+    },
+    {
+     "see": "Stops at {n} in words, but did more or fewer.",
+     "means": "Voice and body may be out of step.",
+     "next": "Go slower: do one, say one."
+    },
+    {
+     "see": "Does it well without speaking.",
+     "means": "Your child may be counting silently.",
+     "next": "That is fine. Ask how many it was."
+    }
+   ],
+   "safety": "Clear the floor and check that feet will not slip."
+  },
+  "fetch-me": {
+   "title": "Fetch me some",
+   "materials": "At least 8 {things} in {place}.",
+   "setup": "Have the {things} where your child can reach them and you cannot see them. Stay where you are, near enough to hear.",
+   "say": "\"Bring me {n} {things} from {place}.\" Say it once. When your child is back, ask, \"How can we check?\"",
+   "watch": [
+    {
+     "see": "Brings {n} and counts to check.",
+     "means": "Your child may hold the number in mind and use it.",
+     "next": "Ask for one more than that next time."
+    },
+    {
+     "see": "Brings a handful, or as many as will fit.",
+     "means": "The number may not be exact yet, or the carrying took over.",
+     "next": "Ask for two and count them into your hands."
+    },
+    {
+     "see": "Comes back to ask how many.",
+     "means": "Remembering may be the hard part, more than counting.",
+     "next": "Have your child say the number out loud all the way there."
+    },
+    {
+     "see": "Brings one too many or too few.",
+     "means": "Your child may have lost the count while picking up.",
+     "next": "Lay them in a row, count and ask what to fix."
+    }
+   ],
+   "safety": "Use a low shelf or basket your child can reach, and clear the path. Blocks should be too big to swallow."
+  },
+  "listen-and-count": {
+   "title": "Listen and count",
+   "materials": "{n} big blocks, {pot} and a cloth or a big book to hide it.",
+   "setup": "Put {pot} behind the cloth or book, so your child can hear but cannot see.",
+   "say": "\"Listen. How many go in?\" Drop the blocks one at a time, with a slow breath between. \"How many are in there?\" Then tip them out and count. The answer is {n}.",
+   "watch": [
+    {
+     "see": "Says {n}.",
+     "means": "Your child may be able to count sounds that are gone as soon as they are heard.",
+     "next": "Go a little faster, or let your child drop while you listen."
+    },
+    {
+     "see": "Is one off.",
+     "means": "Your child may have missed a sound, or started late.",
+     "next": "Do it again with a nod for each sound."
+    },
+    {
+     "see": "Says some other number, or says many.",
+     "means": "Sounds may be harder to count than things.",
+     "next": "Use two or three only and put up a finger for each."
+    },
+    {
+     "see": "Wants to look.",
+     "means": "Hearing without seeing may feel odd.",
+     "next": "Let your child look once, then hide it again."
+    }
+   ],
+   "safety": "Blocks should be too big to swallow. Keep the dropping away from ears, and use a pot that is empty and cool."
+  },
+  "toy-gets-it-wrong": {
+   "title": "Tell the toy how many",
+   "materials": "{n} {things} and a soft toy.",
+   "setup": "Set the {things} in a row. Make the toy touch each one and count: {count}.",
+   "say": "Ask the toy, \"So how many are there?\" The toy says, {says} Ask your child, \"What would you tell the toy? How many are there?\" The answer is {n}, the last number of the count.",
+   "watch": [
+    {
+     "see": "Says {n}, because the count ended there.",
+     "means": "Your child may know what the last number tells.",
+     "next": "Have the toy count another set and let your child give the total."
+    },
+    {
+     "see": "Counts again and says {n}.",
+     "means": "Your child gets there and may not use the count just heard yet.",
+     "next": "Count once, cover with a cloth and ask how many."
+    },
+    {
+     "see": "Agrees with the toy.",
+     "means": "Your child may not link the count and the total yet.",
+     "next": "Use two things: one, two, then two blocks."
+    },
+    {
+     "see": "Says the toy is silly and gives no number.",
+     "means": "Your child may know something is off.",
+     "next": "Ask, \"What number should it say?\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use big blocks or socks.",
+   "values": {
+    "Four! Four comes next": "\"Four. Four comes next.\"",
+    "One! I started with one": "\"One. I started with one.\"",
+    "I do not know, I have to count again": "\"I don't know. I have to count again.\"",
+    "Lots!": "\"Lots.\""
+   }
+  },
+  "one-more-goes-in": {
+   "title": "One more goes in",
+   "materials": "{m} {things} and a cloth.",
+   "setup": "Let your child count {n} {things}. Cover them with the cloth.",
+   "say": "Show one more and slide it under while your child watches. \"How many are under there now?\" Then look and count. The answer is {m}.",
+   "watch": [
+    {
+     "see": "Says {m} at once.",
+     "means": "Your child may know that the next number is one more.",
+     "next": "Add another, or take one out."
+    },
+    {
+     "see": "Puts up fingers or counts from one, and gets {m}.",
+     "means": "Your child is working it out, which is a good way.",
+     "next": "Ask, \"It was {n}. What comes after {n}?\""
+    },
+    {
+     "see": "Says {n} again.",
+     "means": "Your child may be holding on to the first count.",
+     "next": "Lift the cloth, look and add one in plain sight."
+    },
+    {
+     "see": "Says one.",
+     "means": "Your child may be telling you what went in just now.",
+     "next": "Sweep a hand over the cloth and ask about all of them."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use big blocks or socks."
+  },
+  "put-out-to-five": {
+   "title": "Put that many in",
+   "about": "Can your child put 1 to 5 things in the box and stop at the number asked for?"
+  },
+  "count-then-tell": {
+   "title": "Count, then tell",
+   "about": "Your child counts 1 to 5 scattered dots, then picks how many there were by listening to number words."
+  }
+ }
+}

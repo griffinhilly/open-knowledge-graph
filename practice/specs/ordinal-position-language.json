@@ -1,0 +1,420 @@
+{
+ "topic": "ordinal-position-language",
+ "understand": {
+  "place": "a place word tells which one in an order: in a line, up a tower, or in time",
+  "start": "it needs a start: from the front, from the top, or the first time",
+  "how_many_before": "the sixth has five before it",
+  "words": "first, second, third and fifth have to be learned one by one; fourth, sixth and seventh are the number word with a th at the end; eighth, ninth, tenth nearly so",
+  "order_heard": "the order in which somebody says it can differ from the order in which it is done"
+ },
+ "can": {
+  "act": {
+   "claim": "produce",
+   "does": "does jobs in the order the place words give, not in the order heard"
+  },
+  "step": {
+   "claim": "produce",
+   "does": "goes to a named place and tells how many come before it"
+  },
+  "time": {
+   "claim": "transfer",
+   "does": "uses a place word for a time: the third clap"
+  },
+  "tower": {
+   "claim": "explain",
+   "does": "finds a place from the top and from the bottom"
+  },
+  "clue": {
+   "claim": "explain",
+   "does": "works out a place from a clue"
+  },
+  "words": {
+   "claim": "explain",
+   "does": "mends a place word that somebody made up"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "listen-for-the-order",
+   "can": "act",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "said": "second, touch your nose; first, clap; third, sit down",
+      "right": "clap, touch nose, sit down",
+      "need": "nothing"
+     },
+     {
+      "said": "third, turn around; first, touch your toes; second, wave",
+      "right": "touch toes, wave, turn around",
+      "need": "nothing"
+     },
+     {
+      "said": "second, tap your knees; third, say your name; first, stretch up high",
+      "right": "stretch up, tap knees, say name",
+      "need": "nothing"
+     },
+     {
+      "said": "third, hug a cushion; second, stamp; first, blow on your hand",
+      "right": "blow on hand, stamp, hug a cushion",
+      "need": "a cushion within reach"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "stand up, with some room | say it calmly, twice, before child begins; again as often as child asks",
+   "ask": "say: do these in the right order, not in the order I say them: {said} | child does them | answer: {right} | then child gives the orders, mixed up, and you do them",
+   "watch": [
+    {
+     "see": "does them in the order of the place words",
+     "means": "may use the words, not only the order heard",
+     "next": "four jobs next time"
+    },
+    {
+     "see": "does them in the order you said them",
+     "means": "may go by what was heard first | common",
+     "next": "ask: which one is first? do only that; and which is second?"
+    },
+    {
+     "see": "leaves one out",
+     "means": "three jobs are a lot to remember",
+     "next": "two jobs only: first and second"
+    },
+    {
+     "see": "starts before you have finished",
+     "means": "eager",
+     "next": "hands on own head until you say go"
+    }
+   ],
+   "safety": "clear floor"
+  },
+  {
+   "id": "stop-on-the-sixth",
+   "can": "step",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "nth": "fourth",
+      "num": "four",
+      "before": "three"
+     },
+     {
+      "nth": "sixth",
+      "num": "six",
+      "before": "five"
+     },
+     {
+      "nth": "seventh",
+      "num": "seven",
+      "before": "six"
+     },
+     {
+      "nth": "eighth",
+      "num": "eight",
+      "before": "seven"
+     },
+     {
+      "nth": "ninth",
+      "num": "nine",
+      "before": "eight"
+     }
+    ]
+   },
+   "materials": "ten marks on the floor: masking tape crosses, or chalk outdoors",
+   "setup": "marks one step apart, in a line | child stands before the first one | the one next to child is first",
+   "ask": "say: go to the {nth} one and stop there | then: how many marks did you pass before this one? | answer: {before} before it, not counting the one child stands on | go back and choose a place for you to go to",
+   "watch": [
+    {
+     "see": "stops on the right one and tells how many came before",
+     "means": "may link the place with the amount before it",
+     "next": "ask: how many are still in front of you?"
+    },
+    {
+     "see": "counts one, two, three on the way",
+     "means": "a good way to get there",
+     "next": "at the stop say: number {num}, so this is the {nth} one"
+    },
+    {
+     "see": "stops one off",
+     "means": "may have counted the starting place, or skipped a mark",
+     "next": "walk it together, one word on each mark"
+    },
+    {
+     "see": "says {num} when asked how many before",
+     "means": "may be counting the one under the feet too | common",
+     "next": "look back together and count only the ones behind"
+    },
+    {
+     "see": "runs to the end",
+     "means": "running is better",
+     "next": "run once, then play again with slow giant steps"
+    }
+   ],
+   "safety": "no loose paper to step on: it slips | tape off the floor afterward, not for the mouth | chalk outdoors away from cars"
+  },
+  {
+   "id": "jump-on-the-third-clap",
+   "can": "time",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "do": [
+      "jump",
+      "touch the floor",
+      "turn around"
+     ]
+    },
+    "rows": [
+     {
+      "nth": "second",
+      "total": "four"
+     },
+     {
+      "nth": "third",
+      "total": "six"
+     },
+     {
+      "nth": "fourth",
+      "total": "six"
+     },
+     {
+      "nth": "fifth",
+      "total": "seven"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "stand facing each other, some room | clap slowly, all claps alike, about one each second",
+   "ask": "say: I clap some times; you {do} on the {nth} clap, and on no other | clap {total} times, without stopping at the {nth} | then swap: child claps, you do it, and once you do it at the wrong clap",
+   "watch": [
+    {
+     "see": "does it on the right clap",
+     "means": "may know that a time can have a place too",
+     "next": "ask for two of them: on the second and the fourth"
+    },
+    {
+     "see": "does it on every clap, or on the first",
+     "means": "may find it hard to wait, or the word may be new",
+     "next": "say the words with the claps: first, second, third"
+    },
+    {
+     "see": "does it one clap late",
+     "means": "had to hear it before moving; near enough",
+     "next": "clap more slowly"
+    },
+    {
+     "see": "counts aloud or on fingers",
+     "means": "a good way",
+     "next": "let it be"
+    },
+    {
+     "see": "watches your face for a sign",
+     "means": "may be looking for help",
+     "next": "turn your back and clap"
+    }
+   ],
+   "safety": "clear floor | not clapping close to an ear"
+  },
+  {
+   "id": "from-the-top-from-the-bottom",
+   "can": "tower",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "nth": [
+      "second",
+      "third",
+      "fifth"
+     ]
+    },
+    "rows": [
+     {
+      "one": "top",
+      "two": "bottom"
+     },
+     {
+      "one": "bottom",
+      "two": "top"
+     }
+    ]
+   },
+   "materials": "six blocks or boxes, all different",
+   "setup": "build a tower of six together, low enough for child to see the top",
+   "ask": "ask: which one is the {nth} from the {one}? touch it | then: and the {nth} from the {two}? | then: why is it not the same one? | answer: the count starts at another end | from either end: say first at the {one}, first at the {two}",
+   "watch": [
+    {
+     "see": "touches two different ones and says why",
+     "means": "may know that a place needs a start",
+     "next": "ask: which place does this block have from the other end?"
+    },
+    {
+     "see": "touches the same one twice",
+     "means": "may think that a block keeps its place word",
+     "next": "point: from the {two} this one is first; now go on"
+    },
+    {
+     "see": "starts at the bottom both times",
+     "means": "towers get built that way",
+     "next": "ask: where is the top? start there"
+    },
+    {
+     "see": "knocks it down",
+     "means": "falling is the best part",
+     "next": "build it again: which block goes first?"
+    }
+   ],
+   "safety": "light blocks | too big to swallow"
+  },
+  {
+   "id": "which-toy-do-i-mean",
+   "can": "clue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "clue": "it comes right after the second one",
+      "ans": "third"
+     },
+     {
+      "clue": "it comes right before the fifth one",
+      "ans": "fourth"
+     },
+     {
+      "clue": "only one toy stands between it and the cup",
+      "ans": "second"
+     },
+     {
+      "clue": "it comes right after the fourth one",
+      "ans": "fifth"
+     },
+     {
+      "clue": "it stands between the third and the fifth",
+      "ans": "fourth"
+     }
+    ]
+   },
+   "materials": "six toys, all different | a cup to mark the front",
+   "setup": "toys in a line, side by side for child, cup at one end | say: the one next to the cup is first",
+   "ask": "say: I am thinking of one of them | clue: {clue} | ask: which one is it? what place does it have? | answer: the {ans} one | then child thinks of one and gives a clue",
+   "watch": [
+    {
+     "see": "finds it and names the place",
+     "means": "may use one place to work out another",
+     "next": "a clue from the back: it is second from the end"
+    },
+    {
+     "see": "finds it, does not say the place",
+     "means": "the idea is there, the word may be new",
+     "next": "say: yes, that is the {ans} one; count along"
+    },
+    {
+     "see": "chooses the one named in the clue, or one next to it on the wrong side",
+     "means": "may have caught only a part of the clue, or mix up before and after",
+     "next": "put a finger on the one in the clue; then step toward the cup or away from it"
+    },
+    {
+     "see": "points at one and gives no reason",
+     "means": "may be guessing",
+     "next": "say the clue again; start from the cup together"
+    }
+   ],
+   "safety": "things too big to swallow"
+  },
+  {
+   "id": "toy-makes-up-a-word",
+   "can": "words",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "says": "oneth, second, third, fourth, fifth",
+      "odd": "oneth",
+      "right": "first",
+      "why": "first is a word of its own"
+     },
+     {
+      "says": "first, twoth, third, fourth, fifth",
+      "odd": "twoth",
+      "right": "second",
+      "why": "second is a word of its own"
+     },
+     {
+      "says": "first, second, threeth, fourth, fifth",
+      "odd": "threeth",
+      "right": "third",
+      "why": "third has sounds from three, but not three with a th added"
+     },
+     {
+      "says": "first, second, third, fourth, fiveth",
+      "odd": "fiveth",
+      "right": "fifth",
+      "why": "fifth has the th too, but five changes to fif"
+     }
+    ]
+   },
+   "materials": "a sock as Toy | five toys or spoons in a line | a cup to mark the front",
+   "setup": "Toy walks along the line from the cup, touches each and says: {says} | say every word slowly and clearly, {odd} no louder or slower than the rest",
+   "ask": "ask: did you hear a funny one? how do most people say it? | answer: {right}, not {odd} | then: why might Toy have said {odd}? | because many place words are the number with th at the end, such as fourth and sixth; {why}",
+   "watch": [
+    {
+     "see": "hears it and gives the usual word",
+     "means": "may know this one by heart",
+     "next": "child does the line and hides a funny word for you"
+    },
+    {
+     "see": "hears it, does not know the usual word",
+     "means": "may know that it sounds off",
+     "next": "say it, then go along the line together"
+    },
+    {
+     "see": "hears nothing odd, or says {odd} too",
+     "means": "a sensible way to build a word | common",
+     "next": "say: that is a clever guess; people say {right}"
+    },
+    {
+     "see": "laughs and makes up more",
+     "means": "playing with words",
+     "next": "make some up together, then say the usual ones once"
+    }
+   ],
+   "safety": "things too big to swallow"
+  }
+ ],
+ "left_out": {
+  "finding a place in a line, third or three, saying the words in order, one passing another": "ordinal-numbers-first-through-tenth has them",
+  "first, next, last in a story or a job": "sequencing-events-in-order has it",
+  "floors of a building": "the count starts at different floors in different countries",
+  "any screen task": "no game for this yet"
+ }
+}

@@ -1,0 +1,347 @@
+{
+ "topic": "being-proud-of-yourself",
+ "understand": {
+  "what": "proud = a good feeling some people get about something they did, made, tried or stood by",
+  "not_best": "nobody has to win or be best; it can be about something that was hard for you",
+  "ways": "proud can be loud, quiet or shy; some feel warm or stand tall, some do not notice anything in the body",
+  "tell": "telling what you did is not the same as saying you are better than somebody",
+  "own": "child decides what child is proud of | not proud is fine too | nobody has to earn being loved",
+  "adult": "say what you saw child do, in plain words; in one study, 8 to 12 year olds who thought little of themselves chose easier drawings after being told theirs was incredibly beautiful"
+ },
+ "can": {
+  "lost": {
+   "claim": "explain",
+   "does": "finds something a story character may be proud of who did not win"
+  },
+  "ways": {
+   "claim": "explain",
+   "does": "sees that proud can look different from one to the next"
+  },
+  "say": {
+   "claim": "produce",
+   "does": "tells what somebody did without putting another down"
+  },
+  "how": {
+   "claim": "produce",
+   "does": "tells or shows how child did something, if child wants to"
+  },
+  "place": {
+   "claim": "produce",
+   "does": "chooses one of own things and decides what becomes of it"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "lulu-came-last",
+   "can": "lost",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "Lulu runs a race, stops to tie a shoe, runs on, and comes in last",
+      "maybe": "she tied the shoe herself; she ran on to the end"
+     },
+     {
+      "event": "Lulu makes a cake with her grandpa, and it comes out flat",
+      "maybe": "she stirred it herself; she tried something new"
+     },
+     {
+      "event": "Lulu wants to say hello to a new child, says it very softly, and the child does not hear",
+      "maybe": "it was hard, and she said it all the same"
+     },
+     {
+      "event": "Lulu wants to climb to the top, goes halfway, and says: this is high enough for me",
+      "maybe": "she climbed halfway; she knew when to stop, and said so"
+     },
+     {
+      "event": "Lulu builds a bridge, it falls, she tries another way, and it falls again",
+      "maybe": "she had two ideas and tried them both"
+     }
+    ]
+   },
+   "materials": "a toy as Lulu | other toys if you like",
+   "setup": "act out: {event}",
+   "ask": "ask: is there anything here Lulu could be proud of? what? | then: and could something else be true too, such as sad or cross? | possible: {maybe} | Lulu goes along with child's answer, such as: yes, a bit of both; or: no, today I am just sad, and that is fine",
+   "watch": [
+    {
+     "see": "finds something Lulu did",
+     "means": "may see that there is more than winning",
+     "next": "ask: what might Lulu say to herself?"
+    },
+    {
+     "see": "says: nothing",
+     "means": "a fair answer | may go by the result",
+     "next": "say: tell me again what Lulu did, one thing after the other; stop at the part that was hard"
+    },
+    {
+     "see": "says Lulu is sad",
+     "means": "a true answer",
+     "next": "say: yes, that may be; can she be sad and proud as well?"
+    },
+    {
+     "see": "makes it all come out well",
+     "means": "likes a good ending",
+     "next": "fine; then ask about the story as it was first"
+    },
+    {
+     "see": "says: I can do that!",
+     "means": "thinks of child's own doing",
+     "next": "listen; then go back to Lulu if child wants"
+    }
+   ],
+   "safety": "a story, not about a real child who lost"
+  },
+  {
+   "id": "four-ways-to-be-proud",
+   "can": "ways",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "did": "put on both boots",
+      "shows": "jumps up and down",
+      "says": "I want everybody to see!",
+      "need": "nothing else"
+     },
+     {
+      "did": "drawn a whale",
+      "shows": "turns the picture over and looks at the floor",
+      "says": "I am proud, and I am shy as well",
+      "need": "a piece of paper"
+     },
+     {
+      "did": "slept without the light for the first time",
+      "shows": "sits quite still and gives one small nod",
+      "says": "I like to keep it to myself for now",
+      "need": "nothing else"
+     },
+     {
+      "did": "built a tall tower",
+      "shows": "looks at it for a long time",
+      "says": "I just want to look at it",
+      "need": "a few blocks"
+     }
+    ]
+   },
+   "materials": "a toy | {need}",
+   "setup": "say: Toy has just {did}, and Toy is proud | act it out: Toy {shows}",
+   "ask": "ask: what do you see Toy do? | then: how else could somebody show that they are proud? show me with Toy, or act it as if you were Toy | find two or three more ways | tell: Toy says: {says} | then: does everybody have to show it?",
+   "watch": [
+    {
+     "see": "shows two or more different ways",
+     "means": "may know that one feeling can look many ways",
+     "next": "you show a very quiet one: does child spot it?"
+    },
+    {
+     "see": "shows only the loud one, arms up",
+     "means": "the one seen most in pictures",
+     "next": "ask: and if somebody is shy?"
+    },
+    {
+     "see": "says Toy is not proud, because of how Toy acts",
+     "means": "may think there is one proper look",
+     "next": "tell again what Toy says; Toy knows best"
+    },
+    {
+     "see": "does not know the word proud",
+     "means": "it may be new, or have another name at home",
+     "next": "say: glad about something you did; use the word your family uses"
+    }
+   ],
+   "safety": "clear floor for jumping | do not ask child to show own pride"
+  },
+  {
+   "id": "glad-but-not-better",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "brag": "I can hop on one foot, and you cannot!",
+      "mended": "I can hop on one foot!"
+     },
+     {
+      "brag": "My picture is better than yours!",
+      "mended": "I worked a long time on my picture!"
+     },
+     {
+      "brag": "I can write my name, and you are too little!",
+      "mended": "I wrote my name!"
+     },
+     {
+      "brag": "I was the fastest, and you were slow!",
+      "mended": "I ran so fast!"
+     }
+    ]
+   },
+   "materials": "two toys, Pip and Mo",
+   "setup": "Pip says: {brag} | Mo's head goes down",
+   "ask": "ask: which bit of that made Mo's head go down? | then: Pip is really proud; how can Pip say it and leave that bit out? child says it for Pip | one way: {mended} | Mo looks up and says: tell me how you did it!",
+   "watch": [
+    {
+     "see": "keeps what Pip did, leaves Mo out of it",
+     "means": "may hear the difference between telling and putting down",
+     "next": "child makes up a proud line of own for Pip"
+    },
+    {
+     "see": "says Pip should say nothing",
+     "means": "may think that proud is not nice",
+     "next": "say: Pip may be glad and say so; only the part about Mo hurts"
+    },
+    {
+     "see": "lets Pip say: Mo is good too",
+     "means": "a kind idea",
+     "next": "fine, if Mo likes it; Pip's own news may stay as well"
+    },
+    {
+     "see": "lets Mo answer with something even bigger",
+     "means": "that is how it often goes",
+     "next": "laugh, and ask: and now whose head goes down?"
+    },
+    {
+     "see": "says the same as Pip did",
+     "means": "the two may sound alike",
+     "next": "say both ways one after the other; let Mo act each time"
+    }
+   ],
+   "safety": "toys only; do not use it to scold a child who has just boasted"
+  },
+  {
+   "id": "how-did-you-do-it",
+   "can": "how",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "when": [
+      "at supper",
+      "on the way home",
+      "before the bedtime story"
+     ],
+     "mine": [
+      "I made a phone call that I did not want to make",
+      "I fixed the drawer; it took me three tries",
+      "I asked somebody for help with the bags"
+     ]
+    }
+   },
+   "materials": "your hand as a microphone | a toy one or a spoon only while sitting at home",
+   "setup": "{when} | child is the reporter first, you answer",
+   "ask": "child asks, or you help with the question: what did you do that was hard for you? how did you do it? | you tell a small true thing: {mine} | then: would you like to be asked too? | yes: say what you saw, such as: you put your shoes on; how did you do that? | listen | no need to say: well done",
+   "watch": [
+    {
+     "see": "tells how, step by step",
+     "means": "knows what child did",
+     "next": "say back one thing child told you: so first you ..., and then it went on"
+    },
+    {
+     "see": "tells of something that seems small, or easy",
+     "means": "child decides what counts",
+     "next": "ask: what was that like?"
+    },
+    {
+     "see": "tells of something that did not happen",
+     "means": "wishing out loud | common",
+     "next": "say: you would like that; and what is already so?"
+    },
+    {
+     "see": "says: nothing, or: I cannot do anything",
+     "means": "may be tired, shy, or feeling low",
+     "next": "say one plain thing you saw today; leave it; if child often says so and seems sad, talk to child's doctor"
+    },
+    {
+     "see": "only wants to be the reporter",
+     "means": "asking is taking part",
+     "next": "answer as long as child likes"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "a talk, not a test | no score, no comparing with brothers, sisters or friends | spoon: only while sitting, never walking or in a car"
+  },
+  {
+   "id": "a-place-for-it",
+   "can": "place",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "a drawing or something glued",
+      "a building, kept as a photo",
+      "a leaf, a stone or another find"
+     ]
+    }
+   },
+   "materials": "something child has made, done or found: {thing}",
+   "setup": "child chooses it, not you | you may offer two or three to choose from",
+   "ask": "say: this one is yours. What shall we do with it? | child decides: up on a wall or shelf, in a box, given to somebody, sent as a photo to someone you know well, or away with it | ask: who may see it? | if child wants, write down what child says about it, in child's words",
+   "watch": [
+    {
+     "see": "knows at once where it goes",
+     "means": "has a plan for it",
+     "next": "do it that way"
+    },
+    {
+     "see": "chooses one you would not have chosen",
+     "means": "child sees something else in it",
+     "next": "ask: tell me about this one"
+    },
+    {
+     "see": "wants to throw it away",
+     "means": "may be done with it",
+     "next": "fine; ask once if you may keep a photo"
+    },
+    {
+     "see": "asks: is it good?",
+     "means": "would like to know what you see",
+     "next": "say one true thing you see in it, such as a color, a line or a shape; then: what do you like about it?"
+    },
+    {
+     "see": "does not want to choose",
+     "means": "not today",
+     "next": "leave it"
+    }
+   ],
+   "safety": "no pins or thumbtacks where a small child can reach | no climbing on chairs to hang it | ask child before you show or send it; not to people you do not know | small finds and blocks: choking risk under 3 or if child mouths things; leaves only from plants you know are safe; nothing in the mouth; wash hands after leaves and stones"
+  }
+ ],
+ "left_out": {
+  "go on, change something or stop when it is hard": "handling-frustration has it",
+  "how far child has grown, what child can do now": "how-i-have-grown has it",
+  "an I did it wall that everyone has to fill": "a child with nothing to put up is left out; own choice in place of it",
+  "stickers, stars, a prize for trying": "the reward takes the place of the feeling",
+  "what are you proud of, marked": "own feelings are never marked",
+  "any screen task": "a tablet cannot know if a child is proud"
+ }
+}

@@ -1,0 +1,192 @@
+{
+ "title": "Being kind to someone who is upset",
+ "intro": "Your child is learning that a small thing can be kind, such as asking, listening, sitting near, fetching something or a grown-up, or giving some room. The other person may go on crying, and the kindness still counts.",
+ "errors": {},
+ "tasks": {
+  "mo-is-still-crying": {
+   "title": "Mo is still crying",
+   "materials": "Two toys to be Mo and Pip. You also need {need}.",
+   "setup": "Tell your child first that this is a story. Act out what happened: {event}. Mo cries quietly. Pip has already done something kind. {did} Mo is still crying.",
+   "say": "\"Pip is worried: I was kind, and it did not work!\" Then ask, \"What would you tell Pip?\" Next, \"What could Pip do now? Show me.\" Staying near, asking Mo, fetching a grown-up and going to play are all fine. End the story with Mo saying, \"{later}\"",
+   "watch": [
+    {
+     "see": "Says Pip was kind anyway, or that Mo needs time.",
+     "means": "Your child may see that being kind and making it better are two things.",
+     "next": "Ask, \"How will Mo know that Pip cares?\""
+    },
+    {
+     "see": "Gives Pip more and more things to do.",
+     "means": "Your child wants Mo to be all right.",
+     "next": "Let Mo say, \"Thank you. I just need to cry a bit.\""
+    },
+    {
+     "see": "Says Mo should stop, or is a baby.",
+     "means": "Your child may have heard it said, or crying may be hard to listen to.",
+     "next": "Say, \"Mo may cry as long as Mo needs. Pip may go and play.\""
+    },
+    {
+     "see": "Sends Pip off to play.",
+     "means": "That is fine. Pip has done enough.",
+     "next": "Say, \"Yes, and a grown-up can stay with Mo.\""
+    },
+    {
+     "see": "Gets sad or uneasy.",
+     "means": "The story may be close to something real.",
+     "next": "Stop the story. Let Mo feel better now, and do something nice together."
+    }
+   ],
+   "safety": "Tell your child first that it is a story. Never say that it is your child's job to deal with a real person's tears.",
+   "values": {
+    "Pip asked: are you all right?": "Pip asked, \"Are you all right?\"",
+    "Pip sat down next to Mo": "Pip sat down next to Mo.",
+    "Pip brought Mo a book": "Pip brought Mo a book.",
+    "Pip said: oh no, your cookie!": "Pip said, \"Oh no, your cookie!\""
+   }
+  },
+  "run-and-tell": {
+   "title": "Run and tell",
+   "materials": "Two or three toys.",
+   "setup": "Put the toys near your child and sit a few steps away. You are the grown-up in the story. Tell your child what has happened: {event}.",
+   "say": "\"Come and get me, and tell me what I need to know.\" Your child comes or calls. Wait about five seconds without asking anything, then ask only, \"Who? What happened?\" What you need to hear: {tell}. Then go together and look after it as the grown-up. Say, \"{after}.\"",
+   "watch": [
+    {
+     "see": "Comes and says who and what.",
+     "means": "Your child may know how to bring help.",
+     "next": "Swap. Your child is the grown-up, and you run and tell that Mo has bumped a knee."
+    },
+    {
+     "see": "Comes and pulls you, or points.",
+     "means": "That brings help too.",
+     "next": "Go along at once. On the way, put it into words: {tell}."
+    },
+    {
+     "see": "Tries to put it right alone.",
+     "means": "Your child wants to help.",
+     "next": "Say, \"That is a job for a grown-up. Your job is to fetch one.\""
+    },
+    {
+     "see": "Says telling is mean, or tattling.",
+     "means": "Your child may have been told so.",
+     "next": "Say, \"When somebody is hurt or not safe, telling is always right.\""
+    },
+    {
+     "see": "Does nothing.",
+     "means": "Your child may be thinking, or the story was too quick.",
+     "next": "Play it more slowly. You go and fetch help together."
+    }
+   ],
+   "safety": "This is pretend only. Clear the floor for running, or walk. In real life, your child should not step between people who are hitting, or follow someone into water or a street.",
+   "values": {
+    "you told me, and now it is my job": "You told me, and now it is my job",
+    "I will look after her, or call another grown-up; that is not Mo's job and not yours": "I will look after her, or call another grown-up. That is not Mo's job and not yours"
+   }
+  },
+  "pip-means-well": {
+   "title": "Pip means well",
+   "materials": "Two toys to be Mo and Pip.",
+   "setup": "Say, \"Mo is sad, because {event}.\" Then say, \"Pip wants to be kind and says: {says}\" Mo turns away.",
+   "say": "\"Pip meant well. What do you think Mo heard?\" Then ask, \"What could Pip say or do in its place?\" Your child is Pip and tries it. If it helps, explain why Pip's words may not work: {why}. You can offer one other way, in Pip's words: \"{other}\" Then Pip waits. Mo answers your child's idea in a friendly way, which can also be \"Not now, thank you.\"",
+   "watch": [
+    {
+     "see": "Finds something else for Pip to say or do.",
+     "means": "Your child may hear the words from Mo's side.",
+     "next": "Swap. You try to help, and your child is Mo."
+    },
+    {
+     "see": "Says Pip was nice.",
+     "means": "That is true. Pip meant well.",
+     "next": "Say, \"Yes. Let us ask Mo.\" Mo says, \"I know, but it did not help just then.\""
+    },
+    {
+     "see": "Lets Pip hug Mo at once.",
+     "means": "It is a warm idea.",
+     "next": "Mo says, \"Ask me first, please.\" Try, \"Do you want a hug?\""
+    },
+    {
+     "see": "Makes Pip say sorry.",
+     "means": "Your child may think that sorry goes with every upset.",
+     "next": "Say, \"Pip did nothing wrong. Pip could say: I am sorry you are sad.\""
+    },
+    {
+     "see": "Shrugs.",
+     "means": "Words for this are hard, also for grown-ups.",
+     "next": "Offer the other way as an idea and let your child act it."
+    }
+   ],
+   "safety": "Keep it to the story. Do not bring up a time when your child said something like this."
+  },
+  "kind-with-no-words": {
+   "title": "Kind with no words",
+   "materials": "Two toys, or you and your child. You also need {need}.",
+   "setup": "Say, \"This time it goes with no words.\" Then tell who is upset: {who}. Let a toy be the upset one, in a small, calm way, and speak for it. If you play it yourself, say first that you are acting. At the end, say that you are fine.",
+   "say": "\"You want to be kind. You may not talk, and you may not touch. What could you do? Show me.\" Wait. One idea to offer: {idea}. Then let the toy tell what it was like: \"I saw you there, and I did not have to talk.\" Then swap.",
+   "watch": [
+    {
+     "see": "Sits near, waves, brings something or just waits.",
+     "means": "Your child may know that being there can be enough.",
+     "next": "Ask, \"How could you tell if I want more, or less?\""
+    },
+    {
+     "see": "Comes very close or touches.",
+     "means": "Touch is how many people show kindness.",
+     "next": "Move the toy back a little. Let it say, \"I like it when you hold out a hand and let me choose.\""
+    },
+    {
+     "see": "Talks.",
+     "means": "Talking is hard to leave out.",
+     "next": "Whisper, \"With no words.\" Or let words in."
+    },
+    {
+     "see": "Makes funny faces.",
+     "means": "Your child is trying to cheer the toy up.",
+     "next": "Let the toy say, \"That can be nice a bit later. First let me be sad a moment.\""
+    },
+    {
+     "see": "Walks away.",
+     "means": "Your child may think the toy wants to be alone, or does not like the game.",
+     "next": "Say, \"Giving somebody room can be kind too.\" Stop if your child has had enough."
+    }
+   ],
+   "safety": "Tell your child first that it is a story. Do no real or loud crying. Put nothing over a face."
+  },
+  "when-it-is-me": {
+   "title": "When I am sad",
+   "materials": "Nothing.",
+   "setup": "Pick a calm moment {when}, when nobody is upset. Side by side is easier than face to face.",
+   "say": "Tell yours first: \"When I am sad, I like {mine}. I do not like {not}. Other grown-ups help me with that. It is not your job.\" Then ask, \"And you? What should I do, and what should I leave out?\" Your child may say it, show it or say nothing. Say, \"Thank you, I will try to remember. You can change your mind any time.\"",
+   "watch": [
+    {
+     "see": "Tells or shows something.",
+     "means": "Your child is letting you know what helps.",
+     "next": "Do it that way next time, and ask first all the same."
+    },
+    {
+     "see": "Says they want a hug, or no hug.",
+     "means": "Both are good to know.",
+     "next": "Say, \"I will ask you every time.\""
+    },
+    {
+     "see": "Says, \"I am never sad.\"",
+     "means": "Your child may not want to talk about it.",
+     "next": "Say, \"All right,\" and leave it."
+    },
+    {
+     "see": "Says what you should have, instead of what they like.",
+     "means": "Your child is thinking of you.",
+     "next": "Say, \"Thank you. Other grown-ups help me with that. You can tell me yours any time.\""
+    },
+    {
+     "see": "Feels they have to look after you.",
+     "means": "Your child may be worried about you.",
+     "next": "Say, \"Grown-up feelings are my job, and other grown-ups help me.\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Keep this as a talk with no testing. Make your own example small and fit for your child to hear. Stop when your child wants to."
+  }
+ }
+}

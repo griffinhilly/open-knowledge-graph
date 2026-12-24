@@ -1,0 +1,17 @@
+{
+ "id": "weaving-and-threading-basics",
+ "edits": [
+  {
+   "section": "Questions",
+   "old": "  options: [\"Cutting paper into pieces\", \"Going over and under, over and under with strips or yarn\", \"Gluing things together\", \"Drawing with a marker\"]",
+   "new": "  options: [\"Cutting paper into lots of small pieces\", \"Going over and under with strips or yarn\", \"Gluing things together\", \"Drawing with a marker\"]",
+   "why": "the right option was clearly the longest"
+  },
+  {
+   "section": "Questions",
+   "old": "  options: [\"Tearing paper\", \"Pushing a string or lace through holes\", \"Painting with a brush\", \"Singing a song\"]",
+   "new": "  options: [\"Tearing paper\", \"Pushing a string or lace through holes\", \"Painting on paper with a thin brush\", \"Singing a song\"]",
+   "why": "the right option was clearly the longest"
+  }
+ ]
+}

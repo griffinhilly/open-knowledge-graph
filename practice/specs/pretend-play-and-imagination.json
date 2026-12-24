@@ -1,0 +1,324 @@
+{
+ "topic": "pretend-play-and-imagination",
+ "understand": {
+  "stand": "one thing can stand for another: a box can be a boat",
+  "none": "pretending also works with nothing in the hands",
+  "others": "a toy or a person can have a part, with wants of their own",
+  "lead": "the child makes the rules and can stop at any time"
+ },
+ "can": {
+  "object": {
+   "claim": "produce",
+   "does": "lets a plain thing be something else"
+  },
+  "empty": {
+   "claim": "produce",
+   "does": "pretends with a thing that is not there"
+  },
+  "toy": {
+   "claim": "produce",
+   "does": "gives a toy something to want, say or do"
+  },
+  "problem": {
+   "claim": "transfer",
+   "does": "brings a surprise into the story and carries on"
+  },
+  "role": {
+   "claim": "transfer",
+   "does": "takes a part, and gives you one"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "what-is-it-today",
+   "can": "object",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a big cardboard box",
+      "idea1": "a boat",
+      "idea2": "a cave"
+     },
+     {
+      "thing": "a wooden spoon",
+      "idea1": "a microphone",
+      "idea2": "someone who can talk"
+     },
+     {
+      "thing": "a small blanket",
+      "idea1": "a river to cross",
+      "idea2": "a nest"
+     },
+     {
+      "thing": "a block too big to fit in a mouth",
+      "idea1": "a phone",
+      "idea2": "a slice of cake"
+     }
+    ]
+   },
+   "materials": "{thing}",
+   "setup": "on the floor, with room to move",
+   "ask": "say: this could be anything. what is it today? | wait | if stuck, offer two ideas: {idea1}, or {idea2}? | or start one yourself and stop halfway",
+   "watch": [
+    {
+     "see": "uses it as something else",
+     "means": "one thing can stand for another",
+     "next": "join in; ask what your part is"
+    },
+    {
+     "see": "says it is just what it is",
+     "means": "true, and a fair answer",
+     "next": "start pretending with it yourself; child may join"
+    },
+    {
+     "see": "uses it in the ordinary way",
+     "means": "may want to know the real thing first",
+     "next": "leave it out; it may turn into something later"
+    },
+    {
+     "see": "changes what it is every minute",
+     "means": "ideas are running",
+     "next": "keep up; ask nothing"
+    }
+   ],
+   "safety": "cloth: never tied round the neck, not over a face | box: away from stairs and steps | block or stick: not near eyes | no plastic bags | box: take out staples, tape and packing first, never shut the lid on a child | spoon: no running with it, not in the mouth while moving | cake and other pretend food: not bitten"
+  },
+  {
+   "id": "nothing-in-my-hands",
+   "can": "empty",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "while waiting somewhere",
+      "at home on the floor",
+      "at a park"
+     ]
+    },
+    "rows": [
+     {
+      "act": "pour a drink and pass it over",
+      "more": "it is very hot"
+     },
+     {
+      "act": "lift one end of a big, heavy box",
+      "more": "there is a step ahead"
+     },
+     {
+      "act": "feed a tiny bird that sits on your hand",
+      "more": "it has hopped onto your head"
+     },
+     {
+      "act": "pull a long, long rope",
+      "more": "something is pulling at the other end"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "{place}",
+   "ask": "without a word, pretend to {act} | hold out your hands to child so that there is a part to take | do not explain",
+   "watch": [
+    {
+     "see": "takes the part",
+     "means": "follows a thing that is not there",
+     "next": "add something: {more}"
+    },
+    {
+     "see": "uses a hand or finger as the thing",
+     "means": "a usual way to do it",
+     "next": "fine; go on"
+    },
+    {
+     "see": "looks for the real one",
+     "means": "may not see the game yet",
+     "next": "do it once with something real in your hands, then without"
+    },
+    {
+     "see": "says there is nothing there",
+     "means": "knows real from pretend",
+     "next": "whisper: I know. shall we pretend?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "toy-has-an-idea",
+   "can": "toy",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "toyname": [
+      "Pip",
+      "Bramble",
+      "Dot"
+     ],
+     "wish": [
+      "I want to go somewhere I have never been",
+      "I am not tired at all",
+      "I have lost my left shoe",
+      "I want to cook something for you"
+     ]
+    }
+   },
+   "materials": "a soft toy, or a sock on your hand",
+   "setup": "let the toy whisper in your ear",
+   "ask": "say: {toyname} says: {wish} | ask: what shall we do? | then hand the toy over: what does {toyname} say now?",
+   "watch": [
+    {
+     "see": "talks for the toy or helps it",
+     "means": "the toy has wants of its own in this story",
+     "next": "answer the toy, not the child"
+    },
+    {
+     "see": "talks to the toy",
+     "means": "the toy is somebody",
+     "next": "let the toy answer in a small voice"
+    },
+    {
+     "see": "says toys cannot talk",
+     "means": "true",
+     "next": "say: this one only talks in our game"
+    },
+    {
+     "see": "puts the toy down and plays something else",
+     "means": "not today",
+     "next": "leave the toy in sight"
+    }
+   ],
+   "safety": "toy: no loose eyes or buttons, choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "oh-no",
+   "can": "problem",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "a boat",
+      "trouble": "it is raining in and our feet are wet"
+     },
+     {
+      "place": "a kitchen",
+      "trouble": "the soup has turned blue"
+     },
+     {
+      "place": "a rocket",
+      "trouble": "we forgot the sandwiches"
+     },
+     {
+      "place": "a shop",
+      "trouble": "a bear wants to buy everything"
+     }
+    ]
+   },
+   "materials": "whatever child is already playing with",
+   "setup": "wait until a pretend game is going, or start one: we are in {place}",
+   "ask": "take a part inside the game | then say: oh no, {trouble}! what do we do? | in a game of child's own, choose a trouble that fits it | go along with whatever child decides",
+   "watch": [
+    {
+     "see": "finds a way out, however odd",
+     "means": "the story can hold a surprise",
+     "next": "thank the rescuer from inside the game"
+    },
+    {
+     "see": "says no, that did not happen",
+     "means": "the child leads this story",
+     "next": "say: you are right, my mistake"
+    },
+    {
+     "see": "looks worried",
+     "means": "the trouble may feel too real",
+     "next": "make it small and silly, or stop: we are only pretending"
+    },
+    {
+     "see": "makes a bigger problem",
+     "means": "enjoys steering the story",
+     "next": "ask for help with it"
+    }
+   ],
+   "safety": "keep the running and climbing low and clear of furniture | stop when child wants"
+  },
+  {
+   "id": "you-be-the-grown-up",
+   "can": "role",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "part": "the grown-up",
+      "other": "a child who will not put on shoes"
+     },
+     {
+      "part": "the bus driver",
+      "other": "a passenger who is lost"
+     },
+     {
+      "part": "the animal doctor",
+      "other": "someone with a sick toy dog"
+     },
+     {
+      "part": "the cook",
+      "other": "a very hungry customer"
+     }
+    ]
+   },
+   "materials": "whatever is around",
+   "setup": "ask child to be {part} | you are {other}",
+   "ask": "say: I am {other}. what do I do? | let child tell you what to do and say | get a small thing wrong on purpose and see what happens",
+   "watch": [
+    {
+     "see": "tells you your lines",
+     "means": "is running the story and both parts",
+     "next": "ask: like this?"
+    },
+    {
+     "see": "acts the part with voice or walk",
+     "means": "knows something about how that person is",
+     "next": "answer as your own part"
+    },
+    {
+     "see": "wants another part",
+     "means": "the choice belongs to child",
+     "next": "swap"
+    },
+    {
+     "see": "stops and wants a cuddle or a snack",
+     "means": "the game is over",
+     "next": "stop; no need to finish"
+    }
+   ],
+   "safety": "patients are toys: no undressing and no real medicine | stop when child wants"
+  }
+ ],
+ "left_out": {
+  "any score, and any note on how well child pretends": "quiet with an adult watching does not mean no pretending; there is no right way to do it",
+  "a screen task": "a screen can only offer the start of a story",
+  "sorting real from make-believe": "a different skill, about knowing, not playing",
+  "costumes to buy": "not needed"
+ }
+}
